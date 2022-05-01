@@ -231,7 +231,7 @@ Vom Erfordernis der Niederlassung gemäß Z 1 ist abzusehen, wenn der Vater nach
 - 4. er die Verleihung der Staatsbürgerschaft binnen fünf Jahren nach Auflösung der Ehe beantragt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40076031","since":"2006-03-23","amended_by":"BGBl. I Nr. 37/2006"} -->
+<!-- {"label":"§ 14","id":"NOR40243222","since":"2022-05-01","amended_by":"BGBl. I Nr. 49/2022"} -->
 
 § 14. (1) Einem Fremden ist die Staatsbürgerschaft ferner zu verleihen, wenn er
 - 1. im Gebiet der Republik geboren und seit seiner Geburt staatenlos ist;
@@ -509,9 +509,9 @@ notwendig und verhältnismäßig ist.
 (4) Staatsbürgerschaftsnachweise sind mit der Amtssignatur des Betreibers des ZSR zu versehen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40112639","since":"2010-01-01","amended_by":"BGBl. I Nr. 122/2009"} -->
+<!-- {"label":"§ 46","id":"NOR40243223","since":"2022-05-01","amended_by":"BGBl. I Nr. 48/2022"} -->
 
-§ 46. (1) Die Form der gemäß §§ 23 Abs. 1, 28 Abs. 5, 30 Abs. 1, 38 Abs. 3, 44 und 58c Abs. 2 auszufertigenden Urkunden wird durch Verordnung des Bundesministers für Inneres bestimmt. Hiebei ist darauf Bedacht zu nehmen, daß diese Urkunden ein zweckentsprechendes Ausmaß und ein ihrer Bedeutung angemessenes Aussehen erhalten und daß ihre Nachmachung oder Verfälschung nach Möglichkeit verhindert wird. (BGBl. Nr. 170/1983, Art. I Z 37)
+§ 46. (1) Die Form der gemäß §§ 23 Abs. 1, 28 Abs. 5, 30 Abs. 1, 38 Abs. 3, 44 und 58c Abs. 7 auszufertigenden Urkunden wird durch Verordnung des Bundesministers für Inneres bestimmt. Hiebei ist darauf Bedacht zu nehmen, daß diese Urkunden ein zweckentsprechendes Ausmaß und ein ihrer Bedeutung angemessenes Aussehen erhalten und daß ihre Nachmachung oder Verfälschung nach Möglichkeit verhindert wird. (BGBl. Nr. 170/1983, Art. I Z 37)
 (2) Der Bundesminister für Inneres kann im Interesse der einheitlichen Ausgestaltung der im Abs. 1 genannten Urkunden und zur Verhinderung ihrer Nachmachung oder Verfälschung anordnen, daß für die Ausfertigung dieser Urkunden nur solche Vordrucke verwendet werden dürfen, die in den vom Bundesminister für Inneres bestimmten Druckereien hergestellt worden sind. (BGBl. Nr. 170/1983, Art. I Z 38)
 
 ## § 47
@@ -658,15 +658,25 @@ gemeinsam in der Art zu verarbeiten, dass jeder Verantwortliche auch auf jene Da
 (5) Anzeigen und Bescheide gemäß Abs. 1 und im Verfahren beizubringende Dokumente, insbesondere Zeugnisse, Personenstandsurkunden und Übersetzungen, sind gebührenfrei.
 
 ## § 58c
-<!-- {"label":"§ 58c","id":"NOR40235973","since":"2021-07-28","amended_by":"BGBl. I Nr. 162/2021"} -->
+<!-- {"label":"§ 58c","id":"NOR40243224","since":"2022-05-01","amended_by":"BGBl. I Nr. 48/2022"} -->
 
 § 58c. (1) Ein Fremder erwirbt unter den Voraussetzungen des § 10 Abs. 1 Z 2 bis 6 und 8 und Abs. 2 Z 1 und 3 bis 7 die Staatsbürgerschaft, wenn er der Behörde (§ 39) unter Bezugnahme auf dieses Bundesgesetz schriftlich anzeigt, sich als Staatsbürger oder Staatsangehöriger eines der Nachfolgestaaten der ehemaligen österreichisch-ungarischen Monarchie oder Staatenloser jeweils mit Hauptwohnsitz im Bundesgebiet vor dem 15. Mai 1955 in das Ausland begeben zu haben, weil er Verfolgungen durch Organe der NSDAP oder der Behörden des Deutschen Reiches mit Grund zu befürchten hatte oder erlitten hat oder weil er wegen seines Eintretens für die demokratische Republik Österreich Verfolgungen ausgesetzt war oder solche zu befürchten hatte.
-(1a) Ein Fremder erwirbt unter den Voraussetzungen des § 10 Abs. 1 Z 2 bis 6 und 8 und Abs. 2 Z 1 und 3 bis 7 die Staatsbürgerschaft, wenn er der Behörde (§ 39) unter Bezugnahme auf dieses Bundesgesetz schriftlich anzeigt und durch unbedenkliche Urkunden oder sonstige geeignete und gleichwertige Bescheinigungsmittel nachweist, dass er Nachkomme in direkter absteigender Linie einer Person ist, die gemäß Abs. 1 die Staatsbürgerschaft erworben hat oder erwerben hätte können. Die Abs. 2 und 3 gelten sinngemäß.
-(1b) Als Nachkommen gemäß Abs. 1a gelten auch Wahlkinder, die als Minderjährige an Kindesstatt angenommen wurden.
-(2) Liegen die Voraussetzungen des Abs. 1 vor, so hat die Behörde mit schriftlichem Bescheid festzustellen, daß der Einschreiter die Staatsbürgerschaft mit dem Tag des Einlangens der Anzeige bei der Behörde (§ 39) wiedererworben hat.
-(3) Die Anzeige (Abs. 1) kann auch bei der gemäß § 41 Abs. 2 zuständigen Vertretungsbehörde eingebracht werden, die sie an die Behörde weiterzuleiten hat.
-(4) Die Anzeige, der Bescheid und im Verfahren beizubringende Unterlagen wie insbesondere Zeugnisse, Personenstandsurkunden und Übersetzungen sind gebührenfrei. § 19 Abs. 2 gilt.
-(5) Die Behörde kann im Verfahren nach Abs. 1 bzw Abs. 1a den Nationalfonds der Republik Österreich zur Beurteilung der Nachvollziehbarkeit des Vorliegens der Voraussetzungen gemäß Abs. 1 und Abs. 1a als Sachverständigen beiziehen. Zu diesem Zweck ist der Nationalfonds ermächtigt, personenbezogene Daten einschließlich sensibler Daten dem Antragssteller und der Behörde zu übermitteln.
+(1a) Abs. 1 gilt auch für einen Fremden, der die Staatsbürgerschaft in zeitlicher Nähe zu seiner Ausreise verloren hat, weil er aufgrund einer Eheschließung eine fremde Staatsangehörigkeit erworben hat.
+(2) Ein Fremder erwirbt unter den Voraussetzungen des § 10 Abs. 1 Z 2 bis 6 und 8 und Abs. 2 Z 1 und 3 bis 7 die Staatsbürgerschaft, wenn er
+- 1. Staatsbürger war und zwischen dem 30. Jänner 1933 und dem 9. Mai 1945 über keinen Hauptwohnsitz im Bundesgebiet verfügt hat, weil er im Falle einer Rückkehr oder erstmaligen Einreise in das Bundesgebiet zur Begründung eines Hauptwohnsitzes Verfolgungen durch Organe der NSDAP oder der Behörden des Deutschen Reiches oder wegen seines Eintretens für die demokratische Republik Österreich zu befürchten gehabt hätte,
+- 2. als Staatsbürger von Organen der NSDAP oder der Behörden des Deutschen Reiches oder wegen seines Eintretens für die demokratische Republik Österreich vor dem 9. Mai 1945 in das Ausland deportiert wurde, oder
+- 3. als Staatsangehöriger eines der Nachfolgestaaten der ehemaligen österreichisch-ungarischen Monarchie oder als Staatenloser jeweils mit Hauptwohnsitz im Bundesgebiet vor dem 9. Mai 1945 von Organen der NSDAP oder der Behörden des Deutschen Reiches oder wegen seines Eintretens für die demokratische Republik Österreich in das Ausland deportiert wurde,
+und er dies der Behörde (§ 39) unter Bezugnahme auf dieses Bundesgesetz schriftlich anzeigt.
+(3) Ein Fremder erwirbt unter den Voraussetzungen des § 10 Abs. 1 Z 2 bis 6 und 8 und Abs. 2 Z 1 und 3 bis 7 die Staatsbürgerschaft, wenn er der Behörde (§ 39) unter Bezugnahme auf dieses Bundesgesetz schriftlich anzeigt und durch unbedenkliche Urkunden oder sonstige geeignete und gleichwertige Bescheinigungsmittel nachweist, dass er Nachkomme in direkter absteigender Linie einer Person ist, die gemäß Abs. 1 oder 2 die Staatsbürgerschaft erworben hat oder erwerben hätte können, wobei die Prüfung der Erfüllung der Voraussetzungen des § 10 Abs. 1 Z 2 bis 6 und 8 und Abs. 2 Z 1 und 3 bis 7 hinsichtlich des Vorfahren entfällt.
+(4) Weiters erwirbt ein Fremder unter den Voraussetzungen des § 10 Abs. 1 Z 2 bis 6 und 8 und Abs. 2 Z 1 und 3 bis 7 die Staatsbürgerschaft, wenn er der Behörde (§ 39) unter Bezugnahme auf dieses Bundesgesetz schriftlich anzeigt und durch unbedenkliche Urkunden oder sonstige geeignete und gleichwertige Bescheinigungsmittel nachweist, dass er Nachkomme in direkter absteigender Linie
+- 1. einer Person ist, die als Staatsbürger aufgrund von Verfolgungen durch Organe der NSDAP oder der Behörden des Deutschen Reiches oder wegen ihres Eintretens für die demokratische Republik Österreich vor dem 9. Mai 1945 im Bundesgebiet oder im Ausland ums Leben gekommen ist, oder
+- 2. einer Person ist, die als Staatsangehöriger eines der Nachfolgestaaten der ehemaligen österreichisch-ungarischen Monarchie oder als Staatenloser jeweils mit Hauptwohnsitz im Bundesgebiet vor dem 9. Mai 1945 aufgrund von Verfolgungen durch Organe der NSDAP oder der Behörden des Deutschen Reiches oder wegen ihres Eintretens für die demokratische Republik Österreich im Bundesgebiet oder im Ausland ums Leben gekommen ist.
+(5) Die Abs. 3 und 4 gelten nicht, wenn der Fremde die Staatsbürgerschaft nicht mehr besitzt, weil er eine fremde Staatsangehörigkeit erworben hat (§ 27), es sei denn, der Fremde wusste zum Zeitpunkt des Erwerbs der fremden Staatsangehörigkeit nicht, dass er im Besitz der Staatsbürgerschaft ist. Die Abs. 3 und 4 gelten weiters nicht, wenn der Fremde die Staatsbürgerschaft nach §§ 32 bis 34 oder 37 verloren hat.
+(6) Als Nachkommen gemäß Abs. 3 und 4 gelten auch Wahlkinder, die als Minderjährige an Kindesstatt angenommen wurden.
+(7) Liegen die Voraussetzungen des Abs. 1, 2, 3 oder 4 vor, so hat die Behörde mit schriftlichem Bescheid festzustellen, dass der Einschreiter die Staatsbürgerschaft mit dem Tag des Einlangens der Anzeige bei der Behörde (§ 39) erworben hat.
+(8) Die Anzeige kann auch bei der gemäß § 41 Abs. 2 zuständigen Vertretungsbehörde eingebracht werden, die sie an die Behörde weiterzuleiten hat.
+(9) Die Anzeige, der Bescheid und im Verfahren beizubringende Unterlagen wie insbesondere Zeugnisse, Personenstandsurkunden und Übersetzungen sind gebührenfrei. § 19 Abs. 2 gilt.
+(10) Die Behörde kann in Verfahren nach Abs. 1 bis 4 den Nationalfonds der Republik Österreich für Opfer des Nationalsozialismus zur Beurteilung der Nachvollziehbarkeit des Vorliegens der Voraussetzungen als Sachverständigen beiziehen. Zu diesem Zweck ist der Nationalfonds ermächtigt, personenbezogene Daten einschließlich besonderer Kategorien personenbezogener Daten gemäß Art. 9 Abs. 1 DSGVO dem Einschreiter und der Behörde zu übermitteln.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR40154212","since":"2013-08-01","amended_by":"BGBl. I Nr. 136/2013"} -->
@@ -777,16 +787,16 @@ Die Anzeige ist binnen neun Monaten ab Inkrafttreten dieser Bestimmung schriftli
 Anm. 1: gemäß BGBl. II Nr. 340/2023: 5.12.2023)
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40202999","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 66","id":"NOR40243225","since":"2022-05-01","amended_by":"BGBl. I Nr. 48/2022"} -->
 
 **Vollziehung**
 § 66. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. soweit sie dem Bund zukommt, hinsichtlich
   - a) des § 10 Abs. 6 die Bundesregierung;
   - b) des § 7a Abs. 3, § 19 Abs. 3, § 27 Abs. 2 letzter Satz, § 28 Abs. 4 letzter Satz, § 29 Abs. 2 letzter Satz sowie § 53 Z 2 und 3 der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Inneres;
-  - c) der §§ 39a Abs. 5, 41 Abs. 2, 53 Z 4, 56b Abs. 1 zweiter Satz sowie § 58c Abs. 3 der Bundesminister für Europa, Integration und Äußeres im Einvernehmen mit dem Bundesminister für Inneres;
-  - d) (Anm.: aufgehoben durch BGBl. I Nr. 136/2013)
-  - e) des § 58c Abs. 4 der Bundesminister für Finanzen;
+  - c) der §§ 39a Abs. 5, 41 Abs. 2, 53 Z 4, 56b Abs. 1 zweiter Satz sowie § 58c Abs. 8 der Bundesminister für Europa, Integration und Äußeres im Einvernehmen mit dem Bundesminister für Inneres;
+(Anm.: lit d aufgehoben durch BGBl. I Nr. 136/2013)
+  - e) des § 58c Abs. 9 der Bundesminister für Finanzen;
   - f) der übrigen Bestimmungen dieses Bundesgesetzes der Bundesminister für Inneres;
 - 2. soweit die Vollziehung dem Land zukommt, die Landesregierung.
 
