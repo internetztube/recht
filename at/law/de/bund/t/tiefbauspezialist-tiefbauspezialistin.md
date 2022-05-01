@@ -13,13 +13,14 @@ language_status: "official"
 # Tiefbauspezialist/Tiefbauspezialistin-Ausbildungsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40215833","since":"2020-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40243074","since":"2022-05-01","amended_by":"BGBl. II Nr. 102/2022"} -->
 
 **Lehrberuf Tiefbauspezialist/Tiefbauspezialistin**
 § 1. (1) Der Lehrberuf Tiefbauspezialist/Tiefbauspezialistin ist als Schwerpunktlehrberuf mit einer Lehrzeit von vier Jahren und folgenden Schwerpunkten als Ausbildungsversuch eingerichtet.
 - 1. Verkehrswegebau,
 - 2. Siedlungswasserbau,
-- 3. Baumaschinenbetrieb.
+- 3. Baumaschinenbetrieb,
+- 4. Tunnelbautechnik.
 (2) In die Ausbildung im Lehrberuf Tiefbauspezialist/Tiefbauspezialistin kann bis zum Ablauf des 31. August 2026 eingetreten werden.
 (3) Der Lehrbetrieb hat neben dem Allgemeinen Teil einen Schwerpunkt zu vermitteln.
 (4) Eine Kombination mit anderen Schwerpunkten ist nicht möglich, es können aber einzelne Fertigkeiten und Kenntnisse anderer Schwerpunkte zusätzlich ausgebildet werden.
@@ -27,15 +28,15 @@ language_status: "official"
 (6) Die Schwerpunktausbildung ist jedenfalls im Lehrvertrag durch einen entsprechenden Hinweis neben der Bezeichnung des Lehrberufs zu vermerken.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40215834","since":"2020-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40243075","since":"2022-05-01","amended_by":"BGBl. II Nr. 102/2022"} -->
 
 **Arbeitsgebiet**
 § 2. Das Arbeitsgebiet des/der Tiefbauspezialisten/Tiefbauspezialistin umfasst insbesondere:
-- 1. Fachkräftebezogene Tätigkeiten in Bauunternehmen, wobei das Schaffen von bleibenden Werten durch Mitwirken bei Bauarbeiten im Verkehrswege- bzw. Siedlungswasserbau oder im Baumaschinenbetrieb der Mittelpunkt des Aufgabenfeldes ist.
+- 1. Fachkräftebezogene Tätigkeiten in Bauunternehmen, wobei das Schaffen von bleibenden Werten durch Mitwirken bei Bauarbeiten im Verkehrswege- bzw. Siedlungswasserbau, im Baumaschinenbetrieb oder Tunnelbau der Mittelpunkt des Aufgabenfeldes ist.
 - 2. Für diese Tätigkeiten werden technisch anspruchsvolle Baugeräte und moderne digitale Hilfsmittel (zB verschiedene digitale Vermessungsgeräte, BIM, EDM usw.) eingesetzt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40215835","since":"2020-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40243076","since":"2022-05-01","amended_by":"BGBl. II Nr. 102/2022"} -->
 
 **Berufsprofil**
 § 3. Durch die Berufsausbildung im Lehrbetrieb und in der Berufsschule soll der im Lehrberuf Tiefbauspezialist/Tiefbauspezialistin ausgebildete Lehrling befähigt werden, die nachfolgenden Tätigkeiten fachgerecht, selbständig und eigenverantwortlich ausführen zu können:
@@ -83,9 +84,23 @@ language_status: "official"
   - k) Prüfen und Feststellen der Fahrbereitschaft, Betriebssicherheit und Verkehrssicherheit von Baumaschinen,
   - l) Verdichten von Schüttungen und Herstellen von Böschungen mit zugehörigen Böschungssicherungen,
   - m) Ausführen der Arbeiten unter Berücksichtigung der einschlägigen Sicherheitsvorschriften, Normen und Umweltstandards.
+- 4. Tiefbauspezialist/Tiefbauspezialistin – Schwerpunkt Tunnelbautechnik:
+  - a) Umsetzen von Planvorgaben (Lage, Höhe, Material) unter Einbeziehung moderner Messtechnik in der Natur und im Vortriebsbereich,
+  - b) Berechnen des Lohn-, Geräte- und Materialeinsatzes,
+  - c) Einrichten und Absichern von Baustellen sowie Prüfen und Dokumentieren von Vorleistungen,
+  - d) Vermessen von einfachem Gelände, auch unter Tage, sowie fachgerechtes Dokumentieren der Vermessungsarbeiten,
+  - e) Herstellen von Baugruben, Künetten, Flachgründungen und Tunnelvortriebe sowie Durchführen von damit im Zusammenhang stehenden Arbeiten,
+  - f) Ausführen von konventionellen Tunnelvortriebsarbeiten nach den Kriterien der Neuen österreichischen Tunnelbaumethode (NATM) unter Beachtung der unterschiedlichen geotechnischen Rahmenbedingungen,
+  - g) Herstellen von Schalungen (zB konventionelle Schalungen, Systemschalungen) für Bauteile aus Beton und Stahlbeton,
+  - h) Bauteile Herstellen und Adaptieren von Bauteilen, Bauwerksteilen und Bauwerken (zB Spritzbetonschalen, Stützmittel, Fundamente, Entwässerungs- und Drainageanlagen, Straßen, Kanäle)
+  - i) Instandhalten und Sanieren von Beton- und Stahlbetonbauteilen,
+  - j) Herstellen von Spritzbetonproben für die Betonprüfung,
+  - k) Pflegen und Warten von Untertage-Baumaschinen,
+  - l) Prüfen und Feststellen der Fahrbereitschaft und Betriebssicherheit von Baumaschinen für den Untertageeinsatz,
+  - m) Ausführen der Arbeiten unter Berücksichtigung der einschlägigen Sicherheitsvorschriften, Normen und Umweltstandards.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40215836","since":"2020-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40243077","since":"2022-05-01","amended_by":"BGBl. II Nr. 102/2022"} -->
 
 **Berufsbild**
 § 4. (1) Für die Ausbildung im Lehrberuf Tiefbauspezialist/Tiefbauspezialistin wird folgender allgemeiner Teil festgelegt. Die angeführten Fertigkeiten und Kenntnisse sind spätestens in dem jeweils angeführten Lehrjahr beginnend derart zu vermitteln, dass der Lehrling zur Ausübung qualifizierter Tätigkeiten im Sinne des Berufsprofils befähigt wird, die insbesondere selbstständiges Planen, Durchführen, Kontrollieren und Optimieren einschließt.
@@ -248,6 +263,44 @@ language_status: "official"
 | 16. | – | – | Mitarbeiten beim Herstellen von Böschungen und zugehörigen Böschungssicherungen | Herstellen von Böschungen und zugehörigen Böschungssicherungen |
 | 17. | – | Ver- oder Entladen von Bauteilen oder Baustoffen sowie Durchführen der zugehörigen Dokumentationsarbeiten |
 | 18. | – | – | Kenntnis über den Einsatz und über die Bedienung von Hubstaplern (zB Teleskopstapler, Gabelstapler) und Hebebühnen | Führen von Hubstaplern (wie zB Teleskopstapler, Gabelstapler) oder Hebebühnen |
+- 4. Schwerpunkt Tunnelbautechnik:
+| Pos. | 1. Lehrjahr | 2. Lehrjahr | 3. Lehrjahr | 4. Lehrjahr |
+| 1. | Grundkenntnisse über Ausbildungsmöglichkeiten im Bereich Tunnelbau (zB Zentrum am Berg) |
+| 2. | Grundkenntnisse der relevanten Fachbegriffe im Tunnelbau (Deutsch und Englisch) | Kenntnis der relevanten Fachbegriffe im Tunnelbau (Deutsch und Englisch) | Anwenden der einschlägigen Fachbegriffe im Tunnelbau (Deutsch und Englisch) |
+| 3. | Kenntnis der tunnel baubezogenen ArbeitnehmerInnenschutzbestimmungen und Sicherheitsvorschriften, insbesondere Bauarbeitenkoordinationsgesetz, Bauarbeiterschutzverordnung (Abschnitt 6 Erd- und Felsarbeiten und 13 Untertagebauarbeiten) | Mitwirken bei der Umsetzung von tunelbaubezogenen ArbeitnehmerInnenschutzbestimmungen und Sicherheitsvorschriften, insbesondere Bauarbeitenkoordinationsgesetz, Bauarbeiterschutzverordnung (Abschnitt 6 Erd- und Felsarbeiten und 13 Untertagebauarbeiten |
+| 4. | Grundkenntnisse des Tunnelbaus | Kenntnis des Tunnelbaus |
+| 5. | Grundkenntnisse der gängigen Tunnelbau- verfahren und -methoden | Kenntnis der gängigen Tunnelbauverfahren und -methoden | Mitwirken bei der Entscheidung für Tunnelbauverfahren und -methoden |
+| 6. | Kenntnis der NATM (Neue Österreichische Tunnelbaumethode) sowie der wesentlichen Aspekte und Arbeitsschritte | Mitwirken bei der Festlegung der Arbeitsschritte im Zuge von einfachen Tunnelplanungen oder Ausbaufestlegungen (zB Planen der Anker oder Festlegen der Spritzbetonstärke) |
+| 7. | Kenntnis der ÖNORM B 2203-1 (Untertagebauarbeiten – Werkvertragsnorm – Teil 1: Zyklischer Vortrieb), zB Festlegen der Abschlagslänge, Wählen der Sicherungsmittel, Berechnen von unterschiedlichen Stützmittelzahlen, bauvertragliche Grundlagen |
+| 8. | Grundkenntnisse der Geologie, Petrologie und Mineralogie und zugehöriger Gefahrenpotentiale | Kenntnis der berufs spezifischen Geologie, Petrologie und Mineralogie |
+| 9. | Durchführen geologisch mineralogischer Geländekartierungen | Messen von Einfallen und Streichen, Dar stellen von Kluftsystemen und Störungen |
+| 10. | Kenntnis der mineralogischen Aspekte für Tunnelvortriebsarbeiten (zB Quarz, Asbest, Methangaszutritt) | Kartieren und Dokumentieren einer Ortsbrust sowie Identifizieren möglicher Gefahrenpotentiale |
+| 11. | Messen von Wassermengen mittels Messwehr sowie deren Dokumentation |
+| 12. | Kenntnis der gängigen Stützmittel (zB Anker, Bögen, vorauseilende Stützmittel, Stauchelemente) im konventionellen Tunnelbau | Mitwirken bei der Entscheidung, welche Stützmittel zum Einsatz kommen |
+| 13. | Mitarbeiten beim Einbauen und Prüfen von Stützmitteln in bereits gesicherten Bereichen unter Aufsicht |
+| 14. | Vermessen untertage auch unter Verwendung digitaler Vermessungsgeräte | Mitarbeiten beim Einmessen von Ausbaubögen obertage (Luftbögen) sowie beim Einmessen von Ausbaubögen untertage unter Aufsicht |
+| 15. | Mitarbeiten bei Scanneraufnahmen zur Profilkontrolle sowie beim Darstellen und Interpretieren der Ergebnisse |
+| 16. | Auswerten und Dar stellen von Messergebnissen (zB Profilkontrollen, Verformungsmessungen, Kontrollvermessungen) | Interpretieren von Ergebnissen der geo technischen Messungen untertage und Festlegen von darauf abgestimmten Sicherungsmaßnahmen |
+| 17. | Grundkenntnisse der Aufgaben und Organisation einer Rettungswehr | Kenntnis von untertägigen Flucht- und Rettungsplänen |
+| 18. | Teilnehmen an Rettungsübungen |
+| 19. | Mitarbeiten beim Konzipieren und Überprüfen von Rettungsketten für verschiedene betriebsspezifische Anwendungsfälle | Konzipieren und Überprüfen von Rettungsketten für verschiedene betriebsspezifische Anwendungsfälle |
+| 20. | Kenntnis der Spritzbetonkomponenten und ihrer Eigenschaften | Erstellen von Spritbetonrezepturen |
+| 21. | Handhaben und Instandhalten der Geräte und Werkzeuge für die Spritzbetonverarbeitung |
+| 22. | Mitarbeiten beim Herstellen von Spritzbetonproben und beim Messen der Frühfestigkeiten | Mitarbeiten beim Aufbringen von Spritzbeton |
+| 23. | Ermitteln des Erst arrungs beschleuniger verbrauchs |
+| 24. | Kenntnis der Bewetterung, Wirkungsweisen der Lüfter, der Berechnungsmethoden der Wettermenge und der Lutten | Berechnen und Messen der notwendigen Bewetterung |
+| 25. | Grundkenntnisse der Sprengtechnik sowie der Sicher heitsmaßnahmen bei Sprengarbeiten im konventionellen Tunnelbau (Sprengstoffe, Zünd- mittel, Sprengschemata) |
+| 26. | Grundkenntnisse von Erschütterungsmessungen | Grundkenntnisse der Wirkungsweisen, Wartung und Pflege von Zündmaschinen |
+| 27. | Kenntnis der baumaschinenspezifischen Vorschriften (zB Transportvorschriften, Feuerlöschanlagen, Schutzvorschriften für Fahrerhäuser, Überprüfung gemäß AM-VO (Arbeitsmittelverordnung) und Normen) |
+| 28. | Grundkenntnisse der Wirkungsweisen, Einsatzmöglichkeiten Wartung und Pflege von einfachen Untertage-Geräten (zB Bohrhämmer, Ankerprüfgerät) | Kenntnis der Wirkungsweisen, Einsatzmöglichkeiten Wartung und Pflege von einfachen Untertage-Geräten (zB Bohrhämmer, Ankerprüfgerät) |
+| 29. | Grundkenntnisse der Wirkungsweisen, Einsatzmöglichkeiten, Pflege und Wartung von Untertage- Baumaschinen (zB Bohrwagen, Spritzbetonmanipulatoren) | Kenntnis der Wirkungsweisen, Einsatzmöglichkeiten, Pflege und Wartung von Untertage- Baumaschinen (zB Bohrwagen, Spritzbetonmanipulatoren) | Pflegen und Warten von Untertage- Baumaschinen (zB tägliche Wartung laut Pflege- und Wartungsplan) |
+| 30. | Kenntnis des Erstellens von Wartungsplänen | Mitwirken beim Er stellen von Wartungsplänen |
+| 31. | Grundkenntnisse der Unterweisung für das Führen von Baumaschinen | Kenntnis der Unterweisung für das Führen von Baumaschinen | Mitwirken beim Unterweisen für das Führen von Baumaschinen |
+| 32. | Grundkenntnisse der Elektrotechnik und Elektronik für untertagerelevante Aufgabenstellungen |
+| 33. | Grundkenntnisse der Hydraulik und Pneumatik für untertagerelevante Aufgabenstellungen |
+| 34. | Prüfen und Feststellen der Fahrbereitschaft und Betriebssicherheit von Baumaschinen für den Untertageeinsatz |
+| 35. | Führen von betriebs- spezifischen Baumaschinen im Untertageeinsatz unter Beachtung der einschlägigen Sicherheitsbestimmungen |
+| 36. | Mitarbeiten bei Tunnelvortriebsarbeiten unter Aufsicht an sicheren Arbeitsstellen (zB Zentrum am Berg ZAB oder im Rahmen einer geeigneten Einrichtung) |
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40215837","since":"2020-01-01"} -->
@@ -257,29 +310,36 @@ language_status: "official"
 (2) Dem Lehrling ist vom Lehrberechtigten im Laufe des 3. bzw. 4. Lehrjahres im Rahmen der Ausbildungszeit Gelegenheit zu geben, eine Ausbildung für die im Betrieb verwendeten Hubstaplern, Teleskopstaplern, Hebebühnen oder diversen anderen Baumaschinen zu besuchen, sofern diese Ausbildung nicht von der Berufsschule oder vom Lehrbauhof vermittelt wird oder dort bzw. von einem anderen berechtigten und geeigneten Ausbildungsinstitut angeboten wird.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40215838","since":"2020-10-01"} -->
+<!-- {"label":"§ 6","id":"NOR40243089","since":"2022-05-01","amended_by":"BGBl. II Nr. 102/2022"} -->
+
+**Schwerpunkt Tunnelbautechnik**
+§ 6 (1) Dem Lehrling ist vom Lehrberechtigten/von der Lehrberechtigten im Rahmen der Ausbildungszeit Gelegenheit zu geben, eine Ausbildung in Erster Hilfe (Kurs im Ausmaß von acht Stunden) zu besuchen, sofern diese Unterweisung nicht von der Berufsschule vermittelt wird oder dort angeboten wird.
+(2) Dem Lehrling ist vom Lehrberechtigten/von der Lehrberechtigten im Laufe des 3. Lehrjahres im Rahmen der Ausbildungs- zeit Gelegenheit zu geben, einen Erste-Hilfe Grundkurs für betriebliche Ersthelfer/Ersthelferinnen (16 h, gem. § 26 ArbeitnehmerInnenschutzgesetz (ASchG), § 31 Bauarbeiterschutzverordnung (BauV) und § 40 Arbeitsstättenverordnung (AStV)) zu besuchen, sofern diese Unterweisung nicht von der Berufsschule vermittelt wird oder dort angeboten wird.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40243078","since":"2022-05-01","amended_by":"BGBl. II Nr. 102/2022"} -->
 
 **Lehrabschlussprüfung**
 **Gliederung**
-§ 6. (1) Die Lehrabschlussprüfung gliedert sich in eine theoretische und in eine praktische Prüfung.
+§ 7. (1) Die Lehrabschlussprüfung gliedert sich in eine theoretische und in eine praktische Prüfung.
 (2) Die theoretische Prüfung umfasst die Gegenstände Bautechnik, Angewandte Mathematik und Bauzeichnen.
 (3) Die theoretische Prüfung entfällt, wenn der Prüfungskandidat/die Prüfungskandidatin das Erreichen des Lehrziels der letzten Klasse der fachlichen Berufsschule oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
 (4) Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
 
-## § 7
-<!-- {"label":"§ 7","id":"NOR40215839","since":"2020-10-01"} -->
+## § 8
+<!-- {"label":"§ 8","id":"NOR40243079","since":"2022-05-01","amended_by":"BGBl. II Nr. 102/2022"} -->
 
 **Theoretische Prüfung**
 **Allgemeine Bestimmungen**
-§ 7. (1) Die theoretische Prüfung hat schriftlich zu erfolgen. Sie kann für eine größere Anzahl von Prüfungskandidaten/Prüfungskandidatinnen gemeinsam durchgeführt werden, wenn dies ohne Beeinträchtigung des Prüfungsablaufes möglich ist. Die theoretische Prüfung kann auch in rechnergestützter Form erfolgen, wobei jedoch alle wesentlichen Schritte für die Prüfungskommission nachvollziehbar sein müssen.
+§ 8. (1) Die theoretische Prüfung hat schriftlich zu erfolgen. Sie kann für eine größere Anzahl von Prüfungskandidaten/Prüfungskandidatinnen gemeinsam durchgeführt werden, wenn dies ohne Beeinträchtigung des Prüfungsablaufes möglich ist. Die theoretische Prüfung kann auch in rechnergestützter Form erfolgen, wobei jedoch alle wesentlichen Schritte für die Prüfungskommission nachvollziehbar sein müssen.
 (2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
 (3) Die Aufgaben haben nach Umfang und Niveau dem Zweck der Lehrabschlussprüfung und den Anforderungen der Berufspraxis zu entsprechen. Sie sind den Prüfungskandidaten/Prüfungskandidatinnen anlässlich der Aufgabenstellung getrennt zu erläutern.
 
-## § 8
-<!-- {"label":"§ 8","id":"NOR40215840","since":"2020-10-01"} -->
+## § 9
+<!-- {"label":"§ 9","id":"NOR40243080","since":"2022-05-01","amended_by":"BGBl. II Nr. 102/2022"} -->
 
 **Bautechnik**
-§ 8. (1) Die Prüfung hat die stichwortartige Beantwortung von Aufgaben aus sämtlichen nachstehenden Bereichen zu umfassen:
+§ 9. (1) Die Prüfung hat die stichwortartige Beantwortung von Aufgaben aus sämtlichen nachstehenden Bereichen zu umfassen:
 - 1. Arbeitsabläufe, Zusammenhänge und Zuständigkeiten bei der Herstellung eines Bauwerkes,
 - 2. Baugesetze, Baunormen, Leistungsbeschreibungen und einschlägige Richtlinien,
 - 3. Arbeitsverfahren und Arbeitsabläufe, sowie Zusammenhänge und Zuständigkeiten bei der Herstellung eines Bauwerkes,
@@ -299,11 +359,11 @@ language_status: "official"
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 90 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 105 Minuten zu beenden.
 
-## § 9
-<!-- {"label":"§ 9","id":"NOR40215841","since":"2020-10-01"} -->
+## § 10
+<!-- {"label":"§ 10","id":"NOR40243081","since":"2022-05-01","amended_by":"BGBl. II Nr. 102/2022"} -->
 
 **Angewandte Mathematik**
-§ 9. (1) Die Prüfung hat die Beantwortung von Aufgaben aus sämtlichen nachstehenden Bereichen zu umfassen:
+§ 10. (1) Die Prüfung hat die Beantwortung von Aufgaben aus sämtlichen nachstehenden Bereichen zu umfassen:
 - 1. Längen-, Flächen- und Volumsberechnung,
 - 2. Masse- und Materialbedarfsberechnung,
 - 3. Berechnung von Mörtel- und Betonrezepturen,
@@ -312,22 +372,22 @@ language_status: "official"
 (3) Die Aufgaben sind so zu stellen, dass sie in der Regel in 90 Minuten durchgeführt werden können.
 (4) Die Prüfung ist nach 105 Minuten zu beenden.
 
-## § 10
-<!-- {"label":"§ 10","id":"NOR40215842","since":"2020-10-01"} -->
+## § 11
+<!-- {"label":"§ 11","id":"NOR40243082","since":"2022-05-01","amended_by":"BGBl. II Nr. 102/2022"} -->
 
 **Bauzeichnen**
-§ 10. (1) Die Prüfung hat folgende Aufgaben zu umfassen:
+§ 11. (1) Die Prüfung hat folgende Aufgaben zu umfassen:
 - 1. Bearbeiten einer CAD-Zeichnung oder Anfertigen einer Skizze eines einfachen Bauteiles,
 - 2. Darstellung eines Ausführungsdetails in der Form einer Handskizze.
 (2) Die Aufgabe ist so zu stellen, dass sie in der Regel in 40 Minuten durchgeführt werden kann.
 (3) Die Prüfung ist nach 60 Minuten zu beenden.
 
-## § 11
-<!-- {"label":"§ 11","id":"NOR40215843","since":"2020-10-01"} -->
+## § 12
+<!-- {"label":"§ 12","id":"NOR40243083","since":"2022-05-01","amended_by":"BGBl. II Nr. 102/2022"} -->
 
 **Praktische Prüfung**
 **Prüfarbeit**
-§ 11. (1) Die Prüfung ist nach Angabe der Prüfungskommission in Form der Bearbeitung von betrieblichen Arbeitsaufträgen durchzuführen.
+§ 12. (1) Die Prüfung ist nach Angabe der Prüfungskommission in Form der Bearbeitung von betrieblichen Arbeitsaufträgen durchzuführen.
 Schwerpunkt Verkehrswegebau:
 (2) Die Prüfarbeit für den Schwerpunkt Verkehrswegebau hat sieben der folgenden Aufgabenstellungen gem. Abs. 2 Z 1 bis Z 9 unter Einschluss von Arbeitsplanung sowie Maßnahmen zur Sicherheit, zum Gesundheitsschutz bei der Arbeit, zum Umweltschutz und zur Qualitätskontrolle zu umfassen, wobei jedenfalls die Aufgabenstellungen Z 1 bis Z 5 und Z 9 enthalten sein müssen:
 - 1. Durchführen einer einfachen Aufgabe im Bereich des Baumanagements zB Planen des Personaleinsatzes oder Berechnen des Lohn-, Geräte- und Materialeinsatzes,
@@ -404,10 +464,32 @@ Schwerpunkt Baumaschinenbetrieb:
 - 7. Ver- oder Entladen von Bauteilen oder Baustoffen mittels Hubstapler, Teleskopstapler oder Hebebühne.
 - 8. Durchführen einer Aufgabe im Bereich der Baudokumentation zB Führen eines Bautageberichts inklusive Beweissicherung oder Durchführen einer einfachen Baudokumentation mittels elektronischem Datenmanagement – EDM.
 (7) Die Prüfungskommission hat unter Bedachtnahme auf den Zweck der Lehrabschlussprüfung, die Anforderungen der Berufspraxis und des Schwerpunkts Baumaschinenbetrieb jedem Prüfungskandidaten/jeder Prüfungskandidatin Aufgaben zu stellen, die in der Regel in zehn Stunden ausgeführt werden können. Hierbei ist den Aufgabenstellungen gemäß Abs. 6 Z 2 bis Z 3 und Z 7 eine Dauer von fünf Stunden zugrunde zu legen.
-(8) Die Ausführung der Aufgaben ist händisch oder rechnergestützt zu dokumentieren. Die Prüfungskommission kann dem Prüfungskandidaten/der Prüfungskandidatin anlässlich der Aufgabenstellung entsprechende Unterlagen zur Verfügung stellen.
-(9) Die Prüfungskommission hat unter Bedachtnahme auf den Zweck der Lehrabschlussprüfung, die Anforderungen der Berufspraxis und der Schwerpunktausbildung jedem Prüfungskandidaten/jeder Prüfungskandidatin Aufgaben zu stellen, die in der Regel in zehn Stunden ausgeführt werden können.
-(10) Die Prüfung ist nach zwölf Stunden zu beenden.
-(11) Für die Bewertung sind folgende Kriterien maßgebend:
+Schwerpunkt Tunnelbautechnik:
+(8) Die Prüfarbeit für den Schwerpunkt Tunnelbautechnik hat sechs Aufgaben der folgenden Aufgabenstellungen gem. Abs. 8 Z 1 bis Z 8 unter Einschluss von Arbeitsplanung sowie Maßnahmen zur Sicherheit, zum Gesundheitsschutz bei der Arbeit, zum Umweltschutz und zur Qualitätskontrolle zu umfassen, wobei die Aufgabenstellungen Z 1 bis Z 2 und Z 7 sowie zwei Aufgabenstellungen der Z 3 bis Z 6 enthalten sein müssen:
+- 1. Durchführen einer einfachen Aufgabe im Bereich des Baumanagements zB Planen des Personal-einsatzes oder Berechnen des Lohn-, Geräte- und Materialeinsatzes,
+- 2. Vermessen von einfachem Gelände (zB unter Tage) und fachgerechtes Dokumentieren der Vermessungsarbeiten,
+- 3. Herstellen, Sichern und Pölzen einer Baugrube oder Künette mithilfe von Baumaschinen inklusive:
+  - a) Lesen von Plänen und Skizzen und Umsetzen der erfassten Informationen,
+  - b) Feststellen des Materialbedarfs,
+  - c) Messen, Abstecken und Anlegen auch mit digitalen Vermessungsgeräten.
+- 4. Durchführen von Arbeiten zur Sicherung eines Abschlages mithilfe von Baumaschinen für den Untertageeinsatz inklusive:
+  - a) Lesen von Plänen und Skizzen und Umsetzen der erfassten Informationen,
+  - b) Feststellen des Materialbedarfs,
+  - c) Messen, Abstecken und Anlegen auch mit digitalen Vermessungsgeräten.
+- 5. Durchführen eines Schuttervorganges mithilfe von Baumaschinen für den Untertageeinsatz inklusive:
+  - a) Messen und Überprüfen der Bewetterung inkl. Dokumentieren,
+  - b) Feststellen des Gerätebedarfs und Überprüfen der Sicherheitseinrichtungen sowie Dokumentieren,
+  - c) Konzipieren oder Überprüfen einer Rettungskette.
+- 6. Geologisches Dokumentieren einer Ortsbrust inklusive:
+  - a) Kartieren und Dokumentieren einer Ortsbrust sowie Identifizieren möglicher Gefahrenpotentiale,
+  - b) Interpretieren vorliegender geotechnischen Aufnahmen,
+  - c) Erstellen einer darauf abgestimmten Ausbaufestlegung mit Abschlagslänge und Sicherungsmaßnahmen.
+- 7. Durchführen einer Aufgabe im Bereich der Baudokumentation zB Führen eines Bautagesberichtes, Erstellen eines Bautagesberichtes oder Erstellen eines Vortriebsdiagrammes mithilfe elektronischen Datenmanagements (EDM).
+(9) Die Prüfungskommission hat unter Bedachtnahme auf den Zweck der Lehrabschlussprüfung, die Anforderungen der Berufspraxis und des Schwerpunkts Tunnelbautechnik jedem Prüfungskandidaten/jeder Prüfungskandidatin Aufgaben zu stellen, die in der Regel in zehn Stunden ausgeführt werden können. Hierbei ist den zwei gewählten Aufgabenstellungen gemäß Abs. 2 Z 3 bis Z 6 eine Dauer von acht Stunden zugrunde zu legen.
+(10) Die Ausführung der Aufgaben ist händisch oder rechnergestützt zu dokumentieren. Die Prüfungskommission kann dem Prüfungskandidaten/der Prüfungskandidatin anlässlich der Aufgabenstellung entsprechende Unterlagen zur Verfügung stellen.
+(11) Die Prüfungskommission hat unter Bedachtnahme auf den Zweck der Lehrabschlussprüfung, die Anforderungen der Berufspraxis und der Schwerpunktausbildung jedem Prüfungskandidaten/jeder Prüfungskandidatin Aufgaben zu stellen, die in der Regel in zehn Stunden ausgeführt werden können.
+(12) Die Prüfung ist nach zwölf Stunden zu beenden.
+(13) Für die Bewertung sind folgende Kriterien maßgebend:
 - 1. Genauigkeit, Ebenheit und Sauberkeit,
 - 2. fachgerechte Arbeitsweise,
 - 3. Funktionalität und Wirtschaftlichkeit der Umsetzung,
@@ -418,27 +500,27 @@ Im Schwerpunkt Baumaschinenbetrieb sind außerdem folgende Kriterien maßgebend:
 - 2. Überprüfen und Feststellen der Fahrbereitschaft, Betriebssicherheit und Verkehrssicherheit der Baumaschine,
 - 3. Beachten der einschlägigen kraftfahrrechtlichen und verkehrsrechtlichen Bestimmungen.
 
-## § 12
-<!-- {"label":"§ 12","id":"NOR40215844","since":"2020-10-01"} -->
+## § 13
+<!-- {"label":"§ 13","id":"NOR40243084","since":"2022-05-01","amended_by":"BGBl. II Nr. 102/2022"} -->
 
 **Fachgespräch**
-§ 12. (1) Das Fachgespräch ist vor der gesamten Prüfungskommission abzulegen.
+§ 13. (1) Das Fachgespräch ist vor der gesamten Prüfungskommission abzulegen.
 (2) Das Fachgespräch hat sich aus der praktischen Tätigkeit heraus zu entwickeln. Hierbei ist unter Verwendung von Fachausdrücken das praktische Wissen des Prüfungskandidaten/der Prüfungskandidatin festzustellen. Im Fachgespräch soll der Prüfungskandidat/die Prüfungskandidatin zeigen, dass er/sie fachbezogene Probleme und deren Lösungen darstellen, die für einen Auftrag relevanten fachlichen Hintergründe aufzeigen und die Vorgehensweise bei der Ausführung eines Auftrags begründen kann.
 (3) Die Themenstellung hat dem Zweck der Lehrabschlussprüfung, den Anforderungen der Berufspraxis und der Schwerpunktausbildung zu entsprechen. Hierbei können Prüfstücke, Materialproben, Demonstrationsobjekte, Apparate, Geräte, Werkzeuge oder Schautafeln herangezogen werden. Fragen über die fachgerechte Entsorgung sowie über einschlägige Sicherheitsvorschriften, Schutzmaßnahmen und Unfallverhütung sind mit einzubeziehen. Die Prüfung ist in Form eines möglichst lebendigen Gesprächs mit Gesprächsvorgabe durch Schilderung von Situationen oder Problemen durchzuführen.
 (4) Das Fachgespräch soll für jeden Prüfungskandisdaten/jede Prüfungskandidatin 15 Minuten dauern. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung des Prüfungskandidaten/der Prüfungskandidatin nicht möglich ist.
 
-## § 13
-<!-- {"label":"§ 13","id":"NOR40215845","since":"2020-10-01"} -->
+## § 14
+<!-- {"label":"§ 14","id":"NOR40243085","since":"2022-05-01","amended_by":"BGBl. II Nr. 102/2022"} -->
 
 **Wiederholungsprüfung**
-§ 13. (1) Die Lehrabschlussprüfung kann wiederholt werden.
+§ 14. (1) Die Lehrabschlussprüfung kann wiederholt werden.
 (2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungsgegenstände zu prüfen.
 
-## § 14
-<!-- {"label":"§ 14","id":"NOR40215846","since":"2020-10-01"} -->
+## § 15
+<!-- {"label":"§ 15","id":"NOR40243086","since":"2022-05-01","amended_by":"BGBl. II Nr. 102/2022"} -->
 
 **Ablegung der Teilprüfung über den Fachbereich der Berufsreifeprüfung anlässlich der Lehrabschlussprüfung**
-§ 14. (1) Gemäß § 4 Abs. 3 des Bundesgesetzes über die Berufsreifeprüfung, BGBl. I Nr. 68/1997, in der geltenden Fassung, in Verbindung mit § 22a Abs. 1 des Berufsausbildungsgesetzes kann anlässlich der erfolgreichen Ablegung der Lehrabschlussprüfung für einen Lehrberuf mit vierjähriger Ausbildungszeit zur Teilprüfung über den Fachbereich der Berufsreifeprüfung angetreten werden.
+§ 15. (1) Gemäß § 4 Abs. 3 des Bundesgesetzes über die Berufsreifeprüfung, BGBl. I Nr. 68/1997, in der geltenden Fassung, in Verbindung mit § 22a Abs. 1 des Berufsausbildungsgesetzes kann anlässlich der erfolgreichen Ablegung der Lehrabschlussprüfung für einen Lehrberuf mit vierjähriger Ausbildungszeit zur Teilprüfung über den Fachbereich der Berufsreifeprüfung angetreten werden.
 (2) Die Teilprüfung über den Fachbereich der Berufsreifeprüfung besteht gemäß § 3 Abs. 1 Z 4 des Bundesgesetzes über die Berufsreifeprüfung aus einer schriftlichen Klausurarbeit und einer mündlichen Prüfung. Sie ist mit einer Note zu beurteilen.
 (3) Die Klausurarbeit ist fünfstündig. Das Thema muss aus dem Berufsfeld, einschließlich des fachlichen Umfelds, des Prüfungskandidaten/der Prüfungskandidatin stammen.
 (4) Die mündliche Prüfung ist in Form einer Auseinandersetzung mit der Klausurarbeit unter Einschluss des fachlichen Umfelds auf höherem Niveau durchzuführen. Sie hat vor der gesamten Prüfungskommission stattzufinden.
@@ -448,15 +530,16 @@ Im Schwerpunkt Baumaschinenbetrieb sind außerdem folgende Kriterien maßgebend:
 (8) Die Beurteilung der Prüfung gemäß Abs. 2 erfolgt durch die Prüfer/innen im Einvernehmen mit dem/der Vorsitzenden. Im Zweifel gibt die Stimme des/der Vorsitzenden den Ausschlag.
 (9) Die Prüfung gemäß Abs. 2 kann anlässlich der Lehrabschlussprüfung nicht wiederholt werden. Bei Nichtbestehen erfolgt die Zulassung zur Berufsreifeprüfung nach den Bestimmungen des Bundesgesetzes über die Berufsreifeprüfung.
 
-## § 15
-<!-- {"label":"§ 15","id":"NOR40215847","since":"2020-10-01"} -->
+## § 16
+<!-- {"label":"§ 16","id":"NOR40243087","since":"2022-05-01"} -->
 
 **Evaluierung**
-§ 15. Die Zweckmäßigkeit der Ausbildung im Lehrberuf Tiefbauspezialist/ Tiefbauspezialistin ist mit wissenschaftlicher Begleitung zu evaluieren. Der Bundes-Berufsausbildungsbeirat hat bis zum 31. Dezember 2025 ein Gutachten (Befund, Motivenbericht und Schlussfolgerungen) über die Überführung in die Regelausbildung an die Bundesministerin für Digitalisierung und Wirtschaftsstandort zu erstatten.
+§ 16. Die Zweckmäßigkeit der Ausbildung im Lehrberuf Tiefbauspezialist/ Tiefbauspezialistin ist mit wissenschaftlicher Begleitung zu evaluieren. Der Bundes-Berufsausbildungsbeirat hat bis zum 31. Dezember 2025 ein Gutachten (Befund, Motivenbericht und Schlussfolgerungen) über die Überführung in die Regelausbildung an die Bundesministerin für Digitalisierung und Wirtschaftsstandort zu erstatten.
 
-## § 16
-<!-- {"label":"§ 16","id":"NOR40215848","since":"2020-01-01"} -->
+## § 17
+<!-- {"label":"§ 17","id":"NOR40243088","since":"2022-05-01","amended_by":"BGBl. II Nr. 102/2022"} -->
 
 **Inkrafttreten und Schlussbestimmungen**
-§ 16. (1) Die Bestimmungen der §§ 1 bis 5 und 16 betreffend die Ausbildungsordnung für den Lehrberuf Tiefbauspezialist/Tiefbauspezialistin treten mit 1. Januar 2020 in Kraft.
+§ 17. (1) Die Bestimmungen der §§ 1 bis 5 und 16 betreffend die Ausbildungsordnung für den Lehrberuf Tiefbauspezialist/Tiefbauspezialistin treten mit 1. Januar 2020 in Kraft.
 (2) Die Bestimmungen der §§ 6 bis 15 betreffend die Lehrabschlussprüfung und der Ablegung der Teilprüfung über den Fachbereich der Berufsreifeprüfung anlässlich der Lehrabschlussprüfung für den Lehrberuf Tiefbauspezialist/Tiefbauspezialistin treten mit 1. Oktober 2020 in Kraft.
+(3) Die §§ 1 bis 4 und 6 bis 17 in der in der Fassung der Verordnung BGBl. II Nr. 102/2022 treten mit 1. Mai 2022 in Kraft.
