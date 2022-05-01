@@ -53,10 +53,11 @@ Gegen die in erster Instanz von den Landesgerichten, sowie von den Handelsgerich
 (Anm.: Abs. 2 bis Abs. 4 aufgehoben durch § 6 Abs. 1 BGBl. Nr. 422/1921 iVm § 74 BGBl. Nr. 376/1921)
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12020782","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
+<!-- {"label":"§ 7","id":"NOR40243717","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 § 7. (1) Bei den Landes- und Handelsgerichten wird die Gerichtsbarkeit in bürgerlichen Rechtssachen, sofern nicht andere Vorschriften Abweichendes anordnen, in erster und in zweiter Instanz durch Senate ausgeübt, die aus einem Vorsitzenden und zwei Mitgliedern bestehen.
-(2) Soweit die Senate der selbständigen Handelsgerichte und die Senate der Landesgerichte in Handelssachen (Handelssenate) über bürgerliche Rechtsstreitigkeiten in erster Instanz und über Berufungen gegen die in Ausübung der Gerichtsbarkeit in Handelssachen gefällten Urteile der Bezirksgerichte nach den Vorschriften der §§ 480 bis 500 ZPO in zweiter Instanz entscheiden, wird die Stelle eines Mitglieds durch einen fachmännischen Laienrichter aus dem Handelsstand versehen. In allen anderen Fällen sind die Senate der Landes- und Handelsgerichte mit Richtern besetzt.
+(2) Soweit die Senate der selbständigen Handelsgerichte und die Senate der Landesgerichte in Handelssachen (Handelssenate) über bürgerliche Rechtsstreitigkeiten in erster Instanz und über Berufungen gegen die in Ausübung der Gerichtsbarkeit in Handelssachen gefällten Urteile der Bezirksgerichte nach den Vorschriften der §§ 480 bis 500 ZPO in zweiter Instanz entscheiden, wird die Stelle eines Mitglieds durch einen fachkundigen Laienrichter aus dem Handelsstand versehen. In allen anderen Fällen sind die Senate der Landes- und Handelsgerichte mit Richtern besetzt.
+(3) Fachkundige Laienrichter sind in Ausübung ihres Amtes unabhängig; sie haben hiebei die mit dem Richteramt verbundenen Befugnisse im vollen Umfang.
 
 ## § 7a
 <!-- {"label":"§ 7a","id":"NOR40106049","since":"2009-07-01","amended_by":"BGBl. I Nr. 52/2009"} -->
@@ -67,11 +68,11 @@ Gegen die in erster Instanz von den Landesgerichten, sowie von den Handelsgerich
 (4) Besondere Vorschriften, die die Entscheidung des Gerichtshofs erster Instanz durch den Senat vorsehen, bleiben durch die in den Abs. 1 und 2 getroffene Regelung unberührt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR12020784","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
+<!-- {"label":"§ 8","id":"NOR40243718","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **§. 8.**
 (1) Bei den Oberlandesgerichten wird die Gerichtsbarkeit in bürgerlichen Rechtssachen, sofern nicht durch die Vorschriften über die innere Einrichtung und die Geschäftsordnung der Gerichte etwas anderes angeordnet ist, in Senaten von drei Richtern ausgeübt, von denen einer den Vorsitz führt.
-(2) Soweit die Oberlandesgerichte über Berufungen gegen die in Ausübung der Gerichtsbarkeit in Handelsrechtssachen gefällten Urteile der Landes- und Handelsgerichte nach den Vorschriften der §§ 480 bis 500 Z P. O. entscheiden, wird die Stelle eines Mitgliedes des Berufungssenates durch einen fachmännischen Laienrichter aus dem Handelsstande versehen.
+(2) Soweit die Oberlandesgerichte über Berufungen gegen die in Ausübung der Gerichtsbarkeit in Handelsrechtssachen gefällten Urteile der Landes- und Handelsgerichte nach den Vorschriften der §§ 480 bis 500 Z P. O. entscheiden, wird die Stelle eines Mitgliedes des Berufungssenates durch einen fachkundigen Laienrichter aus dem Handelsstande versehen. § 7 Abs. 3 ist anzuwenden.
 (3) In welcher Art die Gerichtsbarkeit in bürgerlichen Rechtssachen bei dem Obersten Gerichtshofe auszuüben ist, wird durch ein besonderes Statut bestimmt.
 
 ## § 8a
@@ -88,11 +89,11 @@ Gegen die in erster Instanz von den Landesgerichten, sowie von den Handelsgerich
 (2) Zu Verhandlungen von längerer Dauer können vom Vorsitzenden Ergänzungsrichter zugezogen werden, welche an der Verhandlung theilnehmen und im Falle der Verhinderung eines Mitgliedes des Senates einzutreten haben.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12020786","since":"1898-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40243719","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **§. 10.**
 (1) Der Vorsitzende leitet die Abstimmung, sowie die der Abstimmung etwa vorausgehende Berathung.
-(2) Der Berichterstatter, wenn ein solcher bestellt ist, gibt seine Stimme zuerst, der Vorsitzende, welcher sich an der Abstimmung gleich jedem anderen Senatsmitgliede zu betheiligen hat, gibt die seine zuletzt ab. Außerdem stimmen die dem Dienstrange nach älteren Richter vor den jüngeren. Der fachmännische Laienrichter hat seine Stimme unmittelbar nach dem Berichterstatter, und wenn kein solcher bestellt ist, vor den übrigen Senatsmitgliedern abzugeben.
+(2) Der Berichterstatter, wenn ein solcher bestellt ist, gibt seine Stimme zuerst, der Vorsitzende, welcher sich an der Abstimmung gleich jedem anderen Senatsmitgliede zu betheiligen hat, gibt die seine zuletzt ab. Außerdem stimmen die dem Dienstrange nach älteren Richter vor den jüngeren. Der fachkundige Laienrichter hat seine Stimme unmittelbar nach dem Berichterstatter, und wenn kein solcher bestellt ist, vor den übrigen Senatsmitgliedern abzugeben.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12020787","since":"1898-01-01"} -->
@@ -122,37 +123,57 @@ Gegen die in erster Instanz von den Landesgerichten, sowie von den Handelsgerich
 Die Aufzeichnungen über die Berathung und Abstimmung des Gerichtes sind in ein besonderes Protokoll aufzunehmen. Dessen Führung wird durch die über die innere Einrichtung und Geschäftsordnung der Gerichte erlassenen Vorschriften geregelt.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12020791","since":"1898-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40243720","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
-**Schriftführer.**
-**§. 15.**
-Die zur Führung der Protokolle bei Verhandlungen und anderen gerichtlichen Amtshandlungen verwendeten Personen müssen hiezu beeidigt sein.
+**Fachkundige Laienrichter in Handelssachen**
+§ 15. (1) Das Amt eines fachkundigen Laienrichters in Handelssachen ist ein Ehrenamt. Fachkundige Laienrichter führen während der Dauer ihrer Verwendung die Bezeichnung „Kommerzialrat/Kommerzialrätin“. Sie haben nur bei Amtshandlungen, die der Senat außerhalb des Gerichtsgebäudes vornimmt, Anspruch auf Vergütung in gleicher Art wie die Berufsrichter des Gerichtshofs, dem sie angehören.
+(2) Für jeden Gerichtshof, der in Ausübung der Gerichtsbarkeit in Handelssachen tätig ist, sind fachkundige Laienrichter in ausreichender Anzahl nach Einholung von Vorschlägen der zuständigen Wirtschaftskammer und des Personalsenats des betreffenden Gerichtshofs von der Bundesministerin für Justiz im Einvernehmen mit der Bundesministerin für Digitalisierung und Wirtschaftsstandort zu bestellen. Zu fachkundigen Laienrichtern bei den Gerichtshöfen zweiter Instanz sind tunlichst solche Personen zu bestellen, die schon durch längere Zeit bei den Gerichtshöfen erster Instanz als Laienrichter zufriedenstellend tätig waren.
+(3) Ein fachkundiger Laienrichter wird für eine Amtszeit von fünf Jahren bestellt; seine Wiederbestellung ist zulässig. Hat ein fachkundiger Laienrichter an einer Tagsatzung zur mündlichen Streitverhandlung teilgenommen, in der auch Beweise aufgenommen worden sind, so verlängert sich seine Amtszeit für dieses Verfahren bis zu dessen Erledigung in dieser Instanz.
+(4) Die zu fachkundigen Laienrichtern bestellten Personen haben vor ihrer ersten Verwendung als Beisitzer dem Präsidenten des Gerichtshofs, für den sie bestellt worden sind, folgendes Gelöbnis zu leisten:
+„Ich gelobe, die in der Republik Österreich geltende Rechtsordnung unverbrüchlich zu beachten, die Pflichten meines Amtes gewissenhaft, uneigennützig, unparteiisch und ohne Unterschied der Person zu erfüllen und das Amtsgeheimnis zu wahren.“
+Bei Wiederernennung genügt die Verweisung auf das bereits geleistete Gelöbnis. Ein fachkundiger Laienrichter darf sein Amt erst nach Leistung des Gelöbnisses ausüben.
+(5) Die Bestimmungen über die Ausgeschlossenheit und Befangenheit von Richtern (§§ 19 ff; § 22 GOG) gelten auch für fachkundige Laienrichter.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12160151","since":"1949-02-01"} -->
+<!-- {"label":"§ 16","id":"NOR40243721","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
-**III. Abschnitt**
-**Schluß- und Übergangsbestimmungen.**
-**(Anm.: aus BGBl. Nr. 20/1949, zu RGBl. Nr. 111/1895)**
-§ 16. (1) Die wegen Rechtsverletzungen nach den Bestimmungen des Gesetzes vom 12. Juli 1872, R. G. Bl. Nr. 112, bereits anhängigen Verfahren sind nach seinen Vorschriften zu Ende zu führen.
-(2) Auf Rechtsverletzungen nach den Bestimmungen des Gesetzes vom 12. Juli 1872, R. G. Bl. Nr. 112, die vor dem Wirksamkeitsbeginn dieses Gesetzes begangen wurden, wegen deren aber ein Verfahren noch nicht anhängig ist, finden die Bestimmungen dieses Bundesgesetzes Anwendung.
-(3) An Stelle der in anderen Gesetzen enthaltenen Hinweise auf das Gesetz vom 12. Juli 1872, R. G. Bl. Nr. 112, treten die entsprechenden Bestimmungen dieses Bundesgesetzes.
+§ 16. (1) Zum fachkundigen Laienrichter in Handelssachen können nur Personen bestellt werden, die
+- 1. das 24. Lebensjahr vollendet und das 65. Lebensjahr noch nicht vollendet haben und die die Voraussetzungen für das Wahlrecht zum Nationalrat erfüllen,
+- 2. zur Übernahme des Amtes bereit sind,
+- 3. infolge ihres Berufes über eine genaue Kenntnis des geschäftlichen Verkehrs und der für diesen geltenden Gesetze und Gewohnheiten verfügen und
+- 4. von der zuständigen Wirtschaftskammer und dem Personalsenat des betreffenden Gerichtshofs vorgeschlagen werden.
+(2) Als fachkundige Laienrichter in Handelssachen können vorgeschlagen werden
+  - a) im Firmenbuch eingetragene Einzelunternehmer,
+  - b) sonstige Unternehmer im Sinne des § 1 UGB,
+  - c) unbeschränkt haftende Gesellschafter einer im Firmenbuch eingetragenen Personengesellschaft,
+  - d) Mitglieder des vertretungsbefugten Organs einer im Firmenbuch eingetragenen juristischen Person,
+  - e) Personen, die seit mehreren Jahren in leitender Stellung in einem Unternehmen tätig sind .
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12020793","since":"1898-01-01"} -->
+<!-- {"label":"§ 17","id":"NOR40243722","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
-**Vollstreckungsorgane.**
-**§. 17.**
-(1) Zur Vornahme von Executionshandlungen können bei einzelnen Gerichten nach Maßgabe des Bedarfes besondere Vollstreckungsbeamte bestellt werden.
-(2) Bei den Gerichten, für welche solche Vollstreckungsbeamte nicht bestellt sind, erfolgt die Vornahme der den Vollstreckungsorganen zugewiesenen Executionshandlungen durch Gerichtsdiener oder andere durch das Gesetz hiezu berufene Organe.
+§ 17. (1) Das Amt als fachkundiger Laienrichter in Handelssachen endet
+- 1. mit Ablauf der Amtszeit (§ 15 Abs. 3),
+- 2. durch Amtsenthebung oder
+- 3. durch Tod.
+(2) Ein fachkundiger Laienrichter ist seines Amtes zu entheben, wenn er
+- 1. eine der gesetzlichen Bestellungsvoraussetzungen verliert,
+- 2. auf Grund seiner gesundheitlichen Verfassung seine richterlichen Aufgaben nicht mehr erfüllen kann,
+- 3. ohne genügende Entschuldigung die Pflichten seines Amtes wiederholt vernachlässigt,
+- 4. ein Verhalten setzt, das dem Ansehen des Amtes eines fachkundigen Laienrichters zuwiderläuft oder
+- 5. selbst um seine Amtsenthebung ersucht.
+(3) Der Verlust der Unternehmereigenschaft, die Löschung der Firma, das Ausscheiden aus dem Unternehmen, in welchem der Laienrichter zur Zeit seiner Bestellung beschäftigt war, sowie das Überschreiten der in § 16 Abs. 1 Z 1 festgelegten Altersgrenze ziehen einen Verlust des Amtes nicht nach sich.
+(4) Über die Enthebung nach Abs. 2 Z 1 bis 3 und 6 hat das Gericht, das im Sinne des § 90 RStDG, BGBl. Nr. 305/1961, Dienstgericht wäre, in dem nach § 93 Abs. 1 RStDG vorgesehenen Verfahren, und über die Enthebung nach Abs. 2 Z 4 das Gericht, das im Sinne des § 111 RStDG Disziplinargericht wäre, in dem nach §§ 112 bis 120, 122 bis 149, 151, 152 lit. a, 153, 154, 155 Abs. 1, 157, 161 bis 165 RStDG vorgesehenen Verfahren mit der Maßgabe zu entscheiden, dass außer der Enthebung keine Strafe verhängt werden darf.
+(5) Über die Enthebung nach Abs. 2 Z 5 hat der Präsident desjenigen Gerichtshofs zu entscheiden, für den der fachkundige Laienrichter bestellt worden ist.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR12020794","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
+<!-- {"label":"§ 18","id":"NOR40243723","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
-**§. 18.**
-(1) Zu Vorstehern und leitenden Beamten der Gerichtskanzlei, sowie zu Vollstreckungsbeamten können nur solche Personen bestellt werden, welche die Mittelschulstudien zurückgelegt und den Besitz der für ihre amtliche Thätigkeit erforderlichen besonderen Kenntnisse durch eine mit gutem Erfolge abgelegte Prüfung nachgewiesen haben. Die Vorschriften über die Gegenstände und die Einrichtung dieser Prüfung, sowie über die Zusammensetzung der Prüfungscommission sind im Verordnungswege zu erlassen. Diese Prüfung hat sich auch auf die zur Erfüllung des Amtes nothwendigen Rechtskenntnisse zu erstrecken.
-(2) Vollstreckungsbeamte haben eine Caution im Betrage ihres einjährigen Gehaltes nach den für Dienstcautionen bestehenden Vorschriften zu leisten.
-(3) Der Justizminister kann von dem Erordernisse (Anm.: richtig: Erfordernisse) der Zurücklegung der Mittelschulstudien aus wichtigen Gründen im einzelnen Falle Nachsicht erteilen.
+§ 18. (1) Wenn die Stelle eines fachkundigen Laienrichters in Handelssachen zur Besetzung gelangen soll, hat der Präsident des Gerichtshofs die zuständige Wirtschaftskammer zur Erstattung eines Vorschlags aufzufordern. Sind mehrere Stellen zu besetzen, so hat die Aufforderung die Anzahl der zu besetzenden Stellen zu enthalten.
+(2) Zuständige Wirtschaftskammer ist für die Gerichtshöfe erster Instanz diejenige Landeskammer, in deren Wirkungsbereich der Sprengel des jeweiligen Gerichtshofs fällt. Für die Gerichtshöfe zweiter Instanz sind diejenigen Landeskammern abwechselnd zuständig, in deren Wirkungsbereiche die Sprengel der jeweiligen Gerichtshöfe fallen.
+(3) Die zuständige Wirtschaftskammer hat für jede Stelle drei Personen vorzuschlagen. Bei Vorschlägen, die für mehrere Stellen erstattet werden, muss die Anzahl der vorgeschlagenen Personen die Anzahl der zu besetzenden Stellen wenigstens um die Hälfte übersteigen; ein Bruchteil ist hiebei als Ganzes in Anschlag zu bringen.
+(4) Wenn ein fachkundiger Laienrichter in Handelssachen, der infolge Ablaufs seiner Amtszeit auszuscheiden hat, bereit ist, dieses Amt für weitere fünf Jahre zu übernehmen, und zugleich nach dem Beschluss des Personalsenats des Gerichtshofs dessen Wiederbestellung in Aussicht zu nehmen wäre, sowie die Bestellungsvoraussetzungen (§ 16) nach wie vor gegeben sind, hat der Präsident des Gerichtshofs der zuständigen Wirtschaftskammer bei der Aufforderung zur Erstattung des Vorschlags mitzuteilen, dass es ihr freistehe, die Wiederbestellung des ausscheidenden Laienrichters zu beantragen oder einen Vorschlag zur Neubesetzung der Stelle zu erstatten. Nur im letzteren Falle hat der Vorschlag die in Abs. 3 bestimmte Zahl von Personen zu umfassen.
+(5) Nach Einlangen der Vorschläge der zuständigen Wirtschaftskammer hat der Personalsenat des Gerichtshofs ein Gutachten abzugeben.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR12020795","since":"1898-01-01"} -->
@@ -804,10 +825,16 @@ Besitzstörungsklagen (§. 49, Z 4 (Anm.: richtig: § 49 Abs. 2 Z 4)) können, s
 § 92a. Streitigkeiten über den Ersatz des Schadens, der aus der Tötung oder Verletzung einer oder mehrerer Personen, aus einer Freiheitsberaubung oder aus der Beschädigung einer körperlichen Sache entstanden ist, können auch bei dem Gericht angebracht werden, in dessen Sprengel das den Schaden verursachende Verhalten gesetzt worden ist.
 
 ## § 92b
-<!-- {"label":"§ 92b","id":"NOR12020881","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 92b","id":"NOR40243728","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
+
+**Streitigkeiten wegen Verletzung eines Persönlichkeitsrechts in einem elektronischen Kommunikationsnetz**
+§ 92b. Streitigkeiten wegen Verletzung eines Persönlichkeitsrechts in einem elektronischen Kommunikationsnetz können auch bei dem Gericht angebracht werden, in dessen Sprengel das schädigende Ereignis eingetreten ist oder einzutreten droht.
+
+## § 92c
+<!-- {"label":"§ 92c","id":"NOR40243724","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **Streitigkeiten aus dem Gesellschaftsverhältnis**
-§ 92b. Die im § 51 Abs. 1 Z 6 genannten Streitigkeiten, mit Ausnahme von Klagen gegen Dritte, können bei dem Gericht des Ortes angebracht werden, in dem die Gesellschaft ihren Sitz hat.
+§ 92c. Die im § 51 Abs. 1 Z 6 genannten Streitigkeiten, mit Ausnahme von Klagen gegen Dritte, können bei dem Gericht des Ortes angebracht werden, in dem die Gesellschaft ihren Sitz hat.
 
 ## § 93
 <!-- {"label":"§ 93","id":"NOR12020882","since":"1914-07-01","amended_by":"RGBl. Nr. 118/1914"} -->
@@ -875,6 +902,12 @@ Besitzstörungsklagen (§. 49, Z 4 (Anm.: richtig: § 49 Abs. 2 Z 4)) können, s
 
 **Klagen aus CMR**
 § 101. Für Rechtstreitigkeiten aus einer Beförderung, die dem Übereinkommen vom 19. Mai 1956 über den Beförderungsvertrag im Internationalen Straßengüterverkehr (CMR) unterliegt, ist auch das Gericht zuständig, in dessen Sprengel der Ort der Übernahme des Gutes oder der für die Ablieferung des Gutes vorgesehene Ort liegt.
+
+## § 101a
+<!-- {"label":"§ 101a","id":"NOR40243729","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
+
+**Klagen nach der Fluggastrechte-Verordnung**
+§ 101a. Für Klagen über Ansprüche nach der Verordnung (EG) Nr. 261/2004 über eine gemeinsame Regelung für Ausgleichs- und Unterstützungsleistungen für Fluggäste im Fall der Nichtbeförderung und bei Annullierung oder großer Verspätung von Flügen und zur Aufhebung der Verordnung (EWG) Nr. 295/91 (Fluggastrechte-Verordnung), ABl. Nr. L 046 vom 17.02.2004 S. 1, in der Fassung der Berichtigung ABl. Nr. L 119 vom 07.05.2019 S. 202 ist, wenn der Abflugs- oder Ankunftsort in Österreich liegt, auch das Gericht zuständig, in dessen Sprengel der Abflugs- oder Ankunftsort liegt.
 
 ## § 102
 <!-- {"label":"§ 102","id":"NOR12020891","since":"1898-01-01"} -->
@@ -954,9 +987,9 @@ Die Vereinbarung muß urkundlich nachgewiesen werden; eine sonstige Voraussetzun
 § 109a. Zur Behandlung eines aus dem Ausland einlangenden Antrags auf Rückführung eines Kindes im Sinn des Übereinkommens vom 25. Oktober 1980, BGBl. Nr. 512/1988, über die zivilrechtlichen Aspekte internationaler Kindesentführung (im Folgenden: HKÜ) ist das Bezirksgericht am Sitz des Gerichtshofs erster Instanz, in dessen Sprengel sich das Kind aufhält, zuständig; für den Sprengel des Landesgerichts für Zivilrechtssachen Wien das Bezirksgericht Innere Stadt Wien, für den Sprengel des Landesgerichts für Zivilrechtssachen Graz das Bezirksgericht Graz-Ost. Zur Entscheidung über Anträge auf persönlichen Verkehr mit dem Kind (Art. 21 HKÜ) ist das in § 109 genannte Bezirksgericht zuständig.
 
 ## § 109b
-<!-- {"label":"§ 109b","id":"NOR40194099","since":"2018-07-01","amended_by":"BGBl. I Nr. 130/2017"} -->
+<!-- {"label":"§ 109b","id":"NOR40243725","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
-§ 109b. Für die Anerkennung und Vollstreckbarerklärung ausländischer Entscheidungen über die Obsorge und die persönlichen Kontakte, zum Schutz eines Erwachsenen (§ 131a Z 1 AußStrG) und ausländischer Maßnahmen zum Schutz eines Erwachsenen (§ 131a Z 2 AußStrG) ist das in § 109 bezeichnete Bezirksgericht zuständig, soweit nicht nach Völkerrecht oder in Rechtsakten der Europäischen Union anderes bestimmt ist.
+§ 109b. Für die Anerkennung und Vollstreckbarerklärung ausländischer Entscheidungen über die Obsorge und die persönlichen Kontakte, zum Schutz eines Erwachsenen (§ 131a Z 1 AußStrG) sowie für die Anerkennung, Vollstreckbarerklärung und Vollstreckung ausländischer Maßnahmen zum Schutz eines Erwachsenen (§ 131a Z 2 AußStrG) ist das in § 109 bezeichnete Bezirksgericht zuständig, soweit nicht nach Völkerrecht oder in Rechtsakten der Europäischen Union anderes bestimmt ist.
 
 ## § 110
 <!-- {"label":"§ 110","id":"NOR40192659","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
@@ -1050,15 +1083,11 @@ Die Vereinbarung muß urkundlich nachgewiesen werden; eine sonstige Voraussetzun
 Die Vornahme aller Realakte, als insbesondere eines Augenscheines und Sachverständigenbefundes, einer Inventur, Schätzung, Feilbietung, Einführung eines Verwalters kommt, soferne nicht bezüglich einzelner Akte oder bestimmter Verfahren etwas anderes angeordnet ist, dem Bezirksgerichte zu, in dessen Sprengel sich die Sache befindet.
 
 ## § 118
-<!-- {"label":"§ 118","id":"NOR40105035","since":"2009-04-01","amended_by":"BGBl. I Nr. 30/2009"} -->
+<!-- {"label":"§ 118","id":"NOR40243726","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **Anlegung und Führung der öffentlichen Bücher.**
 § 118. Zur Anlegung und Führung der öffentlichen Bücher, für die das Allgemeine Grundbuchsgesetz 1955 gilt, sind nach der Lage der unbeweglichen Sachen zuständig:
-- 1. bei unbeweglichen Sachen, die Gegenstand der Landtafeln sind,
-  - a) das Bezirksgericht Graz-Ost I für Steiermark,
-  - b) das Bezirksgericht Klagenfurt für Kärnten,
-  - c) das Bezirksgericht Linz für Oberösterreich,
-  - d) das Bezirksgericht Innere Stadt Wien für Wien, Niederösterreich und Burgenland;
+(Anm.: Z 1 aufgehoben durch Art. 1 Z 10, BGBl. I Nr. 61/2022)
 - 2. bei unbeweglichen Sachen, die Gegenstand der Bergbücher sind,
   - a) das Bezirksgericht Graz-Ost I für den Sprengel des Landesgerichtes für Zivilrechtssachen Graz,
   - b) das Bezirksgericht Innsbruck für Tirol und Vorarlberg,

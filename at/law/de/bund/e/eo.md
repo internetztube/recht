@@ -570,12 +570,12 @@ Die Angaben des Verpflichteten sind, soweit sie nicht unpfändbare oder wertlose
 - 2. bei Eröffnung eines Insolvenzverfahrens über das Vermögen der verpflichteten Partei.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40233566","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 50","id":"NOR40243709","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **Fünfter Titel**
 **Verfahrensbestimmungen – Anträge**
 **Ausschluss der Laienbeteiligung**
-§ 50. Die gesetzlichen Bestimmungen über die Beiziehung eines fachmännischen Laienrichters finden auf die Ausübung der Gerichtsbarkeit im Exekutionsverfahren keine Anwendung.
+§ 50. Die gesetzlichen Bestimmungen über die Beiziehung eines fachkundigen Laienrichters finden auf die Ausübung der Gerichtsbarkeit im Exekutionsverfahren keine Anwendung.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR40237072","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->

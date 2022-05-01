@@ -504,7 +504,7 @@ Der Beklagte kann auch dann Sicherheitsleistung verlangen, wenn der Kläger wäh
 (4) Die Bestimmungen über die Verfahrenshilfe gelten auch für den Nebenintervenienten.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40114072","since":"2010-07-01","amended_by":"BGBl. I Nr. 137/2009"} -->
+<!-- {"label":"§ 64","id":"NOR40243638","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 § 64. (1) Die Verfahrenshilfe kann für einen bestimmten Rechtsstreit und ein nach Abschluß des Rechtsstreits eingeleitetes Vollstreckungsverfahren die folgenden Begünstigungen umfassen:
 - 1. die einstweilige Befreiung von der Entrichtung
@@ -520,7 +520,7 @@ diese umfassen jedenfalls auch notwendige Übersetzungs- und Dolmetschkosten; di
 - 4. sofern in einer Rechtssache, in der die Vertretung durch einen Rechtsanwalt gesetzlich nicht geboten ist und der Partei auch ein Rechtsanwalt nicht beigegeben wird, die Klage bei einem Gericht außerhalb des Bezirksgerichtssprengels angebracht werden soll, in dem die Partei ihren Aufenthalt hat, das Recht, die Klage gemeinsam mit dem Antrag auf Bewilligung der Verfahrenshilfe beim Bezirksgericht ihres Aufenthalts zu Protokoll zu erklären und zu begehren, daß dieses Protokoll dem Prozeßgericht übersendet, und daß von diesem für die Partei zur unentgeltlichen Wahrung ihrer Rechte bei der mündlichen Verhandlung ein Gerichtsbediensteter oder ein Rechtspraktikant als ihr Vertreter bestellt werde; deren Auswahl obliegt dem Vorsteher des Gerichtes;
 - 5. sofern das Gericht deren persönliche Anwesenheit zur Einvernahme oder zur Erörterung des Sachverhalts anordnet, den Ersatz der notwendigen Reisekosten der Partei in sinngemäßer Anwendung der für Zeugen geltenden Bestimmungen des GebAG 1975; diese Kosten werden vorläufig aus Amtsgeldern ersetzt.
 (2) Bei Bewilligung der Verfahrenshilfe ist auszusprechen, welche der im Abs. 1 aufgezählten Begünstigungen und welche zur Gänze oder zum Teil gewährt werden. Die Begünstigung nach Abs. 1 Z 3 darf nur in vollem Ausmaß gewährt werden.
-(3) Soweit die Verfahrenshilfe bewilligt wird, treten die Befreiungen und Rechte nach Abs. 1 mit dem Tag ein, an dem sie beantragt worden sind. Die Befreiungen nach Abs. 1 Z 1 Buchstaben b bis e können wirksam noch bis zur Entrichtung dieser Kosten und Gebühren beantragt werden. Gleiches gilt für die Befreiung von der Gebühr für den Kinderbeistand.
+(3) Soweit die Verfahrenshilfe bewilligt wird, treten die Befreiungen und Rechte nach Abs. 1 mit dem Tag ein, an dem sie beantragt worden sind. Die Befreiungen nach Abs. 1 Z 1 Buchstaben b bis e können wirksam noch bis zur Entrichtung dieser Kosten und Gebühren beantragt werden.
 (4) Den in Abs. 1 Z 1 lit. f genannten Vertretern ist auf Antrag ein angemessener Vorschuss auf die vorläufig zu leistenden notwendigen Barauslagen zu gewähren, wenn diese insgesamt den Betrag von 100 Euro voraussichtlich übersteigen.
 
 ## § 64a
@@ -552,11 +552,11 @@ diese umfassen jedenfalls auch notwendige Übersetzungs- und Dolmetschkosten; di
 § 67. Hat das Gericht die Beigebung eines Rechtsanwalts beschlossen, so hat es den Ausschuß der nach dem Sitz des Prozeßgerichts zuständigen Rechtsanwaltskammer zu benachrichtigen, damit der Ausschuß einen Rechtsanwalt zum Vertreter bestelle. Wünschen der Partei über die Auswahl dieses Rechtsanwalts ist im Einvernehmen mit dem namhaft gemachten Rechtsanwalt nach Möglichkeit zu entsprechen.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40057876","since":"2004-12-01","amended_by":"BGBl. I Nr. 128/2004"} -->
+<!-- {"label":"§ 68","id":"NOR40243639","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
-§ 68. (1) Die Verfahrenshilfe erlischt mit dem Tod der Partei. Das Prozeßgericht erster Instanz hat von Amts wegen oder auf Antrag auch des bestellten Rechtsanwalts die Verfahrenshilfe so weit zur Gänze oder zum Teil erloschen zu erklären als Änderungen in den Vermögensverhältnissen der Partei dies erfordern, oder die weitere Rechtsverfolgung oder Rechtsverteidigung als offenbar mutwillig oder aussichtslos erscheint.
+§ 68. (1) Die Verfahrenshilfe erlischt mit dem Tod der Partei. Das Prozeßgericht erster Instanz hat von Amts wegen oder auf Antrag – auch des bestellten Rechtsanwalts – die Verfahrenshilfe so weit zur Gänze oder zum Teil erloschen zu erklären als Änderungen in den Vermögensverhältnissen der Partei dies erfordern, oder die weitere Rechtsverfolgung oder Rechtsverteidigung als offenbar mutwillig oder aussichtslos erscheint.
 (1a) Wird nicht innerhalb eines Jahres nach Abschluss des Rechtsstreits ein Vollstreckungsverfahren eingeleitet, so ist bei dessen Einleitung von Amts wegen zu überprüfen, ob die Voraussetzungen für die Gewährung von Verfahrenshilfe weiterhin vorliegen.
-(2) Das Prozeßgericht erster Instanz hat von Amts wegen oder auf Antrag auch des bestellten Rechtsanwalts die Verfahrenshilfe so weit zur Gänze oder zum Teil zu entziehen als sich herausstellt, daß die seinerzeit angenommenen Voraussetzungen nicht gegeben gewesen sind. In diesem Fall hat die Partei die im § 64 Abs. 1 Z 1 genannten Beträge, von deren Bestreitung sie einstweilen befreit gewesen ist, insoweit zu entrichten bzw. zu ersetzen und den ihr beigegebenen Rechtsanwalt nach dem Tarif zu entlohnen. Über den Entlohnungsanspruch hat das Gericht mit Beschluß zu entscheiden.
+(2) Das Prozeßgericht erster Instanz hat von Amts wegen oder auf Antrag – auch des bestellten Rechtsanwalts – die Verfahrenshilfe so weit zur Gänze oder zum Teil zu entziehen als sich herausstellt, daß die seinerzeit angenommenen Voraussetzungen nicht gegeben gewesen sind. In diesem Fall hat die Partei die im § 64 Abs. 1 Z 1 genannten Beträge, von deren Bestreitung sie einstweilen befreit gewesen ist, insoweit zu entrichten bzw. zu ersetzen und den ihr beigegebenen Rechtsanwalt nach dem Tarif zu entlohnen. Über den Entlohnungsanspruch hat das Gericht mit Beschluß zu entscheiden. Das Gericht hat den Ersatz von Gerichtsgebühren auch der Höhe nach festzulegen; über Einwendungen gegen die Höhe der Gerichtsgebühren ist im Rekursverfahren zu entscheiden.
 (3) Im Zug eines in den Abs. 1, 1a und 2 vorgesehenen Verfahrens kann das Gericht die Parteien unter Setzung einer angemessenen Frist zur Beibringung eines neuen Vermögensbekenntnisses und, soweit zumutbar, von Belegen auffordern. Der § 381 ist sinngemäß anzuwenden.
 (4) Erklärt das Gericht die Verfahrenshilfe für erloschen oder entzieht es sie, so bleibt der bestellte Rechtsanwalt noch bis zum Eintritt der Rechtskraft des Beschlusses berechtigt und verpflichtet, für die Partei zu handeln, soweit dies nötig ist, um sie vor Rechtsnachteilen zu schützen. Die Zustellung des Beschlusses, womit das Gericht die Verfahrenshilfe für erloschen erklärt oder entzieht, an den Rechtsanwalt unterbricht den Lauf der Frist zur Beantwortung der Klage bzw. Erhebung von Rechtsmitteln gegen andere Entscheidungen des Gerichtes bis zum Eintritt der Rechtskraft des genannten Beschlusses. Mit dem Eintritt der Rechtskraft beginnt die volle Frist von neuem zu laufen.
 
@@ -566,15 +566,15 @@ diese umfassen jedenfalls auch notwendige Übersetzungs- und Dolmetschkosten; di
 § 69. Gegen denjenigen, der durch unrichtige oder unvollständige Angaben im Vermögensbekenntnis (§ 66) die Verfahrenshilfe erschleicht, hat das Prozeßgericht erster Instanz eine Mutwillensstrafe zu verhängen. Derjenige, gegen den eine solche Mutwillensstrafe rechtskräftig verhängt worden ist, schuldet überdies vorbehaltlich der Nachzahlungspflicht der Partei (§ 68 Abs. 2) die Gerichtsgebühren in zweifacher Höhe. Schließlich hat das Prozeßgericht den Sachverhalt in jedem Fall der Staatsanwaltschaft anzuzeigen.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40057877","since":"2004-12-01","amended_by":"BGBl. I Nr. 128/2004"} -->
+<!-- {"label":"§ 70","id":"NOR40243640","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
-§ 70. Die im § 64 Abs. 1 Z 1 genannten Beträge, von deren Bestreitung die Partei einstweilen befreit ist, sowie die der Partei gemäß § 64 Abs. 1 Z 5 einstweilen ersetzten Reisekosten sind unmittelbar beim Gegner einzuheben, soweit diesem die Kosten des Rechtsstreits auferlegt worden sind oder er sie in einem Vergleich übernommen hat. Das Gericht hat auch dann, wenn die Partei zwar obsiegt, aber keinen Kostenersatz beansprucht, darüber zu entscheiden, ob und wieweit der Gegner zum Ersatz der im § 64 Abs. 1 Z 1 und Z 5 genannten Beträge verpflichtet ist. Ist der Gegner der Partei zum Kostenersatz verpflichtet, so ist bei der Kostenfestsetzung so vorzugehen, als wäre der Rechtsanwalt der Partei nicht vorläufig unentgeltlich beigegeben worden.
+§ 70. Die im § 64 Abs. 1 Z 1 genannten Beträge, von deren Bestreitung die Partei einstweilen befreit ist, sowie die der Partei gemäß § 64 Abs. 1 Z 5 einstweilen ersetzten Reisekosten sind unmittelbar beim Gegner einzuheben, soweit diesem die Kosten des Rechtsstreits auferlegt worden sind oder er sie in einem Vergleich übernommen hat. Das Gericht hat auch dann, wenn die Partei zwar obsiegt, aber keinen Kostenersatz beansprucht, darüber zu entscheiden, ob und wieweit der Gegner zum Ersatz der im § 64 Abs. 1 Z 1 und Z 5 genannten Beträge verpflichtet ist. Wird dieser Beschluss vom Gericht nicht innerhalb von vier Wochen nach rechtskräftiger Entscheidung über die Streitsache gefasst, so hat der Revisor eine Beschlussfassung zu beantragen. Ist der Gegner der Partei zum Kostenersatz verpflichtet, so ist bei der Kostenfestsetzung so vorzugehen, als wäre der Rechtsanwalt der Partei nicht vorläufig unentgeltlich beigegeben worden.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40057878","since":"2004-12-01","amended_by":"BGBl. I Nr. 128/2004"} -->
+<!-- {"label":"§ 71","id":"NOR40243641","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 § 71. (1) Die die Verfahrenshilfe genießende Partei ist mit Beschluß zur gänzlichen oder teilweisen Nachzahlung der Beträge zu verpflichten, von deren Berichtigung sie einstweilen befreit gewesen ist oder die ihr zur Bestreitung ihrer Reisekosten einstweilen aus Amtsgeldern ersetzt worden sind, und die noch nicht berichtigt sind, wie ebenso zur tarifmäßigen Entlohnung des ihr beigegebenen Rechtsanwalts, soweit und sobald sie ohne Beeinträchtigung des notwendigen Unterhalts dazu imstande ist. Nach Ablauf von drei Jahren nach Abschluß des Verfahrens kann die Verpflichtung zur Nachzahlung nicht mehr auferlegt werden.
-(2) In dem Beschluß über die Nachzahlung ist der Partei zunächst der Ersatz der im § 64 Abs. 1 Z 1 Buchstaben b bis f und Z 5 genannten Beträge aufzuerlegen, dann die Leistung der Entlohnung des Rechtsanwalts unter gleichzeitiger Bestimmung ihrer Höhe und endlich die Entrichtung der im § 64 Abs. 1 Z 1 Buchstabe a genannten Beträge; dieser Beschluß ist erst nach Eintritt der Rechtskraft vollstreckbar.
+(2) In dem Beschluß über die Nachzahlung ist der Partei zunächst der Ersatz der im § 64 Abs. 1 Z 1 Buchstaben b bis f und Z 5 genannten Beträge aufzuerlegen, dann die Leistung der Entlohnung des Rechtsanwalts unter gleichzeitiger Bestimmung ihrer Höhe und endlich die Entrichtung der im § 64 Abs. 1 Z 1 Buchstabe a genannten Beträge; dieser Beschluß ist erst nach Eintritt der Rechtskraft vollstreckbar. Das Gericht hat den Ersatz von Gerichtsgebühren auch der Höhe nach festzulegen; über Einwendungen gegen die Höhe der Gerichtsgebühren ist im Rekursverfahren zu entscheiden.
 (3) In Verfahren nach den Abs. 1 und 2 kann das Gericht die Parteien unter Setzung einer angemessenen Frist zur Beibringung eines neuen Vermögensbekenntnisses und, soweit zumutbar, von Belegen auffordern. Der § 381 ist sinngemäß anzuwenden.
 
 ## § 72
@@ -601,12 +601,12 @@ diese umfassen jedenfalls auch notwendige Übersetzungs- und Dolmetschkosten; di
 (2) Der Bund trägt auch die Gebärdensprachdolmetscher-Kosten, die die Partei für den zur Führung des Verfahrens notwendigen Kontakt mit ihrem Rechtsvertreter aufgewendet hat. Diese sind ihr bis zu dem Ausmaß zu vergüten, das sich in sinngemäßer Anwendung der Bestimmungen des Gebührenanspruchsgesetzes 1975 ergibt.
 
 ## § 73b
-<!-- {"label":"§ 73b","id":"NOR40105201","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+<!-- {"label":"§ 73b","id":"NOR40243642","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **Neunter Titel**
 **Prozessbegleitung**
-§ 73b. (1) Wurde einem Opfer im Strafverfahren psychosoziale Prozessbegleitung gewährt, so gilt diese auf sein Verlangen auch für einen zwischen ihm und dem Beschuldigten des Strafverfahrens geführten Zivilprozess, wenn der Gegenstand des Zivilprozesses in sachlichem Zusammenhang mit dem Gegenstand des Strafverfahrens steht und soweit dies zur Wahrung der prozessualen Rechte des Opfers unter größtmöglicher Bedachtnahme auf seine persönliche Betroffenheit erforderlich ist. Dies ist von der Opferschutzeinrichtung, die die Prozessbegleitung bereit stellt, zu beurteilen. Gleiches gilt, wenn das Opfer als Zeuge über den Gegenstand des Strafverfahrens vernommen werden soll. Die psychosoziale Prozessbegleitung wird für den Zivilprozess bis zu einem Höchstbetrag von 800 Euro gewährt; genießt das Opfer Verfahrenshilfe, so beträgt der Höchstbetrag 1 200 Euro.
-(2) Der psychosoziale Prozessbegleiter hat im Verfahren die Stellung einer Vertrauensperson. Er darf das Opfer auf dessen Wunsch zu allen Verhandlungen und Vernehmungen begleiten. Er ist vom Gericht von diesen Terminen zu verständigen. Das Gericht hat nach rechtskräftiger Entscheidung über die Streitsache den Gegner zum Ersatz der für die psychosoziale Prozessbegleitung aufgewendeten Beträge gegenüber dem Bund zu verpflichten, soweit dem Gegner die Kosten des Rechtsstreits auferlegt worden sind oder er sie in einem Vergleich übernommen hat.
+§ 73b. (1) Wurde einem Opfer im Strafverfahren psychosoziale Prozessbegleitung gewährt, so gilt diese auf sein Verlangen auch für einen zwischen ihm und dem Beschuldigten des Strafverfahrens geführten Zivilprozess, wenn der Gegenstand des Zivilprozesses in sachlichem Zusammenhang mit dem Gegenstand des Strafverfahrens steht und soweit dies zur Wahrung der prozessualen Rechte des Opfers unter größtmöglicher Bedachtnahme auf seine persönliche Betroffenheit erforderlich ist. Dies ist von der Opferschutzeinrichtung, die die Prozessbegleitung bereit stellt, zu beurteilen. Gleiches gilt, wenn das Opfer als Zeuge über den Gegenstand des Strafverfahrens vernommen werden soll. Die psychosoziale Prozessbegleitung wird für den Zivilprozess bis zu einem Höchstbetrag von 1 000 Euro gewährt; genießt das Opfer Verfahrenshilfe, so beträgt der Höchstbetrag 1 400 Euro.
+(2) Der psychosoziale Prozessbegleiter hat im Verfahren die Stellung einer Vertrauensperson. Er darf das Opfer auf dessen Wunsch zu allen Verhandlungen und Vernehmungen begleiten. Er ist vom Gericht von diesen Terminen zu verständigen. Das Gericht hat nach rechtskräftiger Entscheidung über die Streitsache den Gegner zum Ersatz der für die psychosoziale Prozessbegleitung aufgewendeten Beträge gegenüber dem Bund zu verpflichten, soweit dem Gegner die Kosten des Rechtsstreits auferlegt worden sind oder er sie in einem Vergleich übernommen hat. Wird dieser Beschluss vom Gericht nicht innerhalb von vier Wochen nach rechtskräftiger Entscheidung über die Streitsache gefasst, so hat der Revisor eine Beschlussfassung zu beantragen. Dem Revisor steht auch der Rekurs gegen einen Beschluss nach dieser Bestimmung zu; er hat im Rekursverfahren Parteistellung.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR12020207","since":"1898-01-01"} -->
@@ -619,11 +619,11 @@ diese umfassen jedenfalls auch notwendige Übersetzungs- und Dolmetschkosten; di
 Die eine Streitsache betreffenden, außerhalb der mündlichen Verhandlung vorzubringenden Anträge, Gesuche oder Mittheilungen erfolgen, soweit das Gesetz nicht ein Anbringen zu Protokoll gestattet, mittels Schriftsätzen.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR12020208","since":"1919-03-01","amended_by":"StGBl. Nr. 95/1919"} -->
+<!-- {"label":"§ 75","id":"NOR40243643","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **§. 75.**
 Jeder Schriftsatz hat zu enthalten:
-- 1. die Bezeichnung des Gerichtes, dann der Parteien nach Namen (Vor- und Zuname), Beschäftigung, Wohnort und Parteistellung, die Angabe der für die Parteien handelnden Vertreter und die Bezeichnung des Streitgegenstandes;
+- 1. die Bezeichnung des Gerichtes, dann der Parteien nach Namen (Vor- und Zuname), soweit bekannt Beschäftigung und Geburtsdatum oder bei Rechtsträgern, die im Firmenbuch eingetragen sind, die Firmenbuchnummer, Wohnort und Parteistellung, die Angabe der für die Parteien handelnden Vertreter und die Bezeichnung des Streitgegenstandes;
 - 2. die Bezeichnung der Beilagen und ihrer Zahl sowie die Angabe, ob die Beilagen in Urschrift oder Abschrift angeschlossen sind;
 - 3. die Unterschrift der Partei selbst oder ihres gesetzlichen Vertreters oder Bevollmächtigten, im Anwaltsprocesse aber, wenn nicht die Bestimmung des §. 28 Absatz 1, zur Anwendung kommt, die Unterschrift des Rechtsanwalts.
 
@@ -667,13 +667,6 @@ Jeder Schriftsatz hat zu enthalten:
 **§. 79.**
 Ein die Stelle des Schriftsatzes versehendes protokollarisches Anbringen ist nach den Bestimmungen über die Schriftsätze einzurichten.
 
-## § 80
-<!-- {"label":"§ 80","id":"NOR12020213","since":"1914-08-01"} -->
-
-**§. 80.**
-(1) Falls ein Antrag mittels Schriftsatzes gestellt wird, oder eine auch dem Gegner zur Kenntnis zu bringende Mittheilung an das Gericht mittels Schriftsatzes erfolgt, desgleichen von allen vorbereitenden Schriftsätzen, sind, soweit nicht in diesem Gesetze etwas anderes angeordnet wird, so viele gleichlautende Ausfertigungen des Schriftsatzes zu überreichen, dass jedem der Gegner eine Ausfertigung zugestellt und überdies eine für die Gerichtsacten zurückbehalten werden kann. Den Schriftsätzen sind ferner die zur Verständigung sonstiger Betheiligter erforderlichen Rubriken beizulegen.
-(2) Die Rubriken haben die Bezeichnung des Gerichtes, der Parteien und des Streitgegenstandes in der in §. 75 bestimmten Weise zu enthalten. In den zur Herstellung der Ausfertigungen in gekürzter Form mit Benützung der Rubrik geeigneten Fällen ist in die Rubrik anstatt des Streitgegenstandes das Begehren gleichlautend mit dem Schriftsatze aufzunehmen. Die näheren Bestimmungen sind durch Verordnung zu erlassen.
-
 ## § 81
 <!-- {"label":"§ 81","id":"NOR12020214","since":"1898-01-01"} -->
 
@@ -682,10 +675,10 @@ Ein die Stelle des Schriftsatzes versehendes protokollarisches Anbringen ist nac
 (2) Die bei dem Gerichte zurückbehaltenen Urschriften von Beilagen sind dem Gegner auf sein Verlangen jederzeit zur Einsichtnahme vorzulegen.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR12020215","since":"1898-01-01"} -->
+<!-- {"label":"§ 82","id":"NOR40243644","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **§. 82.**
-(1) Wenn eine Partei in einem Schriftsatze auf in ihren Händen befindliche Urkunden Bezug genommen hat, ist sie auf Verlangen des Gegners verpflichtet, diese Urkunden in Urschrift innerhalb drei Tagen bei Gericht niederzulegen und den Gegner hievon zu benachrichtigen. Der Gegner kann sodann die Urkunden innerhalb drei Tagen nach empfangener Benachrichtigung einsehen und davon Abschrift nehmen.
+(1) Wenn eine Partei in einem Schriftsatz auf in ihren Händen befindliche Urkunden Bezug genommen hat, ist sie auf Verlangen des Gegners verpflichtet, ihm diese Urkunden in Abschrift innerhalb von drei Tagen zu übersenden und das Gericht hievon zu benachrichtigen oder, wenn die Herstellung von Abschriften nicht zumutbar ist oder der Gegner die Vorlage in Urschrift verlangt, die Urkunden in Urschrift bei Gericht innerhalb von drei Tagen zu hinterlegen und den Gegner hievon zu benachrichtigen. Der Gegner kann sodann die Urkunden innerhalb von drei Tagen nach empfangener Benachrichtigung einsehen und davon Abschriften herstellen.
 (2) Die Frist zur Einsichtnahme kann, wenn die Partei die Urkunde erweislich dringend benöthigt, vom Gerichte und im Verfahren vor Gerichtshöfen vom Vorsitzenden des Senates, dem die Rechtssache zugewiesen ist, auf Antrag entsprechend abgekürzt werden. Gegen den über einen solchen Antrag ergehenden Beschluss findet ein Rechtsmittel nicht statt.
 
 ## § 83
@@ -696,20 +689,21 @@ Ein die Stelle des Schriftsatzes versehendes protokollarisches Anbringen ist nac
 (2) Gibt ein Rechtsanwalt die ihm eingehändigte Urkunde nicht binnen der vereinbarten Frist und mangels einer Vereinbarung binnen drei Tagen nach Empfang zurück, so ist er auf Antrag nach vorgängiger mündlicher oder schriftlicher Einvernehmung durch Beschluss zu unverzüglicher Zurückgabe zu verhalten. In Bezug auf diesen Beschluss haben die Bestimmungen des §. 82, Absatz 2, zu gelten. Der Beschluss ist sofort vollstreckbar.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR12020217","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 84","id":"NOR40243645","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **§. 84.**
 (1) Soweit in diesem Gesetze nichts anderes angeordnet ist, hat das Gericht die Beseitigung von Formgebrechen, welche die ordnungsmäßige geschäftliche Behandlung eines überreichten Schriftsatzes zu hindern geeignet sind, von amtswegen anzuordnen. Ein solcher Beschluss kann durch ein abgesondertes Rechtsmittel nicht angefochten werden.
-(2) Als derartiges Formgebrechen ist es insbesondere anzusehen, wenn die Vorschriften der §§. 75 und 77 nicht beachtet wurden, oder wenn es an der erforderlichen Anzahl von Schriftsatzexemplaren oder von Rubriken fehlt. Die unrichtige Benennung eines Rechtsmittels, eines Rechtsbehelfs oder von Gründen ist unerheblich, wenn das Begehren deutlich erkennbar ist.
+(2) Als derartiges Formgebrechen ist es insbesondere anzusehen, wenn die Vorschriften der §§. 75 und 77 nicht beachtet wurden. Die unrichtige Benennung eines Rechtsmittels, eines Rechtsbehelfs oder von Gründen ist unerheblich, wenn das Begehren deutlich erkennbar ist.
+(2a) Das Gericht hat die Einhaltung der Formvorschrift des § 75 Z 3 von Amts wegen nur dann zu prüfen, wenn es diesbezüglich Bedenken hat.
 (3) War bei der Überreichung des Schriftsatzes eine Frist einzuhalten, so ist nach Abs. 1 auch vorzugehen, wenn in dem Schriftsatz Erklärungen oder sonstiges Vorbringen fehlen, die für die mit dem Schriftsatz vorgenommene Prozeßhandlung vorgeschrieben sind. Durch solche Verbesserungen und sonstige Ergänzungen des zu verbessernden Schriftsatzes darf jedoch das darin enthaltene Vorbringen nicht so geändert werden, daß dadurch in die bereits eingetretene Rechtskraft einer Entscheidung eingegriffen würde; war dem zurückgestellten Schriftsatz nicht eindeutig zu entnehmen, daß die Entscheidung nur zum Teil oder inwieweit sie angefochten wird, so gilt sie als zur Gänze angefochten.
 (4) Im Verfahren vor Gerichtshöfen steht die Erlassung dieser Anordnungen dem Vorsitzenden des Senates zu, dem die Rechtssache zugewiesen ist.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR12039793","since":"1998-01-01","amended_by":"BGBl. I Nr. 140/1997"} -->
+<!-- {"label":"§ 85","id":"NOR40243646","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **§. 85.**
-(1) Zum Zwecke der Beseitigung von Formgebrechen kann die Partei vorgeladen oder ihr der Schriftsatz mit der Anweisung zur Behebung der gleichzeitig zu bezeichnenden Formgebrechen zurückgestellt werden.
-(2) War bei Überreichung des Schriftsatzes eine Frist einzuhalten, so ist letzterenfalls für die Wiederanbringung eine neuerliche Frist festzusetzen, bei deren Einhaltung der Schriftsatz als am Tage seines ersten Einlangens überreicht anzusehen ist. Eine Verlängerung dieser Frist ist nicht zulässig. Hat eine die Verfahrenshilfe genießende oder beantragende Partei innerhalb der gesetzten Frist die Beigebung eines Rechtsanwalts beantragt, so beginnt diese Frist mit der Zustellung des Bescheides über die Bestellung des Rechtsanwalts beziehungsweise mit dem Eintritt der Rechtskraft des Beschlusses, womit die Beigebung eines Rechtsanwalts versagt wird, zu laufen; der Bescheid ist durch das Gericht zuzustellen. Der § 73 Abs. 3 gilt sinngemäß.
+(1) Zum Zwecke der Beseitigung von Formgebrechen kann die Partei vorgeladen oder ihr der Auftrag zur Behebung der gleichzeitig zu bezeichnenden Formgebrechen erteilt werden.
+(2) War bei Überreichung des Schriftsatzes eine Frist einzuhalten, so ist für die Anbringung des verbesserten Schriftsatzes eine neuerliche Frist festzusetzen, bei deren Einhaltung der Schriftsatz als am Tag seines ersten Einlangens überreicht anzusehen ist. Eine Verlängerung dieser Frist ist nicht zulässig. Hat eine die Verfahrenshilfe genießende oder beantragende Partei innerhalb der gesetzten Frist die Beigebung eines Rechtsanwalts beantragt, so beginnt diese Frist mit der Zustellung des Bescheides über die Bestellung des Rechtsanwalts beziehungsweise mit dem Eintritt der Rechtskraft des Beschlusses, womit die Beigebung eines Rechtsanwalts versagt wird, zu laufen; der Bescheid ist durch das Gericht zuzustellen. Der § 73 Abs. 3 gilt sinngemäß.
 (3) Gegen die auf Grund vorstehender Bestimmungen ergehenden Beschlüsse ist ein abgesondertes Rechtsmittel nicht statthaft; inwiefern deshalb das Aufsichtsrecht der übergeordneten Gerichtsbehörden angerufen werden kann, ist nach den über die innere Einrichtung und Geschäftsordnung der Gerichte erlassenen Vorschriften zu beurtheilen.
 
 ## § 86
@@ -1277,13 +1271,13 @@ Vor dem erkennenden Gerichte verhandeln die Parteien über den Rechtsstreit mün
 § 179. Die Parteien können bis zum Schluss der mündlichen Verhandlung neue auf den Gegenstand dieser Verhandlung bezügliche tatsächliche Behauptungen und Beweismittel vorbringen. Solches Vorbringen kann jedoch vom Gericht auf Antrag oder von Amts wegen zurückgewiesen werden, wenn es, insbesondere im Hinblick auf die Erörterung des Sach- und Rechtsvorbringens (§ 182a), grob schuldhaft nicht früher vorgebracht wurde und seine Zulassung die Erledigung des Verfahrens erheblich verzögern würde. Gegen den Beschluss ist ein abgesondertes Rechtsmittel nicht zulässig.
 
 ## § 180
-<!-- {"label":"§ 180","id":"NOR40030169","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
+<!-- {"label":"§ 180","id":"NOR40243647","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **Processleitung.**
 **1. Durch den Vorsitzenden.**
 **§. 180.**
 (1) Der Vorsitzende eröffnet, leitet und schließt die Verhandlung, er erteilt das Wort und kann es demjenigen entziehen, der seinen Anordnungen nicht Folge leistet, er vernimmt die Personen, die zum Zweck der Beweisführung auszusagen haben, und verkündet die Entscheidung des Senates.
-(2) Der Vorsitzende kann den Parteien auftragen, binnen einer ihnen gleichzeitig zu setzenden Frist Vorbringen zu erstatten, die als Beweismittel zu benützenden Urkunden und Augenscheinsgegenstände bei Gericht zu erlegen und den Vor- und Familiennamen sowie die Anschrift einzuvernehmender Zeugen bekannt zu geben. Kommt die Partei einem solchen Auftrag ohne genügende Entschuldigung nicht fristgerecht nach, so kann dieses Vorbringen auf Antrag oder von Amts wegen zurückgewiesen oder die Unterlassung im Sinne des § 381 gewürdigt werden.
+(2) Der Vorsitzende kann den Parteien auftragen, binnen einer ihnen gleichzeitig zu setzenden Frist Vorbringen zu erstatten, die als Beweismittel zu benützenden Urkunden in Urschrift oder Abschrift und Augenscheinsgegenstände bei Gericht zu erlegen oder zur mündlichen Verhandlung mitzubringen und den Vor- und Familiennamen sowie die Anschrift einzuvernehmender Zeugen bekannt zu geben. Kommt die Partei einem solchen Auftrag ohne genügende Entschuldigung nicht fristgerecht nach, so kann dieses Vorbringen auf Antrag oder von Amts wegen zurückgewiesen oder die Unterlassung im Sinne des § 381 gewürdigt werden.
 (3) Der Vorsitzende hat dafür Sorge zu tragen, dass die Sache erschöpfende Erörterung finde, die Verhandlung aber auch nicht durch Weitläufigkeit und unerhebliche Nebenverhandlungen ausgedehnt und, soweit thunlich, ohne Unterbrechung zu Ende geführt werde.
 
 ## § 181
@@ -1306,12 +1300,12 @@ Wenn die Fortsetzung einer bereits begonnenen Verhandlung auf eine spätere Tags
 § 182a. Das Gericht hat das Sach- und Rechtsvorbringen der Parteien mit diesen zu erörtern. Außer in Nebenansprüchen darf das Gericht seine Entscheidung auf rechtliche Gesichtspunkte, die eine Partei erkennbar übersehen oder für unerheblich gehalten hat, nur stützen, wenn es diese mit den Parteien erörtert (§ 182) und ihnen Gelegenheit zur Äußerung gegeben hat.
 
 ## § 183
-<!-- {"label":"§ 183","id":"NOR40030175","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
+<!-- {"label":"§ 183","id":"NOR40243648","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **§. 183.**
 (1) Behufs Erfüllung der dem Vorsitzenden nach §. 182 obliegenden Verpflichtungen kann der Vorsitzende insbesondere:
 - 1. die Parteien zum persönlichen Erscheinen bei der mündlichen Verhandlung auffordern;
-- 2. verfügen, dass die Parteien in ihren Händen befindliche Urkunden, auf welche sich die eine oder die andere berufen hat, Acten, Auskunftssachen oder Augenscheinsgegenstände, ferner Stammbäume, Pläne, Risse und sonstige Zeichnungen und Zusammenstellungen vorlegen und eine bestimmte Zeit bei Gericht belassen;
+- 2. verfügen, dass die Parteien in ihren Händen befindliche Urkunden, auf welche sich die eine oder die andere berufen hat, Acten, Auskunftssachen oder Augenscheinsgegenstände, ferner Stammbäume, Pläne, Risse und sonstige Zeichnungen und Zusammenstellungen in Urschrift oder Abschrift vorlegen und eine bestimmte Zeit bei Gericht belassen oder zur mündlichen Verhandlung mitbringen;
 - 3. die Herbeischaffung der bei einer öffentlichen Behörde oder bei einem Notar verwahrten Urkunden, auf welche sich eine der Parteien bezogen hat, der Auskunftssachen und Augenscheinsgegenstände veranlassen;
 - 4. die Vornahme eines Augenscheines unter Zuziehung der Parteien und die Begutachtung durch Sachverständige anordnen, sowie Personen, von denen nach der Klage oder dem Gange der Verhandlung Aufklärung über erhebliche Tatsachen zu erwarten ist, als Zeugen laden oder, falls bereits eine Tagsatzung zur mündlichen Streitverhandlung abgehalten wurde, durch den ersuchten Richter unter Zuziehung der Parteien vernehmen lassen.
 (2) Diese Verfügungen können jedoch vom Vorsitzenden in Ansehung von Urkunden und Zeugen nicht getroffen werden, wenn sich beide Parteien dagegen erklären.
@@ -1474,112 +1468,67 @@ Die in diesem Titel dem Vorsitzenden des Senates und dem Senate beigelegten Befu
 Den Parteien sind auf ihr Verlangen und auf ihre Kosten Ausfertigungen des Vergleichsprotokolles oder des den Vergleich enthaltenden Verhandlungsprotokolles zu ertheilen.
 
 ## § 207
-<!-- {"label":"§ 207","id":"NOR40030190","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
+<!-- {"label":"§ 207","id":"NOR40243649","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **Fünfter Titel.**
 **Protokolle.**
 **Verhandlungsprotokolle.**
-**§. 207.**
-(1) Über jede mündliche Verhandlung vor Gericht ist ein Protokoll (Verhandlungsprotokoll) aufzunehmen. Dasselbe hat außer den durch das Gesetz im einzelnen angeordneten Aufzeichnungen und Angaben zu enthalten:
-- 1. die Benennung des Gerichtes, die Namen der Richter, des Schriftführers, und wenn ein Dolmetsch zugezogen wird, dessen Namen; die Angabe von Zeit und Ort der Verhandlung, und bei einer Verhandlung vor dem erkennenden Gerichte die Angabe, ob die Verhandlung öffentlich gepflogen wurde oder die Öffentlichkeit ausgeschlossen war;
-- 2. die Namen der Parteien und ihrer Vertreter, sowie die kurze Bezeichnung des Streitgegenstandes;
-- 3. die Benennung der Personen, welche als Parteien oder als deren Vertreter oder Bevollmächtigte zur Verhandlung erschienen sind.
-(2) Bei Streitverhandlungen, bei denen ein durch Urteilsvermerk (§ 418 Absatz 1) beurkundetes Versäumungsurteil gefällt wird, wird das Verhandlungsprotokoll durch den Urteilsvermerk ersetzt. Der Kläger kann gegen die Angaben des Urteilsvermerks Widerspruch im Sinne des § 212 einlegen.
-(3) Der Vorsitzende kann von der Beiziehung eines Schriftführers absehen und die diesem zugewiesenen Aufgaben einem Mitglied des Senats übertragen oder selbst besorgen.
+**Verhandlungsprotokoll**
+§ 207. (1) Über jede mündliche Verhandlung vor Gericht ist ein Protokoll (Verhandlungsprotokoll) aufzunehmen. Kann eine Verhandlung nicht an einem Tag zu Ende geführt werden, so ist für jede einzelne Tagsatzung ein Protokoll aufzunehmen. Eine Ausfertigung des Protokolls ist den Parteien, ausgenommen im Fall des § 209 Abs. 5, von Amts wegen zuzustellen.
+(2) Bei Streitverhandlungen, bei denen ein durch Urteilsvermerk (§ 418 Abs. 1) beurkundetes Versäumungsurteil gefällt wird, wird das Verhandlungsprotokoll durch den Urteilsvermerk ersetzt. Der Kläger kann gegen die Angaben des Urteilsvermerks Widerspruch im Sinne des § 210 einlegen.
 
 ## § 208
-<!-- {"label":"§ 208","id":"NOR40030193","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
+<!-- {"label":"§ 208","id":"NOR40243650","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
-**§. 208.**
-(1) Durch die Aufnahme in das Verhandlungsprotokoll sind festzustellen:
-- 1. die Parteierklärungen, welche eine Einschränkung oder Abänderung des Klagebegehrens, eine ausdrückliche Anerkennung einer Schuld oder eines Theiles derselben oder Verzichtleistungen auf den geltend gemachten Anspruch oder einen Theil desselben oder auf Rechtsmittel enthalten, sowie Erklärungen über die beantragte eidliche Vernehmung einer Partei;
-- 2. die während der Verhandlung von den Parteien gestellten Anträge, welchen vom Gerichte nicht stattgegeben wurde oder die bis zum Schlusse der Tagsatzung von den Parteien nicht zurückgezogenen (Anm.: richtig: zurückgezogen) worden sind, insoweit dieselben die Hauptsache betreffen, oder für den Gang oder die Entscheidung des Processes von Erheblichkeit sind;
-- 2a. der wesentliche Inhalt der Erörterung des Sach- und Rechtsvorbringens sowie der wesentliche Inhalt des Prozessprogramms;
-- 3. die bei der Verhandlung gefällten und verkündeten gerichtlichen Entscheidungen, sowie jene Anordnungen und Verfügungen des Vorsitzenden, wider welche ein Rechtsmittel zulässig ist.
-(2) Die unter Z 1 und 2 erwähnten Erklärungen und Anträge können auch in besonderen Schriftstücken dem Protokolle als Anlagen beigefügt werden. In diesem Falle hat deren Feststellung durch das Verhandlungsprotokoll zu unterbleiben.
-(3) Gleiches gilt hinsichtlich der verkündeten gerichtlichen Entscheidungen, wenn dieselben gleichzeitig mit der Verkündung in schriftlicher Fassung dem Protokolle beigelegt werden.
+**Inhalt des Verhandlungsprotokolls**
+§ 208. (1) Das Protokoll hat außer den durch das Gesetz im einzelnen angeordneten Aufzeichnungen und Angaben jedenfalls zu enthalten:
+- 1. die Benennung des Gerichts, die Namen der Richter und, wenn ein Schriftführer oder ein Dolmetscher zugezogen wird, deren Namen; die Angabe von Zeit, Ort und Dauer der Verhandlung, und bei einer Verhandlung vor dem erkennenden Gericht die Angabe, ob die Verhandlung öffentlich durchgeführt wurde oder die Öffentlichkeit ausgeschlossen war;
+- 2. die Namen der Parteien und ihrer Vertreter sowie die kurze Bezeichnung des Streitgegenstandes;
+- 3. die Benennung und die Namen der Personen, welche als Parteien oder als deren Vertreter oder Bevollmächtigte zur Verhandlung erschienen sind, sowie die Angabe, ob und welche dieser Personen unter Verwendung technischer Kommunikationsmittel zur Wort- und Bildübertragung teilgenommen haben.
+(2) Im Verhandlungsprotokoll sind der Verlauf und der Inhalt der Verhandlung in gedrängt zusammenfassender Form darzustellen. Insbesondere sind die während der Verhandlung von den Parteien abgegebenen wesentlichen Erklärungen und die gestellten Anträge, soweit sie für den Gang oder die Entscheidung des Verfahrens erheblich sind, der zusammengefasste Inhalt des sich auf den Sachverhalt beziehenden beiderseitigen Vorbringens und die angebotenen Beweismittel, der wesentliche Inhalt der Erörterung des Sach- und Rechtsvorbringens samt dem wesentlichen Inhalt des Prozessprogramms, eine zusammenfassende Wiedergabe der Inhalte der Beweisaufnahmen sowie die bei der Verhandlung gefällten und verkündeten gerichtlichen Entscheidungen aufzunehmen.
+(3) Bei Angabe des Inhaltes des tatsächlichen Vorbringens und der Beweisanbote ist nach Tunlichkeit auf die vorbereitenden Schriftsätze Bezug zu nehmen; soweit vorbereitende Schriftsätze vorliegen, genügt es, wenn alle erheblichen Abweichungen des mündlichen Vorbringens protokolliert werden.
+(4) Das Gericht kann auf Antrag oder von Amts wegen anordnen, dass einzelne Teile des tatsächlichen Vorbringens oder der Beweisanbietungen oder der Inhalte der Beweisaufnahmen ausführlicher in das Protokoll aufgenommen werden.
+(5) In der Verhandlung abgegebene Erklärungen und gestellte Anträge der Parteien sowie verkündete gerichtliche Entscheidungen können auch in besonderen Schriftstücken dem Protokoll als Anlagen beigefügt werden. In diesem Fall ist nur die Tatsache zu protokollieren, dass die Erklärung abgegeben, der Antrag gestellt oder die Entscheidung verkündet und dem Protokoll angefügt wurde.
 
 ## § 209
-<!-- {"label":"§ 209","id":"NOR12020342","since":"1920-04-02","amended_by":"StGBl. Nr. 116/1920"} -->
+<!-- {"label":"§ 209","id":"NOR40243651","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
-**§. 209.**
-(1) In jedes Protokoll über eine mündliche Verhandlung ist nebst den Angaben, welche den Gang der Verhandlung im allgemeinen erkennen lassen, der Inhalt des auf den Sachverhalt sich beziehenden beiderseitigen Vorbringens in gedrängt zusammenfassender Darstellung aufzunehmen.
-(2) Ferner sind in dem Protokolle die von den Parteien für streitig gebliebene Anführungen angebotenen Beweismittel zu bezeichnen.
-(3) Das Gericht kann auf Antrag oder von amtswegen anordnen, dass einzelne Theile des thatsächlichen Vorbringens oder der Beweisanbietungen ausführlicher in das Protokoll aufgenommen werden.
-(4) Kann eine Verhandlung nicht an einem Tage zu Ende geführt werden, so ist bei jeder einzelnen Tagsatzung das während derselben Vorgebrachte besonders zu protokolliren.
-(5) Das Gericht kann anordnen, daß das Protokoll oder Teile davon vom Schriftführer nach den Angaben des Vorsitzenden (Diktat) in Kurzschrift aufgenommen werden.
+**Protokollierung**
+§ 209. (1) Die Protokollierung kann durch Diktat des die Verhandlung leitenden Richters unter Verwendung eines Tonträgers, Beiziehung eines Schriftführers oder durch eigenständige Aufzeichnung (Mitschrift) durch den die Verhandlung leitenden Richter oder einen Schriftführer erfolgen.
+(2) Wird für die Abfassung des Verhandlungsprotokolls ein Tonträger verwendet oder das Protokoll in Kurzschrift verfasst, so sind die Angaben des § 208 Abs. 1 in Vollschrift zu protokollieren.
+(3) Das in Vollschrift aufgenommene Protokoll bzw. der in Vollschrift aufgenommene Teil des Protokolls ist von dem die Verhandlung leitenden Richter zu unterschreiben. Wurde ein Vergleich geschlossen, so ist auch die Unterschrift der Parteien oder ihrer Vertreter erforderlich, und, wenn Dritte dem Vergleich beitreten, auch die Unterschrift dieser. Kann eine Partei gar nicht oder nur mittels eines Handzeichens unterfertigen, so ist deren Name durch den die Verhandlung leitenden Richter beizusetzen.
+(4) Von dem nicht in Vollschrift aufgenommenen Teil des Protokolls ist eine Übertragung in Vollschrift anzufertigen, die von dem die Verhandlung leitenden Richter zu unterschreiben ist.
+(5) Die Übertragung in Vollschrift entfällt, wenn die Rechtssache durch Vergleich, Zurücknahme der Klage oder Anerkenntnis- oder Verzichtsurteil bei dieser Tagsatzung erledigt wird und die Parteien keine Ausfertigung des gesamten Protokolls beantragen. In einem solchen Fall sind entweder der Vergleich, die Erklärung der Zurücknahme der Klage, das Anerkenntnis oder der Verzicht in Vollschrift zu protokollieren oder diese Teile des Protokolls in Vollschrift zu übertragen und das Teilprotokoll den Parteien zuzustellen.
 
 ## § 210
-<!-- {"label":"§ 210","id":"NOR40030194","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
+<!-- {"label":"§ 210","id":"NOR40243652","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
-**§. 210.**
-(1) Bei Angabe des Inhaltes des tatsächlichen Vorbringens und der Beweisanbote ist nach Tunlichkeit auf die vorbereitenden Schriftsätze Bezug zu nehmen; soweit vorbereitende Schriftsätze vorliegen, genügt es, wenn alle erheblichen Abweichungen des mündlichen Vorbringens protokolliert werden.
-(2) Eine Protokollirung der einzelnen Parteivorträge ist unstatthaft. Entwürfe zu Verhandlungsprotokollen dürfen nicht angenommen werden.
-(3) Die Weigerung der Parteien, am Protokollirungsacte theilzunehmen, hindert die Vornahme der Beurkundung nicht.
+**Unrichtigkeiten des Protokolls, Widerspruch**
+§ 210. (1) Die Parteien haben spätestens am Ende der Tagsatzung auf jene Punkte aufmerksam zu machen, in welchen die im Protokoll enthaltene Darlegung des Verhandlungsinhalts dem tatsächlichen Verlauf und Inhalt der Verhandlung nicht entspricht. Das aufgenommene Protokoll ist den Parteien auf ihren Antrag vorzuspielen oder zur Durchsicht vorzulegen oder vorzulesen. Eine dem Gericht notwendig scheinende Richtigstellung des Protokollinhalts hat durch Ausbesserung des Protokolls zu geschehen. Spricht sich eine Partei gegen die Berichtigung aus, so hat das Gericht hierüber einen Beschluss zu fassen. Bleiben die Erklärungen der Parteien unberücksichtigt, so kann gegen die bezüglichen Angaben des Verhandlungsprotokolls Widerspruch eingelegt werden. Die konkreten Einwendungen gegen die Protokollierung sind im Protokoll festzuhalten. Bei Vertretung durch einen Rechtsanwalt kann vom Gericht angeordnet werden, dass der Widerspruch vom Rechtsanwalt schriftlich abgefasst wird; er wird dem Protokoll als Anhang beigefügt.
+(2) Wird von dem nicht in Vollschrift aufgenommenen Teil des Protokolls eine Übertragung in Vollschrift angefertigt, so kann die Partei gegen Fehler der Übertragung binnen drei Tagen ab Zustellung Widerspruch erheben. Der Widerspruch kann mit Schriftsatz oder, wenn die Partei nicht durch einen Rechtsanwalt vertreten ist, mündlich zu Protokoll erklärt werden. Infolge erhobenen Widerspruchs kann die Übertragung vom Gericht entsprechend geändert werden.
+(3) Die Aufnahme auf dem Tonträger darf erst gelöscht werden, wenn seit Ablauf der Frist zur Erhebung des Widerspruches (Abs. 2) ein Monat verstrichen ist oder, wenn Widerspruch gegen die Übertragung erhoben wird, erst mit Rechtskraft der Entscheidung über den Widerspruch. Dies gilt sinngemäß für das in Kurzschrift aufgenommene Protokoll.
+(4) Offenbare Unrichtigkeiten der Aufnahme oder der Übertragung des Protokolls können auch nachträglich jederzeit vom Gericht berichtigt werden.
+(5) Gegen die die Protokollierung betreffenden Beschlüsse und Verfügungen ist ein abgesondertes Rechtsmittel nicht zulässig.
 
 ## § 211
-<!-- {"label":"§ 211","id":"NOR12020344","since":"1898-01-01"} -->
+<!-- {"label":"§ 211","id":"NOR40243653","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
-**§. 211.**
-(1) Die im §. 209 vorgeschriebene Protokollirung kann auch in der Art geschehen, dass der Vorsitzende oder der die Verhandlung leitende Einzelrichter unverzüglich nach Beendigung der Parteiverhandlung in Gegenwart der Parteien (§. 210 Absatz 3) den aus ihrem Vorbringen sich ergebenden Sachverhalt in übersichtlicher Zusammenfassung darlegt und diese Darstellung, soweit thunlich, unter Bezugnahme auf den Inhalt der Processacten zu Protokoll gebracht wird.
-(2) Wenn der Umfang des Verhandlungsstoffes oder andere Umstände eine frühere Beurkundung nothwendig oder zweckmäßig erscheinen lassen, so kann eine derartige Protokollirung auch schon während der mündlichen Verhandlung in der Weise stattfinden, dass der Inhalt einzelner Abschnitte der Verhandlung (§§. 188, 189) zusammengefaßt und zu Protokoll gebracht wird.
+**Beweiskraft des Protokolls**
+§ 211. (1) Soweit nicht ein ausdrücklicher Widerspruch einer Partei vorliegt, liefert das in Entsprechung der vorstehenden Vorschriften errichtete Protokoll über den Verlauf und Inhalt der Verhandlung vollen Beweis.
+(2) Die Beobachtung der für die mündliche Verhandlung vorgeschriebenen Förmlichkeiten kann nur durch das Protokoll bewiesen werden.
+(3) Die Beweiskraft der protokollarischen Beurkundung wird durch einen Wechsel in der Person des Richters nicht berührt.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR12020345","since":"1920-04-02","amended_by":"StGBl. Nr. 116/1920"} -->
+<!-- {"label":"§ 212","id":"NOR40243654","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
-**§. 212.**
-(1) Das aufgenommene Protokoll ist den Parteien zur Durchsicht vorzulegen oder vorzulesen und von ihnen zu unterschreiben. Den Parteien ist gestattet, nach der Einsichtnahme oder Verlesung des Protokolles auf jene Punkte aufmerksam zu machen, in welchen die im Protokolle enthaltene Darlegung des Verhandlungsinhaltes dem thatsächlichen Verlaufe der Verhandlung nicht entspricht. Eine dem Gerichte nothwendig scheinende Richtigstellung des Protokollsinhaltes hat durch einen Anhang zum Protokolle zu geschehen. Bleiben dagegen die Erklärungen der Parteien unberücksichtigt, so kann gegen die bezüglichen Angaben des Verhandlungsprotokolles Widerspruch eingelegt werden.
-(2) Wenn aus diesem oder aus einem anderen Grunde von einer Partei gegen einzelne Angaben des Protokolles Widerspruch erhoben wird, ist in einem Anhange zum Protokolle zu bemerken, dass und welche Einwendungen gegen die Protokollirung erhoben wurden.
-(3) Bei Vertretung durch einen Rechtsanwalt kann vom Gerichte angeordnet werden, dass der Widerspruch durch das Überreichen einer kurzen, dem Protokolle als Anlage beizufügenden Niederschrift festgestellt werde.
-(4) Die vorstehenden Bestimmungen finden auch auf das in Kurzschrift aufgenommene Protokoll (§ 209 letzter Absatz) Anwendung.
-(5) Von dem in Kurzschrift aufgenommenen Teile des Protokolls ist eine Übertragung in Vollschrift anzufertigen, vom Richter und Schriftführer zu unterschreiben und binnen drei Tagen nach Schluß der Tagsatzung dem Protokoll als Beilage anzufügen. Die Partei kann binnen drei weiteren Tagen in die Übertragung Einsicht nehmen und gegen Fehler der Übertragung Widerspruch erheben. Der Partei ist, wenn sie dies bei der Tagsatzung beantragt hat, eine Abschrift der Übertragung binnen drei Tagen nach Schluß der Tagsatzung zuzustellen. In diesem Falle beginnt die Frist zur Erhebung des Widerspruches gegen Fehler der Übertragung mit dem Tage nach Zustellung. Der Widerspruch kann mündlich oder mit Schriftsatz erklärt werden. Infolge erhobenen Widerspruches kann die Übertragung vom Gerichte entsprechend geändert werden. Offenbare Unrichtigkeiten der Aufnahme oder der Übertragung können auch nachträglich jederzeit vom Gerichte berichtigt werden.
-(6) Die Übertragung in Vollschrift entfällt, wenn die Rechtssache durch Vergleich, Zurücknahme der Klage oder Anerkenntnisurteil bei dieser Tagsatzung erledigt und keine Protokollsabschrift begehrt wurde. Der Vergleich, die Erklärung der Zurücknahme der Klage und das Anerkenntnis sind in solchem Falle in Vollschrift zu protokollieren.
-
-## § 212a
-<!-- {"label":"§ 212a","id":"NOR12020346","since":"1973-05-01","amended_by":"BGBl. Nr. 121/1973"} -->
-
-§ 212a. (1) Hat der Vorsitzende von der Beiziehung eines Schriftführers abgesehen (§ 207 Abs. 3), so kann er sich für die Abfassung des Verhandlungsprotokolls eines Schallträgers bedienen. Die Angaben des § 207 Abs. 1 und die Feststellung, daß für den übrigen Teil des Protokolls ein Schallträger verwendet wird, sind auf jeden Fall in Vollschrift in das Verhandlungsprotokoll aufzunehmen.
-(2) Der § 212 ist sinngemäß anzuwenden. An Stelle der im § 212 Abs. 1 vorgesehenen Einsichtnahme oder Verlesung des Protokolls können die Parteien die Wiedergabe der Aufnahme verlangen; dies ist im Verhandlungsprotokoll zu beurkunden.
-(3) Die Aufnahme auf dem Schallträger darf erst gelöscht werden, wenn seit Ablauf der Frist zur Erhebung des Widerspruches (§ 212 Abs. 5) ein Monat verstrichen ist.
+**Außerhalb einer Verhandlung aufgenommene Protokolle**
+§ 212. Die vorstehenden Bestimmungen dieses Titels gelten auch für Protokolle, die außerhalb einer mündlichen Verhandlung aufgenommen werden.
 
 ## § 213
-<!-- {"label":"§ 213","id":"NOR12020347","since":"1898-01-01"} -->
+<!-- {"label":"§ 213","id":"NOR40243655","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
-**§. 213.**
-(1) Kann eine Partei gar nicht oder nur mittels eines Handzeichens unterfertigen, so ist deren Name dem Protokolle durch den Schriftführer beizusetzen.
-(2) Entfernt sich eine Partei vor Vornahme der Protokollirung oder wird die Unterfertigung des Protokolles von ihr abgelehnt, so sind diese Vorgänge sowie die von der Partei dafür geltend gemachten Gründe in einem Anhange zum Protokolle anzugeben.
-(3) Dem Protokolle hat der Vorsitzende oder der die Verhandlung leitende Einzelrichter, der Schriftführer und ein der Verhandlung etwa beigezogener Dolmetsch seine Unterschrift beizusetzen. Bei Verhinderung des Vorsitzenden unterschreibt an dessen Statt das älteste Mitglied des Senates.
-
-## § 214
-<!-- {"label":"§ 214","id":"NOR12020348","since":"1898-01-01"} -->
-
-**§. 214.**
-(1) Gegen die die Protokollirung betreffenden Beschlüsse und Verfügungen der die Verhandlung leitenden Einzelrichter ist ein abgesondertes Rechtsmittel nicht zulässig.
-(2) Wird im Verfahren vor Gerichtshöfen gegen die bezüglichen Beschlüsse und Verfügungen des Vorsitzenden Einsprache erhoben, so hat darüber der Senat zu entscheiden. Gegen dessen Entscheidung findet ein abgesondertes Rechtsmittel nicht statt.
-
-## § 215
-<!-- {"label":"§ 215","id":"NOR12020349","since":"1898-01-01"} -->
-
-**§. 215.**
-(1) Soweit nicht ein ausdrücklicher Widerspruch einer Partei vorliegt, liefert das in Gemäßheit der vorstehenden Vorschriften errichtete Protokoll über den Verlauf und Inhalt der Verhandlung vollen Beweis.
-(2) Die Beobachtung der für die mündliche Verhandlung vorgeschriebenen Förmlichkeiten kann nur durch das Protokoll bewiesen werden.
-(3) Die Beweiskraft der protokollarischen Beurkundung wird durch einen Wechsel in der Person der Richter nicht berührt.
-
-## § 216
-<!-- {"label":"§ 216","id":"NOR12020350","since":"1898-01-01"} -->
-
-**Außerhalb einer Verhandlung aufgenommene Protokolle.**
-**§. 216.**
-(1) Die Protokolle, welche außerhalb einer mündlichen Verhandlung aufgenommen werden, haben nebst den im §. 207 erwähnten Angaben und den gemäß §. 208 etwa vorzunehmenden Feststellungen eine kurze Darstellung der Amtshandlung und eine gedrängte Angabe des Inhaltes des thatsächlichen Vorbringens der streitenden Theile oder dritter zugezogener Personen zu enthalten.
-(2) Die Bestimmungen der §§. 209 bis 215 haben auch für diese Protokolle Geltung.
-
-## § 217
-<!-- {"label":"§ 217","id":"NOR12020351","since":"1898-01-01"} -->
-
-**Protokollsinhalt.**
-**§. 217.**
-(1) Der Inhalt des Verhandlungsprotokolles und seiner Beilagen, dann der im Laufe eines Rechtsstreites durch einen beauftragten oder ersuchten Richter aufgenommenen und dem erkennenden Gerichte vorliegenden Protokolle und ihrer Beilagen ist von amtswegen zu beachten.
-(2) Wenn die Parteien bei der durch einen beauftragten oder ersuchten Richter vorgenommenen Amtshandlung nicht anwesend waren, ist ihnen, sofern nicht die Bestimmungen des §. 193 Absatz 3, zur Anwendung kommen, vor der Entscheidung Gelegenheit zu geben, sich in mündlicher Verhandlung über die Ergebnisse der bezüglichen Amtshandlung und die Angaben der eingesendeten Acten zu äußern.
+**Bedeutung des Protokollinhalts**
+§ 213. Der Inhalt des Verhandlungsprotokolls, des im Laufe eines Rechtsstreites durch einen beauftragten oder ersuchten Richter aufgenommenen Protokolls und des außerhalb einer Verhandlung aufgenommenen Protokolls samt deren jeweiligen Anlagen, die dem erkennenden Gericht vorliegen, sind von Amts wegen zu beachten.
 
 ## § 218
 <!-- {"label":"§ 218","id":"NOR12020352","since":"1898-01-01"} -->
@@ -1590,12 +1539,12 @@ Den Parteien sind auf ihr Verlangen und auf ihre Kosten Ausfertigungen des Vergl
 Jede Partei kann zur Begründung ihrer Anträge auch auf die ihr auf Veranlassung des Gegners zugestellten Schriftstücke Bezug nehmen. Sie kann, wenn diese Schriftstücke in Verlust gerathen sind, und sich auch kein Exemplar derselben bei Gericht befindet, verlangen, dass ihr der Gegner gestatte, auf ihre Kosten von den in seinen Händen befindlichen bezüglichen Schriftstücken Abschriften zu nehmen.
 
 ## § 219
-<!-- {"label":"§ 219","id":"NOR40203116","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 219","id":"NOR40243656","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **§. 219.**
-(1) Die Parteien können in sämtliche ihre Rechtssache betreffenden, bei Gericht befindlichen Akten (Prozessakten), mit Ausnahme der Entwürfe zu Urteilen und Beschlüssen, der Protokolle über Beratungen und Abstimmungen des Gerichtes und solcher Schriftstücke, welche Disziplinarverfügungen enthalten, Einsicht nehmen und sich davon auf ihre Kosten Abschriften (Kopien) und Auszüge (Ausdrucke) erteilen lassen.
+(1) Die Parteien können in sämtliche ihre Rechtssache betreffenden, bei Gericht befindlichen Akten (Prozessakten), mit Ausnahme der Entwürfe zu Urteilen und Beschlüssen, der Protokolle über Beratungen und Abstimmungen des Gerichtes und solcher Schriftstücke, welche Disziplinarverfügungen enthalten, sowie anderer kraft ausdrücklicher Anordnung der Akteneinsicht entzogener Aktenstücke, Einsicht nehmen und sich davon auf ihre Kosten Abschriften (Kopien) und Auszüge (Ausdrucke) erteilen lassen.
 (2) Mit Zustimmung beider Parteien können auch dritte Personen in gleicher Weise Einsicht nehmen und auf ihre Kosten Abschriften (Kopien) und Auszüge (Ausdrucke) erhalten, soweit dem nicht überwiegende berechtigte Interessen eines anderen oder überwiegende öffentliche Interessen im Sinne des Art. 23 Abs. 1 DSGVO entgegenstehen. Fehlt eine solche Zustimmung, so steht einem Dritten die Einsicht und Abschriftnahme überdies nur insoweit zu, als er ein rechtliches Interesse glaubhaft macht.
-(3) Die von einer Partei dem Gerichte übergebenen Schriftstücke sind dieser Partei auf ihr Begehren wieder auszufolgen, wenn der Zweck der Aufbewahrung entfallen ist.
+(Anm.: Abs. 3 aufgehoben durch Art. 2 Z 18, BGBl. I Nr. 61/2022)
 (4) Zum Zweck der nicht personenbezogenen Auswertung für die Statistik, für wissenschaftliche Arbeiten oder für vergleichbare, im öffentlichen Interesse liegende Untersuchungen können das Bundesministerium für Justiz und die Vorsteher der Gerichte auf Ersuchen des Leiters einer anerkannten wissenschaftlichen Einrichtung die Einsicht in Akten, die Herstellung von Abschriften (Ablichtungen) und die Übermittlung von Daten aus solchen bewilligen. Die so erlangten Daten dürfen nicht für andere Zwecke verwendet werden.
 
 ## § 220
@@ -1651,13 +1600,13 @@ Jede Partei kann zur Begründung ihrer Anträge auch auf die ihr auf Veranlassun
 (3) Im übrigen sind auf die Klageschrift die allgemeinen Vorschriften über vorbereitende Schriftsätze anzuwenden.
 
 ## § 227
-<!-- {"label":"§ 227","id":"NOR12020361","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 227","id":"NOR40243657","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **§. 227.**
 (1) Mehrere Ansprüche des Klägers gegen denselben Beklagten können, auch wenn sie nicht zusammenzurechnen sind (§ 55 JN), in derselben Klage geltend gemacht werden, wenn für sämtliche Ansprüche
 - 1. das Prozeßgericht zuständig und
 - 2. dieselbe Art des Verfahrens zulässig ist.
-(2) Jedoch können Ansprüche, die den im § 49 Abs. 1 Z 1 JN bezeichneten Betrag nicht übersteigen, mit solchen Ansprüchen verbunden werden, die ihn übersteigen, ferner Ansprüche, die vor den Einzelrichter gehören, mit solchen, die vor den Senat gehören. Im ersten Fall richtet sich die Zuständigkeit nach dem höheren Betrag; im zweiten Fall ist der Senat zur Entscheidung über sämtliche Ansprüche berufen.
+(2) Jedoch können Ansprüche, die den im § 49 Abs. 1 JN bezeichneten Betrag nicht übersteigen, mit solchen Ansprüchen verbunden werden, die ihn übersteigen, ferner Ansprüche, die vor den Einzelrichter gehören, mit solchen, die vor den Senat gehören. Im ersten Fall richtet sich die Zuständigkeit nach dem höheren Betrag; im zweiten Fall ist der Senat zur Entscheidung über sämtliche Ansprüche berufen.
 
 ## § 228
 <!-- {"label":"§ 228","id":"NOR12020362","since":"1898-01-01"} -->
@@ -1722,13 +1671,13 @@ Die Veräußerung einer in Streit verfangenen Sache oder Forderung hat auf den P
 (5) Es ist weder eine Änderung der Klage noch eine Änderung der Partei, wenn die Parteibezeichnung auf diejenige Person richtiggestellt wird, von der oder gegen die nach dem Inhalt der Klage in einer jeden Zweifel ausschließenden Weise, etwa durch die Anführung der Bezeichnung ihres Unternehmens, das Klagebegehren erhoben worden ist. Eine solche Berichtigung ist in jeder Lage des Verfahrens auf Antrag oder von Amts wegen vorzunehmen, gegebenenfalls durch die Anwendung der §§ 84 und 85.
 
 ## § 236
-<!-- {"label":"§ 236","id":"NOR12038058","since":"1995-10-01","amended_by":"BGBl. Nr. 519/1995"} -->
+<!-- {"label":"§ 236","id":"NOR40243658","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **Zwischenantrag auf Feststellung.**
 **§. 236.**
 (1) Der Kläger kann ohne Zustimmung des Beklagten bis zum Schlusse der mündlichen Verhandlung, über welche das Urtheil ergeht, den Antrag stellen, dass ein im Laufe des Processes streitig gewordenes Rechtsverhältnis oder Recht, von dessen Bestehen oder Nichtbestehen die Entscheidung über das Klagebegehren ganz oder zum Theile abhängt, in dem über die Klage ergehenden oder in einem demselben vorausgehenden Urtheile festgestellt werde.
 (2) Diese Bestimmung kommt nicht zur Anwendung, wenn über den Gegenstand des neuen Antrages nur in einem besonderen, für Angelegenheiten dieser Art ausschließlich vorgeschriebenen Verfahren verhandelt werden kann, oder wenn die Vorschriften über die sachliche Zuständigkeit der Gerichte der beantragten Entscheidung entgegenstehen.
-(3) Ein neuer Antrag kann auch eine Anerkennung von Akten oder Urkunden, die im Ausland errichtet wurden (§§ 79 bis 86a EO) zum Gegenstand haben; in diesem Fall ist der Abs. 2 nicht anzuwenden.
+(3) Ein neuer Antrag kann auch eine Anerkennung von Akten oder Urkunden, die im Ausland errichtet wurden (§§ 403 ff EO) zum Gegenstand haben; in diesem Fall ist der Abs. 2 nicht anzuwenden.
 
 ## § 237
 <!-- {"label":"§ 237","id":"NOR40030216","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
@@ -1819,11 +1768,11 @@ Die in §. 237 bezeichneten Rechtsfolgen treten auch dann ein, wenn eine Klage i
 (2) Der Bundesminister für Justiz wird ermächtigt, zur Ermöglichung einer zweckmäßigeren Behandlung der Eingaben (§ 74) im Mahnverfahren mit Verordnung Formblätter einzuführen, deren sich der Kläger bei solchen Eingaben zu bedienen hat. Diese Formblätter sind so auszugestalten, dass sie der Kläger auch leicht und sicher verwenden kann.
 
 ## § 251
-<!-- {"label":"§ 251","id":"NOR40057884","since":"2005-01-01","amended_by":"BGBl. I Nr. 128/2004"} -->
+<!-- {"label":"§ 251","id":"NOR40243659","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 § 251. Für das Mahnverfahren, das mit Hilfe automationsunterstützter Datenverarbeitung durchgeführt wird, gelten folgende Besonderheiten:
-- 1. Klagen und andere Schriftsätze im Mahnverfahren können in einfacher Ausfertigung und ohne Beibringung von Rubriken überreicht werden; § 81 Abs. 1 bleibt unberührt.
-- 2. An die Stelle der Zustellung der Klage tritt die Zustellung des Zahlungsbefehls, wenn dieser den Klagsinhalt vollständig wiedergibt oder ihm eine Abschrift der Klage sowie die vom Kläger vorzulegenden (§ 81 Abs. 1) Abschriften ihrer Beilagen angeschlossen sind; das gilt sinngemäß für andere Anträge im Mahnverfahren und die hierüber ergehenden Beschlüsse.
+(Anm.: Z 1 aufgehoben durch Art. 2 Z 21, BGBl. I Nr. 61/2022)
+- 2. An die Stelle der Zustellung der Klage tritt die Zustellung des Zahlungsbefehls, wenn dieser den Klagsinhalt vollständig wiedergibt oder ihm eine Abschrift der Klage sowie Abschriften ihrer Beilagen angeschlossen sind; das gilt sinngemäß für andere Anträge im Mahnverfahren und die hierüber ergehenden Beschlüsse.
 - 3. Ergeht ein Auftrag zur Verbesserung einer Eingabe (§ 84), weil sich der Kläger nicht des hiefür eingeführten Formblatts bedient hat, so ist diesem Auftrag das entsprechende Formblatt anzuschließen.
 (Anm.: Z 4 und 5 aufgehoben durch BGBl. I Nr. 128/2004)
 
@@ -2049,10 +1998,11 @@ Mit Beweisaufnahmen, welche außerhalb der Verhandlungstagsatzung am Orte des Pr
 (2) Wenn im Verlaufe der durch einen beauftragten oder ersuchten Richter stattfindenden Beweisaufnahme behufs Durchführung oder Vollendung der Beweisaufnahme an ein anderes Gericht ein Ersuchen gestellt werden muss, so ist dasselbe unmittelbar von dem mit der Beweisaufnahme betrauten Richter zu stellen. Derselbe ist auch befugt, ein anderes Gericht um die Aufnahme des Beweises zu ersuchen, falls sich Gründe ergeben, welche die Beweisaufnahme vor diesem Gerichte als sachgemäß erscheinen lassen.
 
 ## § 286
-<!-- {"label":"§ 286","id":"NOR12020422","since":"1898-01-01"} -->
+<!-- {"label":"§ 286","id":"NOR40243660","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **§. 286.**
 (1) Der Vorsitzende hat die von dem beauftragten oder ersuchten Richter vorgelegten Protokolle und sonstigen Acten über die Beweisaufnahme zu prüfen und, falls er Mängel wahrnimmt, die erforderlichen Verbesserungen oder Vervollständigungen zu veranlassen. Die Beweisaufnahme-Acten sind sodann unter gleichzeitiger Verständigung der Parteien bis zur nächsten, zur mündlichen Verhandlung bestimmten Tagsatzung der Einsichtnahme der Parteien offen zu halten.
+(1a) Wenn die Parteien bei der durch einen beauftragten oder ersuchten Richter oder einer außerhalb einer Verhandlung vorgenommenen Amtshandlung nicht anwesend waren, ist ihnen, sofern nicht die Bestimmungen des § 193 Abs. 3 zur Anwendung kommen, vor der Entscheidung Gelegenheit zu geben, sich in mündlicher Verhandlung zu den Ergebnissen dieser Amtshandlung zu äußern.
 (2) Über den in der Zwischenzeit von einer Partei gestellten Antrag, einzelne Mängel der Beweisaufnahme zu beheben oder diese Beweisaufnahme zu ergänzen, hat der Vorsitzende zu entscheiden. Die hiedurch etwa nothwendig werdenden Verfügungen sind gleichfalls vom Vorsitzenden ohne Aufschub zu erlassen. Der Antrag kann auch mündlich angebracht werden.
 (3) Ergibt sich erst bei der mündlichen Verhandlung die Nothwendigkeit einer Ergänzung oder Wiederholung der Beweisaufnahme, so hat das Gericht die der Sachlage entsprechenden Anordnungen zu treffen. Dasselbe kann auch anordnen, dass die Ergänzung oder Wiederholung der Beweisaufnahme in der mündlichen Verhandlung selbst stattfinde.
 
@@ -2160,10 +2110,11 @@ Auf Papier oder elektronisch errichtete Privaturkunden begründen, sofern sie vo
 Ob und in melchem Maße Durchstreichungen, Radirungen und andere Auslöschungen, Einschaltungen oder sonstige äußere Mängel einer Urkunde deren Beweiskraft mindern oder dieselbe ganz aufheben, hat das Gericht nach §. 272 zu beurtheilen.
 
 ## § 297
-<!-- {"label":"§ 297","id":"NOR40030248","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
+<!-- {"label":"§ 297","id":"NOR40243661","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **Beweisantretung.**
-§ 297. Beruft sich eine Partei zum Beweis ihrer Angaben auf Urkunden, so hat sie die maßgeblichen Stellen bestimmt anzugeben oder hervorzuheben. Diese Urkunden sind dem Gericht von der Partei in geordneter und übersichtlicher Form vorzulegen, falls nicht das Gericht selbst die Herbeischaffung und Vorlegung der Urkunden zu veranlassen hat.
+§ 297. (1) Beruft sich eine Partei zum Beweis ihrer Angaben auf Urkunden, so hat sie die maßgeblichen Stellen bestimmt anzugeben oder hervorzuheben. Diese Urkunden sind dem Gericht von der Partei in geordneter und übersichtlicher Form vorzulegen, falls nicht das Gericht selbst die Herbeischaffung und Vorlegung der Urkunden zu veranlassen hat.
+(2) Die Urkunden sind dem Gericht in Abschrift vorzulegen, sofern nicht ausdrücklich anderes angeordnet ist. Ist dies unmöglich oder untunlich, so können sie auch in Urschrift vorgelegt werden. Werden Urkunden nicht in der mündlichen Verhandlung vorgelegt, so ist in dem Schriftsatz, mit dem die Urschriften vorgelegt werden, darauf hinzuweisen, dass und welche Urkunden in Urschrift vorgelegt werden (§ 75 Z 2).
 
 ## § 298
 <!-- {"label":"§ 298","id":"NOR12020434","since":"1898-01-01"} -->
@@ -2175,10 +2126,10 @@ Ob und in melchem Maße Durchstreichungen, Radirungen und andere Auslöschungen,
 (3) Der Gegner des Beweisführers ist zur Erklärung über die vorgelegte Urkunde aufzufordern.
 
 ## § 299
-<!-- {"label":"§ 299","id":"NOR12020435","since":"1898-01-01"} -->
+<!-- {"label":"§ 299","id":"NOR40243662","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **§. 299.**
-Hat die Partei nur eine Abschrift der Urkunde vorgelegt, so kann ihr auf Antrag der Gegenpartei oder von amtswegen die Vorlage der Urschrift aufgetragen werden. Ob und inwieweit ungeachtet der Nichtbefolgung dieses Auftrages der vorgelegten Abschrift infolge ihrer Beglaubigung, ihres Alters, ihres Ursprunges oder aus anderen Gründen Glauben beizumessen ist, hat das Gericht nach seinem Ermessen zu entscheiden. Hiebei sind die für die Unterlassung der Vorlage der Urschrift geltend gemachten Gründe und die sonstigen Umstände des einzelnen Falles sorgfältig zu würdigen.
+Hat die Partei eine Abschrift der Urkunde vorgelegt, so kann ihr auf Antrag der Gegenpartei oder von amtswegen die Vorlage der Urschrift aufgetragen werden. Ob und inwieweit ungeachtet der Nichtbefolgung dieses Auftrages der vorgelegten Abschrift infolge ihrer Beglaubigung, ihres Alters, ihres Ursprunges oder aus anderen Gründen Glauben beizumessen ist, hat das Gericht nach seinem Ermessen zu entscheiden. Hiebei sind die für die Unterlassung der Vorlage der Urschrift geltend gemachten Gründe und die sonstigen Umstände des einzelnen Falles sorgfältig zu würdigen.
 
 ## § 300
 <!-- {"label":"§ 300","id":"NOR12020436","since":"1898-01-01"} -->
@@ -2232,10 +2183,10 @@ Die Vorlage anderer Urkunden kann verweigert werden:
 - 5. wenn andere gleich wichtige Gründe vorhanden sind, welche die Verweigerung der Vorlage rechtfertigen.
 
 ## § 306
-<!-- {"label":"§ 306","id":"NOR12020442","since":"1898-01-01"} -->
+<!-- {"label":"§ 306","id":"NOR40243663","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **§. 306.**
-Wenn einer der im §. 305 angeführten Gründe nur einzelne Theile des Inhaltes einer Urkunde betrifft, so ist ein beglaubigter Auszug der Urkunde vorzulegen.
+Wenn einer der im §. 305 angeführten Gründe nur einzelne Theile des Inhaltes einer Urkunde betrifft, so ist ein Auszug der Urkunde vorzulegen. § 299 ist mit der Maßgabe anzuwenden, dass anstelle der Urschrift ein beglaubigter Auszug der Urkunde vorzulegen ist.
 
 ## § 307
 <!-- {"label":"§ 307","id":"NOR12020443","since":"1898-01-01"} -->
@@ -2308,11 +2259,10 @@ Eine Partei, welche die Echtheit einer Urkunde in muthwilliger Weise bestritten 
 (2) Über das Ergebnis der Schriftvergleichung ist vom Gerichte nach freier Überzeugung zu entscheiden.
 
 ## § 316
-<!-- {"label":"§ 316","id":"NOR12020452","since":"1898-01-01"} -->
+<!-- {"label":"§ 316","id":"NOR40243664","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **Gerichtliche Aufbewahrung von Urkunden.**
-**§. 316.**
-Urkunden, deren Echtheit bestritten ist oder deren Inhalt verändert sein soll, können bis zur rechtskräftigen Erledigung des Processes bei Gericht zurückbehalten werden, sofern nicht ihre Ausfolgung an eine andere Behörde im Interesse der öffentlichen Ordnung erforderlich ist.
+§ 316. Urkunden, die in Urschrift vorgelegt werden, sind in Abschrift zum Akt zu nehmen. Die Urschriften sind demjenigen, der sie vorgelegt hat, bei erster Gelegenheit zurückzustellen. Urkunden, bei denen es unmöglich oder untunlich ist, eine Abschrift zum Akt zu nehmen oder deren Echtheit bestritten ist oder deren Inhalt verändert sein soll, sind bis zur rechtskräftigen Erledigung des Verfahrens bei Gericht zurückzubehalten, sofern nicht ihre Ausfolgung an eine andere Behörde im Interesse der öffentlichen Ordnung erforderlich ist.
 
 ## § 317
 <!-- {"label":"§ 317","id":"NOR40072250","since":"2007-01-01","amended_by":"BGBl. I Nr. 164/2005"} -->
@@ -2594,13 +2544,13 @@ Die Vorschriften über den Zeugenbeweis finden auch Anwendung, insoweit zum Bewe
 (3) Öffentliche Beamten sind überdies auch dann zu entheben, wenn ihnen die Verwendung als Sachverständige von ihren Vorgesetzten aus dienstlichen Rücksichten untersagt wird oder wenn sie durch besondere Anordnungen der Pflicht, sich als Sachverständige verwenden zu lassen, enthoben sind.
 
 ## § 354
-<!-- {"label":"§ 354","id":"NOR12020490","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
+<!-- {"label":"§ 354","id":"NOR40243665","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **Folgen von Weigerung und Säumnis**
 **§. 354.**
 (1) Wenn ein zur Erstattung des Gutachtens bestellter Sachverständiger die Abgabe des Gutachtens ohne genügenden Grund verweigert, ohne genügende Entschuldigung das Gutachten nicht in der festgesetzten Frist erstattet oder trotz ordnungsgemäßer Ladung bei der zur Beweisaufnahme bestimmten Tagsatzung nicht erscheint, ist ihm der Ersatz der durch seine Weigerung oder seine Säumnis verursachten Kosten durch Beschluß aufzuerlegen; außerdem ist der Sachverständige in eine Ordnungsstrafe oder bei mutwilliger Verweigerung der Abgabe des Gutachtens in eine Mutwillensstrafe zu verfällen. In bezug auf diese Beschlußfassungen sind die §§ 326, 333 und 334 sinngemäß anzuwenden.
-(2) Anstatt des ungehorsamen Sachverständigen kann ein anderer Sachverständiger bestellt werden.
-(3) Der ungehorsame Sachverständige haftet nebst dem Kostenersatze für allen weiteren den Parteien durch die ihm zur Last fallende Vereitlung oder Verzögerung der Beweisführung verursachten Schaden.
+(2) In den Fällen des Abs. 1 kann auch ein anderer Sachverständiger bestellt werden.
+(3) Der seine Pflichten verletzende Sachverständige haftet nebst dem Kostenersatze für allen weiteren den Parteien durch die ihm zur Last fallende Vereitlung oder Verzögerung der Beweisführung verursachten Schaden.
 
 ## § 355
 <!-- {"label":"§ 355","id":"NOR12020491","since":"1898-01-01"} -->
@@ -2619,10 +2569,11 @@ Die Vorschriften über den Zeugenbeweis finden auch Anwendung, insoweit zum Bewe
 (2) Die Entscheidung erfolgt, wenn die Ablehnung nicht bei einer Tagsatzung vorgebracht wird, ohne vorhergehende mündliche Verhandlung. Die ablehnende Partei hat die von ihr angegebenen Gründe der Ablehnung auf Verlangen des Gerichtes vor der Entscheidung glaubhaft zu machen. Wird der Ablehnung stattgegeben, so ist ohne Aufschub die Bestellung eines anderen Sachverständigen zu veranlassen.
 
 ## § 357
-<!-- {"label":"§ 357","id":"NOR40030249","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
+<!-- {"label":"§ 357","id":"NOR40243666","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **Beweisaufnahme**
 § 357. (1) Das erkennende Gericht oder der mit der Leitung der Beweisaufnahme betraute Richter kann auch die schriftliche Begutachtung anordnen. Dabei hat das Gericht dem Sachverständigen eine angemessene Frist zu setzen, binnen der er das schriftliche Gutachten zu erstatten hat. Ist die Einhaltung der dem Sachverständigen vom Gericht gesetzten Frist für diesen nicht möglich, so hat er dies dem Gericht binnen 14 Tagen ab Zustellung des Auftrags mitzuteilen und anzugeben, ob überhaupt und innerhalb welcher Frist ihm die Erstattung des Gutachtens möglich ist. Das Gericht kann dem Sachverständigen die Frist verlängern.
+(1a) Sachverständige, die zum Zeitpunkt der Befassung oder der Bestellung durch das Gericht in mehr als zehn Verfahren die ihnen von der beauftragenden Stelle gesetzte oder bereits verlängerte Frist zur Erstattung eines schriftlichen Gutachtens überschritten haben, haben diesen Umstand dem Gericht unverzüglich mitzuteilen und diesem gegenüber gegebenenfalls zugleich glaubhaft zu machen, dass für die Einhaltung der vom Gericht in Aussicht genommenen oder gesetzten Frist zur Gutachtenserstattung hinreichend vorgekehrt ist.
 (2) Wird das Gutachten schriftlich erstattet, so sind die Sachverständigen verpflichtet, auf Verlangen über das schriftliche Gutachten mündliche Aufklärungen zu geben oder dieses bei der mündlichen Verhandlung zu erläutern.
 
 ## § 358
@@ -2907,11 +2858,12 @@ Wenn eine Partei eine Erklärung abgegeben hat, in welcher sie sich erbietet, di
 Wenn der Beklagte den gegen ihn erhobenen Anspruch bei der mündlichen Streitverhandlung ganz oder zum Theile anerkennt, so ist auf Antrag des Klägers dem Anerkenntnis gemäß durch Urtheil zu entscheiden.
 
 ## § 396
-<!-- {"label":"§ 396","id":"NOR40030254","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
+<!-- {"label":"§ 396","id":"NOR40243667","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **Versäumungsurteil**
 § 396. (1) Erstattet der Beklagte die Klagebeantwortung nicht rechtzeitig, so ist auf Antrag des Klägers ein Versäumungsurteil zu fällen. Sein auf den Gegenstand des Rechtsstreites bezügliches tatsächliches Vorbringen ist für wahr zu halten, soweit es nicht durch die vorliegenden Beweise widerlegt wird, und auf dieser Grundlage über das Klagebegehren zu erkennen.
 (2) Bleibt eine der Parteien nach rechtzeitig erstatteter Klagebeantwortung oder nach rechtzeitigem Einspruch von einer Tagsatzung aus, bevor sie sich durch mündliches Vorbringen zur Hauptsache in den Streit eingelassen hat, so ist auf Antrag der erschienenen Partei ein Versäumungsurteil nach Abs. 1 zu fällen.
+(2a) Mit dem Antrag auf Erlassung eines Versäumungsurteils ist ein zur Herstellung einer Ausfertigung in gekürzter Form geeigneter Schriftsatz (Rubrik) vorzulegen.
 (3) Hat aber der Beklagte eine noch wahrzunehmende Prozesseinrede erhoben, so kann ein Versäumungsurteil nicht vor ihrer Verwerfung gefällt werden.
 (4) Die Folgen der Versäumung (§ 144) treten von selbst ein. § 145 ist nicht anzuwenden.
 
@@ -3042,12 +2994,13 @@ Wird in einem Urtheile ein Gegenstand zuerkannt, der nicht in einem Geldbetrage 
 Die Berathung und Abstimmung der Richter ist nicht öffentlich. In schwierigeren Fällen kann der Vorsitzende für diese Berathung einen Berichterstatter bestellen.
 
 ## § 414
-<!-- {"label":"§ 414","id":"NOR40030260","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
+<!-- {"label":"§ 414","id":"NOR40243668","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **§. 414.**
 (1) Das Urtheil ist auf Grund der mündlichen Verhandlung, und zwar wenn möglich, sogleich nach Schluss derselben zu fällen und zu verkünden. Mit dem Urtheile sind die Entscheidungsgründe zu verkünden. Die Verkündung des Urtheiles ist von der Anwesenheit beider Parteien unabhängig. Bei Versäumungsurteilen kann die Verkündung durch die Bekanntgabe, daß das Urteil nach dem Antrage gefällt wird, ersetzt werden.
 (2) Der Senat kann sich bei der Verkündung, selbst wenn das Urtheil schon in vollständiger schriftlicher Fassung vorliegt, auf die Bekanntgabe des Wortlautes des Urtheilsspruches und auf die Mittheilung der wesentlichsten Entscheidungsgründe beschränken. Die Festsetzung des Kostenbetrages kann bei der Verkündung des Urtheiles der Ausfertigung desselben vorbehalten bleiben und einem Senatsmitgliede übertragen werden. Noch in der Tagsatzung, in der das Urteil verkündet worden ist, ist den Parteien, welche nicht durch einen Rechtsanwalt vertreten sind, ein Schriftstück auszuhändigen, das den verkündeten Urteilsspruch und eine Belehrung über das Erfordernis der Anmeldung einer beabsichtigten Berufung (§ 461 Abs. 2) enthält.
 (3) Der Vorsitzende hat das Urteil in schriftlicher Abfassung binnen vier Wochen nach der Verkündung zur Ausfertigung abzugeben (§ 416 Abs. 2).
+(4) Ist das mit der Abfassung eines in Gegenwart aller Parteien verkündeten Urteils betraute Mitglied eines Senates daran dauernd verhindert, so hat ein anderes Mitglied des Senates das Urteil abzufassen. Sind an der schriftlichen Abfassung alle Mitglieder des Senates dauernd verhindert oder ist ein Einzelrichter an der schriftlichen Abfassung eines in Gegenwart aller Parteien verkündeten Urteils dauernd verhindert, so kann ein solches Urteil von einem anderen Richter auf Grund aller ihm zur Verfügung stehenden Informationen, insbesondere der Beurkundungen in den Protokollen und deren Beilagen, der unzweifelhaft bei der Urteilsverkündung benützten Notizen (Aufschreibungen), der Eintragungen in den Registern oder der Auskünfte der bei der Verkündung anwesenden Personen abgefasst werden, wenn gegen das verkündete Urteil kein Rechtsmittel angemeldet oder die Rechtsmittelanmeldung zurückgezogen oder auf ein Rechtsmittel verzichtet wurde oder das verkündete Urteil ein Versäumungs-, Anerkenntnis- oder Verzichtsurteil ist. In allen anderen Fällen hat das Gericht auszusprechen, dass das verkündete Urteil als nicht gefällt anzusehen ist.
 
 ## § 415
 <!-- {"label":"§ 415","id":"NOR12020552","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -3064,13 +3017,13 @@ Wenn das Urteil nicht sofort nach Schluß der mündlichen Verhandlung gefällt w
 (3) Ein in Anwesenheit beider Parteien verkündetes Urteil auf Grund von Verzicht oder Anerkenntnis wird mit der Verkündung den Parteien gegenüber wirksam und ist in schriftlicher Ausfertigung nur auf Verlangen der Parteien zuzustellen. Das dem Klagebegehren stattgebende Versäumungsurteil wird dem Kläger gegenüber mit der Verkündung (§ 414 Absatz 1) wirksam, eine Ausfertigung dieses Urteils wird dem Kläger nur auf sein Verlangen behändigt.
 
 ## § 417
-<!-- {"label":"§ 417","id":"NOR40105208","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+<!-- {"label":"§ 417","id":"NOR40243669","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **Schriftliche Ausfertigung.**
 **§. 417.**
 (1) Das Urteil hat in schriftlicher Ausfertigung zu enthalten:
 - 1. die Bezeichnung des Gerichtes und die Namen der Richter, die bei der Entscheidung mitgewirkt haben; wenn ein Landesgericht ein Urteil der besonderen Gerichtsbarkeit in Handelssachen oder ein selbständiges Handelsgericht ein Urteil der allgemeinen Gerichtsbarkeit fällt, ist auch dies anzuführen.
-- 2. die Bezeichnung der Parteien nach Namen (Vor- und Zunamen), Beschäftigung, Wohnort und Parteistellung sowie die Bezeichnung ihrer Vertreter; in Personenstandssachen überdies auch den Tag und den Ort der Geburt der Parteien; in den Fällen des § 75a hat die Angabe des Wohnortes zu entfallen;
+- 2. die Bezeichnung der Parteien nach Namen (Vor- und Zunamen), soweit von den Parteien bekanntgegeben Beschäftigung und Geburtsdatum oder Firmenbuchnummer, Wohnort und Parteistellung sowie die Bezeichnung ihrer Vertreter; in Personenstandssachen sind jedenfalls Geburtsdatum und Geburtsort der Parteien anzuführen; in den Fällen des § 75a hat die Angabe des Wohnortes zu entfallen;
 - 3. den Urteilsspruch;
 - 4. die Entscheidungsgründe.
 (2) Der Urteilsspruch und die Entscheidungsgründe sind äußerlich zu sondern. Die Entscheidungsgründe haben in gedrängter Darstellung zu enthalten: das wesentliche Vorbringen und die Anträge der Parteien, die Außerstreitstellungen, die Tatsachenfeststellungen, die Beweiswürdigung und die rechtliche Beurteilung.
@@ -3085,21 +3038,22 @@ Wenn das Urteil nicht sofort nach Schluß der mündlichen Verhandlung gefällt w
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 140/1997)
 
 ## § 418
-<!-- {"label":"§ 418","id":"NOR12020556","since":"1914-08-01","amended_by":"RGBl. Nr. 118/1914"} -->
+<!-- {"label":"§ 418","id":"NOR40243670","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **§. 418.**
-(1) Die für die Gerichtsacten bestimmte schriftliche Abfassung des Urtheiles ist vom Vorsitzenden des Senates und vom Schriftführer zu unterschreiben. Wird durch Versäumungsurteil nach dem Begehren des Klägers oder durch Verzicht- oder Anerkenntnisurteil erkannt, so kann die für die Gerichtsakten bestimmte Abfassung des Urteils durch den vom Richter zu unterschreibenden Urteilsvermerk ersetzt werden. Die näheren Vorschriften über den Urteilsvermerk werden durch Verordnung erlassen.
+(1) Die für die Gerichtsacten bestimmte schriftliche Abfassung des Urtheiles ist vom Vorsitzenden des Senates zu unterschreiben. Ist der Vorsitzende dauernd verhindert, die Abfassung des Urteiles zu unterschreiben, so unterschreibt für ihn ein anderes Mitglied des Senates mit dem Vermerk: „Unterschrieben durch ... an Stelle des dauernd verhinderten Vorsitzenden ...“. Dem nach § 414 Abs. 4 von einem anderen Richter abgefassten Urteil ist der Vermerk anzufügen: „Abgefasst durch ... an Stelle des dauernd verhinderten Vorsitzenden/Richters ... .“ Wird durch Versäumungsurteil nach dem Begehren des Klägers oder durch Verzicht- oder Anerkenntnisurteil erkannt, so kann die für die Gerichtsakten bestimmte Abfassung des Urteils durch den vom Richter zu unterschreibenden Urteilsvermerk ersetzt werden. Die näheren Vorschriften über den Urteilsvermerk werden durch Verordnung erlassen.
 (2) Der Auszug eines Urtheiles muss nebst dem Urtheilsspruche auch die in §. 417, Z 1 und 2 bezeichneten Angaben enthalten.
 (3) Vor Zustellung der schriftlichen Urtheilsausfertigungen an die Parteien können Auszüge und Abschriften des Urtheiles nicht ertheilt werden.
 
 ## § 419
-<!-- {"label":"§ 419","id":"NOR12020557","since":"1922-08-16","amended_by":"BGBl. Nr. 532/1922"} -->
+<!-- {"label":"§ 419","id":"NOR40243671","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **Berichtigung des Urtheiles.**
 **§. 419.**
 (1) Das Gericht, das das Urteil gefällt hat, kann jederzeit Schreib- und Rechnungsfehler oder andere offenbare Unrichtigkeiten in dem Urteil oder in dessen Ausfertigungen oder Abweichungen der Ausfertigung von der gefällten Entscheidung berichtigen und die Angaben, die entgegen der Vorschrift des § 417 Abs. 3, übergangen wurden, einfügen.
-(2) Das Gericht kann über die Berichtigung ohne vorhergehende mündliche Verhandlung entscheiden. Gegen den Beschluß, womit der Antrag auf Berichtigung zurückgewiesen wird, findet ein abgesondertes Rechtsmittel nicht statt. Eine Berichtigung ist der Urschrift des Urteiles beizusetzen und nach Tunlichkeit in den dazu abgeforderten Ausfertigungen ersichtlich zu machen.
+(2) Das Gericht kann über die Berichtigung ohne vorhergehende mündliche Verhandlung entscheiden. Gegen den Beschluß, womit der Antrag auf Berichtigung zurückgewiesen wird, findet ein abgesondertes Rechtsmittel nicht statt.
 (3) Die Vornahme einer Berichtigung kann auch in höherer Instanz angeordnet werden.
+(4) Eine Berichtigung ist der Urschrift des Urteiles beizusetzen. Ist dies unmöglich oder untunlich, so kann auch eine berichtigte Urschrift des Urteiles hergestellt werden. Den Parteien ist eine Ausfertigung der berichtigten Urschrift zuzustellen. Soweit eine Abforderung der Ausfertigungen möglich und tunlich ist, ist die Berichtigung in den dazu abgeforderten Ausfertigungen ersichtlich zu machen.
 
 ## § 423
 <!-- {"label":"§ 423","id":"NOR12020561","since":"1983-05-01","amended_by":"BGBl. Nr. 135/1983"} -->
@@ -3127,11 +3081,12 @@ Die Verhandlung über die Ergänzung des Urteiles hat auf den Lauf der Rechtsmit
 (3) Die Vorschriften des §. 412 sind auf Beschlüsse des Gerichtes sinngemäß anzuwenden.
 
 ## § 426
-<!-- {"label":"§ 426","id":"NOR12020564","since":"1898-01-01"} -->
+<!-- {"label":"§ 426","id":"NOR40243672","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **§. 426.**
 (1) Alle während der Verhandlung oder Beweisaufnahme vom Senate, von dem Vorsitzenden oder von einem beauftragten oder ersuchten Richter gefassten Beschlüsse sind zu verkünden. Diese Beschlüsse sind den bei der Verkündung anwesenden Parteien in schriftlicher Ausfertigung zuzustellen, wenn der Partei ein Rechtsmittel gegen den Beschluss oder das Recht zur sofortigen Executionsführung auf Grund des Beschlusses zusteht.
 (2) An Parteien, welche bei der Verkündung nicht anwesend waren, ist in diesen Fällen und nebstdem in allen Fällen, in welchen die Leitung des Verfahrens es erfordert, die Zustellung einer schriftlichen Ausfertigung zu bewirken.
+(2a) Soweit verkündete Beschlüsse schriftlich abzufassen sind, gilt § 414 Abs. 4 sinngemäß.
 (3) Wenn die Zustellung einer schriftlichen Ausfertigung nicht zu erfolgen hat, so begründet die mündliche Verkündung die Wirkungen der Zustellung.
 
 ## § 427
@@ -3186,10 +3141,10 @@ In Ansehung der Ertheilung von Ausfertigungen und Auszügen, dann der Berichtigu
 (2) Gegen die Entscheidung über einen solchen Antrag ist ein Rechtsmittel nicht zulässig.
 
 ## § 433a
-<!-- {"label":"§ 433a","id":"NOR40128366","since":"2011-05-01","amended_by":"BGBl. I Nr. 21/2011"} -->
+<!-- {"label":"§ 433a","id":"NOR40243673","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
-**Mediationsvergleich**
-§ 433a. Über den Inhalt der in einem Mediationsverfahren über eine Zivilsache erzielten schriftlichen Vereinbarung kann vor jedem Bezirksgericht ein gerichtlicher Vergleich geschlossen werden.
+**Mediationsvergleich und Vergleiche nach dem Alternative-Streitbeilegung-Gesetz**
+§ 433a. Über den Inhalt der in einem Mediationsverfahren oder in einem Schlichtungsverfahren über Verbraucherstreitigkeiten nach dem Alternative-Streitbeilegung-Gesetz, BGBl. I Nr. 105/2015, über eine Zivilsache erzielten schriftlichen Vereinbarung kann vor jedem Bezirksgericht ein gerichtlicher Vergleich geschlossen werden.
 
 ## § 434
 <!-- {"label":"§ 434","id":"NOR40030263","since":"2003-01-01","amended_by":"BGBl. I Nr. 76/2002"} -->
@@ -3212,10 +3167,10 @@ In Ansehung der Ertheilung von Ausfertigungen und Auszügen, dann der Berichtigu
 Die Tagsatzung zur mündlichen Verhandlung über die Klage kann in dringenden Fällen und insbesondere bei Klagen wegen Besitzstörung auf den nämlichen Tag anberaumt werden, an welchem die Klage bei Gericht angebracht wurde.
 
 ## § 437
-<!-- {"label":"§ 437","id":"NOR12020575","since":"1898-01-01"} -->
+<!-- {"label":"§ 437","id":"NOR40243674","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **§. 437.**
-Der Kläger ist durch Zustellung einer Ausfertigung des über die Klage ergehenden Beschlusses mit der Aufforderung zur mündlichen Verhandlung zu laden, die während der Verhandlung in Augenschein zu nehmenden Gegenstände und die sich auf den Rechtsstreit beziehenden, dem Gerichte noch nicht in Urschrift vorliegenden Urkunden zur Tagsatzung mitzubringen. In der Ladung ist dem Kläger bekannt zu geben, welche Nachtheile das Gesetz mit dem Versäumen der Tagsatzung verbindet.
+Der Kläger ist durch Zustellung einer Ausfertigung des über die Klage ergehenden Beschlusses mit der Aufforderung zur mündlichen Verhandlung zu laden, die während der Verhandlung in Augenschein zu nehmenden Gegenstände und die sich auf den Rechtsstreit beziehenden, dem Gerichte noch nicht vorliegenden Urkunden zur Tagsatzung mitzubringen. In der Ladung ist dem Kläger bekannt zu geben, welche Nachtheile das Gesetz mit dem Versäumen der Tagsatzung verbindet.
 
 ## § 438
 <!-- {"label":"§ 438","id":"NOR12020576","since":"1898-01-01"} -->
@@ -3324,7 +3279,7 @@ Der Richter kann während der Verhandlung die Anwendung einer oder mehrerer der 
 Die Entscheidung hat sogleich nach geschlossener Verhandlung mittels Beschlusses (Endbeschluss) zu erfolgen und sich darauf zu beschränken, eine einstweilige Norm für den thatsächlichen Besitzstand aufzustellen oder provisorisch nach dem Gesetze (§§. 340 bis 343a. b. G. B.) eine Untersagung oder Sicherstellung auszusprechen. Die spätere gerichtliche Geltendmachung des Rechtes zum Besitze und der davon abhängigen Ansprüche wird dadurch nicht gehindert. In der Begründung des Beschlusses ist auch eine gedrängte Darstellung des Sachverhaltes zu geben. Die Frist zur Erfüllung der dem Verurtheilten auferlegten Verbindlichkeit hat der Richter nach den Umständen des einzelnen Falles zu bestimmen. Der § 417 a gilt sinngemäß.
 
 ## § 460
-<!-- {"label":"§ 460","id":"NOR40220734","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 460","id":"NOR40243675","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **Besondere Bestimmungen für das Verfahren in Ehesachen**
 § 460. In Ehesachen (§ 49 Abs. 2 Z 2a JN) und Verfahren in anderen nicht rein vermögensrechtlichen aus dem gegenseitigen Verhältnis zwischen Ehegatten entspringenden Streitigkeiten (§ 49 Abs. 2 Z 2b JN) gelten folgende besondere Bestimmungen:
@@ -3341,6 +3296,7 @@ Die Entscheidung hat sogleich nach geschlossener Verhandlung mittels Beschlusses
 - 8a. Auf ihr Verlangen ist den Ehegatten jederzeit auch eine Ausfertigung der Entscheidung über die Auflösung der Ehe auszustellen, die keine Entscheidungsgründe enthält.
 - 9. Urteile auf Grund eines Verzichtes oder eines Anerkenntnisses sowie Vergleiche sind unzulässig, der § 442 ist nicht anzuwenden.
 - 10. Wird ein Antrag auf Scheidung nach § 55a EheG gestellt, so ist ein wegen Ehescheidung anhängiger Rechtsstreit zu unterbrechen. Wird dem Scheidungsantrag stattgegeben, so gilt die Scheidungsklage mit Eintritt der Rechtskraft des Scheidungsbeschlusses als zurückgenommen; die Prozeßkosten sind gegeneinander aufzuheben. Wird der Scheidungsantrag zurückgezogen oder rechtskräftig abgewiesen, so ist das unterbrochene Scheidungsverfahren auf Antrag wiederaufzunehmen.
+- 10a. Die für das Verfahren über die Klage auf Scheidung einer Ehe bewilligte Verfahrenshilfe erstreckt sich auch auf ein Verfahren über den Antrag auf Scheidung nach § 55a EheG, der während des wegen Ehescheidung anhängigen Rechtsstreits gestellt wird.
 - 11. Verliert ein Ehegatte durch eine Entscheidung über die Auflösung der Ehe offenbar den Schutz der gesetzlichen Krankenversicherung, so hat das Gericht mit Zustimmung dieses Ehegatten den zuständigen Sozialversicherungsträger im Weg des Dachverbandes der Sozialversicherungsträger zu verständigen. Die Verständigung hat den Familien- und Vornamen, das Geburtsdatum, die Anschrift sowie die Sozialversicherungsnummer des Ehegatten zu enthalten. Der Versicherungsträger hat dem Ehegatten Informationen über die sozialversicherungsrechtlichen Folgen der Eheauflösung und die Möglichkeit der Fortsetzung des Versicherungsschutzes zu übermitteln.
 
 ## § 461
@@ -3660,11 +3616,11 @@ Im Fall des Ausbleibens einer Partei ist über die Berufung dennoch zu verhandel
 (2) Welche Bedeutung dem Widerspruche beizumessen ist, der gegen einzelne Feststellungen eines Protokolles erster Instanz rechtzeitig erhoben wurde, hat das Berufungsgericht, nöthigenfalls nach mündlicher Verhandlung über die vom Widerspruche betroffenen Feststellungen und Angaben (§. 488), unter sorgfältiger Würdigung der Ergebnisse des Berufungsverfahrens und aller sonstigen Umstände zu beurtheilen.
 
 ## § 499
-<!-- {"label":"§ 499","id":"NOR12020641","since":"1898-01-01"} -->
+<!-- {"label":"§ 499","id":"NOR40243676","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **§. 499.**
 (1) Die Zurückverweisung der Rechtssache an das Processgericht erster Instanz geschieht in den Fällen der §§. 494 und 496 mittels Beschlusses.
-(2) Das Gericht, an welches eine Rechtssache infolge Beschlusses des Berufungsgerichtes zu gänzlicher oder theilweiser neuer Verhandlung oder Entscheidung oder zur Durchführung des Berufungsverfahrens (§. 487) gelangt, ist hiebei an die rechtliche Beurtheilung gebunden, von welcher das Berufungsgericht bei seinem Beschlusse ausgegangen ist.
+(2) Das Gericht, an welches eine Rechtssache infolge Beschlusses des Berufungsgerichtes zu gänzlicher oder theilweiser neuer Verhandlung oder Entscheidung oder zur Durchführung des Berufungsverfahrens gelangt, ist hiebei an die rechtliche Beurtheilung gebunden, von welcher das Berufungsgericht bei seinem Beschlusse ausgegangen ist.
 (3) In Bezug auf die Einleitung der neuen Verhandlung hat die Vorschrift des §. 479 zur Anwendung zu kommen.
 (4) Das Gleiche gilt, wenn das Berufungsgericht das Urtheil, durch welches eine Wiederaufnahmsklage als unzulässig erkannt wurde, abändert und die Verhandlung in erster Instanz auf die Frage der Zulässigkeit der Wiederaufnahme des Verfahrens beschränkt war.
 
@@ -3694,7 +3650,7 @@ zutrifft;
 (2) Der Abs. 1 gilt nicht für die im § 502 Abs. 4 und 5 bezeichneten Streitigkeiten.
 
 ## § 502
-<!-- {"label":"§ 502","id":"NOR40229294","since":"2021-01-01","amended_by":"BGBl. I Nr. 148/2020"} -->
+<!-- {"label":"§ 502","id":"NOR40243637","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **Zweiter Abschnitt.**
 **Revision.**
@@ -3708,7 +3664,8 @@ zutrifft;
 - 2. für die unter § 49 Abs. 2 Z 5 JN fallenden Streitigkeiten, wenn dabei über eine Kündigung, über eine Räumung oder über das Bestehen oder Nichtbestehen des Vertrags entschieden wird;
 - 3. für Rechtsstreitigkeiten, in denen ein im § 29 KSchG genannter Verband einen ihm zur Geltendmachung abgetretenen Anspruch gegen eine Partei klagsweise geltend macht.
 - 4. für Streitigkeiten in Arbeits- und Sozialrechtssachen;
-- 5. für Streitigkeiten nach § 549.
+- 5. für Streitigkeiten nach § 549;
+- 6. für Streitigkeiten nach dem Bundes-Behindertengleichstellungsgesetz.
 
 ## § 503
 <!-- {"label":"§ 503","id":"NOR12020646","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
@@ -4071,10 +4028,10 @@ Der Richter, wegen dessen Betheiligung an der Entscheidung die Nichtigkeitsklage
 (2) Die Tagsatzung zur mündlichen Verhandlung über die Wiederaufnahmsklage ist erst nach rechtskräftigem Abschlusse des strafgerichtlichen Verfahrens, und zwar nur dann anzuberaumen, wenn dieses Verfahren entweder zu einer rechtskräftigen Verurtheilung wegen der zur Begründung der Wiederaufnahmsklage geltend gemachten strafbaren Handlung geführt hat, oder wenn das strafgerichtliche Verfahren aus anderen Gründen als wegen mangelnden Thatbestandes oder wegen Mangels an Beweisen zu einer Verurtheilung nicht geführt hat. Andernfalls ist die Klage nach Bekanntgabe der Ergebnisse des strafgerichtlichen Verfahrens als unzulässig zurückzuweisen. Diese Zurückweisung geschieht gleichfalls ohne vorgängige mündliche Verhandlung und bei Gerichtshöfen durch einen in nicht öffentlicher Sitzung gefassten Beschluß. Das Strafgericht oder die staatsanwaltschaftliche Behörde hat bei Bekanntgabe der wegen Nichteinleitung oder Einstellung des Strafverfahrens gefassten Beschlüsse den Grund der unterlassenen Einleitung oder der Einstellung des Verfahrens stets ausdrücklich zu bezeichnen.
 
 ## § 540
-<!-- {"label":"§ 540","id":"NOR12020686","since":"1898-01-01"} -->
+<!-- {"label":"§ 540","id":"NOR40243678","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **§. 540.**
-(1) Ist in den Fällen des §. 530 der Wiederaufnahmsgrund durch der Klage in Urschrift oder beglaubigter Abschrift beigelegte Urkunden dargethan oder wird die Wiederaufnahme im Sinne des §. 531 beantragt, so ist die Verhandlung und Entscheidung über den Grund und die Zulässigkeit der Wiederaufnahme, vorbehaltlich der dem Gerichte im §. 189 eingeräumten Befugnis, mit der Verhandlung der Hauptsache zu verbinden.
+(1) Ist in den Fällen des §. 530 der Wiederaufnahmsgrund durch der Klage beigelegte Urkunden dargethan oder wird die Wiederaufnahme im Sinne des §. 531 beantragt, so ist die Verhandlung und Entscheidung über den Grund und die Zulässigkeit der Wiederaufnahme, vorbehaltlich der dem Gerichte im §. 189 eingeräumten Befugnis, mit der Verhandlung der Hauptsache zu verbinden.
 (2) Die Hauptsache wird dabei soweit von neuem verhandelt, als sie vom Anfechtungsgrunde betroffen ist.
 (3) Ist jedoch das zur Entscheidung über die Bewilligung der Wiederaufnahme zuständige Gericht höherer Instanz nach den für das Verfahren vor demselben geltenden Bestimmungen nicht in der Lage, die Hauptsache spruchreif zu machen, so hat es sich auf die Entscheidung über die Zulässigkeit der Wiederaufnahme zu beschränken und nach Rechtskraft des die Wiederaufnahme bewilligenden Urtheiles den Rechtsstreit zur Verhandlung der Hauptsache an das Gericht zurückzuverweisen, welches in erster Instanz dazu berufen gewesen ist. Von diesem ist sodann die Tagsatzung zur mündlichen Verhandlung der Hauptsache von amtswegen anzuberaumen und nach den für das Verfahren vor diesem Gerichte geltenden Vorschriften durchzuführen.
 
@@ -4100,10 +4057,10 @@ Der Richter, wegen dessen Betheiligung an der Entscheidung die Nichtigkeitsklage
 Ergibt sich erst bei der mündlichen Verhandlung, daß die Wiederaufnahms- oder Nichtigkeitsklage auf einen gesetzlich unzulässigen Anfechtungsgrund gestützt wird oder verspätet überreicht ist, so ist die Klage durch Beschluss zurückzuweisen.
 
 ## § 544
-<!-- {"label":"§ 544","id":"NOR12020690","since":"1979-10-01","amended_by":"BGBl. Nr. 140/1979"} -->
+<!-- {"label":"§ 544","id":"NOR40243679","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **§. 544.**
-(1) Über eine Wiederaufnahmsklage, welche gleichzeitig mit der Erhebung eines Rechtsmittels gegen dieselbe Entscheidung oder während des anhängigen Rechtsmittelverfahrens eingebracht wird, ist von amtswegen oder auf Antrag unverzüglich die Unterbrechung des Rechtsmittelverfahrens anzuordnen, wenn einer der im §. 530, Z 1 bis 5, angeführten Wiederaufnahmsgründe geltend gemacht und das ergangene rechtskräftige strafgerichtliche Urtheil der Klage in Urschrift oder beglaubigter Abschrift beigelegt wird.
+(1) Über eine Wiederaufnahmsklage, welche gleichzeitig mit der Erhebung eines Rechtsmittels gegen dieselbe Entscheidung oder während des anhängigen Rechtsmittelverfahrens eingebracht wird, ist von amtswegen oder auf Antrag unverzüglich die Unterbrechung des Rechtsmittelverfahrens anzuordnen, wenn einer der im §. 530, Z 1 bis 5, angeführten Wiederaufnahmsgründe geltend gemacht und das ergangene rechtskräftige strafgerichtliche Urtheil der Klage beigelegt wird.
 (2) Das Gericht, bei welchem die Wiederaufnahmsklage angebracht wurde, hat im Falle einer solchen Beschlussfassung das Gericht, bei welchem über das eingelegte Rechtsmittel zur Zeit verhandelt wird, von der angeordneten Unterbrechung des Rechtsmittelverfahrens sofort zu verständigen.
 
 ## § 545
