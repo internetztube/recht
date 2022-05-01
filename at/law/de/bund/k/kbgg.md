@@ -378,7 +378,7 @@ Als versichert im Sinne der Z 2 gelten auch Angehörige, für die Anspruch auf L
 (2) Wenn sich die Zuerkennung oder die Bemessung einer Leistung nach diesem Bundesgesetz nachträglich als gesetzlich nicht begründet herausstellt, ist die Zuerkennung zu widerrufen oder die Bemessung rückwirkend zu berichtigen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40210510","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 31","id":"NOR40243566","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **Rückforderung**
 § 31. (1) Bei Einstellung, Herabsetzung, Widerruf oder Berichtigung einer Leistung ist der Leistungsbezieher zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn er den Bezug durch unrichtige Angaben oder durch Verschweigung von Tatsachen herbeigeführt hat oder wenn er erkennen musste, dass die Leistung nicht oder nicht in dieser Höhe gebührte.
@@ -391,7 +391,7 @@ Als versichert im Sinne der Z 2 gelten auch Angehörige, für die Anspruch auf L
 - 1. die Erstattung des zu Unrecht gezahlten Betrages in Teilbeträgen (Ratenzahlungen) zulassen,
 - 2. die rechtskräftige Rückforderung stunden,
 - 3. auf die rechtskräftige Rückforderung ganz oder teilweise verzichten.
-Dabei sind die §§ 72 bis 74 des Bundeshaushaltsgesetzes 2013 (BHG 2013), BGBl. I Nr. 139/2009, anzuwenden, sofern in diesem Bundesgesetz keine abweichenden Regelungen vorgesehen sind. Abweichend von § 89 Abs. 4 letzter Satz ASGG obliegt den Gerichten in Angelegenheiten der Leistungen nach diesem Bundesgesetz nicht das Recht, Ratenzahlungen anzuordnen, sondern ist dies ausschließlich dem Krankenversicherungsträger im nachgeschalteten Verwaltungsverfahren vorbehalten.
+Dabei sind die §§ 72 bis 74 des Bundeshaushaltsgesetzes 2013 (BHG 2013), BGBl. I Nr. 139/2009, anzuwenden, sofern in diesem Bundesgesetz keine abweichenden Regelungen vorgesehen sind. Abweichend von § 89 Abs. 4 ASGG obliegt den Gerichten in Angelegenheiten der Leistungen nach diesem Bundesgesetz nicht das Recht, die Erstattung des zu Unrecht gezahlten Betrages in Teilbeträgen anzuordnen und auch nicht das Recht, die Rückersatzpflicht zum Teil oder zur Gänze entfallen zu lassen, sondern ist dies ausschließlich dem Krankenversicherungsträger im nachgeschalteten Verwaltungsverfahren vorbehalten.
 (5) Ratenzahlungen sind zu gewähren, wenn auf Grund der wirtschaftlichen Verhältnisse des Schuldners die Hereinbringung der rechtskräftigen Forderung in einem Betrag nicht möglich ist. Die Höhe der Raten ist unter Berücksichtigung der wirtschaftlichen Verhältnisse des Schuldners festzusetzen.
 (6) Werden Ratenzahlungen bewilligt oder Rückforderungen gestundet, so dürfen keine Zinsen ausbedungen werden.
 (7) Die Ausstellung von Bescheiden über Rückforderungen von Leistungen nach diesem Bundesgesetz ist nur binnen 7 Jahren, gerechnet ab Ablauf des Kalenderjahres, in welchem diese Leistungen zu Unrecht bezogen wurden, zulässig. Ein Bescheid über eine Rückforderung tritt nach Ablauf von 3 Jahren ab dem Eintritt der Rechtskraft außer Kraft, wenn er bis zu diesem Zeitpunkt nicht vollzogen wurde; § 68 Abs. 2 ASVG zweiter und dritter Satz gelten sinngemäß. Das Recht auf Berichtigung (§ 30) der vorläufigen Auszahlung gemäß § 33 Abs. 5 mangels Vorliegen eines erlassenen Einkommensteuerbescheides für das betreffende Kalenderjahr sowie das Recht auf Berichtigung aufgrund Abänderungen und Aufhebungen des Einkommensteuerbescheides nach § 24a Abs. 2 verjähren nach Ablauf von 3 Jahren ab Bezugsbeginn.
