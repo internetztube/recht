@@ -216,10 +216,10 @@ Findet die Untergruppe a in den verbleibenden Stücken volle Deckung, so ist die
 (3) Die nach Bereinigung und nach Entschädigung der Nachzügler verbleibenden Reststücke bleiben in treuhändiger Verwahrung der Österreichischen Kontollbank Aktiengesellschaft, bis ein Bundesgesetz ihre Verwendung regelt.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR12025425","since":"1954-08-27"} -->
+<!-- {"label":"§ 20","id":"NOR40243706","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 **§ 20. Gericht, Zuständigkeit und Verfahren.**
-(1) Das Handelsgericht Wien verhandelt und entscheidet über die Anträge gemäß § 9 Abs. 2, § 11 Abs. 2 lit. c und d und § 16 in Senaten, die aus einem Vorsitzenden und zwei Beisitzern bestehen. Die Beisitzer werden vom Bundesministerium für Justiz auf Grund von Vorschlägen des Bundesministeriums für Finanzen bestellt. Im übrigen gelten für die Beisitzer die Bestimmungen über die fachmännischen Laienrichter aus dem Handelsstande sinngemäß.
+(1) Das Handelsgericht Wien verhandelt und entscheidet über die Anträge gemäß § 9 Abs. 2, § 11 Abs. 2 lit. c und d und § 16 in Senaten, die aus einem Vorsitzenden und zwei Beisitzern bestehen. Die Beisitzer werden vom Bundesministerium für Justiz auf Grund von Vorschlägen des Bundesministeriums für Finanzen bestellt. Im übrigen gelten für die Beisitzer die Bestimmungen über die fachkundigen Laienrichter aus dem Handelsstande sinngemäß.
 (2) Das Handelsgericht Wien verhandelt und entscheidet (Abs. 1) im Verfahren außer Streitsachen mit folgenden Besonderheiten:
 - a) Die Republik Österreich (Prüfstelle) hat Parteistellung.
 - b) Die Parteien, mit Ausnahme der Prüfstelle, müssen sich durch Rechtsanwälte vertreten lassen, wenn Gegenstand des Verfahrens Wertpapiere sind, deren Nennbeträge 4000 S übersteigen.
