@@ -1880,24 +1880,24 @@ Sodann hat der Gerichtsvorsteher, falls er nicht eine Stellvertretung anzuordnen
 (Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 496/2001)
 
 ## § 209
-<!-- {"label":"§ 209","id":"NOR40171601","since":"2015-07-01","amended_by":"BGBl. II Nr. 164/2015"} -->
+<!-- {"label":"§ 209","id":"NOR40243950","since":"2022-05-01","amended_by":"BGBl. II Nr. 174/2022"} -->
 
 **III. Hauptstück**
 **Einbringung und Amtswirtschaft**
 **1. Kapitel**
-**Vorschreibung von Gebühren, Kosten und Geldstrafen**
+**Vorschreibung von Gebühren und Kosten**
 **Zuständigkeit**
-§ 209. (1) Gerichtsgebühren, Geldstrafen und Kosten sind von der nach § 6 Abs. 1 GEG zuständigen Behörde, gegebenenfalls von den zur Erlassung von Mandatsbescheiden ermächtigten Kostenbeamt/innen (§ 6 Abs. 2 GEG) zu berechnen und vorzuschreiben (Vorschreibungsbehörde).
-(2) Zur Entscheidung über die Vollstreckbarkeit, über Anträge auf Wiedereinsetzung und Wiederaufnahme im Vorschreibungsverfahren sowie über Einwendungen nach § 35 EO ist die Vorschreibungsbehörde (Abs. 1) zuständig, die den Zahlungsauftrag erlassen hat.
+§ 209. (1) Gebühren (Gerichts- und Justizverwaltungsgebühren sowie Vollzugsgebühren) und Kosten, für die nicht bereits ein Exekutionstitel im Sinne des § 1 Abs. 2 GEG vorliegt, sind von der nach § 6 Abs. 1 GEG zuständigen Behörde, gegebenenfalls von den zur Erlassung von Mandatsbescheiden ermächtigten Kostenbeamt/innen (§ 6 Abs. 2 GEG) zu berechnen und vorzuschreiben (Vorschreibungsbehörde).
+(2) Zur Entscheidung über die Vollstreckbarkeit, über Anträge auf Wiedereinsetzung und Wiederaufnahme im Vorschreibungsverfahren sowie über Einwendungen nach § 35 EO gegen Zahlungsaufträge ist die Vorschreibungsbehörde (Abs. 1) zuständig, die den Zahlungsauftrag erlassen hat.
 
 ## § 210
-<!-- {"label":"§ 210","id":"NOR40159705","since":"2014-01-01","amended_by":"BGBl. II Nr. 469/2013"} -->
+<!-- {"label":"§ 210","id":"NOR40243951","since":"2022-05-01","amended_by":"BGBl. II Nr. 174/2022"} -->
 
 **Zeitpunkt der Berechnung und Vorschreibung**
-§ 210. (1) Gerichtsgebühren sind – ausgenommen in den Fällen der §§ 212 und 213 – unmittelbar nach dem Entstehen der Gebührenpflicht (§ 2 GGG) zu berechnen und vorzuschreiben.
-(2) Die in § 1 Z 5 und 7 GEG genannten Kosten sind in der Regel unmittelbar nach ihrem Entstehen oder ihrer Bestimmung zu berechnen und vorzuschreiben, gegebenenfalls nach Rechtskraft des Beschlusses, mit dem die Zahlungspflicht festgelegt wird.
-(3) Die Kosten des Strafverfahrens sind nach dessen rechtskräftiger Beendigung zu berechnen und vorzuschreiben.
-(4) Die für dritte Personen oder Stellen einzubringenden Beträge (§ 1 Z 6 GEG) sind nur auf Antrag dieser Personen oder Stellen vorzuschreiben.
+§ 210. (1) Gebühren sind – ausgenommen in den Fällen der §§ 212 und 213 – unmittelbar nach dem Entstehen der Gebührenpflicht (§ 2 GGG) zu berechnen und vorzuschreiben.
+(2) Kosten nach § 1 Z 5 GEG, die aus Amtsgeldern berichtigt oder sonst vom Bund vorläufig getragen wurden, sind, wenn sie 300 Euro nicht übersteigen, in der Regel unmittelbar nach ihrem Entstehen oder ihrer Bestimmung zu berechnen und vorzuschreiben.
+(3) Die Kosten des Strafverfahrens sind nach dessen rechtskräftiger Beendigung zu berechnen und vom Rechtsprechungsorgan mit Beschluss zu bestimmen, wenn von der Eintreibung der Kosten nicht abgesehen wird (§ 391 Abs. 1 StPO) oder die Kosten nicht für uneinbringlich erklärt werden (§ 391 Abs. 2 StPO). In den Beschluss ist gegebenenfalls ein Vorbehalt aufzunehmen, dass noch nicht fällige Kosten später festgesetzt werden.
+(4) Hat das Rechtsprechungsorgan irrtümlich einen Beschluss über die Höhe und Zahlungspflicht von Gebühren und Kosten nicht gefasst, so ist er vom Leiter oder der Leiterin der Geschäftsabteilung darauf aufmerksam zu machen. Unterbleibt die Beschlussfassung weiterhin, so ist der Akt dem Revisor nach den Bestimmungen des § 283 Abs. 3 und 4 zur Antragstellung weiterzuleiten.
 (5) Soweit die Berechnung und Vorschreibung nicht automationsunterstützt erfolgt, ist sie auf der Außenseite des Akts ersichtlich zu machen (zum Beispiel „Kosten bis S 21 berechnet. 3. März 2013, Paraphe“).
 
 ## § 211
@@ -1925,10 +1925,10 @@ Sodann hat der Gerichtsvorsteher, falls er nicht eine Stellvertretung anzuordnen
 § 213. Wenn an einem Verfahren eine Person teilnimmt, die aus einem anderen Grunde als dem der Verfahrenshilfe die persönliche Gebührenfreiheit nach den Bestimmungen über die Gerichtsgebühren genießt, so ist in Ansehung der Gebühren wie bei der Teilnahme einer Verfahrenshilfe genießenden Partei vorzugehen.
 
 ## § 214
-<!-- {"label":"§ 214","id":"NOR40159709","since":"2014-01-01","amended_by":"BGBl. II Nr. 469/2013"} -->
+<!-- {"label":"§ 214","id":"NOR40243952","since":"2022-05-01","amended_by":"BGBl. II Nr. 174/2022"} -->
 
 **Gebühren- und Kostenakt**
-„§ 214. (1) Die im Laufe des Grundverfahrens für die Entstehung von Gebühren und Kosten maßgeblichen Geschäftsstücke bilden zusammen mit den Geschäftsstücken des Vorschreibungsverfahrens den Gebühren- und Kostenakt.
+„§ 214. (1) Die im Laufe des Grundverfahrens für die Entstehung von Gebühren und Kosten maßgeblichen Geschäftsstücke bilden zusammen mit den Geschäftsstücken des Vorschreibungsverfahrens den Gebühren- und Kostenakt. Der Gebühren- und Kostenakt kann auf Papier oder digital geführt werden.
 (2) Im Gebühren- und Kostenakt sind die im Laufe des Grundverfahrens entstehenden Gebühren und Kosten auf einem besonderen, dem Akte anzuschließenden Blatt oder nach Maßgabe der technischen Möglichkeiten automationsunterstützt zu verzeichnen. Dies gilt auch im Falle der Verfahrenshilfe oder der persönlichen Gebührenfreiheit.
 (3) Die Geschäftsstücke des Vorschreibungsverfahrens tragen das Aktenzeichen des Grundverfahrens. Sobald gegen einen Zahlungsauftrag eine Vorstellung (§ 7 GEG) erhoben wird, ist ein Teilakt mit allen für die Vorstellung maßgeblichen Geschäftsstücken des Gebühren- und Kostenaktes zu bilden, der im Justizverwaltungsregister einzutragen ist. Dieser Akt hat mindestens zu enthalten:
 - 1. die Grundlagen für die Berechnung der Beträge, die mit dem Zahlungsauftrag vorgeschrieben wurden, einschließlich – soweit vorhanden – einer Ausfertigung jener Entscheidung aus dem Grundverfahren, mit dem die Zahlungspflicht dem Grunde und der Höhe nach rechtskräftig festgestellt wurde;
@@ -1938,34 +1938,26 @@ Sodann hat der Gerichtsvorsteher, falls er nicht eine Stellvertretung anzuordnen
 (4) Eine Ausfertigung der rechtskräftigen Entscheidung über die Vorstellung ist zum Gebühren- und Kostenakt der das Grundverfahren führenden Dienststelle zu übermitteln.
 
 ## § 215
-<!-- {"label":"§ 215","id":"NOR40159710","since":"2014-01-01","amended_by":"BGBl. II Nr. 469/2013"} -->
+<!-- {"label":"§ 215","id":"NOR40243953","since":"2022-05-01","amended_by":"BGBl. II Nr. 174/2022"} -->
 
 **Unterbleiben der Vorschreibung**
-§ 215. (1) Die Vorschreibungsbehörde (§ 209 Abs. 1) hat im Fall des § 13 Abs. 1 GEG von der Vorschreibung der Gebühren und Kosten abzusehen und das Unterbleiben der Vorschreibung in der in § 214 Abs. 2 genannten Weise unter kurzer Angabe der dafür maßgeblichen Gründe zu vermerken; soweit die Berechnung nicht automationsunterstützt erfolgt, ist auf diesen Vermerk auf der Außenseite des Aktes unter Anführung der Seitenzahl hinzuweisen (zum Beispiel „Kostenberechnung unterblieben, S. 25“).
-(2) Im Strafverfahren unterbleibt die Berechnung, wenn der Richter die Kosten für uneinbringlich erklärt (§ 391 Abs. 2 StPO).
-
-## § 216
-<!-- {"label":"§ 216","id":"NOR40159711","since":"2014-01-01"} -->
-
-**Lastschriftanzeige**
-§ 216. (1) In der Regel hat die Vorschreibungsbehörde (§ 209 Abs. 1) die fälligen Beträge den Zahlungspflichtigen mit Lastschriftanzeige zur Kenntnis zu bringen und sie zur Zahlung binnen vierzehn Tagen aufzufordern (§ 6a Abs. 2 GEG). Eine Lastschriftanzeige kann unterbleiben, wenn die Zahlung bereits im Grundverfahren angeordnet und ein Konto bekannt gegeben wurde; sie hat zu unterbleiben, wenn die Einziehung von Gerichts- oder Justizverwaltungsgebühren erfolglos geblieben ist. Kann die Abfertigung der Lastschriftanzeige nicht automationsunterstützt evident gehalten werden, so ist sie in ein für das Kalenderjahr zu führendes Verzeichnis einzutragen und urschriftlich zum Gebühren- und Kostenakt des Grundverfahrens zu nehmen.
-(2) Ein Rechtsbehelf gegen die Lastschriftanzeige ist nicht zulässig, doch können die Zahlungspflichtigen auf Fehler bei der Berechnung aufmerksam machen.
+§ 215. Die Vorschreibungsbehörde (§ 209 Abs. 1) hat im Fall des § 13 Abs. 1 GEG von der Vorschreibung der Gebühren und Kosten abzusehen und das Unterbleiben der Vorschreibung in der in § 214 Abs. 2 genannten Weise unter kurzer Angabe der dafür maßgeblichen Gründe zu vermerken; soweit die Berechnung nicht automationsunterstützt erfolgt, ist auf diesen Vermerk auf der Außenseite des Aktes unter Anführung der Seitenzahl hinzuweisen (zum Beispiel „Kostenberechnung unterblieben, S. 25“).
 
 ## § 217
-<!-- {"label":"§ 217","id":"NOR40159712","since":"2014-01-01","amended_by":"BGBl. II Nr. 469/2013"} -->
+<!-- {"label":"§ 217","id":"NOR40243954","since":"2022-05-01","amended_by":"BGBl. II Nr. 174/2022"} -->
 
 **Zahlungsauftrag**
-§ 217. (1) Wenn die vierzehntägige Zahlungsfrist fruchtlos verstrichen ist, die Einziehung erfolglos geblieben ist oder die Zahlungspflichtigen – etwa durch Rücksendung der Lastschriftanzeige mit einem entsprechenden Vermerk – ihre fehlende Zahlungsbereitschaft zu erkennen gegeben haben, hat die Vorschreibungsbehörde (§ 209 Abs. 1) einen Zahlungsauftrag zu erlassen.
+§ 217. (1) Wenn die vierzehntägige Zahlungsfrist fruchtlos verstrichen ist, die Einziehung erfolglos geblieben ist oder die Zahlungspflichtigen – etwa durch Rücksendung der Lastschriftanzeige mit einem entsprechenden Vermerk – ihre fehlende Zahlungsbereitschaft zu erkennen gegeben haben, hat die Vorschreibungsbehörde (§ 209 Abs. 1) über Beträge, für die nicht bereits ein Exekutionstitel im Sinne des § 1 Abs. 2 GEG vorliegt, einen Zahlungsauftrag zu erlassen.
 (2) Der Zahlungsauftrag hat zusätzlich zu den in § 6a Abs. 1 GEG angeführten Inhalten den Namen und die Anschrift (den Sitz) der Zahlungspflichtigen, die für die Berechnung der einzelnen Beträge maßgeblichen Gesetzesbestimmungen und Bemessungsgrundlagen, die sich aus den geschuldeten Beträgen errechnende Gesamtsumme sowie das Konto des Gerichts zu enthalten. Es ist zulässig, je nach Fälligkeit der Zahlungspflicht einen gesonderten Zahlungsauftrag zu erlassen, soweit dies aus verwaltungsökonomischen Gründen geboten ist.
 (3) Haften mehrere Zahlungspflichtige für denselben Betrag zur ungeteilten Hand, so ist für sie ein gemeinsamer Zahlungsauftrag zu erlassen, in dem diese anzuführen und zur Zahlung zu verpflichten sind. Sie sind darauf hinzuweisen, dass die Zahlung des offenen Gesamtbetrags alle Zahlungspflichtigen von ihrer Zahlungspflicht befreit. Die Einhebungsgebühr gemäß § 6a Abs. 1 GEG ist im Zahlungsauftrag ungeachtet der Mehrzahl von Zahlungspflichtigen nur einmal zu berechnen.
-(4) Ist ein Betrag für Dritte einzubringen (§ 1 Z 6 GEG), so sind auf dem Zahlungsauftrag der Name und die Anschrift (die Bezeichnung und der Sitz) der Empfangsberechtigten anzuführen. Dies gilt als Auftrag an die Einbringungsstelle, den Betrag an die Empfangsberechtigten zu überweisen.
+(Anm.: Abs. 4 aufgehoben durch Art. 1 Z 10, BGBl. II Nr 174/2022).
 (5) Der Zahlungsauftrag ist mit Zustellnachweis zuzustellen. Kann die Abfertigung des Zahlungsauftrags nicht automationsunterstützt evident gehalten werden, so ist er in ein für das Kalenderjahr zu führendes Verzeichnis einzutragen und urschriftlich zum Gebühren- und Kostenakt des Grundverfahrens zu nehmen.
 
 ## § 218
-<!-- {"label":"§ 218","id":"NOR40159713","since":"2014-01-01","amended_by":"BGBl. II Nr. 469/2013"} -->
+<!-- {"label":"§ 218","id":"NOR40243955","since":"2022-05-01","amended_by":"BGBl. II Nr. 174/2022"} -->
 
 **Vorlage an die Einbringungsstelle**
-§ 218. (1) Die Vorschreibungsbehörde (§ 209 Abs. 1) hat das Einlangen des Gebühren- oder Kostenbetrags zu überwachen und der Einbringungsstelle vollstreckbare Zahlungsaufträge weiterzuleiten; dabei hat sie anzugeben, was über die Einkommens- und Vermögensverhältnisse der Zahlungspflichtigen bekannt ist und welche Geldbeträge und Gegenstände gemäß § 5 GEG zurückbehalten wurden.
+§ 218. (1) Anlässlich der Weiterleitung eines vollstreckbaren Exekutionstitel hat die weiterleitende Dienststelle anzugeben, was über die Einkommens- und Vermögensverhältnisse der Zahlungspflichtigen bekannt ist und welche Geldbeträge und Gegenstände gemäß § 5 GEG zurückbehalten wurden.
 (2) Die Anmeldung der geschuldeten Beträge im Verlassenschaftsverfahren mit Lastschriftanzeige oder Zahlungsauftrag obliegt der Vorschreibungsbehörde (§ 209 Abs. 1), nach Rechtskraft des Zahlungsauftrags der Einbringungsstelle.
 (3) Im Fall der Eröffnung eines Insolvenzverfahrens über das Vermögen des oder der Zahlungspflichtigen hat die Vorschreibungsbehörde (§ 209 Abs. 1) eine Lastschriftanzeige oder den Zahlungsauftrag über diejenigen Gebühren und Kosten, bei denen der die Zahlungspflicht auslösende Sachverhalt vor Eröffnung des Insolvenzverfahrens verwirklicht wurde, der Einbringungsstelle (§ 11) zu übermitteln und auf die Eröffnung des Insolvenzverfahrens hinzuweisen.
 
@@ -2017,12 +2009,12 @@ Sodann hat der Gerichtsvorsteher, falls er nicht eine Stellvertretung anzuordnen
 (Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 469/2013)
 
 ## § 232
-<!-- {"label":"§ 232","id":"NOR40171603","since":"2015-07-01","amended_by":"BGBl. II Nr. 164/2015"} -->
+<!-- {"label":"§ 232","id":"NOR40243956","since":"2022-05-01","amended_by":"BGBl. II Nr. 174/2022"} -->
 
 **Rückzahlung und Löschung durch**
 § 232. (1) Sind Beträge zurückzuzahlen, so hat die Vorschreibungsbehörde (§ 209 Abs. 1) – ausgenommen in den Fällen des § 231 Abs. 2 – die Rückzahlung mit der dafür vorgesehenen Zahlungsanweisung zu verfügen. Die Urschriften der Zahlungsanweisungen sind zum Gebühren- und Kostenakt des Grundverfahrens zu nehmen; eine Ausfertigung ist der Buchhaltungsagentur des Bundes im Wege der Rechnungsführer/innen zu übermitteln; die Zahlungsempfänger/innen sind von der Rückzahlung zu verständigen.
-(2) Soweit nach Übersendung des rechtskräftigen Zahlungsauftrags an die Einbringungsstelle (§ 218) die Zahlungspflicht erlischt, etwa wegen mittlerweile erfolgter Zahlung an die Behörde des Grundverfahrens, wegen nachträglicher Aufhebung oder Abänderung des Zahlungsauftrags oder wegen nachträglicher Erklärung der Uneinbringlichkeit (§ 235), hat die Vorschreibungsbehörde (§ 209 Abs. 1) die Einbringungsstelle mit einer Löschungsverfügung unter Angabe des Grundes zu verständigen. Die Urschrift der Löschungsverfügung ist zum Gebühren- und Kostenakt des Grundverfahrens zu nehmen.
-(3) Die Rechnungsführer/innen (die Einbringungsstelle) haben die Übereinstimmung der registermäßigen Erfassung mit HV-SAP zu prüfen und gegebenenfalls die Richtigkeit zu bestätigen. Weist die Zahlungsanweisung oder die Löschungsverfügung Mängel auf, so hat sie der Rechnungsführer (die Einbringungsstelle) der Vorschreibungsbehörde (§ 209 Abs. 1) zur Verbesserung zurückzustellen. Bestehen gegen die Richtigkeit der Verfügung Bedenken, so hat der Rechnungsführer (die Einbringungsstelle) die Vorschreibungsbehörde (§ 209 Abs. 1) darauf aufmerksam zu machen. Bei Meinungsverschiedenheiten hat der Rechnungsführer dem Gerichtsvorsteher, der Leiter der Einbringungsstelle dem Präsidenten des Oberlandesgerichts Wien zu berichten.
+(2) Soweit nach Übersendung des rechtskräftigen und vollstreckbaren Titels an die Einbringungsstelle (§ 6a Abs. 4 GEG) die Zahlungspflicht erlischt, etwa wegen mittlerweile erfolgter Zahlung an die Behörde des Grundverfahrens, wegen nachträglicher Aufhebung oder Abänderung des Titels oder wegen nachträglicher Erklärung der Uneinbringlichkeit (§ 235), hat die weiterleitende Dienststelle die Einbringungsstelle mit einer Löschungsverfügung unter Angabe des Grundes zu verständigen. Die Urschrift der Löschungsverfügung ist zum Gebühren- und Kostenakt des Grundverfahrens zu nehmen.
+(3) Die Rechnungsführer/innen (die Einbringungsstelle) haben die Übereinstimmung der registermäßigen Erfassung mit HV-SAP zu prüfen und gegebenenfalls die Richtigkeit zu bestätigen. Weist die Zahlungsanweisung oder die Löschungsverfügung Mängel auf, so hat sie der Rechnungsführer (die Einbringungsstelle) der weiterleitenden Dienststelle zur Verbesserung zurückzustellen. Bestehen gegen die Richtigkeit der Verfügung Bedenken, so hat der Rechnungsführer (die Einbringungsstelle) die weiterleitende Dienststelle darauf aufmerksam zu machen. Bei Meinungsverschiedenheiten hat der Rechnungsführer dem Gerichtsvorsteher, der Leiter der Einbringungsstelle dem Präsidenten des Oberlandesgerichts Wien zu berichten.
 (Anm.: Abs. 4 aufgehoben durch BGBl. II Nr. 469/2013)
 
 ## § 233
@@ -2034,24 +2026,21 @@ Sodann hat der Gerichtsvorsteher, falls er nicht eine Stellvertretung anzuordnen
 (3) Die vorzulegenden Akten des Verwaltungsverfahrens umfassen jedenfalls den Akt nach § 214 Abs. 3 und alle Urkunden, die für die Entscheidung in erster Instanz zur Verfügung standen, wobei darauf zu achten ist, dass alle maßgeblichen Zustellnachweise angeschlossen sind. Soweit die maßgebliche Dokumentation der Entscheidungsgrundlagen nur elektronisch vorhanden ist, sind die erforderlichen Ausdrucke herzustellen. § 179 Abs. 3 ist sinngemäß anzuwenden. Wenn das Bundesverwaltungsgericht auch die Übersendung des Aktes des Grundverfahrens begehrt, ist § 179 Abs. 4 sinngemäß anzuwenden.
 
 ## § 234
-<!-- {"label":"§ 234","id":"NOR40171604","since":"2015-07-01","amended_by":"BGBl. II Nr. 164/2015"} -->
+<!-- {"label":"§ 234","id":"NOR40243957","since":"2022-05-01","amended_by":"BGBl. II Nr. 174/2022"} -->
 
-**Einbringung von Geldstrafen und für verfallen erklärten Geldbeträgen**
-§ 234. (1) Für die Einbringung von Geldstrafen, Ordnungs- und Mutwillensstrafen mit Ausnahme jener nach Abs. 2 sowie von für verfallen erklärten Geldbeträgen gemäß § 1 Z 3 GEG gelten die Bestimmungen des ersten und zweiten Kapitels mit folgenden Abweichungen:
-- 1. Die Einbringung bedarf einer schriftlichen Anordnung des Entscheidungsorgans im Grundverfahren, dass eine Vorschreibung erfolgen kann; dazu bedarf es der Rechtskraft der Entscheidung im Grundverfahren, mit der die Strafe verhängt oder die Zahlung der für verfallen erklärten Geldbeträge angeordnet wurde.
-- 2. Die Vorschreibung dieser Beträge darf mit jener von anderen Beträgen nicht verbunden werden. Eine Lastschriftanzeige ist nicht zu erlassen.
-- 3. Bei Beträgen, die nach besonderen Vorschriften nicht der Justizverwaltung zufließen oder einem bestimmten Zwecke gewidmet sind, ist in der richterlichen Verfügung, womit die Vorschreibung angeordnet wird, die Stelle zu bezeichnen, an welche die Beträge abzuführen sind.
-(2) Von den Einbringungsbehörden verhängte Strafen sind unmittelbar nach § 11 GEG einzutreiben.
+**Einbringung von Beträgen nach § 409 StPO**
+§ 234. (1) Die Einbringung von Beträgen nach § 409 StPO bedarf einer schriftlichen Anordnung des Entscheidungsorgans im Grundverfahren, dass eine Aufforderung zur Zahlung (§ 6a Abs. 2 Z 2 GEG) erfolgen kann; dazu bedarf es der Rechtskraft der Entscheidung im Grundverfahren, mit der die Höhe und die Zahlungspflicht des einzubringenden Betrags bestimmt wurde.
+(2) Kann das Einlangen der Zahlung nicht automationsunterstützt überwacht werden, so ist die Abfertigung der Lastschriftanzeige in ein für das Kalenderjahr zu führendes Verzeichnis nach GeoForm. Nr. 52 einzutragen und das Einlangen der Zahlung oder die Übersendung an die Einbringungsstelle dort zu vermerken.
 
 ## § 235
-<!-- {"label":"§ 235","id":"NOR40159726","since":"2014-01-01","amended_by":"BGBl. II Nr. 469/2013"} -->
+<!-- {"label":"§ 235","id":"NOR40243958","since":"2022-05-01","amended_by":"BGBl. II Nr. 174/2022"} -->
 
 **3. Kapitel**
 **Sonderbestimmungen für die Einbringung von Gebühren und Kosten des Strafverfahrens**
 **Allgemeine Bestimmungen**
-§ 235. (1) Wenn der Richter die Kosten des Strafverfahrens für uneinbringlich erklärt (§ 391 StPO.), ist der Beschluß in jedem Falle der Staatsanwaltschaft zuzustellen (§ 81 Abs. 3 StPO). Ist nach den besonderen Umständen des Falles anzunehmen, daß die Kosten nur derzeit nicht einmal zum Teil einbringlich sind, so hat das Gericht nach einer angemessenen Frist die notwendigen Erhebungen über die wirtschaftlichen Verhältnisse der zum Kostenersatz verpflichteten Partei zu pflegen und die Frage der Einbringlichkeit von neuem zu prüfen. Kommen nachträglich Umstände hervor, die annehmen lassen, daß die ursprünglich für uneinbringlich erklärten Kosten wenigstens zum Teil einbringlich geworden sind, so ist der Beschluß, womit sie für uneinbringlich erklärt worden sind, sogleich aufzuheben.
+§ 235. (1) Wenn der Richter von der Eintreibung der Kosten des Strafverfahrens absieht (§ 391 Abs. 1 StPO) oder die Kosten des Strafverfahrens für uneinbringlich erklärt (§ 391 Abs. 2 StPO), ist der Beschluss in jedem Falle der Staatsanwaltschaft zuzustellen (§ 81 Abs. 3 StPO). Ist nach den besonderen Umständen des Falles anzunehmen, dass von der Eintreibung der Kosten nur derzeit abgesehen werden sollte oder die Kosten nur derzeit nicht einmal zum Teil einbringlich sind, so hat das Gericht nach einer angemessenen Frist die notwendigen Erhebungen über die wirtschaftlichen Verhältnisse der zum Kostenersatz verpflichteten Partei zu pflegen und die Frage der Gefährdung des Unterhalts des Ersatzpflichtigen und seiner Familie, für deren Unterhalt er zu sorgen hat, oder die Gefährdung der Erfüllung der aus der strafbaren Handlung entspringenden Pflicht zur Schadensgutmachung (§ 391 Abs. 1 StPO) oder die Einbringlichkeit der Kosten (§ 391 Abs. 2 StPO) von neuem zu prüfen. Kommen nachträglich Umstände hervor, die annehmen lassen, dass die Kosten des Strafverfahrens nunmehr eingetrieben werden können oder dass die ursprünglich für uneinbringlich erklärten Kosten wenigstens zum Teil einbringlich geworden sind, so ist der Beschluss, womit von der Eintreibung der Kosten abgesehen wurde oder die Kosten für uneinbringlich erklärt worden sind, sogleich aufzuheben.
 (Anm.: Abs. 2 aufgehoben durch BGBl. II Nr. 452/2008)
-(3) Sind die Kosten des Strafverfahrens nicht als uneinbringlich erkannt worden, so hat der Richter die Höhe des Pauschalkostenbeitrages (§ 381 Abs. 3 StPO) und die sonstigen Kosten zu bestimmen, deren Bemessung ihm obliegt.
+(3) Wurde von der Eintreibung der Kosten des Strafverfahrens nicht abgesehen (§ 391 Abs. 1 StPO) oder sind die Kosten des Strafverfahrens nicht als uneinbringlich erkannt worden (§ 391 Abs. 2 StPO), so hat der Richter die Höhe des Pauschalkostenbeitrages (§ 381 Abs. 3 StPO) und die sonstigen Kosten zu bestimmen, deren Bemessung ihm obliegt.
 (4) Im Übrigen gelten für die Einbringung der Gebühren und Kosten die Bestimmungen des 1. und 2. Kapitels.
 
 ## § 237
@@ -3234,7 +3223,7 @@ als zehn Ordnungsnummern enthält, der höheren Instanz oder einer vorgesetzten 
 § 392. Zu jedem Streitregister ist ein Namenverzeichnis nach GeoForm. Nr. 85 zu führen, in das auch die Mahnsachen, die noch in kein Register eingetragen sind, aufzunehmen sind. In das Namenverzeichnis sind Vor- und Zuname der Beklagten und die Namen der Kläger einzutragen. Zu reihen ist nach den Zunamen der Beklagten, bei Gerichten mit zahlreichen Streitabteilungen aber zweckmäßigerweise nach dem Zunamen der Kläger.
 
 ## § 393
-<!-- {"label":"§ 393","id":"NOR40159855","since":"2014-01-01","amended_by":"BGBl. II Nr. 469/2013"} -->
+<!-- {"label":"§ 393","id":"NOR40243959","since":"2022-05-01","amended_by":"BGBl. II Nr. 174/2022"} -->
 
 **3. Kapitel**
 **Exekutionssachen**
@@ -3246,7 +3235,7 @@ als zehn Ordnungsnummern enthält, der höheren Instanz oder einer vorgesetzten 
 - 3. die Fälle in denen ein Landtafel-, Bergbuch- oder Eisenbahnbuchgericht den Exekutionsvollzug nach § 19 EO. an ein anderes Gericht überträgt;
 - 4. Ersuchen und Aufträge, betreffend gerichtliche Veräußerung im Konkurse (kridamäßige Veräußerungen, § 119 IO.).
 (3) Mehrere von demselben Gläubiger wider denselben Verpflichteten, wenn auch auf Grund desselben Exekutionstitels eingeleitete Exekutionen sind unter besonderen Zahlen einzutragen, wenn ihnen gesonderte Anträge zugrunde liegen. Die Ausdehnung einer Fahrnisexekution auf neu namhaft gemachte Fahrnisse ist nicht neu einzutragen. Im übrigen ist jeder selbständige Exekutionsantrag und jedes Ersuchen um Exekutionsvollzug neu einzutragen, aber nur ein einziges Mal, auch wenn gleichzeitig mehrere Exekutionsmittel beantragt werden.
-(4) Wird aber ein Antrag auf Zwangsversteigerung oder Zwangsverwaltung mit anderen Exekutionsmitteln als der zwangsweisen Pfandrechtsbegründung verbunden oder ist ein Exekutionsantrag in Rechte der in den §§ 334 ff. EO. bezeichneten Art mit einem Antrag auf andere Exekutionsmittel verbunden, so können nach der Exekutionsbewilligung die Geschäftsstücke, die andere Exekutionsmittel betreffen, zu einem besonderen Akt ausgeschieden werden. Dieser Akt ist mit einem Amtsvermerk und einer Ausfertigung der Exekutionsbewilligung zu eröffnen und ins E-Register (Anm.: jetzt: ADV-E-Register) unter besonderer Zahl einzutragen.
+(Anm.: Abs. 4 aufgehoben durch Art. 1 Z 17, BGBl. II Nr. 174/2022)
 
 ## § 394
 <!-- {"label":"§ 394","id":"NOR40159856","since":"2014-01-01","amended_by":"BGBl. II Nr. 469/2013"} -->
@@ -4630,32 +4619,6 @@ betreffen, sind zu einem Akt zu vereinigen (Personalakt bzw. elektronischer Pers
 (2) Treten Gläubiger einem bereits eingeleiteten Verkaufsverfahren bei und wird sodann das führende Verkaufsverfahren eingestellt, so ist der Verkauf zugunsten der übrigen den Verkauf betreibenden Gläubiger zulässig, wenn zwischen der Pfändung zugunsten des ersten (führend gewesenen) betreibenden Gläubigers und dem Versteigerungstermine drei Wochen liegen, die Pfändungsbewilligung eines beigetretenen Gläubigers rechtskräftig und die Zustellung des Ediktes an die Parteien ausgewiesen ist. Bei neu gepfändeten Sachen muß vor dem Verkauf nicht nur eine der Pfändungsbewilligungen rechtskräftig, sondern auch eine neue Frist von drei Wochen abgelaufen sein. Der Richter kann unter den Voraussetzungen der §§ 266 und 273 EO. anordnen, daß der Verkauf schon vor Rechtskraft der Pfändungsbewilligung oder vor Ablauf der dreiwöchigen Frist stattfindet.
 (3) Die Bekanntmachung des vom Gerichtsvollzieher anberaumten Versteigerungstermines durch Edikt liegt der Geschäftsabteilung des Exekutionsrichters ob.
 (Anm.: Abs. 4 und 5 aufgehoben durch Art. VII Z 3, BGBl. Nr. 519/1995).
-
-## § 567
-<!-- {"label":"§ 567","id":"NOR40159991","since":"2014-01-01"} -->
-
-**Zusammentreffen einer gerichtlichen mit einer Finanzvollstreckung**
-§ 567. (1) Auf finanzbehördliche Pfandrechte, die von Finanzämtern im finanzbehördlichen Vollstreckungs- und Sicherungsverfahren begründet werden, ist im gerichtlichen Vollstreckungsverfahren wie folgt Bedacht zu nehmen.
-(2) Das Gericht hat bei der Verwertung beweglicher körperlicher Sachen durch Zustellung des Versteigerungsediktes oder des Beschlusses über eine Verwertung nach §§ 268, 271 und 280 Abs. 1 EO. das nach dem Wohnsitz (Sitz) des Verpflichteten zuständige Finanzamt (Wohnsitzfinanzamt) zu verständigen.
-(3) Finanzbehördliche Verwertungsverfahren werden auf Grund dieser Verständigung abgebrochen, soweit sie die gleichen Sachen erfassen.
-(4) Auf Pfandrechte, die im finanzbehördlichen Vollstreckungsverfahren erworben wurden, hat das Gericht bei Verwendung des Verkaufserlöses (§§ 283, 285 EO.) in dem durch die Pfändung begründeten Rang Bedacht zu nehmen. Das Gericht hat daher zu jeder Verteilungstagsatzung (§ 285 Abs. 3 EO.) das in Abs. 2 genannte Finanzamt zu laden. Steht dem betreibenden Gläubiger nach Inhalt der Pfändungsakten das alleinige Pfandrecht zu (§ 285 Abs. 1 EO.), so hat das Gericht vor Ausfolgung des Erlöses durch Anfrage bei diesem Finanzamt zu erheben, ob ein finanzbehördliches Pfandrecht besteht. Falls binnen 14 Tagen nach Zustellung eine Äußerung nicht einlangt, kann der Verkaufserlös ausgefolgt werden (§ 56 EO.). Finanzbehördliche Pfandrechte sind bei der Verteilung des Verkaufserlöses nur auf Anmelden zu berücksichtigen.
-(5) Ein im Finanzvollstreckungsverfahren erzielter Verkaufserlös wird zu Gericht erlegt, falls an dem verkauften Gegenstand ein gerichtliches Pfandrecht besteht, auch wenn ein gerichtliches Verwertungsverfahren nicht anhängig ist. Die Verteilung des Verkaufserlöses obliegt in diesem Falle dem Gericht. Die Gerichte haben Anfragen der Finanzämter, ob gerichtliche Pfandrechte an den verkauften Gegenständen haften, längstens binnen 14 Tagen zu beantworten. Nach fruchtlosem Ablauf dieser Frist kann das Finanzamt den Verkaufserlös verwenden.
-(6) Die vorstehenden Bestimmungen finden sinngemäße Anwendung, wenn eine an den Gerichtsvollzieher herausgegebene bewegliche körperliche Sache verwertet wird.
-(7) Finanzpfandrechte werden im Pfändungsregister nicht vermerkt.
-
-## § 568
-<!-- {"label":"§ 568","id":"NOR40159992","since":"2014-01-01"} -->
-
-**Zusammentreffen einer gerichtlichen mit einer Verwaltungsvollstreckung**
-§ 568. (1) Auf Pfandrechte, die in einem nichtgerichtlichen Vollstreckungsverfahren begründet werden und auf die § 567 keine Anwendung findet (Verwaltungspfandrechte, § 2 AbgEO und § 3 VVG.), ist im gerichtlichen Vollstreckungsverfahren wie folgt Bedacht zu nehmen.
-(2) Die Verwaltungsbehörden sind angewiesen, den Gerichten von der Begründung von Verwaltungspfandrechten (Abs. 1) durch Übersendung ihrer Pfändungsprotokolle oder kurzer Auszüge daraus Nachricht zu geben.
-(3) Der Bedienstete, der das Pfändungsregister führt, hat im Pfändungsregister den Namen der Vollstreckungsbehörde, Zahl und Tag der Verwaltungspfändung und die Höhe des Anspruches anzumerken. Besteht für den Verpflichteten im Register keine (noch aufrechte) Eintragung oder ergreift das Verwaltungspfandrecht nur Gegenstände, die nicht auch gerichtlich gepfändet sind so ist zu Überwachungszwecken eine Registerpost zu eröffnen.
-(4) Sodann ist das Protokoll (der Auszug) zurückzusenden; Entstehungstag und Geschäftszahl etwaiger gerichtlicher Pfandrechte sind mitzuteilen.
-(5) Das Gericht hat bei der Verwertung beweglicher körperlicher Sachen durch Zustellung des Versteigerungsediktes oder des Beschlusses über eine Verwertung nach §§ 268, 271 und 280 Abs. 1 EO. die Vollstreckungsbehörde, die dem Gericht von dem Bestehen eines Pfandrechtes nach Abs. 2 Nachricht gegeben hat, zu verständigen.
-(6) Verwaltungsbehördliche Verwertungsverfahren werden auf Grund dieser Verständigung abgebrochen, soweit sie die gleichen Sachen erfassen.
-(7) Auf Verwaltungspfandrechte, die dem Gericht bekanntgegeben wurden, hat das Gericht bei Verwendung des Verkaufserlöses (§§ 283, 285 EO.) in dem durch die Pfändung begründeten Rang Bedacht zu nehmen. Das Gericht hat daher bei Bestehen eines Verwaltungspfandrechtes auf jeden Fall eine Verteilungstagsatzung (§ 285 Abs. 3 EO.) anzuberaumen und zu dieser die Vollstreckungsbehörde, die dem Gericht von dem Pfandrecht nach Abs. 2 Nachricht gegeben hat, zu laden. Verwaltungspfandrechte sind bei der Verteilung des Verkaufserlöses nur auf Anmelden zu berücksichtigen.
-(8) Ein von der Verwaltungsbehörde erzielter Verkaufserlös wird zu Gericht erlegt, falls an dem verkauften Gegenstand ein gerichtliches Pfandrecht besteht, auch wenn ein gerichtliches Verwertungsverfahren nicht anhängig ist. Die Verteilung des Verkaufserlöses obliegt in diesem Falle dem Gericht. Die Gerichte haben Anfragen der Verwaltungsbehörden, ob gerichtliche Pfandrechte an den verkauften Gegenständen haften, längstens binnen 14 Tagen zu beantworten. Nach fruchtlosem Ablauf dieser Frist kann die Vollstreckungsbehörde den Verkaufserlös verwenden.
-(9) Die vorstehenden Bestimmungen finden sinngemäße Anwendung, wenn eine an den Gerichtsvollzieher herausgegebene bewegliche körperliche Sache verwertet wird.
 
 ## § 569
 <!-- {"label":"§ 569","id":"NOR40159993","since":"2014-01-01","amended_by":"BGBl. II Nr. 469/2013"} -->
