@@ -119,13 +119,13 @@ language_status: "official"
 (4) In dritter Instanz entscheidet die Oberste Rückstellungskommission beim Obersten Gerichtshof.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40008011","since":"1947-08-22","amended_by":"BGBl. Nr. 148/1947"} -->
+<!-- {"label":"§ 16","id":"NOR40243708","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
 
 § 16. (1) Die Rückstellungskommissionen und die Rückstellungsoberkommissionen bestehen aus einem Vorsitzenden und der erforderlichen Zahl von Stellvertretern des Vorsitzenden und den Beisitzern.
 (2) Die Mitglieder der Kommissionen und Oberkommissionen werden von dem Oberlandesgerichtspräsidenten bestellt.
 (3) Die Vorsitzenden und ihre Stellvertreter müssen Richter sein.
-(4) Die Beisitzer werden aus dem Kreise der zu fachmännischen Laienrichtern des Landesgerichtes (Handelsgerichtes Wien) und der zu Beisitzern bei den Arbeitsgerichten ernannten Personen bestellt. Weiters sind auf Grund gutachtlicher Vorschläge der Landwirtschaftskammern zu Beisitzern Personen zu bestellen, die infolge ihres Berufes über genaue Kenntnisse auf dem Gebiete der Land- und Forstwirtschaft verfügen. Für ihre Bestellung gelten sinngemäß die Vorschriften über die Ernennung der fachmännischen Laienrichter.
-(5) Soweit im folgenden nichts anderes bestimmt ist, gelten für die Mitglieder der Kommissionen und Oberkommissionen, die nicht Richter sind, sinngemäß die Bestimmungen über die fachmännischen Laienrichter aus dem Handelsstande.
+(4) Die Beisitzer werden aus dem Kreise der zu fachkundigen Laienrichtern des Landesgerichtes (Handelsgerichtes Wien) und der zu Beisitzern bei den Arbeitsgerichten ernannten Personen bestellt. Weiters sind auf Grund gutachtlicher Vorschläge der Landwirtschaftskammern zu Beisitzern Personen zu bestellen, die infolge ihres Berufes über genaue Kenntnisse auf dem Gebiete der Land- und Forstwirtschaft verfügen. Für ihre Bestellung gelten sinngemäß die Vorschriften über die Ernennung der fachkundigen Laienrichter.
+(5) Soweit im folgenden nichts anderes bestimmt ist, gelten für die Mitglieder der Kommissionen und Oberkommissionen, die nicht Richter sind, sinngemäß die Bestimmungen über die fachkundigen Laienrichter aus dem Handelsstande.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40008015","since":"1947-03-28"} -->
