@@ -1931,17 +1931,6 @@ und hinsichtlich der weiteren Schulstufen jeweils mit 1. September der Folgejahr
 **Übergangsrecht betreffend Deutschförderklassen im Schuljahr 2018/19**
 § 82j. Für Schülerinnen und Schüler, die im Sommersemester des Schuljahres 2018/19 eine Deutschförderklasse gemäß § 8h Abs. 2 des Schulorganisationsgesetzes besucht haben, gilt § 25 Abs. 5c zweiter Satz auch im Falle des § 18 Abs. 14 Z 2 sinngemäß.
 
-## § 82k
-<!-- {"label":"§ 82k","id":"NOR40235408","since":"2021-08-25"} -->
-
-**Übergangsrecht betreffend die abschließende Prüfung an einer allgemeinbildenden höheren Schule**
-§ 82k. (1) Für Prüfungskandidatinnen und Prüfungskandidaten,
-- 1. deren erstmalige Zulassung zu einer abschließenden Prüfung an einer allgemeinbildenden höheren Schule vor dem Haupttermin 2019 erfolgte und
-- 2. die gemäß § 39 Abs. 2 Z 7 in Verbindung mit § 40 Abs. 1 zur Wiederholung des Prüfungsgebietes Mathematik zugelassen wurden,
-gilt ab dem Haupttermin 2019 oder einem nachfolgenden Termin bis einschließlich des Termins gemäß § 36 Abs. 2 Z 3 lit. b des Jahres 2022, längstens jedoch drei Jahre gerechnet vom Zeitpunkt des erstmaligen Antretens – abweichend von § 40 Abs. 3 – hinsichtlich des Inhalts und Umfangs der Klausurarbeit im Prüfungsgebiet Mathematik die am 1. Mai 2019 für abschließende Prüfungen an allgemeinbildenden höheren Schulen geltende Verordnung.
-(2) Abweichend von § 42 Abs. 12 letzter Satz gilt Abs. 1 für Prüfungskandidatinnen und Prüfungskandidaten, deren erstmaliger Antritt zur Klausurprüfung im Prüfungsgebiet Mathematik einer der Reifeprüfung einer allgemeinbildenden höheren Schule entsprechenden Externistenreifeprüfung vor dem Haupttermin 2019 erfolgte, sinngemäß.
-(3) Abweichend von § 40 Abs. 3 gelten für Prüfungskandidatinnen und Prüfungskandidaten, deren erstmalige Zulassung zu einer abschließenden Prüfung an einer höheren Schule vor dem Haupttermin 2021 erfolgte und die gemäß § 40 Abs. 1 zur Wiederholung in einem standardisierten Prüfungsgebiet zugelassen wurden, ab dem Haupttermin 2021 die für Umfang, Inhalt und Leistungsbeurteilung der Klausurprüfung im jeweiligen standardisierten Prüfungsgebiet am 21. Mai 2021 geltenden Bestimmungen. Abweichend von § 42 Abs. 12 letzter Satz gilt dies für Prüfungskandidatinnen und Prüfungskandidaten, deren erstmaliger Antritt zur Klausurprüfung in einem standardisierten Prüfungsgebiet einer der Reifeprüfung einer höheren Schule entsprechenden Externistenreifeprüfung vor dem Haupttermin 2021 erfolgte, sinngemäß.
-
 ## § 82l
 <!-- {"label":"§ 82l","id":"NOR40235409","since":"2021-08-25","amended_by":"BGBl. I Nr. 170/2021"} -->
 
