@@ -13,10 +13,10 @@ language_status: "official"
 # Leistungsbeurteilungsverordnung für abschließende Prüfungen
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40233660","since":"2021-05-12"} -->
+<!-- {"label":"§ 1","id":"NOR40243999","since":"2022-05-03","amended_by":"BGBl. II Nr. 175/2022"} -->
 
 **Geltungsbereich, Regelungsgegenstand**
-§ 1. Diese Verordnung findet Anwendung auf die Beurteilung von Prüfungsgebieten der Klausurprüfung, ausgenommen graphische und praktische Klausurarbeiten, einer Prüfungskandidatin oder eines Prüfungskandidaten an öffentlichen und an mit Öffentlichkeitsrecht ausgestatteten Schulen der im Schulorganisationsgesetz, BGBl. Nr. 242/1962 und im Land- und forstwirtschaftlichen Bundesschulgesetzes, BGBl. Nr. 175/1966 geregelten Schularten sowie deren in Semester gegliederter Sonderformen, oder von Prüfungen gemäß dem Berufsreifeprüfungsgesetz, BGBl. I Nr. 68/1997.
+§ 1. Diese Verordnung findet Anwendung auf die Beurteilung von Prüfungsgebieten der Klausurprüfung und die mündliche Prüfung der Hauptprüfung einer Prüfungskandidatin oder eines Prüfungskandidaten an öffentlichen und an mit Öffentlichkeitsrecht ausgestatteten Schulen der im Schulorganisationsgesetz, BGBl. Nr. 242/1962 und im Land- und forstwirtschaftlichen Bundesschulgesetzes, BGBl. Nr. 175/1966 geregelten Schularten sowie deren in Semester gegliederter Sonderformen, oder von Prüfungen gemäß dem Berufsreifeprüfungsgesetz, BGBl. I Nr. 68/1997.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40233661","since":"2021-05-12"} -->
@@ -27,10 +27,10 @@ language_status: "official"
 (3) Zulässige Hilfsmittel sind in den Prüfungsordnungen festgelegt. Wenn die Klausurarbeit im Schreibmodus „digital“ verfasst wird, kann ein Textverarbeitungsprogramm verwendet werden. Der Einsatz des Korrekturmodus eines Textverarbeitungsprogrammes widerspricht nicht der eigenständigen Leistung, wobei die Prüfungskandidatin oder der Prüfungskandidat darauf hinzuweisen ist, dass auch unrichtige automatische Korrekturen der Leistung zugerechnet werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40233662","since":"2021-05-12"} -->
+<!-- {"label":"§ 3","id":"NOR40244000","since":"2022-05-03","amended_by":"BGBl. II Nr. 175/2022"} -->
 
 **Gesamthafte Beurteilung**
-§ 3. (1) Die Beurteilung der in den Anwendungsbereich dieser Verordnung fallenden Prüfungsgebiete ergibt sich aus den Leistungen bei der Klausurprüfung und, wenn eine Prüfungskandidatin oder ein Prüfungskandidat die in der Klausurarbeit gestellten Aufgabenstellungen zumindest zu 30 vH erfüllt hat, den Leistungen der lehrplanmäßig letzten Schulstufe, in welcher der entsprechende Unterrichtsgegenstand unterrichtet wurde. Kandidaten der Externistenprüfung oder der Berufsreifeprüfung haben die Leistungen der lehrplanmäßig letzten Schulstufe gemäß § 1 bei der Anmeldung zur Prüfung nachzuweisen.
+§ 3. (1) Die gesamthafte Beurteilung der in den Anwendungsbereich dieser Verordnung fallenden Prüfungsgebiete ergibt sich aus den Leistungen bei der Klausurprüfung oder der mündlichen Prüfung und den Leistungen der lehrplanmäßig letzten Schulstufe, in welcher der entsprechende Unterrichtsgegenstand oder die entsprechenden Unterrichtsgegenstände unterrichtet wurden. Bei Klausurarbeiten darf eine gesamthafte Beurteilung nur erfolgen, wenn eine Prüfungskandidatin oder ein Prüfungskandidat die in der Klausurarbeit gestellten Aufgabenstellungen zumindest zu 30 vH erfüllt hat. Bei mündlichen Teilprüfungen ist die Anwendung der gesamthaften Beurteilung ausgeschlossen, wenn eine Prüfungskandidatin oder ein Prüfungskandidat an der jeweiligen Teilprüfung nicht mitgewirkt hat oder, wenn auch nur fahrlässig, eine Situation herbeigeführt hat, die eine Mitwirkung an der Prüfung verhindert hat. Über den Ausschluss der gesamthaften Beurteilung bei mündlichen Teilprüfungen entscheidet die Prüfungskommission. Prüfungskandidatinnen und Prüfungskandidaten der Externistenprüfung haben die Leistungen der lehrplanmäßig letzten Schulstufe gemäß § 1 bei der Anmeldung zur Prüfung nachzuweisen.
 (2) Die Erfüllung der gestellten Aufgaben von zumindest 30 vH einer Klausurarbeit gemäß Abs. 1 ist jedenfalls gegeben, wenn
 - 1. eine Kompensationsprüfung im jeweiligen Prüfungsgebiet positiv abgelegt wurde,
 - 2. im standardisierten Prüfungsgebiet „Deutsch“ sowie „Slowenisch“, „Kroatisch“, „Ungarisch“ als Unterrichtssprache die Dimension Inhalt in einer der beiden Aufgaben des gewählten Themenpakets überwiegend erfüllt wurde oder
@@ -67,7 +67,8 @@ der vollständigen Erfüllung der gestellten Anforderungen gemäß § 4.
 § 6. Die Anwendung anderer Regelungen, insbesondere der Prüfungsordnungen einzelner Schularten, bleibt von dieser Verordnung unberührt. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40233666","since":"2021-05-12"} -->
+<!-- {"label":"§ 7","id":"NOR40244001","since":"2022-05-03","amended_by":"BGBl. II Nr. 175/2022"} -->
 
 **Inkrafttreten**
-§ 7. Diese Verordnung tritt mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+§ 7. (1) Diese Verordnung tritt mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(2) § 1 und § 3 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 175/2022 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
