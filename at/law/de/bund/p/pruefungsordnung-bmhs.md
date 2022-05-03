@@ -168,12 +168,12 @@ An höheren Schulen (§ 1 Abs. 1 Z 1 und 4 bis 6) sind nach Wahl der Prüfungska
 (4) Für Prüfungskandidatinnen und Prüfungskandidaten mit Hörbeeinträchtigung oder Gehörlosigkeit, die geeignet ist, das Prüfungsergebnis im Aufgabenbereich „Hörverstehen“ zu beeinflussen, kann die oder der Vorsitzende festlegen, dass dieser Aufgabenbereich entfällt, wenn Vorkehrungen im organisatorischen Ablauf und in der Durchführung der Reife- und Diplomprüfung gemäß § 3 Abs. 4 nicht ausreichen, um eine barrierefreie Ablegung der Prüfung zu ermöglichen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40227192","since":"2020-11-05","amended_by":"BGBl. II Nr. 465/2020"} -->
+<!-- {"label":"§ 17","id":"NOR40243980","since":"2022-05-03","amended_by":"BGBl. II Nr. 175/2022"} -->
 
 **Inhalt und Umfang der Klausurarbeit im Prüfungsgebiet „Angewandte Mathematik“ an höheren Schulen**
 § 17. (1) Im Rahmen der Klausurarbeit im Prüfungsgebiet „Angewandte Mathematik“ ist den Prüfungskandidatinnen und Prüfungskandidaten eine Aufgabenstellung mit zwei voneinander unabhängigen Aufgabenbereichen schriftlich vorzulegen. Ein Aufgabenbereich hat mehrere voneinander unabhängige Aufgaben in den wesentlichen Lehrplanbereichen „Modellbilden“, „Operieren“, „Interpretieren“ und „Argumentieren“ zu betreffen (Grundkompetenzen). Der zweite Aufgabenbereich hat voneinander unabhängige Aufgaben, die in Teilaufgaben gegliedert sein können, mit kontextbezogenen Problemstellungen der Schulart, der Fachrichtung oder des Ausbildungszweiges und deren weitergehenden Reflexionen zu beinhalten (fachliche Vertiefung).
 (2) Die Arbeitszeit für die Aufgabenbereiche „Grundkompetenzen“ und „fachliche Vertiefung“ hat 270 Minuten zu betragen.
-(3) Bei der Bearbeitung beider Aufgabenbereiche sind der Einsatz von herkömmlichen Schreibgeräten, Bleistiften, Lineal, Geo-Dreieck und Zirkel sowie die Verwendung von einer Formelsammlung, die vom zuständigen Regierungsmitglied für die Klausurarbeit freigegeben wird, und elektronischen Hilfsmitteln zulässig. Die Minimalanforderungen an elektronische Hilfsmittel sind grundlegende Funktionen zur Darstellung von Funktionsgrafen, zum numerischen Lösen von Gleichungen und Gleichungssystemen, zur Matrizenrechnung, zur numerischen Integration sowie zur Unterstützung bei Methoden und Verfahren in der Stochastik.
+(3) Bei der Bearbeitung beider Aufgabenbereiche sind der Einsatz von herkömmlichen Schreibgeräten, Bleistiften, Lineal, Geo-Dreieck und Zirkel sowie die Verwendung von einer Formelsammlung, die vom zuständigen Regierungsmitglied für die Klausurarbeit freigegeben wird, die Verwendung von einem (elektronischen) Wörterbuch und elektronischen Hilfsmitteln zulässig. Die Minimalanforderungen an elektronische Hilfsmittel sind grundlegende Funktionen zur Darstellung von Funktionsgrafen, zum numerischen Lösen von Gleichungen und Gleichungssystemen, zur Matrizenrechnung, zur numerischen Integration sowie zur Unterstützung bei Methoden und Verfahren in der Stochastik.
 (4) Die zuständige Bundesministerin oder der zuständige Bundesminister kann bei standardisierten Klausurprüfungen für Prüfungskandidatinnen und Prüfungskandidaten mit Sehbeeinträchtigung oder Blindheit, die geeignet ist, das Prüfungsergebnis zu beeinflussen, Aufgabenstellungen ohne Änderung des Anforderungsniveaus abändern oder tauschen oder diese mit zusätzlichen Informationen aufbereiten. Die oder der Vorsitzende kann festlegen, dass diese geänderten, getauschten bzw. mit zusätzlichen Informationen aufbereiteten Aufgabenstellungen Prüfungskandidatinnen und Prüfungskandidaten mit Sehbeeinträchtigung oder Blindheit vorgelegt werden, wenn Vorkehrungen im organisatorischen Ablauf und in der Durchführung der Reife- und Diplomprüfung gemäß § 3 Abs. 4 nicht ausreichen, um eine barrierefreie Ablegung der Prüfung zu ermöglichen. Die Schulleiterin oder der Schulleiter hat die erforderlichen Veranlassungen zu treffen.
 
 ## § 18
@@ -203,18 +203,20 @@ An höheren Schulen (§ 1 Abs. 1 Z 1 und 4 bis 6) sind nach Wahl der Prüfungska
 § 19a. Die mündliche Prüfung findet an den in § 36 des Schulunterrichtsgesetzes genannten Prüfungsterminen statt. Abweichend davon findet die mündliche Prüfung an dreieinhalbjährigen Fachschulen mit Betriebspraxis im Haupttermin innerhalb der ersten neun Wochen des zweiten Semesters der letzten Schulstufe und in den übrigen Terminen an den in § 36 Abs. 2 Z 3 des Schulunterrichtsgesetzes genannten Terminen statt.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40171588","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 20","id":"NOR40243981","since":"2022-05-03","amended_by":"BGBl. II Nr. 175/2022"} -->
 
 **Prüfungsgebiete der mündlichen Prüfung**
 § 20. (1) Die mündliche Prüfung umfasst mündliche Teilprüfungen gemäß dem 4. Abschnitt. Wenn im Rahmen der Klausurprüfung an höheren Schulen in einem der Prüfungsgebiete gemäß § 12 Abs. 1 keine Klausurarbeit abgelegt wurde, umfasst die mündliche Prüfung jedenfalls eine mündliche Teilprüfung in diesem Prüfungsgebiet.
 (2) Das Prüfungsgebiet „Religion“ oder ein einem Freigegenstand entsprechendes Prüfungsgebiet darf nur dann gewählt werden, wenn der dem Prüfungsgebiet entsprechende Unterrichtsgegenstand zumindest in der letzten lehrplanmäßig vorgesehenen Schulstufe besucht wurde und über allenfalls nicht besuchte Schulstufen die erfolgreiche Ablegung einer Externistenprüfung nachgewiesen wird.
+(3) Die Festlegung einer alternativen Prüfungsform der mündlichen Prüfung für einzelne Klassen oder Sprachgruppen bei abschließenden Prüfungen gemäß § 2 Abs. 1 Z 1 in den Prüfungsgebieten „Englisch“, „Lebende Fremdsprache“, „Zweite lebende Fremdsprache“, „Dritte lebende Fremdsprache“, „Berufsbezogene Kommunikation in der lebenden Fremdsprache“ und „Berufsbezogene Kommunikation in der Fremdsprache“ erfolgt auf Antrag einer Lehrperson durch die Schulleitung nach Anhörung des Schulgemeinschaftsausschusses. Die Verordnung ist von der Schulleitung spätestens in der ersten Woche des 2. Semesters der vorletzten Schulstufe zu erlassen und gemäß § 79 SchUG kundzumachen. Bei einer ungeraden Anzahl der Prüfungskandidatinnen und Prüfungskandidaten kann eine Prüfungskandidatin oder ein Prüfungskandidat freiwillig ein weiteres Mal als Gesprächspartnerin oder Gesprächspartner am dialogischen Prüfungsteil teilnehmen. Die Leistungen dieser freiwilligen Gesprächsteilnahme sind nicht zu beurteilen. Andernfalls tritt im dialogischen Prüfungsteil eine von der Schulleitung zu bestimmende fachkundige Lehrperson an die Stelle der Gesprächspartnerin bzw. des Gesprächspartners.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40140014","since":"2012-09-01"} -->
+<!-- {"label":"§ 21","id":"NOR40243982","since":"2022-05-03","amended_by":"BGBl. II Nr. 175/2022"} -->
 
 **Themenbereiche der mündlichen Teilprüfungen**
 § 21. (1) Die Schulleiterin oder der Schulleiter hat für jedes Prüfungsgebiet der mündlichen Prüfung die jeweiligen Fachlehrerinnen und lehrer und erforderlichenfalls weitere fachkundige Lehrerinnen und Lehrer zu einer Konferenz einzuberufen. Diese Lehrerinnen- und Lehrerkonferenz hat für jede Abschlussklasse oder gruppe für jedes Prüfungsgebiet der mündlichen Prüfung eine im Hinblick auf den betreffenden Unterrichtsgegenstand oder die betreffenden Unterrichtsgegenstände, die lehrplanmäßig vorgesehenen Wochenstunden und die Lernjahre angemessene Anzahl an Themenbereichen festzulegen und bis spätestens Ende November der letzten Schulstufe gemäß § 79 des Schulunterrichtsgesetzes kund zu machen.
 (2) Die Vorlage aller Themenbereiche zur Ziehung von zwei Themenbereichen durch die Prüfungskandidatin oder den Prüfungskandidaten hat durch die Vorsitzende oder den Vorsitzenden der Prüfungskommission so zu erfolgen, dass der Prüfungskandidatin oder dem Prüfungskandidaten bei der Ziehung nicht bekannt ist, welche beiden Themenbereiche sie oder er zieht. Einer der beiden gezogenen Themenbereiche ist von der Prüfungskandidatin oder vom Prüfungskandidaten für die mündliche Teilprüfung zu wählen.
+(3) Im Falle der Festlegung einer alternativen Prüfungsform der mündlichen Prüfung gemäß § 20 Abs. 3 findet auf den monologischen Prüfungsteil Abs. 2 sinngemäß Anwendung. Im dialogischen Prüfungsteil hat die Vorlage der verbliebenen Themenbereiche zur gemeinsamen Ziehung von drei Themenbereichen durch die Prüfungskandidatinnen oder Prüfungskandidaten durch die Vorsitzende oder den Vorsitzenden der Prüfungskommission so zu erfolgen, dass den Prüfungskandidatinnen oder Prüfungskandidaten bei der Ziehung nicht bekannt ist, welche drei Themenbereiche sie gemeinsam ziehen. Aus den drei gemeinsam gezogenen Themenbereichen hat jeder der beiden Prüfungskandidatinnen und Prüfungskandidaten jeweils einen Themenbereich abzuwählen; der dialogische Prüfungsteil hat über den verbleibenden Themenbereich zu erfolgen. Wird von den Prüfungskandidatinnen und Prüfungskandidaten derselbe Themenbereich abgewählt, hat die Auswahl des Themenbereichs für den dialogischen Prüfungsteil durch die Prüferin oder den Prüfer zu erfolgen. Die Prüferin oder der Prüfer hat den Prüfungskandidatinnen und Prüfungskandidaten aus dem gewählten Themenbereich eine dialogische Aufgabenstellung vorzulegen.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40171589","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
@@ -225,13 +227,14 @@ An höheren Schulen (§ 1 Abs. 1 Z 1 und 4 bis 6) sind nach Wahl der Prüfungska
 (3) In den fremdsprachigen Prüfungsgebieten haben die Aufgabenstellungen je eine monologische und eine dialogische Aufgabe zu enthalten.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40207339","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
+<!-- {"label":"§ 23","id":"NOR40243983","since":"2022-05-03","amended_by":"BGBl. II Nr. 175/2022"} -->
 
 **Durchführung der mündlichen Prüfung**
 § 23. (1) In der unterrichtsfreien Zeit vor dem Prüfungstermin der mündlichen Prüfung gemäß § 36 Abs. 2 Z 2 des Schulunterrichtsgesetzes sowie außerhalb des lehrplanmäßigen Unterrichts vor dem Prüfungstermin der mündlichen Prüfung gemäß § 36 Abs. 2 Z 3 lit. a in Verbindung mit § 36 Abs. 3 des Schulunterrichtsgesetzes können für erstmalig zur Hauptprüfung antretende Prüfungskandidatinnen und Prüfungskandidaten Arbeitsgruppen zur Vorbereitung auf die mündliche Prüfung eingerichtet werden. Dies gilt nicht für vorgezogene Teilprüfungen auf der Grundlage des § 23b des Schulunterrichtsgesetzes. Die Vorbereitung in den Arbeitsgruppen hat bis zu vier Unterrichtseinheiten pro Prüfungsgebiet zu umfassen. In den Arbeitsgruppen sind die prüfungsrelevanten Kompetenzanforderungen im jeweiligen Prüfungsgebiet zu behandeln, Prüfungssituationen zu analysieren und lerntechnische Hinweise zur Bewältigung der Lerninhalte zu geben.
 (2) Die Schulleiterin oder der Schulleiter hat die für die ordnungsgemäße Durchführung der mündlichen Prüfung notwendigen Vorkehrungen zu treffen. Über den Verlauf der mündlichen Prüfung ist ein Prüfungsprotokoll zu führen.
 (3) Die oder der Vorsitzende hat für einen rechtskonformen Ablauf der Prüfung zu sorgen.
 (4) Zur Vorbereitung auf jede mündliche Teilprüfung ist eine im Hinblick auf das Prüfungsgebiet und die Aufgabenstellung angemessene Frist von mindestens 20 Minuten einzuräumen. Für jede mündliche Teilprüfung ist nicht mehr Zeit zu verwenden, als für die Gewinnung einer sicheren Beurteilung erforderlich ist. Die Prüfungsdauer darf dabei zehn Minuten nicht unterschreiten und 20 Minuten nicht überschreiten.
+(4a) Im Falle der Festlegung einer alternativen Prüfungsform der mündlichen Prüfung gemäß § 20 Abs. 3 ist jeder Prüfungskandidatin und jedem Prüfungskandidaten zur Vorbereitung auf den monologischen und dialogischen Prüfungsteil eine im Hinblick auf die Aufgabenstellung angemessene Frist von mindestens 20 Minuten einzuräumen, wobei für jeden Prüfungsteil eine gesonderte Vorbereitung vorzusehen ist. Für jede mündliche Teilprüfung ist je Prüfungskandidatin oder je Prüfungskandidat nicht mehr Zeit zu verwenden, als für die Gewinnung einer sicheren Beurteilung erforderlich ist. Die Prüfungsdauer darf dabei je Prüfungskandidatin oder je Prüfungskandidat zehn Minuten nicht unterschreiten und 20 Minuten nicht überschreiten. Die Leistungen der Prüfungskandidatinnen und Prüfungskandidaten sind getrennt voneinander zu beurteilen.
 (5) Im Einvernehmen zwischen Prüferin und Prüfer sowie Prüfungskandidatin und Prüfungskandidat können mündliche Teilprüfungen, ausgenommen in sprachlichen Prüfungsgebieten, zur Gänze oder in wesentlichen Teilen in einer besuchten lebenden Fremdsprache abgehalten werden; in diesem Fall haben mangelnde Kenntnisse in der lebenden Fremdsprache bei der Beurteilung der Leistungen außer Betracht zu bleiben und ist die Verwendung der lebenden Fremdsprache (ohne Beurteilungsrelevanz) im Zeugnis über die abschließende Prüfung beim betreffenden Prüfungsgebiet zu vermerken.
 
 ## § 24
@@ -1791,6 +1794,34 @@ An der Zweisprachigen Bundeshandelsakademie umfasst die Klausurprüfung abweiche
   - b) „Arbeitsweisen interdisziplinärer Frühförderung“ oder
   - c) „Methoden und didaktische Umsetzung“.
 
+## § 85a
+<!-- {"label":"§ 85a","id":"NOR40243987","since":"2022-05-03","amended_by":"BGBl. II Nr. 175/2022"} -->
+
+**20a. Unterabschnitt Diplomprüfung für Früherziehung an der Bildungsanstalt für Elementarpädagogik**
+**Diplomarbeit**
+§ 85a. Das Prüfungsgebiet „Diplomarbeit“ umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten einen oder zwei Pflichtgegenstände.
+
+## § 85b
+<!-- {"label":"§ 85b","id":"NOR40243988","since":"2022-05-03","amended_by":"BGBl. II Nr. 175/2022"} -->
+
+**Klausurprüfung**
+§ 85b. (1) Die Klausurprüfung umfasst eine Klausurarbeit im Prüfungsgebiet „Fachklausur“ (180 Minuten, schriftlich).
+(2) Das Prüfungsgebiet „Fachklausur“ umfasst den Lehrstoff der Pflichtgegenstände „Pädagogik der Früherziehung“ und/oder „Didaktik der Früherziehung“ oder „Didaktik der Früherziehung und Physiologische Grundlagen“.
+
+## § 85c
+<!-- {"label":"§ 85c","id":"NOR40243989","since":"2022-05-03","amended_by":"BGBl. II Nr. 175/2022"} -->
+
+**Mündliche Prüfung**
+§ 85c. (1) Die mündliche Prüfung umfasst eine mündliche Teilprüfung im Prüfungsgebiet „Schwerpunktfach Fachkolloquium…“ (mit Bezeichnung des Pflichtgegenstandes oder der Pflichtgegenstände gemäß Abs. 2).
+(2) Das Prüfungsgebiet „Schwerpunktfach Fachkolloquium…“ gemäß Abs. 1 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. die Pflichtgegenstände
+  - a) „Pädagogik der Früherziehung“ und
+  - b) „Didaktik der Früherziehung“ oder
+- 2. die Pflichtgegenstände
+  - a) „Pädagogik der Früherziehung“ und
+  - b) „Didaktik der Früherziehung“ und
+  - c) „Physiologische Grundlagen“.
+
 ## § 86
 <!-- {"label":"§ 86","id":"NOR40190864","since":"2016-09-01","amended_by":"BGBl. II Nr. 30/2017"} -->
 
@@ -1879,7 +1910,7 @@ An der Zweisprachigen Bundeshandelsakademie umfasst die Klausurprüfung abweiche
 (2) Das Prüfungsgebiet „Lebende Fremdsprache“ gemäß Abs. 1 Z 2 lit. a umfasst den Pflichtgegenstand „Englisch“.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40207384","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
+<!-- {"label":"§ 91","id":"NOR40243984","since":"2022-05-03","amended_by":"BGBl. II Nr. 175/2022"} -->
 
 **Mündliche Prüfung**
 § 91. (1) Die mündliche Prüfung umfasst
@@ -1905,8 +1936,9 @@ An der Zweisprachigen Bundeshandelsakademie umfasst die Klausurprüfung abweiche
 - 7. an der Höheren Lehranstalt für Landtechnik aus den Pflichtgegenständen des Lehrplanbereiches „Landtechnik“,
 - 8. an der Höheren Lehranstalt für Forstwirtschaft (einschließlich des dreijährigen Aufbaulehrganges) aus den Pflichtgegenständen des Lehrplanbereiches „Forstwirtschaft und Naturraummanagement“,
 - 9. an der Höheren Lehranstalt für Landwirtschaft und Ernährung (einschließlich des dreijährigen Aufbaulehrganges) aus den Pflichtgegenständen des Lehrplanbereiches „Landwirtschaft und Ernährung“,
-- 10. an der Höheren Lehranstalt für Lebensmittel- und Biotechnologie aus den Pflichtgegenständen des Lehrplanbereiches „Lebensmittel- und Biotechnologie“ und
-- 11. an der Höheren Lehranstalt für Umwelt- und Ressourcenmanagement aus den Pflichtgegenständen des Lehrplanbereiches „Umwelt- und Ressourcenmanagement“ und dem Pflichtgegenstand „Angewandte Mikrobiologie“.
+- 10. an der Höheren Lehranstalt für Lebensmittel- und Biotechnologie aus den Pflichtgegenständen des Lehrplanbereiches „Lebensmittel- und Biotechnologie“,
+- 11. an der Höheren Lehranstalt für Umwelt- und Ressourcenmanagement aus den Pflichtgegenständen des Lehrplanbereiches „Umwelt- und Ressourcenmanagement“ und dem Pflichtgegenstand „Angewandte Mikrobiologie“ und
+- 12. an der Höheren Lehranstalt für Informationstechnologie in der Landwirtschaft aus den Pflichtgegenständen des Lehrplanbereiches „Informationstechnologie in der Landwirtschaft“.
 (6) Die Pflichtgegenstände gemäß Abs. 5 sind von der Schulleiterin oder vom Schulleiter innerhalb der ersten drei Wochen der letzten Schulstufe durch Anschlag in der Schule bekannt zu machen.
 
 ## § 92
@@ -1956,7 +1988,7 @@ in der Fassung vor der Novelle BGBl. II Nr. 231/2018 sind bis zum Wirksamwerden 
 § 94. Auf Abschlussprüfungen an der Handelsschule sind bis zum Wirksamwerden der Bestimmungen des 4. Abschnittes Unterabschnitt 16 (§§ 71 bis 73) gemäß § 95 Abs. 2 Z 5 auf abschließende Prüfungen ab dem Haupttermin 2017 die Übergangsbestimmungen gemäß Anlage 2 auf abschließende Prüfungen im Haupttermin 2016 (sowie auf Wiederholungen dieser Prüfungen auch nach diesem Zeitpunkt) anzuwenden.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40239769","since":"2021-12-04","amended_by":"BGBl. II Nr. 527/2021"} -->
+<!-- {"label":"§ 95","id":"NOR40243985","since":"2022-05-03","amended_by":"BGBl. II Nr. 175/2022"} -->
 
 **Inkrafttreten**
 § 95. (1) Diese Verordnung, die §§ 10, 25 Abs. 1 Z 1 und 2, § 28 Abs. 1, § 31 Abs. 1, § 35 Abs. 1, § 39 Abs. 1, § 42 Abs. 1, § 45 Abs. 1, § 48 Abs. 1 Z 1 und 2, § 51 Abs. 1, § 57 Abs. 1 sowie § 66 Abs. 1 Z 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 265/2012, tritt mit 1. September 2012 in Kraft und findet abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit Haupttermin ab 2016 Anwendung.
@@ -1986,6 +2018,11 @@ in der Fassung vor der Novelle BGBl. II Nr. 231/2018 sind bis zum Wirksamwerden 
 (7) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 527/2021 treten wie folgt in Kraft:
 - 1. § 70 Abs. 1 Z 3 lit. e tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
 - 2. das Inhaltsverzeichnis betreffend den 4b. Unterabschnitt des 4. Abschnitts, das Inhaltsverzeichnis betreffend den 12a. Unterabschnitt des 4. Abschnitts, der 4b. Unterabschnitt des 4. Abschnitts sowie der 12a. Unterabschnitt des 4. Abschnitts treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit Haupttermin ab dem Schuljahr 2025/26 Anwendung.
+(8) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 175/2022 treten wie folgt in Kraft:
+- 1. Das Inhaltsverzeichnis betreffend den 20a. Unterabschnitt des 4. Abschnitts sowie der 20a. Unterabschnitt des 4. Abschnitts treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 2. § 17 Abs. 3 erster Satz tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und findet abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit Haupttermin ab 2022 Anwendung;
+- 3. § 20 Abs. 3, § 21 Abs. 3 und § 23 Abs. 4a treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf Reife- und Diplomprüfungen mit Haupttermin ab dem Schuljahr 2022/23 Anwendung;
+- 4. § 91 Abs. 5 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und findet abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit Haupttermin ab 2024 Anwendung.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40190868","since":"2016-09-01","amended_by":"BGBl. II Nr. 30/2017"} -->
