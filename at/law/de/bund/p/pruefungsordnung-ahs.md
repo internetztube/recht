@@ -21,10 +21,10 @@ language_status: "official"
 § 1. Diese Verordnung gilt für die öffentlichen und mit Öffentlichkeitsrecht ausgestatteten allgemein bildenden höheren Schulen (einschließlich der Sonderformen, ausgenommen die als Sonderformen für Berufstätige geführten Schulen) und regelt die Durchführung der Reifeprüfung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40139958","since":"2012-09-01"} -->
+<!-- {"label":"§ 2","id":"NOR40243963","since":"2022-05-03","amended_by":"BGBl. II Nr. 175/2022"} -->
 
 **Formen und Umfang der Reifeprüfung**
-§ 2. (1) Die Reifeprüfung besteht am Realgymnasium unter besonderer Berücksichtigung der sportlichen Ausbildung, am Oberstufenrealgymnasium unter besonderer Berücksichtigung der sportlichen Ausbildung sowie am Werkschulheim Felbertal aus einer Vorprüfung und einer Hauptprüfung, an den übrigen Formen aus einer Hauptprüfung.
+§ 2. (1) Die Reifeprüfung besteht am Realgymnasium unter besonderer Berücksichtigung der sportlichen Ausbildung, am Oberstufenrealgymnasium unter besonderer Berücksichtigung der sportlichen Ausbildung sowie am Werkschulheim aus einer Vorprüfung und einer Hauptprüfung, an den übrigen Formen aus einer Hauptprüfung.
 (2) Die Vorprüfung besteht aus mündlichen, praktischen oder mündlichen und praktischen Prüfungen.
 (3) Die Hauptprüfung besteht aus
 - 1. einer vorwissenschaftlichen Arbeit (einschließlich deren Präsentation und Diskussion),
@@ -36,7 +36,7 @@ Nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten sind drei Klausur
 - 1. das für die vorwissenschaftliche Arbeit gewählte Thema oder
 - 2. das Prüfungsgebiet einer allenfalls gewählten vierten schriftlichen Klausurarbeit gemäß § 12 Abs. 2 oder
 - 3. ein Prüfungsgebiet der mündlichen Prüfung
-an Sonderformen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung und am Werkschulheim Felbertal dem Schwerpunkt der betreffenden Sonderform und an den übrigen Formen dem lehrplanmäßigen schulautonomen Schwerpunkt zuzuordnen ist.
+an Sonderformen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung und am Werkschulheim dem Schwerpunkt der betreffenden Sonderform und an den übrigen Formen dem lehrplanmäßigen schulautonomen Schwerpunkt zuzuordnen ist.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40180964","since":"2016-05-12","amended_by":"BGBl. II Nr. 107/2016"} -->
@@ -53,24 +53,24 @@ zu verstehen.
 (4) Im Falle einer Beeinträchtigung durch eine Körper- oder Sinnesbehinderung, die geeignet ist, das Prüfungsergebnis zu beeinflussen, sind durch die Vorsitzende oder den Vorsitzenden Vorkehrungen im organisatorischen Ablauf und in der Durchführung der Reifeprüfung festzulegen, die ohne Änderung des Anforderungsniveaus eine nach Möglichkeit barrierefreie Ablegung der Prüfung durch die betreffende Prüfungskandidatin oder den betreffenden Prüfungskandidaten ermöglichen. Die Schulleiterin oder der Schulleiter hat die erforderlichen Veranlassungen zu treffen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40180965","since":"2016-05-12","amended_by":"BGBl. II Nr. 107/2016"} -->
+<!-- {"label":"§ 4","id":"NOR40243964","since":"2022-05-03","amended_by":"BGBl. II Nr. 175/2022"} -->
 
 **2. Abschnitt**
 **Vorprüfung**
 **Prüfungstermine der Vorprüfung**
 § 4. (1) Am Realgymnasium unter besonderer Berücksichtigung der sportlichen Ausbildung und am Oberstufenrealgymnasium unter besonderer Berücksichtigung der sportlichen Ausbildung haben die Vorprüfungen beim erstmaligen Antreten je nach dem sportlichen Schwerpunkt innerhalb der letzten zehn Wochen der vorletzten Schulstufe oder innerhalb des ersten Semesters der letzten Schulstufe stattzufinden. Wiederholungen haben je nach dem sportlichen Schwerpunkt innerhalb des Wintersemesters und innerhalb der letzten 15 Wochen des Unterrichtsjahres stattzufinden. Die konkreten Prüfungstermine, einschließlich jener für Wiederholungen, sind durch die zuständige Schulbehörde unter Bedachtnahme auf die inhaltliche Ausrichtung festzulegen und vier Wochen vor der Prüfung kundzumachen. Im Falle der Zulassung auf Antrag ist dieser bis spätestens zwei Wochen vor dem Prüfungstermin bei der Schulleiterin oder beim Schulleiter einzubringen.
-(2) Am Werkschulheim Felbertal hat die Vorprüfung beim erstmaligen Antreten
+(2) Am Werkschulheim hat die Vorprüfung beim erstmaligen Antreten
 - 1. hinsichtlich der praktischen Prüfungen gemäß § 5 Abs. 2 Z 1 bis 3 innerhalb der letzten fünf Wochen der 8. Klasse und
 - 2. hinsichtlich der mündlichen (Teil)Prüfungen gemäß § 5 Abs. 2 Z 1 bis 3 innerhalb der ersten beiden Unterrichtswochen der 9. Klasse
 stattzufinden. Wiederholungen haben innerhalb der letzten acht Wochen des Wintersemesters und innerhalb der letzten fünf Wochen des Unterrichtsjahres stattzufinden. Abs. 1 vorletzter und letzter Satz ist anzuwenden.
 (3) Im Falle der Verhinderung an der Ablegung einer Teilprüfung darf die betreffende Teilprüfung nach Möglichkeit im selben Prüfungstermin, sonst in dem auf den Wegfall des Verhinderungsgrundes nächstfolgenden Prüfungstermin mit neuer Aufgabenstellung abgelegt werden. Im Falle einer dauerhaften körperlichen Beeinträchtigung, die einer erfolgreichen Ablegung einer Teilprüfung der Vorprüfung gemäß Abs. 1 auch unter Bedachtnahme auf § 3 Abs. 4 entgegensteht, entfällt die betreffende Teilprüfung ersatzlos.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40139961","since":"2012-09-01"} -->
+<!-- {"label":"§ 5","id":"NOR40243965","since":"2022-05-03","amended_by":"BGBl. II Nr. 175/2022"} -->
 
 **Prüfungsgebiete der Vorprüfung**
 § 5. (1) Die Vorprüfung umfasst am Realgymnasium unter besonderer Berücksichtigung der sportlichen Ausbildung und am Oberstufenrealgymnasium unter besonderer Berücksichtigung der sportlichen Ausbildung je nach den an der betreffenden Schule eingerichteten lehrplanmäßigen Bewegungsbereichen vier praktische Teilprüfungen im Prüfungsgebiet „Bewegung und Sport, Bewegungsbereiche …“ (mit einem auf die gewählten Bewegungsbereiche hinweisenden Zusatz).
-(2) Die Vorprüfung umfasst am Werkschulheim Felbertal je nach Handwerksausbildung folgende Prüfungsgebiete:
+(2) Die Vorprüfung umfasst am Werkschulheim je nach Handwerksausbildung folgende Prüfungsgebiete:
 - 1. in der Handwerksausbildung „Maschinenbautechnik“
   - a) eine praktische Prüfung im Prüfungsgebiet „Werkstätte und Produktionstechnik“ und
   - b) eine mündliche Prüfung im Prüfungsgebiet „Fachkunde“ und
@@ -88,12 +88,12 @@ stattzufinden. Wiederholungen haben innerhalb der letzten acht Wochen des Winter
   - d) eine mündliche Prüfung im Prüfungsgebiet „Betriebswirtschaftslehre“.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40180966","since":"2016-05-12","amended_by":"BGBl. II Nr. 107/2016"} -->
+<!-- {"label":"§ 6","id":"NOR40243966","since":"2022-05-03","amended_by":"BGBl. II Nr. 175/2022"} -->
 
 **Durchführung der Vorprüfung**
 § 6. (1) Die Schulleiterin oder der Schulleiter hat die für die ordnungsgemäße Durchführung der Vorprüfung notwendigen Vorkehrungen zu treffen. Über den Verlauf der Vorprüfung ist ein Prüfungsprotokoll zu führen.
 (2) Am Realgymnasium unter besonderer Berücksichtigung der sportlichen Ausbildung und am Oberstufenrealgymnasium unter besonderer Berücksichtigung der sportlichen Ausbildung haben die Prüfungskandidatinnen und Prüfungskandidaten spätestens zwei Wochen vor der Prüfung bekannt zu geben, welche Bewegungsbereiche sie für das Prüfungsgebiet gemäß § 5 Abs. 1 gewählt haben.
-(3) Am Werkschulheim Felbertal hat die praktische Prüfung gemäß § 5 Abs. 2 Z 1 bis 3 jeweils lit. c von einer im betreffenden Pflichtgegenstand im Rahmen des Unterrichts der 8. Klasse sowie als Hausarbeit angefertigten Arbeit auszugehen. Die Arbeitszeit hat 60 bis 80 Stunden zu betragen.
+(3) Am Werkschulheim hat die praktische Prüfung gemäß § 5 Abs. 2 Z 1 bis 3 jeweils lit. c von einer im betreffenden Pflichtgegenstand im Rahmen des Unterrichts der 8. Klasse sowie als Hausarbeit angefertigten Arbeit auszugehen. Die Arbeitszeit hat 60 bis 80 Stunden zu betragen.
 (4) Die mündlichen (Teil)Prüfungen gemäß § 5 Abs. 2 Z 1 bis 3 haben jeweils mindestens fünf und höchstens 15 Minuten zu dauern.
 
 ## § 7
@@ -210,12 +210,12 @@ stattzufinden. Wiederholungen haben innerhalb der letzten acht Wochen des Winter
 (3) Die Verwendung eines (elektronischen) Wörterbuches ist zulässig. Der Einsatz von Lexika oder elektronischen Informationsmedien ist nicht zulässig.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40227180","since":"2020-11-05","amended_by":"BGBl. II Nr. 465/2020"} -->
+<!-- {"label":"§ 18","id":"NOR40243967","since":"2022-05-03","amended_by":"BGBl. II Nr. 175/2022"} -->
 
 **Inhalt und Umfang der Klausurarbeit im Prüfungsgebiet „Mathematik“**
 § 18. (1) Im Rahmen der Klausurarbeit im Prüfungsgebiet „Mathematik“ ist den Prüfungskandidatinnen und Prüfungskandidaten eine Aufgabenstellung mit zwei voneinander unabhängigen Aufgabenbereichen schriftlich vorzulegen. Ein Aufgabenbereich hat mehrere voneinander unabhängige Aufgaben in grundlegenden Kompetenzbereichen zu betreffen (Grundkompetenzen). Der zweite Aufgabenbereich hat voneinander unabhängige Aufgaben, die in Teilaufgaben gegliedert sein können, in vertieften Kompetenzbereichen mit kontextbezogenen oder innermathematischen Problemstellungen zur Vernetzung und eigenständigen Anwendung von Grundkompetenzen sowie deren weitergehenden Reflexionen zu beinhalten (Vernetzung von Grundkompetenzen).
 (2) Die Arbeitszeit für die Aufgabenbereiche „Grundkompetenzen“ und „Vernetzung von Grundkompetenzen“ hat 270 Minuten zu betragen.
-(3) Bei der Bearbeitung beider Aufgabenbereiche sind der Einsatz von herkömmlichen Schreibgeräten, Bleistiften, Lineal, Geo-Dreieck und Zirkel sowie die Verwendung von einer Formelsammlung, die vom zuständigen Regierungsmitglied für die Klausurarbeit freigegeben wird, und elektronischen Hilfsmitteln zulässig. Die Minimalanforderungen an elektronische Hilfsmittel sind grundlegende Funktionen zur Darstellung von Funktionsgraphen, zum numerischen Lösen von Gleichungen und Gleichungssystemen, zur Ermittlung von Ableitungs- bzw. Stammfunktionen, zur numerischen Integration sowie zur Unterstützung bei Methoden und Verfahren in der Stochastik.
+(3) Bei der Bearbeitung beider Aufgabenbereiche sind der Einsatz von herkömmlichen Schreibgeräten, Bleistiften, Lineal, Geo-Dreieck und Zirkel sowie die Verwendung von einer Formelsammlung, die vom zuständigen Regierungsmitglied für die Klausurarbeit freigegeben wird, die Verwendung von einem (elektronischen) Wörterbuch und elektronischen Hilfsmitteln zulässig. Die Minimalanforderungen an elektronische Hilfsmittel sind grundlegende Funktionen zur Darstellung von Funktionsgraphen, zum numerischen Lösen von Gleichungen und Gleichungssystemen, zur Ermittlung von Ableitungs- bzw. Stammfunktionen, zur numerischen Integration sowie zur Unterstützung bei Methoden und Verfahren in der Stochastik.
 (4) Die zuständige Bundesministerin oder der zuständige Bundesminister kann bei standardisierten Klausurprüfungen für Prüfungskandidatinnen und Prüfungskandidaten mit Sehbeeinträchtigung oder Blindheit, die geeignet ist, das Prüfungsergebnis zu beeinflussen, Aufgabenstellungen ohne Änderung des Anforderungsniveaus abändern oder tauschen oder diese mit zusätzlichen Informationen aufbereiten. Die oder der Vorsitzende kann festlegen, dass diese geänderten, getauschten bzw. mit zusätzlichen Informationen aufbereiteten Aufgabenstellungen Prüfungskandidatinnen und Prüfungskandidaten mit Sehbeeinträchtigung oder Blindheit vorgelegt werden, wenn Vorkehrungen im organisatorischen Ablauf und in der Durchführung der Reifeprüfung gemäß § 3 Abs. 4 nicht ausreichen, um eine barrierefreie Ablegung der Prüfung zu ermöglichen. Die Schulleiterin oder der Schulleiter hat die erforderlichen Veranlassungen zu treffen.
 
 ## § 19
@@ -279,7 +279,7 @@ stattzufinden. Wiederholungen haben innerhalb der letzten acht Wochen des Winter
 (3) Für die Durchführung gilt § 30 Abs. 2 bis 4 mit der Maßgabe, dass zur Vorbereitung eine angemessene, mindestens 30 Minuten umfassende Frist einzuräumen ist und die Prüfungsdauer 25 Minuten nicht überschreiten darf.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40197893","since":"2017-09-30","amended_by":"BGBl. II Nr. 264/2017"} -->
+<!-- {"label":"§ 27","id":"NOR40243968","since":"2022-05-03","amended_by":"BGBl. II Nr. 175/2022"} -->
 
 **3. Unterabschnitt**
 **Mündliche Prüfung**
@@ -316,14 +316,15 @@ stattzufinden. Wiederholungen haben innerhalb der letzten acht Wochen des Winter
 (2) Die mündliche Prüfung hat je nach gewählter Prüfungsform gemäß § 2 Abs. 3 letzter Satz nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten drei oder zwei mündliche Teilprüfungen aus inhaltlich und fachlich unterschiedlichen Prüfungsgebieten gemäß Abs. 1 Z 1 bis 27 zu umfassen. Es können nur solche Prüfungsgebiete gewählt werden, deren entsprechende Unterrichtsgegenstände bei drei mündlichen Teilprüfungen in der Oberstufe im Ausmaß von insgesamt mindestens 15 Wochenstunden und bei zwei mündlichen Teilprüfungen in der Oberstufe im Ausmaß von insgesamt mindestens zehn Wochenstunden besucht wurden. Dabei kann der einem Prüfungsgebiet entsprechende Unterrichtsgegenstand um einen von der Prüfungskandidatin oder vom Prüfungskandidaten besuchten „Wahlpflichtgegenstand zur Vertiefung und Erweiterung vom Schüler besuchter Pflichtgegenstände“ ergänzt werden.
 (3) Das Prüfungsgebiet „Religion“ oder ein einem Freigegenstand entsprechendes Prüfungsgebiet darf nur dann gewählt werden, wenn der dem Prüfungsgebiet entsprechende Unterrichtsgegenstand zumindest in der letzten lehrplanmäßig vorgesehenen Schulstufe besucht wurde und über allenfalls nicht besuchte Schulstufen die erfolgreiche Ablegung einer Externistenprüfung nachgewiesen wird.
 (4) Die Wahl der Prüfungsgebiete gemäß Abs. 1 bis 3 sowie deren Bekanntgabe durch die Prüfungskandidatin oder den Prüfungskandidat hat bis 15. Jänner der letzten Schulstufe zu erfolgen.
+(5) Die Festlegung einer alternativen Prüfungsform der mündlichen Prüfung für einzelne Klassen oder Sprachgruppen in einem Prüfungsgebiet gemäß Abs. 1 Z 6 bis 10 und 24 erfolgt auf Antrag einer Lehrperson durch die Schulleitung nach Anhörung des Schulgemeinschaftsausschusses. Die Verordnung ist von der Schulleitung innerhalb der ersten acht Wochen der letzten Schulstufe zu erlassen und gemäß § 79 SchUG kundzumachen. Bei einer ungeraden Anzahl der Prüfungskandidatinnen und Prüfungskandidaten kann eine Prüfungskandidatin oder ein Prüfungskandidat freiwillig ein weiteres Mal als Gesprächspartnerin oder Gesprächspartner am dialogischen Prüfungsteil teilnehmen. Die Leistungen dieser freiwilligen Gesprächsteilnahme sind nicht zu beurteilen. Andernfalls tritt im dialogischen Prüfungsteil eine von der Schulleitung zu bestimmende fachkundige Lehrperson an die Stelle der Gesprächspartnerin bzw. des Gesprächspartners.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40199102","since":"2017-11-25","amended_by":"BGBl. II Nr. 326/2017"} -->
+<!-- {"label":"§ 28","id":"NOR40243969","since":"2022-05-03","amended_by":"BGBl. II Nr. 175/2022"} -->
 
 **Themenbereiche der mündlichen Teilprüfungen**
 § 28. (1) Die Schulleiterin oder der Schulleiter hat für jedes Prüfungsgebiet der mündlichen Prüfung die jeweiligen Fachlehrerinnen und -lehrer und erforderlichenfalls weitere fachkundige Lehrerinnen und Lehrer zu einer Konferenz einzuberufen. Diese Lehrerinnen- und Lehrerkonferenz hat für jede Abschlussklasse oder -gruppe für jedes Prüfungsgebiet gemäß § 27 Abs. 1 pro Wochenstunde in der Oberstufe mindestens zwei und höchstens drei, jedoch insgesamt höchstens 18 Themenbereiche festzulegen und bis spätestens Ende November der letzten Schulstufe gemäß § 79 des Schulunterrichtsgesetzes kundzumachen..
 (2) Abweichend von Abs. 1 ist durch die Lehrerinnen- und Lehrerkonferenz für die angeführten Prüfungsgebiete folgende Anzahl an Themenbereichen festzulegen:
-- 1. für „Instrumentalmusik und Gesang“ (Pflicht- oder Wahlpflichtgegenstand) sowie „Bildnerisches Gestalten und Werkerziehung“ sechs Themenbereiche,
+- 1. für „Instrumentalmusik und Gesang“ (Pflicht-, (schulautonomen) Frei- oder Wahlpflichtgegenstand) sowie „Bildnerisches Gestalten und Werkerziehung“ sechs Themenbereiche,
 (Anm.: Z 2 aufgehoben durch Art. I Z 4, BGBl. I Nr. 264/2017)
 - 3. für „Lebende Fremdsprache (dreijährig)“ und den (schulautonomen) Pflicht-, Frei- oder Wahlpflichtgegenstand Lebende Fremdsprache im Ausmaß von sechs bis neun Wochenstunden je acht bis zwölf Themenbereiche,
 - 3a. für „Religion“ je nach Lehrplan acht bis 18 Themenbereiche und
@@ -331,6 +332,7 @@ stattzufinden. Wiederholungen haben innerhalb der letzten acht Wochen des Winter
 (Anm.: Z 5 aufgehoben durch Art. I Z 4, BGBl. I Nr. 264/2017)
 Wird ein einem Prüfungsgebiet entsprechender Unterrichtsgegenstand um einen von der Prüfungskandidatin oder vom Prüfungskandidaten besuchten „Wahlpflichtgegenstand zur Vertiefung und Erweiterung vom Schüler besuchter Pflichtgegenstände“ ergänzt, so ist die Anzahl der Themenbereiche aliquot zu den Stunden des Unterrichtsgegenstandes und des Wahlpflichtgegenstandes festzulegen.
 (3) Die Vorlage aller Themenbereiche zur Ziehung von zwei Themenbereichen durch die Prüfungskandidatin oder den Prüfungskandidaten hat durch die Vorsitzende oder den Vorsitzenden der Prüfungskommission so zu erfolgen, dass der Prüfungskandidatin oder dem Prüfungskandidaten bei der Ziehung nicht bekannt ist, welche beiden Themenbereiche sie oder er zieht. Einer der beiden gezogenen Themenbereiche ist von der Prüfungskandidatin oder vom Prüfungskandidaten für die mündliche Teilprüfung zu wählen.
+(4) Im Falle der Festlegung einer alternativen Prüfungsform der mündlichen Prüfung gemäß § 27 Abs. 5 findet auf den monologischen Prüfungsteil Abs. 3 sinngemäß Anwendung. Im dialogischen Prüfungsteil hat die Vorlage der verbliebenen Themenbereiche zur gemeinsamen Ziehung von drei Themenbereichen durch die Prüfungskandidatinnen oder Prüfungskandidaten durch die Vorsitzende oder den Vorsitzenden der Prüfungskommission so zu erfolgen, dass den Prüfungskandidatinnen oder Prüfungskandidaten bei der Ziehung nicht bekannt ist, welche drei Themenbereiche sie gemeinsam ziehen. Aus den drei gemeinsam gezogenen Themenbereichen hat jeder der beiden Prüfungskandidatinnen und Prüfungskandidaten jeweils einen Themenbereich abzuwählen; der dialogische Prüfungsteil hat über den verbleibenden Themenbereich zu erfolgen. Wird von den Prüfungskandidatinnen und Prüfungskandidaten derselbe Themenbereich abgewählt, hat die Auswahl des Themenbereichs für den dialogischen Prüfungsteil durch die Prüferin oder den Prüfer zu erfolgen. Die Prüferin oder der Prüfer hat den Prüfungskandidatinnen und Prüfungskandidaten aus dem gewählten Themenbereich eine dialogische Aufgabenstellung vorzulegen.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40197895","since":"2017-09-30","amended_by":"BGBl. II Nr. 264/2017"} -->
@@ -343,13 +345,14 @@ Wird ein einem Prüfungsgebiet entsprechender Unterrichtsgegenstand um einen von
 (5) In den Prüfungsgebieten „Instrumentalmusik und Gesang“ und „Bildnerisches Gestalten und Werkerziehung“ ist im Zusammenhang mit der Aufgabenstellung eine Probe des praktischen Könnens abzulegen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40214171","since":"2019-04-30","amended_by":"BGBl. II Nr. 107/2019"} -->
+<!-- {"label":"§ 30","id":"NOR40243970","since":"2022-05-03","amended_by":"BGBl. II Nr. 175/2022"} -->
 
 **Durchführung der mündlichen Prüfung**
 § 30. (1) In der unterrichtsfreien Zeit vor dem Prüfungstermin der mündlichen Prüfung gemäß § 36 Abs. 2 Z 2 des Schulunterrichtsgesetzes sowie außerhalb des lehrplanmäßigen Unterrichts vor dem Prüfungstermin der mündlichen Prüfung gemäß § 36 Abs. 2 Z 3 lit. a in Verbindung mit § 36 Abs. 3 des Schulunterrichtsgesetzes können für erstmalig zur Hauptprüfung antretende Prüfungskandidatinnen und Prüfungskandidaten Arbeitsgruppen zur Vorbereitung auf die mündliche Prüfung eingerichtet werden. Dies gilt nicht für vorgezogene Teilprüfungen auf der Grundlage des § 23b des Schulunterrichtsgesetzes. Die Vorbereitung in den Arbeitsgruppen hat bis zu vier Unterrichtseinheiten pro Prüfungsgebiet zu umfassen. In den Arbeitsgruppen sind die prüfungsrelevanten Kompetenzanforderungen im jeweiligen Prüfungsgebiet zu behandeln, Prüfungssituationen zu analysieren und lerntechnische Hinweise zur Bewältigung der Lerninhalte zu geben.
 (2) Die Schulleiterin oder der Schulleiter hat die für die ordnungsgemäße Durchführung der mündlichen Prüfung notwendigen Vorkehrungen zu treffen. Über den Verlauf der mündlichen Prüfung ist ein Prüfungsprotokoll zu führen.
 (3) Die oder der Vorsitzende hat für einen rechtskonformen Ablauf der Prüfung zu sorgen.
 (4) Zur Vorbereitung auf jede mündliche Teilprüfung ist eine im Hinblick auf das Prüfungsgebiet und die Aufgabenstellung angemessene Frist von mindestens 20 Minuten, in den Prüfungsgebieten „Lebende Fremdsprache (achtjährig)“, „Lebende Fremdsprache (sechsjährig)“, „Lebende Fremdsprache (vierjährig)“, „Lebende Fremdsprache (dreijährig)“ und „Wahlpflichtgegenstand Lebende Fremdsprache“ jedoch mindestens 15 Minuten, einzuräumen. Für jede mündliche Teilprüfung ist nicht mehr Zeit zu verwenden, als für die Gewinnung einer sicheren Beurteilung erforderlich ist. Die Prüfungsdauer darf dabei zehn Minuten nicht unterschreiten und 20 Minuten nicht überschreiten.
+(4a) Im Falle der Festlegung einer alternativen Prüfungsform der mündlichen Prüfung gemäß § 27 Abs. 5 ist jeder Prüfungskandidatin und jedem Prüfungskandidaten zur Vorbereitung eine angemessene Frist von mindestens 15 Minuten einzuräumen. Diese beträgt für die Vorbereitung auf den monologischen Teil mindestens 10 Minuten, für die Vorbereitung auf den dialogischen Teil mindestens 5 Minuten. Die Vorlage der Aufgabenstellungen erfolgt unmittelbar vor den jeweiligen Prüfungsteilen. Für jede mündliche Teilprüfung ist je Prüfungskandidatin oder je Prüfungskandidat nicht mehr Zeit zu verwenden, als für die Gewinnung einer sicheren Beurteilung erforderlich ist. Die Prüfungsdauer darf dabei je Prüfungskandidatin oder je Prüfungskandidat zehn Minuten nicht unterschreiten und 20 Minuten nicht überschreiten. Der monologische Prüfungsteil ist von den Prüfungskandidatinnen und Prüfungskandidaten nacheinander abzulegen, danach erfolgt die gemeinsame Ablegung des dialogischen Prüfungsteils. Die Leistungen der Prüfungskandidatinnen und Prüfungskandidaten sind getrennt voneinander zu beurteilen.
 (5) Mündliche Teilprüfungen in den Prüfungsgebieten gemäß § 27 Abs. 1 Z 3 bis 10 sind in der betreffenden Fremdsprache abzulegen. Darüber hinaus können im Einvernehmen zwischen der Prüferin oder dem Prüfer sowie der Prüfungskandidatin oder dem Prüfungskandidaten mündliche Teilprüfungen in den Prüfungsgebieten gemäß § 27 Abs. 1 Z 13 bis 27 zur Gänze oder in wesentlichen Teilen in einer besuchten lebenden Fremdsprache abgelegt werden; in diesem Fall haben mangelnde Kenntnisse in der lebenden Fremdsprache bei der Beurteilung der Leistungen außer Betracht zu bleiben und ist die Verwendung der lebenden Fremdsprache (ohne Beurteilungsrelevanz) im Zeugnis über die Reifeprüfung beim betreffenden Prüfungsgebiet zu vermerken.
 
 ## § 31
@@ -422,7 +425,7 @@ zu erfolgen.
 (4) § 27 Abs. 1 Z 26, § 28 Abs. 2 Z 1 und § 29 Abs. 5 in der Fassung vor der Verordnung BGBl. II Nr. 264/2017 sind auf Reifeprüfungen bis zum Wirksamwerden des § 35 Abs. 5 Z 2 sowie auf die Wiederholung von solchen Prüfungen auch über den Zeitpunkt dieses Wirksamwerdens hinaus weiterhin anzuwenden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40238110","since":"2021-09-29","amended_by":"BGBl. II Nr. 411/2021"} -->
+<!-- {"label":"§ 35","id":"NOR40243971","since":"2022-05-03","amended_by":"BGBl. II Nr. 175/2022"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 35. (1) Diese Verordnung, die §§ 17 Abs. 1, 27 Abs. 1 Z 11, 28 Abs. 2 Z 3 und 4 sowie 34 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 264/2012, tritt mit 1. September 2012 in Kraft und ist abweichend von diesem Zeitpunkt
@@ -445,3 +448,7 @@ anzuwenden.
 (9) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 411/2021 treten wie folgt in bzw. außer Kraft:
 - 1. Das Inhaltsverzeichnis, die Überschrift des § 33 sowie der Schlussteil des § 33 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf Reifeprüfungen mit Haupttermin ab dem Schuljahr 2022/23 Anwendung;
 - 2. § 33 Z 2 lit. b und e tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
+(10) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 175/2022 treten wie folgt in Kraft:
+- 1. § 2 Abs. 1 und 5, § 4 Abs. 2, § 5 Abs. 2 sowie § 6 Abs. 3 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 2. § 18 Abs. 3 erster Satz und § 28 Abs. 2 Z 1 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf Reifeprüfungen mit Haupttermin ab 2022 Anwendung;
+- 3. § 27 Abs. 5, § 28 Abs. 4 und § 30 Abs. 4a treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf Reifeprüfungen mit Haupttermin ab dem Schuljahr 2022/23 Anwendung.
