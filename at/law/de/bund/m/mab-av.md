@@ -669,6 +669,12 @@ zuzulassen.
 § 53. (1) Die Ausbildungs- und Prüfungsordnung für die medizinisch-technischen Dienste, BGBl. Nr. 560/1974, tritt mit Ablauf des 31. Dezember 2016 außer Kraft.
 (2) Die Ausbildungs- und Prüfungsordnung für die Sanitätshilfsdienste, BGBl. Nr. 216/1961, tritt mit Ablauf des 30. Juni 2014 außer Kraft.
 
+## § 54
+<!-- {"label":"§ 54","id":"NOR40244072","since":"2022-05-05","amended_by":"BGBl. II Nr. 177/2022"} -->
+
+**Inkrafttreten**
+§ 54. Das Inhaltsverzeichnis sowie § 25 Abs. 2a in der Fassung der Verordnung BGBl. II Nr. 177/2022 treten mit 1. Juli 2022 in Kraft.
+
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40156415","since":"2013-10-01"} -->
 
