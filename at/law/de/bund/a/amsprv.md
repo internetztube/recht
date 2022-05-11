@@ -260,3 +260,8 @@ und örtlich für ganz Wien zuständig.
 <!-- {"label":"§ 22","id":"NOR40228307","since":"2020-12-11","amended_by":"BGBl. II Nr. 554/2020"} -->
 
 § 22. § 4 Abs. 4 und 4a in der Fassung der Verordnung BGBl. II Nr. 554/2020 tritt mit 18. Jänner 2021 in Kraft.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR40244120","since":"2022-05-11","amended_by":"BGBl. II Nr. 183/2022"} -->
+
+§ 23. § 3 Z 5 in der Fassung der Verordnung BGBl. II Nr. 183/2022 tritt mit 20. Juni 2022 in Kraft.
