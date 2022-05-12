@@ -370,7 +370,7 @@ Die näheren Bestimmungen über die Vorbereitung und Durchführung der Wahl und 
 (4) Wenn die Obfrau oder der Obmann des Jagdausschusses ihren oder seinen Obliegenheiten nicht nachkommt, hat die Bezirksverwaltungsbehörde diese oder diesen mit Bescheid des Amtes als Obfrau oder Obmann zu entheben und die Wahl einer neuen Obfrau oder eines neuen Obmannes zu veranlassen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG40018920","since":"2017-05-01"} -->
+<!-- {"label":"§ 32","id":"LBG40024659","since":"2022-05-12","amended_by":"LGBl. Nr. 31/2022"} -->
 
 **IV. Hauptstück**
 **Verwertung der Genossenschaftsjagd**
@@ -381,7 +381,7 @@ Die näheren Bestimmungen über die Vorbereitung und Durchführung der Wahl und 
 (1) Die Genossenschaftsjagd ist mit den sich aus den § 16 Abs. 7 und § 43 ergebenden Ausnahmen
 - 1. im Wege des freien Übereinkommens (§ 36) oder
 - 2. im Wege der öffentlichen Versteigerung (§§ 38 ff) zu verpachten.
-Der Jagdausschuss hat im vorletzten Halbjahr der laufenden Jagdperiode einen Beschluss mit Zustimmung von mindestens zwei Drittel sämtlicher Mitglieder des Jagdausschusses zu fällen, in welcher Form die Verpachtung zu erfolgen hat. Kommt dieser Beschluss nicht zu Stande, ist das Genossenschaftsjagdgebiet zu versteigern.
+Der Jagdausschuss hat in der laufenden Jagdperiode einen Beschluss mit Zustimmung von mindestens zwei Drittel sämtlicher Mitglieder des Jagdausschusses zu fällen, in welcher Form die Verpachtung zu erfolgen hat. Kommt dieser Beschluss nicht zu Stande, ist das Genossenschaftsjagdgebiet zu versteigern.
 (2) Die Verpachtung hat, abgesehen von den Fällen der § 42 Abs. 4 und § 36 Abs. 3, für die Dauer der Jagdperiode zu erfolgen.
 (3) Den einzelnen Mitgliedern der Jagdgenossenschaft steht in dieser ihrer Eigenschaft die Ausübung der Jagd auf dem Genossenschaftsjagdgebiet nicht zu.
 
@@ -2108,7 +2108,7 @@ Die zur Leistung der Jagdabgabe Verpflichteten haben dem Amt der Burgenländisch
 (2) Die Jagdabgabe ist mit Ende März des jeweils laufenden Jagdjahres fällig. Die Kaution gemäß § 47 kann auch für die Jagdabgabe herangezogen werden.
 
 ## § 170
-<!-- {"label":"§ 170","id":"LBG40024528","since":"2022-03-02","amended_by":"LGBl. Nr. 13/2022"} -->
+<!-- {"label":"§ 170","id":"LBG40024666","since":"2022-05-12","amended_by":"LGBl. Nr. 31/2022"} -->
 
 **XVI. Hauptstück**
 **Schlussbestimmungen**
@@ -2136,6 +2136,10 @@ Die zur Leistung der Jagdabgabe Verpflichteten haben dem Amt der Burgenländisch
 (19) § 10, § 25 Abs. 3, § 44 Abs. 3, § 61 Abs. 1, § 64 Abs. 1 Z 7, § 83 Abs. 1, 2 und 4, § 82 Abs. 6 und § 170 Abs. 3a in der Fassung des Gesetzes LGBl. Nr. 11/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (20) § 3 Abs. 9 bis 11 in der Fassung des Gesetzes LGBl. Nr. 11/2021 treten am 1. Jänner 2023 in Kraft.
 (21) § 36 Abs. 2, § 38 Abs. 2 und § 171 Abs. 12 und 13 in der Fassung des Gesetzes LGBl. Nr. 13/2022 treten mit dem der Kundmachung folgenden Tag in Kraft. § 171 Abs. 13 tritt mit 31. Dezember 2022 außer Kraft.
+(22) In der Fassung des Gesetzes LGBl. Nr. 31/2022 treten in Kraft:
+- 1. § 32 Abs. 1 mit dem der Kundmachung folgenden Tag,
+- 2. § 60 Abs. 1, § 61 Abs. 7, § 67 Abs. 2 und 5, §§ 69, 73 Abs. 3, 4 und 5, § 74 Abs. 4 und § 171 Abs. 14 mit 1. Oktober 2022,
+- 3. § 3 Abs. 10 mit 1. Jänner 2023.
 
 ## § 171
 <!-- {"label":"§ 171","id":"LBG40024529","since":"2022-03-02","amended_by":"LGBl. Nr. 13/2022"} -->
