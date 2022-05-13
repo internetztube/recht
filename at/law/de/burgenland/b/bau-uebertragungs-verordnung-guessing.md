@@ -1,0 +1,20 @@
+---
+title: "Bau-Übertragungs-Verordnung Güssing"
+short: "BAU-UEBERTRAGUNGS-VERORDNUNG-GUESSING"
+type: "landesrecht"
+first_published: "LGBl. Nr. 32/2022"
+source_id: "20001360"
+country: "at"
+level: "burgenland"
+language: "de"
+language_status: "official"
+---
+
+# Bau-Übertragungs-Verordnung Güssing
+
+## Art. 1
+<!-- {"label":"Art. 1","id":"LBG40024668","since":"2022-05-13"} -->
+
+- 1. In jenen Fällen, in denen nach der Gewerbeordnung die gewerbebehördliche Genehmigung der Betriebsanlage erforderlich ist: Feststellung in Zweifelsfällen, ob ein geringfügiges Bauvorhaben vorliegt oder ein Bauverfahren durchzuführen ist, Erteilung von Baubewilligungen und Mitteilung eines beabsichtigten Abbruchs eines Gebäudes sowie Abbruchbewilligung. Die Übertragung bezieht sich auf den gesamten Bau, wenn auch nur ein Teil des Baues der gewerbebehördlichen Genehmigungspflicht unterliegt;
+- 2. Für Bauten in Grünflächen (§ 40 des Burgenländischen Raumplanungsgesetzes 2019, LGBl. Nr. 49/1919, in der Fassung des Gesetzes LGBl. Nr. 27/2021): Feststellung in Zweifelsfällen, ob ein geringfügiges Bauvorhaben vorliegt oder ein Bauverfahren durchzuführen ist, Erteilung von Baubewilligungen und Mitteilung eines beabsichtigten Abbruchs eines Gebäudes sowie Abbruchbewilligung;
+- 3. Durchführung aller baubehördlichen Verfahren und aller im Burgenländischen Baugesetz 1997 normierten Maßnahmen bei mangelhafter und nicht bewilligter Bauführung sowie bei Baugebrechen in den Angelegenheiten nach Z 1 und 2.
