@@ -179,10 +179,17 @@ wenn es auf Grund eines Freischeines (§ 12 Abs. 1) eingeführt, abgegeben oder 
 (Anm.: § 6 aufgehoben durch BGBl. I Nr. 180/2004)
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40242766","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 7a","id":"NOR40244005","since":"2022-05-14","amended_by":"BGBl. I Nr. 63/2022"} -->
 
-§ 7a. (Anm.: Abs. 1 bis 6 aufgehoben durch BGBl. I Nr. 112/2012)
-(7) Nähere Bestimmungen betreffend Antragstellung, Antragsfristen, Verfahren, Nachweis der gemäß § 3 Abs. 1 Z 4 entrichteten Mineralölsteuer, Nachweis des tatsächlichen Verbrauchs, Obergrenzen gemäß Abs. 3 Z 1 sowie Festlegung pauschaler Verbrauchssätze sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft mit Verordnung festzulegen.
+**Temporäre Agrardieselvergütung**
+§ 7a. (1) Für Gasöl der Unterpositionen 2710 19 43 bis 2710 19 48 und 2710 20 11 bis 2710 20 19 der Kombinierten Nomenklatur, für das die Mineralölsteuer gemäß § 3 Abs. 1 Z 4 entrichtet wurde und das in land- und forstwirtschaftlichen Fahrzeugen, Maschinen und Geräten zum Antrieb unmittelbar für land- und forstwirtschaftliche Zwecke eingesetzt wird, steht für den Zeitraum 1. Mai 2022 bis 30. Juni 2023 (Vergütungszeitraum) auf Antrag eine Steuerbegünstigung in Höhe von 0,07 Euro je Liter im Wege einer pauschalen Vergütung (Abs. 5) zu.
+(2) Vergütungsberechtigt ist der Betriebsinhaber eines land- und forstwirtschaftlichen Betriebes. Die Vergütung für eine bestimmte Fläche steht jenem Betriebsinhaber zu, der im Vergütungszeitraum eine Fläche zeitlich überwiegend bewirtschaftet hat oder bewirtschaftet.
+(3) Der Antrag auf Vergütung ist für den gesamten Vergütungszeitraum bei der Agrarmarkt Austria frühestens ab 1. September 2022 und spätestens bis 31. Oktober 2022 zu stellen. Beträge unter 50 Euro werden nicht ausbezahlt.
+(4) Übersteigen insgesamt die gemäß Abs. 1 beantragten Vergütungssummen im Vergütungszeitraum den Betrag von 30 Millionen Euro, wird den Antragstellern der zu vergütende Betrag aliquot bis zu einem Gesamtbetrag der Vergütung von 30 Millionen Euro gekürzt.
+(5) Für die Ermittlung des Ausmaßes der Vergütung ist ein pauschalierter Verbrauch an Gasöl, abhängig von der Art und dem Ausmaß der bewirtschafteten Flächen, anzunehmen.
+(6) Der Bundesminister für Finanzen hat im Einvernehmen mit der Bundesministerin für Landwirtschaft, Regionen und Tourismus und der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie durch Verordnung
+- 1. den Verbrauch je Hektar bewirtschafteter Fläche nach Abs. 5 und unterteilt nach Art der Bewirtschaftung festzulegen, wobei die Verbrauchswerte aus dem tatsächlichen durchschnittlichen Verbrauch abhängig von der Bewirtschaftungsart abzuleiten sind. Dazu hat die Bundesanstalt für Agrarwirtschaft und Bergbauernfragen die Daten über den durchschnittlichen Verbrauch für verschiedene Bewirtschaftungsarten zu erheben, aufzubereiten und dem Bundesminister für Finanzen bis zum 1. Juni 2022 zur Verfügung zu stellen;
+- 2. den Kreis der begünstigungsfähigen land- und forstwirtschaftliche Zwecke (Abs. 1), das Verfahren einschließlich Antragstellung und Nachweise sowie die Durchführung des Vergütungsverfahrens durch die Agrarmarkt Austria näher zu regeln.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40219015","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
@@ -890,7 +897,7 @@ Werden im Betrieb ausschließlich biogene Stoffe verwendet, die im Betrieb selbs
 (3) Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich des § 11 der Bundesminister für Finanzen und die Bundesministerin für Justiz je nach ihrem Wirkungsbereich und hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40240658","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
+<!-- {"label":"§ 63","id":"NOR40244006","since":"2022-05-14","amended_by":"BGBl. I Nr. 63/2022"} -->
 
 § 63. (1) Durch das Bundesgesetz BGBl. I Nr. 227/2021 werden die Richtlinie (EU) 2020/262 einschließlich der Richtlinie 2019/2235 zur Änderung der Richtlinie 2006/112/EG über das gemeinsame Mehrwertsteuersystem und der Richtlinie 2008/118/EG über das allgemeine Verbrauchsteuersystem in Bezug auf Verteidigungsanstrengungen im Rahmen der Union, ABl. Nr. L 336 vom 30.12.2019, S. 10, in österreichisches Recht umgesetzt. Bezugnahmen in anderen Rechtsvorschriften auf die Richtlinie 2008/118/EG gelten als Bezugnahmen auf die Richtlinie (EU) 2020/262.
 (2) Soweit in den Abs. 3 bis 7 nicht anderes bestimmt ist,
@@ -905,3 +912,4 @@ Diese Verpflichtungen gelten bis zum Ablauf des 31. Dezember 2023 nicht, wenn di
 (5) § 43 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 227/2021 ist auf Mineralöl anzuwenden, das eine natürliche Person nach dem 12. Februar 2023 in das Steuergebiet oder aus dem Steuergebiet verbringt oder verbringen lässt.
 (6) Der Titel, die Überschrift zu § 1, § 2 Abs. 4b und 6, einschließlich der Überschrift, § 3 Abs. 1 Z 6 lit. a, § 4 Abs. 1 Z 10 und Abs. 2 Z 1, § 21 Abs. 1 Z 1 und Abs. 3, § 23 Abs. 1 und Abs. 7a, § 26 Abs. 1 erster Satz, § 28 Abs. 2 Z 2 und Abs. 4, § 29 Abs. 4, § 30 Abs. 4 erster Satz, § 31 Abs. 1 zweiter Satz, § 32 Abs. 3, § 36, § 37 Abs. 2, § 38 Abs. 7, § 43 Abs. 1 erster Satz, § 44 Abs. 1 erster Satz, Abs. 2, 7, 9 und 10, § 49 Abs. 1, § 52 Abs. 2 Z 2 lit. b, § 62 Abs. 2 und 3 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 227/2021 sowie der Entfall von §§ 64 bis 65 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 sind ab 1. Jänner 2022 anzuwenden.
 (7) §§ 1 bis 65 in der vor dem Bundesgesetz BGBl. I Nr. 227/2021 geltenden Fassung bleiben vorbehaltlich anderweitiger Regelungen in Abs. 6 weiterhin auf Mineralöl, Kraftstoffe und Heizstoffe anzuwenden, für die die Steuerschuld vor dem 13. Februar 2023 entstanden ist.
+(8) § 7a in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2022 tritt mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft und ist vorbehaltlich der Erfüllung EU-rechtlicher, insbesondere beihilfenrechtlicher Verpflichtungen ab 1. Mai 2022 anzuwenden. § 7a in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2022 tritt mit Ablauf des 30. Juni 2023 außer Kraft, bleibt jedoch weiterhin auf Anträge anwendbar, die sich auf den Vergütungszeitraum beziehen. Der Bundesminister für Finanzen ist ermächtigt, Verordnungen auf Grund von § 7a Abs. 6 rückwirkend in Kraft zu setzen.
