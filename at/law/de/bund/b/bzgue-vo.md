@@ -20,7 +20,7 @@ language_status: "official"
 § 1. Die nachfolgenden Bestimmungen gelten für den Zugang zum Beruf der gewerbsmäßigen Beförderung von Gütern mit Kraftfahrzeugen im Nah- und Fernverkehr.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40011372","since":"2000-09-06","amended_by":"BGBl. II Nr. 280/2000"} -->
+<!-- {"label":"§ 2","id":"NOR40244190","since":"2022-05-19","amended_by":"BGBl. II Nr. 191/2022"} -->
 
 **2. Abschnitt**
 **Finanzielle Leistungsfähigkeit**
@@ -32,8 +32,16 @@ language_status: "official"
 - 4. Kosten einschließlich der Erwerbskosten oder Anzahlungen für Fahrzeuge, Grundstücke und Gebäude, Anlagen und Ausrüstungen sowie
 - 5. Belastungen des Betriebsvermögens insbesondere mit Pfandrechten, Pfandrechten auf Liegenschaften oder Eigentumsvorbehalte.
 (2) Die finanzielle Leistungsfähigkeit gilt insbesondere dann nicht als gegeben, wenn
-- 1. das Eigenkapital und die Reserven weniger als 123 843 S (9 000 Euro) für das erste Fahrzeug und weniger als 68 802 S (5 000 Euro) für jedes weitere Fahrzeug betragen;
-- 2. erhebliche Rückstände an Steuern oder an Beiträgen zur Sozialversicherung bestehen, die aus unternehmerischer Tätigkeit geschuldet werden.
+- 1. bei Inhabern einer Konzession gemäß § 1 Abs. 1 Z 1 des Güterbeförderungsgesetzes 1995 (GütbefG) das Eigenkapital und die Reserven
+  - a) weniger als 9 000 Euro für das erste Fahrzeug,
+  - b) weniger als 5 000 Euro für jedes weitere Fahrzeug mit einem höheren höchsten zulässigen Gesamtgewicht als 3 500 kg und
+  - c) weniger als 900 Euro für jedes weitere Fahrzeug mit einem höchsten zulässigen Gesamtgewicht zwischen 2 500 kg und 3 500 kg
+betragen;
+- 2. bei Inhabern einer Konzession gemäß § 1 Abs. 1 Z 3 GütbefG das Eigenkapital und die Reserven
+  - a) weniger als 1 800 Euro für das erste Fahrzeug und
+  - b) weniger als 900 Euro für jedes weitere Fahrzeug
+betragen;
+- 3. erhebliche Rückstände an Steuern oder an Beiträgen zur Sozialversicherung bestehen, die aus unternehmerischer Tätigkeit geschuldet werden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40011373","since":"2000-09-06","amended_by":"BGBl. II Nr. 280/2000"} -->
@@ -107,10 +115,10 @@ bekanntzugeben.
 (2) Hat der Prüfungswerber alle Teilprüfungen erfolgreich abgeschlossen, so ist ihm auf Grund eines Beschlusses der Prüfungskommission vom Landeshauptmann über die bestandene Prüfung eine Bescheinigung entsprechend dem Muster der Anlage 3 auf dickem, beigefarbenem Papier im Format DIN A4 auszustellen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40011389","since":"2000-09-06","amended_by":"BGBl. II Nr. 280/2000"} -->
+<!-- {"label":"§ 12","id":"NOR40244191","since":"2022-05-19","amended_by":"BGBl. II Nr. 191/2022"} -->
 
 **Wiederholung**
-§ 12. Die Prüfung kann im Falle des Nichtbestehens frühestens nach einem halben Jahr wiederholt werden. Bei Nichtbestehen nur eines der Prüfungsteile ist nur dieser Teil zu wiederholen.
+§ 12. Die Prüfung kann im Falle des Nichtbestehens frühestens nach drei Monaten wiederholt werden. Bei Nichtbestehen nur eines der Prüfungsteile ist nur dieser Teil zu wiederholen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12082222","since":"1994-04-01"} -->
@@ -199,7 +207,7 @@ Buchhaltung und Grundzüge der Bilanzierung, Lohnverrechnung, Kalkulation sowie 
 (4) Die in den Abs. 1 und 2 genannten Nachweise dürfen nicht älter als drei Monate sein.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40011420","since":"2000-09-06","amended_by":"BGBl. II Nr. 280/2000"} -->
+<!-- {"label":"§ 16","id":"NOR40244192","since":"2022-05-19","amended_by":"BGBl. II Nr. 191/2022"} -->
 
 **5. Abschnitt**
 **Übergangs- und Schlußbestimmungen**
@@ -208,15 +216,20 @@ Buchhaltung und Grundzüge der Bilanzierung, Lohnverrechnung, Kalkulation sowie 
 (2) Konzessionsprüfungszeugnisse, die auf Grund der im Abs. 1 genannten Verordnung ausgestellt wurden, sind auf Antrag durch die Prüfungskommission auf eine Bescheinigung zum Nachweis der Befähigung entsprechend dem Muster der Anlage 3 zu dieser Verordnung umzuschreiben.
 (3) Unternehmen, denen vor Inkrafttreten dieser Verordnung eine Konzession für die Ausübung des Güterbeförderungsgewerbes erteilt wurde, müssen spätestens am 1. Oktober 2001 die Voraussetzungen des § 2 Abs. 2 Z 1 erfüllen. Bezüglich der nach Inkrafttreten dieser Verordnung zusätzlich eingesetzten Fahrzeuge müssen sie die Voraussetzungen des § 2 Abs. 2 Z 1 erfüllen.
 (4) Bescheinigungen, die vor Inkrafttreten dieser Verordnung gemäß den bisherigen Bestimmungen als Nachweis der fachlichen Eignung ausgestellt wurden und bis zu diesem Zeitpunkt gültig waren, sind den gemäß Anlage 3 ausgestellten Bescheinigungen gleichgestellt und können auf Antrag gegen Bescheinigungen gemäß der Anlage 3 ausgetauscht werden.
+(5) Für Prüfungswerber, die die Prüfung der fachlichen Eignung für das Gewerbe gemäß § 1 Abs. 1 Z 3 GütbefG ablegen möchten und die nachweisen können, dass sie im Zeitraum von mindestens fünf Monaten vor dem 21. Mai 2022 ohne Unterbrechung ein Unternehmen derselben Art geleitet haben, gilt § 4 mit der Maßgabe, dass die Prüfung der fachlichen Eignung bis 30. Juni 2023 nur schriftlich abzulegen ist und der Prüfungsstoff sämtliche der in Anlage 1 angeführten Sachgebiete umfasst; der Kostenbeitrag zur Durchführung der schriftlichen Prüfung beträgt die Hälfte der sich aus § 13 Abs. 1 ergebenden Prüfungsgebühr.
+(6) Für die in Abs. 5 genannten Prüfungswerber gilt § 7 Abs. 1 bis 30. Juni 2023 mit der Maßgabe, dass die Anmeldung zur Prüfung spätestens zwei Wochen vor dem festgelegten Prüfungstermin einzubringen ist.
+(7) Auf Prüfungen für in Abs. 5 genannte Prüfungswerber ist hinsichtlich der Termine für die Abhaltung der Prüfung § 6 zweiter Halbsatz bis 30. Juni 2023 nicht anzuwenden.
+(8) Für die in Abs. 5 genannten Prüfungswerber gilt § 10 Abs. 5 bis 30. Juni 2023 mit der Maßgabe, dass die zwei schriftlichen Teilprüfungen mit Punkten gewichtet werden, wobei jeweils 50% der möglichen Gesamtpunkteanzahl auf diese entfallen. Der Prüfungswerber muss insgesamt mindestens 60% der möglichen Gesamtpunkteanzahl erreichen, wobei der in jeder der zwei Teilprüfungen erreichte Punkteanteil nicht unter 50% der möglichen Punkteanzahl liegen darf.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12082226","since":"1994-04-01"} -->
+<!-- {"label":"§ 17","id":"NOR40244193","since":"2022-05-19","amended_by":"BGBl. II Nr. 191/2022"} -->
 
 **Inkrafttreten**
 § 17. (1) Diese Verordnung tritt mit 1. April 1994 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung treten folgende Verordnungen außer Kraft:
 - 1. Verordnung des Bundesministers für Handel und Wiederaufbau vom 15. Juli 1964, mit der die Ausübung der gewerbsmäßigen Beförderung von Gütern mit Kraftfahrzeugen an die Voraussetzungen einer mit Erfolg abgelegten Prüfung gebunden wird, BGBl. Nr. 205/1964, in der Fassung BGBl. Nr. 271/1964, und
 - 2. Verordnung des Bundesministers für Verkehr vom 26. April 1984 über die zum Nachweis der Befähigung für die gewerbsmäßige Beförderung von Gütern mit Kraftfahrzeugen vorgeschriebenen Konzessionsprüfungen, BGBl. Nr. 168/1984, in der Fassung BGBl. Nr. 432/1989.
+(3) § 2 Abs. 2, § 12 und § 16 Abs. 5 bis 8 in der Fassung der Verordnung BGBl. II Nr. 191/2022 treten mit Ablauf des Tages der Kundmachung der genannten Verordnung in Kraft.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40011422","since":"2000-09-06","amended_by":"BGBl. II Nr. 280/2000"} -->
