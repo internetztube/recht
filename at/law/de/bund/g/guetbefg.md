@@ -13,17 +13,20 @@ language_status: "official"
 # Güterbeförderungsgesetz 1995
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40242601","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
+<!-- {"label":"§ 1","id":"NOR40242613","since":"2022-05-21","amended_by":"BGBl. I Nr. 18/2022"} -->
 
 **ABSCHNITT I**
 **Allgemeine Bestimmungen**
 **Geltungsbereich**
 § 1. (1) Dieses Bundesgesetz gilt für
 - 1. die gewerbsmäßige Beförderung von Gütern mit Kraftfahrzeugen des Straßenverkehrs oder solchen mit Anhängern, bei denen die Summe der höchsten zulässigen Gesamtgewichte insgesamt 3 500 kg übersteigt, durch Beförderungsunternehmen,
-- 2. den Werkverkehr mit solchen Kraftfahrzeugen sowie
-- 3. die Arbeitszeit von selbstständigen Kraftfahrern bei der gewerbsmäßigen Beförderung von Gütern mit solchen Kraftfahrzeugen.
+- 2. den Werkverkehr mit solchen Kraftfahrzeugen,
+- 3. die gewerbsmäßige Beförderung von Gütern im grenzüberschreitenden Güterverkehr ausschließlich mit Kraftfahrzeugen des Straßenverkehrs oder solchen mit Anhängern, bei denen die Summe der höchsten zulässigen Gesamtgewichte insgesamt zwischen 2 500 kg und 3 500 kg liegt, durch Beförderungsunternehmen sowie
+- 4. die Arbeitszeit von selbstständigen Kraftfahrern bei der gewerbsmäßigen Beförderung von Gütern mit den in Z 1 genannten Kraftfahrzeugen.
 Es gilt nicht für Fuhrwerksdienste, auf die die Gewerbeordnung 1994 (GewO 1994), BGBl. Nr. 194, gemäß ihrem § 2 Abs. 1 Z 2 nicht anzuwenden ist.
-(2) Abweichend von Abs. 1 gelten jedoch die Bestimmungen der § 6 Abs. 1 bis 4, § 7 Abs. 2, § 10, § 11 und die Bestimmungen der Abschnitte VI bis VIII auch für die gewerbsmäßige Beförderung von Gütern mit Kraftfahrzeugen des Straßenverkehrs oder solchen Kraftfahrzeugen mit Anhängern, bei denen die Summe der höchsten zulässigen Gesamtgewichte insgesamt 3 500 kg nicht übersteigt.
+(2) Abweichend von Abs. 1 gelten jedoch die Bestimmungen der § 6 Abs. 1 bis 4, § 7 Abs. 2, § 10, § 11 und die Bestimmungen der Abschnitte VI, VII und X auch für:
+- 1. die gewerbsmäßige Beförderung von Gütern im innerstaatlichen Güterverkehr mit Kraftfahrzeugen des Straßenverkehrs oder solchen Kraftfahrzeugen mit Anhängern, bei denen die Summe der höchsten zulässigen Gesamtgewichte insgesamt zwischen 2 500 kg und 3 500 kg liegt und
+- 2. die gewerbsmäßige Beförderung von Gütern mit Kraftfahrzeugen des Straßenverkehrs oder solchen Kraftfahrzeugen mit Anhängern, bei denen die Summe der höchsten zulässigen Gesamtgewichte insgesamt 2 500 kg nicht übersteigt.
 (3) Abweichend von Abs. 1 gelten jedoch die Bestimmungen der § 7 Abs. 2, § 10 und die Bestimmungen der Abschnitte VI, VII und X auch für den Werkverkehr mit Kraftfahrzeugen des Straßenverkehrs oder solchen Kraftfahrzeugen mit Anhängern, bei denen die Summe der höchsten zulässigen Gesamtgewichte insgesamt 3 500 kg nicht übersteigt.
 (4) Als Güter gemäß Abs. 1 gelten körperliche, bewegliche Sachen, auch dann, wenn sie keinen Verkehrswert haben.
 (5) Soweit dieses Bundesgesetz nicht besondere Bestimmungen trifft, gilt für die gewerbsmäßige Beförderung von Gütern mit Kraftfahrzeugen die Gewerbeordnung 1994 mit der Maßgabe, dass das Güterbeförderungsgewerbe als reglementiertes Gewerbe gilt, auf das § 95 Abs. 2 der GewO 1994 anzuwenden ist.
@@ -65,7 +68,7 @@ Es gilt nicht für Fuhrwerksdienste, auf die die Gewerbeordnung 1994 (GewO 1994)
   - b) in Ausübung des Schienenersatzverkehrs bei Unterbrechung der Schienenwege, insbesondere im Falle eines Betriebsnotstandes.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40242603","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
+<!-- {"label":"§ 5","id":"NOR40242615","since":"2022-05-21","amended_by":"BGBl. I Nr. 18/2022"} -->
 
 **Voraussetzungen für die Erteilung der Konzession**
 § 5. (1) Die Konzession darf nur erteilt werden, wenn neben den allgemeinen Voraussetzungen für die Ausübung eines reglementierten Gewerbes folgende Voraussetzungen gemäß Artikel 3 Verordnung (EG) Nr. 1071/09 erfüllt sind:
@@ -73,8 +76,9 @@ Es gilt nicht für Fuhrwerksdienste, auf die die Gewerbeordnung 1994 (GewO 1994)
 - 2. die finanzielle Leistungsfähigkeit,
 - 3. die fachliche Eignung (Befähigungsnachweis) und
 - 4. eine tatsächliche und dauerhafte Niederlassung in Österreich.
-Der Bewerber hat überdies entsprechend dem beabsichtigten Konzessionsumfang (§ 3) in der in Aussicht genommenen Standortgemeinde oder einer anderen Gemeinde im selben oder einem angrenzenden Verwaltungsbezirk über die erforderlichen Abstellplätze außerhalb von Straßen mit öffentlichem Verkehr zu verfügen. Sämtliche Voraussetzungen müssen während der gesamten Dauer der Gewerbeausübung vorliegen. Werden diese Voraussetzungen vom Gewerbetreibenden nicht mehr erfüllt, so ist die Konzession zu entziehen. Die §§ 87 bis 91 GewO 1994 bleiben hiervon unberührt. Die zuständige Gliederung der Landeskammer der gewerblichen Wirtschaft ist vor der Erteilung der Konzession aufzufordern, zur Frage der Leistungsfähigkeit des Betriebes eine Stellungnahme abzugeben.
+Der Bewerber um eine Konzession für die gewerbsmäßige Beförderung von Gütern mit Kraftfahrzeugen gemäß § 1 Abs. 1 Z 1 hat überdies entsprechend dem beabsichtigten Konzessionsumfang (§ 3) in der in Aussicht genommenen Standortgemeinde oder einer anderen Gemeinde im selben oder einem angrenzenden Verwaltungsbezirk über die erforderlichen Abstellplätze außerhalb von Straßen mit öffentlichem Verkehr zu verfügen. Sämtliche Voraussetzungen müssen während der gesamten Dauer der Gewerbeausübung vorliegen. Werden diese Voraussetzungen vom Gewerbetreibenden nicht mehr erfüllt, so ist die Konzession zu entziehen. Die §§ 87 bis 91 GewO 1994 bleiben hiervon unberührt. Die zuständige Gliederung der Landeskammer der gewerblichen Wirtschaft ist vor der Erteilung der Konzession aufzufordern, zur Frage der Leistungsfähigkeit des Betriebes eine Stellungnahme abzugeben.
 (1a) Die in Abs. 1 genannten Voraussetzungen sind der zur Erteilung der Konzession zuständigen Behörde alle fünf Jahre ab Erteilung der Konzession nachzuweisen. Überprüfungen im Rahmen der Erteilung einer Gemeinschaftslizenz gemäß Art. 6 in Verbindung mit Art. 4 der Verordnung (EG) Nr. 1072/09 gelten als Überprüfung der Voraussetzungen gemäß Abs. 1 Z 1 bis 4.
+(1b) Bewerber um eine Konzession für die gewerbsmäßige Beförderung von Gütern gemäß § 1 Abs. 1 Z 3, die nachweisen können, dass sie in dem Zeitraum von zehn Jahren vor dem 20. August 2020 ohne Unterbrechung ein Unternehmen derselben Art geleitet haben, sind vom Nachweis der fachlichen Eignung gemäß Abs. 1 Z 3 befreit.
 (2) Die Zuverlässigkeit ist, abgesehen von den in Art. 6 Abs. 1 Verordnung (EG) Nr. 1071/09 geregelten Fällen, insbesondere dann nicht gegeben, wenn
 - 1. der Antragsteller, der Gewerbeberechtigte oder der Verkehrsleiter von einem Gericht zu einer drei Monate übersteigenden Freiheitsstrafe oder zu einer Geldstrafe von mehr als 180 Tagessätzen verurteilt wurde, solange die Verurteilung weder getilgt ist noch der Beschränkung der Auskunft aus dem Strafregister unterliegt (§§ 1 bis 6 Tilgungsgesetz 1972, BGBl. Nr. 68), oder
 - 2. dem Antragsteller, dem Gewerbeberechtigten oder dem Verkehrsleiter aufgrund der geltenden Vorschriften die Bewilligung zur Ausübung des Güterbeförderungsgewerbes rechtskräftig entzogen wurde, oder
@@ -563,7 +567,7 @@ zu unterbrechen. Die Ruhepause ist spätestens nach sechs Stunden einzuhalten.
 (6) Soweit in diesem Bundesgesetz auf die Richtlinie 2006/126/EG verwiesen wird, ist die Richtlinie 2006/126/EG über den Führerschein, ABl. Nr. L 403 vom 30.12.2006 S. 18, in der Fassung der Richtlinie 2020/612/EU, ABl. Nr. L 141 vom 5.5.2020 S. 9, anzuwenden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40270544","since":"2022-03-18","amended_by":"BGBl. I Nr. 41/2025"} -->
+<!-- {"label":"§ 26","id":"NOR40271336","since":"2022-05-21","amended_by":"BGBl. I Nr. 41/2025"} -->
 
 **Übergangsbestimmungen**
 § 26. (1) Berechtigungen zur gewerbsmäßigen Beförderung von Gütern im Umfang des § 5 Abs. 1 dieses Bundesgesetzes, in der Fassung BGBl. Nr. 126/1993, die auf Grund der bisher in Geltung gestandenen Vorschriften erlangt oder aufrechterhalten worden sind, gelten nach Maßgabe ihres sachlichen Inhaltes und der folgenden Bestimmungen als entsprechende Berechtigungen im Sinne der Bestimmungen dieses Bundesgesetzes, in der Fassung BGBl. Nr. 126/1993, und der Gewerbeordnung 1994.
@@ -575,7 +579,7 @@ zu unterbrechen. Die Ruhepause ist spätestens nach sechs Stunden einzuhalten.
 (7) Dieses Bundesgesetz in der Fassung BGBl. I Nr. 23/2006 gilt als Neuregelung im Sinne des § 375 Abs. 4 der GewO 1994.
 (8) Für die gewerbsmäßige Beförderung von Gütern mit Kraftfahrzeugen des Straßenverkehrs oder solchen Kraftfahrzeugen mit Anhängern, bei denen die Summe der höchsten zulässigen Gesamtgewichte insgesamt 3 500 kg nicht übersteigt, sind die Bestimmungen des § 6 Abs. 1 bis 4 sechs Monate nach In-Kraft-Treten dieses Bundesgesetzes in der Fassung BGBl. I Nr. 23/2006 anzuwenden.
 (9) Natürliche Personen, denen vor dem 4. Dezember 2011 eine Konzession gemäß § 5 erteilt wurde, gelten als Verkehrsleiter im Sinne des Artikels 4 Verordnung (EG) Nr. 1071/09. Ist in einem Unternehmen die Bestellung eines gewerberechtlichen Geschäftsführers gemäß § 39 GewO 1994 zum Zeitpunkt des Inkrafttretens dieses Gesetzes, in der Fassung BGBl. I Nr. 32/2013, von der Behörde bescheidmäßig genehmigt worden, so gilt jedenfalls dieser als Verkehrsleiter. Unternehmen, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes keinen Verkehrsleiter benannt haben, müssen innerhalb eines Monats einen Verkehrsleiter benennen.
-(Anm.: Abs. 10 tritt mit 21.5.2022 in Kraft)
+(10) Aufgrund dieses Bundesgesetzes in der Fassung BGBl. I Nr. 104/2019 erteilte Konzessionen für die gewerbsmäßige Beförderung von Gütern gelten ab dem In-Kraft-Treten dieses Bundesgesetzes in der Fassung BGBl. I Nr. 18/2022 als Konzessionen für die gewerbsmäßige Beförderung von Gütern gemäß § 1 Abs. 1 Z 1.
 (11) Bestehende Konzessionen, bei deren Erteilung der Antragsteller von den Voraussetzungen des § 5 Abs. 7 in der Fassung vor dem Inkrafttreten dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2025 befreit wurde, bleiben aufrecht.
 
 ## § 27
