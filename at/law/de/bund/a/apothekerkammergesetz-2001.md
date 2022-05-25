@@ -69,7 +69,7 @@ language_status: "official"
 - 15. gemäß § 85a des Arzneimittelgesetzes, BGBl. Nr. 185/1983, auf Unterlassung zu klagen.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40192335","since":"2017-04-25","amended_by":"BGBl. I Nr. 48/2017"} -->
+<!-- {"label":"§ 2a","id":"NOR40243893","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
 
 **Übertragener Wirkungsbereich**
 § 2a. (1) Im übertragenen Wirkungsbereich hat die Apothekerkammer folgende Aufgaben wahrzunehmen:
@@ -84,7 +84,7 @@ language_status: "official"
 - 2. die Ausstellung der Apothekerausweise gemäß § 3e Abs. 1 Apothekengesetz, RGBl. Nr. 5/1907,
 - 3. die Verleihung des Staatlichen Apothekerdiploms gemäß § 3a Abs. 2 Apothekengesetz,
 - 4. die Erteilung der allgemeinen Berufsberechtigung gemäß § 3b Abs. 4 Apothekengesetz,
-- 5. die Anerkennung von ausländischen Ausbildungsnachweisen gemäß § 3c Apothekengesetz,
+- 5. die Anerkennung von ausländischen Ausbildungsnachweisen gemäß § 3c und § 3i Apothekengesetz,
 - 6. die Aberkennung der allgemeinen Berufsberechtigung gemäß § 3d Abs. 1 oder 1a Apothekengesetz,
 - 6a. Durchführung von Meldeverfahren und Nachprüfung von Berufsqualifikationen bei der vorübergehenden Dienstleistungserbringung in Österreich gemäß § 3g und § 3h Apothekengesetz,
 - 6b. die Erteilung und Entgegennahme von Auskünften gemäß Artikel 56a der Richtlinie 2005/36/EG in der jeweils geltenden Fassung,
@@ -99,7 +99,8 @@ language_status: "official"
 - 13. die Genehmigung der Abstandnahme von der Verpachtungspflicht gemäß § 17 Abs. 6 Apothekengesetz,
 - 14. die Genehmigung des verantwortlichen Leiters einer öffentlichen Apotheke gemäß § 17a Apothekengesetz oder des stellvertretenden Leiters einer öffentlichen Apotheke gemäß § 17b Apothekengesetz,
 - 15. die Genehmigung des verantwortlichen Leiters einer Anstaltsapotheke gemäß § 37 Apothekengesetz oder des stellvertretenden Leiters einer Anstaltsapotheke gemäß § 38 in Verbindung mit § 17b Abs. 1 und 2 Apothekengesetz,
-- 16. die Entgegennahme der Namhaftmachung der Bestellung eines stellvertretenden Leiters bei vorübergehender Verhinderung des Konzessionsinhabers, Pächters oder verantwortlichen Leiters gemäß § 17b Apothekengesetz und gemäß § 38 in Verbindung mit § 17b Abs. 1 und 2 Apothekengesetz, 17. die Ausstellung von Bestätigungen über erteilte Apothekenbetriebsberechtigungen,
+- 16. die Entgegennahme der Namhaftmachung der Bestellung eines stellvertretenden Leiters bei vorübergehender Verhinderung des Konzessionsinhabers, Pächters oder verantwortlichen Leiters gemäß § 17b Apothekengesetz und gemäß § 38 in Verbindung mit § 17b Abs. 1 und 2 Apothekengesetz,
+- 17. die Ausstellung von Bestätigungen über erteilte Apothekenbetriebsberechtigungen,
 - 18. die Ausstellung von Bescheinigungen gemäß Artikel 7 Abs. 2 lit. b und Artikel 50 der Richtlinie 2005/36/EG,
 - 18a. Durchführung von Aufgaben in Zusammenhang mit der Ausstellung der Europäischen Berufsausweise gemäß § 3c Abs. 15 bis 18 und § 3h Abs. 2 und 3 Apothekengesetz,
 - 18b. Verwaltungszusammenarbeit und Informationsaustausch mit den zuständigen Behörden der anderen Vertragsparteien des EWR-Abkommens gemäß § 3a Abs. 10a und 18, § 3b Abs. 3b, § 3c Abs. 10a, 13 und 18, § 3d Abs. 5, § 3g Abs. 13, 14 und 16 und § 3h Abs. 3 Apothekengesetz,
@@ -172,6 +173,12 @@ language_status: "official"
 
 **Grenzüberschreitende Dienstleistungserbringer**
 § 7a. Grenzüberschreitende Dienstleistungserbringer gemäß § 3g Apothekengesetz unterliegen nicht der Mitgliedschaft zur Österreichischen Apothekerkammer. Für sie gelten jedoch § 8 Abs. 4, § 8 Abs. 5 sinngemäß sowie hinsichtlich der im Inland begangenen Disziplinarvergehen die §§ 39 bis 70.
+
+## § 7b
+<!-- {"label":"§ 7b","id":"NOR40243895","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
+
+**Partieller Zugang**
+§ 7b. Apotheker im Sinne dieses Bundesgesetzes sind auch Personen, denen ein partieller Berufszugang gemäß § 3i Abs. 1 Apothekengesetz gewährt wurde.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40023327","since":"2001-09-01"} -->
@@ -923,7 +930,7 @@ Im Fall der Z 4 hat der Bundesminister für Gesundheit einen Regierungskommissä
 § 80. Der Schriftwechsel der Apothekerkammer sowie ihrer Organe mit öffentlichen Behörden und Ämtern ist von den Stempel- und Rechtsgebühren befreit.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40235286","since":"2021-07-08","amended_by":"BGBl. I Nr. 128/2021"} -->
+<!-- {"label":"§ 81","id":"NOR40243894","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
 
 **8. Abschnitt**
 **Schluss- und Übergangsbestimmungen**
@@ -952,6 +959,7 @@ Im Fall der Z 4 hat der Bundesminister für Gesundheit einen Regierungskommissä
 (19) § 2 Abs. 4 und § 6 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
 (20) Die laufende Funktionsperiode der nach diesem Bundesgesetz zum Zeitpunkt der Kundmachung der Änderungen dieses Bundesgesetzes durch BGBl. I Nr. 128/2021 gewählten Organe gemäß § 9 Abs. 1 Z 1 bis 10 verkürzt sich und endet mit Ablauf des 31. März 2022. Die darauf folgende Funktionsperiode der nach diesem Bundesgesetz gewählten Organe gemäß § 9 Abs. 1 Z 1 bis 10 beginnt mit 1. April 2022.
 (21) § 2 Abs. 3 und 4, § 7 Abs. 4, § 9 Abs. 1, § 10 Abs. 5, § 12 Abs. 4, § 13 Abs. 2, § 18a samt Überschrift, § 29 Abs. 3, § 31 Abs. 1, § 34 Abs. 1, § 35 Abs. 1, § 37 Abs. 1, § 42 Abs. 2a und 3, § 47 samt Überschrift, § 48 Abs. 1, § 49 Abs. 2, § 52 Abs. 3 und 4, § 71 Abs. 1 und 2, § 72 Abs. 2 und 3, § 79a Abs. 3 sowie § 79c Abs. 1 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(22) § 2a Abs. 1 Z 5 sowie § 7b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 82
 <!-- {"label":"§ 82","id":"NOR40192347","since":"2017-04-25","amended_by":"BGBl. I Nr. 48/2017"} -->
