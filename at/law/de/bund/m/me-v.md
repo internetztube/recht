@@ -13,39 +13,36 @@ language_status: "official"
 # Mindestertragsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40048903","since":"2003-12-31"} -->
+<!-- {"label":"§ 1","id":"NOR40244238","since":"2022-05-25","amended_by":"BGBl. II Nr. 196/2022"} -->
 
 **Begriffsbestimmungen**
-§ 1. (1) Der Monatsertrag (MEj) des Monats j (j = 1, ..., 12) entspricht dem Veranlagungsertrag des Monats j abzüglich der Zinserträge gemäß § 48 PKG des Monats j (Anlage 2 zu § 30 PKG, Formblatt B, Pos. A. I. abzüglich der Zinserträge gemäß § 48 PKG).
-(2) Das Vermögen (Vj) am Ende des Monats j (j = 1, ..., 12) entspricht dem für die Berechnung des Mindestertrages maßgeblichen Vermögen (Anlage 2 zu § 30, Formblatt A, Summe der Aktivposten I. bis X. und XI. Z 2 lit. a abzüglich des Passivposten III. Z 1) einer Veranlagungs- und Risikogemeinschaft.
+§ 1. (1) Der Monatsertrag (MEj) des Monats j (j = 1, ..., 12) entspricht dem Veranlagungsertrag des Monats j abzüglich der Zinserträge gemäß § 48 PKG des Monats j (Veranlagungsüberschuss gemäß Anlage 2, 3. Abschnitt, Pos. A.I. der FJMV 2019 [Formblatt B der VRG – Ertragsrechnung einer VRG; Positionsnummer 400-100] abzüglich der Zinsenerträge gemäß § 48 PKG, für die eine direkte Leistungszusage besteht, gemäß Anlage 2, 3. Abschnitt, Pos. A.I.2. der FJMV 2019 [Formblatt B der VRG – Ertragsrechnung einer VRG; Positionsnummer 400-120]).
+(2) Das Vermögen (Vj) am Ende des Monats j (j = 1, ..., 12) entspricht dem für die Berechnung des Mindestertrages maßgeblichen Vermögen (Summe des Veranlagten Vermögens gemäß Anlage 2, 1. Abschnitt, Pos. A der FJMV 2019 [Formblatt A der VRG – Vermögensaufstellung einer VRG – Aktiva; Positionsnummer 300-800] abzüglich der Verbindlichkeiten aus dem Ankauf von Vermögenswerten gemäß Anlage 2, 2. Abschnitt, Pos. B.I.1. der FJMV 2019 [Formblatt A der VRG – Vermögensaufstellung einer VRG – Passiva; Positionsnummer 350-710]) einer Veranlagungs- und Risikogemeinschaft.
 (3) Das durchschnittliche Monatsvermögen (MVj) des Monats j (j = 1, ..., 12) wird für jedes Monat aus dem arithmetischen Mittel des Vermögens (Vj-1) am Ende des Vormonats j – 1 und des Vermögens (Vj) am Ende des Monats j ermittelt. Bei der Ermittlung des Vermögens am Ende des Monats j können die Monatserträge des Monats j in Abzug gebracht werden.
-/Dokumente/Bundesnormen/NOR40048903/image001.png
+/Dokumente/Bundesnormen/NOR40244238/image001.png
 (4) Die Monatsperformance (Mj) des Monats j (j = 1, ..., 12) ergibt sich aus dem Quotienten des Monatsertrags (MEj) des Monats j und des durchschnittlichen Monatsvermögens (MVj) des Monats j:
-/Dokumente/Bundesnormen/NOR40048903/image002.png
+/Dokumente/Bundesnormen/NOR40244238/image002.png
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40048904","since":"2003-12-31"} -->
+<!-- {"label":"§ 2","id":"NOR40244239","since":"2022-05-25","amended_by":"BGBl. II Nr. 196/2022"} -->
 
-§ 2. Das für die Berechnung des Mindestertrages heranzuziehende Vermögen (VERM) eines Anwartschafts- oder Leistungsberechtigten, für das gemäß § 2 Abs. 2 PKG ein Fehlbetrag oder in der Folge gemäß § 2 Abs. 3 PKG ein Vergleichswert zu ermitteln ist, entspricht der individuellen Deckungsrückstellung zuzüglich der jeweiligen Schwankungsrückstellung am Bilanzstichtag zu Beginn der Periode. Hat sich aus Anlass des Leistungsfalles oder nach dem Leistungsfall die geschäftsplanmäßig gebildete Deckungsrückstellung verändert, so ist das für die Berechnung des Mindestertrages heranzuziehende Vermögen (VERM) eines Anwartschafts- oder Leistungsberechtigten entsprechend zu verändern. Dabei sind der Berechnung der Deckungsrückstellung jene Pensionsleistungen zugrunde zu legen, die sich aus dem für die Berechnung des Mindestertrages heranzuziehenden Vermögen (VERM) eines Anwartschafts- oder Leistungsberechtigten zum Zeitpunkt des Leistungsfalles oder zum Bilanzstichtag zu Beginn der Periode ergeben, für die gemäß § 2 Abs. 2 PKG ein Fehlbetrag oder in der Folge gemäß § 2 Abs. 3 PKG ein Vergleichswert zu ermitteln ist, sofern dieser nach dem Leistungsfall liegt.
+§ 2. Das für die Berechnung des Mindestertrages heranzuziehende Vermögen (VERM) eines Anwartschafts- oder Leistungsberechtigten, für das gemäß § 2 Abs. 2 PKG ein Fehlbetrag oder in der Folge gemäß § 2 Abs. 3 PKG ein Vergleichswert zu ermitteln ist, entspricht der individuellen Deckungsrückstellung zuzüglich der jeweiligen Schwankungsrückstellung und abzüglich etwaiger Deckungslücken gemäß § 20 Abs. 3d PKG, jeweils am Bilanzstichtag zu Beginn der Periode. Hat sich aus Anlass des Leistungsfalles oder nach dem Leistungsfall die geschäftsplanmäßig gebildete Deckungsrückstellung verändert, so ist das für die Berechnung des Mindestertrages heranzuziehende Vermögen (VERM) eines Anwartschafts- oder Leistungsberechtigten entsprechend zu verändern. Dabei sind der Berechnung der Deckungsrückstellung jene Pensionsleistungen zugrunde zu legen, die sich aus dem für die Berechnung des Mindestertrages heranzuziehenden Vermögen (VERM) eines Anwartschafts- oder Leistungsberechtigten zum Zeitpunkt des Leistungsfalles oder zum Bilanzstichtag zu Beginn der Periode ergeben, für die gemäß § 2 Abs. 2 PKG ein Fehlbetrag oder in der Folge gemäß § 2 Abs. 3 PKG ein Vergleichswert zu ermitteln ist, sofern dieser nach dem Leistungsfall liegt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40048905","since":"2003-12-31"} -->
+<!-- {"label":"§ 3","id":"NOR40244240","since":"2022-05-25","amended_by":"BGBl. II Nr. 196/2022"} -->
 
 **Berechnung des SOLL-Wertes**
-§ 3. Der SOLL-Wert (SOLL) wird jeweils zum Bilanzstichtag aus der durchschnittlichen monatlichen Sekundärmarktrendite der Bundesanleihen oder eines an seine Stelle tretenden Index der letzten 60 Monate ermittelt:
-/Dokumente/Bundesnormen/NOR40048905/image001.png
-Hier bezeichnet SMRi die monatliche Sekundärmarktrendite der Bundesanleihen oder eines an seine Stelle tretenden Index des Monats i.
+§ 3. Der SOLL-Wert (SOLL) wird jeweils zum Bilanzstichtag aus der durchschnittlichen monatlichen Rendite österreichischer Bundesanleihen am Sekundärmarkt („Umlaufgewichtete Durchschnittsrendite für Bundesanleihen“; kurz UDRB) oder eines an ihre Stelle tretenden Index der letzten 60 Monate ermittelt:
+/Dokumente/Bundesnormen/NOR40244240/image001.png
+Hier bezeichnet UDRBi die monatliche UDRB oder einen an ihre Stelle tretenden Index des Monats i.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40048906","since":"2003-12-31"} -->
+<!-- {"label":"§ 4","id":"NOR40244241","since":"2022-05-25","amended_by":"BGBl. II Nr. 196/2022"} -->
 
 **Berechnung des IST-Wertes**
-§ 4. (1) Die Berechnung des IST-Wertes (IST) hat ab dem 1. Jänner 2005 auf Monatsbasis zu erfolgen.
-(2) Die Berechnung des IST-Wertes (IST) bis zum 31. Dezember 2004 kann alternativ auch auf Quartalsbasis erfolgen. Bei der Berechnung auf Quartalsbasis ergibt sich die Quartalsperformance (Qi) des Quartals i (i = 1, ..., 4) analog zur Monatsperformance aus dem Quotienten des Quartalsertrages (QEi) und des durchschnittlichen Quartalsvermögens (QVMi) des jeweiligen Quartals i. Die Berechnungsvorschriften des Absatzes 3 sind sinngemäß auf Quartalswerte anzuwenden.
-(3) Bei der Berechnung auf Monatsbasis wird der IST-Wert (IST) jeweils zum Bilanzstichtag aus der durchschnittlichen Monatsperformance der letzten sechzig Monate ermittelt:
-/Dokumente/Bundesnormen/NOR40048906/image001.png
-Bei der Berechnung auf Quartalsbasis wird der IST-Wert (IST) jeweils zum Bilanzstichtag aus der durchschnittlichen Quartalsperformance der letzten zwanzig Quartale ermittelt:
-/Dokumente/Bundesnormen/NOR40048906/image002.png
+§ 4. (1) Die Berechnung des IST-Wertes (IST) hat auf Monatsbasis zu erfolgen.
+(2) Bei der Berechnung wird der IST-Wert (IST) jeweils zum Bilanzstichtag aus der durchschnittlichen Monatsperformance der letzten 60 Monate ermittelt:
+/Dokumente/Bundesnormen/NOR40244241/image001.png
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40048907","since":"2003-12-31"} -->
@@ -57,18 +54,18 @@ Bei der Berechnung auf Quartalsbasis wird der IST-Wert (IST) jeweils zum Bilanzs
 /Dokumente/Bundesnormen/NOR40048907/image001.png
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40048908","since":"2003-12-31"} -->
+<!-- {"label":"§ 6","id":"NOR40244242","since":"2022-05-25","amended_by":"BGBl. II Nr. 196/2022"} -->
 
 **Berechnung des Vergleichswertes**
 § 6. (1) Nach der erstmaligen Feststellung eines Fehlbetrages (FB) ist in den Folgejahren an den jeweiligen Bilanzstichtagen zusätzlich zur Berechnung des Fehlbetrages ein Vergleichswert (VW) zu ermitteln und jeweils dem zu diesem Bilanzstichtag ermittelten Fehlbetrag gegenüberzustellen.
-(2) Der Vergleichs-IST-Wert (VIST) und der Vergleichs-SOLL-Wert (VSOLL) berechnen sich analog zum IST-Wert (IST) und zum SOLL-Wert (SOLL), wobei sich der Durchrechnungszeitraum von 60 Monaten um jeweils zwölf Monate pro Folgejahr verlängert. Die Berechnung des Vergleichs-IST-Wertes ist auf Monatsbasis zu berechnen, wenn der IST-Wert auf Monatsbasis berechnet wird. Die Berechnung des Vergleichs-IST-Wertes ist auf Quartalsbasis zu berechnen, wenn der IST-Wert auf Quartalsbasis berechnet wird.
+(2) Der Vergleichs-IST-Wert (VIST) und der Vergleichs-SOLL-Wert (VSOLL) berechnen sich analog zum IST-Wert (IST) und zum SOLL-Wert (SOLL) mit der Maßgabe, dass sich der Durchrechnungszeitraum von 60 Monaten um jeweils zwölf Monate pro Folgejahr verlängert.
 Vergleichs-IST-Wert des k-ten Folgejahres:
-/Dokumente/Bundesnormen/NOR40048908/image001.png
+/Dokumente/Bundesnormen/NOR40244242/image001.png
 Vergleichs-SOLL-Wert des k-ten Folgejahres:
-/Dokumente/Bundesnormen/NOR40048908/image002.png
-Hier bezeichnet SMRi die monatliche Sekundärmarktrendite der Bundesanleihen oder eines an seine Stelle tretenden Index des Monats i.
+/Dokumente/Bundesnormen/NOR40244242/image002.png
+Hier bezeichnet UDRBi die monatliche UDRB oder einen an ihre Stelle tretenden Index des Monats i.
 (3) Die Berechnung des Vergleichswertes (VW) hat für jeden Anwartschafts- und für jeden Leistungsberechtigten am jeweiligen Bilanzstichtag individuell zu erfolgen. Diese zusätzliche Berechnung ist jährlich solange weiterzuführen, bis aus ihr erstmals kein positiver Vergleichswert mehr entsteht:
-/Dokumente/Bundesnormen/NOR40048908/image003.png
+/Dokumente/Bundesnormen/NOR40244242/image003.png
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40048909","since":"2003-12-31"} -->
@@ -98,6 +95,20 @@ Hier bezeichnet SMRi die monatliche Sekundärmarktrendite der Bundesanleihen ode
 § 10. Der Prüfaktuar hat die Übereinstimmung der Berechnung des Fehlbetrages und des Vergleichswertes sowie deren Verrentung mit den Bestimmungen der Mindestertragsverordnung sowie mit dem bewilligten Geschäftsplan der Pensionskasse zu prüfen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40048913","since":"2003-12-31"} -->
+<!-- {"label":"§ 11","id":"NOR40244243","since":"2022-05-25","amended_by":"BGBl. II Nr. 196/2022"} -->
 
-§ 11. Im Geschäftsplan der Pensionskasse ist auf die Bestimmungen der Verordnung hinzuweisen. Weiters ist in diesem Geschäftsplan darzulegen, ob die Berechnung des IST-Wertes gemäß § 4 bis zu dem in § 4 Abs. 2 angeführten Zeitpunkt auf Monatsbasis oder auf Quartalsbasis erfolgt.
+§ 11. Im Geschäftsplan der Pensionskasse ist auf die Bestimmungen der Verordnung hinzuweisen.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40244244","since":"2022-05-25","amended_by":"BGBl. II Nr. 196/2022"} -->
+
+**Verweise**
+§ 12. Für Verweise auf Rechtsakte in dieser Verordnung gilt Folgendes:
+- 1. Soweit auf Bestimmungen der Formblatt- und Jahresmeldeverordnung 2019 – FJMV 2019, BGBl. II Nr. 333/2018, verwiesen wird, ist diese in ihrer jeweils geltenden Fassung anzuwenden;
+- 2. soweit auf Bestimmungen des Pensionskassengesetzes – PKG, BGBl. Nr. 281/1990, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2022 anzuwenden.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40244245","since":"2022-05-25","amended_by":"BGBl. II Nr. 196/2022"} -->
+
+**Inkrafttreten**
+§ 13. Die Abkürzung, § 1 Abs. 1 und 2, § 2, § 3 samt Überschrift, § 4 samt Überschrift, § 6 Abs. 2, § 11 sowie § 12 samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 196/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
