@@ -84,7 +84,7 @@ zu erbringen. Die Bescheinigungen dürfen bei ihrer Vorlage nicht älter als dre
 (4) Liegen die Voraussetzungen für die Erteilung der allgemeinen Berufsberechtigung gemäß Abs. 1 vor, hat die Österreichische Apothekerkammer mit Bescheid ohne Aufschub innerhalb einer Frist von drei Monaten ab dem Zeitpunkt, zu dem der Antrag samt den erforderlichen Unterlagen vollständig eingereicht worden ist, die allgemeine Berufsberechtigung zur Berufsausübung zu erteilen. Liegen diese Voraussetzungen nicht vor, ist die allgemeine Berufsberechtigung zur Berufsausübung innerhalb einer Frist von drei Monaten zu untersagen.
 
 ## § 3c
-<!-- {"label":"§ 3c","id":"NOR40179704","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
+<!-- {"label":"§ 3c","id":"NOR40243899","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
 
 **Anerkennung von Ausbildungsnachweisen**
 § 3c. (1) Über Anträge auf Anerkennung der Diplome, Prüfungszeugnisse und sonstigen Befähigungsnachweise (Ausbildungsnachweise), die andere Vertragsparteien des EWR-Abkommens oder die Schweizerische Eidgenossenschaft zur Ausübung des Apothekerberufes ausstellen, hat die Österreichische Apothekerkammer nach Maßgabe der nachstehenden Bestimmungen zu entscheiden.
@@ -115,7 +115,7 @@ vorzulegen. Nachweise gemäß Z 3 dürfen bei ihrer Vorlage nicht älter als dre
 (8a) Liegen berechtigte Zweifel hinsichtlich einer vom Antragsteller vorgelegten Urkunde vor, so hat die Österreichische Apothekerkammer erforderlichenfalls von den zuständigen Stellen des Heimat- oder Herkunftsstaates eine Bestätigung über die Authentizität der ausgestellten Urkunde sowie gegebenenfalls eine Bestätigung darüber zu verlangen, dass der Antragsteller die Mindestanforderungen für die Ausbildung nach Art. 44 der Richtlinie 2005/36/EG erfüllt.
 (9) Die Österreichische Apothekerkammer hat über die Anerkennung von Ausbildungsnachweisen
 - 1. in Fällen, in denen auf Grund der Richtlinie 2005/36/EG eine automatische Anerkennung vorgesehen ist (Abs. 2 bis 4 und 7b), innerhalb von drei Monaten und
-- 2. in Fällen, in denen auf Grund der Richtlinie 2005/36/EG keine automatische Anerkennung vorgesehen ist (Abs. 5, 7 und 7c), innerhalb von vier Monaten
+- 2. in Fällen, in denen auf Grund der Richtlinie 2005/36/EG keine automatische Anerkennung vorgesehen ist (Abs. 5, 7 und 7c sowie § 3i Abs. 1), innerhalb von vier Monaten
 ab dem Zeitpunkt der Vorlage des Antrags und der vollständigen Unterlagen zu entscheiden. § 6 des Dienstleistungsgesetzes (DLG), BGBl. I Nr. 100/2011, ist anzuwenden.
 (10) Soweit die Voraussetzungen für die Anerkennung von Ausbildungsnachweisen nach Abs. 2 bis 9 vorliegen und der Antragsteller im Antrag auf Anerkennung seiner Ausbildungsnachweise auch die Erteilung der allgemeinen Berufsberechtigung beantragt, ist ihm diese bei Vorliegen der weiteren Voraussetzungen nach § 3b gleichzeitig mit der Anerkennung zu erteilen.
 (10a) Sofern im Rahmen des Verfahrens zur Anerkennung von Berufsqualifikationen festgestellt wird, dass der Antragsteller gefälschte Berufsqualifikationsnachweise verwendet hat, hat die Österreichische Apothekerkammer die zuständigen Behörden der anderen Vertragsparteien des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger Entscheidung des ordentlichen Gerichts nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Hierüber ist der Berufsangehörige schriftlich zu unterrichten. Er kann eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen. Wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
@@ -145,29 +145,31 @@ sind Staatsangehörigen von Vertragsparteien des EWR-Abkommens oder der Schweize
 (5) Die Österreichische Apothekerkammer hat die zuständigen Behörden der anderen Vertragsparteien des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach Rechtskraft der Entscheidung gemäß Abs. 1, 1a oder 2 oder gemäß § 41 Abs. 1 Z 3, oder Z 5 Apothekerkammergesetz 2001 nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 über die Aberkennung oder das Erlöschen der allgemeinen Berufsberechtigung gemäß den Abs. 1, 1a und 2 zu unterrichten. Hierüber ist der Berufsangehörige schriftlich zu unterrichten. Er kann eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen. Wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen. Im Falle einer neuerlichen Erteilung der allgemeinen Berufsberechtigung gemäß Abs. 4 sind die zuständigen Behörden der anderen Vertragsparteien des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft unverzüglich über diese Tatsache zu unterrichten und ist die Warnung binnen drei Tagen nach rechtskräftiger Entscheidung aus dem IMI zu löschen.
 
 ## § 3e
-<!-- {"label":"§ 3e","id":"NOR40098474","since":"2008-06-05","amended_by":"BGBl. I Nr. 75/2008"} -->
+<!-- {"label":"§ 3e","id":"NOR40243900","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
 
 **Apothekerausweis**
-§ 3e. (1) Apotheker, die die allgemeine Berufsberechtigung erlangt haben und die in einer österreichischen Apotheke tätig sind, haben bei der Österreichischen Apothekerkammer die Ausstellung eines Berufsausweises (Apothekerausweis) zu beantragen.
+§ 3e. (1) Apotheker, die die allgemeine Berufsberechtigung erlangt haben sowie Personen, denen ein partieller Berufszugang gemäß § 3i Abs. 1 gewährt wurde, und die in einer österreichischen Apotheke tätig sind, haben bei der Österreichischen Apothekerkammer die Ausstellung eines Berufsausweises (Apothekerausweis) zu beantragen.
 (2) Näheres über die Form und die Funktionalitäten des Apothekerausweises, insbesondere über die Ermöglichung einer qualifizierten elektronischen Signatur, die Ausstellung und die Ausgabe des Apothekerausweises, die Obliegenheiten der Apothekerausweisinhaber und der ausstellenden Behörde sowie die kostendeckende Gebührengestaltung bestimmen Richtlinien, die von der Delegiertenversammlung der Österreichischen Apothekerkammer zu erlassen sind.
+(3) Bei Personen, denen ein partieller Berufszugang gemäß § 3i Abs. 1 gewährt wurde, ist der Apothekerausweis mit der Berufsbezeichnung gemäß § 3f Abs. 1a zu versehen.
 
 ## § 3f
-<!-- {"label":"§ 3f","id":"NOR40098475","since":"2008-06-05","amended_by":"BGBl. I Nr. 75/2008"} -->
+<!-- {"label":"§ 3f","id":"NOR40243901","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
 
 **Berufsbezeichnung**
 § 3f. (1) Die Berufsbezeichnung „Apothekerin“ oder „Apotheker“ darf nur von Apothekern (§§ 3a und 3b) geführt werden.
+(1a) Personen, denen gemäß § 3i Abs. 1 ein partieller Zugang gewährt wurde, haben ihren Beruf unter der Berufsbezeichnung ihres Herkunftsmitgliedstaats sowie erforderlichenfalls zusätzlich unter der im Anerkennungsbescheid festgelegten deutschsprachigen Bezeichnung auszuüben.
 (2) Jede Bezeichnung oder Titelführung, die geeignet ist, die Berechtigung zur Ausübung des Apothekerberufes, die Zugehörigkeit zu dieser Berufsgruppe oder das Vorliegen einer Apotheke im Sinne dieses Bundesgesetzes vorzutäuschen, ist verboten.
 
 ## § 3g
-<!-- {"label":"§ 3g","id":"NOR40231547","since":"2021-03-25","amended_by":"BGBl. I Nr. 50/2021"} -->
+<!-- {"label":"§ 3g","id":"NOR40243902","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
 
 **Vorübergehende Erbringung von Dienstleistungen**
-§ 3g. (1) Staatsangehörige einer Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft dürfen in österreichischen Apotheken ohne vorherige Erteilung der allgemeinen Berufsberechtigung durch die Österreichische Apothekerkammer vorübergehend und gelegentlich Dienstleistungen im Sinne der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen erbringen, wenn sie zur Ausübung des Apothekerberufs rechtmäßig in einem der angeführten Staaten niedergelassen sind.
+§ 3g. (1) Staatsangehörige einer Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft dürfen in österreichischen Apotheken ohne vorherige Erteilung der allgemeinen Berufsberechtigung durch die Österreichische Apothekerkammer vorübergehend und gelegentlich Dienstleistungen im Sinne der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen erbringen, wenn sie zur Ausübung des Apothekerberufs oder eines dem § 3i Abs. 1 entsprechenden Teilgebiets des Apothekerberufs rechtmäßig in einem der angeführten Staaten niedergelassen sind.
 (2) Der vorübergehende und gelegentliche Charakter der Erbringung von Dienstleistungen gemäß Abs. 1 ist im Einzelfall zu beurteilen, insbesondere anhand der Dauer, der Häufigkeit, der regelmäßigen Wiederkehr und der Kontinuität der Dienstleistungserbringung. Die für die Ausübung der Dienstleistung erforderlichen Kenntnisse der deutschen Sprache müssen vorliegen.
 (3) Vor der erstmaligen Erbringung einer Dienstleistung, die einen vorübergehenden Aufenthalt in Österreich erfordert, hat der Dienstleistungserbringer der Österreichischen Apothekerkammer unter Beifügung folgender Urkunden schriftlich Meldung zu erstatten:
 - 1. Nachweis über die Staatsangehörigkeit,
 - 2. Bescheinigung der zuständigen Behörde einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum oder der Schweizerischen Eidgenossenschaft, aus der hervorgeht, dass der Dienstleistungserbringer rechtmäßig zur Ausübung des Apothekerberufes niedergelassen ist, dass ihm die Ausübung dieses Berufes zum Zeitpunkt der Vorlage der Bescheinigung nicht, auch nicht vorübergehend, untersagt ist und dass keine Vorstrafen vorliegen,
-- 3. Berufsqualifikationsnachweis und
+- 3. Berufsqualifikationsnachweis oder ein in einem anderen Mitgliedstaat der EU oder einer sonstigen Vertragspartei des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft erworbener Qualifikationsnachweis in einem Teilgebiet des Apothekerberufs, der die Voraussetzungen des § 3i Abs. 1 Z 1 bis 6 erfüllt und
 - 4. Erklärung über das Vorliegen der für die Ausübung des Apothekerberufes notwendigen Kenntnisse der deutschen Sprache.
 (4) Die Meldung ist einmal jährlich, gerechnet ab dem Datum des Eingangs der Meldung bei der Österreichischen Apothekerkammer, zu erneuern, wenn der Dienstleistungserbringer beabsichtigt, während des betreffenden Jahres vorübergehend oder gelegentlich Dienstleistungen in Österreich zu erbringen. Im Fall einer wesentlichen Änderung gegenüber den in den Urkunden gemäß Abs. 3 Z 1 bis 3 bescheinigten Sachverhalten sind die hiefür erforderlichen Urkunden neuerlich vorzulegen.
 (5) Die Urkunden und Bescheinigungen gemäß Abs. 3 Z 2 und 4 dürfen bei ihrer Vorlage nicht älter als drei Monate sein. Vom Dienstleistungserbringer im Sinne des Abs. 1 können dabei Informationen über Einzelheiten zu einem Versicherungsschutz verlangt werden.
@@ -178,7 +180,7 @@ sind Staatsangehörigen von Vertragsparteien des EWR-Abkommens oder der Schweize
 - 1. über ihre Entscheidung, die Erbringung der Dienstleistung zuzulassen, ohne seine Berufsqualifikation nachzuprüfen, oder
 - 2. bei Vornahme der Nachprüfung über deren Ergebnis
 zu unterrichten. Wenn Schwierigkeiten, insbesondere inhaltliche oder formale Verfahrensfragen, auftreten, die zu einer Verzögerung führen könnten, hat die Österreichische Apothekerkammer den Dienstleistungserbringer jedenfalls innerhalb eines Monats über die Gründe der Verzögerung zu unterrichten und die Schwierigkeiten innerhalb eines weiteren Monats zu beheben. Die Entscheidung über die Nachprüfung gemäß Abs. 6 hat spätestens innerhalb von zwei Monaten nach Behebung der Schwierigkeiten zu erfolgen.
-(8) Wenn die Nachprüfung ergibt, dass ein wesentlicher Unterschied zwischen der Berufsqualifikation des Dienstleistungserbringers und der österreichischen Apothekerausbildung besteht, dieser so groß ist, dass er mit einer Gefährdung der Gesundheit des Dienstleistungsempfängers einhergeht, und dieser Unterschied nicht durch Berufserfahrung oder durch die von einer einschlägigen Stelle des jeweiligen Mitgliedstaates oder Drittlandes formell als gültig anerkannte Fort- und Weiterbildung in einem Mitgliedstaat oder einem Drittland erworbenen Kenntnisse, Erfahrungen und Fertigkeiten ausgeglichen wird, hat die Österreichische Apothekerkammer dem Dienstleistungserbringer innerhalb eines Monats ab Zustellung der Entscheidung die Möglichkeit zu geben, im Rahmen einer Eignungsprüfung nachzuweisen, dass er die fehlenden Kenntnisse, Erfahrungen und Fertigkeiten erworben hat. Die Österreichische Apothekerkammer hat innerhalb eines Monats nach erfolgreicher Ablegung der Eignungsprüfung eine schriftliche Bestätigung darüber auszustellen, dass der Dienstleistungserbringer zur vorübergehenden oder gelegentlichen Dienstleistungserbringung in Österreich berechtigt ist. Wenn der Dienstleistungserbringer den Nachweis im Rahmen der Eignungsprüfung nicht erbringen kann, hat die Österreichische Apothekerkammer ihm die Erbringung von Dienstleistungen mit Bescheid zu untersagen.
+(8) Wenn die Nachprüfung ergibt, dass ein wesentlicher Unterschied zwischen der Berufsqualifikation des Dienstleistungserbringers und der österreichischen Apothekerausbildung bzw. in Fällen des § 3i Abs. 1 dem entsprechenden Teilgebiet des Apothekerberufs besteht, dieser so groß ist, dass er mit einer Gefährdung der Gesundheit des Dienstleistungsempfängers einhergeht, und dieser Unterschied nicht durch Berufserfahrung oder durch die von einer einschlägigen Stelle des jeweiligen Mitgliedstaates oder Drittlandes formell als gültig anerkannte Fort- und Weiterbildung in einem Mitgliedstaat oder einem Drittland erworbenen Kenntnisse, Erfahrungen und Fertigkeiten ausgeglichen wird, hat die Österreichische Apothekerkammer dem Dienstleistungserbringer innerhalb eines Monats ab Zustellung der Entscheidung die Möglichkeit zu geben, im Rahmen einer Eignungsprüfung nachzuweisen, dass er die fehlenden Kenntnisse, Erfahrungen und Fertigkeiten erworben hat. Die Österreichische Apothekerkammer hat innerhalb eines Monats nach erfolgreicher Ablegung der Eignungsprüfung eine schriftliche Bestätigung darüber auszustellen, dass der Dienstleistungserbringer zur vorübergehenden oder gelegentlichen Dienstleistungserbringung in Österreich berechtigt ist. Wenn der Dienstleistungserbringer den Nachweis im Rahmen der Eignungsprüfung nicht erbringen kann, hat die Österreichische Apothekerkammer ihm die Erbringung von Dienstleistungen mit Bescheid zu untersagen.
 (9) Die Erbringung der Dienstleistung darf
 - 1. in Fällen des Abs. 6 nach positiver Entscheidung der Österreichischen Apothekerkammer oder, wenn keine Entscheidung erfolgt, nach Ablauf der in Abs. 7 angeführten Fristen,
 - 2. ansonsten nach Meldung und Eingang der vollständigen und mangelfreien Unterlagen gemäß Abs. 3
@@ -202,6 +204,22 @@ aufgenommen werden.
 (2) Auf Antrag von Personen, die in Österreich den Apothekerberuf rechtmäßig ausüben und in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft im Wege des Europäischen Berufsausweises die vorübergehende Dienstleistungserbringung elektronisch beantragen, sind von der Österreichischen Apothekerkammer die für den Herkunftsstaat nach den Bestimmungen der Artikel 4a ff der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zugewiesenen Aufgaben durchzuführen.
 (3) § 3c Abs. 10a und 16 bis 18 gelten sinngemäß.
 (4) Der Bundesminister für Gesundheit kann durch Verordnung nähere Bestimmungen über das Verfahren gemäß Abs. 1 und 2 festlegen.
+
+## § 3i
+<!-- {"label":"§ 3i","id":"NOR40243904","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
+
+**Partieller Zugang**
+§ 3i. (1) Die Österreichische Apothekerkammer hat auf entsprechenden Antrag im Einzelfall Personen, die in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft einen Qualifikationsnachweis in einem Teilgebiet des Apothekerberufs erworben haben, einen partiellen Zugang zu einer eingeschränkten Ausübung des Apothekerberufs (partieller Berufszugang) zu gewähren, wenn sämtliche der folgenden Bedingungen erfüllt sind:
+- 1. der/die Berufsangehörige ist im Herkunftsmitgliedstaat ohne Einschränkung zur Ausübung der beruflichen Tätigkeit in dem betreffenden Teilgebiet des Apothekerberufs qualifiziert und berechtigt;
+- 2. der/die Berufsangehörige verfügt nicht über eine Berufsqualifikation, die einer automatischen Anerkennung gemäß § 3c Abs. 2 bis 4 und 7b unterliegt;
+- 3. es besteht nicht die Möglichkeit der Anerkennung in einem der Berufsqualifikation des/der Berufsangehörigen vergleichbaren reglementierten Beruf in Österreich;
+- 4. die Unterschiede zwischen der rechtmäßig ausgeübten Berufstätigkeit im Herkunftsmitgliedstaat und dem Apothekerberuf nach diesem Bundesgesetz sind so groß, dass die Anwendung von Ausgleichsmaßnahmen der Anforderung an den Berufsangehörigen/die Berufsangehörige gleichkäme, das vollständige Ausbildungsprogramm in Österreich zu durchlaufen, um Zugang zum gesamten Apothekerberuf in Österreich zu erlangen;
+- 5. die von der erworbenen Qualifikation umfassten Tätigkeiten lassen sich objektiv von anderen vom Apothekerberuf erfassten Tätigkeiten trennen;
+- 6. dem partiellen Berufszugang stehen keine zwingenden Gründe des Allgemeininteresses entgegen;
+- 7. der/die Berufsangehörige erfüllt die Voraussetzungen des § 3b Abs. 1 Z 2 und 3.
+(2) Auf Anträge gemäß Abs. 1 sind § 3c Abs. 7d bis 9 und 10a bis 12 anzuwenden.
+(3) Personen mit partiellem Berufszugang haben ihre Berufstätigkeit auf diejenigen apothekerlichen Tätigkeiten zu beschränken, für die sie auf Grund ihrer Ausbildung im Herkunftsmitgliedstaat befähigt und im Herkunftsmitgliedstaat berufsberechtigt sind. Sie haben die betroffenen Kunden/Kundinnen und ihre Dienstgeber/Dienstgeberinnen eindeutig über den eingeschränkten Umfang ihrer beruflichen Tätigkeiten zu informieren.
+(4) Für den partiellen Berufszugang gilt § 3d sinngemäß.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12128911","since":"1994-01-01","amended_by":"BGBl. Nr. 96/1993"} -->
@@ -845,7 +863,7 @@ in österreichisches Recht umgesetzt.
 Dieses Gesetz tritt mit dem Tage der Kundmachung in Wirksamkeit.
 
 ## § 68a
-<!-- {"label":"§ 68a","id":"NOR40204982","since":"2018-08-15","amended_by":"BGBl. I Nr. 59/2018"} -->
+<!-- {"label":"§ 68a","id":"NOR40243903","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
 
 § 68a. (1) § 2, § 3 Abs. 1 bis 6, § 3a Abs. 2 und 3, § 4, § 17b Abs. 2, § 20 Abs. 2, § 22 Abs. 2 und § 38 in der Fassung des Bundesgesetzes BGBl. Nr. 96/1993 treten mit Inkrafttreten des EWR-Abkommens *) für Österreich in Kraft. § 8 Abs. 2 und Abs. 5a sowie § 36 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2002 treten einen Monat nach dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 33/2002 folgenden Monatsersten in Kraft.
 § 36 Abs. 3 tritt zum gleichen Zeitpunkt außer Kraft.
@@ -860,6 +878,7 @@ Dieses Gesetz tritt mit dem Tage der Kundmachung in Wirksamkeit.
 (9) § 8 Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 127/2017 tritt mit. 1. Jänner 2018 in Kraft. Verordnungen der Bezirksverwaltungsbehörden gemäß § 8 unter Berücksichtigung des § 8 Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 127/2017 können bereits vor diesem Zeitpunkt erlassen werden, sie sind frühestens mit 1. Jänner 2018 in Kraft zu setzen.
 (10) § 6a samt Überschrift und § 31 Abs. 4 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
 (11) § 3 Abs. 1 Z 4 dieses Bundesgesetzes in der Fassung BGBl. I Nr. 59/2018 tritt mit 1. Juli 2018 in Kraft.
+(12) § 3c Abs. 9 Z 2, § 3e Abs. 1 und 3, § 3f Abs. 1a, § 3g Abs. 1, Abs. 3 Z 3 und Abs. 8 sowie § 3i samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
 ___________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
