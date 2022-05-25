@@ -13,18 +13,18 @@ language_status: "official"
 # Hebammengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40066120","since":"2002-06-01","amended_by":"BGBl. I Nr. 70/2005"} -->
+<!-- {"label":"§ 1","id":"NOR40243905","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
 
 **1. Abschnitt**
 **Berufsbezeichnung**
-§ 1. (1) Die Berufsbezeichnung Hebamme darf nur von Personen geführt werden, die auf Grund dieses Bundesgesetzes zur Ausübung des Hebammenberufes berechtigt sind. Sie gilt für weibliche und männliche Berufsangehörige.
+§ 1. (1) Die Berufsbezeichnung Hebamme darf nur von Personen geführt werden, die auf Grund dieses Bundesgesetzes zur Ausübung des Hebammenberufes berechtigt sind; sie gilt für alle Geschlechter. Abweichend davon gilt für Berufsangehörige mit partiellem Berufszugang die Berufsbezeichnung gemäß § 12 Abs. 2b Z 1.
 (2) Staatsangehörige einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum (EWR-Abkommen) oder der Schweizerischen Eidgenossenschaft, die auf Grund dieses Bundesgesetzes zur Ausübung des Hebammenberufes berechtigt sind, dürfen die im Heimat- und Herkunftsstaat gültigen rechtmäßigen Ausbildungsbezeichnungen bzw. deren Abkürzung führen, sofern diese
 - 1. nicht mit der Berufsbezeichnung gemäß Abs. 1 identisch sind und nicht mit einer Bezeichnung verwechselt werden können, die in Österreich eine zusätzliche Ausbildung voraussetzt und
 - 2. neben der Ausbildungsbezeichnung Name und Ort der Lehranstalt oder des Prüfungsausschusses, die/der diese Ausbildungsbezeichnung verliehen hat, angeführt werden.
 (3) Die Führung einer Berufs- oder Ausbildungsbezeichnung gemäß Abs. 1 und 2 oder die Führung anderer verwechselbarer Berufs- und Ausbildungsbezeichnungen durch hiezu nicht berechtigte Personen ist verboten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40179710","since":"2016-02-27","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40243906","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
 
 **Tätigkeitsbereich**
 § 2. (1) Der Hebammenberuf umfaßt die Betreuung, Beratung und Pflege der Schwangeren, Gebärenden und Wöchnerin, die Beistandsleistung bei der Geburt sowie die Mitwirkung bei der Mutterschafts- und Säuglingsfürsorge.
@@ -41,6 +41,7 @@ language_status: "official"
 - 10. Pflege der Wöchnerin, Überwachung des Zustandes der Mutter nach der Geburt und Erteilung zweckdienlicher Ratschläge für die bestmögliche Pflege des Neugeborenen;
 - 11. Durchführung der von der Ärztin/vom Arzt verordneten Maßnahmen;
 - 12. Abfassen der erforderlichen schriftlichen Aufzeichnungen.
+(2a) Für Berufsangehörige mit partiellem Berufszugang ist der Tätigkeitsbereich auf diejenigen Tätigkeiten des Hebammenberufs beschränkt, zu denen sie im Rahmen ihrer Ausbildung im Herkunftsmitgliedstaat befähigt und im Rahmen der Anerkennung gemäß § 12 Abs. 2a berechtigt wurden.
 (3) Durch dieses Bundesgesetz werden das 1. Apothekengesetz, RGBl. Nr. 5/1907,
 - 2. Ärztegesetz 1998 – ÄrzteG 1998, BGBl. I Nr. 169,
 - 3. Gesundheits- und Krankenpflegegesetz – GuKG, BGBl. I Nr. 108/1997,
@@ -234,7 +235,7 @@ zu enthalten.
 Der Bundesminister für Gesundheit ist berechtigt, die Agentur für Qualitätssicherung und Akkreditierung Austria im Rahmen der kontinuierlichen begleitenden Aufsicht über akkreditierte Fachhochschul-Bachelorstudiengänge mit der Evaluierung der Einhaltung der in der Verordnung gemäß Abs. 3 festgelegten Anforderungen zu beauftragen (§ 3 Abs. 3 Z 5 und 8 Hochschul-Qualitätssicherungsgesetz-HS-QSG, BGBl. I Nr. 74/2011). Bei der Evaluierung sind zwei von der Bundesministerin / vom Bundesminister für Gesundheit nominierte Sachverständige beizuziehen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40179711","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 12","id":"NOR40243907","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
 
 **Qualifikationsnachweis – EWR**
 § 12. (1) Folgende Qualifikationsnachweise, die von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ausgestellt wurden, sind als Qualifikationsnachweis der Hebamme nach den Bestimmungen der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen anzuerkennen:
@@ -243,9 +244,19 @@ Der Bundesminister für Gesundheit ist berechtigt, die Agentur für Qualitätssi
 - 3. polnische bzw. rumänische Ausbildungsnachweise der Hebamme einschließlich einer Bescheinigung gemäß Artikel 43 Abs. 4 bzw. Artikel 43a der Richtlinie 2005/36/EG;
 - 4. Ausbildungsnachweise der Hebamme gemäß Artikel 10 lit. b der Richtlinie 2005/36/EG;
 - 5. außerhalb des Europäischen Wirtschaftsraums oder der Schweizerischen Eidgenossenschaft ausgestellte Ausbildungsnachweise der Hebamme (Drittlanddiplome) einschließlich einer Bescheinigung gemäß Artikel 3 Abs. 3 der Richtlinie 2005/36/EG.
-(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 197/2013)
-(3) Die Bundesministerin/Der Bundesminister für Gesundheit, Familie und Jugend hat durch Verordnung nähere Bestimmungen über die gemäß Abs. 1 Z 1 bis 5 anzuerkennenden Qualifikationsnachweise festzulegen.
-(4) Das Österreichische Hebammengremium hat Personen, denen ein Qualifikationsnachweis gemäß Abs. 1 ausgestellt wurde, auf Antrag die Zulassung zur Berufsausübung als Hebamme zu erteilen.
+(2) Das Österreichische Hebammengremium hat Personen, denen ein Qualifikationsnachweis gemäß Abs. 1 ausgestellt wurde, auf Antrag die Zulassung zur Berufsausübung als Hebamme zu erteilen.
+(2a) Personen, die in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft einen Qualifikationsnachweis in einem Teilgebiet des Hebammenberufs erworben haben, ist auf entsprechenden Antrag im Einzelfall ein partieller Zugang zu einer eingeschränkten Ausübung des Hebammenberufs (partieller Berufszugang) zu gewähren, wenn sämtliche der folgenden Bedingungen erfüllt sind:
+- 1. die/der Berufsangehörige ist im Herkunftsmitgliedstaat ohne Einschränkung zur Ausübung der beruflichen Tätigkeit in dem betreffenden Teilgebiet des Hebammenberufs qualifiziert und berechtigt;
+- 2. die/der Berufsangehörige verfügt nicht über eine Berufsqualifikation, die einer automatischen Anerkennung gemäß Abs. 1 Z 1 bis 3 unterliegt;
+- 3. es besteht keine Möglichkeit der Anerkennung in einem der Berufsqualifikation der/des Berufsangehörigen vergleichbaren reglementierten Beruf in Österreich;
+- 4. die Unterschiede zwischen der rechtmäßig ausgeübten Berufstätigkeit im Herkunftsmitgliedstaat und dem Hebammenberuf nach diesem Bundesgesetz sind so groß, dass die Anwendung von Ausgleichsmaßnahmen der Anforderung an die Berufsangehörige/den Berufsangehörigen gleichkäme, das vollständige Ausbildungsprogramm in Österreich zu durchlaufen, um Zugang zum gesamten Hebammenberuf in Österreich zu erlangen;
+- 5. die von der erworbenen Qualifikation umfassten Tätigkeiten lassen sich objektiv von anderen vom Hebammenberuf erfassten Tätigkeiten trennen;
+- 6. dem partiellen Berufszugang stehen keine zwingenden Gründe des Allgemeininteresses entgegen.
+(2b) Personen, denen gemäß Abs. 2a ein partieller Berufszugang gewährt wurde, haben
+- 1. ihren Beruf unter der Berufsbezeichnung ihres Herkunftsmitgliedstaats sowie erforderlichenfalls zusätzlich unter der im Anerkennungsbescheid festgelegten deutschsprachigen Bezeichnung auszuüben und
+- 2. die betroffenen Patientinnen, die Dienstgeber bzw. die Dienstleistungsempfängerinnen eindeutig über den eingeschränkten Umfang ihrer beruflichen Tätigkeiten zu informieren.
+(3) Die Bundesministerin/Der Bundesminister für Gesundheit, Familie und Jugend hat durch Verordnung nähere Bestimmungen über die gemäß Abs. 1 Z 1 bis 5 und Abs. 2a anzuerkennenden Qualifikationsnachweise festzulegen.
+(Anm.: Abs. 4 jetzt Abs. 2)
 (5) Die Antragstellerin/Der Antragsteller hat
 - 1. einen Nachweis der Staatsangehörigkeit,
 - 2. den Qualifikationsnachweis, den Nachweis über die Berufsberechtigung im Herkunftsstaat und gegebenenfalls den Nachweis über erworbene Berufserfahrung,
@@ -256,7 +267,7 @@ Der Bundesminister für Gesundheit ist berechtigt, die Agentur für Qualitätssi
 vorzulegen. Nachweise gemäß Z 3 und 4 dürfen bei ihrer Vorlage nicht älter als drei Monate sein. Über eine Änderung des Wohnsitzes oder des Zustellungsbevollmächtigten (Z 5) hat die Antragstellerin/der Antragsteller die Behörde umgehend zu benachrichtigen.
 (6) Das Österreichische Hebammengremium hat innerhalb eines Monats den Empfang der Unterlagen zu bestätigen und mitzuteilen, welche Unterlagen fehlen. Die Entscheidung über die Zulassung zur Berufsausübung hat
 - 1. in Fällen, in denen auf Grund der Richtlinie 2005/36/EG eine automatische Anerkennung vorgesehen ist (Abs. 1 Z 1 bis 3) innerhalb von drei Monaten und
-- 2. in Fällen, in denen auf Grund der Richtlinie 2005/36/EG keine automatische Anerkennung vorgesehen ist (Abs. 1 Z 4 und 5), innerhalb von vier Monaten
+- 2. in Fällen, in denen auf Grund der Richtlinie 2005/36/EG keine automatische Anerkennung vorgesehen ist (Abs. 1 Z 4 und 5 und Abs. 2a), innerhalb von vier Monaten
 nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen. § 6 Dienstleistungsgesetz, BGBl. I Nr. 100/2011, ist anzuwenden.
 (7) Sofern im Rahmen des Verfahrens festgestellt wird, dass die Antragstellerin/der Antragsteller gefälschte Berufsqualifikationsnachweise verwendet hat, hat das Österreichische Hebammengremium die zuständigen Behörden der anderen EWR-Vertragsstaaten im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger gerichtlicher Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist die/der Berufsangehörige schriftlich zu unterrichten, die/der eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
 
@@ -270,12 +281,12 @@ nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen. § 6 Dien
 - 2. die im Nostrifikationsbescheid vorgeschriebenen Bedingungen erfüllt sind.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12137630","since":"1995-01-01","amended_by":"BGBl. Nr. 505/1994"} -->
+<!-- {"label":"§ 16","id":"NOR40243908","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
 
 **Hebammenausweis**
 § 16. (1) Personen, die gemäß § 10 zur Ausübung des Hebammenberufes berechtigt sind, ist auf Antrag von der Landesgeschäftsstelle des Österreichischen Hebammengremiums jenes Bundeslandes, in dem der Beruf ausgeübt wird oder werden soll, ein mit einem Lichtbild versehener Hebammenausweis auszustellen.
 (2) Der Ausweis hat zu enthalten:
-- 1. die Berufsbezeichnung gemäß § 1,
+- 1. die Berufsbezeichnung gemäß § 1 oder § 12 Abs. 2b Z 1,
 - 2. den Vor- und Familiennamen sowie den Geburtsnamen,
 - 3. Datum und Ort der Geburt,
 - 4. die Staatsangehörigkeit und
@@ -313,7 +324,7 @@ nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen. § 6 Dien
 § 20. Im Zusammenhang mit der freiberuflichen Berufsausübung ist eine dem beruflichen Ansehen abträgliche, insbesondere jede vergleichende, diskriminierende, unsachliche oder marktschreierische Anpreisung oder Werbung verboten.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40179712","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 21","id":"NOR40243909","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
 
 **Vorübergehende freiberufliche Berufsausübung – EWR**
 § 21. (1) Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft, die den Hebammenberuf in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft rechtmäßig ausüben, sind berechtigt, von ihrem ausländischen Berufssitz oder Dienstort aus im Rahmen des Dienstleistungsverkehrs vorübergehend Dienstleistungen der Hebamme in Österreich ohne Eintragung in das Hebammenregister zu erbringen.
@@ -323,7 +334,7 @@ nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen. § 6 Dien
 - 3. Qualifikationsnachweis gemäß § 12,
 - 4. Erklärung über die für die Berufsausübung in Österreich erforderlichen Kenntnisse der deutschen Sprache.
 (3) Die Meldung gemäß Abs. 2 ist einmal jährlich zu erneuern, wenn die Dienstleistungserbringerin/der Dienstleistungserbringer beabsichtigt, während des betreffenden Jahres vorübergehend Dienstleistungen als Hebamme zu erbringen. Bei wesentlichen Änderungen gegenüber dem in den Urkunden gemäß Abs. 2 Z 1 bis 3 bescheinigten Sachverhalt sind die entsprechenden ergänzenden Urkunden vorzulegen.
-(4) Legt eine Dienstleistungserbringerin/ein Dienstleistungserbringer bei der Meldung gemäß Abs. 2 einen Qualifikationsnachweis gemäß § 12 Abs. 1 Z 4 oder 5 vor, hat das Österreichische Hebammengremium vor Aufnahme der vorübergehenden Dienstleistung zur Verhinderung einer schwerwiegenden Beeinträchtigung der Gesundheit der Dienstleistungsempfängerin auf Grund mangelnder Berufsqualifikation der Dienstleistungserbringerin/des Dienstleistungserbringers deren/dessen Qualifikation nachzuprüfen.
+(4) Legt eine Dienstleistungserbringerin/ein Dienstleistungserbringer bei der Meldung gemäß Abs. 2 einen Qualifikationsnachweis gemäß § 12 Abs. 1 Z 4 oder 5 oder Abs. 2a vor, hat das Österreichische Hebammengremium vor Aufnahme der vorübergehenden Dienstleistung zur Verhinderung einer schwerwiegenden Beeinträchtigung der Gesundheit der Dienstleistungsempfängerin auf Grund mangelnder Berufsqualifikation der Dienstleistungserbringerin/des Dienstleistungserbringers deren/dessen Qualifikation nachzuprüfen.
 (5) Das Österreichische Hebammengremium hat innerhalb eines Monats nach vollständiger Meldung gemäß Abs. 2 die Dienstleistungserbringerin/den Dienstleistungserbringer über die Entscheidung betreffend die Nachprüfung der Berufsqualifikation gemäß Abs. 4 und deren Ergebnis bzw. bei Verzögerung der Entscheidung über die Gründe für die Verzögerung sowie über den Zeitplan für die Entscheidung zu unterrichten. Die Entscheidung betreffend die Nachprüfung gemäß Abs. 4 hat spätestens innerhalb von zwei Monaten nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen.
 (6) Ergibt die Nachprüfung gemäß Abs. 4, dass ein wesentlicher Unterschied zwischen der Qualifikation der Dienstleistungserbringerin/des Dienstleistungserbringers und der für die Ausübung der entsprechenden Tätigkeiten nach diesem Bundesgesetz erforderlichen Qualifikation besteht, der die Gesundheit der Dienstleistungsempfängerin gefährden könnte, hat das Österreichische Hebammengremium der Dienstleistungserbringerin/dem Dienstleistungserbringer die Möglichkeit zu geben, innerhalb eines Monats ab Zustellung der Entscheidung im Rahmen einer Eignungsprüfung die fehlenden Kenntnisse und Fertigkeiten nachzuweisen. Kann die Dienstleistungserbringerin/der Dienstleistungserbringer die fehlenden Kenntnisse und Fertigkeiten im Rahmen der Eignungsprüfung nicht nachweisen, hat das Österreichische Hebammengremium dieser/diesem die vorübergehende Erbringung von Dienstleistungen als Hebamme mit Bescheid zu untersagen.
 (7) Die Erbringung der vorübergehenden Dienstleistung darf
@@ -331,8 +342,8 @@ nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen. § 6 Dien
 - 2. ansonsten nach vollständiger Meldung gemäß Abs. 2
 aufgenommen werden.
 (8) Die Dienstleistungserbringerinnen/Dienstleistungserbringer
-- 1. unterliegen bei Erbringung der Dienstleistung den für in Österreich zur Berufsausübung berechtigte Hebammen geltenden Berufspflichten und
-- 2. haben die Dienstleistung unter der Berufsbezeichnung gemäß § 1 zu erbringen.
+- 1. unterliegen bei Erbringung der Dienstleistung den für in Österreich zur Berufsausübung berechtigte Hebammen geltenden Berufspflichten, für Berufsangehörige mit partiellem Berufszugang gilt darüber hinaus § 12 Abs. 2b Z 2, und
+- 2. haben die Dienstleistung unter der Berufsbezeichnung gemäß § 1 bzw. § 12 Abs. 2b Z 1 zu erbringen.
 (9) Personen, die in Österreich den Hebammenberuf rechtmäßig ausüben, hat das Österreichische Hebammengremium zum Zweck der vorübergehenden Dienstleistungserbringung in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft auf Antrag eine Bescheinigung darüber auszustellen, dass
 - 1. die/der Betreffende den Hebammenberuf in Österreich rechtmäßig ausübt und
 - 2. ihr/ihm die Berechtigung zur Berufsausübung zum Zeitpunkt der Ausstellung der Bescheinigung nicht zurückgenommen ist.
@@ -484,7 +495,7 @@ mit den zuständigen Behörden der anderen EWR-Vertragsstaaten und der Schweizer
 (4) Die Daten gemäß Abs. 2 sind bis zum Ablauf von zehn Jahren nach der Streichung aus dem Hebammenregister aufzubewahren.
 
 ## § 42a
-<!-- {"label":"§ 42a","id":"NOR40099846","since":"2008-07-04","amended_by":"BGBl. I Nr. 102/2008"} -->
+<!-- {"label":"§ 42a","id":"NOR40243910","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
 
 **Eintragung in das Hebammenregister**
 § 42a. (1) Personen, die den Hebammenberuf in Österreich auszuüben beabsichtigen und die Erfordernisse gemäß § 10 Z 1 bis 4 erfüllen, haben sich vor Aufnahme ihrer beruflichen Tätigkeit beim Österreichischen Hebammengremium mittels eines vom Österreichischen Hebammengremium hiefür aufzulegenden Formblatts und unter eigenhändiger Unterschriftsleistung oder mittels elektronischer Signatur anzumelden und die erforderlichen Personal- und Ausbildungsnachweise vorzulegen.
@@ -497,7 +508,7 @@ vorzulegen, die zum Zeitpunkt der Anmeldung zur Eintragung nicht älter als drei
 (5) Die Nachweise gemäß Abs. 1, 3 und 4 sind, sofern sie nicht in deutscher Sprache ausgestellt sind, auch in beglaubigter Übersetzung vorzulegen.
 (6) Erfüllt die betreffende Person die Erfordernisse gemäß Abs. 1 und 2, so hat das Österreichische Hebammengremium sie in das Hebammenregister einzutragen. Die berufliche Tätigkeit darf erst nach Erhalt der Bestätigung über die Eintragung in das Hebammenregister aufgenommen werden.
 (7) Das Österreichische Hebammengremium hat jede Anmeldung ohne unnötigen Aufschub,
-- 1. in Fällen, in denen auf Grund der Richtlinie 2005/36/EG keine automatische Anerkennung vorgesehen ist (§ 12 Abs. 1 Z 4 und 5) spätestens innerhalb von vier Monaten,
+- 1. in Fällen, in denen auf Grund der Richtlinie 2005/36/EG keine automatische Anerkennung vorgesehen ist (§ 12 Abs. 1 Z 4 und 5 und Abs. 2a) spätestens innerhalb von vier Monaten,
 - 2. in allen anderen Fällen spätestens innerhalb von drei Monaten
 nach vollständiger Vorlage der Unterlagen zu erledigen.
 (8) Das Österreichische Hebammengremium hat den Landeshauptmann umgehend darüber zu informieren, wenn bei Hebammen die für die Berufsausübung erforderlichen Voraussetzungen gemäß § 10 nicht oder nicht mehr vorliegen.
@@ -677,13 +688,13 @@ Der Einhebungsmodus ist in der Beitragsordnung des Österreichischen Hebammengre
 § 54. (Anm.: tritt mit Ablauf des 31. Dezember 2001 außer Kraft)
 
 ## § 54a
-<!-- {"label":"§ 54a","id":"NOR40099851","since":"2008-07-04","amended_by":"BGBl. I Nr. 102/2008"} -->
+<!-- {"label":"§ 54a","id":"NOR40243911","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
 
-§ 54a. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 3 600 Euro zu bestrafen, wer
+§ 54a. (1) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe bis zu 3 600 Euro zu bestrafen, wer
 - 1. eine Tätigkeit als Hebamme ausübt, ohne hiezu nach diesem Bundesgesetz oder nach anderen gesetzlichen Vorschriften berechtigt zu sein, oder
 - 2. jemanden, der eine Tätigkeit als Hebamme ausübt, ohne nach diesem Bundesgesetz oder nach anderen gesetzlichen Vorschriften hiezu berechtigt zu sein, zu einer derartigen Tätigkeit heranzieht, oder
-- 3. eine Tätigkeit unter der in diesem Bundesgesetz festgelegten Berufsbezeichnung (§ 1) ausübt oder eine solche Berufsbezeichnung führt, ohne hiezu berechtigt zu sein, oder
-- 4. durch Handlungen oder Unterlassungen den im § 4 Abs. 1, § 5, § 6, § 7 Abs. 1, § 8 Abs. 1, § 9, § 10, § 17 Abs. 1, § 18, § 19 Abs. 2 und 4, § 20, § 21 Abs. 2 und 3, § 42a Abs. 1, § 42c Abs. 1 oder § 51 enthaltenen Anordnungen oder Verboten zuwiderhandelt, oder
+- 3. eine Tätigkeit unter der in diesem Bundesgesetz festgelegten Berufsbezeichnung (§ 1 Abs. 1 und 2 oder § 12 Abs. 2b Z 1) ausübt oder eine solche Berufsbezeichnung führt, ohne hiezu berechtigt zu sein, oder
+- 4. durch Handlungen oder Unterlassungen den im § 4 Abs. 1, § 5, § 6, § 7 Abs. 1, § 8 Abs. 1, § 9, § 10, § 12 Abs. 2b Z 2, § 17 Abs. 1, § 18, § 19 Abs. 2 und 4, § 20, § 21 Abs. 2 und 3, § 42a Abs. 1, § 42c Abs. 1 oder § 51 enthaltenen Anordnungen oder Verboten zuwiderhandelt, oder
 - 5. Anordnungen oder Verboten zuwiderhandelt, die in den auf Grund dieses Bundesgesetzes erlassenen Verordnungen enthalten sind.
 (2) Der Versuch ist strafbar.
 (3) Die Geldstrafen fließen dem Österreichischen Hebammengremium zu.
@@ -791,7 +802,7 @@ unter Einhaltung der DSGVO und des DSG zu übermitteln.
 (6) § 54a Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2002 tritt mit 1. Jänner 2003 in Kraft.
 
 ## § 62a
-<!-- {"label":"§ 62a","id":"NOR40204896","since":"2018-08-15","amended_by":"BGBl. I Nr. 59/2018"} -->
+<!-- {"label":"§ 62a","id":"NOR40243912","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
 
 § 62a. (1) Mit 1. Juni 2002 treten
 - 1. § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2002 sowie
@@ -818,6 +829,7 @@ in Kraft.
 - 1. das Inhaltsverzeichnis, § 42 Abs. 4, § 48 Abs. 6 und § 61d samt Überschrift in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, in Kraft und
 - 2. § 40 Abs. 4 außer Kraft.
 (12) Mit 1. Juli 2018 treten § 10 Z 1, § 22a Abs. 1, Abs. 2 Z 1, Abs. 3 Z 1 und Abs. 4 sowie § 41 Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 in Kraft.
+(13) § 1 Abs. 1, § 2 Abs. 2a, § 12 Abs. 2, Abs. 2a, Abs. 2b, Abs. 3 und Abs. 6 Z 2, § 16 Abs. 2 Z 1, § 21 Abs. 4 und Abs. 8, § 42a Abs. 7 Z 1 und § 54 Abs. 1 Einleitungssatz, Z 3 und Z 4 (Anm.: offensichtlich gemeint § 54a Abs. 1 Einleitungssatz, Z 3 und Z 4) in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40097202","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
