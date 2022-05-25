@@ -13,14 +13,14 @@ language_status: "official"
 # Gehaltskassengesetz 2002
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40179723","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
+<!-- {"label":"§ 1","id":"NOR40243896","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
 
 **1. Hauptstück**
 **Allgemeine Bestimmungen**
 **Wirkungskreis und Zweck**
 § 1. (1) Die Pharmazeutische Gehaltskasse für Österreich (Gehaltskasse) ist eine Körperschaft öffentlichen Rechtes und erstreckt ihren Wirkungskreis auf das gesamte Bundesgebiet. Sie hat ihren Sitz in Wien. Die Gehaltskasse ist berechtigt, das Wappen der Republik Österreich mit der Aufschrift „Pharmazeutische Gehaltskasse für Österreich“ zu führen.
 (2) Der Gehaltskasse obliegt nach Maßgabe dieses Bundesgesetzes
-- 1. die Bemessung und Auszahlung der Bezüge aller in öffentlichen Apotheken oder in Krankenhausapotheken auf Grund eines Dienstvertrages angestellten allgemein berufsberechtigten Apotheker und Aspiranten, von Personen, die als Ausgleichsmaßnahme gemäß § 3c Abs. 7 des Apothekengesetzes, RGBl. Nr. 5/1907, eine einjährige fachliche Ausbildung in einer öffentlichen Apotheke oder Krankenhausapotheke absolvieren, sowie von Apothekern, die gemäß § 3g Apothekengesetz vorübergehend und gelegentlich Dienstleistungen im Sinne der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen erbringen,
+- 1. die Bemessung und Auszahlung der Bezüge aller in öffentlichen Apotheken oder in Krankenhausapotheken auf Grund eines Dienstvertrages angestellten allgemein berufsberechtigten Apotheker und Aspiranten, von Personen, die als Ausgleichsmaßnahme gemäß § 3c Abs. 7 des Apothekengesetzes, RGBl. Nr. 5/1907, eine einjährige fachliche Ausbildung in einer öffentlichen Apotheke oder Krankenhausapotheke absolvieren, von Apothekern, die gemäß § 3g Apothekengesetz vorübergehend und gelegentlich Dienstleistungen im Sinne der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen erbringen, sowie von Personen, denen ein partieller Berufszugang gemäß § 3i Abs. 1 Apothekengesetz gewährt wurde,
 - 2. die Errichtung eines Reservefonds zur Sicherstellung der Besoldung,
 - 3. die Verrechnung ärztlicher Verschreibungen (Rezepte), auf Grund deren die öffentlichen Apotheken und die Krankenhausapotheken Arzneimittel für Rechnung der Sozialversicherungsträger und sonstiger juristischer Personen abzugeben haben, denen auf Grund gesetzlicher Vorschriften beim Arzneimittelbezug Nachlässe zu gewähren sind (begünstigte Bezieher),
 - 4. die unentgeltliche, gemeinnützige Stellenvermittlung für Mitglieder und Berufsanwärter sowie
@@ -41,10 +41,10 @@ language_status: "official"
 § 3. Soweit personenbezogene Bezeichnungen in diesem Bundesgesetz nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40179725","since":"2016-01-18","amended_by":"BGBl. I Nr. 9/2016"} -->
+<!-- {"label":"§ 3a","id":"NOR40243897","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
 
 § 3a. (1) Soweit dieses Bundesgesetz von Aspiranten spricht, sind damit auch Personen, die als Ausgleichsmaßnahme gemäß § 3c Abs. 7 des Apothekengesetzes eine einjährige fachliche Ausbildung in einer öffentlichen Apotheke oder Krankenhausapotheke wählen, gemeint.
-(2) Apotheker im Sinn dieses Bundesgesetzes sind auch Apotheker, die gemäß § 3g Apothekengesetz vorübergehend und gelegentlich Dienstleistungen im Sinne der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen erbringen.
+(2) Apotheker im Sinn dieses Bundesgesetzes sind auch Apotheker, die gemäß § 3g Apothekengesetz vorübergehend und gelegentlich Dienstleistungen im Sinne der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen erbringen sowie Personen, denen ein partieller Berufszugang gemäß § 3i Abs. 1 Apothekengesetz gewährt wurde.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40026018","since":"2002-01-01"} -->
@@ -784,13 +784,14 @@ der Gehaltskassenumlage für einen Apotheker im Volldienst.
 § 75. Die im Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes bestehenden Organe der Gehaltskasse bleiben bis zum Ablauf der Funktionsperiode der Delegiertenversammlung der Österreichischen Apothekerkammer, die bei Wirksamkeitsbeginn dieses Bundesgesetzes tätig ist, in ihrem Amt.
 
 ## § 75a
-<!-- {"label":"§ 75a","id":"NOR40235293","since":"2021-07-08","amended_by":"BGBl. I Nr. 128/2021"} -->
+<!-- {"label":"§ 75a","id":"NOR40243898","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
 
 § 75a. (1) § 19 Abs. 2 Z 5 und 6 sowie § 19 Abs. 3 in der Fassung des Bundesgesetzes, BGBl. I Nr. 5/2004 treten mit 1. Juni 2002 in Kraft.
 (2) § 44 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2013 tritt mit 1. Jänner 2014 in Kraft.
 (3) § 1 Abs. 2 Z 1 und 3, § 2 Abs. 2, § 3a Abs. 1 und 2, § 5 Abs. 2, § 6 Abs. 2 Z 1 und 2, § 6 Abs. 3 Z 1, § 8 Abs. 5, § 11 Abs. 1, 3 und 4, § 12 Abs. 1, § 13 Abs. 1, § 14 Abs. 4, § 19 Abs. 2 Z 5 und 6, § 43 Abs. 1 und 2 sowie § 74 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2016 treten mit 18. Jänner 2016 in Kraft.
 (4) § 5 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, tritt mit 25. Mai 2018 in Kraft.
 (5) § 19 Abs. 2 Z 3a, § 21 Abs. 1 Z 1, § 48 Abs. 1, § 53 Abs. 1 sowie § 71 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(6) § 1 Abs. 2 Z 1 und § 3a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR40026090","since":"2002-01-01"} -->
