@@ -29,10 +29,11 @@ language_status: "official"
 (2) Für den räumlichen Bereich eines jeden Bundeslandes sind „Landeszahnärztekammern“ nach Maßgabe der §§ 34 ff einzurichten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40071835","since":"2006-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40243945","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
 
 **Begriffsbestimmungen**
 § 3. (1) Soweit nicht in einzelnen Vorschriften dieses Bundesgesetzes anderes bestimmt ist, beziehen sich die Bezeichnungen „Zahnarzt“/„Zahnärztin“ und „zahnärztlich“ in diesem Bundesgesetz auch auf Dentisten/Dentistinnen.
+(1a) Unter die Bezeichnung „Angehörige des zahnärztlichen Berufs“ im Sinne dieses Bundesgesetzes fallen, sofern nicht anderes bestimmt ist, Zahnärzte/Zahnärztinnen, Fachärzte/Fachärztinnen für Zahn-, Mund- und Kieferheilkunde und Berufsangehörige, denen ein partieller Berufszugang gemäß § 9 Abs. 1a Zahnärztegesetz, BGBl. I Nr. 126/2005, gewährt wurde.
 (2) Im Sinne dieses Bundesgesetzes sind:
 - 1. Organe: die Vertretungskörper der Österreichischen Zahnärztekammer gemäß §§ 22 ff und der Landeszahnärztekammern gemäß §§ 36 ff;
 - 2. Delegierte: die nach den Bestimmungen dieses Bundesgesetzes gewählten Mitglieder der Landesausschüsse gemäß § 37;
@@ -120,14 +121,14 @@ für ein Kammermitglied zu verständigen.
 (4) Hinsichtlich der Verarbeitung personenbezogener Daten gemäß Abs. 1 bis 3 sind die Rechte und Pflichten gemäß Art. 13, 14, 18 und 21 DSGVO ausgeschlossen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40215305","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2019"} -->
+<!-- {"label":"§ 10","id":"NOR40243946","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
 
 **2. Abschnitt**
 **Kammermitgliedschaft**
 **Kammermitglieder**
 § 10. (1) Mitglied der Österreichischen Zahnärztekammer ist jeder/jede Angehörige des zahnärztlichen Berufs oder Dentistenberufs, der/die
-- 1. in die von der Österreichischen Zahnärztekammer geführte Zahnärzteliste eingetragen ist,
-- 2. den zahnärztlichen Beruf oder Dentistenberuf ausübt und
+- 1. in die von der Österreichischen Zahnärztekammer geführte Zahnärzteliste eingetragen ist und
+(Anm.: Z 2 aufgehoben durch Art. 8 Z 2, BGBl. I Nr. 65/2022)
 - 3. seinen/ihren Berufssitz, Dienstort oder bei Tätigkeit als Wohnsitzzahnarzt/Wohnsitzzahnärztin seinen/ihren Wohnsitz im Bundesgebiet hat.
 (2) Personen, die eine Alters- oder ständige Invaliditätsversorgung aus dem Wohlfahrtsfonds einer Ärztekammer beziehen, sind nur dann Mitglieder der Österreichischen Zahnärztekammer, wenn sie auf Grund regelmäßiger zahnärztlicher Tätigkeiten fortlaufend Kammerbeiträge sowie Beiträge zum Wohlfahrtsfonds der Ärztekammer entrichten.
 (3) Die Zuordnung jedes Kammermitglieds zu einer Landeszahnärztekammer richtet sich
@@ -1409,7 +1410,7 @@ sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzusch
 § 125. Für Disziplinarvergehen von Angehörigen des zahnärztlichen Berufs, hinsichtlich derer mit Ablauf des 31. Dezember 2005 keine Verfolgungshandlung gesetzt oder kein Einleitungsbeschluss gefasst wurde, wird der Fortlauf der Verjährungsfrist gemäß § 56 Abs. 1 vom 1. Jänner 2006 bis zur Konstituierung der Disziplinarorgane erster Instanz nach den Bestimmungen dieses Bundesgesetzes, spätestens bis 30. Juni 2006, gehemmt.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40204935","since":"2018-08-15","amended_by":"BGBl. I Nr. 59/2018"} -->
+<!-- {"label":"§ 126","id":"NOR40243947","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
 
 **2. Abschnitt**
 **Schlussbestimmungen**
@@ -1430,6 +1431,7 @@ sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzusch
 (10) Mit 18. Jänner 2016 treten § 7 Abs. 4 und § 20 Abs. 4 Z 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2016 in Kraft.
 (11) Das Inhaltsverzeichnis, die Überschrift zu § 6, § 6 Abs. 1, 3 und 4, § 7 Abs. 6, § 9 Abs. 4, § 38 Abs. 8, § 50 Abs. 5a, § 53 Abs. 4, § 54 Abs. 6 und § 69 Abs. 7 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
 (12) Mit 1. Juli 2018 tritt § 9 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 in Kraft.
+(13) § 3 Abs. 1a und § 10 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2022 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig tritt § 10 Abs. 1 Z 2 außer Kraft.
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR40097463","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
