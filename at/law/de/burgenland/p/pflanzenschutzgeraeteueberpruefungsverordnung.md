@@ -13,17 +13,17 @@ language_status: "official"
 # Burgenländische Pflanzenschutzgeräteüberprüfungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40017713","since":"2016-03-12"} -->
+<!-- {"label":"§ 1","id":"LBG40024670","since":"2022-05-25","amended_by":"LGBl. Nr. 33/2022"} -->
 
 **§ 1**
 **Zielsetzung, Geltungsbereich**
 (1) Zum Schutz des Lebens und der Gesundheit der Menschen sowie der Umwelt enthält diese Verordnung Vorschriften für wiederkehrende Überprüfungen von Pflanzenschutzgeräten. Durch diese Überprüfung soll die Funktionstüchtigkeit der Geräte gewährleistet und eine Gefährdung der Menschen und der Umwelt ausgeschlossen werden.
 (2) Diese Verordnung gilt nicht für Pflanzenschutzgeräte, die ausschließlich
-- 1. im Rahmen des Forstschutzes nach dem Forstgesetz 1975, BGBl. Nr. 440/1975, in der Fassung des Gesetzes BGBl. I Nr. 189/2013, verwendet werden oder
+- 1. im Rahmen des Forstschutzes nach dem Forstgesetz 1975, BGBl. Nr. 440/1975, in der Fassung des Gesetzes BGBl. I Nr. 56/2016, verwendet werden oder
 - 2. Verkehrsanlagen frei von Bewuchs halten sollen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40017714","since":"2016-03-12"} -->
+<!-- {"label":"§ 2","id":"LBG40024671","since":"2022-05-25","amended_by":"LGBl. Nr. 33/2022"} -->
 
 **§ 2**
 **Überprüfungspflichtige Pflanzenschutzgeräte**
@@ -36,10 +36,12 @@ language_status: "official"
 - 3. Tunnelsprühgeräte (zB Weinbau),
 - 4. stationäre oder teilstationäre Pflanzenschutzgeräte oder -anlagen (zB Pflanzenschutzgeräte und -anlagen in Gewächshäusern oder Beregnungsanlagen, die auch für Pflanzenschutzzwecke verwendet werden),
 - 5. Sonderausstattungen oder Zusatzeinrichtungen (zB Pistolenspritzen, Schlauchspritzvorrichtungen und -anlagen, Karrenspritzen, Nebelgeräte, Gießwägen mit Spritzeinrichtungen, Unterstockspritzgeräte und -vorrichtungen, Entlaubungsvorrichtungen, Spritz- und Sprühgeräte an Sägeräte, Mulchgeräte und Mähwerke mit Düsenaufsatz zur Herbizidausbringung), sofern ein gezielter Druckaufbau im System für einen ordnungsgemäßen Betrieb (gemäß Betriebsanleitung) erfolgt (zB durch motorbetriebene Pumpe),
-- 6. Spritz- und Sprühgestänge an Schienenfahrzeugen (zB Eisenbahnzüge, Spritzzüge), die auch für Pflanzenschutzzwecke verwendet werden.
+- 6. Spritz- und Sprühgestänge an Schienenfahrzeugen (zB Eisenbahnzüge, Spritzzüge), die auch für Pflanzenschutzzwecke verwendet werden,
+- 7. Granulatstreugeräte,
+- 8. Beizgeräte.
 (3) Folgende Pflanzenschutzgeräte sind von der Überprüfung ausgenommen:
 - 1. handgehaltene sowie schulter- und rückentragbare Pflanzenschutzgeräte (Sprühflaschen, Druckspeicherspritzen, Streichgeräte oder Spritzgeräte mit Rotationszerstäuber, handbetätigte Rückenspritzgeräte oder motorbetriebene Rückenspritz- oder -sprühgeräte), sowie
-- 2. Geräte und Vorrichtungen zur ausschließlichen Ausbringung von Nützlingen im Sinne des § 12 der Pflanzenschutzmittelverordnung 2011, BGBl. II Nr. 233/2011, in der Fassung der Verordnung BGBl. II Nr. 198/2013.
+- 2. Geräte und Vorrichtungen zur ausschließlichen Ausbringung von Nützlingen im Sinne des § 12 der Pflanzenschutzmittelverordnung 2011, BGBl. II Nr. 233/2011, in der Fassung der Verordnung BGBl. II Nr. 212/2015.
 (4) Die beruflichen Verwenderinnen und Verwender haben regelmäßig Kalibrierungen und technische Überprüfungen der Pflanzenschutzgeräte durchzuführen.
 (5) Bei Geräten nach Abs. 3 ist sicherzustellen, dass sie regelmäßig gewartet und insbesondere die Zubehörteile regelmäßig gewechselt werden.
 
@@ -96,11 +98,11 @@ language_status: "official"
 Gültige Bescheinigungen (Prüfplaketten, Prüfberichte) anderer österreichischer Bundesländer oder nach bundesrechtlichen Vorschriften sowie gültige Bescheinigungen eines anderen EU-Mitgliedstaates, eines EWR-Vertragsstaates, der Schweizerischen Eidgenossenschaft oder der Türkei gemäß Art. 8 der Richtlinie 2009/128/EG sind jenen nach dieser Verordnung gleichwertig. Für Bescheinigungen in nicht deutscher Sprache ist eine beglaubigte Übersetzung vorzulegen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40017719","since":"2016-03-12"} -->
+<!-- {"label":"§ 7","id":"LBG40024672","since":"2022-05-25","amended_by":"LGBl. Nr. 33/2022"} -->
 
 **§ 7**
 **Autorisierung von Werkstätten**
-(1) Die Landesregierung hat Werkstätten über deren Antrag zu autorisieren, die die in den §§ 4 und 5 angeführten Überprüfungen durchführen, sofern die Werkstätten über die erforderliche technische Ausstattung und das zur Durchführung der Überprüfung gemäß der Prüfanleitung in § 4 Abs. 1 geschulte Personal verfügen und die Anforderungen gemäß § 11 des Burgenländischen Pflanzenschutzmittelgesetzes 2012, LGBl. Nr. 46/2012, in der Fassung des Gesetzes LGBl. Nr. 45/2014, sinngemäß erfüllt werden.
+(1) Die Landesregierung hat Werkstätten über deren Antrag zu autorisieren, die die in den §§ 4 und 5 angeführten Überprüfungen durchführen, sofern die Werkstätten über die erforderliche technische Ausstattung und das zur Durchführung der Überprüfung gemäß der Prüfanleitung in § 4 Abs. 1 geschulte Personal verfügen und die Anforderungen gemäß § 11 des Burgenländischen Pflanzenschutzmittelgesetzes 2012, LGBl. Nr. 46/2012, in der Fassung des Gesetzes LGBl. Nr. 31/2021, sinngemäß erfüllt werden.
 (2) Der Antrag hat insbesondere zu enthalten, für welche Pflanzenschutzgeräte die Autorisierung beantragt wird, welches Personal mit der Überprüfung betraut ist, sowie an welchen Standorten die Überprüfung durchgeführt werden soll.
 (3) Die Autorisierungen können auch auf die Überprüfung bestimmter Pflanzenschutzgeräte eingeschränkt werden. Wenn es erforderlich ist, hat die Autorisierung unter Vorschreibung von Bedingungen oder Auflagen zu erfolgen.
 (4) Autorisierte Werkstätten sind regelmäßig, zumindest jedoch innerhalb eines Zeitraumes von fünf Jahren, einmal zu überprüfen.
@@ -126,15 +128,22 @@ Gültige Bescheinigungen (Prüfplaketten, Prüfberichte) anderer österreichisch
 Durch diese Verordnung wird die Richtlinie 2009/128/EG über einen Aktionsrahmen der Gemeinschaft für die nachhaltige Verwendung von Pestiziden, ABl. Nr. L 309 vom 24.11.2009 S. 71, in der Fassung der Berichtigung ABl. Nr. L 161 vom 29.06.2010 S. 11, umgesetzt.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40017722","since":"2016-03-12"} -->
+<!-- {"label":"§ 10","id":"LBG40024673","since":"2022-05-25","amended_by":"LGBl. Nr. 33/2022"} -->
 
 **§ 10**
 **Informationsverfahren**
-Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/EU über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, der Kommission notifiziert (Notifikationsnummer 2015/0533/A).
+(1) Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/EU über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, der Kommission notifiziert (Notifikationsnummer 2015/0533/A).
+(2) Die Verordnung in der Fassung LGBl. Nr. 33/2022 wurde als technische Vorschrift nach der Richtlinie 2015/1535/EU über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, notifiziert (Notifikationsnummer 2022/0015/A).
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40017723","since":"2016-03-12"} -->
+<!-- {"label":"§ 11","id":"LBG40024674","since":"2022-05-25","amended_by":"LGBl. Nr. 33/2022"} -->
 
 **§ 11**
 **Inkrafttreten**
-Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(2) § 1 Abs. 2, § 2 Abs. 2 und 3, § 7 Abs. 1, § 10 und die Anlage 1 in der Fassung der Verordnung LGBl. Nr. 33/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"LBG40024675","since":"2022-05-25","amended_by":"LGBl. Nr. 33/2022"} -->
+
+**Anlage 1**
