@@ -96,7 +96,7 @@ Dies gilt auch für die im § 3 Abs. 3 genannten Tierärzte.
 nach Maßgabe der für die Beschäftigung ausländischer Arbeitnehmer geltenden Rechtsvorschriften ausüben.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40237527","since":"2021-06-01"} -->
+<!-- {"label":"§ 6","id":"NOR40243913","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
 
 **Erfordernisse für die Eintragung in die Tierärzteliste**
 § 6. (1) Allgemeine Erfordernisse im Sinne des § 5 Abs. 2 sind:
@@ -107,6 +107,13 @@ nach Maßgabe der für die Beschäftigung ausländischer Arbeitnehmer geltenden 
 - 1. ein an der Veterinärmedizinischen Universität Wien abgeschlossenes Diplomstudium der Studienrichtung Veterinärmedizin oder ein an der Veterinärmedizinischen Universität Wien als Diplomstudium der Studienrichtung Veterinärmedizin nostrifizierter ausländischer Studienabschluss oder ein gemäß der Richtlinie 2005/36/EG gleichwertiger Ausbildungsnachweis, der gegebenenfalls mit den dort vorgesehenen Bescheinigungen versehen ist,
 - 2. der Nachweis der Vertrauenswürdigkeit im Hinblick auf die Berufsausübung durch Vorlage einer Strafregisterbescheinigung oder gegebenenfalls eines vergleichbaren Nachweises des Heimat- oder Herkunftsstaates sowie einer Bescheinigung der zuständigen Behörde des Heimat- oder Herkunftsstaates, dass der Person die Ausübung des tierärztlichen Berufes weder vorübergehend noch endgültig untersagt wurde.
 (3) Bei Staatsangehörigen der Vertragsparteien des EWR-Abkommens und der Schweizerischen Eidgenossenschaft entfällt das Erfordernis gemäß Abs. 2 Z 1, wenn ein Ausbildungsnachweis vorgelegt wird, der den in Anhang V Punkt 5.4.2 der Richtlinie 2005/36/EG aufgeführten Ausbildungsnachweisen nicht entspricht, sofern die Voraussetzungen des Anhangs und die dort jeweils geforderten Bescheinigungen beigebracht werden.
+(3a) Personen, die in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft einen Qualifikationsnachweis in einem Teilgebiet des tierärztlichen Berufs erworben haben, ist auf entsprechenden Antrag im Einzelfall in eingeschränktem Umfang Zugang zu einer Berufstätigkeit als Tierärztin oder Tierarzt (partieller Berufszugang) zu gewähren, wenn sämtliche der folgenden Bedingungen erfüllt sind:
+- 1. der/die Berufsangehörige ist im Herkunftsmitgliedstaat ohne Einschränkung zur Ausübung der beruflichen Tätigkeit in dem betreffenden Teilgebiet des tierärztlichen Berufs qualifiziert und berechtigt;
+- 2. der/die Berufsangehörige verfügt nicht über eine Berufsqualifikation, die einer automatischen Anerkennung gemäß Abs. 2 Z 1 oder Abs. 3 unterliegt;
+- 3. es besteht keine Möglichkeit der Anerkennung in einem der Berufsqualifikation des/der Berufsangehörigen vergleichbaren reglementierten Beruf in Österreich;
+- 4. die Unterschiede zwischen der rechtmäßig ausgeübten Berufstätigkeit im Herkunftsmitgliedstaat und dem tierärztlichen Beruf nach diesem Bundesgesetz sind so groß, dass die Anwendung von Ausgleichsmaßnahmen der Anforderung an die Berufsangehörige oder den Berufsangehörigen gleichkäme, das vollständige Ausbildungsprogramm in Österreich zu durchlaufen, um Zugang zum gesamten tierärztlichen Beruf in Österreich zu erlangen;
+- 5. die von der erworbenen Qualifikation umfassten Tätigkeiten lassen sich objektiv von anderen vom tierärztlichen Beruf erfassten Tätigkeiten trennen;
+- 6. dem partiellen Berufszugang stehen keine zwingenden Gründe des Allgemeininteresses entgegen.
 (4) In den Bescheinigungen gemäß Abs. 2 Z 2 darf keine Verurteilung enthalten sein, die eine verlässliche Berufsausübung nicht erwarten lässt. Die Bescheinigungen dürfen im Zeitpunkt der Antragstellung bei der Kammer nicht älter als drei Monate sein.
 (5) Erforderliche Regelungen über den Nachweis ausreichender Kenntnisse der deutschen Sprache gemäß Abs. 1 Z 3 und über die Anerkennung von Ausbildungen oder Zertifikaten sind von der Kammer durch Verordnung im übertragenen Wirkungsbereich (§ 13 Abs. 1 TÄKamG) festzulegen. Sofern notwendig, kann mit dieser Verordnung auch die Organisation und Durchführung der Überprüfung, einschließlich eines für die Durchführung einer allenfalls erforderlichen Prüfung zu entrichtenden Prüfungsentgeltes festgelegt werden.
 
@@ -129,7 +136,7 @@ nach Maßgabe der für die Beschäftigung ausländischer Arbeitnehmer geltenden 
 (6) Die Kammer kann bei berechtigten Zweifeln von den zuständigen Behörden des Niederlassungsmitgliedstaats vorrangig im Wege des Behördenkooperationssystems IMI (Internal Market Information System) der Europäischen Kommission alle Informationen über die Rechtmäßigkeit der Niederlassung gemäß Art. 4 Z 8 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S 1 (im Folgenden: DSGVO) anfordern sowie Informationen darüber, dass keine berufsbezogenen disziplinar- oder strafrechtlichen Sanktionen vorliegen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40237529","since":"2021-06-01"} -->
+<!-- {"label":"§ 8","id":"NOR40243914","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
 
 **Tierärzteliste**
 § 8. (1) Die Kammer hat im übertragenen Wirkungsbereich eine Liste der Tierärztinnen und Tierärzte, die die Erfordernisse für eine Berufsausübung in Österreich erfüllen (Tierärzteliste), zu führen, wobei jeder eingetragenen Person eine unverwechselbare Nummer (Tierärztenummer) zuzuweisen ist.
@@ -142,6 +149,7 @@ nach Maßgabe der für die Beschäftigung ausländischer Arbeitnehmer geltenden 
 - 6. Hauptwohnsitz;
 - 7. Zustelladresse;
 - 8. bei aktiven Tierärztinnen und Tierärzten Berufssitz(e) oder Dienstort(e) sowie bei Personen, die den Beruf gemäß § 7 Abs. 1 ausüben, den Hinweis auf die grenzüberschreitende Tätigkeit;
+- 8a. Hinweis auf eine Berufstätigkeit mit partiellem Berufszugang (§ 6 Abs. 3a);
 - 9. eine vorhandene Ordinationstelefonnummer;
 - 10. Beginn und Ende der tierärztlichen Tätigkeit;
 - 11. Amtstitel, verliehene Titel und ausländische Titel samt Nachweis der Berechtigung zu deren Führung;
@@ -163,18 +171,18 @@ in die Tierärzteliste eintragen lassen. Diese Daten dürfen bei Auskünften aus
 (7) Die Bundesministerin oder der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat durch Verordnung nähere Bestimmungen über die Einrichtung und Führung der Tierärzteliste zu treffen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40237530","since":"2021-06-01"} -->
+<!-- {"label":"§ 9","id":"NOR40243915","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
 
 **Eintragung in die Tierärzteliste**
 § 9. (1) Die Eintragung in die Tierärzteliste ist bei der Kammer unter Vorlage der erforderlichen Personal- und Ausbildungsnachweise zu beantragen. Wenn möglich, ist auch der in Aussicht genommene Berufssitz oder Dienstort bereits bei Antragstellung anzugeben.
 (2) Werden die Erfordernisse gemäß § 5 Abs. 2 erfüllt, so ist die Person von der Kammer als Tierärztin oder Tierarzt in die Tierärzteliste einzutragen. Gleichzeitig ist, außer bei Personen, die den Beruf in Österreich gemäß § 7 Abs. 1 ausüben, ein mit einem Lichtbild versehener Tierärzteausweis auszustellen.
 (3) Liegen die gesetzlichen Voraussetzungen gemäß § 5 Abs. 2 nicht vor, so hat die Kammer die Eintragung mit Bescheid zu versagen. Gegen den Bescheid kann Beschwerde beim Bundesverwaltungsgericht erhoben werden.
-(4) Ein Antrag auf Eintragung in die Tierärzteliste ist von der Kammer längstens binnen drei Wochen zu erledigen.
+(4) Ein Antrag auf Eintragung in die Tierärzteliste ist von der Kammer längstens binnen drei Wochen zu erledigen. Abweichend davon ist über einen Antrag auf Gewährung eines partiellen Zugangs zu einer tierärztlichen Tätigkeit gemäß § 6 Abs. 3a längstens binnen vier Monaten zu entscheiden.
 (5) Die tierärztliche Tätigkeit darf erst nach Erhalt des Tierärzteausweises, im Falle des § 7 Abs. 2 nach Erhalt einer Bestätigung, dass die Meldung gemäß § 7 Abs. 4 bei der Kammer eingelangt ist, aufgenommen werden.
 (6) Freiberuflich selbständige Tierärztinnen und Tierärzte haben ihre Niederlassung bei der nach dem Berufssitz zuständigen Bezirksverwaltungsbehörde binnen zwei Wochen nach Erhalt des Tierärzteausweises zu melden.
 (7) Die Kammer hat ordentlichen Mitgliedern (§ 9 TÄKamG) der Kammer auf deren Antrag eine Bescheinigung darüber auszustellen, dass sie
 - 1. den tierärztlichen Beruf im Geltungsbereich dieses Bundesgesetzes rechtmäßig ausüben und
-- 2. zur selbständigen Ausübung des tierärztlichen Berufes aufgrund einer anerkannten Berufsqualifikation (§ 6 Abs. 2) berechtigt sind und
+- 2. zur selbständigen Ausübung des tierärztlichen Berufes aufgrund einer anerkannten Berufsqualifikation (§ 6 Abs. 2 oder 3) oder der Gewährung eines partiellen Berufszugangs (§ 6 Abs. 3a) berechtigt sind und
 - 3. ihnen die Ausübung des tierärztlichen Berufes weder vorübergehend noch endgültig untersagt wurde und keine Vorstrafen vorliegen.
 (8) Die Bescheinigung nach Abs. 7 ist zwölf Monate lang gültig. Gültige Bescheinigungen, bei denen die Voraussetzungen für deren Ausstellung nicht mehr vorliegen, sind nach den Bestimmungen des § 12 abzugeben oder einzuziehen.
 (9) Bei Staatsangehörigen von Vertragsstaaten des EWR-Abkommens oder der Schweizerischen Eidgenossenschaft kann der Antrag gemäß Abs. 1 auch in elektronischer Form über den einheitlichen Ansprechpartner (Art. 57a Richtlinie 2005/36/EG) eingebracht werden. Nur im Fall begründeter Zweifel und soweit unbedingt geboten, können durch die Kammer zusätzlich beglaubigte Kopien der Nachweise verlangt werden. § 6 Dienstleistungsgesetz, BGBl. I Nr. 100/2011, – DLG, (Verfahren über den einheitlichen Ansprechpartner) ist entsprechend anzuwenden.
@@ -213,10 +221,11 @@ Wird der Ausweis nicht abgeliefert, so hat die nach dem letzten Berufssitz oder 
 (2) Wird die Befugnis zur Berufsausübung wiedererlangt (§ 11 Abs. 3 und 4), so ist der Tierärztin oder dem Tierarzt der Ausweis unverzüglich von Amts wegen wieder zu übersenden oder – wenn dies beantragt wird – auszuhändigen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40237534","since":"2021-06-01"} -->
+<!-- {"label":"§ 13","id":"NOR40243916","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
 
 **Führung der Berufsbezeichnung**
 § 13. (1) Die Berufsbezeichnung „Tierärztin“ oder „Tierarzt“ darf nur von in der Tierärzteliste eingetragenen Personen geführt werden, deren Berechtigung nicht gemäß § 11 Abs. 1 Z 2 auf Grund eines Disziplinarerkenntnisses ruht.
+(1a) Personen mit partiellem Berufszugang (§ 6 Abs. 3a) haben den tierärztlichen Beruf unter der Berufsbezeichnung ihres Herkunftsmitgliedstaats mit einem Hinweis auf den partiellen Berufszugang sowie erforderlichenfalls zusätzlich unter der im Anerkennungsbescheid festgelegten deutschsprachigen Bezeichnung auszuüben.
 (2) Jede Bezeichnung oder Titelführung, die geeignet ist, die Befugnis zur Ausübung des tierärztlichen Berufes oder einzelner Zweige dieses Berufes vorzutäuschen, ist verboten.
 (3) Der Bezeichnung „Tierärztin“ oder „Tierarzt“ dürfen neben den amtlichen oder vom Bundespräsidenten verliehenen Titeln sowie neben den akademischen Graden und Würden nur solche Zusätze beigefügt werden, die auf rechtmäßig erworbene Zusatzausbildungen oder die gegenwärtige Verwendung hinweisen. Die Führung ausländischer Titel und Würden ist nach den hiefür geltenden Vorschriften gestattet.
 (4) Die Bestimmungen des Abs. 1 gelten nicht für
@@ -383,12 +392,13 @@ Die Hausapotheke dient ausschließlich dem Bedarf der jeweils geführten Ordinat
 (3) Nähere Bestimmungen über Inhalt und Umfang der Prüfung sind durch Verordnung im übertragenen Wirkungsbereich (§ 13 Abs. 1 TÄKamG) von der Delegiertenversammlung festzulegen. Eine Prüfungsgebühr ist von der Delegiertenversammlung der Kammer kostendeckend festzusetzen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40237548","since":"2021-06-01"} -->
+<!-- {"label":"§ 27","id":"NOR40243917","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
 
 **4. Abschnitt**
 **Berufspflichten**
 **Allgemeine Berufspflichten**
 § 27. (1) Tierärztinnen und Tierärzte sind in Ausübung ihres Berufes frei. Der tierärztliche Beruf ist fachlich eigenverantwortlich (§ 15) auszuüben, unabhängig davon, ob die Berufsausübung freiberuflich selbständig oder im Rahmen eines Dienstverhältnisses erfolgt.
+(1a) Personen mit partiellem Berufszugang (§ 6 Abs. 3a) haben ihre Berufstätigkeit auf diejenigen tierärztlichen Tätigkeiten zu beschränken, für die sie auf Grund ihrer Ausbildung im Herkunftsmitgliedstaat befähigt und im Herkunftsmitgliedstaat berufsberechtigt sind. Sie haben betroffene Tierhalterinnen und Tierhalter (Dienstleistungsempfänger) sowie im Falle der angestellten Tätigkeit Dienstgeberinnen und Dienstgeber eindeutig über den eingeschränkten Umfang ihrer beruflichen Tätigkeiten zu informieren.
 (2) Bei der beruflichen Tätigkeit sind die Berufspflichten einzuhalten und insbesondere auf die Sicherung der menschlichen Gesundheit und das Wohl der anvertrauten Tiere zu achten. In jedem Fall ist der Beruf gewissenhaft auszuüben und ist hiebei nach den Erkenntnissen der Veterinärmedizin und nach den geltenden Rechtsvorschriften zu handeln.
 (3) Bei der tierärztlichen Berufsausübung besteht die Verpflichtung sich beruflich fortzubilden und sich mit dem letzten Stand der Veterinärmedizin vertraut zu machen. Bei der Anwendung neuer Methoden oder Verfahren ist der Stand der Technik sowie der Wissenschaft und Forschung zu beachten.
 
@@ -518,15 +528,16 @@ Die Hausapotheke dient ausschließlich dem Bedarf der jeweils geführten Ordinat
 (2) Die Prüfungswerberin oder der Prüfungswerber hat vor der Anmeldung eine Anmeldungsgebühr und vor der Prüfung eine Prüfungsgebühr zu entrichten. Diese Gebühren sind der Delegiertenversammlung der Kammer kostendeckend festzulegen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40237562","since":"2021-06-01"} -->
+<!-- {"label":"§ 41","id":"NOR40243918","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
 
 **6. Abschnitt**
 **Strafbestimmungen**
 § 41. (1) Eine Verwaltungsübertretung begeht und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 5 000 Euro zu bestrafen, wer
 - 1. eine der im § 4 Abs. 1 umschriebenen Tätigkeiten ausübt, ohne hiezu nach diesem Bundesgesetz oder nach einer anderen gesetzlichen Vorschrift berechtigt zu sein;
 - 2. den tierärztlichen Beruf in Österreich ausübt, ohne einen Berufssitz oder Dienstort im Inland zu haben oder rechtmäßig eine grenzüberschreitende Dienstleistung zu erbringen;
+- 2a. nicht gemäß § 27 Abs. 1a informiert;
 - 3. bei Erbringung einer grenzüberschreitenden tierärztlichen Dienstleistung gegen § 7 Abs. 2, 4 oder 5 verstößt;
-- 4. ohne nach den Bestimmungen dieses Bundesgesetzes dazu berechtigt zu sein, die Berufsbezeichnung „Tierärztin“ oder „Tierarzt“ führt;
+- 4. ohne nach den Bestimmungen dieses Bundesgesetzes dazu berechtigt zu sein, die Berufsbezeichnung gemäß § 13 Abs. 1 oder Abs. 1a führt;
 - 5. gegen § 13 Abs. 2 verstößt;
 - 6. eine Ordination oder eine private Tierklinik betreibt, ohne nach diesem Bundesgesetz dazu berechtigt zu sein;
 - 7. entgegen den Bestimmungen des § 16 Abs. 1 eine Ordination oder eine private Tierklinik führt oder dem Auftrag der Bezirksverwaltungsbehörde nach § 16 Abs. 4 innerhalb der ihm gesetzten Frist nicht nachkommt;
@@ -534,7 +545,7 @@ Die Hausapotheke dient ausschließlich dem Bedarf der jeweils geführten Ordinat
 - 9. die Bezeichnung „tierärztlicher Notdienst“ oder „tierärztlicher Bereitschaftsdienst“ verwendet, ohne die Voraussetzungen nach § 20 Abs. 1 oder die Meldepflichten nach § 20 Abs. 2 zu erfüllen;
 - 10. eine tierärztliche Hausapotheke betreibt, ohne die nach diesem Bundesgesetz erforderlichen Voraussetzungen zu erfüllen, oder eine tierärztliche Hausapotheke ohne die nach diesem Bundesgesetz erforderlichen Zusatzqualifikationen führt;
 - 11. bei Behandlung von Tieren den Stand der Veterinärmedizin außer Acht lässt und dadurch die menschliche Gesundheit oder das Tierwohl gefährdet;
-- 12. entgegen § 28 Abs. 4 die Leistung der Ersten Hilfe bei einem Tier verweigert;
+- 12. entgegen § 28 Abs. 5 die Leistung der Ersten Hilfe bei einem Tier verweigert;
 - 13. Zeugnisse oder Gutachten entgegen den Vorschriften des § 30 Abs. 1 ausstellt;
 - 14. Aufzeichnungspflichten nach diesem Bundesgesetz nicht erfüllt.
 (2) Gegen juristische Personen (Tierärztegesellschaften) kann eine Geldstrafe bis zu 10 000 Euro verhängt werden, wenn Personen, die entweder allein oder als Teil eines Organs der juristischen Person gehandelt haben und eine Führungsposition innerhalb der juristischen Person aufgrund
@@ -544,13 +555,14 @@ Die Hausapotheke dient ausschließlich dem Bedarf der jeweils geführten Ordinat
 innehaben, gegen die in § 18 Abs. 2 und 3 angeführten Verpflichtungen verstoßen haben, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet. Juristische Personen (Tierärztegesellschaften) können nach dieser Gesetzesstelle auch verantwortlich gemacht werden, wenn mangelnde Überwachung oder Kontrolle durch eine oben genannte Person die Begehung dieser Verstöße durch eine für die juristische Person tätige Person ermöglicht hat. Eine Bestrafung der handelnden Personen gemäß Abs. 1 Z 8 ist nicht Voraussetzung für die Verhängung einer Geldstrafe nach Abs. 2.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40237563","since":"2021-06-01"} -->
+<!-- {"label":"§ 42","id":"NOR40243919","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
 
 **7. Abschnitt**
 **Schluss- und Übergangsbestimmungen**
 **Inkrafttreten**
 § 42. (1) Dieses Gesetz tritt mit 1. Juni 2021 in Kraft.
 (2) Das Tierärztegesetz, BGBl. Nr. 16/1975, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 59/2018 sowie die Bundesministeriengesetz-Novelle 2020, BGBl. I Nr. 8/2020, tritt mit dem Ablauf des 31. Mai 2021 außer Kraft.
+(3) § 6 Abs. 3a, § 8 Abs. 2 Z 8a, § 9 Abs. 4 und Abs. 7 Z 2, § 13 Abs. 1a, § 27 Abs. 1a und § 41 Abs. 1 Z 2a und 4 in der Fassung BGBl. I Nr. 65/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40237564","since":"2021-06-01"} -->
