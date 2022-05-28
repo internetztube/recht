@@ -251,17 +251,17 @@ betraut.
 § 15. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40228080","since":"2022-01-01","amended_by":"BGBl. I Nr. 57/2021"} -->
+<!-- {"label":"Anl. 1","id":"NOR40245516","since":"2022-05-28","amended_by":"BGBl. I Nr. 109/2022"} -->
 
 **Anhang**
 **1. Richtlinien und Verordnungen gemäß § 3 Abs. 1 Z 1:**
-- a) Richtlinie 93/13/EWG über missbräuchliche Klauseln in Verbraucherverträgen, ABl. Nr. L 95 vom 21.04.1993 S. 29, zuletzt geändert durch die Richtlinie 2011/83/EU, ABl. Nr. L 304 vom 22.11.2011 S. 64;
+- a) Richtlinie 93/13/EWG über missbräuchliche Klauseln in Verbraucherverträgen, ABl. Nr. L 95 vom 21.04.1993 S. 29, zuletzt geändert durch die Richtlinie (EU) 2019/2161, ABl. Nr. L 328 vom 18.12.2019 S. 7;
 (Anm.: lit. b mit Ablauf des 31.12.2021 außer Kraft getreten)
 - c) Richtlinie 2000/31/EG über bestimmte rechtliche Aspekte der Dienste der Informationsgesellschaft, insbesondere des elektronischen Geschäftsverkehrs, im Binnenmarkt (Richtlinie über den elektronischen Geschäftsverkehr), ABl. Nr. L 178 vom 17.07.2000 S. 1;
 - d) Richtlinie 2002/65/EG über den Fernabsatz von Finanzdienstleistungen an Verbraucher und zur Änderung der Richtlinie 90/619/EWG und der Richtlinien 97/7/EG und 98/27/EG, ABl. Nr. L 271 vom 09.10.2002 S. 16, zuletzt geändert durch die Richtlinie (EU) 2015/2366, ABl. Nr. L 337 vom 23.12.2015 S. 35;
 - e) Richtlinie 2008/48/EG über Verbraucherkreditverträge und zur Aufhebung der Richtlinie 87/102/EWG, ABl. Nr. L 133 vom 22.05.2008 S. 66, zuletzt geändert durch die Verordnung (EU) 2019/1243, ABl. Nr. L 198 vom 25.07.2019 S. 241, soweit diese Richtlinie nicht die in Z 3 lit. e (Anm.: richtig lit. f) angeführten Bereiche betrifft;
 - f) Richtlinie 2008/122/EG über den Schutz der Verbraucher im Hinblick auf bestimmte Aspekte von Teilzeitnutzungsverträgen, Verträgen über langfristige Urlaubsprodukte sowie Wiederverkaufs- und Tauschverträgen, ABl. Nr. L 33 vom 03.02.2009 S. 10;
-- g) Richtlinie 2011/83/EU über die Rechte der Verbraucher, zur Abänderung der Richtlinie 93/13/EWG und der Richtlinie 1999/44/EG sowie zur Aufhebung der Richtlinie 85/577/EWG und der Richtlinie 97/7/EG, ABl. Nr. L 304 vom 22.11.2011 S. 64, zuletzt geändert durch die Richtlinie (EU) 2015/2302, ABl. Nr. L 326 vom 11.12.2015 S 1;
+- g) Richtlinie 2011/83/EU über die Rechte der Verbraucher, zur Abänderung der Richtlinie 93/13/EWG und der Richtlinie 1999/44/EG sowie zur Aufhebung der Richtlinie 85/577/EWG und der Richtlinie 97/7/EG, ABl. Nr. L 304 vom 22.11.2011 S. 64, zuletzt geändert durch die Richtlinie (EU) 2019/2161, ABl. Nr. L 328 vom 18.12.2019 S. 7;
 - h) Art. 13 der Richtlinie 2013/11/EU über die alternative Beilegung verbraucherrechtlicher Streitigkeiten und zur Änderung der Verordnung (EG) Nr. 2006/2004 und der Richtlinie 2009/22/EG (Richtlinie über alternative Streitbeilegung in Verbraucherangelegenheiten), ABl. Nr. L 165 vom 18.06.2013 S. 63;
 - i) Art. 14 der Verordnung (EU) Nr. 524/2013 über die Online-Beilegung verbraucherrechtlicher Streitigkeiten und zur Änderung der Verordnung (EG) Nr. 2006/2004 und der Richtlinie 2009/22/EG (Verordnung über Online-Streitbeilegung in Verbraucherangelegenheiten), ABl. Nr. L 165 vom 18.06.2013 S. 1;
 - j) Art. 10, 11, 13 bis 18, 21 bis 23, Kapitel 10 sowie die Anhänge I und II der Richtlinie 2014/17/EU über Wohnimmobilienkreditverträge für Verbraucher und zur Änderung der Richtlinien 2008/48/EG und 2013/36/EU und der Verordnung (EU) Nr. 1093/2010, ABl. Nr. L 60 vom 28.02.2014 S. 34, zuletzt geändert durch die Verordnung (EU) 2016/1011, ABl. Nr. L 171 vom 29.06.2016 S. 1;
@@ -276,8 +276,8 @@ betraut.
 - d) Verordnung (EU) Nr. 1177/2010 über die Fahrgastrechte im See- und Binnenschiffsverkehr und zur Änderung der Verordnung (EG) Nr. 2006/2004, ABl. Nr. L 334 vom 17.12.2010 S. 1;
 - e) Verordnung (EU) Nr. 181/2011 über die Fahrgastrechte im Kraftomnibusverkehr und zur Änderung der Verordnung (EG) Nr. 2006/2004, ABl. Nr. L 55 vom 28.02.2011 S. 1;
 **3. Richtlinien und Verordnungen gemäß § 3 Abs. 1 Z 3:**
-- a) Richtlinie 98/6/EG über den Schutz der Verbraucher bei der Angabe der Preise der ihnen angebotenen Erzeugnisse, ABl. Nr. L 80 vom 18.03.1998 S. 27;
-- b) Richtlinie 2005/29/EG über unlautere Geschäftspraktiken von Unternehmen gegenüber Verbrauchern im Binnenmarkt und zur Änderung der Richtlinie 84/450/EWG, der Richtlinien 97/7/EG, 98/27/EG und 2002/65/EG sowie der Verordnung Nr. (EG) 2006/2004 (Richtlinie über unlautere Geschäftspraktiken), ABl. Nr. L 149 vom 11.06.2005 S. 22, in der Fassung der Berichtigung ABl. Nr. L 253 vom 25.09.2009 S. 18;
+- a) Richtlinie 98/6/EG über den Schutz der Verbraucher bei der Angabe der Preise der ihnen angebotenen Erzeugnisse, ABl. Nr. L 80 vom 18.03.1998 S. 27, zuletzt geändert durch die Richtlinie (EU) 2019/2161, ABl. Nr. L 328 vom 18.12.2019 S. 7;
+- b) Richtlinie 2005/29/EG über unlautere Geschäftspraktiken von Unternehmen gegenüber Verbrauchern im Binnenmarkt und zur Änderung der Richtlinie 84/450/EWG, der Richtlinien 97/7/EG, 98/27/EG und 2002/65/EG sowie der Verordnung Nr. (EG) 2006/2004 (Richtlinie über unlautere Geschäftspraktiken), ABl. Nr. L 149 vom 11.06.2005 S. 22, zuletzt geändert durch die Richtlinie (EU) 2019/2161, ABl. Nr. L 328 vom 18.12.2019 S. 7;
 - c) Art. 1, 2 Buchstabe c und Art. 4 bis 8 der Richtlinie 2006/114/EG über irreführende und vergleichende Werbung, ABl. Nr. L 376 vom 27.12.2006 S. 21;
 - d) Art. 20 der Richtlinie 2006/123/EG über Dienstleistungen im Binnenmarkt, ABl. Nr. L 376 vom 27.12.2006 S. 36;
 - e) Art. 22 bis 24 der Verordnung (EG) Nr. 1008/2008 über gemeinsame Vorschriften für die Durchführung von Luftverkehrsdiensten in der Gemeinschaft (Neufassung), ABl. Nr. L 293 vom 31.10.2008 S. 3, zuletzt geändert durch die Verordnung (EU) 2020/696, ABl. Nr. L 165 vom 27.05.2020 S. 1;
