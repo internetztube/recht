@@ -114,7 +114,7 @@ language_status: "official"
 | Datum der Prioritätenklassifizierung: | 1.12.2020 |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40238201","since":"2021-10-15","amended_by":"BGBl. II Nr. 428/2021"} -->
+<!-- {"label":"Anl. 2","id":"NOR40243864","since":"2022-06-01","amended_by":"BGBl. II Nr. 168/2022"} -->
 
 **Anhang 2**
 | Kärnten |
@@ -375,9 +375,18 @@ language_status: "official"
 | Datum der Altlastausweisung: | 01.04.2021 |
 | Prioritätenklasse: | 1 |
 | Datum der Prioritätenklassifizierung: | 01.04.2021 |
+| ALTLAST K33: Deponie Auenpark |
+| Bezirk: | Villach |
+| Gemeinde: | Villach |
+| Katastralgemeinde: | Perau (75432) |
+| Grundstücksnummern: | 330/1, 330/68 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 1. Juni 2022 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 1. Juni 2022 |
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40238202","since":"2021-10-15","amended_by":"BGBl. II Nr. 428/2021"} -->
+<!-- {"label":"Anl. 3","id":"NOR40243865","since":"2022-06-01","amended_by":"BGBl. II Nr. 168/2022"} -->
 
 **Anhang 3**
 | Niederösterreich |
@@ -515,12 +524,17 @@ language_status: "official"
 | Prioritätenklasse: | saniert |
 | Datum der Prioritätenklassifizierung: | 1.11.2012 |
 | ALTLAST N18: OMV-Raffinerie Schwechat |
-| Bezirk*): Gemeinde: Katastralgemeinde: Grundstücksnummern: Katastralgemeinde: Grundstücksnummern: | Bruck an der Leitha Schwechat Mannswörth (05211) 751, 428/6, 429/1 Schwechat (05220) 978/1 |
+| Bezirk: | Bruck an der Leitha |
+| Gemeinde: | Schwechat |
+| Katastralgemeinde: | Mannswörth (05211) |
+| Grundstücksnummern*): | 428/6, 429/1, 751/1, 751/2, 1053 |
+| Katastralgemeinde: | Schwechat (05220) |
+| Grundstücksnummern*): | 182/2, 978/1 |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 30.11.1992 |
 | Prioritätenklasse: | gesichert |
 | Datum der Prioritätenklassifizierung: | 15.3.2010 |
-| *) Mit 31. Dezember 2016 erfolgte die Auflösung des Verwaltungsbezirkes Wien-Umgebung. |
+| *) Mit der Verordnung BGBl. II Nr. 168/2022 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern in der Katastralgemeinde Mannswörth 751/1, 751/2, 1053 wurden ergänzt und die Grundstücksnummer 751 wurde gestrichen, in der Katastralgemeinde Schwechat wurde die Grundstücksnummer 182/2 ergänzt. |
 | ALTLAST N19: Mülldeponie Purgstall-Süd |
 | Bezirk: | Scheibbs |
 | Gemeinde: | Purgstall an der Erlauf |
@@ -1151,7 +1165,7 @@ language_status: "official"
 | Datum der Prioritätenklassifizierung: | 15.10.2021 |
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40238203","since":"2021-10-15","amended_by":"BGBl. II Nr. 428/2021"} -->
+<!-- {"label":"Anl. 4","id":"NOR40243868","since":"2022-06-01","amended_by":"BGBl. II Nr. 168/2022"} -->
 
 **Anhang 4**
 | Oberösterreich |
@@ -1539,11 +1553,12 @@ language_status: "official"
 | Bezirk: | Linz |
 | Gemeinde: | Linz |
 | Katastralgemeinde: | Lustenau (45204) |
-| Grundstücksnummern: | 568/7, 570/3, 570/5, 570/8, 593/1, 601/1, 631/52, 1495/3, 1615/1, 1615/2, 1616/1, 1616/2, 1625/2, 1625/8, 1625/10, 1625/11, 1625/12, 1625/15, 1625/16, 1625/17, 1625/18, 1625/20, 1625/21, 1625/24, 1625/25, 1625/26, 1625/28, 1625/30, 1625/32, 1625/34, 1625/36, 1625/37, 1625/38, 1625/48, 1625/56, 1625/60, 1625/69, 1625/86, 1625/94, 1625/105, 1625/106, 1625/107, 1625/108, 1625/109, 1625/112, 1629, 1639/5, 1639/9, 1639/11, 1639/12, 1640, 1641/5, 1641/6, 1642, 1643/5, 1644, 1645/4, 1645/5, 1645/6, 1651/1, 1651/2, 1651/4, 1651/6, 1651/11, 1652, 1663, 1665, 1670/4, 1671/1, 1679/3, 1679/5, 1679/6, 1679/7, 1679/13, 1679/14, 1679/15, 1679/16, 1745, 1746 |
+| Grundstücksnummern*): | 555/13, 568/7, 570/3, 570/5, 570/8, 570/12, 593/1, 601/1, 601/5, 631/52, 1495/3, 1615/1, 1615/5, 1616/1, 1616/2, 1625/2, 1625/8, 1625/12, 1625/15, 1625/16, 1625/17, 1625/18, 1625/20, 1625/21, 1625/28, 1625/30, 1625/34, 1625/36, 1625/37, 1625/38, 1625/48, 1625/69, 1625/86, 1625/94, 1625/106, 1625/107, 1625/109, 1625/111, 1629, 1639/5, 1639/9, 1639/11, 1639/12, 1639/14, 1640, 1641/5, 1641/6, 1642, 1643/5, 1644, 1645/4, 1645/5, 1645/6, 1651/1, 1651/2, 1651/4, 1651/6, 1651/11, 1652/1, 1652/2, 1663, 1665, 1670/4, 1671/1, 1679/3, 1679/5, 1679/6, 1679/7, 1679/13, 1679/14, 1679/15, 1679/16, 1679/18, 1679/20, 1745, 1746 |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 16.12.1999 |
-| Prioritätenklasse: | – |
-| Datum der Prioritätenklassifizierung: | – |
+| Prioritätenklasse: | - |
+| Datum der Prioritätenklassifizierung: | - |
+| *) Mit der Verordnung BGBl. II Nr. 168/2022 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 555/13, 570/12, 601/5, 1615/5, 1625/111, 1639/14, 1652/1, 1652/2, 1679/18, 1679/20 wurden ergänzt und die Grundstücksnummern 1615/2, 1625/10, 1625/11, 1625/24, 1625/25, 1625/26, 1625/32, 1625/56, 1625/60, 1625/105, 1625/108, 1625/112, 1652 wurden gestrichen.“ |
 | ALTLAST O45: Imprägnieranstalt Enns |
 | Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Linz-Land Enns Lorch (45107) .236, 343/6, 343/7, 344/1, 357, 358, 359, 360/1, 360/3, 361/2, 361/5, 361/9, 365/1, 365/6, 387/1, 387/3, 390/1, 390/6, 1700/1 |
 | Art der Altlast: | Altstandort |
@@ -1716,11 +1731,11 @@ language_status: "official"
 | Bezirk: | Linz |
 | Gemeinde: | Linz |
 | Katastralgemeinde: | Lustenau (45204) |
-| Grundstücksnummern: | 1485/2, 1485/8 |
+| Grundstücksnummern: | 1485/2, 1606 |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 15.9.2004 |
-| Prioritätenklasse: | 3 |
-| Datum der Prioritätenklassifizierung: | 15.9.2004 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 1. Juni 2022 |
 | ALTLAST O68: Textilreinigung Britta |
 | Bezirk: | Linz |
 | Gemeinde: | Linz |
@@ -1866,6 +1881,18 @@ language_status: "official"
 | Datum der Altlastausweisung: | 15.10.2021 |
 | Prioritätenklasse: | 3 |
 | Datum der Prioritätenklassifizierung: | 15.10.2021 |
+| ALTLAST O86: Chemiepark Linz – Pflanzenschutzmittelproduktion |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Linz Linz Lustenau (45204) 1625/28, 1625/32, 1625/48, 1625/86, 1625/105, 1625/110, 1625/112 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 1. Juni 2022 |
+| Prioritätenklasse: | 1 |
+| Datum der Prioritätenklassifizierung: | 1. Juni 2022 |
+| ALTLAST O87: Chemiepark Linz – Stickstoffanlagen und Mehrzweckanlage |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Linz Linz Lustenau (45204) 1625/2, 1625/10, 1625/11, 1625/24, 1625/25, 1625/26, 1625/28, 1625/38, 1625/56, 1625/60, 1625/108 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 1. Juni 2022 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 1. Juni 2022 |
 
 ## Anl. 5
 <!-- {"label":"Anl. 5","id":"NOR40238204","since":"2021-10-15","amended_by":"BGBl. II Nr. 428/2021"} -->
@@ -2457,7 +2484,7 @@ language_status: "official"
 | Datum der Prioritätenklassifizierung: | 15.10.2021 |
 
 ## Anl. 9
-<!-- {"label":"Anl. 9","id":"NOR40238207","since":"2021-10-15","amended_by":"BGBl. II Nr. 428/2021"} -->
+<!-- {"label":"Anl. 9","id":"NOR40243869","since":"2022-06-01","amended_by":"BGBl. II Nr. 168/2022"} -->
 
 **Anhang 9**
 | Wien |
@@ -2540,11 +2567,15 @@ language_status: "official"
 | Prioritätenklasse: | gesichert |
 | Datum der Prioritätenklassifizierung: | 15.07.2016 |
 | ALTLAST W12: Tanklager Lobau |
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Donaustadt Wien, Donaustadt Kaiserebersdorf Herrschaft (01661) 14/26, 14/40, 134/4, 137/6, 220/4, 369/6, 369/9, 369/10, 369/11, 369/14, 369/15, 369/16, 369/17, 369/18, 369/19, 369/20, 369/21, 369/22, 369/23, 369/24, 369/25 |
+| Bezirk: | Donaustadt |
+| Gemeinde: | Wien, Donaustadt |
+| Katastralgemeinde: | Kaiserebersdorf Herrschaft (01661) |
+| Grundstücksnummern*): | 14/26, 14/40, 134/4, 137/6, 220/4, 369/6, 369/9, 369/10, 369/11, 369/14, 369/15, 369/16, 369/17, 369/18, 369/19, 369/20, 369/21, 369/22, 369/23, 369/24, 369/25, 369/26, 369/27, 369/28 |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 6.3.1990 |
 | Prioritätenklasse: | gesichert |
 | Datum der Prioritätenklassifizierung: | 1.1.2014 |
+| *) Mit der Verordnung BGBl. II Nr. 168/2022 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 369/26, 369/27, 369/28 wurden ergänzt. |
 | ALTLAST W13: Spitzau |
 | Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Donaustadt Wien, Donaustadt Breitenlee (01652) 346, 347, 348, 349/1, 349/2, 350/1, 350/2, 351/1, 351/2, 351/3, 351/4, 352/1, 352/2, 781 |
 | Katastralgemeinde: Grundstücksnummern: | Eßling (01654) 640/1 |
@@ -2692,3 +2723,12 @@ language_status: "official"
 | Datum der Altlastausweisung: | 1.12.2020 |
 | Prioritätenklasse: | 3 |
 | Datum der Prioritätenklassifizierung: | 1.12.2020 |
+| ALTLAST W34: Chemische Reinigung Salesianer Penzing |
+| Bezirk: | Penzing |
+| Gemeinde: | Wien, Penzing |
+| Katastralgemeinde: | Penzing (01210) |
+| Grundstücksnummern: | 603/121, 603/125, 603/145 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 1. Juni 2022 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 1. Juni 2022 |
