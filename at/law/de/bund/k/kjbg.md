@@ -13,7 +13,7 @@ language_status: "official"
 # Kinder- und Jugendlichen-Beschäftigungsgesetz 1987
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40192223","since":"2017-07-01","amended_by":"BGBl. I Nr. 40/2017"} -->
+<!-- {"label":"§ 1","id":"NOR40243266","since":"2022-06-01","amended_by":"BGBl. I Nr. 58/2022"} -->
 
 **Abschnitt 1**
 **Geltungsbereich**
@@ -25,7 +25,7 @@ language_status: "official"
 - 2. § 11 Abs. 4, 5, 6 Z 1 und 3, Abs. 7 und 8, § 21 und § 25 Abs. 1 und 2 sinngemäß.
 (2) Dieses Bundesgesetz ist, unbeschadet des Abs. 3 Z 1, nicht anzuwenden auf vereinzelte, geringfügige, aus Gefälligkeit erwiesene leichte Hilfeleistungen von Kindern, sofern eine solche Hilfeleistung nur von kurzer Dauer ist, ihrer Art nach nicht einer Dienstleistung von Dienstnehmern, Lehrlingen oder Heimarbeitern entspricht, die Kinder hiebei keinen Unfallgefahren ausgesetzt und weder in ihrer körperlichen und geistigen Gesundheit und Entwicklung noch in ihrer Sittlichkeit gefährdet sind.
 (3) Dieses Bundesgesetz ist nicht anzuwenden auf die Beschäftigung von
-- 1. Kindern und Jugendlichen, für die das Landarbeitsgesetz 1984, BGBl. Nr. 287, gilt;
+- 1. Kindern und Jugendlichen, für die das Landarbeitsgesetz 2021, BGBl. I Nr. 78/2021, gilt;
 - 2. Jugendlichen in privaten Haushalten.
 (4) Auf die Beschäftigung von Jugendlichen, für die das Bäckereiarbeiter/innengesetz 1996 (BäckAG 1996), BGBl. Nr. 410/1996, gilt, sind die §§ 11 Abs. 1 bis 3a, 15, 17 Abs. 2 und 27 Abs. 1 nicht anzuwenden.
 (5) Soweit in diesem Bundesgesetz personen- oder funktionsbezogene Bezeichnungen noch nicht geschlechtsneutral formuliert sind, gilt die gewählte Form für beide Geschlechter.
@@ -338,7 +338,7 @@ Arbeits(Persönlichkeits)bewertungsverfahren, statistischen Verfahren, Datenerfa
 (3) Durch Verordnung können für Jugendliche, die in Betrieben beschäftigt sind, für die das ArbeitnehmerInnenschutzgesetz, BGBl. Nr. 450/1994, nicht gilt, unter sinngemäßer Anwendung des 5. Abschnittes des ArbeitnehmerInnenschutzgesetzes Vorschriften über gesundheitsgefährdende Tätigkeiten, Eignungsuntersuchungen und die Überwachung des Gesundheitszustandes erlassen werden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12103117","since":"1987-12-19"} -->
+<!-- {"label":"§ 26","id":"NOR40243267","since":"2022-06-01","amended_by":"BGBl. I Nr. 58/2022"} -->
 
 **Abschnitt 4**
 **Verzeichnis der Jugendlichen**
@@ -348,20 +348,21 @@ Arbeits(Persönlichkeits)bewertungsverfahren, statistischen Verfahren, Datenerfa
 - 2. Tag und Jahr der Geburt,
 - 3. Tag des Eintrittes in den Betrieb,
 - 4. Art der Beschäftigung,
-- 5. Aufzeichnungen über die geleisteten Arbeitsstunden und deren Entlohnung (§ 26 Abs. 1 des Arbeitszeitgesetzes, BGBl. Nr. 461/1969), (BGBl. Nr. 229/1982, Art. I Z 17 lit. a)
+- 5. Aufzeichnungen über die geleisteten Arbeitsstunden und deren Entlohnung (§ 26 Abs. 1 des Arbeitszeitgesetzes (AZG), BGBl. Nr. 461/1969), (BGBl. Nr. 229/1982, Art. I Z 17 lit. a)
 - 6. die Zeit, während der den Jugendlichen Urlaub gewährt wurde, (BGBl. Nr. 229/1982, Art. I Z 17 lit. b)
 - 7. Namen und Wohnort der gesetzlichen Vertreter der Jugendlichen. (BGBl. Nr. 229/1982, Art. I Z 17 lit. b)
 (2) Das Verzeichnis ist jeweils richtigzustellen. Bei Neuanlage des Verzeichnisses sind die vorher geführten Verzeichnisse bis zum Ablauf von zwei Jahren nach der letzten Eintragung aufzubewahren.
 (3) Den Organen der Arbeitnehmerschaft des Betriebes ist auf Verlangen Einsicht in das Verzeichnis zu gewähren. (Art. VI Abs. 10 der Kundmachung)
 
 ## § 26a
-<!-- {"label":"§ 26a","id":"NOR12103118","since":"1987-12-19"} -->
+<!-- {"label":"§ 26a","id":"NOR40243268","since":"2022-06-01","amended_by":"BGBl. I Nr. 58/2022"} -->
 
-**Wochenberichtsblatt**
-§ 26a. (1) Werden in einem Betrieb Jugendliche zu Berufskraftfahrern ausgebildet, so ist für jeden Jugendlichen über seine Lenkzeiten ein Wochenberichtsblatt in zweifacher Ausführung zu führen.
-(2) Während der Fahrten ist das Wochenberichtsblatt mitzuführen und den Kontrollorganen auf Verlangen vorzuweisen.
-(3) Nähere Bestimmungen über die Form, den Inhalt und die Vorschriften über die Führung des Wochenberichtsblattes sind durch Verordnung zu treffen.
-(BGBl. Nr. 338/1987, Art. I Z 3)
+**Jugendliche Berufskraftfahrerinnen und Berufskraftfahrer**
+§ 26a. (1) Werden in einem Betrieb Jugendliche zu Berufskraftfahrerinnen oder Berufskraftfahrern ausgebildet und diese ausschließlich oder teilweise auf einem Fahrzeug mit eingebautem Kontrollgerät gemäß § 13 Abs. 1 Z 4 oder 5 AZG eingesetzt, so hat die Aufzeichnung der Lenkzeiten und Lenkpausen auf solchen Fahrzeugen mittels Ausdruck vom digitalen Kontrollgerät oder Schaublättern zu erfolgen. Verfügt die bzw. der Jugendliche über eine Fahrerkarte, hat sie bzw. er diese zu verwenden. § 17a AZG ist anzuwenden.
+(2) Werden die Jugendlichen ausschließlich auf Fahrzeugen ohne eingebautem Kontrollgerät eingesetzt, so ist für jede und jeden Jugendlichen über ihre bzw. seine Lenkzeiten und Lenkpausen ein Wochenberichtsblatt zu führen. Werden die Jugendlichen teilweise auf solchen Fahrzeugen eingesetzt, sind in das Wochenberichtsblatt nur jene Lenkzeiten und Lenkpausen einzutragen, die nicht durch Ausdrucke, Schaublätter oder gegebenenfalls durch die Daten von der Fahrerkarte gemäß Abs. 1 dokumentiert werden können.
+(3) Arbeitgeberinnen und Arbeitgeber haben die Jugendlichen während der Arbeitszeit ausreichend und nachweislich in der Handhabung der Kontrollgeräte zu unterweisen oder die ausreichende Unterweisung nachweislich sicher zu stellen.
+(4) Während der Fahrten sind Ausdrucke, Schaublätter und Wochenberichtsblätter der vorangegangen 56 Tage sowie gegebenenfalls die Fahrerkarte mitzuführen und den Kontrollorganen auf Verlangen vorzuweisen. Auf all diese Aufzeichnungen ist auch § 17b AZG anzuwenden.
+(5) Nähere Bestimmungen über die Form, den Inhalt und die Vorschriften über die Führung des Wochenberichtsblattes sind durch Verordnung zu treffen.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40192224","since":"2017-07-01","amended_by":"BGBl. I Nr. 40/2017"} -->
@@ -432,7 +433,7 @@ Arbeits(Persönlichkeits)bewertungsverfahren, statistischen Verfahren, Datenerfa
 § 33. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40243269","since":"2022-04-15","amended_by":"BGBl. I Nr. 58/2022"} -->
+<!-- {"label":"§ 34","id":"NOR40243270","since":"2022-06-01","amended_by":"BGBl. I Nr. 58/2022"} -->
 
 **Vollziehung**
 § 34. (1) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
