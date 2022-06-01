@@ -12,6 +12,14 @@ language_status: "official"
 
 # Gas-Marktmodell-Verordnung 2020
 
+## § 9
+<!-- {"label":"§ 9","id":"NOR40244090","since":"2022-06-01","amended_by":"BGBl. II Nr. 179/2022"} -->
+
+**Zuordnung von Kapazitäten zu Bilanzgruppen**
+§ 9. (Anm.: Abs. 1 tritt mit 1.10.2022 in Kraft)
+(Anm.: Abs. 2 tritt mit 1.10.2022 in Kraft)
+(3) Für Zwecke der Verrechnung des mengenbasiertes Netznutzungsentgelts gemäß § 2 Abs. 1 Z 8a GSNE-VO 2013 durch den Fernleitungsnetzbetreiber an den Netzbenutzer kann jedes Bilanzgruppenmitglied seine Nominierungen für Ein- und Ausspeisemengen je Ein- und Ausspeisepunkt einem Sub-Bilanzkonto jener Bilanzgruppe zuzuordnen, dessen Mitglied er ist. Erfolgt diese Zuordnung nicht, verrechnet der Fernleitungsnetzbetreiber das mengenbasierte Entgelt anteilig im Verhältnis der in diese Bilanzgruppe eingebrachten Kapazitäten an die jeweiligen Netzbenutzer.
+
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40220333","since":"2020-01-01"} -->
 
@@ -37,6 +45,18 @@ language_status: "official"
 § 26. (Anm.: Abs. 1, 3 bis 5 und 7 bis 12 treten mit 1.10.2021, 6 Uhr, in Kraft)
 (Abs. 2 tritt mit 1.1.2024, 6 Uhr, in Kraft)
 (6) Die Ausübung der Tätigkeit eines Bilanzgruppenverantwortlichen für Bilanzgruppen gemäß Abs. 5, für besondere Bilanzgruppen des MVGM zur Abwicklung von Maßnahmenplänen gemäß § 25 GWG 2011, Notaushilfslieferungen und sonstige betriebliche Transportabwicklungen und für die besondere Bilanzgruppe der Bilanzierungsstelle bedarf keiner Genehmigung gemäß § 93 GWG 2011. Diese sind der Regulierungsbehörde jedoch vorab anzuzeigen. Mit der Einrichtung einer besonderen Bilanzgruppe haben Netzbetreiber einen Vertrag mit der Bilanzierungsstelle abzuschließen, in dem die Rechte und Pflichten im Zusammenhang mit den jeweiligen Aufgaben der Vertragsparteien geregelt werden. Bilden mehrere Netzbetreiber gemeinsam eine besondere Bilanzgruppe, so hat der Bilanzgruppenverantwortliche dem MVGM zu melden, welche Netzbetreiber an dieser beteiligt sind.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR40244102","since":"2022-06-01","amended_by":"BGBl. II Nr. 179/2022"} -->
+
+**5. Abschnitt**
+**Informationsbereitstellung und Transparenz**
+**Informationsflüsse zwischen Marktteilnehmern**
+§ 32. (Anm.: Abs. 1 und 2 treten mit 1.10.2022 in Kraft)
+(3) Die Datenbereitstellung des Bilanzgruppenverantwortlichen je Bilanzgruppe beinhaltet insbesondere in Form von Stundenzeitreihen
+- 1a. die Übermittlung der einzelnen Sub-Bilanzkonten zugeordneten Nominierung des jeweiligen Bilanzgruppenmitglieds für Ein- und Ausspeisemengen je Ein- und Ausspeisepunkt an den Fernleitungsnetzbetreiber für Zwecke der Verrechnung des mengenbasiertes Netznutzungsentgelts gemäß § 2 Abs. 1 Z 8a GSNE-VO 2013;
+(Anm.: Z 1 bis 5 treten mit 1.10.2022 in Kraft)
+(Anm.: Abs. 4 bis 12 treten mit 1.10.2022 in Kraft)
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40238006","since":"2021-09-18","amended_by":"BGBl. II Nr. 398/2021"} -->
