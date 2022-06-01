@@ -13,14 +13,14 @@ language_status: "official"
 # Arbeitszeitgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40206197","since":"2018-09-01","amended_by":"BGBl. I Nr. 53/2018"} -->
+<!-- {"label":"§ 1","id":"NOR40243238","since":"2022-06-01","amended_by":"BGBl. I Nr. 58/2022"} -->
 
 **ABSCHNITT 1**
 **Geltungsbereich**
 § 1. (1) Die Bestimmungen dieses Bundesgesetzes gelten für die Beschäftigung von Arbeitnehmern (Lehrlingen), die das 18. Lebensjahr vollendet haben.
 (2) Ausgenommen vom Geltungsbereich dieses Bundesgesetzes sind:
 - 1. Arbeitnehmer, die in einem Arbeitsverhältnis zu einer Gebietskörperschaft, zu einer Stiftung, zu einem Fonds oder zu einer Anstalt stehen, sofern diese Einrichtungen von Organen einer Gebietskörperschaft oder von Personen verwaltet werden, die hiezu von Organen einer Gebietskörperschaft bestellt sind; die Bestimmungen dieses Bundesgesetzes gelten jedoch für Arbeitnehmer, die nicht im Bereich der Hoheitsverwaltung tätig sind, sofern für ihr Arbeitsverhältnis ein Kollektivvertrag wirksam ist;
-- 2. Arbeitnehmer im Sinne des Landarbeitsgesetzes 1984, BGBl. Nr. 287;
+- 2. Arbeitnehmerinnen und Arbeitnehmer im Sinne des Landarbeitsgesetzes 2021, BGBl. I Nr. 78/2021;
 - 3. Arbeitnehmer, für die die Vorschriften des Bäckereiarbeiter/innengesetzes 1996, BGBl. Nr. 410, gelten;
 - 4. Arbeitnehmer, für die die Vorschriften des Hausgehilfen- und Hausangestelltengesetzes, BGBl. Nr. 235/1962, gelten;
 - 5. Arbeitnehmer,
@@ -393,13 +393,13 @@ Abs. 5 gilt nicht für Leer- oder Überstellungsfahrten.
 - 3. dem Lenker während der gesamten täglichen Ruhezeit ein Bett oder eine Schlafkabine zur Verfügung steht.
 
 ## § 15c
-<!-- {"label":"§ 15c","id":"NOR40080999","since":"2007-04-11","amended_by":"BGBl. I Nr. 138/2006"} -->
+<!-- {"label":"§ 15c","id":"NOR40243240","since":"2022-06-01","amended_by":"BGBl. I Nr. 58/2022"} -->
 
 **Verbot bestimmter Arten des Entgelts**
-§ 15c. Lenker dürfen nicht nach Maßgabe der zurückgelegten Strecke oder der Menge der beförderten Güter entlohnt werden, auch nicht in Form von Prämien oder Zuschlägen für diese Fahrtstrecken oder Gütermengen, es sei denn, dass diese Entgelte nicht geeignet sind, die Sicherheit im Straßenverkehr zu beeinträchtigen oder Verstöße gegen dieses Bundesgesetz zu begünstigen.
+§ 15c. Lenkerinnen und Lenker dürfen nicht nach Maßgabe der zurückgelegten Strecke, der Schnelligkeit der Auslieferung oder der Menge der beförderten Güter entlohnt werden, auch nicht in Form von Prämien oder Zuschlägen für diese Fahrtstrecken oder Gütermengen, es sei denn, dass diese Entgelte nicht geeignet sind, die Sicherheit im Straßenverkehr zu beeinträchtigen oder Verstöße gegen dieses Bundesgesetz zu begünstigen.
 
 ## § 15d
-<!-- {"label":"§ 15d","id":"NOR40177200","since":"2016-01-01","amended_by":"BGBl. I Nr. 152/2015"} -->
+<!-- {"label":"§ 15d","id":"NOR40243241","since":"2022-06-01","amended_by":"BGBl. I Nr. 58/2022"} -->
 
 **Abweichungen**
 § 15d. (1) Wenn es mit der Sicherheit im Straßenverkehr vereinbar ist, kann der Lenker, um einen geeigneten Halteplatz zu erreichen, von den §§ 14a, 15, 15a und 15b sowie einer Verordnung gemäß § 15e abweichen, soweit dies erforderlich ist, um die Sicherheit der Fahrgäste, des Fahrzeugs oder seiner Ladung zu gewährleisten. Art und Grund der Abweichung sind zu vermerken
@@ -408,6 +408,10 @@ Abs. 5 gilt nicht für Leer- oder Überstellungsfahrten.
 - 3. im Arbeitszeitplan in den Fällen des Art. 16 Abs. 1 der Verordnung (EG) Nr. 561/2006,
 - 4. in den Arbeitszeitaufzeichnungen in den übrigen Fällen.
 (2) Für Lenkerinnen und Lenker, die als gemäß § 97 Abs. 2 der Straßenverkehrsordnung 1960, BGBl. Nr. 159/1960, beeidete Straßenaufsichtsorgane mit der Begleitung von Sondertransporten beauftragt werden, sind Abweichungen nach Abs. 1 auch zulässig, wenn dies für die Sicherheit der Ladung des Sondertransportes erforderlich ist.
+(3) Sofern die Sicherheit im Straßenverkehr nicht gefährdet wird, kann die Lenkerin oder der Lenker unter außergewöhnlichen Umständen von § 14a Abs. 1 und 2 abweichen, um die Betriebsstätte der Arbeitgeberin oder des Arbeitgebers oder den eigenen Wohnsitz zu erreichen, um eine regelmäßige wöchentliche Ruhezeit, im Fall der Z 1 auch eine verkürzte wöchentliche Ruhezeit, einzulegen. In diesen Fällen kann die tägliche oder die wöchentliche Lenkzeit
+- 1. entweder um bis zu einer Stunde überschritten werden, oder
+- 2. um bis zu zwei Stunden überschritten werden, sofern unmittelbar vor dieser Überschreitung eine ununterbrochene Lenk- oder Ruhepause von mindestens 30 Minuten eingelegt wurde.
+Eine Verlängerung der wöchentlichen Höchstarbeitszeit gemäß § 13b ist unzulässig. Jede Lenkzeitverlängerung ist durch eine Ruhezeit von gleicher Dauer auszugleichen, die in Verbindung mit einer ununterbrochenen täglichen oder wöchentlichen Ruhezeit bis zum Ende der dritten Woche nach der betreffenden Woche genommen werden muss. Abs. 1 letzter Satz ist anzuwenden.
 
 ## § 15e
 <!-- {"label":"§ 15e","id":"NOR40166344","since":"2016-06-15","amended_by":"BGBl. I Nr. 94/2014"} -->
@@ -444,27 +448,24 @@ kann der Kollektivvertrag, für Betriebe, für die kein Kollektivvertrag wirksam
 (5) Abs. 2 bis 4 gelten nicht für Lenker, für die auf Grund der arbeitsvertraglichen Pflichten nicht das Lenken eines Kraftfahrzeuges im Vordergrund steht.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40166346","since":"2016-06-15","amended_by":"BGBl. I Nr. 94/2014"} -->
+<!-- {"label":"§ 17","id":"NOR40243254","since":"2022-06-01","amended_by":"BGBl. I Nr. 58/2022"} -->
 
-**Kontrollgerät und Fahrtenbuch**
-§ 17. (1) Ist ein Fahrzeug, das im regionalen Kraftfahrlinienverkehr eingesetzt wird, mit einem analogen oder digitalen Kontrollgerät ausgestattet, kommen die für VO-Fahrzeuge geltenden Vorschriften für die Verwendung des Kontrollgerätes, der Schaublätter, der Ausdrucke oder der Fahrerkarte nach Maßgabe des Art. 6 Abs. 5 der Verordnung (EG) Nr. 561/2006, der Art. 26 bis 29 sowie 32 bis 37 der Verordnung (EU) Nr. 165/2014 sowie des § 17a zur Anwendung.
-(2) Für alle übrigen sonstigen Kraftfahrzeuge im Sinne des § 13 Abs. 1 Z 3, die mit einem analogen oder digitalen Kontrollgerät ausgerüstet sind, gelten für die Verwendung des Kontrollgerätes, der Schaublätter, der Ausdrucke oder der Fahrerkarte die im Abs. 1 genannten Vorschriften nur, soweit nicht anstelle der Verwendung des Kontrollgerätes ein Fahrtenbuch geführt wird.
+**Kontrollgerät und Lenkprotokoll**
+§ 17. (1) Ist ein Fahrzeug, das im regionalen Kraftfahrlinienverkehr eingesetzt wird, mit einem analogen oder digitalen Kontrollgerät ausgestattet, kommen die für VOFahrzeuge geltenden Vorschriften für die Verwendung des Kontrollgerätes, der Schaublätter, der Ausdrucke oder der Fahrerkarte nach Maßgabe des Art. 6 Abs. 5 der Verordnung (EG) Nr. 561/2006, der Art. 26 bis 29 sowie 32 bis 37 der Verordnung (EU) Nr. 165/2014 sowie des § 17a zur Anwendung.
+(2) Für alle übrigen sonstigen Kraftfahrzeuge im Sinne des § 13 Abs. 1 Z 3, die mit einem analogen oder digitalen Kontrollgerät ausgerüstet sind, gelten für die Verwendung des Kontrollgerätes, der Schaublätter, der Ausdrucke oder der Fahrerkarte die im Abs. 1 genannten Vorschriften nur, soweit nicht anstelle der Verwendung des Kontrollgerätes ein Lenkprotokoll geführt wird.
 (3) Ist das Kraftfahrzeug
 - 1. weder mit einem analogen noch einem digitalen Kontrollgerät ausgerüstet, oder
 - 2. wird auf die Verwendung des Kontrollgerätes gemäß Abs. 2 verzichtet,
-haben die Lenkerinnen und Lenker ein Fahrtenbuch nach den Vorschriften der Abs. 4 bis 6 zu führen.
-(4) Lenkerinnen und Lenker gemäß Abs. 3 haben während des Dienstes ein persönliches Fahrtenbuch mit sich zu führen. Das Fahrtenbuch ist den Kontrollorganen über deren Verlangen vorzuweisen.
-(5) Den Arbeitgeberinnen und Arbeitgebern obliegen die Ausgabe der persönlichen Fahrtenbücher sowie die Führung eines Verzeichnisses. Die persönlichen Fahrtenbücher sowie das Verzeichnis sind nach Abschluss der persönlichen Fahrtenbücher mindestens 24 Monate lang aufzubewahren und den Kontrollorganen auf Verlangen auszuhändigen.
-(6) Nähere Bestimmungen über die Merkmale, die Form, den Inhalt und die Vorschriften über die Führung des persönlichen Fahrtenbuches und des Verzeichnisses sowie deren Überprüfung durch die Arbeitgeberinnen und Arbeitgeber sind durch Verordnung zu treffen. Ferner können durch Verordnung Ausnahmen und Erleichterungen in der Führung der Fahrtenbücher gestattet werden, wenn die Überwachung der Einhaltung der Arbeitszeitregelungen auf andere Weise hinlänglich sichergestellt ist.
+haben die Lenkerinnen und Lenker ein Lenkprotokoll nach den Vorschriften der Abs. 4 bis 6 zu führen.
+(4) In den Fällen des Abs. 3 haben Lenkerinnen und Lenker während des Dienstes das aktuelle Lenkprotokoll sowie die Lenkprotokolle der letzten 56 Tage mit sich zu führen. Diese Lenkprotokolle sind den Kontrollorganen über deren Verlangen vorzuweisen.
+(5) Den Arbeitgeberinnen und Arbeitgebern obliegen die Ausgabe der Lenkprotokolle sowie die Führung eines Verzeichnisses über die als Lenkerinnen und Lenker eingesetzten Arbeitnehmerinnen und Arbeitnehmer. Die Lenkprotokolle und das Verzeichnis können auch elektronisch geführt werden, sind mindestens 24 Monate lang aufzubewahren, wobei diese Frist bei einer Durchrechnung der Arbeitszeit mit dem Ende des Durchrechnungszeitraumes beginnt, und den Kontrollorganen auf Verlangen auszuhändigen.
+(6) Nähere Bestimmungen über die Merkmale, die Form, den Inhalt und die Vorschriften über die Führung der Lenkprotokolle und des Verzeichnisses sowie deren Überprüfung durch die Arbeitgeberinnen und Arbeitgeber sind durch Verordnung zu treffen. Ferner können durch Verordnung Ausnahmen und Erleichterungen in der Führung der Lenkprotokolle gestattet werden, wenn die Überwachung der Einhaltung der Arbeitszeitregelungen auf andere Weise hinlänglich sichergestellt ist.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR40166347","since":"2016-06-15","amended_by":"BGBl. I Nr. 94/2014"} -->
+<!-- {"label":"§ 17a","id":"NOR40243243","since":"2022-06-01","amended_by":"BGBl. I Nr. 58/2022"} -->
 
 **Digitales Kontrollgerät**
-§ 17a. (1) Zur Gewährleistung der ordnungsgemäßen Verwendung des digitalen Kontrollgerätes und der Fahrerkarte hat der Arbeitgeber in der Arbeitszeit den Lenker ausreichend und nachweislich in der Handhabung zu unterweisen oder die ausreichende Unterweisung nachweislich sicher zu stellen sowie alle sonst dafür notwendigen Maßnahmen zu treffen, insbesondere eine Bedienungsanleitung sowie genügend geeignetes Papier für den Drucker zur Verfügung zu stellen. Der Arbeitgeber hat weiters dafür Sorge zu tragen, dass der Lenker all seinen Verpflichtungen bezüglich des digitalen Kontrollgerätes nach
-- 1. dem Kraftfahrgesetz 1967 (KFG), BGBl. Nr. 267, insbesondere hinsichtlich der manuellen Eingabe gemäß § 102a KFG,
-- 2. der Verordnung (EU) Nr. 165/2014, insbesondere hinsichtlich der Mitführverpflichtungen gemäß Art. 36,
-nachkommt.
+§ 17a. (1) Zur Gewährleistung der ordnungsgemäßen Verwendung des digitalen Kontrollgerätes und der Fahrerkarte hat der Arbeitgeber in der Arbeitszeit den Lenker ausreichend und nachweislich in der Handhabung zu unterweisen oder die ausreichende Unterweisung nachweislich sicher zu stellen sowie alle sonst dafür notwendigen Maßnahmen zu treffen, insbesondere eine Bedienungsanleitung sowie genügend geeignetes Papier für den Drucker zur Verfügung zu stellen. Die Arbeitgeberin bzw. der Arbeitgeber hat weiters dafür Sorge zu tragen, dass die Lenkerin bzw. der Lenker all ihren bzw. seinen Verpflichtungen bezüglich des digitalen Kontrollgerätes nach der Verordnung (EU) Nr. 165/2014, insbesondere hinsichtlich der manuellen Eingabe gemäß Art. 34 Abs. 3 und der Mitführverpflichtungen gemäß Art. 36 nachkommt.
 (2) Ist ein Fahrzeug mit einem digitalen Kontrollgerät ausgerüstet, so hat der Arbeitgeber dafür Sorge zu tragen, dass alle relevanten Daten aus dem digitalen Kontrollgerät und von der Fahrerkarte eines Lenkers lückenlos elektronisch herunter geladen und auf einen externen Datenträger übertragen werden und von allen übertragenen Daten unverzüglich Sicherungskopien erstellt werden, die auf einem gesonderten Datenträger aufzubewahren sind. Die herunter geladenen Daten müssen gemäß Art. 2 Abs. 2 lit. n der Verordnung (EU) Nr. 165/2014 mit einer digitalen Signatur versehen sein. Sind die Fahrerkarte oder das digitale Kontrollgerät beschädigt oder weisen sie Fehlfunktionen auf, hat der Arbeitgeber alle zumutbaren Maßnahmen zu treffen, um die Daten in elektronischer Form zu erhalten. Ist dies nicht möglich, hat er zumindest einen Ausdruck vom Kontrollgerät vorzunehmen.
 (3) Das Herunterladen, Übertragen und Sichern der Daten hat zu erfolgen:
 - 1. bei den Daten aus dem digitalen Kontrollgerät:
@@ -481,10 +482,10 @@ nachkommt.
 (4) Der Arbeitgeber hat dafür zu sorgen, dass die vollständige, geordnete, inhaltsgleiche und authentische Wiedergabe der Daten gemäß Abs. 2 jederzeit gewährleistet ist. Er hat dem Arbeitsinspektorat diese Daten auf seine Kosten in elektronischer Form und einschließlich jener Hilfsmittel zur Verfügung zu stellen, die notwendig sind, um die Daten lesbar zu machen. Auf Verlangen ist auch ein Ausdruck dieser Daten vorzunehmen.
 
 ## § 17b
-<!-- {"label":"§ 17b","id":"NOR40060420","since":"2005-05-05","amended_by":"BGBl. I Nr. 175/2004"} -->
+<!-- {"label":"§ 17b","id":"NOR40243253","since":"2022-06-01","amended_by":"BGBl. I Nr. 58/2022"} -->
 
 **Aufzeichnungs- und Aufbewahrungspflicht**
-§ 17b. Der Arbeitgeber hat Aufzeichnungen über sämtliche geleisteten Arbeitsstunden von Lenkern zu führen und alle Lenkeraufzeichnungen mindestens 24 Monate lang aufzubewahren, wobei diese Frist bei einer Durchrechnung der Arbeitszeit mit dem Ende des Durchrechnungszeitraumes beginnt. Diese Aufzeichnungen sind dem Arbeitsinspektorat lückenlos und geordnet nach Lenker und Datum zur Verfügung zu stellen. Als Lenkeraufzeichnungen gelten neben sämtlichen herunter geladenen, übertragenen und gesicherten Daten im Sinne des § 17a Abs. 2 auch die Ausdrucke vom Kontrollgerät, Schaublätter, Arbeitszeitpläne, Fahrtenbücher sowie alle sonstigen Arbeitszeitaufzeichnungen.
+§ 17b. Der Arbeitgeber hat Aufzeichnungen über sämtliche geleisteten Arbeitsstunden von Lenkern zu führen und alle Lenkeraufzeichnungen mindestens 24 Monate lang aufzubewahren, wobei diese Frist bei einer Durchrechnung der Arbeitszeit mit dem Ende des Durchrechnungszeitraumes beginnt. Diese Aufzeichnungen sind dem Arbeitsinspektorat lückenlos und geordnet nach Lenker und Datum zur Verfügung zu stellen. Als Lenkeraufzeichnungen gelten neben sämtlichen herunter geladenen, übertragenen und gesicherten Daten im Sinne des § 17a Abs. 2 auch die Ausdrucke vom Kontrollgerät, Schaublätter, Arbeitszeitpläne, Fahrtenbücher sowie alle sonstigen Arbeitszeitaufzeichnungen einschließlich von Aufzeichnungen über das Verbringen der wöchentlichen Ruhezeit gemäß Art. 8 Abs. 8 der Verordnung (EG) Nr. 561/2006 in einer geeigneten Unterkunft.
 
 ## § 17c
 <!-- {"label":"§ 17c","id":"NOR40192202","since":"2017-07-01","amended_by":"BGBl. I Nr. 40/2017"} -->
@@ -571,7 +572,7 @@ auch wenn sie kurzfristig andere Tätigkeiten ausüben.
 § 18d. Für Arbeitnehmer gemäß § 18 Abs. 1 Z 6 kann durch Kollektivvertrag zugelassen werden, dass die gemäß § 12 zustehende tägliche Ruhezeit auf mindestens zehn Stunden verkürzt wird, wenn in der unmittelbar auf diese verkürzte Ruhezeit folgenden Arbeitszeit spätestens nach sechs Stunden neben der Ruhepause gemäß § 11 zusätzlich eine Ruhepause von 30 Minuten gewährt wird. § 12 Abs. 2 bleibt unberührt.
 
 ## § 18e
-<!-- {"label":"§ 18e","id":"NOR40177201","since":"2016-02-18","amended_by":"BGBl. I Nr. 152/2015"} -->
+<!-- {"label":"§ 18e","id":"NOR40243244","since":"2022-06-01","amended_by":"BGBl. I Nr. 58/2022"} -->
 
 **Fliegendes Personal**
 § 18e. (1) Soweit in diesem Bundesgesetz
@@ -587,7 +588,7 @@ nicht überschreiten. Die Jahresarbeitszeit ist möglichst gleichmäßig zu vert
 (3) Für das fliegende Personal von Luftfahrtunternehmen sind überdies folgende Bestimmungen anzuwenden:
 - 1. bei Flügen gemäß Art. 8 Z 1 der Verordnung (EU) Nr. 965/2012 der EU-Teilabschnitt FTL,
 - 2. bei Flügen gemäß Art. 8 Z 2 der Verordnung (EU) Nr. 965/2012 der EU-Teilabschnitt Q,
-- 3. bei allen anderen Flügen die Anhänge 1 und 2 der AOCV 2008
+- 3. bei allen anderen Flügen die AOCV 2008 samt ihrer Anhänge,
 jeweils einschließlich österreichischer Durchführungsvorschriften.
 (4) § 26 gilt unbeschadet der in den EU-Teilabschnitten FTL oder Q oder in der AOCV 2008 vorgesehenen Aufzeichnungspflichten.
 
@@ -660,7 +661,7 @@ zu unterbrechen.
 § 19. Für Arbeitnehmer gemäß § 1 Abs. 2 Z 5 lit. b darf die Arbeitsverpflichtung jenes Ausmaß nicht übersteigen, das von einer vollwertigen Arbeitskraft unter Einhaltung der wöchentlichen Arbeitszeit gemäß § 9 Abs. 1 bewältigt werden kann.
 
 ## § 19a
-<!-- {"label":"§ 19a","id":"NOR40206205","since":"2018-09-01","amended_by":"BGBl. I Nr. 53/2018"} -->
+<!-- {"label":"§ 19a","id":"NOR40243245","since":"2022-06-01","amended_by":"BGBl. I Nr. 58/2022"} -->
 
 **Sonderbestimmungen für bestimmte Arbeitnehmerinnen und Arbeitnehmer in öffentlichen Apotheken**
 § 19a. (1) Für Arbeitnehmerinnen und Arbeitnehmer, die als Apothekenleiterinnen bzw. Apothekenleiter oder als andere allgemein berufsberechtigte Apothekerinnen und Apotheker in öffentlichen Apotheken beschäftigt sind, gelten die Bestimmungen dieses Bundesgesetzes mit den folgenden Abweichungen.
@@ -683,11 +684,11 @@ schriftlich widerrufen werden.
 (5) Nach verlängerten Diensten von mehr als 13 Stunden ist die folgende Ruhezeit um jenes Ausmaß zu verlängern, um das der verlängerte Dienst 13 Stunden überstiegen hat, mindestens jedoch um elf Stunden. § 12a Abs. 4 bis 6 ist nicht anzuwenden.
 (6) Für Arbeitnehmerinnen und Arbeitnehmer, in deren Arbeitszeit nicht in erheblichem Umfang Arbeitsbereitschaft fällt, kann der Kollektivvertrag unbeschadet der nach § 7 Abs. 1 zulässigen Überstunden bis zu zehn weitere Überstunden zulassen.
 (7) Soweit nach § 8 des Apothekengesetzes sowie nach den dazu ergangenen Ausführungsvorschriften eine Dienstleistung in Form der Ruferreichbarkeit zulässig ist, darf mit der einzelnen Arbeitnehmerin bzw. dem einzelnen Arbeitnehmer Ruferreichbarkeit nur an 15 Tagen pro Monat vereinbart werden. Der Kollektivvertrag kann zulassen, dass Ruferreichbarkeit innerhalb eines Zeitraumes von 13 Kalenderwochen an 45 Tagen, jedoch höchstens an 30 aufeinanderfolgenden Tagen vereinbart werden kann.
-(8) Leistet eine Arbeitnehmerin bzw. ein Arbeitnehmer während eines Bereitschaftsdienstes gemäß Abs. 7 Arbeiten, -kann die tägliche Ruhezeit unterbrochen werden. Beträgt ein Ruhezeitteil mindestens acht Stunden, so ist innerhalb von zwei Wochen eine andere Ruhezeit um vier Stunden, in allen übrigen Fällen um sechs Stunden zu verlängern.
+(8) Leistet eine Arbeitnehmerin bzw. ein Arbeitnehmer während eines Bereitschaftsdienstes gemäß Abs. 7 Arbeiten, kann die tägliche Ruhezeit unterbrochen werden. Beträgt ein Ruhezeitteil mindestens acht Stunden, so ist innerhalb von zwei Wochen eine andere Ruhezeit um vier Stunden, in allen übrigen Fällen um sechs Stunden zu verlängern.
 (9) Für Arbeitnehmerinnen und Arbeitnehmer, die als Vertreterinnen und Vertreter für alleinarbeitende Apothekenleiterinnen und Apothekenleiter beschäftigt werden, sind ununterbrochene Bereitschaftsdienste in Ruferreichbarkeit höchstens in vier aufeinanderfolgenden Wochen zulässig. Nach einer solchen Bereitschaftsperiode ist ein arbeitsfreier Ausgleichszeitraum von zwei Tagen pro Woche der Vertretung zu gewähren. Das Dienstverhältnis endet frühestens nach Ende des Ausgleichszeitraumes. Der Abs. 8 Z 1 zweiter Satz und Z 2 zweiter Satz sind nicht anzuwenden.
 
 ## § 19b
-<!-- {"label":"§ 19b","id":"NOR40206206","since":"2018-09-01","amended_by":"BGBl. I Nr. 53/2018"} -->
+<!-- {"label":"§ 19b","id":"NOR40243246","since":"2022-06-01","amended_by":"BGBl. I Nr. 58/2022"} -->
 
 **ABSCHNITT 6a**
 **Vertragsrechtliche Bestimmungen**
@@ -695,15 +696,15 @@ schriftlich widerrufen werden.
 § 19b. (1) Dieser Abschnitt gilt für Arbeitsverhältnisse aller Art.
 (2) Dieser Abschnitt ist jedoch nicht auf Arbeitnehmer anzuwenden, die in einem Arbeitsverhältnis zu einer Gebietskörperschaft oder einem Gemeindeverband stehen. Die Bestimmungen dieses Abschnittes gelten jedoch für Arbeitnehmer, die in einem Arbeitsverhältnis zum Bund stehen, sofern für ihr Arbeitsverhältnis ein Kollektivvertrag wirksam ist.
 (3) Ausgenommen sind weiters
-- 1. Arbeiter im Sinne des Landarbeitsgesetzes 1984, BGBl. Nr. 287,
+- 1. Arbeiterinnen und Arbeiter im Sinne des LAG 2021;
 - 2. Arbeitnehmer, für die das Hausbesorgergesetz, BGBl. Nr. 16/1970, gilt;
 - 3. leitende Angestellte oder sonstige Arbeitnehmerinnen und Arbeitnehmer, denen maßgebliche selbständige Entscheidungsbefugnis übertragen ist und deren gesamte Arbeitszeit auf Grund der besonderen Merkmale der Tätigkeit
   - a) nicht gemessen bzw. im Voraus festgelegt wird, oder
   - b) von diesen Arbeitnehmerinnen bzw. Arbeitnehmern hinsichtlich Lage und Dauer selbst festgelegt werden kann;
-- 4. Heimarbeiter im Sinne des Heimarbeitsgesetz 1960, BGBl. Nr. 105/1961.
+- 4. Heimarbeiter im Sinne des Heimarbeitsgesetz 1960, BGBl. Nr. 105/1961;
 - 5. nahe Angehörige der Arbeitgeberin bzw. des Arbeitgebers (Eltern, volljährige Kinder, im gemeinsamen Haushalt lebende Ehegattin oder Ehegatte, eingetragene Partnerin oder Partner, sowie Lebensgefährtin oder Lebensgefährte, wenn seit mindestens drei Jahren ein gemeinsamer Haushalt besteht), deren gesamte Arbeitszeit auf Grund der besonderen Merkmale der Tätigkeit
   - a) nicht gemessen oder im Voraus festgelegt wird, oder
-  - b) von diesen Arbeitnehmerinnen bzw. Arbeitnehmern hinsichtlich Lage und Dauer selbst festgelegt werden kann;
+  - b) von diesen Arbeitnehmerinnen bzw. Arbeitnehmern hinsichtlich Lage und Dauer selbst festgelegt werden kann.
 (4) Von den §§ 19e und 19f sind weiters ausgenommen:
 - 1. Arbeitnehmer, die in einem Arbeitsverhältnis zu einer Stiftung, zu einem Fonds oder zu einer Anstalt stehen, sofern diese Einrichtungen von Organen einer Gebietskörperschaft oder von Personen verwaltet werden, die hiezu von Organen einer Gebietskörperschaft bestellt sind;
 - 2. Arbeitnehmer, für die die Vorschriften des Bäckereiarbeiter/innengesetzes 1996, BGBl. Nr. 410, gelten;
@@ -757,11 +758,11 @@ schriftlich widerrufen werden.
 (2) Für Guthaben an Normalarbeitszeit gebührt ein Zuschlag von 50%. Dies gilt nicht, wenn der Arbeitnehmer ohne wichtigen Grund vorzeitig austritt. Der Kollektivvertrag kann Abweichendes regeln.
 
 ## § 19f
-<!-- {"label":"§ 19f","id":"NOR40090342","since":"2008-01-01","amended_by":"BGBl. I Nr. 61/2007"} -->
+<!-- {"label":"§ 19f","id":"NOR40243247","since":"2022-06-01","amended_by":"BGBl. I Nr. 58/2022"} -->
 
 **Abbau von Zeitguthaben**
 § 19f. (1) Wird bei Durchrechnung der Normalarbeitszeit (§ 4 Abs. 4 und 6) mit einem Durchrechnungszeitraum von mehr als 26 Wochen der Zeitpunkt des Ausgleichs von Zeitguthaben nicht im Vorhinein festgelegt, und bestehen
-- 1. bei einem Durchrechnungszeitraum von bis zu 52 Wochen nach Ablauf des halben Durchrechnungszeitraumes
+- 1. bei einem Durchrechnungszeitraum von bis zu 52 Wochen nach Ablauf des halben Durchrechnungszeitraumes oder
 - 2. bei einem längeren Durchrechnungszeitraum nach Ablauf von 26 Wochen
 Zeitguthaben, ist der Ausgleichszeitpunkt binnen vier Wochen festzulegen oder der Ausgleich binnen 13 Wochen zu gewähren. Anderenfalls kann der Arbeitnehmer den Zeitpunkt des Ausgleichs mit einer Vorankündigungsfrist von vier Wochen selbst bestimmen, sofern nicht zwingende betriebliche Erfordernisse diesem Zeitpunkt entgegen stehen, oder eine Abgeltung in Geld verlangen. Durch Kollektivvertrag oder Betriebsvereinbarung können abweichende Regelungen getroffen werden.
 (2) Wird bei Überstundenarbeit, für die Zeitausgleich gebührt, der Zeitpunkt des Ausgleichs nicht im Vorhinein vereinbart, ist
@@ -777,12 +778,12 @@ Durch Kollektivvertrag können abweichende Regelungen getroffen werden.
 § 19g. Die dem Arbeitnehmer auf Grund dieses Abschnittes zustehenden Rechte können durch Arbeitsvertrag weder aufgehoben noch beschränkt werden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40196083","since":"2017-08-01","amended_by":"BGBl. I Nr. 126/2017"} -->
+<!-- {"label":"§ 20","id":"NOR40243248","since":"2022-06-01","amended_by":"BGBl. I Nr. 58/2022"} -->
 
 **ABSCHNITT 7**
 **Ausnahmen**
 **Außergewöhnliche Fälle**
-§ 20. (1) In außergewöhnlichen Fällen finden die Bestimmungen der §§ 3 bis 5a, 7 bis 9, 11, 12, 12a Abs. 4 bis 6, 13b bis 15b, 15e, 16, 18, 18a, 18b Abs. 1 und 3 bis 6, 18c Abs. 1, 18d, 18e, 18g bis 18i, 19d Abs. 3 Z 1 und 2, 20a und 20b Abs. 3 bis 6 keine Anwendung auf vorübergehende und unaufschiebbare Arbeiten, die
+§ 20. (1) In außergewöhnlichen Fällen finden die Bestimmungen der §§ 3 bis 5a, 7 bis 9, 11, 12, 12a Abs. 4 bis 6, 13b bis 15b, 15e, 16, 18, 18a, 18b Abs. 1 und 3 bis 6, 18c Abs. 1, 18d, 18e, 18g bis 18i, 19d Abs. 3 Z 1 und 2, 20a und 20b Abs. 3 bis 5 keine Anwendung auf vorübergehende und unaufschiebbare Arbeiten, die
 - a) zur Abwendung einer unmittelbaren Gefahr für die Sicherheit des Lebens oder für die Gesundheit von Menschen oder bei Notstand sofort vorgenommen werden müssen, oder
 - b) zur Behebung einer Betriebsstörung oder zur Verhütung des Verderbens von Gütern oder eines sonstigen unverhältnismäßigen wirtschaftlichen Sachschadens erforderlich sind, wenn unvorhergesehene und nicht zu verhindernde Gründe vorliegen und andere zumutbare Maßnahmen zur Erreichung dieses Zweckes nicht getroffen werden können.
 (2) Der Arbeitgeber hat die Vornahme von Arbeiten auf Grund des Abs. 1 ehestens, längstens jedoch binnen zehn Tagen nach Beginn der Arbeiten dem Arbeitsinspektorat schriftlich anzuzeigen. Die Anzeige hat die Gründe der Arbeitszeitverlängerung sowie die Anzahl der zur Mehrarbeit herangezogenen Arbeitnehmer zu enthalten. Die Aufgabe der Mitteilung bei der Post gilt als Erstattung der Anzeige.
@@ -866,7 +867,7 @@ Durch Kollektivvertrag können abweichende Regelungen getroffen werden.
 (3) Meldungen nach § 7 Abs. 4 und § 20 Abs. 2 sind von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40206210","since":"2018-09-01","amended_by":"BGBl. I Nr. 53/2018"} -->
+<!-- {"label":"§ 28","id":"NOR40243249","since":"2022-06-01","amended_by":"BGBl. I Nr. 58/2022"} -->
 
 **Strafbestimmungen**
 § 28. (1) Arbeitgeber, die
@@ -899,7 +900,7 @@ sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unt
 - 6. die Aufzeichnungspflichten gemäß § 15d verletzen;
 - 7. Verordnungen gemäß § 15e Abs. 1 oder § 17 Abs. 3 oder Regierungsübereinkommen gemäß § 15e Abs. 2 übertreten;
 - 8. Lenker über die gemäß § 16 Abs. 2 bis 4 zulässige Einsatzzeit hinaus einsetzen;
-- 9. nicht dafür sorgen, dass Lenkerinnen und Lenker das Fahrtenbuch gemäß § 17 Abs. 3 und 4 führen oder die ihre Pflichten gemäß § 17 Abs. 5 oder einer Verordnung nach § 17 Abs. 6 verletzen,
+- 9. nicht dafür sorgen, dass Lenkerinnen und Lenker das Lenkprotokoll gemäß § 17 Abs. 3 und 4 führen oder die ihre Pflichten gemäß § 17 Abs. 5 oder einer Verordnung nach § 17 Abs. 6 verletzen,
 sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 72 Euro bis 1 815 Euro, im Wiederholungsfall von 145 Euro bis 1 815 Euro zu bestrafen.
 (3a) Arbeitgeberinnen und Arbeitgeber, die
 - 1. die Pflichten betreffend das digitale Kontrollgerät gemäß § 17a verletzen;
@@ -912,11 +913,12 @@ sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unt
 - 1. Lenker über die gemäß Art. 6 Abs. 1 bis 3 der Verordnung (EG) Nr. 561/2006 zulässige Lenkzeit hinaus einsetzen;
 - 2. Lenkpausen gemäß Art. 7 der Verordnung (EG) Nr. 561/2006 nicht gewähren;
 - 3. die tägliche Ruhezeit gemäß Art. 8 Abs. 2, 4 oder 5 oder Art. 9 der Verordnung (EG) Nr. 561/2006 nicht gewähren;
-- 4. die Pflichten gemäß Art. 6 Abs. 5 oder Art. 12 Satz 2 der Verordnung (EG) Nr. 561/2006 verletzen;
+- 4. die Pflichten gemäß Art. 6 Abs. 5 oder die Aufzeichnungspflichten gemäß Art. 12 der Verordnung (EG) Nr. 561/2006 verletzen;
 - 5. die Pflichten gemäß Art. 10 Abs. 1 der Verordnung (EG) Nr. 561/2006 verletzen;
-- 6. nicht gemäß Art. 10 Abs. 2 der Verordnung (EG) Nr. 561/2006 dafür gesorgt haben, dass die Lenkerinnen und Lenker ihre Verpflichtungen gemäß der Verordnung (EU) Nr. 165/2014 sowie des Kapitels II der Verordnung (EG) Nr. 561/2006 einhalten;
+- 6. nicht gemäß Art. 10 Abs. 2 der Verordnung (EG) Nr. 561/2006 dafür gesorgt haben, dass die Lenkerinnen und Lenker ihre Verpflichtungen gemäß Kapitel II der Verordnung (EG) Nr. 561/2006 einhalten;
 - 7. die Pflichten betreffend den Linienfahrplan und den Arbeitszeitplan gemäß Art. 16 Abs. 2 und 3 der Verordnung (EG) Nr. 561/2006 verletzen;
-- 8. die Pflichten betreffend das Kontrollgerät, das Schaublatt, den Ausdruck oder die Fahrerkarte gemäß Art. 3 Abs. 1, Art. 26 ausgenommen Abs. 4 und 9, Art. 27, Art. 28, Art. 29 Abs. 2 bis 5, Art. 32 Abs. 1 bis 4 sowie Art. 33 bis 37 der Verordnung (EU) Nr. 165/2014 verletzen,
+- 8. die Pflichten betreffend das Kontrollgerät, das Schaublatt, den Ausdruck oder die Fahrerkarte gemäß Art. 3 Abs. 1, Art. 26 ausgenommen Abs. 4, 7a und 9, Art. 27, Art. 28, Art. 29 Abs. 2 bis 5, Art. 32 Abs. 1 bis 4, Art. 33 Abs. 1 und 2 sowie Art. 34 bis 37 der Verordnung (EU) Nr. 165/2014 verletzen;
+- 9. nicht gemäß Art. 33 Abs. 3 der Verordnung (EU) Nr. 165/2014 dafür gesorgt haben, dass die Lenkerinnen und Lenker ihre Verpflichtungen gemäß dieser Verordnung einhalten,
 sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe gemäß Abs. 6 zu bestrafen.
 (6) Sind Übertretungen gemäß Abs. 5 nach Anhang III der Richtlinie 2006/22/EG als
 - 1. leichte Übertretungen eingestuft oder in diesem Anhang nicht erwähnt, sind die Arbeitgeberinnen und Arbeitgeber
@@ -929,7 +931,7 @@ zu bestrafen.
 (7) Arbeitgeber, die den Bestimmungen
 - 1. des § 18e Abs. 2,
 - 2. der EU-Teilabschnitte FTL oder Q einschließlich österreichischer Durchführungsvorschriften, oder
-- 3. der Anhänge 1 und 2 der AOCV 2008 einschließlich österreichischer Durchführungsvorschriften
+- 3. der AOCV 2008 samt ihrer Anhänge einschließlich österreichischer Durchführungsvorschriften
 zuwiderhandeln, sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 218 Euro bis 2 180 Euro, im Wiederholungsfall von 360 Euro bis 3 600 Euro, zu bestrafen.
 (8) Auch Verstöße gegen die Aufzeichnungspflichten gemäß § 18b Abs. 7, § 18c Abs. 2 sowie § 26 Abs. 1 bis 5 sind hinsichtlich jedes einzelnen Arbeitnehmers gesondert zu bestrafen, wenn durch das Fehlen der Aufzeichnungen die Feststellung der tatsächlich geleisteten Arbeitszeit unmöglich oder unzumutbar wird.
 (9) Im Falle des § 13a Abs. 2 genügt abweichend von § 44a Z 2 des Verwaltungsstrafgesetzes 1991 (VStG), BGBl. Nr. 52, als Angabe der verletzten Verwaltungsvorschrift die Angabe des entsprechenden Gebotes oder Verbotes der Verordnung (EG) Nr. 561/2006.
@@ -988,7 +990,7 @@ S. 415/1944.
 § 31. Bescheide, die auf Grund von durch dieses Bundesgesetz außer Kraft gesetzten Arbeitszeitvorschriften erlassen wurden, verlieren spätestens mit dem Ablauf von drei Monaten nach dem Inkrafttreten dieses Bundesgesetzes ihre Wirksamkeit.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40188876","since":"2017-01-01","amended_by":"BGBl. I Nr. 114/2016"} -->
+<!-- {"label":"§ 32","id":"NOR40243250","since":"2022-06-01","amended_by":"BGBl. I Nr. 58/2022"} -->
 
 **Bezugnahme auf Richtlinien**
 § 32. Durch dieses Bundesgesetz werden folgende Richtlinien der Europäischen Union umgesetzt:
@@ -999,7 +1001,7 @@ S. 415/1944.
 - 5. Richtlinie 2000/79/EG des Rates vom 27. November 2000 über die Durchführung der von der Vereinigung Europäischer Fluggesellschaften (AEA), der Europäischen Transportarbeiter-Föderation (ETF), der European Cockpit Association (ECA), der European Regions Airline Association (ERA) und der International Air Carrier Association (IACA) geschlossenen Europäischen Vereinbarung über die Arbeitszeitorganisation für das fliegende Personal der Zivilluftfahrt (ABl. Nr. L 302 vom 01.12.2000 S. 57);
 - 6. Richtlinie 2002/15/EG des Europäischen Parlaments und des Rates vom 11. März 2002 zur Regelung der Arbeitszeit von Personen, die Fahrtätigkeiten im Bereich des Straßentransportes ausüben (ABl. Nr. L 80 vom 23.03.2002 S. 35);
 - 7. Richtlinie 2005/47/EG des Europäischen Parlaments und des Rates vom 18. Juli 2005 betreffend die Vereinbarung zwischen der Gemeinschaft der Europäischen Bahnen (CER) und der Europäischen Transportarbeiter-Föderation (ETF) über bestimmte Aspekte der Einsatzbedingungen des fahrenden Personals im interoperablen grenzüberschreitenden Verkehr im Eisenbahnsektor (ABl. Nr. L 195 vom 27.07.2005, S. 15);
-- 8. Richtlinie 2006/22/EG des Europäischen Parlaments und des Rates vom 15. März 2006 über die Mindestbedingungen für die Durchführung der Verordnungen (EWG) Nr. 3820/85 und (EWG) Nr. 3821/85 des Rates über Sozialvorschriften für Tätigkeiten im Kraftverkehr sowie zur Aufhebung der Richtlinie 88/599/EWG des Rates, ABl. Nr. L 102 vom 11.4.2006 S. 35, zuletzt geändert durch die Verordnung (EU) 2016/403, ABl. Nr. L 74 vom 19.03.2016 S. 8;
+- 8. Richtlinie 2006/22/EG des Europäischen Parlaments und des Rates vom 15. März 2006 über die Mindestbedingungen für die Durchführung der Verordnungen (EWG) Nr. 3820/85 und (EWG) Nr. 3821/85 des Rates über Sozialvorschriften für Tätigkeiten im Kraftverkehr sowie zur Aufhebung der Richtlinie 88/599/EWG des Rates, ABl. Nr. L 102 vom 11.4.2006 S. 35, in der Fassung der Richtlinie (EU) Nr. 2020/1057 vom 15. Juli 2020, ABl. Nr. L 249 vom 31.07.2020 S. 49;
 - 9. Richtlinie 2014/112/EU zur Durchführung der von der Europäischen Binnenschifffahrts Union (EBU), der Europäischen Schifferorganisation (ESO) und der Europäischen Transportarbeiter-Föderation (ETF) geschlossenen Europäischen Vereinbarung über die Regelung bestimmter Aspekte der Arbeitszeitgestaltung in der Binnenschifffahrt, ABl. Nr. L 367 vom 23.12.2014 S. 86.
 
 ## § 32a
@@ -1034,17 +1036,17 @@ S. 415/1944.
 (10) Bestehende Gleitzeitvereinbarungen bleiben aufrecht. Regelungen in Kollektivverträgen und Betriebsvereinbarungen, die für die Arbeitnehmerinnen und Arbeitnehmer günstigere Bestimmungen vorsehen, werden durch die Änderungen des Bundesgesetzes BGBl. I Nr. 53/2018 nicht berührt.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40166523","since":"2016-06-15","amended_by":"BGBl. I Nr. 94/2014"} -->
+<!-- {"label":"§ 33","id":"NOR40243251","since":"2022-06-01","amended_by":"BGBl. I Nr. 58/2022"} -->
 
 **Inkrafttreten und Vollziehung**
 § 33. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt wird, am 5. Jänner 1970 in Kraft.
 (2) Die Bestimmung des § 12 Abs. 3 betreffend die ununterbrochene Wochenruhe tritt mit der gemäß § 12 Abs. 4 zu erlassenden Verordnung in Kraft.
 (3) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. hinsichtlich § 26 Abs. 7 und § 27 Abs. 3 der Bundesminister für Finanzen;
-- 2. hinsichtlich des § 15f der Bundesminister für Justiz;
+- 1. hinsichtlich § 26 Abs. 7 und § 27 Abs. 3 die Bundesministerin bzw. der Bundesminister für Finanzen;
+- 2. hinsichtlich des § 15f die Bundesministerin bzw. der Bundesminister für Justiz;
 - 3. hinsichtlich des § 15e Abs. 2 die Bundesregierung;
-- 4. im Übrigen der Bundesminister für Arbeit, Soziales und Konsumentenschutz.
-(4) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz ist auch mit der Vollziehung der Verordnung (EG) Nr. 561/2006 und der Verordnung (EU) Nr. 165/2014 betraut.
+- 4. im Übrigen die Bundesministerin bzw. der Bundesminister für Arbeit.
+(4) Die Bundesministerin bzw. der Bundesminister für Arbeit ist auch mit der Vollziehung der Verordnung (EG) Nr. 561/2006 und der Verordnung (EU) Nr. 165/2014 betraut.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40243252","since":"2022-04-15","amended_by":"BGBl. I Nr. 58/2022"} -->

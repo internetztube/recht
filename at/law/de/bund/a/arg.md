@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitsruhegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40206216","since":"2018-09-01","amended_by":"BGBl. I Nr. 53/2018"} -->
+<!-- {"label":"§ 1","id":"NOR40243255","since":"2022-06-01","amended_by":"BGBl. I Nr. 58/2022"} -->
 
 **1. ABSCHNITT**
 **Geltungsbereich**
@@ -34,7 +34,7 @@ language_status: "official"
   - a) das Hausbesorgergesetz, BGBl. Nr. 16/1970;
   - b) das Hausgehilfen- und Hausangestelltengesetz, BGBl. Nr. 235/1962;
   - c) das Bundesgesetz über die Beschäftigung von Kindern und Jugendlichen 1987, BGBl. Nr. 599;
-  - d) das Landarbeitsgesetz 1984, BGBl. Nr. 287;
+  - d) das Landarbeitsgesetz 2021, BGBl. I Nr. 78/2021;
   - e) das Seeschifffahrtsgesetz, BGBl. Nr. 174/1981, soweit für diese Arbeitnehmer kollektivvertragliche Regelungen entsprechend § 4 des Anhanges der Richtlinie 1999/63/EG gelten;
 - 7. Arbeitnehmer, die dem Bäckereiarbeiter/innengesetz 1996, BGBl. Nr. 410/1996, unterliegen;
 - 8. Arbeitnehmer, die in Theaterunternehmen im Sinne des § 1 Abs. 2 des Theaterarbeitsgesetzes (TAG), BGBl. I Nr. 100/2010, beschäftigt sind;
@@ -73,17 +73,15 @@ language_status: "official"
 § 4. Der Arbeitnehmer, der nach der für ihn geltenden Arbeitszeiteinteilung während der Zeit der Wochenendruhe beschäftigt wird, hat in jeder Kalenderwoche an Stelle der Wochenendruhe Anspruch auf eine ununterbrochene Ruhezeit von 36 Stunden (Wochenruhe). Die Wochenruhe hat einen ganzen Wochentag einzuschließen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40213418","since":"2019-03-22","amended_by":"BGBl. I Nr. 22/2019"} -->
+<!-- {"label":"§ 5","id":"NOR40243256","since":"2022-06-01","amended_by":"BGBl. I Nr. 58/2022"} -->
 
 **Abweichende Regelung der wöchentlichen Ruhezeit**
 § 5. (1) Zur Ermöglichung der Schichtarbeit kann im Schichtplan die wöchentliche Ruhezeit abweichend von den §§ 3 und 4 geregelt werden.
 (2) Das Ausmaß der wöchentlichen Ruhezeit kann in den Fällen des Abs. 1 bis auf 24 Stunden gekürzt werden. In einem Durchrechnungszeitraum von vier Wochen muß dem Arbeitnehmer jedoch eine durchschnittliche wöchentliche Ruhezeit von 36 Stunden gesichert sein. Zur Berechnung dürfen nur mindestens 24stündige Ruhezeiten herangezogen werden.
-(3) Der/die Bundesminister/in für Arbeit, Soziales, Gesundheit und Konsumentenschutz (Anm. 1) kann auf Antrag des Arbeitgebers nach Anhörung der gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer abweichend von Abs. 2 Schichtpläne zulassen. Sie können die wöchentliche Ruhezeit von mindestens 24 Stunden unterschreiten oder den vierwöchigen Durchrechnungszeitraum überschreiten, wenn dies aus wichtigen Gründen erforderlich und mit den Interessen der Arbeitnehmer vereinbar ist. Solche Schichtpläne können befristet werden.
-(4) Der/die Bundesminister/in für Arbeit, Soziales, Gesundheit und Konsumentenschutz (Anm. 1) hat Ausnahmen gemäß Abs. 3 von Amts wegen oder auf Antrag einer der gesetzlichen Interessenvertretungen der Arbeitgeber oder Arbeitnehmer, des Arbeitgebers oder von Organen der Arbeitnehmerschaft des Betriebes abzuändern oder zu widerrufen, wenn die Voraussetzungen des Abs. 3 nicht mehr vorliegen.
+(3) Die Bundesministerin bzw. der Bundesminister für Arbeit kann auf Antrag des Arbeitgebers nach Anhörung der gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer abweichend von Abs. 2 Schichtpläne zulassen. Sie können die wöchentliche Ruhezeit von mindestens 24 Stunden unterschreiten oder den vierwöchigen Durchrechnungszeitraum überschreiten, wenn dies aus wichtigen Gründen erforderlich und mit den Interessen der Arbeitnehmer vereinbar ist. Solche Schichtpläne können befristet werden.
+(4) Die Bundesministerin bzw. der Bundesminister für Arbeit hat Ausnahmen gemäß Abs. 3 von Amts wegen oder auf Antrag einer der gesetzlichen Interessenvertretungen der Arbeitgeber oder Arbeitnehmer, des Arbeitgebers oder von Organen der Arbeitnehmerschaft des Betriebes abzuändern oder zu widerrufen, wenn die Voraussetzungen des Abs. 3 nicht mehr vorliegen.
 (5) Für Arbeitnehmer, die auf im öffentlichen Interesse betriebenen Großbaustellen oder auf Baustellen der Wildbach- und Lawinenverbauung in Gebirgsregionen beschäftigt sind, kann durch Kollektivvertrag die wöchentliche Ruhezeit abweichend von den §§ 3 und 4 geregelt werden. Die wöchentliche Ruhezeit kann für einzelne Wochen gekürzt werden oder zur Gänze entfallen, wenn in einem vierwöchigen Durchrechnungszeitraum eine durchschnittliche wöchentliche Ruhezeit von 36 Stunden gesichert ist. Abs. 2 dritter Satz gilt sinngemäß.
 (6) Für Arbeitnehmer, die bei der Herstellung oder beim Vertrieb von Tageszeitungen und Montagfrühblättern beschäftigt sind, kann durch Kollektivvertrag die wöchentliche Ruhezeit abweichend von den §§ 3 und 4 geregelt werden. Die wöchentliche Ruhezeit kann bis auf 24 Stunden gekürzt werden, wenn in einem vierwöchigen Durchrechnungszeitraum eine durchschnittliche wöchentliche Ruhezeit von 36 Stunden gesichert ist. Abs. 2 dritter Satz gilt sinngemäß.
-(__________
-Anm. 1: Art. 1 Z 1 der Novelle BGBl. I Nr. 22/2019 lautet: „In § 5 Abs. 3 und 4, § 13 Abs. 3, § 15 Abs. 1 und 2, § 33a Abs. 21 sowie § 34 Abs. 1 Z 3 und 4 wird der Ausdruck „der Bundesminister für Arbeit, Soziales und Konsumentenschutz“ jeweils durch den Ausdruck „der/die Bundesminister/in für Arbeit, Soziales, Gesundheit und Konsumentenschutz“, ... ersetzt.“. Richtig wäre für § 5 Abs. 3 und 4: „... wird der Ausdruck „Der Bundesminister für Arbeit, Soziales und Konsumentenschutz“ jeweils durch den Ausdruck „Der/die Bundesminister/in für Arbeit, Soziales, Gesundheit und Konsumentenschutz“, ... ersetzt.“.)
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12099993","since":"1984-07-01"} -->
@@ -130,13 +128,13 @@ Anm. 1: Art. 1 Z 1 der Novelle BGBl. I Nr. 22/2019 lautet: „In § 5 Abs. 3 und
 (2) Der Arbeitnehmer hat diesen Anspruch bei Vereinbarung der Wochenend- oder Feiertagsarbeit, spätestens jedoch zwei Tage vorher, bei späterer Vereinbarung sofort, dem Arbeitgeber gegenüber geltend zu machen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12099997","since":"1984-07-01"} -->
+<!-- {"label":"§ 9","id":"NOR40243257","since":"2022-06-01","amended_by":"BGBl. I Nr. 58/2022"} -->
 
 **Entgelt für Feiertage und Ersatzruhe**
 § 9. (1) Der Arbeitnehmer behält für die infolge eines Feiertages oder der Ersatzruhe (§ 6) ausgefallene Arbeit seinen Anspruch auf Entgelt.
 (2) Dem Arbeitnehmer gebührt jenes Entgelt, das er erhalten hätte, wenn die Arbeit nicht aus den im Abs. 1 genannten Gründen ausgefallen wäre.
 (3) Bei Akkord-, Stück- oder Gedinglöhnen, akkordähnlichen oder sonstigen leistungsbezogenen Prämien oder Entgelten ist das fortzuzahlende Entgelt nach dem Durchschnitt der letzten 13 voll gearbeiteten Wochen unter Ausscheidung nur ausnahmsweise geleisteter Arbeiten zu berechnen. Hat der Arbeitnehmer nach Antritt des Arbeitsverhältnisses noch keine 13 Wochen voll gearbeitet, so ist das Entgelt nach dem Durchschnitt der seit Antritt des Arbeitsverhältnisses voll gearbeiteten Zeiten zu berechnen.
-(4) Durch Kollektivvertrag im Sinne des § 18 Abs. 4 Arbeitsverfassungsgesetz, BGBl. Nr. 22/1974, kann geregelt werden, welche Leistungen des Arbeitgebers als Entgelt anzusehen sind. Die Berechnungsart für die Ermittlung der Höhe des Entgeltes kann durch Kollektivvertrag abweichend von Abs. 2 und 3 geregelt werden.
+(4) Durch Kollektivvertrag im Sinne des § 18 Abs. 4 Arbeitsverfassungsgesetz (ArbVG), BGBl. Nr. 22/1974, kann geregelt werden, welche Leistungen des Arbeitgebers als Entgelt anzusehen sind. Die Berechnungsart für die Ermittlung der Höhe des Entgeltes kann durch Kollektivvertrag abweichend von Abs. 2 und 3 geregelt werden.
 (5) Der Arbeitnehmer, der während der Feiertagsruhe beschäftigt wird, hat außer dem Entgelt nach Abs. 1 Anspruch auf das für die geleistete Arbeit gebührende Entgelt, es sei denn, es wird Zeitausgleich im Sinne des § 7 Abs. 6 vereinbart.
 
 ## § 10
@@ -195,26 +193,24 @@ Anm. 1: Art. 1 Z 1 der Novelle BGBl. I Nr. 22/2019 lautet: „In § 5 Abs. 3 und
 (2) Soweit dies nach der Art der Tätigkeit zweckmäßig ist, hat der Kollektivvertrag die nach Abs. 1 zulässigen Arbeiten einzeln anzuführen und das für die Durchführung notwendige Zeitausmaß festzulegen.
 
 ## § 12b
-<!-- {"label":"§ 12b","id":"NOR40206217","since":"2018-09-01","amended_by":"BGBl. I Nr. 53/2018"} -->
+<!-- {"label":"§ 12b","id":"NOR40243258","since":"2022-06-01","amended_by":"BGBl. I Nr. 58/2022"} -->
 
 **Vorübergehend auftretender besonderer Arbeitsbedarf**
 § 12b. (1) Bei vorübergehend auftretendem besonderem Arbeitsbedarf können durch Betriebsvereinbarung Ausnahmen von der Wochenend- und Feiertagsruhe an vier Wochenenden oder Feiertagen pro Arbeitnehmerin bzw. Arbeitnehmer und Jahr zugelassen werden. Eine Ausnahme von der Wochenendruhe kann nicht an vier auf einander folgenden Wochenenden erfolgen.
 (2) Für Verkaufstätigkeiten nach dem Öffnungszeitengesetz gilt Abs. 1 nicht.
-(3) In Betrieben ohne Betriebsrat kann Wochenend- und Feiertagsarbeit nach Abs. 1 und 2 schriftlich mit den einzelnen Arbeitnehmerinnen und Arbeitnehmern vereinbart werden. In diesem Fall steht es den Arbeitnehmerinnen und Arbeitnehmern frei, solche Wochenend- und Feiertagsarbeit ohne Angabe von Gründen abzulehnen. Sie dürfen deswegen nicht benachteiligt werden, insbesondere hinsichtlich des Entgelts, der Aufstiegsmöglichkeiten und der Versetzung. Werden Arbeitnehmerinnen und Arbeitnehmer deswegen gekündigt, können sie die Kündigung innerhalb einer Frist von zwei Wochen bei Gericht anfechten. § 105 Abs. 5 des Arbeitsverfassungsgesetzes (ArbVG), BGBl. Nr. 22/1974 gilt sinngemäß.
+(3) In Betrieben ohne Betriebsrat kann Wochenend- und Feiertagsarbeit nach Abs. 1 und 2 schriftlich mit den einzelnen Arbeitnehmerinnen und Arbeitnehmern vereinbart werden. In diesem Fall steht es den Arbeitnehmerinnen und Arbeitnehmern frei, solche Wochenend- und Feiertagsarbeit ohne Angabe von Gründen abzulehnen. Sie dürfen deswegen nicht benachteiligt werden, insbesondere hinsichtlich des Entgelts, der Aufstiegsmöglichkeiten und der Versetzung. Werden Arbeitnehmerinnen und Arbeitnehmer deswegen gekündigt, können sie die Kündigung innerhalb einer Frist von zwei Wochen bei Gericht anfechten. § 105 Abs. 5 ArbVG gilt sinngemäß.
 (4) Die Betriebsvereinbarung bzw. die schriftliche Einzelvereinbarung muss, sofern sie für wiederkehrende Ereignisse abgeschlossen wird, den Anlass umschreiben.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40115231","since":"2009-12-31","amended_by":"BGBl. I Nr. 149/2009"} -->
+<!-- {"label":"§ 13","id":"NOR40243259","since":"2022-06-01","amended_by":"BGBl. I Nr. 58/2022"} -->
 
 **Ausnahmen durch Verordnung des Landeshauptmannes**
 § 13. (1) Der Landeshauptmann kann neben den gemäß § 12 Abs. 1 und 2 zulässigen Ausnahmen nach Anhörung der zuständigen gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer durch Verordnung weitere Ausnahmen zulassen, wenn
 - 1. nicht bereits eine Ausnahme im Sinne dieses Bundesgesetzes, insbesondere durch den Ausnahmenkatalog gemäß § 12 Abs. 1, für den zu regelnden Bereich besteht und
 - 2. ein außergewöhnlicher regionaler Bedarf für Versorgungsleistungen gegeben ist.
 (2) Verordnungen im Sinne des Abs. 1 haben den örtlichen Geltungsbereich, die Tätigkeiten, die Zeiträume und das maximale Zeitausmaß, während dem die Beschäftigung von Arbeitnehmern zulässig ist, genau zu bezeichnen. Arbeiten, die im unmittelbaren Zusammenhang mit den nach Abs. 1 zulässigen Arbeiten stehen oder ohne die diese nicht durchführbar wären, sind zuzulassen, soweit sie nicht vor oder nach der Wochenend- oder Feiertagsruhe vorgenommen werden können.
-(3) Verordnungen gemäß Abs. 1 sind dem Bundesminister für Arbeit, Soziales und Konsumentenschutz (Anm. 1) jeweils zur Kenntnis zu bringen.
+(3) Verordnungen gemäß Abs. 1 sind der Bundesministerin bzw. dem Bundesminister für Arbeit jeweils zur Kenntnis zu bringen.
 (4) Abs. 1 bis 3 gelten nicht für Verkaufstätigkeiten nach dem Öffnungszeitengesetz 2003, BGBl. I Nr. 48/2003.
-(________________
-Anm. 1: Art. 1 Z 1 der Novelle BGBl. I Nr. 22/2019 lautet: „In § 5 Abs. 3 und 4, § 13 Abs. 3, § 15 Abs. 1 und 2, § 33a Abs. 21 sowie § 34 Abs. 1 Z 3 und 4 wird der Ausdruck „der Bundesminister für Arbeit, Soziales und Konsumentenschutz“ jeweils durch den Ausdruck „der/die Bundesminister/in für Arbeit, Soziales, Gesundheit und Konsumentenschutz“, ... ersetzt.“. Diese Anordnung konnte nicht durchgeführt werden.)
 
 ## § 13a
 <!-- {"label":"§ 13a","id":"NOR40042425","since":"2003-08-01","amended_by":"BGBl. I Nr. 48/2003"} -->
@@ -229,19 +225,17 @@ Anm. 1: Art. 1 Z 1 der Novelle BGBl. I Nr. 22/2019 lautet: „In § 5 Abs. 3 und
 § 14. Durch Verordnung sind Ausnahmen von der Wochenend- oder Feiertagsruhe für die Arbeitnehmer bestimmter Betriebe zuzulassen, wenn es das öffentliche Interesse infolge besonders schwerwiegender Umstände erfordert.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40213421","since":"2019-03-22","amended_by":"BGBl. I Nr. 22/2019"} -->
+<!-- {"label":"§ 15","id":"NOR40243260","since":"2022-06-01","amended_by":"BGBl. I Nr. 58/2022"} -->
 
 **Ausnahmen in Einzelfällen**
-§ 15. (1) Der/die Bundesminister/in für Arbeit, Soziales, Gesundheit und Konsumentenschutz (Anm. 1) hat auf Antrag des Arbeitgebers nach Anhörung der gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer für bestimmte Arbeitnehmer eines Betriebes eine Ausnahme von der Wochenend- und Feiertagsruhe zuzulassen, wenn dies im Einzelfall infolge der Neuerrichtung oder Änderung einer Betriebsanlage oder der Einführung eines neuen Verfahrens aus den im § 12 Abs. 1 Z 4, 6 und 7 genannten Gründen erforderlich ist.
-(2) Der/die Bundesminister/in für Arbeit, Soziales, Gesundheit und Konsumentenschutz (Anm. 1) hat auf Antrag des Arbeitgebers nach Anhörung der gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer für bestimmte Arbeitnehmer eines Bergbaubetriebes eine Ausnahme von den Bestimmungen der Wochenend- und Feiertagsruhe zuzulassen, wenn dies
+§ 15. (1) Die Bundesministerin bzw. der Bundesminister für Arbeit hat auf Antrag des Arbeitgebers nach Anhörung der gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer für bestimmte Arbeitnehmer eines Betriebes eine Ausnahme von der Wochenend- und Feiertagsruhe zuzulassen, wenn dies im Einzelfall infolge der Neuerrichtung oder Änderung einer Betriebsanlage oder der Einführung eines neuen Verfahrens aus den im § 12 Abs. 1 Z 4, 6 und 7 genannten Gründen erforderlich ist.
+(2) Die Bundesministerin bzw. der Bundesminister für Arbeit hat auf Antrag des Arbeitgebers nach Anhörung der gesetzlichen Interessenvertretungen der Arbeitgeber und Arbeitnehmer für bestimmte Arbeitnehmer eines Bergbaubetriebes eine Ausnahme von den Bestimmungen der Wochenend- und Feiertagsruhe zuzulassen, wenn dies
 - 1. infolge der Neuerrichtung oder Änderung einer Bergbauanlage oder der Einführung eines neuen Verfahrens aus technologischen Gründen,
 - 2. infolge von Betriebsunterbrechungen durch außergewöhnliche Ereignisse,
 - 3. durch besondere Witterungseinflüsse bis zum Ausgleich entstandener Folgen,
 - 4. zur Überbrückung von Versorgungsengpässen oder
 - 5. unverzüglich zur Sicherstellung der Versorgung mit mineralischen Rohstoffen
 erforderlich ist.
-(__________
-Anm. 1: Art. 1 Z 1 der Novelle BGBl. I Nr. 22/2019 lautet: „In § 5 Abs. 3 und 4, § 13 Abs. 3, § 15 Abs. 1 und 2, § 33a Abs. 21 sowie § 34 Abs. 1 Z 3 und 4 wird der Ausdruck „der Bundesminister für Arbeit, Soziales und Konsumentenschutz“ jeweils durch den Ausdruck „der/die Bundesminister/in für Arbeit, Soziales, Gesundheit und Konsumentenschutz“, ... ersetzt.“. Richtig wäre für § 15 Abs. 1 und 2: „... wird der Ausdruck „Der Bundesminister für Arbeit, Soziales und Konsumentenschutz“ jeweils durch den Ausdruck „Der/die Bundesminister/in für Arbeit, Soziales, Gesundheit und Konsumentenschutz“, ... ersetzt.“.)
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40022361","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
@@ -421,19 +415,19 @@ es sei denn, dass diese Verstöße auf den Eintritt des Schadens oder die Schade
 (2) An Bord von Schiffen, die unter das Seeschifffahrtsgesetz fallen, sind die Unterlagen gemäß Abs. 1 überdies in den Arbeitssprachen und in Englisch anzubringen bzw. zu führen und haben den Standardmustern der Anhänge I und II der Richtlinie 1999/95/EG zu entsprechen. Eine schriftlich vom Arbeitgeber und vom Arbeitnehmer bestätigte Kopie der Arbeitszeitaufzeichnung ist dem Arbeitnehmer auszuhändigen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40213422","since":"2019-03-22","amended_by":"BGBl. I Nr. 22/2019"} -->
+<!-- {"label":"§ 26","id":"NOR40243261","since":"2022-06-01","amended_by":"BGBl. I Nr. 58/2022"} -->
 
 **Behördenzuständigkeit und Verfahrensvorschriften**
 § 26. (1) Die nach diesem Bundesgesetz den Arbeitsinspektoraten zustehenden Aufgaben und Befugnisse sind in den vom Wirkungsbereich der Arbeitsinspektion ausgenommenen Betrieben von den zur Wahrung des Arbeitnehmerschutzes sonst berufenen Behörden wahrzunehmen.
-(2) Die den Arbeitsinspektoraten nach diesem Bundesgesetz zustehenden Aufgaben und Befugnisse, die sich über den Wirkungsbereich eines Arbeitsinspektorates hinaus erstrecken, sind vom/von der Bundesminister/in für Arbeit, Soziales, Gesundheit und Konsumentenschutz wahrzunehmen.
+(2) Die den Arbeitsinspektoraten nach diesem Bundesgesetz zustehenden Aufgaben und Befugnisse, die sich über den Wirkungsbereich eines Arbeitsinspektorates hinaus erstrecken, sind von der Bundesministerin bzw. vom Bundesminister für Arbeit wahrzunehmen.
 (3) Anzeigen gemäß § 11 Abs. 2 und 4 sind von Stempel- und Rechtsgebühren des Bundes befreit.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40177212","since":"2016-02-18","amended_by":"BGBl. I Nr. 152/2015"} -->
+<!-- {"label":"§ 27","id":"NOR40243262","since":"2022-06-01","amended_by":"BGBl. I Nr. 58/2022"} -->
 
 **Strafbestimmungen**
 § 27. (1) Arbeitgeber, die den §§ 3, 4, 5 Abs. 1 und 2, §§ 6, 6a, 7, 8 und 9 Abs. 1 bis 3 und 5 oder den §§ 10 bis 22b, 22c zweiter Satz, 22f sowie 24 bis 25a zuwiderhandeln, sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 72 Euro bis 2 180 Euro, im Wiederholungsfall von 145 Euro bis 2 180 Euro zu bestrafen.
-(2) Ebenso sind Arbeitgeber zu bestrafen, die die wöchentliche Ruhezeit gemäß Art. 8 Abs. 6 bis 7 oder Art. 12 Satz 2 der Verordnung (EG) Nr. 561/2006 nicht gewähren.
+(2) Ebenso sind Arbeitgeberinnen bzw. Arbeitgeber zu bestrafen, die die wöchentliche Ruhezeit gemäß Art. 8 Abs. 6 bis 8a der Verordnung (EG) Nr. 561/2006 nicht gewähren oder die Aufzeichnungspflichten gemäß Art. 12 dieser Verordnung verletzen.
 (2a) Ebenso sind Arbeitgeberinnen und Arbeitgeber zu bestrafen, die in Bezug auf wöchentliche Ruhezeiten den Bestimmungen der EU-Teilabschnitte FTL oder Q einschließlich österreichischer Durchführungsvorschriften zuwiderhandeln.
 (2b) Abweichend von Abs. 1 sind Arbeitgeber, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde im Wiederholungsfall mit einer Geldstrafe von 218 Euro bis 3 600 Euro zu bestrafen, wenn die wöchentliche Ruhezeit weniger als 24 Stunden betragen hat, soweit nicht eine kürzere Ruhezeit zulässig ist.
 (2c) Sind Übertretungen gemäß Abs. 2 nach Anhang III der Richtlinie 2006/22/EG als
@@ -443,8 +437,7 @@ es sei denn, dass diese Verstöße auf den Eintritt des Schadens oder die Schade
 zu bestrafen.
 (3) Besteht bei einer Bezirksverwaltungsbehörde der Verdacht einer Zuwiderhandlung durch ein Organ einer Gebietskörperschaft, so hat die Behörde, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, welchem das der Zuwiderhandlung verdächtigte Organ untersteht, in allen anderen Fällen aber eine Anzeige an die Aufsichtsbehörde zu erstatten.
 (4) Im Falle des § 22a Abs. 1 zweiter Satz genügt abweichend von § 44a Z 2 des Verwaltungsstrafgesetzes 1991 (VStG), BGBl. Nr. 52, als Angabe der verletzten Verwaltungsvorschrift die Angabe des entsprechenden Gebotes oder Verbotes der Verordnung (EG) Nr. 561/2006.
-(5) Für Verstöße gegen die in Abs. 2 genannten Rechtsvorschriften im internationalen Straßenverkehr beträgt die Verjährungsfrist abweichend von § 31 Abs. 2 VStG ein Jahr.
-(6) Wurden Verwaltungsübertretungen nach den Abs. 1 und 2 nicht im Inland begangen, gelten sie an jenem Ort begangen, an dem sie festgestellt wurden.
+(5) Wurden Verwaltungsübertretungen nach den Abs. 1 und 2 nicht im Inland begangen, gelten sie an jenem Ort begangen, an dem sie festgestellt wurden.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR12100016","since":"1984-07-01"} -->
@@ -511,7 +504,7 @@ zu bestrafen.
 § 32a. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 32b
-<!-- {"label":"§ 32b","id":"NOR40188881","since":"2017-01-01","amended_by":"BGBl. I Nr. 114/2016"} -->
+<!-- {"label":"§ 32b","id":"NOR40243263","since":"2022-06-01","amended_by":"BGBl. I Nr. 58/2022"} -->
 
 **Bezugnahme auf Richtlinien**
 § 32b. Durch dieses Bundesgesetz werden folgende Richtlinien der Europäischen Union umgesetzt:
@@ -522,7 +515,7 @@ zu bestrafen.
 - 5. Richtlinie 2000/79/EG des Rates vom 27. November 2000 über die Durchführung der von der Vereinigung Europäischer Fluggesellschaften (AEA), der Europäischen Transportarbeiter-Föderation (ETF), der European Cockpit Association (ECA), der European Regions Airline Association (ERA) und der International Air Carrier Association (IACA) geschlossenen Europäischen Vereinbarung über die Arbeitszeitorganisation für das fliegende Personal der Zivilluftfahrt (ABl. Nr. L 302 vom 01.12.2000 S. 57);
 - 6. Richtlinie 2002/15/EG des Europäischen Parlaments und des Rates vom 11. März 2002 zur Regelung der Arbeitszeit von Personen, die Fahrtätigkeiten im Bereich des Straßentransportes ausüben (ABl. Nr. L 80 vom 23.03.2002 S. 35);
 - 7. Richtlinie 2005/47/EG des Europäischen Parlaments und des Rates vom 18. Juli 2005 betreffend die Vereinbarung zwischen der Gemeinschaft der Europäischen Bahnen (CER) und der Europäischen Transportarbeiter-Föderation (ETF) über bestimmte Aspekte der Einsatzbedingungen des fahrenden Personals im interoperablen grenzüberschreitenden Verkehr im Eisenbahnsektor (ABl. Nr. L 195 vom 27.07.2005, S. 15);
-- 8. Richtlinie 2006/22/EG des Europäischen Parlaments und des Rates vom 15. März 2006 über die Mindestbedingungen für die Durchführung der Verordnungen (EWG) Nr. 3820/85 und (EWG) Nr. 3821/85 des Rates über Sozialvorschriften für Tätigkeiten im Kraftverkehr sowie zur Aufhebung der Richtlinie 88/599/EWG des Rates, ABl. Nr. L 102 vom 11.4.2006 S. 35, zuletzt geändert durch die Verordnung (EU) 2016/403, ABl. Nr. L 74 vom 19.03.2016 S. 8;
+- 8. Richtlinie 2006/22/EG des Europäischen Parlaments und des Rates vom 15. März 2006 über die Mindestbedingungen für die Durchführung der Verordnungen (EWG) Nr. 3820/85 und (EWG) Nr. 3821/85 des Rates über Sozialvorschriften für Tätigkeiten im Kraftverkehr sowie zur Aufhebung der Richtlinie 88/599/EWG des Rates, ABl. Nr. L 102 vom 11.4.2006 S. 35, in der Fassung der Richtlinie (EU) Nr. 2020/1057 vom 15. Juli 2020, ABl. Nr. L 249 vom 31.07.2020 S. 49;
 - 9. Richtlinie 2014/112/EU zur Durchführung der von der Europäischen Binnenschifffahrts Union (EBU), der Europäischen Schifferorganisation (ESO) und der Europäischen Transportarbeiter-Föderation (ETF) geschlossenen Europäischen Vereinbarung über die Regelung bestimmter Aspekte der Arbeitszeitgestaltung in der Binnenschifffahrt, ABl. Nr. L 367 vom 23.12.2014 S. 86.
 
 ## § 33
@@ -570,12 +563,12 @@ zu bestrafen.
 Anm. 1: Art. 1 Z 1 der Novelle BGBl. I Nr. 22/2019 lautet: „In § 5 Abs. 3 und 4, § 13 Abs. 3, § 15 Abs. 1 und 2, § 33a Abs. 21 sowie § 34 Abs. 1 Z 3 und 4 wird der Ausdruck „der Bundesminister für Arbeit, Soziales und Konsumentenschutz“ jeweils durch den Ausdruck „der/die Bundesminister/in für Arbeit, Soziales, Gesundheit und Konsumentenschutz“, ... ersetzt.“. Richtig wäre für § 33 Abs. 21: „... wird der Ausdruck „Der Bundesminister für Arbeit, Soziales und Konsumentenschutz“ jeweils durch den Ausdruck „Der/die Bundesminister/in für Arbeit, Soziales, Gesundheit und Konsumentenschutz“, ... ersetzt.“.)
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40213424","since":"2019-03-22","amended_by":"BGBl. I Nr. 22/2019"} -->
+<!-- {"label":"§ 34","id":"NOR40243265","since":"2022-06-01","amended_by":"BGBl. I Nr. 58/2022"} -->
 
 **Vollziehung**
 § 34. (1) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. der Bundeskanzler im Einvernehmen mit dem/der Bundesminister/in für Arbeit, Soziales, Gesundheit und Konsumentenschutz hinsichtlich der Arbeitnehmer in Betrieben des Bundes; soweit finanzielle Angelegenheiten berührt sind, auch im Einvernehmen mit dem Bundesminister für Finanzen;
-- 2. der Bundesminister für Finanzen hinsichtlich des § 26 Abs. 3;
-- 3. im Übrigen der/die Bundesminister/in für Arbeit, Soziales, Gesundheit und Konsumentenschutz im Einvernehmen mit dem Bundeskanzler hinsichtlich der Arbeitnehmer in Betrieben der Länder, Gemeinden und Gemeindeverbände, soweit finanzielle Angelegenheiten berührt sind auch im Einvernehmen mit dem Bundesminister für Finanzen;
-- 4. der/die Bundesminister/in für Arbeit, Soziales, Gesundheit und Konsumentenschutz hinsichtlich aller anderen Arbeitnehmer.
-(2) Die in Abs. 1 Z 1 und 4 genannten Bundesminister sind auch mit der Vollziehung der Verordnung (EG) Nr. 561/2006 und der Verordnung (EWG) Nr. 165/2014 betraut.
+- 1. die Bundesministerin bzw. der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Arbeit hinsichtlich der Arbeitnehmerinnen und Arbeitnehmer in Betrieben des Bundes; soweit finanzielle Angelegenheiten berührt sind, auch im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Finanzen;
+- 2. die Bundesministerin bzw. der Bundesminister für Finanzen hinsichtlich des § 26 Abs. 3;
+- 3. die Bundesministerin bzw. der Bundesminister für Arbeit im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport hinsichtlich der Arbeitnehmerinnen und Arbeitnehmer in Betrieben der Länder, Gemeinden und Gemeindeverbände, soweit finanzielle Angelegenheiten berührt sind, auch im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Finanzen;
+- 4. die Bundesministerin bzw. der Bundesminister für Arbeit hinsichtlich aller anderen Arbeitnehmerinnen und Arbeitnehmer.
+(2) Die in Abs. 1 Z 1 und 4 genannten Bundesministerinnen bzw. Bundesminister sind auch mit der Vollziehung der Verordnung (EG) Nr. 561/2006 und der Verordnung (EU) Nr. 165/2014 betraut.
