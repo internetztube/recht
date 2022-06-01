@@ -13,13 +13,13 @@ language_status: "official"
 # Gas-Systemnutzungsentgelte-Verordnung 2013
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40189060","since":"2017-01-01","amended_by":"BGBl. II Nr. 425/2016"} -->
+<!-- {"label":"§ 1","id":"NOR40244009","since":"2022-06-01","amended_by":"BGBl. II Nr. 176/2022"} -->
 
 **1. Teil**
 **Allgemeines**
 **Regelungsgegenstand**
 § 1. (1) Diese Verordnung bestimmt die folgenden Systemnutzungsentgelte für das Fernleitungsnetz:
-- 1. Netznutzungsentgelt;
+- 1. Kapazitätsbasiertes sowie mengenbasiertes Netznutzungsentgelt;
 - 2. Netzzutrittsentgelt sowie
 - 3. Netzbereitstellungsentgelt.
 (2) Diese Verordnung bestimmt das Verfahren der Kostenwälzung gemäß § 83 Abs. 3 GWG 2011, der Verrechnungsmodalitäten der Systemnutzungsentgelte, die Ausgleichszahlungen zwischen den Netzbetreibern eines Netzbereichs, das Entgelt für die Erfüllung der Aufgaben eines Verteilergebietsmanagers für die Verteilergebietsmanager der Verteilergebiete Ost, Tirol und Vorarlberg sowie die folgenden Systemnutzungsentgelte für das Verteilernetz:
@@ -29,7 +29,7 @@ language_status: "official"
 - 4. Entgelt für sonstige Leistungen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40240119","since":"2022-01-01","amended_by":"BGBl. II Nr. 557/2021"} -->
+<!-- {"label":"§ 2","id":"NOR40244010","since":"2022-06-01","amended_by":"BGBl. II Nr. 176/2022"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Im Sinne dieser Verordnung bezeichnet der Ausdruck
@@ -38,9 +38,11 @@ language_status: "official"
 - 3. „dynamisch zuordenbare Kapazitäten (DZK)“ eine Kapazität, die lediglich in Kombination mit spezifizierten Ein- bzw. Ausspeisepunkten als feste Kapazität angeboten werden kann, und eine Nutzung im Zusammenhang mit anderen Ein- bzw. Ausspeisepunkten bzw. dem virtuellen Handelspunkt nur auf unterbrechbarer Basis möglich ist (§ 3 Abs. 2 Z 2 Gas-Marktmodell-Verordnung 2012 (GMMO-VO 2012), BGBl. II Nr. 171/2012);
 - 4. „Einspeiser aus inländischer Produktion“ einen Produzenten von Erdgas aus inländischer Produktion, der dieses in ein Netz einspeist;
 - 5. „Energiemenge“ das Produkt aus Normvolumen und Verrechnungsbrennwert;
+- 5a. „kapazitätsbasiertes Netznutzungsentgelt“ ein Netznutzungsentgelt, das auf Basis vertraglich vereinbarter Kapazität verrechnet wird;
 - 6. „Kundenanlage“ eine an das Netz eines Netzbetreibers angeschlossene Anlage zur Erzeugung bzw. Verwendung von Erdgas eines Netzzugangsberechtigten;
 - 7. „Lastprofilzähler“ ein Messgerät, welches den tatsächlichen Lastgang im Stundenraster erfasst;
 - 8. „Leistungsmessung“ eine mit einem Lastprofilzähler durchgeführte Messung zur Ermittlung der höchsten stündlichen Belastung pro Monat;
+- 8a. „mengenbasiertes Netznutzungsentgelt“ ein Netznutzungsentgelt, das auf Basis der tatsächlichen Nutzung (bestätigte Nominierung) von vertraglich vereinbarter Kapazität verrechnet wird;
 - 9. „Mindestleistung“ den Anteil von 20 % der vertraglich vereinbarten Höchstleistung pro Zählpunkt im Falle einer monatlichen Verrechnung des leistungsbezogenen Anteils gemäß § 10 Abs. 5. Wird Erdgas ausschließlich in den Monaten von März bis Oktober bezogen und erfolgt eine monatliche Verrechnung des leistungsbezogenen Anteils gemäß § 10 Abs. 5, beträgt die Mindestleistung 10 % der vertraglich vereinbarten Höchstleistung pro Zählpunkt für den gesamten Abrechnungszeitraum; bei einer tagesbezogenen Verrechnung des Leistungspreises gem. § 10 Abs. 6a ist eine Mindestleistung von 15 % der vertraglich vereinbarten Höchstleistung pro Zählpunkt anzuwenden;
 - 10. „Normvolumen“ das Volumen einer Gasmenge im Normzustand (bei einer Temperatur von 0°C und einem Druck von 1,01325 bar);
 - 11. „Staffel“ jenen Mengenbereich gemäß § 10, der durch einen Mindest- und einen Höchstwert pro Abrechnungsperiode definiert wird. Der Tarif kommt für die gesamte Menge einer Abrechnungsperiode zur Anwendung;
@@ -54,12 +56,12 @@ language_status: "official"
 (2) Im Übrigen gelten die Begriffsbestimmungen gemäß § 7 GWG 2011, § 2 GMMO-VO 2012 und Artikel 2 der Verordnung (EG) Nr. 715/2009 über die Bedingungen für den Zugang zu den Erdgasfernleitungsnetzen und zur Aufhebung der Verordnung (EG) Nr. 1775/2005, ABl. Nr. L 211 vom 14.08.2009.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40238386","since":"2021-10-22","amended_by":"BGBl. II Nr. 437/2021"} -->
+<!-- {"label":"§ 3","id":"NOR40244011","since":"2022-06-01","amended_by":"BGBl. II Nr. 176/2022"} -->
 
 **2. Teil**
 **Systemnutzungsentgelte im Fernleitungsnetz**
 **Netznutzungsentgelt für Einspeiser und Entnehmer**
-§ 3. (1) Für das Netznutzungsentgelt für die Einspeisung in das bzw. für die Ausspeisung aus dem Fernleitungsnetz werden auf Grundlage der Referenzpreismethode gemäß Anlage 3 Entgelte bestimmt, die, sofern nicht besonders ausgewiesen, in EUR/kWh/h pro Jahr und pro Ein- bzw. Ausspeisepunkt angegeben werden und in denen die Kosten für Verdichterenergie inkludiert sind. Das Entgelt ist vom Netzbenutzer auch dann zu entrichten, wenn für gebuchte Kapazität nicht oder nur teilweise nominiert wird.
+§ 3. (1) Für das Netznutzungsentgelt für die Einspeisung in das bzw. für die Ausspeisung aus dem Fernleitungsnetz werden auf Grundlage der Referenzpreismethode sowie des Abschnittes zu mengenbasierten Fernleitungsentgelte gemäß Anlage 3 Entgelte bestimmt. Kapazitätsbasierte Netznutzungsentgelte sind, sofern nicht besonders ausgewiesen, in EUR/kWh/h pro Jahr und pro Ein- bzw. Ausspeisepunkt angegeben und sind vom Netzbenutzer auch dann zu entrichten, wenn die gebuchte Kapazität nicht oder nur teilweise nominiert wird. Mengenbasierte Netznutzungsentgelte sind, sofern nicht besonders ausgewiesen, in EUR/MWh und pro Ein- bzw. Ausspeisepunkt angegeben. Mengenbasierte Netznutzungsentgelte gelten für alle Arten der Kapazität (feste, frei zuordenbare Kapazität, unterbrechbare Kapazität, dynamisch zuordenbare Kapazitäten) in gleichem Ausmaß und werden auf Basis der tatsächlichen Nutzung von vertraglich vereinbarter Kapazität an den Netzbenutzer verrechnet.
 (2) Das Netznutzungsentgelt für die Einspeisung in das Fernleitungsnetz für Verträge mit einer Laufzeit von einem Jahr oder länger wird für die folgenden Einspeisepunkte, bezogen auf die vertraglich vereinbarte Einspeiseleistung für feste, frei zuordenbare Einspeisekapazitäten, wie folgt bestimmt:
 - 1. Baumgarten: 0,85
 - 2. Oberkappel: 0,97
@@ -69,6 +71,7 @@ language_status: "official"
 - 6. Murfeld: 0,97
 - 7. Petrzalka: 0,85
 - 8. Reintal: 0,85.
+(2a) Das mengenbasierte Netznutzungsentgelt beträgt für alle Einspeisepunkte in das Fernleitungsnetz 0,08552 EUR/MWh.
 (3) Das Netznutzungsentgelt für die Ausspeisung aus dem Fernleitungsnetz für Verträge mit einer Laufzeit von einem Jahr oder länger wird für die folgenden Ausspeisepunkte, bezogen auf die vertraglich vereinbarte Ausspeiseleistung für feste, frei zuordenbare Ausspeisekapazitäten, wie folgt bestimmt:
 - 1. Baumgarten: 1,23
 - 2. Oberkappel: 3,26
@@ -80,13 +83,14 @@ language_status: "official"
 - 8. Reintal: 1,23
 - 9. Verteilergebiet: 0,42
 - 10. Verteilergebiet Kärnten: 3,85.
+(3a) Das mengenbasierte Netznutzungsentgelt beträgt für alle Ausspeisepunkte aus dem Fernleitungsnetz 0,31829 EUR/MWh.
 (4) Die Vergabe von neuen oder zusätzlichen Ein- bzw. Ausspeisekapazitäten für die Ein- bzw. Ausspeisepunkte im Fernleitungsnetz erfolgt bis zu dem Zeitpunkt, an dem diese Kapazität erstmals zur Verfügung steht, inklusive eines obligatorischen Mindestaufschlags zum Netznutzungsentgelt gemäß § 3 Abs. 2 bzw. Abs. 3. Der obligatorische Mindestaufschlag bezieht sich auf ein Mindestmengengerüst und reduziert sich im Falle von Buchungen über diesem Mindestmengengerüst proportional. Allfällige Auktionsaufschläge sowie der obligatorische Mindestaufschlag sind zusätzlich zum Netznutzungsentgelt gemäß § 3 Abs. 2 bzw. Abs. 3 für die jeweilige Dauer des Vertrages vom Netzbenutzer zu bezahlen. Ändern sich die Netznutzungsentgelte gemäß § 3 Abs. 2 bzw. Abs. 3 während der Vertragslaufzeit, ist der Gesamtpreis bestehend aus dem Startpreis, dem obligatorischen Mindestaufschlag und einem allfälligen Auktionsaufschlag um die Differenz zwischen ursprünglichem und neuem Startpreis anzupassen. Der obligatorische Mindestaufschlag wird für Verträge mit einer Laufzeit von einem Jahr oder länger für die folgenden Ein- bzw. Ausspeisepunkte, bezogen auf die vertraglich vereinbarte Leistung für feste, frei zuordenbare Kapazitäten, wie folgt bestimmt:
-- 1. Einspeisepunkt Mosonmagyaróvár (Projekt GCA 2017/01, Mindestmengengerüst: 6.714.000 kWh/h) 1,27.
-- 2. Einspeisepunkt Mosonmagyaróvár (Projekt GCA 2015/05, Mindestmengengerüst: 1.913.490 kWh/h) 1,40;
+- 1. Einspeisepunkt Mosonmagyaróvár (Projekt GCA 2021/01, Mindestmengengerüst: 763.726 kWh/h) 1,35;
+- 2. Einspeisepunkt Mosonmagyaróvár (Projekt GCA 2021/01, Mindestmengengerüst: 916.487 kWh/h) 0,98;
 - 3. Einspeisepunkt Murfeld (Projekt GCA 2015/08, Mindestmengengerüst: 2.775.120 kWh/h) 1,34;
 - 4. Einspeisepunkt Reintal (Projekt GCA 2015/01a, Mindestmengengerüst: 2.658.744 kWh/h) 4,48;
 - 5. Einspeisepunkt Reintal (Projekt GCA 2020/01, Mindestmengengerüst: 1.194.924 kWh/h) 5,01.
-(4a) Für die in Abs. 4 Z 4 und 5 aufgezählten Projekte wird der f-Faktor im Sinne des Art. 23 der Verordnung (EU) 2017/459 zur Festlegung eines Netzkodex über Mechanismen für die Kapazitätszuweisung in Fernleitungsnetzen und zur Aufhebung der Verordnung (EU) Nr. 984/2013, ABl. Nr. L 72 vom 17.03.2017 S. 1, mit 0,8 festgelegt.
+(4a) Für die in Abs. 4 Z 4 und 5 aufgezählten Projekte wird der f-Faktor im Sinne des Art. 23 der Verordnung (EU) 2017/459 zur Festlegung eines Netzkodex über Mechanismen für die Kapazitätszuweisung in Fernleitungsnetzen und zur Aufhebung der Verordnung (EU) Nr. 984/2013, ABl. Nr. L 72 vom 17.03.2017 S. 1, mit 0,8 festgelegt. Für die in Abs. 4 Z 1 und 2 aufgezählten Projekte wird der f-Faktor im Sinne des Art. 23 der Verordnung (EU) 2017/459 zur Festlegung eines Netzkodex über Mechanismen für die Kapazitätszuweisung in Fernleitungsnetzen und zur Aufhebung der Verordnung (EU) Nr. 984/2013, ABl. Nr. L 72 vom 17.03.2017 S. 1, mit 0,75 festgelegt.
 (5) Das Netznutzungsentgelt für die Einspeisung in das Fernleitungsnetz wird für die folgenden Einspeisepunkte für Verträge mit einer Laufzeit von einem Jahr oder länger, bezogen auf die vertraglich vereinbarte Einspeiseleistung für dynamisch zuordenbare Einspeisekapazitäten, wie folgt bestimmt (die Ausspeisepunkte in Klammer bezeichnen jene Ausspeisepunkte, in deren Kombination der Transport garantiert angeboten wird):
 - 1. Überackern (Oberkappel): 0,88
 - 2. Arnoldstein (Verteilergebiet): 0,68
@@ -116,14 +120,14 @@ language_status: "official"
 (10) Im Falle von Einschränkungen der Transportdienstleistung aufgrund von ungeplanten Wartungsarbeiten, die vom Fernleitungsnetzbetreiber nicht gemäß Punkt 3.3 Z 1 lit. g des Anhangs 1 zur Verordnung (EG) Nr. 715/2009 42 Tage im Voraus veröffentlicht wurden, sowie von Einschränkungen der Transportdienstleistung an einem Ein- oder Ausspeisepunkt, die eine Gesamtdauer von 360 Stunden pro Gasjahr überschreiten, ist dem Netzbenutzer für die Dauer und in dem Umfang der Transporteinschränkung eine Entgeltreduktion zu gewähren. Die Entgeltkürzung innerhalb eines Leistungsmonats wird vom Entgelt für den betreffenden Leistungsmonat abgezogen. Die vom Fernleitungsnetzbetreiber zu gewährende Entgeltkürzung (Ekm) errechnet sich anhand der Formel gemäß Anlage 2.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40223687","since":"2021-01-01","amended_by":"BGBl. II Nr. 254/2020"} -->
+<!-- {"label":"§ 4","id":"NOR40244012","since":"2022-06-01","amended_by":"BGBl. II Nr. 176/2022"} -->
 
 **Netznutzungsentgelt für Speicherunternehmen**
 § 4. (1) Für das Netznutzungsentgelt für die Ausspeisung aus dem Fernleitungsnetz in Speicheranlagen werden auf Grundlage der Referenzpreismethode gemäß Anlage 3 Entgelte bestimmt, die, sofern nicht besonders ausgewiesen, in EUR/kWh/h pro Jahr und pro Ausspeisepunkt angegeben werden und in denen die Kosten für Verdichterenergie inkludiert sind. Das Entgelt ist vom jeweiligen Speicherunternehmen auch dann zu entrichten, wenn für gemäß § 16 Gas-Marktmodell-Verordnung 2012 gebuchte Kapazität nicht oder nur teilweise nominiert wird.
 (2) Das Netznutzungsentgelt für die Ausspeisung aus dem Fernleitungsnetz in Speicheranlagen wird für Verträge mit einer Laufzeit von einem Jahr für die folgenden Ausspeisepunkte, bezogen auf die vertraglich vereinbarte Leistung für feste, frei zuordenbare Ausspeisekapazitäten wie folgt bestimmt:
 - 1. Speicher 7-fields: 0,44;
 - 2. Speicher MAB: 0,44.
-(Anm.. Abs. 2a aufgehoben durch BGBl. II Nr. 427/2015)
+(2a) Das mengenbasierte Netznutzungsentgelt für die Ausspeisung aus dem Fernleitungsnetz in Speicheranlagen beträgt für alle Arten der Kapazität 0,31829 EUR/MWh.
 (3) Die Entgelte gemäß Abs. 6 und 7 sind vom Speicherunternehmen monatlich und zusätzlich zum Entgelt gemäß Abs. 2 sowie § 12 Abs. 2 an den Netzbetreiber, an dessen Netz die Speicheranlage angeschlossen ist, zu entrichten. Ist eine Speicheranlage sowohl an das Fernleitungsnetz als auch das Verteilernetz angeschlossen, sind die Mengen für die Berechnung des Netznutzungsentgelts für die grenzüberschreitende Speichernutzung vom Fernleitungsnetzbetreiber zu ermitteln. Auf Basis der vom Fernleitungsnetzbetreiber ermittelten Mengen legen der Verteilernetzbetreiber und der Fernleitungsnetzbetreiber binnen sechs Wochen nach dem jeweiligen Monatsletzten separate Rechnungen an das jeweilige Speicherunternehmen. Die Aufteilung der Erlöse gemäß Abs. 6 zwischen den Netzbetreibern erfolgt je Bilanzgruppe im Verhältnis der im jeweiligen Monat aus der Speicheranlage in das jeweilige Netz eingespeisten Mengen in kWh. Die Aufteilung der Erlöse gemäß Abs. 7 zwischen den Netzbetreibern erfolgt je Bilanzgruppe im Verhältnis der im jeweiligen Monat in die Speicheranlage aus dem jeweiligen Netz ausgespeisten Mengen in kWh.
 (4) Das Entgelt für unterbrechbare Kapazitäten entspricht grundsätzlich dem Entgelt für die gleiche Leistung auf fester Basis. Im Falle von Unterbrechungen ist dem Netzbenutzer eine Refundierung zu gewähren. Eine allfällige Refundierung innerhalb eines Leistungsmonats wird vom Entgelt für den betreffenden Leistungsmonat abgezogen. Das vom Fernleitungsnetzbetreiber zu refundierende Entgelt (ERm) errechnet sich anhand der Formel gemäß Anlage 1. Unterbrechbare Transportdienstleistungen auf Basis von dynamisch zuordenbaren Kapazitäten sind von der Refundierung ausgenommen.
 (5) Im Falle von Einschränkungen der Transportdienstleistung aufgrund von ungeplanten Wartungsarbeiten entsprechend der gemäß § 32 GWG 2011 genehmigten Allgemeinen Bedingungen für den Netzzugang zu Fernleitungsnetzen sowie von Einschränkungen der Transportdienstleistung an einem Ein- oder Ausspeisepunkt, die eine Gesamtdauer von 360 Stunden pro Gasjahr überschreiten, ist dem Netzbenutzer für die Dauer und in dem Umfang der Transporteinschränkung eine Entgeltreduktion zu gewähren. Die Entgeltkürzung innerhalb eines Leistungsmonats wird vom Entgelt für den betreffenden Leistungsmonat abgezogen. Die vom Fernleitungsnetzbetreiber zu gewährende Entgeltkürzung (Ekm) errechnet sich anhand der Formel gemäß Anlage 2.
@@ -162,11 +166,11 @@ Die Fernleitungs- und Verteilernetzbetreiber sind verpflichtet sich wechselseiti
 - 2. für unterbrechbare Kapazitäten: 0,-- EUR/kWh/h
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40223688","since":"2021-01-01","amended_by":"BGBl. II Nr. 254/2020"} -->
+<!-- {"label":"§ 7","id":"NOR40244013","since":"2022-06-01","amended_by":"BGBl. II Nr. 176/2022"} -->
 
 **Ausgleichszahlungen**
 § 7. (1) Die Ausgleichszahlungen zwischen Fernleitungsnetzbetreibern werden als Nettozahlungen, die Jahresbeträge darstellen, festgelegt und sind in zwölf gleichen Teilbeträgen monatlich zu leisten.
-(2) Die Gas Connect Austria GmbH ist verpflichtet, an die TAG GmbH EUR 14.930.464,-- an Ausgleichszahlung zu bezahlen.
+(2) Die Gas Connect Austria GmbH ist verpflichtet, an die TAG GmbH EUR 14.930.464,-- an Ausgleichszahlung zu bezahlen. In Bezug auf das mengenbasierte Entgelt ist die Gas Connect Austria GmbH zusätzlich verpflichtet, in Abweichung zu Abs. 1 monatlich an die TAG GmbH EUR 2,646.010,58 an Ausgleichszahlung zu bezahlen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40223689","since":"2021-01-01","amended_by":"BGBl. II Nr. 254/2020"} -->
@@ -512,8 +516,8 @@ qdiffK = die Differenz zwischen nominierter Stundenrate am Ein- bzw. Ausspeisepu
 hK = die Anzahl der Stunden innerhalb des Leistungsmonats, für deren Dauer die Transportdienstleistung eingeschränkt wird.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40223694","since":"2021-01-01","amended_by":"BGBl. II Nr. 254/2020"} -->
+<!-- {"label":"Anl. 3","id":"NOR40244015","since":"2022-06-01","amended_by":"BGBl. II Nr. 176/2022"} -->
 
 **Anlage 3 (zu § 3 und § 4)**
-**Referenzpreismethode gemäß Art. 6 ff der Verordnung (EU) Nr. 2017/460**
-(Anm.: Anlage 3 als PDF dokumentiert)
+**Referenzpreismethode gemäß Art. 6 ff der Verordnung (EU) Nr. 2017/460 sowie Festlegung eines mengenbasierten Entgelts gemäß Art. 4 Abs. 3 lit. a der Verordnung (EU) Nr. 2017/460**
+(Anm.: Anlage 3 und die Ergänzung der Anlage 3 betreffend ein mengenbasiertes Entgelt, BGBl. II Nr. 176/2022 als PDF dokumentiert)
