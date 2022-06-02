@@ -19,28 +19,11 @@ language_status: "official"
 **Geltungsbereich.**
 § 1. Die Bestimmungen dieser Verordnung gelten für alle Betriebe, die der Aufsicht der Bergbehörde unterstehen.
 
-## § 2
-<!-- {"label":"§ 2","id":"NOR40026255","since":"2002-01-09"} -->
-
-**Eröffnung und Einstellung von Bergbaubetrieben.**
-§ 2. Jede Neu- oder Wiedereröffnung und jede dauernde oder zeitweise Einstellung eines Bergbaubetriebes ist der Berghauptmannschaft mindestens vier Wochen vorher anzuzeigen.
-
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40008602","since":"2000-07-01","amended_by":"BGBl. II Nr. 164/2000"} -->
 
 **Allgemeine Sicherungsvorschriften.**
 § 4. (Anm.: aufgehoben durch BGBl. II Nr. 164/2000)
-
-## § 6
-<!-- {"label":"§ 6","id":"NOR40008604","since":"1975-10-01"} -->
-
-§ 6. (1) Förder- und Verkehrswege über Tage und Werksplätze, auf denen regelmäßig Menschen verkehren, sowie die Mannschaftsfahrwege unter Tage sind so instand zu halten, daß bei gewöhnlicher Vorsicht niemand Gefahr läuft, bei ihrer Benützung Schaden zu leiden.
-(2) Alle Arbeitsstellen müssen gefahrlos erreichbar sein.
-
-## § 7
-<!-- {"label":"§ 7","id":"NOR40008605","since":"1975-10-01"} -->
-
-§ 7. Alle Arbeiten sind von einem sicheren Arbeitsstand aus durchzuführen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40008606","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
@@ -55,13 +38,6 @@ language_status: "official"
 (3) Betriebsfremde dürfen Bergbauanlagen nur mit Zustimmung des Bergbauberechtigten oder des Betriebsleiters und nur in Begleitung verläßlicher Personen befahren.
 (4) Betrunkenen Personen darf das Betreten der Bergbauanlagen oder der Aufenthalt daselbst nicht gestattet werden.
 (5) Das Mitnehmen und der Genuß geistiger Getränke im Betrieb ist verboten.
-
-## § 10
-<!-- {"label":"§ 10","id":"NOR40008608","since":"1975-10-01"} -->
-
-**II. TAGANLAGEN, SCHUTZ DER OBERFLÄCHE.**
-**Abgrenzung der Taganlagen.**
-§ 10. Die Taganlagen einschließlich der Werksplätze und Halden sind, wenn es die Sicherheit erfordert, gegen die Nachbargrundstücke deutlich (durch Mauern, Zäune, Gräben) abzugrenzen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40008609","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
@@ -95,88 +71,12 @@ language_status: "official"
 (3) (Anm.: aufgehoben durch BGBl. II Nr. 164/2000)
 (4) Brücken und Bühnen müssen so eingerichtet sein, daß die unter ihnen verkehrenden Personen nicht durch herabfallende Gegenstände gefährdet werden.
 
-## § 15
-<!-- {"label":"§ 15","id":"NOR40008613","since":"1975-10-01"} -->
-
-**Halden.**
-§ 15. (1) Halden sind so anzulegen, daß niemand durch abrollendes Haldenmaterial gefährdet werden kann.
-(2) Halden sind nötigenfalls gegen Fortführung ihrer Bestandteile durch Wind und Wasser zu sichern.
-(3) Der Abfluß von Wässern darf durch die Aufschüttung von Halden nicht behindert werden.
-(4) Hangwässer sind so abzuleiten, daß Haldenrutschungen vermieden werden.
-(5) Asche und Schlacke dürfen in heißem Zustand nur auf besondere Aschenhalden gestürzt werden.
-(6) Aschenhalden und andere brandgefährliche Halden dürfen nicht über Flözausbissen oder an Stellen angelegt werden, wo sie Werksanlagen oder die in diesen beschäftigten Personen gefährden oder durch Gasentwicklung und Funkenflug gemeinschädliche Wirkungen hervorrufen können.
-
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40008614","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
 
 **Drohende Tagbrüche und Senkungen.**
 § 16. (1) Sind infolge des Bergbaubetriebes Tagbrüche oder Senkungen an der Tagesoberfläche zu erwarten, so hat der Betriebsleiter dafür Sorge zu tragen, daß der Grundeigentümer und allfällige Nutzungsberechtigte rechtzeitig verständigt werden.
 (2) Über das Eintreten oder den Verlauf von Senkungen sind markscheiderische Untersuchungen durchzuführen, wenn diese notwendig sind, um rechtzeitig Maßnahmen zum Schutze der Oberfläche treffen zu können.
-
-## § 17
-<!-- {"label":"§ 17","id":"NOR40026256","since":"2002-01-09"} -->
-
-**Anzeige von der Annäherung der Gruben- oder Tagbaue an besonders schutzbedürftige Taganlagen.**
-§ 17. (1) Nähern sich Gruben- oder Tagbaue Eisenbahnen, öffentlichen Wegen, Gebäuden, Wasserläufen, Teichen, Wasserbehältern oder anderen Taganlagen, deren Beschädigung die öffentliche Sicherheit gefährden würde, so hat der Betriebsleiter dafür Sorge zu tragen, daß dies der Berghauptmannschaft angezeigt wird.
-(2) Gleichzeitig ist die Bezirksverwaltungsbehörde durch Übermittlung einer Abschrift der Anzeige zu verständigen.
-
-## § 19
-<!-- {"label":"§ 19","id":"NOR40008617","since":"1975-10-01"} -->
-
-**III. TAGBAUE UND VERSATZGEWINNUNG ÜBER TAGE.**
-**Einfriedungen und Wasserableitungen.**
-§ 19. Absturzgefährliche Ränder von Tagbauen sind mit mindestens 80 cm hohen Einfriedungen zu umwehren.
-
-## § 20
-<!-- {"label":"§ 20","id":"NOR40008618","since":"1975-10-01"} -->
-
-§ 20. Wasserzuflüsse in das Tagbaugelände sind abzufangen und auf sichere Weise abzuführen.
-
-## § 21
-<!-- {"label":"§ 21","id":"NOR40026257","since":"2002-01-09"} -->
-
-**Abraum- und Gewinnungsarbeiten.**
-§ 21. (1) In Tagbauen muß stets von oben nach unten abgeräumt und abgebaut werden.
-(2) Bei größerer Mächtigkeit sind mehrere Strossen (Etagen) anzulegen. Höhe, Böschung und Breite der Strossen sind je nach der Festigkeit und Standfestigkeit der Überlagerung und der Lagerstätte so zu bemessen, wie es der Schutz der Oberfläche und die Sicherheit der Arbeiter erfordert.
-(3) Die Höhe der Bruchwand darf 10 m nicht überschreiten. Ausnahmen kann die Berghauptmannschaft bewilligen.
-(4) Die äußerste Schiene der Fördergleise muß vom oberen Rand der tieferen Strosse mindestens 1,5 m entfernt sein.
-
-## § 22
-<!-- {"label":"§ 22","id":"NOR40008620","since":"1975-10-01"} -->
-
-**Sicherung gegen Verschüttung, Stein- und Kohlenfall.**
-§ 22. (1) Alle Tagbaustöße, vor denen gearbeitet wird, sind auf das Vorhandensein absturzdrohender Massen zu beobachten und zu untersuchen. Werden solche Massen nicht sofort entfernt, so ist die Arbeit unter ihnen so lange einzustellen, bis dies geschehen ist.
-(2) Befinden sich an stein- und kohlenfallgefährdeten Tagbaustößen Mündungen von Strecken und Stollen, die von Arbeitern betreten werden müssen, so sind vor diesen ausreichende Schutzbühnen anzubringen.
-
-## § 23
-<!-- {"label":"§ 23","id":"NOR40008621","since":"1975-10-01"} -->
-
-§ 23. (1) In Tagbauen ist das Unterschrämen und Unterhöhlen der Stöße sowohl beim Abraum als auch beim Abbau verboten.
-(2) Für die am Fuße von Abraum- oder Tagbaustößen Beschäftigten sind Fluchtwege freizuhalten. Nötigenfalls sind lange Wagenzüge auseinanderzuziehen.
-
-## § 24
-<!-- {"label":"§ 24","id":"NOR40008622","since":"1975-10-01"} -->
-
-**Sicherung gegen Absturz.**
-§ 24. (1) Arbeiter, die im Tagbau an absturzgefährlichen Stellen beschäftigt werden, müssen zur Verhütung des Abstürzens angeseilt sein.
-(2) Seile und Sicherheitsgürtel sind in trockenen Räumen aufzubewahren und vor jedem Gebrauch auf Beschädigungen zu untersuchen.
-(3) Seile und Gürtel, die infolge Beschädigungen oder Abnützung oder wegen ihres Alters nicht mehr die nötige Festigkeit besitzen, sind abzulegen.
-
-## § 25
-<!-- {"label":"§ 25","id":"NOR40026258","since":"2002-01-09"} -->
-
-**Baggerbetrieb.**
-§ 25. (1) Beim Abräumen mit Baggern darf die Abraumstrosse nicht höher sein, als der Bagger greifen kann. Ausnahmen kann die Berghauptmannschaft bewilligen.
-(2) Anlassen und Verschieben des Baggers sind rechtzeitig vorher durch Signal anzukündigen. Am Bagger sind Signaltafeln anzubringen.
-(3) Im Schwenkbereich von Baggern, vor den Schüttvorrichtungen und in den Baggertoren darf sich niemand aufhalten. Dieses Verbot ist an den Baggern anzuschlagen.
-(4) In Arbeitspausen ist der Baggerlöffel, der Baggergreifer oder das Baggerschaufelrad an sicherer Stelle abzusetzen.
-(5) (Anm.: aufgehoben durch BGBl. II Nr. 164/2000)
-
-## § 26
-<!-- {"label":"§ 26","id":"NOR40008624","since":"1975-10-01"} -->
-
-**Versatzgewinnung.**
-§ 26. Die Vorschriften der §§ 19 bis 25 sind auch bei Versatzgewinnung einzuhalten.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40008625","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
@@ -616,36 +516,6 @@ Hiezu gehören insbesondere:
 **Auslaufbahnen auf Halden.**
 § 89. Auslaufbahnen auf Halden sind sicher und leicht ansteigend anzulegen und an den Enden mit festen Sperren zu versehen, die das Abstürzen von Fördergefäßen verläßlich verhindern.
 
-## § 90
-<!-- {"label":"§ 90","id":"NOR40008688","since":"1975-10-01"} -->
-
-**Lokomotivförderung über Tage.**
-§ 90. (1) Gleise für Lokomotivförderung im Tagbau-, Abraum- und Haldenbetrieb dürfen mit Ausnahme der Anfahrtsrampen und Zahnradbahnstrecken keine stärkere Steigung als 40 vom Tausend aufweisen.
-(2) Nebeneinanderliegende Gleise müssen so weit voneinander entfernt sein, daß zwischen den breitesten Förderwagen und Lokomotiven ein Raum von mindestens 50 cm Breite freibleibt.
-(3) Bei den Kippgleisen ist die äußere Schiene etwas zu erhöhen, um ein Abstürzen der Wagen zu verhüten.
-(4) Die Weichen sind bei Dunkelheit oder starkem Nebel während des Betriebes zu beleuchten.
-
-## § 91
-<!-- {"label":"§ 91","id":"NOR40008689","since":"1975-10-01"} -->
-
-§ 91. (1) Wenn es die Neigungsverhältnisse erfordern, sind in jedem Lokomotivzug Bremswagen in entsprechender Zahl und Verteilung einzustellen.
-(2) Bei Dunkelheit oder starkem Nebel müssen beide Enden der Züge oder einzelfahrender Lokomotiven durch Lichter (§ 60 Abs. 2) kenntlich gemacht werden.
-(3) Die Fördergeschwindigkeit darf auf Bahnen mit mehr als 80 vom Tausend Neigung beim Ziehen nicht über 3 m, beim Schieben nicht über 1,5 m in der Sekunde betragen. Bei Wegübersetzungen und stärkeren Gefällsbrüchen, dann beim Vorschieben beladener Züge auf Kippständen ist die Geschwindigkeit entsprechend zu vermindern.
-(4) Gleisstrecken mit mehr als 20 vom Tausend Steigung dürfen nicht gleichzeitig von mehr als einem Zuge befahren werden, falls nicht Sicherungen das Abgehen von Hunten verhindern.
-
-## § 92
-<!-- {"label":"§ 92","id":"NOR40008690","since":"1975-10-01"} -->
-
-§ 92. (1) Das Einstecken der Kippbäume, das Öffnen der Wagentüren und das Kippen von Hand aus darf nur bei Stillstand des Zuges erfolgen.
-(2) Die Wagengestelle dürfen während des Kippens nicht bestiegen werden.
-(3) Bei Förderwagen von mehr als 2 m3 Inhalt oder beim Kippen von klebendem Gut ist vor dem Kippen das Wagengestell durch eine Kippkette oder auf andere geeignete Weise am Gleis festzuhalten. Bei Selbstentladern kann dies unterbleiben, wenn sich auf der Kippseite keine Personen befinden und kein klebendes Gut gekippt wird.
-(4) Auf dem Kippplatz ist der beladene Zug durch die Lokomotive zu schieben.
-
-## § 93
-<!-- {"label":"§ 93","id":"NOR40008691","since":"1975-10-01"} -->
-
-§ 93. Die bei der Lokomotivförderung in Verwendung stehenden Signale sind an geeigneten Stellen auf Tafeln in deutlicher Schrift ersichtlich zu machen.
-
 ## § 94
 <!-- {"label":"§ 94","id":"NOR40008692","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
 
@@ -794,13 +664,6 @@ Hiezu gehören insbesondere:
 
 **Fahrbare Zugänge der Sinkwerker in Salzbergbauen.**
 § 112. Sinkwerker mit brüchigem Himmel, in denen länger dauernde Arbeiten vorgenommen werden, müssen stets neben dem Ankehrschurf einen zweiten fahrbaren Zubau besitzen.
-
-## § 113
-<!-- {"label":"§ 113","id":"NOR40008711","since":"1975-10-01"} -->
-
-**4. Fahrung in Tagbauen.**
-§ 113. (1) In Tagbauen sind sichere Fahrwege für die regelmäßige Ein- und Ausfahrt der Mannschaft anzulegen.
-(2) Absturzgefährliche Stellen dieser Fahrwege sind durch standfeste Geländer oder mindestens an einer Seite durch Anhaltestangen zu sichern.
 
 ## § 114
 <!-- {"label":"§ 114","id":"NOR40026271","since":"2002-01-09","amended_by":"BGBl. I Nr. 21/2002"} -->
@@ -1592,17 +1455,6 @@ geschaffen und Wasserschleier oder Wassertrogsperren eingebaut werden, um die Fo
 **XIV. RETTUNGSWESEN UND ERSTE HILFE.**
 **1. Rettungswesen**
 § 286. Bei jedem Betrieb mit untertägigem Bergbau ist nach den Bestimmungen der Bergpolizeiverordnung über das Grubenrettungswesen, BGBl. Nr. 21/1972, ein Grubenrettungsdienst einzurichten.
-
-## § 287
-<!-- {"label":"§ 287","id":"NOR40026312","since":"2002-01-09"} -->
-
-§ 287. (1) In Betrieben, in denen über Tag mit dem Auftreten unatembarer Gase oder Dämpfe gerechnet werden muß, sind Gasspür- und Wiederbelebungsgeräte in ausreichender Anzahl bereit zu halten.
-(2) Ist das Auftreten der in Abs. 1 genannten Gase oder Dämpfe in einem Ausmaß zu erwarten, daß zur Bergung gefährdeter Personen in solche Gase oder Dämpfe vorgedrungen werden müßte, sind außerdem Atemschutzgeräte in ausreichender Anzahl bereit zu halten und Personen in genügender Zahl für den Gebrauch und die Wartung dieser Geräte auszubilden (Gasschutzwehr). Für die Bewilligung von Ausnahmen ist die Berghauptmannschaft zuständig. In Betrieben mit eingerichtetem Grubenrettungsdienst kann dieser für die Aufgaben der Gasschutzwehr herangezogen werden.
-
-## § 289
-<!-- {"label":"§ 289","id":"NOR40026313","since":"2002-01-09"} -->
-
-§ 289. Für die Leitung der Gasschutzwehr ist eine Person zu bestellen, die hiefür die erforderlichen Kenntnisse und Erfahrungen aufweist. Die Bestellung ist der Berghauptmannschaft zu melden.
 
 ## § 291
 <!-- {"label":"§ 291","id":"NOR40008889","since":"1975-10-01","amended_by":"BGBl. Nr. 259/1975"} -->
