@@ -301,12 +301,12 @@ Erforderlichenfalls ist es zu ändern. Über die Gasschutzübungen sind Aufzeich
 - 2. mindestens 30 m zu öffentlichen Verkehrsanlagen, Freileitungen, schiffbaren Gewässern, Waldflächen und zu nicht unter Z 1 fallenden Gebäuden, jedoch mindestens das 1,15-fache der Gesamthöhe der Bohranlage oder der Behandlungsanlage.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40070978","since":"2005-11-11"} -->
+<!-- {"label":"§ 27","id":"NOR40244664","since":"2022-06-02","amended_by":"BGBl. II Nr. 208/2022"} -->
 
 **Sicherheitsabstände der Bergbauanlagen**
 § 27. (1) Die Einhüllende der explosionsgefährdeten Bereiche um technische Einrichtungen von Bergbauanlagen, die der Gewinnung oder Aufbereitung von gasförmigen oder flüssigen Kohlenwasserstoffen dienen, muss mindestens 30 m von Wohngebäuden, öffentlichen Einrichtungen und öffentlichen Verkehrsanlagen sowie von bergbaufremden Anlagen entfernt sein.
 (2) Die Einhüllende der explosionsgefährdeten Bereiche um technische Einrichtungen von Gasspeicherstationen muss von öffentlichen Verkehrsanlagen mindestens 30 m, von den übrigen in Abs. 1 genannten Objekten mindestens 100 m entfernt sein.
-(3) Abs. 1 und 2 finden keine Anwendung auf Erdgasleitungsanlagen im Sinne des § 6 Z 11 des Gaswirtschaftsgesetzes GWG, BGBl. I Nr. 121/2000, in der jeweils geltenden Fassung, wenn diese im Notfallplan gemäß § 109 MinroG berücksichtigt wurden und ein gemeinsames Sicherheitskonzept erstellt wurde.
+(3) Abs. 1 und 2 finden keine Anwendung auf Erdgasleitungsanlagen im Sinne des § 7 Abs. 1 Z 15 des Gaswirtschaftsgesetzes 2011, BGBl. I Nr. 107/2011, in der jeweils geltenden Fassung, wenn diese im Notfallplan gemäß § 109 MinroG berücksichtigt wurden und ein gemeinsames Sicherheitskonzept erstellt wurde.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40070940","since":"2005-11-11"} -->
@@ -671,12 +671,12 @@ In den übrigen Fällen haben die Prüfungen durch eine geeignete und fachkundig
 (2) Das Rohrleitungsbuch ist an einer den zuständigen verantwortlichen Personen zugänglichen Stelle aufzubewahren.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40070972","since":"2005-11-11"} -->
+<!-- {"label":"§ 60","id":"NOR40244665","since":"2022-06-02","amended_by":"BGBl. II Nr. 208/2022"} -->
 
 **11. Abschnitt**
 **Schlussbestimmungen**
 **Behörde**
-§ 60. Behörde im Sinne dieser Verordnung ist der Bundesminister für Wirtschaft und Arbeit.
+§ 60. Behörde im Sinne dieser Verordnung ist die Bundesministerin bzw. der Bundesminister für Landwirtschaft, Regionen und Tourismus.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40070973","since":"2005-11-11"} -->
@@ -685,10 +685,10 @@ In den übrigen Fällen haben die Prüfungen durch eine geeignete und fachkundig
 § 61. Die Behörde hat über begründetes Ansuchen Ausnahmen von der Einhaltung der Bestimmungen dieser Verordnung mit Bescheid unter Festsetzung der erforderlichen Auflagen, Bedingungen und Befristungen zu bewilligen, wenn die Gefahr, die durch die betreffende Vorschrift verhütet werden soll, im gegebenen Fall nicht besteht oder die Sicherheit im gegebenen Fall durch andere Maßnahmen gewährleistet ist.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40070974","since":"2005-11-11"} -->
+<!-- {"label":"§ 62","id":"NOR40244666","since":"2022-06-02","amended_by":"BGBl. II Nr. 208/2022"} -->
 
 **Lagerung brennbarer Flüssigkeiten**
-§ 62. Bei der Lagerung brennbarer Flüssigkeiten sind die Bestimmungen der Verordnung über brennbare Flüssigkeiten VbF, BGBl. Nr. 240/1991, in der jeweils geltenden Fassung, mit der Maßgabe anzuwenden, dass zuständige Behörde der Bundesminister für Wirtschaft und Arbeit ist.
+§ 62. Bei der Lagerung brennbarer Flüssigkeiten sind die Bestimmungen der Verordnung über brennbare Flüssigkeiten VbF, BGBl. Nr. 240/1991, in der jeweils geltenden Fassung, mit der Maßgabe anzuwenden, dass zuständige Behörde die Bundesministerin bzw. der Bundesminister für Landwirtschaft, Regionen und Tourismus ist.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40144979","since":"2012-12-14","amended_by":"BGBl. II Nr. 437/2012"} -->
