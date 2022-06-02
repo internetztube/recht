@@ -13,7 +13,7 @@ language_status: "official"
 # Personenbeförderung-Bergbau-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40081302","since":"2006-08-01"} -->
+<!-- {"label":"§ 1","id":"NOR40244631","since":"2022-06-02","amended_by":"BGBl. II Nr. 208/2022"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
@@ -23,7 +23,7 @@ language_status: "official"
 - 2. Grubenbaue, die gemäß § 107 Abs. 1 MinroG als Heilstollen genutzt werden, zur Erhaltung oder Verbesserung ihrer Gesundheit aufsuchen.
 (2) Als Personenbeförderung im Sinne dieser Verordnung gilt das selbständige Führen und Bedienen folgender Fahrzeuge zur Beförderung der in Abs. 1 genannten Personen:
 - 1. Schienengebundene Fahrzeuge, das sind Triebfahrzeuge im Sinne des § 2 Abs. 1 oder 2 der Triebfahrzeugführer-Verordnung,
-- 2. Wasserfahrzeuge, das sind Fahrzeuge im Sinne des § 2 Z 1 des Schifffahtsgesetzes sowie Schwimmkörper im Sinne des § 2 Z 12 des Schifffahtsgesetzes, und
+- 2. Wasserfahrzeuge, das sind Fahrzeuge im Sinne des § 2 Z 1 des Schifffahrtsgesetzes sowie Schwimmkörper im Sinne des § 2 Z 12 des Schifffahrtsgesetzes, und
 - 3. Kraftfahrzeuge, das sind von Z 1 oder 2 nicht erfasste Fahrzeuge, die durch technisch freigemachte Energie angetrieben werden und nicht an Gleise gebunden sind.
 (3) Diese Verordnung findet keine Anwendung
 - 1. auf eine Personenbeförderung bei der Benützung von Grubenbauen eines stillgelegten Bergwerks oder bei anderen in § 2 Abs. 2 MinroG genannten Tätigkeiten sowie
@@ -82,7 +82,7 @@ language_status: "official"
 - 5. Krankheit.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40081308","since":"2006-08-01"} -->
+<!-- {"label":"§ 7","id":"NOR40244632","since":"2022-06-02","amended_by":"BGBl. II Nr. 208/2022"} -->
 
 **Fachliche Befähigung für die Personenbeförderung mit schienengebundenen Fahrzeugen**
 § 7. Zur Personenbeförderung mit schienengebundenen Fahrzeugen (§ 1 Abs. 2 Z 1) oder mit von schienengebundenen Fahrzeugen gezogenen Anhängern sind befähigt:
@@ -91,27 +91,27 @@ language_status: "official"
   - b) eine gemäß § 26 der Triebfahrzeugführer-Verordnung anerkannte ausländische Befugnis oder
   - c) eine vor dem 1. Juli 1999 erteilte, in § 29 Abs. 1 oder 2 der Triebfahrzeugführer-Verordnung genannte Befugnis.
 - 2. Personen, die vor dem 1. August 2006 die Befähigung zu einer Personenbeförderung mit schienengebundenen Fahrzeugen in diesem Bergbau nachgewiesen haben
-  - a) nach § 334 der Allgemeinen Bergpolizeiverordnung oder
-  - b) nach Punkt 10 fünfter Absatz der Anlage zu § 3 der Schaubergwerkeverordnung.
+  - a) nach § 334 der Allgemeinen Bergpolizeiverordnung, BGBl. Nr. 114/1959, in der Fassung der Verordnung BGBl. II Nr. 140/2005, oder
+  - b) nach Punkt 10 fünfter Absatz der Anlage zu § 3 der Schaubergwerkeverordnung, BGBl. II Nr. 209/2000.
 - 3. Personen, deren fachliche Befähigung durch ein Gutachten gemäß § 13 Abs. 1 nachgewiesen ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40081309","since":"2006-08-01"} -->
+<!-- {"label":"§ 8","id":"NOR40244633","since":"2022-06-02","amended_by":"BGBl. II Nr. 208/2022"} -->
 
 **Fachliche Befähigung für die Personenbeförderung mit Wasserfahrzeugen**
 § 8. Zur Personenbeförderung mit Wasserfahrzeugen (§ 1 Abs. 2 Z 2) sind befähigt:
 - 1. Inhaber von einem der folgenden Befähigungsausweise für ein Fahrzeug oder für einen Schwimmkörper, welches/welcher dem für die in Aussicht genommene Personenbeförderung in diesem Bergbau benützten Fahrzeug oder Schwimmkörper entspricht:
-  - a) Ein in § 123 Abs. 1 bis 3 des Schifffahtsgesetzes genannter Befähigungsausweis,
-  - b) ein gemäß § 121 Abs. 1 des Schifffahtsgesetzes anerkannter ausländischer Befähigungsausweis,
-  - c) ein in § 139 Abs. 1 des Schifffahtsgesetzes genannter Befähigungsausweis.
+  - a) Ein in § 141 Abs. 1 bis 3 des Schifffahrtsgesetzes genannter Befähigungsausweis,
+  - b) ein inländisches oder von einem Mitgliedstaat der Europäischen Union gemäß der Richtlinie 2017/2397/EU ausgestelltes Unionsbefähigungszeugnis oder ein gemäß § 145 Abs. 1 des Schifffahrtsgesetzes anerkannter ausländischer Befähigungsausweis,
+  - c) ein in § 145 Abs. 1 des Schifffahrtsgesetzes genannter Befähigungsausweis.
 - 2. Personen, die eine Ausbildung im Lehrberuf Binnenschifffahrt erfolgreich abgeschlossen haben.
 - 3. Personen, die vor dem 1. August 2006 die Befähigung zu einer Personenbeförderung zu Wasser in diesem Bergbau nachgewiesen haben
-  - a) nach § 334 der Allgemeinen Bergpolizeiverordnung oder
-  - b) nach Punkt 10 fünfter Absatz der Anlage zu § 3 der Schaubergwerkeverordnung.
+  - a) nach § 334 der Allgemeinen Bergpolizeiverordnung, BGBl. Nr. 114/1959, in der Fassung der Verordnung BGBl. II Nr. 140/2005, oder
+  - b) nach Punkt 10 fünfter Absatz der Anlage zu § 3 der Schaubergwerkeverordnung, BGBl. II Nr. 209/2000.
 - 4. Personen, deren fachliche Befähigung durch ein Gutachten gemäß § 13 Abs. 1 nachgewiesen ist.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40081310","since":"2006-08-01"} -->
+<!-- {"label":"§ 9","id":"NOR40244634","since":"2022-06-02","amended_by":"BGBl. II Nr. 208/2022"} -->
 
 **Fachliche Befähigung für die Personenbeförderung mit Kraftfahrzeugen**
 § 9. (1) Zur Personenbeförderung mit Kraftfahrzeugen (§ 1 Abs. 2 Z 3) sind befähigt:
@@ -122,8 +122,8 @@ Lenkberechtigung der Klasse B, C, C1 oder D;
 Lenkberechtigung der Klasse C1 oder D;
   - c) in allen übrigen Fällen: Lenkberechtigung der Klasse D.
 - 2. Personen, die vor dem 1. August 2006 die Befähigung zur Personenbeförderung mit Kraftfahrzeugen in diesem Bergbau nachgewiesen haben
-  - a) nach § 334 der Allgemeinen Bergpolizeiverordnung oder
-  - b) nach Punkt 10 fünfter Absatz der Anlage zu § 3 der Schaubergwerkeverordnung.
+  - a) nach § 334 der Allgemeinen Bergpolizeiverordnung, BGBl. Nr. 114/1959, in der Fassung der Verordnung BGBl. II Nr. 140/2005, oder
+  - b) nach Punkt 10 fünfter Absatz der Anlage zu § 3 der Schaubergwerkeverordnung, BGBl. II Nr. 209/2000.
 - 3. Personen, deren fachliche Befähigung durch ein Gutachten gemäß § 13 Abs. 1 nachgewiesen ist.
 (2) Zur Personenbeförderung mit Anhängern, die von Kraftfahrzeugen gezogen werden, sind befähigt:
 - 1. Personen, die folgende Lenkberechtigung haben:
@@ -174,13 +174,13 @@ Lenkberechtigung der Klasse C1 oder D;
 (3) Die in Abs. 1 genannte Bestätigung darf im Zeitpunkt des erstmaligen Einsatzes einer Fahrzeugführerin oder eines Fahrzeugführers bei einer bestimmten Personenbeförderung nicht älter als drei Monate sein. Im Übrigen dürfen diese Unterlagen nicht älter als fünf Jahre sein; hat die Fahrzeugführerin oder der Fahrzeugführer jedoch das 60. Lebensjahr bereits vollendet, dürfen sie nicht älter als zwei Jahre sein.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40081314","since":"2006-08-01"} -->
+<!-- {"label":"§ 13","id":"NOR40244635","since":"2022-06-02","amended_by":"BGBl. II Nr. 208/2022"} -->
 
 **Prüfung zum Nachweis der fachlichen Befähigung**
 § 13. (1) Kann der Nachweis über die erforderlichen theoretischen und praktischen Kenntnisse und Fähigkeiten für die in Aussicht genommene Personenbeförderung in diesem Bergbau nicht anders erbracht werden, ist eine Prüfung vor zwei Sachverständigen (§ 14) abzulegen. Die Sachverständigen haben auf Grund der von ihnen abgenommenen Prüfung ein gemeinsames Gutachten zur Frage zu erstellen, ob bei der geprüften Fahrzeugführerin bzw. beim geprüften Fahrzeugführer die für die in Aussicht genommene Personenbeförderung in einem bestimmten Bergbau erforderlichen theoretischen und praktischen Kenntnisse und Fähigkeiten vorliegen.
 (2) Mit der Maßgabe, dass auf die mit dem Bergbau, in dem die Personenbeförderung durchgeführt werden soll, verbundenen Gefahren besonders Bedacht zu nehmen ist, erstreckt sich die Prüfung der theoretischen Kenntnisse
 - 1. im Fall der Personenbeförderung mit schienengebundenen Fahrzeugen oder mit von schienengebundenen Fahrzeugen gezogenen Anhängern: auf die in § 10 Abs. 2 der Triebfahrzeugführer Verordnung angeführten Kenntnisse;
-- 2. im Fall der Personenbeförderung mit Wasserfahrzeugen: auf die in Anlage 3 zu § 2 der Schiffsführerverordnung angeführten Kenntnisse, soweit diese für die in Aussicht genommene Personenbeförderung von Bedeutung sein können;
+- 2. im Fall der Personenbeförderung mit Wasserfahrzeugen: auf die in Anlage 9 der Schiffsbetriebsverordnung angeführten Kenntnisse, soweit diese für die in Aussicht genommene Personenbeförderung von Bedeutung sein können;
 - 3. im Fall der Personenbeförderung mit Kraftfahrzeugen oder mit von Kraftfahrzeugen gezogenen Anhängern: auf die in § 11 Abs. 2 Z 3 und Abs. 4 des Führerscheingesetzes angeführten Kenntnisse.
 (3) Die Prüfung der praktischen Kenntnisse und Fähigkeiten erstreckt sich auf die Bedienung und Führung der bei der in Aussicht genommenen Personenbeförderung in diesem Bergbau verwendeten Fahrzeuge sowie die Anwendung der theoretischen Kenntnisse (Abs. 2) in der Praxis. Sie hat insbesondere zu umfassen:
 - 1. Die Vorgangsweise bei den für die Fahrt notwendigen und möglichen Überprüfungen des Zustandes des Fahrzeuges,
@@ -189,21 +189,21 @@ Lenkberechtigung der Klasse C1 oder D;
 Die/der für die Fremdenbefahrung oder den Betrieb des Heilstollens Verantwortliche hat für die Beistellung der hiefür notwendigen Fahrzeuge zu sorgen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40081315","since":"2006-08-01"} -->
+<!-- {"label":"§ 14","id":"NOR40244636","since":"2022-06-02","amended_by":"BGBl. II Nr. 208/2022"} -->
 
 **Auswahl der Sachverständigen**
-§ 14. Die Auswahl der Sachverständigen steht der/dem für die Fremdenbefahrung oder den Betrieb des Heilstollens Verantwortlichen zu, wobei eine Sachverständige oder ein Sachverständiger vom Bundesminister für Wirtschaft und Arbeit zur/zum Sachverständigen gemäß § 127 Abs. 6 MinroG bestimmt worden sein muss. Für die Auswahl der oder des zweiten Sachverständigen gilt Folgendes:
+§ 14. Die Auswahl der Sachverständigen steht der/dem für die Fremdenbefahrung oder den Betrieb des Heilstollens Verantwortlichen zu, wobei eine Sachverständige oder ein Sachverständiger von der Bundesministerin bzw. dem Bundesminister für Landwirtschaft, Regionen und Tourismus zur/zum Sachverständigen gemäß § 127 Abs. 6 MinroG bestimmt worden sein muss. Für die Auswahl der oder des zweiten Sachverständigen gilt Folgendes:
 - 1. Im Fall der Personenbeförderung mit schienengebundenen Fahrzeugen oder mit von solchen Fahrzeugen gezogenen Anhängern muss sie oder er zur Prüfungskommissärin/zum Prüfungskommissär gemäß § 1 der Triebfahrzeugführer-Verordnung bestellt sein.
-- 2. Im Fall der Personenbeförderung mit Wasserfahrzeugen muss sie oder er zur Prüfungskommissärin/zum Prüfungskommissär, die/der zur Abnahme praktischer Prüfungen für Kapitäns- oder Schiffsführerpatente befugt ist, gemäß § 132 des Schifffahtsgesetzes bestellt sein.
+- 2. Im Fall der Personenbeförderung mit Wasserfahrzeugen muss sie oder er gemäß § 135 Abs. 8 des Schifffahrtsgesetzes zur nautischen Prüferin bzw. zum nautischen Prüfer bestellt sein.
 - 3. Im Fall der Personenbeförderung mit Kraftfahrzeugen oder mit von Kraftfahrzeugen gezogenen Anhängern muss sie oder er zur sachverständigen Fahrprüferin/zum sachverständigen Fahrprüfer gemäß § 34 Abs. 1 Z 1 des Führerscheingesetzes bestellt sein.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40081316","since":"2006-08-01"} -->
+<!-- {"label":"§ 15","id":"NOR40244637","since":"2022-06-02","amended_by":"BGBl. II Nr. 208/2022"} -->
 
 **Anerkennung ausländischer Befugnisse**
-§ 15. (1) § 142 MinroG findet Anwendung auf die in § 11 Z 4 und 5 genannten Nachweise der fachlichen Befähigung und der einschlägigen praktischen Verwendung.
+§ 15. (1) Soweit es sich um die Personenbeförderung mit schienengebundenen Fahrzeugen oder mit Kraftfahrzeugen oder mit von solchen Fahrzeugen gezogenen Anhängern handelt, findet § 142 MinroG Anwendung auf die in § 11 Z 4 und 5 genannten Nachweise der fachlichen Befähigung und der einschlägigen praktischen Verwendung
 (2) Abs. 1 in Verbindung mit § 142 MinroG findet auch Anwendung auf Fahrzeugführerinnen und Fahrzeugführer, die Staatsangehörige der Schweizerischen Eidgenossenschaft sind.
-(3) Sofern § 142 MinroG keine Anwendung findet, hat der Bundesminister für Wirtschaft und Arbeit über Ansuchen der/des für die Fremdenbefahrung oder den Betrieb des Heilstollens Verantwortlichen eine ausländische Befugnis zur Personenbeförderung als Nachweis der Befähigung zur Personenbeförderung in einem bestimmten Bergbau anzuerkennen, wenn die Anforderungen zum Erlangen der ausländischen Befugnis den Anforderungen dieser Verordnung inhaltlich gleichgehalten werden können. Bei der Prüfung dieser Voraussetzungen kann sich der Bundesminister für Wirtschaft und Arbeit auch der in § 14 genannten Sachverständigen bedienen.
+(3) Sofern § 142 MinroG keine Anwendung findet, hat die Bundesministerin bzw. der Bundesminister für Landwirtschaft, Regionen und Tourismus über Ansuchen der/des für die Fremdenbefahrung oder den Betrieb des Heilstollens Verantwortlichen eine ausländische Befugnis zur Personenbeförderung als Nachweis der Befähigung zur Personenbeförderung in einem bestimmten Bergbau anzuerkennen, wenn die Anforderungen zum Erlangen der ausländischen Befugnis den Anforderungen dieser Verordnung inhaltlich gleichgehalten werden können. Bei der Prüfung dieser Voraussetzungen kann sich der Bundesminister für Wirtschaft und Arbeit auch der in § 14 genannten Sachverständigen bedienen.
 (4) Einem Antrag auf Anerkennung einer ausländischen Befugnis (Abs. 3) sind anzuschließen:
 - 1. Beschreibung des Bergbaus sowie der in Aussicht genommenen Personenbeförderung, die die in § 11 Z 7 genannten Angaben zu enthalten hat, und
 - 2. Nachweise über die erfolgte Ausbildung, über abgelegte Prüfungen oder über die absolvierte Berufspraxis. Sollten die Nachweise nicht in deutscher Sprache abgefasst sein, so sind auch beglaubigte deutschsprachige Übersetzungen vorzulegen.
@@ -224,10 +224,10 @@ Die/der für die Fremdenbefahrung oder den Betrieb des Heilstollens Verantwortli
 (2) Wenn die Behörde Bedenken hat, ob die Zuverlässigkeit einer Fahrzeugführerin oder eines Fahrzeugführers noch gegeben ist, so hat sie der/dem für die Fremdenbefahrung oder für den Betrieb des Heilstollens Verantwortlichen mit Bescheid aufzutragen, innerhalb einer angemessenen Frist eine weitere Strafregisterbescheinigung der Fahrzeugführerin oder des Fahrzeugführers, die nicht älter als ein Monat sein darf, vorzulegen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40081319","since":"2006-08-01"} -->
+<!-- {"label":"§ 18","id":"NOR40244638","since":"2022-06-02","amended_by":"BGBl. II Nr. 208/2022"} -->
 
 **Aufbewahrung**
-§ 18. (1) Die in §§ 11 bis 17 genannten Nachweise und Unterlagen sind aufzubewahren, bis die Fahrzeugführerin oder der Fahrzeugführer aus dem Betrieb ausscheidet.
+§ 18. (1) Die in §§ 11 bis 17 genannten Nachweise und Unterlagen sind aufzubewahren, bis die Fahrzeugführerin oder der Fahrzeugführer aus dem Betrieb ausscheidet. Die Nachweise und Unterlagen können auch automatisationsunterstützt aufbewahrt werden. Die gespeicherten Daten müssen der Behörde auf Verlangen übermittelt werden.
 (2) Allen Fahrzeugführerinnen und Fahrzeugführern ist Zugang zu den sie persönlich betreffenden Unterlagen und Aufzeichnungen zu gewähren. Auf Verlangen sind Kopien davon aushändigen.
 
 ## § 19
@@ -242,21 +242,19 @@ Die/der für die Fremdenbefahrung oder den Betrieb des Heilstollens Verantwortli
 - 2. sichergestellt scheint, dass Fremdenbefahrungen erst dann wieder durchgeführt werden, wenn genügend Fahrzeugführerinnen und Fahrzeugführer zur Verfügung stehen, die die in § 4 genannten Voraussetzungen erfüllen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40081321","since":"2006-08-01"} -->
+<!-- {"label":"§ 20","id":"NOR40244639","since":"2022-06-02","amended_by":"BGBl. II Nr. 208/2022"} -->
 
 **Verweise**
-§ 20. (1) Soweit in dieser Verordnung auf folgende Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden:
-- 1. Mineralrohstoffgesetz – MinroG, BGBl. I Nr. 38/1999,
-- 2. ArbeitnehmerInnenschutzgesetz, BGBl. Nr. 450/1994,
-- 3. Führerscheingesetz, BGBl. I Nr. 120/1997,
-- 4. Schiffahrtsgesetz, BGBl. I Nr. 62/1997.
-(2) Soweit in dieser Verordnung auf andere Verordnungen verwiesen wird, sind diese in folgender Fassung anzuwenden:
-- 1. Allgemeine Bergpolizeiverordnung, BGBl. Nr. 114/1959, in der Fassung der Verordnung BGBl. II Nr. 140/2005,
-- 2. Führerscheingesetz-Durchführungsverordnung, BGBl. II Nr. 320/1997, in der Fassung der Verordnung BGBl. II Nr. 66/2006,
-- 3. Führerscheingesetz-Gesundheitsverordnung, BGBl. II Nr. 322/1997, in der Fassung der Verordnung BGBl. II Nr. 64/2006,
-- 4. Schaubergwerkeverordnung, BGBl. II Nr. 209/2000,
-- 5. Schiffsführerverordnung, BGBl. II Nr. 258/1997, in der Fassung der Verordnung BGBl. II Nr. 225/2002,
-- 6. Triebfahrzeugführer-Verordnung, BGBl. II Nr. 64/1999.
+§ 20. (1) Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in folgender Fassung anzuwenden:
+- 1. Mineralrohstoffgesetz (MinroG), BGBl. I Nr. 38/1999, in der jeweils geltenden Fassung,
+- 2. ArbeitnehmerInnenschutzgesetz, BGBl. Nr. 450/1994, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018,
+- 3. Führerscheingesetz, BGBl. I Nr. 120/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 154/2021,
+- 4. Schifffahrtsgesetz, BGBl. I Nr. 62/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 230/2021.
+(2) Soweit in dieser Verordnung auf folgende andere Verordnungen verwiesen wird, sind diese in folgender Fassung anzuwenden:
+- 1. Führerscheingesetz-Durchführungsverordnung, BGBl. II Nr. 320/1997, in der Fassung der Verordnung BGBl. II Nr. 570/2020,
+- 2. Führerscheingesetz-Gesundheitsverordnung, BGBl. II Nr. 322/1997, in der Fassung der Verordnung BGBl. II Nr. 228/2019,
+- 3. Schiffsbetriebsverordnung, BGBl. II Nr. 42/2022,
+- 4. Triebfahrzeugführer-Verordnung, BGBl. II Nr. 64/1999.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40081322","since":"2006-08-01"} -->
@@ -269,10 +267,11 @@ Die/der für die Fremdenbefahrung oder den Betrieb des Heilstollens Verantwortli
 (2) Begleit- und Übungsfahrten (§ 10 Abs. 1 Z 2 und 3) dürfen auch unter Aufsicht der in Abs. 1 genannten Fahrzeugführerinnen und Fahrzeugführer erfolgen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40081323","since":"2006-08-01"} -->
+<!-- {"label":"§ 22","id":"NOR40244640","since":"2022-06-02","amended_by":"BGBl. II Nr. 208/2022"} -->
 
 **In-Kraft-Treten**
-§ 22. Diese Verordnung tritt am 1. August 2006 in Kraft.
+§ 22. (1) Diese Verordnung tritt am 1. August 2006 in Kraft.
+(2) § 1 Abs. 2 Z 2, § 7 Z 2, § 8 Z 1 und 3, § 9 Abs. 1 Z 2, § 13 Abs. 2 Z 2, § 14 erster Satz und Z 2, § 15 Abs. 1 und 3, § 18 Abs. 1 sowie § 20 in der Fassung der Verordnung BGBl. II Nr. 208/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40081324","since":"2006-08-01"} -->
