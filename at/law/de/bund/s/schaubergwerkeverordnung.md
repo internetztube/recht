@@ -54,17 +54,22 @@ sind bei der Einrichtung bzw. beim Betrieb von Schaubergwerken oder Fremdenbefah
 (3) Ansuchen gemäß § 189 des Mineralrohstoffgesetzes auf Bewilligung einer Fremdenbefahrung haben der Anlage entsprechende Sicherheitsmaßnahmen zu enthalten. Handelt es sich um obertägige Fremdenbefahrungen, sind die in Anlage angeführten Sicherheitsmaßnahmen nur soweit bekannt zu geben und vorzunehmen, als es der Natur der Fremdendenbefahrung entspricht.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40009019","since":"2001-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40244626","since":"2022-06-02","amended_by":"BGBl. II Nr. 208/2022"} -->
 
 **Unfälle und gefährliche Vorfälle sowie gefährliche Ereignisse im Schaubergwerk**
-§ 4. (1) Alle Unfälle sowie gefährliche Ereignisse, wie Explosionen, Grubenbrände, andere Brände, Wassereinbrüche, Gebirgsschläge, Verbrüche, Rutschungen sind der Behörde unter Anschluss einer Beschreibung des Unfalles oder Vorfalles nach Möglichkeit unter Anschluss einer Fotodokumentation zu melden. Tödliche oder schwere Unfälle sind der Behörde vorab sofort (fernmündlich o. Ä.) zu melden.
+§ 4. (Anm.: Abs. 1 aufgehoben durch Art. 2 Z 1, BGBl. II Nr. 208/2022)
 (2) An Orten, wo sich ein tödlicher oder schwerer Unfall ereignet hat, darf vor der behördlichen Unfallerhebung nichts geändert werden. Hievon darf, soweit als nötig, abgegangen werden, wenn es die Bergungs- oder Rettungsarbeiten oder Rücksichten auf die Aufrechterhaltung oder Sicherheit des Betriebes erfordern. In den genannten Fällen ist ein Plan über die Lage zur Zeit des Unfalles anzufertigen und bei der späteren Erhebung dem Vertreter der Behörde vorzulegen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40009020","since":"2001-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40244627","since":"2022-06-02","amended_by":"BGBl. II Nr. 208/2022"} -->
 
 **Fahrbuch**
-§ 5. Für jedes Schaubergwerk sind alle für die Sicherheit im Schaubergwerk erforderlichen Unterlagen zu sammeln (Fahrbuch) und beim Schaubergwerk aufzubewahren.
+§ 5. (1) Für jedes Schaubergwerk muss ein Fahrbuch geführt werden, das Folgendes enthalten muss:
+- 1. Alle das Schaubergwerk betreffenden bergrechtlichen Anordnungen, Bescheide, Vormerkungen und dergleichen der Behörde sowie
+- 2. alle für die Sicherheit im Schaubergwerk erforderlichen Unterlagen.
+(2) Das Fahrbuch kann automationsunterstützt geführt werden. Die gespeicherten Daten müssen der Behörde auf Verlangen übermittelt werden.
+(3) Das Fahrbuch muss an einer den zuständigen verantwortlichen Personen zugänglichen Stelle aufbewahrt werden. Wird es automationsunterstützt geführt, müssen die zuständigen verantwortlichen Personen Zugriff auf die gespeicherten Daten haben.
+(4) Das Fahrbuch muss mindestens sieben Jahre ab dem letzten Eintrag aufbewahrt werden.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40009021","since":"2001-01-01"} -->
@@ -79,10 +84,10 @@ sind bei der Einrichtung bzw. beim Betrieb von Schaubergwerken oder Fremdenbefah
 § 7. In brand-, schlagwetter- und kohlenstaubgefährdeten Bergbauen ist die Einrichtung von Schaubergwerken verboten.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40009023","since":"2001-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40244628","since":"2022-06-02","amended_by":"BGBl. II Nr. 208/2022"} -->
 
 **Ausnahmebewilligungen**
-§ 8. Der Bundesminister für Wirtschaft und Arbeit kann über begründetes Ansuchen in einzelnen, durch örtliche oder sachliche Verhältnisse bedingten Fällen Ausnahmen von der Einhaltung einzelner Bestimmungen dieser Verordnung durch Bescheid bewilligen, wenn keine Beeinträchtigung des Schutzes des Lebens und der Gesundheit von Personen, von fremden, dem Bergbauberechtigten nicht zur Benützung überlassenen Sachen sowie der Oberfläche erfolgt.
+§ 8. Die Bundesministerin bzw. der Bundesminister für Landwirtschaft, Regionen und Tourismus kann über begründetes Ansuchen in einzelnen, durch örtliche oder sachliche Verhältnisse bedingten Fällen Ausnahmen von der Einhaltung einzelner Bestimmungen dieser Verordnung durch Bescheid unter Festsetzung der erforderlichen Auflagen, Bedingungen und Befristungen bewilligen, wenn keine Beeinträchtigung des Schutzes des Lebens und der Gesundheit von Personen, von fremden, der Bergbauberechtigten oder dem Bergbauberechtigten nicht zur Benützung überlassenen Sachen sowie der Oberfläche erfolgt.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40009024","since":"2001-01-01"} -->
@@ -92,14 +97,15 @@ sind bei der Einrichtung bzw. beim Betrieb von Schaubergwerken oder Fremdenbefah
 (2) Der Bundesminister für Wirtschaft und Arbeit kann die in Abs. 1 genannte Frist in begründeten Fällen um zwei Jahre verlängern, wenn ansonst ein unverhältnismäßig großer Eingriff in bestehende Rechte erfolgen würde.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40081325","since":"2006-08-11","amended_by":"BGBl. II Nr. 298/2006"} -->
+<!-- {"label":"§ 10","id":"NOR40244629","since":"2022-06-02","amended_by":"BGBl. II Nr. 208/2022"} -->
 
 **Inkrafttreten**
 § 10. (1) Diese Verordnung tritt mit 1. Jänner 2001 in Kraft.
 (2) Punkt 10 der Anlage zu § 3 in der Fassung der Verordnung BGBl. II Nr. 298/2006 tritt am 1. August 2006 in Kraft.
+(3) Die §§ 5 und 8 sowie die Punkte 3, 10 und 12 der Anlage zu § 3 in der Fassung der Verordnung BGBl. II Nr. 208/2022 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt § 4 Abs. 1 außer Kraft. Bestehende Fahrbücher müssen erst ein Jahr nach diesem Zeitpunkt § 5 in der Fassung der Verordnung BGBl. II Nr. 208/2022 entsprechen.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40081326","since":"2006-08-01","amended_by":"BGBl. II Nr. 298/2006"} -->
+<!-- {"label":"Anl. 1","id":"NOR40244630","since":"2022-06-02","amended_by":"BGBl. II Nr. 208/2022"} -->
 
 **Anlage**
 **zu § 3**
@@ -117,7 +123,7 @@ sind bei der Einrichtung bzw. beim Betrieb von Schaubergwerken oder Fremdenbefah
 - – Die Schaffung von unabhängigen Wetterabteilungen wird soweit dies nach den örtlichen Verhältnissen möglich ist als Sicherheitsmaßnahme bei eventuellen Bränden vorzusehen sein, die Schaffung einer gewillkürten Wetterumkehr nur dann, wenn diese sicher kontrolliert werden kann.
 - – Für eine ausreichende Bewetterung des Schaubergwerks ist Sorge zu tragen; eine Ansammlung von schlagenden, bösen oder matten Wettern (schlechten Wettern) sowie zu hohe Temperaturen sind zu vermeiden. Wenn das Auftreten von matten, bösen oder schlagenden Wettern nicht mit Sicherheit ausgeschlossen werden kann, sind entsprechende Messungen durchzuführen.
 - – Die Bewetterung ist nach den örtlichen Verhältnissen festzulegen, es muss der Sauerstoffgehalt der Wetter bei Anwesenheit von Personen auch bei hoher Besucherdichte jederzeit wenigstens 19% betragen. Ist eine Unterschreitung dieser Grenze nicht auszuschließen, sind regelmäßig Messungen mit tauglichen Messeinrichtungen vorzunehmen.
-- – Die Konzentrationen von gesundheitsgefährdenden Stoffen in der Atemluft dürfen die gemäß § 16 der Allgemeinen Arbeitnehmerschutzverordnung, BGBl. Nr. 218/1983, in den Amtlichen Nachrichten des Bundesministeriums für Arbeit und Soziales „Arbeit Gesundheit Soziales“, Sondernummer 2/1993, vom 28. Dezember 1994 kundgemachten Maximalen Arbeitsplatzkonzentrationen und Technischen Richtkonzentrationen nicht überschreiten.
+- – Die Konzentrationen von gesundheitsgefährdenden Stoffen in der Atemluft dürfen die in der Grenzwerteverordnung, BGBl. II Nr. 253/2001, in der Fassung der Verordnung BGBl. II Nr. 156/2021, genannten Maximalen Arbeitsplatzkonzentrationen und Technischen Richtkonzentrationen nicht überschreiten.
 - – Eine Kontrolle der Wetter (Schadstoffgehalt, Sauerstoffgehalt, Wettermenge usw.) ist nach den örtlichen Verhältnissen erstmalig vor Aufnahme des Besucherbetriebes und nach wesentlicher Änderung des Schaubergwerksbetriebes vorzunehmen.
 **4. Wasserhaltung:**
 - – Grubenwässer und Tropfwässer sind so abzuleiten bzw. abzufangen, dass an den Besucher- und Fluchtwegen Gefahren für Personen, insbesondere Rutschgefahren, vermieden werden.
@@ -153,11 +159,10 @@ sind bei der Einrichtung bzw. beim Betrieb von Schaubergwerken oder Fremdenbefah
 - – Maschinelle Einrichtungen und Fahrzeuge sind erforderlichenfalls, jedoch mindestens einmal jährlich, von einem einschlägigen Sachverständigen (einer Fachkraft) überprüfen zu lassen.
 - – Für sämtliche maschinellen Einrichtungen und Fahrzeuge sind Bedienungs- und Wartungsvorschriften nach den Regeln der Technik zu erstellen und nach diesen zu betreiben. Für die Bedienung dürfen nur hiefür geeignete Personen herangezogen werden.
 - – Vor Benützung von Fahrzeugen o. Ä. sind die Besucher über Funktionsweise und Sicherheitsmaßnahmen (zB Hinausgreifen verboten, Aufstehen verboten, Aussteigen verboten, Notaus-Taster usw.) zu informieren.
-- – Werden für den Transport von Personen Schiffe herangezogen, so müssen diese auf Grund der Bestimmungen des Schifffahrtsgesetzes, BGBl. I Nr. 62/1997, zugelassen werden, sofern sie der gewerbsmäßigen Schifffahrt dienen.
+- – Werden für den Transport von Personen Schiffe herangezogen, so müssen diese auf Grund der Bestimmungen des Schifffahrtsgesetzes, BGBl. I Nr. 62/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 230/2021, zugelassen werden, sofern sie der gewerbsmäßigen Schifffahrt dienen.
 **11. Sanitäre Einrichtungen:**
 - – Für die Besucher und die Beschäftigten sind entsprechend dem Besucheraufkommen und der Zahl der Beschäftigten die erforderlichen Sanitärräume getrennt nach dem Geschlecht vorzusehen. Bei weitläufigen Schaubergwerken ist auch unter Tag für eine sanitäre Grundausstattung zu sorgen.
 **12. Personelle Voraussetzungen:**
-- – Die Bestimmungen der Bergpolizeiverordnung über verantwortliche Personen BPV-Personen, BGBl. II Nr. 108/1997, sind in der jeweils geltenden Fassung auf Schaubergwerke nur soweit anzuwenden, als dies der Natur des Schaubergwerkes entspricht.
 - – Für die Führung von Besuchern dürfen nur geistig und körperlich taugliche Personen, die hinsichtlich der Besonderheiten des betreffenden Schaubergwerks (über Besucherwege, Fluchtwege, das Grubengebäude, die Gefahrenerkennung usw.) unterwiesen wurden, herangezogen werden. Über die eingesetzten Führungspersonen sind Aufzeichnungen zu führen. Diese Aufzeichnungen sind mindestens drei Jahre beim Schaubergwerk aufzubewahren.
 **13. Organisatorische Belange:**
 - – Die Stärke der Besuchergruppen und die Anzahl der sich gleichzeitig unter Tag befindlichen Besuchergruppen sowie die Dauer einer Führung sind entsprechend den örtlichen Gegebenheiten festzusetzen und in der Besucherordnung festzuhalten.
