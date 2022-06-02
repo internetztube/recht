@@ -446,17 +446,18 @@ zu entnehmen sind.
 (2) Bis zur Beendigung der Bergbautätigkeit sind entsprechend § 42 die Ersichtlichmachungen in den im Abs. 1 genannten Rissen und Karten auf Veränderungen zu überprüfen. Wurden Veränderungen festgestellt, sind diese in die Risse oder Karten einzutragen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40145029","since":"2013-02-01"} -->
+<!-- {"label":"§ 47","id":"NOR40244648","since":"2022-06-02","amended_by":"BGBl. II Nr. 208/2022"} -->
 
 **7. Abschnitt**
 **Schlussbestimmungen**
 **Ausnahmebewilligungen**
-§ 47. Der Bundesminister/die Bundesministerin für Wirtschaft, Familie und Jugend kann über begründetes Ansuchen in einzelnen, durch örtliche oder sachliche Verhältnisse bedingten Fällen Ausnahmen von der Einhaltung einzelner Bestimmungen dieser Verordnung, wie insbesondere der im § 42 festgelegten Nachtragsfristen, wobei diese Nachtragsfristen auf höchstens fünf Jahre ausgedehnt werden können, durch Bescheid bewilligen, wenn keine Beeinträchtigung der Bergbausicherheit, der bergbaulichen Raumordnung, von fremden, dem/der Bergbauberechtigten nicht zur Benützung überlassenen Sachen sowie der Oberfläche erfolgt und die Richtigkeit sowie die Vollständigkeit des Bergbaukartenwerks gewährleistet sind.
+§ 47. Die Bundesministerin bzw. der Bundesminister für Landwirtschaft, Regionen und Tourismus kann über begründetes Ansuchen in einzelnen, durch örtliche oder sachliche Verhältnisse bedingten Fällen Ausnahmen von der Einhaltung einzelner Bestimmungen dieser Verordnung, wie insbesondere der in § 42 festgelegten Nachtragsfristen, wobei diese Nachtragsfristen auf höchstens fünf Jahre ausgedehnt werden können, durch Bescheid unter Festsetzung der erforderlichen Auflagen, Bedingungen und Befristungen bewilligen, wenn keine Beeinträchtigung der Bergbausicherheit, der bergbaulichen Raumordnung, von fremden, der Bergbauberechtigten oder dem Bergbauberechtigten nicht zur Benützung überlassenen Sachen sowie der Oberfläche erfolgt und die Richtigkeit sowie Vollständigkeit des Bergbaukartenwerks gewährleistet sind.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40145030","since":"2013-02-01"} -->
+<!-- {"label":"§ 48","id":"NOR40244649","since":"2022-06-02","amended_by":"BGBl. II Nr. 208/2022"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 48. (1) Diese Verordnung tritt am 1. Februar 2013 in Kraft.
 (2) Die Markscheideverordnung, BGBl. II Nr. 69/2001, tritt mit Ablauf des 31. Jänner 2013 außer Kraft. Davon ausgenommen ist § 51 Abs. 1 erster Satz. Weiters gilt § 51 Abs. 2 erster Satz mit der Maßgabe weiter, dass die angeführten Risse und Karten ab der letzten Vermessung vor dem 1. März 2001 in automationsunterstützter Form vorliegen müssen.
 (3) Ausnahmebewilligungen, die aufgrund des § 52 der Markscheideverordnung, BGBl. II Nr. 69/2001, erteilt worden sind, gelten als entsprechende Ausnahmebewilligungen gemäß § 47 dieser Verordnung weiter.
+(4) § 47 in der Fassung der Verordnung BGBl. II Nr. 208/2022 tritt mit dem der Kundmachung folgenden Tag in Kraft.

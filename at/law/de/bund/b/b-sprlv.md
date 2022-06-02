@@ -39,13 +39,13 @@ language_status: "official"
 § 3. § 8 ist von jeder Person einzuhalten. Im Übrigen richten sich die Bestimmungen dieser Verordnung sowohl an Bergbauberechtigte als auch an Fremdunternehmerinnen/Fremdunternehmer im Sinne des § 1 Z 21 MinroG.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40135413","since":"2011-12-29"} -->
+<!-- {"label":"§ 4","id":"NOR40244659","since":"2022-06-02","amended_by":"BGBl. II Nr. 208/2022"} -->
 
 **Begriffsbestimmungen**
 § 4. Im Sinne dieser Verordnung bedeutet:
 - 1. Sprengmittel: Stoffe und Gegenstände, die nach der Richtlinie 93/15/EWG zur Harmonisierung der Bestimmungen über das Inverkehrbringen und die Kontrolle von Explosivstoffen für zivile Zwecke, ABl. Nr. L 121 vom 15.05.1993 S. 20, in der Fassung der Berichtigung ABl. Nr. L 59 vom 01.03.2006 S. 43, als solche betrachtet werden oder diesen in Zusammensetzung und Wirkung ähnlich sind. Es handelt sich dabei um Sprengstoffe und Zündmittel, nicht jedoch um pyrotechnische Gegenstände im Sinne des § 4 Z 14 des Pyrotechnikgesetzes 2010, BGBl. II Nr. 131/2009, in der jeweils geltenden Fassung;
 - 2. Sprengstoffe: Erzeugnisse, die bei willkürlich auslösbaren chemischen Zustandsänderungen Energie derart freisetzen, dass feste Körper gesprengt werden können; dazu zählen auch Sprengschnüre;
-- 3. Zündmittel: Sprengzünder, Sprengkapseln, Sprengverzögerer, Pulverzündschnüre, Zündschläuche und Shocktubes; dazu zählen auch Produkte, die aus Sprengschnur und daran fixiertem Zünder bestehen und die gemäß der Sprengmittelverordnung, BGBl. II Nr. 27/2001, in der jeweils geltenden Fassung in Verkehr gebracht wurden;
+- 3. Zündmittel: Sprengzünder, Sprengkapseln, Sprengverzögerer, Pulverzündschnüre, Zündschläuche, Shocktubes sowie aus Sprengschnur und daran fixiertem Zünder bestehende Produkte, die gemäß dem Bundesgesetz über die Schieß- und Sprengmittelpolizei (Sprengmittelgesetz 2010 – SprG), BGBl. I Nr. 121/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 211/2021, in Verkehr gebracht wurden;
 - 4. Lagerung von Sprengmitteln: Aufbewahrung von Sprengmitteln bis zu ihrem Verbrauch, ausgenommen die kurzfristige Bereithaltung vor der Verwendung; für diese Bereithaltung gilt § 5 Z 4 der Bergbau-Sprengverordnung, BGBl. II Nr. 60/2009, in der jeweils geltenden Fassung.
 
 ## § 5
@@ -101,11 +101,17 @@ gewährleistet sein.
 - 4. das Betreten durch Unbefugte.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40135418","since":"2011-12-29"} -->
+<!-- {"label":"§ 9","id":"NOR40244660","since":"2022-06-02","amended_by":"BGBl. II Nr. 208/2022"} -->
 
 **Verzeichnisse**
-§ 9. (1) Es sind vollständige und fortlaufende Verzeichnisse über Erwerb, Überlassung, Rückgabe, Verwendung oder Vernichtung von Sprengmitteln zu führen. Diese Verzeichnisse haben inhaltlich dem Muster der Anlage H zum Sprengmittelgesetz 2010, BGBl. I Nr. 121/2009, zu entsprechen.
+§ 9. (1) Es sind vollständige und fortlaufende Verzeichnisse über Erwerb, Überlassung, Rückgabe, Verwendung oder Vernichtung von Sprengmitteln zu führen. Diese Verzeichnisse haben inhaltlich dem Muster der Anlage H zum Sprengmittelgesetz 2010 zu entsprechen.
 (2) Die Verzeichnisse sind mindestens zehn Jahre ab dem letzten Eintrag aufzubewahren. Sie sind bei Untergang der Sprengberechtigung unverzüglich der Behörde zu übergeben.
+
+## § 9a
+<!-- {"label":"§ 9a","id":"NOR40244661","since":"2022-06-02","amended_by":"BGBl. II Nr. 208/2022"} -->
+
+**Kennzeichnung und Rückverfolgung**
+§ 9a. Für die Kennzeichnung und Rückverfolgung von gelagerten Sprengmitteln gelten die §§ 11 und 12 SprG sowie die Sprengmittelkennzeichnungsverordnung, BGBl. II Nr. 86/2013, in der Fassung der Verordnung BGBl. II Nr. 431/2015, sinngemäß. Dies gilt nicht für Pulverzündschnüre (Sicherheitsanzündschnüre) und sonstige Anzündschnüre, die Zündmittel (§ 4 Z 3) sind.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40135419","since":"2011-12-29"} -->
@@ -441,6 +447,18 @@ bestehen.
 (3) Sprengmittelager, die vor Inkrafttreten dieser Verordnung bewilligt wurden, dürfen nur geändert werden, wenn die Änderungen dieser Verordnung entsprechen.
 (4) Bestehende Lager, die keiner Bewilligung nach dem Schieß- und Sprengmittelgesetz in Verbindung mit der Schieß- und Sprengmittelmonopolsverordnung bedurften, sind bis 31. Dezember 2012 an die Bestimmungen des 4. Abschnitts dieser Verordnung anzupassen.
 (5) Aufzeichnungen über Eingänge, Ausgänge und den Lagerstand von Sprengmitteln, die entsprechend dem Schieß- und Sprengmittelgesetz geführt wurden, gelten bis 31. Dezember 2012 als Verzeichnisse nach dieser Verordnung. Diese Aufzeichnungen sind spätestens zu diesem Zeitpunkt zu schließen; § 9 Abs. 2 gilt. Der Lagerstand ist auf die Verzeichnisse nach § 9 Abs. 1 zu übertragen.
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR40244662","since":"2022-06-02","amended_by":"BGBl. II Nr. 208/2022"} -->
+
+**Umsetzungshinweis**
+§ 50. Durch § 9a wird Art. 15 der Richtlinie 2014/28/EU zur Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die Bereitstellung auf dem Markt und die Kontrolle von Explosivstoffen für zivile Zwecke, ABl. Nr. L 96 vom 29.03.2014 S. 1, für den Bereich des Mineralrohstoffrechts umgesetzt.
+
+## § 51
+<!-- {"label":"§ 51","id":"NOR40244663","since":"2022-06-02","amended_by":"BGBl. II Nr. 208/2022"} -->
+
+**Inkrafttreten**
+§ 51. Das Inhaltsverzeichnis, § 4 Z 3, § 9 Abs. 1, § 9a samt Überschrift sowie § 50 samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 208/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40135459","since":"2011-12-29"} -->
