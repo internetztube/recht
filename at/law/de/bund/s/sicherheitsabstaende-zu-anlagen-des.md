@@ -13,7 +13,7 @@ language_status: "official"
 # Sicherheitsabstände zu Anlagen des Kohlenwasserstoffbergbaus und zu Anlagen für vergleichbare Tätigkeiten
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40074928","since":"2006-02-01"} -->
+<!-- {"label":"§ 1","id":"NOR40244668","since":"2022-06-02","amended_by":"BGBl. II Nr. 208/2022"} -->
 
 **Sicherheitsabstände zu Anlagen des Kohlenwasserstoffbergbaus**
 § 1. (1) Bei der Errichtung von nicht Bergbauzwecken dienenden Bauten und anderen Anlagen sind folgende Sicherheitsabstände einzuhalten:
@@ -29,7 +29,7 @@ language_status: "official"
 - 6. a) Zu Rohrleitungen, in denen Medien mit einem Schwefelwasserstoffgehalt von mehr als 1 Vol.-% befördert werden 200 m,
   - b) soweit es sich bei den bergbaufremden Bauten jedoch um Einzelbauten oder Einzelgehöfte handelt 50 m.
 - 7. Zum Bohrloch einer ehemals in Förderung gestandenen Sonde oder zu einem Bohrloch, in dem Kohlenwasserstoffe angefallen sind, das aber nicht in Produktion genommen wurde, sowie zum Bohrloch einer Sonde, über die giftige oder nicht atembare Medien in geologische Strukturen eingebracht wurden oder in denen solche Medien angefallen sind 5 m.
-(2) Abs. 1 Z 2 und 3 findet auf die Errichtung von Erdgasleitungsanlagen im Sinne des § 6 Z 11 des Gaswirtschaftsgesetzes (GWG), BGBl. I Nr. 121/2000, in der jeweils geltenden Fassung, keine Anwendung, wenn diese Anlagen im Notfallplan gemäß § 109 MinroG berücksichtigt werden und ein gemeinsames Sicherheitskonzept erstellt wird. Dies ist dem Bundesminister für Wirtschaft und Arbeit auf Verlangen nachzuweisen.
+(2) Abs. 1 Z 2 und 3 findet auf die Errichtung von Erdgasleitungsanlagen im Sinne des § 7 Abs. 1 Z 15 des Gaswirtschaftsgesetzes 2011, BGBl. I Nr. 107/2011, in der jeweils geltenden Fassung, keine Anwendung, wenn diese Anlagen im Notfallplan gemäß § 109 MinroG berücksichtigt werden und ein gemeinsames Sicherheitskonzept erstellt wird. Dies ist der Bundesministerin bzw. dem Bundesminister für Landwirtschaft, Regionen und Tourismus auf Verlangen nachzuweisen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40074929","since":"2006-02-01"} -->
@@ -55,17 +55,18 @@ language_status: "official"
 (2) Die Behörde hat im Einzelfall auf begründeten Antrag desjenigen/derjenigen, der/die einen Bau oder eine andere Anlage, der/die nicht dem Gewinnen geothermischer Energie oder dem Einbringen von Stoffen in geologische Strukturen dient, errichten will, durch Bescheid Ausnahmen von den Sicherheitsabständen der §§ 2 oder 3 zuzulassen, wenn die Gefahr, die durch diese Abstände verhütet werden soll, im konkreten Fall nicht besteht oder durch andere Maßnahmen verhütet wird.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40074932","since":"2006-02-01"} -->
+<!-- {"label":"§ 5","id":"NOR40244669","since":"2022-06-02","amended_by":"BGBl. II Nr. 208/2022"} -->
 
 **Behörde**
-§ 5. Behörde im Sinne dieser Verordnung ist der Bundesminister für Wirtschaft und Arbeit.
+§ 5. Behörde im Sinne dieser Verordnung ist die Bundesministerin bzw. der Bundesminister für Landwirtschaft, Regionen und Tourismus.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40175194","since":"2015-10-10","amended_by":"BGBl. II Nr. 304/2015"} -->
+<!-- {"label":"§ 6","id":"NOR40244670","since":"2022-06-02","amended_by":"BGBl. II Nr. 208/2022"} -->
 
 **In-Kraft-Treten**
 § 6. (1) Diese Verordnung tritt am 1. Februar 2006 in Kraft. Sie ist auf Bauten und andere Anlagen anzuwenden, mit deren Errichtung zu diesem Zeitpunkt noch nicht begonnen wurde.
 (2) § 3 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 304/2015 tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(3) § 1 Abs. 2 sowie § 5 in der Fassung der Verordnung BGBl. II Nr. 208/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40074934","since":"2006-02-01"} -->
