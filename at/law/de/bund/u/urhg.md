@@ -426,6 +426,19 @@ die Vergütung beträgt insgesamt jedoch höchstens 12.500 EUR.
 (2) Der Urheber hat keinen Anspruch nach Abs. 1, soweit die Vergütung nach einer Vergütungsregel nach § 37b Abs. 4 oder einem Kollektivvertrag bestimmt worden ist und diese ausdrücklich eine weitere angemessene Vergütung für den Fall des Abs. 1 vorsieht.
 (3) § 34 VerwGesG 2016 bleibt unberührt.
 
+## § 37d
+<!-- {"label":"§ 37d","id":"NOR40241403","since":"2022-06-07","amended_by":"BGBl. I Nr. 244/2021"} -->
+
+**Anspruch auf Auskunft**
+§ 37d. (1) Wer aufgrund einer Werknutzungsbewilligung oder eines Werknutzungsrechts als Vertragspartner des Urhebers ein Werk entgeltlich nutzt, hat dem Urheber einmal jährlich für das vergangene Jahr und unter Berücksichtigung der branchenspezifischen Besonderheiten aktuelle, einschlägige und umfassende Auskunft über die Verwertung seines Werks, vor allem über die Art der Verwertung, die erzielten Einnahmen und fälligen Forderungen, zu erteilen. Die Auskunft kann auch durch digitale Bereitstellung erfolgen.
+(2) Diese Verpflichtung besteht nicht, wenn
+- 1. der Urheber einen lediglich nachrangigen Beitrag zu einem Werk, einem Produkt oder einer Dienstleistung erbracht hat; nachrangig ist ein Beitrag insbesondere dann, wenn er den Gesamteindruck eines Werkes oder die Beschaffenheit eines Produktes oder einer Dienstleistung wenig prägt, etwa, weil er nicht zum typischen Inhalt eines Werkes, eines Produktes oder einer Dienstleistung gehört, es sei denn, der Urheber macht glaubhaft, dass er die Auskunft zur Ausübung seines Anspruchs nach § 37c benötigt, oder
+- 2. die Inanspruchnahme des Vertragspartners aus anderen Gründen unverhältnismäßig ist.
+(3) Wenn der Verwaltungsaufwand im Verhältnis zu den durch die Verwertung des Werkes erzielten Einnahmen unverhältnismäßig hoch ist, ist der Anspruch auf die Arten und den Umfang der Informationen beschränkt, deren Bereitstellung in derartigen Fällen nach billigem Ermessen erwartet werden kann.
+(4) Hat der Vertragspartner des Urhebers Werknutzungsrechte übertragen oder anderen Werknutzungsbewilligungen erteilt, so kann der Urheber Auskunft auch von denjenigen Dritten verlangen, die diese Nutzungsrechte ausüben, soweit der Vertragspartner des Urhebers nicht über alle notwendigen Informationen verfügt, um dem Urheber Auskunft zu erteilen. Der Vertragspartner des Urhebers hat diesem gegenüber zu diesem Zweck die Identität des Dritten offen zu legen.
+(5) Der Urheber und sein Vertragspartner können vereinbaren, dass der Urheber die übermittelten Auskünfte vertraulich behandelt, soweit dies den Urheber nicht daran hindert, die Auskünfte für die Ausübung seiner Rechte nach diesem Gesetz zu nutzen.
+(6) Für Verwertungsgesellschaften gilt § 41 VerwGesG 2016.
+
 ## § 37e
 <!-- {"label":"§ 37e","id":"NOR40241404","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
 
