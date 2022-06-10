@@ -22,12 +22,13 @@ language_status: "official"
 (2) Durch die Verordnung werden auf Grund besonderer Vorschriften in das Zeugnis aufzunehmende Vermerke (zB Überbeglaubigungen) nicht berührt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40241619","since":"2022-01-26","amended_by":"BGBl. II Nr. 28/2022"} -->
+<!-- {"label":"§ 2","id":"NOR40244755","since":"2022-06-10","amended_by":"BGBl. II Nr. 214/2022"} -->
 
 § 2. (1) Die Formulare für Jahreszeugnisse, Lehrgangszeugnisse, Abschlusszeugnisse, Semesterzeugnisse, Beiblätter zum Semesterzeugnis, Zeugnisse über Semesterprüfungen sowie über den Besuch von Unterrichtsgegenständen, Reifeprüfungszeugnisse, Reife- und Diplomprüfungszeugnisse, Diplomprüfungszeugnisse, Zeugnisse über Vorprüfungen, Zeugnisse über Zusatzprüfungen zur Reifeprüfung und Abschlussprüfungszeugnisse sowie für Schulbesuchsbestätigungen und Semester- und Jahresinformationen sind entsprechend den folgenden Bestimmungen und den einen Bestandteil dieser Verordnung bildenden Anlagen 2 bis 17 zu gestalten.
 (2) Insoweit Zeugnisse für bestimmte Schularten, Schulformen oder Fachrichtungen hergestellt werden, können jene Textstellen der Anlagen 2 bis 14 entfallen, die für die betreffende Schulart, Schulform bzw. Fachrichtung nicht in Betracht kommen.
 (3) In dem für die Bezeichnung der Schule und des Standortes vorgesehenen Raum ist bei Privatschulen mit Öffentlichkeitsrecht ein Hinweis auf die Verleihung dieses Rechtes aufzunehmen.
 (3a) In dem für die Bezeichnung der Schule vorgesehenen Raum kann bei an Schulen angeschlossenen Klassen, die jeweilige Schulart der angeschlossenen Klasse vorangestellt werden.
+(3b) In dem für die Bezeichnung der Schule vorgesehenen Raum ist bei Schulen oder Klassen, die als „Bildungsanstalt für Leistungssport“ oder „Bildungsanstalt für darstellende Kunst“ gemäß § 128e des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, geführt werden, ein Hinweis auf die Führung der Schule oder Klasse als Bildungsanstalt für Leistungssport oder Bildungsanstalt für darstellende Kunst aufzunehmen.
 (4) In dem für die Bezeichnung der Pflichtgegenstände, der Freigegenstände, der verbindlichen Übungen und der unverbindlichen Übungen vorgesehenen Raum sind die betreffenden Unterrichtsgegenstände bzw. Übungen in der Reihenfolge ihrer Nennung in dem in Betracht kommenden Lehrplan anzuführen. Ferner ist in diesem Zusammenhang die Teilnahme an etwaigen lehrplanmäßig vorgesehenen therapeutischen und funktionellen Übungen zu vermerken.
 (5) Bei den lebenden Fremdsprachen ist die Bezeichnung der Fremdsprache sowie erforderlichenfalls der Vermerk „(Erste lebende Fremdsprache)“, „(Zweite lebende Fremdsprache)“ bzw. „(Dritte lebende Fremdsprache)“ anzuführen.
 (5a) Bei Instrumentalmusik und Gesang ist nach der Bezeichnung des Unterrichtsgegenstandes gegebenenfalls ein Vermerk über das gewählte Instrument anzuführen.
@@ -39,7 +40,7 @@ language_status: "official"
 (11) Anstelle von Zeugnisformularen können dieser Verordnung entsprechende automationsunterstützte Ausfertigungen, unter Verwendung von Papier mit hellgrünem Unterdruck gemäß Anlage 1, hergestellt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40241620","since":"2022-01-26","amended_by":"BGBl. II Nr. 28/2022"} -->
+<!-- {"label":"§ 3","id":"NOR40244756","since":"2022-06-10","amended_by":"BGBl. II Nr. 214/2022"} -->
 
 **2. Abschnitt**
 **Zeugnisse, Schulbesuchsbestätigungen**
@@ -57,8 +58,8 @@ language_status: "official"
   - b) nicht berechtigt ist:
 „Er/Sie ist gemäß § 25 des Schulunterrichtsgesetzes zum Aufsteigen in die/den ... Klasse/Jahrgang (... Schulstufe) nicht berechtigt.“; sofern der Schüler gemäß § 25 Abs. 8 des Schulunterrichtsgesetzes wegen Nichtzurücklegung eines Praktikums zum Aufsteigen in die nächsthöhere Schulstufe nicht berechtigt ist:
 „Er/Sie ist gemäß § 25 Abs. 8 des Schulunterrichtsgesetzes zum Aufsteigen in die/den ... Klasse/Jahrgang nicht berechtigt.“;
-- 2a. wenn der Schüler einer zumindest dreijährigen mittleren oder höheren Schule aufgrund eines Beschlusses der Klassenkonferenz gemäß § 25 Abs. 10 dritter Satz des Schulunterrichtsgesetzes trotz dreier Nichtbeurteilungen oder Beurteilungen mit „Nicht genügend“ in Pflichtgegenständen zum Aufsteigen in die nächsthöhere Schulstufe berechtigt ist oder war:
-„Er/Sie ist/war gemäß § 25 Abs. 10 dritter Satz des Schulunterrichtsgesetzes trotz dreier Nichtbeurteilungen oder Beurteilungen mit „Nicht genügend“ in Pflichtgegenständen zum Aufsteigen in die/den … Klasse/Jahrgang (… Schulstufe) berechtigt. Ein Aufsteigen mit insgesamt drei Nichtbeurteilungen oder Beurteilungen mit „Nicht genügend“ in Pflichtgegenständen ist daher kein weiteres Mal zulässig.“;
+- 2a. wenn der Schüler der semestrierten Oberstufe aufgrund eines Beschlusses der Klassenkonferenz gemäß § 25 Abs. 10 Z 2 des Schulunterrichtsgesetzes trotz zweier Nichtbeurteilungen oder Beurteilungen mit „Nicht genügend“ in Pflichtgegenständen zum Aufsteigen in die nächsthöhere Schulstufe berechtigt ist oder war:
+„Er/Sie ist/war gemäß § 25 Abs. 10 Z 2 des Schulunterrichtsgesetzes trotz zweier Nichtbeurteilungen oder Beurteilungen mit „Nicht genügend“ in Pflichtgegenständen zum Aufsteigen in die/den … Klasse/Jahrgang (… Schulstufe) berechtigt. Ein Aufsteigen mit insgesamt zwei Nichtbeurteilungen oder Beurteilungen mit „Nicht genügend“ in Pflichtgegenständen ist daher kein weiteres Mal zulässig.“;
 - 3. wenn der Schüler gemäß § 25 des Schulunterrichtsgesetzes die letzte Schulstufe der besuchten Schulart nicht erfolgreich abgeschlossen hat:
 „Er/Sie hat gemäß § 25 des Schulunterrichtsgesetzes die/den ... Klasse/Jahrgang (... Schulstufe) nicht erfolgreich abgeschlossen.“; sofern der Schüler gemäß § 25 Abs. 8 des Schulunterrichtsgesetzes wegen Nichtzurücklegung eines Praktikums die letzte Schulstufe der besuchten Schulart nicht erfolgreich abgeschlossen hat:
 „Er/Sie hat gemäß § 25 Abs. 8 des Schulunterrichtsgesetzes die/den ... Klasse/Jahrgang nicht erfolgreich abgeschlossen.“;
@@ -68,18 +69,18 @@ language_status: "official"
 „Er/Sie ist gemäß § 27 Abs. 1 des Schulunterrichtsgesetzes berechtigt, die/den ... Klasse/Jahrgang (... Schulstufe) zu wiederholen.“;
 - 4a. wenn der Schüler gemäß § 27 Abs. 2 des Schulunterrichtsgesetzes berechtigt ist, die betreffende Schulstufe zu wiederholen:
 „Er/Sie ist gemäß § 27 Abs. 2 des Schulunterrichtsgesetzes berechtigt, die/den ... Klasse/Jahrgang (... Schulstufe) zu wiederholen. Eine nochmalige freiwillige Wiederholung ist nicht zulässig.“;
-- 4b. wenn der Schüler gemäß § 27 Abs. 2 iVm Abs. 2a des Schulunterrichtsgesetzes berechtigt ist, die betreffende Schulstufe zu wiederholen:
+- 4b. wenn der Schüler der semestrierten Oberstufe gemäß § 27 Abs. 2 iVm Abs. 2a des Schulunterrichtsgesetzes berechtigt ist, die betreffende Schulstufe zu wiederholen:
 „Er/Sie ist gemäß § 27 Abs. 2 iVm Abs. 2a des Schulunterrichtsgesetzes berechtigt, die/den ... Klasse/Jahrgang (... Schulstufe) zu wiederholen.“;
 - 5. wenn der Schüler gemäß § 23 Abs. 1 des Schulunterrichtsgesetzes zur Ablegung einer Wiederholungsprüfung aus einem oder zwei Pflichtgegenständen berechtigt ist:
 „Er/Sie ist gemäß § 23 Abs. 1 des Schulunterrichtsgesetzes zur Ablegung einer Wiederholungsprüfung aus dem/den Pflichtgegenstand/Pflichtgegenständen .................................. berechtigt.“;
 - 6. wenn der Schüler gemäß § 23 Abs. 4 des Schulunterrichtsgesetzes berechtigt ist, eine Wiederholungsprüfung aus einem oder zwei Freigegenständen abzulegen:
 „Er/Sie ist gemäß § 23 Abs. 4 des Schulunterrichtsgesetzes zur Ablegung einer Wiederholungsprüfung aus dem/den Freigegenstand/Freigegenständen ...................................... berechtigt.“;
-- 6a. wenn der Schüler gemäß § 23a des Schulunterrichtsgesetzes zur Ablegung einer Semesterprüfung berechtigt ist:
+- 6a. wenn der Schüler der semestrierten Oberstufe gemäß § 23a des Schulunterrichtsgesetzes zur Ablegung einer Semesterprüfung berechtigt ist:
 „Er/Sie ist gemäß § 23a des Schulunterrichtsgesetzes zur Ablegung einer Semesterprüfung aus dem Unterrichtsgegenstand/den Unterrichtsgegenständen ................................................... berechtigt.“;
 (Anm.: Z 6b aufgehoben durch BGBl. II Nr. 28/2022)
 - 7. wenn der Schüler die gemäß § 32 des Schulunterrichtsgesetzes zulässige Höchstdauer des Schulbesuches überschreitet (§ 33 Abs. 2 lit. d des Schulunterrichtsgesetzes):
 „Er/Sie hat mit Ende dieses Schuljahres infolge Überschreitens der gemäß § 32 des Schulunterrichtsgesetzes zulässigen Höchstdauer gemäß § 33 Abs. 2 lit. d des Schulunterrichtsgesetzes aufgehört, Schüler/Schülerin dieser Schule zu sein.“;
-- 8. wenn die Schulkonferenz der Volksschule gemäß § 40 Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, feststellt, daß der Schüler trotz einer Beurteilung in Deutsch, Lesen und (oder) Mathematik mit Befriedigend den Anforderungen der allgemeinbildenden höheren Schulen genügen wird:
+- 8. wenn die Schulkonferenz der Volksschule gemäß § 40 Abs. 1 des Schulorganisationsgesetzes feststellt, daß der Schüler trotz einer Beurteilung in Deutsch, Lesen und (oder) Mathematik mit Befriedigend den Anforderungen der allgemeinbildenden höheren Schulen genügen wird:
 „Er/Sie erfüllt die Voraussetzung für die Aufnahme in die 1. Klasse der allgemeinbildenden höheren Schule.“;
 (Anm.: Z 8a und 8b aufgehoben durch Art. 4 Z 7, BGBl. II Nr. 264/2020)
 (Anm.: Z 8c aufgehoben durch BGBl. II Nr. 424/2016)
@@ -110,8 +111,8 @@ language_status: "official"
 „Er/Sie wurde von der Teilnahme an der verbindlichen Übung ........................................ gemäß § 11 Abs. 6/Abs. 6a des Schulunterrichtsgesetzes/gemäß § 23 des Schulpflichtgesetzes 1985 befreit.“;
 - 17. wenn der Schüler auf Grund der Beurteilung über die zuletzt besuchte Schulstufe im ablaufenden Schuljahr zum Aufsteigen in die nächsthöhere Schulstufe nicht berechtigt wäre, die Berechtigung jedoch gemäß § 27 Abs. 2 letzter Satz des Schulunterrichtsgesetzes gegeben ist:
 „Er/Sie ist gemäß § 25 in Verbindung mit § 27 Abs. 2 letzter Satz des Schulunterrichtsgesetzes zum Aufsteigen in die/den ... Klasse/Jahrgang (... Schulstufe) berechtigt.“;
-- 18. wenn der Schüler die 10. oder eine höhere Schulstufe einer zumindest dreijährigen mittleren oder höheren Schule wiederholt hat:
-„Die Beurteilung in den Pflichtgegenständen ............................................ ist die Beurteilung auf Grund des der Wiederholung der Schulstufe vorangegangenen Schulbesuches.“;
+- 18. wenn der Schüler der semestrierten Oberstufe die 10. oder eine höhere Schulstufe einer zumindest dreijährigen mittleren oder höheren Schule wiederholt und gemäß § 22a Abs. 2 Z 5 lit. c des Schulunterrichtsgesetzes die jeweils bessere Beurteilung der im Pflichtgegenstand erbrachten Leistungen heranzuziehen ist:
+Die Beurteilung in den Pflichtgegenständen ............................................ ist die Beurteilung auf Grund des der Wiederholung der Schulstufe vorangegangenen Schulbesuches.“;
 - 19. wenn der Schüler einer Allgemeinen Sonderschule gemäß § 31c des Schulunterrichtsgesetzes in den Unterrichtsgegenständen Deutsch und (oder) Mathematik am Unterricht in der nächstniedrigeren oder nächsthöheren Schulstufe teilgenommen hat:
 „Er/Sie hat gemäß § 31c des Schulunterrichtsgesetzes im/in den Pflichtgegenstand/Pflichtgegenständen ............................................................... am Unterricht der ... Schulstufe teilgenommen.“;
 - 19a. wenn ein Schüler an einer Polytechnischen Schule in einer Schwerpunktphase gemäß § 11 Abs. 1 des Schulunterrichtsgesetzes unterrichtet wurde:
@@ -133,7 +134,7 @@ language_status: "official"
 (2) Beim Religionsbekenntnis ist von Amts wegen die Zugehörigkeit zu einer gesetzlich anerkannten Kirche oder Religionsgesellschaft bzw. die Zugehörigkeit zu einer staatlich eingetragenen religiösen Bekenntnisgemeinschaft zu vermerken. Beim Unterrichtsgegenstand Religion ist nach der Bezeichnung „Religion“ die Bezeichnung der gesetzlich anerkannten Kirche oder Religionsgesellschaft zu vermerken, an dessen Religionsunterricht eine Schülerin oder ein Schüler ohne Bekenntnis oder eine Schülerin oder ein Schüler, die oder der einer staatlich eingetragenen religiösen Bekenntnisgemeinschaft angehört, teilgenommen hat.
 (3) Für das vorläufige Jahreszeugnis gemäß § 22 Abs. 5 des Schulunterrichtsgesetzes gelten die Bestimmungen für das Jahreszeugnis, doch ist im Zeugnisformular vor dem Wort „Jahreszeugnis“ das Wort „Vorläufiges“ zu setzen. Ferner ist folgender Vermerk aufzunehmen, wobei alle Pflichtgegenstände, in denen die Nachtragsprüfung abzulegen ist, anzuführen sind:
 „Er/Sie wurde zur Ablegung einer Nachtragsprüfung aus ........................................... bis spätestens .............. zugelassen.“
-(3a) Für das vorläufige Semesterzeugnis gemäß § 22a Abs. 4 des Schulunterrichtsgesetzes gelten die Bestimmungen für das Semesterzeugnis, doch ist im Zeugnisformular vor dem Wort „Semesterzeugnis“ das Wort „Vorläufiges“ zu setzen. Ferner ist folgender Vermerk aufzunehmen, wobei alle Pflichtgegenstände, in denen die Nachtragsprüfung abzulegen ist, anzuführen sind:
+(3a) Für das vorläufige Semesterzeugnis der semestrierten Oberstufe gemäß § 22a Abs. 4 des Schulunterrichtsgesetzes gelten die Bestimmungen für das Semesterzeugnis, doch ist im Zeugnisformular vor dem Wort „Semesterzeugnis“ das Wort „Vorläufiges“ zu setzen. Ferner ist folgender Vermerk aufzunehmen, wobei alle Pflichtgegenstände, in denen die Nachtragsprüfung abzulegen ist, anzuführen sind:
 „Er/Sie wurde zur Ablegung einer Nachtragsprüfung aus .................................... bis spätestens .... zugelassen.“
 (4) Die gemäß § 23 Abs. 2 und Abs. 3 des Schulunterrichtsgesetzes in das Jahreszeugnis aufzunehmenden Vermerke sind vom Schulleiter der Schule, an der die Wiederholungsprüfung abgelegt wurde, sowie dem betreffenden Fachprüfer (den Fachprüfern) unter Anbringung des Rundsiegels der Schule zu fertigen. Es ist folgender Wortlaut zu verwenden:
 - 1. für den Vermerk gemäß § 23 Abs. 2 des Schulunterrichtsgesetzes:
@@ -143,7 +144,7 @@ language_status: "official"
 (5) In das Jahreszeugnis der Vorschulstufe (Anlage 3) ist bei Vorliegen der in Abs. 1 Z 16 genannten Voraussetzungen der dort angeführte Vermerk mit der erforderlichen Ergänzung aufzunehmen.
 (6) In das Jahreszeugnis der Sonderschule für mehrfach behinderte Kinder und der Sonderschule für Kinder mit erhöhtem Förderbedarf (Anlage 4) sind bei Vorliegen der in Abs. 1 Z 7, 9, 10, 12 oder 16 genannten Voraussetzungen die entsprechenden dort angeführten Vermerke mit der erforderlichen Ergänzung aufzunehmen.
 (Anm.: Abs. 6a aufgehoben durch Art. 6 Z 4, BGBl. II Nr. 465/2020)
-(7) Auf einem gemäß der Anlage 6a zu gestaltenden Beiblatt zum Semesterzeugnis sind dann, wenn ein Unterrichtsgegenstand oder mehrere Unterrichtsgegenstände nicht oder mit „Nicht genügend“ beurteilt wurden, derjenige Teilbereich oder diejenigen Teilbereiche der Bildungs- und Lehraufgabe sowie des Lehrstoffs des betreffenden Unterrichtsgegenstandes und Semesters gemäß dem Lehrplan vollständig zu benennen, der oder die für die Nichtbeurteilung oder die Beurteilung mit „Nicht genügend“ maßgeblich waren. Zudem können ergänzende pädagogische Ausführungen im Beiblatt vermerkt werden. § 2 Abs. 9 ist anzuwenden.
+(7) Auf einem gemäß der Anlage 6 zu gestaltenden Beiblatt zum Semesterzeugnis der semestrierten Oberstufe sind dann, wenn ein Unterrichtsgegenstand oder mehrere Unterrichtsgegenstände nicht oder mit „Nicht genügend“ beurteilt wurden, derjenige Teilbereich oder diejenigen Teilbereiche der Bildungs- und Lehraufgabe sowie des Lehrstoffs des betreffenden Unterrichtsgegenstandes und Semesters gemäß dem Lehrplan vollständig zu benennen, der oder die für die Nichtbeurteilung oder die Beurteilung mit „Nicht genügend“ maßgeblich waren. Zudem können ergänzende pädagogische Ausführungen im Beiblatt vermerkt werden. § 2 Abs. 9 ist anzuwenden.
 (7a) Auf einem gemäß der Anlage 7 zu gestaltenden Beiblatt zum Semesterzeugnis sind hinsichtlich des letzten Semesters von berufsbildenden Schulen die mit dem Abschluss der Schule verbundenen gewerblichen Berechtigungen anzuführen.
 (8) Im Falle schulautonomer Lehrplanbestimmungen sowie an Schulen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung kann im Zeugnisformular oder im Anhang zu diesem die jeweilige Stundentafel oder in anderer geeigneter Weise ein Hinweis auf die schulautonome Lehrplanbestimmung vermerkt werden.
 (9) Im Falle schulautonomer Schwerpunktsetzung an der Oberstufe der allgemein bildenden höheren Schulen ist im Zeugnisformular in der die Schulart (Schulform) betreffenden Zeile die Bezeichnung des gewählten Schwerpunktes entsprechend der Verordnung über die Lehrpläne der allgemein bildenden höheren Schulen, BGBl. Nr. 88/1985, in der jeweils geltenden Fassung, als Klammerausdruck anzuführen.
@@ -216,24 +217,24 @@ Weiters sind im Anschluss an die Stundentafel die vom Schüler an der betreffend
 „Das Ausbildungsniveau der mit diesem Zeugnis abgeschlossenen Ausbildung entspricht Artikel 11 Buchstabe b der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, zuletzt geändert durch die Richtlinie 2013/55/EU.“
 
 ## § 6b
-<!-- {"label":"§ 6b","id":"NOR40170019","since":"2017-09-01","amended_by":"BGBl. II Nr. 77/2015"} -->
+<!-- {"label":"§ 6b","id":"NOR40244757","since":"2022-06-10","amended_by":"BGBl. II Nr. 214/2022"} -->
 
 **Zeugnis über die Semesterprüfung über noch nicht besuchte Unterrichtsgegenstände**
-§ 6b. Über die Semesterprüfung über noch nicht besuchte Unterrichtsgegenstände gemäß § 23b des Schulunterrichtsgesetzes ist ein gemäß der Anlage 13 zu gestaltendes Zeugnis auszustellen. Im Fall der Beurteilung der Leistungen mit „Nicht genügend“ ist zu vermerken:
+§ 6b. Über die Semesterprüfung über noch nicht besuchte Unterrichtsgegenstände der semestrierten Oberstufe gemäß § 23b des Schulunterrichtsgesetzes ist ein gemäß der Anlage 13 zu gestaltendes Zeugnis auszustellen. Im Fall der Beurteilung der Leistungen mit „Nicht genügend“ ist zu vermerken:
 „Er/Sie ist nicht zum Wiederholen der Semesterprüfung berechtigt.“
 
 ## § 6c
-<!-- {"label":"§ 6c","id":"NOR40170020","since":"2017-09-01","amended_by":"BGBl. II Nr. 77/2015"} -->
+<!-- {"label":"§ 6c","id":"NOR40244758","since":"2022-06-10","amended_by":"BGBl. II Nr. 214/2022"} -->
 
 **Zeugnis über den Besuch eines Unterrichtsgegenstandes oder mehrerer Unterrichtsgegenstände in einem höheren Semester**
-§ 6c. Über den Besuch eines Unterrichtsgegenstandes oder mehrerer Unterrichtsgegenstände in einem höheren Semester gemäß § 26b des Schulunterrichtsgesetzes ist ein gemäß der Anlage 14 zu gestaltendes Zeugnis auszustellen.
+§ 6c. Über den Besuch eines Unterrichtsgegenstandes oder mehrerer Unterrichtsgegenstände in einem höheren Semester der semestrierten Oberstufe gemäß § 26b des Schulunterrichtsgesetzes ist ein gemäß der Anlage 14 zu gestaltendes Zeugnis auszustellen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40241621","since":"2022-01-26","amended_by":"BGBl. II Nr. 28/2022"} -->
+<!-- {"label":"§ 7","id":"NOR40244759","since":"2022-06-10","amended_by":"BGBl. II Nr. 214/2022"} -->
 
 **Schulbesuchsbestätigung**
 § 7. (1) Hinsichtlich der aufzunehmenden Vermerke ist § 3 Abs. 1 bzw. § 11c für folgende Schulbesuchsbestätigungen anzuwenden:
-- 1. für die gemäß § 22 Abs. 10 und § 22a Abs. 7 des Schulunterrichtsgesetzes an Stelle des Jahreszeugnisses bzw. des Semesterzeugnisses auszustellenden Schulbesuchsbestätigungen sowie für die gemäß § 22 Abs. 11 und § 24 Abs. 2 des Schulunterrichtsgesetzes auszustellenden Schulbesuchsbestätigungen (Anlage 15) und
+- 1. für die gemäß § 22 Abs. 10 oder § 22a Abs. 7 des Schulunterrichtsgesetzes oder § 22a Abs. 7 des Schulunterrichtsgesetzes in der Fassung vor dem Bundesgesetz BGBl. I Nr. 19/2021, an Stelle des Jahreszeugnisses bzw. des Semesterzeugnisses auszustellenden Schulbesuchsbestätigungen sowie für die gemäß § 22 Abs. 11 und § 24 Abs. 2 des Schulunterrichtsgesetzes auszustellenden Schulbesuchsbestätigungen (Anlage 15) und
 - 2. für die gemäß § 24 Abs. 1 des Schulunterrichtsgesetzes auszustellenden Schulbesuchsbestätigungen (Anlage 16).
 (1a) Im Falle des Besuches einer Deutschförderklasse gemäß § 8h Abs. 2 des Schulorganisationsgesetzes ist gemäß § 22 Abs. 11 erster Satz des Schulunterrichtsgesetzes in die Schulbesuchsbestätigung folgender Vermerk aufzunehmen:
 „Er/Sie hat im Wintersemester und Sommersemester/Wintersemester/Sommersemester dieses Schuljahres die Deutschförderklasse gemäß § 8h Abs. 2 des Schulorganisationsgesetzes besucht und wurde gemäß § 18 Abs. 14 des Schulunterrichtsgesetzes nicht beurteilt.“
@@ -287,23 +288,38 @@ Der Vermerk ist unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür
 § 11b. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
 
 ## § 11c
-<!-- {"label":"§ 11c","id":"NOR40241624","since":"2022-01-26","amended_by":"BGBl. II Nr. 28/2022"} -->
+<!-- {"label":"§ 11c","id":"NOR40244760","since":"2022-06-10","amended_by":"BGBl. II Nr. 214/2022"} -->
 
 **Übergangsbestimmungen betreffend die neue Oberstufe**
-§ 11c. (1) Für Schülerinnen und Schüler ab der 10. Schulstufe von zumindest dreijährigen mittleren und höheren Schulen, für die die Bestimmungen der neuen Oberstufe gelten, ist § 3 Abs. 1 Z 6a und Abs. 7 nicht anzuwenden und es gilt Folgendes:
+§ 11c. (1) Für Schülerinnen und Schüler ab der 10. Schulstufe von zumindest dreijährigen mittleren und höheren Schulen, für die die Bestimmungen der neuen Oberstufe gelten, sind § 3 Abs. 1 Z 1, 1a, 2a, 4b, 6a, 18, Abs. 3a und Abs. 7 sowie § 6b und § 6c nicht anzuwenden und es gilt Folgendes:
 (2) In das Jahreszeugnis (Anlage 2) bzw. in das Semesterzeugnis (Anlage 5) sind folgende Vermerke aufzunehmen:
 - 1. wenn die Schülerin oder der Schüler gemäß § 23a des Schulunterrichtsgesetzes in der Fassung vor dem Bundesgesetz BGBl. I Nr. 19/2021, zur Ablegung einer Semesterprüfung berechtigt ist:
 „Er/Sie ist gemäß § 23a des Schulunterrichtsgesetzes in der Fassung vor dem Bundesgesetz BGBl. I Nr. 19/2021, zur Ablegung einer Semesterprüfung aus dem Unterrichtsgegenstand/den Unterrichtsgegenständen berechtigt.“;
 - 2. wenn die Schülerin oder der Schüler zur Ablegung einer Semesterprüfung gemäß § 23a Abs. 3 dritter Satz des Schulunterrichtsgesetzes in der Fassung vor dem Bundesgesetz BGBl. I Nr. 19/2021, berechtigt ist:
 „Im Pflichtgegenstand/In den Pflichtgegenständen ................................................... ist/sind eine Semesterprüfung/…..Semesterprüfungen gemäß § 23a Abs. 3 dritter Satz des Schulunterrichtsgesetzes in der Fassung vor dem Bundesgesetz BGBl. I Nr. 19/2021, vorgemerkt.“;
-- 3. wenn die Schülerin oder der Schüler einer zumindest dreijährigen mittleren oder höheren Schule in zumindest einem Pflichtgegenstand der 10. bis einschließlich der vorletzten Schulstufe gemäß § 23a des Schulunterrichtsgesetzes in der Fassung vor dem Bundesgesetz BGBl. I Nr. 19/2021, zu keinem (weiteren) Antritt zu einer Semesterprüfung berechtigt ist und Z 4b nicht zur Anwendung kommt:
+- 3. wenn die Schülerin oder der Schüler einer zumindest dreijährigen mittleren oder höheren Schule in zumindest einem Pflichtgegenstand der 10. bis einschließlich der vorletzten Schulstufe gemäß § 23a des Schulunterrichtsgesetzes in der Fassung vor dem Bundesgesetz BGBl. I Nr. 19/2021, zu keinem (weiteren) Antritt zu einer Semesterprüfung berechtigt ist und Z 6 nicht zur Anwendung kommt:
 „Er/Sie hat aufgrund des Fehlens einer (weiteren) Antrittsmöglichkeit zu Semesterprüfungen in Pflichtgegenständen nach § 23a bzw. § 33 Abs. 2 lit. g des Schulunterrichtsgesetzes, jeweils in der Fassung vor dem Bundesgesetz BGBl. I Nr. 19/2021, aufgehört, Schüler/Schülerin dieser Schule zu sein.“;
 - 4. wenn aufgrund einer Wiederholung, eines Schulwechsels oder eines Übertrittes gemäß § 82e Abs. 7 Z 1 des Schulunterrichtsgesetzes eine Ausgleichsprüfung gemäß § 30 Abs. 6 des Schulunterrichtsgesetzes nicht innerhalb der festgesetzten Fristen abgelegt wurde oder nicht oder mit „Nicht genügend“ beurteilt wurde:
-„Er/Sie hat aufgrund des Fehlens einer Antrittsmöglichkeit zu Ausgleichsprüfungen nach § 30 Abs. 6 bzw. § 33 Abs. 2 lit. g des Schulunterrichtsgesetzes aufgehört, Schüler/Schülerin dieser Schule zu sein.“.
-(3) Auf einem entsprechend der Anlage 6 zu gestaltenden Beiblatt zum Semesterzeugnis gemäß § 22a Abs. 5 des Schulunterrichtsgesetzes in der Fassung vor dem Bundesgesetz BGBl. I Nr. 19/2021, sind dann, wenn ein Unterrichtsgegenstand oder mehrere Unterrichtsgegenstände nicht oder mit „Nicht genügend“ beurteilt wurden, derjenige Teilbereich oder diejenigen Teilbereiche der Bildungs- und Lehraufgabe sowie des Lehrstoffs des betreffenden Unterrichtsgegenstandes und Semesters gemäß dem Lehrplan vollständig zu benennen, der oder die für die Nichtbeurteilung oder die Beurteilung mit „Nicht genügend“ maßgeblich waren.
+„Er/Sie hat aufgrund des Fehlens einer Antrittsmöglichkeit zu Ausgleichsprüfungen nach § 30 Abs. 6 bzw. § 33 Abs. 2 lit. g des Schulunterrichtsgesetzes aufgehört, Schüler/Schülerin dieser Schule zu sein.“;
+- 5. wenn die Schülerin oder der Schüler einer zumindest dreijährigen mittleren oder höheren Schule aufgrund eines Beschlusses der Klassenkonferenz gemäß § 25 Abs. 10 dritter Satz des Schulunterrichtsgesetzes in der Fassung vor dem Bundesgesetz BGBl. I Nr. 19/2021, trotz dreier Nichtbeurteilungen oder Beurteilungen mit „Nicht genügend“ in Pflichtgegenständen zum Aufsteigen in die nächsthöhere Schulstufe berechtigt ist oder war:
+„Er/Sie ist/war gemäß § 25 Abs. 10 dritter Satz des Schulunterrichtsgesetzes in der Fassung vor dem Bundesgesetz BGBl. I Nr. 19/2021, trotz dreier Nichtbeurteilungen oder Beurteilungen mit „Nicht genügend“ in Pflichtgegenständen zum Aufsteigen in die/den … Klasse/Jahrgang (… Schulstufe) berechtigt. Ein Aufsteigen mit insgesamt drei Nichtbeurteilungen oder Beurteilungen mit „Nicht genügend“ in Pflichtgegenständen ist daher kein weiteres Mal zulässig.“;
+- 6. wenn die Schülerin oder der Schüler gemäß § 27 Abs. 2 iVm Abs. 2a des Schulunterrichtsgesetzes in der Fassung vor dem Bundesgesetz BGBl. I Nr. 19/2021, berechtigt ist, die betreffende Schulstufe zu wiederholen:
+„Er/Sie ist gemäß § 27 Abs. 2 iVm Abs. 2a des Schulunterrichtsgesetzes in der Fassung vor dem Bundesgesetz BGBl. I Nr. 19/2021, berechtigt, die/den ... Klasse/Jahrgang (... Schulstufe) zu wiederholen.“;
+- 7. wenn die Schülerin oder der Schüler das betreffende Semester gemäß § 22a Abs. 2 Z 8 des Schulunterrichtsgesetzes in der Fassung vor dem Bundesgesetz BGBl. I Nr. 19/2021, mit ausgezeichnetem Erfolg abgeschlossen hat:
+„Er/Sie hat gemäß § 22a Abs. 2 Z 8 des Schulunterrichtsgesetzes in der Fassung vor dem Bundesgesetz BGBl. I Nr. 19/2021 das ... Semester der/des ... Klasse/Jahrganges (... Schulstufe) mit ausgezeichnetem Erfolg abgeschlossen.“;
+- 8. wenn die Schülerin oder der Schüler das betreffende Semester gemäß § 22a Abs. 2 Z 9 des Schulunterrichtsgesetzes in der Fassung vor dem Bundesgesetz BGBl. I Nr. 19/2021, mit gutem Erfolg abgeschlossen hat:
+„Er/Sie hat gemäß § 22a Abs. 2 Z 9 des Schulunterrichtsgesetzes in der Fassung vor dem Bundesgesetz BGBl. I Nr. 19/2021, das ... Semester der/des ... Klasse/Jahrganges (... Schulstufe) mit gutem Erfolg abgeschlossen.“;
+- 9. wenn die Schülerin oder der Schüler die 10. oder eine höhere Schulstufe einer zumindest dreijährigen mittleren oder höheren Schule wiederholt und gemäß § 22a Abs. 2 Z 5 lit. c des Schulunterrichtsgesetzes in der Fassung vor dem Bundesgesetz BGBl. I Nr. 19/2021, die jeweils bessere Beurteilung der im Pflichtgegenstand erbrachten Leistungen heranzuziehen ist:
+„Die Beurteilung in den Pflichtgegenständen ............................................ ist die Beurteilung auf Grund des der Wiederholung der Schulstufe vorangegangenen Schulbesuches.“
+(3) Auf einem entsprechend der Anlage 1n zu gestaltenden Beiblatt zum Semesterzeugnis gemäß § 22a Abs. 5 des Schulunterrichtsgesetzes in der Fassung vor dem Bundesgesetz BGBl. I Nr. 19/2021, sind dann, wenn ein Unterrichtsgegenstand oder mehrere Unterrichtsgegenstände nicht oder mit „Nicht genügend“ beurteilt wurden, derjenige Teilbereich oder diejenigen Teilbereiche der Bildungs- und Lehraufgabe sowie des Lehrstoffs des betreffenden Unterrichtsgegenstandes und Semesters gemäß dem Lehrplan vollständig zu benennen, der oder die für die Nichtbeurteilung oder die Beurteilung mit „Nicht genügend“ maßgeblich waren.
+(4) Für das vorläufige Semesterzeugnis gemäß § 22a Abs. 4 des Schulunterrichtsgesetzes in der Fassung vor dem Bundesgesetz BGBl. I Nr. 19/2021, gelten die Bestimmungen für das Semesterzeugnis, doch ist im Zeugnisformular vor dem Wort „Semesterzeugnis“ das Wort „Vorläufiges“ zu setzen. Ferner ist folgender Vermerk aufzunehmen, wobei alle Pflichtgegenstände, in denen die Nachtragsprüfung abzulegen ist, anzuführen sind:
+„Er/Sie wurde zur Ablegung einer Nachtragsprüfung aus .................................... bis spätestens .... zugelassen.“
+(5) Über die Semesterprüfung über noch nicht besuchte Unterrichtsgegenstände gemäß § 23b des Schulunterrichtsgesetzes in der Fassung vor dem Bundesgesetz BGBl. I Nr. 19/2021, ist ein gemäß der Anlage 2n zu gestaltendes Zeugnis auszustellen. Im Fall der Beurteilung der Leistungen mit „Nicht genügend“ ist zu vermerken:
+„Er/Sie ist nicht zum Wiederholen der Semesterprüfung berechtigt.“
+(6) Über den Besuch eines Unterrichtsgegenstandes oder mehrerer Unterrichtsgegenstände in einem höheren Semester gemäß § 26b des Schulunterrichtsgesetzes in der Fassung vor dem Bundesgesetz BGBl. I Nr. 19/2021, ist ein gemäß der Anlage 3n zu gestaltendes Zeugnis auszustellen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40241622","since":"2022-01-26","amended_by":"BGBl. II Nr. 28/2022"} -->
+<!-- {"label":"§ 12","id":"NOR40244761","since":"2022-06-10","amended_by":"BGBl. II Nr. 214/2022"} -->
 
 **In- und Außerkrafttreten**
 § 12. (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
@@ -346,6 +362,9 @@ Der Vermerk ist unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür
 (23) § 6 Abs. 4 Z 10 und 11, Anlagen 2, 9, 10, 11 sowie 12 in der Fassung der Verordnung BGBl. II Nr. 210/2021 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (24) § 3 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 250/2021 tritt mit 1. September 2021 in Kraft.
 (25) § 2 Abs. 8, § 3 Abs. 7, § 7 Abs. 1, § 11c samt Überschrift sowie die Anlagen 6 und 6a in der Fassung der Verordnung BGBl. II Nr. 28/2022 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; gleichzeitig tritt § 3 Abs. 1 Z 6b und Z 15b außer Kraft.
+(26) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 214/2022 treten wie folgt in Kraft:
+- 1. § 2 Abs. 3b, § 3 Abs. 1 Z 2a, 4b, 6a, 8 und 18, Abs. 3a, Abs. 7, § 6b, § 6c, § 7 Abs. 1 Z 1, § 11c Abs. 1, Abs. 2 Z 3 bis 9, Abs. 3, Abs. 4 bis 6 sowie die Anlagen 6, 1n, 2n und 3n treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 2. Anlage 3 tritt mit 1. September 2023 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12122678","since":"1989-08-19"} -->
@@ -382,19 +401,12 @@ Z 7 der Novelle BGBl. II Nr. 260/2019 konnte nicht eingearbeitet werden und laut
 Z 9 der Novelle BGBl. II Nr. 78/2018 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 2, 5, 7, 8, 9, 10, 11, 12, 13, 14 und 15 wird jeweils die Wendung „Familien- oder Nachname und Vorname(n)“ durch die Wendung „Familienname und Vorname(n)“ ersetzt.“.
 Z 6 der Novelle BGBl. II Nr. 260/2019 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 2, 5, 7 und 17 wird die das Unterschriftsfeld betreffende Wendung „Schulleiter/Schulleiterin“ jeweils durch die Wendung „Schul(cluster)leiter/Schul(cluster)leiterin“ ersetzt.“.)
 
-## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40241623","since":"2022-01-26","amended_by":"BGBl. II Nr. 28/2022"} -->
-
-**Anlage 6**
-(Anm.: Das Beiblatt zum Semesterzeugnis ist als PDF dokumentiert.)
-Die Novellierungsanweisung Z 7 der Novelle BGBl. II Nr. 28/2022 konnte nicht eingearbeitet werden und lautet:
-„7. In Anlage 6 wird die Wendung „§ 23a Abs. 5 des Schulunterrichtsgesetzes“ durch die Wendung „§ 23a Abs. 5 des Schulunterrichtsgesetzes in der Fassung vor dem Bundesgesetz BGBl. I Nr. 19/2021“ ersetzt.“
-
 ## Anl. 6a
-<!-- {"label":"Anl. 6a","id":"NOR40241625","since":"2022-01-26","amended_by":"BGBl. II Nr. 28/2022"} -->
+<!-- {"label":"Anl. 6a","id":"NOR40244764","since":"2022-06-10","amended_by":"BGBl. II Nr. 214/2022"} -->
 
 **Anlage 6a**
-(Anm.: Das Beiblatt zum Semesterzeugnis ist als PDF dokumentiert.)
+(Anm.: Beiblatt zum Semesterzeugnis als PDF dokumentiert
+Laut Z 18 der Novelle BGBl. II Nr. 214/2022 tritt diese Anlage an die Stelle der bisherigen Anlage 6a. Sie trägt jedoch die Bezeichnung „Anlage 6“.)
 
 ## Anl. 7
 <!-- {"label":"Anl. 7","id":"NOR40217233","since":"2019-08-28","amended_by":"BGBl. II Nr. 260/2019"} -->
@@ -478,3 +490,21 @@ Art. 4 Z 13 der Novelle BGBl. II Nr. 264/2020 konnte nicht eingearbeitet werden 
 Z 6 und Z 10 der Novelle BGBl. II Nr. 260/2019 konnten nicht eingearbeitet werden und lauten:
 „6. In den Anlagen 2, 5, 7 und 17 wird die das Unterschriftsfeld betreffende Wendung „Schulleiter/Schulleiterin“ jeweils durch die Wendung „Schul(cluster)leiter/Schul(cluster)leiterin“ ersetzt.
 10. In der Anlage 17 wird das Wort „ordentliche(r)“ durch die Wendung „ordentliche(r)/außerordentliche(r)“ ersetzt.“.)
+
+## Anl. 19
+<!-- {"label":"Anl. 19","id":"NOR40244763","since":"2022-06-10","amended_by":"BGBl. II Nr. 214/2022"} -->
+
+**Anlage 1n**
+(Anm.: Beiblatt zum Semesterzeugnis als PDF dokumentiert)
+
+## Anl. 20
+<!-- {"label":"Anl. 20","id":"NOR40244765","since":"2022-06-10","amended_by":"BGBl. II Nr. 214/2022"} -->
+
+**Anlage 2n**
+(Anm.: Zeugnis über die Semesterprüfung als PDF dokumentiert)
+
+## Anl. 21
+<!-- {"label":"Anl. 21","id":"NOR40244766","since":"2022-06-10","amended_by":"BGBl. II Nr. 214/2022"} -->
+
+**Anlage 3n**
+(Anm.: Zeugnis über den Besuch eines Unterrichtsgegenstandes oder mehrerer Unterrichtsgegenstände in einem höheren Semester als PDF dokumentiert)
