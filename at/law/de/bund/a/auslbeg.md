@@ -526,7 +526,7 @@ und die nach dem Betriebssitz des Ausländers oder der Ausländerin zuständige 
 (6) Ein Unternehmen, welches die Erbringung einer Leistung an ein anderes Unternehmen ganz oder teilweise weitergibt, hat das beauftragte Unternehmen vor Beginn der Beschäftigung aufzufordern, binnen einer Woche die nach diesem Bundesgesetz erforderlichen Berechtigungen für die beschäftigten Ausländer nachzuweisen. Kommt das beauftragte Unternehmen dieser Aufforderung nicht fristgerecht nach, hat das Auftrag gebende Unternehmen umgehend die Zentrale Koordinationsstelle zu verständigen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40217643","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 27","id":"NOR40244558","since":"2022-06-11","amended_by":"BGBl. I Nr. 73/2022"} -->
 
 **Rechtshilfe und Verständigungspflicht**
 § 27. (1) Alle Behörden und Ämter, die Bauarbeiter-Urlaubs- und Abfertigungskasse, die Träger der Sozialversicherung und der Dachverband der Sozialversicherungsträger (Dachverband) haben im Rahmen ihres Wirkungsbereiches das Amt für Betrugsbekämpfung, die Geschäftsstellen des Arbeitsmarktservice und das Bundesverwaltungsgericht bei der Erfüllung ihrer Aufgaben nach diesem Bundesgesetz zu unterstützen. Die Träger der Sozialversicherung und der Dachverband sind verpflichtet, gespeicherte Daten über die Versicherungszeiten auf automationsunterstütztem Weg der zentralen Koordinationsstelle den Geschäftsstellen des Arbeitsmarktservice und dem Bundesverwaltungsgericht zu übermitteln, die für diese Stellen eine wesentliche Voraussetzung zur Durchführung ihrer Aufgaben nach diesem Bundesgesetz bilden.
@@ -534,7 +534,7 @@ und die nach dem Betriebssitz des Ausländers oder der Ausländerin zuständige 
 (3) Die Organe des öffentlichen Sicherheitsdienstes haben den nach diesem Bundesgesetz zuständigen Behörden und Organen über deren Ersuchen zur Sicherung der Ausübung der Überwachungsbefugnisse im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
 (4) Die Geschäftsstellen des Arbeitsmarktservice haben den für die Erfüllung der Aufgaben nach dem NAG und dem FPG zuständigen Behörden die Erteilung von Beschäftigungsbewilligungen und hinsichtlich der im Rahmen von Kontingenten gemäß § 5 beschäftigten Ausländer zusätzlich die vom Arbeitgeber gemeldete Beendigung der Beschäftigung (§ 26 Abs. 5) sowie den Landespolizeidirektionen den rechtskräftigen Widerruf einer Beschäftigungsbewilligung (§ 9 Abs. 1) mitzuteilen.
 (5) Gelangen Behörden, Träger der Sozialversicherung, der Dachverband oder Geschäftsstellen des Arbeitsmarktservice im Rahmen ihrer Tätigkeit zu dem begründeten Verdacht, daß eine Übertretung nach diesem Bundesgesetz vorliegt, so sind sie verpflichtet, die zuständigen Geschäftsstellen des Arbeitsmarktservice und das Amt für Betrugsbekämpfung zu verständigen.
-(6) Die regionalen Geschäftsstellen des Arbeitsmarktservice haben die Bauarbeiter- Urlaubs- und Abfertigungskasse über Beschäftigungsbewilligungen und EU-Entsendebestätigungen gemäß § 18, welche für die Beschäftigung von Ausländern im Bauwesen erteilt wurden, in Kenntnis zu setzen.
+(Anm.: Abs. 6 aufgehoben durch Art. 2 Z 1, BGBl. I Nr. 73/2022)
 
 ## § 27a
 <!-- {"label":"§ 27a","id":"NOR40217644","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
@@ -696,7 +696,7 @@ beschäftigt.
 § 33b. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40240955","since":"2021-12-31","amended_by":"BGBl. I Nr. 217/2021"} -->
+<!-- {"label":"§ 34","id":"NOR40244559","since":"2022-06-11","amended_by":"BGBl. I Nr. 73/2022"} -->
 
 **Wirksamkeitsbeginn**
 § 34. (1) § 32 Abs. 1 tritt mit 1. August 1990, die übrigen Bestimmungen (Anm.: in der Fassung des Bundesgesetzes BGBl. Nr. 450/1990) treten mit 1. Oktober 1990 in Kraft.
@@ -752,6 +752,7 @@ beschäftigt.
 (51) Die §§ 5 Abs. 4, 28 Abs. 1 Z 1 lit. b und Z 4 sowie 35 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2020 treten mit 1. Juli 2020 in Kraft. Die §§ 28 Abs. 1 Z 1 lit. c und Z 5 sowie 32a samt Überschrift treten mit Ablauf des 30. Juni 2020 außer Kraft. Die für Staatsangehörige der Republik Kroatien und für Arbeitgeber mit Betriebssitz in diesem Mitgliedstaat nach diesem Bundesgesetz erteilten Berechtigungen oder Bestätigungen zur Arbeitsaufnahme verlieren mit Ablauf des 30. Juni 2020 ihre Gültigkeit.
 (52) § 1 Abs. 2 lit. c in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2021 tritt mit 1. Mai 2021 in Kraft.
 (53) § 4 Abs. 7 Z 6 und § 5 Abs. 1, 6a und 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 217/2021 treten mit 1. Jänner 2022 in Kraft.
+(54) § 27 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2022 tritt mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 73/2022 außer Kraft.
 ________________________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
