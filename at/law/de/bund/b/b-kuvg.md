@@ -3096,7 +3096,7 @@ Hinsichtlich der Z 1 bis 3 gilt dies nur insofern, als Personen aus dem Kreis de
 Anm. 1: Art. 4 Z 2 BGBl. I Nr. 28/2021 lautet: „…der Ausdruck „31. Dezember 2020“ wird durch den Ausdruck „31. März 2021“ ersetzt ...“. Die Anweisung konnte nicht durchgeführt werden.)
 
 ## § 258
-<!-- {"label":"§ 258","id":"NOR40242810","since":"2022-04-01","amended_by":"BGBl. I Nr. 32/2022"} -->
+<!-- {"label":"§ 258","id":"NOR40244699","since":"2022-06-11","amended_by":"BGBl. I Nr. 81/2022"} -->
 
 **COVID-19-Risiko-Attest**
 § 258. (1) Der Dachverband hat einen Dienstnehmer, eine geringfügig beschäftigte Person oder einen Lehrling (im Folgenden: betroffene Person) über seine Zuordnung zur COVID-19-Risikogruppe zu informieren. Für die Definition dieser allgemeinen Risikogruppe gilt § 735 Abs. 1 ASVG.
@@ -3109,7 +3109,7 @@ Anm. 1: Art. 4 Z 2 BGBl. I Nr. 28/2021 lautet: „…der Ausdruck „31. Dezembe
 - 2. die Bedingungen für die Erbringung ihrer Arbeitsleistung in der Arbeitsstätte können durch geeignete Maßnahmen so gestaltet werden, dass eine Ansteckung mit COVID-19 mit größtmöglicher Sicherheit ausgeschlossen ist; dabei sind auch Maßnahmen für den Arbeitsweg mit einzubeziehen.
 Die Freistellung kann bis längstens 31. Mai 2020 dauern. Dauert die COVID-19 Krisensituation über den 31. Mai 2020 hinaus an, so hat die Bundesministerin für Arbeit, Familie und Jugend im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung den Zeitraum, in dem eine Freistellung möglich ist, zu verlängern, längstens jedoch bis zum 30. Juni 2021(Anm. 2). Eine Kündigung, die wegen der Inanspruchnahme der Dienstfreistellung ausgesprochen wird, kann bei Gericht angefochten werden. (Anm. 1)
 (3a) Ab dem 1. Juli 2021 kann der Bundesminister für Arbeit im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung Zeiträume bis längstens 14. Dezember 2021 festlegen, in denen eine Freistellung nach Abs. 3 möglich ist, wenn dies aufgrund der epidemiologischen Gesamtsituation erforderlich ist.
-(3b) Ab dem 15. Dezember 2021 kann der Bundesminister für Arbeit im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung Zeiträume bis längstens 30. Juni 2022 festlegen, in denen eine Freistellung nach Abs. 3 möglich ist, wenn dies aufgrund der epidemiologischen Gesamtsituation erforderlich ist. Ab diesem Zeitpunkt dürfen nur mehr Personen nach Abs. 2 Z 1 und 2 freigestellt werden.
+(3b) Ab dem 15. Dezember 2021 kann der Bundesminister für Arbeit im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung Zeiträume bis längstens 31. Dezember 2022 festlegen, in denen eine Freistellung nach Abs. 3 möglich ist, wenn dies aufgrund der epidemiologischen Gesamtsituation erforderlich ist. Ab diesem Zeitpunkt dürfen nur mehr Personen nach Abs. 2 Z 1 und 2 freigestellt werden.
 (3c) Auf Verlangen des Dienstgebers hat die betroffene Person das durch den behandelnden Arzt ausgestellte COVID-19-Risiko-Attest durch ein amtsärztliches Zeugnis oder den chef- und kontrollärztlichen Dienst der Versicherungsanstalt bestätigen zu lassen. Wird diesem Verlangen nicht innerhalb von zwei Wochen nachgekommen, so endet der Anspruch auf Freistellung nach Abs. 3.
 (3d) COVID-19-Risikoatteste, die vor dem 3. Dezember 2021 ausgestellt wurden, verlieren mit Ablauf des 14. Dezember 2021 ihre Gültigkeit. Wird eine Verordnung nach Abs. 3b erlassen, so besteht in den darin festgelegten Zeiträumen Anspruch auf Freistellung von der Arbeitsleistung und Fortzahlung des Entgelts nach Abs. 3, sofern die betroffene Person ihrem Dienstgeber ein nach dem 2. Dezember 2021 ausgestelltes COVID-19-Risikoattest vorlegt und die Maßnahmen nach Abs. 3 Z 1 und 2 nicht möglich sind.
 (3e) COVID-19-Risikoatteste, die vor dem 1. April 2022 ausgestellt wurden, sind innerhalb von zwei Wochen nach dem Inkrafttreten dieser Bestimmung bestätigen zu lassen, sofern die betroffene Person tatsächlich von der Arbeitsleistung freigestellt wurde, da die Maßnahmen nach Abs. 3 Z 1 und 2 nicht möglich sind. Die Bestätigung hat bei Personen nach Abs. 2 Z 2 durch eine fachlich geeignete Ambulanz von Krankenanstalten, einen Amtsarzt oder einen Epidemiearzt (§ 3 Abs. 3 COVID-19-IG) zu erfolgen, bei Personen nach Abs. 2 Z 1 kann die Bestätigung auch durch den chef- und kontrollärztlichen Dienst des Krankenversicherungsträgers erfolgen. Erfolgt innerhalb der Frist keine Bestätigung, so endet der Anspruch auf Freistellung nach Abs. 3.
@@ -3129,6 +3129,8 @@ gemäß BGBl. II Nr. 474/2021 bis zum Ablauf des 14.12.2021
 gemäß BGBl. II Nr. 538/2021 bis zum Ablauf des 31.3.2022
 gemäß BGBl. II Nr. 126/2022 bis zum Ablauf des 31.5.2022
 gemäß BGBl. II Nr. 200/2022 bis zum Ablauf des 30.6.2022
+gemäß BGBl. II Nr. 293/2022 bis zum Ablauf des 31.10.2022
+gemäß BGBl. II Nr. 396/2022 bis zum Ablauf des 31.12.2022
 Anm. 2: Art. 4 Z 3 BGBl. I Nr. 28/2021 lautet: „In den §§ 258 Abs. 2a und 3 sowie 259 Abs. 3 bis 5 wird der Ausdruck „31. Dezember 2020“ jeweils durch den Ausdruck „30. Juni 2021“ ersetzt.“. Die Anweisung konnte nicht durchgeführt werden.)
 
 ## § 259
