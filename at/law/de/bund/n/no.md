@@ -2120,7 +2120,7 @@ begeht eine Standespflichtverletzung.
 (3) Die Organe der Schiedsgerichte sind bei der Ausübung ihrer Funktion unabhängig und an keine Weisungen gebunden.
 
 ## § 189
-<!-- {"label":"§ 189","id":"NOR40233226","since":"2021-05-15","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 189","id":"NOR40244410","since":"2022-06-11","amended_by":"BGBl. I Nr. 71/2022"} -->
 
 **XIII. Hauptstück**
 **Inkrafttreten und Übergangsbestimmungen ab 2015**
@@ -2139,6 +2139,7 @@ begeht eine Standespflichtverletzung.
 (13) §§ 90a, 125b und 135 Abs. 5 treten mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 24/2020 in Kraft. § 90a tritt mit Ablauf des 31. Dezember 2020 außer Kraft.
 (14) §§ 69b Abs. 1, 79 Abs. 9 und 90a in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2020 treten mit 1. Jänner 2021 in Kraft.
 (15) § 87c Abs. 3 in der Fassung des Bundesgesetzes Gesamtreform des Exekutionsrechts – GREx, BGBl. I Nr. 86/2021, tritt mit 1. Juli 2021 in Kraft.
+(16) § 6 Abs. 2, § 6a Abs. 1, § 11 Abs. 3, § 33 Abs. 1, 3 und 4, § 62 Abs. 1, § 63 Abs. 2, § 68 Abs. 1, § 69b Abs. 4a, § 78 Abs. 1, § 79 Abs. 9 und 10, § 82 Abs. 3 und 4, § 119 Abs. 3, § 125a Abs. 3, § 125b Abs. 1, § 131 Abs. 2, § 131a, § 135 Abs. 4a, § 141d Abs. 3a, § 141f Abs. 2a sowie § 154 Abs. 1 in der Fassung des Berufsrechts-Änderungsgesetzes 2022, BGBl. I Nr. 71/2022, treten mit 1. Juli 2022 in Kraft. § 140h Abs. 2 in der Fassung des Berufsrechts-Änderungsgesetzes 2022 tritt mit 1. März 2023 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40196785","since":"2017-09-16"} -->
