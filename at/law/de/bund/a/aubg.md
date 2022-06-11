@@ -13,12 +13,12 @@ language_status: "official"
 # Anerkennungs- und Bewertungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40184793","since":"2016-07-12"} -->
+<!-- {"label":"§ 1","id":"NOR40244497","since":"2022-06-11","amended_by":"BGBl. I Nr. 76/2022"} -->
 
 **Ziel**
 § 1. (1) Ziel dieses Bundesgesetzes ist die Vereinfachung der Verfahren zur Anerkennung ausländischer Bildungsabschlüsse oder Berufsqualifikationen von Drittstaatsangehörigen und Personen, die Bildungsabschlüsse und Berufsqualifikationen in einem Drittstaat erworben haben, sowie die Einführung verfahrensrechtlicher Bestimmungen zur Bewertung ausländischer Bildungsabschlüsse und Berufsqualifikationen.
 (2) Durch die verfahrensrechtlichen Regelungen dieses Bundesgesetzes soll eine qualifikationsadäquate Beschäftigung von Personen, die ausländische Bildungsabschlüsse oder Berufsqualifikationen erworben haben, am österreichischen Arbeitsmarkt unterstützt und deren Integration am Arbeitsmarkt gefördert werden.
-(3) Dieses Bundesgesetz soll auch für Asylberechtigte und subsidiär Schutzberechtigte einen erleichterten Zugang zu Verfahren zur Anerkennung und Bewertung ausländischer Bildungsabschlüsse und Berufsqualifikationen ermöglichen.
+(3) Dieses Bundesgesetz soll auch für Asylberechtigte, subsidiär Schutzberechtigte und Drittstaatsangehörige, die aufgrund einer Verordnung gemäß § 62 Abs. 1 AsylG 2005 über ein vorübergehendes Aufenthaltsrecht für Vertriebene verfügen, einen erleichterten Zugang zu Verfahren zur Anerkennung und Bewertung ausländischer Bildungsabschlüsse und Berufsqualifikationen ermöglichen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40184794","since":"2016-07-12"} -->
@@ -95,10 +95,10 @@ language_status: "official"
 (2) Sofern in anderen Bundesgesetzen, die die Anerkennung ausländischer Bildungsabschlüsse oder Berufsqualifikationen regeln, keine Regelungen über Ausgleichsmaßnahmen vorgesehen sind, sind Ausgleichsmaßnahmen gemäß § 3 Z 8 auch für im Drittstaat erworbene Bildungsabschlüsse und Berufsqualifikationen vorzuschreiben.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40184800","since":"2016-07-12"} -->
+<!-- {"label":"§ 8","id":"NOR40244498","since":"2022-06-11","amended_by":"BGBl. I Nr. 76/2022"} -->
 
-**Besondere Bestimmungen für Asylberechtigte und subsidiär Schutzberechtigte**
-§ 8. Im Anwendungsbereich von Bundesgesetzen, die eine Anerkennung oder Bewertung von ausländischen Bildungsabschlüssen oder Berufsqualifikationen regeln, sowie im Anwendungsbereich von § 19 GewO 1991 gelten für Asylberechtigte und subsidiär Schutzberechtigte folgende besondere Verfahrensbestimmungen, sofern in den Materiengesetzen keine spezielleren und für die Asyl- und subsidiär Schutzberechtigten im Vergleich zu diesen Bestimmungen nicht nachteiligen Regelungen für diese Verfahren vorgesehen sind: Sind Asylberechtige und subsidiär Schutzberechtigte aus von ihnen aufgrund ihrer Fluchtsituation nicht zu vertretenden Gründen nicht in der Lage, die für die Anerkennung und Bewertung ihrer ausländischen Bildungsabschlüsse oder Berufsqualifikationen sowie für das Verfahren zur Berufsberechtigung erforderlichen Unterlagen vorzulegen, sind ihre Qualifikationen durch die zuständigen Behörden in geeigneter Weise zu ermitteln und in Form des entsprechenden Abschlusses für das jeweilige Verfahren zu erledigen. Geeignet erscheinende Verfahren können etwa praktische oder theoretische Prüfungen, Stichprobentests, Arbeitsproben sowie Gutachten von Sachverständigen sein. Die Auswahl des Verfahrens, unter Beachtung allfälliger Vorgaben des jeweiligen Materiengesetzes, liegt im Ermessen der zuständigen Behörde.
+**Besondere Bestimmungen für Asylberechtigte, subsidiär Schutzberechtigte und Vertriebene**
+§ 8. Im Anwendungsbereich von Bundesgesetzen, die eine Anerkennung oder Bewertung von ausländischen Bildungsabschlüssen oder Berufsqualifikationen regeln, sowie im Anwendungsbereich von § 19 GewO 1991 gelten für Asylberechtigte, subsidiär Schutzberechtigte und Drittstaatsangehörige, die aufgrund einer Verordnung gemäß § 62 Abs. 1 AsylG 2005 über ein vorübergehendes Aufenthaltsrecht für Vertriebene verfügen, folgende besondere Verfahrensbestimmungen, sofern in den Materiengesetzen keine spezielleren und für die Asyl- und subsidiär Schutzberechtigten sowie Drittstaatsangehörigen, die aufgrund einer Verordnung gemäß § 62 Abs. 1 AsylG 2005 über ein vorübergehendes Aufenthaltsrecht für Vertriebene verfügen, im Vergleich zu diesen Bestimmungen nicht nachteiligen Regelungen für diese Verfahren vorgesehen sind: Sind Asylberechtige, subsidiär Schutzberechtigte und Drittstaatsangehörige, die aufgrund einer Verordnung gemäß § 62 Abs. 1 AsylG 2005 über ein vorübergehendes Aufenthaltsrecht für Vertriebene verfügen, aus von ihnen aufgrund ihrer Fluchtsituation nicht zu vertretenden Gründen nicht in der Lage, die für die Anerkennung und Bewertung ihrer ausländischen Bildungsabschlüsse oder Berufsqualifikationen sowie für das Verfahren zur Berufsberechtigung erforderlichen Unterlagen vorzulegen, sind ihre Qualifikationen durch die zuständigen Behörden in geeigneter Weise zu ermitteln und in Form des entsprechenden Abschlusses für das jeweilige Verfahren zu erledigen. Geeignet erscheinende Verfahren können etwa praktische oder theoretische Prüfungen, Stichprobentests, Arbeitsproben sowie Gutachten von Sachverständigen sein. Die Auswahl des Verfahrens, unter Beachtung allfälliger Vorgaben des jeweiligen Materiengesetzes, liegt im Ermessen der zuständigen Behörde.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40184801","since":"2016-07-12"} -->
