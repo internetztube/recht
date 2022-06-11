@@ -1595,7 +1595,7 @@ wenn der Verzug vor dem 1. Jänner 1995 eingetreten ist.
 - 2. Auf Gruppenversicherte, die vor dem 1. Jänner 1995 in eine Gruppenversicherung eingetreten sind, ist er mit der Maßgabe anzuwenden, daß bei der Berechnung der Einzelversicherungsprämie die Versicherungsdauer im Gruppenversicherungsvertrag nur im Ausmaß der in der Prämienkalkulation der Gruppenversicherung enthaltenen Alterungsrückstellung zu berücksichtigen ist. Diese Versicherten haben überdies nach dem 31. Dezember 1994 das Recht, die volle Anwendung des § 178m gegen Zahlung einer höheren Prämie zu verlangen, die für diese Fälle vom Versicherer in seinem Tarif angemessen festzusetzen ist.
 
 ## § 191c
-<!-- {"label":"§ 191c","id":"NOR40204677","since":"2018-08-15","amended_by":"BGBl. I Nr. 51/2018"} -->
+<!-- {"label":"§ 191c","id":"NOR40244232","since":"2022-06-11","amended_by":"BGBl. I Nr. 70/2022"} -->
 
 § 191c. (1) § 178c Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 447/1996 tritt mit 1. September 1996 in Kraft.
 (2) Die Aufhebung des § 5a und die §§ 5b, 165a sowie 191b Abs. 3 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 6/1997 treten mit 1. Jänner 1997 in Kraft.
@@ -1619,8 +1619,9 @@ wenn der Verzug vor dem 1. Jänner 1995 eingetreten ist.
 (19) § 5a Abs. 3, 5, 9, 10 und 11, § 5b Abs. 2 Z 3, § 5c Abs. 2 Z 2, § 43, § 44, § 45, § 47 und § 48, § 165a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2018 treten mit 1. Oktober 2018 in Kraft. § 5a Abs. 6 und 8, § 43a und § 46 treten mit Ablauf des 30. September 2018 außer Kraft.
 (20) § 11a Abs. 1 und 2, § 11b Abs. 2 und § 11c in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2018 treten mit 25. Mai 2018 in Kraft.
 (21) § 159 Abs. 2 und § 179 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2018 treten mit 1. Juli 2018 in Kraft.
-(22) § 5a Abs. 2, § 5c, § 15a Abs. 2, § 176 Abs. 1a, § 176 Abs. 5 und Abs. 6, § 178 Abs. 1 und Anlage A in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2018 treten mit 01.01.2019 in Kraft. § 5b Abs. 2 bis 6 und § 165a treten mit Ablauf des 31.12.2018 außer Kraft. § 5c, § 176 Abs. 1a und Anlage A sind auf Versicherungsverträge anzuwenden, die nach dem 31.12.2018 geschlossen werden. § 5b Abs. 2 bis 6, § 5c und § 165a in der Fassung vor dem Bundegesetz BGBl. I Nr. 51/2018 sind – vorbehaltlich des Abs. 23 – auf Versicherungsverträge weiterhin anzuwenden, die vor dem 01.01.2019 abgeschlossen wurden.
-(23) Für einen Rücktritt von einer Kapitalversicherung nach den §§ 5b, 5c und 165a in der Fassung vor dem Bundesgesetzblatt BGBl. I Nr. 51/2018, der ab dem 01.01.2019 erklärt wird, gelten die Rechtsfolgen gemäß § 176 Abs. 1a.
+(22) § 5a Abs. 2, § 5c, § 15a Abs. 2, § 176 Abs. 1a, § 176 Abs. 5 und Abs. 6, § 178 Abs. 1 und Anlage A in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2018 treten mit 01.01.2019 in Kraft. § 5b Abs. 2 bis 6 und § 165a treten mit Ablauf des 31.12.2018 außer Kraft. § 5c, § 176 Abs. 1a und Anlage A sind auf Versicherungsverträge anzuwenden, die nach dem 31.12.2018 geschlossen werden. § 5b Abs. 2 bis 6, § 5c und § 165a in der Fassung vor dem Bundesgesetz BGBl. I Nr. 51/2018 sind – vorbehaltlich des Abs. 23 – auf Versicherungsverträge weiterhin anzuwenden, die vor dem 01.01.2019 abgeschlossen wurden.
+(23) Für einen Rücktritt von einer Kapitalversicherung nach den §§ 5b, 5c und 165a in der Fassung vor dem Bundesgesetz BGBl. I Nr. 51/2018, der ab dem 01.01.2019 erklärt wird, gelten die Rechtsfolgen gemäß § 176 Abs. 1a.
+(24) § 5c Abs. 3 und Abs. 5 sowie § 176 Abs. 1a und Abs. 2 treten in der Fassung der Versicherungsvertrags-Novelle 2022 (VersVG-Nov 2022), BGBl. I Nr. 70/2022, mit 1. August 2022 in Kraft und sind auf Fälle anzuwenden, in denen der Rücktritt nach dem 31. Dezember 2018 erklärt wurde. Für Verträge, die nach dem 31. Dezember 2018 und vor dem 1. August 2022 geschlossen wurden, genügt die Verwendung des Musters gemäß Anlage A in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2018 den Anforderungen des § 5c Abs. 3; für Verträge, die nach dem 31. Juli 2022 geschlossen werden, ist das Muster in der Fassung der VersVG-Nov 2022 zu verwenden. § 176 Abs. 1 ist auch auf die Folgen eines Rücktritts von einer Kapitalversicherung nach den §§ 5b, 5c und 165a in der Fassung vor dem Bundesgesetz BGBl. I Nr. 51/2018, der nach dem 31. Dezember 2018 erklärt wurde, nicht anzuwenden.
 
 ## § 191d
 <!-- {"label":"§ 191d","id":"NOR40204678","since":"2018-08-15","amended_by":"BGBl. I Nr. 51/2018"} -->
@@ -1679,7 +1680,7 @@ Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie (EU) 2015/1
 (Anm.: Z 9 bis Z 20 ÜR zu anderen Artikel der Sammelnovelle BGBl. I Nr. 140/1997)
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40204679","since":"2019-01-01","amended_by":"BGBl. I Nr. 51/2018"} -->
+<!-- {"label":"Anl. 1","id":"NOR40244233","since":"2022-06-11","amended_by":"BGBl. I Nr. 70/2022"} -->
 
 **Anlage A**
 **Belehrung über das Rücktrittsrecht**
@@ -1687,7 +1688,7 @@ Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie (EU) 2015/1
 (2) Die Rücktrittsfrist beginnt mit der Verständigung vom Zustandekommen des Versicherungsvertrages (= Zusendung der Polizze bzw. Versicherungsschein), jedoch nicht, bevor Sie den Versicherungsschein und die Versicherungsbedingungen einschließlich der Bestimmungen über die Prämienfestsetzung oder -änderung und diese Belehrung über das Rücktrittsrecht erhalten haben.
 (3) Die Rücktrittserklärung ist zu richten an: […]2. Zur Wahrung der Rücktrittsfrist reicht es aus, dass Sie die Rücktrittserklärung vor Ablauf der Rücktrittsfrist absenden. Die Erklärung ist auch wirksam, wenn sie in den Machtbereich Ihres Versicherungsvertreters gelangt.
 (4) Mit dem Rücktritt enden ein allfällig bereits gewährter Versicherungsschutz und Ihre künftigen Verpflichtungen aus dem Versicherungsvertrag. Hat der Versicherer bereits Deckung gewährt, so gebührt ihm eine der Deckungsdauer entsprechende Prämie. Wenn Sie bereits Prämien an den Versicherer geleistet haben, die über diese Prämie hinausgehen, so hat sie Ihnen der Versicherer ohne Abzüge zurückzuzahlen.
-(5) Ihr Rücktrittsrecht erlischt spätestens einen Monat, nachdem Sie den Versicherungsschein einschließlich dieser Belehrung über das Rücktrittsrecht erhalten haben.
+(5) Ihr Rücktrittsrecht erlischt spätestens einen Monat, nachdem Sie den Versicherungsschein einschließlich dieser Belehrung über das Rücktrittsrecht erhalten haben, es sei denn, diese Belehrung wäre derart fehlerhaft, dass sie Ihnen die Möglichkeit nimmt, Ihr Rücktrittsrecht im Wesentlichen unter denselben Bedingungen wie bei zutreffender Belehrung auszuüben.
 **Gestaltungshinweise:**
 - 1) Im Fall der Lebensversicherung lautet der Klammerzusatz: „30 Tagen“
 - 2) Hier sind einzusetzen: Name/Firma und ladungsfähige Anschrift des Adressaten der Rücktrittserklärung. Zusätzlich können angegeben werden: Telefaxnummer und E-Mail-Adresse.
