@@ -1040,7 +1040,7 @@ Weiters gilt abweichend von § 6 Z 4 für die Studienjahre 1996/97 und 1997/98 a
 (2) Die Verordnungen des Bundesministers für Wissenschaft, Forschung und Kunst, BGBl. Nr. 686/1995, und der Bundesministerin für Unterricht und kulturelle Angelegenheiten, BGBl. Nr. 810/1995, treten mit Ablauf des 31. August 1996 außer Kraft.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40229039","since":"2021-01-08","amended_by":"BGBl. I Nr. 15/2021"} -->
+<!-- {"label":"§ 78","id":"NOR40244307","since":"2022-06-11","amended_by":"BGBl. I Nr. 75/2022"} -->
 
 **Inkrafttreten**
 § 78. (1) Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
@@ -1083,6 +1083,8 @@ Weiters gilt abweichend von § 6 Z 4 für die Studienjahre 1996/97 und 1997/98 a
 (38) Der Eintrag zu § 70 im Inhaltsverzeichnis in der Fassung der Z 2, § 40 Abs. 5, 5a und 9 bis 12, § 68a, § 70 samt Überschrift sowie § 76 Abs. 3 und 4 in der Fassung des Datenschutz-Anpassungsgesetzes 2018 – Wissenschaft und Forschung, BGBl. I Nr. 31/2018, treten mit 25. Mai 2018 in Kraft.
 (39) § 56d Abs. 1 und § 75 Abs. 40 in der Fassung des Brexit-Begleitgesetzes 2019, BGBl. I Nr. 25/2019 treten mit dem Zeitpunkt des Wirksamwerdens des Austritts des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union unter der Bedingung in Kraft, dass der Austritt ohne Austrittsabkommen gemäß Art. 50 Abs. 2 EUV erfolgt.
 (40) § 12 Abs. 3, § 30 Abs. 2, § 31 Abs. 4 und § 75 Abs. 41 und 42 in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2021 treten mit 1. Jänner 2021 in Kraft.
+(41) Das Inhaltsverzeichnis, die Untergliederung des II. Hauptstücks, die Überschrift des fünften Abschnitts des II. Hauptstücks, die Überschrift des dritten Abschnitts des III. Hauptstücks, § 3, § 4 Abs. 1a, 1b und 2, § 6, § 9, § 15, § 16 Abs. 1 Z 3 und Abs. 2, § 17 Abs. 1 Z 2 sowie Abs. 2 Z 4 und 5, § 18 Abs. 4, § 19 Abs. 1, 3, 5, und 6, die Überschrift vor § 26, § 26 Abs. 1, 2 sowie Abs. 5 bis 8, § 27 samt Überschrift, § 28 samt Überschrift, § 29 samt Überschrift, § 30 samt Überschrift, § 31 samt Überschrift, § 32 samt Überschrift, § 39 Abs. 2 und 3, § 40 Abs. 7, § 41 Abs. 3, § 44, § 47 Abs. 1 und 3, § 48 Abs. 1 und 2, § 49 Abs. 1 bis 3, § 50 Abs. 2 Z 3 und Abs. 3, § 51 Abs. 2 und Abs. 3 Z 1, § 52 Abs. 3 und 4, § 52c Abs. 4, § 52d, § 53, die Überschrift vor § 54, § 54 Abs. 1, § 55, § 56 Abs. 1 und 4, § 56c, § 56d mit Ausnahme des Abs. 5 letzter Satz, § 57, § 58 Abs. 1 und 2, § 59 Abs. 3, § 62 Abs. 2, § 63, § 66 Z 2, § 67 Abs. 3, § 68 Abs. 1, § 68a Abs. 1 und 2, § 69, § 70 Abs. 1, § 72, § 75 Abs. 43 und 44, sowie § 76 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2022 treten mit 1. September 2022 in Kraft. § 25, § 25a, § 50 Abs. 3, 4 und 5, § 56a, § 59 Abs. 3 sowie § 74 in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2021 treten mit Ablauf des 31. August 2022 außer Kraft.
+(42) § 20 Abs. 1, § 48 Abs. 3, § 50 Abs. 2 Z 2, § 56d Abs. 5 letzter Satz und § 75 Abs. 45 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2022 treten mit 1. September 2024 in Kraft.
 
 ## Art. 16
 <!-- {"label":"Art. 16","id":"NOR40213474","since":"2019-03-26"} -->
