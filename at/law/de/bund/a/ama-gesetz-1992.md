@@ -27,7 +27,7 @@ language_status: "official"
 (4) Die behördliche Zuständigkeit der AMA beginnt – soweit in diesem Bundesgesetz nicht anderes verfügt wird – mit 1. Juli 1993.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40022987","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"§ 3","id":"NOR40244436","since":"2022-06-11","amended_by":"BGBl. I Nr. 77/2022"} -->
 
 **1. Abschnitt**
 **Aufgaben**
@@ -38,7 +38,7 @@ language_status: "official"
 (2) Die AMA hat im übertragenen Wirkungsbereich folgende Aufgaben zu vollziehen:
 - 1. Alle Aufgaben, die vom Milchwirtschaftsfonds und vom Getreidewirtschaftsfonds im Rahmen des Marktordnungsgesetzes 1985, vom Mühlenfonds im Rahmen des Mühlengesetzes 1981 und von der Vieh- und Fleischkommission beim Bundesministerium für Land- und Forstwirtschaft oder deren Unterkommission im Rahmen des Viehwirtschaftsgesetzes 1983 zu vollziehen sind,
 - 2. sonstige Aufgaben, die auf Grund anderer Bundesgesetze oder auf Grund von Verordnungen der AMA zur Vollziehung übertragen werden,
-- 3. Abwicklung der Förderungsverwaltung im Bereich der Gemeinsamen Agrarpolitik, soweit sie vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft der AMA übertragen wird.
+- 3. Abwicklung der Förderungsverwaltung im Bereich der Land- und Forstwirtschaft, soweit sie von der Bundesministerin für Landwirtschaft, Regionen und Tourismus der AMA übertragen wird.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40089449","since":"2007-07-01","amended_by":"BGBl. I Nr. 55/2007"} -->
@@ -51,10 +51,10 @@ language_status: "official"
 (2) Die Mitglieder der Organe müssen zum Nationalrat wählbar sein.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40022988","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"§ 5","id":"NOR40244437","since":"2022-06-11","amended_by":"BGBl. I Nr. 77/2022"} -->
 
 **Vorstand**
-§ 5. (1) Der Vorstand besteht aus bis zu vier Mitgliedern. Ein Vorstandsmitglied übt auch die Funktion des Vorstandsvorsitzenden aus.
+§ 5. (1) Der Vorstand besteht aus zwei Mitgliedern. Ein Vorstandsmitglied übt auch die Funktion des Vorstandsvorsitzenden aus.
 (2) Der Verwaltungsrat hat nach Durchführung einer Ausschreibung gemäß den §§ 6 bis 10 geeignete Personen für die Dauer von fünf Jahren als Mitglieder des Vorstands zu bestellen. Eine neuerliche Betrauung ist zulässig.
 (3) Ferner hat der Verwaltungsrat ein Mitglied des Vorstands für die Dauer seiner Funktionsperiode auch mit der Funktion des Vorstandsvorsitzenden zu betrauen.
 (4) Die Mitglieder des Vorstands führen die Geschäfte der AMA und verwalten das Vermögen der AMA in eigener Verantwortung. Sie vertreten die AMA gerichtlich und außergerichtlich. Der Vorstand faßt gültige Beschlüsse mit einfacher Mehrheit der abgegebenen Stimmen. Bei Stimmengleichheit gibt die Stimme des Vorstandsvorsitzenden den Ausschlag. Durch die Geschäftsordnung können dem Vorstand oder einzelnen Vorstandsmitgliedern Aufgaben zur selbständigen Entscheidung übertragen werden, soweit es das Interesse an einer raschen Geschäftsabwicklung erfordert und es sich nicht um Angelegenheiten von grundsätzlicher Bedeutung handelt. Der Vorstand ist insbesondere für die Vergabe der Mittel im eigenen Wirkungsbereich der AMA sowie für die allfällige Erteilung von Aufträgen an einschlägige Unternehmen zur Durchführung von Maßnahmen im eigenen Wirkungsbereich zuständig. Der Vorstand und die einzelnen Mitglieder des Vorstands haben die Beschlüsse der übrigen Organe der AMA durchzuführen. Durch die Geschäftsordnung kann die Zuständigkeit zur Vergabe von Mitteln im eigenen Wirkungsbereich auch einzelnen Vorstandsmitgliedern übertragen werden.
@@ -67,7 +67,7 @@ language_status: "official"
 - 4. wenn ihnen der Verwaltungsrat das Mißtrauen ausspricht oder
 - 5. bei dauernder Dienstunfähigkeit oder wenn das jeweilige Mitglied infolge Krankheit, Unfall oder eines Gebrechens mehr als ein halbes Jahr vom Dienst abwesend und dienstunfähig ist.
 (8) Die Funktion als Mitglied des Vorstands oder als Vorstandsvorsitzender erlischt mit dem Tod der jeweiligen Person.
-(9) Wird einer gemäß § 27 erteilten Weisung nicht entsprochen, kann der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft den Verwaltungsrat auffordern, über eine Abberufung des Vorstandes oder einzelner Vorstandsmitglieder oder des Vorstandsvorsitzenden zu beschließen. Der Verwaltungsrat hat einen Beschluß, mit dem der Aufforderung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft nicht entsprochen wird, zu begründen. Faßt der Verwaltungsrat innerhalb von drei Monaten nach der Aufforderung durch den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft keinen gültigen Beschluß, geht die Zuständigkeit zur Entscheidung über die Abberufung an den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über.
+(9) Wird einer gemäß § 27 erteilten Weisung nicht entsprochen, kann die Bundesministerin für Landwirtschaft, Regionen und Tourismus den Verwaltungsrat auffordern, über eine Abberufung des Vorstandes oder einzelner Vorstandsmitglieder oder des Vorstandsvorsitzenden zu beschließen. Der Verwaltungsrat hat einen Beschluß, mit dem der Aufforderung der Bundesministerin für Landwirtschaft, Regionen und Tourismus nicht entsprochen wird, zu begründen. Faßt der Verwaltungsrat innerhalb von drei Monaten nach der Aufforderung durch die Bundesministerin für Landwirtschaft, Regionen und Tourismus keinen gültigen Beschluß, geht die Zuständigkeit zur Entscheidung über die Abberufung an den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12078579","since":"1992-07-01"} -->
@@ -103,7 +103,7 @@ language_status: "official"
 (2) Nach der Bestellung eines Bewerbers zu einem Vorstandsmitglied hat der Verwaltungsrat alle Bewerber, die nicht berücksichtigt worden sind, hievon formlos zu verständigen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40089450","since":"2007-08-01","amended_by":"BGBl. I Nr. 55/2007"} -->
+<!-- {"label":"§ 11","id":"NOR40244438","since":"2022-06-11","amended_by":"BGBl. I Nr. 77/2022"} -->
 
 **Verwaltungsrat**
 § 11. (1) Mitglieder des Verwaltungsrats sind:
@@ -112,9 +112,9 @@ language_status: "official"
 - 3. drei Vertreter der Wirtschaftskammer Österreich, darunter der zweite Stellvertreter des Vorsitzenden und
 - 4. drei Vertreter des Österreichischen Gewerkschaftsbunds, darunter der dritte Stellvertreter des Vorsitzenden.
 (2) An den Sitzungen des Verwaltungsrats nehmen die Mitglieder des Vorstands mit beratender Stimme teil.
-(3) Die in Abs. 1 genannten Mitglieder werden vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft auf Vorschlag der jeweils entsendungsberechtigten Stelle bestellt. Ist ein vorgeschlagenes Mitglied nicht zum Nationalrat wählbar, hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft mit Bescheid dessen Bestellung abzulehnen. In diesem Verfahren ist jene entsendungsberechtigte Stelle Partei, die diese Person namhaft gemacht hat.
-(3a) Für die mit Wirksamkeit vom 1. August 2007 geänderte Zusammensetzung des Verwaltungsrats haben die gemäß Abs. 1 entsendenden Stellen bis 8. August 2007 die aus dem Verwaltungsrat ausscheidenden Mitglieder bekannt zu geben.
-(4) Vor Aufnahme ihrer Tätigkeit sind die Mitglieder vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft anzugeloben. Mit ihrer Angelobung erlangen die Mitglieder die Stellung, für die sie namhaft gemacht worden sind.
+(3) Die in Abs. 1 genannten Mitglieder werden von der Bundesministerin für Landwirtschaft, Regionen und Tourismus auf Vorschlag der jeweils entsendungsberechtigten Stelle bestellt. Ist ein vorgeschlagenes Mitglied nicht zum Nationalrat wählbar, hat die Bundesministerin für Landwirtschaft, Regionen und Tourismus mit Bescheid dessen Bestellung abzulehnen. In diesem Verfahren ist jene entsendungsberechtigte Stelle Partei, die diese Person namhaft gemacht hat.
+(Anm.: Abs. 3a aufgehoben durch Art. 3 Z 4, BGBl. I Nr. 77/2022)
+(4) Vor Aufnahme ihrer Tätigkeit sind die Mitglieder von der Bundesministerin für Landwirtschaft, Regionen und Tourismus anzugeloben. Mit ihrer Angelobung erlangen die Mitglieder die Stellung, für die sie namhaft gemacht worden sind.
 (5) Die Mitgliedschaft erlischt,
 - 1. wenn jene Stelle, die das Mitglied namhaft gemacht hat, die Namhaftmachung widerruft,
 - 2. im Falle des Verzichts,
@@ -124,7 +124,7 @@ language_status: "official"
 (6) In gleicher Weise wie die Mitglieder ist eine der Mitgliederzahl entsprechende Zahl von Ersatzmitgliedern zu bestellen, die wahlweise zur Vertretung berufen sind. Bezüglich der Ersatzmitglieder sind die Abs. 3 bis 5 anzuwenden. Im Falle der Verhinderung des Vorsitzenden oder eines Vorsitzenden-Stellvertreters hat das für ihn eintretende Ersatzmitglied nur die Befugnisse eines einfachen Mitglieds.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40089451","since":"2007-07-01","amended_by":"BGBl. I Nr. 55/2007"} -->
+<!-- {"label":"§ 12","id":"NOR40244439","since":"2022-06-11","amended_by":"BGBl. I Nr. 77/2022"} -->
 
 **Rechte und Aufgaben des Verwaltungsrats**
 § 12. Der Verwaltungsrat
@@ -135,33 +135,33 @@ language_status: "official"
 - 5. überwacht die Geschäftsführung des Vorstands,
 - 6. kann sich bei Maßnahmen der Geschäftsführung, die besondere Bedeutung oder Auswirkungen haben, das Zustimmungsrecht vorbehalten. Derartige Maßnahmen sind insbesondere der Erwerb, die Veräußerung und die Belastung von Liegenschaften sowie Investitionen, die bestimmte Anschaffungskosten im einzelnen und insgesamt in einem Geschäftsjahr übersteigen,
 - 7. setzt einen Kontrollausschuß zur Prüfung der Gebarung der AMA und des Jahresabschlusses ein, bestellt dessen Mitglieder sowie dessen Vorsitzenden und dessen Stellvertreter und beruft sie ab,
-- 8. unterbreitet dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft Vorschläge in Angelegenheiten der landwirtschaftlichen Märkte,
+- 8. unterbreitet die Bundesministerin für Landwirtschaft, Regionen und Tourismus Vorschläge in Angelegenheiten der landwirtschaftlichen Märkte,
 - 9. vollzieht die Aufgaben des eigenen Wirkungsbereichs, soweit hiefür nicht der Vorstand zuständig ist,
 - 10. kann durch Verordnung nähere Vorschriften erlassen, die für die Markt- und Preisberichterstattung gemäß § 3 Abs. 1 zur Wahrnehmung der durch Gesetz oder Verordnungen übertragenen Aufgaben notwendig sind und soweit keine Verordnungen gemäß § 23 MOG 2007 zu erlassen sind und
 - 11. kann Fachbeiräte einsetzen, wobei diese Fachbeiräte aus mindestens je einem Vertreter der in § 11 Abs. 1 genannten Stellen bestehen und den Vorsitz ein von der Präsidentenkonferenz der Landwirtschaftskammern Österreichs (Landwirtschaftskammer Österreich – LKÖ) namhaft gemachtes Mitglied führt. Die näheren Bestimmungen sind in der Geschäftsordnung festzulegen. Für die Teilnahme an den Sitzungen ist hinsichtlich der Reise- und Aufenthaltsgebühren § 13 Abs. 2 anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40022991","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"§ 13","id":"NOR40244440","since":"2022-06-11","amended_by":"BGBl. I Nr. 77/2022"} -->
 
 **Entschädigung des Verwaltungsrats**
-§ 13. (1) Die Mitglieder des Verwaltungsrats haben Anspruch auf eine angemessene Entschädigung, die aus eigenen Mitteln der AMA zu bedecken ist. Ihre Höhe wird im Einzelfall vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Finanzen festgesetzt.
+§ 13. (1) Die Mitglieder des Verwaltungsrats haben Anspruch auf eine angemessene Entschädigung, die aus eigenen Mitteln der AMA zu bedecken ist. Ihre Höhe wird im Einzelfall von der Bundesministerin für Landwirtschaft, Regionen und Tourismus im Einvernehmen mit dem Bundesminister für Finanzen festgesetzt.
 (2) Die Ersatzmitglieder sind ehrenamtlich tätig und haben Anspruch auf Reise- und Aufenthaltsgebühren sowie allfällige Sitzungsgelder, die durch die Geschäftsordnung festzulegen sind, wobei für Reise- und Aufenthaltsgebühren höchstens die für die Gebührenstufe 3 der Reisegebührenvorschrift 1955, BGBl. Nr. 133, in der jeweils geltenden Fassung vorgesehenen Sätze festgelegt werden können.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40223178","since":"2020-05-15","amended_by":"BGBl. I Nr. 42/2020"} -->
+<!-- {"label":"§ 14","id":"NOR40244441","since":"2022-06-11","amended_by":"BGBl. I Nr. 77/2022"} -->
 
 **Sitzungen des Verwaltungsrats**
-§ 14. (1) Der Vorsitzende hat die Sitzungen des Verwaltungsrats durch rechtzeitige Einladung aller Mitglieder einzuberufen. Gleichzeitig hat er die vorläufige Tagesordnung bekanntzugeben.
+§ 14. (1) Der Vorsitzende hat die Sitzungen des Verwaltungsrats durch rechtzeitige, in der Regel zwei Wochen im Voraus erfolgende, Einladung aller Mitglieder einzuberufen. Gleichzeitig hat er die vorläufige Tagesordnung bekanntzugeben.
 (2) Der Verwaltungsrat ist beschlussfähig, wenn mindestens drei Viertel der Mitglieder, unter denen sich der Vorsitzende oder ein Stellvertreter befinden muss, anwesend sind. Eine Beschlussfassung im Umlaufweg oder in einer Videokonferenz ist zulässig. Ist die Mitgliedschaft eines Mitglieds erloschen und wurde ein Nachfolger noch nicht bestellt, verringert sich bis zur Neubestellung die Gesamtzahl der Mitglieder entsprechend.
 (3) Der Verwaltungsrat faßt gültige Beschlüsse mit einer Mehrheit von vier Fünfteln der abgegebenen Stimmen.
 (4) Beschlüsse des Verwaltungsrats sind vom Vorsitzenden oder im Verhinderungsfall von dessen Stellvertreter zu unterzeichnen.
 (5) Zu den Sitzungen des Verwaltungsrats sind der Vorsitzende des Zentralbetriebsrats, oder wenn nur ein Betriebsrat besteht, der Vorsitzende des Betriebsrats sowie ein weiteres vom Zentralbetriebsrat bzw. Betriebsrat namhaft gemachtes Mitglied einzuladen. Ebenso sind ihnen die Sitzungsprotokolle und sonstigen Sitzungsunterlagen zur Verfügung zu stellen. Über vertrauliche Angaben haben sie Stillschweigen zu bewahren.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40223179","since":"2020-05-15","amended_by":"BGBl. I Nr. 42/2020"} -->
+<!-- {"label":"§ 17","id":"NOR40244442","since":"2022-06-11","amended_by":"BGBl. I Nr. 77/2022"} -->
 
 **Kontrollausschuß**
-§ 17. (1) Der Kontrollausschuß besteht aus je zwei Mitgliedern und Ersatzmitgliedern der in § 11 Abs. 1 genannten Stellen. Hiebei ist § 11 Abs. 3 und 4 mit der Maßgabe anzuwenden, daß an die Stelle des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft der Verwaltungsrat tritt. Ferner ist § 11 Abs. 5 und 6 anzuwenden.
+§ 17. (1) Der Kontrollausschuß besteht aus je zwei Mitgliedern und Ersatzmitgliedern der in § 11 Abs. 1 genannten Stellen. Hiebei ist § 11 Abs. 3 und 4 mit der Maßgabe anzuwenden, daß an die Stelle der Bundesministerin für Landwirtschaft, Regionen und Tourismus der Verwaltungsrat tritt. Ferner ist § 11 Abs. 5 und 6 anzuwenden.
 (2) Den Vorsitz im Kontrollausschuß führt jeweils ein von der Bundesarbeitskammer namhaft gemachtes Mitglied. Hinsichtlich dessen Stellvertreter legt die Geschäftsordnung die gemäß § 11 Abs. 1 entsendungsberechtigte Stelle fest, von der dieser Stellvertreter namhaft zu machen ist.
 (3) Die Ersatzmitglieder sind wahlweise zur Vertretung der Mitglieder berufen. Im Falle der Verhinderung des Vorsitzenden oder dessen Stellvertreters hat das für ihn eintretende Ersatzmitglied nur die Befugnisse eines einfachen Mitglieds.
 (4) Der Vorsitzende und dessen Stellvertreter haben Anspruch auf eine angemessene Entschädigung. § 13 Abs. 1 ist dabei anzuwenden. Die übrigen Mitglieder und Ersatzmitglieder des Kontrollausschusses sind ehrenamtlich tätig. § 13 Abs. 2 ist für die übrigen Mitglieder und Ersatzmitglieder anzuwenden.
@@ -170,40 +170,40 @@ language_status: "official"
 (7) Mitglieder (Ersatzmitglieder) des Kontrollausschusses dürfen nicht Mitglied des Vorstands oder des Verwaltungsrats sein.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40089453","since":"2007-07-01","amended_by":"BGBl. I Nr. 55/2007"} -->
+<!-- {"label":"§ 18","id":"NOR40244443","since":"2022-06-11","amended_by":"BGBl. I Nr. 77/2022"} -->
 
 **Einschaltung von Wirtschaftsprüfern und Auskunftspflicht des Vorstands**
 § 18. (1) Der Jahresabschluß der gemäß § 39a errichteten Gesellschaften ist durch einen beeideten Wirtschaftsprüfer und Steuerberater oder eine Wirtschaftsprüfer- und Steuerberatungsgesellschaft zu prüfen.
-(2) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, der Bundesminister für Finanzen, der Vorstand oder der Verwaltungsrat können beeidete Wirtschaftsprüfer und Steuerberater oder eine Wirtschaftsprüfer- und Steuerberatungsgesellschaft mit der Prüfung der Gebarung beauftragen, wenn es insbesondere aus Gründen der Überprüfung der Sparsamkeit und Effizienz der Verwendung von Mitteln und des Arbeitsumfanges notwendig erscheint.
-(3) Die Wirtschaftsprüfer können vom Vorstand alle Aufklärungen und Nachweise verlangen, welche die sorgfältige Erfüllung ihrer Prüfungspflicht erfordert. Im Bericht ist insbesondere festzustellen, ob die Buchführung, der Jahresabschluß und der Geschäftsbericht, soweit er den Jahresabschluß erläutert, den einschlägigen Vorschriften entsprechen und der Vorstand die verlangten Aufklärungen und Nachweise erbracht hat. Der Bericht ist dem Vorstand, dem Verwaltungsrat und den Bundesministern für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und für Finanzen vorzulegen.
+(2) Die Bundesministerin für Landwirtschaft, Regionen und Tourismus, der Bundesminister für Finanzen, der Vorstand oder der Verwaltungsrat können beeidete Wirtschaftsprüfer und Steuerberater oder eine Wirtschaftsprüfer- und Steuerberatungsgesellschaft mit der Prüfung der Gebarung beauftragen, wenn es insbesondere aus Gründen der Überprüfung der Sparsamkeit und Effizienz der Verwendung von Mitteln und des Arbeitsumfanges notwendig erscheint.
+(3) Die Wirtschaftsprüfer können vom Vorstand alle Aufklärungen und Nachweise verlangen, welche die sorgfältige Erfüllung ihrer Prüfungspflicht erfordert. Im Bericht ist insbesondere festzustellen, ob die Buchführung, der Jahresabschluss und der Geschäftsbericht, soweit er den Jahresabschluss erläutert, den einschlägigen Vorschriften entsprechen und der Vorstand die verlangten Aufklärungen und Nachweise erbracht hat. Der Bericht ist dem Vorstand, dem Verwaltungsrat und der Bundesministerin für Landwirtschaft, Regionen und Tourismus und dem Bundesminister für Finanzen vorzulegen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40089454","since":"2007-07-01","amended_by":"BGBl. I Nr. 55/2007"} -->
+<!-- {"label":"§ 19","id":"NOR40244444","since":"2022-06-11","amended_by":"BGBl. I Nr. 77/2022"} -->
 
 **Finanzplan (Voranschlag)**
 § 19. (1) Der Vorstand hat für jedes Finanzjahr (= Kalenderjahr) einen Finanzplan (einschließlich des Personalplanes) aufzustellen, der bei Vorliegen der Zustimmung gemäß Abs. 5 und 6 bei der Haushaltsführung und Personalbewirtschaftung eine bindende Grundlage darstellt.
 (2) Im Finanzplan sind – mit Ausnahme der der gemäß § 39a errichteten Gesellschaften zur Verfügung stehenden Mittel und der aus dem Gemeinschaftshaushalt sowie der von Bund und Ländern zur Abwicklung von gemeinschaftsrechtlichen Maßnahmen oder sonstigen Förderungsmaßnahmen zur Verfügung zu stellenden Mittel – sämtliche im folgenden Jahr zu erwartenden Einnahmen und voraussichtlich zu leistenden Ausgaben der AMA voneinander getrennt in voller Höhe (brutto) aufzunehmen. Die Voranschlagsbeträge sind zu errechnen, wenn dies nicht möglich ist, zu schätzen.
 (3) Durch den Personalplan des jährlichen Finanzplanes ist die zulässige Anzahl der Bediensteten der AMA festzulegen. Hiebei dürfen Planstellen nur in der Art und Anzahl vorgesehen werden, die zur Bewältigung der Aufgaben der AMA zwingend notwendig sind.
-(4) Der Finanzplan für das nächste Jahr (einschließlich des Personalplanes) ist samt Erläuterung dem Verwaltungsrat bis 30. Juni des laufenden Jahres zur Beschlussfassung vorzulegen. Der Beschluss des Verwaltungsrates ist dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und dem Bundesminister für Finanzen bis spätestens 15. Juli des laufenden Jahres zu übermitteln. Soweit dies zur Erstellung des Bundeshaushalts erforderlich erscheint, hat die AMA auf Aufforderung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft vor dem im ersten Satz genannten Termin eine Schätzung des Mittelbedarfs vorzulegen.
-(5) Der Finanzplan (einschließlich des Personalplanes) bedarf vor seinem Wirksamwerden der Zustimmung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und des Bundesministers für Finanzen. Die Zustimmung gilt als erteilt, wenn sie nicht bis 31. Oktober des laufenden Jahres versagt wird.
-(6) Für Änderungen des Finanzplanes (einschließlich des Personalplanes) sind die Abs. 4 und 5 mit der Maßgabe anzuwenden, daß die Änderungen unverzüglich nach Beschlußfassung den Bundesministern für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und für Finanzen vorzulegen sind und die Zustimmung als erteilt gilt, wenn sie nicht binnen eines Monats nach Einlangen des schriftlichen Beschlusses bei den Bundesministern (Datum des Eingangsstempels) versagt wird.
+(4) Der Finanzplan für das nächste Jahr (einschließlich des Personalplanes) ist samt Erläuterung dem Verwaltungsrat bis 30. Juni des laufenden Jahres zur Beschlussfassung vorzulegen. Der Beschluss des Verwaltungsrates ist der Bundesministerin für Landwirtschaft, Regionen und Tourismus und dem Bundesminister für Finanzen bis spätestens 15. Juli des laufenden Jahres zu übermitteln. Soweit dies zur Erstellung des Bundeshaushalts erforderlich erscheint, hat die AMA auf Aufforderung der Bundesministerin für Landwirtschaft, Regionen und Tourismus vor dem im ersten Satz genannten Termin eine Schätzung des Mittelbedarfs vorzulegen.
+(5) Der Finanzplan (einschließlich des Personalplanes) bedarf vor seinem Wirksamwerden der Zustimmung der Bundesministerin für Landwirtschaft, Regionen und Tourismus und des Bundesministers für Finanzen. Die Zustimmung gilt als erteilt, wenn sie nicht bis 31. Oktober des laufenden Jahres versagt wird.
+(6) Für Änderungen des Finanzplanes (einschließlich des Personalplanes) sind die Abs. 4 und 5 mit der Maßgabe anzuwenden, dass die Änderungen unverzüglich nach Beschlussfassung der Bundesministerin für Landwirtschaft, Regionen und Tourismus und dem Bundesminister für Finanzen vorzulegen sind und die Zustimmung als erteilt gilt, wenn sie nicht binnen eines Monats nach Einlangen des schriftlichen Beschlusses bei den Bundesministern (Datum des Eingangsstempels) versagt wird.
 (7) Durch eine im Finanzplan (einschließlich des Personalplanes) angeführte bindende Grundlage werden Ansprüche oder Verbindlichkeiten weder begründet noch aufgehoben.
-(8) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat im Einvernehmen mit dem Bundesminister für Finanzen unter sinngemäßer Heranziehung der haushaltsrechtlichen Vorschriften des Bundes durch Verordnung nähere Bestimmungen über die inhaltliche Ausgestaltung des Finanzplanes und des Personalplanes sowie hinsichtlich der Mittelanforderung und – bereitstellung und sonstiger damit in Zusammenhang stehender Meldungen zu erlassen.
+(8) Die Bundesministerin für Landwirtschaft, Regionen und Tourismus hat im Einvernehmen mit dem Bundesminister für Finanzen unter sinngemäßer Heranziehung der haushaltsrechtlichen Vorschriften des Bundes durch Verordnung nähere Bestimmungen über die inhaltliche Ausgestaltung des Finanzplanes und des Personalplanes sowie hinsichtlich der Mittelanforderung und – bereitstellung und sonstiger damit in Zusammenhang stehender Meldungen zu erlassen.
 
 ## § 19b
-<!-- {"label":"§ 19b","id":"NOR40089455","since":"2007-07-01","amended_by":"BGBl. I Nr. 55/2007"} -->
+<!-- {"label":"§ 19b","id":"NOR40244445","since":"2022-06-11","amended_by":"BGBl. I Nr. 77/2022"} -->
 
 **Ermächtigung zur Kreditaufnahme**
-§ 19b. Die AMA wird ermächtigt, zur Finanzierung der Durchführung von Maßnahmen im Rahmen der gemeinsamen Marktorganisationen gemäß MOG 2007 Kredite aufzunehmen. Die Kreditaufnahme erfolgt in dem Umfang, in dem Ausgaben geleistet werden müssen und entsprechende Mittel aus dem Gemeinschaftshaushalt noch nicht zur Verfügung gestellt sind. Zur Aufnahme der Kredite ist die Zustimmung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und des Bundesministers für Finanzen erforderlich.
+§ 19b. Die AMA wird ermächtigt, zur Finanzierung der Durchführung von Maßnahmen im Rahmen der gemeinsamen Marktorganisationen gemäß MOG 2007 Kredite aufzunehmen. Die Kreditaufnahme erfolgt in dem Umfang, in dem Ausgaben geleistet werden müssen und entsprechende Mittel aus dem Gemeinschaftshaushalt noch nicht zur Verfügung gestellt sind. Zur Aufnahme der Kredite ist die Zustimmung der Bundesministerin für Landwirtschaft, Regionen und Tourismus und des Bundesministers für Finanzen erforderlich.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40089456","since":"2007-07-01","amended_by":"BGBl. I Nr. 55/2007"} -->
+<!-- {"label":"§ 20","id":"NOR40244446","since":"2022-06-11","amended_by":"BGBl. I Nr. 77/2022"} -->
 
 **Jahresabschluß**
 § 20. (1) Der Jahresabschluss des Haushaltsbereiches und der Lagebericht sind unter sinngemäßer Anwendung der §§ 189 – ausgenommen § 198 Abs. 8 Z 4 lit. b) – bis 243 Unternehmensgesetzbuch – UGB, dRGBl. S. 219/1897 in der jeweils geltenden Fassung, zu erstellen und durch einen Abschlussprüfer unter sinngemäßer Anwendung der §§ 268 bis 276 UGB zu prüfen.
 (2) Der Jahresabschluß ist dem Verwaltungsrat vom Vorstand zur Beschlußfassung vorzulegen. Vor Beschlußfassung über den Jahresabschluß hat der Kontrollausschuß dem Verwaltungsrat über das Ergebnis seiner Prüfung des Jahresabschlusses zu berichten.
 (3) Bei ordnungsgemäßer Geschäftsführung hat der Verwaltungsrat den Vorstand zu entlasten.
-(4) Der Vorstand hat den Jahresabschluss und den Lagebericht und, soweit ein Entlastungsbeschluss vorliegt, den Entlastungsbeschluss des Verwaltungsrates bis 31. Mai des nachfolgenden Jahres dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und dem Bundesminister für Finanzen vorzulegen. Die Entlastung wird nur wirksam, wenn sie von beiden Bundesministern bestätigt worden ist. Diese Bestätigung gilt als erteilt, wenn sie nicht binnen eines Monats nach Einlangen des schriftlichen Entlastungsbeschlusses bei den Bundesministern (Datum des Poststempels) versagt wird.
+(4) Der Vorstand hat den Jahresabschluss und den Lagebericht und, soweit ein Entlastungsbeschluss vorliegt, den Entlastungsbeschluss des Verwaltungsrates bis 31. Mai des nachfolgenden Jahres der Bundesministerin für Landwirtschaft, Regionen und Tourismus und dem Bundesminister für Finanzen vorzulegen. Die Entlastung wird nur wirksam, wenn sie von beiden Bundesministern bestätigt worden ist. Diese Bestätigung gilt als erteilt, wenn sie nicht binnen eines Monats nach Einlangen des schriftlichen Entlastungsbeschlusses bei den Bundesministern (Datum des Poststempels) versagt wird.
 
 ## § 20a
 <!-- {"label":"§ 20a","id":"NOR12078594","since":"1992-07-01"} -->
@@ -218,7 +218,7 @@ language_status: "official"
 § 21. Die Organe der AMA haben für die Haushaltsführung die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu beachten.
 
 ## § 21a
-<!-- {"label":"§ 21a","id":"NOR40089457","since":"2007-07-01","amended_by":"BGBl. I Nr. 55/2007"} -->
+<!-- {"label":"§ 21a","id":"NOR40244447","since":"2022-06-11","amended_by":"BGBl. I Nr. 77/2022"} -->
 
 **2. Abschnitt**
 **Beitragszweck**
@@ -228,7 +228,10 @@ language_status: "official"
 - 3. zur Verbesserung des Vertriebs dieser Erzeugnisse;
 - 4. zur Förderung von allgemeinen Maßnahmen zur Qualitätsverbesserung und sicherung bezüglich dieser Erzeugnisse (insbesondere der entsprechenden landwirtschaftlichen Erzeugnisse) sowie zur Vermittlung von für die Verbraucher relevanten Informationen hinsichtlich Qualität, Aspekte des Verbraucherschutzes und des Wohlergehens der Tiere sowie sonstiger Produkteigenschaften dieser Erzeugnisse;
 - 5. zur Förderung sonstiger Marketingmaßnahmen (insbesondere damit zusammenhängender Serviceleistungen und Personalkosten).
-(2) Im Rahmen der Maßnahmen gemäß Abs. 1 wird die AMA ermächtigt, Richtlinien für die Vergabe und Verwendung von Gütezeichen zur Kennzeichnung qualitativ hochwertiger landwirtschaftlicher Erzeugnisse und daraus hergestellter Erzeugnisse festzulegen. Diese Richtlinien bedürfen der Zustimmung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft. Die Zustimmung gilt als erteilt, sofern innerhalb einer Frist von einem Monat ab Einlangen kein schriftlicher Widerspruch durch den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft erfolgt.
+(2) Im Rahmen der Maßnahmen gemäß Abs. 1 wird die AMA ermächtigt, Richtlinien für die Vergabe und Verwendung von Gütezeichen zur Kennzeichnung qualitativ hochwertiger landwirtschaftlicher Erzeugnisse und daraus hergestellter Erzeugnisse festzulegen. Diese Richtlinien bedürfen der Zustimmung der Bundesministerin für Landwirtschaft, Regionen und Tourismus. Die Zustimmung gilt als erteilt, sofern innerhalb einer Frist von einem Monat
+- 1. im Falle von Richtlinien, die ein Notifikationsverfahren gemäß der Richtlinie (EU) 2015/1535 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft bei der Europäischen Kommission, ABl. Nr. L 241 vom 17.9.2015, S 1, erfordern, nach Abschluss des Notifikationsverfahrens bei der Europäischen Kommission und
+- 2. in den übrigen Fällen ab Einlangen der Richtlinien
+kein schriftlicher Widerspruch durch die Bundesministerin für Landwirtschaft, Regionen und Tourismus erfolgt.
 
 ## § 21b
 <!-- {"label":"§ 21b","id":"NOR40153608","since":"2014-01-01","amended_by":"BGBl. I Nr. 177/2013"} -->
@@ -344,7 +347,7 @@ ______________
 (3) Wenn der Beitragsschuldner der AMA glaubhaft macht, daß in den Fällen des Abs. 1 Z 1 bis 3 im Jahresdurchschnitt der gemäß Abs. 2 zu entrichtende Beitrag geringer als 363 € ist, kann die AMA eine Entrichtung für jeweils drei Kalendermonate genehmigen oder verfügen. Die abweichende Entrichtungsform ist zu widerrufen, wenn die Beitragsschuld in drei aufeinanderfolgenden Monaten jeweils mehr als 363 € beträgt oder wenn die Einbringlichkeit gefährdet erscheint.
 
 ## § 21g
-<!-- {"label":"§ 21g","id":"NOR40153598","since":"2013-08-01","amended_by":"BGBl. I Nr. 177/2013"} -->
+<!-- {"label":"§ 21g","id":"NOR40244448","since":"2022-06-11","amended_by":"BGBl. I Nr. 77/2022"} -->
 
 **Beitragserklärung**
 § 21g. (1) Der Beitragsschuldner hat bis zu dem sich aus § 21f Abs. 2 oder 3 ergebenden Termin unter Verwendung eines hierfür von der AMA aufgelegten Vordrucks eine Beitragserklärung einzureichen, in der er in den Fällen
@@ -356,7 +359,7 @@ zu entrichtenden Beitrag selbst zu berechnen hat.
 (1a) Als Einreichung der Beitragserklärung im Sinne des Abs. 1 gelten im Falle
 - 1. des § 21f Abs. 1 Z 6 lit. a die Ernte- und Erzeugungsmeldung sowie
 - 2. des § 21f Abs. 1 Z 6 lit. b die Bestandsmeldung sowie die Begleitpapiere,
-die der AMA vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft in Form eines Online-Zugangs zur Weindatenbank zugänglich zu machen sind.
+die der AMA von der Bundesministerin für Landwirtschaft, Regionen und Tourismus in Form eines Online-Zugangs zur Weindatenbank zugänglich zu machen sind.
 (2) Wird der Beitrag vom Beitragsschuldner nicht, nicht rechtzeitig oder nicht in der richtigen Höhe entrichtet, so hat die AMA den Beitrag mit Bescheid vorzuschreiben.
 (3) Stellt die AMA fest, dass der Beitrag nicht oder nicht in der richtigen Höhe entrichtet wurde, kann sie eine Erhöhung bis zum Zweifachen des Beitrags vorschreiben. Bei der Festsetzung dieser Erhöhung ist zu berücksichtigen, inwieweit dem Beitragsschuldner bei Beachtung der Bestimmungen dieses Bundesgesetzes das Erkennen der Beitragsschuld zugemutet werden konnte und die Nichtentrichtung oder nicht richtige Entrichtung erstmalig oder wiederholt erfolgt ist. Bei verspäteter Entrichtung kann die AMA, soweit es im Einzelfall keine unbillige Härte bedeutet, Säumniszuschläge vorschreiben.
 
@@ -379,12 +382,12 @@ die der AMA vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasser
 (2) Die der AMA im Zusammenhang mit der Beitragserhebung bekanntgewordenen Daten dürfen ohne ausdrückliche schriftliche Zustimmung des Beitragsschuldners nur zur Wahrnehmung der auf Grund dieses Abschnitts durchzuführenden Aufgaben herangezogen werden.
 
 ## § 21i
-<!-- {"label":"§ 21i","id":"NOR40153600","since":"2014-01-01","amended_by":"BGBl. I Nr. 177/2013"} -->
+<!-- {"label":"§ 21i","id":"NOR40244449","since":"2022-06-11","amended_by":"BGBl. I Nr. 77/2022"} -->
 
 **Beitragserhebung**
 § 21i. (1) Die Erhebung des Beitrags obliegt der AMA.
 (2) Gegen Bescheide der AMA auf Grund dieses Abschnittes ist eine Beschwerde an das Bundesverwaltungsgericht zulässig.
-(3) Die AMA hat bei der Vollziehung dieses Abschnittes die BAO in der jeweils geltenden Fassung anzuwenden.
+(3) Die AMA gilt bei der Vollziehung dieses Abschnittes als Abgabenbehörde des Bundes und hat die BAO anzuwenden.
 (4) Die AMA ist berechtigt, im Interesse der Raschheit, Zweckmäßigkeit und Wirtschaftlichkeit fällige Beiträge unter Anwendung des § 1438 ABGB aufzurechnen gegen von der AMA auszubezahlende Förderungen, die dem Beitragsschuldner gewährt werden, soweit nicht nach anderen Vorschriften eine Aufrechnung ausgeschlossen wird.
 
 ## § 21j
@@ -396,7 +399,7 @@ die der AMA vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasser
 (3) Die restlichen Einnahmen aus dem Beitragsaufkommen bei Wein sind der Österreich Wein Marketing GmbH als Finanzierungsanteil des Bundes zur Durchführung von Marketingmaßnahmen im Weinbereich zur Verfügung zu stellen. Soweit diese Einnahmen bei der Österreich Wein Marketing GmbH nicht zur Durchführung von Marketingmaßnahmen im Weinbereich verwendet werden oder werden können, gilt Abs. 2.
 
 ## § 21k
-<!-- {"label":"§ 21k","id":"NOR40153602","since":"2013-08-01","amended_by":"BGBl. I Nr. 177/2013"} -->
+<!-- {"label":"§ 21k","id":"NOR40244450","since":"2022-06-11","amended_by":"BGBl. I Nr. 77/2022"} -->
 
 **Auskunftspflicht und Überprüfung**
 § 21k. (1) Die AMA wird ermächtigt, zur Überprüfung der Einhaltung der Bestimmungen dieses Abschnitts durch ihre Organe oder die von ihr beauftragten Sachverständigen im gesamten Bundesgebiet die in Betracht kommenden Wirtschaftsräume, Betriebsflächen, Transportmittel und Aufzeichnungen zu überprüfen sowie von den Beitragsschuldnern Berichte und Nachweise zu fordern. Insbesondere
@@ -404,8 +407,8 @@ die der AMA vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasser
 - 2. ist Auskunft über einschlägige Betriebsvorgänge zu geben,
 - 3. sind auf Verlangen vorhandene einschlägige Aufzeichnungen und Unterlagen, aus denen sich insbesondere die Menge der in § 21c genannten Erzeugnisse, die Anzahl der Schlachtungen, die Anzahl der Legehennen, das Ausmaß und die Art der Nutzung der der Gemüse-, Obst- und Kartoffelerzeugung dienenden Flächen, die Anzahl der Flächeneinheiten und die Art der Bebauung dieser Flächeneinheiten mit bestimmten Gartenbauerzeugnissen und das Ausmaß der Flächen ergibt, vorzulegen und ist in diese Einsicht zu gewähren und
 - 4. sind auf Verlangen vorhandene einschlägige Betriebseinrichtungen kostenlos zur Verfügung zu stellen, um eine Überprüfung abwickeln zu können.
-(2) In den Fällen des § 21c Abs. 1 Z 8 und 9 wird – unbeschadet der Kontrolle durch Organe der AMA oder von ihr beauftragte Sachverständige – auch der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft (Bundeskellereiinspektion) ermächtigt, Kontrollen gemäß Abs. 1 durchzuführen.
-(3) Stellt die AMA bei der Wahrnehmung der auf Grund dieses Abschnittes durchzuführenden Aufgaben fest, dass Informationen oder Unterlagen nach § 21g Abs. 1a unvollständig oder unrichtig sind, sind der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft sowie die Bundeskellereiinspektion von den festgestellten Abweichungen unverzüglich zu verständigen.
+(2) In den Fällen des § 21c Abs. 1 Z 8 und 9 wird – unbeschadet der Kontrolle durch Organe der AMA oder von ihr beauftragte Sachverständige – auch der Bundesministerin für Landwirtschaft, Regionen und Tourismus (Bundeskellereiinspektion) ermächtigt, Kontrollen gemäß Abs. 1 durchzuführen.
+(3) Stellt die AMA bei der Wahrnehmung der auf Grund dieses Abschnittes durchzuführenden Aufgaben fest, dass Informationen oder Unterlagen nach § 21g Abs. 1a unvollständig oder unrichtig sind, sind die Bundesministerin für Landwirtschaft, Regionen und Tourismus sowie die Bundeskellereiinspektion von den festgestellten Abweichungen unverzüglich zu verständigen.
 
 ## § 21l
 <!-- {"label":"§ 21l","id":"NOR40089464","since":"2007-07-01","amended_by":"BGBl. I Nr. 55/2007"} -->
@@ -440,7 +443,7 @@ Dies gilt auch für Sonderzahlungen.
 (9) Bezugsberechtigte von Ruhe- und Versorgungsgenüssen aus direkten Leistungszusagen von Tochtergesellschaften der AMA, die der Kontrolle des Rechnungshofs unterliegen, haben, soweit ihre Ruhe- und Versorgungsgenüsse die Höhe der monatlichen Höchstbeitragsgrundlage gemäß §§ 108 Abs. 1 und 3 ASVG, überschreiten, für jene Anteile, welchen den aus dem ASVG stammenden Teil übersteigen, einen Pensionssicherungsbeitrag an jene Tochtergesellschaft zu leisten, von der sie diese Bezüge beziehen. Dieser Pensionssicherungsbeitrag ist von der auszahlenden Tochtergesellschaft einzubehalten, seine Höhe bestimmt sich nach Abs. 8.
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"NOR40023004","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"§ 22a","id":"NOR40244451","since":"2022-06-11","amended_by":"BGBl. I Nr. 77/2022"} -->
 
 **Amt der AMA**
 § 22a. (1) Die Besorgung der von der AMA gemäß § 96 Abs. 1 Marktordnungsgesetz 1985 oder gemäß § 3 Abs. 2 Z 3 zu vollziehenden Aufgaben kann durch Bundesbeamte und Vertragsbedienstete des Bundes erfolgen, wenn
@@ -448,7 +451,7 @@ Dies gilt auch für Sonderzahlungen.
 - 2. die Aufgaben gemäß § 96 Abs. 1 Marktordnungsgesetz 1985 der AMA zur Vollziehung übertragen worden sind und
 - 3. die Aufgaben mit der im geltenden Personalplan der AMA vorgesehenen Anzahl an Angestellten nicht oder nicht in ausreichendem Umfang durchgeführt werden können oder
 - 4. die Aufgaben auf Grund einer verfahrensökonomisch zweckmäßigen Konzentration der Abwicklung von der AMA durchgeführt werden.
-(2) Die Dienststelle der bei der AMA tätigen Bundesbeamten oder Vertragsbediensteten des Bundes ist das Amt der AMA, das dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft untersteht.
+(2) Die Dienststelle der bei der AMA tätigen Bundesbeamten oder Vertragsbediensteten des Bundes ist das Amt der AMA, das der Bundesministerin für Landwirtschaft, Regionen und Tourismus untersteht.
 (3) Der Vorstandsvorsitzende, in seinem Verhinderungsfall der nach der Geschäftsordnung zuständige Stellvertreter, übt gegenüber den Bediensteten des Amts der AMA die Obliegenheiten eines Leiters einer Dienststelle aus.
 
 ## § 23
@@ -458,10 +461,10 @@ Dies gilt auch für Sonderzahlungen.
 § 23. Der Vorstand kann nach Zustimmung des Verwaltungsrats Sachverständige mit der Durchführung von Erhebungen oder Kontrollen beauftragen, soweit diese Aufgaben nicht oder nur mit unverhältnismäßigem Aufwand von Bediensteten der AMA erfüllt werden können.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40023005","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"§ 24","id":"NOR40244452","since":"2022-06-11","amended_by":"BGBl. I Nr. 77/2022"} -->
 
 **Geschäftsordnung und innere Organisation**
-§ 24. (1) Die Geschäftsordnung bestimmt die Aufgaben und Befugnisse der Organe. Die Geschäftsordnung bedarf der Genehmigung durch den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft.
+§ 24. (1) Die Geschäftsordnung bestimmt die Aufgaben und Befugnisse der Organe. Die Geschäftsordnung bedarf der Genehmigung durch die Bundesministerin für Landwirtschaft, Regionen und Tourismus.
 (2) Vorstandsangelegenheiten grundsätzlicher Bedeutung sowie allgemeine Vorstandsangelegenheiten, die sämtliche Geschäftsbereiche betreffen (insbesondere Personalwesen, Beschaffungswesen), sind dem Vorstandsvorsitzenden vorbehalten. Die Aufgaben der einzelnen Mitglieder des Vorstands sind in der Geschäftsordnung festzulegen.
 (3) Der Vorstand hat ein Büro einzurichten, das in Geschäftsbereiche, Abteilungen und allenfalls Referate gegliedert ist. Das Büro hat unter der Leitung des jeweiligen Vorstandsmitglieds die zur Erfüllung der gesetzlichen Aufgaben notwendigen fachlichen und administrativen Arbeiten zu leisten. Insbesondere obliegt dem Büro
 - 1. die Vorbereitung und Durchführung von Beschlüssen der Organe einschließlich der Erarbeitung von Entscheidungsgrundlagen,
@@ -473,33 +476,34 @@ Dies gilt auch für Sonderzahlungen.
 (7) Zusätzlich zu der gemäß Abs. 5 möglichen Übertragung von Angelegenheiten auf einzelne Abteilungen und Referate können innerhalb eines Geschäftsbereichs Angelegenheiten der Vollziehung von Maßnahmen zur selbständigen Behandlung auf einzelne Bedienstete durch das für den jeweiligen Geschäftsbereich zuständige Vorstandsmitglied übertragen werden, soweit dies für eine rasche und zweckmäßige Geschäftsbehandlung erforderlich ist und die sachliche und rechtliche Ordnungsgemäßheit der Geschäftsbehandlung gewährleistet ist. Die Abs. 5 und 6 sind anzuwenden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40089466","since":"2007-07-01","amended_by":"BGBl. I Nr. 55/2007"} -->
+<!-- {"label":"§ 25","id":"NOR40244453","since":"2022-06-11","amended_by":"BGBl. I Nr. 77/2022"} -->
 
 **Aufsicht**
-§ 25. (1) Zur Ausübung des Aufsichtsrechts ist der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu den Sitzungen des Verwaltungsrates einzuladen. Er kann sich durch Bedienstete seines Bundesministeriums vertreten lassen.
-(2) Die mit der Ausübung des Aufsichtsrechts betrauten Bediensteten sind vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu bestellen und abzuberufen. Sie nehmen an den Sitzungen der in Abs. 1 genannten Organe mit beratender Stimme teil.
-(3) Dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft sind die Protokolle über die Sitzungen der in Abs. 1 genannten Organe vorzulegen.
-(4) Zur Ausübung des Aufsichtsrechts ist dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft von den in § 4 Abs. 1 genannten Organen jede verlangte Auskunft, die zur Ausübung der Aufgaben erforderlich ist, zu erteilen. Ferner sind von der AMA die erforderlichen Unterlagen auf Verlangen vorzulegen.
+§ 25. (1) Zur Ausübung des Aufsichtsrechts ist die Bundesministerin für Landwirtschaft, Regionen und Tourismus zu den Sitzungen des Verwaltungsrates einzuladen. Sie kann sich durch Bedienstete ihres Bundesministeriums vertreten lassen.
+(2) Die mit der Ausübung des Aufsichtsrechts betrauten Bediensteten sind von der Bundesministerin für Landwirtschaft, Regionen und Tourismus zu bestellen und abzuberufen. Sie nehmen an den Sitzungen der in Abs. 1 genannten Organe mit beratender Stimme teil.
+(3) Der Bundesministerin für Landwirtschaft, Regionen und Tourismus sind die Protokolle über die Sitzungen der in Abs. 1 genannten Organe vorzulegen.
+(4) Zur Ausübung des Aufsichtsrechts ist der Bundesministerin für Landwirtschaft, Regionen und Tourismus von den in § 4 Abs. 1 genannten Organen jede verlangte Auskunft, die zur Ausübung der Aufgaben erforderlich ist, zu erteilen. Ferner sind von der AMA die erforderlichen Unterlagen auf Verlangen vorzulegen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40023007","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"§ 26","id":"NOR40244454","since":"2022-06-11","amended_by":"BGBl. I Nr. 77/2022"} -->
 
 **Einspruch**
-§ 26. (1) Gegen Beschlüsse, die den bestehenden Gesetzen und Verordnungen zuwiderlaufen, hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft Einspruch zu erheben.
+§ 26. (1) Gegen Beschlüsse, die den bestehenden Gesetzen und Verordnungen zuwiderlaufen, hat die Bundesministerin für Landwirtschaft, Regionen und Tourismus Einspruch zu erheben.
 (2) Wurde ein Einspruch erhoben, so darf der entsprechende Beschluß nicht durchgeführt werden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40023008","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"§ 27","id":"NOR40244455","since":"2022-06-11","amended_by":"BGBl. I Nr. 77/2022"} -->
 
 **Weisung**
-§ 27. Soweit dies zur gesetzesgemäßen Erfüllung der Aufgaben der AMA erforderlich ist, hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft der AMA Weisungen zu erteilen.
+§ 27. Soweit dies zur gesetzesgemäßen Erfüllung der Aufgaben der AMA erforderlich ist, hat die Bundesministerin für Landwirtschaft, Regionen und Tourismus der AMA Weisungen zu erteilen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40023009","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"§ 28","id":"NOR40244456","since":"2022-06-11","amended_by":"BGBl. I Nr. 77/2022"} -->
 
 **Förderungsverwaltung durch die AMA**
-§ 28. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft ist ermächtigt, die AMA unter Bedachtnahme auf ihren Wirkungsbereich mit der Abwicklung von Förderungsmaßnahmen und absatzfördernden Maßnahmen zu beauftragen.
-(2) Diese Maßnahmen sind von der AMA auf der Grundlage der näheren Bestimmungen über deren Abwicklung, die der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft nach Maßgabe der haushaltsrechtlichen Vorschriften zu erlassen hat, durchzuführen.
+§ 28. (1) Die Bundesministerin für Landwirtschaft, Regionen und Tourismus ist ermächtigt, die AMA unter Bedachtnahme auf ihren Wirkungsbereich mit der Abwicklung von Förderungsmaßnahmen und absatzfördernden Maßnahmen zu beauftragen.
+(1a) Abweichend von § 9 Abs. 1 des Bundeshaushaltsgesetzes 2013, BGBl I Nr. 139/2009, kann sich die Bundesministerin für Landwirtschaft, Regionen und Tourismus auch bei der Auszahlung land- und forstwirtschaftlicher Förderungen der AMA bedienen.
+(2) Diese Maßnahmen sind von der AMA auf der Grundlage der näheren Bestimmungen über deren Abwicklung, die die Bundesministerin für Landwirtschaft, Regionen und Tourismus nach Maßgabe der haushaltsrechtlichen Vorschriften zu erlassen hat, durchzuführen.
 (3) Zinsen, die bei der Abwicklung von Maßnahmen gemäß Abs. 1 bei der AMA anfallen, sind von dieser monatlich in dem auf den Anfall der Zinsen folgenden Monat an den Bund abzuführen.
 
 ## § 28a
@@ -509,20 +513,20 @@ Dies gilt auch für Sonderzahlungen.
 § 28a. Die AMA kann, soweit von den Ländern für gemeinschaftlich finanzierte Maßnahmen Geldmittel bereitzustellen sind, auf Ersuchen der Länder bei gemeinschaftlich finanzierten Förderungsmaßnahmen die Auszahlung von Landesmitteln gemeinsam mit den Bundesmitteln abwickeln.
 
 ## § 28b
-<!-- {"label":"§ 28b","id":"NOR40023010","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"§ 28b","id":"NOR40244457","since":"2022-06-11","amended_by":"BGBl. I Nr. 77/2022"} -->
 
 **Übernahme von Aufträgen**
-§ 28b. Die AMA ist berechtigt, bei Abdeckung der auftretenden Kosten Dienstleistungen im Auftrag Dritter zu übernehmen, soweit diese Dienstleistungen im engen Zusammenhang mit anderen von der AMA zu vollziehenden Aufgaben stehen. Die nähere Ausgestaltung dieses Dienstleistungsverhältnisses, insbesondere auch die Frage der Kostenabgeltung, ist zwischen AMA und Auftraggeber durch vertragliche Vereinbarung, die der Zustimmung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und des Bundesministers für Finanzen bedarf, zu regeln.
+§ 28b. Die AMA ist berechtigt, bei Abdeckung der auftretenden Kosten Dienstleistungen im Auftrag Dritter zu übernehmen, soweit diese Dienstleistungen im engen Zusammenhang mit anderen von der AMA zu vollziehenden Aufgaben stehen. Die nähere Ausgestaltung dieses Dienstleistungsverhältnisses, insbesondere auch die Frage der Kostenabgeltung, ist zwischen AMA und Auftraggeber durch vertragliche Vereinbarung, die der Zustimmung der Bundesministerin für Landwirtschaft, Regionen und Tourismus und des Bundesministers für Finanzen bedarf, zu regeln.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40153603","since":"2014-01-01","amended_by":"BGBl. I Nr. 177/2013"} -->
+<!-- {"label":"§ 29","id":"NOR40244458","since":"2022-06-11","amended_by":"BGBl. I Nr. 77/2022"} -->
 
 **Verwaltungsvorschriften**
 § 29. (1) Die AMA hat bei der Durchführung von Verwaltungsverfahren das Allgemeine Verwaltungsverfahrensgesetz anzuwenden, soweit nicht ausdrücklich anderes angeordnet ist.
 (1a) Ausfertigungen der AMA, die mittels automationsunterstützter Datenverarbeitung erstellt werden, bedürfen weder einer Unterschrift noch einer Beglaubigung und gelten, wenn sie weder eine Unterschrift noch eine Beglaubigung aufweisen, als durch den Zeichnungsberechtigten des auf der Ausfertigung bezeichneten Organs der AMA genehmigt.
 (2) Das Recht, Beiträge und Zuschüsse festzusetzen oder zu beanspruchen oder zu Unrecht geleistete Beiträge und Zuschüsse zurückzufordern, unterliegt der Verjährung. Die Verjährungsfrist beträgt fünf Jahre, bei Vorliegen einer gerichtlich strafbaren Handlung zehn Jahre. Die Verjährungsfrist beginnt mit Ablauf des Kalenderjahres, für das die Leistungspflicht oder der Leistungsanspruch entstanden ist oder für das zu Unrecht Leistungen erbracht wurden. Hinsichtlich der Unterbrechung der Verjährung ist § 209 Abs. 1 und § 238 BAO anzuwenden.
 (3) Soweit aufgrund des Marktordnungsgesetzes 2007 Beschwerden zulässig sind, kann gegen Bescheide des zuständigen Organs der AMA Beschwerde an das Bundesverwaltungsgericht erhoben werden.
-(4) Soweit bei der Durchführung von Verwaltungsverfahren die Vorschriften der Bundesabgabenordnung anzuwenden sind, kann der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft unter sinngemäßer Heranziehung der §§ 86a, 90a und 97 Abs. 3 BAO durch Verordnung festlegen, dass und unter welchen Voraussetzungen Anbringen im Wege automationsunterstützter Datenübertragung eingereicht werden können.
+(4) Soweit bei der Durchführung von Verwaltungsverfahren die Vorschriften der Bundesabgabenordnung anzuwenden sind, kann die Bundesministerin für Landwirtschaft, Regionen und Tourismus unter sinngemäßer Heranziehung der §§ 86a, 90a und 97 Abs. 3 BAO durch Verordnung festlegen, dass und unter welchen Voraussetzungen Anbringen im Wege automationsunterstützter Datenübertragung eingereicht werden können.
 (5) Für die Durchführung von Kontrollen vor Ort haben sich die Kontrollorgane der AMA mit einem von der AMA ausgestellten Ausweis zu legitimieren und den Gegenstand der Prüfung darzulegen.
 
 ## § 30
@@ -551,14 +555,14 @@ Dies gilt auch für Sonderzahlungen.
 § 31b. Die AMA gilt als Dienststelle des Bundes im Sinne des § 6 Abs. 2 Z 2 GUG.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40023013","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"§ 32","id":"NOR40244459","since":"2022-06-11","amended_by":"BGBl. I Nr. 77/2022"} -->
 
 **Verlautbarungen**
-§ 32. (1) Die AMA hat Verordnungen in den von ihr herauszugebenden Verlautbarungsblättern kundzumachen. Die AMA hat für die Abgabe der Verlautbarungsblätter den Ersatz der Versandkosten sowie einen kostendeckenden Druckkostenbetrag zu verlangen. Formblätter und sonstige Bekanntmachungen können durch die AMA im Verlautbarungsblatt kundgemacht oder in elektronischer Form zur Abrufbarkeit über Internet bereitgestellt werden.
+§ 32. (1) Die AMA hat Verordnungen in Verlautbarungsblättern kundzumachen. Diese sind im Internet unter der Angabe www.ama.at zur Abfrage bereit zu halten. Die im Bundesgesetzblattgesetz, BGBl. I Nr. 100/2003, enthaltenen Vorgaben zur Sicherung der Authentizität und Integrität sowie Zugang gelten sinngemäß.
 (2) Verordnungen gemäß Abs. 1 treten am Tag nach ihrer Kundmachung in Wirksamkeit, sofern nicht darin ein anderer Wirksamkeitsbeginn festgesetzt ist.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40023014","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"§ 33","id":"NOR40244460","since":"2022-06-11","amended_by":"BGBl. I Nr. 77/2022"} -->
 
 **Aufbewahrungspflicht**
 § 33. (1) Die AMA hat Unterlagen und Aufzeichnungen von allgemeiner oder grundsätzlicher Bedeutung dauernd aufzubewahren. Sonstige Unterlagen und Aufzeichnungen sind mindestens sieben Jahre aufzubewahren; diese Frist beginnt mit Ablauf des Kalenderjahres, in welchem
@@ -566,6 +570,7 @@ Dies gilt auch für Sonderzahlungen.
 - 2. in den übrigen Fällen die AMA letztmalig in der betreffenden Angelegenheit tätig gewesen ist.
 (2) Die AMA ist verpflichtet, alle Unterlagen und Aufzeichnungen, die ihr vom Milchwirtschaftsfonds, vom Getreidewirtschaftsfonds, vom Mühlenfonds, von der Vieh- und Fleischkommission beim Bundesministerium für Land- und Forstwirtschaft oder von den Bundesministern für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und für wirtschaftliche Angelegenheiten übermittelt wurden, nach den gleichen Grundsätzen wie ihre eigenen Unterlagen aufzubewahren.
 (3) Die AMA kann die in Abs. 1 bezeichneten Unterlagen auch in Form von Datenträgern aufbewahren. Dabei ist sicherzustellen, daß die Daten bei Bedarf abrufbar sind und schriftliche Ausdrucke hergestellt werden können.
+(4) Die Abs. 1 bis 3 gelten sinngemäß für gemäß § 39a errichtete Gesellschaften.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR12089253","since":"1997-12-05","amended_by":"BGBl. I Nr. 133/1997"} -->
@@ -633,27 +638,25 @@ zu bedecken.
 § 39a. Die AMA kann für die Durchführung der ihr gemäß § 3 Abs. 1 zugewiesenen Aufgaben Kapitalgesellschaften in Form von Gesellschaften mit beschränkter Haftung errichten.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40153605","since":"2013-08-07","amended_by":"BGBl. I Nr. 177/2013"} -->
+<!-- {"label":"§ 40","id":"NOR40244461","since":"2022-06-11","amended_by":"BGBl. I Nr. 77/2022"} -->
 
-**Datenverkehr**
-§ 40. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann der AMA konventionell oder automationsunterstützt verarbeitete personenbezogene Daten betreffend den Außenhandel mit Waren sowie Daten betreffend absatzfördernde Maßnahmen für solche Waren übermitteln, soweit diese Daten zur Vollziehung der der AMA gesetzlich übertragenen Aufgaben eine wesentliche Voraussetzung bilden.
-(2) Die AMA hat über Aufforderung dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft konventionell oder automationsunterstützt verarbeitete personenbezogene Daten betreffend die Erzeugung, die Anlieferung, die Qualität, die Lagerung und die Vermarktung von Waren sowie den Außenhandel mit Waren zu übermitteln, soweit diese Daten der AMA auf Grund der ihr gesetzlich übertragenen Aufgaben zur Verfügung stehen.
-(3) Die AMA kann personenbezogene Daten gemäß den Abs. 1 und 2 auch Abnehmern im Sinne des Art. 5 lit. e der Verordnung (EG) Nr. 1788/2003 übermitteln, soweit dies zur Vollziehung der Aufgaben, die auf Grund dieses Bundesgesetzes oder auf Grund anderer Rechtsvorschriften diesen Abnehmern übertragen wurden, eine wesentliche Voraussetzung bildet.
-(4) Die AMA kann personenbezogene Daten, die im Rahmen der Vollziehung des Systems zur Kennzeichnung und Registrierung von Rindern ermittelt werden, den zur Vollziehung der Tierzuchtgesetze der Länder zuständigen Stellen bzw. deren Beauftragten übermitteln, soweit diese Daten auch eine wesentliche Voraussetzung zur Vollziehung der Tierzuchtgesetze bilden.
-(5) Daten, die von der AMA im Rahmen der Vollziehung von gemäß § 3 Abs. 2 Z 3 oder gemäß MOG 2007 übertragenen Aufgaben oder im Rahmen der Vollziehung des 2. Abschnitts ermittelt und verarbeitet werden, dürfen abweichend von § 21h Abs. 2 innerhalb der AMA zum Zwecke des wechselweisen Datenabgleichs übermittelt werden.
-(6) Die AMA kann Daten, die im Rahmen der Vollziehung von gemäß § 3 Abs. 2 Z 3 oder MOG 2007 übertragenen Aufgaben ermittelt und verarbeitet werden,
-- 1. den mit der Vollziehung des Tierseuchengesetzes, RGBl. Nr. 177/1909, in der jeweils geltenden Fassung betrauten Stellen und
-- 2. den mit der Vollziehung des Titels II der Verordnung (EG) Nr. 1760/2000 zur Einführung eines Systems zur Kennzeichnung und Registrierung von Rindern und über die Etikettierung von Rindfleisch und Rindfleischerzeugnissen, ABl. L Nr. 204 vom 11. August 2000, S 1, betrauten Stellen
+**Datenverarbeitung und Datenübermittlung**
+§ 40. (1) Die AMA kann personenbezogene Daten zu Rinderhaltern und Tierdaten, die im Rahmen der Vollziehung des Systems zur Kennzeichnung und Registrierung von Rindern ermittelt werden, den zur Vollziehung der Tierzuchtgesetze der Länder zuständigen Stellen bzw. deren Beauftragten übermitteln, soweit diese Daten auch eine wesentliche Voraussetzung zur Vollziehung der Tierzuchtgesetze bilden.
+(2) Daten, insbesondere Stammdaten und Daten aus dem Mehrfachantrag-Flächen, die von der AMA im Rahmen der Vollziehung von gemäß § 3 Abs. 2 Z 3 oder gemäß MOG 2021 übertragenen Aufgaben oder im Rahmen der Vollziehung des 2. Abschnitts ermittelt und verarbeitet werden, dürfen abweichend von § 21h Abs. 2 innerhalb der AMA zum Zwecke des wechselweisen Datenabgleichs übermittelt werden.
+(3) Die AMA kann Daten, die im Rahmen der Vollziehung von gemäß § 3 Abs. 2 Z 3 oder gemäß MOG 2021 übertragenen Aufgaben ermittelt und verarbeitet werden,
+- 1. den mit der Vollziehung des Tierseuchengesetzes, RGBl. Nr. 177/1909, betrauten Stellen und
+- 2. den mit der Vollziehung des Titels II der Verordnung (EG) Nr. 1760/2000 zur Einführung eines Systems zur Kennzeichnung und Registrierung von Rindern und über die Etikettierung von Rindfleisch und Rindfleischerzeugnissen, ABl. Nr. L 204 vom 11. August 2000 S. 1, betrauten Stellen
 übermitteln, soweit dies zur Erfüllung der diesen Stellen gesetzlich übertragenen Aufgaben erforderlich ist.
-(7) Der AMA sind personenbezogene Daten, die im Rahmen des Veterinärinformationssystems (VIS) gemäß § 3 Tierkennzeichnungs- und Registrierungsverordnung 2005, BGBl. II Nr. 210, erstellt wurden, zu übermitteln, soweit diese Daten eine wesentliche Voraussetzung für die Vollziehung der ihr übertragenen Aufgaben bilden.
-(8) Daten, die von der AMA im Rahmen der Vollziehung von ihr gemäß § 3 Abs. 2 Z 3 übertragenen Aufgaben ermittelt und verarbeitet werden, dürfen im Rahmen der Durchführung der Klassifizierungssysteme innerhalb der AMA und mit den von den zugelassenen Klassifizierungsdiensten erhobenen Daten zum Zwecke des wechselweisen Datenabgleichs übermittelt werden.
-(9) Der AMA sind personenbezogene Daten, die im Rahmen von Zulassungen und Registrierungen gemäß § 5 Abs. 1 Z 8 Vermarktungsnormengesetz, BGBl. I Nr. 68/2007, in der jeweils geltenden Fassung erfasst werden, zu übermitteln, soweit diese Daten im Zusammenhang mit der Erfüllung von gesetzlich übertragenen Aufgaben nach dem 2. Abschnitt erforderlich sind.
+(4) Daten, die von der AMA im Rahmen der Vollziehung von ihr gemäß § 3 Abs. 2 Z 3 übertragenen Aufgaben ermittelt und verarbeitet werden, dürfen im Rahmen der Durchführung der Klassifizierungssysteme innerhalb der AMA und mit den von den zugelassenen Klassifizierungsdiensten erhobenen Daten zum Zwecke des wechselweisen Datenabgleichs übermittelt werden.
+(5) Die AMA kann personenbezogene Daten an gemäß § 39a errichtete Gesellschaften übermitteln, sofern diese Daten für Zweck der Vertragserfüllung inkl. Vertragsanbahnung erforderlich sind. Weiters kann zwischen der AMA und den gemäß § 39a errichteten Gesellschaften diesbezüglich ein wechselseitiger Datenabgleich vorgenommen werden.
+(6) Der AMA sind vom Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz jeweils zu Jahresbeginn die im Veterinärinformationssystem registrierten personenbezogenen Daten der in Österreich gemeldeten Schweineschlachtungen des jeweiligen Vorjahres, getrennt nach Betrieben und unter Angabe der jeweiligen Betriebsnummern, für Zwecke der Vollziehung des § 9 Schlachtkörper-Klassifizierungs-Verordnung 2018, BGBl. II Nr. 23/2019, zu übermitteln.
+(7) Der AMA sind vom Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz jeweils zu Monatsbeginn die im Veterinärinformationssystem registrierten personenbezogenen Daten von Schlachtbetrieben nach § 8 Abs. 3 Z 2 lit. f des Tierseuchengesetzes, RGBl. Nr. 177/1909, der im Vormonat geschlachteten Schweine, Schafe und Ziegen, getrennt nach Stammdaten der Betriebe nach § 8 Abs. 3 Abs. 1 TSG, für Zwecke der Vollziehung des 2. Abschnitts, zu übermitteln.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12078615","since":"1992-07-01"} -->
+<!-- {"label":"§ 41","id":"NOR40244462","since":"2022-06-11","amended_by":"BGBl. I Nr. 77/2022"} -->
 
-**Sprachliche Gleichbehandlung**
-§ 41. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
+**Personenbezogene Bezeichnungen**
+§ 41. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für Personen jeden Geschlechts.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR12078616","since":"1992-07-01"} -->
@@ -670,7 +673,7 @@ zu bedecken.
 (3) Die AMA ist nach Maßgabe ihrer Zuständigkeit von den Verwaltungsbehörden und Gerichten über den Ausgang der bei ihnen auf Grund dieser Bestimmung anhängigen Strafverfahren zu verständigen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40240738","since":"2022-01-01","amended_by":"BGBl. I Nr. 248/2021"} -->
+<!-- {"label":"§ 43","id":"NOR40244463","since":"2022-06-11","amended_by":"BGBl. I Nr. 77/2022"} -->
 
 **Inkrafttreten**
 § 43. (1) Dieses Bundesgesetz tritt
@@ -695,7 +698,8 @@ zu bedecken.
 - 19. hinsichtlich der § 14 Abs. 5, § 21d Abs. 4 und 6, § 21j Abs. 3, § 31 Abs. 2, § 40 Abs. 9, § 42a Abs. 1 und § 43 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 177/2013 mit dem der Kundmachung folgenden Tag,
 - 20. hinsichtlich der § 21b Z 14 bis 17, § 21c Abs. 1 Z 8 und 9, § 21c Abs. 3, § 21d Abs. 1, § 21d Abs. 2 Z 18, § 21d Abs. 3 und 5, § 21e Abs. 1 Z 9, § 21f Abs. 1 Z 5 und 6, § 21f Abs. 2, § 21g Abs. 1 und 1a, § 21h Abs. 1 und § 21k Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 177/2013 mit 1. August 2013 und
 - 21. hinsichtlich der § 21b Z 8, § 21d Abs. 2 Z 7, 9 und 10, § 21f Abs. 1 Z 4, § 21i Abs. 2 und 3 und § 29 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 177/2013 mit 1. Jänner 2014 in Kraft,
-- 22. hinsichtlich § 22 Abs. 8 und 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 mit 1. Jänner 2015 in Kraft.
+- 22. hinsichtlich § 22 Abs. 8 und 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014 mit 1. Jänner 2015 in Kraft,
+- 23. hinsichtlich der § 3 Abs. 2 Z 3, § 5 Abs. 9, § 11 Abs. 3 und 4, § 13 Abs. 1, § 14 Abs. 1, § 18, § 19, § 19b, § 20 Abs. 4, § 21a, § 21g Abs. 1a, § 21i, § 21k Abs. 2 und 3, § 22a, § 24, § 25, § 26, § 27, § 28, § 28b, § 29, § 32, § 33 Abs. 4, § 40, § 41 und § 44 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2022 mit dem der Kundmachung folgenden Tag in Kraft.
 in Kraft.
 (1a) § 14 Abs. 2 und § 17 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Die für die Errichtung erforderlichen Maßnahmen können bereits ab der Verlautbarung dieses Bundesgesetzes getroffen werden. Die für die ordnungsgemäße Abwicklung der Aufgaben der AMA notwendigen Verordnungen können ab der Verlautbarung dieses Bundesgesetzes erlassen werden, sie treten jedoch mit Ausnahme der Geschäftsordnung frühestens mit 1. Juli 1993 in Kraft. Die Geschäftsordnung kann bereits ab 1. Oktober 1992 in Kraft treten.
@@ -704,11 +708,11 @@ in Kraft.
 (5) Verordnungen gemäß § 21d in der Fassung des Bundesgesetzes BGBl. I Nr. 177/2013 können bereits ab dem der Kundmachung dieses Bundesgesetzes folgenden Tag erlassen werden. Sie dürfen jedoch hinsichtlich Wein gemäß § 21d Abs. 2 Z 18 frühestens mit 1. August 2013 und hinsichtlich der in § 21d Abs. 2 Z 7, 9 und 10 genannten Produkte frühestens mit 1. Jänner 2014 in Kraft treten.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40023018","since":"2001-08-11","amended_by":"BGBl. I Nr. 108/2001"} -->
+<!-- {"label":"§ 44","id":"NOR40244464","since":"2022-06-11","amended_by":"BGBl. I Nr. 77/2022"} -->
 
 **Vollziehung**
 § 44. (1) (Verfassungsbestimmung) Mit der Vollziehung des § 1 ist die Bundesregierung betraut.
-(2) Soweit in den übrigen Bestimmungen dieses Bundesgesetzes nicht ausdrücklich anderes bestimmt ist, ist mit deren Vollziehung der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, in Angelegenheiten jedoch,
+(2) Soweit in den übrigen Bestimmungen dieses Bundesgesetzes nicht ausdrücklich anderes bestimmt ist, ist mit deren Vollziehung die Bundesministerin für Landwirtschaft, Regionen und Tourismus, in Angelegenheiten jedoch,
 - 1. die den Wirkungsbereich eines anderen Bundesministers betreffen, dieser Bundesminister,
 - 2. die den Wirkungsbereich der Bundesregierung betreffen, die Bundesregierung
 betraut.
