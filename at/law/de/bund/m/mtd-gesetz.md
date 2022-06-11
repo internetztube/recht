@@ -506,7 +506,7 @@ Kurse einzurichten. Diese Kurse haben je nach Ausbildungsinhalt unter der Leitun
 betraut.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40241377","since":"2022-01-01","amended_by":"BGBl. I Nr. 253/2021"} -->
+<!-- {"label":"§ 36","id":"NOR40244601","since":"2022-06-11"} -->
 
 **Inkrafttreten**
 § 36. (1) Dieses Bundesgesetz tritt mit 1. September 1992 in Kraft.
@@ -550,4 +550,4 @@ Ergänzungsausbildung und prüfung“ außer Kraft.
 (23) § 12 Abs. 4 und 5 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, tritt mit 1. Juli 2018 in Kraft.
 (24) Mit 1. Juli 2018 treten § 3 Abs. 1 Z 1 und § 12 Abs. 5 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 in Kraft.
 (25) § 3 Abs. 7 und § 4 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 gelten nur im Rahmen der Bekämpfung der Ausbreitung des Erregers SARS-CoV-2 (COVID-19); Berechtigungen auf Grund dieser Bestimmungen bestehen noch weiter, längstens bis zum Ablauf des 31. Dezember 2021.
-(26) § 4 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 gilt nur im Rahmen der Bekämpfung der Ausbreitung des Erregers SARS-CoV-2 (COVID-19) und tritt mit 1. Jänner 2022 in Kraft und mit Ablauf des 30. Juni 2022 außer Kraft.
+(26) § 4 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 gilt nur im Rahmen der Bekämpfung der Ausbreitung des Erregers SARS-CoV-2 (COVID-19) und tritt mit 1. Jänner 2022 in Kraft und mit Ablauf des 31. Dezember 2023 außer Kraft.
