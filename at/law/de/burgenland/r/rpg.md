@@ -13,7 +13,7 @@ language_status: "official"
 # Burgenländisches Raumplanungsgesetz 2019
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40023581","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
+<!-- {"label":"§ 1","id":"LBG40024712","since":"2022-06-11","amended_by":"LGBl. Nr. 42/2022"} -->
 
 **I. Abschnitt**
 **Überörtliche Raumplanung**
@@ -26,7 +26,8 @@ language_status: "official"
 - 3. Die natürlichen Lebensgrundlagen sind zu schützen und pfleglich zu nutzen, um sie für die Zukunft in ausreichender Güte und Menge zu erhalten. Insbesondere ist anzustreben:
   - a) der Schutz des Bodens, der Pflanzen- und der Tierwelt;
   - b) die Erhaltung der Reinheit der Luft und der Gewässer sowie des natürlichen Klimas;
-  - c) der Schutz und die Pflege erhaltenswerter Naturgegebenheiten und Kulturgüter sowie des Landschafts- und Ortsbildes.
+  - c) der Schutz und die Pflege erhaltenswerter Naturgegebenheiten und Kulturgüter sowie des Landschafts- und Ortsbildes;
+  - d) die Förderung der Nutzung von Energie aus erneuerbaren Quellen.
 - 4. Ziele, Aufgaben und Maßnahmen des Natur- und Landschaftsschutzes sind zu berücksichtigen.
 - 5. Die Bevölkerung ist vor Gefährdung durch Naturgewalten und Unglücksfälle außergewöhnlichen Umfanges sowie vor Umweltschäden, -gefährdungen und -belastungen durch richtige Standortwahl dauergenutzter Einrichtungen, insbesondere unter Berücksichtigung der Siedlungsstruktur, bestmöglich zu schützen.
 - 6. Die Versorgung der Bevölkerung in ihren Grundbedürfnissen ist in ausreichendem Umfang und angemessener Qualität sicherzustellen, insbesondere bezieht sich diese Vorsorge auf Wohnungen, Erwerbsmöglichkeiten, die Versorgung mit Gütern und Dienstleistungen, Kultur-, Sozial-, Bildungs-, Sport-, Informations-, Kommunikations- und Verkehrseinrichtungen.
@@ -149,11 +150,11 @@ Die Gemeinden und andere Planungsträger, insbesondere Elektrizitäts-, Verkehrs
 (2) Sofern in Angelegenheiten des Abs. 1 Z 2 die Änderung des Flächenwidmungsplanes vom Gemeinderat mit mindestens zwei Drittel der Stimmen beschlossen wurde und eine Erklärung im Sinne des § 42 Abs. 3 vorliegt, kann die Änderung des Flächenwidmungsplanes den Mitgliedern des Raumplanungsbeirates von der Vorsitzenden oder dem Vorsitzenden auch auf schriftlichem Weg zur Kenntnis gebracht werden. Binnen zwei Wochen ab Zustellung kann jedes Mitglied des Raumplanungsbeirates bei der Vorsitzenden oder dem Vorsitzenden die Behandlung des konkreten Verfahrens in einer Sitzung gemäß § 11 Abs. 1 verlangen. Wenn dies nicht verlangt wird, gilt die Änderung des Flächenwidmungsplanes vom Beirat als zur Genehmigung empfohlen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40021122","since":"2019-08-01"} -->
+<!-- {"label":"§ 13","id":"LBG40024713","since":"2022-06-11","amended_by":"LGBl. Nr. 42/2022"} -->
 
 **§ 13**
 **Entwicklungsprogramm**
-(1) Die Landesregierung hat durch Verordnung Entwicklungsprogramme aufzustellen.
+(1) Die Landesregierung hat im Rahmen der überörtlichen Raumplanung durch Verordnung Entwicklungsprogramme aufzustellen.
 (2) Ein Entwicklungsprogramm hat die den Gegebenheiten der Natur, den wirtschaftlichen, sozialen und kulturellen Erfordernissen entsprechenden Zielsetzungen der planmäßigen und vorausschauenden Gesamtgestaltung des Landesgebietes oder einzelner Landesteile (Regionales Entwicklungsprogramm) festzulegen und soll die zu ihrer Erreichung erforderlichen Maßnahmen aufzeigen. Es hat auch Grundsätze der örtlichen Raumplanung zu enthalten.
 (3) Soweit einzelne Ziele der überörtlichen Raumplanung vordringlich sind, können in Entwicklungsprogrammen nur jene besonderen Zielsetzungen und die zu ihrer Erreichung erforderlichen Maßnahmen festgelegt werden, die für die Entwicklung des Planungsgebietes im Sinne der Zielsetzungen der überörtlichen Raumplanung erforderlich sind, sofern dadurch die geordnete Gesamtentwicklung des Planungsgebietes nicht beeinträchtigt wird (Sektorales Entwicklungsprogramm).
 (4) Bei der Ausarbeitung eines Entwicklungsprogrammes sind insbesondere die in § 1 Abs. 2 festgelegten Grundsätze und Ziele zu berücksichtigen.
@@ -226,12 +227,12 @@ Zu Beginn der Konsultationen ist ein angemessener Zeitrahmen für deren Dauer zu
 (4) Die Abs. 1 bis 3 gelten für Mitgliedstaaten der Europäischen Union sowie Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum. Für andere Staaten gelten sie nur nach Maßgabe des Grundsatzes der Gegenseitigkeit. Besondere staatsvertragliche Regelungen bleiben unberührt.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG40021129","since":"2019-08-01"} -->
+<!-- {"label":"§ 20","id":"LBG40024714","since":"2022-06-11","amended_by":"LGBl. Nr. 42/2022"} -->
 
 **§ 20**
 **Entscheidung**
 (1) Bei der Erlassung des Landesraumordnungsplanes oder des Entwicklungsprogrammes sind insbesondere der Umweltbericht (§ 17), die abgegebenen Stellungnahmen (§ 18) und die Ergebnisse der grenzüberschreitenden Konsultationen (§ 19) zu berücksichtigen.
-(2) Landesraumordnungspläne oder Entwicklungsprogramme, die auf Grund voraussichtlich erheblicher Auswirkungen auf Europaschutzgebiete einer Umweltprüfung nach § 16 zu unterziehen sind, müssen auch auf ihre Verträglichkeit mit den für das Europaschutzgebiet geltenden Erhaltungszielen geprüft werden. Der Landesraumordnungsplan oder das Entwicklungsprogramm darf nur erlassen werden, wenn das Europaschutzgebiet im Hinblick auf die Erhaltungsziele nicht beeinträchtigt wird.
+(2) Landesraumordnungspläne oder Entwicklungsprogramme, die auf Grund voraussichtlich erheblicher Auswirkungen auf Europaschutzgebiete einer Umweltprüfung nach § 16 zu unterziehen sind, müssen auch auf ihre Verträglichkeit mit den für das Europaschutzgebiet geltenden Erhaltungszielen geprüft werden. Der Landesraumordnungsplan oder das Entwicklungsprogramm darf nur erlassen werden, wenn das Europaschutzgebiet im Hinblick auf die Erhaltungsziele nicht erheblich beeinträchtigt wird.
 (3) Abweichend von Abs. 2 können Landesraumordnungspläne oder Entwicklungsprogramme dann erlassen werden, wenn deren Durchführung aus zwingenden Gründen des überwiegenden öffentlichen Interesses, einschließlich solcher sozialer oder wirtschaftlicher Art, erforderlich ist und keine geeignete, die Erhaltungsziele des Europaschutzgebietes weniger beeinträchtigende Alternativlösung besteht. Kommt im Europaschutzgebiet ein prioritärer natürlicher Lebensraumtyp oder eine prioritäre Art vor und wird dieser Lebensraumtyp oder diese Art beeinträchtigt, so können bei der Gemeinwohlabwägung nur Erwägungen im Zusammenhang mit der Gesundheit des Menschen und der öffentlichen Sicherheit oder im Zusammenhang mit maßgeblichen günstigen Auswirkungen für die Umwelt berücksichtigt werden, andere zwingende Gründe des überwiegenden öffentlichen Interesses nur nach Stellungnahme der Kommission der Europäischen Union.
 (4) Werden Landesraumordnungspläne oder Entwicklungsprogramme in Anwendung des Abs. 3 erlassen, so ist gleichzeitig sicherzustellen, dass alle notwendigen Ausgleichsmaßnahmen ergriffen werden, um den Zusammenhang des europäischen Schutzgebietsnetzes („Natura 2000“) nicht zu beeinträchtigen. Die Kommission der Europäischen Union ist über die ergriffenen Ausgleichsmaßnahmen zu unterrichten.
 
@@ -247,6 +248,14 @@ Zu Beginn der Konsultationen ist ein angemessener Zeitrahmen für deren Dauer zu
 - 3. aus welchen Gründen der Landesraumordnungsplan oder das Entwicklungsprogramm nach Abwägung mit den geprüften vertretbaren Alternativen gewählt wurde und
 - 4. welche Maßnahmen zur Überwachung (§ 22) beschlossen wurden.
 Diese Erklärung ist in geeigneter Form öffentlich zugänglich zu machen.
+
+## § 21a
+<!-- {"label":"§ 21a","id":"LBG40024722","since":"2022-06-11","amended_by":"LGBl. Nr. 42/2022"} -->
+
+**§ 21a**
+**Nichtamtliche Sachverständige**
+(1) Die Landesregierung kann im Verfahren zur Erlassung von Verordnungen nach diesem Gesetz nichtamtliche Sachverständige für Planungsleistungen und zur Erstattung von Gutachten heranziehen.
+(2) Die Kosten der Tätigkeit von nichtamtlichen Sachverständigen nach Abs. 1 in Verfahren zur Ausweisung von Eignungszonen können den Interessenten mit Bescheid vorgeschrieben werden. Als Interessenten gelten Personen, die die Ausweisung einer Eignungszone aus wirtschaftlichen Interessen angeregt haben, sowie Personen, die nachweislich, etwa weil sie sich vertraglich Grundflächen für diesen Zweck gesichert haben, Bauvorhaben verfolgen, deren Umsetzung eine Eignungszone voraussetzt. Die Aufteilung der Kosten auf mehrere Interessenten hat primär entsprechend dem Ausmaß der Flächen, auf die sich ihr Interesse bezieht, oder, soweit eine solche Aufteilung ungeeignet erscheint, nach anderen nachvollziehbaren Kriterien (zB Leistung) zu erfolgen.
 
 ## § 22
 <!-- {"label":"§ 22","id":"LBG40021131","since":"2019-08-01"} -->
@@ -286,7 +295,7 @@ In den Vereinbarungen kann festgelegt werden, dass die übernommenen Verpflichtu
 (6) Maßnahmen zur Baulandmobilisierung gemäß Abs. 4 können nicht nur im Zeitpunkt der Widmung von Bauland, sondern auch zu einem späteren Zeitpunkt getroffen werden.
 
 ## § 24a
-<!-- {"label":"§ 24a","id":"LBG40025564","since":"2022-01-01","amended_by":"LGBl. Nr. 34/2023"} -->
+<!-- {"label":"§ 24a","id":"LBG40024715","since":"2022-06-11","amended_by":"LGBl. Nr. 42/2022"} -->
 
 **§ 24a**
 **Baulandmobilisierungsabgabe**
@@ -300,12 +309,14 @@ In den Vereinbarungen kann festgelegt werden, dass die übernommenen Verpflichtu
 - 6. wenn die Grundstückseigentümerin oder der Grundstückseigentümer mit der Gemeinde gemäß § 24 Abs. 6 nachträglich eine Vereinbarung zur Baulandmobilisierung abschließt,
 - 7. sofern die Grundstückseigentümerin oder der Grundstückseigentümer ein Ansuchen auf Umwidmung in eine geeignete Grünfläche stellt, wobei ein allfälliger Entschädigungsanspruch gemäß § 53 nicht entsteht,
 - 8. wenn bereits mit der Bebauung des Baulandgrundstücks begonnen und dies der Baubehörde angezeigt wurde,
-- 9. bei einem Grundstück bis zu einem Flächenausmaß von 2 300 m2 für Bauland gemäß § 33 Abs. 3 Z 1 bis 3, 6, 8 und 9 sowie bis zu einem Flächenausmaß von 10 000 m² für Bauland gemäß § 33 Abs. 3 Z 4, 5 und 7, das für eigene Kinder oder Enkelkinder, welche das 45. Lebensjahr noch nicht vollendet haben, vorgesehen ist, wobei pro Kind und Enkelkind jeweils nur ein Grundstück berücksichtigt werden darf.
+- 9. bei einem Baulandgrundstück bis zu einem Flächenausmaß von 2 300 m2 für Bauland gemäß § 33 Abs. 3 Z 1 bis 3, 6, 8 und 9 sowie bis zu einem Flächenausmaß von 10 000 m² für Bauland gemäß § 33 Abs. 3 Z 4, 5 und 7,
+  - a) dessen Eigentümerin oder Eigentümer das 45. Lebensjahr noch nicht vollendet hat, wobei pro Person nur ein Baulandgrundstück berücksichtigt werden kann,
+  - b) das für eigene Kinder oder Enkelkinder, welche das 45. Lebensjahr noch nicht vollendet haben, vorgesehen ist, wobei pro Kind und Enkelkind jeweils nur ein Baulandgrundstück berücksichtigt werden kann und kein Ausnahmegrund gemäß lit. a geltend gemacht worden sein darf.
 (3) Als unbebaut im Sinne der Baulandmobilisierungsabgabe gelten Grundstücke oder Baulandgrundstücke, die nicht widmungskonform genutzt werden oder nicht widmungskonform bebaut sind. Als bebaut gelten Grundstücke oder Baulandgrundstücke, die widmungskonform genutzt werden, widmungskonform bebaut sind oder bei denen bereits mit einer widmungskonformen Bebauung begonnen wurde (Bauvorhabensmeldung).
 (4) Abgabenschuldnerin oder Abgabenschuldner ist die Eigentümerin oder der Eigentümer der Baulandgrundstücke gemäß Abs. 2, im Fall eines Baurechts jedoch die oder der Baurechtsberechtigte. Steht eine Liegenschaft im Eigentum mehrerer Eigentümerinnen und Eigentümer, ist die Abgabe im Verhältnis des jeweiligen Anteils zu tragen. Von der Abgabe befreit sind Gemeinden im Fall von eigenen Baulandgrundstücken im Gemeindegebiet, das Land, der Bund sowie alle sonstigen Körperschaften öffentlichen Rechts und Unternehmen mit einer direkten oder indirekten Beteiligung des Landes, des Bundes oder einer Mehrheitsbeteiligung von Gemeinden.
 (5) Bemessungsgrundlagen sind:
 - 1. das Ausmaß, der im Eigentum der Abgabenschuldnerin oder des Abgabenschuldners stehenden und als Bauland gewidmeten, unbebauten Flächen im Sinne des Abs. 2,
-- 2. die Anzahl der vollen Monate im Kalenderjahr, in denen mit einer der Widmung entsprechenden Bebauung noch nicht begonnen worden ist und
+- 2. die Anzahl der vollen Monate im Kalenderjahr, in denen kein Ausnahmetatbestand gemäß Abs. 2 vorliegt und
 - 3. der Grundstückswert unter Anwendung des in der Verordnung gemäß § 24b Abs. 5 geregelten Quadratmeterpreises. Sollte der Durchschnittswert der von der Statistik Austria für die betreffende Gemeinde veröffentlichten Preise für Baulandgrundstücke der letzten fünf Jahre unter dem in einer Verordnung gemäß § 24b Abs. 5 geregelten Preis liegen, so ist ersterer anzuwenden.
 (6) Die Höhe der jährlich zu leistenden Abgabe ergibt sich aus einem Prozentsatz des Grundstückswertes. Der Prozentsatz für die Abgabe ist aus folgender Tabelle zu entnehmen:
 | Flächenausmaß | Prozentsatz zur Berechnung der Abgabenhöhe |
@@ -323,7 +334,7 @@ In den Vereinbarungen kann festgelegt werden, dass die übernommenen Verpflichtu
 - 4. die errechnete Höhe der Abgabenschuld.
 (9) Erfolgt im Fall des Abs. 2 Z 7 innerhalb von zwei Jahren ab Einlangen des Ansuchens auf Umwidmung in eine geeignete Grünfläche keine rechtswirksame Änderung des Flächenwidmungsplanes, hat die Behörde nachträglich die Abgabe in jener Höhe festzusetzen, in der sie ohne Anwendung der Ausnahme festzusetzen gewesen wäre. Dasselbe gilt, wenn eine Bauführung, die gemäß Abs. 2 Z 8 die Vorschreibung der Baulandmobilisierungsabgabe ausschließt, nicht innerhalb der Frist gemäß § 19 Z 2 des Burgenländischen Baugesetzes 1997 - Bgld. BauG, LGBl. Nr. 10/1998, abgeschlossen wird.
 (10) Die Abgabenbehörde ist berechtigt, die in Abs. 8 angeführten Daten zu verarbeiten und zu speichern, soweit dies zur Berechnung der Abgabenhöhe und zur Beurteilung des Vorliegens von Ausnahmen erforderlich ist.
-(11) Der Abgabenertrag ist für Zwecke der aktiven Bodenpolitik, zur Abfederung der erhöhten Energiekosten sowie zur Erhaltung, Erweiterung und Verbesserung von Infrastruktureinrichtungen zu verwenden.
+(11) Der Abgabenertrag ist für Zwecke der aktiven Bodenpolitik, zur Abfederung der erhöhten Energiekostensowie zur Erhaltung, Erweiterung und Verbesserung von Infrastruktureinrichtungen zu verwenden.
 (12) Grundstücke sind jene Teile einer Katastralgemeinde, die im Grundsteuerkataster oder im Grenzkataster mit einer eigenen Nummer bezeichnet sind. Baulandgrundstücke sind Grundstücke oder Teile davon (Widmungsflächen), die im Flächenwidmungsplan als Bauland ausgewiesen sind und folgende Kriterien aufweisen:
 - 1. Mindestbreite des Grundstücks und der Widmungsfläche von 9 m, es sei denn die offene Bebauungsweise gemäß § 5 Abs. 1 Bgld. BauG ist die einzig zulässige Bebauungsweise, so gilt eine Mindestbreite des Grundstücks und der Widmungsfläche von 15 m;
 - 2. Mindesttiefe des Grundstücks und der Widmungsfläche von 12 m;
@@ -551,11 +562,11 @@ zulässig, sofern diese keine das örtlich zumutbare Maß übersteigende Gefähr
 (2) Ferienwohnhäuser, Feriensiedlungen (Feriendörfer), Ferienzentren oder Baulichkeiten für baulich eingeschränkte Wohnnutzung in Form eines Hauptwohnsitzes gemäß § 33 Abs. 3 Z 7 lit. c dürfen nur errichtet werden, wenn die für die Errichtung vorgesehenen Flächen im Flächenwidmungsplan gemäß § 33 Abs. 3 Z 7 lit. a bis c ausgewiesen sind und ein rechtswirksamer Bebauungsplan (Teilbebauungsplan) besteht.
 
 ## § 36
-<!-- {"label":"§ 36","id":"LBG40021145","since":"2019-08-01"} -->
+<!-- {"label":"§ 36","id":"LBG40024716","since":"2022-06-11","amended_by":"LGBl. Nr. 42/2022"} -->
 
 **§ 36**
 **Widmung von Baugebieten für Erholungs- oder Tourismuseinrichtungen und baulich eingeschränkte Wohnnutzung**
-Als Baugebiete für Ferienwohnhäuser, Feriensiedlungen (Feriendörfer) und Ferienzentren sowie Baugebiete für baulich eingeschränkte Wohnnutzung in Form eines Hauptwohnsitzes im Sinne des § 33 Abs. 3 Z 7 lit. c dürfen - unbeschadet der sonstigen Bestimmungen dieses Gesetzes - nur solche Flächen gewidmet werden,
+Als Baugebiete für Ferienwohnhäuser, Feriensiedlungen (Feriendörfer) und Ferienzentren sowie Baugebiete für baulich eingeschränkte Wohnnutzung in Form eines Hauptwohnsitzes im Sinne des § 33 Abs. 3 Z 7 lit. c dürfen bei der erstmaligen Widmung von Bauland - unbeschadet der sonstigen Bestimmungen dieses Gesetzes - nur solche Flächen gewidmet werden,
 - 1. die an bebautes Ortsgebiet anschließen oder diesem in wirtschaftlicher, kultureller oder sozialer Hinsicht zugeordnet werden können,
 - 2. deren widmungsgemäße Verwendung erwarten lässt, dass bestehende Einrichtungen für die Wasser- und Energieversorgung, Abwasserbeseitigung, Abwasserreinigung und Verkehrserschließung besser ausgelastet werden oder deren Ausbau der Gemeinde selbst keine gegenüber dem bisherigen Erschließungsaufwand - abgestellt auf die Wertverhältnisse im Planungszeitpunkt - wesentlich höheren Kosten pro Wohneinheit verursacht und
 - 3. deren widmungsgemäße Verwendung keine übermäßige Belastung des Naturhaushaltes sowie keine grobe Störung des Landschafts- und Ortsbildes nach sich zieht.
@@ -735,11 +746,11 @@ Vorbehaltsflächen ausgewiesen werden.
 (10) Das Vereinfachte Verfahren nach den Abs. 1 bis 5 ist nicht bei Änderungen des Flächenwidmungsplanes anzuwenden, die dem Verfahren einer Umweltprüfung unterliegen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"LBG40023592","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
+<!-- {"label":"§ 45","id":"LBG40024717","since":"2022-06-11","amended_by":"LGBl. Nr. 42/2022"} -->
 
 **§ 45**
 **Wirkung des Flächenwidmungsplanes**
-(1) Der genehmigte Flächenwidmungsplan hat neben der Wirkung auf den Bebauungsplan (Teilbebauungsplan) auch die Folge, dass Baubewilligungen nach dem Bgld. BauG sowie Bewilligungen von sonstigen sich auf das Gemeindegebiet auswirkenden Maßnahmen auf Grund landesgesetzlicher Vorschriften nur zulässig sind, wenn sie dem Flächenwidmungsplan nicht widersprechen.
+(1) Der genehmigte Flächenwidmungsplan hat neben der Wirkung auf den Bebauungsplan (Teilbebauungsplan) auch die Folge, dass Baubewilligungen nach dem Bgld. BauG sowie Bewilligungen von sonstigen sich auf das Gemeindegebiet auswirkenden Maßnahmen auf Grund landesgesetzlicher Vorschriften nur zulässig sind, wenn sie der nach § 32 Abs. 2 zu verordnenden Widmung oder der nach § 32 Abs. 3 zu verordnenden Kenntlichmachung nicht widersprechen. Das Fehlen von Kenntlichmachungen gemäß § 32 Abs. 3 steht Bewilligungen nicht entgegen.
 (2) In Aufschließungsgebieten (§ 33 Abs. 2 §§ 33a und 40a) sind Bewilligungen nach Abs. 1 erst zulässig, wenn der Gemeinderat durch Verordnung feststellt, dass die Erschließung durch Straßen und Versorgungsleitungen gesichert ist.
 (3) In Vorbehaltsflächen (§ 41) dürfen nur Maßnahmen bewilligt werden, die dem Zweck des Vorbehaltes entsprechen.
 (4) Baumaßnahmen in Verkehrsflächen, Grünflächen gemäß § 40 Abs. 3 und sonstigen Grünflächen sind zulässig, wenn sie für die der Flächenwidmung entsprechende Nutzung notwendig sind. Weiters ist in Grünflächen und in Verkehrsflächen die Errichtung von flächenmäßig nicht ins Gewicht fallenden im Zusammenhang mit der Wasser- und Energieversorgung, der Abwasserentsorgung, dem Fernmelde- und Sendewesen oder dem Sicherheitswesen erforderlichen Anlagen sowie von zeitlich befristet errichteten Bauten zulässig. Ebenso sind Maßnahmen zur Erhaltung oder Verbesserung des Naturhaushaltes (zB Biotope) zulässig.
@@ -862,7 +873,7 @@ Vorbehaltsflächen ausgewiesen werden.
 (4) Für das Verfahren vor dem Landesverwaltungsgericht zur Ermittlung der Entschädigung, für deren Feststellung im Wege des Übereinkommens sowie für die Wahrnehmung der Ansprüche, welche dritten Personen auf die Befriedigung aus der Entschädigung auf Grund ihrer dinglichen Rechte zustehen, ist das Eisenbahn-Enteignungsentschädigungsgesetz - EisbEG, BGBl. Nr. 71/1954, in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2010, anzuwenden.
 
 ## § 53a
-<!-- {"label":"§ 53a","id":"LBG40023602","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
+<!-- {"label":"§ 53a","id":"LBG40024718","since":"2022-06-11","amended_by":"LGBl. Nr. 42/2022"} -->
 
 **§ 53a**
 **Photovoltaikanlagen**
@@ -870,7 +881,7 @@ Vorbehaltsflächen ausgewiesen werden.
 (2) Wenn die Errichtung einer Photovoltaikanlage gemäß Abs. 1 nicht möglich ist, ist bei Erfüllung aller sonstigen gesetzlichen Vorgaben die Errichtung einer Photovoltaikanlage auf einer geeigneten Freifläche zulässig, wenn folgende Voraussetzungen erfüllt sind:
 - 1. Die Photovoltaikanlage dient vorrangig der Deckung des Eigenbedarfs des zugehörigen Gebäudes.
 - 2. Die Photovoltaikanlage wird auf der Widmungsfläche des zugehörigen Gebäudes oder auf der dem Gebäude zuordenbaren Widmungsfläche „Grünfläche-Hausgärten“ errichtet, wobei die zulässigen Widmungsflächen für die zugehörigen Gebäude auf die Widmungskategorien gemäß § 33 Abs. 3 Z 1 bis 6 und 9 eingeschränkt sind.
-- 3. Die Modulfläche der Photovoltaikanlage beträgt höchstens 35 m². Auf Betriebs- und Industriegebietsflächen ist die Modulfläche auf 100 m² beschränkt.
+- 3. Die Modulfläche der Photovoltaikanlage beträgt höchstens 35 m². Auf Betriebs- und Industriegebietsflächen ist die Modulfläche auf 200 m² beschränkt.
 (3) Die Errichtung von Photovoltaikanlagen, welche die Flächenbegrenzungen des Abs. 2 Z 3 übersteigen, ist nur in Eignungszonen zulässig, die von der Landesregierung durch Verordnung festzulegen sind. Dabei ist auf aus raumplanungsfachlicher Sicht zu bestimmende Ausschluss- und Konfliktkriterien, meteorologische Gegebenheiten und die Möglichkeiten aktueller sowie künftiger Netzeinspeisung Bedacht zu nehmen. Wichtige energiewirtschaftliche Interessen können das Ziel der Vermeidung nachteiliger Beeinflussungen des Landschaftsbildes (§ 1 Abs. 2 Z 4) überwiegen. Vorliegende Konzepte für eine qualifizierte Nutzung der betroffenen Flächen sind besonders zu berücksichtigen. Eine qualifizierte Nutzung besteht für Anlagen, die
 - 1. von einer Bürgerenergiegemeinschaft oder einer Erneuerbare-Energie-Gemeinschaft betrieben werden,
 - 2. eine Beteiligung von Bürgerinnen und Bürgern an der Energieproduktion oder der Finanzierung einer Photovoltaikanlage vorsehen,
@@ -879,19 +890,20 @@ Vorbehaltsflächen ausgewiesen werden.
 - 5. die Netzeinspeisung mit Energiespeicherung kombinieren oder
 - 6. die Eigenversorgung von Betriebsstätten im Burgenland (Direktleitung) sicherstellen.
 Die Verordnung besteht aus dem Wortlaut und der planlichen Darstellung. Ist vor Erlassung einer Verordnung eine Strategische Umweltprüfung durchzuführen (§ 16 Abs. 1 bis 3), ist der Entwurf für die Dauer von vier Wochen zur Stellungnahme aufzulegen.
-(4) Die Eignungszone ist im Flächenwidmungsplan ersichtlich zu machen. In der Eignungszone ist die Ausweisung von Grünflächen nicht landwirtschaftlicher Nutzung gemäß § 40 Abs. 2 für Photovoltaikanlagen zulässig. Photovoltaikanlagen, welche die Flächenbegrenzungen des Abs. 2 Z 3 übersteigen, sind nur auf Flächen mit dieser Widmung zulässig.
-(5) Die Errichtung und der Betrieb von Photovoltaikanlagen, für die im Flächenwidmungsplan eine gesonderte Ausweisung im Sinne des Abs. 4 besteht, stellt ein vorrangiges öffentliches Interesse dar.
+(4) Die Eignungszone ist als Maßnahme der überörtlichen Raumplanung im Flächenwidmungsplan ersichtlich zu machen. Bewilligungen von Photovoltaikanlagen mit einer Flächeninanspruchnahme von über 10 ha auf Grund landesgesetzlicher Vorschriften sind nur zulässig, wenn sie der Verordnung nicht widersprechen. Photovoltaikanlagen, welche die Flächenbegrenzungen des Abs. 2 Z 3 übersteigen und weniger als 10 ha Fläche in Anspruch nehmen, sind überdies nur auf Flächen mit einer entsprechenden Widmung (Ausweisung von Grünflächen nicht landwirtschaftlicher Nutzung gemäß § 40 Abs. 2 für Photovoltaikanlagen) zulässig.
+(5) Die Errichtung und der Betrieb von Photovoltaikanlagen im Sinne des Abs. 4 stellt ein vorrangiges öffentliches Interesse dar.
 
 ## § 53b
-<!-- {"label":"§ 53b","id":"LBG40023603","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
+<!-- {"label":"§ 53b","id":"LBG40024719","since":"2022-06-11","amended_by":"LGBl. Nr. 42/2022"} -->
 
 **§ 53b**
 **Windkraft- und Photovoltaikabgabe**
-(1) Als Ausgleich für die durch Photovoltaikanlagen gemäß § 53a Abs. 3 und durch Windkraftanlagen bewirkte Belastung des Landschaftsbildes erhebt das Land Abgaben.
-(2) Die Photovoltaikabgabe und die Windkraftabgabe sind gemeinschaftliche Landesabgaben gemäß § 6 Abs. 1 Z 4 lit. a Finanz-Verfassungsgesetz 1948. Sie fallen zu 50% dem Land und zu 50% jener Gemeinde zu, in deren Gemeindegebiet die Anlage errichtet wurde. Das Land hat den Gemeinden die Ertragsanteile bis 15. April des Folgejahres zu überweisen.
+(1) Als Ausgleich für die durch Photovoltaikanlagen gemäß § 53a Abs. 3 und durch Windkraftanlagen bewirkte Belastung des Landschaftsbildes erhebt das Land eine Abgabe auf Windkraft- und Photovoltaikanlagen.
+(2) Die Windkraft- und die Photovoltaikabgabe sind gemeinschaftliche Landesabgaben gemäß § 6 Abs. 1 Z 4 lit. a Finanz-Verfassungsgesetz 1948 - F-VG 1948, BGBl. Nr. 45/1948, in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2012. Sie fallen zu 50% dem Land und zu 50% jener Gemeinde zu, in deren Gemeindegebiet die Anlage errichtet wurde. Das Land hat den Gemeinden die Ertragsanteile bis 15. April des Folgejahres zu überweisen. Die Landesabgabe fließt zur Gänze sozialen Zwecken zu.
 (3) Zur Entrichtung der Abgabe ist die Inhaberin oder der Inhaber der Genehmigung zur Errichtung und zum Betrieb der Anlage gemäß dem Burgenländischen Elektrizitätswesengesetz 2006 - Bgld. ElWG 2006, LGBl. Nr. 59/2006, und in Fällen, in denen eine solche Genehmigung nicht erforderlich ist, die Inhaberin oder der Inhaber der Baubewilligung verpflichtet. Ein Inhaberwechsel ist der Abgabenbehörde anzuzeigen. Bis zum Einlangen dieser Anzeige bleibt die frühere Inhaberin oder der frühere Inhaber Abgabenschuldnerin oder Abgabenschuldner.
-(4) Der Abgabenanspruch entsteht mit der Fertigstellung der Anlage und endet mit deren Abbruch. Die erstmalige Abgabe wird drei Monate nach Ablauf des Monats der Fertigstellung, jede weitere zum 30. Juni eines jeden Jahres fällig. Die Inhaberin oder der Inhaber der Bewilligung hat die Abgabe spätestens am Fälligkeitstag an das Land zu entrichten. Die Einhebung und zwangsweise Einbringung und die übrigen Aufgaben der Abgabenbehörde obliegen dem Amt der Landesregierung als Abgabenbehörde.
-(5) Die Landesregierung hat die Höhe der Abgaben unter Bedachtnahme auf die Flächengröße der Photovoltaikanlagen und die Höhe und Leistung der Windkraftanlagen durch Verordnung festzusetzen. In dieser Verordnung kann für Photovoltaikanlagen maximal eine jährliche Abgabe in Höhe von 700,00 Euro pro Hektar beanspruchter Fläche und für Windkraftanlagen maximal eine jährliche Abgabe in Höhe von 3.000,00 Euro pro Megawatt vorgesehen werden.
+(4) Der Abgabenanspruch entsteht mit der Fertigstellung der Anlage und endet mit deren Abbruch. Die erstmalige Abgabe wird drei Monate nach Ablauf des Monats der Fertigstellung, jede weitere zum 30. Juni eines jeden Jahres fällig. Die Inhaberin oder der Inhaber der Bewilligung hat die Abgabe spätestens am Fälligkeitstag an das Land zu entrichten. Die Abgabenbehörde kann die Genehmigungsbehörde gemäß § 53b Abs. 3 im Rahmen des Verfahrens zur Abgabenfestsetzung auffordern, der Abgabenbehörde den Namen der Inhaberin oder des Inhabers der Genehmigung bzw. Bewilligung gemäß § 53b Abs. 3, ihre oder seine Kontaktdaten wie insbesondere die Adresse sowie Standort, Leistung, Fläche und Genehmigungsdauer der Anlage zu übermitteln. Die Abgabenbehörde ist berechtigt, diese Daten zu verarbeiten, soweit dies für die Einhebung, die zwangsweise Einbringung und die übrigen Aufgaben der Abgabenbehörde im Zusammenhang mit dieser Abgabe erforderlich ist. Die Einhebung und zwangsweise Einbringung und die übrigen Aufgaben der Abgabenbehörde obliegen dem Amt der Landesregierung als Abgabenbehörde.
+(5) Die Landesregierung hat die Höhe der Abgaben unter Bedachtnahme auf die Flächengröße der Photovoltaikanlagen und die Höhe und Leistung der Windkraftanlagen durch Verordnung festzusetzen. In dieser Verordnung kann für Photovoltaikanlagen maximal eine jährliche Abgabe in Höhe von 1 400 Euro pro Hektar beanspruchter Fläche und für Windkraftanlagen maximal eine jährliche Abgabe in Höhe von 3 000 Euro pro Megawatt vorgesehen werden. Für Anlagen, die bereits vor Inkrafttreten des Gesetzes LGBl. Nr. 42/2022 rechtskräftig genehmigt und fertiggestellt wurden, sind Abgaben schrittweise bis zur maximal jährlichen Abgabe wie folgt vorgesehen: Für Photovoltaikanlagen erfolgt ein linearer Anstieg von einer minimalen Abgabe in Höhe von 700 Euro pro Hektar bis zur maximalen Abgabe über eine Laufzeit von 4 Jahren, für Windkraftanlagen erfolgt ein linearer Anstieg von einer minimalen Abgabe in Höhe von 800 Euro pro Megawatt bis zur maximalen Abgabe über eine Laufzeit von 4 Jahren.
+(6) Die Landesregierung hat den Betrag gemäß Abs. 5 entsprechend den Änderungen des von der Statistik Austria verlautbarten Verbraucherpreisindex 2020 oder eines an dessen Stelle tretenden Index neu festzusetzen, wenn die Änderung des Index seit der letzten Festsetzung mindestens 5% beträgt. Dabei sind Beträge ab einschließlich 0,5 Cent auf den nächsten vollen Centbetrag aufzurunden und Beträge unter 0,5 Cent abzurunden.
 
 ## § 54
 <!-- {"label":"§ 54","id":"LBG40021163","since":"2019-08-01"} -->
@@ -912,7 +924,7 @@ Die Verordnung besteht aus dem Wortlaut und der planlichen Darstellung. Ist vor 
 (2) Soweit Maßnahmen, die in die Zuständigkeit der Bezirksverwaltungsbehörden fallen, sich auf Sprengel mehrerer Bezirksverwaltungsbehörden beziehen, geht die Zuständigkeit auf die Landesregierung über.
 
 ## § 56
-<!-- {"label":"§ 56","id":"LBG40024322","since":"2021-12-29","amended_by":"LGBl. Nr. 95/2021"} -->
+<!-- {"label":"§ 56","id":"LBG40024720","since":"2022-06-11","amended_by":"LGBl. Nr. 42/2022"} -->
 
 **§ 56**
 **Übergangsbestimmungen**
@@ -924,8 +936,11 @@ Die Verordnung besteht aus dem Wortlaut und der planlichen Darstellung. Ist vor 
 (6) Flächen, die gemäß § 14 Abs. 3 lit. g des Burgenländischen Raumplanungsgesetzes - Bgld. RPG, LGBl. Nr. 18/1969, in der Fassung des Gesetzes LGBl. Nr. 44/2015, gewidmet sind, sind an § 33 Abs. 3 Z 7 anzupassen. Sofern eine entsprechende Umwidmung nicht binnen drei Jahren nach Inkrafttreten des vorliegenden Gesetzes durchgeführt wird, kann die Landesregierung anstelle und im Namen sowie auf Kosten der Gemeinde den Flächenwidmungsplan durch Verordnung ändern.
 (7) Soweit im vorliegenden Landesgesetz auf Bestimmungen anderer Landesgesetze verwiesen wird und nicht ausdrücklich eine bestimmte Fassung genannt ist, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (8) Für das bei Inkrafttreten der Novelle LGBl. Nr. 27/2021 gewidmete, aber noch nicht bebaute Bauland gilt § 24 Abs. 2 in der Fassung dieser Novelle mit der Maßgabe, dass binnen drei Jahren ab diesem Zeitpunkt geeignete Maßnahmen zur Mobilisierung zu treffen sind. Die nachträgliche Festlegung einer Befristung gemäß § 24 Abs. 3 ist zulässig.
-(9) § 53b gilt nicht für Anlagen, deren Errichtung vor Inkrafttreten der Novelle LGBl. Nr. 95/2021 rechtskräftig genehmigt wurde oder zu diesem Zeitpunkt Gegenstand eines anhängigen Bewilligungsverfahrens war. Vereinbarungen über Zahlungen an Gemeinden, die einen gleichartigen wirtschaftlichen Effekt haben wie die Abgabe nach § 53b, sind unzulässig. Vereinbarungen betreffend Anlagen, die nach dem ersten Satz von der Anwendung des § 53b ausgenommen sind, bleiben unberührt.
+(9) Besteht zwischen einer Gemeinde und den Inhabern einer Photovoltaik - oder Windkraftanlage eine vertragliche Vereinbarung gemäß § 24c, so ist die Abgabe gemäß § 53b Abs. 2 solange die vertragliche Vereinbarung aufrecht ist, ein ausschließliche Landesabgabe gemäß § 6 Abs. 1 Z 3 Finanz-Verfassungsgesetz 1948 und fällt zu 100% dem Land zu. Vereinbarungen über Zahlungen an Gemeinden, die einen gleichartigen wirtschaftlichen Effekt haben, wie die Abgabe nach § 53b, sind unzulässig. Vereinbarungen betreffend Anlagen, die bereits vor Inkrafttreten des Gesetzes LGBl. Nr. 42/2022 rechtskräftig genehmigt wurden oder Vereinbarungen betreffend Anlagen, die zum Zeitpunkt des Inkrafttretens der Novelle LGBl. Nr. 95/2021 Gegenstand eines anhängigen Bewilligungsverfahrens waren, bleiben unberührt.
 (10) § 24c ist auf Verträge anzuwenden, die ab dem 1. Jänner 1997 abgeschlossen wurden.
+(11) Flächenidente Änderungen von Photovoltaikanlagen im Sinne des § 53a Abs. 4 sind auch dann zulässig, wenn sie sich nicht in einer verordneten Eignungszone befinden.
+(12) Auf zum Zeitpunkt des Inkrafttretens von überörtlichen Entwicklungsprogrammen oder Eignungszonen bereits gewidmeten Flächen dürfen der Widmung entsprechende Anlagen auch dann errichtet, betrieben und abgeändert werden, wenn sie nicht vom räumlichen Geltungsbereich des überörtlichen Entwicklungsprogrammes oder der Eignungszone umfasst sind.
+(13) Abweichend von § 53b Abs. 4 entsteht der Abgabeanspruch für bereits errichtete Windkraftanlagen (§ 53b Abs. 5 Satz 3) mit dem Inkrafttreten der Novelle LGBl. Nr. 42/2022 und wird erstmals drei Monate nach Ablauf des Monates von dessen Inkrafttreten fällig. Die Höhe dieser Abgabe ist für das Jahr 2022 anteilsmäßig in Bezug zum Jahresbetrag gemäß § 53b Abs. 5 nur für den nach dem Inkrafttreten des Gesetzes verbleibenden Zeitraum festzusetzen.
 
 ## § 57
 <!-- {"label":"§ 57","id":"LBG40024323","since":"2021-12-29","amended_by":"LGBl. Nr. 95/2021"} -->
@@ -946,7 +961,7 @@ Durch das vorliegende Gesetz werden folgende Richtlinien der Europäischen Gemei
 Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/EU über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, der Kommission und der Bestimmungen der Richtlinie 2006/123/EG über Dienstleistungen im Binnenmarkt, ABl. Nr. L 376 vom 27.12.2006 S. 36 des Europäischen Parlaments und des Rates notifiziert (Notifikationsnummer 2019/116/A).
 
 ## § 59
-<!-- {"label":"§ 59","id":"LBG40023597","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
+<!-- {"label":"§ 59","id":"LBG40024721","since":"2022-06-11","amended_by":"LGBl. Nr. 42/2022"} -->
 
 **§ 59**
 **Inkrafttreten, Außerkrafttreten**
@@ -954,3 +969,5 @@ Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/E
 (2) Mit dem Inkrafttreten dieses Gesetzes tritt das Burgenländische Raumplanungsgesetz - Bgld. RPG, LGBl. Nr. 18/1969, in der Fassung des Gesetzes LGBl. Nr. 44/2015, außer Kraft.
 (3) § 10 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 25/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 (4) Das Inhaltsverzeichnis, § 1 Abs. 2 Z 14, § 10 Abs. 1, §§ 24, 24a, 24b, 29 Abs. 3 Z 2, § 30 Abs. 5, § 31 Abs. 2, § 32 Abs. 6, § 33 Abs. 3 Z 4, § 33 Abs. 5, 6 und 7, §§ 33a, 38 Z 3, § 40 Abs. 3, §§ 40a, 42 Abs. 3 Z 2, § 45 Abs. 2, 4, und 7, § 50 Abs. 3a, § 52 Abs. 1, §§ 53a, 53b, 56 Abs. 8 und 9 und § 57 Z 2 in der Fassung des Gesetzes LGBl. Nr. 27/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(5) Das Inhaltsverzeichnis, § 1 Abs. 2, § 13 Abs. 1, § 20 Abs. 2, §§ 21a, 24a Abs. 2 und 5, §§ 36, 45 Abs. 1, § 53a Abs. 2, 4 und 5, § 53b Abs. 1, 2, 5 und 6, § 56 Abs. 9, 11 und 12 in der Fassung des Gesetzes LGBl. Nr. 42/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(6) § 53c in der Fassung des Gesetzes LGBl. Nr. 42/2022 tritt mit 1. September 2022 in Kraft.

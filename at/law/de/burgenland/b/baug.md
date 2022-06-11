@@ -13,7 +13,7 @@ language_status: "official"
 # Burgenländisches Baugesetz 1997
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40020725","since":"2019-04-11","amended_by":"LGBl. Nr. 29/2019"} -->
+<!-- {"label":"§ 1","id":"LBG40024709","since":"2022-06-11","amended_by":"LGBl. Nr. 42/2022"} -->
 
 **I. Abschnitt**
 **Allgemeines**
@@ -24,11 +24,11 @@ language_status: "official"
 - 1. Verkehrswege,
 - 2. Anlagen, für die Bewilligungen nach den abfallrechtlichen Vorschriften erforderlich sind,
 - 3. Bauten, die vorübergehenden Zwecken dienen und den veranstaltungsrechtlichen Vorschriften unterliegen,
-- 4. Bauwerke im Zusammenhang mit Ver- und Entsorgungsleitungen, ausgenommen Gebäude und Abwasserreinigungsanlagen,
+- 4. Bauwerke oder Bauten im Zusammenhang mit Ver- und Entsorgungsleitungen und -anlagen (Freileitungen, Umspannwerke, Trafostationen, Kabelstationen, Kabelleitungen, Gasleitungen, Gasreduzierstationen, Fernwärmeleitungen, Funkleitungseinrichtungen, Pumpstationen, ELadestationen und dgl.) und Abwasserreinigungsanlagen, soweit für diese Bauwerke eine Bewilligungs- oder Anzeigepflicht nach anderen Gesetzen des Bundes oder des Landes besteht,
 - 5. militärische Bauwerke, ausgenommen Gebäude,
 - 6. Bauwerke, ausgenommen Gebäude, für die Bewilligungen nach den wasserrechtlichen, forstrechtlichen oder schifffahrtsrechtlichen Vorschriften erforderlich sind,
-- 7. Sonnenkollektoren und Photovoltaikanlagen bis 10 kW Engpassleistung, die bei Gebäuden der Gebäudeklasse 1, 2 und 3 parallel zu Dach- oder Wandflächen auf diesen aufliegen oder in diese eingefügt sind,
-- 8. Anlagen zur Erzeugung von elektrischer Energie sofern eine entsprechende Widmung vorliegt und diese Anlagen einer Genehmigungspflicht nach dem Burgenländischen Elektrizitätswesengesetz 2006, LGBl. Nr. 59/2006, in der jeweils geltenden Fassung, unterliegen, sowie Gas-, Erdöl-, Fernwärmeleitungen und elektrische Leitungsanlagen,
+- 7. Sonnenkollektoren und Photovoltaikanlagen bis 20 kW Engpassleistung, die bei Gebäuden der Gebäudeklasse 1, 2 und 3 parallel zu Dach- oder Wandflächen auf diesen aufliegen oder in diese eingefügt sind, sowie Energiespeicheranlagen mit einer Kapazität von bis zu 20 kWh,
+- 8. Anlagen zur Erzeugung von elektrischer Energie, Umwandlung von Strom in Wasserstoff oder synthetisches Gas und Energiespeicheranlagen, sofern diese Anlagen einer Genehmigungspflicht nach dem Burgenländischen Elektrizitätswesengesetz 2006, LGBl. Nr. 59/2006, in der jeweils geltenden Fassung unterliegen, sowie Gas-, Erdöl-, Fernwärmeleitungen und elektrische Leitungsanlagen,
 - 9. Baustelleneinrichtungen samt Bautafeln für die Dauer der Bauphase,
 - 10. Gruften und Grabstellen, die dem Burgenländischen Leichen- und Bestattungswesengesetz 2019, LGBl. Nr. 76/2018, in der jeweils geltenden Fassung, unterliegen,
 - 11. Wartehäuschen, Haltestellenüberdachungen sowie Telefonzellen,
@@ -528,7 +528,7 @@ Eine Nichtigerklärung ist nur zulässig:
 (6) Die Strafgelder fließen der Gemeinde zu, in der die Übertretung begangen wurde.
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG40023124","since":"2020-12-17","amended_by":"LGBl. Nr. 83/2020"} -->
+<!-- {"label":"§ 35","id":"LBG40024710","since":"2022-06-11","amended_by":"LGBl. Nr. 42/2022"} -->
 
 **§ 35**
 **Inkrafttreten und Übergangsbestimmungen**
@@ -547,6 +547,7 @@ Eine Nichtigerklärung ist nur zulässig:
 (10) Das Inhaltsverzeichnis, § 1 Abs. 2 Z 7 bis 22, § 2 Abs. 6 und 8 bis 13, § 3 Z 4, § 4 Abs. 4, § 5 Abs. 1 und 2, § 11 Abs. 5, §§ 13, 14 Abs. 3, §§ 15, 16 Abs. 1, 2 und 3, die Überschrift zu § 17, § 17 Abs. 1, 2, 2a, 4 und 5, §§ 18, 20, 21 Abs. 6, §§ 23a, 24 Abs. 2 und 4, § 24a Abs. 2, § 26 Abs. 2 und 3, die Überschrift zu § 27, § 27 Abs. 2 und 5, §§ 33, 34 Abs. 1 und Anlage 1 in der Fassung des Gesetzes LGBl. Nr. 29/2019 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfallen § 17 Abs. 6, § 27 Abs. 6.
 (11) Die Änderung im Inhaltsverzeichnis und § 33a in der Fassung des Gesetzes LGBl. Nr. 25/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 (12) Die Änderung im Inhaltsverzeichnis und § 33a in der Fassung des Gesetzes LGBl. Nr. 83/2020 treten mit 1. Jänner 2021 in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.
+(13) § 1 Abs. 2 in der Fassung des Gesetzes, LGBl. Nr. 42/2022, treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 36
 <!-- {"label":"§ 36","id":"LBG40020746","since":"2019-04-11","amended_by":"LGBl. Nr. 29/2019"} -->
