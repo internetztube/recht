@@ -579,7 +579,7 @@ umfaßt die Verantwortung für die Qualität der Pflege und für die Organisatio
 (3) Für die Dauer der COVID-19-Pandemie dürfen für Tätigkeiten des gehobenen Dienstes für Gesundheits- und Krankenpflege auch Personen, die nicht in das Gesundheitsberuferegister eingetragen sind, herangezogen werden, wenn diesen ihr im Ausland erworbener Qualifikationsnachweis gemäß §§ 28a ff anerkannt bzw. nostrifiziert wurde, auch wenn allfällig vorgeschriebene Ausgleichsmaßnahmen oder Ergänzungsausbildungen noch nicht absolviert worden sind.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40192707","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
+<!-- {"label":"§ 28","id":"NOR40244595","since":"2022-06-11","amended_by":"BGBl. I Nr. 82/2022"} -->
 
 **Qualifikationsnachweis – Inland**
 § 28. (1) Als Qualifikationsnachweis gilt ein Diplom über eine mit Erfolg abgeschlossene Ausbildung an
@@ -587,7 +587,7 @@ umfaßt die Verantwortung für die Qualität der Pflege und für die Organisatio
 - 2. einer Schule für Kinder- und Jugendlichenpflege nach den Bestimmungen dieses Bundesgesetzes oder
 - 3. einer Schule für psychiatrische Gesundheits- und Krankenpflege nach den Bestimmungen dieses Bundesgesetzes oder
 - 4. einer Krankenpflegeschule, einer Kinderkrankenpflegeschule oder einer Ausbildungsstätte für die psychiatrische Krankenpflege nach den Bestimmungen des Krankenpflegegesetzes.
-(2) Einem Qualifikationsnachweis gemäß Abs. 1 Z 1 ist eine Urkunde über einen an einer österreichischen fachhochschulischen Einrichtung erfolgreich abgeschlossenen Fachhochschul-Bachelorstudiengang gemäß Fachhochschul-Studiengesetz – FHStG, BGBl. Nr. 340/1993, in der allgemeinen Gesundheits- und Krankenpflege gleichgehalten, sofern dieser
+(2) Einem Qualifikationsnachweis gemäß Abs. 1 Z 1 ist eine Urkunde über einen an einer österreichischen fachhochschulischen Einrichtung erfolgreich abgeschlossenen Fachhochschul-Bachelorstudiengang gemäß Fachhochschulgesetz (FHG), BGBl. Nr. 340/1993, in der allgemeinen Gesundheits- und Krankenpflege gleichgehalten, sofern dieser
 - 1. unter der Leitung eines Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege steht und
 - 2. der Verordnung gemäß Abs. 3 entspricht.
 (3) Der Bundesminister für Gesundheit, Familie und Jugend hat für Ausbildungen gemäß Abs. 2 nähere Bestimmungen über die Kompetenzen, die im Rahmen des Fachhochschul-Bachelorstudienganges erworben werden müssen, einschließlich der Mindestanforderungen an die Ausbildungen durch Verordnung festzulegen. Vor Erlassung der Verordnung ist die gesetzliche Interessenvertretung der Dienstnehmer aus dem Bereich der Gesundheits- und Krankenpflege zu hören.
@@ -603,7 +603,7 @@ Der Bundesminister für Gesundheit ist berechtigt, die Agentur für Qualitätssi
 zu enthalten.
 
 ## § 28a
-<!-- {"label":"§ 28a","id":"NOR40192709","since":"2018-07-01","amended_by":"BGBl. I Nr. 54/2017"} -->
+<!-- {"label":"§ 28a","id":"NOR40244596","since":"2022-06-11","amended_by":"BGBl. I Nr. 82/2022"} -->
 
 **EWR-Anerkennung**
 § 28a. (1) Der Bundesminister für Gesundheit hat von einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) oder der Schweizerischen Eidgenossenschaft im gehobenen Dienst für Gesundheits- und Krankenpflege ausgestellte Qualifiaktionsnachweise gemäß §§ 29 oder 30 auf Antrag als Qualifiktionsnachweise im entsprechenden gehobenen Dienst für Gesundheits- und Krankenpflege anzuerkennen.
@@ -622,7 +622,7 @@ vorzulegen.
 - 1. in Fällen, in denen auf Grund der Richtlinie 2005/36/EG eine automatische Anerkennung vorgesehen ist (§ 29 Abs. 1 Z 1 bis 3), innerhalb von drei Monaten und
 - 2. in Fällen, in denen auf Grund der Richtlinie 2005/36/EG keine automatische Anerkennung vorgesehen ist (§ 29 Abs. 1 Z 4 bis 6 und § 30), innerhalb von vier Monaten
 nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen. § 6 Dienstleistungsgesetz, BGBl. I Nr. 100/2011, ist anzuwenden.
-(7) Personen, bei denen auf Grund wesentlicher Unterschiede zwischen der nach diesem Bundesgesetz erforderlichen und der im Herkunftsstaat erworbenen Qualifikation die Anerkennung im gehobenen Dienst für Gesundheits- und Krankenpflege unter der Bedingung der Absolvierung von Ausgleichsmaßnahmen erfolgt, sind berechtigt, innerhalb von zwei Jahre ab Erlassung des Anerkennungsbescheids die Pflegeassistenz auszuüben; diese Frist ist nicht verlängerbar.
+(7) Personen, bei denen auf Grund wesentlicher Unterschiede zwischen der nach diesem Bundesgesetz erforderlichen und der im Herkunftsstaat erworbenen Qualifikation die Anerkennung im gehobenen Dienst für Gesundheits- und Krankenpflege unter der Bedingung der Absolvierung von Ausgleichsmaßnahmen erfolgt, sind berechtigt, sich in der Pflegefachassistenz in das Gesundheitsberuferegister eintragen zu lassen und innerhalb von zwei Jahren ab Erlassung des Anerkennungsbescheids die Pflegefachassistenz auszuüben; diese Frist ist nicht verlängerbar.
 (8) In Fällen, in denen auf Grund wesentlicher Unterschiede zwischen der nach diesem Bundesgesetz erforderlichen und der im Herkunftsstaat erworbenen Qualifikation die Anerkennung an die Bedingung der erfolgreichen Absolvierung einer Ausgleichsmaßnahme geknüpft wird, ist die Erfüllung der vorgeschriebenen Ausgleichsmaßnahme vom Bundesminister für Gesundheit im Anerkennungsbescheid einzutragen.
 (9) Sofern im Rahmen des Verfahrens festgestellt wird, dass der Antragsteller gefälschte Berufsqualifikationsnachweise verwendet hat, hat der Bundesminister für Gesundheit die zuständigen Behörden der anderen EWR-Vertragsstaaten im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger gerichtlicher Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der Berufsangehörige schriftlich zu unterrichten, der eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
 (10) Der Bundesminister für Gesundheit hat im Rahmen der Anwendung der Richtlinie 2005/36/EG mit den zuständigen Behörden der anderen EWR-Vertragsstaaten und der Schweizerischen Eidgenossenschaft zusammenzuarbeiten, Amtshilfe zu leisten und die erforderlichen Auskünfte unter Sicherstellung der Vertraulichkeit der ausgetauschten Informationen, insbesondere im Wege des Binnenmarktinformationssystems (IMI) im Sinne der IMI-Verordnung, einzuholen und zu erteilen.
@@ -682,10 +682,11 @@ sind Qualifikationsnachweise gemäß § 28a Abs. 1 und 2 nach den Bestimmungen d
 - 2. die betroffenen Patienten, Klienten oder pflegebedürftigen Menschen, die Dienstgeber bzw. die Dienstleistungsempfänger eindeutig über den Umfang ihrer beruflichen Tätigkeiten zu informieren.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40185030","since":"2020-01-01","amended_by":"BGBl. I Nr. 75/2016"} -->
+<!-- {"label":"§ 31","id":"NOR40244597","since":"2022-06-11","amended_by":"BGBl. I Nr. 82/2022"} -->
 
 **Qualifikationsnachweis – außerhalb des EWR**
-§ 31. (1) Eine im Ausland erworbene Urkunde über eine erfolgreich absolvierte Ausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege, die nicht unter §§ 28a ff. fällt, gilt als Qualifikationsnachweis, wenn der an einer ausländischen Fachhochschule oder einer vergleichbaren postsekundären oder tertiären Bildungseinrichtung erworbene Grad als an einem Fachhochschul-Bachelorstudiengang gemäß § 28 Abs. 2 erworbener akademischer Grad gemäß § 6 Abs. 6 FHStG nostrifiziert wurde.
+§ 31. (1) Eine im Ausland erworbene Urkunde über eine erfolgreich absolvierte Ausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege, die nicht unter §§ 28a ff. fällt, gilt als Qualifikationsnachweis, wenn der an einer ausländischen Fachhochschule oder einer vergleichbaren postsekundären oder tertiären Bildungseinrichtung erworbene Grad als an einem Fachhochschul-Bachelorstudiengang gemäß § 28 Abs. 2 erworbener akademischer Grad gemäß § 6 Abs. 6 FHG nostrifiziert wurde.
+(1a) Personen, bei denen im Rahmen der Nostrifikation gemäß Abs. 1 festgestellt wurde, dass die Gleichwertigkeit grundsätzlich gegeben ist und nur einzelne Ergänzungen auf die volle Gleichwertigkeit fehlen, sind berechtigt, sich in der Pflegefachassistenz in das Gesundheitsberuferegister eintragen zu lassen und innerhalb von zwei Jahren ab Erlassung des Nostrifikationsbescheids die Pflegefachassistenz auszuüben; diese Frist ist nicht verlängerbar.
 (2) Weiters gilt als Qualifikationsnachweis eine im Ausland erworbene Urkunde über eine erfolgreich absolvierte Ausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege, wenn
 - 1. die Gleichwertigkeit der Urkunde mit einem österreichischen Diplom gemäß § 32 dieses Bundesgesetzes in der Fassung vor der Novelle BGBl. I Nr. 75/2016 festgestellt oder die Urkunde den vor Inkrafttreten dieses Bundesgesetzes geltenden Regelungen des Krankenpflegegesetzes als gleichwertig anerkannt wurde und
 - 2. die im Nostrifikationsbescheid vorgeschriebenen Bedingungen erfüllt sind.
@@ -1423,7 +1424,7 @@ ist verboten.
 (2) Als Qualifikationsnachweis in der Pflegefachassistenz gilt ein Diplom über eine mit Erfolg abgeschlossene Ausbildung in der Pflegefachassistenz nach den Bestimmungen dieses Bundesgesetzes.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40185632","since":"2018-07-01","amended_by":"BGBl. I Nr. 87/2016"} -->
+<!-- {"label":"§ 87","id":"NOR40244598","since":"2022-06-11","amended_by":"BGBl. I Nr. 82/2022"} -->
 
 **Qualifikationsnachweis – EWR**
 § 87. (1) Der Bundesminister für Gesundheit hat Personen, denen von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ein Qualifikationsnachweis in der Pflegeassistenz bzw. Pflegefachassistenz ausgestellt wurde, auf Antrag den Qualifikationsnachweis in der Pflegeassistenz bzw. Pflegefachassistenz anzuerkennen.
@@ -1446,6 +1447,7 @@ im Anerkennungsbescheid einzutragen.
 - 2. in Fällen des Abs. 2 der Landeshauptmann
 die zuständigen Behörden der anderen EWR-Vertragsstaaten im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger gerichtlicher Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der Berufsangehörige schriftlich zu unterrichten der eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
 (10) Der Bundesminister für Gesundheit bzw. der Landeshauptmann hat im Rahmen der Anwendung der Richtlinie 2005/36/EG mit den zuständigen Behörden der anderen EWR-Vertragsstaaten und der Schweizerischen Eidgenossenschaft zusammenzuarbeiten, Amtshilfe zu leisten und die erforderlichen Auskünfte unter Sicherstellung der Vertraulichkeit der ausgetauschten Informationen, insbesondere im Wege des Binnenmarktinformationssystems (IMI) im Sinne der IMI-Verordnung, einzuholen und zu erteilen.
+(11) Personen, denen die Anerkennung in der Pflegefachassistenz gemäß Abs. 3 an die Bedingung der Absolvierung einer Eignungsprüfung oder eines Anpassungslehrgangs geknüpft wurde, sind berechtigt, sich in der Pflegeassistenz in das Gesundheitsberuferegister eintragen zu lassen und innerhalb von zwei Jahren ab Erlassung des Anerkennungsbescheids die Pflegeassistenz auszuüben; diese Frist ist nicht verlängerbar.
 
 ## § 88
 <!-- {"label":"§ 88","id":"NOR40185047","since":"2016-09-01","amended_by":"BGBl. I Nr. 75/2016"} -->
@@ -1456,7 +1458,7 @@ die zuständigen Behörden der anderen EWR-Vertragsstaaten im Wege des EU-Binnen
 - 2. die im Nostrifikationsbescheid vorgeschriebenen Bedingungen erfüllt sind.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40185633","since":"2018-07-01","amended_by":"BGBl. I Nr. 87/2016"} -->
+<!-- {"label":"§ 89","id":"NOR40244599","since":"2022-06-11","amended_by":"BGBl. I Nr. 82/2022"} -->
 
 **Nostrifikation**
 § 89. (1) Personen, die eine im Ausland staatlich anerkannte Ausbildung in der Pflegeassistenz bzw. Pflegefachassistenz absolviert haben und beabsichtigen, in Österreich eine Tätigkeit in der Pflegeassistenz bzw. Pflegefachassistenz auszuüben, sind berechtigt, die Anerkennung ihrer außerhalb Österreichs erworbenen Urkunden über eine mit Erfolg abgeschlossene Ausbildung in der Pflegeassistenz bzw. Pflegefachassistenz beim Landeshauptmann jenes Landes, in dessen Bereich
@@ -1477,6 +1479,7 @@ gelegen ist, zu beantragen.
 - 6. der Voraussetzungen, unter denen Prüfungen wiederholt werden können,
 gelten die Regelungen über die Ausbildung in der Pflegeassistenz bzw. Pflegefachassistenz.
 (5) Die Erfüllung der auferlegten Bedingungen ist vom Landeshauptmann im Nostrifikationsbescheid einzutragen.
+(6) Personen, bei denen im Rahmen der Nostrifikation die grundsätzliche Gleichwertigkeit mit der Ausbildung in der Pflegefachassistenz festgestellt wurde und für die volle Gleichwertigkeit die Nostrifikation gemäß Abs. 3 an die Bedingung der Absolvierung von Ergänzungsprüfungen und/oder Praktika geknüpft wurde, sind berechtigt, sich in der Pflegeassistenz in das Gesundheitsberuferegister eintragen zu lassen und innerhalb von zwei Jahren ab Erlassung des Nostrifikationsbescheids die Pflegeassistenz auszuüben; diese Frist ist nicht verlängerbar.
 
 ## § 90
 <!-- {"label":"§ 90","id":"NOR40196020","since":"2017-08-03","amended_by":"BGBl. I Nr. 131/2017"} -->
@@ -1806,7 +1809,7 @@ unterbrochen haben, sind unter der Voraussetzung der erfolgreichen Absolvierung 
 (2) Berufsausweise gemäß § 10, die Angehörigen der Gesundheits- und Krankenpflegeberufe vor dem 1. Juli 2018 ausgestellt wurden, verlieren mit Ausstellung eines Berufsausweises nach dem Gesundheitsberuferegister-Gesetz, spätestens aber mit Ablauf des 31. Dezember 2019, ihre Gültigkeit.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40242678","since":"2022-03-01","amended_by":"BGBl. I Nr. 15/2022"} -->
+<!-- {"label":"§ 117","id":"NOR40244600","since":"2022-06-11","amended_by":"BGBl. I Nr. 82/2022"} -->
 
 **Inkrafttreten**
 § 117. (1) Dieses Bundesgesetz tritt mit 1. September 1997 in Kraft.
@@ -1880,9 +1883,9 @@ Die zum Ablauf des 31. Dezember 2019 anhängigen Verfahren gemäß § 32 sind na
 (31) § 40 Abs. 5 und 6 und § 91 Abs. 5 und 6 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 1. Juli 2018 in Kraft.
 (32) Mit 1. Juli 2018 treten § 3b Abs. 3 Z 2, § 3c Abs. 2 Z 1, § 27 Abs. 1 Z 1, § 40 Abs. 6 Z 1, § 67 Abs. 2 Z 16, § 85 Z 1 und § 91 Abs. 6 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 in Kraft.
 (33) § 3a Abs. 7 und § 17 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 sowie § 27 Abs. 3 und § 85 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 gelten nur im Rahmen der Bekämpfung der Ausbreitung des Erregers SARS-CoV-2 (COVID-19); Berechtigungen auf Grund dieser Bestimmungen bestehen noch weiter, längstens bis zum Ablauf des 31. Dezember 2021.
-(34) § 27 Abs. 3 und § 85 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 253/2021 treten mit 1. Jänner 2022 in Kraft und mit Ablauf des 30. Juni 2022 außer Kraft.
-(35) § 17 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 und § 3a Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 treten mit Ablauf des 31. Dezember 2022 außer Kraft.
-(34) § 21 und § 30a Abs. 1 Z 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2022 treten mit 1. Juli 2022 in Kraft.
+(34) § 27 Abs. 3 und § 85 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 253/2021 treten mit 1. Jänner 2022 in Kraft und mit Ablauf des 31. Dezember 2023 außer Kraft.
+(35) § 17 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 und § 3a Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 treten mit Ablauf des 31. Dezember 2022 außer Kraft.
+(36) § 21 und § 30a Abs. 1 Z 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2022 treten mit 1. Juli 2022 in Kraft.
 
 ## § 118
 <!-- {"label":"§ 118","id":"NOR12140689","since":"1997-09-01"} -->
