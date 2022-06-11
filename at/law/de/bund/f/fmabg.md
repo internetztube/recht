@@ -21,7 +21,7 @@ language_status: "official"
 (3) Die Bestimmungen der Gewerbeordnung 1994 – GewO 1994, BGBl. Nr. 194/1994, sind auf die FMA nicht anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40241050","since":"2021-12-31","amended_by":"BGBl. I Nr. 225/2021"} -->
+<!-- {"label":"§ 2","id":"NOR40244754","since":"2022-06-11","amended_by":"BGBl. I Nr. 74/2022"} -->
 
 § 2. (1) Zur Bankenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
 - 1. im Bankwesengesetz – BWG, BGBl. Nr. 532/1993 Art. I,
@@ -45,6 +45,7 @@ language_status: "official"
 - 19. im Finanzmarkt-Geldwäschegesetz – FM-GwG, BGBl. I Nr. 118/2016,
 - 20. im PRIIP-Vollzugsgesetz, BGBl. I Nr. 15/2018,
 - 21. im STS-Verbriefungsvollzugsgesetz – STS-VVG, BGBl. I Nr. 76/2018,
+- 22. im PEPP-Vollzugsgesetz, BGBl. I Nr. 74/2022,
 geregelt und der FMA zugewiesen sind.
 (2) Zur Versicherungsaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
 - 1. im Versicherungsaufsichtsgesetz 2016 (VAG 2016), BGBl. I Nr. 34/2015,
@@ -57,6 +58,7 @@ geregelt und der FMA zugewiesen sind.
 - 8. im FM-GwG,
 - 9. im PRIIP-Vollzugsgesetz,
 - 10. im STS-VVG,
+- 11. im PEPP-Vollzugsgesetz,
 geregelt und der FMA zugewiesen sind.
 (3) Zur Wertpapieraufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
 - 1. im Wertpapieraufsichtsgesetz 2018 – WAG 2018, BGBl. I Nr. 107/2017,
@@ -77,6 +79,7 @@ geregelt und der FMA zugewiesen sind.
 - 16. im PRIIP-Vollzugsgesetz,
 - 17. im STS-VVG,
 - 18. im Schwarmfinanzierung-Vollzugsgesetz, BGBl. I Nr. 225/2021,
+- 19. im PEPP-Vollzugsgesetz,
 geregelt und der FMA zugewiesen sind.
 (4) Zur Pensionskassenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
 - 1. im Pensionskassengesetz – PKG, BGBl. Nr. 281/1990,
@@ -665,7 +668,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 § 27. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40243395","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
+<!-- {"label":"§ 28","id":"NOR40244506","since":"2022-06-11","amended_by":"BGBl. I Nr. 74/2022"} -->
 
 **In-Kraft-Treten und Vollziehung**
 § 28. (1) Die Bestimmungen der § 2, § 12, § 13, § 15 Abs. 1 Z 1 und Abs. 2 bis 9, § 18, § 19, § 20, § 21, § 22 und § 23 dieses Bundesgesetzes samt Überschriften treten mit 1. April 2002 in Kraft.
@@ -711,8 +714,9 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 (42) § 23a in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2020 tritt mit 1. September 2020 in Kraft.
 (43) § 21 Abs. 1, Abs. 2 Z 9 und 10 sowie Abs. 3 und 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2021 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (44) § 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 199/2021 tritt mit 8. Juli 2022 in Kraft.
-(44) § 2 Abs. 3 Z 18, § 22b Abs. 1, § 22c Abs. 1 und § 22d Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 225/2021 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
-(45) § 19 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2022 ist auf Geschäftsjahre der FMA anzuwenden, die nach dem 31. Dezember 2021 beginnen.
+(45) § 2 Abs. 3 Z 18, § 22b Abs. 1, § 22c Abs. 1 und § 22d Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 225/2021 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+(46) § 19 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2022 ist auf Geschäftsjahre der FMA anzuwenden, die nach dem 31. Dezember 2021 beginnen.
+(47) § 2 Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2022 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40020515","since":"2001-08-08"} -->
