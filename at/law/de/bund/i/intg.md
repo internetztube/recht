@@ -29,32 +29,33 @@ language_status: "official"
 (2) Integrationsmaßnahmen sollen zur Teilhabe am gesellschaftlichen, wirtschaftlichen und kulturellen Leben in Österreich befähigen. Zentral sind dabei die Teilhabe durch Erwerbsarbeit, der Zugang zu und die Annahme von Bildungsangeboten, die Gleichstellung der Geschlechter und das rasche Erreichen der Selbsterhaltungsfähigkeit. Der Erhalt der österreichischen Staatsbürgerschaft soll den Endpunkt eines umfassenden Integrationsprozesses darstellen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40193510","since":"2017-06-09"} -->
+<!-- {"label":"§ 3","id":"NOR40244535","since":"2022-06-11","amended_by":"BGBl. I Nr. 76/2022"} -->
 
 **Geltungsbereich**
 § 3. Dieses Bundesgesetz regelt in den Bereichen Sprachförderung und Orientierung die Integration folgender rechtmäßig in Österreich aufhältiger Personen, die nicht über die österreichische Staatsbürgerschaft verfügen:
 - 1. Asylberechtigte gemäß § 2 Abs. 1 Z 15 Asylgesetz 2005 (AsylG 2005), BGBl. I Nr. 100/2005,
 - 2. subsidiär Schutzberechtigte gemäß § 2 Abs. 1 Z 16 AsylG 2005,
-- 3. Drittstaatsangehörige gemäß § 2 Abs. 1 Z 6 Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005, die rechtmäßig niedergelassen sind (§ 2 Abs. 2 NAG).
+- 3. Drittstaatsangehörige gemäß § 2 Abs. 1 Z 6 Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005, die rechtmäßig niedergelassen sind (§ 2 Abs. 2 NAG),
+- 4. Drittstaatsangehörige, die aufgrund einer Verordnung gemäß § 62 Abs. 1 AsylG 2005 über ein vorübergehendes Aufenthaltsrecht für Vertriebene verfügen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40214348","since":"2020-01-01","amended_by":"BGBl. I Nr. 41/2019"} -->
+<!-- {"label":"§ 4","id":"NOR40244536","since":"2022-06-11","amended_by":"BGBl. I Nr. 76/2022"} -->
 
 **2. TEIL**
 **INTEGRATIONSMASSNAHMEN**
 **1. Hauptstück**
-**Sprachförderung und Orientierung für Asylberechtigte und subsidiär Schutzberechtigte**
+**Sprachförderung und Orientierung für Asylberechtigte, subsidiär Schutzberechtigte und Vertriebene**
 **Deutschkurse**
-§ 4. (1) Die Bundesministerin für Europa, Integration und Äußeres hat für Asylberechtigte und subsidiär Schutzberechtigte (§ 3 Z 1 und 2) ab dem vollendeten 15. Lebensjahr Deutschkurse, die – wenn erforderlich – die Alphabetisierung in lateinischer Schrift und das Erreichen eines Sprachniveaus zumindest von B1 nach dem Gemeinsamen Europäischen Referenzrahmen für Sprachen ermöglichen, zur Verfügung zu stellen.
+§ 4. (1) Die Bundesministerin, die für die Angelegenheiten der Integration zuständig ist, hat für Personen nach § 3 Z 1, 2 und 4 ab dem vollendeten 15. Lebensjahr Deutschkurse, die – wenn erforderlich – die Alphabetisierung in lateinischer Schrift und das Erreichen eines Sprachniveaus zumindest von B1 nach dem Gemeinsamen Europäischen Referenzrahmen für Sprachen ermöglichen, zur Verfügung zu stellen.
 (2) In den Deutschkursen gemäß Abs. 1 sind Werte und Orientierungswissen verpflichtend zu behandeln (§ 5 Abs. 4). Die Abwicklung dieser Maßnahmen erfolgt durch den Österreichischen Integrationsfonds, der sich dabei Kursträgern bedienen kann.
-(2a) Von Deutschkursen gemäß Abs. 1 sind jene Personen, denen sprachqualifizierende Leistungen im Rahmen des § 5 Abs. 9 des Sozialhilfe-Grundsatzgesetzes, BGBl. I Nr. 41/2019, zukommen, ausgenommen.
+(Anm. Abs. 2a aufgehoben durch Art. 1 Z 5, BGBl. I Nr. 76/2022)
 (3) Kursmaßnahmen gemäß Abs. 1 für Asylberechtigte und subsidiär Schutzberechtigte, die der Arbeitsvermittlung im Sinne des § 7 Abs. 2 Arbeitslosenversicherungsgesetz 1977 (AlVG), BGBl. Nr. 609/1977 zur Verfügung stehen, sind als Maßnahmen zur Eingliederung in den Arbeitsmarkt gemäß § 12 Abs. 5 AlVG, anzubieten. Der Arbeitsvermittlung im Sinne des § 7 Abs. 2 AlVG steht auch zur Verfügung, wer über keine oder geringe Deutschkenntnisse verfügt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40214328","since":"2019-06-01","amended_by":"BGBl. I Nr. 41/2019"} -->
+<!-- {"label":"§ 5","id":"NOR40244537","since":"2022-06-11","amended_by":"BGBl. I Nr. 76/2022"} -->
 
 **Werte- und Orientierungskurse**
-§ 5. (1) Die Bundesministerin für Europa, Integration und Äußeres hat für Asylberechtigte und subsidiär Schutzberechtigte (§ 3 Z 1 und 2) ab dem vollendeten 15. Lebensjahr Werte- und Orientierungskurse zur Verfügung zu stellen. Die Abwicklung der Kurse erfolgt durch den Österreichischen Integrationsfonds.
+§ 5. (1) Die Bundesministerin, die für die Angelegenheiten der Integration zuständig ist, hat für Asylberechtigte und subsidiär Schutzberechtigte (§ 3 Z 1 und 2) ab dem vollendeten 15. Lebensjahr Werte- und Orientierungskurse zur Verfügung zu stellen. Die Abwicklung der Kurse erfolgt durch den Österreichischen Integrationsfonds.
 (1a) Werte- und Orientierungskurse gemäß Abs. 1 sind ungeachtet des § 28 Abs. 1 auch Asylberechtigten und subsidiär Schutzberechtigten, die Leistungen im Rahmen des Sozialhilfe-Grundsatzgesetzes beziehen, die an die Bereitschaft zum Einsatz der eigenen Arbeitskraft geknüpft sind, zur Verfügung zu stellen.
 (2) Werte- und Orientierungskurse gemäß Abs. 1 sind für Asylberechtigte und subsidiär Schutzberechtigte, die der Arbeitsvermittlung im Sinne des § 7 Abs. 2 AlVG zur Verfügung stehen, als Maßnahmen zur Eingliederung in den Arbeitsmarkt gemäß § 12 Abs. 5 AlVG in Kooperation mit dem Österreichischen Integrationsfonds anzubieten.
 (3) Im Rahmen der Werte- und Orientierungskurse sind den Teilnehmern die demokratische Ordnung und die sich daraus ableitbaren Grundprinzipien (grundlegende Werte der Rechts- und Gesellschaftsordnung) sowie die Regeln eines friedlichen Zusammenlebens zu vermitteln. Die Würde des Menschen, die Gleichberechtigung aller Menschen und das Recht jedes Einzelnen auf ein selbstbestimmtes und selbstverantwortliches Leben sind als solche grundlegenden Werte jedenfalls zu behandeln.
@@ -68,7 +69,7 @@ language_status: "official"
 (2) Für Personen, die Leistungen nach § 6 Abs. 1 Z 1 bzw. 2 AlVG beziehen, gelten die Bestimmungen gemäß § 10 AlVG.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40214330","since":"2019-06-01","amended_by":"BGBl. I Nr. 41/2019"} -->
+<!-- {"label":"§ 7","id":"NOR40244538","since":"2022-06-11","amended_by":"BGBl. I Nr. 76/2022"} -->
 
 **2. Hauptstück**
 **Sprachförderung und Orientierung für rechtmäßig niedergelassene Drittstaatsangehörige**
@@ -77,14 +78,14 @@ language_status: "official"
 (2) Die Integrationsvereinbarung besteht aus zwei aufeinander aufbauenden Modulen:
 - 1. das Modul 1 dient dem Erwerb von Kenntnissen der deutschen Sprache zur vertieften elementaren Sprachverwendung auf dem Sprachniveau A2 gemäß dem Gemeinsamen Europäischen Referenzrahmen für Sprachen und der Vermittlung der grundlegenden Werte der Rechts- und Gesellschaftsordnung;
 - 2. das Modul 2 dient dem Erwerb von Kenntnissen der deutschen Sprache zur selbständigen Sprachverwendung auf dem Sprachniveau B1 gemäß dem Gemeinsamen Europäischen Referenzrahmen für Sprachen und der vertieften Vermittlung der grundlegenden Werte der Rechts- und Gesellschaftsordnung.
-(3) Die näheren Bestimmungen zu den Inhalten der Module 1 und 2 der Integrationsvereinbarung hat die Bundesministerin für Europa, Integration und Äußeres durch Verordnung festzulegen.
+(3) Die näheren Bestimmungen zu den Inhalten der Module 1 und 2 der Integrationsvereinbarung hat die Bundesministerin, die für die Angelegenheiten der Integration zuständig ist, durch Verordnung festzulegen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40214331","since":"2019-06-01","amended_by":"BGBl. I Nr. 41/2019"} -->
+<!-- {"label":"§ 8","id":"NOR40244539","since":"2022-06-11","amended_by":"BGBl. I Nr. 76/2022"} -->
 
 **Zuständigkeit**
 § 8. (1) Behörde im Sinne der §§ 9, 10 und 15 ist die nach dem Niederlassungs- und Aufenthaltsgesetz sachlich und örtlich zuständige Behörde (§§ 3 und 4 NAG).
-(2) Über Beschwerden gegen Entscheidungen der Behörde gemäß Abs. 1 entscheidet das nach dem Niederlassungs- und Aufenthaltsgesetz örtlich zuständige Verwaltungsgericht des Landes (§ 3 Abs. 2 NAG iVm. § 4 Abs. 2 NAG). Eine schriftliche Ausfertigung des Erkenntnisses oder des Beschlusses ist auch der Bundesministerin für Europa, Integration und Äußeres zuzustellen.
+(2) Über Beschwerden gegen Entscheidungen der Behörde gemäß Abs. 1 entscheidet das nach dem Niederlassungs- und Aufenthaltsgesetz örtlich zuständige Verwaltungsgericht des Landes (§ 3 Abs. 2 NAG iVm. § 4 Abs. 2 NAG). Eine schriftliche Ausfertigung des Erkenntnisses oder des Beschlusses ist auch der Bundesministerin, die für die Angelegenheiten der Integration zuständig ist, zuzustellen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40223172","since":"2020-05-15","amended_by":"BGBl. I Nr. 42/2020"} -->
@@ -128,21 +129,21 @@ Die Erfüllung des Moduls 2 (§ 10) beinhaltet das Modul 1.
 (4) Die Behörde kann von Amts wegen mit Bescheid feststellen, dass der Drittstaatsangehörige trotz Vorliegen eines Nachweises gemäß Abs. 2 Z 1 das Modul 2 der Integrationsvereinbarung mangels erforderlicher Kenntnisse gemäß § 7 Abs. 2 Z 2 nicht erfüllt hat.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40214334","since":"2019-06-01","amended_by":"BGBl. I Nr. 41/2019"} -->
+<!-- {"label":"§ 11","id":"NOR40244540","since":"2022-06-11","amended_by":"BGBl. I Nr. 76/2022"} -->
 
 **Integrationsprüfung zur Erfüllung des Moduls 1**
 § 11. (1) Die Integrationsprüfung zur Erfüllung des Moduls 1 wird bundesweit nach einem einheitlichen Maßstab vom Österreichischen Integrationsfonds durchgeführt.
 (2) Die Prüfung umfasst Sprach- und Werteinhalte. Mit der Prüfung ist festzustellen, ob der Drittstaatsangehörige über vertiefte elementare Kenntnisse der deutschen Sprache zur Kommunikation und zum Lesen und Schreiben von Texten des Alltags auf dem Sprachniveau A2 gemäß dem Gemeinsamen Europäischen Referenzrahmen für Sprachen und über Kenntnisse der grundlegenden Werte der Rechts- und Gesellschaftsordnung der Republik Österreich verfügt. Der Prüfungserfolg ist mit „Bestanden“ oder „Nicht bestanden“ zu beurteilen. Zur erfolgreichen Absolvierung der Prüfung muss sowohl das Wissen über Sprach- sowie über Werteinhalte nachgewiesen werden. Wiederholungen von nicht bestandenen Prüfungen sind zulässig. Die Wiederholung von einzelnen Prüfungsinhalten ist nicht zulässig.
-(3) Der Prüfungsinhalt, die Modalitäten der Durchführung, die Qualifikationen der Prüfer sowie die Prüfungsordnung zur Erfüllung des Moduls 1 werden durch Verordnung der Bundesministerin für Europa, Integration und Äußeres festgelegt.
+(3) Der Prüfungsinhalt, die Modalitäten der Durchführung, die Qualifikationen der Prüfer sowie die Prüfungsordnung zur Erfüllung des Moduls 1 werden durch Verordnung der Bundesministerin, die für die Angelegenheiten der Integration zuständig ist, festgelegt.
 (Anm.: Abs. 4 bis 6 aufgehoben durch Art. III Z 21, BGBl. I Nr. 41/2019)
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40214335","since":"2019-06-01","amended_by":"BGBl. I Nr. 41/2019"} -->
+<!-- {"label":"§ 12","id":"NOR40244541","since":"2022-06-11","amended_by":"BGBl. I Nr. 76/2022"} -->
 
 **Integrationsprüfung zur Erfüllung des Moduls 2**
 § 12. (1) Die Integrationsprüfung zur Erfüllung des Moduls 2 wird bundesweit nach einem einheitlichen Maßstab vom Österreichischen Integrationsfonds durchgeführt.
 (2) Die Prüfung umfasst Sprach- und Werteinhalte. Mit der Prüfung ist festzustellen, ob der Drittstaatsangehörige über vertiefte Kenntnisse der deutschen Sprache zur selbständigen Sprachverwendung auf dem Sprachniveau B1 gemäß dem Gemeinsamen Europäischen Referenzrahmen für Sprachen und über vertiefte Kenntnisse der grundlegenden Werte der Rechts- und Gesellschaftsordnung der Republik Österreich verfügt. Der Prüfungserfolg ist mit „Bestanden“ oder „Nicht bestanden“ zu beurteilen. Zur erfolgreichen Absolvierung der Prüfung muss sowohl das Wissen über Sprach- sowie über Werteinhalte nachgewiesen werden. Wiederholungen von nicht bestandenen Prüfungen sind zulässig. Die Wiederholung von einzelnen Prüfungsinhalten ist nicht zulässig.
-(3) Der Prüfungsinhalt, die Modalitäten der Durchführung, die Qualifikationen der Prüfer sowie die Prüfungsordnung zur Erfüllung des Moduls 2 werden durch Verordnung der Bundesministerin für Europa, Integration und Äußeres festgelegt.
+(3) Der Prüfungsinhalt, die Modalitäten der Durchführung, die Qualifikationen der Prüfer sowie die Prüfungsordnung zur Erfüllung des Moduls 2 werden durch Verordnung der Bundesministerin, die für die Angelegenheiten der Integration zuständig ist, festgelegt.
 (Anm.: Abs. 4 bis 6 aufgehoben durch Art. III Z 23, BGBl. I Nr. 41/2019)
 
 ## § 13
@@ -152,14 +153,14 @@ Die Erfüllung des Moduls 2 (§ 10) beinhaltet das Modul 1.
 § 13. Integrationskurse dienen der Vorbereitung auf die Integrationsprüfung zur Erfüllung des Moduls 1 (§ 11). Integrationskurse sind Deutschkurse zum Erreichen des Sprachniveaus A2, die von zertifizierten Kursträgern gemäß § 16b angeboten werden; sie bilden eine der in § 14 genannten Voraussetzungen für eine Kostenbeteiligung. Diese Kurse haben jedenfalls vertiefte elementare Kenntnisse der deutschen Sprache zur Kommunikation und zum Lesen und Schreiben alltäglicher Texte sowie von Themen des Alltags mit staatsbürgerschaftlichen Elementen und Themen zur Vermittlung der grundlegenden Werte der Rechts- und Gesellschaftsordnung zu enthalten, um den rechtmäßig niedergelassenen Drittstaatsangehörigen zur Teilnahme am gesellschaftlichen, wirtschaftlichen und kulturellen Leben in Österreich zu befähigen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40214337","since":"2019-06-01","amended_by":"BGBl. I Nr. 41/2019"} -->
+<!-- {"label":"§ 14","id":"NOR40244542","since":"2022-06-11","amended_by":"BGBl. I Nr. 76/2022"} -->
 
 **Kostenbeteiligung**
 § 14. (1) Familienangehörigen nach § 47 Abs. 2 NAG und Familienangehörigen von rechtmäßig niedergelassenen Drittstaatsangehörigen in den Fällen des § 46 Abs. 1, 3 und 4 NAG ersetzt der Bund unter den Voraussetzungen des Abs. 2 50 v.H. der Kosten eines Integrationskurses gemäß § 13.
 (2) Eine Kostenbeteiligung des Bundes gemäß Abs. 1 setzt voraus, dass der Familienangehörige
 - 1. an mindestens 75 v.H. der Kurseinheiten teilgenommen und
 - 2. die Integrationsprüfung zur Erfüllung des Moduls 1 spätestens binnen 18 Monaten, nachdem er erfüllungspflichtig geworden ist, erfolgreich mit einem Nachweis gemäß § 9 Abs. 4 Z 1 abgeschlossen hat.
-(3) Die Bundesministerin für Europa, Integration und Äußeres ist im Einvernehmen mit dem Bundesminister für Finanzen ermächtigt, durch Verordnung den Höchstsatz festzulegen, den der Bund nach Abs. 1 ersetzt. Der Höchstsatz hat sich an den Kosten der zur Verfügung stehenden Integrationskurse zu orientieren.
+(3) Die Bundesministerin, die für die Angelegenheiten der Integration zuständig ist, ist im Einvernehmen mit dem Bundesminister für Finanzen ermächtigt, durch Verordnung den Höchstsatz festzulegen, den der Bund nach Abs. 1 ersetzt. Der Höchstsatz hat sich an den Kosten der zur Verfügung stehenden Integrationskurse zu orientieren.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40214338","since":"2019-06-01","amended_by":"BGBl. I Nr. 41/2019"} -->
@@ -169,37 +170,39 @@ Die Erfüllung des Moduls 2 (§ 10) beinhaltet das Modul 1.
 (2) Um die ordnungsgemäße Erfüllung der Integrationsprüfungen sicherzustellen, hat der Österreichische Integrationsfonds der Behörde auf Anfrage mitzuteilen, ob ein Drittstaatsangehöriger das Modul 1 oder 2 der Integrationsvereinbarung (§ 7 Abs. 2 Z 1 oder 2) erfüllt hat. Zu diesem Zweck sind Namen und Geburtsdatum, Staatsangehörigkeit, Sozialversicherungsnummer und Wohnanschrift des Kursteilnehmers sowie gegebenenfalls das Datum der erfolgreich abgelegten Prüfung zu übermitteln.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40214339","since":"2019-06-01","amended_by":"BGBl. I Nr. 41/2019"} -->
+<!-- {"label":"§ 16","id":"NOR40244543","since":"2022-06-11","amended_by":"BGBl. I Nr. 76/2022"} -->
 
 **Integrationsförderung**
-§ 16. (1) Rechtmäßig niedergelassenen Drittstaatsangehörigen (§ 3 Z 3) kann – unbeschadet der sonstigen Bestimmungen dieses Hauptstücks – Integrationsförderung gewährt werden.
-(2) Der Österreichische Integrationsfonds kann mit dem Drittstaatsangehörigen Orientierungsgespräche führen, spezielle Integrationserfordernisse identifizieren und konkrete Schritte zur Integrationsverbesserung empfehlen.
+§ 16. (1) Personen nach § 3 Z 3 und 4 kann – unbeschadet der sonstigen Bestimmungen dieses Hauptstücks – Integrationsförderung gewährt werden.
+(2) Der Österreichische Integrationsfonds kann mit Personen nach Abs. 1 Orientierungsgespräche führen, spezielle Integrationserfordernisse identifizieren und konkrete Schritte zur Integrationsverbesserung empfehlen.
 (3) Maßnahmen der Integrationsförderung sind insbesondere
 - 1. Sprachkurse;
-- 2. Kurse zur Aus- und Weiterbildung;
-- 3. Veranstaltungen zur Einführung in die österreichische Kultur und Geschichte;
-- 4. gemeinsame Veranstaltungen mit österreichischen Staatsbürgern zur Förderung des gegenseitigen Verständnisses und
-- 5. sonstige Leistungen des Österreichischen Integrationsfonds.
+- 2. Orientierungskurse
+- 3. Kurse zur Aus- und Weiterbildung;
+- 4. Veranstaltungen zur Einführung in die österreichische Kultur und Geschichte;
+- 5. gemeinsame Veranstaltungen mit österreichischen Staatsbürgern zur Förderung des gegenseitigen Verständnisses und
+- 6. sonstige Leistungen des Österreichischen Integrationsfonds.
 (4) Zur Durchführung der Integrationsförderung sind möglichst private, humanitäre und kirchliche Einrichtungen sowie Einrichtungen der freien Wohlfahrt oder der Gemeinden heranzuziehen. Die zu erbringenden Leistungen sind in einem privatrechtlichen Vertrag festzulegen, der auch den Kostenersatz zu regeln hat.
-(5) Soweit die Bundesministerin für Europa, Integration und Äußeres zum Abschluss von Ressortübereinkommen gemäß Art. 66 Abs. 2 B-VG ermächtigt ist, kann sie die Mitwirkung an internationalen Organisationen vereinbaren, deren Zweck die Bewältigung von Problemen der Integration rechtmäßig niedergelassener Drittstaatsangehöriger in Europa ist.
+(5) Soweit die Bundesministerin, die für die Angelegenheiten der Integration zuständig ist, zum Abschluss von Ressortübereinkommen gemäß Art. 66 Abs. 2 B-VG ermächtigt ist, kann sie die Mitwirkung an internationalen Organisationen vereinbaren, deren Zweck die Bewältigung von Problemen der Integration rechtmäßig niedergelassener Drittstaatsangehöriger in Europa ist.
+(6) Im Rahmen der Orientierungskurse gemäß § 16 Abs. 3 Z 2 werden den Teilnehmern Informationen rund um das Leben in Österreich zur Verfügung gestellt. Dazu zählen eine Vermittlung der Geschichte Österreichs, eine Auseinandersetzung mit verfassungsrechtlichen Grundsätzen sowie eine allgemeine Erklärung zum Funktionieren wesentlicher gesellschaftlicher Bereiche, wie das Bildungssystem, der Arbeitsmarkt oder die Gesundheits- und Sozialsysteme.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR40214349","since":"2019-06-01","amended_by":"BGBl. I Nr. 41/2019"} -->
+<!-- {"label":"§ 16a","id":"NOR40244544","since":"2022-06-11","amended_by":"BGBl. I Nr. 76/2022"} -->
 
 **Werte- und Orientierungskurse für Drittstaatsangehörige**
-§ 16a. (1) Die Bundesministerin für Europa, Integration und Äußeres hat für Drittstaatsangehörige (§ 3 Z 3), die Leistungen im Rahmen des Sozialhilfe-Grundsatzgesetzes beziehen, die an die Bereitschaft der eigenen Arbeitskraft geknüpft sind, Werte- und Orientierungskurse zur Verfügung zu stellen. Die Abwicklung der Kurse erfolgt durch den Österreichischen Integrationsfonds.
-(2) Werte- und Orientierungskurse gemäß Abs. 1 sind für Drittstaatsangehörige, die der Arbeitsvermittlung im Sinne des § 7 Abs. 2 AlVG zur Verfügung stehen, als Maßnahmen zur Eingliederung in den Arbeitsmarkt gemäß § 12 Abs. 5 AlVG in Kooperation mit dem Österreichischen Integrationsfonds anzubieten.
+§ 16a. (1) Die Bundesministerin, die für die Angelegenheiten der Integration zuständig ist, hat für Drittstaatsangehörige (§ 3 Z 3), die Leistungen im Rahmen des Sozialhilfe-Grundsatzgesetzes beziehen, die an die Bereitschaft der eigenen Arbeitskraft geknüpft sind, Werte- und Orientierungskurse zur Verfügung zu stellen. Die Abwicklung der Kurse erfolgt durch den Österreichischen Integrationsfonds.
+(2) Werte- und Orientierungskurse gemäß Abs. 1 sind für Drittstaatsangehörige nach § 3 Z 3, die der Arbeitsvermittlung im Sinne des § 7 Abs. 2 AlVG zur Verfügung stehen, als Maßnahmen zur Eingliederung in den Arbeitsmarkt gemäß § 12 Abs. 5 AlVG in Kooperation mit dem Österreichischen Integrationsfonds anzubieten.
 (3) Im Rahmen der Werte- und Orientierungskurse sind den Teilnehmern Kenntnisse über die österreichische Kultur und Geschichte, die österreichische Rechtsordnung sowie Grundsätze des österreichischen Sozialstaats zu vermitteln.
 
 ## § 16b
-<!-- {"label":"§ 16b","id":"NOR40214350","since":"2019-06-01","amended_by":"BGBl. I Nr. 41/2019"} -->
+<!-- {"label":"§ 16b","id":"NOR40244545","since":"2022-06-11","amended_by":"BGBl. I Nr. 76/2022"} -->
 
 **3. Hauptstück**
 **Zertifizierung**
 **Zertifizierung von Kursträgern**
 § 16b. (1) Der Österreichische Integrationsfonds zertifiziert auf Antrag Einrichtungen zur Durchführung von Deutschkursen. Diese Kurse haben die Alphabetisierung in lateinischer Schrift oder Kenntnisse der deutschen Sprache auf den Sprachniveaus A1, A2 oder B1 nach dem Gemeinsamen Europäischen Referenzrahmen für Sprachen sowie jeweils von Themen des Alltags mit staatsbürgerschaftlichen Elementen und Themen zur Vermittlung der Werte der Rechts- und Gesellschaftsordnung zu enthalten und sollen zur Teilnahme am gesellschaftlichen, wirtschaftlichen und kulturellen Leben in Österreich befähigen. Der Österreichische Integrationsfonds kann nach Rücksprache mit den zertifizierten Kursträgern in deren Räumlichkeiten Prüfungen zum Abschluss jedes Kursniveaus abhalten.
 (2) Die Kursträger werden auf schriftlichen Antrag mit Bescheid zur Durchführung der Deutschkurse bei Vorliegen der Voraussetzungen gemäß der nach Abs. 3 erlassenen Verordnung mit einer Gültigkeitsdauer von bis zu drei Jahren zertifiziert. Erforderlichenfalls kann der Österreichische Integrationsfonds geeignete Auflagen vorschreiben. Sofern dies für die Aufrechterhaltung der Qualität erforderlich erscheint, können auch nach erteilter Zertifizierung geeignete Auflagen vorgeschrieben werden. Die Zertifizierung kann auf schriftlichen Antrag um jeweils bis zu drei Jahre verlängert werden.
-(3) Die Inhalte der Kurse in Bezug auf Lernziele, Lehrmethode, Qualifikation des Lehrpersonals, Form und Inhalt der Kursbestätigung, nähere Bestimmungen über die Durchführung der Deutschkurse, zu den Dokumentationspflichten und zur notwendigen Verlässlichkeit der Lehrkräfte oder Kursträger können durch Verordnung der Bundesministerin für Europa, Integration und Äußeres festgelegt werden.
+(3) Die Inhalte der Kurse in Bezug auf Lernziele, Lehrmethode, Qualifikation des Lehrpersonals, Form und Inhalt der Kursbestätigung, nähere Bestimmungen über die Durchführung der Deutschkurse, zu den Dokumentationspflichten und zur notwendigen Verlässlichkeit der Lehrkräfte oder Kursträger können durch Verordnung der Bundesministerin, die für die Angelegenheiten der Integration zuständig ist, festgelegt werden.
 (4) Der Österreichische Integrationsfonds kann die Zertifizierung während der Gültigkeit entziehen, wenn die Lernziele, die Lehrmethode oder die Qualifikationen des Lehrpersonals nicht der nach Abs. 3 erlassenen Verordnung entsprechen, wenn die Bestimmungen zu den Dokumentationspflichten der nach Abs. 3 erlassenen Verordnung gröblich missachtet werden oder wenn der Kursträger oder Lehrkräfte nicht mehr die notwendige Verlässlichkeit im Sinne der gemäß Abs. 3 erlassenen Verordnung aufweisen. Die Zertifizierung kann ebenso entzogen werden, wenn vom Kursträger länger als zwölf aufeinander folgende Monate kein Kurs durchgeführt wird. Nach einem Entzug der Zertifizierung ist eine neuerliche Antragstellung zur Zertifizierung frühestens nach Ablauf von sechs Monaten zulässig.
 (5) Mitarbeiter des Österreichischen Integrationsfonds sind berechtigt, an sämtlichen Deutschkursen zum Zweck der Evaluierung jederzeit und unangekündigt teilzunehmen. Hiefür haben die zertifizierten Kursträger dem Österreichischen Integrationsfonds mindestens drei Wochen im Voraus auf elektronischem Wege sämtliche Deutschkurstermine und –orte bekanntzugeben. Diesbezügliche Änderungen sind dem Österreichischen Integrationsfonds unverzüglich zu melden. Die zertifizierten Kursträger haben dem Österreichischen Integrationsfonds als Verantwortlichem im Sinne der DSGVO die folgenden personenbezogenen Daten über die Teilnehmer von Deutschkursen mitzuteilen, um eine verwaltungsökonomische Organisation der Durchführung von Prüfungen zu ermöglichen: Namen und Geburtsdatum, Staatsangehörigkeit, Sozialversicherungsnummer und Wohnanschrift der Kursteilnehmer sowie bei Abschluss der Kurse die Teilnehmerlisten.
 
@@ -213,22 +216,22 @@ Die Erfüllung des Moduls 2 (§ 10) beinhaltet das Modul 1.
 (2) Auf Personen gemäß Abs. 1 ist § 28 Abs. 1 dieses Bundesgesetzes nicht anzuwenden.
 
 ## § 16d
-<!-- {"label":"§ 16d","id":"NOR40214352","since":"2019-06-01","amended_by":"BGBl. I Nr. 41/2019"} -->
+<!-- {"label":"§ 16d","id":"NOR40244546","since":"2022-06-11","amended_by":"BGBl. I Nr. 76/2022"} -->
 
 **Bereitstellung der Maßnahmen zur Erfüllung der Mitwirkungspflichten**
-§ 16d. Die Bundesministerin für Europa, Integration und Äußeres hat B1-Prüfungen zur Erfüllung der Pflichten gemäß § 16c Abs. 1 bzw. zum Nachweis ausreichender Sprachkenntnisse im Sinne des § 5 Abs. 7 Z 1 des Sozialhilfe-Grundsatzgesetzes anzubieten. Die Abwicklung erfolgt durch den Österreichischen Integrationsfonds bundesweit nach einem einheitlichen Maßstab. § 12 gilt sinngemäß.
+§ 16d. Die Bundesministerin, die für die Angelegenheiten der Integration zuständig ist, hat B1-Prüfungen zur Erfüllung der Pflichten gemäß § 16c Abs. 1 bzw. zum Nachweis ausreichender Sprachkenntnisse anzubieten. Die Abwicklung erfolgt durch den Österreichischen Integrationsfonds bundesweit nach einem einheitlichen Maßstab. § 12 gilt sinngemäß.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40214340","since":"2019-06-01","amended_by":"BGBl. I Nr. 41/2019"} -->
+<!-- {"label":"§ 17","id":"NOR40244547","since":"2022-06-11","amended_by":"BGBl. I Nr. 76/2022"} -->
 
 **3. TEIL**
 **INSTITUTIONELLE MASSNAHMEN**
 **1. Hauptstück**
 **Expertenrat für Integration und Integrationsbeirat**
 **Expertenrat für Integration**
-§ 17. (1) Zur Unterstützung in integrationspolitischen Fragen von grundsätzlicher Bedeutung ist im Bundesministerium für Europa, Integration und Äußeres ein Expertenrat für Integration als beratendes Gremium eingerichtet. Dieses Gremium setzt sich aus Personen mit nachweislich umfassender Expertise im Bereich der Integration zusammen. Dem Expertenrat haben mindestens 40 vH Frauen anzugehören. Solange die Zielvorgabe nicht erfüllt ist, sind neue Mitglieder so auszuwählen, dass die Aufnahme zur Erreichung der Zielvorgabe geeignet ist.
-(2) Der Expertenrat kann in Abstimmung mit der Bundesministerin für Europa, Integration und Äußeres themenspezifische Expertengruppen bilden. Zu diesen können auch Experten hinzugezogen werden, die nicht dem Expertenrat für Integration angehören.
-(3) Die Bundesministerin für Europa, Integration und Äußeres stellt dem Expertenrat für Integration die zur Bewältigung der administrativen Tätigkeit notwendigen Personal- und Sacherfordernisse in Form einer Geschäftsstelle zur Verfügung. Die Mitglieder des Expertenrats erhalten für ihre Expertenratstätigkeit eine Aufwandsentschädigung sowie Ersatz ihrer Reisekosten. Der Expertenrat für Integration gibt sich eine Geschäftsordnung.
+§ 17. (1) Zur Unterstützung in integrationspolitischen Fragen von grundsätzlicher Bedeutung ist im Bundesministerium, das für die Angelegenheiten der Integration zuständig ist, ein Expertenrat für Integration als beratendes Gremium eingerichtet. Dieses Gremium setzt sich aus Personen mit nachweislich umfassender Expertise im Bereich der Integration zusammen. Dem Expertenrat haben mindestens 40 vH Frauen anzugehören. Solange die Zielvorgabe nicht erfüllt ist, sind neue Mitglieder so auszuwählen, dass die Aufnahme zur Erreichung der Zielvorgabe geeignet ist.
+(2) Der Expertenrat kann in Abstimmung mit der Bundesministerin, die für die Angelegenheiten der Integration zuständig ist, themenspezifische Expertengruppen bilden. Zu diesen können auch Experten hinzugezogen werden, die nicht dem Expertenrat für Integration angehören.
+(3) Die Bundesministerin, die für die Angelegenheiten der Integration zuständig ist, stellt dem Expertenrat für Integration die zur Bewältigung der administrativen Tätigkeit notwendigen Personal- und Sacherfordernisse in Form einer Geschäftsstelle zur Verfügung. Die Mitglieder des Expertenrats erhalten für ihre Expertenratstätigkeit eine Aufwandsentschädigung sowie Ersatz ihrer Reisekosten. Der Expertenrat für Integration gibt sich eine Geschäftsordnung.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40193525","since":"2017-06-09"} -->
@@ -241,38 +244,38 @@ Die Erfüllung des Moduls 2 (§ 10) beinhaltet das Modul 1.
 (2) Der Expertenrat ist in seiner Tätigkeit unabhängig und weisungsfrei und nur an den durch dieses Gesetz begründeten Auftrag gebunden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40214341","since":"2019-06-01","amended_by":"BGBl. I Nr. 41/2019"} -->
+<!-- {"label":"§ 19","id":"NOR40244548","since":"2022-06-11","amended_by":"BGBl. I Nr. 76/2022"} -->
 
 **Integrationsbeirat**
 § 19. (1) Der Integrationsbeirat soll den umfassenden Wissens-, Informations- und Meinungsaustausch zu Integrationsfragen von allgemeiner Bedeutung fördern und zur kompetenzübergreifenden Vernetzung beitragen.
-(2) Die Mitglieder des Integrationsbeirats werden von der Bundesministerin für Europa, Integration und Äußeres für eine Funktionsdauer von fünf Jahren bestellt. Dem Integrationsbeirat gehören an
+(2) Die Mitglieder des Integrationsbeirats werden von der Bundesministerin, die für die Angelegenheiten der Integration zuständig ist, für eine Funktionsdauer von fünf Jahren bestellt. Dem Integrationsbeirat gehören an
 - 1. je ein Vertreter der Bundesministerien auf Vorschlag des jeweiligen Bundesministers;
 - 2. je ein Vertreter auf Vorschlag jedes Bundeslandes;
 - 3. je ein Vertreter auf Vorschlag des Österreichischen Gemeindebundes und des Österreichischen Städtebundes;
 - 4. je ein Vertreter auf Vorschlag der Bundesarbeitskammer, der Wirtschaftskammer Österreich, des Österreichischen Gewerkschaftsbundes, der Vereinigung der Österreichischen Industrie und der Präsidentenkonferenz der Landwirtschaftskammern Österreichs;
-- 5. ein Vertreter des Österreichischen Integrationsfonds sowie je ein Vertreter von fünf von der Bundesministerin für Europa, Integration und Äußeres bestimmten, ausschließlich humanitären oder kirchlichen Einrichtungen, die sich insbesondere der Integration widmen;
+- 5. ein Vertreter des Österreichischen Integrationsfonds sowie je ein Vertreter von fünf von der Bundesministerin, die für die Angelegenheiten der Integration zuständig ist, bestimmten, ausschließlich humanitären oder kirchlichen Einrichtungen, die sich insbesondere der Integration widmen;
 - 6. ein Vertreter des Flüchtlingshochkommissariats der Vereinten Nationen (UNHCR).
 (3) Der Vertreter des Österreichischen Integrationsfonds führt im Integrationsbeirat den Vorsitz und beruft dessen Sitzungen ein.
-(4) Die Bundesministerin für Europa, Integration und Äußeres stellt dem Integrationsbeirat die zur Bewältigung der administrativen Tätigkeit notwendigen Personal- und Sacherfordernisse zur Verfügung. Der Integrationsbeirat gibt sich eine Geschäftsordnung.
+(4) Die Bundesministerin, die für die Angelegenheiten der Integration zuständig ist, stellt dem Integrationsbeirat die zur Bewältigung der administrativen Tätigkeit notwendigen Personal- und Sacherfordernisse zur Verfügung. Der Integrationsbeirat gibt sich eine Geschäftsordnung.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40193527","since":"2017-06-09"} -->
+<!-- {"label":"§ 20","id":"NOR40244549","since":"2022-06-11","amended_by":"BGBl. I Nr. 76/2022"} -->
 
 **Aufgaben des Integrationsbeirats**
 § 20. (1) Der Integrationsbeirat
 - 1. dient der wechselseitigen Berichterstattung der im Beirat vertretenen Mitglieder über den Umsetzungsstand des Nationalen Aktionsplans für Integration und weiterer nationaler Integrationsstrategien in ihrem jeweiligen Zuständigkeitsbereich;
 - 2. diskutiert die Empfehlungen des Expertenrats für Integration sowie deren Umsetzung;
 - 3. diskutiert das Ergebnis des Integrationsmonitorings (§ 21) und kann dazu Stellung nehmen.
-(2) Die Mitglieder des Integrationsbeirats haben jährlich bis 15. März zum Zweck des Integrationsmonitorings die von § 21 Abs. 2 umfassten Daten des Vorjahres der Forschungskoordinationsstelle des Bundesministeriums für Europa, Integration und Äußeres anonymisiert zu übermitteln, sodass diese im Rahmen der ersten Sitzung des jeweiligen Kalenderjahres diskutiert werden können. Die Daten sind auf Anfrage in weiterer Folge den Mitgliedern des Integrationsbeirats vollständig zur Verfügung zu stellen.
+(2) Die Mitglieder des Integrationsbeirats haben jährlich bis 15. März zum Zweck des Integrationsmonitorings die von § 21 Abs. 2 umfassten Daten des Vorjahres der Forschungskoordinationsstelle des Bundesministeriums, das für die Angelegenheiten der Integration zuständig ist, anonymisiert zu übermitteln, sodass diese im Rahmen der ersten Sitzung des jeweiligen Kalenderjahres diskutiert werden können. Die Daten sind auf Anfrage in weiterer Folge den Mitgliedern des Integrationsbeirats vollständig zur Verfügung zu stellen.
 (3) Der Integrationsbeirat ist nur an den durch dieses Gesetz begründeten Auftrag gebunden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40214342","since":"2019-06-01","amended_by":"BGBl. I Nr. 41/2019"} -->
+<!-- {"label":"§ 21","id":"NOR40244550","since":"2022-06-11","amended_by":"BGBl. I Nr. 76/2022"} -->
 
 **2. Hauptstück**
 **Integrationsmonitoring und Integrationsforschung**
 **Integrationsmonitoring**
-§ 21. (1) Zum Zwecke einer kompetenzübergreifenden Vernetzung und einer aufeinander abgestimmten Integrationsstrategie der verschiedenen Integrationsakteure wird ein Integrationsmonitoring beim Bundesministerium für Europa, Integration und Äußeres eingerichtet.
+§ 21. (1) Zum Zwecke einer kompetenzübergreifenden Vernetzung und einer aufeinander abgestimmten Integrationsstrategie der verschiedenen Integrationsakteure wird ein Integrationsmonitoring beim Bundesministerium, das für die Angelegenheiten der Integration zuständig ist, eingerichtet.
 (2) Das Integrationsmonitoring hat unter der Voraussetzung, dass die Daten fristgerecht übermittelt werden (§ 20 Abs. 2), Daten aus den Bereichen Asyl und Aufenthalt, Schulbildung und Erwachsenenbildung, Sozialleistungen, Arbeitsmarkt, Deutschkurse, Werte- und Orientierungskurse und Wissenschaft zu enthalten:
 - 1. die Dauer von Verfahren über Anträge auf internationalen Schutz ab Antragstellung, die Anzahl der Anträge auf internationalen Schutz und auf Aufenthaltstitel aus berücksichtigungswürdigen Gründen gemäß AsylG 2005, der vom Bundesamt für Fremdenwesen und Asyl rechtskräftig zurück- bzw. abgewiesenen Anträge auf internationalen Schutz oder auf Aufenthaltstitel aus berücksichtigungswürdigen Gründen gemäß AsylG 2005 sowie der rechtskräftig zuerkannten Status der Asylberechtigten und subsidiär Schutzberechtigten, der erteilten Aufenthaltstitel aus berücksichtigungswürdigen Gründen gemäß AsylG 2005 und der unbegleiteten minderjährigen Asylantragsteller im vergangenen Kalenderjahr; jeweils aufgeschlüsselt nach Staatsangehörigkeit und Herkunftsstaat, Alter und Geschlecht;
 - 2. die Verteilung von asyl- und subsidiär schutzberechtigten Personen in Österreich nach Hauptwohnsitz, aufgeschlüsselt nach Gemeinden;
@@ -299,11 +302,11 @@ zu übermitteln.
 (5) Das Integrationsmonitoring wird in der ersten Sitzung des Integrationsbeirats im Kalenderjahr den Mitgliedern des Integrationsbeirats vorgestellt und diskutiert.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40193529","since":"2017-06-09"} -->
+<!-- {"label":"§ 22","id":"NOR40244551","since":"2022-06-11","amended_by":"BGBl. I Nr. 76/2022"} -->
 
 **Forschungskoordinationsstelle**
-§ 22. (1) Zum Zwecke eines umfassenden wissenschaftlichen Erkenntnisgewinns über die Integration von Personen ohne österreichische Staatsbürgerschaft wird eine Forschungskoordinationsstelle beim Bundesministerium für Europa, Integration und Äußeres eingerichtet.
-(2) Die Forschungskoordinationsstelle des Bundesministeriums für Europa, Integration und Äußeres
+§ 22. (1) Zum Zwecke eines umfassenden wissenschaftlichen Erkenntnisgewinns über die Integration von Personen ohne österreichische Staatsbürgerschaft wird eine Forschungskoordinationsstelle beim Bundesministerium, das für die Angelegenheiten der Integration zuständig ist, eingerichtet.
+(2) Die Forschungskoordinationsstelle des Bundesministeriums, das für die Angelegenheiten der Integration zuständig ist,
 - 1. fördert den wissenschaftlichen Erkenntnisgewinn in Integrationsangelegenheiten und kann zu diesem Zweck Forschungsprojekte durchführen oder in Auftrag geben;
 - 2. erfasst bestehendes Studienmaterial (§ 21 Abs. 2);
 - 3. nimmt eine Abstimmung der unterschiedlichen künftigen Forschungsmaßnahmen vor;
@@ -327,25 +330,24 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 500 Euro bis 2 50
 (5) Strafbehörde in den Fällen der Abs. 1 bis 4 ist die örtlich zuständige Bezirksverwaltungsbehörde.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40214344","since":"2019-06-01","amended_by":"BGBl. I Nr. 41/2019"} -->
+<!-- {"label":"§ 24","id":"NOR40244552","since":"2022-06-11","amended_by":"BGBl. I Nr. 76/2022"} -->
 
 **Datenverarbeitung**
-§ 24. (1) Der Österreichische Integrationsfonds ist als Verantwortlicher im Sinne der DSGVO ermächtigt, die von ihm rechtmäßig erlangten personenbezogenen Daten zu verarbeiten, soweit dies zum Zweck der Integration der Zielgruppen gemäß § 3 oder zum Nachweis ausreichender Sprachkenntnisse im Sinne des § 5 Abs. 7 Z 1 des Sozialhilfe-Grundsatzgesetzes erforderlich ist. Die in Frage kommenden Datenarten sind insbesondere: Namen, Geschlecht, Geburtsdatum und -ort, Wohnanschriften, Staatsangehörigkeit, Einreisedatum, Sozialversicherungsnummer, Aufenthaltsstatus, Gültigkeitsdauer der Aufenthaltsberechtigung bzw. des Aufenthaltstitels, Ausstellungsbehörden, Ausstellungsdaten und Nummern mitgeführter Dokumente, Kontaktdaten, Bankverbindung für die Durchführung der Kostenbeteiligung gemäß § 14, Sprachkenntnisse und Muttersprache, das bereichsspezifische Personenkennzeichen, Berufsausbildung, Arbeitsfähigkeit und Integrationsmaßnahmen sowie bei Beziehern von Leistungen im Rahmen des Sozialhilfe-Grundsatzgesetzes, ob die Vermittelbarkeit am österreichischen Arbeitsmarkt im Sinne dieses Grundsatzgesetzes anzunehmen ist.
+§ 24. (1) Der Österreichische Integrationsfonds ist als Verantwortlicher im Sinne der DSGVO ermächtigt, die von ihm rechtmäßig erlangten personenbezogenen Daten zu verarbeiten, soweit dies zum Zweck der Integration der Zielgruppen gemäß § 3 oder zum Nachweis ausreichender Sprachkenntnisse erforderlich ist. Die in Frage kommenden Datenarten sind insbesondere: Namen, Geschlecht, Geburtsdatum und -ort, Wohnanschriften, Staatsangehörigkeit, Einreisedatum, Sozialversicherungsnummer, Aufenthaltsstatus, Gültigkeitsdauer der Aufenthaltsberechtigung bzw. des Aufenthaltstitels, Ausstellungsbehörden, Ausstellungsdaten und Nummern mitgeführter Dokumente, Kontaktdaten, Bankverbindung für die Durchführung der Kostenbeteiligung gemäß § 14, Sprachkenntnisse und Muttersprache, das bereichsspezifische Personenkennzeichen, Berufsausbildung, Arbeitsfähigkeit und Integrationsmaßnahmen sowie bei Beziehern von Leistungen im Rahmen des Sozialhilfe-Grundsatzgesetzes, ob die Vermittelbarkeit am österreichischen Arbeitsmarkt im Sinne dieses Grundsatzgesetzes anzunehmen ist.
 (1a) Der Österreichische Integrationsfonds, die Behörden gemäß § 8 des Grundversorgungsgesetzes – Bund 2005 – GVG-B 2005, BGBl. Nr. 405/1991, und das Arbeitsmarktservice sind als gemeinsame Verantwortliche ermächtigt, die für die Erbringung von Leistungen im Zusammenhang mit der Durchführung von Integrationsmaßnahmen erforderlichen personenbezogenen Daten, insbesondere jene gemäß Abs. 1 mit Ausnahme der Bankverbindung, im Rahmen der Datenverarbeitung des § 8 GVG-B 2005 gemeinsam zu verarbeiten. Sofern der Bundesminister für Inneres für die jeweiligen Daten nicht selbst Verantwortlicher im Sinne dieser Bestimmung ist, übt er die Funktion des Auftragsverarbeiters gemäß Art. 28 DSGVO aus und hat in dieser Funktion die Datenschutzpflichten gemäß Art. 28 Abs. 3 lit. a bis h DSGVO wahrzunehmen.
 (1b) Die Erfüllung von Informations-, Auskunfts-, Berichtigungs-, Löschungs- und sonstigen Pflichten nach den Bestimmungen der DSGVO gegenüber der betroffenen Person obliegt jedem Verantwortlichen hinsichtlich jener personenbezogenen Daten, die im Zusammenhang mit den von ihm geführten Verfahren oder den von ihm gesetzten Maßnahmen verarbeitet werden. Nimmt eine betroffene Person ein ihr zustehendes Recht nach der DSGVO gegenüber einem Verantwortlichen wahr, der hierfür nicht zuständig ist, so hat dieser ein schriftliches Anbringen ohne unnötigen Aufschub auf Gefahr der betroffenen Person an den zuständigen Verantwortlichen weiterzuleiten oder im Fall eines mündlichen Anbringens die betroffene Person an diesen zu verweisen. Die betroffene Person ist über die Weiterleitung zu informieren.
 (2) Der Österreichische Integrationsfonds ist ermächtigt und auf Anfrage verpflichtet, die gemäß Abs. 1 oder 1a verarbeiteten personenbezogenen Daten an das Arbeitsmarktservice und die für die Erbringung der Leistungen der Sozialhilfe oder bedarfsorientierten Mindestsicherung zuständigen Stellen der Länder elektronisch zu übermitteln, soweit sie diese personenbezogenen Daten für die Vollziehung dieses Bundesgesetzes benötigen. An andere Einrichtungen des Bundes und der Länder hat er diese Daten zu übermitteln, soweit sie diese zur Durchführung der Integrationsförderung benötigen.
 (3) Personenbezogene Daten gemäß den §§ 4, 5, 6 und 16a sind unverzüglich zu löschen, wenn ein Verantwortlicher davon Kenntnis erlangt, dass die betroffene Person die österreichische Staatsbürgerschaft erworben hat. Jene personenbezogenen Daten über die Absolvierung einer B1-Prüfung des Österreichischen Integrationsfonds sind 20 Jahre nach erfolgreicher Absolvierung zu löschen. Darüber hinaus sind personenbezogene Daten sechs Jahre nach Ende der integrationsfördernden Maßnahmen und personenbezogene Daten nach dem 3. Hauptstück zehn Jahre nach Ende der Zertifizierung zu löschen, sofern sie nicht noch für andere gesetzlich übertragene Aufgaben oder in einem anhängigen Verfahren benötigt werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40214345","since":"2019-06-01","amended_by":"BGBl. I Nr. 41/2019"} -->
+<!-- {"label":"§ 25","id":"NOR40244553","since":"2022-06-11","amended_by":"BGBl. I Nr. 76/2022"} -->
 
 **Vollziehung**
 § 25. (1) Mit der Vollziehung
-(Anm.: Z 1 aufgehoben durch Art. III Z 44, BGBl. I Nr. 41/2019)
-- 2. des § 14 Abs. 3 ist die Bundesministerin für Europa, Integration und Äußeres im Einvernehmen mit dem Bundesminister für Finanzen,
-- 3. der übrigen Bestimmungen ist die Bundesministerin für Europa, Integration und Äußeres
+- 1. des § 14 Abs. 3 ist die Bundesministerin, die für die Angelegenheiten der Integration zuständig ist, im Einvernehmen mit dem Bundesminister für Finanzen,
+- 2. der übrigen Bestimmungen ist die Bundesministerin, die für die Angelegenheiten der Integration zuständig ist,
 betraut.
-(2) Der Österreichische Integrationsfonds ist in Wahrnehmung der ihm gemäß diesem Bundesgesetz übertragenen Aufgaben, mit Ausnahme des § 19 Abs. 3, der Bundesministerin für Europa, Integration und Äußeres gegenüber weisungsgebunden.
+(2) Der Österreichische Integrationsfonds ist in Wahrnehmung der ihm gemäß diesem Bundesgesetz übertragenen Aufgaben, mit Ausnahme des § 19 Abs. 3, der Bundesministerin, die für die Angelegenheiten der Integration zuständig ist, gegenüber weisungsgebunden.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40193533","since":"2017-06-09"} -->
