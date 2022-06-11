@@ -70,15 +70,15 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe bis
 (2) Wer als Veranwortlicher (§ 9 VStG) eines Rechtsträgers gemäß § 3 Abs. 1 Z 1 oder 2 gegen Beschlüsse der EIOPA gemäß Art. 16 Abs. 1 der Verordnung (EU) Nr. 1286/2014 oder gegen Bescheide oder Verordnungen der FMA gemäß Art. 17 Abs. 1 der Verordnung (EU) Nr. 1286/2014 verstößt, begeht eine Verwaltungsübertretung und ist von der FMA mit einer Geldstrafe bis zu 70 000 Euro zu bestrafen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40201132","since":"2018-04-25"} -->
+<!-- {"label":"§ 6","id":"NOR40244502","since":"2022-06-11","amended_by":"BGBl. I Nr. 74/2022"} -->
 
 **Strafbestimmungen betreffend juristische Personen**
 § 6. (1) Die FMA kann Geldstrafen gegen juristische Personen verhängen, wenn Personen, die entweder allein oder als Teil eines Organs der juristischen Person gehandelt haben und eine Führungsposition innerhalb der juristischen Person aufgrund
 - 1. der Befugnis zur Vertretung der juristischen Person,
 - 2. der Befugnis, Entscheidungen im Namen der juristischen Person zu treffen, oder
 - 3. einer Kontrollbefugnis innerhalb der juristischen Person
-innehaben, gegen eine der in § 5 Z 1 bis 7 angeführten Verpflichtungen verstoßen haben.
-(2) Juristische Personen können wegen eines der in § 5 Z 1 bis 7 angeführten Verstöße auch verantwortlich gemacht werden, wenn mangelnde Überwachung oder Kontrolle durch eine in Abs. 1 genannte Person die Begehung dieser Verstöße durch eine für die juristische Person tätige Person ermöglicht hat.
+innehaben, gegen eine der in § 5 Abs. 1 Z 1 bis 7 angeführten Verpflichtungen verstoßen haben.
+(2) Juristische Personen können wegen eines der in § 5 Abs. 1 Z 1 bis 7 angeführten Verstöße auch verantwortlich gemacht werden, wenn mangelnde Überwachung oder Kontrolle durch eine in Abs. 1 genannte Person die Begehung dieser Verstöße durch eine für die juristische Person tätige Person ermöglicht hat.
 (3) Die Geldstrafe gemäß Abs. 1 oder 2 beträgt
 - 1. bis zu 5 Millionen Euro oder
 - 2. bis zu 3 vH des jährlichen Gesamtumsatzes oder
