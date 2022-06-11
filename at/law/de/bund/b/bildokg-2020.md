@@ -163,6 +163,38 @@ automationsunterstützt im Rahmen einer Online-Abfrage unter Verwendung des bere
 - 20. andere für Vollzugsaufgaben an der Schule notwendige Daten gemäß Anlage 2.
 (Anm.: Abs. 2 bis 4 treten mit 1.9.2022 in Kraft)
 
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR40244501","since":"2022-06-11","amended_by":"BGBl. I Nr. 76/2022"} -->
+
+**Datenverarbeitungen zum Zweck des Schulbesuchs vertriebener junger Menschen aus der Ukraine**
+§ 5a. (1) Zum Zweck der Unterrichtsorganisation, der Sicherstellung der Erfüllung der allgemeinen Schulpflicht sowie der Gewährleistung des Rechtes auf Bildung gemäß Art. 2 des 1. Zusatzprotokolls der Europäischen Menschenrechtskonvention – EMRK, BGBl. Nr. 210/1958, haben die Leiterinnen und Leiter von Bildungseinrichtungen gemäß § 2 Z 1 und 2 wöchentlich der jeweils zuständigen Bildungsdirektion die Leiterinnen und Leiter von Zentrallehranstalten dem Bundesminister für Bildung, Wissenschaft und Forschung, im Wege der Bundesrechenzentrum GmbH (BRZ) als Auftragsverarbeiterin der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung im Sinne des Art. 4 Z 8 der Datenschutz-Grundverordnung nachstehend genannte personenbezogene Daten hinsichtlich jener Schülerinnen und Schüler mit ukrainischer Staatsangehörigkeit die ab dem 24. Februar 2022 in die Schule aufgenommen wurden, automationsunterstützt zu übermitteln:
+- 1. die Schulkennzahl,
+- 2. die Schulformkennzahl,
+- 3. ein bildungseinrichtungsspezifisches Personenkennzeichen,
+- 4. sofern vorhanden, die Sozialversicherungsnummer,
+- 5. die Namen (Vor- und Familiennamen),
+- 6. das Geburtsdatum,
+- 7. den Geburtsort,
+- 8. das Geschlecht,
+- 9. die Schulstufe,
+- 10. den Hauptwohnsitz und allfällige weitere Wohnadressen in Österreich,
+- 11. die Ausstellungsbehörde, das Ausstellungsdatum und die Ausstellungsnummer vorgelegter (Reise)Dokumente und
+- 12. die Kontaktdaten der Erziehungsberechtigten einschließlich jener für die elektronische Kommunikation gemäß § 70a SchUG.
+(2) Die Bildungsdirektionen haben die Daten gemäß Abs. 1 der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung im Wege der BRZ automationsunterstützt zu übermitteln.
+(3) Der Bundesminister oder die Bundesministerin für Inneres hat als Auftragsverarbeiter (Art. 4 Z 8 der Datenschutz-Grundverordnung) für die Meldebehörden als gemeinsame Verantwortliche (Art. 4 Z 7 in Verbindung mit Art. 26 der Datenschutz-Grundverordnung) gemäß § 16a Abs. 3 des Meldegesetzes 1991, BGBl. Nr. 9/1992, (MeldeG) aus dem Datenbestand des Zentralen Melderegisters (ZMR) der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung im Wege der BRZ wöchentlich automationsunterstützt einen Datenauszug hinsichtlich jener Personen mit ukrainischer Staatsbürgerschaft, zu denen ab dem Stichtag 24. Februar 2022 erstmalig ein Datensatz im ZMR angelegt wurde und die sich im siebenten bis 20. Lebensjahr befinden, zu übermitteln, der folgende Informationen enthält:
+- 1. die Namen (Vor- und Familiennamen),
+- 2. das Geburtsdatum,
+- 3. den Geburtsort,
+- 4. das Geschlecht,
+- 5. den Hauptwohnsitz und allfällige weitere die Wohnadressen in Österreich,
+- 6. soweit vorhanden: die Ausstellungsbehörde, das Ausstellungsdatum und die Ausstellungsnummer vorgelegter (Reise-)Dokumente.
+(4) Durch automationsunterstützten Abgleich der Daten gemäß Abs. 1 bis 3 werden wöchentlich jene Personen festgestellt, die
+- 1. in den Datenmeldungen gemäß Abs. 1 bis 3,
+- 2. ausschließlich in den Datenmeldungen gemäß Abs. 1 und 2,
+- 3. ausschließlich in den Datenmeldungen gemäß Abs. 3
+erfasst sind. Die Datensätze sind mit Ende des Schuljahres zu löschen.
+(5) Hinsichtlich der nur gemäß Abs. 4 Z 3 erfassten Personen hat die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung den Bildungsdirektionen im Wege der BRZ die entsprechenden Datensätze automationsunterstützt zu übermitteln. Diese haben sodann Vorkehrungen zur Sicherstellung (bei schulpflichtigen Schülerinnen und Schülern) bzw. Ermöglichung des Schulbesuchs zu treffen.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40230943","since":"2021-01-08"} -->
 
@@ -506,7 +538,7 @@ Anm. 1: Der Verfassungsgerichtshof hat mit Erkenntnis vom 7. Oktober 2025, G 26/
 vgl. BGBl. I Nr. 81/2025.)
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40230961","since":"2021-01-08"} -->
+<!-- {"label":"§ 22","id":"NOR40244500","since":"2022-06-11","amended_by":"BGBl. I Nr. 76/2022"} -->
 
 **Inkrafttreten**
 § 22. (1) Dieses Bundesgesetz tritt wie folgt in Kraft:
@@ -516,6 +548,7 @@ vgl. BGBl. I Nr. 81/2025.)
 (2) Abweichend vom Zeitpunkt des Inkrafttretens gemäß Abs. 1 sind
 - 1. § 8 sowie Anlage 6 auf abschließende Prüfungen, Externistenprüfungen, die einer abschließenden Prüfung entsprechen, sowie Berufsreifeprüfungen mit Haupttermin ab 2022 anzuwenden, sowie
 - 2. § 4 Abs. 3, 4 und 5, § 6, § 7, § 8, § 14 hinsichtlich der Bildungseinrichtungen gemäß § 2 Z 1, § 15 mit Ausnahme des Abs. 3, sowie die Anlagen 4, 5 und 6 bis zum Außerkrafttreten der Verordnungen aufgrund des Bildungsdokumentationsgesetzes, BGBl. I Nr. 12/2002, deren Weitergeltung als Bundesgesetze gemäß § 23 Abs. 3 festgelegt wurde, nicht anzuwenden.
+(3) Das Inhaltsverzeichnis sowie § 5a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2022 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40230962","since":"2021-01-08"} -->
