@@ -1024,21 +1024,23 @@ zu gewähren. Eine solche Maßnahme ist auch für die Sterbebegleitung von Schwi
 (8) Die Abs. 1 bis 7 sind abweichend von § 1 auf alle vertraglich Bediensteten des Bundes anzuwenden.
 
 ## § 29p
-<!-- {"label":"§ 29p","id":"NOR40241321","since":"2022-01-01","amended_by":"BGBl. I Nr. 224/2021"} -->
+<!-- {"label":"§ 29p","id":"NOR40244702","since":"2022-06-11","amended_by":"BGBl. I Nr. 81/2022"} -->
 
 **Dienstfreistellung wegen Zugehörigkeit zur COVID-19-Risikogruppe**
 § 29p. (1) Auf die Vertragsbedienstete oder den Vertragsbediensteten ist § 258 Abs. 1 bis 3 des Beamten-Kranken- und Unfallversicherungsgesetzes – B-KUVG, BGBl. Nr. 200/1967, sinngemäß anzuwenden.
 (2) Soweit ein Dritter, dem die oder der Vertragsbedienstete zur Dienstleistung zugewiesen ist, gegenüber dem Dienstgeber zum Ersatz oder zur Übernahme des Personalaufwands verpflichtet ist, ruht diese Verpflichtung für die Dauer einer Dienstfreistellung nach Abs. 1.
 (3) Die Verpflichtung zur Bemessung, Berechnung und Zahlbarstellung der Bezüge und von sonstigen Geldleistungen bleibt von Abs. 2 unberührt.
 (4) Abweichend von § 1 ist Abs. 1 auch auf andere Personen in einem vertraglichen Dienst- oder Ausbildungsverhältnis zum Bund anzuwenden.
-(5) Ab dem 1. Jänner 2022 kann der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung Zeiträume bis längstens 30. Juni 2022 festlegen, in denen eine Freistellung nach § 258 Abs. 3 B-KUVG möglich ist, wenn dies aufgrund der epidemiologischen Gesamtsituation erforderlich ist. Ab diesem Zeitpunkt dürfen nur mehr Personen nach § 258 Abs. 2 Z 1 und 2 B-KUVG freigestellt werden. (Anm. 1)
+(5) Ab dem 1. Jänner 2022 kann der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung Zeiträume bis längstens 31. Dezember 2022 festlegen, in denen eine Freistellung nach § 258 Abs. 3 B-KUVG möglich ist, wenn dies aufgrund der epidemiologischen Gesamtsituation erforderlich ist. Ab diesem Zeitpunkt dürfen nur mehr Personen nach § 258 Abs. 2 Z 1 und 2 B-KUVG freigestellt werden. (Anm. 1)
 (6) Auf Verlangen des Dienstgebers hat die oder der betroffene Vertragsbedienstete das durch die behandelnde Ärztin oder den behandelnden Arzt ausgestellte COVID-19-Risiko-Attest durch ein amtsärztliches Zeugnis oder den chef- und kontrollärztlichen Dienst der Versicherungsanstalt bestätigen zu lassen. Wird diesem Verlangen nicht innerhalb von zwei Wochen nachgekommen, so endet der Anspruch auf Freistellung nach § 258 Abs. 3 B-KUVG. Die Frist von zwei Wochen verlängert sich um die Dauer des Vorliegens eines von der oder dem Vertragsbediensteten nicht verschuldeten Hinderungsgrundes.
 (7) COVID-19-Risikoatteste, die vor dem 3. Dezember 2021 ausgestellt wurden, verlieren mit Ablauf des 31. Dezember 2021 ihre Gültigkeit. Wird eine Verordnung nach Abs. 5 erlassen, so besteht in den darin festgelegten Zeiträumen Anspruch auf Freistellung von der Dienstleistung und Fortzahlung des Bezuges, sofern die oder der betroffene Vertragsbedienstete ihrem oder seinem Dienstgeber ein nach dem 2. Dezember 2021 ausgestelltes COVID-19-Attest vorlegt und die Maßnahmen nach § 258 Abs. 3 Z 1 und 2 B-KUVG nicht möglich sind.
 (_________________
 Anm. 1: Freistellungen
 gemäß BGBl. II Nr. 592/2021 ab 1.1.2022 bis zum Ablauf des 31.3.2022
 gemäß BGBl. II Nr. 132/2022 ab 1.4.2022 bis zum Ablauf des 31.5.2022
-gemäß BGBl. II Nr. 205/2022 ab 1.6.2022 bis zum Ablauf des 30.6.2022)
+gemäß BGBl. II Nr. 205/2022 ab 1.6.2022 bis zum Ablauf des 30.6.2022
+gemäß BGBl. II Nr. 297/2022 ab 1.8.2022 bis zum Ablauf des 31.10.2022
+gemäß BGBl. II Nr. 409/2022 ab 1.11.2022 bis zum Ablauf des 31.12.2022)
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40212494","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
@@ -4271,7 +4273,7 @@ ist mit Zustimmung der Bundesministerin oder des Bundesministers für Kunst, Kul
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40241320","since":"2021-12-31","amended_by":"BGBl. I Nr. 224/2021"} -->
+<!-- {"label":"§ 100","id":"NOR40244703","since":"2022-06-11","amended_by":"BGBl. I Nr. 81/2022"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 100. (1) Es treten in Kraft:
@@ -4639,6 +4641,7 @@ Die im Bundesgesetz BGBl. I Nr. 32/2015 und im Bundesgesetz BGBl. I Nr. 65/2015 
 (98) In der Fassung der 2. Dienstrechts-Novelle 2021, BGBl. I Nr. 224/2021, treten in Kraft:
 - 1. Die den § 29p und den § 95 betreffenden Einträge im Inhaltsverzeichnis, § 11 Abs. 1, § 14 Abs. 1, § 22 Abs. 2, § 29p samt Überschrift, § 46 Abs. 1, § 46a Abs. 8 bis 11a, § 46b Abs. 3, § 46c Abs. 2, § 46e Abs. 2, § 46f, § 47 Abs. 4, § 47a, § 47b Abs. 2, § 48o Abs. 3 und 5, § 48p Abs. 2, § 48v Abs. 1, § 48w Abs. 1, § 49q Abs. 1 und 1a, § 49v Abs. 1, § 54a Abs. 4 und 4a, § 54e Abs. 1, § 56, § 56e Abs. 1, § 61, § 71 Abs. 1 und 2, § 72 Abs. 1 und 2, § 73 Abs. 2, § 74 Abs. 2, § 90e Abs. 1, § 90o Abs. 2, § 90p Abs. 2 bis 9, § 90q, § 90r Abs. 1 sowie § 95 Abs. 1 und 2 mit 1. Jänner 2022,
 - 2. § 40 Abs. 5 mit 1. September 2022.
+(99) § 29p Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2022 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (________________
 Anm. 1: Endtermin verlängert:
 gemäß BGBl. II Nr. 136/2021 bis zum Ablauf des 31.5.2021);
