@@ -13,19 +13,21 @@ language_status: "official"
 # Hochschul-Zulassungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40205027","since":"2018-07-13","amended_by":"BGBl. II Nr. 177/2018"} -->
+<!-- {"label":"§ 1","id":"NOR40244794","since":"2022-06-15","amended_by":"BGBl. II Nr. 220/2022"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
 **Geltungsbereich**
 § 1. (1) Diese Verordnung gilt für
 - 1. die Lehramtsstudien für die Sekundarstufe (Berufsbildung),
-- 2. den Hochschullehrgang zur Ausbildung von Erzieherinnen und Erziehern für die Freizeit an ganztägigen Schulformen (für Freizeitpädagogik) und
-- 3. den Hochschullehrgang zur Qualifikation für die Erteilung von Lernhilfe an ganztägigen Schulformen (für Erzieherinnen und Erzieher für die Lernhilfe)
+- 2. den Hochschullehrgang zur Ausbildung von Erzieherinnen und Erziehern für die Freizeit an ganztägigen Schulformen (für Freizeitpädagogik),
+- 3. den Hochschullehrgang zur Qualifikation für die Erteilung von Lernhilfe an ganztägigen Schulformen (für Erzieherinnen und Erzieher für die Lernhilfe),
+- 4. den Hochschullehrgang für Elementarpädagogik und
+- 5. Hochschullehrgänge, die als außerordentliche Masterstudien angeboten werden
 an öffentlichen und anerkannten privaten Pädagogischen Hochschulen gemäß § 1 des Hochschulgesetzes 2005, BGBl I Nr. 30/2006.
 (2) Diese Verordnung regelt die Grundsätze für
 - 1. das Verfahren zur Feststellung der Eignung sowie Zulassungsvoraussetzungen für Bachelorstudien für die Sekundarstufe (Berufsbildung) (Abschnitte 2 und 3),
-- 2. die Festlegung von Zulassungsvoraussetzungen für den Hochschullehrgang für Freizeitpädagogik und für den Hochschullehrgang für Erzieherinnen und Erzieher für die Lernhilfe (Abschnitt 3a) sowie
+- 2. die Festlegung von Zulassungsvoraussetzungen für den Hochschullehrgang für Freizeitpädagogik und für den Hochschullehrgang für Erzieherinnen und Erzieher für die Lernhilfe (Abschnitt 3a), für den Hochschullehrgang für Elementarpädagogik (Abschnitt 4) und Hochschullehrgänge, die als außerordentliche Masterstudien angeboten werden, (Abschnitt 5) sowie
 - 3. das Aufnahmeverfahren.
 
 ## § 2
@@ -37,7 +39,7 @@ an öffentlichen und anerkannten privaten Pädagogischen Hochschulen gemäß § 
 - 2. unter „Eignung“ das Vorliegen jener Dispositionen und Kompetenzen, die es erwarten lassen, dass die Aufnahmewerberin oder der Aufnahmewerber die Ausbildung erfolgreich durchlaufen, auf Grundlage dieser Ausbildung den Lehrberuf kompetent und berufszufrieden ausüben und sich kontinuierlich im Beruf weiter entwickeln wird.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40205029","since":"2018-07-13","amended_by":"BGBl. II Nr. 177/2018"} -->
+<!-- {"label":"§ 3","id":"NOR40244795","since":"2022-06-15","amended_by":"BGBl. II Nr. 220/2022"} -->
 
 **2. Abschnitt**
 **Eignung für das Lehramtsstudium für die Sekundarstufe (Berufsbildung)**
@@ -66,7 +68,7 @@ Die Feststellung der Eignung hat sich auf wissenschaftlich fundierte diagnostisc
     - bb) die erfolgreiche Ablegung einer Reifeprüfung und eine einschlägige Ausbildung,
   - b) für das Fächerbündel „fachpraktische Unterrichtsgegenstände“ die erfolgreiche Ablegung einer einschlägigen Meisterprüfung oder eine gleichwertige einschlägige Befähigung sowie
   - c) für die Fächerbündel gemäß lit. a und b je nach Festlegung durch das Hochschulkollegium die Absolvierung einer facheinschlägigen Berufspraxis;
-- 3. für den Fachbereich Information und Kommunikation sowie für den Fachbereich Ernährung:
+- 3. für den Fachbereich Information und Kommunikation (Angewandte Digitalisierung) sowie für den Fachbereich Ernährung:
   - a) für das Fächerbündel „fachtheoretische und fachpraktische Unterrichtsgegenstände“
     - aa) die erfolgreiche Ablegung einer Reife- und Diplomprüfung einer einschlägigen berufsbildenden höheren Schule oder
     - bb) die erfolgreiche Ablegung einer Reifeprüfung und eine gleichwertige einschlägige Befähigung sowie
@@ -76,7 +78,7 @@ Die Feststellung der Eignung hat sich auf wissenschaftlich fundierte diagnostisc
     - aa) die erfolgreiche Ablegung einer Reife- und Diplomprüfung einer einschlägigen berufsbildenden höheren Schule oder
     - bb) die erfolgreiche Ablegung einer Reifeprüfung und einschlägige Befähigung sowie
   - b) je nach Festlegung des Hochschulkollegiums die Absolvierung einer facheinschlägigen Berufspraxis oder Lehrpraxis von mindestens zwei Jahren;
-- 5. für den Fachbereich Erziehung – Bildung – Entwicklungsbegleitung:
+- 5. für den Fachbereich Erziehung, Bildungs- und Entwicklungsbegleitung:
   - a) für das Fächerbündel „fachtheoretische Unterrichtsgegenstände“ die erfolgreiche Absolvierung eines facheinschlägigen Studiums an einer postsekundären Bildungseinrichtung im Ausmaß von mindestens 240 ECTS-Anrechnungspunkten,
   - b) für das Fächerbündel „fachtheoretische und fachpraktische Unterrichtsgegenstände“ die erfolgreiche Ablegung einer Reife- und Diplomprüfung einer einschlägigen berufsbildenden höheren Schule sowie
   - c) für beide Fächerbündel je nach Festlegung des Hochschulkollegiums die Absolvierung einer facheinschlägigen Berufspraxis oder Lehrpraxis von mindestens zwei Jahren;
@@ -138,6 +140,30 @@ erfüllt, gilt abweichend von Abs. 2 und von den Verordnungen der Hochschulkolle
 (2) § 5 gilt sinngemäß.
 (3) Die Hochschulkollegien haben nach den Anforderungen des Curriculums durch Verordnung die erforderlichen näheren Festlegungen zu Abs. 1 Z 2 sowie zum Aufnahmeverfahren zu treffen. § 3 Abs. 3 Z 1 findet hinsichtlich der Anforderungen an die persönliche und leistungsbezogene Eignung Anwendung.
 
+## § 12
+<!-- {"label":"§ 12","id":"NOR40244797","since":"2022-06-15","amended_by":"BGBl. II Nr. 220/2022"} -->
+
+**4. Abschnitt**
+**Hochschullehrgang für Elementarpädagogik**
+**Festlegung der Zulassungsvoraussetzungen**
+§ 12. Zum Hochschullehrgang für Elementarpädagogik sind Personen zuzulassen, die eines der folgenden fachlich in Frage kommenden Studien im Umfang von mindestens 180 ECTS-Anrechnungspunkten an einer anerkannten postsekundären Bildungseinrichtung absolviert haben:
+- 1. Lehramt Primarstufe oder Lehramt für Volksschulen,
+- 2. Lehramt Primarstufe mit Schwerpunkt Inklusive Pädagogik oder Lehramt für Sonderschulen,
+- 3. Pädagogik,
+- 4. Erziehungswissenschaften oder
+- 5. Bildungswissenschaften.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40244798","since":"2022-06-15","amended_by":"BGBl. II Nr. 220/2022"} -->
+
+**5. Abschnitt**
+**Hochschullehrgänge, die als außerordentliche Masterstudien angeboten werden**
+**Fachlich in Frage kommenden Studien gleichzuhaltende Ausbildungen**
+§ 13. Als fachlich in Frage kommenden Studien gemäß § 52f Abs. 2a Z 2 HG gleichzuhaltende Ausbildungen werden festgelegt:
+- 1. eine abgeschlossene Ausbildung für ein Lehramt an einer Pädagogischen Akademie,
+- 2. eine abgeschlossene Ausbildung für ein Lehramt an einer Berufspädagogischen Akademie,
+- 3. eine abgeschlossene Ausbildung für ein Lehramt an einer Religionspädagogischen Akademie.
+
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40205035","since":"2018-07-13","amended_by":"BGBl. II Nr. 177/2018"} -->
 
@@ -147,7 +173,7 @@ erfüllt, gilt abweichend von Abs. 2 und von den Verordnungen der Hochschulkolle
 § 14. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem In-Kraft-Treten der letzten in § 15 angeführten Novelle dieser Verordnung dieser Verordnung geltenden Fassung anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40205036","since":"2018-07-13","amended_by":"BGBl. II Nr. 177/2018"} -->
+<!-- {"label":"§ 15","id":"NOR40244796","since":"2022-06-15","amended_by":"BGBl. II Nr. 220/2022"} -->
 
 **In-Kraft-Treten**
 § 15. (1) Diese Verordnung tritt mit 1. Oktober 2007 in Kraft.
@@ -163,3 +189,4 @@ Werden Bachelor- oder Masterstudien gemäß § 80 Abs. 8 Z 3 und 4 des Hochschul
 (4) Für das Inkrafttreten der durch die Verordnung BGBl. II Nr. 177/2018 geänderten oder eingefügten Bestimmungen und das Außerkrafttreten der durch diese Verordnung entfallenen Bestimmungen gilt Folgendes:
 - 1. Der Titel, die Abschnittsüberschrift des 2. Abschnitts im Inhaltsverzeichnis, die den 3a. Abschnitt betreffenden Zeilen im Inhaltsverzeichnis, die §§ 1 und 2 samt Überschriften, die Überschrift des 2. Abschnitts, § 3, § 4, § 5 samt Überschrift, § 10, § 11 sowie der 3a. Abschnitt und § 14 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 - 2. Die den § 7 betreffende Zeile im Inhaltsverzeichnis und die den 4. und 5. Abschnitt betreffenden Zeilen im Inhaltsverzeichnis, § 7 samt Überschrift sowie der 4. und der 5. Abschnitt treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt außer Kraft.
+(5) Der Titel, die den 4. und 5. Abschnitt betreffenden Zeilen im Inhaltsverzeichnis, § 1, § 3 Abs. 2 Z 3 und 5 sowie der 4. und 5. Abschnitt in der Fassung der Verordnung BGBl. II Nr. 220/2022 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
