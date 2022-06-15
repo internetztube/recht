@@ -21,7 +21,7 @@ language_status: "official"
 § 1. Diese Verordnung gilt für Schiffsausrüstung, die auf österreichischem Hoheitsgebiet hergestellt oder in Verkehr gebracht wird und mit der Seeschiffe ausgestattet werden, die unter den Geltungsbereich der internationalen Übereinkommen (§ 2 Z 2) fallen und die Flagge eines Mitgliedstaates der Europäischen Union führen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40198889","since":"2017-11-14"} -->
+<!-- {"label":"§ 2","id":"NOR40244804","since":"2022-06-15","amended_by":"BGBl. II Nr. 226/2022"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieser Verordnung gilt als
@@ -38,7 +38,7 @@ language_status: "official"
   - e) dem Europäischen Komitee für elektrotechnische Normung (Cenelec),
   - f) der Internationalen Fernmelde-Union (ITU),
   - g) dem Europäischen Institut für Telekommunikationsnormen (ETSI),
-  - h) der Europäischen Kommission gemäß Art. 8 und Art. 27 Abs. 6 der Richtlinie 2014/90/EU über Schiffsausrüstung und zur Aufhebung der Richtlinie 96/98/EG, ABl. Nr. L 257 vom 28.08.2014 S. 146,
+  - h) der Europäischen Kommission gemäß Art. 8 und Art. 27 Abs. 6 der Richtlinie 2014/90/EU über Schiffsausrüstung und zur Aufhebung der Richtlinie 96/98/EG, ABl. Nr. L 257 vom 28.08.2014 S. 146, in der Fassung der Delegierten Richtlinie (EU) 2021/1206 zur Änderung des Anhangs III der Richtlinie 2014/90/EU über Schiffsausrüstung hinsichtlich der geltenden Norm für die von den Konformitätsbewertungsstellen für Schiffsausrüstung eingesetzten Labors, ABl. Nr. L 261 vom 22.7.2021 S 145,
   - i) den Regelungsbehörden, die in den Abkommen über die gegenseitige Anerkennung, denen die Europäische Union beigetreten ist, anerkannt sind;
 - 4. „internationale Instrumente“: die internationalen Übereinkommen einschließlich der Entschließungen und Rundschreiben der IMO zur Umsetzung dieser Übereinkommen sowie die Prüfnormen;
 - 5. „notifizierte Konformitätsbewertungsstelle“: eine der Europäischen Kommission gemäß der Richtlinie 2014/90/EU notifizierte Stelle, die Konformitätsbewertungen durchführt;
@@ -192,12 +192,14 @@ language_status: "official"
 (4) Die Konformitätsbewertungsstellen halten die einschlägigen Unterlagen über die Bewertung der Qualifikation des Zweig- oder des Subunternehmens und die ausgeführten Arbeiten für die Behörde bereit.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40198904","since":"2017-11-14"} -->
+<!-- {"label":"§ 17","id":"NOR40244805","since":"2022-06-15","amended_by":"BGBl. II Nr. 226/2022"} -->
 
 **5. Abschnitt**
 **Schlussbestimmungen**
 **Umsetzung von Rechtsakten der Europäischen Gemeinschaft**
-§ 17. Durch diese Verordnung wird die Richtlinie 2014/90/EU in österreichisches Recht umgesetzt.
+§ 17. Durch diese Verordnung werden folgende Richtlinien der Europäischen Union in österreichisches Recht umgesetzt:
+- 1. Richtlinie 2014/90/EU über Schiffsausrüstung und zur Aufhebung der Richtlinie 96/98/EG des Rates, ABl. Nr. L 257 vom 28.8.2014 S 146,
+- 2. Delegierte Richtlinie (EU) 2021/1206 zur Änderung des Anhangs III der Richtlinie 2014/90/EU über Schiffsausrüstung hinsichtlich der geltenden Norm für die von den Konformitätsbewertungsstellen für Schiffsausrüstung eingesetzten Labors, ABl. Nr. L 261 vom 22.7.2021 S 145.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40198905","since":"2017-11-14"} -->
