@@ -255,7 +255,7 @@ Die Meldungen gemäß dieser Ziffer sind mit Stand an den Meldestichtagen gemä�
 - 6. soweit auf Bestimmungen der Verordnung (EU) 2015/534 verwiesen wird, bezieht sich dies auf die Verordnung (EU) 2015/534 über die Meldung aufsichtlicher Finanzinformationen (EZB/2015/13), ABl. Nr. L 86 vom 31.03.2015 S. 13, in der Fassung der Verordnung (EU) 2021/943, ABl. Nr. L 210 vom 14.06.2021 S. 1.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40241813","since":"2022-02-01","amended_by":"BGBl. II Nr. 36/2022"} -->
+<!-- {"label":"§ 17","id":"NOR40244859","since":"2022-06-18","amended_by":"BGBl. II Nr. 230/2022"} -->
 
 **Übergangs- und Schlussbestimmungen**
 § 17. (1) Diese Verordnung tritt mit 1. Jänner 2007 in Kraft. § 5 Abs. 1 Z 1 sowie die §§ 7 bis 14, ausgenommen § 9 Abs. 1 Z 4 in Verbindung mit § 10, und § 13 Abs. 1 Z 3 sind erstmalig auf Meldungen zum Stichtag 31. März 2008 anzuwenden.
@@ -280,6 +280,10 @@ Die Meldungen gemäß dieser Ziffer sind mit Stand an den Meldestichtagen gemä�
 (20) § 5 Abs. 1 Z 4 und § 14a Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 102/2021 treten mit 1. Jänner 2022 in Kraft und sind erstmals auf Meldungen anwendbar, deren Meldestichtage nach dem 31. Dezember 2021 liegt.
 (21) § 5 Abs. 1 Z 2 und die Anlage A3c treten mit Ablauf des 30. September 2021 außer Kraft und sind letztmals auf Meldungen anwendbar, deren Meldestichtag vor dem 1. Oktober 2021 liegt. § 6, § 6a Abs. 2 Z 1 lit. a, § 6b Abs. 1, § 14a Abs. 2 letzter Satz (Anm. 1), § 14b Abs. 1, § 16a samt Überschrift sowie die Anlagen I2a und I2b in der Fassung der Verordnung BGBl. II Nr. 432/2021 treten mit 30. Dezember 2021 in Kraft. § 5 Abs. 1 Z 3, § 7 Abs. 1, § 9 Abs. 1 und 2, § 10 Abs. 1, § 10a, § 10b Abs. 1, § 10b Abs. 1 Z 1, § 10c Abs. 1 und 2, § 10d Abs. 1, § 11a, § 12 Abs. 1, § 13 Abs. 1 und 2, § 14a Abs. 1, § 14b Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 432/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (22) § 6a Abs. 2 Z 5, 6 und 7, § 16a Z 1 und 3 sowie § 17 Abs. 19 in der Fassung der Verordnung BGBl. II Nr. 36/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(23) § 6a Abs. 2 Z 1 lit. c sublit. bb, 6a Abs. 2 Z 1a, 5 bis 7 und 12 bis 14, § 16a Z 6 und 7 sowie die Anlage H in der Fassung der Verordnung BGBl. II Nr. 230/2022 treten mit 1. Oktober 2022 in Kraft und sind erstmalig auf Meldungen zum Stichtag 31. Dezember 2022 anzuwenden. Abweichend von § 6a Abs. 1 und 4 ist
+- 1. für den Zeitraum 1. Juli 2022 bis 30. September 2022 mit Stichtag 30. September 2022 sowie
+- 2. für den Zeitraum 1. Oktober 2022 bis 31. Dezember 2022 mit Stichtag 31. Dezember 2022
+eine Meldung gemäß § 6a Abs. 1 zu erstatten. Für den Zeitraum von 1. Juli bis 31. Dezember 2022 ist keine über Z 1 und 2 hinausgehende halbjährliche Meldung zu erstatten.
 (__________________
 Anm. 1: richtig wäre „§ 14a Abs. 2 vorletzter und letzter Satz“)
 
