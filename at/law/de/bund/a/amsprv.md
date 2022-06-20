@@ -35,7 +35,7 @@ umfasst den im Folgenden festgelegten Zuständigkeitsbereich der jeweiligen regi
 - 9. Arbeitsmarktservice Wien in Wien für das Bundesland Wien.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40213662","since":"2019-07-01","amended_by":"BGBl. II Nr. 76/2019"} -->
+<!-- {"label":"§ 3","id":"NOR40244119","since":"2022-06-20","amended_by":"BGBl. II Nr. 183/2022"} -->
 
 § 3. Die regionalen Geschäftsstellen (RGS) des Arbeitsmarktservice sind für folgende Bereiche zuständig:
 - 1. im Bereich der LGS Burgenland
@@ -97,9 +97,10 @@ umfasst den im Folgenden festgelegten Zuständigkeitsbereich der jeweiligen regi
 - 5. im Bereich der LGS Salzburg:
   - a) Arbeitsmarktservice Bischofshofen in Bischofshofen für den politischen Bezirk Sankt Johann im Pongau
   - b) Arbeitsmarktservice Hallein in Hallein für den politischen Bezirk Hallein
-  - c) Arbeitsmarktservice Salzburg in Salzburg für die Stadt Salzburg und den politischen Bezirk Salzburg-Umgebung
-  - d) Arbeitsmarktservice Tamsweg in Tamsweg für den politischen Bezirk Tamsweg
-  - e) Arbeitsmarktservice Zell am See in Zell am See für den politischen Bezirk Zell am See
+  - c) Arbeitsmarktservice Salzburg-Stadt in Salzburg für die Stadt Salzburg
+  - d) Arbeitsmarktservice Salzburg-Umgebung in Salzburg für den politischen Bezirk Salzburg-Umgebung
+  - e) Arbeitsmarktservice Tamsweg in Tamsweg für den politischen Bezirk Tamsweg
+  - f) Arbeitsmarktservice Zell am See in Zell am See für den politischen Bezirk Zell am See
 - 6. im Bereich der LGS Steiermark
   - a) Arbeitsmarktservice Bruck an der Mur in Bruck an der Mur für den Gerichtsbezirk Bruck an der Mur
   - b) Arbeitsmarktservice Deutschlandsberg in Deutschlandsberg für den politischen Bezirk Deutschlandsberg
