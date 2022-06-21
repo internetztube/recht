@@ -87,13 +87,14 @@ die in das Gesundheitsberuferegister eingetragen sind, anzuwenden.
 § 5. Der Berufsausweis dient ausschließlich dem Nachweis der Berufsberechtigung. Dies ist am Berufsausweis zu vermerken.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40234896","since":"2021-06-09","amended_by":"BGBl. II Nr. 251/2021"} -->
+<!-- {"label":"§ 6","id":"NOR40244891","since":"2022-06-21","amended_by":"BGBl. II Nr. 233/2022"} -->
 
 **Inkrafttreten**
 § 6. (1) Diese Verordnung tritt mit 1. Juli 2018 in Kraft.
 (2) Mit 1. Juli 2021 treten
 - 1. § 2 Abs. 4 und die Anlage in der Fassung der Verordnung BGBl. II Nr. 251/2021 in Kraft sowie
 - 2. § 3 Z 1 lit. d außer Kraft.
+(3) § 1 Abs. 1 und § 4 Abs. 1 Z 11 in der Fassung der Verordnung BGBl. II Nr. 233/2022 treten mit 1. Juli 2022 in Kraft.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40198792","since":"2018-07-01"} -->
