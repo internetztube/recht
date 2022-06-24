@@ -197,18 +197,18 @@ vorzulegen. Weiters sind die Unabhängigkeit, Unparteilichkeit, der Ausschluss j
 § 15. Bei den in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40233632","since":"2021-05-11","amended_by":"BGBl. II Nr. 213/2021"} -->
+<!-- {"label":"§ 16","id":"NOR40245035","since":"2022-06-24","amended_by":"BGBl. II Nr. 239/2022"} -->
 
 **Inkrafttreten und Übergangsbestimmung**
 § 16. (1) Diese Verordnung tritt mit 20. Juli 2011 in Kraft. Mit dem Inkrafttreten dieser Verordnung tritt die Spielzeugverordnung, BGBl. Nr. 823/1994, geändert durch BGBl. II Nr. 245/2003, außer Kraft.
 (2) Spielzeug, das mit Ausnahme der Anforderungen in Anlage 2 Teil III sämtliche Anforderungen dieser Verordnung erfüllt, sofern dieses Spielzeug die Anforderungen in Anlage 2 Teil II Z 3 der Spielzeugverordnung, BGBl. Nr. 823/1994 erfüllt, darf bis zum Abbau der Bestände in Verkehr belassen werden, sofern es vor dem 20. Juli 2013 erstmalig in Verkehr gebracht wurde.
-(3) Spielzeug, das hinsichtlich Aluminium nicht der Anlage 2 Teil III Z 12, sondern den bisher geltenden Bestimmungen entspricht, darf noch bis 19. Mai 2021 in Verkehr gebracht und belassen werden. Spielzeug, das hinsichtlich Formaldehyd nicht der Anlage 2 Anhang C dieser Verordnung, sondern den bisher geltenden Bestimmungen entspricht, darf noch bis 20. Mai 2021 in Verkehr gebracht und belassen werden.
+(3) Spielzeug, das nicht der Anlage 2 Teil III Z 10 erster oder dritter Absatz in der Fassung der Verordnung BGBl. II Nr. 239/2022, sondern den bisher geltenden Bestimmungen entspricht, darf noch bis 4. Juli 2022 in Verkehr gebracht und belassen werden. Spielzeug, das nicht Anhang C der Anlage 2 in der Fassung der Verordnung BGBl. II Nr. 239/2022, sondern den bisher geltenden Bestimmungen entspricht, darf noch bis 4. Dezember 2022 in Verkehr gebracht und belassen werden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40233633","since":"2021-05-11","amended_by":"BGBl. II Nr. 213/2021"} -->
+<!-- {"label":"§ 17","id":"NOR40245036","since":"2022-06-24","amended_by":"BGBl. II Nr. 239/2022"} -->
 
 **Umsetzungshinweis**
-§ 17. Durch diese Verordnung wird die Richtlinie 2009/48/EG über die Sicherheit von Spielzeug, ABl. Nr. L 170 vom 30.06.2009, S. 1, in der Fassung der Richtlinie (EU) 2019/1929, ABl. Nr. L 299 vom 20.11.2019, S. 51, in österreichisches Recht umgesetzt.
+§ 17. Durch diese Verordnung wird die Richtlinie 2009/48/EG über die Sicherheit von Spielzeug, ABl. Nr. L 170 vom 30.06.2009 S. 1, in der Fassung der Richtlinie (EU) 2021/903, ABl. Nr. L 197 vom 04.06.2021 S. 110, in österreichisches Recht umgesetzt.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40172517","since":"2015-07-10","amended_by":"BGBl. II Nr. 195/2015"} -->
@@ -241,7 +241,7 @@ vorzulegen. Weiters sind die Unabhängigkeit, Unparteilichkeit, der Ausschluss j
 - 19. Mode-Accessoires für Kinder, die nicht für den Gebrauch beim Spielen gedacht sind.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40233634","since":"2021-05-11","amended_by":"BGBl. II Nr. 213/2021"} -->
+<!-- {"label":"Anl. 2","id":"NOR40245037","since":"2022-06-24","amended_by":"BGBl. II Nr. 239/2022"} -->
 
 **Anlage 2**
 **Besondere Sicherheitsanforderungen**
@@ -355,20 +355,83 @@ entsprechen.
 | (53) | Isoeugenol | 97-54-1 |
 | (54) | Eichenmoosextrakt | 90028-68-5 |
 | (55) | Baummoosextrakt | 90028-67-4 |
+| (56) | Atranol (2,6-Dihydroxy-4-methyl-benzaldehyd) | 526-37-4 |
+| (57) | Chloratranol (3-Chlor-2,6-dihydroxy-4-methyl-benzaldehyd) | 57074-21-2 |
+| (58) | Methylheptincarbonat | 111-12-6 |
 Allerdings dürfen Spuren dieser Duftstoffe vorhanden sein, sofern dies auch bei Einhaltung der guten Herstellungspraxis technisch unvermeidlich ist und sofern 100 mg/kg nicht überschritten werden.
 Ferner müssen die Bezeichnungen der folgenden allergenen Duftstoffe auf dem Spielzeug, einem daran befestigten Etikett, der Verpackung oder einem Begleitzettel angegeben werden, wenn sie einem Spielzeug in Konzentrationen von mehr als 100 mg/kg im Spielzeug oder Teilen davon zugesetzt werden:
 | Nr. | Bezeichnung des allergenen Duftstoffs | CAS-Nummer |
 | (1) | Anisylalkohol | 105-13-5 |
 | (2) | Benzylbenzoat | 120-51-4 |
 | (3) | Benzylcinnamat | 103-41-3 |
-| (4) | Citronellol | 106-22-9 |
+| (4) | Citronellol | 106-22-9; 1117-61-9; 7540-51-4 |
 | (5) | Farnesol | 4602-84-0 |
 | (6) | Hexylzimtaldehyd | 101-86-0 |
 | (7) | Lilial | 80-54-6 |
 | (8) | d-Limonen | 5989-27-5 |
 | (9) | Linalool | 78-70-6 |
-| (10) | Methylheptincarbonat | 111-12-6 |
 | (11) | 3-Methyl-4-(2,6,6-trimethyl-2-cyclohexen-1-yl)-3-buten-2-on | 127-51-5 |
+| (12) | Acetylcedren | 32388-55-9 |
+| (13) | Amylsalicylat | 2050-08-0 |
+| (14) | trans-Anethol | 4180-23-8 |
+| (15) | Benzaldehyd | 100-52-7 |
+| (16) | Campher | 76-22-2; 464-49-3 |
+| (17) | Carvon | 99-49-0; 6485-40-1; 2244-16-8 |
+| (18) | Beta-Caryophyllen (ox.) | 87-44-5 |
+| (19) | Rosen-Keton-4 (Damascenon) | 23696-85-7 |
+| (20) | Alpha-Damascon (TMCHB) | 43052-87-5; 23726-94-5 |
+| (21) | Cis-beta-Damascon | 23726-92-3 |
+| (22) | Delta-Damascon | 57378-68-4 |
+| (23) | Dimethylbenzylcarbinylacetat (DMBCA) | 151-05-3 |
+| (24) | Hexadecanolacton | 109-29-5 |
+| (25) | Hexamethylindenopyran | 1222-05-5 |
+| (26) | (DL)-Limonen | 138-86-3 |
+| (27) | Linalylacetat | 115-95-7 |
+| (28) | Menthol | 1490-04-6; 89-78-1; 2216-51-5 |
+| (29) | Methylsalicylat | 119-26-8 |
+| (30) | 3-Methyl-5-(2,2,3-trimethyl-3-cyclopenten-1-yl)pent-4-en-2-ol | 67801-20-1 |
+| (31) | alpha-Pinen | 80-56-8 |
+| (32) | beta-Pinen | 127-91-3 |
+| (33) | Propylidenphthalid | 17369-59-4 |
+| (34) | Salicylaldehyd | 90-02-8 |
+| (35) | alpha-Santalol | 115-71-9 |
+| (36) | beta-Santalol | 77-42-9 |
+| (37) | Sclareol | 515-03-7 |
+| (38) | alpha-Terpineol | 10482-56-1; 98-55-5 |
+| (39) | Terpineol (Isomerengemisch) | 8000-41-7 |
+| (40) | Terpinolen | 586-62-9 |
+| (41) | Tetramethylacetyloctahydronaphthalene | 54464-57-2; 54464-59-4; 68155-66-8; 68155-67-9 |
+| (42) | Trimethylbenzolpropanol (Majantol) | 102694-68-4 |
+| (43) | Vanillin | 121-33-5 |
+| (44) | Cananga odorata und Ylang-Ylang-Öl | 83863-30-3; 8006-81-3 |
+| (45) | Rindenöl aus Cedrus Atlantica | 92201-55-3; 8000-27-9 |
+| (46) | Blätteröl aus chinesischem Zimtkassie | 8007-80-5 |
+| (47) | Rindenöl aus Ceylonzimt | 84649-98-9 |
+| (48) | Blütenöl aus der Bitterorange | 8016-38-4 |
+| (49) | Fruchtschalenöl aus der Bitterorange | 72968-50-4 |
+| (50) | Fruchtschalenöl aus dem Bergamottenbaum, ausgepresst | 89957-91-5 |
+| (51) | Fruchtschalenöl aus Zitronen, ausgepresst | 84929-31-7 |
+| (52) | Fruchtschalenöl aus Orangen der Art Citrus sinensis (Syn.: Aurantium dulcis), ausgepresst | 97766-30-8; 8028-48-6 |
+| (53) | Öle aus Zitronengras der Arten Cymbopogon citratus/schoenanthus) | 89998-14-1; 8007-02-01; 89998-16-3 |
+| (54) | Blätteröl aus Eukalyptus der Art Eucalyptus spp. | 92502-70-0; 8000-48-4 |
+| (55) | Blatt/Blütenöl aus der Gewürznelke Eugenia caryophyllus) | 8000-34-8 |
+| (56) | Echter Jasmin (Jasminum grandiflorum/officinale) | 84776-64-7; 90045-94-6; 8022-96-6 |
+| (57) | Virginischer Wacholder (Juniperus virginiana) | 8000-27-9; 85085-41-2 |
+| (58) | Fruchtöl aus echtem Lorbeer | 8007-48-5 |
+| (59) | Blätteröl aus echtem Lorbeer | 8002-41-3 |
+| (60) | Kernöl aus echtem Lorbeer | 84603-73-6 |
+| (61) | Lavendel | 91722-69-9 |
+| (62) | Echter Lavendel | 84776-65-8 |
+| (63) | Pfefferminze | 8006-90-4; 84082-70-2 |
+| (64) | Grüne Minze | 84696-51-5 |
+| (65) | Narzisse | Verschiedene, einschließlich 90064-25-8 |
+| (66) | Duftgeranie | 90082-51-2; 8000-46-2 |
+| (67) | Bergkiefer | 90082-72-7 |
+| (68) | Zwergkiefer | 97676-05-6 |
+| (69) | Indisches Patschuli | 8014-09-3; 84238-39-1 |
+| (70) | Rosenblütenöl | Verschiedene, einschließlich 8007-01-0, 93334-48-6, 84696-47-9, 84604-12-6, 90106-38-0, 84604-13-7, 92347-25-6 |
+| (71) | Sandelholzbaum | 84787-70-2; 8006-87-9 |
+| (72) | Terpentinöl | 8006-64-2; 9005-90-7; 8052-14-0 |
 - 11. Die Verwendung der Duftstoffe, die in den Nummern 41 bis 55 der in Z 10 erster Absatz angeführten Liste enthalten sind, sowie der Duftstoffe, die in den Nummern 1 bis 11 der in Z 10 dritter Absatz dieser Nummer angeführten Liste enthalten sind, sind in Brettspielen für den Geruchssinn, Kosmetikkoffern und Spielen für den Geschmackssinn erlaubt, sofern
   - a) diese Duftstoffe klar auf der Verpackung gekennzeichnet sind und auf der Verpackung der in Anlage 5 Teil B Z 10 genannte Warnhinweis enthalten ist,
   - b) gegebenenfalls die damit von dem Kind gemäß der Gebrauchsanweisung hergestellten Produkte den Anforderungen der Kosmetikverordnung entsprechen, und
@@ -468,6 +531,7 @@ Ab dem 1. Juni 2015 gilt Artikel 46 Absatz 3 der Richtlinie 2009/48/EG für Gemi
 | 2-Methylisothiazolin-3(2H)-on | 2682-20-4 | 0,25 mg/kg (Gehaltsgrenzwert) in wässrigem Spielzeugmaterial |
 | Phenol | 108-95-2 | 5 mg/l (Migrationsgrenzwert) in polymeren Materialien entsprechend den Verfahren nach EN 71-10:2005 und EN 71-11:2005 10 mg/kg (Gehaltsgrenzwert) als Konservierungsmittel entsprechend den Verfahren nach EN 71-10:2005 und EN 71-11:2005 |
 | Formaldehyd | 50-00-0 | 1,5 mg/l (Migrationsgrenzwert) in polymeren Materialien für Spielzeug 0,1 ml/m3 (Emissionsgrenzwert) in Materialien aus Kunstharzpressholz für Spielzeug 30 mg/kg (Gehaltsgrenzwert) in Textilmaterialien für Spielzeug 30 mg/kg (Gehaltsgrenzwert) in Ledermaterialien für Spielzeug 30 mg/kg (Gehaltsgrenzwert) in Papiermaterialien für Spielzeug 10 mg/kg (Gehaltsgrenzwert) in wasserbasierten Materialien für Spielzeug. |
+| Anilin | 62-53-3 | 30 mg/kg nach reduktiver Spaltung in Textilmaterialien für Spielzeug und Ledermaterialien für Spielzeug 10 mg/kg als freies Anilin in Fingerfarben 30 mg/kg nach reduktiver Spaltung in Fingerfarben |
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40129607","since":"2011-07-20"} -->
