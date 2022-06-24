@@ -29,11 +29,12 @@ language_status: "official"
 - 8. Anlage H: alle sonstigen Grenzübergangsstellen zu Ungarn.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40214362","since":"2019-05-10","amended_by":"BGBl. II Nr. 115/2019"} -->
+<!-- {"label":"§ 2","id":"NOR40245022","since":"2022-06-24","amended_by":"BGBl. II Nr. 237/2022"} -->
 
 **Inkrafttreten**
 § 2. (1) Diese Verordnung samt Anlagen tritt mit 1. Jänner 2014 in Kraft.
 (2) Die Promulgationsklausel sowie die Anlage H in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 115/2019, treten mit 12. Mai 2019 in Kraft.
+(3) Die Promulgationsklausel sowie die Anlage D in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 237/2022, treten zwei Wochen nach Kundmachung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 237/2022, in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40160499","since":"2014-01-01"} -->
@@ -78,7 +79,7 @@ language_status: "official"
 (Anm.: Anlage G als PDF dokumentiert)
 
 ## Anl. 8
-<!-- {"label":"Anl. 8","id":"NOR40160506","since":"2014-01-01"} -->
+<!-- {"label":"Anl. 8","id":"NOR40214363","since":"2019-05-12","amended_by":"BGBl. II Nr. 115/2019"} -->
 
 **Anlage H**
 (Anm.: Anlage H als PDF dokumentiert)
