@@ -1140,10 +1140,18 @@ Anm. 1: Z 30 der Novelle BGBl. I Nr. 66/2020 lautet: „§ 63 Abs. 5 2. Satz wir
 (3) (Verfassungsbestimmung) Mit der Vollziehung des § 52j Abs. 1 und § 52k Abs. 1 und 3 ist die Bundesregierung betraut.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40240981","since":"2022-06-30","amended_by":"BGBl. I Nr. 240/2021"} -->
+<!-- {"label":"§ 75","id":"NOR40245377","since":"2022-07-01","amended_by":"BGBl. I Nr. 113/2022"} -->
 
 **Sonderregelungen – COVID-19**
-§ 75. (Anm.: Abs. 1 mit 30.6.2022 außer Kraft getreten)
+§ 75. (1) Der Bundesminister für Digitalisierung und Wirtschaftsstandort wird ermächtigt, durch Verordnung eine Hemmung der nachfolgenden Fristen vorzusehen, soweit dies erforderlich ist, Nachteilen aufgrund der COVID19-Pandemie entgegenzuwirken:
+- 1. die Frist gemäß § 7 Abs. 3 betreffend den Zeitraum, der seit der Ablegung der Fachprüfung vergangen ist,
+- 2. die Frist betreffend die Abhängigkeit der Bestellung von der neuerlichen Ablegung der mündlichen Fachprüfung gemäß § 25 Abs. 3,
+- 3. die Frist betreffend die Neubestellung des Geschäftsführers gemäß § 28 Abs. 4,
+- 4. die Frist für die Dauer einer Vertretung gemäß § 40 Abs. 4,
+- 5. die Frist für die persönliche Wiederaufnahme der Berufstätigkeit gemäß § 40 Abs. 9,
+- 6. die Frist für die persönliche Wiederaufnahme einer Berufstätigkeit gemäß § 41 Abs. 6 Z 3 und § 41 Abs. 8,
+- 7. die Frist betreffend die Bekanntgabe von Änderungen gemäß § 42 und
+- 8. die Frist von sechs Monaten betreffend die Beseitigung eines den Widerruf begründenden Umstands gemäß § 58 Abs. 2.
 (2) Die zur selbständigen Ausübung des Bilanzbuchhaltungsberufs Bilanzbuchhalter Berechtigten sind zur Beratung, Vertretung und zur Ausstellung von Bestätigungen betreffend Maßnahmen im Zusammenhang mit der Bewältigung der COVID-19-Krisensituation berechtigt.
 (3) Im Rahmen der Tätigkeiten gemäß Abs. 3 ist die Haftung des Berufsberechtigten auf Fälle von Vorsatz und grober Fahrlässigkeit, im Falle grober Fahrlässigkeit mit der zehnfachen Mindestversicherungssumme gemäß § 10, höchstens jedoch mit der Höhe des erlangten oder erhaltenen Vorteils oder abgewehrten Nachteils begrenzt, soweit nicht aufgrund ausdrücklicher gesetzlich zwingender Bestimmungen andere Haftungsbeschränkungen anzuwenden sind oder eine Haftungsbegrenzung ausdrücklich ausgeschlossen ist.
 
