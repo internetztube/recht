@@ -12,14 +12,6 @@ language_status: "official"
 
 # 2. COVID-19-Justiz-Begleitgesetz
 
-## § 1
-<!-- {"label":"§ 1","id":"NOR40229279","since":"2020-12-24","amended_by":"BGBl. I Nr. 157/2020"} -->
-
-**I. Hauptstück**
-**Bürgerliche Rechtssachen**
-**Beschränkung der Rechtsfolgen von Mietzinsrückständen bei Wohnungsmietverträgen**
-§ 1. Wenn der Mieter einer Wohnung eine Mietzinszahlung, die im Zeitraum vom 1. April 2020 bis zum 30. Juni 2020 fällig wird, nicht oder nicht vollständig entrichtet, weil er als Folge der COVID-19-Pandemie in seiner wirtschaftlichen Leistungsfähigkeit erheblich beeinträchtigt ist, kann der Vermieter allein wegen dieses Zahlungsrückstands den Mietvertrag weder kündigen noch dessen Aufhebung nach § 1118 ABGB fordern. Der Vermieter kann den Zahlungsrückstand bis zum Ablauf des 31. März 2021 nicht gerichtlich einfordern oder aus einer vom Mieter übergebenen Kaution abdecken.
-
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40226680","since":"2020-10-15","amended_by":"BGBl. I Nr. 113/2020"} -->
 
@@ -31,18 +23,6 @@ language_status: "official"
 (5) Der Kreditgeber soll dem Verbraucher ein Gespräch über die Möglichkeit einer einvernehmlichen Regelung und über mögliche Unterstützungsmaßnahmen anbieten. Für dieses können auch Fernkommunikationsmittel genutzt werden.
 (6) Kommt eine einvernehmliche Regelung für den Zeitraum nach dem 31. Jänner 2021 nicht zustande, so verlängert sich die Vertragslaufzeit um zehn Monate. Die jeweilige Fälligkeit der vertraglichen Leistungen wird um diese Frist hinausgeschoben. Der Kreditgeber hat dem Verbraucher eine Ausfertigung des Vertrags zur Verfügung zu stellen, in der die vereinbarten Vertragsänderungen oder die sich aus dem ersten Satz sowie aus Abs. 1 erster Satz ergebenden Vertragsänderungen berücksichtigt sind.
 (7) Die vorstehenden Absätze gelten auch für Kleinstunternehmen im Sinn von Art. 2 Abs. 3 des Anhangs der Empfehlung 2003/361/EG der Kommission vom 6. Mai 2003 betreffend die Definition der Kleinstunternehmen sowie der kleinen und mittleren Unternehmen, ABl. L 124 vom 20.5.2003, S. 36, als Kreditnehmer, sofern der Kreditvertrag vor dem 15. März 2020 geschlossen wurde und das Unternehmen infolge von Umständen, die auf die COVID-19-Pandemie zurückzuführen sind, die Leistungen nicht erbringen kann oder dem Unternehmen die Erbringung der Leistungen ohne Gefährdung der wirtschaftlichen Grundlagen seines Erwerbsbetriebs nicht möglich wäre.
-
-## § 3
-<!-- {"label":"§ 3","id":"NOR40222507","since":"2020-04-01"} -->
-
-**Beschränkung von Verzugszinsen und Ausschluss von Inkassokosten**
-§ 3. Wenn bei einem vor dem 1. April 2020 eingegangenen Vertragsverhältnis der Schuldner eine Zahlung, die im Zeitraum vom 1. April 2020 bis zum 30. Juni 2020 fällig wird, nicht oder nicht vollständig entrichtet, weil er als Folge der COVID-19-Pandemie in seiner wirtschaftlichen Leistungsfähigkeit erheblich beeinträchtigt ist, muss er für den Zahlungsrückstand ungeachtet abweichender vertraglicher Vereinbarungen höchstens die gesetzlichen Zinsen (§ 1000 Abs. 1 ABGB) zahlen und ist nicht verpflichtet, die Kosten von außergerichtlichen Betreibungs- oder Einbringungsmaßnahmen zu ersetzen.
-
-## § 4
-<!-- {"label":"§ 4","id":"NOR40222508","since":"2020-04-01"} -->
-
-**Ausschluss von Konventionalstrafen**
-§ 4. Soweit bei einem vor dem 1. April 2020 eingegangenen Vertragsverhältnis der Schuldner in Verzug gerät, weil er als Folge der COVID-19-Pandemie entweder in seiner wirtschaftlichen Leistungsfähigkeit erheblich beeinträchtigt ist oder die Leistung wegen der Beschränkungen des Erwerbslebens nicht erbringen kann, ist er nicht verpflichtet, eine vereinbarte Konventionalstrafe im Sinn des § 1336 ABGB zu zahlen. Das gilt auch, wenn vereinbart wurde, dass die Konventionalstrafe unabhängig von einem Verschulden des Schuldners am Verzug zu entrichten ist.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40231655","since":"2021-03-25","amended_by":"BGBl. I Nr. 48/2021"} -->
