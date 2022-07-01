@@ -67,10 +67,10 @@ so gelten – frühestens mit Wirkung ab 1. Jänner 1994 – die Bestimmungen di
 § 4. Der Genossenschaftsvertrag, der Gesellschaftsvertrag oder die Satzung muß diesem Bundesgesetz entsprechen und den örtlichen Geschäftsbereich festlegen.
 
 ## Art. 1 § 5
-<!-- {"label":"Art. 1 § 5","id":"NOR40208436","since":"2018-10-26","amended_by":"BGBl. I Nr. 69/2018"} -->
+<!-- {"label":"Art. 1 § 5","id":"NOR40244827","since":"2022-07-01","amended_by":"BGBl. I Nr. 88/2022"} -->
 
 **Zugehörigkeit zu einem Revisionsverband**
-§ 5. (1) Die Bauvereinigung hat ohne Rücksicht auf die Rechtsform, in der sie errichtet wurde, einem nach dem Genossenschaftsrevisionsrechtsänderungsgesetz 1997, BGBl. I Nr. 127, zulässigen Revisionsverband anzugehören, dessen Tätigkeitsbereich sich auf das gesamte Bundesgebiet erstreckt und dessen Satzung vorsieht, daß die Aufnahme einer als gemeinnützig anerkannten Bauvereinigung nicht abgelehnt werden kann und die Prüfung auch die Einhaltung der Bestimmungen dieses Bundesgesetzes einschließt. Unter diesen Voraussetzungen kommt einem Revisionsverband hinsichtlich der Gebühren- und Abgabenbefreiung sowie der Bestimmung über die Nichtanwendung der Gewerbeordnung 1994 die Rechtsstellung einer gemeinnützigen Bauvereinigung zu.
+§ 5. (1) Die Bauvereinigung hat ohne Rücksicht auf die Rechtsform, in der sie errichtet wurde, einem nach dem Genossenschaftsrevisionsgesetz 1997, BGBl. I Nr. 127 zulässigen Revisionsverband anzugehören, der über einen eigenen, den Voraussetzungen des Genossenschaftsrevisionsgesetz 1997 und des Abschlussprüfer-Aufsichtsgesetz, BGBl. I Nr. 83/2016, genügenden, ständigen Prüfungsbetrieb verfügt, dessen Tätigkeitsbereich sich auf das gesamte Bundesgebiet erstreckt und dessen Satzung vorsieht, daß die Aufnahme einer als gemeinnützig anerkannten Bauvereinigung nicht abgelehnt werden kann und die Prüfung auch die Einhaltung der Bestimmungen dieses Bundesgesetzes einschließt. Unter diesen Voraussetzungen kommt einem Revisionsverband hinsichtlich der Gebühren- und Abgabenbefreiung sowie der Bestimmung über die Nichtanwendung der Gewerbeordnung 1994 die Rechtsstellung einer gemeinnützigen Bauvereinigung zu.
 (2) Der Bundesminister für wirtschaftliche Angelegenheiten kann durch Verordnung Prüfungsrichtlinien erlassen, die Regelungen über den Gegenstand, die Durchführung und die Auswertung der Prüfung, insbesondere Vorschriften über die Feststellung der wirtschaftlichen Verhältnisse und der Ordnungsmäßigkeit der Geschäftsgebarung, die Vorbereitung und den Verlauf der Prüfung sowie die Art und den Umfang der Berichterstattung zu enthalten haben. In der Verordnung ist insbesondere die Prüfung der Einhaltung des gesetzlichen Wirkungsbereiches der Bauvereinigung vorzusehen. Vor Erlassung der Verordnung ist auch jeder Revisionsverband im Sinne des Abs. 1 anzuhören.
 (3) Auf einen Revisionsverband im Sinne des Abs. 1 ist § 19a Genossenschaftsrevisionsgesetz 1997, BGBl. I Nr. 127/1997, nicht anzuwenden.
 
@@ -164,14 +164,14 @@ Die Gesellschaft gilt diesfalls als Unternehmen im Sinne des § 1 Abs. 2 des Gen
 (3) Eine Bauvereinigung darf nicht unter dem überwiegenden Einfluß einer Privatstiftung stehen, die auf Grund der dem Stifter eingeräumten Rechte oder der Besetzung des Vorstandes oder Aufsichtsrates oder eines allfälligen Beirates unter dem überwiegenden Einfluß von Personen oder Personengesellschaften steht, die gemäß Abs. 1 und Abs. 2 ausgeschlossen sind; dies gilt auch für Personen im Sinne des § 9a Abs. 4 und Arbeitnehmer von Unternehmen des Baugewerbes als Mitglieder von Organen einer Privatstiftung.
 
 ## Art. 1 § 9a
-<!-- {"label":"Art. 1 § 9a","id":"NOR40177531","since":"2016-01-01","amended_by":"BGBl. I Nr. 157/2015"} -->
+<!-- {"label":"Art. 1 § 9a","id":"NOR40244828","since":"2022-07-01","amended_by":"BGBl. I Nr. 88/2022"} -->
 
 **Unwirksame und genehmigungspflichtige Rechtsgeschäfte**
 § 9a. (1) Rechtsgeschäfte einer Bauvereinigung im Rahmen der Vermögensverwaltung und gemäß § 7 mit Personen im Sinne des § 9 Abs. 1, die dem Vorstand (Geschäftsführung) oder dem Aufsichtsrat der Bauvereinigung angehören, sind rechtsunwirksam.
 (2) Rechtsgeschäfte einer Bauvereinigung gemäß Abs. 1
 - 1. mit anderen Mitgliedern ihres Vorstandes (Geschäftsführung) oder ihres Aufsichtsrates sowie
 - 2. mit Personen im Sinne des § 9 Abs. 1, die dem Vorstand (Geschäftsführung) oder dem Aufsichtsrat nicht angehören, aber an der Bauvereinigung mit Kapitaleinlagen beteiligt sind,
-dürfen, bei sonstiger Rechtsunwirksamkeit, nur abgeschlossen werden, wenn der Aufsichtsrat dem Vertragsabschluß einstimmig zugestimmt hat; dies gilt auch für deren nahe Angehörige im Sinn des Abs. 4.
+dürfen, bei sonstiger Rechtsunwirksamkeit, nur abgeschlossen werden, wenn der Aufsichtsrat dem Vertragsabschluß einstimmig zugestimmt hat; dies gilt auch für deren nahe Angehörige im Sinn des Abs. 4 sowie bei gemeinsam finanzierten Rechtsgeschäften für alle beteiligten Bauvereinigungen.
 (2a) Rechtsgeschäfte von Gesellschaften gemäß § 7 Abs. 4 und 4b mit Mitgliedern des Vorstandes (Geschäftsführung) oder des Aufsichtsrates eines gemeinnützigen Mutterunternehmens sowie deren nahe Angehörige im Sinne des Abs. 4 dürfen, bei sonstiger Rechtsunwirksamkeit, nur abgeschlossen werden, wenn der Aufsichtsrat der Bauvereinigung dem Vertragsabschluss einstimmig zugestimmt hat.
 (3) Der Aufsichtsrat kann den Vorstand oder die Geschäftsführung einstimmig ermächtigen, innerhalb eines bestimmten Zeitraumes summenmäßig begrenzte Geschäfte nach Abs. 2 abzuschließen. Der Beschluß ist nur so lange wirksam, als in den Aufsichtsrat kein neues Mitglied eintritt.
 (4) In Anwendung der vorstehenden Absätze sind einer natürlichen Person gemäß § 9 Abs. 1 ihr Ehegatte, ihr eingetragener Partner sowie mit ihr in gerader Linie oder im zweiten Grad der Seitenlinie Verwandte oder in gerader Linie Verschwägerte sowie Personen gleichzuhalten, die zu ihr im Verhältnis der Wahlkindschaft stehen oder mit ihr in einer in wirtschaftlicher Hinsicht gleich einer Ehe eingerichteten Haushaltsgemeinschaft leben.
@@ -196,14 +196,14 @@ dürfen, bei sonstiger Rechtsunwirksamkeit, nur abgeschlossen werden, wenn der A
 (6) Der positive Saldo aus Mehrtilgungen von Fremdfinanzierungen für Bau- und Baunebenkosten gemäß § 13 Abs. 2 und Mindertilgungen von solchen Fremdfinanzierungen ist – soweit im Jahresüberschuss gedeckt – einer gesetzlichen Rücklage (zweckgebundene Rücklage für Kostendeckung) in den Gewinnrücklagen zuzuführen oder diese gesetzliche Rücklage in Höhe eines negativen Saldos aufzulösen. Diese gesetzliche Rücklage darf nicht zu einer Kapitalberichtigung herangezogen werden. Stand und Entwicklung dieser gesetzlichen Rücklage sind im Sinne des § 222 Abs. 2 UGB im Anhang darzustellen und zu erläutern.
 
 ## Art. 1 § 10a
-<!-- {"label":"Art. 1 § 10a","id":"NOR40216870","since":"2019-08-01","amended_by":"BGBl. I Nr. 85/2019"} -->
+<!-- {"label":"Art. 1 § 10a","id":"NOR40244829","since":"2022-07-01","amended_by":"BGBl. I Nr. 88/2022"} -->
 
 **Erwerb von Anteilen**
 § 10a. (1) Bei sonstiger Rechtsunwirksamkeit bedürfen der Zustimmung der Landesregierung Vereinbarungen über:
 - a) den Erwerb von Anteilen an einer Bauvereinigung in der Rechtsform einer Gesellschaft mit beschränkter Haftung oder Aktiengesellschaft,
 - b) die Fusion einer Bauvereinigung, unabhängig von deren Rechtsform, mit einer anderen Bauvereinigung,
 - c) die Einbringung auch nur eines Teiles des Vermögens einer Bauvereinigung in eine andere Bauvereinigung,
-- d) die Veräußerung von Bauten und Anlagen an Personen, die nicht gemeinnützige Bauvereinigungen sind; betreffend einzelne Wohnungen (Reihenhäuser, Ein- und Zweifamilienhäuser) und Geschäftsräume sowie Ein- und Abstellplätze ab einer Anzahl von mehr als drei Objekten,
+- d) die Veräußerung von Bauten und Anlagen an Personen, die nicht gemeinnützige Bauvereinigungen sind; betreffend einzelne Wohnungen (Reihenhäuser, Ein- und Zweifamilienhäuser) und Geschäftsräume nicht jedoch von Ein- und Abstellplätzen ab einer Anzahl von mehr als drei Objekten,
 - e) die nachträgliche Übertragung in das Eigentum (Miteigentum, Wohnungseigentum) von einzelnen vermieteten Wohnungen und Geschäftsräumen, die nicht an den bisherigen Mieter oder sonstigen Nutzungsberechtigten, an ihnen gemäß § 15g Abs. 3 gleichgestellte Personen oder an gemeinnützige Bauvereinigungen übertragen werden.
 (1a) Bei sonstiger Rechtsunwirksamkeit bedürfen der Zustimmung der Landesregierung Vereinbarungen über den Erwerb von Anteilen an Unternehmungen, deren überwiegender Geschäftszweck der mittelbare oder unmittelbare Erwerb sowie das mittelbare oder unmittelbare Halten und Verwalten von Anteilen an Bauvereinigungen ist.
 (2) Die Zustimmung nach Abs. 1 und Abs. 1a ist jedenfalls zu untersagen, wenn:
@@ -212,6 +212,7 @@ dürfen, bei sonstiger Rechtsunwirksamkeit, nur abgeschlossen werden, wenn der A
 - c) der Veräußerungspreis für Bauten und Anlagen gemäß Abs. 1 lit. d nach Maßgabe des § 23 nicht angemessen ist,
 - d. bei Wohnungen und Geschäftsräumen, die nicht an gemeinnützige Bauvereinigungen übertragen werden, keine Legung eines Angebotes an die jeweiligen Mieter oder sonstigen Nutzungsberechtigten gemäß § 15c lit. b erfolgt ist.
 (3) Einer Zustimmung nach Abs. 1 bedarf es nicht, falls der Erwerb eines Anteils zum Nennwert Voraussetzung für die Nutzung einer Wohnung oder eines Geschäftsraumes ist.
+(4) Eintragungen in das Firmenbuch nach Abs. 1 lit. a bis c dürfen nur unter Nachweis der Zustimmung der Landesregierung erfolgen.
 
 ## Art. 1 § 10b
 <!-- {"label":"Art. 1 § 10b","id":"NOR40216871","since":"2019-08-01","amended_by":"BGBl. I Nr. 85/2019"} -->
@@ -463,9 +464,20 @@ Bei nachträglicher Übertragung in das Eigentum (Miteigentum, Wohnungseigentum)
 (4) Einwendungen gegen die Höhe des dem Differenzbetrag gem. § 15g Abs. 2 zugrunde gelegten Verkehrswerts gem. § 15g Abs. 2 Z 1 sind binnen sechs Monaten nach dessen Vorschreibung gerichtlich (Gemeinde, § 39 MRG) geltend zu machen.
 
 ## Art. 1 § 15h
-<!-- {"label":"Art. 1 § 15h","id":"NOR40216898","since":"2019-08-01","amended_by":"BGBl. I Nr. 85/2019"} -->
+<!-- {"label":"Art. 1 § 15h","id":"NOR40244830","since":"2022-07-01","amended_by":"BGBl. I Nr. 88/2022"} -->
 
-§ 15h. Bei unter Zuhilfenahme öffentlicher Mittel errichteten Wohnungen, die nachträglich gemäß §§ 15b ff in das Eigentum (Miteigentum, Wohnungseigentum) der bisherigen Mieter übertragen werden, gilt für einen Zeitraum von fünfzehn Jahren ab Abschluss des ersten Kaufvertrages der Vollanwendungsbereich des Mietrechtsgesetzes. Bei einem unbefristeten Hauptmietvertrag ist die Mietzinsvereinbarung insoweit unwirksam, als der Hauptmietzins den für das jeweilige Bundesland und die jeweilige Zinsperiode geltenden Richtwert aufgrund des RichtWG, BGBl Nr. 800/1993 überschreitet. Der höchstzulässige Hauptmietzins verringert sich im Fall eines befristeten Hauptmietvertrages (§ 29 Abs. 1 Z 3 MRG) um 25 vH.
+§ 15h. Bei unter Zuhilfenahme öffentlicher Mittel errichteten oder finanzierten Wohnungen, die gemäß den §§ 15 und 15a sofort in das Eigentum (Miteigentum, Wohnungseigentum) übertragen werden oder die nachträglich gemäß §§ 15b ff in das Eigentum (Miteigentum, Wohnungseigentum) der bisherigen Mieter übertragen werden, gilt für einen Zeitraum von fünfzehn Jahren ab Abschluss des ersten Kaufvertrages der Vollanwendungsbereich des Mietrechtsgesetzes. Bei einem unbefristeten Hauptmietvertrag ist die Mietzinsvereinbarung insoweit unwirksam, als der Hauptmietzins den für das jeweilige Bundesland und die jeweilige Zinsperiode geltenden Richtwert aufgrund des RichtWG, BGBl Nr. 800/1993 überschreitet. Der höchstzulässige Hauptmietzins verringert sich im Fall eines befristeten Hauptmietvertrages (§ 29 Abs. 1 Z 3 MRG) um 25 vH.
+
+## Art. 1 § 15i
+<!-- {"label":"Art. 1 § 15i","id":"NOR40244836","since":"2022-07-01","amended_by":"BGBl. I Nr. 88/2022"} -->
+
+**Spekulationsfrist bei sofortigem Eigentum**
+§ 15i. (1) Der Bauvereinigung steht im Fall einer Übertragung von Wohnungen und Geschäftsräumlichkeiten gemäß den §§ 15 und 15a in das Eigentum (Miteigentum, Wohnungseigentum) ein Vorkaufsrecht zu, das im Grundbuch einzuverleiben ist und dessen Rechtsfolgen im Kaufvertrag zu erläutern sind. Das Vorkaufsrecht zum Kaufpreis gemäß Abs. 2 Z 2 darf ohne Zustimmung der Bauvereinigung binnen fünfzehn Jahren nach Abschluss des Kaufvertrages nicht gelöscht werden. Es erlischt entweder nach Leistung des Differenzbetrages gemäß Abs. 2 oder spätestens nach fünfzehn Jahren.
+(2) Der Eigentümer hat im Fall einer (Weiter-)Übertragung binnen fünfzehn Jahren nach Abschluss des Kaufvertrages den Differenzbetrag, der sich aus dem Vergleich
+- 1. des dem Käufer bekanntzugebenden Verkehrswerts im Zeitpunkt des Vertragsabschlusses (des vom Gericht ermittelten Verkehrswerts gemäß § 15a Abs. 2) mit
+- 2. dem gemäß § 15 oder § 15a vereinbarten oder gemäß § 15a Abs. 2 festgesetzten Kaufpreis ergibt, an die Bauvereinigung zu leisten.
+(3) Als (Weiter-)Übertragung gemäß Abs. 1 und 2 gelten alle Rechtsgeschäfte unter Lebenden, ausgenommen die Übertragung des Eigentums oder des Mindestanteils oder des Anteils am Mindestanteil (§ 5 WEG 2002) an den Ehegatten, den eingetragenen Partner, Verwandte in gerader Linie, einschließlich der Wahlkinder oder Geschwister, sowie den Lebensgefährten. Lebensgefährte im Sinne dieser Bestimmung ist, wer mit dem veräußernden Wohnungseigentümer seit mindestens drei Jahren in der Wohnung in einer in wirtschaftlicher Hinsicht gleich einer Ehe oder eingetragenen Partnerschaft eingerichteten Haushaltsgemeinschaft lebt.
+(4) Einwendungen gegen die Höhe des dem Differenzbetrag gemäß Abs. 2 zugrunde gelegten Verkehrswerts gemäß Abs. 2 Z 1 sind binnen sechs Monaten nach dessen Vorschreibung gerichtlich (Gemeinde, § 39 MRG) geltend zu machen.
 
 ## Art. 1 § 16
 <!-- {"label":"Art. 1 § 16","id":"NOR40030013","since":"2002-07-01","amended_by":"BGBl. I Nr. 71/2002"} -->
@@ -580,7 +592,7 @@ enthält. Im Übrigen ist § 19 Abs. 1 und 2 sinngemäß anzuwenden.
 (3) Der Bundesminister für Wirtschaft und Arbeit kann durch Verordnung auch nur diesbezügliche Teile von ÖNORMEN bezeichnen, die in besonderem Maß als Grund- und Vorlage für eine ordentliche Abrechnung gegenüber dem Wohnungseigentums-Mieter geeignet sind.
 
 ## Art. 1 § 20
-<!-- {"label":"Art. 1 § 20","id":"NOR40216887","since":"2019-08-01","amended_by":"BGBl. I Nr. 85/2019"} -->
+<!-- {"label":"Art. 1 § 20","id":"NOR40244831","since":"2022-07-01","amended_by":"BGBl. I Nr. 88/2022"} -->
 
 **Anwendung mietrechtlicher Bestimmungen**
 § 20. (1) Für die Überlassung des Gebrauches einer Wohnung oder eines Geschäftsraumes aus dem Titel eines Miet- oder sonstigen Nutzungsvertrages in einer Baulichkeit, die von einer Bauvereinigung im eigenen Namen errichtet worden ist oder auf die die Voraussetzungen des § 20a zutreffen, wird folgendes bestimmt:
@@ -595,7 +607,7 @@ enthält. Im Übrigen ist § 19 Abs. 1 und 2 sinngemäß anzuwenden.
     - ee) in einem Studentenheim, das nicht ausgelastet ist, ein kurzfristiger Gastvertrag iSd § 5b Studentenheimgesetz mit Personen, die keine Studierenden gemäß § 4 Abs. 1 Studentenheimgesetz sind
 abgeschlossen wird.
 - 2. Wenn ein Miet- oder sonstiger Nutzungsgegenstand der Baulichkeit im Wohnungseigentum der Bauvereinigung steht, gelten die Bestimmungen dieses Bundesgesetzes sowie die in Z 1 lit. a und b genannten Bestimmungen des Mietrechtsgesetzes.
-- 2a. Wenn an einem Miet- oder sonstigen Nutzungsgegenstand der Baulichkeit zugunsten des bisherigen Mieters gemäß den §§ 15b bis 15e Wohnungseigentum begründet (oder bereits begründetes Wohnungseigentum veräußert) worden ist, gelten die Bestimmungen dieses Bundesgesetzes mit Ausnahme dessen § 15h nicht und jene des Mietrechtsgesetzes nach Maßgabe dessen § 1 Abs. 1, 2 und 4, sofern § 15h nichts anderes bestimmt.
+- 2a. Wenn (Wohnungs-)Eigentum aus Anlass der Errichtung gemäß den §§ 15 und 15a eingeräumt oder an einem Miet- oder sonstigen Nutzungsgegenstand der Baulichkeit zugunsten des bisherigen Mieters gemäß den §§ 15b bis 15i (Wohnungs-)Eigentum begründet (oder bereits begründetes Eigentum veräußert) worden ist, gelten die Bestimmungen dieses Bundesgesetzes mit Ausnahme dessen § 15h nicht und jene des Mietrechtsgesetzes nach Maßgabe dessen § 1 Abs. 1, 2 und 4, sofern § 15h nichts anderes bestimmt.
 - 2b. Wenn an einem Miet- oder sonstigen Nutzungsgegenstand der Baulichkeit sonst nachträglich Wohnungseigentum begründet worden ist, gelten die in Z 3 genannten Bestimmungen dieses Bundesgesetzes.
 - 3. Wenn nach der Errichtung der Baulichkeit
   - a) das Eigentum (Baurecht) an einen Erwerber übergeht, der keine gemeinnützige Bauvereinigung ist oder
@@ -651,7 +663,7 @@ sind die Bestimmungen der § 8 Abs. 3 letzter Satz, §§ 13 bis 15f, §§ 15h bi
 (4) Vereinbarungen einer Bauvereinigung, die im Zusammenhang mit der Finanzierung ihrer Baulichkeiten eingegangen werden, sind insoweit rechtsunwirksam, als sie die gemeinnützige Bauvereinigung verpflichten, von den Vorschriften zur Erfüllung ihres gesetzlichen Auftrages – insbesondere von den §§ 13 bis 20 und 23 – abzuweichen.
 
 ## Art. 1 § 22
-<!-- {"label":"Art. 1 § 22","id":"NOR40216888","since":"2019-08-01","amended_by":"BGBl. I Nr. 85/2019"} -->
+<!-- {"label":"Art. 1 § 22","id":"NOR40244832","since":"2022-07-01","amended_by":"BGBl. I Nr. 88/2022"} -->
 
 **Verfahren**
 § 22. (1) Über die Anträge in den im folgenden genannten Angelegenheiten entscheidet das für Zivilrechtssachen zuständige Bezirksgericht, in dessen Sprengel die Baulichkeit gelegen ist:
@@ -672,7 +684,7 @@ sind die Bestimmungen der § 8 Abs. 3 letzter Satz, §§ 13 bis 15f, §§ 15h bi
 - 11. Richtigkeit des Erhaltungs- und Verbesserungsbeitrages und Rückzahlung (§ 14d);
 - 11a. Feststellung des Deckungsbetrages (§ 14 Abs. 3a);
 - 12. Höhe des nach § 17 zurückzuzahlenden Betrages;
-- 12a. Feststellung des nach § 15g Absatz 4 zulässigerweise begehrten oder geleisteten Betrages;
+- 12a. Feststellung des nach den §§ 15g Abs. 4 und 15i Abs. 4 zulässigerweise begehrten oder geleisteten Betrages;
 - 13. Rückzahlung von Leistungen und Entgelten – ausgenommen Beträge nach § 14 Abs. 1, § 14 Abs. 9 Z 2 oder § 17 – die auf ungültigen und verbotenen Vereinbarungen im Sinne des § 27 des Mietrechtsgesetzes beruhen.
 - 13a. Legung der Endabrechnung über die Herstellungskosten (§ 18 Abs. 3).
 - 14. Höhe des rückforderbaren Kautionsbetrages (§ 16b Mietrechtsgesetz)
@@ -724,6 +736,13 @@ Der Fixpreis muss mindestens dem Buchwert entsprechen und in ihm muss jedenfalls
 § 24. (1) Es dürfen keine Tatsachen vorliegen, welche die Annahme rechtfertigen, daß ein dem satzungsmäßigen Zweck oder den guten Sitten entsprechender Geschäftsbetrieb nicht stattfindet oder nicht stattfinden wird. Im Vorstand, im Aufsichtsrat, als Geschäftsführer, Prokurist oder Handlungsbevollmächtigter der Bauvereinigung dürfen nur Personen tätig sein, bei denen keine Tatsachen vorliegen, die Zweifel an ihrer geschäftlichen Zuverlässigkeit rechtfertigen. Mit einer Organwalterschaft dürfen nur Personen betraut werden, die nach ihrer Ausbildung, ihrer beruflichen sowie bisherigen Tätigkeit bei gemeinnützigen Bauvereinigungen Gewähr für eine ordnungsmäßige Aufgabenerfüllung bieten.
 (2) Der Bundesminister für Wissenschaft, Forschung und Wirtschaft kann durch Verordnung Richtlinien zu erlassen, die unter Berücksichtigung insbesondere der branchenüblichen Verhältnisse aber auch der in anderen Regelungsbereichen und Branchen festgelegten Anforderungen Vorschriften über die persönliche Eignung und Zuverlässigkeit des in Abs. 1 genannten Personenkreises zu enthalten haben. Dabei können auch nähere Regelungen über branchen- oder unternehmensintern umzusetzende Maßnahmen zur Durchsetzung dieser Voraussetzungen getroffen werden. In den Richtlinien sind auch Vorgaben über branchen- oder unternehmensintern umzusetzende Maßnahmen zugunsten einer verantwortungsvollen Unternehmensführung und -kontrolle sowie Vorgaben über Regelungen zur Einhaltung besonderer ethischer Standards zu treffen. Vor Erlassung der Verordnung ist auch jeder Revisionsverband im Sinne des § 5 Abs. 1 anzuhören.
 
+## Art. 1 § 24a
+<!-- {"label":"Art. 1 § 24a","id":"NOR40244837","since":"2022-07-01","amended_by":"BGBl. I Nr. 88/2022"} -->
+
+**Datenermittlung**
+§ 24a. (1) Die Bezirksverwaltungsbehörden, in Gebieten von Gemeinden, für die Landespolizeidirektionen zugleich Sicherheitsbehörde erster Instanz sind, diese, haben als Sicherheitsbehörden bei der gemäß den §§ 3 Abs. 1 und 24 Abs. 1 vorgeschriebenen Überprüfung der Zuverlässigkeit mitzuwirken.
+(2) Die Behörden gemäß Abs. 1 sind ermächtigt, personenbezogene Daten, die sie bei der Vollziehung von Bundes- oder Landesgesetzen ermittelt haben, zu verarbeiten und Daten, die Bedenken an der geschäftlichen Zuverlässigkeit im Sinne des § 24 der betroffenen Personen begründen, den Aufsichtsbehörden gemäß § 29 mitzuteilen.
+
 ## Art. 1 § 25
 <!-- {"label":"Art. 1 § 25","id":"NOR40216890","since":"2019-08-01","amended_by":"BGBl. I Nr. 85/2019"} -->
 
@@ -737,7 +756,7 @@ Der Fixpreis muss mindestens dem Buchwert entsprechen und in ihm muss jedenfalls
 § 26. Für Anstellungsverträge bei Bestellung von neuen Mitgliedern des Vorstands sowie von neuen Geschäftsführern gemeinnütziger Bauvereinigungen sind § 7 Abs. 1 Z 2 Stellenbesetzungsgesetz, BGBl. I Nr. 26/1998, sowie die §§ 2 und 3 Bundes-Vertragsschablonenverordnung, BGBl. II Nr. 254/1998, in den jeweils geltenden Fassungen sinngemäß anzuwenden. Bestehende Anstellungsverträge können wahlweise unter Anwendung von §§ 25 und 26 in der aktuellen Fassung umgestellt werden.
 
 ## Art. 1 § 27
-<!-- {"label":"Art. 1 § 27","id":"NOR40080685","since":"2006-10-01","amended_by":"BGBl. I Nr. 124/2006"} -->
+<!-- {"label":"Art. 1 § 27","id":"NOR40244833","since":"2022-07-01","amended_by":"BGBl. I Nr. 88/2022"} -->
 
 **Rechtswirkungen der Anerkennung**
 § 27. Einer Bauvereinigung, die auf Grund der Bestimmungen dieses Bundesgesetzes als gemeinnützig anerkannt ist, obliegen folgende Verpflichtungen:
@@ -746,7 +765,7 @@ Der Fixpreis muss mindestens dem Buchwert entsprechen und in ihm muss jedenfalls
 - 3. Auf Verlangen der Landesregierung hat die Bauvereinigung eine Stellungnahme zu den Prüfungsberichten innerhalb einer von der Landesregierung festzusetzenden Frist vorzulegen. Sie ist weiters verpflichtet, der Landesregierung alle für die Ausübung des Aufsichtsrechtes (§ 29) erforderlichen Auskünfte zu erteilen und den von der Landesregierung erteilten Anordnungen nachzukommen.
 - 4. Die Bauvereinigung hat den in den Prüfungsberichten enthaltenen Beanstandungen innerhalb angemessener Frist durch geeignete Maßnahmen Rechnung zu tragen.
 - 5. Die Bauvereinigung ist verpflichtet, die Landesregierung so zeitgerecht von der Anberaumung einer General- oder Hauptversammlung zu verständigen, daß sie zu dieser einen Vertreter ohne Stimmrecht entsenden kann. Der Vertreter ist auf sein Verlangen zu hören.
-- 6. Die Auflösung der Bauvereinigung sowie jede Veränderung im Vorstand, in der Geschäftsführung und im Aufsichtsrat sowie jede Änderung des Genossenschaftsvertrages (Gesellschaftsvertrag, Satzung) ist dem Revisionsverband und der Landesregierung unverzüglich bekanntzugeben.
+- 6. Die Auflösung der Bauvereinigung sowie jede Veränderung im Vorstand, in der Geschäftsführung und im Aufsichtsrat sowie jede Änderung des Genossenschaftsvertrages (Gesellschaftsvertrag, Satzung), das Bestehen von Verwandtschaftsverhältnissen im Sinne des § 9a Abs. 4 zwischen den Organwaltern und das Bestehen von Treuhandschaften, sind dem Revisionsverband und der Landesregierung unverzüglich bekanntzugeben.
 
 ## Art. 1 § 28
 <!-- {"label":"Art. 1 § 28","id":"NOR40177550","since":"2016-01-01","amended_by":"BGBl. I Nr. 157/2015"} -->
@@ -883,7 +902,7 @@ zuzustimmen, sofern sie nicht geeignet sind, die Gefahr gemäß Abs. 1 zu vergr�
 (2) Neben der Strafe kann angeordnet werden, daß das Straferkenntnis innerhalb bestimmter Frist auf Kosten des Verpflichteten zu veröffentlichen ist. Die Veröffentlichung umfaßt den Spruch des Straferkenntnisses. Wenn besondere Umstände dafür sprechen, kann auch die Veröffentlichung der Begründung des Straferkenntnisses, allenfalls auch des Tatbestandes angeordnet werden. Die Art der Veröffentlichung ist in dem Straferkenntnis zu bestimmen.
 
 ## Art. 1 § 39
-<!-- {"label":"Art. 1 § 39","id":"NOR40216896","since":"2019-08-01","amended_by":"BGBl. I Nr. 85/2019"} -->
+<!-- {"label":"Art. 1 § 39","id":"NOR40244834","since":"2022-07-01","amended_by":"BGBl. I Nr. 88/2022"} -->
 
 **Übergangsbestimmungen**
 § 39. (1) Bauvereinigungen, die im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes auf Grund der Bestimmungen des Gesetzes über die Gemeinnützigkeit im Wohnungswesen vom 29. Feber 1940, deutsches RGBl. I S. 438, und der Verordnung zur Durchführung des Gesetzes über die Gemeinnützigkeit im Wohnungswesen vom 23. Juli 1940, deutsches RGBl. I S. 1012, als gemeinnützige Wohnungsunternehmen anerkannt sind, gelten unter Wahrung ihres örtlichen Geschäftsbereiches als auf Grund dieses Bundesgesetzes als gemeinnützig anerkannte Bauvereinigungen. Auf solche Bauvereinigungen finden die Bestimmungen dieses Bundesgesetzes mit Ausnahme der in § 6 Abs. 1 enthaltenen Regelung über die Mindestanzahl der Genossenschafter Anwendung.
@@ -958,6 +977,7 @@ stehen, ab 1. April 2001 nicht mehr als gemeinnützig anerkannt.
 (35) § 10 Abs. 1 und 6 sind erstmals auf die Erstellung von Jahresabschlüssen für Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2015 beginnen. Dabei ist der Saldo nach § 10 Abs. 6 zum Abschluss des Geschäftsjahres zu ermitteln und im Fall eines positiven Saldos eine „zweckgebundene Rücklage für Kostendeckung“ zu bilden, wobei eine im Vorjahresabschluss bestehende „Bewertungsreserve aufgrund von Entschuldungen“ unmittelbar in die zweckgebundene Rücklage für Kostendeckung einzustellen ist (§ 906 Abs. 31 UGB). Ein im Fall eines nach Berücksichtigung der „Bewertungsreserve aufgrund von Entschuldungen“ im Geschäftsjahr verbleibender negativer Saldo ist mit den freien Rücklagen zu verrechnen. Im Vorjahresabschluss bestehende „Fehlbeträge aufgrund von Entschuldungen“ sind zu Beginn des nachfolgenden Geschäftsjahres mit den freien Rücklagen zu verrechnen.
 (36) § 7 Abs. 7, idF BGBl. I Nr. 85/2019, ist für Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2018 beginnen. § 10a Abs. 1 lit. d, idF BGBl. I Nr. 85/2019, ist auf Veräußerungen von mehr als drei Objekten in noch nicht fertiggestellten Baulichkeiten dann nicht anzuwenden, wenn zum Zeitpunkt dessen Inkrafttretens bestehende schriftliche Vorverträge oder schriftlich pönalisierte Kaufanbote binnen drei Monaten dem zuständigen Revisionsverband angezeigt werden und der Baubeginn spätestens bis zum 31. Dezember 2020 erfolgt. § 14 Abs. 2 und § 14d Abs. 5, jeweils idF BGBl. I Nr. 85/2019, sind auf alle ab deren Inkrafttreten bereits anhängig gemachten Verfahren anzuwenden. § 15g idF BGBl. I Nr. 85/2019 ist anzuwenden, wenn nach dessen Inkrafttreten ein Antrag auf nachträgliche Übertragung in das Wohnungseigentum gemäß § 15e gestellt oder ein Angebot der Bauvereinigung gelegt worden ist. § 15h, idF BGBl. I Nr. 85/2019, ist anzuwenden, wenn nach dessen Inkrafttreten ein Antrag auf nachträgliche Übertragung in das Wohnungseigentum gemäß § 15e gestellt oder ein Angebot der Bauvereinigung gemäß § 15c lit. b an die Mieter oder sonstigen Nutzungsberechtigten gelegt worden ist.
 (37) § 15e Abs. 1, idF BGBl. I Nr. 85/2019, ist ab seinem Inkrafttreten auf alle danach abgeschlossenen Miet- oder sonstigen Nutzungsverhältnisse mit einem Anspruch auf nachträgliche Übertragung in das Wohnungseigentum gemäß § 15c lit. a anzuwenden; auf alle zum Zeitpunkt seines Inkrafttretens aufrechten Miet- oder sonstigen Nutzungsverhältnisse für die ein Anspruch auf nachträgliche Übertragung in das Wohnungseigentum gemäß § 15c lit. a besteht oder bestanden hat jedoch nur insoweit anzuwenden, als der Mieter oder sonstige Nutzungsberechtigte auch nach Ablauf des fünfzehnten bis zum Ablauf des zwanzigsten Jahres seines Miet- oder sonstigen Nutzungsverhältnisses einen Antrag an die Bauvereinigung auf nachträgliche Übertragung der Wohnung (des Geschäftsraumes) stellen kann, wenn die Förderung aufrecht ist. § 15f, idF BGBl. I Nr. 85/2019, ist ab seinem Inkrafttreten auf alle danach abgeschlossenen Miet- oder sonstigen Nutzungsverhältnisse anzuwenden. Der Einleitungssatz des § 15c lit. a, idF BGBl. I Nr. 85/2019, ist ab seinem Inkrafttreten auf alle danach abgeschlossenen Miet- oder sonstigen Nutzungsverhältnisse anzuwenden. § 26, idF BGBl. I Nr. 69/2018, ist auf alle vor Inkrafttreten des § 26, idF BGBl. I Nr. 85/2019, abgeschlossenen Vereinbarungen weiterhin mit der Maßgabe anzuwenden, als bei Mehrfachtätigkeiten eines Vorstandsmitgliedes oder Geschäftsführers die Anwendung der erhöhten Betragsgrenzen gemäß § 26 Abs. 4 für sämtliche Tätigkeiten in einer (oder mehreren) gemeinnützigen Bauvereinigung(en) und ihren Gesellschaften gemäß § 7 Abs. 4 oder Abs. 4b gilt.
+(38) § 15i idF BGBl. I Nr. 88/2022 ist anzuwenden, wenn nach dessen Inkrafttreten ein Kaufvertrag gemäß § 15 oder § 15a abgeschlossen worden ist.
 
 ## Art. 1 § 40
 <!-- {"label":"Art. 1 § 40","id":"NOR12154553","since":"1994-01-01","amended_by":"BGBl. Nr. 800/1993"} -->
@@ -983,7 +1003,7 @@ Das Körperschaftsteuergesetz 1988, zuletzt geändert durch BGBl. Nr. 699/1991, 
   - b) Eigenkapital im Sinne des § 7 Abs. 6 des Wohnungsgemeinnützigkeitsgesetzes, das zu Beginn des ersten Wirtschaftsjahres, das nach dem 31. Dezember 1992 endet, vorhanden ist, gilt am Schluß des unmittelbar vorangegangenen Wirtschaftsjahres als gebildet.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR40216897","since":"2019-08-01","amended_by":"BGBl. I Nr. 85/2019"} -->
+<!-- {"label":"Art. 4","id":"NOR40244835","since":"2022-07-01","amended_by":"BGBl. I Nr. 88/2022"} -->
 
 **ARTIKEL IV**
 **Inkrafttreten und Vollziehung**
@@ -1018,6 +1038,8 @@ Das Körperschaftsteuergesetz 1988, zuletzt geändert durch BGBl. Nr. 699/1991, 
 (1r) Auf Verfahren gemäß § 22 Abs. 1 Z 1,3,4,6,6c,7,8,10 und 11a, die am 31. Dezember 2015 anhängig sind, sind die bis dahin geltenden Vorschriften weiter anzuwenden. Auf Verfahren gemäß § 22 Abs. 1 Z 11, die am 30. Juni 2016 anhängig sind, sind nach Maßgabe des § 39 Abs. 32 bis 34 die bis dahin geltenden Vorschriften weiter anzuwenden.
 (1s) § 10a tritt mit xx. xx. xxxx in Kraft, wobei sich der zeitliche Anwendungsbereich gemäß § 8 ABGB bestimmt.
 (1t) § 7 Abs. 1a, 2 und 3 erster Satz, Abs. 3 Z 4 und 6, Abs. 4d, 4e und 7, § 8 Abs. 1, 3 bis 6, § 10a Abs. 1 lit. d und e, § 10a Abs. 2 erster Satz, Abs. 2 lit. c und d, § 10b Abs. 1 und 2, § 13 Abs. 2b, 2c und 7, § 14 Abs. 1 erster Satz, Abs. 1 Z 4, Abs. 2, Abs. 2b Z 1 bis 3, Abs. 7 Z 2a, Abs. 7a, die Überschrift vor § 14a, § 14a Abs. 2 Z 5, § 14c Abs. 1 Z 2, § 14d Abs. 1 und 5, § 15b Abs. 1 lit. b, der Einleitungssatz des § 15c lit. a, § 15c lit. a Z 2, § 15e Abs. 1, § 15f, § 15g Abs. 1 und 2, § 15h, § 17a Abs. 3, § 17b Abs. 1, § 17c, § 19 Abs. 1, § 20 Abs. 1 Z 1 lit.b und c, Abs. 1 Z 2a und 3, § 22 Abs. 1 Z 9, § 24 Abs. 1, § 25 samt Überschrift, § 26 samt Überschrift, § 30 samt Überschrift, § 33 Abs. 2, § 35 Abs. 3, § 35a, § 36b samt Überschrift, § 37 Abs. 2, § 39 Abs. 3, 3a, 36 und 37 und Artikel IV Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 85/2019 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(1u) Die §§ 9a Abs. 2, 10a, 15h, 15i samt Überschrift, 22 Abs. 1 Z 12a, 24a samt Überschrift, 27 Z 6 und 39 Abs. 38 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(1v) Die §§ 5 Abs. 1 und 20 Abs. 1 Z 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2022 treten mit dem der Kundmachung folgenden Tag in Kraft, wobei sich der zeitliche Anwendungsbereich gemäß § 8 ABGB bestimmt.
 (2) Mit der Vollziehung sind betraut:
 - 1. der Bundesminister für Justiz hinsichtlich des § 9a Abs. 1, des § 10a, soweit er die Rechtsunwirksamkeit von Vereinbarungen betrifft, des § 13 Abs. 4, 5 und 6, des § 14 Abs. 1 bis 6, der §§ 14a, 14b, 14c und 14d, des § 15 Abs. 1, der §§ 15a und 15b, des § 15c, der §§ 15g bis 22, des § 37 Abs. 1 und 2, des § 39 Abs. 4, 8 bis 13, 16, 18 Z 1 bis 4 und 10 sowie Abs. 19;
 - 2. der Bundesminister für Finanzen hinsichtlich des § 36a;
