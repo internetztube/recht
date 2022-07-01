@@ -123,12 +123,12 @@ und diese Wahrnehmung oder Wahrnehmungen eine erhebliche Gefährdung der Patient
 (6) Bei der Verarbeitung personenbezogener Daten gemäß Abs. 1 bis 5 sind die Rechte und Pflichten gemäß Art. 13, 14, 18 und 21 der Verordnung (EU) Nr. 679/2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, (im Folgenden: DSGVO) ausgeschlossen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40176818","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 9","id":"NOR40244886","since":"2022-07-01","amended_by":"BGBl. I Nr. 91/2022"} -->
 
 **Sicherungsmaßnahmen**
 § 9. (1) Die nach § 6 Abs. 1 bis 6 zum Besitz von Suchtmitteln Berechtigten, die Krankenanstalten sowie alle anderen Einrichtungen, die über ein Arzneimitteldepot verfügen, haben ihren Suchtmittelvorrat durch geeignete, den jeweiligen Umständen entsprechende Maßnahmen gegen unbefugte Entnahme zu sichern. Suchtgifte sind gesondert aufzubewahren.
 (2) Die Bezirksverwaltungsbehörde hat mit Bescheid Sicherungsmaßnahmen anzuordnen, die sich nach der Art und Menge sowie dem Gefährdungsgrad der Suchtmittel richten, wenn Umstände vorliegen, die die Annahme rechtfertigen, daß ein Suchtmittelvorrat nicht gemäß Abs. 1 aufbewahrt oder nicht gegen unbefugte Entnahme gesichert wird.
-(3) Die Anordnung von Sicherungsmaßnahmen betreffend die Sanitätseinrichtungen des Bundesheeres (§ 6 Abs. 4) obliegt dem Bundesminister oder der Bundesministerin für Landesverteidigung und Sport.
+(3) Die Anordnung von Sicherungsmaßnahmen betreffend die fachlich befassten Dienststellen des Bundesheeres (§ 6 Abs. 4) obliegt dem Bundesminister oder der Bundesministerin für Landesverteidigung und Sport.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40221553","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
@@ -169,14 +169,14 @@ durch qualifizierte und mit Fragen des Suchtgiftmißbrauchs hinreichend vertraut
 (4) Die mit der Begutachtung befassten Ärzte dürfen personenbezogene Daten zur Erfüllung des Begutachtungsauftrags verwenden und unterliegen dabei gegenüber der Bezirksverwaltungsbehörde als Gesundheitsbehörde keinen dienst- oder berufsrechtlichen Verschwiegenheitspflichten. Bei der Verarbeitung personenbezogener Daten gemäß Abs. 1 bis 3 sowie § 35 Abs. 3 Z 2 und Abs. 5 sind die Rechte und Pflichten gemäß Art. 13, 14, 18 und 21 DSGVO ausgeschlossen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40176820","since":"2016-01-01","amended_by":"BGBl. I Nr. 144/2015"} -->
+<!-- {"label":"§ 13","id":"NOR40244887","since":"2022-07-01","amended_by":"BGBl. I Nr. 91/2022"} -->
 
 § 13. (1) Ist auf Grund bestimmter Tatsachen anzunehmen, daß ein Schüler Suchtgift mißbraucht, so hat ihn der Leiter der Schule einer schulärztlichen Untersuchung zuzuführen. Der schulpsychologische Dienst ist erforderlichenfalls beizuziehen. Ergibt die Untersuchung, daß eine gesundheitsbezogene Maßnahme gemäß § 11 Abs. 2 notwendig ist und ist diese nicht sichergestellt, oder wird vom Schüler, den Eltern oder anderen Erziehungsberechtigten die schulärztliche Untersuchung oder die Konsultierung des schulpsychologischen Dienstes verweigert, so hat der Leiter der Schule anstelle einer Strafanzeige davon die Bezirksverwaltungsbehörde als Gesundheitsbehörde zu verständigen. Schulen im Sinne dieser Bestimmungen sind die öffentlichen und privaten Schulen gemäß Schulorganisationsgesetz, BGBl. Nr. 242/1962, die öffentlichen land- und forstwirtschaftlichen Schulen sowie alle anderen Privatschulen.
 (2) Ergibt
 - 1. die Stellungsuntersuchung bei Wehrpflichtigen oder
 - 2. eine allfällige ärztliche Untersuchung von Frauen bei der Annahme einer freiwilligen Meldung zum Ausbildungsdienst oder
 - 3. eine militärärztliche Untersuchung bei Soldaten, die Präsenz- oder Ausbildungsdienst leisten,
-Grund zur Annahme eines Suchtgiftmißbrauchs, so hat die Stellungskommisssion oder das Heerespersonalamt oder der Kommandant der militärischen Dienststelle, bei der der Soldat Wehrdienst leistet, an Stelle einer Strafanzeige diesen Umstand der Bezirksverwaltungsbehörde als Gesundheitsbehörde mitzuteilen.
+Grund zur Annahme eines Suchtgiftmißbrauchs, so hat die Stellungskommission oder der Bundesminister oder die Bundesministerin für Landesverteidigung oder der Kommandant der militärischen Dienststelle, bei der der Soldat Wehrdienst leistet, an Stelle einer Strafanzeige diesen Umstand der Bezirksverwaltungsbehörde als Gesundheitsbehörde mitzuteilen.
 (2a) Wird einer Behörde oder öffentlichen Dienststelle der Anfangsverdacht (§ 1 Abs. 3 der Strafprozessordnung 1975 – StPO, BGBl. Nr. 631/1975) bekannt, dass eine Person eine Straftat nach §§ 27 Abs. 1 und 2 ausschließlich für den eigenen persönlichen Gebrauch oder den persönlichen Gebrauch eines anderen begangen habe, ohne dass diese Person daraus einen Vorteil gezogen habe, so hat die Behörde oder öffentliche Dienststelle an Stelle einer Strafanzeige (§ 78 StPO) diesen Umstand der Bezirksverwaltungsbehörde als Gesundheitsbehörde mitzuteilen.
 (2b) Ergeben Ermittlungen der Kriminalpolizei ausschließlich den in Abs. 2a umschriebenen Verdacht, so hat sie diesen auf dem in § 24a Abs. 1 vorgegebenen Weg der Bezirksverwaltungsbehörde als Gesundheitsbehörde mitzuteilen sowie der Staatsanwaltschaft darüber zu berichten (Abtretungsbericht).
 (3) Die Bezirksverwaltungsbehörde als Gesundheitsbehörde hat in den vorstehend bezeichneten Fällen nach § 12 vorzugehen, soweit es sich nicht bloß um einen in § 35 Abs. 4 genannten Fall handelt.
@@ -733,7 +733,7 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 § 46. Wird in anderen Bundesgesetzen auf eine Bestimmung des Suchtgiftgesetzes 1951 verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes eine neue Bestimmung wirksam wird, so ist dieser Verweis auf die entsprechende neue Bestimmung zu beziehen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40240948","since":"2022-01-01","amended_by":"BGBl. I Nr. 254/2021"} -->
+<!-- {"label":"§ 47","id":"NOR40244888","since":"2022-07-01","amended_by":"BGBl. I Nr. 91/2022"} -->
 
 § 47. (1) Dieses Bundesgesetz tritt, sofern Abs. 2 nicht anderes bestimmt, mit 1. Jänner 1998 in Kraft.
 (2) § 10 Abs. 2 tritt mit 1. Jänner 1998 oder, sofern Artikel 75 des Schengener Durchführungsübereinkommens von 1990 am 1. Jänner 1998 noch nicht in Kraft gesetzt ist, gleichzeitig mit dessen Inkraftsetzung in Kraft.
@@ -754,11 +754,12 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 (17) Das Inhaltsverzeichnis, die Überschrift vor § 8a, § 8a Abs. 1, 1a, 1b sowie 4 und 5, § 14 Abs. 3, § 24c Abs. 4, § 24d, § 44 Abs. 1 Z 1 und Abs. 5, § 44a sowie § 47 Abs. 18 in der Fassung des Bundesgesetzes BGBl I Nr. 116/2017 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (18) § 24d Abs. 2 in der Fassung des Bundesgesetzes BGBl I Nr. 116/2017 darf auf Personen angewendet werden, die im Jahr 2002 oder später verstorben sind.
 (19) Das Inhaltsverzeichnis, § 8a Abs. 1a dritter Satz, Abs. 2 Z 1 und 2 und Abs. 3, 5 und 6, § 12 Abs. 4, die Überschrift zum 4. Hauptstück, die Überschrift zu § 24 und § 24d, § 24d Abs. 1 und 3 sowie § 25 Abs. 1 erster Satz, Abs. 2, Abs. 3 Abs. 5 Z 1 bis 3, Abs. 7 Z 1 und Z 3, Abs. 10 Z 1 und 2, Abs. 11, Abs. 12 und Abs. 14 erster, vierter und fünfter Satz in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
-(20) Die §§ 8a Abs. 1c und 10 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 treten mit Ablauf des Tages der Kundmachung in Kraft und mit Ablauf des 30. Juni 2022 außer Kraft.
+(20) Die §§ 8a Abs. 1c und 10 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 treten mit Ablauf des Tages der Kundmachung in Kraft und mit Ablauf des 30. Juni 2023 außer Kraft.
 (21) § 6 Abs. 4, 4c, 4d und 6, § 24c Abs. 4 sowie § 47 Abs. 20 in der Fassung des Bundesgesetzes BGBl I Nr. 7/2021 treten mit 1. Jänner 2021 in Kraft.
 (22) § 47 Abs. 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2021 tritt mit 1. Juli 2021 in Kraft.
 (23) § 7 Abs. 1a und 2 und § 50 Abs. 1 Z 5 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 242/2021 treten mit 1. Jänner 2022 in Kraft.
-(23) § 47 Abs. 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 254/2021 tritt mit 1. Jänner 2022 in Kraft.
+(24) § 47 Abs. 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 254/2021 tritt mit 1. Jänner 2022 in Kraft.
+(25) § 47 Abs. 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2022 tritt mit 1. Juli 2022 in Kraft.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12141057","since":"1998-01-01"} -->
