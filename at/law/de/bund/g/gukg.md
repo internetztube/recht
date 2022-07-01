@@ -456,15 +456,27 @@ berechtigt.
 insbesondere bei Nierenersatztherapie und Entgiftungsverfahren, ausgenommen Setzen der hiefür erforderlichen Katheter.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12140592","since":"1997-09-01"} -->
+<!-- {"label":"§ 21","id":"NOR40242676","since":"2022-07-01","amended_by":"BGBl. I Nr. 15/2022"} -->
 
 **Pflege im Operationsbereich**
-§ 21. (1) Die Pflege im Operationsbereich umfaßt die Vorbereitung, Mitwirkung und Nachbetreuung bei operativen Eingriffen.
-(2) Hiezu zählen insbesondere:
-- 1. Instrumentieren in allen operativen Fachrichtungen,
-- 2. Mitwirkung bei der Planung und Organisation des Operationsbetriebes,
-- 3. Desinfektion, Sterilisation und Wartung der bei der Operation benötigten Instrumente und
-- 4. prä- und postoperative Betreuung der Patienten im Operationsbereich.
+§ 21. (1) Die Pflege im Operationsbereich umfasst
+- 1. die eigenverantwortliche perioperative Betreuung und Versorgung der Patienten sowie
+- 2. die Assistenz des Arztes bei operativen Eingriffen.
+(2) Die Kernaufgaben der Spezialisierung Pflege im Operationsbereich umfassen
+- 1. das Instrumentieren in allen operativen Fachrichtungen einschließlich Vorbereitung der erforderlichen Instrumente, Apparate und Materialien,
+- 2. die Durchführung operationsspezifischer Lagerungen und Positionierungen,
+- 3. einfache intraoperative Assistenz,
+- 4. die Vorbereitung und Koordination der Arbeitsabläufe zur Herstellung der Funktionsfähigkeit einer Operationseinheit für die Durchführung operativer Eingriffe (Beidiensttätigkeit, unsterile Assistenz),
+- 5. die OP-Dokumentation und
+- 6. die präoperative Übernahme und postoperative Übergabe der Patienten und Patientendaten
+unter Berücksichtigung der notwendigen Ablauf-, Aufbereitungs-, Desinfektions- und Sterilisationsprozessse und -maßnahmen im Rahmen des Medizinproduktekreislaufs.
+(3) In der multiprofessionellen Zusammenarbeit trägt die Pflege im Operationsbereich im Rahmen der Spezialisierung zur Aufrechterhaltung der Behandlungskontinuität bei, insbesondere bei
+- 1. Hygienemanagement,
+- 2. Versorgung von Präparaten und Explantaten,
+- 3. Mitwirkung beim Qualitäts- und Risikomanagement (z. B. OP-Checklisten, Teamtimeout, WHO-Checkliste),
+- 4. Mitwirkung bei der Planung des Operationsbetriebes,
+- 5. Mitwirkung in der Ausbildung und Anleitung von Auszubildenden,
+- 6. Mitwirkung an der Weiterentwicklung von Handlungsabläufen, Standards, Prozessoptimierung, Medizinprodukten, Zulassungsverfahren.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12140593","since":"1997-09-01"} -->
@@ -669,12 +681,13 @@ sind Qualifikationsnachweise gemäß § 28a Abs. 1 und 2 nach den Bestimmungen d
 (5) Nähere Vorschriften über die Zulassung zu sowie Durchführung und Bewertung von Anpassungslehrgang und Eignungsprüfung hat der Bundesminister für Gesundheit, Familie und Jugend durch Verordnung festzulegen.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR40192711","since":"2017-04-25","amended_by":"BGBl. I Nr. 54/2017"} -->
+<!-- {"label":"§ 30a","id":"NOR40242677","since":"2022-07-01","amended_by":"BGBl. I Nr. 15/2022"} -->
 
 **EWR-Anerkennung – Partieller Zugang**
 § 30a. (1) Der Bundesminister für Gesundheit hat auf entsprechenden Antrag im Einzelfall Personen, die in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft einen Qualifikationsnachweis in einer Spezialisierung ohne Grundausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege erworben haben und in diesem Staat ohne Einschränkung zur Ausübung der beruflichen Tätigkeit qualifiziert sind, einen partiellen Zugang zu einer Berufstätigkeit in der entsprechenden Spezialisierung zu gewähren, wenn folgende Bedingungen erfüllt sind:
 - 1. die Unterschiede zwischen der rechtmäßig ausgeübten Berufstätigkeit im Herkunftsmitgliedstaat und der Spezialisierung nach diesem Bundesgesetz sind so groß, dass die Anwendung von Ausgleichsmaßnahmen der Anforderung an den Antragsteller gleichkäme, das vollständige Ausbildungsprogramm in Österreich zu durchlaufen, um Zugang zur gesamten Spezialisierung in Österreich zu erlangen;
 - 2. die von der erworbenen Qualifikation umfassten Tätigkeiten lassen sich objektiv von anderen von der entsprechenden Spezialisierung erfassten Tätigkeiten trennen;
+- 2a. es besteht keine Möglichkeit der Anerkennung in einem der Berufsqualifikation des/der Berufsangehörigen vergleichbaren reglementierten Beruf in Österreich;
 - 3. dem partiellen Zugang stehen keine zwingenden Gründe des Allgemeininteresses entgegen.
 (2) § 28a Abs. 2, 5, 6 und 8 bis 10 sowie § 30 Abs. 2 bis 5 ist anzuwenden.
 (3) Personen, denen gemäß Abs. 1 ein partieller Zugang gewährt wurde, haben
