@@ -546,6 +546,14 @@ der Offenbarungszweck vereitelt oder wesentlich beeinträchtigt würde oder
 
 § 48i. Sofern gesetzlich nicht ausdrücklich anderes angeordnet ist, sind Protokolldaten über tatsächlich durchgeführte Verarbeitungsvorgänge, wie insbesondere Änderungen, Abfragen und Übermittlungen, zumindest drei Jahre lang aufzubewahren.
 
+## § 48j
+<!-- {"label":"§ 48j","id":"NOR40246280","since":"2022-07-01","amended_by":"BGBl. I Nr. 108/2022"} -->
+
+**G. Verwendung technischer Einrichtungen zur Wort- und Bildübertragung**
+§ 48j. (1) Mündliche Verhandlungen, Erörterungstermine, Vernehmungen, (Schluss)Besprechungen, Nachschauen, Außenprüfungen, Augenscheine und sonstige Beweisaufnahmen können unter Verwendung geeigneter technischer Einrichtungen zur Wort- und Bildübertragung durchgeführt werden.
+(2) Soweit von der Möglichkeit gemäß Abs. 1 Gebrauch gemacht wird, ist den Personen, die der Amtshandlung beigezogen werden, Gelegenheit zu geben, unter Verwendung der technischen Einrichtungen zur Wort- und Bildübertragung an der betreffenden Amtshandlung teilzunehmen. Sind der Amtshandlung Parteien beizuziehen, sind diese aufzufordern, bekanntzugeben, ob ihnen solche technischen Einrichtungen zur Wort- und Bildübertragung zur Verfügung stehen; ist dies nicht der Fall, kann ein Antrag gestellt werden, von der Inanspruchnahme des Abs. 1 abzusehen, andernfalls kann die Amtshandlung auch in ihrer Abwesenheit durchgeführt werden. Diesfalls ist den Parteien, die aus diesem Grund an der Amtshandlung nicht teilnehmen können, in sonst geeigneter Weise Gelegenheit zu geben, ihre Rechte auszuüben bzw. bei der Feststellung des Sachverhalts mitzuwirken.
+(3) Wird eine Amtshandlung unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung durchgeführt, braucht eine Niederschrift abweichend von § 87 Abs. 4 erster Satz und § 275 Abs. 7 letzter Satz außer vom Leiter der Amtshandlung von keiner weiteren Person unterschrieben zu werden. In diesem Fall ist § 87 Abs. 6 mit der Maßgabe sinngemäß anzuwenden, dass statt der Verwendung von Schallträgern ein Mitschnitt der Wort- und Bildübertragung zulässig ist.
+
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40224283","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
 
@@ -608,10 +616,10 @@ vornehmen.
 (4) Sonstige Befugnisse, die sich aus anderen rechtlichen Bestimmungen ergeben, bleiben unberührt.
 
 ## § 54a
-<!-- {"label":"§ 54a","id":"NOR40224292","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
+<!-- {"label":"§ 54a","id":"NOR40246281","since":"2022-07-01","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Unterstützungsleistungen innerhalb der Bundesfinanzverwaltung**
-§ 54a. (1) Organe des Finanzamtes Österreich haben schriftliche Anbringen (§ 85 Abs. 1) entgegenzunehmen, für deren Behandlung entweder das Finanzamt für Großbetriebe oder das Amt für Betrugsbekämpfung zuständig ist. Dabei gilt Folgendes:
+§ 54a. (1) Organe des Finanzamtes Österreich haben schriftliche Anbringen (§ 85 Abs. 1) entgegenzunehmen, für deren Behandlung entweder das Finanzamt für Großbetriebe, das Amt für den nationalen Emissionszertifikatehandel im Zollamt Österreich oder das Amt für Betrugsbekämpfung zuständig ist. Dabei gilt Folgendes:
 - 1. Wenn das Anbringen innerhalb offener Frist beim Finanzamt Österreich eingebracht und an die zuständige Einrichtung der Bundesfinanzverwaltung gerichtet ist, gilt es als bei der zuständigen Einrichtung der Bundesfinanzverwaltung als innerhalb offener Frist eingebracht.
 - 2. Das Finanzamt Österreich hat Anbringen ohne unnötigen Aufschub zu digitalisieren und der zuständigen Einrichtung zur Verfügung zu stellen. Das gilt auch, wenn das Anbringen beim Finanzamt für Großbetriebe oder beim Amt für Betrugsbekämpfung eingebracht worden ist.
 - 3. Die ganz oder teilweise automatisierte sowie die nichtautomatisierte Verarbeitung personenbezogener Daten durch das Finanzamt Österreich ist zulässig, soweit sie für Zwecke der Digitalisierung und Zur-Verfügung-Stellung von Anbringen erforderlich ist.
@@ -941,10 +949,10 @@ Anbringen, für die Abgabenvorschriften Schriftlichkeit vorsehen oder gestatten,
 Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 90) auch im Weg automationsunterstützter Datenverarbeitung gestattet werden.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40047401","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 91","id":"NOR40246287","since":"2022-07-01","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **E. Vorladungen.**
-§ 91. (1) Die Abgabenbehörde ist berechtigt, Personen, deren Erscheinen nötig ist, vorzuladen.
+§ 91. (1) Die Abgabenbehörde ist berechtigt, Personen, deren Erscheinen nötig ist, vorzuladen. In der Vorladung kann die Abgabenbehörde anstelle des Erscheinens die Verwendung technischer Einrichtungen zur Wort- und Bildübertragung nach Maßgabe des § 48j anbieten.
 (2) In der Vorladung ist außer Ort und Zeit der Amtshandlung auch anzugeben, was den Gegenstand der Amtshandlung bildet, in welcher Eigenschaft der Vorgeladene vor der Abgabenbehörde erscheinen soll (Abgabepflichtiger, Zeuge, Sachverständiger und so weiter) und welche Behelfe und Beweismittel mitzubringen sind. In der Vorladung ist ferner bekanntzugeben, ob der Vorgeladene persönlich zu erscheinen hat oder ob die Entsendung eines Vertreters genügt und welche Folgen an ein Ausbleiben geknüpft sind. In der Vorladung von Zeugen ist weiters auf die gesetzlichen Bestimmungen über Zeugengebühren (§ 176) hinzuweisen; dies gilt sinngemäß für die Vorladung von Auskunftspersonen, die gemäß § 143 Abs. 4 Anspruch auf Zeugengebühren haben.
 (3) Wer nicht durch Krankheit, Gebrechlichkeit oder sonstige begründete Hindernisse vom Erscheinen abgehalten ist, hat die Verpflichtung, der Vorladung Folge zu leisten und kann zur Erfüllung dieser Pflicht durch Zwangsstrafen verhalten werden. Die Verhängung dieser Zwangsstrafen ist nur zulässig, wenn sie in der Vorladung angedroht und die Vorladung zu eigenen Handen zugestellt war.
 (4) Gegen die Vorladung ist ein abgesondertes Rechtsmittel nicht zulässig.
@@ -2741,10 +2749,11 @@ so ist der angefochtene Bescheid nach jeder Richtung abzuändern, aufzuheben ode
 (7) Über den Verlauf der mündlichen Verhandlung ist eine Niederschrift aufzunehmen. Die Niederschrift hat die Namen der Mitglieder des Senates und des etwa beigezogenen Schriftführers, die Namen der zur Verhandlung erschienenen Parteien und ihrer Vertreter sowie die wesentlichen Vorkommnisse der Verhandlung, insbesondere das Parteienvorbringen und die Anträge der Parteien, die über diese Anträge gefassten Beschlüsse des Senates sowie die durchgeführten Beweisaufnahmen zu enthalten. Die Niederschrift ist vom Senatsvorsitzenden und vom Schriftführer zu unterfertigen.
 
 ## § 276
-<!-- {"label":"§ 276","id":"NOR40145109","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 276","id":"NOR40246326","since":"2022-07-01","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 § 276. (1) Der Senat hat über die Beschwerde zu beraten und über die Entscheidung sowie über allfällige Vorfragen abzustimmen. Hat eine mündliche Verhandlung stattgefunden, so ist die Beratung und Abstimmung im Anschluss an die Verhandlung durchzuführen. Die Beratung und Abstimmung ist nicht öffentlich.
 (2) Der Senat kann nach Entscheidung über die maßgebenden Sach- und Rechtsfragen einstimmig beschließen, dass die Berechnung der Bemessungsgrundlagen und der Höhe der Abgabe erst anlässlich der schriftlichen Ausfertigung des Erkenntnisses ohne neuerliche Beschlussfassung des Senates zu erfolgen hat.
+(3) Obliegt die Entscheidung über Beschwerden dem Senat, kann der Senatsvorsitzende die Beratung und Beschlussfassung des Senates unter Verwendung geeigneter technischer Kommunikationsmittel veranlassen. Der Senatsvorsitzende kann außerdem die Beratung und Beschlussfassung durch die Einholung der Zustimmung der anderen Mitglieder des Senates zu einem Entscheidungsentwurf im Umlaufweg ersetzen, wenn keines dieser Mitglieder widerspricht.
 
 ## § 277
 <!-- {"label":"§ 277","id":"NOR40145110","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
