@@ -66,13 +66,14 @@ language_status: "official"
 § 3b. Liegt nach Durchführung eines SARS-CoV-2-Antigentests zur Eigenanwendung ein positives Testergebnis vor, hat die betroffene Person unverzüglich die Gesundheitsbehörde beispielsweise über die Hotline 1450 zu informieren oder selbständig eine Nachtestung bei einer dafür befugten Stelle zu veranlassen. Eine Nachtestung soll innerhalb von 48 Stunden erfolgen. Bis zum Vorliegen des Testergebnisses der Nachtestung ist unverzüglich eine selbstüberwachte Heimquarantäne anzutreten; dabei gilt für die Entgeltfortzahlung und den Ersatz § 32 sinngemäß.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40241684","since":"2022-02-05","amended_by":"BGBl. I Nr. 6/2022"} -->
+<!-- {"label":"§ 4","id":"NOR40244869","since":"2022-07-01","amended_by":"BGBl. I Nr. 89/2022"} -->
 
 **Register der anzeigepflichtigen Krankheiten**
 § 4. (1) Der für das Gesundheitswesen zuständige Bundesminister hat ein elektronisches Register betreffend die Anzeigen nach § 1 Abs. 1 und 2, § 2 Abs. 2, § 28c und die Anzeigen nach §§ 5 und 11 des Tuberkulosegesetzes, BGBl. Nr. 127/1968, zu betreiben. Der für das Gesundheitswesen zuständige Bundesminister ist Verantwortlicher. Hinsichtlich der Verarbeitung personenbezogener Daten nach diesem Bundesgesetz besteht kein Widerspruchsrecht gemäß Art. 21 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1.
 (2) Das Anzeigenregister dient der Erfüllung der Aufgaben der Bezirksverwaltungsbehörden zur Durchführung von Erhebungen über das Auftreten anzeigepflichtiger Krankheiten (§ 5 dieses Bundesgesetzes und § 6 Tuberkulosegesetz) sowie zur Verhütung der Weiterverbreitung und Bekämpfung anzeigepflichtiger Krankheiten (§§ 6 bis 26a dieses Bundesgesetzes und §§ 7 bis 14 und 23 Tuberkulosegesetz) und der Erfüllung der Aufgaben der Landeshauptmänner im Rahmen ihrer Koordinierungsfunktion gemäß § 43 Abs. 5 und 6.
 (3) Die Bezirksverwaltungsbehörden sind verpflichtet, die Daten aus Anzeigen nach § 1 Abs. 1 und 2 und § 2 Abs. 2, § 28c, die Daten, die im Rahmen von Erhebungen über das Auftreten anzeigepflichtiger Krankheiten gesammelt werden, und die Daten, die im Zusammenhang mit getroffenen Maßnahmen stehen, im Register zu verarbeiten. Die Bezirksverwaltungsbehörden sind weiters verpflichtet, die Daten aus Anzeigen nach §§ 5, 10 und 11 Tuberkulosegesetz, die Daten, die im Rahmen von Erhebungen über das Auftreten von Tuberkulose gesammelt werden, und die Daten, die im Zusammenhang mit getroffenen Maßnahmen stehen, im Register zu verarbeiten.
-(3a) Die ELGA GmbH ist berechtigt, auf Anforderung des für das Gesundheitswesen zuständigen Bundesministers die im zentralen Impfregister gespeicherten Daten über COVID19-Impfungen einschließlich des bPKGH an ihn zu übermitteln. Für die Übermittlung dieser Daten gilt § 6 des Gesundheitstelematikgesetzes 2012 – GTelG 2012, BGBl. I Nr. 111/2012. Die Anforderung des für das Gesundheitswesen zuständigen Bundesministers hat zu enthalten:
+(3a) Die Bezirksverwaltungsbehörden haben auf Antrag der betroffenen Personen eine überstandene Infektion mit SARS-CoV-2, die molekularbiologisch bestätigt wurde, nachträglich im Register zu speichern.
+(3b) Die ELGA GmbH ist berechtigt, auf Anforderung des für das Gesundheitswesen zuständigen Bundesministers die im zentralen Impfregister gespeicherten Daten über COVID19-Impfungen einschließlich des bPKGH an ihn zu übermitteln. Für die Übermittlung dieser Daten gilt § 6 des Gesundheitstelematikgesetzes 2012 – GTelG 2012, BGBl. I Nr. 111/2012. Die Anforderung des für das Gesundheitswesen zuständigen Bundesministers hat zu enthalten:
 - 1. die Konkretisierung, welche der in § 24c Abs. 2 Z 2 lit a bis c GTelG 2012 bezeichneten Daten(kategorien) zu übermitteln sind,
 - 2. die Angabe, ob und gegebenenfalls welche zielgruppenspezifische, altersgruppenspezifische oder geografische Einschränkung der zu übermittelnden Daten vorzunehmen ist und
 - 3. die Periodizität der Datenübermittlung.
@@ -83,7 +84,7 @@ Der für das Gesundheitswesen zuständige Bundesminister ist berechtigt, die ihm
 - 3. die für die anzeigepflichtige Krankheit relevanten klinischen Daten (Vorgeschichte und Krankheitsverlauf) sowie die in § 24c Abs. 2 Z 2 GTelG 2012 genannten Angaben und Labordaten sofern für die Zwecke des Abs. 2 erforderlich auch negative Testergebnisse auf SARS-CoV-2,
 - 4. Daten zum Umfeld des Erkrankten, einer Erkrankung Verdächtigen, Gebissenen, Verstorbenen oder Ausscheiders, soweit sie in Bezug zur anzeigepflichtigen Erkrankung stehen, sowie Daten zur Identifikation von Kontaktpersonen (Name, Telefonnummer, E-Mail-Adresse, Wohnsitz) und
 - 5. Daten zu den getroffenen Vorkehrungsmaßnahmen.
-(5) Bei der Datenverarbeitung gemäß Abs. 2 bis 4 ist die Verwendung des Namens und des bereichsspezifischen Personenkennzeichens GH zulässig.
+(5) Bei der Datenverarbeitung gemäß Abs. 2 bis 4 ist die Verwendung des Namens und des bereichsspezifischen Personenkennzeichens GH zulässig (Anm. 1).
 (6) Jede Verarbeitung der im Register gespeicherten Daten darf nur in Vollziehung dieses Bundesgesetzes, in Vollziehung des Tuberkulosegesetzes in Vollziehung des Zoonosengesetzes, BGBl. I Nr. 128/2005, sowie in Vollziehung des COVID-19-Impfpflichtgesetzes, BGBl. I Nr. 4/2022, erfolgen. Eine Übermittlung der nach den Bestimmungen dieses Bundesgesetzes verarbeiteten personenbezogenen Daten an Dritte und eine Weiterverarbeitung der personenbezogenen Daten zu anderen Zwecken ist nicht zulässig, soweit nicht in diesem Bundesgesetz ausdrücklich anderes bestimmt ist.
 (7) Die Bezirksverwaltungsbehörde darf im Rahmen ihrer Zuständigkeit für Zwecke der Erhebungen über das Auftreten und der Verhütung und Bekämpfung einer anzeigepflichtigen Krankheit nach diesem Bundesgesetz und nach dem Tuberkulosegesetz alle Daten einer Person im Register, die im Zusammenhang mit einem bestimmten Verdachts-, Erkrankungs- oder Todesfall stehen, personenbezogen verarbeiten. Der Landeshauptmann darf im Rahmen seiner Koordinierungsfunktion gemäß § 43 Abs. 5 und 6 alle Daten einer Person im Register, die im Zusammenhang mit einem bestimmten Verdachts-, Erkrankungs- oder Todesfall stehen, personenbezogen verarbeiten. Sofern vom für das Veterinärwesen zuständigen Bundesminister gemäß § 3 Abs. 7 des Zoonosengesetzes bzw. vom für das Gesundheitswesen zuständigen Bundesminister gemäß § 5 Abs. 4 dieses Bundesgesetzes ein Sachverständiger zur Abklärung bundesländerübergreifender Zoonosenausbrüche bzw. Ausbruchscluster bestellt wurde, darf dieser alle Daten von Personen im Register, die im Zusammenhang mit diesem Zoonosenausbruch oder Ausbruchscluster stehen können, personenbezogen verarbeiten, soweit dies zur Abklärung dieses Zoonosenausbruchs oder Ausbruchsclusters erforderlich ist. Der für das Gesundheitswesen zuständig Bundesminister darf zur Erfüllung der Verpflichtungen nach Art. 15 und 16 Datenschutz-Grundverordnung die Daten einer Person im Register personenbezogen verarbeiten.
 (8) Der für das Gesundheitswesen zuständige Bundesminister darf für Zwecke der epidemiologischen Überwachung, Qualitätssicherung und zur Erfüllung von sich aus EU-Recht ergebenden Meldeverpflichtungen die Daten im Register in pseudonymisierter Form verarbeiten. Der für das Gesundheitswesen zuständige Bundesminister kann dazu Dritte als Auftragsverarbeiter heranziehen. Die Bezirksverwaltungsbehörde und der Landeshauptmann dürfen für Zwecke der epidemiologischen Überwachung die Daten im Register in pseudonymisierter Form verarbeiten.
@@ -97,12 +98,14 @@ Der für das Gesundheitswesen zuständige Bundesminister ist berechtigt, die ihm
 (16) Die Österreichische Agentur für Gesundheit und Ernährungssicherheit als nationale Referenzzentrale und Referenzlabor für Tuberkulose hat ihrer Meldeverpflichtung nach § 1 in Verbindung mit § 3 Abs. 1 Z 1a (Laborbefunde) elektronisch durch Eingabe der Meldung in das Register nachzukommen. Weiters sind die Ergebnisse der Resistenzprüfung und Typisierung elektronisch in das Register einzugeben.
 (17) Der für das Gesundheitswesen zuständige Bundesminister kann durch Verordnung nach Maßgabe der technischen Möglichkeiten vorsehen, dass Meldepflichtige nach § 3 Abs. 1 Z 1 ihrer Meldeverpflichtung nach § 1 auch elektronisch durch Eingabe der Meldung in das Register nachkommen können. Dabei sind von den Meldepflichtigen sinngemäß die in den Abs. 12 bis 14 vorgesehenen Datensicherheitsmaßnahmen zu ergreifen.
 (Anm.: Abs. 18 bis 24 aufgehoben durch Art. 1 Z 7, BGBl. I Nr. 100/2021)
+(_____________
+Anm. 1: siehe Anmerkung in § 4e)
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR40234492","since":"2021-05-29","amended_by":"BGBl. I Nr. 100/2021"} -->
+<!-- {"label":"§ 4a","id":"NOR40244870","since":"2022-07-01","amended_by":"BGBl. I Nr. 89/2022"} -->
 
 **Statistik-Register**
-§ 4a. (1) Die Daten (§ 4 Abs. 3 und Abs. 3a und 14 bis 17) sind unmittelbar nach erfolgter Meldung auch in ein vom für das Gesundheitswesen zuständigen Bundesminister zu betreibendes Statistik-Register überzuführen. Dieses dient der Statistik und wissenschaftlichen Forschung.
+§ 4a. (1) Die Daten (§ 4 Abs. 3 und Abs. 3b und 14 bis 17) sind unmittelbar nach erfolgter Meldung auch in ein vom für das Gesundheitswesen zuständigen Bundesminister zu betreibendes Statistik-Register überzuführen. Dieses dient der Statistik und wissenschaftlichen Forschung.
 (2) Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, bereits im Register (§ 4) enthaltene Daten sind mit diesem Zeitpunkt in das Statistik-Register überzuführen.
 (3) In das Statistik-Register sind die Daten nach der Ersetzung der Daten zur Personenidentifikation durch ein nicht rückführbar verschlüsseltes eindeutiges Personenkennzeichen zu überführen. Nicht der Pseudonymisierung unterliegen das Geschlecht und das Geburtsjahr.
 (4) Gemäß Art. 5 Abs. 1 lit. e Datenschutz-Grundverordnung dürfen die Daten im Statistik-Register gemäß Art. 89 Abs. 1 der Datenschutz-Grundverordnung unbeschränkt gespeichert und gegebenenfalls sonst verarbeitet werden.
@@ -201,7 +204,7 @@ in gedruckter Form zur Verfügung zu stellen. Zertifikate dürfen in gedruckter 
 (6) Sämtliche Daten im EPIService sind eine Woche nach Gültigkeitsende des Genesungszertifikats zu löschen.
 
 ## § 4e
-<!-- {"label":"§ 4e","id":"NOR40238372","since":"2021-10-23","amended_by":"BGBl. I Nr. 183/2021"} -->
+<!-- {"label":"§ 4e","id":"NOR40244871","since":"2022-07-01","amended_by":"BGBl. I Nr. 89/2022"} -->
 
 **Impfzertifikat**
 § 4e. (1) Das Impfzertifikat hat folgende Daten zu enthalten:
@@ -221,8 +224,10 @@ in gedruckter Form zur Verfügung zu stellen. Zertifikate dürfen in gedruckter 
 (3) Mit Verordnung kann der für das Gesundheitswesen zuständige Bundesminister auf Grund neuer wissenschaftlicher Erkenntnisse oder diesbezüglicher Festlegungen auf europäischer Ebene einen abweichenden Ausstellungszeitpunkt oder die Gültigkeitsdauer und deren Berechnungsmethode für Impfzertifikate festlegen.
 (4) Das Impfzertifikat in den gemäß § 4b Abs. 5 festgelegten Formaten sowie das bPKGH werden im EPIService gespeichert. Impfstellen dürfen einer geimpften Person das Impfzertifikat ausdrucken, wofür ihnen das Impfzertifikat vom für das Gesundheitswesen zuständigen Bundesminister übermittelt werden darf. Zu diesem Zweck sind die Impfstellen berechtigt, das Impfzertifikat in personenbezogener Form zu verarbeiten.
 (5) Der für das Gesundheitswesen zuständige Bundesminister hat das Impfzertifikat im PDFFormat samt bPKGH der ELGA GmbH zur Speicherung im zentralen Impfregister zu übermitteln. Die ELGA GmbH hat das Impfzertifikat im zentralen Impfregister zu speichern und jenen Personen, bei denen bis zum Ablauf des 30. Juni 2021 die Impfserie abgeschlossen wurde, eine gedruckte Fassung des Impfzertifikats (PDF-Format) zur Verfügung zu stellen. Die ELGA GmbH hat eine für die Speicherung des Impfzertifikats im zentralen Impfregister sowie für den Druck und Versand von Impfzertifikaten beschränkte spezifische Zugriffsberechtigung im Sinne des § 24f Abs. 4 GTelG 2012.
+(Anm.: Durch Art. 1 Z 2 der Novelle BGBl. I Nr. 103/2022 wurde § 4 Abs. 5 neu gefasst, gemeint war aber erschließbar § 4e Abs. 5 (vgl. die Begründung des IA 2652/A XXVII. GP). Die neugefasste Bestimmung lautet:
+„(5) Der für das Gesundheitswesen zuständige Bundesminister hat das Impfzertifikat in geeigneter Weise der ELGA GmbH zu übermitteln und diese hat das Impfzertifikat im zentralen Impfregister zur Verfügung zu stellen. Die ELGA GmbH hat eine für die Zurverfügungstellung des Impfzertifikats im zentralen Impfregister beschränkte spezifische Zugriffsberechtigung im Sinne des § 24f Abs. 4 GTelG 2012.“)
 (6) Bürgerinnen und Bürger können auf das Impfzertifikat auch im Wege des § 24e Abs. 1 Z 1 GTelG 2012 zugreifen. Apotheken gemäß § 1 Apothekengesetz, RGBl. Nr. 5/1907, dürfen die im zentralen Impfregister verfügbar gemachten Impfzertifikate für die Bürgerinnen und Bürger ausdrucken und haben hierfür eine spezifische Zugriffsberechtigung im Sinne des § 24f Abs. 4 GTelG 2012.
-(7) Sämtliche Daten im EPIService sind ein Jahr nach Übermittlung des Impfzertifikats an das zentrale Impfregister zu löschen.
+(7) Sämtliche Daten im EPIService sind bis zum 30. Juni 2023 zu löschen.
 
 ## § 4f
 <!-- {"label":"§ 4f","id":"NOR40238373","since":"2021-10-23","amended_by":"BGBl. I Nr. 183/2021"} -->
@@ -241,11 +246,31 @@ in gedruckter Form zur Verfügung zu stellen. Zertifikate dürfen in gedruckter 
 (6) Sofern eine elektronische Anwendung zur Verifizierung von Zertifikaten den quelloffenen Prüfmechanismus nicht unverändert verwendet, ist dem für das Gesundheitswesen zuständigen Bundesminister der geänderte Source Code offen zu legen. Vorgefundene Mängel sind unverzüglich zu beheben. Der für das Gesundheitswesen zuständige Bundesminister hat den Zugang zum quelloffenen Code für die Verifizierung von Zertifikaten auf geeignete Weise zu veröffentlichen.
 (7) Jede über das für die Verifizierung von Zertifikaten unbedingt erforderliche Ausmaß hinausgehende Verarbeitung von Daten durch Überprüfende ist unzulässig.
 
+## § 4g
+<!-- {"label":"§ 4g","id":"NOR40244872","since":"2022-07-01","amended_by":"BGBl. I Nr. 89/2022"} -->
+
+**Erinnerungen an Auffrischungsimpfungen gegen COVID-19**
+§ 4g. (1) Der für das Gesundheitswesen zuständige Bundesminister ist als datenschutzrechtlich Verantwortlicher (Art. 4 Z 7 DSGVO) ermächtigt, Personen, für die gemäß den jeweils aktuellen Anwendungsempfehlungen des Nationalen Impfgremiums für COVID-19-Impfungen eine Auffrischungsimpfung gegen COVID-19 empfohlen wird, an diese Auffrischungsimpfung zu erinnern. Eine Auffrischungsimpfung ist eine erneute Impfung nach Abschluss der Grundimmunisierung, um eine nachlassende Immunantwort wieder zu erhöhen und den Impfschutz aufrechtzuerhalten.
+(2) Zum Zweck der Versendung von Erinnerungsschreiben an Auffrischungsimpfungen gegen COVID-19 hat die ELGA GmbH als Auftragsverarbeiterin (Art. 4 Z 8 DSGVO) des für das Gesundheitswesen zuständigen Bundesministers
+- 1. auf Basis der jeweils aktuellen Anwendungsempfehlungen des Nationalen Impfgremiums für COVID-19-Impfungen aus den im zentralen Impfregister gespeicherten COVID-19-bezogenen Angaben (§ 24c Abs. 2 Z 2 GTelG 2012) jene Personen zu ermitteln, für die eine Auffrischungsimpfung gegen COVID-19 empfohlen wird und zwar unabhängig davon, ob eine Impfung zum Zeitpunkt der Erinnerung aufgrund einer aktuellen Genesung oder einer Kontraindikation nicht empfohlen wird, und
+- 2. den gemäß Z 1 ermittelten Personen ein Erinnerungsschreiben an die empfohlene Auffrischungsimpfung gegen COVID-19 zu übermitteln.
+Der für das Gesundheitswesen zuständige Bundesminister hat der ELGA GmbH jeweils die sich aus der jeweiligen Anwendungsempfehlung des Nationalen Impfgremiums ergebenden Anforderungen an die Ermittlung gemäß Z 1 sowie den Zeitpunkt für die Versendung der Erinnerungsschreiben bekannt zu geben und hat zum Zweck der Versendung der Erinnerungsschreiben eine spezifische Zugriffsberechtigung gemäß § 24f Abs. 4 GTelG 2012 auf die im zentralen Impfregister gespeicherten Angaben.
+(3) Das Erinnerungsschreiben hat zumindest Folgendes zu enthalten:
+- 1. eine Datenschutzinformation gemäß Art. 14 DSGVO,
+- 2. fachliche Informationen über die empfohlene Auffrischungsimpfung gegen COVID-19,
+- 3. den Hinweis, dass die Information unabhängig davon erfolgt, ob eine Impfung zum Zeitpunkt der Erinnerung aufgrund einer aktuellen Genesung oder einer Kontraindikation nicht empfohlen wird, und eine Aufklärung durch einen Arzt nicht ersetzt wird, sowie
+- 4. die Informationen gemäß Abs. 4 und 5.
+(4) Die gemäß § 4b Abs. 8 benannte Stelle hat Anfragen und Beschwerden der betroffenen Personen im Zusammenhang mit dem Erinnerungsschreiben entgegenzunehmen, gegebenenfalls die Art des Fehlers zu erheben sowie für die Behebung des Fehlers zu sorgen. Die betroffenen Personen sind darüber zu informieren.
+(5) Für die Zurverfügungstellung von Informationen über die auf Antrag der betroffenen Personen gemäß den Art. 15 bis Art. 22 DSGVO ergriffenen Maßnahmen zu im Zusammenhang mit dem Erinnerungsschreiben stehenden Verarbeitungstätigkeiten steht dem datenschutzrechtlich Verantwortlichen gemäß Art. 23 Abs. 1 lit. e DSGVO eine Frist von drei Monaten zu. Die betroffenen Personen sind über diese Beschränkung des Art. 12 Abs. 3 DSGVO in geeigneter Weise zu informieren.
+(6) Der für das Gesundheitswesen zuständige Bundesminister hat geeignete Datensicherheitsmaßnahmen zu ergreifen, insbesondere
+- 1. ist eine Weiterverarbeitung der aus dem zentralen Impfregister erhobenen personenbezogenen Daten zu anderen Zwecken als der gegenständlichen Versendung von Erinnerungsschreiben unzulässig, soweit in diesem und anderen Bundesgesetzen nicht anderes bestimmt ist,
+- 2. sind die Zugriffe auf das zentrale Impfregister zum Zweck der Versendung der Erinnerungsschreiben zu protokollieren.
+
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40234495","since":"2021-05-29","amended_by":"BGBl. I Nr. 100/2021"} -->
+<!-- {"label":"§ 5","id":"NOR40244873","since":"2022-07-01","amended_by":"BGBl. I Nr. 89/2022"} -->
 
 **Erhebungen über das Auftreten einer Krankheit**
-§ 5. (1) Über jede Anzeige sowie über jeden Verdacht des Auftretens einer anzeigepflichtigen Krankheit haben die zuständigen Behörden durch die ihnen zur Verfügung stehenden Ärzte unverzüglich die zur Feststellung der Krankheit und der Infektionsquelle erforderlichen Erhebungen und Untersuchungen einzuleiten. Kranke, Krankheitsverdächtige und Ansteckungsverdächtige sind verpflichtet, den zuständigen Behörden die erforderlichen Auskünfte zu erteilen und sich den notwendigen ärztlichen Untersuchungen sowie der Entnahme von Untersuchungsmaterial zu unterziehen. Zum Zwecke der Feststellung von Krankheitskeimen sind hiebei nach Möglichkeit fachliche Untersuchungsanstalten in Anspruch zu nehmen.
+§ 5. (1) Über jede Anzeige sowie über jeden Verdacht des Auftretens einer anzeigepflichtigen Krankheit haben die zuständigen Behörden nach Möglichkeit und Tunlichkeit durch die ihnen zur Verfügung stehenden Ärzte unverzüglich die zur Feststellung der Krankheit und der Infektionsquelle erforderlichen Erhebungen und Untersuchungen einzuleiten. Die Erhebungen sind insoweit durchzuführen, als sie zur Verhinderung der Verbreitung der betreffenden Krankheit erforderlich sind. Kranke, Krankheitsverdächtige und Ansteckungsverdächtige sind verpflichtet, den zuständigen Behörden die erforderlichen Auskünfte zu erteilen und sich den notwendigen ärztlichen Untersuchungen sowie der Entnahme von Untersuchungsmaterial zu unterziehen. Zum Zwecke der Feststellung von Krankheitskeimen sind hiebei nach Möglichkeit fachliche Untersuchungsanstalten in Anspruch zu nehmen.
 (2) Unter welchen Voraussetzungen und von welchen Organen bei diesen Erhebungen die Öffnung von Leichen und die Untersuchung von Leichenteilen vorgenommen werden kann, wird durch Verordnung bestimmt.
 (3) Auf Verlangen der Bezirksverwaltungsbehörde sind alle Personen, wie insbesondere behandelnde Ärzte, Labors, Arbeitgeber, Familienangehörige und Personal von Gemeinschaftseinrichtungen, die zu den Erhebungen einen Beitrag leisten könnten, zur Auskunftserteilung verpflichtet.
 (4) Im Zusammenhang mit der Ermittlung von Kontaktpersonen im Rahmen des Beschlusses Nr. 1082/2013/EU zu schwerwiegenden grenzüberschreitenden Gesundheitsgefahren und zur Aufhebung der Entscheidung Nr. 2119/98/EG, ABl. L 293 vom 5.11.2013 S 1, sind alle natürlichen und juristischen Personen, die über sachdienliche Informationen zur Ermittlung von Kontaktpersonen in grenzüberschreitenden Fällen verfügen, wie Personenbeförderungsunternehmen oder Beherbergungsbetriebe, auf Verlangen dem für das Gesundheitswesen zuständigen Bundesminister zur Auskunftserteilung verpflichtet, soweit dies im Einzelfall erforderlich ist. Diese Informationen umfassen jedenfalls den Namen und – sofern bekannt – das Geburtsdatum, die Telefonnummer sowie die E-Mail-Adresse und können etwa Angaben zur Reiseroute, zu den Mitreisenden oder zu beherbergten Gästen umfassen. Die Daten sind von den Gesundheitsbehörden unverzüglich zu löschen, wenn sie zur Kontaktpersonennachverfolgung nicht mehr erforderlich sind.
@@ -338,20 +363,20 @@ verpflichtet sind, die in Abs. 3 festgelegten personenbezogenen Daten von Person
 Die gemäß Abs. 1 zur Aufbewahrung Verpflichteten haben insbesondere sicherzustellen, dass die erhobenen Daten nicht durch Dritte einsehbar sind.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40223137","since":"2020-05-15","amended_by":"BGBl. I Nr. 43/2020"} -->
+<!-- {"label":"§ 6","id":"NOR40244874","since":"2022-07-01","amended_by":"BGBl. I Nr. 89/2022"} -->
 
 **II. HAUPTSTÜCK.**
-**Vorkehrungen zur Verhütung und Bekämpfung anzeigepflichtiger Krankheiten.**
+**Vorkehrungen zur Verhütung und Bekämpfung anzeigepflichtiger Krankheiten**
 **Einleitung von Vorkehrungen bei Auftreten anzeigepflichtiger Krankheiten.**
 § 6. (1) Über jeden Fall einer anzeigepflichtigen Krankheit sowie über jeden Verdachtsfall einer solchen Krankheit sind, neben den nach § 5 etwa erforderlichen Erhebungen, ohne Verzug die zur Verhütung der Weiterverbreitung der betreffenden Krankheit notwendigen Vorkehrungen im Sinne der folgenden Bestimmungen für die Dauer der Ansteckungsgefahr zu treffen.
 (2) Verordnungen der Bezirksverwaltungsbehörden sind in elektronischer Form auf der Internetseite der Behörde, sofern aber landesgesetzliche Vorschriften betreffend die Kundmachung von Verordnungen der Behörde bestehen, nach diesen Vorschriften kundzumachen; sie können ohne Auswirkung auf die Kundmachung auch in anderer Form bekannt gemacht werden, insbesondere durch Anschlag an der Amtstafel der Behörde oder an der Amtstafel der Gemeinden des betroffenen Gebiets.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40238374","since":"2021-10-23","amended_by":"BGBl. I Nr. 183/2021"} -->
+<!-- {"label":"§ 7","id":"NOR40244875","since":"2022-07-01","amended_by":"BGBl. I Nr. 89/2022"} -->
 
 **Absonderung Kranker.**
 § 7. (1) Durch Verordnung werden jene anzeigepflichtigen Krankheiten bezeichnet, bei denen für kranke, krankheitsverdächtige oder ansteckungsverdächtige Personen Absonderungsmaßnahmen verfügt werden können.
-(1a) Zur Verhütung der Weiterverbreitung einer in einer Verordnung nach Abs. 1 angeführten anzeigepflichtigen Krankheit können kranke, krankheitsverdächtige oder ansteckungsverdächtige Personen abgesondert oder im Verkehr mit der Außenwelt beschränkt werden, sofern nach der Art der Krankheit und des Verhaltens des Betroffenen eine ernstliche und erhebliche Gefahr für die Gesundheit anderer Personen besteht, die nicht durch gelindere Maßnahmen beseitigt werden kann.
+(1a) Zur Verhütung der Weiterverbreitung einer in einer Verordnung nach Abs. 1 angeführten anzeigepflichtigen Krankheit können kranke, krankheitsverdächtige oder ansteckungsverdächtige Personen abgesondert oder im Verkehr mit der Außenwelt beschränkt werden, sofern nach der Art der Krankheit und des Verhaltens des Betroffenen eine ernstliche und erhebliche Gefahr für die Gesundheit anderer Personen besteht, die nicht durch gelindere Maßnahmen beseitigt werden kann. In Fällen unmittelbar drohender Gefahr der Weiterverbreitung kann die Absonderung auch ohne vorausgegangenes Verfahren und vor Erlassung eines Bescheides erfolgen. Hierüber ist innerhalb von 48 Stunden ein schriftlicher Bescheid zu erlassen, widrigenfalls die Absonderung endet.
 (2) Kann eine zweckentsprechende Absonderung im Sinne der getroffenen Anordnungen in der Wohnung des Kranken nicht erfolgen oder wird die Absonderung unterlassen, so ist die Unterbringung des Kranken in einer Krankenanstalt oder einem anderen geeigneten Raume durchzuführen, falls die Überführung ohne Gefährdung des Kranken erfolgen kann.
 (3) Zum Zwecke der Absonderung sind, wo es mit Rücksicht auf die örtlichen Verhältnisse geboten erscheint, geeignete Räume und zulässig erkannte Transportmittel rechtzeitig bereitzustellen, beziehungsweise transportable, mit den nötigen Einrichtungen und Personal ausgestattete Barackenspitäler einzurichten.
 (4) Abgesehen von den Fällen der Absonderung eines Kranken im Sinne des Abs. 2 kann die Überführung aus der Wohnung, in der er sich befindet, nur mit behördlicher Genehmigung und unter genauer Beobachtung der hiebei von der Behörde anzuordnenden Vorsichtsmaßregeln erfolgen.
@@ -367,6 +392,23 @@ Die gemäß Abs. 1 zur Aufbewahrung Verpflichteten haben insbesondere sicherzust
 (4) Die Entscheidung des Landesverwaltungsgerichtes über die Rechtmäßigkeit der Absonderung hat binnen einer Woche zu ergehen, es sei denn, die Absonderung hätte vorher geendet. Hat das Landesverwaltungsgericht dem Beschwerdeführer gemäß § 13 Abs. 3 AVG aufgetragen, innerhalb bestimmter Frist einen Mangel der Beschwerde zu beheben, wird die Zeit bis zur Behebung des Mangels oder bis zum fruchtlosen Ablauf der Frist in die Entscheidungsfrist nicht einberechnet.
 (5) Sofern die Absonderung noch andauert, hat das Landesverwaltungsgericht jedenfalls festzustellen, ob zum Zeitpunkt seiner Entscheidung die für die Fortsetzung der Absonderung maßgeblichen Voraussetzungen vorliegen.
 (6) Soll eine Absonderung länger als 14 Tage dauern, ist sie dem Landesverwaltungsgericht von der Bezirksverwaltungsbehörde, die sie verfügt hat, unverzüglich anzuzeigen. Das Landesverwaltungsgericht hat in längstens vierwöchigen Abständen ab der Absonderung oder der letzten Überprüfung über die Notwendigkeit der Absonderung zu entscheiden. Die Bezirksverwaltungsbehörde, die die Absonderung verfügt hat, hat die Verwaltungsakten so rechtzeitig vorzulegen, dass dem Landesverwaltungsgericht eine Woche zur Entscheidung vor den gegenständlichen Terminen bleibt, und hat darzulegen, warum die Aufrechterhaltung der Absonderung notwendig ist. Mit Vorlage der Verwaltungsakten gilt die Beschwerde als für die abgesonderte Person eingebracht. Das Landesverwaltungsgericht hat jedenfalls festzustellen, ob zum Zeitpunkt seiner Entscheidung die für die Absonderung maßgeblichen Voraussetzungen vorliegen und ob die Aufrechterhaltung der Absonderung verhältnismäßig ist. Diese Überprüfung hat zu entfallen, soweit eine Beschwerde nach Abs. 1 bereits eingebracht wurde.
+
+## § 7b
+<!-- {"label":"§ 7b","id":"NOR40244876","since":"2022-07-01","amended_by":"BGBl. I Nr. 89/2022"} -->
+
+**Verkehrsbeschränkungen**
+§ 7b. (1) Der für das Gesundheitswesen zuständige Bundesminister kann bei Auftreten einer in einer Verordnung nach § 7 Abs. 1 angeführten anzeigepflichtigen Krankheit durch Verordnung Verkehrsbeschränkungen für kranke, krankheitsverdächtige oder ansteckungsverdächtige Personen festlegen.
+(2) Verkehrsbeschränkungen nach Abs. 1 dürfen nur erlassen werden, wenn Art und Ausmaß der Krankheit keine Absonderung gemäß § 7 Abs. 1a erfordern und die Verkehrsbeschränkungen erforderlich sind, um die Weiterverbreitung der in einer Verordnung nach § 7 Abs. 1 angeführten anzeigepflichtigen Krankheit zu verhindern.
+(3) Verkehrsbeschränkungen gemäß Abs. 1 sind insbesondere:
+- 1. Voraussetzungen und Auflagen für das Betreten und Befahren von Betriebsstätten, Arbeitsorten, Alten- und Pflegeheimen sowie stationären Wohneinrichtungen der Behindertenhilfe, bestimmten Orten und öffentlichen Orten in ihrer Gesamtheit, für das Benutzen von Verkehrsmitteln und für Zusammenkünfte.
+- 2. die Untersagung des Betretens und Befahrens von Betriebsstätten, Arbeitsorten, Alten- und Pflegeheimen sowie stationären Wohneinrichtungen der Behindertenhilfe und bestimmten Orten, des Benutzens von Verkehrsmitteln und von Zusammenkünften, sofern Maßnahmen nach Z 1 nicht ausreichen, wobei solche Maßnahmen erforderlichenfalls nebeneinander zu ergreifen sind.
+(4) Voraussetzungen gemäß Abs. 3 Z 1 sind insbesondere bestimmte Arten oder Zwecke der Nutzung von Orten und Verkehrsmitteln.
+(5) Als Auflagen gemäß Abs. 3 Z 1 kommen insbesondere in Betracht:
+- 1. das Erfordernis eines Nachweises über eine lediglich geringe epidemiologische Gefahr,
+- 2. die Verpflichtung zum Tragen einer den Mund- und Nasenbereich abdeckenden mechanischen Schutzvorrichtung und
+- 3. Abstandsregeln.
+(6) Bestimmte Orte gemäß Abs. 3 sind bestimmte öffentliche und bestimmte private Orte mit Ausnahme des privaten Wohnbereichs.
+(7) Öffentliche Orte gemäß Abs. 3 sind solche, die von einem nicht von vornherein bestimmten Personenkreis betreten oder befahren werden können.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12129992","since":"1947-08-22"} -->
@@ -631,10 +673,10 @@ Erforderlichenfalls sind die Maßnahmen gemäß Z 1 bis 3 nebeneinander zu ergre
 § 28. Für die Ausführung von Untersuchungen und Arbeiten mit Krankheitserregern sowie für deren Aufbewahrung und den Verkehr mit denselben können besondere Anordnungen durch Verordnung erlassen werden.
 
 ## § 28a
-<!-- {"label":"§ 28a","id":"NOR40234536","since":"2021-05-29","amended_by":"BGBl. I Nr. 100/2021"} -->
+<!-- {"label":"§ 28a","id":"NOR40244877","since":"2022-07-01","amended_by":"BGBl. I Nr. 89/2022"} -->
 
 **Mitwirkung von Organen des öffentlichen Sicherheitsdienstes**
-§ 28a. (1) Die Organe des öffentlichen Sicherheitsdienstes haben die nach diesem Bundesgesetz zuständigen Behörden und Organe über deren Ersuchen bei der Ausübung ihrer gemäß den §§ 5, 6, 7, 15, 17, 22 24 und 25 beschriebenen Aufgaben bzw. zur Durchsetzung der vorgesehenen Maßnahmen erforderlichenfalls unter Anwendung von Zwangsmitteln zu unterstützen. Organe nach § des 12b Grenzkontrollgesetzes – GrekoG, BGBl. Nr. 435/1996, haben bei der Ausübung der ihnen nach § 12a GrekoG zukommenden Befugnisse die nach diesem Bundesgesetz zuständigen Behörden und Organe über deren Ersuchen bei der Ausübung ihrer gemäß § 25 beschriebenen Aufgaben zu unterstützen.
+§ 28a. (1) Die Organe des öffentlichen Sicherheitsdienstes haben die nach diesem Bundesgesetz zuständigen Behörden und Organe über deren Ersuchen bei der Ausübung ihrer gemäß den §§ 5, 6, 7, 7b, 15, 17, 22 24 und 25 beschriebenen Aufgaben bzw. zur Durchsetzung der vorgesehenen Maßnahmen erforderlichenfalls unter Anwendung von Zwangsmitteln zu unterstützen. Organe nach § des 12b Grenzkontrollgesetzes – GrekoG, BGBl. Nr. 435/1996, haben bei der Ausübung der ihnen nach § 12a GrekoG zukommenden Befugnisse die nach diesem Bundesgesetz zuständigen Behörden und Organe über deren Ersuchen bei der Ausübung ihrer gemäß § 25 beschriebenen Aufgaben zu unterstützen.
 (1a) Die Organe des öffentlichen Sicherheitsdienstes haben an der Vollziehung dieses Bundesgesetzes und der auf Grund dieses Bundesgesetzes erlassenen Verordnungen mitzuwirken durch
 - 1. Maßnahmen zur Vorbeugung gegen drohende Verwaltungsübertretungen,
 - 2. Maßnahmen zur Einleitung und Sicherung eines Verwaltungsstrafverfahrens und
@@ -713,7 +755,7 @@ soweit sie nicht ohnedies auf Grund ihres gesetzlich festgelegten Tätigkeitsber
 (2) Die Abschätzung entfällt, wenn der Eigentümer oder Besitzer des Gegenstandes einen Entschädigungsanspruch nicht geltend zu machen erklärt.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40232016","since":"2021-05-28","amended_by":"BGBl. I Nr. 90/2021"} -->
+<!-- {"label":"§ 32","id":"NOR40244879","since":"2022-07-01","amended_by":"BGBl. I Nr. 89/2022"} -->
 
 **Vergütung für den Verdienstentgang.**
 § 32. (1) Natürlichen und juristischen Personen sowie Personengesellschaften des Handelsrechtes ist wegen der durch die Behinderung ihres Erwerbes entstandenen Vermögensnachteile dann eine Vergütung zu leisten, wenn und soweit
@@ -725,10 +767,12 @@ soweit sie nicht ohnedies auf Grund ihres gesetzlich festgelegten Tätigkeitsber
 - 6. sie in Wohnungen oder Gebäuden wohnen, deren Räumung gemäß § 22 angeordnet worden ist, oder
 - 7. sie in einem Epidemiegebiet, über das Verkehrsbeschränkungen gemäß § 24 verhängt worden sind, aufhältig sind oder Beschränkungen hinsichtlich des Betretens unterworfen sind,
 und dadurch ein Verdienstentgang eingetreten ist.
+(1a) Abweichend von Abs. 1 Z 1 und Z 3 ist für die Dauer der Pandemie mit COVID-19 eine Vergütung nach Abs. 1 auch dann zu leisten, wenn bei einer natürlichen Person der Nachweis einer befugten Stelle über ein positives Ergebnis eines molekularbiologischen Tests auf SARS-CoV-2 vorliegt. Die Vergütung ist für jeden Tag zu leisten, für den eine Maßnahme gemäß § 7 oder § 17 angeordnet worden wäre. Ebenso ist eine Vergütung zu leisten, wenn einer Person aufgrund einer Verordnung nach § 7b Abs. 1 Verkehrsbeschränkungen auferlegt wurden und ihr deshalb durch die Behinderung ihres Erwerbes ein Vermögensnachteil entstanden ist.
 (2) Die Vergütung ist für jeden Tag zu leisten, der von der in Abs. 1 genannten behördlichen Verfügung umfaßt ist.
 (3) Die Vergütung für Personen, die in einem Arbeitsverhältnis stehen, ist nach dem regelmäßigen Entgelt im Sinne des Entgeltfortzahlungsgesetzes, BGBl. Nr. 399/1974, zu bemessen. Die Arbeitgeber haben ihnen den gebührenden Vergütungsbetrag an den für die Zahlung des Entgelts im Betrieb üblichen Terminen auszuzahlen. Der Anspruch auf Vergütung gegenüber dem Bund geht mit dem Zeitpunkt der Auszahlung auf den Arbeitgeber über. Der für die Zeit der Erwerbsbehinderung vom Arbeitgeber zu entrichtende Dienstgeberanteil in der gesetzlichen Sozialversicherung und der Zuschlag gemäß § 21 des Bauarbeiterurlaubsgesetzes 1972, BGBl. Nr. 414, ist vom Bund zu ersetzen.
+(3a) Der Anspruch auf Vergütung gegenüber dem Bund gemäß Abs. 3 besteht ungeachtet privatrechtlicher oder öffentlich-rechtlicher Verpflichtungen zur Fortzahlung des Entgelts beziehungsweise der Bezüge.
 (4) Für selbständig erwerbstätige Personen und Unternehmungen ist die Entschädigung nach dem vergleichbaren fortgeschriebenen wirtschaftlichen Einkommen zu bemessen.
-(5) Auf den gebührenden Vergütungsbetrag sind Beträge anzurechnen, die dem Vergütungsberechtigten wegen einer solchen Erwerbsbehinderung nach sonstigen Vorschriften oder Vereinbarungen sowie aus einer anderweitigen während der Zeit der Erwerbsbehinderung aufgenommenen Erwerbstätigkeit zukommen.
+(5) Auf den gebührenden Vergütungsbetrag sind Beträge anzurechnen, die dem Vergütungsberechtigten wegen einer solchen Erwerbsbehinderung nach sonstigen Vorschriften oder Vereinbarungen sowie aus einer anderweitigen während der Zeit der Erwerbsbehinderung aufgenommenen Erwerbstätigkeit zukommen. Dies gilt nicht im Falle der Fortzahlung des Entgelts bzw. der Bezüge gemäß Abs. 3a.
 (6) Der für das Gesundheitswesen zuständige Bundesminister kann, wenn und soweit dies zur Gewährleistung einer einheitlichen Verwaltungsführung erforderlich ist, durch Verordnung nähere Vorgaben zur Berechnung der Höhe der Entschädigung oder Vergütung des Verdienstentgangs erlassen.
 (7) Auf Grund dieser Bestimmung erlassene Bescheide, denen unrichtige Angaben eines Antragstellers über anspruchsbegründende Tatsachen zugrunde liegen, leiden an einem mit Nichtigkeit bedrohten Fehler im Sinne des § 68 Abs. 4 Z 4 AVG.
 
@@ -882,6 +926,12 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 (2) Wenn die empfangende Behörde die entfallenden Gebühren nicht in jedem Einzelfalle bezahlen will, so können diese Gebühren monatlich gestundet werden.
 (BGBl. Nr. 151/1947, Artikel II Z 5 lit. i.)
 
+## § 47a
+<!-- {"label":"§ 47a","id":"NOR40244880","since":"2022-07-01","amended_by":"BGBl. I Nr. 89/2022"} -->
+
+**Amtsrevision**
+§ 47a. Der für das Gesundheitswesen zuständige Bundesminister kann gegen Entscheidungen der Verwaltungsgerichte in Verfahren nach diesem Bundesgesetz Revision wegen Rechtswidrigkeit beim Verwaltungsgerichtshof erheben. Die Verwaltungsgerichte haben Ausfertigungen solcher Entscheidungen unverzüglich dem Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz zu übermitteln.
+
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12130033","since":"1947-08-22"} -->
 
@@ -903,7 +953,7 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 (6) Der Anspruch auf Vergütung von Sonderzahlungen (13. und 14. Monatsbezug) gemäß § 32 Abs. 3, der sich auf bis 30.09.2021 aufgehobene behördliche Maßnahmen bezieht, kann unbeschadet bereits eingetretener Rechtskraft bis 30.09.2022 geltend gemacht werden.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40244229","since":"2022-06-11","amended_by":"BGBl. I Nr. 80/2022"} -->
+<!-- {"label":"§ 50","id":"NOR40244881","since":"2022-07-01","amended_by":"BGBl. I Nr. 89/2022"} -->
 
 **Wirksamkeit des Gesetzes.**
 § 50. (1) Dieses Gesetz ist in der Fassung des Gesetzes vom 17. Februar 1920, StGBl. Nr. 83 (Epidemiegesetznovelle), und des Bundesgesetzes vom 3. Dezember 1925, BGBl. Nr. 449 (II. Epidemiegesetznovelle), sowie der Bestimmungen des Bundesgesetzes vom 18. Juni 1947, BGBl. Nr. 151, Artikel II Z 5 und Artikel III sowie IV Abs. 3 und 4 – nach Aufhebung der bezüglichen reichsrechtlichen Vorschriften durch das Bundesgesetz vom 18. Juni 1947, BGBl. Nr. 151, Artikel I Z 6 – am 22. August 1947 wieder in Kraft getreten.
@@ -937,6 +987,7 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 (28) Die §§ 39 und 40 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2022 treten mit Ablauf des der Kundmachung folgenden Tages in Kraft, mit Ablauf des 30. Juni 2023 außer Kraft und mit 1. Juli 2023 in der Fassung des Bundesgesetzes BGBl. I Nr. 183/2021 wieder in Kraft. § 4 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I. Nr. 6/2022 tritt mit dem der Kundmachung folgenden Tag in Kraft, mit Ablauf des 31. Jänner 2024 außer Kraft und mit 1. Februar 2024 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2021 wieder in Kraft.
 (29) § 5a Abs. 1a, § 25b, § 36 Abs. 1 lit. a sowie § 49 Abs. 4 bis 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2022 treten mit dem der Kundmachung folgenden Tag in Kraft. § 49 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2022 ist nur auf Fälle anzuwenden, in denen die Antragstellung vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 21/2022 erfolgt ist.
 (30) Die §§ 5c Abs. 1 und 50 Abs. 8, 11, 13, 16, 19, 21, 23, 24, 27 sowie 28 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(31) § 4 Abs. 3a und 3b, § 4a Abs. 1, § 4e Abs. 7, § 4g samt Überschrift, § 5 Abs. 1, die Überschrift zum zweiten Hauptstück, § 7 Abs. 1a, § 7b, § 28a Abs. 1, § 32 Abs. 1a, 3a und 5 sowie § 47a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2022 treten mit dem der Kundmachung folgenden Tag in Kraft; § 4 Abs. 3a und 3b sowie § 4g samt Überschrift treten mit Ablauf des 30. Juni 2023 außer Kraft.
 (____________________
 Anm. 1: Die technischen Voraussetzungen für die Vollziehung des § 25a EpiG sind ab 14. Jänner 2021 gegeben (vgl. § 13 der COVID-19-Einreiseverordnung, BGBl. II Nr. 445/2020).)
 
