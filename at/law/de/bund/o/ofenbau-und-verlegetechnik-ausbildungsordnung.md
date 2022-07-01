@@ -13,12 +13,11 @@ language_status: "official"
 # Ofenbau- und Verlegetechnik-Ausbildungsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40170718","since":"2015-06-01"} -->
+<!-- {"label":"§ 1","id":"NOR40243072","since":"2022-07-01","amended_by":"BGBl. II Nr. 101/2022"} -->
 
 **Lehrberuf Ofenbau- und Verlegetechnik**
-§ 1. (1) Der Lehrberuf Ofenbau- und Verlegetechnik ist mit einer Lehrzeit von vier Jahren als Ausbildungsversuch eingerichtet.
-(2) In die Ausbildung im Lehrberuf Ofenbau- und Verlegetechnik kann bis zum Ablauf des 30. Juni 2022 eingetreten werden.
-(3) Im Lehrvertrag, Lehrzeugnis, Lehrbrief und im Lehrabschlussprüfungszeugnis ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Ofenbau- und Verlegetechniker oder Ofenbau- und Verlegetechnikerin) zu bezeichnen.
+§ 1. (1) Der Lehrberuf Ofenbau- und Verlegetechnik ist mit einer Lehrzeit von vier Jahren eingerichtet.
+(2) Im Lehrvertrag, Lehrzeugnis, Lehrbrief und im Lehrabschlussprüfungszeugnis ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Ofenbau- und Verlegetechniker oder Ofenbau- und Verlegetechnikerin) zu bezeichnen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40170719","since":"2015-06-01"} -->
@@ -234,7 +233,8 @@ language_status: "official"
 § 13. Die Zweckmäßigkeit der Ausbildung im Lehrberuf Ofenbau- und Verlegetechnik ist unter Heranziehung eines Berufsforschungsinstitutes zu evaluieren. Der Bundes-Berufsausbildungsbeirat hat bis zum 30. Juni 2021 ein Gutachten (Befund, Motivenbericht und Schlussfolgerungen) über die Überführung des Lehrberufes Ofenbau- und Verlegetechnik in die Regelausbildung an den Bundesminister für Wissenschaft, Forschung und Wirtschaft zu erstatten. Sofern bei der Erarbeitung eines Gutachtens keine Stimmeneinhelligkeit zustande kommt, ist gemäß § 31 Abs. 7 BAG vorzugehen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40170731","since":"2015-06-01"} -->
+<!-- {"label":"§ 14","id":"NOR40243073","since":"2022-07-01","amended_by":"BGBl. II Nr. 101/2022"} -->
 
 **Inkrafttreten**
-§ 14. Diese Verordnung tritt mit 1. Juni 2015 in Kraft.
+§ 14. (1) Diese Verordnung tritt mit 1. Juni 2015 in Kraft.
+(2) Die §§ 1 und 14 in der Fassung der Verordnung BGBl. II Nr. 101/2022 treten mit 1. Juli 2022 in Kraft.
