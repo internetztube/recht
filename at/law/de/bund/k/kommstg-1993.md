@@ -159,7 +159,7 @@ Die Abgabenbehörden des Bundes sind berechtigt, die Daten der Steuererklärung 
 (2) Der Bundesminister für Finanzen kann in den Angelegenheiten dieses Bundesgesetzes gegen Erkenntnisse und Beschlüsse der Verwaltungsgerichte der Länder wegen Rechtswidrigkeit Revision an den Verwaltungsgerichtshof erheben.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40230923","since":"2021-01-08","amended_by":"BGBl. I Nr. 3/2021"} -->
+<!-- {"label":"§ 16","id":"NOR40245101","since":"2022-07-01","amended_by":"BGBl. I Nr. 93/2022"} -->
 
 **Inkrafttreten**
 § 16. (1) Die Bestimmungen dieses Bundesgesetzes sind erstmals für den Monat Jänner 1994 anzuwenden.
@@ -176,7 +176,7 @@ Die Abgabenbehörden des Bundes sind berechtigt, die Daten der Steuererklärung 
 (12) § 4 Abs. 3 und § 7 Abs. 1, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2016 treten mit 1. Jänner 2017 in Kraft.
 (13) § 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2018, tritt mit 1. Jänner 2020 in Kraft.
 (14) Steuerfreie Zulagen und Bonuszahlungen gemäß § 124b Z 350 lit. a EStG 1988 sind von der Kommunalsteuer befreit.
-(Anm.: Abs. 15 wurde nicht vergeben)
+(15) Steuerfreie Zulagen und Bonuszahlungen gemäß § 124b Z 408 lit. a EStG 1988 (Teuerungsprämie) sind von der Kommunalsteuer befreit.
 (16) § 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, tritt mit 1. Jänner 2021 in Kraft.
 (17) § 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt nicht in Kraft.
 (18) § 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020 tritt mit 1. Juli 2020 in Kraft.
