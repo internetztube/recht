@@ -5370,6 +5370,19 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 **Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 92/2022**
 § 399. § 380c erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2022 tritt rückwirkend mit 21. März 2022 in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft.
 
+## § 400
+<!-- {"label":"§ 400","id":"NOR40245128","since":"2022-07-01","amended_by":"BGBl. I Nr. 93/2022"} -->
+
+**Teuerungsausgleich**
+§ 400. (1) Ein Teuerungsausgleich in der Höhe von 300 Euro gebührt allen Personen, die im Juni 2022
+- 1. Anspruch auf Ausgleichszulage nach § 149 oder auf Übergangsgeld nach § 164 haben oder
+- 2. eine Unterstützungsleistung nach § 104a beziehen.
+(2) Der Teuerungsausgleich nach Abs. 1 Z 1 ist kein Pensionsbestandteil, er ist aber zusammen mit der (höchsten) laufenden Pensionszahlung zum 1. September 2022 bzw. zusammen mit dem Übergangsgeld zum 30. September 2022 auszuzahlen.
+(3) Der Teuerungsausgleich nach Abs. 1 Z 2 ist bis längstens 1. September 2022 auszuzahlen.
+(4) Der Teuerungsausgleich gilt nicht als Nettoeinkommen im Sinne des § 149 Abs. 3. Vom Teuerungsausgleich sind keine Beiträge zur Krankenversicherung zu entrichten. Er ist von der Einkommensteuer befreit und unpfändbar.
+(5) Der Bund hat der Sozialversicherungsanstalt die ausgewiesenen tatsächlichen Kosten für den Teuerungsausgleich nach Abs. 1 Z 2 zu ersetzen.
+(6) Bei Zusammentreffen mehrerer Ansprüche nach Abs. 1 gebührt der Teuerungsausgleich nur einmal, wobei er vorrangig zur Leistung nach Abs. 1 Z 1 gebührt.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
