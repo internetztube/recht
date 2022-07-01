@@ -91,7 +91,7 @@ language_status: "official"
 - 12. die Richtlinie 2014/66/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen im Rahmen eines unternehmensinternen Transfers, ABl. Nr. L 157 vom 27.05.2014 S. 1.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40185111","since":"2016-09-01","amended_by":"BGBl. I Nr. 75/2016"} -->
+<!-- {"label":"§ 4","id":"NOR40242654","since":"2022-07-01","amended_by":"BGBl. I Nr. 15/2022"} -->
 
 **ABSCHNITT II.**
 **Umfang der Versicherung.**
@@ -103,7 +103,7 @@ language_status: "official"
 - 2. die in einem Lehrverhältnis stehenden Personen (Lehrlinge);
 - 3. die im Betrieb der Eltern, Großeltern, Wahl- oder Stiefeltern ohne Entgelt regelmäßig beschäftigten Kinder, Enkel, Wahl- oder Stiefkinder, die das 17. Lebensjahr vollendet haben und keiner anderen Erwerbstätigkeit hauptberuflich nachgehen, alle diese soweit es sich nicht um eine Beschäftigung in einem land- oder forstwirtschaftlichen oder gleichgestellten Betrieb (§ 27 Abs. 2) handelt;
 - 4. die zum Zwecke der vorgeschriebenen Ausbildung für den künftigen, abgeschlossene Hochschulbildung erfordernden Beruf nach Abschluß dieser Hochschulbildung beschäftigten Personen, wenn die Ausbildung nicht im Rahmen eines Dienst- oder Lehrverhältnisses erfolgt, jedoch mit Ausnahme der Volontäre;
-- 5. Schülerinnen/Schüler an Schulen für Gesundheits- und Krankenpflege und Auszubildende in Lehrgängen nach dem Gesundheits- und Krankenpflegegesetz (GuKG), BGBl. I Nr. 108/1997, Schülerinnen/Schüler und Auszubildende in Lehrgängen zu einem medizinischen Assistenzberuf nach dem Medizinische Assistenzberufe-Gesetz (MABG), BGBl. I Nr. 89/2012, sowie Studierende an einer medizinisch-technischen Akademie nach dem MTD-Gesetz, BGBl. Nr. 460/1992;
+- 5. Schülerinnen/Schüler an Schulen für Gesundheits- und Krankenpflege und Auszubildende in Lehrgängen nach dem Gesundheits- und Krankenpflegegesetz (GuKG), BGBl. I Nr. 108/1997, Schülerinnen/Schüler und Auszubildende in Schulen und Lehrgängen nach dem Medizinische Assistenzberufe-Gesetz (MABG), BGBl. I Nr. 89/2012, sowie Studierende an einer medizinisch-technischen Akademie nach dem MTD-Gesetz, BGBl. Nr. 460/1992;
 - 6. Vorstandsmitglieder (Geschäftsleiter) von Aktiengesellschaften, Sparkassen, Landeshypothekenbanken sowie Versicherungsvereinen auf Gegenseitigkeit und hauptberufliche Vorstandsmitglieder (Geschäftsleiter) von Kreditgenossenschaften, alle diese, soweit sie auf Grund ihrer Tätigkeit als Vorstandsmitglied (GeschäftsleiterIn) nicht schon nach Z 1 in Verbindung mit Abs. 2 pflichtversichert sind;
 - 7. die Heimarbeiter und die diesen nach den jeweiligen gesetzlichen Vorschriften über die Heimarbeit arbeitsrechtlich gleichgestellten Personen;
 - 8. Personen, denen im Rahmen beruflicher Maßnahmen der Rehabilitation nach den §§ 198 oder 303 berufliche Ausbildung gewährt wird, wenn die Ausbildung nicht auf Grund eines Dienst- oder Lehrverhältnisses erfolgt;
@@ -131,7 +131,7 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 39/1997)
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40264319","since":"2020-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
+<!-- {"label":"§ 5","id":"NOR40264320","since":"2022-07-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Ausnahmen von der Vollversicherung.**
 § 5. (1) Von der Vollversicherung nach § 4 sind – unbeschadet einer nach § 7 oder nach § 8 eintretenden Teilversicherung – ausgenommen:
@@ -1315,7 +1315,7 @@ gemäß BGBl. II Nr. 417/2024 für 2025: 2 300,10 €
 gemäß BGBl. II Nr. 263/2025 für 2026: 2 468,01 €)
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40241553","since":"2022-01-01","amended_by":"BGBl. I Nr. 238/2021"} -->
+<!-- {"label":"§ 49","id":"NOR40246243","since":"2022-07-01","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Entgelt.**
 § 49. (1) Unter Entgelt sind die Geld- und Sachbezüge zu verstehen, auf die der pflichtversicherte Dienstnehmer (Lehrling) aus dem Dienst(Lehr)verhältnis Anspruch hat oder die er darüber hinaus auf Grund des Dienst(Lehr)verhältnisses vom Dienstgeber oder von einem Dritten erhält.
@@ -11883,7 +11883,7 @@ Anm. 2: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 (7) Für Vertragspartnerinnen und Vertragspartner im Sinne des Abs. 6, die 2019 noch in keinem Vertragsverhältnis gestanden sind, gilt Abs. 6 mit der Maßgabe, dass anstelle des Honorars im individuellen Vergleichszeitraums des Vorjahres ein Durchschnittswert des Fachgebietes im jeweiligen Bundesland des Vergleichszeitraumes des Vorjahres zur Bemessung der allfälligen Differenz heranzuziehen ist.
 
 ## § 747
-<!-- {"label":"§ 747","id":"NOR40239415","since":"2021-12-04","amended_by":"BGBl. I Nr. 197/2021"} -->
+<!-- {"label":"§ 747","id":"NOR40244921","since":"2022-07-01","amended_by":"BGBl. I Nr. 92/2022"} -->
 
 **Impfung gegen SARS-CoV-2 im niedergelassenen Bereich**
 § 747. (1) Die im niedergelassenen Bereich tätigen Ärztinnen und Ärzte, Gruppenpraxen bzw. Primärversorgungseinheiten sowie die selbständigen Ambulatorien sind bis 30. Juni 2022 berechtigt, Impfungen gegen SARS-CoV-2 mit dem vom Bund zur Verfügung gestellten und finanzierten Impfstoff auf Rechnung der Österreichischen Gesundheitskasse durchzuführen.
@@ -12094,7 +12094,7 @@ Diese Zuständigkeit wird durch eine später erworbene zusätzliche Anspruchsber
 § 767. Die §§ 5 Abs. 1 Z 17 bis 19, 7 Z 4 und 53a Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2022 treten mit 1. Jänner 2023 in Kraft.
 
 ## § 768
-<!-- {"label":"§ 768","id":"NOR40243313","since":"2022-04-09","amended_by":"BGBl. I Nr. 42/2022"} -->
+<!-- {"label":"§ 768","id":"NOR40244922","since":"2022-07-01","amended_by":"BGBl. I Nr. 92/2022"} -->
 
 **Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 42/2022**
 § 768. (1) § 742b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2022 tritt mit 9. April 2022 in Kraft und mit Ablauf des 30. Juni 2022 außer Kraft. Dauert die COVID-19-Pandemie über den 30. Juni 2022 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung das Außerkrafttreten bis längstens 31. Dezember 2022 verschieben.
