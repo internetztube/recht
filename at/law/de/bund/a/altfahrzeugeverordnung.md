@@ -19,13 +19,19 @@ language_status: "official"
 § 1. Ziel dieser Verordnung ist es, Maßnahmen festzulegen, um die Vermeidung von insbesondere gefährlichen Abfällen von Fahrzeugen, die Wiederverwendung und die Verwertung von Altfahrzeugen und ihren Bauteilen zu intensivieren. Die zu beseitigende Abfallmenge soll im Sinne einer nachhaltigen Stoffbewirtschaftung und einer Verbesserung der Umweltsituation verringert werden. Dies soll durch alle in den Lebenskreislauf von Fahrzeugen einbezogenen Wirtschaftsbeteiligten, insbesondere durch die Verpflichtung der unmittelbar mit der Behandlung von Altfahrzeugen Beteiligten, erreicht werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40136886","since":"2012-03-07","amended_by":"BGBl. II Nr. 53/2012"} -->
+<!-- {"label":"§ 2","id":"NOR40227400","since":"2022-07-01","amended_by":"BGBl. II Nr. 489/2020"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieser Verordnung bezeichnet der Begriff
 - 1. „Fahrzeug“ Kraftfahrzeuge der Klasse M1 oder N1 gemäß § 3 Z 2.1.1, 2.1.2 und 2.2.1 des Kraftfahrgesetzes 1967 (KFG 1967), BGBl. Nr. 267/1967, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 102/2002, und dreirädrige Kraftfahrzeuge, jedoch unter Ausschluss von dreirädrigen Krafträdern;
 - 2. „Altfahrzeug“ Fahrzeuge, die im Sinne von § 2 Abs. 1 AWG 2002, BGBl. I Nr. 102/2002, als Abfall gelten; Oldtimer gelten nicht als Altfahrzeuge im Sinne dieser Verordnung;
-- 3. „Hersteller“ jeden, der als Fahrzeughersteller auftritt, indem er seinen Namen, seine Marke oder ein anderes Erkennungszeichen auf dem Fahrzeug anbringt;
+- 3. Als Hersteller von Fahrzeugen gilt
+  - a. jede Person, die als Fahrzeughersteller auftritt, indem sie ihren Namen, ihre Marke oder ein anderes Erkennungszeichen auf dem Fahrzeug anbringt;
+  - b. jede Person, die
+    - aa) gewerblich Fahrzeuge in Österreich an andere als Letztverbraucher vertreibt und
+    - ab) ihren Wohnsitz bzw. Sitz in einem anderen Mitgliedstaat der Europäischen Union hat und
+    - ac) einen Bevollmächtigten zur Erfüllung der Verpflichtungen gemäß § 12b bestellt hat; oder
+  - c. jede Person, die gewerblich Fahrzeuge in Österreich mit Hilfe der Fernkommunikationstechnik direkt an private Letztverbraucher vertreibt und in einem anderen Mitgliedstaat der Europäischen Union oder in einem Drittland niedergelassen ist.
 - 4. „Importeur“ jeden, der gewerblich Fahrzeuge nach Österreich einführt; die Einfuhr von mehr als fünf Fahrzeugen pro Kalenderjahr durch eine Person gilt jedenfalls als gewerblich;
 - 5. „Erstübernehmer“ jede Person, die Altfahrzeuge von einem Halter oder Eigentümer, welcher nicht Hersteller oder Importeur ist oder welcher bereits Teile zur Behandlung oder Verwertung gewerbsmäßig entnommen hat, übernimmt, sofern diese Tätigkeit einer Erlaubnis nach § 25 Abs. 1 AWG 2002 bedarf;“
 - 6. „Behandlung von Altfahrzeugen“ Tätigkeiten, die nach der Übergabe des Altfahrzeuges an eine Anlage zur Beseitigung von Schadstoffen, zur Demontage, zur Grobzerkleinerung, zum Shreddern, zur Verwertung oder zur Vorbereitung der Beseitigung der Shredderabfälle durchgeführt werden, und sonstige Tätigkeiten im Zusammenhang mit der Verwertung oder Beseitigung von Altfahrzeugen und Altfahrzeugbauteilen;
@@ -171,6 +177,54 @@ zu ermitteln. Diese Daten sind dem Bundesminister für Land- und Forstwirtschaft
 § 12a. (1) Fahrzeughändler haben jene Altfahrzeuge, die sie nicht im Auftrag eines Herstellers oder Importeurs übernehmen, spätestens bis zum Ende des zweiten auf den Zeitpunkt der Übernahme folgenden Kalenderjahres einer Behandlung in einer Shredderanlage zuzuführen.
 (2) Die Übernahme eines Altfahrzeuges gemäß Abs. 1 von einem Halter oder Eigentümer hat zumindest unentgeltlich zu erfolgen. Wenn wesentliche, den Wert eines Altfahrzeuges bestimmende Bauteile, insbesondere Motor, Getriebe, Katalysator, Fahrwerk oder Karosserie, fehlen oder dem Altfahrzeug Abfälle hinzugefügt wurden, kann die Rücknahme zum Ausgleich des Wertverlustes entgeltlich erfolgen.
 (3) Bei der Übernahme eines Altfahrzeuges gemäß Abs. 1 ist dem Halter oder Eigentümer zur Vorlage bei der Abmeldung ein Verwertungsnachweis gemäß Anlage 3 auszustellen. Eine Kopie des Verwertungsnachweises verbleibt bei der ausstellenden Stelle und ist von dieser zumindest sieben Jahre aufzubewahren.
+
+## § 12b
+<!-- {"label":"§ 12b","id":"NOR40227405","since":"2022-07-01","amended_by":"BGBl. II Nr. 489/2020"} -->
+
+**Bevollmächtigter für ausländische Personen**
+§ 12b. (1) Wird gemäß § 2 Z 3 lit. b sublit. ac ein Bevollmächtigter bestellt, übernimmt dieser sämtliche Verpflichtungen eines Herstellers nach Maßgabe dieser Verordnung. Diese Möglichkeit besteht für ab dem 1. Jänner 2023 in Österreich in Verkehr gesetzte Fahrzeuge.
+(2) Für die Bestellung und Registrierung eines Bevollmächtigten gemäß Abs. 1 müssen folgende Voraussetzungen erfüllt sein:
+- 1. Der Bevollmächtigte ist eine natürliche oder juristische Person mit Wohnsitz oder Sitz im Inland;
+- 2. der Bevollmächtigte hat eine inländische Zustelladresse;
+- 3. die Verantwortlichkeit für die Einhaltung der österreichischen Verwaltungsvorschriften ist gegeben (§ 9 VStG) und
+- 4. die Bestellung erfolgt durch eine beglaubigte Vollmacht in deutscher oder englischer Sprache, in der der Umfang der Bevollmächtigung, die ausdrückliche Zustimmung des Bevollmächtigten, die Verpflichtungen des ihn bestellenden Herstellers wahrzunehmen, sowie die vertragliche Sicherstellung, dass dem Bevollmächtigten das Recht zum Abschluss von den Hersteller verpflichtenden Verträgen eingeräumt wird und alle zur Erfüllung seiner Aufgaben erforderlichen Unterlagen und Mittel zur Verfügung gestellt werden, ersichtlich sind.
+(3) Ein Bevollmächtigter übernimmt sämtliche Verpflichtungen des Herstellers gemäß § 2 Z 3 lit. b für jene Fahrzeuge, die dieser in Österreich an andere als Letztverbraucher vertreibt. Den Bevollmächtigten treffen zur Erfüllung seiner Aufgaben folgende weitere Verpflichtungen:
+- 1. Registrierung als Bevollmächtigter im Register gemäß § 22 Abs. 1 AWG 2002 unter Angabe der Daten gemäß § 22 Abs. 2 Z 1 bis 4 und 10 AWG 2002, der jeweils in Verkehr gesetzten Marken sowie des Sammel- und Verwertungssystems, sofern eine Teilnahme erfolgt;
+- 2. Übermittlung der Daten gemäß Z 1 getrennt für jede ihn bevollmächtigende Person an das Register gemäß § 22 Abs. 1 AWG 2002;
+- 3. Information jedes betroffenen österreichischen Importeurs über Art und Umfang einer Bevollmächtigung sowie über allfällige Änderungen derselben und über die jeweils ihn betreffenden Fahrzeuge, für die die bevollmächtigende Person verantwortlich ist;
+- 4. Übermittlung einer Liste der betroffenen österreichischen Importeure an das Register gemäß § 22 Abs. 1 AWG 2002;
+- 5. Übermittlung der Meldungen gemäß Anlage 4 getrennt für jede ihn bevollmächtigende Person an das Register gemäß § 22 Abs. 1 AWG 2002 und
+- 6. Meldung einer etwaigen Einstellung der Tätigkeit der bevollmächtigenden Person oder des Bevollmächtigten im Wege des Registers gemäß § 22 Abs. 1 AWG 2002.
+Die Daten gemäß Z 1 und 2 sind innerhalb eines Monats nach der Kennzeichnung als Bevollmächtigter gemäß Abs. 4 an das Register gemäß § 22 Abs. 1 AWG 2002 zu übermitteln. Änderungen der Daten gemäß Z 1, 2 und 4 sind innerhalb eines Monats an das Register gemäß § 22 Abs. 1 AWG 2002 zu übermitteln.
+(4) Nur bei Vorliegen der Voraussetzungen des Abs. 2 nimmt die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie die Kennzeichnung als Bevollmächtigter im Register gemäß § 22 Abs. 1 AWG 2002 vor. Bei Wegfall einer der Voraussetzungen des Abs. 2 oder bei Einstellung der Tätigkeit der bevollmächtigenden Person oder des Bevollmächtigten hat die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie die Kennzeichnung als Bevollmächtigter zu löschen. Wird die Kennzeichnung verweigert oder gelöscht, hat die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie darüber auf Verlangen mit Bescheid abzusprechen.
+(5) Zur Erfüllung der Verpflichtungen dieser Verordnung kann eine ausländische Person nur einen Bevollmächtigten bestellen. Die Bestellung eines Bevollmächtigten sowie Änderungen oder die Beendigung einer Bevollmächtigung können nur mit Ablauf eines Kalenderquartals wirksam werden.
+(6) Die Pflichten der Importeure entfallen nur für jene Fahrzeuge, für die die Verpflichtungen von einem Hersteller gemäß § 2 Z 3 lit. b übernommen und von diesem oder dessen Bevollmächtigten ordnungsgemäß erfüllt worden sind.
+(7) Eine Bestellung eines Bevollmächtigten für Personen gemäß Abs. 1 kann bereits ab dem 1. Juli 2022 erfolgen; eine solche Bestellung entfaltet jedoch erst mit 1. Jänner 2023 Rechtswirkung.
+
+## § 12c
+<!-- {"label":"§ 12c","id":"NOR40227406","since":"2022-07-01","amended_by":"BGBl. II Nr. 489/2020"} -->
+
+**Bevollmächtigter für ausländische Fernabsatzhändler**
+§ 12c. (1) Hersteller gemäß § 2 Z 3 lit. c haben für ab dem 1. Jänner 2023 in Österreich in Verkehr gesetzte Fahrzeuge einen Bevollmächtigten für ausländische Fernabsatzhändler zu bestellen, der für die Erfüllung ihrer Verpflichtungen nach Maßgabe dieser Verordnung für Fahrzeuge in Österreich verantwortlich ist. Ein Hersteller kann jeweils nur einen Bevollmächtigten bestellen. Die Bestellung eines Bevollmächtigten sowie Änderungen oder die Beendigung einer Bevollmächtigung können nur mit Ablauf eines Kalenderquartals wirksam werden. Fällt die Bevollmächtigung innerhalb eines Kalenderquartales weg, so hat der Hersteller eine lückenlose Fortsetzung der Erfüllung der Verpflichtungen durch einen neuen Bevollmächtigten sicherzustellen.
+(2) Für die Registrierung als Bevollmächtigter für ausländische Fernabsatzhändler müssen folgende Voraussetzungen erfüllt sein:
+- 1. Der Bevollmächtigte ist eine natürliche oder juristische Person mit Wohnsitz oder Sitz im Inland;
+- 2. der Bevollmächtigte hat eine inländische Zustelladresse;
+- 3. die Verantwortlichkeit für die Einhaltung der österreichischen Verwaltungsvorschriften ist gegeben (§ 9 VStG) und
+- 4. die Bestellung erfolgt durch eine beglaubigte Vollmacht in deutscher oder englischer Sprache, in der der Umfang der Bevollmächtigung, die ausdrückliche Zustimmung des Bevollmächtigten, die Verpflichtung des ihn bestellenden Herstellers wahrzunehmen, sowie die vertragliche Sicherstellung, dass dem Bevollmächtigten das Recht zum Abschluss von den Hersteller verpflichtenden Verträgen eingeräumt wird und alle zur Erfüllung seiner Aufgaben erforderlichen Unterlagen und Mittel zur Verfügung gestellt werden, ersichtlich sind.
+(3) Ein Bevollmächtigter für ausländische Fernabsatzhändler übernimmt sämtliche Verpflichtungen eines Herstellers gemäß Abs. 1 für Fahrzeuge, die von diesem in Österreich an Letztverbraucher vertrieben werden. Weiters hat ein Bevollmächtigter für ausländische Fernabsatzhändler folgende Verpflichtungen zu erfüllen:
+- 1. Registrierung als Bevollmächtigter für ausländische Fernabsatzhändler im Register gemäß § 22 Abs. 1 AWG 2002 unter Angabe der Daten gemäß § 22 Abs. 2 Z 1 bis 4 und 10 AWG 2002, der jeweils in Verkehr gesetzten Marken sowie des Sammel- und Verwertungssystems, sofern eine Teilnahme erfolgt;
+- 2. Übermittlung der Daten gemäß Z 1 getrennt für jeden ihn bevollmächtigenden Hersteller an das Register gemäß § 22 Abs. 1 AWG 2002;
+- 3. Übermittlung der Meldungen gemäß Anlage 4 getrennt für jeden ihn bevollmächtigenden Hersteller an das Register gemäß § 22 Abs. 1 AWG 2002 und
+- 4. Meldung einer etwaigen Einstellung der Tätigkeit des bevollmächtigenden Herstellers oder des Bevollmächtigten im Wege des Registers gemäß § 22 Abs. 1 AWG 2002.
+Die Daten gemäß Z 1 sind innerhalb eines Monats nach der Kennzeichnung als Bevollmächtigter gemäß Abs. 4 an das Register gemäß § 22 Abs. 1 AWG 2002 zu übermitteln. Änderungen der Daten gemäß Z 1 und 2 sind innerhalb eines Monats an das Register gemäß § 22 Abs. 1 AWG 2002 zu übermitteln.
+(4) Nur bei Vorliegen der Voraussetzungen des Abs. 2 nimmt die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie die Kennzeichnung als Bevollmächtigter im Register gemäß § 22 Abs. 1 AWG 2002 vor. Bei Wegfall einer der Voraussetzungen des Abs. 2 oder bei Einstellung der Tätigkeit des bevollmächtigenden Herstellers oder des Bevollmächtigten hat die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie die Kennzeichnung als Bevollmächtigter zu löschen. Wird die Kennzeichnung verweigert oder gelöscht, hat die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie darüber auf Verlangen mit Bescheid abzusprechen.
+(5) Eine Bestellung eines Bevollmächtigten für ausländische Fernabsatzhändler kann bereits ab dem 1. Juli 2022 erfolgen; eine solche Bestellung entfaltet jedoch erst mit 1. Jänner 2023 Rechtswirkung.
+
+## § 12d
+<!-- {"label":"§ 12d","id":"NOR40227407","since":"2022-07-01","amended_by":"BGBl. II Nr. 489/2020"} -->
+
+**Bevollmächtigter für österreichische Exporteure**
+§ 12d. Sofern in einem anderen Mitgliedstaat der Europäischen Union eine Verpflichtung zur Bestellung eines Bevollmächtigten für einen ausländischen Exporteur von Fahrzeugen an Letztverbraucher besteht, hat ein österreichischer Exporteur, der Fahrzeuge in diesem Mitgliedstaat in Verkehr bringt in diesem Mitgliedstaat einen Bevollmächtigten zu benennen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40227402","since":"2020-11-21","amended_by":"BGBl. II Nr. 489/2020"} -->
