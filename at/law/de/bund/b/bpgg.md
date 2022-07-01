@@ -450,7 +450,7 @@ Liegt ein Überwiegen im Sinne der Z 1 oder 2 nicht vor, besteht die Bezugsberec
 (7) Das Bundesamt für Soziales und Behindertenwesen ist ermächtigt, die in Abs. 6 Z 1 angeführten Datenarten im Einzelfall aus der Anwendung Pflegegeldinformation – PFIF des Dachverbandes der Sozialversicherungsträger abzufragen.
 
 ## § 21b
-<!-- {"label":"§ 21b","id":"NOR40241443","since":"2022-01-01","amended_by":"BGBl. I Nr. 251/2021"} -->
+<!-- {"label":"§ 21b","id":"NOR40241447","since":"2022-07-01","amended_by":"BGBl. I Nr. 251/2021"} -->
 
 § 21b. (1) Zum Zweck der Unterstützung der 24-Stunden-Betreuung pflegebedürftiger Personen im Sinne des HBeG können nach Maßgabe der dafür zur Verfügung stehenden Mittel aus dem Unterstützungsfonds für Menschen mit Behinderung (§ 22 des Bundesbehindertengesetzes) Zuwendungen an pflegebedürftige Personen oder deren Angehörige gewährt werden.
 (2) Voraussetzungen für die Gewährung einer Zuwendung sind:
@@ -494,10 +494,7 @@ Eine dieser Voraussetzungen muss ab 1. Jänner 2009 erfüllt sein. Von der Vorau
   - e) Adresse.
 (8) Zur Feststellung, ob eine selbstständige Personenbetreuungskraft im gesetzlichen Ausmaß (voll)versichert und im Haushalt des jeweiligen Förderungswerbers bzw. der jeweiligen Förderungswerberin angemeldet ist, wird das Bundesamt für Soziales und Behindertenwesen ermächtigt, die in Abs. 7 Z 3 genannten personenbezogenen Daten, regelmäßig und automationsunterstützt vom Dachverband der Sozialversicherungsträger sowie über die gemäß § 2a SMSG, BGBl. I Nr. 18/2017, geführte Kontaktdatenbank abzufragen und zu verarbeiten.
 (9) Das Bundesamt für Soziales und Behindertenwesen ist ermächtigt, zur Erfüllung der ihm obliegenden Aufgaben im Zusammenhang mit der Kostenabrechnung und zur Information, personenbezogene Daten an die Länder, an den Fonds Soziales Wien und an die Pensionsversicherungsanstalt elektronisch zu übermitteln.
-(9a) Das Bundesamt für Soziales und Behindertenwesen ist ermächtigt, zum Zweck der Aufrechterhaltung der Betreuung von pflegebedürftigen Personen im Zusammenhang mit der 24Stunden-Betreuung die folgenden personenbezogenen Daten an die jeweils betroffenen Ämter der Landesregierungen und an den Fonds Soziales Wien zu übermitteln:
-- 1. Von den pflegebedürftigen Personen die unter Abs. 7 Z 1 lit. a, b und i angeführten Daten sowie
-- 2. von den Förderwerberinnen und Förderwerbern die unter Abs. 7 Z 2 lit. a und b angeführten Daten.
-Das Bundesamt für Soziales und Behindertenwesen hat bei der Datenübermittlung die in Artikel 32 Datenschutz-Grundverordnung festgelegten Datensicherheitsmaßnahmen einzuhalten. Die verarbeiteten personenbezogenen Daten sind unverzüglich zu löschen, wenn sie für die Erfüllung des konkreten Zwecks nicht mehr benötigt werden, spätestens jedoch mit Ablauf des 30. Juni 2022.
+(Anm.: Abs. 9a mit Ablauf des 30.6.2022 außer Kraft getreten)
 (9b) Abs. 9a tritt mit Ablauf des 30. Juni 2022 außer Kraft.
 (10) Die Zugriffsberechtigung auf die nach Abs. 7 und 8 im Rahmen der Vollziehung der Förderabwicklung verarbeiteten personenbezogenen Daten, sowie auf die gemäß Abs. 9 an die Länder, den Fonds Soziales Wien und an die Pensionsversicherungsanstalt übermittelten personenbezogenen Daten wird Bediensteten des Bundesamtes für Soziales und Behindertenwesen sowie, gemäß § 2a Abs. 3 SMSG, BGBl. I Nr. 18/2017, einzelnen Bediensteten des Bundesministeriums für Arbeit, Soziales, Gesundheit und Konsumentenschutz, zur Erfüllung der mit der Förderabwicklung verbundenen Aufgaben, eingeräumt.
 (11) Das Bundesamt für Soziales und Behindertenwesen hat die im Rahmen der Förderabwicklung und im Zuge der Kostenabrechnung verarbeiteten personenbezogenen Daten unverzüglich zu löschen, wenn sie zur Erfüllung der gesetzlichen Aufgaben nicht mehr erforderlich sind.
@@ -675,7 +672,7 @@ Für Personen nach
 § 32. Die Entscheidungsträger und Gerichte sind ermächtigt, die auf Grund der im § 3 genannten Normen verarbeiteten personenbezogenen Daten von Anspruchsberechtigten oder Anspruchswerbern nach diesem Bundesgesetz betreffend Generalien, Versicherungsnummer, Art und Einschätzung der Gesundheitsschädigung, das sind personenbezogene Daten aus ärztlichen Befunden und Sachverständigengutachten, sowie Art und Höhe von pflegebezogenen Geldleistungen zur Feststellung der Gebührlichkeit und Höhe des Pflegegeldes zu verarbeiten.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40241444","since":"2022-01-01","amended_by":"BGBl. I Nr. 251/2021"} -->
+<!-- {"label":"§ 33","id":"NOR40241448","since":"2022-07-01","amended_by":"BGBl. I Nr. 251/2021"} -->
 
 **Mitwirkung**
 § 33. (1) Die Entscheidungsträger und die übrigen Träger der Sozialversicherung, die Bezirksverwaltungsbehörden und Ämter der Landesregierungen sind verpflichtet, auf Verlangen einander sowie den Gerichten die zur Feststellung der Gebührlichkeit und Höhe des Pflegegeldes erforderlichen personenbezogenen Daten betreffend Generalien der Anspruchsberechtigten oder Anspruchswerber, Versicherungsnummer, Zugehörigkeit zum anspruchsberechtigten Personenkreis (§ 3), Art und Einschätzung der Gesundheitsschädigung, das sind personenbezogene Daten aus ärztlichen Befunden und Sachverständigengutachten, sowie Art und Höhe von pflegebezogenen Geldleistungen zu übermitteln.
@@ -705,14 +702,7 @@ Für Personen nach
 - 2. Beginn der Leistung,
 - 3. Datum und Grund der Einstellung des Leistungsbezuges.
 Die beim Dachverband der Sozialversicherungsträger dafür anfallenden Kosten sind von den Ländern zu ersetzen.
-(7) Die Entscheidungsträger nach § 22 BPGG und der Dachverband der Sozialversicherungsträger sind ermächtigt, zum Zweck der Information über die Möglichkeiten zur Inanspruchnahme der kostenlosen Impfung gegen SARS-CoV-2 die folgenden personenbezogenen Daten an die jeweils betroffenen Ämter der Landesregierungen und an den Fonds Soziales Wien zu übermitteln:
-- 1. Namen,
-- 2. Pflegegeldstufe und Änderungen der Pflegegeldstufe,
-- 3. Geschlecht,
-- 4. Geburtsdatum,
-- 5. Versicherungsnummer und
-- 6. Meldeadresse.
-Die Entscheidungsträger und der Dachverband der Sozialversicherungsträger haben bei der Datenübermittlung die in Artikel 32 Datenschutz-Grundverordnung festgelegten Datensicherheitsmaßnahmen einzuhalten. Die verarbeiteten personenbezogenen Daten sind unverzüglich zu löschen, wenn sie für die Erfüllung des konkreten Zwecks der obgenannten Information nicht mehr benötigt werden, spätestens jedoch mit Ablauf des 30. Juni 2022.
+(Anm.: Abs. 7 mit Ablauf des 30.6.2022 außer Kraft getreten)
 (8) Abs. 7 tritt mit Ablauf des 30. Juni 2022 außer Kraft.
 
 ## § 33a
