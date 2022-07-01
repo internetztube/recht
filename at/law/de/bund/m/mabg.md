@@ -13,12 +13,12 @@ language_status: "official"
 # Medizinische Assistenzberufe-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40179761","since":"2016-02-27","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 1","id":"NOR40242692","since":"2022-07-01","amended_by":"BGBl. I Nr. 15/2022"} -->
 
 **1. Hauptstück**
 **Allgemeine Bestimmungen**
 **Geltungsbereich**
-§ 1. (1) Durch dieses Bundesgesetz werden die Berufe und die Ausbildungen in den medizinischen Assistenzberufen sowie die Tätigkeit in der Trainingstherapie durch Sportwissenschafter/innen geregelt.
+§ 1. (1) Durch dieses Bundesgesetz werden die Berufe und die Ausbildungen in den medizinischen Assistenzberufen und der Operationstechnischen Assistenz sowie die Tätigkeit in der Trainingstherapie durch Sportwissenschafter/innen geregelt.
 (2) Medizinische Assistenzberufe im Sinne dieses Bundesgesetzes sind:
 - 1. Desinfektionsassistenz
 - 2. Gipsassistenz
@@ -28,8 +28,8 @@ language_status: "official"
 - 6. Ordinationsassistenz
 - 7. Röntgenassistenz
 - 8. Medizinische Fachassistenz.
-(3) Die medizinischen Assistenzberufe sowie die Tätigkeit in der Trainingstherapie durch Sportwissenschafter/innen dürfen nur nach Maßgabe dieses Bundesgesetzes ausgeübt werden.
-(4) Auf die Ausübung der medizinischen Assistenzberufe sowie der Trainingstherapie findet die Gewerbeordnung 1994 – GewO 1994, BGBl. Nr. 194, keine Anwendung.
+(3) Die medizinischen Assistenzberufe, die Operationstechnische Assistenz sowie die Tätigkeit in der Trainingstherapie durch Sportwissenschafter/innen dürfen nur nach Maßgabe dieses Bundesgesetzes ausgeübt werden.
+(4) Auf die Ausübung der medizinischen Assistenzberufe, der Operationstechnischen Assistenz sowie der Trainingstherapie findet die Gewerbeordnung 1994 – GewO 1994, BGBl. Nr. 194, keine Anwendung.
 (5) Durch dieses Bundesgesetz werden das
 - 1. Apothekengesetz, RGBl. Nr. 5/1907,
 - 2. Ärztegesetz 1998 – ÄrzteG 1998, BGBl. I Nr. 169,
@@ -64,10 +64,10 @@ nicht berührt.
 in österreichisches Recht umgesetzt.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40203377","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 3a","id":"NOR40242694","since":"2022-07-01","amended_by":"BGBl. I Nr. 15/2022"} -->
 
 **Datenverarbeitung**
-§ 3a. (1) Angehörige der medizinischen Assistenzberufe sowie Trainingstherapeuten/-innen sind ermächtigt, die im Rahmen der Berufsausübung nach den Bestimmungen dieses Bundesgesetzes erforderlichen personenbezogenen Daten zum Zweck
+§ 3a. (1) Angehörige der medizinischen Assistenzberufe und der Operationstechnischen Assistenz sowie Trainingstherapeuten/-innen sind ermächtigt, die im Rahmen der Berufsausübung nach den Bestimmungen dieses Bundesgesetzes erforderlichen personenbezogenen Daten zum Zweck
 - 1. der Dokumentation (§ 13 Abs. 3),
 - 2. der Auskunftserteilung (§ 13 Abs. 5)
 unter Einhaltung der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, (im Folgenden: DSGVO) und des Datenschutzgesetzes (DSG), BGBl. I Nr. 165/1999, zu verarbeiten.
@@ -151,12 +151,12 @@ unter Einhaltung der DSGVO und des DSG zu verarbeiten und zu übermitteln.
 - 7. die Versorgung und Vorbereitung der Verstorbenen für die Bestattung.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40142481","since":"2013-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40242695","since":"2022-07-01","amended_by":"BGBl. I Nr. 15/2022"} -->
 
 **Operationsassistenz**
 § 8. (1) Die Operationsassistenz umfasst die Assistenz bei der Durchführung operativer Eingriffe nach ärztlicher Anordnung und unter Aufsicht. Nach Maßgabe der ärztlichen Anordnung kann
-- 1. die Aufsicht durch einen/eine Angehörige/n des gehobenen Dienstes für Gesundheits- und Krankenpflege erfolgen oder
-- 2. der/die Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege die angeordnete Tätigkeit im Einzelfall an Angehörige der Operationsassistenz weiterdelegieren und die Aufsicht über deren Durchführung wahrnehmen.
+- 1. die Aufsicht durch einen/eine Angehörige/n des gehobenen Dienstes für Gesundheits- und Krankenpflege oder der Operationstechnischen Assistenz erfolgen oder
+- 2. der/die Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege oder der Operationstechnischen Assistenz die angeordnete Tätigkeit im Einzelfall an Angehörige der Operationsassistenz weiterdelegieren und die Aufsicht über deren Durchführung wahrnehmen.
 (2) Der Tätigkeitsbereich der Operationsassistenz umfasst insbesondere
 - 1. die Annahme, Identifikation und Vorbereitung der zu operierenden Patienten/-innen einschließlich des An- und Abtransports,
 - 2. die Vorbereitung des Operationsraums hinsichtlich der erforderlichen unsterilen Geräte und Lagerungsbehelfe, einschließlich deren Überprüfung auf Funktionstüchtigkeit, sowie deren Wartung,
@@ -455,6 +455,133 @@ hemmt den Lauf der dreijährigen Frist.
 - 9. die Form und den Inhalt der auszustellenden Zeugnisse und Diplome
 nach Maßgabe der Erfordernisse der Berufsausübung in dem entsprechenden medizinischen Assistenzberuf und unter Berücksichtigung methodisch-didaktischer Grundsätze zur Gewährleistung eines bestmöglichen Theorie-Praxis-Transfers und zur Sicherstellung der Ausbildungsqualität durch Verordnung festzulegen.
 
+## § 26a
+<!-- {"label":"§ 26a","id":"NOR40242698","since":"2022-07-01","amended_by":"BGBl. I Nr. 15/2022"} -->
+
+**2a. Hauptstück**
+**Operationstechnische Assistenz**
+**1. Abschnitt**
+**Berufsrecht der Operationstechnischen Assistenz**
+**Berufsbild**
+§ 26a. (1) Die Operationstechnische Assistenz umfasst
+- 1. die eigenverantwortliche perioperative Betreuung und Versorgung der Patienten/-innen sowie
+- 2. die Assistenz des/der Arztes/Ärztin
+bei operativen Eingriffen nach ärztlicher Anordnung.
+(2) Die Kernaufgaben der Operationstechnischen Assistenz umfassen
+- 1. das Instrumentieren in allen operativen Fachrichtungen einschließlich Vorbereitung der erforderlichen Instrumente, Apparate und Materialien,
+- 2. die Durchführung operationsspezifischer Lagerungen und Positionierungen,
+- 3. einfache intraoperative Assistenz,
+- 4. die Vorbereitung und Koordination der Arbeitsabläufe zur Herstellung der Funktionsfähigkeit einer Operationseinheit für die Durchführung operativer Eingriffe (Beidiensttätigkeit, unsterile Assistenz),
+- 5. die OP-Dokumentation und
+- 6. die präoperative Übernahme und postoperative Übergabe der Patienten/-innen und Patientendaten
+unter Berücksichtigung der notwendigen Ablauf-, Aufbereitungs-, Desinfektions- und Sterilisationsprozesse und -maßnahmen im Rahmen des Medizinproduktekreislaufs.
+(3) Die Kompetenz der Operationstechnischen Assistenz in Notfällen umfasst
+- 1. das Erkennen und Einschätzen von Notfällen und Setzen entsprechender Maßnahmen sowie
+- 2. die eigenverantwortliche Durchführung lebensrettender Sofortmaßnahmen, solange und soweit ein/eine Arzt/Ärztin nicht zur Verfügung steht, insbesondere
+  - a) Herzdruckmassage und Beatmung mit einfachen Beatmungshilfen,
+  - b) Durchführung der Defibrillation mit halbautomatischen Geräten oder Geräten im halbautomatischen Modus sowie
+  - c) Verabreichung von Sauerstoff;
+die unverzügliche Verständigung eines/einer Arztes/Ärztin ist zu veranlassen.
+(4) In der multiprofessionellen Zusammenarbeit trägt die Operationstechnische Assistenz im Rahmen ihres Berufsbildes zur Aufrechterhaltung der Behandlungskontinuität bei, insbesondere bei
+- 1. Hygienemanagement,
+- 2. Versorgung von Präparaten und Explantaten,
+- 3. Mitwirkung beim Qualitäts- und Risikomanagement (z. B. OP-Checklisten, Teamtimeout, WHO-Checkliste),
+- 4. Mitwirkung bei der Planung des Operationsbetriebes,
+- 5. Mitwirkung in der Ausbildung und Anleitung von Auszubildenden,
+- 6. Mitwirkung an der Weiterentwicklung von Handlungsabläufen, Standards, Prozessoptimierung, Medizinprodukten, Zulassungsverfahren.
+(5) Die Operationstechnische Assistenz kann im Rahmen ihres Berufsbildes gemäß Abs. 1 bis 3 auch in der Notfallambulanz und im Schockraum, in der Endoskopie und in der Aufbereitungseinheit für Medizinprodukte (AEMP) eingesetzt werden.
+
+## § 26b
+<!-- {"label":"§ 26b","id":"NOR40242699","since":"2022-07-01","amended_by":"BGBl. I Nr. 15/2022"} -->
+
+**Berufsbezeichnung**
+§ 26b. (1) Personen, die zur Ausübung der Operationstechnischen Assistenz berechtigt sind, dürfen die Berufsbezeichnung „Diplomierter Operationstechnischer Assistent“/„Diplomierte Operationstechnische Assistentin“, gegebenenfalls in Form der Abkürzung „OTA“, führen.
+(2) Staatsangehörige eines Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaats), die auf Grund dieses Bundesgesetzes zur Ausübung der Operationstechnischen Assistenz berechtigt sind, dürfen die im Heimat- oder Herkunftsstaat gültigen rechtmäßigen Ausbildungsbezeichnungen bzw. deren Abkürzungen führen, sofern
+- 1. diese nicht mit der Berufsbezeichnung gemäß Abs. 1 identisch sind und nicht mit einer Bezeichnung verwechselt werden können, die in Österreich eine zusätzliche oder andere Ausbildung voraussetzt, und
+- 2. neben der Bezeichnung Name und Ort der Lehranstalt oder des Prüfungsausschusses, der diese Ausbildungsbezeichnung verliehen hat, angeführt werden.
+(3) Die Führung
+- 1. einer Berufs- oder Ausbildungsbezeichnung gemäß Abs. 1 oder 2 durch hiezu nicht berechtigte Personen oder
+- 2. anderer verwechselbarer Berufs- und Ausbildungsbezeichnungen durch hiezu nicht berechtigte Personen oder
+- 3. anderer als der gesetzlich zugelassenen Berufsbezeichnungen
+ist verboten.
+
+## § 26c
+<!-- {"label":"§ 26c","id":"NOR40242700","since":"2022-07-01","amended_by":"BGBl. I Nr. 15/2022"} -->
+
+**Berufsberechtigung**
+§ 26c. (1) Zur Ausübung der Operationstechnischen Assistenz sind Personen berechtigt, die
+- 1. die Voraussetzungen gemäß § 14 Abs. 1 Z 1 bis 3 erfüllen,
+- 2. einen Qualifikationsnachweis in der Operationstechnischen Assistenz (§ 26d) erbringen und
+- 3. in das Gesundheitsberuferegister gemäß Gesundheitsberuferegister-Gesetz, BGBl. I Nr. 87/2016, eingetragen sind.
+(2) Für die Entziehung und Wiedererteilung der Berechtigung zur Ausübung der Operationstechnischen Assistenz einschließlich der entsprechenden Informationspflichten ist § 19 mit der Maßgabe anzuwenden, dass
+- 1. die Bescheide betreffend die Entziehung und Wiedererteilung der Berufsberechtigung der Gesundheit Österreich GmbH nachrichtlich zur Kenntnis zu bringen sind und
+- 2. die Informationen gemäß § 19 Abs. 6 durch die Gesundheit Österreich GmbH zu erfolgen haben.
+
+## § 26d
+<!-- {"label":"§ 26d","id":"NOR40242701","since":"2022-07-01","amended_by":"BGBl. I Nr. 15/2022"} -->
+
+**Qualifikationsnachweis**
+§ 26d. (1) Als Qualifikationsnachweis in der Operationstechnischen Assistenz gilt ein Diplom über die mit Erfolg abgeschlossene Ausbildung in der Operationstechnischen Assistenz (§ 26f).
+(2) Personen, denen von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ein Qualifikationsnachweis in der Operationstechnischen Assistenz ausgestellt wurde, hat der/die Bundesminister/in für Soziales, Gesundheit, Pflege und Konsumentenschutz auf Antrag die Anerkennung in der Operationstechnischen Assistenz zu erteilen, sofern die erworbene Berufsqualifikation der österreichischen Ausbildung gleichwertig ist. § 16 Abs. 2 bis 12 ist anzuwenden.
+(3) Personen, die eine im Ausland staatlich anerkannte Ausbildung in der Operationstechnischen Assistenz absolviert haben, die nicht unter Abs. 2 fällt, sind berechtigt, die Anerkennung ihres Qualifikationsnachweises beim Landeshauptmann/bei der Landeshauptfrau zu beantragen. § 17 ist anzuwenden.
+
+## § 26e
+<!-- {"label":"§ 26e","id":"NOR40242702","since":"2022-07-01","amended_by":"BGBl. I Nr. 15/2022"} -->
+
+**Berufsausübung**
+§ 26e. (1) Die Ausübung der Operationstechnischen Assistenz darf nur im Dienstverhältnis zu
+- 1. dem Rechtsträger einer Krankenanstalt oder
+- 2. einem/einer freiberuflich tätigen Arzt/Ärztin, einer ärztlichen Gruppenpraxis oder einer Primärversorgungseinheit
+erfolgen.
+(2) Eine Berufsausübung in der Operationstechnischen Assistenz ist auch im Wege der Arbeitskräfteüberlassung nach den Bestimmungen des AÜG unter den Voraussetzungen gemäß § 18 Abs. 2 zulässig.
+(3) Angehörige der Operationstechnischen Assistenz unterliegen den Berufspflichten gemäß § 13.
+
+## § 26f
+<!-- {"label":"§ 26f","id":"NOR40242703","since":"2022-07-01","amended_by":"BGBl. I Nr. 15/2022"} -->
+
+**2. Abschnitt**
+**Ausbildung in der Operationstechnischen Assistenz**
+**Ausbildung**
+§ 26f. (1) Die Ausbildung in der Operationstechnischen Assistenz dauert drei Jahre und umfasst 4 600 Stunden, von denen 1 600 Stunden auf die theoretische Ausbildung und 3 000 Stunden auf die praktische Ausbildung entfallen.
+(2) Im Rahmen der praktischen Ausbildung sind die Auszubildenden berechtigt, Tätigkeiten in der Operationstechnischen Assistenz gemäß § 26a nach Anordnung und unter Anleitung und Aufsicht durchzuführen.
+(3) Die Ausbildung in der Operationstechnischen Assistenz darf an
+- 1. Schulen für medizinische Assistenzberufe (§ 22),
+- 2. Schulen für Gesundheits- und Krankenpflege (§§ 49 oder 95 GuKG) oder
+- 3. Sonderausbildungen in der Pflege im Operationsbereich (§ 65 GuKG)
+durchgeführt werden, sofern eine Bewilligung gemäß Abs. 4 erteilt wurde.
+(4) Der Landeshauptmann/Die Landeshauptfrau hat dem Träger einer Ausbildungseinrichtung gemäß Abs. 3 die Bewilligung zur Durchführung der Ausbildung in der Operationstechnischen Assistenz zu erteilen, wenn nachgewiesen wird, dass
+- 1. die für die Abhaltung der theoretischen und praktischen Ausbildung erforderlichen Räumlichkeiten und Lehrmittel zur Verfügung stehen,
+- 2. die für die theoretische und praktische Ausbildung erforderlichen Lehr- und Fachkräfte und gegebenenfalls Ausbildungsverantwortliche, welche hiezu fachlich und pädagogisch geeignet sind und über die notwendige Berufserfahrung verfügen, vorhanden sind und
+- 3. die Durchführung der praktischen Ausbildung unter Anleitung und Aufsicht der entsprechenden Fachkräfte gewährleistet ist.
+(5) Der Landeshauptmann/Die Landeshauptfrau hat regelmäßig das Vorliegen der Voraussetzungen gemäß Abs. 4 zu überprüfen. Liegen diese nicht oder nicht mehr vor, ist die Bewilligung nach erfolglosem Verstreichen einer zur Behebung der Mängel gesetzten angemessenen Frist zurückzunehmen.
+(6) Eine gemäß Abs. 4 bewilligte Ausbildung in der Operationstechnischen Assistenz kann auch in Kooperation mit einem Universitäts- oder Fachhochschulstudiengang durchgeführt werden.
+
+## § 26g
+<!-- {"label":"§ 26g","id":"NOR40242704","since":"2022-07-01","amended_by":"BGBl. I Nr. 15/2022"} -->
+
+**Ausbildung im Dienstverhältnis**
+§ 26g. (1) Das zweite und dritte Ausbildungsjahr in der Operationstechnischen Assistenz kann auch im Rahmen eines Dienstverhältnisses zum Rechtsträger einer Krankenanstalt erfolgen, sofern alle in der Ausbildung vorgesehenen Kenntnisse und Fertigkeiten vermittelt werden.
+(2) Die theoretische Ausbildung ist an einer für die Durchführung der Ausbildung in der Operationstechnischen Assistenz bewilligten Ausbildungseinrichtung gemäß § 26f zu absolvieren.
+(3) Die praktische Ausbildung ist am Dienstort unter der Verantwortung des/der Ausbildungsverantwortlichen zu absolvieren, wobei der Kompetenzerwerb, der Theorie-Praxis-Transfer und die Qualitätssicherung sicherzustellen sind.
+(4) Tätigkeiten der Operationstechnischen Assistenz dürfen im Rahmen der Ausbildung gemäß Abs. 1 berufsmäßig unter Anleitung und Aufsicht bereits vor Abschluss der Ausbildung ausgeübt werden (Operationstechnische Assistenz in Ausbildung), sofern und soweit der/die Auszubildende über die entsprechenden Kenntnisse und Fertigkeiten verfügt.
+
+## § 26h
+<!-- {"label":"§ 26h","id":"NOR40242705","since":"2022-07-01","amended_by":"BGBl. I Nr. 15/2022"} -->
+
+**Ausbildungsverordnung**
+§ 26h. Der/Die Bundesminister/in für Soziales, Gesundheit, Pflege und Konsumentenschutz hat nähere Bestimmungen über die Ausbildung in der Operationstechnischen Assistenz, insbesondere über
+- 1. die Inhalte und den Umfang der theoretischen und praktischen Ausbildung einschließlich der zu erwerbenden Qualifikationen,
+- 2. die Aufgaben der Ausbildungsleitung,
+- 3. die fachlichen Voraussetzungen für die Lehr- und Fachkräfte sowie Ausbildungsverantwortlichen,
+- 4. die Qualitätssicherung der Ausbildung,
+- 5. die Aufnahme in die und den Ausschluss aus der Ausbildung, einschließlich Regelungen über die Aufnahme von Operationsassistenten/-innen in das 2. Ausbildungsjahr,
+- 6. die Durchführung der theoretischen und praktischen Ausbildung einschließlich Ausbildung im Dienstverhältnis,
+- 7. die Anrechnung von Prüfungen und Praktika,
+- 8. die Leistungsfeststellung und -beurteilung einschließlich Wiederholungsmöglichkeiten und Zusammensetzung der Prüfungskommission,
+- 9. die Form und den Inhalt der auszustellenden Zeugnisse und Diplome und
+- 10. die Durchführung von Ausgleichmaßnahmen und Ergänzungsausbildungen im Rahmen der Anerkennung von im Ausland erworbenen Qualifikationen
+nach Maßgabe der Erfordernisse der Berufsausübung in der Operationstechnischen Assistenz und unter Berücksichtigung methodisch-didaktischer Grundsätze zur Gewährleistung eines bestmöglichen Theorie-Praxis-Transfers und zur Sicherstellung der Ausbildungsqualität durch Verordnung festzulegen
+
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40142500","since":"2012-09-26"} -->
 
@@ -718,20 +845,28 @@ Der/Die Bundesminister/in für Gesundheit hat durch Verordnung nähere Bestimmun
 anzuschließen.
 (4) Personen, die ein Studium der Sportwissenschaften absolviert haben und zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes Tätigkeiten in der Trainingstherapie ausüben, jedoch die Voraussetzungen des Abs. 1 nicht erfüllen, dürfen Tätigkeiten in der Trainingstherapie gemäß § 27 bis zum Ablauf des 31. Dezember 2015 weiterhin ausüben. Nach diesem Zeitpunkt erlischt die Berechtigung.
 
+## § 40a
+<!-- {"label":"§ 40a","id":"NOR40242706","since":"2022-07-01","amended_by":"BGBl. I Nr. 15/2022"} -->
+
+**Partielle Anerkennung in der Spezialisierung Pflege im Operationsbereich**
+§ 40a. Personen, denen auf Grund ihrer von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ausgestellten Qualifikationsnachweis in der Operationstechnischen Assistenz vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 15/2022 gemäß § 30a GuKG bescheidmäßig die partielle Anerkennung in der Spezialisierung Pflege im Operationsbereich erteilt wurde, sind mit 1. Juli 2022
+- 1. berechtigt, die Operationstechnische Assistenz nach den Bestimmungen dieses Bundesgesetzes auszuüben, und
+- 2. verpflichtet, die Berufsbezeichnung gemäß § 26b anstelle der im Anerkennungsbescheid gemäß § 30a GuKG angeführten Bezeichnung zu führen
+
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40161786","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
+<!-- {"label":"§ 41","id":"NOR40242696","since":"2022-07-01","amended_by":"BGBl. I Nr. 15/2022"} -->
 
 **2. Abschnitt**
 **Straf- und Schlussbestimmungen**
 **Strafbestimmungen**
-§ 41. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 5 000 Euro zu bestrafen, wer
-- 1. eine Tätigkeit in einem medizinischen Assistenzberuf oder in der Trainingstherapie gemäß §§ 5 bis 11 und 27 ausübt, ohne hiezu durch dieses Bundesgesetz oder eine andere gesetzliche Vorschrift berechtigt zu sein, oder
-- 2. jemanden, der hiezu durch dieses Bundesgesetz oder eine andere gesetzliche Vorschrift nicht berechtigt ist, zu einer Tätigkeit in einem medizinischen Assistenzberuf oder in der Trainingstherapie heranzieht.
+§ 41. (1) Eine Verwaltungsübertretung begeht und ist mit einer Geldstrafe bis zu 5 000 Euro zu bestrafen, wer
+- 1. eine Tätigkeit in einem medizinischen Assistenzberuf, in der Operationstechnischen Assistenz oder in der Trainingstherapie gemäß §§ 5 bis 11, 26a und 27 ausübt, ohne hiezu durch dieses Bundesgesetz oder eine andere gesetzliche Vorschrift berechtigt zu sein, oder
+- 2. jemanden, der hiezu durch dieses Bundesgesetz oder eine andere gesetzliche Vorschrift nicht berechtigt ist, zu einer Tätigkeit in einem medizinischen Assistenzberuf, in der Operationstechnischen Assistenz oder in der Trainingstherapie heranzieht.
 (2) Wer
-- 1. eine Tätigkeit unter einer der in diesem Bundesgesetz festgelegten Berufsbezeichnung (§§ 12 und 28 Abs. 1) ausübt, ohne hiezu berechtigt zu sein,
-- 2. den in § 12 Abs. 11, § 13 Abs. 6, § 18, § 22 Abs. 3, § 23 Abs. 1, § 29 Abs. 1 und § 33 Abs. 1 enthaltenen Anordnungen oder Verboten oder
+- 1. eine Tätigkeit unter einer der in diesem Bundesgesetz festgelegten Berufsbezeichnungen (§§ 12, 26b und 28 Abs. 1) ausübt, ohne hiezu berechtigt zu sein,
+- 2. den in § 12 Abs. 11, § 13 Abs. 6, § 18, § 22 Abs. 3, § 23 Abs. 1, § 26b Abs. 3, § 26e, § 26f Abs. 3, § 29 Abs. 1, § 33 Abs. 1 oder § 40a Z 2 enthaltenen Anordnungen oder Verboten oder
 - 3. den in den auf Grund dieses Bundesgesetzes erlassenen Verordnungen enthaltenen Anordnungen oder Verboten
-zuwiderhandelt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 5 000 Euro zu bestrafen.
+zuwiderhandelt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 5 000 Euro zu bestrafen.
 (3) Auch der Versuch gemäß Abs. 1 und 2 ist strafbar.
 
 ## § 42
