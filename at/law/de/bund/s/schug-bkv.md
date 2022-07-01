@@ -858,8 +858,8 @@ Anwendung. Mit Zustimmung des Schulgemeinschaftsausschusses können die Bestimmu
 ## § 72b
 <!-- {"label":"§ 72b","id":"NOR40244977","since":"2022-07-01"} -->
 
-**Festlegung von Fristen und schuljahresübergreifenden Regelungen für die Schuljahre 2019/20 bis 2021/22 aufgrund von Maßnahmen zur Bekämpfung von COVID-19**
-§ 72b. In Ausnahme zu den Bestimmungen dieses Bundesgesetzes kann der Bundesminister für Bildung, Wissenschaft und Forschung für die Schuljahre 2019/20 bis 2021/22 mit Verordnung
+**Festlegung von Fristen und schuljahresübergreifenden Regelungen für die Schuljahre 2019/20 bis 2022/23 aufgrund von Maßnahmen zur Bekämpfung von COVID-19**
+§ 72b. In Ausnahme zu den Bestimmungen dieses Bundesgesetzes kann der Bundesminister für Bildung, Wissenschaft und Forschung für die Schuljahre 2019/20 bis 2022/23 mit Verordnung
 - 1. bestehende Stichtage abweichend festsetzen und gesetzliche Fristen verkürzen, verlängern oder verlegen,
 - 2. die Schulleitung ermächtigen, in Abstimmung mit den die einzelnen Unterrichtsgegenstände unterrichtenden Lehrerinnen und Lehrern von der Aufteilung der Bildungs- und Lehraufgaben und des Lehrstoffes, auf die einzelnen Schulstufen und Semester in den Lehrplänen abzuweichen,
 - 3. den Einsatz von elektronischer Kommunikation für die Abhaltung von Konferenzen, für Unterricht und Leistungsfeststellung und beurteilung regeln und
