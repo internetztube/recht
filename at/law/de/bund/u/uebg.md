@@ -229,7 +229,7 @@ Die Sperrfrist beginnt in diesen Fällen 40 Börsetage nach der Bekanntgabe oder
 (4) Die Übernahmekommission hat auf Antrag des Bieters und nach Anhörung der Zielgesellschaft die Sperrfrist zu verkürzen, wenn dies die Interessen der Zielgesellschaft und der Inhaber von Beteiligungspapieren der Zielgesellschaft nicht verletzt.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40078263","since":"2006-05-20","amended_by":"BGBl. I Nr. 75/2006"} -->
+<!-- {"label":"§ 22","id":"NOR40245647","since":"2022-07-01","amended_by":"BGBl. I Nr. 124/2022"} -->
 
 **3. Teil**
 **Pflichtangebote und freiwillige Angebote zur Kontrollerlangung**
@@ -239,7 +239,7 @@ Die Sperrfrist beginnt in diesen Fällen 40 Börsetage nach der Bekanntgabe oder
 (3) Eine mittelbare kontrollierende Beteiligung liegt vor, wenn eine Beteiligung an einer Zielgesellschaft gemäß Abs. 2
 - 1. durch eine börsenotierte Aktiengesellschaft im Sinn des § 2 gehalten wird, an der ebenfalls eine Beteiligung im Sinn von Abs. 2 besteht;
 - 2. durch eine nicht im Sinn des § 2 börsenotierte Aktiengesellschaft oder durch einen Rechtsträger anderer Rechtsform gehalten wird und es Anteilsrechte oder sonstige Rechte ermöglichen, einen beherrschenden Einfluss auf diesen Rechtsträger auszuüben.
-(4) Wer zu einer kontrollierenden Beteiligung, ohne dass ihm die Mehrheit der auf die ständig stimmberechtigten Aktien entfallenden Stimmrechte zusteht, innerhalb eines Zeitraums von zwölf Monaten Aktien hinzuerwirbt, die ihm zusätzlich mindestens zwei vom Hundert der Stimmrechte der Gesellschaft verschaffen, muss dies der Übernahmekommission unverzüglich mitteilen und innerhalb von 20 Börsetagen ein den Bestimmungen dieses Bundesgesetzes entsprechendes Angebot für alle Beteiligungspapiere der Zielgesellschaft anzeigen.
+(4) Wer zu einer kontrollierenden Beteiligung, die einen beherrschenden Einfluss vermittelt, ohne dass ihm die Mehrheit der auf die ständig stimmberechtigten Aktien entfallenden Stimmrechte zusteht, innerhalb eines Kalenderjahres Aktien hinzuerwirbt, die ihm unter Berücksichtigung allfälliger zuvor erfolgter Veräußerungen von Aktien im Vergleich zum letzten Tag des vorangegangenen Kalenderjahres zusätzlich mindestens drei vom Hundert der Stimmrechte der Gesellschaft verschaffen, muss dies der Übernahmekommission unverzüglich mitteilen und innerhalb von 20 Börsetagen ein den Bestimmungen dieses Bundesgesetzes entsprechendes Angebot für alle Beteiligungspapiere der Zielgesellschaft anzeigen.
 (5) Das Erlangen einer kontrollierenden Beteiligung ist – abgesehen von § 22b – nur zulässig, wenn der Beteiligte zuvor sichergestellt hat, dass er die baren Gegenleistungen erbringen kann, und wenn er alle gebotenen Maßnahmen getroffen hat, um die Erbringung aller sonstigen Arten von Gegenleistungen zu garantieren.
 (6) Bei der Berechnung der in diesem Teil vorgesehenen Hundertsätze bleiben Stimmrechte, welche nach den Grundsätzen des Erwerbs eigener Aktien ruhen, außer Betracht.
 
@@ -261,7 +261,7 @@ Die Sperrfrist beginnt in diesen Fällen 40 Börsetage nach der Bekanntgabe oder
 (3) Die Übernahmekommission kann auf Antrag des Beteiligten das Ruhen der Stimmrechte ganz oder teilweise aufheben und statt dessen Bedingungen und Auflagen (§ 25 Abs. 2 zweiter Satz) festlegen, sofern dadurch ein gleichwertiger Schutz der anderen Inhaber von Beteiligungspapieren gewährleistet ist. Das Ruhen der 30 vom Hundert übersteigenden Stimmrechte kann nicht aufgehoben werden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40078266","since":"2006-05-20","amended_by":"BGBl. I Nr. 75/2006"} -->
+<!-- {"label":"§ 23","id":"NOR40245648","since":"2022-07-01","amended_by":"BGBl. I Nr. 124/2022"} -->
 
 **Hinzurechnung von Beteiligungen und Erstreckung der Bieterpflichten**
 § 23. (1) Gemeinsam vorgehenden Rechtsträgern (§ 1 Z 6) sind bei der Anwendung von §§ 22 bis 22b die von ihnen gehaltenen Beteiligungen wechselseitig zuzurechnen.
@@ -272,7 +272,7 @@ Die Sperrfrist beginnt in diesen Fällen 40 Börsetage nach der Bekanntgabe oder
 - 4. an denen dem Rechtsträger ein Fruchtgenussrecht eingeräumt wird, wenn er die Stimmrechte ohne ausdrückliche Weisung des Aktionärs ausüben oder die Ausübung der Stimmrechte durch den Aktionär beeinflussen kann;
 - 5. die der Rechtsträger durch einseitige Willenserklärung erwerben kann, wenn er die Stimmrechte ohne ausdrückliche Weisung des Aktionärs ausüben oder die Ausübung der Stimmrechte durch den Aktionär beeinflussen kann.
 Bei den Tatbeständen gemäß Z 1 bis 5 sind dem Rechtsträger die mit ihm gemeinsam vorgehenden Rechtsträger gleichzuhalten.
-(3) Die Pflicht zur Stellung eines Angebots sowie alle sonstigen Pflichten eines Bieters gelten für alle gemeinsam vorgehenden Rechtsträger (§ 1 Z 6). Für Parteien einer Absprache über die Ausübung von Stimmrechten (§ 1 Z 6 zweiter Satz) gilt dies nur insofern, als sie an der Kontrollerlangung mitwirken und das Stimmrecht nicht bloß nach Weisung des Beteiligten ausüben.
+(3) Die Pflicht zur Stellung eines Angebots sowie alle sonstigen Pflichten eines Bieters gelten für alle gemeinsam vorgehenden Rechtsträger (§ 1 Z 6). Für Parteien einer Absprache über die Ausübung von Stimmrechten (§ 1 Z 6 zweiter Satz) gilt dies nur insofern, als sie an der Kontrollerlangung oder im Fall des § 22 Abs. 4 am Hinzuerwerb mitwirken und das Stimmrecht nicht bloß nach Weisung des Beteiligten ausüben.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40109052","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
@@ -290,7 +290,7 @@ Bei den Tatbeständen gemäß Z 1 bis 5 sind dem Rechtsträger die mit ihm gemei
 - 4. bei Abschluss oder Auflösung eines Stimmbindungsvertrags die Willensbildung in der Zielgesellschaft nicht von einem anderen Rechtsträger oder einer anderen Gruppe von Rechtsträgern beherrscht werden kann.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40166921","since":"2014-12-30","amended_by":"BGBl. I Nr. 98/2014"} -->
+<!-- {"label":"§ 25","id":"NOR40245652","since":"2022-07-01","amended_by":"BGBl. I Nr. 124/2022"} -->
 
 **Anzeigepflicht bei kontrollierender Beteiligung**
 § 25. (1) Keine Angebotspflicht, aber eine Pflicht zur Anzeige des Sachverhalts an die Übernahmekommission besteht, wenn
@@ -299,10 +299,13 @@ Bei den Tatbeständen gemäß Z 1 bis 5 sind dem Rechtsträger die mit ihm gemei
 - 3. die für das Entstehen einer kontrollierenden Beteiligung erforderliche Zahl an Stimmrechten nur vorübergehend oder unbeabsichtigt überschritten wird, sofern die Überschreitung unverzüglich rückgängig gemacht wird;
 - 4. Aktien durch Schenkung zwischen Angehörigen (§ 32 Abs. 1 IO), Erbgang oder Teilung von Vermögen aus Anlass einer Scheidung, Aufhebung oder Nichtigerklärung einer Ehe erworben werden;
 - 5. Aktien auf einen anderen Rechtsträger übertragen werden, an dem mittelbar oder unmittelbar neben den bisherigen Gesellschaftern ausschließlich deren Angehörige (§ 32 Abs. 1 IO) beteiligt sind; dasselbe gilt für die Übertragung auf eine Privatstiftung, auf deren Geschäftsführung die Angehörigen einen beherrschenden Einfluss ausüben können;
-- 6. der Beteiligte innerhalb von fünf Monaten ab Erlangen der kontrollierenden Beteiligung die übrigen Aktionäre nach dem GesAusG aus der Gesellschaft ausschließt, wenn die Abfindung nicht niedriger als der nach § 26 zu bietende Angebotspreis ist und auch dem höchsten Preis entspricht, der bis zur Eintragung dieses Beschlusses in das Firmenbuch vom Beteiligten für die entsprechenden Aktien bezahlt oder vereinbart wurde.
-Die Anzeige hat unverzüglich, spätestens aber innerhalb von 20 Börsetagen ab Erlangen der kontrollierenden Beteiligung zu erfolgen.
+- 6. der Beteiligte innerhalb von fünf Monaten ab Erlangen der kontrollierenden Beteiligung die übrigen Aktionäre nach dem GesAusG aus der Gesellschaft ausschließt, wenn die Abfindung nicht niedriger als der nach § 26 zu bietende Angebotspreis ist und auch dem höchsten Preis entspricht, der bis zur Eintragung dieses Beschlusses in das Firmenbuch vom Beteiligten für die entsprechenden Aktien bezahlt oder vereinbart wurde;
+- 7. ein Fall des § 22 Abs. 4 vorliegt und der betreffende Rechtsträger oder die gemeinsam vorgehenden Rechtsträger bereits
+  - a) über die Mehrheit der auf die ständig stimmberechtigten Aktien entfallenden Stimmrechte an der Gesellschaft verfügte bzw. verfügten und diese Mehrheit nur vorübergehend und ohne den beherrschenden Einfluss zu verlieren unterschritten hat bzw. haben; oder
+  - b) ein Angebot gemäß § 22 Abs. 4 gestellt und durch den nunmehrigen Hinzuerwerb keine Mehrheit der auf die ständig stimmberechtigten Aktien entfallenden Stimmrechte an der Gesellschaft erlangt hat bzw. haben.
+Die Ausnahmen von der Angebotspflicht gemäß Z 1 bis 6 gelten sinngemäß auch für Fälle des § 22 Abs. 4. Die Anzeige hat unverzüglich, spätestens aber innerhalb von 20 Börsetagen ab Erlangen der kontrollierenden Beteiligung oder in den Fällen des § 22 Abs. 4 ab dem Hinzuerwerb zu erfolgen.
 (2) Die Übernahmekommission kann in den in Abs. 1 Z 1 und 2 genannten Fällen innerhalb eines Monats ab Anzeige auch die Stellung eines Pflichtangebots an die Inhaber von Beteiligungspapieren der Zielgesellschaft anordnen, wenn dies erforderlich ist, um nach den tatsächlichen Verhältnissen des Einzelfalls eine Gefährdung der Vermögensinteressen der Inhaber von Beteiligungspapieren der Zielgesellschaft zu vermeiden. Sieht die Übernahmekommission von der Anordnung eines Pflichtangebots ab, so kann sie ihre Entscheidung von Bedingungen oder Auflagen abhängig machen; dafür kommen insbesondere das Verbot des Hinzuerwerbs von Anteilen, der Verkauf von Anteilen, das Ruhen von Stimmrechten, die Wahl einer Mehrheit unabhängiger Aufsichtsratsmitglieder oder Berichtspflichten gegenüber der Hauptversammlung beziehungsweise der Übernahmekommission in Betracht. Im Fall eines Aktienerwerbs durch die Anwendung von Abwicklungsinstrumenten, befugnissen oder mechanismen gemäß den §§ 48 ff des Bundesgesetzes über die Sanierung und Abwicklung von Banken kann die Übernahmekommission kein Pflichtangebot anordnen; sie kann aber Auflagen aussprechen.
-(3) Die Übernahmekommission kann in den in Abs. 1 Z 3 bis 6 genannten Fällen diejenigen Auflagen aussprechen, die erforderlich sind, um nach den tatsächlichen Verhältnissen des Einzelfalls eine Gefährdung der Vermögensinteressen der Inhaber von Beteiligungspapieren der Zielgesellschaft zu vermeiden. Als Auflagen kommen insbesondere die in Abs. 2 genannten Maßnahmen in Betracht.
+(3) Die Übernahmekommission kann in den in Abs. 1 Z 3 bis 7 genannten Fällen diejenigen Auflagen aussprechen, die erforderlich sind, um nach den tatsächlichen Verhältnissen des Einzelfalls eine Gefährdung der Vermögensinteressen der Inhaber von Beteiligungspapieren der Zielgesellschaft zu vermeiden. Als Auflagen kommen insbesondere die in Abs. 2 genannten Maßnahmen in Betracht.
 (4) Bei Entscheidungen nach Abs. 2 und 3 hat die Übernahmekommission insbesondere darauf Bedacht zu nehmen, ob die Möglichkeit, einen beherrschenden Einfluss auf die Zielgesellschaft auszuüben, in zuverlässiger und dauerhafter Weise abgesichert ist, ob der Erwerbsvorgang vorrangig auf die Erlangung eines beherrschenden Einflusses über die Zielgesellschaft gerichtet war, ob der Erwerber oder ein konzernmäßig mit ihm verbundener Rechtsträger eine unmittelbare oder mittelbare Beteiligung an einem Unternehmen mit gleichem oder verwandtem Unternehmensgegenstand hält, ob eine einheitliche Leitung besteht oder angestrebt wird, ob für die Kontrollerlangung eine Prämie im Vergleich zum durchschnittlichen Börsenkurs (§ 26 Abs. 1) bezahlt wurde und ob im Fall des Abs. 1 Z 1 die Beteiligung an der Zielgesellschaft einen wesentlichen Teil des Betriebsvermögens des unmittelbar beherrschenden Rechtsträgers darstellt.
 
 ## § 25a
@@ -493,12 +496,13 @@ In den Fällen der Z 4 bis 6 erlischt die Mitgliedschaft erst mit der Feststellu
 (8) Die mit den Angelegenheiten der Übernahmekommission befaßten Mitarbeiter des die Wiener Börse leitenden und verwaltenden Börseunternehmens sind zur Verschwiegenheit verpflichtet; alle ihnen aus ihrer Tätigkeit nach diesem Bundesgesetz bekanntgewordenen Tatsachen dürfen sie nur zur Erfüllung ihrer Aufgaben verwenden.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR40155860","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
+<!-- {"label":"§ 30a","id":"NOR40245649","since":"2022-07-01","amended_by":"BGBl. I Nr. 124/2022"} -->
 
 **Rechtsmittelverfahren**
-§ 30a. (1) Bescheide der Übernahmekommission können mit Rekurs an den Obersten Gerichtshof angefochten werden; die Erhebung einer Beschwerde beim Bundesverwaltungsgericht ist unzulässig. Verfahrensleitende Bescheide sind nur mit dem Rekurs gegen die Entscheidung über die Sache anfechtbar.
-(2) Auf den Rekurs und für das Rechtsmittelverfahren vor dem Obersten Gerichtshof sind die Bestimmungen des Außerstreitgesetzes über den Revisionsrekurs mit der Maßgabe sinngemäß anwendbar, dass der Rekurs jedenfalls zulässig ist.
-(3) Soweit der Rekurs nicht als verspätet zurückzuweisen ist, hat die Übernahmekommission diesen mitsamt den Akten dem Obersten Gerichtshof vorzulegen. Dabei kann sich die Übernahmekommission zum Rekurs äußern.
+§ 30a. (1) Bescheide der Übernahmekommission können mit Rekurs an das Oberlandesgericht Wien angefochten werden; die Erhebung einer Beschwerde beim Bundesverwaltungsgericht ist unzulässig. Verfahrensleitende Bescheide sind nur mit dem Rekurs gegen die Entscheidung über die Sache anfechtbar. Die Übernahmekommission kann in sinngemäßer Anwendung des § 64 Abs. 2 AVG die aufschiebende Wirkung eines Rekurses ausschließen.
+(2) Auf den Rekurs und für das Rechtsmittelverfahren vor dem Oberlandesgericht Wien sind die Bestimmungen des Außerstreitgesetzes über den Rekurs sinngemäß anwendbar.
+(3) Soweit der Rekurs nicht als verspätet zurückzuweisen ist, hat die Übernahmekommission diesen mitsamt den Akten dem Oberlandesgericht Wien vorzulegen. Dabei kann sich die Übernahmekommission zum Rekurs äußern.
+(4) Gegen den im Rahmen des Rekursverfahrens ergangenen Beschluss kann nach den Bestimmungen des Außerstreitgesetzes Revisionsrekurs an den Obersten Gerichtshof erhoben werden.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40078281","since":"2006-05-20","amended_by":"BGBl. I Nr. 75/2006"} -->
@@ -516,7 +520,7 @@ In den Fällen der Z 4 bis 6 erlischt die Mitgliedschaft erst mit der Feststellu
 § 32. Der Vorsitzende der Übernahmekommission hat allgemeine Stellungnahmen (§ 28 Abs. 7 letzter Satz), die einer im Einzelfall ergangenen Stellungnahme zugrundeliegende Rechtsauffassung sowie Entscheidungen (§ 29 Abs. 1) in geeigneter Weise zu veröffentlichen, soweit diese über den Einzelfall hinausgehende Bedeutung haben; hiebei sind berechtigte Interessen des Bieters, der Zielgesellschaft und sonstiger Beteiligter an der Wahrung von Geschäftsgeheimnissen tunlichst zu berücksichtigen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40216774","since":"2019-08-01","amended_by":"BGBl. I Nr. 63/2019"} -->
+<!-- {"label":"§ 33","id":"NOR40245650","since":"2022-07-01","amended_by":"BGBl. I Nr. 124/2022"} -->
 
 **Besondere Vorschriften über das Pflichtangebot, die Preisbildung und zivilrechtliche Sanktionen**
 § 33. (1) Die Übernahmekommission kann von Amts wegen oder auf Antrag einer Partei mit Wirkung für und gegen den Bieter, die gemeinsam mit ihm vorgehenden Rechtsträger (§ 1 Z 6), die Zielgesellschaft und die Inhaber von Beteiligungspapieren der Zielgesellschaft feststellen, ob
@@ -528,6 +532,7 @@ Für diese Verfahren gelten die Bestimmungen der Abs. 2 bis 7.
 - 1. der Bieter;
 - 2. mit dem Bieter gemeinsam vorgehende Rechtsträger (§ 1 Z 6), wenn diese Eigenschaft vom Rechtsträger selbst bejaht wird, bereits festgestellt wurde oder Gegenstand des anhängigen Verfahrens ist;
 - 3. die Zielgesellschaft (ausgenommen in einem Verfahren nach § 26 Abs. 5);
+- 3a. Personen, denen die Übernahmekommission durch Verfahrensanordnung Parteistellung gewährt, um den betreffenden Feststellungsbescheid gegebenenfalls als Grundlage für ein Strafverfahren nach § 35 gegen diese Personen heranziehen zu können;
 - 4. Beteiligungspapierinhaber der Zielgesellschaft, die allein oder gemeinsam mit anderen Beteiligungspapierinhabern über Aktien mit einem Nennbetrag oder anteiligen Betrag von einem Hundertstel des Grundkapitals verfügen, oder über Beteiligungspapiere im anteiligen Betrag von mindestens einer Million Schilling, wenn sie diese Voraussetzung glaubhaft machen und – falls es sich um mehrere Beteiligungspapierinhaber handelt – einen gemeinsamen Vertreter bestellt haben. Ab Anpassung der Aktiennennbeträge an Euro-Nennbeträge tritt an die Stelle des Betrags von einer Million Schilling der Betrag von 70 000 Euro.
 (3) Die Übernahmekommission hat die Einleitung des Verfahrens unverzüglich zu veröffentlichen (§ 11 Abs. 1a). Sie hat in dieser Veröffentlichung den Bieter und mit ihm gemeinsam vorgehende Rechtsträger (§ 1 Z 6) mit Sitz, Wohnsitz oder gewöhnlichem Aufenthalt im Ausland aufzufordern, Zustellungsbevollmächtigte gemäß § 10 Abs. 2 zu bestellen. Weiters hat sie in der Veröffentlichung Inhaber von Beteiligungspapieren unter Setzung einer Frist von einem Monat darauf hinzuweisen, daß sie sich dem Verfahren unter den Voraussetzungen des Abs. 2 Z 4 anschließen können. Nach Ablauf dieser Frist sind Anträge weiterer Beteiligungspapierinhaber unzulässig; darauf ist in der Veröffentlichung hinzuweisen.
 (4) Die Übernahmekommission hat zur Wahrung der Rechte der Inhaber von Beteiligungspapieren der Zielgesellschaft die beantragte Entscheidung auch dann zu treffen, wenn alle Parteien gemäß Abs. 2 ihre allfälligen Anträge zurückziehen.
