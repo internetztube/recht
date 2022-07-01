@@ -1001,7 +1001,7 @@ zugrunde zu legen, sofern die Person, die die selbständige Erwerbstätigkeit au
 § 59. Die im § 56 Abs. 2 Z 3 angeführten Eurobeträge sind erstmals mit Wirkung ab 1. Jänner 2002 mit dem jeweiligen Anpassungsfaktor nach § 108f ASVG zu vervielfachen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40242830","since":"2022-03-19","amended_by":"BGBl. I Nr. 28/2022"} -->
+<!-- {"label":"§ 60","id":"NOR40245106","since":"2022-07-01","amended_by":"BGBl. I Nr. 93/2022"} -->
 
 **Übergangsbestimmungen**
 § 60. (1) Die §§ 55 bis 59 und die Abs. 2 und 3 sind nur auf Pensionen anzuwenden, die nach dem 31. Dezember 2000 erstmals gebühren.
@@ -1031,6 +1031,8 @@ der Vollpension nicht überschreiten.
 (15) § 700a ASVG ist sinngemäß mit der Maßgabe anzuwenden, dass die Einmalzahlung zum 30. Dezember 2016 zur höchsten monatlich wiederkehrenden Geldleistung nach diesem Bundesgesetz, auf die im Dezember 2016 Anspruch bestand, nachzuzahlen ist, sofern im Dezember 2016 kein Anspruch auf eine Pension aus der gesetzlichen Pensionsversicherung oder aufgrund des Pensionsgesetzes 1965, BGBl. Nr. 340/1965, besteht.
 (16) § 759a ASVG ist sinngemäß mit der Maßgabe anzuwenden, dass die Einmalzahlung Personen gebührt, die im Dezember 2021 Anspruch auf eine Ergänzungszulage nach § 24 dieses Bundesgesetzes hatten. Die Einmalzahlung ist zum nächstmöglichen Auszahlungszeitpunkt nach der Kundmachung dieses Bundesgesetzes auszuzahlen.
 (17) § 759b Abs. 1 Z 1, Abs. 2 und 4 ASVG ist sinngemäß mit der Maßgabe anzuwenden, dass der Teuerungsausgleich Personen gebührt, die im Februar 2022 Anspruch auf eine Ergänzungszulage nach § 24 dieses Bundesgesetzes haben. Er ist zusammen mit der für Mai 2022 gebührenden Pension auszuzahlen.
+(18) § 771 Abs. 1 Z 1, Abs. 3 und 5 ASVG ist sinngemäß mit der Maßgabe anzuwenden, dass der Teuerungsausgleich Personen gebührt, die im Juni 2022 Anspruch auf eine Ergänzungszulage nach § 24 dieses Bundesgesetzes haben. Er ist zusammen mit der für September 2022 gebührenden Pension auszuzahlen.
+(19) § 772a ASVG ist sinngemäß mit der Maßgabe anzuwenden, dass das Gesamtpensionseinkommen einer Person die Leistungen dieses Bundesgesetzes sowie die in § 41 Abs. 7 Pensionsgesetz 1965 genannten Leistungen zum Anspruchszeitpunkt 31. August 2022 umfasst.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40020664","since":"2000-10-01"} -->
