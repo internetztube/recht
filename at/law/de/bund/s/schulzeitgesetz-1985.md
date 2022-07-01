@@ -201,7 +201,7 @@ soweit sie nicht gemäß den folgenden Absätzen schulfrei sind.
 (3) (Grundsatzbestimmung) Die Abs. 1 und 2 gelten bezüglich der öffentlichen Pflichtschulen (ausgenommen die im § 1 zweiter Satz genannten Schulen) als Grundsatzbestimmungen.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR40240132","since":"2021-12-31","amended_by":"BGBl. I Nr. 232/2021"} -->
+<!-- {"label":"§ 16a","id":"NOR40244979","since":"2022-07-01","amended_by":"BGBl. I Nr. 96/2022"} -->
 
 § 16a. (1) Die folgenden Paragraphen in der Fassung des Bundesgesetzes BGBl. Nr. 516/1993 treten wie folgt in Kraft:
 - 1. § 2 Abs. 5 und 7 bis 10, § 5 Abs. 1, 2 und 3, § 6, § 13 Abs. 3, § 15 Abs. 2 und § 17 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt,
@@ -256,6 +256,7 @@ soweit sie nicht gemäß den folgenden Absätzen schulfrei sind.
 - 2. (Grundsatzbestimmung) § 8 Abs. 8 und § 10 Abs. 10 treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen sechs Monaten zu erlassen und in Kraft zu setzen,
 - 3. § 2 Abs. 9 tritt mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft,
 - 4. (Grundsatzbestimmung) § 8 Abs. 10 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen sechs Monaten zu erlassen und in Kraft zu setzen.
+(18) § 2 Abs. 2b und § 16e samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2022 treten mit 1. September 2022 in Kraft.
 
 ## § 16b
 <!-- {"label":"§ 16b","id":"NOR40197099","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
