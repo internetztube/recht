@@ -788,7 +788,7 @@ Protokolle und Aufzeichnungen sind unter Beachtung der Zugriffsbeschränkungen u
 (2) Die Bestimmungen des Religionsunterrichtsgesetzes bleiben unberührt.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40240081","since":"2021-12-31","amended_by":"BGBl. I Nr. 232/2021"} -->
+<!-- {"label":"§ 69","id":"NOR40244976","since":"2022-07-01","amended_by":"BGBl. I Nr. 96/2022"} -->
 
 **Inkrafttreten**
 § 69. (1) Dieses Bundesgesetz tritt mit 1. März 1997 in Kraft.
@@ -835,6 +835,7 @@ Anwendung. Mit Zustimmung des Schulgemeinschaftsausschusses können die Bestimmu
 - 2. § 14 Abs. 3 tritt mit 1. September 2021 in Kraft;
 - 3. § 37 Abs. 1a, 2 sowie 3 und § 58 Abs. 2 treten mit 1. September 2021 in Kraft und finden abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit Haupttermin ab dem Schuljahr 2022/23 Anwendung.
 (20) § 34 Abs. 2 Z 2, § 38 Abs. 3 vierter Satz und Abs. 3 letzter Satz sowie § 40 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 232/2021 treten mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; § 72 samt Überschrift tritt mit 1. Mai 2022 außer Kraft.
+(21) § 72b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2022 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR40202561","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
@@ -855,7 +856,7 @@ Anwendung. Mit Zustimmung des Schulgemeinschaftsausschusses können die Bestimmu
 § 72a. In Ausnahme zu den Bestimmungen des 5. bis 8. Abschnittes dieses Bundesgesetzes über abschließende Prüfungen einschließlich Reife- und Diplomprüfungen kann der Bundesminister für Bildung, Wissenschaft und Forschung für die genannten Prüfungen für die Schuljahre 2019/20 und 2020/21 mit Verordnung Regelungen treffen. Diese Verordnung muss zumindest Regelungen über Form und Umfang der Prüfungen, die Zusammensetzung der Prüfungskommissionen, die Prüfungstermine, die Zulassung zur Prüfung, die Prüfungsgebiete, die Aufgabenstellungen und den Prüfungsvorgang enthalten.
 
 ## § 72b
-<!-- {"label":"§ 72b","id":"NOR40235392","since":"2021-08-25","amended_by":"BGBl. I Nr. 170/2021"} -->
+<!-- {"label":"§ 72b","id":"NOR40244977","since":"2022-07-01"} -->
 
 **Festlegung von Fristen und schuljahresübergreifenden Regelungen für die Schuljahre 2019/20 bis 2021/22 aufgrund von Maßnahmen zur Bekämpfung von COVID-19**
 § 72b. In Ausnahme zu den Bestimmungen dieses Bundesgesetzes kann der Bundesminister für Bildung, Wissenschaft und Forschung für die Schuljahre 2019/20 bis 2021/22 mit Verordnung
