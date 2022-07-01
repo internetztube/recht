@@ -613,3 +613,10 @@ Ein gemeinsamer Rechnungskreis ist von der Hauptversammlung der Sozialversicheru
 (9) Ziel ist es, das Beitrags- und Leistungsrecht innerhalb der Versicherungsanstalt zu vereinheitlichen. Die Versicherungsanstalt hat der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz und dem Bundesminister für Finanzen halbjährlich, beginnend ab 30. Juni 2020, über den Fortgang der Beitrags- und Leistungsvereinheitlichung zu berichten.
 (10) Für Bedienstete der Sozialversicherungsanstalt der gewerblichen Wirtschaft und der Sozialversicherungsanstalt der Bauern, die am 31. Dezember 2019 mit einer Funktion nach § 230 Abs. 3a GSVG (§ 218 Abs. 3a BSVG) in der am 31. Dezember 2019 geltenden Fassung betraut sind, finden hinsichtlich der Entgeltbedingungen abweichend von § 230 Abs. 3b GSVG (§ 218 Abs. 3b BSVG) in der am 31. Dezember 2019 geltenden Fassung die Regelungen des § 36 Abs. 3 DO. A bzw. des § 36 Abs. 2 DO. B sinngemäß Anwendung. Diese Bediensteten dürfen jedoch auch vor Ablauf der Befristung im Rahmen der Organisationsreform mit einem Dienstposten des bereichsleitenden Dienstes oder eines anderen gehobenen Aufgabenfeldes betraut werden.
 (11) Sozialversicherungsbedienstete, die sich am 31. Dezember 2018 in einem aufrechten Dienstverhältnis befanden, dürfen dienstgeberseitig nicht aus dem Grund der Organisationsänderungen durch das Bundesgesetz BGBl. I Nr. 100/2018 gekündigt werden.“
+
+## § 54
+<!-- {"label":"§ 54","id":"NOR40244940","since":"2022-07-01","amended_by":"BGBl. I Nr. 92/2022"} -->
+
+**Schlussbestimmung zu Art. 5 des Bundesgesetzes BGBl. I Nr. 92/2022**
+§ 54. (1) § 53 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2022 tritt rückwirkend mit 1. Jänner 2022 in Kraft.
+(2) § 17 Abs. 6 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2022 tritt rückwirkend mit 3. Jänner 2020 in Kraft.
