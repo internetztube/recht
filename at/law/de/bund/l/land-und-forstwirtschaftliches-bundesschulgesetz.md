@@ -54,7 +54,7 @@ language_status: "official"
 (4) Die Bundesministerin oder der Bundesminister für Landwirtschaft, Regionen und Tourismus kann den Schülerheimbeitrag bei Bedürftigkeit im Einzelfalle ermäßigen oder nachlassen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40235375","since":"2021-08-25","amended_by":"BGBl. I Nr. 170/2021"} -->
+<!-- {"label":"§ 5","id":"NOR40244981","since":"2022-07-01","amended_by":"BGBl. I Nr. 96/2022"} -->
 
 **Lehrpläne für höhere land- und forstwirtschaftliche Lehranstalten**
 § 5. (1) Der zuständige Bundesminister oder die zuständige Bundesministerin hat für die in diesem Bundesgesetz geregelten höheren land- und forstwirtschaftlichen Lehranstalten Lehrpläne durch Verordnung festzusetzen.
@@ -66,9 +66,9 @@ language_status: "official"
 - 3. den Lehrstoff,
 - 4. die Aufteilung des Lehrstoffes auf die einzelnen Schulstufen, soweit dies im Hinblick auf die Bildungsaufgabe der betreffenden Fachrichtung sowie die Übertrittsmöglichkeiten erforderlich ist und
 - 5. die Gesamtstundenzahl und das Stundenausmaß der einzelnen Unterrichtsgegenstände (Stundentafel).
-Soweit es schulautonome Lehrplanbestimmungen erfordern, sind Kernanliegen in den Bildungs- und Lehraufgaben oder den didaktischen Grundsätzen oder im Lehrstoff zu umschreiben. Die Lehrpläne der 10. bis einschließlich der vorletzten Schulstufe an zumindest dreijährigen mittleren und höheren Schulen müssen, alle anderen Lehrpläne können, jeweils kumulativ oder alternativ, Kompetenzen, Kompetenzmodelle und Kompetenzmodule enthalten. Die Semester der letzten Schulstufe der semestrierten Oberstufe bilden ein Kompetenzmodul.
+Soweit es schulautonome Lehrplanbestimmungen erfordern, sind Kernanliegen in den Bildungs- und Lehraufgaben oder den didaktischen Grundsätzen oder im Lehrstoff zu umschreiben. Die Lehrpläne der 10. bis einschließlich der vorletzten Schulstufe an zumindest dreijährigen mittleren und höheren Schulen müssen, alle anderen Lehrpläne können, jeweils kumulativ oder alternativ, Kompetenzen, Kompetenzmodelle und Kompetenzmodule enthalten. Schulstufen, hinsichtlich derer die im Winter- und im Sommersemester erbrachten Leistungen am Ende des Unterrichtsjahres als Jahresleistungen zu beurteilen sind und die Semester der letzten Schulstufe der semestrierten Oberstufe bilden ein Kompetenzmodul.
 (3) Die Erlassung schulautonomer Lehrplanbestimmungen obliegt dem Schulgemeinschaftsausschuss (§ 64 des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986). Die schulautonomen Lehrplanbestimmungen sind durch Anschlag an der betreffenden Schule auf die Dauer eines Monats kundzumachen; nach Ablauf des Monats sind sie bei der Schulleitung zu hinterlegen. Auf Verlangen ist Schülern und Erziehungsberechtigten Einsicht zu gewähren. Schulautonome Lehrplanbestimmungen sind dem zuständigen Bundesminister zur Kenntnis zu bringen. Dieser hat die schulautonomen Lehrplanbestimmungen im erforderlichen Ausmaß aufzuheben, wenn sie nicht der Ermächtigung (Abs. 1b) entsprechen oder über die einzelne Schule hinausgehende Interessen der Schüler und Erziehungsberechtigten nicht in ausreichendem Maße berücksichtigt worden sind. Schulautonome Lehrplanbestimmungen, die gegenüber dem verordneten Lehrplan zusätzliche personelle oder ausstattungsmäßige Ressourcen erfordern, bedürfen der Genehmigung des zuständigen Bundesministers. Der zuständige Bundesminister hat in den Lehrplänen gemäß Abs. 1 Lehrplanbestimmungen für die Fälle der Aufhebung von schulautonomen Lehrplanbestimmungen und den Fall der Nichterlassung schulautonomer Lehrplanbestimmungen vorzusehen.
-(4) Welche Unterrichtsgegenstände (Pflichtgegenstände, alternative Pflichtgegenstände, verbindliche Übungen, Freigegenstände, unverbindliche Übungen) jedenfalls in den Lehrplänen vorzusehen sind, wird im II. Hauptstück festgesetzt. Im Lehrplan kann bestimmt werden, dass zwei oder mehrere der im II. Hauptstück angeführten Pflichtgegenstände als alternative oder als zusammengefasste Pflichtgegenstände zu führen sind. Überdies können bei Unterrichtsgegenständen, die eine zusammengesetzte Bezeichnung haben, die Teile gesondert oder in Verbindung mit anderen solchen Teilen geführt werden. Darüber hinaus können in den Lehrplänen auch weitere Unterrichtsgegenstände als Pflichtgegenstände, verbindliche Übungen, Freigegenstände (auch Freigegenstände für besonders begabte und interessierte Schüler mit entsprechenden Anforderungen) und unverbindliche Übungen sowie ein Förderunterricht vorgesehen werden.
+(4) Welche Unterrichtsgegenstände (Pflichtgegenstände, alternative Pflichtgegenstände, verbindliche Übungen, Freigegenstände, unverbindliche Übungen) jedenfalls in den Lehrplänen vorzusehen sind, wird im II. Hauptstück festgesetzt. Im Lehrplan kann bestimmt werden, dass zwei oder mehrere der im II. Hauptstück angeführten Pflichtgegenstände als alternative oder als zusammengefasste Pflichtgegenstände zu führen sind. Überdies können bei Unterrichtsgegenständen, die eine zusammengesetzte Bezeichnung haben, die Teile gesondert oder in Verbindung mit anderen solchen Teilen geführt werden. Darüber hinaus können in den Lehrplänen auch weitere Unterrichtsgegenstände als Pflichtgegenstände, verbindliche Übungen, Freigegenstände (auch Freigegenstände für besonders begabte und interessierte Schüler mit entsprechenden Anforderungen) und unverbindliche Übungen sowie ein Förderunterricht vorgesehen werden. Weiters können auf Grund der Aufgaben der einzelnen höheren land- und forstwirtschaftlichen Lehranstalten sowie der land- und forstwirtschaftlichen Lehranstalten des Bundes (§ 2) durch schulautonome Lehrplanbestimmungen im Rahmen der Ermächtigung (Abs. 1) zusätzlich zu den in § 17 genannten Unterrichtsgegenständen weitere Pflichtgegenstände, alternative Pflichtgegenstände, insbesondere Wahlpflichtgegenstände, und verbindliche Übungen festgelegt sowie Pflichtgegenstände oder Teile davon zusammengefasst werden.
 (5) Bei der Erlassung der Lehrpläne für den Religionsunterricht ist auf das Religionsunterrichtsgesetz, BGBl. Nr. 190/1949, Bedacht zu nehmen.
 
 ## § 6
@@ -85,7 +85,7 @@ Soweit es schulautonome Lehrplanbestimmungen erfordern, sind Kernanliegen in den
 (8) Jeder Schulversuch ist vom Bundesministerium für Bildung, Wissenschaft und Forschung zu betreuen, zu beaufsichtigen und zu evaluieren, wobei die Hochschule für Agrar- und Umweltpädagogik Wien herangezogen werden kann. Zum Zeitpunkt der Beendigung eines Schulversuches hat eine Abschlussevaluierung auch im Hinblick auf eine allfällige Überführung des Schulversuches in das Regelschulwesen zu erfolgen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40237218","since":"2021-09-01","amended_by":"BGBl. I Nr. 170/2021"} -->
+<!-- {"label":"§ 7","id":"NOR40244982","since":"2022-07-01","amended_by":"BGBl. I Nr. 96/2022"} -->
 
 **Begriffsbestimmungen**
 § 7. Im Sinne dieses Bundesgesetzes sind zu verstehen:
@@ -93,9 +93,9 @@ Soweit es schulautonome Lehrplanbestimmungen erfordern, sind Kernanliegen in den
 - 2. unter Privatschulen jene Schulen, die nicht vom Bund errichtet und erhalten werden und gemäß dem Land- und forstwirtschaftlichen Privatschulgesetz, BGBl. Nr. 318/1975, zur Führung einer gesetzlich geregelten Schulartbezeichnung berechtigt sind;
 (Anm.: Z 2a aufgehoben durch BGBl. I Nr. 113/2006)
 - 3. unter Pflichtgegenständen jene Unterrichtsgegenstände, deren Besuch für alle in die betreffende Schule aufgenommenen Schüler verpflichtend ist, sofern sie nicht vom Besuch befreit oder im Falle des Religionsunterrichtes auf Grund der Bestimmungen des Religionsunterrichtsgesetzes vom Besuch abgemeldet worden sind;
-- 4. unter alternativen Pflichtgegenständen jene Unterrichtsgegenstände, deren Besuch zur Wahl gestellt wird, wobei einer von mehreren Unterrichtsgegenständen gewählt werden kann, und der gewählte Unterrichtsgegenstand wie ein Pflichtgegenstand gewertet wird;
+- 4. unter alternativen Pflichtgegenständen jene Unterrichtsgegenstände, deren Besuch zur Wahl gestellt wird und der gewählte Unterrichtsgegenstand oder die gewählten Unterrichtsgegenstände wie Pflichtgegenstände gewertet werden;
 - 4a. unter verbindlichen Übungen jene Unterrichtsveranstaltungen, deren Besuch für alle in die betreffende Schule aufgenommenen Schüler verpflichtend ist, sofern sie nicht vom Besuch befreit sind, und die nicht beurteilt werden;
-- 5. unter Förderunterricht nicht zu beurteilende Unterrichtsveranstaltungen für Schüler, die in Pflichtgegenständen eines zusätzlichen Lernangebotes bedürfen, weil sie die Anforderungen in wesentlichen Bereichen nur mangelhaft erfüllen oder wegen eines Schulwechsels Umstellungsschwierigkeiten haben;
+- 5. unter Förderunterricht nicht zu beurteilende Unterrichtsveranstaltungen für Schüler, für die eine Förderungsbedürftigkeit durch die unterrichtende Lehrperson festgestellt wurde oder die sich für diesen ergänzenden Unterricht anmelden;
 - 6. unter Freigegenständen jene Unterrichtsgegenstände, zu deren Besuch eine Anmeldung für jedes Unterrichtsjahr erforderlich ist, die beurteilt werden und deren Beurteilung – außer wenn an diesem anstelle eines Pflichtgegenstandes teilgenommen wird – keinen Einfluß auf den erfolgreichen Abschluß einer Schulstufe hat;
 - 7. unter unverbindlichen Übungen jene Unterrichtsveranstaltungen, zu deren Besuch eine Anmeldung für jedes Unterrichtsjahr erforderlich ist und die nicht beurteilt werden;
 - 8. unter Errichtung einer Schule ihre Gründung und die Festsetzung ihrer örtlichen Lage;
@@ -201,10 +201,10 @@ Aufnahmsbewerberinnen und Aufnahmsbewerber der Mittelschule haben aus jenen leis
 (3) Hiedurch werden die Vorschriften des Lehrerdienstrechtes, bei Religionslehrern auch jene des Religionsunterrichtsrechtes, nicht berührt. Darüber hinaus können bei Bedarf auf bestimmte Zeit Lehrbeauftragte bestellt werden. Als Lehrbeauftragte kommen Fachleute in Betracht, die nicht als Lehrer bestellt sind. Ein Dienstverhältnis wird durch einen Lehrauftrag nicht begründet, allenfalls bestehende Dienstverhältnisse bleiben durch den Lehrauftrag unberührt.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40197249","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 15","id":"NOR40244983","since":"2022-07-01","amended_by":"BGBl. I Nr. 96/2022"} -->
 
 **Klassenschülerzahl**
-§ 15. Die Klassenschülerzahl an höheren land- und forstwirtschaftlichen Lehranstalten ist vom Schulleiter oder von der Schulleiterin unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, auf den Förderbedarf der Schülerinnen und Schüler, auf die räumlichen Möglichkeiten und auf die mögliche Belastung der Lehrpersonen sowie nach Maßgabe der der Schule gemäß § 8a Abs. 3 zugeteilten Lehrpersonalressourcen festzulegen. § 8a Abs. 2 ist anzuwenden.
+§ 15. Die Klassenschülerzahl an höheren land- und forstwirtschaftlichen Lehranstalten ist vom Schulleiter oder von der Schulleiterin unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, auf den Förderbedarf der Schülerinnen und Schüler, auf die räumlichen Möglichkeiten und auf die mögliche Belastung der Lehrpersonen sowie nach Maßgabe der der Schule gemäß § 8a Abs. 3 zugeteilten Lehrpersonalressourcen festzulegen. § 8a Abs. 2 ist anzuwenden. Für die Wahlpflichtgegenstände können ab der 10. Schulstufe Schülergruppen gebildet werden, die auch klassen-, schulstufen- oder schulstandortübergreifend geführt werden können.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40228138","since":"2021-09-01","amended_by":"BGBl. I Nr. 133/2020"} -->
@@ -215,13 +215,14 @@ Aufnahmsbewerberinnen und Aufnahmsbewerber der Mittelschule haben aus jenen leis
 (3) Der Pflichtgegenstand Ethik ist möglichst zeitgleich mit dem Religionsunterricht jener gesetzlich anerkannten Kirche (Religionsgesellschaft) durchzuführen, der die höchste Zahl an Schülerinnen und Schülern der Schule angehört. Wenn Kirchen (Religionsgesellschaften) den Religionsunterricht in kooperativer Form abhalten, so ist für die Ermittlung der Zahl der Schülerinnen und Schüler die Summe aller Angehörigen der an der Kooperation teilnehmenden Kirchen (Religionsgesellschaften) zu bilden. Sind weniger als zehn Schülerinnen oder Schüler einer Klasse zur Teilnahme am Ethikunterricht verpflichtet, so sind sie zunächst mit Schülerinnen oder Schülern anderer Klassen der gleichen Schulstufe, dann anderer Klassen der Schule und schließlich anderer Schulen zusammenzuziehen, bis die Zahl mindestens zehn beträgt.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40228139","since":"2021-09-01","amended_by":"BGBl. I Nr. 133/2020"} -->
+<!-- {"label":"§ 17","id":"NOR40244984","since":"2022-07-01","amended_by":"BGBl. I Nr. 96/2022"} -->
 
 **§ 17. Lehrpläne**
 (1) In den Lehrplänen der höheren land- und forstwirtschaftlichen Lehranstalten sind als Pflichtgegenstände vorzusehen:
 - a) Religion, Deutsch, Lebende Fremdsprache(n), Geschichte, Geographie, Politische Bildung, Bewegung und Sport;
 - b) die im Hinblick auf die künftige Berufstätigkeit erforderlichen mathematischen, naturwissenschaftlichen, fachtheoretischen, praktischen, wirtschaftlichen, berufskundlichen, lebenskundlichen und musischen Unterrichtsgegenstände;
 - c) Ab der 9. Schulstufe ist für jene Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen, der Pflichtgegenstand Ethik im Ausmaß von zwei Wochenstunden vorzusehen.
+Weiters können Wahlpflichtgegenstände als alternative Pflichtgegenstände in einem solchen Stundenausmaß vorgesehen werden, dass unter Einbeziehung der sonstigen Pflichtgegenstände das Gesamtstundenausmaß der Pflichtgegenstände für alle Schülerinnen und Schüler gleich ist. Die Wahlpflichtgegenstände dienen der Ergänzung, Erweiterung oder Vertiefung der im ersten Satz angeführten Pflichtgegenstände und der spezifischen Bildungsinhalte der jeweiligen Schulart, Schulform oder Fachrichtung.
 (2) Zur Ergänzung des praktischen Unterrichtes kann in den Lehrplänen zwischen den einzelnen Schulstufen eine Pflichtpraxis bis zum Ausmaß von viereinhalb Monaten vorgesehen werden.
 (3) Für körperbehinderte und sinnesbehinderte Schülerinnen und Schüler hat die zuständige Schulbehörde unter Bedachtnahme auf die Behinderung und die Förderungsmöglichkeiten sowie die grundsätzliche Erfüllung der Aufgabe der betreffenden Art und Fachrichtung der höheren land- und forstwirtschaftlichen Lehranstalt Abweichungen vom Lehrplan festzulegen, sofern nicht mit der Befreiung von Pflichtgegenständen gemäß § 11 Abs. 6 SchUG das Auslangen gefunden wird.
 
@@ -342,7 +343,7 @@ Tätigkeiten gemäß Z 1 bis 5 dürfen nur dann durchgeführt werden, wenn dadur
 § 34. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40240138","since":"2021-12-31","amended_by":"BGBl. I Nr. 232/2021"} -->
+<!-- {"label":"§ 35","id":"NOR40244985","since":"2022-07-01","amended_by":"BGBl. I Nr. 96/2022"} -->
 
 **Inkrafttreten**
 § 35. (1) Die folgenden Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 647/1994 treten in Kraft:
@@ -414,6 +415,7 @@ Verordnungen auf Grund der in Z 2, 3 und 4 genannten Bestimmungen können bereit
 (18) § 31c Abs. 5 und § 31d samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 19/2021 treten mit 1. Jänner 2021 in Kraft.
 (19) § 5 Abs. 2, § 7 Z 9 und Z 10, § 21 samt Überschrift, § 40 und § 42 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 170/2021 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (20) § 8a Abs. 5 und § 31b in der Fassung des Bundesgesetzes BGBl. I Nr. 232/2021 treten mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(21) § 5 Abs. 2 und Abs. 4 letzter Satz, § 7 Z 4 und Z 5, § 15, der Schlussteil des § 17 Abs. 1 und § 42 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2022 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40225198","since":"2020-07-25","amended_by":"BGBl. I Nr. 80/2020"} -->
@@ -447,10 +449,10 @@ Verordnungen auf Grund der in Z 2, 3 und 4 genannten Bestimmungen können bereit
 § 41. Für Aufnahmsbewerberinnen und Aufnahmsbewerber an land- und forstwirtschaftlichen Lehranstalten, die die Hauptschule bis Ablauf des Schuljahres 2018/19 oder die Neue Mittelschule bis Ablauf des Schuljahres 2019/20 oder die Pflichtschulabschluss-Prüfung nach dem Pflichtschulabschluss-Prüfungs-Gesetz, BGBl. I Nr. 72/2012, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017 oder einer früheren Fassung, bis Ablauf des Schuljahres 2022/23 abgeschlossen haben, gilt der § 12 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 101/2018.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40235378","since":"2021-08-25","amended_by":"BGBl. I Nr. 170/2021"} -->
+<!-- {"label":"§ 42","id":"NOR40244986","since":"2022-07-01"} -->
 
-**Festlegung von Fristen und schuljahresübergreifenden Regelungen für die Schuljahre 2019/20 bis 2021/22 aufgrund von Maßnahmen zur Bekämpfung von COVID-19**
-§ 42. In Ausnahme zu den Bestimmungen dieses Bundesgesetzes kann der Bundesminister für Bildung, Wissenschaft und Forschung für die Schuljahre 2019/20 bis 2021/22 mit Verordnung
+**Festlegung von Fristen und schuljahresübergreifenden Regelungen für die Schuljahre 2019/20 bis 2022/23 aufgrund von Maßnahmen zur Bekämpfung von COVID-19**
+§ 42. In Ausnahme zu den Bestimmungen dieses Bundesgesetzes kann der Bundesminister für Bildung, Wissenschaft und Forschung für die Schuljahre 2019/20 bis 2022/23 mit Verordnung
 - 1. bestehende Stichtage abweichend festsetzen und gesetzliche Fristen verkürzen, verlängern oder verlegen und
 - 2. die Schulleitung ermächtigen, in Abstimmung mit den die einzelnen Unterrichtsgegenstände unterrichtenden Lehrerinnen und Lehrern von der Aufteilung der Bildungs- und Lehraufgaben und des Lehrstoffes, auf die einzelnen Schulstufen in den Lehrplänen abzuweichen,
 - 3. den Einsatz von elektronischer Kommunikation für Unterricht und Leistungsfeststellung und beurteilung regeln und
