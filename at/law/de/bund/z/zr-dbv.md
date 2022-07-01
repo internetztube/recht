@@ -137,6 +137,13 @@ durch die Ermöglichung von Einzelabfragen öffentlich zugänglich zu machen.
 (2) Kommunikationsdienstebetreiber sind verpflichtet, in den Rufnummernbereichen gemäß §§ 80 und 86 KEM-V 2009 für jene Rufnummern, für die sie als Kommunikationsdienstebetreiber erfasst sind, Name und Anschrift des Dienstleisters tagesaktuell zu halten.
 (3) Im Zusammenhang mit der Rufnummernzuteilung gemäß § 65 Abs. 3 TKG 2003 und im Rahmen von Aufsichtsverfahren gemäß § 91 Abs. 1 TKG 2003 kann die RTR-GmbH von Datenbanknutzern verlangen, den Status für die im Verfahren relevanten Rufnummern einzutragen.
 
+## § 13
+<!-- {"label":"§ 13","id":"NOR40227989","since":"2022-07-01"} -->
+
+**Routingverpflichtung**
+§ 13. (1) Kommunikationsnetzbetreiber sind verpflichtet, Kommunikationsverbindungen direkt oder indirekt zum in der zentralen Datenbank eingetragenen Kommunikationsnetzbetreiber oder Routingziel aufzubauen, sofern die Einrichtung des Routings gemäß den Zusammenschaltungsverträgen oder -bescheiden erfolgt ist.
+(2) Ausgenommen davon sind vom in der zentralen Datenbank eingetragenen Kommunikationsnetzbetreiber ausgehende bilaterale Vereinbarungen.
+
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40227990","since":"2020-12-01"} -->
 
