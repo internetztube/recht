@@ -740,7 +740,7 @@ und er dies der Behörde (§ 39) unter Bezugnahme auf dieses Bundesgesetz schrif
 § 64. Wer sich unter Berufung auf eine gemäß § 63c Abs. 1 erschlichene Staatsbürgerschaft, Bestätigung oder Urkunde soziale Leistungen, insbesondere Leistungen einer Kranken-, Unfall- oder Pensionsversicherung oder Leistungen aus dem Titel der Sozialhilfe, in Anspruch genommen hat, ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Wer soziale Leistungen in Anspruch genommen hat, deren Wert 3 000 Euro übersteigt, ist vom Gericht mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 
 ## § 64a
-<!-- {"label":"§ 64a","id":"NOR40243733","since":"2022-04-14","amended_by":"BGBl. I Nr. 49/2022"} -->
+<!-- {"label":"§ 64a","id":"NOR40244838","since":"2022-07-01","amended_by":"BGBl. I Nr. 83/2022"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 64a. (1) § 37 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
@@ -783,6 +783,7 @@ Die Anzeige ist binnen neun Monaten ab Inkrafttreten dieser Bestimmung schriftli
 (34) § 39a Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 206/2021 tritt mit dem im Beschluss der Europäischen Kommission gemäß Art. 66 Abs. 2 der Verordnung (EU) 2018/1861 über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS) im Bereich der Grenzkontrollen, zur Änderung des Übereinkommens zur Durchführung des Übereinkommens von Schengen und zur Änderung und Aufhebung der Verordnung (EG) Nr. 1987/2006, ABI. Nr. L 312 vom 07.12.2018 S. 14, in der Fassung der Verordnung (EU) 2019/817, ABl. Nr. L 135 vom 22.05.2019 S. 27 festgelegten Tag in Kraft.
 (35) Die §§ 46 Abs. 1, 58c und 66 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2022 treten mit dem Monatsersten nach Kundmachung des Bundesgesetzes BGBl. I Nr. 48/2022 in Kraft. § 58c Abs. 5 ist auf Sachverhalte anzuwenden, in denen die Staatsbürgerschaft ab Inkrafttreten dieses Bundesgesetzes verloren wurde.
 (36) § 14 Abs. 1 Z 5 tritt mit dem Monatsersten nach Kundmachung des Bundesgesetzes BGBl. I Nr. 49/2022 in Kraft.
+(37) § 22 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt mit 1. Juli 2022 in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft. Mit dem Außerkrafttreten des § 22 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt § 22 Abs. 1 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 24/2020 wieder in Kraft.
 (_________________
 Anm. 1: gemäß BGBl. II Nr. 340/2023: 5.12.2023)
 
