@@ -20,10 +20,10 @@ language_status: "official"
 (2) Der Personal- und Sachaufwand im Sinne des Abs. 1 schließt auch jenen ein, der sich aus der Geschäftsführungstätigkeit der Schienen-Control GmbH für die Schienen-Control Kommission gemäß § 81 Abs. 3 Eisenbahngesetz 1957 ergibt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40058380","since":"2005-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40249692","since":"2022-07-01","amended_by":"BGBl. II Nr. 501/2022"} -->
 
 **Höhe und Berechnung der Kostenbeiträge**
-§ 2. (1) Die Summe der Kostenbeiträge darf den im jeweiligen Kalenderjahr für die Erfüllung der im § 1 genannten Aufgaben tatsächlich entstandenen Finanzierungsaufwand und insgesamt 5‰ der Summe der für den Zugang zur Schieneninfrastruktur der Haupt- und Nebenbahnen, die mit anderen Haupt- oder Nebenbahnen vernetzt sind, in Österreich für dieses Kalenderjahr zu entrichtenden Benützungsentgelte nicht übersteigen.
+§ 2. (1) Die Summe der Kostenbeiträge darf den im jeweiligen Kalenderjahr für die Erfüllung der im § 1 genannten Aufgaben tatsächlich entstandenen Finanzierungsaufwand und insgesamt 7,5‰ der Summe der für den Zugang zur Schieneninfrastruktur der Haupt- und Nebenbahnen, die mit anderen Haupt- oder Nebenbahnen vernetzt sind, in Österreich für dieses Kalenderjahr zu entrichtenden Benützungsentgelte nicht übersteigen.
 (2) Der jeweilige Anteil an der Gesamthöhe der Kostenbeiträge bemisst sich nach dem Verhältnis der von den Zugangsberechtigten für ein Kalenderjahr zu entrichtenden Benützungsentgelte an der Summe der von Zugangsberechtigten insgesamt für dieses Kalenderjahr zu entrichtenden Benützungsentgelte.
 
 ## § 3
