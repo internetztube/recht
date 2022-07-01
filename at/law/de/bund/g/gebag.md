@@ -303,28 +303,18 @@ Anm. 3: ab 1.1.2024: 13,20 Euro
 Anm. 4: ab 1.1.2024: 2,30 Euro)
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40095137","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 32","id":"NOR40238967","since":"2022-07-01","amended_by":"BGBl. I Nr. 202/2021"} -->
 
 **Entschädigung für Zeitversäumnis**
-§ 32. (1) Der Sachverständige hat für die Zeit, die er wegen seiner Tätigkeit im gerichtlichen Verfahren außerhalb seiner Wohnung oder seiner gewöhnlichen Arbeitsstätte bis zur möglichen Wiederaufnahme der Arbeit besonders aufwenden muß, Anspruch auf eine Entschädigung für Zeitversäumnis im Ausmaß von 19,40 Euro (Anm. 1), handelt es sich aber um eine Tätigkeit nach § 34 Abs. 3 Z 1, von 13 Euro (Anm. 2) für jede, wenn auch nur begonnene Stunde.
+§ 32. (1) Der Sachverständige hat für die Zeit, die er wegen seiner Tätigkeit im gerichtlichen Verfahren außerhalb seiner Wohnung oder seiner gewöhnlichen Arbeitsstätte bis zur möglichen Wiederaufnahme der Arbeit besonders aufwenden muß, Anspruch auf eine Entschädigung für Zeitversäumnis im Ausmaß von 19,40 Euro (Anm. 1) für jede, wenn auch nur begonnene Stunde.
 (2) Der Anspruch auf Entschädigung für Zeitversäumnis besteht so weit nicht,
 - 1. als der Sachverständige Anspruch auf eine Gebühr für Mühewaltung hat,
 - 2. als für die Nachtzeit (22 Uhr bis 6 Uhr),
   - a) dem Sachverständigen bei Benützung eines Massenbeförderungsmittels ein Anspruch auf Vergütung des Fahrpreises für einen Schlafwagen oder eine Kabine zusteht, oder
   - b) er bei Benützung des eigenen Kraftfahrzeugs die Gebühr für die Nächtigung in Anspruch nimmt.
+(3) Nimmt ein Sachverständiger in zumindest annähernd zeitlichem und räumlichem Zusammenhang an einem Tag an mehreren Verhandlungen oder Ermittlungen teil, so ist bei der Bestimmung der Entschädigung für Zeitversäumnis die insgesamt versäumte Zeit auf die mehreren Fälle zu gleichen Teilen aufzuteilen.
 (_______________
-Anm. 1: gemäß BGBl. II Nr. 134/2007 ab 1.7.2007: 22,70 €
-Anm. 2: ab 1.7.2007: 15,20 €)
-
-## § 33
-<!-- {"label":"§ 33","id":"NOR40095138","since":"2008-01-01"} -->
-
-**Erhöhung der Entschädigung für Zeitversäumnis. Aufteilung**
-§ 33. (1) Liegt der Ort, der für die Bestimmung der Reisekosten maßgebend ist (§§ 6 und 27 Abs. 1), mehr als 30 km vom Ort der Tätigkeit des Sachverständigen im gerichtlichen Verfahren entfernt, so erhöht sich die Entschädigung für Zeitversäumnis auf 24,10 Euro (Anm. 1), handelt es sich aber um eine Tätigkeit nach § 34 Abs. 3 Z 1, auf 16,20 Euro (Anm. 2).
-(2) Nimmt ein Sachverständiger in zumindest annähernd zeitlichem und räumlichem Zusammenhang an einem Tag an mehreren Verhandlungen oder Ermittlungen teil, so ist bei der Bestimmung der Entschädigung für Zeitversäumnis die insgesamt versäumte Zeit auf die mehreren Fälle zu gleichen Teilen aufzuteilen.
-(___________________
-Anm. 1: gemäß BGBl. II Nr. 134/2007 ab 1.7.2007: 28,20 €
-Anm. 2: ab 1.7.2007: 19 €)
+Anm. 1: gemäß BGBl. II Nr. 430/2023 ab 1.1.2024: 32,90 Euro)
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40095139","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
@@ -377,20 +367,20 @@ ab 1.1.2024: 57,60 Euro)
 (2) Verzichtet der Sachverständige auf die Zahlung der Gebühr aus den Amtsgeldern, so steht ihm in zivilgerichtlichen Verfahren eine höhere als die vorgesehene Gebühr dann zu, wenn die Parteien einvernehmlich der Bestimmung der Gebühr in dieser Höhe zustimmen oder wenn die Parteien durch einen Rechtsanwalt oder Notar vertreten sind und innerhalb der gemäß § 39 Abs. 1 letzter Satz festgesetzten Frist gegen die vom Sachverständigen verzeichnete Gebühr keine Einwendungen erheben.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40095141","since":"2008-01-01","amended_by":"BGBl. I Nr. 111/2007"} -->
+<!-- {"label":"§ 38","id":"NOR40238968","since":"2022-07-01","amended_by":"BGBl. I Nr. 202/2021"} -->
 
 **Geltendmachung der Gebühr**
-§ 38. (1) Der Sachverständige hat den Anspruch auf seine Gebühr binnen 14 Tagen nach Abschluß seiner Tätigkeit bei sonstigem Verlust schriftlich oder mündlich, unter Aufgliederung der einzelnen Gebührenbestandteile, bei dem Gericht, vor dem die Beweisaufnahme stattgefunden hat oder stattfinden sollte, geltend zu machen. Er hat hierbei so viele weitere Ausfertigungen eines schriftlichen Antrags vorzulegen, daß jeder der im § 40 Abs. 1 Z 1 bis 3 genannten Personen eine Ausfertigung zugestellt werden kann. Hierauf ist der Sachverständige in der Ladung aufmerksam zu machen. Schriftliche Anträge bedürfen nicht der Unterschrift eines Rechtsanwalts.
+§ 38. (1) Der Sachverständige hat den Anspruch auf seine Gebühr binnen vier Wochen nach Abschluß seiner Tätigkeit bei sonstigem Verlust schriftlich oder mündlich, unter Aufgliederung der einzelnen Gebührenbestandteile, bei dem Gericht, vor dem die Beweisaufnahme stattgefunden hat oder stattfinden sollte, geltend zu machen. Er hat hierbei so viele weitere Ausfertigungen eines schriftlichen Antrags vorzulegen, daß jeder der im § 40 Abs. 1 Z 1 bis 3 genannten Personen eine Ausfertigung zugestellt werden kann. Hierauf ist der Sachverständige in der Ladung aufmerksam zu machen. Schriftliche Anträge bedürfen nicht der Unterschrift eines Rechtsanwalts.
 (2) Der Sachverständige hat die Umstände, die für die Gebührenbestimmung bedeutsam sind, zu bescheinigen.
 (3) Auf seine Ansprüche und die allfällige Notwendigkeit der Bescheinigung ist der Sachverständige in der Ladung aufmerksam zu machen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40124522","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 39","id":"NOR40238969","since":"2022-07-01","amended_by":"BGBl. I Nr. 202/2021"} -->
 
 **Bestimmung der Gebühr**
 § 39. (1) Die Gebühr ist von dem Gericht (dem Vorsitzenden) zu bestimmen, vor dem die Beweisaufnahme stattgefunden hat oder stattfinden sollte. Das Gericht (der Vorsitzende) hat auch über die Gewährung eines Vorschusses zu entscheiden. Vor der Gebührenbestimmung kann das Gericht (der Vorsitzende) den Sachverständigen auffordern, sich über Umstände, die für die Gebührenbestimmung bedeutsam sind, zu äußern und, unter Setzung einer bestimmten Frist, noch fehlende Bestätigungen über seine Kosten vorzulegen.
 (1a) Den Parteien (§ 40 Abs. 1) ist Gelegenheit zur Äußerung zum Gebührenantrag zu geben. Wird die Äußerungsmöglichkeit schriftlich eingeräumt, so ist eine angemessene Frist von mindestens sieben, im Regelfall jedoch 14 Tagen festzusetzen.
-(2) Die Gebührenbeträge sind auf volle Euro abzurunden.
+(2) Die Gebührenbeträge sind kaufmännisch auf volle Euro zu runden.
 (3) Werden gegen die antragsgemäße Bestimmung der Gebühr keine Einwendungen erhoben oder verzichten die nach Abs. 1a zu verständigenden Parteien auf Einwendungen, so kann das Gericht, wenn es keine Bedenken gegen die Höhe der Gebühren hegt,
 - 1. ohne Beschlussfassung die Auszahlung der verzeichneten Gebühren anordnen; oder
 - 2. bei Beschlussfassung in antragsgemäßer Höhe zur Begründung des Beschlusses auf den diesen Parteien zugestellten Gebührenantrag verweisen.
@@ -887,36 +877,39 @@ ab 1.1.2024: 32,90 Euro)
 (4) Auf Antrag kann die Staatsanwaltschaft einen angemessenen Vorschuss auszahlen.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40214136","since":"2019-07-01","amended_by":"BGBl. I Nr. 44/2019"} -->
+<!-- {"label":"§ 53","id":"NOR40238970","since":"2022-07-01","amended_by":"BGBl. I Nr. 202/2021"} -->
 
 **IV. ABSCHNITT**
 **Dolmetscher**
 **Umfang. Geltendmachung und Bestimmung der Gebühr**
-§ 53. (1) Für den Umfang, die Geltendmachung und die Bestimmung der Gebühr der Dolmetscherinnen und Dolmetscher gelten die §§ 24 bis 34, 36, 37 Abs. 2, 38 bis 42 und 52 mit folgenden Besonderheiten sinngemäß:
-- 1. für die Zwecke des § 34 Abs. 3 Z 1 bis 3 sind für schriftliche Übersetzungen je nach konkret erforderlichem Ausbildungsgrad Gebührenrahmen von 1,40 bis 1,60 Euro (Z 1), von 1,50 bis 1,70 Euro (Z 2) und von 1,60 bis 1,80 Euro je Zeile anzuwenden, wobei als Zeile 55 Anschläge (einschließlich Leerzeichen) der Übersetzung gelten;
-- 2. § 38 Abs. 1 ist mit der Maßgabe anzuwenden, dass die Gebühr für die Tätigkeit an einem Verhandlungs- oder Vernehmungstag jeweils an dessen Ende geltend gemacht werden kann;
-- 3. § 31 Abs. 1a ist mit der Maßgabe anzuwenden, dass sich die danach vorgesehenen Gebührenbeträge im Fall der Übermittlung einer vom Dolmetscher auftragsgemäß angefertigten beglaubigten Übersetzung im Weg des elektronischen Rechtsverkehrs um jeweils 3 Euro erhöhen.
+§ 53. (1) Für den Umfang, die Geltendmachung und die Bestimmung der Gebühr der Dolmetscherinnen und Dolmetscher gelten die §§ 24 bis 30, 31 Abs. 1 Z 6, Abs. 1a und Abs. 2, 32, 34, 36, 37 Abs. 2, 38 bis 42 und 52 mit folgenden Besonderheiten sinngemäß:
+- 1. soweit nicht anderes nachgewiesen wird (§ 34 Abs. 1), sind anstelle der in § 34 Abs. 3 Z 1 bis 3 für die dortigen Zwecke vorgesehenen Gebührenrahmen die Einkünfte, die Dolmetscherinnen und Dolmetscher im außergerichtlichen Erwerbsleben für ihre Tätigkeit üblicherweise beziehen, nach richterlichem Ermessen
+  - a) bei schriftlicher Übersetzung innerhalb eines Gebührenrahmens von 1,50 Euro bis 2,10 Euro je Zeile, wobei als Zeile 55 Anschläge (einschließlich Leerzeichen) der Übersetzung gelten, und
+  - b) bei der Zuziehung zu einer Vernehmung oder gerichtlichen Verhandlung für jede, wenn auch nur begonnene Stunde innerhalb eines Gebührenrahmens von 50 Euro bis 150 Euro
+zu bestimmen, dies nach der aufgewendeten Zeit und Mühe und unter Bedachtnahme auf die Schwierigkeit der beauftragten Tätigkeit und der konkret erforderlichen Qualifikation;
+- 2. § 38 Abs. 1 ist mit der Maßgabe anzuwenden, dass die Gebühr für die Tätigkeit an einem Verhandlungs- oder Vernehmungstag jeweils an dessen Ende geltend gemacht werden kann; über den Gebührenanspruch ist möglichst zeitnah zu entscheiden;
+- 3. § 31 Abs. 1a ist mit der Maßgabe anzuwenden, dass sich die danach vorgesehenen Gebührenbeträge im Fall der Übermittlung einer vom Dolmetscher auftragsgemäß angefertigten beglaubigten Übersetzung im Weg des elektronischen Rechtsverkehrs um jeweils 3 Euro (Anm. 1) erhöhen.
 (2) Unter dem Dolmetscher im Sinn dieses Bundesgesetzes ist auch der Übersetzer zu verstehen.
+(_______________
+Anm. 1: gemäß BGBl. II Nr. 430/2023 ab 1.1.2024: 3,30 Euro)
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40162297","since":"2014-07-01","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 54","id":"NOR40238971","since":"2022-07-01","amended_by":"BGBl. I Nr. 202/2021"} -->
 
 **Gebühr für Mühewaltung**
 § 54. (1) Die Gebühr der Dolmetscherinnen und Dolmetscher beträgt
-- 1. bei schriftlicher Übersetzung
-  - a) für je 1 000 Schriftzeichen (ohne Leerzeichen) 15,20 Euro;
-  - b) wenn das zu übersetzende Schriftstück schwer lesbar ist, um 3 Euro mehr als die Grundgebühr;
-  - c) wenn die Übersetzung wegen besonderer sprachlicher oder fachlicher Schwierigkeiten einen erhöhten Zeitaufwand erfordert oder wenn die Übersetzung auf Anordnung des Gerichts in der Zeit von 20 Uhr bis 6 Uhr oder an einem Samstag, Sonntag oder gesetzlichen Feiertag zu erfolgen hat, jeweils das Eineinhalbfache der Grundgebühr;
-- 2. für eine gesetzmäßige Beurkundung der genauen Übereinstimmung einer schriftlichen Übersetzung mit der Urschrift 3,20 Euro;
-- 3. für die Zuziehung zu einer Vernehmung oder gerichtlichen Verhandlung für die erste, wenn auch nur begonnene halbe Stunde 24,50 Euro;
-für jede weitere, wenn auch nur begonnene halbe Stunde 12,40 Euro;
-handelt es sich um eine besonders schwierige Dolmetschtätigkeit, so erhöhen sich diese Beträge auf 30,70 Euro
-bzw. 15,40 Euro;
-fällt die Zuziehung in die Zeit von 20 Uhr bis 6 Uhr oder auf einen Samstag, Sonntag oder gesetzlichen Feiertag, so beträgt die Gebühr insoweit das Eineinhalbfache dieser Beträge;
-- 4. für jede während einer Vernehmung oder gerichtlichen Verhandlung übersetzte Seite eines Schriftstücks neben der Gebühr nach Z 3 die Hälfte der Gebühr für die Übersetzung eines Schriftstücks; wurde das zu übersetzende Schriftstück im Rahmen derselben Vernehmung oder gerichtlichen Verhandlung angefertigt, so gebühren für die Übersetzung des gesamten Schriftstücks höchstens 20 Euro;
-- 5. für die Überprüfung einer Übersetzung die für die Übersetzung festgesetzte Gebühr erhöht um 5 Euro.
-(2) Ist zur Vorbereitung für die Zuziehung zu einer Vernehmung oder gerichtlichen Verhandlung das Studium von Akten auf Anordnung des Gerichts oder der Staatsanwaltschaft erforderlich, so haben die Dolmetscherinnen und Dolmetscher Anspruch auf die Gebühr nach § 36.
-(3) Zur Ermittlung der Gebühr ist die Anzahl der Schriftzeichen der Übersetzung (ohne Leerzeichen) durch 1 000 zu dividieren und das Ergebnis mit der Gebühr nach Abs. 1 zu multiplizieren. Bei Übersetzungen von Dokumenten steht die Gebühr nach Abs. 1 ungeachtet der darin enthaltenen Schriftzeichen auch für jede Seite zu, die einer Seite des zu übersetzenden Dokuments entspricht und zur Wahrung der Übersichtlichkeit auf einer eigenen Seite übersetzt wurde.
+  - 1. a) bei schriftlicher Übersetzung 1,50 Euro je Zeile,
+wobei als Zeile 55 Anschläge (einschließlich Leerzeichen) der Übersetzung gelten; für eine oder mehrere Übersetzungen aufgrund desselben Auftrags besteht dabei Anspruch auf eine Gebühr im Gesamtbetrag von zumindest 20 Euro;
+  - b) für eine gesetzmäßige Beurkundung der genauen Übereinstimmung einer schriftlichen Übersetzung mit der Urschrift 4 Euro;
+- 2. für die Zuziehung zu einer Vernehmung oder gerichtlichen Verhandlung
+  - a) für die erste, wenn auch nur begonnene halbe Stunde 40 Euro,
+  - b) für die zweite, wenn auch nur begonnene halbe Stunde 30 Euro,
+  - c) für jede weitere, wenn auch nur begonnene halbe Stunde 25 Euro;
+übersetzt eine Dolmetscherin oder ein Dolmetscher während einer Vernehmung oder gerichtlichen Verhandlung ein Schriftstück, das im Rahmen derselben Vernehmung oder gerichtlichen Verhandlung angefertigt wurde (Rückübersetzung), so gebührt ihr oder ihm dafür ein zusätzlicher Betrag von 12 Euro.
+(2) Wird eine allgemein beeidete und gerichtlich zertifizierte Dolmetscherin oder ein allgemein beeideter und gerichtlich zertifizierter Dolmetscher in einem gerichtlichen Verfahren oder einem Ermittlungsverfahren der Staatsanwaltschaft (§ 103 Abs. 2 StPO) zu einer Vernehmung oder gerichtlichen Verhandlung zugezogen, so gebührt ihr oder ihm ab der zweiten, wenn auch nur begonnenen halben Stunde ein Zuschlag von 25 vH zu den in Abs. 1 Z 2 lit. b und c angeführten Gebühren; davon ausgenommen ist die zusätzliche Gebühr für Rückübersetzung nach Abs. 1 Z 2 letzter Halbsatz.
+(3) Hat eine Tätigkeit nach Abs. 1 oder 2 über Anordnung in der Zeit von 20 Uhr bis 6 Uhr oder an einem Samstag, Sonntag oder gesetzlichen Feiertag zu erfolgen, so erhöhen sich die in Abs. 1 und Abs. 2 angeführten Gebühren um 30 vH, dies ausgenommen die zusätzliche Gebühr für Rückübersetzung nach Abs. 1 Z 2 letzter Halbsatz.
+(4) Wird eine Dolmetscherin oder ein Dolmetscher außerhalb einer Vernehmung oder gerichtlichen Verhandlung mit der Überprüfung von Schriftstücken, von Aufzeichnungen der Überwachung von Nachrichten oder von vergleichbaren Unterlagen beauftragt, ohne dass insoweit eine schriftliche Übersetzung anzufertigen ist, so beträgt die Gebühr 25 Euro für jede, wenn auch nur begonnene halbe Stunde.
+(5) Ist zur Vorbereitung für die Zuziehung zu einer Vernehmung oder gerichtlichen Verhandlung das Studium von Akten auf Anordnung des Gerichts oder der Staatsanwaltschaft erforderlich, so haben die Dolmetscherinnen und Dolmetscher Anspruch auf die Gebühr nach § 36.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR12037761","since":"1995-01-01","amended_by":"BGBl. Nr. 623/1994"} -->
