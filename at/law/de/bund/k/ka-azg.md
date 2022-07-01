@@ -13,7 +13,7 @@ language_status: "official"
 # Krankenanstalten-Arbeitszeitgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40165326","since":"2015-01-01","amended_by":"BGBl. I Nr. 76/2014"} -->
+<!-- {"label":"§ 1","id":"NOR40242657","since":"2022-07-01","amended_by":"BGBl. I Nr. 15/2022"} -->
 
 **ABSCHNITT 1**
 **Geltungsbereich**
@@ -37,7 +37,7 @@ als Angehörige von Gesundheitsberufen tätig sind oder deren Tätigkeit sonst z
 - 3. Angehörige der gehobenen medizinisch-technischen Dienste gemäß MTD-Gesetz, BGBl. Nr. 460/1992,
 - 4. Angehörige des medizinisch-technischen Fachdienstes gemäß dem Bundesgesetz über die Regelung des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste (MTF-SHD-G), BGBl. Nr. 102/1961,
 - 5. Angehörige der Sanitätshilfsdienste gemäß MTF-SHD-G, BGBl. Nr. 102/1961,
-- 5a. Angehörige der medizinischen Assistenzberufe gemäß Medizinische Assistenzberufe-Gesetz (MABG), BGBl. I Nr. 89/2012,
+- 5a. Angehörige der medizinischen Assistenzberufe und der Operationstechnischen Assistenz sowie Trainingstherapeuten/Trainingstherapeutinnen gemäß Medizinische Assistenzberufe-Gesetz (MABG), BGBl. I Nr. 89/2012,
 - 6. Hebammen gemäß Hebammengesetz, BGBl. Nr. 310/1994,
 - 7. Angehörige des kardiotechnischen Dienstes sowie Kardiotechniker/innen in Ausbildung gemäß Kardiotechnikergesetz, BGBl. I Nr. 96/1998,
 - 8. Gesundheitspsychologen/Gesundheitspsychologinnen und klinische Psychologen/Psychologinnen sowie Psychologen/Psychologinnen im Rahmen des Erwerbs praktischer fachlicher Kompetenz gemäß Psychologengesetz, BGBl. Nr. 360/1990,
