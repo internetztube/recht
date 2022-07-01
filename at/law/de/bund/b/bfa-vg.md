@@ -418,7 +418,7 @@ Abweichend von Z 3 sind Informationen betreffend ohne Befristung erworbene Recht
 (6) Protokolldaten über tatsächlich durchgeführte Verarbeitungsvorgänge, wie insbesondere Änderungen, Abfragen und Übermittlungen, sind drei Jahre lang aufzubewahren.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40214914","since":"2020-01-01","amended_by":"BGBl. I Nr. 53/2019"} -->
+<!-- {"label":"§ 29","id":"NOR40244840","since":"2022-07-01","amended_by":"BGBl. I Nr. 83/2022"} -->
 
 **Übermittlung personenbezogener Daten**
 § 29. (1) Die gemäß §§ 27 Abs. 1 sowie 28 verarbeiteten personenbezogenen Daten dürfen folgenden Empfängern übermittelt werden, soweit diese sie zur Erfüllung der ihnen übertragenen Aufgaben benötigen:
@@ -453,6 +453,7 @@ Im Übrigen sind Übermittlungen nur zulässig, wenn dafür eine ausdrückliche 
 - 5. dem Österreichischen Integrationsfonds, und
 - 6. den für die Gewährung von Sozial- oder sonstigen Transferleistungen zuständigen Stellen.
 (3) Die gemäß § 27 Abs. 1 Z 1 bis 9, 11 und 21 verarbeiteten personenbezogenen Daten dürfen den Meldebehörden übermittelt werden, soweit diese sie zur Erfüllung der ihnen übertragenen Aufgaben benötigen.
+(4) Zur Erfüllung der sich aus Art. 11, 15 Abs. 2 und 3, 26 Abs. 1 bis 3 und 27 Abs. 1 der Richtlinie 2001/55/EG über Mindestnormen für die Gewährung vorübergehenden Schutzes im Falle eines Massenzustroms von Vertriebenen und Maßnahmen zur Förderung einer ausgewogenen Verteilung der Belastungen, die mit der Aufnahme dieser Personen und den Folgen dieser Aufnahme verbunden sind, auf die Mitgliedstaaten, ABl. L 212 vom 7.8.2001 S. 12, ergebenden Aufgaben dürfen den Mitgliedstaaten und der Europäischen Kommission die gemäß § 27 Abs. 1 Z 1 bis 11, 13 und 14 verarbeiteten personenbezogenen Daten sowie die Geschäftsfallzahl (IFA-Zahl) übermittelt werden. Abweichend von § 27 Abs. 2 erster Satz sind zu diesem Zweck auch Abfragen aus dem Zentralen Fremdenregister zulässig, wenn der Fremde danach bestimmt wird, welcher Aufenthaltsstatus ihm zukommt.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40202911","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
@@ -736,7 +737,7 @@ Wenn das Asylverfahren beschleunigt geführt wird (§ 27a AsylG 2005) oder beabs
 § 55. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40240960","since":"2021-12-31","amended_by":"BGBl. I Nr. 234/2021"} -->
+<!-- {"label":"§ 56","id":"NOR40244841","since":"2022-07-01","amended_by":"BGBl. I Nr. 83/2022"} -->
 
 **Inkrafttreten**
 § 56. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2014 in Kraft.
@@ -755,6 +756,7 @@ Wenn das Asylverfahren beschleunigt geführt wird (§ 27a AsylG 2005) oder beabs
 (14) Die Änderungen der §§ 10 Abs. 3 und 6 sowie 49 Abs. 4 durch die Novelle BGBl. I Nr. 29/2020 treten mit Ablauf des Tages der Kundmachung in Kraft. Die Änderungen des § 49 Abs. 4 durch die Novelle BGBl. I Nr. 29/2020 treten mit Ablauf des 31. Dezember 2020 und die Änderungen des § 10 Abs. 3 und 6 durch die Novelle BGBl. I Nr. 29/2020 mit Ablauf des 30. Juni 2022 außer Kraft.
 (15) Die §§ 19 Abs. 4 sowie 52a Abs. 2 und 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2020 treten mit 1. Jänner 2021 in Kraft.
 (16) Die §§ 2 Abs. 2, 27 Abs. 1 Z 14 und der Schlussteil des Abs. 1 sowie 33 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 206/2021 treten mit dem im Beschluss der Europäischen Kommission gemäß Art. 66 Abs. 2 der Verordnung SIS-Grenze festgelegten Tag in Kraft. Die §§ 23 Abs. 6 und 27 Abs. 1 Z 4a und 7a in der Fassung des Bundesgesetzes BGBl. I Nr. 206/2021 treten einen Monat nach dem Ablauf des Tages der Kundmachung in Kraft.
+(17) § 10 Abs. 3 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2020 tritt mit 1. Juli 2022 in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft. Mit dem Außerkrafttreten des § 10 Abs. 3 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2020 tritt § 10 Abs. 3 und 6 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 29/2020 wieder in Kraft. § 29 Abs. 4 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR40198516","since":"2017-11-01","amended_by":"BGBl. I Nr. 145/2017"} -->
