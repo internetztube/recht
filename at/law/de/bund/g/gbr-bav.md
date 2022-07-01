@@ -13,12 +13,13 @@ language_status: "official"
 # GBR-Berufsausweis-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40234893","since":"2021-06-09","amended_by":"BGBl. II Nr. 251/2021"} -->
+<!-- {"label":"§ 1","id":"NOR40244889","since":"2022-07-01","amended_by":"BGBl. II Nr. 233/2022"} -->
 
 **Anwendungsbereich**
 § 1. (1) Diese Verordnung ist auf Berufsausweise für
-- 1. Angehörige der Gesundheits- und Krankenpflegeberufe gemäß Gesundheits- und Krankenpflegegesetz (GuKG), BGBl. I Nr. 108/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2021,
-- 2. Angehörige der gehobenen medizinisch-technischen Dienste gemäß Bundesgesetz über die Regelung der gehobenen medizinisch-technischen Dienste (MTD-Gesetz), BGBl. Nr. 460/1992, in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2021,
+- 1. Angehörige der Gesundheits- und Krankenpflegeberufe gemäß Gesundheits- und Krankenpflegegesetz (GuKG), BGBl. I Nr. 108/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2022,
+- 2. Angehörige der gehobenen medizinisch-technischen Dienste gemäß Bundesgesetz über die Regelung der gehobenen medizinisch-technischen Dienste (MTD-Gesetz), BGBl. I Nr. 460/1992, in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2022,
+- 3. Angehörige der Operationstechnischen Assistenz gemäß Medizinische Assistenzberufe-Gesetz (MABG), BGBl. I Nr. 89/2012, in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2022,
 die in das Gesundheitsberuferegister eingetragen sind, anzuwenden.
 (2) Ausgenommen sind Personen, die eine vorübergehende Erbringung von Dienstleistungen in Österreich in einem in Abs. 1 angeführten Gesundheitsberuf nach den berufsrechtlichen Vorschriften gemeldet haben.
 
@@ -63,7 +64,7 @@ die in das Gesundheitsberuferegister eingetragen sind, anzuwenden.
   - j) Elemente des EU-Emblems
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40198789","since":"2018-07-01"} -->
+<!-- {"label":"§ 4","id":"NOR40244890","since":"2022-07-01","amended_by":"BGBl. II Nr. 233/2022"} -->
 
 **Berufsbezeichnung**
 § 4. (1) Auf dem Berufsausweis ist eine der folgenden Berufsbezeichnungen anzuführen:
@@ -77,6 +78,7 @@ die in das Gesundheitsberuferegister eingetragen sind, anzuwenden.
 - 8. „Ergotherapeutin“/„Ergotherapeut“
 - 9. „Logopädin“/„Logopäde“
 - 10. „Orthoptistin“/„Orthoptist“
+- 11. „Diplomierte Operationstechnische Assistentin“/„Diplomierter Operationstechnischer Assistent“
 (2) Für jeden Gesundheitsberuf, mit dem ein/e Berufsangehörige/r im Gesundheitsberuferegister eingetragen ist, ist ein Berufsausweis mit der jeweiligen Berufsbezeichnung auszustellen.
 (3) Im Falle einer partiellen Anerkennung ist der Berufsbezeichnung gemäß Abs. 1 der Klammerausdruck „(partiell)“ nachzustellen.
 
