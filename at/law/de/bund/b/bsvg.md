@@ -599,6 +599,40 @@ bei Einheitswerten
 - 1a. für Teilversicherte nach § 4a Abs. 1 Z 1 lit. b aus Mitteln des Bundesministeriums für Landesverteidigung;
 - 2. für Teilversicherte nach § 4a Abs. 1 Z 4 und 5 zu 75% aus Mitteln des Familienlastenausgleichsfonds und zu 25% aus Mitteln des Bundes.
 
+## § 24f
+<!-- {"label":"§ 24f","id":"NOR40244698","since":"2022-07-01","amended_by":"BGBl. I Nr. 81/2022"} -->
+
+**Gutschrift von Krankenversicherungsbeiträgen**
+§ 24f. (1) Die Betriebsführerlnnen gemäß § 2 Abs. 1 Z 1 haben Anspruch auf eine Gutschrift von Krankenversicherungsbeiträgen für die nach § 2 Abs. 1 Z 1 und 2 bis 4 pflichtversicherten Personen, sofern
+- 1. diese am 15. Jänner des laufenden Kalenderjahres in der Krankenversicherung nach diesem Bundesgesetz pflichtversichert waren und
+- 2. deren Beitragsgrundlage in der Krankenversicherung am 15. Jänner des laufenden Kalenderjahres 2 900,00 Euro nicht übersteigt. Maßgeblich ist die Beitragsgrundlage aus der/den Erwerbstätigkeit/en, die die Pflichtversicherung nach diesem Bundesgesetz begründet/n; bei land(forst)wirtschaftlichen Betrieben, für die ein Einheitswert des land(forst)wirtschaftlichen Vermögens nach den §§ 29 bis 50 BewG nicht festgestellt wird, ist die zuletzt endgültig festgestellte Beitragsgrundlage nach § 23 Abs. 4 maßgebend. Liegt zum Stichtag keine endgültige Beitragsgrundlage vor, ist die vorläufige Beitragsgrundlage gemäß §§ 23 Abs. 4a und 4d heranzuziehen. § 33b ist nicht anzuwenden.
+(2) Der Anspruch gilt auch für die persönlich haftenden GesellschafterInnen nach § 2 Abs. 1 Z 1a.
+(3) Der auf die anspruchsberechtigten Personen entfallende Pauschalbetrag beträgt
+- 1. bei einer Beitragsgrundlage bis 500,00 Euro 90,00 Euro;
+- 2. bei einer Beitragsgrundlage von 500,01 bis 600 Euro 110,00 Euro;
+- 3. bei einer Beitragsgrundlage von 600,01 bis 700,00 Euro 130,00 Euro;
+- 4. bei einer Beitragsgrundlage von 700,01 bis 800,00 Euro 150,00 Euro;
+- 5. bei einer Beitragsgrundlage von 800,01 bis 900,00 Euro 170,00 Euro;
+- 6. bei einer Beitragsgrundlage von 900,01 bis 1 000,00 Euro 190,00 Euro;
+- 7. bei einer Beitragsgrundlage von 1 000,01 bis 1 100,00 Euro 210,00 Euro;
+- 8. bei einer Beitragsgrundlage von 1 100,01 bis 1 200,00 Euro 210,00 Euro;
+- 9. bei einer Beitragsgrundlage von 1 200,01 bis 1 300,00 Euro 225,00 Euro;
+- 10. bei einer Beitragsgrundlage von 1 300,01 bis 1 400,00 Euro 240,00 Euro;
+- 11. bei einer Beitragsgrundlage von 1 400,01 bis 1 500,00 Euro 260,00 Euro;
+- 12. bei einer Beitragsgrundlage von 1 500,01 bis 1 600,00 Euro 280,00 Euro;
+- 13. bei einer Beitragsgrundlage von 1 600,01 bis 1 700,00 Euro 295,00 Euro;
+- 14. bei einer Beitragsgrundlage von 1 700,01 bis 1 800,00 Euro 315,00 Euro;
+- 15. bei einer Beitragsgrundlage von 1 800,01 bis 1 900,00 Euro 310,00 Euro;
+- 16. bei einer Beitragsgrundlage von 1 900,01 bis 2 000,00 Euro 280,00 Euro;
+- 17. bei einer Beitragsgrundlage von 2 000,01 bis 2 100,00 Euro 245,00 Euro;
+- 18. bei einer Beitragsgrundlage von 2 100,01 bis 2 200,00 Euro 200,00 Euro;
+- 19. bei einer Beitragsgrundlage von 2 200,01 bis 2 300,00 Euro 155,00 Euro;
+- 20. bei einer Beitragsgrundlage von 2 300,01 bis 2 400,00 Euro 105,00 Euro;
+- 21. bei einer Beitragsgrundlage von 2 400,01 bis 2 900,00 Euro 60,00 Euro.
+(4) Der Bund hat der Sozialversicherungsanstalt die Aufwendungen für die Gutschriften zu ersetzen.
+(5) Die Prüfung des Vorliegens der Voraussetzungen erfolgt jeweils zum 1. Juni. Nachträgliche Sachverhaltsänderungen sowie Änderungen der Beitragsgrundlage haben keinen Einfluss auf den Anspruch bzw. die Höhe der Beitragsgutschrift.
+(6) Die Gutschriften sind jeweils im Rahmen der Beitragsvorschreibung für das zweite Quartal auf den Beitragskonten der Betriebsführer flüssig zu machen.
+
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40125262","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
@@ -5611,7 +5645,7 @@ Anm. 2: Art. 3 Z 5 der Novelle BGBl. I Nr. 28/2021 lautet: „Im § 372 Abs. 2 b
 (5) § 135a in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2021 ist auf Pensionen anzuwenden, deren Stichtag nach dem 31. Dezember 2021 liegt.
 
 ## § 378
-<!-- {"label":"§ 378","id":"NOR40239421","since":"2021-12-04","amended_by":"BGBl. I Nr. 197/2021"} -->
+<!-- {"label":"§ 378","id":"NOR40244929","since":"2022-07-01","amended_by":"BGBl. I Nr. 92/2022"} -->
 
 **Impfung gegen SARS-CoV-2 im niedergelassenen Bereich**
 § 378. (1) Die im niedergelassenen Bereich tätigen Ärztinnen und Ärzte, Gruppenpraxen bzw. Primärversorgungseinheiten sowie die selbständigen Ambulatorien sind bis 30. Juni 2022 berechtigt, Impfungen gegen SARS-CoV-2 mit dem vom Bund zur Verfügung gestellten und finanzierten Impfstoff auf Rechnung der Sozialversicherungsanstalt durchzuführen.
@@ -5746,7 +5780,7 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 § 391. § 390 samt Überschrift tritt rückwirkend mit 5. Februar 2022 in Kraft und mit Ablauf des 31. Jänner 2024 außer Kraft.
 
 ## § 392
-<!-- {"label":"§ 392","id":"NOR40243329","since":"2022-04-09","amended_by":"BGBl. I Nr. 41/2022"} -->
+<!-- {"label":"§ 392","id":"NOR40244930","since":"2022-07-01","amended_by":"BGBl. I Nr. 92/2022"} -->
 
 **Schlussbestimmungen zu Art. 2 des Bundesgesetzes BGBl. I Nr. 41/2022**
 § 392. (1) § 374b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2022 tritt mit 9. April 2022 in Kraft und mit Ablauf des 30. Juni 2022 außer Kraft. Dauert die COVID-19-Pandemie über den 30. Juni 2022 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung das Außerkrafttreten bis längstens 31. Dezember 2022 verschieben.
