@@ -885,7 +885,7 @@ Liegen die Voraussetzungen der Z 2 oder Z 3 nicht vor, hat das Bundesamt den Auf
 (Anm.: lit. b aufgehoben durch BGBl. I Nr. 87/2012)
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40240961","since":"2021-12-31","amended_by":"BGBl. I Nr. 234/2021"} -->
+<!-- {"label":"§ 73","id":"NOR40244842","since":"2022-07-01","amended_by":"BGBl. I Nr. 83/2022"} -->
 
 **Zeitlicher Geltungsbereich**
 § 73. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
@@ -913,6 +913,7 @@ Liegen die Voraussetzungen der Z 2 oder Z 3 nicht vor, hat das Bundesamt den Auf
 (23) § 2 Abs. 1 Z 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2020 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (24) § 58 Abs. 9 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2021 tritt mit 1. Mai 2021 in Kraft.
 (24) § 57 Abs. 1 Z 3 und Abs. 4 in der Fassung des Bundesgesetzes Gesamtreform des Exekutionsrechts – GREx, BGBl. I Nr. 86/2021, tritt mit 1. Juli 2021 in Kraft.
+(25) § 58 Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2020 tritt mit 1. Juli 2022 in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR40067776","since":"2006-01-01"} -->
