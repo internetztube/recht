@@ -13,7 +13,7 @@ language_status: "official"
 # Gesundheitsberuferegister-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40186843","since":"2017-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40242669","since":"2022-07-01","amended_by":"BGBl. I Nr. 15/2022"} -->
 
 **1. Abschnitt**
 **Allgemeines**
@@ -22,6 +22,7 @@ language_status: "official"
 (2) Das Gesundheitsberuferegister wird für
 - 1. Angehörige der Gesundheits- und Krankenpflegeberufe gemäß Gesundheits- und Krankenpflegegesetz (GuKG), BGBl. I Nr. 108/1997,
 - 2. Angehörige der gehobenen medizinisch-technischen Dienste gemäß Bundesgesetz über die Regelung der gehobenen medizinisch-technischen Dienste (MTD-Gesetz), BGBl. Nr. 460/1992,
+- 3. Angehörige der Operationstechnischen Assistenz gemäß Medizinische Assistenzberufegesetz (MABG), BGBl. I Nr. 89/2012,
 eingerichtet.
 (3) Die Registrierung nach den Bestimmungen dieses Bundesgesetzes berührt die Mitgliedschaft zu gesetzlichen Interessenvertretungen nicht.
 
@@ -216,12 +217,12 @@ Für jedes Mitglied ist ein stellvertretendes Mitglied zu nominieren.
 - 4. Empfehlungen über die Weiterentwicklung der Registrierung.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40231527","since":"2021-03-25","amended_by":"BGBl. I Nr. 49/2021"} -->
+<!-- {"label":"§ 15","id":"NOR40242671","since":"2022-07-01","amended_by":"BGBl. I Nr. 15/2022"} -->
 
 **4. Abschnitt**
 **Eintragung in das Gesundheitsberuferegister**
 **Eintragung**
-§ 15. (1) Personen, die einen Gesundheitsberuf gemäß § 1 Abs. 2 in Österreich auszuüben beabsichtigen und die in den jeweiligen berufsrechtlichen Bestimmungen normierten Voraussetzungen für die Berufsausübung erfüllen, haben vor Aufnahme ihrer beruflichen Tätigkeit bei der gemäß § 4 zuständigen Registrierungsbehörde die Aufnahme in das Gesundheitsberuferegister mittels eines von den Registrierungsbehörden zur Verfügung zu stellenden Formulars zu beantragen. Für Angehörige der Pflegeassistenz und der Pflegefachassistenz sowie Absolventen/-innen einer Schule für Gesundheits- und Krankenpflege ist der Antrag jedenfalls bei der Bundesarbeitskammer einzubringen und von dieser zu bearbeiten.
+§ 15. (1) Personen, die einen Gesundheitsberuf gemäß § 1 Abs. 2 in Österreich auszuüben beabsichtigen und die in den jeweiligen berufsrechtlichen Bestimmungen normierten Voraussetzungen für die Berufsausübung erfüllen, haben vor Aufnahme ihrer beruflichen Tätigkeit bei der gemäß § 4 zuständigen Registrierungsbehörde die Aufnahme in das Gesundheitsberuferegister mittels eines von den Registrierungsbehörden zur Verfügung zu stellenden Formulars zu beantragen. Für Angehörige der Pflegeassistenz, der Pflegefachassistenz und der Operationstechnischen Assistenz sowie Absolventen/-innen einer Schule für Gesundheits- und Krankenpflege ist der Antrag jedenfalls bei der Bundesarbeitskammer einzubringen und von dieser zu bearbeiten.
 (1a) Folgende Personal- und Ausbildungsnachweise sind vorzulegen:
 - 1. Nachweis der Identität,
 - 2. Nachweis der Staatsangehörigkeit,
@@ -243,7 +244,7 @@ Sofern die Nachweise nicht in deutscher Sprache ausgestellt sind, sind diese auc
 (8) Die Vorlage der Nachweise gemäß Abs. 1a Z 2 und 5 kann entfallen, sofern dies durch eine Abfrage auf innerstaatliche Register möglich ist.
 (8a) Mit Einwilligung der Absolventen/-innen können
 - 1. Träger von Fachhochschulstudiengängen für Gesundheitsberufe gemäß § 1 Abs. 2 an die Gesundheit Österreich GmbH sowie
-- 2. Gesundheits- und Krankenpflegeschulen und Lehrgänge für Pflegeassistenz an die Bundesarbeitskammer bzw. die zuständige Arbeiterkammer
+- 2. Gesundheits- und Krankenpflegeschulen, Lehrgänge für Pflegeassistenz, Schulen für medizinische Assistenzberufe und Sonderausbildungen in der Pflege im Operationsbereich an die Bundesarbeitskammer bzw. die zuständige Arbeiterkammer
 von ihnen ausgestellte Qualifikationsnachweise auf elektronischem Weg übermitteln. In diesem Fall kann die Vorlage der Nachweise gemäß Abs. 1a Z 4 entfallen.
 (9) Die Registrierungsbehörde hat unverzüglich den Empfang der Unterlagen zu bestätigen und mitzuteilen, welche Unterlagen fehlen, und den Antrag ohne unnötigen Aufschub, spätestens innerhalb von drei Monaten nach vollständiger Vorlage der Unterlagen, zu erledigen.
 (10) Erfüllt die betreffende Person die Erfordernisse gemäß Abs. 1 bis 2, ist sie von der Registrierungsbehörde in das Gesundheitsberuferegister einzutragen. Die berufliche Tätigkeit darf bereits mit Antragstellung und Vorlage der vollständigen Unterlagen gemäß Abs. 1a aufgenommen werden. Personen, die ihre Berufstätigkeit unmittelbar nach dem erfolgreichen Abschluss ihrer österreichischen Ausbildung aufnehmen wollen, können ihren Qualifikationsnachweis längstens binnen eines Monats nachreichen.
