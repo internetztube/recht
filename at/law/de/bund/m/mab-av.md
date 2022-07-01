@@ -349,13 +349,16 @@ festzuhalten.
 (6) Führt auch die Wiederholung des Praktikums zu keinem Kompetenzerwerb, ist die gesamte praktische Ausbildung des MAB-Aufbaumoduls zu wiederholen. Führt die Wiederholung der praktischen Ausbildung einschließlich der Wiederholungsmöglichkeiten gemäß Abs. 3 und 4 wieder zu keinem Kompetenzerwerb, scheidet der/die Lehrgangsteilnehmer/in bzw. Schüler/in automatisch aus der Ausbildung aus.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40156386","since":"2013-10-01"} -->
+<!-- {"label":"§ 25","id":"NOR40244071","since":"2022-07-01","amended_by":"BGBl. II Nr. 177/2022"} -->
 
 **Kommissionelle Abschlussprüfung – Zulassung**
 § 25. (1) Am Ende der theoretischen und praktischen Ausbildung der MAB-Aufbaumodule gemäß den Anlagen 2 bis 8 ist eine kommissionelle Abschlussprüfung vor der Prüfungskommission abzulegen.
 (2) Ein/e Lehrgangsteilnehmer/in bzw. Schüler/in ist zur kommissionellen Abschlussprüfung vom/von der Leiter/in bzw. Direktor/in unter folgenden Voraussetzungen zuzulassen:
 - 1. Er/Sie hat am theoretischen Unterricht gemäß den Anlagen 2 bis 8 teilgenommen und kann eine positive Leistungsbeurteilung über sämtliche Inhalte der theoretischen Ausbildung, für die eine Leistungsfeststellung durch eine Lehrkraft vorgesehen ist, nachweisen.
 - 2. In der Dokumentation über die praktische Ausbildung ist der gesamte im Rahmen der praktischen Ausbildung stattgefundene Kompetenzerwerb festgehalten.
+(2a) Zur kommissionellen Abschlussprüfung im Aufbaumodul Operationsassistenz sind auch Personen zuzulassen, die
+- 1. das 1. Ausbildungsjahr der OTA-Ausbildung gemäß der OTA-Ausbildungsverordnung – OTA-AV, BGBl. II Nr. 177/2022, erfolgreich abgeschlossen haben und
+- 2. die erfolgreiche Absolvierung der praktischen Ausbildung der Operationsassistenz gemäß Anlage 6 nachweisen.
 (3) Die Leitung bzw. Direktion hat dem/der Vorsitzenden der Prüfungskommission spätestens acht Wochen vor dem in Aussicht genommenen Termin der kommissionellen Abschlussprüfung
 - 1. jene Lehrgangsteilnehmer/innen bzw. Schüler/innen, die zur kommissionellen Abschlussprüfung zugelassen wurden,
 - 2. Vorschläge für die Prüfungstermine und
