@@ -153,7 +153,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 § 7. Für ein Kind wird Familienbeihilfe nur einer Person gewährt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40225004","since":"2020-07-25","amended_by":"BGBl. I Nr. 71/2020"} -->
+<!-- {"label":"§ 8","id":"NOR40245098","since":"2022-07-01","amended_by":"BGBl. I Nr. 93/2022"} -->
 
 § 8. (1) Der einer Person zustehende Betrag an Familienbeihilfe bestimmt sich nach der Anzahl und dem Alter der Kinder, für die ihr Familienbeihilfe gewährt wird.
 (2) Die Familienbeihilfe beträgt monatlich
@@ -184,6 +184,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (7) Die Abs. 4 bis 6 gelten sinngemäß für Vollwaisen, die gemäß § 6 Anspruch auf Familienbeihilfe haben.
 (8) Für jedes Kind, das in einem Kalenderjahr das 6. Lebensjahr bereits vollendet hat oder vollendet und das 16. Lebensjahr noch nicht vollendet hat, erhöht sich die Familienbeihilfe für den September dieses Kalenderjahres um 100 €.
 (9) Die Familienbeihilfe erhöht sich für den September 2020 um eine Einmalzahlung von 360 € für jedes Kind. Der Aufwand für die Auszahlung dieser Einmalzahlung im September 2020 ist aus Mitteln des COVID-19-Krisenbewältigungsfonds zu tragen.
+(10) Die Familienbeihilfe erhöht sich für den August 2022 um eine Einmalzahlung von 180 Euro für jedes Kind.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40124755","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
@@ -860,7 +861,7 @@ Diese Forderungen sind ausschließlich zur Aufrechnung gegen Abgänge des Ausgle
 Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1.1.2020 ersetzt durch „Dachverband der Sozialversicherungsträger“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40226521","since":"2020-09-17","amended_by":"BGBl. I Nr. 103/2020"} -->
+<!-- {"label":"§ 41","id":"NOR40245099","since":"2022-07-01","amended_by":"BGBl. I Nr. 93/2022"} -->
 
 § 41. (1) Den Dienstgeberbeitrag haben alle Dienstgeber zu leisten, die im Bundesgebiet Dienstnehmer beschäftigen; als im Bundesgebiet beschäftigt gilt ein Dienstnehmer auch dann, wenn er zur Dienstleistung ins Ausland entsendet ist.
 (2) Dienstnehmer sind Personen, die in einem Dienstverhältnis im Sinne des § 47 Abs. 2 des Einkommensteuergesetzes 1988 stehen, freie Dienstnehmer im Sinne des § 4 Abs. 4 ASVG, sowie an Kapitalgesellschaften beteiligte Personen im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988.
@@ -872,7 +873,8 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 - d) Gehälter und sonstige Vergütungen jeder Art, die für eine ehemalige Tätigkeit im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988 gewährt werden.
 - e) Arbeitslöhne, die an Dienstnehmer gewährt werden, die als begünstigte Personen gemäß den Vorschriften des Behinderteneinstellungsgesetzes beschäftigt werden,
 - f) Arbeitslöhne von Personen, die ab dem Kalendermonat gewährt werden, der dem Monat folgt, in dem sie das 60. Lebensjahr vollendet haben,
-- g) die in § 124b Z 350 lit. a des Einkommensteuergesetzes 1988 genannten Zulagen und Bonuszahlungen, die aufgrund der COVID-19-Krise zusätzlich geleistet werden.
+- g) die in § 124b Z 350 lit. a des Einkommensteuergesetzes 1988 genannten Zulagen und Bonuszahlungen, die aufgrund der COVID-19-Krise zusätzlich geleistet werden,
+- h) die in § 124b Z 408 lit. a des Einkommensteuergesetzes 1988 genannten Zulagen und Bonuszahlungen, die aufgrund der Teuerung zusätzlich gewährt werden (Teuerungsprämie).
 Übersteigt die Beitragsgrundlage in einem Kalendermonat nicht den Betrag von 1 460 €, so verringert sie sich um 1 095 €.
 (5) Der Beitrag beträgt 4,5 v.H. der Beitragsgrundlage. Im Kalenderjahr 2017 beträgt der Beitrag 4,1 v.H. und ab dem Kalenderjahr 2018 3,9 v.H. der Beitragsgrundlage.
 (5a) Bei Unterschreitung eines oder mehrerer Zielwerte gemäß § 1a Abs. 3 des Arbeitsmarktpolitik-Finanzierungsgesetzes – AMPFG, BGBl. Nr. 315/1994, beträgt der Beitrag für Dienstgeber, die durchschnittlich mindestens 25 vollversicherte (freie) Dienstnehmer/innen, ausgenommen Rehabilitationsgeldbezieher/innen und Lehrlinge, beschäftigen und deren Dienstgeberquote gemäß § 31 Abs. 14 Z 3 ASVG die für das davor liegende Jahr festgestellte Branchenquote gemäß § 31 Abs. 14 Z 2 ASVG erreicht oder überschreitet, in Bezug auf das der Feststellung der Dienstgeberquote nachfolgende Kalenderjahr 3,8 v.H. der Beitragsgrundlage.
@@ -1211,7 +1213,7 @@ Anm. 1: Die automatisierte Datenübermittlung ist ab 16.1.2023 aufzunehmen (vgl.
 § 54. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40243166","since":"2022-04-14","amended_by":"BGBl. I Nr. 43/2022"} -->
+<!-- {"label":"§ 55","id":"NOR40245100","since":"2022-07-01","amended_by":"BGBl. I Nr. 93/2022"} -->
 
 § 55. (1) Die §§ 2 Abs. 8 erster Satz und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2005, treten mit 1. Jänner 2006, nach Maßgabe der Übergangsbestimmungen des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, sowie des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100, in Kraft.
 (2) §§ 39i und 39m Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2006 treten mit 1. Jänner 2006 in Kraft.
@@ -1298,6 +1300,7 @@ Anm. 1: Die automatisierte Datenübermittlung ist ab 16.1.2023 aufzunehmen (vgl.
 (51) § 15 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2021 tritt mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag mit der Maßgabe in Kraft, dass Nachzahlungen an Familienbeihilfe bis spätestens vier Monate nach diesem Tag zu erfolgen haben. § 15 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2021 tritt mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag mit der Maßgabe in Kraft, dass die Bereitstellung der Mittel bis spätestens vier Monate nach diesem Tag zu erfolgen hat. § 38a Abs. 5 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2021 tritt mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft.
 (52) §§ 2 Abs. 1 lit. d und 6 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 220/2021 treten mit 1. Juni 2022 in Kraft. §§ 2 Abs. 1 lit. l sublit. dd, 6 Abs. 2 lit. k sublit. dd, 46a Abs. 2 Z 4 und 46a Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 220/2021 treten mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft.
 (53) § 46a Abs. 2 Z 5 und 6 sowie Abs. 5 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2022 tritt mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft. § 46a Abs. 2 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr 43/2022 tritt mit der Maßgabe in Kraft, dass die ausschließliche Verwendung der vbPKBF nach den im § 24 Abs 3 BilDokG 2020 festgelegten Übergangsbestimmungen verpflichtend erfolgt, wobei die übergangsweise Verarbeitung der Sozialversicherungsnummern nach § 46a Abs. 2 Z 5 sowie der Daten nach § 46a Abs. 2 Z 5 lit. b ab der ausschließlichen Verwendung der vbPKBF nicht mehr zulässig ist. § 46a Abs. 2 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2022 tritt mit der Maßgabe in Kraft, dass die ausschließliche Verwendung der vbPK nach den im § 25 Abs. 3 BilDokG 2020 festgelegten Übergangsbestimmungen verpflichtend erfolgt, wobei die übergangsweise Verarbeitung der Sozialversicherungsnummern nach § 46a Abs. 2 Z 6 sowie der Daten nach § 46a Abs. 2 Z 6 lit. b ab der ausschließlichen Verwendung der vbPK nicht mehr zulässig ist.
+(54) § 8 Abs. 10 und § 41 Abs. 4 lit. h, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2022, treten mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161582","since":"1994-07-13"} -->
