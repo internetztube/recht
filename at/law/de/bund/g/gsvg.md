@@ -5224,7 +5224,7 @@ An jede bezugsberechtigte Person darf pro Monat eine Packung zu fünf Stück abg
 <!-- {"label":"§ 384","id":"NOR40244925","since":"2022-07-01","amended_by":"BGBl. I Nr. 92/2022"} -->
 
 **Impfung gegen SARS-CoV-2 im niedergelassenen Bereich**
-§ 384. (1) Die im niedergelassenen Bereich tätigen Ärztinnen und Ärzte, Gruppenpraxen bzw. Primärversorgungseinheiten sowie die selbständigen Ambulatorien sind bis 30. Juni 2022 berechtigt, Impfungen gegen SARS-CoV-2 mit dem vom Bund zur Verfügung gestellten und finanzierten Impfstoff auf Rechnung der Sozialversicherungsanstalt durchzuführen.
+§ 384. (1) Die im niedergelassenen Bereich tätigen Ärztinnen und Ärzte, Gruppenpraxen bzw. Primärversorgungseinheiten sowie die selbständigen Ambulatorien sind bis 31. Dezember 2022 berechtigt, Impfungen gegen SARS-CoV-2 mit dem vom Bund zur Verfügung gestellten und finanzierten Impfstoff auf Rechnung der Sozialversicherungsanstalt durchzuführen.
 (2) Die Sozialversicherungsanstalt hat für die Durchführung der Impfung sowie für die Dokumentation ein pauschales Honorar zu bezahlen. Zuzahlungen der Patientinnen und Patienten sind unzulässig. Der Bund hat der Sozialversicherungsanstalt die ausgewiesenen tatsächlichen Kosten für das Honorar aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
 (2a) Die Sozialversicherungsanstalt hat den Leistungserbringerinnen und Leistungserbringern nach Abs. 1 sowie den öffentlichen Apotheken für einen Ausdruck aus dem Elektronischen Impfpass bzw. Ausstellung eines Impfzertifikats nach § 4e Abs. 4 Epidemiegesetz 1950 ein Honorar in Höhe von drei Euro zu bezahlen. Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat durch Verordnung nähere Bestimmungen über die Voraussetzungen für die Abrechenbarkeit der Leistungen sowie die Anzahl der maximal zu honorierenden Ausdrucke je Quartal festzulegen. Diese darf rückwirkend in Kraft treten. Abs. 2 letzter Satz ist anzuwenden.
 (3) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat durch Verordnung für die Durchführung der Impfung nach Abs. 1 die Priorisierung der Zielgruppen sowie die Höhe des Honorars festzulegen. Diese Verordnung darf rückwirkend in Kraft treten.
@@ -5362,7 +5362,13 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 
 **Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 41/2022**
 § 398. (1) § 380b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2022 tritt mit 9. April 2022 in Kraft und mit Ablauf des 30. Juni 2022 außer Kraft. Dauert die COVID-19-Pandemie über den 30. Juni 2022 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung das Außerkrafttreten bis längstens 31. Dezember 2022 verschieben.
-(2) § 380c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2022 tritt rückwirkend mit 21. März 2022 in Kraft und mit Ablauf des 30. September 2022 außer Kraft.
+(2) § 380c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2022 tritt rückwirkend mit 21. März 2022 in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft.
+
+## § 399
+<!-- {"label":"§ 399","id":"NOR40244927","since":"2022-07-01","amended_by":"BGBl. I Nr. 92/2022"} -->
+
+**Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 92/2022**
+§ 399. § 380c erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2022 tritt rückwirkend mit 21. März 2022 in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
