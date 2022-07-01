@@ -4133,12 +4133,15 @@ soweit dem nicht schwerwiegende Interessen des Antragsgegners zuwiderlaufen.
 (4) Verfahren in der Hauptsache im Sinn des § 391 Abs. 2 sind bei einstweiligen Verfügungen nach § 382b und bei einer mit dieser gemeinsam erlassenen einstweiligen Verfügung nach § 382c Verfahren auf Scheidung, Aufhebung oder Nichtigerklärung der Ehe, Verfahren über die Aufteilung des ehelichen Gebrauchsvermögens und der ehelichen Ersparnisse und Verfahren zur Klärung der Benützungsberechtigung an der Wohnung.
 
 ## § 382f
-<!-- {"label":"§ 382f","id":"NOR40233917","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 382f","id":"NOR40238965","since":"2022-07-01","amended_by":"BGBl. I Nr. 202/2021"} -->
 
 **Verfahrensbestimmungen**
 § 382f. (1) Gefährdete Parteien können sich bei einem Antrag auf Erlassung einer einstweiligen Verfügung zum Schutz vor Gewalt (§§ 382b, 382c) oder zum Schutz vor Eingriffen in die Privatsphäre (§ 382d) sowie bei weiteren Schriftsätzen im Verfahren erster Instanz durch eine geeignete Opferschutzeinrichtung (§ 25 Abs. 3 SPG) vertreten lassen. Die Opferschutzeinrichtung kann sich auf die erteilte Vollmacht berufen.
 (2) Von der Anhörung des Antragsgegners vor Erlassung der einstweiligen Verfügung zum Schutz vor Gewalt ist insbesondere abzusehen, wenn eine weitere Gefährdung durch den Antragsgegner unmittelbar droht. Dies kann sich vor allem aus einem Bericht der Sicherheitsbehörde ergeben, den das Gericht von Amts wegen beizuschaffen hat; die Sicherheitsbehörden sind verpflichtet, solche Berichte den Gerichten unverzüglich zu übersenden. Wird der Antrag bei aufrechtem Betretungs- und Annäherungsverbot gestellt (§ 38a Abs. 10 SPG), so ist dieser dem Antragsgegner unverzüglich zuzustellen.
 (3) Der Auftrag zum Verlassen der Wohnung ist, wenn der Antragsteller nichts anderes beantragt, dem Antragsgegner durch das Vollstreckungsorgan beim Vollzug zuzustellen. Dieser Zeitpunkt ist dem Antragsteller mitzuteilen.
+(4) Das Gericht kann in Verfahren nach den §§ 382b und 382c einem Antragsgegner, der noch nicht an einer Gewaltpräventionsberatung nach § 38a Abs. 8 SPG teilgenommen hat, auf Antrag der gefährdeten Partei oder von Amts wegen auftragen, binnen fünf Tagen ab Erlassung einer einstweiligen Verfügung eine Beratungsstelle für Gewaltprävention (Abs. 6) zur Vereinbarung einer Beratung zu kontaktieren und aktiv an einer Beratung zur Gewaltprävention teilzunehmen. Die Beratung hat längstens innerhalb von 14 Tagen ab Kontaktaufnahme erstmals stattzufinden.
+(5) Die Kosten der Teilnahme an einer Beratung nach Abs. 4 trägt der Bund. Der Antragsgegner hat dem Gericht eine Bestätigung über die Teilnahme vorzulegen.
+(6) Die Bundesministerin für Justiz wird ermächtigt, für die in Abs. 4 vorgesehene Beratung bewährte geeignete Einrichtungen für opferschutzorientierte Täterarbeit im Wege von Förderverträgen vertraglich zu beauftragen.
 
 ## § 382g
 <!-- {"label":"§ 382g","id":"NOR40233918","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
