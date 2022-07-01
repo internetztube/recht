@@ -140,7 +140,7 @@ language_status: "official"
 § 9. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 3 Abs. 1 der Bundesminister für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen und hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit, Soziales und Konsumentenschutz betraut.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40242725","since":"2022-03-18","amended_by":"BGBl. I Nr. 17/2022"} -->
+<!-- {"label":"§ 10","id":"NOR40244855","since":"2022-07-01","amended_by":"BGBl. I Nr. 86/2022"} -->
 
 **Inkrafttreten**
 § 10. (1) Dieses Bundesgesetz tritt am 1. Jänner 1995 in Kraft.
@@ -224,6 +224,7 @@ language_status: "official"
 (77) § 13 Abs. 1 und § 15 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 202/2021 treten mit 1. Jänner 2022 in Kraft. § 14 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 202/2021 tritt mit 1. Jänner 2022 in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft.
 (78) § 13 Abs. 1b und 1c treten rückwirkend mit 1. Dezember 2021 in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft.
 (79) § 13 Abs. 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2022 tritt rückwirkend mit 1. Dezember 2021 in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft.
+(80) § 13 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2022 tritt mit 1. Juli 2022 in Kraft.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40210724","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
@@ -244,10 +245,10 @@ language_status: "official"
 (3) § 1 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 gilt hinsichtlich der nach dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 82/2008 anfallenden Verpflichtungen auf Grund von Vereinbarungen nach dem Jugendausbildungs-Sicherungsgesetz (JASG), BGBl. I Nr. 91/1998, weiter.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40242726","since":"2021-12-01","amended_by":"BGBl. I Nr. 17/2022"} -->
+<!-- {"label":"§ 13","id":"NOR40244866","since":"2022-07-01","amended_by":"BGBl. I Nr. 86/2022"} -->
 
 **Finanzielle Bedeckung bestimmter Beihilfen nach dem AMSG**
-§ 13. (1) Beihilfen bei Kurzarbeit gemäß § 37b AMSG und Beihilfen bei Kurzarbeit mit Qualifizierung gemäß § 37c AMSG sind bis zu einer Obergrenze von 20 Mio. € jährlich wie Ausgaben nach dem AlVG zu behandeln. Die Bundesministerin für Arbeit, Familie und Jugend wird ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen die Obergrenze von 1 000 Millionen Euro in den Jahren 2020 bis 2022 mit Verordnung an die Erfordernisse zur Bewältigung der Folgen der COVID19-Krise entsprechend anzupassen.
+§ 13. (1) Beihilfen bei Kurzarbeit gemäß § 37b AMSG und Beihilfen bei Kurzarbeit mit Qualifizierung gemäß § 37c AMSG sind bis zu einer Obergrenze von 20 Mio. € jährlich wie Ausgaben nach dem AlVG zu behandeln. Der Bundesminister für Arbeit wird ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen die Obergrenze von 1 000 Millionen Euro in den Jahren 2020 bis 2022 mit Verordnung an die Erfordernisse zur Bewältigung von besonderen wirtschaftlichen Schwierigkeiten anzupassen.
 (1a) Die Bundesministerin für Arbeit, Familie und Jugend hat dem Ausschuss für Arbeit und Soziales des Nationalrats monatlich einen Bericht vorzulegen, in dem sämtliche nach Abs. 1 ergriffenen Maßnahmen detailliert dargestellt sind. Der Bericht hat dabei insbesondere die materiellen und finanziellen Auswirkungen der gesetzten Maßnahmen auszuweisen.
 (1b) Beschäftigungsbeihilfen des Arbeitsmarktservice zur Sicherung der Saisonbeschäftigung (Saison-Start-Hilfe) während der COVID-19-Pandemie sind im Jahr 2022 bis zu einer Obergrenze von 90 Mio. € wie Ausgaben nach dem AlVG zu behandeln, sofern folgende Beihilfenkriterien erfüllt sind:
 - 1. Die Beihilfe richtet sich an Saisonbetriebe (§ 53 Abs. 6 ArbVG), die von einem behördlichen Betretungsverbot betroffen waren, und kann für Personen mit einem Beschäftigungseintritt zwischen dem 3. November 2021 und dem Ende des Betretungsverbots gewährt werden.
