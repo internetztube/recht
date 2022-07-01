@@ -164,7 +164,7 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
 - 15. die nach § 2 Abs. 1 Z 3 FSVG pflichtversicherten ZiviltechnikerInnen;
 - 16. Personen in einem Ausbildungsverhältnis nach § 4 Abs. 1 Z 5, wenn
   - a) sie nach § 8 Abs. 1 Z 2 lit. b in der Pensionsversicherung teilversichert sind,
-  - b) ihre Ausbildung im Rahmen eines der Vollversicherung unterliegenden Dienstverhältnisses nach § 25 MABG durchgeführt wird oder
+  - b) ihre Ausbildung im Rahmen eines der Vollversicherung unterliegenden Dienstverhältnisses nach §§ 25 oder 26g MABG durchgeführt wird oder
   - c) sie ihre Ausbildung zu einem Pflegeassistenzberuf (§ 82 GuKG) an einer Schule im Sinne des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, oder an einer Privatschule im Sinne des Privatschulgesetzes, BGBl. Nr. 244/1962, absolvieren;
 - 17. die nach § 2 Abs. 2a Z 3 FSVG pflichtversicherten Ärzte und Ärztinnen.
 - 17. die Zusteller/innen von Zeitungen und sonstigen Druckwerken.
