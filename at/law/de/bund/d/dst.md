@@ -62,14 +62,14 @@ language_status: "official"
 (3) Ist ein gemeinsamer Disziplinarrat errichtet, so sind die Beitragsleistungen der beteiligten Rechtsanwaltskammern zu den Kosten des Disziplinarrats, sofern zwischen ihnen nichts anderes vereinbart wird, nach dem Verhältnis der Anzahl der in die Liste dieser Kammern eingetragenen Rechtsanwälte zu bestimmen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40221835","since":"2020-04-01","amended_by":"BGBl. I Nr. 19/2020"} -->
+<!-- {"label":"§ 7","id":"NOR40244312","since":"2022-07-01","amended_by":"BGBl. I Nr. 71/2022"} -->
 
 § 7. (1) In der Vollversammlung werden
 - 1. der Präsident, der Kammeranwalt und dessen Stellvertreter durch alle Kammermitglieder,
 - 2. die übrigen Mitglieder des Disziplinarrats aus dem Kreis der Rechtsanwälte durch die in die Liste eingetragenen Rechtsanwälte und
 - 3. die Mitglieder des Disziplinarrats aus dem Kreis der Rechtsanwaltsanwärter durch die in die Liste eingetragenen Rechtsanwaltsanwärter
 gewählt, wobei die Amtsdauer bei den in Z 1 und 2 genannten Funktionen vier Jahre, bei der in Z 3 genannten Funktion zwei Jahre beträgt; §§ 24, 24a und 24b RAO sind sinngemäß anzuwenden. Im Fall eines gemeinsamen Disziplinarrats (§ 6) ist die Wahl in einer gemeinsamen Vollversammlung der beteiligten Rechtsanwaltskammern vorzunehmen. Diese Vollversammlung ist von der Rechtsanwaltskammer einzuberufen, an deren Sitz der gemeinsame Disziplinarrat zu errichten ist.
-(2) Ein Rechtsanwalt oder Rechtsanwaltsanwärter, gegen den rechtskräftig eine Disziplinarstrafe verhängt worden ist, kann vor deren Tilgung nicht zu einem der im Abs. 1 genannten Ämter gewählt werden.
+(2) Ein Rechtsanwalt oder Rechtsanwaltsanwärter, gegen den rechtskräftig eine Disziplinarstrafe verhängt worden ist, kann vor deren Tilgung nicht zu einem der im Abs. 1 genannten Ämter gewählt werden. Nicht wählbar sind Kammermitglieder ferner während des Ruhens ihrer Berechtigung zur Ausübung der Rechtsanwaltschaft (§ 34 Abs. 2 RAO) oder der Berechtigung zur Tätigkeit als Rechtsanwaltsanwärter (§ 32 RAO).
 (3) Ein Mitglied des Ausschusses darf nicht zugleich Mitglied des Disziplinarrats sein.
 (4) Der Disziplinarrat hat aus seiner Mitte einen, bei 21 Mitgliedern zwei, bei 35 Mitgliedern vier und bei 42 Mitgliedern fünf Vizepräsidenten aus dem Kreis der Rechtsanwälte zu wählen.
 (5) Das Ergebnis der Wahlen ist im Internet auf der Website der Rechtsanwaltskammer unverzüglich und allgemein zugänglich zu veröffentlichen.
@@ -102,9 +102,15 @@ gewählt, wobei die Amtsdauer bei den in Z 1 und 2 genannten Funktionen vier Jah
 § 12. Mitglieder des Disziplinarrats, Kammeranwälte und deren Stellvertreter, gegen die ein Strafverfahren nach der StPO oder ein Disziplinarverfahren anhängig ist, dürfen bis zur Beendigung des Verfahrens ihr Amt nicht ausüben. Der Disziplinarrat kann jedoch nach Anhörung des Kammeranwalts und des Betroffenen unter Bedachtnahme auf Art und Gewicht des Verdachts beschließen, daß der Betroffene sein Amt weiter ausüben kann, solange im Disziplinarverfahren ein Einleitungsbeschluß nicht gefaßt wird. Gegen einen solchen Beschluß ist ein Rechtsmittel nicht zulässig.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40221837","since":"2020-04-01","amended_by":"BGBl. I Nr. 19/2020"} -->
+<!-- {"label":"§ 13","id":"NOR40244313","since":"2022-07-01","amended_by":"BGBl. I Nr. 71/2022"} -->
 
-§ 13. Das Amt der Mitglieder des Disziplinarrats sowie des Kammeranwalts und dessen Stellvertreter erlischt mit dem Ablauf ihrer Amtsdauer, mit Zurücklegung des Amtes nach § 11 Abs. 1, mit dem Eintritt der Rechtskraft des Erkenntnisses, mit dem über den Betroffenen eine Disziplinarstrafe verhängt wird, mit dem Erlöschen der Berechtigung zur Ausübung der Rechtsanwaltschaft oder mit der Streichung aus der Liste der Rechtsanwaltsanwärter. Das Amt ist durch Neuwahl in der nächsten Vollversammlung neu zu besetzen. Erlischt das Amt durch Ablauf der Amtsdauer, so hat der betreffende Funktionsträger das Amt bis zu dessen Neubesetzung weiter auszuüben.
+§ 13. Das Amt der Mitglieder des Disziplinarrats sowie des Kammeranwalts und dessen Stellvertreter erlischt
+- 1. mit dem Ablauf der jeweiligen Amtsdauer,
+- 2. mit der Zurücklegung des Amtes nach § 11 Abs. 1,
+- 3. mit dem Eintritt der Rechtskraft des Erkenntnisses, mit dem über den Betroffenen eine Disziplinarstrafe verhängt wird,
+- 4. mit dem Erlöschen der Berechtigung zur Ausübung der Rechtsanwaltschaft oder der Streichung aus der Liste der Rechtsanwaltsanwärter oder
+- 5. mit dem Ruhen der Berechtigung zur Ausübung der Rechtsanwaltschaft (§ 34 Abs. 2 RAO) oder der Berechtigung zur Tätigkeit als Rechtsanwaltsanwärter (§ 32 RAO).
+Das Amt ist durch Neuwahl in der nächsten Vollversammlung neu zu besetzen. Erlischt das Amt durch Ablauf der Amtsdauer, so hat der betreffende Funktionsträger das Amt bis zu dessen Neubesetzung weiter auszuüben.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR12035255","since":"1991-01-01"} -->
@@ -126,7 +132,7 @@ Die erweiterte Senatsbesetzung gilt diesfalls auch für Beschlussfassungen des D
 (6) Die Entscheidungen des Disziplinarrats (Erkenntnisse, Beschlüsse) werden mit einfacher Stimmenmehrheit gefaßt. Die Disziplinarstrafen der Streichung von der Liste und der Untersagung der Ausübung der Rechtsanwaltschaft darf der Disziplinarrat nur verhängen, die einstweilige Maßnahme der vorläufigen Untersagung der Ausübung der Rechtsanwaltschaft nur beschließen, wenn alle oder wenn im Fall der Entscheidung im erweiterten Senat mindestens vier Senatsmitglieder dafür stimmen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40221847","since":"2020-04-01","amended_by":"BGBl. I Nr. 19/2020"} -->
+<!-- {"label":"§ 16","id":"NOR40244314","since":"2022-07-01","amended_by":"BGBl. I Nr. 71/2022"} -->
 
 **Dritter Abschnitt**
 **Disziplinarstrafen**
@@ -143,6 +149,7 @@ Die erweiterte Senatsbesetzung gilt diesfalls auch für Beschlussfassungen des D
 (7) Wird ein Rechtsanwalt nach einer bedingten Strafnachsicht (Abs. 2) eines weiteren Disziplinarvergehens schuldig erkannt, das er vor Ablauf der Probezeit begangen hat, so hat der Disziplinarrat die bedingte Strafnachsicht zu widerrufen, soweit das in Anbetracht der neu ausgesprochenen Disziplinarstrafe zusätzlich zu dieser geboten erscheint, um den Beschuldigten von weiteren Disziplinarvergehen abzuhalten. Wird die bedingte Strafnachsicht nicht widerrufen, so kann der Disziplinarrat die Probezeit bis auf höchstens fünf Jahre verlängern. Über den Widerruf der bedingten Strafnachsicht oder die Verlängerung der Probezeit ist in jedem Fall zu entscheiden, tunlichst im Erkenntnis wegen des neuen Disziplinarvergehens, sonst nach Anhörung des Rechtsanwalts durch Beschluß.
 (8) Wird eine bedingte Strafnachsicht nicht widerrufen, so gilt die Strafe mit Ablauf der Probezeit als endgültig nachgesehen. Die §§ 49, 55 und 56 StGB gelten sinngemäß. Zeiten, in denen die Rechtsanwaltschaft nicht ausgeübt worden ist, werden in die Probezeit nicht eingerechnet.
 (9) Geldbußen fließen der im § 20 Abs. 1 genannten Rechtsanwaltskammer zu.
+(10) Zeiten, in denen die Berechtigung zur Ausübung der Rechtsanwaltschaft (§ 34 Abs. 2 RAO) oder die Berechtigung zur Tätigkeit als Rechtsanwaltsanwärter (§ 32 RAO) ruht, sind auf die Dauer von Disziplinarstrafen nach Abs. 1 Z 3 nicht anzurechnen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12035258","since":"1991-01-01"} -->
