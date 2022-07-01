@@ -21,7 +21,7 @@ language_status: "official"
 § 1. Dieses Bundesgesetz legt Bedingungen fest, zu denen OGAW (§ 2) in Österreich aufgelegt, verwaltet und vertrieben werden dürfen. Weiters wird festgelegt, zu welchen Bedingungen Andere Sondervermögen, Pensionsinvestmentfonds und Spezialfonds in Österreich unter Bedachtnahme auf § 48 Abs. 3 und 4 Alternative Investmentfonds Manager-Gesetz – AIFMG, BGBl. I Nr. 135/2013, aufgelegt, verwaltet und vertrieben werden dürfen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40153819","since":"2013-07-22","amended_by":"BGBl. I Nr. 135/2013"} -->
+<!-- {"label":"§ 2","id":"NOR40245901","since":"2022-07-01","amended_by":"BGBl. I Nr. 112/2022"} -->
 
 **Organismen zur gemeinsamen Veranlagung in Wertpapieren (OGAW)**
 § 2. (1) Ein Organismus zur gemeinsamen Veranlagung in Wertpapieren (OGAW)
@@ -29,7 +29,7 @@ language_status: "official"
 - 2. seine Anteile werden auf Verlangen der Anteilinhaber unmittelbar oder mittelbar zu Lasten des Vermögens des OGAW zurückgenommen und ausgezahlt; diesen Rücknahmen und Auszahlungen gleichgestellt sind Handlungen, mit denen sichergestellt werden soll, dass der Kurs der Anteile des OGAW nicht erheblich von deren Nettoinventarwert abweicht; und
 - 3. er ist gemäß § 50 bewilligt oder gemäß Art. 5 der Richtlinie 2009/65/EG in seinem Herkunftmitgliedstaat bewilligt.
 (2) Ein OGAW kann in Österreich nur als Sondervermögen gemäß § 46, das in gleiche, in Wertpapieren verkörperte Anteile zerfällt und im Miteigentum der Anteilinhaber steht, errichtet werden. Sofern in diesem Bundesgesetz Pflichten des OGAW festgelegt werden, bezieht sich eine daraus folgende Handlungspflicht auf die diesen OGAW verwaltende Verwaltungsgesellschaft.
-(3) Ein OGAW kann sich aus verschiedenen Teilfonds zusammensetzen; für die Zwecke des 2. Teiles 3. Hauptstück 3. Abschnitt gilt jeder Teilfonds eines OGAW als eigener OGAW. Für die Zwecke des 2. Teiles 3. Hauptstück 6. Abschnitt und 4. Hauptstück schließt ein OGAW die dazugehörigen Teilfonds ein. Für jeden Teilfonds ist ein eigenes KID zu erstellen.
+(3) Ein OGAW kann sich aus verschiedenen Teilfonds zusammensetzen; für die Zwecke des 2. Teiles 3. Hauptstück 3. Abschnitt gilt jeder Teilfonds eines OGAW als eigener OGAW. Für die Zwecke des 2. Teiles 3. Hauptstück 6. Abschnitt und 4. Hauptstück schließt ein OGAW die dazugehörigen Teilfonds ein. Für jeden Teilfonds ist ein eigenes KID gemäß § 134 zu erstellen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40216218","since":"2019-07-21","amended_by":"BGBl. I Nr. 62/2019"} -->
