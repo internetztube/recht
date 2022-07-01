@@ -28,7 +28,7 @@ language_status: "official"
 (2) Das Stammkapital der Gesellschaft beträgt Nominale 70 000 Euro und ist zur Gänze bar einzuzahlen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40099712","since":"2008-07-01","amended_by":"BGBl. I Nr. 82/2008"} -->
+<!-- {"label":"§ 3","id":"NOR40240760","since":"2022-07-01","amended_by":"BGBl. I Nr. 218/2021"} -->
 
 **Unternehmensgegenstand und Aufgaben**
 § 3. (1) Unternehmensgegenstand der Gesellschaft ist die Besorgung von Aufgaben auf dem Gebiet der Insolvenz-Entgeltsicherung. Die Aufgabenbesorgung hat in den vom Gesetz bestimmten Fällen hoheitlich, sonst in den Formen des Privatrechts zu erfolgen.
@@ -36,7 +36,7 @@ language_status: "official"
 (3) In den Formen des Privatrechts hat die Gesellschaft insbesondere die Betriebsführung und die Besorgung aller Geschäfte des Insolvenz-Entgelt-Fonds zu vollziehen.
 (4) Der Insolvenz-Entgelt-Fonds handelt in allen Angelegenheiten durch die Gesellschaft. Anderes gilt nur für den Fall von Streitigkeiten zwischen dem Insolvenz-Entgelt-Fonds und der Gesellschaft; in einem solchen Fall hat der Bundesminister für Wirtschaft und Arbeit für den Insolvenz-Entgelt-Fonds eine alternative Vertretung zu bestimmen.
 (5) Für die in den Abs. 2 und 3 ausdrücklich bezeichneten Aufgaben besteht Betriebspflicht.
-(6) Die Gesellschaft ist neben den in Abs. 3 bezeichneten Angelegenheiten zu allen Leistungen, Geschäften und Maßnahmen berechtigt, die zur Erreichung ihres Unternehmensgegenstandes notwendig oder nützlich erscheinen, insbesondere zur Gründung von Tochtergesellschaften und zum Erwerb, Halten, Verwalten und Veräußern von Beteiligungen. Die Erfüllung der in den Abs. 2 und 3 ausdrücklich bezeichneten Angelegenheiten darf dadurch nicht beeinträchtigt werden.
+(6) Die Gesellschaft ist neben den in Abs. 3 bezeichneten Angelegenheiten zu allen Leistungen, Geschäften und Maßnahmen berechtigt, die zur Erreichung ihres Unternehmensgegenstandes notwendig oder nützlich erscheinen, insbesondere zur Errichtung oder Schließung von Standorten, Gründung von Tochtergesellschaften und zum Erwerb, Halten, Verwalten und Veräußern von Beteiligungen. Die Erfüllung der in den Abs. 2 und 3 ausdrücklich bezeichneten Angelegenheiten darf dadurch nicht beeinträchtigt werden. Vor der Errichtung oder Schließung von Standorten sind die Interessenvertretungen der Arbeitgeber und der Arbeitnehmer zu hören.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40099713","since":"2008-07-01","amended_by":"BGBl. I Nr. 82/2008"} -->
@@ -61,13 +61,12 @@ language_status: "official"
 (3) Auf die Bestellung der Geschäftsführer finden das Stellenbesetzungsgesetz, BGBl. I Nr. 26/1998, und die dazu ergangenen Verordnungen Anwendung.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40149433","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
+<!-- {"label":"§ 7","id":"NOR40240761","since":"2022-07-01","amended_by":"BGBl. I Nr. 218/2021"} -->
 
 **Hoheitlicher Vollzug**
 § 7. (1) Soweit die Gesellschaft mit dem hoheitlichen Vollzug von Aufgaben betraut ist (§ 3 Abs. 2), sind die Geschäftsführer gemeinsam zur Genehmigung von Erledigungen befugt. § 6 Abs. 2 und 3 ist sinngemäß anzuwenden.
 (2) Es steht den Geschäftsführern jedoch frei, gemeinsam Dienstnehmer der Gesellschaft (§ 16) zur Erledigung bestimmter Angelegenheiten in ihrem Namen zu ermächtigen (Approbationsbefugnis).
-(3) Der hoheitliche Vollzug von Aufgaben wird durch die Geschäftsstellen als Zweigniederlassungen der Gesellschaft wahrgenommen. Die Zahl dieser Geschäftsstellen und ihr örtlicher Wirkungsbereich richten sich nach § 5 Abs. 1 und 2 IESG.
-(4) Im Falle einer Entscheidung in der Sache richtet sich der Rechtszug gegen Bescheide der Gesellschaft nach § 10 IESG. Verfahrensanordnungen können nicht abgesondert angefochten werden. Gegen verfahrensrechtliche Bescheide der Gesellschaft ist eine Beschwerde an das Bundesverwaltungsgericht zulässig.
+(3) Im Falle einer Entscheidung in der Sache richtet sich der Rechtszug gegen Bescheide der Gesellschaft nach § 10 IESG. Verfahrensanordnungen können nicht abgesondert angefochten werden. Gegen verfahrensrechtliche Bescheide der Gesellschaft ist eine Beschwerde an das Bundesverwaltungsgericht zulässig.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40019580","since":"2001-08-01"} -->
@@ -160,10 +159,10 @@ language_status: "official"
 (5) Hat die Gesellschaft Schadenersatzleistungen an den Bund gemäß Abs. 4 erbracht, ist sie berechtigt, nach Maßgabe der §§ 1, 2 Abs. 2 und 3 des Organhaftpflichtgesetzes Rückersatz zu verlangen. Der Rückersatzanspruch verjährt sechs Monate nach Ablauf des Tages, an dem die Gesellschaft den Ersatzanspruch gegenüber dem Bund anerkannt hat oder rechtskräftig zum Ersatz verurteilt worden ist. In diesem Verfahren sind die zum Rückersatz herangezogenen Personen von der Verschwiegenheitspflicht befreit.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40202477","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 19","id":"NOR40240762","since":"2022-07-01","amended_by":"BGBl. I Nr. 218/2021"} -->
 
 **Datenverarbeitung**
-§ 19. (1) Die IEF-Service GmbH und ihre Geschäftsstellen sind zur Verarbeitung folgender personenbezogener Daten ermächtigt, soweit dies für die Vollziehung gesetzlich übertragener Aufgaben erforderlich ist:
+§ 19. (1) Die IEFService GmbH ist zur Verarbeitung folgender personenbezogener Daten ermächtigt, soweit dies für die Vollziehung gesetzlich übertragener Aufgaben erforderlich ist:
 - 1. Stammdaten von Anspruchsberechtigten und Schuldnern:
   - a) Namen (Vor- und Familiennamen),
   - b) Geschlecht,
