@@ -34,31 +34,31 @@ zur Verfügung gestellt.
 § 3. Als Zuwendung werden 100 Euro pro Kind gewährt. Die Unterstützung wird einmalig ausbezahlt und ist nicht rückzahlbar.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40228607","since":"2020-12-16"} -->
+<!-- {"label":"§ 4","id":"NOR40245107","since":"2022-07-01","amended_by":"BGBl. I Nr. 93/2022"} -->
 
 **Berücksichtigung als Einkommen und Pfändungsverbot**
-§ 4. (1) Die Zuwendung gemäß § 1 Z 1 gilt als Leistung im Sinne des § 7 Abs. 4 des Sozialhilfe-Grundsatzgesetzes, BGBl. I Nr. 41/2019, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 108/2019, und ist bei der Prüfung von Ansprüchen oder Befreiungen aufgrund anderer Regelungen nicht als Einkommen zu berücksichtigen.
-(2) Zuwendungen gemäß § 1 Z 1 dürfen weder gepfändet noch verpfändet werden.
+§ 4. (1) Zuwendungen nach diesem Bundesgesetz gelten als Leistung im Sinne des § 7 Abs. 4 und Abs. 5a des Sozialhilfe-Grundsatzgesetzes, BGBl. I Nr. 41/2019, zuletzt geändert durch BGBl. I Nr. 78/2022, und sind bei der Prüfung von Ansprüchen und sonstigen Befreiungen aufgrund anderer Regelungen nicht als Einkommen zu berücksichtigen.
+(2) Zuwendungen nach diesem Bundesgesetz dürfen weder gepfändet noch verpfändet werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40228608","since":"2020-12-16"} -->
+<!-- {"label":"§ 5","id":"NOR40245108","since":"2022-07-01","amended_by":"BGBl. I Nr. 93/2022"} -->
 
 **Energiekostenzuschüsse**
 § 5. (1) Nach Abwicklung der Unterstützungsleistungen gemäß § 1 Z 1 verbleibende Mittel werden im Jahr 2021 zur Finanzierung von Energiekostenzuschüssen des Bundes an Haushalte mit Bezug von Leistungen der Sozialhilfe oder Mindestsicherung eingesetzt.
-(2) Als Zuwendung gemäß § 1 Z 2 können nach Maßgabe der budgetären Mittel maximal 100 Euro pro Haushalt vorgesehen werden. § 4 gilt sinngemäß.
+(2) Als Zuwendung gemäß § 1 Z 2 können nach Maßgabe der budgetären Mittel maximal 100 Euro pro Haushalt vorgesehen werden.-
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40231919","since":"2021-04-01","amended_by":"BGBl. I Nr. 58/2021"} -->
+<!-- {"label":"§ 5a","id":"NOR40245109","since":"2022-07-01","amended_by":"BGBl. I Nr. 93/2022"} -->
 
 **Weitere Mittel zur Bekämpfung pandemiebedingter Armutsfolgen**
 § 5a. (1) Zur Bekämpfung pandemiebedingter Armutsfolgen werden dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz weitere Mittel in Höhe von 26 Millionen Euro bereitgestellt. Aus diesen Mitteln können
 - 1. bis zu 14 Millionen Euro zur weiteren Gewährung von Kinderzuwendungen und
 - 2. 12 Millionen Euro zur Durchführung von Projekten für besonders vulnerable Personengruppen
 eingesetzt werden. Minderausgaben bei Zuwendungen gemäß Z 1 können für Zuwendungen gemäß Z 2 verwendet werden.
-(2) Mit den Zuwendungen gemäß Abs. 1 Z 1 sollen Eltern, die mit 31. Juli 2021 Leistungen der Sozialhilfe oder Mindestsicherung beziehen oder bezogen haben, für ihre Kinder eine weitere einmalige und nicht rückzahlbare Unterstützung zur besseren Bewältigung der Folgen der COVID19-Krise in Höhe von höchstens 200 Euro pro Kind erhalten. § 4 gilt sinngemäß.
+(2) Mit den Zuwendungen gemäß Abs. 1 Z 1 sollen Eltern, die mit 31. Juli 2021 Leistungen der Sozialhilfe oder Mindestsicherung beziehen oder bezogen haben, für ihre Kinder eine weitere einmalige und nicht rückzahlbare Unterstützung zur besseren Bewältigung der Folgen der COVID19-Krise in Höhe von höchstens 200 Euro pro Kind erhalten.
 
 ## § 5b
-<!-- {"label":"§ 5b","id":"NOR40235874","since":"2021-07-27","amended_by":"BGBl. I Nr. 145/2021"} -->
+<!-- {"label":"§ 5b","id":"NOR40245110","since":"2022-07-01","amended_by":"BGBl. I Nr. 93/2022"} -->
 
 **Mittel zur COVID-19-bedingten Delogierungsprävention und Wohnungssicherung**
 § 5b. (1) Zur Durchführung von Projekten zur COVID-19-bedingten Delogierungsprävention und Wohnungssicherung werden dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz für die Jahre 2021 bis 2023 zusätzliche Mittel in Höhe von 24 Millionen Euro zur Verfügung gestellt.
@@ -76,14 +76,15 @@ eingesetzt werden. Minderausgaben bei Zuwendungen gemäß Z 1 können für Zuwen
 - 7. die Geltungsdauer;
 - 8. Berichtspflichten;
 - 9. Maßnahmen zur Vermeidung von Mehrfachförderungen
+(4) Die Stelle, die mit der Abwicklung der Projekte gemäß Abs. 1 beauftragt ist, ist für die Geltungsdauer dieses Bundesgesetzes berechtigt, zum Zweck der Zuerkennung und Auszahlung von Zuwendungen zur Wohnungssicherung oder zum Wohnungswechsel zur Überprüfung der antragstellenden Person Abfragen gemäß § 16a Abs. 4 des Meldegesetzes 1991 (MeldeG), BGBl. Nr. 9/1992, sowie zur Überprüfung der Angaben der antragstellenden Person betreffend aller mit ihr in ihrer Wohnung gemeldeten Personen im Zentralen Melderegister eine Verknüpfungsanfrage im Sinne des § 16a Abs. 3 des Meldegesetzes 1991 mit dem Kriterium Wohnsitz durchzuführen.
 
 ## § 5c
-<!-- {"label":"§ 5c","id":"NOR40242738","since":"2022-03-18","amended_by":"BGBl. I Nr. 17/2022"} -->
+<!-- {"label":"§ 5c","id":"NOR40245111","since":"2022-07-01","amended_by":"BGBl. I Nr. 93/2022"} -->
 
 **Weitere Mittel zur Bekämpfung COVID-19-bedingter Armutsfolgen**
-§ 5c. (1) Zur Bekämpfung der sozialen und armutsrelevanten Folgen der COVID-19-Pandemie und entsprechender Präventionsarbeit werden dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz Budgetmittel zusätzlich zu den im Bundesfinanzgesetz 2022 in der UG 21 vorgesehenen Budgets in Höhe von 10 Millionen Euro zur Verfügung gestellt. Aus diesen Mitteln können insbesondere Projekte zur Unterstützung von Kindern und Jugendlichen, zur Vermeidung von Obdachlosigkeit und zur Versorgungssicherheit durchgeführt werden.
-(2) Dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz werden weitere Mittel zusätzlich zu den im Bundesfinanzgesetz 2022 in der UG 21 vorgesehenen Budgets in Höhe von 44 Millionen Euro bereitgestellt. Damit sollen Haushalte mit Sozialhilfe- oder Mindestsicherungsbezug bei der Bewältigung gestiegener Lebenshaltungskosten, insbesondere beim Heizen, unterstützt werden.
-(3) Als Zuwendung gemäß Abs. 2 werden 300 Euro pro Haushalt gewährt. § 4 gilt sinngemäß. Minderausgaben bei Zuwendungen gemäß Abs. 2 können für Projekte gemäß Abs. 1 verwendet werden und sind jeweils im Bundesfinanzgesetz für diesen Zweck vorzusehen oder gegebenenfalls aus Rücklagen zu entnehmen.
+§ 5c. (1) Zur Bekämpfung der sozialen und armutsrelevanten Folgen der COVID-19-Pandemie und entsprechender Präventionsarbeit werden dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz Budgetmittel in Höhe von 10 Millionen Euro zur Verfügung gestellt. Aus diesen Mitteln können insbesondere Projekte zur Unterstützung von Kindern und Jugendlichen, zur Vermeidung von Obdachlosigkeit und zur Versorgungssicherheit durchgeführt werden.
+(2) Dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz werden weitere Mittel in Höhe von 44 Millionen Euro bereitgestellt. Damit sollen Haushalte mit Sozialhilfe- oder Mindestsicherungsbezug bei der Bewältigung gestiegener Lebenshaltungskosten, insbesondere beim Heizen, unterstützt werden.
+(3) Als Zuwendung gemäß Abs. 2 werden 300 Euro pro Haushalt gewährt. Minderausgaben bei Zuwendungen gemäß Abs. 2 können für Projekte gemäß Abs. 1 verwendet werden und sind jeweils im Bundesfinanzgesetz für diesen Zweck vorzusehen oder gegebenenfalls aus Rücklagen zu entnehmen.
 
 ## § 5d
 <!-- {"label":"§ 5d","id":"NOR40242739","since":"2022-03-18","amended_by":"BGBl. I Nr. 17/2022"} -->
@@ -120,7 +121,7 @@ eingesetzt werden. Minderausgaben bei Zuwendungen gemäß Z 1 können für Zuwen
 § 8. Mit der Vollziehung dieses Gesetzes ist – mit Ausnahme des § 5d – der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz betraut. Mit der Vollziehung des § 5d ist der Bundesminister für Bildung, Wissenschaft und Forschung betraut.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40242740","since":"2022-03-18","amended_by":"BGBl. I Nr. 17/2022"} -->
+<!-- {"label":"§ 9","id":"NOR40245112","since":"2022-07-01","amended_by":"BGBl. I Nr. 93/2022"} -->
 
 **Inkrafttreten**
 § 9. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung folgenden Tag in Kraft.
@@ -128,3 +129,4 @@ eingesetzt werden. Minderausgaben bei Zuwendungen gemäß Z 1 können für Zuwen
 (3) Die §§ 5b und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2021 treten mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft.
 (4) Die §§ 5c, 5d, 6, 7 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 250/2021 treten mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft.
 (5) §§ 5c und 5d in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2022 treten mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft.
+(6) §§ 4, 5 Abs. 2, 5a Abs. 2, 5b Abs. 4 und 5c in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
