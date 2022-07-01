@@ -12113,6 +12113,37 @@ Diese Zuständigkeit wird durch eine später erworbene zusätzliche Anspruchsber
 § 770. (1) § 742c erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2022 tritt rückwirkend mit 21. März 2022 in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft.
 (2) § 718 Abs. 7a in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2022 tritt rückwirkend mit 1. Jänner 2022 in Kraft.
 
+## § 771
+<!-- {"label":"§ 771","id":"NOR40245135","since":"2022-07-01","amended_by":"BGBl. I Nr. 93/2022"} -->
+
+**Teuerungsausgleich**
+§ 771. (1) Ein Teuerungsausgleich in der Höhe von 300 Euro gebührt allen Personen, die im Juni 2022
+- 1. Anspruch auf Ausgleichszulage nach § 292 oder auf Übergangsgeld nach § 306 haben oder
+- 2. Anspruch auf Übergangsgeld nach § 199 haben oder
+- 3. Krankengeld nach § 138 beziehen oder
+- 4. Rehabilitationsgeld nach § 143a beziehen oder
+- 5. Wiedereingliederungsgeld nach § 143d beziehen.
+In den Fällen der Z 3 bis 5 gebührt der Teuerungsausgleich nur dann, wenn die Leistung bereits seit mindestens 30 Tagen durchgehend und in den Fällen der Z 3 und 4 überdies ungeschmälert bezogen wurde. Dabei sind unmittelbar aufeinander folgende Bezüge von Krankengeld, Rehabilitationsgeld und Wiedereingliederungsgeld zusammenzurechnen.
+(2) Der Teuerungsausgleich nach Abs. 1 gebührt auch dann, wenn Krankengeld nach § 41 AlVG in den Monaten Mai und Juni 2022 für mindestens 31 Tage bezogen wurde.
+(3) Der Teuerungsausgleich nach Abs. 1 Z 1 ist kein Pensionsbestandteil, er ist aber zusammen mit der (höchsten) laufenden Pensionszahlung zum 1. September 2022 bzw. zusammen mit dem Übergangsgeld zum 30. September 2022 auszuzahlen.
+(4) Der Teuerungsausgleich nach Abs. 1 Z 2 bis 5 sowie Abs. 2 ist vom Träger der Kranken- bzw. Unfallversicherung bis längstens 1. September 2022 auszuzahlen.
+(5) Der Teuerungsausgleich gilt nicht als Nettoeinkommen im Sinne des § 292 Abs. 3. Vom Teuerungsausgleich sind keine Beiträge zur Krankenversicherung zu entrichten. Er ist von der Einkommensteuer befreit und unpfändbar.
+(6) Der Bund hat den Versicherungsträgern die ausgewiesenen tatsächlichen Kosten für den Teuerungsausgleich nach Abs. 1 Z 2 bis 5 sowie Abs. 2 zu ersetzen.
+(7) Bei Zusammentreffen mehrerer Ansprüche nach Abs. 1 und 2 gebührt der Teuerungsausgleich nur einmal. In diesen Fällen richtet sich die Zuständigkeit zur Entscheidung und Leistung des Teuerungsausgleichs nach der folgenden Rangordnung:
+- 1. Träger, der die Ausgleichszulage nach § 292 oder das Übergangsgeld nach § 306 auszahlt;
+- 2. Träger, der das Krankengeld nach § 138 oder § 41 AlVG auszahlt;
+- 3. Träger, der das Rehabilitationsgeld nach § 143a auszahlt;
+- 4. Träger, der das Wiedereingliederungsgeld nach § 143d auszahlt;
+- 5. Träger, der das Übergangsgeld nach § 199 auszahlt.
+Diese Zuständigkeit wird durch eine später erworbene zusätzliche Anspruchsberechtigung nach Abs. 1 nicht berührt.
+(8) Die Abs. 1 bis 7 sind auch auf den von § 84 BKUVG erfassten Personenkreis anzuwenden.
+
+## § 772
+<!-- {"label":"§ 772","id":"NOR40245136","since":"2022-07-01","amended_by":"BGBl. I Nr. 93/2022"} -->
+
+**Schlussbestimmung zu Art. 1 des Bundesgesetzes BGBl. I Nr. 93/2022**
+§ 772. Die §§ 51 Abs. 1 Z 2, 53a Abs. 1 und 319a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2022 treten mit 1. Jänner 2023 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
