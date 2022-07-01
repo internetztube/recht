@@ -11886,7 +11886,7 @@ Anm. 2: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 <!-- {"label":"§ 747","id":"NOR40244921","since":"2022-07-01","amended_by":"BGBl. I Nr. 92/2022"} -->
 
 **Impfung gegen SARS-CoV-2 im niedergelassenen Bereich**
-§ 747. (1) Die im niedergelassenen Bereich tätigen Ärztinnen und Ärzte, Gruppenpraxen bzw. Primärversorgungseinheiten sowie die selbständigen Ambulatorien sind bis 30. Juni 2022 berechtigt, Impfungen gegen SARS-CoV-2 mit dem vom Bund zur Verfügung gestellten und finanzierten Impfstoff auf Rechnung der Österreichischen Gesundheitskasse durchzuführen.
+§ 747. (1) Die im niedergelassenen Bereich tätigen Ärztinnen und Ärzte, Gruppenpraxen bzw. Primärversorgungseinheiten sowie die selbständigen Ambulatorien sind bis 31. Dezember 2022 berechtigt, Impfungen gegen SARS-CoV-2 mit dem vom Bund zur Verfügung gestellten und finanzierten Impfstoff auf Rechnung der Österreichischen Gesundheitskasse durchzuführen.
 (2) Die Österreichische Gesundheitskasse hat für die Durchführung der Impfung sowie für die Dokumentation ein pauschales Honorar zu bezahlen. Zuzahlungen der Patientinnen und Patienten sind unzulässig. Der Bund hat der Österreichischen Gesundheitskasse die ausgewiesenen tatsächlichen Kosten für das Honorar aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
 (2a) Für den Fall, dass der nach Abs. 1 oder nach § 384 Abs. 1 GSVG, § 378 Abs. 1 BSVG beziehungsweise § 263 Abs. 1 BKUVG vom Bund zur Verfügung gestellte Impfstoff im Wege der öffentlichen Apotheken bezogen wird, hat die Österreichische Gesundheitskasse diesen für ihre Leistung ein Honorar in Höhe von fünf Euro pro Vial (Impffläschchen) zu bezahlen. Abs. 2 letzter Satz ist anzuwenden.
 (2b) Die Österreichische Gesundheitskasse hat den Leistungserbringerinnen und Leistungserbringern nach Abs. 1 sowie den öffentlichen Apotheken für einen Ausdruck aus dem Elektronischen Impfpass bzw. Ausstellung eines Impfzertifikats nach § 4e Abs. 4 Epidemiegesetz 1950 ein Honorar in Höhe von drei Euro zu bezahlen. Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat durch Verordnung nähere Bestimmungen über die Voraussetzungen für die Abrechenbarkeit der Leistung sowie die Anzahl der maximal zu honorierenden Ausdrucke je Quartal festzulegen. Diese darf rückwirkend in Kraft treten. Abs. 2 letzter Satz ist anzuwenden.
@@ -12098,13 +12098,20 @@ Diese Zuständigkeit wird durch eine später erworbene zusätzliche Anspruchsber
 
 **Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 42/2022**
 § 768. (1) § 742b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2022 tritt mit 9. April 2022 in Kraft und mit Ablauf des 30. Juni 2022 außer Kraft. Dauert die COVID-19-Pandemie über den 30. Juni 2022 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung das Außerkrafttreten bis längstens 31. Dezember 2022 verschieben.
-(2) § 742c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2022 tritt rückwirkend mit 21. März 2022 in Kraft und mit Ablauf des 30. September 2022 außer Kraft.
+(2) § 742c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2022 tritt rückwirkend mit 21. März 2022 in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft.
 
 ## § 769
 <!-- {"label":"§ 769","id":"NOR40244696","since":"2022-06-11","amended_by":"BGBl. I Nr. 81/2022"} -->
 
 **Schlussbestimmung zu Art. 1 des Bundesgesetzes BGBl. I Nr. 81/2022**
 § 769. § 759b Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2022 tritt rückwirkend mit 19. März 2022 in Kraft.
+
+## § 770
+<!-- {"label":"§ 770","id":"NOR40244923","since":"2022-07-01","amended_by":"BGBl. I Nr. 92/2022"} -->
+
+**Schlussbestimmung zu Art. 1 des Bundesgesetzes BGBl. I Nr. 92/2022**
+§ 770. (1) § 742c erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2022 tritt rückwirkend mit 21. März 2022 in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft.
+(2) § 718 Abs. 7a in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2022 tritt rückwirkend mit 1. Jänner 2022 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
