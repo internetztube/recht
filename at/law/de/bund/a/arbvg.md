@@ -967,7 +967,7 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
 (2) Betriebsrat und Betriebsinhaber sind berechtigt, an ihre zuständigen kollektivvertragsfähigen Körperschaften das Ersuchen zu richten, einen Vertreter zur Teilnahme an diesen Beratungen zu entsenden, sofern über Betriebsänderungen oder ähnlich wichtige Angelegenheiten, die erhebliche Auswirkung auf die Arbeitnehmer des Betriebes haben, beraten werden soll. Betriebsinhaber und Betriebsrat haben einander gegenseitig rechtzeitig Mitteilung zu machen, um dem anderen Teil die Beiziehung seiner Interessenvertretung zu ermöglichen.
 
 ## § 92a
-<!-- {"label":"§ 92a","id":"NOR40081246","since":"2006-08-12","amended_by":"BGBl. I Nr. 147/2006"} -->
+<!-- {"label":"§ 92a","id":"NOR40245726","since":"2022-07-01","amended_by":"BGBl. I Nr. 115/2022"} -->
 
 **Arbeitsschutz**
 § 92a. (1) Der Betriebsinhaber hat den Betriebsrat in allen Angelegenheiten der Sicherheit und des Gesundheitsschutzes rechtzeitig anzuhören und mit ihm darüber zu beraten. Der Betriebsinhaber ist insbesondere verpflichtet,
@@ -983,7 +983,7 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
 - 6. den Betriebsrat über Auflagen, Vorschreibungen, Bewilligungen und behördliche Informationen auf dem Gebiet des Arbeitnehmerschutzes zu informieren und zu den Informationen, die sich aus den Schutzmaßnahmen und Maßnahmen zur Gefahrenverhütung ergeben, im Voraus anzuhören,
 - 7. den Betriebsrat zu den Informationen über die Gefahren für Sicherheit und Gesundheit sowie über Schutzmaßnahmen und Maßnahmen zur Gefahrenverhütung im Allgemeinen und für die einzelnen Arten von Arbeitsplätzen bzw. Aufgabenbereichen im Voraus anzuhören,
 - 8. den Betriebsrat zur Information der Arbeitgeber von betriebsfremden Arbeitnehmern über die in Z 7 genannten Punkte sowie über die für Erste Hilfe, Brandbekämpfung und Evakuierung gesetzten Maßnahmen, im Voraus anzuhören.
-(3) Der Betriebsinhaber hat mit dem Betriebsrat über die beabsichtigte Bestellung oder Abberufung von Sicherheitsfachkräften, Arbeitsmedizinern sowie von Personen zu beraten, die für die Erste Hilfe, die Brandbekämpfung und Evakuierung zuständig sind, außer wenn die beabsichtigte Maßnahme im Arbeitsschutzausschuß behandelt wird. Der Betriebsrat hat das Recht, das Arbeitsinspektorat zu den Beratungen beizuziehen. Eine ohne Beratung mit dem Betriebsrat oder Behandlung im Arbeitsschutzausschuß vorgenommene Bestellung von Sicherheitsfachkräften und Arbeitsmedizinern ist rechtsunwirksam.
+(3) Der Betriebsinhaber hat mit dem Betriebsrat über die beabsichtigte Bestellung oder Abberufung von Sicherheitsfachkräften, Arbeitsmedizinern sowie von Personen zu beraten, die für die Erste Hilfe, die Brandbekämpfung und Evakuierung zuständig sind weiters über die beabsichtigte Beiziehung eines arbeitsmedizinischen Fachdienstes,, außer wenn die beabsichtigte Maßnahme im Arbeitsschutzausschuß behandelt wird. Der Betriebsrat hat das Recht, das Arbeitsinspektorat zu den Beratungen beizuziehen. Eine ohne Beratung mit dem Betriebsrat oder Behandlung im Arbeitsschutzausschuß vorgenommene Bestellung von Sicherheitsfachkräften und Arbeitsmedizinern ist rechtsunwirksam.
 (4) Der Betriebsrat kann seine Befugnisse nach Abs. 1 Z 1 bis 3 an die im Betrieb bestellten Sicherheitsvertrauenspersonen delegieren. Für die Beschlußfassung gilt § 68. Der Beschluß ist den Sicherheitsvertrauenspersonen sowie dem Betriebsinhaber unverzüglich mitzuteilen und wird erst mit deren Verständigung rechtswirksam.
 (5) Für die Beschlußfassung über die Entsendung von Arbeitnehmervertretern in den Arbeitsschutzausschuß und in den zentralen Arbeitsschutzausschuß gilt § 68.
 
@@ -1146,7 +1146,7 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
 (2) Die Rechtsunwirksamkeit einer entgegen Abs. 1 getroffenen Vereinbarung ist innerhalb einer Woche nach Ablauf der Frist gemäß Abs. 1 schriftlich geltend zu machen. Eine gerichtliche Geltendmachung hat innerhalb von drei Monaten nach Ablauf der Frist gemäß Abs. 1 zu erfolgen.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40191763","since":"2017-03-30","amended_by":"BGBl. I Nr. 37/2017"} -->
+<!-- {"label":"§ 105","id":"NOR40245727","since":"2022-07-01","amended_by":"BGBl. I Nr. 115/2022"} -->
 
 **Anfechtung von Kündigungen**
 § 105. (1) Der Betriebsinhaber hat vor jeder Kündigung eines Arbeitnehmers den Betriebsrat zu verständigen, der innerhalb einer Woche hierzu Stellung nehmen kann.
@@ -1159,7 +1159,7 @@ Ausgenommen von dieser Rechtswirkung sind Kollektivverträge im Sinne des § 18 
   - d) wegen seiner Tätigkeit als Mitglied des Wahlvorstandes, einer Wahlkommission oder als Wahlzeuge;
   - e) wegen seiner Bewerbung um eine Mitgliedschaft zum Betriebsrat oder wegen einer früheren Tätigkeit im Betriebsrat;
   - f) wegen seiner Tätigkeit als Mitglied der Schlichtungsstelle;
-  - g) wegen seiner Tätigkeit als Sicherheitsvertrauensperson, Sicherheitsfachkraft oder Arbeitsmediziner oder als Fach- oder Hilfspersonal von Sicherheitsfachkräften oder Arbeitsmedizinern;
+  - g) wegen seiner Tätigkeit als Sicherheitsvertrauensperson, Sicherheitsfachkraft oder Arbeitsmediziner, als arbeitsmedizinischer Fachdienst oder als Fach- oder Hilfspersonal von Sicherheitsfachkräften oder Arbeitsmedizinern;
   - h) wegen der bevorstehenden Einberufung des Arbeitnehmers zum Präsenz- oder Ausbildungsdienst oder Zuweisung zum Zivildienst (§ 12 Arbeitsplatzsicherungsgesetz 1991, BGBl. Nr. 683);
   - i) wegen der offenbar nicht unberechtigten Geltendmachung vom Arbeitgeber in Frage gestellter Ansprüche aus dem Arbeitsverhältnis durch den Arbeitnehmer;
   - j) wegen seiner Tätigkeit als Sprecher gemäß § 177 Abs. 1
