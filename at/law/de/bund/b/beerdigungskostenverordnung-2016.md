@@ -13,9 +13,9 @@ language_status: "official"
 # Beerdigungskostenverordnung 2016
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40222769","since":"2020-05-01","amended_by":"BGBl. II Nr. 161/2020"} -->
+<!-- {"label":"§ 1","id":"NOR40244811","since":"2022-07-01","amended_by":"BGBl. II Nr. 228/2022"} -->
 
-§ 1. Der Höchstbetrag für gewöhnliche Beerdigungskosten im Sinne des § 159 des Versicherungsvertragsgesetzes – VersVG, BGBl. Nr. 2/1959, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 51/2018, beträgt 15 000 Euro. Beerdigungskosten im Sinne dieser Bestimmung setzen sich zusammen aus den Kosten eines Begräbnisses und den Kosten eines Grabmals.
+§ 1. Der Höchstbetrag für gewöhnliche Beerdigungskosten im Sinne des § 159 des Versicherungsvertragsgesetzes – VersVG, BGBl. Nr. 2/1959, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 51/2018, beträgt 20 000 Euro. Beerdigungskosten im Sinne dieser Bestimmung setzen sich zusammen aus den Kosten eines Begräbnisses und den Kosten eines Grabmals.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40244812","since":"2022-06-16","amended_by":"BGBl. II Nr. 228/2022"} -->
