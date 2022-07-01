@@ -422,7 +422,7 @@ gemäß BGBl. II Nr. 227/2026 ab 1.8.2026: 30 Euro)
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 350 000 Euro sind bei der Neufestsetzung der Gebühren – zusätzlich zu den Änderungen nach Abs. 1 – jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40243700","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40245663","since":"2022-07-01","amended_by":"BGBl. I Nr. 124/2022"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes.
@@ -908,10 +908,13 @@ Zu Z IV:
 | 6. Revisionsrekursverfahren gegen Entscheidungen des Oberlandesgerichts Wien in den Verfahren nach Z 5 | 600 Euro |
 | b. Pauschalgebühren für Berufungen gegen Entscheidungen des Ausschusses der Rechtsanwaltskammer gemäß § 5a, § 30 Abs. 4 und § 34 Abs. 3 RAO | 589 Euro |
 | c. Pauschalgebühren für Berufungen gegen Entscheidungen der Notariatskammer gemäß § 117a Abs. 4 und § 118a Abs. 3 NO | 412 Euro |
-| d. Pauschalgebühren für Rekurse gegen Bescheide der Übernahmekommission gemäß § 30a ÜbG | 18 827 Euro |
+| d. Pauschalgebühren für Rechtsmittelverfahren nach § 30a ÜbG |
+| 1. Rekursverfahren gegen Bescheide der Übernahmekommission | 14 300 Euro |
+| 2. Revisionsrekursverfahren gegen Entscheidungen des Oberlandesgerichts Wien in den Verfahren nach Z 1 | 18 000 Euro |
 **Anmerkungen**
 1. Der Gebührenpflicht nach der Tarifpost 13a lit. d unterliegen nur Rechtsmittel gegen Entscheidungen über den Gegenstand des Verfahrens, nicht gegen Zwischenentscheidungen und Entscheidungen in Zwischenverfahren.
-(Anm.: Z 2 und 3 aufgehoben durch BGBl. I Nr. 156/2015)
+2. Erheben mehrere Parteien gemeinsam ein Rechtsmittel, so ist die Pauschalgebühr nach Tarifpost 13a nur einmal zu entrichten; die Parteien sind zur ungeteilten Hand zahlungspflichtig.
+(Anm.: Z 3 aufgehoben durch BGBl. I Nr. 156/2015)
 4. Wenn der Rechtsmittelwerber wegen Verfahrenshilfe oder aus anderen Gründen (§ 10) von der Entrichtung der Gebühren befreit ist, so ist in zwei- oder mehrseitigen Verfahren der Gegner zur Zahlung dieser Gebühren verpflichtet, soweit ihm die Kosten des Rechtsmittelverfahrens auferlegt sind oder soweit er die Kosten durch Vergleich übernommen hat. Im Zweifel ist die Hälfte der Gebühr einzuheben.
 **VI. Justizverwaltung**
 | Tarifpost | Gegenstand | Höhe der Gebühren |
