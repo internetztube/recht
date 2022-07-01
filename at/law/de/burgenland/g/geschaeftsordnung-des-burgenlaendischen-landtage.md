@@ -46,27 +46,26 @@ Die deutsche Sprache ist die Verhandlungssprache des Landtages und seiner Aussch
 (2) Später eintretende Landtagsabgeordnete leisten über Aufforderung des Präsidenten des Landtages die Angelobung bei ihrem Eintritt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40016935","since":"2015-01-01","amended_by":"LGBl. Nr. 5/2015"} -->
+<!-- {"label":"§ 5","id":"LBG40022598","since":"2022-07-01","amended_by":"LGBl. Nr. 43/2020"} -->
 
 **§ 5**
 **Wahl der Präsidenten des Landtages**
 (1) Der Landtag wählt aus seiner Mitte den Präsidenten, den Zweiten Präsidenten und den Dritten Präsidenten. Die Präsidenten bleiben auch nach Ablauf der Gesetzgebungsperiode oder nach Auflösung des Landtages im Amt, bis der neue Landtag die neuen Präsidenten gewählt hat.
-(2) Der Präsident, der Zweite Präsident und der Dritte Präsident werden vom Landtag mit einfacher Stimmenmehrheit auf Grund eines gemeinsamen Wahlvorschlages jener Parteien gewählt, denen nach den Grundsätzen der Verhältniswahl ein Präsident zukommt; der Wahlvorschlag muß jeweils von mehr als der Hälfte der Landtagsabgeordneten dieser Parteien unterfertigt sein.
-(3) Wird ein gemeinsamer Wahlvorschlag nicht eingebracht oder erhält er nicht die erforderliche Stimmenanzahl, so sind der Präsident, der Zweite Präsident und der Dritte Präsident nach den Bestimmungen der Absätze 4 bis 8 zu wählen.
-(4) Der Präsident wird vom Landtag mit einfacher Stimmenmehrheit gewählt. Wahlvorschlagsberechtigt sind dabei - bis zur Erzielung der erforderlichen Stimmenanzahl - diejenigen Parteien, denen nach dem Grundsatz der Verhältniswahl (Methode nach d`Hondt) ein Präsident zukommt, in der Reihenfolge absteigender Mandatsstärke; bei gleicher Mandatsstärke ist die Stimmenanzahl nach dem Ergebnis der letzten Landtagswahl maßgeblich. Dieses Verfahren ist im Falle der Nichterzielung der erforderlichen Stimmenanzahl einmal zu wiederholen. Erhält auch keiner dieser Wahlvorschläge die erforderliche Stimmenanzahl, dann wird der Präsident in einem weiteren Wahlgang aufgrund eines Wahlvorschlages der mandatsstärksten, bei gleicher Mandatsstärke von der nach dem Ergebnis der letzten Landtagwahl an Stimmen stärksten Partei mit einfacher Stimmenmehrheit gewählt.
+(2) Der Präsident, der Zweite Präsident und der Dritte Präsident werden vom Landtag mit einfacher Stimmenmehrheit auf Grund eines gemeinsamen Wahlvorschlages jener Parteien gewählt, denen nach den Absätze 4 bis 7 ein Präsident zukommt; der Wahlvorschlag muß jeweils von mehr als der Hälfte der Landtagsabgeordneten dieser Parteien unterfertigt sein.
+(3) Wird ein gemeinsamer Wahlvorschlag nicht eingebracht oder erhält er nicht die erforderliche Stimmenanzahl, so sind der Präsident, der Zweite Präsident und der Dritte Präsident nach den Bestimmungen der Absätze 4 bis 7 zu wählen.
+(4) Der Präsident wird auf Grund eines Wahlvorschlages der an Mandaten stärksten, bei gleicher Mandatsstärke von der nach dem Ergebnis der letzten Landtagswahl an Stimmen stärksten Partei gewählt. Der Präsident ist gewählt, wenn der Wahlvorschlag mindestens zwei Drittel der Anzahl an Stimmen, bezogen auf die Zahl der Landtagsabgeordneten jener Partei, die den Wahlvorschlag eingebracht hat, erhält. Erhält dieser Wahlvorschlag nicht die erforderliche Stimmenanzahl, dann wird der Präsident in einem gesonderten Wahlgang ohne Bindung an diesen Wahlvorschlag mit einfacher Stimmenmehrheit gewählt.
 (5) Der Zweite Präsident wird auf Grund eines Wahlvorschlages der an Mandaten zweitstärksten, bei gleicher Mandatsstärke von der nach dem Ergebnis der letzten Landtagswahl an Stimmen zweitstärksten Partei gewählt. Der Zweite Präsident ist gewählt, wenn der Wahlvorschlag mindestens zwei Drittel der Anzahl an Stimmen, bezogen auf die Zahl der Landtagsabgeordneten jener Partei, die den Wahlvorschlag eingebracht hat, erhält. Erhält dieser Wahlvorschlag nicht die erforderliche Stimmenanzahl, dann wird der Zweite Präsident in einem gesonderten Wahlgang ohne Bindung an diesen Wahlvorschlag mit einfacher Stimmenmehrheit gewählt.
-(6) Die Erstattung des Wahlvorschlages für den Zweiten Präsidenten obliegt jedoch der an Mandaten stärksten, bei gleicher Mandatsstärke der nach dem Ergebnis der letzten Landtagswahl an Stimmen stärksten Partei, sofern sie nicht den Präsidenten stellt. Für das Wahlverfahren ist Absatz 5 anzuwenden.
-(7) Der Dritte Präsident wird in sinngemäßer Anwendung des § 8 Absatz 7 der Geschäftsordnung des Burgenländischen Landtages LGBl. Nr. 47/1981 in der Fassung LGBl. Nr. 76/2013 gewählt.
-(8) Erstattet eine Partei, der nach den Bestimmungen der vorhergehenden Absätze ein Präsident zukommt, keinen oder nur einen ungültigen Wahlvorschlag, dann wird der betreffende Präsident auf Vorschlag der übrigen anspruchsberechtigten Parteien in der Reihenfolge absteigender Mandatsstärke (bei gleicher Mandatsstärke in der Reihenfolge absteigender Stimmenanzahl nach dem Ergebnis der letzten Landtagswahl) mit einfacher Stimmenmehrheit gewählt.
-(9) Gehört ein nach den Bestimmungen der vorhergehenden Absätze gewählter Präsident nicht derjenigen Partei an, aufgrund deren Wahlvorschlag er gewählt wurde, so wird sein Amt dieser Partei zugerechnet.
+(6) Der Dritte Präsident wird in sinngemäßer Anwendung des § 8 Absatz 7 der Geschäftsordnung des Burgenländischen Landtages LGBl. Nr. 47/1981 in der Fassung LGBl. Nr. 76/2013 gewählt.
+(7) Erstattet eine Partei, der nach den Bestimmungen der vorhergehenden Absätze ein Präsident zukommt, keinen oder nur einen ungültigen Wahlvorschlag, dann wird der betreffende Präsident auf Vorschlag der übrigen anspruchsberechtigten Parteien in der Reihenfolge absteigender Mandatsstärke (bei gleicher Mandatsstärke in der Reihenfolge absteigender Stimmenanzahl nach dem Ergebnis der letzten Landtagswahl) mit einfacher Stimmenmehrheit gewählt.
+(8) Gehört ein nach den Bestimmungen der vorhergehenden Absätze gewählter Präsident nicht derjenigen Partei an, aufgrund deren Wahlvorschlag er gewählt wurde, so wird sein Amt dieser Partei zugerechnet.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG12006034","since":"1996-07-27","amended_by":"LGBl. Nr. 44/1996"} -->
+<!-- {"label":"§ 6","id":"LBG40022599","since":"2022-07-01","amended_by":"LGBl. Nr. 43/2020"} -->
 
 **§ 6**
 **Abberufung der Präsidenten des Landtages**
 (1) Der Landtag kann den Präsidenten, den Zweiten Präsidenten sowie den Dritten Präsidenten auf Grund eines Mißtrauensantrages durch Beschluß abberufen.
-(2) Ein Mißtrauensantrag gegen den Präsidenten kann gültig nur von mindestens der Hälfte der Mitglieder des Landtages gestellt werden. Ein Mißtrauensantrag gegen den Zweiten und Dritten Präsidenten kann gültig nur von mehr als der Hälfte der Landtagsabgeordneten jener Parteien gestellt werden, über deren Wahlvorschlag sie gewählt wurden.
+(2) Ein Mißtrauensantrag gegen den Präsidenten wie auch gegen den Zweiten und Dritten Präsidenten kann gültig nur von mehr als der Hälfte der Landtagsabgeordneten jener Parteien gestellt werden, über deren Wahlvorschlag sie gewählt wurden.
 (3) Ein Beschluß, mit dem der Präsident abberufen wird, kann nur bei Anwesenheit von mindestens der Hälfte der Mitglieder des Landtages und mit einfachen Mehrheit der abgegebenen Stimmen gefaßt werden. Ein Beschluß, mit dem der Zweite und Dritte Präsident abberufen wird, kann nur mit einer Mehrheit von mindestens zwei Dritteln der Anzahl der Stimmen, bezogen auf die Zahl der Landtagsabgeordneten jener Parteien, über deren Wahlvorschlag sie gewählt wurden, gefaßt werden.
 (4) Wurde der Zweite oder der Dritte Präsident in einem gesonderten Wahlgang ohne Bindung an einen Wahlvorschlag gewählt, kann ein Beschluß, mit dem ein so gewählter Präsident abberufen wird, gültig nur bei Anwesenheit von mindestens der Hälfte der Landtagsabgeordneten und mit einfacher Mehrheit der abgegebenen Stimmen gefaßt werden.
 
@@ -871,14 +870,14 @@ Wortmeldungen werden ab Beginn der Sitzung entgegengenommen.
 (6) Bei Stimmengleichheit gilt der Antrag als abgelehnt.
 
 ## § 74
-<!-- {"label":"§ 74","id":"LBG40016944","since":"2015-07-09","amended_by":"LGBl. Nr. 5/2015"} -->
+<!-- {"label":"§ 74","id":"LBG40022613","since":"2022-07-01","amended_by":"LGBl. Nr. 43/2020"} -->
 
 **§ 74**
 **Durchführung von Wahlen**
 (1) Jede Wahl wird im Landtag mit Stimmzetteln vorgenommen und mit der einfachen Mehrheit der abgegebenen gültigen Stimmen entschieden.
 (2) Die Landtagsabgeordneten werden zur Hinterlegung des Wahlzettels in den Urnen namentlich aufgerufen und gezählt. Wer beim Aufruf seines Namens nicht anwesend ist, darf nachträglich keinen Wahlzettel abgeben. Stimmt die Zahl der Wahlzettel mit der der wirklich Stimmenden nicht überein, so ist die Wahl zu wiederholen, falls die überzähligen Stimmen das Ergebnis der Wahl beeinflussen könnten.
 (3) Leere Stimmzettel sind ungültig.
-(4) Bei Wahlen gemäß § 5 Abs. 5 zweiter Satz, § 38 Abs. 3, § 50a, § 50b und § 78 Abs. 1 Z 2 werden nur die Abgeordneten derjenigen Partei namentlich aufgerufen, die einen gültigen Wahlvorschlag eingebracht hat.
+(4) Bei Wahlen gemäß § 5 Abs. 4 zweiter Satz, § 5 Abs. 5 zweiter Satz, § 38 Abs. 3, § 50a, § 50b und § 78 Abs. 1 Z 2 werden nur die Abgeordneten derjenigen Partei namentlich aufgerufen, die einen gültigen Wahlvorschlag eingebracht hat.
 
 ## § 75
 <!-- {"label":"§ 75","id":"LBG12002474","since":"1982-10-04"} -->
