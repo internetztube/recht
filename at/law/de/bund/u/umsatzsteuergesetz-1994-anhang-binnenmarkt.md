@@ -13,7 +13,7 @@ language_status: "official"
 # Umsatzsteuergesetz 1994 – Anhang (Binnenmarkt)
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40143628","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"Art. 1","id":"NOR40246185","since":"2022-07-01","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Innergemeinschaftlicher Erwerb**
 Art. 1. (1) Der Umsatzsteuer unterliegt auch der innergemeinschaftliche Erwerb im Inland gegen Entgelt.
@@ -28,7 +28,7 @@ Art. 1. (1) Der Umsatzsteuer unterliegt auch der innergemeinschaftliche Erwerb i
 (3) Als innergemeinschaftlicher Erwerb gegen Entgelt gilt:
 - 1. das Verbringen eines Gegenstandes des Unternehmens aus dem übrigen Gemeinschaftsgebiet in das Inland durch einen Unternehmer zu seiner Verfügung, ausgenommen zu einer nur vorübergehenden Verwendung, auch wenn der Unternehmer den Gegenstand in das Gemeinschaftsgebiet eingeführt hat. Der Unternehmer gilt als Erwerber.
 Eine vorübergehende Verwendung liegt vor, wenn der Unternehmer den Gegenstand verwendet:
-  - a) zur Ausführung einer Werklieferung oder einer Lieferung, bei der sich der Lieferort nach Art. 3 Abs. 3 bestimmt;
+  - a) zur Ausführung einer Werklieferung oder einer Lieferung, bei der sich der Lieferort nach Art. 3 Abs. 3 oder § 3 Abs. 8a bestimmt;
   - b) zur Ausführung einer Lieferung, deren Lieferort sich nach § 3 Abs. 11 bestimmt;
   - c) zur Ausführung einer gemäß § 7 oder gemäß Art. 7 steuerfreien Lieferung;
 (Anm.: lit. d aufgehoben durch BGBl. Nr. 756/1996)
@@ -37,7 +37,7 @@ Eine vorübergehende Verwendung liegt vor, wenn der Unternehmer den Gegenstand v
   - g) während höchstens 24 Monaten, wenn für die Einfuhr des gleichen Gegenstands aus einem Drittland im Hinblick auf eine vorübergehende Verwendung die Regelung über die vollständige Befreiung von Eingangsabgaben bei der vorübergehenden Einfuhr gelten würde;
   - h) zur Ausführung einer Lieferung von Gas über ein Erdgasnetz im Gebiet der Gemeinschaft oder ein an ein solches Netz angeschlossenes Netz, von Elektrizität oder von Wärme oder Kälte über Wärme- oder Kältenetze, wenn sich der Ort dieser Lieferungen nach § 3 Abs. 13 oder 14 bestimmt.
 Bei Wegfall der unter lit. a bis g genannten Bedingungen gilt die Verbringung in diesem Zeitpunkt als erfolgt;
-(Anm.: Z 2 aufgehoben durch BGBl. Nr. 756/1996)
+- 2. das Verbringen eines Gegenstandes in das Inland, der nicht gemäß den allgemeinen Besteuerungsbedingungen des Binnenmarkts eines Mitgliedstaats gekauft wurde, durch die inländischen Streitkräfte, die an einer Verteidigungsanstrengung teilnehmen, die zur Durchführung einer Tätigkeit der Union im Rahmen der Gemeinsamen Sicherheits- und Verteidigungspolitik unternommen wird, zum Gebrauch oder Verbrauch dieser Streitkräfte oder ihres zivilen Begleitpersonals.
 (4) Ein innergemeinschaftlicher Erwerb im Sinne der Abs. 2 und 3 liegt nicht vor, wenn die folgenden Voraussetzungen erfüllt sind:
 - 1. Der Erwerber ist
   - a) ein Unternehmer, der nur steuerfreie Umsätze ausführt, die zum Ausschluß vom Vorsteuerabzug führen,
@@ -57,10 +57,11 @@ soweit diese Fahrzeuge zur Personen- oder Güterbeförderung bestimmt sind.
 - 1. Landfahrzeug nicht mehr als 6 000 Kilometer zurückgelegt hat,
 - 2. Wasserfahrzeug nicht mehr als 100 Betriebsstunden auf dem Wasser zurückgelegt hat,
 - 3. Luftfahrzeug nicht länger als 40 Betriebsstunden genutzt worden ist.
-Erwerb durch diplomatische Missionen und zwischenstaatliche Einrichtungen
+Erwerb durch diplomatische Missionen, zwischenstaatliche Einrichtungen und Streitkräfte im Rahmen der Gemeinsamen Sicherheits- und Verteidigungspolitik
 (10) Ein innergemeinschaftlicher Erwerb im Sinne des Abs. 1 liegt nicht vor, wenn ein Gegenstand bei einer Lieferung aus dem Gebiet eines anderen Mitgliedstaates in das Inland gelangt und die Erwerber folgende Einrichtungen sind, soweit sie nicht Unternehmer sind oder den Gegenstand nicht für ihr Unternehmen erwerben:
 - 1. im Inland ansässige ständige diplomatische Missionen und berufskonsularische Vertretungen oder
-- 2. im Inland ansässige zwischenstaatliche Einrichtungen.
+- 2. im Inland ansässige zwischenstaatliche Einrichtungen oder
+- 3. Streitkräfte anderer Mitgliedstaaten, die im Inland an einer Verteidigungsanstrengung teilnehmen, die zur Durchführung einer Tätigkeit der Union im Rahmen der Gemeinsamen Sicherheits- und Verteidigungspolitik unternommen wird.
 Diese Einrichtungen gelten nicht als Erwerber im Sinne des Abs. 2 Z 2. Die Abs. 7 bis 9 bleiben unberührt.
 
 ## Art. 1a
@@ -140,11 +141,11 @@ Art. 3a. (1) Die Beförderung eines Gegenstandes, die in dem Gebiet eines Mitgli
   - 2. Der Unternehmer kann auf die Anwendung von Z 1 verzichten. Der Verzicht bindet ihn für mindestens zwei Kalenderjahre. Art. 3 Abs. 6 ist sinngemäß anzuwenden.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR40143630","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"Art. 4","id":"NOR40246182","since":"2022-07-01","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Bemessungsgrundlage**
 Art. 4. (1) Bei dem innergemeinschaftlichen Erwerb sind Verbrauchsteuern, die vom Erwerber geschuldet oder entrichtet werden, in die Bemessungsgrundlage (Entgelt) einzubeziehen.
-(2) Der Umsatz wird bei Verbringen eines Gegenstandes im Sinne des Art. 1 Abs. 3 Z 1 und Art. 3 Abs. 1 Z 1 gemäß § 4 Abs. 8 lit. a bemessen.
+(2) Der Umsatz wird bei Verbringen eines Gegenstandes im Sinne des Art. 1 Abs. 3 und Art. 3 Abs. 1 Z 1 gemäß § 4 Abs. 8 lit. a bemessen.
 (3) § 4 Abs. 9 gilt auch für den innergemeinschaftlichen Erwerb.
 
 ## Art. 6
