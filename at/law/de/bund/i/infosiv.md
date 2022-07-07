@@ -190,25 +190,23 @@ language_status: "official"
 (2) Der Leiter der aufbewahrenden Stelle einer Information hat festzulegen, wann eine klassifizierte Information zu vernichten ist. Erfolgt keine Festlegung, so ist die Information nach sieben Jahren zu skartieren.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40204139","since":"2018-06-21","amended_by":"BGBl. II Nr. 131/2018"} -->
+<!-- {"label":"§ 16","id":"NOR40245336","since":"2022-07-07","amended_by":"BGBl. II Nr. 268/2022"} -->
 
 **Maßnahmen zum Schutz des Austausches klassifizierter Informationen für Galileo PRS**
-§ 16. (1) Die gemäß § 8 InfoSiG beim Bundeskanzleramt eingerichtete Informationssicherheitskommission nimmt, mit Ausnahme der Aufgaben gemäß Abs. 3, in Österreich die Agenden der Galileo Public Regulated Service Behörde (PRS Behörde) gemäß Beschluss 1104/2011/EU über die Regelung des Zugangs zum öffentlichen regulierten Dienst, der von dem weltweiten Satellitennavigationssystem bereitgestellt wird, das durch das Programm Galileo eingerichtet wurde, ABl. Nr. L 287 vom 04.11.2011 S. 1, wahr.
-(2) Die Informationssicherheitskommission hat eine Arbeitsgruppe zur Vorbereitung der Entscheidungen in den Angelegenheiten gemäß Abs. 1 einzurichten, in die jeder Informationssicherheitsbeauftragte einen Vertreter entsenden kann.
-(3) Das Bundesministerium für Landesverteidigung nimmt die technischen und operativen Aufgaben der PRS Behörde wahr. Hierzu gehören insbesondere:
-- 1. Sicherstellung der nationalen Betriebssicherheit der für das PRS-System erforderlichen Komponenten;
-- 2. Management von Sicherheitsrisiken der PRS-Nutzergruppen;
-- 3. Sicherstellung und Betrieb der erforderlichen innerstaatlichen Infrastrukturen und des Informationsmanagements sowie der internationalen Verbindungen zu entsprechenden Akteuren;
-- 4. Technische Betreuung der PRS-Nutzergruppen in Kooperation mit dem GSMC (Galileo Security Monitoring Centre) und gemäß nationaler Vorgaben;
-- 5. Entwurf und Umsetzung operationeller Konzepte und Prozeduren für die Verwendung von PRS im Zusammenwirken mit der Informationssicherheitskommission;
-- 6. Management der PRS-Schlüssel und anderer damit zusammenhängender Verschlusssachen und deren Verteilung;
-- 7. Erarbeitung von Berichtsprozeduren im Zusammenwirken mit der Informationssicherheitskommission.
+§ 16. (1) In Österreich nimmt die Agenden der Galileo Public Regulated Service Behörde (PRS Behörde) gemäß Beschluss 1104/2011/EU über die Regelung des Zugangs zum öffentlichen regulierten Dienst, der von dem weltweiten Satellitennavigationssystem bereitgestellt wird, das durch das Programm Galileo eingerichtet wurde, ABl. Nr. L 287 vom 04.11.2011 S. 1, das Bundeskanzleramt wahr.
+(2) Die gemäß § 8 InfoSiG beim Bundeskanzleramt eingerichtete Informationssicherheitskommission ist über alle Belange, die die Informationssicherheit in diesem Zusammenhang betreffen, regelmäßig zu informieren und zu hören.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40204138","since":"2018-06-21","amended_by":"BGBl. II Nr. 131/2018"} -->
 
 **Kontrolle**
 § 17. Das System der Informationssicherheit ist durch den jeweiligen Informationssicherheitsbeauftragten einmal jährlich nachweislich zu überprüfen oder überprüfen zu lassen. Dabei ist insbesondere die Vollständigkeit der Aufzeichnungen, die Sicherheit der Behältnisse, das Schlüsselsystem und die Sicherungsmaßnahmen von Kommunikations- und Informationssystemen einer Überprüfung zu unterziehen. Liegen Informationen der Klassifizierungsstufe GEHEIM oder STRENG GEHEIM vor, so ist eine vollständige Überprüfung der Vorgänge des abgelaufenen Jahres vorzunehmen.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40245337","since":"2022-07-07","amended_by":"BGBl. II Nr. 268/2022"} -->
+
+**Inkrafttreten**
+§ 18. § 16 in der Fassung BGBl. II Nr. 268/2022, tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40137139","since":"2012-03-15","amended_by":"BGBl. II Nr. 67/2012"} -->
