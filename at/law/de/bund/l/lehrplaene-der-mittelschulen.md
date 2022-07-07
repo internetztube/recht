@@ -25,7 +25,7 @@ language_status: "official"
 - 5. Lehrplan der Abteilungen für den Unterricht in slowenischer Sprache, die in Mittelschulen mit deutscher Unterrichtssprache eingerichtet sind (Anlage 5).
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR40226179","since":"2020-09-01","amended_by":"BGBl. II Nr. 379/2020"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40245338","since":"2022-07-07","amended_by":"BGBl. II Nr. 267/2022"} -->
 
 § 2. (1) Diese Verordnung sowie die Anlagen zu dieser Verordnung (mit Ausnahme der Lehrpläne für den Religionsunterricht) treten mit 1. September 2012 in Kraft und finden auf
 - 1. die jeweils ersten Klassen der Hauptschulen, die gemäß § 130a Abs. 1 und 3 des Schulorganisationsgesetzes als Mittelschulen geführt werden, schulstufenweise aufsteigend Anwendung,
@@ -41,6 +41,9 @@ language_status: "official"
 - 3. Anlage 1 Vierter Teil Z 2 hinsichtlich der Stundentafeln und der Fußnote *10, Anlage 2 Vierter Teil Z 2, Anlage 3 Vierter Teil Z 2, Anlage 4 Vierter Teil Z 2 sowie Anlage 5 Vierter Teil Z 2 hinsichtlich der Stundentafeln und der Fußnote *10 treten hinsichtlich der 1. und 2. Klassen mit 1. September 2018 und hinsichtlich der weiteren Klassen jeweils mit 1. September der Folgejahre klassenweise aufsteigend in Kraft.
 (6) Anlage 1, 2, 3 und 4, jeweils Vierter und Sechster Teil, in der Fassung der Verordnung BGBl. II Nr. 230/2018 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (7) Der Titel, die Überschrift des Artikel 1, § 1, die Überschrift der Anlage 1, Anlage 1 Erster Teil Z 2, Zweiter Teil Z 4 bis 6, Dritter Teil Z 2, Vierter Teil Z 2 und 3, Fünfter Teil lit. A und Sechster Teil lit. A, die Überschrift der Anlage 2, Anlage 2 Vierter Teil Z 1 bis 3 und Sechster Teil lit. A, die Überschrift der Anlage 3, Anlage 3 Vierter Teil Z 1 bis 3, die Überschrift der Anlage 4, Anlage 4 Vierter Teil Z 1 bis 3 und Sechster Teil lit. A, die Überschrift der Anlage 5 sowie Anlage 5 Vierter Teil Z 2 und Sechster Teil lit. A in der Fassung der Verordnung BGBl. II Nr. 379/2020 treten mit 1. September 2020 in Kraft.
+(8) Die nachfolgenden Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 267/2022 treten wie folgt in Kraft:
+- 1. Die Überschrift des Abschnittes B in Anlage 1 Sechster Teil tritt mit Ablauf des Tages der Kundmachung in Kraft;
+- 2. Anlage 1 Dritter Teil Z 3, Vierter Teil Z 1 und 2 und Sechster Teil Abschnitt A und B sowie die Anlagen 2, 3, 4 und 5, jeweils Vierter Teil Z 1 und 2, treten hinsichtlich der 1., 2. und 3. Klasse mit 1. September 2022 und hinsichtlich der 4. Klasse mit 1. September 2023 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40140153","since":"2012-05-31"} -->
@@ -50,7 +53,7 @@ language_status: "official"
 Die im Fünften Teil der Anlage 1 enthaltenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 36/2012, bekannt gemacht.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40226180","since":"2020-09-01","amended_by":"BGBl. II Nr. 379/2020"} -->
+<!-- {"label":"Anl. 1","id":"NOR40245344","since":"2022-07-07","amended_by":"BGBl. II Nr. 267/2022"} -->
 
 **Anlage 1**
 **LEHRPLAN DER MITTELSCHULE**
@@ -2459,7 +2462,7 @@ Unfallvorsorgemaßnahmen im Wohn-, Arbeits- und Freizeitbereich anwenden bzw. ke
 Bedürfnisse, Werte und Normen für die persönliche Lebensgestaltung reflektieren. Einstellungen und Verhaltensweisen, die der sozialen Integration dienlich sind, entwickeln.
 **Erweiterungsbereich:**
 Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt „Kern- und Erweiterungsbereich“ im dritten Teil).
-**B. Verbindliche Übungen**
+**B. VERBINDLICHE ÜBUNGEN**
 **BERUFSORIENTIERUNG**
 **Bildungs- und Lehraufgabe:**
 Berufsorientierung findet viele Ansatzpunkte in den anderen Unterrichtsgegenständen, verfolgt jedoch darüber hinausgehende, eigenständige Ziele.
