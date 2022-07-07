@@ -93,7 +93,7 @@ ___________________________
 3 Im Schuljahr 2017/18 kann durch die unterrichtende Lehrerin oder den unterrichtenden Lehrer für die 5. und 6. Klasse auch folgende Regelung festgelegt werden: „Gesamtdauer pro Unterrichtsjahr: 200 bis 400 Minuten; Anzahl der Schularbeiten pro Unterrichtsjahr: 3 bis 5, mindestens eine Schularbeit pro Semester; Dauer pro Schularbeit: 50 bis 100 Minuten“
 
 ## Art. 3 § 2
-<!-- {"label":"Art. 3 § 2","id":"NOR40238112","since":"2021-09-29","amended_by":"BGBl. II Nr. 411/2021"} -->
+<!-- {"label":"Art. 3 § 2","id":"NOR40245349","since":"2022-07-07","amended_by":"BGBl. II Nr. 267/2022"} -->
 
 § 2. (1) Die Aufhebung des Artikel I § 2, Artikel II und die Änderungen der Anlagen dieser Verordnung durch die Verordnung BGBl. Nr. 555/1993 treten mit 1. September 1993 in Kraft.
 (2) Die Anlage A dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 699/1994 tritt wie folgt in Kraft:
@@ -167,6 +167,7 @@ Schularbeiten treten mit Ablauf des 31. August 2004 außer Kraft;
 - 1. Artikel I § 1 Z 10 und Anlage A/ThNa treten mit 1. September 2022 in Kraft;
 - 2. Anlage A/lF Vierter Teil Z 1 tritt hinsichtlich der 1. Klassen mit 1. September 2022 und hinsichtlich der weiteren Klassen jeweils mit 1. September der Folgejahre klassenweise aufsteigend in Kraft;
 - 3. Anlage A/lF Vierter Teil Z 2 lit. a tritt hinsichtlich der 5. Klassen mit 1. September 2022 und hinsichtlich der weiteren Klassen jeweils mit 1. September der Folgejahre klassenweise aufsteigend in Kraft.
+(29) Anlage A Dritter Teil Z 3, Vierter Teil Abschnitt 1 und Sechster Teil Abschnitt A und B, die Anlagen A/w, A/sl, A/lF und A/ThNA, jeweils Vierter Teil Abschnitt 1, sowie die Anlagen A/m1, A/m2, A/m3 und A/sp, jeweils Vierter Teil Abschnitt Unterstufe, in der Fassung der Verordnung BGBl. II Nr. 267/2022 treten hinsichtlich der 1., 2. und 3. Klasse mit 1. September 2022 und hinsichtlich der 4. Klasse mit 1. September 2023 in Kraft.
 
 ## Art. 3 § 3
 <!-- {"label":"Art. 3 § 3","id":"NOR40070508","since":"1993-02-27","amended_by":"BGBl. Nr. 146/1993"} -->
