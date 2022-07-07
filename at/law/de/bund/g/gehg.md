@@ -502,7 +502,7 @@ gebühren dem Beamten abweichend vom § 15 Abs. 2 bis 5 keine pauschalierten Neb
 (3) Abs. 1 erster Satz gilt nicht für die Leistung von Journaldiensten gemäß § 155 Abs. 5a BDG 1979. Auf die Bemessung der hiefür gebührenden Journaldienstzulage sind die Grundsätze des § 16 anzuwenden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40093421","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
+<!-- {"label":"§ 16","id":"NOR40249889","since":"2022-07-07","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Überstundenvergütung**
 § 16. (1) Dem Beamten gebührt für Überstunden,
@@ -514,10 +514,8 @@ ausgeglichen werden, eine Überstundenvergütung.
 - 2. im Fall des § 49 Abs. 4 Z 3 oder Abs. 5 Z 3 BDG 1979 den Überstundenzuschlag.
 (3) Die Grundvergütung für die Überstunde ist durch die Teilung des die Bemessungsgrundlage bildenden Betrages durch die 4,33fache Anzahl der für den Beamten gemäß § 48 Abs. 2 BDG 1979 geltenden Wochenstundenzahl zu ermitteln. Die Bemessungsgrundlage besteht aus dem Gehalt zuzüglich einer allfälligen im § 15 Abs. 3 angeführten Zulage des Beamten.
 (4) Der Überstundenzuschlag beträgt
-- 1. für Überstunden gemäß § 49 Abs. 4 BDG 1979
-  - a) außerhalb der Nachtzeit 50%,
-  - b) während der Nachtzeit (22.00 bis 6.00 Uhr) 100% und
-- 2. für Überstunden gemäß § 49 Abs. 5 BDG 1979 25%
+- 1. außerhalb der Nachtzeit 50%,
+- 2. während der Nachtzeit (22.00 bis 6.00 Uhr) 100%
 der Grundvergütung.
 (5) Die Überstundenvergütung gebührt bereits vor Ablauf der im § 49 Abs. 8 BDG 1979 angeführten Frist, wenn feststeht, daß ein Freizeitausgleich bis zum Ablauf dieser Frist nicht möglich sein wird.
 (6) Abrechnungszeitraum für die Überstundenvergütung ist das Kalendervierteljahr. Die im Kalendervierteljahr geleisteten Überstunden sind zusammenzuzählen. Für Bruchteile von Überstunden gemäß § 49 Abs. 4 Z 2 und 3 BDG 1979, die sich dabei ergeben, gebührt dem Beamten der verhältnismäßige Teil der Überstundenvergütung.
