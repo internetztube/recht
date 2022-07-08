@@ -34,7 +34,7 @@ language_status: "official"
 sofern der Handel nicht für das Privatvermögen erfolgt;
 - 7a. der Handel auf eigene oder fremde Rechnung mit Finanzinstrumenten gemäß § 1 Z 7 lit. e bis g, j und k Wertpapieraufsichtsgesetz 2018 – WAG 2018, BGBl. I Nr. 107/2017, ausgenommen der Handel durch Personen gemäß § 2 Abs. 1 Z 6, 12 und 13 WAG 2018 sowie der Handel, sofern dieser für das Privatvermögen erfolgt,
 - 8. die Übernahme von Bürgschaften, Garantien und sonstigen Haftungen für andere, sofern die übernommene Verpflichtung auf Geldleistungen lautet (Garantiegeschäft);
-- 9. die Ausgabe von Pfandbriefen, Kommunalschuldverschreibungen und fundierten Bankschuldverschreibungen und die Veranlagung des Erlöses nach den hiefür geltenden besonderen Rechtsvorschriften (Wertpapieremissionsgeschäft);
+- 9. die Ausgabe von gedeckten Schuldverschreibungen nach dem Pfandbriefgesetz – PfandBG, BGBl. I Nr. 199/2021 (Wertpapieremissionsgeschäft);
 - 10. die Ausgabe anderer festverzinslicher Wertpapiere zur Veranlagung des Erlöses in anderen Bankgeschäften (sonstiges Wertpapieremissionsgeschäft);
 - 11. die Teilnahme an der Emission Dritter eines oder mehrerer der in Z 7 lit. b bis f genannten Instrumente und die diesbezüglichen Dienstleistungen (Loroemissionsgeschäft);
 - 12. die Entgegennahme von Bauspareinlagen und die Vergabe von Bauspardarlehen nach dem Bausparkassengesetz (Bauspargeschäft);
