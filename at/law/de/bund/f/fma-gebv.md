@@ -70,7 +70,7 @@ language_status: "official"
 - 3. der 2. Teil 2. Abschnitt TP III.C.1., TP III.C.23., TP III.E.1. und TP III.E.25. in der Fassung der Verordnung BGBl. II Nr. 571/2021 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40240288","since":"2022-01-01","amended_by":"BGBl. II Nr. 571/2021"} -->
+<!-- {"label":"Anl. 1","id":"NOR40240289","since":"2022-07-08","amended_by":"BGBl. II Nr. 571/2021"} -->
 
 | 2. Teil Gebühren 1. Abschnitt Allgemeine Gebühren |
 | Euro |
@@ -194,10 +194,9 @@ language_status: "official"
 | I.C.1. | Bewilligung der treuhändigen Entgegennahme von Bauspareinlagen (§ 6 Abs. 1 des Bausparkassengesetzes – BSpG, BGBl. Nr. 532/1993 Art. III, in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017) | 750 |
 | I.C.2. | Genehmigung der Änderung des Geschäftsplanes einer Bausparkasse und der Allgemeinen Bedingungen für das Bauspargeschäft (§ 7 Abs. 1 BSpG) | 750 |
 | I.C.3. | Bewilligung der Bestandsübertragung (§ 13 Abs. 2 BSpG) | 1 500 |
-| Hypothekenbankgesetz | Euro |
-| I.D.1. | Genehmigung der Änderung der Satzung (§ 1 des Hypothekenbankgesetzes, dRGBl. S. 375/1899, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 107/2017) | 500 |
+| (Anm.: I.D.1. aufgehoben durch Z 2 BGBl. I Nr. 571/2021 |
 | Pfandbriefgesetz | Euro |
-| I.E.1. | Gestattung der Führung von besonderen Registern (§ 3 Abs. 2 des Pfandbriefgesetzes, dRGBl. I S. 492/1927, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 107/2017) | 500 |
+| (Anm.: I.E.1. aufgehoben durch Z 2 BGBl. I Nr. 571/2021 |
 | I.E.2. | Bewilligung eines Programms gedeckter Schuldverschreibungen gemäß § 30 Abs. 1 des Pfandbriefgesetzes – PfandBG, BGBl. I Nr. 199/2021 | 5 750 |
 | Zahlungsdienstegesetz 2018 |
 | I.F.1. | Erteilung der Konzession zur Erbringung von Zahlungsdiensten gemäß § 7 Abs. 1 in Verbindung mit § 10 Abs. 3 des Zahlungsdienstegesetzes 2018 – ZaDiG 2018, BGBl. I Nr. 17/2018, in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018 | 8 000 |
