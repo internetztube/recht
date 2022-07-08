@@ -39,29 +39,6 @@ language_status: "official"
 (Anm.: Z 8 aufgehoben durch Art. III Z 1 lit. a, BGBl. Nr. 370/1982)
 (Anm.: Z 9 aufgehoben durch Art. III Z 1 lit. a, BGBl. Nr. 370/1982)
 
-## § 4
-<!-- {"label":"§ 4","id":"NOR12039539","since":"1997-10-01"} -->
-
-**Behandlung bevorrechteter Schuldverschreibungen im Konkurs- und Ausgleichsverfahren.**
-§ 4. Unberührt bleiben weiters die Bestimmungen der Gesetze vom 24. April 1874, R. G. Bl. Nr. 48, vom 24. April 1874, R. G. Bl. Nr. 49, und vom 5. Dezember 1877, R. G. Bl. Nr. 111, über die Rechte der Pfandbriefbesitzer und der Besitzer von Teilschuldverschreibungen, ferner des Gesetzes vom 27. Dezember 1905, R. G. Bl. Nr. 213, über fundierte Bankschuldverschreibungen.
-
-## § 5
-<!-- {"label":"§ 5","id":"NOR40118659","since":"2010-07-01"} -->
-
-§ 5. Wird der Konkurs über das Vermögen einer Anstalt eröffnet, welche bevorrechtete Schuldverschreibungen (Pfandbriefe, fundierte Bankschuldverschreibungen oder fundierte Lokalbahn-Schuldverschreibungen) ausgegeben und bestimmte Vermögensstücke zu deren vorzugsweiser Deckung gewidmet hat, so gelten noch insbesondere folgende Bestimmungen:
-- 1. Die Ansprüche der bevorrechteten Schuldverschreibungsgläubiger sind durch den für diese Gläubiger bestellten Kurator mit Anmeldung nach den Vorschriften der Insolvenzordnung geltend zu machen. Die Anmeldung hat die Vermögensstücke, aus denen vorzugsweise Befriedigung beansprucht wird, zu bezeichnen. Der Masseverwalter hat dem Kurator über die ausgegebenen und im Umlaufe befindlichen Schuldverschreibungen und über die zu ihrer Deckung bestimmten Vermögensstücke die erforderlichen Auskünfte zu erteilen und die Einsicht in die Bücher und Aufzeichnungen der Anstalt zu gewähren. Dies gilt auch für die vor der Konkurseröffnung bereits verlosten und noch nicht eingelösten Schuldverschreibungen und die bis zu dieser Zeit fälligen Coupons.
-- 2. Abweichend von der Vorschrift des § 58 Z 1, K. O., können im Konkurse auch die von solchen Schuldverschreibungen seit der Konkurseröffnung laufenden Zinsen (Coupons) mit Beschränkung auf die zur vorzugsweisen Befriedigung der bevorrechteten Schuldverschreibungsgläubiger bestimmte Vermögensmasse durch den Kurator geltend gemacht werden.
-- 3. Entsprechende Anwendung finden die Vorschriften des § 120, Absatz 2, K. O. auf die Veräußerung der zur vorzugsweisen Befriedigung der bevorrechteten Schuldverschreibungsgläubiger bestimmten Vermögensstücke und des § 132, Absatz 1 und 2, K. O. auf die Berücksichtigung dieser Gläubiger bei Verteilungen aus der allgemeinen Konkursmasse.
-- 4. Dem Kurator steht das Stimmrecht in der Gläubigerversammlung nur gemäß § 93, Absatz 3, K. O. zu, es sei denn, daß es sich um Angelegenheiten handelt, die lediglich die zur vorzugsweisen Befriedigung der von ihm vertretenen Gläubiger gewidmeten Vermögensstücke betreffen.
-- 5. Für die Bestreitung des geltend gemachten Anspruches auf vorzugsweise Befriedigung gilt § 105, Absatz 3 und 5, K. O.
-- 6. Wird im Konkurse der Anstalt ein Zwangsausgleich geschlossen, so findet die Vorschrift des § 149, Absatz 1, K. O. entsprechende Anwendung. Steht dem Kurator im Zwangsausgleiche nach § 93, Absatz 3, K. O. ein Stimmrecht zu, so gebührt ihm je eine Stimme für den Betrag, der sich bei der Teilung der Summe der übrigen zur Abstimmung berechtigenden Forderungen durch die Anzahl der übrigen stimmberechtigten Gläubiger ergibt.
-
-## § 6
-<!-- {"label":"§ 6","id":"NOR12039541","since":"1997-10-01"} -->
-
-§ 6. (1) Wird das Ausgleichsverfahren über eine Anstalt eröffnet, welche bevorrechtete Schuldverschreibungen ausgegeben und bestimmte Vermögensstücke zu deren vorzugsweiser Deckung gewidmet hat, so ist ein Kurator im Sinne des § 3 des Gesetzes vom 24. April 1874, R. G. Bl. Nr. 48, durch das Ausgleichsgericht von Amts wegen zu bestellen.
-(2) Die Bestimmungen des Artikels V dieser Kaiserlichen Verordnung und des § 39, Absatz 3, der Ausgleichsordnung finden entsprechende Anwendung.
-
 ## § 13
 <!-- {"label":"§ 13","id":"NOR12039543","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
 
