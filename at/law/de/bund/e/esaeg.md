@@ -133,7 +133,7 @@ Im Prüfungsprogramm sind jeweils die Prüfungsschwerpunkte bezogen auf die jewe
 (7) Die FMA und die Abwicklungsbehörde haben zur wirksamen Erfüllung ihrer jeweiligen Aufgaben nach dem 2. Teil dieses Bundesgesetzes eng zusammenzuarbeiten. Zudem haben die FMA und die Abwicklungsbehörde mit den Behörden anderer Mitgliedstaaten im Sinne des Art. 3 Abs. 2 der Richtlinie 2014/49/EU, der Europäischen Zentralbank im Rahmen der Verordnung (EU) Nr. 1024/2013 und dem Ausschuss (§ 2 Z 18a BaSAG) im Rahmen der Verordnung (EU) Nr. 806/2014 zusammenzuarbeiten und alle zur Erfüllung unionsrechtlicher Aufgaben im Bereich Finanzaufsicht erforderlichen Informationen auszutauschen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40195173","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 7","id":"NOR40239154","since":"2022-07-08","amended_by":"BGBl. I Nr. 199/2021"} -->
 
 **2. Teil**
 **Einlagensicherung**
@@ -149,7 +149,7 @@ Im Prüfungsprogramm sind jeweils die Prüfungsschwerpunkte bezogen auf die jewe
 - 3. Einlagen: vorbehaltlich des Abs. 2
   - a) Einlagen gemäß § 1 Abs. 1 Z 1 und 12 BWG,
   - b) Guthaben, die sich aus auf einem Konto verbliebenen Beträgen oder aus Zwischenpositionen im Rahmen von Bankgeschäften, der Erbringung von Zahlungsdiensten oder der Ausgabe von E-Geld ergeben und vom Kreditinstitut nach den geltenden gesetzlichen und vertraglichen Bestimmungen zurückzuzahlen sind, einschließlich Festgeldanlagen und Spareinlagen sowie
-  - c) Forderungen, die vom Kreditinstitut durch Ausstellung einer Urkunde verbrieft sind, ausgenommen Pfandbriefe, Kommunalschuldverschreibungen und fundierte Bankschuldverschreibungen;
+  - c) Forderungen, die vom Kreditinstitut durch Ausstellung einer Urkunde verbrieft sind, ausgenommen gedeckte Schuldverschreibungen, die nach dem Pfandbriefgesetz – PfandBG, BGBl. I Nr. 199/2021, begeben werden sowie Pfandbriefe, Kommunalschuldverschreibungen und fundierte Bankschuldverschreibungen, die nach dem HypBG, dRGBl. S. 375/1899 idF BGBl. I Nr. 107/2017, PfandbriefG, dRGBl. I S. 492/1927 idF BGBl. I Nr. 107/2017 und FBSchVG, RGBl. Nr. 213/1905 idF BGBl. I Nr. 29/2010 begeben wurden;
 - 4. erstattungsfähige Einlagen: Einlagen, die gemäß § 10 Abs. 1 erstattungsfähig sind;
 - 5. gedeckte Einlagen: erstattungsfähige Einlagen bis zu einer Höhe von 100 000 Euro oder Gegenwert in fremder Währung pro Einleger bei einem Mitgliedsinstitut, sowie die zeitlich begrenzten gedeckten Einlagen gemäß § 12; für die Zwecke des 3. Hauptstücks gelten zeitlich begrenzte gedeckte Einlagen gemäß § 12 nicht als gedeckte Einlagen;
 - 6. Einleger: der Inhaber oder, im Falle eines Gemeinschaftskontos, jeder Inhaber einer Einlage;
