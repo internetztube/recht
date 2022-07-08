@@ -21,16 +21,14 @@ language_status: "official"
 (3) Die Bestimmungen der Gewerbeordnung 1994 – GewO 1994, BGBl. Nr. 194/1994, sind auf die FMA nicht anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40244754","since":"2022-06-11","amended_by":"BGBl. I Nr. 74/2022"} -->
+<!-- {"label":"§ 2","id":"NOR40244505","since":"2022-07-08","amended_by":"BGBl. I Nr. 74/2022"} -->
 
 § 2. (1) Zur Bankenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
 - 1. im Bankwesengesetz – BWG, BGBl. Nr. 532/1993 Art. I,
 - 2. im Sparkassengesetz – SpG, BGBl. Nr. 64/1979,
 - 3. im Bausparkassengesetz – BSpG, BGBl. Nr. 532/1993 Art. III,
-- 4. in der Einführungsverordnung zum Hypothekenbank- und zum Pfandbriefgesetz, dRGBl. 1938 I S 1574,
-- 5. im Hypothekenbankgesetz, dRGBL 1899 S 375,
-- 6. im Pfandbriefgesetz, dRGBl. 1927 I S 492,
-- 7. im Bankschuldverschreibungsgesetz, RGBl. Nr. 213/1905,
+- 4. im Pfandbriefgesetz – PfandBG, BGBl. I Nr. 199/2021,
+(Anm.: Z 5 bis 7 aufgehoben durch Art. 6 Z 2, BGBl. I Nr. 199/2021)
 - 8. im Depotgesetz, BGBl. Nr. 424/1969,
 - 9. im Finanzkonglomerategesetz, BGBl. I Nr. 70/2004,
 - 10. im Zahlungsdienstegesetz 2018 – ZaDiG 2018, BGBl. I Nr. 17/2018,
