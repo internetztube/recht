@@ -38,7 +38,7 @@ Auf Rechtsträger gemäß Z 2 bis 4 ist dieses Bundesgesetz nur dann anzuwenden,
 (3) Bei jenen Instituten und gruppenangehörigen Unternehmen, die gemäß Art. 2 der Verordnung (EU) Nr. 806/2014 zur Festlegung einheitlicher Vorschriften und eines einheitlichen Verfahrens für die Abwicklung von Kreditinstituten und bestimmten Wertpapierfirmen im Rahmen eines einheitlichen Abwicklungsmechanismus und eines einheitlichen Abwicklungsfonds sowie zur Änderung der Verordnung (EU) 1093/2010, ABl. Nr. L 225 vom 30.07.2014, S. 1, in den Anwendungsbereich dieser Verordnung fallen, sind die Vorschriften dieses Gesetzes nur insoweit anzuwenden, als die Vorschriften dieser Verordnung nicht anzuwenden sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40234654","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
+<!-- {"label":"§ 2","id":"NOR40239164","since":"2022-07-08","amended_by":"BGBl. I Nr. 199/2021"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes gelten folgende Begriffsbestimmungen:
@@ -160,7 +160,7 @@ Auf Rechtsträger gemäß Z 2 bis 4 ist dieses Bundesgesetz nur dann anzuwenden,
 - 92. gruppeninterne Garantie: ein Vertrag, durch den ein Unternehmen einer Gruppe eine Garantie für die Erfüllung der Verpflichtungen eines anderen Unternehmens der Gruppe gegenüber einem Dritten übernimmt;
 - 93. gesicherte Einlagen: gedeckte Einlagen gemäß § 7 Abs. 1 Z 5 ESAEG;
 - 94. erstattungsfähige Einlagen: erstattungsfähige Einlagen gemäß § 7 Abs. 1 Z 4 ESAEG;
-- 95. gedeckte Schuldverschreibung: ein Instrument gemäß Art. 52 Abs. 4 der Richtlinie 2009/65/EG zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) des Europäischen Parlaments und des Rates, ABl. Nr. L 302 vom 17.11 .2009 S. 32;
+- 95. Gedeckte Schuldverschreibung: eine gedeckte Schuldverschreibung gemäß Art. 3 Nummer 1 der Richtlinie (EU) 2019/2162 über die Emission gedeckter Schuldverschreibungen und die öffentliche Aufsicht über gedeckte Schuldverschreibungen und zur Änderung der Richtlinien 2009/65/EG und 2014/59/EU, ABl. Nr. L 328 vom 18.12.2019 S. 29, oder, wenn das Instrument vor dem 8. Juli 2022 begeben wurde, eine gedeckte Schuldverschreibung gemäß Art. 52 Abs. 4 der Richtlinie 2009/65/EG zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW), ABl. Nr. L 302 vom 17.11.2009 S. 32, in der am Emissionstag gültigen Fassung;
 - 96. Finanzsicherheiten in Form der Eigentumsübertragung: Finanzsicherheiten in Form der Vollrechtsübertragung gemäß § 3 Abs. 1 Z 2 des Finanzsicherheit-Gesetzes – FinSG, BGBl. I Nr. 117/2003;
 - 97. Saldierungsvereinbarung: eine Vereinbarung, der zufolge eine Reihe von Forderungen oder Verpflichtungen in eine einzige Nettoforderung umgewandelt werden kann, einschließlich Close-Out-Saldierungsvereinbarungen, bei denen bei Eintreten eines (gleich wie und gleich wo definierten) Durchsetzungsereignisses die Verpflichtungen der Parteien vorzeitig fällig werden oder beendet werden, und in eine einzige Nettoforderung umgewandelt oder durch eine solche ersetzt werden. Hierunter fallen auch die Aufrechnung infolge Beendigung gemäß § 3 Abs. 1 Z 14 lit. a FinSG und die Aufrechnung gemäß § 12 des Finalitätsgesetzes, BGBl. I Nr. 123/1999;
 - 98. Aufrechnungsvereinbarung: eine Vereinbarung, der zufolge zwei oder mehrere Forderungen oder Verpflichtungen zwischen dem in Abwicklung befindlichen Institut und einer Gegenpartei aufgerechnet werden können;
