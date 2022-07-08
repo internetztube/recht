@@ -252,7 +252,7 @@ Die in Z 1 und 2 genannten Informationen können dem Verbraucher in Form von zus
 § 19. Der Verbraucher kann einen auf unbestimmte Zeit geschlossenen Kreditvertrag jederzeit kündigen. Für die Kündigung dürfen ihm keine Kosten verrechnet werden. Eine Kündigungsfrist ist abweichend von § 986 Abs. 2 ABGB nur dann einzuhalten, wenn sie im Vertrag vereinbart wurde und einen Monat nicht übersteigt.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40229719","since":"2021-01-01","amended_by":"BGBl. I Nr. 1/2021"} -->
+<!-- {"label":"§ 20","id":"NOR40239159","since":"2022-07-08","amended_by":"BGBl. I Nr. 199/2021"} -->
 
 **Vorzeitige Rückzahlung**
 § 20. (1) Der Kreditnehmer hat das jederzeit ausübbare Recht, den Kreditbetrag vor Ablauf der bedungenen Zeit zum Teil oder zur Gänze zurückzuzahlen. Die vorzeitige Rückzahlung des gesamten Kreditbetrags samt Zinsen gilt als Kündigung des Kreditvertrags. Die vom Kreditnehmer zu zahlenden Zinsen verringern sich bei vorzeitiger Kreditrückzahlung entsprechend dem dadurch verminderten Außenstand und gegebenenfalls entsprechend der dadurch verkürzten Vertragsdauer; die Kosten verringern sich verhältnismäßig.
@@ -265,7 +265,7 @@ Die in Z 1 und 2 genannten Informationen können dem Verbraucher in Form von zus
 - 1. 0,5% des vorzeitig zurückgezahlten Kreditbetrags, wenn der Zeitraum zwischen der vorzeitigen Rückzahlung und dem vereinbarten Ablauf des Kreditvertrags ein Jahr nicht überschreitet, und
 - 2. 1% in allen anderen Fällen
 betragen.
-(4) Bei einem hypothekarisch gesicherten Kredit kann für die vorzeitige Rückzahlung eine Kündigungsfrist von höchstens sechs Monaten oder bis zum Ablauf einer allfällig vereinbarten Periode mit festem Sollzinssatz vereinbart werden. Hält der Kreditnehmer die vereinbarte Kündigungsfrist nicht ein, so kann der Kreditgeber für den nicht eingehaltenen Teil der Kündigungsfrist eine Entschädigung nach Abs. 2 erster Satz verlangen; auf diese ist Abs. 2 zweiter Satz nicht anzuwenden. Für die Höhe der Entschädigung gilt Abs. 3. §§ 18, 19 und 21 HypBG und § 8 PfandbriefG bleiben unberührt.
+(4) Bei einem hypothekarisch gesicherten Kredit kann für die vorzeitige Rückzahlung eine Kündigungsfrist von höchstens sechs Monaten oder bis zum Ablauf einer allfällig vereinbarten Periode mit festem Sollzinssatz vereinbart werden. Hält der Kreditnehmer die vereinbarte Kündigungsfrist nicht ein, so kann der Kreditgeber für den nicht eingehaltenen Teil der Kündigungsfrist eine Entschädigung nach Abs. 2 erster Satz verlangen; auf diese ist Abs. 2 zweiter Satz nicht anzuwenden. Für die Höhe der Entschädigung gilt Abs. 3.
 (5) Bei einem Kredit mit Tilgungsträger muss der Kreditgeber auf Verlangen des Kreditnehmers auf ein vertragliches Recht hinsichtlich der auf den Tilgungsträger zu leistenden Zahlungen insoweit verzichten, als der Kreditnehmer den Kredit vorzeitig zurückzahlt.
 (6) Wenn der Verbraucher eine vorzeitige Rückzahlung beabsichtigt und dies dem Kreditgeber mitteilt, so hat ihm der Kreditgeber auf Papier oder einem anderen dauerhaften Datenträger unverzüglich die Informationen zu erteilen, die für die Prüfung dieser Möglichkeit erforderlich sind. Diese Informationen müssen zumindest die Auswirkungen der vorzeitigen Rückzahlung für den Verbraucher quantifizieren und etwaige herangezogene Annahmen klar angeben. Alle herangezogenen Annahmen müssen vernünftig und zu rechtfertigen sein.
 
