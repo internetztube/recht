@@ -31,7 +31,7 @@ Darunter sind zu verstehen: Eigenheime, Eigentumswohnungen, Miet- und Genossensc
 (5) Maßnahmen der Pflege sind Ausgaben für die Betreuung und Hilfe sowie die medizinische Behandlung des pflegebedürftigen Bausparers oder eines pflegebedürftigen nahen Angehörigen des Bausparers, der Ersatz des durch die Pflege eines pflegebedürftigen nahen Angehörigen bedingten Verdienstentganges des Bausparers sowie die damit in unmittelbarem Zusammenhang stehenden Nebenkosten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40155590","since":"2014-01-01","amended_by":"BGBl. I Nr. 184/2013"} -->
+<!-- {"label":"§ 2","id":"NOR40239136","since":"2022-07-08","amended_by":"BGBl. I Nr. 199/2021"} -->
 
 **Geschäftsgegenstand**
 § 2. (1) Bausparkassen dürfen keine anderen als die nachstehend angeführten Bankgeschäfte betreiben:
@@ -42,7 +42,7 @@ Darunter sind zu verstehen: Eigenheime, Eigentumswohnungen, Miet- und Genossensc
   - c) Gelddarlehen im eigenen oder fremden Namen und für Rechnung Dritter, wenn diese der Finanzierung wohnungswirtschaftlicher Maßnahmen dienen,
   - d) Gelddarlehen an Unternehmen, an denen die Bausparkasse beteiligt ist,
 - 3. das Einlagengeschäft nach § 1 Abs. 1 Z 1 BWG,
-- 4. das Wertpapieremissionsgeschäft nach § 1 Abs. 1 Z 9 BWG, eingeschränkt auf die Ausgabe von Pfandbriefen und fundierten Bankschuldverschreibungen und das sonstige Wertpapieremissionsgeschäft nach § 1 Abs. 1 Z 10 BWG;
+- 4. das Wertpapieremissionsgeschäft nach § 1 Abs. 1 Z 9 BWG und das sonstige Wertpapieremissionsgeschäft nach § 1 Abs. 1 Z 10 BWG;
 - 5. die Übernahme von Bürgschaften, Garantien und sonstigen Haftungen für andere nach § 1 Abs. 1 Z 8 BWG, sofern die übernommene Verpflichtung auf Geldleistungen lautet und im Zusammenhang mit der Gewährung von Darlehen einer Bausparkasse für wohnungswirtschaftliche Maßnahmen gemäß § 1 Abs. 3 sowie für Maßnahmen der Bildung oder Pflege gemäß § 1 Abs. 4 und 5 steht;
 - 6. den Vertrieb prämienbegünstigter Zukunftsvorsorge (§ 108g Einkommensteuergesetz 1988) für Einrichtungen der Zukunftsvorsorge (§ 108h Einkommensteuergesetz 1988).
 (2) Bausparkassen dürfen eine Beteiligung an einem Unternehmen nur erwerben, wenn dadurch der Betrieb des Bauspargeschäftes gefördert wird und die Haftung der Bausparkasse aus der Beteiligung durch die Rechtsform des Unternehmens beschränkt ist.
