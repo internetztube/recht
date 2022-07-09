@@ -74,14 +74,14 @@ zu berücksichtigen.
 (6) Ist die werdende Mutter durch notwendige schwangerschaftsbedingte Vorsorgeuntersuchungen, insbesondere solche nach der Mutter-Kind-Pass-Verordnung, BGBl. II Nr. 470/2001, die außerhalb der Dienstzeit nicht möglich oder nicht zumutbar sind, an der Dienstleistung verhindert, hat sie Anspruch auf Fortzahlung des Entgelts.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"LBG40024522","since":"2022-03-02","amended_by":"LGBl. Nr. 13/2022"} -->
+<!-- {"label":"§ 4a","id":"LBG40024845","since":"2022-07-09","amended_by":"LGBl. Nr. 53/2022"} -->
 
 **§ 4a**
 **Sonderfreistellung COVID-19**
-(1) Werdende Mütter dürfen bis 30. Juni 2022 ab Beginn der 14. Schwangerschaftswoche bis zum Beginn eines Beschäftigungsverbotes nach § 4 mit Arbeiten, bei denen ein physischer Körperkontakt mit anderen Personen erforderlich ist, nicht beschäftigt werden.
+(1) Werdende Mütter dürfen bis 31. Dezember 2022 ab Beginn der 14. Schwangerschaftswoche bis zum Beginn eines Beschäftigungsverbotes nach § 4 mit Arbeiten, bei denen ein physischer Körperkontakt mit anderen Personen erforderlich ist, nicht beschäftigt werden.
 (2) Wird eine werdende Mutter mit solchen Arbeiten beschäftigt, hat der Dienstgeber die Arbeitsbedingungen so zu ändern, dass kein physischer Körperkontakt erfolgt und der Mindestabstand eingehalten wird. Ist dies nicht möglich, ist die Dienstnehmerin auf einem anderen Arbeitsplatz zu beschäftigen, an dem kein physischer Körperkontakt erforderlich ist und der Mindestabstand eingehalten werden kann. Dabei ist auch zu prüfen, ob die Dienstnehmerin ihre Tätigkeit in ihrer Wohnung ausüben kann (Telearbeit). In beiden Fällen hat die Dienstnehmerin Anspruch auf das bisherige Entgelt.
 (3) Ist eine Änderung der Arbeitsbedingungen oder die Beschäftigung an einem anderen Arbeitsplatz aus objektiven Gründen nicht möglich, hat die Dienstnehmerin Anspruch auf Freistellung und Fortzahlung des bisherigen Entgelts. Beschäftigungsverbote nach § 4 gehen jedoch der Sonderfreistellung vor.
-(4) Abs. 1 bis 3 treten mit dem der Kundmachung folgenden Tag in Kraft und treten mit Ablauf des 30. Juni 2022 außer Kraft. Sie sind jedoch weiterhin auf Freistellungen vor diesem Zeitpunkt anzuwenden.
+(4) Abs. 1 bis 3 treten mit dem der Kundmachung folgenden Tag in Kraft und treten mit Ablauf des 31. Dezember 2022 außer Kraft. Sie sind jedoch weiterhin auf Freistellungen vor diesem Zeitpunkt anzuwenden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"LBG40006108","since":"2006-02-16","amended_by":"LGBl. Nr. 9/2006"} -->
@@ -548,7 +548,7 @@ Dieses Gesetz ist in jeder Dienststelle des Landes, einer Gemeinde und eines Gem
 Durch dieses Gesetz wird die Richtlinie 96/34/EG zu der von UNICE, CEEP und EGB geschlossenen Rahmenvereinbarung über Elternurlaub, ABl. Nr. L 145 vom 19.06.1996 S. 4, umgesetzt.
 
 ## § 45
-<!-- {"label":"§ 45","id":"LBG40024523","since":"2022-03-02","amended_by":"LGBl. Nr. 13/2022"} -->
+<!-- {"label":"§ 45","id":"LBG40024846","since":"2022-07-09","amended_by":"LGBl. Nr. 53/2022"} -->
 
 **§ 45**
 **In-Kraft-Treten, Außer-Kraft-Treten**
@@ -557,5 +557,8 @@ Durch dieses Gesetz wird die Richtlinie 96/34/EG zu der von UNICE, CEEP und EGB 
 (3) Das Inhaltsverzeichnis sowie § 18 Abs. 2, § 27 Abs. 9a, § 34 Abs. 4 und 5 und § 43 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 61/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig treten § 34 Abs. 2 Z 5 und der 8. Abschnitt außer Kraft.
 (4) § 1 Abs. 4, § 13 Abs. 1a und 4, § 16 Abs. 1 und 3, § 19 Abs. 3 und 4, § 22 Abs. 2 Z 1, § 35 Abs. 1, § 36 Abs. 1 Z 4 und § 43 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 65/2016 treten mit 1. Oktober 2016 in Kraft.
 (5) § 27 Abs. 5 in der Fassung des Gesetzes LGBl. Nr. 65/2016 tritt mit 1. Oktober 2016 in Kraft und gilt für Mütter (Adoptiv- und Pflegemütter), deren Kinder ab diesem Zeitpunkt geboren (adoptiert oder in unentgeltliche Pflege genommen) werden.
-(6) § 4 Abs. 3 und § 4a treten mit dem der Kundmachung folgenden Tag in Kraft.
+(6) § 4 Abs. 3 und § 4a in der Fassung des Gesetzes LGBl. Nr. 57/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (7) § 4a Abs. 1 und 4 in der Fassung des Gesetzes LGBl. Nr. 13/2022 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(8) In der Fassung des Gesetzes LGBl. Nr. 53/2022 treten in Kraft:
+- 1. das Inhaltsverzeichnis mit 10. März 2021,
+- 2. § 4a Abs. 1 und 4 mit dem der Kundmachung folgenden Tag.
