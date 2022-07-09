@@ -119,6 +119,15 @@ entgegenzunehmen und darüber zu verfügen. Im Rahmen dieser Teilrechtsfähigkei
 (4) Bei getrennter Abfolge des Unterrichtsteils und der Tagesbetreuung dürfen die Schülerinnen und Schüler für die Tagesbetreuung in klassen-, schulstufen-, schul- oder schulartenübergreifenden Gruppen zusammengefasst werden; die Tagesbetreuung darf auch an einzelnen Nachmittagen der Woche in Anspruch genommen werden. Eine schulische Tagesbetreuung darf ab einer Mindestanzahl von zehn (bei Sonderschulen: fünf) zur Tagesbetreuung angemeldeten Schülerinnen und Schülern geführt werden. Ab fünfzehn angemeldeten Schülerinnen und Schülern, bei sonstigem Nichtzustandekommen einer schulischen Tagesbetreuung auch bei schulartenübergreifender Führung ab zwölf angemeldeten Schülerinnen oder Schülern, ist jedenfalls eine Tagesbetreuung zu führen, sofern die räumlichen Voraussetzungen an der betreffenden Schule gegeben sind und in der betreffenden Gemeinde kein anderes geeignetes Betreuungsangebot (zB Hort, alterserweiterte Kindergartengruppe) bereits besteht. Die Zahl der Schülerinnen und Schüler in einer Betreuungsgruppe ist von der Schulleiterin oder vom Schulleiter unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, auf die räumlichen Möglichkeiten, auf die mögliche Belastung der Lehr- und Betreuungspersonen und nach Maßgabe der der Schule zugeteilten Lehr- und Betreuungspersonalressourcen festzulegen.
 (5) Mit Genehmigung der Bildungsdirektion kann eine Tagesbetreuung auch ab einer niedrigeren Eröffnungszahl als im Abs. 4 festgelegt eingerichtet werden. Die Genehmigung darf nur erteilt werden, wenn dadurch die vom Bund zur Verfügung gestellten Lehrerinnen- und Lehrerstunden für die schulische Tagesbetreuung nicht überschritten werden.
 
+## § 7a
+<!-- {"label":"§ 7a","id":"LBG40024843","since":"2022-07-09","amended_by":"LGBl. Nr. 51/2022"} -->
+
+**§ 7a**
+**Sommerschule**
+(1) Die Sommerschule ist als Förderunterricht in der unterrichtsfreien Zeit zu verstehen. Es handelt sich um eine nicht zu beurteilende Unterrichtsveranstaltung, die zur Wiederholung und Vertiefung von Lehrinhalten eines oder mehrerer vergangener Unterrichtsjahre, zur Vorbereitung auf ein kommendes Schuljahr, zur Vorbereitung der Aufnahme in eine andere Schulart, zur Vorbereitung oder Durchführung eines nationalen oder internationalen Wettbewerbs sowie zur Vorbereitung auf eine abschließende Prüfung dient.
+(2) Die Durchführung von Förderunterricht in der unterrichtsfreien Zeit gemäß Abs. 1 (Sommerschule), die klassen-, schulstufen- und schulstandortübergreifend erfolgen kann, bedarf der Zustimmung der Bildungsdirektion und des Schulerhalters. Die Bildungsdirektion darf die Zustimmung nur erteilen, wenn zumindest sechs Schülerinnen oder Schüler bis zum Ende des Unterrichtsjahres angemeldet sind. Die Anzahl der Schülerinnen und Schüler einer Gruppe oder eines Kurses hat mindestens sechs und bis einschließlich der 8. Schulstufe höchstens 15 zu betragen. Der Unterricht kann entweder von Lehrpersonen oder von Lehramtsstudierenden unter Betreuung durch die Schulleitung oder die mit der Leitung der Sommerschule betrauten Lehrperson erteilt werden.
+(3) Die Sommerschule kann in den letzten beiden Wochen des Schuljahres durchgeführt werden.
+
 ## § 8
 <!-- {"label":"§ 8","id":"LBG12005259","since":"1995-06-23"} -->
 
@@ -670,7 +679,7 @@ zu treffen.
 (4) Wird eine öffentliche Pflichtschule, die einem Pflichtschulcluster gemäß § 38a Abs. 3 oder 4 angehört, aufgelassen und liegen hinsichtlich der verbleibenden Pflichtschulen die Voraussetzungen gemäß § 38a Abs. 2 und 3 oder gemäß § 38a Abs. 2 und 4 weiterhin vor, so hat die Bildungsdirektion mit Verordnung das Ausscheiden der betroffenen Pflichtschule aus dem Pflichtschulcluster und den Zeitpunkt, zu dem das Ausscheiden wirksam wird, festzustellen sowie die erforderlichen Anpassungen bei den Festlegungen gemäß § 38a Abs. 8 vorzunehmen. Die Schulerhalter sind vor Erlassung der Verordnung anzuhören. Ebenso hat die Bildungsdirektion vorzugehen, wenn zwar die Voraussetzungen gemäß § 38a Abs. 2 und 3 oder gemäß § 38a Abs. 2 und 4 nicht mehr gegeben sind, der Weiterbestand des Pflichtschulclusters aber aus organisatorischer und pädagogischer Sicht zweckmäßig ist. Andernfalls ist der Pflichtschulcluster von der Bildungsdirektion gemäß Abs. 3 aufzulassen.
 
 ## § 48
-<!-- {"label":"§ 48","id":"LBG40022931","since":"2020-09-01","amended_by":"LGBl. Nr. 60/2020"} -->
+<!-- {"label":"§ 48","id":"LBG40024839","since":"2022-07-09","amended_by":"LGBl. Nr. 51/2022"} -->
 
 **Abschnitt IV**
 **Unterrichtszeit**
@@ -690,7 +699,7 @@ zu treffen.
 - f) die Tage vom Samstag vor bis einschließlich Pfingstmontag (Pfingstferien);
 - g) die Tage vom 27. Oktober bis einschließlich 31. Oktober (Herbstferien).
 (6) Ferner kann die Bildungsdirektion in besonderen Fällen des schulischen oder sonstigen öffentlichen Lebens zwei weitere Tage durch Verordnung schulfrei erklären, insbesondere zwei zwischen unterrichtsfreie Tage fallende Schultage.
-(7) Bei Unbenützbarkeit des Schulgebäudes, in Katastrophenfällen oder aus sonstigen zwingenden oder im öffentlichen Interesse gelegenen Gründen kann die unumgänglich notwendige Zeit von der Bildungsdirektion durch Verordnung schulfrei erklärt werden. In dieser Verordnung kann bestimmt werden, inwieweit diese Tage einzubringen sind. Beträgt die Zahl der schulfrei erklärten Tage mehr als sechs, so hat die Bildungsdirektion die Einbringung der hiedurch entfallenden Schultage durch Verringerung der in den Abs. 3, 5 und 6 vorgesehenen schulfreien Tage - mit Ausnahme der im Abs. 5 lit. a genannten Tage, des 24. und 31. Dezembers und der letzten drei Tage der Karwoche - anzuordnen. Die Hauptferien dürfen jedoch zu diesem Zweck um nicht mehr als zwei Wochen verkürzt werden. Ist die Zahl der schulfrei erklärten Tage geringer, so kann die Bildungsdirektion eine derartige Anordnung treffen.
+(7) Bei Unbenützbarkeit des Schulgebäudes, in Katastrophenfällen oder aus sonstigen zwingenden oder aus im öffentlichen Interesse gelegenen Gründen kann für die unumgänglich notwendige Zeit von der Bildungsdirektion durch Verordnung ein IKT-gestützter Unterricht ohne physische Anwesenheit in der Schule angeordnet werden. Wenn die Verordnung dieser Unterrichtsform nicht möglich oder aufgrund des Alters oder der Unterrichts- und Erziehungssituation der Schülerinnen und Schüler nicht zweckmäßig ist, kann die unumgänglich notwendige Zeit von der Bildungsdirektion durch Verordnung für schulfrei erklärt werden. Ist die Zahl der schulfrei erklärten Tage sechs oder weniger, kann die Bildungsdirektion bestimmen, inwieweit diese Tage einzubringen sind. Beträgt die Zahl der schulfrei erklärten Tage mehr als sechs, hat die Bildungsdirektion die Einbringung der hiedurch entfallenden Schultage durch Verringerung der in den Abs. 3, 5 und 6 vorgesehenen schulfreien Tage - mit Ausnahme der im Abs. 5 lit. a genannten Tage, des 24. und 31. Dezembers und der letzten drei Tage der Karwoche - anzuordnen. Die Hauptferien dürfen jedoch zu diesem Zweck um nicht mehr als zwei Wochen verkürzt werden.
 
 ## § 49
 <!-- {"label":"§ 49","id":"LBG40020177","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
@@ -705,7 +714,7 @@ zu treffen.
 (Anm.: entfallen mit LGBl. Nr. 44/2018)
 
 ## § 51
-<!-- {"label":"§ 51","id":"LBG40020765","since":"2018-09-01","amended_by":"LGBl. Nr. 25/2019"} -->
+<!-- {"label":"§ 51","id":"LBG40024840","since":"2022-07-09","amended_by":"LGBl. Nr. 51/2022"} -->
 
 **B. Unterrichtszeit für Berufsschulen**
 **§ 51**
@@ -721,7 +730,7 @@ zu treffen.
   - dd) die Erhöhung der Zahl der Unterrichtsstunden an einzelnen Schultagen bis zur Höchstzahl der Unterrichtsstunden gemäß § 10 Abs. 8 Schulzeitgesetz 1985, BGBl. Nr. 77/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018, oder
 - b) die Verlängerung der Lehrgänge
 anzuordnen.
-(5) Bei Unbenützbarkeit des Schulgebäudes, in Katastrophenfällen oder aus sonstigen zwingenden oder aus im öffentlichen Interesse gelegenen Gründen ist die unumgänglich notwendige Zeit von der Landesregierung durch Verordnung schulfrei zu erklären. Beträgt die Zahl der schulfrei erklärten Tage mehr als vier, so hat die Landesregierung die Einbringung der hiedurch entfallenden Schulzeit durch Verringerung der in Abs. 6 und in § 48 Abs. 3 und 5 vorgesehenen schulfreien Tage - mit Ausnahme der in § 48 Abs. 5 lit. a genannten Tage, des 24. und 31. Dezembers und der letzten drei Tage der Karwoche - anzuordnen. Ist die Zahl der schulfrei erklärten Tage geringer, so kann die Landesregierung eine derartige Verordnung erlassen. Die Einbringung ist von der Landesregierung jedenfalls zu verordnen, wenn die im Lehrplan vorgesehene Zahl der Unterrichtsstunden für eine Schulstufe um mehr als ein Zehntel unterschritten werden würde. Durch die Anordnung der Einbringung von Schulzeit dürfen die Hauptferien um nicht mehr als zwei Wochen verkürzt werden.
+(5) Bei Unbenützbarkeit des Schulgebäudes, in Katastrophenfällen oder aus sonstigen zwingenden oder aus im öffentlichen Interesse gelegenen Gründen kann für die unumgänglich notwendige Zeit von der Bildungsdirektion durch Verordnung ein IKT-gestützter Unterricht ohne physische Anwesenheit in der Schule angeordnet werden. Wenn die Verordnung dieser Unterrichtsform nicht möglich oder aufgrund der Unterrichts- und Erziehungssituation der Schüler nicht zweckmäßig ist, kann die unumgänglich notwendige Zeit für schulfrei erklärt werden. Beträgt die Zahl der schulfrei erklärten Tage mehr als vier, so hat die Bildungsdirektion die Einbringung der hiedurch entfallenden Schulzeit durch Verringerung der in § 48 Abs. 3 und 5 vorgesehenen schulfreien Tage - mit Ausnahme der in § 48 Abs. 5 lit. a genannten Tage, des 24. und 31. Dezembers und der letzten drei Tage der Karwoche - anzuordnen. Ist die Zahl der schulfrei erklärten Tage geringer, so kann die Bildungsdirektion eine derartige Verordnung erlassen. Die Einbringung ist von der Bildungsdirektion jedenfalls zu verordnen, wenn die im Lehrplan vorgesehene Zahl der Unterrichtsstunden für eine Schulstufe um mehr als ein Zehntel unterschritten werden würde. Durch die Anordnung der Einbringung von Schulzeit dürfen die Hauptferien um nicht mehr als zwei Wochen verkürzt werden.
 
 ## § 52
 <!-- {"label":"§ 52","id":"LBG40020180","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
@@ -780,7 +789,7 @@ Die Bildungsdirektion kann zur Erprobung von Schulzeitregelungen Schulversuche d
 Die bestehenden Hauptschulen werden beginnend mit dem Schuljahr 2012/2013 nach Maßgabe des § 130a Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Gesetzes BGBl. I Nr. 129/2017, zu Neuen Mittelschulen weiterentwickelt. Dabei ist vom Fortbestand der bestehenden Schulen (Schulstandorte) auszugehen; jeweils bestehende Bewilligungen erstrecken sich fortan auf die Neue Mittelschule. Gleiches gilt für die Überleitung einer Neuen Mittelschule in eine Mittelschule mit 1. September 2020.
 
 ## § 58
-<!-- {"label":"§ 58","id":"LBG40022933","since":"2020-09-01","amended_by":"LGBl. Nr. 60/2020"} -->
+<!-- {"label":"§ 58","id":"LBG40024841","since":"2022-07-09","amended_by":"LGBl. Nr. 51/2022"} -->
 
 **§ 58**
 **Wirksamkeitsbeginn, Außerkrafttreten früherer Rechtsvorschriften**
@@ -819,19 +828,20 @@ hinsichtlich der 4. und 8. Schulstufe mit 1. September 1997,
 (16) In der Fassung des Gesetzes LGBl. Nr. 60/2020 treten in Kraft:
 - 1. § 1 Abs. 1, § 2 Abs. 1, § 11 Abs. 3 Z 1, die Überschrift B. des Abschnitts II, die Überschrift 2. des Abschnitts II, § 17a Abs. 1, 2, 3 und 4, § 17b Abs. 1, 2 und 3, § 17c Abs. 1 und 2, § 17d Abs. 1 und 2, § 18 Abs. 3, § 19 Abs. 1, 3, 4 und 6, § 23 Abs. 1, die Überschrift des § 33 sowie § 33 Abs. 1, 2 und 3, § 38 Abs. 2, 3 und 4, § 39 Abs. 3, § 42 Abs. 7, § 47 Abs. 3 und 4, die Überschrift des Abschnitts IV, § 48 Abs. 5 und 6, § 57 sowie Anhang C mit 1. September 2020; gleichzeitig entfällt § 1 Abs. 1a;
 - 2. § 3a, § 19 Abs. 5, § 36 Abs. 1, 2 und 3, § 59 mit dem der Kundmachung folgenden Tag.
+(17) Die Änderungen des § 7a, § 48 Abs. 7, § 51 Abs. 5 sowie § 59 in der Fassung der Novelle LGBl. Nr. 51/2022 treten mit dem der Kundmachung folgenden Tag in Kraft. Im Schuljahr 2021/22 ist § 7a bereits anzuwenden. Festlegungen, die zur Vorbereitung der Sommerschule dienen, können bereits mit Ablauf des 30. Dezember 2021 getroffen werden.
 
 ## § 59
-<!-- {"label":"§ 59","id":"LBG40022934","since":"2020-10-23","amended_by":"LGBl. Nr. 60/2020"} -->
+<!-- {"label":"§ 59","id":"LBG40024842","since":"2022-07-09","amended_by":"LGBl. Nr. 51/2022"} -->
 
 **§ 59**
 **Verweisungen**
 Soweit in diesem Landesgesetz auf Bundesgesetze verwiesen wird, sind diese, wenn nicht eine bestimmte Fassung angeführt ist, in folgender Fassung anzuwenden:
-- 1. Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2020;
-- 2. Pflichtschulerhaltungs-Grundsatzgesetz, BGBl. Nr. 163/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018;
-- 3. Landeslehrer-Dienstrechtsgesetz - LDG 1984, BGBl. Nr. 302/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020;
-- 4. Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020;
-- 5. Schulzeitgesetz 1985, BGBl. Nr. 77/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020;
-- 6. Schulunterrichtsgesetz - SchUG, BGBl. Nr. 472/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2020;
+- 1. Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. I Nr. 232/2021;
+- 2. Pflichtschulerhaltungs-Grundsatzgesetz, BGBl. Nr. 163/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 232/2021;
+- 3. Landeslehrer-Dienstrechtsgesetz - LDG 1984, BGBl. Nr. 302/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 224/2021;
+- 4. Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 232/2021;
+- 5. Schulzeitgesetz 1985, BGBl. Nr. 77/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 232/2021;
+- 6. Schulunterrichtsgesetz - SchUG, BGBl. Nr. 472/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 232/2021;
 - 7. Minderheiten-Schulgesetz für das Burgenland, BGBl. Nr. 641/1994, in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018.
 
 ## Art. 2
