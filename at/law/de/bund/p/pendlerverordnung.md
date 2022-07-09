@@ -86,7 +86,7 @@ seine engsten persönlichen Beziehungen (zB Familie, Freundeskreis) und einen ei
 (3) Elektronische Übermittlungen gemäß § 3 Abs. 6 und 7 in der Fassung BGBl. II Nr. 324/2019 sind nicht vor dem Vorliegen der technischen Voraussetzungen zulässig.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40163105","since":"2014-06-25","amended_by":"BGBl. II Nr. 154/2014"} -->
+<!-- {"label":"§ 6","id":"NOR40245391","since":"2022-07-09","amended_by":"BGBl. II Nr. 275/2022"} -->
 
 **Übergangsbestimmungen**
 § 6. (1) Liegt dem Arbeitgeber ein Ausdruck des Pendlerrechners mit einem Abfragedatum vor dem 25. Juni 2014 vor, ist dieses Ergebnis im Rahmen der Lohnverrechnung nur bis 31. Dezember 2014 zu berücksichtigen. Für Lohnzahlungszeiträume die nach dem 31. Dezember 2014 beginnen, sind ausschließlich Ausdrucke des Pendlerrechners mit einem Abfragedatum ab dem 25. Juni 2014 zu berücksichtigen.
@@ -94,3 +94,4 @@ seine engsten persönlichen Beziehungen (zB Familie, Freundeskreis) und einen ei
 - 1. Ergibt dieser Ausdruck gegenüber dem schon abgegebenen Ausdruck ein höheres Pendlerpauschale und/oder einen höheren Pendlereuro und liegt dieser Ausdruck bis spätestens 30. September 2014 beim Arbeitgeber vor, ist das höhere Pendlerpauschale und/oder der höhere Pendlereuro zu berücksichtigen. Der Arbeitgeber hat bis spätestens 31. Oktober 2014 eine Aufrollung gemäß § 77 Abs. 3 EStG 1988 mit Wirkung ab 1. Jänner 2014 vorzunehmen (§ 5 Abs. 2 Z 2).
 - 2. Ergibt dieser Ausdruck gegenüber dem schon abgegebenen Ausdruck ein geringeres Pendlerpauschale und/oder einen geringeren Pendlereuro, ist das geringere Pendlerpauschale und/oder der geringere Pendlereuro erstmalig für Lohnzahlungszeiträume zu berücksichtigen, die nach dem 31. Dezember 2014 beginnen.
 (3) Abs. 1 und 2 gelten für die Berücksichtigung des Pendlerpauschales und des Pendlereuro im Wege der Einkommensteuerveranlagung entsprechend.
+(4) In den Monaten Mai 2022 bis Juni 2023 sind bei der Berücksichtigung des Pendlerpauschales und des Pendlereuro gemäß § 3 Abs. 6 zusätzlich zu den durch den Pendlerrechner ermittelten Pauschbeträgen (gemäß § 16 Abs. 1 Z 6 und § 33 Abs. 5 Z 4 EStG 1988) die Werte gemäß § 124b Z 395 EStG 1988 heranzuziehen. Der Arbeitgeber hat für diesen Zeitraum die höheren Werte im Rahmen der Lohnverrechnung zu berücksichtigen, eine erneute Abgabe des amtlichen Formulars nur aufgrund der höheren Werte ist nicht erforderlich.
