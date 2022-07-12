@@ -87,13 +87,6 @@ language_status: "official"
 (8) Für die Bildung, Erziehung, Betreuung und Pflege schulpflichtiger Kinder kann der Rechtsträger einen je nach Inanspruchnahme angemessenen, jedoch höchstens kostendeckenden Beitrag einheben, wobei überdies auf die finanzielle Leistungsfähigkeit der Eltern Bedacht zu nehmen ist und der Betrieb eines Horts oder einer alterserweiterten Kindergartengruppe mit schulpflichtigen Kindern nicht der Erzielung eines Gewinns dienen darf. Diese Verpflichtung umfasst nicht die Verabreichung von Mahlzeiten, die Teilnahme an externen Spezialangeboten (Sportausübung, Fremdsprachenunterricht, musikalische Förderung, etc.) oder sonstigen mit der Betreuungstätigkeit zusammenhängenden Materialaufwand, der nicht im Eigentum des Rechtsträgers verbleibt.
 (9) Für die Bildung, Betreuung und Pflege schulpflichtiger Kinder in den Ferienzeiten gemäß § 2 Schulzeitgesetz 1985, BGBl. Nr. 77/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 232/2021, kann der Rechtsträger einen höchstens kostendeckenden Beitrag einheben, maximal jedoch 30 Euro pro Woche. Diese Verpflichtung umfasst nicht die Verabreichung von Mahlzeiten, die Teilnahme an externen Spezialangeboten (Sportausübung, Fremdsprachenunterricht, musikalische Förderung etc.) oder sonstigen mit der Betreuungstätigkeit zusammenhängenden Materialaufwand, der nicht im Eigentum des Rechtsträgers verbleibt.
 
-## § 3a
-<!-- {"label":"§ 3a","id":"LBG40020686","since":"2019-04-01","amended_by":"LGBl. Nr. 14/2019"} -->
-
-**§ 3a**
-**Verbot des Tragens weltanschaulicher oder religiös geprägter Bekleidung, welche das gesamte Haupthaar oder große Teile dessen verhüllt**
-Um die bestmögliche Entwicklung und Entfaltung aller Kinder sicherzustellen, ist in Kinderbildungs- und -betreuungseinrichtungen Kindern das Tragen weltanschaulich oder religiös geprägter Bekleidung, welche das gesamte Haupthaar oder große Teile dessen verhüllt, verboten.
-
 ## § 4
 <!-- {"label":"§ 4","id":"LBG40024856","since":"2022-07-12","amended_by":"LGBl. Nr. 55/2022"} -->
 
