@@ -13,7 +13,7 @@ language_status: "official"
 # Burgenländisches Kinderbildungs- und -betreuungsgesetz 2009
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40020680","since":"2019-04-01","amended_by":"LGBl. Nr. 14/2019"} -->
+<!-- {"label":"§ 1","id":"LBG40024852","since":"2022-07-12","amended_by":"LGBl. Nr. 55/2022"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
@@ -35,7 +35,7 @@ language_status: "official"
 - 6. sonstige Dokumente, die im Laufe der Vereinbarungsperiode erarbeitet werden und vom Bund im Einvernehmen mit den Ländern zur Verfügung gestellt werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40021460","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
+<!-- {"label":"§ 2","id":"LBG40024853","since":"2022-07-12","amended_by":"LGBl. Nr. 55/2022"} -->
 
 **§ 2**
 **Anwendungsbereich und Begriffsbestimmungen**
@@ -72,7 +72,7 @@ language_status: "official"
 (3) Im Zusammenhang mit der Kinderbetreuung ist die Führung der Bezeichnungen „Kinderkrippe“, „Kindergarten“ oder „Hort“ alleine oder in Verbindung mit anderen Begriffen nur für Kinderbetreuungseinrichtungen der jeweiligen Organisationsform im Sinne dieses Landesgesetzes zulässig.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40021461","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
+<!-- {"label":"§ 3","id":"LBG40024854","since":"2022-07-12","amended_by":"LGBl. Nr. 55/2022"} -->
 
 **§ 3**
 **Grundsätze**
@@ -87,14 +87,14 @@ language_status: "official"
 (9) Für die Betreuung und Pflege schulpflichtiger Kinder in den Ferienzeiten gemäß § 2 Abs. 4 und 5 Schulzeitgesetz 1985, BGBl. Nr. 77/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2019, kann der Rechtsträger einen höchstens kostendeckenden Beitrag einheben, maximal jedoch 30 Euro pro Woche. Diese Verpflichtung umfasst nicht die Verabreichung von Mahlzeiten, die Teilnahme an externen Spezialangeboten (Sportausübung, Fremdsprachenunterricht, musikalische Förderung etc.) oder sonstigen mit der Betreuungstätigkeit zusammenhängenden Materialaufwand, der nicht im Eigentum des Rechtsträgers verbleibt.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"LBG40021493","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
+<!-- {"label":"§ 3a","id":"LBG40020686","since":"2019-04-01","amended_by":"LGBl. Nr. 14/2019"} -->
 
 **§ 3a**
 **Verbot des Tragens weltanschaulicher oder religiös geprägter Bekleidung, welche das gesamte Haupthaar oder große Teile dessen verhüllt**
 Um die bestmögliche Entwicklung und Entfaltung aller Kinder sicherzustellen, ist in Kinderbildungs- und -betreuungseinrichtungen Kindern das Tragen weltanschaulich oder religiös geprägter Bekleidung, welche das gesamte Haupthaar oder große Teile dessen verhüllt, verboten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40021462","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
+<!-- {"label":"§ 4","id":"LBG40024856","since":"2022-07-12","amended_by":"LGBl. Nr. 55/2022"} -->
 
 **§ 4**
 **Versorgungsauftrag**
@@ -103,7 +103,7 @@ Um die bestmögliche Entwicklung und Entfaltung aller Kinder sicherzustellen, is
 (3) Als Teil des bedarfsgerechten Platzangebotes haben die Rechtsträger von Kinderbildungs- und -betreuungseinrichtungen, die länger als bis 13 Uhr offengehalten werden, ein Mittagessen für die Kinder anzubieten. Von den Eltern ist für das Mittagessen ein höchstens kostendeckender Beitrag einzuheben. Die Rechtsträger haben dafür Sorge zu tragen, dass die in der jeweiligen Kinderbildungs- und -betreuungseinrichtung angebotenen Lebensmittel aus biologisch hergestellten Lebensmitteln im Sinne der Verordnung (EG) Nr. 834/2007 und der Verordnung (EG) Nr. 889/2008 stammen. Die Bio-Quote der angebotenen Lebensmittel hat bis 2021 zumindest 50% und bis Ende 2024 100% zu betragen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40021463","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
+<!-- {"label":"§ 5","id":"LBG40024857","since":"2022-07-12","amended_by":"LGBl. Nr. 55/2022"} -->
 
 **§ 5**
 **Bedarfserhebung und Entwicklungskonzept**
@@ -132,7 +132,7 @@ Um die bestmögliche Entwicklung und Entfaltung aller Kinder sicherzustellen, is
 (6) Der Rechtsträger kann je nach den örtlichen Gegebenheiten Untersuchungen eines Facharztes/einer Fachärztin für Kinder- und Jugendheilkunde und psychologische Untersuchungen oder Beratungen und nötigenfalls Psychotherapie oder klinisch-psychologische Behandlungen für die in der Kinderbildungs- und -betreuungseinrichtung aufgenommenen Kinder ermöglichen. Die Vornahme derartiger Maßnahmen darf nur nach vorherigem Einvernehmen mit einem von der Landesregierung zur Ausübung der pädagogischen Aufsicht betrauten Organ und nicht gegen den Willen der Eltern erfolgen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40021465","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
+<!-- {"label":"§ 7","id":"LBG40024858","since":"2022-07-12","amended_by":"LGBl. Nr. 55/2022"} -->
 
 **§ 7**
 **Gemischtsprachige Kinderbildungs- und -betreuungseinrichtungen**
@@ -192,7 +192,7 @@ Rotenturm an der Pinka (im Ortsverwaltungsteil Siget in der Wart), Oberwart und 
 Den gesetzlich anerkannten Kirchen und Religionsgesellschaften steht das Besuchsrecht bei den Kindern ihres Bekenntnisses in der Kinderbildungs- und -betreuungseinrichtung zu. Vor jedem Besuch ist das Einvernehmen mit der zuständigen Leitung herzustellen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40021468","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
+<!-- {"label":"§ 10","id":"LBG40024859","since":"2022-07-12","amended_by":"LGBl. Nr. 55/2022"} -->
 
 **§ 10**
 **Sprachliche Frühförderung**
@@ -215,6 +215,15 @@ Kinder, die im Alter von drei Jahren (vorvorletztes Kindergartenjahr) geeignete 
 (2) Das pädagogische Konzept hat Aussagen zur Orientierungs-, Struktur- und Prozessqualität zu enthalten und darf den Bestimmungen dieses Landesgesetzes nicht widersprechen.
 (3) Das pädagogische Konzept muss in der Kinderbildungs- und -betreuungseinrichtung aufliegen. Den Eltern und dem von der Landesregierung zur Ausübung der pädagogischen Aufsicht betrauten Organ ist auf Verlangen die Einsichtnahme in das pädagogische Konzept zu ermöglichen.
 
+## § 11a
+<!-- {"label":"§ 11a","id":"LBG40024878","since":"2022-07-12","amended_by":"LGBl. Nr. 55/2002"} -->
+
+**§ 11a**
+**Institutionelles Schutzkonzept**
+(1) Jede Kinderbildungs- und -betreuungseinrichtung hat ihre Tätigkeit auf Basis eines institutionellen Schutzkonzeptes vorzunehmen, das vom Rechtsträger in Abstimmung mit den pädagogischen Fachkräften nach dem aktuellen Stand der einschlägigen Wissenschaften und Qualitätsforschung zu erstellen ist.
+(2) Das institutionelle Schutzkonzept hat Grundsätze und Qualitätsmerkmale zur Wahrung der Kinderrechte sowie zum Schutz der Integrität der Kinder in Kinderbildungs- und -betreuungseinrichtungen zu enthalten und darf den Bestimmungen dieses Landesgesetzes nicht widersprechen.
+(3) Das institutionelle Schutzkonzept muss in der Kinderbildungs- und -betreuungseinrichtung aufliegen. Den Eltern und dem von der Landesregierung zur Ausübung der pädagogischen Aufsicht betrauten Organ ist die Einsichtnahme zu ermöglichen.
+
 ## § 12
 <!-- {"label":"§ 12","id":"LBG40021470","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
 
@@ -225,7 +234,7 @@ Kinder, die im Alter von drei Jahren (vorvorletztes Kindergartenjahr) geeignete 
 (3) Die Kombination von Gruppen unterschiedlicher Formen in einer Kinderbildungs- und -betreuungseinrichtung unter einer gemeinsamen Leitung ist zulässig.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40021471","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
+<!-- {"label":"§ 13","id":"LBG40024860","since":"2022-07-12","amended_by":"LGBl. Nr. 55/2022"} -->
 
 **§ 13**
 **Gruppengröße**
@@ -239,7 +248,7 @@ Kinder, die im Alter von drei Jahren (vorvorletztes Kindergartenjahr) geeignete 
 (7) Pro Gruppe dürfen grundsätzlich drei Kinder mit erhöhtem Förderbedarf angemeldet werden. In Ausnahmefällen kann die Landesregierung jedoch die Überschreitung auf eine bestimmte Zeitdauer und eine maximale Überschreitungszahl von Kindern genehmigen, wenn nachweislich berücksichtigungswürdige Gründe vorliegen und die Einhaltung der Grundsätze der Sicherheit und Pädagogik trotzdem gewährleistet ist.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40021472","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
+<!-- {"label":"§ 14","id":"LBG40024861","since":"2022-07-12","amended_by":"LGBl. Nr. 55/2022"} -->
 
 **§ 14**
 **Personaleinsatz**
@@ -257,7 +266,7 @@ Kinder, die im Alter von drei Jahren (vorvorletztes Kindergartenjahr) geeignete 
 (12) Im Falle der Abwesenheit der pädagogischen Fachkraft infolge Krankheit oder sonstiger triftiger Gründe ist die pädagogische Hilfskraft auf Anordnung des Rechtsträgers befugt, für einen Zeitraum von höchstens zwölf aufeinander folgenden Tagen die pädagogische Betreuung der Kinder in der betreffenden Gruppe zu übernehmen. In diesen Fällen ist durch den Rechtsträger die Anzahl der pädagogischen Hilfskräfte so zu bemessen, dass die Aufsichtspflicht entsprechend wahrgenommen werden kann.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"LBG40023620","since":"2021-05-15","amended_by":"LGBl. Nr. 31/2021"} -->
+<!-- {"label":"§ 14a","id":"LBG40024862","since":"2022-07-12","amended_by":"LGBl. Nr. 55/2022"} -->
 
 **§ 14a**
 **Anerkennung von Berufsqualifikationen von Helferinnen und Helfern**
@@ -294,14 +303,14 @@ Die Sachgebiete sind aufgrund eines Vergleichs zwischen der Ausbildung nach der 
 (13) Die Bestimmungen des Burgenländischen EU-Berufsangelegenheitengesetzes - Bgld. EU-BA-G, LGBl. Nr. 4/2016, sind anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40021473","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
+<!-- {"label":"§ 15","id":"LBG40024863","since":"2022-07-12","amended_by":"LGBl. Nr. 55/2022"} -->
 
 **§ 15**
 **Betreuung durch Tagesmütter oder Tagesväter**
 Wenn eine Kinderbetreuung wegen einer zu geringen Kinderzahl von bis zu vier Kindern in den gemäß § 16 Abs. 3 festgelegten Ferien nicht stattfinden kann, so kann für diese Kinder eine Betreuung durch eine Tagesmutter oder einen Tagesvater gemäß § 26 Burgenländisches Kinder- und Jugendhilfegesetz - Bgld. KJHG, LGBl. Nr. 62/2013, in den Räumen der jeweiligen Kinderbildungs- und -betreuungseinrichtung erfolgen. Die Tagesmutter oder der Tagesvater hat dabei mit dem Personal der Kinderbildungs- und -betreuungseinrichtung zusammenzuarbeiten.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG40021474","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
+<!-- {"label":"§ 16","id":"LBG40024864","since":"2022-07-12","amended_by":"LGBl. Nr. 55/2022"} -->
 
 **§ 16**
 **Kindergartenjahr und Ferien**
@@ -310,7 +319,7 @@ Wenn eine Kinderbetreuung wegen einer zu geringen Kinderzahl von bis zu vier Kin
 (3) Die Semesterferien, die Hauptferien, die Herbstferien sowie die Weihnachts-, Oster- und Pfingstferien im Sinne des § 2 Abs. 4 Schulzeitgesetz 1985, BGBl. Nr. 77/1985, in der Fassung des Bundesgesetzes BGBl. Nr. I 49/2019, sind unter Berücksichtigung der jeweiligen örtlichen Bedürfnisse und entsprechend dem nachweislichen Bedarf der Eltern vom Rechtsträger festzulegen. Die Hauptferien dauern grundsätzlich ununterbrochen zwei Wochen. Der Rechtsträger hat jedoch entsprechend dem Bedarf der Eltern kürzere Ferienzeiten festzusetzen oder von der Festsetzung dieser, bis auf jene Tage gemäß Abs. 2, abzusehen sobald dem Rechtsträger zumindest für vier Kinder bis zur Beendigung der Schulpflicht mit Hauptwohnsitz im Gemeindegebiet bis zu einem seitens des Rechtsträgers für jedes Kindergartenjahr festgelegten Termin ein konkreter, nachweislicher Bedarf bekanntgeben wird. VIF-konforme Öffnungszeiten gemäß § 2 Abs. 1 Z 15 sind anzustreben.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40021475","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
+<!-- {"label":"§ 17","id":"LBG40024865","since":"2022-07-12","amended_by":"LGBl. Nr. 55/2022"} -->
 
 **§ 17**
 **Öffnungszeiten**
@@ -321,7 +330,7 @@ Wenn eine Kinderbetreuung wegen einer zu geringen Kinderzahl von bis zu vier Kin
 (5) Im Übrigen hat der Rechtsträger bei der Festlegung der Öffnungszeiten (einschließlich des Mittagessens) auf die Bedürfnisse der Kinder und der Eltern, insbesondere wegen Berufstätigkeit, sowie auf die Dienstzeit des Personals Bedacht zu nehmen. VIF-konforme Öffnungszeiten gemäß § 2 Abs. 1 Z 15 sind anzustreben.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG40014556","since":"2013-09-01","amended_by":"LGBl. Nr. 36/2013"} -->
+<!-- {"label":"§ 18","id":"LBG40024866","since":"2022-07-12","amended_by":"LGBl. Nr. 55/2022"} -->
 
 **§ 18**
 **Leitung**
@@ -340,7 +349,7 @@ Wenn eine Kinderbetreuung wegen einer zu geringen Kinderzahl von bis zu vier Kin
 (5) Die Gebäude, Räume und sonstigen Liegenschaften, die für eine Kinderbildungs- und -betreuungseinrichtung verwendet werden, dürfen inner- und außerhalb der Öffnungszeit für andere Zwecke verwendet werden, wenn dadurch der ordnungsgemäße Betrieb der Kinderbildungs- und -betreuungseinrichtung , insbesondere nach den Grundsätzen der Pädagogik und Hygiene sowie den Erfordernissen der Sicherheit nicht beeinträchtigt wird. Die Verwendung für andere Zwecke innerhalb der Öffnungszeit bedarf der Zustimmung des Rechtsträgers und der Landesregierung; die Verwendung für andere Zwecke außerhalb der Öffnungszeit bedarf der Zustimmung des Rechtsträgers. Diese Einschränkungen der Mitverwendung gelten jedoch nicht in Katastrophenfällen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG40021477","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
+<!-- {"label":"§ 20","id":"LBG40024867","since":"2022-07-12","amended_by":"LGBl. Nr. 55/2022"} -->
 
 **§ 20**
 **Errichtung, Stilllegung und Auflassung**
@@ -358,7 +367,7 @@ Wenn der Zeitraum der Stilllegung fünf Jahre überschreitet, gilt die Kinderbil
 (6) Kommt der Rechtsträger seiner Verpflichtung zur Stilllegung oder Auflassung der Kinderbildungs- und -betreuungseinrichtung nicht unverzüglich nach, hat die Landesregierung die Stilllegung oder Auflassung mit Bescheid zu verfügen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40021478","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
+<!-- {"label":"§ 21","id":"LBG40024868","since":"2022-07-12","amended_by":"LGBl. Nr. 55/2022"} -->
 
 **§ 21**
 **Inbetriebnahme**
@@ -379,7 +388,7 @@ Wenn der Zeitraum der Stilllegung fünf Jahre überschreitet, gilt die Kinderbil
 (5) Die Landesregierung kann aber an Stelle der Aufhebung der Bewilligung mit Bescheid Auflagen oder Bedingungen für die Durchführung der Sonderform oder des Pilotprojekts vorschreiben, soweit dadurch die festgestellten Aufhebungsgründe entfallen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG40021479","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
+<!-- {"label":"§ 23","id":"LBG40024869","since":"2022-07-12","amended_by":"LGBl. Nr. 55/2022"} -->
 
 **3. Abschnitt**
 **Besuch einer Kinderbildungs- und -betreuungseinrichtung**
@@ -393,7 +402,7 @@ Wenn der Zeitraum der Stilllegung fünf Jahre überschreitet, gilt die Kinderbil
 (4) Im Übrigen kann der Rechtsträger unter Bedachtnahme auf die Bestimmungen dieses Gesetzes über Kinderbildungs- und -betreuungseinrichtungen für den Betrieb der Kinderbetreuungseinrichtung nähere Bestimmungen in einer Kinderbetreuungseinrichtungsordnung treffen. Die Kinderbetreuungseinrichtungsordnung ist den Eltern bei der Anmeldung der Kinder für den Besuch der Kinderbetreuungseinrichtung zur Kenntnis zu bringen. Die Eltern sind verpflichtet sich gemäß der Kinderbetreuungseinrichtungsordnung zu verhalten.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40021480","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
+<!-- {"label":"§ 24","id":"LBG40024870","since":"2022-07-12","amended_by":"LGBl. Nr. 55/2022"} -->
 
 **§ 24**
 **Aufenthaltsdauer und Besuchspflicht**
@@ -434,7 +443,7 @@ Wenn der Zeitraum der Stilllegung fünf Jahre überschreitet, gilt die Kinderbil
 (4) Die Organe des Elternbeirats können der pädagogischen Fachkraft Vorschläge, Wünsche und Beschwerden mitteilen. Diese hat das Vorbringen zu prüfen und mit den Organen des Elternbeirats zu besprechen und anschließend den Rechtsträger zu informieren.
 
 ## § 27
-<!-- {"label":"§ 27","id":"LBG40021484","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
+<!-- {"label":"§ 27","id":"LBG40024871","since":"2022-07-12","amended_by":"LGBl. Nr. 55/2022"} -->
 
 **§ 27**
 **Mitwirkung und Pflichten der Eltern**
@@ -452,7 +461,7 @@ Wenn der Zeitraum der Stilllegung fünf Jahre überschreitet, gilt die Kinderbil
 Der Rechtsträger einer Kinderbildungs- und -betreuungseinrichtung hat Schülerinnen oder Schülern über Antrag der Direktion der betreffenden Anstalt das Hospitieren und Praktizieren zu gestatten, wenn dadurch eine Störung des ordnungsgemäßen Betriebs nicht zu befürchten ist.
 
 ## § 29
-<!-- {"label":"§ 29","id":"LBG40021486","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
+<!-- {"label":"§ 29","id":"LBG40024872","since":"2022-07-12","amended_by":"LGBl. Nr. 55/2022"} -->
 
 **4. Abschnitt**
 **Aufsicht**
@@ -479,7 +488,7 @@ Der Rechtsträger einer Kinderbildungs- und -betreuungseinrichtung hat Schüleri
 (4) Zur Unterstützung der Aufsicht gemäß Abs. 1 in Kinderbildungs- und -betreuungseinrichtungen, in denen Kinder auch in der kroatischen oder ungarischen Sprache betreut werden, hat die Landesregierung je eine Fachberaterin oder einen Fachberater für diese Volksgruppensprachen zu bestellen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG40021488","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
+<!-- {"label":"§ 31","id":"LBG40024873","since":"2022-07-12","amended_by":"LGBl. Nr. 55/2022"} -->
 
 **5. Abschnitt**
 **Finanzierung**
@@ -514,7 +523,7 @@ Der Rechtsträger einer Kinderbildungs- und -betreuungseinrichtung hat Schüleri
 Die in diesem Landesgesetz festgelegten Aufgaben der Gemeinden sind im eigenen Wirkungsbereich wahrzunehmen.
 
 ## § 33a
-<!-- {"label":"§ 33a","id":"LBG40021490","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
+<!-- {"label":"§ 33a","id":"LBG40024874","since":"2022-07-12","amended_by":"LGBl. Nr. 55/2022"} -->
 
 **§ 33a**
 **Verarbeitung personenbezogener Daten**
@@ -549,7 +558,7 @@ Die Landesregierung kann für zeitlich begrenzte Zeiträume zur Verhinderung des
 Verordnungen im Sinne der § 19 Abs. 4 und § 33b können auch rückwirkend in Kraft gesetzt werden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"LBG40021491","since":"2019-11-01","amended_by":"LGBl. Nr. 70/2019"} -->
+<!-- {"label":"§ 34","id":"LBG40024875","since":"2022-07-12","amended_by":"LGBl. Nr. 55/2022"} -->
 
 **§ 34**
 **Strafbestimmungen**
@@ -563,14 +572,14 @@ Verordnungen im Sinne der § 19 Abs. 4 und § 33b können auch rückwirkend in K
 (3) Wer als Elternteil gegen das Verbot gemäß § 3a verstößt, ist von der Bezirksverwaltungsbehörde schriftlich zur Einhaltung des Verbots gemäß § 3a aufzufordern. Kommen die Eltern dieser Aufforderung nicht nach, so hat die Bezirksverwaltungsbehörde die Eltern zu einem Informationsgespräch über Sinn und Rahmenbedingungen des Verbots des Tragens weltanschaulicher oder religiös geprägter Bekleidung im Sinne des § 3a vorzuladen. Wer als Elternteil weiterhin gegen das Verbot gemäß § 3a verstößt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 110 Euro zu bestrafen.
 
 ## § 34a
-<!-- {"label":"§ 34a","id":"LBG40017826","since":"2016-04-22","amended_by":"LGBl. Nr. 23/2016"} -->
+<!-- {"label":"§ 34a","id":"LBG40024876","since":"2022-07-12","amended_by":"LGBl. Nr. 55/2022"} -->
 
 **§ 34a**
 **Umsetzungshinweis**
 Mit dem Gesetz LGBl. Nr. 23/2016 wird die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/55/EU, ABl. Nr. L 354 vom 28.12.2013 S. 132, in der Fassung der Berichtigung ABl. Nr. L 268 vom 15.10.2015 S. 35, umgesetzt.
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG40024576","since":"2022-04-20","amended_by":"LGBl. Nr. 22/2022"} -->
+<!-- {"label":"§ 35","id":"LBG40024877","since":"2022-07-12","amended_by":"LGBl. Nr. 55/2022"} -->
 
 **§ 35**
 **In- und Außerkrafttreten und Übergangsbestimmungen**
