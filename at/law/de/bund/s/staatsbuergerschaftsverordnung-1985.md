@@ -22,7 +22,7 @@ language_status: "official"
 (4) Urkunden und Nachweise sind auf Verlangen der Behörde nach den jeweils geltenden Vorschriften in beglaubigter Form vorzulegen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40157571","since":"2013-10-30","amended_by":"BGBl. II Nr. 323/2013"} -->
+<!-- {"label":"§ 2","id":"NOR40245831","since":"2022-07-16","amended_by":"BGBl. II Nr. 280/2022"} -->
 
 § 2. (1) Dem Antrag auf Verleihung oder Erstreckung der Verleihung der Staatsbürgerschaft sind folgende Urkunden und Nachweise anzuschließen:
 - 1. gültiges Reisedokument (§ 2 Abs. 4 Z 4 und 5 FPG);
@@ -38,7 +38,7 @@ language_status: "official"
   - d) Österreichischer Integrationsfonds;
 Jede Einrichtung hat in dem von ihr auszustellenden Sprachdiplom oder Kurszeugnis schriftlich zu bestätigen, dass der betreffende Fremde über Kenntnisse der deutschen Sprache gemäß dem Gemeinsamen Europäischen Referenzrahmen für Sprachen (GERS) zumindest auf dem B2-Niveau verfügt;
 - 8. In den Fällen des § 11a Abs. 6 Z 2 StbG ein Nachweis über eine entsprechende Tätigkeit.
-(2) Von der Vorlage von Urkunden und Nachweisen gemäß Abs. 1 Z 1, 2 und 4 kann abgesehen werden, wenn deren Beschaffung nachweislich nicht möglich ist und die Identität des Antragstellers anhand anderer unbedenklicher Dokumente festgestellt werden kann, wobei zur Beurteilung der Unbedenklichkeit insbesondere Verfahren gemäß § 5 StbG herangezogen werden können.
+(2) Von der Vorlage von Urkunden und Nachweisen gemäß Abs. 1 Z 1, 2 und 4 kann abgesehen werden, wenn deren Beschaffung nachweislich nicht möglich oder nicht zumutbar ist und jeweils die Identität des Antragstellers anhand anderer unbedenklicher Dokumente festgestellt werden kann, wobei zur Beurteilung der Unbedenklichkeit insbesondere Verfahren gemäß § 5 StbG herangezogen werden können.
 (3) Im Fall des Antrages eines Kindes auf Verleihung oder Erstreckung der Verleihung der Staatsbürgerschaft binnen sechs Monaten nach der Geburt entfällt, sofern das Kind noch nicht über ein gültiges Reisedokument verfügt, das Erfordernis der Vorlage des gültigen Reisedokumentes gemäß Abs. 1 Z 1.
 (4) Eine Pflicht zur Vorlage von Urkunden nach Abs. 1 besteht nicht, wenn die zu beweisenden Tatsachen oder Rechtsverhältnisse durch Einsicht in das Zentrale Staatsbürgerschaftsregister (ZSR, § 56a StbG), oder in andere den Behörden zur Verfügung stehende Register festgestellt werden können.
 
@@ -107,7 +107,7 @@ Z ... auf das Kind:“ und Entfall der nachfolgenden Ziffer „1.“ sowie der f
 § 17. Tritt ein Wechsel in der Evidenzstelle ein (zB weil eine Gemeinde einem Gemeindeverband angeschlossen wird oder aus einem solchen ausscheidet), so sind die hievon betroffenen Karteiblätter samt den dazugehörenden Unterlagen der nunmehr nach § 49 Abs. 2 StbG zuständigen Evidenzstelle zu übergeben.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40226422","since":"2020-09-15","amended_by":"BGBl. II Nr. 399/2020"} -->
+<!-- {"label":"§ 18","id":"NOR40245832","since":"2022-07-16","amended_by":"BGBl. II Nr. 280/2022"} -->
 
 **Zu § 51 StbG**
 § 18. (1) Die Evidenzstelle hat unbeschadet der Bestimmungen der §§ 20 und 21 in der Staatsbürgerschaftsevidenz festzuhalten, auf Grund welcher Gesetzesstelle die verzeichnete Person die Staatsbürgerschaft erworben hat. Überdies ist im einzelnen anzumerken:
@@ -229,7 +229,7 @@ der Tag des Staatsbürgerschaftserwerbes;
 - b) nach dem 31. Mai 1985 (§ 58c des Staatsbürgerschaftsgesetzes 1965 in der Fassung der Staatsbürgerschaftsgesetz-Novelle 1985 und § 58c des Staatsbürgerschaftsgesetzes 1985):
 die Landesregierung, welche den Feststellungsbescheid über den Erwerb der Staatsbürgerschaft erlassen hat, sowie das Datum und die Geschäftszahl des Bescheides;
 der Tag des Staatsbürgerschaftserwerbes;
-- 24. Anzeige gemäß § 58c des Staatsbürgerschaftsgesetzes 1985 in der Fassung BGBl. I Nr. 96/2019: die Landesregierung, welche den Feststellungsbescheid über den Erwerb der Staatsbürgerschaft erlassen hat, sowie das Datum und die Geschäftszahl des Bescheides; der Tag des Erwerbes der Staatsbürgerschaft;
+- 24. Anzeige gemäß § 58c des Staatsbürgerschaftsgesetzes 1985 in der Fassung BGBl. I Nr. 83/2022: die Landesregierung, welche den Feststellungsbescheid über den Erwerb der Staatsbürgerschaft erlassen hat, sowie das Datum und die Geschäftszahl des Bescheides; der Tag des Erwerbes der Staatsbürgerschaft;
 25. Anzeige gemäß § 59 Abs. 1 des Staatsbürgerschaftsgesetzes 1985 in der Fassung BGBl. I Nr. 135/2009:
 die Landesregierung, welche den Feststellungsbescheid über den rückwirkenden Erwerb der Staatsbürgerschaft erlassen hat, sowie das Datum und die Geschäftszahl;
 der Tag des rückwirkenden Erwerbes der Staatsbürgerschaft;
@@ -427,20 +427,25 @@ der Zeitpunkt der Wirksamkeit.
 (4) Urkunden und Nachweise sind auf Verlangen der Behörde nach den jeweils geltenden Vorschriften in beglaubigter Form vorzulegen.
 
 ## § 39c
-<!-- {"label":"§ 39c","id":"NOR40226427","since":"2020-09-15","amended_by":"BGBl. II Nr. 399/2020"} -->
+<!-- {"label":"§ 39c","id":"NOR40245833","since":"2022-07-16","amended_by":"BGBl. II Nr. 280/2022"} -->
 
-§ 39c. (1) Der Anzeige gemäß § 58c Abs. 1 StbG sind insbesondere folgende Urkunden und Nachweise anzuschließen:
+§ 39c. (1) Der Anzeige gemäß § 58c Abs. 1 und 2 StbG sind insbesondere folgende Urkunden und Nachweise anzuschließen:
 - 1. gültiges Reisedokument (§ 2 Abs. 4 Z 4 und 5 FPG);
 - 2. Geburtsurkunde des Anzeigelegers oder ein dieser gleichzuhaltendes Dokument;
 - 3. aktuelles Lichtbild des Anzeigelegers (von 3,5 x 4,5 cm bis 4,0 x 5,0 cm);
-- 4. Urkunden und sonstige Bescheinigungsmittel zum Vorliegen der Voraussetzungen des § 58c Abs. 1 StbG.
-(2) Der Anzeige gemäß § 58c Abs. 1a StbG sind insbesondere folgende Urkunden und Nachweise anzuschließen:
+- 4. im Fall des § 58c Abs. 1 StbG: Urkunden und sonstige Bescheinigungsmittel zum Vorliegen der Voraussetzungen des § 58c Abs. 1 und gegebenenfalls des § 58c Abs. 1a StbG;
+- 5. im Fall des § 58c Abs. 2 StbG: Urkunden und sonstige Bescheinigungsmittel zum Vorliegen der Voraussetzungen des § 58c Abs. 2 StbG.
+(2) Der Anzeige gemäß § 58c Abs. 3 und 4 StbG sind insbesondere folgende Urkunden und Nachweise anzuschließen:
 - 1. gültiges Reisedokument (§ 2 Abs. 4 Z 4 und 5 FPG);
 - 2. Geburtsurkunde des Anzeigelegers oder ein dieser gleichzuhaltendes Dokument;
 - 3. aktuelles Lichtbild des Anzeigelegers (von 3,5 x 4,5 cm bis 4,0 x 5,0 cm);
-- 4. Urkunden oder sonstige Bescheinigungsmittel im Sinne des § 58c Abs. 1a StbG, die geeignet sind, das behauptete Verwandtschaftsverhältnis nachzuweisen, insbesondere Geburtsurkunden, Heiratsurkunden, Urkunden über die Ehescheidung, Partnerschaftsurkunden, Urkunden über die Auflösung der eingetragenen Partnerschaft, Nachweise über die Anerkennung oder gerichtliche Feststellung der Vaterschaft, Urkunden über die Annahme an Kindesstatt, Sterbeurkunden, Nachweise über Namensänderungen, Meldeunterlagen, Unterlagen über Begünstigungen, Fürsorgemaßnahmen oder Entschädigungsmaßnahmen nach dem Opferfürsorgegesetz, BGBl. Nr. 183/1947, Unterlagen über die Rückstellung von entzogenen Vermögenswerten nach dem Staatsvertragsdurchführungsgesetz, BGBl. Nr. 165/1956, Unterlagen über den Bezug der Leistungen aus dem Fonds nach dem Hilfsfondsgesetz, BGBl. Nr. 25/1956;
-- 5. Urkunden, Unterlagen oder sonstige Bescheinigungsmittel im Sinne des § 58c Abs. 1a StbG, die geeignet sind nachzuweisen, dass der Vorfahre die Staatsbürgerschaft gemäß § 58c Abs. 1 StbG erworben hat oder erwerben hätte können.
-(3) Von der Vorlage von Urkunden und Nachweisen gemäß Abs. 1 Z 1 und 2 sowie Abs. 2 Z 1 und 2 kann abgesehen werden, wenn glaubhaft gemacht wird, dass deren Beschaffung nicht möglich ist und die Identität des Anzeigelegers anhand anderer unbedenklicher Dokumente festgestellt werden kann, wobei zur Beurteilung der Unbedenklichkeit insbesondere Verfahren gemäß § 5 StbG herangezogen werden können.
+- 4. im Fall des § 58c Abs. 3 StbG:
+  - a) Urkunden oder sonstige Bescheinigungsmittel im Sinne des § 58c Abs. 3 StbG, die erforderlich sind, das behauptete Verwandtschaftsverhältnis in geeigneter Weise nachzuweisen, insbesondere Geburtsurkunden, Heiratsurkunden, Urkunden über die Ehescheidung, Partnerschaftsurkunden, Urkunden über die Auflösung der eingetragenen Partnerschaft, Nachweise über die Anerkennung oder gerichtliche Feststellung der Vaterschaft, Urkunden über die Annahme an Kindesstatt, Sterbeurkunden, Nachweise über Namensänderungen, Meldeunterlagen, Unterlagen über Begünstigungen, Fürsorgemaßnahmen oder Entschädigungsmaßnahmen nach dem Opferfürsorgegesetz, BGBl. Nr. 183/1947, Unterlagen über die Rückstellung von entzogenen Vermögenswerten nach dem 1. Staatsvertragsdurchführungsgesetz, BGBl. Nr. 165/1956, Unterlagen über den Bezug der Leistungen aus dem Fonds nach dem Hilfsfondsgesetz, BGBl. Nr. 25/1956;
+  - b) Urkunden oder sonstige Bescheinigungsmittel im Sinne des § 58c Abs. 3 StbG, die erforderlich sind, in geeigneter Weise nachzuweisen, dass der Vorfahre die Staatsbürgerschaft gemäß § 58c Abs. 1 oder 2 StbG erworben hat oder erwerben hätte können;
+- 5. im Fall des § 58c Abs. 4 StbG:
+  - a) Urkunden oder sonstige Bescheinigungsmittel im Sinne des § 58c Abs. 4 StbG, die erforderlich sind, das behauptete Verwandtschaftsverhältnis in geeigneter Weise nachzuweisen, insbesondere Geburtsurkunden, Heiratsurkunden, Urkunden über die Ehescheidung, Partnerschaftsurkunden, Urkunden über die Auflösung der eingetragenen Partnerschaft, Nachweise über die Anerkennung oder gerichtliche Feststellung der Vaterschaft, Urkunden über die Annahme an Kindesstatt, Sterbeurkunden, Nachweise über Namensänderungen, Meldeunterlagen, Unterlagen über Begünstigungen, Fürsorgemaßnahmen oder Entschädigungsmaßnahmen nach dem Opferfürsorgegesetz, BGBl. Nr. 183/1947, Unterlagen über die Rückstellung von entzogenen Vermögenswerten nach dem 1. Staatsvertragsdurchführungsgesetz, BGBl. Nr. 165/1956, Unterlagen über den Bezug der Leistungen aus dem Fonds nach dem Hilfsfondsgesetz, BGBl. Nr. 25/1956;
+- b) Urkunden oder sonstige Bescheinigungsmittel, die erforderlich sind, in geeigneter Weise nachzuweisen, dass der Vorfahre im Sinne von § 58c Abs. 4 Z 1 oder Z 2 StbG aufgrund von Verfolgungen durch Organe der NSDAP oder der Behörden des Deutschen Reiches oder wegen des Eintretens für die demokratische Republik Österreich im Bundesgebiet oder im Ausland ums Leben gekommen ist.
+(3) Von der Vorlage von Urkunden und Nachweisen gemäß Abs. 1 Z 1 und 2 sowie Abs. 2 Z 1 und 2 kann abgesehen werden, wenn glaubhaft gemacht wird, dass deren Beschaffung nicht möglich oder nicht zumutbar ist und jeweils die Identität des Anzeigelegers anhand anderer unbedenklicher Dokumente festgestellt werden kann, wobei zur Beurteilung der Unbedenklichkeit insbesondere Verfahren gemäß § 5 StbG herangezogen werden können.
 (4) Eine Pflicht zur Vorlage von Urkunden nach Abs. 1 und 2 besteht nicht, wenn die zu beweisenden Tatsachen oder Rechtsverhältnisse durch Einsicht in das Zentrale Staatsbürgerschaftsregister (ZSR, § 56a StbG), oder in andere den Behörden insbesondere aus anderen Registern zur Verfügung stehende Unterlagen festgestellt werden können.
 
 ## § 39d
@@ -456,7 +461,7 @@ der Zeitpunkt der Wirksamkeit.
 (2) Nachzuerfassen ist jedenfalls anlässlich des Erwerbs und Verlusts der Staatsbürgerschaft, sowie der Ausstellung von Staatsbürgerschaftsnachweisen und staatsbürgerschaftsrechtlichen Bestätigungen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40226424","since":"2020-09-15","amended_by":"BGBl. II Nr. 399/2020"} -->
+<!-- {"label":"§ 40","id":"NOR40245834","since":"2022-07-16","amended_by":"BGBl. II Nr. 280/2022"} -->
 
 **Schlußbestimmung**
 § 40. (1) Die Staatsbürgerschaftsverordnung 1983, BGBl. Nr. 432, tritt außer Kraft.
@@ -466,6 +471,7 @@ der Zeitpunkt der Wirksamkeit.
 (5) Die Staatsbürgerschaftsevidenzen sind gemäß § 64a Abs. 16 StbG zwischen dem 1. November 2013 und dem 1. November 2014 weiterzuführen. Die §§ 8 Abs. 2, 14, 16, 19, 24, 25 Abs. 1 und 3, 34, 36 samt Überschrift, 37 und 38 samt Überschriften, 39a und 39b samt Überschriften sowie die Anlagen 4 und 6 in der Fassung der Verordnung BGBl. II Nr. 323/2013 treten mit 1. November 2014 in Kraft; gleichzeitig treten die §§ 6 und 7 samt Überschrift, 9, 11, 12, 13, 15, 31, 32 Abs. 3 und die Anlagen 9 und 10 außer Kraft.
 (6) Die Anlagen 4 und 6 in der Fassung der Verordnung BGBl. II Nr. 87/2017 treten mit 1. April 2017 in Kraft. Gleichzeitig tritt § 40 Abs. 3 außer Kraft.
 (7) Die §§ 8 Abs. 1 Z 7 und Abs. 2, 18 Abs. 1 Z 24, 39b samt Überschrift, 39c, 39d, 39e samt Überschrift und 41 sowie die Anlage 7 in der Fassung der Verordnung des Bundesministers für Inneres BGBl. II Nr. 399/2020 treten mit Ablauf des Tages der Kundmachung in Kraft. § 8 Abs. 1 Z 8 sowie die Anlagen 8 und 8a treten mit Ablauf des Tages der Kundmachung außer Kraft.
+(8) § 2 Abs. 2, § 18 Abs. 1 Z 24 und § 39c in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 280/2022, treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40226425","since":"2020-09-15","amended_by":"BGBl. II Nr. 399/2020"} -->
