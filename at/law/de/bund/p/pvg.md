@@ -225,10 +225,11 @@ hinsichtlich derer der Dienststellenausschuss Einwendungen oder Gegenvorschläge
   - d) Salzburg und Oberösterreich,
   - e) Vorarlberg und Tirol
 innehaben, mit Ausnahme der Bediensteten der Finanzprokuratur, der Bundesfinanzakademie und des Bundesfinanzgerichtes.
-- 8. beim Bundesministerium für Digitalisierung und Wirtschaftsstandort je einer
-  - a) für die Bediensteten der Burghauptmannschaft Österreich und der Bundesmobilienverwaltung sowie
-  - b) für die Bediensteten des Bundesamtes für Eich- und Vermessungswesen,
-- 9. beim Bundesministerium für Arbeit, Familie und Jugend einer für die Bediensteten der Arbeitsinspektorate,
+- 8. Beim Bundesministerium für Arbeit und Wirtschaft je einer
+  - a) für die Bediensteten der Burghauptmannschaft Österreich und der Bundesmobilienverwaltung,
+  - b) für die Bediensteten des Bundesamtes für Eich- und Vermessungswesen sowie
+  - c) für die Bediensteten der Arbeitsinspektorate,
+(Anm.: Z 9 aufgehoben durch Art. 2 Z 3, BGBl. I Nr. 118/2024)
 - 10. beim Bundesministerium für Landesverteidigung bei der Direktion 1
   - a) je einer für die Bediensteten der Direktionen 1, 3, 6 und 8 und der diesen nachgeordneten Dienststellen im örtlichen Wirkungsbereich eines jeden Militärkommandos,
   - b) einer für die Bediensteten der Direktion 2 und der dieser nachgeordneten Dienststellen sowie
