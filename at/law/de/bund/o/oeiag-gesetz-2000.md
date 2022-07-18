@@ -31,10 +31,10 @@ Die genannten Aufgaben sind jedenfalls in die Satzung der Gesellschaft aufzunehm
 (Anm.: Abs. 4 und 5 aufgehoben durch Art. 1 Z 9, BGBl. I Nr. 96/2018)
 
 ## Art. 1 § 2
-<!-- {"label":"Art. 1 § 2","id":"NOR40210465","since":"2019-01-01","amended_by":"BGBl. I Nr. 96/2018"} -->
+<!-- {"label":"Art. 1 § 2","id":"NOR40244892","since":"2022-07-18","amended_by":"BGBl. I Nr. 98/2022"} -->
 
 **Hauptversammlung**
-§ 2. Die Eigentümerrechte des Bundes in der Hauptversammlung werden durch den Bundesminister für Finanzen ausgeübt.
+§ 2. Die Eigentümerrechte des Bundes in der Hauptversammlung werden durch den Bundesminister für Finanzen ausgeübt. Soweit ein Tagesordnungspunkt der Hauptversammlung eine Angelegenheit eines Beteiligungsunternehmens betrifft, die der behördlichen Regulierung oder Aufsicht des Bundesministers für Finanzen unterliegt, obliegt die Ausübung der Eigentümerrechte des Bundes dem Bundesminister für Arbeit und Wirtschaft.
 
 ## Art. 1 § 3
 <!-- {"label":"Art. 1 § 3","id":"NOR40210466","since":"2019-01-01","amended_by":"BGBl. I Nr. 96/2018"} -->
