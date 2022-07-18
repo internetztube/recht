@@ -205,7 +205,7 @@ hinsichtlich derer der Dienststellenausschuss Einwendungen oder Gegenvorschläge
 (3) Die Einsichtnahme in einen Personalakt und in mit Hilfe automatisierter Verfahren aufgezeichnete Daten der Bediensteten, die über die im Personalverzeichnis enthaltenen Daten hinausgehen, ist nur mit Zustimmung der oder des betroffenen Bediensteten zulässig.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40263107","since":"2022-05-01","amended_by":"BGBl. I Nr. 118/2024"} -->
+<!-- {"label":"§ 11","id":"NOR40263117","since":"2022-07-18","amended_by":"BGBl. I Nr. 118/2024"} -->
 
 **Fachausschüsse**
 § 11. (1) Am Sitz folgender Dienststellen sind Fachausschüsse einzurichten:
@@ -252,7 +252,7 @@ innehaben, mit Ausnahme der Bediensteten der Finanzprokuratur, der Bundesfinanza
 (Anm.: lit. e aufgehoben durch Art. 7 Z 8, BGBl. I Nr. 58/2019)(2) Im Falle des Abs. 1 lit. a ist § 10 anzuwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40237243","since":"2021-12-01","amended_by":"BGBl. I Nr. 148/2021"} -->
+<!-- {"label":"§ 13","id":"NOR40263108","since":"2022-07-18","amended_by":"BGBl. I Nr. 118/2024"} -->
 
 **Zentralausschüsse**
 § 13. (1) Am Sitz der Zentralstellen sind folgende Zentralausschüsse einzurichten:
@@ -271,9 +271,9 @@ innehaben, mit Ausnahme der Bediensteten der Finanzprokuratur, der Bundesfinanza
   - d) die beim Bundesministerium für Bildung, Wissenschaft und Forschung und den nachgeordneten Dienststellen verwendeten Bundesbediensteten (ausgenommen die an Schulen und Schülerheimen verwendeten Bundeslehrerinnen oder Bundeslehrer und Bundeserzieherinnen oder Bundeserzieher und die an Pädagogischen Hochschulen und Einrichtungen gemäß § 4 des Hochschulgesetzes 2005 verwendeten Hochschullehrpersonen),
   - e) die Universitätslehrerinnen und Universitätslehrer der Ämter der Universitäten,
   - f) die Bediensteten im Bereich der Angelegenheiten der Wissenschaft und Forschung, an den zugehörigen nachgeordneten Dienststellen und an den wissenschaftlichen Anstalten, Bedienstete der Ämter der Universitäten mit Ausnahme der Universitätslehrerinnen und Universitätslehrer,
-- 4. beim Bundesministerium für Landwirtschaft, Regionen und Tourismus zwei, und zwar je einer für
-  - a) die Bediensteten mit Ausnahme der Fernmeldebehörde und
-  - b) die Bediensteten der Fernmeldebehörde,
+- 4. beim Bundesministerium für Finanzen zwei, und zwar je einer für
+  - a) die Bediensteten mit Ausnahme der Fernmeldebehörden und
+  - b) die Bediensteten der Fernmeldebehörden,
 - 5. bei den übrigen Bundesministerien je einer.
 (1a) Im Anwendungsbereich des Abs. 1 Z 3 ist jener Zentralausschuss zuständig, in dessen Wirkungsbereich die jeweilige Angelegenheit fällt. Sind unterschiedliche Schularten betroffen, die in den Zuständigkeitsbereich verschiedener Zentralausschüsse fallen, haben die betroffenen Zentralausschüsse einvernehmlich vorzugehen.
 (2) Bei der Präsidentschaftskanzlei, bei der Parlamentsdirektion, bei der Volksanwaltschaft, beim Rechnungshof, beim Verfassungsgerichtshof, beim Verwaltungsgerichtshof, beim Obersten Gerichtshof und bei der Datenschutzbehörde sind lediglich Dienststellenvertretungen mit der Maßgabe zu bilden, dass dem Dienststellenausschuss auch die Aufgaben des Zentralausschusses und dem Dienststellenwahlausschuss auch die Aufgaben des Zentralwahlausschusses zukommen.
