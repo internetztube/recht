@@ -13,7 +13,7 @@ language_status: "official"
 # Übertragung der Besorgung von Angelegenheiten des eigenen Wirkungsbereiches aus dem Bereich der örtlichen Baupolizei
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"LBG40000440","since":"1998-10-24"} -->
+<!-- {"label":"Art. 1","id":"LBG40024879","since":"2022-07-19","amended_by":"LGBl. Nr. 56/2022"} -->
 
 - 1. In jenen Fällen, in denen nach der Gewerbeordnung die gewerbebehördliche Genehmigung der Betriebsanlage erforderlich ist: Feststellung in Zweifelsfällen, ob ein geringfügiges Bauvorhaben vorliegt oder ein Bauverfahren durchzuführen ist, Baufreigabe durch Anbringung eines Freigabevermerks, Erteilung von Baubewilligungen und Mitteilung eines beabsichtigten Abbruchs eines Gebäudes sowie Abbruchbewilligung. Die Übertragung bezieht sich auf den gesamten Bau, wenn auch nur ein Teil des Baues der gewerbebehördlichen Genehmigung unterliegt;
 - 2. für Bauten in Grünflächen (§ 16 des Burgenländischen Raumplanungsgesetzes): Feststellung in Zweifelsfällen, ob ein geringfügiges Bauvorhaben vorliegt oder ein Bauverfahren durchzuführen ist, Baufreigabe durch Anbringung eines Freigabevermerks, Erteilung von Baubewilligungen und Mitteilung eines beabsichtigten Abbruchs eines Gebäudes sowie Abbruchbewilligung;
@@ -34,7 +34,6 @@ Die Übertragung erfolgt bezüglich folgender Gemeinden:
   - - Jennersdorf
   - - Mühlgraben
 - 4. Bezirkshauptmannschaft Mattersburg:
-  - - Bad Sauerbrunn
   - - Forchtenstein
   - - Loipersbach im Burgenland
 - 5. Bezirkshauptmannschaft Neusiedl am See:
