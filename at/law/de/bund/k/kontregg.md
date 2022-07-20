@@ -34,14 +34,15 @@ language_status: "official"
 (4) Finanzinstitute im Sinne dieses Bundesgesetzes sind Finanzinstitute gemäß § 1 Abs. 2 Z 6 und 7 BWG.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40230820","since":"2021-01-23","amended_by":"BGBl. I Nr. 25/2021"} -->
+<!-- {"label":"§ 2","id":"NOR40246332","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Inhalt des Kontenregisters**
 § 2. (1) In das Kontenregister sind folgende Daten betreffend die in § 1 Abs. 1 angeführten Konten, Depots und Schließfächer aufzunehmen:
 - 1. bei natürlichen Personen als Kunden das bereichsspezifische Personenkennzeichen für Steuern und Abgaben (bPK SA); sofern das bPK SA über das Stammzahlenregister nicht ermittelt werden konnte, sind Vorname, Zuname, Geburtsdatum, Adresse und Ansässigkeitsstaat aufzunehmen;
 - 2. bei Rechtsträgern als Kunden die Stammzahl des Unternehmens gemäß § 6 Abs. 3 des EGovernment-Gesetzes – E-GovG, BGBl. I Nr. 10/2004, oder ein Ordnungsbegriff, mit dem diese Stammzahl ermittelt werden kann; sofern die Stammzahl bzw. der Ordnungsbegriff über das Unternehmensregister nicht ermittelt werden konnte, sind Name, Adresse und Ansässigkeitsstaat aufzunehmen;
-- 3. allfällige gegenüber dem Kreditinstitut hinsichtlich des Kontos oder des Depots vertretungsbefugte Personen, Treugeber und wirtschaftliche Eigentümer gemäß § 2 des Wirtschaftliche Eigentümer Registergesetzes – WiEReG, BGBl. I Nr. 136/2017, wobei Z 1 bis 3 sinngemäß anzuwenden sind, sowie die IBAN (Kontonummer) bzw. Depotnummer;
-- 4. eine eindeutige Nummer bei Schließfächern und, sofern der Mieter des Schließfaches eine juristische Person ist, gegenüber dem Kreditinstitut oder dem gewerblichen Schließfachanbieter hinsichtlich des Schließfaches vertretungsbefugte Personen und wirtschaftliche Eigentümer gemäß § 2 WiEReG, wobei Z 1 bis 3 sinngemäß anzuwenden sind, 5. der Tag der Eröffnung und der Auflösung des Kontos bzw. des Depots,
+- 3. allfällige gegenüber dem Kreditinstitut hinsichtlich des Kontos oder des Depots vertretungsbefugte Personen, Treugeber und wirtschaftliche Eigentümer gemäß § 2 des Wirtschaftliche Eigentümer Registergesetzes – WiEReG, BGBl. I Nr. 136/2017, wobei Z 1 bis 2 sinngemäß anzuwenden sind, sowie die IBAN (Kontonummer) bzw. Depotnummer;
+- 4. eine eindeutige Nummer bei Schließfächern und, sofern der Mieter des Schließfaches eine juristische Person ist, gegenüber dem Kreditinstitut oder dem gewerblichen Schließfachanbieter hinsichtlich des Schließfaches vertretungsbefugte Personen und wirtschaftliche Eigentümer gemäß § 2 WiEReG, wobei Z 1 bis 2 sinngemäß anzuwenden sind,
+- 5. der Tag der Eröffnung und der Auflösung des Kontos bzw. des Depots,
 - 6. die Bezeichnung des meldepflichtigen Kreditinstitutes oder Finanzinstitutes,
 - 7. bei Schließfächern Beginn und Dauer des Mietzeitraums.
 (2) Bei Sparurkunden im Sinne des § 31 Abs. 3 BWG ist der identifizierte Kunde als Kontoinhaber zu melden. Sparkonten gemäß § 7 Abs. 10 Finanzmarkt-Geldwäschegesetz – FM-GwG, BGBl. I Nr. 118/2016, und Depots gemäß § 7 Abs. 8 FM-GwG sind dann zu melden, wenn eine Identitätsfeststellung des Kunden gemäß den Bestimmungen des FM-GwG erfolgt ist.
@@ -54,7 +55,7 @@ language_status: "official"
 (9) Zu den Konten, Depots und Schließfächern dürfen die Ordnungsbegriffe des Kreditinstituts gespeichert werden (Ordnungsnummer und die Art der Ordnungsnummer).
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40230821","since":"2021-01-23","amended_by":"BGBl. I Nr. 25/2021"} -->
+<!-- {"label":"§ 3","id":"NOR40246333","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Übermittlungen der meldepflichtigen Kredit- und Finanzinstitute**
 § 3. (1) Die meldepflichtigen Kredit- und Finanzinstitute haben die nach § 2 erforderlichen Daten laufend dem Kontenregister elektronisch zu übermitteln. Anstatt der in § 2 Abs. 1 Z 1 angeführten bPK SA ist diese als verschlüsseltes bereichsspezifisches Personenkennzeichen für Steuern und Abgaben (vbPK SA) von den meldepflichtigen Kredit- und Finanzinstituten zu übermitteln.
@@ -64,6 +65,7 @@ language_status: "official"
 (2) Zum Zweck der Datenübermittlung an das Kontenregister sind die meldepflichtigen Kredit- und Finanzinstitute berechtigt, wie Auftraggeber des öffentlichen Bereichs gemäß § 10 Abs. 2 EGovG die Ausstattung ihrer Datenanwendungen mit verschlüsselten bereichsspezifischen Personenkennzeichen für Steuern und Abgaben von der Stammzahlenregisterbehörde zu verlangen. Sofern es sich um Daten gemäß § 2 Abs. 1 Z 2 handelt, sind die meldepflichtigen Kredit- und Finanzinstitute berechtigt, diese Daten über das Unternehmensregister zu ermitteln. In diesem Zusammenhang anfallende Kosten inklusive jener der Stammzahlenregisterbehörde und der Bundesanstalt Statistik Österreich sind vom Kreditinstitut bzw. vom Finanzinstitut zu tragen.
 (3) Finanzinstitute im Sinne dieses Bundesgesetzes haben sich elektronisch zu registrieren, um die erforderlichen Berechtigungen für Übermittlungen an das Kontenregister zu erhalten.
 (4) Die Kontrolle der Einhaltung der Vorschriften der Abs. 1b und 1c obliegt dem zuständigen Finanzamt.
+(5) Die meldepflichtigen Kredit- und Finanzinstitute sind verpflichtet geeignete Kontrollmaßnahmen zu ergreifen, um die Einhaltung dieser Meldepflichten gemäß § 3 und die Vollständigkeit der Daten im Sinne von § 2 sicherzustellen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40237240","since":"2021-12-01","amended_by":"BGBl. I Nr. 148/2021"} -->
@@ -89,13 +91,14 @@ language_status: "official"
 (7) (Verfassungsbestimmung) Abs. 1 und Abs. 1a können vom Nationalrat nur in Anwesenheit von mindestens der Hälfte der Abgeordneten und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen abgeändert werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40230823","since":"2021-01-23","amended_by":"BGBl. I Nr. 25/2021"} -->
+<!-- {"label":"§ 5","id":"NOR40246334","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Führung des Kontenregisters**
 § 5. (1) Das Kontenregister ist automationsunterstützt zu führen. Die erfassten Daten sind zehn Jahre ab Ablauf des Jahres der Auflösung des Kontos bzw. Depots aufzubewahren.
 (2) Der Bundesminister für Finanzen ist Verantwortlicher gemäß Art. 4 Z 7 DSGVO für das Kontenregister. Er hat dessen Einrichtung und Betrieb zu gewährleisten. Er hat sicherzustellen, dass sein Personal, das in Vollziehung dieses Bundesgesetzes tätig ist – auch in Fragen der Vertraulichkeit und des Datenschutzes – in Bezug auf seine Integrität hohen Maßstäben genügt und entsprechend qualifiziert ist und mit hohem professionellen Standard arbeitet.
 (3) Die Bundesrechenzentrum Gesellschaft mit beschränkter Haftung (BRZ GmbH) ist für das Kontenregister gesetzliche Auftragsverarbeiterin im Sinne des Art. 4 Z 8 DSGVO.
 (4) Die statistischen Auswertungen über die protokollierten Abfragen und Auskünfte nach § 4 Abs. 3 sind den zuständigen Behörden (§ 4 Abs. 1) zu übermitteln.
+(5) Der Bundesminister für Finanzen ist berechtigt im Kontenregister enthaltene Konten, Depots oder Schließfächer von Kreditinstituten, deren Konzession zurückgenommen wurde (§ 6 BWG) oder erloschen ist (§ 7 BWG) oder denen mit Beschluss die Zulassung als Kreditinstitut gemäß Artikel 4 Absatz 1 Buchstabe a und Artikel 14 Absatz 5 der Verordnung (EU) Nr. 1024/2013 und den Artikeln 80 und 83 der Verordnung (EU) Nr. 468/2014 in Verbindung mit Artikel 18 Buchstabe e der Richtlinie 2013/36/EU und des BWG entzogen wurde, mit dem Datum der Rechtskraft des Beschlusses oder Bescheids als aufgelöst zu kennzeichnen. Für den Fall der Beendigung des Geschäftsbetriebs von Zweigstellen von CRRKreditinstituten im Inland oder von Finanzinstituten gemäß § 1 Abs. 2 Z 6 und 7 BWG ist der Bundesminister für Finanzen berechtigt im Kontenregister enthaltene Konten, Depots oder Schließfächer mit dem Datum der Beendigung des Geschäftsbetriebes als aufgelöst zu kennzeichnen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40230824","since":"2021-01-23","amended_by":"BGBl. I Nr. 25/2021"} -->
@@ -105,10 +108,10 @@ language_status: "official"
 (2) Der Bundesminister für Finanzen hat mit Verordnung die Verfahren nach Abs. 1 hinsichtlich der Daten gemäß § 1 Abs. 1 Z 4, 5 und 7 sowie das Verfahren der Registrierung nach § 3 Abs. 3 gesondert zu regeln.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40185977","since":"2016-08-02","amended_by":"BGBl. I Nr. 77/2016"} -->
+<!-- {"label":"§ 7","id":"NOR40246335","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Strafbestimmungen**
-§ 7. (1) Wer die Übermittlungspflicht des § 3 vorsätzlich verletzt, macht sich eines Finanzvergehens schuldig und ist mit einer Geldstrafe bis zu 200 000 Euro zu bestrafen.
+§ 7. (1) Wer die Pflichten des § 3 vorsätzlich verletzt, macht sich eines Finanzvergehens schuldig und ist mit einer Geldstrafe bis zu 200 000 Euro zu bestrafen.
 (2) Wer die Tat nach Abs. 1 grob fahrlässig begeht, ist mit einer Geldstrafe bis zu 100 000 Euro zu bestrafen.
 (3) Die Finanzvergehen nach Abs. 1 und Abs. 2 hat das Gericht niemals zu ahnden.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 77/2016)
