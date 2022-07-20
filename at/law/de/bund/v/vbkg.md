@@ -56,10 +56,10 @@ language_status: "official"
 (3) § 78 der Strafprozeßordnung 1975 (StPO), BGBl. Nr. 631/1975, und bestehende Befugnisse der zuständigen Behörde zur Anzeige von strafbaren Handlungen oder Unterlassungen bleiben unberührt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40228061","since":"2021-03-26","amended_by":"BGBl. I Nr. 57/2021"} -->
+<!-- {"label":"§ 5","id":"NOR40245514","since":"2022-07-20","amended_by":"BGBl. I Nr. 109/2022"} -->
 
 **Verhältnismäßigkeitsgrundsatz**
-(Anm.: § 5.) Die zuständige Behörde hat die Befugnisse nach Maßgabe des Art. 10 Abs. 2 VBKVO auszuüben. Sie darf dabei in die Rechte von Unternehmerinnen und Unternehmern sowie anderer Personen nur so weit eingreifen, als dies gesetzlich vorgesehen und zur Erfüllung ihrer Aufgaben erforderlich ist. Unter mehreren nach den Umständen des Einzelfalls in Betracht kommenden und zielführenden Befugnissen hat sie diejenigen zu ergreifen, die die Rechte der davon betroffenen Unternehmerinnen und Unternehmer und anderer Personen am geringsten beeinträchtigen, aber doch die rasche und wirksame Einstellung oder Untersagung des Verstoßes nach der Verbraucherbehördenkooperationsverordnung versprechen. Jede dadurch bewirkte Beeinträchtigung muss in einem angemessenen Verhältnis zur Art und dem tatsächlichen oder potenziellen Gesamtschaden des Verstoßes nach der Verbraucherbehördenkooperationsverordnung, zum Grad des Verdachts und zum angestrebten Erfolg stehen.
+§ 5. Die zuständige Behörde hat die Befugnisse nach Maßgabe des Art. 10 Abs. 2 VBKVO auszuüben. Sie darf dabei in die Rechte von Unternehmerinnen und Unternehmern sowie anderer Personen nur so weit eingreifen, als dies gesetzlich vorgesehen und zur Erfüllung ihrer Aufgaben erforderlich ist. Unter mehreren nach den Umständen des Einzelfalls in Betracht kommenden und zielführenden Befugnissen hat sie diejenigen zu ergreifen, die die Rechte der davon betroffenen Unternehmerinnen und Unternehmer und anderer Personen am geringsten beeinträchtigen, aber doch die rasche und wirksame Einstellung oder Untersagung des Verstoßes nach der Verbraucherbehördenkooperationsverordnung versprechen. Jede dadurch bewirkte Beeinträchtigung muss in einem angemessenen Verhältnis zur Art und dem tatsächlichen oder potenziellen Gesamtschaden des Verstoßes nach der Verbraucherbehördenkooperationsverordnung, zum Grad des Verdachts und zum angestrebten Erfolg stehen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40228062","since":"2021-03-26","amended_by":"BGBl. I Nr. 57/2021"} -->
@@ -234,7 +234,7 @@ zur Verfügung gestellten Informationen zu erfolgen. Die zentrale Verbindungsste
 betraut.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40228069","since":"2021-03-26","amended_by":"BGBl. I Nr. 57/2021"} -->
+<!-- {"label":"§ 14","id":"NOR40245515","since":"2022-07-20","amended_by":"BGBl. I Nr. 109/2022"} -->
 
 **Inkrafttreten**
 § 14. (1) Dieses Bundesgesetz tritt mit 29. Dezember 2006 in Kraft.
@@ -243,6 +243,8 @@ betraut.
 (4) Z 1 lit. c und Z 3 lit. c des Anhangs in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2017 treten mit 1. Juli 2018 in Kraft.
 (5) Der Titel, die §§ 1 und 2 samt Überschriften, die §§ 3 bis 5, die §§ 6, 6a und 6b samt Überschriften, § 7, die §§ 7a, 7b, 7c, 8, 8a, 8b, 8c, 9, 10, 12, 12a und 13 samt Überschriften, die Überschrift zu § 14 und Z 1 lit. a bis l sowie die Z 2 bis 7 des Anhanges in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2021 treten mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft. Gleichzeitig tritt § 11 samt Überschrift außer Kraft.
 (6) Z 1 lit. m und n des Anhanges in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2021 tritt mit 01.01.2022 in Kraft. Gleichzeitig tritt Z 1 lit. b des Anhanges außer Kraft.
+(7) § 5 sowie Z 1 lit. e und k des Anhangs in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2022 treten mit dem auf die Kundmachung folgenden Tag in Kraft. Z 1 lit. a und g sowie Z 3 lit. a und b des Anhangs in der Fassung des genannten Bundesgesetzes treten mit 28. Mai 2022 in Kraft.
+(8) Z 2 lit c des Anhangs in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2022 tritt mit 7. Juni 2023 in Kraft.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40081269","since":"2006-12-29"} -->
@@ -250,8 +252,16 @@ betraut.
 **Verweisungen**
 § 15. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
+## Art. 4
+<!-- {"label":"Art. 4","id":"NOR40245519","since":"2022-07-20"} -->
+
+**Artikel 4**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 109/2022, zu den §§ 5, 14 und Anl. 1, BGBl. I Nr. 148/2006)**
+Mit Artikel 1, 2 und 3 dieses Bundesgesetzes wird die Richtlinie (EU) 2019/2161 zur Änderung der Richtlinien 93/13/EWG, 98/6/EG, 2005/29/EG und 2011/83/EU zur besseren Durchsetzung und Modernisierung der Verbraucherschutzvorschriften der Union, ABl. Nr. L 328 vom 18.12.2019 S. 7, umgesetzt.
+
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40245516","since":"2022-05-28","amended_by":"BGBl. I Nr. 109/2022"} -->
+<!-- {"label":"Anl. 1","id":"NOR40245517","since":"2022-07-20","amended_by":"BGBl. I Nr. 109/2022"} -->
 
 **Anhang**
 **1. Richtlinien und Verordnungen gemäß § 3 Abs. 1 Z 1:**
