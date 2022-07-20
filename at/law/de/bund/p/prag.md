@@ -76,6 +76,13 @@ language_status: "official"
 (4) Wird zusätzlich der Nettopreis angegeben, so ist der Bruttopreis in dessen unmittelbarer Nähe auszuzeichnen.
 (5) Die Auszeichnung der Preise für Flugreisen hat nach Art. 23 der Verordnung (EG) Nr. 1008/2008 über gemeinsame Vorschriften für die Durchführung von Luftverkehrsdiensten in der Gemeinschaft, ABl. Nr. L 293 vom 31.10.2008 S. 3, zu erfolgen.
 
+## § 9a
+<!-- {"label":"§ 9a","id":"NOR40245445","since":"2022-07-20","amended_by":"BGBl. I Nr. 110/2022"} -->
+
+§ 9a. (1) Werden bei Sachgütern Preisermäßigungen in Beträgen oder in Prozenten bekanntgegeben, haben Unternehmer auch den vorherigen niedrigsten Preis anzugeben, der zumindest einmal innerhalb eines Zeitraums von 30 Tagen vor der Anwendung der Preisermäßigung in demselben Vertriebskanal verlangt wurde. Im Falle einer schrittweise ansteigenden Preisermäßigung ist der vorherige Preis der nicht ermäßigte niedrigste Preis im Sinne des ersten Satzes vor der ersten Anwendung der Preisermäßigung.
+(2) Sind Sachgüter weniger als 30 Tage auf dem Markt, haben Unternehmer anstelle des Preises nach Abs. 1 den niedrigsten Preis anzugeben, der innerhalb des Zeitraums, in dem sich das Sachgut auf dem Markt befindet, zumindest einmal in demselben Vertriebskanal verlangt wurde.
+(3) Sofern es sich um schnell verderbliche Sachgüter oder Sachgüter mit kurzer Haltbarkeit handelt, sind Abs. 1 und Abs. 2 dann nicht anzuwenden, wenn die Preisermäßigung wegen des Ablaufs des Mindesthaltbarkeitsdatums im Sinne des Art. 2 Abs. 2 lit. r der Verordnung (EU) Nr. 1169/2011 betreffend die Information der Verbraucher über Lebensmittel, ABl. Nr. L 304 vom 22.11.2011 S. 18, in der Fassung der Verordnung (EU) Nr. 2015/2283, ABl. Nr. L 327 vom 11.12.2015 S. 1, erfolgt.
+
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40009455","since":"2000-09-01","amended_by":"BGBl. I Nr. 55/2000"} -->
 
@@ -162,14 +169,14 @@ zu bezeichnen, bei denen der Grundpreis im Sinne des § 10a auszuzeichnen ist, w
 (5) Der Unternehmer haftet für die über den Geschäftsführer oder Filialgeschäftsführer verhängten Geldstrafen, sonstige in Geld bemessene Unrechtsfolgen und die Verfahrenskosten zur ungeteilten Hand.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12078402","since":"1992-06-01"} -->
+<!-- {"label":"§ 16","id":"NOR40245442","since":"2022-07-20","amended_by":"BGBl. I Nr. 110/2022"} -->
 
 § 16. (1) Die Überwachung der Einhaltung der Preisauszeichnungspflicht und die Durchführung von Verwaltungsstrafverfahren obliegen den Bezirksverwaltungsbehörden.
 (2) Soweit im Bereich der Länder besonders geschulte Organe bestehen, können diese für die Preisüberwachung im betreffenden Bundesland herangezogen werden.
-(3) Die mit der Überwachung der Einhaltung der Preisauszeichnungspflicht beauftragten Organe dürfen Geschäftsräume während der Öffnungszeiten betreten, um die zur Erfüllung ihrer Aufgabe notwendigen Erhebungen durchzuführen.
+(3) Die mit der Überwachung der Einhaltung der Preisauszeichnungspflicht beauftragten Organe dürfen Geschäftsräume während der Öffnungszeiten betreten, um die zur Erfüllung ihrer Aufgabe notwendigen Erhebungen durchzuführen. Dabei ist jede nicht unbedingt notwendige Störung oder Behinderung des Geschäftsbetriebes oder Betriebsablaufes zu vermeiden. Unternehmer sind verpflichtet, die mit der Überwachung der Einhaltung der Preisauszeichnungspflicht beauftragten Organe zu unterstützen, auf Verlangen die für ihre Aufgabenerfüllung erforderlichen Auskünfte zu erteilen und gegebenenfalls Unterlagen über die Einhaltung des § 9a bereitzuhalten.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40187733","since":"2016-12-01","amended_by":"BGBl. I Nr. 99/2016"} -->
+<!-- {"label":"§ 17","id":"NOR40245443","since":"2022-07-20","amended_by":"BGBl. I Nr. 110/2022"} -->
 
 **Inkrafttreten**
 § 17. (1) Dieses Bundesgesetz tritt mit dem ersten Tag des dritten Monats in Kraft, der auf seine Kundmachung folgt.
@@ -182,6 +189,7 @@ zu bezeichnen, bei denen der Grundpreis im Sinne des § 10a auszuzeichnen ist, w
 (8) Verordnungen auf Grund des Bundesgesetzes BGBl. I Nr. 55/2000 können bereits ab dem auf die Kundmachung dieses Bundesgesetzes folgenden Tag erlassen werden, dürfen aber frühestens mit 1. September 2000 in Kraft gesetzt werden.
 (9) § 9 Abs. 5 und § 13 Abs. 1 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2011 treten mit dem Ablauf des Tages der Kundmachung dieses Bundesgesetzes in Kraft.
 (10) § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2016 tritt mit Ablauf eines Monats nach der Kundmachung in Kraft. § 7 zweiter und dritter Satz sind auch auf Verträge anzuwenden, die vor diesem Zeitpunkt abgeschlossen wurden. Gleichzeitig tritt § 8 außer Kraft.
+(11) Die §§ 9a, 16, 21 und 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12078404","since":"1992-06-01"} -->
@@ -208,7 +216,14 @@ zu bezeichnen, bei denen der Grundpreis im Sinne des § 10a auszuzeichnen ist, w
 betraut.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40009465","since":"2000-07-12","amended_by":"BGBl. I Nr. 55/2000"} -->
+<!-- {"label":"§ 21","id":"NOR40245444","since":"2022-07-20","amended_by":"BGBl. I Nr. 110/2022"} -->
 
-**Bezugnahme auf Gemeinschaftsrecht**
-§ 21. Durch das Bundesgesetz BGBl. I Nr. 55/2000 wird die Richtlinie 98/6/EG über den Schutz der Verbraucher bei der Angabe der Preise der ihnen angebotenen Erzeugnisse, ABl. Nr. L 80 vom 18. März 1998, S. 27, in österreichisches Recht umgesetzt.
+**Bezugnahme auf Unionsrecht**
+§ 21. (1) Durch das Bundesgesetz BGBl. I Nr. 55/2000 wird die Richtlinie 98/6/EG über den Schutz der Verbraucher bei der Angabe der Preise der ihnen angebotenen Erzeugnisse, ABl. Nr. L 80 vom 18. März 1998, S. 27, in österreichisches Recht umgesetzt.
+(2) Durch das Bundesgesetz BGBl. I Nr. 110/2022 wird die Richtlinie 2019/2161/EU zur Änderung der Richtlinie 93/13/EWG und der Richtlinien 98/6/EG, 2005/29/EG und 2011/83/EU zur besseren Durchsetzung und Modernisierung der Verbraucherschutzvorschriften der Union, ABl. Nr. L 328 vom 18.12.2019 S. 7, in österreichisches Recht umgesetzt.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR40245446","since":"2022-07-20","amended_by":"BGBl. I Nr. 110/2022"} -->
+
+**Sprachliche Gleichbehandlung**
+§ 22. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf alle Geschlechter in gleicher Weise.
