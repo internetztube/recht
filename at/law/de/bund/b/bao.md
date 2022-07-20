@@ -39,12 +39,12 @@ language_status: "official"
 § 2a. Die Bestimmungen dieses Bundesgesetzes gelten sinngemäß im Verfahren vor den Verwaltungsgerichten, soweit sie im Verfahren der belangten Abgabenbehörde gelten. In solchen Verfahren ist das Verwaltungsgerichtsverfahrensgesetz (VwGVG) nicht anzuwenden. § 54 VwGVG gilt jedoch sinngemäß für das Verfahren der Verwaltungsgerichte der Länder.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40241326","since":"2021-12-31","amended_by":"BGBl. I Nr. 228/2021"} -->
+<!-- {"label":"§ 3","id":"NOR40246277","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 § 3. (1) Abgaben im Sinn dieses Bundesgesetzes sind, wenn nicht anderes bestimmt ist, neben den im § 1 bezeichneten öffentlichen Abgaben und Beiträgen auch die im § 2 lit. a, c und d angeführten Ansprüche sowie die in Angelegenheiten, auf die dieses Bundesgesetz anzuwenden ist, anfallenden sonstigen Ansprüche auf Geldleistungen einschließlich der Nebenansprüche aller Art.
 (2) Zu den Nebenansprüchen gehören insbesondere
 - a) die Abgabenerhöhungen,
-- b) der Verspätungszuschlag, die Beschwerdezinsen und die Anspruchszinsen,
+- b) der Verspätungszuschlag, die Anspruchszinsen, die Beschwerdezinsen und die Umsatzsteuerzinsen,
 - c) die im Abgabenverfahren auflaufenden Kosten und die in diesem Verfahren festgesetzten Zwangs-, Ordnungs- und Mutwillensstrafen, Verwaltungskostenbeiträge sowie die Kosten der Ersatzvornahme,
 - d) die Nebengebühren der Abgaben, wie die Stundungszinsen, die Aussetzungszinsen, die Säumniszuschläge und die Kosten (Gebühren und Auslagenersätze) des Vollstreckungs- und Sicherungsverfahrens.
 (3) Abgabenvorschriften im Sinn dieses Bundesgesetzes sind die Bundesabgabenordnung sowie alle Abgaben im Sinn des Abs. 1 und das Tabakmonopol (§ 2 lit. b) regelnden oder sichernden
@@ -586,11 +586,11 @@ der Offenbarungszweck vereitelt oder wesentlich beeinträchtigt würde oder
 § 51. Die Zuständigkeit einer Abgabenbehörde des Bundes oder einer Abgabenbehörde der Länder und Gemeinden ergibt sich aus dem jeweils durch Bundes- oder Landesgesetz, Staatsvertrag oder Verordnung für sie festgelegten Aufgabenbereich.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40217474","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 52","id":"NOR40246278","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Zuständigkeitsstreit**
-§ 52. (1) Über einen Zuständigkeitsstreit zwischen Abgabenbehörden des Bundes entscheidet der Bundesminister für Finanzen.
-(2) Bei Gefahr im Verzug hat jede Abgabenbehörde des Bundes in ihrem Amtsbereich die notwendigen Amtshandlungen unter gleichzeitiger Verständigung der anderen Behörde vorzunehmen.
+§ 52. Über einen Zuständigkeitsstreit zwischen Abgabenbehörden des Bundes entscheidet der Bundesminister für Finanzen.
+(Anm.: Abs. 2 aufgehoben durch Art. 14 Z 3, BGBl. I Nr. 108/2022)
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR40217488","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
@@ -599,7 +599,7 @@ der Offenbarungszweck vereitelt oder wesentlich beeinträchtigt würde oder
 § 53. Die Abgabenbehörden haben ihre Zuständigkeit von Amts wegen wahrzunehmen. Langen bei ihnen Anbringen ein, für deren Behandlung sie nicht zuständig sind, haben sie diese ohne unnötigen Aufschub auf Gefahr des Einschreiters an die zuständige Stelle weiterzuleiten oder den Einschreiter an diese zu verweisen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40224285","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
+<!-- {"label":"§ 54","id":"NOR40246279","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Befugnisse der Abgabenbehörden des Bundes**
 § 54. (1) Organe jeder Abgabenbehörde des Bundes können zur Gewinnung von für die Erhebung von Abgaben maßgebenden Daten
@@ -607,16 +607,16 @@ der Offenbarungszweck vereitelt oder wesentlich beeinträchtigt würde oder
 - 2. Ersuchen um Beistand (§§ 158 bis 160) sowie
 - 3. die notwendigen Aufsichts-, Kontroll- und Beweissicherungsmaßnahmen gemäß § 146a und § 146b
 vornehmen.
-(2) Bei Gefahr im Verzug können Organe jeder Abgabenbehörde des Bundes auch
+(2) Bei Gefahr im Verzug können Organe jeder Abgabenbehörde des Bundes die in die Zuständigkeit einer anderen Abgabenbehörde des Bundes fallenden notwendigen Amtshandlungen vornehmen; insbesondere können sie
 - 1. Sicherstellungsaufträge (§ 232) erlassen sowie
 - 2. Vollstreckungshandlungen (§§ 31, 65 ff und 75 der Abgabenexekutionsordnung – AbgEO, BGBl. Nr. 104/1949) und
 - 3. Sicherungsmaßnahmen (§ 78 AbgEO)
-vornehmen.
+vornehmen. Die zuständige Abgabenbehörde des Bundes ist von den vorgenommenen Amtshandlungen unverzüglich zu informieren.
 (3) Bei der Durchführung von Amtshandlungen im Sinn des Abs. 1 oder 2 werden die Organe als Organe der jeweils zuständigen Einrichtung der Bundesfinanzverwaltung tätig.
 (4) Sonstige Befugnisse, die sich aus anderen rechtlichen Bestimmungen ergeben, bleiben unberührt.
 
 ## § 54a
-<!-- {"label":"§ 54a","id":"NOR40246281","since":"2022-07-01","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 54a","id":"NOR40246282","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Unterstützungsleistungen innerhalb der Bundesfinanzverwaltung**
 § 54a. (1) Organe des Finanzamtes Österreich haben schriftliche Anbringen (§ 85 Abs. 1) entgegenzunehmen, für deren Behandlung entweder das Finanzamt für Großbetriebe, das Amt für den nationalen Emissionszertifikatehandel im Zollamt Österreich oder das Amt für Betrugsbekämpfung zuständig ist. Dabei gilt Folgendes:
@@ -639,14 +639,14 @@ Nach Beendigung der Außenprüfung ist dem Finanzamt für Großbetriebe eine Abs
 § 55. Die Zuständigkeit des Bundesministers für Finanzen als Abgabenbehörde ergibt sich aus dem jeweils durch Bundesgesetz, Staatsvertrag oder Verordnung für ihn festgelegten Aufgabenbereich.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40230787","since":"2021-01-01","amended_by":"BGBl. I Nr. 3/2021"} -->
+<!-- {"label":"§ 56","id":"NOR40246283","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **3. Finanzämter**
 **Organisation**
 § 56. (1) Der Wirkungsbereich der Finanzämter erstreckt sich auf das gesamte Bundesgebiet. Für jedes der beiden Finanzämter hat der Bundesminister für Finanzen mit Verordnung den Sitz festzulegen.
 (2) Die Leitung der Finanzämter erfolgt jeweils durch einen Vorstand. Ihm obliegt insbesondere die organisatorische, personelle, wirtschaftliche und finanzielle Leitung. Davon ausgenommen ist die Erteilung fachlicher Weisungen in Angelegenheiten des § 61 Abs. 4 Z 7.
-(3) Dem Vorstand des Finanzamtes Österreich können für die organisatorische, personelle, wirtschaftliche und finanzielle Leitung Bereichsleiter und für die fachliche Leitung Fachbereichsleiter zur Seite gestellt werden.
-(4) Dem Vorstand des Finanzamtes für Großbetriebe können für die fachliche Leitung zwei Fachbereichsleiter zur Seite gestellt werden.
+(3) Dem Vorstand des Finanzamtes können für die organisatorische, personelle, wirtschaftliche und finanzielle Leitung Bereichsleiter und für die fachliche Leitung Fachbereichsleiter zur Seite gestellt werden.
+(Anm.: Abs. 4 aufgehoben durch Art. 14 Z 7 lit. b, BGBl. I Nr. 108/2022)
 
 ## § 57
 <!-- {"label":"§ 57","id":"NOR40217492","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
@@ -691,16 +691,20 @@ von Abgabepflichtigen, die unter § 61 Abs. 1 Z 5 bis 8 fallen und denen noch ke
 - 6. die Erhebung der Einkommensteuer durch Abzug vom Arbeitslohn für Bezüge und Vorteile von Arbeitgebern ohne Betriebsstätte im Sinn des § 81 EStG 1988 im Inland sowie für die Entgegennahme und Bearbeitung von Lohnbescheinigungen gemäß § 84a Abs. 1 EStG 1988 (§ 47 Abs. 1 EStG 1988).
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40230795","since":"2021-01-08","amended_by":"BGBl. I Nr. 3/2021"} -->
+<!-- {"label":"§ 61","id":"NOR40246284","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Zuständigkeit des Finanzamtes für Großbetriebe**
 § 61. (1) Das Finanzamt für Großbetriebe ist in Bezug auf die in Abs. 2 und 3 genannten Angelegenheiten zuständig für
-- 1. Abgabepflichtige, die einen Gewerbebetrieb, eine Betriebsstätte oder einen wirtschaftlichen Geschäftsbetrieb unterhalten, wenn entweder die beiden zuletzt gemäß Abs. 5 bekannt gegebenen Umsatzerlöse (§ 189a Z 5 des Unternehmensgesetzbuches – UGB, dRGBl. S. 219/1897) oder die in den beiden zuletzt abgegebenen Steuererklärungen gemäß § 21 Abs. 4 UStG 1994 erklärten Umsätze gemäß § 1 Abs. 1 Z 1 UStG 1994 jeweils mehr als 10 Millionen Euro überschritten haben;
+1. Abgabepflichtige, die einen Gewerbebetrieb, eine Betriebsstätte oder einen wirtschaftlichen Geschäftsbetrieb unterhalten, wenn entweder die beiden zuletzt gemäß Abs. 5 bekannt gegebenen Umsatzerlöse (§ 189a Z 5 des Unternehmensgesetzbuches – UGB, dRGBl. S. 219/1897) oder die in den beiden zuletzt abgegebenen Steuererklärungen gemäß § 21 Abs. 4 UStG 1994 erklärten Umsätze gemäß § 1 Abs. 1 Z 1 UStG 1994 jeweils mehr als 10 Millionen Euro überschritten haben. Das Unterschreiten dieser Grenze ist unbeachtlich,
+  - a) wenn ein Insolvenzverfahren mangels kostendeckenden Vermögens rechtskräftig nicht eröffnet wird,
+  - b) wenn es zu einer Liquidation im Rahmen eines Insolvenzverfahrens kommt,
+  - c) wenn ein Konkursverfahren nach § 123a oder § 139 IO aufgehoben wird oder
+  - d) bis zur rechtskräftigen Bestätigung eines Sanierungsplans.
 - 2. Körperschaften des öffentlichen Rechts, wenn die in den beiden zuletzt abgegebenen Steuererklärungen gemäß § 21 Abs. 4 UStG 1994 erklärten Umsätze gemäß § 1 Abs. 1 Z 1 UStG 1994 jeweils mehr als 10 Millionen Euro überschritten haben – in diesem Fall ist das Finanzamt für Großbetriebe auch für sämtliche Betriebe gewerblicher Art dieser Körperschaft des öffentlichen Rechts zuständig;
 - 3. Abgabepflichtige, die in einem länderbezogenen Bericht gemäß § 2 Z 6 des Verrechnungspreisdokumentationsgesetzes – VPDG, BGBl. I Nr. 77/2016, der für das zweitvorangegangene Wirtschaftsjahr übermittelt worden (§ 8 VPDG) oder eingegangen ist (§ 12 VPDG) angeführt werden;
 - 4. die Oesterreichische Nationalbank;
 - 5. alle Unternehmen, die der Aufsicht aufgrund eines der in § 2 des Finanzmarktaufsichtsbehördengesetzes – FMABG, BGBl. I Nr. 97/2001, genannten Bundesgesetze unterliegen;
-- 6. Privatstiftungen im Sinn des Privatstiftungsgesetzes – PSG, BGBl. Nr. 694/1993 und vergleichbare ausländische Einrichtungen;
+- 6. Privatstiftungen im Sinn des Privatstiftungsgesetzes – PSG, BGBl. Nr. 694/1993 und vergleichbare ausländische Einrichtungen sowie der Stiftungseingangssteuer unterliegende Vermögensmassen;
 - 7. Stiftungen oder Fonds im Sinn des Bundes-Stiftungs- und Fondsgesetzes 2015, BGBl. I Nr. 160/2015, oder im Sinn einer diesem Bundesgesetz entsprechenden landesgesetzlichen Regelung einschließlich entsprechender Gebilde im Gründungsstadium;
 - 8. Bauvereinigungen, die nach dem Wohnungsgemeinnützigkeitsgesetz – WGG, BGBl. Nr. 139/1979, als gemeinnützig anerkannt sind;
 - 9. Abgabepflichtige, die Teil einer Unternehmensgruppe gemäß § 9 KStG 1988 sind – einschließlich der die finanzielle Verbindung vermittelnden Personengesellschaften, wenn der Gruppenträger oder zumindest ein Gruppenmitglied
@@ -883,9 +887,9 @@ Zur Entgegennahme mündlicher Anbringen ist die Abgabenbehörde nur während der
 § 86. Anbringen, die nicht unter § 85 Abs. 1 fallen, können mündlich vorgebracht werden, soweit nicht die Wichtigkeit oder der Umfang des Anbringens Schriftlichkeit erfordert, in welchem Fall § 85 Abs. 3 mit Ausnahme von lit. a und b sinngemäß anzuwenden ist.
 
 ## § 86a
-<!-- {"label":"§ 86a","id":"NOR40161283","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
+<!-- {"label":"§ 86a","id":"NOR40246285","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
-§ 86a. (1) Anbringen, für die Abgabenvorschriften Schriftlichkeit vorsehen oder gestatten, können auch telegraphisch, fernschriftlich oder, soweit es durch Verordnung des Bundesministers für Finanzen zugelassen wird, im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise eingereicht werden. Durch Verordnung des Bundesministers für Finanzen kann zugelassen werden, daß sich der Einschreiter einer bestimmten geeigneten öffentlich-rechtlichen oder privatrechtlichen Übermittlungsstelle bedienen darf. Die für schriftliche Anbringen geltenden Bestimmungen sind auch in diesen Fällen mit der Maßgabe anzuwenden, daß das Fehlen einer Unterschrift keinen Mangel darstellt. Die Abgabenbehörde und das Verwaltungsgericht können jedoch, wenn es die Wichtigkeit des Anbringens zweckmäßig erscheinen läßt, dem Einschreiter die unterschriebene Bestätigung des Anbringens mit dem Hinweis auftragen, daß dieses nach fruchtlosem Ablauf einer gleichzeitig zu bestimmenden angemessenen Frist als zurückgenommen gilt.
+§ 86a. (1) Anbringen können im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise eingereicht werden, soweit es durch Verordnung des Bundesministers für Finanzen zugelassen wird. Durch Verordnung des Bundesministers für Finanzen kann zugelassen werden, daß sich der Einschreiter einer bestimmten geeigneten öffentlich-rechtlichen oder privatrechtlichen Übermittlungsstelle bedienen darf. Die für schriftliche Anbringen geltenden Bestimmungen sind auch in diesen Fällen mit der Maßgabe anzuwenden, daß das Fehlen einer Unterschrift keinen Mangel darstellt. Die Abgabenbehörde und das Verwaltungsgericht können jedoch, wenn es die Wichtigkeit des Anbringens zweckmäßig erscheinen läßt, dem Einschreiter die unterschriebene Bestätigung des Anbringens mit dem Hinweis auftragen, daß dieses nach fruchtlosem Ablauf einer gleichzeitig zu bestimmenden angemessenen Frist als zurückgenommen gilt.
 (2) Der Bundesminister für Finanzen kann durch Verordnung im Sinn des Abs. 1 erster Satz bestimmen,
 - a) unter welchen Voraussetzungen welche Arten der Datenübertragung an Abgabenbehörden und an Verwaltungsgerichte zugelassen sind,
 - b) daß für bestimmte Arten von Anbringen bestimmte Arten der Datenübertragung ausgeschlossen sind und
@@ -927,10 +931,10 @@ Anbringen, für die Abgabenvorschriften Schriftlichkeit vorsehen oder gestatten,
 (2) Der Inhalt des Aktenvermerkes ist vom Amtsorgan durch Beisetzung von Datum und Unterschrift zu bestätigen. Vom Erfordernis der Unterschrift kann jedoch abgesehen werden, wenn sichergestellt ist, dass das Amtsorgan auf andere Weise festgestellt werden kann.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR12057318","since":"1999-08-18","amended_by":"BGBl. I Nr. 164/1999"} -->
+<!-- {"label":"§ 90","id":"NOR40246286","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **D. Akteneinsicht.**
-§ 90. (1) Die Abgabenbehörde hat den Parteien die Einsicht und Abschriftnahme der Akten oder Aktenteile zu gestatten, deren Kenntnis zur Geltendmachung oder Verteidigung ihrer abgabenrechtlichen Interessen oder zur Erfüllung abgabenrechtlicher Pflichten erforderlich ist. Blinden oder hochgradig sehbehinderten Parteien, die nicht durch Vertreter (§§ 80 ff) vertreten sind, ist auf Verlangen der Inhalt von Akten und Aktenteilen durch Verlesung oder nach Maßgabe der vorhandenen technischen Möglichkeiten in sonst geeigneter Weise zur Kenntnis zu bringen.
+§ 90. (1) Die Abgabenbehörde hat den Parteien die Einsicht und Abschriftnahme der ihre Sache betreffenden Akten oder Aktenteile zu gestatten. Blinden oder hochgradig sehbehinderten Parteien, die nicht durch Vertreter (§§ 80 ff) vertreten sind, ist auf Verlangen der Inhalt von Akten und Aktenteilen durch Verlesung oder nach Maßgabe der vorhandenen technischen Möglichkeiten in sonst geeigneter Weise zur Kenntnis zu bringen.
 (2) Von der Akteneinsicht ausgenommen sind Beratungsprotokolle, Amtsvorträge, Erledigungsentwürfe und sonstige Schriftstücke (Mitteilungen anderer Behörden Meldungen, Berichte und dergleichen), deren Einsichtnahme eine Schädigung berechtigter Interessen dritter Personen herbeiführen würde.
 (3) Gegen die Verweigerung der Akteneinsicht ist ein abgesondertes Rechtsmittel nicht zulässig.
 
@@ -1145,12 +1149,90 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 § 116. (1) Sofern die Abgabenvorschriften nicht anderes bestimmen, sind die Abgabenbehörden berechtigt, im Ermittlungsverfahren auftauchende Vorfragen, die als Hauptfragen von anderen Verwaltungsbehörden oder von den Gerichten zu entscheiden wären, nach der über die maßgebenden Verhältnisse gewonnenen eigenen Anschauung zu beurteilen (§§ 21 und 22) und diese Beurteilung ihrem Bescheid zugrunde zu legen.
 (2) Entscheidungen der Gerichte, durch die privatrechtliche Vorfragen als Hauptfragen entschieden wurden, sind von der Abgabenbehörde im Sinn des Abs. 1 zu beurteilen. Eine Bindung besteht nur insoweit, als in dem gerichtlichen Verfahren, in dem die Entscheidung ergangen ist, bei der Ermittlung des Sachverhaltes von Amts wegen vorzugehen war.
 
+## § 118
+<!-- {"label":"§ 118","id":"NOR40246288","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
+
+**B. Auskunftsbescheid, Forschungsbestätigung und multilaterale Risikobewertung**
+**Auskunftsbescheid**
+§ 118. (1) Das Finanzamt (Abs. 5) hat auf schriftlichen Antrag (Abs. 4) mit Auskunftsbescheid über die abgabenrechtliche Beurteilung im Zeitpunkt des Antrages noch nicht verwirklichter Sachverhalte (Abs. 2) abzusprechen, wenn daran in Hinblick auf die erheblichen abgabenrechtlichen Auswirkungen ein besonderes Interesse besteht.
+(2) Gegenstand von Auskunftsbescheiden sind Rechtsfragen im Zusammenhang mit
+- 1. Umgründungen,
+- 2. Unternehmensgruppen,
+- 3. dem internationalen Steuerrecht,
+- 4. dem Umsatzsteuerrecht,
+- 5. dem Vorliegen von Missbrauch (§ 22).
+(3) Zur Stellung des Antrages (Abs. 1) befugt sind:
+- a) Abgabepflichtige (§ 77),
+- b) Personenvereinigungen (Personengemeinschaften) ohne eigene Rechtspersönlichkeit für Feststellungen (§§ 185 ff),
+- c) wenn der dem Antrag zugrunde liegende Sachverhalt durch eine im Zeitpunkt der Antragstellung noch nicht rechtlich existente juristische Person oder Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit verwirklicht werden soll, Personen, die ein eigenes berechtigtes Interesse an der Zusage der abgabenrechtlichen Beurteilung haben.
+(4) Der Antrag hat zu enthalten:
+- a) eine umfassende und in sich abgeschlossene Darstellung des zum Zeitpunkt der Antragstellung noch nicht verwirklichten Sachverhaltes;
+- b) die Darlegung des besonderen Interesses des Antragstellers;
+- c) die Darlegung des Rechtsproblems;
+- d) die Formulierung konkreter Rechtsfragen;
+- e) die Darlegung einer eingehend begründeten Rechtsansicht zu den formulierten Rechtsfragen;
+- f) die für die Höhe des Verwaltungskostenbeitrages (Abs. 10) maßgebenden Angaben.
+(5) Die Erlassung von Auskunftsbescheiden und die Erhebung des Verwaltungskostenbeitrages obliegt dem Finanzamt, das für die Erhebung der betreffenden Abgabe oder für die Erlassung des betreffenden Feststellungsbescheides (§§ 185 ff) zuständig ist oder mangels eines solchen Finanzamtes jenem Finanzamt, das bei Verwirklichung des dem Antrag zugrunde gelegten Sachverhaltes voraussichtlich zuständig wäre. Sind mehrere Finanzämter zuständig, so obliegt die Bescheiderlassung jenem dieser Finanzämter, das als erstes Kenntnis vom Antrag erlangt.
+(5a) Der Auskunftsbescheid ist tunlichst innerhalb von zwei Monaten nach der Antragstellung zu erlassen.
+(6) Der Auskunftsbescheid hat zu enthalten:
+- a) den der abgabenrechtlichen Beurteilung zugrunde gelegten Sachverhalt,
+- b) die abgabenrechtliche Beurteilung,
+- c) die der Beurteilung zugrunde gelegten Abgabenvorschriften,
+- d) die Abgaben oder Feststellungen und die Zeiträume, für die er wirken soll,
+- e) den Umfang der Berichtspflichten, insbesondere darüber, ob und wann der dem Auskunftsbescheid zugrunde gelegte Sachverhalt verwirklicht wurde bzw. welche Abweichungen von dem dem Auskunftsbescheid zugrunde gelegten Sachverhalt erfolgt sind.
+(7) Es besteht ein Rechtsanspruch darauf, dass die im Auskunftsbescheid vorgenommene abgabenrechtliche Beurteilung der Erhebung der Abgaben zugrunde gelegt wird, wenn der verwirklichte Sachverhalt von jenem, der dem Auskunftsbescheid zugrunde gelegt worden ist, nicht oder nur unwesentlich abweicht. Dieser Anspruch besteht für:
+- a) Antragsteller gemäß Abs. 3 lit. a und b und ihren Gesamtrechtsnachfolgern,
+- b) Gesellschafter von Personenvereinigungen (Personengemeinschaften) ohne eigene Rechtspersönlichkeit und deren Gesamtrechtsnachfolgern betreffend Auskunftsbescheiden, die an die Personenvereinigungen (Personengemeinschaften) ergangen sind,
+- c) die juristische Person oder die Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit, die dies binnen einem Monat ab Beginn ihrer rechtlichen Existenz beantragt, wenn der Antrag von einer Person gemäß Abs. 3 lit. c gestellt wurde.
+(8) Der Rechtsanspruch (Abs. 7) erlischt insoweit, als sich in Folge der Aufhebung oder Änderung der dem Auskunftsbescheid zugrunde gelegten Abgabenvorschriften die abgabenrechtliche Beurteilung ändert. Die abgabenrechtliche Beurteilung (Abs. 6 lit. b) ist nicht bindend, soweit sie sich zum Nachteil der Partei als nicht richtig erweist.
+(9) Der Auskunftsbescheid kann von Amts wegen oder auf Antrag der Partei aufgehoben oder abgeändert werden, wenn sich der Spruch des Bescheides als nicht richtig erweist. Solche Aufhebungen und Abänderungen dürfen jedoch, außer mit Beschwerdevorentscheidung (§ 262), mit Beschluss (§ 278), mit Erkenntnis (§ 279) oder auf Antrag der Partei, nur dann mit rückwirkender Kraft erfolgen,
+- a) wenn die Voraussetzungen für eine Berichtigung gemäß § 293 vorliegen,
+- b) wenn die Unrichtigkeit des Auskunftsbescheides offensichtlich ist,
+- c) wenn er von einem nachträglich erlassenen Bescheid gemäß § 48 Abs. 2 abgeleitet ist oder
+- d) wenn der Auskunftsbescheid durch eine strafbare Tat herbeigeführt worden ist.
+(10) Antragsteller haben für die Bearbeitung des Antrages (Abs. 1) einen Verwaltungskostenbeitrag zu entrichten. Der Abgabenanspruch (§ 4) entsteht mit Einlangen des Antrages. Der Beitrag beträgt
+- a) 1 500 Euro, hievon abweichend jedoch
+- b) 3 000 Euro, wenn die Umsatzerlöse des Antragstellers in den zwölf Monaten vor dem letzten Abschlussstichtag den Betrag von 400 000 Euro überschreiten,
+- c) 5 000 Euro, wenn die Umsatzerlöse des Antragstellers in den zwölf Monaten vor dem letzten Abschlussstichtag den Betrag von 700 000 Euro überschreiten,
+- d) 10 000 Euro, wenn die Umsatzerlöse des Antragstellers in den zwölf Monaten vor dem letzten Abschlussstichtag den Betrag nach § 221 Abs. 1 Z 2 UGB überschreiten,
+- e) 20 000 Euro, wenn die Umsatzerlöse des Antragstellers in den zwölf Monaten vor dem letzten Abschlussstichtag den Betrag nach § 221 Abs. 2 Z 2 UGB überschreiten oder wenn der Antragsteller oder einer von mehreren Antragstellern Teil eines Konzerns iSd UGB ist, für den eine Verpflichtung zur Aufstellung eines Konzernabschlusses gemäß § 244 iVm § 246 UGB besteht.
+Wird der Antrag von mehreren Parteien gestellt, so sind sie Gesamtschuldner. Für die Höhe des Beitrages ist die Summe ihrer Umsatzerlöse maßgebend.
+(11) Der Verwaltungskostenbeitrag beträgt lediglich 500 Euro, wenn der Antrag
+- a) zurückgewiesen,
+- b) gemäß § 85 Abs. 2 als zurückgenommen erklärt oder
+- c) vor Beginn der Bearbeitung zurückgenommen wird.
+
 ## § 118a
 <!-- {"label":"§ 118a","id":"NOR40143749","since":"2013-01-01","amended_by":"BGBl. I Nr. 112/2012"} -->
 
 **Forschungsbestätigung**
 § 118a. (1) § 118 gilt sinngemäß für bescheidmäßige Bestätigungen über das Vorliegen der Voraussetzungen des § 108c Abs. 2 Z 1 EStG 1988 im Rahmen der eigenbetrieblichen Forschung und experimentellen Entwicklung, wenn nach der Antragstellung ein Gutachten bei der Forschungsförderungsgesellschaft mbH angefordert und in der Folge dem Finanzamt übermittelt wird, welches die Beurteilung zum Gegenstand hat, inwieweit unter Zugrundelegung der vom Steuerpflichtigen bekanntgegebenen Informationen die Voraussetzungen des § 108c Abs. 2 Z 1 EStG 1988 erfüllt sind. § 108c Abs. 8 EStG 1988 gilt entsprechend.
 (2) Der Verwaltungskostenbeitrag (§ 118 Abs. 10) beträgt 1 000 Euro. Im Fall des § 118 Abs. 11 beträgt der Verwaltungskostenbeitrag 200 Euro.
+
+## § 118b
+<!-- {"label":"§ 118b","id":"NOR40246291","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
+
+**Multilaterale Risikobewertung**
+§ 118b. (1) Das Finanzamt für Großbetriebe kann gemeinsam mit ausländischen Steuerverwaltungen als leitende oder mitwirkende Steuerverwaltung an multilateralen Verfahren zur Bewertung grenzüberschreitender ertragsteuerlicher Risiken teilnehmen. Die Teilnahme als leitende Steuerverwaltung erfolgt auf Antrag eines Unternehmers mit Sitz in Österreich. Die Teilnahme als mitwirkende Steuerverwaltung erfolgt auf Einladung der leitenden ausländischen Steuerverwaltung.
+(2) Der Antrag kann für einen oder mehrere Abgabepflichtige gestellt werden. Wird der Antrag für mehrere Abgabepflichtige gestellt, ist er vom obersten inländischen Unternehmer der Beteiligungskette zu stellen. Er hat sämtliche in das Verfahren einzubeziehende inländische Unternehmer und einen Vorschlag, welche ausländischen Steuerverwaltungen mitwirken und welche Risiken bewertet werden sollen, zu enthalten. Er ist von den gesetzlichen Vertretern aller im Antrag angeführten inländischen Unternehmer zu bestätigen. Die letzte Bestätigung bestimmt den Zeitpunkt der Antragstellung. Alle einzubeziehenden inländischen Unternehmer haben eine Zustimmung gemäß § 48a Abs. 4 lit. c zu erteilen und die Verarbeitung personenbezogener Daten zum Zweck der multilateralen Risikobewertung zur Kenntnis zu nehmen. Der Bundesminister für Finanzen kann mit Verordnung festlegen, dass die Antragstellung ausschließlich über FinanzOnline zulässig ist.
+(3) Sämtliche im Antrag angeführten Unternehmer müssen in einem länderbezogenen Bericht gemäß § 2 Z 6 VPDG, der für das zweitvorangegangene Wirtschaftsjahr übermittelt worden (§ 8 VPDG) oder eingegangen ist (§ 12 VPDG), angeführt sein. Über keinen im Antrag angeführten Unternehmer darf in den fünf Jahren vor der Antragstellung wegen eines in den letzten sieben Jahren vor der Antragstellung vorsätzlich oder grob fahrlässig begangenen Finanzvergehens rechtskräftig eine Strafe oder Verbandsgeldbuße verhängt worden sein.
+(4) Bei der Prüfung des Antrags ist die Eignung der einzubeziehenden Unternehmer für die multilaterale Risikobewertung zu beurteilen; dabei sind insbesondere zu berücksichtigen:
+- 1. die zu erwartende Kooperationsbereitschaft,
+- 2. deren wirtschaftliche Bedeutung in Österreich,
+- 3. ob ein Steuerkontrollsystem (§ 153b Abs. 6) eingerichtet ist,
+- 4. die Kriterien des § 153c Abs. 2 Z 2 und 3,
+- 5. die Kapazitäten des Finanzamtes für Großbetriebe sowie
+- 6. die Anzahl teilnahmebereiter ausländischer Steuerverwaltungen.
+(5) Nach positivem Abschluss der Antragsprüfung ist der oberste Unternehmer der Beteiligungskette über die teilnahmebereiten ausländischen Steuerverwaltungen und den beabsichtigten Umfang der multilateralen Risikobewertung zu informieren. Er hat der Fortführung der multilateralen Risikobewertung innerhalb der gesetzten Frist zuzustimmen, ansonsten gilt der Antrag als zurückgenommen. Liegen dagegen die Voraussetzungen für die multilaterale Risikobewertung nicht vor, ist der Antrag mit Bescheid abzuweisen.
+(6) Die Kriterien der Abs. 3 und 4 sind bei der Entscheidung über die Teilnahme an einer multilateralen Risikobewertung als mitwirkende Steuerverwaltung zu berücksichtigen. Eine Teilnahme ist nur möglich, wenn alle einzubeziehenden inländischen Unternehmer eine Zustimmung gemäß § 48a Abs. 4 lit. c erteilt haben und die Verarbeitung personenbezogener Daten zur Kenntnis genommen haben.
+(7) Zum Abschluss der multilateralen Risikobewertung ist ein Risikobewertungsbericht aus der Sicht des Finanzamtes für Großbetriebe zu erstellen. Dieser hat jedenfalls zu enthalten:
+- 1. die am Verfahren beteiligten Unternehmer und Steuerverwaltungen,
+- 2. die verfahrensgegenständlichen Risiken,
+- 3. die verfahrensrelevanten Zeiträume,
+- 4. die Bewertung der verfahrensgegenständlichen Risiken entweder als gering oder als nicht gering bzw. nicht bewertbar, sowie
+- 5. eine Aussage zur Bedeutung einer Einstufung als geringes Risiko.
+Dieser Risikobewertungsbericht ist allen von der multilateralen Risikobewertung betroffenen inländischen Unternehmern zu übermitteln. Gleichzeitig ist der Antragsteller vom Abschluss der multilateralen Risikobewertung zu informieren. Das Finanzamt für Großbetriebe kann zusätzlich einen einheitlichen Bericht auf der Grundlage der Risikobewertung der teilnehmenden Steuerverwaltungen erstellen. Der Risikobewertungsbericht und der einheitliche Bericht können in englischer Sprache verfasst werden.
+(8) Im Rahmen der multilateralen Risikobewertung erfolgte Offenlegungen verhindern weder eine spätere Wiederaufnahme des Verfahrens (§ 303) noch die strafbefreiende Wirkung einer Selbstanzeige (§ 29 des Finanzstrafgesetzes – FinStrG, BGBl. Nr. 129/1958).
 
 ## § 119
 <!-- {"label":"§ 119","id":"NOR12043892","since":"1962-01-01"} -->
@@ -1354,11 +1436,11 @@ Unternehmer haben jede Änderung der tatsächlichen Verhältnisse für die Erlas
 § 132b. Auf Umsätze von Kreditinstituten im Sinne des § 1 Abs. 1 des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, und von Zweigstellen von CRR-Kreditinstituten aus Mitgliedstaaten gemäß § 9 BWG finden die Bestimmungen der §§ 131b und 132a keine Anwendung.
 
 ## § 133
-<!-- {"label":"§ 133","id":"NOR40034350","since":"2002-08-14","amended_by":"BGBl. I Nr. 132/2002"} -->
+<!-- {"label":"§ 133","id":"NOR40246293","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **4. Abgabenerklärungen.**
 § 133. (1) Die Abgabenvorschriften bestimmen, wer zur Einreichung einer Abgabenerklärung verpflichtet ist. Zur Einreichung ist ferner verpflichtet, wer hiezu von der Abgabenbehörde aufgefordert wird. Die Aufforderung kann auch durch Zusendung von Vordrucken der Abgabenerklärungen erfolgen.
-(2) Sind amtliche Vordrucke für Abgabenerklärungen aufgelegt, so sind die Abgabenerklärungen unter Verwendung dieser Vordrucke abzugeben. Soweit Abgabenerklärungen, für die die Einreichung im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise zugelassen ist, in einer solchen Weise eingereicht werden, entfällt die Verpflichtung zur Verwendung der amtlichen Vordrucke. Die Versicherungsnummer (§ 31 Abs. 4 Z 1 ASVG), die Firmenbuchnummer (§ 30 Firmenbuchgesetz) und die Melderegisterzahl (§ 16 Meldegesetz 1991), sofern diese bekannt ist, sind anzugeben, wenn dies für die Abgabenerklärungen vorgesehen ist.
+(2) Sind amtliche Vordrucke für Abgabenerklärungen aufgelegt, so sind die Abgabenerklärungen unter Verwendung dieser Vordrucke abzugeben. Soweit Abgabenerklärungen, für die die Einreichung im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise zugelassen ist, in einer solchen Weise eingereicht werden, entfällt die Verpflichtung zur Verwendung der amtlichen Vordrucke. Die Versicherungsnummer (§ 30c Abs. 1 Z 1 ASVG), die Firmenbuchnummer (§ 30 Firmenbuchgesetz) und die Melderegisterzahl (§ 16 Meldegesetz 1991), sofern diese bekannt ist, sind anzugeben, wenn dies für die Abgabenerklärungen vorgesehen ist.
 
 ## § 134
 <!-- {"label":"§ 134","id":"NOR40104658","since":"2009-01-01","amended_by":"BGBl. I Nr. 20/2009"} -->
@@ -1443,11 +1525,11 @@ Unternehmer haben jede Änderung der tatsächlichen Verhältnisse für die Erlas
 § 146. Die mit der Vornahme einer Nachschau beauftragten Organe haben sich zu Beginn der Amtshandlung unaufgefordert über ihre Person und darüber auszuweisen daß sie zur Vornahme einer Nachschau berechtigt sind. Über das Ergebnis dieser Nachschau ist, soweit erforderlich eine Niederschrift aufzunehmen. Eine Abschrift hievon ist der Partei auszufolgen.
 
 ## § 146a
-<!-- {"label":"§ 146a","id":"NOR40217499","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 146a","id":"NOR40246294","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **1a. besondere Befugnisse**
 **Betretungsrecht**
-§ 146a. Die Organe der Abgabenbehörden der Bundes sind für Zwecke der Abgabenerhebung und zur Wahrnehmung anderer durch unmittelbar anwendbares Recht der Europäischen Union oder Bundesgesetz übertragener Aufgaben berechtigt, Grundstücke und Baulichkeiten, Betriebsstätten, Betriebsräume und Arbeitsstätten zu betreten und Wege zu befahren, auch wenn dies sonst der Allgemeinheit untersagt ist, wenn Grund zur Annahme besteht, dass dort Zuwiderhandlungen gegen die von den Abgabenbehörden zu vollziehenden Rechtsvorschriften begangen werden.
+§ 146a. Die Organe der Abgabenbehörden sind für Zwecke der Abgabenerhebung und zur Wahrnehmung anderer durch unmittelbar anwendbares Recht der Europäischen Union oder Bundesgesetz übertragener Aufgaben berechtigt, Grundstücke und Baulichkeiten, Betriebsstätten, Betriebsräume und Arbeitsstätten zu betreten und Wege zu befahren, auch wenn dies sonst der Allgemeinheit untersagt ist, wenn Grund zur Annahme besteht, dass dort Zuwiderhandlungen gegen die von den Abgabenbehörden zu vollziehenden Rechtsvorschriften begangen werden.
 
 ## § 146b
 <!-- {"label":"§ 146b","id":"NOR40217500","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
@@ -1464,20 +1546,22 @@ Unternehmer haben jede Änderung der tatsächlichen Verhältnisse für die Erlas
 (2) Auf Prüfungen, die nur den Zweck verfolgen, die Zahlungsfähigkeit eines Abgabepflichtigen und deren voraussichtliche Entwicklung festzustellen, finden die Bestimmungen des § 148 Abs. 3 und die §§ 149 und 150 keine Anwendung.
 
 ## § 148
-<!-- {"label":"§ 148","id":"NOR40230790","since":"2021-01-01","amended_by":"BGBl. I Nr. 3/2021"} -->
+<!-- {"label":"§ 148","id":"NOR40246295","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 § 148. (1) Die von der Abgabenbehörde mit der Vornahme von Außenprüfungen beauftragten Organe haben sich zu Beginn der Amtshandlung unaufgefordert über ihre Person auszuweisen und den Auftrag der Abgabenbehörde auf Vornahme der Prüfung (Prüfungsauftrag) vorzuweisen.
 (2) Der Prüfungsauftrag hat den Gegenstand der vorzunehmenden Prüfung zu umschreiben. Soweit es sich nicht um eine unter § 147 Abs. 2 fallende Prüfung handelt, hat der Prüfungsauftrag die den Gegenstand der Prüfung bildenden Abgabenarten und Zeiträume zu bezeichnen.
 (3) Für einen Zeitraum, für den eine Außenprüfung bereits vorgenommen worden ist, darf ein neuerlicher Prüfungsauftrag ohne Zustimmung des Abgabepflichtigen nur erteilt werden
 - a) zur Prüfung von Abgabenarten, die in einem früheren Prüfungsauftrag nicht enthalten waren;
 - b) zur Prüfung, ob die Voraussetzungen für eine Wiederaufnahme des Verfahrens (§ 303) gegeben sind;
-- c) im Beschwerdeverfahren auf Veranlassung (§ 269 Abs. 2) des Verwaltungsgerichtes, jedoch nur zur Prüfung der Begründung der Bescheidbeschwerde (§ 250 Abs. 1 lit. d) oder neuer Tatsachen und Beweise (§ 270).
+- c) im Beschwerdeverfahren auf Veranlassung (§ 269 Abs. 2) des Verwaltungsgerichtes, jedoch nur zur Prüfung der Begründung der Bescheidbeschwerde (§ 250 Abs. 1 lit. d) oder neuer Tatsachen und Beweise (§ 270);
+- d) zur Durchführung der noch erforderlichen Ermittlungen nach einer Aufhebung und Zurückverweisung der Sache gemäß § 278 Abs. 1;
+(Anm.: lit. e tritt mit 1.1.2023 in Kraft)
 (3a) Für ein Veranlagungsjahr bzw. – bei nicht zu veranlagenden Abgaben – für ein Kalenderjahr, für das ein Bescheid gemäß § 153d gilt, darf ein Prüfungsauftrag ohne Zustimmung des Abgabepflichtigen nur erteilt werden
 - 1. zur Prüfung von Abgabenarten, die nicht von einem Auftrag zur begleitenden Kontrolle (§ 153f Abs. 3) umfasst waren,
 - 2. aufgrund eines Amts- oder Rechtshilfeersuchens oder einer grenzüberschreitenden Zusammenarbeit nach dem Recht der Europäischen Union,
 - 3. im Zuge einer Gegenberichtigung anlässlich einer Verrechnungspreiskorrektur,
 - 4. zur Überprüfung von Nachrichten im Sinne des § 114 Abs. 1 zweiter Satz,
-- 5. in den Fällen des § 148 Abs. 3 lit. c,
+- 5. in den Fällen des § 148 Abs. 3 lit. c und d,
 - 6. in den Fällen des § 99 Abs. 2 FinStrG sowie
 - 7. im Falle einer Selbstanzeige gemäß § 29 FinStrG.
 (4) Gegen den Prüfungsauftrag ist ein abgesondertes Rechtsmittel nicht zulässig.
@@ -1512,7 +1596,7 @@ Unternehmer haben jede Änderung der tatsächlichen Verhältnisse für die Erlas
 § 153a. Anstelle einer Außenprüfung gemäß § 147 Abs. 1 ist auf Antrag eine begleitende Kontrolle durchzuführen. Die begleitende Kontrolle kann einen einzelnen Unternehmer oder einen Kontrollverbund umfassen. Während der begleitenden Kontrolle besteht eine erhöhte Offenlegungspflicht nach Maßgabe des § 153f Abs. 1 und ein laufender Kontakt zwischen den Unternehmern und den Organen des Finanzamtes für Großbetriebe nach Maßgabe des § 153f Abs. 4. Das Finanzamt für Großbetriebe hat dem einzelnen Unternehmer oder den Unternehmern des Kontrollverbunds Auskünfte über bereits verwirklichte oder noch nicht verwirklichte Sachverhalte zu erteilen.
 
 ## § 153b
-<!-- {"label":"§ 153b","id":"NOR40217479","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 153b","id":"NOR40246297","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Antrag auf begleitende Kontrolle**
 § 153b. (1) Einen Antrag auf begleitende Kontrolle kann stellen
@@ -1520,7 +1604,7 @@ Unternehmer haben jede Änderung der tatsächlichen Verhältnisse für die Erlas
 - 2. eine Privatstiftung, die alleine oder gemeinsam mit anderen Privatstiftungen mit mehr als 50% des Kapitals und der Stimmrechte an Unternehmern gemäß Z 1 unmittelbar beteiligt ist.
 Voraussetzung ist, dass die Geschäftsleitung, der Sitz oder der Wohnsitz im Inland liegt oder eine inländische Betriebsstätte besteht.
 (2) Der Antrag kann für den Antragsteller und für einige oder alle der mit diesem im Sinne des Abs. 5 verbundenen Unternehmer mit Geschäftsleitung, Sitz oder Betriebsstätte im Inland gestellt werden (Kontrollverbund). Ist einer der Unternehmer des Kontrollverbunds Gruppenträger oder Mitglied einer Unternehmensgruppe im Sinne des § 9 KStG 1988, muss der Antrag alle inländischen Mitglieder und den Gruppenträger der Unternehmensgruppe umfassen.
-(3) Der Antrag ist vom obersten Unternehmer der Beteiligungskette bzw. vom Einfluss ausübenden Unternehmer oder von der Privatstiftung gemäß § 22 Abs. 1 Z 2 PSG im Verfahren FinanzOnline beim Finanzamt für Großbetriebe zu stellen. Er ist von den gesetzlichen Vertretern aller im Antrag angeführten Unternehmer im Verfahren FinanzOnline zu bestätigen. Die letzte Bestätigung bestimmt den Zeitpunkt der Antragstellung.
+(3) Der Antrag ist vom obersten Unternehmer der Beteiligungskette oder von der Privatstiftung im Verfahren FinanzOnline beim Finanzamt für Großbetriebe zu stellen. Er ist von den gesetzlichen Vertretern aller im Antrag angeführten Unternehmer im Verfahren FinanzOnline zu bestätigen. Die letzte Bestätigung bestimmt den Zeitpunkt der Antragstellung.
 (4) Der Antrag kann unter folgenden Voraussetzungen gestellt werden:
 - 1. Jeder im Antrag angeführte Unternehmer ist nach dem UGB oder anderen gesetzlichen Vorschriften zur Führung von Büchern verpflichtet oder führt freiwillig Bücher und hat im Inland seine Geschäftsleitung, seinen Sitz, seinen Wohnsitz oder eine Betriebsstätte.
 - 2. Über keinen im Antrag angeführten Unternehmer ist in den fünf Jahren vor der Antragstellung wegen eines in den letzten sieben Jahren vor der Antragstellung vorsätzlich oder grob fahrlässig begangenen Finanzvergehens rechtskräftig eine Strafe oder Verbandsgeldbuße verhängt worden.
@@ -1623,7 +1707,7 @@ geendet hat.
 § 157. In Abgabenvorschriften enthaltene Bestimmungen über besondere Überwachungsmaßnahmen bleiben unberührt.
 
 ## § 158
-<!-- {"label":"§ 158","id":"NOR40236252","since":"2021-07-27","amended_by":"BGBl. I Nr. 140/2021"} -->
+<!-- {"label":"§ 158","id":"NOR40246298","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **E. Beistandspflicht.**
 § 158. (1) Die Abgabenbehörden sind für Zwecke der Abgabenerhebung berechtigt, mit allen Dienststellen der Körperschaften des öffentlichen Rechtes (soweit sie nicht als gesetzliche Berufsvertretungen tätig sind) und mit der Oesterreichischen Nationalbank (in ihrer Eigenschaft als Überwachungsstelle für die Devisenbewirtschaftung) unmittelbares Einvernehmen durch Ersuchschreiben zu pflegen. Derartigen Ersuchschreiben ist mit möglichster Beschleunigung zu entsprechen oder es sind die entgegenstehenden Hindernisse sogleich bekanntzugeben; erforderlichenfalls ist Akteneinsicht zu gewähren.
@@ -1659,6 +1743,12 @@ Personenbezogene Daten, die nicht mehr die aktuelle Wohnsitzsituation eines Mens
 - 8. das Datum der Zahlungsanweisung und
 - 9. das Datum der der Zahlung zugrunde liegenden Verrechnungsunterlage.
 Die Buchhaltungsagentur des Bundes hat dem Bundesminister für Finanzen auf dessen Anforderung für Zwecke der Abgabenerhebung auch die den Auszahlungen zu Grunde liegenden Verrechnungsunterlagen auf elektronischem Weg zur Verfügung zu stellen.
+(4g) Die Abgabenbehörden des Bundes sind berechtigt, automationsunterstützt in die Daten der Finanzstrafbehörden Einsicht zu nehmen und diese zu verarbeiten für Zwecke der
+- 1. Vorbereitung und Kontrolle von Buchungen auf Abgabenkonten;
+- 2. Vorbereitung und Durchführung von Nachschauen und Außenprüfungen nach § 99 Abs. 2 FinStrG;
+- 3. Beurteilung von Vorfragen;
+- 4. Einhebung, Sicherung und Einbringung von Abgaben und von nach dem FinStrG festgesetzten Geldstrafen, Wertersätzen, Kosten des Strafverfahrens sowie Zwangs- und Ordnungsstrafen;
+- 5. Vorbereitung der Geltendmachung einer Haftung.
 (5) Die Vorschriften zum Schutz des Brief-, Post- und Fernmeldegeheimnisses bleiben unberührt.
 
 ## § 159
@@ -1667,9 +1757,9 @@ Die Buchhaltungsagentur des Bundes hat dem Bundesminister für Finanzen auf dess
 § 159. § 158 Abs. 1 gilt auch für Ersuchschreiben an Notare, soweit sich das Ersuchen auf die Tätigkeit der Notare im Rahmen ihres gesetzlichen Wirkungskreises als Gerichtskommissäre oder auf Notariatsakte mit Ausnahme der noch nicht kundgemachten letztwilligen Anordnungen bezieht. Die Beantwortung solcher Ersuchschreiben darf nicht mit dem Hinweis auf gesetzliche Verpflichtungen zur Verschwiegenheit abgelehnt werden.
 
 ## § 160
-<!-- {"label":"§ 160","id":"NOR40185995","since":"2016-08-02","amended_by":"BGBl. I Nr. 77/2016"} -->
+<!-- {"label":"§ 160","id":"NOR40246299","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
-§ 160. (1) Eintragungen in das Grundbuch, denen Rechtsvorgänge über den Erwerb von Grundstücken zugrunde liegen, mit Ausnahme von Vormerkungen sowie von Eintragungen gemäß § 13, 15 und 16 des Liegenschaftsteilungsgesetzes, dürfen erst dann vorgenommen werden, wenn eine Bescheinigung des Finanzamtes vorliegt, dass der Eintragung hinsichtlich der Grunderwerbsteuer, der Stiftungseingangssteuer, sowie der Erbschafts- und Schenkungssteuer Bedenken nicht entgegenstehen. Solche Eintragungen dürfen auch vorgenommen werden, wenn eine Erklärung gemäß § 12 des Grunderwerbsteuergesetzes 1987, § 3 Abs. 4 des Stiftungseingangssteuergesetzes oder § 23a Abs. 6 des Erbschafts- und Schenkungssteuergesetzes 1955 vorliegt.
+§ 160. (1) Eintragungen in das Grundbuch, denen Rechtsvorgänge über den Erwerb von Grundstücken zugrunde liegen, mit Ausnahme von Vormerkungen sowie von Eintragungen gemäß § 13, 15 und 16 des Liegenschaftsteilungsgesetzes, dürfen erst dann vorgenommen werden, wenn eine Bescheinigung des Finanzamtes vorliegt, dass der Eintragung hinsichtlich der Grunderwerbsteuer sowie der Stiftungseingangssteuer Bedenken nicht entgegenstehen. Solche Eintragungen dürfen auch vorgenommen werden, wenn eine Erklärung gemäß § 12 des Grunderwerbsteuergesetzes 1987 oder § 3 Abs. 4 des Stiftungseingangssteuergesetzes vorliegt.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 77/2016)
 (3) Löschungen von Aktiengesellschaften, Gesellschaften mit beschränkter Haftung, Erwerbs- und Wirtschaftsgenossenschaften und Privatstiftungen dürfen im Firmenbuch erst vorgenommen werden, wenn eine Bescheinigung des für die Erhebung der Körperschaftsteuer zuständigen Finanzamtes vorliegt, daß der Löschung steuerliche Bedenken nicht entgegenstehen.
 (4) Das Finanzamt hat die Bescheinigung gemäß Abs. 1 oder 3 zu erteilen, wenn die maßgebenden Abgaben entrichtet worden sind, wenn Sicherheit geleistet oder wenn Abgabenfreiheit gegeben ist. Es kann die Bescheinigung auch in anderen Fällen erteilen, wenn die Abgabenforderung nicht gefährdet ist.
@@ -1819,12 +1909,12 @@ Die Buchhaltungsagentur des Bundes hat dem Bundesminister für Finanzen auf dess
 (2) Die Abgabenbehörde hat darüber zu wachen, daß der Augenschein nicht zur Verletzung eines Kunst-, Betriebs- oder Geschäftsgeheimnisses mißbraucht wird.
 
 ## § 183
-<!-- {"label":"§ 183","id":"NOR12043957","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 183","id":"NOR40246300","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **f) Beweisaufnahme.**
 § 183. (1) Beweise sind von Amts wegen oder auf Antrag aufzunehmen.
 (2) Die Abgabenbehörde kann die Beweisaufnahme auch im Wege der Amtshilfe durch andere Abgabenbehörden vornehmen lassen.
-(3) Von den Parteien beantragte Beweise sind aufzunehmen, soweit nicht eine Beweiserhebung gemäß § 167 Abs. 1 zu entfallen hat. Von der Aufnahme beantragter Beweise ist abzusehen, wenn die unter Beweis zu stellenden Tatsachen als richtig anerkannt werden oder unerheblich sind, wenn die Beweisaufnahme mit unverhältnismäßigem Kostenaufwand verbunden wäre, es sei denn, daß die Partei sich zur Tragung der Kosten bereit erklärt und für diese Sicherheit leistet, oder wenn aus den Umständen erhellt, daß die Beweise in der offenbaren Absicht, das Verfahren zu verschleppen, angeboten worden sind. Gegen die Ablehnung der von den Parteien angebotenen Beweise ist ein abgesondertes Rechtsmittel nicht zulässig.
+(3) Von den Parteien beantragte Beweise sind aufzunehmen, soweit nicht eine Beweiserhebung gemäß § 167 Abs. 1 zu entfallen hat. Von der Aufnahme beantragter Beweise ist abzusehen, wenn die unter Beweis zu stellenden Tatsachen als richtig anerkannt werden oder unerheblich sind, wenn die Beweisaufnahme mit unverhältnismäßigem Kostenaufwand verbunden wäre, es sei denn, daß die Partei sich zur Tragung der Kosten bereit erklärt und für diese Sicherheit leistet, oder wenn aus den Umständen erhellt, daß die Beweise in der offenbaren Absicht, das Verfahren zu verschleppen, angeboten worden sind, im Verfahren vor dem Verwaltungsgericht überdies dann, wenn das Beweisanbot der Parteien der Verfahrensförderungspflicht (§ 270 Abs. 2) widerspricht Von der Aufnahme eines im Vorlageantrag gestellten Beweisantrages darf das Verwaltungsgericht nicht mit der Begründung absehen, dass der Beweisantrag der Verfahrensförderungspflicht (§ 270 Abs. 2) widerspricht.Gegen die Ablehnung der von den Parteien angebotenen Beweise ist ein abgesondertes Rechtsmittel nicht zulässig.
 (4) Den Parteien ist vor Erlassung des abschließenden Sachbescheides Gelegenheit zu geben, von den durchgeführten Beweisen und vom Ergebnis der Beweisaufnahme Kenntnis zu nehmen und sich dazu zu äußern.
 
 ## § 184
@@ -1874,7 +1964,7 @@ wenn an den Einkünften derselben Einkunftsart mehrere Personen beteiligt sind.
 (2) Gesonderte Feststellungen sind, auch wenn sie mit der Festsetzung eines Steuermeßbetrages oder mit der Abgabenfestsetzung in einem Bescheid vereinigt sind, selbständig anfechtbar.
 
 ## § 191
-<!-- {"label":"§ 191","id":"NOR40149205","since":"2013-04-18","amended_by":"BGBl. I Nr. 70/2013"} -->
+<!-- {"label":"§ 191","id":"NOR40246301","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 § 191. (1) Der Feststellungsbescheid ergeht
 - a) in den Fällen des § 186: an denjenigen, dem die wirtschaftliche Einheit (Untereinheit) zugerechnet wird, wenn jedoch am Gegenstand der Feststellung mehrere beteiligt sind, an die Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit, an der die Beteiligung im Feststellungszeitpunkt bestanden hat;
@@ -1883,9 +1973,10 @@ wenn an den Einkünften derselben Einkunftsart mehrere Personen beteiligt sind.
 (Anm.: lit. d) aufgehoben durch BGBl. I Nr. 14/2013)
 - e) in allen übrigen Fällen: an die von der Feststellung Betroffenen.
 (2) Ist eine Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit in dem Zeitpunkt, in dem der Feststellungsbescheid ergehen soll, bereits beendigt, so hat der Bescheid an diejenigen zu ergehen, die in den Fällen des Abs. 1 lit. a am Gegenstand der Feststellung beteiligt waren oder denen in den Fällen des Abs. 1 lit. c gemeinschaftliche Einkünfte zugeflossen sind.
-(3) Einheitliche Feststellungsbescheide (§ 186) wirken gegen alle, die am Gegenstand der Feststellung beteiligt sind. Feststellungsbescheide (§ 188) wirken gegen alle, denen im Spruch des Bescheides Einkünfte zugerechnet bzw. nicht zugerechnet werden.
+(3) Feststellungsbescheide (§ 186) wirken gegen alle, die am Gegenstand der Feststellung beteiligt sind. Feststellungsbescheide (§ 188) wirken gegen alle, denen im Spruch des Bescheides Einkünfte zugerechnet bzw. nicht zugerechnet werden.
 (4) Ein Feststellungsbescheid, der gemäß § 186 über eine zum Grundbesitz zählende wirtschaftliche Einheit (Untereinheit) oder über eine Gewerbeberechtigung erlassen wird, wirkt auch gegen den Rechtsnachfolger, auf den der Gegenstand der Feststellung nach dem Feststellungszeitpunkt übergegangen ist oder übergeht. Das gleiche gilt bei Nachfolge im Besitz.
-(5) Werden in einem Dokument, das Form und Inhalt eines Feststellungsbescheides (§ 188) hat, gemeinschaftliche Einkünfte auch Personen oder Personenvereinigungen (Personengemeinschaften) ohne eigene Rechtspersönlichkeit zugerechnet, die nicht oder nicht mehr rechtlich existent sind (insbesondere infolge Todes, Beendigung der Gesellschaft, Gesamtrechtsnachfolge) oder die nicht oder nicht mehr handlungsfähig sind (zB infolge Sachwalterbestellung), so steht dies der Wirksamkeit als Feststellungsbescheid nicht entgegen. Ein solcher Bescheid wirkt lediglich gegenüber den Übrigen, denen im Spruch des Bescheides Einkünfte zugerechnet bzw. nicht zugerechnet werden.
+(5) Werden in einem Dokument, das Form und Inhalt eines Feststellungsbescheides (§ 188) hat, gemeinschaftliche Einkünfte auch Personen oder Personenvereinigungen (Personengemeinschaften) ohne eigene Rechtspersönlichkeit zugerechnet, die nicht oder nicht mehr rechtlich existent sind (insbesondere infolge Todes, Beendigung der Gesellschaft, Gesamtrechtsnachfolge) oder die nicht oder nicht mehr handlungsfähig sind (zB infolge eines Genehmigungsvorbehalts bei Bestellung eines gerichtlichen Erwachsenenvertreters), so steht dies der Wirksamkeit als Feststellungsbescheid nicht entgegen. Ein solcher Bescheid wirkt lediglich gegenüber den Übrigen, denen im Spruch des Bescheides Einkünfte zugerechnet bzw. nicht zugerechnet werden.
+(6) Abs. 5 gilt sinngemäß für Feststellungsbescheide gemäß § 186 Abs. 2, wenn einzelne der am Gegenstand der Feststellung beteiligte Personen bei Bekanntgabe (§ 97) des Feststellungsbescheides rechtlich nicht mehr existent oder handlungsunfähig sind. Diesfalls muss der Feststellungsbescheid dem Rechtsnachfolger oder dem gesetzlichen Vertreter der nicht handlungsfähigen Person nachträglich bekannt gegeben werden, um ihm gegenüber wirksam zu werden.
 
 ## § 192
 <!-- {"label":"§ 192","id":"NOR12043966","since":"1962-01-01"} -->
@@ -1946,11 +2037,11 @@ wenn an den Einkünften derselben Einkunftsart mehrere Personen beteiligt sind.
 § 199. Sind zur Entrichtung einer Abgabe mehrere Personen als Gesamtschuldner verpflichtet, so kann gegen sie ein einheitlicher Abgabenbescheid erlassen werden, und zwar auch dann, wenn nach dem zwischen ihnen bestehenden Rechtsverhältnis die Abgabe nicht von allen Gesamtschuldnern zu tragen ist.
 
 ## § 200
-<!-- {"label":"§ 200","id":"NOR40145067","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 200","id":"NOR40246302","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
-§ 200. (1) Die Abgabenbehörde kann die Abgabe vorläufig festsetzen, wenn nach den Ergebnissen des Ermittlungsverfahrens die Abgabepflicht zwar noch ungewiß, aber wahrscheinlich oder wenn der Umfang der Abgabepflicht noch ungewiß ist. Die Ersetzung eines vorläufigen durch einen anderen vorläufigen Bescheid ist im Fall der teilweisen Beseitigung der Ungewißheit zulässig.
-(2) Wenn die Ungewißheit (Abs. 1) beseitigt ist, ist die vorläufige Abgabenfestsetzung durch eine endgültige Festsetzung zu ersetzen. Gibt die Beseitigung der Ungewißheit zu einer Berichtigung der vorläufigen Festsetzung keinen Anlaß so ist ein Bescheid zu erlassen, der den vorläufigen zum endgültigen Abgabenbescheid erklärt.
-(3) Die Bestimmungen des Erbschafts- und Schenkungssteuerrechtes über die vorläufige Festsetzung der Erbschafts- und Schenkungssteuer bleiben unberührt.
+§ 200. (1) Die Abgabenbehörde kann die Abgabe vorläufig festsetzen, wenn nach den Ergebnissen des Ermittlungsverfahrens die Abgabepflicht zwar noch ungewiß, aber wahrscheinlich oder wenn der Umfang der Abgabepflicht noch ungewiß ist. Die Abgabe kann auch dann vorläufig festgesetzt werden, wenn die Abgabepflicht oder der Umfang der Abgabepflicht auf Grund einer noch ausstehenden Entscheidung einer Rechtsfrage in einem bereits anhängigen Beschwerdeverfahren, welches die gleiche Partei (§ 78) betrifft, noch ungewiss ist. Die Ersetzung eines vorläufigen durch einen anderen vorläufigen Bescheid ist im Fall der teilweisen Beseitigung der Ungewißheit zulässig.
+(2) Wenn die Ungewissheit beseitigt oder das Rechtsmittel rechtskräftig entschieden ist, ist die vorläufige durch eine endgültige Festsetzung zu ersetzen. Ergibt sich aus der Beseitigung der Ungewissheit oder der rechtskräftigen Entscheidung des Rechtsmittels kein Grund für eine Berichtigung der vorläufigen Festsetzung, so ist ein Bescheid zu erlassen, der den vorläufigen zum endgültigen Abgabenbescheid erklärt.
+(Anm.: Abs. 3 aufgehoben durch Art. 14 Z 27, BGBl. I Nr. 108/2022)
 (4) Die Abs. 1 und 2 gelten sinngemäß für Bescheide, mit denen festgestellt wird, daß eine Veranlagung unterbleibt, oder die aussprechen, daß eine Abgabe nicht festgesetzt wird.
 (5) Die Erlassung gemäß Abs. 2 endgültiger oder endgültig erklärender Bescheide obliegt der Abgabenbehörde, die für die Erlassung des vorläufigen Bescheides zuständig war oder vor Übergang der Zuständigkeit als Folge einer Bescheidbeschwerde oder einer Säumnisbeschwerde (§ 284 Abs. 3) zuständig gewesen wäre. Ist die diesbezügliche Zuständigkeit auf eine andere Abgabenbehörde übergegangen, so obliegt die Erlassung des endgültigen oder endgültig erklärenden Bescheides der zuletzt zuständig gewordenen Abgabenbehörde.
 
@@ -1983,20 +2074,20 @@ Liegen die Voraussetzungen für eine bescheidmäßige Festsetzung gemäß § 201
 (2) Abs. 1 gilt nicht, soweit ein zu Unrecht einbehaltener Betrag gemäß § 240 Abs. 3 zurückgezahlt wurde oder im Fall einer Antragstellung nach dieser Bestimmung zurückzuzahlen wäre.
 
 ## § 203
-<!-- {"label":"§ 203","id":"NOR12043977","since":"1962-01-01"} -->
+<!-- {"label":"§ 203","id":"NOR40246304","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
-§ 203. Bei Abgaben, die nach den Abgabenvorschriften in Wertzeichen (Stempelmarken) zu entrichten sind, ist ein Abgabenbescheid nur zu erlassen, wenn die Abgabe in Wertzeichen nicht vorschriftsmäßig entrichtet worden ist.
+§ 203. Bei Abgaben, die nach den Abgabenvorschriften in Wertzeichen zu entrichten sind, ist ein Abgabenbescheid nur zu erlassen, wenn die Abgabe in Wertzeichen nicht vorschriftsmäßig entrichtet worden ist.
 
 ## § 204
-<!-- {"label":"§ 204","id":"NOR40205348","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 204","id":"NOR40246305","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 § 204. (1) Der festgesetzte Abgabenbetrag oder die Summe der in einem Bescheid festgesetzten Abgabenbeträge ist auf volle Cent abzurunden oder aufzurunden. Hiebei sind Beträge unter 0,5 Cent abzurunden, Beträge ab 0,5 Cent aufzurunden.
 (2) Für die Selbstberechnung von Abgaben (§ 201) gilt Abs. 1 sinngemäß.
 (3) Obliegt einem abgabenrechtlich Haftungspflichtigen die Selbstberechnung und Abfuhr einbehaltener Steuerabzugsbeträge (§ 202), gilt Abs. 1 sinngemäß für die Endsumme des abzuführenden Betrages.
-(4) Zinsen, hinsichtlich derer der Abgabenanspruch laufend entsteht, sind mit einem Tageszinssatz zu berechnen, wobei ein Jahr mit 365 Tagen zugrunde zu legen ist. Der Tageszinssatz ist auf vier Kommastellen zu runden.
+(4) Zinsen sind mit einem Tageszinssatz zu berechnen, wobei ein Jahr mit 365 Tagen zugrunde zu legen ist. Der Tageszinssatz ist auf vier Kommastellen zu runden.
 
 ## § 205
-<!-- {"label":"§ 205","id":"NOR40145157","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 205","id":"NOR40246306","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Anspruchszinsen**
 § 205. (1) Differenzbeträge an Einkommensteuer und Körperschaftsteuer, die sich aus Abgabenbescheiden unter Außerachtlassung von Anzahlungen (Abs. 3), nach Gegenüberstellung mit Vorauszahlungen oder mit der bisher festgesetzt gewesenen Abgabe ergeben, sind für den Zeitraum ab 1. Oktober des dem Jahr des Entstehens des Abgabenanspruchs folgenden Jahres bis zum Zeitpunkt der Bekanntgabe dieser Bescheide zu verzinsen (Anspruchszinsen). Dies gilt sinngemäß für Differenzbeträge aus
@@ -2006,13 +2097,13 @@ Liegen die Voraussetzungen für eine bescheidmäßige Festsetzung gemäß § 201
 (2) Die Anspruchszinsen betragen pro Jahr 2% über dem Basiszinssatz. Anspruchszinsen, die den Betrag von 50 Euro nicht erreichen, sind nicht festzusetzen. Anspruchszinsen sind für einen Zeitraum von höchstens 48 Monaten festzusetzen.
 (3) Der Abgabepflichtige kann, auch wiederholt, auf Einkommensteuer oder Körperschaftsteuer Anzahlungen dem Finanzamt bekannt geben. Anzahlungen sowie Mehrbeträge zu bisher bekannt gegebenen Anzahlungen gelten für die Verrechnung nach § 214 am Tag der jeweiligen Bekanntgabe als fällig. Wird eine Anzahlung in gegenüber der bisher bekannt gegebenen Anzahlung verminderter Höhe bekannt gegeben, so wirkt die hieraus entstehende, auf die bisherige Anzahlung zu verrechnende Gutschrift auf den Tag der Bekanntgabe der verminderten Anzahlung zurück. Entrichtete Anzahlungen sind auf die Einkommensteuer- bzw. Körperschaftsteuerschuld höchstens im Ausmaß der Nachforderung zu verrechnen. Soweit keine solche Verrechnung zu erfolgen hat, sind die Anzahlungen gutzuschreiben; die Gutschrift wird mit Bekanntgabe des im Abs. 1 genannten Bescheides wirksam. Mit Ablauf des Zeitraumes des Abs. 2 dritter Satz sind noch nicht verrechnete und nicht bereits gutgeschriebene Anzahlungen gutzuschreiben.
 (4) Die Bemessungsgrundlage für Anspruchszinsen zu Lasten des Abgabepflichtigen (Nachforderungszinsen) wird durch Anzahlungen in ihrer jeweils maßgeblichen Höhe vermindert. Anzahlungen (Abs. 3) mindern die Bemessungsgrundlage für die Anspruchszinsen nur insoweit, als sie entrichtet sind.
-(5) Differenzbeträge zu Gunsten des Abgabepflichtigen sind nur insoweit zu verzinsen (Gutschriftszinsen), als die nach Abs. 1 gegenüberzustellenden Beträge entrichtet sind.
+(5) Differenzbeträge zu Gunsten des Abgabepflichtigen sind nur insoweit zu verzinsen (Gutschriftszinsen), als die nach Abs. 1 gegenüberzustellenden Beträge entrichtet sind. Bei im Abzugsweg zu erhebenden Steuern findet eine Verzinsung von Gutschriften nur insoweit statt, als die betreffenden Abgaben entrichtet wurden.
 (6) Auf Antrag des Abgabepflichtigen sind Nachforderungszinsen insoweit herabzusetzen bzw. nicht festzusetzen,
 - a) als der Differenzbetrag (Abs. 1) Folge eines rückwirkenden Ereignisses (§ 295a) ist und die Zinsen die Zeit vor Eintritt des Ereignisses betreffen oder
 - b) als ein Guthaben (§ 215 Abs. 4) auf dem Abgabenkonto bestanden hat.
 
 ## § 205a
-<!-- {"label":"§ 205a","id":"NOR40215995","since":"2019-09-01","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 205a","id":"NOR40246308","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Beschwerdezinsen**
 § 205a. (1) Soweit eine bereits entrichtete Abgabenschuldigkeit, deren Höhe unmittelbar oder mittelbar von der Erledigung einer Bescheidbeschwerde abhängt, herabgesetzt wird, sind auf Antrag des Abgabepflichtigen Zinsen für den Zeitraum ab Entrichtung bis zur Bekanntgabe des die Abgabe herabsetzenden Bescheides bzw. Erkenntnisses festzusetzen (Beschwerdezinsen).
@@ -2021,13 +2112,41 @@ Liegen die Voraussetzungen für eine bescheidmäßige Festsetzung gemäß § 201
 - b) die Bezeichnung des Bescheides bzw. Erkenntnisses, mit dem die entrichtete Abgabenschuldigkeit herabgesetzt wurde;
 - c) die für die Höhe der Bemessungsgrundlage der Zinsen maßgebenden Angaben.
 (2a) Soweit eine bereits entrichtete Abgabenschuldigkeit aufgrund von § 295 Abs. 2a herabgesetzt wird, sind auf Antrag des Abgabepflichtigen Zinsen für den Zeitraum ab Entrichtung bis zur Bekanntgabe des die Abgabe herabsetzenden Bescheides, festzusetzen.
-(3) Zinsen sind nur insoweit festzusetzen, als ein Bescheid in Punkten angefochten wird, in denen er von dem ihm zugrunde liegenden Anbringen abweicht oder ein Bescheid angefochten wird, dem kein Anbringen zugrunde liegt.
+(3) Zinsen sind nur insoweit festzusetzen, als ein Bescheid in Punkten angefochten wird, in denen er von dem ihm zugrunde liegenden Anbringen abweicht oder ein Bescheid angefochten wird, dem kein Anbringen zugrunde liegt. Zinsen sind nicht festzusetzen, insoweit Anspruchszinsen gemäß § 205 oder Umsatzsteuerzinsen gemäß § 205c für den selben Zeitraum anfallen.
 (4) Die Zinsen betragen pro Jahr 2% über dem Basiszinssatz. Zinsen, die den Betrag von 50 Euro nicht erreichen, sind nicht festzusetzen.
 
 ## § 205b
 <!-- {"label":"§ 205b","id":"NOR40130708","since":"2012-01-01","amended_by":"BGBl. I Nr. 76/2011"} -->
 
 § 205b. Für Landes- und Gemeindeabgaben gilt § 205a nicht.
+
+## § 205c
+<!-- {"label":"§ 205c","id":"NOR40246317","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
+
+**Umsatzsteuerzinsen**
+§ 205c. (1) Mit Umsatzsteuerzinsen zu verzinsen ist
+- 1. im Fall von Gutschriften:
+  - a) ein in einer Voranmeldung erklärter Überschuss ab dem 91. Tag nach Einlangen der Voranmeldung bis zur Verbuchung des Überschusses auf dem Abgabenkonto;
+  - b) eine Gutschrift aufgrund einer Abgabenfestsetzung, insoweit der Überschuss in der Voranmeldung geltend gemacht wurde, ab dem 91. Tag nach Einlangen der Voranmeldung bis zur Bekanntgabe des Bescheides bzw. Erkenntnisses;
+  - c) eine Gutschrift aufgrund einer Abgabenfestsetzung infolge der Umsatzsteuerjahreserklärung, insoweit der Überschuss in der Umsatzsteuerjahreserklärung geltend gemacht wurde, ab dem 91. Tag nach Einlangen der Umsatzsteuerjahreserklärung bis zur Bekanntgabe des Bescheides bzw. Erkenntnisses.
+- 2. im Fall von Nachforderungen:
+  - a) eine Vorauszahlung, die sich aus einer verspätet eingereichten Voranmeldung ergibt, ab dem 91. Tag nach Fälligkeit der Vorauszahlung bis zum Einlangen der Voranmeldung;
+  - b) eine Nachforderung aufgrund einer Abgabenfestsetzung ab dem 91. Tag nach Fälligkeit der Vorauszahlung bis zur Bekanntgabe des Bescheides bzw. Erkenntnisses;
+  - c) eine Nachforderung aufgrund einer Abgabenfestsetzung infolge der Umsatzsteuerjahreserklärung ab dem 1. Oktober des Folgejahres bis zur Bekanntgabe des Bescheides bzw. Erkenntnisses.
+(2) Weiters sind Unterschiedsbeträge an Umsatzsteuer, die sich aus der Differenz eines Festsetzungsbescheides oder Umsatzsteuerjahresbescheides und einem nachträglichen Bescheid oder Erkenntnis ergeben, zu verzinsen:
+- 1. im Fall von Gutschriften
+  - a) solange ein den Voranmeldungszeitraum beinhaltender Veranlagungsbescheid (§ 21 Abs. 4 UStG 1994) noch nicht erlassen wurde, ab dem 91. Tag nach Einlangen der Voranmeldung bis zur Bekanntgabe des Bescheides bzw. Erkenntnisses,
+  - b) danach ab dem 91. Tag nach Einlangen der Umsatzsteuerjahreserklärung bis zur Bekanntgabe des Bescheides bzw. Erkenntnisses;
+- 2. im Fall von Nachforderungen
+  - a) solange ein den Voranmeldungszeitraum beinhaltender Veranlagungsbescheid (§ 21 Abs. 4 UStG 1994) noch nicht erlassen wurde, ab dem 91. Tag nach Fälligkeit der Vorauszahlung bis zur Bekanntgabe des Bescheides bzw. Erkenntnisses,
+  - b) danach ab dem 1. Oktober des Folgejahres bis zur Bekanntgabe des Bescheides bzw. des Erkenntnisses.
+Gutschriften sind nur insoweit zu verzinsen, als der Überschuss in der Voranmeldung oder der Umsatzsteuerjahreserklärung geltend gemacht wurde.
+(3) Abgabepflichtige können in Fällen des Abs. 2 innerhalb eines Jahres ab Bekanntgabe des zuletzt ergangenen Bescheides, mit dem Umsatzsteuerzinsen festgesetzt werden, zusätzlich eine Verzinsung im Sinn des Abs. 1 Z 1 lit. b ab dem 91. Tag nach Einlangen der Voranmeldung bis zum 90. Tag nach Einlangen der Umsatzsteuerjahreserklärung beantragen. Wurden die Umsatzsteuerzinsen nicht festgesetzt, ist der Antrag innerhalb eines Jahres ab Bekanntgabe des Umsatzsteuerjahresbescheides zu stellen. Der Antrag ist über FinanzOnline einzubringen und hat zu enthalten:
+- 1. den Voranmeldungszeitraum,
+- 2. die erstmalige Erklärung und
+- 3. bereits erfolgte Gutschriften des Überschusses.
+(4) Eine Festsetzung von Umsatzsteuerzinsen für Überschüsse bzw. Gutschriften im Sinne des Abs. 1 Z 1 und des Abs. 2 Z 1 kann für Zeiträume versagt werden, in welchen der Abgabepflichtige seiner Mitwirkungsverpflichtung zur Erteilung von Auskünften oder Vorlage von Unterlagen im Rahmen der Prüfung einer Voranmeldung oder Umsatzsteuerjahreserklärung nicht innerhalb der durch die Abgabenbehörde gesetzten Frist nachkommt.
+(5) Die Umsatzsteuerzinsen betragen pro Jahr 2 Prozent über dem Basiszinssatz. Umsatzsteuerzinsen, die den Betrag von 50 Euro nicht erreichen, sind nicht festzusetzen.
 
 ## § 206
 <!-- {"label":"§ 206","id":"NOR40145071","since":"2013-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
@@ -2238,9 +2357,9 @@ Dies gilt sinngemäß, soweit eine Verrechnungsweisung im Sinn des § 214 Abs. 4
 - 3. abweichend von § 217 Abs. 10 erster Satz sind Säumniszuschläge, die den Betrag von fünf Euro nicht erreichen, nicht festzusetzen.
 
 ## § 218
-<!-- {"label":"§ 218","id":"NOR40205354","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 218","id":"NOR40246310","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
-§ 218. Kosten, die der Abgabenbehörde bei der Entrichtung gemäß § 211 Abs. 1 Z 2 aufgrund mangelnder Deckung des Kontos, bei Widerruf eines Zahlungsvorganges gemäß § 34 Abs. 2 Zahlungsdienstegesetz – ZaDiG, BGBl. I Nr. 66/2009, oder Erstattung gemäß § 45 ZaDiG entstehen, sind vom Abgabepflichtigen zu ersetzen.
+§ 218. Kosten, die der Abgabenbehörde bei der Entrichtung gemäß § 211 Abs. 1 Z 2 aufgrund mangelnder Deckung des Kontos, bei Widerruf eines Zahlungsvorganges gemäß § 58 Abs. 3 des Zahlungsdienstegesetzes 2018 – ZaDiG 2018, BGBl. I Nr. 17/2018, oder Erstattung gemäß § 70 ZaDiG 2018 entstehen, sind vom Abgabepflichtigen zu ersetzen.
 
 ## § 222
 <!-- {"label":"§ 222","id":"NOR40247346","since":"1994-01-01","amended_by":"BGBl. Nr. 532/1993"} -->
@@ -2279,11 +2398,11 @@ Dies gilt sinngemäß, soweit eine Verrechnungsweisung im Sinn des § 214 Abs. 4
 § 226. Abgabenschuldigkeiten, die nicht spätestens am Fälligkeitstag entrichtet werden, sind in dem von der Abgabenbehörde festgesetzten Ausmaß vollstreckbar; solange die Voraussetzungen für die Selbstberechnung einer Abgabe durch den Abgabepflichtigen ohne abgabenbehördliche Festsetzung gegeben sind, tritt an die Stelle des festgesetzten Betrages der selbst berechnete und der Abgabenbehörde bekanntgegebene Betrag. Dies gilt sinngemäß, wenn nach den Abgabenvorschriften die Selbstberechnung einer Abgabe einem abgabenrechtlich Haftungspflichtigen obliegt.
 
 ## § 227
-<!-- {"label":"§ 227","id":"NOR40145078","since":"2013-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 227","id":"NOR40246311","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 § 227. (1) Vollstreckbar gewordene Abgabenschuldigkeiten sind einzumahnen.
 (2) Die Mahnung wird durch Zustellung eines Mahnschreibens (Mahnerlagscheines) vollzogen, in dem der Abgabepflichtige unter Hinweis auf die eingetretene Vollstreckbarkeit aufgefordert wird, die Abgabenschuld binnen zwei Wochen, von der Zustellung an gerechnet, zu bezahlen (Mahnklausel). Ein Nachweis der Zustellung des Mahnschreibens ist nicht erforderlich; bei Postversand wird die Zustellung des Mahnschreibens am dritten Tag nach der Aufgabe zur Post vermutet.
-(3) Bei Abgabenschuldigkeiten, die durch Postauftrag eingezogen werden sollen, gilt der Postauftrag als Mahnung.
+(Anm.: Abs. 3 aufgehoben durch Art. 14 Z 36, BGBl. I Nr. 108/2022)
 (4) Eine Mahnung ist nicht erforderlich,
 - a) wenn dem Abgabepflichtigen spätestens eine Woche vor dem Eintritt der Fälligkeit oder, wenn eine Mahnung bis dahin nicht erfolgt sein sollte, spätestens eine Woche vor dem Ablauf einer gesetzlich zustehenden oder durch Bescheid zuerkannten Zahlungsfrist eine Verständigung (Buchungsmitteilung, Lastschriftanzeige) zugesendet wurde, die ihn über Art, Höhe und Zeitpunkt der Zahlungsverpflichtung unterrichtet oder der Abgabepflichtige auf elektronischem Wege (§ 98 Abs. 2) davon in Kenntnis gesetzt wurde, dass auf dem Abgabenkonto Buchungen erfolgt sind;
 - b) wenn eine vom Abgabepflichtigen oder von dem zur Einbehaltung und Abfuhr Verpflichteten selbst zu berechnende Abgabe zum Fälligkeitstag nicht entrichtet wurde;
@@ -2294,10 +2413,10 @@ Dies gilt sinngemäß, soweit eine Verrechnungsweisung im Sinn des § 214 Abs. 4
 - g) bei Nebenansprüchen.
 
 ## § 227a
-<!-- {"label":"§ 227a","id":"NOR40104679","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 227a","id":"NOR40246312","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 § 227a. Für Landes- und Gemeindeabgaben gilt Folgendes:
-- 1. Im Falle einer Mahnung nach § 227 ist eine Mahngebühr von einem halben Prozent des eingemahnten Abgabenbetrages, mindestens jedoch drei Euro und höchstens 30 Euro, zu entrichten. Die Mahngebühr wird bei Zustellung des Mahnschreibens mit der Zustellung, bei Einziehung des Abgabenbetrages durch Postauftrag mit der Vorweisung des Postauftrages fällig.
+- 1. Im Falle einer Mahnung nach § 227 ist eine Mahngebühr von einem halben Prozent des eingemahnten Abgabenbetrages, mindestens jedoch drei Euro und höchstens 30 Euro, zu entrichten. Die Mahngebühr wird bei Zustellung des Mahnschreibens mit der Zustellung fällig.
 - 2. Wird eine vollstreckbar gewordene Abgabenschuldigkeit erstmals eingemahnt, ohne dass dies erforderlich gewesen wäre, so kann eine Mahngebühr festgesetzt werden; Z 1 gilt sinngemäß.
 
 ## § 228
@@ -2323,10 +2442,10 @@ Dies gilt sinngemäß, soweit eine Verrechnungsweisung im Sinn des § 214 Abs. 4
 (3) Die Ausstellung der Bescheinigung obliegt dem Finanzamt, das für die Erhebung der Einkommensteuer oder Körperschaftsteuer des Abgabepflichtigen oder, wenn dieser eine Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit ist, das für die Feststellung der Einkünfte (§ 188) zuständig ist.
 
 ## § 230
-<!-- {"label":"§ 230","id":"NOR40215997","since":"2019-09-01","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 230","id":"NOR40246313","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **2. Hemmung der Einbringung.**
-§ 230. (1) Wenn eine vollstreckbar gewordene Abgabenschuldigkeit gemäß § 227 eingemahnt werden muß, dürfen Einbringungsmaßnahmen erst nach ungenütztem Ablauf der Mahnfrist, bei Einziehung durch Postauftrag erst zwei Wochen nach Absendung des Postauftrages oder bei früherem Rücklangen des nicht eingelösten Postauftrages eingeleitet werden. Ferner dürfen, wenn die Abgabenbehörde eine Abgabenschuldigkeit einmahnt, ohne daß dies erforderlich gewesen wäre, innerhalb der Mahnfrist Einbringungsmaßnahmen weder eingeleitet noch fortgesetzt werden.
+§ 230. (1) Wenn eine vollstreckbar gewordene Abgabenschuldigkeit gemäß § 227 eingemahnt werden muß, dürfen Einbringungsmaßnahmen erst nach ungenütztem Ablauf der Mahnfrist eingeleitet werden. Ferner dürfen, wenn die Abgabenbehörde eine Abgabenschuldigkeit einmahnt, ohne daß dies erforderlich gewesen wäre, innerhalb der Mahnfrist Einbringungsmaßnahmen weder eingeleitet noch fortgesetzt werden.
 (2) Während einer gesetzlich zustehenden oder durch Bescheid zuerkannten Zahlungsfrist dürfen Einbringungsmaßnahmen nicht eingeleitet oder fortgesetzt werden.
 (3) Wurde ein Ansuchen um Zahlungserleichterungen (§ 212 Abs. 1) vor dem Ablauf der für die Entrichtung einer Abgabe zur Verfügung stehenden Frist oder während der Dauer eines diese Abgabe betreffenden Zahlungsaufschubes im Sinn des § 212 Abs. 2 zweiter Satz eingebracht, so dürfen Einbringungsmaßnahmen bis zur Erledigung des Ansuchens nicht eingeleitet werden; dies gilt nicht, wenn es sich bei der Zahlungsfrist um eine Nachfrist gemäß § 212 Abs. 3 erster oder zweiter Satz handelt.
 (4) Wurde ein Ansuchen um Zahlungserleichterungen nach dem im Abs. 3 bezeichneten Zeitpunkt eingebracht, so kann die Abgabenbehörde dem Ansuchen aufschiebende Wirkung hinsichtlich der Maßnahmen zur Einbringung zuerkennen; das gleiche gilt für einen Antrag gemäß § 214 Abs. 5.
@@ -2381,7 +2500,7 @@ Dies gilt sinngemäß, soweit eine Verrechnungsweisung im Sinn des § 214 Abs. 4
 (2) Wird die Entlassung aus der Gesamtschuld widerrufen (§ 294), so lebt der Abgabenanspruch gegen den bisher aus der Gesamtschuld entlassenen Schuldner (Abs. 1) wieder auf. Für die Zahlung, die auf Grund des Widerrufes zu leisten ist, ist eine Frist von einem Monat zu setzen.
 
 ## § 238
-<!-- {"label":"§ 238","id":"NOR40145081","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 238","id":"NOR40246314","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **F. Verjährung fälliger Abgaben.**
 § 238. (1) Das Recht eine fällige Abgabe einzuheben und zwangsweise einzubringen, verjährt binnen fünf Jahren nach Ablauf des Kalenderjahres, in welchem die Abgabe fällig geworden ist, keinesfalls jedoch früher als das Recht zur Festsetzung der Abgabe.
@@ -2389,18 +2508,18 @@ Dies gilt sinngemäß, soweit eine Verrechnungsweisung im Sinn des § 214 Abs. 4
 (2) Die Verjährung fälliger Abgaben wird durch jede zur Durchsetzung des Anspruches unternommene, nach außen erkennbare Amtshandlung, wie durch Mahnung, durch Vollstreckungsmaßnahmen, durch Bewilligung einer Zahlungserleichterung oder durch Erlassung eines Haftungsbescheides unterbrochen. Mit Ablauf des Jahres, in welchem die Unterbrechung eingetreten ist, beginnt die Verjährungsfrist neu zu laufen.
 (3) Die Verjährung ist gehemmt, solange
 - a) die Einhebung oder zwangsweise Einbringung einer Abgabe innerhalb der letzten sechs Monate der Verjährungsfrist wegen höherer Gewalt nicht möglich ist, oder
-- b) die Einhebung einer Abgabe ausgesetzt ist, oder
+- b) die Einbringung auf Grund eines Aussetzungsantrages oder einer Beschwerde gegen die Abweisung eines Aussetzungsantrages gemäß § 230 Abs. 2 oder 6 gehemmt ist, oder
 - c) einer Revision gemäß § 30 des Verwaltungsgerichtshofgesetzes 1985 – VwGG, BGBl. Nr. 10/1985, oder einer Beschwerde gemäß § 85 des Verfassungsgerichtshofgesetzes – VfGG, BGBl. Nr. 85/1953, aufschiebende Wirkung zuerkannt ist.
 (4) Wenn fällige Abgaben durch Handpfand gesichert sind, findet § 1483 ABGB. sinngemäß Anwendung. Sind sie durch bücherliche Eintragung gesichert, so kann innerhalb von dreißig Jahren nach erfolgter Eintragung gegen die Geltendmachung der durch das Pfandrecht gesicherten Forderung die seither eingetretene Verjährung der Abgabe nicht eingewendet werden.
 (5) Wird ein Bescheid, mit dem eine Abgabenschuldigkeit gelöscht (§ 235) oder nachgesehen (§ 236) wird, innerhalb von drei Jahren ab seiner Bekanntgabe (§ 97) abgeändert oder aufgehoben, so lebt dadurch der Abgabenanspruch wieder auf und beginnt die Verjährungsfrist mit der Bekanntgabe des Abänderungs- oder Aufhebungsbescheides neu zu laufen.
 (6) Die Abs. 1 bis 5 gelten auch für die Einhebung und zwangsweise Einbringung der im § 207 Abs. 4 bezeichneten gegen Abgabepflichtige gerichteten Ansprüche.
 
 ## § 239
-<!-- {"label":"§ 239","id":"NOR12044015","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 239","id":"NOR40246315","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **G. Rückzahlung.**
 § 239. (1) Die Rückzahlung von Guthaben (§ 215 Abs. 4) kann auf Antrag des Abgabepflichtigen oder von Amts wegen erfolgen. Ist der Abgabepflichtige nach bürgerlichem Recht nicht rechtsfähig, so können Rückzahlungen mit Wirkung für ihn unbeschadet der Vorschrift des § 80 Abs. 2 nur an diejenigen erfolgen, die nach den Vorschriften des bürgerlichen Rechtes über das Guthaben zu verfügen berechtigt sind.
-(2) Die Abgabenbehörde kann den Rückzahlungsbetrag auf jenen Teil des Guthabens beschränken, der die der Höhe nach festgesetzten Abgabenschuldigkeiten übersteigt, die der Abgabepflichtige nicht später als drei Monate nach der Stellung des Rückzahlungsantrages zu entrichten haben wird.
+(2) Die Abgabenbehörde kann den Rückzahlungsbetrag auf jenen Teil des Guthabens beschränken, der die Höhe jener Abgabenschuldigkeiten übersteigt, die der Abgabepflichtige nicht später als drei Monate nach der Stellung des Rückzahlungsantrages zu entrichten haben wird.
 
 ## § 239a
 <!-- {"label":"§ 239a","id":"NOR40104683","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
@@ -2412,7 +2531,7 @@ Dies gilt sinngemäß, soweit eine Verrechnungsweisung im Sinn des § 214 Abs. 4
 wenn dies zu einer ungerechtfertigten Bereicherung des Abgabepflichtigen führen würde.
 
 ## § 240
-<!-- {"label":"§ 240","id":"NOR40217485","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 240","id":"NOR40246318","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 § 240. (1) Bei Abgaben, die für Rechnung eines Abgabepflichtigen ohne dessen Mitwirkung einzubehalten und abzuführen sind, ist der Abfuhrpflichtige berechtigt, während eines Kalenderjahres zu Unrecht einbehaltene Beträge bis zum Ablauf dieses Kalenderjahres auszugleichen oder auf Verlangen des Abgabepflichtigen zurückzuzahlen.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 111/2010)
@@ -2420,7 +2539,7 @@ wenn dies zu einer ungerechtfertigten Bereicherung des Abgabepflichtigen führen
 - a) eine Rückzahlung oder ein Ausgleich gemäß Abs. 1 erfolgt ist,
 - b) ein Ausgleich im Wege der Veranlagung erfolgt ist,
 - c) ein Ausgleich im Wege der Veranlagung zu erfolgen hat oder im Fall eines Antrages auf Veranlagung zu erfolgen hätte.
-Der Antrag kann bis zum Ablauf des fünften Kalenderjahres, das auf das Jahr der Einbehaltung folgt, gestellt werden. Für das Verfahren über die Rückzahlung ist die Abgabenbehörde zuständig, der die Erhebung der betroffenen Abgabe obliegt.
+Der Antrag kann bis zum Ablauf des fünften Kalenderjahres, das auf das Jahr der Einbehaltung folgt, gestellt werden. Soweit nicht § 61 Abs. 4 anzuwenden ist, ist für die Rückzahlung jene Abgabenbehörde zuständig, der die Erhebung der betroffenen Abgabe obliegt.
 (Anm.: Abs. 4 bis 6 aufgehoben durch BGBl. I Nr. 142/2000)
 
 ## § 240a
@@ -2431,17 +2550,17 @@ Der Antrag kann bis zum Ablauf des fünften Kalenderjahres, das auf das Jahr der
 (3) Abs. 1 und 2 gelten auch für Anträge auf Rückzahlung an ausländische Einrichtungen im Sinne des § 5 Z 4 des Pensionskassengesetzes – PKG, BGBl. Nr. 281/1990, die sich auf die Steuerbefreiung gemäß § 6 Abs. 1 KStG 1988 stützen.
 
 ## § 241
-<!-- {"label":"§ 241","id":"NOR12044017","since":"1962-01-01"} -->
+<!-- {"label":"§ 241","id":"NOR40246321","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 § 241. (1) Wurde eine Abgabe zu Unrecht zwangsweise eingebracht, so ist der zu Unrecht entrichtete Betrag über Antrag zurückzuzahlen.
-(2) Wurden Wertzeichen (Stempelmarken) in der Absicht verwendet, eine Abgabe zu entrichten, so ist der entrichtete Betrag, soweit eine Abgabenschuld nicht besteht, von der zur Erhebung der Abgabe zuständigen Abgabenbehörde auf Antrag zurückzuzahlen.
+(2) Wurden Wertzeichen in der Absicht verwendet, eine Abgabe zu entrichten, so ist der entrichtete Betrag, soweit eine Abgabenschuld nicht besteht, von der zur Erhebung der Abgabe zuständigen Abgabenbehörde auf Antrag zurückzuzahlen.
 (3) Anträge nach Abs. 1 und 2 können bis zum Ablauf des dritten Kalenderjahres gestellt werden, das auf das Jahr folgt, in dem der Betrag zu Unrecht entrichtet wurde.
 
 ## § 241a
-<!-- {"label":"§ 241a","id":"NOR40218708","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
+<!-- {"label":"§ 241a","id":"NOR40246322","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Rückforderungen**
-§ 241a. Wer Rückzahlungen oder Erstattungen aufgrund abgabenrechtlicher Vorschriften ohne Rechtsgrund erlangt hat, hat die entsprechenden Beträge zurückzuzahlen.
+§ 241a. Wer Rückzahlungen oder Erstattungen ohne Rechtsgrund erlangt hat, hat die entsprechenden Beträge zurückzuzahlen.
 
 ## § 242
 <!-- {"label":"§ 242","id":"NOR40218805","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
@@ -2466,9 +2585,9 @@ Der Antrag kann bis zum Ablauf des fünften Kalenderjahres, das auf das Jahr der
 § 243. Gegen Bescheide, die Abgabenbehörden erlassen, sind Beschwerden (Bescheidbeschwerden) an die Verwaltungsgerichte zulässig, soweit in Abgabenvorschriften nicht anderes bestimmt ist.
 
 ## § 244
-<!-- {"label":"§ 244","id":"NOR40145083","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 244","id":"NOR40246323","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
-§ 244. Gegen nur das Verfahren betreffende Verfügungen ist ein abgesondertes Rechtsmittel nicht zulässig. Diese können erst in der Bescheidbeschwerde gegen den die Angelegenheit abschließenden Bescheid angefochten werden.
+§ 244. Gegen nur das Verfahren betreffende Verfügungen ist weder ein abgesondertes Rechtsmittel noch ein Antrag gemäß § 299 zulässig. Diese können erst in der Bescheidbeschwerde gegen den die Angelegenheit abschließenden Bescheid angefochten werden.
 
 ## § 245
 <!-- {"label":"§ 245","id":"NOR40145084","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
@@ -2662,7 +2781,7 @@ so ist der angefochtene Bescheid nach jeder Richtung abzuändern, aufzuheben ode
 (3) Anträge nach Abs. 1 und 2 sind beim Verwaltungsgericht einzubringen. Die Gründe für die Ablehnung sind glaubhaft zu machen.
 
 ## § 269
-<!-- {"label":"§ 269","id":"NOR40145150","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 269","id":"NOR40246324","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **14. Ermittlungen**
 § 269. (1) Im Beschwerdeverfahren haben die Verwaltungsgerichte die Obliegenheiten und Befugnisse, die den Abgabenbehörden auferlegt und eingeräumt sind. Dies gilt nicht für:
@@ -2670,13 +2789,15 @@ so ist der angefochtene Bescheid nach jeder Richtung abzuändern, aufzuheben ode
 - b) §§ 262 und 263 (Erlassung einer Beschwerdevorentscheidung),
 - c) §§ 278 Abs. 3 und 279 Abs. 3 (Bindung an die für den aufhebenden Beschluss bzw. für das Erkenntnis maßgebliche Rechtsanschauung).
 (2) Die Verwaltungsgerichte können das zur Feststellung des maßgebenden Sachverhaltes erforderliche Ermittlungsverfahren durch eine von ihnen selbst zu bestimmende Abgabenbehörde durchführen oder ergänzen lassen.
+(2a) Der Bundesminister für Finanzen wird ermächtigt, mit Verordnung die Voraussetzungen und das Verfahren für die Möglichkeit einer Abgabenberechnung durch die Amtspartei (§ 265 Abs. 5) festzulegen.
 (3) Der Einzelrichter bzw. der Berichterstatter kann die Parteien zur Erörterung der Sach- und Rechtslage sowie zur Beilegung des Rechtsstreits laden. Über das Ergebnis ist eine Niederschrift anzufertigen.
 
 ## § 270
-<!-- {"label":"§ 270","id":"NOR40145104","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 270","id":"NOR40246325","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **15. Kein Neuerungsverbot**
-§ 270. Auf neue Tatsachen, Beweise und Anträge, die der Abgabenbehörde im Laufe des Beschwerdeverfahrens zur Kenntnis gelangen, ist von der Abgabenbehörde Bedacht zu nehmen, auch wenn dadurch das Beschwerdebegehren geändert oder ergänzt wird. Dies gilt sinngemäß für dem Verwaltungsgericht durch eine Partei oder sonst zur Kenntnis gelangte Umstände.
+§ 270. (1) Auf neue Tatsachen, Beweise und Anträge, die der Abgabenbehörde im Laufe des Beschwerdeverfahrens zur Kenntnis gelangen, ist von der Abgabenbehörde Bedacht zu nehmen, auch wenn dadurch das Beschwerdebegehren geändert oder ergänzt wird. Dies gilt nach Maßgabe des Abs. 2 sinngemäß für dem Verwaltungsgericht durch eine Partei oder sonst zur Kenntnis gelangte Umstände; im Falle einer durchgeführten mündlichen Verhandlung jedoch nur bis zu deren Schließung (§ 277 Abs. 4).
+(2) Jede Partei hat ihr Vorbringen so rechtzeitig und vollständig zu erstatten, dass das Verfahren möglichst rasch durchgeführt werden kann (Verfahrensförderungspflicht).
 
 ## § 271
 <!-- {"label":"§ 271","id":"NOR40215998","since":"2019-09-01","amended_by":"BGBl. I Nr. 62/2019"} -->
@@ -2800,11 +2921,13 @@ so kann das Verwaltungsgericht mit Beschluss die Beschwerde durch Aufhebung des 
 - c) auf die für eine solche Beschwerde bzw. Revision zu entrichtenden Eingabengebühren.
 
 ## § 281
-<!-- {"label":"§ 281","id":"NOR40205376","since":"2018-07-01","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 281","id":"NOR40246327","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 § 281. (1) Im Beschwerdeverfahren können nur einheitliche Entscheidungen (Beschwerdevorentscheidungen, Erkenntnisse und gemäß § 278 aufhebende Beschlüsse) getroffen werden. Sie wirken für und gegen die gleichen Personen wie der angefochtene Bescheid.
 (2) Ein Erkenntnis über das Bestehen und die Höhe einer Abgabenschuld, das auf Grund einer vom Haftungspflichtigen eingebrachten Bescheidbeschwerde (§ 248) ergeht, wirkt auch für und gegen den Abgabepflichtigen.
 (3) Eine einheitliche Entscheidung unterbleibt abweichend von Abs. 1, wenn in einem Dokument, das Form und Inhalt eines Feststellungsbescheides (§ 188) hat, gemeinschaftliche Einkünfte auch Personen oder Personenvereinigungen (Personengemeinschaften) ohne eigene Rechtspersönlichkeit zugerechnet werden, die nicht oder nicht mehr rechtlich existent sind (insbesondere infolge Todes, Beendigung der Gesellschaft, Gesamtrechtsnachfolge) oder die nicht oder nicht mehr handlungsfähig sind (zB infolge eines Genehmigungsvorbehalts bei Bestellung eines gerichtlichen Erwachsenenvertreters). Dies steht der Wirksamkeit als Erkenntnis nicht entgegen. Ein solches Erkenntnis wirkt lediglich gegenüber den übrigen, denen im Spruch Einkünfte zugerechnet bzw. nicht zugerechnet werden.
+(4) Abs. 3 gilt sinngemäß für Feststellungsbescheide gemäß § 186 Abs. 2, wenn einzelne der am Gegenstand der Feststellung beteiligten Personen bei Bekanntgabe (§ 97) des Feststellungsbescheides nicht oder nicht mehr rechtlich existent oder nicht oder nicht mehr handlungsfähig im Sinne des Abs. 3 sind.
+(5) Eine einheitliche Entscheidung gemäß Abs. 1 unterbleibt auch dann, wenn eine oder mehrere Personen, die einer Beschwerde gemäß § 257 beigetreten sind, nicht oder nicht mehr rechtlich existent oder nicht oder nicht mehr handlungsfähig im Sinne des Abs. 3 sind. Dies steht der Wirksamkeit als Erkenntnis nicht entgegen. Ein solches Erkenntnis wirkt lediglich gegenüber den übrigen Parteien oder beigetretenen Personen.
 
 ## § 281a
 <!-- {"label":"§ 281a","id":"NOR40205380","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
@@ -2986,7 +3109,7 @@ zugestellt wurde, von neuem zu laufen.
 (4) Die Entscheidung über Änderungen und Zurücknahmen nach Abs. 1 und 2 steht der Abgabenbehörde zu, die für die Erlassung des zu ändernden bzw. zurückzunehmenden Bescheides zuständig war oder vor Übergang der Zuständigkeit als Folge einer Bescheidbeschwerde oder einer Säumnisbeschwerde (§ 284 Abs. 3) zuständig gewesen wäre. Ist die diesbezügliche Zuständigkeit auf eine andere Abgabenbehörde übergegangen, so steht die Entscheidung der zuletzt zuständig gewordenen Abgabenbehörde zu.
 
 ## § 295
-<!-- {"label":"§ 295","id":"NOR40230791","since":"2021-01-08","amended_by":"BGBl. I Nr. 3/2021"} -->
+<!-- {"label":"§ 295","id":"NOR40246328","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 § 295. (1) Ist ein Bescheid von einem Feststellungsbescheid abzuleiten, so ist er ohne Rücksicht darauf, ob die Rechtskraft eingetreten ist, im Fall der nachträglichen Abänderung, Aufhebung oder Erlassung des Feststellungsbescheides von Amts wegen durch einen neuen Bescheid zu ersetzen oder, wenn die Voraussetzungen für die Erlassung des abgeleiteten Bescheides nicht mehr vorliegen, aufzuheben. Mit der Änderung oder Aufhebung des abgeleiteten Bescheides kann gewartet werden, bis die Abänderung oder Aufhebung des Feststellungsbescheides oder der nachträglich erlassene Feststellungsbescheid rechtskräftig geworden ist.
 (2) Ist ein Bescheid von einem Abgaben-, Meß-, Zerlegungs- oder Zuteilungsbescheid abzuleiten, so gilt Abs. 1 sinngemäß.
@@ -2995,7 +3118,10 @@ zugestellt wurde, von neuem zu laufen.
 (4) Wird eine Bescheidbeschwerde, die gegen ein Dokument, das Form und Inhalt
 - – eines Feststellungsbescheides (§ 188) oder
 - – eines Bescheides, wonach eine solche Feststellung zu unterbleiben hat,
-gerichtet ist, als unzulässig zurückgewiesen, weil das Dokument kein Bescheid ist, sind auf das Dokument gestützte Bescheide auf Antrag der Partei aufzuheben. Der Antrag ist innerhalb eines Jahres ab Rechtskraft der Zurückweisung zu stellen. Der an die Stelle des aufgehobenen Bescheides tretenden Abgabenfestsetzung steht, soweit sie im das Dokument ersetzenden Bescheid enthaltene Feststellungen übernimmt, der Eintritt der Verjährung nicht entgegen, wenn die Festsetzung innerhalb eines Jahres ab Aufhebung erfolgt. § 209a Abs. 2 erster Satz gilt sinngemäß, wenn gegen den das Dokument ersetzenden Bescheid fristgerecht Beschwerde erhoben wird.
+gerichtet ist, als unzulässig zurückgewiesen, weil das Dokument kein Bescheid ist, sind auf das Dokument gestützte Bescheide auf Antrag der Partei aufzuheben oder insoweit abzuändern, als sie sich auf das Dokument stützen. Der Antrag ist innerhalb eines Jahres ab Rechtskraft der Zurückweisung zu stellen. Der an die Stelle des aufgehobenen Bescheides tretenden Abgabenfestsetzung steht, soweit sie im das Dokument ersetzenden Bescheid enthaltene Feststellungen übernimmt, der Eintritt der Verjährung nicht entgegen, wenn die Festsetzung innerhalb eines Jahres ab Aufhebung erfolgt. § 209a Abs. 2 erster Satz gilt sinngemäß, wenn gegen den das Dokument ersetzenden Bescheid fristgerecht Beschwerde erhoben wird. Der Antrag hat folgendes zu enthalten:
+- 1. die Bezeichnung des Bescheides, der abgeändert oder aufgehoben werden soll;
+- 2. die Bezeichnung des Bescheides oder Beschlusses, mit dem die Bescheidbeschwerde im Feststellungsverfahren zurückgewiesen wurde;
+- 3. die Angaben, die zur Beurteilung der Rechtzeitigkeit des Antrages erforderlich sind.
 (5) Die Entscheidung über Aufhebungen und Änderungen nach den Abs. 1 bis 4 steht der Abgabenbehörde zu, die für die Erlassung des aufzuhebenden bzw. zu ändernden Bescheides zuständig war oder vor Übergang der Zuständigkeit als Folge einer Bescheidbeschwerde oder einer Säumnisbeschwerde (§ 284 Abs. 3) zuständig gewesen wäre. Ist die diesbezügliche Zuständigkeit auf eine andere Abgabenbehörde übergegangen, so steht die Entscheidung der zuletzt zuständig gewordenen Abgabenbehörde zu.
 
 ## § 295a
@@ -3213,7 +3339,7 @@ S. 489;
 § 322. (Anm.: Änderung des Bundesgesetzes betreffend das Finanzstrafrecht und das Finanzstrafverfahrensrecht, BGBl. Nr. 129/1958.)
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR40231567","since":"2021-03-25","amended_by":"BGBl. I Nr. 47/2021"} -->
+<!-- {"label":"§ 323","id":"NOR40246329","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 § 323. (1) Dieses Bundesgesetz tritt am 1. Jänner 1962 in Kraft.
 (2) § 44 Abs. 2 und die Bezeichnung des früheren § 323 Abs. 2 als § 324 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -3296,6 +3422,9 @@ Die §§ 212 Abs. 2 und 212a Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr
 (Anm.: Abs. 69 wurde nicht vergeben)
 (70) § 48 Abs. 1 bis 4, § 56 Abs. 2, § 60 Abs. 2 Z 6, § 61 Abs. 4 Z 7, § 148 Abs. 3a und § 323e, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2021, treten mit 1. Jänner 2021 in Kraft.
 (71) § 323c Abs. 18 tritt mit Ablauf des 30. April 2021 außer Kraft.
+(73) § 48j, § 54a Abs. 1, § 91 Abs. 1 sowie § 276 Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022, treten mit 1. Juli 2022 in Kraft. § 183 Abs. 3 und § 270 sind erstmals auf Beschwerdevorlagen bzw. Beschwerdeeingänge nach dem 31. August 2022 anzuwenden. § 105, § 118 Abs. 10, § 148 Abs. 3 lit. e sowie § 212a Abs. 2b und 9, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022, treten mit 1. Jänner 2023 in Kraft. § 126 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022 tritt mit 1. Jänner 2023 in Kraft und ist auf Zuflüsse anzuwenden, die nach dem 1. Jänner 2023 erfolgen.
+(74) § 202 Abs. 2, § 205 Abs. 1 lit. c, § 240 Abs. 4 sowie § 240a Abs. 1, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022, treten mit 1. Jänner 2023 in Kraft und sind erstmals auf Vorausmeldungen bzw. Anträge anzuwenden, die nach dem 31. Dezember 2022 erfolgen bzw. gestellt werden.
+(75) § 205c in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022 tritt mit dem der Kundmachung folgenden Tag in Kraft und ist im Falle von Gutschriften gemäß § 205c Abs. 1 Z 1 lit. a und lit. b und Abs. 2 Z 1 lit. a auf alle zu diesem Zeitpunkt offenen Verfahren anzuwenden. Im Falle von Nachforderungen gemäß § 205c Abs. 1 Z 2 lit. a und b sowie § 205c Abs. 2 Z 2 lit. a ist § 205c in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022 erstmalig auf Fälle anzuwenden, in welchen der Fälligkeitstag (§ 21 Abs. 1 UStG 1994) nach dem Inkrafttreten dieser Norm liegt. Auf Nachforderungen auf Grund der Veranlagung gemäß § 205c Abs. 1 Z 2 lit. c sowie § 205c Abs. 2 Z 2 lit. b ist § 205c in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022 erstmalig auf Jahresumsatzsteuerbescheide betreffend das Jahr 2022 anzuwenden. § 205c Abs. 1 Z 1 lit. c und Abs. 2 Z 1 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022 sind auf alle Jahresumsatzsteuerbescheide anzuwenden, die am Tag nach der Kundmachung dieses Bundesgesetzes noch nicht in Rechtskraft erwachsen sind.
 (______________
 Anm. 1: Die Verfügbarkeit des Teilnehmerverzeichnisses wurde am 28.5.2019 mit BGBl. II Nr. 140/2019 kundgemacht.)
 
@@ -3348,17 +3477,12 @@ zuständig gewesen ist.
 (12) Bis zum 31. Dezember 2020 können Anbringen, für deren Behandlung ein Zollamt zuständig ist, auch unter Verwendung der Bezeichnung „Zollamt Österreich“ wirksam eingebracht werden.
 
 ## § 323c
-<!-- {"label":"§ 323c","id":"NOR40241327","since":"2021-12-31","amended_by":"BGBl. I Nr. 228/2021"} -->
+<!-- {"label":"§ 323c","id":"NOR40246330","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Sonderregelungen aufgrund der Maßnahmen zur Bekämpfung von COVID-19**
 § 323c. (1) In anhängigen behördlichen Verfahren der Abgabenbehörden werden alle im ordentlichen Rechtsmittelverfahren (7. Abschnitt Unterabschnitt A) vorgesehenen Fristen, deren fristauslösendes Ereignis in die Zeit nach dem 16. März 2020 fällt, sowie Fristen, die bis zum 16. März noch nicht abgelaufen sind, bis zum Ablauf des 30. April 2020 unterbrochen. Sie beginnen mit 1. Mai 2020 neu zu laufen.
 (Anm.: Abs. 2 und 3 aufgehoben durch Art. 3 Z 3 lit. a, BGBl. I Nr. 96/2020)
-(4) Bis zum Ablauf des 30. Juni 2022 gelten folgende Sonderregelungen:
-- 1. Mündliche Verhandlungen, Erörterungstermine, Vernehmungen, (Schluss)Besprechungen, Augenscheine und sonstige Beweisaufnahmen sind nur durchzuführen, wenn sichergestellt ist, dass am Ort der Amtshandlung zwischen den anwesenden Personen ein Abstand von mindestens einem Meter eingehalten werden kann. Unter Berücksichtigung der jeweiligen Gefährdungslage kann der Leiter der Amtshandlung gegenüber den an der Amtshandlung teilnehmenden Personen weitere Maßnahmen zum Zweck der Verhinderung der Verbreitung von COVID-19 anordnen. Der Leiter der Amtshandlung hat für die Einhaltung dieser Maßnahmen zu sorgen. Ein Verstoß gegen diese Maßnahmen gilt als Störung der Amtshandlung gemäß § 112 Abs. 2. Wird gegen diese Maßnahmen im Zuge einer mündlichen Verhandlung verstoßen, hat der Ausschluss der betreffenden Person unter sinngemäßer Anwendung des § 274 Abs. 4 zweiter Satz zu erfolgen.
-- 2. Mündliche Verhandlungen, Erörterungstermine, Vernehmungen, (Schluss)Besprechungen, Augenscheine und sonstige Beweisaufnahmen können unter Verwendung geeigneter technischer Einrichtungen zur Wort- und Bildübertragung durchgeführt werden.
-- 3. Soweit von der Möglichkeit gemäß Z 2 Gebrauch gemacht wird, ist den Personen, die der Amtshandlung beigezogen werden, Gelegenheit zu geben, unter Verwendung der technischen Einrichtungen zur Wort- und Bildübertragung an der betreffenden Amtshandlung teilzunehmen. Sind der Amtshandlung Parteien beizuziehen, sind diese aufzufordern, bekanntzugeben, ob ihnen solche technischen Einrichtungen zur Wort- und Bildübertragung zur Verfügung stehen; ist dies nicht der Fall, so kann, mit Ausnahme einer mündlichen Verhandlung, die Amtshandlung auch in ihrer Abwesenheit durchgeführt werden. Diesfalls ist den Parteien, die aus diesem Grund an der Amtshandlung nicht teilnehmen können, in sonst geeigneter Weise Gelegenheit zu geben, ihre Rechte auszuüben bzw. bei der Feststellung des Sachverhalts mitzuwirken.
-- 4. Wird eine Amtshandlung unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung durchgeführt, so braucht eine Niederschrift abweichend von § 87 Abs. 4 erster Satz und § 275 Abs. 7 letzter Satz, außer vom Leiter der Amtshandlung, von keiner weiteren Person unterschrieben zu werden. In diesem Fall ist § 87 Abs. 6 dritter Satz sinngemäß anzuwenden.
-- 5. Obliegt die Entscheidung über Beschwerden dem Senat, kann der Senatsvorsitzende die Beratung und Beschlussfassung des Senates unter Verwendung geeigneter technischer Kommunikationsmittel veranlassen. Der Senatsvorsitzende kann außerdem die Beratung und Beschlussfassung durch die Einholung der Zustimmung der anderen Mitglieder des Senates zu einem Entscheidungsentwurf im Umlaufweg ersetzen, wenn keines dieser Mitglieder widerspricht.
+(4) Unter Berücksichtigung der jeweiligen Gefährdungslage kann der Leiter der Amtshandlung gegenüber den an der Amtshandlung teilnehmenden Personen Maßnahmen zum Zweck der Verhinderung der Verbreitung von COVID19 anordnen. Der Leiter der Amtshandlung hat für die Einhaltung dieser Maßnahmen zu sorgen. Ein Verstoß gegen diese Maßnahmen gilt als Störung der Amtshandlung gemäß § 112 Abs. 2. Wird gegen diese Maßnahmen im Zuge einer mündlichen Verhandlung verstoßen, hat der Ausschluss der betreffenden Person unter sinngemäßer Anwendung des § 274 Abs. 4 zweiter Satz zu erfolgen.
 (Anm.: Abs. 5 aufgehoben durch Art. 3 Z 3 lit. a, BGBl. I Nr. 96/2020)
 (6) Bis 30. September 2020 sowie von 22. November 2021 bis 31. Dezember 2021 erfüllt eine sonstige Gutschrift oder ein Teil einer sonstigen Gutschrift keinen Tilgungstatbestand gemäß § 211 BAO, wenn diese Gutschrift auf einem Abgabenkonto zu verbuchen ist, auf dem
 - 1. ein Abgabenrückstand besteht, für den ein Ansuchen nach § 212 BAO im Verfahren FinanzOnline eingebracht oder eine Zahlungserleichterung mit Bescheid zuerkannt und

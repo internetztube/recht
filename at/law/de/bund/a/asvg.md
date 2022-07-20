@@ -11682,14 +11682,14 @@ Anm. 2: Art. 1 Z 7 des Sozialversicherungs-Änderungsgesetzes 2020, BGBl. I Nr. 
 § 734. § 175 Abs. 1a und 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt rückwirkend mit 11. März 2020 in Kraft und mit Ablauf des 31. März 2021 außer Kraft. Die Regelung ist auf jene Versicherungsfälle anzuwenden, die ab dem 11. März 2020 eingetreten sind.
 
 ## § 735
-<!-- {"label":"§ 735","id":"NOR40244694","since":"2022-06-11","amended_by":"BGBl. I Nr. 81/2022"} -->
+<!-- {"label":"§ 735","id":"NOR40246244","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **COVID-19-Risiko-Attest**
 § 735. (1) Der Dachverband hat einen Dienstnehmer, eine geringfügig beschäftigte Person oder einen Lehrling (im Folgenden: betroffene Person) über seine Zuordnung zur COVID-19-Risikogruppe zu informieren. Die Definition dieser allgemeinen Risikogruppe, die insbesondere schwere Erkrankungen zu berücksichtigen hat und sich aus medizinischen Erkenntnissen und wenn möglich aus der Einnahme von Arzneimitteln herleitet, ist durch Verordnung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz im Einvernehmen mit der Bundesministerin für Arbeit, Familie und Jugend auf Grundlage der Empfehlung einer Expertengruppe, die das Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz und das Bundesministerium für Arbeit, Familie und Jugend einrichten, festzulegen. Der Expertengruppe gehören jeweils drei Experten des Bundesministeriums für Soziales, Gesundheit, Pflege und Konsumentenschutz, des Dachverbandes und der Österreichischen Ärztekammer sowie ein Experte des Bundesministeriums für Arbeit, Familie und Jugend an. Die Verordnung kann rückwirkend mit dem Tag der Kundmachung dieses Bundesgesetzes in Kraft treten.
 (2) Der die betroffene Person behandelnde Arzt hat auf der Grundlage der Definition der COVID-19-Risikogruppe nach Abs. 1 die individuelle Risikosituation der betroffenen Person zu beurteilen und ein Attest ohne Angabe von Diagnosen über die Zugehörigkeit oder Nichtzugehörigkeit zur Risikogruppe auszustellen (positives oder negatives COVID-19-Risiko-Attest). Die Ausstellung eines positiven COVID-19-Risiko-Attests über die Zugehörigkeit zur Risikogruppe ist nur zulässig, sofern
-- 1. bei der betroffenen Person trotz drei Impfungen gemäß Impfschema für immunsupprimierte Personen mit einem zentral zugelassenen Impfstoff gegen SARS-CoV-2 medizinische Gründe vorliegen, die einen schweren Krankheitsverlauf von COVID-19 annehmen lassen oder
-- 2. die betroffene Person nach § 3 Abs. 1 Z 2 lit. a oder b COVID-19-Impfpflichtgesetz (COVID-19-IG), BGBl. I Nr. 32/2022, von der COVID-19-Impfpflicht ausgenommen ist und eine entsprechende Bestätigung nach § 3 Abs. 3 COVID-19-IG samt den dieser zugrundeliegenden Befunden vorlegt.
-(2a) Der Krankenversicherungsträger hat jedem behandelnden Arzt für die erstmalige Ausstellung des COVID-19-Risiko-Attests nach Abs. 2 ein pauschales Honorar in Höhe von 50 Euro zu bezahlen. Für ein nach dem 30. Juni 2021 ausgestelltes Folgeattest hat dieser ein pauschales Honorar in Höhe von 20 Euro zu bezahlen. Zuzahlungen der betroffenen Person sind unzulässig. Hat die betroffene Person allerdings mehr als einen Arzt aufgesucht, so ist der Krankenversicherungsträger berechtigt, den 50 Euro bzw. den 20 Euro übersteigenden Betrag des ausbezahlten Honorars von der betroffenen Person zurückzufordern. Der Bund hat dem Krankenversicherungsträger die ausgewiesenen tatsächlichen Kosten für das Honorar aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen. Eine Kostentragung des Bundes über den 30. Juni 2022 hinaus ist ausgeschlossen.
+- 1. bei der betroffenen Person trotz drei Impfungen gemäß Impfschema für immunsupprimierte Personen mit einem zentral zugelassenen Impfstoff gegen COVID-19 medizinische Gründe vorliegen, die einen schweren Krankheitsverlauf von COVID-19 annehmen lassen oder
+- 2. die betroffene Person aus medizinischen Gründen nicht gegen COVID-19 geimpft und mittels Antikörperpräparaten nicht ausreichend geschützt werden kann.
+(2a) Der Krankenversicherungsträger hat jedem behandelnden Arzt für die erstmalige Ausstellung des COVID-19-Risiko-Attests nach Abs. 2 ein pauschales Honorar in Höhe von 50 Euro zu bezahlen. Für ein nach dem 30. Juni 2021 ausgestelltes Folgeattest hat dieser ein pauschales Honorar in Höhe von 20 Euro zu bezahlen. Zuzahlungen der betroffenen Person sind unzulässig. Hat die betroffene Person allerdings mehr als einen Arzt aufgesucht, so ist der Krankenversicherungsträger berechtigt, den 50 Euro bzw. den 20 Euro übersteigenden Betrag des ausbezahlten Honorars von der betroffenen Person zurückzufordern. Der Bund hat dem Krankenversicherungsträger die ausgewiesenen tatsächlichen Kosten für das Honorar aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen. Eine Kostentragung des Bundes über den 31. Dezember 2022 hinaus ist ausgeschlossen.
 (3) Legt eine betroffene Person ihrem Dienstgeber dieses COVID-19-Risiko-Attest vor, so hat sie Anspruch auf Freistellung von der Arbeitsleistung und Fortzahlung des Entgelts, außer
 - 1. die betroffene Person kann ihre Arbeitsleistung in der Wohnung erbringen (Homeoffice) oder
 - 2. die Bedingungen für die Erbringung ihrer Arbeitsleistung in der Arbeitsstätte können durch geeignete Maßnahmen so gestaltet werden, dass eine Ansteckung mit COVID-19 mit größtmöglicher Sicherheit ausgeschlossen ist; dabei sind auch Maßnahmen für den Arbeitsweg mit einzubeziehen.
@@ -11698,7 +11698,7 @@ Die Freistellung kann bis längstens 31. Mai 2020 dauern. Dauert die COVID-19-Kr
 (3b) Ab dem 15. Dezember 2021 kann der Bundesminister für Arbeit im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung Zeiträume bis längstens 31. Dezember 2022 festlegen, in denen eine Freistellung nach Abs. 3 möglich ist, wenn dies aufgrund der epidemiologischen Gesamtsituation erforderlich ist. Ab diesem Zeitpunkt dürfen nur mehr Personen nach Abs. 2 Z 1 und 2 freigestellt werden.
 (3c) Auf Verlangen des Dienstgebers hat die betroffene Person das durch den behandelnden Arzt ausgestellte COVID-19-Risiko-Attest durch ein amtsärztliches Zeugnis oder den chef- und kontrollärztlichen Dienst des Krankenversicherungsträgers bestätigen zu lassen. Wird diesem Verlangen nicht innerhalb von zwei Wochen nachgekommen, so endet der Anspruch auf Freistellung nach Abs. 3.
 (3d) COVID-19-Risikoatteste, die vor dem 3. Dezember 2021 ausgestellt wurden, verlieren mit Ablauf des 14. Dezember 2021 ihre Gültigkeit. Wird eine Verordnung nach Abs. 3b erlassen, so besteht in den darin festgelegten Zeiträumen Anspruch auf Freistellung von der Arbeitsleistung und Fortzahlung des Entgelts nach Abs. 3, sofern die betroffene Person ihrem Dienstgeber ein nach dem 2. Dezember 2021 ausgestelltes COVID-19-Risikoattest vorlegt und die Maßnahmen nach Abs. 3 Z 1 und 2 nicht möglich sind.
-(3e) COVID-19-Risikoatteste, die vor dem 1. April 2022 ausgestellt wurden, sind innerhalb von zwei Wochen nach dem Inkrafttreten dieser Bestimmung bestätigen zu lassen, sofern die betroffene Person tatsächlich von der Arbeitsleistung freigestellt wurde, da die Maßnahmen nach Abs. 3 Z 1 und 2 nicht möglich sind. Die Bestätigung hat bei Personen nach Abs. 2 Z 2 durch eine fachlich geeignete Ambulanz von Krankenanstalten, einen Amtsarzt oder einen Epidemiearzt (§ 3 Abs. 3 COVID-19-IG) zu erfolgen, bei Personen nach Abs. 2 Z 1 kann die Bestätigung auch durch den chef- und kontrollärztlichen Dienst des Krankenversicherungsträgers erfolgen. Erfolgt innerhalb der Frist keine Bestätigung, so endet der Anspruch auf Freistellung nach Abs. 3.
+(Anm.: Abs. 3e aufgehoben durch Art. 7 Z 5, BGBl. I Nr. 108/2022)
 (4) Der Dienstgeber hat Anspruch auf Erstattung des an den Dienstnehmer, die geringfügig beschäftigte Person bzw. den Lehrling zu leistenden Entgelts, der für diesen Zeitraum abzuführenden Steuern und Abgaben sowie der zu entrichtenden Sozialversicherungsbeiträge, Arbeitslosenversicherungsbeiträge und sonstigen Beiträge durch den Krankenversicherungsträger, unabhängig davon, von welcher Stelle diese einzuheben bzw. an welche Stelle diese abzuführen sind. Von diesem Erstattungsanspruch sind politische Parteien und sonstige juristische Personen öffentlichen Rechts, ausgenommen jene, die wesentliche Teile ihrer Kosten über Leistungsentgelte finanzieren und am Wirtschaftsleben teilnehmen, ausgeschlossen. Der Antrag auf Ersatz ist spätestens sechs Wochen nach dem Ende der Freistellung unter Vorlage der entsprechenden Nachweise beim Krankenversicherungsträger einzubringen. Der Bund hat dem Krankenversicherungsträger die daraus resultierenden Aufwendungen aus dem COVID-19 Krisenbewältigungsfonds zu ersetzen.
 (4a) Für Dienstnehmer, die den Landarbeitsordnungen der Bundesländer und in Vorarlberg dem Land- und Forstarbeitsgesetz unterliegen, die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes in Kraft sind, bzw. die ab 1. Juli 2021 dem Landarbeitsgesetz 2021, BGBl. I Nr. 78/2021, unterliegen, ist Abs. 4 so anzuwenden, dass an die Stelle des Krankenversicherungsträgers das Land tritt.
 (5) Die Abs. 2 bis 4 finden keine Anwendung auf Bedienstete der Länder, Gemeindeverbände und Gemeinden sowie auf Bedienstete, auf deren Dienstverhältnis § 29p VBG anzuwenden ist.
@@ -11716,6 +11716,8 @@ gemäß BGBl. II Nr. 474/2021 bis zum Ablauf des 14.12.2021
 gemäß BGBl. II Nr. 538/2021 bis zum Ablauf des 31.3.2022
 gemäß BGBl. II Nr. 126/2022 bis zum Ablauf des 31.5.2022
 gemäß BGBl. II Nr. 200/2022 bis zum Ablauf des 30.6.2022
+gemäß BGBl. II Nr. 293/2022 bis zum Ablauf des 31.10.2022
+gemäß BGBl. II Nr. 396/2022 bis zum Ablauf des 31.12.2022
 Anm. 2: Art. 1 Z 9 der Novelle BGBl. I Nr. 28/2021 lautet: „In den §§ 735 Abs. 2a und 3 sowie 736 Abs. 2 und 5 bis 8 wird der Ausdruck „31. Dezember 2020“ jeweils durch den Ausdruck „30. Juni 2021“ ersetzt.“. Die Anweisung konnte nicht durchgeführt werden.)
 
 ## § 736
@@ -12067,20 +12069,6 @@ Diese Zuständigkeit wird durch eine später erworbene zusätzliche Anspruchsber
 **Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 29/2022**
 § 763. § 117 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2022 tritt mit 1. Jänner 2022 in Kraft.
 
-## § 764
-<!-- {"label":"§ 764","id":"NOR40242773","since":"2022-02-05"} -->
-
-**Honorar für Ausnahmebestätigung von der Impfpflicht für Schwangere**
-§ 764. (1) Für die Übermittlung einer Bestätigung über das Vorliegen des Ausnahmegrundes „Schwangerschaft“ von der COVID19-Impfpflicht (§ 3 Abs. 1 Z 1 in Verbindung mit Abs. 4 des COVID19-Impfpflichtgesetzes [COVID19IG], BGBl. I Nr. 30/2022) hat die Österreichische Gesundheitskasse den Fachärztinnen und Fachärzten für Frauenheilkunde und Geburtshilfe ein pauschales Honorar in Höhe von zwölf Euro zu bezahlen. Zuzahlungen der Schwangeren sind unzulässig. Der Bund hat der Österreichischen Gesundheitskasse die ausgewiesenen tatsächlichen Kosten für das Honorar zu ersetzen.
-(2) Für Schwangere, die nicht nach den Bundesgesetzen krankenversichert oder anspruchsberechtigte Angehörige sind, ist die Österreichische Gesundheitskasse der zuständige Krankenversicherungsträger.
-(3) Die Österreichische Gesundheitskasse ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
-
-## § 765
-<!-- {"label":"§ 765","id":"NOR40242774","since":"2022-03-19"} -->
-
-**Schlussbestimmung zu Art. 1 des Bundesgesetzes BGBl. I Nr. 30/2022**
-§ 765. § 764 samt Überschrift tritt rückwirkend mit 5. Februar 2022 in Kraft und mit Ablauf des 31. Jänner 2024 außer Kraft.
-
 ## § 766
 <!-- {"label":"§ 766","id":"NOR40242779","since":"2022-03-19","amended_by":"BGBl. I Nr. 32/2022"} -->
 
@@ -12159,6 +12147,14 @@ Diese Zuständigkeit wird durch eine später erworbene zusätzliche Anspruchsber
 - 2. eine Invaliditäts(Berufsunfähigkeits)pension in der Höhe, in der sie im August 2022 bei Zutreffen der Voraussetzungen unter Berücksichtigung einer sich nach § 254 Abs. 6 und 7 ergebenden Teilpension gebührt hat.
 (3) Die außerordentliche Einmalzahlung nach Abs. 1 ist kein Pensionsbestandteil, sie ist aber zusammen mit der (höchsten) laufenden Pensionszahlung zum 1. September 2022 auszuzahlen. Diese Zuständigkeit wird durch eine später erworbene zusätzliche Anspruchsberechtigung nach Abs. 1 nicht berührt.
 (4) Die außerordentliche Einmalzahlung gilt nicht als Nettoeinkommen im Sinne des § 292 Abs. 3. Von der außerordentliche Einmalzahlung sind keine Beiträge zur Krankenversicherung zu entrichten. Sie ist von der Einkommensteuer befreit und unpfändbar. Sie gilt als Leistung nach § 7 Abs. 5a des Sozialhilfe-Grundsatzgesetzes, BGBl. I Nr. 41/2019.
+
+## § 773
+<!-- {"label":"§ 773","id":"NOR40246245","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
+
+**Schlussbestimmungen zu Art. 7 des Bundesgesetzes BGBl. I Nr. 108/2022**
+§ 773. (1) § 735 Abs. 2 Z 1, 2 und Abs. 2a letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(2) § 49 Abs. 3 Z 31 und 32 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022 tritt mit 1. Juli 2022 in Kraft.
+(3) Die §§ 735 Abs. 3e, 764 und 765 samt Überschriften treten mit dem Ablauf des Tages der Kundmachung dieses Bundesgesetzes außer Kraft. Die Bezahlung des Honorars für die Ausnahmebestätigungen sowie der Kostenersatz des Bundes an die Krankenversicherungsträger nach § 764 Abs. 1 haben für die bis zu diesem Zeitpunkt ausgestellten Ausnahmebestätigungen zu erfolgen.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
