@@ -238,7 +238,7 @@ mindestens um 6,50 Euro, höchstens aber um 76 Euro.
 (2) Der Steueraufsicht unterliegen auch diejenigen Personen und Personenvereinigungen, die Versicherungsverträge im Sinne des § 2 Abs. 1 geschlossen haben.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40218889","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 12","id":"NOR40246251","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Vollziehung und Aufhebung bisher geltender Rechtsvorschriften**
 § 12. (1) Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich des § 4 Abs. 3 Z 9 lit. a, b, f, g und h in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2018 und des § 12 Abs. 3 Z 27 der Bundesminister für Finanzen, der Bundesminister für Verkehr, Innovation und Technologie sowie die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz betraut; hinsichtlich der übrigen Bestimmungen ist der Bundesminister für Finanzen betraut.
@@ -302,6 +302,10 @@ Der Bundesminister für Finanzen hat gemeinsam mit dem Bundesminister für Verke
 - 32. In der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019 treten in Kraft,
 - 1. § 4 Abs. 3 Z 9 lit. a und f mit 1. Dezember 2019,
 - 2. § 4 Abs. 3 Z 4 und 7, § 5 Abs. 1 Z 3 und Abs. 5 sowie § 6 Abs. 3 Z 1, 2, 8 und 9 mit 1. Oktober 2020.
+- 33. § 4 Abs. 3 Z 6, § 5 Abs. 1 Z 3 lit. b und § 6 Abs. 3 Z 1 lit. b, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022, treten mit 1. Juni 2023 in Kraft und sind auf Zahlungen des Versicherungsentgeltes anzuwenden, die
+  - a) nach dem 31. Mai 2023 fällig werden und Versicherungszeiträume betreffen, die nach dem 31. Mai 2023 liegen;
+  - b) vor dem 1. Juni 2023 fällig geworden sind und soweit diese Versicherungszeiträume betreffen, die nach dem 31. Mai 2023 liegen.
+  - c) Der Versicherer und der Bevollmächtigte hat die bereits fällig gewesene motorbezogene Versicherungssteuer gemäß lit. b zu korrigieren und beim Versicherungsnehmer nachzuerheben oder diesem rückzuerstatten. Im Falle einer Nacherhebung ist die motorbezogene Versicherungssteuer spätestens am 15. August 2023 (Fälligkeitstag) zu entrichten. Im Falle einer Rückerstattung kann der selbst berechnete Rückerstattungsbetrag vom Gesamtsteuerbetrag abgesetzt werden.
 (4) Die §§ 1, 6 Abs. 4 und 5, 7 Abs. 1 bis 3, 8 Abs. 6 und 12 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 13/1993 treten unter Berücksichtigung der im § 6 Abs. 4 durch das Bundesgesetz BGBl. Nr. 818/1993 getroffenen Änderung gleichzeitig mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum 1) in Kraft.
 ______________________________________
 1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.

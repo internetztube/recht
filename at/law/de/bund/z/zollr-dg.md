@@ -491,12 +491,12 @@ benutzbaren Verbindung stehen.
 (7) Im zollrechtlichen Informatikverfahren ergangene Entscheidungen der Zollbehörden gelten als Abgabenbescheide.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40205387","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 38","id":"NOR40246186","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Zu Art. 18 bis 19 des Zollkodex**
 **Vertretung**
-§ 38. (1) Im Sinn von Art. 19 Abs. 2 des Zollkodex hat der direkte Vertreter durch eine schriftliche Vollmacht und der indirekte Vertreter durch einen schriftlichen Auftrag seine Vertretungsmacht nachzuweisen, wenn sie nicht Amts bekannt ist oder für den betreffenden Vertreter eine abweichende gesetzliche Regelung gilt.
-(2) Für die indirekte Vertretung zur Abgabe einer Anmeldung genügt die Glaubhaftmachung der Vertretungsmacht durch Vorlage der auf den Vertretenen lautenden Frachtpapiere und sonstigen die Waren betreffenden Unterlagen. Für die indirekte Vertretung im zollrechtlichen Informatikverfahren über das USP oder andere Portale gelten die Regelungen des Vertretungsmanagements des USPG (§ 2) und der USP-NuBeV (§ 9) oder des jeweiligen Portals. Zur Anwendung gelangende Vollmachten sind im Vertretungsmanagement des USP bzw. des jeweiligen Portals zu hinterlegen.
+§ 38. (1) Im Sinn von Art. 19 Abs. 2 des Zollkodex hat der direkte Vertreter durch eine schriftliche Vollmacht und der indirekte Vertreter durch einen schriftlichen Auftrag seine Vertretungsmacht nachzuweisen, wenn sie nicht Amts bekannt ist oder für den betreffenden Vertreter eine abweichende gesetzliche Regelung gilt. Für die direkte und indirekte Vertretung im zollrechtlichen Informatikverfahren über das USP oder andere Portale gelten die Regelungen des Vertretungsmanagements des USPG (§ 2) und der USP-NuBeV (§ 9) oder des jeweiligen Portals.
+(2) Für die indirekte Vertretung zur Abgabe einer Anmeldung genügt die Glaubhaftmachung der Vertretungsmacht durch Vorlage der auf den Vertretenen lautenden Frachtpapiere und sonstigen die Waren betreffenden Unterlagen.
 (3) Personen, die im Rahmen eines Unternehmens zur Besorgung von Geschäften eingesetzt sind, mit denen gewöhnlich auch Zollabfertigungen verbunden sind, gelten ohne Vorliegen einer schriftlichen Vollmacht als zur Vertretung des Unternehmens bei der Zollabfertigung bevollmächtigt und befugt; das Fehlen oder eine Beschränkung der Vollmacht braucht die Zollbehörde nur dann gegen sich gelten lassen, wenn sie davon wusste oder vernünftigerweise wissen musste.
 (4) Personen, die im Rahmen eines Unternehmens zum elektronischen Nachrichtenaustausch im zollrechtlichen Informatikverfahren eingesetzt werden, gelten ohne Vorliegen einer schriftlichen oder hinterlegten Vollmacht als zur Vertretung des Unternehmens beim elektronischen Datenaustausch bevollmächtigt und befugt; die Teilnehmer haben diesbezüglich eigenverantwortlich Berechtigungen und Rollen zu warten. Das Fehlen oder eine Beschränkung der Vollmacht braucht die Zollbehörde nur dann gegen sich gelten lassen, wenn sie davon wusste oder vernünftigerweise hätte wissen müssen.
 
@@ -547,6 +547,12 @@ Entscheidungen im Sinn der zollrechtlichen Vorschriften, die keine Bescheide im 
 
 § 47. Die Zollbehörden und das Bundesfinanzgericht wenden den § 2 Abs. 3 und die §§ 42 bis 47 auch dann an, wenn sie nicht im Rahmen des Geltungsbereichs des § 2 Abs. 1 tätig werden.
 
+## § 47a
+<!-- {"label":"§ 47a","id":"NOR40246187","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
+
+**Zu Art. 45 des Zollkodex**
+§ 47a. Die Stellung eines Antrages auf Aussetzung der Vollziehung bewirkt keine Hemmung der Einbringung.
+
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40178649","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
@@ -596,6 +602,12 @@ hat der Bundesminister für Finanzen durch Aufnahme in den Gebrauchszolltarif in
 **Zu Art. 79 des Zollkodex**
 § 54. In den Fällen einer Befreiung von der Einfuhrumsatzsteuer nach Art. 6 Abs. 3 des Umsatzsteuergesetzes 1994 schuldet eine nach Art. 79 Abs. 1 des Zollkodex entstehende Einfuhrumsatzsteuerschuld auch der Anmelder, wenn er nicht bereits nach Art. 79 Abs. 3 und Abs. 4 des Zollkodex als Schuldner in Betracht kommt.
 
+## § 54a
+<!-- {"label":"§ 54a","id":"NOR40246188","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
+
+**Zu Art. 84 des Zollkodex**
+§ 54a. Das Zollamt Österreich kann auf Antrag einer dritten Person bewilligen, dass diese neben dem Zollschuldner ganz oder teilweise der Zollschuld beitritt und dadurch im entsprechenden Ausmaß Gesamtschuldner wird (Schuldbeitritt).
+
 ## § 55
 <!-- {"label":"§ 55","id":"NOR40178656","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
 
@@ -644,9 +656,9 @@ hat der Bundesminister für Finanzen durch Aufnahme in den Gebrauchszolltarif in
 (Anm.: Abs. 3 aufgehoben durch Art. 90 Z 28, BGBl. I Nr. 104/2019)
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40178664","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
+<!-- {"label":"§ 62","id":"NOR40246189","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
-§ 62. Die nachträgliche buchmäßige Erfassung von Einfuhrumsatzsteuer gemäß Art. 105 Abs. 4 des Zollkodex in Verbindung mit Art. 77 des Zollkodex, die Festsetzung von Einfuhrumsatzsteuer in Bescheiden gemäß § 201 BAO sowie die Abänderung der Festsetzung von Einfuhrumsatzsteuer im Rechtsbehelfsverfahren hat zu unterbleiben, soweit der Empfänger für diese Abgabe nach den umsatzsteuerrechtlichen Vorschriften zum vollen Vorsteuerabzug berechtigt ist, es sei denn, dass der Steuerschuldner ausdrücklich anderes verlangt. Die Einfuhrumsatzsteuer ist aber jedenfalls zu erheben, wenn ein unrichtiger Steuersatz zur Anwendung gelangt ist oder eine Ware, die nicht von der Einfuhrumsatzsteuer befreit ist, unversteuert in den freien Verkehr übergeführt worden ist.
+§ 62. Die nachträgliche buchmäßige Erfassung von Einfuhrumsatzsteuer gemäß Art. 105 Abs. 4 des Zollkodex oder eine buchmäßige Erfassung gemäß Art. 105 Abs. 2 Unterabsatz 2 des Zollkodex in Verbindung mit Art. 77 des Zollkodex, die Festsetzung von Einfuhrumsatzsteuer in Bescheiden gemäß § 201 BAO sowie die Abänderung der Festsetzung von Einfuhrumsatzsteuer im Rechtsbehelfsverfahren hat zu unterbleiben, soweit der Empfänger für diese Abgabe nach den umsatzsteuerrechtlichen Vorschriften zum vollen Vorsteuerabzug berechtigt ist, es sei denn, dass der Steuerschuldner ausdrücklich anderes verlangt. Die Einfuhrumsatzsteuer ist aber jedenfalls zu erheben, wenn ein unrichtiger Steuersatz zur Anwendung gelangt ist oder eine Ware, die nicht von der Einfuhrumsatzsteuer befreit ist, unversteuert in den freien Verkehr übergeführt worden ist.
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40178665","since":"2016-05-01","amended_by":"BGBl. I Nr. 163/2015"} -->
@@ -670,11 +682,6 @@ hat der Bundesminister für Finanzen durch Aufnahme in den Gebrauchszolltarif in
 - 4. der Umbuchung oder Überrechnung von Guthaben eines Abgabepflichtigen auf Abgabenschuldigkeiten desselben Abgabepflichtigen am Tag der Entstehung der Guthaben, auf Abgabenschuldigkeiten eines anderen Abgabepflichtigen am Tag der nachweislichen Antragstellung, frühestens jedoch am Tag der Entstehung der Guthaben.
 § 211 Abs. 2 und 3 BAO sind nicht anzuwenden.
 (2) Die Aufrechnung nach Art. 109 Abs. 1 des Zollkodex hat nach § 215 Abs. 1 und 2 BAO zu erfolgen.
-
-## § 66
-<!-- {"label":"§ 66","id":"NOR40218148","since":"2021-01-01"} -->
-
-§ 66. Unbeschadet des Art. 109 Abs. 2 des Zollkodex kann eine Zollschuld von einer dritten Person mit Bewilligung des Zollamtes Österreich übernommen werden. Die Bewilligung ist zu erteilen, wenn dadurch die Einbringlichkeit der Abgaben nicht gefährdet ist. Für das Wirksamwerden der Übernahme genügt es, dass die Entscheidung dem Übernehmer bekannt gegeben wird; der Übernehmer tritt an Stelle des bisherigen Zollschuldners in das bestehende Zollschuldverhältnis ein (Schuldnerwechsel). Weiters kann bewilligt werden, dass eine dritte Person neben dem Zollschuldner ganz oder teilweise der Zollschuld beitritt und dadurch im entsprechenden Ausmaß Gesamtschuldner wird (Schuldbeitritt).
 
 ## § 67
 <!-- {"label":"§ 67","id":"NOR40218149","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
@@ -1262,6 +1269,14 @@ Die in Z 1 bis 3 genannten Daten werden für jede Person oder jedes Unternehmen 
 <!-- {"label":"§ 119q","id":"NOR40166841","since":"2015-01-01","amended_by":"BGBl. I Nr. 105/2014"} -->
 
 § 119q. Der Bundesminister für Finanzen kann durch Verordnung im Einvernehmen mit dem jeweils in seinem Wirkungsbereich berührten Bundesminister auch andere Behörden ermächtigen, Daten im Zollinformationssystem und Aktennachweissystem zu verwenden, sofern und in dem Umfang diese im Rahmen ihrer gesetzlichen Aufgaben zur Verhinderung, Ermittlung und Verfolgung von Handlungen, die der Zoll- oder Agrarregelung zuwiderlaufen, tätig werden.
+
+## § 119r
+<!-- {"label":"§ 119r","id":"NOR40246190","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
+
+**Unterabschnitt 6**
+**Einsichtnahme in das Schengener Informationssystem**
+§ 119r. (1) Das Zollamt Österreich und dessen Organe sind zur Erfüllung ihrer gesetzlichen Aufgaben (§ 6) berechtigt, die gemäß den §§ 39 und 40 des Bundesgesetzes über die polizeiliche Kooperation mit den Mitgliedstaaten der Europäischen Union und der Agentur für die Zusammenarbeit auf dem Gebiet der Strafverfolgung (Europol), BGBl. I Nr. 2009/132, (im Folgenden EU-PolKG), im Schengener Informationssystem verarbeiteten Daten einzusehen. Die Einsichtnahme hat zu unterbleiben, wenn im Einzelfall schutzwürdige Geheimhaltungsinteressen (§ 1 Abs. 1 DSG) die mit der Einsichtnahme verfolgten Zwecke überwiegen.
+(2) Bei Vorliegen einer Ausschreibung gemäß der §§ 39 und 40 EUPolKG haben die befassten Zollorgane die zuständige Sicherheitsbehörde unverzüglich zu verständigen.
 
 ## § 120
 <!-- {"label":"§ 120","id":"NOR40240609","since":"2021-12-31","amended_by":"BGBl. I Nr. 227/2021"} -->
