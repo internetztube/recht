@@ -126,7 +126,7 @@ language_status: "official"
 (7) Die Daten aus dem Zentralen Melderegister sind der Vermessungsbehörde zur Erfüllung ihres gesetzlichen Auftrages zur Verfügung zu stellen.
 
 ## § 9a
-<!-- {"label":"§ 9a","id":"NOR40181948","since":"2016-07-09","amended_by":"BGBl. I Nr. 51/2016"} -->
+<!-- {"label":"§ 9a","id":"NOR40245573","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
 § 9a. (1) Das Adressregister enthält alle geocodierten (raumbezogenen) Adressen von Grundstücken und Gebäuden, die von der örtlich zuständigen Gemeinde vergeben wurden.
 (2) Eine geocodierte Adresse enthält folgende Angaben:
@@ -138,21 +138,32 @@ language_status: "official"
 - 6. die repräsentative Koordinate im System der Landvermessung als räumliche Referenz der Adresse,
 - 7. die Postleitzahl, den Zustellort und etwaige sonstige Bezeichnungen zum leichteren Auffinden der Adresse, wie Vulgo- und Hofnamen,
 - 8. die Eignung für Wohnzwecke,
-- 9. von der Gemeinde allenfalls gemachte sonstige Angaben und
-- 10. den vom Adressregister vergebenen Adresscode.
+- 9. von der Gemeinde allenfalls gemachte sonstige Angaben,
+- 10. den vom Adressregister vergebenen Adresscode,
+- 11. die repräsentative Koordinate im System der Landesvermessung, die den Bezug zur Graphenintegrationsplattform (GIP) bildet und
+- 12. allenfalls weitere Angaben und Elemente zu Z 11.
 (3) Für jedes Gebäude, das sich an einer gemäß Abs. 2 erfassten Adresse befindet, sind im Adressregister weiters folgende Angaben einzutragen:
 - 1. die Adressdaten des Gebäudes in Form einer näheren, insbesondere nummerischen Bezeichnung
 betreffend das einzelne Haus, die Stiege, einen Pavillon ua.,
-- 2. die repräsentative Koordinate im System der Landesvermessung als räumliche Referenz des Gebäudes,
+- 2. die repräsentative Koordinate im System der Landesvermessung und die Gebäudehöhen im Sinne des § 3 Z 4 des Bundesgesetzes über das Gebäude- und Wohnungsregister (GWRGesetz), BGBl. I Nr. 9/2004, und des Abschnittes D Z 13 der Anlage zum GWRGesetz als räumliche Referenz des Gebäudes,
 - 3. allfällige weitere Adressen, die von der Gemeinde für dieses Gebäude vergeben wurden,
-- 4. allfällige Eigenschaft als Gebäude im Sinne des § 2 Z 1 GWR-Gesetz, BGBl. I Nr. 9/2004,
+- 4. allfällige Eigenschaft als Gebäude im Sinne des § 2 Z 1 GWR-Gesetz,
 - 5. die Funktion(en) des Gebäudes gemäß der Verordnung des Bundesminister für Wissenschaft, Forschung und Wirtschaft nach Abs. 4,
 - 6. allenfalls die Nutzung des Gebäudes nach den Vorgaben der Gemeinde,
 - 7. von der Gemeinde allenfalls gemachte sonstige Angaben, soweit sie nicht unter Z 8 oder 9 fallen,
 - 8. die Eignung für Wohnzwecke,
-- 9. allenfalls weitere Angaben für das Meldewesen und
-- 10. die vom Adressregister für das Gebäude vergebene Adressnummer.
-(4) Die näheren Vorschriften über die technische Ausstattung des Adressregisters, über die Möglichkeiten der rechtsgültigen Adressierung und über Inhalt und Struktur der Angaben erlässt unter Bedachtnahme auf das Ziel möglichster Vollständigkeit und Richtigkeit der erfassten Adressen und unter Berücksichtigung des Erfordernisses der Wirtschaftlichkeit und des jeweiligen Standes der Wissenschaft und Technik der Bundesminister für Wissenschaft, Forschung und Wirtschaft durch Verordnung. Hiebei ist hinsichtlich des Abs. 3 Z 4 das Einvernehmen mit dem Bundeskanzler und hinsichtlich des Abs. 2 Z 8 und Abs. 3 Z 8 und 9 das Einvernehmen mit dem Bundesminister für Inneres herzustellen.
+- 9. allenfalls weitere Angaben für das Meldewesen,
+- 10. die vom Adressregister für das Gebäude vergebene Adressnummer,
+- 11. gegebenenfalls die für das Gebäude im Zentralen Wählerregister (§ 4 Abs. 1 des Wählerevidenzgesetzes 2018, BGBl. I Nr. 106/2016) erfassten Bezeichnungen von Wahlsprengeln sowie die in diesem Zusammenhang erfassten Daten, insbesondere jene der Wahllokale und Eintragungslokale,
+- 12. die repräsentative Koordinate im System der Landesvermessung, die den Bezug zur Graphenintegrationsplattform (GIP) bildet und
+- 13. allenfalls weitere Angaben und Elemente zu Z 12.
+(4) Die näheren Vorschriften über die technische Ausstattung des Adressregisters, über die Möglichkeiten der rechtsgültigen Adressierung und über Inhalt und Struktur der Angaben erlässt unter Bedachtnahme auf das Ziel möglichster Vollständigkeit und Richtigkeit der erfassten Adressen und unter Berücksichtigung des Erfordernisses der Wirtschaftlichkeit und des jeweiligen Standes der Wissenschaft und Technik der Bundesminister für Wissenschaft, Forschung und Wirtschaft durch Verordnung. Hiebei ist hinsichtlich des Abs. 3 Z 4 das Einvernehmen mit dem Bundeskanzler und hinsichtlich des Abs. 2 Z 8 und Abs. 3 Z 8, 9 und 11 das Einvernehmen mit dem Bundesminister für Inneres herzustellen.
+
+## § 9b
+<!-- {"label":"§ 9b","id":"NOR40245578","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
+
+§ 9b. (1) Das Bundesamt für Eich- und Vermessungswesen hat auf der Basis des Adressregisters im Rahmen der Grundstücksdatenbank die zur Vollziehung des § 4 Abs. 1 des Wählerevidenzgesetzes 2018, BGBl. I Nr. 106/2016, des § 1 Abs. 3 des Europa-Wählerevidenzgesetzes, BGBl. Nr. 118/1996, des § 52 Abs. 7 der Nationalrats-Wahlordnung 1992 (NRWO), BGBl. Nr. 471/1992, sowie des § 39 Abs. 8 der Europawahlordnung (EuWO), BGBl. Nr. 117/1996, erforderlichen Daten betreffend die Abgrenzung und Administration der Wahlsprengel zur Verfügung zu stellen.
+(2) Die zur Vollziehung des § 39 Abs. 8 NRWO, des § 27 Abs. 8 EuWO sowie des § 5a Abs. 11 des Bundespräsidentenwahlgesetzes 1971, BGBl. Nr. 57/1971, erforderlichen Daten werden für die hierzu erforderliche Dauer auch beim Bundesamt für Eich- und Vermessungswesen gemäß Art. 4 Z 2 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, zuletzt berichtigt durch ABl. Nr. L 74 vom 04.03.2021 S. 35, verarbeitet.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40181949","since":"2016-07-09","amended_by":"BGBl. I Nr. 51/2016"} -->
@@ -200,9 +211,9 @@ betreffend das einzelne Haus, die Stiege, einen Pavillon ua.,
 Nach Inkrafttreten der Verordnung ist diese im Grundstücksverzeichnis anzumerken. Nach erfolgter Berichtigung des Grenzkatasters ist die Anmerkung zu löschen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40182000","since":"2016-11-01","amended_by":"BGBl. I Nr. 51/2016"} -->
+<!-- {"label":"§ 14","id":"NOR40245574","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
-§ 14. (1) Die Daten des Grenzkatasters sind öffentlich mit Ausnahme der in §§ 8 Z 2 lit. c, 9a Abs. 2 Z 8 und 9 sowie 9a Abs. 3 Z 6, 7 und 8 enthaltenen Angaben. Die Daten gemäß § 8 Z 2 lit. c sind nur den von der Teilung betroffenen Grundstückseigentümern, den Vermessungsbefugten und den Behörden in Vollziehung ihrer gesetzlichen Aufgaben zur Verfügung zu stellen.
+§ 14. (1) Die Daten des Grenzkatasters sind öffentlich mit Ausnahme der in § 8 Z 2 lit. c, § 9a Abs. 2 Z 8, 9 und 12, § 9a Abs. 3 Z 6, 7, 8, 11 und 13 sowie § 9b enthaltenen Angaben. Die Daten gemäß § 8 Z 2 lit. c sind nur den von der Teilung betroffenen Grundstückseigentümern, den Vermessungsbefugten und den Behörden in Vollziehung ihrer gesetzlichen Aufgaben zur Verfügung zu stellen.
 (2) Jedermann kann zu den festgesetzten Zeiten den Grenzkataster unter Aufsicht eines Organs des Vermessungsamtes einsehen.
 (3) Die Einsicht hinsichtlich der in der Grundstücksdatenbank geführten Bestandteile des Grenzkatasters ist durch die Ausfertigung von Auszügen zu gewähren und erstreckt sich auch auf Angaben des Grenzkatasters, deren Führung anderen Vermessungsämtern obliegt. Auf Verlangen sind kurze Mitteilungen über Angaben des Grenzkatasters mündlich zu erteilen; statt dessen kann auch die Einsicht in Auszüge oder mit Hilfe geeigneter technischer Vorrichtungen gewährt werden.
 (4) Nach Maßgabe der technischen und personellen Möglichkeiten ist jedermann befugt, in den Grenzkataster mittels automationsunterstützter Datenverarbeitung unmittelbar Einsicht zu nehmen.
@@ -552,14 +563,14 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 (4) In den Fällen der Abs. 1 und 2 steht dem Bundesamt für Eich- und Vermessungswesen gegen den Bescheid der Verwaltungsstrafbehörde das Rechtsmittel der Beschwerde an das Verwaltungsgericht des Landes zu.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40181967","since":"2016-11-01","amended_by":"BGBl. I Nr. 51/2016"} -->
+<!-- {"label":"§ 52","id":"NOR40245575","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
 **ABSCHNITT XI**
 **Übergangsbestimmungen**
 § 52. Für alle nicht im Grenzkataster enthaltenen Grundstücke ist der Grundsteuerkataster nach den Bestimmungen dieses Bundesgesetzes mit folgender Maßgabe weiterzuführen:
 - 1. Die Bestimmungen des § 8 Z. 1 und der §§ 40, 49 und 50 sind auf Grenzen, die nur im Grundsteuerkataster enthalten sind, nicht anzuwenden.
 - 2. Die bisherigen Angaben über Kulturgattungen, Widmungen und Flächenausmaße sind auf Grund von Erhebungen gemäß § 38 durch die Angabe der Benützungsarten und der Flächenausmaße gemäß § 9 Abs. 3 Z. 2 und 3 zu ersetzen.
-- 3. Grundstücke des Grundsteuerkatasters können unter der Voraussetzung des § 12 Abs. 1 von Amts wegen vereinigt oder geändert werden, wenn dies im Zuge von Erhebungen gemäß § 38 Abs. 1 Z. 2 zur Darstellung von Grundflächen gleicher Benützungsart in der Katastralmappe zweckmäßig ist.
+- 3. Grundstücke des Grundsteuerkatasters können unter der Voraussetzung des § 12 Abs. 1 von Amts wegen vereinigt oder geändert werden, wenn dies im Zuge von Erhebungen gemäß § 38 Abs. 1 Z. 2 zur Darstellung von Grundflächen gleicher Benützungsart in der Katastralmappe oder zur Harmonisierung von Verwaltungsgrenzen zweckmäßig ist und vermessungstechnische Erwägungen nicht entgegenstehen.
 - 4. Die Vereinigung von im Grundsteuerkataster enthaltenen Grundstücken mit jenen des Grenzkatasters gemäß § 12 ist ausgeschlossen.
 - 5. Ergibt sich, daß die Darstellung des Grenzverlaufes eines Grundstückes in der Katastralmappe mit dem seit der letzten Vermessung unverändert gebliebenen Grenzverlauf dieses Grundstückes in der Natur nicht übereinstimmt, so ist die Berichtigung der Katastralmappe von Amts wegen vorzunehmen.
 - 6. Wird vom zuständigen Gericht auf Grund eines Verfahrens zur Grenzerneuerung oder Grenzberichtigung gemäß § 850 des allgemeinen bürgerlichen Gesetzbuches ein Plan übermittelt, so ist die Berichtigung des Grundsteuerkatasters von Amts wegen vorzunehmen.
@@ -588,7 +599,7 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 § 56. (Anm.: Änderung des Allgemeinen Grundbuchsanlegungsgesetzes, BGBl. Nr. 2/1930)
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40181968","since":"2016-07-09","amended_by":"BGBl. I Nr. 51/2016"} -->
+<!-- {"label":"§ 57","id":"NOR40245576","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
 **ABSCHNITT XIII**
 **Schlußbestimmungen**
@@ -627,6 +638,7 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 (10) § 3 Abs. 2 und Abs. 4, § 9a Abs. 2 Z 7, § 18a Abs. 2, § 37 Abs. 3, § 39 Abs. 5, § 43 Abs. 4 und Abs. 6, § 47 Abs. 5, § 57 Abs. 9 in der Fassung BGBl. I Nr. 31/2012 treten mit 7. Mai 2012 in Kraft.
 (11) Die §§ 3 Abs. 4 und 51 Abs. 4 treten am 1. Jänner 2014 in Kraft.
 (12) § 2 Abs. 1, § 3, § 8 Z 2 lit. a, § 9 Abs. 2 Z 4, § 11 Abs. 1 Z 2 und 3, § 12 Abs. 4, § 14 Abs. 1, § 15 Abs. 1 Z 2, § 17 Z 5, § 18a, § 18b, § 20, § 22 Abs. 1, § 32b, § 36 Abs. 1, § 37 Abs. 1 Z 2, § 39 Abs. 3 Z 3, § 40 Abs. 1 und 3, § 43 Abs. 6 und 7, § 44 Abs. 1, § 52 Z 7 und § 60 in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2016 treten mit 1. November 2016 in Kraft. § 32a, § 36 Abs. 2 und § 37 Abs. 1 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2016 treten mit 31. März 2017 in Kraft. Verfahren gemäß § 18a, die vor dem 1. November 2016 bei der Vermessungsbehörde anhängig sind, sind nach den Bestimmungen dieses Bundesgesetzes, in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2013, fortzuführen.
+(13) § 9a Abs. 2 Z 9 bis 12, Abs. 3 Z 2, 4 und 9 bis 13 sowie Abs. 4, § 9b, § 14 Abs. 1, § 52 Z 3 sowie § 59 Abs. 1 in der Fassung des Wahlrechtsänderungsgesetzes 2022, BGBl. I Nr. 101/2022, treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR12147488","since":"1969-01-01"} -->
@@ -634,9 +646,9 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 § 58. (Anm.: Änderung des Gebührengesetzes 1957, BGBl. Nr. 267/1957)
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40181969","since":"2016-07-09","amended_by":"BGBl. I Nr. 51/2016"} -->
+<!-- {"label":"§ 59","id":"NOR40245577","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
-§ 59. (1) Mit der Vollziehung dieses Bundesgesetzes mit Ausnahme der §§ 12 Abs. 3, 25 Abs. 4, 49, 50, 53 bis 56 und 58 ist der Bundesminister für Wissenschaft, Forschung und Wirtschaft, hinsichtlich des § 9a Abs. 3 Z 4 und des § 44 Abs. 2 im Einvernehmen mit dem Bundeskanzler, hinsichtlich des § 1 Z 10, des § 9 Abs. 7 und des § 9a Abs. 2 Z 8 und Abs. 3 Z 8 und 9 im Einvernehmen mit dem Bundesminister für Inneres, hinsichtlich der §§ 46 bis 48 im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich der §§ 5 Abs. 1, 3 und 4, 7, 9 Abs.1, 4 und 5, 39, 43 Abs. 3, 44 Abs. 1, 45, 47 Abs. 3 und 52 im Einvernehmen mit der Bundesministerin für Justiz und hinsichtlich des § 14 Abs. 7 im Einvernehmen mit dem Bundesminister für Landesverteidigung und Sport betraut.
+§ 59. (1) Mit der Vollziehung dieses Bundesgesetzes mit Ausnahme der §§ 12 Abs. 3, 25 Abs. 4, 49, 50, 53 bis 56 und 58 ist der Bundesminister für Wissenschaft, Forschung und Wirtschaft, hinsichtlich des § 9a Abs. 3 Z 2 und 4 und des § 44 Abs. 2 im Einvernehmen mit dem Bundeskanzler, hinsichtlich des § 1 Z 10, des § 9 Abs. 7, des § 9a Abs. 2 Z 8 und Abs. 3 Z 8, 9 und 11 und des § 9b im Einvernehmen mit dem Bundesminister für Inneres, hinsichtlich der §§ 46 bis 48 im Einvernehmen mit dem Bundesminister für Finanzen, hinsichtlich der §§ 5 Abs. 1, 3 und 4, 7, 9 Abs.1, 4 und 5, 39, 43 Abs. 3, 44 Abs. 1, 45, 47 Abs. 3 und 52 im Einvernehmen mit der Bundesministerin für Justiz und hinsichtlich des § 14 Abs. 7 im Einvernehmen mit dem Bundesminister für Landesverteidigung und Sport betraut.
 (2) Mit der Vollziehung der §§ 12 Abs. 3, 25 Abs. 4, 49, 50 und 53 bis 56 ist der Bundesminister für Justiz, hinsichtlich des § 53 Z 2, soweit es sich um die Gebührenbefreiung handelt, im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 (3) Mit der Vollziehung des § 58 ist der Bundesminister für Finanzen betraut.
 
