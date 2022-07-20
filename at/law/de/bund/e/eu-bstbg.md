@@ -193,7 +193,7 @@ und die nicht Teil eines Konzerns ist, dessen Mutterunternehmen verpflichtet ist
 Die österreichische zuständige Behörde hat den zuständigen Behörden der anderen betroffenen Mitgliedstaaten sowohl mitzuteilen, dass die Frist aufgrund eines nach österreichischem Recht eingelegten Rechtsmittels noch nicht zu laufen begonnen hat, als auch den späteren Beginn des Fristenlaufs.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40216446","since":"2019-09-01"} -->
+<!-- {"label":"§ 17","id":"NOR40246191","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **3. Abschnitt**
 **Zulassung der Streitbeilegungsbeschwerde durch den Beratenden Ausschuss**
@@ -204,6 +204,7 @@ Die österreichische zuständige Behörde hat den zuständigen Behörden der and
   - a) die Zurückweisung im Rechtsmittelverfahren von mindestens einem maßgeblichen Gericht oder einer maßgeblichen anderen Justizbehörde eines betroffenen Mitgliedstaates, nicht jedoch von den maßgeblichen Gerichten oder den maßgeblichen anderen Justizbehörden aller Mitgliedstaaten, aufgehoben worden ist und
   - b) die Zurückweisung von keinem maßgeblichen Gericht oder von keiner maßgeblichen anderen Justizbehörde eines anderen betroffenen Mitgliedstaates, in dem von einer Entscheidung dieses maßgeblichen Gerichts oder dieser anderen maßgeblichen Justizbehörde nach dem nationalen Recht dieses Mitgliedstaates nicht abgewichen werden kann, bestätigt worden ist.
 Die betroffene Person hat dem Antrag eine entsprechende Erklärung beizulegen.
+(1a) Sind in einem Mängelbehebungsverfahren gemäß § 85 Abs. 2 BAO nicht alle inhaltlichen Mängel einer Streitbeilegungsbeschwerde fristgerecht behoben worden, gilt der Zurücknahmebescheid als Zurückweisung der Beschwerde im Sinne dieses Abschnittes.
 (2) Die betroffene Person hat den Antrag bei der österreichischen zuständigen Behörde und bei den zuständigen Behörden der anderen betroffenen Mitgliedstaaten gleichzeitig und mit den gleichen Angaben einzubringen.
 (3) Abweichend von Abs. 2 ist eine in Österreich ansässige natürliche Person oder ein in Österreich ansässiges kleineres Unternehmen berechtigt, den Antrag ausschließlich bei der österreichischen zuständigen Behörde einzubringen. Diese hat den zuständigen Behörden aller anderen betroffenen Mitgliedstaaten innerhalb von zwei Monaten nach der Einbringung des Antrags gleichzeitig mitzuteilen, dass bei ihr ein Antrag eingebracht worden ist. Sobald diese Mitteilung erfolgt ist, gilt der Antrag zum Zeitpunkt dieser Mitteilung als bei den zuständigen Behörden aller betroffenen Mitgliedstaaten eingebracht.
 (4) Die österreichische zuständige Behörde hat zusätzlich zur Mitteilung gemäß Abs. 3 zweiter Satz eine Kopie des Antrags an die zuständigen Behörden aller anderen betroffenen Mitgliedstaaten zu übermitteln.
@@ -393,12 +394,12 @@ Die österreichische zuständige Behörde hat den zuständigen Behörden der and
 (2) Die österreichische zuständige Behörde kann mit den zuständigen Behörden der anderen betroffenen Mitgliedstaaten vereinbaren, dass – abweichend von Abs. 1 – dem Antrag auf Einsetzung eines Schiedsgerichtes durch Einsetzung eines Ausschusses für Alternative Streitbeilegung nachgekommen wird.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40216468","since":"2019-09-01"} -->
+<!-- {"label":"§ 39","id":"NOR40246192","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Frist für die Einsetzung**
 § 39. (1) Die Frist für die Einsetzung des Beratenden Ausschusses beträgt 120 Tage.
 (2) Sie beginnt mit dem Tag, der dem Tag des Einlangens des Antrags auf Einsetzung eines Schiedsgerichtes bei der österreichischen zuständigen Behörde folgt oder gegebenenfalls nach erfolgter Mängelbehebung gemäß § 85 Abs. 2 BAO.
-(3) Ist der Antrag auf Einsetzung eines Schiedsgerichtes ausschließlich bei der zuständigen Behörde eines anderen betroffenen Mitgliedstaates eingebracht worden (§ 32 Abs. 8), beginnt die Frist – abweichend von Abs. 3 – mit dem Tag, der dem Tag des Einlangens der Mitteilung der zuständigen Behörde des anderen betroffenen Mitgliedstaates bei der österreichischen zuständigen Behörde folgt oder gegebenenfalls nach erfolgter Mängelbehebung gemäß § 85 Abs. 2 BAO.
+(3) Ist der Antrag auf Einsetzung eines Schiedsgerichtes ausschließlich bei der zuständigen Behörde eines anderen betroffenen Mitgliedstaates eingebracht worden (§ 32 Abs. 8), beginnt die Frist – abweichend von Abs. 2 – mit dem Tag, der dem Tag des Einlangens der Mitteilung der zuständigen Behörde des anderen betroffenen Mitgliedstaates bei der österreichischen zuständigen Behörde folgt oder gegebenenfalls nach erfolgter Mängelbehebung gemäß § 85 Abs. 2 BAO.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40216469","since":"2019-09-01"} -->
@@ -731,13 +732,13 @@ Anschließend hat sie der bzw. dem Vorsitzenden die Geschäftsordnung und einen 
 - 3. je einer unabhängigen Person bzw. zwei unabhängigen Personen, die von jeder zuständigen Behörde jedes betroffenen Mitgliedstaates benannt wird bzw. werden.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40216502","since":"2019-09-01"} -->
+<!-- {"label":"§ 73","id":"NOR40246193","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Aufgaben**
 § 73. Dem Beratenden Ausschuss obliegen folgende Aufgaben:
 - 1. Die Prüfung der Zulassung der Streitbeilegungsbeschwerde und
 - 2. die Abgabe der Stellungnahme, wie die Streitfrage gelöst werden soll, wenn
-  - a) das Verständigungsverfahren durch Zeitablauf oder durch Abbruch beendet worden ist und der Bundesminister für Finanzen mit den zuständigen Behörden der anderen betroffenen Mitgliedstaaten gemäß § 38 Abs. 1 vereinbart hat, dass dem Antrag auf Einsetzung eines Schiedsgerichtes durch Einsetzung eines Beratenden Ausschusses nachgekommen wird oder
+  - a) das Verständigungsverfahren durch Zeitablauf oder durch Abbruch beendet worden ist und die österreichische zuständige Behörde mit den zuständigen Behörden der anderen betroffenen Mitgliedstaaten gemäß § 38 Abs. 1 vereinbart hat, dass dem Antrag auf Einsetzung eines Schiedsgerichtes durch Einsetzung eines Beratenden Ausschusses nachgekommen wird oder
   - b) die österreichische zuständige Behörde bzw. die zuständige Behörde eines anderen betroffenen Mitgliedstaates keine Erklärung über die Einleitung eines Verständigungsverfahrens gemäß § 23 abgegeben hat.
 
 ## § 74
