@@ -84,7 +84,7 @@ language_status: "official"
 (2) Wird dem Vertrag ein Kostenvoranschlag des Unternehmers zugrunde gelegt, so gilt dessen Richtigkeit als gewährleistet, wenn nicht das Gegenteil ausdrücklich erklärt ist.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40192487","since":"2018-07-01","amended_by":"BGBl. I Nr. 50/2017"} -->
+<!-- {"label":"§ 5a","id":"NOR40245466","since":"2022-07-20","amended_by":"BGBl. I Nr. 109/2022"} -->
 
 **Allgemeine Informationspflichten des Unternehmers**
 § 5a. (1) Bevor der Verbraucher durch einen Vertrag oder seine Vertragserklärung gebunden ist, muss ihn der Unternehmer in klarer und verständlicher Weise über Folgendes informieren, soweit sich diese Informationen nicht bereits unmittelbar aus den Umständen ergeben:
@@ -92,10 +92,10 @@ language_status: "official"
 - 2. den Namen oder die Firma und die Telefonnummer des Unternehmers sowie die Anschrift seiner Niederlassung,
 - 3. den Gesamtpreis der Ware oder Dienstleistung einschließlich aller Steuern und Abgaben, wenn aber der Preis aufgrund der Beschaffenheit der Ware oder Dienstleistung vernünftigerweise nicht im Voraus berechnet werden kann, die Art der Preisberechnung und gegebenenfalls alle zusätzlichen Fracht-, Liefer- oder Versandkosten oder, wenn diese Kosten vernünftigerweise nicht im Voraus berechnet werden können, das allfällige Anfallen solcher zusätzlicher Kosten,
 - 4. gegebenenfalls die Zahlungs-, Liefer- und Leistungsbedingungen, den Zeitraum, innerhalb dessen nach der Zusage des Unternehmers die Ware geliefert oder die Dienstleistung erbracht wird, sowie ein allenfalls vorgesehenes Verfahren beim Umgang des Unternehmers mit Beschwerden,
-- 5. zusätzlich zu dem Hinweis auf das Bestehen eines gesetzlichen Gewährleistungsrechts für die Ware gegebenenfalls das Bestehen und die Bedingungen von Kundendienstleistungen nach dem Verkauf und von gewerblichen Garantien,
+- 5. zusätzlich zu dem Hinweis auf das Bestehen eines gesetzlichen Gewährleistungsrechts für die Ware oder die digitale Leistung gegebenenfalls das Bestehen und die Bedingungen von Kundendienstleistungen nach dem Verkauf und von gewerblichen Garantien,
 - 6. gegebenenfalls die Laufzeit des Vertrags oder die Bedingungen für die Kündigung unbefristeter Verträge oder sich automatisch verlängernder Verträge,
-- 7. gegebenenfalls die Funktionsweise digitaler Inhalte einschließlich anwendbarer technischer Schutzmaßnahmen für solche Inhalte und
-- 8. gegebenenfalls — soweit wesentlich — die Interoperabilität digitaler Inhalte mit Hard- und Software, soweit diese dem Unternehmer bekannt ist oder vernünftigerweise bekannt sein muss.
+- 7. gegebenenfalls die Funktionalität von Waren mit digitalen Elementen (§ 2 Z 4 VGG) und von digitalen Leistungen einschließlich anwendbarer technischer Schutzmaßnahmen und
+- 8. gegebenenfalls – soweit wesentlich – die Kompatibilität und Interoperabilität von Waren mit digitalen Elementen und von digitalen Leistungen, soweit sie dem Unternehmer bekannt sind oder vernünftigerweise bekannt sein müssen.
 (2) Die in Abs. 1 festgelegten Informationspflichten gelten nicht für Verträge
 - 1. über Geschäfte des täglichen Lebens, die zum Zeitpunkt des Vertragsabschlusses sofort erfüllt werden,
 - 2. die dem Fern- und Auswärtsgeschäfte-Gesetz unterliegen,
@@ -111,7 +111,8 @@ language_status: "official"
 - 12. über die Lieferung von Lebensmitteln, Getränken oder sonstigen Haushaltsgegenständen des täglichen Bedarfs, die vom Unternehmer im Rahmen häufiger und regelmäßiger Fahrten am Wohnsitz, am Aufenthaltsort oder am Arbeitsplatz des Verbrauchers geliefert werden,
 - 13. über die Beförderung von Personen,
 - 14. die unter Verwendung von Warenautomaten oder automatisierten Geschäftsräumen geschlossen werden,
-- 15. die mit Betreibern von Telekommunikationsmitteln mit Hilfe öffentlicher Fernsprecher zu deren Nutzung geschlossen werden oder die zur Nutzung einer einzelnen von einem Verbraucher hergestellten Telefon-, Internet- oder Faxverbindung geschlossen werden.
+- 15. die mit Betreibern von Telekommunikationsmitteln mit Hilfe öffentlicher Fernsprecher zu deren Nutzung geschlossen werden oder die zur Nutzung einer einzelnen von einem Verbraucher hergestellten Telefon-, Internet- oder Faxverbindung geschlossen werden,
+- 16. über Waren, die aufgrund von Zwangsvollstreckungsmaßnahmen oder anderen gerichtlichen Maßnahmen verkauft werden.
 
 ## § 5b
 <!-- {"label":"§ 5b","id":"NOR40162134","since":"2014-06-13","amended_by":"BGBl. I Nr. 33/2014"} -->
@@ -508,7 +509,7 @@ Wenn und soweit der Heimträger solche Leistungen nicht erbringt, vermittelt ode
 (2) Von den Bestimmungen der §§ 30a bis 31 Abs. 1 sowie von § 2 Abs. 2, § 3, § 9, § 10, § 28 Z 4 und Z 5 sowie § 39 MaklerG darf nicht zum Nachteil des Verbrauchers abgegangen werden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40162139","since":"2014-06-13","amended_by":"BGBl. I Nr. 33/2014"} -->
+<!-- {"label":"§ 32","id":"NOR40245467","since":"2022-07-20","amended_by":"BGBl. I Nr. 109/2022"} -->
 
 **Strafbestimmungen**
 § 32. (1) Sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, begeht ein Unternehmer oder der für ihn handelnde Vertreter eine Verwaltungsübertretung und ist mit einer Geldstrafe bis 1 450 Euro zu bestrafen, der
@@ -525,6 +526,25 @@ Wenn und soweit der Heimträger solche Leistungen nicht erbringt, vermittelt ode
 (Anm.: Z 7 aufgehoben durch BGBl. I Nr. 33/2014)
 (2) Macht im Fall des Abs. 1 Z 3 ein Dritter gegen den Verbraucher oder dessen Bürgen die Wechselschuld wechselmäßig oder im Fall des Abs. 1 Z 4 der Unternehmer oder ein Dritter die abgetretene Lohn- oder Gehaltsforderung gegen den Dienstgeber geltend, so kann die Obergrenze der Geldstrafe bis zum Betrag der Wechselsumme beziehungsweise dem Betrag, dessen Zahlung vom Dienstgeber verlangt worden ist, jedenfalls aber bis zum Doppelten überschritten werden.
 (3) Die Verjährungsfrist beginnt in den Fällen des Abs. 1 Z 3 und 4 – je nachdem, welcher Zeitpunkt früher liegt – mit der wechselmäßigen Geltendmachung oder mit der Rückstellung oder Vernichtung des Wechsels beziehungsweise mit der Geltendmachung der abgetretenen Lohn- oder Gehaltsforderung gegenüber dem Dienstgeber oder mit dem Zeitpunkt zu laufen, an dem die Abtretung rückgängig gemacht wird.
+(4) In den Fällen des Abs. 1 Z 1 lit. a und b sind bei der Strafbemessung insbesondere zu berücksichtigen:
+- 1. die Art, die Schwere, der Umfang und die Dauer des Verstoßes,
+- 2. Maßnahmen des Unternehmers zur Minderung oder Beseitigung des Schadens, der Verbrauchern entstanden ist,
+- 3. frühere Verstöße des Unternehmers,
+- 4. vom Unternehmer aufgrund des Verstoßes erlangte finanzielle Vorteile oder vermiedene Verluste, wenn dazu die entsprechenden Daten verfügbar sind,
+- 5. Sanktionen, die gegen den Unternehmer für denselben Verstoß in grenzüberschreitenden Fällen in anderen Mitgliedstaaten verhängt wurden, sofern Informationen über solche Sanktionen im Rahmen des aufgrund der Verordnung (EU) 2017/2394 über die Zusammenarbeit zwischen den für die Durchsetzung der Verbraucherschutzgesetze zuständigen nationalen Behörden und zur Aufhebung der Verordnung (EG) Nr. 2006/2004, ABl. Nr. L 345 vom 27.12.2017 S. 1, errichteten Mechanismus verfügbar sind.
+(5) In den Fällen des Abs. 1 Z 1 lit. a und b können Geldstrafen bis zu einer Höhe von 4 % des Jahresumsatzes des Unternehmers verhängt werden, wenn das Verwaltungsstrafverfahren im Rahmen der Verhängung von Sanktionen nach Artikel 21 der Verordnung (EU) 2017/2394 geführt wird. Maßgeblich ist der Jahresumsatz in den von dem Verstoß betroffenen Mitgliedstaaten. Sofern keine Informationen über den Jahresumsatz des Unternehmers verfügbar sind, können Geldstrafen bis zu zwei Millionen Euro verhängt werden.
+
+## § 32a
+<!-- {"label":"§ 32a","id":"NOR40245469","since":"2022-07-20","amended_by":"BGBl. I Nr. 109/2022"} -->
+
+**Unterlassungsexekution**
+§ 32a. (1) Wird Unterlassungsexekution (§§ 355 ff. EO) geführt, weil ein Unternehmer eine Vertragsbestimmung weiter verwendet, die gegen § 6 dieses Bundesgesetzes oder gegen § 879 Abs. 3 ABGB verstößt, so sind bei der Bemessung der Geldstrafe insbesondere zu berücksichtigen:
+- 1. die Art, die Schwere, der Umfang und die Dauer des Verstoßes,
+- 2. Maßnahmen des Unternehmers zur Minderung oder Beseitigung des Schadens, der Verbrauchern entstanden ist,
+- 3. frühere Verstöße des Unternehmers,
+- 4. vom Unternehmer aufgrund des Verstoßes erlangte finanzielle Vorteile oder vermiedene Verluste, wenn dazu die entsprechenden Daten verfügbar sind,
+- 5. Sanktionen, die gegen den Unternehmer für denselben Verstoß in grenzüberschreitenden Fällen in anderen Mitgliedstaaten verhängt wurden, sofern Informationen über solche Sanktionen im Rahmen des aufgrund der Verordnung (EU) 2017/2394 über die Zusammenarbeit zwischen den für die Durchsetzung der Verbraucherschutzgesetze zuständigen nationalen Behörden und zur Aufhebung der Verordnung (EG) Nr. 2006/2004, ABl. Nr. L 345 vom 27.12.2017 S. 1, errichteten Mechanismus verfügbar sind.
+(2) In den in Abs. 1 genannten Fällen können die Geldstrafen abweichend von § 359 Abs. 1 EO bis zu 4 % des Jahresumsatzes des Unternehmers erreichen, wenn die Unterlassungsexekution im Rahmen der Verhängung von Sanktionen nach Artikel 21 der Verordnung (EU) 2017/2394 geführt wird. Maßgeblich ist der Jahresumsatz in den von dem Verstoß betroffenen Mitgliedstaaten. Sofern keine Informationen über den Jahresumsatz des Unternehmers verfügbar sind, können die Geldstrafen bis zu zwei Millionen Euro erreichen.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR12031519","since":"1979-10-01"} -->
@@ -557,7 +577,7 @@ Wenn und soweit der Heimträger solche Leistungen nicht erbringt, vermittelt ode
 § 41. Mit dem Inkrafttreten dieses Bundesgesetzes tritt der Art. 8 Z 6 der Vierten Verordnung zur Einführung handelsrechtlicher Vorschriften im Lande Österreich vom 24. Dezember 1938, deutsches RGBl. 1 Seite 1999, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 91/1976, außer Kraft. Diese Bestimmung ist jedoch auf Handelsgeschäfte, die vor diesem Zeitpunkt geschlossen worden sind, weiterhin anzuwenden.
 
 ## § 41a
-<!-- {"label":"§ 41a","id":"NOR40244519","since":"2022-06-11","amended_by":"BGBl. I Nr. 74/2022"} -->
+<!-- {"label":"§ 41a","id":"NOR40245468","since":"2022-07-20","amended_by":"BGBl. I Nr. 109/2022"} -->
 
 § 41a. (1) Die §§ 3 Abs. 1, 16 Abs. 1 Z 1, 19 Z 2 und 26b sowie die §§ 12a, 26c und 31b bis 31f in der Fassung des Bundesgesetzes BGBl. Nr. 247/1993 treten mit demselben Zeitpunkt in Kraft wie das Abkommen über den Europäischen Wirtschaftsraum, die §§ 31b bis 31f jedoch frühestens mit 1. Mai 1994.
 (2) Die neuen Bestimmungen sind auf Verträge, die vor den im Abs. 1 genannten Zeitpunkten geschlossen worden sind, nicht anzuwenden.
@@ -600,6 +620,7 @@ Wenn und soweit der Heimträger solche Leistungen nicht erbringt, vermittelt ode
 (36) § 28a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 225/2021 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (37) § 28a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2022 tritt mit dem auf die Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft.
 (38) § 28a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2022 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(39) §§ 5a, 32 und 32a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2022 treten mit dem auf die Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft und sind in dieser Fassung auf Verträge anzuwenden, die nach der Kundmachung geschlossen werden.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40050352","since":"2004-07-01","amended_by":"BGBl. I Nr. 12/2004"} -->
@@ -623,12 +644,12 @@ Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/65/EG zur Koordinier
 - 3. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR40237233","since":"2021-09-10"} -->
+<!-- {"label":"Art. 4","id":"NOR40245470","since":"2022-07-20"} -->
 
 **Artikel 4**
 **Umsetzungshinweis**
-**(Anm.: aus BGBl. I Nr. 175/2021, zu den §§ 7c, 7d, 8, 9, 9a, 13a, 28a und 41a, BGBl. Nr. 140/1979)**
-Mit Artikel 2 und 3 dieses Bundesgesetzes werden die Richtlinie (EU) 2019/770 über bestimmte vertragsrechtliche Aspekte der Bereitstellung digitaler Inhalte und digitaler Dienstleistungen, ABl. Nr. L 136 vom 22.5.2019 S. 1, und die Richtlinie (EU) 2019/771 über bestimmte vertragsrechtliche Aspekte des Warenkaufs, zur Änderung der Verordnung (EU) 2017/2394 und der Richtlinie 2009/22/EG sowie zur Aufhebung der Richtlinie 1999/44/EG, ABl. Nr. L 136 vom 22.5.2019 S. 28, umgesetzt.
+**(Anm.: aus BGBl. I Nr. 109/2022, zu den §§ 5a, 32 und 32a, BGBl. Nr. 140/1979)**
+Mit Artikel 1, 2 und 3 dieses Bundesgesetzes wird die Richtlinie (EU) 2019/2161 zur Änderung der Richtlinien 93/13/EWG, 98/6/EG, 2005/29/EG und 2011/83/EU zur besseren Durchsetzung und Modernisierung der Verbraucherschutzvorschriften der Union, ABl. Nr. L 328 vom 18.12.2019 S. 7, umgesetzt.
 
 ## Art. 4 § 2
 <!-- {"label":"Art. 4 § 2","id":"NOR12160238","since":"1986-01-01"} -->
