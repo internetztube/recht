@@ -13,7 +13,7 @@ language_status: "official"
 # Bundesgesetz gegen den unlauteren Wettbewerb
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40091886","since":"2007-12-12","amended_by":"BGBl. I Nr. 79/2007"} -->
+<!-- {"label":"§ 1","id":"NOR40245447","since":"2022-07-20","amended_by":"BGBl. I Nr. 110/2022"} -->
 
 **I. ABSCHNITT**
 **ZIVILRECHTLICHE UND STRAFRECHTLICHE BESTIMMUNGEN**
@@ -22,21 +22,23 @@ language_status: "official"
 § 1. (1) Wer im geschäftlichen Verkehr
 - 1. eine unlautere Geschäftspraktik oder sonstige unlautere Handlung anwendet, die geeignet ist, den Wettbewerb zum Nachteil von Unternehmen nicht nur unerheblich zu beeinflussen, oder
 - 2. eine unlautere Geschäftspraktik anwendet, die den Erfordernissen der beruflichen Sorgfalt widerspricht und in Bezug auf das jeweilige Produkt geeignet ist, das wirtschaftliche Verhalten des Durchschnittsverbrauchers, den sie erreicht oder an den sie sich richtet, wesentlich zu beeinflussen,
-kann auf Unterlassung und bei Verschulden auf Schadenersatz in Anspruch genommen werden.
+kann auf Unterlassung und bei Verschulden auf Schadenersatz im Sinne des § 16 in Anspruch genommen werden.
 (2) Wendet sich eine Geschäftspraktik an eine Gruppe von Verbrauchern, so ist Durchschnittsverbraucher das durchschnittliche Mitglied dieser Gruppe. Geschäftspraktiken gegenüber Verbrauchern, die voraussichtlich in einer für den Unternehmer vernünftigerweise vorhersehbaren Art und Weise das wirtschaftliche Verhalten nur einer eindeutig identifizierbaren Gruppe von Verbrauchern wesentlich beeinflussen, die auf Grund von geistigen oder körperlichen Gebrechen, Alter oder Leichtgläubigkeit im Hinblick auf diese Praktiken oder die ihnen zugrundeliegenden Produkte besonders schutzbedürftig sind, sind aus der Sicht eines durchschnittlichen Mitglieds dieser Gruppe zu beurteilen.
 (3) Unlautere Geschäftspraktiken sind insbesondere solche, die
 - 1. aggressiv im Sinne des § 1a oder
 - 2. irreführend im Sinne des § 2
 sind.
 (4) Im Sinne dieses Gesetzes bedeutet
-- 1. „Produkt“ jede Ware oder Dienstleistung, einschließlich Immobilien, Rechten und Verpflichtungen;
+- 1. „Produkt“ jede Ware oder Dienstleistung, einschließlich Immobilien, digitaler Dienstleistungen und digitaler Inhalte, Rechten und Verpflichtungen;
 - 2. „Geschäftspraktik“ jede Handlung, Unterlassung, Verhaltensweise oder Erklärung, kommerzielle Mitteilung einschließlich Werbung und Marketing eines Unternehmens, die unmittelbar mit der Absatzförderung, dem Verkauf oder der Lieferung eines Produkts zusammenhängt;
 - 3. „wesentliche Beeinflussung des wirtschaftlichen Verhaltens des Verbrauchers“ die Anwendung einer Geschäftspraktik, um die Fähigkeit des Verbrauchers, eine informierte Entscheidung zu treffen, spürbar zu beeinträchtigen und damit den Verbraucher zu einer geschäftlichen Entscheidung zu veranlassen, die er andernfalls nicht getroffen hätte;
 - 4. „Verhaltenskodex“ eine Vereinbarung oder einen Vorschriftenkatalog, die bzw. der nicht durch die Rechts- und Verwaltungsvorschriften eines Mitgliedstaates der Europäischen Union vorgeschrieben ist und das Verhalten der Unternehmen definiert, die sich in Bezug auf eine oder mehrere spezielle Geschäftspraktiken oder Wirtschaftszweige zur Einhaltung dieses Kodex verpflichten;
 - 5. „Aufforderung zum Kauf“ jede kommerzielle Kommunikation, welche die Merkmale des Produkts und den Preis in einer Weise angibt, die den Mitteln der verwendeten kommerziellen Kommunikation angemessen ist und den Verbraucher dadurch in die Lage versetzt, einen Kauf zu tätigen;
 - 6. „unzulässige Beeinflussung eines Verbrauchers“ die Ausnutzung einer Machtposition gegenüber dem Verbraucher zur Ausübung von Druck – auch ohne die Anwendung oder Androhung von körperlicher Gewalt –, wodurch die Fähigkeit des Verbrauchers, eine informierte Entscheidung zu treffen, wesentlich eingeschränkt wird;
 - 7. „geschäftliche Entscheidung eines Verbrauchers“ jede Entscheidung dessen darüber, ob, wie und unter welchen Bedingungen er einen Kauf tätigen, eine Zahlung insgesamt oder teilweise leisten, ein Produkt behalten oder abgeben oder ein vertragliches Recht im Zusammenhang mit dem Produkt ausüben will, unabhängig davon, ob der Verbraucher beschließt, tätig zu werden oder ein Tätigwerden zu unterlassen;
-- 8. „berufliche Sorgfalt“ den Standard an Fachkenntnissen und Sorgfalt, bei dem billigerweise davon ausgegangen werden kann, dass ihn der Unternehmer gemäß den anständigen Marktgepflogenheiten in seinem Tätigkeitsbereich anwendet.
+- 8. „berufliche Sorgfalt“ den Standard an Fachkenntnissen und Sorgfalt, bei dem billigerweise davon ausgegangen werden kann, dass ihn der Unternehmer gemäß den anständigen Marktgepflogenheiten in seinem Tätigkeitsbereich anwendet;
+- 9. „Ranking“ die relative Hervorhebung von Produkten, wie sie vom Unternehmer dargestellt, organisiert oder kommuniziert wird, unabhängig von den technischen Mitteln, die für die Darstellung, Organisation oder Kommunikation verwendet werden;
+- 10. „Online-Marktplatz“ ein Dienst, der es Verbrauchern durch die Verwendung von Software, einschließlich einer Website, eines Teils einer Website oder einer Anwendung, die vom oder im Namen des Unternehmers betrieben wird, ermöglicht, Fernabsatzverträge mit anderen Unternehmern oder Verbrauchern, abzuschließen.
 (5) Der Unternehmer hat in Verfahren auf Unterlassung oder Schadenersatz nach Abs. 1 bis 3 die Richtigkeit der Tatsachenbehauptungen im Zusammenhang mit einer Geschäftspraktik zu beweisen, wenn ein solches Verlangen unter Berücksichtigung der berechtigten Interessen des Unternehmers und anderer Marktteilnehmer wegen der Umstände des Einzelfalls angemessen erscheint.
 
 ## § 1a
@@ -55,7 +57,7 @@ abzustellen.
 (4) Jedenfalls als aggressiv gilt auch die im Anhang unter Z 32 genannte Geschäftspraktik. Vereinbarungen darüber sind absolut nichtig.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40169932","since":"2015-04-23","amended_by":"BGBl. I Nr. 49/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40245448","since":"2022-07-20","amended_by":"BGBl. I Nr. 110/2022"} -->
 
 **Irreführende Geschäftspraktiken**
 § 2. (1) Eine Geschäftspraktik gilt als irreführend, wenn sie unrichtige Angaben (§ 39) enthält oder sonst geeignet ist, einen Marktteilnehmer in Bezug auf das Produkt über einen oder mehrere der folgenden Punkte derart zu täuschen, dass dieser dazu veranlasst wird, eine geschäftliche Entscheidung zu treffen, die er andernfalls nicht getroffen hätte:
@@ -66,12 +68,13 @@ abzustellen.
 - 5. die Notwendigkeit einer Leistung, eines Ersatzteils, eines Austauschs oder einer Reparatur;
 - 6. die Person, die Eigenschaften oder die Rechte des Unternehmers oder seines Vertreters, wie Identität und Vermögen, seine Befähigungen, sein Status, seine Zulassung, Mitgliedschaften oder Beziehungen sowie gewerbliche oder kommerzielle Eigentumsrechte oder Rechte an geistigem Eigentum oder seine Auszeichnungen und Ehrungen;
 - 7. die Rechte des Verbrauchers aus Gewährleistung und Garantie oder die Risiken, denen er sich möglicherweise aussetzt.
-(2) Jedenfalls als irreführend gelten die im Anhang unter Z 1 bis 23 angeführten Geschäftspraktiken.
+(2) Jedenfalls als irreführend gelten die im Anhang unter Z 1 bis 23c angeführten Geschäftspraktiken.
 (3) Eine Geschäftspraktik gilt ferner als irreführend, wenn sie geeignet ist, einen Marktteilnehmer zu einer geschäftlichen Entscheidung zu veranlassen, die er andernfalls nicht getroffen hätte und das Folgende enthält:
 - 1. jegliche Vermarktung eines Produkts einschließlich vergleichender Werbung, die eine Verwechslungsgefahr mit einem Produkt oder Unternehmenskennzeichen eines Mitbewerbers begründet;
 - 2. das Nichteinhalten von Verpflichtungen, die der Unternehmer im Rahmen eines Verhaltenskodex, auf den er sich verpflichtet hat, eingegangen ist, sofern
   - a) es sich nicht um eine Absichtserklärung, sondern um eine eindeutige Verpflichtung handelt, deren Einhaltung nachprüfbar ist, und
-  - b) der Unternehmer im Rahmen einer Geschäftspraktik darauf hinweist, dass er durch den Kodex gebunden ist.
+  - b) der Unternehmer im Rahmen einer Geschäftspraktik darauf hinweist, dass er durch den Kodex gebunden ist;
+- 3. jegliche Vermarktung einer Ware in einem Mitgliedstaat als identisch mit einer in anderen Mitgliedstaaten vermarkteten Ware, obgleich sich diese Waren in ihrer Zusammensetzung oder ihren Merkmalen wesentlich voneinander unterscheiden, sofern dies nicht sachlich gerechtfertigt ist.
 (4) Eine Geschäftspraktik gilt auch als irreführend, wenn sie
 - 1. unter Berücksichtigung aller tatsächlichen Umstände und der Beschränkungen des Kommunikationsmediums wesentliche Informationen vorenthält, die der Marktteilnehmer benötigt, um eine informierte geschäftliche Entscheidung zu treffen, oder
 - 2. wesentliche Informationen gemäß Z 1 unter Berücksichtigung der darin beschriebenen Einzelheiten verheimlicht, oder auf unklare, unverständliche, zweideutige Weise oder nicht rechtzeitig bereitstellt oder ihren kommerziellen Zweck nicht kenntlich macht, sofern dieser sich nicht unmittelbar aus den Umständen ergibt
@@ -82,17 +85,20 @@ und somit geeignet ist, einen Marktteilnehmer zu einer geschäftlichen Entscheid
 - 2. Name und geographische Anschrift des Unternehmens und gegebenenfalls des Unternehmens, für das gehandelt wird;
 - 3. der Preis einschließlich aller Steuern und Abgaben oder, wenn dieser vernünftigerweise nicht im Voraus berechnet werden kann, die Art seiner Berechnung;
 - 4. gegebenenfalls Fracht-, Liefer- und Zustellkosten oder, wenn diese vernünftigerweise nicht im Voraus berechnet werden können, die Tatsache, dass solche zusätzlichen Kosten anfallen können;
-- 5. die Zahlungs-, Liefer- und Leistungsbedingungen sowie das Verfahren zum Umgang mit Beschwerden, falls sie von den Erfordernissen der beruflichen Sorgfalt abweichen;
-- 6. gegebenenfalls das Bestehen eines Rücktritts- oder Widerrufsrechts.
+- 5. die Zahlungs-, Liefer- und Leistungsbedingungen, falls sie von den Erfordernissen der beruflichen Sorgfalt abweichen;
+- 6. gegebenenfalls das Bestehen eines Rücktritts- oder Widerrufsrechts;
+- 7. bei Anbieten von Produkten auf Online-Marktplätzen die Information des Anbieters eines Online-Marktplatzes, ob es sich bei einem Dritten, der Produkte auf diesem Online-Marktplatz anbietet, um einen Unternehmer handelt oder nicht, auf der Grundlage der Erklärung dieses Dritten gegenüber dem Anbieter des Online-Marktplatzes.
+(6a) Wenn Verbrauchern die Möglichkeit geboten wird, mithilfe eines Stichworts, einer Wortgruppe oder einer anderen Eingabe nach Produkten zu suchen, die von verschiedenen Unternehmern oder von Verbrauchern angeboten werden, gelten unabhängig davon, wo Rechtsgeschäfte letztendlich abgeschlossen werden, allgemeine Informationen, die die Hauptparameter für die Festlegung des Rankings der dem Verbraucher im Ergebnis der Suche vorgeschlagenen Produkte, sowie die relative Gewichtung dieser Parameter im Vergleich zu anderen Parametern betreffen, als wesentlich im Sinne des Abs. 4. Diese Informationen sind in einem Bereich der Online-Benutzeroberfläche zur Verfügung zu stellen, der von der Seite, auf der die Suchergebnisse angezeigt werden, unmittelbar und leicht zugänglich ist.
+(6b) Wenn ein Unternehmer Verbraucherbewertungen von Produkten zugänglich macht, gelten Informationen darüber, ob und wie der Unternehmer sicherstellt, dass die veröffentlichten Bewertungen von Verbrauchern stammen, die die Produkte tatsächlich verwendet oder erworben haben, als wesentlich im Sinne des Abs. 4.
 (7) Der Anspruch auf Schadenersatz kann gegen Personen, die sich gewerbsmäßig mit der Verbreitung öffentlicher Ankündigungen befassen, nur geltend gemacht werden, wenn sie die Unrichtigkeit der Angaben kannten, gegen ein Medienunternehmen nur, wenn dessen Verpflichtung bestand, die Ankündigung auf ihre Wahrheit zu prüfen (§ 4 Abs. 2).
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40169934","since":"2015-04-23","amended_by":"BGBl. I Nr. 49/2015"} -->
+<!-- {"label":"§ 2a","id":"NOR40245449","since":"2022-07-20","amended_by":"BGBl. I Nr. 110/2022"} -->
 
 **Vergleichende Werbung**
 § 2a. (1) Vergleichende Werbung, die unmittelbar oder mittelbar einen Mitbewerber oder die Waren oder Leistungen, die von einem Mitbewerber angeboten werden, erkennbar macht, ist zulässig, wenn sie nicht gegen die §§ 1, 1a, 2, 7 oder 9 Abs. 1 bis 3 verstößt.
 (2) Im Fall des Vergleichs von Waren mit Ursprungsbezeichnung ist jedenfalls auf Waren mit gleicher Bezeichnung Bezug zu nehmen.
-(3) Wer im geschäftlichen Verkehr gegen Abs. 2 verstößt, kann auf Unterlassung und bei Verschulden auf Schadenersatz in Anspruch genommen werden.
+(3) Wer im geschäftlichen Verkehr gegen Abs. 2 verstößt, kann auf Unterlassung und bei Verschulden auf Schadenersatz im Sinne des § 16 Abs. 2 in Anspruch genommen werden.
 (4) § 1 Abs. 5 gilt sinngemäß.
 
 ## § 3
@@ -123,10 +129,10 @@ und somit geeignet ist, einen Marktteilnehmer zu einer geschäftlichen Entscheid
 (3) Die Abs. 1 und 2 sind auf Namen, die nach Maßgabe bestehender Vorschriften nur zur Kennzeichnung der Herkunft gebraucht werden dürfen, nicht anzuwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12033580","since":"1984-11-23"} -->
+<!-- {"label":"§ 7","id":"NOR40245450","since":"2022-07-20","amended_by":"BGBl. I Nr. 110/2022"} -->
 
 **Herabsetzung eines Unternehmens**
-§ 7. (1) Wer zu Zwecken des Wettbewerbes über das Unternehmen eines anderen, über die Person des Inhabers oder Leiters des Unternehmens, über die Waren oder Leistungen eines anderen Tatsachen behauptet oder verbreitet, die geeignet sind, den Betrieb des Unternehmens oder den Kredit des Inhabers zu schädigen, ist, sofern die Tatsachen nicht erweislich wahr sind, dem Verletzten zum Schadenersatz verpflichtet. Der Verletzte kann auch den Anspruch geltend machen, daß die Behauptung oder Verbreitung der Tatsachen unterbleibe. Er kann ferner den Widerruf und dessen Veröffentlichung verlangen.
+§ 7. (1) Wer zu Zwecken des Wettbewerbes über das Unternehmen eines anderen, über die Person des Inhabers oder Leiters des Unternehmens, über die Waren oder Leistungen eines anderen Tatsachen behauptet oder verbreitet, die geeignet sind, den Betrieb des Unternehmens oder den Kredit des Inhabers zu schädigen, ist, sofern die Tatsachen nicht erweislich wahr sind, dem Verletzten zum Schadenersatz im Sinne des § 16 Abs. 2 verpflichtet. Der Verletzte kann auch den Anspruch geltend machen, daß die Behauptung oder Verbreitung der Tatsachen unterbleibe. Er kann ferner den Widerruf und dessen Veröffentlichung verlangen.
 (2) Handelt es sich um vertrauliche Mitteilungen und hat der Mitteilende oder der Empfänger der Mitteilung an ihr ein berechtigtes Interesse, so ist der Anspruch auf Unterlassung nur zulässig, wenn die Tatsachen der Wahrheit zuwider behauptet oder verbreitet sind. Der Anspruch auf Schadenersatz kann nur geltend gemacht werden, wenn der Mitteilende die Unrichtigkeit der Tatsachen kannte oder kennen mußte.
 
 ## § 8
@@ -137,23 +143,14 @@ und somit geeignet ist, einen Marktteilnehmer zu einer geschäftlichen Entscheid
 (2) Abs. 1 ist auch auf geographische Angaben zur Kennzeichnung der Herkunft von Dienstleistungen anzuwenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR12041137","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
+<!-- {"label":"§ 9","id":"NOR40245451","since":"2022-07-20","amended_by":"BGBl. I Nr. 110/2022"} -->
 
 **Mißbrauch von Kennzeichen eines Unternehmens**
 § 9. (1) Wer im geschäftlichen Verkehr einen Namen, eine Firma, die besondere Bezeichnung eines Unternehmens oder eines Druckwerkes, für das § 80 des Urheberrechtsgesetzes nicht gilt, oder eine registrierte Marke in einer Weise benützt, die geeignet ist, Verwechslungen mit dem Namen, der Firma oder der besonderen Bezeichnung hervorzurufen, deren sich ein anderer befugterweise bedient, kann von diesem auf Unterlassung in Anspruch genommen werden.
-(2) Der Benützende ist dem Verletzten zum Ersatz des Schadens verpflichtet, wenn er wußte oder wissen mußte, daß die mißbräuchliche Art der Benützung geeignet war, Verwechslungen hervorzurufen.
+(2) Der Benützende ist dem Verletzten zum Ersatz des Schadens im Sinne des § 16 Abs. 2 verpflichtet, wenn er wußte oder wissen mußte, daß die mißbräuchliche Art der Benützung geeignet war, Verwechslungen hervorzurufen.
 (3) Der besonderen Bezeichnung eines Unternehmens stehen Geschäftsabzeichen und sonstige zur Unterscheidung des Unternehmens von anderen Unternehmen bestimmte Einrichtungen, insbesondere auch Ausstattungen von Waren, ihrer Verpackung oder Umhüllung und von Geschäftspapieren, gleich, die innerhalb beteiligter Verkehrskreise als Kennzeichen des Unternehmens gelten.
 (4) Ergänzend zu den nach diesem Bundesgesetz aus Verletzungen von Kennzeichenrechten nach den Abs. 1 und 3 erwachsenden Ansprüchen gelten § 150 Abs. 1 und Abs. 2 lit. b (angemessenes Entgelt und Herausgabe des Gewinns) sowie die §§ 151 (Rechnungslegung) und 152 Abs. 2 (Unternehmerhaftung) des Patentgesetzes 1970, BGBl. Nr. 259, in der jeweils geltenden Fassung, sinngemäß. § 1489 ABGB gilt für alle Ansprüche in Geld und den Anspruch auf Rechnungslegung. Die Verjährung aller dieser Ansprüche wird auch durch die Klage auf Rechnungslegung unterbrochen.
 (5) § 58 des Markenschutzgesetzes 1970, BGBl. Nr. 260, in der jeweils geltenden Fassung, ist hinsichtlich der in den Abs. 1 und 3 genannten Kennzeichen sinngemäß anzuwenden.
-
-## § 9c
-<!-- {"label":"§ 9c","id":"NOR12035997","since":"1992-04-01"} -->
-
-**Verkauf gegen Vorlage von Einkaufsausweisen, Berechtigungsscheinen und dergleichen**
-§ 9c. Wer an Personen, die hinsichtlich der betreffenden Waren Verbraucher sind,
-- 1. Einkaufsausweise, Berechtigungsscheine und dergleichen, die zu einem wiederholten Bezug von Waren berechtigen, ausgibt oder
-- 2. Waren gegen Vorlage derartiger Ausweise verkauft,
-kann auf Unterlassung in Anspruch genommen werden.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR12033583","since":"1984-11-23"} -->
@@ -180,27 +177,27 @@ kann auf Unterlassung in Anspruch genommen werden.
 (3) Die Verfolgung findet nur auf Verlangen des Verletzten statt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40212403","since":"2019-01-29","amended_by":"BGBl. I Nr. 109/2018"} -->
+<!-- {"label":"§ 13","id":"NOR40245452","since":"2022-07-20","amended_by":"BGBl. I Nr. 110/2022"} -->
 
 **Zivilrechtliche Ansprüche im Falle des § 10**
-§ 13. Wer dem § 10 zuwiderhandelt, kann außerdem auf Unterlassung und Schadenersatz in Anspruch genommen werden.
+§ 13. Wer dem § 10 zuwiderhandelt, kann außerdem auf Unterlassung und Schadenersatz im Sinne des § 16 Abs. 2 in Anspruch genommen werden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40146378","since":"2013-01-12","amended_by":"BGBl. I Nr. 13/2013"} -->
+<!-- {"label":"§ 14","id":"NOR40245453","since":"2022-07-20","amended_by":"BGBl. I Nr. 110/2022"} -->
 
 **2. Allgemeine Bestimmungen**
 **Anspruch auf Unterlassung**
-§ 14. (1) In den Fällen der §§ 1, 1a, 2, 2a, 3, 9c und 10 kann der Anspruch auf Unterlassung von jedem Unternehmer, der Waren oder Leistungen gleicher oder verwandter Art herstellt oder in den geschäftlichen Verkehr bringt (Mitbewerber), oder von Vereinigungen zur Förderung wirtschaftlicher Interessen von Unternehmern geltend gemacht werden, soweit diese Vereinigungen Interessen vertreten, die durch die Handlung berührt werden. In den Fällen der §§ 1, 1a, 2, 2a und 9c kann der Anspruch auf Unterlassung auch von der Bundeskammer für Arbeiter und Angestellte, der Wirtschaftskammer Österreich, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, vom Österreichischen Gewerkschaftsbund oder von der Bundeswettbewerbsbehörde geltend gemacht werden. In den Fällen aggressiver oder irreführender Geschäftspraktiken nach § 1 Abs. 1 Z 2, Abs. 2 bis 4, §§ 1a oder 2 kann der Unterlassungsanspruch auch vom Verein für Konsumenteninformation geltend gemacht werden.
+§ 14. (1) In den Fällen der §§ 1, 1a, 2, 2a, 3 und 10 kann der Anspruch auf Unterlassung von jedem Unternehmer, der Waren oder Leistungen gleicher oder verwandter Art herstellt oder in den geschäftlichen Verkehr bringt (Mitbewerber), oder von Vereinigungen zur Förderung wirtschaftlicher Interessen von Unternehmern geltend gemacht werden, soweit diese Vereinigungen Interessen vertreten, die durch die Handlung berührt werden. In den Fällen der §§ 1, 1a, 2 und 2a kann der Anspruch auf Unterlassung auch von der Bundeskammer für Arbeiter und Angestellte, der Wirtschaftskammer Österreich, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, vom Österreichischen Gewerkschaftsbund oder von der Bundeswettbewerbsbehörde geltend gemacht werden. In den Fällen aggressiver oder irreführender Geschäftspraktiken nach § 1 Abs. 1 Z 2, Abs. 2 bis 4, §§ 1a oder 2 kann der Unterlassungsanspruch auch vom Verein für Konsumenteninformation geltend gemacht werden.
 (2) Liegt der Ursprung des Verstoßes in den Fällen aggressiver oder irreführender Geschäftspraktiken nach § 1 Abs. 1 Z 2, Abs. 2 bis 4, §§ 1a oder 2 in Österreich, so kann der Anspruch auf Unterlassung auch von jeder der im Amtsblatt der Europäischen Gemeinschaften von der Kommission gemäß Art. 4 Abs. 3 der Richtlinie 98/27/EG über Unterlassungsklagen zum Schutz der Verbraucherinteressen, ABl. Nr. L 166 vom 11. Juni 1998, S 51, veröffentlichten Stellen und Organisationen eines anderen Mitgliedstaates der Europäischen Union geltend gemacht werden, sofern
 - 1. die von dieser Einrichtung geschützten Interessen in diesem Mitgliedstaat beeinträchtigt werden und
 - 2. der in der Veröffentlichung angegebene Zweck der Einrichtung diese Klagsführung rechtfertigt.
 (3) Die Veröffentlichung nach Abs. 2 ist bei Klagseinbringung nachzuweisen.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR40091896","since":"2007-11-14","amended_by":"BGBl. I Nr. 79/2007"} -->
+<!-- {"label":"§ 14a","id":"NOR40245454","since":"2022-07-20","amended_by":"BGBl. I Nr. 110/2022"} -->
 
 **Auskunftsanspruch**
-§ 14a. (1) Unternehmer, die Postdienste oder Telekommunikationsdienste anbieten und die im geschäftlichen Verkehr die von ihren Nutzern angegebenen Namen und Anschriften für die Diensteerbringung verarbeiten, haben diese Daten binnen angemessener Frist auf schriftliches Verlangen (Abs. 2) einer der gemäß § 14 Abs. 1 zweiter und dritter Satz klagebefugten Einrichtungen oder des Schutzverbandes gegen unlauteren Wettbewerb bei deren begründetem Verdacht einer unlauteren Geschäftspraktik dieses Nutzers gemäß §§ 1, 1a oder § 2 schriftlich bekanntzugeben. Sie sind nur insoweit zur Auskunft verpflichtet, als diese Daten ohne weitere Nachforschungen verfügbar sind und ein inländisches Postfach oder eine nicht in einem allgemein zugänglichen Teilnehmerverzeichnis eingetragene inländische Rufnummer betreffen.
+§ 14a. (1) Unternehmer, die Postdienste oder Telekommunikationsdienste anbieten und die im geschäftlichen Verkehr die von ihren Nutzern angegebenen Namen, Geburtsdaten und Anschriften für die Diensteerbringung verarbeiten, haben diese Daten binnen angemessener Frist auf schriftliches Verlangen (Abs. 2) einer der gemäß § 14 Abs. 1 zweiter und dritter Satz klagebefugten Einrichtungen oder des Schutzverbandes gegen unlauteren Wettbewerb bei deren begründetem Verdacht einer unlauteren Geschäftspraktik dieses Nutzers gemäß §§ 1, 1a oder § 2 schriftlich bekanntzugeben. Sie sind nur insoweit zur Auskunft verpflichtet, als diese Daten ohne weitere Nachforschungen verfügbar sind und ein inländisches Postfach oder eine nicht in einem allgemein zugänglichen Teilnehmerverzeichnis eingetragene inländische Rufnummer betreffen.
 (2) Der Auskunftswerber hat bei sonstigem Verlust seines Auskunftsanspruches in seinem Verlangen die Gründe für seinen Verdacht anzugeben und darzulegen, dass er die in Abs. 1 genannten Daten für die Rechtsverfolgung unlauterer Geschäftspraktiken nach §§ 1, 1a oder § 2 benötigt, ausschließlich dafür verwendet und nicht durch allgemein zugängliche Informationsquellen beschaffen kann.
 (3) Der Auskunftswerber, ausgenommen die Bundeswettbewerbsbehörde, hat dem zur Auskunft verpflichteten Diensteanbieter die angemessenen Kosten der Auskunftserteilung zu ersetzen. Auch hat er ihn für alle aus der Auskunftserteilung allenfalls erwachsenden Ansprüche seiner Nutzer schadlos zu halten. Eine Kopie seines schriftlichen Verlangens hat er für die Dauer von drei Jahren aufzubewahren.
 
@@ -210,11 +207,11 @@ kann auf Unterlassung in Anspruch genommen werden.
 § 15. Der Anspruch auf Unterlassung umfaßt auch das Recht, die Beseitigung des den Vorschriften des Gesetzes widerstreitenden Zustandes vom Verpflichteten, soweit ihm die Verfügung hierüber zusteht, zu verlangen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR12033589","since":"1984-11-23"} -->
+<!-- {"label":"§ 16","id":"NOR40245455","since":"2022-07-20","amended_by":"BGBl. I Nr. 110/2022"} -->
 
-**Umfang der Schadenersatzpflicht**
-§ 16. (1) Wer auf Grund dieses Gesetzes berechtigt ist, einen Anspruch auf Schadenersatz zu stellen, kann auch den Ersatz des entgangenen Gewinns fordern.
-(2) Außerdem kann das Gericht einen angemessenen Geldbetrag als Vergütung für erlittene Kränkungen oder andere persönliche Nachteile zusprechen, wenn dies in den besonderen Umständen des Falles begründet ist.
+**Anspruch auf Schadenersatz**
+§ 16. (1) Wer eine nach Z 1 bis 31 des Anhangs aggressive oder irreführende Geschäftspraktik oder eine sonst nach § 1 Abs. 1 Z 2, § 1a Abs. 1 bis 3, § 2 oder § 2a unlautere Geschäftspraktik anwendet und hierdurch Verbraucher zu einer geschäftlichen Entscheidung veranlasst, die sie andernfalls nicht getroffen hätten, ist den dadurch geschädigten Verbrauchern nach den allgemeinen Vorschriften zum Ersatz des daraus entstehenden positiven Schadens verpflichtet.
+(2) Wird ein Unternehmer durch eine Zuwiderhandlung gegen §§ 1 bis 2a, 7, 9, 13, 21 Abs. 3 und 34 Abs. 3 geschädigt, ist er berechtigt, Schadenersatz und den entgangenen Gewinn zu verlangen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12033590","since":"1984-11-23"} -->
@@ -223,10 +220,10 @@ kann auf Unterlassung in Anspruch genommen werden.
 § 17. Sind für einen Schaden, dessen Ersatz auf Grund dieses Gesetzes zu leisten ist, mehrere Personen verantwortlich, so haften sie zur ungeteilten Hand.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40146379","since":"2013-01-12","amended_by":"BGBl. I Nr. 13/2013"} -->
+<!-- {"label":"§ 18","id":"NOR40245456","since":"2022-07-20","amended_by":"BGBl. I Nr. 110/2022"} -->
 
 **Bestimmungen über die Haftung für Handlungen im Betrieb eines Unternehmens**
-§ 18. Der Inhaber eines Unternehmens kann wegen einer nach den §§ 1, 1a, 2, 2a, 7, 9, 9c, 10 Abs. 1, 11 Abs. 2 und 12 unzulässigen Handlung auch dann auf Unterlassung in Anspruch genommen werden, wenn die Handlung im Betrieb seines Unternehmens von einer anderen Person begangen worden ist. Er haftet in diesen Fällen für Schadenersatz, wenn ihm die Handlung bekannt war oder bekannt sein mußte.
+§ 18. Der Inhaber eines Unternehmens kann wegen einer nach den §§ 1, 1a, 2, 2a, 7, 9, 10 Abs. 1, 11 Abs. 2 und 12 unzulässigen Handlung auch dann auf Unterlassung in Anspruch genommen werden, wenn die Handlung im Betrieb seines Unternehmens von einer anderen Person begangen worden ist. Er haftet in diesen Fällen für Schadenersatz im Sinne des § 16, wenn ihm die Handlung bekannt war oder bekannt sein mußte.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40091898","since":"2007-12-12","amended_by":"BGBl. I Nr. 79/2007"} -->
@@ -244,12 +241,30 @@ kann auf Unterlassung in Anspruch genommen werden.
 (BGBl. Nr. 120/1980, Art. I Z 11)
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40146380","since":"2013-01-12","amended_by":"BGBl. I Nr. 13/2013"} -->
+<!-- {"label":"§ 21","id":"NOR40245457","since":"2022-07-20","amended_by":"BGBl. I Nr. 110/2022"} -->
 
 **Einstellung unerlaubter Mitteilungen in Druckwerken**
-§ 21. (1) Wenn eine geschäftliche Kundgebung oder eine Mitteilung, in Ansehung deren ein Exekutionstitel auf Unterlassung im Sinne der §§ 2, 2a, 7 und 9 vorliegt, in einem nicht der Verfügung des Verpflichteten unterliegenden Druckwerk erscheint, kann auf Antrag des betreibenden Gläubigers von dem zur Bewilligung der Exekution zuständigen Gericht an den Inhaber des mit dem Verlag oder der Verbreitung des Druckwerks befaßten Unternehmens (Herausgeber oder Eigentümer der Zeitung) das Gebot (§ 355 EO) erlassen werden, das fernere Erscheinen der Kundgebung oder Mitteilung in den nach Zustellung des Gebots erscheinenden Nummern, Ausgaben oder Auflagen des Druckwerks oder, wenn das Druckwerk nur diese Kundgebung oder Mitteilung enthält, seine fernere Verbreitung einzustellen.
+§ 21. (1) Wenn eine geschäftliche Kundgebung oder eine Mitteilung, in Ansehung deren ein Exekutionstitel auf Unterlassung im Sinne der §§ 2, 2a, 7 und 9 vorliegt, in einem nicht der Verfügung des Verpflichteten unterliegenden Druckwerk erscheint, kann auf Antrag des betreibenden Gläubigers von dem zur Bewilligung der Exekution zuständigen Gericht an den Inhaber des mit dem Verlag oder der Verbreitung des Druckwerks befaßten Unternehmens (Herausgeber oder Eigentümer der Zeitung) das Gebot (§ 355 Exekutionsordnung – EO, RGBl. Nr. 79/1896, in der jeweils geltenden Fassung) erlassen werden, das fernere Erscheinen der Kundgebung oder Mitteilung in den nach Zustellung des Gebots erscheinenden Nummern, Ausgaben oder Auflagen des Druckwerks oder, wenn das Druckwerk nur diese Kundgebung oder Mitteilung enthält, seine fernere Verbreitung einzustellen.
 (2) Diese Maßregel kann auch als einstweilige Verfügung im Sinne des § 382 EO nach Maßgabe der Bestimmungen der Exekutionsordnung auf Antrag einer gefährdeten Partei angeordnet werden. § 24 ist anzuwenden.
-(3) Auf den dem Antragsteller wegen Zuwiderhandlungen gegen das Gebot (§ 355 EO) zustehenden Schadenersatzanspruch ist § 16 anzuwenden.
+(3) Auf den dem Antragsteller wegen Zuwiderhandlungen gegen das Gebot (§ 355 EO) zustehenden Schadenersatzanspruch ist § 16 Abs. 2 anzuwenden.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR40245463","since":"2022-07-20","amended_by":"BGBl. I Nr. 110/2022"} -->
+
+**Strafbestimmungen für weitverbreitete Verstöße und weitverbreitete Verstöße mit Unions-Dimension**
+§ 22. (1) Ein Unternehmer, der wissentlich Verbraucherinteressen durch offensichtlich aggressive oder irreführende Geschäftspraktiken im Sinne der § 1a Abs. 1 bis 3 und § 2 verletzt, begeht eine Verwaltungsübertretung, wenn es sich dabei um einen weitverbreiteten Verstoß nach Art. 3 Z 3 oder einen weitverbreiteten Verstoß mit Unions-Dimension nach Art. 3 Z 4 der Verordnung (EU) Nr. 2017/2394 über die Zusammenarbeit zwischen den für die Durchsetzung der Verbraucherschutzgesetze zuständigen nationalen Behörden und zur Aufhebung der Verordnung (EG) Nr. 2006/2004, ABl. Nr L 345 vom 27.12.2017 S. 1, handelt, und kann im Rahmen einer Durchsetzungsmaßnahme nach Art. 21 der Verordnung (EU) Nr 2017/2394 mit einer Geldstrafe von bis zu 4% des im vorausgegangenen Geschäftsjahr erzielten Jahresumsatzes in den vom Verstoß betroffenen Mitgliedstaaten bestraft werden. Sind keine Informationen über den Jahresumsatz des Unternehmers verfügbar, können Geldstrafen von bis zu zwei Millionen Euro verhängt werden.
+(2) Bei der Strafbemessung nach Abs. 1 sind insbesondere folgende Kriterien zu berücksichtigen:
+- 1. Art, Schwere, Umfang und Dauer des Verstoßes;
+- 2. Maßnahmen des Unternehmers zur Minderung oder Beseitigung des Schadens, der Verbrauchern entstanden ist;
+- 3. frühere Verstöße des Unternehmers;
+- 4. vom Unternehmer aufgrund des Verstoßes erlangte finanzielle Vorteile oder vermiedene Verluste, wenn dazu die entsprechenden Daten verfügbar sind;
+- 5. Sanktionen, die gegen den Unternehmer für denselben Verstoß in grenzüberschreitenden Fällen in anderen Mitgliedstaaten verhängt wurden, sofern Informationen über solche Sanktionen im Rahmen des aufgrund der Verordnung (EU) Nr. 2017/2394 errichteten Mechanismus verfügbar sind;
+- 6. andere erschwerende oder mildernde Umstände.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR40245464","since":"2022-07-20","amended_by":"BGBl. I Nr. 110/2022"} -->
+
+§ 23. Wird in anderen als in den in § 1a Abs. 1 bis 3 und § 2 genannten Fällen von unlauteren Geschäftspraktiken nach § 1 Abs. 1 Z 2 im Rahmen einer Durchsetzungsmaßnahme nach Art. 21 der Verordnung (EU) Nr. 2017/2394 Unterlassungsexekution nach §§ 355 bis 369 EO, in der jeweils geltenden Fassung, geführt, weil ein Unternehmer eine solche unlautere Geschäftspraktik weiter anwendet, so soll die zu verhängende Geldstrafe abweichend von § 359 Abs. 1 EO bis zu 4% des im vorausgegangenen Geschäftsjahr erzielten Jahresumsatzes des Unternehmers in den vom Verstoß betroffenen Mitgliedstaaten betragen. § 22 Abs. 1 letzter Satz und Abs. 2 gelten sinngemäß.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR12033597","since":"1984-11-23"} -->
@@ -331,10 +346,10 @@ bekannt wird.
   - d) zum Schutz eines durch das Unionsrecht oder das nationale Recht anerkannten legitimen Interesses.
 
 ## § 26e
-<!-- {"label":"§ 26e","id":"NOR40212411","since":"2019-01-29","amended_by":"BGBl. I Nr. 109/2018"} -->
+<!-- {"label":"§ 26e","id":"NOR40245458","since":"2022-07-20","amended_by":"BGBl. I Nr. 110/2022"} -->
 
 **Zivilrechtliche Ansprüche zum Schutz von Geschäftsgeheimnissen, Verjährung**
-§ 26e. (1) Wer Geschäftsgeheimnisse rechtswidrig erwirbt, nutzt oder offenlegt, kann auf Unterlassung, Beseitigung und bei Verschulden auf Schadenersatz im Sinne des § 16 in Anspruch genommen werden. Darüber hinaus kann der Geschädigte etwaige durch den Rechtsverletzer erzielte Gewinne aus dem rechtswidrigen Erwerb, der rechtswidrigen Nutzung oder rechtswidrigen Offenlegung des Geschäftsgeheimnisses fordern. Zur Klage ist der Inhaber des Geschäftsgeheimnisses berechtigt.
+§ 26e. (1) Wer Geschäftsgeheimnisse rechtswidrig erwirbt, nutzt oder offenlegt, kann auf Unterlassung, Beseitigung und bei Verschulden auf Schadenersatz in Anspruch genommen werden. Darüber hinaus kann der Geschädigte vom Rechtsverletzer einen immateriellen Schadenersatz verlangen, wenn dies der Billigkeit entspricht, den entgangenen Gewinn sowie etwaige durch den Rechtsverletzer erzielte Gewinne aus dem rechtswidrigen Erwerb, der rechtswidrigen Nutzung oder rechtswidrigen Offenlegung des Geschäftsgeheimnisses fordern. Zur Klage ist der Inhaber des Geschäftsgeheimnisses berechtigt.
 (2) Unabhängig vom Nachweis der Höhe des Schadens kann der Inhaber des Geschäftsgeheimnisses als Ersatz des ihm schuldhaft zugefügten Vermögensschadens das Entgelt begehren, das ihm im Falle seiner Einwilligung in den Erwerb, die Nutzung oder Offenlegung gebührt hätte.
 (3) Auf Antrag der Person, gegen die sich ein Unterlassungs- oder Beseitigungsbegehren nach Abs. 1 richtet, kann das Gericht dem Beklagten anstelle der Unterlassung oder Beseitigung die Zahlung einer angemessenen Entschädigung für die Fortsetzung der rechtswidrigen Nutzung des Geschäftsgeheimnisses auftragen, wenn
 - 1. der Nutzer oder Offenleger erst nach Beginn der Nutzung oder Offenlegung Kenntnis von Tatsachen erlangt, aufgrund derer er wusste oder hätte wissen müssen, dass ihm das Geschäftsgeheimnis unmittelbar oder mittelbar über eine andere Person, die dieses rechtswidrig genutzt oder offengelegt hat, bekannt geworden ist,
@@ -513,12 +528,12 @@ gewerbsmäßig angeboten oder erbracht werden dürfen. Z 2 lit. d gilt nicht fü
 (2) Auf Übertretungen des Abs. 1 durch Unternehmer im Sinne des Art. 2 des Anhangs der Empfehlung der Kommission 2003/361/EG betreffend die Definition der Kleinstunternehmen sowie der kleinen und mittleren Unternehmen, ABl. Nr. L 124 vom 20.05.2003 S. 36, ist § 371c Abs. 1 und 2 GewO 1994, BGBl. I Nr. 194/1994, in der jeweils geltenden Fassung sinngemäß anzuwenden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40169935","since":"2015-04-23","amended_by":"BGBl. I Nr. 49/2015"} -->
+<!-- {"label":"§ 34","id":"NOR40245459","since":"2022-07-20","amended_by":"BGBl. I Nr. 110/2022"} -->
 
 **5. Allgemeine Bestimmungen zu den §§ 27 bis 33c**
 § 34. (1) Den in diesem Abschnitt dem Täter angedrohten Strafen unterliegt auch, wer einen anderen zu der Handlung anstiftet oder wer ihm dazu Beihilfe leistet. § 19 ist entsprechend anzuwenden.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 49/2015)
-(3) Wer den Vorschriften nach §§ 27, 28a, 29, 31 und den Verordnungen nach § 32 zuwiderhandelt, kann unbeschadet der Strafverfolgung auf Unterlassung und bei Verschulden auf Schadenersatz in Anspruch genommen werden. Der Anspruch kann nur im ordentlichen Rechtsweg geltend gemacht werden. Die §§ 14 bis 18 und 20 bis 26 sind entsprechend anzuwenden.
+(3) Wer den Vorschriften nach §§ 27, 28a, 29, 31 und den Verordnungen nach § 32 zuwiderhandelt, kann unbeschadet der Strafverfolgung auf Unterlassung und bei Verschulden auf Schadenersatz im Sinne des § 16 Abs. 2 in Anspruch genommen werden. Der Anspruch kann nur im ordentlichen Rechtsweg geltend gemacht werden. Die §§ 14 bis 18 mit Ausnahme des § 16 Abs. 1 und 20 bis 26 sind entsprechend anzuwenden.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40218110","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
@@ -581,7 +596,7 @@ gewerbsmäßig angeboten oder erbracht werden dürfen. Z 2 lit. d gilt nicht fü
 (2) Der Erlassung einer Verordnung auf Grund des zweiten Abschnittes dieses Gesetzes hat die Anhörung der Körperschaften voranzugehen, denen gesetzlich die Vertretung der in Betracht kommenden Interessen obliegt.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40218113","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 44","id":"NOR40245460","since":"2022-07-20","amended_by":"BGBl. I Nr. 110/2022"} -->
 
 **Inkrafttreten**
 § 44. (1) Die §§ 2 Abs. 1 bis 6, 28a, 29 Abs. 2 und 43 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 185/1999 treten mit 1. April 2000 in Kraft.
@@ -596,15 +611,23 @@ gewerbsmäßig angeboten oder erbracht werden dürfen. Z 2 lit. d gilt nicht fü
 (10) § 1a Abs. 4 und Z 32 des Anhanges in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2016 treten mit dem Ablauf eines Monats nach der Kundmachung in Kraft und sind auch auf Verträge anzuwenden, die vor diesem Zeitpunkt abgeschlossen wurden.
 (11) Die §§ 13, 25 Abs. 3 und 26a bis 26j in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2018 treten mit Ablauf eines Monats nach der Kundmachung in Kraft.
 (12) Die Überschrift des 6. Unterabschnitts, § 35, § 36 Abs. 1 und § 37 Abs. 1 und 3 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
+(13) Die §§ 1, 2, 2a, 7, 9, 13, 14, 14a, 16, 18, 21, 22, 23, 26e, 34, 45 und 46 sowie Z 11a und Z 23a bis 23c des Anhangs in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2022 treten mit dem der Kundmachung folgenden Tag in Kraft. §§ 22 und 23 sind auf Verstöße nach Inkrafttreten dieses Bundesgesetzes anzuwenden. § 9c samt Überschrift tritt mit dem der Kundmachung folgenden Tag außer Kraft.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40212406","since":"2018-12-29","amended_by":"BGBl. I Nr. 109/2018"} -->
+<!-- {"label":"§ 45","id":"NOR40245461","since":"2022-07-20","amended_by":"BGBl. I Nr. 110/2022"} -->
 
-**Bezugnahme auf Gemeinschaftsrecht**
+**Bezugnahme auf Unionsrecht**
 § 45. Durch dieses Bundesgesetz werden folgende Richtlinien in österreichisches Recht umgesetzt:
 - 1. Richtlinie 2005/29/EG über unlautere Geschäftspraktiken, ABl. Nr. L 149 vom 11.06.2005 S. 22.
 - 2. Richtlinie 2006/114/EG vom 12. Dezember 2006 über irreführende und vergleichende Werbung (kodifizierte Fassung), ABl. Nr. L 376 vom 27.12.2006 S. 21.
 - 3. Richtlinie 2016/943/EU über den Schutz vertraulichen Know-hows und vertraulicher Geschäftsinformationen (Geschäftsgeheimnisse) vor rechtswidrigem Erwerb sowie rechtswidriger Nutzung und Offenlegung, ABl. Nr. L 157 vom 15.06.2016 S. 1.
+- 4. Richtlinie 2019/2161/EU zur Änderung der Richtlinie 93/13/EWG und der Richtlinien 98/6/EG, 2005/29/EG und 2011/83/EU zur besseren Durchsetzung und Modernisierung der Verbraucherschutzvorschriften der Union, ABl. Nr. L 328 vom 18.12.2019 S. 7.
+
+## § 46
+<!-- {"label":"§ 46","id":"NOR40245465","since":"2022-07-20","amended_by":"BGBl. I Nr. 110/2022"} -->
+
+**Sprachliche Gleichbehandlung**
+§ 46. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf alle Geschlechter in gleicher Weise.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12161818","since":"1999-08-20"} -->
@@ -615,7 +638,7 @@ gewerbsmäßig angeboten oder erbracht werden dürfen. Z 2 lit. d gilt nicht fü
 Mit diesem Bundesgesetz werden die Richtlinie 97/7/EG über den Verbraucherschutz bei Vertragsabschlüssen im Fernabsatz, ABl. Nr. L 144 vom 4. Juni 1997, S 19, die Richtlinie 97/55/EG zur Änderung der Richtlinie 84/450/EWG über irreführende Werbung zwecks Einbeziehung der vergleichenden Werbung, ABl. Nr. L 290 vom 23. Oktober 1997, S 18, die Richtlinie 98/27/EG über Unterlassungsklagen zum Schutz der Verbraucherinteressen, ABl. Nr. L 166 vom 11. Juni 1998, S 51, und die Richtlinie 99/34/EG zur Änderung der Richtlinie 85/374/EWG des Rates zur Angleichung der Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Haftung für fehlerhafte Produkte umgesetzt.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40187731","since":"2016-12-31","amended_by":"BGBl. I Nr. 99/2016"} -->
+<!-- {"label":"Anl. 1","id":"NOR40245462","since":"2022-07-20","amended_by":"BGBl. I Nr. 110/2022"} -->
 
 **Anhang**
 **Geschäftspraktiken, die unter allen Umständen als unlauter gelten**
@@ -635,6 +658,7 @@ in der Absicht, stattdessen ein anderes Produkt abzusetzen („bait-and-switch�
 - 9. Die unrichtige Behauptung oder anderweitiges Herbeiführen des unrichtigen Eindrucks, ein Produkt könne rechtmäßig verkauft werden.
 - 10. Den Verbrauchern gesetzlich zugestandene Rechte werden als Besonderheit des Angebots des Unternehmens präsentiert.
 - 11. Redaktionelle Inhalte werden in Medien zu Zwecken der Verkaufsförderung eingesetzt und das Unternehmen hat diese Verkaufsförderung bezahlt, ohne dass dies aus dem Inhalt oder aus für den Verbraucher klar erkennbaren Bildern und Tönen eindeutig hervorgehen würde (als Information getarnte Werbung).
+- 11a. Die Anzeige von Suchergebnissen aufgrund der Online-Suchanfrage eines Verbrauchers ohne dass etwaige bezahlte Werbung oder spezielle Zahlungen, die dazu dienen, ein höheres Ranking der jeweiligen Produkte im Rahmen der Suchergebnisse zu erreichen, eindeutig offengelegt werden.
 - 12. Die unrichtige Behauptung über die Art und das Ausmaß der Gefahr für die persönliche Sicherheit des Umworbenen oder seiner Familie für den Fall, dass er das Produkt nicht kauft.
 - 13. Die Werbung für ein Produkt, das einem Produkt eines bestimmten Herstellers ähnlich ist, in einer Weise, die den Umworbenen absichtlich dazu verleitet, zu glauben, das Produkt sei von jenem Hersteller hergestellt worden, obwohl dies nicht der Fall ist.
 - 14. Einführung, Betrieb oder Förderung eines Schneeballsystems zur Verkaufsförderung, bei dem der Verbraucher die Möglichkeit vor Augen hat, eine Vergütung zu erzielen, die überwiegend durch das Einführen neuer Verbraucher in ein solches System und weniger durch den Verkauf oder Verbrauch von Produkten zu erzielen ist.
@@ -647,6 +671,9 @@ in der Absicht, stattdessen ein anderes Produkt abzusetzen („bait-and-switch�
 - 21. Die Beifügung einer Rechnung oder eines ähnlichen Dokuments mit einer Zahlungsaufforderung zu Werbematerialien, die dem Umworbenen den unrichtigen Eindruck vermittelt, dass er das beworbene Produkt bereits bestellt habe.
 - 22. Die unrichtige Behauptung oder Erwecken des unrichtigen Eindrucks, dass der Händler nicht für die Zwecke seines Handels, Geschäfts, Gewerbes oder Berufs handelt, oder fälschliches Auftreten als Verbraucher.
 - 23. Das Erwecken des unrichtigen Eindrucks, dass der Kundendienst im Zusammenhang mit einem Produkt in einem anderen Mitgliedstaat verfügbar sei als demjenigen, in dem das Produkt verkauft wird.
+- 23a. Der Wiederverkauf von Eintrittskarten für Veranstaltungen an Verbraucher, wenn der Unternehmer diese Eintrittskarten unter Verwendung automatisierter Verfahren erworben hat, die dazu dienen, Beschränkungen in Bezug auf die Zahl der von einer Person zu erwerbenden Eintrittskarten oder andere für den Verkauf der Eintrittskarten geltende Regeln zu umgehen.
+- 23b. Die Behauptung, dass Bewertungen eines Produkts von Verbrauchern stammen, die das Produkt tatsächlich verwendet oder erworben haben, ohne dass angemessene und verhältnismäßige Schritte unternommen wurden, um zu prüfen, ob die Bewertungen wirklich von solchen Verbrauchern stammen.
+- 23c. Die Abgabe gefälschter Bewertungen oder Empfehlungen von Verbrauchern oder die Erteilung des Auftrags an andere juristische oder natürliche Personen, gefälschte Bewertungen oder Empfehlungen von Verbrauchern abzugeben, sowie die falsche Darstellung von Verbraucherbewertungen oder Empfehlungen in sozialen Medien zu Zwecken der Verkaufsförderung.
 **Aggressive Geschäftspraktiken**
 - 24. Das Erwecken des Eindrucks, der Umworbene könne die Räumlichkeiten ohne Vertragsabschluss nicht verlassen.
 - 25. Die Nichtbeachtung der Aufforderung des Verbrauchers bei persönlichen Besuchen in dessen Wohnung, diese zu verlassen bzw. nicht zurückzukehren, außer in Fällen und in den Grenzen, in denen dies gerechtfertigt ist, um eine vertragliche Verpflichtung durchzusetzen.
