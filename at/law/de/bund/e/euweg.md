@@ -13,12 +13,12 @@ language_status: "official"
 # Europa-Wählerevidenzgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40190975","since":"2018-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 1","id":"NOR40245569","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
 **Führung der Europa-Wählerevidenz**
 § 1. (1) In jeder Gemeinde ist eine ständige Europa-Wählerevidenz zu führen. Die Europa-Wählerevidenz dient als Grundlage für die vor einer Wahl zum Europäischen Parlament anzulegenden Verzeichnisse.
 (2) Die Führung der Europa-Wählerevidenz obliegt den Gemeinden im übertragenen Wirkungsbereich. Die Europa-Wählerevidenz ist innerhalb der Gemeinden gegebenenfalls nach Regionalwahlkreisen, Ortschaften, Straßen und Hausnummern, wenn aber eine Gemeinde in Wahlsprengel eingeteilt ist, auch nach Wahlsprengeln zu gliedern. Die Wahlberechtigten sind nach dem Namensalphabet, in Gemeinden, die in Wahlsprengel eingeteilt sind, auch nach dem Hauptwohnsitz (Wohnung, Wahlsprengel) zu erfassen.
-(3) Die Europa-Wählerevidenz ist im Zentralen Wählerregister – ZeWaeR (§ 4 Abs. 1 des Wählerevidenzgesetzes 2015 – WEviG, BGBl. I Nr. 106/2016) zu führen. Die Datensätze haben für jede darin erfasste Person die für die Durchführung einer Wahl zum Europäischen Parlament erforderlichen Angaben, das sind Familiennamen, Vornamen, akademische Grade, Geschlecht, Geburtsdatum, Staatsangehörigkeit und Hauptwohnsitz sowie das entsprechende bereichsspezifische Personenkennzeichen (§§ 9 ff des EGovernment-Gesetzes – E-GovG, BGBl. I Nr. 10/2004) zu enthalten. Für die Österreicher mit Hauptwohnsitz im Ausland ist nach Möglichkeit die sich aus den für die Eintragung maßgebend gewesenen Lebensbeziehungen (§ 4 Abs. 1 und 2) ergebende Adresse zu erfassen. Bei im Ausland lebenden Wahlberechtigten ist nach Möglichkeit auch die E-Mail-Adresse zu erfassen.
+(3) Die Europa-Wählerevidenz ist im Zentralen Wählerregister – ZeWaeR (§ 4 Abs. 1 des Wählerevidenzgesetzes 2015 – WEviG, BGBl. I Nr. 106/2016) zu führen. Die Datensätze haben für jede darin erfasste Person die für die Durchführung einer Wahl zum Europäischen Parlament erforderlichen Angaben, das sind Familiennamen, Vornamen, akademische Grade, Geburtsdatum, Staatsangehörigkeit und Hauptwohnsitz sowie das entsprechende bereichsspezifische Personenkennzeichen (§§ 9 ff des EGovernment-Gesetzes – E-GovG, BGBl. I Nr. 10/2004) zu enthalten. Für die Österreicher mit Hauptwohnsitz im Ausland ist nach Möglichkeit die sich aus den für die Eintragung maßgebend gewesenen Lebensbeziehungen (§ 4 Abs. 1 und 2) ergebende Adresse zu erfassen. Bei im Ausland lebenden Wahlberechtigten ist nach Möglichkeit auch die E-Mail-Adresse zu erfassen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40188410","since":"2018-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
@@ -180,19 +180,19 @@ gemäß BGBl. II Nr. 94/2026 ab 1.5.2026: 0,54 Euro)
 § 17. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40201526","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 18","id":"NOR40245570","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
-**Übergangsbestimmung**
-§ 18. Der Bund hat pro zum 31. Dezember 2016 und zum 31. Dezember 2017 erfasstem Unionsbürger, der nicht die österreichische Staatsangehörigkeit besitzt, eine Pauschalentschädigung in der Höhe von jeweils 0,50 Euro zu leisten.
+**Sprachliche Gleichbehandlung**
+§ 18. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf alle Geschlechter in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40088152","since":"2007-07-01","amended_by":"BGBl. I Nr. 28/2007"} -->
+<!-- {"label":"§ 19","id":"NOR40245571","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
 **Vollziehung**
-§ 19. Mit der Vollziehung des Bundesgesetzes ist der Bundesminister für Inneres, hinsichtlich des § 3 im Einvernehmen mit dem Bundesminister für Justiz und hinsichtlich der §§ 5 und 13 Abs. 7 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten betraut. Die Vollziehung des § 16 Abs. 2 fällt in die Zuständigkeit des Bundesministers für Finanzen.
+§ 19. Mit der Vollziehung des Bundesgesetzes ist der Bundesminister für Inneres, hinsichtlich des § 1 Abs. 3 im Einvernehmen mit dem Bundesminister für Arbeit und Wirtschaft, hinsichtlich des § 3 im Einvernehmen mit dem Bundesminister für Justiz und hinsichtlich der §§ 5 und 13 Abs. 7 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten betraut. Die Vollziehung des § 16 Abs. 2 fällt in die Zuständigkeit des Bundesministers für Finanzen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40203077","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 20","id":"NOR40245572","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
 **Inkrafttreten**
 § 20. (1) Die §§ 7 Abs. 4 und 12 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001, treten mit 1. Jänner 2002 in Kraft.
@@ -207,7 +207,8 @@ gemäß BGBl. II Nr. 94/2026 ab 1.5.2026: 0,54 Euro)
 (10) Die §§ 6 Abs. 2, 11 Abs. 1, 13 sowie 20 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2015 treten mit 1. Jänner 2016 in Kraft.
 (11) § 1, § 2 Abs. 1 bis 3 und 8, § 4 Abs. 1 und 5, § 6, § 7 Abs. 1 und 3, § 10 Abs. 3, § 12 Abs. 2, § 13, § 15 Abs. 1 und 2, § 16 Abs. 1 und § 18 in der Fassung BGBl. I Nr. 106/2016 treten mit 1. Jänner 2018 in Kraft. § 15 Abs. 5 in der Fassung BGBl. I Nr. 106/2016 tritt mit 31. Dezember 2017 außer Kraft.
 (12) § 18 samt Überschrift und Eintrag im Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2018 tritt mit Ablauf des Tages der Kundmachung in Kraft.
-(12) § 6 Abs. 2 sowie § 13 Abs. 4 und 5 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.
+(13) § 6 Abs. 2 sowie § 13 Abs. 4 und 5 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.
+(14) § 1 Abs. 3, § 18 samt Überschrift und Eintrag im Inhaltsverzeichnis, § 19 sowie die Absatzbezeichnung „(13)“ des bisherigen § 20 Abs. 12 in der Fassung des Wahlrechtsänderungsgesetzes 2022, BGBl. I Nr. 101/2022, treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40116136","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->

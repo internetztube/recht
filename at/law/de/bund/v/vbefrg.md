@@ -38,9 +38,9 @@ language_status: "official"
 § 4. Zur Durchführung der Volksbefragung sind nach Maßgabe dieses Bundesgesetzes die Sprengelwahlbehörden, Gemeindewahlbehörden, Bezirkswahlbehörden, Landeswahlbehörden und die Bundeswahlbehörde berufen, die nach den Bestimmungen der Nationalrats-Wahlordnung 1992 – NRWO, BGBl. Nr. 471, jeweils im Amt sind. Im Übrigen sind auf diese Wahlbehörden die einschlägigen Bestimmungen der NRWO, einschließlich der Bestimmungen über die internationale Wahlbeobachtung (insbesondere § 20a NRWO) sowie über Änderungen bei den Gebieten der Stimmbezirke (§ 127 NRWO), sinngemäß anzuwenden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40116218","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
+<!-- {"label":"§ 5","id":"NOR40245550","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
-§ 5. Stimmberechtigt sind alle Männer und Frauen, die am Tag der Befragung das Wahlrecht zum Nationalrat besitzen.
+§ 5. Stimmberechtigt sind alle Personen, die am Tag der Befragung das Wahlrecht zum Nationalrat besitzen.
 
 ## § 5a
 <!-- {"label":"§ 5a","id":"NOR40088215","since":"2007-07-01","amended_by":"BGBl. I Nr. 28/2007"} -->
@@ -160,15 +160,16 @@ gemäß BGBl. II Nr. 131/2022 ab 1.4.2022 0,77 Euro
 gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 0,86 Euro)
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40202844","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 20","id":"NOR40245551","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
 § 20. (1) Sofortmeldungen können nach Maßgabe der zur Verfügung stehenden technischen Mittel erfolgen, wenn hierdurch die schnellste Art der Übermittlung gewährleistet ist.
 (2) Die im Verfahren nach diesem Bundesgesetz erforderlichen Eingaben und sonstigen Schriften sind von den Verwaltungsabgaben des Bundes befreit.
 (3) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (4) Hinsichtlich der Verarbeitung personenbezogener Daten nach diesem Bundesgesetz besteht kein Widerspruchsrecht gemäß Art. 21 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, sowie kein Recht auf Einschränkung der Verarbeitung gemäß Art. 18 der Datenschutz-Grundverordnung. Darüber sind die Betroffenen in geeigneter Weise zu informieren.
+(5) Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf alle Geschlechter in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40202845","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 21","id":"NOR40245552","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
 § 21. (1) Mit der Vollziehung des § 2 Abs. 2 ist die Bundesregierung, mit der Vollziehung der übrigen Bestimmungen ist der Bundesminister für Inneres betraut; die Vollziehung des § 20 fällt bezüglich der Bundesverwaltungsabgaben in die Zuständigkeit des Bundesministers für Finanzen.
 (2) § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
@@ -180,12 +181,13 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 0,86 Euro)
 (8) § 6 Abs. 2 und § 6 Abs. 3 lit. c und die Anlage 3 in der Fassung BGBl. I Nr. 115/2013 treten mit 1. Jänner 2014 in Kraft.
 (9) § 6 und § 20 Abs. 1 in der Fassung BGBl. I Nr. 106/2016 treten mit 1. Jänner 2018 in Kraft.
 (10) § 6 Abs. 3 und § 20 Abs. 4 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
+(11) § 5, § 20 Abs. 5 sowie die Anlage 1 in der Fassung des Wahlrechtsänderungsgesetzes 2022, BGBl. I Nr. 101/2022, treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40129443","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
+<!-- {"label":"Anl. 1","id":"NOR40245553","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
 **Anlage 1**
-/Dokumente/Bundesnormen/NOR40129443/image001.jpg
+/Dokumente/Bundesnormen/NOR40245553/hauptdokument.img1is.png
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR12012813","since":"1989-07-01"} -->

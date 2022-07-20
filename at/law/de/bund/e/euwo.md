@@ -102,10 +102,10 @@ language_status: "official"
 (8) Der Bundesminister für europäische und internationale Angelegenheiten kann bei Zuwiderhandlung Wahlbeobachtern oder deren Begleitpersonen die gemäß Abs. 2 erteilte Akkreditierung entziehen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40087974","since":"2007-07-01","amended_by":"BGBl. I Nr. 28/2007"} -->
+<!-- {"label":"§ 10","id":"NOR40245521","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
 **Aktives Wahlrecht**
-§ 10. Wahlberechtigt sind alle Männer und Frauen, die am Stichtag die Voraussetzungen für eine Eintragung in die Europa-Wählerevidenz (§ 2 des Europa-Wählerevidenzgesetzes – EuWEG, BGBl. Nr. 118/1996) erfüllen und am Tag der Wahl das 16. Lebensjahr vollendet haben.
+§ 10. Wahlberechtigt sind alle Personen, die am Stichtag die Voraussetzungen für eine Eintragung in die Europa-Wählerevidenz (§ 2 des Europa-Wählerevidenzgesetzes – EuWEG, BGBl. Nr. 118/1996) erfüllen und am Tag der Wahl das 16. Lebensjahr vollendet haben.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40202829","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
@@ -202,11 +202,11 @@ language_status: "official"
 (2) Das abgeschlossene Wählerverzeichnis ist der Wahl unter Beifügung der gemäß § 28 Abs. 1 vorgenommenen Vermerke zugrunde zu legen. Zu diesem Zweck ist nach Ablauf der im § 27 Abs. 1 vorgesehenen Frist ein aktualisierter Ausdruck des Wählerverzeichnisses herzustellen, bei dem in der Rubrik „Anmerkung“ bei den Namen jener Wähler, für die eine Wahlkarte ausgestellt worden ist, das Wort „Wahlkarte“ aufzuscheinen hat und überdies die Zeilen, in denen dieses Wort aufscheint, z. B. durch Kursivschrift, Fettdruck oder Farbdruck besonders hervorgehoben sind.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40152894","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
+<!-- {"label":"§ 23","id":"NOR40245522","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
 **Berichte über die Zahl der Wahlberechtigten**
-§ 23. (1) Vor Auflegung des Wählerverzeichnisses (§ 13) haben die Bezirkswahlbehörden die Zahl der wahlberechtigten Personen im Stimmbezirk, getrennt nach Männern und Frauen, der Landeswahlbehörde und diese für den Bereich des Bundeslandes der Bundeswahlbehörde auf die schnellste Art bekanntzugeben (Sofortmeldung).
-(2) Desgleichen sind auch die Änderungen der Zahl der wahlberechtigten Personen, die sich durch das Berichtigungs- und Beschwerdeverfahren ergeben, nach Abschluß des Wählerverzeichnisses der Landeswahlbehörde, und von dieser unverzüglich der Bundeswahlbehörde zu berichten.
+§ 23. (1) Am zwanzigsten Tag nach dem Stichtag hat die Bundeswahlbehörde die Zahl der wahlberechtigten Personen, gegliedert nach Ländern, Regionalwahlkreisen, Stimmbezirken und Gemeinden unter Heranziehung der Daten des ZeWaeR zu veröffentlichen.
+(2) Desgleichen hat die Bundeswahlbehörde nach Abschluss der Wählerverzeichnisse sowie am zweiten Tag vor dem Wahltag vorzugehen.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40190986","since":"2018-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
@@ -270,12 +270,12 @@ language_status: "official"
 (2) Ist nach anderen gesetzlichen Bestimmungen der Eintritt von Rechtsfolgen ausgeschlossen, sind die Rechtsfolgen erloschen oder sind dem Verurteilten alle Rechtsfolgen nachgesehen worden, so ist er auch von der Wählbarkeit nicht ausgeschlossen. Wird die bedingte Nachsicht widerrufen, so tritt mit dem Tag der Rechtskraft dieses Beschlusses der Ausschluss von der Wählbarkeit ein.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40190987","since":"2018-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 30","id":"NOR40245523","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
 **Einbringung, erste Überprüfung und Unterstützung der Wahlvorschläge**
 § 30. (1) Eine wahlwerbende Partei hat ihren Wahlvorschlag spätestens am vierundvierzigsten Tag vor dem Wahltag bis 17 Uhr der Bundeswahlbehörde vorzulegen. Der Bundeswahlleiter hat nach sofortiger Überprüfung des Wahlvorschlags auf offensichtliche Mängel auf diesem den Tag und die Uhrzeit seines Einlangens zu vermerken. Fallen dem Bundeswahlleiter an einem rechtzeitig vorgelegten Wahlvorschlag offensichtliche Mängel auf, so hat der Bundeswahlleiter der wahlwerbenden Partei über ihr Verlangen die Möglichkeit zur Verbesserung einzuräumen, wobei die Wiedervorlage des verbesserten Wahlvorschlags gleichfalls innerhalb der für die Einbringung von Wahlvorschlägen vorgeschriebenen Frist erfolgen muß, und erst danach den Eingangsvermerk anzubringen.
 (2) Der Wahlvorschlag muss von wenigstens drei Abgeordneten zum Nationalrat oder von wenigstens einem auf Grund dieses Bundesgesetzes bei der letzten Wahl zum Europäischen Parlament gewählten Mitglied unterschrieben oder von 2 600 Personen, die am Stichtag in der Europa-Wählerevidenz eingetragen und wahlberechtigt (§ 10) waren, unterstützt sein; hat ein Abgeordneter oder ein Mitglied mehrere Wahlvorschläge unterschrieben, so ist nur jene Unterschrift gültig, die sich auf dem ersteingebrachten Antrag befindet. Dem Wahlvorschlag sind die nach Muster Anlage 3 ausgefüllten und gemäß Abs. 3 eigenhändig unterschriebenen Unterstützungserklärungen anzuschließen.
-(3) Die Unterstützungserklärung hat die Bestätigung der Gemeinde zu enthalten, dass die in der Erklärung genannte Person am Stichtag in der Europa-Wählerevidenz eingetragen und wahlberechtigt (§ 10) war. Diese Bestätigung ist von der Gemeinde nur dann zu erteilen, wenn die in der Erklärung genannte Person vor der zur Führung der Europa-Wählerevidenz zuständigen Gemeindebehörde persönlich erscheint, ihre Identität durch ein mit Lichtbild ausgestattetes Identitätsdokument (zum Beispiel Personalausweise, Pässe und Führerscheine) nachgewiesen hat, die Unterstützungserklärung die Angaben über Vornamen, Familiennamen, Geburtsdatum und Wohnadresse sowie die Namen der zu unterstützenden wahlwerbenden Partei enthält und die eigenhändige Unterschrift der in der Unterstützungserklärung genannten Person vor der Gemeindebehörde geleistet wurde.
+(3) Die Unterstützungserklärung hat die Bestätigung der Gemeinde zu enthalten, dass die in der Erklärung genannte Person am Stichtag in der Europa-Wählerevidenz eingetragen und wahlberechtigt (§ 10) war. Diese Bestätigung ist von der Gemeinde nur dann zu erteilen, wenn die in der Erklärung genannte Person vor der zur Führung der Europa-Wählerevidenz zuständigen Gemeindebehörde persönlich erscheint, ihre Identität durch ein mit Lichtbild ausgestattetes Identitätsdokument (zum Beispiel Personalausweise, Pässe und Führerscheine) nachgewiesen hat, die Unterstützungserklärung die Angaben über Vornamen, Familiennamen, Geburtsdatum und Wohnort sowie die Bezeichnung der zu unterstützenden wahlwerbenden Partei enthält und die eigenhändige Unterschrift der in der Unterstützungserklärung genannten Person vor der Gemeindebehörde geleistet wurde.
 (4) Die Gemeinden sind verpflichtet, eine Bestätigung gemäß Abs. 3 unverzüglich und ohne Einhebung von Verwaltungsabgaben, sonstigen Abgaben oder Gebühren auszufertigen. Die Gemeinden haben Vermerke, die sie zur Verhinderung einer doppelten oder mehrfachen Erteilung einer Bestätigung gemäß Abs. 3 getätigt haben, unverzüglich zu löschen, wenn das Ergebnis der Wahl unanfechtbar feststeht.
 (5) Eine Bestätigung gemäß Abs. 3 darf für eine Person nur einmal ausgestellt werden.
 
@@ -350,17 +350,18 @@ language_status: "official"
 § 38. Wird ein Wahlvorschlag nicht veröffentlicht, so ist der Kostenbeitrag (§ 31 Abs. 5) zurückzuerstatten.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40202832","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 39","id":"NOR40245524","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
 **Gemeinde als Wahlort, Verfügungen der Gemeindewahlbehörden oder des Magistrats der Stadt Wien, Wahlzeit**
 § 39. (1) Jede Gemeinde ist Wahlort.
 (2) Außerhalb Wiens bestimmen die Gemeindewahlbehörden, ob eine Gemeinde gemäß § 40 in Wahlsprengel einzuteilen ist. Die Gemeindewahlbehörden, in Wien der Magistrat, setzen die Wahlsprengel fest und bestimmen nach Maßgabe der folgenden Vorschriften auch die zugehörigen Wahllokale, die im § 45 Abs. 1 vorgesehenen Verbotszonen und die Wahlzeit. Das Ende der Wahlzeit darf nicht später als auf 17.00 Uhr festgelegt werden. Die Wahlsprengel, Wahllokale, Verbotszonen und die Wahlzeit sind spätestens am dreißigsten Tag vor dem Wahltag festzusetzen.
-(3) Die Wahlzeit ist unter Beachtung des Abs. 2 so festzusetzen, daß die Ausübung des Wahlrechts für alle Wähler gesichert ist.
+(3) Die Wahlzeit ist unter Beachtung des Abs. 2 so festzusetzen, daß die Ausübung des Wahlrechts für alle wahlberechtigte Personen gesichert ist.
 (4) Die getroffenen Verfügungen sind von der Gemeinde unverzüglich ortsüblich, jedenfalls aber auch durch Anschlag am Gebäude des Wahllokals kundzumachen. In der Kundmachung ist auch an das im § 45 ausgesprochene Verbot der Wahlwerbung, der Ansammlungen und des Waffentragens zu erinnern und darauf hinzuweisen, dass Übertretungen dieser Verbote bestraft werden.
-(5) Die Gemeindewahlbehörden, in Wien der Magistrat, haben zugleich mit der Festsetzung der besonderen Wahlsprengel auch zu bestimmen, wie viele besondere Wahlbehörden gemäß § 59 eingerichtet werden. Diese Verfügung ist ortsüblich kundzumachen.
-(6) Nach Maßgabe der technischen Möglichkeiten ist vorzusehen, daß in jeder Gemeinde, in Wien in jedem Bezirk, zumindest ein für Körperbehinderte barrierefrei erreichbares Wahllokal vorhanden ist. Für blinde und schwer sehbehinderte Wähler sind nach Maßgabe der technischen Möglichkeiten geeignete Leitsysteme vorzusehen.
-(7) Die von der Gemeindewahlbehörde getroffenen Verfügungen, insbesondere jene, die die Orte der Wahllokale und die Wahlzeit betreffen, sind unverzüglich im Weg der Bezirkswahlbehörden an die Landeswahlbehörden weiterzuleiten. Spätestens am dreizehnten Tag vor der Wahl haben die Länder die so gesammelten Daten der Bundeswahlbehörde auf elektronischem Weg zu übermitteln.
-(8) Die Bundeswahlbehörde hat die ihr gemäß Abs. 7 übermittelten Daten spätestens am neunten Tag vor der Wahl in einem elektronischen Dateisystem zusammen zu fassen und dem Bundesministerium für europäische und internationale Angelegenheiten zur Weiterleitung an die im Bereich der OSZE für die Durchführung der Wahlbeobachtung zuständige Stelle zu übermitteln.
+(5) Im Einzelfall können auch in einer angrenzenden Gemeinde im Landeswahlkreis Wahllokale eingerichtet werden, wenn dadurch den wahlberechtigten Personen die Ausübung des Wahlrechts wesentlich erleichtert wird. In diesem Fall hat die Gemeindewahlbehörde dieser Gemeinde die im § 45 Abs. 1 vorgesehenen Verbotszonen festzusetzen. Bei der Bestimmung der Wahllokale sowie der Verbotszonen haben beide Gemeindewahlbehörden das Einvernehmen herzustellen.
+(6) Die Gemeindewahlbehörden, in Wien der Magistrat, haben zugleich mit der Festsetzung der besonderen Wahlsprengel auch zu bestimmen, wie viele besondere Wahlbehörden gemäß § 59 eingerichtet werden. Diese Verfügung ist ortsüblich kundzumachen.
+(7) Nach Maßgabe der technischen Möglichkeiten ist vorzusehen, daß in jeder Gemeinde, in Wien in jedem Bezirk, zumindest ein für Körperbehinderte barrierefrei erreichbares Wahllokal vorhanden ist. Für blinde und schwer sehbehinderte wahlberechtigte Personen sind nach Maßgabe der technischen Möglichkeiten geeignete Leitsysteme vorzusehen.
+(8) Die von der Gemeindewahlbehörde getroffenen Verfügungen, insbesondere jene, die die Orte der Wahllokale und die Wahlzeit betreffen, sind unverzüglich im Weg der Bezirkswahlbehörden an die Landeswahlbehörden weiterzuleiten. Spätestens am dreizehnten Tag vor der Wahl haben die Länder die so gesammelten Daten der Bundeswahlbehörde auf elektronischem Weg zu übermitteln.
+(9) Die Bundeswahlbehörde hat die ihr gemäß Abs. 7 übermittelten Daten spätestens am neunten Tag vor der Wahl in einem elektronischen Dateisystem zusammen zu fassen und dem Bundesministerium für europäische und internationale Angelegenheiten zur Weiterleitung an die im Bereich der OSZE für die Durchführung der Wahlbeobachtung zuständige Stelle zu übermitteln.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR12015694","since":"1996-03-15"} -->
@@ -497,11 +498,11 @@ language_status: "official"
 - 6. Bei Ausfall einer der das elektronisch geführte Abstimmungsverzeichnis unterstützenden EDV-Komponenten ist die Wahlhandlung zu unterbrechen. Die nicht auf zuvor erstellten Ausdrucken aufscheinenden Namen der Wahlberechtigten sind anhand des Wählerverzeichnisses zu rekonstruieren und in ein Abstimmungsverzeichnis in Papierform (Muster Anlage 4) einzutragen. Danach ist die Wahlhandlung ohne Heranziehung des elektronisch geführten Abstimmungsverzeichnisses fortzusetzen.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40152898","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
+<!-- {"label":"§ 55","id":"NOR40245525","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
 **Vermerke im Abstimmungsverzeichnis und im Wählerverzeichnis durch die Wahlbehörde**
 § 55. (1) Der Name des Wählers, der seine Stimme abgibt, wird von einem Beisitzer in das Abstimmungsverzeichnis unter fortlaufender Zahl und unter Beisetzung der fortlaufenden Zahl des Wählerverzeichnisses eingetragen oder dementsprechend in einem elektronischen geführten Abstimmungsverzeichnis erfasst. Gleichzeitig wird sein Name von einem zweiten Beisitzer im Wählerverzeichnis abgestrichen.
-(2) Die fortlaufende Zahl des Abstimmungsverzeichnisses wird von dem zweiten Beisitzer in der Rubrik „Abgegebene Stimme“ des Wählerverzeichnisses an entsprechender Stelle (männliche, weibliche Wahlberechtigte) vermerkt.
+(2) Die fortlaufende Zahl des Abstimmungsverzeichnisses wird von dem zweiten Beisitzer in der Rubrik „Abgegebene Stimme“ des Wählerverzeichnisses an entsprechender Stelle vermerkt.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR40161133","since":"2014-02-18","amended_by":"BGBl. I Nr. 9/2014"} -->
@@ -640,13 +641,14 @@ language_status: "official"
 (7) Die gemäß § 56 Abs. 3 entgegengenommenen Wahlkarten, die zur Stimmabgabe mittels Briefwahl verwendet worden sind, sind vorab an die übergeordnete Bezirkswahlbehörde zu übermitteln, wenn nicht sichergestellt ist, dass sie am ersten Tag nach dem Wahltag vor 9.00 Uhr mit der Niederschrift einlangen.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40129413","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
+<!-- {"label":"§ 68","id":"NOR40245526","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
 **Zusammenrechnung der Sprengelergebnisse außerhalb von Wien**
 § 68. (1) In Gemeinden außerhalb von Wien, die in Wahlsprengel eingeteilt sind, haben die Gemeindewahlbehörden die ihnen von den Sprengelwahlbehörden gemäß § 66 Abs. 4 bekanntgegebenen Ergebnisse für den Gesamtbereich der Gemeinde zusammenzurechnen und die so ermittelten Feststellungen der Bezirkswahlbehörde unverzüglich auf die schnellste Art, gegebenenfalls durch Boten, bekanntzugeben (Sofortmeldung).
 (2) Die Sprengelwahlbehörden in den im Abs. 1 bezeichneten Gemeinden haben die Wahlakten verschlossen und womöglich im versiegelten Umschlag der Gemeindewahlbehörde zu übermitteln. Die Gemeindewahlbehörden haben die von den Sprengelwahlbehörden gemäß § 66 Abs. 3 vorgenommenen Feststellungen auf Grund der Niederschriften rechnerisch zu überprüfen, für den gesamten Bereich der Gemeinde zusammenzurechnen und in einer Niederschrift zu beurkunden. Hierbei haben sie aufgrund der Vorzugsstimmenprotokolle der Sprengelwahlbehörden für jeden Bewerber eines veröffentlichten Wahlvorschlages die auf ihn entfallenden Vorzugsstimmen zu ermitteln und für den Bereich der Gemeinde in Vorzugsstimmenprotokollen festzuhalten. Für die Niederschrift gilt § 67 Abs. 2 Z 1 bis 6, 8, 9 und 10 sinngemäß. Die Niederschrift hat insbesondere das Gesamtergebnis der Wahl für den Bereich der Gemeinde in der im § 66 Abs. 3 gegliederten Form zu enthalten.
 (3) Den Niederschriften der im Abs. 1 bezeichneten Gemeindewahlbehörden sind die Wahlakten der Sprengelwahlbehörden als Beilage anzuschließen. Sie bilden in diesen Gemeinden den Wahlakt der Gemeindewahlbehörde.
 (4) Die Niederschrift ist von den Mitgliedern der Gemeindewahlbehörde zu unterfertigen. Wird sie nicht von allen Mitgliedern unterfertigt, so ist der Grund hierfür anzugeben.
+(5) In Gemeinden, die in Wahlsprengel eingeteilt sind, haben die Gemeindewahlbehörden, in Statutarstädten ausgenommen Wien die Bezirkswahlbehörden, dafür Sorge zu tragen, dass die Stimmenergebnisse der Gemeinde, gegliedert nach den Ergebnissen der Wahlsprengel, nach Schließung des letzten Wahllokals im Bundesgebiet auf ortsübliche Weise, jedenfalls im Internet, veröffentlicht werden.
 
 ## § 69
 <!-- {"label":"§ 69","id":"NOR40104418","since":"2009-03-07","amended_by":"BGBl. I Nr. 11/2009"} -->
@@ -719,10 +721,10 @@ language_status: "official"
 (3) Auf Wunsch hat der Bundeswahlleiter allenfalls anwesenden Wahlbeobachtern (§ 9a Abs. 1) eine von ihm unterfertigte Zusammenstellung des Stimmenergebnisses der Wahlbehörde auszufolgen.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40161139","since":"2014-02-18","amended_by":"BGBl. I Nr. 9/2014"} -->
+<!-- {"label":"§ 76","id":"NOR40245527","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
 **Ermittlungen der Landeswahlbehörde**
-§ 76. (1) Die Landeswahlbehörde hat auf Grund der ihr gemäß § 72 Abs. 5 übermittelten Wahlakten die von den Bezirkswahlbehörden festgestellten Wahlergebnisse der Stimmbezirke auf etwaige Irrtümer in den zahlenmäßigen Ergebnissen zu überprüfen, diese erforderlichenfalls richtigzustellen, und die von der Bundeswahlbehörde für die Regionalwahlkreise und den Landeswahlkreis gemäß § 75 nur vorläufig getroffenen Feststellungen nunmehr endgültig zu ermitteln und unverzüglich auf die schnellste Art der Bundeswahlbehörde bekanntzugeben (Sofortmeldung).
+§ 76. (1) Die Landeswahlbehörde hat auf Grund der ihr gemäß § 72 Abs. 5 übermittelten Wahlakten die von den Bezirkswahlbehörden festgestellten Wahlergebnisse der Stimmbezirke auf etwaige Irrtümer in den zahlenmäßigen Ergebnissen zu überprüfen, diese erforderlichenfalls richtigzustellen, und die von der Bundeswahlbehörde für die Regionalwahlkreise und den Landeswahlkreis gemäß § 75 nur vorläufig getroffenen Feststellungen nunmehr endgültig zu ermitteln und unverzüglich auf die schnellste Art der Bundeswahlbehörde bekanntzugeben (Sofortmeldung). Die Landeswahlbehörde in Wien hat die Stimmenergebnisse, gegliedert nach den Ergebnissen der Wahlsprengel und Stimmbezirke, auf ortsübliche Weise, jedenfalls im Internet, zu veröffentlichen.
 (2) Die Landeswahlbehörde hat das Wahlergebnis in einer Niederschrift zu verzeichnen.
 (3) Die Niederschrift hat mindestens zu enthalten:
 - 1. die Bezeichnung des Landeswahlkreises, den Ort und die Zeit der Amtshandlung;
@@ -837,10 +839,10 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 § 86. Die durch dieses Bundesgesetz unmittelbar veranlassten Schriften sind von den Verwaltungsabgaben des Bundes befreit.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40137371","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
+<!-- {"label":"§ 87","id":"NOR40245528","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
-**Weibliche Form der Funktionsbezeichnungen**
-§ 87. Wenn Funktionen nach diesem Bundesgesetz von Frauen ausgeübt werden, so kann die weibliche Form der Bezeichnung, die für die jeweilige Funktion vorgesehen ist, verwendet werden.
+**Sprachliche Gleichbehandlung**
+§ 87. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf alle Geschlechter in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 88
 <!-- {"label":"§ 88","id":"NOR12015742","since":"1996-03-15"} -->
@@ -849,13 +851,13 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 § 88. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer geltenden Fassung anzuwenden.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40129418","since":"2011-07-08","amended_by":"BGBl. I Nr. 43/2011"} -->
+<!-- {"label":"§ 90","id":"NOR40245529","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
 **Vollziehung**
-§ 90. Mit der Vollziehung des § 2 Abs. 1 und 2 ist die Bundesregierung, mit der Vollziehung des § 9a Abs. 1, 2, 3 und 8 ist der Bundesminister für europäische und internationale Angelegenheiten, hinsichtlich des Abs. 8 im Einvernehmen mit dem Bundesminister für Inneres, betraut. Mit der Vollziehung der übrigen Bestimmungen mit Ausnahme des § 78 Abs. 5 letzter Halbsatz ist der Bundesminister für Inneres, hinsichtlich der §§ 9a Abs. 4, 27 Abs. 1, 39 Abs. 8 und 69 Abs. 2 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und hinsichtlich des § 46 Abs. 2 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und dem Bundesminister für Landesverteidigung und Sport, betraut. Die Vollziehung des § 86 fällt in die Zuständigkeit des Bundesministers für Finanzen.
+§ 90. Mit der Vollziehung des § 2 Abs. 1 und 2 ist die Bundesregierung, mit der Vollziehung des § 9a Abs. 1, 2, 3 und 8 ist der Bundesminister für europäische und internationale Angelegenheiten, hinsichtlich des Abs. 8 im Einvernehmen mit dem Bundesminister für Inneres, betraut. Mit der Vollziehung der übrigen Bestimmungen mit Ausnahme des § 78 Abs. 5 letzter Halbsatz ist der Bundesminister für Inneres, hinsichtlich der §§ 9a Abs. 4, 27 Abs. 1, 39 Abs. 9 und 69 Abs. 2 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten, hinsichtlich der §§ 27 Abs. 8 und 39 Abs. 8 im Einvernehmen mit dem Bundesminister für Arbeit und Wirtschaft und hinsichtlich des § 46 Abs. 2 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und dem Bundesminister für Landesverteidigung, betraut. Die Vollziehung des § 86 fällt in die Zuständigkeit des Bundesministers für Finanzen.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40202833","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 91","id":"NOR40245530","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
 **Inkrafttreten**
 § 91. (1) Die §§ 16 Abs. 4, 31 Abs. 5 und 6, 45 Abs. 3, 48 Abs. 3, 50 Abs. 2, 52 Abs. 4 und 61 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001, treten mit 1. Jänner 2002 in Kraft.
@@ -877,6 +879,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 (13) § 27 Abs. 3 und 6, § 46 Abs. 3 und 4, § 54 Abs. 3, § 72 Abs. 1 sowie die Anlage 2 in der Fassung BGBl. I Nr. 106/2016 treten mit 1. Jänner 2017 in Kraft.
 (14) Die Wortfolge „Ausdrucke des Wählerverzeichnisses“ und die Wortfolge „Abgabenfreiheit“ im Inhaltsverzeichnis, § 11, § 13 Abs. 3, § 14 Abs. 3, die Wortfolge „Ausdrucke des Wählerverzeichnisses“ in der Überschrift zu § 15, § 15 Abs. 1 und 4, § 19, § 22 Abs. 2, § 24 Abs. 4, § 28 Abs. 1 und 3, § 30 Abs. 4, § 83 Abs. 1 sowie die Anlage 1 in der Fassung BGBl. I Nr. 106/2016 treten mit 1. Jänner 2018 in Kraft.
 (15) § 11 Abs. 1 und 5, § 15 Abs. 1, § 34 Abs. 1 sowie § 39 Abs. 8 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
+(16) § 10, § 23, § 39 Abs. 3 und 5, die Absatzbezeichnung „(6)“ des bisherigen § 39 Abs. 5, die Absatzbezeichnung „(7)“ des bisherigen § 39 Abs. 6, § 39 Abs. 7, die Absatzbezeichnung „(8)“ des bisherigen § 39 Abs. 7 und die Absatzbezeichnung „(9)“ des bisherigen § 39 Abs. 8, § 55 Abs. 2, § 68 Abs. 5, § 76 Abs. 1, § 87 samt Überschrift und Eintrag im Inhaltsverzeichnis, § 90 sowie die Anlage 4 in der Fassung des Wahlrechtsänderungsgesetzes 2022, BGBl. I Nr. 101/2022, treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40188402","since":"2018-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
@@ -899,10 +902,10 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 /Dokumente/Bundesnormen/NOR40116117/hauptdokument.img1is.jpg
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40188680","since":"1996-03-15"} -->
+<!-- {"label":"Anl. 4","id":"NOR40245531","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
 **Anlage 4**
-/Dokumente/Bundesnormen/NOR40188680/image001.png
+/Dokumente/Bundesnormen/NOR40245531/image001.png
 
 ## Anl. 5
 <!-- {"label":"Anl. 5","id":"NOR40152904","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->

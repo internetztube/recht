@@ -39,9 +39,9 @@ language_status: "official"
 § 4. Zur Durchführung der Volksabstimmung sind nach Maßgabe dieses Bundesgesetzes die Sprengelwahlbehörden, Gemeindewahlbehörden, Bezirkswahlbehörden, Landeswahlbehörden und die Bundeswahlbehörde berufen, die nach den Bestimmungen der Nationalrats-Wahlordnung 1992 – NRWO, BGBl. Nr. 471, jeweils im Amt sind. Im Übrigen sind auf diese Wahlbehörden die einschlägigen Bestimmungen der NRWO, einschließlich der Bestimmungen über die internationale Wahlbeobachtung (insbesondere § 20a NRWO), sinngemäß anzuwenden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40116210","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
+<!-- {"label":"§ 5","id":"NOR40245554","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
-§ 5. (1) Stimmberechtigt sind alle Männer und Frauen, die am Tag der Abstimmung das Wahlrecht zum Nationalrat besitzen.
+§ 5. (1) Stimmberechtigt sind alle Personen, die am Tag der Abstimmung das Wahlrecht zum Nationalrat besitzen.
 (2) Jeder Stimmberechtigte hat nur eine Stimme; er darf in den Stimmlisten (§ 6) nur einmal eingetragen sein.
 (3) Für die Teilnahme an der Volksabstimmung und die Ausübung des Stimmrechts mittels Stimmkarte sind die Bestimmungen der §§ 36 bis 40 NRWO sinngemäß anzuwenden.
 
@@ -160,11 +160,12 @@ gemäß BGBl. II Nr. 131/2022 ab 1.4.2022 0,77 Euro
 gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 0,86 Euro)
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40202841","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 19","id":"NOR40245555","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
 § 19. (1) Die im Verfahren nach diesem Bundesgesetz erforderlichen Eingaben und sonstigen Schriften sind von den Verwaltungsabgaben des Bundes befreit.
 (2) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (3) Hinsichtlich der Verarbeitung personenbezogener Daten nach diesem Bundesgesetz besteht kein Widerspruchsrecht gemäß Art. 21 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, sowie kein Recht auf Einschränkung der Verarbeitung gemäß Art. 18 der Datenschutz-Grundverordnung. Darüber sind die Betroffenen in geeigneter Weise zu informieren.
+(4) Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf alle Geschlechter in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40129437","since":"2011-07-08","amended_by":"BGBl. I Nr. 43/2011"} -->
@@ -172,7 +173,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 0,86 Euro)
 § 20. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres, hinsichtlich des § 5 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und dem Bundesminister für Landesverteidigung und Sport und hinsichtlich des § 19 Abs. 1 im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40202842","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 21","id":"NOR40245556","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
 § 21. (1) § 9 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
 (2) § 5 Abs. 1 und § 6 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2003 treten mit 1. Jänner 2004 in Kraft.
@@ -183,12 +184,13 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 0,86 Euro)
 (7) § 6 Abs. 2 und § 6 Abs. 3 lit. c in der Fassung BGBl. I Nr. 115/2013 treten mit 1. Jänner 2014 in Kraft.
 (8) §§ 6 und 16 in der Fassung BGBl. I Nr. 106/2016 treten mit 1. Jänner 2018 in Kraft.
 (9) § 6 Abs. 3 und § 19 Abs. 3 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
+(10) § 5 Abs. 1, § 19 Abs. 4 sowie die Anlage 1 in der Fassung des Wahlrechtsänderungsgesetzes 2022, BGBl. I Nr. 101/2022, treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40129439","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
+<!-- {"label":"Anl. 1","id":"NOR40245557","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
 **Anlage 1**
-/Dokumente/Bundesnormen/NOR40129439/image001.jpg
+/Dokumente/Bundesnormen/NOR40245557/hauptdokument.img1is.png
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR12007732","since":"1973-02-28"} -->
