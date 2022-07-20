@@ -335,7 +335,7 @@ Pflichten des Empfängers
 (7) Bei der Berechnung der Steuer gemäß § 20 ist dem ermittelten Betrag der nach Abs. 5 geschuldete Betrag hinzuzurechnen.
 
 ## Art. 25a
-<!-- {"label":"Art. 25a","id":"NOR40240456","since":"2021-07-01","amended_by":"BGBl. I Nr. 227/2021"} -->
+<!-- {"label":"Art. 25a","id":"NOR40246184","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Sonderregelung für im Gemeinschaftsgebiet ansässige Unternehmer, die sonstige Leistungen an Nichtunternehmer im Gemeinschaftsgebiet erbringen, für innergemeinschaftlichen Versandhandel und für Lieferungen durch elektronische Schnittstellen innerhalb eines Mitgliedstaates**
 Art. 25a.
@@ -398,7 +398,7 @@ Ist eine elektronische Übermittlung über FinanzOnline nicht möglich, so hat s
 **Festsetzung der Steuer**
 (14) Unterlässt der Unternehmer die Einreichung der Steuererklärung pflichtwidrig oder erweist sich die Steuererklärung als unvollständig oder die Selbstberechnung als unrichtig, so hat das Finanzamt die Steuer für Umsätze im Sinne des Abs. 11 festzusetzen. Die festgesetzte Steuer hat den im Abs. 13 genannten Fälligkeitstag.
 **Vorsteuerabzug**
-(15) Ein Unternehmer, der sonstige Leistungen erbringt, die einer Sonderregelung gemäß Art. 369a bis 369k der Richtlinie 2006/112/EG im Inland oder in einem anderen Mitgliedstaat unterliegen, und der nicht verpflichtet ist, gemäß § 21 Abs. 4 eine Steuererklärung abzugeben, hat den mit diesen Umsätzen in Zusammenhang stehenden Vorsteuerabzug unter Anwendung des § 21 Abs. 9 vorzunehmen, unabhängig davon, ob es sich um einen im Inland ansässigen Unternehmer handelt.
+(15) Ein Unternehmer, der Lieferungen oder sonstige Leistungen erbringt, die einer Sonderregelung gemäß Art. 369a bis 369k der Richtlinie 2006/112/EG im Inland oder in einem anderen Mitgliedstaat unterliegen, und der nicht verpflichtet ist, gemäß § 21 Abs. 4 eine Steuererklärung abzugeben, hat den mit diesen Umsätzen in Zusammenhang stehenden Vorsteuerabzug unter Anwendung des § 21 Abs. 9 vorzunehmen, unabhängig davon, ob es sich um einen im Inland ansässigen Unternehmer handelt.
 (__________________
 Anm. 1: Art. 3 Z 7 der Novelle BGBl. I Nr. 227/2021 lautet: „In Art. 25a Abs. 6 erster Satz und Abs. 7 Z 2 wird jeweils vor der Wortfolge „sonstige Leistungen“ die Wortfolge „Lieferungen oder“ eingefügt.“. Die Wortfolge in Abs. 7 vor der einzufügen ist, lautet richtig „sonstigen Leistungen“..
 
