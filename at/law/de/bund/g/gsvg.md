@@ -5344,19 +5344,6 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 **Schlussbestimmung zu Art. 3 des Bundesgesetzes BGBl. I Nr. 29/2022**
 § 395. § 90 Abs. 1 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2022 tritt mit 1. Jänner 2022 in Kraft.
 
-## § 396
-<!-- {"label":"§ 396","id":"NOR40242789","since":"2022-02-05"} -->
-
-**Honorar für Ausnahmebestätigung von der Impfpflicht für Schwangere**
-§ 396. (1) Für die Übermittlung einer Bestätigung über das Vorliegen des Ausnahmegrundes „Schwangerschaft“ von der COVID19-Impfpflicht (§ 3 Abs. 1 Z 1 in Verbindung mit Abs. 4 des COVID19-Impfpflichtgesetzes [COVID19IG], BGBl. I Nr. 4/2022) hat die Sozialversicherungsanstalt den Fachärztinnen und Fachärzten für Frauenheilkunde und Geburtshilfe ein pauschales Honorar in Höhe von zwölf Euro zu bezahlen. Zuzahlungen der Schwangeren sind unzulässig. Der Bund hat der Sozialversicherungsanstalt die ausgewiesenen tatsächlichen Kosten für das Honorar zu ersetzen.
-(2) Die Sozialversicherungsanstalt ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
-
-## § 397
-<!-- {"label":"§ 397","id":"NOR40242790","since":"2022-03-19"} -->
-
-**Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 30/2022**
-§ 397. § 396 samt Überschrift tritt rückwirkend mit 5. Februar 2022 in Kraft und mit Ablauf des 31. Jänner 2024 außer Kraft.
-
 ## § 398
 <!-- {"label":"§ 398","id":"NOR40244926","since":"2022-07-01","amended_by":"BGBl. I Nr. 92/2022"} -->
 
