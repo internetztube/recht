@@ -1028,8 +1028,13 @@ Anm. 1: Z 30 der Novelle BGBl. I Nr. 66/2020 lautet: „§ 63 Abs. 5 2. Satz wir
 
 § 67h. § 75 in der Fassung des Bundesgesetzes BGBl. I Nr. 240/2021 tritt mit 1. Jänner 2022 in Kraft.
 
+## § 67i
+<!-- {"label":"§ 67i","id":"NOR40245378","since":"2022-07-20","amended_by":"BGBl. I Nr. 113/2022"} -->
+
+§ 67i. § 75 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2022 tritt mit 1. Juli 2022 in Kraft.
+
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40240977","since":"2022-01-01","amended_by":"BGBl. I Nr. 240/2021"} -->
+<!-- {"label":"§ 68","id":"NOR40245376","since":"2022-07-20","amended_by":"BGBl. I Nr. 113/2022"} -->
 
 **Außer-Kraft-Treten**
 § 68. (1) Das Bilanzbuchhaltungsgesetz, BGBl. I Nr. 161/2006, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 32/2012, tritt mit 31. Dezember 2013 außer Kraft.
@@ -1037,6 +1042,7 @@ Anm. 1: Z 30 der Novelle BGBl. I Nr. 66/2020 lautet: „§ 63 Abs. 5 2. Satz wir
 (3) § 2 Abs. 2 Z 7a in der Fassung des Bundesgesetzes 97/2020 (Anm.: BGBl. I Nr. 97/2020) tritt mit 31. August 2021 außer Kraft.
 (4) § 75 in der Fassung des Bundesgesetzes BGBl. I Nr. 141/2020 tritt mit 31. Dezember 2021 außer Kraft.
 (5) § 75 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 240/2021 tritt mit 30. Juni 2022 außer Kraft.
+(6) § 75 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2022 tritt mit 31. Dezember 2022 außer Kraft.
 
 ## § 69
 <!-- {"label":"§ 69","id":"NOR40194375","since":"2017-09-16","amended_by":"BGBl. I Nr. 135/2017"} -->
