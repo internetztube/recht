@@ -216,13 +216,12 @@ Für grenzüberschreitende Vorbescheide oder Vorabverständigungen über die Ver
 (4) Befugte Bedienstete der zuständigen Abgabenbehörde gelten für Zwecke ihres Aufenthalts im ersuchten Mitgliedstaat als zuständige Bedienstete im Sinne des § 2 Abs. 1 Z 5.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40144731","since":"2013-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40246215","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Gleichzeitige Prüfungen**
 § 12. (1) Auf Vorschlag der zuständigen Abgabenbehörde kann das zentrale Verbindungsbüro mit einem oder mehreren Mitgliedstaaten vereinbaren, im jeweils eigenen Hoheitsgebiet eine gleichzeitige Prüfung einer oder mehrerer Personen von gemeinsamem oder ergänzendem Interesse durchzuführen. Ziel ist es die dabei erlangten Informationen sowie die für die Vereinbarung der Prüfung im Vorfeld erforderlichen Kenntnisse auszutauschen, soweit dies nach § 4 zulässig ist.
 (2) Die zuständige Abgabenbehörde bestimmt, welche Person oder welche Personen sie für eine gleichzeitige Prüfung vorschlägt. Das zentrale Verbindungsbüro unterrichtet die betroffenen Mitgliedstaaten darüber, begründet die Auswahl und gibt den Zeitraum an, in welchem die gleichzeitige Prüfung durchgeführt werden soll.
-(3) Schlägt ein anderer Mitgliedstaat eine gleichzeitige Prüfung vor, so entscheidet die zuständige Abgabenbehörde, ob sie an der gleichzeitigen Prüfung teilnehmen wird. Das zentrale Verbindungsbüro teilt dem anderen Mitgliedstaat das Einverständnis oder die begründete Ablehnung mit.
-(4) Das zentrale Verbindungsbüro benennt einen für die Beaufsichtigung und die Koordinierung der gleichzeitigen Prüfung verantwortlichen Bediensteten.
+(3) Schlägt ein anderer Mitgliedstaat eine gleichzeitige Prüfung vor, so entscheidet die zuständige Abgabenbehörde, ob sie an der gleichzeitigen Prüfung teilnehmen wird. Das zentrale Verbindungsbüro teilt binnen 60 Tagen nach Erhalt des Vorschlags dem anderen Mitgliedstaat das Einverständnis oder die begründete Ablehnung mit.(4) Das zentrale Verbindungsbüro benennt einen für die Beaufsichtigung und die Koordinierung der gleichzeitigen Prüfung verantwortlichen Bediensteten.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40144732","since":"2013-01-01"} -->
@@ -304,13 +303,14 @@ Die ersuchende Behörde übermittelt, soweit bekannt, Name und Anschrift jeder P
 § 21. Dieses Bundesgesetz steht der Anwendung bi- oder multilateraler Abkommen oder Verwaltungsübereinkommen mit anderen Mitgliedstaaten, die eine über den Rahmen der Amtshilferichtlinie hinausgehende umfassende Zusammenarbeit vorsehen, nicht entgegen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40218394","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
+<!-- {"label":"§ 22","id":"NOR40246219","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Inkrafttreten**
 § 22. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2013 in Kraft. Zugleich tritt das EG-Amtshilfegesetz – EG-AHG, BGBl. Nr. 657/1994, außer Kraft. § 7 ist erstmals ab dem 1. Jänner 2015 anzuwenden.
 (2) Dieses Bundesgesetz ist auch auf Ersuchen anzuwenden, die vor dem 1. Jänner 2013 gestellt werden, sofern diese zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes noch nicht erledigt sind.
 (3) § 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2018 tritt mit 25. Mai 2018 in Kraft.
 (4) § 1 Abs. 1 und § 7 Abs. 6 treten mit 1. Juli 2020 in Kraft.
+(5) §§ 1, 2, 4, 4a, 5, 7, 7a, 10, 11, 12a, 12b, 15, 17, 19 und 19a, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022, treten mit 1. Jänner 2023 in Kraft.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40144742","since":"2013-01-01"} -->
