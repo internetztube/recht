@@ -23,7 +23,7 @@ language_status: "official"
 (3) Steuergebiet im Sinne dieses Bundesgesetzes ist das Bundesgebiet, ausgenommen das Gebiet der Ortsgemeinden Jungholz (Tirol) und Mittelberg (Vorarlberg).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40241796","since":"2022-02-15","amended_by":"BGBl. I Nr. 10/2022"} -->
+<!-- {"label":"§ 2","id":"NOR40246252","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Steuerbefreiungen**
 § 2. (1) Von der Abgabe sind befreit:
@@ -31,8 +31,8 @@ language_status: "official"
 - 2. elektrische Energie, soweit sie für nichtenergetische Zwecke verwendet wird;
 - 3. von Elektrizitätserzeugern selbst erzeugte elektrische Energie, wenn deren Menge, die nicht in das Netz eingespeist, sondern von diesen Elektrizitätserzeugern selbst verbraucht wird, nicht größer als 5 000 kWh pro Jahr ist;
 - 4. aus erneuerbaren Energieträgern von Elektrizitätserzeugern, einschließlich gemeinschaftlicher Erzeugungsanlagen nach § 7 Abs. 1 Z 23a und § 16a ElWOG 2010 sowie Erneuerbare-Energie-Gemeinschaften nach § 79 des Erneuerbaren-Ausbau-Gesetzes, BGBl. I Nr. 150/2021, und § 7 Abs. 1 Z 15a und § 16c ElWOG 2010, selbst erzeugte elektrische Energie, soweit sie nicht in das Netz eingespeist, sondern von diesen Elektrizitätserzeugern, ihren teilnehmenden Berechtigten, Mitgliedern oder Gesellschaftern selbst verbraucht wird, für die jährlich bilanziell nachweisbar selbst verbrauchte elektrische Energie;
-- 5. aus erneuerbaren Energieträgern von Eisenbahnunternehmen selbst erzeugter Bahnstrom (elektrische Energie mit der Nennfrequenz von 16,7 Hertz), soweit dieser nachweislich von ihnen selbst oder von anderen Eisenbahnunternehmen zum Antrieb und Betrieb von Schienenfahrzeugen verwendet wird. Eisenbahnunternehmen im Sinne dieses Bundesgesetzes sind Betreiber von Haupt- und Nebenbahnen nach § 4 des Eisenbahngesetzes 1957, BGBl. Nr. 60/1957, einschließlich Eisenbahnunternehmen, die öffentliche Verkehrsdienstleistungen auf solchen Bahnen erbringen. Als selbst erzeugt gelten auch jene Mengen von Bahnstrom, die innerhalb eines Unternehmens im Sinne des § 3 Abs. 4 des Kommunalsteuergesetzes 1993, BGBl. Nr. 819/1993, oder eines vergleichbaren Unternehmens erzeugt und an andere Konzerngesellschaften geliefert werden.
-(2) Die Befreiung nach Abs. 1 Z 2 erfolgt im Wege einer Vergütung an denjenigen, der die elektrische Energie verwendet. Für das Vergütungsverfahren sind die Regelungen des Energieabgabenvergütungsgesetzes, BGBl. Nr. 201/1996, anzuwenden, wobei die Vergütung auch monatlich erfolgen kann. Die Befreiung nach Abs. 1 Z 1 kann auf Antrag im Wege einer Vergütung an denjenigen, der die elektrische Energie verwendet, gewährt werden. Der zweite Satz gilt sinngemäß.
+- 5. aus erneuerbaren Energieträgern von Eisenbahnunternehmen selbst erzeugter Bahnstrom, soweit dieser nachweislich von ihnen selbst oder von anderen Eisenbahnunternehmen zum Antrieb und Betrieb von Schienenfahrzeugen verwendet wird. Eisenbahnunternehmen im Sinne dieses Bundesgesetzes sind Betreiber von öffentlichen Eisenbahnen nach § 1 Z 1 des Eisenbahngesetzes 1957, BGBl. Nr. 60/1957, einschließlich Eisenbahnunternehmen, die Eisenbahnverkehrsdienste auf solchen Bahnen erbringen. Bahnstrom ist elektrische Energie, soweit diese von Eisenbahnunternehmen zum Antrieb und Betrieb von Schienenfahrzeugen verwendet wird. Als selbst erzeugt gelten auch jene Mengen von Bahnstrom, die innerhalb eines Unternehmens im Sinne des § 3 Abs. 4 des Kommunalsteuergesetzes 1993, BGBl. Nr. 819/1993, oder eines vergleichbaren Unternehmens erzeugt und an andere Konzerngesellschaften geliefert werden.
+(2) Die Befreiung nach Abs. 1 Z 2 erfolgt im Wege einer Vergütung an denjenigen, der die elektrische Energie verwendet. Die Befreiung nach Abs. 1 Z 1 kann auf Antrag im Wege einer Vergütung an denjenigen, der die elektrische Energie verwendet, gewährt werden.
 (3) Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung im Einvernehmen mit der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie das Verfahren für die Inanspruchnahme der Steuerbefreiung nach Abs. 1 Z 4 näher zu regeln.
 
 ## § 3
@@ -45,31 +45,41 @@ language_status: "official"
 (2) Wird bei der Lieferung von elektrischer Energie im Steuergebiet (§ 1 Abs. 1 Z 1), beim Verbrauch von selbst hergestellter elektrischer Energie oder bei der Verbringung der elektrischen Energie in das Steuergebiet (§ 1 Abs. 1 Z 2) das Leitungsnetz eines oder mehrerer Netzbetreiber im Sinne des § 7 Abs. 1 Z 51 ElWOG 2010 gegen Entgelt verwendet, so hat jener Netzbetreiber, aus dessen Leitungsnetz die elektrische Energie vom Empfänger der Lieferung oder vom Verbraucher entnommen wird, die auf diese Lieferung bzw. den Verbrauch entfallende Elektrizitätsabgabe als Haftender für Rechnung des Abgabenschuldners zu entrichten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40241797","since":"2022-02-15","amended_by":"BGBl. I Nr. 10/2022"} -->
+<!-- {"label":"§ 4","id":"NOR40246253","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Bemessungsgrundlage und Höhe der Abgabe**
 § 4. (1) Bemessungsgrundlage der Elektrizitätsabgabe ist
 - 1. im Falle des § 1 Abs. 1 Z 1 die gelieferte elektrische Energie,
 - 2. im Falle des § 1 Abs. 1 Z 2 die verbrauchte elektrische Energie in kWh.
-(2) Die Abgabe beträgt 0,015 Euro je kWh (Anm. 1).
-(3) Die Abgabe auf Bahnstrom aus anderen als erneuerbaren Energieträgern und auf Bahnstrom, der nicht von Eisenbahnunternehmen selbst erzeugt wurde, beträgt 0,0018 Euro je kWh. Auf Antrag des Eisenbahnunternehmens, das nicht selbst erzeugten nachweislich zum Steuersatz nach Abs. 2 versteuerten Bahnstrom zum Antrieb und Betrieb von Schienenfahrzeugen verwendet hat, kommt eine Vergütung in Höhe von 0,0132 Euro je kWh zur Anwendung. Der Antrag auf Vergütung ist nur für volle Kalendermonate zulässig und bei sonstigem Verlust des Anspruchs bis zum Ablauf des auf die Verwendung folgenden Kalenderjahrs bei dem für die Erhebung der Umsatzsteuer zuständigen Finanzamt zu stellen (Anm. 1).
-(4) Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung das Verfahren für die Inanspruchnahme der Steuerbegünstigungen nach § 2 Abs. 1 Z 5 und nach Abs. 3 insbesondere betreffend Antragstellung und Nachweise näher zu regeln.
+(2) Die Abgabe beträgt 0,015 Euro je kWh.
+(3) Die Abgabe auf Bahnstrom aus anderen als erneuerbaren Energieträgern und auf Bahnstrom, der nicht von Eisenbahnunternehmen selbst erzeugt wurde, beträgt 0,0018 Euro je kWh. Auf Antrag des Eisenbahnunternehmens, das nicht selbst erzeugten nachweislich zum Steuersatz nach Abs. 2 versteuerten Bahnstrom zum Antrieb und Betrieb von Schienenfahrzeugen verwendet hat, kommt eine Vergütung in Höhe von 0,0132 Euro je kWh zur Anwendung.
+(Anm.: Abs. 4 aufgehoben durch Art. 12 Z 3, BGBl. I Nr. 108/2022)
 (_____________________
-Anm. 1: gemäß § 7 Abs. 11 und 12:
-Abweichend von Abs. 2 und Abs. 3 erster Satz beträgt die Abgabe 0,001 Euro je kWh für Vorgänge nach dem 30. April 2022 und vor dem 1. Juli 2023.
-Für Vorgänge nach dem 30. April 2022 und vor dem 1. Juli 2023 besteht kein Vergütungsanspruch nach Abs. 3 zweiter Satz. Für Vorgänge vor diesem Zeitraum bleibt der Vergütungsanspruch nach Abs. 3 zweiter Satz für zum Steuersatz nach Abs. 2 versteuerten Bahnstrom aufrecht.)
+Anm.: gemäß § 7 Abs. 11 und 12:
+Abweichend von Abs. 2 und Abs. 3 erster Satz beträgt die Abgabe 0,001 Euro je kWh für Vorgänge nach dem 30. April 2022 und vor dem 1. Jänner 2025.
+Für Vorgänge nach dem 30. April 2022 und vor dem 1. Jänner 2025 besteht kein Vergütungsanspruch nach Abs. 3 zweiter Satz. Für Vorgänge vor diesem Zeitraum bleibt der Vergütungsanspruch nach Abs. 3 zweiter Satz für zum Steuersatz nach Abs. 2 versteuerten Bahnstrom aufrecht.
+Gemäß § 7 Abs. 16 und 17:
+Abweichend von § 4 Abs. 2 beträgt die Abgabe für Vorgänge nach dem 31. Dezember 2025 und vor dem 1. Jänner 2027
+- 1. 0,001 Euro je kWh für die Lieferung von elektrischer Energie an natürliche Personen, die nach dem 31. Dezember 2025 die Voraussetzungen gemäß § 4 Abs. 1 Stromkostenzuschussgesetz, BGBl. I Nr. 156/2022 in der Fassung BGBl. I Nr. 199/2023 (SKZG) erfüllen,
+- 2. 0,0082 Euro je kWh für sonstige Lieferungen von elektrischer Energie sowie den Verbrauch von elektrischer Energie gemäß § 1 Abs. 1 Z 2.
+Für Vorgänge nach dem 31. Dezember 2025 und vor dem 1. Jänner 2027 beträgt der Vergütungsbetrag abweichend von § 4 Abs. 3 zweiter Satz 0,0064 Euro je kWh. Für Vorgänge nach dem 31. Dezember 2024 und vor dem im ersten Satz genannten Zeitraum bleibt der Vergütungsanspruch nach § 4 Abs. 3 zweiter Satz für zum Steuersatz von 0,015 Euro je kWh (§ 4 Abs. 2) versteuerten Bahnstrom aufrecht.)
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40163389","since":"2014-08-12","amended_by":"BGBl. I Nr. 64/2014"} -->
+<!-- {"label":"§ 5","id":"NOR40246254","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Erhebung der Abgabe**
 § 5. (1) Der Abgabenschuldner gemäß § 3 Abs. 1 sowie der Netzbetreiber gemäß § 3 Abs. 2 hat bis zum 15. des auf den Kalendermonat zweitfolgenden Monates (Fälligkeitstag) die Abgabe für die im Kalendermonat gelieferte oder verbrauchte bzw. weitergeleitete Menge elektrischer Energie selbst zu berechnen und zu entrichten. Soweit die tatsächlich gelieferte oder verbrauchte bzw. weitergeleitete Menge elektrischer Energie nicht bis zum Fälligkeitstag festgestellt wird, ist der Abgabenschuldner bzw. der Netzbetreiber (§ 3 Abs. 2) verpflichtet, die Abgabe für ein Zwölftel der voraussichtlich in diesem Jahr gelieferten oder verbrauchten bzw. weitergeleiteten Menge elektrischer Energie bis zum Fälligkeitstag selbst zu berechnen und zu entrichten.
 (2) Zum letzten Fälligkeitstag für jedes Kalenderjahr sind Abweichungen von der tatsächlichen Jahresabgabenschuld auszugleichen. Abgabenschuldner sowie Netzbetreiber, die den Gewinn gemäß § 2 Abs. 5 des Einkommensteuergesetzes 1988 oder gemäß § 7 Abs. 5 des Körperschaftsteuergesetzes 1988 nach einem vom Kalenderjahr abweichenden Wirtschaftsjahr ermitteln, können den Ausgleich am ersten auf den Bilanzstichtag folgenden Fälligkeitstag vornehmen. Der Netzbetreiber kann jene Elektrizitätsabgabe, die er als Haftender abgeführt hat und die ihm trotz Geltendmachung der ihm zumutbaren Schritte nicht ersetzt wurde, bei Ermittlung der Jahresabgabenschuld abziehen.
 (3) Wird die Abgabe nicht oder in offensichtlich unrichtiger Höhe entrichtet, dann hat das Finanzamt die Abgabe festzusetzen. Die festgesetzte Abgabe hat die im Abs. 1 genannte Fälligkeit.
 (4) Der Abgabenschuldner sowie der Netzbetreiber werden nach Ablauf des Kalenderjahres (Wirtschaftsjahres) zur Abgabe veranlagt. Bis zum 31. März eines jeden Jahres hat der Abgabenschuldner bzw. der Netzbetreiber dem Finanzamt eine Jahresabgabenerklärung für das vorangegangene Jahr zu übermitteln. In diese sind die Gesamtmenge der im vergangenen Jahr gelieferten oder verbrauchten bzw. weitergeleiteten Menge elektrischer Energie aufzunehmen.
-(5) Die Erhebung der Abgabe obliegt dem für die Erhebung der Umsatzsteuer des Abgabenschuldners sowie des Netzbetreibers zuständigen Finanzamt.
+(5) Die Erhebung der Abgabe obliegt dem für die Erhebung der Umsatzsteuer des Abgabenschuldners zuständigen Finanzamt. Abweichend davon obliegt sie
+- 1. in jenen Fällen, in denen der Netzbetreiber die Abgabe entrichtet, dem für die Erhebung der Umsatzsteuer des Netzbetreibers zuständigen Finanzamt;
+- 2. in den Fällen des § 2 Abs. 1 Z 1 und 2 dem für die Erhebung der Umsatzsteuer des Verwenders der elektrischen Energie zuständigen Finanzamt;
+- 3. in den Fällen des § 4 Abs. 3 zweiter Satz dem für die Erhebung der Umsatzsteuer des Eisenbahnunternehmens zuständigen Finanzamt.
 (6) Beträgt die monatliche Steuerschuld nicht mehr als 50 Euro, so ist sie jahresweise nur einmal für das gesamte Jahr zu entrichten.
 (7) Ist die gesamte Steuerschuld eines Jahres nicht höher als 50 Euro, so wird die Abgabe nicht erhoben.
+(8) Anträge auf Vergütung nach § 2 Abs. 1 Z 1 und 2 sowie § 4 Abs. 3 sind nur für volle Kalendermonate zulässig und bei sonstigem Verlust des Anspruchs bis zum Ablauf des auf die Verwendung folgenden Kalenderjahrs bei dem nach Abs. 5 zuständigen Finanzamt zu stellen.
+(9) Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung das Verfahren für die Inanspruchnahme der Steuerbegünstigungen nach § 2 Abs. 1 Z 1, Z 2, Z 3 und Z 5 sowie nach § 4 Abs. 3 insbesondere betreffend Antragstellung und Nachweise näher zu regeln.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40043791","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
@@ -86,7 +96,7 @@ Für Vorgänge nach dem 30. April 2022 und vor dem 1. Juli 2023 besteht kein Ver
 § 6a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen und nicht anderes bestimmt wird, sind diese Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40244004","since":"2022-05-14","amended_by":"BGBl. I Nr. 63/2022"} -->
+<!-- {"label":"§ 7","id":"NOR40246255","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Inkrafttreten**
 § 7. (1) Dieses Bundesgesetz ist auf Vorgänge nach dem 31. Mai 1996 anzuwenden.
@@ -102,6 +112,11 @@ Der Bundesminister für Finanzen hat eine Verschiebung dieses Zeitpunktes im Bun
 (10) § 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2022 ist auf Vorgänge nach dem 30. Juni 2022 anzuwenden. Für die Bestimmungen des § 2 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2022 gilt dies vorbehaltlich der zeitgerechten Erfüllung allfälliger EU-rechtlicher, insbesondere beihilfenrechtlicher Verpflichtungen. Abs. 8 zweiter und dritter Satz gilt sinngemäß. § 2 Z 1 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2021 ist weiterhin auf Vorgänge vor dem 1. Juli 2022 anzuwenden. Der Bundesminister für Finanzen wird ermächtigt, Verordnungen auf Grund von § 2 Abs. 3 und § 4 Abs. 4 auch rückwirkend in Kraft zu setzen.
 (11) Abweichend von § 4 Abs. 2 und Abs. 3 erster Satz, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2022, beträgt die Abgabe 0,001 Euro je kWh für Vorgänge nach dem 30. April 2022 und vor dem 1. Juli 2023.
 (12) Für Vorgänge nach dem 30. April 2022 und vor dem 1. Juli 2023 besteht kein Vergütungsanspruch nach § 4 Abs. 3 zweiter Satz. Für Vorgänge vor diesem Zeitraum bleibt der Vergütungsanspruch nach § 4 Abs. 3 zweiter Satz für zum Steuersatz nach § 4 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2022 versteuerten Bahnstrom aufrecht.
+(13) § 2 Abs. 1 Z 5 und § 4 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022 sind vorbehaltlich der zeitgerechten Erfüllung allfälliger EUrechtlicher, insbesondere beihilfenrechtlicher Verpflichtungen und unter Berücksichtigung der Regelungen nach Abs. 11 und 12 auf Vorgänge nach dem 30. Juni 2022 anzuwenden. Abs. 8 zweiter und dritter Satz gilt sinngemäß.
+(14) Vorbehaltlich der zeitgerechten Erfüllung allfälliger EUrechtlicher, insbesondere beihilfenrechtlicher Verpflichtungen und unter Berücksichtigung der Regelungen nach Abs. 11 und 12 kann die Steuerbefreiung nach § 2 Abs. 1 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022 sowie eine Steuerbegünstigung nach § 4 Abs. 3 bereits für Zeiträume nach dem 31. Dezember 2021 in Anspruch genommen werden
+- 1. von Eisenbahnunternehmen, auf die nach § 2 Abs. 1 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022, nicht jedoch nach § 2 Abs. 1 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2021, eine Befreiung von der Elektrizitätsabgabe oder der ermäßigte Steuersatz nach § 4 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2021 (auch in Vergütungsfällen) Anwendung findet, sowie
+- 2. für Mengen an Bahnstrom nach § 2 Abs. 1 Z 5 3. Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022, die nach § 2 Abs. 1 Z 5 erster Halbsatz in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2021 nicht erfasst werden.
+Soweit für nach § 2 Abs. 1 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022 befreiten Bahnstrom die Abgabe bereits entrichtet wurde, erfolgt die Befreiung im Wege einer Vergütung an das Eisenbahnunternehmen unter Anwendung der für sonstige Vergütungsfälle vorgesehenen Verfahren. Abs. 8 zweiter und dritter Satz gilt sinngemäß.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12054997","since":"1996-06-01"} -->
