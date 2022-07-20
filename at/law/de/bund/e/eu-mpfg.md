@@ -28,7 +28,7 @@ language_status: "official"
 (2) Soweit dieses Bundesgesetz nichts anderes bestimmt, finden das EU-Amtshilfegesetz – EU-AHG, BGBl. I Nr. 112/2012 und die Bundesabgabenordnung – BAO, BGBl. Nr. 194/1961 sinngemäße Anwendung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40218651","since":"2020-07-01"} -->
+<!-- {"label":"§ 3","id":"NOR40246194","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Begriffsbestimmungen**
 § 3. Für die Zwecke dieses Bundesgesetzes bedeutet der Ausdruck
@@ -68,6 +68,8 @@ Jede Person hat das Recht, Nachweise zu erbringen, wonach sie nicht wusste oder 
   - c) eine Person ist über ein Eigentumsrecht, das mittelbar, durch Multiplikation der Beteiligungsquoten an den nachgeordneten Unternehmen, oder unmittelbar mehr als 25 % des Kapitals beträgt, am Kapital einer anderen Person beteiligt oder
   - d) eine Person hat Anspruch auf mindestens 25 % der Gewinne einer anderen Person;
 Für Zwecke dieser Ziffer wird eine Person, die in Bezug auf die Stimmrechte oder die Kapitalbeteiligung an einem Unternehmen gemeinsam mit einer anderen Person handelt, so behandelt, als würde sie eine Beteiligung an allen Stimmrechten oder dem gesamten Kapital dieses Unternehmens halten, die bzw. das von der anderen Person gehalten wird. Eine Person mit einer Stimmrechtsbeteiligung von mehr als 50 % gilt als Halter von 100 % der Stimmrechte. Eine natürliche Person, ihr Ehepartner und ihre Verwandte in aufsteigender oder absteigender gerader Linie werden als einzige Person behandelt.
+Falls mehr als eine Person gemäß den lit. a bis d an der Geschäftsleitung, der Kontrolle, dem Kapital oder den Gewinnen derselben Person beteiligt ist, gelten alle betroffenen Personen als verbundene Unternehmen.
+Falls dieselben Personen gemäß den lit. a bis d an der Geschäftsleitung, der Kontrolle, dem Kapital oder den Gewinnen von mehr als einer Person beteiligt sind, gelten alle betroffenen Personen als verbundene Unternehmen.“
 - 12. „zuständige Behörde“ ist aus österreichischer Sicht die in § 3 Abs. 1 EU-AHG genannte Behörde und aus Sicht eines anderen Mitgliedstaates die Behörde, die als solche von diesem Mitgliedstaat benannt worden ist.
 
 ## § 4
@@ -130,7 +132,7 @@ Für Zwecke dieser Ziffer wird eine Person, die in Bezug auf die Stimmrechte ode
   - c) die Zahlung kommt im Hoheitsgebiet, in dem der Empfänger dieser Zahlung steuerlich ansässig ist, in den Genuss eines präferentiellen Steuerregimes.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40218655","since":"2020-07-01"} -->
+<!-- {"label":"§ 7","id":"NOR40246195","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **2. Hauptstück**
 **Persönliche Meldepflicht**
@@ -139,6 +141,7 @@ Für Zwecke dieser Ziffer wird eine Person, die in Bezug auf die Stimmrechte ode
 **Meldung einer meldepflichtigen Gestaltung**
 § 7. (1) Der Intermediär (§ 3 Z 3) ist verpflichtet, alle ihm bekannten, in seinem Besitz oder unter seiner Kontrolle befindlichen Informationen (§ 16 oder § 17) über eine meldepflichtige Gestaltung an die österreichische zuständige Behörde gemäß § 18 Abs. 1 zu übermitteln.
 (2) Im Fall einer marktfähigen meldepflichtigen Gestaltung hat der Intermediär – zusätzlich zu Abs. 1 – alle drei Monate, neue Informationen gemäß § 17 Abs. 2, sofern sie nicht bereits gemäß Abs. 1 gemeldet worden sind, im Rahmen einer Folgemeldung gemäß § 18 Abs. 1 zu übermitteln.
+(3) Jeder meldende Intermediär hat jeden relevanten Steuerpflichtigen vor der ersten Meldung über die Meldepflicht in Kenntnis zu setzen. Darüber hinaus hat jeder meldende Intermediär vor jeder Meldung jedem relevanten Steuerpflichtigen die zu meldenden, auf den Steuerpflichtigen bezogenen Informationen, so rechtzeitig mitzuteilen, dass die betroffene Person ihre Datenschutzrechte wahrnehmen kann. In jedem Fall hat die Information vor der geplanten Meldung zu erfolgen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40218656","since":"2020-07-01"} -->
@@ -273,10 +276,10 @@ zu melden, wobei der frühest mögliche Zeitpunkt maßgebend ist.
 (2) Darüber hinaus dürfen die in Abs. 1 genannten personenbezogenen Daten von anderen Dienststellen der Bundesfinanzverwaltung für Zwecke der Abgabenerhebung, der Finanzstrafrechtspflege, des automationsunterstützten Risikomanagements, der Betrugsbekämpfung und zu Ermittlungs-, Kontroll-, Überwachungs-, Aufsichts- oder Prüfungsmaßnahmen verarbeitet werden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40218669","since":"2020-07-01"} -->
+<!-- {"label":"§ 21","id":"NOR40246196","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Informationsaustausch**
-§ 21. (1) Die österreichische zuständige Behörde tauscht die bei ihr eingelangten Meldungen über meldepflichtige Gestaltungen mit den anderen zuständigen Behörden aller anderen Mitgliedstaaten im Wege des automatischen Informationsaustausches aus, wobei dieses die eingelangten Meldungen in das Zentralverzeichnis der Europäischen Union (§ 22) hochlädt und speichert.
+§ 21. (1) Die österreichische zuständige Behörde tauscht die bei ihr eingelangten Meldungen über meldepflichtige Gestaltungen mit den anderen zuständigen Behörden aller anderen Mitgliedstaaten im Wege des automatischen Informationsaustausches aus, wobei sie die eingelangten Meldungen in das Zentralverzeichnis der Europäischen Union (§ 22) hochlädt und speichert.
 (2) Bis das Zentralverzeichnis funktionsfähig ist, erfolgt der Informationsaustausch gemäß § 17 Abs. 4 EU-AHG.
 (3) Der Informationsaustausch gemäß Abs. 1 erfolgt innerhalb eines Monats nach Ablauf des Quartals, in dem eine Meldung an die zuständige Behörde übermittelt worden ist und enthält alle Informationen gemäß § 16 oder § 17. Der erste Informationsaustausch findet somit bis spätestens 31. Oktober 2020 statt.
 
@@ -314,7 +317,7 @@ zu melden, wobei der frühest mögliche Zeitpunkt maßgebend ist.
 § 26. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40218675","since":"2020-07-01"} -->
+<!-- {"label":"§ 27","id":"NOR40246198","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Inkrafttreten**
-§ 27. Dieses Bundesgesetz tritt mit 1. Juli 2020 in Kraft.
+§ 27. Dieses Bundesgesetz tritt mit 1. Juli 2020 in Kraft. § 7 Abs. 3 ist erstmals ab dem 1. Jänner 2023 anzuwenden.
