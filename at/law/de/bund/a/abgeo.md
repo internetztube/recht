@@ -65,6 +65,11 @@ language_status: "official"
 § 6. (1) Der Vollstrecker ist befugt, soweit es der Zweck der Vollstreckung erheischt, die Wohnung des Abgabenschuldners, dessen Behältnisse und, wenn nötig, mit entsprechender Schonung der Person, selbst die von ihm getragenen Kleider zu durchsuchen. Verschlossene Haus- und Zimmertüren und verschlossene Behältnisse darf er zum Zwecke der Vollstreckung eröffnen lassen. Falls jedoch weder der Abgabenschuldner noch eine zu seiner Familie gehörige oder eine von ihm zur Obsorge bestellte erwachsene Person anwesend wäre, sind den vorerwähnten Vollstreckungshandlungen zwei vertrauenswürdige, großjährige Personen als Zeugen beizuziehen.
 (2) Der Vollstrecker kann behufs Beseitigung eines ihm entgegengesetzten Widerstandes die Unterstützung der Organe des öffentlichen Sicherheitsdienstes unmittelbar in Anspruch nehmen.
 
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR40246270","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
+
+§ 6a. Wer sich durch einen Vorgang des Vollstreckungsvollzugs, insbesondere durch eine Amtshandlung des Vollstreckers für beschwert erachtet, kann dagegen eine Vollzugsbeschwerde bei der Vollstreckungsbehörde erheben. Die Vollzugsbeschwerde ist innerhalb von 14 Tagen nach Kenntnis vom Vollstreckungsvollzug einzubringen.
+
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40218048","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
 
@@ -74,13 +79,13 @@ language_status: "official"
 (4) Die Verfügungen des Vollstreckungsverfahrens können, sofern dieses Bundesgesetz nichts anderes bestimmt, schon vor Ablauf der Rechtsmittelfrist in Vollzug gesetzt werden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40218049","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 8","id":"NOR40246256","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 § 8. (1) Die gesetzlichen Vorschriften, zufolge deren gewisse Sachen dem Verkehr überhaupt entzogen oder in Ansehung der Veräußerung und des Eigentumserwerbs Beschränkungen unterworfen sind, behalten auch für das abgabenbehördliche Vollstreckungsverfahren ihre Geltung.
 (2) Ebenso bleiben die gesetzlichen Vorschriften sowie die in Staatsverträgen enthaltenen Vereinbarungen unberührt, wodurch gewisse Sachen und Forderungen der Vollstreckung wegen Geldforderungen oder einem zugunsten von Geldforderungen stattfindenden Sicherungsverfahren ganz entzogen oder derlei Vollstreckungs- und Sicherungsmaßregeln in Ansehung solcher Sachen, Rechte und Forderungen nur in bestimmten Grenzen und unter bestimmten Beschränkungen zugelassen werden.
 (3) Gegen eine Gemeinde oder gegen eine durch Ausspruch einer Verwaltungsbehörde als öffentlich und gemeinnützig erklärte Anstalt kann die Vollstreckung nur in Ansehung solcher Vermögensbestandteile durchgeführt werden, welche ohne Beeinträchtigung der durch die Gemeinde oder jene Anstalt zu wahrenden öffentlichen Interessen zur Befriedigung verwendet werden können. Zur Abgabe der Erklärung, inwieweit letzteres hinsichtlich bestimmter Vermögensbestandteile zutrifft, sind die staatlichen Verwaltungsbehörden berufen.
 (4) In das Eigentum einer unter staatlicher Aufsicht stehenden, dem öffentlichen Verkehre dienenden Anstalt dürfen Vollstreckungshandlungen, welche geeignet wären, die Aufrechterhaltung des öffentlichen Verkehres zu stören, nur im Einvernehmen mit der Aufsichtsbehörde und unter den von dieser Behörde im Interesse des öffentlichen Verkehres für notwendig befundenen Einschränkungen vorgenommen werden.
-(5) Auf das zur Instandhaltung und zum Betriebe von Dampfschiffahrt-, Flußüberfuhr-, Telegraphen, Telephonunternehmungen und öffentlichen Lagerhäusern gehörige, im Besitze der Unternehmung befindliche Material findet eine abgesonderte Vollstreckung nicht statt.
+(5) Auf das zur Instandhaltung und zum Betriebe von Dampfschiffahrt-, Flußüberfuhr-, Fernmeldeunternehmungen und öffentlichen Lagerhäusern gehörige, im Besitze der Unternehmung befindliche Material findet eine abgesonderte Vollstreckung nicht statt.
 (6) Die von Lottokollektanten für Rechnung des Bundes eingehobenen Gelder können zugunsten von Ansprüchen, die wider den Lottokollektanten gerichtet sind, weder in Exekution gezogen noch durch Sicherungsmaßregeln getroffen werden.
 
 ## § 9
@@ -92,9 +97,9 @@ language_status: "official"
 vorgenommen werden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40218050","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 10","id":"NOR40246257","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
-§ 10. In der Wohnung einer die Exterritorialität in Österreich genießenden Person dürfen Vollstreckungshandlungen nur mit Zustimmung des Bundesministeriums für Europa, Integration und Äußeres vorgenommen werden.
+§ 10. Exekutionshandlungen gegen Personen, die in Österreich aufgrund des Völkerrechts Immunität genießen, sowie auf Exekutionsobjekte und in Räumlichkeiten solcher Personen dürfen nur mit Zustimmung des Bundesministeriums für europäische und internationale Angelegenheiten vorgenommen werden.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR12042247","since":"1950-01-01"} -->
@@ -102,75 +107,80 @@ vorgenommen werden.
 § 11. Alle an einer Vollstreckungshandlung Beteiligten können bei der Vornahme anwesend sein. Personen, welche die Vollstreckungshandlung stören oder sich unangemessen betragen, können vom Vollstrecker entfernt werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40218051","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 12","id":"NOR40246258","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Einwendungen gegen den Anspruch**
 § 12. (1) Gegen den Anspruch können im Zuge des abgabenbehördlichen Vollstreckungsverfahrens nur insofern Einwendungen erhoben werden, als diese auf den Anspruch aufhebenden oder hemmenden Tatsachen beruhen, die erst nach Entstehung des diesem Verfahren zugrunde liegenden Exekutionstitels eingetreten sind.
 (2) Die Einwendungen sind bei jener Abgabenbehörde anzubringen, von welcher der Exekutionstitel ausgegangen ist.
 (3) Alle Einwendungen, die der Abgabenschuldner zur Zeit der Antragstellung vorzubringen imstande war, müssen bei sonstigem Ausschluß gleichzeitig geltend gemacht werden.
-(4) Wenn den Einwendungen rechtskräftig stattgegeben wird, ist die Vollstreckung einzustellen.
+(4) Wird den Einwendungen rechtskräftig stattgegeben, ist die Vollstreckung unter gleichzeitiger Aufhebung bestehender Pfändungspfandrechte einzustellen. Erfolgt die Einstellung wegen hemmender Tatsachen, sind nur jene Pfändungspfandrechte aufzuheben, die nach Eintritt der Hemmungswirkung erworben wurden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40218052","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 13","id":"NOR40246259","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
-**Einwendungen gegen die Durchführung der Vollstreckung**
-§ 13. (1) Wenn der Abgabenschuldner bestreitet, dass die Vollstreckbarkeit eingetreten ist oder dass die Abgabenbehörde auf die Einleitung der Vollstreckung überhaupt oder für eine einstweilen noch nicht abgelaufene Frist verzichtet hat, so hat er seine bezüglichen Einwendungen bei der Abgabenbehörde (§ 12 Abs. 2) geltend zu machen.
-(2) Die Bestimmungen des § 12 Abs. 3 und 4 finden sinngemäß Anwendung.
+**Einwendungen gegen den Exekutionstitel**
+§ 13. (1) Wenn der Abgabenschuldner behauptet, dass ein Exekutionstitel (§ 4) aus Gründen, die bereits im Zeitpunkt seiner Ausfertigung vorgelegen sind, zu Unrecht ausgestellt wurde, hat er seine Einwendungen bei der Abgabenbehörde (§ 12 Abs. 2) geltend zu machen.
+(2) § 12 Abs. 3 ist sinngemäß anzuwenden; wenn den Einwendungen rechtskräftig stattgegeben wird, ist die Vollstreckung unter gleichzeitiger Aufhebung aller bis dahin vollzogenen Vollstreckungsakte einzustellen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40218053","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 14","id":"NOR40246260","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Widerspruch Dritter**
 § 14. (1) Gegen die Vollstreckung kann auch von einer dritten Person Widerspruch erhoben werden, wenn dieselbe an einem durch die Vollstreckung betroffenen Gegenstande oder an einem Teile eines solchen ein Recht behauptet, welches die Vornahme der Vollstreckung unzulässig machen würde.
-(2) Wird einem solchen Widerspruch nicht von der Abgabenbehörde dadurch Rechnung getragen, dass sie die Vollstreckung auf den vom Widerspruch betroffenen Gegenstand einstellt, so ist der Widerspruch bei Gericht mittels Klage geltend zu machen; die Klage kann zugleich gegen die Republik Österreich und gegen den Abgabenschuldner gerichtet werden, welche in diesem Falle als Streitgenossen zu behandeln sind.
+(2) Wird einem solchen Widerspruch nicht von der Abgabenbehörde dadurch Rechnung getragen, dass sie die Vollstreckung auf den vom Widerspruch betroffenen Gegenstand unter gleichzeitiger Aufhebung aller bis dahin vollzogenen Vollstreckungsakte einstellt, so ist der Widerspruch bei Gericht mittels Klage geltend zu machen; die Klage kann zugleich gegen die Republik Österreich und gegen den Abgabenschuldner gerichtet werden, welche in diesem Falle als Streitgenossen zu behandeln sind.
 (3) Für die Klage ist das Bezirksgericht zuständig, in dessen Sprengel sich zur Zeit der Anbringung der Klage die Gegenstände ganz oder zum Teil befinden, an welchen die behaupteten Rechte bestehen sollen.
-(4) Wenn der Klage rechtskräftig stattgegeben wird, ist die Vollstreckung einzustellen.
+(4) Wenn der Klage rechtskräftig stattgegeben wird, ist die Vollstreckung gemäß Abs. 2 einzustellen.
 (5) Die Bewilligung der Aufschiebung obliegt diesfalls dem Gericht (§ 44 EO).
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40218054","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 15","id":"NOR40246261","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Berichtigung des Exekutionstitels**
-§ 15. (1) Im Exekutionstitel (§ 4) unterlaufene offenbare Unrichtigkeiten sind von Amts wegen oder auf Antrag des Abgabenschuldners zu berichtigen.
-(2) Eine gesetzwidrig oder irrtümlich erteilte Bestätigung der Vollstreckbarkeit ist von der Abgabenbehörde, die den Exekutionstitel ausgestellt hat, von Amts wegen oder auf Antrag des Abgabenschuldners aufzuheben. Mit diesem Antrag kann der Antrag auf Einstellung oder Aufschiebung der Vollstreckung verbunden werden.
+§ 15. Im Exekutionstitel (§ 4) unterlaufene offenbare Unrichtigkeiten sind von Amts wegen oder auf Antrag des Abgabenschuldners zu berichtigen.
+(Anm.: Abs. 2 aufgehoben durch Art. 15 Z 7, BGBl. I Nr. 108/2022)
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40218055","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 16","id":"NOR40246262","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
-**Einstellung, Einschränkung und Aufschiebung der Vollstreckung**
-§ 16. (1) Neben den in den §§ 12 bis 14 angeführten Fällen ist die Vollstreckung unter gleichzeitiger Aufhebung aller bis dahin vollzogenen Vollstreckungsakte auf Antrag oder von Amts wegen einzustellen
-- 1. wenn der ihr zugrunde liegende Exekutionstitel durch rechtskräftige Entscheidung aufgehoben wurde;
-- 2. wenn die Vollstreckung auf Sachen oder Forderungen geführt wird, die nach den geltenden Vorschriften der Vollstreckung überhaupt oder einer abgesonderten Vollstreckung entzogen sind;
-- 3. wenn die Vollstreckung gegen eine Gemeinde oder eine als öffentlich und gemeinnützig erklärte Anstalt gemäß § 8 Abs. 3 für unzulässig erklärt wurde;
-- 4. wenn die Vollstreckung aus anderen Gründen durch rechtskräftige Entscheidung für unzulässig erklärt wurde;
-- 5. wenn die Abgabenbehörde auf den Vollzug der bewilligten Vollstreckung überhaupt oder für eine einstweilen noch nicht abgelaufene Frist verzichtet hat oder wenn es von der Fortsetzung des Vollstreckungsverfahrens abgestanden ist;
-- 6. wenn sich nicht erwarten läßt, daß die Fortsetzung oder Durchführung der Vollstreckung einen die Kosten dieser Vollstreckung übersteigenden Ertrag ergeben wird;
-- 7. wenn die erteilte Bestätigung der Vollstreckbarkeit rechtskräftig aufgehoben wurde.
-(2) Macht der Drittschuldner bei der Abgabenbehörde die Unzulässigkeit der Vollstreckung (§ 65 Abs. 4) geltend, gilt dies als Antrag auf Einstellung derselben.
+**Einstellung der Vollstreckung aus sonstigen Gründen**
+§ 16. (1) Die Vollstreckung ist auf Antrag oder von Amts wegen einzustellen, wenn
+- 1. der betriebene Anspruch getilgt wurde;
+- 2. der ihr zugrunde liegende Exekutionstitel zum Zeitpunkt seiner Ausfertigung zu Unrecht ausgestellt wurde;
+- 3. die Vollstreckung auf Sachen oder Forderungen geführt wird, die nach den geltenden Vorschriften der Vollstreckung überhaupt oder einer abgesonderten Vollstreckung entzogen sind oder die vernichtet wurden;
+- 4. die Vollstreckung gegen eine Gemeinde oder eine als öffentlich und gemeinnützig erklärte Anstalt gemäß § 8 Abs. 3 für unzulässig erklärt wurde;
+- 5. Anfechtungsansprüche im Zusammenhang mit einem Insolvenzverfahren zu Recht geltend gemacht wurden;
+- 6. sich nicht erwarten lässt, dass die Fortsetzung oder Durchführung der Vollstreckung einen die Kosten dieser Vollstreckung übersteigenden Ertrag ergeben wird;
+- 7. die Exekution ohne das Bestehen eines Exekutionstitels durchgeführt wurde oder
+- 8. die Vollstreckbarerklärung eines ausländischen Exekutionstitels rechtskräftig aufgehoben wurde oder
+- 9. eine Ablöse für ein Pfandrecht an einer beweglichen Sache entrichtet wurde.
+(2) Die Einstellung gemäß Z 1, 5, 6, 8 und 9 erfolgt unter gleichzeitiger Aufhebung bestehender Pfändungspfandrechte, jene gemäß Z 2, 3, 4 und 7 unter gleichzeitiger Aufhebung aller bis dahin vollzogenen Vollstreckungsakte.
+(3) Macht der Drittschuldner bei der Abgabenbehörde die Unzulässigkeit der Vollstreckung (§ 65 Abs. 4) geltend, gilt dies als Antrag auf Einstellung derselben.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12042253","since":"1950-01-01"} -->
+<!-- {"label":"§ 17","id":"NOR40246263","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
-§ 17. (1) Treten die in den §§ 12 bis 16 bezeichneten Einstellungsgründe nur hinsichtlich einzelner der in Vollstreckung gezogenen Gegenstände oder eines Teiles des vollstreckbaren Anspruches ein, so hat statt der Einstellung eine verhältnismäßige Einschränkung stattzufinden.
+**Einschränkung der Vollstreckung**
+§ 17. (1) Treten die in den §§ 12 bis 14 oder 16 bezeichneten Einstellungsgründe nur hinsichtlich einzelner der in Vollstreckung gezogenen Gegenstände oder eines Teiles des vollstreckbaren Anspruches ein, so hat statt der Einstellung eine verhältnismäßige Einschränkung stattzufinden.
 (2) Außerdem ist die Vollstreckung einzuschränken, wenn sie in größerem Umfange vollzogen wurde, als zur Erzielung vollständiger Befriedigung notwendig ist.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40072309","since":"2005-12-31","amended_by":"BGBl. I Nr. 161/2005"} -->
+<!-- {"label":"§ 18","id":"NOR40246264","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
+**Aufschiebung der Vollstreckung**
 § 18. Die Aufschiebung der Vollstreckung kann auf Antrag bewilligt werden
 - 1. wenn die Aufhebung des über den Abgabenanspruch ausgestellten Exekutionstitels beantragt wird;
 - 2. wenn in bezug auf einen der im § 4 angeführten Exekutionstitel die Wiederaufnahme des Verfahrens oder die Wiedereinsetzung in den vorigen Stand beantragt wird;
 - 3. wenn gemäß § 16 die Einstellung beantragt wird;
 - 4. wenn gemäß §§ 12 oder 13 Einwendungen erhoben werden;
-- 5. wenn gegen einen Vorgang des Vollstreckungsvollzuges Beschwerde geführt wird und die für die Entscheidung darüber erforderlichen Erhebungen nicht unverzüglich stattfinden können;
+- 5. wenn gegen einen Vorgang des Vollstreckungsvollzuges Beschwerde (§ 6a) geführt wird und die für die Entscheidung darüber erforderlichen Erhebungen nicht unverzüglich stattfinden können;
 - 6. wenn ein Antrag gemäß § 15 eingebracht wurde;
 - 7. wenn nach Beginn des Vollzuges der Vollstreckung ein Ansuchen um Zahlungserleichterung (§ 212 der Bundesabgabenordnung) eingebracht wird.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40218056","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 19","id":"NOR40246265","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 § 19. (1) Bei Aufschiebung der Vollstreckung bleiben, sofern die Abgabenbehörde nicht etwas anderes anordnet, alle Vollstreckungsakte einstweilen bestehen, welche zur Zeit des Ansuchens um Aufschiebung bereits in Vollzug gesetzt waren.
-(2) Die Bewilligung der Aufschiebung hat zu unterbleiben, wenn die Vollstreckung begonnen oder fortgeführt werden kann, ohne daß dies für denjenigen, der die Aufschiebung verlangt, mit der Gefahr eines unersetzlichen oder schwer zu ersetzenden Vermögensnachteiles verbunden wäre.
+(2) Im Falle einer Hemmung der Einbringung (§ 230 BAO) kann die Abgabenbehörde auf Antrag oder von Amts wegen unbeschadet einer verfügten Überweisung (§ 71) für die Dauer der Hemmung eine Herabsetzung des Überweisungsbetrages oder eine Aussetzung der Überweisung verfügen. Der Drittschuldner ist über die Herabsetzung zu verständigen. § 74 Abs. 2 ist nicht anzuwenden.
 (3) Bei Bewilligung der Aufschiebung hat die Abgabenbehörde anzugeben, für wie lange die Vollstreckung aufgeschoben sein soll.
 
 ## § 20
@@ -223,7 +233,7 @@ vorgenommen werden.
 (3) Soweit personenbezogene Daten in einem das Vollstreckungsverfahren betreffenden Akt enthalten sind, besteht für die betroffene Person das Recht auf Auskunft gemäß Art. 15 DSGVO ausschließlich nach Maßgabe des Abs. 1. Für das Verfahren der Einsicht- oder Abschriftnahme (einschließlich deren Verweigerung) gelten die Regelungen der Abs. 1 und 2 sowie der Bundesabgabenordnung.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40218062","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 26","id":"NOR40246266","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Gebühren und Auslagenersätze**
 § 26. (1) Der Abgabenschuldner hat für Amtshandlungen des Vollstreckungsverfahrens nachstehende Gebühren zu entrichten:
@@ -234,9 +244,8 @@ Das Mindestmaß dieser Gebühren beträgt 10 Euro.
 (3) Außer den gemäß Abs. 1 zu entrichtenden Gebühren hat der Abgabenschuldner auch die durch die Vollstreckungsmaßnahmen verursachten Barauslagen zu ersetzen. Zu diesen zählen auch die Entlohnung der bei der Durchführung des Vollstreckungsverfahrens verwendeten Hilfspersonen, wie Schätzleute und Verwahrer, ferner bei Durchführung der Versteigerung durch einen Versteigerer dessen Kosten sowie die Kosten der Überstellung.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 161/2005)
 (5) Gebühren und Auslagenersätze werden mit Beginn der jeweiligen Amtshandlung fällig und können gleichzeitig mit dem einzubringenden Abgabenbetrag vollstreckt werden; sie sind mit Bescheid festzusetzen, wenn sie nicht unmittelbar aus einem Verkaufserlös beglichen werden (§ 51).
-(6) Im Falle der nachträglichen Herabsetzung der Abgabenschuld sind die nach Abs. 1 festgesetzten Gebühren auf Antrag des Abgabepflichtigen unter rückwirkender Berücksichtigung des Herabsetzungsbetrages zu berechnen; fällt die Abgabenschuld nachträglich zur Gänze weg, so sind die Bescheide, mit denen die Gebühren nach Abs. 1 festgesetzt wurden, auf Antrag aufzuheben.
-(7) Abs. 6 zweiter Halbsatz gilt sinngemäß für den Ersatz von Barauslagen nach Abs. 3, es sei denn, die Barauslagen sind dem Vermögen des Abgabepflichtigen zugutegekommen oder der Abgabepflichtige hat durch sein Verhalten maßgebend zum Entstehen dieser Kosten beigetragen.
-(8) Anträge nach Abs. 6 und 7 haben die Bezeichnung der Festsetzungsbescheide nach Abs. 5 und allenfalls der Bescheide nach § 51 zu enthalten und sind nur innerhalb eines Jahres nach Ablauf des Jahres, in dem die Abgabenschuld herabgesetzt wurde oder weggefallen ist, zulässig. Die Abs. 6 und 7 finden keine Anwendung auf abgeschriebene (§§ 235, 236 BAO) Nebengebühren.
+(6) Im Falle einer Einstellung nach § 13 Abs. 2, § 14 Abs. 2 oder § 16 Abs. 1 Z 2, 3, 4 oder 7 sind Gebührenfestsetzungen gemäß Abs. 1 und 3 aufzuheben.
+(Anm.: Abs. 7 und 8 aufgehoben durch Art. 15 Z 13 lit. b, BGBl. I Nr. 108/2022)
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40218063","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
@@ -554,12 +563,12 @@ Das Mindestmaß dieser Gebühren beträgt 10 Euro.
 § 52. Gegen Bescheide und Verfügungen, durch welche die Verwahrung gepfändeter Gegenstände, deren Schätzung vor dem Versteigerungstermine, die Übersendung an einen anderen Ort zum Zwecke des Verkaufes oder die Einbeziehung der gepfändeten Gegenstände in die in Ansehung anderer Pfandstücke bewilligte Versteigerung angeordnet oder ein Verwahrer ernannt wird, ferner gegen den Bescheid, welcher den Versteigerungstermin bestimmt, findet ein Rechtsmittel nicht statt.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40218084","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 53","id":"NOR40246267","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **III. Abschnitt**
 **Vollstreckung auf grundbücherlich nicht sichergestellte Geldforderungen**
 **Arbeitseinkommen**
-§ 53. Im abgabenbehördlichen Vollstreckungsverfahren sind die Bestimmungen der §§ 290 bis einschließlich 291a, der §§ 291d, 291e, 292, 292d, 292e, 292f, 292g, 292h Abs. 1, 292j und 299a der EO sinngemäß anzuwenden.
+§ 53. Im abgabenbehördlichen Vollstreckungsverfahren sind die Bestimmungen der §§ 290 bis einschließlich 291a, der §§ 291d, 291e, 292, 292d, 292e, 292f, 292h Abs. 1 und 299a der EO sinngemäß anzuwenden.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR40218085","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
@@ -736,7 +745,7 @@ ob der Arbeitnehmer Anspruch auf einen Teil des Entgelts gegen einen Dritten hat
 (Anm.: Abs. 4 aufgehoben durch Art. 6 Z 33 lit. b, BGBl. I Nr. 104/2019)
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40218099","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 80","id":"NOR40246268","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **II. Abschnitt**
 **Vollstreckung auf grundbücherlich nicht sichergestellte Geldforderungen und auf Ansprüche auf Herausgabe und Leistung beweglicher körperlicher Sachen**
@@ -744,7 +753,7 @@ ob der Arbeitnehmer Anspruch auf einen Teil des Entgelts gegen einen Dritten hat
 (2) Insoweit eine Forderung zur Einziehung einem Gläubiger überwiesen wurde, ist eine neuerliche Überweisung an einen anderen Gläubiger unstatthaft.
 (3) Jeder Gläubiger, für den die Forderung gepfändet ist, kann auf seine Kosten einem Rechtsstreit des Überweisungsgläubigers gegen den Drittschuldner als Nebenintervenient beitreten. Die Entscheidung, welche in diesem Rechtsstreit über die in der Klage geltend gemachte Forderung gefällt wird, ist für und gegen sämtliche Gläubiger wirksam, zu deren Gunsten die Pfändung der Forderung erfolgt.
 (4) Im Falle der Verzögerung der Beitreibung kann überdies jeder andere auf dieselbe Forderung Exekution führende Gläubiger den Antrag stellen, daß die Überweisung der Forderung an den säumigen Gläubiger aufgehoben und behufs Einziehung der gepfändeten Forderung vom Exekutionsgerichte ein Kurator bestellt werde. Vor der Entscheidung über einen solchen Antrag ist der betreibende Gläubiger einzuvernehmen, dem die Forderung überwiesen wurde.
-(5) Von Amts wegen oder auf Antrag kann zur Einziehung der Forderung ein Kurator vom Exekutionsgerichte bestellt werden, wenn dieselbe Forderung nach Teilbeträgen verschiedenen Gläubigern zur Einziehung überwiesen wird und sich diese über die Bestellung eines gemeinsamen Bevollmächtigten nicht einigen. Das weitere Verfahren bestimmt sich nach § 315 EO
+(5) Von Amts wegen oder auf Antrag kann zur Einziehung der Forderung ein Kurator vom Exekutionsgerichte bestellt werden, wenn dieselbe Forderung nach Teilbeträgen verschiedenen Gläubigern zur Einziehung überwiesen wird und sich diese über die Bestellung eines gemeinsamen Bevollmächtigten nicht einigen. Das weitere Verfahren bestimmt sich nach § 315 Abs. 1 EO
 (6) Erlegt der Drittschuldner den Betrag zu Gericht (§ 307 EO), so sind abgabenbehördliche Pfandrechte in dem im abgabenbehördlichen Vollstreckungsverfahren begründeten Rang bei der Verteilung durch das Gericht auf Anmelden zu berücksichtigen.
 
 ## § 81
@@ -762,14 +771,14 @@ ob der Arbeitnehmer Anspruch auf einen Teil des Entgelts gegen einen Dritten hat
 § 84. Trifft eine abgabenbehördliche Vollstreckung im Sinn des I. und II. Teiles des II. Hauptstückes mit einer anderen nichtgerichtlichen Vollstreckung zusammen, so gelten die folgenden Bestimmungen.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR40218102","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 85","id":"NOR40246269","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **II. TEIL**
 **Vollstreckung auf bewegliche körperliche Sachen**
 § 85. (1) Die Pfändung erfolgt durch die Abgabenbehörde oder die andere nichtgerichtliche Vollstreckungsbehörde getrennt nach den hiefür geltenden Vorschriften.
 (2) Soweit die Abgabenbehörde und die andere Vollstreckungsbehörde (Abs. 1) nicht eine andere Vereinbarung treffen, führt jene Vollstreckungsbehörde die Verwertung durch, die das Verwertungsverfahren als erste angeordnet hat.
 (3) Bei der Verwendung des Verkaufserlöses durch die Abgabenbehörde oder die andere Vollstreckungsbehörde gemäß Abs. 1 sind die Pfandrechte in dem im Vollstreckungsverfahren begründeten Rang zu berücksichtigen.
-(4) Hat eine Vollstreckungsbehörde im Sinne des § 2 Abs. 2 lit. b bewegliche körperliche Sachen gepfändet, hat sie hiervon das Bezirksgericht, in dessen Sprengel die Pfändung vorgenommen wurde (§ 18 Z 4 EO) durch Übersendung des Pfändungsprotokolls oder eines kurzen Auszuges daraus zu verständigen. § 8 Abs. 1 und 3 sind auch von den Vollstreckungsbehörden gemäß § 2 Abs. 2 lit. b zu beachten.
+(4) Hat eine Vollstreckungsbehörde im Sinne des § 2 Abs. 2 lit. b bewegliche körperliche Sachen gepfändet, hat sie hiervon das Bezirksgericht, in dessen Sprengel die Pfändung vorgenommen wurde durch Übersendung des Pfändungsprotokolls oder eines kurzen Auszuges daraus zu verständigen. § 8 Abs. 1 und 3 sind auch von den Vollstreckungsbehörden gemäß § 2 Abs. 2 lit. b zu beachten.
 (5) Vor Einleitung eines Verwertungsverfahrens haben die in § 2 Abs. 2 lit. b bezeichneten Vollstreckungsbehörden und die für den Abgabenschuldner zuständige Abgabenbehörde einander zu verständigen, wobei die Verständigungspflicht jene Behörde trifft, die das Verwertungsverfahren einleiten will. Hat die jeweils andere Behörde an dem zu verwertenden Gegenstand ein Pfandrecht erworben, so haben beide Behörden hinsichtlich der Durchführung des Verwertungsverfahrens eine Vereinbarung zu treffen, die dem Abgabenschuldner zur Kenntnis zu bringen ist.
 (6) Bei der Verwendung des Verwertungserlöses sind Pfandrechte der jeweils anderen Behörde nach ihrem Rang zu berücksichtigen.
 (7) Im Fall der Ergebnislosigkeit des von einer Behörde eingeleiteten Verwertungsverfahrens kann die jeweils andere Behörde ihr Verwertungsverfahren fortsetzen.
