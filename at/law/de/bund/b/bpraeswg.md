@@ -31,9 +31,9 @@ language_status: "official"
 (3) Jeder politische Bezirk, in den Bundesländern Niederösterreich und Vorarlberg jeder Verwaltungsbezirk, und jede Stadt mit eigenem Statut bildet einen Stimmbezirk. In der Stadt Wien ist jeder Gemeindebezirk ein Stimmbezirk. Im Stimmbezirk werden die Wahlergebnisse der örtlichen Wahlen zusammengefaßt. Die Stimmbezirke der Landeswahlkreise werden in einem oder mehreren der gemäß § 3 NRWO eingerichteten Regionalwahlkreise entsprechend der Anlage 1 der NRWO zusammengefaßt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40045266","since":"2004-01-01","amended_by":"BGBl. I Nr. 90/2003"} -->
+<!-- {"label":"§ 4","id":"NOR40245544","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
-§ 4. Wahlberechtigt sind alle Männer und Frauen, die am Tag der Wahl das Wahlrecht zum Nationalrat besitzen.
+§ 4. Wahlberechtigt sind alle Personen, die am Tag der Wahl das Wahlrecht zum Nationalrat besitzen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40188299","since":"2018-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
@@ -75,10 +75,10 @@ language_status: "official"
 (2) Eine Wiederwahl für die unmittelbar folgende Funktionsperiode ist nur einmal zulässig.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40190966","since":"2018-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 7","id":"NOR40245545","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
 § 7. (1) Wahlvorschläge für die Wahl des Bundespräsidenten müssen der Bundeswahlbehörde spätestens am siebenunddreißigsten Tag vor dem Wahltag bis 17 Uhr vorgelegt werden; § 42 Abs. 1 NRWO ist sinngemäß anzuwenden. Den Wahlvorschlägen sind insgesamt 6 000 Unterstützungserklärungen nach Muster der Anlage 1 und Auslands-Unterstützungserklärungen nach Muster der Anlage 7 anzuschließen.
-(2) Die Unterstützungserklärung hat die Bestätigung der Gemeinde zu enthalten, dass die in der Erklärung genannte Person am Stichtag in der Wählerevidenz eingetragen und wahlberechtigt (§ 21 Abs. 1 NRWO) war. Diese Bestätigung ist von der Gemeinde nur dann zu erteilen, wenn die in der Erklärung genannte Person vor der zur Führung der Wählerevidenz zuständigen Gemeindebehörde persönlich erscheint, ihre Identität durch ein mit Lichtbild ausgestattetes Identitätsdokument (zB Personalausweise, Pässe und Führerscheine) nachgewiesen hat, die Unterstützungserklärung die Angaben über Vornamen, Familiennamen, Geburtsdatum und Wohnadresse sowie den Namen des zu unterstützenden Wahlwerbers enthält und die eigenhändige Unterschrift der die Unterstützungserklärung abgebenden Person entweder vor der Gemeindebehörde geleistet wurde oder gerichtlich oder notariell beglaubigt ist. Die Gemeinden sind verpflichtet, Unterstützungswilligen Drucksorten nach Muster der Anlage 1 ohne Einhebung von Verwaltungsabgaben, sonstigen Abgaben und Gebühren zur Verfügung zu stellen; hiebei haben sie ihnen allenfalls zur Verfügung stehende, auf den vom Unterstützungswilligen bezeichneten Wahlwerber lautende Drucksorten zu verwenden. Die Bestätigung auf einer Unterstützungserklärung ist unverzüglich auszufertigen.
+(2) Die Unterstützungserklärung hat die Bestätigung der Gemeinde zu enthalten, dass die in der Erklärung genannte Person am Stichtag in der Wählerevidenz eingetragen und wahlberechtigt (§ 21 Abs. 1 NRWO) war. Diese Bestätigung ist von der Gemeinde nur dann zu erteilen, wenn die in der Erklärung genannte Person vor der zur Führung der Wählerevidenz zuständigen Gemeindebehörde persönlich erscheint, ihre Identität durch ein mit Lichtbild ausgestattetes Identitätsdokument (zB Personalausweise, Pässe und Führerscheine) nachgewiesen hat, die Unterstützungserklärung die Angaben über Vornamen, Familiennamen, Geburtsdatum und Wohnort sowie den Namen des zu unterstützenden Wahlwerbers enthält und die eigenhändige Unterschrift der die Unterstützungserklärung abgebenden Person entweder vor der Gemeindebehörde geleistet wurde oder gerichtlich oder notariell beglaubigt ist. Die Gemeinden sind verpflichtet, Unterstützungswilligen Drucksorten nach Muster der Anlage 1 ohne Einhebung von Verwaltungsabgaben, sonstigen Abgaben und Gebühren zur Verfügung zu stellen; hiebei haben sie ihnen allenfalls zur Verfügung stehende, auf den vom Unterstützungswilligen bezeichneten Wahlwerber lautende Drucksorten zu verwenden. Die Bestätigung auf einer Unterstützungserklärung ist unverzüglich auszufertigen.
 (3) Eine Gemeinde hat einem im Ausland wohnenden Wahlberechtigten auf Anforderung ein Formular einer Auslands-Unterstützungserklärung zu übermitteln; die Gemeinde hat in das Formular den Namen und das Geburtsdatum des Unterstützungswilligen einzutragen und durch Eintragung in die entsprechenden Rubriken zu bestätigen, dass der Unterstützungswillige am Stichtag in der Wählerevidenz eingetragen und wahlberechtigt (§ 21 Abs. 1 NRWO) ist.
 (4) Ein im Ausland lebender Wahlberechtigter kann einen Wahlvorschlag unterstützen, in dem er bei einer österreichischen Vertretungsbehörde persönlich erscheint, seine Identität durch ein mit Lichtbild ausgestattetes Identitätsdokument (zB Personalausweise, Pässe und Führerscheine) nachweist und eine Auslands-Unterstützungserklärung, die eine Bestätigung gemäß Abs. 3 aufweist, eigenhändig unterschreibt.
 (5) Für jede Wahl darf für eine Person nur einmal eine Bestätigung entweder auf einer Unterstützungserklärung oder auf einer Auslands-Unterstützungserklärung ausgestellt werden. Die Gemeinden haben Vermerke, die sie zur Verhinderung einer doppelten oder mehrfachen Erteilung einer Bestätigung gemäß den Abs. 2 oder 3 getätigt haben, unverzüglich zu löschen, wenn das Ergebnis der Wahl unanfechtbar feststeht.
@@ -351,13 +351,13 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,28 Euro)
 (8) (Verfassungsbestimmung) Für den Fall der gleichzeitigen Durchführung der Wahl mit einer anderen Wahl sind, wenn die in den für die beiden Wahlen gebildeten Wählerverzeichnissen erfassten Personen nicht identisch sind, unterschiedliche und sich deutlich unterscheidende Stimmzettel und Wahlkuverts zu verwenden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40140709","since":"2012-07-05","amended_by":"BGBl. I Nr. 59/2012"} -->
+<!-- {"label":"§ 27","id":"NOR40245546","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
-§ 27. (1) Mit der Vollziehung dieses Bundesgesetzes ist, soweit dieses Bundesgesetz nicht anderes bestimmt, der Bundesminister für Inneres, hinsichtlich der §§ 5a Abs. 4, 7 Abs. 4 und 6 und des Hinweises der Anlage 6 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und hinsichtlich des § 10 Abs. 3 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und dem Bundesminister für Landesverteidigung und Sport betraut. Die Vollziehung des § 24 fällt in die Zuständigkeit des Bundesministers für Finanzen. Mit der Vollziehung des § 24a Abs. 1 bis 8 ist der Bundeskanzler betraut.
+§ 27. (1) Mit der Vollziehung dieses Bundesgesetzes ist, soweit dieses Bundesgesetz nicht anderes bestimmt, der Bundesminister für Inneres, hinsichtlich der §§ 5a Abs. 4, 7 Abs. 4 und 6 und des Hinweises der Anlage 7 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten, hinsichtlich des § 5a Abs. 11 im Einvernehmen mit dem Bundesminister für Arbeit und Wirtschaft und hinsichtlich des § 10 Abs. 3 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und dem Bundesminister für Landesverteidigung betraut. Die Vollziehung des § 24 Abs. 1 betreffend § 125 NRWO fällt in die Zuständigkeit des Bundesministers für Finanzen. Mit der Vollziehung des § 24a Abs. 1 bis 8 ist der Bundeskanzler betraut.
 (2) (Verfassungsbestimmung) Mit der Vollziehung des § 24a Abs. 9 bis 15 ist die Bundesregierung betraut.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40202827","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 28","id":"NOR40245547","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
 § 28. (1) Die §§ 3 Abs. 1 und 3, 5 Abs. 2, 5a, 7, 8 Abs. 3 bis 5, 9 Abs. 1 (Anm.: fehlt Abs. 3), 10, 10a, 11 Abs. 1 (Anm.: richtig Abs. 2) und 3 bis 8, 12 Abs. 3 bis 5, 13 Abs. 1 und 3, 14, 15, 16 Abs. 1, 5 und 6, 17 bis 19, 24 Abs. 1 und 27 sowie die Anlagen 1, 4, 5 und 6 (Anm.: fehlt Anlage 7) in der Fassung des Bundesgesetzes BGBl. I Nr. 159/1998 treten am 1. Jänner 1999 in Kraft.
 (2) Die §§ 7 Abs. 9, 11 Abs. 7 und 23 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 treten mit 1. Jänner 2002 in Kraft.
@@ -373,12 +373,13 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,28 Euro)
 (12) § 5 Abs. 2, § 5a Abs. 5, 8, 13 und 15 sowie § 7 Abs. 5 in der Fassung BGBl. I Nr. 106/2016 treten mit 1. Jänner 2018 in Kraft.
 (13) § 25a in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2016 tritt mit 31. Dezember 2017 außer Kraft.
 (14) § 25a in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.
+(15) § 4, § 27 Abs. 1 sowie die Anlagen 1 und 7 in der Fassung des Wahlrechtsänderungsgesetzes 2022, BGBl. I Nr. 101/2022, treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40116325","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
+<!-- {"label":"Anl. 1","id":"NOR40245548","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
 **Anlage 1**
-/Dokumente/Bundesnormen/NOR40116325/image001.jpg
+/Dokumente/Bundesnormen/NOR40245548/hauptdokument.img1is.png
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40116326","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
@@ -415,7 +416,7 @@ Papierfarbe: beige
 /Dokumente/Bundesnormen/NOR40129396/hauptdokument.img1is.jpg
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR40116330","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
+<!-- {"label":"Anl. 7","id":"NOR40245549","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
 **Anlage 7**
-/Dokumente/Bundesnormen/NOR40116330/image001.jpg
+/Dokumente/Bundesnormen/NOR40245549/hauptdokument.img1is.png

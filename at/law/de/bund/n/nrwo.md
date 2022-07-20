@@ -257,13 +257,13 @@ language_status: "official"
 (8) Der Bundesminister für europäische und internationale Angelegenheiten kann bei Zuwiderhandlung Wahlbeobachtern oder deren Begleitpersonen die gemäß § 20a Abs. 2 erteilte Akkreditierung entziehen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40088031","since":"2007-07-01","amended_by":"BGBl. I Nr. 28/2007"} -->
+<!-- {"label":"§ 21","id":"NOR40245532","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
 **II. HAUPTSTÜCK**
 **Wahlrecht, Erfassung der Wahlberechtigten**
 **1. Abschnitt**
 **Wahlrecht**
-§ 21. (1) Wahlberechtigt sind alle Männer und Frauen, die die österreichische Staatsbürgerschaft besitzen, am Tag der Wahl das 16. Lebensjahr vollendet haben und vom Wahlrecht nicht ausgeschlossen sind.
+§ 21. (1) Wahlberechtigt sind alle Personen, die die österreichische Staatsbürgerschaft besitzen, am Tag der Wahl das 16. Lebensjahr vollendet haben und vom Wahlrecht nicht ausgeschlossen sind.
 (2) Ob die Voraussetzungen nach Abs. 1 zutreffen, ist, abgesehen vom Wahlalter, nach dem Stichtag (§ 1 Abs. 2) zu beurteilen.
 
 ## § 22
@@ -379,11 +379,11 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (2) Das abgeschlossene Wählerverzeichnis ist der Wahl unter Beifügung der gemäß § 40 Abs. 1 vorgenommenen Vermerke zugrunde zu legen. Zu diesem Zweck ist nach Ablauf der im § 39 Abs. 1 vorgesehenen Frist ein aktualisierter Ausdruck des Wählerverzeichnisses herzustellen, bei dem in der Rubrik „Anmerkung“ bei den Namen jener Wähler, für die eine Wahlkarte ausgestellt worden ist, das Wort „Wahlkarte“ aufzuscheinen hat und überdies die Zeilen, in denen dieses Wort aufscheint, z. B. durch Kursivschrift, Fettdruck oder Farbdruck besonders hervorgehoben sind.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40152567","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
+<!-- {"label":"§ 35","id":"NOR40245533","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
 **Berichte über die Zahl der Wahlberechtigten**
-§ 35. (1) Vor Auflegung des Wählerverzeichnisses (§ 25) haben die Bezirkswahlbehörden die Zahl der wahlberechtigten Personen im Stimmbezirk, getrennt nach Männern und Frauen, der Landeswahlbehörde und diese für den Bereich des Bundeslandes der Bundeswahlbehörde auf die schnellste Art bekanntzugeben (Sofortmeldung).
-(2) Desgleichen sind auch die Änderungen der Zahl der wahlberechtigten Personen, die sich durch das Berichtigungs- und Beschwerdeverfahren ergeben, nach Abschluß des Wählerverzeichnisses der Landeswahlbehörde und von dieser unverzüglich der Bundeswahlbehörde zu berichten.
+§ 35. (1) Am zwanzigsten Tag nach dem Stichtag hat die Bundeswahlbehörde die Zahl der wahlberechtigten Personen, gegliedert nach Ländern, Regionalwahlkreisen, Stimmbezirken und Gemeinden unter Heranziehung der Daten des ZeWaeR zu veröffentlichen.
+(2) Desgleichen hat die Bundeswahlbehörde nach Abschluss der Wählerverzeichnisse sowie am zweiten Tag vor dem Wahltag vorzugehen.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40191134","since":"2018-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
@@ -442,24 +442,24 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (4) Ob und in welcher Weise für Wahlkartenwähler besondere Wahllokale zu bestimmen sind, ist in den §§ 56, 72 und 73 angeordnet. Über die Ausübung der Wahl durch Wahlkartenwähler enthalten die §§ 60, 68, 70 und 82 die näheren Vorschriften.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40180913","since":"2017-01-01","amended_by":"BGBl. I Nr. 41/2016"} -->
+<!-- {"label":"§ 41","id":"NOR40245534","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
 **III. HAUPTSTÜCK**
 **Wählbarkeit, Wahlbewerbung**
 **1. Abschnitt**
 **Wählbarkeit**
-§ 41. (1) Wählbar sind alle Männer und Frauen, die am Stichtag die österreichische Staatsbürgerschaft besitzen und am Tag der Wahl das 18. Lebensjahr vollendet haben. Nicht wählbar ist, wer durch ein inländisches Gericht wegen einer oder mehrerer mit Vorsatz begangener und von Amts wegen zu verfolgender gerichtlich strafbarer Handlungen rechtskräftig zu einer nicht bedingt nachgesehenen sechs Monate übersteigenden Freiheitsstrafe oder zu einer bedingt nachgesehenen ein Jahr übersteigenden Freiheitsstrafe verurteilt wurde. Der Ausschluss von der Wählbarkeit endet nach sechs Monaten. Die Frist beginnt, sobald die Strafe vollstreckt ist und mit Freiheitsentziehung verbundene vorbeugende Maßnahmen vollzogen oder weggefallen sind; ist die Strafe nur durch Anrechnung einer Vorhaft verbüßt worden oder zur Gänze bedingt nachgesehen worden, so beginnt die Frist mit Rechtskraft des Urteils.
+§ 41. (1) Wählbar sind alle Personen, die am Stichtag die österreichische Staatsbürgerschaft besitzen und am Tag der Wahl das 18. Lebensjahr vollendet haben. Nicht wählbar ist, wer durch ein inländisches Gericht wegen einer oder mehrerer mit Vorsatz begangener und von Amts wegen zu verfolgender gerichtlich strafbarer Handlungen rechtskräftig zu einer nicht bedingt nachgesehenen sechs Monate übersteigenden Freiheitsstrafe oder zu einer bedingt nachgesehenen ein Jahr übersteigenden Freiheitsstrafe verurteilt wurde. Der Ausschluss von der Wählbarkeit endet nach sechs Monaten. Die Frist beginnt, sobald die Strafe vollstreckt ist und mit Freiheitsentziehung verbundene vorbeugende Maßnahmen vollzogen oder weggefallen sind; ist die Strafe nur durch Anrechnung einer Vorhaft verbüßt worden oder zur Gänze bedingt nachgesehen worden, so beginnt die Frist mit Rechtskraft des Urteils.
 (2) Ist nach anderen gesetzlichen Bestimmungen der Eintritt von Rechtsfolgen ausgeschlossen, sind die Rechtsfolgen erloschen oder sind dem Verurteilten alle Rechtsfolgen nachgesehen worden, so ist er auch von der Wählbarkeit nicht ausgeschlossen. Wird die bedingte Nachsicht widerrufen, so tritt mit dem Tag der Rechtskraft dieses Beschlusses der Ausschluss von der Wählbarkeit ein.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40191136","since":"2018-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 42","id":"NOR40245535","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
 **2. Abschnitt**
 **Wahlbewerbung**
 **Einbringung, erste Überprüfung und Unterstützung der Landeswahlvorschläge**
 § 42. (1) Eine wahlwerbende Partei hat ihren Wahlvorschlag für das erste und zweite Ermittlungsverfahren (Landeswahlvorschlag) spätestens am achtundfünfzigsten Tag vor dem Wahltag bis 17 Uhr der Landeswahlbehörde vorzulegen; § 122 ist nicht anzuwenden. Der Landeswahlleiter hat nach sofortiger Überprüfung des Landeswahlvorschlages auf offensichtliche Mängel auf diesem den Tag und die Uhrzeit seines Einlangens zu vermerken. Fallen dem Landeswahlleiter an einem rechtzeitig vorgelegten Landeswahlvorschlag offensichtliche Mängel auf, so hat der Landeswahlleiter der wahlwerbenden Partei über ihr Verlangen die Möglichkeit zur Verbesserung einzuräumen, wobei die Wiedervorlage des verbesserten Landeswahlvorschlages gleichfalls innerhalb der für die Einbringung von Landeswahlvorschlägen vorgeschriebenen Frist erfolgen muß, und erst danach den Eingangsvermerk anzubringen.
 (2) Der Landeswahlvorschlag muss von wenigstens drei Mitgliedern des Nationalrates unterschrieben oder von Personen, die am Stichtag in einer Gemeinde des Landeswahlkreises in der Wählerevidenz eingetragen und wahlberechtigt (§ 21 Abs. 1) waren, unterstützt sein, und zwar in den Landeswahlkreisen Burgenland und Vorarlberg von je 100, in den Landeswahlkreisen Kärnten, Salzburg und Tirol von je 200, in den Landeswahlkreisen Oberösterreich und Steiermark von je 400 und in den Landeswahlkreisen Niederösterreich und Wien von je 500 Personen. Hierbei sind dem Landeswahlvorschlag die nach Muster Anlage 4 ausgefüllten und gemäß Abs. 3 eigenhändig unterfertigten Unterstützungserklärungen anzuschließen.
-(3) Die Unterstützungserklärung hat die Bestätigung der Gemeinde zu enthalten, dass die in der Erklärung genannte Person am Stichtag in der Wählerevidenz eingetragen und wahlberechtigt (§ 21 Abs. 1) war. Diese Bestätigung ist von der Gemeinde nur dann zu erteilen, wenn die in der Erklärung genannte Person vor der zur Führung der Wählerevidenz zuständigen Gemeindebehörde persönlich erscheint, ihre Identität durch ein mit Lichtbild ausgestattetes Identitätsdokument (zum Beispiel Reisepass, Personalausweis, Führerschein) nachgewiesen hat, die Unterstützungserklärung die Angaben über Vornamen, Familiennamen, Geburtsdatum und Wohnadresse sowie den Namen der zu unterstützenden wahlwerbenden Partei enthält und die eigenhändige Unterschrift der in der Unterstützungserklärung genannten Person entweder vor der Gemeindebehörde geleistet wurde oder gerichtlich oder notariell beglaubigt ist.
+(3) Die Unterstützungserklärung hat die Bestätigung der Gemeinde zu enthalten, dass die in der Erklärung genannte Person am Stichtag in der Wählerevidenz eingetragen und wahlberechtigt (§ 21 Abs. 1) war. Diese Bestätigung ist von der Gemeinde nur dann zu erteilen, wenn die in der Erklärung genannte Person vor der zur Führung der Wählerevidenz zuständigen Gemeindebehörde persönlich erscheint, ihre Identität durch ein mit Lichtbild ausgestattetes Identitätsdokument (zum Beispiel Reisepass, Personalausweis, Führerschein) nachgewiesen hat, die Unterstützungserklärung die Angaben über Vornamen, Familiennamen, Geburtsdatum und Wohnort sowie die Bezeichnung der zu unterstützenden wahlwerbenden Partei enthält und die eigenhändige Unterschrift der in der Unterstützungserklärung genannten Person entweder vor der Gemeindebehörde geleistet wurde oder gerichtlich oder notariell beglaubigt ist.
 (4) Die Gemeinden sind verpflichtet, eine Bestätigung gemäß Abs. 3 unverzüglich und ohne Einhebung von Verwaltungsabgaben, sonstigen Abgaben oder Gebühren auszufertigen. Eine solche Bestätigung darf für eine Person nur einmal ausgestellt werden. Die Gemeinden haben Vermerke, die sie zur Verhinderung einer doppelten oder mehrfachen Erteilung einer Bestätigung gemäß Abs. 3 getätigt haben, unverzüglich zu löschen, wenn das Ergebnis der Wahl unanfechtbar feststeht.
 
 ## § 43
@@ -539,7 +539,7 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 § 51. Wird ein Landeswahlvorschlag nicht veröffentlicht, so ist der Kostenbeitrag (§ 43 Abs. 4) zurückzuerstatten.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40202837","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 52","id":"NOR40245536","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
 **IV. HAUPTSTÜCK**
 **Abstimmungsverfahren**
@@ -549,10 +549,11 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 § 52. (1) Jede Gemeinde ist Wahlort.
 (2) Außerhalb Wiens bestimmen die Gemeindewahlbehörden, ob eine Gemeinde gemäß § 53 in Wahlsprengel einzuteilen ist. Die Gemeindewahlbehörden, in Wien der Magistrat, setzen die Wahlsprengel fest und bestimmen nach Maßgabe der folgenden Vorschriften auch die zugehörigen Wahllokale, die im § 58 Abs. 1 vorgesehenen Verbotszonen und die Wahlzeit. Das Ende der Wahlzeit darf nicht später als auf 17.00 Uhr festgelegt werden. Die Wahlsprengel, Wahllokale, Verbotszonen und die Wahlzeit sind spätestens am dreißigsten Tag vor dem Wahltag festzusetzen.
 (3) Die getroffenen Verfügungen sind von der Gemeinde unverzüglich ortsüblich, jedenfalls aber auch durch Anschlag am Gebäude des Wahllokals kundzumachen. In der Kundmachung ist auch an das im § 58 ausgesprochene Verbot der Wahlwerbung, der Ansammlungen und des Waffentragens zu erinnern und darauf hinzuweisen, dass Übertretungen dieser Verbote bestraft werden.
-(4) Die Gemeindewahlbehörden, in Wien der Magistrat, haben zugleich mit der Festsetzung der besonderen Wahlsprengel auch zu bestimmen, wie viele besondere Wahlbehörden gemäß § 73 eingerichtet werden. Diese Verfügung ist ortsüblich kundzumachen.
-(5) Nach Maßgabe der technischen Möglichkeiten ist vorzusehen, daß in jeder Gemeinde, in Wien in jedem Gemeindebezirk, zumindest ein für Körperbehinderte barrierefrei erreichbares Wahllokal vorhanden ist. Für blinde und schwer sehbehinderte Wähler sind nach Maßgabe der technischen Möglichkeiten geeignete Leitsysteme vorzusehen.
-(6) Die von der Gemeindewahlbehörde getroffenen Verfügungen, insbesondere jene, die die Orte der Wahllokale und die Wahlzeit betreffen, sind unverzüglich im Weg der Bezirkswahlbehörden an die Landeswahlbehörden weiterzuleiten. Spätestens am dreizehnten Tag vor der Wahl haben die Länder die so gesammelten Daten der Bundeswahlbehörde auf elektronischem Weg zu übermitteln.
-(7) Die Bundeswahlbehörde hat die ihr gemäß Abs. 6 übermittelten Daten spätestens am neunten Tag vor der Wahl in einem elektronischen Dateisystem zusammen zu fassen und dem Bundesministerium für europäische und internationale Angelegenheiten zur Weiterleitung an die im Bereich der OSZE für die Durchführung der Wahlbeobachtung zuständige Stelle zu übermitteln.
+(4) Im Einzelfall können auch in einer angrenzenden Gemeinde im Landeswahlkreis Wahllokale eingerichtet werden, wenn dadurch den wahlberechtigten Personen die Ausübung des Wahlrechts wesentlich erleichtert wird. In diesem Fall hat die Gemeindewahlbehörde dieser Gemeinde die im § 58 Abs. 1 vorgesehenen Verbotszonen festzusetzen. Bei der Bestimmung der Wahllokale sowie der Verbotszonen haben beide Gemeindewahlbehörden das Einvernehmen herzustellen.
+(5) Die Gemeindewahlbehörden, in Wien der Magistrat, haben zugleich mit der Festsetzung der besonderen Wahlsprengel auch zu bestimmen, wie viele besondere Wahlbehörden gemäß § 73 eingerichtet werden. Diese Verfügung ist ortsüblich kundzumachen.
+(6) Nach Maßgabe der technischen Möglichkeiten ist vorzusehen, daß in jeder Gemeinde, in Wien in jedem Gemeindebezirk, zumindest ein für Körperbehinderte barrierefrei erreichbares Wahllokal vorhanden ist. Für blinde und schwer sehbehinderte wahlberechtigte Personen sind nach Maßgabe der technischen Möglichkeiten geeignete Leitsysteme vorzusehen.
+(7) Die von der Gemeindewahlbehörde getroffenen Verfügungen, insbesondere jene, die die Orte der Wahllokale und die Wahlzeit betreffen, sind unverzüglich im Weg der Bezirkswahlbehörden an die Landeswahlbehörden weiterzuleiten. Spätestens am dreizehnten Tag vor der Wahl haben die Länder die so gesammelten Daten der Bundeswahlbehörde auf elektronischem Weg zu übermitteln.
+(8) Die Bundeswahlbehörde hat die ihr gemäß Abs. 6 übermittelten Daten spätestens am neunten Tag vor der Wahl in einem elektronischen Dateisystem zusammen zu fassen und dem Bundesministerium für europäische und internationale Angelegenheiten zur Weiterleitung an die im Bereich der OSZE für die Durchführung der Wahlbeobachtung zuständige Stelle zu übermitteln.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12013950","since":"1993-05-01"} -->
@@ -698,11 +699,11 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 - 6. Bei Ausfall einer der das elektronisch geführte Abstimmungsverzeichnis unterstützenden EDV-Komponenten ist die Wahlhandlung zu unterbrechen. Die nicht auf zuvor erstellten Ausdrucken aufscheinenden Namen der Wahlberechtigten sind anhand des Wählerverzeichnisses zu rekonstruieren und in ein Abstimmungsverzeichnis in Papierform (Muster Anlage 5) einzutragen. Danach ist die Wahlhandlung ohne Heranziehung des elektronisch geführten Abstimmungsverzeichnisses fortzusetzen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40152579","since":"2013-07-12","amended_by":"BGBl. I Nr. 115/2013"} -->
+<!-- {"label":"§ 69","id":"NOR40245537","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
 **Vermerke im Abstimmungsverzeichnis und im Wählerverzeichnis durch die Wahlbehörde**
 § 69. (1) Der Name des Wählers, der seine Stimme abgibt, wird von einem Beisitzer in das Abstimmungsverzeichnis unter fortlaufender Zahl und unter Beisetzung der fortlaufenden Zahl des Wählerverzeichnisses eingetragen oder dementsprechend in einem elektronischen geführten Abstimmungsverzeichnis erfasst. Gleichzeitig wird sein Name von einem zweiten Beisitzer im Wählerverzeichnis abgestrichen.
-(2) Die fortlaufende Zahl des Abstimmungsverzeichnisses wird von dem zweiten Beisitzer in der Rubrik „Abgegebene Stimme“ des Wählerverzeichnisses an entsprechender Stelle (männliche, weibliche Wahlberechtigte) vermerkt.
+(2) Die fortlaufende Zahl des Abstimmungsverzeichnisses wird von dem zweiten Beisitzer in der Rubrik „Abgegebene Stimme“ des Wählerverzeichnisses an entsprechender Stelle vermerkt.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR40177076","since":"2016-01-01","amended_by":"BGBl. I Nr. 158/2015"} -->
@@ -898,13 +899,14 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (9) Die gemäß § 70 Abs. 3 entgegengenommenen Wahlkarten, die zur Stimmabgabe mittels Briefwahl verwendet worden sind, sind unverzüglich an die Gemeindewahlbehörde, in Städten mit eigenem Statut an die Bezirkswahlbehörde zu übermitteln, wenn nicht sichergestellt ist, dass sie noch am Wahltag mit der Niederschrift weitergeleitet werden können.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40177078","since":"2016-01-01","amended_by":"BGBl. I Nr. 158/2015"} -->
+<!-- {"label":"§ 86","id":"NOR40245538","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
 **Zusammenrechnung der Sprengelergebnisse außerhalb von Wien**
 § 86. (1) In Gemeinden außerhalb von Wien, die in Wahlsprengel eingeteilt sind, haben die Gemeindewahlbehörden die ihnen von den Sprengelwahlbehörden gemäß § 84 Abs. 5 bekanntgegebenen Ergebnisse für den Gesamtbereich der Gemeinde zusammenzurechnen und die so ermittelten Feststellungen der Bezirkswahlbehörde unverzüglich auf die schnellste Art bekanntzugeben (Sofortmeldung).
 (2) Die Sprengelwahlbehörden in den im Abs. 1 bezeichneten Gemeinden haben die Wahlakten, verschlossen und womöglich im versiegelten Umschlag, der Gemeindewahlbehörde zu übermitteln. Die Gemeindewahlbehörden haben die von den Sprengelwahlbehörden gemäß § 84 Abs. 3 und 4 vorgenommenen Feststellungen auf Grund der Niederschriften rechnerisch zu überprüfen, für den gesamten Bereich der Gemeinde zusammenzurechnen und in einer Niederschrift zu beurkunden. Hierbei haben sie aufgrund der Vorzugsstimmenprotokolle der Sprengelwahlbehörden für jeden Bewerber auf den Parteilisten eines im Landeswahlkreis veröffentlichten Landeswahlvorschlages und für jeden Bewerber auf einer Bundesparteiliste die auf ihn jeweils entfallenden Vorzugsstimmen zu ermitteln und für den Bereich der Gemeinde in Vorzugsstimmenprotokollen festzuhalten. Für die Niederschrift gelten die Bestimmungen des § 85 Abs. 2 lit. a bis f, i, j und k sinngemäß. Die Niederschrift hat insbesondere das Gesamtergebnis der Wahl für den Bereich der Gemeinde in der in § 84 Abs. 3 und 4 gegliederten Form zu enthalten.
 (3) Den Niederschriften der im Abs. 1 bezeichneten Gemeindewahlbehörden sind die Wahlakten der Sprengelwahlbehörden als Beilage anzuschließen. Sie bilden in diesen Gemeinden den Wahlakt der Gemeindewahlbehörde.
 (4) Die Niederschrift ist von den Mitgliedern der Gemeindewahlbehörde zu unterfertigen. Wird sie nicht von allen Mitgliedern unterschrieben, so ist der Grund hierfür anzugeben.
+(5) In Gemeinden, die in Wahlsprengel eingeteilt sind, haben die Gemeindewahlbehörden, in Statutarstädten ausgenommen Wien die Bezirkswahlbehörden, dafür Sorge zu tragen, dass die Stimmenergebnisse der Gemeinde, gegliedert nach den Ergebnissen der Wahlsprengel, nach Schließung des letzten Wahllokals im Bundesgebiet auf ortsübliche Weise, jedenfalls im Internet, veröffentlicht werden.
 
 ## § 87
 <!-- {"label":"§ 87","id":"NOR40116267","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
@@ -997,7 +999,7 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (3) Auf Wunsch hat der Bundeswahlleiter allenfalls anwesenden Wahlbeobachtern (§ 20a Abs. 1) eine von ihm unterfertigte Zusammenstellung des Stimmenergebnisses der Wahlbehörde auszufolgen.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR40188351","since":"2017-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
+<!-- {"label":"§ 96","id":"NOR40245539","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
 **2. Abschnitt**
 **Ermittlungen der Landeswahlbehörde**
@@ -1012,7 +1014,7 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 - 4. die auf die einzelnen Parteien entfallenden abgegebenen gültigen Stimmen (Parteisummen);
 - 5. die Summe der ungültigen und nicht zuordenbaren Stimmen aus Wahlkuverts, die keinen amtlichen Stimmzettel enthalten haben.
 (5) Danach hat die Landeswahlbehörde die gemäß Abs. 4 getroffenen Ermittlungen und die gemäß § 90 Abs. 2 übermittelten Berichte zusammenzufassen und unverzüglich der Bundeswahlbehörde bekanntzugeben. Anschließend hat die Landeswahlbehörde die auf die Bewerber der Bundesparteiliste entfallenden Vorzugsstimmen aufgrund der von den Bezirkswahlbehörden gemäß § 90 Abs. 4 übermittelten Vorzugsstimmenprotokolle zu ermitteln und in einem eigenen Vorzugsstimmenprotokoll festzuhalten.
-(6) Die Landeswahlbehörde hat auf Grund der ihr gemäß § 90 Abs. 5 übermittelten Wahlakten die von den Bezirkswahlbehörden festgestellten Wahlergebnisse der Stimmbezirke auf etwaige Irrtümer in den zahlenmäßigen Ergebnissen zu überprüfen, diese erforderlichenfalls richtigzustellen und unter Einbeziehung der gemäß Abs. 1 getroffenen Feststellung die von der Bundeswahlbehörde für die Regionalwahlkreise und den Landeswahlkreis gemäß § 95 nur vorläufig getroffenen Feststellungen nunmehr endgültig zu ermitteln.
+(6) Die Landeswahlbehörde hat auf Grund der ihr gemäß § 90 Abs. 5 übermittelten Wahlakten die von den Bezirkswahlbehörden festgestellten Wahlergebnisse der Stimmbezirke auf etwaige Irrtümer in den zahlenmäßigen Ergebnissen zu überprüfen, diese erforderlichenfalls richtigzustellen und unter Einbeziehung der gemäß Abs. 1 getroffenen Feststellung die von der Bundeswahlbehörde für die Regionalwahlkreise und den Landeswahlkreis gemäß § 95 nur vorläufig getroffenen Feststellungen nunmehr endgültig zu ermitteln. Die Landeswahlbehörde in Wien hat die Stimmenergebnisse, gegliedert nach den Ergebnissen der Wahlsprengel und Stimmbezirke, auf ortsübliche Weise, jedenfalls im Internet, zu veröffentlichen.
 (7) Die Gesamtsumme der im Landeswahlkreis für die Parteien abgegebenen gültigen Stimmen wird anschließend durch die Anzahl der im Landeswahlkreis zu vergebenden Mandate geteilt. Die so gewonnene und in jedem Fall auf die nächstfolgende ganze Zahl zu erhöhende Zahl ist die Wahlzahl. Das Stimmenergebnis im Landeswahlkreis und die Wahlzahl sind in einem Stimmenprotokoll festzuhalten.
 
 ## § 97
@@ -1305,10 +1307,10 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 § 125. Die durch dieses Bundesgesetz unmittelbar veranlassten Schriften sind von den Verwaltungsabgaben des Bundes befreit.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40137001","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
+<!-- {"label":"§ 126","id":"NOR40245540","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
-**Weibliche Form der Funktionsbezeichnungen**
-§ 126. Wenn Funktionen nach diesem Bundesgesetz von Frauen ausgeübt werden, so kann die weibliche Form der Bezeichnung, die für die jeweilige Funktion vorgesehen ist, verwendet werden.
+**Sprachliche Gleichbehandlung**
+§ 126. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf alle Geschlechter in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR40188353","since":"2017-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
@@ -1334,13 +1336,13 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 § 127b. Ergeben sich aus § 14 Abs. 3 Änderungen in der Zusammensetzung von Wahlbehörden, so ist analog zu § 19 Abs. 6 vorzugehen.
 
 ## § 128
-<!-- {"label":"§ 128","id":"NOR40129377","since":"2011-07-08","amended_by":"BGBl. I Nr. 43/2011"} -->
+<!-- {"label":"§ 128","id":"NOR40245541","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
 **Vollziehung**
-§ 128. Mit der Vollziehung des § 1 Abs. 2 und 3 ist die Bundesregierung, mit der Vollziehung des § 20a Abs. 1, 2, 3 und 8 ist der Bundesminister für europäische und internationale Angelegenheiten, hinsichtlich des Abs. 8 im Einvernehmen mit dem Bundesminister für Inneres, und mit der Vollziehung des § 125 ist der Bundesminister für Finanzen betraut. Mit der Vollziehung der übrigen Bestimmungen ist der Bundesminister für Inneres, hinsichtlich des § 22 im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich der §§ 20a Abs. 4, 39 Abs. 1, 52 Abs. 7, 76 Abs. 3 und 87 Abs. 2 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und hinsichtlich des § 60 Abs. 2 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und dem Bundesminister für Landesverteidigung und Sport betraut.
+§ 128. Mit der Vollziehung des § 1 Abs. 2 und 3 ist die Bundesregierung, mit der Vollziehung des § 20a Abs. 1, 2, 3 und 8 ist der Bundesminister für europäische und internationale Angelegenheiten, hinsichtlich des Abs. 8 im Einvernehmen mit dem Bundesminister für Inneres, und mit der Vollziehung des § 125 ist der Bundesminister für Finanzen betraut. Mit der Vollziehung der übrigen Bestimmungen ist der Bundesminister für Inneres, hinsichtlich des § 22 im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich der §§ 20a Abs. 4, 39 Abs. 1, 52 Abs. 8, 76 Abs. 3 und 87 Abs. 2 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten, hinsichtlich der §§ 39 Abs. 8 und 52 Abs. 7 im Einvernehmen mit dem Bundesminister für Arbeit und Wirtschaft und hinsichtlich des § 60 Abs. 2 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und dem Bundesminister für Landesverteidigung betraut.
 
 ## § 129
-<!-- {"label":"§ 129","id":"NOR40202839","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 129","id":"NOR40245542","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
 **Inkrafttreten**
 § 129. (1) Dieses Bundesgesetz tritt mit 1. Mai 1993 in Kraft.
@@ -1362,6 +1364,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 (10) Die § 3 Abs. 2, § 5 Abs. 3, § 39 Abs. 3 und 6, § 60 Abs. 3 und 4, § 68 Abs. 2, § 90 Abs. 1, § 95 Abs. 1, § 96 Abs. 1 und 2, § 127 sowie die Anlagen 1 und 3 in der Fassung BGBl. I Nr. 106/2016 treten mit 1. Jänner 2017 in Kraft.
 (11) Die § 23 Abs. 1 bis 3, § 25 Abs. 3, § 26 Abs. 3, die Wortfolge „Ausdrucke“ in der Überschrift zu § 27, § 27 Abs. 1 und 4, § 28 Abs. 3, § 31, § 33 samt Überschrift, § 34 Abs. 2, § 36 Abs. 4, § 39 Abs. 2 und 5, § 40 Abs. 1 und 3, § 42 Abs. 4, § 116 Abs. 2 sowie die Anlage 2 in der Fassung BGBl. I Nr. 106/2016 treten mit 1. Jänner 2018 in Kraft.
 (12) § 23 Abs. 1 und 5, § 27 Abs. 1, § 46 Abs. 1, § 52 Abs. 7 sowie § 106 Abs. 5 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
+(13) § 21 Abs. 1, § 35, § 41 Abs. 1, § 52 Abs. 4, die Absatzbezeichnung „(5)“ des bisherigen § 52 Abs. 4, die Absatzbezeichnung „(6)“ des bisherigen § 52 Abs. 5, § 52 Abs. 6, die Absatzbezeichnung „(7)“ des bisherigen § 52 Abs. 6 und die Absatzbezeichnung „(8)“ des bisherigen § 52 Abs. 7, § 69 Abs. 2, § 86 Abs. 5, § 96 Abs. 6, § 126 samt Überschrift, § 128 sowie die Anlage 5 in der Fassung des Wahlrechtsänderungsgesetzes 2022, BGBl. I Nr. 101/2022, treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40188355","since":"2017-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
@@ -1429,10 +1432,10 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 /Dokumente/Bundesnormen/NOR40116280/hauptdokument.img1is.jpg
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR12014031","since":"1993-05-01"} -->
+<!-- {"label":"Anl. 5","id":"NOR40245543","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
 **Anlage 5**
-/Dokumente/Bundesnormen/NOR12014031/image001.png
+/Dokumente/Bundesnormen/NOR40245543/image001.png
 
 ## Anl. 6
 <!-- {"label":"Anl. 6","id":"NOR40152593","since":"2013-07-12","amended_by":"BGBl. I Nr. 115/2013"} -->
