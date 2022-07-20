@@ -28,12 +28,13 @@ language_status: "official"
 (2) Dem Vorstand kann für die fachliche Leitung ein Fachvorstand zur Seite gestellt werden. Der Fachvorstand hat im Fall der Verhinderung des Vorstandes dessen Aufgaben als sein Stellvertreter wahrzunehmen
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40223754","since":"2020-07-01","amended_by":"BGBl. I Nr. 54/2020"} -->
+<!-- {"label":"§ 3","id":"NOR40246236","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Aufgaben**
-§ 3. Dem Prüfdienst für Lohnabgaben und Beiträge obliegt im Auftrag des für die Erhebung der Lohnsteuer zuständigen Finanzamtes
+§ 3. (1) Dem Prüfdienst für Lohnabgaben und Beiträge obliegt im Auftrag des für die Erhebung der Lohnsteuer zuständigen Finanzamtes
 - 1. die Durchführung der Prüfung lohnabhäng iger Abgaben und Beiträge (§ 4);
-- 2. die Durchführung von allgemeinen Aufsichts- und Erhebungsmaßnahmen für Zwecke der Erhebung von lohnabhängigen Abgaben
+- 2. die Durchführung von allgemeinen Aufsichts- und Erhebungsmaßnahmen für Zwecke der Erhebung von lohnabhängigen Abgaben.
+(2) In Rechtsmittelverfahren, denen eine Prüfung gemäß Abs. 1 Z 1 oder eine Maßnahme gemäß Abs. 1 Z 2 vorausgegangen ist, können die Organe des Prüfdienstes für Lohnabgaben und Beiträge das Finanzamt unterstützen. Dies umfasst auch die Vertretung des Finanzamtes bei mündlichen Verhandlungen (§ 274 BAO) sowie Erörterungsterminen (§ 269 Abs. 3 BAO).
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40223755","since":"2021-01-01","amended_by":"BGBl. I Nr. 54/2020"} -->
@@ -45,7 +46,7 @@ language_status: "official"
 - 3. die Kommunalsteuerprüfung gemäß § 14 des Kommunalsteuergesetzes 1993, BGBl. Nr. 819/1993.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40223756","since":"2020-07-01","amended_by":"BGBl. I Nr. 54/2020"} -->
+<!-- {"label":"§ 5","id":"NOR40246237","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Zurechnung und Fachaufsicht**
 § 5. (1) Das Organ des Prüfdienstes für Lohnabgaben und Beiträge wird
@@ -53,7 +54,8 @@ language_status: "official"
   - – der Lohnsteuerprüfung als Organ des für die Erhebung der Lohnsteuer zuständigen Finanzamtes,
   - – der Sozialversicherungsprüfung als Organ der Österreichischen Gesundheitskasse bzw. der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau (BVAEB),
   - – der Kommunalsteuerprüfung als Organ der jeweils erhebungsberechtigten Gemeinde tätig;
-- 2. bei der Durchführung von allgemeinen Aufsichts- und Erhebungsmaßnahmen als Organ des für die Erhebung der Lohnsteuer zuständigen Finanzamtes tätig.
+- 2. bei der Durchführung von allgemeinen Aufsichts- und Erhebungsmaßnahmen als Organ des für die Erhebung der Lohnsteuer zuständigen Finanzamtes tätig;
+- 3. bei den Tätigkeiten gemäß § 3 Abs. 2 als Organ des für die Erhebung der Lohnsteuer zuständigen Finanzamtes tätig.
 (2) Das Organ des Prüfdienstes für Lohnabgaben und Beiträge unterliegt der fachlichen Weisungsbefugnis
   - – des für die Erhebung der Lohnsteuer zuständigen Finanzamtes,
   - – der Österreichischen Gesundheitskasse bzw. der BVAEB,
@@ -103,7 +105,7 @@ soweit ihnen dessen Tätigkeit gemäß Abs. 1 zuzurechnen ist.
 (6) Die Tätigkeit der Mitglieder des Prüfungsbeirats ist ehrenamtlich. Die Mitglieder haben gegenüber der sie entsendenden Institution Anspruch auf Ersatz der ihnen aus ihrer Tätigkeit im Prüfungsbeirat erwachsenden Barauslagen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40223760","since":"2020-07-01","amended_by":"BGBl. I Nr. 54/2020"} -->
+<!-- {"label":"§ 9","id":"NOR40246238","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **3. Abschnitt**
 **Verfahren**
@@ -111,6 +113,7 @@ soweit ihnen dessen Tätigkeit gemäß Abs. 1 zuzurechnen ist.
 § 9. (1) Auf die Prüfung lohnabhängiger Abgaben und Beiträge sind die für Außenprüfungen maßgeblichen Vorschriften der BAO anzuwenden.
 (2) Der Prüfungsauftrag ist von dem für die Erhebung der Lohnsteuer zuständigen Finanzamt zu erteilen.
 (3) Das Finanzamt, die Österreichische Gesundheitskasse, die BVAEB und die Gemeinden sind an das Prüfungsergebnis nicht gebunden.
+(4) Im Rahmen der Durchführung der Prüfung lohnabhängiger Abgaben und Beiträge sowie der Durchführung von allgemeinen Aufsichts- und Erhebungsmaßnahmen für Zwecke der Erhebung von lohnabhängigen Abgaben kann auf Ausfertigungen von Erledigungen gemäß § 94 und § 95 BAO sowie auf Niederschriften und Prüfungsberichten anstelle der Behördenbezeichnung der Prüfdienst für Lohnabgaben und Beiträge angeführt werden, wenn auf die Zurechnung gemäß § 5 Abs. 1 hingewiesen wird.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40223761","since":"2020-07-01","amended_by":"BGBl. I Nr. 54/2020"} -->

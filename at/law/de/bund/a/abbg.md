@@ -19,7 +19,7 @@ language_status: "official"
 § 1. Der Bundesminister für Finanzen hat ein Amt für Betrugsbekämpfung (ABB) einzurichten. Der Wirkungsbereich des Amtes für Betrugsbekämpfung erstreckt sich auf das gesamte Bundesgebiet. Der Bundesminister für Finanzen hat mit Verordnung den Sitz des Amtes für Betrugsbekämpfung festzulegen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40218899","since":"2021-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40246232","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Organisation**
 § 2. (1) Die Leitung des Amtes für Betrugsbekämpfung erfolgt durch den Vorstand. Ihm obliegt insbesondere die organisatorische, personelle, wirtschaftliche und finanzielle Leitung.
@@ -35,10 +35,10 @@ einzurichten.
 (4) Organe des Amtes für Betrugsbekämpfung werden in nachstehenden Fällen jeweils als Organ der zuständigen Abgabenbehörde tätig:
 - 1. bei Erfüllung finanzpolizeilicher Aufgaben gemäß § 3 Z 2 lit. a bis c,
 - 2. bei Erfüllung von Aufgaben der Steuerfahndung gemäß § 3 Z 3 lit. g und h und
-- 3. bei Erfüllung von Aufgaben der Zentralstelle Internationale Zusammenarbeit gemäß § 3 Z 4 lit. a, sofern diese Aufgaben nicht dem Bundesminister für Finanzen vorbehalten sind.
+- 3. bei Erfüllung von Aufgaben der Zentralstelle Internationale Zusammenarbeit gemäß § 3 Z 4 lit. a und c.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40224296","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
+<!-- {"label":"§ 3","id":"NOR40246233","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Aufgaben**
 § 3. Dem Amt für Betrugsbekämpfung obliegt insbesondere
@@ -60,24 +60,24 @@ soweit diese Aufgaben mit Ausnahme der lit. b nicht gemäß § 53 FinStrG in die
   - h) die Wahrnehmung der Rechte und Pflichten im Dienste der Strafrechtspflege gemäß § 6 des Sozialbetrugsbekämpfungsgesetzes – SBBG, BGBl. I Nr. 113/2015 sowie die Vornahme von Maßnahmen gegen Scheinunternehmen gemäß § 8 SBBG;
 - 3. im Geschäftsbereich Steuerfahndung
   - a) die Durchführung von Ermittlungsmaßnahmen und Beweisaufnahmen nach den Bestimmungen des FinStrG,
-  - b) die Erstellung von in § 100 StPO vorgesehenen Berichten an die Staatsanwaltschaft,
+  - b) die Wahrnehmung der Rechte und Pflichten im Dienste der Strafrechtspflege gemäß § 196 Abs. 1 FinStrG,
   - c) die Auswertung und Analyse von Beweismitteln und Daten sowie die forensische Datensicherung,
-  - d) die Vornahme von oder die Mitwirkung an gemäß § 99 Abs. 2 FinStrG angeordneten Prüfungsmaßnahmen,
+  - d) die Vornahme von oder die Mitwirkung an gemäß § 99 Abs. 2 FinStrG durchzuführenden Prüfungsmaßnahmen,
   - e) die Vertretung vor Gericht als Privatbeteiligtenvertreter,
   - f) die Erledigung von Amts- und Rechtshilfeersuchen in Finanzstrafsachen, soweit diese nicht in die Zuständigkeit des Zollamtes Österreich fallen,
-  - g) die Durchführung von Ermittlungshandlungen für Zwecke der Verhinderung und Aufdeckung von Zuwiderhandlungen gegen die von den Finanzämtern zu vollziehenden Rechtsvorschriften,
+  - g) die Durchführung von Ermittlungs- und Prüfungshandlungen für Zwecke der Verhinderung und Aufdeckung von Zuwiderhandlungen gegen die von den Finanzämtern zu vollziehenden Rechtsvorschriften,
   - h) die Durchführung von Abgabensicherungsmaßnahmen nach den Vorschriften der BAO und der AbgEO bei Gefahr im Verzug sowie
-- 4. im Geschäftsbereich Zentralstelle Internationale Zusammenarbeit die Wahrnehmung der sich aus gesetzlichen Vorschriften, unmittelbar anwendbaren Rechtsakten der Europäischen Union oder völkerrechtlichen Vereinbarungen ergebenden Aufgaben, soweit diese nicht den Abgaben- oder Finanzstrafbehörden obliegen,
+- 4. im Geschäftsbereich Zentralstelle Internationale Zusammenarbeit die Wahrnehmung der sich aus gesetzlichen Vorschriften, unmittelbar anwendbaren Rechtsakten der Europäischen Union oder völkerrechtlichen Vereinbarungen ergebenden Aufgaben, soweit diese nicht dem Bundesminister für Finanzen, den Abgaben- oder Finanzstrafbehörden obliegen,
   - a) als Central Liaison Office die Durchführung der internationalen Amts- und Rechtshilfe in Abgabensachen,
   - b) als Competence Center for International Cooperation in Fiscal Criminal Investigations (CC ICFI) die Durchführung der internationalen Amts- und Rechtshilfe in Finanzstrafsachen sowie
-  - c) im Rahmen von EUROFISC nach den Vorschriften der Verordnung (EU) Nr. 904/2010 über die Zusammenarbeit der Verwaltungsbehörden und die Betrugsbekämpfung auf dem Gebiet der Mehrwertsteuer, ABl. Nr. L 268 vom 12.10.2010 S. 1, zuletzt geändert durch die Verordnung (EU) 2018/1909, ABl. Nr. L 311 vom 07.12.2018 S. 1.
+  - c) im Rahmen von EUROFISC nach den Vorschriften der Verordnung (EU) Nr. 904/2010 über die Zusammenarbeit der Verwaltungsbehörden und die Betrugsbekämpfung auf dem Gebiet der Mehrwertsteuer, ABl. Nr. L 268 vom 12.10.2010 S. 1, zuletzt geändert durch die Verordnung (EU) 2018/1909, ABl. Nr. L 311 vom 07.12.2018 S. 1, und daraus folgend die Gewinnung von für die Erhebung von Abgaben maßgebenden Daten sowie im Rahmen der Verarbeitung im Wege der Geldwäschemeldestelle (§ 4 Abs. 2 Z 1 Bundeskriminalamt-Gesetz – BKAG, BGBl. I Nr. 22/2002) ein- und ausgehender Geldwäscheverdachtsmeldungen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40218901","since":"2021-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40246234","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Befugnisse**
-§ 4. (1) Den Organen des Amtes für Betrugsbekämpfung kommen im Rahmen ihrer Aufgaben gemäß § 3 Z 2 lit. a, b und e sowie § 3 Z 3 lit. g die den Organen der Abgabenbehörden in §§ 48b, 146a und 146b BAO eingeräumten Befugnisse zu.
-(2) Zur Gewinnung von für die Erhebung von Abgaben maßgebenden Daten können von den Organen des Amtes für Betrugsbekämpfung in Erfüllung ihrer Aufgaben gemäß § 3 Z 2 lit. a und b sowie § 3 Z 3 lit. g allgemeine Aufsichtsmaßnahmen (§§ 143 und 144 BAO) und Ersuchen um Beistand (§§ 158f BAO) vorgenommen werden. Dabei können bei Gefahr im Verzug auch
+§ 4. (1) Den Organen des Amtes für Betrugsbekämpfung kommen im Rahmen ihrer Aufgaben gemäß § 3 Z 2 lit. a, b und e, § 3 Z 3 lit. g sowie § 3 Z 4 lit. a und c die den Organen der Abgabenbehörden in §§ 48b, 146a und 146b BAO eingeräumten Befugnisse zu.
+(2) Zur Gewinnung von für die Erhebung von Abgaben maßgebenden Daten können von den Organen des Amtes für Betrugsbekämpfung in Erfüllung ihrer Aufgaben gemäß § 3 Z 2 lit. a, b und e, § 3 Z 2 lit. g sowie § 3 Z 4 lit. a und c allgemeine Aufsichtsmaßnahmen (§§ 143 und 144 BAO) und Ersuchen um Beistand (§ 158 und § 159 BAO), im Falle des § 3 Z 3 lit. g und Z 4 lit. a und c auch Außenprüfungen (§ 147 ff BAO) vorgenommen werden. Dabei können bei Gefahr im Verzug auch
 - 1. Sicherstellungsaufträge (§ 232 BAO) erlassen sowie
 - 2. Vollstreckungshandlungen (§§ 31, 65 ff und 75 AbgEO) und
 - 3. Sicherungsmaßnahmen (§ 78 AbgEO)
