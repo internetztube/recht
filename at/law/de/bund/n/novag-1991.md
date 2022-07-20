@@ -191,7 +191,7 @@ Ist der Vorgang gemäß § 3 Z 4 lit. c befreit, darf eine Zulassung nur dann vo
 § 14. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40239086","since":"2021-12-14","amended_by":"BGBl. I Nr. 208/2021"} -->
+<!-- {"label":"§ 15","id":"NOR40246203","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Inkrafttreten, Übergangsregelungen**
 § 15. (1) Dieses Bundesgesetz ist auf Vorgänge nach dem 31. Dezember 1991 anzuwenden.
@@ -219,6 +219,7 @@ Ist der Vorgang gemäß § 3 Z 4 lit. c befreit, darf eine Zulassung nur dann vo
 (23) § 11 Abs. 1, § 12 Abs. 3 und § 12a Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten nicht in Kraft.
 (24) § 11 Abs. 1, § 12 Abs. 3 und § 12a Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020, treten mit 1. Jänner 2021 in Kraft.
 (25) § 1 Z 4, § 2, § 3, § 6 und § 12 Abs. 1 Z 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2021, treten mit 1. Juli 2021 in Kraft. Auf Fahrzeuge, für die ein unwiderruflicher schriftlicher Kaufvertrag vor dem 1. Juni 2021 abgeschlossen wurde und deren Lieferung gemäß § 1 Z 1 oder deren innergemeinschaftlicher Erwerb gemäß § 1 Z 2 vor dem 1. Mai 2022 erfolgt, kann die bis zum 30. Juni 2021 geltende Rechtslage angewendet werden.
+(26) § 2 Abs. 1 Z 2, § 3 Abs. 1 Z 2, § 3 Abs. 2 Z 2 lit. a, § 3 Abs. 3 Z 8 und § 13 Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022, treten mit 1. September 2022 in Kraft.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40218525","since":"2019-10-30","amended_by":"BGBl. I Nr. 103/2019"} -->
