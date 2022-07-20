@@ -152,7 +152,7 @@ Bei Sattelanhängern ist das kraftfahrrechtlich höchste zulässige Gesamtgewich
 (3) Wird in anderen Bundesgesetzen auf Bestimmungen des Kraftfahrzeugsteuergesetzes 1952, BGBl. Nr. 110, verwiesen, bezieht sich diese Verweisung auf die entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40224201","since":"2020-08-07","amended_by":"BGBl. I Nr. 99/2020"} -->
+<!-- {"label":"§ 11","id":"NOR40246206","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Inkrafttreten und Vollziehung**
 § 11. (1) 1. Die §§ 1 bis 9 sind unter Berücksichtigung der durch das Bundesgesetz BGBl. Nr. 254/1993 getroffenen Änderungen (§ 2 Abs. 1 Z 12 und § 5 Abs. 1 Z 2) für die Besteuerung von Kraftfahrzeugen für Zeiträume nach dem 30. April 1993 anzuwenden.
@@ -168,6 +168,7 @@ Bei Sattelanhängern ist das kraftfahrrechtlich höchste zulässige Gesamtgewich
   - 1. § 2 Abs. 1 Z 12 mit 1. Dezember 2019,
   - 2. § 2 Abs. 1 Z 4 und 6, § 5 Abs. 1, 2 und 6 sowie § 9 Abs. 2 mit 1. Oktober 2020.
 - 11. § 6 Abs. 1, Abs. 3 Z 2 und Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020 tritt mit 1. Jänner 2021 in Kraft. § 7 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020 tritt mit Ablauf des 31. Dezember 2020 außer Kraft.
+- 12. § 2 Abs. 1 Z 9, § 5 Abs. 1 Z 2 lit. a und § 5 Abs. 2 Teilstrich 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022, treten mit 1. Jänner 2023 in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, hinsichtlich des § 8 der Bundesminister für öffentliche Wirtschaft und Verkehr im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
 
 ## Art. 18
