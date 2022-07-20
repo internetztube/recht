@@ -161,6 +161,7 @@ Tarifpost
 **5 Beilagen**
 (1) Beilagen, das sind Schriften und Druckwerke aller Art, wenn sie einer gebührenpflichtigen Eingabe (einem Protokolle) beigelegt werden, von jedem Bogen feste Gebühr ……………… 3,90 Euro,
 jedoch nicht mehr als 21,80 Euro je Beilage.
+(1a) Beilagen, die auf elektronischem Wege einer gebührenpflichtigen Eingabe (einem Protokoll) beigelegt werden, je Beilage……………………………………………………………..……. 3,90 Euro
 (2) Die Beilagengebühr entfällt, wenn eine Schrift bei einer früheren Verwendung als Beilage bereits vorschriftsmäßig gestempelt wurde oder für sie eine Gebühr nach einer anderen Bestimmung dieses Bundesgesetzes entrichtet wurde oder festzusetzen ist oder mit einem Vermerk gemäß § 13 Abs. 4 versehen ist.
 (3) Von der Beilagengebühr sind befreit
 - 1. Armutszeugnisse;
@@ -195,7 +196,7 @@ sonstige Eingaben im öffentlichen Fürsorgewesen;
 (Anm.: Z 8 aufgehoben durch BGBl. I Nr. 28/1999)
 - 9. Eingaben um Befreiung von der Rundfunk-, Fernsehrundfunk- und Fernsprechgebühr sowie Eingaben, mit denen die Übertragung der Rundfunk- oder Fernsehrundfunkbewilligung auf eine andere Person am angegebenen Standort beantragt wird, die Übernahme der Bewilligung nach dem Tod des Bewilligungsinhabers oder die Verlegung des Standortes durch den Bewilligungsinhaber angezeigt oder der Verzicht auf die Bewilligung erklärt wird;
 - 10. Ansuchen um Aufnahme in das öffentlich-rechtliche Dienstverhältnis und Eingaben öffentlich-rechtlich Bediensteter und ihrer Hinterbliebenen in Dienstrechtsangelegenheiten;
-- 11. Eingaben im Studien- und Prüfungswesen der Universitäten, Pädagogischen Hochschulen und der kirchlichen theologischen Lehranstalten (Art. V § 1 des Konkordates zwischen dem Heiligen Stuhle und der Republik Österreich, BGBl. II Nr. 2/1934), einschließlich der Eingaben an diese Einrichtungen im Bereich der Studienberechtigung;
+- 11. Eingaben im Studien- und Prüfungswesen der hochschulischen postsekundären Bildungseinrichtungen im Sinne des § 1 Abs. 1 des Hochschul-Qualitätssicherungsgesetzes, BGBl. I Nr. 74/2011, und der kirchlichen theologischen Lehranstalten (Art. V § 1 des Konkordates zwischen dem Heiligen Stuhle und der Republik Österreich, BGBl. II Nr. 2/1934), einschließlich der Eingaben an diese Einrichtungen im Bereich der Studienberechtigung;
 - 12. Eingaben von Personen, die nicht durch berufsmäßige Parteienvertreter vertreten sind, um Anleitung zur Vornahme von Verfahrenshandlungen während eines Verfahrens;
 - 13. Eingaben von Zeugen und Auskunftspersonen zur Erlangung der gesetzlich vorgesehenen Zeugengebühren;
 - 14. Verlustanzeigen;
@@ -254,7 +255,7 @@ Erfolgt die Abnahme dieser Daten durch eine Behörde eines Landes oder einer Gem
 - 2. einer Identitätskarte für Fremde (§ 94a FPG) 56 Euro,
 - 3. eines Lichtbildausweises für EWR-Bürger (§ 9 Abs. 3 NAG) 56 Euro.
 (5) Die Erteilung und Neuausstellung von Aufenthaltstiteln gemäß Abs. 4, die Dokumentationen des unionsrechtlichen Aufenthaltsrechts gemäß Abs. 4a und Schriften gemäß Abs. 4c sind von den Verwaltungsabgaben des Bundes befreit.
-(6) Hinsichtlich des Entstehens der Gebührenschuld und des Gebührenschuldners bei Aufenthaltstiteln gemäß Abs. 4, bei Dokumentationen des unionsrechtlichen Aufenthaltsrechts gemäß Abs. 4a sowie bei Schriften gemäß Abs. 4c gilt der Abs. 3 sinngemäß. Erfolgt die Ausfolgung eines Aufenthaltstitels gemäß Abs. 4, einer Dokumentation des unionsrechtlichen Aufenthaltsrechts gemäß Abs. 4a oder einer Schrift gemäß Abs. 4c durch eine Behörde eines Landes, steht dieser Gebietskörperschaft je erteiltem Dokument ein Pauschalbetrag zu. Der Pauschalbetrag beträgt im Falle des Abs. 4 Z 1 lit. a 20 Euro, im Falle des Abs. 4 Z 1 lit. b und Z 2 35 Euro je erteiltem Aufenthaltstitel, im Falle des Abs. 4a Z 1 3 Euro und im Falle des Abs. 4a Z 2 35 Euro je ausgestellter Dokumentation des unionsrechtlichen Aufenthaltsrechts. Im Falle des Abs. 4c Z 1 steht der Gebietskörperschaft der gesamte Betrag, im Falle des Abs. 4c Z 2 und 3 der Betrag von 35 Euro zu. Bei Abnahme der Daten nach Abs. 4b sind für das Entstehen der Gebührenschuld § 11 Abs. 1 Z 3 und für die Person des Gebührenschuldners § 13 Abs. 1 Z 3 anzuwenden. Die Behörde darf Aufenthaltstitel (Abs. 4), Dokumentationen des unionsrechtlichen Aufenthaltsrechts (Abs. 4a) sowie Schriften gemäß Abs. 4c nur nach erfolgter Entrichtung der Gebühr aushändigen.
+(6) Hinsichtlich des Entstehens der Gebührenschuld und des Gebührenschuldners bei Aufenthaltstiteln gemäß Abs. 4, bei Dokumentationen des unionsrechtlichen Aufenthaltsrechts gemäß Abs. 4a sowie bei Schriften gemäß Abs. 4c gilt der Abs. 3 sinngemäß. Erfolgt die Ausfolgung eines Aufenthaltstitels gemäß Abs. 4, einer Dokumentation des unionsrechtlichen Aufenthaltsrechts gemäß Abs. 4a oder einer Schrift gemäß Abs. 4c durch eine Behörde eines Landes oder einer Gemeinde, steht dieser Gebietskörperschaft je erteiltem Dokument ein Pauschalbetrag zu. Der Pauschalbetrag beträgt im Falle des Abs. 4 Z 1 lit. a 20 Euro, im Falle des Abs. 4 Z 1 lit. b und Z 2 35 Euro je erteiltem Aufenthaltstitel, im Falle des Abs. 4a Z 1 3 Euro und im Falle des Abs. 4a Z 2 35 Euro je ausgestellter Dokumentation des unionsrechtlichen Aufenthaltsrechts. Im Falle des Abs. 4c Z 1 steht der Gebietskörperschaft der gesamte Betrag, im Falle des Abs. 4c Z 2 und 3 der Betrag von 35 Euro zu. Bei Abnahme der Daten nach Abs. 4b sind für das Entstehen der Gebührenschuld § 11 Abs. 1 Z 3 und für die Person des Gebührenschuldners § 13 Abs. 1 Z 3 anzuwenden. Die Behörde darf auf Antrag erteilte Aufenthaltstitel (Abs. 4 Z 1), Dokumentationen des unionsrechtlichen Aufenthaltsrechts (Abs. 4a) sowie Schriften gemäß Abs. 4c nur nach erfolgter Entrichtung der Gebühr aushändigen.
 Tarifpost
 **9 Reisedokumente**
 (1) Reisepässe
@@ -323,14 +324,14 @@ Tarifpost
 Tarifpost
 **11 Waffendokumente**
 (1) Waffenbesitzkarte
-| 1. | Ausstellung einer Waffenbesitzkarte (§ 21 Abs. 1 WaffG) | 74,40 Euro |
-| a) | sofern der Besitz von mehr als zwei Schusswaffen erlaubt wird (§ 23 Abs. 2 WaffG), zusätzlich | 43 Euro |
-| b) | sofern dadurch eine Ausnahme vom Verbot des § 17 Abs. 1 oder 2 bewilligt wird (§ 17 Abs. 3 WaffG), zusätzlich | 43 Euro |
+| 1. | Ausstellung einer Waffenbesitzkarte | 74,40 Euro |
+| a) | sofern der Besitz von mehr als zwei Schusswaffen erlaubt wird, zusätzlich | 43 Euro |
+| b) | sofern dadurch eine Ausnahme vom Verbot des § 17 Abs. 1 oder 2 bewilligt wird , zusätzlich | 43 Euro |
 (2) Waffenpass
-| 1. | Ausstellung eines Waffenpasses (§ 21 Abs. 2 WaffG) | 118,40 Euro |
-| a) | sofern der Besitz von mehr als zwei Schusswaffen erlaubt wird (§ 23 Abs. 2 WaffG), zusätzlich | 87 Euro |
-| b) | sofern dadurch eine Ausnahme vom Verbot des § 17 Abs. 1 oder 2 WaffG bewilligt wird (§ 17 Abs. 3 WaffG), zusätzlich | 87 Euro |
-| 2. | Ausstellung eines Waffenpasses für Schusswaffen der Kategorie C oder D (§ 35 Abs. 3 WaffG) | 118,40 Euro |
+| 1. | Ausstellung eines Waffenpasses | 118,40 Euro |
+| a) | sofern der Besitz von mehr als zwei Schusswaffen erlaubt wird , zusätzlich | 87 Euro |
+| b) | sofern dadurch eine Ausnahme vom Verbot des § 17 Abs. 1 oder 2 WaffG bewilligt wird , zusätzlich | 87 Euro |
+| 2. | Ausstellung eines Waffenpasses für Schusswaffen der Kategorie C oder D | 118,40 Euro |
 (3) Der Antrag auf Ausstellung eines Waffendokumentes ist von der Gebührenpflicht des § 14 Tarifpost 6 befreit. Die Ausstellung der in Abs. 1 und 2 genannten Waffendokumente und die Vornahme der darin angeführten Amtshandlungen sind von den Verwaltungsabgaben des Bundes befreit.
 (4) Die Gebührenschuld entsteht mit der Hinausgabe (Aushändigung) des Waffendokuments durch die Behörde. Gebührenschuldner ist derjenige, für den das Waffendokument ausgestellt wird. Der Gebührenschuldner hat bei Stellung des Antrags auf Ausstellung eines Waffendokuments eine Vorauszahlung in Höhe der voraussichtlichen Gebühr zu entrichten. Die Vorauszahlung ist auf Antrag zu erstatten, wenn keine Gebührenschuld entsteht. § 241 Abs. 2 und 3 BAO gelten sinngemäß. Die Behörde darf das Waffendokument nur nach erfolgter Entrichtung der Gebühr aushändigen.
 (5) Erfolgt die Ausstellung eines Waffendokuments durch eine Behörde des Landes, steht dieser Gebietskörperschaft je Waffendokument ein Pauschalbetrag zu. Dieser beträgt in den Fällen
@@ -351,7 +352,7 @@ Tarifpost
 - 3. Impfzeugnisse;
 - 4. Zeugnisse in Unterrichtsangelegenheiten von öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schulen, von Schulen im Sinne des Gesundheits- und Krankenpflegegesetzes, des Bundesgesetzes über die Regelung des medizinisch-technischen Fachdienstes und der Sanitätshilfsdienste, sowie der Akademien im Sinne des Bundesgesetzes über die Regelung der gehobenen medizinisch-technischen Dienste und der Hebammenakademien im Sinne des Hebammengesetzes, mit Ausnahme der Zeugnisse über Externistenprüfungen;
 - 5. Zeugnisse zur Rechtfertigung des Fernbleibens der Schüler vom Unterricht in diesen Schulen;
-- 6. Zeugnisse in Studienangelegenheiten im Bereich der Universitäten, der Pädagogischen Hochschulen und der kirchlichen theologischen Lehranstalten (Art. V § 1 des Konkordates zwischen dem Heiligen Stuhle und der Republik Österreich, BGBl. II Nr. 2/1934), einschließlich der Zeugnisse dieser Einrichtungen im Rahmen der Studienberechtigung;
+- 6. Zeugnisse in Studienangelegenheiten im Bereich der hochschulischen postsekundären Bildungseinrichtungen im Sinne des § 1 Abs. 1 des Hochschul-Qualitätssicherungsgesetzes, BGBl. I Nr. 74/2011, und der kirchlichen theologischen Lehranstalten (Art. V § 1 des Konkordates zwischen dem Heiligen Stuhle und der Republik Österreich, BGBl. II Nr. 2/1934), einschließlich der Zeugnisse dieser Einrichtungen im Rahmen der Studienberechtigung;
 - 7. Zeugnisse über die Anmeldung des Übertrittes von einem Glaubensbekenntnisse zu einem anderen;
 - 8. Zeugnisse, die aus Sanitätsrücksichten von einer öffentlichen Behörde oder einem Amte gefordert werden;
 - 9. Zeugnisse zum Nachweise der Voraussetzungen für den Bezug eines Unterhaltsbeitrages von einer Gebietskörperschaft, einer öffentlichen Anstalt, einem Privatpensionsinstitut, einer Versorgungsanstalt;
@@ -394,15 +395,15 @@ Tarifpost
 | 2. | als Duplikat ………………………….………………………………………..... | 49,50 Euro, |
 | 3. | auf Grund der Umschreibung einer ausländischen Lenkberechtigung ………… | 60,50 Euro, |
 | 4. | auf Grund der Verlängerung einer befristeten Lenkberechtigung ……………... | 49,50 Euro, |
-| ausgenommen solche gemäß §§ 20 Abs. 4 oder 21 Abs. 2 FSG, BGBl. I Nr. 120/1997, in der jeweils geltenden Fassung, |
+| ausgenommen solche gemäß § 17a Abs. 2 FSG, BGBl. I Nr. 120/1997, |
 | 5. | auf Grund der Ausdehnung der Lenkberechtigung auf weitere Klassen oder Unterklassen …………………………………………………………………… | 49,50 Euro, |
 | 6. | auf Grund von sonstigen Änderungen oder Ergänzungen, ohne Rücksicht auf ihre Anzahl …………………………………………………………………….. | 49,50 Euro. |
 (2)
-| 1. | Vornahme von Änderungen oder Ergänzungen in einem Führerschein, ohne Rücksicht auf ihre Anzahl ……………………………………………………... | 35,90 Euro, |
+| (Anm.: Z 1 aufgehoben durch Art. 6 Z 10, BGBl. I Nr. 108/2022) |
 | 2. | Wiederausfolgung des Führerscheines nach Ablauf der Entziehungsdauer …… | 39,60 Euro. |
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 52/2009)
-(4) Die in den Abs. 1 bis 3 angeführten Amtshandlungen sind von den Verwaltungsabgaben des Bundes befreit.
-(5) Hinsichtlich des Entstehens der Gebührenschuld, des Gebührenschuldners sowie des Pauschalbetrages gilt § 14 Tarifpost 9 Abs. 4 und 5 sinngemäß mit der Maßgabe, dass der Pauschalbetrag in den Fällen des Abs. 1 Z 1 und 3 je Schrift 21,80 Euro, in allen anderen Fällen 19,60 Euro je Schrift oder Amtshandlung beträgt. Die Behörde darf den Führerschein oder den Mopedausweis nur nach erfolgter Entrichtung der Gebühr aushändigen.
+(4) Die in den Abs. 1 und 2 angeführten Amtshandlungen sind von den Verwaltungsabgaben des Bundes befreit.
+(5) Hinsichtlich des Entstehens der Gebührenschuld, des Gebührenschuldners sowie des Pauschalbetrages gilt § 14 Tarifpost 9 Abs. 4 und 5 sinngemäß mit der Maßgabe, dass der Pauschalbetrag in den Fällen des Abs. 1 Z 1 und 3 je Schrift 21,80 Euro, in allen anderen Fällen 19,60 Euro je Schrift oder Amtshandlung beträgt. Die Behörde darf den Führerschein nur nach erfolgter Entrichtung der Gebühr aushändigen.
 Tarifpost
 **17 Eheschließung**
 (1) Verfahren zur Ermittlung der Ehefähigkeit..……………………………………….50 Euro
