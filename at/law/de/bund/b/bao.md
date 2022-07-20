@@ -630,6 +630,7 @@ vornehmen. Die zuständige Abgabenbehörde des Bundes ist von den vorgenommenen 
 Nach Beendigung der Außenprüfung ist dem Finanzamt für Großbetriebe eine Abschrift des Prüfungsberichts, nach Beendigung der Nachschau eine Abschrift der Niederschrift zu übermitteln.
 (4) An der Erledigung eines Antrags auf einen Auskunftsbescheid (§ 118) dürfen auch Organe einer anderen Abgabenbehörde des Bundes mitwirken. Die Offenbarung von Verhältnissen oder Umständen gegenüber diesen Organen dient der Durchführung eines Abgabenverfahrens im Sinn der § 48a Abs. 4 lit. a und § 48e Abs. 1 Z 4 lit. a.
 (5) An einem Verständigungs- oder Schiedsverfahren aufgrund eines Abkommens oder Übereinkommens (§ 3 Abs. 1 Z 1 EU-BStbG) einschließlich Verfahren auf die das EU-BStbG anzuwenden ist, dürfen auch Organe einer anderen Abgabenbehörde des Bundes mitwirken. Die Offenbarung von Verhältnissen oder Umständen gegenüber diesen Organen dient der Durchführung eines Abgabenverfahrens im Sinn der § 48a Abs. 4 lit. a und § 48e Abs. 1 Z 4 lit. a.
+(6) Die Offenbarung von Verhältnissen oder Umständen gegenüber Organen einer Einrichtung der Bundesfinanzverwaltung, die zur Erledigung von Aufgaben, die mehrere Abgabenbehörden betreffen, ämterübergreifend zusammenarbeiten, dient der Durchführung eines Abgabenverfahrens im Sinn von § 48a Abs. 4 lit. a und § 48e Abs. 1 Z 4 lit. a.
 
 ## § 55
 <!-- {"label":"§ 55","id":"NOR40217490","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
