@@ -13,7 +13,7 @@ language_status: "official"
 # Bundesfinanzgerichtsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40217553","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 1","id":"NOR40246271","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **1. Teil**
 **Organisation des Bundesfinanzgerichtes**
@@ -28,6 +28,7 @@ language_status: "official"
 - 3. Entscheidungen über Beschwerden gemäß Art. 130 Abs. 2a B-VG von Personen, die durch das Bundesfinanzgericht in Ausübung seiner gerichtlichen Zuständigkeiten in ihren Rechten gemäß der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1 (im Folgenden: DSGVO), verletzt zu sein behaupten,
 - 4. Entscheidungen über Beschwerden gemäß Art. 130 Abs. 2 Z 1 B-VG wegen Rechtswidrigkeit eines Verhaltens des Bundesministers für Finanzen oder dessen bevollmächtigten Vertreters in Vollziehung des EU-Besteuerungsstreitbeilegungsgesetzes – EU-BStbG, BGBl. I Nr. 62/2019,
 - 5. Benennungen einer unabhängigen Person und deren Stellvertreterin bzw. Stellvertreter gemäß § 42 EU-BStbG.
+- 6. Entscheidungen über Vollzugsbeschwerden gemäß § 6a der Abgabenexekutionsordnung, BGBl. Nr. 104/1949.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40146298","since":"2013-01-12"} -->
@@ -81,13 +82,13 @@ language_status: "official"
 (10) Über die Enthebung nach Abs. 8 Z 6 und 7 hat die Präsidentin oder der Präsident zu entscheiden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40149219","since":"2013-04-18","amended_by":"BGBl. I Nr. 70/2013"} -->
+<!-- {"label":"§ 5","id":"NOR40246272","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **2. Abschnitt**
 **Organe des Bundesfinanzgerichtes**
 **Präsidentin oder Präsident des Bundesfinanzgerichtes, Justizverwaltung**
 § 5. (1) Die Präsidentin oder der Präsident leitet das Bundesfinanzgericht, vertritt es nach außen, übt die Dienstaufsicht über das gesamte Personal aus und führt die Justizverwaltungsgeschäfte für das Bundesfinanzgericht, soweit diese nicht auf Grund dieses Bundesgesetzes durch andere Organe zu erledigen sind. Insbesondere nimmt die Präsidentin oder der Präsident auch die dienstbehördlichen Aufgaben und die Aufgaben der inneren Revision (§ 78a des Gerichtsordnungsgesetzes – GOG, RGBl. Nr. 217/1896) wahr. Der Präsidentin oder dem Präsidenten obliegt es auch, bei voller Wahrung der richterlichen Unabhängigkeit auf eine möglichst einheitliche Rechtsprechung Bedacht zu nehmen.
-(2) Die Präsidentin oder der Präsident wird bei ihren oder seinen Aufgaben nach Maßgabe der von ihr oder ihm zu erlassenden Geschäftseinteilung für Justizverwaltungssachen von der Vizepräsidentin oder dem Vizepräsidenten, den Leiterinnen oder Leitern der Außenstellen und den Kammervorsitzenden unterstützt und vertreten. Bei Besorgung dieser Aufgaben sind die damit betrauten Richterinnen und Richter – unbeschadet ihrer richterlichen Unabhängigkeit als Richterin oder Richter des Bundesfinanzgerichtes – an die Weisungen der Präsidentin oder des Präsidenten gebunden.
+(2) Die Präsidentin oder der Präsident wird bei ihren oder seinen Aufgaben nach Maßgabe der von ihr oder ihm zu erlassenden Geschäftseinteilung für Justizverwaltungssachen von der Vizepräsidentin oder dem Vizepräsidenten, den Leiterinnen oder Leitern der Außenstellen, den Kammervorsitzenden und erforderlichenfalls mit deren Zustimmung von sonstigen Richterinnen oder Richter des Bundesfinanzgerichtes unterstützt und vertreten. Bei Besorgung dieser Aufgaben sind die damit betrauten Richterinnen und Richter – unbeschadet ihrer richterlichen Unabhängigkeit als Richterin oder Richter des Bundesfinanzgerichtes – an die Weisungen der Präsidentin oder des Präsidenten gebunden.
 (3) Ist die Präsidentin oder der Präsident verhindert, wird sie oder er von der Vizepräsidentin oder vom Vizepräsidenten, wenn auch diese oder dieser verhindert ist, von den nach der Geschäftseinteilung für Justizverwaltungssachen hiezu berufenen Richterinnen und Richtern in ihrem oder seinem gesamten Wirkungsbereich vertreten. Wurde keine Geschäftseinteilung erlassen oder enthält die Geschäftseinteilung keine Vertretungsregelung, ist im Fall der Verhinderung der Präsidentin oder des Präsidenten und der Vizepräsidentin oder des Vizepräsidenten die an Lebensjahren älteste Richterin oder der an Lebensjahren älteste Richter am Sitz und im Fall deren oder dessen Verhinderung die jeweils an Lebensjahren nächstälteste Richterin oder der jeweils an Lebensjahren nächstälteste Richter am Sitz zur Vertretung berufen. Dies gilt auch dann, wenn die Stelle der Präsidentin oder des Präsidenten oder der Vizepräsidentin oder des Vizepräsidenten unbesetzt ist.
 (4) Die Präsidentin oder der Präsident und die Vizepräsidentin oder der Vizepräsident sind neben ihren Justizverwaltungsaufgaben auch in der Rechtsprechung tätig. Das Ausmaß ihrer Tätigkeit in der Rechtsprechung ist von der Präsidentin oder vom Präsidenten so festzulegen, dass dadurch die Wahrnehmung ihrer Justizverwaltungsaufgaben nicht beeinträchtigt wird.
 (5) Die Präsidentin oder der Präsident und die Vizepräsidentin oder der Vizepräsident werden von der Bundespräsidentin oder vom Bundespräsidenten auf Vorschlag der Bundesregierung bestellt. Vor der Vorschlagserstattung durch die Bundesregierung sind die Bewerberinnen und Bewerber von einer Kommission bestehend aus einer Vertreterin oder einem Vertreter der Bundesministerin oder des Bundesministers für Finanzen, zwei Vertreterinnen oder Vertretern der Wissenschaft mit akademischer Lehrbefugnis eines rechtswissenschaftlichen Faches an einer Universität sowie den Präsidentinnen oder Präsidenten des Verfassungsgerichtshofes, des Verwaltungsgerichtshofes und des Obersten Gerichtshofes oder einer jeweils von diesen beauftragten Person, zu einem Hearing einzuladen. Die Kommission hat der Bundesregierung mindestens drei Bewerberinnen oder Bewerber zur Vorschlagserstattung zu empfehlen.
@@ -133,7 +134,7 @@ language_status: "official"
 (10) In Wahrnehmung ihrer sich nach §§ 8 bis 10 ergebenden Aufgaben sind die Richterinnen und Richter an keine Weisungen gebunden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40233243","since":"2021-05-15","amended_by":"BGBl. I Nr. 87/2021"} -->
+<!-- {"label":"§ 9","id":"NOR40246273","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Geschäftsverteilungsausschuss**
 § 9. (1) Dem Geschäftsverteilungsausschuss obliegt die Beschlussfassung der Geschäftsverteilung, die Vorbereitung der Beschlussfassung der Geschäftsordnung und des Tätigkeitsberichts in der Vollversammlung sowie die Vorbereitung anderer Tagesordnungspunkte, insbesondere die Vorbereitung von Wahlen durch die Vollversammlung (§ 8 Abs. 2 Z 3 bis 5). Dem Geschäftsverteilungsausschuss obliegt auch die Beratung über die Ergebnisse des Controllings der Controllingstelle, die ihm zeitnahe vor der Beschlussfassung der Geschäftsverteilung gesammelt von der Präsidentin oder vom Präsidenten vorzulegen sind.
@@ -142,8 +143,8 @@ language_status: "official"
 (4) Die Mitglieder und Ersatzmitglieder des Geschäftsverteilungsausschusses sind für die Dauer von vier Jahren unter sinngemäßer Anwendung von § 39 bis § 46 RStDG zu wählen. Wiederbestellungen sind zulässig.
 (5) Für die Wahlmitglieder sind von der Vollversammlung aus ihrer Mitte 15 Ersatzmitglieder zu wählen.
 (6) Die gewählten Mitglieder und Ersatzmitglieder des Ausschusses bleiben bis zur Bestellung der neuen Mitglieder im Amt. Ihre Mitgliedschaft kann nur aus wichtigen dienstlichen Gründen durch Beschluss der Vollversammlung, der einer Mehrheit von zwei Dritteln der abgegebenen Stimmen bedarf, vorzeitig beendet werden. Im Fall einer vorzeitigen Beendigung der Mitgliedschaft ist eine Nachwahl vorzunehmen; bis zu diesem Zeitpunkt tritt das erstgereihte Ersatzmitglied an die Stelle des ausgeschiedenen Mitglieds.
-(7) Die Sitzungen sind von der Präsidentin oder vom Präsidenten, im Falle ihrer oder seiner Verhinderung von ihrem oder seinem Vertreter (§ 5 Abs. 3) unter Anschluss einer Tagesordnung einzuberufen und zu leiten. Für das Verfahren im Ausschuss gelten die Bestimmungen des § 8 Abs. 3 bis 8 sinngemäß. Das Protokoll über die Sitzungen ist allen Richterinnen und Richtern (§ 3 Abs. 1) zugänglich zu machen.
-(7a) Bis zum Ablauf des 31. Dezember 2021 kann die Leiterin oder der Leiter der Sitzung die Beratung und Abstimmung im Umlaufweg unter Verwendung geeigneter technischer Kommunikationsmittel anordnen, wenn dies zur Verfahrensbeschleunigung zweckmäßig ist, die Sache eine Sitzung nicht erfordert und kein Mitglied die Anberaumung einer Sitzung beantragt. Das Protokoll über die solcherart erfolgte Beratung und Abstimmung ist allen Richterinnen und Richtern (§ 3 Abs. 1) zugänglich zu machen.
+(7) Die Sitzungen sind von der Präsidentin oder vom Präsidenten, im Falle ihrer oder seiner Verhinderung von ihrem oder seinem Vertreter (§ 5 Abs. 3) unter Anschluss einer Tagesordnung einzuberufen und zu leiten. Im Übrigen sind auf die Geschäftsführung des Geschäftsverteilungsausschusses die Bestimmungen des RStDG über die Personalsenate sinngemäß anzuwenden. Das Protokoll über die Sitzungen ist allen Richterinnen und Richtern (§ 3 Abs. 1) zugänglich zu machen.
+(7a) Die Leiterin oder der Leiter der Sitzung kann die Beratung und Abstimmung im Umlaufweg unter Verwendung geeigneter technischer Kommunikationsmittel anordnen, wenn dies zur Verfahrensbeschleunigung zweckmäßig ist, die Sache eine Sitzung nicht erfordert und kein Mitglied die Anberaumung einer Sitzung beantragt. Das Protokoll über die solcherart erfolgte Beratung und Abstimmung ist allen Richterinnen und Richtern (§ 3 Abs. 1) zugänglich zu machen.
 (8) Jede Richterin und jeder Richter (§ 3 Abs. 1) ist berechtigt, an den Geschäftsverteilungsausschuss Anträge zu stellen. Den anderen Richterinnen und Richtern steht es frei, zu diesen Anträgen Gegenanträge oder Abänderungsanträge zu stellen. Alle Anträge sind zu begründen. Der Geschäftsverteilungsausschuss kann beschließen, dass zu Sitzungen weitere Richterinnen und Richter beratend beigezogen werden.
 (9) Der Geschäftsverteilungsausschuss kann einer Einzelrichterin oder einem Einzelrichter oder Senat eine ihr oder ihm zufallende Rechtssache durch Verfügung abnehmen, wenn die Einzelrichterin oder der Einzelrichter oder Senat verhindert oder wegen des Umfangs ihrer oder seiner Aufgaben an deren Erledigung innerhalb einer angemessenen Frist gehindert ist.
 
@@ -340,7 +341,7 @@ language_status: "official"
 § 26. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40233245","since":"2021-05-15","amended_by":"BGBl. I Nr. 87/2021"} -->
+<!-- {"label":"§ 27","id":"NOR40246276","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Inkrafttreten**
 § 27. (1) § 1 tritt mit 1. Jänner 2014 in Kraft. Gleichzeitig tritt das Bundesgesetz über den unabhängigen Finanzsenat (UFS-Gesetz – UFSG), BGBl. I Nr. 97/2002, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 51/2012, außer Kraft.
@@ -350,6 +351,7 @@ language_status: "official"
 (5) § 1 Abs. 2 und 3 und § 24 Abs. 7, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 treten mit 1. Juli 2020 in Kraft.
 (6) § 9 Abs. 3 und 4 sowie § 10 Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019 ist erstmals auf jene Periode des Geschäftsverteilungsausschusses anzuwenden, die im Jahr 2020 beginnt.
 (7) § 9 Abs. 7a und § 24 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(8) § 13 Abs. 12 und 15 und § 24 Abs. 8, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022, treten mit 1. Jänner 2023 in Kraft.
 (________________
 Anm. 1: Die Verfügbarkeit des Teilnehmerverzeichnisses wurde am 28.5.2019 mit BGBl. II Nr. 140/2019 kundgemacht.)
 
