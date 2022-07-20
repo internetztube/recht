@@ -60,10 +60,10 @@ language_status: "official"
 (5) § 30 Abs. 5 Datenschutzgesetz, BGBl. I Nr. 165/1999 zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 24/2018, ist im Rahmen dieser Bestimmung nicht anwendbar.
 
 ## § 3b
-<!-- {"label":"§ 3b","id":"NOR40230594","since":"2021-01-21","amended_by":"BGBl. I Nr. 23/2021"} -->
+<!-- {"label":"§ 3b","id":"NOR40245482","since":"2022-07-20","amended_by":"BGBl. I Nr. 103/2022"} -->
 
 **SARS-CoV-2-Antigentests zur Eigenanwendung**
-§ 3b. Liegt nach Durchführung eines SARS-CoV-2-Antigentests zur Eigenanwendung ein positives Testergebnis vor, hat die betroffene Person unverzüglich die Gesundheitsbehörde beispielsweise über die Hotline 1450 zu informieren oder selbständig eine Nachtestung bei einer dafür befugten Stelle zu veranlassen. Eine Nachtestung soll innerhalb von 48 Stunden erfolgen. Bis zum Vorliegen des Testergebnisses der Nachtestung ist unverzüglich eine selbstüberwachte Heimquarantäne anzutreten; dabei gilt für die Entgeltfortzahlung und den Ersatz § 32 sinngemäß.
+§ 3b. Liegt nach Durchführung eines SARS-CoV-2-Antigentests zur Eigenanwendung ein positives Testergebnis vor, hat die betroffene Person unverzüglich die Gesundheitsbehörde beispielsweise über die Hotline 1450 zu informieren oder selbständig eine Nachtestung bei einer dafür befugten Stelle zu veranlassen. Eine Nachtestung soll innerhalb von 48 Stunden erfolgen. Sofern eine Absonderung gemäß §§ 7 oder 17 vorgesehen ist, ist bis zum Vorliegen des Testergebnisses der Nachtestung unverzüglich eine selbstüberwachte Heimquarantäne anzutreten; dabei gilt für die Entgeltfortzahlung und den Ersatz § 32 sinngemäß.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40244869","since":"2022-07-01","amended_by":"BGBl. I Nr. 89/2022"} -->
@@ -372,10 +372,10 @@ Die gemäß Abs. 1 zur Aufbewahrung Verpflichteten haben insbesondere sicherzust
 (2) Verordnungen der Bezirksverwaltungsbehörden sind in elektronischer Form auf der Internetseite der Behörde, sofern aber landesgesetzliche Vorschriften betreffend die Kundmachung von Verordnungen der Behörde bestehen, nach diesen Vorschriften kundzumachen; sie können ohne Auswirkung auf die Kundmachung auch in anderer Form bekannt gemacht werden, insbesondere durch Anschlag an der Amtstafel der Behörde oder an der Amtstafel der Gemeinden des betroffenen Gebiets.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40244875","since":"2022-07-01","amended_by":"BGBl. I Nr. 89/2022"} -->
+<!-- {"label":"§ 7","id":"NOR40245483","since":"2022-07-20","amended_by":"BGBl. I Nr. 103/2022"} -->
 
 **Absonderung Kranker.**
-§ 7. (1) Durch Verordnung werden jene anzeigepflichtigen Krankheiten bezeichnet, bei denen für kranke, krankheitsverdächtige oder ansteckungsverdächtige Personen Absonderungsmaßnahmen verfügt werden können.
+§ 7. (1) Durch Verordnung werden jene anzeigepflichtigen Krankheiten bezeichnet, bei denen für kranke, krankheitsverdächtige oder ansteckungsverdächtige Personen Absonderungsmaßnahmen oder Verkehrsbeschränkungen verfügt werden können.
 (1a) Zur Verhütung der Weiterverbreitung einer in einer Verordnung nach Abs. 1 angeführten anzeigepflichtigen Krankheit können kranke, krankheitsverdächtige oder ansteckungsverdächtige Personen abgesondert oder im Verkehr mit der Außenwelt beschränkt werden, sofern nach der Art der Krankheit und des Verhaltens des Betroffenen eine ernstliche und erhebliche Gefahr für die Gesundheit anderer Personen besteht, die nicht durch gelindere Maßnahmen beseitigt werden kann. In Fällen unmittelbar drohender Gefahr der Weiterverbreitung kann die Absonderung auch ohne vorausgegangenes Verfahren und vor Erlassung eines Bescheides erfolgen. Hierüber ist innerhalb von 48 Stunden ein schriftlicher Bescheid zu erlassen, widrigenfalls die Absonderung endet.
 (2) Kann eine zweckentsprechende Absonderung im Sinne der getroffenen Anordnungen in der Wohnung des Kranken nicht erfolgen oder wird die Absonderung unterlassen, so ist die Unterbringung des Kranken in einer Krankenanstalt oder einem anderen geeigneten Raume durchzuführen, falls die Überführung ohne Gefährdung des Kranken erfolgen kann.
 (3) Zum Zwecke der Absonderung sind, wo es mit Rücksicht auf die örtlichen Verhältnisse geboten erscheint, geeignete Räume und zulässig erkannte Transportmittel rechtzeitig bereitzustellen, beziehungsweise transportable, mit den nötigen Einrichtungen und Personal ausgestattete Barackenspitäler einzurichten.
@@ -942,10 +942,11 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 (4) Die Verordnungen vom 17. Dezember 1917, RGBl. Nr. 490, betreffend die Bekämpfung der Malaria (Wechselfieber), vom 16. Juni 1923, BGBl. Nr. 329, betreffend die Anzeigepflicht bei Varicellen (Windpocken) und vom 11. Jänner 1927, BGBl. Nr. 38, betreffend die Anzeigepflicht bei Poliomyelitis anterior acuta und Encephalitis lethargica epidemica, sind mit Wirksamkeitsbeginn des Bundesgesetzes vom 18. Juni 1947, BGBl. Nr. 151, aufgehoben worden. (BGBl. Nr. 151/1947, Artikel IV Abs. 4.)
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40242720","since":"2022-03-18","amended_by":"BGBl. I Nr. 21/2022"} -->
+<!-- {"label":"§ 49","id":"NOR40245484","since":"2022-07-20"} -->
 
 **Sonderbestimmung für die Dauer der Pandemie mit SARS-CoV-2**
 § 49. (1) Abweichend von § 33 ist der Anspruch auf Vergütung des Verdienstentganges, der aufgrund einer wegen des Auftretens von SARS-CoV-2 ergangenen behördlichen Maßnahme besteht, binnen drei Monaten vom Tag der Aufhebung der behördlichen Maßnahmen bei der Bezirksverwaltungsbehörde, in deren Bereich diese Maßnahmen getroffen wurden, geltend zu machen.
+(1a) Abweichend von § 33 ist der Anspruch auf Vergütung des Verdienstentganges gemäß § 32 Abs. 1a binnen drei Monaten vom Tag, an dem eine Maßnahme gemäß § 7 oder § 17 aufgehoben worden wäre oder eine Verkehrsbeschränkung gemäß § 7b geendet hat, bei der Bezirksverwaltungsbehörde, in deren Sprengel sich der Wohnsitz (Sitz) des Antragstellers befindet, geltend zu machen.
 (2) Bereits vor Inkrafttreten dieser Bestimmung laufende und abgelaufene Fristen beginnen mit Inkrafttreten des Bundesgesetzes BGBl. I Nr. 62/2020 neu zu laufen.
 (3) Die Bezirksverwaltungsbehörde ist verpflichtet, über Anträge auf Vergütung des Verdienstentganges gemäß § 32, die auf Grund einer wegen des Auftretens von SARSCoV2 ergangenen behördlichen Maßnahme eingebracht werden, ohne unnötigen Aufschub, spätestens aber zwölf Monate nach deren Einlangen zu entscheiden.
 (4) Ein bei der örtlich unzuständigen Behörde fristgerecht eingebrachter Antrag auf Vergütung des Verdienstentganges gemäß § 32, der aus einem in der Sphäre der Behörde liegenden Umstand nicht innerhalb der Frist gemäß Abs. 1 und 2 bei der örtlich zuständigen Behörde eingelangt ist (§ 6 Abs. 1 AVG), gilt als rechtzeitig eingebracht.
@@ -953,7 +954,7 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 (6) Der Anspruch auf Vergütung von Sonderzahlungen (13. und 14. Monatsbezug) gemäß § 32 Abs. 3, der sich auf bis 30.09.2021 aufgehobene behördliche Maßnahmen bezieht, kann unbeschadet bereits eingetretener Rechtskraft bis 30.09.2022 geltend gemacht werden.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40244881","since":"2022-07-01","amended_by":"BGBl. I Nr. 89/2022"} -->
+<!-- {"label":"§ 50","id":"NOR40245489","since":"2022-07-20","amended_by":"BGBl. I Nr. 103/2022"} -->
 
 **Wirksamkeit des Gesetzes.**
 § 50. (1) Dieses Gesetz ist in der Fassung des Gesetzes vom 17. Februar 1920, StGBl. Nr. 83 (Epidemiegesetznovelle), und des Bundesgesetzes vom 3. Dezember 1925, BGBl. Nr. 449 (II. Epidemiegesetznovelle), sowie der Bestimmungen des Bundesgesetzes vom 18. Juni 1947, BGBl. Nr. 151, Artikel II Z 5 und Artikel III sowie IV Abs. 3 und 4 – nach Aufhebung der bezüglichen reichsrechtlichen Vorschriften durch das Bundesgesetz vom 18. Juni 1947, BGBl. Nr. 151, Artikel I Z 6 – am 22. August 1947 wieder in Kraft getreten.
@@ -988,6 +989,8 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 (29) § 5a Abs. 1a, § 25b, § 36 Abs. 1 lit. a sowie § 49 Abs. 4 bis 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2022 treten mit dem der Kundmachung folgenden Tag in Kraft. § 49 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2022 ist nur auf Fälle anzuwenden, in denen die Antragstellung vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 21/2022 erfolgt ist.
 (30) Die §§ 5c Abs. 1 und 50 Abs. 8, 11, 13, 16, 19, 21, 23, 24, 27 sowie 28 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (31) § 4 Abs. 3a und 3b, § 4a Abs. 1, § 4e Abs. 7, § 4g samt Überschrift, § 5 Abs. 1, die Überschrift zum zweiten Hauptstück, § 7 Abs. 1a, § 7b, § 28a Abs. 1, § 32 Abs. 1a, 3a und 5 sowie § 47a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2022 treten mit dem der Kundmachung folgenden Tag in Kraft; § 4 Abs. 3a und 3b sowie § 4g samt Überschrift treten mit Ablauf des 30. Juni 2023 außer Kraft.
+(Anm.: Abs. 32 nicht vergeben)
+(33) § 3b, § 4 Abs. 5, § 7 Abs. 1 und § 49 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2022 treten mit dem der Kundmachung folgenden Tag in Kraft; § 3b, § 4 Abs. 5 und § 49 Abs. 1a treten mit Ablauf des 30. Juni 2023 außer Kraft.
 (____________________
 Anm. 1: Die technischen Voraussetzungen für die Vollziehung des § 25a EpiG sind ab 14. Jänner 2021 gegeben (vgl. § 13 der COVID-19-Einreiseverordnung, BGBl. II Nr. 445/2020).)
 
