@@ -128,10 +128,10 @@ gemäß BGBl. II Nr. 94/2026 ab 1.5.2026: 3 085 Euro)
 (5) Hinsichtlich der Verarbeitung personenbezogener Daten nach diesem Bundesgesetz besteht kein Widerspruchsrecht gemäß Art. 21 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, sowie kein Recht auf Einschränkung der Verarbeitung gemäß Art. 18 der Datenschutz-Grundverordnung. Darüber sind die Betroffenen in geeigneter Weise zu informieren.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40188255","since":"2018-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40245565","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
 **Anwendungen von Bestimmungen der NRWO**
-§ 12. Im Übrigen gelten für das Eintragungsverfahren sinngemäß die Bestimmungen der §§ 58, 65, 66 und 74 NRWO.
+§ 12. Im Übrigen gelten für das Eintragungsverfahren sinngemäß die Bestimmungen der §§ 52 Abs. 4, 58, 65, 66 und 74 NRWO.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40202850","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
@@ -209,10 +209,10 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023: 0,40 Euro
 gemäß BGBl. II Nr. 94/2026 ab 1.5.2026: 0,44 Euro)
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40188265","since":"2018-01-01"} -->
+<!-- {"label":"§ 22","id":"NOR40245566","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
-**Weibliche Form der Funktionsbezeichnungen**
-§ 22. Werden Funktionen nach diesem Bundesgesetz von Frauen ausgeübt, so kann die weibliche Form der Bezeichnung, die für die jeweilige Funktion vorgesehen ist, verwendet werden.
+**Sprachliche Gleichbehandlung**
+§ 22. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf alle Geschlechter in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40188266","since":"2018-01-01"} -->
@@ -234,13 +234,14 @@ gemäß BGBl. II Nr. 94/2026 ab 1.5.2026: 0,44 Euro)
 § 25. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres, hinsichtlich des § 20 Abs. 1 im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40222621","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
+<!-- {"label":"§ 26","id":"NOR40245567","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
 **Inkrafttreten**
 § 26. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2018 in Kraft. Gleichzeitig tritt das Volksbegehrengesetz 1973, BGBl. Nr. 344/1973, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 12/2012, außer Kraft.
 (2) § 24 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2018 tritt mit Ablauf des Tages der Kundmachung in Kraft.
-(2) § 4 Abs. 4, § 5 Abs. 1, 2, 3 und 4, § 6 Abs. 1 und 5, § 11 Abs. 1, 2 und 5 sowie § 13 Abs. 1 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft. § 26 Abs. 1 in der Fassung des genannten Bundesgesetzes tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
-(3) § 24 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt mit Ablauf des Tages der Kundmachung in Kraft und mit Ablauf des 30. September 2022 außer Kraft.
+(3) § 4 Abs. 4, § 5 Abs. 1, 2, 3 und 4, § 6 Abs. 1 und 5, § 11 Abs. 1, 2 und 5 sowie § 13 Abs. 1 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft. § 26 Abs. 1 in der Fassung des genannten Bundesgesetzes tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(4) § 24 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt mit Ablauf des Tages der Kundmachung in Kraft und mit Ablauf des 30. September 2022 außer Kraft.
+(5) § 12, § 22 samt Überschrift und Eintrag im Inhaltsverzeichnis sowie die Absatzbezeichnung „(3)“ des bisherigen § 26 Abs. 2 und die Absatzbezeichnung „(4)“ des bisherigen § 26 Abs. 3 in der Fassung des Wahlrechtsänderungsgesetzes 2022, BGBl. I Nr. 101/2022, treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40188270","since":"2018-01-01"} -->

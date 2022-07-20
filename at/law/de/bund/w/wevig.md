@@ -13,18 +13,18 @@ language_status: "official"
 # Wählerevidenzgesetz 2018
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40191082","since":"2018-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 1","id":"NOR40245560","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
 **Führung der Wählerevidenz**
 § 1. (1) In jeder Gemeinde ist eine ständige Wählerevidenz zu führen. Die Wählerevidenz dient als Grundlage für die vor einer Wahl des Bundespräsidenten oder des Nationalrates sowie bei Volksabstimmungen und Volksbefragungen anzulegenden Verzeichnisse.
 (2) Die Führung der Wählerevidenz obliegt den Gemeinden im übertragenen Wirkungsbereich. Die Wählerevidenz ist innerhalb der Gemeinden gegebenenfalls nach Regionalwahlkreisen, Ortschaften, Straßen und Hausnummern, wenn aber eine Gemeinde in Wahlsprengel eingeteilt ist, auch nach Wahlsprengeln zu gliedern.
-(3) Die Wählerevidenz ist unter Verwendung des Zentralen Wählerregisters – ZeWaeR (§ 4 Abs. 1) zu führen. Die Datensätze haben für jeden Wahl- und Stimmberechtigten die für die Durchführung von Wahlen, Volksbegehren, Volksabstimmungen und Volksbefragungen erforderlichen Angaben, das sind Familiennamen, Vornamen, akademische Grade, Geschlecht, Geburtsdatum, bei Wahlberechtigten mit Hauptwohnsitz im Inland außerdem die Wohnadresse sowie das entsprechende bereichsspezifische Personenkennzeichen (§§ 9 ff des EGovernment-Gesetzes – E-GovG, BGBl. I Nr. 10/2004), zu enthalten. Für die Österreicher mit Hauptwohnsitz im Ausland ist nach Möglichkeit die sich aus dem für die Eintragung maßgebend gewesenen Lebensbeziehungen ergebende Adresse ebenfalls zu erfassen. Bei im Ausland lebenden Wahlberechtigten ist nach Möglichkeit auch die E-Mail-Adresse zu erfassen.
+(3) Die Wählerevidenz ist unter Verwendung des Zentralen Wählerregisters – ZeWaeR (§ 4 Abs. 1) zu führen. Die Datensätze haben für jeden Wahl- und Stimmberechtigten die für die Durchführung von Wahlen, Volksbegehren, Volksabstimmungen und Volksbefragungen erforderlichen Angaben, das sind Familiennamen, Vornamen, akademische Grade, Geburtsdatum, bei Wahlberechtigten mit Hauptwohnsitz im Inland außerdem die Wohnadresse sowie das entsprechende bereichsspezifische Personenkennzeichen (§§ 9 ff des EGovernment-Gesetzes – E-GovG, BGBl. I Nr. 10/2004), zu enthalten. Für die Österreicher mit Hauptwohnsitz im Ausland ist nach Möglichkeit die sich aus dem für die Eintragung maßgebend gewesenen Lebensbeziehungen ergebende Adresse ebenfalls zu erfassen. Bei im Ausland lebenden Wahlberechtigten ist nach Möglichkeit auch die E-Mail-Adresse zu erfassen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40202852","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40245561","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
 **Voraussetzung für die Eintragung**
-§ 2. (1) In die Wählerevidenz sind aufgrund der im Melderegister enthaltenen Angaben alle Männer und Frauen einzutragen, die die österreichische Staatsbürgerschaft besitzen, vor dem 1. Jänner des Jahres der Eintragung das 14. Lebensjahr vollendet haben, vom Wahlrecht zum Nationalrat nicht ausgeschlossen sind und in der Gemeinde ihren Hauptwohnsitz haben. Für Personen, die auf Grund der Entscheidung eines Gerichtes oder einer Verwaltungsbehörde festgenommen oder angehalten werden, gilt für die Dauer einer Festnahme oder Anhaltung in wahlrechtlichen Angelegenheiten der vor dieser Festnahme oder Anhaltung zuletzt begründete, außerhalb des Ortes einer Festnahme oder Anhaltung gelegene Hauptwohnsitz, als Hauptwohnsitz. Sollte in landesgesetzlichen Bestimmungen das Wahlrecht an den Wohnsitz, nicht aber an den Hauptwohnsitz geknüpft sein, so gilt für die festgenommenen oder angehaltenen Personen für die Dauer ihrer Festnahme oder Anhaltung in wahlrechtlichen Angelegenheiten der vor dieser Festnahme oder Anhaltung zuletzt begründete, außerhalb des Ortes einer Festnahme oder Anhaltung gelegene Wohnsitz, als Wohnsitz.
+§ 2. (1) In der Wählerevidenz sind aufgrund der im Melderegister enthaltenen Angaben alle Personen zu erfassen, die die österreichische Staatsbürgerschaft besitzen, vor dem 1. Jänner des Jahres der Eintragung das 14. Lebensjahr vollendet haben, vom Wahlrecht zum Nationalrat nicht ausgeschlossen sind und in der Gemeinde ihren Hauptwohnsitz haben. Für Personen, die auf Grund der Entscheidung eines Gerichtes oder einer Verwaltungsbehörde festgenommen oder angehalten werden, gilt für die Dauer einer Festnahme oder Anhaltung in wahlrechtlichen Angelegenheiten der vor dieser Festnahme oder Anhaltung zuletzt begründete, außerhalb des Ortes einer Festnahme oder Anhaltung gelegene Hauptwohnsitz, als Hauptwohnsitz. Sollte in landesgesetzlichen Bestimmungen das Wahlrecht an den Wohnsitz, nicht aber an den Hauptwohnsitz geknüpft sein, so gilt für die festgenommenen oder angehaltenen Personen für die Dauer ihrer Festnahme oder Anhaltung in wahlrechtlichen Angelegenheiten der vor dieser Festnahme oder Anhaltung zuletzt begründete, außerhalb des Ortes einer Festnahme oder Anhaltung gelegene Wohnsitz, als Wohnsitz.
 (2) Erfasste Personen, die ihren Hauptwohnsitz in eine andere Gemeinde verlegen, sind bei Vorliegen der sonstigen Voraussetzungen für die Eintragung in die Wählerevidenz dieser Gemeinde einzutragen. In der Wählerevidenz der Gemeinde, in der sie ihren Hauptwohnsitz aufgegeben haben, werden sie durch einen automationsunterstützten Vorgang im ZeWaeR unter einem gestrichen. Die Gemeinde, in deren Wählerevidenz die Streichung vorgenommen worden ist, wird durch einen automationsunterstützten Vorgang im ZeWaeR verständigt. Wird eine erfasste Person, die aufgrund der Entscheidung eines Gerichts oder einer Verwaltungsbehörde festgenommen oder angehalten wird, vom bisherigen Hauptwohnsitz abgemeldet, so bleibt sie in der Wählerevidenz jener Gemeinde, in der sie bisher ihren Hauptwohnsitz hatte, weiterhin in der Wählerevidenz dieser Gemeinde eingetragen. Die Beibehaltung der Eintragung durch einen automationsunterstützten Vorgang im ZeWaeR ist zulässig.
 (3) Erfasste Personen, die ihren Hauptwohnsitz in das Ausland verlegen und diesen Umstand der Gemeinde, in der sie ihren Hauptwohnsitz aufgeben, schriftlich anzeigen, sind für die Dauer ihres Auslandsaufenthalts, längstens jedoch über einen Zeitraum von zehn Jahren, in der Wählerevidenz dieser Gemeinde zu führen. Zum Zweck der Verständigung über die Durchführung von Nationalratswahlen (§ 39 Abs. 2 der Nationalrats-Wahlordnung 1992), Bundespräsidentenwahlen (§ 5a Abs. 5 des Bundespräsidentenwahlgesetzes 1971), Volksabstimmungen (§ 5 Abs. 3 des Volksabstimmungsgesetzes 1972 in Verbindung mit § 39 Abs. 2 der Nationalrats-Wahlordnung 1992) oder Volksbefragungen (§ 5a Abs. 2 des Volksbefragungsgesetzes 1989 in Verbindung mit § 39 Abs. 2 der Nationalrats-Wahlordnung 1992), zum Zweck der amtswegigen Zusendung einer Wahlkarte oder Stimmkarte (§ 3 Abs. 6) oder zum Zweck der Übermittlung einer Information durch die Gemeinden gemäß § 3 Abs. 4 vorletzter und letzter Satz haben die erfassten Personen der Gemeinde auch die Wohnadresse im Ausland (§ 1 Abs. 3) mitzuteilen. Nach Möglichkeit haben sie auch eine E-Mail-Adresse bekannt zu geben. Für deren Wiedereintragung gilt § 3 Abs. 4.
 (4) Erfasste Personen, die zum Präsenz- oder Ausbildungsdienst einberufen werden, sind, außer im Fall einer Verlegung ihres Hauptwohnsitzes während der Leistung des Präsenz- oder Ausbildungsdienstes, in die Wählerevidenz der Gemeinde einzutragen, in der sie vor dem Zeitpunkt, für den sie einberufen wurden, ihren Hauptwohnsitz hatten. Sind sie in diesem Zeitpunkt schon in einer Wählerevidenz eingetragen, so wird diese Eintragung durch die Einberufung zum Präsenz- oder Ausbildungsdienst nicht berührt.
@@ -160,26 +160,27 @@ gemäß BGBl. II Nr. 94/2026 ab 1.5.2026: 0,54 Euro)
 § 16. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40201537","since":"2018-05-17","amended_by":"BGBl. I Nr. 30/2018"} -->
+<!-- {"label":"§ 17","id":"NOR40245562","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
-**Übergangsbestimmung**
-§ 17. Der Bund hat pro zum 31. Dezember 2016 und zum 31. Dezember 2017 aufgrund des Wählerevidenzgesetzes 1973 erfasster Person eine Pauschalentschädigung in der Höhe von jeweils 0,50 Euro zu leisten. Die Pauschalentschädigungen sind innerhalb von zwei Jahren nach dem jeweils genannten Zeitpunkt an die Landeshauptmänner anzuweisen. Die Landeshauptmänner haben die Pauschalentschädigungen unverzüglich an die Gemeinden weiterzuleiten. Die Pauschalentschädigung für die Stadt Wien ist ebenfalls bis zum jeweils genannten Zeitpunkt vom Bundesminister für Inneres anzuweisen.
+**Sprachliche Gleichbehandlung**
+§ 17. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf alle Geschlechter in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40188295","since":"2018-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR40245563","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
 **Vollziehung**
-§ 18. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres, hinsichtlich des § 15 Abs. 2 im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
+§ 18. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres, hinsichtlich des § 4 Abs. 1 im Einvernehmen mit dem Bundesminister für Arbeit und Wirtschaft und hinsichtlich des § 15 Abs. 2 im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40202855","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 19","id":"NOR40245564","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
 
 **In- und Außerkrafttreten**
 § 19. (1) Dieses Bundesgesetz tritt in Kraft:
 - 1. § 17 Abs. 1 mit 1. Jänner 2017;
 - 2. die übrigen Bestimmungen mit 1. Jänner 2018. Gleichzeitig tritt das Wählerevidenzgesetz 1973, BGBl. Nr. 601/1973, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 158/2015, außer Kraft.
 (2) § 17 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2018 tritt mit Ablauf des Tages der Kundmachung in Kraft.
-(2) § 2 Abs. 7, § 4 Abs. 1, 2, 3, 4 und 6 sowie § 5 Abs. 2 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft. § 19 Abs. 1 in der Fassung des genannten Bundesgesetzes tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(3) § 2 Abs. 7, § 4 Abs. 1, 2, 3, 4 und 6 sowie § 5 Abs. 2 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft. § 19 Abs. 1 in der Fassung des genannten Bundesgesetzes tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(4) § 1 Abs. 3, § 2 Abs. 1, § 17 samt Überschrift und Eintrag im Inhaltsverzeichnis, § 18 sowie die Absatzbezeichnung „(3)“ des bisherigen § 19 Abs. 2 in der Fassung des Wahlrechtsänderungsgesetzes 2022, BGBl. I Nr. 101/2022, treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40188297","since":"2018-01-01"} -->
