@@ -1767,7 +1767,7 @@ Um die Verhältnismäßigkeit der Inanspruchnahme dieser Kammermitglieder im Ver
 (3) Im Zeitpunkt des In-Kraft-Tretens dieses Bundesgesetzes bestehende Verordnungen (Satzungen), die auf Grund des Handelskammergesetzes, BGBl. Nr. 182/1946, in der Fassung BGBl. Nr. 661/1994 erlassen wurden, bleiben aufrecht, soweit sie nicht im Widerspruch zu den Bestimmungen dieses Bundesgesetzes stehen.
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR40240984","since":"2022-01-01","amended_by":"BGBl. I Nr. 240/2021"} -->
+<!-- {"label":"§ 150","id":"NOR40245382","since":"2022-07-20","amended_by":"BGBl. I Nr. 113/2022"} -->
 
 **Inkrafttreten**
 § 150. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1999 in Kraft.
@@ -1781,6 +1781,7 @@ Um die Verhältnismäßigkeit der Inanspruchnahme dieser Kammermitglieder im Ver
 (8) § 20 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2018, tritt mit 1. Juli 2019 in Kraft.
 (9) Der Eintrag ‚§ 61a Durchführung von Organsitzungen im Falle außergewöhnlicher Verhältnisse‘ im Inhaltsverzeichnis und § 61a in der Fassung des Bundesgesetzes BGBl. I Nr. 27/2021, treten mit 31. Dezember 2021 außer Kraft.
 (10) Der Eintrag ‚§ 61a Durchführung von Organsitzungen im Falle außergewöhnlicher Verhältnisse‘ im Inhaltsverzeichnis und § 61a (Anm.: gemeint ist wohl samt Überschrift) in der Fassung des Bundesgesetzes BGBl. I Nr. 240/2021, treten mit 1. Jänner 2022 in Kraft und mit 30. Juni 2022 außer Kraft.
+(11) Der Eintrag ‚§ 61a Durchführung von Organsitzungen im Falle außergewöhnlicher Verhältnisse‘ im Inhaltsverzeichnis und § 61a in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2022, treten mit 1. Juli 2022 in Kraft und mit 31. Dezember 2022 außer Kraft.
 
 ## § 151
 <!-- {"label":"§ 151","id":"NOR40078119","since":"2006-06-22","amended_by":"BGBl. I Nr. 78/2006"} -->
