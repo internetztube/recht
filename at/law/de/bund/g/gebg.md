@@ -101,7 +101,7 @@ language_status: "official"
 (2) Werden in einer amtlichen Ausfertigung mehrere Bewilligungen (Berechtigungen, Bescheinigungen) erteilt, so ist für jede die Stempelgebühr zu entrichten.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40030640","since":"2002-05-25","amended_by":"BGBl. I Nr. 84/2002"} -->
+<!-- {"label":"§ 13","id":"NOR40246225","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 § 13. (1) Zur Entrichtung der Stempelgebühren sind verpflichtet:
 - 1. Bei Eingaben, deren Beilagen und den die Eingaben vertretenden Protokollen sowie sonstigen gebührenpflichtigen Protokollen derjenige, in dessen Interesse die Eingabe eingebracht oder das Protokoll verfaßt wird;
@@ -111,10 +111,10 @@ language_status: "official"
 (Anm.: Z 5 aufgehoben durch § 58 Z 2 BG, BGBl. Nr. 306/1968).
 (2) Trifft die Verpflichtung zur Entrichtung der Stempelgebühr zwei oder mehrere Personen, so sind sie zur ungeteilten Hand verpflichtet.
 (3) Mit den im Abs. 1 genannten Personen ist zur Entrichtung der Stempelgebühren zur ungeteilten Hand verpflichtet, wer im Namen eines anderen eine Eingabe oder Beilage überreicht oder eine gebührenpflichtige amtliche Ausfertigung oder ein Protokoll oder eine Amtshandlung veranlaßt.
-(4) Der Gebührenschuldner hat die Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 an die Urkundsperson (§ 3 Abs. 5), bei den übrigen Schriften und Amtshandlungen an die Behörde, bei der die gebührenpflichtige Schrift anfällt oder von der die gebührenpflichtige Amtshandlung vorgenommen wird, zu entrichten. Die Urkundsperson oder die Behörde haben auf der gebührenpflichtigen Schrift einen Vermerk über die Höhe der entrichteten oder zu entrichtenden Gebühr anzubringen. Verbleibt die gebührenpflichtige Schrift nicht im Verwaltungsakt, hat der Vermerk außerdem die Bezeichnung der Behörde oder der Urkundsperson sowie das Datum, an dem diese den Vermerk angebracht hat, zu enthalten. Für die Urkundsperson sind hinsichtlich der Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 die Vorschriften des § 34 Abs. 1 sinngemäß anzuwenden.
+(4) Der Gebührenschuldner hat die Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 an die Urkundsperson (§ 3 Abs. 5), bei den übrigen Schriften und Amtshandlungen an die Behörde, bei der die gebührenpflichtige Schrift anfällt oder von der die gebührenpflichtige Amtshandlung vorgenommen wird, zu entrichten. Die Urkundsperson oder die Behörde haben auf der gebührenpflichtigen Schrift einen Vermerk über die Höhe der entrichteten oder zu entrichtenden Gebühr anzubringen. Ist die Anbringung des Vermerkes auf der Schrift selbst nicht möglich, muss die Gebührenentrichtung aus dem Verwaltungsakt nachvollziehbar sein. Verbleibt die gebührenpflichtige Schrift nicht im Verwaltungsakt, hat der Vermerk außerdem die Bezeichnung der Behörde oder der Urkundsperson sowie das Datum, an dem diese den Vermerk angebracht hat, zu enthalten. Für die Urkundsperson sind hinsichtlich der Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 die Vorschriften des § 34 Abs. 1 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40246235","since":"2021-07-15","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 14","id":"NOR40246239","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -562,7 +562,7 @@ Ist hingegen keine dieser Bedingungen (lit. a und b) gegeben, so ist der Geschä
 § 32. Sind die Gebühren bescheidmäßig festzusetzen, so kann das Finanzamt Österreich nach der bei ihm erfolgten Gebührenanzeige auf Grund eines Antrages und nach Rechtsmittelverzicht des Gebührenschuldners den Bescheid mündlich erlassen; die Gebühr wird mit der Bekanntgabe des Bescheides fällig.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40218853","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 33","id":"NOR40246226","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 § 33. Tarif der Gebühren für Rechtsgeschäfte.
 Tarifpost
@@ -595,6 +595,7 @@ Tarifpost 5
 - 3. Der Bestandgeber hat dem Finanzamt Österreich über die in einem Kalendermonat abgeschlossenen Bestandverträge eine Anmeldung unter Verwendung eines amtlichen Vordruckes bis zum Fälligkeitstag zu übermitteln, welche die für die Gebührenberechnung erforderlichen Angaben zu enthalten hat; dies gilt als Gebührenanzeige gemäß § 31. Auf den Urkunden ist ein Vermerk über die erfolgte Selbstberechnung anzubringen, der den berechneten Gebührenbetrag, das Datum des Tages der Selbstberechnung und die Unterschrift des Bestandgebers enthält. Eine Anmeldung kann unterbleiben, wenn die Gebührenschuld mit Verrechnungsweisung (§ 214 Abs. 4 BAO) im Wege von FinanzOnline bis zum Fälligkeitstag entrichtet wird.
 - 4. Rechtsanwälte, Notare, Wirtschaftstreuhänder sowie Immobilienmakler und Immobilienverwalter im Sinne der Bestimmungen der Gewerbeordnung 1994, BGBl. Nr. 194, in der jeweils geltenden Fassung, (Parteienvertreter) und gemeinnützige Bauvereinigungen im Sinne der Bestimmungen des Wohnungsgemeinnützigkeitsgesetzes 1979, BGBl. Nr. 139, in der jeweils geltenden Fassung, sind befugt, innerhalb der in der Z 1 angeführten Frist die Gebühr für Rechtsgeschäfte gemäß § 33 Tarifpost 5 als Bevollmächtigte des Bestandgebers selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des auf den Kalendermonat, in dem die Selbstberechnung erfolgt, zweitfolgenden Monats an das Finanzamt Österreich zu entrichten. Im Übrigen ist § 3 Abs. 4a, 4b und 4c sinngemäß anzuwenden.
 - 5. Für Bestandgeber, zu deren Geschäftstätigkeit laufend der Abschluss von Rechtsgeschäften im Sinne dieser Tarifpost gehört, sind die Bestimmungen des § 3 Abs. 4a über die Führung von Aufschreibungen und die Entrichtung der Hundertsatzgebühr sowie die Bestimmungen des Abs. 4b sinngemäß anzuwenden.
+- 6. Das Finanzamt Österreich hat Bestandnehmern, zu deren Geschäftstätigkeit laufend der Abschluss von Rechtsgeschäften im Sinne dieser Tarifpost gehört und die Gewähr für die ordnungsgemäße Einhaltung der Gebührenvorschriften bieten, auf Antrag zu bewilligen, dass die auf die Bestandverträge entfallenden Hundertsatzgebühren selbst berechnet und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der Gebührenschuld zweitfolgenden Monats an das Finanzamt Österreich entrichtet werden. Bestandnehmer, die von der Befugnis zur Selbstberechnung Gebrauch machen wollen, haben beim Finanzamt Österreich die Zuteilung einer Steuernummer zu beantragen. Es sind die Bestimmungen des § 3 Abs. 4a über die Führung von Aufschreibungen sowie die Bestimmungen des § 3 Abs. 4b und 4c sinngemäß anzuwenden. Macht der Bestandnehmer von seiner Befugnis zur Selbstberechnung Gebrauch, erlischt die Verpflichtung zur Selbstberechnung des Bestandgebers gemäß Z 1.
 (Anm.: Tarifpost 6 aufgehoben durch BGBl. Nr. 48/1981)
 Tarifpost 7
 **Bürgschaftserklärungen**
@@ -701,7 +702,7 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
 (9) Bestandverträge im Zusammenhang mit Veranstaltungen, deren Bestandzeitraum zur Gänze zwischen 1. März 2020 und 30. Juni 2022 liegt und deren Ausführung wegen der COVID19 Krisensituation gänzlich unterbleibt, sind von den Hundertsatzgebühren befreit. Wurde die Hundertsatzgebühr bereits festgesetzt, so ist auf Antrag der Abgabenbescheid vom Finanzamt Österreich mit Bescheid aufzuheben. Wurde die Hundertsatzgebühr bereits selbstberechnet, ist auf Antrag vom Finanzamt Österreich ein Bescheid zu erlassen, wonach die Hundertsatzgebühr nicht festgesetzt wird.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40240459","since":"2021-12-31","amended_by":"BGBl. I Nr. 227/2021"} -->
+<!-- {"label":"§ 37","id":"NOR40246228","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 § 37. (1) § 14 TP 6 Abs. 5 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1997 tritt am 1. September 1997 in Kraft.
 (2) Die festen Gebührensätze, § 2 Z 3, § 4, § 5 Abs. 2, § 14 Tarifpost 1 Abs. 1 Z 1 und Abs. 3, Tarifpost 6 Abs. 3, Tarifpost 6 Abs. 5 Z 3, Z 4, Z 4a, Z 8, Z 14, Z 17, Z 19, Tarifpost 11 und Tarifpost 14 Abs. 2 Z 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 130/1997, treten mit 1. Dezember 1997 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 30. November 1997 verwirklicht werden. § 14 Tarifpost 1 Abs. 4 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 130/1997 ist auf Sachverhalte anzuwenden, die vor dem 1. Dezember 1997 verwirklicht wurden. Abweichend vom ersten Satz treten die Gebührensätze des § 14 Tarifpost 15 (Anm.: idF BGBl. I Nr. 103/1997) mit 1. März 1998 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 28. Februar 1998 verwirklicht werden. § 14 Tarifpost 6 Abs. 5 Z 22 tritt mit 1. März 1998 in Kraft und ersetzt Art. IV Z 1 des Bundesgesetzes, mit dem das Kraftfahrgesetz 1967 (19. KFG-Novelle), die 4. Kraftfahrgesetz-Novelle und das Gebührengesetz 1957 geändert werden, BGBl. I Nr. 103/1997.
@@ -759,12 +760,19 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
 (42) § 14 Tarifpost 6 Abs. 5 Z 4 und Z 4a, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020, treten mit 1. Jänner 2021 in Kraft.
 (43) § 3 Abs. 2 Z 2, § 11 Abs. 1 Z 1, § 14 Tarifpost 6 Abs. 3 lit. b und lit. c, § 14 Tarifpost 6 Abs. 5 Z 7, Z 28, Z 29 und Z 30, § 14 Tarifpost 8 Abs. 4b, § 14 Tarifpost 14 Abs. 2 Z 29 und Z 30, § 14 Tarifpost 14 Abs. 3 sowie § 35 Abs. 9, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2021, treten mit 1. Jänner 2021 in Kraft.
 (44) § 14 Tarifpost 9 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 123/2021 tritt mit 15. Juli 2021 in Kraft.
-(45) § 35 Abs. 8 und 9, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 227/2021, treten mit 1. Juli 2021 in Kraft und mit 30. Juni 2022 außer Kraft. § 35 Abs. 8 ist letztmalig auf Eingaben anzuwenden, die vor dem 1. Juli 2022 eingebracht werden sowie auf Erledigungen anzuwenden, deren Ansuchen vor dem 1. Juli 2022 gestellt wurden.
+(45) § 35 Abs. 8 und 9, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 227/2021, treten mit 1. Juli 2021 in Kraft und mit 31. Dezember 2022 außer Kraft. § 35 Abs. 8 ist letztmalig auf Eingaben anzuwenden, die vor dem 1. Jänner 2023 eingebracht werden sowie auf Erledigungen anzuwenden, deren Ansuchen vor dem 1. Jänner 2023 gestellt wurden.
+(46)
+- 1. § 14 Tarifpost 6 Abs. 3 lit. c, in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022, tritt mit 1. Jänner 2021 in Kraft.
+- 2. § 14 Tarifpost 19, in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022, tritt mit 1. August 2022 in Kraft und ist auf Ansuchen anzuwenden, die nach dem 31. Juli 2022 gestellt werden sowie auf Erledigungen anzuwenden, deren Ansuchen nach dem 31. Juli 2022 gestellt werden.
+- 3. § 3 Abs. 2 Z 2 und § 34 Abs. 1, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022, treten mit 1. Oktober 2022 in Kraft.
+- 4. § 14 Tarifpost 5 Abs. 1, in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022, tritt mit 1. Oktober 2022 in Kraft und ist auf Beilagen anzuwenden, die nach dem 30. September 2022 eingebracht werden.
+- 5. § 14 Tarifpost 12, Tarifpost 20, Tarifpost 21 und Tarifpost 22, in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022, tritt mit 1. Oktober 2022 in Kraft und ist auf Ansuchen anzuwenden, die nach dem 30. September 2022 gestellt werden sowie auf Erledigungen anzuwenden, deren Ansuchen nach dem 30. September 2022 gestellt werden.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12042983","since":"1957-12-20"} -->
+<!-- {"label":"§ 38","id":"NOR40246229","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
-§ 38. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Finanzen betraut.
+§ 38. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
+(2) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12160608","since":"1990-12-30"} -->
