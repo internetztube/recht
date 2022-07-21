@@ -140,7 +140,7 @@ gemäß § 14 Abs. 2 des Schulunterrichtsgesetzes zu enthalten, insbesondere hin
 § 10a. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40223884","since":"2020-06-13","amended_by":"BGBl. II Nr. 264/2020"} -->
+<!-- {"label":"§ 11","id":"NOR40246073","since":"2022-07-21","amended_by":"BGBl. II Nr. 286/2022"} -->
 
 **Inkrafttreten**
 § 11. (1) Diese Verordnung tritt mit 1. September 1994 in Kraft.
@@ -149,6 +149,7 @@ gemäß § 14 Abs. 2 des Schulunterrichtsgesetzes zu enthalten, insbesondere hin
 (4) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 264/2020 treten wie folgt in Kraft:
 - 1. § 2 Abs. 4, 5, 6, 7, 8, 10, 12, 14, 16, 22, 27, 28 und 29 (in der Fassung der Z 1), § 2 Abs. 27 (in der Fassung der Z 3), § 4 Abs. 1, 3 und 4, § 5 Abs. 7 Z 2 und § 10 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
 - 2. § 2 Abs. 4, 5, 6, 7, 8, 10, 12, 14, 16, 22, 27, 28 und 29 (in der Fassung der Z 2) tritt mit 1. September 2020 in Kraft.
+(5) § 1, § 2 samt Überschrift, § 3 samt Überschrift, § 4 samt Überschrift, § 5 Abs. 4, 5 und 7, § 7 Abs. 2 und § 9 in der Fassung der Verordnung BGBl. II Nr. 286/2022 treten mit 1. September 2022 in Kraft; gleichzeitig tritt § 10a samt Überschrift außer Kraft.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR12125217","since":"1994-09-01"} -->
