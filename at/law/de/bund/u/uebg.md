@@ -572,7 +572,7 @@ Für diese Verfahren gelten die Bestimmungen der Abs. 2 bis 7.
 § 36. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40243231","since":"2022-04-15","amended_by":"BGBl. I Nr. 57/2022"} -->
+<!-- {"label":"§ 37","id":"NOR40245651","since":"2022-07-28","amended_by":"BGBl. I Nr. 124/2022"} -->
 
 **7. Teil**
 **In-Kraft-Treten, Schluss- und Übergangsbestimmungen**
@@ -585,6 +585,7 @@ Für diese Verfahren gelten die Bestimmungen der Abs. 2 bis 7.
 (6) § 1 Z 8, § 7 Z 2 und 10, § 16 Abs. 4 Z 1 lit. b, § 19 Abs. 1, § 27b Abs. 2, § 27c Abs. 1 Z 3 und Abs. 2, §§ 27e bis 27g, die Umnummerierung des 5. zum 6. Teil und des 6. zum 7. Teil sowie § 33 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft.
 (7) § 33 Abs. 6 tritt mit Ablauf des 31. Juli 2019 außer Kraft.
 (8) § 25 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2022 tritt mit 12. August 2022 in Kraft.
+(9) § 22 Abs. 4, § 23 Abs. 3, § 25 Abs. 1 und 3, § 30a Abs. 1 bis 4 und § 33 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2022 treten mit 1. Juli 2022 in Kraft. § 22 Abs. 4, § 23 Abs. 3 sowie § 25 Abs. 1 und 3 sind auf Sachverhalte anzuwenden, die sich nach dem 30. Juni 2022 ereignen. § 30a Abs. 1 bis 4 sind in Rechtsmittelverfahren betreffend Entscheidungen der Übernahmekommission anzuwenden, die nach dem 30. Juni 2022 erlassen werden. § 33 Abs. 2 ist auch in Verfahren der Übernahmekommission anzuwenden, die vor dem 1. Juli 2022 eingeleitet wurden.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40078296","since":"2006-05-20","amended_by":"BGBl. I Nr. 75/2006"} -->
