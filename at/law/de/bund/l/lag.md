@@ -5024,7 +5024,7 @@ binnen sechs Wochen ab Kenntnis von der Übertretung und der Person der Täterin
 - 2. soweit sie dem Land zukommt, die Landesregierung.
 
 ## § 430
-<!-- {"label":"§ 430","id":"NOR40235360","since":"2021-07-01","amended_by":"BGBl. I Nr. 121/2021"} -->
+<!-- {"label":"§ 430","id":"NOR40245769","since":"2022-07-28","amended_by":"BGBl. I Nr. 115/2022"} -->
 
 **Inkrafttreten**
 § 430. (1) Dieses Bundesgesetz tritt mit 1. Juli 2021 in Kraft. Abweichend davon tritt § 107 mit 1. Oktober 2021 in Kraft und ist nur auf Kündigungen anzuwenden, die nach dem 30. September 2021 ausgesprochen werden.
@@ -5042,6 +5042,7 @@ binnen sechs Wochen ab Kenntnis von der Übertretung und der Person der Täterin
 - 10. Wiener land- und forstwirtschaftliches Gleichbehandlungsgesetz, LGBl. Nr. 25/1980.
 (3a) Abweichend von Abs. 3 sind auf Kündigungen des Arbeitsverhältnisses, die vor dem 1. Oktober 2021 ausgesprochen werden, weiterhin die in Ausführung des § 28 des Landarbeitsgesetzes 1984 in der Fassung vor der Novelle BGBl. I Nr. 153/2017 ergangenen Bestimmungen anzuwenden.
 (4) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung können von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt. Sie treten aber frühestens mit dem in Abs. 1 genannten Zeitpunkt in Kraft. Bis zur Erlassung neuer Verordnungen gelten die bisherigen, in Ausführung der in Abs. 3 genannten Rechtsvorschriften erlassenen Verordnungen.
+(5) Das Inhaltsverzeichnis zu § 250a, § 115 Abs. 1, § 194 Abs. 5, § 245 Abs. 2a, § 246 Abs. 5a, § 250a samt Überschrift, § 338 Abs. 3 und § 354 Abs. 3 Z 1 lit. i in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2022 treten mit 1. Juli 2022 in Kraft.
 
 ## § 431
 <!-- {"label":"§ 431","id":"NOR40233050","since":"2021-07-01"} -->
