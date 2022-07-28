@@ -700,7 +700,7 @@ Anm. 1: Art. 9 Z 39 der Novelle BGBl. I Nr. 148/2020 lautet: „In § 50 Z 1 wir
 (8) Mit Inkrafttreten dieses Bundesgesetzes sind Strafverfahren, die nach dem § 19 Abs. 2 oder § 22 (im Hinblick auf eine Verletzung des § 20) des Bundesgesetzes vom 7. April 1922, BGBl. Nr. 218, über die Presse geführt werden, ohne Rücksicht auf den Stand des Verfahrens einzustellen.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40229364","since":"2020-12-24","amended_by":"BGBl. I Nr. 148/2020"} -->
+<!-- {"label":"§ 55","id":"NOR40245701","since":"2022-07-28","amended_by":"BGBl. I Nr. 125/2022"} -->
 
 **Inkrafttretensbestimmungen zu Novellen ab der Novelle BGBl. I Nr. 75/2000**
 § 55. (1) Art. I §§ 43a, 44 und 45 sowie Art. VII in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2000 treten mit 1. September 2000 in Kraft.
@@ -716,6 +716,7 @@ Anm. 1: Art. 9 Z 39 der Novelle BGBl. I Nr. 148/2020 lautet: „In § 50 Z 1 wir
 - 2. § 7a Abs. 1 mit 1. Jänner 2015.
 (10) § 43b Abs. 9 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.
 (11) Die Bezeichnungen und Überschriften des Ersten, Zweiten, Dritten und Vierten Unterabschnitts des Dritten Abschnitts, § 6 Abs. 1, § 7 Abs. 1, § 7a Abs. 1, 1a und 2, § 7b Abs. 1, § 7c Abs. 1, § 8 Abs. 1, 2 und 4, § 8a Abs. 2 und 4, § 10 Abs. 1 Z 3, § 11 Abs. 1 Z 10, § 13 Abs. 7, § 14 Abs. 2 und 3, § 15 Abs. 1 und 3, § 16 Abs. 1, § 20 Abs. 2, § 30, § 32, § 33 Abs. 2, § 33a, § 34 Abs. 3, § 36 Abs. 1 und 2, § 36b, § 41 Abs. 1, 5, 7, 8 und 9, § 42 und § 50 Z 1 in der Fassung der Novelle BGBl. I Nr. 148/2020 treten mit 1. Jänner 2021 in Kraft; zum selben Zeitpunkt tritt § 33 Abs. 3 außer Kraft.
+(2) Die §§ 26 und 27 samt Überschriften in der Fassung der Novelle BGBl. I Nr. 125/2022 treten mit 1. Jänner 2023 in Kraft.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR40229365","since":"2020-12-24","amended_by":"BGBl. I Nr. 148/2020"} -->
