@@ -74,7 +74,7 @@ und entsprechende Ausgleichsmaßnahmen getroffen werden. Das Ansuchen für die E
 § 5. Alle in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40193740","since":"2017-06-07","amended_by":"BGBl. II Nr. 151/2017"} -->
+<!-- {"label":"§ 6","id":"NOR40246545","since":"2022-07-28","amended_by":"BGBl. II Nr. 296/2022"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 6. (1) Diese Verordnung tritt zugleich mit 1. Jänner 2005, jedoch nicht vor dem Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt, in Kraft.
@@ -82,6 +82,7 @@ und entsprechende Ausgleichsmaßnahmen getroffen werden. Das Ansuchen für die E
 (3) Für die bauliche Ausstattung und Haltungsvorrichtungen gelten nach Maßgabe des § 44 Abs. 4 und 5 TSchG die in den Anlagen 1 bis 11 jeweils angeführten Übergangsbestimmungen.
 (4) § 2, Anlage 1 Punkt 2.10. sowie Anlage 9 in der Fassung BGBl. II Nr. 219/2010 treten mit 1. August 2010 in Kraft.
 (5) § 2 Abs. 2a und 3a, § 2a sowie die Anlagen 1, 2, 3, 6 und 8, Punkt 2.11. der Anlage 4 und die Punkte 2.1., 2.2.2., 2.10. sowie Punkt 5.4. der Anlage 5 in der Fassung BGBl. II Nr. 151/2017 treten mit 1. Oktober 2017 in Kraft. Die Punkte 2.2. und 2.6. der Anlage 4 sowie der Punkt 2.7. der Anlage 5 in der Fassung BGBl. II Nr. 151/2017 treten mit 1. Jänner 2018 in Kraft.
+(6) § 1, § 2, § 3, Punkt 2.11.2. der Anlage 1, Punkt 2.2., Punkt 2.7. und Punkt 2.8.2. der Anlage 2, Punkt 2.1., Punkt 2.7, Punkt 2.10.1., Punkt 3.3.2., Punkt 8. Punkt 9. und Punkt 2.10. Z 4 und 5 der Anlage 5, Punkt 3.1., Punkt 4.1., Punkt 4.6.1., Punkt 4.6.2., Punkt 6.2., Punkt 7. und Punkt 8. der Anlage 6 sowie die Anlage 11 in der Fassung BGBl. II Nr. 296/2022 treten mit 1. September 2022 in Kraft. Punkt 2.9., 2.10.3., Punkt 2.11., Punkt 2.12., Punkt 5.2a., Punkt 5.4. sowie der Anhang A und Anhang B der Anlage 5 in der Fassung BGBl. II Nr. 296/2022 treten mit 1. Jänner 2023 in Kraft. Die Fußnote 2 des Punktes 4.1. der Anlage 6 in der Fassung BGBl. II Nr. 296/2022 tritt mit 1. Jänner 2024 in Kraft. Punkt 1. und Punkt 4.5.2. der Anlage 6 treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40193741","since":"2017-10-01","amended_by":"BGBl. II Nr. 151/2017"} -->
@@ -549,7 +550,7 @@ und entsprechende Ausgleichsmaßnahmen getroffen werden. Das Ansuchen für die E
 | Bei In-Kraft-Treten des Tierschutzgesetzes bestehende Anlagen und Haltungseinrichtungen zur Anbindehaltung von Jungsauen und Sauen dürfen bis zum Ablauf des 31. Dezember 2005 weiter betrieben werden. Die Halsanbindung ist verboten. Die Bestimmungen der Punkte 2.7. (für Anlagen zur Haltung von Jungsauen und Sauen), 2.9. (letzter Satz), und 3.1.1, 3.1.2. (letzter Satz) und 3.1.3 gelten für alle ab dem 01. Jänner 2003 neugebauten, umgebauten oder erstmals in Betrieb genommenen Anlagen und Haltungseinrichtungen, sowie ab dem 01. Jänner 2013 auch im Falle der Notwendigkeit baulicher Maßnahmen für alle Anlagen und Haltungseinrichtungen. Die Bestimmungen des Punktes 2.2.2. hinsichtlich der Spaltenbreiten und Auftrittsbreiten für Betonspaltenböden gelten für alle ab dem 01. Jänner 2003 neugebauten, umgebauten oder erstmals in Betrieb genommenen Anlagen und Haltungseinrichtungen, sowie ab dem 01. Jänner 2013 auch im Falle der Notwendigkeit baulicher Maßnahmen für alle Anlagen und Haltungseinrichtungen. Weisen jedoch in Anlagen und Haltungseinrichtungen, die zum Zeitpunkt des In-Kraft-Tretens des Tierschutzgesetzes den landesrechtlichen Vorschriften oder den Vorschriften der Vereinbarung gemäß Art. 15a B-VG über den Schutz von Nutztieren in der Landwirtschaft entsprochen haben, bestehende Betonspaltenböden Spaltenbreiten von maximal 11 mm für Saugferkel oder maximal 14 mm für Absetzferkel auf, so müssen diese Böden erst am 01. Jänner 2020 den diesbezüglichen Bestimmungen des Punktes 2.2.2. entsprechen. Die Bestimmungen des Punkt 6 gelten auch im Falle der Notwendigkeit baulicher Maßnahmen für alle Betriebe ab In-Kraft-Treten dieser Verordnung. Die Bestimmungen der Punkte 3.1.1., 3.2 und 3.3.1. in der Fassung BGBl. II Nr. 61/2012 gelten ab 1.1.2013 für alle neugebauten, umgebauten oder erstmals in Betrieb genommenen Anlagen und Haltungseinrichtungen, sowie für solche bestehenden Anlagen und Haltungseinrichtungen, bei denen die Anforderungen ohne bauliche Maßnahmen erfüllt werden können. Ab 1.1.2033 gelten die Bestimmungen der Punkte 3.1.1.und 3.2 in der Fassung BGBl. II Nr. 61/2012 für alle Betriebe. Mit Ablauf des 31.12.2032 treten die Bestimmungen des Punktes 3.3.1. in der Fassung BGBl. II Nr. 61/2012 außer Kraft. Ab 1.1.2033 gelten die Bestimmungen des Punktes 3.3.2. in der Fassung BGBl. II Nr. 61/2012. Neue Mindestbestimmungen für Abferkelsysteme, die aufgrund § 2 Abs. 6 in dieser Verordnung festgelegt werden, gelten für alle ab einem Jahr ab Veröffentlichung neugebauten, umgebauten oder erstmals in Betrieb genommenen Anlagen und Haltungseinrichtungen. |
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40193746","since":"2017-10-01","amended_by":"BGBl. II Nr. 151/2017"} -->
+<!-- {"label":"Anl. 6","id":"NOR40246549","since":"2022-07-28","amended_by":"BGBl. II Nr. 296/2022"} -->
 
 **Anlage 6**
 | MINDESTANFORDERUNGEN FÜR DIE HALTUNG VON HAUSGEFLÜGEL |
@@ -569,7 +570,8 @@ und entsprechende Ausgleichsmaßnahmen getroffen werden. Das Ansuchen für die E
 | Bestand (sonstiges Hausgeflügel) | Gruppe von Tieren, die gleichzeitig in derselben Stalleinheit gehalten werden. |
 | Stalleinheit (sonstiges Hausgeflügel) | Abgegrenzter Bereich eines Stallgebäudes einschließlich eines ständig zugänglichen Außenklimabereiches, in dem sich die Tiere uneingeschränkt bewegen können. |
 | Ausgestalteter Käfig | Käfig, der mit einem Nest, Sitzstangen und geeignetem Material zum Scharren und Picken ausgestattet ist. |
-| Alternativsysteme | Jedes Haltungssystem, das keine Käfighaltung ist.“ |
+| Alternativsysteme | Jedes Haltungssystem, das keine Käfighaltung ist. |
+| Biodiversitäts-Weide | Eine Auslauffläche mit einer aus mindestens vier verschiedenen Pflanzenarten bestehenden Hecke oder einer Mischform aus Hecke und Bäumen, wobei auf der Gesamtfläche der Weide große Abstände bzw. Freiflächen zu vermeiden sind. |
 | 2. | ALLGEMEINE HALTUNGSVORSCHRIFTEN FÜR HAUSGEFLÜGEL |
 | 2.1. | GEBÄUDE, STALLEINRICHTUNGEN |
 | Die Haltungssysteme müssen so gestaltet sein, dass die Tiere nicht entweichen können. Stallungen mit mehreren Etagen müssen mit geeigneten Vorrichtungen oder Vorkehrungen versehen sein, die eine direkte und ungehinderte Kontrolle aller Etagen ermöglichen und das Entnehmen der Tiere erleichtern. Böden, Roste oder Gitter müssen so beschaffen sein, dass die Tiere mit beiden Beinen sicher fußen können. Sitzstangen dürfen keine scharfen Kanten aufweisen und müssen es den Tieren ermöglichen, sich ungehindert darauf fortzubewegen und zu ruhen. |
@@ -643,7 +645,7 @@ und entsprechende Ausgleichsmaßnahmen getroffen werden. Das Ansuchen für die E
 | 4.5.1. | Im Falle der Auslaufgewährung gelten folgende Anforderungen an Auslauföffnungen: |
 | – Bei einer Auslaufmöglichkeit ins Freie müssen mehrere Auslauföffnungen unmittelbar Zugang nach außen gewähren. – Die Auslauföffnungen müssen über die gesamte Länge des Gebäudes verteilt sein. – Die Auslauföffnungen müssen mindestens 35,00 cm hoch und mindestens 40,00 cm breit sein. – Für je 1000 Tiere müssen Auslauföffnungen von insgesamt mindestens 200,00 cm Breite zur Verfügung stehen. – Öffnungen vom Stall in einen Außenscharrraum müssen den Anforderungen an Auslauföffnungen genügen. |
 | 4.5.2. | Im Falle der Auslaufgewährung gelten folgende Anforderungen an Auslaufflächen: |
-| – Die Auslauffläche beträgt mindestens 8,00 m²/Tier. – Eine gleichmäßige Koppelung (Aufteilung) der Auslauffläche zur Schonung des Bewuchses und zur Verminderung von Kontaminationen ist zulässig. – Die Auslauffläche muss über Unterschlupfmöglichkeiten zum Schutz vor widrigen Witterungsbedingungen und vor Raubtieren sowie bei Bedarf über geeignete Tränken verfügen. |
+| – Die Auslauffläche hat mindestens 8,00 m2/Tier zu betragen. In Biodiversitäts-Weiden hat die Auslauffläche mindestens 4,00 m2/Tiere zu betragen mit mindestens 0,3 lfm Hecke/Tier oder eine Mischform aus Hecke und Bäumen im gleichen Ausmaß. – Eine gleichmäßige Koppelung (Aufteilung) der Auslauffläche zur Schonung des Bewuchses und zur Verminderung von Kontaminationen ist zulässig. – Die Auslauffläche muss über Unterschlupfmöglichkeiten zum Schutz vor widrigen Witterungsbedingungen und vor Raubtieren sowie bei Bedarf über geeignete Tränken verfügen. |
 | 4.6. | AUFZUCHTSYSTEM |
 | Legehennen und Zuchttiere sollen in Alternativsystemen nur gehalten werden, wenn die Aufzucht dieser Tiere ab der 6. Lebenswoche in Alternativsystemen erfolgte. |
 | 5. | BESONDERE HALTUNGSVORSCHRIFTEN FÜR MASTHÜHNER UND TRUTHÜHNER |
