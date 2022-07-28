@@ -39,7 +39,7 @@ language_status: "official"
 (4) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40201771","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 2a","id":"NOR40245926","since":"2022-07-28","amended_by":"BGBl. I Nr. 116/2022"} -->
 
 **2. Abschnitt**
 **Durchführung der Datenschutz-Grundverordnung und ergänzende Regelungen**
@@ -65,7 +65,7 @@ language_status: "official"
 - 18. des Hochschul-Qualitätssicherungsgesetzes, BGBl. I Nr. 74/2011,
 - 19. des Hochschülerinnen- und Hochschülerschaftsgesetzes 2014, BGBl. I Nr. 45/2014,
 - 20. des Hochschulgesetzes 2005, BGBl. I Nr. 30/2006,
-- 21. des Informationsweiterverwendungsgesetzes, BGBl. I Nr. 135/2005,
+- 21. des Informationsweiterverwendungsgesetzes 2022, BGBl. I Nr. 116/2022,
 - 22. des Innovationsstiftung-Bildung-Gesetzes (ISBG), BGBl. I Nr. 28/2017,
 - 23. des IST-Austria-Gesetzes (ISTAG), BGBl. I Nr. 69/2006,
 - 24. des Klima- und Energiefondsgesetzes, BGBl. I Nr. 40/2007,
@@ -80,7 +80,7 @@ language_status: "official"
 unberührt.
 
 ## § 2b
-<!-- {"label":"§ 2b","id":"NOR40201772","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 2b","id":"NOR40245927","since":"2022-07-28","amended_by":"BGBl. I Nr. 116/2022"} -->
 
 **Begriffsbestimmungen**
 § 2b. Im Sinne dieses Abschnitts bedeuten:
@@ -119,10 +119,10 @@ unberührt.
     - gg) einer Universität
 stehen oder
   - e) Bezieherinnen und Bezieher von Stipendien, die von öffentlichen Stellen (Z 8) ausbezahlt werden;
-- 8. „öffentliche Stelle“: eine öffentliche Stelle gemäß § 4 Z 1 des Informationsweiterverwendungsgesetzes (IWG), BGBl. I Nr. 135/2005, wobei
+- 8. „öffentliche Stelle“: eine öffentliche Stelle gemäß § 4 Z 1 des Informationsweiterverwendungsgesetzes 2022 (IWG 2022), BGBl. I Nr. 116/2022, wobei
   - a) ausländische und internationale öffentliche Stellen und
-  - b) internationale Organisationen gemäß Art. 4 Nr. 26 DSGVO, die die Kriterien des § 4 Z 1 lit. c dritter Spiegelstrich IWG erfüllen,
-jedenfalls als öffentliche Stellen im Sinne des § 4 Z 1 IWG anzusehen sind;
+  - b) internationale Organisationen gemäß Art. 4 Nr. 26 DSGVO, die die Kriterien des § 4 Z 1 lit. b sublit. cc IWG 2022 erfüllen,
+jedenfalls als öffentliche Stellen im Sinne des § 4 Z 1 IWG 2022 anzusehen sind;
 - 9. „Open Science“: Strategien und Verfahren, die darauf abzielen, die Chancen der Digitalisierung konsequent zu nutzen, um alle Bestandteile des wissenschaftlichen Prozesses über das Internet offen zugänglich, nachvollziehbar und nachnutzbar zu machen;
 - 10. „Tätigkeiten der Forschung und experimentellen Entwicklung“: Aktivitäten, die
   - a) neuartig,
@@ -835,7 +835,7 @@ Förderungsbeiträge gemäß Abs. 2 gewährt werden.
 (9) Zivilrechtliche Vertragsverhältnisse zwischen der Universität Wien und dem Institut für Österreichische Geschichtsforschung gemäß § 26 erlöschen mit Ablauf des 31. Dezember 2015. Dies gilt auch für die Vereinbarung zwischen der Universität Wien, dem Institut für Österreichische Geschichtsforschung und dem Bundesminister für Wissenschaft und Forschung vom 24. Februar 2011 über die Sicherung der bestehenden Zusammenarbeit zwischen der Universität Wien und dem Institut für Österreichische Geschichtsforschung.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40243543","since":"2022-04-15","amended_by":"BGBl. I Nr. 60/2022"} -->
+<!-- {"label":"§ 38","id":"NOR40245928","since":"2022-07-28","amended_by":"BGBl. I Nr. 116/2022"} -->
 
 **Inkraft- und Außerkrafttreten**
 § 38. (1) § 30a und § 37 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/1997 treten mit 1. Februar 1997 in Kraft.
@@ -856,6 +856,7 @@ außer Kraft.
 (8) Der 2. Abschnitt samt Überschrift, die §§ 38a und 38b sowie § 39 Z 5 in der Fassung des Datenschutz-Anpassungsgesetzes 2018 – Wissenschaft und Forschung, BGBl. I Nr. 31/2018, treten mit 25. Mai 2018 in Kraft.
 (9) § 2c Abs. 2, 4 und 7, § 2d Abs. 2 Z 2 lit. c, § 2f Abs. 7, § 2e Abs. 3 Z 2 und Abs. 4, die Überschrift zu § 2g, § 2g Abs. 1, 4, 6 und 7, § 2h Abs. 2, § 2k Abs. 4, § 8 Abs. 1, § 38 Abs. 8 und § 39 Z 1 und 2 in der Fassung der Forschungsfinanzierungsnovelle 2020, BGBl. I Nr. 75/2020, treten mit 1. Jänner 2021 in Kraft.
 (10) § 2c Abs. 1 Z 14 bis 18 § 2d Abs. 1 Z 1, Z 5 lit. b, k und l, Z 6 und 6a, Abs. 2 Z 1 lit. a und lit. c, Z 3 und § 38b in der Fassung des Bundesgesetzes BGBl. I Nr. 205/2021, treten mit 1. Jänner 2022 in Kraft.
+(10a) § 2a Z 21 und § 2b Z 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2022 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (11) Das Inhaltsverzeichnis, § 2a Z 14a, § 2b Z 2 lit. a, § 31a Abs. 1 Z 2, Abs. 1a, 1b und Abs. 8 bis 11 sowie die Absatzbezeichnung des § 38 Abs. 4a in der Fassung des GeoSphere Austria-Errichtungsgesetzes, BGBl. I Nr. 60/2022, treten mit 1. Jänner 2023 in Kraft. Gleichzeitig treten die Einträge zu den §§ 18 bis 23 im Inhaltsverzeichnis, § 2c Abs. 1 Z 15 sowie die §§ 18 bis 23 samt Überschriften mit Ablauf des 31. Dezember 2022 außer Kraft.
 
 ## § 38a
