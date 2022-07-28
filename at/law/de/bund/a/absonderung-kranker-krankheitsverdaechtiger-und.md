@@ -111,11 +111,13 @@ Die von der politischen Bezirksbehörde auf Grund des § 21 des Gesetzes verfüg
 Diese Tafeln sind an augenfälligen Stellen anzubringen und bei Nacht entsprechend zu beleuchten.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40244249","since":"2022-05-25","amended_by":"BGBl. II Nr. 197/2022"} -->
+<!-- {"label":"§ 12","id":"NOR40246476","since":"2022-07-28","amended_by":"BGBl. II Nr. 295/2022"} -->
 
 **§ 12.**
 (1) Diese Verordnung tritt am Tage der Kundmachung in Kraft.
 (2) § 4 in der Fassung der Verordnung BGBl. II Nr. 197/2022 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(3) § 4 und § 4a in der Fassung der Verordnung BGBl. II Nr. 295/2022 treten mit 1. August 2022 in Kraft.
+(4) Mit Inkrafttreten der Verordnung BGBl. II Nr. 295/2022 beenden Bescheide gemäß § 7 des Epidemiegesetzes 1950 (EpiG), BGBl. Nr. 186/1950, die auf Grund von SARS-CoV-2 ausgestellt wurden, ihre Rechtswirkungen.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12129147","since":"1989-02-11","amended_by":"BGBl. Nr. 75/1989"} -->
