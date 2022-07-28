@@ -527,18 +527,16 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 (5) Die besonderen Verwaltungsabgaben gemäß Abs. 2 und die Gerichtsgebühren für Abschriften aus dem Grundbuch gemäß Abs. 3 sind vom Bundesamt für Eich- und Vermessungswesen automationsunterstützt vorzuschreiben.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40181966","since":"2016-07-09","amended_by":"BGBl. I Nr. 51/2016"} -->
+<!-- {"label":"§ 48","id":"NOR40245934","since":"2022-07-28","amended_by":"BGBl. I Nr. 116/2022"} -->
 
-§ 48. (1) Neben den in § 47 angeführten Auszügen, Abschriften und Kopien werden die im Rahmen der Aufgabenerfüllung der Landesvermessung gemäß § 1 erstellten raum- und ortsbezogenen Daten (Geobasisdaten) als Standardprodukte und nach Maßgabe der vorhandenen technischen Möglichkeiten im Rahmen von Geobasisdiensten abgegeben.
-(2) Einschränkungen sind aus den in § 2 Abs. 3 und § 3 des Informationsweiterverwendungsgesetzes, BGBl. I Nr. 135/2005, in der jeweils geltenden Fassung angeführten Gründen zulässig.
-(3) Für die Abgabe von Geobasisdaten, die Geobasisdienste und die Verwertung der Geobasisdaten ist eine angemessene Vergütung zu entrichten. Die Vergütung in Standardentgelten und die Nutzungsbedingungen sind vom Bundesamt für Eich- und Vermessungswesen festzulegen. Vor der Festsetzung der Entgelte für Abfragen und Auszüge aus dem Adressregister sind der Gemeindebund und der Städtebund anzuhören. Die Standardentgelte haben grundsätzlich den zusätzlichen Aufwand für die Reproduktion und Verbreitung der Geobasisdaten abzudecken.
-(4) Das Bundesamt für Eich- und Vermessungswesen ist überdies berechtigt, Messungsaufnahmen aus Zivilluftfahrzeugen im Fluge gegen Kostenersatz durchzuführen.
-(5) Für Abfragen und Auszüge aus dem Adressregister (§ 9a), die nicht für kommerzielle Zwecke verwendet werden, ist keine Vergütung zu entrichten für
-- 1. Daten einer einzelnen Adresse,
-- 2. Gebietskörperschaften, soweit die Abfrage im Rahmen der Hoheitsverwaltung erforderlich ist,
-- 3. die Bundesanstalt Statistik Österreich für statistische Zwecke und
-- 4. Feuerwehren und Rettungsdienste für Aufgaben des Krisenmanagements und des Rettungseinsatzes.
-(6) Die für Abfragen und Auszüge aus dem Adressregister erzielten Einnahmen sind den Gemeinden anteilsmäßig nach Anzahl der im Adressregister zum 31. Dezember jeden Jahres enthaltenen Adressen als Abgeltung ihres Aufwandes jährlich im Nachhinein zu überweisen.
+§ 48. (1) Neben den in § 47 angeführten Auszügen, Abschriften und Kopien werden die im Rahmen der Aufgabenerfüllung der Landesvermessung gemäß § 1 erstellten raum- und ortsbezogenen Daten (Geobasisdaten) als Standardprodukte abgegeben sowie nach Maßgabe der vorhandenen technischen Möglichkeiten entsprechende Dienste angeboten.
+(2) Die Bereitstellung von Geobasisdaten inklusive der Daten des Adressregisters zur Weiterverwendung erfolgt gemäß den Bestimmungen des Informationsweiterverwendungsgesetzes 2022 (IWG 2022), BGBl. I Nr. 116/2022. Das Bundesamt für Eich- und Vermessungswesen ist ermächtigt, für die Bereitstellung von Geobasisdaten zur Weiterverwendung nach dem IWG 2022 Entgelte zur Erstattung der durch die Reproduktion, Bereitstellung und Verbreitung von Dokumenten sowie durch die Anonymisierung personenbezogener Daten verursachten Grenzkosten einzuheben.
+(3) Die Bereitstellung von Geobasisdaten inklusive der Daten des Adressregisters zur Weiterverwendung kann an Bedingungen geknüpft werden, die den Anforderungen des § 10 IWG 2022 entsprechen. Soweit möglich und sinnvoll sind Standardlizenzen zu verwenden. Sofern es zur Wahrung eines im Allgemeininteresse liegenden Ziels, insbesondere zur Gewährleistung der Authentizität und Integrität von rechtsrelevanten Daten und Informationen sowie von solchen aus öffentlichen Registern, erforderlich ist, kann die Bereitstellung zur Weiterverwendung an andere objektive, verhältnismäßige und nichtdiskriminierende Bedingungen geknüpft werden.
+(4) Die Bereitstellung von Geobasisdaten inklusive der Daten des Adressregisters aufgrund der Bestimmungen der von der Europäischen Kommission auf der Grundlage des Art. 14 Abs. 1 der Richtlinie (EU) 2019/1024 über offene Daten und die Weiterverwendung von Informationen des öffentlichen Sektors, ABl. Nr. L 172 vom 26.06.2019 S. 56, erlassenen Durchführungsrechtsakte erfolgt unentgeltlich.
+(5) Einschränkungen bei der Bereitstellung von Geobasisdaten inklusive der Daten des Adressregisters gemäß Abs. 2 bis 4 sind aus den in § 2 Abs. 3 IWG 2022 angeführten Gründen zulässig.
+(6) Nicht von den Regelungen der Abs. 2 bis 4 erfasste Daten sowie Dienste können vom Bundesamt für Eich- und Vermessungswesen zur Verfügung gestellt werden. Dafür können vom Bundesamt für Eich- und Vermessungswesen angemessene Entgelte, die zumindest die damit verbundenen Aufwendungen abdecken, eingehoben werden. Die Nutzung dieser Daten und Dienste kann an Bedingungen geknüpft werden.
+(7) Entgelte für die Weiterverwendung von Geobasisdaten inklusive der Daten des Adressregisters gemäß Abs. 2 sowie für Daten und Dienste gemäß Abs. 6 sind in Form von Standardentgelten vom Bundesamt für Eich- und Vermessungswesen festzulegen. Bei der Festsetzung der Entgelte und Nutzungsbedingungen für Daten und Dienste des Adressregisters sind der Österreichische Gemeindebund und der Österreichische Städtebund anzuhören. Die Standardentgelte sowie Nutzungsbedingungen gemäß den Abs. 2, 3 und 6 sind unter der Webadresse www.bev.gv.at zu veröffentlichen.
+(8) Werden aus der Abgabe der Daten des Adressregisters Einnahmen erzielt, so sind diese den Gemeinden, anteilsmäßig nach der Anzahl der im Adressregister zum 31. Dezember jeden Jahres enthaltenen Adressen, nach Abzug der im Interesse der Gemeinde liegenden Aufwendungen jährlich im Nachhinein zu überweisen. Als solche Aufwendungen werden insbesondere Kosten für Erweiterungen und Verbesserungen des Adressregisters sowie notwendige Schulungsmaßnahmen angesehen.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR12147479","since":"1969-01-01"} -->
@@ -599,7 +597,7 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 § 56. (Anm.: Änderung des Allgemeinen Grundbuchsanlegungsgesetzes, BGBl. Nr. 2/1930)
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40245576","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
+<!-- {"label":"§ 57","id":"NOR40246447","since":"2022-07-28","amended_by":"BGBl. I Nr. 116/2022"} -->
 
 **ABSCHNITT XIII**
 **Schlußbestimmungen**
@@ -639,6 +637,7 @@ Hiebei ist darauf Bedacht zu nehmen, daß dadurch die Erfüllung der übrigen ge
 (11) Die §§ 3 Abs. 4 und 51 Abs. 4 treten am 1. Jänner 2014 in Kraft.
 (12) § 2 Abs. 1, § 3, § 8 Z 2 lit. a, § 9 Abs. 2 Z 4, § 11 Abs. 1 Z 2 und 3, § 12 Abs. 4, § 14 Abs. 1, § 15 Abs. 1 Z 2, § 17 Z 5, § 18a, § 18b, § 20, § 22 Abs. 1, § 32b, § 36 Abs. 1, § 37 Abs. 1 Z 2, § 39 Abs. 3 Z 3, § 40 Abs. 1 und 3, § 43 Abs. 6 und 7, § 44 Abs. 1, § 52 Z 7 und § 60 in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2016 treten mit 1. November 2016 in Kraft. § 32a, § 36 Abs. 2 und § 37 Abs. 1 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2016 treten mit 31. März 2017 in Kraft. Verfahren gemäß § 18a, die vor dem 1. November 2016 bei der Vermessungsbehörde anhängig sind, sind nach den Bestimmungen dieses Bundesgesetzes, in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2013, fortzuführen.
 (13) § 9a Abs. 2 Z 9 bis 12, Abs. 3 Z 2, 4 und 9 bis 13 sowie Abs. 4, § 9b, § 14 Abs. 1, § 52 Z 3 sowie § 59 Abs. 1 in der Fassung des Wahlrechtsänderungsgesetzes 2022, BGBl. I Nr. 101/2022, treten mit Ablauf des Tages der Kundmachung in Kraft.
+(13) § 48 in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2022 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR12147488","since":"1969-01-01"} -->
