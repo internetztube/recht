@@ -321,13 +321,13 @@ bei eingetragenen Personengesellschaften außerdem:
 (5) Im Firmenbuchauszug ist auch die OeNB-Identnummer wiederzugeben.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40192669","since":"2017-06-01","amended_by":"BGBl. I Nr. 60/2017"} -->
+<!-- {"label":"§ 34","id":"NOR40245828","since":"2022-07-28","amended_by":"BGBl. I Nr. 116/2022"} -->
 
 **Firmenbuchabfrage**
 § 34. (1) Nach Maßgabe der technischen und personellen Möglichkeiten ist jedermann zur Einzelabfrage aus dem Firmenbuch mittels automationsunterstützter Datenübermittlung befugt.
 (1a) Elektronische Auszüge aus der Datenbank des Firmenbuchs sind zu beglaubigen. Der Beglaubigungsvermerk besteht darin, dass mit der elektronischen Signatur der Justiz (§ 89c Abs. 3 GOG) bestätigt wird, dass die Urkunde mit den in der Firmenbuchdatenbank gespeicherten Daten übereinstimmt.
 (1b) Für die Einzelabfrage ist auch ein Teilauszug (Kurzinformation) anzubieten, der neben der Firmenbuchnummer die Firma, die Rechtsform, den Sitz, den Registerstaat und die Geschäftsanschrift des Rechtsträgers enthält.
-(2) Firmenbuchabfragen, die sich auf den gesamten Datenbestand des Firmenbuchs, auf Veränderungen desselben oder auf beides beziehen, können vom Bundesminister für Justiz nach den Bestimmungen des Informationsweiterverwendungsgesetzes, BGBl. I Nr. 135/2005 in der jeweils geltenden Fassung, lizenziert werden; die Lizenz darf in Ansehung personenbezogener Daten nur eine Verwendung im Zusammenhang mit den Zwecken des Firmenbuchs erlauben.
+(2) Firmenbuchabfragen, die sich auf den gesamten Datenbestand des Firmenbuchs, auf Veränderungen desselben oder auf beides beziehen, können vom Bundesminister für Justiz nach den Bestimmungen des Informationsweiterverwendungsgesetzes 2022 (IWG 2022), BGBl. I Nr. 116/2022 in der jeweils geltenden Fassung, lizenziert werden; die Lizenz darf in Ansehung personenbezogener Daten nur eine Verwendung im Zusammenhang mit den Zwecken des Firmenbuchs erlauben.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40070266","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
@@ -406,7 +406,7 @@ bei eingetragenen Personengesellschaften außerdem:
 (3) Bei Privatstiftungen haben die Benachrichtigungen und Zustellungen nach § 41 statt an die Gesellschafter an die zuletzt im Firmenbuch eingetragen gewesenen oder noch aktuell eingetragenen Mitglieder des Vorstands und gegebenenfalls des Aufsichtsrats sowie an den derzeitigen oder letzten Stiftungsprüfer zu erfolgen. Soweit Stifter vorhanden sind, sind diese ebenfalls zu verständigen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40217600","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 43","id":"NOR40245829","since":"2022-07-28","amended_by":"BGBl. I Nr. 116/2022"} -->
 
 **In-Kraft-Treten**
 § 43. (1) §§ 5a, 6 Z 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2006 treten am 18. August 2006 in Kraft.“
@@ -424,6 +424,7 @@ bei eingetragenen Personengesellschaften außerdem:
 (13) § 13 Abs. 2, § 22 Abs. 2, § 33 Abs. 5, § 34 Abs. 1b, § 37, § 40 Abs. 1, § 41 und § 42 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2017 treten mit 1. Juni 2017 in Kraft. In Verfahren, die vor diesem Zeitpunkt eingeleitet wurden, sind § 40 Abs. 1, § 41 und § 42 in der bisher geltenden Fassung weiter anzuwenden. Die Verordnung nach § 37 Abs. 4 darf bereits vor dem 1. Juni 2017 erlassen, jedoch frühestens mit diesem Tag in Kraft gesetzt werden.
 (14) § 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018, tritt mit 1. August 2018 in Kraft. Eintragungen über die Bestellung eines Sachwalters sind nach Ablauf des 30. Juni 2019 über Auftrag des Bundesministers für Verfassung, Reformen, Deregulierung und Justiz automatisiert zu löschen.
 (15) § 22 Abs. 1 sowie § 40 Abs. 1 bis 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
+(16) § 34 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2022 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40168754","since":"2015-02-21"} -->
