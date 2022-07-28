@@ -2843,7 +2843,7 @@ zu erfolgen hat.
 § 263. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 264
-<!-- {"label":"§ 264","id":"NOR40232054","since":"2021-04-01","amended_by":"BGBl. I Nr. 61/2021"} -->
+<!-- {"label":"§ 264","id":"NOR40245728","since":"2022-07-28","amended_by":"BGBl. I Nr. 115/2022"} -->
 
 **IX. Teil**
 **Wirksamkeitsbeginn und Vollziehung**
@@ -2896,6 +2896,7 @@ zu erfolgen hat.
 (34) § 170 Abs. 1 und § 264 Abs. 33 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 treten mit dem der Kundmachung folgenden Tag in Kraft. Dauert die COVID-19 Krisensituation über den 31. Oktober 2020 hinaus an, so hat die Bundesministerin für Arbeit, Familie und Jugend durch Verordnung den in § 170 Abs. 1 festgesetzten Endtermin 31. Oktober 2020 zu verlängern, nicht jedoch über den 31. Dezember 2020 hinaus.
 (35) §§ 26 Abs. 1 bis 3, 27 Abs. 1 bis 3, 28 Abs. 1 bis 3, 49 Abs. 1, § 52 Abs. 1, 149, 158 Abs. 1 Z 4 und 5 sowie 164 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 170/2020 treten mit 1. Jänner 2021 in Kraft.
 (36) § 97 Abs. 1 Z 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2021 tritt mit 1. April 2021 in Kraft.
+(37) § 92a Abs. 3 und § 105 Abs. 3 Z 1 lit. g) in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2022 treten mit 1. Juli 2022 in Kraft.
 _________________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen
 
