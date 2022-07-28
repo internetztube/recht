@@ -13,7 +13,7 @@ language_status: "official"
 # COVID-19-Förderungsprüfungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40227483","since":"2020-12-16","amended_by":"BGBl. I Nr. 135/2020"} -->
+<!-- {"label":"§ 1","id":"NOR40245626","since":"2022-07-28","amended_by":"BGBl. I Nr. 118/2022"} -->
 
 **1. Abschnitt**
 **Allgemeines**
@@ -25,8 +25,9 @@ language_status: "official"
 - 2. Zuschüsse aus dem Härtefallfonds gemäß Härtefallfondsgesetz, BGBl. I Nr. 16/2020;
 - 3. Kurzarbeitsbeihilfen gemäß § 37b Abs. 7 des Arbeitsmarktservicegesetzes – AMSG, BGBl. Nr. 313/1994;
 - 4. Förderungen nach dem Bundesgesetz über die Errichtung eines Non-Profit-Organisationen Unterstützungsfonds;
-- 5. Förderungen nach dem Bundesgesetz über die Errichtung einer „Überbrückungsfinanzierung für Künstlerinnen und Künstler“.
-- 6. Förderungen nach dem Bundesgesetz über eine COVID-19 Investitionsprämie für Unternehmen (Investitionsprämiengesetz – InvPrG), BGBl.I Nr. 88/2020.
+- 5. Förderungen nach dem Bundesgesetz über die Errichtung einer „Überbrückungsfinanzierung für Künstlerinnen und Künstler“;
+- 6. Förderungen nach dem Bundesgesetz über eine COVID-19 Investitionsprämie für Unternehmen (Investitionsprämiengesetz – InvPrG), BGBl. I Nr. 88/2020;
+- 7. Förderungen nach dem Unternehmens-Energiekostenzuschussgesetz (UEZG).
 
 ## § 1a
 <!-- {"label":"§ 1a","id":"NOR40223576","since":"2020-05-20","amended_by":"BGBl. I Nr. 49/2020"} -->
@@ -228,6 +229,30 @@ die Richtigkeit der vom Förderungsempfänger zum Zwecke der Erlangung einer Fö
 
 **Übermittlung des Prüfungsergebnisses**
 § 14i. Bestehen Zweifel an der Richtigkeit der vom Förderungsempfänger zum Zwecke der Erlangung einer Förderung erteilten Auskünfte, vorgelegten Unterlagen oder Bestätigungen bzw. an der Plausibilität der zur Ermittlung der Höhe der Förderung angegebenen Daten, ist ein gesonderter Prüfungsbericht zu erstellen und der AWS, der Bundesministerin für Digitalisierung und Wirtschaftsstandort, der Bundesministerin für Klimaschutz sowie dem Bundesminister für Finanzen zu übermitteln.
+
+## § 14j
+<!-- {"label":"§ 14j","id":"NOR40245627","since":"2022-07-28"} -->
+
+**4d. Abschnitt**
+**Prüfung von Förderungen nach dem Unternehmens-Energiekostenzuschussgesetz**
+**Prüfung im Rahmen von abgabenbehördlichen Maßnahmen**
+§ 14j. (1) Zuständig für die Prüfung von Förderungen Unternehmens-Energiekostenzuschussgesetz ist das für die Erhebung der Umsatzsteuer des Förderungsempfängers zuständige Finanzamt bzw. das Finanzamt, das zuständig wäre, wenn der Förderungsempfänger Unternehmer wäre.
+(2) Das zuständige Finanzamt ist berechtigt, anlässlich der Durchführung
+- 1. einer Außenprüfung gemäß § 147 Abs. 1 BAO oder
+- 2. einer Nachschau gemäß § 144 BAO
+die Richtigkeit der vom Förderungsempfänger zum Zwecke der Erlangung einer Förderung nach dem Unternehmens-Energiekostenzuschussgesetz (§ 1 Z 7) erteilten Auskünfte, vorgelegten Unterlagen oder Bestätigungen bzw. die Plausibilität der zur Ermittlung der Höhe der Förderung angegebenen Daten zu überprüfen.
+
+## § 14k
+<!-- {"label":"§ 14k","id":"NOR40245628","since":"2022-07-28"} -->
+
+**Beauftragte Förderungsprüfung**
+§ 14k. Auf Weisung des Bundesministers für Finanzen hat das zuständige Finanzamt die Prüfung einer Förderung nach dem Unternehmens-Energiekostenzuschussgesetz (§ 1 Z 7) auch dann vorzunehmen, wenn keine abgabenrechtliche Prüfung oder Nachschau durchgeführt werden soll.
+
+## § 14l
+<!-- {"label":"§ 14l","id":"NOR40245629","since":"2022-07-28"} -->
+
+**Übermittlung des Prüfungsergebnisses**
+§ 14l. Bestehen Zweifel an der Richtigkeit der vom Förderungsempfänger zum Zwecke der Erlangung einer Förderung erteilten Auskünfte, vorgelegten Unterlagen oder Bestätigungen bzw. an der Plausibilität der zur Ermittlung der Höhe der Förderung angegebenen Daten, ist ein gesonderter Prüfungsbericht zu erstellen und der AWS, der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, sowie dem Bundesminister für Finanzen zu übermitteln.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40223315","since":"2020-05-15"} -->
