@@ -22,13 +22,13 @@ language_status: "official"
 (3) An Fachhochschulen gemäß Fachhochschulgesetz – FHG, BGBl. Nr. 340/1993, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 77/2020, kann die Kollegiumsleitung im Einvernehmen mit dem Erhalter nach Anhörung der oder des Vorsitzenden der Hochschulvertretung der Studierenden Maßnahmen zur Verhinderung der Verbreitung der COVID19-Pandemie sowohl für die Teilnahme an Präsenz-Lehrveranstaltungen und -Prüfungen als auch an Aufnahmeverfahren festlegen, insbesondere kann ein Nachweis über eine lediglich geringe epidemiologische Gefahr verlangt werden. Näheres ist vom Erhalter im Einvernehmen mit der Kollegiumsleitung festzulegen, wobei auch zusätzliche Maßnahmen zur Verhinderung der Verbreitung der COVID-19-Pandemie für Studierende, das Lehr-, Forschungs- und Verwaltungspersonal der Fachhochschule und Dritte festgelegt werden können.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40240163","since":"2021-12-31","amended_by":"BGBl. I Nr. 232/2021"} -->
+<!-- {"label":"§ 2","id":"NOR40245584","since":"2022-07-29","amended_by":"BGBl. I Nr. 134/2022"} -->
 
 **Inkrafttreten**
-§ 2. § 1 samt Überschrift tritt mit Ablauf des Tages der Kundmachung in Kraft und ist im Sommersemester 2021, im Wintersemester 2021/22 und im Sommersemester 2022 anzuwenden.
+§ 2. § 1 samt Überschrift tritt mit Ablauf des Tages der Kundmachung in Kraft und ist im Sommersemester 2021, im Wintersemester 2021/22, im Sommersemester 2022 und im Wintersemester 2022/23 anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40240164","since":"2021-12-31","amended_by":"BGBl. I Nr. 232/2021"} -->
+<!-- {"label":"§ 3","id":"NOR40245585","since":"2022-07-29","amended_by":"BGBl. I Nr. 134/2022"} -->
 
 **Außerkrafttreten**
-§ 3. § 1 samt Überschrift tritt mit Ablauf des 30. September 2022 außer Kraft.
+§ 3. § 1 samt Überschrift tritt mit Ablauf des 28. Februar 2023 außer Kraft.
