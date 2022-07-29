@@ -85,10 +85,10 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 (3) § 4 Abs. 4 VBG ist nicht anzuwenden. Übersteigt die Dauer eines oder mehrerer mit einer Landesvertragslehrperson eingegangenen befristeten Dienstverhältnisse fünf Jahre, gilt das zuletzt eingegangene Dienstverhältnis ab diesem Zeitpunkt als unbefristetes Dienstverhältnis, soweit nicht § 5 Abs. 7 letzter Satz entgegensteht.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40205848","since":"2019-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 5","id":"NOR40246386","since":"2022-07-29","amended_by":"BGBl. I Nr. 137/2022"} -->
 
 **Induktionsphase**
-§ 5. (1) Die Induktionsphase dient der berufsbegleitenden Einführung in das Lehramt. Die Landesvertragslehrperson in der Induktionsphase ist durch eine Mentorin oder einen Mentor zu begleiten.
+§ 5. (1) Die Induktionsphase dient der berufsbegleitenden Einführung in das Lehramt. Die Landesvertragslehrperson in der Induktionsphase ist durch eine Mentorin oder durch einen Mentor zu begleiten.
 (2) Die Zuweisung der Landesvertragslehrperson in der Induktionsphase zu einer Mentorin oder einem Mentor hat durch die landesgesetzlich vorgesehene Stelle (Personalstelle) zu erfolgen. Ist die Mentorin oder der Mentor mehr als einen Monat vom Dienst abwesend, kann die Personalstelle die Landesvertragslehrperson in der Induktionsphase (vorübergehend) einer anderen Mentorin oder einem anderen Mentor zuweisen.
 (3) Die Landesvertragslehrperson in der Induktionsphase hat mit der Mentorin oder dem Mentor zusammenzuarbeiten und ihre Tätigkeit den Vorgaben entsprechend auszurichten. Sie hat den Unterricht anderer Lehrkräfte nach Möglichkeit zu beobachten und im Rahmen ihrer Fortbildung spezielle Induktionslehrveranstaltungen an der Pädagogischen Hochschule oder an der Universität zu besuchen.
 (4) Die Induktionsphase beginnt mit dem Dienstantritt und endet nach zwölf Monaten. Hat das Dienstverhältnis der Landesvertragslehrperson wegen einer bloß befristeten Verwendung vor Ablauf dieses Zeitraumes geendet, wird die Induktionsphase bei neuerlicher Begründung eines Dienstverhältnisses als Landesvertragslehrperson fortgesetzt.
@@ -117,7 +117,7 @@ hat. Die Verlängerung des Dienstverhältnisses über die Dauer der Induktionsph
 - 3. die für diese Tätigkeit auf Grund ihrer bisherigen Verwendung insbesondere in den Bereichen Team- und Personalentwicklung sowie auf Grund ihrer Kommunikationsfähigkeit besonders geeignet sind.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40185811","since":"2016-09-01","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 7","id":"NOR40246389","since":"2022-07-29","amended_by":"BGBl. I Nr. 137/2022"} -->
 
 **Ausbildungsphase**
 § 7. (1) Landesvertragslehrpersonen, die die Voraussetzungen für die Zuordnung in die Entlohnungsgruppe pd gemäß § 3 Abs. 3 (allenfalls in Verbindung mit § 3 Abs. 4 und 5) oder gemäß § 3 Abs. 11 erfüllen, beginnen ihr Dienstverhältnis mit der Ausbildungsphase.
@@ -128,7 +128,7 @@ hat. Die Verlängerung des Dienstverhältnisses über die Dauer der Induktionsph
   - b) in den Fällen des § 3 Abs. 5 (Fachpraxis) das Studium gemäß § 3 Abs. 3 Z 1 lit. a,
   - c) in den Fällen des § 3 Abs. 11 das Lehramtsstudium gemäß § 3 Abs. 2 Z 1
 zu absolvieren.
-(3) Die Ausbildungsphase endet mit Ablauf des Monates, in dem das Studium gemäß Abs. 2 Z 2 erfolgreich abgeschlossen worden ist.
+(3) Die Ausbildungsphase endet bei Nachweis des erfolgreichen Abschlusses des Studiums gemäß Abs. 2 Z 2 rückwirkend mit Ablauf des Monates, in dem die Beurteilung der letzten Prüfung, Lehrveranstaltung oder wissenschaftlichen Arbeit dieses Studiums erfolgt ist.
 (4) Anschließend an die Ausbildungsphase ist in den Fällen des Abs. 2 Z 2 lit. c das auf das berufsbegleitend abzuschließende Lehramtsstudium aufbauende Masterstudium gemäß § 3 Abs. 2 Z 2 zu absolvieren.
 (5) Berufsschullehrpersonen und Fachschullehrpersonen kann für ihre berufsbegleitend zu absolvierende Ausbildung zur Berufsschullehrperson oder Fachschullehrperson für den Besuch von Lehrveranstaltungen an der Pädagogischen Hochschule eine Freistellung von der Unterrichtsverpflichtung im Gesamtausmaß von bis zu 22 Wochen oder höchstens 110 Tagen, soweit dies für die Präsenz an der Pädagogischen Hochschule erforderlich ist, unter Beibehaltung des Entgeltes gewährt werden.
 (6) Die Zeit der Freistellungen ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, zu berücksichtigen.
@@ -251,13 +251,13 @@ an Dienstleistung entfallen.
 § 13. Landesvertragslehrpersonen führen die Verwendungsbezeichnung Professorin oder Professor.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40171981","since":"2015-09-01","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 14","id":"NOR40246391","since":"2022-07-29","amended_by":"BGBl. I Nr. 137/2022"} -->
 
 **Schulleitung**
 § 14. (1) Wenn die Zahl der der Schule (den Schulen) zugewiesenen Lehrkräfte in Vollbeschäftigungsäquivalenten (§ 8 Abs. 17 vorletzter Satz) mindestens zehn beträgt, ist eine Schulleitung einzurichten. Mit der Ausübung der Schulleitung in den übrigen Fällen hat die Personalstelle eine geeignete Lehrkraft zu betrauen (§ 8 Abs. 17).
 (2) Auf die Ausschreibung von Planstellen der Schulleitung sind die §§ 26 und 26a LLDG 1985 sinngemäß anzuwenden.
-(3) Wird eine Landesvertragslehrperson im Sinne dieses Abschnittes für die Schulleitung (Abs. 1 erster Satz) ausgewählt und bestellt, sind auf sie die §§ 15, 16 und 21 anzuwenden. Wird eine Lehrperson im Sinne des § 2 Z 4 GehG für die Schulleitung (Abs. 1 erster Satz) ausgewählt und ernannt, sind auf sie die Bestimmungen über die Besetzung von Planstellen für leitende Funktionen (§§ 26 und 26a LLDG 1985) sowie die §§ 43 und 114 Abs. 2 Z 8 LLDG 1985 anzuwenden. Wird eine Landesvertragslehrperson im Sinne des § 27 Abs. 1a für die Schulleitung ausgewählt und bestellt, sind auf sie bezüglich der Besetzung von Planstellen § 27 Abs. 2 lit. k sowie bezüglich der Lehrverpflichtung §§ 43 und 58 LLDG 1985 anzuwenden.
-(4) Wird eine Landesvertragslehrperson im Sinne dieses Abschnittes mit der Schulleitung (Abs. 1 zweiter Satz) betraut, sind auf sie § 8 Abs. 12 und gegebenenfalls § 20 Abs. 6 anzuwenden. Wird eine Lehrperson im Sinne des § 2 Z 4 GehG mit der Schulleitung (Abs. 1 zweiter Satz) betraut, sind auf sie die §§ 43 und 58 LLDG 1985 sowie § 114 Abs. 2 Z 8 LLDG 1985 anzuwenden. Wird eine Landesvertragslehrperson im Sinne des § 27 Abs. 1a mit der Schulleitung betraut, sind auf sie bezüglich der Besetzung von Planstellen§ 27 Abs. 2 lit. k sowie bezüglich der Lehrverpflichtung §§ 43 und 58 LLDG 1985 anzuwenden.
+(3) Wird eine Landesvertragslehrperson im Sinne dieses Abschnittes für die Schulleitung (Abs. 1 erster Satz) ausgewählt und bestellt, sind auf sie die §§ 15, 16 und 21 anzuwenden. Wird eine Lehrperson im Sinne des § 2 Z 4 GehG für die Schulleitung (Abs. 1 erster Satz) ausgewählt und ernannt, sind auf sie die Bestimmungen über die Besetzung von Planstellen für leitende Funktionen (§§ 26 und 26a LLDG 1985) sowie die §§ 43 und 114 Abs. 2 Z 8 LLDG 1985 anzuwenden. Wird eine Landesvertragslehrperson im Sinne des § 27 Abs. 1a für die Schulleitung ausgewählt und bestellt, sind auf sie bezüglich der Besetzung von Planstellen § 27 Abs. 2 lit. l sowie bezüglich der Lehrverpflichtung §§ 43 und 58 LLDG 1985 anzuwenden.
+(4) Wird eine Landesvertragslehrperson im Sinne dieses Abschnittes mit der Schulleitung (Abs. 1 zweiter Satz) betraut, sind auf sie § 8 Abs. 12 und gegebenenfalls § 20 Abs. 6 anzuwenden. Wird eine Lehrperson im Sinne des § 2 Z 4 GehG mit der Schulleitung (Abs. 1 zweiter Satz) betraut, sind auf sie die §§ 43 und 58 LLDG 1985 sowie § 114 Abs. 2 Z 8 LLDG 1985 anzuwenden. Wird eine Landesvertragslehrperson im Sinne des § 27 Abs. 1a mit der Schulleitung betraut, sind auf sie bezüglich der Besetzung von Planstellen § 27 Abs. 2 lit. l sowie bezüglich der Lehrverpflichtung §§ 43 und 58 LLDG 1985 anzuwenden.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40229607","since":"2021-07-01","amended_by":"BGBl. I Nr. 168/2020"} -->
@@ -493,7 +493,7 @@ sowie § 22 Abs. 4 bis 6 des Land- und forstwirtschaftlichen Landeslehrpersonen-
 § 30. Mit dem Inkrafttreten dieses Bundesgesetzes wird das Landesvertragslehrergesetz 1949, BGBl. Nr. 189, in der Fassung der 1. Landesvertragslehrergesetz-Novelle, BGBl. Nr. 58/1962, aufgehoben.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40241243","since":"2021-12-31","amended_by":"BGBl. I Nr. 224/2021"} -->
+<!-- {"label":"§ 31","id":"NOR40246392","since":"2022-07-29","amended_by":"BGBl. I Nr. 137/2022"} -->
 
 § 31. (1) Dieses Bundesgesetz tritt am 1. September 1969 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Sie treten jedoch frühestens gleichzeitig mit diesem Bundesgesetz in Kraft.
@@ -557,6 +557,10 @@ Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältn
 (25) In der Fassung der 2. Dienstrechts-Novelle 2021, BGBl. I Nr. 224/2021, treten in Kraft:
 - 1. § 19 Abs. 1, § 20 Abs. 4 bis 7, § 21 Abs. 2, § 22 Abs. 2, § 23 Abs. 2, § 24 Abs. 4 und § 25 mit 1. Jänner 2022,
 - 2. § 3 Abs. 5 mit dem der Kundmachung folgenden Tag.
+(26) In der Fassung der Dienstrechts-Novelle 2022, BGBl. I Nr. 137/2022, treten in Kraft:
+- 1. § 5 Abs. 2 bis 12, § 6 und § 7 Abs. 1 mit 1. September 2022 und
+- 2. § 7 Abs. 3 sowie § 14 Abs. 3 und 4 mit dem der Kundmachung folgenden Tag.
+(27) Landesvertragslehrpersonen, die die Induktionsphase gemäß § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 211/2013 vor dem Schuljahr 2022/23 bereits angetreten und noch nicht abgeschlossen haben, setzen die Induktionsphase ab dem 1. September 2022 nach § 5 und § 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2022 unter Anrechnung der bereits absolvierten Induktionszeiten und Berücksichtigung der für diese Zeiten abzugebenden Beurteilung fort.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40229594","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
