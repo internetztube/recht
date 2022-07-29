@@ -1341,7 +1341,7 @@ Sie sind Gesundheits- und Krankenpflegeberufe zur Unterstützung von Angehörige
 (3) Im Rahmen der medizinischen Diagnostik und Therapie führen Pflegeassistenzberufe die ihnen von Ärzten übertragenen oder von Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege weiterübertragenen Maßnahmen durch.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40185042","since":"2016-09-01","amended_by":"BGBl. I Nr. 75/2016"} -->
+<!-- {"label":"§ 83","id":"NOR40245771","since":"2022-07-29","amended_by":"BGBl. I Nr. 128/2022"} -->
 
 **Tätigkeitsbereich der Pflegeassistenz**
 § 83. (1) Der Tätigkeitsbereich der Pflegeassistenz umfasst die Durchführung folgender Aufgaben:
@@ -1365,6 +1365,7 @@ die Verständigung eines Arztes ist unverzüglich zu veranlassen.
 (4) Die Mitwirkung bei Diagnostik und Therapie gemäß Abs. 1 Z 3 umfasst:
 - 1. Verabreichung von lokal, transdermal sowie über Gastrointestinal- und/oder Respirationstrakt zu verabreichenden Arzneimitteln,
 - 2. Verabreichung von subkutanen Insulininjektionen und subkutanen Injektionen von blutgerinnungshemmenden Arzneimitteln,
+- 2a. Ab- und Anschließen laufender Infusionen ausgenommen Zytostatika und Transfusionen mit Vollblut und/oder Blutbestandteilen, bei liegendem periphervenösen Gefäßzugang, die Aufrechterhaltung dessen Durchgängigkeit sowie gegebenenfalls die Entfernung desselben,
 - 3. standardisierte Blut-, Harn- und Stuhluntersuchungen sowie Blutentnahme aus der Kapillare im Rahmen der patientennahen Labordiagnostik und Durchführung von Schnelltestverfahren (Point-of-Care-Tests),
 - 4. Blutentnahme aus der Vene, ausgenommen bei Kindern,
 - 5. Durchführung von Mikro- und Einmalklistieren,
@@ -1380,7 +1381,7 @@ Im Rahmen der Mitwirkung bei Diagnostik und Therapie hat die Durchführung der T
 - 3. die Kontrollintervalle nach Maßgabe pflegerischer und ärztlicher einschließlich qualitätssichernder Notwendigkeiten durch den Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege bzw. durch den Arzt schriftlich festgelegt sind.
 
 ## § 83a
-<!-- {"label":"§ 83a","id":"NOR40185070","since":"2016-09-01","amended_by":"BGBl. I Nr. 75/2016"} -->
+<!-- {"label":"§ 83a","id":"NOR40245772","since":"2022-07-29","amended_by":"BGBl. I Nr. 128/2022"} -->
 
 **Tätigkeitsbereich der Pflegefachassistenz**
 § 83a. (1) Der Tätigkeitsbereich der Pflegefachassistenz umfasst
@@ -1392,7 +1393,8 @@ Im Rahmen der Mitwirkung bei Diagnostik und Therapie hat die Durchführung der T
 - 1. Durchführung standardisierter diagnostischer Programme, wie EKG, EEG, BIA, Lungenfunktionstest,
 - 2. Legen und Entfernen von transnasalen und transoralen Magensonden,
 - 3. Setzen und Entfernen von transurethralen Kathetern bei der Frau, ausgenommen bei Kindern,
-- 4. Ab- und Anschluss laufender Infusionen, ausgenommen Zytostatika und Transfusionen mit Vollblut und/oder Blutbestandteilen, bei liegendem periphervenösen Gefäßzugang, die Aufrechterhaltung dessen Durchgängigkeit sowie gegebenenfalls die Entfernung desselben,
+- 4. Legen, Wechsel und Entfernung von subkutanen und periphervenösen Verweilkanülen,
+- 4a. Verabreichung von subkutanen Injektionen und subkutanen Infusionen,
 - 5. Anlegen von Miedern, Orthesen und elektrisch betriebenen Bewegungsschienen nach vorgegebener Einstellung.
 (3) Die Durchführung der Pflegemaßnahmen gemäß § 83 Abs. 2 und der Anleitung und Unterweisung von Auszubildenden der Pflegeassistenzberufe hat nach Anordnung von Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege zu erfolgen. Im extramuralen Bereich haben Anordnungen schriftlich zu erfolgen. Eine Übermittlung der schriftlichen Anordnung per Telefax oder im Wege automationsunterstützter Datenübertragung ist nach Maßgabe des Gesundheitstelematikgesetzes 2012 zulässig, sofern die Dokumentation gewährleistet ist.
 (4) Die Durchführung der Tätigkeiten im Rahmen der Mitwirkung bei Diagnostik und Therapie gemäß § 83 Abs. 4 und § 83a Abs. 2 hat im Einzelfall nach schriftlicher ärztlicher Anordnung zu erfolgen. Nach Maßgabe des § 15 Abs. 5 kann die Anordnung auch durch Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege erfolgen. Eine Übermittlung der schriftlichen Anordnung per Telefax oder im Wege automationsunterstützter Datenübertragung ist nach Maßgabe des Gesundheitstelematikgesetzes 2012 zulässig, sofern die Dokumentation gewährleistet ist.
@@ -1640,12 +1642,12 @@ nach Maßgabe der Erfordernisse der Berufsausübung in der Pflegeassistenz und d
 (6) Die erfolgreiche Absolvierung einer Weiterbildung berechtigt zur Führung einer Zusatzbezeichnung gemäß § 84 Abs. 3.
 
 ## § 104b
-<!-- {"label":"§ 104b","id":"NOR40185059","since":"2016-09-01","amended_by":"BGBl. I Nr. 75/2016"} -->
+<!-- {"label":"§ 104b","id":"NOR40245773","since":"2022-07-29","amended_by":"BGBl. I Nr. 128/2022"} -->
 
 **Weiterbildungsverordnung**
-§ 104b. Der Bundesminister für Gesundheit und Frauen hat unter Bedachtnahme auf Inhalt und Umfang der Ausbildung in der Pflegeassistenz bzw. Pflegefachassistenz und die Erfordernisse der Berufsausübung durch Verordnung festzulegen, in welchen Bereichen eine Weiterbildung zulässig ist, und nähere Vorschriften über
+§ 104b. Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat durch Verordnung nähere Vorschriften insbesondere über
 - 1. die Inhalte und die Abhaltung der Weiterbildungen unter Bedachtnahme auf einen geordneten und zweckmäßigen Ausbildungsbetrieb,
-- 2. die Durchführung der Prüfungen, die Wertung des Prüfungsergebnisses und über die Voraussetzungen, unter denen eine Prüfung wiederholt werden kann,
+- 2. die Durchführung der Prüfungen, die Prüfungskommission, die Wertung des Prüfungsergebnisses und über die Voraussetzungen, unter denen eine Prüfung wiederholt werden kann,
 - 3. die Form und den Inhalt der auszustellenden Zeugnisse und
 - 4. einheitliche Zusatzbezeichnungen gemäß § 84 Abs. 3
 zu erlassen.
@@ -1822,7 +1824,7 @@ unterbrochen haben, sind unter der Voraussetzung der erfolgreichen Absolvierung 
 (2) Berufsausweise gemäß § 10, die Angehörigen der Gesundheits- und Krankenpflegeberufe vor dem 1. Juli 2018 ausgestellt wurden, verlieren mit Ausstellung eines Berufsausweises nach dem Gesundheitsberuferegister-Gesetz, spätestens aber mit Ablauf des 31. Dezember 2019, ihre Gültigkeit.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40244600","since":"2022-06-11","amended_by":"BGBl. I Nr. 82/2022"} -->
+<!-- {"label":"§ 117","id":"NOR40245774","since":"2022-07-29","amended_by":"BGBl. I Nr. 128/2022"} -->
 
 **Inkrafttreten**
 § 117. (1) Dieses Bundesgesetz tritt mit 1. September 1997 in Kraft.
@@ -1863,18 +1865,15 @@ in Kraft.
 - 2. der an die Pflegeassistenzberufe übertragenen pflegerischen und ärztlichen Tätigkeiten,
 - 3. der Sicherstellung der gesamten pflegerischen Versorgung,
 - 4. des settingspezifischen Skill-and-Grade-Mix der Gesundheits- und Krankenpflegeberufe,
-- 5. der bedarfsdeckenden Ausbildungskapazitäten, insbesondere im gehobenen Dienst für Gesundheits- und Krankenpflege durch Fachhochschul-Bachelorstudiengänge und in der Pflegefachassistenz sowie
-- 6. des Bedarfs des Einsatzes der Pflegeassistenz in Krankenanstalten
-unter Einbeziehung der Länder (Z 1 bis 6) sowie der Träger der Langzeitpflegeinrichtungen und der Berufsvertretungen (Z 1 bis 5) zu evaluieren.
+- 5. der bedarfsdeckenden Ausbildungskapazitäten, insbesondere im gehobenen Dienst für Gesundheits- und Krankenpflege durch Fachhochschul-Bachelorstudiengänge und in der Pflegefachassistenz
+(Anm.: Z 6 aufgehoben durch BGBl. I Nr. 128/2022)
+unter Einbeziehung der Länder sowie der Träger der Langzeitpflegeinrichtungen und der Berufsvertretungen zu evaluieren.
 (22) Der Bundesminister für Gesundheit und Frauen hat bis 31. Dezember 2017 eine Kommission gemäß § 8 Bundesministeriengesetz 1986, BGBl. Nr. 76, einzurichten, der
 - 1. vier Experten der Länder,
 - 2. vier Experten des Bundesministeriums für Gesundheit und Frauen und
 - 3. ein Experte des Bundesministeriums für Finanzen
-angehören. Aufgabe dieser Kommission ist es, die Evaluierung gemäß Abs. 21 aus rechtlicher, fachlicher und finanzieller Sicht, insbesondere auch im Hinblick auf die Umsetzung des Gesundheits- und Krankenpflegegesetzes im Bereich der Krankenanstalten, zu begleiten sowie zum Bedarf des Einsatzes der Pflegeassistenz in Krankenanstalten (Abs. 21 Z 6) ein Gutachten zu erstatten.
-(23) Ab 1. Jänner 2025 ist die Berufsausübung der Pflegeassistenz in Krankenanstalten nur mehr für jene Angehörige der Pflegeassistenz möglich, die ihre Ausbildung bis 31. Dezember 2024 erfolgreich abgeschlossen haben. Der Bundesminister für Gesundheit hat durch Verordnung festzulegen, dass die Berufsausübung der Pflegeassistenz in Krankenanstalten weiterhin möglich ist, sofern
-- 1. die Evaluierung gemäß Abs. 21 Z 6 unter Bedachtnahme auf ein einstimmiges Gutachten der Kommission gemäß Abs. 22 ergibt, dass zur Sicherung der pflegerischen und medizinischen Versorgung ein Bedarf am Einsatz der Pflegeassistenz in Krankenanstalten über den 1. Jänner 2025 hinaus besteht, oder
-- 2. die im Rahmen der Evaluierung gemäß Abs. 21 Z 6 durch die Länder durchgeführte Erhebung ergibt, dass ein Bedarf am Einsatz der Pflegeassistenz in Krankenanstalten in mindestens drei Bundesländern über den 1. Jänner 2025 hinaus besteht, oder
-- 3. das einstimmige Gutachten der Kommission gemäß Abs. 22 ergibt, das erhebliche Mehrkosten in mindestens drei Bundesländern entstehen.
+angehören. Aufgabe dieser Kommission ist es, die Evaluierung gemäß Abs. 21 aus rechtlicher, fachlicher und finanzieller Sicht, insbesondere auch im Hinblick auf die Umsetzung des Gesundheits- und Krankenpflegegesetzes im Bereich der Krankenanstalten, zu begleiten.
+(Anm.: Abs. 23 aufgehoben durch BGBl. I Nr. 128/2022)
 (24) Mit 1. Jänner 2017 treten
 - 1. der Eintrag zu § 65a im Inhaltsverzeichnis sowie § 17 Abs. 7, § 65 Abs. 1, 4 und 5, § 65a samt Überschrift und § 65c Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2016 in Kraft und
 - 2. die Einträge zu §§ 71 und 72 im Inhaltsverzeichnis sowie §§ 71 und 72 samt Überschriften außer Kraft.
@@ -1899,6 +1898,7 @@ Die zum Ablauf des 31. Dezember 2019 anhängigen Verfahren gemäß § 32 sind na
 (34) § 27 Abs. 3 und § 85 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 253/2021 treten mit 1. Jänner 2022 in Kraft und mit Ablauf des 31. Dezember 2023 außer Kraft.
 (35) § 17 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 und § 3a Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 treten mit Ablauf des 31. Dezember 2022 außer Kraft.
 (36) § 21 und § 30a Abs. 1 Z 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2022 treten mit 1. Juli 2022 in Kraft.
+(37) § 83 Abs. 4 Z 2a, § 83a Abs. 2 Z 4 und 4a, § 104b und § 117 Abs. 21 und 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2022 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig tritt § 117 Abs. 23 außer Kraft.
 
 ## § 118
 <!-- {"label":"§ 118","id":"NOR12140689","since":"1997-09-01"} -->
