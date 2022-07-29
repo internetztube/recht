@@ -26,10 +26,10 @@ language_status: "official"
 § 2. Die Mittel des Fonds werden durch Anteile am Aufkommen an Einkommensteuer und Körperschaftsteuer gemäß dem jeweils geltenden Finanzausgleichsgesetz aufgebracht. Sie sind dem Fonds jeweils monatlich zu überweisen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40216922","since":"2019-09-01","amended_by":"BGBl. I Nr. 74/2019"} -->
+<!-- {"label":"§ 3","id":"NOR40245805","since":"2022-07-29","amended_by":"BGBl. I Nr. 133/2022"} -->
 
 **Verwendung der Fondsmittel**
-§ 3. Die Mittel des Fonds gemäß § 2, jedoch ab dem Jahr 2008 mit Ausnahme von 10 Millionen Euro jährlich und von allfälligen Aufstockungsbeträgen, sind wie folgt zu verwenden:
+§ 3. Die Mittel des Fonds gemäß § 2, jedoch mit Ausnahme von 10 Millionen Euro jährlich in den Jahren 2008 bis 2021 und von 30 Millionen Euro jährlich ab dem Jahr 2022 sowie von allfälligen Aufstockungsbeträgen, sind wie folgt zu verwenden:
 - 1. im Jahr 2002: 2,66 vH und in den Jahren ab 2003: 1,23 vH für den Bund, im Jahr 2002: 3,16 vH und in den Jahren ab 2003:
 3,31 vH für die Länder und im Jahr 2002: 8,69 vH und in den Jahren ab 2003: 9,09 vH für die Gemeinden für die zusätzliche Finanzierung von Maßnahmen zur Beseitigung von außergewöhnlichen Schäden, die durch Hochwasser, Erdrutsch, Vermurung, Lawinen, Erdbeben, Schneedruck, Orkan, Bergsturz und Hagel im Vermögen dieser Gebietskörperschaften eingetreten sind. Fondsmittel für die Behebung von Schäden an Straßen, die mit Wirkung vom 1. April 2002 oder zu einem späteren Zeitpunkt vom Bund an die Länder übertragen wurden, werden ausschließlich gemäß § 5a gewährt.
 - 2. im Jahr 2002: 8,11 vH in den Jahren 2003 und 2004: 8,49 vH und in den Jahren ab 2005: 8,89 vH zur Beschaffung von Einsatzgeräten der Feuerwehren durch die Länder. Die Einsatzgeräte müssen Ausstattungen aufweisen, die entweder zur Beseitigung der in Z 1 genannten Schäden dienen oder zur Beseitigung von Katastrophenschäden im weiteren Sinne geeignet sind. Die Mittel sind den einzelnen Ländern nach der Volkszahl zur Verfügung zu stellen. Die Volkszahl bestimmt sich nach dem vom Österreichischen Statistischen Zentralamt auf Grund der letzten Volkszählung festgestellten Ergebnis. Dieses Ergebnis wirkt mit dem Beginn des dem Stichtag der Volkszählung nächstfolgenden Kalenderjahres.
@@ -98,6 +98,15 @@ in der Höhe von bis zu 50 Millionen Euro als Hälfteanteil der Gesamtentschädi
 Der Sockelbetrag bezieht sich auf die Ausgaben eines Landes für die Beseitigung der Schäden eines Jahres, unabhängig davon, in welchen Jahren die Ausgaben getätigt werden.
 (4) Wenn die vorhandenen Mittel nicht für einen Ersatz in dieser Höhe ausreichen, sind die Ersätze gleichmäßig zu kürzen und die nicht berücksichtigten Bemessungsgrundlagen auf den nächsten Zahlungstermin vorzutragen. Die näheren Grundsätze über die Abwicklung, insbesondere hinsichtlich der Anmeldefristen und der Zahlungstermine, hat der Bundesminister für Finanzen nach Anhörung der Länder festzulegen.
 (5) Soweit die Mittel gemäß Abs. 1 nicht in Anspruch genommen werden, sind sie jährlich gesondert zu verrechnenden Rücklagen zuzuführen. § 5 Abs. 1 zweiter Satz ist anzuwenden. Dieser Teil der Rücklagen ist auf die Begrenzung gemäß § 5 Abs. 1 dritter Satz nicht anzurechnen.
+
+## § 5b
+<!-- {"label":"§ 5b","id":"NOR40245806","since":"2022-07-29","amended_by":"BGBl. I Nr. 133/2022"} -->
+
+**Investitionen der Feuerwehren**
+§ 5b. (1) Ab dem Jahr 2022 erhalten die Länder jährlich einen Zuschuss in Höhe von 20 Millionen Euro für die Finanzierung von Investitionen der Feuerwehren, wobei diese Mittel vor allem für den Ankauf von Einsatzfahrzeugen zu verwenden sind.
+(2) Die Mittel sind den einzelnen Ländern nach der Volkszahl zur Verfügung zu stellen. Die Volkszahl bestimmt sich nach dem von der Bundesanstalt Statistik Österreich auf Grund der letzten Volkszählung festgestellten Ergebnis. Dieses Ergebnis wirkt mit dem Beginn des dem Stichtag der Volkszählung nächstfolgenden Kalenderjahres.
+(3) Voraussetzung für die Gewährung des Zuschusses ist ein Nachweis des Landes, dass die Erträge aus der Feuerschutzsteuer vorwiegend für Zwecke der Feuerwehren verwendet werden.
+(4) Die näheren Grundsätze über die Abwicklung hat der Bundesminister für Finanzen nach Anhörung der Länder festzulegen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12055017","since":"1996-01-01"} -->
