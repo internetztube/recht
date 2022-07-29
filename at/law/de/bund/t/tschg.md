@@ -134,7 +134,7 @@ oder Tiere mit Qualzuchtmerkmalen importiert, erwirbt, vermittelt, weitergibt od
 (5) Die rituelle Schlachtung von Tieren außerhalb von gemäß § 32 Abs. 4 zugelassenen Schlachtanlagen oder ohne rechtskräftige Bewilligung gemäß § 32 Abs. 5 ist verboten.“
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40192429","since":"2017-04-26","amended_by":"BGBl. I Nr. 61/2017"} -->
+<!-- {"label":"§ 7","id":"NOR40245982","since":"2022-07-29","amended_by":"BGBl. I Nr. 130/2022"} -->
 
 **Verbot von Eingriffen an Tieren**
 § 7. (1) Eingriffe, die nicht therapeutischen oder diagnostischen Zielen oder der fachgerechten Kennzeichnung von Tieren in Übereinstimmung mit den anwendbaren Rechtsvorschriften dienen, sind verboten, insbesondere
@@ -152,7 +152,7 @@ oder Tiere mit Qualzuchtmerkmalen importiert, erwirbt, vermittelt, weitergibt od
 - 2. von einer sonstigen sachkundigen Person
 durchgeführt werden. Die Voraussetzungen für die Einbindung von Hilfspersonen durch den TGD-Betreuungstierarzt sind in der Verordnung gemäß § 7 Abs. 2 des Tierarzneimittelkontrollgesetzes, BGBl. I Nr. 28/2002 (TAKG), in der Fassung von BGBl. I Nr. 36/2008, zu regeln. Art und Nachweis der Sachkunde sind in der Verordnung gemäß § 24 Abs. 1 Z 1 zu regeln.
 (4) Die Anwendung von Gummiringen, Ätzstiften und Ätzsalben ist verboten.
-(5) Das Ausstellen, der Import, der Erwerb, die Vermittlung und die Weitergabe von Hunden, die nach dem 1. Jänner 2008 geboren und an deren Körperteilen Eingriffe vorgenommen wurden, die in Österreich verboten sind, ist verboten. Das wissentliche Verbringen von in Österreich geborenen Hunden ins Ausland zum Zwecke der Vornahme von Eingriffen, die in Österreich verboten sind, ist verboten.
+(Anm.: Abs. 5 aufgehoben durch Art. I Z 7, BGBl. I Nr. 130/2022)
 (6) Das aus ästhetischen oder kommerziellen Gründen vorgenommene Tätowieren oder Verfärben von Haut, Federkleid oder Fell ist verboten, sofern es sich nicht um eine Maßnahme zur fachgerechten Tierkennzeichnung handelt.
 
 ## § 8
@@ -495,17 +495,14 @@ Eine Bewilligung der Verwendung oder Mitwirkung kann von der Behörde, in deren 
 (5) Hunde und Katzen dürfen im Rahmen gewerblicher Tätigkeiten gemäß Abs. 1 in Zoofachgeschäften und anderen gewerblichen Einrichtungen, in denen Tiere angeboten werden, zum Zwecke des Verkaufes, der Vermittlung oder sonstiger gewerblicher Tätigkeiten nicht gehalten und ausgestellt werden.
 
 ## § 31a
-<!-- {"label":"§ 31a","id":"NOR40209530","since":"2019-01-01","amended_by":"BGBl. I Nr. 86/2018"} -->
+<!-- {"label":"§ 31a","id":"NOR40245993","since":"2022-07-29","amended_by":"BGBl. I Nr. 130/2022"} -->
 
 **Aufnahme, Weitergabe und Vermittlung von Tieren**
 § 31a. (1) Wer Tiere, ausgenommen in § 24 Abs. 1 Z 1 genannte Tiere, wiederholt aufnimmt oder weitergibt, ohne eine gemäß § 29 oder gemäß § 31 bewilligte Einrichtung zu sein, muss dies vor Aufnahme der Tätigkeit der Behörde melden. Wird anlässlich einer Kontrolle festgestellt, dass die Haltungsbedingungen nicht den Anforderungen dieses Gesetzes oder einer aufgrund dieses Gesetzes erlassenen Verordnung entsprechen, hat die Behörde die Setzung entsprechender Maßnahmen innerhalb einer angemessenen Frist vorzuschreiben. Kommt der Halter dem innerhalb der von der Behörde gesetzten Frist nicht nach, hat die Behörde § 23 Abs. 2 und 3 sinngemäß anzuwenden.
 (2) Wer Tiere, ausgenommen jene die in § 24 Abs 1 Z 1 genannt sind, abgibt, hat
 - 1. nachweislich und schriftlich auf deren individuelle Vorgeschichte und erkennbare Eigenschaften hinzuweisen, sofern nicht durch ein anderes Bundesgesetz oder einer Verordnung auf Grund dieses Gesetzes eine andere Kundeninformation vorgeschrieben ist und
 - 2. sicherzustellen, dass Tiere, die im Rahmen der Gewährleistung zurückgenommen werden, in der eigenen oder einer von ihm beauftragten, gemäß § 29 oder § 31 bewilligten Einrichtung oder eines land- und forstwirtschaftlichen Betriebs in Österreich untergebracht werden können.
-(3) Wer, ohne eine Haltung in Österreich zu haben, mit Heimtieren in Österreich handelt oder solche Tiere aus dem Ausland nach Österreich vermittelt, bedarf einer Genehmigung durch die zuständige Behörde gemäß § 23. Diese Bewilligung ist zu erteilen, wenn sichergestellt ist, dass
-- 1. Abs. 2 eingehalten wird,
-- 2. beim Transport und der Verbringung der Tiere die geltenden Tierschutz- und Tierseuchenbestimmungen eingehalten werden und
-- 3. innerhalb der Gewährleistungsfrist durch Versicherung eine allenfalls erforderliche Rückerstattung des Kaufpreises oder der Kosten für eine notwendige Behandlung der Tiere sichergestellt wird.
+(Anm.: Abs. 3 aufgehoben durch Art. I Z 20, BGBl. I Nr. 130/2022)
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40192450","since":"2017-04-26","amended_by":"BGBl. I Nr. 61/2017"} -->
@@ -627,12 +624,12 @@ begeht eine Verwaltungsübertretung und ist von der Behörde mit einer Geldstraf
 (3) Der Täter oder – im Fall eines nach § 37 Abs. 3 dritter Satz eingetretenen Verfalls – der Halter hat der Behörde die durch die vorläufige Verwahrung verbundenen Kosten sowie die Kosten der Tötung zu ersetzen. Ist der Verfall nicht Folge einer verwaltungsstrafrechtlichen Verurteilung des bisherigen Eigentümers, hat die Behörde dem bisherigen Eigentümer einen erzielten Erlös unter Abzug der für das Tier aufgewendeten Kosten auszufolgen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40192456","since":"2017-04-26","amended_by":"BGBl. I Nr. 61/2017"} -->
+<!-- {"label":"§ 41","id":"NOR40245999","since":"2022-07-29","amended_by":"BGBl. I Nr. 130/2022"} -->
 
 **Tierschutzombudsperson**
 § 41. (1) Jedes Land hat gegenüber der Bundesministerin/dem Bundesminister für Gesundheit und Frauen eine Tierschutzombudsperson zu bestellen.
 (2) Zur Tierschutzombudsperson können nur Personen bestellt werden, die über ein abgeschlossenes Studium der Veterinärmedizin, Zoologie oder Agrarwissenschaften oder eine vergleichbare Ausbildung und über eine Zusatzausbildung im Bereich des Tierschutzes verfügen. Die Funktionsperiode der Tierschutzombudsperson beträgt fünf Jahre; eine Wiederbestellung ist zulässig.
-(3) Die Tierschutzombudsperson hat die Aufgabe, die Interessen des Tierschutzes zu vertreten.
+(3) Die Tierschutzombudsperson hat die Aufgabe, die Interessen des Tierschutzes zu vertreten. Die Behörden haben die Tierschutzombudspersonen bei der Ausübung ihres Amtes zu unterstützen. Diese Unterstützung kann entweder durch eine eigens eingerichtete juristische Stelle in der Tierschutzombudsstelle erfolgen, oder die Tierschutzombudsperson kann im erforderlichen Umfang auf die rechtliche Expertise der Landesverwaltung zugreifen.
 (4) Die Tierschutzombudsperson hat in Verwaltungsverfahren einschließlich Verwaltungsstrafverfahren nach diesem Bundesgesetz Parteistellung. Sie ist berechtigt, in alle Verfahrensakten Einsicht zu nehmen sowie alle einschlägigen Auskünfte zu verlangen. Die Behörden haben die Tierschutzombudspersonen bei der Ausübung ihres Amtes zu unterstützen.
 (5) Der Tierschutzombudsperson wird das Recht eingeräumt, Rechtsmittel gegen Bescheide in Angelegenheiten dieses Bundesgesetzes zu ergreifen, einschließlich Beschwerde an das Verwaltungsgericht des Landes sowie Revision an den Verwaltungsgerichtshof zu erheben und die Einhaltung tierschutzrechtlicher Vorschriften sowie die Interessen des Tierschutzes (Abs. 3) geltend zu machen.
 (6) Die Tierschutzombudsperson hat den Strafverfolgungsbehörden die ihr zur Kenntnis gelangten Verstöße gegen das Tierschutzgesetz sowie allfällig vorhandene Unterlagen zu übermitteln, wenn der begründete Verdacht einer von Amtswegen zu verfolgenden gerichtlich strafbaren Handlung besteht.
@@ -726,7 +723,7 @@ Die Mitglieder werden der Bundesministerin/dem Bundesminister für Gesundheit un
 (2) Alle in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40209531","since":"2018-12-22","amended_by":"BGBl. I Nr. 86/2018"} -->
+<!-- {"label":"§ 44","id":"NOR40246000","since":"2022-07-29","amended_by":"BGBl. I Nr. 130/2022"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 44. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2005, jedoch nicht vor dem Ablauf des Tages seiner Kundmachung im Bundesgesetzblatt, in Kraft.
@@ -775,6 +772,13 @@ soweit diese Anlagen und Haltungseinrichtungen jedoch zum In-Kraft-Tretens-Zeitp
 (26) Die §§ 18a Abs. 12 bis 14, 24a Abs. 1, 4b und 7 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
 (27) § 4 Z 15, § 6 Abs. 4 und 5, § 8a Abs. 2, § 31 Abs. 5 und § 31a in der Fassung von BGBl. I Nr. 86/2018 tritt am 1. Jänner 2019 in Kraft.
 (28) Zoofachhandlungen und andere gewerbliche Einrichtungen, die am 30. September 2018 eine aufrechte Bewilligung nach den bis dahin geltenden Bestimmungen zur Haltung von Hunden und/oder Katzen zum Zwecke des Verkaufs haben, dürfen von dieser Bewilligung bis zum Ablauf des 31. Dezember 2019 Gebrauch machen, wobei die Haltungsbestimmungen der Tierschutz-Sonderhaltungsverordnung in der Fassung von BGBl. II Nr. 139/2018 einzuhalten sind.
+(29) § 18 Abs. 2a tritt mit dem 1. Jänner 2023 für alle ab diesem Datum baurechtlich bewilligten neu gebauten oder umgebauten Anlagen in Kraft. Für alle sonstigen, den bis dahin geltenden tierschutzrechtlichen Bestimmungen entsprechenden bestehenden Haltungseinrichtungen, die zum Zeitpunkt des Inkrafttretens des BGBl. I Nr. 130/2022 bestehen, tritt § 18 Abs. 2a mit 1.1.2040 in Kraft.
+(30) Bis zum 31.12.2026 ist vom Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz und vom Bundesminister für Landwirtschaft, Regionen und Tourismus ein Projekt hinsichtlich der Evaluierung der Haltungssysteme im Bereich der Buchten und Bodengestaltung bei der Haltung von Schweinen durchzuführen. Dieses Projekt hat die Anforderungen zur Strukturierung und Ausgestaltung der Buchten, sowie der Böden als Alternative zu den bestehenden Vollspaltenbuchten im Sinne des Tierwohls zu entwickeln. Insbesonders ist die Beschaffenheit des Bodens (perforiert/geschlossen/planbefestigt) sowie die Perforationsdichte, der Einsatz von Beschäftigungsmaterial und die Strukturierung der Buchten durch Funktionsbereiche zu untersuchen. Zusätzlich sind an Hand der angeführten Parameter auch Haltungssysteme von, an bestehenden Qualitätsprogrammen teilnehmenden, Schweinemastbetrieben zu evaluieren. Darüber hinaus sind die ökonomischen, arbeitstechnischen und ökologischen Auswirkungen dieser Haltungssysteme unter Berücksichtigung des Verbots des routinemäßigen Schwanzkupierens und des Erfordernisses eines physisch und temperaturmäßig angenehmen Liegebereichs zu bewerten. Die auf Grund des Projekts als geeignet anzusehenden Anforderungen an Buchten, Böden und deren Ausgestaltung sind von den Auftraggebern des Projekts der gemäß § 18 Abs. 6 eingerichteten Fachstelle vorzulegen und von dieser bis zum 31.12.2027 zu begutachten. Die Ergebnisse des Projekts und das Gutachten der Fachstelle sind jedenfalls als Grundlage für die Festsetzung des neuen rechtlichen Mindeststandards gemäß § 24 Abs. 1 Z 1, dem alle Schweinehaltungen ab dem 1.1.2040 jedenfalls zu entsprechen haben, heranzuziehen.
+(31) Anlagen zur Schweinehaltung, die zum Zeitpunkt des Inkrafttretens der Anpassung der Bestimmungen in der Verordnung gemäß § 24 Abs. 1 Z 1 gemäß Abs. 30 letzter Satz dem ab 1. Jänner 2023 geltenden Standard entsprechen, können abweichend von dem in Abs. 29 festgelegten Ende der Anpassungsfrist (1. Jänner 2040) bis zum Ende der Nutzungsdauer von 23 Jahren ab erstmaliger Inbetriebnahme der Haltungseinrichtung weiter betrieben werden.
+(32) Mit Inkrafttreten der Verordnung gemäß § 24 Abs.1 Z 1 entsprechend Abs. 30 haben alle ab diesem Datum in baulicher Hinsicht neu gebauten oder umgebauten Anlagen dem neuen Mindeststandard zu entsprechen.
+(33) Im Bericht gemäß § 9 Landwirtschaftsgesetz 1992 (Grüner Bericht), BGBl. Nr. 375/1992, ist in einem gesonderten Kapitel über den Fortschritt hinsichtlich der Weiterentwicklung der Stallbausysteme und der Fördermaßnahmen im Schweinebereich mit den Schwerpunkten Tierwohl, Wirtschaftlichkeit, Nationale Selbstversorgung sowie einem Vergleich zu anderen europäischen Standards alle zwei Jahre darzustellen. Mit diesem Kapitel soll die soziale, ökologische und wirtschaftliche Auswirkung des langfristigen Ausstiegs aus der Haltung von Mastschweinen in unstrukturierten Buchten mit Beton-Vollspaltenböden transparent gemacht werden.
+(34) Das Inhaltsverzeichnis, § 1a samt Überschrift, § 3a samt Überschrift, § 5 Abs. 2 Z 1, § 7 Abs. 1, § 8 samt Überschrift, § 8a Abs. 2, § 12 Abs. 1, § 13 Abs. 2 (Anm.: nicht von der Novelle betroffen), § 14 Abs. 1a, § 16 Abs. 5, § 18 Abs. 2b (Anm.: nicht von der Novelle betroffen), § 24a Abs. 1 Z 1 (Anm.: offensichtlich gemeint § 24 Abs. 1 Z 1), § 24 Abs. 8 (Anm.: offensichtlich gemeint § 24a Abs. 8), § 25 Abs. 1, § 27 Abs. 3, der 3. Abschnitt des 2. Hauptstückes samt Überschrift, § 32a samt Überschrift, § 32b samt Überschrift, § 32c samt Überschrift, § 32d samt Überschrift, § 35 Abs. 2 und 3, § 37 Abs. 2a, § 38 Abs. 1, 3 4, 5a und 6, § 39 Abs. 1 und 3, § 40 Abs. 1, § 41 Abs. 4 und 5, § 48 Z 3 (Anm.: offensichtlich gemeint § 48 Z 3a), die Anlage sowie der Entfall des § 38 Abs. 8 in der Fassung BGBl. I Nr. 130/2022 treten mit 1. September 2022 in Kraft. Gleichzeitig tritt das Bundesgesetz zur Durchführung unmittelbar anwendbarer unionsrechtlicher Bestimmungen auf dem Gebiet des Tierschutzes, BGBl. I Nr. 47/2013, idF BGBl. I Nr. 37/2018, außer Kraft. § 6 Abs. 2a bis 2c in der Fassung BGBl. I Nr. 130/2022 tritt mit 1. Jänner 2023 in Kraft.
+(35) § 16 Abs. 4 in der Fassung BGBl. I Nr. 130/2022 und der Entfall von § 16 Abs. 4a treten mit 1. Jänner 2030 in Kraft.
 ____________________________________________________________________
 1 LGBl. für Burgenland Nr. 33/1996, LGBl. für Kärnten Nr. 39/1994 idF Nr. 72/1995, LGBl. für Niederösterreich 0812, LGBl. für Oberösterreich Nr. 71/1995, LGBl. für Salzburg Nr. 119/1995, LGBl. für Steiermark Nr. 65/1995 idF Nr. 66/1995, LGBl. für Tirol Nr. 72/1995 idF Nr. 73/1995, LGBl. für Vorarlberg Nr. 34/1995 idF Nr. 68/1995, LGBl. für Wien Nr. 23/1994 idF Nr. 10/1995.
 
