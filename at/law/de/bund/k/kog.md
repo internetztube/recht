@@ -919,7 +919,7 @@ Förderungen gewährt werden.
 § 43. Sämtliche in diesem Bundesgesetz verwendeten Funktionsbezeichnungen und personenbezogene Ausdrücke sind geschlechtsneutral zu verstehen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40245039","since":"2022-07-01","amended_by":"BGBl. I Nr. 84/2022"} -->
+<!-- {"label":"§ 44","id":"NOR40245623","since":"2022-07-29","amended_by":"BGBl. I Nr. 136/2022"} -->
 
 **In-Kraft-Treten**
 § 44. (1) Dieses Bundesgesetz tritt mit 1. April 2001 in Kraft.
@@ -960,6 +960,7 @@ entfallen.
 (28) § 2 Abs. 1 Z 16, § 2 Abs. 3 Z 11, § 13 Abs. 4 Z 1 lit. o, § 17 Abs. 6a Z 5, § 19 Abs. 3 Z 5a lit. e und § 35 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 244/2021 treten mit 1. März 2022 in Kraft. Die für die Aufnahme der Tätigkeit der KommAustria und der RTR-GmbH in Angelegenheiten des ersten Abschnittes des dritten Hauptstückes des Urheberrechtsgesetzes notwendigen organisatorischen und personellen Maßnahmen können bereits vor In-Kraft-Treten dieser Bestimmungen getroffen werden.
 (29) Die für die Aufnahme der Tätigkeit der RTR-GmbH zur Erfüllung der Aufgaben des 3a. Abschnitts notwendigen organisatorischen und personellen Maßnahmen wie auch die für die Erstellung und Erlassung der Richtlinien nötigen Vorarbeiten können bereits vor In-Kraft-Treten dieser Bestimmungen geleistet werden.
 (30) § 17 Abs. 6, §§ 33a bis 33k samt Überschriften und Überschrift des 3a. Abschnitts, die Umnummerierung des 3a zum 3b Abschnitt samt neuer Bezeichnungen in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2022 treten mit 1. Dezember 2021 in Kraft.
+(31) § 29 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2022 tritt mit 1. Jänner 2022 in Kraft. Zusätzlich zur bereits per 30. Jänner 2022 erfolgten Überweisung in der Höhe von 1,5 Millionen Euro sind der RTRGmbH zur Förderung des nichtkommerziellen Rundfunks für das Jahr 2022 per 1. August 2022 weitere 3,5 Millionen Euro zu überweisen. § 33a Abs. 2 und § 45 Abs. 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2022 treten mit 1. Dezember 2021 in Kraft.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40245624","since":"2021-12-01","amended_by":"BGBl. I Nr. 136/2022"} -->
