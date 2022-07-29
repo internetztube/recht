@@ -805,10 +805,10 @@ die Summe der monatlichen Höchstbeitragsgrundlagen nach § 48 für die im Kalen
 (2) Bei der Zwangsverwaltung von Betriebsliegenschaften sowie bei der Zwangsverwaltung oder Zwangsverpachtung von gewerblichen Unternehmungen, Handelsbetrieben und ähnlichen wirtschaftlichen Unternehmungen sind rückständige Beiträge aus dem letzten Jahr vor Bewilligung der Zwangsverwaltung oder Zwangsverpachtung, die sich auf Versicherungsverhältnisse aus dem betreffenden Betrieb oder Unternehmen beziehen, vor den rückständigen Steuern und öffentlichen Abgaben zu berichtigen (§ 120 Abs. 2 Z. 3, § 121 Abs. 1, § 340 Abs. 2 und § 344 Exekutionsordnung). Im übrigen sind bei der Zwangsverwaltung von Betriebsliegenschaften rückständige Beiträge, die sich auf Versicherungsverhältnisse aus dem betreffenden Betrieb beziehen, wie von der Liegenschaft zu entrichtende öffentliche Abgaben zu berichtigen (§ 120 Abs. 2 Z. 1 und § 124 Z. 2 Exekutionsordnung).
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12098514","since":"1979-01-01"} -->
+<!-- {"label":"§ 39","id":"NOR40246536","since":"2022-07-29","amended_by":"BGBl. I Nr. 138/2022"} -->
 
 **Sicherung der Beiträge**
-§ 39. Die Bestimmungen der §§ 232 und 233 der Bundesabgabenordnung, BGBl. Nr. 194/1961, sind auf Beitragsforderungen nach diesem Bundesgesetz mit der Maßgabe entsprechend anzuwenden, daß an Stelle der Abgabenbehörde der Versicherungsträger tritt. Gegen den Sicherstellungsauftrag ist das Rechtsmittel des Einspruches (§ 412 des Allgemeinen Sozialversicherungsgesetzes) gegeben.
+§ 39. Die Bestimmungen der §§ 232 und 233 der Bundesabgabenordnung, BGBl. Nr. 194/1961, sind auf Beitragsforderungen nach diesem Bundesgesetz mit der Maßgabe entsprechend anzuwenden, daß an Stelle der Abgabenbehörde der Versicherungsträger tritt. Gegen den Sicherstellungsauftrag ist das Rechtsmittel der Beschwerde (§ 414 ASVG) gegeben.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40178456","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
@@ -5350,6 +5350,41 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 **Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 41/2022**
 § 398. (1) § 380b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2022 tritt mit 9. April 2022 in Kraft und mit Ablauf des 30. Juni 2022 außer Kraft. Dauert die COVID-19-Pandemie über den 30. Juni 2022 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung das Außerkrafttreten bis längstens 31. Dezember 2022 verschieben.
 (2) § 380c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2022 tritt rückwirkend mit 21. März 2022 in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft.
+
+## § 398a
+<!-- {"label":"§ 398a","id":"NOR40246537","since":"2022-07-29","amended_by":"BGBl. I Nr. 138/2022"} -->
+
+**Außerordentliche Gutschrift**
+§ 398a. (1) Personen, die am 31. August 2022 nach den §§ 2 Abs. 1 Z 1 bis 4, 3 Abs. 1 Z 2, 14a oder 14b in der Krankenversicherung pflicht- oder selbstversichert sind, haben Anspruch auf eine Gutschrift, sofern deren monatliche Beitragsgrundlage in der Krankenversicherung zu diesem Zeitpunkt 2 900,00 € nicht übersteigt. Maßgeblich ist die letzte endgültig festgestellte Beitragsgrundlage. Liegt zum Stichtag noch keine endgültige Beitragsgrundlage vor, so ist die vorläufige Beitragsgrundlage nach § 25a heranzuziehen. Die §§ 25a Abs. 5 und 35b sind nicht anzuwenden.
+(2) Die außerordentliche Gutschrift beläuft sich bei Vorliegen einer Beitragsgrundlage in einer in der linken Spalte genannten monatlichen Höhe auf den in der rechten Spalte genannten Betrag:
+| von 566,00 € bis 600 € | 160 € |
+| von 600,01 € bis 700 € | 190 € |
+| von 700,01 € bis 800 € | 220 € |
+| von 800,01 € bis 900 € | 250 € |
+| von 900,01 € bis 1 000 € | 280 € |
+| von 1 000,01 € bis 1 100 € | 280 € |
+| von 1 100,01 € bis 1 200 € | 420 € |
+| von 1 200,01 € bis 1 300 € | 500 € |
+| von 1 300,01 € bis 1 400 € | 500 € |
+| von 1 400,01 € bis 1 500 € | 500 € |
+| von 1 500,01 € bis 1 600 € | 500 € |
+| von 1 600,01 € bis 1 700 € | 500 € |
+| von 1 700,01 € bis 1 800 € | 500 € |
+| von 1 800,01 € bis 1 900 € | 500 € |
+| von 1 900,01 € bis 2 000 € | 500 € |
+| von 2 000,01 € bis 2 100 € | 500 € |
+| von 2 100,01 € bis 2 200 € | 440 € |
+| von 2 200,01 € bis 2 300 € | 380 € |
+| von 2 300,01 € bis 2 400 € | 380 € |
+| von 2 400,01 € bis 2 500 € | 300 € |
+| von 2 500,01 € bis 2 600 € | 240 € |
+| von 2 600,01 € bis 2 700 € | 160 € |
+| von 2 700,01 € bis 2 800 € | 100 € |
+| von 2 800,01 € bis 2 900 € | 100 € |
+(3) Der Bund hat der Sozialversicherungsanstalt im Jahr 2023 nach Vorlage des Rechnungsabschlusses für das Jahr 2022 die Aufwendungen für die Gutschriften zu ersetzen.
+(4) Die Prüfung des Vorliegens der Voraussetzungen erfolgt zum 1. September 2022. Nachträgliche Sachverhaltsänderungen sowie Änderungen der Beitragsgrundlage haben keinen Einfluss auf den Anspruch bzw. die Höhe der Beitragsgutschrift.
+(5) Die Gutschrift ist im Rahmen der Beitragsvorschreibung für das vierte Quartal 2022 auf den Beitragskonten der Versicherten flüssig zu machen.
+(6) Die außerordentliche Gutschrift ist unpfändbar.
 
 ## § 399
 <!-- {"label":"§ 399","id":"NOR40244927","since":"2022-07-01","amended_by":"BGBl. I Nr. 92/2022"} -->
