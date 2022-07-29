@@ -166,7 +166,7 @@ Die Länder haben der zuständigen Bundesministerin oder dem zuständigen Bundes
 § 12. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung, im Hinblick auf die den § 6 im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen, betraut.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40216051","since":"2019-08-01","amended_by":"BGBl. I Nr. 87/2019"} -->
+<!-- {"label":"§ 13","id":"NOR40245804","since":"2022-07-29","amended_by":"BGBl. I Nr. 132/2022"} -->
 
 **Inkrafttreten**
 § 13. (1) Dieses Bundesgesetz tritt mit 1. September 2017 in Kraft.
@@ -176,3 +176,4 @@ Die Länder haben der zuständigen Bundesministerin oder dem zuständigen Bundes
 - 2. § 9 Abs. 3 und § 12 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
 - 3. § 1, § 2 Abs. 1 (in der Fassung der Z 1) und 4 Z 2 lit. e sowie § 7 treten mit 1. September 2018 in Kraft.
 (4) § 1 Abs. 1, § 1 Abs. 2, die Überschrift des 2. Abschnittes, § 2 samt Überschrift, § 3, § 4, § 5 samt Überschrift, § 6 samt Überschrift, § 7 samt Überschrift, § 8 samt Überschrift, § 9 samt Überschrift, § 10 Abs. 1, 1a, 1b und 2, § 11 samt Überschrift, § 11a samt Überschrift und § 12 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2019 treten mit 1. September 2019 in Kraft; gleichzeitig tritt § 4a samt Überschrift außer Kraft.
+(5) § 2 Abs. 2b, 3 und 4b und § 9 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 132/2022 treten mit 1. September 2022 in Kraft.
