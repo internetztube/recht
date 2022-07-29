@@ -20,10 +20,10 @@ language_status: "official"
 (2) Der Fonds verfolgt das Ziel, den Bundesministerien gemäß Art. 77 B-VG die notwendigen finanziellen Mittel zur Verfügung zu stellen, damit diesen auf effizientestem Wege ermöglicht wird, die erforderlichen Maßnahmen im Zusammenhang mit der Bewältigung der COVID-19 Krisensituation setzen zu können.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40222346","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 2","id":"NOR40245646","since":"2022-07-29","amended_by":"BGBl. I Nr. 127/2022"} -->
 
 **Mittel des Fonds**
-§ 2. Der Fonds erhält eine Dotierung im Umfang von bis zu 28 Milliarden Euro. Die Mittel des Fonds werden aus Kreditoperationen des Bundes aufgebracht.
+§ 2 Die Dotierung des Fonds erfolgt im Rahmen des jeweiligen Bundesfinanzrahmengesetzes und Bundesfinanzgesetzes. Die Mittel des Fonds werden aus Kreditoperationen des Bundes aufgebracht.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40228837","since":"2021-01-01","amended_by":"BGBl. I Nr. 4/2021"} -->
