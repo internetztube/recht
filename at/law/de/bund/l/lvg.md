@@ -20,7 +20,7 @@ language_status: "official"
 § 1. Dieses Bundesgesetz ist auf Landesvertragslehrpersonen an öffentlichen Volksschulen, Mittelschulen, Sonderschulen, Polytechnischen Schulen sowie Berufsschulen mit Ausnahme der land- und forstwirtschaftlichen Berufsschulen, sofern diese Schulen nicht vom Bund erhalten werden, anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40241223","since":"2021-12-31","amended_by":"BGBl. I Nr. 224/2021"} -->
+<!-- {"label":"§ 2","id":"NOR40246370","since":"2022-07-29","amended_by":"BGBl. I Nr. 137/2022"} -->
 
 **2. Abschnitt**
 **Pädagogischer Dienst**
@@ -30,7 +30,7 @@ language_status: "official"
 (2) Personen, die während der Schuljahre 2014/2015, 2015/2016, 2016/2017, 2017/2018 oder 2018/2019 erstmals in ein Dienstverhältnis als Landesvertragslehrperson aufgenommen werden, haben bei der ersten in den Schuljahren 2015/2016 bis 2018/2019 (Übergangszeitraum) erfolgenden Anstellung das Recht festzulegen, ob auf ihr Dienstverhältnis
 - 1. die Bestimmungen dieses Abschnittes oder
 - 2. die Bestimmungen des 3. Abschnittes
-Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werden, sie ist Voraussetzung für das Zustandekommen des Dienstvertrages und nicht widerruflich. Die Festlegung wirkt auch für alle später begründeten Dienstverhältnisse als Landesvertragslehrperson zum selben oder zu einem anderen Land. Eine gemäß § 37 Abs. 2 des Vertragsbedienstetengesetzes 1948 (VBG), BGBl. Nr. 86, für ein Dienstverhältnis als Vertragslehrperson des Bundes getroffene Festlegung wirkt auch für ein später begründetes Dienstverhältnis als Landesvertragslehrperson.
+Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werden, sie ist Voraussetzung für das Zustandekommen des Dienstvertrages und nicht widerruflich. Die Festlegung wirkt auch für alle später begründeten Dienstverhältnisse als Landesvertragslehrperson zum selben oder zu einem anderen Land. Eine gemäß § 37 Abs. 2 des Vertragsbedienstetengesetzes 1948 – VBG, BGBl. Nr. 86/1948, für ein Dienstverhältnis als Vertragslehrperson des Bundes getroffene Festlegung wirkt auch für ein später begründetes Dienstverhältnis als Landesvertragslehrperson.
 (2a) Auf Landesvertragslehrpersonen ist § 37 Abs. 2a VBG anzuwenden.
 (3) Personen, die vor dem Beginn des Schuljahres 2014/2015 schon einmal in einem öffentlich-rechtlichen oder in einem vertraglichen Dienstverhältnis zum Bund oder zu einem Land als Lehrperson gestanden sind, unterliegen den Bestimmungen des 3. Abschnittes.
 (4) Auf Landesvertragslehrpersonen ist der Abschnitt I des VBG in der jeweils geltenden Fassung (einschließlich der in Novellen enthaltenen Bestimmungen), insoweit mit den in Abs. 5 vorgesehenen Maßgaben anzuwenden, als dieser Abschnitt nicht anderes bestimmt. Nicht anzuwenden sind jedoch jene Bestimmungen des Abschnittes I des VBG, die sich ausschließlich auf Vertragsbedienstete anderer Entlohnungsschemata beziehen.
@@ -145,7 +145,7 @@ hat. Die Verlängerung des Dienstverhältnisses über die Dauer der Induktionsph
 - 3. für diese Tätigkeit auf Grund ihrer bisherigen Verwendung insbesondere in den Bereichen Team- und Personalentwicklung sowie auf Grund ihrer Kommunikationsfähigkeit besonders geeignet sind.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40197212","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 7","id":"NOR40249777","since":"2022-07-29","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Ausbildungsphase**
 § 7. (1) Landesvertragslehrpersonen, die die Voraussetzungen für die Zuordnung in die Entlohnungsgruppe pd gemäß § 3 Abs. 3 (allenfalls in Verbindung mit § 3 Abs. 4 und 5) oder gemäß § 3 Abs. 3a (allenfalls in Verbindung mit § 3 Abs. 4) oder gemäß § 3 Abs. 11 erfüllen, beginnen ihr Dienstverhältnis mit der Ausbildungsphase.
@@ -302,7 +302,7 @@ an Dienstleistung entfallen.
 (11) Bei einem aus Pflicht- und Bundesschulen bestehenden Schulcluster ist § 26f LDG 1984 sinngemäß anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40222682","since":"2021-07-01","amended_by":"BGBl. I Nr. 24/2020"} -->
+<!-- {"label":"§ 15","id":"NOR40246377","since":"2022-07-29"} -->
 
 **Bestellung der Schulleitung**
 § 15. (1) Wird eine Landesvertragslehrperson zur Schulleiterin oder zum Schulleiter (§ 14 Abs. 1 erster Satz) bestellt, sind auf sie anstelle der §§ 26 und 26a LDG 1984 die nachstehenden Absätze anzuwenden.
@@ -477,6 +477,34 @@ betraut sind, gebührt eine Dienstzulage. In den Fällen des § 14a Abs. 1 gebü
 § 24. (1) Der Vertragslehrperson gebührt für die Teilnahme an mindestens zweitägigen Schulveranstaltungen, sofern sie die pädagogisch-inhaltliche Betreuung einer Schülergruppe innehat, eine Abgeltung in Höhe von 43,8 € pro Tag.
 (2) Der Vertragslehrperson gebührt für die Leitung einer mehrtägigen Schulveranstaltung mit einer mindestens viertägigen Dauer eine Abgeltung von 215,7 €.
 
+## § 24a
+<!-- {"label":"§ 24a","id":"NOR40246381","since":"2022-07-29","amended_by":"BGBl. I Nr. 137/2022"} -->
+
+**Verwendung von Lehrpersonen in der Sommerschule**
+§ 24a. (1) Die Verwendung einer Landesvertragslehrperson in der Sommerschule setzt eine freiwillige, unter Angabe der für die Unterrichtserteilung vorgesehenen Schulen bei der zuständigen Personalstelle abzugebende, verbindliche Anmeldung voraus. Sofern eine Landesvertragslehrperson anstelle der Vergütung gemäß Abs. 4 eine Verminderung der Unterrichtsverpflichtung im nächstfolgenden Unterrichtsjahr um die in der Sommerschule geleisteten Stunden in Anspruch nehmen will, hat sie das bereits in der verbindlichen Anmeldung anzugeben. Für diese Einrechnung in die Unterrichtsverpflichtung entsprechen 36 geleistete Unterrichtsstunden einer Wochenstunde der Unterrichtsverpflichtung.
+(2) Die Landesvertragslehrperson unterliegt für die Dauer der Verwendung in der Sommerschule und nach Maßgabe der für die Sommerschule festgelegten Aufgaben den für die Unterrichtserteilung geltenden Pflichten und den sonstigen sich aus der lehramtlichen Stellung ergebenden Obliegenheiten.
+(3) Im Rahmen der Verwendung an der Sommerschule gilt der Standort der Sommerschule als Dienstort.
+(4) Der Landesvertragslehrperson gebührt für jede gehaltene Unterrichtsstunde eine Vergütung in der Höhe von 50,0 €. Mit dieser Vergütung sind alle mit der unterrichtlichen Verwendung an der Sommerschule verbundenen Aufgaben abgegolten und es gebührt hierfür keine Sonderzahlung gemäß § 8a Abs. 2 VBG.
+(5) Die Schulleitung der Schule, an welcher der Sommerschulunterricht stattfindet, ist Vorgesetzte oder Vorgesetzter der an der Sommerschule eingesetzten Lehrpersonen. Sie hat in Bezug auf die der Sommerschule zugrundeliegende Zielsetzung bezüglich der an der Sommerschule verwendeten Lehrpersonen und des sonstigen an der Sommerschule verwendeten Personals die der Schulleitung obliegenden Pflichten wahrzunehmen. Ihr obliegt weiters die Aufsicht über die an der Sommerschule im Rahmen ihrer schulpraktischen Ausbildung verwendeten Studierenden.
+(6) Der Schulleitung gebührt für die Leitung der Sommerschule eine Vergütung in der Höhe von
+- 1. 600 € bei an der Schule für den Sommerschulunterricht geführten bis zu vier Gruppen an Schülerinnen und Schülern,
+- 2. 800 € bei an der Schule für den Sommerschulunterricht geführten fünf bis elf Gruppen an Schülerinnen und Schülern und
+- 3. 1.000 € bei an der Schule für den Sommerschulunterricht geführten mehr als elf Gruppen an Schülerinnen und Schülern.
+Die Vergütung gebührt in voller Höhe bei zehntägiger Ausübung der Leitung der Sommerschule. Wird die Leitung der Sommerschule an weniger als zehn Tagen ausgeübt, so ist die Vergütung entsprechend der Tagesanzahl zu aliquotieren.
+(7) Die Schulleitung darf die Leitung der Sommerschule an eine sich zur Übernahme der Leitung der Sommerschule bereit erklärende für diese Tätigkeit geeignete Landesvertragslehrperson übertragen. Die Schulleitung hat diese Übertragung spätestens sechs Wochen vor Beginn der Sommerschule der zuständigen Schulbehörde anzuzeigen.
+(8) Die gemäß Abs. 7 die Leitung der Sommerschule übernehmende Landesvertragslehrperson hat die der Schulleitung im Rahmen der Sommerschule obliegenden Aufgaben wahrzunehmen und es gebührt ihr hierfür anstelle der Schulleitung die für die Leitung der Sommerschule gemäß Abs. 6 vorgesehene Vergütung. Eine zusätzliche Unterrichtserteilung ist insoweit zulässig als dadurch die Wahrnehmung der Aufgaben der Schulleitung nicht beeinträchtigt wird.
+(9) Abs. 1 bis 8 finden auch auf die im Rahmen der Sommerschule verwendeten Landesvertragslehrpersonen nach dem 3. Abschnitt Anwendung.
+
+## § 24b
+<!-- {"label":"§ 24b","id":"NOR40246382","since":"2022-07-29","amended_by":"BGBl. I Nr. 137/2022"} -->
+
+**Lehramtliche Verwendung von Studierenden oder Absolventinnen und Absolventen eines Lehramtsstudiums in der Sommerschule**
+§ 24b. (1) Studierende oder Absolventinnen und Absolventen eines Lehramtsstudiums dürfen im Rahmen eines vertraglichen Landeslehrpersonendienstverhältnisses aufgenommen werden. Als Beginn des Dienstverhältnisses ist der erste Schultag der Unterrichtstätigkeit in der Sommerschule und als Ende der letzte Werktag der Verwendung in der Sommerschule zu vereinbaren.
+(2) § 24a Abs. 2 ist anzuwenden.
+(3) Abweichend von § 3a hat die zuständige Personalstelle vor der Zuweisung der Studierenden oder der Absolventinnen und Absolventen zur Unterrichtserteilung in der Sommerschule die Anzahl an verfügbaren Verwendungen in geeigneter Weise bekanntzumachen. Bei der Auswahl durch die Bildungsdirektion sind § 3b Abs. 2 in Verbindung mit § 3 VBG anzuwenden.
+(4) Den Studierenden oder den Absolventinnen und Absolventen gebührt für die Verwendung in der Sommerschule je vereinbarte Wochenstunde eine Vergütung in Höhe von 30,0 €. Damit sind alle Ersatzleistungen und Sonderzahlungen abgegolten.
+(5) Auf Personen gemäß Abs. 1 sind, soweit § 24b nicht anderes bestimmt, § 4 Abs. 4 und 7, §§ 5 bis 7, § 8a, § 15, § 19, § 22, § 26, § 28b, §§ 29g bis 29j sowie § 30a VBG nicht anzuwenden.
+
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40205839","since":"2018-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
 
@@ -571,7 +599,7 @@ gebührt für jeden Tag der Vertretung eine Vergütung in Höhe des verhältnism
 § 31. Auf Berufsschullehrpersonen, welche im Studienjahr 2017/18 die Ausbildung für das Bachelor-Studium „Lehramt an Berufsschulen“ im Rahmen des 180 ECTS-Lehramtsstudiums absolvieren, ist § 30 in der bis 31. August 2017 geltenden Fassung weiterhin anzuwenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40241233","since":"2021-12-31","amended_by":"BGBl. I Nr. 224/2021"} -->
+<!-- {"label":"§ 32","id":"NOR40246383","since":"2022-07-29","amended_by":"BGBl. I Nr. 137/2022"} -->
 
 § 32. (1) Dieses Bundesgesetz tritt am 1. September 1966 in Kraft.
 (2) Der Titel sowie § 1, § 2 Abs. 2 lit. d bis i und § 4 in der Fassung des Bundesgesetzes BGBl. Nr. 644/1994 treten mit 1. September 1994 in Kraft.
@@ -654,6 +682,16 @@ Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältn
 - 1. § 18 Abs. 1, § 19 Abs. 8 bis 10, § 20 Abs. 2, § 21 Abs. 2, § 21b, § 22 Abs. 2, § 23 Abs. 4 und § 24 mit 1. Jänner 2022,
 - 2. § 3 Abs. 1 mit 1. September 2022,
 - 3. § 2 Abs. 1 mit dem der Kundmachung folgenden Tag.
+(Anm.: Abs. 33 tritt mit 1.9.2022 in Kraft)
+(34) In der Fassung der Dienstrechts-Novelle 2022, BGBl. I Nr. 137/2022, treten in Kraft:
+- 1. § 3 Abs. 2 bis 6 sowie 8 und 11 bis 15, § 4 Abs. 2 und 3, § 5, § 6 Abs. 1 bis 6, § 7 Abs. 1, 2 und 4, § 18 Abs. 5 und 6, § 22 Abs. 1 Z 1, § 25 samt Überschrift sowie § 32 Abs. 33 mit 1. September 2022;
+- 2. § 2 Abs. 2, § 7 Abs. 3, § 15 Abs. 2, § 24a samt Überschrift, § 24b samt Überschrift mit dem der Kundmachung folgenden Tag.
+- 3. Die Verpflichtung zur Absolvierung des Auswahlverfahrens vor der Zertifizierungskommission gemäß § 3 Abs. 5 gilt erstmals für Anstellungen für das Schuljahr 2023/24.
+- 4. Landesvertragslehrpersonen, die die Induktionsphase gemäß § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 211/2013 vor dem Schuljahr 2022/23 bereits angetreten und noch nicht abgeschlossen haben, setzen die Induktionsphase ab dem 1. September 2022 nach § 5 und § 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2022 unter Anrechnung der bereits absolvierten Induktionszeiten und Berücksichtigung der für diese Zeiten abzugebenden Beurteilung fort.
+- 5. Gemäß § 3 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017 aufgenommene Vertragslehrpersonen, die das gemäß § 3 Abs. 3a Z 3 vorgeschriebene Masterstudium im Ausmaß von 120 ECTS-Anrechnungspunkten vor dem 1. September 2022 noch nicht begonnen haben, haben die vorgesehene pädagogisch-didaktische Ausbildung über 90 ECTS-Anrechnungspunkte bis zum Ablauf des 31. August 2027 erfolgreich zu absolvieren.
+(35) Landesvertragslehrpersonen, deren Dienstverhältnis mit Beginn des Schuljahres 2022/23 oder zu einem späteren Zeitpunkt des Schuljahres 2022/23 beginnt, haben die einführenden Lehrveranstaltungen gemäß § 3 Abs. 12 im Laufe des Schuljahres 2022/23 zu absolvieren.
+(36) Im Rahmen der Sommerschule 2022 hat die Schulleitung die Übertragung der Leitung der Sommerschule an eine Landesvertragslehrperson gemäß § 24a Abs. 7 spätestens zwei Wochen vor Beginn der Sommerschule der zuständigen Schulbehörde anzuzeigen.
+(37) Für Landesvertragslehrpersonen, die sich im Schuljahr 2022/23 in der Induktionsphase befinden, ist eine Heranziehung für die Wahrnehmung der Funktion einer Klassenvorständin oder eines Klassenvorstandes auch dann zulässig, wenn dies aus organisatorischen Gründen unbedingt erforderlich ist.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40230380","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
