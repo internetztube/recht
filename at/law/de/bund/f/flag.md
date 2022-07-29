@@ -250,12 +250,12 @@ gemäß BGBl. II Nr. 314/2024 für 2025: 24,4 €)
 § 13. Über Anträge auf Gewährung der Familienbeihilfe hat das Finanzamt Österreich zu entscheiden. Insoweit einem Antrag nicht oder nicht vollinhaltlich stattzugeben ist, ist ein Bescheid zu erlassen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40225005","since":"2020-07-25","amended_by":"BGBl. I Nr. 71/2020"} -->
+<!-- {"label":"§ 14","id":"NOR40246367","since":"2022-07-29","amended_by":"BGBl. I Nr. 135/2022"} -->
 
 § 14. (1) Ein volljähriges Kind, für das Anspruch auf die Familienbeihilfe besteht, kann beim Finanzamt Österreich beantragen, dass die Überweisung der Familienbeihilfe auf sein Girokonto erfolgt. Der Antrag kann sich nur auf Zeiträume beziehen, für die noch keine Familienbeihilfe ausgezahlt wurde.
 (2) Eine Überweisung nach Abs. 1 bedarf der Zustimmung der Person, die Anspruch auf die Familienbeihilfe hat. Diese Zustimmung kann jederzeit widerrufen werden, allerdings nur für Zeiträume, für die noch keine Familienbeihilfe ausgezahlt wurde.
 (3) Es kann auch die Person, die Anspruch auf die Familienbeihilfe für ein Kind hat, beantragen, dass die Überweisung der Familienbeihilfe auf ein Girokonto dieses Kindes erfolgt. Der Antrag kann sich nur auf Zeiträume beziehen, für die noch keine Familienbeihilfe ausgezahlt wurde. Dieser Antrag kann jederzeit widerrufen werden, allerdings nur für Zeiträume, für die noch keine Familienbeihilfe ausgezahlt wurde.
-(4) Der Betrag an Familienbeihilfe für ein Kind, der nach Abs. 1 oder 3 zur Überweisung gelangt, richtet sich nach § 8 und § 8a.
+(4) Der Betrag an Familienbeihilfe für ein Kind, der nach Abs. 1 oder 3 zur Überweisung gelangt, richtet sich nach § 8.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40231915","since":"2021-04-01","amended_by":"BGBl. I Nr. 58/2021"} -->
@@ -536,59 +536,6 @@ Anm. 1: Art. 32 Z 14 der Novelle BGBl. I Nr. 104/2019 lautet: „In § 31d Abs. 
 
 § 31h. Wer Schulbuchbelege gemäß § 31b vorsätzlich oder grob fahrlässig mißbräuchlich verwendet, verfälscht oder nachmacht, begeht, sofern die Tat nicht nach anderen Rechtsvorschriften strenger zu ahnden ist, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 360 € zu bestrafen. Der Versuch ist strafbar. Die Verjährungsfrist (§ 31 des Verwaltungsstrafgesetzes 1950) beträgt zwei Jahre.
 
-## § 32
-<!-- {"label":"§ 32","id":"NOR40019313","since":"2002-01-01"} -->
-
-**Abschnitt II**
-**Kleinkindbeihilfe**
-§ 32. (1) Aus Anlaß der Geburt wird eine Kleinkindbeihilfe gewährt.
-(2) Die einer Person zustehende Kleinkindbeihilfe beträgt monatlich 73 €. Die Auszahlung erfolgt vierteljährlich jeweils im letzten Monat des Kalendervierteljahres durch das Wohnsitzfinanzamt.
-(3) Die Kleinkindbeihilfe wird für jeden Kalendermonat gewährt, in dem die Voraussetzungen vorliegen, jedoch höchstens für zwölf Monate. Für einen Kalendermonat wird die Kleinkindbeihilfe nur einer Person gewährt.
-
-## § 33
-<!-- {"label":"§ 33","id":"NOR12111659","since":"1996-07-01"} -->
-
-§ 33. (1) Anspruch auf die Kleinkindbeihilfe hat ein Elternteil, der ein nach dem 30. Juni 1996 geborenes Kind in dessen erstem Lebensjahr überwiegend betreut.
-(2) Anspruch auf die Kleinkindbeihilfe besteht dann, wenn der Elternteil oder das Kind die österreichische Staatsbürgerschaft besitzt, er im Bundesgebiet einen Wohnsitz hat und sich das Kind ständig im Bundesgebiet aufhält. § 26 Abs. 3 der Bundesabgabenordnung, BGBl. Nr. 194/1961, ist anzuwenden. Hat der Elternteil sowohl im Bundesgebiet als auch im Ausland einen Wohnsitz, ist § 2 Abs. 8 anzuwenden. Die österreichische Staatsbürgerschaft wird durch einen dreijährigen ständigen Aufenthalt im Bundesgebiet unmittelbar vor der Geburt des Kindes ersetzt.
-
-## § 34
-<!-- {"label":"§ 34","id":"NOR12111660","since":"1996-07-01"} -->
-
-§ 34. Kein Anspruch auf die Kleinkindbeihilfe besteht für die Zeit, für die ein Elternteil
-- 1. eine Leistung für die Dauer eines Beschäftigungsverbotes der Mutter nach den §§ 3 und 5 des Mutterschutzgesetzes 1979, BGBl. Nr. 221 in der jeweils geltenden Fassung, oder gleichartiger Rechtsvorschriften oder
-- 2. die Betriebshilfe nach § 3 des Betriebshilfegesetzes, BGBl. Nr. 359/1982 in der jeweils geltenden Fassung, oder
-- 3. das nach bundes- oder landesgesetzlichen Regelungen gewährte Karenzurlaubsgeld oder
-- 4. die nach bundes- oder landesgesetzlichen Regelungen gewährte Teilzeitbeihilfe oder
-- 5. eine gleichartige ausländische Beihilfe
-bezieht.
-
-## § 35
-<!-- {"label":"§ 35","id":"NOR12111661","since":"1996-07-01"} -->
-
-§ 35. (1) Die Kleinkindbeihilfe steht nur zu, wenn das monatliche Familieneinkommen den Betrag nicht übersteigt, der dem Richtsatz nach § 293 Abs. 1 lit. a, aa des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, für einen vollen Kalendermonat entspricht. Für jedes Kind, für das Familienbeihilfe gewährt wird, erhöht sich das Familieneinkommen um den im § 293 Abs. 1 letzter Satz des Allgemeinen Sozialversicherungsgesetzes, BGBl. Nr. 189/1955, genannten Betrag.
-(2) Als monatliches Familieneinkommen gilt der Gesamtbetrag der steuerpflichtigen Einkünfte gemäß § 2 Abs. 3 des Einkommensteuergesetzes 1988, die die das Kind betreuende Person und deren im gemeinsamen Haushalt lebender Ehegatte oder Lebensgefährte monatlich beziehen.
-(3) Der Ermittlung der Einkünfte aus nichtselbständiger Arbeit ist § 41 Abs. 4 erster Satz des Einkommensteuergesetzes 1988 zugrunde zu legen.
-(4) Bei Personen, die zur Einkommensteuer veranlagt werden, gilt als monatliches Einkommen ein Zwölftel des sich aus dem letzten Einkommensteuerbescheid ergebenden Gesamtbetrages der Einkünfte. Liegt kein Einkommensteuerbescheid vor oder liegt der letzte Einkommensteuerbescheid weiter als drei Jahre zurück, ist die Höhe des Einkommens glaubhaft zu machen. Ein Verlustausgleich zwischen den Einkünften der im gemeinsamen Haushalt lebenden Ehegatten oder Lebensgefährten ist nicht zulässig.
-
-## § 36
-<!-- {"label":"§ 36","id":"NOR12111662","since":"1996-07-01"} -->
-
-§ 36. (1) Die Kleinkindbeihilfe wird nur auf Antrag gewährt, der innerhalb einer Frist von zwei Jahren ab Geburt des Kindes beim Wohnsitzfinanzamt einzubringen ist. Insoweit einem Antrag nicht vollinhaltlich stattzugeben ist, ist ein Bescheid zu erlassen.
-(2) Personen, denen die Kleinkindbeihilfe gewährt wird, sind verpflichtet, Tatsachen, die bewirken, daß der Anspruch auf die Kleinkindbeihilfe erlischt, sowie Änderungen des Namens oder der Anschrift ihrer Person oder des Kindes zu melden. Die Meldung hat innerhalb eines Monats, gerechnet vom Tag des Bekanntwerdens der zu meldenden Tatsache, an das Wohnsitzfinanzamt zu erfolgen.
-
-## § 37
-<!-- {"label":"§ 37","id":"NOR12111663","since":"1996-07-01"} -->
-
-§ 37. (1) Zu Unrecht bezogene Kleinkindbeihilfe ist zurückzuzahlen.
-(2) Der Antrag auf Gewährung der Kleinkindbeihilfe ist von den Stempelgebühren und Verwaltungsabgaben des Bundes befreit.
-(3) Der Anspruch auf Kleinkindbeihilfe ist gemäß § 290 Abs. 1 Z 10 der Exekutionsordnung nicht pfändbar.
-
-## § 38
-<!-- {"label":"§ 38","id":"NOR40019314","since":"2002-01-01"} -->
-
-§ 38. (1) Wer eine Kleinkindbeihilfe vorsätzlich oder grob fahrlässig zu Unrecht bezieht, begeht, sofern die Tat nicht nach anderen Rechtsvorschriften strenger zu ahnden ist, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis 360 € zu bestrafen. Der Versuch ist strafbar.
-(2) Die Verjährungsfrist (§ 31 des Verwaltungsstrafgesetzes 1991) beträgt zwei Jahre.
-
 ## § 38a
 <!-- {"label":"§ 38a","id":"NOR40231913","since":"2021-04-01","amended_by":"BGBl. I Nr. 58/2021"} -->
 
@@ -639,52 +586,6 @@ bezieht.
 <!-- {"label":"§ 38c","id":"NOR12095432","since":"1988-01-01","amended_by":"BGBl. Nr. 604/1987"} -->
 
 § 38c. Der Bundesminister für Umwelt, Jugend und Familie hat Richtlinien zu erlassen, in denen das Nähere bestimmt wird. Die Richtlinien sind im Amtsblatt zur Wiener Zeitung zu veröffentlichen.
-
-## § 38d
-<!-- {"label":"§ 38d","id":"NOR40019315","since":"2002-01-01"} -->
-
-**ABSCHNITT IIb**
-**Mutter-Kind-Paß-Bonus**
-§ 38d. (1) Aus Anlaß der Vollendung des ersten Lebensjahres eines Kindes wird ein Mutter-Kind-Paß-Bonus gewährt.
-(2) Der Mutter-Kind-Paß-Bonus beträgt für jedes Kind 145,4 €. Der Mutter-Kind-Paß-Bonus wird gewährt, wenn die Mutter während der Schwangerschaft und das Kind bestimmten ärztlichen Untersuchungen nach der im § 39e Abs. 1 genannten Verordnung unterzogen wurden.
-
-## § 38e
-<!-- {"label":"§ 38e","id":"NOR12113198","since":"1997-01-01"} -->
-
-§ 38e. (1) Anspruch auf den Mutter-Kind-Paß-Bonus hat der Elternteil, der ein nach dem 31. Dezember 1996 geborenes Kind an dem Tag, an dem das Kind das erste Lebensjahr vollendet (Stichtag), überwiegend betreut.
-(2) Anspruch auf den Mutter-Kind-Paß-Bonus besteht dann, wenn einer der beiden mit dem Kind im gemeinsamen Haushalt lebenden Elternteile oder das Kind die österreichische Staatsbürgerschaft besitzt, wenn der das Kind überwiegend betreuende Elternteil zum Stichtag (Abs. 1) im Bundesgebiet einen Wohnsitz hat und wenn sich das Kind ständig im Bundesgebiet aufhält. § 26 Abs. 3 der Bundesabgabenordnung, BGBl. Nr. 194/1961, ist anzuwenden. Hat der überwiegend betreuende Elternteil zum Stichtag (Abs. 1) sowohl im Bundesgebiet als auch im Ausland einen Wohnsitz, ist § 2 Abs. 8 anzuwenden. Die österreichische Staatsbürgerschaft wird durch einen dreijährigen ständigen Aufenthalt eines der beiden mit dem Kind im gemeinsamen Haushalt lebenden Elternteile im Bundesgebiet unmittelbar vor dem Stichtag (Abs. 1) ersetzt.
-(3) Das Kind hat Anspruch auf den Mutter-Kind-Paß-Bonus, wenn
-- a) es die österreichische Staatsbürgerschaft besitzt,
-- b) sich ständig im Bundesgebiet aufhält oder zu den im § 26 Abs. 3 der Bundesabgabenordnung genannten Personen gehört und
-- c) für das Kind keine andere Person Anspruch auf den Mutter-Kind-Paß-Bonus hat.
-Die österreichische Staatsbürgerschaft des Kindes wird durch die österreichische Staatsbürgerschaft eines der beiden Elternteile oder durch einen dreijährigen ständigen Aufenthalt eines der beiden Elternteile im Bundesgebiet unmittelbar vor dem maßgebenden Stichtag (Abs. 1) ersetzt.
-
-## § 38f
-<!-- {"label":"§ 38f","id":"NOR12114296","since":"1999-01-01"} -->
-
-§ 38f. (1) Der Mutter-Kind-Paß-Bonus steht nur zu, wenn das zu versteuernde Einkommen (§ 33 Abs. 1 EStG 1988) des anspruchsberechtigten Elternteils und seines im gemeinsamen Haushalt lebenden Ehegatten oder Lebensgefährten insgesamt im Jahr der Geburt des Kindes das zwölffache der Höchstbeitragsgrundlage zur Sozialversicherung (§ 45 ASVG) für einen vollen Kalendermonat nicht übersteigt.
-(2) Ein Verlustausgleich zwischen den Einkommen der im gemeinsamen Haushalt lebenden Ehegatten oder Lebensgefährten ist nicht zulässig.
-(3) Liegt ein Einkommensteuerbescheid noch nicht vor, hat der Antragsteller die Höhe des Einkommens glaubhaft zu machen.
-
-## § 38g
-<!-- {"label":"§ 38g","id":"NOR12113200","since":"1997-01-01"} -->
-
-§ 38g. (1) Der Mutter-Kind-Paß-Bonus wird nur auf Antrag gewährt, der innerhalb einer Frist von zwei Jahren, gerechnet ab dem Stichtag (§ 38e Abs. 1), beim Wohnsitzfinanzamt einzubringen ist. Das Wohnsitzfinanzamt hat, abgesehen von den Fällen des Abs. 3, die Auszahlung vorzunehmen. Insoweit einem Antrag nicht stattzugeben ist und in den Fällen des Abs. 3 ist ein Bescheid zu erlassen.
-(2) Die Vornahme der ärztlichen Untersuchungen ist durch eine ärztliche Bestätigung nachzuweisen.
-(3) Die gemäß § 42 von der Leistung des Dienstgeberbeitrages befreiten Dienstgeber sind verpflichtet, ihren Empfängern von Dienstbezügen sowie von Ruhe- und Versorgungsgenüssen den Mutter-Kind-Paß-Bonus auszuzahlen. Über die Auszahlungsverpflichtung entscheidet das nach Abs. 1 zuständige Finanzamt.
-
-## § 38h
-<!-- {"label":"§ 38h","id":"NOR12113201","since":"1997-01-01"} -->
-
-§ 38h. (1) Ein zu Unrecht bezogener Mutter-Kind-Paß-Bonus ist zurückzuzahlen.
-(2) Der Antrag auf Gewährung des Mutter-Kind-Paß-Bonusses ist von den Stempelgebühren und Verwaltungsabgaben des Bundes befreit.
-(3) Der Anspruch auf den Mutter-Kind-Paß-Bonus ist gemäß § 290 Abs. 1 Z 10 der Exekutionsordnung nicht pfändbar.
-
-## § 38i
-<!-- {"label":"§ 38i","id":"NOR40019316","since":"2002-01-01"} -->
-
-§ 38i. (1) Wer einen Mutter-Kind-Paß-Bonus vorsätzlich oder grob fahrlässig zu Unrecht bezieht, begeht, sofern die Tat nicht nach anderen Rechtsvorschriften strenger zu ahnden ist, eine Verwaltungsübertretung und ist hiefür von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis 150 € zu bestrafen. Der Versuch ist strafbar.
-(2) Die Verjährungsfrist (§ 31 des Verwaltungsstrafgesetzes 1991) beträgt zwei Jahre.
 
 ## § 38j
 <!-- {"label":"§ 38j","id":"NOR40032734","since":"2002-07-01","amended_by":"BGBl. I Nr. 105/2002"} -->
@@ -1199,12 +1100,12 @@ Anm. 1: Die automatisierte Datenübermittlung ist ab 16.1.2023 aufzunehmen (vgl.
 § 52. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40209073","since":"2018-12-05","amended_by":"BGBl. I Nr. 83/2018"} -->
+<!-- {"label":"§ 53","id":"NOR40246368","since":"2022-07-29","amended_by":"BGBl. I Nr. 135/2022"} -->
 
 § 53. (1) Staatsbürger von Vertragsparteien des Übereinkommens über den Europäischen Wirtschaftsraum (EWR) sind, soweit es sich aus dem genannten Übereinkommen ergibt, in diesem Bundesgesetz österreichischen Staatsbürgern gleichgestellt. Hiebei ist der ständige Aufenthalt eines Kindes in einem Staat des Europäischen Wirtschaftsraums nach Maßgabe der gemeinschaftsrechtlichen Bestimmungen dem ständigen Aufenthalt eines Kindes in Österreich gleichzuhalten.
 (2) Die Gleichstellung im Sinne des Abs. 1 gilt auch im Bereich der Amtssitzabkommen sowie Privilegienabkommen, soweit diese für Angestellte internationaler Einrichtungen und haushaltszugehörige Familienmitglieder nicht österreichischer Staatsbürgerschaft einen Leistungsausschluss aus dem Familienlastenausgleich vorsehen.
 (3) § 41 ist im Rahmen der Koordinierung der sozialen Sicherheit im Europäischen Wirtschaftsraum mit der Maßgabe anzuwenden, dass ein Dienstnehmer im Bundesgebiet als beschäftigt gilt, wenn er den österreichischen Rechtsvorschriften über soziale Sicherheit unterliegt.
-(4) Abs. 1 zweiter Satz findet in Bezug auf § 8a Abs. 1 bis 3 keine Anwendung.
+(Anm.: Abs. 4 aufgehoben durch Art. 1 Z 5, BGBl. I Nr. 135/2022)
 (5) § 26 Abs. 3 der Bundesabgabenordnung, BGBl. Nr. 194/1961, findet in Bezug auf Leistungen nach diesem Bundesgesetz bis 31. Dezember 2018 Anwendung. Ab 1. Jänner 2019 ist für Leistungen nach diesem Bundesgesetz § 26 Abs. 3 BAO nur für Personen mit Dienstort im Ausland, die im Auftrag einer Gebietskörperschaft tätig werden, sowie für deren Ehegatten und Kinder anwendbar.
 
 ## § 54
@@ -1213,7 +1114,7 @@ Anm. 1: Die automatisierte Datenübermittlung ist ab 16.1.2023 aufzunehmen (vgl.
 § 54. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40245100","since":"2022-07-01","amended_by":"BGBl. I Nr. 93/2022"} -->
+<!-- {"label":"§ 55","id":"NOR40246369","since":"2022-07-29","amended_by":"BGBl. I Nr. 135/2022"} -->
 
 § 55. (1) Die §§ 2 Abs. 8 erster Satz und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2005, treten mit 1. Jänner 2006, nach Maßgabe der Übergangsbestimmungen des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, sowie des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100, in Kraft.
 (2) §§ 39i und 39m Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2006 treten mit 1. Jänner 2006 in Kraft.
@@ -1301,6 +1202,11 @@ Anm. 1: Die automatisierte Datenübermittlung ist ab 16.1.2023 aufzunehmen (vgl.
 (52) §§ 2 Abs. 1 lit. d und 6 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 220/2021 treten mit 1. Juni 2022 in Kraft. §§ 2 Abs. 1 lit. l sublit. dd, 6 Abs. 2 lit. k sublit. dd, 46a Abs. 2 Z 4 und 46a Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 220/2021 treten mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft.
 (53) § 46a Abs. 2 Z 5 und 6 sowie Abs. 5 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2022 tritt mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft. § 46a Abs. 2 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr 43/2022 tritt mit der Maßgabe in Kraft, dass die ausschließliche Verwendung der vbPKBF nach den im § 24 Abs 3 BilDokG 2020 festgelegten Übergangsbestimmungen verpflichtend erfolgt, wobei die übergangsweise Verarbeitung der Sozialversicherungsnummern nach § 46a Abs. 2 Z 5 sowie der Daten nach § 46a Abs. 2 Z 5 lit. b ab der ausschließlichen Verwendung der vbPKBF nicht mehr zulässig ist. § 46a Abs. 2 Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2022 tritt mit der Maßgabe in Kraft, dass die ausschließliche Verwendung der vbPK nach den im § 25 Abs. 3 BilDokG 2020 festgelegten Übergangsbestimmungen verpflichtend erfolgt, wobei die übergangsweise Verarbeitung der Sozialversicherungsnummern nach § 46a Abs. 2 Z 6 sowie der Daten nach § 46a Abs. 2 Z 6 lit. b ab der ausschließlichen Verwendung der vbPK nicht mehr zulässig ist.
 (54) § 8 Abs. 10 und § 41 Abs. 4 lit. h, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2022, treten mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft.
+(55) Die Abschnitte II und IIb in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2022 treten mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag außer Kraft.
+(56) § 8a entfällt rückwirkend ab 1. Jänner 2019 mit folgenden Maßgaben:
+- 1. Die Nachzahlungen an Familienbeihilfe für Kinder, die sich ständig in Bulgarien, Deutschland, Estland, Griechenland, Italien, Kroatien, Lettland, Litauen, Malta, Polen, Portugal, Rumänien, Slowakei, Slowenien, Spanien, Tschechien, Ungarn oder Zypern aufgehalten haben oder aufhalten, erfolgen automationsunterstützt, soweit auf Grund der im Familienbeihilfenverfahren vorhandenen Daten eine Auszahlung durchführbar ist. Ist mangels Vorliegen von Daten keine Auszahlung durchführbar, ist ein Antrag zu stellen, wobei § 10 Abs. 3 keine Anwendung findet.
+- 2. Familienbeihilfenbeträge für Kinder, die sich ständig in Belgien, Dänemark, Finnland, Frankreich, Irland, Island, Luxemburg, Niederlande, Norwegen, Schweden, Schweiz oder dem Vereinigten Königreich aufgehalten haben oder aufhalten, gelten bis zum 30. Juni 2022 in Bezug auf die Höhe als rechtmäßig zuerkannt.
+(57) § 3 Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2022 treten rückwirkend mit 12. März 2022 in Kraft und mit dem Tag der Beendigung des Aufenthaltsrechtes nach § 4 Vertriebenen-VO, spätestens jedoch mit 4. März 2024, außer Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161582","since":"1994-07-13"} -->
