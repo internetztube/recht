@@ -836,10 +836,10 @@ Bei der Festsetzung des Beitragszuschlages hat der Versicherungsträger insbeson
 (2) Bei der Zwangsverwaltung von Betriebsliegenschaften sowie bei der Zwangsverwaltung oder Zwangsverpachtung von land- und forstwirtschaftlichen Betrieben und ähnlichen wirtschaftlichen Unternehmungen sind rückständige Beiträge aus dem letzten Jahre vor Bewilligung der Zwangsverwaltung oder Zwangsverpachtung, die sich auf Versicherungsverhältnisse aus dem betreffenden Betrieb oder Unternehmen beziehen, vor den rückständigen Steuern und öffentlichen Abgaben zu berichtigen (§ 120 Abs. 2 Z. 3, § 121 Abs. 1, § 340 Abs. 2 und § 344 Exekutionsordnung). Im übrigen sind bei der Zwangsverwaltung von Betriebsliegenschaften rückständige Beiträge, die sich auf Versicherungsverhältnisse aus dem betreffenden Betrieb beziehen, wie von der Liegenschaft zu entrichtende öffentliche Abgaben zu berichtigen (§ 120 Abs. 2 Z. 1 und § 124 Z. 2 Exekutionsordnung).
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40120160","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 38","id":"NOR40246538","since":"2022-07-29","amended_by":"BGBl. I Nr. 138/2022"} -->
 
 **Sicherung der Beiträge; Haftung für Beitragsschuldigkeiten**
-§ 38. (1) Die Bestimmungen der §§ 232 und 233 der Bundesabgabenordnung, BGBl. Nr. 194/1961, sind auf Beitragsforderungen nach diesem Bundesgesetz mit der Maßgabe entsprechend anzuwenden, daß an Stelle der Abgabenbehörde der Versicherungsträger tritt. Gegen den Sicherstellungsauftrag ist das Rechtsmittel des Einspruches (§ 412 des Allgemeinen Sozialversicherungsgesetzes) gegeben.
+§ 38. (1) Die Bestimmungen der §§ 232 und 233 der Bundesabgabenordnung, BGBl. Nr. 194/1961, sind auf Beitragsforderungen nach diesem Bundesgesetz mit der Maßgabe entsprechend anzuwenden, daß an Stelle der Abgabenbehörde der Versicherungsträger tritt. Gegen den Sicherstellungsauftrag ist das Rechtsmittel der Beschwerde (§ 414 ASVG) gegeben.
 (2) Wird ein Betrieb übereignet, so haftet der Erwerber für Beiträge, die sein Vorgänger zu zahlen gehabt hätte, unbeschadet der fortdauernden Haftung des Vorgängers sowie der Haftung des Betriebsnachfolgers nach § 1409 ABGB unter Bedachtnahme auf § 1409a ABGB und der Haftung des Erwerbers nach § 25 des Handelsgesetzbuches für die Zeit von höchstens zwölf Monaten vom Tag des Erwerbes zurückgerechnet. Im Fall einer Anfrage beim Versicherungsträger haftet er jedoch nur mit dem Betrag, der ihm als Rückstand ausgewiesen worden ist.
 (3) Abs. 2 gilt nicht bei einem Erwerb im Zuge eines Vollstreckungsverfahrens, bei einem Erwerb aus einer Insolvenzmasse oder im Wege der Überwachung der SchuldnerInnen durch TreuhänderInnen der GläubigerInnen.
 (4) Geht der Betrieb auf
@@ -5772,6 +5772,44 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 **Schlussbestimmungen zu Art. 2 des Bundesgesetzes BGBl. I Nr. 41/2022**
 § 392. (1) § 374b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2022 tritt mit 9. April 2022 in Kraft und mit Ablauf des 30. Juni 2022 außer Kraft. Dauert die COVID-19-Pandemie über den 30. Juni 2022 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung das Außerkrafttreten bis längstens 31. Dezember 2022 verschieben.
 (2) § 374c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2022 tritt rückwirkend mit 21. März 2022 in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft.
+
+## § 392a
+<!-- {"label":"§ 392a","id":"NOR40246539","since":"2022-07-29","amended_by":"BGBl. I Nr. 138/2022"} -->
+
+**Außerordentliche Gutschrift**
+§ 392a. (1) Die Betriebsführerinnen und Betriebsführer nach § 2 Abs. 1 Z 1 haben Anspruch auf eine Gutschrift für die nach § 2 Abs. 1 Z 1 und 2 bis 4 pflichtversicherten Personen, sofern
+- 1. diese am 31. Mai 2022 in der Krankenversicherung nach diesem Bundesgesetz pflichtversichert waren und
+- 2. deren Beitragsgrundlage in der Krankenversicherung am 31. Mai 2022 2 900,00 € nicht übersteigt. Maßgeblich ist die Beitragsgrundlage aus der/den Erwerbstätigkeit/en, die die Pflichtversicherung nach diesem Bundesgesetz begründet/n; bei land(forst)wirtschaftlichen Betrieben, für die ein Einheitswert des land(forst)wirtschaftlichen Vermögens nach den §§ 29 bis 50 BewG nicht festgestellt wird, ist die zuletzt endgültig festgestellte Beitragsgrundlage nach § 23 Abs. 4 maßgebend. Liegt zum Stichtag keine endgültige Beitragsgrundlage vor, ist die vorläufige Beitragsgrundlage gemäß §§ 23 Abs. 4a und 4d heranzuziehen. § 33b ist nicht anzuwenden.
+(2) Der Anspruch gilt auch für die persönlich haftenden Gesellschafterinnen und Gesellschafter nach § 2 Abs. 1 Z 1a sowie für jene in Abs. 1 genannten Personen, die nach §§ 262 Abs. 3, 277 Abs. 5 und 294 Abs. 4 von der Krankenversicherung ausgenommen sind; für Letztere ist die Beitragsgrundlage in der Pensionsversicherung maßgeblich.
+(3) Die außerordentliche Gutschrift beläuft sich bei Vorliegen einer Beitragsgrundlage in einer in der linken Spalte genannten monatlichen Höhe auf den in der rechten Spalte genannten Betrag:
+| von 566,00 € bis 600 € | 160 € |
+| von 600,01 € bis 700 € | 190 € |
+| von 700,01 € bis 800 € | 220 € |
+| von 800,01 € bis 900 € | 250 € |
+| von 900,01 € bis 1 000 € | 280 € |
+| von 1 000,01 € bis 1 100 € | 280 € |
+| von 1 100,01 € bis 1 200 € | 420 € |
+| von 1 200,01 € bis 1 300 € | 500 € |
+| von 1 300,01 € bis 1 400 € | 500 € |
+| von 1 400,01 € bis 1 500 € | 500 € |
+| von 1 500,01 € bis 1 600 € | 500 € |
+| von 1 600,01 € bis 1 700 € | 500 € |
+| von 1 700,01 € bis 1 800 € | 500 € |
+| von 1 800,01 € bis 1 900 € | 500 € |
+| von 1 900,01 € bis 2 000 € | 500 € |
+| von 2 000,01 € bis 2 100 € | 500 € |
+| von 2 100,01 € bis 2 200 € | 440 € |
+| von 2 200,01 € bis 2 300 € | 380 € |
+| von 2 300,01 € bis 2 400 € | 380 € |
+| von 2 400,01 € bis 2 500 € | 300 € |
+| von 2 500,01 € bis 2 600 € | 240 € |
+| von 2 600,01 € bis 2 700 € | 160 € |
+| von 2 700,01 € bis 2 800 € | 100 € |
+| von 2 800,01 € bis 2 900 € | 100 € |
+(4) Der Bund hat der Sozialversicherungsanstalt im Jahr 2023 nach Vorlage des Rechnungsabschlusses für das Jahr 2022 die Aufwendungen für die Gutschriften zu ersetzen.
+(5) Die Prüfung des Vorliegens der Voraussetzungen erfolgt zum 1. September 2022. Nachträgliche Sachverhaltsänderungen sowie Änderungen der Beitragsgrundlage haben keinen Einfluss auf den Anspruch bzw. die Höhe der Beitragsgutschrift.
+(6) Die Gutschrift ist im Rahmen der Beitragsvorschreibung für das dritte Quartal 2022 auf den Beitragskonten der Betriebsführerinnen und Betriebsführer flüssig zu machen.
+(7) Die außerordentliche Gutschrift ist unpfändbar.
 
 ## § 393
 <!-- {"label":"§ 393","id":"NOR40244931","since":"2022-07-01","amended_by":"BGBl. I Nr. 92/2022"} -->
