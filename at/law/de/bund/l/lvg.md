@@ -157,7 +157,7 @@ hat. Die Verlängerung des Dienstverhältnisses über die Dauer der Induktionsph
   - c) in den Fällen des § 3 Abs. 5 (Fachpraxis) das Studium gemäß § 3 Abs. 3 Z 1 lit. a,
   - d) in den Fällen des § 3 Abs. 11 das Lehramtsstudium gemäß § 3 Abs. 2 Z 1
 zu absolvieren.
-(3) Die Ausbildungsphase endet mit Ablauf des Monates, in dem das Studium gemäß Abs. 2 Z 2 erfolgreich abgeschlossen worden ist.
+(3) Die Ausbildungsphase endet bei Nachweis des erfolgreichen Abschlusses des Studiums gemäß Abs. 2 rückwirkend mit Ablauf des Monates, in dem die Beurteilung der letzten Prüfung, Lehrveranstaltung oder wissenschaftlichen Arbeit dieses Studiums erfolgt ist.
 (4) Anschließend an die Ausbildungsphase ist in den Fällen des Abs. 2 Z 2 lit. d das auf das berufsbegleitend abzuschließende Lehramtsstudium aufbauende Masterstudium gemäß § 3 Abs. 2 Z 2 zu absolvieren.
 (5) Berufsschullehrpersonen kann für ihre berufsbegleitend zu absolvierende Ausbildung zur Berufsschullehrperson für den Besuch von Lehrveranstaltungen an der Pädagogischen Hochschule eine Freistellung von der Unterrichtsverpflichtung im Gesamtausmaß von bis zu 22 Wochen oder höchstens 110 Tagen, soweit dies für die Präsenz an der Pädagogischen Hochschule erforderlich ist, unter Beibehaltung des Entgeltes gewährt werden.
 (6) Die Zeit der Freistellungen ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, zu berücksichtigen.
