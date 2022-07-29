@@ -13,7 +13,7 @@ language_status: "official"
 # Publizistikförderungsgesetz 1984
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40079560","since":"2006-07-25","amended_by":"BGBl. I Nr. 113/2006"} -->
+<!-- {"label":"§ 1","id":"NOR40245723","since":"2022-07-29","amended_by":"BGBl. I Nr. 142/2022"} -->
 
 **ABSCHNITT I**
 **Förderung der staatsbürgerlichen Bildungsarbeit der politischen Parteien**
@@ -24,6 +24,7 @@ language_status: "official"
 - 4. der Rechtsträger muß nach seinen satzungsgemäßen Zwecken den §§ 34 bis 47 der Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961, in der geltenden Fassung entsprechen;
 - 5. die Satzung des Rechtsträgers muß Bestimmungen darüber enthalten, daß der Jahresabschluß und die Gebarung alljährlich durch einen Wirtschaftsprüfer (eine Wirtschaftsprüfungsgesellschaft) im Sinne des Wirtschaftstreuhandberufsgesetzes, BGBl. I Nr. 58/1999, auf Sparsamkeit, Zweckmäßigkeit und Gesetzmäßigkeit bei der Verwendung der Förderungsmittel zu prüfen und der Jahresabschluß im „Amtsblatt zur Wiener Zeitung“ zu veröffentlichen ist.
 (2) Hat eine politische Partei mehrere Rechtsträger errichtet, so darf als Förderungswerber nur ein einziger bezeichnet werden.
+(3) Die unentgeltliche Erbringung von Sachleistungen (§ 1 Abs. 1 Z 2) durch den Rechtsträgers an politische Parteien, an parlamentarische Klubs und Landtagsklubs ist keine Spende gemäß § 2 Z 5 Parteiengesetz 2012.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40162272","since":"2015-01-01","amended_by":"BGBl. I Nr. 40/2014"} -->
@@ -126,7 +127,7 @@ Ihm gehören an:
 (6) § 4 Abs. 3 und § 5 sind sinngemäß anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40245041","since":"2022-07-01","amended_by":"BGBl. I Nr. 84/2022"} -->
+<!-- {"label":"§ 12","id":"NOR40245724","since":"2022-07-29","amended_by":"BGBl. I Nr. 142/2022"} -->
 
 **ABSCHNITT III**
 § 12. (1) § 2 Abs. 3 gilt in den Jahren 1973 bis 1978 mit der Maßgabe, daß bis zu 50 vH der den Rechtsträgern gewährten Förderungsmittel für unbewegliches Vermögen aufgewendet werden dürfen, das der Unterbringung dieser Rechtsträger dient.
@@ -143,6 +144,7 @@ Ihm gehören an:
 (12) § 7 Abs. 5 und 6 in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, tritt mit 1. Mai 2014 in Kraft. § 3 Abs. 2 in der Fassung des genannten Bundesgesetzes tritt mit 1. Juli 2014 in Kraft. § 2 Abs. 1, 2, 4 und 5 sowie § 3 Abs. 1 in der Fassung des genannten Bundesgesetzes treten mit 1. Jänner 2015 in Kraft.
 (13) § 9 Abs. 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 (14) § 9 Abs. 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2021 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft.
+(15) § 5a idF BGBl. I Nr. 142/2022 tritt mit 1. Jänner 2023 in Kraft.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40048074","since":"2004-01-01","amended_by":"BGBl. I Nr. 136/2003"} -->
