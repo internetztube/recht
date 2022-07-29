@@ -411,13 +411,11 @@ Treffen diese Voraussetzungen nicht zu, so sind die infolge der Kürzung einbeha
 (5) Für die Dauer des Beschäftigungsverbots gilt bei der Bemessung der Sonderzahlungen (§ 3 Abs. 3) der durchschnittliche Betrag der Monatsbezüge nach Abs. 2 Z 1 bzw. Abs. 4 als Monatsbezug.
 
 ## § 13e
-<!-- {"label":"§ 13e","id":"NOR40230199","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 13e","id":"NOR40246051","since":"2022-07-29","amended_by":"BGBl. I Nr. 137/2022"} -->
 
 **Ansprüche bei Ausscheiden aus dem Dienst (Urlaubsersatzleistung)**
 § 13e. (1) Der Beamtin oder dem Beamten gebührt anlässlich des Ausscheidens aus dem Dienststand oder aus dem Dienstverhältnis eine Ersatzleistung für den noch nicht verbrauchten Erholungsurlaub, wenn sie oder er nicht unmittelbar in ein anderes Dienstverhältnis zum Bund übernommen wird (Urlaubsersatzleistung).
-(2) Die Urlaubsersatzleistung gebührt nicht
-- 1. für jene Teile des Erholungsurlaubes, die die Beamtin oder der Beamte trotz rechtzeitigem, unmissverständlichem und nachweislichem Hinwirken entsprechend dem § 45 Abs. 1a BDG 1979 durch ihre oder seine Vorgesetzte bzw. ihren oder seinen Vorgesetzten nicht verbraucht hat, es sei denn der Verbrauch war wegen einer Dienstverhinderung durch Krankheit, Unfall oder Gebrechen unmöglich, oder
-- 2. wenn das Dienstverhältnis nach § 20 Abs. 1 Z 3, 3a oder 4 BDG 1979 aufgelöst wurde.
+(2) Die Urlaubsersatzleistung gebührt für jene Teile des Erholungsurlaubes nicht, die die Beamtin oder der Beamte trotz rechtzeitigem, unmissverständlichem und nachweislichem Hinwirken entsprechend dem § 45 Abs. 1a BDG 1979 durch ihre oder seine Vorgesetzte bzw. ihren oder seinen Vorgesetzten nicht verbraucht hat, es sei denn der Verbrauch war wegen einer Dienstverhinderung durch Krankheit, Unfall oder Gebrechen unmöglich.
 (3) Die Urlaubsersatzleistung ist für jedes Kalenderjahr, aus dem ein noch nicht verbrauchter und nicht verfallener Anspruch auf Erholungsurlaub vorhanden ist, gesondert zu bemessen. Das ersatzleistungsfähige Urlaubsausmaß beträgt jenen Teil des Vierfachen der Wochendienstzeit, die dem durchschnittlichen Beschäftigungsausmaß im jeweiligen Kalenderjahr entspricht. Für das laufende Kalenderjahr reduziert sich das ersatzleistungsfähige Urlaubsausmaß entsprechend dem Verhältnis der Dauer der Dienstzeit in diesem Kalenderjahr zum gesamten Kalenderjahr. Für Richterinnen und Richter ist die Wochendienstzeit bei Vollauslastung mit 40 Stunden anzusetzen, bei Teilauslastung mit dem entsprechenden Teil davon.
 (4) Die Urlaubsersatzleistung gebührt für jenen Teil des ersatzleistungsfähigen Urlaubsausmaßes, der nach Abzug des tatsächlich verbrauchten Erholungsurlaubs aus diesem Kalenderjahr verbleibt. Ebenfalls abzuziehen ist die Zeit einer Beurlaubung gemäß § 14 Abs. 7 BDG 1979, es sei denn,
 - 1. die Beamtin oder der Beamte wäre wegen Krankheit, Unfall oder Gebrechen am Dienst verhindert gewesen oder
@@ -439,7 +437,7 @@ Samstage sind nur dann abzuziehen, wenn in der Schule oder den Schulen, an der o
 (9) Eine vor der Kundmachung des Bundesgesetzes BGBl. I Nr. 64/2016 bemessene Urlaubsersatzleistung, bei der die Beträge nach Abs. 5 Z 2 bis 4 nicht in die Bemessungsgrundlage eingerechnet wurden, ist nur auf Antrag neu zu bemessen.
 (10) Auf Antrag einer Beamtin oder eines Beamten ist ihre oder seine Urlaubsersatzleistung neuerlich zu bemessen, wenn
 - 1. über die Urlaubsersatzleistung vor 1. Jänner 2017 rechtskräftig entschieden wurde,
-- 2. aus einem der in Abs. 2 Z 1 und 2 genannten Gründe keine Urlaubsersatzleistung zuerkannt wurde, und
+- 2. aus einem der in Abs. 2 Z 1 bis 3 in der Fassung der 2. Dienstrechts-Novelle 2016, BGBl. I Nr. 119/2016, genannten Gründe keine Urlaubsersatzleistung zuerkannt wurde, und
 - 3. die Beamtin oder der Beamte in den zwölf Wochen vor dem Zeitpunkt des Ausscheidens aus dem Dienst zur Gänze oder teilweise durch Krankheit, Unfall oder Gebrechen an der Ausübung des Dienstes verhindert war.
 
 ## § 14
@@ -492,13 +490,13 @@ erst nach dem ersten Arbeitstag eines Kalendermonats den Dienst wieder an, so ge
 (8) Die Bundesministerin oder der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport hat, soweit ihm eine Mitwirkung bei der Zuerkennung oder Bemessung von Nebengebühren zukommt, dafür zu sorgen, daß eine gleichmäßige Behandlung der Bundesbeamten im Bereich sämtlicher Bundesdienststellen gewährleistet ist.
 
 ## § 15a
-<!-- {"label":"§ 15a","id":"NOR40212221","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 15a","id":"NOR40246052","since":"2022-07-29","amended_by":"BGBl. I Nr. 137/2022"} -->
 
 § 15a. (1) Für Zeiträume, in denen
 - 1. die regelmäßige Wochendienstzeit nach den §§ 50a, 50b, 50e oder 50f BDG 1979 herabgesetzt ist oder
 - 2. der Beamte eine Teilzeitbeschäftigung nach dem MSchG oder nach dem VKG in Anspruch nimmt,
 gebühren dem Beamten abweichend vom § 15 Abs. 2 bis 5 keine pauschalierten Nebengebühren der im § 15 Abs. 1 Z 1 und 3 bis 5 angeführten Art. Laufende pauschalierte Nebengebühren dieser Art erlöschen abweichend vom § 15 Abs. 6 mit dem Wirksamwerden einer Maßnahme nach den Z 1 oder 2.
-(2) Sonstige pauschalierte Nebengebühren gebühren in dem Ausmaß, das sich bei Anwendung des § 15 Abs. 2 bis 5 durch die auf Grund der Herabsetzung der Wochendienstzeit oder der Teilzeitbeschäftigung geänderten Verhältnisse ergibt. Die sich daraus ergebende Verringerung solcher pauschalierter Nebengebühren wird abweichend vom § 15 Abs. 6 für den Zeitraum wirksam, für den die Maßnahme nach Abs. 1 Z 1 oder 2 gilt.
+(2) Sonstige pauschalierte Nebengebühren gebühren in dem Ausmaß, das sich bei Anwendung des § 15 Abs. 2 bis 5 durch die auf Grund der Herabsetzung der Wochendienstzeit oder der Teilzeitbeschäftigung geänderten Verhältnisse ergibt. Die sich daraus ergebende Verringerung solcher pauschalierter Nebengebühren wird abweichend vom § 15 Abs. 6 für den Zeitraum wirksam, für den die Maßnahme nach Abs. 1 Z 1 oder 2 gilt. Dies gilt nicht während einer Wiedereingliederungsteilzeit nach § 50f BDG 1979, die in Folge eines Dienstunfalles oder einer akuten psychischen Belastungsreaktion im Zusammenhang mit einem außergewöhnlichen Ereignis im Zuge der Dienstausübung gewährt wurde. In diesen Fällen gebühren die sonstigen pauschalierten Nebengebühren in ungekürzter Höhe.
 (3) Abs. 1 erster Satz gilt nicht für die Leistung von Journaldiensten gemäß § 155 Abs. 5a BDG 1979. Auf die Bemessung der hiefür gebührenden Journaldienstzulage sind die Grundsätze des § 16 anzuwenden.
 
 ## § 16
@@ -2084,7 +2082,7 @@ gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage, wenn sie
 (Anm.: Abs. 13 aufgehoben durch BGBl. I Nr. 138/1997)
 
 ## § 59a
-<!-- {"label":"§ 59a","id":"NOR40241139","since":"2022-01-01","amended_by":"BGBl. I Nr. 224/2021"} -->
+<!-- {"label":"§ 59a","id":"NOR40246054","since":"2022-07-29","amended_by":"BGBl. I Nr. 137/2022"} -->
 
 § 59a. (1) Klassenlehrern an Volksschulen (Sonderschulklassen) mit mehreren Schulstufen gebührt für die Dauer dieser Verwendung eine Dienstzulage. Die Dienstzulage beträgt für Klassenlehrer
 - 1. an Volksschulklassen (Sonderschulklassen) mit mehreren Schulstufen in mehrklassigen Volksschulen (Sonderschulen), soweit nicht Z 2 anzuwenden ist, 100,3 €,
@@ -2102,7 +2100,7 @@ L 2a 1 oder L 2a 2, die als Praxisschullehrer an Volksschulen ganzjährig mit de
   - a) an Mittelschulen, Sonderschulen oder Polytechnischen Schulen ganzjährig mit der Erteilung praxisschulmäßigen Unterrichts im Umfang des Unterrichts an Praxisschulen betraut sind,
   - b) als Praxisschullehrer an Pädagogischen Hochschulen oder als Religionslehrer an Praxisschulen der Pädagogischen Hochschulen verwendet werden,
   - c) an Berufsschulen mit der Führung einer lehrgangsmäßig oder ganzjährig praxisschulmäßig eingerichteten Berufsschulklasse sowie an berufsbildenden mittleren und höheren Schulen mit der Führung einer ganzjährig praxisschulmäßig eingerichteten Praxisschulklasse betraut sind,
-- 4. Lehrern der Verwendungsgruppe L 2b 1, die an Mittelschulen,, an Polytechnischen Schulen oder an Sonderschulen ganzjährig mit der Erteilung praxisschulmäßigen Unterrichts in den im Rahmen der Ausbildung der Lehrpersonen an Mittelschulen oder Sonderschulen vorgesehenen Gegenständen „Textiles Werken“ und „Ernährung und Haushalt“ oder an Volksschulen ganzjährig mit der Erteilung praxisschulmäßigen Unterrichts in dem im Rahmen der Volksschullehrer-Ausbildung vorgesehenen Gegenstand „Textiles Werken“ jeweils im Umfang des Unterrichts an Praxisschulen betraut sind,
+- 4. Lehrern der Verwendungsgruppe L 2b 1, die an Mittelschulen, an Polytechnischen Schulen oder an Sonderschulen ganzjährig mit der Erteilung praxisschulmäßigen Unterrichts in den im Rahmen der Ausbildung der Lehrpersonen an Mittelschulen oder Sonderschulen vorgesehenen Gegenständen „Textiles Werken“ und „Ernährung und Haushalt“ oder an Volksschulen ganzjährig mit der Erteilung praxisschulmäßigen Unterrichts in dem im Rahmen der Volksschullehrer-Ausbildung vorgesehenen Gegenstand „Textiles Werken“ jeweils im Umfang des Unterrichts an Praxisschulen betraut sind,
 - 5. Lehrern der Verwendungsgruppen
   - a) L 3,
   - b) L 2b 1 und
@@ -2553,6 +2551,18 @@ für jede vorzubereitende Kandidatin oder jeden vorzubereitenden Kandidaten. Abs
 
 **Abgeltung für die individuelle Lernbegleitung**
 § 63c. Für die auf Anordnung der Schulleitung geleistete individuelle Lernbegleitung gemäß § 55c und § 78c des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, gebührt der Lehrperson eine Vergütung. Sie beträgt je abgehaltener Betreuungsstunde 1,5 von Hundert des Referenzbetrages gemäß § 3 Abs. 4.
+
+## § 63d
+<!-- {"label":"§ 63d","id":"NOR40246057","since":"2022-07-29","amended_by":"BGBl. I Nr. 137/2022"} -->
+
+**Abgeltung für Lehrpersonen in der Sommerschule**
+§ 63d. (1) Der Lehrperson gebührt für jede gehaltene Unterrichtsstunde eine Vergütung in der Höhe von 50,0 €. Mit dieser Vergütung sind alle mit der unterrichtlichen Verwendung an der Sommerschule verbundenen Aufgaben abgegolten und es gebührt hierfür keine Sonderzahlung gemäß § 3 Abs. 3.
+(2) Der Schulleitung gebührt für die Leitung der Sommerschule eine Vergütung in der Höhe von
+- 1. 600,0 € bei an der Schule für den Sommerschulunterricht geführten bis zu vier Gruppen an Schülerinnen und Schülern,
+- 2. 800,0 € bei an der Schule für den Sommerschulunterricht geführten fünf bis elf Gruppen an Schülerinnen und Schülern und
+- 3. 1.000,0 € bei an der Schule für den Sommerschulunterricht geführten mehr als elf Gruppen an Schülerinnen und Schülern.
+(3) Der anstelle der Schulleitung die Sommerschule leitenden Lehrperson gebührt anstelle der Schulleitung die für die Leitung der Sommerschule gemäß Abs. 2 vorgesehene Vergütung.
+(4) Die Vergütung gemäß Abs. 2 gebührt in voller Höhe bei zehntägiger Ausübung der Leitung der Sommerschule. Wird die Leitung der Sommerschule an weniger als zehn Tagen ausgeübt, so ist die Vergütung entsprechend der Tagesanzahl zu aliquotieren.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR40212339","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
@@ -5843,7 +5853,7 @@ mit 1. Jänner 2022 um 2,85% und danach um 6,40 € und werden sodann kaufmänni
 § 174a. Soweit dieses Bundesgesetz Mitwirkungsbefugnisse der Bundesregierung oder der Bundesministerin oder des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport bei Rechtsakten anderer Behörden vorsieht, beziehen sich diese nicht auf Rechtsakte der Bundespräsidentin oder des Bundespräsidenten, der Präsidentin oder des Präsidenten des Nationalrates, der Präsidentin oder des Präsidenten des Verfassungsgerichtshofes, der Präsidentin oder des Präsidenten des Verwaltungsgerichtshofes, der Präsidentin oder des Präsidenten des Rechnungshofes und der oder des Vorsitzenden der Volksanwaltschaft.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40244701","since":"2022-06-11","amended_by":"BGBl. I Nr. 81/2022"} -->
+<!-- {"label":"§ 175","id":"NOR40246058","since":"2022-07-29","amended_by":"BGBl. I Nr. 137/2022"} -->
 
 **Inkrafttreten**
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
@@ -6316,7 +6326,7 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 121 Abs. 8 tritt mi
 - 2. § 15 Abs. 2, 2a und 8, § 16a Abs. 3, § 17a Abs. 2, § 17b Abs. 4, § 18 Abs. 2, § 19a Abs. 2, § 19b Abs. 2, § 20a Abs. 2, § 20b Abs. 2, § 20d Abs. 2, § 21b Abs. 2, § 21g Abs. 3 und 4, § 21h Abs. 1, § 22a Abs. 3, Abs. 4 Z 2, Abs. 4a Z 2 und Abs. 5 Z 2, § 24 Abs. 1 und 2, § 24a Abs. 3 und 7, § 24b Abs. 7, § 25 Abs. 1, § 36b Abs. 1a, § 61 Abs. 19, § 61b Abs. 3, § 77a Abs. 1a, § 82 Abs. 3, § 94a Abs. 1a, § 112f Abs. 2, § 112h, § 113b Abs. 1, § 113c Abs. 2, § 171a und § 174a mit 29. Jänner 2020,
 - 3. § 58 Abs. 4 in der Fassung des Art. 2 Z 16 und Abs. 5 Z 1, Z 3 und Z 4, § 59 Abs. 5 Z 2, § 59a Abs. 4 Z 3 lit. a, Z 4 und Z 5, § 59b Abs. 1 in der Fassung des Art. 2 Z 18, Abs. 1a in der Fassung des Art. 2 Z 19, Abs. 2 in der Fassung des Art. 2 Z 18 und Abs. 4 in der Fassung des Art. 2 Z 20, § 60 Abs. 1 Z 1 lit. a, b und c, Z 2 lit. a, b und c sowie Abs. 3 Z 2 in der Fassung des Art 2 Z 16, § 61c Abs. 1 Z 2 in der Fassung des Art 2 Z 16 und § 63b Abs. 2 mit 1. September 2020,
 - 4. § 28 Abs. 1 und 3, § 29 Abs. 2, § 30 Abs. 1, § 31 Abs. 2, § 34 Abs. 1 und 1a, § 40a Abs. 1, § 40b Abs. 2, § 40c Abs. 1, § 48 Abs. 1, § 48a Abs. 1, § 49 Abs. 2 und 2a, § 50 Abs. 3 und 4, § 52 Abs. 1, § 53b Abs. 1, § 54c Abs. 1 und 3, § 54d Abs. 2, § 55 Abs. 1, § 56, § 57 Abs. 2, § 58 Abs. 4 in der Fassung des Art. 2 Z 15a, Abs. 6 und 9, § 59 Abs. 2, § 59a Abs. 1 bis 3 und Abs. 5a Z 2, § 59b Abs. 1 in der Fassung des Art. 2 Z 16j, Abs. 1a in der Fassung des Art. 2 Z 19a, Abs. 2 in der Fassung des Art. 2 Z 19b, Abs. 3, Abs. 4 in der Fassung des Art. 2 Z 20a, Abs. 5 und 6, § 60 Abs. 1a, Abs. 3 in der Fassung des Art. 2 Z 24b und Abs. 4, § 60a Abs. 2, § 61 Abs. 8, § 61a Abs. 1, § 61b Abs. 1, § 61c Abs. 1 in der Fassung des Art. 2 Z 24h, § 61d Abs. 1, § 61e Abs. 1 und 2, § 62 Abs. 2, § 63 Abs. 2, § 63b Abs. 4 und 8, § 65 Abs. 1, § 66 Abs. 1, § 72, § 73 Abs. 2, § 74 Abs. 1, § 74a Abs. 1, § 75 Abs. 1 und 1a, § 81 Abs. 2, § 83 Abs. 1, § 85 Abs. 1, § 86 Abs. 2, § 87 Abs. 2, § 89 Abs. 1, § 91 Abs. 1, § 92 Abs. 1 und 1a, § 98 Abs. 2, § 101 Abs. 2 Z 2 bis Z 6, § 101a Abs. 5, § 109, § 110, § 111 Abs. 2, § 112 Abs. 1, § 115 Abs. 1, § 117a Abs. 2 in der Fassung des Art. 2 Z 27a, § 117b Abs. 2, § 117c Abs. 1 in der Fassung des Art. 2 Z 28a und Abs. 3 in der Fassung des Art. 2 Z 29a, § 117e Abs. 1 in der Fassung des Art. 2 Z 29b und Abs. 1a, § 118 Abs. 3, 4 und 5, § 120 Abs. 1, § 123 Abs. 2, § 124 Abs. 2, § 130, § 131 Abs. 1 und Abs. 2 Z 1, § 138 Z 3, § 140 Abs. 1 und 3, § 141, § 142 Abs. 1, § 143 Abs. 1, § 150, § 151 Abs. 1, § 152 Abs. 1, § 153 Abs. 2, § 164 Abs. 1 und § 170a samt Überschrift mit 1. Jänner 2021,
-- 5. § 12 Abs. 3 und der Entfall des § 12 Abs. 5 letzter Satz mit 1. Jänner 2021; § 12 Abs. 3 und 5 in der Fassung der Dienstrechts-Novelle 2020, BGBl. I Nr. 153/2020, ist auf Beamtinnen und Beamte anzuwenden, deren Dienstverhältnis nach dem 31. Dezember 2020 begründet wird,
+- 5. § 12 Abs. 3 und der Entfall des § 12 Abs. 5 letzter Satz mit 1. Jänner 2021; § 12 Abs. 3 und 5 in der Fassung der Dienstrechts-Novelle 2020, BGBl. I Nr. 153/2020, ist auf Beamtinnen und Beamte anzuwenden, deren anrechenbare Vordienstzeiten erstmalig oder erneut festzustellen sind und die nicht nach § 169c Abs. 1 übergeleitet wurden,
 - 6. § 13d samt Überschrift mit 1. Jänner 2021; § 13d in der Fassung der Dienstrechts-Novelle 2020, BGBl. I Nr. 153/2020, ist auf Beamtinnen anzuwenden, deren erstes Beschäftigungsverbot anlässlich der jeweiligen Schwangerschaft nach dem 31. Dezember 2020 eintritt,
 - 7. § 54d Abs. 5 und 5a sowie § 59c Abs. 4 mit 1. September 2021,
 - 8. § 12 Abs. 2 Z 1a, § 13e Abs. 10 Z 2, § 23b Abs. 1 Z 1, § 23c Abs. 1 Z 1 und Abs. 2, § 57 Abs. 9, § 59b Abs. 1 Z 1 und Z 2 jeweils in der Fassung des Art. 2 Z 17, § 113j samt Überschrift, § 169f Abs. 8, § 169g Abs. 3 Z 3 und § 169h Abs. 1 und 4 sowie der Entfall von § 169h Abs. 2 und 3 mit dem der Kundmachung folgenden Tag.
@@ -6325,6 +6335,13 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 121 Abs. 8 tritt mi
 - 1. § 54d Abs. 5 mit 1. Oktober 2021,
 - 2. § 12k samt Überschrift, § 28 Abs. 1 und 3, § 29 Abs. 2, § 30 Abs. 1, § 31 Abs. 2, § 34 Abs. 1 und 1a, § 40a Abs. 1, § 40b Abs. 2, § 40c Abs. 1, § 48 Abs. 1, § 48a Abs. 1, § 49 Abs. 2 und 2a, § 50 Abs. 3 und 4, § 52 Abs. 1, § 53b Abs. 1, § 54c Abs. 1 und 3, § 54d Abs. 2, § 55 Abs. 1, § 56, § 57 Abs. 2, § 58 Abs. 4, 6 und 9, § 59 Abs. 2, § 59a Abs. 1 bis 3 und Abs. 5a Z 2, § 59b, § 60 Abs. 1a, 3 und 4, § 60a Abs. 2, § 61 Abs. 8, § 61a Abs. 1, § 61b Abs. 1, § 61c Abs. 1, § 61d Abs. 1, § 61e Abs. 1 und 2, § 62 Abs. 2, § 63 Abs. 2, § 63b Abs. 4 und 8, § 65 Abs. 1, § 66 Abs. 1, § 72, § 73 Abs. 2, § 74 Abs. 1, § 74a Abs. 1, § 75 Abs. 1 und 1a, § 81 Abs. 2, § 83 Abs. 1, § 85 Abs. 1, § 86 Abs. 2, § 87 Abs. 2, § 89 Abs. 1, § 91 Abs. 1, § 92 Abs. 1 und 1a, § 98 Abs. 2, § 101 Abs. 2, § 101a Abs. 5, § 109, § 110, § 111 Abs. 2, § 112 Abs. 1, § 115 Abs. 1, § 117a Abs. 2, § 117b Abs. 2, § 117c Abs. 1 und 3, § 117e Abs. 1 und 1a, § 118 Abs. 3, 4 und 5, § 120 Abs. 1, § 123 Abs. 2, § 124 Abs. 2, § 130, § 131 Abs. 1 und 2, § 138 Z 3, § 140 Abs. 1 und 3, § 141, § 142 Abs. 1, § 143 Abs. 1, § 150, § 151 Abs. 1, § 152 Abs. 1, § 153 Abs. 2, § 164 Abs. 1, § 170a samt Überschrift mit 1. Jänner 2022.
 (105) § 12k Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2022 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(105) In der Fassung der Dienstrechts-Novelle 2022, BGBl. I Nr. 137/2022, treten in Kraft:
+- 1. § 169f Abs. 1 Z 3 und der Entfall der Z 4 sowie Abs. 2 mit 1. Jänner 2004; Beamtinnen und Beamte, die nur deshalb nicht nach § 169f Abs. 1 neu einzustufen waren, weil die entfallene Z 4 auf sie zutraf, sind mit der Maßgabe neu einzustufen, dass als ihr Besoldungsdienstalter gemäß § 169c jenes Besoldungsdienstalter gilt, das sich bei einer Überleitung unter Zugrundelegung des letzten Vorrückungsstichtags, der unter Ausschluss der vor Vollendung des 18. Lebensjahres zurückgelegten Zeiten festgesetzt wurde, ergibt;
+- 2. § 169f Abs. 6b mit 1. Jänner 2004;
+- 3. § 34 Abs. 1 und § 92 Abs. 1 mit 5. April 2022;
+- 4. § 12a Abs. 4 und 4a mit 1. Juli 2022; auf die Beamtin oder den Beamten, deren oder dessen Vorbildungsausgleich anlässlich einer bis zum Ablauf des 30. Juni 2022 erfolgten Ernennung oder eines bis dahin erlangten Studienabschlusses zu bemessen ist, ist § 12a weiterhin in der bis dahin geltenden Fassung anzuwenden, sofern sie oder er nicht die Anwendung der geltenden Fassung beantragt; die beantragte Bemessung nach der geltenden Fassung wird mit dem Monatsersten der Antragstellung wirksam;
+- 5. § 12e Abs. 4 und § 59b Abs. 1 mit 1. September 2022;
+- 6. § 13e Abs. 2 und 10 Z 2, § 15a Abs. 2, § 59a Abs. 4 Z 4 und § 63d samt Überschrift mit dem der Kundmachung folgenden Tag.
 (________________
 Anm. 1: Endtermin verlängert:
 gemäß BGBl. II Nr. 136/2021 bis zum Ablauf des 31.5.2021);
