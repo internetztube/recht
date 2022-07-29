@@ -780,7 +780,7 @@ so gebührt ein Erholungsurlaub, soweit er noch nicht verbraucht worden ist, in 
 (2) Konnte ein Vertragsbediensteter wegen einer solchen abändernden Verfügung den Erholungsurlaub nicht zum festgesetzten Tag antreten oder ist der Vertragsbedienstete aus dem Urlaub zurückberufen worden, sind ihm die hiedurch entstandenen unvermeidlichen Mehrauslagen zu ersetzen, soweit sie nicht gemäß § 15 der Reisegebührenvorschriften 1955 zu ersetzen sind. Die Ersatzpflicht umfaßt auch die entstandenen unvermeidlichen Mehrauslagen für die mit ihm im gemeinsamen Haushalt lebenden nahen Angehörigen im Sinne des § 29f Abs. 2, wenn ihnen ein Urlaubsantritt oder eine Fortsetzung des Urlaubes ohne den Vertragsbediensteten nicht zumutbar ist.
 
 ## § 28b
-<!-- {"label":"§ 28b","id":"NOR40185707","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 28b","id":"NOR40246076","since":"2022-07-29","amended_by":"BGBl. I Nr. 137/2022"} -->
 
 **Ansprüche bei Beendigung des Dienstverhältnisses**
 § 28b. (1) Dem Vertragsbediensteten gebührt für das Kalenderjahr, in dem das Dienstverhältnis endet, zum Zeitpunkt der Beendigung des Dienstverhältnisses eine Ersatzleistung als Abgeltung für den der Dauer der Dienstzeit in diesem Kalenderjahr im Verhältnis zum gesamten Kalenderjahr entsprechenden Erholungsurlaub. Bereits verbrauchter Erholungsurlaub dieses Kalenderjahres ist auf das aliquote Urlaubsausmaß anzurechnen.
@@ -790,7 +790,8 @@ so gebührt ein Erholungsurlaub, soweit er noch nicht verbraucht worden ist, in 
 - 3. ein allfälliger Kinderzuschuss und
 - 4. die pauschalierten Nebengebühren und Vergütungen, die auch während eines Erholungsurlaubes gebührt hätten.
 Die Ersatzleistung gebührt in dem Ausmaß der Bemessungsbasis, das dem Verhältnis des aliquoten Urlaubsausmaßes unter Anrechnung bereits verbrauchten Erholungsurlaubs gemäß Abs. 1 zum vollen Urlaubsausmaß entspricht.
-(3) Eine Ersatzleistung gebührt nicht, wenn der Vertragsbedienstete ohne wichtigen Grund vorzeitig austritt oder in ein öffentlich-rechtliches Dienstverhältnis zum Bund übernommen wird.
+(2a) Im Fall der Beendigung des Dienstverhältnisses durch unberechtigten vorzeitigen Austritt sind die Abs. 1 und 2 mit der Maßgabe anzuwenden, dass für die Ermittlung der Ersatzleistung anstelle des für das Kalenderjahr gebührenden gesamten Erholungsurlaubs das Vierfache der Wochendienstzeit, die dem durchschnittlichen Beschäftigungsausmaß im betreffenden Kalenderjahr entspricht, zugrunde zu legen ist.
+(3) Eine Ersatzleistung gebührt nicht, wenn der Vertragsbedienstete in ein öffentlich-rechtliches Dienstverhältnis zum Bund übernommen wird.
 (4) Bei einem bereits erfolgten Verbrauch des Erholungsurlaubes über das aliquote Ausmaß hinaus sind die zuviel empfangenen Leistungen von der oder dem Vertragsbediensteten nicht rückzuerstatten, außer bei Beendigung des Dienstverhältnisses durch
 - 1. unberechtigten vorzeitigen Austritt oder
 - 2. verschuldete Entlassung.
@@ -801,7 +802,7 @@ Die Ersatzleistung gebührt in dem Ausmaß der Bemessungsbasis, das dem Verhält
 - 3. Kündigung durch den Dienstgeber oder
 - 4. einvernehmliche Auflösung,
 ist der Berechnung der Ersatzleistung im Sinne des Abs. 2 jenes Beschäftigungsausmaß zugrunde zu legen, das in dem Kalenderjahr, in dem der Urlaubsanspruch entstanden ist, für den Vertragsbediensteten überwiegend maßgebend war.
-(7) Die Ersatzleistung nach den Abs. 1, 2, 5 und 6 gebührt den Erben, wenn das Dienstverhältnis durch Tod des Vertragsbediensteten endet.
+(7) Die Ersatzleistung nach den Abs. 1, 2, 2a, 5 und 6 gebührt den Erben, wenn das Dienstverhältnis durch Tod des Vertragsbediensteten endet.
 (8) Eine vor der Kundmachung des Bundesgesetzes BGBl. I Nr. 64/2016 bemessene Urlaubsersatzleistung, bei der die Beträge nach Abs. 2 Z 2 bis 4 nicht in die Bemessungsbasis eingerechnet wurden, ist nur auf Antrag neu zu bemessen.
 
 ## § 29
@@ -1212,11 +1213,11 @@ so gilt das Dienstverhältnis mit dem Zeitpunkt des Eintritts der Rechtskraft de
 (3) Auf Verwaltungspraktikanten ist, soweit in diesem Abschnitt nicht anderes bestimmt ist, der Abschnitt I mit Ausnahme von § 4 Abs. 4, §§ 6 bis 6b, § 7a, §§ 8a bis 15a, § 17, § 19, § 20, soweit er sich auf die §§ 49 bis 50e BDG 1979 bezieht, §§ 20a bis 23, § 24 Abs. 2, 3 und 9, § 24a, §§ 25 bis 27c, § 27e Abs. 2 und 4, § 27f, § 28b Abs. 1 bis 3 und 5 bis 8, §§ 29 bis 29k, § 29o, § 30, §§ 32 bis 33a und § 36 anzuwenden. § 18 ist mit der Maßgabe anzuwenden, dass an die Stelle des Monatsentgelts der Ausbildungsbeitrag tritt.
 
 ## § 36b
-<!-- {"label":"§ 36b","id":"NOR40220540","since":"2019-12-28","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 36b","id":"NOR40246077","since":"2022-07-29","amended_by":"BGBl. I Nr. 137/2022"} -->
 
 **Rechte des Verwaltungspraktikanten**
 § 36b. (1) Der Verwaltungspraktikantin oder dem Verwaltungspraktikanten gebührt für die Dauer der ordnungsgemäßen Teilnahme am Verwaltungspraktikum ein monatlicher Ausbildungsbeitrag. Dieser beträgt in den ersten drei Monaten als Verwaltungspraktikantin oder Verwaltungspraktikant 50% und in darüber hinausgehenden Zeiträumen 100% des Monatsentgelts einer Vertragsbediensteten oder eines Vertragsbediensteten während der Ausbildungsphase (§ 72 Abs. 1) der Entlohnungsgruppe v1, v2, v3 oder v4, jeweils Entlohnungsstufe 1. Die Zuordnung ist bei entsprechender Verwendung folgendermaßen vorzu-nehmen:
-- 1. Absolventinnen und Absolventen eines Diplom-, Bachelor-, Master- oder Doktoratsstudiums gemäß § 87 Abs. 1 des Universitätsgesetzes 2002 und Absolventinnen und Absolventen eines Fachhochschul-Bachelorstudienganges, Fachhochschul-Masterstudienganges oder eines Fachhochschul-Diplomstudienganges gemäß § 6 Abs. 2 des Fachhochschul-Studiengesetzes zur Entlohnungsgruppe v1,
+- 1. Absolventinnen und Absolventen eines Diplom-, Bachelor-, Master- oder Doktoratsstudiums gemäß § 87 Abs. 1 des Universitätsgesetzes 2002 und Absolventinnen und Absolventen eines Fachhochschul-Bachelorstudienganges, Fachhochschul-Masterstudienganges oder eines Fachhochschul-Diplomstudienganges gemäß § 6 Abs. 2 des Fachhochschulgesetzes zur Entlohnungsgruppe v1,
 - 2. Absolventinnen und Absolventen einer höheren Schule (Reife- und Diplomprüfung bzw. Reife-prüfung) zur Entlohnungsgruppe v2,
 - 3. Absolventinnen und Absolventen einer mittleren Schule oder nach Erlernung eines Lehrberufes zur Entlohnungsgruppe v3 und
 - 4. sonstige Verwaltungspraktikantinnen und Verwaltungspraktikanten zur Entlohnungsgruppe v4.
@@ -1375,7 +1376,7 @@ hat. Die Verlängerung des Dienstverhältnisses über die Dauer der Induktionsph
 - 3. für diese Tätigkeit auf Grund ihrer bisherigen Verwendung insbesondere in den Bereichen Team- und Personalentwicklung sowie auf Grund ihrer Kommunikationsfähigkeit besonders geeignet sind.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40220543","since":"2019-12-28","amended_by":"BGBl. I Nr. 112/2019"} -->
+<!-- {"label":"§ 40","id":"NOR40249682","since":"2022-07-29","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Ausbildungsphase**
 § 40. (1) Vertragslehrpersonen, die die Voraussetzungen für die Zuordnung in die Entlohnungsgruppe pd gemäß § 38 Abs. 3 (allenfalls in Verbindung mit § 38 Abs. 4 und 5) oder gemäß § 38 Abs. 3a (allenfalls in Verbindung mit § 38 Abs. 4) oder gemäß § 38 Abs. 11 erfüllen, beginnen ihr Dienstverhältnis mit der Ausbildungsphase.
@@ -1769,6 +1770,34 @@ an Dienstleistung entfallen.
 (2) § 63b Abs. 4 bis 8 GehG ist auf Vertragslehrpersonen mit der Maßgabe anzuwenden, dass
 - 1. gemäß Abs. 4 für jede Monatswochenstunde 225,0 € gebührt und
 - 2. der Zuschlag gemäß Abs. 8 28,7 € beträgt.
+
+## § 47c
+<!-- {"label":"§ 47c","id":"NOR40246086","since":"2022-07-29","amended_by":"BGBl. I Nr. 137/2022"} -->
+
+**Verwendung von Lehrpersonen in der Sommerschule**
+§ 47c. (1) Die Verwendung einer Vertragslehrperson in der Sommerschule setzt eine freiwillige, unter Angabe der für die Unterrichtserteilung vorgesehenen Schulen bei der zuständigen Personalstelle abzugebende, verbindliche Anmeldung voraus. Sofern eine Vertragslehrperson anstelle der Vergütung gemäß Abs. 4 eine Verminderung der Unterrichtsverpflichtung im nächstfolgenden Unterrichtsjahr um die in der Sommerschule geleisteten Stunden in Anspruch nehmen will, hat sie das bereits in der verbindlichen Anmeldung anzugeben. Für diese Einrechnung in die Unterrichtsverpflichtung entsprechen 36 geleistete Unterrichtsstunden einer Wochenstunde der Unterrichtsverpflichtung.
+(2) Die Vertragslehrperson unterliegt für die Dauer der Verwendung in der Sommerschule und nach Maßgabe der für die Sommerschule festgelegten Aufgaben den für die Unterrichtserteilung geltenden Pflichten und den sonstigen sich aus der lehramtlichen Stellung ergebenden Obliegenheiten.
+(3) Im Rahmen der Verwendung an der Sommerschule gilt der Standort der Sommerschule als Dienstort.
+(4) Der Vertragslehrperson gebührt für jede gehaltene Unterrichtsstunde eine Vergütung in der Höhe von 50,0 €. Mit dieser Vergütung sind alle mit der unterrichtlichen Verwendung an der Sommerschule verbundenen Aufgaben abgegolten und es gebührt hierfür keine Sonderzahlung gemäß § 8a Abs. 2.
+(5) Die Schulleitung der Schule, an welcher der Sommerschulunterricht stattfindet, ist Vorgesetzte oder Vorgesetzter der an der Sommerschule eingesetzten Lehrpersonen. Sie hat in Bezug auf die der Sommerschule zugrundeliegende Zielsetzung bezüglich der an der Sommerschule verwendeten Lehrpersonen und des sonstigen an der Sommerschule verwendeten Personals die der Schulleitung obliegenden Pflichten wahrzunehmen. Ihr obliegt weiters die Aufsicht über die an der Sommerschule im Rahmen ihrer schulpraktischen Ausbildung verwendeten Studierenden.
+(6) Der Schulleitung gebührt für die Leitung der Sommerschule eine Vergütung in der Höhe von
+- 1. 600 € bei an der Schule für den Sommerschulunterricht geführten bis zu vier Gruppen an Schülerinnen und Schülern,
+- 2. 800 € bei an der Schule für den Sommerschulunterricht geführten fünf bis elf Gruppen an Schülerinnen und Schülern und
+- 3. 1.000 € bei an der Schule für den Sommerschulunterricht geführten mehr als elf Gruppen an Schülerinnen und Schülern.
+Die Vergütung gebührt in voller Höhe bei zehntägiger Ausübung der Leitung der Sommerschule. Wird die Leitung der Sommerschule an weniger als zehn Tagen ausgeübt, so ist die Vergütung entsprechend der Tagesanzahl zu aliquotieren.
+(7) Die Schulleitung darf die Leitung der Sommerschule an eine sich zur Übernahme der Leitung der Sommerschule bereit erklärende für diese Tätigkeit geeignete Lehrperson übertragen. Die Schulleitung hat diese Übertragung spätestens sechs Wochen vor Beginn der Sommerschule der zuständigen Schulbehörde anzuzeigen.
+(8) Die gemäß Abs. 7 die Leitung der Sommerschule übernehmende Vertragslehrperson hat die der Schulleitung im Rahmen der Sommerschule obliegenden Aufgaben wahrzunehmen und es gebührt ihr hierfür anstelle der Schulleitung die für die Leitung der Sommerschule gemäß Abs. 6 vorgesehene Vergütung. Eine zusätzliche Unterrichtserteilung ist insoweit zulässig als dadurch die Wahrnehmung der Aufgaben der Schulleitung nicht beeinträchtigt wird.
+(9) Abs. 1 bis 8 finden auf die im Rahmen der Sommerschule verwendeten Vertragslehrpersonen nach Abschnitt VIII, 3. Unterabschnitt sinngemäß Anwendung.
+
+## § 47d
+<!-- {"label":"§ 47d","id":"NOR40246087","since":"2022-07-29","amended_by":"BGBl. I Nr. 137/2022"} -->
+
+**Lehramtliche Verwendung von Studierenden oder Absolventinnen und Absolventen eines Lehramtsstudiums in der Sommerschule**
+§ 47d. (1) Studierende oder Absolventinnen und Absolventen eines Lehramtsstudiums sind im Rahmen eines vertraglichen Lehrpersonendienstverhältnisses zu verwenden. Als Beginn des Dienstverhältnisses ist der erste Schultag der Unterrichtstätigkeit in der Sommerschule und als Ende der letzte Werktag der Verwendung in der Sommerschule zu vereinbaren.
+(2) § 47c Abs. 2 ist anzuwenden.
+(3) Abweichend von § 37a hat die zuständige Personalstelle vor der Zuweisung der Studierenden oder der Absolventinnen und Absolventen zur Unterrichtserteilung in der Sommerschule die Anzahl an verfügbaren Verwendungen in geeigneter Weise bekanntzumachen. Für die Auswahl durch die Bildungsdirektion findet § 203h Abs. 2 BDG 1979 Anwendung.
+(4) Den Studierenden oder den Absolventinnen und Absolventen gebührt für die Verwendung in der Sommerschule je vereinbarte Wochenstunde eine Vergütung in Höhe von 30,0 €. Damit sind alle Ersatzleistungen und Sonderzahlungen abgegolten.
+(5) Auf Studierende oder Absolventinnen und Absolventen gemäß Abs. 1 ist, soweit § 47d nicht anderes bestimmt, Abschnitt I anzuwenden, ausgenommen § 4 Abs. 4 und 7, § 5 Abs. 3, § 8a, § 15, § 19, § 22, § 26, § 28b, §§ 29g bis 29j sowie § 30a. Nicht anzuwenden sind jene Bestimmungen des Abschnittes I, die sich ausschließlich auf Vertragsbedienstete anderer Entlohnungsschemata beziehen und §§ 39 bis 40, § 46a und § 46e.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40197774","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -4280,7 +4309,7 @@ ist mit Zustimmung der Bundesministerin oder des Bundesministers für Kunst, Kul
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40244703","since":"2022-06-11","amended_by":"BGBl. I Nr. 81/2022"} -->
+<!-- {"label":"§ 100","id":"NOR40246095","since":"2022-07-29","amended_by":"BGBl. I Nr. 137/2022"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 100. (1) Es treten in Kraft:
@@ -4638,7 +4667,7 @@ Die im Bundesgesetz BGBl. I Nr. 32/2015 und im Bundesgesetz BGBl. I Nr. 65/2015 
 - 5. § 58d Abs. 9 mit 1. Oktober 2020,
 - 6. § 11 Abs. 1, § 14 Abs. 1, § 20a Abs. 6 Z 1, § 22 Abs. 2, § 29f Abs. 4 Z 2, § 29o Abs. 1, Abs. 2 in der Fassung des Art. 3 Z 13 und Abs. 3, § 46 Abs. 1, § 46a Abs. 8 und Abs. 10 bis 11a, § 46b Abs. 3, § 46c Abs. 2, § 46e Abs. 2, § 46f, § 47 Abs. 4, § 47a, § 47b Abs. 2, § 48a Abs. 1 und 3, § 48o Abs. 3 und 5, § 48p Abs. 2, § 48v Abs. 1, § 48w Abs. 1, § 49q Abs. 1 und 1a, § 49v Abs. 1, § 54a Abs. 4 und 4a, § 54e Abs. 1, § 56, § 56e Abs. 1, § 61, § 71 Abs. 1 und 2, § 72 Abs. 1 und 2, § 73 Abs. 2, § 74 Abs. 2, § 90a Abs. 5, § 90e Abs. 1, § 90o in der Fassung des Art. 3 Z 47a, § 90p Abs. 2, Abs. 3 bis 5 jeweils in der Fassung des Art. 3 Z 48a und Abs. 6 bis 9, § 90q Abs. 1, Abs. 1a in der Fassung des Art. 3 Z 48b und Abs. 2, § 90r Abs. 1 sowie § 95 Abs. 1 und 2 mit 1. Jänner 2021,
 - 7. § 24b Abs. 2 mit 1. Jänner 2021; § 24b Abs. 2 ist auf Vertragsbedienstete anzuwenden, deren erstes Beschäftigungsverbot anlässlich der jeweiligen Schwangerschaft nach dem 31. Dezember 2020 eintritt,
-- 8. § 26 Abs. 3 und § 46 Abs. 3 sowie der Entfall des § 26 Abs. 5 letzter Satz mit 1. Jänner 2021; § 26 Abs. 3 und 5 sowie § 46 Abs. 3 in der Fassung der Dienstrechts-Novelle 2020, BGBl. I Nr. 153/2020, ist auf Vertragsbedienstete anzuwenden, deren Dienstverhältnis nach dem 31. Dezember 2020 begründet wird,
+- 8. § 26 Abs. 3 und § 46 Abs. 3 sowie der Entfall des § 26 Abs. 5 letzter Satz mit 1. Jänner 2021; § 26 Abs. 3 und 5 sowie § 46 Abs. 3 in der Fassung der Dienstrechts-Novelle 2020, BGBl. I Nr. 153/2020, ist auf Vertragsbedienstete anzuwenden, deren anrechenbare Vordienstzeiten erstmalig oder erneut festzustellen sind und die nicht nach § 94a Abs. 1 übergeleitet wurden,
 - 9. § 48e Abs. 9 mit 1. April 2021,
 - 10. § 46e Abs. 1a, § 48n Abs. 2 Z 3, § 48p Abs. 5 und 5a, § 90o samt Überschrift in der Fassung des Art. 3 Z 48 und Anlage 2 zu § 38 Abs. 4a mit 1. September 2021,
 - 11. § 4b Abs. 1, § 5c Abs. 6, § 26 Abs. 2 Z 1a, § 29l, § 29o Abs. 8, § 37 Abs. 12, § 37a Abs. 2, § 39 Abs. 14, § 39a Abs. 4 Z 3, die Überschrift zu § 42a, § 42a Abs. 9 und 10, § 43a Abs. 3 und 5, § 48d Abs. 6, § 48e Abs. 7, § 48g Abs. 2 Z 3, die Überschrift zu § 48m, § 48m Abs. 1 und 2, § 90a Abs. 2, § 94b Abs. 8, § 94c Abs. 3 Z 3, § 94d Abs. 1 und 4, der den 6. Unterabschnitt samt Überschrift betreffende Eintrag im Inhaltsverzeichnis und der 6. Unterabschnitt samt Überschrift (§ 94e) sowie der Entfall des § 94d Abs. 2 und 3 mit dem der Kundmachung folgenden Tag.
@@ -4649,6 +4678,19 @@ Die im Bundesgesetz BGBl. I Nr. 32/2015 und im Bundesgesetz BGBl. I Nr. 65/2015 
 - 1. Die den § 29p und den § 95 betreffenden Einträge im Inhaltsverzeichnis, § 11 Abs. 1, § 14 Abs. 1, § 22 Abs. 2, § 29p samt Überschrift, § 46 Abs. 1, § 46a Abs. 8 bis 11a, § 46b Abs. 3, § 46c Abs. 2, § 46e Abs. 2, § 46f, § 47 Abs. 4, § 47a, § 47b Abs. 2, § 48o Abs. 3 und 5, § 48p Abs. 2, § 48v Abs. 1, § 48w Abs. 1, § 49q Abs. 1 und 1a, § 49v Abs. 1, § 54a Abs. 4 und 4a, § 54e Abs. 1, § 56, § 56e Abs. 1, § 61, § 71 Abs. 1 und 2, § 72 Abs. 1 und 2, § 73 Abs. 2, § 74 Abs. 2, § 90e Abs. 1, § 90o Abs. 2, § 90p Abs. 2 bis 9, § 90q, § 90r Abs. 1 sowie § 95 Abs. 1 und 2 mit 1. Jänner 2022,
 - 2. § 40 Abs. 5 mit 1. September 2022.
 (99) § 29p Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2022 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(100) In der Fassung der Dienstrechts-Novelle 2022, BGBl. I Nr. 137/2022, treten in Kraft:
+- 1. § 94b Abs. 1 Z 3 und der Entfall der Z 4 sowie Abs. 2 mit 1. Jänner 2004; Vertragsbedienstete, die nur deshalb nicht nach § 94b Abs. 1 neu einzustufen waren, weil die entfallene Z 4 auf sie zutraf, sind mit der Maßgabe neu einzustufen, das als ihr Besoldungsdienstalter gemäß § 94a Abs. 1 in Verbindung mit § 169c GehG jenes Besoldungsdienstalter gilt, dass sich bei einer Überleitung unter Zugrundelegung des letzten Vorrückungsstichtags, der unter Ausschluss der vor Vollendung des 18. Lebensjahres zurückgelegten Zeiten festgesetzt wurde, ergibt,
+- 2. § 15 Abs. 4 und 4a mit 1. Juli 2022; auf die Vertragsbedienstete oder den Vertragsbediensteten, deren oder dessen Vorbildungsausgleich anlässlich einer bis zum Ablauf des 30. Juni 2022 erfolgten Einreihung oder eines bis dahin erlangten Studienabschlusses zu bemessen ist, ist § 15 weiterhin in der bis dahin geltenden Fassung anzuwenden, sofern sie oder er nicht die Anwendung der geltenden Fassung beantragt; die beantragte Bemessung nach der geltenden Fassung wird mit dem Monatsersten der Antragstellung wirksam;
+- 3. § 90h Abs. 3 und § 90k samt Überschrift sowie der Entfall des § 90h Abs. 1 zweiter Satz mit 1. August 2022;
+- 4. § 38 Abs. 2 bis 8 sowie 11 bis 15, § 38a Abs. 2 und 3, § 39, § 39a Abs. 1 bis 6, § 40 Abs. 1 und 2 sowie Abs. 4, § 46 Abs. 6 und 7, § 48 samt Überschrift, § 90q Abs. 1 und § 100 Abs. 99 mit 1. September 2022;
+- 5. die die §§ 47c und 47d betreffenden Einträge im Inhaltsverzeichnis, § 28b Abs. 2a, 3 und 7, § 36b Abs. 1 Z 1, § 40 Abs. 3, § 47c samt Überschrift und § 47d samt Überschrift mit dem der Kundmachung folgenden Tag.
+(101) Die Verpflichtung zur Absolvierung des Auswahlverfahrens vor der Zertifizierungskommission gemäß § 38 Abs. 5 gilt erstmals für Anstellungen für das Schuljahr 2023/24.
+(102) Vertragslehrpersonen, die die Induktionsphase gemäß § 39 in der Fassung des Bundesgesetzes BGBl. I Nr. 211/2013 vor dem Schuljahr 2022/23 bereits angetreten und noch nicht abgeschlossen haben, setzen die Induktionsphase ab dem 1. September 2022 nach § 39 und § 39a in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2022 unter Anrechnung der bereits absolvierten Induktionszeiten und Berücksichtigung der für diese Zeiten abzugebenden Beurteilung fort.
+(103) Gemäß § 38 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017 aufgenommene Vertragslehrpersonen, die das gemäß § 38 Abs. 3a Z 3 vorgeschriebene Masterstudium im Ausmaß von 120 ECTS-Anrechnungspunkten vor dem 1. September 2022 noch nicht begonnen haben, haben die vorgesehene pädagogisch-didaktische Ausbildung über 90 ECTS-Anrechnungspunkte bis zum Ablauf des 31. August 2027 erfolgreich zu absolvieren.
+(104) Vertragslehrpersonen, deren Dienstverhältnis mit Beginn des Schuljahres 2022/23 oder zu einem späteren Zeitpunkt des Schuljahres 2022/23 beginnt, haben die einführenden Lehrveranstaltungen gemäß § 38 Abs. 12 im Laufe des Schuljahres 2022/23 zu absolvieren.
+(105) Im Rahmen der Sommerschule 2022 hat die Schulleitung die Übertragung der Leitung der Sommerschule an eine Vertragslehrperson gemäß § 47c Abs. 7 spätestens zwei Wochen vor Beginn der Sommerschule der zuständigen Schulbehörde anzuzeigen.
+(106) Für Vertragslehrpersonen, die sich im Schuljahr 2022/23 in der Induktionsphase befinden, ist eine Heranziehung für die Wahrnehmung der Funktion einer Klassenvorständin oder eines Klassenvorstandes auch dann zulässig, wenn dies aus organisatorischen Gründen unbedingt erforderlich ist.
+(107) Solange trotz Ausschreibung der Planstelle geeignete Personen für die Verwendung in der individuellen Lernzeit oder im Freizeitteil im Rahmen der Tagesbetreuung an allgemein bildenden höheren Schulen nicht gefunden werden, dürfen mit der Zustimmung der Vertragslehrperson bis zum Schuljahr 2024/2025 abweichend von § 40a Abs. 2 Z 1 auch Vertragslehrpersonen im Entlohnungsschema pd für höchstens vier zu haltende Wochenstunden in der individuellen Lernzeit oder dem Freizeitteil eingesetzt werden. Betreffend die Einrechnung in die Unterrichtsverpflichtung ist § 40a Abs. 19 Z 4 sinngemäß anzuwenden.
 (________________
 Anm. 1: Endtermin verlängert:
 gemäß BGBl. II Nr. 136/2021 bis zum Ablauf des 31.5.2021);
