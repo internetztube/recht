@@ -450,7 +450,7 @@ Liegt ein Überwiegen im Sinne der Z 1 oder 2 nicht vor, besteht die Bezugsberec
 (7) Das Bundesamt für Soziales und Behindertenwesen ist ermächtigt, die in Abs. 6 Z 1 angeführten Datenarten im Einzelfall aus der Anwendung Pflegegeldinformation – PFIF des Dachverbandes der Sozialversicherungsträger abzufragen.
 
 ## § 21b
-<!-- {"label":"§ 21b","id":"NOR40241447","since":"2022-07-01","amended_by":"BGBl. I Nr. 251/2021"} -->
+<!-- {"label":"§ 21b","id":"NOR40245789","since":"2022-07-29","amended_by":"BGBl. I Nr. 129/2022"} -->
 
 § 21b. (1) Zum Zweck der Unterstützung der 24-Stunden-Betreuung pflegebedürftiger Personen im Sinne des HBeG können nach Maßgabe der dafür zur Verfügung stehenden Mittel aus dem Unterstützungsfonds für Menschen mit Behinderung (§ 22 des Bundesbehindertengesetzes) Zuwendungen an pflegebedürftige Personen oder deren Angehörige gewährt werden.
 (2) Voraussetzungen für die Gewährung einer Zuwendung sind:
@@ -480,7 +480,8 @@ Eine dieser Voraussetzungen muss ab 1. Jänner 2009 erfüllt sein. Von der Vorau
   - i) Kontaktdaten (Meldeadresse, Telefonnummer, E-Mailadresse),
   - j) Kontodaten,
   - k) Höhe des Nettoeinkommens,
-  - l) Angabe etwaiger Unterhaltsverpflichtungen;
+  - l) Angabe etwaiger Unterhaltsverpflichtungen,
+  - m) Geschlecht;
 - 2. personenbezogene Daten des Förderwerbers, sofern er nicht mit der Person des Pflegebedürftigen ident ist:
   - a) Namen,
   - b) Kontaktdaten (Meldeadresse, Telefonnummer, E-Mailadresse),
@@ -495,13 +496,13 @@ Eine dieser Voraussetzungen muss ab 1. Jänner 2009 erfüllt sein. Von der Vorau
 (8) Zur Feststellung, ob eine selbstständige Personenbetreuungskraft im gesetzlichen Ausmaß (voll)versichert und im Haushalt des jeweiligen Förderungswerbers bzw. der jeweiligen Förderungswerberin angemeldet ist, wird das Bundesamt für Soziales und Behindertenwesen ermächtigt, die in Abs. 7 Z 3 genannten personenbezogenen Daten, regelmäßig und automationsunterstützt vom Dachverband der Sozialversicherungsträger sowie über die gemäß § 2a SMSG, BGBl. I Nr. 18/2017, geführte Kontaktdatenbank abzufragen und zu verarbeiten.
 (9) Das Bundesamt für Soziales und Behindertenwesen ist ermächtigt, zur Erfüllung der ihm obliegenden Aufgaben im Zusammenhang mit der Kostenabrechnung und zur Information, personenbezogene Daten an die Länder, an den Fonds Soziales Wien und an die Pensionsversicherungsanstalt elektronisch zu übermitteln.
 (Anm.: Abs. 9a mit Ablauf des 30.6.2022 außer Kraft getreten)
-(9b) Abs. 9a tritt mit Ablauf des 30. Juni 2022 außer Kraft.
+(Anm.: Abs. 9b aufgehoben durch BGBl. I Nr. 129/2022)
 (10) Die Zugriffsberechtigung auf die nach Abs. 7 und 8 im Rahmen der Vollziehung der Förderabwicklung verarbeiteten personenbezogenen Daten, sowie auf die gemäß Abs. 9 an die Länder, den Fonds Soziales Wien und an die Pensionsversicherungsanstalt übermittelten personenbezogenen Daten wird Bediensteten des Bundesamtes für Soziales und Behindertenwesen sowie, gemäß § 2a Abs. 3 SMSG, BGBl. I Nr. 18/2017, einzelnen Bediensteten des Bundesministeriums für Arbeit, Soziales, Gesundheit und Konsumentenschutz, zur Erfüllung der mit der Förderabwicklung verbundenen Aufgaben, eingeräumt.
 (11) Das Bundesamt für Soziales und Behindertenwesen hat die im Rahmen der Förderabwicklung und im Zuge der Kostenabrechnung verarbeiteten personenbezogenen Daten unverzüglich zu löschen, wenn sie zur Erfüllung der gesetzlichen Aufgaben nicht mehr erforderlich sind.
 (Anm.: Abs. 12 aufgehoben durch Art. 33 Z 6, BGBl. I Nr. 32/2018)
 
 ## § 21c
-<!-- {"label":"§ 21c","id":"NOR40168010","since":"2015-01-01","amended_by":"BGBl. I Nr. 12/2015"} -->
+<!-- {"label":"§ 21c","id":"NOR40245790","since":"2022-07-29","amended_by":"BGBl. I Nr. 129/2022"} -->
 
 **3b. Abschnitt**
 **Pflegekarenzgeld**
@@ -513,19 +514,19 @@ Eine dieser Voraussetzungen muss ab 1. Jänner 2009 erfüllt sein. Von der Vorau
 - 3. nach gleichartigen landesgesetzlichen Regelungen in Ausführung des Landarbeitsgesetzes 1984 oder
 - 4. nach gleichartigen bundes- oder landesgesetzlichen Regelungen
 in Anspruch nehmen, gebührt für die Dauer der Familienhospizkarenz ein Pflegekarenzgeld nach den Bestimmungen dieses Abschnittes. Aus Mitteln des Ausgleichsfonds für Familienbeihilfen nach dem Familienlastenausgleichsgesetz 1967 sind dem Bund, bis jeweils 31. März eines jeden Jahres, 800.000 € zu den Aufwendungen für das Pflegekarenzgeld zu überweisen. Die Höhe der Mittelzuwendung ist im Jahr 2016 zu evaluieren. Dabei ist insbesondere zu prüfen, inwieweit dieser Überweisungsbetrag angepasst werden muss oder ob die für den Familienhospizkarenz-Härteausgleich budgetierten Mittel eine weitere Überweisung rechtfertigen.
-(3a) Für Personen, die sich gemäß § 32 Abs. 1 AlVG vom Bezug von Arbeitslosengeld oder Notstandshilfe oder von der Vormerkung zur Sozialversicherung nach § 34 AlVG abmelden, gilt eine von Abs. 2 zweiter Satz und Abs. 4 abweichende Regelung. Diese Personen haben Anspruch auf ein tägliches Pflegekarenzgeld in der Höhe des täglichen Arbeitslosengeldes oder der täglichen Notstandshilfe, welche vor Antritt der Pflegekarenz oder der Familienhospizkarenz bezogen wurde oder gebühren würde, jedoch mindestens in Höhe der monatlichen Geringfügigkeitsgrenze gemäß § 5 Abs. 2 ASVG.
+(3a) Für Personen, die sich gemäß § 32 Abs. 1 AlVG vom Bezug von Arbeitslosengeld oder Notstandshilfe abmelden, gilt eine von Abs. 2 zweiter Satz und Abs. 4 abweichende Regelung. Diese Personen haben Anspruch auf ein tägliches Pflegekarenzgeld in der Höhe des täglichen Arbeitslosengeldes oder der täglichen Notstandshilfe, welche vor Antritt der Pflegekarenz oder der Familienhospizkarenz bezogen wurde oder gebühren würde, jedoch mindestens in Höhe der monatlichen Geringfügigkeitsgrenze gemäß § 5 Abs. 2 ASVG.
 (4) Kinderzuschläge sind für Kinder, Stief-, Wahl- und Pflegekinder zu gewähren, wenn für diese ein Anspruch auf Familienbeihilfe nach dem Familienlastenausgleichsgesetz 1967 besteht und die in Abs. 1 genannten Personen zu deren Unterhalt wesentlich beitragen. Der Kinderzuschlag beträgt für jedes Kind täglich ein Dreißigstel des Kinderzuschusses gemäß § 262 Abs. 2 ASVG, kaufmännisch gerundet auf einen Cent. Beziehen mehrere Personen zeitgleich für denselben nahen Angehörigen ein Pflegekarenzgeld, so gebührt der Kinderzuschlag für dasselbe Kind nur einmal. Der Kinderzuschlag gebührt jener Person, deren Anspruch auf ein Pflegekarenzgeld zuzüglich Kinderzuschlag zuerst festgestellt wurde, bei zeitgleicher Feststellung jener Person, die für die zuschlagsberechtigte Person die Familienbeihilfe bezieht.
 (5) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz kann durch Verordnung nähere Bestimmungen über die Höhe des Pflegekarenzgeldes festlegen. Dabei kann für die Ermittlung der Bemessungsgrundlage eine andere Anzahl von Kalendermonaten bestimmt und das Ausmaß des Grundbetrages abweichend von dem gemäß § 21 AlVG geltenden Prozentsatz festgelegt werden. Ebenso können zur Berechnung des aliquoten Pflegekarenzgeldes sowie über die zum erforderlichen Nachweis über das Vorliegen einer demenziellen Erkrankung zu erbringenden Unterlagen nähere Bestimmungen getroffen werden.
-(6) Die Aufwendungen für das Pflegekarenzgeld und die sozialrechtliche Absicherung für die Bediensteten, für die bundes- oder landesgesetzliche dienstrechtliche Regelungen im Sinne des Art. 10 Abs. 1 Z 16, Art. 14, Art. 14a oder Art. 21 des B-VG gelten, werden vom Bundesministerium für Arbeit, Soziales und Konsumentenschutz vorfinanziert. Das Bundesministerium für Finanzen ist verpflichtet, dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz die vorfinanzierten Aufwendungen auf Basis einer halbjährlichen Abrechnung (erstmalig im August 2014) jährlich zu ersetzen (erstmalig im Februar 2015). Ergeben sich nachträgliche Änderungen in den jeweiligen Auszahlungsbeträgen für die Bediensteten im Sinne des ersten Satzes, werden diese im Rahmen der nächsten Abrechnung berücksichtigt und entsprechend gegengerechnet.
+(6) Die Aufwendungen für das Pflegekarenzgeld und die sozialrechtliche Absicherung für die Bediensteten, für die bundes- oder landesgesetzliche dienstrechtliche Regelungen im Sinne des Art. 10 Abs. 1 Z 16, Art. 14, Art. 14a oder Art. 21 des B-VG gelten, werden vom Bundesministerium für Arbeit, Soziales und Konsumentenschutz vorfinanziert. Das Bundesministerium für Finanzen ist verpflichtet, dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz die vorfinanzierten Aufwendungen auf Basis einer Abrechnung (erstmalig im August 2014) jährlich zu ersetzen (erstmalig im Februar 2015). Ergeben sich nachträgliche Änderungen in den jeweiligen Auszahlungsbeträgen für die Bediensteten im Sinne des ersten Satzes, werden diese im Rahmen der nächsten Abrechnung berücksichtigt und entsprechend gegengerechnet.
 
 ## § 21d
-<!-- {"label":"§ 21d","id":"NOR40162525","since":"2014-07-01","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 21d","id":"NOR40245791","since":"2022-07-29","amended_by":"BGBl. I Nr. 129/2022"} -->
 
 § 21d. (1) Über die Gewährung, Entziehung oder Neubemessung eines Pflegekarenzgeldes entscheidet das Bundesamt für Soziales und Behindertenwesen mittels Mitteilung. Der Antragsteller hat das Recht, binnen vier Wochen nach Zustellung dieser Mitteilung darüber einen Bescheid zu verlangen.
 (2) Anträge auf Gewährung eines Pflegekarenzgeldes sind unter Anschluss
 - 1. der Vereinbarung über die Pflegekarenz oder Pflegeteilzeit,
 - 2. eines Nachweises über die Inanspruchnahme einer Familienhospizkarenz,
-- 3. einer Bestätigung des Arbeitsmarktservices über die Abmeldung gemäß § 32 Abs. 1 AlVG und über die Höhe der Leistung aus der Arbeitslosenversicherung oder über die Abmeldung von der Vormerkung zur Sozialversicherung nach § 34 AlVG,
+- 3. einer Bestätigung des Arbeitsmarktservices über die Abmeldung gemäß § 32 Abs. 1 AlVG und über die Höhe der Leistung aus der Arbeitslosenversicherung,
 - 4. einer Erklärung des Antragstellers, dass die Pflege und Betreuung für die Dauer der Pflegekarenz oder Pflegeteilzeit überwiegend erbracht wird,
 - 5. eines Nachweises über die Höhe des reduzierten Entgelts im ersten Monat der Pflegeteilzeit,
 - 6. eines Nachweises über den Anspruch auf Kinderzuschläge
@@ -961,8 +962,19 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 271,70 €)
 (3) Die Bestimmungen der Abs. 1 und 2 gelten auch für gerichtliche Verfahren.
 (4) § 3a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2015 ist anzuwenden, wenn der Antrag auf Zuerkennung des Pflegegeldes ab dem 1. Jänner 2015 einlangt.
 
+## § 48g
+<!-- {"label":"§ 48g","id":"NOR40245796","since":"2022-07-29","amended_by":"BGBl. I Nr. 129/2022"} -->
+
+**Übergangsbestimmungen zur Novelle BGBl. I Nr. 129/2022**
+§ 48g. (1) Personen, bei denen zum 31. Dezember 2022 bei der Beurteilung des Pflegebedarfes ein Erschwerniszuschlag nach § 4 Abs. 5 dieses Bundesgesetzes rechtskräftig berücksichtigt wurde und die durch die Erhöhung des Zeitwertes für den Erschwerniszuschlag in § 1 Abs. 6 der Einstufungsverordnung, BGBl. II Nr. 469/2008, in der jeweils geltenden Fassung, die Anspruchsvoraussetzungen für ein Pflegegeld einer höheren Stufe erfüllen, gebührt ab 1. Jänner 2023 das Pflegegeld der höheren Stufe.
+(2) Die Neubemessung des Pflegegeldes ist grundsätzlich ohne neuerliche ärztliche oder pflegerische Begutachtung, ausgenommen der Fälle, in denen ein qualitatives Zusatzerfordernis der Pflegegeldstufen 5 bis 7 (§ 4 Abs. 2 dieses Bundesgesetzes) zu beurteilen ist, von Amts wegen oder auf Antrag vorzunehmen. Erfolgt die Antragstellung bis zum 31. Dezember 2023 und liegen die Voraussetzungen für ein Pflegegeld einer höheren Stufe durch die Erhöhung des Zeitwertes für den Erschwerniszuschlag vor, gebührt das höhere Pflegegeld ab 1. Jänner 2023. Über die Neubemessung des Pflegegeldes sind Bescheide zu erlassen; § 25 Abs. 4 und § 27 Abs. 3 sind nicht anzuwenden.
+(3) Allen am 1. Jänner 2023 noch nicht rechtskräftig abgeschlossenen Verfahren auf Zuerkennung oder Erhöhung des Pflegegeldes sind für die Zeit bis zum 31. Dezember 2022 die bis zu diesem Zeitpunkt jeweils für die Beurteilung des Anspruches geltenden Bestimmungen dieses Bundesgesetzes und der Einstufungsverordnung zugrunde zu legen.
+(4) Die Neubemessung des Pflegegeldes aufgrund der nunmehrigen Änderung des § 7 ist von Amts wegen vorzunehmen; § 9 Abs. 5 Z 3 ist sinngemäß anzuwenden.
+(5) § 21d Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2022 ist auf alle am 1. Jänner 2023 noch nicht abgeschlossenen Verfahren anzuwenden.
+(6) Die Bestimmungen der Abs. 1 und 3 bis 5 gelten auch für gerichtliche Verfahren
+
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40241446","since":"2022-01-01","amended_by":"BGBl. I Nr. 251/2021"} -->
+<!-- {"label":"§ 49","id":"NOR40245795","since":"2022-07-29","amended_by":"BGBl. I Nr. 129/2022"} -->
 
 **Inkrafttreten**
 § 49. (1) § 4 Abs. 1, § 5, § 9 Abs. 1 und Abs. 3 Z 2, § 12, § 13 Abs. 1, § 14a, § 17, § 25 Abs. 1, § 32 und § 47 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Mai 1996 in Kraft.
@@ -1007,6 +1019,7 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 271,70 €)
 (30) § 33 Abs. 7 und 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (31) § 21b Abs. 7 Z 1 lit. d und § 33c Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 164/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (32) § 21b Abs. 9a, § 21b Abs. 9b, § 33 Abs. 7, § 33 Abs. 8 sowie § 48d Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 251/2021 treten mit 1. Jänner 2022 in Kraft.
+(33) Das Inhaltsverzeichnis 1. Teil (Anm.: von der Novelle nicht betroffen), § 7 zweiter Satz, § 21a Abs. 1, § 21b Abs. 9a, § 21c Abs. 1, § 21d Abs. 2 Z 1, § 21d Abs. 3, § 21e Abs. 7, § 21f Abs. 1 zweiter Satz, § 21g (Anm.: von der Novelle nicht betroffen) , § 21f Abs. 2 sowie § 44 Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2022 treten mit 1. Jänner 2023 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161597","since":"1995-07-01"} -->
