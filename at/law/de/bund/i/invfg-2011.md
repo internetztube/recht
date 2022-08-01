@@ -32,7 +32,7 @@ language_status: "official"
 (3) Ein OGAW kann sich aus verschiedenen Teilfonds zusammensetzen; für die Zwecke des 2. Teiles 3. Hauptstück 3. Abschnitt gilt jeder Teilfonds eines OGAW als eigener OGAW. Für die Zwecke des 2. Teiles 3. Hauptstück 6. Abschnitt und 4. Hauptstück schließt ein OGAW die dazugehörigen Teilfonds ein. Für jeden Teilfonds ist ein eigenes KID gemäß § 134 zu erstellen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40216218","since":"2019-07-21","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 3","id":"NOR40245902","since":"2022-08-01","amended_by":"BGBl. I Nr. 112/2022"} -->
 
 **Begriffsbestimmungen**
 § 3. (1) Auf den Inhalt der in diesem Bundesgesetz verwendeten Begriffe sind, soweit in diesem Bundesgesetz nicht eigene Begriffsbestimmungen festgelegt sind, die Begriffsbestimmungen des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, des Kapitalmarktgesetzes 2019 – KMG 2019, BGBl. I Nr. 62/2019, sowie der Verordnung (EU) Nr. 583/2010, der Verordnung (EU) Nr. 584/2010 und der Verordnung (EU) Nr. 575/2013 anzuwenden.
@@ -82,7 +82,9 @@ nach Maßgabe von § 69 mit Ausnahme der in § 73 genannten Techniken und Instru
 - 31. Alternative Investmentfonds (AIF): Organismen für gemeinsame Anlagen, die gemäß dem 3. Teil 1. Hauptstück als Sondervermögen gebildet werden und bewilligt sind, in gleiche, in Wertpapieren verkörperte Anteile zerfallen und im Miteigentum der Anteilinhaber stehen;
 - 32. Indexfonds: ein OGAW, dessen Fondsbestimmungen ausdrücklich vorsehen, als Ziel seiner Anlagestrategie einen bestimmten, von der Finanzmarktaufsichtsbehörde (FMA) anerkannten Aktien- oder Schuldtitelindex nachzubilden;
 - 33. Kundeninformationsdokument (KID): Dokument mit wesentlichen Anlegerinformationen gemäß Art. 3 der Verordnung (EU) Nr. 583/2010;
-- 34. Finanzinstrument: ein Finanzinstrument gemäß § 1 Z 7 WAG 2018.
+- 34. Finanzinstrument: ein Finanzinstrument gemäß § 1 Z 7 WAG 2018;
+- 35. Nachhaltigkeitsrisiko: ein Nachhaltigkeitsrisiko im Sinne von Art. 2 Nummer 22 der Verordnung (EU) 2019/2088, ABl. Nr. L 17 vom 09.12.2019 S. 1, in der Fassung der Verordnung (EU) 2020/852, ABl. Nr. L 198 vom 22.06.2020 S. 13;
+- 36. Nachhaltigkeitsfaktoren: Nachhaltigkeitsfaktoren im Sinne von Art. 2 Nummer 24 der Verordnung (EU) 2019/2088.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40130753","since":"2011-09-01"} -->
@@ -177,7 +179,7 @@ nach Maßgabe von § 69 mit Ausnahme der in § 73 genannten Techniken und Instru
 § 9. Der Bundesminister für Finanzen hat bei jeder Verwaltungsgesellschaft einen Staatskommissär und dessen Stellvertreter für eine Funktionsperiode von längstens fünf Jahren zu bestellen; die Wiederbestellung ist zulässig. Die Staatskommissäre und deren Stellvertreter handeln als Organe der FMA und sind in dieser Funktion ausschließlich deren Weisungen unterworfen. § 76 Abs. 2 bis 9 BWG ist anzuwenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40239161","since":"2021-12-11","amended_by":"BGBl. I Nr. 199/2021"} -->
+<!-- {"label":"§ 10","id":"NOR40245903","since":"2022-08-01","amended_by":"BGBl. I Nr. 112/2022"} -->
 
 **Allgemeine organisatorische Anforderungen**
 § 10. (1) Eine Verwaltungsgesellschaft hat
@@ -188,7 +190,10 @@ nach Maßgabe von § 69 mit Ausnahme der in § 73 genannten Techniken und Instru
 - 5. angemessene und systematische Aufzeichnungen über ihre Geschäftstätigkeit und interne Organisation zu führen;
 - 6. dafür zu sorgen, dass die Aufgaben von Mitarbeitern erfüllt werden, die über die notwendigen Fähigkeiten, Kenntnisse und Erfahrungen verfügen;
 - 7. für die Ressourcen und Fachkenntnisse zu sorgen, die für eine wirksame Überwachung der von Dritten im Rahmen einer Vereinbarung mit der Verwaltungsgesellschaft ausgeführten Tätigkeit erforderlich sind, was insbesondere für das Management der mit der Vereinbarung verbundenen Risiken gilt;
-- 8. dafür zu sorgen, dass die ordentliche, redliche und professionelle Erfüllung der betreffenden Aufgaben auch dann gewährleistet ist, wenn relevante Personen mit mehreren Aufgaben betraut sind.
+- 8. dafür zu sorgen, dass die ordentliche, redliche und professionelle Erfüllung der betreffenden Aufgaben auch dann gewährleistet ist, wenn relevante Personen mit mehreren Aufgaben betraut sind;
+- 9. für die Ressourcen und Fachkenntnisse zu sorgen, die eine wirksame Einbeziehung von Nachhaltigkeitsrisiken sicherstellen;
+- 10. bei der Erfüllung der Anforderungen gemäß Z 1 bis 5 auch Nachhaltigkeitsrisiken zu berücksichtigen;
+- 11. bei der Verwaltung von OGAW Nachhaltungsrisiken einzubeziehen.
 Dabei ist der Art, dem Umfang und der Komplexität der Geschäftstätigkeit der Verwaltungsgesellschaft sowie der Art und dem Spektrum der erbrachten Dienstleistungen und Tätigkeiten Rechnung zu tragen.
 (2) Die Verwaltungsgesellschaft hat weiters angemessene Systeme und Verfahren zum Schutz der Sicherheit, Integrität und Vertraulichkeit von Daten einzurichten und laufend anzuwenden und dabei der Art dieser Daten Rechnung zu tragen. Die datenschutzrechtlich relevanten Bestimmungen sind einzuhalten.
 (3) Die Verwaltungsgesellschaft hat angemessene Vorkehrungen zu treffen, um die Kontinuität und Regelmäßigkeit der Geschäftstätigkeit zu gewährleisten. Zu diesem Zweck hat sie geeignete und angemessene Systeme, Ressourcen und Verfahren einzurichten und sonstige angemessene Vorkehrungen zu treffen, die bei einer Unterbrechung ihrer Systeme und Verfahren gewährleisten, dass wesentliche Daten und Funktionen erhalten bleiben und Dienstleistungen und Tätigkeiten fortgeführt werden können. Sollte dies nicht möglich sein, müssen diese Daten und Funktionen rechtzeitig wieder hergestellt werden können, damit die Dienstleistungen und Tätigkeiten rechtzeitig wieder aufgenommen werden können.
@@ -231,7 +236,7 @@ Dabei ist die Rechnungslegung des OGAW so auszugestalten, dass alle Vermögenswe
 (4) Mit dem Jahresabschluss der Verwaltungsgesellschaft sind auch die von der Verwaltungsgesellschaft für die Anteilinhaber verwalteten OGAW und die Höhe ihres Fondsvermögens zu veröffentlichen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40173447","since":"2015-09-01","amended_by":"BGBl. I Nr. 115/2015"} -->
+<!-- {"label":"§ 14","id":"NOR40245904","since":"2022-08-01","amended_by":"BGBl. I Nr. 112/2022"} -->
 
 **Kontrolle durch Geschäftsleitung und Aufsichtsrat**
 § 14. (1) Die Geschäftsleitung und der Aufsichtsrat sind dafür verantwortlich, dass die Verwaltungsgesellschaft ihren Pflichten aus diesem Bundesgesetz sowie anderen einschlägigen Bundesgesetzen und aufgrund dieser Bundesgesetze erlassenen Verordnungen und den aufgrund der Richtlinie 2009/65/EG erlassenen EU-Verordnungen nachkommt. Die interne Aufgabenverteilung der Verwaltungsgesellschaft ist daher entsprechend auszugestalten.
@@ -243,7 +248,8 @@ Dabei ist die Rechnungslegung des OGAW so auszugestalten, dass alle Vermögenswe
 - 5. hat die Angemessenheit der internen Verfahren, nach denen für jeden verwalteten OGAW die Anlageentscheidungen getroffen werden, festzustellen und regelmäßig zu überprüfen, um zu gewährleisten, dass solche Entscheidungen mit den genehmigten Anlagestrategien in Einklang stehen;
 - 6. hat die in § 86 Abs. 1 und 2 genannten Grundsätze für das Risikomanagement sowie die zur Umsetzung dieser Grundsätze genutzten Vorkehrungen, Verfahren und Methoden zu billigen und regelmäßig zu überprüfen, was auch die Risikolimits für jeden verwalteten OGAW betrifft;
 - 7. hat die Wirksamkeit der Grundsätze, Vorkehrungen und Verfahren, die zur Erfüllung der Pflichten eingeführt wurden, die in diesem Bundesgesetz sowie anderer einschlägiger Bundesgesetze und aufgrund dieser Bundesgesetze erlassenen Verordnungen und den aufgrund der Richtlinie 2009/65/EG erlassenen EU-Verordnungen festgelegt sind, zu bewerten und regelmäßig zu überprüfen;
-- 8. hat angemessene Maßnahmen zu ergreifen, um etwaige Mängel zu beseitigen.
+- 8. hat angemessene Maßnahmen zu ergreifen, um etwaige Mängel zu beseitigen;
+- 9. ist für die Berücksichtigung von Nachhaltigkeitsrisiken bei den Tätigkeiten gemäß Z 1 bis 8 verantwortlich.
 (3) Die Pflichten gemäß Abs. 2 Z 7 und 8 unterliegen der zusätzlichen nachprüfenden Kontrolle des Aufsichtsrates.
 (4) Der Geschäftsleitung sind im Zusammenhang mit ihren Pflichten nach Abs. 1 und 2 auch Berichte zu erstatten, und zwar:
 - 1. Regelmäßige Berichte über die Umsetzung der in Abs. 2 Z 2 bis 5 genannten Anlagestrategien und internen Verfahren für Anlageentscheidungen; und
@@ -422,7 +428,7 @@ Dabei ist der Art, dem Umfang und der Komplexität der Geschäfte sowie der Art 
 (Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 115/2015)
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40130771","since":"2011-07-01"} -->
+<!-- {"label":"§ 22","id":"NOR40245905","since":"2022-08-01","amended_by":"BGBl. I Nr. 112/2022"} -->
 
 **Kriterien für die Feststellung von Interessenkonflikten**
 § 22. (1) Die Verwaltungsgesellschaft hat die Arten von Interessenkonflikten, die bei der Dienstleistungserbringung und der Ausführung von Tätigkeiten auftreten und den Interessen eines OGAW abträglich sein können, zu ermitteln und dabei zu berücksichtigen:
@@ -434,6 +440,7 @@ Dabei ist der Art, dem Umfang und der Komplexität der Geschäfte sowie der Art 
 - 3. für die Verwaltungsgesellschaft oder die betreffende Person gibt es einen finanziellen oder sonstigen Anreiz, die Interessen eines anderen Kunden oder einer anderen Kundengruppe über die Interessen des OGAW zu stellen;
 - 4. die Verwaltungsgesellschaft oder die betreffende Person führt für den OGAW und für einen oder mehrere andere Kunden, bei denen es sich nicht um OGAW handelt, die gleichen Tätigkeiten aus;
 - 5. die Verwaltungsgesellschaft oder die betreffende Person erhält aktuell oder künftig von einer anderen Person als dem OGAW in Bezug auf Leistungen der kollektiven Portfolioverwaltung, die für den OGAW erbracht werden, zusätzlich zu der hierfür üblichen Provision oder Gebühr einen Anreiz in Form von Geld, Gütern oder Dienstleistungen.
+(3) Die Verwaltungsgesellschaft hat bei der Feststellung der Arten von Interessenkonflikten, die den Interessen eines OGAW abträglich sein können, auch Interessenkonflikte zu berücksichtigen, die sich aus der Einbeziehung von Nachhaltigkeitsrisiken in ihre Prozesse, Systeme und internen Kontrollen ergeben können.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40130772","since":"2011-07-01"} -->
@@ -510,7 +517,7 @@ Dabei ist der Art, dem Umfang und der Komplexität der Geschäfte sowie der Art 
 (5) Die Verwaltungsgesellschaft hat bei der Wahrnehmung ihrer Aufgaben ehrlich, redlich, professionell, unabhängig und ausschließlich im Interesse des OGAW und seiner Anteilinhaber zu handeln.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40153824","since":"2013-07-30","amended_by":"BGBl. I Nr. 135/2013"} -->
+<!-- {"label":"§ 30","id":"NOR40245906","since":"2022-08-01","amended_by":"BGBl. I Nr. 112/2022"} -->
 
 **Sorgfaltspflichten**
 § 30. (1) Die Verwaltungsgesellschaft hat im besten Interesse der OGAW und der Marktintegrität bei der Auswahl und laufenden Überwachung der Anlagen besondere Sorgfalt walten zu lassen. Dabei hat die Verwaltungsgesellschaft auch sicherzustellen, dass sie über ausreichendes Wissen und ausreichendes Verständnis über die Anlagen, in die die OGAW investiert werden, verfügt. Die Verwaltungsgesellschaft hat schriftliche Grundsätze und Verfahren zur Einhaltung der Sorgfaltspflichten festzulegen und wirksame Vorkehrungen zu treffen, um zu gewährleisten, dass Anlageentscheidungen, die für die OGAW getroffen werden, mit deren Zielen, Anlagestrategie und Risikolimits übereinstimmen.
@@ -518,6 +525,8 @@ Dabei ist der Art, dem Umfang und der Komplexität der Geschäfte sowie der Art 
 (3) Wenn die Verwaltungsgesellschaft mit Dritten Vereinbarungen (§ 28) über die Ausführung von Tätigkeiten im Bereich des Risikomanagements schließt, solche Vereinbarungen verwaltet oder beendet, hat sie dabei die gebotene Sachkenntnis, Sorgfalt und Gewissenhaftigkeit anzuwenden. Vor dem Abschluss solcher Vereinbarungen hat sich die Verwaltungsgesellschaft zu vergewissern, dass der Dritte über die erforderlichen Fähigkeiten und Kapazitäten verfügt, um die betreffenden Tätigkeiten zuverlässig, professionell und wirksam auszuführen. Die Verwaltungsgesellschaft hat auch Methoden für die laufende Bewertung der Leistungen des Dritten festzulegen.
 (4) Die Verwaltungsgesellschaft hat alle für die Ausübung ihrer Tätigkeit geltenden Vorschriften im besten Interesse ihrer Anleger und der Integrität des Marktes einzuhalten. Sie hat dabei dem Anleger auch alle Informationen zur Verfügung zu stellen, damit dieser seinen steuerrechtlichen Offenlegungs- und Nachweispflichten nachkommen kann.
 (5) Die Verwaltungsgesellschaft hat geeignete und dokumentierte Verfahren und Vorkehrungen vorzusehen, die für den Fall, dass die Depotbank die Erfüllung ihrer Aufgaben nicht mehr gewährleisten kann, einen raschen Wechsel der Depotbank ermöglichen.
+(6) Verwaltungsgesellschaften haben bei der Erfüllung der in den Abs. 1 bis 3 genannten Vorgaben Nachhaltigkeitsrisiken zu berücksichtigen.
+(7) Verwaltungsgesellschaften, die die wichtigsten nachteiligen Auswirkungen von Investitionsentscheidungen auf Nachhaltigkeitsfaktoren gemäß Art. 4 Abs. 1 Buchstabe a der Verordnung (EU) 2019/2088 oder nach Maßgabe von Art. 4 Abs. 3 und 4 dieser Verordnung berücksichtigen, haben diesen wichtigsten nachteiligen Auswirkungen bei der Erfüllung der in den Absätzen 1 bis 4 aufgeführten Anforderungen Rechnung zu tragen.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40173452","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
@@ -1230,7 +1239,7 @@ bis zu 25 vH des Fondsvermögens erworben werden. Übersteigt die Veranlagung in
 (3) Unter Berücksichtigung der Art, des Umfangs und der Komplexität der Tätigkeit der OGAW überwacht die FMA die Angemessenheit der Verfahren der Verwaltungs- und Investmentgesellschaft für die Bonitätsbewertung, bewertet die Verwendung von Bezugnahmen auf die in Abs. 1 genannten Ratings in der Anlagepolitik der OGAW und regt, falls angezeigt, die Milderung der Auswirkungen solcher Bezugnahmen an, um dem ausschließlichen und automatischen Rückgriff auf derartige Ratings entgegenzuwirken.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40130835","since":"2011-07-01"} -->
+<!-- {"label":"§ 86","id":"NOR40245908","since":"2022-08-01","amended_by":"BGBl. I Nr. 112/2022"} -->
 
 **Risikomanagement-Grundsätze**
 § 86. (1) Die Verwaltungsgesellschaft hat der Art, dem Umfang und der Komplexität ihrer Geschäfte und der von ihr verwalteten OGAW angemessene und dokumentierte Risikomanagement-Grundsätze festzulegen, umzusetzen und aufrechtzuerhalten, in denen
@@ -1238,7 +1247,7 @@ bis zu 25 vH des Fondsvermögens erworben werden. Übersteigt die Veranlagung in
 - 2. Methoden, Mittel und Vorkehrungen zur Erfüllung der in den §§ 87 bis 89 festgelegten Pflichten festgelegt werden;
 - 3. die Zuständigkeitsverteilung innerhalb der Verwaltungsgesellschaft in Bezug auf das Risikomanagement festgelegt wird;
 - 4. Modalitäten, Inhalt und Häufigkeit der in § 17 vorgesehenen Berichterstattung der Risiko-Managementfunktion an die Geschäftsleitung sowie gegebenenfalls an den Aufsichtsrat festgelegt werden.
-(2) Die Risikomanagement-Grundsätze gemäß Abs. 1 haben die Verfahren zu umfassen, die notwendig sind, damit die Verwaltungsgesellschaft bei jedem von ihr verwalteten OGAW dessen Markt-, Liquiditäts- und Kontrahentenrisiko sowie alle sonstigen Risiken, einschließlich operationeller Risiken, bewerten kann, die für die einzelnen von ihr verwalteten OGAW wesentlich sein könnten.
+(2) Die Risikomanagement-Grundsätze gemäß Abs. 1 haben die Verfahren zu umfassen, die notwendig sind, damit die Verwaltungsgesellschaft bei jedem von ihr verwalteten OGAW dessen Markt-, Liquiditäts-, Nachhaltigkeits- und Kontrahentenrisiko sowie alle sonstigen Risiken, einschließlich operationeller Risiken, bewerten kann, die für die einzelnen von ihr verwalteten OGAW wesentlich sein könnten.
 (3) Die Verwaltungsgesellschaft hat zu bewerten, zu überwachen und periodisch zu überprüfen:
 - 1. Die Angemessenheit und Wirksamkeit und Einhaltung der Risikomanagement-Grundsätze und der Vorkehrungen, Prozesse und Verfahren gemäß §§ 87 bis 89; sowie
 - 2. die Angemessenheit und Wirksamkeit der Maßnahmen zur Behebung etwaiger Schwächen in der Leistungsfähigkeit des Risikomanagementprozesses.
@@ -2739,7 +2748,7 @@ Die Bestimmungen des VStG bleiben durch diesen Paragrafen unberührt.
 - 4. Die Herausgabeansprüche gemäß Z 3 verjähren mit Ablauf des 31. Dezember 2032.
 
 ## § 196
-<!-- {"label":"§ 196","id":"NOR40246063","since":"2022-07-20","amended_by":"BGBl. I Nr. 112/2022"} -->
+<!-- {"label":"§ 196","id":"NOR40245914","since":"2022-08-01","amended_by":"BGBl. I Nr. 112/2022"} -->
 
 **Verweise und Verordnungen**
 § 196. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden, außer es ist ausdrücklich anderes angeordnet.
@@ -2772,7 +2781,7 @@ Die Bestimmungen des VStG bleiben durch diesen Paragrafen unberührt.
 (4) Soweit in anderen Bundesgesetzen auf Bestimmungen des InvFG 1993 verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## § 196a
-<!-- {"label":"§ 196a","id":"NOR40243403","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
+<!-- {"label":"§ 196a","id":"NOR40245915","since":"2022-08-01","amended_by":"BGBl. I Nr. 112/2022"} -->
 
 **Umsetzungshinweis**
 § 196a. (1) Mit dem Bundesgesetz BGBl. I Nr. 77/2011 werden
@@ -2795,6 +2804,7 @@ geschaffen.
 (6) Das Bundesgesetz BGBl. I Nr. 36/2022 dient dem Wirksamwerden
 - 1. der Verordnung (EU) 2019/2088 über nachhaltigkeitsbezogene Offenlegungspflichten im Finanzdienstleistungssektor, ABl. Nr. L 17 vom 09.12.2019 S. 1, in der Fassung der Verordnung (EU) 2020/852, ABl. Nr. L 198 vom 22.06.2020 S. 13, und
 - 2. der Verordnung (EU) 2020/852 über die Einrichtung eines Rahmens zur Erleichterung nachhaltiger Investitionen und zur Änderung der Verordnung (EU) 2019/2088, ABl. Nr. L 198 vom 22.06.2020 S. 13.
+(7) Das Bundesgesetz BGBl. I Nr. 112/2022 dient dem Wirksamwerden der delegierten Richtlinie (EU) 2021/1270 vom 21. April 2021 zur Änderung der Richtlinie 2010/43/EU in Bezug auf die von Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) zu berücksichtigenden Nachhaltigkeitsrisiken und – faktoren, ABl. Nr. L 277 vom 02.08.2021 S. 141.
 
 ## § 197
 <!-- {"label":"§ 197","id":"NOR40130946","since":"2011-09-01"} -->
