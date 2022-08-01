@@ -13,7 +13,7 @@ language_status: "official"
 # Elektrizitäts-Energielenkungsdaten-Verordnung 2017
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40188893","since":"2017-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40245968","since":"2022-08-01","amended_by":"BGBl. II Nr. 282/2022"} -->
 
 **1. Teil**
 **Allgemeines**
@@ -46,7 +46,7 @@ Als Q95 wird jener Zufluss bezeichnet, der im Regeljahr an 95 % der Tage übersc
 - 21. „Lastverlauf“ bzw. „Lastfluss“ die in einem konstanten Zeitraster durchgeführte Darstellung der in einem definierten Netz von den Endverbrauchern (Kunden) beanspruchte Leistung;
 - 22. „maximale Netto-Heizleistung“ die einem Wärmenetz oder Fernwärmenetz von einem Wärmekraftwerk mit KWK zugeführte Wärme des Wärmeträgers;
 - 23. „Maximal- und Minimaleinsatz der Erzeugung“ die mögliche Bandbreite für die geplante Kraftwerkserzeugung;
-- 24. „nachgelagertes Netz“ mit Ausnahme des Übertragungsnetzes jedes direkt über Verbindungsleitungen oder indirekt über Transformatoren oder andere Netze an ein unterlagertes Netz angeschlossene Netz. Ein Netz, welches sowohl unter- als auch nachgelagert ist, gilt als unterlagertes Netz;
+- 24. „nachgelagertes Netz“ jedes direkt über Verbindungsleitungen oder indirekt über Transformatoren oder andere Netze an ein unterlagertes Netz angeschlossene Netz mit Ausnahme des Übertragungsnetzes. Ein Netz, welches sowohl unter- als auch nachgelagert ist, gilt als unterlagertes Netz;
 - 25. „Netto-Engpassleistung“ die höchste Dauerleistung einer energietechnischen Einrichtung, die in das öffentliche Netz eingespeist werden kann;
 - 26. „Öffentlicher Erzeuger“ alle Erzeuger elektrischer Energie mit Ausnahme der Eigenerzeuger;
 - 27. „Öffentliches Netz“ ein Elektrizitätsnetz mit 50 Hz-Nennfrequenz, zu dem Netzzugang gemäß den landesrechtlichen Ausführungsgesetzen gemäß § 15 ElWOG 2010, BGBl. I Nr. 110/2010, in der Fassung BGBl. I Nr. 174/2013, zu gewähren ist;
@@ -56,7 +56,7 @@ Als Q95 wird jener Zufluss bezeichnet, der im Regeljahr an 95 % der Tage übersc
 - 31. „Regelarbeitsvermögen“ das Arbeitsvermögen im Regeljahr;
 - 32. „Regelzonengrenze“ die Zusammenfassung jener Übergabestellen, die einer bestimmten benachbarten Regelzone zugeordnet sind;
 - 33. „Standort“ ein oder mehrere zusammenhängende, im Eigentum oder in der Verfügungsgewalt eines Endverbrauchers stehende/s Betriebsgelände, soweit es/sie hinsichtlich der wirtschaftlichen Tätigkeit eine Einheit bildet/n und für das/die der Endverbraucher elektrische Energie bezieht oder selbst zur vollständigen oder teilweisen Deckung seines eigenen Bedarfs erzeugt und gegebenenfalls über ein eigenes Netz zu Selbstkosten verteilt;
-- 34. „unterlagertes Netz“ jedes direkt über Verbindungsleitungen oder indirekt über Transformatoren oder andere Netze an das Übertragungsnetz angeschlossene Netz. Ein Netz, welches sowohl unter- als auch nachgelagert ist, gilt als unterlagertes Netz;
+- 34. „unterlagertes Netz“ jedes an das Übertragungsnetz angeschlossene Hochspannungsnetz (Netzebene 3);
 - 35. „Verbrauch für Pumpspeicherung“ die elektrische Arbeit, die zum Antrieb von Pumpen zur Förderung des Speicherwassers eingesetzt wird, gemessen an der Pumpe;
 - 36. „Versorgungsunterbrechung“ jenen Zustand, in dem die Spannung an der Übergabestelle weniger als 5 % der Nennspannung bzw. der vereinbarten Spannung beträgt;
 (2) „Verbraucherkategorien“ im Sinne dieser Verordnung sind:
@@ -82,7 +82,7 @@ Die beiden Verbraucherkategorien sind jeweils nach Größenklassen des Bezugs zu
 (7) Der physikalische Lastfluss ist getrennt nach Bezug und Abgabe (Lieferung), nicht saldiert zu erfassen. Dies trifft insbesondere für den physikalischen Stromaustausch mit dem benachbarten Ausland (Importe und Exporte) sowie für den physikalischen Stromaustausch mit dem öffentlichen Netz (Bezüge und Abgaben) zu.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40188894","since":"2017-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40245969","since":"2022-08-01","amended_by":"BGBl. II Nr. 282/2022"} -->
 
 **2. Teil**
 **Aktuelle und historische Daten**
@@ -92,7 +92,7 @@ Die beiden Verbraucherkategorien sind jeweils nach Größenklassen des Bezugs zu
 - 2. die Gesamterzeugung (Netto-Einspeisung der Kraftwerke in die Regelzone);
 - 3. die mit ausländischen Regelzonen realisierten Austauschfahrpläne getrennt nach Bilanzgruppen und ausländischen Regelzonen.
 (2) Die Netzbetreiber haben spätestens bis 14 Uhr des folgenden Werktages für die Erhebungsperiode von 0 Uhr bis 24 Uhr des Berichtstages als viertelstündliche Energiemengen zu melden:
-- 1. die eingespeiste Erzeugung von Kraftwerken, die direkt an den Netzebenen gemäß § 63 Z 1 bis Z 3 ElWOG 2010 angeschlossen sind oder die eine Brutto-Engpassleistung von zumindest 25 MW haben, jeweils getrennt nach Kraftwerken;
+- 1. die eingespeiste Erzeugung von Kraftwerken, die direkt an den Netzebenen gemäß § 63 Z 1 bis Z 3 ElWOG 2010 angeschlossen sind oder die eine Brutto-Engpassleistung von zumindest 10 MW haben, jeweils getrennt nach Kraftwerken;
 - 2. für Windkraftwerke die gesamte eingespeiste Erzeugung;
 - 3. die physikalischen Importe und Exporte über Leitungen der Netzebenen gemäß § 63 Z 1 bis Z 3 ElWOG 2010 bzw. der Hoch- und Höchstspannung, jeweils getrennt nach Leitungen.
 Die Erzeuger haben gegebenenfalls dem Netzbetreiber die Daten gemäß Z 1 und Z 2 rechtzeitig und in der erforderlichen Qualität bereit zu stellen.
@@ -111,7 +111,7 @@ Die Netzbetreiber haben die Daten gemäß Z 1 bis Z 3 gleichzeitig dem Regelzone
 - 7. die gesamte eingespeiste Erzeugung außerhalb des österreichischen Bundesgebiets.
 (6) Korrekturen der Daten gemäß Abs. 1 bis Abs. 5, insbesondere auf Grund des zweiten Clearings, sind unverzüglich zu melden.
 (7) Die Eigenerzeuger haben spätestens bis zum 20. Kalendertag des Folgemonats für jeden dritten Mittwoch eines Kalendermonats für die Erhebungsperiode von 0 Uhr bis 24 Uhr als viertelstündliche Energiemengen zu melden:
-- 1. jeweils je Standort mit zumindest einem Kraftwerk, das direkt an den Netzebenen gemäß § 63 Z 1 bis Z 3 ElWOG 2010 angeschlossen ist oder das eine Brutto-Engpassleistung von zumindest 25 MW hat:
+- 1. jeweils je Standort mit zumindest einem Kraftwerk, das direkt an den Netzebenen gemäß § 63 Z 1 bis Z 3 ElWOG 2010 angeschlossen ist oder das eine Brutto-Engpassleistung von zumindest 10 MW hat:
   - a) für alle Kraftwerke des Standorts die Brutto-Stromerzeugung, getrennt nach Kraftwerkstypen,
   - b) die eingespeiste Erzeugung sowie den Bezug aus dem öffentlichen Netz,
   - c) den direkten Bezug aus fremden Kraftwerken getrennt nach Kraftwerkstypen,
@@ -120,12 +120,12 @@ Die Netzbetreiber haben die Daten gemäß Z 1 bis Z 3 gleichzeitig dem Regelzone
 (8) Die öffentlichen Erzeuger haben gegebenenfalls den Eigenerzeugern für Kraftwerke, die direkt (ohne Inanspruchnahme des öffentlichen Netzes) Eigenerzeuger oder Endverbraucher beliefern, Daten gemäß Abs. 7 Z 1 rechtzeitig und in der erforderlichen Qualität bereit zu stellen. Für den Fall, dass der belieferte Endverbraucher kein Eigenerzeuger ist, hat der öffentliche Erzeuger für diesen Standort entsprechend § 1 Abs. 1 Z 7 zweiter Satz eine eigene, von der Meldung als öffentlicher Erzeuger getrennte, Meldung zu erstellen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40188895","since":"2017-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40245970","since":"2022-08-01","amended_by":"BGBl. II Nr. 282/2022"} -->
 
 **Tageswerte**
-§ 3. Jeweils an jedem Donnerstag spätestens bis 16 Uhr haben die öffentlichen Erzeuger für jeden der vorangegangenen sieben Kalendertage für den Erhebungszeitpunkt 24 Uhr zu melden:
-- 1. den jeweils auf die Hauptstufe bezogenen Energieinhalt von Speichern, deren Wasser in Kraftwerken, die direkt an den Netzebenen gemäß § 63 Z 1 bis Z 3 ElWOG 2010 angeschlossen sind oder die eine Brutto-Engpassleistung von zumindest 25 MW haben, abgearbeitet werden kann, getrennt nach Speichern. Anteile, die etwa durch Verträge mit ausländischen Partnern, die eine Laufzeit von zumindest zwölf Monaten haben, nicht für die inländische Bedarfsdeckung verfügbar sind, sind getrennt auszuweisen;
-- 2. den Lagerstand der für die Erzeugung elektrischer Energie und Wärme bestimmten fossilen Primärenergieträger für Wärmekraftwerke, die direkt an den Netzebenen gemäß § 63 Z 1 bis Z 3 ElWOG 2010 angeschlossen sind oder die eine Brutto-Engpassleistung von zumindest 25 MW haben, unter Angabe von Art und Menge, jeweils getrennt nach Kraftwerken bzw. Standorten.
+§ 3. Täglich spätestens bis 16 Uhr haben die öffentlichen Erzeuger für den vorangegangenen Erhebungszeitpunkt 24 Uhr zu melden:
+- 1. den jeweils auf die Hauptstufe bezogenen Energieinhalt von Speichern, deren Wasser in Kraftwerken, die direkt an den Netzebenen gemäß § 63 Z 1 bis Z 3 ElWOG 2010 angeschlossen sind oder die eine Brutto-Engpassleistung von zumindest 10 MW haben, abgearbeitet werden kann, getrennt nach Speichern. Anteile, die etwa durch Verträge mit ausländischen Partnern, die eine Laufzeit von zumindest zwölf Monaten haben, nicht für die inländische Bedarfsdeckung verfügbar sind, sind getrennt auszuweisen;
+- 2. den Lagerstand der für die Erzeugung elektrischer Energie und Wärme bestimmten fossilen Primärenergieträger für Wärmekraftwerke, die direkt an den Netzebenen gemäß § 63 Z 1 bis Z 3 ElWOG 2010 angeschlossen sind oder die eine Brutto-Engpassleistung von zumindest 10 MW haben, unter Angabe von Art und Menge, jeweils getrennt nach Kraftwerken bzw. Standorten.
 Die öffentlichen Erzeuger haben die Daten gemäß Z 1 und Z 2 gleichzeitig dem Regelzonenführer zu übermitteln.
 
 ## § 4
@@ -142,7 +142,7 @@ Die öffentlichen Erzeuger haben die Daten gemäß Z 1 und Z 2 gleichzeitig dem 
 (3) Die öffentlichen Erzeuger haben gegebenenfalls den Eigenerzeugern für Kraftwerke, die direkt (ohne Inanspruchnahme des öffentlichen Netzes) Eigenerzeuger oder Endverbraucher beliefern, Daten gemäß Abs. 2 rechtzeitig und in der erforderlichen Qualität bereit zu stellen. Für den Fall, dass der belieferte Endverbraucher kein Eigenerzeuger ist, hat der öffentliche Erzeuger für diesen Standort entsprechend § 1 Abs. 1 Z 7 zweiter Satz eine eigene, von der Meldung als öffentlicher Erzeuger getrennte Meldung zu erstellen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40188897","since":"2017-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40245971","since":"2022-08-01","amended_by":"BGBl. II Nr. 282/2022"} -->
 
 **Jahreswerte**
 § 5. (1) Die Netzbetreiber sowie Erzeuger haben spätestens bis zum 15. Februar des dem Erhebungsstichtag folgenden Jahres zum Erhebungszeitpunkt 31. Dezember 24 Uhr jeweils für die Netzebenen gemäß § 63 Z 1 bis Z 3 ElWOG 2010 bzw. die Hoch- und Höchstspannung zu melden:
@@ -156,7 +156,7 @@ Die Netzbetreiber haben die Daten gemäß Z 1 und Z 2 gleichzeitig dem Regelzone
 (3) Die Netzbetreiber haben spätestens bis zum 15. Februar des dem Berichtsjahr folgenden Jahres für den Erhebungszeitraum vom 1. Jänner 0 Uhr bis zum 31. Dezember 24 Uhr zu melden:
 - 1. die Abgabe an Endverbraucher getrennt nach Verbraucherkategorien und Größenklassen des Bezugs;
 - 2. die Abgabe an Endverbraucher jeweils getrennt nach Bundesländern.
-(4) Die Erzeuger, die zum 31. Dezember des Berichtsjahres zumindest ein Kraftwerk mit einer Brutto-Engpassleistung von zumindest 1 MW betreiben, haben spätestens bis zum 15. Februar des dem Berichtsjahr folgenden Jahres für die Erhebungsperiode vom 1. Jänner 0 Uhr bis zum 31. Dezember 24 Uhr für Kraftwerke, die direkt an den Netzebenen gemäß § 63 Z 1 bis Z 3 ElWOG 2010 angeschlossen sind oder die eine Brutto-Engpassleistung von zumindest 25 MW haben, für Wärmekraftwerke jeweils getrennt nach Kraftwerksblöcken und für alle anderen Kraftwerkstypen jeweils getrennt nach Kraftwerken zu melden:
+(4) Die Erzeuger, die zum 31. Dezember des Berichtsjahres zumindest ein Kraftwerk mit einer Brutto-Engpassleistung von zumindest 1 MW betreiben, haben spätestens bis zum 15. Februar des dem Berichtsjahr folgenden Jahres für die Erhebungsperiode vom 1. Jänner 0 Uhr bis zum 31. Dezember 24 Uhr für Kraftwerke, die direkt an den Netzebenen gemäß § 63 Z 1 bis Z 3 ElWOG 2010 angeschlossen sind oder die eine Brutto-Engpassleistung von zumindest 10 MW haben, für Wärmekraftwerke jeweils getrennt nach Kraftwerksblöcken und für alle anderen Kraftwerkstypen jeweils getrennt nach Kraftwerken zu melden:
 - 1. bei Wärmekraftwerken die Brutto-Stromerzeugung getrennt nach eingesetzten Primärenergieträgern sowie den Bezug für Eigenbedarf aus dem öffentlichen Netz;
 - 2. bei Wärmekraftwerken mit Kraftwärmekopplung darüber hinaus die Netto-Wärmeerzeugung sowie die Wärmeabgabe in ein Fernwärmenetz jeweils getrennt nach eingesetzten Primärenergieträgern;
 - 3. bei Wasserkraftwerken die Brutto-Stromerzeugung sowie den Bezug für Eigenbedarf aus dem öffentlichen Netz;
@@ -207,17 +207,17 @@ Die Netzbetreiber haben die Daten gemäß Z 1 und Z 2 gleichzeitig dem Regelzone
 (2) Eine Dokumentation der zur Erfüllung der Meldepflichten gemäß § 6 und § 7 getroffenen Annahmen ist auf Anfrage der E-Control einmal jährlich zu übermitteln.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40188901","since":"2017-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40245972","since":"2022-08-01","amended_by":"BGBl. II Nr. 282/2022"} -->
 
 **Jahresvorschauen**
-§ 9. Von den öffentlichen Erzeugern sind für Speicherkraftwerke und Wärmekraftwerke, die direkt an den Netzebenen gemäß § 63 Z 1 bis Z 3 ElWOG 2010 angeschlossen sind oder die eine Brutto-Engpassleistung von zumindest 25 MW haben, zu melden:
+§ 9. Von den öffentlichen Erzeugern sind für Speicherkraftwerke und Wärmekraftwerke, die direkt an den Netzebenen gemäß § 63 Z 1 bis Z 3 ElWOG 2010 angeschlossen sind oder die eine Brutto-Engpassleistung von zumindest 10 MW haben, zu melden:
 - 1. jeweils spätestens bis zum 15. Dezember für das folgende Kalenderjahr im Tagesraster die aufgrund von Revisionen, Reparaturen oder Defekten bzw. aufgrund von Konservierungen oder Stilllegungen nicht verfügbare Leistung, für Speicherkraftwerke jeweils getrennt nach Kraftwerken und für Wärmekraftwerke jeweils getrennt nach Blöcken;
-- 2. unverzüglich jede Änderung der gemäß Z 1 gemeldeten Vorschauwerte, die einer Änderung der jeweiligen Leistungsangaben um zumindest 25 MW und einer Verschiebung des geplanten Termins (Beginn oder Ende) um zumindest 48 Stunden entspricht;
-- 3. unverzüglich alle Ausfälle, für die eine Dauer von zumindest 24 Stunden anzunehmen ist und die eine Leistung von zumindest 25 MW betreffen, für Speicherkraftwerke jeweils getrennt nach Kraftwerken und für Wärmekraftwerke jeweils getrennt nach Blöcken;
+- 2. unverzüglich jede Änderung der gemäß Z 1 gemeldeten Vorschauwerte, die einer Änderung der jeweiligen Leistungsangaben um zumindest 10 MW und einer Verschiebung des geplanten Termins (Beginn oder Ende) um zumindest 48 Stunden entspricht;
+- 3. unverzüglich alle Ausfälle, für die eine Dauer von zumindest 24 Stunden anzunehmen ist und die eine Leistung von zumindest 10 MW betreffen, für Speicherkraftwerke jeweils getrennt nach Kraftwerken und für Wärmekraftwerke jeweils getrennt nach Blöcken;
 - 4. unverzüglich alle in den kommenden zwölf Monaten geplanten Konservierungen und Stilllegungen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40188902","since":"2017-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40245973","since":"2022-08-01","amended_by":"BGBl. II Nr. 282/2022"} -->
 
 **4. Teil**
 **Vorkehrungen für den Krisenfall**
@@ -229,19 +229,19 @@ Die Netzbetreiber haben die Daten gemäß Z 1 und Z 2 gleichzeitig dem Regelzone
 - 1. eine Beschreibung der durchgeführten und geplanten Instandhaltungsmaßnahmen und Erweiterungsprogramme inklusive einer allgemeinen Beschreibung der Instandhaltungs- und Erweiterungsstrategien, jeweils untergliedert nach Spannungsebenen und Betriebsmitteln;
 - 2. eine Beschreibung der zur Bedienung von Nachfragespitzen und zur Bewältigung von Ausfällen eines oder mehrerer Versorger getroffenen Maßnahmen, insbesondere Informationen zu Erzeugungs- und Lastmanagement, Vertragsbedingungen sowie Netzwiederaufbaukonzepte inklusive geplanter Änderungen und Anpassungen.
 (3) Zur Ermittlung der Verfügbarkeit von Elektrizitätserzeugungsanlagen sind zu melden:
-- 1. spätestens bis zum 15. Februar des dem Erhebungszeitraum bzw. dem Erhebungsstichtag folgenden Jahres von den öffentlichen Erzeugern für Kraftwerke, die direkt an den Netzebenen gemäß § 63 Z 1 bis Z 3 ElWOG 2010 angeschlossen sind oder die eine Brutto-Engpassleistung von zumindest 25 MW haben, für Wärmekraftwerke jeweils getrennt nach Kraftwerksblöcken und für alle anderen Kraftwerkstypen jeweils getrennt nach Kraftwerken:
+- 1. spätestens bis zum 15. Februar des dem Erhebungszeitraum bzw. dem Erhebungsstichtag folgenden Jahres von den öffentlichen Erzeugern für Kraftwerke, die direkt an den Netzebenen gemäß § 63 Z 1 bis Z 3 ElWOG 2010 angeschlossen sind oder die eine Brutto-Engpassleistung von zumindest 10 MW haben, für Wärmekraftwerke jeweils getrennt nach Kraftwerksblöcken und für alle anderen Kraftwerkstypen jeweils getrennt nach Kraftwerken:
   - a) für die Erhebungsperiode vom 1. Jänner 0 Uhr bis zum 31. Dezember 24 Uhr das Datum der Inbetriebnahme sowie des letzten Umbaus, die Betriebszeit, die geplanten und ungeplanten (ungewollten) Nichtverfügbarkeiten unter Angabe des Beginns und Endes jeden Ereignisses, der jeweiligen Leistungsminderung sowie der jeweiligen Ursache (geplant oder ungeplant);
   - b) für Laufkraftwerke sowie für Tages- und Wochenspeicherkraftwerke darüber hinaus die gesicherte Leistung zum 31. Dezember 24 Uhr;
 - 2. spätestens bis zum 20. Kalendertag des dem Erhebungszeitpunkt folgenden Monats von den Netzbetreibern für den jeweiligen 15. Kalendertag eines Monats 24 Uhr die maximal mögliche Einspeiseleistung der in ihrem Netz angeschlossenen Windkraftwerke und Photovoltaikanlagen jeweils getrennt nach Kraftwerkstypen. Netzbetreiber mit einer Abgabe an Endverbraucher im vergangenen Kalenderjahr von weniger als 50 000 000 kWh können die Daten spätestens bis zum 20. Juli bzw. 20. Jänner für den jeweils vorangegangenen Monat übermitteln.
 (4) Spätestens bis zum 15. Februar des dem Erhebungszeitraum folgenden Jahres sind von den Netzbetreibern zur Ermittlung der Verfügbarkeit von Netzen für die Erhebungsperiode vom 1. Jänner 0 Uhr bis zum 31. Dezember 24 Uhr jede Versorgungsunterbrechung von mehr als einer Sekunde Dauer jeweils unter Angabe der Ursache, der verursachenden und betroffenen Netz- und Spannungsebene(n), des Beginns und der Dauer der Versorgungsunterbrechung, der Anzahl und Leistung (MVA) der betroffenen Umspanner (Anlagen), der Anzahl der betroffenen Netzbenutzer und der jeweils betroffenen Leistung und Energie, jeweils getrennt nach Spannungsebenen, nach der regionalen Klassifikation von Versorgungsgebieten sowie nach Verbraucherkategorien zu melden. Wenn nicht ermittelbar, ist die Menge der durch den Ausfall betroffenen elektrischen Energie durch geeignete Verfahren zu schätzen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40188903","since":"2017-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40245974","since":"2022-08-01","amended_by":"BGBl. II Nr. 282/2022"} -->
 
 **Ansprechpersonen und Krisenverantwortliche**
 § 11. (1) Meldepflichtige Unternehmen haben jeweils spätestens bis zum 15. Oktober die für die Datenerfassung und -übermittlung verantwortlichen Personen der E-Control anzuzeigen und deren Kontaktdaten zu melden. Scheiden die angezeigten Personen aus dem Unternehmen aus oder wird die Anzeige widerrufen, sind die nunmehr verantwortlichen Personen und deren Kontaktdaten unverzüglich anzuzeigen.
-(2) Regelzonenführer, Netzbetreiber und Erzeuger, die zumindest ein Kraftwerk betreiben, das direkt an den Netzebenen gemäß § 63 Z 1 bis Z 3 ElWOG 2010 angeschlossen ist oder das eine Brutto-Engpassleistung von zumindest 25 MW hat, sowie Bilanzgruppenkoordinatoren und Bilanzgruppenverantwortliche haben jeweils spätestens bis zum 15. Oktober jene Personen, die innerbetrieblich für die Umsetzung von Lenkungsmaßnahmen zuständig sind, der E-Control anzuzeigen und deren Kontaktdaten zu melden. Diesen Personen muss die entsprechende Anordnungsbefugnis zur Umsetzung von Lenkungsmaßnahmen zukommen und es muss im Falle des Vorliegens der Voraussetzungen nach § 4 Abs. 1 EnLG 2012 deren Erreichbarkeit oder deren Vertretung innerhalb eines angemessenen Zeitraums gewährleistet sein. Scheiden die angezeigten Personen aus dem Unternehmen aus oder wird die Anzeige widerrufen, sind die nunmehr verantwortlichen Personen und deren Kontaktdaten unverzüglich anzuzeigen.
-(3) Regelzonenführer, Netzbetreiber und Erzeuger, die zumindest ein Kraftwerk betreiben, das direkt an den Netzebenen gemäß § 63 Z 1 bis Z 3 ElWOG 2010 angeschlossen ist oder das eine Brutto-Engpassleistung von zumindest 25 MW hat, sowie Bilanzgruppenkoordinatoren und Bilanzgruppenverantwortliche haben jeweils spätestens bis zum 15. Oktober Telefonnummer(n) und Kontaktdaten einer im Krisenfall jederzeit erreichbaren Stelle, welche den Personenkreis gemäß Abs. 2 kontaktieren kann, zu melden. Änderungen bezüglich dieser jederzeit erreichbaren Stelle sind unverzüglich bekannt zu geben.
+(2) Regelzonenführer, Netzbetreiber und Erzeuger, die zumindest ein Kraftwerk betreiben, das direkt an den Netzebenen gemäß § 63 Z 1 bis Z 3 ElWOG 2010 angeschlossen ist oder das eine Brutto-Engpassleistung von zumindest 10 MW hat, sowie Bilanzgruppenkoordinatoren und Bilanzgruppenverantwortliche haben jeweils spätestens bis zum 15. Oktober jene Personen, die innerbetrieblich für die Umsetzung von Lenkungsmaßnahmen zuständig sind, der E-Control anzuzeigen und deren Kontaktdaten zu melden. Diesen Personen muss die entsprechende Anordnungsbefugnis zur Umsetzung von Lenkungsmaßnahmen zukommen und es muss im Falle des Vorliegens der Voraussetzungen nach § 4 Abs. 1 EnLG 2012 deren Erreichbarkeit oder deren Vertretung innerhalb eines angemessenen Zeitraums gewährleistet sein. Scheiden die angezeigten Personen aus dem Unternehmen aus oder wird die Anzeige widerrufen, sind die nunmehr verantwortlichen Personen und deren Kontaktdaten unverzüglich anzuzeigen.
+(3) Regelzonenführer, Netzbetreiber und Erzeuger, die zumindest ein Kraftwerk betreiben, das direkt an den Netzebenen gemäß § 63 Z 1 bis Z 3 ElWOG 2010 angeschlossen ist oder das eine Brutto-Engpassleistung von zumindest 10 MW hat, sowie Bilanzgruppenkoordinatoren und Bilanzgruppenverantwortliche haben jeweils spätestens bis zum 15. Oktober Telefonnummer(n) und Kontaktdaten einer im Krisenfall jederzeit erreichbaren Stelle, welche den Personenkreis gemäß Abs. 2 kontaktieren kann, zu melden. Änderungen bezüglich dieser jederzeit erreichbaren Stelle sind unverzüglich bekannt zu geben.
 (4) Großverbraucher haben jeweils spätestens bis zum 15. Oktober Krisenverantwortliche gemäß Abs. 2 der E-Control anzuzeigen und deren Kontaktdaten zu melden.
 
 ## § 12
@@ -269,21 +269,21 @@ Die Netzbetreiber haben die Daten gemäß Z 1 und Z 2 gleichzeitig dem Regelzone
 (5) Die Regelzonenführer haben die E-Control unverzüglich über Meldungen gemäß Abs. 2 und Abs. 3 zu informieren.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40188906","since":"2017-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40245975","since":"2022-08-01","amended_by":"BGBl. II Nr. 282/2022"} -->
 
 **6. Teil**
 **Erweiterte Datenmeldungen**
 **Erweiterte Datenmeldung bei einem Engpassfall im Erdgasbereich**
-§ 14. (1) Beträgt die Einschränkung von vertraglichen Lieferungen von Erdgas gemäß § 1 Abs. 1 Z 5 Erdgas-Energielenkungsdaten-Verordnung 2017 – GEnLD-VO 2017 mehr als 30 %, sind auf Anordnung der E-Control von den Regelzonenführern folgende Daten zu melden:
+§ 14. (1) Im Fall einer Einschränkung von vertraglichen Lieferungen von Erdgas gemäß § 14 Erdgas-Energielenkungsdaten-Verordnung 2017 (GEnLD-VO 2017), BGBl. II Nr. 416/2016, zuletzt geändert durch die Verordnung BGBl. II Nr. 274/2022, um mehr als 30 % oder zur Vorbereitung eines Krisenfalls sind auf Anordnung der E-Control von den Regelzonenführern folgende Daten zu melden:
 - 1. täglich bis spätestens 16 Uhr eine eigenständige Situationsbeschreibung und -bewertung;
 - 2. ehestmöglich, spätestens innerhalb von zwei Stunden nach Aufforderung, eine Situationsbewertung auf Basis von durch die E-Control vorgegebenen Szenarien.
-(2) Beträgt die Einschränkung von vertraglichen Lieferungen von Erdgas gemäß § 1 Abs. 1 Z 5 G-EnLD-VO 2017 mehr als 30 %, sind auf Anordnung der E-Control Änderungen der Angaben gemäß § 6 unverzüglich bekannt zu geben und die Angaben gemäß § 7 täglich für die folgenden sieben Kalendertage zu melden und die Angaben gemäß § 9 zu aktualisieren.
+(2) Im Fall des Abs. 1 sind auf Anordnung der E-Control Änderungen der Angaben gemäß § 6 unverzüglich bekannt zu geben und die Angaben gemäß § 7 täglich für die folgenden sieben Kalendertage zu melden und die Angaben gemäß § 9 zu aktualisieren.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40188907","since":"2017-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40245976","since":"2022-08-01","amended_by":"BGBl. II Nr. 282/2022"} -->
 
 **Erweiterungen bei einem Engpassfall im Erdgasbereich bzw. im Krisenfall**
-§ 15. Beträgt die Einschränkung von vertraglichen Lieferungen von Erdgas gemäß § 1 Abs. 1 Z 5 G-EnLD-VO 2017 mehr als 30 % (Engpassfall), oder liegen die Voraussetzungen gemäß § 4 Abs. 1 EnLG 2012 vor (Krisenfall), kann die E-Control insbesondere:
+§ 15. Im Fall einer Einschränkung von vertraglichen Lieferungen von Erdgas gemäß § 14 G-EnLD-VO 2017 um mehr als 30 % (Engpassfall), im Fall des Vorliegens der Voraussetzungen gemäß § 4 Abs. 1 EnLG 2012 (Krisenfall) oder zur Vorbereitung eines Krisenfalls kann die E-Control insbesondere:
 - 1. die Meldung der Daten gemäß § 2 Abs. 1 bis Abs. 4 jeweils innerhalb der nächsten Viertelstunde anordnen;
 - 2. die Meldung der Daten gemäß § 2 Abs. 7 jeweils an jedem Donnerstag bis 12 Uhr bzw. jeweils täglich bis 12 Uhr für den jeweiligen Vortag anordnen;
 - 3. die Meldung der Daten gemäß § 3 jeweils täglich bis 12 Uhr anordnen;
@@ -335,7 +335,7 @@ Die Netzbetreiber haben die Daten gemäß Z 1 und Z 2 gleichzeitig dem Regelzone
 § 19. Die den Gegenstand der Meldepflicht bildenden Daten sind in elektronischer Form unter Verwendung der von der E-Control vorgegebenen Formate auf elektronischem Wege (E-Mail oder andere von der E-Control definierte Schnittstellen) der E-Control zu übermitteln.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40188912","since":"2017-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR40245977","since":"2022-08-01","amended_by":"BGBl. II Nr. 282/2022"} -->
 
 **Weitergabe und Verwendung von Daten**
 § 20. (1) Daten, die auf Basis dieser Verordnung erhoben werden, dürfen ausschließlich für die im EnLG 2012 vorgesehenen Zwecke verwendet werden.
@@ -343,14 +343,15 @@ Die Netzbetreiber haben die Daten gemäß Z 1 und Z 2 gleichzeitig dem Regelzone
 - 1. den Landeshauptmännern für die Vollziehung des § 21 EnLG 2012 (Landesverbrauchskontingente) auf deren Verlangen folgende Verbrauchsdaten für die in ihrem jeweiligen Landesgebiet in den Netzbereichen mit einer Nennfrequenz von 50 Hz angesiedelten Endverbraucher mittels einheitlicher, von der E-Control vorgegebener Formulare in elektronischer Form zur Verfügung zu stellen:
   - a) tägliche Ganglinien bzw. aggregierte Tages-, Wochen- oder Monatssummen gemäß § 2 Abs. 5 Z 1,
   - b) Jahressummen gemäß § 5 Abs. 2 und Abs. 3 gegebenenfalls nach Verbraucherkategorien und nach Größenklassen.
-- 2. den Regelzonenführern für die Vorbereitung und operative Durchführung von Lenkungsmaßnahmen auf deren Verlangen die Daten gemäß § 5 Abs. 4 und Abs. 5, § 10 Abs. 1 und Abs. 3 Z 2, § 11 Abs. 2 und Abs. 3 und § 12 Abs. 3 jeweils mittels einheitlicher, von der E-Control vorgegebener Formate in elektronischer Form zur Verfügung gestellt werden.
+- 2. den Regelzonenführern für die Vorbereitung und operative Durchführung von Lenkungsmaßnahmen auf deren Verlangen die Daten gemäß § 2 Abs. 3, § 5 Abs. 4 und Abs. 5, § 10 Abs. 1 und Abs. 3 Z 2, § 11 Abs. 2 und Abs. 3 und § 12 Abs. 2 und 3 jeweils mittels einheitlicher, von der E-Control vorgegebener Formate in elektronischer Form zur Verfügung zu stellen.
 (3) Die E-Control kann eine Abgrenzung der Daten gemäß Abs. 2 Z 1 auf Bundesländer nur im Ausmaß der vorhandenen Informationen durchführen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40188913","since":"2017-01-01"} -->
+<!-- {"label":"§ 21","id":"NOR40245978","since":"2022-08-01","amended_by":"BGBl. II Nr. 282/2022"} -->
 
 **9. Teil**
 **Inkrafttreten**
 § 21. (1) Diese Verordnung tritt mit 1. Jänner 2017 in Kraft.
 (2) Die gemäß § 20 Abs. 4 von den Regelzonenführern durchzuführende Übermittlung der Daten gemäß § 6 Abs. 1 Z 1 und § 7 Abs. 1 Z 2 hat spätestens ab dem 30. Juni 2017 zu erfolgen. Bis dahin sind diese Daten von den Bilanzgruppenverantwortlichen an die E-Control zu übermitteln.
 (3) Mit dem Inkrafttreten dieser Verordnung tritt die Elektrizitäts-Energielenkungsdaten-Verordnung 2014, E-EnLD-VO 2014, BGBl. II Nr. 152/2014, außer Kraft. Sie ist jedoch auf anhängige Meldepflichten für den Zeitraum vom 1. Jänner bis 31. Dezember 2016 weiterhin anzuwenden.
+(4) Die Bestimmungen der E-EnLD-VO 2017 – Novelle 2022 treten am 1. August 2022 in Kraft. Die durch die E-EnLD-VO 2017 – Novelle 2022 erweiterten Meldepflichten bestehen auch für jene Berichtszeiträume, die vor Inkrafttreten der E-EnLD-VO 2017 – Novelle 2022 liegen.
