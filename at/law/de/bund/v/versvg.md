@@ -100,7 +100,7 @@ language_status: "official"
 (Anm.: Abs. 2 bis 6 aufgehoben durch Art. 1 Z 2, BGBl. I Nr. 51/2018)
 
 ## § 5c
-<!-- {"label":"§ 5c","id":"NOR40204673","since":"2019-01-01","amended_by":"BGBl. I Nr. 51/2018"} -->
+<!-- {"label":"§ 5c","id":"NOR40244230","since":"2022-08-01","amended_by":"BGBl. I Nr. 70/2022"} -->
 
 **Rücktrittsrecht**
 § 5c. (1) Der Versicherungsnehmer kann vom Versicherungsvertrag innerhalb von 14 Tagen, bei Lebensversicherungen innerhalb von 30 Tagen, ohne Angabe von Gründen zurücktreten.
@@ -113,9 +113,9 @@ language_status: "official"
 - 1. Informationen über die Rücktrittsfrist und deren Beginn,
 - 2. die Anschrift des Adressaten der Rücktrittserklärung,
 - 3. einen Hinweis auf die Regelungen der Abs. 4 bis 6.
-Die Rücktrittsbelehrung genügt jedenfalls diesen Anforderungen, wenn das Muster gemäß Anlage A verwendet wird.
+Die Rücktrittsbelehrung genügt jedenfalls diesen Anforderungen, wenn das Muster gemäß Anlage A verwendet wird. Eine Rücktrittsbelehrung, die derart fehlerhaft ist, dass sie dem Versicherungsnehmer die Möglichkeit nimmt, sein Rücktrittsrecht im Wesentlichen unter denselben Bedingungen wie bei zutreffender Belehrung auszuüben, ist einer fehlenden Belehrung gleichzuhalten.
 (4) Der Rücktritt ist in geschriebener Form gegenüber dem Versicherer zu erklären. § 45 Abs. 1 Z 2 bleibt unberührt. Die Rücktrittsfrist ist gewahrt, wenn die Rücktrittserklärung innerhalb der Frist abgesendet wird.
-(5) Das Rücktrittsrecht erlischt spätestens einen Monat nach Zugang des Versicherungsscheins einschließlich einer Belehrung über das Rücktrittsrecht.
+(5) Das Rücktrittsrecht erlischt spätestens einen Monat nach Zugang des Versicherungsscheins einschließlich einer Belehrung über das Rücktrittsrecht. Abs. 3 letzter Satz ist anzuwenden.
 (6) Hat der Versicherer vorläufige Deckung gewährt, so gebührt ihm die der Dauer der Deckung entsprechende Prämie.
 (7) Die vorstehenden Absätze gelten nicht für Versicherungsverträge über Großrisiken gemäß § 5 Z 34 VAG 2016.
 
@@ -1353,13 +1353,11 @@ unerläßlich ist. Das Verbot der Verarbeitung von Daten aus genetischen Analyse
 (3) Die im § 39 vorgesehene Bestimmung einer Zahlungsfrist muß einen Hinweis auf die eintretende Umwandlung der Versicherung enthalten.
 
 ## § 176
-<!-- {"label":"§ 176","id":"NOR40204675","since":"2019-01-01","amended_by":"BGBl. I Nr. 51/2018"} -->
+<!-- {"label":"§ 176","id":"NOR40244231","since":"2022-08-01","amended_by":"BGBl. I Nr. 70/2022"} -->
 
 § 176. (1) Wird eine Kapitalversicherung für den Todesfall, die in der Art genommen ist, daß der Eintritt der Verpflichtung des Versicherers zur Zahlung des vereinbarten Kapitals gewiß ist, durch Rücktritt, Kündigung oder Anfechtung aufgehoben, so hat der Versicherer den auf die Versicherung entfallenden Rückkaufswert zu erstatten.
-(Anm.: (1a)) Sind nicht alle Voraussetzungen für den Beginn der Rücktrittsfrist gemäß § 5c Abs. 2 erfüllt, so gebührt dem Versicherungsnehmer bei einem Rücktritt von einer Kapitalversicherung
-- – innerhalb eines Jahres nach Vertragsabschluss die für das erste Jahr gezahlten Prämien;
-- – ab dem zweiten bis zum Ablauf des fünften Jahres nach Vertragsabschluss der Rückkaufswert ohne Berücksichtigung der tariflichen Abschlusskosten und des Abzugs gemäß § 176 Abs. 4. Trägt der Versicherungsnehmer das Veranlagungsrisiko, so kann der Versicherer allfällige bis zum Rücktritt eingetretene Veranlagungsverluste berücksichtigen.
-(2) Das gleiche gilt bei einer Versicherung der in Abs. 1 bezeichneten Art auch dann, wenn nach dem Eintritt des Versicherungsfalls der Versicherer von der Verpflichtung zur Zahlung des vereinbarten Kapitals frei ist. Im Fall des § 170 Abs. 1 ist jedoch der Versicherer zur Erstattung des Rückkaufswerts nicht verpflichtet.
+(1a) Abs. 1 ist bei einem Rücktritt nach § 5c nicht anzuwenden.
+(2) In den Fällen des Abs. 1 außer bei einem Rücktritt nach § 5c hat der Versicherer den auf die Versicherung entfallenden Rückkaufswert auch dann zu erstatten, wenn nach dem Eintritt des Versicherungsfalls der Versicherer von der Verpflichtung zur Zahlung des vereinbarten Kapitals frei ist. Im Fall des § 170 Abs. 1 ist jedoch der Versicherer zur Erstattung des Rückkaufswerts nicht verpflichtet.
 (2a) Bei der Berechnung des Rückkaufswertes eines Vertrages, der von einem Versicherungsvermittler (§ 137 Abs. 1 GewO 1994) vermittelt wurde, der zum Zeitpunkt des Versicherungsvertrages nicht in das Register eingetragen war, darf die Provision nicht berücksichtigt werden.
 (2b) Bei der Berechnung der prämienfreien Versicherungsleistung für einen Vertrag, der von einem Versicherungsvermittler (§ 137 Abs. GewO 1994) vermittelt wurde, der zum Zeitpunkt des Versicherungsvertrages nicht in das Register eingetragen war, darf die Provision nicht berücksichtigt werden.
 (3) Der Rückkaufswert ist nach den anerkannten Regeln der Versicherungsmathematik auf Grund der Rechnungsgrundlagen der Prämienkalkulation für den Schluß der laufenden Versicherungsperiode als Zeitwert der Versicherung zu berechnen. Prämienrückstände werden vom Rückkaufswert abgesetzt.
