@@ -3786,10 +3786,10 @@ bei der Anwendung des § 15 als Vertragsbedienstete, die eine Hochschulbildung g
 § 90g. § 64a des Gehaltsgesetzes ist auf Lehrer an Volksschulen und Religionslehrer an Volksschulen des Entlohnungsschemas I L der Entlohnungsgruppe l 2a 2 mit der Maßgabe anzuwenden, daß an die Stelle der angeführten Verwendungsgruppen die gemäß § 90d Abs. 2 entsprechenden Entlohnungsgruppen treten.
 
 ## § 90h
-<!-- {"label":"§ 90h","id":"NOR40230537","since":"2020-09-01","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 90h","id":"NOR40246088","since":"2022-08-01","amended_by":"BGBl. I Nr. 137/2022"} -->
 
 **Einreihung in das Entlohnungsschema II L**
-§ 90h. (1) Eine Einreihung in das Entlohnungsschema II L ist für Vertragslehrer vorgesehen, die ausschließlich in nicht gesicherter Verwendung stehen. Ebenso sind Vertragslehrer an Volksschulen, Mittelschulen, Sonderschulen, an Polytechnischen Schulen und an Berufsschulen, die nicht für eine dauernde Beschäftigung mit mehr als zehn Wochenstunden aufgenommen werden, in das Entlohnungsschema II L einzureihen.
+§ 90h. (1) Eine Einreihung in das Entlohnungsschema II L ist für Vertragslehrer vorgesehen, die ausschließlich in nicht gesicherter Verwendung stehen.
 (2) Als nicht gesicherte Verwendung gelten
 - 1. Verwendung zur Vertretung einer konkret bestellten Person (konkret bestellter Personen),
 - 2. Verwendung im Rahmen eines Schulversuches, wenn dessen Änderung oder Wegfall zu einem Entfall von Werteinheiten oder zum Entfall von Stunden eines bestimmten Unterrichtsgegenstandes führen kann,
@@ -3798,7 +3798,7 @@ bei der Anwendung des § 15 als Vertragsbedienstete, die eine Hochschulbildung g
 - 5. Verwendung in der Nachmittagsbetreuung,
 - 6. Verwendung in der Lehrerreserve,
 - 7. sonstige Verwendung, die als solche aus wichtigen organisatorischen Gründen nur für einen von vornherein begrenzten Zeitraum vorgesehen ist.
-(3) In den Fällen des Abs. 1 erster Satz ist im Dienstvertrag anzugeben, für welche der im Abs. 2 angeführten Verwendungen das Dienstverhältnis eingegangen wird.
+(3) In den Fällen des Abs. 1 ist im Dienstvertrag anzugeben, für welche der im Abs. 2 angeführten Verwendungen das Dienstverhältnis eingegangen wird.
 (4) § 4 Abs. 4 ist auf Vertragslehrer des Entlohnungsschemas II L nicht anzuwenden.
 
 ## § 90i
@@ -3819,11 +3819,10 @@ bei der Anwendung des § 15 als Vertragsbedienstete, die eine Hochschulbildung g
 (2) Abs. 1 gilt nicht für eine Vertretung gemäß § 90h Abs. 2 Z 1, wenn anzunehmen ist, daß der Anlaß für die Vertretung während der Hauptferien entfällt und ein Dienstverhältnis für eine andere Verwendung ab dem Beginn des anschließenden Unterrichtsjahres nicht vorgesehen ist.
 
 ## § 90k
-<!-- {"label":"§ 90k","id":"NOR40172506","since":"2015-09-01","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 90k","id":"NOR40246089","since":"2022-08-01","amended_by":"BGBl. I Nr. 137/2022"} -->
 
 **Gesamtverwendungsdauer im Entlohnungsschema II L für Lehrer in nicht gesicherter Verwendung**
-§ 90k. (1) Die Zeiträume einer Verwendung als Vertragslehrer des Entlohnungsschemas II L an einer im § 90c Abs. 3 angeführten Einrichtung oder mehrerer solcher Verwendungen beim selben Dienstgeber dürfen für einen Vertragslehrer insgesamt fünf Jahre nicht übersteigen. Vorangegangene Zeiträume einer Verwendung als Vertragslehrer des Entlohnungsschemas I L oder in einem öffentlich-rechtlichen Dienstverhältnis an einer im § 90c Abs. 3 angeführten Einrichtung oder mehrerer solcher Verwendungen sind für diesen Zeitraum anzurechnen.
-(2) Abs. 1 ist auf Vertragslehrer des Entlohnungsschemas II L im Sinne des § 90h Abs. 1 letzter Satz nicht anzuwenden.
+§ 90k. Die Zeiträume einer Verwendung als Vertragslehrperson des Entlohnungsschemas II L an einer im § 90c Abs. 3 angeführten Einrichtung oder mehrerer solcher Verwendungen beim selben Dienstgeber dürfen für eine Vertragslehrperson insgesamt fünf Jahre nicht übersteigen. Vorangegangene Zeiträume einer Verwendung als Vertragslehrperson des Entlohnungsschemas I L oder in einem öffentlich-rechtlichen Dienstverhältnis an einer im § 90c Abs. 3 angeführten Einrichtung oder mehrerer solcher Verwendungen sind für diesen Zeitraum anzurechnen
 
 ## § 90l
 <!-- {"label":"§ 90l","id":"NOR40160561","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
