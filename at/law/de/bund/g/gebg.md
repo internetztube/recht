@@ -114,7 +114,7 @@ language_status: "official"
 (4) Der Gebührenschuldner hat die Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 an die Urkundsperson (§ 3 Abs. 5), bei den übrigen Schriften und Amtshandlungen an die Behörde, bei der die gebührenpflichtige Schrift anfällt oder von der die gebührenpflichtige Amtshandlung vorgenommen wird, zu entrichten. Die Urkundsperson oder die Behörde haben auf der gebührenpflichtigen Schrift einen Vermerk über die Höhe der entrichteten oder zu entrichtenden Gebühr anzubringen. Ist die Anbringung des Vermerkes auf der Schrift selbst nicht möglich, muss die Gebührenentrichtung aus dem Verwaltungsakt nachvollziehbar sein. Verbleibt die gebührenpflichtige Schrift nicht im Verwaltungsakt, hat der Vermerk außerdem die Bezeichnung der Behörde oder der Urkundsperson sowie das Datum, an dem diese den Vermerk angebracht hat, zu enthalten. Für die Urkundsperson sind hinsichtlich der Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 die Vorschriften des § 34 Abs. 1 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40246239","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 14","id":"NOR40246240","since":"2022-08-01","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -161,7 +161,7 @@ Tarifpost
 **5 Beilagen**
 (1) Beilagen, das sind Schriften und Druckwerke aller Art, wenn sie einer gebührenpflichtigen Eingabe (einem Protokolle) beigelegt werden, von jedem Bogen feste Gebühr ……………… 3,90 Euro,
 jedoch nicht mehr als 21,80 Euro je Beilage.
-(1a) Beilagen, die auf elektronischem Wege einer gebührenpflichtigen Eingabe (einem Protokoll) beigelegt werden, je Beilage……………………………………………………………..……. 3,90 Euro
+(1a) Beilagen, die auf elektronischem Wege einer gebührenpflichtigen Eingabe (einem Protokoll) beigelegt werden, je Beilage………………………………………………..…….……………. 3,90 Euro
 (2) Die Beilagengebühr entfällt, wenn eine Schrift bei einer früheren Verwendung als Beilage bereits vorschriftsmäßig gestempelt wurde oder für sie eine Gebühr nach einer anderen Bestimmung dieses Bundesgesetzes entrichtet wurde oder festzusetzen ist oder mit einem Vermerk gemäß § 13 Abs. 4 versehen ist.
 (3) Von der Beilagengebühr sind befreit
 - 1. Armutszeugnisse;
@@ -418,6 +418,17 @@ Tarifpost
 (3) Ausländische Schriften, die im Verfahren zur Ermittlung der Fähigkeit, eine eingetragene Partnerschaft begründen zu können, vorgelegt werden (einschließlich darauf angebrachter Beglaubigungsvermerke).………………………………………………………………….…80 Euro
 (4) Die gemäß Abs. 3 vergebührten Schriften sind von der Gebührenpflicht gemäß § 14 Tarifpost 4, 13 und 14 befreit.
 (5) Die Gebührenschuld entsteht mit der Einbringung des Antrages auf Ermittlung der Fähigkeit, eine eingetragene Partnerschaft begründen zu können. Gebührenschuldner sind die Antragsteller zur ungeteilten Hand.
+Tarifpost
+**19 Grenzüberschreitende Abfallverbringung**
+(1) Erledigungsgebühr
+- 1. Genehmigung einer Ein- und/oder Ausfuhr gemäß § 69 Abs. 1 des Abfallwirtschaftsgesetzes 2002 (AWG 2002), BGBl. I Nr. 102/2002, mit Bescheid 400 Euro
+- 2. Genehmigung einer Durchfuhr gemäß § 69 Abs. 1 AWG 2002, mit Bescheid 100 Euro
+- 3. Vorabzustimmung gemäß § 71a AWG 2002, mit Bescheid 850 Euro
+- 4. Änderung einer Genehmigung gemäß § 69 Abs. 1 oder § 71a AWG 2002, mit Bescheid 100 Euro
+(2) Die Gebührenschuld für Erledigungen gemäß Abs. 1 entsteht mit deren Hinausgabe.
+(3) Gebührenschuldner ist derjenige, für den oder in dessen Interesse die Erledigung ausgestellt wird.
+(4) Die Ansuchen um Ausstellung der in Abs. 1 angeführten Schriften sind von der Gebührenpflicht des § 14 Tarifpost 6 befreit.
+(5) Die Ausstellung der in Abs. 1 angeführten Schriften und die Vornahme der darin angeführten Amtshandlungen sind von den Verwaltungsabgaben des Bundes befreit.
 
 ## § 14a
 <!-- {"label":"§ 14a","id":"NOR40178484","since":"2015-12-29","amended_by":"BGBl. I Nr. 163/2015"} -->
