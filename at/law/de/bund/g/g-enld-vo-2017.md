@@ -13,7 +13,7 @@ language_status: "official"
 # Erdgas-Energielenkungsdaten-Verordnung 2017
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40188915","since":"2017-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40245392","since":"2022-08-01","amended_by":"BGBl. II Nr. 274/2022"} -->
 
 **1. Teil**
 **Allgemeines**
@@ -23,13 +23,13 @@ language_status: "official"
 - 2. „Betreiber von Produktionsanlagen“ eine natürliche oder juristische Person oder eingetragene Personengesellschaft, die für den technischen Betrieb und die Wartung einer Produktionsanlage verantwortlich ist;
 - 3. „Betreiber von Speichern“ eine natürliche oder juristische Person oder eingetragene Personengesellschaft, die für den technischen Betrieb und die Wartung eines Speichers (Speicheranlage bzw. Speicherstation) verantwortlich ist;
 - 4. „biogene Gase“ die auf Erdgasqualität aufbereiteten biogenen Gase, die auch in das Erdgasnetz eingespeist werden;
-- 5. „Einschränkung von vertraglichen Lieferungen“ jede Unterschreitung der vom Versorger gemeldeten aggregierten Vorschauwerte für Bezüge vom Virtuellen Handelspunkt und für Importe um mehr als 30 %;
+- 5. „Einschränkung von vertraglichen Lieferungen“ jede Unterschreitung der vom Versorger gemeldeten aggregierten Vorschauwerte für Bezüge vom Virtuellen Handelspunkt und für Importe um mehr als 30 % gegenüber der letztgültigen Nominierung;
 - 6. „Ein- und Ausspeicherkapazität (-rate) eines Speichers“ jene maximal mögliche Menge pro Zeiteinheit, die in den Speicher eingebracht beziehungsweise aus diesem entnommen werden kann;
 - 7. „erhebliche Reduktion der Importe“ eine an zumindest einem Einspeisepunkt auftretende Unterschreitung der tatsächlich eingespeisten Mengen von den als initiale Nominierung „D-1“ angemeldeten und im day-ahead-Matchingergebnis bestätigten Mengen um mehr als 30 %;
 - 8. „Erhebungsperiode“ jenen Zeitraum, über den zu meldende Daten zu aggregieren sind;
 - 9. „Erhebungsstichtag“ den Tag und „Erhebungszeitpunkt“ den Zeitpunkt, auf den sich die Erhebung zu beziehen hat;
 - 10. „Exporte“ jene Mengen gasförmiger Energieträger, welche grenzüberschreitend ins Ausland verbracht werden;
-- 11. „gasförmige Energieträger“ Erdgas sowie biogene Gase;
+- 11. „gasförmige Energieträger“ Erdgas sowie erneuerbare Gase;
 - 12. „Gastag“ den Zeitraum, der um 6 Uhr eines Kalendertages beginnt und um 6 Uhr des darauf folgenden Kalendertages endet;
 - 13. „Grenzkopplungspunkt“ einen Netzkopplungspunkt an der Marktgebietsgrenze zu einem anderen Marktgebiet;
 - 14. „Großabnehmer“ alle Endverbraucher gemäß § 7 Abs. 1 Z 11 GWG 2011, BGBl. I Nr. 107/2011, in der Fassung BGBl. II Nr. 226/2015, mit einer vertraglich vereinbarten Höchstleistung von mehr als 50 000 kWh pro Stunde;
@@ -43,14 +43,15 @@ language_status: "official"
 - 22. „maximale Netto-Heizleistung“ die einem Wärmenetz oder Fernwärmenetz von einem Wärmekraftwerk mit KWK zugeführte Wärme des Wärmeträgers;
 - 23. „Messwert“ einen Wert der angibt, in welchem Umfang Leistung/Menge als gemessener Leistungs- oder Mengenmittelwert in einem konstanten Zeitraster (Messperiode) an bestimmten Zählpunkten im Netz eingespeist oder entnommen wurde;
 - 24. „Normzustand“ den durch die Zustandsgrößen absoluter Druck von 1013,25 mbar und Temperatur von 0 Grad Celsius gekennzeichneten Zustand eines gasförmigen Energieträgers;
-- 25. „Polstergas“ jenen Teil der im Speicher enthaltenen gasförmigen Energieträger, der nicht zur regulären Speichernutzung sondern zur Aufrechterhaltung des Speicherbetriebs dient;
+- 25. „Polstergas“ jenen Teil der im Speicher enthaltenen gasförmigen Energieträger, der nicht zur regulären Speichernutzung sondern zur Aufrechterhaltung des Speicherbetriebs erforderlich ist;
 - 26. „Produktion“ alle auf dem Bundesgebiet geförderten trockenen vermarktbaren (nach Reinigung und Extraktion von Erdgaskondensaten und Schwefel) Mengen;
 - 27. „Produktionskapazität (-rate)“ jene maximal mögliche Menge pro Zeiteinheit, die aus einer Produktionsanlage entnommen werden kann;
 - 28. „Speicher“ eine, einem Erdgasunternehmen gehörende und/oder von ihm betriebene Anlage zur Speicherung von Erdgas;
-- 29. „Speicherbewegung“ jene Menge gasförmiger Energieträger, die im Berichtszeitraum in einen Speicher eingepresst (Einspeicherung) oder aus einem Speicher entnommen wird (Speicherentnahme);
+- 29. „Speicherbewegung“ jene Menge gasförmiger Energieträger, die im Berichtszeitraum in einen Speicher eingepresst (Einspeicherung) oder aus einem Speicher entnommen wird (Ausspeicherung);
 - 30. „Speicherinhalt“ jene Menge gasförmiger Energieträger, die sich zum Erhebungszeitpunkt im Speicher befindet, wobei das Polstergas abzuziehen ist;
 - 31. „Speichervolumen“ jene Menge gasförmiger Energieträger, die maximal in einen Speicher eingebracht werden kann, wobei das Polstergas abzuziehen ist;
 - 32. „Standort“ ein oder mehrere zusammenhängende/s, im Eigentum oder in der Verfügungsgewalt eines Endverbrauchers stehende/s Betriebsgelände, soweit es/sie hinsichtlich der wirtschaftlichen Tätigkeiten eine Einheit bilden/t und für das/die ein Endverbraucher gasförmige Energieträger bezieht und gegebenenfalls über ein eigenes Netz zu Selbstkosten verteilt;
+- 32a. „technisches Speichergas“ jenen Teil der im Speicher enthaltenen gasförmigen Energieträger, der weder als Polstergas, noch zur regulären Speichernutzung, sondern bei Wartungs- und Instandhaltungsmaßnahmen zusätzlich verwendet wird;
 - 33. „verfügbare Stundenraten“ jene maximal verfügbaren Raten pro Stunde, die jedenfalls aufgrund vertraglicher Vereinbarungen zur Versorgung von Endverbrauchern tatsächlich verfügbar gemacht werden können;
 - 34. „zusätzlich aktivierbare Stundenraten“ jene maximal verfügbaren Stundenraten, die über die verfügbaren Stundenraten hinausgehend aufgebracht werden können, insbesondere über nicht kontrahierte Speicherraten und Produktionsraten.
 (2) „Verbraucherkategorien“ im Sinne dieser Verordnung sind:
@@ -63,7 +64,7 @@ Die beiden Verbraucherkategorien sind jeweils nach Größenklassen des Bezugs zu
 (6) Die im Rahmen dieser Verordnung für gasförmige Energieträger erhobenen bzw. gemeldeten stündlichen Leistungs- und Energiemengenangaben (Messwerte) sind auf den jeweiligen gemessenen Brennwert zu beziehen. Alle anderen Leistungs- und Energiemengenangaben (Messwerte), die im Rahmen dieser Verordnung für gasförmige Energieträger erhoben bzw. gemeldet werden, sind auf den Normzustand zu beziehen und unter Anwendung des in § 2 Abs. 1 Z 13 Gas-Systemnutzungsentgelte-Verordnung 2013 – GSNE-VO 2013, BGBl. II Nr. 309/2012, festgelegten Verrechnungsbrennwerts in kWh umzurechnen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40188916","since":"2017-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40245393","since":"2022-08-01","amended_by":"BGBl. II Nr. 274/2022"} -->
 
 **2. Teil**
 **Aktuelle und historische Daten**
@@ -83,11 +84,12 @@ Die Daten gemäß lit. b und lit. c können, soweit eine Trennung nicht möglich
   - a) die Abgabe an Endverbraucher,
   - b) die Netzverluste (Abgabe an die Bilanzgruppe Netzverluste).
 Korrekturen insbesondere aufgrund des 2. Clearings sind unverzüglich zu melden;
-- 2. von den Netzbetreibern die Abgabe an Großabnehmer jeweils getrennt nach Zählpunkten.
+- 2. von den Netzbetreibern und dem Verteilergebietsmanager die Abgabe an Großabnehmer jeweils getrennt nach Zählpunkten;
+- 3. von den Netzbetreibern die Abgabe an leistungsgemessene Kunden, je Kalenderwoche nach Größenklassen, sowie, sobald möglich, unterschieden nach ÖNACE-Haupttätigkeit nach dem Unternehmensregistereintrag.
 (3) Daten gemäß Abs. 1 sind jeweils spätestens bis zum 20. Kalendertag nach jedem Monatsletzten des Berichtsmonats als vollständiger Datensatz für den gesamten Berichtsmonat zu übermitteln.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40188917","since":"2017-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40245394","since":"2022-08-01","amended_by":"BGBl. II Nr. 274/2022"} -->
 
 **Tageswerte**
 § 3. (1) Jeweils täglich spätestens bis 14 Uhr ist von den Speicherunternehmen bzw. von den Betreibern von Speichern für den Erhebungszeitpunkt 6 Uhr des vorangegangen Gastags der Speicherinhalt zu melden.
@@ -95,17 +97,26 @@ Korrekturen insbesondere aufgrund des 2. Clearings sind unverzüglich zu melden;
 (2) Jeweils an jedem Mittwoch spätestens bis 14 Uhr sind für den Erhebungszeitpunkt 6 Uhr des vorangegangen Gastags zu melden:
 - 1. von den Produzenten bzw. von den Betreibern von Produktionsanlagen die in Speichern eingelagerten Produktionsmengen je Speicherunternehmen;
 - 2. von den Speicherunternehmen bzw. von den Betreibern von Speichern der Speicherinhalt je Speicherkunde;
-- 3. von den Speicherkunden der für die österreichische Endverbraucherversorgung verfügbare Speicherinhalt je Speicherunternehmen.
+- 3. von den Speicherkunden der verfügbare Speicherinhalt je Speicherunternehmen, jeweils getrennt nach den Mengen
+  - a) für die österreichische Endverbraucherversorgung,
+  - b) für die geschützten Kunden in Österreich,
+  - c) gemäß § 26a EnLG (geschützte Gasmengen).
+
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR40245399","since":"2022-08-01","amended_by":"BGBl. II Nr. 274/2022"} -->
+
+**Monatswerte**
+§ 3a. Jeweils spätestens bis zum 20. Kalendertag des Folgemonats ist von den Netzbetreibern für die Erhebungsperiode des vorangegangenen Monates die Abgabe an geschützte Kunden gemäß § 7 Abs. 1 Z 20a Gaswirtschaftsgesetz 2011, getrennt nach Haushaltskunden und andere geschützte Kunden, zu melden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40188918","since":"2017-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40245395","since":"2022-08-01","amended_by":"BGBl. II Nr. 274/2022"} -->
 
 **Jahreswerte**
 § 4. Jeweils spätestens bis zum 15. Februar des der Erhebungsperiode folgenden Jahres sind für die Erhebungsperiode eines Kalenderjahres zu melden:
 - 1. von den Netzbetreibern:
   - a) die Abgabe an Endverbraucher getrennt nach Verbraucherkategorien und Größenklassen des Bezugs,
   - b) die Anzahl der Endverbraucher sowie der Zählpunkte jeweils getrennt nach Verbraucherkategorien und Größenklassen des Bezugs;
-- 2. von den Speicherunternehmen bzw. von den Betreibern von Speichern für sämtliche auf dem Bundesgebiet befindlichen Speicher das Speichervolumen, die Ein- und Ausspeicherkapazität sowie das vorhandene Polstergas jeweils getrennt je Speicher. Unterjährige Änderungen sind unmittelbar unter Angabe des Änderungsdatums bekannt zu geben;
+- 2. von den Speicherunternehmen bzw. von den Betreibern von Speichern für sämtliche auf dem Bundesgebiet befindlichen Speicher das Speichervolumen, die Ein- und Ausspeicherkapazität sowie das vorhandene Polstergas und technische Speichergas jeweils getrennt je Speicher. Unterjährige Änderungen sind unmittelbar unter Angabe des Änderungsdatums bekannt zu geben;
 - 3. von den Produzenten bzw. von den Betreibern von Produktionsanlagen von Erdgas für sämtliche auf dem Bundesgebiet befindlichen Produktionsanlagen die Produktionskapazität. Unterjährige Änderungen sind unmittelbar unter Angabe des Änderungsdatums bekannt zu geben.
 
 ## § 5
@@ -140,13 +151,13 @@ Korrekturen insbesondere aufgrund des 2. Clearings sind unverzüglich zu melden;
 § 7. Spätestens bis zum 15. Februar des dem Erhebungsstichtag folgenden Jahres sind von Fernwärmeunternehmen mit hydraulisch zusammenhängenden Fernwärmenetzen mit einer gesamten maximalen Netto-Heizleistung aller damit verbundenen Heizwerke und Heizkraftwerke von zumindest 50 MW (thermisch) oder einer gesamten jährlichen Wärmeabgabe von zumindest 300 GWh jeweils zum Erhebungszeitpunkt 31. Dezember 24 Uhr die Bruttoengpassleistung sowie die maximale Netto-Heizleistung sämtlicher Heizwerke und Heizkraftwerke jeweils getrennt nach Blöcken und Primärenergieträgern zu melden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40188922","since":"2017-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40245396","since":"2022-08-01","amended_by":"BGBl. II Nr. 274/2022"} -->
 
 **5. Teil**
 **Vorkehrungen für den Krisenfall**
 **Erhebungen zum Monitoring der Versorgungssicherheit**
 § 8. (1) Jährlich bis zum 30. April sind von den Fernleitungsnetzbetreibern jeweils für die Erhebungsperiode vom 1. Jänner 6 Uhr des Vorjahres bis zum 1. Jänner 6 Uhr des aktuellen Jahres sowie als Vorschau zumindest für die dem Berichtsjahr folgenden zwei Jahre eine Beschreibung der durchgeführten und geplanten Instandhaltungs- und Erweiterungsprogramme inklusive einer allgemeinen Beschreibung der Instandhaltungs- und Erweiterungsstrategien, jeweils untergliedert nach Netzebenen und Betriebsmitteln zu melden.
-(2) Von den Erdgashändlern sind spätestens bis zum 15. Oktober jeden Jahres für den Erhebungszeitpunkt 1. Oktober 6 Uhr des Berichtsjahres die aus Erdgasbezugsverträgen aus Importen mit einer mehr als einjährigen Laufzeit tatsächlich bezogenen Mengen für die vorangegangenen zwölf Monate und die kontrahierten Jahresmengen (maximale Vertragswerte) für die kommenden zwölf Monate, unter Angabe der jeweiligen Restlaufzeit(en) zu melden.
+(2) Von den Erdgashändlern sind spätestens bis zum 15. Oktober jeden Jahres für den Erhebungszeitpunkt 1. Oktober 6 Uhr des Berichtsjahres die aus Erdgasbezugsverträgen aus Importen mit einer mehr als einjährigen Laufzeit tatsächlich bezogenen Mengen für die vorangegangenen zwölf Monate und die kontrahierten Jahresmengen (minimale und maximale Vertragswerte) für die kommenden zwölf Monate, unter Angabe der jeweiligen Restlaufzeit(en) zu melden.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40188923","since":"2017-01-01"} -->
@@ -187,14 +198,15 @@ Korrekturen insbesondere aufgrund des 2. Clearings sind unverzüglich zu melden;
 § 13. Von den Fernleitungsnetzbetreibern sind Informationen über eine Reduktion der Importe von Erdgas in vorgelagerten Marktgebieten bzw. Fernleitungsnetzen sowie Informationen aus dem „Regional Coordination System for Gas“ der ENTSO-G, die eine erhebliche Reduktion der Importe nach sich ziehen können, unverzüglich zu melden und gleichzeitig an den Verteilergebietsmanager zu übermitteln. Die Informationen können mit Zustimmung der E-Control vom Marktgebietsmanager übermittelt werden. In diesem Fall sind die Fernleitungsnetzbetreiber von ihrer diesbezüglichen Meldepflicht an die E-Control entbunden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40188928","since":"2017-01-01"} -->
+<!-- {"label":"§ 14","id":"NOR40245397","since":"2022-08-01","amended_by":"BGBl. II Nr. 274/2022"} -->
 
 **7. Teil**
 **Erweiterte Datenmeldungen im Engpass- bzw. Krisenfall**
-§ 14. Beträgt die Einschränkung von vertraglichen Lieferungen mehr als 30 % (Engpassfall), oder liegen die Voraussetzungen gemäß § 4 Abs. 1 EnLG 2012 vor (Krisenfall), kann die E-Control insbesondere:
-- 1. die Meldung der Daten gemäß § 2 Abs. 1 jeweils innerhalb der nächsten Stunde anordnen;
-- 2. die Meldung der Daten gemäß § 3 Abs. 2 und § 5 Abs. 1 in kürzeren Intervallen sowie gemäß § 5 Abs. 1 für einen längeren Vorschauhorizont anordnen.
-- 3. die Meldung der Daten gemäß § 4, § 7, § 9 sowie § 10 Abs. 2 jeweils aktuell anordnen.
+§ 14. Wenn die Einschränkung von vertraglichen Lieferungen mehr als 30 % gegenüber der initialen Nominierung beträgt (Engpassfall), die Voraussetzungen gemäß § 4 Abs. 1 EnLG 2012 vorliegen (Krisenfall) oder zur Vorbereitung eines Krisenfalls kann die E-Control erweiterte Datenmeldungen anordnen. Dies umfasst insbesondere:
+- 1. die Meldung der Daten gemäß § 2 Abs. 1 und Abs. 2 Z 2 jeweils innerhalb der nächsten Stunde;
+- 2. die Meldung der Daten gemäß § 3 Abs. 2 und § 5 Abs. 1 in kürzeren Intervallen sowie gemäß § 5 Abs. 1 für einen längeren Vorschauhorizont;
+- 3. die Meldung der Daten gemäß § 4, § 7, § 9 sowie § 10 Abs. 2 jeweils aktuell;
+- 4. die Meldung der Daten gemäß § 2 Abs. 2 Z 3, jeweils am Mittwoch der folgenden Kalenderwoche.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40188929","since":"2017-01-01"} -->
@@ -241,10 +253,11 @@ Korrekturen insbesondere aufgrund des 2. Clearings sind unverzüglich zu melden;
 (3) Aus Gründen der Einfachheit und Zweckmäßigkeit sind Daten gemäß § 2, die dem Marktgebietsmanager zur Verfügung stehen und die der E-Control übermittelt werden, gleichzeitig an den Verteilergebietsmanager zu übermitteln.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40188934","since":"2017-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR40245398","since":"2022-08-01","amended_by":"BGBl. II Nr. 274/2022"} -->
 
 **10. Teil**
 **Inkrafttreten**
 § 20. (1) Diese Verordnung tritt mit 1. Jänner 2017 in Kraft.
 (2) Die Daten gemäß § 2 Abs. 1 für den Berichtszeitraum 1. Jänner 2017, 6 Uhr, bis 1. April 2017, 6 Uhr, sind spätestens bis 15. April 2017 einmalig als vollständiger Datensatz zu übermitteln.
 (3) Mit dem Inkrafttreten dieser Verordnung tritt die Erdgas-Energielenkungsdaten-Verordnung 2014, G-EnlD-VO 2014, BGBl. II Nr. 151/2014, außer Kraft. Sie ist jedoch auf anhängige Meldepflichten für den Zeitraum vom 1. Jänner bis 31. Dezember 2016 weiterhin anzuwenden.
+(4) Die Bestimmungen der G-EnLD-VO 2017 – Novelle 2022 treten am 1. August 2022 in Kraft. Die durch die G-EnLD-VO 2017 – Novelle 2022 erweiterten Meldepflichten bestehen auch für jene Berichtszeiträume, die vor Inkrafttreten der G-EnLD-VO 2017 – Novelle 2022 liegen.
