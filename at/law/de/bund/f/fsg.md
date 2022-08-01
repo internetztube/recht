@@ -312,17 +312,18 @@ Der Bewerber um eine Lenkberechtigung hat den Antrag auf Erteilung einer Lenkber
 (8) Die Verkehrszuverlässigkeit ist von der das Verfahren führenden Behörde zu beurteilen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40172238","since":"2015-10-01","amended_by":"BGBl. I Nr. 74/2015"} -->
+<!-- {"label":"§ 8","id":"NOR40245588","since":"2022-08-01","amended_by":"BGBl. I Nr. 121/2022"} -->
 
 **Gesundheitliche Eignung**
 § 8. (1) Vor der Erteilung einer Lenkberechtigung hat der Antragsteller der Behörde ein ärztliches Gutachten vorzulegen, daß er zum Lenken von Kraftfahrzeugen gesundheitlich geeignet ist. Das ärztliche Gutachten hat auszusprechen, für welche Gruppe(n) von Lenkberechtigungen der Antragsteller gesundheitlich geeignet ist, darf im Zeitpunkt der Entscheidung nicht älter als 18 Monate sein und ist von einem in die Ärzteliste eingetragenen sachverständigen Arzt gemäß § 34 zu erstellen. Die militärärztliche Feststellung der gesundheitlichen Eignung zum Lenken eines Kraftfahrzeuges einer oder mehrerer Gruppe(n) gilt für die Dauer von 18 Monaten ab ihrer Ausstellung auch als solches ärztliches Gutachten.
 (2) Sind zur Erstattung des ärztlichen Gutachtens besondere Befunde oder im Hinblick auf ein verkehrspsychologisch auffälliges Verhalten eine Stellungnahme einer verkehrspsychologischen Untersuchungsstelle erforderlich, so ist das ärztliche Gutachten von einem Amtsarzt zu erstellen; der Antragsteller hat diese Befunde oder Stellungnahmen zu erbringen. Wenn im Rahmen der amtsärztlichen Untersuchung eine sichere Entscheidung im Hinblick auf die gesundheitliche Eignung nicht getroffen werden kann, so ist erforderlichenfalls eine Beobachtungsfahrt anzuordnen.
+(2a) Personen, die aufgrund einer gesundheitlichen Beeinträchtigung eine befristete Lenkberechtigung erhalten und zu deren Verlängerung ein ärztliches Gutachten erbringen müssen, sind hinsichtlich der zur Erlangung des ärztlichen Gutachtens erforderlichen Schriften und der Ausstellung des neuen Führerscheines im Zuge dieser Verlängerung von Stempelgebühren und Verwaltungsabgaben befreit. Für die Ausstellung des Führerscheines ist jedoch ein Kostenersatz zu leisten, der jener Gebietskörperschaft zukommt, die den Aufwand für die Behörde zu tragen hat, die die Herstellung des Führerscheines in Auftrag gegeben hat. Die Höhe dieses Kostenersatzes ist durch Verordnung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie festzusetzen.
 (3) Das ärztliche Gutachten hat abschließend auszusprechen: „geeignet“, „bedingt geeignet“, „beschränkt geeignet“ oder „nicht geeignet“. Ist der Begutachtete nach dem ärztlichen Befund
 - 1. gesundheitlich zum Lenken von Kraftfahrzeugen einer oder mehrerer Klassen ohne Einschränkung geeignet, so hat das Gutachten „geeignet“ für diese Klassen zu lauten;
 - 2. zum Lenken von Kraftfahrzeugen einer oder mehrerer Klassen nur unter der Voraussetzung geeignet, dass er Körperersatzstücke oder Behelfe oder dass er nur Fahrzeuge mit bestimmten Merkmalen verwendet oder dass er sich ärztlichen Kontrolluntersuchungen unterzieht, so hat das Gutachten „bedingt geeignet“ für die entsprechenden Klassen zu lauten und Befristungen, Auflagen oder zeitliche, örtliche oder sachliche Beschränkungen der Gültigkeit anzuführen, unter denen eine Lenkberechtigung ohne Gefährdung der Verkehrssicherheit erteilt werden kann; dies gilt auch für Personen, deren Eignung nur für eine bestimmte Zeit angenommen werden kann und bei denen amtsärztliche Nachuntersuchungen erforderlich sind;
 - 3. zum Lenken nur eines bestimmten Fahrzeuges nach § 2 Z 24 KFG 1967 geeignet, so hat das Gutachten „beschränkt geeignet“ zu lauten und anzugeben, durch welche körperlichen Beeinträchtigungen die Eignung beschränkt ist und in welcher Form diese körperlichen Beeinträchtigungen ausgeglichen werden können;
 - 4. zum Lenken von Kraftfahrzeugen einer oder mehrerer Klassen nicht geeignet, so hat das Gutachten „nicht geeignet“ für die entsprechenden Klassen zu lauten.
-(3a) Die Dauer der Befristung ist vom Zeitpunkt der Ausfertigung des amtsärztlichen Gutachtens zu berechnen.
+(3a) Die Dauer der Befristung ist vom Zeitpunkt der Ausfertigung des amtsärztlichen Gutachtens zu berechnen. Einen Antrag auf Verlängerung einer Lenkberechtigung kann die antragstellende Person bei der Behörde ihrer Wahl innerhalb des Bundesgebietes einbringen; diese Behörde hat darüber zu entscheiden.
 (4) Wenn das ärztliche Gutachten die Eignung zum Lenken von Kraftfahrzeugen von der Erfüllung bestimmter Auflagen, wie insbesondere die Verwendung von bestimmten Behelfen oder die regelmäßige Beibringung einer fachärztlichen Stellungnahme abhängig macht, so sind diese Auflagen beim Lenken von Kraftfahrzeugen zu befolgen.
 (5) Eine Person, deren Lenkberechtigung durch den Ablauf einer Befristung erloschen ist und die den Antrag auf Verlängerung der Lenkberechtigung vor Ablauf der Befristung gestellt hat, ist berechtigt, für längstens drei weitere Monate nach Ablauf der Befristung im Bundesgebiet Kraftfahrzeuge der entsprechenden Klasse zu lenken, wenn die rechtzeitige Verlängerung der Lenkberechtigung ohne Verschulden der betreffenden Person nicht möglich war. Über die rechtzeitige Einbringung des Antrages ist von der Behörde eine Bestätigung auszustellen, die der Lenker gemäß § 14 Abs. 1 mit sich zu führen hat. Auf die im ersten Satz genannte Berechtigung sind die Bestimmungen gemäß §§ 24 ff über die Entziehung der Lenkberechtigung sinngemäß anzuwenden. Die Berechtigung erlischt jedenfalls mit Erlassung eines abweisenden Bescheides über den Antrag auf Verlängerung der Lenkberechtigung.
 (6) Der Bundesminister für Verkehr, Innovation und Technologie hat nach den Erfordernissen der Verkehrs- und Betriebssicherheit, dem jeweiligen Stand der medizinischen und psychologischen Wissenschaft und der Technik entsprechend, durch Verordnung die näheren Bestimmungen festzusetzen über:
@@ -400,7 +401,7 @@ dürfen diese Prüfung nicht vor Ablauf von neun Monaten wiederholen.
 - 6. die Vorgangsweise bei der Ausstellung des Kostenblattes.
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"NOR40216171","since":"2019-08-01","amended_by":"BGBl. I Nr. 76/2019"} -->
+<!-- {"label":"§ 11a","id":"NOR40245589","since":"2022-08-01","amended_by":"BGBl. I Nr. 121/2022"} -->
 
 **Fahrprüfungsverwaltung**
 § 11a. (1) Die Organisation und Abwicklung der theoretischen Fahrprüfung, das Erstellen von Prüflisten und die automatisierte Zuweisung von Prüfungsfragen an die Kandidaten ist mittels automationsunterstützter Datenverarbeitung in Form einer zentralen Anwendung, für die der Verantwortliche gemäß § 16 Abs. 1 Z 1 zuständig ist, von einem von diesem bestellten Auftragsverarbeiter durchzuführen.
@@ -423,7 +424,7 @@ dürfen diese Prüfung nicht vor Ablauf von neun Monaten wiederholen.
 - 9. erreichte Punkteanzahl,
 - 10. Dauer der Prüfung,
 - 11. für die Nachvollziehbarkeit des Prüfungsablaufs notwendigen Verbindungsdaten.
-(6) Zum Zweck der Übertragung der Prüfungsdaten ins Führerscheinregister haben die Fahrschulen die Daten gemäß Abs. 2 und 5 in ihrer Funktion als Auftragsverarbeiter bis zwei Wochen nach Ablegung der theoretischen Fahrprüfung aufzubewahren. Die Daten gemäß Abs. 2 und 5 sind drei Jahre nach Ablegung der theoretischen Fahrprüfung durch die in Abs. 1 genannte Behörde zu anonymisieren. Die anonymisierten Daten dürfen für statistische Auswertungen im Zusammenhang mit der theoretischen Fahrprüfung herangezogen werden.
+(6) Zum Zweck der Übertragung der Prüfungsdaten ins Führerscheinregister und zur weiteren Administration des Führerscheinverfahrens sind die Daten gemäß Abs. 2 und 5 bei den Fahrschulen in ihrer Funktion als Auftragsverarbeiter bis 18 Monate nach Ablegung der theoretischen Fahrprüfung aufzubewahren und sind sodann automationsunterstützt zu löschen. Die Daten gemäß Abs. 2 und 5 sind drei Jahre nach Ablegung der theoretischen Fahrprüfung durch die in Abs. 1 genannte Behörde zu anonymisieren. Die anonymisierten Daten dürfen für statistische Auswertungen im Zusammenhang mit der theoretischen Fahrprüfung herangezogen werden.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40172240","since":"2015-10-01","amended_by":"BGBl. I Nr. 74/2015"} -->
@@ -485,10 +486,10 @@ und auf Verlangen die entsprechenden Dokumente den gemäß § 35 Abs. 2 zuständ
 (8) Ein Kraftfahrzeug darf nur in Betrieb genommen oder gelenkt werden, wenn beim Lenker der Alkoholgehalt des Blutes weniger als 0,5 g/l (0,5 Promille) oder der Alkoholgehalt der Atemluft weniger als 0,25 mg/l beträgt. Bestimmungen, die für den betreffenden Lenker geringere Alkoholgrenzwerte festsetzen, bleiben unberührt.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40188562","since":"2017-01-18","amended_by":"BGBl. I Nr. 15/2017"} -->
+<!-- {"label":"§ 15","id":"NOR40245590","since":"2022-08-01","amended_by":"BGBl. I Nr. 121/2022"} -->
 
 **Ausstellung eines neuen Führerscheines (Duplikat)**
-§ 15. (1) Ein neuer Führerschein darf in den im Abs. 2 genannten Fällen unabhängig vom Wohnsitz des Antragstellers auf Antrag von jeder Führerscheinbehörde im Bundesgebiet ausgestellt werden. Hat ein Besitzer eines österreichischen Führerscheines seinen Wohnsitz (§ 5 Abs. 1 Z 1) in einen Nicht-EWR-Staat verlegt, so ist ein neuer Führerschein von der letzten Ausstellungsbehörde auszustellen. Ein neuer vorläufiger Führerschein darf formlos, kostenfrei und ohne Antrag unabhängig vom Wohnsitz der betreffenden Person von jeder Führerscheinbehörde im Bundesgebiet in den im Abs. 2 genannten Fällen ausgestellt werden. Die Gültigkeitsdauer des neuen vorläufigen Führerscheines darf jedoch nicht länger als die des zuvor ausgestellten vorläufigen Führerscheines sein.
+§ 15. (1) Ein neuer Führerschein darf unabhängig vom Wohnsitz des Antragstellers auf Antrag von jeder Führerscheinbehörde im Bundesgebiet ausgestellt werden. Hat ein Besitzer eines österreichischen Führerscheines seinen Wohnsitz (§ 5 Abs. 1 Z 1) in einen Nicht-EWR-Staat verlegt, so ist ein neuer Führerschein von der letzten Ausstellungsbehörde auszustellen. Ein neuer vorläufiger Führerschein darf formlos, kostenfrei und ohne Antrag unabhängig vom Wohnsitz der betreffenden Person von jeder Führerscheinbehörde im Bundesgebiet in den im Abs. 2 genannten Fällen ausgestellt werden. Die Gültigkeitsdauer des neuen vorläufigen Führerscheines darf jedoch nicht länger als die des zuvor ausgestellten vorläufigen Führerscheines sein.
 (2) Ein neuer Führerschein oder vorläufiger Führerschein ist auszustellen, wenn:
 - 1. das Abhandenkommen des Führerscheines glaubhaft gemacht wurde oder
 - 2. der Führerschein oder vorläufige Führerschein ungültig ist (§ 14 Abs. 4).
@@ -690,7 +691,7 @@ möglich sein. Die in Abs. 1, 1a und 4 genannten beteiligten Stellen dürfen die
 (8) Die gemäß § 16a in das Führerscheinregister aufgenommenen pseudonymisierten Antragsdaten und Daten über ausgestellte Führerscheine aller Führerscheinbehörden sind im Wege der Datenfernübertragung zwecks Erstellung einer bundeseinheitlichen Statistik der Führerscheinangelegenheiten kostenlos der Bundesanstalt Statistik Österreich zu übermitteln.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40172245","since":"2015-10-01","amended_by":"BGBl. I Nr. 74/2015"} -->
+<!-- {"label":"§ 17","id":"NOR40245593","since":"2022-08-01","amended_by":"BGBl. I Nr. 121/2022"} -->
 
 **Führerscheinregister – Löschung der Daten**
 § 17. (1) Verfahrensdaten sind nach folgenden Kriterien logisch zu löschen:
@@ -703,7 +704,7 @@ möglich sein. Die in Abs. 1, 1a und 4 genannten beteiligten Stellen dürfen die
 - 4. Daten gemäß § 16a Abs. 1 Z 6 ein Jahr nach der Beendigung der Tätigkeit als Begleiter, spätestens jedoch fünf Jahre nach Antragstellung;
 - 5. Daten gemäß § 16a Abs. 1 Z 4 lit. h und § 16a Abs. 1 Z 5 lit. f mit Tilgung der Strafe;
 - 6. Daten gemäß § 16a Abs. 1 Z 11 lit. e bis i zehn Jahre nach deren Eintragung oder der letzten Änderung des jeweiligen Datensatzes.
-Spätestens mit Ablauf des Kalenderjahres, in dem die logische Löschung erfolgte, sind die Registerdaten auch physisch zu löschen. Wenn alle zu einer Person gehörigen Daten gemäß § 16a Abs. 1 Z 2 bis 8 gelöscht wurden, so ist auch der betreffende Personendatensatz (§ 16a Abs. 1 Z 1) zu löschen.
+Spätestens ein Jahr nach der logischen Löschung sind die Registerdaten auch physisch zu löschen. Wenn alle zu einer Person gehörigen Daten gemäß § 16a Abs. 1 Z 2 bis 8 gelöscht wurden, so ist auch der betreffende Personendatensatz (§ 16a Abs. 1 Z 1) zu löschen.
 
 ## § 17a
 <!-- {"label":"§ 17a","id":"NOR40172246","since":"2015-10-01","amended_by":"BGBl. I Nr. 74/2015"} -->
@@ -807,7 +808,7 @@ Wird die praktische Ausbildung gemäß Z 2 absolviert, so ist der vorläufige F�
 - 3. die Beschaffenheit, Maße und Masse der Fahrzeuge, die mit einer Heereslenkberechtigung gelenkt werden dürfen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40184999","since":"2016-08-02","amended_by":"BGBl. I Nr. 68/2016"} -->
+<!-- {"label":"§ 23","id":"NOR40245594","since":"2022-08-01","amended_by":"BGBl. I Nr. 121/2022"} -->
 
 **Ausländische Lenkberechtigungen**
 § 23. (1) Das Lenken eines Kraftfahrzeuges und das Ziehen von Anhängern auf Grund einer von einer Vertragspartei des Pariser Übereinkommens über den Verkehr von Kraftfahrzeugen, BGBl. Nr. 304/1930, des Genfer Abkommens über den Straßenverkehr, BGBl. Nr. 222/1955, oder des Wiener Übereinkommens über den Straßenverkehr, BGBl. Nr. 289/1982, in einem Nicht-EWR-Staat erteilten Lenkberechtigung durch Personen mit Wohnsitz (§ 5 Abs. 1 Z 1) im Bundesgebiet ist zulässig, wenn seit dessen Begründung nicht mehr als sechs Monate verstrichen sind und der Besitzer der Lenkberechtigung das 18. Lebensjahr (16. Lebensjahr im Fall der Klasse A1) vollendet hat. Die Behörde hat auf Antrag diese Frist um weitere sechs Monate zu verlängern, wenn sich der Antragsteller nachweislich aus beruflichen Gründen oder zum Zwecke der Ausbildung nicht länger als ein Jahr in Österreich aufhalten wird. Diese Verlängerung ist zu widerrufen, wenn Gründe für eine Entziehung der Lenkberechtigung vorliegen. Das Lenken von Kraftfahrzeugen nach Verstreichen der genannten Fristen stellt eine Übertretung nach § 37 Abs. 1 dar.
@@ -819,6 +820,7 @@ Wird die praktische Ausbildung gemäß Z 2 absolviert, so ist der vorläufige F�
 - 4. entweder die fachliche Befähigung durch eine praktische Fahrprüfung gemäß § 11 Abs. 4 nachgewiesen wird oder
 - 5. angenommen werden kann, daß die Erteilung seiner Lenkberechtigung unter den gleichen Voraussetzungen erfolgt ist, unter denen sie in Österreich erteilt wird. Der Bundesminister für Verkehr, Innovation und Technologie hat mit Verordnung festzulegen, in welchen Staaten für welche Lenkberechtigungen eine derartige Gleichartigkeit besteht.
 (3a) Wird in einem Verfahren gemäß Abs. 3 ein Nicht-EWR-Führerschein vorgelegt, dessen Frist bereits abgelaufen ist, so hat der Antragsteller eine praktische Fahrprüfung abzulegen, es sei denn, der Antragsteller kann nachweisen, dass die Lenkberechtigung trotz Ablauf der Frist im Führerschein nach wie vor gültig ist. Gelingt der Nachweis der Gültigkeit der Lenkberechtigung, so ist eine praktische Fahrprüfung nur in jenen Fällen abzulegen, in denen keine Gleichwertigkeit gemäß Abs. 3 Z 5 besteht.
+(3b) Einen Antrag auf Erteilung einer Lenkberechtigung gemäß Abs. 3 kann die antragstellende Person bei der Behörde ihrer Wahl innerhalb des Bundesgebietes einbringen; diese Behörde hat darüber zu entscheiden. Dies gilt auch in den in Abs. 3a genannten Fällen.
 (4) In einem gemäß Abs. 3 ausgestellten Führerschein ist einzutragen, auf Grund welcher Lenkberechtigung die Umschreibung des Führerscheines erfolgte. Der Antragsteller hat bei Ausfolgung des österreichischen Führerscheines seinen bisherigen Führerschein der Behörde abzuliefern.
 (5) Das Lenken von Kraftfahrzeugen und das Ziehen von Anhängern auf Straßen mit öffentlichem Verkehr durch Personen ohne Wohnsitz (§ 5 Abs. 1 Z 1) im Bundesgebiet ist auf Grund einer von einer Vertragspartei des Pariser Übereinkommens über den Verkehr von Kraftfahrzeugen, BGBl. Nr. 304/1930, des Genfer Abkommens über den Straßenverkehr, BGBl. Nr. 222/1955, oder des Wiener Übereinkommens über den Straßenverkehr, BGBl. Nr. 289/1982, erteilten Lenkberechtigung bis zu einer Dauer von zwölf Monaten ab Eintritt in das Bundesgebiet unbeschadet gewerberechtlicher und arbeitsrechtlicher Vorschriften zulässig, wenn der Besitzer der Lenkberechtigung das 18. Lebensjahr (16. Lebensjahr im Fall der Klasse A1) vollendet hat. Das Lenken von Motorfahrrädern und vierrädrigen Leichtkraftfahrzeugen durch Personen ohne Wohnsitz im Bundesgebiet (§ 5 Abs. 1 Z 1) ist nur zulässig, wenn der Lenker zumindest im Besitz der Lenkberechtigung der Klasse AM ist und das 15. Lebensjahr vollendet hat.
 (6) Als Nachweis für die Lenkberechtigung muss der entsprechende nationale Führerschein vorliegen. Wenn dieser nicht auch in deutscher Sprache abgefasst ist und auch nicht dem Muster des Anhangs 9 zum Genfer Abkommen oder den Inhalten des Anhangs 1 oder 1a der Richtlinie 91/439/EWG, ABl. Nr. 237 vom 24. August 1991 in der Fassung 97/26/EWG, entspricht und auch nicht die Anforderungen des Anhangs 6 zum Wiener Übereinkommen erfüllt, muss der Führerschein zugleich mit einem internationalen Führerschein nach einer der in Abs. 5 angeführten Vereinbarungen oder mit einer von einem gemäß § 36 Abs. 2 Z 3 ermächtigten Verein oder einer ausländischen Vertretungsbehörde des Ausstellungsstaates verfassten Übersetzung vorgewiesen werden können.
@@ -1209,7 +1211,7 @@ A auf Grund einer Lenkberechtigung für die Gruppe AL erteilt wurde, ist auf Ant
 (Anm.: Abs. 8 aufgehoben durch BGBl. I Nr. 93/2009)
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40236373","since":"2022-03-01","amended_by":"BGBl. I Nr. 154/2021"} -->
+<!-- {"label":"§ 41","id":"NOR40245595","since":"2022-08-01","amended_by":"BGBl. I Nr. 121/2022"} -->
 
 **Übergangsbestimmungen**
 § 41. (1) Die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes anhängigen Verfahren auf Grund der §§ 64 bis 77 KFG 1967 sind nach der bisher geltenden Rechtslage zu Ende zu führen. Ausgenommen hiervon ist die Bestimmung des § 11 Abs. 4.
@@ -1234,6 +1236,7 @@ Die Eintragung zusätzlicher Berechtigungen auf bestehenden Dokumenten von Moped
 (12) Für Besitzer von Lenkberechtigungen, die vor dem 1. Juli 2017 erteilt wurden, gilt § 4 Abs. 1 und 2 in der bis zu diesem Zeitpunkt geltenden Fassung.
 (13) Für Personen, die vor dem 1. März 2017 die Erteilung der Lenkberechtigung für die Klasse AM beantragt haben, gilt § 18 Abs. 1 dritter Satz nicht.
 (14) Für die Anwendung der Bestimmungen des § 7 Abs. 3 Z 3, § 24 Abs. 3 Z 1a und 2, § 24 Abs. 3 fünfter Satz (hinsichtlich der in § 7 Abs. 3 Z 3 genannten Delikte), § 26 Abs. 3 Z 1 und 2 sowie § 26 Abs. 3 zweiter und dritter Satz auf Delikte, die vor dem 1. September 2021 begangen worden sind, ist die bis zum 1. September 2021 geltende Rechtslage anzuwenden. Für Delikte, die vor dem 1. September 2021 begangen wurden, ist für die Fristberechnung zur Beurteilung der Frage, ob ein Delikt erstmalig begangen ist (§ 24 Abs. 3 Z 2, § 26 Abs. 2a zweiter Satz und § 26 Abs. 3 zweiter und dritter Satz) die bis 1. September 2021 geltende Frist von zwei Jahren anzuwenden. Berechtigungen gemäß § 2 Abs. 1a, die vor dem 1. März 2022 erteilt worden sind, bleiben im ursprünglichen Berechtigungsumfang aufrecht. Dies gilt auch dann, wenn ein neuer Führerschein ohne Code 120 ausgestellt wird.
+(15) § 8 Abs. 2a ist auch auf jene Verfahren auf Verlängerung der Lenkberechtigung anzuwenden, bei denen der Antrag vor dem 1. August 2022 gestellt worden ist.
 
 ## § 41a
 <!-- {"label":"§ 41a","id":"NOR40185002","since":"2016-10-01","amended_by":"BGBl. I Nr. 68/2016"} -->
@@ -1312,11 +1315,11 @@ zu lenken, dürfen diese Berechtigung auch nach dem 1. Oktober 2016 weiterhin au
 Anm. 1: kundgemacht mit BGBl. II Nr. 383/2022)
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40229709","since":"2021-01-01","amended_by":"BGBl. I Nr. 169/2020"} -->
+<!-- {"label":"§ 44","id":"NOR40245597","since":"2022-08-01","amended_by":"BGBl. I Nr. 121/2022"} -->
 
 **Vollzugsbestimmungen**
 § 44. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Verkehr, Innovation und Technologie betraut, sofern in den folgenden Absätzen nichts anderes bestimmt ist.
 (2) Mit der Vollziehung des § 27 Abs. 2 ist der Bundesminister für Inneres betraut; er hat hierfür das Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie herzustellen.
 (3) Mit der Vollziehung des § 22 Abs. 1 bis 4 und 8 ist der Bundesminister für Landesverteidigung und Sport betraut. Er hat hierfür das Einvernehmen mit dem Bundesminister für Verkehr, Innovation und Technologie herzustellen.
-(4) Mit der Vollziehung der §§ 17a Abs. 2 soweit es um Stempelgebühren und Verwaltungsabgaben geht und 22 Abs. 1 jeweils letzter Satz ist der Bundesminister für Finanzen betraut.
+(4) Mit der Vollziehung des § 8 Abs. 2a und § 17a Abs. 2, soweit es um Stempelgebühren und Verwaltungsabgaben geht, und § 22 Abs. 1 jeweils letzter Satz ist der Bundesminister für Finanzen betraut.
 (5) Mit der Vollziehung des § 15a und § 43 Abs. 29 ist die Bundesministerin für Digitalisierung und Wirtschaftsstandort betraut.
