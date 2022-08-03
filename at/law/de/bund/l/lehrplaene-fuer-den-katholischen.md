@@ -13,7 +13,7 @@ language_status: "official"
 # Lehrpläne für den katholischen Religionsunterricht an VS, MS, Unterstufe AHS, allgemeinen Sonderschulen, im Berufsvorbereitungsjahr an Sonderschulen, Berufsschulen, BMS und BHS (einschließlich des Lehrgangs für Früherziehung inklusive des Lehrgangs für Berufstätige, einschließlich des Aufbaulehrgangs der Bildungsanstalt für Elementarpädagogik inklusive des Aufbaulehrgangs für Berufstätige und ausgenommen Bildungsanstalten für Elementarpädagogik und Sozialpädagogik sowie deren Kollegs und Sonderformen)
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40237596","since":"2021-08-26","amended_by":"BGBl. II Nr. 375/2021"} -->
+<!-- {"label":"§ 1","id":"NOR40246676","since":"2022-08-03","amended_by":"BGBl. II Nr. 299/2022"} -->
 
 § 1. Die nachstehend genannten Lehrpläne für den katholischen Religionsunterricht wurden von der Katholischen Kirche erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes bekannt gemacht:
 | 1. Lehrplan für den katholischen Religionsunterricht an Volkschulen | Anlage 1, |
@@ -25,10 +25,11 @@ language_status: "official"
 | 6. Lehrplan für den katholischen Religionsunterricht an zweijährigen berufsbildenden mittleren Schulen | Anlage 6, |
 | 7. Lehrplan für den katholischen Religionsunterricht an dreijährigen berufsbildenden mittleren Schulen | Anlage 7, |
 | 8. Lehrplan für den katholischen Religionsunterricht an vierjährigen berufsbildenden mittleren Schulen | Anlage 8, |
-| 9. Lehrplan für den katholischen Religionsunterricht an Sonderformen der berufsbildenden mittleren Schulen | Anlage 9 |
+| 9. Lehrplan für den katholischen Religionsunterricht an Sonderformen der berufsbildenden mittleren Schulen | Anlage 9, |
+| 10. Lehrplan für den katholischen Religionsunterricht an Lehrgängen für Früherziehung (einschließlich des Lehrgangs für Berufstätige) | Anlage 10 |
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40237597","since":"2021-08-26","amended_by":"BGBl. II Nr. 375/2021"} -->
+<!-- {"label":"§ 2","id":"NOR40246677","since":"2022-08-03","amended_by":"BGBl. II Nr. 299/2022"} -->
 
 § 2. Hinsichtlich des Wirksamwerdens der in § 1 genannten Lehrpläne wurde seitens der Katholischen Kirche folgende Festlegung getroffen:
 - 1. Anlage 1 (Lehrplan für den katholischen Religionsunterricht an Hauptschulen, an Neuen Mittelschulen und an der Unterstufe allgemein bildender höherer Schulen) in der Fassung der Bekanntmachungen BGBl. II Nr. 571/2003 und BGBl. II Nr. 284/2014) tritt hinsichtlich aller Schulstufen der Hauptschule und der Unterstufe der allgemein bildenden höheren Schule (5. bis 8. Stufe) mit Wirksamkeit vom 1. September 2003 an die Stelle der
@@ -44,6 +45,7 @@ bekannt gemachten Lehrpläne für den katholischen Religionsunterricht,
 - 8. Anlage 1 (Lehrplan für den katholischen Religionsunterricht an Hauptschulen, an Neuen Mittelschulen und an der Unterstufe allgemein bildender höherer Schulen) in der Fassung der Bekanntmachung BGBl. II Nr. 111/2017 tritt mit Wirksamkeit vom 1. September 2017 an die Stelle des in der Bekanntmachung BGBl. II Nr. 571/2003 in der Fassung der Bekanntmachung BGBl. II Nr. 284/2014 in Anlage 1 bekannt gemachten Lehrplans für den katholischen Religionsunterricht an Hauptschulen, an Neuen Mittelschulen und an der Unterstufe allgemein bildender höherer Schulen.
 - 9. Anlage 1a (Lehrplan für den katholischen Religionsunterricht an Mittelschulen und an der Unterstufe allgemeinbildender höherer Schulen) in der Fassung der Bekanntmachung BGBl. II 375/2021 tritt hinsichtlich der 1. Klasse der Mittelschule und der Unterstufe der allgemeinbildenden höheren Schule mit Wirksamkeit vom 1. September 2021, hinsichtlich der 2. Klasse der Mittelschule und der Unterstufe der allgemeinbildenden höheren Schule mit Wirksamkeit vom 1. September 2022 und hinsichtlich der weiteren Klassen klassenweise aufsteigend an die Stelle an die Stelle des in der Bekanntmachung BGBl. II Nr. 571/2003 in der Fassung der Bekanntmachung BGBl. II Nr. 111/2017 bekanntgemachten Anlage 1 (Lehrplan für den katholischen Religionsunterricht an Hauptschulen, an Neuen Mittelschulen und an der Unterstufe allgemein bildender höherer Schulen).
 - 10. Anlage 1 (Lehrplan für den katholischen Religionsunterricht an Volksschulen) in der Fassung der Bekanntmachung BGBl. II 375/2021 wird hinsichtlich der 1. Klasse der Volksschule mit Wirksamkeit vom 1. September 2023, hinsichtlich der 2. Klasse der Volksschule mit Wirksamkeit vom 1. September 2024 und hinsichtlich der weiteren Klassen klassenweise aufsteigend bekannt gemacht.
+- 11. Anlage 10 (Lehrplan für den katholischen Religionsunterricht an Lehrgängen für Früherziehung (einschließlich des Lehrgangs für Berufstätige)) in der Fassung der Bekanntmachung BGBl. II Nr. 299/2022 wird mit 1. September 2022 bekannt gemacht.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40165586","since":"2014-11-12","amended_by":"BGBl. II Nr. 284/2014"} -->
