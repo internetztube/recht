@@ -83,14 +83,14 @@ language_status: "official"
 § 4a. Studierenden mit ukrainischer Staatsangehörigkeit ist der Studienbeitrag für das Sommersemester 2022 zu erlassen bzw. rückzuerstatten. Die ukrainische Staatsangehörigkeit ist durch eine Urkunde über die Angehörigeneigenschaft zu diesem Staat oder einen Reisepass nachzuweisen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40216320","since":"2019-07-01"} -->
+<!-- {"label":"§ 5","id":"NOR40246756","since":"2022-08-09","amended_by":"BGBl. II Nr. 301/2022"} -->
 
 **Sicherstellung der Einhebung**
-§ 5. (1) Zur Sicherstellung der Einhebung des Studienbeitrages, des Studierendenbeitrages und eines allfälligen Sonderbeitrages hat das Rektorat den Datenverbund der Universitäten und Hochschulen gemäß § 7a des Bildungsdokumentationsgesetzes, BGBl. I Nr. 12/2002, zu verwenden.
+§ 5. (1) Zur Sicherstellung der Einhebung des Studienbeitrages, des Studierendenbeitrages und eines allfälligen Sonderbeitrages hat das Rektorat den Datenverbund der Universitäten und Hochschulen gemäß § 10 des Bildungsdokumentationsgesetzes 2020 – BilDokG 2020, BGBl. I Nr. 20/2021, zu verwenden.
 (2) Das Rektorat hat nach Maßgabe der an der Universität oder Pädagogischen Hochschule gegebenen technischen Voraussetzungen festzulegen, in welcher Form die Studienbeiträge zu entrichten sind. Es ist sicherzustellen, dass die jeweils eingezahlten Beträge den einzelnen Studierenden eindeutig zuordenbar sind und täglich an den Datenverbund der Universitäten und Hochschulen übermittelt werden.
 (3) Die Bundesrechenzentrum GmbH hat anhand der Buchungsdaten des Empfängerkreditinstitutes die eingezahlten Beiträge, die automationsunterstützt oder durch einen von der jeweiligen Universität oder Pädagogischen Hochschule damit beauftragten Dritten einer oder einem Studierenden zugeordnet werden konnten, den von der Universität oder Pädagogischen Hochschule an den Datenverbund übermittelten Daten hinzuzufügen und der Universität oder Pädagogischen Hochschule, auf deren Studienbeitragskonto eingezahlt wurde, sowie allfälligen weiteren von dieser oder diesem Studierenden besuchten Universitäten bzw. Pädagogischen Hochschulen täglich bekannt zu geben.
-(4) Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung ist berechtigt, wenn die Datensicherheitsmaßnahmen gemäß § 8 Abs. 2 des Bildungsdokumentationsgesetzes nachgewiesen wurden, für den Zweck der Refundierung des Studienbeitrages bei Mehrfachstudien die dafür erforderlichen personenbezogenen Daten aus dem Datenverbund der Universitäten und Hochschulen abzufragen.
-(5) Die Bundesvertretung der Studierenden und die Hochschulvertretungen sind berechtigt, wenn die Datensicherheitsmaßnahmen gemäß § 8 Abs. 2 des Bildungsdokumentationsgesetzes nachgewiesen wurden, für den Zweck der Rückerstattung von Studierendenbeiträgen und allfälligen Sonderbeiträgen die dafür erforderlichen personenbezogenen Daten aus dem Datenverbund der Universitäten und Hochschulen abzufragen.
+(4) Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung ist berechtigt, wenn die Datensicherheitsmaßnahmen gemäß § 4 Abs. 5 Z 1 bis 7 BilDokG 2020 nachgewiesen wurden, für den Zweck der Refundierung des Studienbeitrages bei Mehrfachstudien die dafür erforderlichen personenbezogenen Daten aus dem Datenverbund der Universitäten und Hochschulen abzufragen.
+(5) Die Bundesvertretung der Studierenden und die Hochschulvertretungen sind berechtigt, wenn die Datensicherheitsmaßnahmen gemäß § 4 Abs. 5 Z 1 bis 7 BilDokG 2020 nachgewiesen wurden, für den Zweck der Rückerstattung von Studierendenbeiträgen und allfälligen Sonderbeiträgen die dafür erforderlichen personenbezogenen Daten aus dem Datenverbund der Universitäten und Hochschulen abzufragen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40216321","since":"2019-07-01"} -->
@@ -99,10 +99,11 @@ language_status: "official"
 § 6. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der geltenden Fassung anzuwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40216322","since":"2019-07-01"} -->
+<!-- {"label":"§ 7","id":"NOR40246757","since":"2022-08-09","amended_by":"BGBl. II Nr. 301/2022"} -->
 
 **Inkrafttreten**
-§ 7. Diese Verordnung tritt mit 1. Juli 2019 in Kraft und ist erstmals für die Einhebung des Studienbeitrages für das Sommersemester 2020 anzuwenden.
+§ 7. (1) Diese Verordnung tritt mit 1. Juli 2019 in Kraft und ist erstmals für die Einhebung des Studienbeitrages für das Sommersemester 2020 anzuwenden.
+(2) § 2 Abs. 4, § 3 Abs. 3 und § 4 Abs. 5, 7 und 8 und die Anlage in der Fassung der Verordnung BGBl. II Nr. 301/2022 treten mit 1. Oktober 2022 in Kraft.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40216323","since":"2019-07-01"} -->
