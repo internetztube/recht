@@ -13,7 +13,7 @@ language_status: "official"
 # Lohnkontenverordnung 2006
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40231899","since":"2021-03-26","amended_by":"BGBl. II Nr. 122/2021"} -->
+<!-- {"label":"§ 1","id":"NOR40246695","since":"2022-08-10","amended_by":"BGBl. II Nr. 303/2022"} -->
 
 § 1. (1) Folgende Daten sind fortlaufend in das Lohnkonto einzutragen:
 - 1. Der gezahlte Arbeitslohn (einschließlich sonstiger Bezüge und Vorteile im Sinne des § 25 EStG 1988) ohne jeden Abzug unter Angabe des Zahltages und des Lohnzahlungszeitraumes,
@@ -32,7 +32,8 @@ language_status: "official"
 - 14. der erhöhte Pensionistenabsetzbetrag (§ 33 Abs. 6 Z 1 EStG 1988),
 - 15. Mitarbeiterrabatte gemäß § 3 Abs. 1 Z 21 EStG 1988, die im Einzelfall 20% übersteigen,
 - 16. der Pauschbetrag für Werbungskosten gemäß § 17 Abs. 6 EStG 1988 iVm § 1 Z 11 der Verordnung des Bundesministers für Finanzen über die Aufstellung von Durchschnittssätzen für Werbungskosten,
-- 17. die Anzahl der Homeoffice-Tage im Sinne des § 16 Abs. 1 Z 7a lit. a und des § 26 Z 9 lit. a EStG 1988, an denen der Arbeitnehmer seine berufliche Tätigkeit für den Arbeitgeber ausschließlich in seiner Wohnung ausgeübt hat.
+- 17. die Anzahl der Homeoffice-Tage im Sinne des § 16 Abs. 1 Z 7a lit. a und des § 26 Z 9 lit. a EStG 1988, an denen der Arbeitnehmer seine berufliche Tätigkeit für den Arbeitgeber ausschließlich in seiner Wohnung ausgeübt hat,
+- 18. ob ein freiwilliger Lohnsteuerabzug durch den Arbeitgeber nach § 47 Abs. 1 lit. b EStG 1988 vorgenommen wurde.
 (2) Die Daten der Z 1 bis 4 sind getrennt nach
 - – Bezügen, die nach dem Tarif (§ 66 EStG 1988), und
 - – Bezügen, die nach festen Steuersätzen (§ 67 EStG 1988) zu versteuern sind,
@@ -58,7 +59,9 @@ einzutragen.
 § 4. Die Daten gemäß § 76 Abs. 1 EStG 1988 sowie gemäß Abs. 1 und 2 dieser Verordnung brauchen für Arbeitnehmer, die im Inland weder der beschränkten noch der unbeschränkten Steuerpflicht unterliegen, insoweit nicht in einem Lohnkonto angeführt werden, als sie aus anderen Aufzeichnungen des Arbeitgebers hervorgehen. Dies gilt nicht für Arbeitnehmer, die von inländischen Arbeitgebern ins Ausland entsendet werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40176373","since":"2015-11-27","amended_by":"BGBl. II Nr. 383/2015"} -->
+<!-- {"label":"§ 5","id":"NOR40246696","since":"2022-08-10","amended_by":"BGBl. II Nr. 303/2022"} -->
 
 § 5. (1) Diese Verordnung ist auf Lohnzahlungszeiträume anzuwenden, die nach dem 31. Dezember 2005 enden.
 (2) Die Verordnung des Bundesministers für Finanzen, mit der Daten, die in ein Lohnkonto einzutragen sind, sowie Erleichterungen bei der Lohnkontenführung für das Kalenderjahr 2005 festgelegt werden (Lohnkontenverordnung 2005), BGBl. II Nr. 116/2005, tritt außer Kraft.
+(3) Für das Kalenderjahr 2022 ist im Lohnkonto iSd § 1 Abs. 1 einzutragen, ob eine außerordentliche Einmalzahlung nach § 772a ASVG, § 400a GSVG, § 394a BSVG, § 95h PG 1965 oder § 60 Abs. 19 BB-PG zugewendet wurde.
+(4) Für die Kalenderjahre 2022 und 2023 ist zusätzlich zu den Bezügen gemäß § 2 Z 1 die steuerfreie Teuerungsprämie gemäß § 124b Z 408 EStG 1988 in das Lohnkonto aufzunehmen und auszuweisen, in welcher Höhe diese auf Grund einer lohngestaltenden Vorschrift gemäß § 68 Abs. 5 Z 1 bis 7 EStG 1988 geleistet wurde.
