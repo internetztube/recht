@@ -77,10 +77,10 @@ language_status: "official"
 (7) Wenn die Nachweise für den Erlass nicht fristgerecht erbracht werden können, kann ein Antrag auf Rückerstattung des Studienbeitrages für das Wintersemester bis zum nächstfolgenden 31. März, ein Antrag auf Rückerstattung des Studienbeitrages für das Sommersemester bis zum nächstfolgenden 31. Oktober gestellt werden. Ein Antrag auf Rückerstattung kann nur an jener Universität oder Pädagogischen Hochschule gestellt werden, an welcher zuvor der Studienbeitrag entrichtet wurde.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR40242885","since":"2022-03-11","amended_by":"BGBl. II Nr. 89/2022"} -->
+<!-- {"label":"§ 4a","id":"NOR40246697","since":"2022-08-10","amended_by":"BGBl. II Nr. 304/2022"} -->
 
 **Erlass und Rückerstattung des Studienbeitrages für ukrainische Staatsangehörige**
-§ 4a. Studierenden mit ukrainischer Staatsangehörigkeit ist der Studienbeitrag für das Sommersemester 2022 zu erlassen bzw. rückzuerstatten. Die ukrainische Staatsangehörigkeit ist durch eine Urkunde über die Angehörigeneigenschaft zu diesem Staat oder einen Reisepass nachzuweisen.
+§ 4a. Studierenden mit ukrainischer Staatsangehörigkeit ist der Studienbeitrag für das Sommersemester 2022 und das Wintersemester 2022/23 zu erlassen bzw. rückzuerstatten. Die ukrainische Staatsangehörigkeit ist durch eine Urkunde über die Angehörigeneigenschaft zu diesem Staat oder einen Reisepass nachzuweisen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40246756","since":"2022-08-09","amended_by":"BGBl. II Nr. 301/2022"} -->
