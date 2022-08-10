@@ -13,7 +13,7 @@ language_status: "official"
 # Forschungsprämienverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40145976","since":"2012-12-29"} -->
+<!-- {"label":"§ 1","id":"NOR40246690","since":"2022-08-10","amended_by":"BGBl. II Nr. 302/2022"} -->
 
 **1. Abschnitt**
 **Allgemeine Vorschriften**
@@ -23,6 +23,7 @@ language_status: "official"
 - 2. Unmittelbare Aufwendungen (Ausgaben) und unmittelbare Investitionen (einschließlich der Anschaffung von Grundstücken), soweit sie nachhaltig Forschung und experimenteller Entwicklung dienen.
 - 3. Finanzierungsaufwendungen (-ausgaben), soweit sie der Forschung und experimentellen Entwicklung zuzuordnen sind.
 - 4. Gemeinkosten, soweit sie der Forschung und experimentellen Entwicklung zuzuordnen sind.
+- 5. Für Einzelunternehmer, Mitunternehmer und unentgeltlich tätige Gesellschafter einer Kapitalgesellschaft ein Betrag von 45 Euro für jede im Wirtschaftsjahr geleistete Tätigkeitsstunde in begünstigter Forschung und experimenteller Entwicklung, maximal jedoch 77 400 Euro für jede Person pro Wirtschaftsjahr (fiktiver Unternehmerlohn). Voraussetzung dafür ist, dass die Tätigkeit auf Grundlage von Zeitaufzeichnungen mit aussagekräftiger Beschreibung nachgewiesen wird.
 (3) Aufwendungen (Ausgaben) für Forschung und experimentelle Entwicklung im Sinne dieser Verordnung, die gemäß § 108c Abs. 2 Z 2 EStG 1988 an Dritte außer Haus vergeben werden (externe Aufwendungen und Ausgaben für Forschung und experimentelle Entwicklung, Auftragsforschung), sind keine Aufwendungen (Ausgaben) für Forschung und experimentelle Entwicklung im Sinne des § 108c Abs. 2 Z 1 EStG 1988.
 (4) Die Aufwendungen (Ausgaben) für Forschung und experimentelle Entwicklung eines Wirtschaftsjahres sind in einem nach Maßgabe des Anhanges II zu dieser Verordnung erstellten Verzeichnis darzustellen. Das Verzeichnis hat die Ermittlung der Bemessungsgrundlage und die daraus ermittelte Forschungsprämie zu enthalten. Das Verzeichnis ist auf Verlangen der Abgabenbehörde vorzulegen.
 
@@ -64,7 +65,7 @@ language_status: "official"
 § 6. Die Erstellung von Jahresgutachten und Projektgutachten ist für den Steuerpflichtigen kostenlos.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40145982","since":"2012-12-29"} -->
+<!-- {"label":"§ 7","id":"NOR40246691","since":"2022-08-10","amended_by":"BGBl. II Nr. 302/2022"} -->
 
 § 7. (1) Die FFG ist befugt, zur Erstellung von Gutachten in einzelnen Fällen nach Bedarf externe Gutachter beizuziehen.
 (2) Für die Beiziehung eines externen Gutachters gilt:
@@ -72,7 +73,7 @@ language_status: "official"
   - a) Personen, die nachweislich als befugte Sachverständige auf dem zu beurteilenden Fachgebiet tätig sind oder
   - b) Organisationen, die der FFG vergleichbare Aufgaben in der Abwicklung von Förderungen im Bereich der Forschung und experimentellen Entwicklung an Unternehmen oder im Bereich der Beratung von Unternehmen in der Forschung und experimentellen Entwicklung erfüllen oder
   - c) Personen, die in oder für derartige Organisationen tätig sind und über die erforderlichen Fachkenntnisse verfügen.
-- 2. Nicht als externe Gutachter beigezogen werde dürfen Personen und Organisationen, die
+- 2. Nicht als externe Gutachter beigezogen werden dürfen Personen und Organisationen, die
   - a) nach den bei der FFG vorhandenen Informationen im Geschäftsfeld des Steuerpflichtigen als Mitbewerber tätig sind oder
   - b) nach den bei der FFG vorhandenen Informationen für den Steuerpflichtigen selbst oder einen Marktteilnehmer, mit dem der Steuerpflichtige im Wettbewerb steht, tätig sind, oder die
   - c) nicht vertraglich verpflichtet wurden, alle Verpflichtungen, die die FFG aus der Wahrnehmung ihrer Funktion als Gutachter treffen, in gleicher Weise zu erfüllen, wie die FFG selbst oder die
@@ -84,7 +85,7 @@ language_status: "official"
   - b) den Steuerpflichtigen darüber zu informieren, dass er die Möglichkeit hat, innerhalb von vierzehn Tagen ohne Angabe von Gründen jene Personen zu benennen, die nicht als externer Gutachter beigezogen werden dürfen.
 - 4. Die FFG darf keine Person oder Organisation als externen Gutachter beiziehen, die
   - a) den Voraussetzungen der Z 1 nicht entspricht oder
-  - b) gemäß Z 2 nicht beigezogen werde darf oder
+  - b) gemäß Z 2 nicht beigezogen werden darf oder
   - c) vom Steuerpflichtigen gemäß Z 3 fristgerecht abgelehnt worden ist oder
   - d) in einem Gebiet tätig ist oder ein Aufgabengebiet hat, über das der Steuerpflichtige nicht gemäß Z 3 informiert worden ist.
 - 5. Die FFG darf Informationen, die ihr vom Steuerpflichtigen im Rahmen der Anforderung des Gutachtens bekannt gegeben wurden, nur in einer Weise an einen externen Gutachter weitergeben, dass die Anonymität des Steuerpflichtigen gegenüber dem externen Gutachter gewahrt bleibt.
@@ -129,11 +130,12 @@ language_status: "official"
 (2) Die FFG ist verpflichtet, im Zuge der Datenverarbeitung im Zusammenhang mit der Erstellung von Gutachten das Datengeheimnis zu wahren und sämtliche Mitarbeiter und Auftragnehmer vor Aufnahme ihrer Tätigkeit zur Wahrung dieses Datengeheimnisses gemäß § 15 DSG 2000 zu verpflichten.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40145989","since":"2012-12-29"} -->
+<!-- {"label":"§ 14","id":"NOR40246692","since":"2022-08-10","amended_by":"BGBl. II Nr. 302/2022"} -->
 
 **4. Abschnitt**
 **Inkrafttreten**
-§ 14. Diese Verordnung ist mit Ausnahme des § 2 erstmalig auf Forschungsprämien anzuwenden, die Wirtschaftsjahre betreffen, die nach dem 31. Dezember 2011 beginnen. § 2 dieser Verordnung tritt mit 1. Jänner 2013 in Kraft. Die Verordnung des Bundesministers für Finanzen über die Kriterien zur Festlegung förderbarer Forschungs- und Entwicklungsaufwendungen (-ausgaben) gemäß § 4 Abs. 4 Z 4a bzw. § 108c Abs. 2 Z 1 EStG 1988, BGBl. II Nr. 506/2002, ist letztmalig auf Forschungsprämien anzuwenden, die Wirtschaftsjahre betreffen, die vor dem 1. Jänner 2012 beginnen.
+§ 14. (1) Diese Verordnung ist mit Ausnahme des § 2 erstmalig auf Forschungsprämien anzuwenden, die Wirtschaftsjahre betreffen, die nach dem 31. Dezember 2011 beginnen. § 2 dieser Verordnung tritt mit 1. Jänner 2013 in Kraft. Die Verordnung des Bundesministers für Finanzen über die Kriterien zur Festlegung förderbarer Forschungs- und Entwicklungsaufwendungen (-ausgaben) gemäß § 4 Abs. 4 Z 4a bzw. § 108c Abs. 2 Z 1 EStG 1988, BGBl. II Nr. 506/2002, ist letztmalig auf Forschungsprämien anzuwenden, die Wirtschaftsjahre betreffen, die vor dem 1. Jänner 2012 beginnen.
+(2) § 1 Abs. 2, § 7, Anhang II und Anhang III in der Fassung der Verordnung BGBl. II Nr. 302/2022 sind erstmalig auf Prämien anzuwenden, die das Kalenderjahr 2022 betreffen und nach dem 30. Juni 2022 erstmalig beantragt werden.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40145990","since":"2012-12-29"} -->
@@ -182,22 +184,23 @@ Insbesondere sind folgende Software-Entwicklungen nicht der Forschung und experi
 - 16. Zugang zu wissenschaftlich-technischen Erkenntnissen: Aufwendungen für den Zugang zu wissenschaftlich-technischen Erkenntnissen fallen nur dann unter Forschung und experimentelle Entwicklung, wenn sie unmittelbar einem oder mehreren konkreten Forschungszielen zuzuordnen sind und nachhaltig der Forschung oder experimentellen Entwicklung dienen.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40145991","since":"2012-12-29"} -->
+<!-- {"label":"Anl. 2","id":"NOR40246693","since":"2022-08-10","amended_by":"BGBl. II Nr. 302/2022"} -->
 
 **Anhang II**
-**Verzeichnis der Aufwendungen (Ausgaben) für Forschung und experimentelle Entwicklung (§ 108c Abs. 4 EStG 1988)**
+**Verzeichnis der Aufwendungen (Ausgaben) für Forschung und experimentelle Entwicklung**
 | Forschungsaufwendungen (Art; vor allfälliger Kürzung um steuerfreie Zuschüsse aus öffentlichen Mitteln) | Betrag in Euro |
-| 1. Löhne und Gehälter für in Forschung und experimenteller Entwicklung Beschäftigte einschließlich Arbeitgeberbeiträge zur Sozialversicherung, Wohnbauförderungsbeiträge und sonstige Personalaufwendungen (z.B. freiwillige Sozialleistungen) sowie Vergütungen für in Forschung und experimenteller Entwicklung Beschäftigte, die außerhalb eines Dienstverhältnisses tätig werden. Für Beschäftigte, die nicht ausschließlich in Forschung und experimenteller Entwicklung tätig sind, sind nur die der Arbeitsleistung für Forschung und experimentelle Entwicklung entsprechenden Anteile an diesen Aufwendungen (Ausgaben) einzubeziehen. |
+| 1. Löhne und Gehälter für in Forschung und experimenteller Entwicklung Beschäftigte einschließlich Arbeitgeberbeiträge zur Sozialversicherung, Wohnbauförderungsbeiträge und sonstige Personalaufwendungen (z. B. freiwillige Sozialleistungen) sowie Vergütungen für in Forschung und experimenteller Entwicklung Beschäftigte, die außerhalb eines Dienstverhältnisses tätig werden. Für Beschäftigte, die nicht ausschließlich in Forschung und experimenteller Entwicklung tätig sind, sind nur die der Arbeitsleistung für Forschung und experimentelle Entwicklung entsprechenden Anteile an diesen Aufwendungen (Ausgaben) einzubeziehen. |
 | 2. Unmittelbare Aufwendungen (Ausgaben) und unmittelbare Investitionen (einschließlich der Anschaffung von Grundstücken), soweit sie nachhaltig Forschung und experimenteller Entwicklung dienen (Anhang I, Teil A, Z 1). |
 | 3. Finanzierungsaufwendungen (-ausgaben), soweit sie der Forschung und experimentellen Entwicklung (Anhang I, Teil A, Z 1) zuzuordnen sind. |
 | 4. Gemeinkosten, soweit sie der Forschung und experimentellen Entwicklung (Anhang I, Teil A, Z 1) zuzuordnen sind. |
-| Forschungsaufwendungen gesamt (Summe aus 1 bis 4) |
-| Abzüglich steuerfreier Zuwendungen aus öffentlichen Mitteln (§ 3 Abs. 4 EStG 1988), die die Bemessungsgrundlage für die Forschungsprämie mindern, und/oder Aufwendungen/Ausgaben, die von einer Mitteilung gemäß § 108c Abs. 2 Z 2 vorletzter Teilstrich erfasst sind |
+| 5. Fiktiver Unternehmerlohn |
+| Forschungsaufwendungen gesamt (Summe aus 1 bis 5) |
+| Abzüglich steuerfreier Zuwendungen aus öffentlichen Mitteln (§ 3 Abs. 4 EStG 1988), die die Bemessungsgrundlage für die Forschungsprämie mindern, und/oder Aufwendungen/Ausgaben, die von einer Mitteilung gemäß § 108c Abs. 2 Z 2 vorletzter Teilstrich EStG 1988 erfasst sind |
 | Bemessungsgrundlage für die Forschungsprämie gemäß § 108c EStG 1988 |
-| Forschungsprämie gemäß § 108c EStG 1988 |
+| Forschungsprämie gemäß § 108c EStG 1988“ |
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40145992","since":"2012-12-29"} -->
+<!-- {"label":"Anl. 3","id":"NOR40246694","since":"2022-08-10","amended_by":"BGBl. II Nr. 302/2022"} -->
 
 **Anhang III**
 **A. Informationen an die FFG im Rahmen der Anforderung eines Jahres- oder Projektgutachtens**
@@ -210,7 +213,7 @@ Der FFG sind im Rahmen der an sie gerichteten Gutachtensanforderung jedenfalls f
 - 2.1. Umsatz im Wirtschaftsjahr
 - 2.2. Bilanzsumme im Wirtschaftsjahr
 - 2.3. Beschäftigtenanzahl (Vollzeitäquivalente, VZÄ) im Wirtschaftsjahr sowie hinsichtlich der gesamten eigenbetrieblichen Forschung und experimentellen Entwicklung
-    - 2.3.1. Beschäftigte mit Universitäts- oder Fachhochschulabschluss
+    - 2.3.1 Beschäftigte mit Universitäts- oder Hochschulabschluss
     - 2.3.2. Beschäftigte mit Matura
     - 2.3.3. Beschäftigte mit anderer Ausbildung
 - 2.4. Darstellung der (gesamten) dem Antrag auf Forschungsprämie zu Grunde liegenden bemessungsgrundlagenrelevanten Aufwendungen für eigenbetriebliche Forschung und experimentelle Entwicklung entsprechend der Gliederung des Verzeichnisses laut Anhang II. Für Jahresgutachten darf die hier angegebene Bemessungsgrundlage von der Bemessungsgrundlage, die dem Antrag auf die Forschungsprämie für eigenbetriebliche Forschung zu Grunde gelegt wird, im Ausmaß von höchstens +/-10 % abweichen; dies gilt nicht, wenn unter Berücksichtigung des Gutachtens der FFG dem Prämienantrag eine niedrigere Bemessungsgrundlage zu Grunde gelegt wird.
