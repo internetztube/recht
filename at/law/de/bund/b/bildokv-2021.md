@@ -135,10 +135,10 @@ Darüber hinaus kann die Bundesministerin oder der Bundesminister für Bildung, 
 (3) Vor den Übermittlungen gemäß Abs. 2 sind alle erforderlichen Bearbeitungen und Qualitätsprüfungen im Datenbestand durchzuführen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40238036","since":"2021-09-01","amended_by":"BGBl. II Nr. 401/2021"} -->
+<!-- {"label":"§ 13","id":"NOR40246907","since":"2022-08-30","amended_by":"BGBl. II Nr. 324/2022"} -->
 
 **Datenübermittlung und Berichtstermine der Ergebnisse aller Prüfungsgebiete**
-§ 13. (1) Die Leiterin oder der Leiter einer allgemeinbildenden oder einer berufsbildenden höheren Schule bzw. die Leiterin oder der Leiter eines Erwachsenenbildungsinstitutes hat gemäß § 8 Abs. 4 BilDokG 2020 für jeden Prüfungstermin gesondert unter Angabe der Schule bzw. des Erwachsenenbildungsinstitutes, an der die Reifeprüfung, die Reife- und Diplomprüfung, die Berufsreifeprüfung oder die Teilprüfung der Berufsreifeprüfung durchgeführt wird, der Bundesanstalt „Statistik Österreich“ hinsichtlich der Ergebnisse der abschließenden Prüfungen, der Externistenprüfungen, die einer abschließenden Prüfung entsprechen, sowie der Berufsreifeprüfung die in Anlage 3 Z 5 und 6 sowie Anlage 6 Z 1 bis 6, 9, 13 und 15 BilDokG 2020 genannten Daten in Form von Datensätzen nach Maßgabe der Anlage 4 Teil II zu übermitteln.
+§ 13. (1) Die Leiterin oder der Leiter einer allgemeinbildenden oder einer berufsbildenden höheren Schule bzw. die Leiterin oder der Leiter eines Erwachsenenbildungsinstitutes hat gemäß § 8 Abs. 4 BilDokG 2020 für jeden Prüfungstermin gesondert unter Angabe der Schule bzw. des Erwachsenenbildungsinstitutes, an der die Reifeprüfung, die Reife- und Diplomprüfung, die Berufsreifeprüfung oder die Teilprüfung der Berufsreifeprüfung durchgeführt wird, der Bundesanstalt „Statistik Österreich“ hinsichtlich der Ergebnisse der abschließenden Prüfungen, der Externistenprüfungen, die einer abschließenden Prüfung entsprechen, sowie der Berufsreifeprüfung die in Anlage 3 Z 5 und 6 sowie Anlage 6 Z 1 bis 6, 9, 13 und 14 BilDokG 2020 genannten Daten in Form von Datensätzen nach Maßgabe der Anlage 4 Teil II zu übermitteln.
 (2) Die Übermittlung gemäß Abs. 1 ist zu folgenden Berichtsterminen vorzunehmen:
 - 1. hinsichtlich der Datenübermittlung durch die Schulleiterin oder den Schulleiter bezüglich der Ergebnisse der abschließenden Prüfungen spätestens am ersten Werktag der zweitfolgenden Woche nach dem Beschluss der Prüfungskommission,
 - 2. hinsichtlich der Datenübermittlung durch die Schulleiterin oder den Schulleiter bzw. die Leiterin oder den Leiter eines Erwachsenenbildungsinstitutes bezüglich der Ergebnisse der Externistenprüfungen, die einer abschließenden Prüfung entsprechen, sowie der Berufsreifeprüfung spätestens am ersten Werktag der zweitfolgenden Woche nach dem Beschluss der Prüfungskommission, jedoch jedenfalls spätestens am letzten Tag des Unterrichtsjahres für den Haupttermin, am letzten Schultag im Oktober für den Herbsttermin und am letzten Schultag im Februar für den Wintertermin.
@@ -284,7 +284,7 @@ Für die Einräumung von Abfrageberechtigungen gemäß Z 1 und 2 sind die vom Di
 (2) § 7 Abs. 1b, der 4. Abschnitt sowie Anlage 1b der Bildungsdokumentationsverordnung, BGBl. II Nr. 499/2003, sind auf den Datenverbund der Schulen gemäß § 7c des Bildungsdokumentationsgesetzes, BGBl. I Nr. 12/2002, nach Maßgabe des § 24 Abs. 2 BilDokG 2020, längstens jedoch bis Ende des Schuljahres 2021/22, anzuwenden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40238028","since":"2021-09-01","amended_by":"BGBl. II Nr. 401/2021"} -->
+<!-- {"label":"§ 29","id":"NOR40246908","since":"2022-08-30","amended_by":"BGBl. II Nr. 324/2022"} -->
 
 **Inkrafttreten; Außerkrafttreten**
 § 29. (1) Diese Verordnung in der Fassung der Verordnung BGBl. II Nr. 401/2021 tritt wie folgt in Kraft:
@@ -298,9 +298,10 @@ anzuwenden.
 (3) Für das Außerkrafttreten der Bildungsdokumentationsverordnung, BGBl. II Nr. 499/2003, gilt Folgendes:
 - 1. Die Bestimmungen, die aufgrund § 4, § 5 Abs. 3, § 6 Abs. 2, § 7 Abs. 2, § 7a Abs. 11, § 7c Abs. 7 sowie § 8 Abs. 1 und 2 des Bildungsdokumentationsgesetzes, BGBl. I Nr. 12/2002, erlassen wurden und deren Weitergeltung als Bundesgesetz mit BGBl. I Nr. 20/2021 festgelegt wurde, gelten gemäß § 23 Abs. 3 BilDokG 2020 mit dem Inkrafttreten dieser Verordnung gemäß Abs. 1 Z 2 als außer Kraft getreten,
 - 2. die übrigen Bestimmungen treten mit dem Inkrafttreten dieser Verordnung gemäß Abs. 1 Z 2 außer Kraft, mit der Maßgabe, dass § 6, § 7 Abs. 3 und 4 sowie Anlage 2 hinsichtlich der Datenübermittlungen der Bildungsdirektionen an die Gesamtevidenz bis 31. August 2022 weiterhin anzuwenden sind.
+(4) Diese Verordnung in der Fassung der Verordnung BGBl. II Nr. 324/2022 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft, wobei Abs. 2 Z 1 und 2 hinsichtlich der Anwendung der Anlagen 3 und 4 unberührt bleibt.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40238047","since":"2021-09-01","amended_by":"BGBl. II Nr. 401/2021"} -->
+<!-- {"label":"Anl. 1","id":"NOR40246912","since":"2022-08-30","amended_by":"BGBl. II Nr. 324/2022"} -->
 
 **Anlage 1**
 **zu § 5 Abs. 1, § 7 Abs. 1 und § 25**
@@ -376,7 +377,7 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 | „bt“ | nicht erfolgreiche Beendigung der Polytechnischen Schule |
 | „bu“ | vorzeitige Beendigung der Ausbildung wegen ansonstiger Überschreitung der Höchstdauer gemäß § 32 SchUG bzw. § 31 SchUG-BKV |
 | „bv“ | Beendigung des Schulbesuchs infolge Widerrufs der vorzeitigen Aufnahme in die erste Klasse der Volksschule (§ 33 Abs. 2 lit. e SchUG in Verbindung mit § 7 Abs. 8 SchPflG) oder Abmeldung |
-| „bw“ | vorzeitige Beendigung der Ausbildung wegen nicht mehr zulässiger Wiederholung gemäß § 23a iVm § 33 Abs. 2 lit. g SchUG idF BGBl. I Nr. 159/2020 bzw. § 33 Abs. 2 lit. g SchUG bzw. § 32 Abs. 1 Z 5 SchUG-BKV |
+| „bw“ | vorzeitige Beendigung der Ausbildung wegen einer nicht mehr zulässigen Wiederholung gemäß § 23a iVm § 33 Abs. 2 lit. g SchUG, jeweils idF BGBl. I Nr. 159/2020 oder § 32 Abs. 1 Z 5 SchUG-BKV“ oder wegen einer nicht mehr vorhandenen Antrittsmöglichkeit gemäß § 30 Abs. 6 iVm § 33 Abs. 2 lit. g SchUG oder § 82e Abs. 7 Z 1 iVm § 30 Abs. 6 und § 33 Abs. 2 lit. g SchUG oder § 32 Abs. 1 Z 5 SchUG-BKV |
 | „bz“ | sonstige nicht erfolgreiche Beendigung der Ausbildung |
 | „eb“ | nicht abschließende Externistenprüfung bestanden |
 | „en“ | Externistenprüfung nicht bestanden |
@@ -597,7 +598,7 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 | sfkz | mit der Schulformkennzahl für die Ausbildung (Lehrplan), über die die Externistenprüfung abgelegt wurde (gemäß der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Schulformendatei) |
 | art | mit der Angabe zur Art der Externistenprüfung, die abgelegt wurde, in folgenden Ausprägungen: |
 | „a“ | Prüfung gemäß § 13 Abs. 3 SchPflG (zureichender Erfolg eines Unterrichts an einer Schule im Ausland) |
-| „b“ | Prüfung gemäß § 22 Abs. 4 SchUG (zureichender Erfolg eines Unterrichts an einer Berufsschule ohne Öffentlichkeitsrecht) |
+| „b“ | Prüfung gemäß § 22 Abs. 4 SchPflG (zureichender Erfolg eines Unterrichts an einer Berufsschule ohne Öffentlichkeitsrecht) |
 | „g“ | Prüfung gemäß § 11 Abs. 4 SchPflG (zureichender Erfolg eines gleichwertigen Unterrichts) |
 | „k“ | über eine Schulstufe |
 | „m“ | Studienberechtigungsprüfung |
@@ -662,7 +663,7 @@ Die technische Spezifikation wird durch die BRZ GmbH vorgegeben.
 | bemerkung | String (max. 500 Zeichen) | Nein | Bemerkungsfeld, entfällt bei der Meldung der Schulen bzw. der Schulcluster |
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40238049","since":"2021-09-01","amended_by":"BGBl. II Nr. 401/2021"} -->
+<!-- {"label":"Anl. 3","id":"NOR40246909","since":"2022-08-30","amended_by":"BGBl. II Nr. 324/2022"} -->
 
 **Anlage 3**
 **zu § 10 und § 11**
@@ -776,9 +777,9 @@ Die technische Spezifikation wird durch die BRZ GmbH vorgegeben.
 | „bt“ | nicht erfolgreiche Beendigung der Polytechnischen Schule |
 | „bu“ | vorzeitige Beendigung der Ausbildung wegen sonstiger Überschreitung der Höchstdauer gemäß § 32 SchUG bzw. § 31 SchUG-BKV |
 | „bv“ | Beendigung des Schulbesuchs infolge Widerrufs der vorzeitigen Aufnahme in die erste Klasse der Volksschule (§ 33 Abs. 2 lit. e SchUG iVm § 7 Abs. 8 SchPflG) oder Abmeldung |
-| „bw“ | vorzeitige Beendigung der Ausbildung wegen nicht mehr zulässiger Wiederholung gemäß § 23a iVm § 33 Abs. 2 lit. g SchUG idF BGBl. I Nr. 159/2020 bzw. § 33 Abs. 2 lit. g SchUG bzw. § 32 Abs. 1 Z 5 SchUG-BKV |
+| „bw“ | vorzeitige Beendigung der Ausbildung wegen einer nicht mehr zulässigen Wiederholung gemäß § 23a iVm § 33 Abs. 2 lit. g SchUG, jeweils idF BGBl. I Nr. 159/2020 oder § 32 Abs. 1 Z 5 SchUG-BKV“ oder wegen einer nicht mehr vorhandenen Antrittsmöglichkeit gemäß § 30 Abs. 6 iVm § 33 Abs. 2 lit. g SchUG oder § 82e Abs. 7 Z 1 iVm § 30 Abs. 6 und § 33 Abs. 2 lit. g SchUG oder § 32 Abs. 1 Z 5 SchUG-BKV |
 | „bz“ | sonstige nicht erfolgreiche Beendigung der Ausbildung |
-6. Das Element verlaufsDetails ist ein Kind-Element von „ausbildung“, muss pro Ausbildung einmal vorhanden sein, sofern die Ausbildung noch nicht erfolgreich abgeschlossen wurde (dh. der Wert des Attributes „stand“ in Z 5 beginnt mit „b“) und weist folgende Attribute auf:
+6. Das Element verlaufsdetails ist ein Kind-Element von „ausbildung“, muss pro Ausbildung einmal vorhanden sein, sofern die Ausbildung noch nicht erfolgreich abgeschlossen wurde (dh. der Wert des Attributes „stand“ in Z 5 beginnt mit „b“) und weist folgende Attribute auf:
 | Attribut | Wert |
 | schulstufe | mit der Angabe der von der Schülerin oder dem Schüler zuletzt besuchten Schulstufe, die eine schulartenübergreifende Nummerierung der Ausbildungsjahre ist, beginnend mit „1“ für das 1. Grundschuljahr und „0“ für die Vorschulstufe (der Wertevorrat pro Lehrplan ist in der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Schulformendatei definiert) |
 | status | mit der Angabe über den Schülerstatus in folgenden Ausprägungen: |
@@ -798,8 +799,7 @@ Die technische Spezifikation wird durch die BRZ GmbH vorgegeben.
 | uebersprung | mit der Information, ob innerhalb der Ausbildung(sstufe) bereits eine Schulstufe übersprungen wurde (§ 26 SchUG); sofern zutreffend, Angabe der übersprungenen Schulstufe |
 | nost3ng | mit der Information, ob die Berechtigung zum Aufsteigen mit drei „Nicht genügend“ oder Nichtbeurteilungen in der „Neuen Oberstufe“ (§ 25 Abs. 10 dritter Satz SchUG) in dieser Ausbildung bereits genutzt wurde; sofern zutreffend, ist das betreffende Schuljahr (im Format jjjj/jj) anzugeben |
 | sost2ng | mit der Information, ob die Berechtigung zum Aufsteigen mit zwei „Nicht genügend“ oder Nichtbeurteilungen in der „semestrierten Oberstufe“ (§ 25 Abs. 10 Z 2 SchUG) in dieser Ausbildung bereits genutzt wurde; sofern zutreffend, ist das betreffende Schuljahr (im Format jjjj/jj) anzugeben |
-7. Das Element zeugnis ist ein Kind-Element von „verlaufsdetails“, beinhaltet die Beurteilungen aus dem an der meldenden Schule letztverfügbaren Jahreszeugnis (§ 22 SchUG), Semesterzeugnis (§ 22a SchUG), Gesamtzeugnis (Zeugnis über sämtliche erfolgreich oder nicht erfolgreich abgeschlossenen Module gem. § 24 SchUG-BKV) bzw. aus der letzten Schulbesuchsbestätigung (§ 22 Abs. 11 SchUG bzw. § 24 Abs. 2 SchUG, soweit es sich um Beurteilungen über ein gesamtes Schuljahr bzw. Semester handelt) und weist folgende Attribute auf:
-| Attribut | Wert |
+| 7. Das Element zeugnis ist ein Kind-Element von „verlaufsdetails“, beinhaltet die Beurteilungen aus dem bzw. aus den an der meldenden Schule letztverfügbaren Jahreszeugnis (§ 22 SchUG), Semesterzeugnissen des jeweiligen Schuljahres (§ 22a SchUG, § 22a SchUG idF des Bundesgesetzes BGBl. I Nr. 159/2020), letztere in Verbindung mit einem allfälligen Semesterprüfungszeugnis gemäß § 23b Abs. 6 bzw. § 23b Abs. 6 SchUG idF des Bundesgesetzes BGBl. I Nr. 159/2020 oder einem Zeugnis gemäß § 26b Abs. 4 bzw. § 26b Abs. 4 SchUG idF des Bundesgesetzes BGBl. I Nr. 159/2020, Gesamtzeugnis (Zeugnis über sämtliche erfolgreich oder nicht erfolgreich abgeschlossenen Module gem. § 24 SchUG-BKV) bzw. aus der letzten Schulbesuchsbestätigung (§ 22 Abs. 11 SchUG; § 22a Abs. 7 SchUG, § 22a Abs. 7 SchUG idF des Bundesgesetzes BGBl. I Nr. 159/2020 bzw. § 24 Abs. 2 SchUG, soweit es sich um Beurteilungen über ein gesamtes Schuljahr bzw. Semester handelt) und weist folgende Attribute auf:Attribut | Wert |
 | schuljahr | mit der Angabe des Schuljahres auf das sich die folgende Beurteilung bezieht |
 | schulform | mit der Schulformkennzahl dieser Ausbildung (nach Maßgabe der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Schulformendatei) |
 | gegenstandsart | mit der Angabe zur Art des Gegenstandes, in folgender Differenzierung: |
@@ -835,8 +835,9 @@ Die technische Spezifikation wird durch die BRZ GmbH vorgegeben.
 | pruefungsart | mit der Angabe zur Art der Prüfung, in folgender Differenzierung: |
 | „k“ | für Kolloqium (§ 23 SchUG-BKV) |
 | „m“ | für Modulprüfung (§ 23a SchUG-BKV) |
-| „s“ | für Semesterprüfung in der „Neuen Oberstufe“ (§ 23a SchUG) |
-| „u“ | für Semesterprüfung über noch nicht besuchte Unterrichtsgegenstände in der „Neuen Oberstufe“ (§ 23b SchUG) |
+| „s“ | für Semesterprüfung in der „Neuen Oberstufe“ (§ 23a SchUG idF BGBl. I Nr. 159/2020), sofern „p“ nicht zutrifft, oder der semestrierten Oberstufe (§ 23a SchUG) |
+| „p“ | für Semesterprüfung in der „Neuen Oberstufe“ gemäß § 23a Abs. 3 3. Satz SchUG idF BGBl. I Nr. 159/2020 |
+| „u“ | für Semesterprüfung über noch nicht besuchte Unterrichtsgegenstände in der „Neuen Oberstufe“ (§ 23b SchUG idF BGBl. I Nr. 159/2020) oder der semestrierten Oberstufe (§ 23b SchUG) |
 | „w“ | für Wiederholungsprüfung (§ 23 SchUG) |
 | antritt | Anzahl der nicht erfolgreichen Prüfungsantritte (ggf. inkl. allfälliger Terminverluste infolge ungerechtfertigter Verhinderung) |
 9. Das Element schulpflichtverletzung ist ein Kind-Element von „schueler“, muss für jede Schülerin oder jeden Schüler, der die allgemeine Schulpflicht noch nicht erfüllt bzw. für die oder den Berufsschulpflicht besteht, einmal vorhanden sein und weist folgende Attribute auf:
@@ -846,7 +847,7 @@ Die technische Spezifikation wird durch die BRZ GmbH vorgegeben.
 | strafanz | mit der Anzahl der bisher von den besuchten Schulen erstatteten Strafanzeigen wegen Schulpflichtverletzung (bei keiner Erstattung ist hier „0“ anzugeben) |
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40238050","since":"2021-09-01","amended_by":"BGBl. II Nr. 401/2021"} -->
+<!-- {"label":"Anl. 4","id":"NOR40246910","since":"2022-08-30","amended_by":"BGBl. II Nr. 324/2022"} -->
 
 **Anlage 4**
 **zu § 12 Abs. 1 und 2, § 13 Abs. 1 und § 14 Abs. 1**
@@ -860,18 +861,21 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 | Attribut | Wert |
 | xmlns | mit dem Wert „standardisiert_aufgabenebene“ |
 | meldedatum | mit dem Datum dieser Meldung |
-| absender | mit der (Schul)Kennzahl des Absenders |
+| absender | mit der (Schul, Cluster-)Kennzahl des Absenders |
+| termin | mit der Angabe des Prüfungstermins zu dem die Meldung erfolgt |
+| „ht-JJJJ“ | für die Meldung zum Haupttermin; so wäre zB für den Haupttermin im Schuljahr 2021/22 hier „ht-2022“ einzutragen |
+| „he-JJJJ“ | für die Meldung zum Herbsttermin; so wäre zB für den Herbsttermin im Schuljahr 2022/23 hier „he-2022“ einzutragen |
+| „wi-JJJJ“ | für die Meldung zum Wintertermin; so wäre zB für den Wintertermin im Schuljahr 2022/23 hier „wi-2023“ einzutragen |
+| erhebungsphase | mit der Angabe des Meldedurchgangs, zu dem diese Meldung erfolgt |
+| „1“ | für die Meldung der Ergebnisse der Klausurarbeit bzw. der Klausurarbeiten (vor allfälligen Kompensationsprüfungen) |
+| „2“ | für die Meldung inklusive der Ergebnisse der Kompensationsprüfung bzw. der Kompensationsprüfungen und der gesamthaften Beurteilung(en) |
 3. Das Element bildungseinrichtung ist ein Kind-Element von „standardisiert_srdp“, muss mindestens einmal pro Datenmeldung vorhanden sein (Prüfungskandidatinnen oder Prüfungskandidaten von Exposituren, dislozierten Klassen u. ä. sind getrennt unter den Schulkennzahlen der dislozierten Stellen zu melden) und weist folgendes Attribut auf:
 | Attribut | Wert |
 | skz | mit der Schulkennzahl der Schule, für die diese Meldung erfolgt bzw. mit der Erwachsenenbildungsinstitutskennzahl des Erwachsenenbildungsinstituts, für das diese Meldung erfolgt (gemäß der von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten österreichischen Schulendatei und dem Verzeichnis der Erwachsenenbildungsinstitute) |
 4. Das Element leermeldung ist ein Kind-Element von „bildungseinrichtung“, muss im Falle einer Leermeldung gemäß § 12 Abs. 2 einmal pro Datenmeldung vorhanden sein und weist folgendes Attribut auf:
 | Attribut | Wert |
 | leer | mit der Angabe einer Leermeldung gemäß § 12 Abs. 2 mit dem Wert „l“ |
-| termin | mit der Angabe des Prüfungstermins zu dem die Leermeldung erfolgt |
-| „ht-JJJJ“ | für die Leermeldung zum Haupttermin; so wäre zB für den Haupttermin des Schuljahres 2021/22 hier „ht-2022“ einzutragen |
-| „he-JJJJ“ | für die Leermeldung zum Herbsttermin |
-| „wi-JJJJ“ | für die Leermeldung zum Wintertermin |
-5. Das Element kandidat ist ein Kind-Element von „bildungseinrichtung“, muss mindestens einmal pro Prüfungskandidatin oder pro Prüfungskandidaten und Datenmeldung vorhanden sein und weist folgende Attribute auf:
+5. Das Element kandidat ist ein Kind-Element von „bildungseinrichtung“, muss einmal pro Prüfungskandidatin oder pro Prüfungskandidaten und Datenmeldung vorhanden sein und weist folgende Attribute auf:
 | Attribut | Wert |
 | bPKBF | mit dem bereichsspezifischen Personenkennzeichen Bildung und Forschung gemäß § 9 E-GovG (wenn verfügbar) |
 | vbPKAS | mit dem verschlüsselten bereichsspezifischen Personenkennzeichen Amtliche Statistik gemäß § 9 E-GovG (wenn verfügbar) |
@@ -885,14 +889,7 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 | matrikel | für ein bildungseinrichtungsspezifisches Personenkennzeichen, hier zB die eindeutige SOKRATES-ID der Prüfungskandidatin oder des Prüfungskandidaten |
 6. Das Element ausbildung ist ein Kind-Element von „kandidat“, muss pro Prüfungskandidatin oder Prüfungskandidaten und Datenmeldung einmal vorhanden sein und weist folgende Attribute auf:
 | Attribut | Wert |
-| art | mit der Angabe der Art der abschließenden Prüfung in folgenden Ausprägungen |
-| „rpr“ | Reifeprüfung |
-| „rud“ | Reife-und Diplomprüfung |
-| „brp“ | Berufsreifeprüfung (BRP) |
-| „erp“ | Externistenreifeprüfung |
-| „erd“ | Externistenreife- und Diplomprüfung |
-| schulform | mit der Schulformkennzahl der Ausbildung in der die abschließende Prüfung erfolgt (nach Maßgabe der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Schulformendatei) |
-| schuljahr | mit der Angabe des Schuljahres der Abschlussklasse bzw. des Abschlussjahrganges. Im Fall der Nichtverfügbarkeit bei einer Externistenreifeprüfung oder Externistenreife- und Diplomprüfung oder Berufsreifeprüfung ist hier 1000/01 als Proxy einzugeben |
+| schulform | mit der Schulformkennzahl der Ausbildung, in der die abschließende Prüfung erfolgt (nach Maßgabe der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Schulformendatei) |
 | extern | mit der Angabe, ob es sich bei der Prüfungskandidatin oder dem Prüfungskandidaten um eine Externistin oder einen Externisten „e“ oder keine Externistin oder keinen Externisten „s“ handelt. |
 | art | mit der Angabe der Art der abschließenden Prüfung in folgenden Ausprägungen |
 | „rpr“ | Reifeprüfung |
@@ -900,17 +897,9 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 | „brp“ | Berufsreifeprüfung (BRP) |
 | „erp“ | Externistenreifeprüfung |
 | „erd“ | Externistenreife- und Diplomprüfung |
+| schuljahr | mit der Angabe des Schuljahres der Abschlussklasse bzw. des Abschlussjahrganges. Im Fall der Nichtverfügbarkeit bei einer Externistenreifeprüfung oder Externistenreife- und Diplomprüfung oder Berufsreifeprüfung ist hier 1000/01 als Proxy einzugeben |
 | klasse | mit der (schulüblichen) Bezeichnung der besuchten (Stamm)Klasse bzw. Jahrgang usw., wobei die erste Stelle numerisch ist und das Ausbildungsjahr bzw. semester dieses Lehrplans wiedergibt (der Wertevorrat pro Lehrplan ist in der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Schulformendatei definiert), die weiteren Stellen dienen zur Unterscheidung von Parallelklassen innerhalb der Schule; Klassenteile einer Stammklasse unterscheiden sich nicht in der Klassenbezeichnung, sondern durch die Schulformkennzahl bzw. Schulstufe. Im Fall der Nichtverfügbarkeit bei einer Externistenreifeprüfung oder Externistenreife- und Diplomprüfung oder Berufsreifeprüfung ist hier „1ext“ einzugeben. |
-7. Das Element erfolg ist ein Kind-Element von „ausbildung“, muss genau einmal pro Ausbildung einer Prüfungskandidatin oder eines Prüfungskandidaten vorhanden sein und weist folgende Attribute auf:
-| Attribut | Wert |
-| termin | mit der Angabe des Prüfungstermins zu dem die Meldung erfolgt |
-| „ht-JJJJ“ | für die Meldung zum Haupttermin; so wäre zB für den Haupttermin des Schuljahres 2021/22 hier „ht-2022“ einzutragen, vorgezogene Prüfungen sind dem zugehörigen Haupttermin zuzuordnen |
-| „he-JJJJ“ | für die Meldung zum Herbsttermin |
-| „wi-JJJJ“ | für die Meldung zum Wintertermin |
-| erhebungsphase | mit der Angabe des Meldedurchgangs zu dem diese Meldung erfolgt |
-| „1“ | für die Meldung der Ergebnisse der Klausurarbeit bzw. der Klausurarbeiten (vor allfälligen Kompensationsprüfungen) |
-| „2“ | für die Meldung inklusive der Ergebnisse der Kompensationsprüfung bzw. der Kompensationsprüfungen und der gesamthaften Beurteilung(en) |
-8. Das Element klausur ist ein Kind-Element von „erfolg“, muss für jedes Prüfungsgebiet bzw. jede Teilprüfung, in dem bzw. der die Prüfungskandidatin oder der Prüfungskandidat eine standardisierte Klausurarbeit abgelegt hat, einmal vorhanden sein und weist folgende Attribute auf:
+7. Das Element klausur ist ein Kind-Element von „ausbildung“, muss für jedes Prüfungsgebiet bzw. jede Teilprüfung, in dem bzw. der die Prüfungskandidatin oder der Prüfungskandidat eine standardisierte Klausurarbeit abgelegt hat, einmal vorhanden sein und weist folgende Attribute auf:
 | Attribut | Wert |
 | pruefungstag | „JJJJ-MM-TT“ | mit der Angabe des Datums der Prüfung des Prüfungsgebiets, für die Meldung in der Erhebungsphase 2 ist im Fall des Antritts zu einer Kompensationsprüfung der Tag der schriftlichen Klausur einzutragen. |
 | pruefungsgebiet | mit der Angabe des Prüfungsgebiets gemäß der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Prüfungsgebietsliste |
@@ -974,17 +963,17 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so sind die von
 | Attribut | Wert |
 | xmlns | mit dem Wert „erfolg_kandidat“ |
 | meldedatum | mit dem Datum dieser Meldung |
-| absender | mit der (Schul)Kennzahl des Absenders |
+| absender | mit der (Schul, Cluster- bzw. Erwachsenenbildungseinrichtungs-)Kennzahl des Absenders |
+| termin | mit der Angabe des Prüfungstermins zu dem die Meldung erfolgt |
+| „ht-JJJJ“ | für die Meldung zum Haupttermin; so wäre zB für den Haupttermin im Schuljahr 2021/22 hier „ht-2022“ einzutragen |
+| „he-JJJJ“ | für die Meldung zum Herbsttermin; so wäre zB für den Herbsttermin im Schuljahr 2022/23 hier „he-2022“ einzutragen |
+| „wi-JJJJ“ | für die Meldung zum Wintertermin; so wäre zB für den Wintertermin im Schuljahr 2022/23 hier „wi-2023“ einzutragen |
 3. Das Element bildungseinrichtung ist ein Kind-Element von „erfolg_srdp“, muss mindestens einmal pro Datenmeldung vorhanden sein (Prüfungskandidatinnen oder Prüfungskandidaten sowie Schülerinnen oder Schüler in Abschlussklassen und Abschlussjahrgängen ohne Antrittsberechtigung von Exposituren, dislozierten Klassen u. ä. sind getrennt unter den Schulkennzahlen der dislozierten Stellen zu melden) und weist folgendes Attribut auf:
 | Attribut | Wert |
 | skz | mit der Schulkennzahl der Schule, für die diese Meldung erfolgt bzw. mit der Erwachsenenbildungsinstitutskennzahl des Erwachsenenbildungsinstituts, für das diese Meldung erfolgt (gemäß der von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten österreichischen Schulendatei und dem Verzeichnis der Erwachsenenbildungsinstitute) |
 4. Das Element leermeldung ist ein Kind-Element von „bildungseinrichtung“, muss im Falle einer Leermeldung gemäß § 13 Abs. 2 einmal pro Datenmeldung vorhanden sein und weist folgendes Attribut auf:
 | Attribut | Wert |
 | leer | mit der Angabe einer Leermeldung gemäß § 13 Abs. 2 mit dem Wert „l“ |
-| termin | mit der Angabe des Prüfungstermins zu dem die Leermeldung erfolgt |
-| „ht-JJJJ“ | für die Leermeldung zum Haupttermin; so wäre zB für den Haupttermin des Schuljahres 2021/22 hier „ht-2022“ einzutragen |
-| „he-JJJJ“ | für die Leermeldung zum Herbsttermin |
-| „wi-JJJJ“ | für die Leermeldung zum Wintertermin |
 5. Das Element kandidat ist ein Kind-Element von „bildungseinrichtung“, muss mindestens einmal pro Prüfungskandidatin oder pro Prüfungskandidaten bzw. pro Schülerin oder pro Schüler einer Abschlussklasse oder eines Abschlussjahrganges ohne Antrittsberechtigung und Datenmeldung vorhanden sein und weist folgende Attribute auf:
 | Attribut | Wert |
 | vbPKBF | mit dem verschlüsselten bereichsspezifischen Personenkennzeichen Bildung und Forschung gemäß § 9 E-GovG (wenn verfügbar) |
@@ -1024,26 +1013,25 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so sind die von
 7. Das Element ausbildung_srdp ist ein Kind-Element von „ausbildung“, muss pro Prüfungskandidatin oder pro Prüfungskandidaten der Reifeprüfung oder Reife- und Diplomprüfung bzw. pro Schülerin oder pro Schüler einer Abschlussklasse oder eines Abschlussjahrganges ohne Antrittsberechtigung zur Reifeprüfung oder Reife- und Diplomprüfung (jeweils ohne Externistinnen und Externisten, ohne Kandidatinnen und Kandidaten, die bereits bei einem früheren Termin angetreten sind) und Datenmeldung einmal vorhanden sein und weist folgende Attribute auf:
 | schuljahr | mit der Angabe des Schuljahres der Abschlussklasse bzw. des Abschlussjahrganges |
 | klasse | mit der (schulüblichen) Bezeichnung der besuchten (Stamm)Klasse bzw. Jahrgang usw., wobei die erste Stelle numerisch ist und das Ausbildungsjahr bzw. semester dieses Lehrplans wiedergibt (der Wertevorrat pro Lehrplan ist in der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Schulformendatei definiert), die weiteren Stellen dienen zur Unterscheidung von Parallelklassen innerhalb der Schule; Klassenteile einer Stammklasse unterscheiden sich nicht in der Klassenbezeichnung, sondern durch die Schulformkennzahl bzw. Schulstufe. |
-| klassenteile | schuleigene Bezeichnung der Schülergruppe bei (Sprachen-)Teilungen. Bei keiner Teilung ist „klassenteile“ gleich „klasse“ anzugeben |
 | bilingual | mit der Information, ob fremdsprachiger bzw. zweisprachiger Unterricht (Lebende Fremdsprache als Unterrichtssprache) besucht wurde (§ 16 Abs. 3 SchUG), in folgenden Ausprägungen: |
 | „d“ | für durchgehend fremd- bzw. zweisprachigen Unterricht |
 | „k“ | für (praktisch) keinen fremd- bzw. zweisprachigen Unterricht |
 | „t“ | für teilweise fremd- bzw. zweisprachigen Unterricht |
 | bilingualsprache | mit der Angabe der Unterrichtssprache, wenn der Wert des Attributs „bilingual“ gleich „d“ oder „t“ ist gemäß dem von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Fremdsprachenverzeichnis; ansonsten bleibt dieses Attribut leer. |
-8. Das Element erfolg ist ein Kind-Element von „ausbildung“, ist für Prüfungskandidatinnen oder Prüfungskandidaten (Attribut antrittsberechtigt = “1“) anzugeben, muss genau einmal pro Ausbildung einer Prüfungskandidatin oder eines Prüfungskandidaten vorhanden sein und weist folgende Attribute auf,
-| Attribut | Wert |
-| termin | mit der Angabe des Prüfungstermins zu dem die Meldung erfolgt; die Termine von Leistungen aus Vorterminen sind außer bei Externistinnen und Externisten beim konkreten Prüfungsgebiet anzugeben |
-| „ht-JJJJ“ | für die Meldung zum Haupttermin; so wäre zB für den Haupttermin des Schuljahres 2021/22 hier „ht-2022“ einzutragen |
-| „he-JJJJ“ | für die Meldung zum Herbsttermin |
-| „wi-JJJJ“ | für die Meldung zum Wintertermin |
-9. Das Element klausur ist ein Kind-Element von „erfolg“, muss für jedes Prüfungsgebiet bzw. jede Teilprüfung, in dem bzw. der die Prüfungskandidatin oder der Prüfungskandidat eine Klausurarbeit im Rahmen einer abschließenden Prüfung, einer Externistenprüfung, die einer abschließenden Prüfung entspricht oder einer Berufsreifeprüfung abzulegen hat, einmal vorhanden sein und weist folgende Attribute auf:
+8. Das Element klausur ist ein Kind-Element von „ausbildung“, muss für jedes Prüfungsgebiet bzw. jede Teilprüfung, in dem bzw. der die Prüfungskandidatin oder der Prüfungskandidat eine Klausurarbeit im Rahmen einer abschließenden Prüfung, einer Externistenprüfung, die einer abschließenden Prüfung entspricht oder einer Berufsreifeprüfung abzulegen hat, einmal vorhanden sein und weist folgende Attribute auf:
 | Attribut | Wert |
 | pruefungstag | „JJJJ-MM-TT“ | mit der Angabe des Datums der Prüfung des Prüfungsgebiets, ist im Fall des Antritts zu einer Kompensationsprüfung ist der Tag der schriftlichen Klausur einzutragen. |
-| pruefungsgebiet | mit der Klassifikation der Prüfungsgebiete, gemäß der von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Liste der Prüfungsgebiete |
+| pruefungsgebiet_e1 | mit der Ebene 1 der Klassifikation des Prüfungsgebiets, gemäß der von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Liste der Prüfungsgebiete |
+| pruefungsgebiet_e2 | mit der Ebene 2 der Klassifikation des Prüfungsgebiets, gemäß der von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Liste der Prüfungsgebiete |
+| pruefungsgebiet_e3 | mit der Ebene 3 der Klassifikation des Prüfungsgebiets, gemäß der von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Liste der Prüfungsgebiete |
+| pruefungsgebiet_e4 | mit der Ebene 4 der Klassifikation des Prüfungsgebiets, gemäß der von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten Liste der Prüfungsgebiete |
 | langbezeichnung | mit der Langbezeichnung, ggf. inkl. Angabe der betreffenden Fremdsprache bzw. des (schulautonomen) Prüfungsgebietes |
 | standardisiert | mit der Angabe, ob es sich um eine standardisierte Klausurarbeit handelt, mit den Ausprägungen |
 | „1“ | standardisierte Klausurarbeit |
 | „0“ | nicht standardisierte Klausurarbeit |
+| vorgezogen | mit der Angabe, ob es sich um eine vorgezogene Teilprüfung gemäß § 36 Abs. 3 SchUG bzw. § 35 Abs. 3 SchUG-BKV handelt |
+| „1“ | vorgezogene Teilprüfung |
+| „0“ | keine vorgezogene Teilprüfung |
 | termin_pruefungsgebiet | mit der Angabe des Prüfungstermins, an dem das Ergebnis erzielt wurde |
 | „ht-JJJJ“ | für ein Ergebnis aus dem Haupttermin; so wäre zB für den Haupttermin des Schuljahres 2021/22 hier „ht-2022“ einzutragen |
 | „he-JJJJ“ | für ein Ergebnis aus dem Herbsttermin |
@@ -1058,7 +1046,7 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so sind die von
 | „u“ | ungerechtfertigt ferngeblieben |
 | „a“ | Anerkennung |
 | „b“ | entfällt oder befreit |
-10. Das Element klausur_ergebnis ist ein Kind-Element von „klausur“, ist nur erforderlich, wenn das Attribut „antritt“ „1“, „2“, „3“, „4“ oder „v“ ist, muss für jedes Prüfungsgebiet bzw. jede Teilprüfung, in dem bzw. der die Prüfungskandidatin oder der Prüfungskandidat eine Klausurarbeit im Rahmen einer abschließenden Prüfung, einer Externistenprüfung, die einer abschließenden Prüfung entspricht oder einer Berufsreifeprüfung abgelegt hat, einmal vorhanden sein und weist folgende Attribute auf:
+9. Das Element klausur_ergebnis ist ein Kind-Element von „klausur“, ist nur erforderlich, wenn das Attribut „antritt“ „1“, „2“, „3“, „4“ oder „v“ ist, muss für jedes Prüfungsgebiet bzw. jede Teilprüfung, in dem bzw. der die Prüfungskandidatin oder der Prüfungskandidat eine Klausurarbeit im Rahmen einer abschließenden Prüfung, einer Externistenprüfung, die einer abschließenden Prüfung entspricht oder einer Berufsreifeprüfung abgelegt hat, einmal vorhanden sein und weist folgende Attribute auf:
 | kla_beurteilung | mit der Angabe der Beurteilungsstufe der Klausurarbeit (vor einer allfälligen Kompensationsprüfung) oder der Angabe „nicht beurteilt“ (bei vorgetäuschten Leistungen) in folgender Differenzierung: |
 | „1“ | Sehr gut |
 | „2“ | Gut |
@@ -1096,17 +1084,19 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so sind die von
 | „4“ | Genügend |
 | „5“ | Nicht genügend |
 | „n“ | nicht beurteilt |
-11. Das Element pruefung ist ein Kind-Element von „erfolg“, muss für jedes Prüfungsgebiet bzw. jede abschließende Arbeit – mit Ausnahme der Klausurprüfung – in der die Prüfungskandidatin oder der Prüfungskandidat eine abschließende Prüfung, eine Externistenprüfung, die einer abschließenden Prüfung entspricht oder eine Berufsreifeprüfung abgelegt hat, einmal vorhanden sein und weist folgende Attribute auf:
+10. Das Element pruefung ist ein Kind-Element von „ausbildung“, muss für jedes Prüfungsgebiet bzw. jede abschließende Arbeit – mit Ausnahme der Klausurprüfung – in der die Prüfungskandidatin oder der Prüfungskandidat eine abschließende Prüfung, eine Externistenprüfung, die einer abschließenden Prüfung entspricht oder eine Berufsreifeprüfung abgelegt hat, mindestens einmal vorhanden sein und weist folgende Attribute auf:
 | Attribut | Wert |
 | pruefungsgebiet | mit der Klassifikation der Prüfungsgebiete, gemäß der von der Bundesministerin oder dem Bundesminister zur Verfügung gestellten Liste der Prüfungsgebiete |
 | langbezeichnung | mit der Langbezeichnung und ggf. inkl. Angabe der betreffenden Fremdsprache bzw. des (schulautonomen) Prüfungsgebietes |
-| prüfungsart | Mit der Angabe der Prüfungsart zu der die Meldung erfolgt |
+| pruefungsart | Mit der Angabe der Prüfungsart zu der die Meldung erfolgt |
 | „vwa“ | vorwissenschaftliche Arbeit |
 | „dpa“ | Diplomarbeit |
 | „mue“ | Mündliche Prüfung |
 | „pra“ | Projektarbeit im Rahmen der BRP |
 | „vor“ | Vorprüfung |
 | „zus | Zusatzprüfung |
+| „vor“ | vorgezogene Teilprüfung |
+| „tei“ | Teilprüfung (BRP) |
 | termin_pruefungsgebiet | mit der Angabe des Prüfungstermins, an dem das Ergebnis erzielt wurde |
 | „ht-JJJJ“ | für ein Ergebnis aus dem Haupttermin; so wäre zB für den Haupttermin des Schuljahres 2021/22 hier „ht-2022“ einzutragen |
 | „he-JJJJ“ | für ein Ergebnis aus dem Herbsttermin |
@@ -1122,7 +1112,7 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so sind die von
 | „u“ | ungerechtfertigt ferngeblieben |
 | „a“ | Anerkennung |
 | „b“ | entfällt oder befreit |
-12. Das Element pruefung_ergebnis ist ein Kind-Element von „pruefung“, ist nur erforderlich, wenn das Attribut „antritt“ „1“, „2“, „3“, „4“ oder „v“ ist; muss für jedes Prüfungsgebiet bzw. jede abschließende Arbeit – mit Ausnahme der Klausurprüfung – in der die Prüfungskandidatin oder der Prüfungskandidat eine abschließende Prüfung, eine Externistenprüfung, die einer abschließenden Prüfung entspricht oder eine Berufsreifeprüfung abgelegt hat, einmal vorhanden sein und weist folgende Attribute auf:
+11. Das Element pruefung_ergebnis ist ein Kind-Element von „pruefung“, ist nur erforderlich, wenn das Attribut „antritt“ „1“, „2“, „3“, „4“ oder „v“ ist; muss für jedes Prüfungsgebiet bzw. jede abschließende Arbeit – mit Ausnahme der Klausurprüfung – in der die Prüfungskandidatin oder der Prüfungskandidat eine abschließende Prüfung, eine Externistenprüfung, die einer abschließenden Prüfung entspricht oder eine Berufsreifeprüfung abgelegt hat, einmal vorhanden sein und weist folgende Attribute auf:
 | pr_beurteilung | mit der Angabe der Beurteilungsstufen der Prüfung in folgender Differenzierung (bei Anerkennung ist die Note der anerkannten Prüfung einzugeben): |
 | „1“ | Sehr gut |
 | „2“ | Gut |
@@ -1130,7 +1120,21 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so sind die von
 | „4“ | Genügend |
 | „5“ | Nicht genügend |
 | „n“ | nicht beurteilt |
-13. Das Element brp_pruefung_ergebnis ist ein Kind-Element von „pruefung_ergebnis“, muss genau einmal für Prüfungskandidatinnen und Prüfungskandidaten der Berufsreifeprüfung in den Prüfungsgebieten „Deutsch“ und „Fachbereich“ im Falle einer erfolgten Beurteilung vorhanden sein und weist folgende Attribute auf:
+| schulstufe_beurteilung | mit der Angabe der Beurteilungsstufe der einzubeziehenden Leistungen der letzten Schulstufe, in welcher der das Prüfungsgebiet betreffende Unterrichtsgegenstand bzw. die das Prüfungsgebiet betreffenden Unterrichtsgegenstände unterrichtet wurde bzw. wurden oder der Angabe „keine Einbeziehung“, in folgender Differenzierung: |
+| „1“ | Sehr gut |
+| „2“ | Gut |
+| „3“ | Befriedigend |
+| „4“ | Genügend |
+| „k“ | Einbeziehung nicht vorgesehen |
+| „v“ | Ausschluss der Einbeziehung durch die Prüfungskommission |
+| gesamth_pr_beurteilung | mit der Angabe der gesamthaften Beurteilung des Prüfungsgebietes (Ergebnis der Prüfung mitsamt der gegebenenfalls einzubeziehenden Leistungen der letzten Schulstufe, in welcher der das Prüfungsgebiet betreffende Unterrichtsgegenstand bzw. die das Prüfungsgebiet betreffenden Unterrichtsgegenstände unterrichtet wurde bzw. wurden) in folgender Differenzierung: |
+| „1“ | Sehr gut |
+| „2“ | Gut |
+| „3“ | Befriedigend |
+| „4“ | Genügend |
+| „5“ | Nicht genügend |
+| „n“ | nicht beurteilt |
+12. Das Element brp_pruefung_ergebnis ist ein Kind-Element von „pruefung_ergebnis“, muss für Prüfungskandidatinnen und Prüfungskandidaten der Berufsreifeprüfung in den Prüfungsgebieten „Deutsch“ und „Fachbereich“ im Falle einer erfolgten Beurteilung je einmal vorhanden sein und weist folgende Attribute auf:
 | brp_pr_beurteilung | mit der Angabe der Beurteilungsstufen der Prüfung in folgender Differenzierung (bei Anerkennung ist die Note der anerkannten Prüfung einzugeben): |
 | „1“ | Sehr gut |
 | „2“ | Gut |
@@ -1138,7 +1142,7 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so sind die von
 | „4“ | Genügend |
 | „5“ | Nicht genügend |
 | „n“ | nicht beurteilt |
-14. Das Element abschlussdetails ist ein Kind-Element von „ausbildung“, muss genau einmal pro Prüfungskandidatin oder pro Prüfungskandidaten bzw. pro Schülerin oder pro Schüler einer Abschlussklasse oder eines Abschlussjahrganges ohne Antrittsberechtigung und Datenmeldung vorhanden sein und weist folgende Attribute auf:
+13. Das Element abschlussdetails ist ein Kind-Element von „ausbildung“, muss genau einmal pro Prüfungskandidatin oder pro Prüfungskandidaten bzw. pro Schülerin oder pro Schüler einer Abschlussklasse oder eines Abschlussjahrganges ohne Antrittsberechtigung und Datenmeldung vorhanden sein und weist folgende Attribute auf:
 | Attribut | Wert |
 | termin | mit dem Datum des Prüfungszeugnisses (bzw. der letzten Prüfung, wenn kein Zeugnis ausgestellt wurde). Im Falle einer Nichtantrittsberechtigung oder einem Nichtantreten ist hier das Datum des letzten Zeugnisses der Abschlussklasse bzw. des Abschlussjahrgangs einzutragen. |
 | ergebnis | mit der Angabe über die Gesamtbeurteilung dieser abschließenden Prüfung in den folgenden Ausprägungen: |
@@ -1152,7 +1156,7 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so sind die von
 | „vn“ | Vollständigkeit noch nicht gegeben, da (Teil)-Prüfungen noch offen sind bzw. bei der BRP ein Teil der Prüfungen in Deutsch oder Fachbereich noch offen ist. |
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40238051","since":"2021-09-01","amended_by":"BGBl. II Nr. 401/2021"} -->
+<!-- {"label":"Anl. 5","id":"NOR40246911","since":"2022-08-30","amended_by":"BGBl. II Nr. 324/2022"} -->
 
 **Anlage 5**
 **zu § 26 Abs. 3**
@@ -1172,7 +1176,7 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so sind die von
 | Bezeichnung, Anschrift und Rechtsnatur des Erhalters der Bildungseinrichtung | 3.3 |
 | Bildungseinrichtung (Schulkennzahl der Stammschule) | 3.4 |
 | Geschlecht | 3.5 |
-| Geburtsjahr | 3.6 |
+| Geburtsdatum | 3.6 |
 | Ausbildung | 3.7 |
 | Verwendung | 3.8 |
 | Funktion | 3.9 |
@@ -1194,7 +1198,7 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so sind die von
 | 14 | Kombination von Gebietskörperschaften |
 3.4 Die Identifikationsnummer ist gemäß der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten österreichischen Schulendatei festzulegen.
 3.5 Wertevorrat: „M“ für männlich, „W“ für weiblich, „X“ für divers, „O“ für offen, „I“ für inter und „K“, wenn von jeglicher Geschlechtsangabe abgesehen wurde.
-3.6 Das Geburtsjahr ist im Format „JJJJ“ anzugeben.
+3.6 Das Geburtsdatum ist im Format „JJJJ-MM-TT“ anzugeben.
 3.7 Anzugeben ist die höchste erfolgreich abgeschlossene (schulische bzw. hochschulische) Ausbildung, soweit sie Anstellungserfordernis war.
 3.8 Bei Personen, die in einem Dienstverhältnis zum Bund oder Land stehen, ist die Verwendungs- und Besoldungsgruppe nach den für den jeweiligen Bediensteten maßgeblichen dienst- und besoldungsrechtlichen Vorschriften anzugeben (zB pd, L1, L2a2, L2a1, L2b3, L2b2, L2b1, L3, l1, l2, l2a2, l2a1, l2b3, l2b2, l2b1, l3). Bei Personen, die in einem Dienstverhältnis zu einem anderen Rechtsträger als Bund oder Land stehen, ist die Verwendung nach den für den jeweiligen Bediensteten maßgeblichen arbeitsvertraglichen Vorschriften anzugeben.
 3.9 Anzugeben ist (sind) die an der Schule ausgeübte(n) Tätigkeit(en), wie zB Lehrperson, Schulleitung, Clusterleitung, Abteilungsvorstehung, Fachvorstehung, Administration, Erzieherin oder Erzieher, Schulärztin oder Schularzt, Schulwartin oder Schulwart, Sekretariat.
@@ -1246,7 +1250,7 @@ anzugeben (mit der weiteren Angabe, ob es sich um eine Vollzeit- oder Teilzeitbe
 | Bezeichnung, Anschrift und Rechtsnatur des Erhalters der Bildungseinrichtung | 3.3 |
 | Bildungseinrichtung (Schulkennzahl der Stammschule) | 3.4 |
 | Geschlecht | 3.5 |
-| Geburtsjahr | 3.6 |
+| Geburtsdatum | 3.6 |
 | Ausbildung | 3.7 |
 | Verwendung | 3.8 |
 | Funktion | 3.9 |
@@ -1289,7 +1293,7 @@ anzugeben (mit der weiteren Angabe, ob es sich um eine Vollzeit- oder Teilzeitbe
 | 91 | Sonstige Schulerhalter |
 3.4 Die Identifikationsnummer ist gemäß der von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten österreichischen Schulendatei festzulegen.
 3.5 Wertevorrat: „M“ für männlich, „W“ für weiblich, „X“ für divers, „O“ für offen, „I“ für inter und „K“, wenn von jeglicher Geschlechtsangabe abgesehen wurde
-3.6 Das Geburtsjahr ist im Format „JJJJ“ anzugeben.
+3.6 Das Geburtsdatum ist im Format „JJJJ-MM-TT“ anzugeben.
 3.7 Anzugeben ist die höchste erfolgreich abgeschlossene (schulische bzw. hochschulische) Ausbildung.
 3.8 Anzugeben ist die Verwendung nach den für den jeweiligen Bediensteten maßgeblichen arbeitsvertraglichen Vorschriften (zB Lehrperson, Verwaltung, allgemeiner Dienst für den Privatschulbetrieb).
 3.9 Anzugeben ist (sind) die an der Schule ausgeübte(n) Tätigkeit(en), wie zB Lehrperson, Schulleitung, Clusterleitung, Abteilungsvorstehung, Fachvorstehung, Administration, Erzieherin oder Erzieher, Schulärztin oder Schularzt, Schulwartin oder Schulwart, Sekretariat.
