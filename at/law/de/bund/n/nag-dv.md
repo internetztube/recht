@@ -254,12 +254,12 @@ Diese Bestimmung gilt auch für Fälle des § 49 Abs. 2 NAG, sofern gemäß § 4
 (7) Zusätzlich zu den in § 7 genannten Urkunden und Nachweisen sind dem Antrag auf Erteilung eines Aufenthaltstitels „Rot-Weiß-Rot – Karte plus“ gemäß § 41a Abs. 10 NAG ein Nachweis, dass sich der Minderjährige auf Grund eines Gerichtsbeschlusses, kraft Gesetzes oder einer Vereinbarung nicht bloß vorübergehend in der Obhut von Pflegeeltern oder des Kinder- und Jugendhilfeträgers befindet, anzuschließen.
 
 ## § 9a
-<!-- {"label":"§ 9a","id":"NOR40207202","since":"2018-09-01","amended_by":"BGBl. II Nr. 229/2018"} -->
+<!-- {"label":"§ 9a","id":"NOR40246950","since":"2022-08-30","amended_by":"BGBl. II Nr. 327/2022"} -->
 
 **Weitere Urkunden und Nachweise für Aufenthaltstitel gemäß § 8 Abs. 1 Z 4 bis 6 und 9 bis 11 NAG**
 § 9a. Zusätzlich zu den in § 7 genannten Urkunden und Nachweisen sind dem Antrag auf Erteilung eines Aufenthaltstitels gemäß § 8 Abs. 1 Z 4 bis 6 und 9 bis 11 NAG folgende weitere Urkunden und Nachweise anzuschließen:
 - 1. für eine „Niederlassungsbewilligung – ausgenommen Erwerbstätigkeit“ im Fall des § 44 Abs. 2 NAG:
-  - a) Nachweis über die frühere Eigenschaft als Träger von Privilegien und Immunitäten nach § 95 FPG;
+  - a) Nachweis über die frühere Eigenschaft als Träger von Vorrechten und Befreiungen nach § 5 des Amtssitzgesetzes (ASG), BGBl. I Nr. 54/2021;
   - b) Nachweis über die Versetzung in den Ruhestand;
 - 2. für eine „Niederlassungsbewilligung“ in den Fällen der §§ 43 Abs. 2 und 49 Abs. 4 NAG:
   - a) Nachweis über die selbständige Erwerbstätigkeit;
@@ -321,12 +321,12 @@ Diese Bestimmung gilt auch für Fälle des § 49 Abs. 2 NAG, sofern gemäß § 4
 (2) Urkunden und Nachweise sind auf Verlangen der Behörde nach den jeweils geltenden Vorschriften in beglaubigter Form vorzulegen.
 
 ## § 10c
-<!-- {"label":"§ 10c","id":"NOR40231302","since":"2021-03-23","amended_by":"BGBl. II Nr. 66/2021"} -->
+<!-- {"label":"§ 10c","id":"NOR40246952","since":"2022-08-30","amended_by":"BGBl. II Nr. 327/2022"} -->
 
 **4c. Abschnitt**
 **Zu §§ 43b und 62 NAG**
 **Weitere Tätigkeiten im Sinne der §§ 43b Abs. 1 Z 2 und 62 Abs. 1 Z 2**
-§ 10c. (1) Als weitere Tätigkeiten im Sinne des § 43b Abs. 1 Z 2 NAG gelten Tätigkeiten, die gemäß § 1 Z 1, 2, 4, 7, 8, 9 oder 12 der Ausländerbeschäftigungsverordnung (AuslBVO), BGBl. Nr. 609/1990, in der Fassung der Verordnung BGBl. II Nr. 263/2019, vom sachlichen Geltungsbereich des Ausländerbeschäftigungsgesetzes ausgenommen sind.
+§ 10c. (1) Als weitere Tätigkeiten im Sinne des § 43b Abs. 1 Z 2 NAG gelten Tätigkeiten, die gemäß § 1 Z 1, 2, 4, 6, 7, 8, 9 oder 12 der Ausländerbeschäftigungsverordnung (AuslBVO), BGBl. Nr. 609/1990, in der Fassung der Verordnung BGBl. II Nr. 325/2022, vom sachlichen Geltungsbereich des Ausländerbeschäftigungsgesetzes ausgenommen sind.
 (2) Als weitere Tätigkeiten im Sinne des § 62 Abs. 1 Z 2 NAG gelten Tätigkeiten, die gemäß § 1 Z 3, 5, 10 oder 15 AuslBVO vom sachlichen Geltungsbereich des Ausländerbeschäftigungsgesetzes ausgenommen sind.
 
 ## § 11
@@ -439,7 +439,7 @@ gelten nach ihrem Aufenthaltszweck als entsprechende Aufenthalts- und Niederlass
 (11) Für die Ausfertigung von Dokumenten, die auf Sicherheitspapier nach dem Muster der Anlage H ausgestellt werden, können bis zum Ablauf des 1. August 2021 auch von der Österreichischen Staatsdruckerei hergestellte Vordrucke auf Sicherheitspapier nach dem Muster der Anlage H in der Fassung vor der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 66/2021, verwendet werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40235174","since":"2021-06-23","amended_by":"BGBl. II Nr. 269/2021"} -->
+<!-- {"label":"§ 13","id":"NOR40246953","since":"2022-08-30","amended_by":"BGBl. II Nr. 327/2022"} -->
 
 **Inkrafttreten**
 § 13. (1) Diese Verordnung tritt am 1. Jänner 2006 in Kraft.
@@ -456,6 +456,7 @@ gelten nach ihrem Aufenthaltszweck als entsprechende Aufenthalts- und Niederlass
 (12) Die §§ 1, 2a Abs. 1, 3 bis 5, §§ 10a Abs. 2, 12 Abs. 7 bis 9 und 14 sowie die Anlagen A und D bis F in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 40/2020, treten mit Ablauf des Tages der Kundmachung in Kraft.
 (13) §§ 2b Abs. 4a und 6 Abs. 2a in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 206/2020, treten mit Ablauf des 31. Dezember 2021 außer Kraft.
 (14) Die Promulgationsklausel, § 12 Abs. 10 und 11 sowie die Anlagen B, C, H und I in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 66/2021, treten mit 1. März 2021 in Kraft. Der 4c. Abschnitt in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 66/2021, tritt am 23. März 2021 in Kraft.
+(15) Die Promulgationsklausel, die §§ 6 Abs. 1, 7, 8 Z 7 lit. c, 9, die Überschriften zu Abschnitt 4a. und § 10a sowie die Anlage I in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 327/2022, treten mit Ablauf des Tages der Kundmachung, frühestens jedoch mit 1. Oktober 2022, in Kraft. Die §§ 9a Z 1 lit. a und 10c Abs. 1 in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 327/2022, treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40221007","since":"2020-02-28","amended_by":"BGBl. II Nr. 40/2020"} -->
