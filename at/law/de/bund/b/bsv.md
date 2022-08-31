@@ -121,7 +121,7 @@ litten oder leiden;
 (2) Unter besonderen Umständen können einzelne Spenden von Spendern nach ärztlicher Entscheidung zugelassen werden, die die in Abs. 1 genannten Ausschlussgründe erfüllen. Solche Spenden sind sorgfältig zu dokumentieren und unterliegen ebenso dem Qualitätsmanagement und den entsprechenden Transportrichtlinien.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40219488","since":"2019-12-03","amended_by":"BGBl. II Nr. 371/2019"} -->
+<!-- {"label":"§ 6","id":"NOR40244748","since":"2022-08-31","amended_by":"BGBl. II Nr. 217/2022"} -->
 
 **Zeitlich begrenzte Ausschlussgründe von der Gewinnung (Rückstellung)**
 § 6. (1) Von der Gewinnung sind Personen, die das 18. Lebensjahr nicht vollendet haben, ausgeschlossen.
@@ -139,10 +139,10 @@ für die Dauer von sechs Monaten ab diesem Ereignis,
 - 9. Personen, die ein allogenes Gewebe- oder Zelltransplantat erhalten haben: für die Dauer von sechs Monaten ab diesem Ereignis,
 - 10. Personen, die sich außerhalb medizinischer Einrichtungen Ohren, Nase oder andere Körperstellen durchstechen ließen (zB Piercing): für die Dauer von zwölf Monaten nach diesem Ereignis,
 - 11. Personen, die sich einer Tätowierung unterzogen haben: für die Dauer von zwölf Monaten ab diesem Ereignis,
-- 12. Personen, die infektionsgefährdenden Kontakt mit einer an Hepatitis B oder C erkrankten Person hatten: für die Dauer von zwölf Monaten ab diesem Ereignis,
+- 12. Personen, die infektionsgefährdenden Kontakt mit einer mit HBV, HCV oder HIV infizierten Person hatten: für die Dauer von zwölf Monaten ab diesem Ereignis,
 - 13. Personen, die eine postexpositionelle Tollwutimpfung erhalten haben: für die Dauer von zwölf Monaten nach erfolgter Impfung,
 - 14. Personen, die eine Hepatitis B-Immunglobulingabe erhalten haben: für die Dauer von zwölf Monaten nach erfolgter Immunisierung,
-- 15. Personen, die sich einem Risiko für eine Infektion mit sexuell übertragbaren Krankheiten, insbesondere mit HIV und HBV, ausgesetzt haben: für die Dauer von zwölf Monaten nach diesem Ereignis,
+- 15. Personen, die sich einem Risiko für die Ansteckung mit sexuell übertragbaren Infektionen, insbesondere mit Hepatitis B, Hepatitis C und HIV ausgesetzt haben (das sind Personen, die innerhalb von drei Monaten mehr als drei Sexualpartner hatten, und deren Sexualpartner, soweit sie von diesem Umstand Kenntnis haben oder davon ausgehen müssen): für die Dauer von zwölf Monaten nach diesem Ereignis; sofern ein NAT-Test auf Hepatitis B, Hepatitis C und HIV negativ ausfällt für die Dauer von drei Monaten nach diesem Ereignis,
 - 16. Personen, die sich einer Endoskopie (ausgenommen mit vollsterilisierbaren Endoskopen, zB starren Kniegelenksendoskopen) unterzogen haben: für die Dauer von zwölf Monaten ab diesem Ereignis,
 - 17. Frauen: für die Dauer der Schwangerschaft sowie einen Zeitraum von mindestens sechs Monaten nach der Geburt oder des Abbruchs der Schwangerschaft sowie während der Stillperiode,
 - 18. Personen, die sich in den letzten sechs Monaten in Malariaendemiegebieten aufgehalten haben: für die Dauer von sechs Monaten nach dem Verlassen des Endemiegebietes,
@@ -167,7 +167,7 @@ bis zum Ablauf der nach dieser Verordnung vorgesehenen Schutzfrist oder wenn ein
 - 34. Personen, die sich in einem Risikogebiet mit lokaler Transmission des West-Nil-Virus aufgehalten haben: für die Dauer von 28 Tagen nach Verlassen dieses Gebietes, sofern kein negatives Ergebnis eines individuellen Nukleinsäuretests (Nucleic Acid Test – NAT) vorliegt,
 - 35. Personen, die an Q-Fieber erkrankt waren: für die Dauer von zwei Jahren nach ihrer bestätigten Heilung,
 - 36. Personen, die an Syphilis erkrankt waren: für die Dauer von einem Jahr nach ihrer bestätigten Heilung.
-(3) In den in Abs. 2 Z 6, 7, 8, 9, 10, 11, 12, 14, 15, 16 und 20 genannten Fällen kann eine reduzierte Ausschlussdauer von vier Monaten akzeptiert werden, sofern ein NAT-Test auf Hepatitis C negativ ausfällt.
+(3) In den in Abs. 2 Z 6, 7, 8, 9, 10, 11, 12, 14, 16 und 20 genannten Fällen kann eine reduzierte Ausschlussdauer von vier Monaten akzeptiert werden, sofern ein NAT-Test auf Hepatitis C, Hepatitis B und HIV negativ ausfällt.
 (4) Auf Spender, die Plasma zur Herstellung von Plasmaderivaten spenden, sind die zeitlich begrenzten Spenderausschlussgründe des Abs. 2 Z 4, 5,18, 34, 35 und 36 nicht anzuwenden.
 (5) Personen, die in den letzten zwölf Monaten vor der Befragung
 - 1. an Hepatitis A erkrankt waren,
@@ -279,7 +279,7 @@ ___________________
 - 4. Richtlinie 2014/110/EU zur Änderung der Richtlinie 2004/33/EG bezüglich der Rückstellkriterien für Fremdblutspender, ABl. Nr. L 366 vom 20.12.2014 S. 81.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40149134","since":"2005-06-23","amended_by":"BGBl. II Nr. 188/2005"} -->
+<!-- {"label":"Anl. 1","id":"NOR40244750","since":"2022-08-31","amended_by":"BGBl. II Nr. 217/2022"} -->
 
 **Anhang A**
 **Informationen, die potenziellen Spendern von Blut und Blutbestandteilen zu erteilen sind**
@@ -289,7 +289,7 @@ Bei Fremdblutspenden: Selbstausschluss sowie Rückstellung und Ausschluss und di
 Bei Eigenblutspenden: Möglichkeit des zeitlich begrenzten oder dauernden Ausschlusses und die Gründe, warum das Spendeverfahren bei Vorliegen eines Gesundheitsrisikos für die betreffende Person als Spender oder Empfänger der eigenen Spende von Blut oder Blutbestandteilen nicht durchgeführt wird.
 3. Informationen über den Schutz der persönlichen Daten: keine unerlaubte Bekanntgabe der Spenderidentität, der Informationen über den Gesundheitszustand des Spenders und der Ergebnisse der durchgeführten Tests.
 4. Begründung, warum jemandem von einer Spende, die für die eigene Gesundheit schädlich sein könnte, abgeraten wird.
-5. Spezifische Informationen über die Art der einzelnen Schritte sowohl des Fremd- als auch des Eigenblutspendeverfahrens und die jeweils damit zusammenhängenden Risiken. Bei Eigenblutspenden die Möglichkeit, dass das gespendete Blut oder die gespendeten Blutbestandteile für die geplanten Transfusionszwecke nicht ausreichen.
+5. Spezifische Informationen über die Art der einzelnen Schritte sowohl des Fremd- als auch des Eigenblutspendeverfahrens und die jeweils damit zusammenhängenden Risiken. Informationen zur Wichtigkeit der Anwendung von geschütztem Sexualkontakt im Hinblick auf das Ansteckungsrisiko von sexuell übertragbaren Infektionen. Bei Eigenblutspenden die Möglichkeit, dass das gespendete Blut oder die gespendeten Blutbestandteile für die geplanten Transfusionszwecke nicht ausreichen.
 6. Information über die Möglichkeit, dass der Spender vor dem weiteren Vorgehen die Meinung ändern und sich gegen eine Spende entscheiden oder sich während des Spendeverfahrens jederzeit selbst ausschließen oder zurücktreten kann, ohne dass dies für ihn unangenehme Folgen hätte.
 7. Begründung, warum es wichtig ist, dass die Spender die Blutspendeeinrichtung über alle nachfolgenden Ereignisse informieren, die eine Spende für die Transfusion ungeeignet machen könnten.
 8. Mitteilung, dass die Blutspendeeinrichtung verpflichtet ist, den Spender in Kenntnis zu setzen, wenn die Testergebnisse des entnommenen Blutes auf für seine Gesundheit bedeutende Abweichungen hindeuten.
