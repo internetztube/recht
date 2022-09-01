@@ -131,7 +131,7 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 39/1997)
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40264320","since":"2022-07-01","amended_by":"BGBl. I Nr. 106/2024"} -->
+<!-- {"label":"§ 5","id":"NOR40264321","since":"2022-09-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Ausnahmen von der Vollversicherung.**
 § 5. (1) Von der Vollversicherung nach § 4 sind – unbeschadet einer nach § 7 oder nach § 8 eintretenden Teilversicherung – ausgenommen:
@@ -241,7 +241,7 @@ gemäß BGBl. II Nr. 590/2021 für 2022: 485,85 €)
 - 5. in der Pensionsversicherung überdies Lehrlinge, sofern sie nach den Vorschriften über die Krankenversicherung öffentlich Bediensteter bei der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau versichert sind.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40264326","since":"2020-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
+<!-- {"label":"§ 8","id":"NOR40264327","since":"2022-09-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Sonstige Teilversicherung.**
 § 8. (1) Nur in den nachstehend angeführten Versicherungen sind überdies auf Grund dieses Bundesgesetzes versichert (teilversichert):
@@ -317,7 +317,7 @@ Anm. 1: Soweit auf den Begriff „fachmännischer Laienrichter“ in der jeweili
 § 9. Das Bundesministerium für soziale Verwaltung kann nach Anhörung der in Betracht kommenden Interessenvertretungen und des Dachverbandes Gruppen von Personen, die keinem Erwerbe nachgehen oder als Grenzgänger in einem benachbarten Staat unselbständig erwerbstätig sind und einer gesetzlichen Pflichtversicherung für den Fall der Krankheit nicht unterliegen, aber eines Versicherungsschutzes bedürfen, durch Verordnung in die Krankenversicherung nach diesem Bundesgesetz einbeziehen, wenn der Einbeziehung nicht öffentliche Rücksichten vom Gesichtspunkt der Sozialversicherung entgegenstehen. Die Verordnung bedarf der Zustimmung des Hauptausschusses des Nationalrates.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40190872","since":"2017-07-01","amended_by":"BGBl. I Nr. 30/2017"} -->
+<!-- {"label":"§ 10","id":"NOR40262577","since":"2022-09-01","amended_by":"BGBl. I Nr. 64/2024"} -->
 
 **Beginn der Pflichtversicherung.**
 § 10. (1) Die Pflichtversicherung der Dienstnehmer, der Personen hinsichtlich einer geringfügigen Beschäftigung nach § 5 Abs. 2, der in § 4 Abs. 4 bezeichneten Personen, ferner der gemäß § 4 Abs. 1 Z 9, 10 und 13 Pflichtversicherten, der gemäß § 4 Abs. 1 Z. 3 pflichtversicherten, nicht als Dienstnehmer beschäftigten Personen, der in einem Lehr- oder Ausbildungsverhältnis stehenden Personen, der Personen, denen eine Leistung der beruflichen Ausbildung gewährt wird, sowie der Heimarbeiter und der diesen gleichgestellten Personen beginnt unabhängig von der Erstattung einer Anmeldung mit dem Tag des Beginnes der Beschäftigung bzw. des Lehr- oder Ausbildungsverhältnisses. Für das Ausscheiden aus einem öffentlich-rechtlichen Dienstverhältnis, ohne daß dem Ausgeschiedenen ein Ruhegenuß und seinen Hinterbliebenen ein Versorgungsgenuß aus dem Dienstverhältnis zusteht, gilt hinsichtlich des Beginnes der Pflichtversicherung nach diesem Bundesgesetz die Bestimmung des § 11 Abs. 5 entsprechend.
@@ -896,7 +896,7 @@ Ebenso kann die Trägerkonferenz mit einer Mehrheit von drei Vierteln ihrer Mitg
 (4) Näheres über die Organisation und Technik des ELSY sowie über seine Verwendung ist durch Verordnung des Dachverbandes nach Maßgabe der technischen Entwicklung und der volkswirtschaftlichen Zweckmäßigkeit von Chipkartensystemen zu regeln. Diese Verordnung bedarf der Zustimmung des Bundesministers für Arbeit, Gesundheit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen. Sie ist im Internet zu verlautbaren (§ 30a Abs. 4).
 
 ## § 31c
-<!-- {"label":"§ 31c","id":"NOR40211031","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 31c","id":"NOR40262578","since":"2022-09-01","amended_by":"BGBl. I Nr. 64/2024"} -->
 
 **Service-Entgelt**
 § 31c. (1) Eine innerhalb des ELSY zu verwendende Chipkarte (insbesondere die ecard) hat alle Arten von Krankenscheinen (Krankenkassenschecks, Behandlungsscheine, Patientenscheine, Arzthilfescheine) zu ersetzen. Sie ist zu diesem Zweck ab dem Zeitpunkt ihrer Verfügbarkeit bei jeder Inanspruchnahme eines/einer mit der entsprechenden technischen Infrastruktur ausgestatteten Vertragspartners/Vertragspartnerin (§§ 338 ff.) vorzulegen. Die Bundesministerin für Gesundheit und Frauen ist ermächtigt, im Einführungszeitraum regional jeweils den Zeitpunkt festzulegen, ab dem von der Vorlage des Krankenscheines wegen der gesicherten Verfügbarkeit der technischen Infrastruktur der ecard abzusehen ist.
@@ -1025,7 +1025,7 @@ gemäß BGBl. II Nr. 407/2023 für 2024: 13,80 €)
 (3) Haben Personen, die der Aufforderung zum persönlichen Erscheinen beim Krankenversicherungsträger nach § 43 Abs. 4 rechtzeitig nachgekommen sind, glaubhaft gemacht, (für bestimmte Zeiträume) tatsächlich Arbeitsleistungen im Bereich eines Scheinunternehmens verrichtet zu haben, so hat der Krankenversicherungsträger den Dienstgeber dieser Personen zu ermitteln. Ist dies nicht möglich, so gilt – ab der rechtskräftigen Feststellung des Scheinunternehmens – als Dienstgeber das Auftrag gebende Unternehmen, wenn es wusste oder wissen musste, dass es sich beim Auftrag nehmenden Unternehmen um ein Scheinunternehmen nach § 8 SBBG handelt, und nicht beweist, von diesen Personen keine Arbeitsleistungen erhalten zu haben oder zu erhalten. § 49 ist in solchen Fällen sinngemäß anzuwenden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40190874","since":"2017-07-01","amended_by":"BGBl. I Nr. 30/2017"} -->
+<!-- {"label":"§ 36","id":"NOR40262579","since":"2022-09-01","amended_by":"BGBl. I Nr. 64/2024"} -->
 
 **Sonstige meldepflichtige Personen (Stellen).**
 § 36. (1) Die in den §§ 33 und 34 bezeichneten Pflichten obliegen:
@@ -1202,7 +1202,7 @@ Der Dienstgeber hat dafür zu sorgen, dass bei seiner Abwesenheit von der Betrie
 (2) Die Österreichische Gesundheitskasse hat der Landwirtschaftskammer Österreich auf ihre Anfrage zur Erfüllung der gesetzlichen Beobachtungspflicht der Arbeitgeberzusammenschlüsse nach § 415 des Landarbeitsgesetzes 2021, BGBl. I Nr. 78/2021, schriftlich längstens binnen 14 Tagen Auskunft zu geben über die Anzahl der Dienstnehmer/innen von Arbeitgeberzusammenschlüssen und die Summe der Beitragsgrundlagen aufgeschlüsselt nach Bundesländern.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40190876","since":"2019-01-01","amended_by":"BGBl. I Nr. 30/2017"} -->
+<!-- {"label":"§ 44","id":"NOR40262580","since":"2022-09-01","amended_by":"BGBl. I Nr. 64/2024"} -->
 
 **ABSCHNITT V.**
 **Mittel der Sozialversicherung.**
@@ -3137,7 +3137,7 @@ gemäß BGBl. II Nr. 459/2022 für 2023: 6,85 €)
 (9) Für die Übernahme von Reise(Fahrt)- bzw. Transportkosten, die im Zusammenhang mit der körpergerechten Anpassung von Heilbehelfen erwachsen, gilt § 135 Abs. 4 und 5 entsprechend.
 
 ## § 138
-<!-- {"label":"§ 138","id":"NOR40206227","since":"2018-07-01","amended_by":"BGBl. I Nr. 54/2018"} -->
+<!-- {"label":"§ 138","id":"NOR40262581","since":"2022-09-01","amended_by":"BGBl. I Nr. 64/2024"} -->
 
 **3. UNTERABSCHNITT.**
 **Krankengeld.**
@@ -3508,7 +3508,7 @@ für 2026: 26,87 €)
 § 157. Der Versicherungsfall der Mutterschaft umfaßt den nach seinem Eintritt (§ 120 Z 3) liegenden Zeitraum der Schwangerschaft, die Entbindung und die sich daraus ergebenden Folgen, soweit diese Folgen nicht als Versicherungsfall der Krankheit oder Arbeitsunfähigkeit infolge Krankheit anzusehen sind.
 
 ## § 158
-<!-- {"label":"§ 158","id":"NOR12093645","since":"1992-01-01","amended_by":"BGBl. Nr. 676/1991"} -->
+<!-- {"label":"§ 158","id":"NOR40262582","since":"2022-09-01","amended_by":"BGBl. I Nr. 64/2024"} -->
 
 **Anspruchsberechtigung**
 § 158. (1) Aus dem Versicherungsfall der Mutterschaft einer Versicherten sowie für die als Angehörige geltenden Personen (§ 123) sind die im § 117 Z. 4 für diesen Versicherungsfall vorgesehenen Leistungen beim Zutreffen der Voraussetzungen nach Maßgabe der folgenden Bestimmungen zu gewähren.
@@ -3538,7 +3538,7 @@ für 2026: 26,87 €)
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 13/1962)
 
 ## § 162
-<!-- {"label":"§ 162","id":"NOR40229972","since":"2019-01-01","amended_by":"BGBl. I Nr. 158/2020"} -->
+<!-- {"label":"§ 162","id":"NOR40262583","since":"2022-09-01","amended_by":"BGBl. I Nr. 64/2024"} -->
 
 **Wochengeld.**
 § 162. (1) Weiblichen Versicherten gebührt für die letzten acht Wochen vor der voraussichtlichen Entbindung, für den Tag der Entbindung und für die ersten acht Wochen nach der Entbindung ein tägliches Wochengeld. Weibliche Versicherte nach Frühgeburten, Mehrlingsgeburten oder Kaiserschnittentbindungen erhalten das Wochengeld nach der Entbindung durch zwölf Wochen. Über die vorstehenden Fristen vor und nach der Entbindung hinaus gebührt das Wochengeld ferner für jenen Zeitraum, während dessen Dienstnehmerinnen und Bezieherinnen einer Leistung nach dem AlVG oder KBGG im Einzelfall bei Dienstnehmerinnen nach § 4 Abs. 2 auf Grund eines fachärztlichen, arbeitsinspektionsärztlichen oder amtsärztlichen, bei Dienstnehmerinnen nach § 4 Abs. 4 auf Grund eines fachärztlichen oder amtsärztlichen Zeugnisses nachgewiesen wird, dass das Leben oder die Gesundheit von Mutter oder Kind bei Fortdauer der Beschäftigung oder Aufnahme einer Beschäftigung gefährdet wäre. Dienstnehmerinnen nach § 4 Abs. 2 und 4 haben weiters für den Zeitraum eines Beschäftigungsverbotes für werdende Mütter nach § 13a Abs. 5 Tabakgesetz Anspruch auf Wochengeld.
@@ -3593,7 +3593,7 @@ gemäß BGBl. II Nr. 407/2023 für 2024: 11,35 €)
 § 167. Stirbt eine Wöchnerin bei der Entbindung oder während der Dauer des Bezuges des Wochengeldes, so ist dieses bis zum Ablauf der gesetzlichen Höchstdauer an denjenigen weiterzuzahlen, der für den Unterhalt des Kindes sorgt.
 
 ## § 168
-<!-- {"label":"§ 168","id":"NOR12093655","since":"1996-07-01","amended_by":"BGBl. Nr. 411/1996"} -->
+<!-- {"label":"§ 168","id":"NOR40262584","since":"2022-09-01","amended_by":"BGBl. I Nr. 64/2024"} -->
 
 **Aufwendungen für das Wochengeld**
 § 168. Die Aufwendungen für das Wochengeld (§ 162) sind unbeschadet des aus Mitteln des Familienlastenausgleichsfonds zu leistenden Ersatzes von den Trägern der Krankenversicherung zu 30 vH zu tragen.
@@ -11813,6 +11813,19 @@ Anm. 2: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 (2) Der Krankenversicherungsträger hat für die Durchführung eines COVID-19-Tests nach Abs. 1 für die Probenentnahme samt Material bzw. für die Auswertung der Probe sowie für die jeweilige Dokumentation jeweils ein pauschales Honorar zu bezahlen. Zuzahlungen der Patientinnen und Patienten sind unzulässig. Der Bund hat dem Krankenversicherungsträger die ausgewiesenen tatsächlichen Kosten für diese Honorare aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
 (3) Nähere Bestimmungen über die Durchführung von COVID-19-Tests im genannten Bereich, insbesondere über die konkreten Voraussetzungen, die Art der Tests, sowie die Höhe der Honorare für die erbrachten Leistungen nach Abs. 2 sind durch Verordnung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz festzulegen.
 
+## § 742a
+<!-- {"label":"§ 742a","id":"NOR40248144","since":"2022-09-01","amended_by":"BGBl. I Nr. 177/2022"} -->
+
+**COVID-19-Tests von asymptomatischen Personen**
+§ 742a. (1) Die im niedergelassenen Bereich tätigen Vertragsärztinnen und Vertragsärzte, Vertragsgruppenpraxen bzw. Primärversorgungseinheiten und Vertragsambulatorien sind berechtigt, Tests für den Nachweis des Vorliegens einer Infektion mit SARS-CoV2 (COVID-19-Test) an folgenden nach diesem Bundesgesetz krankenversicherten Personen und anspruchsberechtigten Angehörigen durchzuführen, wenn diese keine Symptome aufweisen, die eine Infektion mit SARS-CoV-2 vermuten lassen:
+- 1. Personen, die das 60. Lebensjahr vollendet haben,
+- 2. Personen, die einen BMI = 30 aufweisen,
+- 3. Personen, die an Diabetes mellitus erkrankt sind,
+- 4. Personen, die der COVID-19-Risikogruppe nach der COVID-19-Risikogruppe-Verordnung, BGBl. II Nr. 203/2020, zugehören.
+(2) Ein Test ist zulässig, sofern von der betreffenden Person am selben Tag bei der/beim jeweiligen Leistungserbringerin/Leistungserbringer eine Leistung aus der gesetzlichen Krankenversicherung in Anspruch genommen wurde. Es ist ein Antigentest durchzuführen. Bei Vorliegen eines positiven Antigentests ist die betreffende Person zur Durchführung einer Nachtestung an die Hotline 1450 zu verweisen.
+(3) Der Krankenversicherungsträger hat für die Durchführung von COVID-19-Tests nach Abs. 1, für die Probenentnahme samt Material, die Auswertung der Probe, die Dokumentation sowie die Ausstellung eines Ergebnisnachweises ein pauschales Honorar in Höhe von 25 Euro zu bezahlen. Zuzahlungen der zu testenden Personen sind unzulässig. Voraussetzung für die Abrechenbarkeit der COVID-19-Tests ist die Eingabe der notwendigen Daten in die Erfassungsplattform für Gesundheitsdiensteanbieter (Internetadresse: gda.gesundheit.gv.at). Der Bund hat dem Krankenversicherungsträger die daraus resultierenden Aufwendungen aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
+(4) Der Krankenversicherungsträger ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
+
 ## § 742b
 <!-- {"label":"§ 742b","id":"NOR40243310","since":"2022-04-09","amended_by":"BGBl. I Nr. 42/2022"} -->
 
@@ -11823,10 +11836,11 @@ Anm. 2: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 (4) Der Krankenversicherungsträger ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
 
 ## § 742c
-<!-- {"label":"§ 742c","id":"NOR40244920","since":"2022-03-21","amended_by":"BGBl. I Nr. 92/2022"} -->
+<!-- {"label":"§ 742c","id":"NOR40248145","since":"2022-09-01","amended_by":"BGBl. I Nr. 177/2022"} -->
 
 **Honorar für die Abgabe von COVID-19-Heilmitteln**
-§ 742c. Der Krankenversicherungsträger hat den öffentlichen Apotheken und ärztlichen Hausapotheken für die Abgabe eines vom Bund zur Verfügung gestellten und finanzierten Heilmittels zur Behandlung von COVID-19 ein pauschales Honorar in Höhe von 15 Euro zu bezahlen. Abweichend von § 30b Abs. 1 Z 4 drittletzter Satz bedarf die Verschreibung eines solchen Heilmittels nicht der ärztlichen Bewilligung des chef- und kontrollärztlichen Dienstes.
+§ 742c. (1) Der Krankenversicherungsträger hat den öffentlichen Apotheken und ärztlichen Hausapotheken für die Abgabe eines vom Bund zur Verfügung gestellten und finanzierten Heilmittels zur Behandlung von COVID-19 ein pauschales Honorar in Höhe von 15 Euro zu bezahlen. Abweichend von § 30b Abs. 1 Z 4 drittletzter Satz bedarf die Verschreibung eines solchen Heilmittels nicht der ärztlichen Bewilligung des chef- und kontrollärztlichen Dienstes.
+(2) Der Krankenversicherungsträger hat den im niedergelassenen Bereich tätigen Vertragsärztinnen und Vertragsärzten, Vertragsgruppenpraxen sowie Primärversorgungseinheiten für jede Beratung einer nach diesem Bundesgesetz in der Krankenversicherung anspruchsberechtigten Person im Zusammenhang mit einem Heilmittel zur Behandlung von COVID-19 ein pauschales Honorar in Höhe von zwölf Euro zu bezahlen. Das Honorar gebührt zusätzlich zu dem aufgrund der Krankenbehandlung im Rahmen der Krankenversicherung abzurechnenden Honoraranspruch. Die Honorierung ist auf eine Beratung pro anspruchsberechtigter Person und Kalendervierteljahr begrenzt. Der Bund hat dem Krankenversicherungsträger die daraus resultierenden Aufwendungen aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen. Der Krankenversicherungsträger ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
 
 ## § 743
 <!-- {"label":"§ 743","id":"NOR40226703","since":"2020-10-01","amended_by":"BGBl. I Nr. 105/2020"} -->
