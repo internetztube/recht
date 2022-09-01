@@ -1342,7 +1342,7 @@ hat das Gericht zur Vertretung der betroffenen Person den Erwachsenenschutzverei
 - 2. das Verfahren zur Anerkennung und Vollstreckbarerklärung von Maßnahmen zum Schutz von Erwachsenen nach dem Übereinkommen über den internationalen Schutz von Erwachsenen sowie die Durchsetzung solcher Maßnahmen zum Schutz der Person.
 
 ## § 131b
-<!-- {"label":"§ 131b","id":"NOR40192629","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 131b","id":"NOR40245815","since":"2022-09-01","amended_by":"BGBl. I Nr. 147/2022"} -->
 
 **Voraussetzungen der Anerkennung und Anerkennungsverweigerungsgründe**
 § 131b. (1) Die Voraussetzungen der Anerkennung einer Maßnahme zum Schutz eines Erwachsenen (§ 131a Z 2) richten sich nach dem Übereinkommen über den internationalen Schutz von Erwachsenen.
@@ -1351,7 +1351,7 @@ hat das Gericht zur Vertretung der betroffenen Person den Erwachsenenschutzverei
 (4) Die Anerkennung der Entscheidung zum Schutz eines Erwachsenen (§ 131a Z 1) ist zu verweigern, wenn
 - 1. sie den Grundwertungen der österreichischen Rechtsordnung (ordre public) offensichtlich widerspricht oder
 - 2. das rechtliche Gehör der betroffenen Person nicht gewahrt wurde oder
-- 3. die Entscheidung mit einer späteren österreichischen Maßnahme zum Schutz eines Erwachsenen (§ 131a Abs. 3 AußStrG) oder einer späteren Entscheidung zum Schutz eines Erwachsenen (§ 131a Z 1), die die Voraussetzungen für eine Anerkennung in Österreich erfüllt, unvereinbar ist oder
+- 3. die Entscheidung mit einer späteren österreichischen Maßnahme zum Schutz eines Erwachsenen (§ 131a Z 2) oder einer späteren Entscheidung zum Schutz eines Erwachsenen (§ 131a Z 1), die die Voraussetzungen für eine Anerkennung in Österreich erfüllt, unvereinbar ist oder
 - 4. die erkennende Behörde bei Anwendung österreichischen Rechts für die Entscheidung international nicht zuständig gewesen wäre.
 
 ## § 131c
