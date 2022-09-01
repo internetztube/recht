@@ -265,7 +265,7 @@ Bei sonstigen Studien bestimmt sich die Regelstudiendauer nach den jeweils gelte
 (5) Bei der Bemessung der Bezüge gemäß Abs. 1 erster Satz ist für jene Beamte, für die gesetzlich keine Wochenarbeitszeit festgelegt ist, von der Erfüllung der Dienstpflichten im Ausmaß der durchschnittlichen Auslastung durch die hauptberufliche Funktion auszugehen. Ist durch die Ausübung des Mandates die vollständige Erfüllung der Dienstpflichten nicht möglich, so verringern sich die Bezüge im selben Ausmaß, um das die durchschnittliche Auslastung unterschritten wird.
 
 ## § 12e
-<!-- {"label":"§ 12e","id":"NOR40159141","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 12e","id":"NOR40246050","since":"2022-09-01","amended_by":"BGBl. I Nr. 137/2022"} -->
 
 **Bezüge bei Teilbeschäftigung und teilweiser Dienstfreistellung**
 § 12e. (1) Einer Beamtin oder einem Beamten,
@@ -279,7 +279,7 @@ gebührt der Monatsbezug in dem Ausmaß, das dem Anteil der herabgesetzten Woche
 - 3. § 44 Abs. 1 Z 1 des Land- und forstwirtschaftlichen Landeslehrer-Dienstrechtsgesetzes 1985, BGBl. Nr. 296,
 aus gesundheitlichen Gründen, die in der Person der Lehrperson liegen, herabgesetzt ist, gebührt im Ausmaß von 75%. Ist die Lehrverpflichtung auf ein Ausmaß von mehr als 75% herabgesetzt, gebührt jedoch der Monatsbezug in dem Ausmaß, das dem Anteil der herabgesetzten Lehrverpflichtung an der vollen Lehrverpflichtung entspricht.
 (3) Abweichend von § 6 wird die Verminderung der Bezüge für den Zeitraum wirksam, für den die Maßnahmen gemäß Abs. 1 oder Abs. 2 erfolgen.
-(4) Dienstzulagen, auf die § 58 Abs. 7, § 59a Abs. 5 oder 5a, § 59b oder § 60 Abs. 6 bis 8 anzuwenden sind, und die Erzieherzulage sowie – bei Erfüllung der dort genannten Anspruchsvoraussetzungen – auch die Dienstzulage (Lehrzulage) gemäß § 52 Abs. 1 bleiben von den Abs. 1 bis 3 unberührt.
+(4) Dienstzulagen, auf die § 58 Abs. 7, § 59a Abs. 5 oder 5a, § 59b, § 59c oder § 60 Abs. 6 bis 8 anzuwenden sind, und die Erzieherzulage sowie – bei Erfüllung der dort genannten Anspruchsvoraussetzungen – auch die Dienstzulage (Lehrzulage) gemäß § 52 Abs. 1 bleiben von den Abs. 1 bis 3 unberührt.
 
 ## § 12f
 <!-- {"label":"§ 12f","id":"NOR40133915","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
@@ -2127,7 +2127,7 @@ Bei der Verwendung mehrerer Lehrer in derselben Klasse gebührt die Dienstzulage
 (Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 138/1997)
 
 ## § 59b
-<!-- {"label":"§ 59b","id":"NOR40241140","since":"2022-01-01","amended_by":"BGBl. I Nr. 224/2021"} -->
+<!-- {"label":"§ 59b","id":"NOR40246055","since":"2022-09-01","amended_by":"BGBl. I Nr. 137/2022"} -->
 
 § 59b. (1) An Polytechnischen Schulen gebührt den Lehrern für die Dauer einer der nachstehenden Verwendungen eine Dienstzulage. Die Dienstzulage beträgt für
 - 1. Lehrer in den Unterrichtsgegenständen Deutsch und Kommunikation, Angewandte Mathematik bzw. Lebende Fremdsprache
@@ -2145,7 +2145,7 @@ Schülergruppen zu koordinieren haben,
   - b) 89,9 €, wenn an der betreffenden Schule in mindestens 60 Schülergruppen
 leistungsdifferenzierter Unterricht erteilt wird,
 - 4. Leiter einer sonstigen allgemeinbildenden Pflichtschule mit angeschlossener Polytechnischer Schule und Lehrer, die mit der Leitung einer solchen Schule betraut sind, 36,9 €.
-Der Anspruch nach den Z 1 bis 4 besteht auch während des Beobachtungszeitraumes, der am Beginn des Schuljahres der Einstufung in die einzelnen Leistungsniveaus vorangeht.
+Der Anspruch nach den Z 1 bis 4 besteht auch während des Beobachtungszeitraumes, der am Beginn des Schuljahres der Einstufung in die einzelnen Leistungsniveaus vorangeht. Für die an Polytechnischen Schulen für Kinder mit sonderpädagogischem Förderbedarf zusätzlich eingesetzten Lehrpersonen gilt Z 1 mit folgender Maßgabe: Die Zulage gemäß lit. a gebührt auch dann, wenn sie in den Pflichtgegenständen Deutsch, Mathematik bzw. Lebende Fremdsprache insgesamt mindestens drei Wochenstunden unterrichten; die Zulage gemäß lit. b gebührt auch dann, wenn sie in den genannten Gegenständen mindestens insgesamt sechs Wochenstunden unterrichten.
 (1a) An Mittelschulen gebührt den Lehrpersonen der Verwendungsgruppen L 2a für die Dauer einer der nachstehenden Verwendungen eine Dienstzulage. Die Dienstzulage beträgt für
 - 1. Lehrpersonen in den Pflichtgegenständen Deutsch, Mathematik bzw. Lebende Fremdsprache
   - a) 71,5 €, wenn sie einen dieser Gegenstände in einer Klasse im vollen oder überwiegenden Ausmaß der dafür in der Stundentafel des von der Bundesministerin oder vom Bundesminister verordneten Lehrplans vorgesehenen Anzahl an Wochenstunden unterrichten,
