@@ -40,7 +40,7 @@ language_status: "official"
 (8) Die Anlagen 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 311/2022 treten mit 1. September 2022 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40242951","since":"2022-05-01","amended_by":"BGBl. II Nr. 94/2022"} -->
+<!-- {"label":"Anl. 1","id":"NOR40246790","since":"2022-09-01","amended_by":"BGBl. II Nr. 311/2022"} -->
 
 **Anlage 1 (Lehrberufsliste zu § 1)**
 | Lehrberuf | Lehrzeit in Jahren | Verwandter Lehrberuf | Anrechnung der Lehrzeit auf den verwandten Lehrberuf |
@@ -346,11 +346,11 @@ language_status: "official"
 | Bodenleger/ Bodenlegerin | 3 | Hochbau | 1. | voll |
 | Maurer/Maurerin | 1. | voll |
 | Tapezierer und Dekorateur/ Tapeziererin und Dekorateurin | 1. | voll |
-| Bootbauer/Bootbauerin | 3 | Kunststoffformgebung | 1. | voll |
+| Bootbauer/Bootbauerin | 3 | Kunststoffverfahrenstechnik | 1. | voll |
 | Kunststofftechnik | 1. | voll |
 | Skibautechnik | 1. | voll |
 | Tischlerei | 1. | voll |
-| Tischlereitechnik | 1. | voll |
+| Tischlereitechnik – Schwerpunkte Planung und Produktion | 1. | voll |
 | Zimmerei | 1. | voll |
 | Zimmereitechnik | 1. | voll |
 | Brau- und Getränketechnik | 3 | Destillateur/Destillateurin | 1. 2. | voll voll |
@@ -539,10 +539,6 @@ language_status: "official"
 | Bauwerksabdichtungstechnik | 1. 2. | voll voll |
 | Destillateur/ Destillateurin | 3 | Brau- und Getränketechnik | 1. 2. | voll voll |
 | Lebensmitteltechnik | 1. | voll |
-| Drechsler/Drechslerin | 3 | Fassbinder/Fassbinderin | 1. | voll |
-| Tischlerei | 1. | voll |
-| Tischlereitechnik | 1. | voll |
-| Wagner/Wagnerin | 1. | voll |
 | Drogist/Drogistin | 3 | Archiv-, Bibliotheks- und Informationsassistent/ Archiv-, Bibliotheks- und Informationsassistentin | 1. | voll |
 | Assistent in der Sicherheitsverwaltung/ Assistentin in der Sicherheitsverwaltung | 1. | voll |
 | Bahnreise- und Mobilitätsservice | 1. | voll |
@@ -809,9 +805,8 @@ language_status: "official"
 | Metallbearbeitung | 1. | voll |
 | Metalltechnik | 1. | voll |
 | Sportgerätefachkraft | 1. | voll |
-| Fassbinder/Fassbinderin | 3 | Drechsler/Drechslerin | 1. | voll |
-| Tischlerei | 1. | voll |
-| Tischlereitechnik | 1. | voll |
+| Fassbinder/Fassbinderin | 3 | Tischlerei | 1. | voll |
+| Tischlereitechnik – Schwerpunkte Planung und Produktion | 1. | voll |
 | Wagner/Wagnerin | 1. | voll |
 | Feinoptik | 3,5 | Augenoptik | 1. 2. | voll voll |
 | Fertigteilhausbau | 3 | Hochbau | 1. | voll |
@@ -972,7 +967,7 @@ language_status: "official"
 | Konstrukteur/Konstrukteurin – Maschinenbautechnik – Metallbautechnik – Stahlbautechnik – Werkzeugbautechnik | 1. 1. 1. 1. | voll voll voll voll |
 | Metallgießer/Metallgießerin | 1. 2. 3. | voll voll voll |
 | Metallurgie und Umformtechnik | 1. | voll |
-| Modellbauer/Modellbauerin | 1. | voll |
+| Tischlereitechnik – Schwerpunkt Modell- und Formenbau | 1. | voll |
 | Glasbautechnik | 3 bzw. 4 | Glasbläser und Glasinstrumentenerzeuger/Glasbläserin und Glasinstrumentenerzeugerin | 1. | voll |
 | Glasmacherei | 1. | voll |
 | Glasverfahrenstechnik | 1. | voll |
@@ -1109,7 +1104,7 @@ language_status: "official"
 | Prozesstechnik | 1. | voll |
 | Skibautechnik | 1. | voll |
 | Tischlerei | 1. | voll |
-| Tischlereitechnik | 1. | voll |
+| Tischlereitechnik – Schwerpunkte Planung und Produktion | 1. | voll |
 | Zimmerei | 1. | voll |
 | Zimmereitechnik | 1. | voll |
 | Hotelkaufmann/ Hotelkauffrau | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. | voll |
@@ -1427,7 +1422,7 @@ language_status: "official"
 | Mechatronik | 1. | voll |
 | Metallgießer/Metallgießerin | 1. 2. | voll voll |
 | Metallurgie und Umformtechnik | 1. | voll |
-| Modellbauer | 1. | voll |
+| Tischlereitechnik – Schwerpunkt Modell- und Formenbau | 1. | voll |
 | Orthopädietechnik | 1. | voll |
 | Papiertechnik | 1. | voll |
 | Prozesstechnik | 1. | voll |
@@ -1454,7 +1449,7 @@ language_status: "official"
 | Metalldesign – Gürtlerei | 1. | voll |
 | Metallgießer/Metallgießerin | 1. | voll |
 | Metallurgie und Umformtechnik | 1. | voll |
-| Modellbauer | 1. | voll |
+| Tischlereitechnik – Schwerpunkt Modell- und Formenbau | 1. | voll |
 | Prozesstechnik | 1. | voll |
 | Reifen- und Vulkanisationstechnik | 1. | voll |
 | Sonnenschutztechnik | 1. | voll |
@@ -1477,7 +1472,7 @@ language_status: "official"
 | Metalldesign – Gürtlerei | 1. | voll |
 | Metallgießer/Metallgießerin | 1. | voll |
 | Metallurgie und Umformtechnik | 1. | voll |
-| Modellbauer/ Modellbauerin | 1. | voll |
+| Tischlereitechnik – Schwerpunkt Modell- und Formenbau | 1. | voll |
 | Reifen- und Vulkanisationstechnik | 1. | voll |
 | Sonnenschutztechnik | 1. | voll |
 | Spengler/Spenglerin | 1. | voll |
@@ -1498,7 +1493,7 @@ language_status: "official"
 | Metalltechnik | 1. 2. | voll voll |
 | Mechatronik | 1. | voll |
 | Metallgießer/Metallgießerin | 1. | voll |
-| Modellbauer | 1. | voll |
+| Tischlereitechnik – Schwerpunkt Modell- und Formenbau | 1. | voll |
 | Orthopädietechnik | 1. | voll |
 | Papiertechnik | 1. | voll |
 | Technischer Zeichner/ Technische Zeichnerin | 1. 2. 3. 4. | voll voll voll voll |
@@ -1519,14 +1514,14 @@ language_status: "official"
 | Mechatronik | 1. | voll |
 | Metalltechnik | 1. | voll |
 | Kupferschmied | 3 | Spengler/Spenglerin | 1. 2. | voll voll |
-| Kunststoffformgebung | 3 | Bootbauer/Bootbauerin | 1. | voll |
+| Kunststoffverfahrenstechnik | 3 | Bootbauer/Bootbauerin | 1. | voll |
 | Kunststofftechnik | 1. 2. 3. | voll voll voll |
-| Modellbau | 1. | voll |
+| Tischlereitechnik – Schwerpunkt Modell- und Formenbau | 1. | voll |
 | Prozesstechnik | 1. | voll |
 | Skibautechnik | 1. | voll |
 | Kunststofftechnik | 4 | Bootbauer/Bootbauerin | 1. | voll |
-| Kunststoffformgebung | 1. 2. 3. | voll voll voll |
-| Modellbau | 1. | voll |
+| Kunststoffverfahrenstechnik | 1. 2. 3. | voll voll voll |
+| Tischlereitechnik – Schwerpunkt Modell- und Formenbau | 1. | voll |
 | Prozesstechnik | 1. | voll |
 | Skibautechnik | 1. | voll |
 | Labortechnik | 3,5 bzw. 4 | Chemieverfahrenstechnik | 1. 2. | voll voll |
@@ -1682,7 +1677,7 @@ language_status: "official"
 | – Werkzeugbautechnik | 1. | voll |
 | Metalltechnik | 1. | voll |
 | Metallurgie und Umformtechnik | 1. | voll |
-| Modellbauer/Modellbauerin | 1. | voll |
+| Tischlereitechnik – Schwerpunkt Modell- und Formenbau | 1. | voll |
 | Metalltechnik | 3,5 bzw. 4 | Büchsenmacher/Büchsenmacherin | 1. | voll |
 | Chirurgieinstrumentenerzeuger/ Chirurgieinstrumentenerzeugerin | 1. | voll |
 | Elektronik | 1. | voll |
@@ -1708,7 +1703,7 @@ language_status: "official"
 | Metallbearbeitung | 1. 2. 3. | voll voll voll |
 | Metallgießer/Metallgießerin | 1. | voll |
 | Metallurgie und Umformtechnik | 1. | voll |
-| Modellbauer/Modellbauerin | 1. | voll |
+| Tischlereitechnik – Schwerpunkt Modell- und Formenbau | 1. | voll |
 | Oberflächentechnik | 1. | voll |
 | Orthopädietechnik – Orthesentechnik – Prothesentechnik – Rehabilitationstechnik | 1. 1. 1. | voll voll voll |
 | Papiertechnik | 1. | voll |
@@ -1767,17 +1762,6 @@ language_status: "official"
 | Steuerassistenz | 1. | voll |
 | Versicherungskaufmann/ Versicherungskauffrau | 1. | voll |
 | Verwaltungsassistent | 1. | voll |
-| Modellbauer/ Modellbauerin | 3 | Gießereitechnik | 1. | voll |
-| Konstrukteur/Konstrukteurin – Schwerpunkt Maschinenbautechnik | 1. | voll |
-| Konstrukteur/Konstrukteurin – Schwerpunkt Metallbautechnik | 1. | voll |
-| Konstrukteur/Konstrukteurin – Schwerpunkt Stahlbautechnik | 1. | voll |
-| Konstrukteur/Konstrukteurin – Schwerpunkt Werkzeugbautechnik | 1. | voll |
-| Kunststoffformgebung | 1. | voll |
-| Kunststofftechnik | 1. | voll |
-| Metallgießer/Metallgießerin | 1. | voll |
-| Metalltechnik | 1. | voll |
-| Tischlerei | 1. | voll |
-| Tischlereitechnik | 1. | voll |
 | Nah- und Distributions-logistik (Ausbildungsversuch) | 3 | Bürokaufmann/Bürokauffrau | 1. | voll |
 | Oberflächentechnik | 3,5 | Metalltechnik | 1. | voll |
 | Oberteilherrichter/ Oberteilherrichterin | 2 | Orthopädieschuhmacher/ Orthopädieschuhmacherin | 1. 2. | voll voll |
@@ -1899,7 +1883,7 @@ language_status: "official"
 | Glasverfahrenstechnik | 1. 2. | voll voll |
 | Holztechnik | 1. | voll |
 | Konstrukteur/ Konstrukteurin – Schwerpunkt Maschinenbautechnik – Schwerpunkt Metallbautechnik | 1. 1. | voll voll |
-| Kunststoffformgebung | 1. | voll |
+| Kunststoffverfahrenstechnik | 1. | voll |
 | Kunststofftechnik | 1. | voll |
 | Lebensmitteltechnik | 1. | voll |
 | Luftfahrzeugtechnik | 1. | voll |
@@ -1992,7 +1976,7 @@ language_status: "official"
 | Prozesstechnik | 1. | voll |
 | Skibautechnik | 3 | Bootbauer/Bootbauerin | 1. | voll |
 | Holztechnik | 1. | voll |
-| Kunststoffformgebung | 1. | voll |
+| Kunststoffverfahrenstechnik | 1. | voll |
 | Kunststofftechnik | 1. | voll |
 | Prozesstechnik | 1. | voll |
 | Wagner/Wagnerin | 1. | voll |
@@ -2260,24 +2244,28 @@ language_status: "official"
 | Tierärztliche Ordinationsassistenz (Ausbildungsversuch) | 3 | Bürokaufmann/Bürokauffrau | 1. | voll |
 | Tierpfleger/Tierpflegerin | 1. | voll |
 | Tierpfleger | 3 | Tierärztliche Ordinationsassistenz | 1. | voll |
-| Tischlerei | 3 | Bootbauer/Bootbauerin | 1. | voll |
-| Drechsler/Drechslerin | 1. | voll |
-| Fassbinder/Fassbinderin | 1. | voll |
+| Tischlerei | 3 | Bootbauer/ Bootbauerin | 1. | voll |
+| Fassbinder/ Fassbinderin | 1. | voll |
 | Fertigteilhausbau | 1. | voll |
 | Holztechnik | 1. | voll |
-| Modellbauer | 1. | voll |
 | Tischlereitechnik | 1. 2. | voll voll |
-| Wagner/Wagnerin | 1. | voll |
+| Wagner/ Wagnerin | 1. | voll |
 | Zimmerei | 1. | voll |
 | Zimmereitechnik | 1. | voll |
-| Tischlereitechnik | 4 | Bootbauer/Bootbauerin | 1. | voll |
-| Drechsler/Drechslerin | 1. | voll |
-| Fassbinder/Fassbinderin | 1. | voll |
+| Tischlereitechnik – Schwerpunkt Modell- und Formenbau | 4 | Gießereitechnik | 1. | voll |
+| Konstrukteur/ Konstrukteurin – Schwerpunkte Maschinenbautechnik, Metallbautechnik, Stahlbautechnik und Werkzeugbautechnik | 1. | voll |
+| Kunststoffverfahrenstechnik | 1. | voll |
+| Kunststofftechnik | 1. | voll |
+| Metallgießer/ Metallgießerin | 1. | voll |
+| Metalltechnik | 1. | voll |
+| Tischlerei | 1. 2. | voll voll |
+| Tischlereitechnik – Schwerpunkte Planung und Produktion | 4 | Bootbauer/ Bootbauerin | 1. | voll |
+| Fassbinder/ Fassbinderin | 1. | voll |
 | Fertigteilhausbau | 1. | voll |
 | Holztechnik | 1. | voll |
-| Modellbauer/Modellbauerin | 1. | voll |
-| Tischlerei | 1. 2. 3. | voll voll voll |
-| Wagner | 1. | voll |
+| Tischlerei – Schwerpunkt Allgemeine Tischlerei | 1. 2. 3. | voll voll voll |
+| Tischlerei – Schwerpunkt Drechslerei | 1. 2. | voll voll |
+| Wagner/ Wagnerin | 1. | voll |
 | Zimmerei | 1. | voll |
 | Zimmereitechnik | 1. | voll |
 | Transportbetontechnik | 3 | Betonbau | 1. | voll |
@@ -2419,13 +2407,12 @@ language_status: "official"
 | Verwaltungsassistent/Verwaltungsassistentin | 1. | voll |
 | Waffenmechaniker/ Waffenmechanikerin | 3 | Büchsenmacher/Büchsenmacherin | 1. 2. 3. | voll voll voll |
 | Konstrukteur/Konstrukteurin – Schwerpunkt Maschinenbautechnik | 1. 2. | voll voll |
-| Wagner | 3 | Drechsler/Drechslerin | 1. | voll |
-| Fassbinder/Fassbinderin | 1. | voll |
+| Wagner | 3 | Fassbinder/Fassbinderin | 1. | voll |
 | Karosseriebautechnik | 1. | voll |
 | Land- und Baumaschinentechnik | 1. | voll |
 | Skibautechnik | 1. | voll |
 | Tischlerei | 1. | voll |
-| Tischlereitechnik | 1. | voll |
+| Tischlereitechnik – Schwerpunkte Planung und Produktion | 1. | voll |
 | Wärme-, Kälte-, Schall- und Brandschutztechnik | 3 | Bauwerksabdichtungstechnik | 1. | voll |
 | Stuckateur und Trockenausbauer/Stuckateurin und Trockenausbauerin | 1. | voll |
 | Werkstofftechnik | 3 bzw. 3,5 | Fertigungsmesstechnik | 1. | voll |
@@ -2461,7 +2448,7 @@ language_status: "official"
 | Zimmerei | 1. 2. 3. | voll voll voll |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40242952","since":"2022-05-01","amended_by":"BGBl. II Nr. 94/2022"} -->
+<!-- {"label":"Anl. 2","id":"NOR40246791","since":"2022-09-01","amended_by":"BGBl. II Nr. 311/2022"} -->
 
 **Anlage 2 (zu § 2)**
 **Ersatz von Lehrabschlussprüfungen**
@@ -2556,7 +2543,7 @@ language_status: "official"
 | Tiefbauspezialist/Tiefbauspezialistin (AV) – Verkehrswegebau | Tiefbau |
 | Tiefbauspezialist/Tiefbauspezialistin (AV) – Siedlungswasserbau | Tiefbau |
 | Tiefbauspezialist/Tiefbauspezialistin (AV) – Baumaschinenbetrieb | Tiefbau |
-| Tischlereitechnik | Tischlerei |
+| Tischlereitechnik – Schwerpunkte Planung und Produktion | Tischlerei – Schwerpunkt Allgemeine Tischlerei |
 | Versicherungskaufmann/Versicherungskauffrau | Bürokaufmann/Bürokauffrau |
 | Verwaltungsassistent/Verwaltungsassistentin | Bürokaufmann/Bürokauffrau |
 | Waffen- und Munitionshändler/Waffen- und Munitionshändlerin | Einzelhandel |
