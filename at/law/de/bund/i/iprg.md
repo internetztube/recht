@@ -110,11 +110,13 @@ language_status: "official"
 § 14. Die Voraussetzungen, die Wirkungen und die Aufhebung einer Todeserklärung oder einer Beweisführung des Todes sind nach dem letzten bekannten Personalstatut des Verschollenen zu beurteilen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40154196","since":"2013-11-01","amended_by":"BGBl. I Nr. 158/2013"} -->
+<!-- {"label":"§ 15","id":"NOR40245812","since":"2022-09-01","amended_by":"BGBl. I Nr. 147/2022"} -->
 
-**Maßnahmen zum Schutz Erwachsener**
-§ 15. (1) Die Voraussetzungen, die Wirkungen und die Aufhebung von Maßnahmen zum Schutz der Person und des Vermögens eines Erwachsenen, der aufgrund einer Beeinträchtigung oder der Unzulänglichkeit seiner persönlichen Fähigkeiten nicht in der Lage ist, seine Interessen zu schützen, sind nach seinem Personalstatut zu beurteilen.
-(2) Die Bedingungen der Durchführung einer Maßnahme nach Abs. 1 sind nach dem Recht des Staates zu beurteilen, in dem sie durchgeführt wird.
+**Schutz Erwachsener**
+§ 15. (1) Soweit nicht das Haager Übereinkommen über den internationalen Schutz von Erwachsenen vom 13. Januar 2000 anzuwenden ist, richtet sich der Schutz der Person und des Vermögens eines Erwachsenen, der aufgrund einer Beeinträchtigung oder der Unzulänglichkeit seiner persönlichen Fähigkeiten nicht in der Lage ist, seine Interessen zu schützen (schutzberechtigter Erwachsener), nach den folgenden Regelungen.
+(2) Die Voraussetzungen, die Wirkungen und die Beendigung der Vertretung eines schutzberechtigten Erwachsenen von Gesetzes wegen, mit oder ohne Registrierungserfordernis, sind nach dem Recht des Staates zu beurteilen, in dem der Erwachsene im Zeitpunkt der Entstehung dieser Vertretung seinen gewöhnlichen Aufenthalt hatte.
+(3) Die Voraussetzungen, die Wirkungen und die Beendigung von gerichtlichen oder behördlichen Maßnahmen zum Schutz der Person und des Vermögens eines schutzberechtigten Erwachsenen sind nach seinem Personalstatut zu beurteilen.
+(4) Die Bedingungen der Ausübung einer Vertretung im Sinne des Abs. 2 oder der Durchführung einer Maßnahme im Sinne des Abs. 3 sind nach dem Recht des Staates zu beurteilen, in dem sie ausgeübt bzw. durchgeführt wird.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12031302","since":"1979-01-01"} -->
@@ -183,10 +185,10 @@ language_status: "official"
 (3) Die mit der Schwangerschaft und der Entbindung zusammenhängenden Ansprüche der Mutter gegen den Vater des unehelichen Kindes sind nach dem Personalstatut der Mutter zu beurteilen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40204969","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
+<!-- {"label":"§ 26","id":"NOR40245813","since":"2022-09-01","amended_by":"BGBl. I Nr. 147/2022"} -->
 
 **Annahme an Kindesstatt**
-§ 26. (1) Die Voraussetzungen der Annahme an Kindesstatt und der Beendigung der Wahlkindschaft sind nach dem Personalstatut jedes Annehmenden und dem Personalstatut des Kindes zu beurteilen. Ist das Kind nicht entscheidungsfähig, so ist sein Personalstatut nur hinsichtlich der Zustimmung des Kindes oder eines Dritten, zu dem das Kind in einem familienrechtlichen Verhältnis steht, maßgebend.
+§ 26. (1) Die Voraussetzungen der Annahme an Kindesstatt und der Beendigung der Wahlkindschaft sind nach dem Personalstatut jedes Annehmenden und dem Personalstatut des Kindes zu beurteilen. Hat das Kind im Zeitpunkt, zu dem der Vertrag über die Annahme an Kindesstatt geschlossen wurde, das 18. Lebensjahr noch nicht vollendet, so ist sein Personalstatut nur hinsichtlich der Zustimmung des Kindes oder eines Dritten, zu dem das Kind in einem familienrechtlichen Verhältnis steht, maßgebend.
 (2) Die Wirkungen der Annahme an Kindesstatt sind nach dem Personalstatut des Annehmenden, bei Annahme durch Ehegatten nach dem für die persönlichen Rechtswirkungen der Ehe maßgebenden Recht, nach dem Tod eines der Ehegatten nach dem Personalstatut des anderen Ehegatten zu beurteilen.
 
 ## § 27
