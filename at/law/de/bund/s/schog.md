@@ -376,7 +376,7 @@ zu führen.
 (3) Unter Beachtung des Prinzips der inklusiven Pädagogik ist Schülerinnen und Schülern mit sonderpädagogischem Förderbedarf, die in eine Mittelschule aufgenommen wurden, eine der Aufgabe der Sonderschule (§ 22) entsprechende Bildung zu vermitteln, wobei entsprechend den Lernvoraussetzungen der Schülerin und des Schülers die Unterrichtsziele der Mittelschule anzustreben sind.
 
 ## § 21b
-<!-- {"label":"§ 21b","id":"NOR40212153","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 21b","id":"NOR40240044","since":"2022-09-01","amended_by":"BGBl. I Nr. 232/2021"} -->
 
 **Lehrplan der Mittelschule**
 § 21b. (1) Im Lehrplan (§ 6) der Mittelschule sind vorzusehen:
@@ -606,7 +606,7 @@ Hierüber hat die Bildungsdirektion nach Anhörung des Schulgemeinschaftsausschu
 (6) Das Werkschulheim umfasst eine fünfjährige Oberstufe, in der neben der höheren Allgemeinbildung eine Handwerksausbildung zu vermitteln ist.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40244965","since":"2022-07-01","amended_by":"BGBl. I Nr. 96/2022"} -->
+<!-- {"label":"§ 39","id":"NOR40240046","since":"2022-09-01","amended_by":"BGBl. I Nr. 232/2021"} -->
 
 **§ 39. Lehrplan der allgemeinbildenden höheren Schulen**
 (1) In den Lehrplänen (§ 6) der allgemein bildenden höheren Schulen und deren in § 36 genannten Formen sind als Pflichtgegenstände vorzusehen:
@@ -1063,7 +1063,7 @@ Aufnahmsbewerberinnen und Aufnahmsbewerber der Mittelschule haben aus jenen leis
 (4) In den Lehrplänen (§ 6) der Bildungsanstalt für Elementarpädagogik sind neben den in § 68a Abs. 1 genannten Pflichtgegenständen die im Hinblick auf die künftige Berufstätigkeit erforderlichen pädagogisch-geisteswissenschaftlichen, didaktischen, fachtheoretischen, praktischen, musisch-kreativen, bewegungserziehlichen und rechtskundlichen Pflichtgegenstände sowie Pflichtpraktika vorzusehen.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40244974","since":"2022-07-01","amended_by":"BGBl. I Nr. 96/2022"} -->
+<!-- {"label":"§ 79","id":"NOR40244975","since":"2022-09-01","amended_by":"BGBl. I Nr. 96/2022"} -->
 
 **Sonderformen der Bildungsanstalt für Elementarpädagogik**
 § 79. (1) Als Sonderformen der Bildungsanstalt für Elementarpädagogik können geführt werden:
@@ -1500,11 +1500,11 @@ Diese Verordnung muss unter Angabe der Geltungsdauer und einer neuen Regelung je
 (3) Mit der Vollziehung des § 7 Abs. 4 ist die Bundesregierung betraut.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR12161643","since":"1990-09-01"} -->
+<!-- {"label":"Art. 4","id":"NOR40225174","since":"2022-09-01","amended_by":"BGBl. I Nr. 80/2020"} -->
 
 **Artikel IV**
 **(Anm.: aus BGBl. Nr. 327/1988, zu BGBl. Nr. 242/1962)**
-Am Öffentlichen Gymnasium der Stiftung Theresianische Akademie in Wien darf in der 6. bis 8. Klasse eine dritte lebende Fremdsprache als Pflichtgegenstand geführt werden.
+(1) Am Öffentlichen Gymnasium der Stiftung Theresianische Akademie in Wien dürfen in der 6. bis 8. Klasse eine dritte lebende Fremdsprache als Pflichtgegenstand und alternativ dazu Pflichtgegenstände, die die digitalen, naturwissenschaftlichen und technischen Kompetenzen fördern, in demselben Stundenausmaß wie die dritte lebende Fremdsprache geführt werden.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR40212016","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
