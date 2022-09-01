@@ -359,7 +359,7 @@ Der Begriff des Kernbereichs in der Oberstufe unterscheidet sich deutlich von je
 **3. Schulautonome Lehrplanbestimmungen**
 Der Lehrplan eröffnet besonders gekennzeichnete Freiräume, für deren Nutzung schulautonome Lehrplanbestimmungen erforderlich sind. Auszugehen ist von den spezifischen Bedarfs- und Problemsituationen in einzelnen Klassen oder an der gesamten Schule. Die Nutzung von Freiräumen im Rahmen der Schulautonomie soll sich nicht in isolierten Einzelmaßnahmen erschöpfen, sondern erfordert ein auch auf die Bedürfnisse der Schülerinnen und Schüler ausgerichtetes Gesamtkonzept. Dies ist in einer sachlich fundierten Auseinandersetzung, in die grundsätzlich alle am Schulleben Beteiligten einzubeziehen sind, unter Berücksichtigung der räumlichen, ausstattungsmäßigen und personellen Standortbedingungen sicherzustellen.
 Im Sinne der Verbesserung der fremdsprachlichen Kompetenz kann „Content and Language Integrated Learning – CLIL“ eingesetzt werden. Unter „Content and Language Integrated Learning“ versteht man die Verwendung einer Fremdsprache zur integrativen Vermittlung von Lerninhalten und Sprachkompetenz außerhalb des Fremdsprachenunterrichts. Dabei muss sichergestellt sein, dass die Fachsprache des jeweiligen Unterrichtsgegenstandes auch in der Unterrichtssprache korrekt erworben wird. Ausgenommen von dieser Regelung sind Unterrichtssprache und Fremdsprachen. Wird „Content and Language Integrated Learning – CLIL“ eingesetzt, so sind Sprache und Ausmaß der Wochenstunden festzulegen.
-Die schulautonomen Lehrplanbestimmungen haben den zur Verfügung stehenden Rahmen an Lehrerwochenstunden und die Möglichkeiten der räumlichen und ausstattungsmäßigen Gegebenheiten der Schule zu beachten. In einstündigen Fächern sind Blockungen (z. B. vierzehntägig) möglich und sinnvoll. Das gilt nicht für die verbindliche Übung Digitale Grundbildung. Bei einer schulautonomen Erhöhung auf 3 oder auf 4 Wochenstunden ist nach den im Lehrplan enthaltenen schulautonomen Vertiefungslehrstoffen zu unterrichten.
+Die schulautonomen Lehrplanbestimmungen haben den zur Verfügung stehenden Rahmen an Lehrerwochenstunden und die Möglichkeiten der räumlichen und ausstattungsmäßigen Gegebenheiten der Schule zu beachten. In einstündigen Fächern sind Blockungen (zB vierzehntägig) möglich und sinnvoll.
 Soweit schulautonom Unterrichtsgegenstände eingeführt werden, die in diesem Lehrplan nicht enthalten sind, müssen in der Unterstufe die schulautonomen Lehrplanbestimmungen neben Lehrstoffumschreibungen auch Bildungs- und Lehraufgaben und Didaktische Grundsätze enthalten. In der Oberstufe müssen die schulautonomen Lehrplanbestimmungen neben Lehrstoffumschreibungen und Bildungs- und Lehraufgabe auch Didaktische Grundsätze enthalten.
 Wird in der Unterstufe schulautonom das Stundenausmaß für einen bestehenden Unterrichtsgegenstand im Vergleich zur subsidiären Stundentafel erhöht, sind jedenfalls die Lehrstoffe und gegebenenfalls die Bildungs- und Lehraufgabe sowie die Didaktischen Grundsätze entsprechend zu ergänzen. In der Oberstufe sind Bildungs- und Lehraufgabe und Lehrstoff sowie gegebenenfalls die Didaktischen Grundsätze zu ergänzen.
 Bei der Festlegung schulautonomer Lehrplanbestimmungen ist auf Folgendes zu achten:
@@ -522,6 +522,7 @@ Teil der Freizeit ist das Mittagessen mit einem altersgerechten Speisenangebot u
 | Geschichte und Sozialkunde/ Politische Bildung | 5-10 | (III) |
 | Geographie und Wirtschaftskunde | 7-12 | (III) |
 | Mathematik . | 13-18 | (II) |
+| Digitale Grundbildung | mind. 1 | mind. 1 | mind. 1 | mind. 1 | 4-11 | III |
 | Biologie und Umweltkunde | 7-12 | III |
 | Chemie | 2-4 | (III) |
 | Physik | 5-9 | (III) |
@@ -530,9 +531,8 @@ Teil der Freizeit ist das Mittagessen mit einem altersgerechten Speisenangebot u
 | Technisches und textiles Werken | – | – | 3-6 | IV |
 | Bewegung und Sport | 13-19 | (IVa) |
 | Verbindliche Übungen Berufsorientierung | – | 0-1 | 0-1 | 1-2 | 1-4 5) | III 6) |
-| Digitale Grundbildung | 0-2 | 0-2 | 0-2 | 0-2 | 2-47) | III6) |
 | sonstige | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
-| Gesamtwochenstundenzahl | 26-30 | 29-32 | 29-33 | 29-33 | 120 |
+| Gesamtwochenstundenzahl | 26-31 | 29-33 | 29-34 | 29-34 | 124 |
 **Freigegenstände und unverbindliche Übungen:**
 Wie in Z 2, wobei in Übereinstimmung mit dem Allgemeinen Bildungsziel zusätzliche Freigegenstände und unverbindliche Übungen im Hinblick auf die Bedürfnisse, Interessen, Begabungen und Neigungen der Schülerinnen und Schüler vorgesehen werden können.
 **Förderunterricht:**
@@ -546,7 +546,7 @@ __________________________
 (Anm.: Fußnote 4) aufgehoben durch Art. 2 Z 3, BGBl. II Nr. 337/2017)
 5) Kann auch geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
 6) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
-7) Kann (teilweise) integriert in den Unterricht von Pflichtgegenständen geführt werden, wobei 1 Wochenstunde 32 integrierten Jahresstunden entspricht (1. bis 4. Klasse 0 oder 32 oder 64 Jahresstunden). Die über 2 Wochenstunden hinausgehenden 1 oder 2 Wochenstunden sind nach dem schulautonomen Vertiefungslehrstoff zu unterrichten.
+(Anm.: Fußnote 7) aufgehoben durch Art. 2 Z 4, BGBl. II Nr. 267/2022)
 **2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:**
 **Pflichtgegenstände und verbindliche Übung:**
 | Pflichtgegenstände | Klassen und Wochenstunden1) | Summe Unterstufe | Lehrverpflich-tungsgruppe |
@@ -558,6 +558,7 @@ __________________________
 | Geschichte und Sozialkunde/ Politische Bildung | 2 | 2 | 2 | 6 | (III) |
 | Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | 7 | (III) |
 | Mathematik | 4 | 4 | 3 | 3 | 14 | (II) |
+| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 | III |
 | Biologie und Umweltkunde | 2 | 2 | 1 | 2 | 7 | III |
 | Chemie | 2 | 2 | (III) |
 | Physik | 1 | 2 | 2 | 5 | (III) |
@@ -566,8 +567,7 @@ __________________________
 | Technisches und textiles Werken | 2 | 2 | – | – | 4 | IV |
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 | Verbindliche Übungen Berufsorientierung | x 3) | x 3) | x 3) | III 4) |
-| Digitale Grundbildung | - | x | x | - | x6) | III4) |
-| Gesamtwochenstundenzahl | 28 | 30 | 31 | 31 | 120 |
+| Gesamtwochenstundenzahl | 29 | 31 | 32 | 32 | 124 |
 **Freigegenstände und unverbindliche Übungen:**
 Das Angebot hat ausgewogen und so breit zu sein, dass die Schülerinnen und Schüler eine Auswahl insbesondere aus dem naturwissenschaftlich-technischen, musisch-kreativen, sprachlichen, sportlichen und spielerisch-forschenden Bereich vorfinden. Auf eine Schwerpunktsetzung ist jedenfalls Bedacht zu nehmen. Wird ein Unterrichtsgegenstand mit entsprechenden Anforderungen für besonders begabte, interessierte bzw. vorgebildete Schülerinnen und Schüler geführt, kann dies in einem entsprechenden Zusatz zur Gegenstandsbezeichnung ausgewiesen werden.
 | Freigegenstände und unverbindliche Übungen | Klassen und Wochenstunden | Summe Wochenstunden | Lehrverpflich-tungsgruppe |
@@ -624,6 +624,7 @@ __________________________
 | Geographie und Wirtschaftskunde | 7-12 | (III) |
 | Mathematik . | 14-20 | (II) |
 | Geometrisches Zeichnen | 2-5 | (III) |
+| Digitale Grundbildung | mind. 1 | mind. 1 | mind. 1 | mind. 1 | 4-11 | III |
 | Biologie und Umweltkunde | 7-12 | III |
 | Chemie | 2-4 | (III) |
 | Physik | 5-9 | (III) |
@@ -633,9 +634,8 @@ __________________________
 | Bewegung und Sport | 13-19 | (IVa) |
 | Verbindliche Übungen |
 | Berufsorientierung | - | 0-1 | 0-1 | 1-2 | 1-4 7) | III 8) |
-| Digitale Grundbildung | 0-2 | 0-2 | 0-2 | 0-2 | 2-49) | III8) |
 | sonstige | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
-| Gesamtwochenstundenzahl | 26-30 | 29-32 | 28-32 | 30-34 | 120 |
+| Gesamtwochenstundenzahl | 26-31 | 29-33 | 28-33 | 30-35 | 124 |
 **Freigegenstände und unverbindliche Übungen:**
 Wie in Z 2, wobei in Übereinstimmung mit dem Allgemeinen Bildungsziel zusätzliche Freigegenstände und unverbindliche Übungen im Hinblick auf die Bedürfnisse, Interessen, Begabungen und Neigungen der Schülerinnen und Schüler vorgesehen werden können.
 **Förderunterricht:**
@@ -651,7 +651,7 @@ ________________________
 (Anm.: Fußnote 6) aufgehoben durch Art. 2 Z 8, BGBl. II Nr. 337/2017)
 7) Kann auch geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
 8) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
-9) Kann (teilweise) integriert in den Unterricht von Pflichtgegenständen geführt werden, wobei 1 Wochenstunde 32 integrierten Jahresstunden entspricht (1. bis 4. Klasse 0 oder 32 oder 64 Jahresstunden). Die über 2 Wochenstunden hinausgehenden 1 oder 2 Wochenstunden sind nach dem schulautonomen Vertiefungslehrstoff zu unterrichten.
+(Anm.: Fußnote 9) aufgehoben durch Art. 2 Z 10, BGBl. II Nr. 267/2022)
 **2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:**
 **Pflichtgegenstände und verbindliche Übungen:**
 | Pflichtgegenstände | Klassen und Wochenstunden1) | Summe Unterstufe | Lehrverpflich-tungsgruppe |
@@ -663,6 +663,7 @@ ________________________
 | Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | 7 | (III) |
 | Mathematik | 4 | 4 | 4 | 3 | 15 | (II) |
 | Geometrisches Zeichnen | 2 | (III) |
+| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 | III |
 | Biologie und Umweltkunde | 2 | 2 | 2 | 2 | 8 | III |
 | Chemie | 2 | 2 | (III) |
 | Physik | 1 | 2 | 2 | 5 | (III) |
@@ -671,8 +672,7 @@ ________________________
 | Technisches und textiles Werken | 2 | 2 | 2 | 2 | 8 | IV |
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 | Verbindliche Übungen Berufsorientierung | x 3) | x 3) | x 3) | III 4) |
-| Digitale Grundbildung | - | x | x | - | x6) | III4) |
-| Gesamtwochenstundenzahl | 28 | 30 | 30 | 32 | 120 |
+| Gesamtwochenstundenzahl | 29 | 31 | 31 | 33 | 124 |
 **Freigegenstände und unverbindliche Übungen:**
 Das Angebot hat ausgewogen und so breit zu sein, dass die Schülerinnen und Schüler eine Auswahl insbesondere aus dem naturwissenschaftlich-technischen, musisch-kreativen, sprachlichen, sportlichen und spielerisch-forschenden Bereich vorfinden. Auf eine Schwerpunktsetzung ist jedenfalls Bedacht zu nehmen. Wird ein Unterrichtsgegenstand mit entsprechenden Anforderungen für besonders begabte, interessierte bzw. vorgebildete Schülerinnen und Schüler geführt, kann dies in einem entsprechenden Zusatz zur Gegenstandsbezeichnung ausgewiesen werden.
 | Freigegenstände und unverbindliche Übungen | Klassen und Wochenstunden | Summe Wochenstunden | Lehrverpflich-tungsgruppe |
@@ -714,7 +714,7 @@ _________________________
 - 3) In der 3. und 4. Klasse je 32 Jahresstunden integriert in den Unterricht von Pflichtgegenständen.
 - 4) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
 - 5) Es ist sowohl die ganzjährige als auch eine kürzere, auf aktuelle Anlässe reagierende, kursmäßige, allenfalls geblockte Führung möglich.
-- 6) In der 2. und 3. Klasse integriert in den Unterricht von Pflichtgegenständen im Ausmaß von je 32 Jahresstunden. Der schulautonome Vertiefungslehrstoff findet keine Anwendung.
+(Anm.: Fußnote 6) aufgehoben durch Art. 2 Z 13, BGBl. II Nr. 267/2022)
 **Unterstufe des Wirtschaftskundlichen Realgymnasiums**
 **1. Ermächtigung für schulautonome Lehrplanbestimmungen:**
 **Pflichtgegenstände und verbindliche Übungen:**
@@ -726,6 +726,7 @@ _________________________
 | Geschichte und Sozialkunde/ Politische Bildung | 5-10 | (III) |
 | Geographie und Wirtschaftskunde | 7-12 | (III) |
 | Mathematik | 13-18 | (II) |
+| Digitale Grundbildung | mind. 1 | mind. 1 | mind. 1 | mind. 1 | 4-11 | III |
 | Biologie und Umweltkunde | 7-12 | III |
 | Chemie | 3-6 | (III) |
 | Physik | 5-9 | (III) |
@@ -735,9 +736,8 @@ _________________________
 | Bewegung und Sport | 13-19 | (IVa) |
 | Verbindliche Übungen |
 | Berufsorientierung | - | 0-1 | 0-1 | 1-2 | 1-4 5) | III 6) |
-| Digitale Grundbildung | 0-2 | 0-2 | 0-2 | 0-2 | 2-49) | III6) |
 | sonstige | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
-| Gesamtwochenstundenzahl | 26-30 | 29-32 | 29-33 | 29-33 | 120 |
+| Gesamtwochenstundenzahl | 26-31 | 29-33 | 29-34 | 29-34 | 124 |
 **Freigegenstände und unverbindliche Übungen:**
 Wie in Z 2, wobei in Übereinstimmung mit dem Allgemeinen Bildungsziel zusätzliche Freigegenstände und unverbindliche Übungen im Hinblick auf die Bedürfnisse, Interessen, Begabungen und Neigungen der Schülerinnen und Schüler vorgesehen werden können.
 **Förderunterricht:**
@@ -762,6 +762,7 @@ _____________________
 | Geschichte und Sozialkunde/ Politische Bildung | 2 | 2 | 2 | 6 | (III) |
 | Geographie und Wirtschaftskunde | 2 | 1 | 3 | 2 | 8 | (III) |
 | Mathematik | 4 | 4 | 3 | 3 | 14 | (II) |
+| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 | III |
 | Biologie und Umweltkunde | 2 | 2 | 1 | 2 | 7 | III |
 | Chemie | 2 | 2 | 4 | (III) |
 | Physik | 1 | 2 | 2 | 5 | (III) |
@@ -770,8 +771,7 @@ _____________________
 | Technisches und textiles Werken | 2 | 2 | 2 | 3 | 9 | IV |
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 | Verbindliche Übungen Berufsorientierung | x 3) | x 3) | x 3) | III 4) |
-| Digitale Grundbildung | - | x | x | - | x6) | III4) |
-| Gesamtwochenstundenzahl | 28 | 30 | 31 | 31 | 120 |
+| Gesamtwochenstundenzahl | 29 | 31 | 32 | 32 | 124 |
 **Freigegenstände und unverbindliche Übungen:**
 Das Angebot hat ausgewogen und so breit zu sein, dass die Schülerinnen und Schüler eine Auswahl insbesondere aus dem naturwissenschaftlich-technischen, musisch-kreativen, sprachlichen, sportlichen und spielerisch-forschenden Bereich vorfinden. Auf eine Schwerpunktsetzung ist jedenfalls Bedacht zu nehmen. Wird ein Unterrichtsgegenstand mit entsprechenden Anforderungen für besonders begabte, interessierte bzw. vorgebildete Schülerinnen und Schüler geführt, kann dies in einem entsprechenden Zusatz zur Gegenstandsbezeichnung ausgewiesen werden.
 | Freigegenstände und unverbindliche Übungen | Klassen und Wochenstunden | Summe Wochenstunden | Lehrverpflich-tungsgruppe |
@@ -815,7 +815,7 @@ __________________________
 - 3) In der 3. und 4. Klasse je 32 Jahresstunden integriert in den Unterricht von Pflichtgegenständen.
 - 4) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
 - 5) Es ist sowohl die ganzjährige als auch eine kürzere, auf aktuellen Anlässen reagierende, kursmäßige, allenfalls geblockte Führung möglich.
-- 6) In der 2. und 3. Klasse integriert in den Unterricht von Pflichtgegenständen im Ausmaß von je 32 Jahresstunden. Der schulautonome Vertiefungslehrstoff findet keine Anwendung.
+(Anm.: Fußnote 6) aufgehoben durch Art. 2 Z 19, BGBl. II Nr. 267/2022)
 **Deutschförderklassen (Unterstufe)**
 **1. Unterstufe des Gymnasiums**
 | Pflichtgegenstände und verbindliche Übungen | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
@@ -905,11 +905,11 @@ Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II);
 | Physik | - | 3 | 2 | 2 | 7 | (III) |
 | Psychologie und Philosophie | - | - | 2 | 2 | 4 | III |
 | Informatik | 2 | - | - | - | 2 | II |
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40234974/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40234974/image002.png +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40245350/hauptdokument.img1is.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40245350/hauptdokument.img2is.png +4 | (IVa) |
 | Bildnerische Erziehung | 2 | 1 | 3 | (IVa) |
 | Bewegung und Sport | 3 | 2 | 2 | 2 | 9 | (IVa) |
 | Summe der Pflichtgegenstände | 31 | 29 | 31 | 33 | 124 |
-| /Dokumente/Bundesnormen/NOR40234974/image003.png |
+| /Dokumente/Bundesnormen/NOR40245350/hauptdokument.img3is.png |
 | bb) Wahlpflichtgegenstände 2) | 6 | 6 |
 | Gesamtwochenstundenzahl aa) + bb) 130 |
 _______________
@@ -969,11 +969,11 @@ ___________________
 | Darstellende Geometrie *) | - | - | 2/- | 2/- | 4/- | II |
 | Psychologie und Philosophie | - | - | 2 | 2 | 4 | III |
 | Informatik | 2 | - | - | - | 2 | II |
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40234974/image004.png | 2 2) | 2 2) | 3 | /Dokumente/Bundesnormen/NOR40234974/image004.png +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40245350/hauptdokument.img4is.png | 2 2) | 2 2) | 3 | /Dokumente/Bundesnormen/NOR40245350/hauptdokument.img5is.png +4 | (IVa) |
 | Bildnerische Erziehung | 2 | 1 | 3 | (IVa) |
 | Bewegung und Sport | 3 | 2 | 2 | 2 | 9 | (IVa) |
 | Summe der Pflichtgegenstände | 31 | 28 | 31 | 32 | 122 | III 4) |
-| /Dokumente/Bundesnormen/NOR40234974/image005.png |
+| /Dokumente/Bundesnormen/NOR40245350/hauptdokument.img6is.png |
 | bb) Wahlpflichtgegenstände 2) | 8 | 8 |
 | Gesamtwochenstundenzahl aa) + bb) | 130 |
 _________________________
@@ -1032,11 +1032,11 @@ _________________________
 | Haushaltsökonomie und Ernährung (Theorie) *) | 2 | 2 | - | - | 4 | III |
 | Psychologie und Philosophie (einschließlich Praktikum) *) | - | 1 | 2 | 2 | 5 | III |
 | Informatik | 2 | - | - | - | 2 | II |
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40234974/image006.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40234974/image004.png +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40245350/hauptdokument.img7is.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40245350/hauptdokument.img8is.png +4 | (IVa) |
 | Bildnerische Erziehung | 2 | 1 | 3 | (IVa) |
 | Bewegung und Sport | 3 | 2 | 2 | 2 | 9 | (IVa) |
 | Summe der Pflichtgegenstände | 30 | 30 | 29 | 31 | 120 |
-| /Dokumente/Bundesnormen/NOR40234974/image005.png |
+| /Dokumente/Bundesnormen/NOR40245350/hauptdokument.img9is.png |
 | bb) Wahlpflichtgegenstände 2) | 10 | 10 |
 | Gesamtwochenstundenzahl aa) + bb) | 130 |
 _________________
@@ -2363,6 +2363,207 @@ Beispiele, Darstellungsskizzen; Betrachtung und Darstellung: Drehzylinder, Drehk
 Modellierungsvorgänge; Annäherung im Rahmen geeigneter 3D-Systeme.
 **Erweiterungsbereich:**
 Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt “Kern- und Erweiterungsbereich” im dritten Teil).
+**DIGITALE GRUNDBILDUNG**
+**Bildungs- und Lehraufgabe (1. bis 4. Klasse):**
+Die Folgen der Digitalisierung prägen wesentlich Selbstbilder, Lebenswelt, Kommunikation, Kultur, Weltverständnis und Gesellschaft, Arbeitswelt, Wirtschaft, Produktion und Technik. Ziele der Digitalen Grundbildung sind die Förderung von Medienkompetenz, Anwendungskompetenzen und informatischen Kompetenzen, um Orientierung und mündiges Handeln im 21. Jahrhundert zu ermöglichen.
+Unsere komplexe, von Medien, Algorithmen und digitalen Technologien durchdrungene Welt lässt sich an ausgewählten Beispielen (mit entsprechenden Phänomenen, Strukturen, Funktionen und Problemstellungen) konkretisieren und im Unterrichtsgegenstand Digitale Grundbildung mit Aspekten aus der informatischen Bildung und Medienbildung erarbeiten. Solche Beispiele aus der digitalen und technisierten Welt kann man in ihrer Beschaffenheit und Funktionalität als digitale Artefakte bezeichnen. Diese weisen technologisch-mediale, gesellschaftlich-kulturelle und interaktionsspezifische Bezüge auf. Durch die multiperspektivische Bearbeitung von Beispielen sollen Kompetenzen entwickelt werden, um digitale Artefakte zu erkunden, kritisch zu hinterfragen, verantwortungsvoll zu nutzen und zu gestalten. Dabei ist eines der Ziele ein sicherer Umgang mit Medien und digitalen Technologien im Sinne des Kinderschutzes.
+Die Digitale Grundbildung bietet vielfache Möglichkeiten zum fächerverbindenden Unterricht, unter der besonderen Berücksichtigung der Schnittstellen von der digitalen zur analogen Welt. Lehrende sind angehalten, unmittelbare Konsequenzen der Digitalisierung für Wissen und Bildung zu berücksichtigen sowie aktuelle Themen und Entwicklungen kritisch und reflektiert aufzugreifen.
+**Didaktische Grundsätze (1. bis 4. Klasse):**
+Zur Umsetzung der Digitalen Grundbildung bieten sich didaktische Konzepte und Prozesse an, die einen ganzheitlichen Zugang zu digitalen Artefakten gewährleisten. Dazu gehören ko-konstruktive, erfahrungs-, gestaltungs- sowie reflexions- und problemlösungsorientierte Methoden wie Critical Thinking (kritisches Denken: vernünftiges reflektierendes Denken), Design Thinking (iterative Methode für die Lösung von komplexen Problemen und die Entwicklung neuer Ideen), forschendes Lernen und Playful Learning (spielerisches Lernen angelehnt an die Art und Weise, wie Kleinkinder die Welt entdecken). Digitale Grundbildung erfordert fächerverbindende und fächerübergreifende Arbeitsformen. Die folgenden Bereiche sind dabei in ausgewogener, kreativer und integrativer Weise miteinander zu verknüpfen:
+  - – Medienbildung umfasst die Beschäftigung mit der Entstehung, Entwicklung und Zukunft digitaler Medienkonstellationen. Reflexion und Kritik betreffen beispielsweise medienbiografische Entwicklungen bzw. Bedingungen der Mediensozialisation sowie digitaler Inklusions- und Exklusionsdynamiken. Medienbildung geht vom Zusammenspiel von Nutzung und Teilnahme an aktueller Medienkultur aus.
+  - – Informatische Bildung umfasst das Analysieren, Interagieren, Modellieren, Codieren und Testen im Umgang mit Informatiksystemen, Software, Automatisierung, Daten und Vernetzung. Die Entwicklung informatischer und medientechnischer Kompetenzen orientiert sich besonders an didaktischen Prinzipien der sogenannten 21st Century Skills, der 4 Ks (kritisches Denken, Kreativität, Kommunikation und Kollaboration) und des Computational Thinking (problemorientiertes informatisches Denken).
+  - – Gestaltungskompetenz geht von einem Zusammenspiel von informatischer Bildung und Medienbildung aus und bietet vielfältige analytische, produktive und kreative Zugänge zu funktionalen Medieneinsätzen und ästhetischen Medienformaten in globalisierten digitalen Kulturen.
+Bei der Erarbeitung der unterschiedlichen Kompetenzen ist jeweils von der Lebenswirklichkeit und den Vorkenntnissen der Schülerinnen und Schüler unter Berücksichtigung der Heterogenität individueller Medienbiographien auszugehen. In koedukativen Gruppen ist darauf zu achten, dass Buben und Mädchen gleichberechtigte Zugänge und Möglichkeiten der Teilhabe erhalten. Die Dynamik der digitalen Welt erfordert es, Inhalte und Methoden kontinuierlich zu evaluieren und anzupassen. Die Förderung der Chancengleichheit und der Abbau von stereotypen Zuschreibungen sind stets im Blick zu behalten.
+**Zentrale fachliche Konzepte (1. bis 4. Klasse):**
+Durch die Digitalisierung, Datafizierung, Automatisierung und Medialisierung befinden wir uns in einem Veränderungsprozess mit all seinen Problemen und Chancen, welcher auch Grundlagen, Aufbau und Ordnung von Wissen betrifft. Die drei zentralen fachlichen Konzepte beruhen, basierend auf dem Frankfurt Dreieck, auf folgenden Perspektiven: der technisch-medialen (T), der gesellschaftlich-kulturellen (G) und der interaktionsbezogenen (I). Mit diesen können digitale Phänomene unserer Gesellschaft beispielhaft auf unterschiedlichen Ebenen und in verschiedenen Graden der Abstraktion didaktisch bearbeitet werden.
+Strukturen und Funktionen digitaler informatischer und medialer Systeme und Werkzeuge (T)
+Diese beinhalten informatische Funktions- und Wirkprinzipien sowie die Reflexion ihrer nicht unmittelbar sichtbaren Einflüsse auf Kultur, Politik, Gesellschaft und Lebenswelt, Technik und Produktion.
+Gesellschaftliche Wechselwirkungen durch den Einsatz digitaler Technologien (G)
+Diese betreffen etwa soziale Umgangsformen, die politische Organisation, Machtstrukturen, ökonomische Interessen oder die Kommunikation. Die historische Perspektive erlaubt es, Kontinuitäten und Entstehungsprozesse sowie damit verbundene Traditionen zu verstehen.
+Interaktion in Form von Nutzung, Handlung und Subjektivierung (I)
+Sie erlaubt die Analyse, Reflexion und kreative Gestaltung persönlicher und kollektiver Handlungsrepertoires. Dies beinhaltet auch die Frage, wie und mit welchen Zielen Menschen Medien erstellen, gestalten und Systeme nutzen.
+**Kompetenzmodell und Kompetenzbereiche (1. bis 4. Klasse):**
+  - – Orientierung: gesellschaftliche Aspekte von Medienwandel und Digitalisierung analysieren und reflektieren
+  - – Information: mit Daten, Informationen und Informationssystemen verantwortungsvoll umgehen
+  - – Kommunikation: Kommunizieren und Kooperieren unter Nutzung informatischer, medialer Systeme
+  - – Produktion: Inhalte digital erstellen und veröffentlichen, Algorithmen entwerfen und Programmieren: Zerlegen von Problemen, Muster erkennen, Verallgemeinern/Abstrahieren und Algorithmen entwerfen
+  - – Handeln: Angebote und Handlungsmöglichkeiten in einer von Digitalisierung geprägten Welt einschätzen und verantwortungsvoll nutzen
+**Kompetenzbeschreibungen und Anwendungsbereiche, Lehrstoff (1. bis 4. Klasse):**
+**1. Klasse:**
+**Kompetenzbereich Orientierung: gesellschaftliche Aspekte von Medienwandel und Digitalisierung analysieren und reflektieren**
+Die Schülerinnen und Schüler können
+  - – (T) das Prinzip der Eingabe, Verarbeitung und Ausgabe exemplarisch an den Bestandteilen und der Funktionsweise eines digitalen Endgeräts beschreiben.
+  - – (G) erkunden, was das Digitale im Unterschied zum Analogen ausmacht, und an interdisziplinären Beispielen aufzeigen, welche Elemente/Komponenten und Funktionen dazugehören.
+  - – (I) das persönliche Nutzungsverhalten vergleichend analysieren, hinterfragen und sinnvolle Möglichkeiten der Veränderung benennen sowie vergleichen, wie Menschen vor und nach der Einführung oder Übernahme der Digitalisierung leben und arbeiten.
+**Kompetenzbereich Information: mit Daten, Informationen und Informationssystemen verantwortungsvoll umgehen**
+Die Schülerinnen und Schüler können
+  - – (T) verschiedene Suchmaschinen nennen und erklären, wie eine Suchmaschine prinzipiell funktioniert.
+  - – (G) Bedingungen, Vor- und Nachteile von personalisierten Suchroutinen für sich selbst erklären.
+  - – (I) unter Nutzung der grundlegenden Funktionen einer Suchmaschine einfache Internetrecherchen durchführen sowie die Qualität der gefundenen Informationen anhand grundlegender Kriterien einschätzen.
+  - – (I) mit einem digitalen Gerät Informationen speichern, kopieren, suchen, abrufen, ändern und löschen und die gespeicherten Informationen als Daten definieren.
+**Kompetenzbereich Kommunikation: Kommunizieren und Kooperieren unter Nutzung informatischer, medialer Systeme**
+Die Schülerinnen und Schüler können
+  - – (T) erklären, wie personenbezogene Informationen verwendet und geteilt werden können, und Vorkehrungen treffen, um ihre personenbezogenen Daten zu schützen.
+  - – (G) an Beispielen der Nutzung von Software aufzeigen, wie digitale Technologien neue Formen der Zusammenarbeit ermöglichen, sowie respektvoll und verantwortungsbewusst mit anderen online zusammenarbeiten.
+  - – (I) verschiedene digitale Kommunikationswerkzeuge, Kollaborationswerkzeuge und Kollaborationsdienste benennen, beschreiben und sinnvolle Nutzungsszenarien aufzeigen.
+Anwendungsbereiche
+  - – Kommunikationsbedürfnisse aus dem Alltag
+  - – Anforderungen an digitale Kommunikationswerkzeuge
+  - – Erhebung und Speicherung der Daten von Nutzerinnen und Nutzern sowie deren Verwendung
+**Kompetenzbereich Produktion: Inhalte digital erstellen und veröffentlichen, Algorithmen entwerfen und Programmieren**
+Die Schülerinnen und Schüler können
+  - – (T) eindeutige Handlungsanleitungen (Algorithmen) nachvollziehen, ausführen sowie selbstständig formulieren.
+  - – (G) verschiedene Darstellungsformen von Inhalten und die Wirkung auf sich und andere beschreiben.
+  - – (I) mit Daten einfache Berechnungen durchführen sowie in verschiedenen (visuellen) Formaten sammeln und präsentieren.
+  - – (I) einzeln und gemeinsam Texte und Präsentationen (unter Einbeziehung von Bildern, Grafiken und anderen Objekten) strukturieren und formatieren.
+Anwendungsbereiche
+  - – Sequenzen und einfache Schleifen
+  - – Planung, Gestaltung und Auswertung von Umfragen
+**Kompetenzbereich Handeln: Angebote und Handlungsmöglichkeiten in einer von Digitalisierung geprägten Welt einschätzen und verantwortungsvoll nutzen**
+Die Schülerinnen und Schüler können
+  - – (T) unter Nutzung einer angemessenen Terminologie gängige physische Komponenten von Computersystemen (Hardware) identifizieren sowie beschreiben, wie interne und externe Teile von digitalen Geräten funktionieren und ein System bilden.
+  - – (G) Mediennutzungsformen sowie deren historische Entwicklung und gesellschaftliche Etablierung im Zuge des Medienwandels beschreiben.
+  - – (I) Hilfesysteme bei der Problemlösung nutzen.
+Anwendungsbereiche
+  - – Wichtigste Komponenten eines Computers
+  - – Notwendige Funktionen eines Betriebssystems im Normalbetrieb
+**2. Klasse:**
+**Kompetenzbereich Orientierung: gesellschaftliche Aspekte von Medienwandel und Digitalisierung analysieren und reflektieren**
+Die Schülerinnen und Schüler können
+  - – (T) Möglichkeiten bewerten, wie die Zugänglichkeit und Nutzbarkeit von Technologieprodukten für unterschiedliche Bedürfnisse von Nutzerinnen und Nutzer verbessert werden kann.
+  - – (G) Interessen und Bedingungen der Medienproduktion und der Veröffentlichung sowie des Medienkonsums analysieren.
+  - – (G) geeignete Software (auch freie Software) auswählen und bedienen, um unterschiedliche Aufgaben auszuführen.
+  - – (I) an interdisziplinären Beispielen aufzeigen, inwieweit das Digitale im Vergleich zum Analogen das eigene Leben, die Gesellschaft oder Umwelt verändert. Sie können erkennen, dass Medien und Technologien nie „neutral“ sind.
+Anwendungsbereiche
+  - – Veränderung des Einkaufsverhaltens
+  - – Onlinespiele (pay-to-win)
+  - – Sensibilisierung für sprachliche, sensorische und motorische Einschränkungen bei der Nutzung digitaler Medien
+**Kompetenzbereich Information: mit Daten, Informationen und Informationssystemen verantwortungsvoll umgehen**
+Die Schülerinnen und Schüler können
+  - – (T) Daten erfassen, filtern, sortieren, interpretieren und darstellen.
+  - – (T) beschreiben, wie über das Internet Informationen bereitgestellt und abgerufen sowie Daten übertragen werden.
+  - – (I) Lizenzmodelle, insb. offene (Creative Commons, Open Educational Resources, Open Source), benennen, erklären und anwenden.
+Anwendungsbereiche
+  - – Organisation von Daten
+  - – (Visuelle) Darstellung von Daten
+  - – Beschreibung von Daten hinsichtlich ihrer Formate, Größe und binären Struktur
+**Kompetenzbereich Kommunikation: Kommunizieren und Kooperieren unter Nutzung informatischer, medialer Systeme**
+Die Schülerinnen und Schüler können
+  - – (T) darstellen, wie Informationen in kleinere Teile zerlegt, als Pakete durch mehrere Geräte über Netzwerke und das Internet übertragen und am Zielort wieder zusammengesetzt werden.
+  - – (G) Kommunikationsmedien nach ihrer Verwendung unterscheiden und Einflüsse auf das eigene Lebensumfeld und die Gesellschaft aufzeigen. Sie können Möglichkeiten der Meinungsbildung und Manipulation beschreiben.
+  - – (I) den Begriff „Social Media“ erklären und verstehen, welche Interessen das anbietende Unternehmen hat.
+Anwendungsbereiche
+  - – Geschäftsmodelle von Social Media-Diensten, Nutzung von persönlichen und personenbezogenen Informationen
+  - – Fake News, Darstellung und Realität (Manipulation) und dahinterliegende Interessen
+  - – Schutz von personenbezogenen Daten
+  - – Betrug im Internet, Phishing
+**Kompetenzbereich Produktion: Inhalte digital erstellen und veröffentlichen, Algorithmen entwerfen und Programmieren**
+Die Schülerinnen und Schüler können
+  - – (T) darstellen, wie Programme Daten speichern und verarbeiten, indem sie Zahlen oder andere Symbole zur Darstellung von Informationen verwenden.
+  - – (T) unter Nutzung einer geeigneten Entwicklungsumgebung einfache Programme erstellen, diese testen und debuggen (Fehler erkennen und beheben).
+  - – (G) die Rechte am geistigen Eigentum beachten und bei der Erstellung oder beim Remixen von Programmen die entsprechenden Urheberrechte angeben.
+  - – (I) visuelle/audiovisuelle/auditive Inhalte erzeugen, adaptieren und analysieren. Sie können Möglichkeiten der Veröffentlichung benennen.
+**Kompetenzbereich Handeln: Angebote und Handlungsmöglichkeiten in einer von Digitalisierung geprägten Welt einschätzen und verantwortungsvoll nutzen**
+Die Schülerinnen und Schüler können
+  - – (T) darstellen, wie Hardware und Software als System zusammenarbeiten, um Aufgaben zu bewältigen.
+  - – (T) digitale Geräte mit einem Netzwerk verbinden und Daten zwischen verschiedenen digitalen Medien austauschen.
+  - – (G) aufzeigen, wie digitale Kommunikation zur Beteiligung an gesellschaftlichen Diskurs- und Entscheidungsprozessen genutzt werden kann.
+  - – (I) zwischen digitalen Angeboten und eigenen Bedürfnissen abwägen und persönliche Handlungsmöglichkeiten unter Berücksichtigung gesundheitlicher und ökologischer Aspekte gestalten.
+Anwendungsbereiche
+  - – Digitaler Arbeitsplatz
+  - – Nachhaltiger Umgang mit digitalen Technologien
+  - – Erkennen von technischen Problemen in der Nutzung von digitalen Geräten
+  - – Konkretisierung von Fehlern im Hinblick auf Meldung an Supportstrukturen
+**3. Klasse:**
+**Kompetenzbereich Orientierung: gesellschaftliche Aspekte von Medienwandel und Digitalisierung analysieren und reflektieren**
+Die Schülerinnen und Schüler können
+  - – (T) an interdisziplinären Beispielen Anwendungen von Technik in Umwelt und Gesellschaft beschreiben und deren Relevanz für gesellschaftliche Gruppen und kulturelle Kontexte berücksichtigen. Sie können Wechselwirkungen benennen.
+  - – (T) beschreiben, wie künstliche Intelligenz viele Software- und physische Systeme steuert.
+  - – (G) Veränderungen des Mediennutzungsverhaltens beschreiben sowie Chancen und Gefahren der personalisierten Mediennutzung analysieren.
+  - – (I) Kompromisse im Zusammenhang mit digitalen Technologien reflektieren, die sich auf die alltäglichen Aktivitäten und beruflichen Möglichkeiten der Menschen auswirken.
+Anwendungsbereiche
+  - – Verbesserungen für das Design von digitalen Geräten auf Basis von Nutzungsanalysen
+  - – Risiken und Vorteile für die Chancengleichheit bei der Nutzung von Informationstechnologien sowie geeignete Handlungsoptionen
+  - – digitale Barrierefreiheit
+  - – Internet-of-Things
+**Kompetenzbereich Information: mit Daten, Informationen und Informationssystemen verantwortungsvoll umgehen**
+Die Schülerinnen und Schüler können
+  - – (G) Bedingungen sowie Vor- und Nachteile von personalisierten Suchroutinen für das eigene Leben bzw. die Gesellschaft erklären.
+  - – (I) zielgerichtet und selbstständig die Suche nach Informationen und Daten mit Hilfe geeigneter Strategien und Methoden planen und durchführen, geeignete Quellen nutzen und gefundene Informationen vergleichend hinterfragen.
+  - – (I) Muster in Datendarstellungen wie Diagrammen oder Grafiken erkennen und beschreiben, um Vorhersagen zu treffen.
+  - – (I) Datenmaterial nutzen, um Ursache-Wirkung-Beziehungen aufzuzeigen oder vorzuschlagen, Ergebnisse vorherzusagen oder eine Idee zu vermitteln.
+Anwendungsbereiche
+  - – Manipulative und monoperspektivische Darstellungen von Informationen in populären Medienkulturen
+**Kompetenzbereich Kommunikation: Kommunizieren und Kooperieren unter Nutzung informatischer, medialer Systeme**
+Die Schülerinnen und Schüler können
+  - – (T) erklären, wie cloudbasierte Systeme grundsätzlich funktionieren, und auf kritische Faktoren achten (zB Standort des Servers, Datenschutz und Datensicherheit).
+  - – (G) einen Kompromiss zwischen der Veröffentlichung von Informationen und der Geheimhaltung und Sicherheit von Informationen beschreiben.
+  - – (I) bei der Erstellung digitaler Projekte (digitaler Artefakte) mittels Strategien wie Crowdsourcing oder Umfragen mit mehreren Mitwirkenden zusammenarbeiten.
+  - – (I) eigene digitale Identitäten reflektiert gestalten sowie die eigene digitale Reputation verfolgen und schützen.
+Anwendungsbereiche
+  - – Verschlüsselungsmethoden für die sichere Übertragung von Informationen
+  - – (sicheres) Passwort, Zweifaktorauthentifizierung
+  - – Physischer und digitaler Schutz von elektronischen Informationen
+  - – Grundlagen der Betroffenenrechte im Datenschutz
+  - – Reale Probleme der Cybersicherheit: Cybermobbing, Cybergrooming, Identitätsdiebstahl
+**Kompetenzbereich Produktion: Inhalte digital erstellen und veröffentlichen, Algorithmen entwerfen und Programmieren**
+Die Schülerinnen und Schüler können
+  - – (T) an Beispielen Elemente des Computational Thinkings nachvollziehen und diese zur Lösung von Problemen einsetzen. Sie wissen, wie sie Lösungswege in Programmiersprache umsetzen können.
+  - – (G) verschiedene populäre Medienkulturen benennen sowie Möglichkeiten verschiedener Darstellungsformen von Inhalten erproben.
+  - – (I) ihre eigenen medialen Produktionen auf Barrierefreiheit überprüfen und ggf. Barrieren beseitigen.
+  - – (I) Einstellungen in Softwareapplikationen den persönlichen Bedürfnissen entsprechend anpassen.
+Anwendungsbereiche
+  - – Gezielte bzw. manipulative Darstellungen, zB in Diagrammen, durch Bildausschnitte oder Vertonung
+  - – Konfigurationsmöglichkeiten von Betriebssystemen und Kommunikationssystemen, um sie barrierefrei zugänglich machen
+**Kompetenzbereich Handeln: Angebote und Handlungsmöglichkeiten in einer von Digitalisierung geprägten Welt einschätzen und verantwortungsvoll nutzen**
+Die Schülerinnen und Schüler können
+  - – (T) am Beispiel erklären, wie Computersysteme in Alltagsgegenständen bestimmte Funktionen erfüllen und welche Chancen und Risiken damit verbunden sind.
+  - – (G) ökologische Problemkonstellation wie Energie und Rohstoffe im Zusammenhang mit Digitalisierung benennen und eigenes Handeln daraus ableiten.
+  - – (I) entsprechende Vorkehrungen treffen, um ihre Geräte und Inhalte vor Viren bzw. Schadsoftware/Malware zu schützen.
+**4. Klasse:**
+**Kompetenzbereich Orientierung: gesellschaftliche Aspekte von Medienwandel und Digitalisierung analysieren und reflektieren**
+Die Schülerinnen und Schüler können
+  - – (T) die Grenzen und Möglichkeiten von Künstlicher Intelligenz reflektieren.
+  - – (G) euphorische und kulturpessimistische Haltungen gegenüber Technologie- und Medienwandel wahrnehmen und ihnen argumentativ begegnen.
+  - – (I) die Normativität von digitalen Technologien (zB Filterblase) und Medieninhalten (zB Stereotype, Klischees) erkennen und diese kreativ durchbrechen.
+Anwendungsbereiche
+  - – Mobilität (zB selbstfahrende Fahrzeuge)
+  - – Gesundheit (zB vernetzte Daten, automatische Assistenzsysteme)
+**Kompetenzbereich Information: mit Daten, Informationen und Informationssystemen verantwortungsvoll umgehen**
+Die Schülerinnen und Schüler können
+  - – (T) Datensicherungen und -wiederherstellungen ausführen.
+  - – (G) Gefahren der Erhebung, Auswertung und Verknüpfung von Nutzerdaten im Sinne von Fahrlässigkeit, Missbrauch und Überwachung erklären und sich dazu verantwortungsvoll verhalten.
+  - – (I) Informationen und Inhalte aktualisieren, verbessern sowie zielgruppen-, medienformat- und anwendungsgerecht aufbereiten und inhaltlich, organisatorisch und sprachlich in bestehende Wissensorganisationsformate einbinden.
+**Kompetenzbereich Kommunikation: Kommunizieren und Kooperieren unter Nutzung informatischer, medialer Systeme**
+Die Schülerinnen und Schüler können
+  - – (T) die Funktion von Protokollen bei der Übertragung von Daten über Netzwerke und das Internet darstellen.
+  - – (G) ein Verständnis für die Konstruktion von Medienwirklichkeit durch die Erhebung und Analyse von Informationen und Daten bzw. die Mechanismen der Bild-, Ton- oder Datenmanipulation entwickeln.
+  - – (G) bei der Auswahl von Social Media bedenken, welchen Einfluss die Interessen von Unternehmen auf das eigene Welt- und Selbstbild haben.
+  - – (I) verantwortungsvoll in digitalen Medien kommunizieren und unter Berücksichtigung des Urheberrechts und des Rechts am eigenen Bild Daten austauschen.
+Anwendungsbereiche
+  - – Phänomen der viralen Verbreitung von Inhalten und entsprechende Handlungsmöglichkeiten
+  - – Datenschutzrechtliche Rechtsgrundlagen (DSGVO und DSG)
+**Kompetenzbereich Produktion: Inhalte digital erstellen und veröffentlichen, Algorithmen entwerfen und Programmieren**
+Die Schülerinnen und Schüler können
+  - – (T) Programme entwerfen und iterativ entwickeln, die Kontrollstrukturen kombinieren, einschließlich verschachtelter Schleifen und zusammengesetzter Konditionale.
+  - – (G) Möglichkeiten verschiedener Darstellungsformen von Inhalten erproben und deren Einfluss auf die Wahrnehmung des Inhalts hinterfragen.
+  - – (I) mit bereitgestellten Medien und Software-Applikationen zielgerichtet und kreativ gestaltend kooperieren.
+  - – (I) einfache Programme oder Webanwendungen mit geeigneten Werkzeugen erstellen, um ein bestimmtes Problem zu lösen oder eine bestimmte Aufgabe zu erfüllen.
+Anwendungsbereiche
+  - – Dokumentation von Programmen
+  - – Projektplanung inklusive Aufgabenverteilung und Zeitplan
+  - – (Graphische) Notationen, Pseudocode
+  - – Ästhetische und technische Kompetenzen von Medienkulturen in Projekten
+**Kompetenzbereich Handeln: Angebote und Handlungsmöglichkeiten in einer von Digitalisierung geprägten Welt einschätzen und verantwortungsvoll nutzen**
+Die Schülerinnen und Schüler können
+  - – (T) Abstraktionsebenen und Interaktionen zwischen Anwendungssoftware, Systemsoftware und Hardwareschichten vergleichen.
+  - – (T) Software zur Verschlüsselung von Daten einsetzen.
+  - – (G) aufzeigen, wie digitale Kommunikation zu zivilgesellschaftlicher Partizipation und Engagement genutzt wird.
+  - – (I) reflektieren, inwieweit technische Konfigurationen Optionen einschränken und lenken. Sie können Vorkehrungen für ihre Eigenständigkeit und informationelle Selbstbestimmung im Kontext von digitaler Vernetzung treffen.
+Anwendungsbereiche
+  - – Wichtigste technische Mittel zum Schutz vor Betrug und Missbrauch
+  - – Wichtigste rechtliche und politische Aspekte von Konsumentenrecht
+Erweiterungsbereich: Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze schulautonom festgelegt.
 **BIOLOGIE UND UMWELTKUNDE**
 **Bildungs- und Lehraufgabe:**
 Der Unterrichtsgegenstand Biologie und Umweltkunde hat von der 1. bis zur 4. Klasse die Beschäftigung mit den Themenbereichen Mensch und Gesundheit, Tiere und Pflanzen sowie Ökologie und Umwelt zum Schwerpunkt. In allen vier Klassen dienen diese drei Bereiche zur Strukturierung der Unterrichtsinhalte.
@@ -4617,42 +4818,42 @@ Funktionen
 - – Abhängigkeiten, die durch reelle Funktionen in einer Variablen erfassbar sind, mittels Termen, Tabellen und Graphen beschreiben und über den Modellcharakter von Funktionen reflektieren können
 - – Lineare Funktionen beschreiben und untersuchen können
 - – Quadratische Funktionen der Form
-/Dokumente/Bundesnormen/NOR40234974/image007.png
+/Dokumente/Bundesnormen/NOR40245350/hauptdokument.img10is.png
   beschreiben und untersuchen können
 - – Einige weitere nichtlineare Funktionen beschreiben und untersuchen können, zB f(x) =
-/Dokumente/Bundesnormen/NOR40234974/image008.png
+/Dokumente/Bundesnormen/NOR40245350/hauptdokument.img11is.png
   , f(x) =
-/Dokumente/Bundesnormen/NOR40234974/image009.png
+/Dokumente/Bundesnormen/NOR40245350/hauptdokument.img12is.png
   , abschnittweise definierte Funktionen
 - – Formeln in Hinblick auf funktionale Aspekte untersuchen können; direkte und indirekte Proportionalitäten mit Hilfe von Funktionen beschreiben können
 - – Mit Funktionen in anwendungsorientierten Bereichen arbeiten können; Funktionen als mathematische Modelle auffassen können
 Trigonometrie
 - – sin(
-/Dokumente/Bundesnormen/NOR40234974/image010.png
+/Dokumente/Bundesnormen/NOR40245350/hauptdokument.img13is.png
   ), cos(
-/Dokumente/Bundesnormen/NOR40234974/image010.png
+/Dokumente/Bundesnormen/NOR40245350/hauptdokument.img14is.png
   ) und tan(
-/Dokumente/Bundesnormen/NOR40234974/image010.png
+/Dokumente/Bundesnormen/NOR40245350/hauptdokument.img15is.png
   ) definieren und am Einheitskreis darstellen können
 - – Gleichungen der Form sin(
-/Dokumente/Bundesnormen/NOR40234974/image010.png
+/Dokumente/Bundesnormen/NOR40245350/hauptdokument.img16is.png
   ) = c und cos(
-/Dokumente/Bundesnormen/NOR40234974/image010.png
+/Dokumente/Bundesnormen/NOR40245350/hauptdokument.img17is.png
   ) = c nach
-/Dokumente/Bundesnormen/NOR40234974/image010.png
+/Dokumente/Bundesnormen/NOR40245350/hauptdokument.img18is.png
   lösen können
 - – Berechnungen an rechtwinkeligen und allgemeinen Dreiecken, an Figuren und Körpern (auch mittels Sinus- und Cosinussatz) durchführen können
 - – Polarkoordinaten verwenden können
 Vektoren und analytische Geometrie in
-/Dokumente/Bundesnormen/NOR40234974/image011.png
+/Dokumente/Bundesnormen/NOR40245350/hauptdokument.img19is.png
 ²
 - – Vektoren addieren, subtrahieren, mit reellen Zahlen multiplizieren und diese Rechenoperationen geometrisch veranschaulichen können
 - – Einheitsvektoren und Normalvektoren ermitteln können
 - – Mit dem Skalarprodukt arbeiten können; den Winkel zwischen zwei Vektoren ermitteln können
 - – Geraden durch Parameterdarstellungen in
-/Dokumente/Bundesnormen/NOR40234974/image012.png
+/Dokumente/Bundesnormen/NOR40245350/hauptdokument.img20is.png
   ² und durch Gleichungen (Normalvektordarstellungen) in
-/Dokumente/Bundesnormen/NOR40234974/image012.png
+/Dokumente/Bundesnormen/NOR40245350/hauptdokument.img21is.png
   beschreiben, Geraden schneiden und die gegenseitige Lage von Geraden ermitteln können
 - – Abstände ermitteln können (Punkt-Punkt, Punkt-Gerade)
 **6. Klasse**
@@ -4667,39 +4868,39 @@ Potenzen, Wurzeln und Logarithmen; Ungleichungen
 Reelle Funktionen
 - – Funktionen folgender Arten definieren und darstellen können; typische Formen ihrer Graphen skizzieren können; charakteristische Eigenschaften angeben und im Kontext deuten können
     - – Potenzfunktionen:
-/Dokumente/Bundesnormen/NOR40234974/image013.png
+/Dokumente/Bundesnormen/NOR40245350/hauptdokument.img22is.png
     - – Polynomfunktionen:
-/Dokumente/Bundesnormen/NOR40234974/image014.png
-/Dokumente/Bundesnormen/NOR40234974/image015.png
+/Dokumente/Bundesnormen/NOR40245350/hauptdokument.img23is.png
+/Dokumente/Bundesnormen/NOR40245350/hauptdokument.img24is.png
     - – Exponentialfunktionen:
-/Dokumente/Bundesnormen/NOR40234974/image016.png
+/Dokumente/Bundesnormen/NOR40245350/hauptdokument.img25is.png
 ;
-/Dokumente/Bundesnormen/NOR40234974/image017.png
+/Dokumente/Bundesnormen/NOR40245350/hauptdokument.img26is.png
     - – Logarithmusfunktionen:
-/Dokumente/Bundesnormen/NOR40234974/image018.png
+/Dokumente/Bundesnormen/NOR40245350/hauptdokument.img27is.png
 ;
-/Dokumente/Bundesnormen/NOR40234974/image019.png
+/Dokumente/Bundesnormen/NOR40245350/hauptdokument.img28is.png
     - – Winkelfunktionen:
-/Dokumente/Bundesnormen/NOR40234974/image020.png
+/Dokumente/Bundesnormen/NOR40245350/hauptdokument.img29is.png
 ;
-/Dokumente/Bundesnormen/NOR40234974/image021.png
+/Dokumente/Bundesnormen/NOR40245350/hauptdokument.img30is.png
 ;
-/Dokumente/Bundesnormen/NOR40234974/image022.png
+/Dokumente/Bundesnormen/NOR40245350/hauptdokument.img31is.png
 ;
-/Dokumente/Bundesnormen/NOR40234974/image023.png
+/Dokumente/Bundesnormen/NOR40245350/hauptdokument.img32is.png
 - – Reelle Funktionen untersuchen können (Monotonie, lokale und globale Extremstellen, Symmetrie, Periodizität)
 - – Verkettungen von Funktionen kennen; Umkehrfunktionen kennen
 - – Die Veränderung des Graphen einer Funktion f beschreiben können, wenn man von f(x) zu c ∙ f(x), f(x) + c, f(x + c), bzw. f(c ∙ x) übergeht
 - – Änderungen von Größen durch Änderungsmaße beschreiben können (absolute und relative Änderung, mittlere Änderungsrate, Änderungsfaktor)
 - – Die oben genannten Typen reeller Funktionen, insbesondere Exponentialfunktionen, in außermathematischen Situationen anwenden können; Funktionen als Modelle auffassen, Modelle vergleichen und Grenzen von Modellbildungen reflektieren können
 - – Reelle Funktionen in mehreren Variablen kennen; Funktionen in Formeln erkennen können; den allgemeinen Funktionsbegriff kennen (
-/Dokumente/Bundesnormen/NOR40234974/image024.png
+/Dokumente/Bundesnormen/NOR40245350/hauptdokument.img33is.png
   , wobei A und B beliebige Mengen sind)
 Folgen
 - – Zahlenfolgen als auf
-/Dokumente/Bundesnormen/NOR40234974/image025.png
+/Dokumente/Bundesnormen/NOR40245350/hauptdokument.img34is.png
   bzw.
-/Dokumente/Bundesnormen/NOR40234974/image025.png
+/Dokumente/Bundesnormen/NOR40245350/hauptdokument.img35is.png
   * definierte reelle Funktionen kennen (insbesondere arithmetische Folgen als lineare Funktionen und geometrische Folgen als Exponentialfunktionen); sie durch explizite und rekursive Bildungsgesetze darstellen und in außermathematischen Bereichen anwenden können
 - – Eigenschaften von Folgen kennen und untersuchen können (Monotonie, Beschränktheit, Grenzwert)
 **4. Semester – Kompetenzmodul 4**
@@ -4711,15 +4912,15 @@ Reihen
 - – Summen endlicher arithmetischer und geometrischer Reihen berechnen können
 - – Summen unendlicher Reihen definieren und für konvergente geometrische Reihen berechnen können
 Vektoren und analytische Geometrie in
-/Dokumente/Bundesnormen/NOR40234974/image011.png
+/Dokumente/Bundesnormen/NOR40245350/hauptdokument.img36is.png
 ³; Vektoren in
-/Dokumente/Bundesnormen/NOR40234974/image011.png
+/Dokumente/Bundesnormen/NOR40245350/hauptdokument.img37is.png
 n
 - – Die aus der zweidimensionalen analytischen Geometrie bekannten Begriffe und Methoden auf den dreidimensionalen Fall übertragen können (insbesondere Geraden durch Parameterdarstellungen beschreiben können)
 - – Normalvektoren ermitteln können; Ebenen durch Parameterdarstellungen bzw. Gleichungen (Normalvektordarstellungen) beschreiben können
 - – Lineare Gleichungssysteme in drei Variablen lösen können
 - – Vektoren in
-/Dokumente/Bundesnormen/NOR40234974/image012.png
+/Dokumente/Bundesnormen/NOR40245350/hauptdokument.img38is.png
   n und deren Rechenoperationen kennen, in Anwendungskontexten interpretieren und verständig einsetzen können
 Beschreibende Statistik; Wahrscheinlichkeit
 - – Darstellungen und Kennzahlen der beschreibenden Statistik kennen und damit arbeiten können
@@ -4777,7 +4978,7 @@ Sicherung der Nachhaltigkeit
 - – Grundkompetenzen nachhaltig sichern
 Grundlagen der Integralrechnung
 - – Das bestimmte Integral kennen und als Zahl „zwischen“ allen Ober- und Untersummen auffassen können sowie näherungsweise als Summe von Produkten auffassen und berechnen können:
-/Dokumente/Bundesnormen/NOR40234974/image026.png
+/Dokumente/Bundesnormen/NOR40245350/hauptdokument.img39is.png
 - – Größen durch Integrale ausdrücken können, insbesondere als Verallgemeinerungen von Formeln mit Produkten (zB für Flächeninhalte oder zurückgelegte Wege)
 - – Den Begriff Stammfunktion kennen und anwenden können
 - – Bestimmte Integrale mit Hilfe von Stammfunktionen unter Verwendung elementarer Integrationsregeln berechnen können
@@ -6910,274 +7111,6 @@ gesetzliche Bestimmungen, zB Ausländerbeschäftigungsgesetz, Behinderteneinstel
 Förderung des Integrationsgedankens.
 **Erweiterungsbereich:**
 Die Inhalte des Erweiterungsbereichs werden unter Berücksichtigung der Bildungs- und Lehraufgabe sowie der Didaktischen Grundsätze festgelegt (siehe den Abschnitt “Kern- und Erweiterungsbereich” im dritten Teil).
-**DIGITALE GRUNDBILDUNG**
-**Bildungs- und Lehraufgabe:**
-Digitale Grundbildung umfasst digitale Kompetenz, Medienkompetenz sowie politische Kompetenzen. Diese sind – vor dem Hintergrund der zunehmenden Bedeutung von Medien und der über Medien vermittelten Wirklichkeit für die Gesellschaft – grundlegend für die Bildung junger Menschen.
-Digitale Kompetenz, Medienkompetenz sowie politische Kompetenzen bedingen bzw. ergänzen einander. Sie haben das Ziel eines informierten, souveränen und verantwortlichen Umgangs mit Medien und Technik durch mündige Bürgerinnen und Bürger in der Demokratie und einer zunehmend von Digitalisierung beeinflussten Gesellschaft. Im Mittelpunkt steht dabei die reflektierte Verwendung von Medien und Technik.
-Digitale Kompetenz: Die Vermittlung digitaler Kompetenzen befähigt Schülerinnen und Schüler, auf Basis eines breiten Überblicks über aktuelle digitale Werkzeuge (Hard- und Software) für bestimmte Einsatzszenarien im schulischen, beruflichen sowie privaten Kontext jeweils passende Werkzeuge und Methoden auszuwählen, diese zu reflektieren und anzuwenden.
-Der Erwerb von Handlungskompetenzen im Bereich digitaler Technologien erfolgt stets reflektiert und hat dabei auch Voraussetzungen und Folgen, Vor- und Nachteile bzw. gesellschaftliche Auswirkungen des Technikeinsatzes im Blickfeld.
-Medienkompetenz ist eine Schlüsselkompetenz. Sie umfasst die Aspekte der Produktion, der Repräsentation, der Mediensprache und der Mediennutzung. Die Vermittlung von Medienkompetenz umfasst die Fähigkeit, Medien zu nutzen, die verschiedenen Aspekte der Medien und Medieninhalte zu verstehen und kritisch zu bewerten sowie selbst in vielfältigen Kontexten zu kommunizieren. Kritisches und kreatives Denken sind zentrale Aspekte der Medienbildung.
-Politische Kompetenzen fördern die Demokratie und die aktive Teilhabe der Bürgerinnen und Bürger. Freie digitale Informations- und Kommunikationsnetze bieten dazu weitreichende kommunikative, soziale und kreative Möglichkeiten, bergen aber auch Risiken und Gefahren für den Einzelnen. Analytische Fähigkeiten ermöglichen ein besseres Verständnis von Demokratie und Meinungsfreiheit sowie die aktive Teilhabe an netzwerkbasierter, medial vermittelter Kommunikation.
-**Beitrag zu den Aufgabenbereichen der Schule:**
-Schülerinnen und Schüler wachsen mit digitalen Medien auf und nutzen diese meist unbefangen und vielseitig. Zudem sind zeitgemäße Bildungs- und Arbeitsprozesse ohne die Nutzung digitaler Technologien kaum denkbar, ebenso wenig wie die Teilhabe an unserer Gesellschaft.
-Wissen über gesellschaftliche Zusammenhänge strukturiert sich aus der Einsicht, dass gesellschaftliche Entwicklungen unter anderem von der Kommunikation der Menschen untereinander abhängig sind. Dazu bedienen sich diese bestimmter Zeichensysteme und Medien. Zudem ist unser Wissen über die politische Gegenwart auch von den Interpretationen von Menschen (Politiker/innen, Medienmacher/innen etc.) abhängig.
-Im Rahmen der Digitalen Grundbildung werden Schülerinnen und Schülern alle notwendigen Kompetenzen vermittelt, um Technologien bewusst, produktiv und reflektiert für die eigene Weiterentwicklung einzusetzen oder in entsprechenden zukunftsträchtigen Berufsfeldern Fuß zu fassen. Dabei ist ethisches Denken und Handeln im politischen, sozialen, wirtschaftlichen, kulturellen und weltanschaulichen Umfeld im Dienste der Förderung von Chancen- und Geschlechtergerechtigkeit anzustreben.
-**Beiträge zu den Bildungsbereichen:**
-Sprache und Kommunikation: Digitale Grundbildung ermöglicht Schülerinnen und Schülern, sich selbstwirksam zu erleben, indem sie digitale Technologien kreativ und vielfältig nutzen, um sich auszudrücken. Darüber hinaus werden Schülerinnen und Schüler befähigt, zielgerichtet und selbstständig Informationen zu suchen, zu finden und diese zu vergleichen und zu bewerten. Sie erlernen den Umgang mit widersprüchlichen Wahrheitsansprüchen in digitalen Medien und beteiligen sich an der demokratischen Kommunikationskultur durch öffentliche Äußerungen unter Verwendung digitaler Technologien.
-Mensch und Gesellschaft: Digitale Grundbildung regt Schülerinnen und Schüler dazu an, gesellschaftliche Folgen und ethische Fragen in Bezug auf technische Innovationen zu reflektieren und zu beurteilen. Sie erkennen die Dynamik und Bedeutung von Werten, Normen und unterschiedlichen Interessen für die Nutzung von digitalen Medien und lernen, problematische Inhalte kritisch zu reflektieren. Schülerinnen und Schüler entwickeln ein verantwortungsvolles Verbraucher/innenverhalten durch bewusste Nutzung von Technologien und Medien.
-Natur und Technik: Schülerinnen und Schüler erkennen die Wechselwirkung zwischen Natur, Technik und Gesellschaft und erwerben moralische und ethische Kompetenz zur Abschätzung von Technikfolgen und für die Auswirkungen menschlichen Tuns. Weiters erlangen sie Grundkenntnisse zu Bestandteilen und Funktionsweise unterschiedlicher digitaler Geräte und deren Einsatzmöglichkeiten. Digitale Grundbildung steigert die Problemlösekompetenz bei Schülerinnen und Schülern.
-Kreativität und Gestaltung: Digitale Grundbildung eröffnet Schülerinnen und Schülern die Möglichkeit, sich über digitale Medien und mit digitalen Medien kreativ und vielfältig zu äußern. Sie nehmen die Gestaltung digitaler Medien und damit verbundenes kommunikatives Handeln reflektiert wahr. Schülerinnen und Schüler sind in der Lage, mediale Gestaltungselemente (Bild, Ton, Bewegtbild, Text) zu analysieren und auch einzusetzen. Dazu erwerben sie u.a. Kenntnisse zu Bildbearbeitung, Videoerstellung bzw. Audioerstellung.
-Gesundheit und Bewegung: Digitale Grundbildung sensibilisiert Schülerinnen und Schüler für die Möglichkeiten, digitale Technologien zur Förderung der eigenen Gesundheit und des eigenen Wohlbefindens einzusetzen. Schülerinnen und Schüler werden aber auch angeregt, zu reflektieren, welche gesundheitlichen Probleme die übermäßige Nutzung von digitalen Medien nach sich ziehen kann und wie diese vermieden werden.
-**Didaktische Grundsätze:**
-Bei der Erarbeitung der unterschiedlichen Themen ist jeweils von der Alltagssituation und den Vorkenntnissen der Schülerinnen und Schüler unter Berücksichtigung der Heterogenität individueller Medienbiographien auszugehen. In koedukativen Gruppen ist es wichtig, besonders darauf zu achten, dass Buben und Mädchen gleichberechtigte Zugänge und Teilhabemöglichkeiten erhalten. Die Dynamik der digitalen Welt erfordert es, Inhalte und Methoden ständig zu evaluieren und anzupassen. Die Förderung der Chancengleichheit und der Abbau von stereotypen Zuschreibungen sind hierbei stets im Blick zu behalten.
-Das Konzept der Selbstwirksamkeitserwartung bezeichnet die Erwartung, auf Grund eigener Kompetenzen gewünschte Handlungen selbst ausführen zu können. Das Ermöglichen von Selbstwirksamkeitserfahrungen ist daher wichtig im Lernprozess.
-Schülerinnen und Schüler sind zu kritischem, reflektiertem und verantwortungsvollem Umgang mit eigenen und fremden Daten in digitalen Medien und insbesondere in sozialen Netzwerken zu motivieren und zu befähigen. Im Mittelpunkt muss dabei das fundierte Fällen selbstständiger Urteile stehen. Dazu ist die Bearbeitung exemplarischer Fälle einschließlich der eigenen Recherche von Informationen besonders relevant.
-Lebensweltbezug und Subjektorientierung ermöglichen es, ein gesellschaftspolitisches Thema als relevant für die Schülerinnen und Schüler darzustellen. Als Lebenswelt ist jener soziale Raum zu bezeichnen, der dem Menschen Handlungs- und Verhaltensmöglichkeiten vorgibt, die er aber auch – in Kommunikation mit seinem Mitmenschen – verändern kann. Um Lebensweltrelevanz im Unterricht zu erhöhen, ist es notwendig, Darstellungen kritisch einzubringen, mit denen die Schülerinnen und Schüler in ihrer Lebenswelt konfrontiert werden (z. B. Social Media, digitale Spiele). Besondere Bedeutung kommt der Dialogfähigkeit in der privaten und öffentlichen Kommunikation zu. Hier soll ein respektvoller Umgang mit anderen Meinungen vermittelt werden.
-Die Themenbereiche sind durch handlungsorientierte Methoden und die Verwendung verschiedener Gestaltungs- und Ausdrucksmittel, Medien und Methoden zu behandeln.
-Neben der Fähigkeit, Inhalte analysieren und beurteilen zu können, kommt der Fähigkeit zur eigenständigen Produktion von digitalen Äußerungen zentrale Bedeutung zu.
-**Lehrstoff:**
-**Gesellschaftliche Aspekte von Medienwandel und Digitalisierung**
-Digitalisierung im Alltag:
-Schülerinnen und Schüler
-- – können die Nutzung digitaler Geräte in ihrem persönlichen Alltag gestalten,
-- – reflektieren die eigene Medienbiografie sowie Medienerfahrungen im persönlichen Umfeld,
-- – beschreiben mögliche Folgen der zunehmenden Digitalisierung im persönlichen Alltag.
-Chancen und Grenzen der Digitalisierung:
-Schülerinnen und Schüler
-- – kennen wichtige Anwendungsgebiete der Informationstechnologie und informationstechnologische Berufe,
-- – sind sich gesellschaftlicher und ethischer Fragen im Zusammenhang mit technischen Innovationen bewusst,
-- – können die gesellschaftliche Entwicklung durch die Teilnahme am öffentlichen Diskurs mitgestalten.
-Gesundheit und Wohlbefinden:
-Schülerinnen und Schüler
-- – reflektieren, welche gesundheitlichen Probleme die übermäßige Nutzung von digitalen Medien nach sich ziehen kann,
-- – vermeiden Gesundheitsrisiken und Bedrohungen für das körperliche und seelische Wohlbefinden in Bezug auf digitale Technologien.
-**Informations-, Daten- und Medienkompetenz**
-Suchen und finden:
-Schülerinnen und Schüler
-- – formulieren ihre Bedürfnisse für die Informationssuche,
-- – planen zielgerichtet und selbstständig die Suche nach Informationen, Daten und digitalen Inhalten mit Hilfe geeigneter Strategien und Methoden (z. B. Suchbegriffe), passender Werkzeuge bzw. nützlicher Quellen.
-Vergleichen und bewerten:
-Schülerinnen und Schüler
-- – wenden Kriterien an, um die Glaubwürdigkeit und Verlässlichkeit von Quellen zu bewerten (Quellenkritik, Belegbarkeit von Wissen),
-- – erkennen und reflektieren klischeehafte Darstellungen und Zuschreibungen in der medialen Vermittlung,
-- – können mit automatisiert aufbereiteten Informationsangeboten eigenverantwortlich umgehen.
-Organisieren:
-Schülerinnen und Schüler
-- – speichern Informationen, Daten und digitale Inhalte sowohl im passenden Format als auch in einer sinnvollen Struktur, in der diese gefunden und verarbeitet werden können.
-Teilen:
-Schülerinnen und Schüler
-- – teilen Informationen, Daten und digitale Inhalte mit anderen durch geeignete digitale Technologien,
-- – kennen die Grundzüge des Urheberrechts sowie des Datenschutzes (insb. das Recht am eigenen Bild) und wenden diese Bestimmungen an.
-**Betriebssysteme und Standard-Anwendungen**
-Grundlagen des Betriebssystems:
-Schülerinnen und Schüler
-- – nutzen die zum Normalbetrieb notwendigen Funktionen eines Betriebssystems einschließlich des Dateimanagements sowie der Druckfunktion.
-Textverarbeitung:
-Schülerinnen und Schüler
-- – geben Texte zügig ein,
-- – strukturieren und formatieren Texte unter Einbeziehung von Bildern, Grafiken und anderen Objekten,
-- – führen Textkorrekturen durch (ggf. unter Zuhilfenahme von Überarbeitungsfunktionen, Rechtschreibprüfung oder Wörterbuch).
-Präsentationssoftware:
-Schülerinnen und Schüler
-- – gestalten Präsentationen unter Einbeziehung von Bildern, Grafiken und anderen Objekten,
-- – beachten Grundregeln der Präsentation (z. B. aussagekräftige Bilder, kurze Texte).
-Tabellenkalkulation:
-Schülerinnen und Schüler
-- – beschreiben den grundlegenden Aufbau einer Tabelle,
-- – legen Tabellen an, ändern und formatieren diese,
-- – führen mit einer Tabellenkalkulation einfache Berechnungen durch und lösen altersgemäße Aufgaben,
-- – stellen Zahlenreihen in geeigneten Diagrammen dar.
-**Mediengestaltung**
-Digitale Medien rezipieren:
-Schülerinnen und Schüler
-- – kennen mediale Gestaltungselemente und können medienspezifische Formen unterscheiden,
-- – erkennen Medien als Wirtschaftsfaktor (z. B. Finanzierung, Werbung),
-- – nehmen die Gestaltung digitaler Medien und damit verbundenes kommunikatives Handeln reflektiert wahr: den Zusammenhang von Inhalt und Gestaltung (z. B. Manipulation), problematische Inhalte (z. B. sexualisierte, gewaltverherrlichende) sowie stereotype Darstellungen in Medien.
-Digitale Medien produzieren:
-Schülerinnen und Schüler
-- – erleben sich selbstwirksam, indem sie digitale Technologien kreativ und vielfältig nutzen,
-- – gestalten digitale Medien mittels aktueller Technologien, ggf. unter Einbeziehung anderer Medien: Texte, Präsentationen, Audiobeiträge, Videobeiträge sowie multimediale Lernmaterialien,
-- – beachten Grundregeln der Mediengestaltung,
-- – veröffentlichen Medienprodukte in geeigneten Ausgabeformaten auf digitalen Plattformen (z. B. Blog).
-Inhalte weiterentwickeln:
-Schülerinnen und Schüler
-- – können Informationen und Inhalte aktualisieren, verbessern sowie zielgruppen-, medienformat- und anwendungsgerecht aufarbeiten.
-**Digitale Kommunikation und Social Media**
-Interagieren und kommunizieren:
-Schülerinnen und Schüler
-- – kennen verschiedene digitale Kommunikationswerkzeuge,
-- – beschreiben Kommunikationsbedürfnisse und entsprechende Anforderungen an digitale Kommunikationswerkzeuge,
-- – schätzen die Auswirkungen des eigenen Verhaltens in virtuellen Welten ab und verhalten sich entsprechend,
-- – erkennen problematische Mitteilungen und nutzen Strategien, damit umzugehen (z. B. Cybermobbing, Hasspostings).
-An der Gesellschaft teilhaben:
-Schülerinnen und Schüler
-- – begreifen das Internet als öffentlichen Raum und erkennen damit verbundenen Nutzen und Risiken.
-Digitale Identitäten gestalten:
-Schülerinnen und Schüler
-- – gestalten und schützen eigene digitale Identitäten reflektiert,
-- – erkennen Manipulationsmöglichkeiten durch digitale Identitäten (z. B. Grooming),
-- – verfolgen den Ruf eigener digitaler Identitäten und schützen diesen.
-Zusammenarbeiten:
-Schülerinnen und Schüler
-- – wissen, wie cloudbasierte Systeme grundsätzlich funktionieren und achten auf kritische Faktoren (z. B. Standort des Servers, Datensicherung),
-- – nutzen verantwortungsvoll passende Werkzeuge und Technologien (etwa Wiki, cloudbasierte Werkzeuge, Lernplattform, ePortfolio).
-**Sicherheit**
-Geräte und Inhalte schützen:
-Schülerinnen und Schüler
-- – sind sich Risiken und Bedrohungen in digitalen Umgebungen bewusst,
-- – überprüfen den Schutz ihrer digitalen Geräte und wenden sich im Bedarfsfall an die richtigen Stellen,
-- – treffen entsprechende Vorkehrungen, um ihre Geräte und Inhalte vor Viren bzw. Schadsoftware/Malware zu schützen.
-Persönliche Daten und Privatsphäre schützen:
-Schülerinnen und Schüler
-- – verstehen, wie persönlich nachvollziehbare Informationen verwendet und geteilt werden können,
-- – treffen Vorkehrungen, um ihre persönlichen Daten zu schützen,
-- – kennen Risiken, die mit Geschäften verbunden sind, die im Internet abgeschlossen werden.
-**Technische Problemlösung**
-Technische Bedürfnisse und entsprechende Möglichkeiten identifizieren:
-Schülerinnen und Schüler
-- – kennen die Bestandteile und Funktionsweise eines Computers und eines Netzwerks,
-- – kennen gängige proprietäre und offene Anwendungsprogramme und zugehörige Dateitypen.
-Digitale Geräte nutzen:
-Schülerinnen und Schüler
-- – schließen die wichtigsten Komponenten eines Computers richtig zusammen und identifizieren Verbindungsfehler,
-- – verbinden digitale Geräte mit einem Netzwerk und tauschen Daten zwischen verschiedenen elektronischen Geräten aus.
-Technische Probleme lösen:
-Schülerinnen und Schüler
-- – erkennen technische Probleme in der Nutzung von digitalen Geräten und melden eine konkrete Beschreibung des Fehlers an die richtigen Stellen.
-**Computational Thinking**
-Mit Algorithmen arbeiten:
-Schülerinnen und Schüler
-- – nennen und beschreiben Abläufe aus dem Alltag,
-- – verwenden, erstellen und reflektieren Codierungen (z. B. Geheimschrift, QR-Code),
-- – vollziehen eindeutige Handlungsanleitungen (Algorithmen) nach und führen diese aus,
-- – formulieren eindeutige Handlungsanleitungen (Algorithmen) verbal und schriftlich.
-Kreative Nutzung von Programmiersprachen:
-Schülerinnen und Schüler
-- – erstellen einfache Programme oder Webanwendungen mit geeigneten Tools, um ein bestimmtes Problem zu lösen oder eine bestimmte Aufgabe zu erfüllen,
-- – kennen unterschiedliche Programmiersprachen und Produktionsabläufe.
-**Schulautonomer Vertiefungslehrstoff (eine Wochenstunde):**
-**Gesellschaftliche Aspekte von Medienwandel und Digitalisierung**
-Chancen und Grenzen der Digitalisierung:
-Schülerinnen und Schüler
-- – erkennen die Wechselwirkungen zwischen Natur, Technik und Gesellschaft,
-- – erkennen Chancen und Risiken der Mediennutzung und geschlechtsspezifische Aspekte.
-Gesundheit und Wohlbefinden:
-Schülerinnen und Schüler
-- – erkennen, wie digitale Technologien soziales Wohlbefinden und Inklusion fördern.
-**Informations-, Daten- und Medienkompetenz**
-Vergleichen und bewerten:
-Schülerinnen und Schüler
-- – erkennen unterschiedliche, auch widersprüchliche Wahrheitsansprüche,
-- – vergleichen, analysieren und bewerten Informationen und digitale Inhalte kritisch (manipulative und monoperspektivische Darstellungen).
-Teilen:
-Schülerinnen und Schüler
-- – kennen Lizenzmodelle, insb. offene (Creative Commons, Open Educational Resources).
-**Betriebssysteme und Standard-Anwendungen**
-Präsentationssoftware:
-Schülerinnen und Schüler
-- – kennen unterschiedliche Präsentationsansichten und wissen, wann man diese einsetzt,
-- – nutzen verschiedene Folienlayouts und Foliendesigns.
-Tabellenkalkulation:
-Schülerinnen und Schüler
-- – erfassen Daten; speichern, ändern und sortieren diese,
-- – suchen gezielt nach Daten und selektieren diese.
-**Mediengestaltung**
-Digitale Medien rezipieren:
-Schülerinnen und Schüler
-- – analysieren Interessen und Bedingungen der Medienproduktion und Medienverbreitung.
-**Digitale Kommunikation und Social Media**
-Interagieren und kommunizieren:
-Schülerinnen und Schüler
-- – wählen zielgerichtet geeignete digitale Technologien für konkrete Kommunikationsszenarien aus und bedenken bei der Auswahl die Interessen der Anbieter von Social Media, den Einfluss von Social Media auf ihre Wahrnehmung der Welt und Art und Umfang der Daten, die durch die Nutzung entstehen.
-An der Gesellschaft teilhaben:
-Schülerinnen und Schüler
-- – nutzen die demokratische Kommunikationskultur durch öffentliche Äußerungen unter Verwendung digitaler Technologien.
-**Technische Problemlösung**
-Technische Bedürfnisse und entsprechende Möglichkeiten identifizieren:
-Schülerinnen und Schüler
-- – formulieren Bedürfnisse für den Einsatz digitaler Geräte,
-- – bewerten mögliche technologische Lösungen und wählen eine passende aus, auch unter Berücksichtigung proprietärer und freier Software.
-Digitale Geräte nutzen:
-Schülerinnen und Schüler
-- – nutzen unterschiedliche digitale Geräte entsprechend ihrer Einsatzmöglichkeiten,
-- – nutzen verschiedene Arten von Speichermedien und Speichersystemen.
-Technische Probleme lösen:
-Schülerinnen und Schüler
-- – nutzen Hilfesysteme bei der Problemlösung,
-- – führen Datensicherungen und -wiederherstellungen aus.
-**Computational Thinking**
-Mit Algorithmen arbeiten:
-Schülerinnen und Schüler
-- – entdecken Gemeinsamkeiten und Regeln (Muster) in Handlungsanleitungen,
-- – erkennen die Bedeutung von Algorithmen in automatisierten digitalen Prozessen (z. B. automatisiertes Vorschlagen von potenziell interessanten Informationen).
-Kreative Nutzung von Programmiersprachen:
-Schülerinnen und Schüler
-- – beherrschen grundlegende Programmierstrukturen (Verzweigung, Schleifen, Prozeduren).
-**Schulautonomer Vertiefungslehrstoff (eine Wochenstunde):**
-**Gesellschaftliche Aspekte von Medienwandel und Digitalisierung**
-Digitalisierung im Alltag:
-Schülerinnen und Schüler
-- – kennen die Dynamik und Bedeutung von Werten, Normen und unterschiedlichen Interessen im Hinblick auf die Nutzung von digitalen Medien (ökonomisch, religiös, politisch, kulturell),
-- – wissen, inwieweit die Nutzung digitaler Technologien der Umwelt schadet oder zum Umweltschutz beiträgt.
-Chancen und Grenzen der Digitalisierung:
-Schülerinnen und Schüler
-- – erkennen Entwicklungen, die eine Gefahr für Chancengleichheit bei der Nutzung von Informationstechnologien darstellen, und nennen Handlungsoptionen.
-Geschichtliche Entwicklung:
-Schülerinnen und Schüler
-- – kennen die geschichtliche Entwicklung der Informations- und Kommunikationstechnologie und Informatik insb. von Social Media unter Berücksichtigung menschenrechtlicher und ethischer Fragestellungen.
-**Informations-, Daten- und Medienkompetenz**
-Vergleichen und bewerten:
-Schülerinnen und Schüler
-- – entwickeln ein Verständnis für die Konstruktion von Medienwirklichkeit durch die Erhebung und Analyse von Informationen und Daten bzw. die Mechanismen der Bild- und Datenmanipulation.
-**Betriebssysteme und Standard-Anwendungen**
-Grundlagen des Betriebssystems:
-Schülerinnen und Schüler
-- – kennen die wichtigsten Aufgaben eines Betriebssystems und die wichtigsten Betriebssysteme.
-Präsentationssoftware:
-Schülerinnen und Schüler
-- – erstellen und formatieren Diagramme,
-- – fügen Effekte wie Animation und Übergang zu Präsentationen hinzu.
-**Mediengestaltung**
-Digitale Medien rezipieren:
-Schülerinnen und Schüler
-- – erkennen und benennen Medieneinflüsse und Wertvorstellungen.
-Digitale Medien produzieren:
-Schülerinnen und Schüler
-- – setzen Wissen über Techniken und Ästhetiken populärer Medienkulturen eigenverantwortlich um,
-- – planen die Produktion von Medien hinsichtlich Inhalt, Format und Zielgruppe.
-Inhalte weiterentwickeln:
-Schülerinnen und Schüler
-- – binden Informationen inhaltlich, organisatorisch und sprachlich in bestehende Wissensorganisationsformate ein.
-**Digitale Kommunikation und Social Media**
-Interagieren und kommunizieren:
-Schülerinnen und Schüler
-- – adaptieren Kommunikationsstrategien für spezifische Zielgruppen,
-- – wenden Verhaltensregeln für die Nutzung digitaler Technologien und zur Interaktion in digitalen Umgebungen an („Netiquette“).
-Digitale Identitäten gestalten:
-Schülerinnen und Schüler
-- – entwickeln ein Bewusstsein für die Pluralität von Onlineidentitäten und die Differenz zur eigenen Persönlichkeit.
-Zusammenarbeiten:
-Schülerinnen und Schüler
-- – formulieren Bedürfnisse für die gemeinsame Erarbeitung von Inhalten und Wissen mit Hilfe digitaler Technologien,
-- – wählen zielgerichtet geeignete Werkzeuge und Technologien für Prozesse der Zusammenarbeit aus.
-**Sicherheit**
-Geräte und Inhalte schützen:
-Schülerinnen und Schüler
-- – verwenden Software zur Verschlüsselung von Daten.
-Persönliche Daten und Privatsphäre schützen:
-Schülerinnen und Schüler
-- – verstehen, wie Anbieter digitaler Services darüber informieren, auf welche Art und Weise persönliche Daten verwendet werden.
-**Technische Problemlösung**
-Technische Bedürfnisse und entsprechende Möglichkeiten identifizieren:
-Schülerinnen und Schüler
-- – passen digitale Umgebungen an die eigenen Bedürfnisse an und treffen persönliche Einstellungen (z. B. barrierefreie Einstellungen im Betriebssystem).
-**Computational Thinking**
-Mit Algorithmen arbeiten:
-Schülerinnen und Schüler
-- – können intuitiv nutzbare Benutzeroberflächen und dahinterstehende technische Abläufe einschätzen.
-Kreative Nutzung von Programmiersprachen:
-Schülerinnen und Schüler
-- – reflektieren die Grenzen und Möglichkeiten von Simulationen.
 **C. FREIGEGENSTÄNDE**
 **1. Unterstufe**
 **VERTIEFUNG BZW. ERGÄNZUNG EINES PFLICHTGEGENSTANDES**
@@ -7892,6 +7825,189 @@ Für die weiteren Pflichtgegenstände und Wahlpflichtgegenstände ist der jeweil
 **Freigegenstände und unverbindliche Übungen**
 Für die Freigegenstände und unverbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
+## Anl. 1/ThNa
+<!-- {"label":"Anl. 1/ThNa","id":"NOR40245357","since":"2022-09-01","amended_by":"BGBl. II Nr. 267/2022"} -->
+
+**Anlage A/ThNa**
+**LEHRPLAN DES GYMNASIUMS MIT DIGITALEN, NATURWISSENSCHAFTLICHEN UND TECHNOLOGISCHEN KOMPETENZEN AM ÖFFENTLICHEN GYMNASIUM DER STIFTUNG THERESIANISCHE AKADEMIE IN WIEN**
+**ERSTER TEIL**
+**ALLGEMEINES BILDUNGSZIEL**
+Wie Lehrplan des Gymnasiums, Anlage A, unter Bedachtnahme auf die besondere Berücksichtigung der Förderung der digitalen, naturwissenschaftlichen und technologischen Kompetenzen.
+**ZWEITER TEIL**
+**ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE**
+Wie Anlage A, unter Bedachtnahme auf die besondere Berücksichtigung der Förderung der digitalen, naturwissenschaftlichen und technologischen Kompetenzen.
+**DRITTER TEIL**
+**SCHUL- UND UNTERRICHTSPLANUNG**
+Wie Anlage A.
+**VIERTER TEIL**
+**STUNDENTAFELN**
+**1. UNTERSTUFE**
+**1. Ermächtigung für schulautonome Lehrplanbestimmungen:**
+| Pflichtgegenstände | Klassen und Wochenstunden 1) | Summe Unterstufe 2) | Lehrverpflich-tungsgruppe 3) |
+| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
+| Religion | 2 | 2 | 2 | 2 | 8 | (III) |
+| Deutsch | mindestens 15 | (I) |
+| Erste lebende Fremdsprache | mindestens 12 | (I) |
+| Zweite lebende Fremdsprache | mindestens 6 | (I) |
+| Latein | mindestens 3 | (I) |
+| Geschichte und Sozialkunde/ Politische Bildung | mindestens 5 | III |
+| Geographie und Wirtschaftskunde | mindestens 7 | (III) |
+| Mathematik | mindestens 13 | (II) |
+| Digitale Grundbildung | mind. 1 | mind. 1 | mind. 1 | mind. 1 | mindestens 4 | III |
+| Biologie und Umweltkunde | mindestens 7 | III |
+| Chemie | mindestens 2 | (III) |
+| Physik | mindestens 5 | (III) |
+| Musikerziehung | mindestens 6 | (IVa) |
+| Bildnerische Erziehung | mindestens 7 | (IVa) |
+| Technisches und textiles Werken | - | - | mindestens 3 | (IV) |
+| Bewegung und Sport | mindestens 13 | (IVa) |
+| Verbindliche Übungen Berufsorientierung | - | 0-1 | 0-1 | 1-2 | 1-4 4) | III 5) |
+| Gesamtwochenstundenzahl | 26-31 | 29-33 | 29-34 | 29-34 | 124 |
+_________________
+1) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil.
+2) In höchstens fünf Pflichtgegenständen ist bei Vorliegen folgender Bedingungen eine Unterschreitung der Mindestwochenstundenzahl gemäß Z 1 der Stundentafel (Ermächtigung für schulautonome Lehrplanbestimmungen) um jeweils eine Wochenstunde zulässig:
+- 1. Vorliegen geeigneter Maßnahmen, die sicherstellen, dass alle angeführten Kernbereiche der einzelnen Unterrichtsgegenstände erfüllt werden, und
+- 2. Vorliegen eines anspruchsvollen Konzepts, das eine Profilbildung zur Förderung der Interessen, Begabung und Lernmotivation der Schülerinnen und Schüler ermöglicht.
+3) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile des Kernbereiches in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Spezielle Interessen- und Begabungsförderung, Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalunterricht, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) sowie Verkehrserziehung IV; Unterrichtsgegenstände der Bewegungserziehung sowie musischkreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik, Maschinschreiben und Kurzschrift V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
+4) Kann auch geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
+5) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
+(Anm.: Fußnote 6) aufgehoben durch Art. 2 Z 66, BGBl. II Nr. 267/2022)
+**Freigegenstände, unverbindliche Übungen, Förderunterricht:**
+Wie Anlage A.
+**2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:**
+| Pflichtgegenstände | Klassen und Wochenstunden 1) | Summe Unterstufe | Lehrverpflich-tungsgruppe |
+| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
+| Religion | 2 | 2 | 2 | 2 | 8 | (III) |
+| Deutsch | 4 | 4 | 4 | 4 | 16 | (I) |
+| Erste lebende Fremdsprache | 4 | 4 | 4 | 3 | 15 | (I) |
+| Zweite lebende Fremdsprache | - | - | 3 | 3 | 6 | (I) |
+| Latein | - | - | - | 3 | 3 | (I) |
+| Geschichte und Sozialkunde/ Politische Bildung | - | 2 | 2 | 2 | 6 | III |
+| Geographie und Wirtschaftskunde | 2 | 2 | 1 | 2 | 7 | (III) |
+| Mathematik | 4 | 4 | 3 | 3 | 14 | (II) |
+| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 | III |
+| Biologie und Umweltkunde | 2 | 1 | 2 | 2 | 7 | III |
+| Chemie | - | - | 2 | - | 2 | (III) |
+| Physik | - | 1 | 2 | 2 | 5 | (III) |
+| Musikerziehung | 2 | 2 | 1 | 1 | 6 | (IVa) |
+| Bildnerische Erziehung | 2 | 2 | 2 | 1 | 7 | (IVa) |
+| Technisches und textiles Werken | 2 | 2 | - | - | 4 | (IV) |
+| Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
+| Verbindliche Übungen Berufsorientierung | x 2) | x 2) | x 2) | III 3) |
+| Gesamtwochenstundenzahl | 29 | 31 | 32 | 32 | 124 |
+_________________
+1) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil.
+2) In der 3. und 4. Klasse je 32 Jahresstunden integriert in den Unterricht von Pflichtgegenständen.
+3) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
+**Freigegenstände, unverbindliche Übungen, Förderunterricht:**
+Wie Anlage A.
+**3. Deutschförderklassen (Unterstufe):**
+| Pflichtgegenstände und verbindliche Übungen | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| Deutsch in der Deutschförderklasse | 20 | (I) |
+| Religion | 2 | (III) |
+| Weitere Pflichtgegenstände und verbindliche Übungen 1) | x 2) | Einstufung wie entsprechender Pflichtgegenstand bzw. entsprechende verbindliche Übung |
+| Gesamtwochenstundenzahl | x 3) |
+Freigegenstände und unverbindliche Übungen:
+Wie Anlage A.
+_________________
+1) Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen gemäß der Stundentafel der Unterstufe des Gymnasiums mit dritter lebender Fremdsprache am öffentlichen Gymnasium der Stiftung Theresianische Akademie; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und verbindlichen Übungen entfallen, erfolgt durch die Schulleitung.
+2) Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3) Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe gemäß der Stundentafel der Unterstufe des Gymnasiums mit Dritter lebender Fremdsprache am öffentlichen Gymnasium der Stiftung Theresianische Akademie.
+**2. OBERSTUFE**
+**a) PFLICHTGEGENSTÄNDE**
+**1. Ermächtigung für schulautonome Lehrplanbestimmungen:**
+| Pflichtgegenstände (Kernbereich) | Summe Oberstufe *) | Lehrverpflichtungs-gruppe 1) |
+| Religion | 8 | (III) |
+| Deutsch | mindestens 11 | (I) |
+| Erste lebende Fremdsprache | mindestens 11 | (I) |
+| Latein | mindestens 12 | (I) |
+| Zweite lebende Fremdsprache | mindestens 12 | (I) |
+| Geschichte und Sozialkunde / Politische Bildung | mindestens 6 | III |
+| Geographie und Wirtschaftskunde | mindestens 6 | (III) |
+| Mathematik | mindestens 11 | (II) |
+| Biologie und Umweltkunde | mindestens 6 | III |
+| Chemie | mindestens 4 | (III) |
+| Physik | mindestens 6 | (III) |
+| Darstellende Geometrie | mindestens 4 | (II) |
+| Psychologie und Philosophie | mindestens 4 | III |
+| Informatik | mindestens 4 | II |
+| Musikerziehung | /Dokumente/Bundesnormen/NOR40245357/hauptdokument.img1is.jpg | mindestens 3 | (IVa) |
+| Bildnerische Erziehung | mindestens 3 | (IVa) |
+| alternativ Musikerziehung oder Bildnerische Erziehung | mindestens 4 | (IVa) |
+| Bewegung und Sport | mindestens 8 2) | (IVa) |
+| Summe der Pflichtgegenstände – Kernbereich | 123 |
+| autonomer Bereich | schülerautonom: Wahlpflichtgegenstände | 4-8 |
+| schulautonom 3) | höchstens 9 |
+| Summe autonomer Bereich | 13 |
+| Gesamtwochenstundenzahl | 136 |
+_________________
+*) In höchstens zwei Pflichtgegenständen ist bei Vorliegen folgender Bedingungen eine Unterschreitung der Mindestwochenstundenzahl gemäß Z 1 der Stundentafel (Ermächtigung für schulautonome Lehrplanbestimmungen) um jeweils eine Wochenstunde zulässig:
+- 1. Vorliegen geeigneter Maßnahmen, die sicherstellen, dass alle angeführten Lehrstoffvorgaben der einzelnen Unterrichtsgegenstände erfüllt werden, und
+- 2. Vorliegen eines anspruchsvollen Konzepts, das eine Profilbildung zur Förderung der Interessen, Begabungen und Lernmotivation der Schülerinnen und Schüler ermöglicht.
+1) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalunterricht, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
+2) Mindestens zwei Wochenstunden pro Klasse.
+3) Schulautonomer Bereich für zusätzliche Schwerpunktsetzung oder Erweiterung des Kernbereiches.
+**2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:**
+| aa) Pflichtgegenstände | Klassen und Wochenstunden 1) | Summe Oberstufe | Lehrverpflich-tungsgruppe |
+| 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. |
+| Religion/Ethik 2) | 2 | 2 | 2 | 2 | 8 | (III/III) |
+| Deutsch | 3 | 2 | 3 | 3 | 11 | (I) |
+| Erste lebende Fremdsprache | 2 | 3 | 3 | 3 | 11 | (I) |
+| Latein | 3 | 3 | 3 | 3 | 12 | (I) |
+| Zweite lebende Fremdsprache | 3 | 3 | 3 | 3 | 12 | (I) |
+| Geschichte und Sozialkunde/ Politische Bildung | 1 | 2 | 2 | 2 | 7 | III |
+| Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | 7 | (III) |
+| Mathematik | 2 | 3 | 3 | 3 | 11 | (II) |
+| Biologie und Umweltkunde | 2 | 3 | 1 | 2 | 8 | III |
+| Chemie | - | 1 | 2 | 2 | 5 | (III) |
+| Physik | - | 2 | 2 | 3 | 7 | (III) |
+| Darstellende Geometrie | - | - | 2 | 2 | 4 | (II) |
+| Psychologie und Philosophie | - | - | 2 | 2 | 4 | III |
+| Informatik | 2 | 2 | - | - | 4 | II |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40245357/hauptdokument.img2is.jpg | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40245357/hauptdokument.img3is.png +4 | (IVa) |
+| Bildnerische Erziehung | 2 | 1 | 3 | (IVa) |
+| Bewegung und Sport | 3 | 2 | 2 | 2 | 9 | (IVa) |
+| Summe der Pflichtgegenstände | 29 | 31 | 34 | 36 | 130 |
+| /Dokumente/Bundesnormen/NOR40245357/hauptdokument.img4is.png |
+| bb) Wahlpflichtgegenstände | 6 | 6 |
+| Gesamtwochenstundenzahl aa) + bb) | 136 |
+_________________
+1) Alternative Pflichtgegenstände.
+2) Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+**bb) Wahlpflichtgegenstände:**
+Wie Lehrplan des Gymnasiums, Anlage A.
+**b) FREIGEGENSTÄNDE**
+Wie Lehrplan des Gymnasiums, Anlage A.
+**c) UNVERBINDLICHE ÜBUNGEN**
+Wie Lehrplan des Gymnasiums, Anlage A.
+**d) FÖRDERUNTERRICHT**
+Wie Lehrplan des Gymnasiums, Anlage A.
+**e) DEUTSCHFÖRDERKLASSE (OBERSTUFE)**
+| Pflichtgegenstände und Wahlpflichtgegenstände | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| Deutsch in der Deutschförderklasse | 20 | (I) |
+| Religion | 2 | (III) |
+| Weitere Pflichtgegenstände und Wahlpflichtgegenstände 1) | x 2) | Einstufung wie entsprechender Pflichtgegenstand bzw. Wahlpflichtgegenstand |
+| Gesamtwochenstundenzahl | x 3) |
+Freigegenstände und unverbindliche Übungen:
+Wie Lehrplan der Oberstufe des Gymnasiums, Anlage A.
+____________________
+1) Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und Wahlpflichtgegenstände gemäß der Stundentafel der Oberstufe des Gymnasiums mit dritter lebender Fremdsprache am öffentlichen Gymnasium der Stiftung Theresianische Akademie; die Festlegung der weiteren Pflichtgegenstände und der Wahlpflichtgegenstände sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und Wahlpflichtgegenstände entfallen, erfolgt durch die Schulleitung.
+2) Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3) Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe gemäß der Stundentafel der Oberstufe des Gymnasiums mit digitalen, naturwissenschaftlichen und technologischen Kompetenzen am öffentlichen Gymnasium der Stiftung Theresianische Akademie.
+**FÜNFTER TEIL**
+**LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
+Wie Anlage A.
+**SECHSTER TEIL**
+**LEHRPLÄNE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE**
+**A. Pflichtgegenstände:**
+Wie Lehrplan des Gymnasiums, Anlage A, mit folgender Ergänzung bzw. Änderung:
+**DARSTELLENDE GEOMETRIE**
+Wie Lehrplan des Realgymnasiums, Anlage A.
+**UNTERRICHTSGEGENSTÄNDE DER DEUTSCHFÖRDERKLASSEN**
+Wie Anlage A, mit folgender Abweichung:
+**Weitere Pflichtgegenstände und Wahlpflichtgegenstände**
+Für die weiteren Pflichtgegenstände und Wahlpflichtgegenstände ist der jeweilige Lehrstoff wie in diesem Teil anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+
 ## Anl. 1/lF
 <!-- {"label":"Anl. 1/lF","id":"NOR40245351","since":"2022-09-01","amended_by":"BGBl. II Nr. 267/2022"} -->
 
@@ -7909,33 +8025,135 @@ Wie Anlage A.
 **VIERTER TEIL**
 **STUNDENTAFELN**
 **1. UNTERSTUFE**
-Wie Lehrplan des Gymnasiums.
+**1. Ermächtigung für schulautonome Lehrplanbestimmungen:**
+| Pflichtgegenstände | Klassen und Wochenstunden 1) | Summe Unterstufe 2) | Lehrverpflich-tungsgruppe 3) |
+| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
+| Religion | 2 | 2 | 2 | 2 | 8 | (III) |
+| Deutsch | mindestens 15 | (I) |
+| Erste lebende Fremdsprache | mindestens 12 | (I) |
+| Zweite lebende Fremdsprache | mindestens 6 | (I) |
+| Latein | mindestens 3 | (I) |
+| Geschichte und Sozialkunde/ Politische Bildung | mindestens 5 | III |
+| Geographie und Wirtschaftskunde | mindestens 7 | (III) |
+| Mathematik | mindestens 13 | (II) |
+| Digitale Grundbildung | mind. 1 | mind. 1 | mind. 1 | mind. 1 | mindestens 4 | III |
+| Biologie und Umweltkunde | mindestens 7 | III |
+| Chemie | mindestens 2 | (III) |
+| Physik | mindestens 5 | (III) |
+| Musikerziehung | mindestens 6 | (IVa) |
+| Bildnerische Erziehung | mindestens 7 | (IVa) |
+| Technisches und textiles Werken | - | - | mindestens 3 | (IV) |
+| Bewegung und Sport | mindestens 13 | (IVa) |
+| Verbindliche Übungen Berufsorientierung | - | 0-1 | 0-1 | 1-2 | 1-4 4) | III 5) |
+| Gesamtwochenstundenzahl | 26-31 | 29-33 | 29-34 | 29-34 | 124 |
+______________
+1) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im Dritten Teil.
+2) In höchstens fünf Pflichtgegenständen ist bei Vorliegen folgender Bedingungen eine Unterschreitung der Mindestwochenstundenzahl gemäß Z 1 der Stundentafel (Ermächtigung für schulautonome Lehrplanbestimmungen) um jeweils eine Wochenstunde zulässig:
+- 1. Vorliegen geeigneter Maßnahmen, die sicherstellen, dass alle angeführten Kernbereiche der einzelnen Unterrichtsgegenstände erfüllt werden, und
+- 2. Vorliegen eines anspruchsvollen Konzepts, das eine Profilbildung zur Förderung der Interessen, Begabungen und Lernmotivation der Schülerinnen und Schüler ermöglicht.
+3) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile des Kernbereiches in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren und nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Spezielle Interessen- und Begabungsförderung, Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalunterricht, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) sowie Verkehrserziehung IV; Unterrichtsgegenstände der Bewegungserziehung sowie musischkreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik, Maschinschreiben und Kurzschrift V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
+4) Kann auch geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
+5) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
+(Anm.: Fußnote 6) aufgehoben durch Art. 2 Z 60, BGBl. II Nr. 267/2022)
+**Freigegenstände, unverbindliche Übungen, Förderunterricht:**
+Wie Anlage A.
+**2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:**
+| Pflichtgegenstände | Klassen und Wochenstunden 1) | Summe Unterstufe | Lehrverpflich-tungsgruppe |
+| 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
+| Religion | 2 | 2 | 2 | 2 | 8 | (III) |
+| Deutsch | 4 | 4 | 4 | 4 | 16 | (I) |
+| Erste lebende Fremdsprache | 4 | 4 | 4 | 3 | 15 | (I) |
+| Zweite lebende Fremdsprache | - | - | 3 | 3 | 6 | (I) |
+| Latein | - | - | - | 3 | 3 | (I) |
+| Geschichte und Sozialkunde/ Politische Bildung | - | 2 | 2 | 2 | 6 | III |
+| Geographie und Wirtschaftskunde | 2 | 2 | 1 | 2 | 7 | (III) |
+| Mathematik | 4 | 4 | 3 | 3 | 14 | (II) |
+| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 | III |
+| Biologie und Umweltkunde | 2 | 1 | 2 | 2 | 7 | III |
+| Chemie | - | - | 2 | - | 2 | (III) |
+| Physik | - | 1 | 2 | 2 | 5 | (III) |
+| Musikerziehung | 2 | 2 | 1 | 1 | 6 | (IVa) |
+| Bildnerische Erziehung | 2 | 2 | 2 | 1 | 7 | (IVa) |
+| Technisches und textiles Werken | 2 | 2 | - | - | 4 | (IV) |
+| Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
+| Verbindliche Übungen Berufsorientierung | x 2) | x 2) | x 2) | III 3) |
+| Gesamtwochenstundenzahl | 29 | 31 | 32 | 32 | 124 |
+_________________
+1) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil.
+2) In der 3. und 4. Klasse je 32 Jahresstunden integriert in den Unterricht von Pflichtgegenständen.
+3) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
+**Freigegenstände, unverbindliche Übungen, Förderunterricht:**
+Wie Anlage A.
+**3. Deutschförderklassen (Unterstufe):**
+| Pflichtgegenstände und verbindliche Übungen | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
+| Deutsch in der Deutschförderklasse | 20 | (I) |
+| Religion | 2 | (III) |
+| Weitere Pflichtgegenstände und verbindliche Übungen1) | x 2) | Einstufung wie entsprechender Pflichtgegenstand bzw. entsprechende verbindliche Übung |
+| Gesamtwochenstundenzahl | x 3) |
+Freigegenstände und unverbindliche Übungen:
+Wie Anlage A.
+________________
+1) Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übungen gemäß der Stundentafel der Unterstufe des Gymnasiums mit Dritter lebender Fremdsprache am öffentlichen Gymnasium der Stiftung „Theresianische Akademie“; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und verbindlichen Übungen entfallen, erfolgt durch die Schulleitung.
+2) Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+3) Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe gemäß der Stundentafel der Unterstufe des Gymnasiums mit Dritter lebender Fremdsprache am öffentlichen Gymnasium der Stiftung „Theresianische Akademie“.
 **2. OBERSTUFE**
 **a) PFLICHTGEGENSTÄNDE**
-| aa) Pflichtgegenstände | Klassen und Wochenstunden 1) | Summe Oberstufe | Lehrverpflich-tungsgruppe |
+**1. Ermächtigung für schulautonome Lehrplanbestimmungen:**
+| Pflichtgegenstände (Kernbereich) | Summe Oberstufe *) | Lehrverpflichtungs-gruppe 1) |
+| Religion | 8 | (III) |
+| Deutsch | mindestens 11 | (I) |
+| Erste lebende Fremdsprache | mindestens 11 | (I) |
+| Latein | mindestens 12 | (I) |
+| Zweite lebende Fremdsprache Dritte lebende Fremdsprache | mindestens 12 mindestens 10 | (I) (I) |
+| Geschichte und Sozialkunde / Politische Bildung | mindestens 6 | III |
+| Geographie und Wirtschaftskunde | mindestens 6 | (III) |
+| Mathematik | mindestens 11 | (II) |
+| Biologie und Umweltkunde | mindestens 6 | III |
+| Chemie | mindestens 4 | (III) |
+| Physik | mindestens 5 | (III) |
+| Psychologie und Philosophie | mindestens 4 | III |
+| Informatik | mindestens 2 | II |
+| Musikerziehung Bildnerische Erziehung alternativ Musikerziehung oder Bildnerische Erziehung /Dokumente/Bundesnormen/NOR40245351/hauptdokument.img1is.jpg | mindestens 3 | (IVa) |
+| mindestens 3 | (IVa) |
+| mindestens 4 | (IVa) |
+| Bewegung und Sport | mindestens 8 2) | (IVa) |
+| Summe der Pflichtgegenstände – Kernbereich | 126 |
+| autonomer Bereich | schülerautonom: Wahlpflichtgegenstände | 4-8 |
+| schulautonom 3) | höchstens 8 |
+| Summe autonomer Bereich | 10 |
+| Gesamtwochenstundenzahl | 136 |
+_________________
+*) In höchstens zwei Pflichtgegenständen ist bei Vorliegen folgender Bedingungen eine Unterschreitung der Mindestwochenstundenzahl gemäß Z 1 der Stundentafel (Ermächtigung für schulautonome Lehrplanbestimmungen) um jeweils eine Wochenstunde zulässig:
+- 1. Vorliegen geeigneter Maßnahmen, die sicherstellen, dass alle angeführten Lehrstoffvorgaben der einzelnen Unterrichtsgegenstände erfüllt werden, und
+- 2. Vorliegen eines anspruchsvollen Konzepts, das eine Profilbildung zur Förderung der Interessen, Begabungen und Lernmotivation der Schülerinnen und Schüler ermöglicht.
+1) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren und nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalunterricht, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
+2) Mindestens zwei Wochenstunden pro Klasse.
+3) Schulautonomer Bereich für zusätzliche Schwerpunktsetzung oder Erweiterung des Kernbereiches.
+**2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:**
+| aa) Pflichtgegenstände | 1. Klassen und Wochenstunden 1) | Summe Oberstufe | Lehrverpflich-tungsgruppe |
 | 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. |
-| Religion/Ethik2) | 2 | 2 | 2 | 2 | 8 | (III)/III |
-| Deutsch | 3 | 2 | 3 | 3 | 12 | (I) |
-| Erste lebende Fremdsprache | 3 | 3 | 2 | 3 | 11 | (I) |
+| Religion/Ethik2) | 2 | 2 | 2 | 2 | 8 | (III/III) |
+| Deutsch | 3 | 2 | 3 | 3 | 11 | (I) |
+| Erste lebende Fremdsprache | 2 | 3 | 3 | 3 | 11 | (I) |
 | Latein | 3 | 3 | 3 | 3 | 12 | (I) |
 | Zweite lebende Fremdsprache *) | 3 | 3 | 3 | 3 | 12 | (I) |
-| Dritte lebende Fremdsprache *) | - | 4 | 3 | 3 | 9 | (I) |
+| Dritte lebende Fremdsprache *) | - | 4 | 3 | 3 | 10 | (I) |
 | Geschichte und Sozialkunde/ Politische Bildung | 1 | 2 | 2 | 2 | 7 | III |
 | Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | 7 | (III) |
-| Mathematik | 3 | 3 | 2 | 3 | 11 | (II) |
+| Mathematik | 2 | 3 | 3 | 3 | 11 | (II) |
 | Biologie und Umweltkunde | 2 | 2 | - | 2 | 6 | III |
 | Chemie | - | - | 2 | 2 | 4 | (III) |
 | Physik | - | 2 | 2 | 2 | 6 | (III) |
 | Psychologie und Philosophie | - | - | 2 | 2 | 4 | III |
 | Informatik | 2 | - | - | - | 2 | II |
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40234981/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40234981/image001.png +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40245351/hauptdokument.img2is.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40245351/hauptdokument.img3is.png +4 | (IVa) |
 | Bildnerische Erziehung | 2 | 1 | 3 | (IVa) |
 | Bewegung und Sport | 3 | 2 | 2 | 2 | 9 | (IVa) |
-| Summe der Pflichtgegenstände | 31 | 31 | 32 | 36 | 130 |
-| /Dokumente/Bundesnormen/NOR40234981/image002.png |
+| Summe der Pflichtgegenstände | 29 | 31 | 34 | 36 | 130 |
+| /Dokumente/Bundesnormen/NOR40245351/hauptdokument.img4is.png |
 | bb) Wahlpflichtgegenstände | 6 | 6 |
-| Gesamtwochenstundenzahl aa) + bb) | 136 |
-_________________
+| Gesamtwochenstundenzahl aa) + bb | 136 |
+________________
 *) Typenbildender Pflichtgegenstand.
 1) Alternative Pflichtgegenstände.
 2) Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
@@ -8113,17 +8331,17 @@ Wie Anlage A.
 | Geschichte und Sozialkunde/ Politische Bildung | 5-10 | (III) |
 | Geographie und Wirtschaftskunde | 7-12 | (III) |
 | Mathematik | 13-18 | (II) 2) |
+| Digitale Grundbildung | mind. 1 | mind. 1 | mind. 1 | mind. 1 | 4-11 | III |
 | Biologie und Umweltkunde | 7-12 | III |
 | Chemie | 2-4 | (III) |
 | Physik | 5-9 | (III) |
-| Musikerziehung Bildnerische Erziehung | /Dokumente/Bundesnormen/NOR40234976/image001.png | /Dokumente/Bundesnormen/NOR40234976/image002.png | /Dokumente/Bundesnormen/NOR40234976/image002.png | /Dokumente/Bundesnormen/NOR40234976/image002.png | /Dokumente/Bundesnormen/NOR40234976/image003.png | (IVa) (IVa) |
+| Musikerziehung Bildnerische Erziehung | /Dokumente/Bundesnormen/NOR40245352/hauptdokument.img1is.png | /Dokumente/Bundesnormen/NOR40245352/hauptdokument.img2is.png | /Dokumente/Bundesnormen/NOR40245352/hauptdokument.img3is.png | /Dokumente/Bundesnormen/NOR40245352/hauptdokument.img4is.png | /Dokumente/Bundesnormen/NOR40245352/hauptdokument.img5is.png | (IVa) (IVa) |
 | Technisches und textiles Werken | 7-12 | IV |
 | Bewegung und Sport | 12-16 | (IVa) |
 | Verbindliche Übungen |
 | Berufsorientierung | – | 0-1 | 0-1 | 1-2 | 1-45) | III6) |
-| Digitale Grundbildung | 0-2 | 0-2 | 0-2 | 0-2 | 2-47) | III6) |
 | sonstige. | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
-| Gesamtwochenstundenzahl | 30-32 | 30-32 | 31-35 | 33-36 | 124-132 |
+| Gesamtwochenstundenzahl | 30-33 | 30-33 | 31-36 | 33-37 | 128-136 |
 _________________________
 1) Die in der Stundentafel ausgewiesenen Freiräume dürfen gegenüber der Spalte „Summe Unterstufe” der Stundentafel gemäß Z 2 nur um insgesamt acht Stunden vermehrt um die für „Berufsorientierung” vorgesehenen Stundenanzahl abweichen.
 2) Im Falle einer Teilung gemäß § 6 Abs. 1 Z 14 der Eröffnungs- und Teilungszahlenverordnung, BGBl. Nr. 86/1981, in der jeweils geltenden Fassung, während der Einstiegsphase gebührt für die wegen der Teilung anfallenden zusätzlichen Lehrerstunden Lehrverpflichtungsgruppe III.
@@ -8132,7 +8350,7 @@ _________________________
 (Anm.: Fußnote 4) aufgehoben durch Art. 2 Z 20, BGBl. II Nr. 337/2017)
 5) Kann auch geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
 6) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
-7) Kann (teilweise) integriert in den Unterricht von Pflichtgegenständen geführt werden, wobei 1 Wochenstunde 32 integrierten Jahresstunden entspricht (1. bis 4. Klasse 0 oder 32 oder 64 Jahresstunden). Die über 2 Wochenstunden hinausgehenden 1 oder 2 Wochenstunden sind nach dem schulautonomen Vertiefungslehrstoff zu unterrichten.
+(Anm.: Fußnote 7) aufgehoben durch Art. 2 Z 30, BGBl. II Nr. 267/2022)
 **Freigegenstände, unverbindliche Übungen, Förderunterricht:**
 Wie Anlage A.
 - 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
@@ -8145,23 +8363,23 @@ Wie Anlage A.
 | Geschichte und Sozialkunde/ Politische Bildung | 2 | 2 | 2 | 6 | (III) |
 | Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | 7 | (III) |
 | Mathematik | 4 | 4 | 3 | 3 | 14 | (II) 1) |
+| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 | III |
 | Biologie und Umweltkunde | 2 | 2 | 1 | 2 | 7 | III |
 | Chemie | 2 | 2 | (III) |
 | Physik | 1 | 2 | 2 | 5 | (III) |
-| Musikerziehung Bildnerische Erziehung | /Dokumente/Bundesnormen/NOR40234976/image004.png | /Dokumente/Bundesnormen/NOR40234976/image005.png | /Dokumente/Bundesnormen/NOR40234976/image005.png | /Dokumente/Bundesnormen/NOR40234976/image005.png | /Dokumente/Bundesnormen/NOR40234976/image006.png | (IVa) (IVa) |
+| Musikerziehung Bildnerische Erziehung | /Dokumente/Bundesnormen/NOR40245352/hauptdokument.img6is.png | /Dokumente/Bundesnormen/NOR40245352/hauptdokument.img7is.png | /Dokumente/Bundesnormen/NOR40245352/hauptdokument.img8is.png | /Dokumente/Bundesnormen/NOR40245352/hauptdokument.img9is.png | /Dokumente/Bundesnormen/NOR40245352/hauptdokument.img10is.png | (IVa) (IVa) |
 | Technisches und textiles Werken | 2 | 2 | 2 | 2 | 8 | IV |
 | Bewegung und Sport | 3 | 3 | 3 | 3 | 12 | (IVa) |
 | Verbindliche Übung |
 | Berufsorientierung | x 4) | x 4) | III 5) |
-| Digitale Grundbildung | - | x | x | - | x6) | III5) |
-| Gesamtwochenstundenzahl | 31 | 31 | 34 | 36 | 132 |
+| Gesamtwochenstundenzahl | 32 | 32 | 35 | 37 | 136 |
 _________________
 1) Im Falle einer Teilung gemäß § 6 Abs. 1 Z 14 der Eröffnungs- und Teilungszahlenverordnung, BGBl. Nr. 86/1981, in der jeweils geltenden Fassung, während der Einstiegsphase gebührt für die wegen der Teilung anfallenden zusätzlichen Lehrerstunden Lehrverpflichtungsgruppe III.
 2) Alternativ: Chor oder Orchester oder Bildnerische Erziehung.
 (Anm.: Fußnote 3) aufgehoben durch Art. 2 Z 22, BGBl. II Nr. 337/2017)
 4) In der 3. und 4. Klasse je 32 Jahresstunden integriert in den Unterricht von Pflichtgegenständen.
 5) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
-6) In der 2. und 3. Klasse integriert in den Unterricht von Pflichtgegenständen im Ausmaß von je 32 Jahresstunden. Der schulautonome Vertiefungslehrstoff findet keine Anwendung.
+(Anm.: Fußnote 6) aufgehoben durch Art. 2 Z 33, BGBl. II Nr. 267/2022)
 **Freigegenstände:**
 Wie Anlage A für das Gymnasium, jedoch ohne den Freigegenstand Technisches und textiles Werken.
 **Unverbindliche Übungen, Förderunterricht:**
@@ -8199,7 +8417,7 @@ ______________________
 | Technisches Werken/Textiles Werken *) | 2 | 2 | – | – | 4 | IV |
 | Bewegung und Sport | 3 | 2 | 2 | 2 | 9 | (IVa) |
 | Summe der Pflichtgegenstände | 32 | 31 | 32 | 33 | 128 |
-| /Dokumente/Bundesnormen/NOR40234976/image007.png |
+| /Dokumente/Bundesnormen/NOR40245352/hauptdokument.img11is.png |
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 | Gesamtwochenstundenzahl aa) + bb) | 134 |
 ________________________
@@ -8940,18 +9158,18 @@ Wie Anlage A.
 | Geographie und Wirtschaftskunde | 7-12 | (III) |
 | Mathematik | 13-18 | (II) 2) |
 | Geometrisches Zeichnen | 2-5 | (III) |
+| Digitale Grundbildung | mind. 1 | mind. 1 | mind. 1 | mind. 1 | 4-11 | III |
 | Biologie und Umweltkunde | 7-12 | III |
 | Chemie | 2-4 | (III) |
 | Physik | 5-9 | (III) |
-| Musikerziehung Instrumentalmusik und Gesang Bildnerische Erziehung | 3/2 2/– 2/5 | 3/2 2/– 2/5 | 4/2 2/– 2/6 | 4/2 2/– 2/6 | /Dokumente/Bundesnormen/NOR40234977/image001.png | 30 3) | (IVa) IV (IVa) |
+| Musikerziehung Instrumentalmusik und Gesang Bildnerische Erziehung | 3/2 2/– 2/5 | 3/2 2/– 2/5 | 4/2 2/– 2/6 | 4/2 2/– 2/6 | /Dokumente/Bundesnormen/NOR40245353/hauptdokument.img1is.png | 30 3) | (IVa) IV (IVa) |
 | Technisches und textiles Werken | 2 | 2 | 2 | 2 | 8 | IV |
 | Bewegung und Sport | 12-16 | (IVa) |
 | Verbindliche Übungen | Klassen und Wochenstunden | Summe 1) | Lehrverpflich-tungsgruppe 1a) |
 | 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. | Unterstufe |
 | Berufsorientierung | – | 0-1 | 0-1 | 1-2 | 1-4 5) | III 6) |
-| Digitale Grundbildung | 0-2 | 0-2 | 0-2 | 0-2 | 2-47) | III6) |
 | sonstige | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
-| Gesamtwochenstundenzahl | 29-32 | 30-33 | 31-33 | 34-37 | 125-133 |
+| Gesamtwochenstundenzahl | 29-33 | 30-34 | 31-34 | 34-38 | 128-137 |
 ___________________________
 1) Die in der Stundentafel ausgewiesenen Freiräume dürfen gegenüber der Spalte „Summe Unterstufe” der Stundentafel gemäß Z 2 nur um insgesamt acht Stunden vermehrt um die für „Berufsorientierung” vorgesehenen Stundenanzahl abweichen.
 1a) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile des Kernbereiches in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Spezielle Interessen- und Begabungsförderung, Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalmusik und Gesang, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) sowie Verkehrserziehung IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik, Maschinschreiben und Kurzschrift V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
@@ -8960,7 +9178,7 @@ ___________________________
 (Anm.: Fußnote 4) aufgehoben durch Art. 2 Z 27, BGBl. II Nr. 337/2017)
 5) Kann auch geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
 6) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
-7) Kann (teilweise) integriert in den Unterricht von Pflichtgegenständen geführt werden, wobei 1 Wochenstunde 32 integrierten Jahresstunden entspricht (1. bis 4. Klasse 0 oder 32 oder 64 Jahresstunden). Die über 2 Wochenstunden hinausgehenden 1 oder 2 Wochenstunden sind nach dem schulautonomen Vertiefungslehrstoff zu unterrichten.
+(Anm.: Fußnote 7) aufgehoben durch Art. 2 Z 36, BGBl. II Nr. 267/2022)
 **Freigegenstände, unverbindliche Übungen, Förderunterricht:**
 Wie Anlage A.
 - 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
@@ -8973,23 +9191,23 @@ Wie Anlage A.
 | Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | 7 | (III) |
 | Mathematik | 4 | 4 | 3 | 3 | 14 | (II) 1) |
 | Geometrisches Zeichnen | – | – | – | 2 | 2 | III |
+| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 | III |
 | Biologie und Umweltkunde | 2 | 2 | 1 | 2 | 7 | III |
 | Chemie | – | – | – | 2 | 2 | (III) |
 | Physik | – | 1 | 2 | 2 | 5 | (III) |
-| Musikerziehung Instrumentalmusik und Gesang Bildnerische Erziehung | 3/2 2/– 2/5 | 3/2 2/– 2/5 | 4/2 2/– 2/6 | 4/2 2/– 2/6 | /Dokumente/Bundesnormen/NOR40234977/image001.png | 30 2) | (IVa) IV (IVa) |
+| Musikerziehung Instrumentalmusik und Gesang Bildnerische Erziehung | 3/2 2/– 2/5 | 3/2 2/– 2/5 | 4/2 2/– 2/6 | 4/2 2/– 2/6 | /Dokumente/Bundesnormen/NOR40245353/hauptdokument.img2is.png | 30 2) | (IVa) IV (IVa) |
 | Technisches und textiles Werken | 2 | 2 | 2 | 2 | 8 | IV |
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 | Verbindliche Übung |
 | Berufsorientierung | x 4) | x 4) | III 5) |
-| Digitale Grundbildung | - | x | x | - | x6) | III5) |
-| Gesamtwochenstundenzahl | 31 | 33 | 32 | 37 | 133 |
+| Gesamtwochenstundenzahl | 32 | 34 | 33 | 38 | 137 |
 ____________________
 1) Im Falle einer Teilung gemäß § 6 Abs. 1 Z 14 der Eröffnungs- und Teilungszahlenverordnung, BGBl. Nr. 86/1981, in der jeweils geltenden Fassung, während der Einstiegsphase gebührt für die wegen der Teilung anfallenden zusätzlichen Lehrerstunden Lehrverpflichtungsgruppe III.
 2) Summe aus dem Bereich dieser drei Pflichtgegenstände insgesamt: 1. und 2. Klasse: jeweils 7, 3. und 4. Klasse: jeweils 8 Wochenstunden.
 (Anm.: Fußnote 3) aufgehoben durch Art. 2 Z 29, BGBl. II Nr. 337/2017)
 4) In der 3. und 4. Klasse je 32 Jahresstunden integriert in den Unterricht von Pflichtgegenständen.
 5) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
-6) In der 2. und 3. Klasse integriert in den Unterricht von Pflichtgegenständen im Ausmaß von je 32 Jahresstunden. Der schulautonome Vertiefungslehrstoff findet keine Anwendung.
+(Anm.: Fußnote 6) aufgehoben durch Art. 2 Z 39, BGBl. II Nr. 267/2022)
 **Freigegenstände, unverbindliche Übungen, Förderunterricht:**
 Wie Anlage A.
 3. Deutschförderklassen (Unterstufe)
@@ -9025,7 +9243,7 @@ _______________________
 | Bildnerische Erziehung | 2/6 | 2/6 | -/2/5/7 | -/2/4/6 | (IVa) 2) |
 | Bewegung und Sport | 2 | 2 | 2 | 2 | 8 | (IVa) |
 | Summe der Pflichtgegenstände | 31 | 31 | 33 | 34 | 129 |
-| /Dokumente/Bundesnormen/NOR40234977/image002.png |
+| /Dokumente/Bundesnormen/NOR40245353/hauptdokument.img3is.png |
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 | Gesamtwochenstundenzahl aa) + bb) | 135 |
 ___________________
@@ -9365,6 +9583,7 @@ Wie Anlage A.
 | Geographie und Wirtschaftskunde | 7-12 | (III) |
 | Mathematik | 13-18 | (II) 2) |
 | Geometrisches Zeichnen | 2-5 | (III) |
+| Digitale Grundbildung | mind. 1 | mind. 1 | mind. 1 | mind. 1 | 4-11 | III |
 | Biologie und Umweltkunde | 7-12 | III |
 | Chemie | 2-4 | (III) |
 | Physik | 5-9 | (III) |
@@ -9374,9 +9593,8 @@ Wie Anlage A.
 | Bewegung und Sport | 13-19 | (IVa) |
 | Verbindliche Übungen |
 | Berufsorientierung | – | 0-1 | 0-1 | 1-2 | 1-4 4) | III 5) |
-| Digitale Grundbildung | 0-2 | 0-2 | 0-2 | 0-2 | 2-46) | III5) |
 | sonstige | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
-| Gesamtwochenstundenzahl | 29-31 | 30-33 | 30-33 | 32-35 | 121-127 |
+| Gesamtwochenstundenzahl | 29-32 | 30-34 | 30-34 | 32-36 | 125-131 |
 _____________________
 1) Die in der Stundentafel ausgewiesenen Freiräume dürfen gegenüber der Spalte „Summe Unterstufe” der Stundentafel gemäß Z 2 nur um insgesamt acht Stunden vermehrt um die für „Berufsorientierung” vorgesehenen Stundenanzahl abweichen.
 1a) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile des Kernbereiches in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Spezielle Interessen- und Begabungsförderung, Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalunterricht, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) sowie Verkehrserziehung IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik, Maschinschreiben und Kurzschrift V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
@@ -9384,7 +9602,7 @@ _____________________
 (Anm.: Fußnote 3) aufgehoben durch Art. 2 Z 31, BGBl. II Nr. 337/2017)
 4) Kann auch geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
 5) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
-6) Kann (teilweise) integriert in den Unterricht von Pflichtgegenständen geführt werden, wobei 1 Wochenstunde 32 integrierten Jahresstunden entspricht (1. bis 4. Klasse 0 oder 32 oder 64 Jahresstunden). Die über 2 Wochenstunden hinausgehenden 1 oder 2 Wochenstunden sind nach dem schulautonomen Vertiefungslehrstoff zu unterrichten.
+(Anm.: Fußnote 6) aufgehoben durch Art. 2 Z 42, BGBl. II Nr. 267/2022)
 **Freigegenstände, unverbindliche Übungen, Förderunterricht:**
 Wie Anlage A für das Realgymnasium.
 - 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
@@ -9397,6 +9615,7 @@ Wie Anlage A für das Realgymnasium.
 | Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | 7 | (III) |
 | Mathematik | 4 | 4 | 3 | 3 | 14 | (II) 1) |
 | Geometrisches Zeichnen | – | – | – | 2 | 2 | (III) |
+| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 | III |
 | Biologie und Umweltkunde | 2 | 2 | 2 | 2 | 8 | III |
 | Chemie | – | – | – | 2 | 2 | (III) |
 | Physik | – | 1 | 2 | 2 | 5 | (III) |
@@ -9406,15 +9625,14 @@ Wie Anlage A für das Realgymnasium.
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 | Verbindliche Übung |
 | Berufsorientierung4) | – | – | x 3) | x 3) | III |
-| Digitale Grundbildung | - | x | x | - | x5) | III4) |
-| Gesamtwochenstundenzahl | 30 | 32 | 31 | 34 | 127 |
+| Gesamtwochenstundenzahl | 31 | 33 | 32 | 35 | 131 |
 ________________________
 1) Im Falle einer Teilung gemäß § 6 Abs. 1 Z 14 der Eröffnungs- und Teilungszahlenverordnung, BGBl. Nr. 86/1981, in der jeweils geltenden Fassung, während der Einstiegsphase gebührt für die wegen der Teilung anfallenden zusätzlichen Lehrerstunden Lehrverpflichtungsgruppe III.
 (Anm.: Fußnote 2) aufgehoben durch Art. 2 Z 33, BGBl. II Nr. 337/2017)
 3) In der 3. und 4. Klasse je 32 Jahresstunden integriert in den Unterricht der Pflichtgegenstände.
 4) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
-5) In der 2. und 3. Klasse integriert in den Unterricht von Pflichtgegenständen im Ausmaß von je 32 Jahresstunden. Der schulautonome Vertiefungslehrstoff findet keine Anwendung.
-**Freigegenstände, unverbindliche Übungen, Förderunterricht:**
+(Anm.: Fußnote 5) aufgehoben durch Art. 2 Z 45, BGBl. II Nr. 267/2022)
+Freigegenstände, unverbindliche Übungen, Förderunterricht:
 Wie Anlage A.
 3. Deutschförderklassen (Unterstufe)
 | Pflichtgegenstände und verbindliche Übungen | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
@@ -9872,6 +10090,7 @@ Wie Anlage A.
 | Geschichte und Sozialkunde/ Politische Bildung | 5-10 | (III) |
 | Geographie und Wirtschaftskunde | 7-12 | (III) |
 | Mathematik | 13-18 | (II) |
+| Digitale Grundbildung | mind. 1 | mind. 1 | mind. 1 | mind. 1 | 4-11 | III |
 | Biologie und Umweltkunde | 7-12 | III |
 | Chemie | 2-4 | (III) |
 | Physik | 5-9 | (III) |
@@ -9881,9 +10100,8 @@ Wie Anlage A.
 | Bewegung und Sport | 13-19 | (IVa) |
 | Verbindliche Übungen |
 | Berufsorientierung | – | 0-1 | 0-1 | 1-2 | 1-4 5) | III 6) |
-| Digitale Grundbildung | 0-2 | 0-2 | 0-2 | 0-2 | 2-47) | III6) |
 | sonstige | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
-| Gesamtwochenstundenzahl | 30-32 | 30-33 | 30-33 | 31-34 | 123-126 |
+| Gesamtwochenstundenzahl | 30-33 | 30-34 | 30-34 | 31-35 | 127-130 |
 **Freigegenstände und unverbindliche Übungen:**
 Wie in Z 2, wobei in Übereinstimmung mit dem Allgemeinen Bildungsziel zusätzliche Freigegenstände und unverbindliche Übungen im Hinblick auf die Bedürfnisse, Interessen, Begabungen und Neigungen der Schülerinnen und Schüler vorgesehen werden können.
 **Förderunterricht:**
@@ -9895,7 +10113,7 @@ ________________________
 (Anm.: Fußnote 4) aufgehoben durch Art. 2 Z 40, BGBl. II Nr. 337/2017)
 5) Kann auch geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
 6) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
-7) Kann (teilweise) integriert in den Unterricht von Pflichtgegenständen geführt werden, wobei 1 Wochenstunde 32 integrierten Jahresstunden entspricht (1. bis 4. Klasse 0 oder 32 oder 64 Jahresstunden). Die über 2 Wochenstunden hinausgehenden 1 oder 2 Wochenstunden sind nach dem schulautonomen Vertiefungslehrstoff zu unterrichten.
+(Anm.: Fußnote 7) aufgehoben durch Art. 2 Z 54, BGBl. II Nr. 267/2022)
 **2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:**
 **Pflichtgegenstände und verbindliche Übung:**
 | Pflichtgegenstände | Klassen und Wochenstunden 1) | Summe | Lehrverpflichtungsgruppe |
@@ -9907,6 +10125,7 @@ ________________________
 | Geschichte und Sozialkunde/ Politische Bildung | 2 | 2 | 2 | 6 | (III) |
 | Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | 7 | (III) |
 | Mathematik | 4 | 4 | 3 | 3 | 14 | (II) |
+| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 | III |
 | Biologie und Umweltkunde | 2 | 2 | 1 | 2 | 7 | III |
 | Chemie | 2 | 2 | (III) |
 | Physik | 1 | 2 | 2 | 5 | (III) |
@@ -9916,8 +10135,7 @@ ________________________
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 14 | (IVa) |
 | Verbindliche Übung |
 | Berufsorientierung | x 3) | x 3) | x 3) | III 4) |
-| Digitale Grundbildung | - | x | x | - | x6) | III4) |
-| Gesamtwochenstundenzahl | 31 | 32 | 31 | 32 | 126 |
+| Gesamtwochenstundenzahl | 32 | 33 | 32 | 33 | 130 |
 **Freigegenstände und unverbindliche Übungen:**
 Das Angebot hat ausgewogen und so breit zu sein, dass die Schülerinnen und Schüler eine Auswahl insbesondere aus dem naturwissenschaftlich-technischen, musisch-kreativen, sprachlichen, sportlichen und spielerisch-forschenden Bereich vorfinden. Auf eine Schwerpunktsetzung im Rahmen des Schulprogrammes ist jedenfalls Bedacht zu nehmen. Wird ein Unterrichtsgegenstand mit entsprechenden Anforderungen für besonders begabte, interessierte bzw. vorgebildete Schülerinnen und Schüler geführt, kann dies in einem entsprechenden Zusatz zur Gegenstandsbezeichnung ausgewiesen werden.
 | Freigegenstände und unverbindliche Übungen | Klassen und Wochenstunden | Summe | Lehrverpflichtungsgruppe |
@@ -9958,7 +10176,7 @@ ___________________________
 3) In der 3. und 4. Klasse je 32 Jahresstunden integriert in den Unterricht von Pflichtgegenständen.
 4) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
 5) Es ist sowohl die ganzjährige als auch eine kürzere, auf aktuelle Anlässe reagierende, kursmäßige, allenfalls geblockte Führung möglich.
-6) In der 2. und 3. Klasse integriert in den Unterricht von Pflichtgegenständen im Ausmaß von je 32 Jahresstunden. Der schulautonome Vertiefungslehrstoff findet keine Anwendung.
+(Anm.: Fußnote 6) aufgehoben durch Art. 2 Z 57, BGBl. II Nr. 267/2022)
 **Oberstufe**
 **a) PFLICHTGEGENSTÄNDE**
 **1. Gymnasium**
@@ -9977,11 +10195,11 @@ ___________________________
 | Physik | – | 3 | 2 | 2 | 7 | (III) |
 | Psychologie und Philosophie | – | – | 2 | 2 | 4 | III |
 | Informatik | 2 | – | – | – | 2 | II |
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40234980/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40234980/image001.png | +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40245355/hauptdokument.img1is.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40245355/hauptdokument.img2is.png | +4 | (IVa) |
 | Bildnerische Erziehung | 2 | 1 | 3 |
 | Bewegung und Sport | 3 | 2 | 2 | 2 | 9 | (IVa) |
 | Summe der Pflichtgegenstände | 31 | 29 | 31 | 33 | 124 |
-| /Dokumente/Bundesnormen/NOR40234980/image002.png |
+| /Dokumente/Bundesnormen/NOR40245355/hauptdokument.img3is.png |
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 | Gesamtwochenstundenzahl aa) + bb) | 130 |
 **2. Realgymnasium**
@@ -10001,11 +10219,11 @@ ___________________________
 | Darstellende Geometrie | – | – | –/2 | –/2 | -4 | (II) |
 | Psychologie und Philosophie | – | – | 2 | 2 | 4 | III |
 | Informatik | 2 | – | – | – | 2 | II |
-| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40234980/image001.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40234980/image001.png | +4 | (IVa) |
+| Musikerziehung | 2 | 1 | /Dokumente/Bundesnormen/NOR40245355/hauptdokument.img4is.png | 2 1) | 2 1) | 3 | /Dokumente/Bundesnormen/NOR40245355/hauptdokument.img5is.png | +4 | (IVa) |
 | Bildnerische Erziehung | 2 | 1 | 3 |
 | Bewegung und Sport | 3 | 2 | 2 | 2 | 9 | (IVa) |
 | Summe der Pflichtgegenstände | 30 | 28 | 32 | 32 | 122 |
-| /Dokumente/Bundesnormen/NOR40234980/image002.png |
+| /Dokumente/Bundesnormen/NOR40245355/hauptdokument.img6is.png |
 | bb) Wahlpflichtgegenstände | 8 | 8 |
 | Gesamtwochenstundenzahl aa) + bb) | 130 |
 ________________________
@@ -10418,6 +10636,7 @@ Wie Anlage A.
 | Geographie und Wirtschaftskunde | 7-12 | (III) |
 | Mathematik | 13-18 | (II) 2) |
 | Geometrisches Zeichnen | 2-5 | (III) |
+| Digitale Grundbildung | mind. 1 | mind. 1 | mind. 1 | mind. 1 | 4-11 | III |
 | Biologie und Umweltkunde | 7-12 | III |
 | Chemie | 2-4 | (III) |
 | Physik | 5-9 | (III) |
@@ -10427,9 +10646,8 @@ Wie Anlage A.
 | Bewegung und Sport | 7 | 7 | 7 | 8 | 29 | (IVa) |
 | Verbindliche Übungen |
 | Berufsorientierung | – | 0-1 | 0-1 | 0-1 | 0-4 4) | III5) |
-| Digitale Grundbildung | 0-2 | 0-2 | 0-2 | 0-2 | 2-46) | III5) |
 | sonstige | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
-| Gesamtwochenstundenzahl | 29-32 | 30-34 | 30-34 | 33-36 | 122-129 |
+| Gesamtwochenstundenzahl | 29-33 | 30-35 | 30-35 | 33-37 | 126-133 |
 ___________________
 1) Die in der Stundentafel ausgewiesenen Freiräume dürfen gegenüber der Spalte „Summe Unterstufe“ der Stundentafel gemäß Z 2 nur um insgesamt acht Stunden vermehrt um die für „Berufsorientierung“ vorgesehenen Stundenanzahl abweichen.
 1a) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile des Kernbereiches in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Spezielle Interessen- und Begabungsförderung, Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalunterricht, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) sowie Verkehrserziehung IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik, Maschinschreiben und Kurzschrift V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
@@ -10437,7 +10655,7 @@ ___________________
 (Anm.: Fußnote 3) aufgehoben durch Art. 2 Z 35, BGBl. II Nr. 337/2017)
 4) Kann auch geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
 5) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
-6) Kann (teilweise) integriert in den Unterricht von Pflichtgegenständen geführt werden, wobei 1 Wochenstunde 32 integrierten Jahresstunden entspricht (1. bis 4. Klasse 0 oder 32 oder 64 Jahresstunden). Die über 2 Wochenstunden hinausgehenden 1 oder 2 Wochenstunden sind nach dem schulautonomen Vertiefungslehrstoff zu unterrichten.
+(Anm.: Fußnote 6) aufgehoben durch Art. 2 Z 48, BGBl. II Nr. 267/2022)
 Freigegenstände, unverbindliche Übungen:
 Wie Anlage A für das Realgymnasium.
 Förderunterricht:
@@ -10452,6 +10670,7 @@ Wie Anlage A für das Realgymnasium. Die Durchführung von Förderstunden ist in
 | Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | 7 | (III) |
 | Mathematik | 4 | 4 | 3 | 3 | 14 | (II) 1) |
 | Geometrisches Zeichnen | 2 | 2 | (III) |
+| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 | III |
 | Biologie und Umweltkunde | 2 | 2 | 1 | 2 | 7 | III |
 | Chemie | 2 | 2 | (III) |
 | Physik | – | 1 | 2 | 2 | 5 | (III) |
@@ -10461,14 +10680,13 @@ Wie Anlage A für das Realgymnasium. Die Durchführung von Förderstunden ist in
 | Bewegung und Sport | 7 | 7 | 7 | 8 | 29 | (IVa) |
 | Verbindliche Übung |
 | Berufsorientierung | x 3) | x 3) | III4) |
-| Digitale Grundbildung | - | x | x | - | x5) | III4) |
-| Gesamtwochenstundenzahl | 31 | 33 | 30 | 35 | 129 |
+| Gesamtwochenstundenzahl | 32 | 34 | 31 | 36 | 133 |
 ________________________________
 1) Im Falle einer Teilung gemäß § 6 Abs. 1 Z 14 der Eröffnungs- und Teilungszahlenverordnung, BGBl. Nr. 86/1981, in der jeweils geltenden Fassung, während der Einstiegsphase gebührt für die wegen der Teilung anfallenden zusätzlichen Lehrerstunden Lehrverpflichtungsgruppe III.
 (Anm.: Fußnote 2) aufgehoben durch Art. 2 Z 37, BGBl. II Nr. 337/2017)
 3) In der 3. und 4. Klasse je 32 Jahresstunden integriert in den Unterricht von Pflichtgegenständen.
 4) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
-5) In der 2. und 3. Klasse integriert in den Unterricht von Pflichtgegenständen im Ausmaß von je 32 Jahresstunden. Der schulautonome Vertiefungslehrstoff findet keine Anwendung.
+(Anm.: Fußnote 5) aufgehoben durch Art. 2 Z 51, BGBl. II Nr. 267/2022)
 Freigegenstände, unverbindliche Übungen:
 Wie Anlage A für das Realgymnasium.
 Förderunterricht:
@@ -10501,12 +10719,12 @@ ________________________
 | Physik | – | 2 | 2 | 2 | 6 | (III) |
 | Psychologie und Philosophie | – | – | 2 | 2 | 4 | III |
 | Informatik | 2 | – | – | – | 2 | II |
-| Musikerziehung | 2 | /Dokumente/Bundesnormen/NOR40234979/image001.png | 1 1) | – | – | 2 | /Dokumente/Bundesnormen/NOR40234979/image001.png | +1 | (IVa) |
+| Musikerziehung | 2 | /Dokumente/Bundesnormen/NOR40245356/hauptdokument.img1is.png | 1 1) | – | – | 2 | /Dokumente/Bundesnormen/NOR40245356/hauptdokument.img2is.png | +1 | (IVa) |
 | Bildnerische Erziehung | 2 | 2 |
 | Bewegung und Sport *) | 7 | 7 | 7 | 5 | 26 | (IVa) |
 | Sportkunde *) | 1 | 1 | 2 | 2 | 6 | III 1a) |
 | Summe der Pflichtgegenstände | 33 | 30 | 33 | 33 | 129 |
-| /Dokumente/Bundesnormen/NOR40234979/image002.png |
+| /Dokumente/Bundesnormen/NOR40245356/hauptdokument.img3is.png |
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 | Gesamtwochenstundenzahl aa) + bb) | 135 |
 _________________________
@@ -10881,19 +11099,19 @@ Wie Anlage A.
 | Geographie und Wirtschaftskunde | 7-12 | (III) |
 | Mathematik | 13-18 | (II) 2) |
 | Geometrisches Zeichnen | 2-3 | (III) |
+| Digitale Grundbildung | mind. 1 | mind. 1 | mind. 1 | mind. 1 | 4-11 | III |
 | Biologie und Umweltkunde | 7-12 | III |
 | Chemie | 3-5 | (III) |
 | Physik | 5-9 | (III) |
 | Musikerziehung | 6-11 | (IVa) |
 | Bildnerische Erziehung | 7-12 | (IVa) |
-| Technisches Werken | /Dokumente/Bundesnormen/NOR40234975/image001.png | - | - | 10+102a) | IV |
+| Technisches Werken | /Dokumente/Bundesnormen/NOR40245358/hauptdokument.img1is.png | - | - | 10+102a) | IV |
 | Textiles Werken | IV |
 | Bewegung und Sport | 13-19 | (IVa) |
 | Verbindliche Übungen |
 | Berufsorientierung | - | 0-1 | 0-1 | 1-2 | 1-4 3) | III4) |
-| Digitale Grundbildung | 0-2 | 0-2 | 0-2 | 0-2 | 2-45) | III4) |
 | sonstige | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
-| Gesamtwochenstundenzahl | 31-33 | 33-35 | 33-36 | 33-36 | 132-139 |
+| Gesamtwochenstundenzahl | 31-34 | 33-36 | 33-37 | 33-37 | 134-143 |
 ________________
 1) Die in der Stundentafel ausgewiesenen Freiräume dürfen gegenüber der Spalte „Summe Unterstufe” der Stundentafel gemäß Z 2 nur um insgesamt acht Stunden abweichen.
 1a) Soweit im Rahmen schulautonomer Lehrplanbestimmungen in diesem Lehrplan nicht enthaltene Unterrichtsgegenstände geschaffen werden oder Teile des Kernbereiches in andere oder neue Pflichtgegenstände verlagert werden, hat die Einstufung sich grundsätzlich nach bereits eingestuften Unterrichtsgegenständen der Stundentafel zu orientieren als auch nach folgenden Kriterien zu erfolgen: Sprachliche Unterrichtsgegenstände mit Schularbeiten I (ohne Schularbeiten II); mathematische Unterrichtsgegenstände mit Schularbeiten II (ohne Schularbeiten III); Spezielle Interessen- und Begabungsförderung, Unterrichtsgegenstände mit stärkerer wissensorientierter Ausrichtung III (mit Schularbeiten II); Instrumentalunterricht, gestalterisch-kreative Gegenstände (soweit sie nicht unter die Lehrverpflichtungsgruppe IVa fallen) sowie Verkehrserziehung IV; Unterrichtsgegenstände der Bewegungserziehung sowie musisch-kreative Unterrichtsgegenstände IVa; Unterrichtsgegenstände mit starker praxisbezogener Ausrichtung und hohem Übungsanteil, Gegenstände wie Darstellendes Spiel, Schach, Chor, Spielmusik, Maschinschreiben und Kurzschrift V; hauswirtschaftliche Unterrichtsgegenstände VI. Bei der Kombination von Pflichtgegenständen richtet sich die Einstufung nach dem überwiegenden Anteil.
@@ -10901,7 +11119,7 @@ ________________
 2a) In der 1. und 2. Klasse Technisches und Textiles Werken als alternativer Pflichtgegenstand mit zehn Wochenstunden, in der 3. und 4. Klasse nur Technisches Werken mit insgesamt zehn Wochenstunden.
 3) Kann auch geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden.
 4) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
-5) Kann (teilweise) integriert in den Unterricht von Pflichtgegenständen geführt werden, wobei 1 Wochenstunde 32 integrierten Jahresstunden entspricht (1. bis 4. Klasse 0 oder 32 oder 64 Jahresstunden). Die über 2 Wochenstunden hinausgehenden 1 oder 2 Wochenstunden sind nach dem schulautonomen Vertiefungslehrstoff zu unterrichten.
+(Anm.: Fußnote 5) aufgehoben durch Art. 2 Z 24, BGBl. II Nr. 267/2022)
 Freigegenstände, unverbindliche Übungen, Förderunterricht:
 Wie Anlage A.
 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
@@ -10915,24 +11133,24 @@ Wie Anlage A.
 | Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | 7 | (III) |
 | Mathematik | 4 | 4 | 3 | 3 | 14 | (II) 1) |
 | Geometrisches Zeichnen | - | - | - | 2 | 2 | (III) |
+| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 | III |
 | Biologie und Umweltkunde | 3 | 4 | - | - | 7 | III |
 | Chemie | - | - | 3 | - | 3 | (III) |
 | Physik | - | 1 | 2 | 2 | 5 | (III) |
 | Musikerziehung | 2 | 2 | 2 | 1 | 7 | (IVa) |
 | Bildnerische Erziehung | 2 | 2 | 2 | 2 | 8 | (IVa) |
-| Technisches Werken 2) | /Dokumente/Bundesnormen/NOR40234975/image001.png | 5 | 5 | 4 | 6 | 10+10 | IV |
+| Technisches Werken 2) | /Dokumente/Bundesnormen/NOR40245358/hauptdokument.img2is.png | 5 | 5 | 4 | 6 | 10+10 | IV |
 | Textiles Werken 2) | - | - |
 | Bewegung und Sport | 4 | 4 | 3 | 3 | 13 | (IVa) |
 | Verbindliche Übung |
 | Berufsorientierung | x 3) | x 3) | III 4) |
-| Digitale Grundbildung | - | x | x | - | x5) | III4) |
-| Gesamtwochenstundenzahl | 34 | 35 | 35 | 35 | 139 |
+| Gesamtwochenstundenzahl | 35 | 36 | 36 | 36 | 143 |
 _________________
 1) Im Falle einer Teilung gemäß § 6 Abs. 1 Z 14 der Eröffnungs- und Teilungszahlenverordnung, BGBl. Nr. 86/1981, in der jeweils geltenden Fassung, während der Einstiegsphase gebührt für die wegen der Teilung anfallenden zusätzlichen Lehrerstunden Lehrverpflichtungsgruppe III.
 2) In der 1. und 2. Klasse als alternativer Pflichtgegenstand.
 3) In der 3. und 4. Klasse je 32 Jahresstunden integriert in den Unterricht von Pflichtgegenständen.
 4) Bei integrativer Führung: Wie der jeweilige Pflichtgegenstand.
-5) In der 2. und 3. Klasse integriert in den Unterricht von Pflichtgegenständen im Ausmaß von je 32 Jahresstunden. Der schulautonome Vertiefungslehrstoff findet keine Anwendung.
+(Anm.: Fußnote 5) aufgehoben durch Art. 2 Z 27, BGBl. II Nr. 267/2022)
 Freigegenstände, unverbindliche Übungen, Förderunterricht:
 Wie Anlage A.
 3. Deutschförderklassen (Unterstufe)
@@ -10963,11 +11181,11 @@ _______________________
 | Darstellende Geometrie | - | - | - | 1 | 3 | 4 | (II) |
 | Psychologie und Philosophie | - | - | - | 2 | 2 | 4 | III |
 | Informatik | 2 | - | - | - | - | 2 | II |
-| Musikerziehung | /Dokumente/Bundesnormen/NOR40234975/image001.png | - | 2 *) | 2 *) | 2 *) | 2 *) | 8 | (IVa) |
+| Musikerziehung | /Dokumente/Bundesnormen/NOR40245358/hauptdokument.img3is.png | - | 2 *) | 2 *) | 2 *) | 2 *) | 8 | (IVa) |
 | Bildnerische Erziehung |
 | Bewegung und Sport | 2 | 2 | 2 | 2 | 2 | 10 | (IVa) |
 | Summe der Pflichtgegenstände | 24 | 27 | 25 | 18 | 28 | 122 |
-| /Dokumente/Bundesnormen/NOR40234975/image002.png |
+| /Dokumente/Bundesnormen/NOR40245358/hauptdokument.img4is.png |
 | b) Wahlpflichtgegenstände | 8 | 8 |
 **Gesamtwochenstundenzahl a) + b) 130**
 _______________________
