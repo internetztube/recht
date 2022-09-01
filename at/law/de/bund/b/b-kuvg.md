@@ -129,7 +129,7 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 
 **Ausnahmen von der Unfallversicherung**
 § 3. Von der Unfallversicherung sind ausgenommen:
-(Anm.: Z 1 aufgehoben durch Art. 4 Z 13, BGBl. I Nr. 100/2018)
+- 1. Personen, die Sonderwochengeld nach § 163 ASVG beziehen;
 - 2. Personen, denen bei einem Dienstunfall oder einer Berufskrankheit Anspruch auf Leistungen zusteht, die den Leistungen der Unfallversicherung nach diesem Bundesgesetz mindestens gleichwertig sind, sofern dieser Anspruch auf einem der in § 1 bezeichneten Dienstverhältnisse oder auf einer der dort bezeichneten Funktionen beruht. Die Gleichwertigkeit ist als gegeben anzunehmen, wenn die Leistungsansprüche auf einer landesgesetzlichen Regelung über Unfallfürsorge beruhen. Andernfalls entscheidet das Bundesministerium für soziale Verwaltung über die Gleichwertigkeit, wobei die Gesamtansprüche mit Rücksicht auf den besonderen Personenkreis nach Billigkeit zu veranschlagen sind.
 - 3. Personen, die Anspruch auf eine Pensionsleistung bzw. auf Übergangsgeld der in § 1 Abs. 1 Z 7, 12, 14 lit. b, 18, 29, 30, 33, 34 lit. c und 36 bezeichneten Art haben, sowie die im § 2 Abs. 1 Z 8 bezeichneten Personen;
 - 4. Personen, die Anspruch auf einen Emeritierungsbezug haben;
@@ -155,7 +155,8 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 - 6. bei den im § 1 Abs. 1 Z 20 genannten Pflichtversicherten mit dem Tag, ab dem das Kinderbetreuungsgeld gebührt oder nur deshalb nicht gebührt, weil der Anspruch nach § 6 Abs. 1 Z 1 KBGG ruht;
 - 7. bei den im § 1 Abs. 1 Z 24 genannten Pflichtversicherten mit dem Tag, ab dem der Familienzeitbonus gebührt;
 - 8. bei den in § 1 Abs. 1 Z 38 genannten Versicherten mit dem Tag des Beginnes des Lehrverhältnisses;
-- 9. bei den in § 1 Abs. 6 genannten Versicherten mit dem Tag des Beginnes der Beschäftigung bzw. im Fall der Erlassung eines Bescheides nach § 410 Abs. 1 Z 8 ASVG mit dem Tag der Erlassung dieses Bescheides.
+- 9. bei den in § 1 Abs. 6 genannten Versicherten mit dem Tag des Beginnes der Beschäftigung bzw. im Fall der Erlassung eines Bescheides nach § 410 Abs. 1 Z 8 ASVG mit dem Tag der Erlassung dieses Bescheides;
+- 10. bei den im § 1 Abs. 1 Z 40 genannten Pflichtversicherten mit dem Tag, ab dem das Sonderwochengeld gebührt.
 (2) Die Aufnahme in ein öffentlich-rechtliches Dienstverhältnis im Anschluß an eine Pflichtversicherung nach dem Allgemeinen Sozialversicherungsgesetz wird hinsichtlich der Kranken- und Unfallversicherung mit dem Tag des Dienstantrittes wirksam.
 (3) Nach Wegfall eines Ausnahmegrundes nach den §§ 2 und 3 beziehungsweise nach dem Ende des Urlaubes gegen Einstellung der Bezüge, der die Unterbrechung der Krankenversicherung bewirkt (§ 7), beginnt die Versicherung mit dem dem Wegfall des Ausnahme(Unterbrechungs)grundes folgenden Tag. Abweichend davon beginnt die Versicherung nach Wegfall des Ausnahmegrundes nach § 2 Abs. 1 Z 5 mit dem Tag des Wegfalles dieses Ausnahmegrundes.
 
@@ -171,7 +172,8 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 - 5. bei den im § 1 Abs. 1 Z 20 genannten Pflichtversicherten mit Ablauf des Kalendertages, für den letztmalig Kinderbetreuungsgeld gebührt;
 - 6. bei den in § 1 Abs. 1 Z 24 genannten Pflichtversicherten mit Ablauf des Kalendertages, für den letztmalig der Familienzeitbonus gebührt;
 - 7. bei den in § 1 Abs. 1 Z 38 genannten Versicherten mit dem Ende des Lehrverhältnisses;
-- 8. bei den in § 1 Abs. 6 genannten Versicherten mit dem Ende des Beschäftigungsverhältnisses.
+- 8. bei den in § 1 Abs. 6 genannten Versicherten mit dem Ende des Beschäftigungsverhältnisses;
+- 9. bei den in § 1 Abs. 1 Z 40 genannten Pflichtversicherten mit Ablauf des Kalendertages, für den letztmalig Sonderwochengeld gebührt.
 (2) Die Unfallversicherung endet bei den in § 1 Abs. 1 Z. 1 und 2 genannten Versicherten überdies mit dem Tag des Wirksamwerdens der Versetzung oder des Übertrittes in den Ruhestand.
 (3) Bei den in § 1 Abs. 1 Z. 8 bis 11 genannten Versicherten bleibt die Versicherung auch nach Beendigung der die Versicherung begründenden Tätigkeit für die Zeit weiterbestehen, für die auf Grund dieser Tätigkeit eine Entschädigung weiter gewährt wird. Bei den in § 1 Abs. 1 Z 8 und 9 genannten Versicherten bleibt die Versicherung auch nach der Beendigung der die Versicherung begründenden Tätigkeit bis zum Ende des betreffenden Monats dann weiterbestehen, wenn ihnen oder ihren Hinterbliebenen ab Beginn des folgenden Monats auf Grund dieser Tätigkeit Ruhe- oder Versorgungsbezüge gebühren.
 (4) Abweichend von Abs. 1 Z 1 endet die Versicherung bei den in § 1 Abs. 1 Z 17 genannten Versicherten erst mit dem Ende des Entgeltanspruches, wenn der Zeitpunkt, in dem der Anspruch auf Entgelt endet, nicht mit dem Zeitpunkt des Endes des Dienstverhältnisses zusammenfällt.
@@ -1332,12 +1334,12 @@ Anspruchsberechtigung während der Dauer der Versicherung und nach dem Ausscheid
 Satzungsermächtigung über das Verfahren zur Feststellung des Versicherungsfalles bei Arbeitsunfähigkeit infolge Krankheit gemäß § 131 Abs. 2 erster Satz,
 Jugendlichenuntersuchungen gemäß § 132a,
 Dauer der Krankenbehandlung gemäß § 134,
-Krankengeld gemäß den §§ 138 bis 143, Rehabilitationsgeld gemäß § 143a und Wiedereingliederungsgeld gemäß § 143d und
-Wochengeld gemäß den §§ 162 sowie 165 bis 168.
+Krankengeld gemäß den §§ 138 bis 143, Rehabilitationsgeld gemäß § 143a und Wiedereingliederungsgeld gemäß § 143d sowie
+Wochen- und Sonderwochengeld gemäß den §§ 162, 163 sowie 165 bis 168.
 (2) Für Selbstversicherte nach § 7a Abs. 2 Z 1 mit Ausnahme der in § 1 Abs. 1 Z 5 genannten Personen ist Abs. 1 mit der Maßgabe anzuwenden, dass der Höhe nach Krankengeld nach § 141 Abs. 5 ASVG und Wochengeld nach § 162 Abs. 3a Z 1 ASVG gebührt.
 (3) Auf Personen nach § 1 Abs. 1 Z 20 sind die Bestimmungen über das Wochengeld nach den §§ 162 bis 168 ASVG anzuwenden.
-(4) Auf Personen nach § 1 Abs. 1 Z 34 lit. a und b und 35 sind die Bestimmungen über das Krankengeld nach den §§ 138 bis 143 ASVG, über das Wochengeld nach den §§ 162 bis 168 ASVG sowie hinsichtlich dieser Ansprüche die Bestimmungen des Abschnittes VI des Ersten Teiles und Abschnitt I des Zweiten Teiles des ASVG anzuwenden.
-(5) Auf Personen nach § 1 Abs. 1 Z 5, sofern es sich um Bedienstete der ehemaligen Versicherungsanstalt der österreichischen Eisenbahnen handelt, sind die Bestimmungen über das Krankengeld nach den §§ 138 bis 143, das Rehabilitationsgeld nach § 143a, das Wiedereingliederungsgeld nach § 143d und das Wochengeld nach den §§ 162 bis 168 ASVG anzuwenden.
+(4) Auf Personen nach § 1 Abs. 1 Z 34 lit. a und b und 35 sind die Bestimmungen über das Krankengeld nach den §§ 138 bis 143 ASVG, über das Wochen- und Sonderwochengeld nach den §§ 162 bis 168 ASVG sowie hinsichtlich dieser Ansprüche die Bestimmungen des Abschnittes VI des Ersten Teiles und Abschnitt I des Zweiten Teiles des ASVG anzuwenden.
+(5) Auf Personen nach § 1 Abs. 1 Z 5, sofern es sich um Bedienstete der ehemaligen Versicherungsanstalt der österreichischen Eisenbahnen handelt, sind die Bestimmungen über das Krankengeld nach den §§ 138 bis 143, das Rehabilitationsgeld nach § 143a, das Wiedereingliederungsgeld nach § 143d und das Wochen- und Sonderwochengeld nach den §§ 162 bis 168 ASVG anzuwenden.
 (________________
 Anm. 1: Art. 4 Z 70 der Novelle BGBl. I Nr. 100/2018 lautet: „In der Überschrift zum 3. Unterabschnitt des Abschnittes II des Zweiten Teiles wird der Ausdruck „§ 1 Abs. 1 Z 17 bis 24“ durch den Ausdruck „§ 1 Abs. 1 Z 17 bis 33, 37 und 38 sowie Abs. 6“ ersetzt.“. Der zu ersetzende Ausdruck lautet richtig: „§ 1 Abs. 1 Z 17 bis 23“.
 
