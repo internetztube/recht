@@ -18,46 +18,56 @@ language_status: "official"
 § 1. Diese Verordnung legt gemäß § 3 Abs. 1 Ingenieurgesetz 2017 die technischen und gewerblichen Fachrichtungen gemäß § 2 Z 1 lit. a Ingenieurgesetz 2017 sowie Tätigkeiten, die als Praxistätigkeit auf technischem Gebiet anzurechnen sind, für die Erlangung der Qualifikationsbezeichnung „Ingenieur“ bzw. „Ingenieurin“ fest.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40191644","since":"2017-05-01"} -->
+<!-- {"label":"§ 2","id":"NOR40246786","since":"2022-09-01","amended_by":"BGBl. II Nr. 310/2022"} -->
 
-§ 2. Folgende technische und gewerbliche Fachrichtungen für Reife- und Diplomprüfungen sind im Zertifizierungsverfahren anzuerkennen:
-- 1. Chemie/Lebensmittel:
+§ 2. Folgende technische und gewerbliche Fachrichtungen für Reife- und Diplomprüfungen und Diplomprüfungen sind im Zertifizierungsverfahren anzuerkennen:
+- 1. Bautechnik
+  - a) Bautechnik
+  - b) Ofenbautechnik
+- 2. Chemie/Lebensmittel
   - a) Chemie
   - b) Chemieingenieure
   - c) Chemieingenieurwesen
   - d) Lebensmitteltechnologie
   - e) Lebensmitteltechnologie – Getreide- und Biotechnologie
   - f) Lebensmitteltechnologie – Lebensmittelsicherheit
-- 2. Elektrotechnik/Elektronik:
+- 3. Elektrotechnik/Elektronik
   - a) Biomedizin und Gesundheitstechnik
   - b) Elektronik
   - c) Elektronik und Technische Informatik
-  - d) Elektrotechnik
-- 3. Informatik/Informationstechnologie:
+  - d) Optometrie
+  - e) Elektrotechnik
+  - f) Erneuerbare Energie, Umwelt und Nachhaltigkeit
+  - g) Technik in Medizin, Life Science und Sport
+- 4. Informatik/Informationstechnologie
   - a) EDV und Organisation
   - b) Informatik
   - c) Informationstechnologie
   - d) eGovernment und eHealth
-- 4. Druck:
+- 5. Druck
   - a) Medientechnik und Medienmanagement – Ausbildungszweig Druck- und Medientechnik
   - b) Medieningenieure und Printtechnologie
   - c) Medieningenieure und Printmanagement
-- 5. Maschinenbau/Mechatronik/Kunststofftechnik:
+- 6. Maschinenbau/Mechatronik/Kunststofftechnik
   - a) Kunststofftechnik
   - b) Kunststoff- und Umwelttechnik
   - c) Maschinenbau
   - d) Maschineningenieurwesen
   - e) Mechatronik
-- 6. Werkstoffe:
+  - f) Gebäudetechnik
+  - g) Flugtechnik
+  - h) Aviation Technology
+- 7. Werkstoffe
   - a) Metallische Werkstofftechnik
   - b) Metallurgie und Umwelttechnik
   - c) Rohstofftechnik
   - d) Werkstoffingenieurwesen
   - e) Werkstofftechnik
-- 7. Innenarchitektur/Holz:
+d) Material- und Umwelttechnologie
+- 8. Innenarchitektur/Holz
   - a) Innenraumgestaltung und Holztechnik
   - b) Innenarchitektur und Holztechnologien
-- 8. Wirtschaftsingenieure und Wirtschaftsingenieurinnen:
+- 9. Wirtschaftsingenieure und Wirtschaftsingenieurinnen
   - a) Betriebsmanagement
   - b) Technisches Management
   - c) Wirtschaftsingenieure-Bekleidungstechnik
@@ -65,17 +75,13 @@ language_status: "official"
   - e) Wirtschaftsingenieure-Holztechnik
   - f) Wirtschaftsingenieure-Logistik
   - g) Wirtschaftsingenieure-Maschinenbau
-  - h) Wirtschaftsingenieure-Technisches Management
-  - i) Wirtschaftsingenieure-Textiltechnik
-  - j) Wirtschaftsingenieure-Rohstoff- und Energietechnik
-  - k) Wirtschaftsingenieure-Informationstechnologie und Smart Production
-  - l) Wirtschaftsingenieurwesen
-- 9. Sonstige Fachrichtungen:
-  - a) Bautechnik
-  - b) Flugtechnik
-  - c) Gebäudetechnik
-  - d) Ofenbautechnik
-  - e) Optometrie
+  - h) Industrial Engineering and Management
+  - i) Wirtschaftsingenieure-Technisches Management
+  - j) Wirtschaftsingenieure-Textiltechnik
+  - k) Wirtschaftsingenieure-Rohstoff- und Energietechnik
+  - l) Wirtschaftsingenieure-Informationstechnologie und Smart Production
+  - m) Wirtschaftsingenieure-Produktmanagement und Future Tecs
+  - n) Wirtschaftsingenieurwesen
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40246787","since":"2022-08-24","amended_by":"BGBl. II Nr. 310/2022"} -->
