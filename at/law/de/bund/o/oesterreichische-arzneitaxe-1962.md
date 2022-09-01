@@ -358,7 +358,7 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 - 23. Die Zusatzvergütung für die Abgabe psychotroper Substanzen in Teilmengen nach Z 16 lit h für PatientInnen, die an einem Substitutionsprogramm teilnehmen, darf von Apotheken den in Überschrift zu Abschnitt III angeführten Beziehern nur dann in Rechnung gestellt werden, wenn auf dem Rezept ein Sichtvermerk angebracht ist, womit dokumentiert ist, dass eine Bewilligung gemäß Heilmittel-BuK-VO BGBl. II Nr. 473/2004 idgF für die Kostenübernahme der jeweiligen psychotropen Substanz und deren Auseinzeln eingeholt wurde.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40244907","since":"2022-07-01","amended_by":"BGBl. II Nr. 232/2022"} -->
+<!-- {"label":"Anl. 2","id":"NOR40246967","since":"2022-09-01","amended_by":"BGBl. II Nr. 331/2022"} -->
 
 | Anlage B |
 | Arzneimittel | Gramm | Cent |
@@ -544,7 +544,7 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Catechu *) | 10 | 88 |
 | Cayennepfeffer | 10 | 39 |
 | Cayennepfeffer (pulv.) | 10 | 39 |
-| Cayennepfefferdickextr./Eingest. Aceton | 1 | 176 |
+| Cayennepfefferdickextr./Eingest. Aceton | 1 | 197 |
 | Cayennepfeffertinktur / Eingestellte | 10 | 163 |
 | Cedernholzöl *) | 10 | 318 |
 | Celluloseacetatphthalat | 1 |
