@@ -102,16 +102,21 @@ des Schülers, seiner Eltern und seines Ehegatten oder eingetragenen Partners.
 (6) Einkünfte aus Erwerbstätigkeit eines Schülers sowie seines Ehegatten oder eingetragenen Partners sind zur Beurteilung der Bedürftigkeit nicht heranzuziehen, wenn vor der ersten Zuerkennung von Schul- oder Heimbeihilfe (einschließlich Fahrtkostenbeihilfe) die Berufstätigkeit zur Aufnahme oder Intensivierung des Schulbesuches für mindestens ein Jahr aufgegeben wurde. Steuerfreie Einkünfte gemäß § 5 Z 1 und 3 sind zur Beurteilung der Bedürftigkeit nicht heranzuziehen, wenn ab der Zuerkennung von Schul- oder Heimbeihilfe (einschließlich Fahrtkostenbeihilfe) mindestens ein Jahr kein Einkommen mehr bezogen wird.
 
 ## Art. 2 § 4
-<!-- {"label":"Art. 2 § 4","id":"NOR40238989","since":"2021-09-01","amended_by":"BGBl. I Nr. 202/2021"} -->
+<!-- {"label":"Art. 2 § 4","id":"NOR40247489","since":"2022-09-01","amended_by":"BGBl. I Nr. 161/2022"} -->
 
 **Einkommen**
 § 4. (1) Einkommen im Sinne dieses Bundesgesetzes ist das Einkommen gemäß § 2 Abs. 2 EStG 1988 zuzüglich der Hinzurechnungen (§ 5) und des Pauschalierungsausgleiches (§ 6).
 (2) Sind im Einkommen lohnsteuerpflichtige Einkünfte enthalten, so sind bei der Ermittlung des Einkommens nach Abs. 1 jene lohnsteuerpflichtigen Einkünfte anzusetzen, die in dem der Antragstellung vorangegangenen Kalenderjahr zugeflossen sind. Eine Hinzurechnung derartiger Einkünfte hat auch dann zu erfolgen, wenn zwar nicht im zuletzt veranlagten, jedoch in dem der Antragstellung vorangegangenen Kalenderjahr lohnsteuerpflichtige Einkünfte zugeflossen sind. Dies gilt sinngemäß auch für steuerfreie Bezüge gemäß § 5 Z 1 und 3.
 (3) Haben Personen, deren Einkommen für die Beurteilung der Bedürftigkeit maßgeblich ist, im Inland weder einen Wohnsitz noch ihren gewöhnlichen Aufenthalt oder genießen sie in Österreich auf Grund eines völkerrechtlichen Vertrages oder auf Grund des Bundesgesetzes, BGBl. Nr. 677/1977, über die Einräumung von Privilegien und Immunitäten an internationale Organisationen Befreiung von der Einkommensteuer, so ist das Einkommen zu schätzen.
 § 184 der Bundesabgabenordnung, BGBl. Nr. 194/1961, ist dabei sinngemäß anzuwenden.
-(4) Bei der Feststellung des Einkommens haben bis zum Höchstausmaß von insgesamt 5 015 Euro jährlich außer Betracht zu bleiben:
+(4) Bei der Feststellung des Einkommens haben bis zum Höchstausmaß von insgesamt 5 618 (Anm. 1) Euro jährlich außer Betracht zu bleiben:
 - 1. Einkünfte von Schülern und Studenten aus Ferialarbeit; darunter sind Tätigkeiten, die ausschließlich während der Ferien erfolgen, sowie Tätigkeiten, die überwiegend während der Hauptferien, keinesfalls jedoch länger als zwei Wochen außerhalb der Hauptferien, durchgeführt werden, zu verstehen;
 - 2. Studienbeihilfen und Stipendien aller Art, wenn die Gewährung mit keiner Verpflichtung zu einer Gegenleistung verbunden ist.
+(__________________
+Anm. 1: gemäß BGBl. II Nr. 268/2023 ab 1.9.2023: 5 944,00 €
+gemäß BGBl. II Nr. 237/2024 ab 1.9.2024: 6 521,00 €
+gemäß BGBl. II Nr. 181/2025 ab 1.9.2025: 6 821,00 €
+gemäß BGBl. II Nr. 305/2026 ab 1.9.2026: 7 005,00 €)
 
 ## Art. 2 § 5
 <!-- {"label":"Art. 2 § 5","id":"NOR12128491","since":"1999-09-01","amended_by":"BGBl. I Nr. 54/1999"} -->
@@ -132,31 +137,49 @@ des Schülers, seiner Eltern und seines Ehegatten oder eingetragenen Partners.
 - 3. bei Einkünften aus selbständiger Arbeit oder Gewerbebetrieb 10 Prozent dieser Einkünfte.
 
 ## Art. 2 § 9
-<!-- {"label":"Art. 2 § 9","id":"NOR40238990","since":"2021-09-01","amended_by":"BGBl. I Nr. 202/2021"} -->
+<!-- {"label":"Art. 2 § 9","id":"NOR40247490","since":"2022-09-01","amended_by":"BGBl. I Nr. 161/2022"} -->
 
 **Schulbeihilfe**
 § 9. (1) Schulbeihilfe gebührt nach Maßgabe dieses Bundesgesetzes für den Besuch einer mittleren oder höheren Schule ab der 10. Schulstufe oder von in Semester gegliederten Sonderformen als ordentlicher Schüler oder einer Schule für medizinische Assistenzberufe im Rahmen einer Ausbildung in der medizinischen Fachassistenz.
-(1a) Bei der Berechnung der Höhe der Schulbeihilfe ist von einem jährlichen Grundbetrag von 1 356 Euro auszugehen.
+(1a) Bei der Berechnung der Höhe der Schulbeihilfe ist von einem jährlichen Grundbetrag von 1 520 (Anm. 1) Euro auszugehen.
 (2) Der Grundbetrag erhöht oder vermindert sich nach Maßgabe des § 12.
 (3) Schulbeihilfen sind jeweils auf volle Euro zu runden. Beträge von weniger als 50 Cent sind dabei zu vernachlässigen und Beträge von 50 Cent und mehr auf volle Euro aufzurunden.
 (Anm.: Abs. 4 aufgehoben durch BGBl. Nr. 640/1994)
 (5) Sofern im Unterrichtsjahr nicht während zehn Monaten Unterricht erteilt wird, gebührt die Schulbeihilfe nur in der Höhe, die dem Verhältnis der Zahl der Monate, in denen Unterricht erteilt wird, zu zehn Monaten entspricht; hiebei sind Monate, in denen der Unterricht weniger als die Hälfte des Monats umfaßt, nicht zu berücksichtigen. Diese Bestimmung findet keine Anwendung, wenn das Unterrichtsjahr nur wegen der Ablegung einer Reife-, Reife- und Diplom-, Diplom- oder Abschlußprüfung oder einer Ferialpraxis verkürzt ist.
+(__________________
+Anm. 1: gemäß BGBl. II Nr. 268/2023 ab 1.9.2023: 1 608,00 €
+gemäß BGBl. II Nr. 237/2024 ab 1.9.2024: 1 764,00 €
+gemäß BGBl. II Nr. 181/2025 ab 1.9.2025: 1 845,00 €
+gemäß BGBl. II Nr. 305/2026 ab 1.9.2026: 1 895,00 €)
 
 ## Art. 2 § 10
-<!-- {"label":"Art. 2 § 10","id":"NOR40238991","since":"2021-09-01","amended_by":"BGBl. I Nr. 202/2021"} -->
+<!-- {"label":"Art. 2 § 10","id":"NOR40247491","since":"2022-09-01","amended_by":"BGBl. I Nr. 161/2022"} -->
 
 **Besondere Schulbeihilfe für Schüler höherer Schulen für Berufstätige im Prüfungsstadium**
 § 10. (1) Besondere Schulbeihilfe gebührt Studierenden an höheren Schulen (einschließlich deren Sonderformen) für Berufstätige, die sich zum Zweck der Vorbereitung auf die abschließende Prüfung gegen Entfall der Bezüge beurlauben lassen oder jede Berufstätigkeit nachweislich einstellen, sofern sie sich durch eine zumindest einjährige Berufstätigkeit selbst erhalten haben.
-(1a) Die besondere Schulbeihilfe beträgt 858 Euro monatlich. Sie erhöht sich bei verheirateten oder in eingetragener Partnerschaft lebenden Schülern, wenn der Ehepartner oder eingetragene Partner keine Einkünfte im Sinne dieses Bundesgesetzes bezieht, um 402 Euro, ferner für jedes Kind, für das der Schüler auf Grund einer gesetzlichen Verpflichtung Unterhalt leistet, um 152 Euro.
+(1a) Die besondere Schulbeihilfe beträgt 962 Euro (Anm. 1) monatlich. Sie erhöht sich bei verheirateten oder in eingetragener Partnerschaft lebenden Schülern, wenn der Ehepartner oder eingetragene Partner keine Einkünfte im Sinne dieses Bundesgesetzes bezieht, um 450 Euro (Anm. 2), ferner für jedes Kind, für das der Schüler auf Grund einer gesetzlichen Verpflichtung Unterhalt leistet, um 170 Euro (Anm. 3).
 (1b) Die besondere Schulbeihilfe gebührt für sechs Monate, während derer keine Berufstätigkeit ausgeübt wird.
 (2) Die Berechnung der besonderen Schulbeihilfe nach Wochen ist zulässig, wobei 4,3 Wochen als Monat zählen.
 (3) Die besondere Schulbeihilfe ist auf Antrag in Teilbeträgen zu gewähren, sofern die Prüfungsvorschrift die Ablegung der mündlichen Reifeprüfung in Teilen zu verschiedenen Terminen vorsieht.
 (4) Auf die nach Abs. 1 bis 1b zustehende besondere Schulbeihilfe ist ein für den gleichen Monat allenfalls zustehender Anspruch auf Schulbeihilfe gemäß § 9 anzurechnen.
 (5) Erhält der Schüler eine Leistung auf Grund des Arbeitsmarktförderungsgesetzes oder des Arbeitslosenversicherungsgesetzes 1977, so vermindert sich die besondere Schulbeihilfe um jenen Betrag, der sich durch den Abzug der Hälfte der nach Abs. 1 bis 1b zustehenden besonderen Schulbeihilfe von den Leistungen auf Grund des Arbeitsmarktförderungsgesetzes oder des Arbeitslosenversicherungsgesetzes 1977 für den selben Zeitraum ergibt.
 (6) Erhält der Schüler Waisenpension, so vermindert sich die besondere Schulbeihilfe um die Höhe der Waisenpension, die für denselben Zeitraum bezogen wird.
+(__________________
+Anm. 1: gemäß BGBl. II Nr. 268/2023 ab 1.9.2023: 1 018,00 €
+gemäß BGBl. II Nr. 237/2024 ab 1.9.2024: 1 117,00 €
+gemäß BGBl. II Nr. 181/2025 ab 1.9.2025: 1 168,00 €
+gemäß BGBl. II Nr. 305/2026 ab 1.9.2026: 1 200,00 €
+Anm. 2: ab 1.9.2023: 476,00 €
+ab 1.9.2024: 522,00 €
+ab 1.9.2025: 546,00 €
+ab 1.9.2026: 561,00 €
+Anm. 3: ab 1.9.2023: 180,00 €
+ab 1.9.2024: 197,00 €
+ab 1.9.2025: 206,00 €
+ab 1.9.2026: 212,00 €)
 
 ## Art. 2 § 11
-<!-- {"label":"Art. 2 § 11","id":"NOR40238992","since":"2021-09-01","amended_by":"BGBl. I Nr. 202/2021"} -->
+<!-- {"label":"Art. 2 § 11","id":"NOR40247492","since":"2022-09-01","amended_by":"BGBl. I Nr. 161/2022"} -->
 
 **Heimbeihilfe**
 § 11. (1) Heimbeihilfe gebührt nach Maßgabe dieses Bundesgesetzes für den Besuch einer Polytechnischen Schule, einer Sonderschule oder einer mittleren oder höheren Schule ab der 9. Schulstufe als ordentlicher Schüler sowie für den Besuch einer in § 9 Abs. 1 genannten Schule als ordentlicher Schüler, wenn der Schulbesuch außerhalb des Wohnortes der Eltern erfolgt, weil
@@ -165,59 +188,69 @@ des Schülers, seiner Eltern und seines Ehegatten oder eingetragenen Partners.
 - 3. sie auf Grund des § 123 des Fortgesetzes 1975 in dem mit einer Forstfachschule verbundenen Schülerheim untergebracht sind oder
 - 4. sie wegen des Besuches einer land- oder forstwirtschaftlichen Schule gesetzlich verpflichtet sind, in einem mit der Schule verbundenen Schülerheim zu wohnen.
 An die Stelle des Wohnortes der Eltern tritt bei Halbwaisen der Wohnort eines Elternteils, bei Vollwaisen der Wohnort sonstiger Unterhaltsverpflichteter und bei Vollwaisen ohne Unterhaltsverpflichteten der eigener gewöhnliche Wohnort.
-(2) Bei der Berechnung der Höhe der Heimbeihilfe ist von einem jährlichen Grundbetrag von 1 656 Euro auszugehen.
+(2) Bei der Berechnung der Höhe der Heimbeihilfe ist von einem jährlichen Grundbetrag von 1 856 Euro (Anm. 1) auszugehen.
 (3) Der Grundbetrag erhöht oder vermindert sich nach Maßgabe des § 12.
 (4) Heimbeihilfen sind jeweils auf volle Euro zu runden. Beträge von weniger als 50 Cent sind dabei zu vernachlässigen und Beträge von 50 Cent und mehr auf volle Euro aufzurunden.
 (Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 640/1994)
 (6) Sofern im Unterrichtsjahr nicht während zehn Monaten Unterricht erteilt wird, gebührt die Heimbeihilfe nur in der Höhe, die dem Verhältnis der Zahl der Monate, in denen Unterricht erteilt wird, zu zehn Monaten entspricht; hiebei sind Monate, in denen der Unterricht weniger als die Hälfte des Monats umfaßt, nicht zu berücksichtigen. Diese Bestimmung findet keine Anwendung, wenn das Unterrichtsjahr nur wegen der Ablegung einer Reife-, Reife- und Diplom-, Diplom- oder Abschlußprüfung oder einer Ferialpraxis verkürzt ist.
+(__________________
+Anm. 1: gemäß BGBl. II Nr. 268/2023 ab 1.9.2023: 1 964,00 €
+gemäß BGBl. II Nr. 237/2024 ab 1.9.2024: 2 155,00 €)
+gemäß BGBl. II Nr. 181/2025 ab 1.9.2025: 2 254,00 €
+gemäß BGBl. II Nr. 305/2026 ab 1.9.2026: 2 315,00 €)
 
 ## Art. 2 § 11a
-<!-- {"label":"Art. 2 § 11a","id":"NOR40238993","since":"2021-09-01","amended_by":"BGBl. I Nr. 202/2021"} -->
+<!-- {"label":"Art. 2 § 11a","id":"NOR40247493","since":"2022-09-01","amended_by":"BGBl. I Nr. 161/2022"} -->
 
 **Fahrtkostenbeihilfe**
-§ 11a. (1) Bezieher von Heimbeihilfen haben Anspruch auf eine Fahrtkostenbeihilfe von 126 Euro.
+§ 11a. (1) Bezieher von Heimbeihilfen haben Anspruch auf eine Fahrtkostenbeihilfe von 142 Euro (Anm. 1).
 (2) § 11 Abs. 6 findet Anwendung.
+(__________________
+Anm. 1: gemäß BGBl. II Nr. 268/2023 ab 1.9.2023: 150,00 €
+gemäß BGBl. II Nr. 237/2024 ab 1.9.2024: 165,00 €
+gemäß BGBl. II Nr. 181/2025 ab 1.9.2025: 173,00 €
+gemäß BGBl. II Nr. 305/2026 ab 1.9.2026: 178,00 €)
 
 ## Art. 2 § 12
-<!-- {"label":"Art. 2 § 12","id":"NOR40238994","since":"2021-09-01","amended_by":"BGBl. I Nr. 202/2021"} -->
+<!-- {"label":"Art. 2 § 12","id":"NOR40247494","since":"2022-09-01","amended_by":"BGBl. I Nr. 161/2022"} -->
 
 **Erhöhung und Verminderung der Grundbeträge für die Schulbeihilfe und die Heimbeihilfe**
 § 12. (1) Die Grundbeträge für die Schul- und Heimbeihilfe erhöhen oder vermindern sich nach Maßgabe der Abs. 2 bis 8; steht nur die Schulbeihilfe oder nur die Heimbeihilfe zu, erhöht bzw. vermindert sich der jeweilige Grundbetrag nur um die Hälfte der sich aus den Abs. 2 bis 8 ergebenden Beträge.
-(2) Die Grundbeträge für die Schul- und Heimbeihilfe erhöhen sich um insgesamt 1 406 Euro, wenn
+(2) Die Grundbeträge für die Schul- und Heimbeihilfe erhöhen sich um insgesamt 1 576 Euro, wenn
 - 1. die leiblichen Eltern (Wahleltern) des Schülers verstorben sind oder
 - 2. der Schüler eine unter § 9 Abs. 1 bzw. unter § 11 Abs. 1 fallende Schule besucht und sich vor der ersten Zuerkennung einer Schul- oder Heimbeihilfe durch eigene Einkünfte im Sinne dieses Bundesgesetzes vier Jahre zur Gänze selbst erhalten hat, oder
 - 3. der Studierende eine in Semester gegliederte Sonderform besucht und sich durch eigene Einkünfte im Sinne dieses Bundesgesetzes zur Gänze selbst erhält oder einen Präsenz-, Ausbildungs- oder Zivildienst leistet oder
 - 4. der Schüler verheiratet ist oder in eingetragener Partnerschaft lebt und weder mit einem leiblichen Elternteil (Wahlelternteil) noch mit einem leiblichen Elternteil (Wahlelternteil) seines Ehepartners oder eingetragenen Partners im gemeinsamen Haushalt lebt.
 Zeiten eines Präsenz-, Ausbildungs- oder Zivildienstes sind für die Dauer des Selbsterhaltes gemäß Z 2 und 3 jedenfalls zu berücksichtigen.
-(3) Die Grundbeträge für die Schul- und Heimbeihilfe erhöhen sich weiters um insgesamt 1 558 Euro, sofern es sich beim Schüler um ein erheblich behindertes Kind im Sinne des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, handelt.
+(3) Die Grundbeträge für die Schul- und Heimbeihilfe erhöhen sich weiters um insgesamt 1 746 Euro, sofern es sich beim Schüler um ein erheblich behindertes Kind im Sinne des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, handelt.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 154/2013)
 (5) Die Grundbeträge für die Schul- und Heimbeihilfe vermindern sich um
 - 1. die gemäß Abs. 6 zu errechnende zumutbare Unterhaltsleistung der leiblichen Eltern (Wahleltern), sofern nicht Abs. 2 Z 2, 3 oder 4 anzuwenden ist;
-- 2. die 2 508 Euro übersteigende Hälfte
+- 2. die 2 810 Euro übersteigende Hälfte
   - a) der Bemessungsgrundlage für ein eigenes Einkommen (einschließlich Waisenpension) des Schülers und/oder
   - b) der auf Grund eines Exekutionstitels gemäß Abs. 7 bestimmten Unterhaltsleistung oder der tatsächlichen Unterhaltsleistung unter Bedachtnahme auf Unterhaltsvorschüsse, die der Schüler erlangt hat oder erlangen könnte (§§ 3 ff. des Unterhaltsvorschußgesetzes, BGBl. Nr. 250/1976);
 - 3. die gemäß Abs. 8 zu errechnende zumutbare Unterhaltsleistung des Ehegatten oder des eingetragenen Partners des Schülers.
 (6) Die zumutbare Unterhaltsleistung der leiblichen Eltern (Wahleltern) beträgt
-| bis zu 7 523 Euro | 0% |
-| für die nächsten 1 505 Euro (bis 9 028 Euro) | 10% |
-| für die nächsten 2 006 Euro (bis 11 034 Euro) | 15% |
-| für die nächsten 2 006 Euro (bis 13 040 Euro) | 20% |
-| über 13 040 Euro | 25% |
+| bis zu 8 426 Euro | 0% |
+| für die nächsten 1 686 Euro (bis 10 112 Euro) | 10% |
+| für die nächsten 2 247 Euro (bis 12 359 Euro) | 15% |
+| für die nächsten 2 247 Euro (bis 14 606 Euro) | 20% |
+| über 14 606 Euro | 25% |
 der Bemessungsgrundlage. Ein negatives Einkommen gemäß § 2 Abs. 2 EStG 1988 des einen Elternteiles (Wahlelternteiles) vermindert das Einkommen des anderen Elternteiles (Wahlelternteiles) nicht. Leben die leiblichen Eltern (Wahleltern) jedoch nicht in Wohngemeinschaft, so beträgt die zumutbare Unterhaltsleistung die Summe der zunächst von jedem Eltern(Wahleltern)teil getrennt zu berechnenden Unterhaltsleistungen; diese Bestimmung findet keine Anwendung, wenn die Voraussetzungen des Abs. 7 zutreffen.
 (7) Sofern die leiblichen Eltern (Wahleltern) nicht in Wohngemeinschaft leben und ein Elternteil (Wahlelternteil) auf Grund eines Exekutionstitels gegenüber dem Schüler zur Unterhaltsleistung verpflichtet ist, entfällt auf Antrag die Berücksichtigung seines Einkommens gemäß Abs. 6 und ist bezüglich dieser Unterhaltsleistung Abs. 5 Z 2 anzuwenden. Einer Unterhaltsleistung im Sinne des ersten Satzes sind ein Vorschuss auf Grund des Unterhaltsvorschussgesetzes sowie ein Antrag auf Festsetzung der Unterhaltsleistung gleich zu halten.
-(8) Als zumutbare Unterhaltsleistung des Ehegatten oder des eingetragenen Partners sind 30 Prozent des 5 116 Euro übersteigenden Teiles der Bemessungsgrundlage anzusehen.
+(8) Als zumutbare Unterhaltsleistung des Ehegatten oder des eingetragenen Partners sind 30 Prozent des 5 730 Euro übersteigenden Teiles der Bemessungsgrundlage anzusehen.
 (9) Als jeweilige Bemessungsgrundlage ist das Einkommen des Schülers, der leiblichen Eltern (Wahleltern) des Schülers, sowie des Ehegatten oder eingetragenen Partners des Schülers gemäß §§ 4 bis 6 abzüglich nachstehender Absetzbeträge für die folgenden Personen, für die entweder der Schüler, einer seiner leiblichen Elternteile (Wahlelternteile) oder sein Ehegatte oder eingetragener Partner kraft Gesetzes Unterhalt leistet, anzusehen:
-- 1. für jede noch nicht schulpflichtige Person 2 930 Euro;
-- 2. für jede schulpflichtige Person bis einschließlich zur 8.Schulstufe 3 580 Euro;
-- 3. für jede Person nach Absolvierung der 8. Schulstufe mit Ausnahme der in Z 4 genannten 4 764 Euro;
-- 4. für jede Person, die nach Absolvierung der 8. Schulstufe eine der im § 9 Abs. 1 bzw. im § 11 Abs. 1 genannten Schulen besucht, wenn die Voraussetzungen des § 11 Abs. 1 zutreffen, sowie für jede Person, die eine der im § 3 des Studienförderungsgesetzes 1992 genannten Anstalten als ordentlicher Hörer (Studierender) besucht oder einem solchen gemäß §§ 4 und 5 des Studienförderungsgesetzes 1992 gleichgestellt ist, 5 960 Euro;
-- 5. für jedes erheblich behinderte Kind im Sinne des Familienlastenausgleichsgesetzes 1967 weitere 2 410 Euro.
-Die Absetzbeträge vermindern sich um das 1 592 Euro übersteigende Einkommen dieser Person. Für den Schüler selbst steht kein Absetzbetrag zu. Für den zweiten Elternteil ist jedenfalls ein Absetzbetrag in der Höhe gemäß Z 3 zu berücksichtigen. Leben die Eltern (Wahleltern) nicht in Wohngemeinschaft und sind beide kraft Gesetzes unterhaltspflichtig, so vermindert jedenfalls die Hälfte der obigen Absetzbeträge das Einkommen jedes Eltern(Wahleltern)teiles. Diese Bestimmung findet im Falle des Abs. 7 bezüglich des zur Unterhaltsleistung Verpflichteten keine Anwendung.
+- 1. für jede noch nicht schulpflichtige Person 3 282 Euro;
+- 2. für jede schulpflichtige Person bis einschließlich zur 8.Schulstufe 4 010 Euro;
+- 3. für jede Person nach Absolvierung der 8. Schulstufe mit Ausnahme der in Z 4 genannten 5 336 Euro;
+- 4. für jede Person, die nach Absolvierung der 8. Schulstufe eine der im § 9 Abs. 1 bzw. im § 11 Abs. 1 genannten Schulen besucht, wenn die Voraussetzungen des § 11 Abs. 1 zutreffen, sowie für jede Person, die eine der im § 3 des Studienförderungsgesetzes 1992 genannten Anstalten als ordentlicher Hörer (Studierender) besucht oder einem solchen gemäß §§ 4 und 5 des Studienförderungsgesetzes 1992 gleichgestellt ist, 6 676 Euro;
+- 5. für jedes erheblich behinderte Kind im Sinne des Familienlastenausgleichsgesetzes 1967 weitere 2 700 Euro.
+Die Absetzbeträge vermindern sich um das 1 944 Euro übersteigende Einkommen dieser Person. Für den Schüler selbst steht kein Absetzbetrag zu. Für den zweiten Elternteil ist jedenfalls ein Absetzbetrag in der Höhe gemäß Z 3 zu berücksichtigen. Leben die Eltern (Wahleltern) nicht in Wohngemeinschaft und sind beide kraft Gesetzes unterhaltspflichtig, so vermindert jedenfalls die Hälfte der obigen Absetzbeträge das Einkommen jedes Eltern(Wahleltern)teiles. Diese Bestimmung findet im Falle des Abs. 7 bezüglich des zur Unterhaltsleistung Verpflichteten keine Anwendung.
 (10) Als Freibeträge sind zu berücksichtigen:
 - 1. bei den Eltern sowie dem Ehegatten oder eingetragenen Partner des Schülers,
-  - a) wenn Einkünfte aus nichtselbständiger Arbeit im Sinne des § 25 Abs. 1 EStG 1988 zur Berechnung herangezogen werden, jeweils 2 156 Euro;
-  - b) wenn nur bei einem Elternteil Einkünfte im Sinne der lit. a herangezogen werden, bei diesem 3 060 Euro;
-- 2. beim Schüler, seinen Eltern und seinem Ehegatten oder eingetragenen Partner, sofern ausschließlich Einkünfte aus nichtselbständiger Arbeit im Sinne des § 25 Abs. 1 EStG 1988 und steuerfreie Bezüge gemäß § 5 Z 1 und 3 zur Berechnung herangezogen werden, jeweils weitere 1 957 Euro.
+  - a) wenn Einkünfte aus nichtselbständiger Arbeit im Sinne des § 25 Abs. 1 EStG 1988 zur Berechnung herangezogen werden, jeweils 2 415 Euro;
+  - b) wenn nur bei einem Elternteil Einkünfte im Sinne der lit. a herangezogen werden, bei diesem 3 427 Euro;
+- 2. beim Schüler, seinen Eltern und seinem Ehegatten oder eingetragenen Partner, sofern ausschließlich Einkünfte aus nichtselbständiger Arbeit im Sinne des § 25 Abs. 1 EStG 1988 und steuerfreie Bezüge gemäß § 5 Z 1 und 3 zur Berechnung herangezogen werden, jeweils weitere 2 192 Euro.
 Die Freibeträge dürfen jedoch die Summe der Einkünfte der jeweiligen Personen aus nichtselbständiger Arbeit im Sinne des § 25 Abs. 1 EStG 1988 nicht überschreiten.
 (Anm.: Abs. 11 aufgehoben durch BGBl. Nr. 640/1994)
 
@@ -309,10 +342,15 @@ Die gemäß Z 1 bis 4 Zuständigen sind Verantwortliche gemäß Art. 4 Z 7 der V
 (BGBl. Nr. 183/1974, Art. I Z 12)
 
 ## Art. 2 § 20a
-<!-- {"label":"Art. 2 § 20a","id":"NOR40238995","since":"2021-09-01","amended_by":"BGBl. I Nr. 202/2021"} -->
+<!-- {"label":"Art. 2 § 20a","id":"NOR40247495","since":"2022-09-01","amended_by":"BGBl. I Nr. 161/2022"} -->
 
 **Außerordentliche Unterstützung**
-§ 20a. Der zuständige Bundesminister kann im Rahmen der Privatwirtschaftsverwaltung außerordentliche Unterstützungen zum Ausgleich von durch den Schulbesuch verursachten sozialen Härten gewähren. Die außerordentliche Unterstützung soll für ein Schuljahr 100 Euro nicht unterschreiten und den Grundbetrag der Schulbeihilfe, bei einem Schulbesuch außerhalb des Wohnortes der Eltern die Grundbeträge der Schul- und Heimbeihilfe zusammen, nicht überschreiten.
+§ 20a. Der zuständige Bundesminister kann im Rahmen der Privatwirtschaftsverwaltung außerordentliche Unterstützungen zum Ausgleich von durch den Schulbesuch verursachten sozialen Härten gewähren. Die außerordentliche Unterstützung soll für ein Schuljahr 112 Euro (Anm. 1) nicht unterschreiten und den Grundbetrag der Schulbeihilfe, bei einem Schulbesuch außerhalb des Wohnortes der Eltern die Grundbeträge der Schul- und Heimbeihilfe zusammen, nicht überschreiten.
+(__________________
+Anm. 1: gemäß BGBl. II Nr. 268/2023 ab 1.9.2023: 118,00 €
+gemäß BGBl. II Nr. 237/2024 ab 1.9.2024: 129,00 €
+gemäß BGBl. II Nr. 181/2025 ab 1.9.2025: 135,00 €
+gemäß BGBl. II Nr. 305/2026 ab 1.9.2026: 139,00 €)
 
 ## Art. 2 § 21
 <!-- {"label":"Art. 2 § 21","id":"NOR12121105","since":"1985-09-01","amended_by":"BGBl. Nr. 293/1985"} -->
