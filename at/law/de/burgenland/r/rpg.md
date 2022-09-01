@@ -905,6 +905,20 @@ Die Verordnung besteht aus dem Wortlaut und der planlichen Darstellung. Ist vor 
 (5) Die Landesregierung hat die Höhe der Abgaben unter Bedachtnahme auf die Flächengröße der Photovoltaikanlagen und die Höhe und Leistung der Windkraftanlagen durch Verordnung festzusetzen. In dieser Verordnung kann für Photovoltaikanlagen maximal eine jährliche Abgabe in Höhe von 1 400 Euro pro Hektar beanspruchter Fläche und für Windkraftanlagen maximal eine jährliche Abgabe in Höhe von 3 000 Euro pro Megawatt vorgesehen werden. Für Anlagen, die bereits vor Inkrafttreten des Gesetzes LGBl. Nr. 42/2022 rechtskräftig genehmigt und fertiggestellt wurden, sind Abgaben schrittweise bis zur maximal jährlichen Abgabe wie folgt vorgesehen: Für Photovoltaikanlagen erfolgt ein linearer Anstieg von einer minimalen Abgabe in Höhe von 700 Euro pro Hektar bis zur maximalen Abgabe über eine Laufzeit von 4 Jahren, für Windkraftanlagen erfolgt ein linearer Anstieg von einer minimalen Abgabe in Höhe von 800 Euro pro Megawatt bis zur maximalen Abgabe über eine Laufzeit von 4 Jahren.
 (6) Die Landesregierung hat den Betrag gemäß Abs. 5 entsprechend den Änderungen des von der Statistik Austria verlautbarten Verbraucherpreisindex 2020 oder eines an dessen Stelle tretenden Index neu festzusetzen, wenn die Änderung des Index seit der letzten Festsetzung mindestens 5% beträgt. Dabei sind Beträge ab einschließlich 0,5 Cent auf den nächsten vollen Centbetrag aufzurunden und Beträge unter 0,5 Cent abzurunden.
 
+## § 53c
+<!-- {"label":"§ 53c","id":"LBG40024723","since":"2022-09-01","amended_by":"LGBl. Nr. 42/2022"} -->
+
+**§ 53c**
+**Windkraftanlagen**
+(1) Die Errichtung und der Betrieb von Windkraftanlagen sind nur in Eignungszonen zulässig. In Ausschlusszonen ist die Errichtung von Windkraftanlagen keinesfalls zulässig.
+(2) Eignungszonen sowie Ausschlusszonen sind von der Landesregierung durch Verordnung festzulegen. Ist vor Erlassung einer Verordnung eine Strategische Umweltprüfung durchzuführen (§ 16 Abs. 1 bis 3), ist der Entwurf für die Dauer von vier Wochen zur Stellungnahme aufzulegen.
+(3) Eignungszonen und Ausschlusszonen sind überörtliche Widmungsfestlegungen und als Maßnahmen der überörtlichen Raumordnung im Flächenwidmungsplan nach § 32 Abs. 3 Z 1 kenntlich zu machen. Bewilligungen auf Grund landesgesetzlicher Vorschriften sind nur zulässig, wenn sie der Verordnung nicht widersprechen.
+(4) In Eignungszonen sind die Errichtung und der Betrieb von Windkraftvorhaben mit einer Gesamtleistung von über 15 MW sowie deren Erweiterung und Änderung unabhängig von der damit verbundenen Kapazitätserhöhung zulässig.
+(5) Unter Berücksichtigung der tatsächlichen Nutzung sowie der Ziele nach § 1 Abs. 2 hat die Verordnung nach Abs. 2 jedenfalls folgende Vorgaben festzulegen:
+- 1. Mindestabstände zu geschlossenen Siedlungsgebieten, wobei zum geschlossenen Wohnbauland (§ 33 Abs. 3) ein Mindestabstand von 1 200 m einzuhalten ist;
+- 2. maximal zulässige Gesamthöhen.
+(6) Die Errichtung und der Betrieb von Windkraftanlagen in Vorrangzonen stellen ein vorrangiges öffentliches Interesse dar.
+
 ## § 54
 <!-- {"label":"§ 54","id":"LBG40021163","since":"2019-08-01"} -->
 
