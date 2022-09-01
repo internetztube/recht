@@ -42,21 +42,25 @@ language_status: "official"
 an Begünstigte gemäß § 4 oder Länder zu verfügen. Die Verfügung hat gegenüber den Begünstigten gemäß § 4 nach den Bestimmungen des § 5 und § 6 sowie gegenüber einem Land unentgeltlich zu erfolgen und kann von Bedingungen und Zusagen abhängig gemacht werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40229758","since":"2021-01-08"} -->
+<!-- {"label":"§ 4","id":"NOR40248424","since":"2022-09-01","amended_by":"BGBl. I Nr. 185/2022"} -->
 
 **Begünstigte**
-§ 4. (1) Begünstigte im Sinne dieses Bundesgesetzes sind ordentliche Schülerinnen und Schüler, die eine 5. Schulstufe von Schulen gemäß § 2 Abs. 1, erstmalig besuchen. Im Schuljahr 2021/22 sind auch Schülerinnen und Schüler, die die Schulstufe wiederholen, Begünstigte. Im Schuljahr 2021/22 können auch Schülerinnen und Schüler der 6. Schulstufe von Schulen gemäß § 2 Abs. 1 Begünstigte sein.
+§ 4. (1) Begünstigte im Sinne dieses Bundesgesetzes sind ordentliche Schülerinnen und Schüler von Schulen gemäß § 2 Abs. 1, die
+- 1. eine Klasse der 5. Schulstufe, in welcher das jeweilige Digitalisierungskonzept angewendet wird, besuchen oder
+- 2. in eine Klasse der 6. bis 8. Schulstufe, in welcher das jeweilige Digitalisierungskonzept angewendet wird, neu eingeteilt werden.
+Im Schuljahr 2021/22 können auch Schülerinnen und Schüler der 6. Schulstufe von Schulen gemäß § 2 Abs. 1 Begünstigte sein.
 (2) Als „ordentliche Schüler“ gelten auch Schülerinnen und Schüler, die
 - 1. wegen mangelnder Kenntnis der Unterrichtssprache oder
 - 2. wegen der Zulassung zur Ablegung einer Einstufungsprüfung (gemäß § 3 Abs. 6 des Schulunterrichtsgesetzes – SchUG, BGBl. Nr. 472/1986) oder
 - 3. wegen der Zulassung zur Ablegung einer Aufnahmsprüfung (gemäß § 29 Abs. 5 SchUG)
 als außerordentliche Schüler geführt werden.
+(3) Begünstigte können im Schuljahr 2022/23 auch Schülerinnen und Schüler der 6. bis 8. Schulstufe sein, die eine schulstufenübergreifende Klasse besuchen, für welche ein digitales Endgerät für die Teilnahme am Unterricht dieser Klasse notwendig ist, wenn bisher kein Eigentumsübergang gemäß § 5 erfolgt ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40243213","since":"2021-09-01","amended_by":"BGBl. I Nr. 52/2022"} -->
+<!-- {"label":"§ 5","id":"NOR40248425","since":"2022-09-01","amended_by":"BGBl. I Nr. 185/2022"} -->
 
 **Eigentumsübergang und Eigenanteil**
-§ 5. (1) Der Übergang des Eigentums von der Republik Österreich an die Begünstigten erfolgt mit einer nachweislichen Übergabe des digitalen Endgerätes an die Schülerin oder den Schüler durch die Schulleitung oder eine von dieser beauftragte Person.
+§ 5. (1) Der Übergang des Eigentums von der Republik Österreich an die Begünstigten erfolgt mit einer nachweislichen Übergabe des digitalen Endgerätes an die Schülerin oder den Schüler durch die Schulleitung oder eine von dieser beauftragte Person. Eine Übertragung des Eigentums an einem digitalen Endgerät gemäß § 3 darf je Begünstigtem nur einmal erfolgen.
 (2) Die Erziehungsberechtigten haben einen Eigenanteil in Höhe von 25 vH des vom Bund zu bezahlenden Preises des digitalen Endgerätes zu leisten.
 (3) Erziehungsberechtigte von Schülerinnen und Schülern sind auf Antrag von der Zahlung gemäß Abs. 2 zu befreien,
 - 1. wenn ein Geschwisterkind, mit welchem die Schülerin oder der Schüler im gleichen Haushalt lebt, im vorangegangenen Schuljahr eine Beihilfe gemäß der §§ 9, 11 oder 20a des Schülerbeihilfengesetzes 1983, BGBl. Nr. 455/1983 oder § 1 des Studienförderungsgesetzes 1992, BGBl. Nr. 305/1992, bezogen hat, oder
@@ -66,7 +70,7 @@ als außerordentliche Schüler geführt werden.
 lebt oder
 - 3. eine Befreiung von Gebühren gemäß § 3 Abs. 5 Rundfunkgebührengesetz, BGBl. I Nr. 159/1999, oder der Ökostrompauschale des Ökostromgesetzes 2012, BGBl. I Nr. 75/2011, eine Anwendung des § 72a des Erneuerbaren-Ausbau-Gesetzes, BGBl. I Nr. 150/2021 oder eine Zuerkennung eines Zuschusses zu Fernsprechentgelten des Fernsprechentgeltzuschussgesetzes, BGBl. I Nr. 142/2000 vorliegt oder
 - 4. eine volle Erziehung im Sinne der Kinder- und Jugendhilfegesetze der Bundesländer gewährt worden ist.
-Die Erziehungsberechtigen haben das Vorliegen von Tatsachen gemäß Z 1 bis Z 3 durch Vorlage eines amtlichen, insbesondere auf elektronischem Wege einzubringenden, Dokumentes, insbesondere eines Bescheides, den Bezug der Beihilfe, Mindestsicherung oder Sozialhilfe, Ausgleichszulage oder Notstandshilfe der mit der Abwicklung betrauten Stelle nachzuweisen.
+Die Erziehungsberechtigen haben ab dem Schuljahr 2022/23 den Antrag auf Befreiung vom Eigenanteil bis zum Ende des jeweiligen Unterrichtsjahres zu stellen und das Vorliegen von Tatsachen gemäß Z 1 bis Z 4 durch Vorlage eines amtlichen, insbesondere auf elektronischem Wege einzubringenden, Dokumentes, insbesondere eines Bescheides, den Bezug der Beihilfe, Mindestsicherung oder Sozialhilfe, Ausgleichszulage oder Notstandshilfe der mit der Abwicklung betrauten Stelle nachzuweisen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40229760","since":"2021-01-08"} -->
