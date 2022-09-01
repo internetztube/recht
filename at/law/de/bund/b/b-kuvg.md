@@ -77,6 +77,8 @@ wenn sie auf Grund ihrer letzten Beschäftigung vor dem Anfall der Pension oder 
 - 36. Personen, die am 31. Dezember 2003 einen außerordentlichen Versorgungsgenuss von den Österreichischen Bundesbahnen bezogen haben, solange sie von den Österreichischen Bundesbahnen, einem der in Art. I des Bundesbahnstrukturgesetzes 2003 genannten Unternehmen, einer Rechtsnachfolgerin eines dieser Unternehmen oder einem Unternehmen, das durch Maßnahmen der Umgründung im Rahmen des bestehenden Gesellschaftsrechts aus einer der Gesellschaften hervorgegangen ist, einen außerordentlichen Versorgungsgenuss beziehen;
 - 37. die Bediensteten der WIENER LINIEN GmbH Co KG sowie die dieser Gesellschaft zur Dienstleistung zugewiesenen, in einem bis 31. Dezember 2000 durch Vertrag begründeten Dienstverhältnis zur Gemeinde Wien stehenden Beschäftigten;
 - 38. die in einem Lehrverhältnis stehenden Personen (Lehrlinge), sofern sie als Dienstnehmer der Pflichtversicherung nach diesem Bundesgesetz unterliegen würden.
+(Anm.: Z 39 tritt mit 1.1.2023 in Kraft)
+- 40. Personen, die Sonderwochengeld nach § 163 ASVG beziehen, wenn nach § 163 Abs. 4 ASVG die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau zuständig ist.
 (2) Die Unfallversicherung erstreckt sich bei Personen
 - 1. nach Abs. 1 Z 1 bis 5, 17, 22, 25 bis 28, 31 bis 33, 34 lit. a und b, 35 und 37 auf ihr Dienstverhältnis zu den dort bezeichneten Dienstgebern,
 - 2. nach Abs. 1 Z 6, 8 bis 11, 13, 15, 19 und 23 auf die Tätigkeiten, die sie auf Grund der dort bezeichneten Funktionen ausüben,
