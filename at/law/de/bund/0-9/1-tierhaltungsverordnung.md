@@ -589,7 +589,7 @@ und entsprechende Ausgleichsmaßnahmen getroffen werden. Das Ansuchen für die E
 | Zusätzlich zu den Aufzeichnungen gemäß § 21 TSchG sind in Betrieben mit über 500 Tieren vom Halter von Masthühnern für jede Stalleinheit seines Betriebs folgende Aufzeichnungen zu führen: – die Zahl der eingestallten Tiere – die nutzbare Fläche – die Bezeichnung der Hybride oder Rasse der Tiere, soweit bekannt – die Zahl der verendet aufgefundenen Tiere mit Angabe der Ursachen, soweit bekannt, sowie die Zahl der getöteten Tiere mit Angabe des Grundes, und zwar bei jeder Kontrolle – die Zahl der Tiere, die im Bestand verbleiben, nachdem Tiere zum Zweck des Verkaufs oder der Schlachtung entfernt wurden. Diese Aufzeichnungen sind mindestens fünf Jahre lang aufzubewahren und der zuständigen Behörde bei einer Kontrolle oder auf Verlangen vorzuweisen. |
 | 3. | BESONDERE HALTUNGSVORSCHRIFTEN FÜR DIE AUFZUCHT VON KÜKEN UND JUNGHENNEN |
 | 3.1. | STALLEINRICHTUNGEN |
-| Fütterungs- und Tränkvorrichtungen müssen bei über 6 Wochen alten Tieren mindestens in folgendem Ausmaß vorhanden sein: |
+| Die Käfighaltung von Küken und Junghennen ist verboten. Davon ausgenommen ist die Haltung von für den Verkauf bestimmten Junghennen für eine Dauer von höchstens 2 Wochen. Fütterungs- und Tränkvorrichtungen müssen bei über 6 Wochen alten Tieren mindestens in folgendem Ausmaß vorhanden sein: |
 | Stalleinrichtung | Mindestausmaß/Mindestanzahl |
 | Fütterung | Käfighaltung | Alternativsysteme |
 | Fressplatzlänge am Trog oder Band | 3,00 cm/Tier | 3,00 cm/Tier |
@@ -611,7 +611,7 @@ und entsprechende Ausgleichsmaßnahmen getroffen werden. Das Ansuchen für die E
 | *1) Erhöhte Sitzstangen müssen in einem Ausmaß von mindestens 7,00 cm/Tier angeboten werden. Erhöhte Sitzstangen müssen von Beginn an vorhanden und zugänglich sein. Sie müssen so hoch über einer darunter liegenden nutzbaren Fläche angebracht sein, dass die Tiere ungehindert darunter durchgehen können. |
 | 4. | BESONDERE HALTUNGSVORSCHRIFTEN FÜR LEGEHENNEN UND ZUCHTTIERE IN ALTERNATIVSYSTEMEN |
 | 4.1. | STALLEINRICHTUNGEN |
-| Stalleinrichtungen müssen mindestens in folgendem Ausmaß zur Verfügung stehen: |
+| Die Käfighaltung von Legehennen und Zuchttieren ist verboten. Davon ausgenommen ist die Haltung von Zuchttieren für die Reinzucht und zur Leistungsprüfung. Stalleinrichtungen müssen mindestens in folgendem Ausmaß zur Verfügung stehen: |
 | Stalleinrichtung | Mindestausmaß/Mindestanzahl |
 | Fütterung |
 | Fressplatzlänge am Trog oder Band | 10,00 cm/Tier |
@@ -643,7 +643,8 @@ und entsprechende Ausgleichsmaßnahmen getroffen werden. Das Ansuchen für die E
 | 4.5.2. | Im Falle der Auslaufgewährung gelten folgende Anforderungen an Auslaufflächen: |
 | – Die Auslauffläche hat mindestens 8,00 m2/Tier zu betragen. In Biodiversitäts-Weiden hat die Auslauffläche mindestens 4,00 m2/Tiere zu betragen mit mindestens 0,3 lfm Hecke/Tier oder eine Mischform aus Hecke und Bäumen im gleichen Ausmaß. – Eine gleichmäßige Koppelung (Aufteilung) der Auslauffläche zur Schonung des Bewuchses und zur Verminderung von Kontaminationen ist zulässig. – Die Auslauffläche muss über Unterschlupfmöglichkeiten zum Schutz vor widrigen Witterungsbedingungen und vor Raubtieren sowie bei Bedarf über geeignete Tränken verfügen. |
 | 4.6. | AUFZUCHTSYSTEM |
-| Legehennen und Zuchttiere sollen in Alternativsystemen nur gehalten werden, wenn die Aufzucht dieser Tiere ab der 6. Lebenswoche in Alternativsystemen erfolgte. |
+| 4.6.1. | In Alternativsystemen für Legehennen und Zuchttiere dürfen nur Tiere gehalten werden, deren Aufzucht bereits ab der 6. Woche in Alternativsystemen erfolgte. |
+| 4.6.2. | Ab dem 1.1.2031 dürfen nur Tiere eingestallt werden, deren Aufzucht nicht in einem Käfigsystem erfolgte. |
 | 5. | BESONDERE HALTUNGSVORSCHRIFTEN FÜR MASTHÜHNER UND TRUTHÜHNER |
 | 5.1. | STALLEINRICHTUNGEN |
 | Stalleinrichtungen für Masthühner müssen bei über 750g schweren Tieren mindestens im folgenden Ausmaß zur Verfügung stehen: |
@@ -677,26 +678,23 @@ und entsprechende Ausgleichsmaßnahmen getroffen werden. Das Ansuchen für die E
 | Folgende Grenzwerte sind einzuhalten: |
 | Mastgeflügelart | Höchstbesatzdichte1) | Mindestauslauffläche2) |
 | Gänse | 15kg/m² | 10m²/Tier |
+| oder: | 21kg/m² | 50m²/Tier |
 | Enten | 25kg/m² | 2m²/Tier |
-| 1) Zur nutzbaren Fläche zählen auch nicht eingestreute Flächen im Bereich der Bade- oder Duschmöglichkeit. 2) Für Gänse ist der Auslauf verpflichtend. Bei Enten kann der Auslauf auch durch einen Außenklimabereich im Ausmaß von 25% der nutzbaren Fläche ersetzt werden. |
-| 7. | ÜBERGANGSBESTIMMUNGEN |
-| 7.1. | Übergangsbestimmung für die Aufzucht von Küken und Junghennen |
-| Bei zum Zeitpunkt des In-Kraft-Tretens des Tierschutzgesetzes bestehenden Anlagen und Haltungseinrichtungen ist bei den Maßen gemäß Punkt 3.2. die lichte Höhe nicht zu berücksichtigen. |
-| 7.2. | Übergangsbestimmung für die Haltung von Legehennen in Alternativsystemen |
-| Die Bestimmungen der Punkte 4.1., 4.4., 4.5.1. und 4.5.2. (letzter Anstrich) gelten für alle ab dem 01.01.2002 neugebauten oder umgebauten Anlagen und Haltungseinrichtungen, ab dem 01.01.2007 auch im Falle notwendiger baulicher Maßnahmen für alle Anlagen und Haltungseinrichtungen. |
-| 7.3. | Übergangsbestimmung für die Käfighaltung von Legehennen |
-| 7.3.1. | Übergangsfrist für bestehende ausgestaltete Käfiganlagen |
-| 7.3.1.1. | Anlagen und Haltungseinrichtungen für die Haltung von Legehennen gemäß Artikel 6 der Richtlinie 1999/74/EG zur Festlegung von Mindestanforderungen zum Schutz von Legehennen, die vor dem In-Kraft-Treten des Tierschutzgesetzes gebaut und in Betrieb genommen wurden, dürfen bis zum Ablauf von 15 Jahren ab der ersten Inbetriebnahme weiter betrieben werden, wenn die Bestimmungen des Punktes 6.3.2.2 eingehalten werden. Vor dem In-Kraft-Treten des Tierschutzgesetzes gebaute und in Betrieb genommene Anlagen und Haltungseinrichtungen zur Käfighaltung von Legehennen, die bei der dem In-Kraft-Treten des Tierschutzgesetzes folgenden nächstmöglichen Einstallung den Bestimmungen gemäß Artikel 6 der Richtlinie 1999/74/EG zur Festlegung von Mindestanforderungen zum Schutz von Legehennen entsprechen, gelten als bestehende ausgestaltete Käfiganlagen. |
-| 7.3.1.2. | Stalleinrichtungen müssen mindestens in folgendem Ausmaß zur Verfügung stehen: |
-| Stalleinrichtung | Mindestausmaß/Mindestanzahl |
-| Fütterung |
-| Fressplatzlänge am Trog oder Band | 12,00 cm/Tier |
-| Tränken |
-| Trinknippel, Tränknäpfe | 1/15 Tiere, mindestens jedoch 2/Käfig |
-| Tränkrinnenseite | durchgehend |
-| Sitzstangenlänge | 15,00 cm/Tier |
-| Nest | 1/Käfig |
-| Material zum Scharren und Picken Die Käfige müssen mit geeignetem Material zum Scharren und Picken (wie zB Einstreu) ausgestattet sein. – Käfiganordnung – die Gänge zwischen den Käfigreihen müssen mindestens 90,00 cm breit sein, – der Abstand zwischen dem Boden des Gebäudes und den unteren Käfigreihen muss mindestens 35,00 cm betragen. – Käfige sind mit geeigneten Vorrichtungen zum Kürzen der Krallen auszustatten. – Form und Größe von Käfigöffnungen müssen es ermöglichen, ein ausgewachsenes Tier herauszunehmen, ohne dass es unnötig leidet oder verletzt wird. Die Käfighöhe muss an jeder Stelle außerhalb der nutzbaren Fläche mindestens 20,00 cm betragen. Die Käfigfläche muss mindestens betragen: – 750,00 cm2/Tier, davon mindestens 600,00 cm2 nutzbare Fläche, – 2000,00 cm2/Käfig. |
+| 1) Zur nutzbaren Fläche zählen auch nicht eingestreute Flächen im Bereich der Bade- oder Duschmöglichkeit. 2) Für Gänse ist der Auslauf verpflichtend. Bei Enten kann der Auslauf auch durch einen Außenklimabereich im Ausmaß von 25% der nutzbaren Fläche ersetzt werden.“ |
+| BESONDERE HALTUNGSVORSCHRIFTEN FÜR JAPANWACHTELN |
+| 1. GEBÄUDE, STALLEINRICHTUNGEN |
+| Die Käfighaltung von Japanwachteln ist verboten. Gehege für Japanwachteln müssen mindestens 5000 cm2 begehbare Fläche aufweisen, wobei jedem Tier ab einem Alter von 6 Wochen eine Fläche von mindestens 450 cm2 zur Verfügung stehen muss. Das Gehege muss auf jeder Haltungsebene mindestens 40 cm hoch sein. Ausgenommen sind die Bereiche unter Aufstiegshilfen in die nächste Ebene, sofern diese vollständig begehbar sind. Mindestens 45% der Fläche müssen mit einem geschlossenen Boden und Einstreu (zB Spreu, Sägemehl) ausgeführt sein. Die Einstreu muss durch geeignete Maßnahmen trocken und sauber gehalten werden. Bei der Verwendung von Gitterböden sind Gitter mit einer Maschenweite von 12mm x 12mm für erwachsene Japanwachteln bzw. von 8 mm x 8 mm für Küken zu verwenden. Der Gitteranteil des Bodens darf maximal 55% betragen. In jedem Japanwachtelgehege müssen Futter- und Tränkevorrichtungen, Unterschlupf, Staubbademöglichkeit und für Legehennen die Möglichkeit zu einer ungestörten Eiablage gegeben sein. Als Rückzugsmöglichkeit ist ein Unterschlupf einzurichten. Bei zweietagigen Systemen kann die untere Ebene als Unterschlupf angerechnet werden, wenn die obere Etage einen planen, undurchlässigen Boden aufweist. Picksteine oder ähnliche Materialien, die dazu geeignet sind, den Schnabel abzuwetzen, müssen den Tieren angeboten werden. |
+| 2. STALLKLIMA, LICHT |
+| Japanwachteln brauchen Schutz vor extremen Temperaturen, Nässe und Wind. Räume, in denen Tiere gehalten werden, müssen so gebaut, betrieben und belüftet werden, dass ein den Ansprüchen der Tiere angemessenes Klima erreicht wird. Bei Neu- und Umbauten muss der Wachtelstall durch natürliches Tageslicht beleuchtet sein. Die Beleuchtungsstärke muss im Bereich der Tiere mindestens 20 Lux betragen, wobei auf eine „flimmerfreie“ Beleuchtung zu achten ist. Die Lichtphase darf nicht künstlich auf über 16 Stunden pro Tag ausgedehnt werden. Intermittierende Lichtprogramme sind unzulässig. Die Staubbelastung im Wachtelstall muss durch gute Belüftung und regelmäßige Reinigung tief gehalten werden. |
+| 3. ERNÄHRUNG |
+| Das Futter kann mit frischem Gras, Salat, Äpfeln, Bananen und dergleichen angereichert werden. Wachteln müssen ständig Gelegenheit haben, Wasser aufzunehmen. |
+| 4. BETREUUNG |
+| Unverträgliche Tiere dürfen nicht in der gleichen Gruppe gehalten werden. |
+| 8. | ÜBERGANGSBESTIMMUNGEN |
+| 8.1. | Übergangsbestimmung für die Aufzucht von Küken und Junghennen Bei zum Zeitpunkt des In-Kraft-Tretens des Tierschutzgesetzes bestehenden Anlagen und Haltungseinrichtungen ist bei den Maßen gemäß Punkt 3.2. die lichte Höhe nicht zu berücksichtigen. Die Bestimmung des Punktes 3.1., erster Absatz, gelten für alle ab dem 1.1.2023 neugebauten oder umgebauten Anlagen und Haltungseinrichtungen, ab dem 1.1.2031 auch im Falle notwendiger baulicher Maßnahmen für alle Anlagen und Haltungseinrichtungen. |
+| 8.2. | Übergangsbestimmung für die Käfighaltung von Zuchttieren Die Bestimmungen des Punktes 4.1., erster Absatz, gelten für alle ab dem 1.1.2023 neugebauten oder umgebauten Anlagen und Haltungseinrichtungen, ab dem 1.1.2031 auch im Falle notwendiger baulicher Maßnahmen für alle Anlagen und Haltungseinrichtungen. |
+| 8.3. | Übergangsbestimmung für die Haltung von Legehennen und Zuchttieren in Alternativsystemen Mit Ablauf des 31.12.2030 tritt die Bestimmung des Punktes 4.6.1. in der Fassung BGBl. II Nr. 296/2022 außer Kraft. Die Bestimmung des Punktes 4.6.2. in der Fassung BGBl. II Nr. 296/2022 gilt ab dem 1.1.2031. |
+| 8.4. | Übergangsbestimmung für die Haltung von Japanwachteln Die Bestimmungen des Punktes 7.1. gelten für alle ab dem 1.1.2023 neugebauten oder umgebauten Anlagen und Haltungseinrichtungen, ab dem 1.1.2031 auch im Falle notwendiger baulicher Maßnahmen für alle Anlagen und Haltungseinrichtungen. |
 
 ## Anl. 7
 <!-- {"label":"Anl. 7","id":"NOR40059903","since":"2005-01-01"} -->
