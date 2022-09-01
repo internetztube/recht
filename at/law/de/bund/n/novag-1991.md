@@ -25,28 +25,28 @@ language_status: "official"
 Inland ist das Bundesgebiet, ausgenommen das Gebiet der Gemeinden Mittelberg und Jungholz.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40230674","since":"2021-07-01","amended_by":"BGBl. I Nr. 18/2021"} -->
+<!-- {"label":"§ 2","id":"NOR40246200","since":"2022-09-01","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Kraftfahrzeuge**
 § 2. (1) Als Kraftfahrzeuge gelten:
 - 1. Krafträder und Kraftfahrzeuge mit zwei oder drei Rädern (Klassen L3e, L4e und L5e), jeweils mit einem Hubraum von mehr als 125 Kubikzentimetern;
-- 2. Leichte und schwere vierrädrige Kraftfahrzeuge (L6e und L7e), jeweils mit einem Hubraum von mehr als 125 Kubikzentimetern;
+- 2. Schwere vierrädrige Kraftfahrzeuge (Klasse L7e) mit einem Hubraum von mehr als 125 Kubikzentimetern;
 - 3. Personen- und Kombinationskraftwagen (Klasse M1) sowie
 - 4. Kraftfahrzeuge zur Güterbeförderung mit mindestens vier Rädern und einer zulässigen Gesamtmasse von nicht mehr als 3.500 kg (Klasse N1).
 Ausgenommen sind jeweils historische Fahrzeuge gemäß § 2 Abs. 1 Z 43 Kraftfahrgesetz 1967.
 (2) Die Einteilung der Kraftfahrzeuge in Klassen richtet sich nach § 3 Kraftfahrgesetz 1967, BGBl. Nr. 267/1967, in der jeweils geltenden Fassung. Für die Einordnung eines Kraftfahrzeuges in diese Klassen ist der Typenschein, der Einzelgenehmigungsbescheid oder die EG- bzw. EUÜbereinstimmungsbescheinigung, jeweils gemäß Abschnitt III des Kraftfahrgesetzes 1967, maßgeblich. Wurde für ein Kraftfahrzeug keine oder eine falsche Einordnung in einem entsprechenden Fahrzeugdokument vorgenommen, sind für die Einordnung die kraftfahrrechtlichen Vorschriften (§ 3 Kraftfahrgesetz 1967) sinngemäß anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40230675","since":"2021-07-01","amended_by":"BGBl. I Nr. 18/2021"} -->
+<!-- {"label":"§ 3","id":"NOR40246201","since":"2022-09-01","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Steuerbefreiungen**
 § 3. (1) Von der Normverbrauchsabgabe sind befreit
 - 1. Vorgänge in Bezug auf Kraftfahrzeuge, die auf Grund ihres Antriebes (insbesondere Elektro oder Wasserstoff) einen CO2Emissionswert von 0 g/km aufweisen.
-- 2. Vorführkraftfahrzeuge von Fahrzeughändlern sowie Kraftfahrzeuge, die auf den Fahrzeughändler zugelassen und nicht auf öffentlichen Straßen verwendet werden (sogenannte „Tageszulassung“), wenn die Zulassung nicht länger als drei Monate dauert. Wird dieser Zeitraum überschritten, entsteht die Steuerpflicht gemäß § 1 Z 3 lit. b mit dem Tag der Überschreitung. Für diese Kraftfahrzeuge ist § 6 Abs. 8 nicht anwendbar.
+- 2. Vorführkraftfahrzeuge von Fahrzeughändlern sowie Kraftfahrzeuge, die auf den Fahrzeughändler zugelassen und nicht auf öffentlichen Straßen verwendet werden (sogenannte „Tageszulassung“), wenn die Zulassung nicht länger als drei Monate dauert. Wird dieser Zeitraum überschritten, entsteht die Steuerpflicht gemäß § 1 Z 3 mit dem Tag der Überschreitung. Für diese Kraftfahrzeuge ist § 6 Abs. 8 nicht anwendbar.
 (2) Von der Normverbrauchsabgabe sind unter der Voraussetzung der Bekanntgabe der Fahrzeugidentifizierungsnummer und der Sperre des Fahrzeuges in der Genehmigungsdatenbank nach § 30a Kraftfahrgesetz 1967 befreit:
 - 1. Ausfuhrlieferungen. § 6 Abs. 1 Z 1 und § 7 Umsatzsteuergesetz 1994 sind mit der Maßgabe anzuwenden, dass als Ausfuhrlieferungen auch Lieferungen in das übrige Unionsgebiet (§ 1 Abs. 1 Umsatzsteuergesetz 1994) gelten.
 - 2. Vorgänge in Bezug auf Kraftfahrzeuge, die von Menschen mit Behinderung zur persönlichen Fortbewegung verwendet werden, sofern bescheinigt wird, dass der Mensch mit Behinderung für das Kraftfahrzeug die Steuerbefreiung gemäß § 4 Abs. 3 Z 9 Versicherungssteuergesetz 1953, BGBl. Nr. 133/1953, in der jeweils geltenden Fassung, in Anspruch nimmt.
-  - a) In jenen Fällen, in denen der Steuerschuldner ein Unternehmer ist, muss die Bescheinigung dem Unternehmer innerhalb von zwei Wochen ab Lieferung vorgelegt werden. Wird die Bescheinigung nicht innerhalb dieser Frist vorgelegt, geht die Steuerschuld auf den Empfänger der Leistung über. In diesem Fall hat der Unternehmer die Sperre des Kraftfahrzeuges in der Genehmigungsdatenbank nach § 30a Kraftfahrgesetz 1967 zu veranlassen und das zuständige Finanzamt über den Übergang der Steuerschuld in Kenntnis zu setzen. Das Finanzamt hat bei unberechtigter Inanspruchnahme der Befreiung den Steuerschuldner aufzufordern, eine Anmeldung über die zu entrichtende Normverbrauchsabgabe einzureichen.
+  - a) In jenen Fällen, in denen der Steuerschuldner ein Unternehmer ist, muss die Bescheinigung dem Unternehmer innerhalb von zwei Wochen ab Lieferung vorgelegt werden. Wird die Bescheinigung nicht innerhalb dieser Frist vorgelegt, geht die Steuerschuld auf den Empfänger der Leistung über. In diesem Fall hat der Unternehmer die Sperre des Kraftfahrzeuges in der Genehmigungsdatenbank nach § 30a Kraftfahrgesetz 1967 zu veranlassen und das zuständige Finanzamt über den Übergang der Steuerschuld in Kenntnis zu setzen. Das Finanzamt hat bei unberechtigter Inanspruchnahme der Befreiung den Steuerschuldner aufzufordern, eine Anmeldung über die zu entrichtende Normverbrauchsabgabe einzureichen. Wird das zuständige Finanzamt über den Übergang der Steuerschuld nicht in Kenntnis gesetzt, bleibt neben dem Empfänger der Leistung der Unternehmer Abgabenschuldner (Gesamtschuldner gemäß § 6 Abs. 1 BAO).
   - b) In allen übrigen Fällen muss die Bescheinigung innerhalb von zwei Wochen ab Zulassung dem zuständigen Finanzamt vorgelegt werden. Nachdem die Bescheinigung vorgelegt wurde, hat das Finanzamt die Sperre des Kraftfahrzeuges in der Genehmigungsdatenbank nach § 30a Kraftfahrgesetz 1967 zu veranlassen. Wird die Bescheinigung nicht vorgelegt, hat das Finanzamt der Person, die die Befreiung unberechtigt in Anspruch genommen hat, die Normverbrauchsabgabe vorzuschreiben. Die Steuerschuld entsteht mit Ablauf der Frist.
 Die Befreiung steht auch dann zu, wenn das Kraftfahrzeug nicht an den Menschen mit Behinderung, sondern zu Zwecken der Finanzierung an einen anderen Unternehmer geliefert wird. Der Bundesminister für Finanzen wird ermächtigt, das Verfahren zur Gewährung der Befreiung durch Verordnung näher zu regeln oder ein abweichendes Verfahren vorzusehen, wenn dadurch der Verwaltungsaufwand für Menschen mit Behinderung verringert wird.
 - 3. Vorgänge in Bezug auf Kraftfahrzeuge, die als Einsatzfahrzeuge zur Verwendung durch eine Gebietskörperschaft im Bereich des öffentlichen Sicherheitsdienstes oder der Justizwache sowie durch das Bundesheer zur Erfüllung seiner Aufgaben bestimmt sind.
@@ -58,6 +58,7 @@ Die Befreiung steht auch dann zu, wenn das Kraftfahrzeug nicht an den Menschen m
 - 5. Kraftfahrzeuge, die für den Rettungsdienst oder als Krankenwagen verwendet werden
 - 6. Leichenwagen
 - 7. Einsatzfahrzeuge der Feuerwehren
+- 8. Kraftfahrzeuge, die ausschließlich zu Erprobungs- und Entwicklungszwecken durch unternehmerisch tätige Fahrzeughersteller oder Fahrzeugentwickler verwendet werden
 (4) Von der Normverbrauchsabgabe sind befreit
 - 1. Vorgänge in den Fällen des § 1 Z 1 und 2 nach Maßgabe der folgenden Voraussetzungen im Wege der Vergütung: Personen und Einrichtungen, die nach dem Bundesgesetz, BGBl. Nr. 257/1976, über die Umsatzsteuervergütung an ausländische Vertretungsbehörden und ihre im diplomatischen oder berufskonsularischen Rang stehenden Mitglieder, oder nach anderen vergleichbaren gesetzlichen Vorschriften zur Entlastung von der Umsatzsteuer berechtigt sind, haben auch Anspruch auf eine Entlastung von der Normverbrauchsabgabe. Hinsichtlich des Verfahrens und der Bedingungen für die Entlastung gelten die Bestimmungen des Bundesgesetzes, BGBl. Nr. 257/1976.
 - 2. Vorgänge in den Fällen des § 1 Z 3 nach Maßgabe der folgenden Voraussetzungen: Die Entlastung steht im Bereich völkerrechtlicher Privilegien Personen und Einrichtungen zu, soweit und solange eine Steuerbefreiung von der Einfuhrumsatzsteuer besteht.
@@ -176,12 +177,12 @@ dann wird auf Antrag die Abgabe vom nachweisbaren gemeinen Wert zum Zeitpunkt de
 (Anm.: Abs. 3 aufgehoben durch Art. 62 Z 3, BGBl. I Nr. 104/2019)
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40218519","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 13","id":"NOR40246202","since":"2022-09-01","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Mitwirkung anderer Behörden**
 § 13. (1) Bei der Zulassung zum Verkehr im Inland hat die Zulassungsstelle zu überprüfen, ob gegen die Zulassung steuerliche Bedenken bestehen. Liegen derartige steuerliche Bedenken vor, so hat der Zulassungswerber nachzuweisen, dass die Normverbrauchsabgabe entrichtet worden ist und keine Vergütung gemäß § 12 oder § 12a stattgefunden hat.
 (2) Kann der Zulassungswerber die steuerlichen Bedenken nicht ausräumen, so hat er den Betrag in Höhe der voraussichtlichen Normverbrauchsabgabe zu entrichten. Wird das Fahrzeug nicht im Inland zum Verkehr zugelassen, so ist die entrichtete Normverbrauchsabgabe zu erstatten.
-Ist der Vorgang gemäß § 3 Z 4 lit. c befreit, darf eine Zulassung nur dann vorgenommen werden, wenn eine Bescheinigung des Bundesministeriums für europäische und internationale Angelegenheiten vorliegt, dass das Kraftfahrzeug von der Normverbrauchsabgabe befreit ist.
+Ist der Vorgang gemäß § 3 Abs. 4 Z 3 befreit, darf eine Zulassung nur dann vorgenommen werden, wenn eine Bescheinigung des Bundesministeriums für europäische und internationale Angelegenheiten vorliegt, dass das Kraftfahrzeug von der Normverbrauchsabgabe befreit ist.
 (3) Das Finanzamt Österreich ist berechtigt zu überprüfen, ob für im Inland nicht zugelassene Kraftfahrzeuge die Steuerpflicht gemäß § 1 Z 3 entstanden ist. Soweit Organe des Zollamts Österreich oder des Amts für Betrugsbekämpfung Maßnahmen im Sinne dieses Absatzes setzen, ist ihr Handeln dem Finanzamt Österreich zuzurechnen.
 
 ## § 14
