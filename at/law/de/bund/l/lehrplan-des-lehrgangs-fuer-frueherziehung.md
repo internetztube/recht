@@ -13,7 +13,7 @@ language_status: "official"
 # Lehrplan des Lehrgangs für Früherziehung (einschließlich des Lehrgangs für Berufstätige); Bekanntmachung der Lehrpläne für den Religionsunterricht
 
 ## Art. 1 Anl. 1
-<!-- {"label":"Art. 1 Anl. 1","id":"NOR40237981","since":"2021-09-15"} -->
+<!-- {"label":"Art. 1 Anl. 1","id":"NOR40246674","since":"2022-09-01","amended_by":"BGBl. II Nr. 299/2022"} -->
 
 **Anlage**
 **LEHRPLAN DES LEHRGANGS FÜR FRÜHERZIEHUNG**
@@ -162,7 +162,7 @@ Die Studierenden sind vor dem Beginn des ersten Praktikums darüber zu informier
 Praktika können im Inland und auch im Ausland durchgeführt werden. Bei Auslandspraktika, welche auch im Hinblick auf fremdsprachliche Kompetenzen empfehlenswert sind, obliegt es dem Standort des Lehrgangs, auf die damit verbundenen Besonderheiten hinzuweisen. Die Eignung von Praxisstellen ist der einzelnen Schule im Bedarfsfall mit geeigneten Unterlagen nachzuweisen.
 **V. LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 **1. Katholischer Religionsunterricht**
-Siehe die Bekanntmachung BGBl. II Nr. 299/2016 in der geltenden Fassung.
+Siehe die Bekanntmachung BGBl. II Nr. 571/2003 in der geltenden Fassung.
 **2. Evangelischer Religionsunterricht**
 Siehe die Bekanntmachung BGBl. II Nr. 395/2019 in der geltenden Fassung.
 **3. Altkatholischer Religionsunterricht**
