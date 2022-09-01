@@ -157,7 +157,8 @@ in der jeweils geltenden Fassung nicht berührt.
 - 3. das Kupieren der Ohren,
 - 4. das Durchtrennen der Stimmbänder,
 - 5. das Entfernen der Krallen und Zähne,
-- 6. das Kupieren des Schnabels.
+- 6. das Kupieren des Schnabels,
+- 7. das Entfernen oder Kürzen der Vibrissen.
 (2) Ausnahmen von diesen Verboten sind nur gestattet
 - 1. zur Verhütung der Fortpflanzung oder
 - 2. wenn der Eingriff für die vorgesehene Nutzung des Tieres, zu dessen Schutz oder zum Schutz anderer Tiere unerlässlich ist; diese Eingriffe sind in der Verordnung gemäß § 24 Abs. 1 Z 1 festzulegen.
@@ -707,8 +708,8 @@ begeht eine Verwaltungsübertretung und ist von der Behörde mit einer Geldstraf
 § 41. (1) Jedes Land hat gegenüber der Bundesministerin/dem Bundesminister für Gesundheit und Frauen eine Tierschutzombudsperson zu bestellen.
 (2) Zur Tierschutzombudsperson können nur Personen bestellt werden, die über ein abgeschlossenes Studium der Veterinärmedizin, Zoologie oder Agrarwissenschaften oder eine vergleichbare Ausbildung und über eine Zusatzausbildung im Bereich des Tierschutzes verfügen. Die Funktionsperiode der Tierschutzombudsperson beträgt fünf Jahre; eine Wiederbestellung ist zulässig.
 (3) Die Tierschutzombudsperson hat die Aufgabe, die Interessen des Tierschutzes zu vertreten. Die Behörden haben die Tierschutzombudspersonen bei der Ausübung ihres Amtes zu unterstützen. Diese Unterstützung kann entweder durch eine eigens eingerichtete juristische Stelle in der Tierschutzombudsstelle erfolgen, oder die Tierschutzombudsperson kann im erforderlichen Umfang auf die rechtliche Expertise der Landesverwaltung zugreifen.
-(4) Die Tierschutzombudsperson hat in Verwaltungsverfahren einschließlich Verwaltungsstrafverfahren nach diesem Bundesgesetz Parteistellung. Sie ist berechtigt, in alle Verfahrensakten Einsicht zu nehmen sowie alle einschlägigen Auskünfte zu verlangen. Die Behörden haben die Tierschutzombudspersonen bei der Ausübung ihres Amtes zu unterstützen.
-(5) Der Tierschutzombudsperson wird das Recht eingeräumt, Rechtsmittel gegen Bescheide in Angelegenheiten dieses Bundesgesetzes zu ergreifen, einschließlich Beschwerde an das Verwaltungsgericht des Landes sowie Revision an den Verwaltungsgerichtshof zu erheben und die Einhaltung tierschutzrechtlicher Vorschriften sowie die Interessen des Tierschutzes (Abs. 3) geltend zu machen.
+(4) Die Tierschutzombudsperson hat in Verwaltungsverfahren und verwaltungsgerichtlichen Verfahren einschließlich Verwaltungsstrafverfahren nach diesem Bundesgesetz und nach dem Tiertransportgesetz 2007, BGBl. I 54/2007, Parteistellung. Sie ist berechtigt, in alle Verfahrensakten Einsicht zu nehmen sowie alle einschlägigen Auskünfte zu verlangen. Die Behörden haben die Tierschutzombudspersonen bei der Ausübung ihres Amtes zu unterstützen.
+(5) Der Tierschutzombudsperson wird das Recht eingeräumt, Rechtsmittel gegen Bescheide in Angelegenheiten dieses Bundesgesetzes zu ergreifen, einschließlich Beschwerde an das Verwaltungsgericht des Landes sowie Revision an den Verwaltungsgerichtshof zu erheben und die Einhaltung tierschutzrechtlicher Vorschriften sowie die Interessen des Tierschutzes (Abs. 3) geltend zu machen. (Anm. 1)
 (6) Die Tierschutzombudsperson hat den Strafverfolgungsbehörden die ihr zur Kenntnis gelangten Verstöße gegen das Tierschutzgesetz sowie allfällig vorhandene Unterlagen zu übermitteln, wenn der begründete Verdacht einer von Amtswegen zu verfolgenden gerichtlich strafbaren Handlung besteht.
 (7) Die Staatsanwaltschaft ist verpflichtet, nach Beendigung des Ermittlungsverfahrens der zuständigen Tierschutzombudsperson Namen, Geschlecht, Geburtsdatum und -ort, Staatsangehörigkeit und Wohnanschrift jener Personen zu übermitteln, bei denen aufgrund der bisherigen Ermittlungen der konkrete Verdacht besteht, dass diese einen Verstoß gegen § 222 des Strafgesetzbuches (StGB), BGBl. Nr. 60/1974, begangen haben. Die Übermittlung kann aufgeschoben werden, solange durch sie der Zweck des Verfahrens oder eines damit im Zusammenhang stehenden Verfahrens gefährdet wäre. Liegt eine solche Gefahr nicht vor, sind die Strafverfolgungsbehörden bereits vor Beendigung des Ermittlungsverfahrens ermächtigt, solche Auskünfte auf Verlangen der Tierschutzombudsperson im Sinne des Abs. 3 zu erteilen. Die Entscheidung zur Information obliegt den Strafverfolgungsbehörden.
 (8) Die Tierschutzombudsperson hat in Strafverfahren wegen einer Straftat nach § 222 StGB jedenfalls ein begründetes rechtliches Interesse auf Akteneinsicht gemäß § 77 Abs. 1 der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631.
@@ -716,6 +717,8 @@ begeht eine Verwaltungsübertretung und ist von der Behörde mit einer Geldstraf
 (10) Die Tierschutzombudsperson hat der Landesregierung über ihre Tätigkeit zu berichten.
 (11) Die Tierschutzombudsperson darf während ihrer Funktionsperiode keine Tätigkeiten ausüben, die mit ihren Obliegenheiten unvereinbar oder geeignet sind, den Anschein der Befangenheit hervorzurufen.
 (12) Die Funktionsperiode der Tierschutzombudsperson endet durch den Ablauf der Bestellungsdauer, durch Verzicht oder durch begründete Abberufung.
+(_________________
+Anm. 1: Art. I Z 36 der Novelle BGBl. I Nr. 130/2022 lautet: „In § 41 Abs. 5 wird die Wortfolge „nach diesem Bundesgesetz“ durch die Wort- und Zeichenfolge „nach diesem Bundesgesetz sowie nach dem Tiertransportgesetz 2007, BGBl. I Nr. 54/2007,“ ersetzt.“. Diese Anweisung konnte nicht durchgeführt werden.)
 
 ## § 41a
 <!-- {"label":"§ 41a","id":"NOR40192457","since":"2017-04-26","amended_by":"BGBl. I Nr. 61/2017"} -->
