@@ -62,18 +62,7 @@ language_status: "official"
 <!-- {"label":"§ 6","id":"NOR40246890","since":"2022-09-01","amended_by":"BGBl. II Nr. 318/2022"} -->
 
 § 6. (1) Die Verordnung tritt am 1. Juli 2005 in Kraft und ist auf Einkünfte anzuwenden, die ab diesem Zeitpunkt zufließen.
-(2) Ab dem Wirksamkeitsbeginn dieser Verordnung sind hinsichtlich der Steuerentlastung in Österreich nicht mehr anzuwenden:
-- – Durchführungsverordnung zum DBA-Belgien, BGBl. Nr. 216/1974
-- – Durchführungsverordnung zum DBA-Brasilien, BGBl. Nr. 633/1976
-- – Durchführungsverordnung zum DBA-CSSR (betreffend Tschechien und Slowakei), BGBl. Nr. 484/1979
-- – Durchführungsverordnung zum DBA-Großbritannien, BGBl. Nr. 505/1979
-- – Durchführungsverordnung zum DBA-Irland, BGBl. Nr. 154/1970
-- – Durchführungsverordnung zum DBA-Kanada, BGBl. Nr. 318/1982
-- – Durchführungsverordnung zum DBA-Niederlande, BGBl. Nr. 83/1972
-- – Durchführungsverordnung zum DBA-Polen, BGBl. Nr. 472/1977
-- – Durchführungsverordnung zum DBA-Portugal, BGBl. Nr. 469/1975
-- – Durchführungsverordnung zum DBA-Spanien, BGBl. Nr. 266/1973
-- – Durchführungsverordnung zum DBA-Ungarn, BGBl. Nr. 101/1978.
+(Anm.: Abs. 2 aufgehoben durch Art. 2 Z 2, BGBl. II Nr. 318/2022)
 (3) Nachstehende Durchführungsvereinbarungen stehen der Anwendung des Systems der Entlastung an der Quelle nach dieser Verordnung nicht entgegen:
 - – Durchführungsvereinbarung zum DBA-Dänemark, BGBl. Nr. 172/1972
 - – Durchführungsvereinbarung zum DBA-Liechtenstein, BGBl. Nr. 437/1971
