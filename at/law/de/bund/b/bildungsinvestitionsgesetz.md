@@ -28,7 +28,7 @@ zur Verbesserung der schulischen Infrastrukturen und für Personalkosten im Frei
 - 3. ein ganzjähriges bedarfsorientiertes Angebot für die Erziehungsberechtigten darstellen und somit zu einer besseren Vereinbarkeit von Familie und Beruf beitragen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40216040","since":"2019-09-01","amended_by":"BGBl. I Nr. 87/2019"} -->
+<!-- {"label":"§ 2","id":"NOR40245802","since":"2022-09-01","amended_by":"BGBl. I Nr. 132/2022"} -->
 
 **2. Abschnitt**
 **Anschubfinanzierungsmittel des Bundes**
@@ -49,11 +49,11 @@ zur Verbesserung der schulischen Infrastrukturen und für Personalkosten im Frei
 | Vorarlberg | 1 430 684,45 | 1 320 631,80 | 1 320 631,80 | je 1 342 642,33 |
 | Wien | 6 572 070,36 | 6 066 526,50 | 6 066 526,50 | je 6 167 635,28 |
 | Österreich | 32 500 000,00 | 30 000 000,00 | 30 000 000,00 | je 30 500 000,00 |
-(2b) Die Beträge für das Jahr 2020 erhöhen sich für die einzelnen Bundesländer um 80 % der je Bundesland nicht verbrauchten Mittel gemäß Art. 4 Abs. 1 der Vereinbarung gemäß Art. 15a B-VG über den Ausbau der ganztägigen Schulformen, BGBl. I Nr. 115/2011, sowie Art. 4 Abs. 2 und Art. 5 Abs. 2 der Vereinbarung gemäß Art. 15a B-VG über den weiteren Ausbau ganztägiger Schulformen, BGBl. I Nr. 192/2013.
-(3) Werden die Beträge des Bundes gemäß Abs. 2 im jeweiligen Bundesland nicht zur Gänze ausgeschöpft, können diese bis in das Jahr 2033 jeweils in das nächste und übernächste Jahr übertragen werden. Dasselbe gilt für die Beträge gemäß Abs. 2b, jedoch können die Mittel nur bis in das Jahr 2022 übertragen werden.
+(2b) Die Beträge für das Jahr 2020 erhöhen sich für die einzelnen Bundesländer um 80 % und für das Jahr 2023 um die verbliebenen 20 % der je Bundesland nicht verbrauchten Mittel gemäß Art. 4 Abs. 1 der Vereinbarung gemäß Art. 15a B-VG über den Ausbau der ganztägigen Schulformen, BGBl. I Nr. 115/2011, sowie Art. 4 Abs. 2 und Art. 5 Abs. 2 der Vereinbarung gemäß Art. 15a B-VG über den weiteren Ausbau ganztägiger Schulformen, BGBl. I Nr. 192/2013.
+(3) Werden die Beträge des Bundes gemäß Abs. 2 im jeweiligen Bundesland nicht zur Gänze ausgeschöpft, können diese bis in das Jahr 2033 jeweils in das nächste und übernächste Jahr übertragen werden. Dasselbe gilt für die Beträge gemäß Abs. 2b, jedoch können die Mittel nur bis in das Jahr 2024 übertragen werden.
 (4) Jedenfalls 75 % bis 80 % der Gesamtsummen pro Bundesland gemäß Abs. 2 dürfen ausschließlich zur Erreichung des Ausbauziels entsprechend den Ausbauplänen gemäß § 5 Abs. 7 für die schulische Tagesbetreuung und die Ferienbetreuung im Zusammenhang mit neu geschaffenen Betreuungsplätzen für Qualitätsverbesserungen im Infrastrukturbereich, zur Abdeckung von tatsächlich anfallenden Personalkosten im Freizeitbereich schulischer Tagesbetreuungen (§ 8 lit. j des Schulorganisationsgesetzes, BGBl. Nr. 242/1962) sowie für außerschulische Betreuungsangebote an ganztägigen Schulformen in den Ferienzeiten bzw. an für schulfrei erklärten Tagen nach Maßgabe der folgenden Bestimmungen für öffentliche allgemein bildende Pflichtschulen, die nicht Praxisschulen sind, und für mit dem Öffentlichkeitsrecht ausgestattete ganztägige Schulen bis zur neunten Schulstufe eingesetzt werden.
 (4a) Die verbleibenden bis zu 25 % der Mittel gemäß Abs. 2 und die Mittel gemäß Abs. 2b können für bestehende schulische Tagesbetreuungen für Qualitätsverbesserungen im Infrastrukturbereich, zur Abdeckung von tatsächlich anfallenden Personalkosten im Freizeitbereich schulischer Tagesbetreuungen (§ 8 lit. j des Schulorganisationsgesetzes) sowie für bestehende außerschulische Betreuungsangebote an ganztägigen Schulformen in den Ferienzeiten bzw. an für schulfrei erklärten Tagen nach Maßgabe der folgenden Bestimmungen für öffentliche allgemein bildende Pflichtschulen, die nicht Praxisschulen sind, und für mit dem Öffentlichkeitsrecht ausgestattete ganztägige Schulen bis zur neunten Schulstufe verwendet werden.
-(4b) In Ländern, in welchen der Anteil der Schülerinnen und Schüler in ganztägigen Schulen entsprechend den Daten der Stellenplananträge gemäß Art. IV des Bundesverfassungsgesetzes, mit dem das Bundes-Verfassungsgesetz in der Fassung von 1929 hinsichtlich des Schulwesens geändert wird, BGBl. Nr. 215/1962, des jeweiligen Schuljahres bereits mindestens 30 % beträgt, stehen die Gesamtsummen gemäß Abs. 2 auch für Maßnahmen gemäß Abs. 4a zur Verfügung.
+(4b) In Ländern, in welchen der Anteil der Schülerinnen und Schüler in ganztägigen Schulen entsprechend den Daten der Stellenplananträge gemäß Art. IV des Bundesverfassungsgesetzes, mit dem das Bundes-Verfassungsgesetz in der Fassung von 1929 hinsichtlich des Schulwesens geändert wird, BGBl. Nr. 215/1962, des jeweiligen Schuljahres bereits mindestens 30 % beträgt, stehen die Gesamtsummen gemäß Abs. 2 auch für Maßnahmen gemäß Abs. 4a zur Verfügung. Gemäß § 2 Abs. 3 ins übernächste Jahr übertragene Mittel stehen befristet bis zum Jahr 2024 ebenfalls für Maßnahmen gemäß Abs. 4a zur Verfügung.
 (5) Die für das Jahr 2020 vorgesehenen Anschubfinanzierungsmittel gemäß Abs. 2b können nach Maßgabe des § 3 auch für infrastrukturelle Maßnahmen des Schuljahres 2018/19 verwendet werden, die noch nicht nach einer der in Abs. 2b genannten Vereinbarungen gemäß Art. 15a B-VG gefördert wurden.
 
 ## § 3
@@ -125,11 +125,11 @@ Die Länder haben der zuständigen Bundesministerin oder dem zuständigen Bundes
 § 8. Die Länder überprüfen vor der Zuweisung von Mitteln an die Schulerhalter, ob die Erfordernisse für die Gewährung von Mitteln im Sinne der Zielsetzungen gemäß § 1 und entsprechend den Bedingungen gemäß § 5 sowie unter Beachtung der Richtlinien gemäß § 6 vorliegen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40216047","since":"2019-09-01","amended_by":"BGBl. I Nr. 87/2019"} -->
+<!-- {"label":"§ 9","id":"NOR40245803","since":"2022-09-01","amended_by":"BGBl. I Nr. 132/2022"} -->
 
 **Auszahlung der Zweckzuschüsse**
 § 9. (1) Die Auszahlung der Zweckzuschüsse an die Länder erfolgt jährlich nach vorheriger bedarfsgerechter Anforderung durch die Länder unter Berücksichtigung bereits ausgezahlter und nicht verbrauchter Mittel und der Ausbaupläne gemäß § 5 Abs. 7 im März durch das Bundesministerium für Bildung, Wissenschaft und Forschung.
-(2) Nicht verbrauchte Mittel eines Jahres sind, sofern sie nicht gemäß § 2 Abs. 3 übertragen werden, spätestens im jeweils übernächsten Jahr an den Bund zurückzuzahlen. Nicht verbrauchte Mittel gemäß § 2 Abs. 2b sind bis spätestens 2022 an den Bund zurückzuzahlen.
+(2) Nicht verbrauchte Mittel eines Jahres sind, sofern sie nicht gemäß § 2 Abs. 3 übertragen werden, spätestens im jeweils übernächsten Jahr an den Bund zurückzuzahlen. Nicht verbrauchte Mittel gemäß § 2 Abs. 2b sind bis spätestens im Jahr 2024 an den Bund zurückzuzahlen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40216048","since":"2019-09-01","amended_by":"BGBl. I Nr. 87/2019"} -->
