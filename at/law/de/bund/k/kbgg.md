@@ -128,10 +128,10 @@ Hat der verhinderte Elternteil bereits Kinderbetreuungsgeld für dieses Kind bez
 § 5d. Abweichend von § 2 Abs. 2 können die Eltern aus Anlass des erstmaligen Wechsels gleichzeitig Kinderbetreuungsgeld in der Dauer von bis zu 31 Tagen in Anspruch nehmen, wodurch sich die Anspruchsdauer um diese Tage reduziert.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40182281","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
+<!-- {"label":"§ 6","id":"NOR40262514","since":"2022-09-01","amended_by":"BGBl. I Nr. 64/2024"} -->
 
 **Ruhen**
-§ 6. (1) Der Anspruch auf Kinderbetreuungsgeld ruht, sofern ein Anspruch auf Wochengeld gemäß § 162 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, oder vergleichbare Leistungen nach anderen österreichischen oder ausländischen Rechtsvorschriften besteht, in der Höhe des Wochengeldes bzw. in der Höhe der vergleichbaren Leistungen.
+§ 6. (1) Der Anspruch auf Kinderbetreuungsgeld ruht, sofern ein Anspruch auf Wochengeld gemäß § 162 ASVG oder Sonderwochengeld gemäß § 163 ASVG oder vergleichbare Leistungen nach anderen österreichischen oder ausländischen Rechtsvorschriften besteht, in der Höhe des Wochengeldes, des Sonderwochengeldes oder vergleichbarer Leistungen.
 (1a) Der Anspruch auf Kinderbetreuungsgeld ruht, sofern ein Anspruch auf eine Leistung gemäß § 102a des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978, oder § 98 des Bauern-Sozialversicherungsgesetzes (BSVG), BGBl. Nr. 559/1978, oder vergleichbare Leistungen nach anderen österreichischen oder ausländischen Rechtsvorschriften besteht, in der Höhe des Wochengeldes gemäß § 102a Abs. 5 GSVG.
 (2) Der Anspruch auf Kinderbetreuungsgeld für ein Kind ruht für den Vater nicht, sofern für die Mutter ein Anspruch gemäß Abs. 1 anlässlich der Geburt eines weiteren Kindes besteht.
 (3) Der Anspruch auf Leistungen nach diesem Bundesgesetz ruht, sofern Anspruch auf ausländische Familienleistungen besteht, in der Höhe der ausländischen Leistungen. Der Differenzbetrag zwischen den ausländischen Familienleistungen und den Leistungen nach diesem Bundesgesetz wird nach Ende der ausländischen Familienleistungen auf die laufenden Leistungen nach diesem Bundesgesetz angerechnet. Das Ruhen und die Anrechnung erfolgen jedoch jeweils nur in der Höhe, in der sie nicht bereits eine andere österreichische Familienleistung zum Ruhen gebracht und auf diese angerechnet wurden.
@@ -254,7 +254,7 @@ Hat der verhinderte Elternteil bereits Kinderbetreuungsgeld für dieses Kind bez
 (3) Nur bei Erfüllung der nationalen Gleichstellungserfordernisse des Abs. 2 zweiter Satz liegt eine gleichgestellte Situation im Sinne des Art. 68 iVm Art. 1 lit. a der Verordnung (EG) Nr. 883/2004 zur Koordinierung der Systeme der sozialen Sicherheit, ABl. Nr. L 166 vom 30.04.2004 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 1372/2013, ABl. Nr. L 346 vom 20.12.2013 S. 27, vor, wobei diese der Ausübung einer Erwerbstätigkeit gleichgestellte Situation für alle Eltern spätestens mit Ablauf des zweiten Lebensjahres eines Kindes endet. Eine Scheinkarenz löst keine österreichische Zuständigkeit aus, dasselbe gilt für Zeiten, in denen mangels Erfüllung der gesetzlichen Voraussetzungen kein gesetzlicher Anspruch auf die österreichische Karenz besteht, etwa bei gleichzeitiger Inanspruchnahme einer in- oder ausländischen Karenzzeit durch den anderen Elternteil.
 
 ## § 24a
-<!-- {"label":"§ 24a","id":"NOR40182288","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
+<!-- {"label":"§ 24a","id":"NOR40262515","since":"2022-09-01","amended_by":"BGBl. I Nr. 64/2024"} -->
 
 **Höhe**
 § 24a. (1) Das Kinderbetreuungsgeld beträgt täglich
@@ -265,6 +265,7 @@ Hat der verhinderte Elternteil bereits Kinderbetreuungsgeld für dieses Kind bez
 - 5. sofern Z 1 bis 4 nicht anwendbar sind:
 | Summe der maßgeblichen Einkünfte x 0,62 + 4000 365 |
 Die Berechnung des fiktiven Wochengeldes nach Z 3 und 4 erfolgt mit der Maßgabe, dass auf den Zeitraum vor den letzten acht Wochen vor Geburt des Kindes und nicht auf den Eintritt des Versicherungsfalles der Mutterschaft abzustellen ist.
+(1a) Sonderwochengeld gemäß § 163 ASVG ist kein Wochengeld im Sinne des Abs. 1 und bleibt bei der Berechnung der Höhe des Kinderbetreuungsgeldes als Ersatz des Erwerbseinkommens außer Ansatz.
 (2) Das Kinderbetreuungsgeld nach Abs. 1 beträgt in jedem Fall mindestens den Tagsatz nach Abs. 1 Z 5, höchstens jedoch 66 € täglich.
 (3) Maßgebliche Einkünfte sind jene Einkünfte gemäß § 2 Abs. 3 Z 1 bis 3 des EStG 1988 sowie Einkünfte gemäß § 2 Abs. 3 Z 4 des EStG 1988, wenn sie auf Grund eines bestehenden Dienstverhältnisses erzielt wurden, die im zum Zeitpunkt der Antragstellung geltenden Einkommensteuerbescheid für das letzte Kalenderjahr vor der Geburt des Kindes ausgewiesen sind. Liegt zum Zeitpunkt der Antragstellung noch kein Einkommensteuerbescheid für dieses Kalenderjahr vor, ist der erste erlassene Einkommensteuerbescheid für dieses Kalenderjahr heranzuziehen. Bis zur Feststellung der tatsächlichen Höhe gebührt Kinderbetreuungsgeld vorläufig in der nach § 33 Abs. 5 festgelegten Höhe. Abweichend von § 30 erfolgt eine Berichtigung der Leistungshöhe aufgrund späterer Abänderungen und Aufhebungen dieses Einkommensteuerbescheides (insbesondere nach den §§ 276 Abs. 1, 293 bis 303 BAO), sofern die Berichtigung ausdrücklich verlangt wird oder eine von Amts wegen eingeleitete Überprüfung ergibt, dass die Abänderung und Aufhebung des Bescheides nicht auf ein überwiegendes Verschulden der Abgabenbehörde zurückzuführen ist.
 (4) Werden die in § 24c vorgesehenen Mutter-Kind-Pass-Untersuchungen nicht bis zu den vorgesehen Zeitpunkten nachgewiesen, so reduziert sich der Anspruch auf Kinderbetreuungsgeld für jeden Elternteil um 1 300 Euro.
