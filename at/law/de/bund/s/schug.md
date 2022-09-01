@@ -397,7 +397,7 @@ geben.
 - 2. in Abs. 1 und 4 unter „Unterrichtsjahr“ ein Semester zu verstehen ist,
 - 3. Abs. 3 letzter Satz nicht Anwendung findet,
 - 4. in Abs. 4 an Stelle des „Achtfachen“ das „Vierfache“ der wöchentlichen Stundenzahl eines Pflichtgegenstandes zu verstehen ist und eine angemessene, kürzere als die vierwöchige Ferialpraxis vorgesehen werden kann und
-- 5. in Abs. 6 unter „Unterrichtsjahr“ das Sommersemester zu verstehen ist und die Klassenkonferenz am Ende des Wintersemesters in der letzten Unterrichtswoche vor den Semesterferien abzuhalten ist.
+- 5. in Abs. 6 unter „Unterrichtsjahr“ das Sommersemester zu verstehen ist und die Klassenkonferenz am Ende des Wintersemesters in der letzten Unterrichtswoche vor dem Ende des ersten Semesters abzuhalten ist.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40019408","since":"2001-09-01","amended_by":"BGBl. I Nr. 78/2001"} -->
