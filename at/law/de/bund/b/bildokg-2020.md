@@ -130,7 +130,7 @@ nach dem Abgang der Schülerin oder des Schülers von der Bildungseinrichtung au
 (8) Die Bundesanstalt „Statistik Österreich“ hat hinsichtlich der gemäß § 18 Abs. 2 für Zwecke der Bundesstatistik zum Bildungswesen übermittelten Daten in jedem Datensatz spätestens 60 Jahre nach der letzten Datenmeldung zu dieser Schülerin oder diesem Schüler bzw. dieser oder diesem Studierenden den Personenbezug zu löschen. Davon abweichend ist der Personenbezug zum Datum gemäß § 18 Abs. 2 Z 1 lit. o spätestens 20 Jahre nach der letzten Datenmeldung zu dieser Schülerin oder diesem Schüler zu löschen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40230941","since":"2021-01-08"} -->
+<!-- {"label":"§ 5","id":"NOR40230942","since":"2022-09-01"} -->
 
 **2. Abschnitt**
 **Datenverarbeitungen hinsichtlich der Schülerinnen und Schüler**
@@ -385,7 +385,7 @@ verarbeitet und zusammengeführt.
 (3) Berichtszeitraum ist jeweils der der Datenübermittlung vorangegangene Zeitraum ab Stichtag.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40230952","since":"2021-01-08"} -->
+<!-- {"label":"§ 15","id":"NOR40230953","since":"2022-09-01"} -->
 
 **5. Abschnitt**
 **Datenverarbeitungen hinsichtlich des Bildungscontrollings**
@@ -902,6 +902,33 @@ Die Universitäten, Pädagogischen Hochschulen, Fachhochschulen und Fachhochschu
   - b) Kennzeichnung des Studiums bzw. der Studienrichtungsgruppe, für welches bzw. für welche die Zulassung zur Studienberechtigungsprüfung beantragt wurde,
   - c) Datum des Antrages auf Zulassung zur Studienberechtigungsprüfung und
   - d) Datum der erfolgreichen Ablegung der Studienberechtigungsprüfung.
+
+## Anl. 9
+<!-- {"label":"Anl. 9","id":"NOR40230974","since":"2022-09-01"} -->
+
+**Anlage 9 zu § 15 Abs. 3**
+**Verarbeitung von Daten hinsichtlich der Bildungs- und Erwerbskarrieren:**
+Die Bundesanstalt „Statistik Österreich“ hat folgende Daten gemäß § 15 Abs. 3 schülerinnen- und schülerbezogen zu verarbeiten:
+- 1. Daten hinsichtlich der Bildungskarrieren:
+  - a) das bPK-BF in verschlüsselter Form und das bPK-AS,
+  - b) das Geschlecht,
+  - c) das Alter bei Abschluss bzw. Wechsel/Abbruch,
+  - d) bis zu drei Erstsprachen, in denen der Spracherwerb bis zur Vollendung des dritten Lebensjahres erfolgte, sowie bis zu drei im Alltag gebrauchte Sprachen der Schülerin oder des Schülers,
+  - e) die Schulkennzahl des Schulstandortes,
+  - f) den Urbanisierungsgrad des Schulstandortes,
+  - g) das Schuljahr des Abschlusses,
+  - h) bei Wechsel/Abbrüchen: die zuletzt besuchte Schulstufe vor dem Wechsel/Abbruch,
+  - i) die besuchte Schulart und Schulform/Hochschule und Ausbildung in zumindest drei Einzeljahren nach dem Auftreten eines Ausgangsereignisses,
+  - j) bei Abschlüssen: der Abbruch der Folgeausbildung,
+  - k) bei Abbrüchen: Art des Abbruchs,
+  - l) die Schulart und Schulform/hochschulische Ausbildung des nachfolgenden Abschlusses und
+  - m) die Anzahl der nachfolgenden Wechsel von Folgeausbildungen;
+- 2. Daten hinsichtlich der Erwerbskarrieren in folgender Differenzierung:
+  - a) das bPK-AS,
+  - b) das Geschlecht,
+  - c) das Alter bei Abschluss bzw. Wechsel/Abbruch,
+  - d) bis zu drei Erstsprachen, in denen der Spracherwerb bis zur Vollendung des dritten Lebensjahres erfolgte, sowie bis zu drei im Alltag gebrauchte Sprachen der Schülerin oder des Schülers und
+  - e) der Arbeitsmarktstatus.
 
 ## Anl. 10
 <!-- {"label":"Anl. 10","id":"NOR40230975","since":"2021-09-01"} -->
