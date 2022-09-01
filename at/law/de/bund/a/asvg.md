@@ -330,9 +330,9 @@ Anm. 1: Soweit auf den Begriff „fachmännischer Laienrichter“ in der jeweili
 (5b) Die Pflichtversicherung der im § 8 Abs. 1 Z 5 bezeichneten Personen beginnt mit dem Tag, ab dem das Überbrückungsgeld gebührt.
 (5c) Die Pflichtversicherung der im § 8 Abs. 1 Z 4a bezeichneten Personen beginnt mit dem Beginn des Freiwilligen Integrationsjahres.
 (6) Die Krankenversicherung der Pensionisten (§ 8 Abs. 1 Z 1 lit. a, b und d) beginnt mit dem Tage des Anfalls der Pension, die Krankenversicherung der Übergangsgeldbezieher (§ 8 Abs. 1 Z 1 lit. a) beginnt mit dem Tage, ab dem das Übergangsgeld gebührt.
-(6a) Die Krankenversicherung der KinderbetreuungsgeldbezieherInnen (§ 8 Abs. 1 Z 1 lit. f) beginnt mit dem Tag, ab dem das Kinderbetreuungsgeld gebührt oder nur deshalb nicht gebührt, weil der Anspruch nach § 6 Abs. 1 Z 1 KBGG ruht. Die Krankenversicherung der Familienzeitbonusbezieher (§ 8 Abs. 1 Z 1 lit. g) beginnt mit dem Tag, ab dem der Familienzeitbonus gebührt.
+(6a) Die Krankenversicherung der KinderbetreuungsgeldbezieherInnen (§ 8 Abs. 1 Z 1 lit. f) beginnt mit dem Tag, ab dem das Kinderbetreuungsgeld gebührt oder nur deshalb nicht gebührt, weil der Anspruch nach § 6 Abs. 1 Z 1 KBGG ruht. Die Krankenversicherung der Familienzeitbonusbezieher (§ 8 Abs. 1 Z 1 lit. g) beginnt mit dem Tag, ab dem der Familienzeitbonus gebührt. Die Krankenversicherung der Personen, die Sonderwochengeld beziehen (§ 8 Abs. 1 Z 1 lit. h), beginnt mit dem Tag, ab dem Sonderwochengeld gebührt.
 (6b) Die Pensionsversicherung nach § 8 Abs. 1 Z 2 beginnt
-- 1. bei den in lit. a genannten Personen mit dem Tag, ab dem Wochengeld bezogen wird;
+- 1. bei den in lit. a genannten Personen mit dem Tag, ab dem Wochen- oder Sonderwochengeld bezogen wird;
 - 2. bei den in lit. b genannten Personen mit dem Tag, ab dem die Geldleistung bezogen wird oder die Notstandshilfe ausschließlich wegen Anrechnung des Einkommens des Partners/der Partnerin nicht bezogen wird;
 - 3. bei den in lit. c genannten Personen mit dem Tag, ab dem Krankengeld oder Rehabilitationsgeld oder Wiedereingliederungsgeld bezogen wird;
 - 4. bei den in lit. d genannten Personen mit dem Tag, an dem der Präsenz- oder Ausbildungsdienst angetreten wird;
@@ -919,7 +919,7 @@ Ebenso kann die Trägerkonferenz mit einer Mehrheit von drei Vierteln ihrer Mitg
   - b) (mehrfach) geringfügig beschäftigten Personen,
   - c) Bezieherinnen und Beziehern von Kinderbetreuungsgeld (§ 8 Abs. 1 Z 1 lit. f),
   - d) Bezieherinnen und Beziehern von Krankengeld, wenn der Anspruch nicht zur Gänze oder zur Hälfte nach § 143 Abs. 1 Z 3 ruht,
-  - e) Bezieherinnen von Wochengeld,
+  - e) Personen, die Wochen- oder Sonderwochengeld beziehen,
   - f) Bezieherinnen und Beziehern von Rehabilitationsgeld, wenn der Anspruch nicht zur Gänze oder zur Hälfte nach § 143a Abs. 3 ruht oder Teilrehabilitationsgeld nach § 143a Abs. 4 geleistet wird,
   - g) Beziehern von Familienzeitbonus (§ 8 Abs. 1 Z 1 lit. g),
 - 4. die sonst zur Ausstellung von Krankenscheinen (Abs. 1) verpflichtete Stelle bzw. nach Ablösung des Krankenscheines durch die ecard zuletzt verpflichtet gewesene Stelle.
@@ -934,7 +934,8 @@ Anm. 1: gemäß BGBl. II Nr. 348/2019 für 2020: 12,30 €
 gemäß BGBl. II Nr. 576/2020 für 2021: 12,70 €
 gemäß BGBl. II Nr. 590/2021 für 2022: 12,95 €
 gemäß BGBl. II Nr. 459/2022 für 2023: 13,35 €
-gemäß BGBl. II Nr. 407/2023 für 2024: 13,80 €)
+gemäß BGBl. II Nr. 407/2023 für 2024: 13,80 €
+gemäß BGBl. II Nr. 417/2024 für 2025: 14,65 €)
 
 ## § 31d
 <!-- {"label":"§ 31d","id":"NOR40211032","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
@@ -1039,7 +1040,7 @@ gemäß BGBl. II Nr. 407/2023 für 2024: 13,80 €)
 - 8. für die gemäß § 4 Abs. 1 Z 12 pflichtversicherten ehemaligen Militärpersonen auf Zeit dem Bundesministerium für Landesverteidigung;
 (Anm.: Z 9 aufgehoben durch BGBl. I Nr. 144/2015)
 - 10. für die nach § 8 Abs. 1 Z 2 lit. h pflichtversicherten Wissenschaftlichen (Künstlerischen) MitarbeiterInnen (in Ausbildung) der jeweiligen Universität (Universität der Künste);
-- 11. für die nach § 8 Abs. 1 Z 2 lit. a pflichtversicherten Wochengeld-Anspruchsberechtigten dem Krankenversicherungsträger;
+- 11. für die nach § 8 Abs. 1 Z 2 lit. a und die nach § 8 Abs. 1 Z 1 lit. h pflichtversicherten Personen, die Anspruch auf Wochen- oder Sonderwochengeld haben, dem Krankenversicherungsträger;
 - 12. für die nach § 8 Abs. 1 Z 2 lit. b pflichtversicherten Personen dem Arbeitsmarktservice;
 - 13. für die nach § 8 Abs. 1 Z 2 lit. c pflichtversicherten BezieherInnen von Krankengeld dem Krankenversicherungsträger;
 - 13a. für die nach § 8 Abs. 1 Z 1 lit. d und Z 2 lit. c pflichtversicherten BezieherInnen von Rehabilitationsgeld dem Pensionsversicherungsträger;
@@ -1222,7 +1223,7 @@ Der Dienstgeber hat dafür zu sorgen, dass bei seiner Abwesenheit von der Betrie
 - 9. bei den nach § 4 Abs. 1 Z 12 pflichtversicherten Personen die Geldleistung gemäß § 4 Abs. 1 des Militärberufsförderungsgesetzes;
 - 10. bei Dienstnehmern, für die dem Dienstgeber ein Altersteilzeitgeld, eine Altersteilzeitbeihilfe oder eine Beihilfe zum Solidaritätsprämienmodell gewährt wird – abweichend von Z 1 –, die Beitragsgrundlage vor Herabsetzung der Normalarbeitszeit;
 - 11. bei den nach § 8 Abs. 1 Z 2 lit. h pflichtversicherten Personen der Ausbildungsbeitrag nach § 6f des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste einschließlich einer gesonderten Abgeltung für die Mitwirkung an der Durchführung der Aufgaben der Universität (Universität der Künste) im Rahmen der Teilrechtsfähigkeit;
-- 12. bei den nach § 8 Abs. 1 Z 2 lit. a pflichtversicherten Wochengeld-Anspruchsberechtigten das Dreißigfache des Wochengeldes;
+- 12. bei den nach § 8 Abs. 1 Z 2 lit. a pflichtversicherten Personen das Dreißigfache des täglichen Wochen- oder Sonderwochengeldes;
 - 13. bei den nach § 8 Abs. 1 Z 2 lit. b pflichtversicherten BezieherInnen einer Geldleistung und Personen, welche die Notstandshilfe oder erweiterte Überbrückungshilfe ab dem Jahr 2005 ausschließlich wegen Anrechnung des Einkommens des Partners/der Partnerin nicht beziehen können
   - a) bei Bezug von Arbeitslosengeld oder Überbrückungshilfe oder Übergangsgeld oder Weiterbildungsgeld für jeden Tag des Leistungsbezuges jeweils ein Dreißigstel von 70% der Bemessungsgrundlage nach § 21 AlVG;
   - b) bei Bezug von Notstandshilfe oder erweiterter Überbrückungshilfe sowie bei Nichtbezug von Notstandshilfe oder erweiterter Überbrückungshilfe ausschließlich wegen Anrechnung des Einkommens des Partners/der Partnerin 92% des Wertes nach lit. a;
@@ -1258,24 +1259,28 @@ gemäß BGBl. II Nr. 576/2020 für 2021: 1 986,04 €
 gemäß BGBl. II Nr. 590/2021 für 2022: 2 027,75 €
 gemäß BGBl. II Nr. 459/2022 für 2023: 2 090,61 €
 gemäß BGBl. II Nr. 407/2023 für 2024: 2 163,78 €
+gemäß BGBl. II Nr. 417/2024 für 2025: 2 300,10 €,)
 Anm. 2: für 2019: 75,54 €
 für 2020: 77,88 €
 für 2021: 80,45 €
 für 2022: 82,14 €
 für 2023: 84,69 €
 für 2024: 87,65 €
+für 2025: 93,17 €
 Anm. 3: für 2019: 39,45 €
 für 2020: 40,67 €
 für 2021: 42,01 €
 für 2022: 42,89 €
 für 2023: 44,22 €
 für 2024: 45,77 €
+für 2025: 48,65 €
 Anm. 4: für 2019: 28,04 €
 für 2020: 28,91 €
 für 2021: 29,86 €
 für 2022: 30,49 €
 für 2023: 31,44 €
-für 2024: 32,54 €)
+für 2024: 32,54 €
+für 2025: 34,59 €)
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR12113450","since":"1997-04-23","amended_by":"BGBl. I Nr. 139/1997"} -->
@@ -3152,8 +3157,8 @@ gemäß BGBl. II Nr. 459/2022 für 2023: 6,85 €)
 - f) die nach § 8 Abs. 1 Z 1 lit. d Teilversicherten;
 - g) die nach § 8 Abs. 1 Z 1 lit. f Teilversicherten;
 - h) die nach § 8 Abs. 1 Z 5 Teilversicherten;
-- i) die nach § 8 Abs. 1 Z 1 lit. g Teilversicherten.
-(Anm.: lit. j aufgehoben durch Art. 1 Z 5, BGBl. I Nr. 54/2018)
+- i) die nach § 8 Abs. 1 Z 1 lit. g Teilversicherten;
+- j) die nach § 8 Abs. 1 Z 1 lit. h Teilversicherten.
 (3) Nach Abs. 1 Anspruchsberechtigte, die Pflichtmitglieder der Tierärztekammern und die der Österreichischen Zahnärztekammer angehörenden Dentisten/Dentistinnen haben den Beginn der Arbeitsunfähigkeit infolge Krankheit dem Versicherungsträger innerhalb einer Woche zu melden. Die Meldung der Arbeitsunfähigkeit durch den behandelnden Arzt oder durch eine Krankenanstalt ist der Meldung durch den Anspruchsberechtigten gleichzuhalten.
 
 ## § 139
@@ -3515,6 +3520,7 @@ für 2026: 26,87 €)
 (Anm.: Abs. 2 aufgehoben durch BGBl. Nr. 408/1990)
 (3) Die Leistungen im Falle der Mutterschaft für die Ehegattin eines Versicherten werden auch nach Auflösung der Ehe durch Tod des Versicherten, Aufhebung oder Scheidung sowie nach Nichtigerklärung der Ehe gewährt, wenn die Entbindung vor dem Ablauf des 302. Tages nach der Auflösung oder Nichtigerklärung der Ehe stattfindet.
 (4) Ergibt sich bei der Anwendung des Abs. 3, daß ein Anspruch auf die Leistungen im Falle der Mutterschaft für Angehörige gegen mehrere Versicherungsträger oder gegen einen Versicherungsträger mehrfach begründet ist, so sind diese Leistungen nur einmal zu gewähren. Leistungspflichtig ist der Versicherungsträger, der zuerst in Anspruch genommen wird.
+(5) Die Leistungen nach §§ 159 bis 161 sind den nach § 8 Abs. 1 Z 1 lit. h teilversicherten Personen auch zu gewähren, wenn der im § 120 Z 3 festgelegte Zeitpunkt bereits vor Beginn der Teilversicherung eingetreten ist.
 
 ## § 159
 <!-- {"label":"§ 159","id":"NOR12093646","since":"1992-01-01","amended_by":"BGBl. Nr. 676/1991"} -->
@@ -3549,7 +3555,11 @@ für 2026: 26,87 €)
 - c) Zeiten, während deren die Versicherte nach den §§ 14a, 14b, 14c, oder 14d AVRAG oder einer gleichartigen Regelung zum Zwecke der Sterbebegleitung eines (einer) nahen Verwandten, der Begleitung eines schwersterkrankten Kindes oder der Pflege eines/einer nahen Angehörigen (Pflegekarenz) nicht das volle oder kein Arbeitsentgelt bezogen hat oder
 - d) Zeiten, in denen Wiedereingliederungsgeld bezogen wurde,
 so bleiben diese Zeiten bei der Ermittlung des durchschnittlichen Arbeitsverdienstes außer Betracht. Liegen in dem maßgebenden Zeitraum nur Zeiten der in lit. a, b, c oder d bezeichneten Art vor, so verlängert sich der maßgebende Zeitraum um diese Zeiten; diese Zeiten bleiben bei der Berechnung des durchschnittlichen Arbeitsverdienstes außer Betracht. In den Fällen des § 122 Abs. 3 erster Satz sind, wenn dies für die Versicherte günstiger ist, für die Ermittlung der Höhe des Wochengeldes nicht die letzten 13 Wochen bzw. drei Kalendermonate vor dem Eintritt des Versicherungsfalles der Mutterschaft heranzuziehen, sondern die letzten 13 Wochen bzw. drei Kalendermonate vor dem Ende der Pflichtversicherung oder vor dem Ende des Dienstverhältnisses.
-(3a) Abweichend von Abs. 3 gebührt das Wochengeld
+(3a) Wochengeld in Höhe des Sonderwochengeldes gebührt, sofern dies für die versicherte Person günstiger ist, wenn
+- 1. nicht im gesamten Zeitraum der letzten 13 Wochen bzw. drei Kalendermonate vor dem Eintritt des Versicherungsfalles der Mutterschaft ein Arbeitsverdienst vorlag, da eine Karenz nach dem MSchG oder vergleichbaren österreichischen Rechtsvorschriften in Anspruch genommen wurde, oder
+- 2. der Versicherungsfall der Mutterschaft vor dem Ablauf des zweiten Lebensjahres eines leiblichen, an Kindes statt angenommenen oder in unentgeltliche Pflege genommenen und im gemeinsamen Haushalt lebenden Kindes eintritt und die Arbeitszeit gegenüber der Arbeitszeit vor Bestehen dieses Anspruchs herabgesetzt war.
+§ 163 Abs. 3 ist mit der Maßgabe anzuwenden, dass zur Ermittlung der Bemessungsgrundlage jener Arbeitsverdienst heranzuziehen ist, welcher dem letzten Wochengeldbezug oder im Falle einer Inpflegenahme oder Adoption der letzten Karenz nach dem MSchG voranging.“
+(3b) Abweichend von Abs. 3 gebührt das Wochengeld
 - 1. den nach § 19a Abs. 6 als Pflichtversicherte geltenden Selbstversicherten in der Höhe von 6,83 € (Anm. 1) täglich;
 - 2. den Bezieherinnen von Kinderbetreuungsgeld in der Höhe des gebührenden, täglichen Kinderbetreuungsgeldes; § 122 Abs. 3 ist nicht anzuwenden, soweit es sich um Geldleistungen (Wochengeld) handelt.
 (Anm.: Z 3 aufgehoben durch BGBl. I Nr. 53/2016)
@@ -3566,6 +3576,15 @@ gemäß BGBl. II Nr. 576/2020 für 2021: 9,61 €
 gemäß BGBl. II Nr. 590/2021 für 2022: 9,78 €
 gemäß BGBl. II Nr. 459/2022 für 2023: 10,35 €
 gemäß BGBl. II Nr. 407/2023 für 2024: 11,35 €)
+
+## § 163
+<!-- {"label":"§ 163","id":"NOR40262586","since":"2022-09-01","amended_by":"BGBl. I Nr. 64/2024"} -->
+
+**Sonderwochengeld**
+§ 163. (1) Sonderwochengeld gebührt Personen, die sich zum in § 120 Z 3 festgelegten Zeitpunkt in einer Karenz nach dem MSchG oder nach vergleichbaren österreichischen Rechtsvorschriften befinden und keinen Anspruch auf Wochengeld nach § 162 haben, sofern ein solcher Anspruch bestünde, wäre das Dienstverhältnis nicht karenziert, oder zwar kein Anspruch auf Wochengeld bestünde, aber nach der Geburt des Kindes, das den Anspruch auf Karenz begründet, aufgrund einer Selbstversicherung nach § 19a ein Anspruch auf Wochen- oder Sonderwochengeld bestand.
+(2) Sonderwochengeld gebührt für die letzten acht Wochen vor der voraussichtlichen Entbindung, für den Tag der Entbindung und für die ersten acht Wochen nach der Entbindung. Davon abweichend gebührt das Sonderwochengeld bei Frühgeburten, Mehrlingsgeburten oder Kaiserschnittentbindungen in den ersten zwölf Wochen nach der Entbindung. Über die vorstehenden Fristen vor und nach der Entbindung hinaus gebührt Sonderwochengeld in Fällen nach § 120 Z 3 zweiter Satz ab dem Ende der Karenz. § 162 Abs. 2 ist anzuwenden.
+(3) Das Sonderwochengeld gebührt im Ausmaß des erhöhten Krankengeldes nach § 141 Abs. 2, wobei die Bemessungsgrundlage nach § 125 anhand jenes Arbeitsverdienstes zu ermitteln ist, welcher dem Ende des letzten Entgeltanspruches vorangegangen ist. Liegt der zuletzt gebührende Arbeitsverdienst zur Gänze in einem vergangenen Kalenderjahr, so ist er mit den Anpassungsfaktoren (§ 108f) des laufenden Kalenderjahres und der dazwischenliegenden Kalenderjahre zu vervielfachen. Bestand der der Karenz vorangegangene Anspruch auf Wochengeld aufgrund einer Selbstversicherung nach § 19a, gebührt Sonderwochengeld in Höhe des in § 141 Abs. 5 genannten Betrags. §§ 166 und 167 sind anzuwenden.
+(4) Zuständig ist jener Krankenversicherungsträger, bei welchem aufgrund des karenzierten Dienstverhältnisses eine Pflichtversicherung bestand.
 
 ## § 165
 <!-- {"label":"§ 165","id":"NOR40190890","since":"2017-01-19","amended_by":"BGBl. I Nr. 30/2017"} -->
@@ -3596,7 +3615,7 @@ gemäß BGBl. II Nr. 407/2023 für 2024: 11,35 €)
 <!-- {"label":"§ 168","id":"NOR40262584","since":"2022-09-01","amended_by":"BGBl. I Nr. 64/2024"} -->
 
 **Aufwendungen für das Wochengeld**
-§ 168. Die Aufwendungen für das Wochengeld (§ 162) sind unbeschadet des aus Mitteln des Familienlastenausgleichsfonds zu leistenden Ersatzes von den Trägern der Krankenversicherung zu 30 vH zu tragen.
+§ 168. Die Aufwendungen für das Wochengeld (§ 162) und das Sonderwochengeld (§ 163) sind unbeschadet des aus Mitteln des Familienlastenausgleichsfonds zu leistenden Ersatzes von den Trägern der Krankenversicherung zu 30 vH zu tragen.
 
 ## § 172
 <!-- {"label":"§ 172","id":"NOR40061156","since":"2005-01-01","amended_by":"BGBl. I Nr. 171/2004"} -->
