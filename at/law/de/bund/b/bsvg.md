@@ -5592,6 +5592,19 @@ Anm. 2: Art. 3 Z 5 der Novelle BGBl. I Nr. 28/2021 lautet: „Im § 372 Abs. 2 b
 (2) Die Versicherungsanstalt hat für die Durchführung eines COVID-19-Tests nach Abs. 1 für die Probenentnahme samt Material bzw. für die Auswertung der Probe sowie für die jeweilige Dokumentation jeweils ein pauschales Honorar zu bezahlen. Zuzahlungen der Patientinnen und Patienten sind unzulässig. Der Bund hat der Versicherungsanstalt die ausgewiesenen tatsächlichen Kosten für diese Honorare aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
 (3) Nähere Bestimmungen über die Durchführung von COVID-19-Tests im genannten Bereich, insbesondere über die konkreten Voraussetzungen, die Art der Tests, sowie die Höhe der Honorare für die erbrachten Leistungen nach Abs. 2 sind durch Verordnung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz festzulegen.
 
+## § 374a
+<!-- {"label":"§ 374a","id":"NOR40247802","since":"2022-09-01","amended_by":"BGBl. I Nr. 178/2022"} -->
+
+**COVID-19-Tests von asymptomatischen Personen**
+§ 374a. (1) Die im niedergelassenen Bereich tätigen Vertragsärztinnen und Vertragsärzte, Vertragsgruppenpraxen bzw. Primärversorgungseinheiten und Vertragsambulatorien sind berechtigt, Tests für den Nachweis des Vorliegens einer Infektion mit SARS-CoV2 (COVID-19-Test) an folgenden nach diesem Bundesgesetz krankenversicherten Personen und anspruchsberechtigten Angehörigen durchzuführen, wenn diese keine Symptome aufweisen, die eine Infektion mit SARS-CoV-2 vermuten lassen:
+- 1. Personen, die das 60. Lebensjahr vollendet haben,
+- 2. Personen, die einen BMI = 30 aufweisen,
+- 3. Personen, die an Diabetes mellitus erkrankt sind,
+- 4. Personen, die der COVID-19-Risikogruppe nach der COVID-19-Risikogruppe-Verordnung, BGBl. II Nr. 203/2020, zugehören.
+(2) Ein Test ist zulässig, sofern von der betreffenden Person am selben Tag bei der/beim jeweiligen Leistungserbringerin/Leistungserbringer eine Leistung aus der gesetzlichen Krankenversicherung in Anspruch genommen wurde. Es ist ein Antigentest durchzuführen. Bei Vorliegen eines positiven Antigentests ist die betreffende Person zur Durchführung einer Nachtestung an die Hotline 1450 zu verweisen.
+(3) Die Sozialversicherungsanstalt hat für die Durchführung von COVID-19-Tests nach Abs. 1, für die Probenentnahme samt Material, die Auswertung der Probe, die Dokumentation sowie die Ausstellung eines Ergebnisnachweises ein pauschales Honorar in Höhe von 25 Euro zu bezahlen. Zuzahlungen der zu testenden Personen sind unzulässig. Voraussetzung für die Abrechenbarkeit der COVID-19-Tests ist die Eingabe der notwendigen Daten in die Erfassungsplattform für Gesundheitsdiensteanbieter (Internetadresse: gda.gesundheit.gv.at). Der Bund hat der Sozialversicherungsanstalt die daraus resultierenden Aufwendungen aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
+(4) Die Sozialversicherungsanstalt ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
+
 ## § 374b
 <!-- {"label":"§ 374b","id":"NOR40243327","since":"2022-04-09","amended_by":"BGBl. I Nr. 41/2022"} -->
 
@@ -5602,10 +5615,11 @@ Anm. 2: Art. 3 Z 5 der Novelle BGBl. I Nr. 28/2021 lautet: „Im § 372 Abs. 2 b
 (4) Die Sozialversicherungsanstalt ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
 
 ## § 374c
-<!-- {"label":"§ 374c","id":"NOR40244928","since":"2022-03-21","amended_by":"BGBl. I Nr. 92/2022"} -->
+<!-- {"label":"§ 374c","id":"NOR40247801","since":"2022-09-01","amended_by":"BGBl. I Nr. 178/2022"} -->
 
 **Honorar für die Abgabe von COVID-19-Heilmitteln**
-§ 374c. Die Sozialversicherungsanstalt hat den öffentlichen Apotheken und ärztlichen Hausapotheken für die Abgabe eines vom Bund zur Verfügung gestellten und finanzierten Heilmittels zur Behandlung von COVID-19 ein pauschales Honorar in Höhe von 15 Euro zu bezahlen. Abweichend von § 30b Abs. 1 Z 4 drittletzter Satz ASVG bedarf die Verschreibung eines solchen Heilmittels nicht der ärztlichen Bewilligung des chef- und kontrollärztlichen Dienstes.
+§ 374c. (1) Die Sozialversicherungsanstalt hat den öffentlichen Apotheken und ärztlichen Hausapotheken für die Abgabe eines vom Bund zur Verfügung gestellten und finanzierten Heilmittels zur Behandlung von COVID-19 ein pauschales Honorar in Höhe von 15 Euro zu bezahlen. Abweichend von § 30b Abs. 1 Z 4 drittletzter Satz ASVG bedarf die Verschreibung eines solchen Heilmittels nicht der ärztlichen Bewilligung des chef- und kontrollärztlichen Dienstes.
+(2) Die Sozialversicherungsanstalt hat den im niedergelassenen Bereich tätigen Vertragsärztinnen und Vertragsärzten, Vertragsgruppenpraxen sowie Primärversorgungseinheiten für jede Beratung einer nach diesem Bundesgesetz in der Krankenversicherung anspruchsberechtigten Person im Zusammenhang mit einem Heilmittel zur Behandlung von COVID-19 ein pauschales Honorar in Höhe von zwölf Euro zu bezahlen. Das Honorar gebührt zusätzlich zu dem aufgrund der Krankenbehandlung im Rahmen der Krankenversicherung abzurechnenden Honoraranspruch. Die Honorierung ist auf eine Beratung pro anspruchsberechtigter Person und Kalendervierteljahr begrenzt. Der Bund hat der Sozialversicherungsanstalt die daraus resultierenden Aufwendungen aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen. Die Sozialversicherungsanstalt ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
 
 ## § 375
 <!-- {"label":"§ 375","id":"NOR40226694","since":"2020-10-01","amended_by":"BGBl. I Nr. 105/2020"} -->
