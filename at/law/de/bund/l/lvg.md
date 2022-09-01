@@ -46,32 +46,46 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 (14) § 20c VBG ist auf Landesvertragslehrpersonen mit der Maßgabe anzuwenden, dass während der Wiedereingliederungsteilzeit die regelmäßige Wochendienstzeit 30vH der Lehrverpflichtung nicht unterschreiten darf, wobei eine Werteinheit 1,2 Wochenstunden entspricht. Im Anwendungsbereich des § 8 Abs. 8 steht hinsichtlich der Heranziehung einer Landesvertragslehrperson zur anteiligen Supplierverpflichtung (gemäß § 23 Abs. 4) § 20c Abs. 3 VBG nicht entgegen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40230357","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 3","id":"NOR40246371","since":"2022-09-01","amended_by":"BGBl. I Nr. 137/2022"} -->
 
 **Zuordnung**
-§ 3. (1) Für Vertragsbedienstete im Pädagogischen Dienst (Vertragslehrpersonen) ist die Entlohnungsgruppe pd vorgesehen.
+§ 3. (1) Für Vertragsbedienstete im Pädagogischen Dienst (Landesvertragslehrpersonen) ist die Entlohnungsgruppe pd vorgesehen.
 (2) Voraussetzung für die Zuordnung zur Entlohnungsgruppe pd ist eine der Verwendung entsprechende Lehrbefähigung. Diese ist nachzuweisen durch:
-- 1. den Erwerb eines Bachelorgrades nach Abschluss eines Lehramtsstudiums im Ausmaß von mindestens 240 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 – HG, BGBl. I Nr. 30/2006, oder § 87 Abs. 1 des Universitätsgesetzes 2002 – UG, BGBl. I Nr. 120, und
+- 1. den Erwerb eines Bachelorgrades nach Abschluss eines Lehramtsstudiums im Ausmaß von mindestens 240 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 HG oder § 87 Abs. 1 des Universitätsgesetzes 2002 – UG, BGBl. I Nr. 120/2002 sowie
 - 2. den Erwerb eines auf diesen Bachelorgrad aufbauenden Masterstudiums im Ausmaß von mindestens 60 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 HG oder § 87 Abs. 1 UG.
-(3) Bei einer Verwendung in Unterrichtsgegenständen der Fachpraxis, der Fachtheorie, in Unterrichtsgegenständen, in denen eine Lehramtsausbildung im Sinne des Abs. 2 Z 1 nicht angeboten wird, sowie in allgemein bildenden Unterrichtsgegenständen, für die neben dem Lehramtsstudium ein diesem inhaltlich verwandtes Studium angeboten wird, werden (ausgenommen für Verwendungen an Volks- und Sonderschulen) die Zuordnungsvoraussetzungen gemäß Abs. 2 auch erfüllt durch
-  - 1. a) den Erwerb eines Bachelorgrades nach Abschluss eines der Verwendung entsprechenden Lehramtsstudiums im Ausmaß von mindestens 240 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 HG oder
-  - b) eine der Verwendung entsprechende abgeschlossene Hochschulbildung gemäß Z 1.12 der Anlage 1 bzw. § 235 BDG 1979 und
-- 2. eine nach dem Erwerb eines Bachelorgrades bzw. Diplomgrades zurückzulegende erforderliche Lehr- oder Berufspraxis sowie
-- 3. eine für die Verwendung erforderliche universitäre oder hochschulische oder eine sonstige gleichzuhaltende ergänzende pädagogisch-didaktische Ausbildung im Ausmaß von 60 ECTS-Anrechnungspunkten; dieses Erfordernis entfällt, wenn die der Verwendung entsprechende abgeschlossene Hochschulbildung (Z 1 lit. b) durch den Abschluss eines polyvalenten Diplom- oder Masterstudiums, das für pädagogische und außerpädagogische Berufsfelder qualifiziert, im Ausmaß von mindestens 270 ECTS-Anrechnungspunkten erworben worden ist.
-(3a) Bei einer Verwendung in allgemein bildenden Unterrichtsgegenständen im Bereich der Sekundarstufe werden die Zuordnungsvoraussetzungen gemäß Abs. 2 auch erfüllt durch
-- 1. eine der Verwendung entsprechende abgeschlossene Hochschulbildung gemäß Z 1.12a der Anlage 1 zum BDG 1979 und
-- 2. eine nach dem Erwerb des Bachelorgrades zurückzulegende erforderliche Berufspraxis sowie
-- 3. ein für die Verwendung erforderliches abgeschlossenes Masterstudium für das Lehramt Sekundarstufe (Allgemeinbildung) in nur einem Unterrichtsfach im Ausmaß von 120 ECTS-Anrechnungspunkten.
-(4) Die Nichterfüllung der Voraussetzungen gemäß Abs. 3 Z 3 und Abs. 3a Z 3 steht einer Einreihung in die Entlohnungsgruppe pd nicht entgegen, wenn die Landesvertragslehrperson sich verpflichtet, die pädagogisch-didaktische Ausbildung innerhalb von fünf Jahren berufsbegleitend zu absolvieren.
-(5) Bei einer Verwendung an Berufsschulen kann die erforderliche Berufspraxis gemäß Abs. 3 Z 2 auch vor dem Studium zurückgelegt werden und das Erfordernis gemäß Abs. 3 Z 1 lit. a berufsbegleitend absolviert werden.
-(6) Die zuständige Bundesministerin oder der zuständige Bundesminister hat im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport Art und Ausmaß der im Hinblick auf die Anforderungen des Lehrplans erforderlichen Lehr- oder Berufspraxis gemäß Abs. 3 Z 2 und Abs. 3a Z 2 in einem Rahmen von einem Jahr bis zu vier Jahren durch Verordnung festzulegen sowie jene Verwendungen zu bezeichnen, bei denen die pädagogisch-didaktische Ausbildung gemäß Abs. 3 Z 3 entfallen kann.
+(2a) Bei einer Verwendung im Unterrichtsgegenstand Religion kann die dem Unterrichtsgegenstand entsprechende Lehrbefähigung gemäß Abs. 2 Z 1 und 2 auch durch den Erwerb eines Bachelor- und Mastergrades gemäß § 87 Abs. 1 UG nach Abschluss eines polyvalenten Masterstudiums, das für pädagogische und außerpädagogische theologische Berufsfelder qualifiziert, im Ausmaß von mindestens 300 ECTS-Anrechnungspunkten nachgewiesen werden.
+(2b) Bei einer Verwendung in den Unterrichtsgegenständen der Berufsbildung ist die den Unterrichtsgegenständen entsprechende Lehrbefähigung nachzuweisen durch
+- 1. den Erwerb eines Bachelorgrades nach Abschluss eines Lehramtsstudiums im Ausmaß von mindestens 240 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 HG und
+- 2. eine vor oder nach dem Erwerb des Bachelorgrades zurückzulegende dreijährige Berufspraxis.
+(3) Die Zuordnungsvoraussetzungen zur Entlohnungsgruppe pd werden ausgenommen für Verwendungen an Volks- und Sonderschulen auch erfüllt durch
+- 1. eine der Verwendung entsprechende abgeschlossene Hochschulbildung gemäß Z 1.12 der Anlage 1 bzw. § 235 BDG 1979,
+- 2. eine nach dem Erwerb des Mastergrades bzw. Diplomgrades zurückzulegende dreijährige facheinschlägige Berufspraxis sowie
+- 3. die Absolvierung einer ergänzenden pädagogisch-didaktischen Ausbildung im Ausmaß von 60 ECTS-Anrechnungspunkten; dieses Erfordernis entfällt, wenn die der Verwendung entsprechende abgeschlossene Hochschulbildung durch den Abschluss eines polyvalenten Diplom- oder Masterstudiums, das für pädagogische und außerpädagogische Berufsfelder qualifiziert, im Ausmaß von mindestens 270 ECTS-Anrechnungspunkten erworben worden ist.
+(3a) Im Zuge der Ergänzung des Lehrpersonals, solange nicht ausreichend Personen zur Verfügung stehen, die die gemäß Abs. 2 bis 3 für die Verwendung vorgesehenen Zuordnungserfordernisse erfüllen, werden ausgenommen für Verwendungen an Volks- und Sonderschulen, die Zuordnungsvoraussetzungen zur Entlohnungsgruppe pd weiters erfüllt durch
+- 1. eine für die vorgesehene unterrichtliche Verwendung fachlich geeignete abgeschlossene Hochschulbildung gemäß Z 1.12 oder Z 1.12a der Anlage 1 bzw. § 235 BDG 1979,
+- 2. eine nach dem Erwerb des Bachelor- oder Diplomgrades der abgeschlossenen Hochschulbildung zurückzulegende dreijährige fachlich geeignete Berufspraxis sowie
+- 3. die Absolvierung einer ergänzenden pädagogisch-didaktischen Ausbildung im Ausmaß von
+  - a) 60 ECTS-Anrechnungspunkten bei Abschluss eines Hochschulstudiums gemäß Z 1.12 bzw. § 235 BDG 1979 oder
+  - b) 90 ECTS-Anrechnungspunkten bei Abschluss eines Hochschulstudiums gemäß Z 1.12a BDG 1979.
+(4) Die Nichterfüllung des Bachelorstudiums gemäß Abs. 2b Z 1 oder der ergänzenden pädagogisch-didaktischen Ausbildung gemäß Abs. 3 Z 3 und Abs. 3a Z 3 steht einer Einreihung in die Entlohnungsgruppe pd nicht entgegen, wenn die Landesvertragslehrperson sich verpflichtet, diese ergänzende Lehramtsausbildung bzw. diese pädagogisch-didaktische Ausbildung innerhalb von fünf Jahren berufsbegleitend zu absolvieren.
+(5) Vom Bundesministerium für Bildung, Wissenschaft und Forschung ist gemeinsam mit den Bildungsdirektionen eine Zertifizierungskommission zur Überprüfung der pädagogischen Eignung von Bewerberinnen und Bewerbern gemäß Abs. 3 und 3a einzurichten. Der Zertifizierungskommission, die in Senate untergliedert werden kann, haben vier Mitglieder anzugehören. Bei Bedarf kann die Mitgliederanzahl auf sechs Mitglieder erhöht werden. In beiden Fällen haben der Kommission jeweils 50% weibliche Mitglieder anzugehören. Bei einer angestrebten Verwendung in einem allgemeinbildenden Unterrichtsgegenstand hat die sich um eine Anstellung gemäß Abs. 3 oder 3a bewerbende Landesvertragslehrperson als zusätzliches Anstellungserfordernis spätestens bis zum Auswahlverfahren den von der Zertifizierungskommission ausgestellten Nachweis über die pädagogische Eignung für den Lehrberuf vorzulegen. Hat die Bewerberin oder der Bewerber diesen Nachweis noch nicht erhalten, dann nimmt sie oder er am Auswahlverfahren vorläufig weiter teil.
+(6) Das Erfordernis der Berufspraxis gemäß Abs. 2b Z 2, Abs. 3 Z 2 und Abs. 3a Z 2 wird durch eine berufliche Tätigkeit erfüllt, für die die abgeschlossene Hochschulbildung eine geeignete Qualifikation dargestellt hat. Kann das Hochschulstudium berufsbegleitend absolviert werden, wird das Erfordernis der Berufspraxis durch eine berufliche Tätigkeit erfüllt, für die die Berufsausbildung eine geeignete Qualifikation dargestellt hat. Bei Verwendungen in der Allgemeinbildung können bis zu zwei Jahre der geforderten Berufspraxis auch durch eine lehramtliche Verwendung erfüllt werden.
 (7) Landesvertragslehrpersonen, die die für ihre Verwendung vorgesehenen Einreihungsvoraussetzungen in die Entlohnungsgruppe l 1 oder in die Entlohnungsgruppe l 2a 2 (Anlage Art. I und II zum LDG 1984) erfüllen, erfüllen auch die Zuordnungserfordernisse zur Entlohnungsgruppe pd.
-(8) Zuordnungsvoraussetzung für Landesvertragslehrpersonen für Religion ist ergänzend zu Abs. 2, 3 oder 3a die kirchlich oder religionsgesellschaftlich erklärte Befähigung und Ermächtigung für die Erteilung des entsprechenden Unterrichtes an der betreffenden Schulart nach den hiefür geltenden kirchlichen oder religionsgesellschaftlichen Vorschriften.
+(8) Zuordnungsvoraussetzung für Landesvertragslehrpersonen für Religion ist ergänzend zu Abs. 2, 2a, 3 oder 3a die kirchlich oder religionsgesellschaftlich erklärte Befähigung und Ermächtigung für die Erteilung des entsprechenden Unterrichtes an der betreffenden Schulart nach den hiefür geltenden kirchlichen oder religionsgesellschaftlichen Vorschriften.
 (9) Landesvertragslehrpersonen an zweisprachigen Schulen oder Klassen sowie an Schulen oder Klassen mit einer anderen als der deutschen Sprache als Unterrichtssprache haben die der Schulart entsprechende Befähigung zur Erteilung des Unterrichtes auch in der betreffenden Unterrichtssprache nachzuweisen, sofern sie in dieser Unterrichtssprache tatsächlich Unterricht zu erteilen haben. Dies gilt auch für von der Unterrichtsverpflichtung befreite Landesvertragslehrpersonen in der Funktion Schulleitung.
 (10) Die in Anlage Art. I Abs. 6 bis 11c LDG 1984 enthaltenen Bestimmungen gelten als Bestimmungen über die Voraussetzungen für die Zuordnung.
-(11) Solange geeignete Personen, die die für ihre Verwendung vorgeschriebenen Zuordnungsvoraussetzungen erfüllen, trotz Ausschreibung der Planstelle nicht gefunden werden, dürfen auch Personen aufgenommen werden, die den Nachweis der Zuordnungsvoraussetzungen nicht zur Gänze erbringen, wenn zu erwarten ist, dass sie die Zuordnungsvoraussetzungen erfüllen werden.
+(11) Solange geeignete Personen, die die für ihre Verwendung gemäß Abs. 2 vorgeschriebenen Zuordnungsvoraussetzungen erfüllen, trotz Ausschreibung der Planstelle nicht gefunden werden, dürfen auch Personen aufgenommen werden, die den Nachweis der Zuordnungsvoraussetzungen nicht zur Gänze erbringen, wenn zu erwarten ist, dass sie die Zuordnungsvoraussetzungen erfüllen werden.
 (11a) Solange trotz Ausschreibung der Planstelle geeignete Personen, die die für ihre Verwendung vorgeschriebenen Zuordnungsvoraussetzungen erfüllen oder gemäß Abs. 11 aufgenommen werden dürfen, nicht gefunden werden, dürfen Personen mittels Sondervertrag gemäß § 36 aufgenommen werden, wobei das sondervertraglich festgelegte Monatsentgelt das bei einer Einstufung in die Entlohnungsgruppe pd vorgesehene Entgelt um bis zu 30% unterschreiten kann.
-(12) Das zur Aufnahme in die Entlohnungsgruppe pd erforderliche Lehramtsstudium hat die in Anlage 2 zum VBG festgelegten Wissensgebiete zu enthalten.
+(12) Zusätzlich zu den Erfordernissen gemäß Abs. 2 bis 3a, Abs. 7 sowie Abs. 10 bis 11a hat eine Bewerberin oder ein Bewerber, deren oder dessen Dienstverhältnis mit dem Schuljahr beginnen soll, als Voraussetzung für das Wirksamwerden des Dienstvertrages den Besuch der Lehrveranstaltungen der Pädagogischen Hochschulen zur Einführung in die Strukturen und Rechtsgrundlagen des Schulwesens und die Methoden zur Durchführung und Auswertung von Unterricht nachzuweisen. Diese Verpflichtung umfasst für
+- 1. Bewerberinnen und Bewerber mit einem abgeschlossenen Lehramtsstudium oder einem abgeschlossenen polyvalenten Studium mindestens mit Bachelor-Niveau den Besuch einer fünftägigen Lehrveranstaltung,
+- 2. für alle übrigen Bewerberinnen und Bewerber den Besuch einer zehntägigen Lehrveranstaltung.
+Hat eine Bewerberin oder ein Bewerber diese Lehrveranstaltungen noch nicht besucht, und werden diese unmittelbar vor dem Beginn des Unterrichtsjahres absolviert, beginnt das Dienstverhältnis anstatt mit Beginn des Schuljahres bereits mit dem ersten Tag der zu besuchenden Lehrveranstaltung. Beginnt das Dienstverhältnis einer Landesvertragslehrperson im laufenden Unterrichtsjahr so sind die Lehrveranstaltungen nach Zuweisung durch den Dienstgeber ehestmöglich nachzuholen. Gleiches gilt, wenn die Teilnahme an den Lehrveranstaltungen aus durch die Landesvertragslehrperson unverschuldeten Gründen nicht möglich war. Für die Teilnahme an den Lehrveranstaltungen besteht kein Anspruch auf Leistungen nach der Reisegebührenvorschrift 1955.
+(13) Die Verpflichtung gemäß Abs. 12 gilt nicht für Bewerberinnen und Bewerber, die eine mindestens einjährige Lehrpraxis im Ausmaß einer Vollbeschäftigung oder einer Teilbeschäftigung von mindestens 25% an einer Schule oder mehreren Schulen, deren Schulart im Schulorganisationsgesetz – SchOG, BGBl. Nr. 242/1962, im Bundessportakademiengesetz, BGBl. Nr. 140/1974, oder im Land- und forstwirtschaftlichen Bundesschulgesetz, BGBl. Nr. 175/1966, geregelt ist, oder einer vergleichbaren Schule in einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, der Türkischen Republik oder der Schweizerischen Eidgenossenschaft aufweisen.
+(14) Die zuständige Bundesministerin oder der zuständige Bundesminister kann durch Verordnung
+- 1. bezüglich der zu erbringenden Berufspraxis im Hinblick auf die Anforderungen des Lehrplans sowie die abzuschließende Lehramtsausbildung (Berufsbildung) vorsehen, dass diese vor oder während des Lehramtsstudiums absolviert werden oder teilweise nachgesehen werden kann,
+- 2. für den Bereich der Erfüllung der Zuordnungsvoraussetzungen gemäß Abs. 3 und 3a zu einzelnen Unterrichtsgegenständen für die Erfüllung der Zuordnungsvoraussetzungen gemäß Abs. 3 Z 1 und 3a Z 1 geeignete abgeschlossene Hochschulbildungen festlegen sowie für alle oder einzelne lehramtliche Verwendungen ergänzende Regelungen über die gemäß Abs. 3 Z 3 und Abs. 3a Z 3 zu erbringende pädagogisch-didaktische Ausbildung treffen,
+- 3. für die Zuordnung zum Entlohnungsschema pd von nicht über eine Lehrbefähigung verfügenden Personen gemäß Abs. 3 oder 3a zur Prüfung der pädagogischen Eignung dieser Interessentinnen und Interessenten für den Lehrberuf ein vor einer Zertifizierungskommission abzuhaltendes Anhörungsverfahren näher ausführen.
+(15) Das zur Aufnahme in die Entlohnungsgruppe pd erforderliche Lehramtsstudium hat die in Anlage 2 zum VBG festgelegten Wissensgebiete zu enthalten.
 
 ## § 3a
 <!-- {"label":"§ 3a","id":"NOR40230358","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
@@ -102,50 +116,45 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 (5) Vor der Zuweisung von Landesvertragslehrpersonen für den Unterrichtsgegenstand Religion ist – ungeachtet der Zuständigkeit der Kirchen und Religionsgemeinschaften für die Zuweisung der Religionslehrpersonen – bei erstmals am Schulstandort tätigen Landesvertragslehrpersonen (ausgenommen nur vorübergehende Zuweisungen) der Schulleitung Gelegenheit zur Stellungnahme einzuräumen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40197211","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 4","id":"NOR40246372","since":"2022-09-01","amended_by":"BGBl. I Nr. 137/2022"} -->
 
 **Dienstvertrag**
 § 4. (1) Das Dienstverhältnis gilt auch dann auf bestimmte Zeit eingegangen (§ 4 Abs. 3 VBG), wenn es von vornherein auf Unterrichtsperioden (zB Schuljahr, Semester) abgestellt ist.
-(2) Das Dienstverhältnis ist jedenfalls auf die Zeit der Absolvierung der Induktionsphase (§ 5) und im Fall des § 3 Abs. 11 auf die Zeit der Ausbildungsphase (§ 7) befristet.
-(3) § 4 Abs. 4 VBG ist nicht anzuwenden. Übersteigt die Dauer eines oder mehrerer mit einer Landesvertragslehrperson eingegangenen befristeten Dienstverhältnisse fünf Jahre, gilt das zuletzt eingegangene Dienstverhältnis ab diesem Zeitpunkt als unbefristetes Dienstverhältnis, soweit nicht § 5 Abs. 7 letzter Satz entgegensteht.
+(2) Das Dienstverhältnis ist jedenfalls auf das Schuljahr bzw. die Schuljahre, in dem bzw. in denen die Induktionsphase (§ 5) absolviert wird, und im Fall des § 3 Abs. 11 auf die Zeit der Ausbildungsphase (§ 7) befristet.
+(3) § 4 Abs. 4 VBG ist nicht anzuwenden. Übersteigt die Dauer eines oder mehrerer mit einer Landesvertragslehrperson eingegangenen befristeten Dienstverhältnisse fünf Jahre, gilt das zuletzt eingegangene Dienstverhältnis ab diesem Zeitpunkt als unbefristetes Dienstverhältnis.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40230359","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 5","id":"NOR40246373","since":"2022-09-01","amended_by":"BGBl. I Nr. 137/2022"} -->
 
 **Induktionsphase**
 § 5. (1) Die Induktionsphase dient der berufsbegleitenden Einführung in das Lehramt. Die Landesvertragslehrperson in der Induktionsphase ist durch eine Mentorin oder einen Mentor zu begleiten.
-(2) Die Zuweisung der Landesvertragslehrperson in der Induktionsphase zu einer Mentorin oder einem Mentor hat durch die landesgesetzlich vorgesehene Stelle (Personalstelle) zu erfolgen. Ist die Mentorin oder der Mentor mehr als einen Monat vom Dienst abwesend, kann die Personalstelle die Landesvertragslehrperson in der Induktionsphase (vorübergehend) einer anderen Mentorin oder einem anderen Mentor zuweisen.
-(3) Die Landesvertragslehrperson in der Induktionsphase hat mit der Mentorin oder dem Mentor zusammenzuarbeiten und ihre Tätigkeit den Vorgaben entsprechend auszurichten. Sie hat den Unterricht anderer Lehrkräfte nach Möglichkeit zu beobachten und im Rahmen ihrer Fortbildung spezielle Induktionslehrveranstaltungen an der Pädagogischen Hochschule oder an der Universität zu besuchen.
-(4) Die Induktionsphase beginnt mit dem Dienstantritt und endet nach zwölf Monaten. Hat das Dienstverhältnis der Landesvertragslehrperson wegen einer bloß befristeten Verwendung vor Ablauf dieses Zeitraumes geendet, wird die Induktionsphase bei neuerlicher Begründung eines Dienstverhältnisses als Landesvertragslehrperson fortgesetzt.
-(5) Die Schulleiterin oder der Schulleiter hat aufgrund des Gutachtens der Mentorin oder des Mentors sowie aufgrund eigener Wahrnehmungen über den Verwendungserfolg der Landesvertragslehrperson in der Induktionsphase der Personalstelle bis spätestens zwei Monate vor Ablauf der Induktionsphase schriftlich zu berichten. Der Landesvertragslehrperson in der Induktionsphase ist Gelegenheit zu geben, zu diesem Bericht Stellung zu nehmen.
-(6) Endet das Dienstverhältnis der Landesvertragslehrperson wegen einer bloß befristeten Verwendung vor Ablauf der Induktionsphase, sind das Gutachten der Mentorin oder des Mentors und der Bericht der Schulleiterin oder des Schulleiters anlässlich des Endens des Dienstverhältnisses an die Personalstelle zu erstatten. Der Landesvertragslehrperson ist Gelegenheit zur Stellungnahme zu geben.
-(7) Die Personalstelle hat der Landesvertragslehrperson mitzuteilen, ob sie den in der Induktionsphase zu erwartenden Verwendungserfolg
-- 1. durch besondere Leistungen erheblich überschritten,
-- 2. aufgewiesen oder
-- 3. nicht aufgewiesen
-hat. Die Verlängerung des Dienstverhältnisses über die Dauer der Induktionsphase hinaus ist nur bei Vorliegen einer Mitteilung im Sinne der Z 1 oder 2 wirksam.
-(8) Die Zurücklegung der Induktionsphase und der Verwendungserfolg sind in einem Zeugnis zu bestätigen.
-(9) Auf Landesvertragslehrpersonen, für die eine Ausbildungsphase (§ 7) vorgesehen ist, sind die Bestimmungen über die Induktionsphase nicht anzuwenden.
-(10) Auf Landesvertragslehrpersonen, die die Voraussetzungen für die Zuordnung in die Entlohnungsgruppe pd gemäß § 3 Abs. 2 in Verbindung mit Anlage Art. I Abs. 6 bis 11c LDG 1984 erfüllen und eine mindestens einjährige Lehrpraxis zurückgelegt haben, sind die Bestimmungen über die Induktionsphase nicht anzuwenden.
-(11) Auf Vertragslehrpersonen, die die Voraussetzungen für die Zuordnung in die Entlohnungsgruppe pd gemäß § 3 Abs. 7 in Verbindung mit Artikel I Abs. 14a der Anlage zum LDG 1984 erfüllen, sind die Bestimmungen über die Induktionsphase nicht anzuwenden, sofern sie
-- 1. erfolgreich ein Unterrichtspraktikum nach den Bestimmungen des Unterrichtspraktikumsgesetzes, BGBl. Nr. 145/1988, absolviert haben oder
-- 2. bis zum Ablauf des 31. August 2019 eine gemäß § 27a des Unterrichtspraktikumsgesetzes dem Unterrichtspraktikum gleichzuhaltende Verwendung zurückgelegt haben.
-(12) Auf Landesvertragslehrpersonen, die als Landesvertragslehrpersonen zu einem anderen Bundesland oder als Vertragslehrperson die Induktionsphase abgeschlossen und dabei den zu erwartenden Verwendungserfolg zumindest aufgewiesen haben, sind die Bestimmungen über die Induktionsphase nicht anzuwenden.
+(2) Die Induktionsphase beginnt mit dem Dienstantritt und endet spätestens nach zwölf Monaten. Bei Dienstantritt bis spätestens dem ersten Unterrichtstag nach den Herbstferien endet die Induktionsphase mit dem Ende des betreffenden Schuljahres.
+(3) Die Schulleiterin oder der Schulleiter hat der landesgesetzlich vorgesehenen Stelle (Personalstelle) bis spätestens zwei Monate vor Ablauf der Induktionsphase aufgrund eigener Wahrnehmungen bzw. nach Rücksprache mit der Mentorin oder dem Mentor über den Verwendungserfolg der Landesvertragslehrperson in der Induktionsphase schriftlich zu berichten. Endet das Dienstverhältnis vor dem Ablauf der Induktionsphase, so hat die Schulleiterin oder der Schulleiter der Personalstelle über den Verwendungserfolg der Landesvertragslehrperson in der Induktionsphase spätestens zum Ende des Dienstverhältnisses zu berichten. Der Landesvertragslehrperson in der Induktionsphase ist Gelegenheit zu geben, zum Bericht der Schulleitung Stellung zu nehmen.
+(4) Wird durch die Schulleiterin oder den Schulleiter der Personalstelle über den erbrachten Verwendungserfolg der Landesvertragslehrperson in der Induktionsphase nach einer mindestens sechsmonatigen unterrichtlichen Verwendung schriftlich berichtet, hat die Personalstelle die Induktionsphase vorzeitig zu beenden. Abs. 3 letzter Satz ist anzuwenden. Die betroffene Landesvertragslehrperson sowie die zuständige Schulleitung sind über die vorzeitige Beendigung der Induktionsphase unverzüglich in Kenntnis zu setzen. Die betroffene Landesvertragslehrperson hat bis zum Zeitpunkt des Endens der für sie ursprünglich vorgesehenen Induktionsphase weiterhin an den Vernetzungs- und Beratungsveranstaltungen gemäß § 6 Abs. 4 teilzunehmen.
+(5) Durch Zeiten eines Beschäftigungsverbotes nach dem Mutterschutzgesetz 1979 – MSchG, BGBl. Nr. 409/1980, wird der Ablauf der Induktionsphase gehemmt. Wurde aufgrund des Beschäftigungsverbotes die für die Induktionsphase vorgesehene Dauer nicht erreicht oder hat das Dienstverhältnis vor der Erreichung der für die Induktionsphase vorgesehenen Dauer vorzeitig geendet, ist die Induktionsphase im Dienstverhältnis zum selben Dienstgeber bis zum vorgesehenen Zeitraum von zwölf Monaten fortzusetzen.
+(6) Die erfolgreiche Zurücklegung der Induktionsphase ist von der Personalstelle zu bestätigen.
+(7) Die Schulleitung hat für jede Landesvertragslehrperson in der Induktionsphase bis zum Ende des Schuljahres, längstens jedoch bis zum Ende der Induktionsphase, eine Mentorin oder einen Mentor einzuteilen. An Schulen im Schulcluster erstreckt sich nach Maßgabe der Einteilung durch die Schulcluster-Leitung die Zuständigkeit der eingeteilten Mentorinnen und Mentoren auf alle zu begleitenden Landesvertragslehrpersonen der im Schulcluster zusammengefassten Schulen.
+(8) Im Einvernehmen mit den betroffenen Schulleitungen können entsprechend der für die Einteilung von Mentorinnen und Mentoren in Abs. 7 getroffenen Festlegung übergreifend für mehrere Schulen eine oder mehrere Mentorinnen oder Mentoren eingeteilt werden. Die Einteilung der Mentorinnen und Mentoren für mehrere nicht in einem Schulcluster zusammengefasste Schulen hat jeweils durch die für die betreffende Mentorin oder den betreffenden Mentor zuständige Schulleitung zu erfolgen und eine über den Dienstort der betroffenen Mentorin oder des betroffenen Mentors hinausreichende Einteilung bedarf überdies der Zustimmung der betroffenen Mentorin oder des betroffenen Mentors.
+(9) Ist die Mentorin oder der Mentor mehr als einen Monat vom Dienst abwesend, kann an ihrer oder seiner Stelle für die Dauer dieser Abwesenheit eine andere Lehrperson als Mentorin oder als Mentor eingeteilt werden.
+(10) Die Landesvertragslehrperson in der Induktionsphase hat mit der Mentorin oder dem Mentor (den Mentorinnen oder den Mentoren) zusammenzuarbeiten und ihre Tätigkeit den Vorgaben entsprechend auszurichten. Sie hat den Unterricht anderer Lehrpersonen nach Möglichkeit zu beobachten. Ferner hat die Landesvertragslehrperson in der Induktionsphase an den Vernetzungs- und Beratungsveranstaltungen gemäß § 6 Abs. 4 und gegebenenfalls an einem durch die Pädagogischen Hochschulen angebotenen Coaching teilzunehmen. Der Landesvertragslehrperson in der Induktionsphase ist für die Erfüllung dieser Aufgaben eine Wochenstunde der weiteren zwei zu erbringenden Wochenstunden (§ 8 Abs. 3 dritter Satz) anzurechnen.
+(11) Landesvertragslehrpersonen in der Induktionsphase, die über eine Lehramtsausbildung verfügen, sind im Rahmen ihrer Lehrbefähigung zu verwenden. Weiters sind sie nicht für die Wahrnehmung der Funktion einer Klassenvorständin oder eines Klassenvorstandes sowie zu dauernden Mehrdienstleistungen heranzuziehen. Die Heranziehung zur Klassenlehrerin oder zum Klassenlehrer an einer Volksschule oder an einer Sonderschule ist jedoch zulässig.
+(12) Auf Landesvertragslehrpersonen, die als Bundes- oder als Landesvertragslehrpersonen die Induktionsphase erfolgreich abgeschlossen haben oder die eine mindestens einjährige Lehrpraxis im Ausmaß einer Vollbeschäftigung oder einer Teilbeschäftigung von mindestens 25% an einer Schule oder mehreren Schulen, deren Schulart im Schulorganisationsgesetz – SchOG, BGBl. Nr. 242/1962, im Bundessportakademiengesetz, BGBl. Nr. 140/1974, oder im Land- und forstwirtschaftlichen Bundesschulgesetz, BGBl. Nr. 175/1966, geregelt ist, oder einer vergleichbaren Schule in einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, der Türkischen Republik oder der Schweizerischen Eidgenossenschaft aufweisen, sind die Bestimmungen über die Induktionsphase nicht anzuwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40230360","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 6","id":"NOR40246374","since":"2022-09-01","amended_by":"BGBl. I Nr. 137/2022"} -->
 
 **Mentorinnen und Mentoren**
-§ 6. (1) Voraussetzung für die Bestellung zur Mentorin oder zum Mentor ist eine mindestens fünfjährige Berufserfahrung als Lehrperson an einer Schule, deren Schulart im Schulorganisationsgesetz, BGBl. Nr. 242/1962, im Land- und forstwirtschaftlichen Bundesschulgesetz, BGBl. Nr. 175/1966, im Bundesgesetz betreffend die Grundsätze für land- und forstwirtschaftliche Berufsschulen, BGBl. Nr. 319/1975, oder im Bundesgesetz betreffend die Grundsätze für land- und forstwirtschaftliche Fachschulen, BGBl. Nr. 320/1975, geregelt ist, und die Absolvierung des Hochschullehrganges „Mentoring, Berufseinstieg professionell begleiten“ im Umfang von mindestens 60 ECTS.
-(2) Die zu Mentorinnen oder Mentoren Bestellten haben im Bedarfsfall Landesvertragslehrpersonen in der Induktionsphase zu betreuen. Einer Mentorin oder einem Mentor dürfen gleichzeitig bis zu drei Landesvertragslehrpersonen in der Induktionsphase zugewiesen werden.
-(3) Die Mentorin oder der Mentor hat die Landesvertragslehrperson in der Induktionsphase bei der Planung und Gestaltung des Unterrichtes zu beraten, mit ihr deren Tätigkeit in Unterricht und Erziehung zu analysieren und zu reflektieren, sie im erforderlichen Ausmaß anzuleiten und sie in ihrer beruflichen Entwicklung zu unterstützen. Die Mentorin oder der Mentor hat den Unterricht der Landesvertragslehrperson in der Induktionsphase im erforderlichen Ausmaß zu beobachten. Die Mentorin oder der Mentor hat ein Entwicklungsprofil der Landesvertragslehrperson in der Induktionsphase zu erstellen und bis spätestens drei Monate vor Ablauf der Induktionsphase ein Gutachten zu deren Verwendungserfolg zu erstatten.
-(4) Bis zum Schuljahr 2029/2030 dürfen auch Lehrpersonen als Mentorinnen oder als Mentoren eingesetzt werden, die
+§ 6. (1) Voraussetzung für die Einteilung zur Mentorin oder zum Mentor ist eine mindestens fünfjährige Berufserfahrung als Lehrperson an einer Schule, deren Schulart im Schulorganisationsgesetz, BGBl. Nr. 242/1962, im Land- und forstwirtschaftlichen Bundesschulgesetz, BGBl. Nr. 175/1966, im Bundesgesetz betreffend die Grundsätze für land- und forstwirtschaftliche Berufsschulen, BGBl. Nr. 319/1975, oder im Bundesgesetz betreffend die Grundsätze für land- und forstwirtschaftliche Fachschulen, BGBl. Nr. 320/1975, geregelt ist, und die Absolvierung des Hochschullehrganges „Mentoring, Berufseinstieg professionell begleiten“ oder eines vergleichbaren Hochschullehrganges im Umfang von mindestens 30 ECTS-Anrechnungspunkten.
+(2) Die zu Mentorinnen oder Mentoren eingeteilten Lehrpersonen haben bei Einteilung durch die Schulleitung Landesvertragslehrpersonen in der Induktionsphase zu begleiten. Einer Mentorin oder einem Mentor dürfen gleichzeitig bis zu drei Landesvertragslehrpersonen in der Induktionsphase zugewiesen werden.
+(3) Die Mentorin oder der Mentor hat die Landesvertragslehrperson in der Induktionsphase bei der Planung und Gestaltung des Unterrichts zu beraten, mit ihr deren Tätigkeit in Unterricht und Erziehung zu analysieren und zu reflektieren, sie im erforderlichen Ausmaß anzuleiten und sie in ihrer beruflichen Entwicklung und bei der Bewältigung der beruflichen Anforderungen zu unterstützen. Die Mentorin oder der Mentor hat den Unterricht der Landesvertragslehrperson in der Induktionsphase im erforderlichen Ausmaß zu hospitieren. Weiters hat die Mentorin oder der Mentor die Landesvertragslehrperson in der Induktionsphase in die Spezifika des Schulstandorts einzuführen und aktuelle Schwerpunkte der Schulentwicklung zu vermitteln.
+(4) Der Schulleitung obliegt die Koordination des Mentorings an der Schule und sie hat sich regelmäßig bei den Mentorinnen und den Mentoren über den aktuellen Stand der Induktionsphase zu informieren. Ferner hat sie drei- bis viermal je Semester die Mentorinnen und Mentoren sowie die in der Induktionsphase befindlichen Landesvertragslehrpersonen zu gemeinsamen Vernetzungs- und Beratungsveranstaltungen an der Schule einzuberufen und an diesen Besprechungen nach Möglichkeit selbst teilzunehmen. Bei der Erstreckung der Induktion auf mehrere Schulen sind die gemeinsamen Vernetzungs- und Beratungsveranstaltungen an einem der Schulstandorte durch eine der zuständigen Schulleitungen zu organisieren.
+(5) Die Schulleitung hat zur Erstellung des Berichtes über den Verwendungserfolg der der Induktionsphase unterliegenden Landesvertragslehrpersonen deren Unterricht in einem für eine zuverlässige Beurteilung erforderlichen Ausmaß zu hospitieren und sich über deren sonstigen Verwendungserfolg zu informieren. Weiters hat die Schulleitung soweit erforderlich die der Induktionsphase unterliegenden Landesvertragslehrpersonen zu beraten und zu unterstützen.
+(6) Bis zum Schuljahr 2029/2030 dürfen auch Landesvertragslehrpersonen als Mentorinnen oder als Mentoren eingesetzt werden, die
 - 1. eine fünfjährige erfolgreiche Verwendung als Besuchs- oder Praxisschullehrkraft aufweisen oder
-- 2. einen einschlägigen Lehrgang im Umfang von mindestens 30 ECTS absolviert haben oder
-- 3. für diese Tätigkeit auf Grund ihrer bisherigen Verwendung insbesondere in den Bereichen Team- und Personalentwicklung sowie auf Grund ihrer Kommunikationsfähigkeit besonders geeignet sind.
+- 2. für diese Tätigkeit auf Grund ihrer bisherigen Verwendung insbesondere in den Bereichen Team- und Personalentwicklung sowie auf Grund ihrer Kommunikationsfähigkeit besonders geeignet sind.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40249777","since":"2022-07-29","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 7","id":"NOR40249784","since":"2022-09-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Ausbildungsphase**
 § 7. (1) Landesvertragslehrpersonen, die die Voraussetzungen für die Zuordnung in die Entlohnungsgruppe pd gemäß § 3 Abs. 3 (allenfalls in Verbindung mit § 3 Abs. 4 und 5) oder gemäß § 3 Abs. 3a (allenfalls in Verbindung mit § 3 Abs. 4) oder gemäß § 3 Abs. 11 erfüllen, beginnen ihr Dienstverhältnis mit der Ausbildungsphase.
@@ -343,7 +352,7 @@ an Dienstleistung entfallen.
 (3) Soweit für den Bereich der Berufsschulen eine Stellvertretung für die Leiterin oder den Leiter bestellt ist, übt diese oder dieser die teilweise Vertretung gemäß Abs. 1 aus. Sofern durch die Maßnahme die Stellvertreterin oder der Stellvertreter mehr als eine volle Freistellung aufweisen würde, ist für die aus Anlass der Vertretung anfallenden zusätzlichen Abzugsstunden eine Landesvertragslehrperson mit der zusätzlichen Unterstützung zu betrauen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40241225","since":"2022-01-01","amended_by":"BGBl. I Nr. 224/2021"} -->
+<!-- {"label":"§ 18","id":"NOR40246378","since":"2022-09-01","amended_by":"BGBl. I Nr. 137/2022"} -->
 
 **Entgelt**
 § 18. (1) Das Monatsentgelt für vollbeschäftigte Vertragsbedienstete im Pädagogischen Dienst beträgt:
@@ -367,10 +376,11 @@ an Dienstleistung entfallen.
 - 4. in die Entlohnungsstufe 5 sechs Jahre,
 - 5. in die Entlohnungsstufe 6 sechs Jahre,
 - 6. in die Entlohnungsstufe 7 sechs Jahre.
-(5) Während der Dauer einer Ausbildungsphase gemäß § 7 Abs. 2 Z 2 lit. d gebührt das Monatsentgelt im Ausmaß von 85% der Beträge gemäß Abs. 1.
+(5) Während der Dauer einer Ausbildungsphase gemäß § 7 Abs. 2 Z 4 gebührt das Monatsentgelt im Ausmaß von 85% der Beträge gemäß Abs. 1.
+(6) Abweichend von Abs. 1 gebührt Landesvertragslehrpersonen für die Teilnahme an den Lehrveranstaltungen gemäß § 3 Abs. 12 dritter Satz ab dem Beginn der Lehrveranstaltungen für die jeweilige Lehrveranstaltungswoche ein Entgelt in der Höhe von 6,25% des für die Entlohnungsstufe 1 vorgesehenen Monatsentgelts.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40241226","since":"2022-01-01","amended_by":"BGBl. I Nr. 224/2021"} -->
+<!-- {"label":"§ 19","id":"NOR40249790","since":"2022-09-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Dienstzulagen für bestimmte Funktionen**
 § 19. (1) Einer Landesvertragslehrperson, die nach Absolvierung der einschlägigen Ausbildung mit der Wahrnehmung einer der folgenden Spezialfunktionen betraut ist, gebührt eine Dienstzulage:
@@ -446,11 +456,11 @@ betraut sind, gebührt eine Dienstzulage. In den Fällen des § 14a Abs. 1 gebü
 § 21b. Der Koordinatorin oder dem Koordinator im Fachbereich Inklusiv- und Sonderpädagogik an der Bildungsdirektion gebührt eine Dienstzulage in der Höhe von 994,1 €.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40241230","since":"2022-01-01","amended_by":"BGBl. I Nr. 224/2021"} -->
+<!-- {"label":"§ 22","id":"NOR40246379","since":"2022-09-01","amended_by":"BGBl. I Nr. 137/2022"} -->
 
 **Fächervergütung**
 § 22. (1) Vertragsbediensteten im Pädagogischen Dienst gebührt eine monatliche Vergütung, wenn sie im Rahmen der Lehrfächerverteilung
-- 1. in der Sekundarstufe 1 oder in der Polytechnischen Schule in den Unterrichtsgegenständen Deutsch, Mathematik und Lebende Fremdsprache verwendet werden (Fächervergütung C) oder
+- 1. in der Sekundarstufe 1, in der Polytechnischen Schule oder in der 9. Schulstufe der Sonderschule in den Unterrichtsgegenständen Deutsch, Mathematik und Lebende Fremdsprache verwendet werden (Fächervergütung C) oder
 - 2. in der Berufsschule in den Pflichtgegenständen der Fachgruppe I (allgemein bildender und betriebswirtschaftlicher Unterricht) oder in den Pflichtgegenständen der Fachgruppe II (fachtheoretischer, fachzeichnerischer und computergestützter Unterricht einschließlich entsprechender Übungen im Laboratorium bzw. waren-, verkaufskundlicher und werbetechnischer Unterricht ) verwendet werden (Fächervergütung B).
 (2) Die Vergütung beträgt je gemäß Lehrfächerverteilung regelmäßig zu erbringender Wochenstunde
 - 1. als Fächervergütung C: 28,7 €,
@@ -506,19 +516,18 @@ Die Vergütung gebührt in voller Höhe bei zehntägiger Ausübung der Leitung d
 (5) Auf Personen gemäß Abs. 1 sind, soweit § 24b nicht anderes bestimmt, § 4 Abs. 4 und 7, §§ 5 bis 7, § 8a, § 15, § 19, § 22, § 26, § 28b, §§ 29g bis 29j sowie § 30a VBG nicht anzuwenden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40205839","since":"2018-09-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 25","id":"NOR40246380","since":"2022-09-01","amended_by":"BGBl. I Nr. 137/2022"} -->
 
 **Kündigung**
 § 25. Ein Grund, der den Dienstgeber zur Kündigung berechtigt, liegt auch vor, wenn die Landesvertragslehrperson aus Gründen, die sie zu vertreten hat oder die in ihrer Person gelegen sind,
 - 1. das in § 3 Abs. 2 Z 2 vorgeschriebene Masterstudium nicht innerhalb von fünf Jahren ab dem Zeitpunkt der erstmaligen Anstellung erfolgreich absolviert hat,
-- 2. das in § 3 Abs. 2 Z 2 vorgeschriebene Masterstudium in den Fällen des § 7 Abs. 2 Z 2 lit. d nicht innerhalb von fünf Jahren ab der Beendigung der Ausbildungsphase erfolgreich absolviert hat,
-- 3. die ergänzende pädagogisch-didaktische Ausbildung (§ 3 Abs. 3 Z 3) entgegen der gemäß § 3 Abs. 4 übernommenen Verpflichtung nicht innerhalb von fünf Jahren ab Beginn des Dienstverhältnisses erfolgreich absolviert hat,
-- 4. das in § 3 Abs. 3a Z 3 vorgeschriebene Masterstudium nicht innerhalb von fünf Jahren ab Beginn des Dienstverhältnisses erfolgreich absolviert hat oder
-- 5. das in § 7 Abs. 2 Z 2 lit. b, c oder d vorgeschriebene Studium nicht innerhalb von fünf Jahren ab Beginn des Dienstverhältnisses erfolgreich absolviert hat.
+- 2. das in § 3 Abs. 2b vorgeschriebene Bachelorstudium nicht innerhalb von fünf Jahren ab der Beendigung der Ausbildungsphase erfolgreich absolviert hat,
+- 3. das in § 7 Abs. 2 Z 4 vorgeschriebene Lehramtsstudium nicht innerhalb von fünf Jahren ab dem Zeitpunkt der erstmaligen Anstellung erfolgreich absolviert hat oder
+- 4. die in § 3 Abs. 3 Z 3 oder Abs. 3a Z 3 vorgeschriebene ergänzende pädagogisch-didaktische Ausbildung nicht innerhalb von fünf Jahren ab Beginn des Dienstverhältnisses erfolgreich absolviert hat.
 Auf die Fünfjahresfrist ist § 32 Abs. 3 VBG sinngemäß anzuwenden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40230378","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 26","id":"NOR40249801","since":"2022-09-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **3. Abschnitt**
 **Übergangsbestimmungen**
@@ -599,7 +608,7 @@ gebührt für jeden Tag der Vertretung eine Vergütung in Höhe des verhältnism
 § 31. Auf Berufsschullehrpersonen, welche im Studienjahr 2017/18 die Ausbildung für das Bachelor-Studium „Lehramt an Berufsschulen“ im Rahmen des 180 ECTS-Lehramtsstudiums absolvieren, ist § 30 in der bis 31. August 2017 geltenden Fassung weiterhin anzuwenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40246383","since":"2022-07-29","amended_by":"BGBl. I Nr. 137/2022"} -->
+<!-- {"label":"§ 32","id":"NOR40249810","since":"2022-09-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 § 32. (1) Dieses Bundesgesetz tritt am 1. September 1966 in Kraft.
 (2) Der Titel sowie § 1, § 2 Abs. 2 lit. d bis i und § 4 in der Fassung des Bundesgesetzes BGBl. Nr. 644/1994 treten mit 1. September 1994 in Kraft.
