@@ -20,6 +20,12 @@ language_status: "official"
 **Zielsetzung**
 § 1. Ziel dieses Bundesgesetzes ist der Schutz des Lebens und des Wohlbefindens der Tiere aus der besonderen Verantwortung des Menschen für das Tier als Mitgeschöpf.
 
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR40246001","since":"2022-09-01","amended_by":"BGBl. I Nr. 130/2022"} -->
+
+**Umsetzung und Durchführung von EURecht**
+§ 1a. Dieses Bundesgesetz dient ferner der Umsetzung und Durchführung von Rechtsakten der Europäischen Union, die den Geltungsbereich dieses Gesetzes betreffen und in der Anlage genannt werden.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40055107","since":"2005-01-01"} -->
 
@@ -41,6 +47,14 @@ in der jeweils geltenden Fassung nicht berührt.
 - 1. die Haltung und Ausbildung von Tieren, die zur Unterstützung der Jagd oder der Fischerei eingesetzt werden,
 - 2. die Haltung von Tieren in Gehegen zu anderen als jagdlichen Zwecken,
 - 3. die Haltung von Fischen zu anderen Zwecken als der Fischerei.
+
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR40246002","since":"2022-09-01","amended_by":"BGBl. I Nr. 130/2022"} -->
+
+**Vollziehung von Verordnungen der Europäischen Union**
+§ 3a. (1) Die in der Anlage genannten unmittelbar anwendbaren Rechtsakte der Europäischen Union sind samt Änderungsrechtsakten, delegierten Rechtsakten und Durchführungsrechtsakten im Rahmen dieses Bundesgesetzes zu vollziehen.
+(2) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat die Anlage durch Verordnung – sofern die Haltung von landwirtschaftlichen Nutztieren erfasst ist, im Einvernehmen mit dem Bundesminister für Landwirtschaft, Regionen und Tourismus – zu aktualisieren.
+(3) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz kann unter Bedachtnahme auf die Zielsetzung dieses Bundesgesetzes durch Verordnung nähere Vorschriften zur Durchführung der in der Anlage genannten unmittelbar anwendbaren Rechtsakte der Europäischen Union samt Änderungsrechtsakten, delegierten Rechtsakten und Durchführungsrechtsakten in sinngemäßer Anwendung der §§ 24, 27, 31, 32 und 35 erlassen. Sofern die Haltung landwirtschaftlicher Nutztiere betroffen ist, ist das Einvernehmen mit dem Bundesminister für Landwirtschaft, Regionen und Tourismus herzustellen. Im Hinblick auf die Ausstattung von Schlachthöfen ist das Einvernehmen mit dem Bundesminister für Digitalisierung und Wirtschaftsstandort herzustellen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40209532","since":"2019-01-01","amended_by":"BGBl. I Nr. 86/2018"} -->
@@ -71,7 +85,7 @@ in der jeweils geltenden Fassung nicht berührt.
 - 16. sonstige wirtschaftliche Tätigkeit: jede Tätigkeit, die darin besteht, Güter oder Dienstleistungen auf einem bestimmten Markt anzubieten und weder ein Gewerbe noch gewerblich ist, unabhängig davon, ob die Tätigkeit gewinnorientiert oder gemeinnützig ausgeübt wird.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40192428","since":"2017-04-26","amended_by":"BGBl. I Nr. 61/2017"} -->
+<!-- {"label":"§ 5","id":"NOR40245980","since":"2022-09-01","amended_by":"BGBl. I Nr. 130/2022"} -->
 
 **Verbot der Tierquälerei**
 § 5. (1) Es ist verboten, einem Tier ungerechtfertigt Schmerzen, Leiden oder Schäden zuzufügen oder es in schwere Angst zu versetzen.
@@ -89,10 +103,10 @@ in der jeweils geltenden Fassung nicht berührt.
   - j) Neurologische Symptome,
   - k) Fehlbildungen des Gebisses,
   - l) Missbildungen der Schädeldecke,
-  - m) Körperformen, bei denen mit großer Wahrscheinlichkeit angenommen werden muss, dass natürliche Geburten nicht möglich sind,
-oder Tiere mit Qualzuchtmerkmalen importiert, erwirbt, vermittelt, weitergibt oder ausstellt;
+  - m) Körperformen, bei denen mit großer Wahrscheinlichkeit angenommen werden muss, dass natürliche Geburten nicht möglich sind
+;
 - 2. die Aggressivität und Kampfbereitschaft von Tieren durch einseitige Zuchtauswahl oder durch andere Maßnahmen erhöht;
-  - 3.a) Stachelhalsbänder, Korallenhalsbänder oder elektrisierende oder chemische Dressurgeräte verwendet oder
+  - 3. a) Stachelhalsbänder, Korallenhalsbänder oder elektrisierende oder chemische Dressurgeräte verwendet oder
   - b) technische Geräte, Hilfsmittel oder Vorrichtungen verwendet, die darauf abzielen, das Verhalten eines Tieres durch Härte oder durch Strafreize zu beeinflussen oder
   - c) Halsbänder mit einem Zugmechanismus verwendet, der durch Zusammenziehen das Atmen des Hundes erschweren kann;
 - 4. ein Tier auf ein anderes Tier hetzt oder an einem anderen Tier auf Schärfe abrichtet;
@@ -116,7 +130,7 @@ oder Tiere mit Qualzuchtmerkmalen importiert, erwirbt, vermittelt, weitergibt od
 - 3. Maßnahmen, die zur fachgerechten Schädlingsbekämpfung oder zur Bekämpfung von Seuchen unerlässlich sind,
 - 4. Maßnahmen bei Einsätzen von Diensthunden, die im Einklang mit dem Waffengebrauchsgesetz 1969, BGBl. Nr. 149/1969, oder dem Militärbefugnisgesetz – MBG, BGBl. I Nr. 86/2000, stehen oder Maßnahmen durch besonders geschulte Personen zur erforderlichen Ausbildung für solche Einsätze.
 (4) Das In-Verkehr-Bringen, der Erwerb und der Besitz von Gegenständen, die gemäß Abs. 2 Z 3 lit. a nicht verwendet werden dürfen, ist verboten. Ausgenommen sind der Erwerb und der Besitz von Korallenhalsbändern für die in Abs. 3 Z 4 genannten Zwecke.
-(5) Die Bundesministerin/der Bundesminister für Gesundheit und Frauen hat durch Verordnung das Nähere in Bezug auf Maßnahmen der Ausbildung von Diensthunden hinsichtlich der Sicherheitsexekutive im Einvernehmen mit der Bundesministerin/dem Bundesminister für Inneres und hinsichtlich des Bundesheeres im Einvernehmen mit der Bundesministerin/dem Bundesminister für Landesverteidigung und Sport festzulegen.
+(5) Die Bundesministerin/der Bundesminister für Gesundheit und Frauen hat durch Verordnung das Nähere in Bezug auf Maßnahmen der Ausbildung von Diensthunden – hinsichtlich der Sicherheitsexekutive im Einvernehmen mit der Bundesministerin/dem Bundesminister für Inneres und hinsichtlich des Bundesheeres im Einvernehmen mit der Bundesministerin/dem Bundesminister für Landesverteidigung und Sport – festzulegen.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40209526","since":"2019-01-01","amended_by":"BGBl. I Nr. 86/2018"} -->
@@ -134,7 +148,7 @@ oder Tiere mit Qualzuchtmerkmalen importiert, erwirbt, vermittelt, weitergibt od
 (5) Die rituelle Schlachtung von Tieren außerhalb von gemäß § 32 Abs. 4 zugelassenen Schlachtanlagen oder ohne rechtskräftige Bewilligung gemäß § 32 Abs. 5 ist verboten.“
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40245982","since":"2022-07-29","amended_by":"BGBl. I Nr. 130/2022"} -->
+<!-- {"label":"§ 7","id":"NOR40246008","since":"2022-09-01","amended_by":"BGBl. I Nr. 130/2022"} -->
 
 **Verbot von Eingriffen an Tieren**
 § 7. (1) Eingriffe, die nicht therapeutischen oder diagnostischen Zielen oder der fachgerechten Kennzeichnung von Tieren in Übereinstimmung mit den anwendbaren Rechtsvorschriften dienen, sind verboten, insbesondere
@@ -156,21 +170,24 @@ durchgeführt werden. Die Voraussetzungen für die Einbindung von Hilfspersonen 
 (6) Das aus ästhetischen oder kommerziellen Gründen vorgenommene Tätowieren oder Verfärben von Haut, Federkleid oder Fell ist verboten, sofern es sich nicht um eine Maßnahme zur fachgerechten Tierkennzeichnung handelt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40055113","since":"2005-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40245983","since":"2022-09-01","amended_by":"BGBl. I Nr. 130/2022"} -->
 
-**Verbot der Weitergabe, der Veräußerung und des Erwerbs bestimmter Tiere**
-§ 8. Es ist verboten, ein Tier, für das ein Weiterleben mit nicht behebbaren Qualen verbunden ist, zu einem anderen Zweck als zur unverzüglichen schmerzlosen Tötung weiterzugeben, zu veräußern oder zu erwerben. Der Erwerber hat ein solches Tier unverzüglich schmerzlos zu töten oder töten zu lassen.
+**Verbot der Weitergabe, des Erwerbs, des Imports sowie der Ausstellung bestimmter Tiere**
+§ 8. (1) Es ist verboten, ein Tier, für das ein Weiterleben mit nicht behebbaren Qualen verbunden ist, zu einem anderen Zweck als zur unverzüglichen schmerzlosen Tötung weiterzugeben, zu veräußern oder zu erwerben. Der Erwerber hat ein solches Tier unverzüglich schmerzlos zu töten oder töten zu lassen.
+(2) Es ist verboten, Tiere mit Qualzuchtmerkmalen zu importieren, zu erwerben, zu vermitteln, weiterzugeben, auszustellen oder zu bewerben bzw. in der Werbung abzubilden. Davon ausgenommen ist die Vermittlung und die Weitergabe von Tieren im Sinne des § 30 Abs. 1 sowie von einzelnen, individuell bestimmten Tieren im Sinne des § 8a Abs. 2 Z 5 durch den Halter oder eine gemäß § 30 mit den Pflichten eines Halters betraute Person und die Weitergabe im Wege der Erbschaft.
+(3) Das Ausstellen, der Import, der Erwerb, die Vermittlung und die Weitergabe von Hunden, die nach dem 1. Jänner 2008 geboren und an deren Körperteilen Eingriffe vorgenommen wurden, die in Österreich verboten sind, ist verboten. Davon ausgenommen ist die Vermittlung und die Weitergabe von Hunden im Sinne des § 30 Abs. 1 sowie von einzelnen, individuell bestimmten Hunden im Sinne des § 8a Abs. 2 Z 5 durch den Halter oder eine gemäß § 30 mit den Pflichten eines Halters betraute Person und die Weitergabe im Wege der Erbschaft. Das wissentliche Verbringen von in Österreich geborenen Hunden ins Ausland zum Zwecke der Vornahme von Eingriffen, die in Österreich verboten sind, ist verboten.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40209527","since":"2019-01-01","amended_by":"BGBl. I Nr. 86/2018"} -->
+<!-- {"label":"§ 8a","id":"NOR40245984","since":"2022-09-01","amended_by":"BGBl. I Nr. 130/2022"} -->
 
 **Verkaufsverbot von Tieren**
 § 8a. (1) Das Feilbieten und das Verkaufen von Tieren auf öffentlich zugänglichen Plätzen, soweit dies nicht im Rahmen einer Veranstaltung gemäß § 28 erfolgt, sowie das Feilbieten von Tieren im Umherziehen sind verboten.
-(2) Das öffentliche Feilhalten, Feil- oder Anbieten zum Kauf oder zur Abgabe (Inverkehrbringen) von Tieren ist nur in folgenden Fällen gestattet:
-- 1. im Rahmen einer gemäß §§ 29 Abs. 1 und 31 Abs. 1 genehmigten Haltung oder
-- 2. durch Züchter, die gemäß § 31 Abs. 4 diese Tätigkeit gemeldet haben, sofern sie nicht auf Grund einer Verordnung von dieser Verpflichtung ausgenommen sind, oder
-- 3. im Rahmen oder zum Zweck der Land- und Forstwirtschaft bzw. von in § 24 Abs. 1 Z 1 genannten Tieren oder
-- 4. die Suche von Interessenten für einzelne, individuell bestimmte Tiere mit einem Alter von mehr als sechs Monaten bzw. für Hunde und Katzen bei denen die bleibenden Eckzähne bereits ausgebildet sind, die nicht bei ihrem bisherigen Halter bleiben können oder dürfen, durch den Halter oder eine gemäß § 30 mit den Pflichten eines Halters betraute Person, Vereinigung oder Institution, wobei bei Hunden nachzuweisen ist, dass diese seit mindestens sechzehn Wochen in der Heimtierdatenbank gemeldet sind.
+(2) Das öffentliche Anbieten von Tieren zum Kauf oder zur sonstigen Abgabe ist nur in folgenden Fällen gestattet:
+- 1. im Rahmen eines gemäß § 29 Abs. 1 bewilligten Tierheims, oder
+- 2. im Rahmen einer gemäß § 31 Abs. 1 bewilligten Haltung, oder
+- 3. durch Züchter, die gemäß § 31 Abs. 4 diese Tätigkeit gemeldet haben, eingeschränkt auf die von ihnen gezüchteten Tiere, oder die von der Meldepflicht gemäß § 31 Abs. 4 durch Verordnung ausgenommen sind, oder
+- 4. zum Zweck der Land- und Forstwirtschaft bzw. von in § 24 Abs. 1 Z 1 genannten Tieren, oder
+- 5. die Suche von Interessenten für einzelne, individuell bestimmte Tiere mit einem Alter von mehr als sechs Monaten bzw. für Hunde und Katzen, bei denen die bleibenden Eckzähne bereits ausgebildet sind, die nicht bei ihrem bisherigen Halter bleiben können oder dürfen, durch den Halter oder eine gemäß § 30 mit den Pflichten eines Halters betraute Person, Vereinigung oder Institution, wobei bei Hunden nachzuweisen ist, dass diese seit mindestens sechzehn Wochen in der Heimtierdatenbank gemeldet sind.
 Dies gilt auch für derartige Aktivitäten im Internet.
 
 ## § 9
@@ -194,14 +211,16 @@ Dies gilt auch für derartige Aktivitäten im Internet.
 (3) Die Bundesministerin/der Bundesminister für Gesundheit und Frauen kann, in Bezug auf landwirtschaftliche Nutztiere im Einvernehmen mit der Bundesministerin/dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, unter Bedachtnahme auf die Zielsetzungen und die sonstigen allgemeinen Bestimmungen dieses Bundesgesetzes sowie den anerkannten Stand der wissenschaftlichen Erkenntnisse durch Verordnung nähere Bestimmungen über die Größe, Beschaffenheit und Ausrüstung von Transportbehältnissen, Transportmitteln, bei der Be- und Entladung zu benützenden Hilfsmitteln sowie über die Behandlung der Tiere während des Transportes erlassen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40192433","since":"2017-04-26","amended_by":"BGBl. I Nr. 61/2017"} -->
+<!-- {"label":"§ 12","id":"NOR40245985","since":"2022-09-01","amended_by":"BGBl. I Nr. 130/2022"} -->
 
 **2. Hauptstück**
 **Tierhaltung**
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
 **Anforderungen an den Halter**
-§ 12. (1) Zur Haltung von Tieren ist jeder berechtigt, der zur Einhaltung der Bestimmungen dieses Bundesgesetzes und der darauf gegründeten Verordnungen in der Lage ist, insbesondere auch über die erforderlichen Kenntnisse und Fähigkeiten verfügt.
+§ 12. (1) Zur Haltung von Tieren ist jeder berechtigt, der
+- 1. zur Einhaltung der Bestimmungen dieses Bundesgesetzes und der darauf gegründeten Verordnungen in der Lage ist, insbesondere auch über die erforderlichen Kenntnisse und Fähigkeiten verfügt und
+- 2. gegen den kein aufrechtes Tierhaltungsverbot gemäß § 39 Abs. 1 besteht.
 (2) Ist der Halter eines Tieres nicht in der Lage, für eine diesem Bundesgesetz entsprechende Haltung des Tieres zu sorgen, so hat er es solchen Vereinigungen, Institutionen oder Personen zu übergeben, die Gewähr für eine diesem Bundesgesetz entsprechende Haltung bieten.
 (3) Ohne Einwilligung des Erziehungsberechtigten dürfen Tiere an Minderjährige, die das 16. Lebensjahr nicht vollendet haben, nicht abgegeben werden.
 
@@ -214,10 +233,11 @@ Dies gilt auch für derartige Aktivitäten im Internet.
 (3) Tiere sind so zu halten, dass ihre Körperfunktionen und ihr Verhalten nicht gestört werden und ihre Anpassungsfähigkeit nicht überfordert wird.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40192434","since":"2017-04-26","amended_by":"BGBl. I Nr. 61/2017"} -->
+<!-- {"label":"§ 14","id":"NOR40245986","since":"2022-09-01","amended_by":"BGBl. I Nr. 130/2022"} -->
 
 **Betreuungspersonen**
 § 14. (1) Für die Betreuung der Tiere müssen genügend Betreuungspersonen vorhanden sein, die über die erforderliche Eignung sowie die erforderlichen Kenntnisse und beruflichen Fähigkeiten verfügen. In den Verordnungen gemäß § 11, § 24, § 25, § 26, § 27, § 28, § 29 und § 31 sind die Art und der Umfang sowie der Nachweis der erforderlichen Sachkunde unter Berücksichtigung der Ziele und sonstigen Bestimmungen dieses Bundesgesetzes und der darauf gegründeten Verordnungen zu regeln.
+(1a) Personen, gegen die ein aufrechtes Tierhaltungsverbot gemäß § 39 Abs. 1 besteht, dürfen nicht als Betreuungspersonen tätig sein.
 (2) Personen, die Hunde ausbilden und hierfür eine besondere Qualifikation erwerben (tierschutzqualifizierte Hundetrainer), müssen hierfür eine Prüfung durch eine Institution nachweisen, die eigene wissenschaftliche Tätigkeit im Bereich Veterinärmedizin, Ethik in der Mensch-Tier-Beziehung und Kognitionsforschung, betreibt.
 
 ## § 15
@@ -227,7 +247,7 @@ Dies gilt auch für derartige Aktivitäten im Internet.
 § 15. Weist ein Tier Anzeichen einer Krankheit oder Verletzung auf, so muss es unverzüglich ordnungsgemäß versorgt werden, erforderlichenfalls unter Heranziehung eines Tierarztes. Kranke oder verletzte Tiere sind diesen besonderen Ansprüchen angemessen und erforderlichenfalls gesondert unterzubringen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40192435","since":"2017-04-26","amended_by":"BGBl. I Nr. 61/2017"} -->
+<!-- {"label":"§ 16","id":"NOR40245987","since":"2022-09-01","amended_by":"BGBl. I Nr. 130/2022"} -->
 
 **Bewegungsfreiheit**
 § 16. (1) Die Bewegungsfreiheit eines Tieres darf nicht so eingeschränkt sein, dass dem Tier Schmerzen, Leiden oder Schäden zugefügt werden oder es in schwere Angst versetzt wird.
@@ -241,7 +261,7 @@ Dies gilt auch für derartige Aktivitäten im Internet.
 (4a) Für die Inanspruchnahme der in Abs. 4 genannten Ausnahme gilt Folgendes:
 - 1. Die Haltung von Rindern in zum In-Kraft-Tretens-Zeitpunkt dieses Bundesgesetzes bestehenden Anlagen unter Gegebenheiten, die als zwingende rechtliche oder technische Gründe anzusehen sind, die der Gewährung geeigneter Bewegungsmöglichkeiten oder geeigneten Auslaufes oder Weideganges an mindestens 90 Tagen im Jahr entgegenstehen, ist der Behörde vom Halter bis zum 31. Dezember 2019 zu melden.
 - 2. Tritt bei Anlagen, die bisher die Bewegungsmöglichkeiten in ausreichendem Ausmaß bieten ein Grund gemäß Abs. 4 Z 1 – 4 auf, so ist die Inanspruchnahme der Ausnahme der Behörde binnen vier Wochen nach Eintritt des Ereignisses zu melden. Gleiches gilt auch für den Umbau oder Neubau von Anlagen gemäß Z 1, der aufgrund höherer Gewalt erforderlich wird.
-(5) Hunde dürfen keinesfalls, auch nicht vorübergehend, an der Kette oder in sonst einem angebundenen Zustand gehalten werden. Jedenfalls nicht als Anbindehaltung gilt das Führen von Hunden an der Leine, das Anbinden im Rahmen von rechtskonformen Hundeausbildungsmaßnahmen, Katastropheneinsätzen oder Einsätzen als Dienst-, Assistenz- oder Therapiehund sowie das kurzfristige Anbinden von mitgeführten Hunden vor Plätzen oder Gebäuden, die mit Hunden nicht betreten werden dürfen.
+(5) Hunde dürfen keinesfalls, auch nicht vorübergehend, an der Kette oder in sonst einem angebundenen Zustand gehalten werden. Jedenfalls nicht als Anbindehaltung gilt das Führen von Hunden an der Leine, das Anbinden im Rahmen von rechtskonformen Hundeausbildungsmaßnahmen, Katastropheneinsätzen oder Einsätzen als Dienst-, Assistenz-, Therapie-, Hüte- oder Herdenschutzhund sowie das kurzfristige Anbinden von mitgeführten Hunden vor Plätzen oder Gebäuden, die mit Hunden nicht betreten werden dürfen.
 (6) Wildtiere dürfen keinesfalls, auch nicht vorübergehend, angebunden gehalten werden. Unberührt bleibt die Ausbildung von Greifvögeln im Rahmen der Beizjagd.
 
 ## § 17
@@ -354,20 +374,20 @@ Dies gilt auch für derartige Aktivitäten im Internet.
 (3) Sind innerhalb von sechs Monaten nach Abnahme von Tieren gemäß Abs. 2 die Voraussetzungen für eine ordnungsgemäße Haltung geschaffen oder die erforderliche Genehmigung erwirkt, so sind sie zurückzustellen. Ist dies nicht der Fall oder ist bereits vor Ablauf dieser Frist – frühestens aber zwei Monate nach der Abnahme – erkennbar, dass die Voraussetzungen bis dahin nicht vorliegen werden, so sind die Tiere als verfallen anzusehen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40209528","since":"2018-12-22","amended_by":"BGBl. I Nr. 86/2018"} -->
+<!-- {"label":"§ 24","id":"NOR40245989","since":"2022-09-01","amended_by":"BGBl. I Nr. 130/2022"} -->
 
 **2. Abschnitt**
 **Besondere Bestimmungen**
 **Tierhaltungsverordnung**
 § 24. (1) Unter Berücksichtigung der Zielsetzung und der sonstigen Bestimmungen dieses Bundesgesetzes sowie unter Bedachtnahme auf den anerkannten Stand der wissenschaftlichen Erkenntnisse und die ökonomischen Auswirkungen hat die Bundesministerin/der Bundesminister für Gesundheit und Frauen, in Bezug auf Tiere gemäß Z 1 im Einvernehmen mit der Bundesministerin/dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, für die Haltung
-- 1. von Pferden und Pferdeartigen, Schweinen, Rindern, Schafen, Ziegen, Schalenwild, Neuweltkameliden, Kaninchen, Hausgeflügel, Straußen und Nutzfischen sowie
+- 1. von Pferden und Pferdeartigen, Schweinen, Rindern, Schafen, Ziegen, Schalenwild, Lamas und Alpakas, Kaninchen, Hausgeflügel, Straußen und Nutzfischen sowie
 - 2. anderer Wirbeltiere
 durch Verordnung die Mindestanforderungen für die in § 13 Abs. 2 genannten Haltungsbedingungen und erforderlichenfalls Bestimmungen hinsichtlich zulässiger Eingriffe sowie sonstiger zusätzlicher Haltungsanforderungen zu erlassen.
 (2) Für Tierarten, deren Haltung einer Bewilligung bedarf, jedoch nicht durch Verordnung geregelt ist, hat die Behörde aus Anlass eines Antrages (§ 23 Z 1) eine Stellungnahme des Tierschutzrates (§ 42) über die nach dem anerkannten Stand der wissenschaftlichen Erkenntnisse einzuhaltenden Mindestanforderungen einzuholen. Die Bundesministerin/der Bundesminister für Gesundheit und Frauen hat die Stellungnahme des Tierschutzrates nach Anhörung des Vollzugsbeirates (§ 42a) in den Amtlichen Veterinärnachrichten (AVN) zu verlautbaren. Liegt eine solche Verlautbarung vor, so hat die Behörde keine Stellungnahme des Tierschutzrates einzuholen.
 (3) Durch Verordnung kann die Bundesministerin/der Bundesminister für Gesundheit und Frauen – unter Berücksichtigung der Zielsetzungen und der sonstigen Bestimmungen dieses Bundesgesetzes sowie unter Bedachtnahme auf den anerkannten Stand der wissenschaftlichen Erkenntnisse – nähere Bestimmungen über die Ausbildung und das Verhaltenstraining von Hunden festlegen.
 
 ## § 24a
-<!-- {"label":"§ 24a","id":"NOR40203889","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 24a","id":"NOR40245990","since":"2022-09-01","amended_by":"BGBl. I Nr. 130/2022"} -->
 
 **Kennzeichnung und Registrierung von Hunden und Zuchtkatzen**
 § 24a. (1) Die Bundesministerin/der Bundesminister für Gesundheit und Frauen stellt im Sinne einer überregionalen Zusammenarbeit zum Zwecke
@@ -407,12 +427,23 @@ für die Registrierung und Verwaltung der in Abs. 2 angeführten Daten eine län
 (5) Zum Zweck der eindeutigen Identifizierung der Personen ist für jeden Halter bzw. Eigentümer – soweit es sich um eine natürliche Person handelt – von Seiten der Heimtierdatenbank das bereichsspezifische Personenkennzeichen GH (§§ 9 und 13 Abs. 2 des EGovernment-Gesetzes, BGBl. I Nr. 10/2004), bei juristischen Personen die Kennziffer oder das Identifikationsmerkmal des Unternehmensregisters gemäß § 25 Bundesstatistikgesetz 2000, BGBl. I Nr. 163/1999, zu verarbeiten. Jedem Stammdatensatz ist eine Registrierungsnummer zuzuordnen. Diese ist dem Eingebenden von der Datenbank mitzuteilen und gilt als Bestätigung für die erfolgreich durchgeführte Meldung. Im Falle, dass die Eingabe von der Behörde oder im Auftrag des Tierhalters durch einen freiberuflichen Tierarzt oder einer sonstigen Meldestelle vorgenommen wird, ist die Registrierungsnummer von diesen dem Halter mitzuteilen.
 (6) Jede Änderung ist vom Halter oder Eigentümer von Hunden in der in Abs. 4 Z 1 bis 3, von Zuchtkatzen in der in Abs. 4a Z 1 bis 3 vorgesehenen Weise zu melden und in die Datenbank einzugeben. Im Falle der Meldung und Eingabe eines Halter- oder Eigentümerwechsels ist von der Datenbank eine neue Registrierungsnummer zu vergeben. Wird der Tod eines Tieres nicht gemeldet, erfolgt 20 Jahre nach dem Geburtsjahr des Hundes oder gegebenenfalls 25 Jahre nach dem Geburtsjahr der Katze die automatische Löschung des gesamten Stammdatensatzes aus dem Register.
 (7) Jeder Halter und Eigentümer ist berechtigt, die von ihm eingegebenen Daten abzurufen und in Fällen des Abs. 6 zu ändern. Die Behörde gemäß § 33 Abs. 1 oder die Veterinärbehörde sowie die in Abs. 4 Z 3 und Abs. 4a Z 3 genannten Personen oder Stellen sind berechtigt, soweit es zur Erfüllung der Aufgaben im Rahmen dieses Bundesgesetzes oder sonstiger veterinärrechtlicher Bestimmungen notwendig ist, in das Register kostenfrei einzusehen und Eintragungen vorzunehmen. Die Bundesministerin/der Bundesminister für Gesundheit und Frauen ist ermächtigt, Organen von Gebietskörperschaften auf deren Verlangen kostenfreie Abfragen in der Tierschutzdatenbank in der Weise zu eröffnen, dass sie, soweit dies zur Besorgung einer gesetzlich übertragenen Aufgabe erforderlich ist, die Datensätze erheben können.
+(8) Organe von Gebietskörperschaften sind ermächtigt, zum Zweck der Administrierung der Hundeabgabe folgende Daten der Datenbank zu verarbeiten:
+- 1. personenbezogene Daten des Halters, ist dieser nicht mit dem Eigentümer des Tieres ident, ebenso die des Eigentümers:
+  - a) Name,
+  - b) Adresse,
+  - c) Geburtsdatum,
+  - d) Datum der Aufnahme der Haltung des Hundes.
+- 2. tierbezogene Daten:
+  - a) Rasse des Hundes,
+  - b) Geburtsdatum des Hundes,
+  - c) Kennzeichnungsnummer (Chipnummer).
+Die verarbeiteten Daten sind 20 Jahre nach dem Geburtsjahr des Hundes zu löschen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40192443","since":"2017-04-26","amended_by":"BGBl. I Nr. 61/2017"} -->
+<!-- {"label":"§ 25","id":"NOR40245991","since":"2022-09-01","amended_by":"BGBl. I Nr. 130/2022"} -->
 
 **Wildtiere**
-§ 25. (1) Wildtiere, die – etwa im Hinblick auf Klima, Ernährung, Bewegungsbedürfnis oder Sozialverhalten – besondere Ansprüche an die Haltung stellen, dürfen bei Erfüllung der vorgeschriebenen Voraussetzungen nur auf Grund einer binnen zwei Wochen vorzunehmenden Anzeige der Wildtierhaltung bei der Behörde gehalten werden. In Gehegen, in denen Schalenwild (§ 24 Abs. 1 Z 1) gehalten wird, darf dieses bei Erfüllung der vorgeschriebenen Voraussetzungen ebenfalls nur auf Grund einer Anzeige der Wildtierhaltung bei der Behörde gehalten werden. Die Anzeige hat den Namen und die Anschrift des Halters, die Art und Höchstzahl der gehaltenen Tiere, den Ort der Haltung und weitere Angaben zu enthalten, die zur Beurteilung durch die Behörde erforderlich sind; das Nähere ist durch Verordnung der Bundesministerin/des Bundesministers für Gesundheit und Frauen, in Bezug auf Gehege, in denen Schalenwild ausschließlich zur Fleischgewinnung gehalten wird, im Einvernehmen mit der Bundesministerin/dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, zu regeln.
+§ 25. (1) Wildtiere, die – etwa im Hinblick auf Klima, Ernährung, Bewegungsbedürfnis oder Sozialverhalten – besondere Ansprüche an die Haltung stellen, dürfen bei Erfüllung der vorgeschriebenen Voraussetzungen nur auf Grund einer binnen zwei Wochen vorzunehmenden Anzeige der Wildtierhaltung bei der Behörde gehalten werden. In Gehegen, in denen Schalenwild (§ 24 Abs. 1 Z 1) gehalten wird, darf dieses bei Erfüllung der vorgeschriebenen Voraussetzungen ebenfalls nur auf Grund einer Anzeige der Wildtierhaltung bei der Behörde gehalten werden. Die Anzeige hat den Namen und die Anschrift des Halters, die Art und Höchstzahl der gehaltenen Tiere, den Ort der Haltung und weitere Angaben zu enthalten, die zur Beurteilung durch die Behörde erforderlich sind. Weiters ist auch die Beendigung der Haltung binnen 14 Tagen anzuzeigen. Das Nähere ist durch Verordnung der Bundesministerin/des Bundesministers für Gesundheit und Frauen, in Bezug auf Gehege, in denen Schalenwild ausschließlich zur Fleischgewinnung gehalten wird, im Einvernehmen mit der Bundesministerin/dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, zu regeln.
 (2) Einer Anzeige nach Abs. 1 bedürfen nicht:
 - 1. Einrichtungen, die dem Tierversuchsgesetz 2012, BGBl. I Nr. 114/2012, unterliegen,
 - 2. Zoos,
@@ -433,12 +464,12 @@ für die Registrierung und Verwaltung der in Abs. 2 angeführten Daten eine län
 (3) Wird der Zoo gänzlich oder teilweise geschlossen, so hat die Behörde für den Fall, dass der Eigentümer der Tiere nicht in der Lage ist, für eine diesem Bundesgesetz entsprechende Haltung zu sorgen, zu verfügen, dass die betroffenen Tiere solchen Vereinigungen, Institutionen oder Personen übergeben werden, die Gewähr für eine diesem Bundesgesetz entsprechende oder, sofern die Haltung im Ausland erfolgen soll, gleichwertige Haltung bieten. Ist all dies nicht möglich, kann das Tier schmerzlos getötet werden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40192445","since":"2017-04-26","amended_by":"BGBl. I Nr. 61/2017"} -->
+<!-- {"label":"§ 27","id":"NOR40245992","since":"2022-09-01","amended_by":"BGBl. I Nr. 130/2022"} -->
 
 **Haltung von Tieren in Zirkussen, Varietés und ähnlichen Einrichtungen**
 § 27. (1) In Zirkussen, Varietés und ähnlichen Einrichtungen dürfen keine Arten von Wildtieren gehalten oder zur Mitwirkung verwendet werden.
 (2) Die Bundesministerin/der Bundesminister für Gesundheit und Frauen hat unter Bedachtnahme auf die Zielsetzung und die sonstigen Bestimmungen dieses Bundesgesetzes sowie nach dem anerkannten Stand der wissenschaftlichen Erkenntnisse durch Verordnung die Voraussetzungen und Mindestanforderungen für die Haltung und die Mitwirkung von Tieren in Zirkussen und ähnlichen Einrichtungen sowie für die erforderliche Sachkunde der Betreuungspersonen näher zu regeln.
-(3) Die Haltung und Mitwirkung von Tieren in Zirkussen, Varietés und ähnlichen Einrichtungen, insbesondere auch die Erhöhung der Zahl der Tiere oder die Haltung anderer als der bewilligten Tiere, bedarf einer behördlichen Bewilligung. Die Bewilligung gilt für das gesamte Bundesgebiet. Die Zuständigkeit für Maßnahmen nach § 23 Z 5 richtet sich nach dem jeweiligen Standort.
+(3) Die Haltung und Mitwirkung von Tieren in Zirkussen, Varietés und ähnlichen Einrichtungen, insbesondere auch die Erhöhung der Zahl der Tiere oder die Haltung anderer als der bewilligten Tiere, bedarf einer behördlichen Bewilligung. Die Bewilligung gilt für das gesamte Bundesgebiet. Die Zuständigkeit für Maßnahmen nach § 23 Abs. 2 richtet sich nach dem jeweiligen Standort.
 (4) Die Bewilligung ist nach Maßgabe des § 23 und nur dann zu erteilen, wenn sichergestellt ist, dass
 - 1. die Haltung der Tiere den Anforderungen dieses Bundesgesetzes und der darauf gegründeten Verordnungen entspricht,
 - 2. eine ausreichende tierärztliche Betreuung sichergestellt ist und
@@ -533,6 +564,51 @@ Eine Bewilligung der Verwendung oder Mitwirkung kann von der Behörde, in deren 
 - 10. die Art und den Nachweis der für das Personal erforderlichen Kenntnisse und Fähigkeiten
 zu treffen.
 
+## § 32a
+<!-- {"label":"§ 32a","id":"NOR40246003","since":"2022-09-01","amended_by":"BGBl. I Nr. 130/2022"} -->
+
+**3. Abschnitt**
+**Besondere Bestimmungen zur Durchführung der Verordnung (EG) Nr. 1099/2009**
+**Leitfäden**
+§ 32a. (1) Zur Ausarbeitung von Leitfäden gemäß Art. 13 der Verordnung (EG) Nr. 1099/2009 über den Schutz von Tieren zum Zeitpunkt der Tötung (ABl. Nr. L 303 vom 18.11.2011 S. 1) sind die Wirtschaftskammer Österreich und die Landwirtschaftskammer Österreich berechtigt.
+(2) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat die Leitfäden zu prüfen und im Zuge dessen gegebenenfalls zu überarbeiten oder zu ergänzen. Dabei sind der Tierschutzrat gemäß § 42 und der Vollzugsbeirat gemäß § 42a zu hören. Die geprüften Leitfäden sind vom Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz der Europäischen Kommission zu übermitteln und auf der Homepage des Bundesministeriums für Soziales, Gesundheit, Pflege und Konsumentenschutz zu veröffentlichen.
+(3) Werden von der Wirtschaftskammer Österreich oder der Landwirtschaftskammer Österreich keine Leitfäden vorgelegt, obliegt die Ausarbeitung dieser dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz.
+
+## § 32b
+<!-- {"label":"§ 32b","id":"NOR40246004","since":"2022-09-01","amended_by":"BGBl. I Nr. 130/2022"} -->
+
+**Kontaktstelle**
+§ 32b. (1) Kontaktstelle gemäß Art. 20 Abs. 2 der Verordnung (EG) Nr. 1099/2009 ist die Fachstelle für tiergerechte Tierhaltung und Tierschutz.
+(2) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz sowie die Kontaktstelle gemäß Abs. 1 kann Personen oder Institutionen mit der Erstellung von wissenschaftlichen Gutachten gemäß Art. 20 der Verordnung (EG) Nr. 1099/2009 beauftragen.
+
+## § 32c
+<!-- {"label":"§ 32c","id":"NOR40246005","since":"2022-09-01","amended_by":"BGBl. I Nr. 130/2022"} -->
+
+**Durchführung von Schulungen und Prüfungen und Ausstellung von Sachkundenachweisen**
+§ 32c. (1) Die Programme für die Schulungen, die Inhalte und die Modalitäten der Prüfungen gemäß Art. 21 Abs. 1 lit. c der Verordnung (EG) Nr. 1099/2009 werden basierend auf Vorschlägen der Wirtschaftskammer Österreich und der Landwirtschaftskammer Österreich vom Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung geregelt.
+(2) Die Organisation und Durchführung von Schulungen und Prüfungen gemäß Art. 21 der Verordnung (EG) Nr. 1099/2009 hat durch die Wirtschaftskammern und die Landwirtschaftskammern oder durch Fortbildungsinstitute dieser Einrichtungen oder durch sonstige in der Verordnung gemäß Abs. 6 genannte einschlägige Ausbildungsstätten zu erfolgen. Diese haben jeweils eine Liste über die ausgestellten Zeugnisse zu führen. Den Behörden sind auf Verlangen Auskünfte zu erteilen und Einsicht in die Liste zu gewähren oder die Liste in ihrer Gesamtheit zu übermitteln.
+(3) Mit dem Zeugnis über die erfolgreiche Absolvierung der Schulung mit Abschlussprüfung ist bei der Bezirksverwaltungsbehörde des Wohnsitzes ein Sachkundenachweis gemäß Art. 21 der Verordnung (EG) Nr. 1099/2009 zu beantragen. Personen, die eine entsprechende Schulung durch ein Zeugnis nachweisen können, aber keinen Wohnsitz in Österreich haben, haben den Sachkundenachweis bei der nach dem Ort der Verrichtung ihrer Arbeit örtlich zuständigen Behörde zu beantragen.
+(4) Die Behörden gemäß Abs. 3 stellen die Sachkundenachweise aus. Dabei sind neben den verpflichtenden Angaben gemäß Art. 21 Abs. 3 der Verordnung (EG) Nr. 1099/2009 folgende personenbezogene Daten anzuführen:
+- 1. Vor- und Familienname,
+- 2. Geburtsdatum der Inhaberin bzw. des Inhabers,
+- 3. Wohnsitzadresse.
+(5) Die Behörden gemäß Abs. 3 haben jeweils eine Liste über die ausgestellten Sachkundenachweise zu führen und diese aktuell zu halten.
+(6) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat durch Verordnung nähere Bestimmungen über die Erlangung von Sachkundenachweisen, die Anrechnung von einschlägigen Ausbildungen und die Form der Sachkundenachweise zu regeln.
+(7) Kopien der Sachkundenachweise des Personals haben in den Schlachthöfen aufzuliegen. Der Behörde ist Einsicht zu gewähren.
+(8) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat die Kontaktdaten der in Abs. 2 genannten Stellen auf der Homepage des Bundesministeriums für Soziales, Gesundheit, Pflege und Konsumentenschutz zu veröffentlichen.
+(9) Bis 8. Dezember 2015 ist die Erlangung eines Sachkundenachweises möglich, wenn eine Person mit entsprechenden Kenntnissen und Fähigkeiten gemäß § 7 iVm Anhang I der Tierschutz-Schlacht-Verordnung, BGBl. II Nr. 488/2004 idF BGBl. II Nr. 31/2006, drei Jahre Berufserfahrung nachweist und keine Gründe vorliegen, die gemäß § 32d Abs. 1 einen Entzug bedeuten würden.
+
+## § 32d
+<!-- {"label":"§ 32d","id":"NOR40246006","since":"2022-09-01","amended_by":"BGBl. I Nr. 130/2022"} -->
+
+**Entzug von Sachkundenachweisen**
+§ 32d. (1) Der Sachkundenachweis ist von der Behörde mit Bescheid zu entziehen, wenn
+- 1. aufgrund von Kontrollen festgestellt wird, dass einer der in Art. 22 Abs. 1 lit. c der Verordnung (EG) Nr. 1099/2009 genannten Gründe vorliegt und einer Verwarnung durch die zuständige Behörde nicht nachgekommen wurde, oder
+- 2. die Inhaberin bzw. der Inhaber des Sachkundenachweises wegen schwerwiegender Verstöße in Zusammenhang mit einer Tätigkeit im Anwendungsbereich der Verordnung (EG) Nr. 1099/2009 oder dieses Bundesgesetzes rechtskräftig bestraft wurde, oder
+- 3. eine rechtskräftige Bestrafung gemäß § 222 StGB erfolgt ist, oder eine Bestrafung gemäß § 222 StGB nur wegen Fehlens der Zurechnungsfähigkeit unterblieben oder der Staatsanwalt aufgrund diversioneller Maßnahmen gemäß § 198 StPO von der Strafverfolgung zurückgetreten ist.
+(2) In Fällen des Entzuges ist der Sachkundenachweis der Behörde unverzüglich abzuliefern. Wird der Sachkundenachweis nicht abgeliefert, so ist er gemäß dem Verwaltungsvollstreckungsgesetz 1991, BGBl. Nr. 51, zu entziehen. Die Behörde, die den Sachkundenachweis entzieht, hat, wenn es sich dabei nicht um die Behörde handelt, die diesen ausgestellt hat, dieser unverzüglich Mitteilung zu erstatten und den eingezogenen Sachkundenachweis zu übermitteln. Die Behörde, die den Sachkundenachweis ausgestellt hat, hat den Entzug des Sachkundenachweises unverzüglich in der Liste gemäß § 32c Abs. 5 zu vermerken.
+(3) Die Wiedererlangung ist im Falle eines Entzuges aufgrund von Abs. 1 Z 1 möglich, wenn durch abermalige positive Absolvierung der Schulung mit Prüfung gemäß § 32c Abs. 2 nachgewiesen wird, dass ein Entzugsgrund nach Art. 22 Abs. 1 lit. c der Verordnung (EG) Nr. 1099/2009 nicht mehr vorliegt. Im Falle eines Entzuges gemäß Abs. 1 Z 2 ist die Wiederholung der Schulung mit Prüfung einmal möglich.
+
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40150137","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
 
@@ -555,12 +631,12 @@ mitzuwirken.
 (2) Die Organe des öffentlichen Sicherheitsdienstes haben außerdem der nach diesem Bundesgesetz zuständigen Behörde über deren Ersuchen zur Sicherung der Ausübung der Befugnisse gemäß §§ 35 bis 39 im Rahmen ihres gesetzmäßigen Wirkungsbereiches Hilfe zu leisten.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40192451","since":"2017-04-26","amended_by":"BGBl. I Nr. 61/2017"} -->
+<!-- {"label":"§ 35","id":"NOR40245994","since":"2022-09-01","amended_by":"BGBl. I Nr. 130/2022"} -->
 
 **Behördliche Überwachung**
 § 35. (1) Die Überwachung der Einhaltung der Vorschriften dieses Bundesgesetzes und der darauf gegründeten Verwaltungsakte obliegt der Behörde.
-(2) Landwirtschaftliche Nutztierhaltungen sowie Tierhaltungen gemäß § 25 Abs. 1 zweiter Satz und Abs. 4, §§ 26, 27, 29 und 31 sind von der Behörde unter Vornahme einer Risikoanalyse in systematischen Stichproben an Ort und Stelle auf die Einhaltung der Vorschriften dieses Bundesgesetzes und der darauf gegründeten Verwaltungsakte zu kontrollieren, wobei die Kontrollen nach Möglichkeit gemeinsam mit sonstigen aufgrund von Gesetzen oder Verordnungen durchzuführenden Kontrollen vorzunehmen sind.
-(3) Die Bundesministerin/der Bundesminister für Gesundheit und Frauen hat, in Bezug auf landwirtschaftliche Nutztiere im Einvernehmen mit der Bundesministerin/dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, durch Verordnung nähere Vorschriften über die Kontrolle, insbesondere über die von den Kontrollen erfassten Tierarten und Haltungssysteme sowie über die Anzahl der Kontrollen, zu erlassen, um die Einhaltung der Bestimmungen dieses Bundesgesetzes und der darauf gegründeten Verwaltungsakte zu gewährleisten. Die Durchführung sowie die Ergebnisse der Kontrollen landwirtschaftlicher Nutztierhaltungen sind von der Behörde in das elektronische Register gemäß § 8 TSG einzutragen.
+(2) Landwirtschaftliche Nutztierhaltungen sowie Tierhaltungen gemäß § 25 Abs. 1 zweiter Satz und Abs. 4, §§ 26, 27, 29, 31 Abs. 1 und 4, 31a Abs. 1 sind von der Behörde im Register gemäß § 8 Tierseuchengesetz, RGBl. Nr. 177/1909, zu erfassen und unter Vornahme einer Risikoanalyse in systematischen Stichproben an Ort und Stelle auf die Einhaltung der Vorschriften dieses Bundesgesetzes und der darauf gegründeten Verwaltungsakte zu kontrollieren, wobei die Kontrollen nach Möglichkeit gemeinsam mit sonstigen aufgrund von Gesetzen oder Verordnungen durchzuführenden Kontrollen vorzunehmen sind.
+(3) Die Bundesministerin/der Bundesminister für Gesundheit und Frauen hat, in Bezug auf landwirtschaftliche Nutztiere im Einvernehmen mit der Bundesministerin/dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, durch Verordnung nähere Vorschriften über die Kontrolle, insbesondere über die von den Kontrollen erfassten Tierarten und Haltungssysteme sowie über die Anzahl der Kontrollen, zu erlassen, um die Einhaltung der Bestimmungen dieses Bundesgesetzes und der darauf gegründeten Verwaltungsakte zu gewährleisten. Die Durchführung sowie die Ergebnisse der Kontrollen gemäß Abs. 2 sind von der Behörde in das elektronische Register gemäß § 8 Tierseuchengesetz, RGBl. Nr. 177/1909, einzutragen.
 (4) Die Behörde ist berechtigt, Tierhaltungen sowie die Einhaltung von Tierhaltungsverboten unter Wahrung der Verhältnismäßigkeit jederzeit zu kontrollieren. Unbeschadet der Abs. 2 und 3 hat die Behörde die Haltung von Tieren zu kontrollieren, wenn im Hinblick auf Verstöße gegen Tierschutzrechtsvorschriften, deretwegen eine gerichtliche oder verwaltungsbehördliche Strafe verhängt worden ist, die Besorgnis weiterer Verstöße gegen Tierschutzrechtsvorschriften besteht. Ebenso hat die Behörde eine Kontrolle durchzuführen, wenn der Verdacht eines solchen Verstoßes besteht.
 (5) Die Behörde hat sich bei der Kontrolle solcher Personen zu bedienen, die über eine ausreichende fachliche Qualifikation verfügen. Das Nähere ist durch Verordnung der Bundesministerin/des Bundesministers für Gesundheit und Frauen festzulegen.
 (6) Stellt die Behörde bei einer Überwachungshandlung fest, dass Tiere nicht den Bestimmungen dieses Bundesgesetzes oder den darauf gegründeten Verordnungen oder Bescheiden entsprechend gehalten werden, sind dem Tierhalter Änderungen der Haltungsform oder der Anlagen, in denen die Tiere gehalten werden, oder sonstige Maßnahmen vorzuschreiben, mit denen innerhalb einer angemessenen Frist eine den Zielen und sonstigen Bestimmungen dieses Bundesgesetzes entsprechende Haltung erreicht werden kann.
@@ -575,56 +651,57 @@ mitzuwirken.
 (3) Die mit der Tierhaltung befassten Personen haben auf Verlangen die erforderlichen Auskünfte zu erteilen. Die Verpflichtung zur Erteilung von Auskünften besteht nicht, sofern die genannten Personen dadurch sich selbst oder eine der in § 38 des Verwaltungsstrafgesetzes 1991, BGBl. Nr. 52, genannten Personen der Gefahr der Strafverfolgung aussetzen würden; derartige Gründe sind glaubhaft zu machen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40192452","since":"2017-04-26","amended_by":"BGBl. I Nr. 61/2017"} -->
+<!-- {"label":"§ 37","id":"NOR40245995","since":"2022-09-01","amended_by":"BGBl. I Nr. 130/2022"} -->
 
 **Sofortiger Zwang**
 § 37. (1) Die Organe der Behörde sind verpflichtet, wahrgenommene Verstöße gegen §§ 5 bis 7 durch unmittelbare behördliche Befehls- und Zwangsgewalt zu beenden. Sie sind berechtigt, zu diesem Zweck erforderlichenfalls, insbesondere wenn das Weiterleben für das Tier mit nicht behebbaren Qualen verbunden wäre, für eine schmerzlose Tötung zu sorgen.
 (2) Die Organe der Behörde sind verpflichtet, ein Tier, das in einem Zustand vorgefunden wird, der erwarten lässt, dass das Tier ohne unverzügliche Abhilfe Schmerzen, Leiden, Schäden oder schwere Angst erleiden wird, dem Halter abzunehmen, wenn dieser nicht willens oder in der Lage ist, Abhilfe zu schaffen. Sie sind berechtigt, ein Tier Personen, die gegen §§ 5 bis 7 verstoßen, abzunehmen, wenn dies für das Wohlbefinden des Tieres erforderlich ist.
-(2a) Organe der Behörde sind berechtigt, Personen, die gegen § 8a verstoßen, die Tiere abzunehmen.
+(2a) Organe der Behörde sind berechtigt, Personen, die gegen § 8 Abs. 2 und 3 oder § 8a verstoßen, die Tiere abzunehmen.
 (3) Für abgenommene Tiere gilt § 30. Sind innerhalb von zwei Monaten nach Abnahme im Sinne des Abs. 2 die Voraussetzungen für eine ordnungsgemäße Haltung der Tiere aller Voraussicht nach geschaffen, so sind sie zurückzustellen. Andernfalls sind die Tiere als verfallen anzusehen. Nach Abs. 2a abgenommene Tiere unterliegen dem Verfall im Sinne des § 17 Verwaltungsstrafgesetz (VStG), BGBl. Nr. 52/1991.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40192453","since":"2017-04-26","amended_by":"BGBl. I Nr. 61/2017"} -->
+<!-- {"label":"§ 38","id":"NOR40245996","since":"2022-09-01","amended_by":"BGBl. I Nr. 130/2022"} -->
 
 **4. Hauptstück**
 **Straf- und Schlussbestimmungen**
 **Strafbestimmungen**
-§ 38. (1) Wer
+§ 38. (1) Wer gegen die Bestimmungen der in der Anlage genannten unmittelbar anwendbaren Rechtsakte der Europäischen Union oder gegen die Bestimmungen dieses Bundesgesetzes verstößt, indem er
 - 1. einem Tier entgegen § 5 Schmerzen, Leiden, Schäden oder schwere Angst zufügt oder
 - 2. ein Tier entgegen § 6 tötet oder
 - 3. an einem Tier entgegen § 7 Eingriffe vornimmt oder
 - 4. gegen § 8 verstößt,
 begeht eine Verwaltungsübertretung und ist von der Behörde mit einer Geldstrafe bis zu 7 500 Euro, im Wiederholungsfall bis zu 15 000 Euro zu bestrafen.
 (2) In schweren Fällen der Tierquälerei ist eine Strafe von mindestens 2 000 Euro zu verhängen.
-(3) Wer außer in den Fällen der Abs. 1 und 2 gegen §§ 5, 7, 8a, 9, 11 bis 32, 36 Abs. 2 oder 39 oder gegen auf diese Bestimmungen gegründete Verwaltungsakte verstößt, begeht eine Verwaltungsübertretung und ist von der Behörde mit einer Geldstrafe bis zu 3 750 Euro, im Wiederholungsfall bis zu 7 500 Euro zu bestrafen.
-(4) Nach Maßgabe der Abs. 1 bis 3 ist auch zu bestrafen, wer es duldet, dass eine seiner Aufsicht oder Erziehung unterstehende nicht deliktsfähige Person diesem Bundesgesetz oder den auf Grund dieses Bundesgesetzes erlassenen Verordnungen oder den in Bescheiden enthaltenen Anordnungen zuwiderhandelt, obwohl er die Tat hätte verhindern können.
+(3) Wer außer in den Fällen der Abs. 1 und 2 gegen §§ 5, 7, 8a, 9, 11 bis 32, 32c, 32d, 36 Abs. 2 oder 39 oder gegen auf diese Bestimmungen gegründete Verwaltungsakte oder gegen eine Bestimmung der in der Anlage genannten unmittelbar anwendbaren Rechtsakte der Europäischen Union verstößt, begeht eine Verwaltungsübertretung und ist von der Behörde mit einer Geldstrafe bis zu 3 750 Euro, im Wiederholungsfall bis zu 7 500 Euro zu bestrafen.
+(4) Nach Maßgabe der Abs. 1 bis 3 ist auch zu bestrafen, wer es duldet, dass eine seiner Aufsicht oder Erziehung unterstehende nicht deliktsfähige Person bzw. eine seiner Aufsicht und Weisung unterstehende Person der in der Anlage genannten unmittelbar anwendbaren Rechtsakten der Europäischen Union, diesem Bundesgesetz oder den auf Grund dieses Bundesgesetzes erlassenen Verordnungen oder den in Bescheiden enthaltenen Anordnungen zuwiderhandelt, obwohl er die Tat hätte verhindern können.
 (5) Der Versuch ist strafbar.
-(6) Die Behörde hat bei Verwaltungsübertretungen gemäß Abs. 3, sofern sie nicht nach § 21 Abs. 1a des Verwaltungsstrafgesetzes 1991, BGBl. Nr. 52, vorgeht, ohne weiteres Verfahren von der Verhängung einer Strafe abzusehen, wenn das Verschulden des Beschuldigten geringfügig ist und die Folgen der Übertretung für das Wohlbefinden der gehaltenen Tiere unbedeutend sind. Die Behörde hat den Beschuldigten unter Hinweis auf die Rechtswidrigkeit seines Verhaltens mit Bescheid zu ermahnen, sofern dies erforderlich ist, um den Beschuldigten von weiteren strafbaren Handlungen gleicher Art abzuhalten. Unter den in diesem Absatz angeführten Voraussetzungen können die Kontrollorgane gemäß § 35 von der Erstattung einer Anzeige, erforderlichenfalls nach Herstellung des rechtmäßigen Zustandes durch den Beanstandeten, absehen; sie haben den Täter in solchen Fällen in geeigneter Weise auf die Rechtswidrigkeit seines Verhaltens aufmerksam zu machen.
+(5a) Strafbar nach § 38 Abs. 3 ist auch, wer mittels im Ausland gesetzter Aktivitäten im Internet Tiere in Österreich anbietet und dadurch gegen § 8a Abs. 2 verstößt.
+(6) Die Behörde hat bei Verwaltungsübertretungen gemäß Abs. 3, sofern sie nicht nach § 45 Abs. 1 des Verwaltungsstrafgesetzes 1991, BGBl. Nr. 52, vorgeht, ohne weiteres Verfahren von der Verhängung einer Strafe abzusehen, wenn das Verschulden des Beschuldigten geringfügig ist und die Folgen der Übertretung für das Wohlbefinden der gehaltenen Tiere unbedeutend sind. Die Behörde hat den Beschuldigten unter Hinweis auf die Rechtswidrigkeit seines Verhaltens mit Bescheid zu ermahnen, sofern dies erforderlich ist, um den Beschuldigten von weiteren strafbaren Handlungen gleicher Art abzuhalten. Unter den in diesem Absatz angeführten Voraussetzungen können die Kontrollorgane gemäß § 35 von der Erstattung einer Anzeige, erforderlichenfalls nach Herstellung des rechtmäßigen Zustandes durch den Beanstandeten, absehen; sie haben den Täter in solchen Fällen in geeigneter Weise auf die Rechtswidrigkeit seines Verhaltens aufmerksam zu machen.
 (7) Eine Verwaltungsübertretung liegt nicht vor, wenn eine in Abs. 1 bis 3 bezeichnete Tat den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet.
-(8) Abweichend von § 31 Abs. 2 erster Satz Verwaltungsstrafgesetz 1991 – VStG beträgt die Verjährungsfrist bei Verwaltungsübertretungen nach diesem Bundesgesetz ein Jahr.
+(Anm.: Abs. 8 aufgehoben durch Art. I Z 30, BGBl. I Nr. 130/2022)
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40192454","since":"2017-04-26","amended_by":"BGBl. I Nr. 61/2017"} -->
+<!-- {"label":"§ 39","id":"NOR40245997","since":"2022-09-01","amended_by":"BGBl. I Nr. 130/2022"} -->
 
 **Verbot der Tierhaltung**
-§ 39. (1) Die Behörde kann einer Person, die vom Gericht wegen Tierquälerei wenigstens einmal oder von der Verwaltungsbehörde wegen Verstoßes gegen die §§ 5, 6, 7 oder 8 mehr als einmal rechtskräftig bestraft wurde, die Haltung von Tieren aller oder bestimmter Arten für einen bestimmten Zeitraum oder auf Dauer verbieten, soweit dies mit Rücksicht auf das bisherige Verhalten der betreffenden Person erforderlich ist, damit eine Tierquälerei oder ein Verstoß gegen die §§ 5, 6, 7 oder 8 in Zukunft voraussichtlich verhindert wird. Dies gilt in gleicher Weise, wenn die Bestrafung nur wegen Fehlens der Zurechnungsfähigkeit unterblieben oder die Staatsanwaltschaft auf Grund diversioneller Maßnahmen (§ 198 StPO) von der Strafverfolgung zurückgetreten ist.
+§ 39. (1) Die Behörde kann einer Person, die vom Gericht wegen Tierquälerei wenigstens einmal oder von der Verwaltungsbehörde wegen Verstoßes gegen die §§ 5, 6, 7 oder 8 mehr als einmal rechtskräftig bestraft wurde, die Haltung und Betreuung von Tieren aller oder bestimmter Arten für einen bestimmten Zeitraum oder auf Dauer verbieten, soweit dies mit Rücksicht auf das bisherige Verhalten der betreffenden Person erforderlich ist, damit eine Tierquälerei oder ein Verstoß gegen die §§ 5, 6, 7 oder 8 in Zukunft voraussichtlich verhindert wird. Dies gilt in gleicher Weise, wenn die Bestrafung nur wegen Fehlens der Zurechnungsfähigkeit unterblieben oder die Staatsanwaltschaft auf Grund diversioneller Maßnahmen (§ 198 StPO) von der Strafverfolgung zurückgetreten ist.
 (2) Die Behörde kann ein solches Verbot lediglich androhen, wenn dies voraussichtlich ausreicht, um die betreffende Person in Zukunft von einer Tierquälerei oder von einem Verstoß gegen die §§ 5, 6, 7 oder 8 abzuhalten.
-(3) Wird ein Tier entgegen einem Verbot nach Abs. 1 gehalten, so hat es die Behörde ohne vorausgegangenes Verfahren unverzüglich abzunehmen und für seine vorläufige Verwahrung und Betreuung zu sorgen. Diese Tiere unterliegen dem Verfall im Sinne des § 17 VStG.
+(3) Wird ein Tier entgegen einem Verbot nach Abs. 1 oder § 25 Abs. 3 Z 2 gehalten oder betreut, so hat es die Behörde ohne vorausgegangenes Verfahren unverzüglich abzunehmen und für seine vorläufige Verwahrung und Betreuung zu sorgen. Diese Tiere unterliegen dem Verfall im Sinne des § 17 VStG.
 (4) Die Gerichte haben die nach dem Wohnsitz des Täters örtlich zuständige Bezirksverwaltungsbehörde von rechtskräftigen Verurteilungen gemäß § 222 StGB in Kenntnis zu setzen. Von der Einstellung eines Verfahrens wegen Verdachtes des Verstoßes gegen § 222 StGB haben die Gerichte und die Staatsanwaltschaft die örtliche zuständige Bezirksverwaltungsbehörde dann in Kenntnis zu setzen, wenn
 - 1. die Einstellung auf Grund diversioneller Erledigung erfolgt ist, oder
 - 2. der Verdacht eines Verstoßes gegen verwaltungsrechtliche Tierschutzbestimmungen besteht.
 (5) Tierhaltungsverbote gemäß Abs. 1 gelten für das gesamte Bundesgebiet. Die Behörde ist verpflichtet, Tierhaltungsverbote der zuständigen Landesregierung zu melden. Die Landesregierungen haben einander unverzüglich von rechtskräftigen Bescheiden über Tierhaltungsverbote sowie deren allfällige Aufhebung in Kenntnis zu setzen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40192455","since":"2017-04-26","amended_by":"BGBl. I Nr. 61/2017"} -->
+<!-- {"label":"§ 40","id":"NOR40245998","since":"2022-09-01","amended_by":"BGBl. I Nr. 130/2022"} -->
 
 **Verfall**
-§ 40. (1) Unbeschadet der §§ 37 Abs. 3 letzter Satz und § 39 Abs. 3 unterliegen Gegenstände, die zur Übertretung dieses Bundesgesetzes oder einer auf Grund dieses Bundesgesetzes erlassenen Verordnung verwendet wurden, und Tiere, auf die sich das strafbare Verhalten bezogen hat, dem Verfall im Sinne des § 17 VStG, wenn zu erwarten ist, dass der Täter sein strafbares Verhalten fortsetzen oder wiederholen wird.
+§ 40. (1) Unbeschadet der §§ 37 Abs. 3 letzter Satz und § 39 Abs. 3 unterliegen Gegenstände, die zur Übertretung der in der Anlage genannten unmittelbar anwendbaren Rechtsakte der Europäischen Union oder dieses Bundesgesetzes oder einer auf Grund dieses Bundesgesetzes erlassenen Verordnung verwendet wurden, und Tiere, auf die sich das strafbare Verhalten bezogen hat, dem Verfall im Sinne des § 17 VStG, wenn zu erwarten ist, dass der Täter sein strafbares Verhalten fortsetzen oder wiederholen wird.
 (2) Ein für verfallen erklärtes Tier ist im Einklang mit den gesetzlichen Bestimmungen in Freiheit zu setzen oder an solche Vereinigungen, Institutionen oder Personen zu übergeben, die die Gewähr für eine diesem Bundesgesetz entsprechende Haltung bieten. Ist all dies nicht möglich, kann das Tier schmerzlos getötet werden.
 (3) Der Täter oder – im Fall eines nach § 37 Abs. 3 dritter Satz eingetretenen Verfalls – der Halter hat der Behörde die durch die vorläufige Verwahrung verbundenen Kosten sowie die Kosten der Tötung zu ersetzen. Ist der Verfall nicht Folge einer verwaltungsstrafrechtlichen Verurteilung des bisherigen Eigentümers, hat die Behörde dem bisherigen Eigentümer einen erzielten Erlös unter Abzug der für das Tier aufgewendeten Kosten auszufolgen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40245999","since":"2022-07-29","amended_by":"BGBl. I Nr. 130/2022"} -->
+<!-- {"label":"§ 41","id":"NOR40246010","since":"2022-09-01","amended_by":"BGBl. I Nr. 130/2022"} -->
 
 **Tierschutzombudsperson**
 § 41. (1) Jedes Land hat gegenüber der Bundesministerin/dem Bundesminister für Gesundheit und Frauen eine Tierschutzombudsperson zu bestellen.
@@ -809,13 +886,14 @@ S. 21, in der Fassung der Verordnung (EG) Nr. 806/2003, ABl. Nr. L 122 vom 16.05
 § 47. Dieses Bundesgesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften, ABl. Nr. L 204 vom 21.07.1998 S. 37, in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 05.08.1998 S. 18, notifiziert.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40192461","since":"2017-04-26","amended_by":"BGBl. I Nr. 61/2017"} -->
+<!-- {"label":"§ 48","id":"NOR40246011","since":"2022-09-01","amended_by":"BGBl. I Nr. 130/2022"} -->
 
 **Vollziehungsklausel**
 § 48. Mit der Vollziehung dieses Bundesgesetzes sind
 - 1. hinsichtlich des § 18 Abs. 3 Z 1 lit. b die Bundesregierung,
 - 2. hinsichtlich des § 34 die Bundesministerin/der Bundesminister für Inneres,
 - 3. hinsichtlich des § 39 Abs. 4 die Bundesministerin/der Bundesminister für Justiz,
+- 3a. hinsichtlich des § 44 Abs. 30 der Bundesminister für Landwirtschaft, Regionen und Tourismus im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz,
 - 4. hinsichtlich der §§ 43 bis 45 der gemäß Z 2, 3 und 5 jeweils zuständige Bundesminister,
 - 5. im Übrigen die Bundesministerin/der Bundesminister für Gesundheit und Frauen, und zwar
   - a) hinsichtlich des § 5 Abs. 3 Z 4 und Abs. 4 Z 2 im Einvernehmen mit der Bundesministerin/dem Bundesminister für Inneres und der Bundesministerin/dem Bundesminister für Landesverteidigung,
@@ -823,3 +901,10 @@ S. 21, in der Fassung der Verordnung (EG) Nr. 806/2003, ABl. Nr. L 122 vom 16.05
   - c) hinsichtlich des § 24 Abs. 1 Z 1 sowie in Bezug auf landwirtschaftliche Nutztiere hinsichtlich der §§ 1 bis 23, 32 Abs. 4 Z 6, 33 und 35 bis 40 im Einvernehmen mit der Bundesministerin/dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft,
   - d) hinsichtlich des § 42 Abs. 4 im Einvernehmen mit der Bundesministerin/dem Bundesminister für Justiz,
 betraut.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40246007","since":"2022-09-01","amended_by":"BGBl. I Nr. 130/2022"} -->
+
+**Anlage**
+- 1. Verordnung (EG) Nr. 1099/2009 über den Schutz von Tieren zum Zeitpunkt der Tötung (ABl. Nr. L 303 vom 18.11.2011 S. 1);
+- 2. Verordnung (EU) 2017/625 über amtliche Kontrollen (ABl. Nr. L 95 vom 7. April 2017 S. 1) soweit diese den Tierschutz in Verbindung mit der Haltung von Tieren sowie dem Schlachten und dem Töten von Tieren betrifft.
