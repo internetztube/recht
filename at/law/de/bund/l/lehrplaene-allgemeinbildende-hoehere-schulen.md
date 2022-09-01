@@ -13,11 +13,11 @@ language_status: "official"
 # Lehrpläne – allgemeinbildende höhere Schulen
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR40164222","since":"2014-08-01","amended_by":"BGBl. II Nr. 190/2014"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR40238111","since":"2022-09-01","amended_by":"BGBl. II Nr. 411/2021"} -->
 
 § 1. Für die nachstehend genannten Formen und Sonderformen der allgemeinbildenden höheren Schulen werden die in den jeweils angeführten Anlagen enthaltenen Lehrpläne (mit Ausnahme der Lehrpläne für den Religionsunterricht) erlassen:
 - 1. Lehrplan der allgemeinbildenden höheren Schule (Anlage A)
-- 2. (Anm.: aufgehoben durch BGBl. II Nr. 283/2003)
+(Anm.: Z 2 aufgehoben durch BGBl. II Nr. 283/2003)
 - 3. Lehrplan des Werkschulheims (Anlage A/w)
 - 4. Lehrplan des Gymnasiums unter besonderer Berücksichtigung der musischen Ausbildung (Anlage A/m1)
 - 5. Lehrplan des Realgymnasiums unter besonderer Berücksichtigung der musischen Ausbildung (Anlage A/m2)
@@ -25,14 +25,14 @@ language_status: "official"
 - 7. Lehrplan des Realgymnasiums unter besonderer Berücksichtigung der sportlichen Ausbildung (Anlage A/sp)
 - 8. Lehrplan des Bundesgymnasiums für Slowenen (Anlage A/sl)
 - 9. Lehrplan des Gymnasiums mit dritter lebender Fremdsprache am Öffentlichen Gymnasium der Stiftung Theresianische Akademie in Wien (Anlage A/lF)
-- 10. (Anm.: aufgehoben durch BGBl. II Nr. 283/2003)
+- 10. Lehrplan des Gymnasiums mit digitalen, naturwissenschaftlichen und technologischen Kompetenzen am öffentlichen Gymnasium der Stiftung „Theresianische Akademie“ in Wien (Anlage A/ThNa)
 - 11. Lehrplan des Oberstufenrealgymnasiums (Anlage B)
 - 12. Lehrplan des Oberstufenrealgymnasiums unter besonderer Berücksichtigung der musischen Ausbildung (Anlage B/m1)
 - 13. Lehrplan des Oberstufenrealgymnasiums unter besonderer Berücksichtigung der musischen Ausbildung für Studierende der Musik (Anlage B/m2)
 - 14. Lehrplan des Oberstufenrealgymnasiums unter besonderer Berücksichtigung der sportlichen Ausbildung (Anlage B/sp)
 - 15. Lehrplan des Aufbaugymnasiums und des Aufbaurealgymnasiums (Anlage C)
 - 16. Lehrplan des Gymnasiums, des Realgymnasiums und des Wirtschaftskundlichen Realgymnasiums für Berufstätige (Anlage D)
-- 17. (Anm.: aufgehoben durch BGBl. II Nr. 190/2014)
+(Anm.: Z 17 aufgehoben durch BGBl. II Nr. 190/2014)
 
 ## Art. 1 § 2
 <!-- {"label":"Art. 1 § 2","id":"NOR40186525","since":"2017-09-01","amended_by":"BGBl. II Nr. 219/2016"} -->
@@ -54,7 +54,7 @@ Auf Grund des § 7 Abs. 1 des Bundeslehrer-Lehrverpflichtungsgesetzes, BGBl. Nr.
 (2) Soweit der Lehrstoff der im § 1 genannten Lehrpläne nicht auf bestimmte einzelne Klassen oder Kursjahre bezogen ist, sondern für die gesamte Dauer der Führung des betreffenden Unterrichtsgegenstandes gilt, treten die in diesen Lehrplänen enthaltenen Bestimmungen des betreffenden Unterrichtsgegenstandes für alle Klassen bzw. Kursjahre, für die dieser Unterrichtsgegenstand vorgesehen ist, mit 1. September 1985 in Kraft.
 
 ## Art. 3 § 1a
-<!-- {"label":"Art. 3 § 1a","id":"NOR40214196","since":"2019-09-01","amended_by":"BGBl. II Nr. 107/2019"} -->
+<!-- {"label":"Art. 3 § 1a","id":"NOR40200440","since":"2018-02-27","amended_by":"BGBl. II Nr. 30/2018"} -->
 
 § 1a. Bis zum Inkrafttreten des Dritten Teils der Anlage A gemäß Art. III § 2 Abs. 20 oder nach Maßgabe einer Verordnung der Schulleiterin oder des Schulleiters gemäß § 132a Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, (SchOG) zu den in § 132a Abs. 2 Z 1 oder 2 SchOG genannten Zeitpunkten lautet Anlage A Dritter Teil Z 4 (Leistungsfeststellung):
 **„4. Leistungsfeststellung**
@@ -186,7 +186,7 @@ Schularbeiten treten mit Ablauf des 31. August 2004 außer Kraft;
 Die in den Anlagen jeweils im fünften Teil wiedergegebenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 256/1993, bekannt gemacht.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40234974","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
+<!-- {"label":"Anl. 1","id":"NOR40245350","since":"2022-09-01","amended_by":"BGBl. II Nr. 267/2022"} -->
 
 **Anlage A**
 **LEHRPLAN DER ALLGEMEINBILDENDEN HÖHEREN SCHULE**
@@ -7893,7 +7893,7 @@ Für die weiteren Pflichtgegenstände und Wahlpflichtgegenstände ist der jeweil
 Für die Freigegenstände und unverbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/lF
-<!-- {"label":"Anl. 1/lF","id":"NOR40234981","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
+<!-- {"label":"Anl. 1/lF","id":"NOR40245351","since":"2022-09-01","amended_by":"BGBl. II Nr. 267/2022"} -->
 
 **Anlage A/lF**
 **LEHRPLAN DES GYMNASIUMS MIT DRITTER LEBENDER FREMDSPRACHE AM ÖFFENTLICHEN GYMNASIUM DER STIFTUNG THERESIANISCHE AKADEMIE IN WIEN**
@@ -8086,7 +8086,7 @@ Wie Anlage A, mit folgender Abweichung:
 Für die weiteren Pflichtgegenstände und Wahlpflichtgegenstände ist der jeweilige Lehrstoff wie in diesem Teil anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/m1
-<!-- {"label":"Anl. 1/m1","id":"NOR40234976","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
+<!-- {"label":"Anl. 1/m1","id":"NOR40245352","since":"2022-09-01","amended_by":"BGBl. II Nr. 267/2022"} -->
 
 **Anlage A/m 1**
 **LEHRPLAN DES GYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER MUSISCHEN AUSBILDUNG**
@@ -8914,7 +8914,7 @@ Für die weiteren Pflichtgegenstände und Wahlpflichtgegenstände ist der jeweil
 Für die Freigegenstände und unverbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/m2
-<!-- {"label":"Anl. 1/m2","id":"NOR40234977","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
+<!-- {"label":"Anl. 1/m2","id":"NOR40245353","since":"2022-09-01","amended_by":"BGBl. II Nr. 267/2022"} -->
 
 **Anlage A/m2**
 **LEHRPLAN DES REALGYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER MUSISCHEN AUSBILDUNG**
@@ -9337,7 +9337,7 @@ Exemplarische Inhalte
 - – Coverversionen und Arrangements
 
 ## Anl. 1/m3
-<!-- {"label":"Anl. 1/m3","id":"NOR40234978","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
+<!-- {"label":"Anl. 1/m3","id":"NOR40245354","since":"2022-09-01","amended_by":"BGBl. II Nr. 267/2022"} -->
 
 **Anlage A/m3**
 **LEHRPLAN DES REALGYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER MUSISCHEN AUSBILDUNG FÜR STUDIERENDE DER MUSIK**
@@ -9842,7 +9842,7 @@ Für die weiteren Pflichtgegenstände ist der jeweilige Lehrstoff wie in den Abs
 Für die Freigegenstände und unverbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/sl
-<!-- {"label":"Anl. 1/sl","id":"NOR40234980","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
+<!-- {"label":"Anl. 1/sl","id":"NOR40245355","since":"2022-09-01","amended_by":"BGBl. II Nr. 267/2022"} -->
 
 **Anlage A/sl**
 **LEHRPLAN DES BUNDESGYMNASIUMS FÜR SLOWENEN**
@@ -10391,7 +10391,7 @@ Darüber hinaus:
 - – kreative Bearbeitung verschiedener Bereiche des Slowenischunterrichts
 
 ## Anl. 1/sp
-<!-- {"label":"Anl. 1/sp","id":"NOR40234979","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
+<!-- {"label":"Anl. 1/sp","id":"NOR40245356","since":"2022-09-01","amended_by":"BGBl. II Nr. 267/2022"} -->
 
 **Anlage A/sp**
 **LEHRPLAN DES REALGYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER SPORTLICHEN AUSBILDUNG**
@@ -10854,7 +10854,7 @@ Wie Lehrplan des Realgymnasiums, Anlage A, mit folgender Abweichung:
 Für die weiteren Pflichtgegenstände, Wahlpflichtgegenstände und verbindlichen Übungen ist der jeweilige Lehrstoff wie in diesem Abschnitt anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/w
-<!-- {"label":"Anl. 1/w","id":"NOR40234975","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
+<!-- {"label":"Anl. 1/w","id":"NOR40245358","since":"2022-09-01","amended_by":"BGBl. II Nr. 267/2022"} -->
 
 **Anlage A/w**
 **LEHRPLAN DES WERKSCHULHEIMS**
