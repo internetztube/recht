@@ -45,21 +45,21 @@ language_status: "official"
 § 4. Ist der Empfänger eine im ausländischen Staat als steuerlich transparent behandelte Personengesellschaft, sind der Firmenname und die Anschrift der Gesellschaft anzugeben. Ansässigkeitsbescheinigungen unter Verwendung der Vordrucke ZS-QU1 oder ZS-QU2 sind für jene Gesellschafter erforderlich, deren Anteil an den abkommensrechtlich zu entlastenden Vergütungen 10.000 Euro im Kalenderjahr überschreiten. Für andere Gesellschafter muss der Vergütungsschuldner Namen und Anschriften in Evidenz nehmen, sofern nicht auf andere Weise die Entlastungsberechtigung auf Grund des Abkommens glaubhaft gemacht werden kann.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40230706","since":"2021-01-01","amended_by":"BGBl. II Nr. 579/2020"} -->
+<!-- {"label":"§ 5","id":"NOR40246888","since":"2022-09-01","amended_by":"BGBl. II Nr. 318/2022"} -->
 
 § 5. (1) Eine Entlastung an der Quelle ist in folgenden Fällen unzulässig:
 - 1. wenn den Dokumentationsanforderungen der §§ 2 bis 4 nicht ausreichend entsprochen wird,
 - 2. wenn dem Vergütungsschuldner Umstände bekannt sind oder bei Anwendung der Sorgfalt eines ordentlichen Kaufmannes hätten bekannt sein müssen, dass die Einkünfte dem ausländischen Empfänger der Vergütung steuerlich nicht zuzurechnen sind,
 - 3. wenn Vergütungen aus einer Tätigkeit im Sinne des § 99 Abs. 1 Z 1 EStG nicht an den Erbringer der dort genannten Tätigkeiten, sondern an Dritte gezahlt werden und keine Belege über Name und Anschrift des Erbringers der Tätigkeit sowie Angaben über die Höhe der an ihn fließenden Vergütungen vorliegen,
-- 4. wenn Vergütungen für die Gestellung von Arbeitskräften zur inländischen Arbeitsausübung gezahlt werden (ausgenommen konzerninterne Personalüberlassung von Angestellten),
+(Anm.: Z 4 aufgehoben durch Art. 2 Z 1, BGBl. II Nr. 318/2022)
 - 5. wenn der Einkünfteempfänger eine ausländische Stiftung, ein ausländischer Trust oder ein ausländischer Investmentfonds ist,
 - 6. wenn der Einkünfteempfänger eine juristische Person ist, deren Ort der tatsächlichen Geschäftsleitung sich nicht im Gründungsstaat befindet,
 - 7. wenn Kapitalerträge im Zeitpunkt der Fälligkeit oder anlässlich der Veräußerung von Wertpapieren von Kreditinstituten in ihrer Funktion als Verwahrer oder Verwalter von Wertpapieren ausbezahlt werden.
 (2) Werden zur beschränkten Steuerpflicht zu erfassende Vergütungen im Sinn des § 99 Abs. 1 Z 1 EStG nicht an den Erbringer der dort genannten Tätigkeiten, sondern an Dritte gezahlt, kann der Steuerabzug auf den an den Erbringer der Tätigkeit weiter fließenden Teil der Vergütungen eingeschränkt werden; für diesen Teil ist eine Entlastung an der Quelle auf Grund von Doppelbesteuerungsabkommen unzulässig.
-(3) Das Finanzamt für Großbetriebe kann über Antrag eines abkommens-berechtigten Arbeitskräfteüberlassungsunternehmens bei Vergütungen für die Gestellung von Arbeitskräften zur inländischen Arbeitsausübung zeitlich befristet durch Bescheid eine Entlastung an der Quelle zulassen, wenn sichergestellt ist, dass keine Umgehungsgestaltung vorliegt und das ausländische Arbeitskräfteüberlassungsunternehmen oder der inländische Gestellungsnehmer (Beschäftiger) für die überlassenen Arbeitskräfte die Pflichten des Arbeitgebers im Sinne der §§ 76, 78, 79, 80, 82, 84 und 87 EStG 1988 wahrnimmt. Gestellungsnehmer können die Arbeitskräftegestellungsvergütungen von der Besteuerung für jene Zeiträume entlasten, für die ihnen eine Kopie des Bescheides vorliegt.
+(Anm.: Abs. 3 aufgehoben durch Art. 2 Z 1, BGBl. II Nr. 318/2022)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40246889","since":"2022-08-25","amended_by":"BGBl. II Nr. 318/2022"} -->
+<!-- {"label":"§ 6","id":"NOR40246890","since":"2022-09-01","amended_by":"BGBl. II Nr. 318/2022"} -->
 
 § 6. (1) Die Verordnung tritt am 1. Juli 2005 in Kraft und ist auf Einkünfte anzuwenden, die ab diesem Zeitpunkt zufließen.
 (2) Ab dem Wirksamkeitsbeginn dieser Verordnung sind hinsichtlich der Steuerentlastung in Österreich nicht mehr anzuwenden:
