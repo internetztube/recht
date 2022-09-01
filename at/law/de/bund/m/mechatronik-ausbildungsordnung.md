@@ -13,7 +13,7 @@ language_status: "official"
 # Mechatronik-Ausbildungsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40233301","since":"2021-05-01","amended_by":"BGBl. II Nr. 195/2021"} -->
+<!-- {"label":"§ 1","id":"NOR40246839","since":"2022-09-01","amended_by":"BGBl. II Nr. 315/2022"} -->
 
 **Lehrberuf Mechatronik**
 § 1. (1) Der Lehrberuf Mechatronik ist als Modullehrberuf eingerichtet.
@@ -28,15 +28,16 @@ language_status: "official"
 - 1. Robotik (S1)
 - 2. SPS-Technik (S2)
 - 3. Additive Fertigung (Additive Manufacturing AM) (S3)
-(4) Folgende Kombinationen von Haupt- und Spezialmodulen sind möglich:
+- 4. Digitale Fertigungstechnik (S4)
+(4) ) Folgende Kombinationen von Haupt- und Spezialmodulen sind möglich:
 | Hauptmodule | können kombiniert werden mit |
-| H1 | H2 | H3 | H4 | H5 | H6 | S1 | S2 | S3 |
-| H1 | x | x | x | x | x | x |
-| Dauer | 4 | 4 | 4 | 4 | 4 | 4 |
+| H1 | H2 | H3 | H4 | H5 | H6 | S1 | S2 | S3 | S4 |
+| H1 | x | x | x | x | x | x | x |
+| Dauer | 4 | 4 | 4 | 4 | 4 | 4 | 4 |
 | H2 | x | x | x | x |
 | Dauer | 4 | 4 | 4 | 4 |
-| H3 | x | x | x | x | x |
-| Dauer | 4 | 4 | 4 | 4 | 4 |
+| H3 | x | x | x | x | x | x |
+| Dauer | 4 | 4 | 4 | 4 | 4 | 4 |
 | H4 | x | x | x |
 | Dauer | 4 | 4 | 4 |
 | H5 | x | x | x | x |
@@ -55,7 +56,7 @@ language_status: "official"
 (8) Alle auszubildenden bzw. absolvierten Hauptmodule und Spezialmodule sind im Lehrvertrag, Lehrzeugnis, Lehrbrief und im Lehrabschlussprüfungszeugnis durch einen entsprechenden Hinweis neben der Bezeichnung des Lehrberufs zu vermerken.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40233302","since":"2021-05-01","amended_by":"BGBl. II Nr. 195/2021"} -->
+<!-- {"label":"§ 2","id":"NOR40246840","since":"2022-09-01","amended_by":"BGBl. II Nr. 315/2022"} -->
 
 **Berufsprofil**
 § 2. (1) Im Grundmodul und Hauptmodul Automatisierungstechnik ausgebildete Lehrlinge sind nach der Berufsausbildung im Lehrbetrieb und in der Berufsschule in der Lage, folgende Tätigkeiten auszuführen:
@@ -124,9 +125,14 @@ language_status: "official"
 - 2. Vorbereiten der Fertigungsprozesse sowie Bedienen der betriebsspezifischen Maschinen und An- lagen zur Additiven Fertigung unter Beachtung der Schutzmaßnahmen und Sicherheitsregeln,
 - 3. Durchführen und Überwachen des Fertigungsprozesses,
 - 4. Nachbearbeiten additiv gefertigter Bauteile (zB Entfernen der Stützkonstruktionen, Oberflächenbehandlung, Wärmebehandlung, mechanische Bearbeitung) sowie Prüfen der Bauteile.
+(10) Im Spezialmodul Digitale Fertigungstechnik ausgebildete Lehrlinge sind nach der Berufsausbildung im Lehrbetrieb und in der Berufsschule in der Lage, folgende Tätigkeiten auszuführen:
+- 1. Auswählen und Verwenden entsprechender Software oder anderer digitaler Anwendungen aus der Softwaresystemlandschaft im Umfeld der digitalen Fertigung,
+- 2. Ausführen von Bearbeitungssimulationen für den gesamten Ablauf eines endgültigen Programms (zB anhand der Postprozessorausgabe),
+- 3. Speichern und Laden von Programmen zur Steuerung von Robotern oder Cobots sowie Erstellen einfacher Programme,
+- 4. Durchführen von einfachen Positionier- oder Greifarbeiten mit Robotern oder Cobots.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40233303","since":"2021-05-01","amended_by":"BGBl. II Nr. 195/2021"} -->
+<!-- {"label":"§ 3","id":"NOR40246841","since":"2022-09-01","amended_by":"BGBl. II Nr. 315/2022"} -->
 
 **Berufsbild**
 § 3. (1) Bei der Vermittlung sämtlicher Berufsbildpositionen ist den Bestimmungen des Kinder- und Jugendlichen-Beschäftigungsgesetzes 1987 (KJBG), BGBl. Nr. 599/1987, in der geltenden Fassung, und der KJBG-VO, BGBl. II Nr. 436/1998, in der geltenden Fassung, zu entsprechen. Zum Erwerb der Kompetenzen im Sinne des Berufsprofils ist der Lehrling bis zum Ende des Grundmoduls in folgenden Kenntnissen und Fertigkeiten auszubilden:
@@ -406,6 +412,23 @@ language_status: "official"
 | 13. | Durchführen und Überwachen des Fertigungsprozesses |
 | 14. | Nachbearbeiten additiv gefertigter Bauteile (zB Entfernen der Stützkonstruktionen, Oberflächenbehandlung, Wärmebehandlung, mechanische Bearbeitung) sowie Prüfen der Bauteile |
 | 15. | Warten und Instandhalten der Systeme zur Additiven Fertigung (zB Bauplattformen, Abzieh- klingen usw.) sowie Durchführen des Material- bzw. Filterwechsels |
+| Pos. | Spezialmodul Digitale Fertigungstechnik |
+| 1. | Kenntnis des betrieblichen Kundenbeziehungsmanagements (Customer Relationship Management-CRM) sowie dessen Bedeutung und Auswirkungen (zB standardisierte Abläufe für spezifische Kunden) für das eigene Unternehmen |
+| 2. | Kenntnis der Bestandteile der Selbstkosten von betrieblichen Produkten und des Zusammenhanges unterschiedlicher Parameter (wie zB Personalkosten, Materialkosten, Fertigungsdauer) |
+| 3. | Kenntnis der grundlegenden Funktionen und Aufgaben von Systemen zur Betriebsdatenerfassung (BDE) und Maschinendatenerfassung (MDE) sowie von Manufacturing Execution Systems (MES) zur Steuerung der Produktion |
+| 4. | Kenntnis der Bereitstellung und Verwaltung von NC-Programmen (Numerical Control-Programme) sowie von Fertigungsdaten; auftragsbezogenes Abrufen von NC-Programmen sowie von Fertigungsdaten für die Produktion von Bauteilen |
+| 5. | Kenntnis der Softwaresystemlandschaft im Umfeld der digitalen Fertigung; Auswählen und Verwenden der entsprechenden Software oder anderer digitaler Anwendungen |
+| 6. | Kenntnis der Funktion und Aufgaben von Werkzeugmanagementsystemen sowie über deren Wichtigkeit für die Produktionsqualität (zB für eine fehlerfreie Wertschöpfungskette) |
+| 7. | Anwenden effizienter Mittel zur Produktionssteigerung (zB Nullpunktspannsysteme) |
+| 8. | Ausführen von Bearbeitungssimulationen für den gesamten Ablauf des endgültigen Programms (zB anhand der Postprozessorausgabe) um zB mögliche Kollisionen oder Beinahe-Kollisionen zwischen dem fertigen Bauteil, dem in Bearbeitung befindlichen Werkstück, Werkzeugen, Spannvorrichtungen und der Werkzeugmaschine zu vermeiden |
+| 9. | Kenntnis der Möglichkeiten des digitalen Prozessdatentransfers (zB radio-frequency identification-RFID, Bar-Code, Data- Matrix-Code, Distributed Numerical Control (DNC)-Anbindung) |
+| 10. | Kenntnis der Anbindung von Sub-Systemen (zB Roboter) an NC-gesteuerte Maschinen |
+| 11. | Kenntnis der Bereitstellung von Schnittdaten und deren Optimierung (um zB mehr freie Maschinenkapazität zu erreichen oder Ersparnisse beim Drehen, Fräsen oder Bohren pro Bauteil zu erzielen) |
+| 12. | Kenntnis der grundlegenden Möglichkeiten zur Optimierung der Quell-NC-Programme (zB zur Reduktion von technischen Nebenzeiten) |
+| 13. | Kenntnis des Aufbaus und der Arbeitsweise von betrieblichen Cobotsystemen auch unter Beachtung der Sicherheitsthematik im Umgang mit Cobots |
+| 14. | Speichern und Laden von Programmen zur Steuerung von Cobots sowie Erstellen einfacher Programme mittels grafischer Blöcke |
+| 15. | Durchführen einfacher Positionier- oder Greifarbeiten mit Cobots |
+| 16. | Kenntnis der Möglichkeiten der digitalen Unterstützung (zB Computer-Aided Quality assurance (CAQ)-Systeme, digitale Prüfplanung) des Qualitätsmanagementsystems als auch in der Reklamationsbearbeitung |
 (4) Bei der Vermittlung sämtlicher Berufsbildpositionen ist den Bestimmungen des Kinder- und Jugendlichen-Beschäftigungsgesetzes, BGBl. Nr. 599/1987, (KJBG) zu entsprechen.
 
 ## § 4
