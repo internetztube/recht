@@ -53,7 +53,7 @@ language_status: "official"
 Die im Fünften Teil der Anlage 1 enthaltenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 36/2012, bekannt gemacht.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40245344","since":"2022-07-07","amended_by":"BGBl. II Nr. 267/2022"} -->
+<!-- {"label":"Anl. 1","id":"NOR40245339","since":"2022-09-01","amended_by":"BGBl. II Nr. 267/2022"} -->
 
 **Anlage 1**
 **LEHRPLAN DER MITTELSCHULE**
@@ -3085,7 +3085,7 @@ Für die weiteren Pflichtgegenstände und verbindlichen Übungen ist der jeweili
 Für die Freigegenstände und unverbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40226181","since":"2020-09-01","amended_by":"BGBl. II Nr. 379/2020"} -->
+<!-- {"label":"Anl. 2","id":"NOR40245340","since":"2022-09-01","amended_by":"BGBl. II Nr. 267/2022"} -->
 
 **Anlage 2**
 **LEHRPLAN DER MITTELSCHULE UNTER BESONDERER BERÜCKSICHTIGUNG DER MUSISCHEN AUSBILDUNG**
@@ -3111,6 +3111,7 @@ Pflichtgegenstände und verbindliche Übungen:
 | Geschichte und Sozialkunde/Politische Bildung | 4-10 |
 | Geographie und Wirtschaftskunde | 5-12 |
 | Mathematik | 10-20 |
+| Digitale Grundbildung | mind. 1 | mind. 1 | mind. 1 | mind. 1 | 4-11 |
 | Biologie und Umweltkunde | 5,5-12 |
 | Chemie | 1,5-4 |
 | Physik | 3,5-10 |
@@ -3120,9 +3121,8 @@ Pflichtgegenstände und verbindliche Übungen:
 | Bewegung und Sport | 11-19 |
 | Ernährung und Haushalt | 1-4 |
 | Verbindliche Übung Berufsorientierung | 0-1 | 0-1 | 1-2 | 1-2 | 2-4 *3) |
-| Verbindliche Übung Digitale Grundbildung | 0-2 | 0-2 | 0-2 | 0-2 | 2-4*11) |
 | Sonstige verbindliche Übungen | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
-| Gesamtwochenstundenzahl | 29-33 | 30-34 | 31-35 | 32-36 | 127-131 |
+| Gesamtwochenstundenzahl | 30-34 | 31-35 | 32-36 | 33-37 | 131-135 |
 Freigegenstände, unverbindliche Übungen, Förderunterricht und Bemerkungen zu den Stundentafeln wie Anlage 1.
 __________________________
 - *1) Bei Führung des Pflichtgegenstandes „Zweite lebende Fremdsprache“ sind mindestens sechs Wochenstunden über zwei Jahre vorzusehen und der Pflichtgegenstand „Lebende Fremdsprache“ ist als „Erste lebende Fremdsprache“ zu bezeichnen.
@@ -3130,7 +3130,7 @@ __________________________
 - *3) In der dritten bzw. vierten Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Die darüber hinausgehenden Stunden können geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden
 (Anm.: Fußnote *4) aufgehoben durch Art. 1 Z 2, BGBl. II Nr. 337/2017)
 - *10) Pro Schulstufe einschließlich einer Wochenstunde Instrumentalunterricht sowie einer Wochenstunde instrumentales oder vokales Musizieren im Ensemble.
-- *11) Kann (teilweise) integriert in den Unterricht von Pflichtgegenständen geführt werden, wobei 1 Wochenstunde 32 integrierten Jahresstunden entspricht (1. bis 4. Klasse 0 oder 32 oder 64 Jahresstunden). Die über 2 Wochenstunden hinausgehenden 1 oder 2 Wochenstunden sind nach dem schulautonomen Vertiefungslehrstoff zu unterrichten.
+(Anm.: Fußnote *11) aufgehoben durch Art. 1 Z 26, BGBl. II Nr. 267/2022)
 - 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 Pflichtgegenstände und verbindliche Übungen:
 | Pflichtgegenstände | Klassen und Wochenstunden *2) | Summe |
@@ -3141,6 +3141,7 @@ Pflichtgegenstände und verbindliche Übungen:
 | Geschichte und Sozialkunde/Politische Bildung | – | 2 | 2 | 2 | 6 |
 | Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | 7 |
 | Mathematik | 4 | 4 | 4 | 3 | 15 |
+| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 |
 | Biologie und Umweltkunde | 2 | 2 | 1 | 2 | 7 |
 | Chemie | - | - | - | 2 | 2 |
 | Physik | - | 1 | 2 | 2 | 5 |
@@ -3150,15 +3151,14 @@ Pflichtgegenstände und verbindliche Übungen:
 | Bewegung und Sport | 3 | 3 | 3 | 2 | 11 |
 | Ernährung und Haushalt | – | 1 | – | – | 1 |
 | Verbindliche Übung Berufsorientierung | – | – | 0-1x | 0-1x | 1 x *6) |
-| Verbindliche Übung Digitale Grundbildung | – | x | x | – | x*11) |
-| Gesamtwochenstundenzahl | 32 | 33 | 32-33 | 33-34 | 131 |
+| Gesamtwochenstundenzahl | 33 | 34 | 33-34 | 34-35 | 135 |
 Freigegenstände, unverbindliche Übungen, Förderunterricht und Bemerkungen zu den Stundentafeln wie Anlage 1.
 _______________________
 - *2) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage 1. Dabei wird für die Berechnung der für den Kernbereich reservierten Stundenanzahl auf die Wochenstundenanzahl der Normalform der Mittelschule (siehe Anlage 1) verwiesen. Auf Grund des erweiterten Fachlehrplanes ist für Musikerziehung die Wochenstundenanzahl aus Z 2 der Anlage 2 zu Grunde zu legen.
 (Anm.: Fußnote *4) aufgehoben durch Art. 1 Z 2, BGBl. II Nr. 337/2017)
 - *6) In der dritten bzw. vierten Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Zusätzlich 32 Jahresstunden in der 3. bzw. 4 Klasse integriert in den Unterricht von Pflichtgegenständen.
 - *10) Pro Schulstufe einschließlich einer Wochenstunde Instrumentalunterricht sowie einer Wochenstunde instrumentales oder vokales Musizieren im Ensemble.
-- *11) In der 2. und 3. Klasse integriert in den Unterricht von Pflichtgegenständen im Ausmaß von je 32 Jahresstunden. Der schulautonome Vertiefungslehrstoff findet keine Anwendung.
+(Anm.: Fußnote *11) aufgehoben durch Art. 1 Z 29, BGBl. II Nr. 267/2022)
 _____________________________
 - 3. Stundentafel der Deutschförderklassen
 Pflichtgegenstände und verbindliche Übungen:
@@ -3269,7 +3269,7 @@ Für die weiteren Pflichtgegenstände und verbindlichen Übungen ist der jeweili
 Für die Freigegenstände und unverbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40226182","since":"2020-09-01","amended_by":"BGBl. II Nr. 379/2020"} -->
+<!-- {"label":"Anl. 3","id":"NOR40245341","since":"2022-09-01","amended_by":"BGBl. II Nr. 267/2022"} -->
 
 **Anlage 3**
 **LEHRPLAN DER MITTELSCHULE UNTER BESONDERER BERÜCKSICHTIGUNG DER SPORTLICHEN AUSBILDUNG**
@@ -3295,6 +3295,7 @@ Pflichtgegenstände und verbindliche Übungen:
 | Geschichte und Sozialkunde/Politische Bildung | 4-10 |
 | Geographie und Wirtschaftskunde | 5-12 |
 | Mathematik | 10-20 |
+| Digitale Grundbildung | mind. 1 | mind. 1 | mind. 1 | mind. 1 | 4-11 |
 | Biologie und Umweltkunde | 5,5-12 |
 | Chemie | 1,5-4 |
 | Physik | 3,5-10 |
@@ -3304,16 +3305,15 @@ Pflichtgegenstände und verbindliche Übungen:
 | Bewegung und Sport (einschließlich speziellem Konditions- und Skitraining) | 28-30 |
 | Ernährung und Haushalt | 1-4 |
 | Verbindliche Übung Berufsorientierung | 0-1 | 0-1 | 1-2 | 1-2 | 2-4 *3) |
-| Verbindliche Übung Digitale Grundbildung | 0-2 | 0-2 | 0-2 | 0-2 | 2-4*5) |
 | Sonstige verbindliche Übungen | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
-| Gesamtwochenstundenzahl | 29-33 | 30-34 | 31-35 | 32-36 | 127-131 |
+| Gesamtwochenstundenzahl | 30-34 | 31-35 | 32-36 | 33-37 | 131-135 |
 Freigegenstände, unverbindliche Übungen, Förderunterricht und Bemerkungen zu den Stundentafeln wie Anlage 1.
 _________________________
 - *1) Bei Führung des Pflichtgegenstandes „Zweite lebende Fremdsprache“ sind mindestens sechs Wochenstunden über zwei Jahre vorzusehen und der Pflichtgegenstand „Lebende Fremdsprache“ ist als „Erste lebende Fremdsprache“ zu bezeichnen.
 - *2) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage 1. Dabei wird für die Berechnung der für den Kernbereich reservierten Stundenanzahl auf die Wochenstundenanzahl der Normalform der Mittelschule (siehe Anlage 1) verwiesen. Auf Grund des erweiterten Fachlehrplanes ist für Bewegung und Sport die Wochenstundenanzahl aus Z 2 der Anlage 3 zu Grunde zu legen.
 - *3) In der dritten bzw. vierten Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Die darüber hinausgehenden Stunden können geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden
 (Anm.: Fußnote *4) aufgehoben durch Art. 1 Z 2, BGBl. II Nr. 337/2017)
-- *5) Kann (teilweise) integriert in den Unterricht von Pflichtgegenständen geführt werden, wobei 1 Wochenstunde 32 integrierten Jahresstunden entspricht (1. bis 4. Klasse 0 oder 32 oder 64 Jahresstunden). Die über 2 Wochenstunden hinausgehenden 1 oder 2 Wochenstunden sind nach dem schulautonomen Vertiefungslehrstoff zu unterrichten.
+(Anm.: Fußnote *5) aufgehoben durch Art. 1 Z 32, BGBl. II Nr. 267/2022)
 - 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 Pflichtgegenstände und verbindliche Übungen:
 | Pflichtgegenstände | Klassen und Wochenstunden *2) | Summe |
@@ -3324,6 +3324,7 @@ Pflichtgegenstände und verbindliche Übungen:
 | Geschichte und Sozialkunde/Politische Bildung | - | 2 | 2 | 2 | 6 |
 | Geographie und Wirtschaftskunde | 2 | 1 | 2 | 1 | 6 |
 | Mathematik | 4 | 4 | 4 | 3 | 15 |
+| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 |
 | Biologie und Umweltkunde | 2 | 2 | 2 | 2 | 8 |
 | Chemie | - | - | - | 2 | 2 |
 | Physik | - | 1 | 2 | 2 | 5 |
@@ -3333,14 +3334,13 @@ Pflichtgegenstände und verbindliche Übungen:
 | Bewegung und Sport (einschließlich speziellem Konditions- und Skitraining) | 8 | 7 | 7 | 7 | 29 |
 | Ernährung und Haushalt | - | 1 | - | - | 1 |
 | Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1 x *6) |
-| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*7) |
-| Gesamtwochenstundenzahl | 32 | 33 | 33 | 33 | 131 |
+| Gesamtwochenstundenzahl | 33 | 34 | 34 | 34 | 135 |
 Freigegenstände, unverbindliche Übungen, Förderunterricht und Bemerkungen zu den Stundentafeln wie Anlage 1.
 ___________________________
 - *2) Zur Verteilung der Stunden auf Kern- und Erweiterungsbereich siehe den entsprechenden Abschnitt im dritten Teil der Anlage 1. Dabei wird für die Berechnung der für den Kernbereich reservierten Stundenanzahl auf die Wochenstundenanzahl der Normalform der Mittelschule (siehe Anlage 1) verwiesen. Auf Grund des erweiterten Fachlehrplanes ist für Bewegung und Sport die Wochenstundenanzahl aus Z 2 der Anlage 3 zu Grunde zu legen.
 (Anm.: Fußnote *4) aufgehoben durch Art. 1 Z 2, BGBl. II Nr. 337/2017)
 - *6) In der dritten bzw. vierten Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Zusätzlich 32 Jahresstunden in der 3. bzw. 4 Klasse integriert in den Unterricht von Pflichtgegenständen.
-- *7) In der 2. und 3. Klasse integriert in den Unterricht von Pflichtgegenständen im Ausmaß von je 32 Jahresstunden. Der schulautonome Vertiefungslehrstoff findet keine Anwendung.
+(Anm.: Fußnote *7) aufgehoben durch Art. 1 Z 35, BGBl. II Nr. 267/2022)
 ___________________________________
 - 3. Stundentafel der Deutschförderklassen
 Pflichtgegenstände und verbindliche Übungen:
@@ -3445,7 +3445,7 @@ Für die weiteren Pflichtgegenstände und verbindlichen Übungen ist der jeweili
 Für die Freigegenstände und unverbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40226183","since":"2020-09-01","amended_by":"BGBl. II Nr. 379/2020"} -->
+<!-- {"label":"Anl. 4","id":"NOR40245342","since":"2022-09-01","amended_by":"BGBl. II Nr. 267/2022"} -->
 
 **Anlage 4**
 **LEHRPLAN DER MITTELSCHULE UNTER BESONDERER BERÜCKSICHTIGUNG DER SKISPORTLICHEN AUSBILDUNG**
@@ -3471,6 +3471,7 @@ Pflichtgegenstände und verbindliche Übungen:
 | Geschichte und Sozialkunde/Politische Bildung | 4-10 |
 | Geographie und Wirtschaftskunde | 5-12 |
 | Mathematik | 10-20 |
+| Digitale Grundbildung | mind. 1 | mind. 1 | mind. 1 | mind. 1 | 4-11 |
 | Biologie und Umweltkunde | 5,5-12 |
 | Chemie | 1,5-4 |
 | Physik | 3,5-10 |
@@ -3480,9 +3481,8 @@ Pflichtgegenstände und verbindliche Übungen:
 | Bewegung und Sport (einschließlich speziellem Konditions- und Skitraining) *10) | 46-48 |
 | Ernährung und Haushalt | 1-4 |
 | Verbindliche Übung Berufsorientierung | 0-1 | 0-1 | 1-2 | 1-2 | 2-4 *3) |
-| Verbindliche Übung Digitale Grundbildung | 0-2 | 0-2 | 0-2 | 0-2 | 2-4*11) |
 | Sonstige verbindliche Übungen | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
-| Gesamtwochenstundenzahl | 30-34 | 31-35 | 32-36 | 33-37 | 130-137 |
+| Gesamtwochenstundenzahl | 31-35 | 32-36 | 33-37 | 34-38 | 134-141 |
 Freigegenstände und unverbindliche Übungen wie Anlage 1.
 Förderunterricht und Bemerkungen zu den Stundentafeln siehe Ziffer 2.
 _________________________
@@ -3491,7 +3491,7 @@ _________________________
 - *3) In der dritten bzw. vierten Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Die darüber hinausgehenden Stunden können geblockt oder integriert in den Unterricht von Pflichtgegenständen geführt werden
 (Anm.: Fußnote *4) aufgehoben durch Art. 1 Z 2, BGBl. II Nr. 337/2017)
 - *10) Dem unterschiedlichen Stundenerfordernis in der Vorbereitungs- (September bis November), Wettkampf- (Dezember bis März) und Übergangsperiode (April bis Juni) kann durch eine Anpassung der Wochenstundenanzahl in diesen Abschnitten nachgekommen werden. Übers ganze Jahr betrachtet ist die vorgegebene Wochenstundenanzahl jedoch einzuhalten. Die Jahresplanung hat darauf Bedacht zu nehmen und ist der Schulbehörde 1. Instanz verbindliche vorzulegen.
-- *11) Kann (teilweise) integriert in den Unterricht von Pflichtgegenständen geführt werden, wobei 1 Wochenstunde 32 integrierten Jahresstunden entspricht (1. bis 4. Klasse 0 oder 32 oder 64 Jahresstunden). Die über 2 Wochenstunden hinausgehenden 1 oder 2 Wochenstunden sind nach dem schulautonomen Vertiefungslehrstoff zu unterrichten.
+(Anm.: Fußnote *11) aufgehoben durch Art. 1 Z 38, BGBl. II Nr. 267/2022)
 - 2. Soweit keine schulautonomen Lehrplanbestimmungen bestehen:
 Pflichtgegenstände und verbindliche Übungen:
 | Pflichtgegenstände | Klassen und Wochenstunden *2) | Summe |
@@ -3502,6 +3502,7 @@ Pflichtgegenstände und verbindliche Übungen:
 | Geschichte und Sozialkunde/Politische Bildung | – | 1 | 2 | 2 | 5 |
 | Geographie und Wirtschaftskunde | 2 | 1 | 2 | 1 | 6 |
 | Mathematik | 4 | 4 | 4 | 3 | 15 |
+| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 |
 | Biologie und Umweltkunde | 2 | 2 | 2 | 2 | 8 |
 | Chemie | – | – | – | 2 | 2 |
 | Physik | – | 1 | 2 | 2 | 5 |
@@ -3511,8 +3512,7 @@ Pflichtgegenstände und verbindliche Übungen:
 | Bewegung und Sport (einschließlich speziellem Konditions- und Skitraining) *10) | 12 | 12 | 11 | 12 | 47 |
 | Ernährung und Haushalt | – | 1 | – | – | 1 |
 | Verbindliche Übung Berufsorientierung | – | – | 0-1x | 0-1x | 1 x *6) |
-| Verbindliche Übung Digitale Grundbildung | – | x | x | – | x*11) |
-| Gesamtwochenstundenzahl | 32 | 34 | 34-35 | 36-37 | 137 |
+| Gesamtwochenstundenzahl | 33 | 35 | 35-36 | 37-38 | 141 |
 Freigegenstände und unverbindliche Übungen wie Anlage 1.
 Förderunterricht: Siehe den Abschnitt Förderunterricht im zweiten Teil der Anlage 1. Im Hinblick auf die saisonalen Schwankungen der Wochenstundenanzahl in Bewegung und Sport kann das Ausmaß des Förderunterrichts auf maximal das Doppelte des angegebenen Stundenausmaßes erhöht werden, um die Schülerinnen und Schüler beim Nachholen des versäumten Lehrstoffes zu unterstützen.
 ___________________________
@@ -3520,7 +3520,7 @@ ___________________________
 (Anm.: Fußnote *4) aufgehoben durch Art. 1 Z 2, BGBl. II Nr. 337/2017)
 - *6) In der dritten bzw. vierten Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Zusätzlich 32 Jahresstunden in der 3. bzw. 4 Klasse integriert in den Unterricht von Pflichtgegenständen.
 - *10) Dem unterschiedlichen Stundenerfordernis in der Vorbereitungs- (September bis November), Wettkampf- (Dezember bis März) und Übergangsperiode (April bis Juni) kann durch eine Anpassung der Wochenstundenanzahl in diesen Abschnitten nachgekommen werden. Übers ganze Jahr betrachtet ist die vorgegebene Wochenstundenanzahl jedoch einzuhalten. Die Jahresplanung hat darauf Bedacht zu nehmen und ist der Schulbehörde 1. Instanz verbindlich vorzulegen.
-- *11) In der 2. und 3. Klasse integriert in den Unterricht von Pflichtgegenständen im Ausmaß von je 32 Jahresstunden. Der schulautonome Vertiefungslehrstoff findet keine Anwendung.
+(Anm.: Fußnote *11) aufgehoben durch Art. 1 Z 41, BGBl. II Nr. 267/2022)
 _______________________________________________________________
 Bemerkungen zu den Stundentafeln: Wie in Anlage 1, mit dem Zusatz:
 - 5) Die Schülerinnen und Schüler von Skimittelschulen können in die Regelklassen der Mittelschule voll oder teilweise integriert sein oder in eigenen Skiklassen zusammengefasst werden.
@@ -3642,7 +3642,7 @@ Für die weiteren Pflichtgegenstände und verbindlichen Übungen ist der jeweili
 Für die Freigegenstände und unverbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40226184","since":"2020-09-01","amended_by":"BGBl. II Nr. 379/2020"} -->
+<!-- {"label":"Anl. 5","id":"NOR40245343","since":"2022-09-01","amended_by":"BGBl. II Nr. 267/2022"} -->
 
 **Anlage 5**
 **LEHRPLAN DER ABTEILUNGEN FÜR DEN UNTERRICHT IN SLOWENISCHER SPRACHE, DIE IN MITTELSCHULEN MIT DEUTSCHER UNTERRICHTSSPRACHE EINGERICHTET SIND**
@@ -3669,6 +3669,7 @@ Siehe Anlage 1.
 | Geschichte und Sozialkunde/Politische Bildung | 4-10 |
 | Geographie und Wirtschaftskunde | 5-12 |
 | Mathematik | 10-20 |
+| Digitale Grundbildung | mind. 1 | mind. 1 | mind. 1 | mind. 1 | 4-11 |
 | Biologie und Umweltkunde | 5,5-12 |
 | Chemie | 1,5-4 |
 | Physik | 3,5-10 |
@@ -3678,9 +3679,8 @@ Siehe Anlage 1.
 | Bewegung und Sport | 11-19 |
 | Ernährung und Haushalt | 1-4 |
 | Verbindliche Übung Berufsorientierung | 0-1 | 0-1 | 1-2 | 1-2 | 2-4 *3) |
-| Verbindliche Übung Digitale Grundbildung | 0-2 | 0-2 | 0-2 | 0-2 | 2-4*9) |
 | Sonstige verbindliche Übungen | 0-1 | 0-1 | 0-1 | 0-1 | 0-4 |
-| Gesamtwochenstundenzahl | 26-30 | 28-32 | 28-32 | 30-34 | 120 |
+| Gesamtwochenstundenzahl | 27-31 | 29-33 | 29-33 | 31-35 | 124 |
 **Freigegenstände und unverbindliche Übungen:**
 Wie in Ziffer 2, wobei in Übereinstimmung mit dem Allgemeinen Bildungsziel zusätzliche Freigegenstände und unverbindliche Übungen im Hinblick auf die Bedürfnisse, Interessen, Begabungen und Neigungen der Schülerinnen und Schüler vorgesehen werden können.
 **Förderunterricht:**
@@ -3696,6 +3696,7 @@ Wie in Ziffer 2.
 | Geschichte und Sozialkunde/Politische Bildung | - | 1 | 1 | 2 | 4 |
 | Geographie und Wirtschaftskunde | 1 | 1 | 2 | 2 | 6 |
 | Mathematik | 4 | 4 | 4 | 3 | 15 |
+| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 |
 | Biologie und Umweltkunde | 2 | 1 | 2 | 1 | 6 |
 | Chemie | - | - | - | 2 | 2 |
 | Physik | - | 1 | 2 | 1 | 4 |
@@ -3705,8 +3706,7 @@ Wie in Ziffer 2.
 | Bewegung und Sport | 3 | 3 | 3 | 3 | 12 |
 | Ernährung und Haushalt | - | 1 | - | - | 1 |
 | Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1x *6) |
-| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*10) |
-| Gesamtwochenstundenzahl | 29 | 30 | 30-31 | 30-32 | 120 |
+| Gesamtwochenstundenzahl | 30 | 31 | 31-32 | 31-33 | 124 |
   - b) Pflichtgegenstände und verbindliche Übungen bei Führung eines Schwerpunktes, der dem naturwissenschaftlichen und mathematischen Schwerpunktbereich zuzuordnen ist:
 | Pflichtgegenstände | Klassen und Wochenstunden *2) | Summe |
 | 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
@@ -3718,6 +3718,7 @@ Wie in Ziffer 2.
 | Geographie und Wirtschaftskunde | 1 | 1 | 1 | 1 | 4 |
 | Mathematik | 4 | 4 | 4 | 3 | 15 |
 | Geometrisches Zeichnen | - | - | - | 2 | 2 |
+| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 |
 | Biologie und Umweltkunde | 2 | 2 | 2 | 1 | 7 |
 | Chemie | - | - | 1 | 2 | 3 |
 | Physik | - | 1 | 2 | 2 | 5 |
@@ -3727,8 +3728,7 @@ Wie in Ziffer 2.
 | Bewegung und Sport | 3 | 3 | 3 | 3 | 12 |
 | Ernährung und Haushalt | - | 1 | - | - | 1 |
 | Verbindliche Übung Berufsorientierung | - | - | 0-1x | 0-1x | 1x *6) |
-| Verbindliche Übung Digitale Grundbildung | - | x | x | - | x*10) |
-| Gesamtwochenstundenzahl | 28 | 29 | 30-31 | 32-33 | 120 |
+| Gesamtwochenstundenzahl | 29 | 30 | 31-32 | 33-34 | 124 |
   - c) Pflichtgegenstände und verbindliche Übungen bei Führung eines Schwerpunktes, der dem ökonomischen und lebenskundlichen (einschließlich praxisbezogenen) Schwerpunktbereich zuzuordnen ist:
 | Pflichtgegenstände | Klassen und Wochenstunden *2) | Summe |
 | 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
@@ -3739,6 +3739,7 @@ Wie in Ziffer 2.
 | Geschichte und Sozialkunde/Politische Bildung | – | 1 | 1 | 2 | 4 |
 | Geographie und Wirtschaftskunde | 2 | 1 | 2 | 3 | 8 |
 | Mathematik | 4 | 4 | 4 | 3 | 15 |
+| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 |
 | Biologie und Umweltkunde | 2 | 1 | 1 | 1 | 5 |
 | Chemie | – | – | – | 2 | 2 |
 | Physik | 1 | 2 | 1 | 4 |
@@ -3748,8 +3749,7 @@ Wie in Ziffer 2.
 | Bewegung und Sport | 3 | 3 | 3 | 3 | 12 |
 | Ernährung und Haushalt | – | 1 | 2 | – | 3 |
 | Verbindliche Übung Berufsorientierung | – | – | 0-1x | 0-1x | 1 x *6) |
-| Verbindliche Übung Digitale Grundbildung | – | x | x | – | x*10) |
-| Gesamtwochenstundenzahl | 28 | 28 | 31-32 | 32-33 | 120 |
+| Gesamtwochenstundenzahl | 29 | 29 | 32-33 | 33-34 | 124 |
   - d) Pflichtgegenstände und verbindliche Übungen bei Führung eines Schwerpunktes, der dem musisch-kreativen Schwerpunktbereich zuzuordnen ist:
 | Pflichtgegenstände | Klassen und Wochenstunden *2) | Summe |
 | 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
@@ -3760,6 +3760,7 @@ Wie in Ziffer 2.
 | Geschichte und Sozialkunde/Politische Bildung | 1 | 1 | 1 | 1 | 4 |
 | Geographie und Wirtschaftskunde | 1 | 1 | 1 | 2 | 5 |
 | Mathematik | 4 | 4 | 4 | 3 | 15 |
+| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 |
 | Biologie und Umweltkunde | 2 | 1 | 1 | 1 | 5 |
 | Chemie | – | – | – | 2 | 2 |
 | Physik | – | 1 | 2 | 1 | 4 |
@@ -3769,8 +3770,7 @@ Wie in Ziffer 2.
 | Bewegung und Sport | 3 | 3 | 2 | 2 | 10 |
 | Ernährung und Haushalt | – | 1 | – | – | 1 |
 | Verbindliche Übung Berufsorientierung | – | – | 0-1x | 0-1x | 1x *6) |
-| Verbindliche Übung Digitale Grundbildung | – | x | x | – | x*10) |
-| Gesamtwochenstundenzahl | 29 | 30 | 29-30 | 31-32 | 120 |
+| Gesamtwochenstundenzahl | 30 | 31 | 30-31 | 32-33 | 124 |
   - e) Pflichtgegenstände und verbindliche Übungen ohne Führung eines Schwerpunktes:
 | Pflichtgegenstände | Klassen und Wochenstunden *2) | Summe |
 | 1. Kl. | 2. Kl. | 3. Kl. | 4. Kl. |
@@ -3781,6 +3781,7 @@ Wie in Ziffer 2.
 | Geschichte und Sozialkunde/Politische Bildung | 1 | 1 | 1 | 2 | 5 |
 | Geographie und Wirtschaftskunde | 1 | 1 | 2 | 2 | 6 |
 | Mathematik | 4 | 4 | 4 | 3 | 15 |
+| Digitale Grundbildung | 1 | 1 | 1 | 1 | 4 |
 | Biologie und Umweltkunde | 2 | 1 | 2 | 1 | 6 |
 | Chemie | – | – | – | 2 | 2 |
 | Physik | – | 1 | 2 | 1 | 4 |
@@ -3790,8 +3791,7 @@ Wie in Ziffer 2.
 | Bewegung und Sport | 3 | 3 | 3 | 3 | 12 |
 | Ernährung und Haushalt | – | 1 | - | - | 1 |
 | Verbindliche Übung Berufsorientierung | – | – | 0-1x | 0-1x | 1 x *6) |
-| Verbindliche Übung Digitale Grundbildung | – | x | x | – | x*10) |
-| Gesamtwochenstundenzahl | 29 | 29 | 30-31 | 31-32 | 120 |
+| Gesamtwochenstundenzahl | 30 | 30 | 31-32 | 32-33 | 124 |
 Beim Erlernen einer Volksgruppensprache können — anders als beim Erlernen einer Fremdsprache — besonders die lokalen Ressourcen genützt werden. Dies gelingt insbesondere im Rahmen von Projekten und Kooperationen mit außerschulischen Bereichen (zB Großeltern, Eltern, Vereine, Dorf, Stadtviertel, Wirtschaft …). Die dafür notwendigen Voraussetzungen schafft eine moderne, als „Community Education“ bezeichnete Pädagogik.
   - f) Freigegenstände und unverbindliche Übungen:
 Das Angebot hat ausgewogen und so breit zu sein, dass die Schülerinnen und Schüler eine Auswahl insbesondere aus dem naturwissenschaftlich-technischen, musisch-kreativen, sprachlichen, sportlichen und spielerisch-forschenden Bereich vorfinden. Auf die Schwerpunktsetzung ist jedenfalls Bedacht zu nehmen. Wird ein Unterrichtsgegenstand mit entsprechenden Anforderungen für besonders begabte, interessierte bzw. vorgebildete Schülerinnen und Schüler geführt, kann dies in einem entsprechenden Zusatz zur Gegenstandsbezeichnung ausgewiesen werden.
@@ -3838,8 +3838,7 @@ Kann in allen Pflichtgegenständen angeboten werden. Siehe den Abschnitt „För
 - *6) In der dritten bzw. vierten Klasse als eigener Unterrichtsgegenstand im Ausmaß von insgesamt mindestens einer Wochenstunde. Zusätzlich 32 Jahresstunden in der 3. bzw. 4 Klasse integriert in den Unterricht von Pflichtgegenständen.
 - *7) Es ist sowohl die ganzjährige als auch eine kürzere, auf aktuelle Anlässe reagierende, kursmäßige, allenfalls geblockte Führung möglich.
 - *8) Für Schülerinnen und Schüler mit einer anderen Erstsprache als Deutsch
-- *9) Kann (teilweise) integriert in den Unterricht von Pflichtgegenständen geführt werden, wobei 1 Wochenstunde 32 integrierten Jahresstunden entspricht (1. bis 4. Klasse 0 oder 32 oder 64 Jahresstunden). Die über 2 Wochenstunden hinausgehenden 1 oder 2 Wochenstunden sind nach dem schulautonomen Vertiefungslehrstoff zu unterrichten.
-- *10) In der 2. und 3. Klasse integriert in den Unterricht von Pflichtgegenständen im Ausmaß von je 32 Jahresstunden. Der schulautonome Vertiefungslehrstoff findet keine Anwendung.
+(Anm.: Fußnoten *9) *10) aufgehoben durch Art. 1 Z 61, BGBl. II Nr. 267/2022)
 - i) Bemerkungen zu den Stundentafeln:
 - 1) Unterrichtsgegenstände mit weniger als 2 Wochenstunden können in größeren Einheiten geblockt geführt werden.
 - 2) Für Schülerinnen und Schüler, die die allgemeine Schulpflicht in der 2. oder 3. Klasse vollenden, kann in der 1. und 2. Klasse bzw. in der 2. Klasse ein bestimmtes Angebot an zusätzlichen Freigegenständen vorgesehen werden (z. B. Ernährung und Haushalt, Berufsorientierung).
