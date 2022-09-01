@@ -13,7 +13,7 @@ language_status: "official"
 # Beamten-Kranken- und Unfallversicherungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40264462","since":"2021-12-04","amended_by":"BGBl. I Nr. 106/2024"} -->
+<!-- {"label":"§ 1","id":"NOR40264463","since":"2022-09-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **ERSTER TEIL**
 **Allgemeine Bestimmungen**
@@ -125,7 +125,7 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 (3) Kein geringfügiges Beschäftigungsverhältnis nach Abs. 1 Z 5 liegt vor, wenn das im Kalendermonat gebührende Entgelt den in § 5 Abs. 2 ASVG genannten Betrag nur deshalb nicht übersteigt, weil infolge Arbeitsmangels im Betrieb die sonst übliche Zahl von Arbeitsstunden nicht erreicht wird (Kurzarbeit) oder die für mindestens einen Monat oder auf unbestimmte Zeit vereinbarte Beschäftigung im Lauf des betreffenden Kalendermonates begonnen oder geendet hat oder unterbrochen wurde.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40211564","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 3","id":"NOR40262625","since":"2022-09-01","amended_by":"BGBl. I Nr. 64/2024"} -->
 
 **Ausnahmen von der Unfallversicherung**
 § 3. Von der Unfallversicherung sind ausgenommen:
@@ -143,7 +143,7 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 § 4. Die Dienstnehmer einer gesetzlichen beruflichen Vertretung, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs sowie der Wiener Börsekammer und der Kammer der Börse für landwirtschaftliche Produkte in Wien, auf die die in § 1 Abs. 1 Z. 2 lit. a und b genannten Voraussetzungen zutreffen und bei denen nicht ein Ausnahmegrund nach § 2 Abs. 1 Z. 2 bzw. § 3 Z. 2 gegeben ist, sind auf Antrag des Dienstgebers durch Verordnung des Bundesministers für soziale Verwaltung in die Kranken- bzw. Unfallversicherung nach diesem Bundesgesetz einzubeziehen, wenn der Einbeziehung nicht öffentliche Rücksichten vom Gesichtspunkt der Sozialversicherung entgegenstehen. Im Falle der Einbeziehung der Dienstnehmer einer gesetzlichen beruflichen Vertretung, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs sowie der Wiener Börsekammer und der Kammer der Börse für landwirtschaftliche Produkte in Wien in die Krankenversicherung sind auch diejenigen Personen versichert, die auf Grund eines früheren Dienstverhältnisses von dieser gesetzlichen beruflichen Vertretung (der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, der Wiener Börsekammer bzw. der Kammer der Börse für landwirtschaftliche Produkte in Wien) Ruhe(Versorgungs)bezüge erhalten, sofern sie ihren Wohnsitz im Inland haben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40211565","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 5","id":"NOR40262630","since":"2022-09-01","amended_by":"BGBl. I Nr. 64/2024"} -->
 
 **Beginn der Versicherung**
 § 5. (1) Die Versicherung beginnt, unabhängig von der Erstattung der Anmeldung,
@@ -160,7 +160,7 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 (3) Nach Wegfall eines Ausnahmegrundes nach den §§ 2 und 3 beziehungsweise nach dem Ende des Urlaubes gegen Einstellung der Bezüge, der die Unterbrechung der Krankenversicherung bewirkt (§ 7), beginnt die Versicherung mit dem dem Wegfall des Ausnahme(Unterbrechungs)grundes folgenden Tag. Abweichend davon beginnt die Versicherung nach Wegfall des Ausnahmegrundes nach § 2 Abs. 1 Z 5 mit dem Tag des Wegfalles dieses Ausnahmegrundes.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40211566","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 6","id":"NOR40262634","since":"2022-09-01","amended_by":"BGBl. I Nr. 64/2024"} -->
 
 **Ende der Versicherung**
 § 6. (1) Die Versicherung endet
@@ -1312,7 +1312,7 @@ notwendig sind und sich nicht aus der Benützung öffentlicher Verkehrsmittel in
 § 83a. § 31c ASVG ist mit der Maßgabe anzuwenden, dass in der Satzung vorzusehen ist, von welchen anspruchsberechtigten Personen ein Service-Entgelt einzuheben ist. Die Satzung hat hiebei auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt Bedacht zu nehmen.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40211596","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 84","id":"NOR40262636","since":"2022-09-01","amended_by":"BGBl. I Nr. 64/2024"} -->
 
 **3. Unterabschnitt**
 **Sonderbestimmungen über das Leistungsrecht der Versicherten nach § 1 Abs. 1 Z 17 bis 33, 37 und 38 sowie Abs. 6(Anm. 1) sowie der Selbstversicherten nach § 7a Abs. 2 Z 1 mit Ausnahme der in § 1 Abs. 1 Z 5 genannten Personen**
@@ -3163,6 +3163,19 @@ Anm. 2: Art. 4 Z 3 BGBl. I Nr. 28/2021 lautet: „In den §§ 258 Abs. 2a und 3 
 (2) Die Versicherungsanstalt hat für die Durchführung eines COVID-19-Tests nach Abs. 1 für die Probenentnahme samt Material bzw. für die Auswertung der Probe sowie für die jeweilige Dokumentation jeweils ein pauschales Honorar zu bezahlen. Zuzahlungen der Patientinnen und Patienten sind unzulässig. Der Bund hat der Versicherungsanstalt die ausgewiesenen tatsächlichen Kosten für diese Honorare aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
 (3) Nähere Bestimmungen über die Durchführung von COVID-19-Tests im genannten Bereich, insbesondere über die konkreten Voraussetzungen, die Art der Tests, sowie die Höhe der Honorare für die erbrachten Leistungen nach Abs. 2 sind durch Verordnung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz festzulegen.
 
+## § 261a
+<!-- {"label":"§ 261a","id":"NOR40247790","since":"2022-09-01","amended_by":"BGBl. I Nr. 178/2022"} -->
+
+**COVID-19-Tests von asymptomatischen Personen**
+§ 261a. (1) Die im niedergelassenen Bereich tätigen Vertragsärztinnen und Vertragsärzte, Vertragsgruppenpraxen bzw. Primärversorgungseinheiten und Vertragsambulatorien sind berechtigt, Tests für den Nachweis des Vorliegens einer Infektion mit SARS-CoV2 (COVID-19-Test) an folgenden nach diesem Bundesgesetz krankenversicherten Personen und anspruchsberechtigten Angehörigen durchzuführen, wenn diese keine Symptome aufweisen, die eine Infektion mit SARS-CoV-2 vermuten lassen:
+- 1. Personen, die das 60. Lebensjahr vollendet haben,
+- 2. Personen, die einen BMI = 30 aufweisen,
+- 3. Personen, die an Diabetes mellitus erkrankt sind,
+- 4. Personen, die der COVID-19-Risikogruppe nach der COVID-19-Risikogruppe-Verordnung, BGBl. II Nr. 203/2020, zugehören.
+(2) Ein Test ist zulässig, sofern von der betreffenden Person am selben Tag bei der/beim jeweiligen Leistungserbringerin/Leistungserbringer eine Leistung aus der gesetzlichen Krankenversicherung in Anspruch genommen wurde. Es ist ein Antigentest durchzuführen. Bei Vorliegen eines positiven Antigentests ist die betreffende Person zur Durchführung einer Nachtestung an die Hotline 1450 zu verweisen.
+(3) Die Versicherungsanstalt hat für die Durchführung von COVID-19-Tests nach Abs. 1, für die Probenentnahme samt Material, die Auswertung der Probe, die Dokumentation sowie die Ausstellung eines Ergebnisnachweises ein pauschales Honorar in Höhe von 25 Euro zu bezahlen. Zuzahlungen der zu testenden Personen sind unzulässig. Voraussetzung für die Abrechenbarkeit der COVID-19-Tests ist die Eingabe der notwendigen Daten in die Erfassungsplattform für Gesundheitsdiensteanbieter (Internetadresse: gda.gesundheit.gv.at). Der Bund hat der Versicherungsanstalt die daraus resultierenden Aufwendungen aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
+(4) Die Versicherungsanstalt ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
+
 ## § 261b
 <!-- {"label":"§ 261b","id":"NOR40243368","since":"2022-04-09","amended_by":"BGBl. I Nr. 41/2022"} -->
 
@@ -3173,10 +3186,11 @@ Anm. 2: Art. 4 Z 3 BGBl. I Nr. 28/2021 lautet: „In den §§ 258 Abs. 2a und 3 
 (4) Die Versicherungsanstalt ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
 
 ## § 261c
-<!-- {"label":"§ 261c","id":"NOR40244934","since":"2022-03-21","amended_by":"BGBl. I Nr. 92/2022"} -->
+<!-- {"label":"§ 261c","id":"NOR40247788","since":"2022-09-01","amended_by":"BGBl. I Nr. 178/2022"} -->
 
 **Honorar für die Abgabe von COVID-19-Heilmitteln**
-§ 261c. Die Versicherungsanstalt hat den öffentlichen Apotheken und ärztlichen Hausapotheken für die Abgabe eines vom Bund zur Verfügung gestellten und finanzierten Heilmittels zur Behandlung von COVID-19 ein pauschales Honorar in Höhe von 15 Euro zu bezahlen. Abweichend von § 30b Abs. 1 Z 4 drittletzter Satz ASVG bedarf die Verschreibung eines solchen Heilmittels nicht der ärztlichen Bewilligung des chef- und kontrollärztlichen Dienstes.
+§ 261c. (1) Die Versicherungsanstalt hat den öffentlichen Apotheken und ärztlichen Hausapotheken für die Abgabe eines vom Bund zur Verfügung gestellten und finanzierten Heilmittels zur Behandlung von COVID-19 ein pauschales Honorar in Höhe von 15 Euro zu bezahlen. Abweichend von § 30b Abs. 1 Z 4 drittletzter Satz ASVG bedarf die Verschreibung eines solchen Heilmittels nicht der ärztlichen Bewilligung des chef- und kontrollärztlichen Dienstes.
+(2) Die Versicherungsanstalt hat den im niedergelassenen Bereich tätigen Vertragsärztinnen und Vertragsärzten, Vertragsgruppenpraxen sowie Primärversorgungseinheiten für jede Beratung einer nach diesem Bundesgesetz in der Krankenversicherung anspruchsberechtigten Person im Zusammenhang mit einem Heilmittel zur Behandlung von COVID-19 ein pauschales Honorar in Höhe von zwölf Euro zu bezahlen. Das Honorar gebührt zusätzlich zu dem aufgrund der Krankenbehandlung im Rahmen der Krankenversicherung abzurechnenden Honoraranspruch. Die Honorierung ist auf eine Beratung pro anspruchsberechtigter Person und Kalendervierteljahr begrenzt. Der Bund hat der Versicherungsanstalt die daraus resultierenden Aufwendungen aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen. Die Versicherungsanstalt ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
 
 ## § 262
 <!-- {"label":"§ 262","id":"NOR40226700","since":"2020-10-01","amended_by":"BGBl. I Nr. 105/2020"} -->
