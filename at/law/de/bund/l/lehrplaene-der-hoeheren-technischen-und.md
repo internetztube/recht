@@ -17958,7 +17958,7 @@ Für die weiteren Pflichtgegenstände und die verbindliche Übung sind die Bildu
 Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/11
-<!-- {"label":"Anl. 1/11","id":"NOR40234873","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
+<!-- {"label":"Anl. 1/11","id":"NOR40250526","since":"2022-09-05","amended_by":"BGBl. II Nr. 2/2023"} -->
 
 **Anlage 1.11**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR INFORMATIONSTECHNOLOGIE**
@@ -17967,76 +17967,83 @@ Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehra
 | Jahrgang |
 | I. | II. | III. | IV. | V. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion/Ethik11 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
+| 1. | Religion/Ethik2 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
 | 2. | Deutsch | 3 | 2 | 2 | 2 | 2 | 11 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 10 | (I) |
-| 4. | Geografie, Geschichte und Politische Bildung2 | 2 | 2 | 2 | 2 | – | 8 | III |
-| 5. | Wirtschaft und Recht3 | – | – | – | 3 | 2 | 5 | II bzw. III |
+| 4. | Geografie, Geschichte und Politische Bildung3 | 2 | 2 | 2 | 2 | – | 8 | III |
+| 5. | Wirtschaft und Recht4 | – | – | – | 3 | 2 | 5 | II bzw. III |
 | 6. | Bewegung und Sport | 2 | 2 | 2 | 1 | 1 | 8 | (IVa) |
 | 7. | Angewandte Mathematik | 4 | 3 | 3 | 2 | 2 | 14 | (I) |
 | 8. | Naturwissenschaften | 3 | 2 | 2 | 2 | – | 9 | II |
 | B. | Fachtheorie und Fachpraxis |
-| 1. | Softwareentwicklung4 | 3(2) | 3(2) | 3(2) | 3(2) | 2(2) | 14 | I |
-| 2. | Informationstechnische Projekte5 | – | 2 | 5(1) | 6(4) | 6(4) | 19 | II |
-| 3. | Informationssysteme4 | – | – | 3(1) | 5(2) | 4(2) | 12 | I |
-| 4. | Systemtechnik6 | 3 | 5(1) | 5(3) | 6(4) | 10(6) | 29 | I |
-| 5. | Medientechnik4 | 2(2) | 2(1) | 2(2) | – | – | 6 | I |
-| 6. | Netzwerktechnik4 | 2 | 2(1) | 4(2) | – | – | 8 | I |
-| 7. | IT-Sicherheit4 | 1 | 1(1) | – | – | – | 2 | I |
-| 8. | Computerpraktikum | 4 | 4 | – | – | – | 8 | IVa |
+| 1. | Softwareentwicklung5 | 3(2) | 3(2) | 3(2) | 3(2) | 2(2) | 14 | I |
+| 2. | Informationstechnische Projekte6 | – | 2 | 5(1) | 6(4) | 6(4) | 19 | II |
+| 3. | Informationssysteme5 | – | – | 3(1) | 5(2) | 4(2) | 12 | I |
+| 4. | Systemtechnik7 | 3 | 5(1) | 4(3) | 3(2) | 5(2) | 20 | I |
+| 5.1. | Cloud Computing und industrielle Technologien8 | – | – | – | 3(2) | 5(4) | 8 | I |
+| 5.2. | Data Science8 | – | – | – | 3(2) | 5(4) | 8 | I |
+| 5.3. | IT-Security8 | – | – | – | 3(2) | 5(4) | 8 | I |
+| 6. | Medientechnik5 | 2(2) | 2(1) | 2(2) | – | – | 6 | I |
+| 7. | Netzwerktechnik5 | 2 | 2(1) | 3(1) | – | – | 7 | I |
+| 8. | IT-Sicherheit5 | 1 | 1(1) | 2(1) | – | – | 4 | I |
+| 9. | Computerpraktikum | 4 | 4 | – | – | – | 8 | IVa |
 | C. | Verbindliche Übung |
-| Soziale und personale Kompetenz7 | 1(1) | 1(1) | – | – | – | 2 | III |
+| Soziale und personale Kompetenz9 | 1(1) | 1(1) | – | – | – | 2 | III |
 | Gesamtwochenstundenzahl | 34 | 35 | 37 | 36 | 33 | 175 |
 | Pflichtgegenstände der alternativen Ausbildungsschwerpunkte Ausbildungsschwerpunkte | Wochenstunden | Summe | Lehrverpflichtungsgruppe |
 | Jahrgang |
 | I. | II. | III. | IV. | V. |
-| B.1 | Netzwerktechnik |
-| 1.1 | Softwareentwicklung4 | 3(2) | 3(2) | 3(2) | 3(2) | 2(2) | 14 | I |
-| 1.2 | Informationstechnische Projekte5 | – | 2 | 5(1) | 6(4) | 6(4) | 19 | II |
-| 1.3 | Informationssysteme4 | – | – | 3(1) | 3(2) | 2 | 8 | I |
-| 1.4 | Systemtechnik4 | 3 | 5(1) | 5(3) | – | – | 13 | I |
-| 1.5 | Medientechnik4 | 2(2) | 2(1) | 2(2) | – | – | 6 | I |
-| 1.6 | Netzwerktechnik6 | 2 | 2(1) | 4(2) | 8(4) | 12(6) | 28 | I |
-| 1.7 | IT-Sicherheit4 | 1 | 1(1) | – | – | – | 2 | I |
+| B.1 | Netzwerktechnik und IT-Sicherheit |
+| 1.1 | Softwareentwicklung5 | 3(2) | 3(2) | 3(2) | 3(2) | 2(2) | 14 | I |
+| 1.2 | Informationstechnische Projekte6 | – | 2 | 5(1) | 6(4) | 6(4) | 19 | II |
+| 1.3 | Informationssysteme5 | – | – | 3(1) | 3(2) | 2 | 8 | I |
+| 1.4 | Systemtechnik5 | 3 | 5(1) | 4(3) | – | – | 12 | I |
+| 1.5 | Medientechnik5 | 2(2) | 2(1) | 2(2) | – | – | 6 | I |
+| 1.6 | Netzwerktechnik7 | 2 | 2(1) | 3(1) | 5(2) | 8(4) | 20 | I |
+| 1.7 | IT-Sicherheit5 | 1 | 1(1) | 2(1) | 3(2) | 4(2) | 11 | I |
 | 1.8 | Computerpraktikum | 4 | 4 | – | – | – | 8 | IVa |
 | B.2 | Medientechnik |
-| 2.1 | Softwareentwicklung4 | 3(2) | 3(2) | 3(2) | 3(2) | 2(2) | 14 | I |
-| 2.2 | Informationstechnische Projekte5 | – | 2 | 5(1) | 6(4) | 6(4) | 19 | II |
-| 2.3 | Informationssysteme4 | – | – | 3(1) | 3(2) | 2 | 8 | I |
-| 2.4 | Systemtechnik4 | 3 | 5(1) | 5(3) | – | – | 13 | I |
-| 2.5 | Medientechnik8 | 2(2) | 2(1) | 2(2) | 8(5) | 12(7) | 26 | I |
-| 2.6 | Netzwerktechnik4 | 2 | 2(1) | 4(2) | – | – | 8 | I |
-| 2.7 | IT-Sicherheit4 | 1 | 1(1) | – | – | – | 2 | I |
-| 2.8 | Computerpraktikum | 4 | 4 | – | – | – | 8 | IVa |
+| 2.1 | Softwareentwicklung5 | 3(2) | 3(2) | 3(2) | 3(2) | 2(2) | 14 | I |
+| 2.2 | Informationstechnische Projekte6 | – | 2 | 5(1) | 6(4) | 6(4) | 19 | II |
+| 2.3 | Informationssysteme5 | – | – | 3(1) | 3(2) | 2 | 8 | I |
+| 2.4 | Systemtechnik5 | 3 | 5(1) | 4(3) | – | – | 12 | I |
+| 2.5 | Medientechnik5 | 2(2) | 2(1) | 2(2) | 4(2) | 6(3) | 16 | I |
+| 2.6.1 | Web- und App-Entwicklung10 | – | – | – | 4(3) | 6(4) | 10 | I |
+| 2.6.2 | Virtuelle Welten und Spieleentwicklung10 | – | – | – | 4(3) | 6(4) | 10 | I |
+| 2.6.3 | Mediendesign und Medienproduktionen10 | – | – | – | 4(3) | 6(4) | 10 | I |
+| 2.7 | Netzwerktechnik5 | 2 | 2(1) | 3(1) | – | – | 7 | I |
+| 2.8 | IT-Sicherheit5 | 1 | 1(1) | 2(1) | – | – | 4 | I |
+| 2.9 | Computerpraktikum | 4 | 4 | – | – | – | 8 | IVa |
 | D. | Pflichtpraktikum | mindestens 8 Wochen in der unterrichtsfreien Zeit vor Eintritt in den V. Jahrgang |
 | Freigegenstände, Unverbindliche Übung, Förderunterricht | Wochenstunden | Lehrverpflichtungsgruppe |
 | Jahrgang |
 | I. | II. | III. | IV. | V. |
 | E. | Freigegenstände |
-| 1. | Zweite lebende Fremdsprache9 | 2 | 2 | 2 | 2 | 2 | (I) |
+| 1. | Zweite lebende Fremdsprache11 | 2 | 2 | 2 | 2 | 2 | (I) |
 | 2. | Kommunikation und Präsentationstechnik | – | – | 2 | 2 | – | III |
 | 3. | Naturwissenschaftliches Laboratorium | – | 2 | – | – | – | III |
 | 4. | Forschen und Experimentieren | 2 | – | – | – | – | III |
 | 5. | Entrepreneurship und Innovation | – | – | – | 2 | – | III |
 | F. | Unverbindliche Übung |
 | Bewegung und Sport | 2 | 2 | 2 | 2 | 2 | (IVa) |
-| G. | Förderunterricht10 |
+| G. | Förderunterricht12 |
 | 1. | Deutsch |
 | 2. | Englisch |
 | 3. | Angewandte Mathematik |
 | 4. | Fachtheoretische Pflichtgegenstände |
-________________________
+____________________________
 1 Durch schulautonome Lehrplanbestimmungen kann von der Stundentafel im Rahmen des IV. Abschnittes abgewichen werden.
-2 Einschließlich volkswirtschaftlicher Grundlagen.
-3 Die Lehrverpflichtungsgruppe III bezieht sich im Ausmaß von drei Wochenstunden auf den Bereich „Recht“.
-4 Mit Übungen in elektronischer Datenverarbeitung im Ausmaß der in Klammern angeführten Wochenstunden.
-5 Im III. Jahrgang mit Übungen in elektronischer Datenverarbeitung und im IV. und V. Jahrgang mit Übungen im Laboratorium jeweils im Ausmaß der in Klammern angeführten Wochenstunden.
-6 Mit Übungen im Laboratorium im Ausmaß von je zwei Wochenstunden im IV. und V. Jahrgang; die darüber hinausgehenden in Klammern angeführten Wochenstunden mit Übungen in elektronischer Datenverarbeitung.
-7 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A., B., B.1 bis B.2 angeführten Pflichtgegenständen.
-8 Mit Übungen im Laboratorium im Ausmaß von je drei Wochenstunden im IV. und V. Jahrgang; die darüber hinausgehenden in Klammern angeführten Wochenstunden mit Übungen in elektronischer Datenverarbeitung.
-9 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
-10 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
-11 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+2 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+3 Einschließlich volkswirtschaftlicher Grundlagen.
+4 Die Lehrverpflichtungsgruppe III bezieht sich im Ausmaß von drei Wochenstunden auf den Bereich „Recht“.
+5 Mit Übungen in elektronischer Datenverarbeitung im Ausmaß der in Klammern angeführten Wochenstunden.
+6 Im III. Jahrgang mit Übungen in elektronischer Datenverarbeitung und im IV. und V. Jahrgang mit Übungen im Laboratorium jeweils im Ausmaß der in Klammern angeführten Wochenstunden.
+7 Mit Übungen im Laboratorium im Ausmaß von je zwei Wochenstunden im IV. und V. Jahrgang; die darüber hinausgehenden in Klammern angeführten Wochenstunden mit Übungen in elektronischer Datenverarbeitung.
+8 Im Rahmen der schulautonomen Vertiefung ist ein Pflichtgegenstand aus 5.1. 5.2 oder 5.3 zu wählen. Mit Übungen in elektronischer Datenverarbeitung im Ausmaß der in Klammern angeführten Wochenstunden.
+9 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in den Abschnitten A., B., B.1 bis B.2 angeführten Pflichtgegenständen.
+10 Im Rahmen der schulautonomen Vertiefung ist ein Pflichtgegenstand aus 2.6.1, 2.6.2, oder 2.6.3 zu wählen. Mit Übungen im Laboratorium im Ausmaß von je drei Wochenstunden im IV. und V. Jahrgang; die darüber hinausgehenden in Klammern angeführten Wochenstunden mit Übungen in elektronischer Datenverarbeitung.
+11 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
+12 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -18045,7 +18052,7 @@ Stundentafel der Deutschförderklasse
 | 4. Pflichtgegenstände der alternativen Ausbildungsschwerpunkte1 |
 | Gesamtwochenstundenzahl | x3 |
 | Freigegenstände und Unverbindliche Übung4 |
-______________________________
+__________________________
 1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion), die verbindliche Übung sowie die Pflichtgegenstände der alternativen Ausbildungsschwerpunkte gemäß der Stundentafel der Höheren Lehranstalt für Informationstechnologie; die Festlegung der weiteren Pflichtgegenstände, der verbindlichen Übung und der Pflichtgegenstände der alternativen Ausbildungsschwerpunkte erfolgt durch die Schulleitung.
 2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände, die verbindliche Übung sowie die Pflichtgegenstände der alternativen Ausbildungsschwerpunkte entfallen, erfolgt durch die Schulleitung.
 3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Informationstechnologie.
@@ -18076,7 +18083,7 @@ Im Bereich Datenmodelle können die Absolventinnen und Absolventen die Elemente 
 Im Bereich Abfragesprachen kennen die Absolventinnen und Absolventen standardisierte Abfragesprachen und können Abfragen für konkrete Problemstellungen entwickeln und optimieren.
 Im Bereich Datenbankanwendungen kennen die Absolventinnen und Absolventen standardisierte Datenbankschnittstellen, um aus gängigen Anwendungen mit einem Datenbanksystem kommunizieren zu können. Sie können Schnittstellen installieren und konfigurieren, die Einsatzgebiete von serverseitiger Programmierung evaluieren und Programme entwickeln, die Daten eines Informationssystems verwenden.
 Im Bereich Administration von Datenbanksystemen kennen die Absolventinnen und Absolventen marktgängige Datenbanksysteme und können ein den Anforderungen entsprechendes auswählen. Sie können ein Datenbanksystem installieren, die Notwendigkeiten von Accountingsystemen erläutern, Benutzer und Rollen anlegen, Rechte vergeben sowie Backups erstellen.
-Im Bereich Informationssysteme und Contentmanagement können die Absolventinnen und Absolventen die Anforderungen und Klassifizierungen von Informationssystemen skizzieren sowie marktgängige Contentmanagementsysteme installieren und konfigurieren
+Im Bereich Informationssysteme können die Absolventinnen und Absolventen die Anforderungen und Klassifizierungen von Informationssystemen skizzieren sowie installieren und konfigurieren.
 Im Bereich Integration von Informationssystemen können die Absolventinnen und Absolventen die gebräuchlichsten Dokumentenformate beschreiben, valide semistrukturierte Dokumente erzeugen sowie Daten aus Informationssystemen darstellen und interpretieren.
 Im Bereich Informationsmanagement kennen die Absolventinnen und Absolventen die Architektur betriebswirtschaftlicher Informationssysteme und können Informationsschnittstellen implementieren. Sie kennen Vorgehensweisen und Erfolgsfaktoren bei der Einführung betrieblicher Informationssysteme und können die Nutzung von E-Technologien beurteilen sowie Produktionsplanungssysteme einsetzen und optimieren.
 **Systemtechnik:**
@@ -18084,27 +18091,34 @@ Im Bereich Elektrotechnik und Elektronik für Informationstechnologie können di
 Im Bereich Grundlagen der Informatik können die Absolventinnen und Absolventen die Komponenten eines Computersystems und ihr Zusammenwirken beschreiben, Computersysteme assemblieren und aufrüsten sowie die in der Computertechnik verwendeten Zahlen- und Kodiersysteme einsetzen. Sie können die typischen Funktionalitäten von Anwendungssoftware beschreiben und diese zur Erstellung verschiedenster Dokumente anwenden sowie Clouddienste nützen.
 Im Bereich Betriebssysteme können die Absolventinnen und Absolventen die implementierten Konzepte verstehen und anwenden, Betriebssysteme auch unter Verwendung von Virtualisierung installieren und konfigurieren. Sie können grundlegende Systemdienste erklären, einrichten, konfigurieren und warten sowie Grundkonzepte von Überwachungssoftware erklären.
 Im Bereich Industrielle Informationstechnik können die Absolventinnen und Absolventen Aufbau und Funktionsweise von netzwerk- und echtzeitfähigen Mikrocontrollersystemen sowie von technischen Bussystemen beschreiben und damit für typischen Problemstellungen der industriellen Informationstechnik und der Prozessdatenverarbeitung Lösungen entwickeln.
-Im Bereich Systemintegration und Infrastruktur können die Absolventinnen und Absolventen in Unternehmensnetzwerken Sicherheitskonzepte umsetzen sowie ausfallsichere und auch heterogene Systemarchitekturen realisieren. Sie können Netzwerkmanagement einsetzen und die dabei gewonnenen Daten analysieren sowie Software für die Automatisierung von wiederkehrenden Wartungsoperationen entwickeln.
+Im Bereich Systemintegration und Infrastruktur können die Absolventinnen und Absolventen in Unternehmensnetzwerken Sicherheitskonzepte umsetzen sowie ausfallsichere und auch heterogene Systemarchitekturen realisieren. Sie können Netzwerkmanagement einsetzen und die dabei gewonnenen Daten analysieren.
 Im Bereich Dezentrale Systeme können die Absolventinnen und Absolventen Eigenschaften und Architekturen dezentraler Systeme beschreiben, solche Systeme realisieren und Transaktionen darin durchführen. Sie können ferner Programmiertechniken in diesen Systemen anwenden sowie verschiedene Dienste darin implementieren, einen verteilten Datenbankentwurf durchführen sowie Sicherheitskonzepte entwickeln und umsetzen.
+**Cloud Computing und industrielle Technologien:**
+Im Bereich Industrielle Informationstechnik können die Absolventinnen und Absolventen Aufbau und Funktionsweise von netzwerk- und echtzeitfähigen Embedded Systems sowie von gängigen industriellen Kommunikationssystemen beschreiben und damit für typische Problemstellungen der industriellen Informationstechnik und der Prozessdatenverarbeitung Lösungen entwickeln und umsetzen.
+Im Bereich Systemintegration und Infrastruktur können die Absolventinnen und Absolventen in Unternehmensnetzwerken und Cloud-Computing Umgebungen Sicherheitskonzepte umsetzen sowie skalierbare, ausfallsichere und heterogene Systemarchitekturen zur Daten- und Sprachübertragung realisieren. Sie können Software für die Automatisierung von wiederkehrenden Wartungsoperationen entwickeln.
+Im Bereich Dezentrale Systeme können die Absolventinnen und Absolventen dezentrale Systeme realisieren und verteilte Transaktionen darin durchführen. Sie können Programmiertechniken für verteilte Systeme anwenden und damit parallele und synchronisierte Anwendungen realisieren.
+Im Bereich Machine Learning können die Absolventinnen und Absolventen Datenanalyse- und Visualisierungssoftware anwenden, Daten durch Regression modellieren und grundlegende Konzepte des Supervised Learnings anhand von Modellen und Methoden erklären und anwenden. Sie können Neuronale Netzwerke in gängigen Frameworks modellieren.
+**Data-Science:**
+Im Bereich Data Science kennen die Absolventinnen und Absolventen grundlegende Methoden und Algorithmen zur Visualisierung, Modellierung und Simulation von niedrig- und hoch-dimensionalen Daten. Sie können den zugrundeliegenden Aufbau von Daten unterschiedlicher Struktur erfassen, Entscheidung über die Auswahl von geeigneten Methoden zur Analyse und Weiterverarbeitung der Daten treffen. Sie können den Ablauf eines Datenanalyseprozesses zur Exploration, die Anpassung eines Algorithmus auf Trainingsdaten, die Validierung mittels Testdaten und Prädiktion und Fehlerevaluation innerhalb und außerhalb der originalen Daten erklären und durchführen.
+Im Bereich Dezentrale Systeme können die Absolventinnen und Absolventen Software und Algorithmen für heterogene Prozessoren und Multiprozessorsysteme entwerfen und implementieren.
+**IT-Security:**
+Im Bereich IT-Security kennen die Absolventinnen und Absolventen Angriffsvektoren auf System- und Netzwerkebene und können auf dieser Basis Penetrationstests durchführen sowie entsprechende Absicherungsmaßnahmen treffen. Sie können Werkzeuge zur automatisierten Sicherheitsüberprüfung verwenden und angegriffene Systeme systematisch analysieren. Sie kennen Grundbegriffe des Risikomanagements und können standardisierte Sicherheitsprozesse benennen.
+Im Bereich Kryptographie können die Absolventinnen und Absolventen die Grundlagen kryptographischer Systeme erklären, geeignete Systeme für Anwendungsfälle auswählen und die Entscheidung argumentieren. Sie können Algorithmen in Kryptosystemen gezielt einsetzen, sowie bekannte Schwachstellen erklären.
+Im Bereich Systemintegration und Infrastruktur können die Absolventinnen und Absolventen in Unternehmensnetzwerken ausfallsichere informationstechnische Systemarchitekturen realisieren und überwachen. Sie können unterschiedliche Zugriffskontrollmechanismen vergleichen und Systeme damit geeignet absichern.
+Im Bereich Industrielle Informationstechnik können die Absolventinnen und Absolventen Embedded Systems für netzwerkfähige Echtzeitsysteme einsetzen und geeignet absichern.
 **Medientechnik:**
-Im Bereich Informationsdarstellung im Internet können die Absolventinnen und Absolventen HTML-Seiten mit semantisch richtigem Code und strenger Trennung von Auszeichnungs- und Formatierungssprachen erstellen
-Im Bereich Grafik- und Animationsformate kennen die Absolventinnen und Absolventen die gängigsten Grafik- und Animationsformate sowohl im Screen- als auch im Printbereich. Sie können diese Formate erstellen und für die jeweiligen Ausgabegeräte optimieren. Sie können eine geeignete Methode zur Erstellung webtauglicher Animationen wählen und sowohl pixel- als auch vektororientierte Animationen erstellen und im Web veröffentlichen.
-Im Bereich Clientseitige Skriptsprachen und Frameworks kennen die Absolventinnen und Absolventen die gängigen Frameworks zur Erstellung von clientseitigem Code und können Skriptbereiche in HTML definieren sowie ereignisgesteuerte HTML-Seiten mit Scripts erstellen.
-Im Bereich Internet- und Multimedia-Anwendungen kennen die Absolventinnen und Absolventen geeignete Software zur Erstellung von Internet- und multimedialen Projekten und können diese einsetzen. Sie können ein Konzept zur multimedialen Aufbereitung eines Themas entwickeln und HTML-Formulare entwerfen.
-Im Bereich Grundlagen der akustischen und visuellen Wahrnehmung kennen die Absolventinnen und Absolventen die Begriffe der Psychoakustik und können deren Wirkungsweise bei der Auswahl von geeignetem Audiomaterial zugrunde legen, kennen die Eigenschaften der visuellen Wahrnehmung und können die typografischen Grundlagen und die Grundlagen der Farbenlehre anwenden.
-Im Bereich Multimediahardware kennen die Absolventinnen und Absolventen verschiedene Ein- und Ausgabegeräte für audiovisuelle Anwendungen sowie deren Eigenschaften und können Geräte zur Bildaufnahme bedienen. Sie können einfache Audio- und Videoaufnahmen durchführen und geeignete Peripheriegeräte im audiovisuellen Bereich auswählen.
-Im Bereich Farbmodelle und Medienformate kennen die Absolventinnen und Absolventen die gängigen Komprimierungsverfahren und -methoden sowie Farbmodelle und können diese mit geeigneter Software anwenden. Sie kennen die relevanten Datenformate für das Publizieren jeglicher Art und können Foto-, Video- und Audiomaterial in einem für den Anwendungszweck geeigneten Format erstellen, bearbeiten und speichern. Sie kennen die Grundlagen von Desktop Publishing und der Drucktechnik und können einfache Drucksorten erstellen.
-Im Bereich Grafische Benutzerschnittstellen und Userinterfacedesign können die Absolventinnen und Absolventen die Bereiche und Methoden von Usability, Softwareergonomie, GUI und Accessibility erklären und können Methoden zur Verbesserung der Benutzerführung anwenden. Die Absolventinnen und Absolventen können eigene gestalterische Vorstellungen benutzerorientiert und gerecht umsetzen.
-Im Bereich Medienbearbeitung können die Absolventinnen und Absolventen Vektor- und Pixelgrafiken mit geeigneter Software erstellen. Sie können geeignete Werkzeuge zur Bearbeitung vom Foto-, Audio- und Videodateien sowie zur Produktionsplanung einsetzen. Die Absolventinnen und Absolventen können das Medienrohmaterial analysieren und adäquate Manipulationstechniken anwenden.
+Im Bereich Webentwicklung können die Absolventinnen und Absolventen Webauftritte unter Berücksichtigung der Benutzererfahrung realisieren. Sie können geeignete Frameworks zur Frontendgestaltung einsetzen und interaktive Webseiten mit Hilfe von Skriptsprachen implementieren.
+Im Bereich Medienproduktionen kennen die Absolventinnen und Absolventen verschiedene Kommunikationskanäle und typische Phasen, Abläufe und Rollen bei Medienproduktionen. Sie können Web- und multimediale Projekte umsetzen und einzelne Teilbereiche einer Medienproduktion realisieren. Sie können audiovisuelle Aufnahmen durchführen, vorgabenorientiert bearbeiten und in geeigneten Formaten bereitstellen.
+Im Bereich Grafik und Gestaltung kennen die Absolventinnen und Absolventen die Grundlagen der Wahrnehmung, der Gestaltung und des Storytellings. Sie können grafische Elemente für verschiedene Anwendungen entwerfen und in eigene Layouts integrieren. Sie können User Interfaces für unterschiedliche Endgeräte gestalten und die Grundlagen der Benutzererfahrung, der Bedienbarkeit und Zugänglichkeit erklären.
 **Netzwerktechnik:**
 Im Bereich Übertragungsmedien und Netztopologien können die Absolventinnen und Absolventen Computernetze charakterisieren und vergleichen sowie eine Kaufentscheidung für aktive Netzwerkkomponenten treffen. Sie können eine Raumverkabelung installieren, dazu notwendige Verkabelungen messtechnisch überprüfen und klassifizieren sowie die dazu notwendigen mechanischen Arbeiten durchführen. Sie können eine bedarfsgerechte WLAN-basierende Infrastruktur bereitstellen.
 Im Bereich Schichtenmodelle und Protokolle können die Absolventinnen und Absolventen Anforderungen an Modelle zur Rechnerkommunikation allgemein charakterisieren, Anforderungen an das TCP/IP-Modell sowie das OSI-Modell beschreiben und diese Modelle gegeneinander abgrenzen. Sie können aufgrund von Anforderungsspezifikationen an lokale Netze Kommunikationsmodelle für Weitverkehrsnetze erarbeiten.
 Im Bereich Netzwerkmanagement können die Absolventinnen und Absolventen den Einsatz von Netzwerkplanungs- und Netzwerkmanagementkomponenten erklären und Kostenabschätzungen durchführen. Sie können Investitionen wirtschaftlich und technisch argumentieren, die Funktionalität eines Netzwerkes mit Netzwerktools überprüfen und die Ergebnisse interpretieren sowie für ein Netzwerk Betriebsführungs- und Netzwerkmanagementkonzepte erstellen.
 Im Bereich Switching und Routing kennen die Absolventinnen und Absolventen die theoretischen Grundlagen von Routing- und Switchingverfahren und können diese hinsichtlich ihrer Gemeinsamkeiten und Unterschiede analysieren sowie deren Einsatz in Midrange-Netzwerken modellhaft entwerfen. Sie können die unterschiedlichen Anforderungen an Switching- und Routingkonzepte beurteilen.
-Im Bereich Netzwerksicherheit können die Absolventinnen und Absolventen die Notwendigkeit für den Einsatz von Netzwerksicherheitssystemen begründen und grundlegende Funktionsprinzipien einer Firewall, eines Backupsystems sowie von Remote Access Systemen erklären. Sie können Netzwerksicherheitssysteme installieren, den Output von Netzwerksicherheitssystemen bewerten, Entscheidungen über geeignete Abwehrmaßnahmen treffen und Strategien zur Realisierung eines Sicherheitskonzeptes für Midrange-Netzwerke erarbeiten.
 **IT-Sicherheit:**
 Im Bereich Grundlagen der IT-Sicherheit können die Absolventinnen und Absolventen Bedrohungen und Angriffsvektoren benennen, gesicherte Informationsquellen für aktuelle Sicherheitsbedrohungen finden und benutzen und die grundlegenden rechtlichen Begriffe erklären. Sie können die Grundbegriffe der Datensicherheit benennen und Strategien zur Verbesserung der Sicherheit formulieren sowie grundlegende Schutzmechanismen erklären. Sie können Anwendungen absichern und Strategien zur Erhöhung der Privatsphäre im Internet entwickeln.
 Im Bereich Methoden und Verfahren der IT-Sicherheit können die Absolventinnen und Absolventen die Grundlagen verschiedener Authentifizierungsmethoden erklären, Strategien zur Erhöhung der Zugriffsicherheit entwickeln und die Auswirkungen auf die Privatsphäre erklären. Sie kennen grundlegende Berechtigungskonzepte für Multi-User Umgebungen und können Zugriffe durch die Auswertung von Systemprotokollen überwachen. Sie kennen wichtige Faktoren für die Sicherstellung der Datensicherheit. Sie kennen grundlegende kryptographische Verfahren und können diese mit Hilfe von Werkzeugen anwenden.
+Im Bereich Netzwerksicherheit können die Absolventinnen und Absolventen die Notwendigkeit für den Einsatz von Netzwerksicherheitssystemen begründen und grundlegende Funktionsprinzipien einer Firewall erklären. Sie können Netzwerksicherheitssysteme installieren, den Output von Netzwerksicherheitssystemen bewerten, Entscheidungen über geeignete Abwehrmaßnahmen treffen und Strategien zur Realisierung eines Sicherheitskonzeptes für Midrange-Netzwerke erarbeiten.
 **3. Berufsbezogene Lernergebnisse des Abschnittes B.1:**
 **Softwareentwicklung:**
 Siehe die berufsbezogenen Lernergebnisse in Abschnitt B.
@@ -18116,7 +18130,7 @@ Im Bereich Datenmodelle können die Absolventinnen und Absolventen die Elemente 
 Im Bereich Abfragesprachen kennen die Absolventinnen und Absolventen standardisierte Abfragesprachen und können Abfragen für konkrete Problemstellungen entwickeln und optimieren.
 Im Bereich Datenbankanwendungen kennen die Absolventinnen und Absolventen standardisierte Datenbankschnittstellen, um aus gängigen Anwendungen mit einem Datenbanksystem kommunizieren zu können. Sie können Schnittstellen installieren und konfigurieren, die Einsatzgebiete von serverseitiger Programmierung evaluieren und Programme entwickeln, die Daten eines Informationssystems verwenden.
 Im Bereich Administration von Datenbanksystemen kennen die Absolventinnen und Absolventen marktgängige Datenbanksysteme und können ein den Anforderungen entsprechendes auswählen. Sie können ein Datenbanksystem installieren, die Notwendigkeiten von Accountingsystemen erläutern, Benutzer und Rollen anlegen, Rechte vergeben sowie Backups erstellen.
-Im Bereich Informationssysteme und Contentmanagement können die Absolventinnen und Absolventen die Anforderungen und Klassifizierungen von Informationssystemen skizzieren sowie marktgängige Contentmanagementsysteme installieren und konfigurieren.
+Im Bereich Informationssysteme können die Absolventinnen und Absolventen die Anforderungen und Klassifizierungen von Informationssystemen skizzieren sowie installieren und konfigurieren.
 Im Bereich Integration von Informationssystemen können die Absolventinnen und Absolventen die gebräuchlichsten Dokumentenformate beschreiben, valide semistrukturierte Dokumente erzeugen sowie Daten aus Informationssystemen darstellen und interpretieren.
 **Systemtechnik:**
 Im Bereich Elektrotechnik und Elektronik für Informationstechnologie können die Absolventinnen und Absolventen die wichtigsten Grundgesetze, Bauelemente, Grundschaltungen, Messverfahren und Schutzmaßnahmen erklären sowie diese Kenntnisse bei Montage- und Umbauarbeiten und im Zusammenhang mit Problemen der elektromagnetischen Verträglichkeit anwenden.
@@ -18132,12 +18146,13 @@ Im Bereich Heterogenität können die Absolventinnen und Absolventen plattformsp
 Im Bereich Kommunikationsnetze können die Absolventinnen und Absolventen gebräuchliche Telekommunikationsdienste für die Datenübertragung angeben und Anforderungen an diese Dienste charakterisieren. Die Absolventinnen und Absolventen können exemplarisch ein Kommunikationsnetz implementieren, unterschiedliche Kommunikationsnetze in Bezug auf deren technische Implementierung bewerten und dem Anforderungsprofil gegenüberstellen sowie Anforderungen an „Next Generation Networks“ definieren.
 Im Bereich Internetserviceproviderkonzepte können die Absolventinnen und Absolventen verschiedene Trägernetze angeben und deren Anwendungsrelevanz für Internetserviceprovider begründen. Sie können ein WAN-Trägernetz exemplarisch implementieren und Lösungsansätze einer redundanten Anbindung bewerten.
 Im Bereich Standards und Normen der Netzwerksicherheit kennen die Absolventinnen und Absolventen die rechtlichen Grundlagen des Datenschutzes sowie der Datensicherheit und können Sicherheitsanalysen gemäß aktueller Standards durchführen.
-Im Bereich Bedrohungsszenarien können die Absolventinnen und Absolventen zeitgemäße Bedrohungsszenarien für Netzwerke angeben und die Notwendigkeit für Abwehrmaßnahmen begründen. Sie können Server-, Client- und Netzwerkkomponenten software- und hardwaremäßig absichern, Sicherheits- und Bedrohungsanalysen an Netzwerken durchführen sowie die Ergebnisse interpretieren und Lösungsszenarien erarbeiten.
-Im Bereich Datenintegrität und Vertraulichkeit kennen die Absolventinnen und Absolventen die mathematischen Grundlagen für Verschlüsselungs- und Hashfunktionen sowie typische aktuelle Implementierungsverfahren und können verschlüsselte Tunnelverbindungen implementieren. Sie können Probleme bei der plattformübergreifenden Implementierung von VPN-Systemen analysieren und Lösungskonzepte für die gesicherte Datenübertragung durch das Internet entwerfen.
-Im Bereich Authentifizierung und Autorisierung können die Absolventinnen und Absolventen die Funktionsweise von Public Key Infrastruktursystemen (PKI) und deren Funktionselemente erklären. Sie können ein PKI-System implementieren, Probleme bewerten und Lösungsansätze ableiten.
 Im Bereich Netzwerkplanung können die Absolventinnen und Absolventen Kostenfaktoren bei der Planung und Implementierung von Netzen klassifizieren sowie eine Ausschreibung für die Implementierung eines Netzes und einer Client- und Serverlandschaft durchführen. Sie können Anforderungen an Netzwerke interpretieren und bewerten sowie Lösungskonzepte für neue Netzwerke erarbeiten.
 Im Bereich Netzwerkbetrieb können die Absolventinnen und Absolventen die organisatorischen Grundlagen für den Betrieb von Netzwerken angeben, Abläufe aus dem Bereich des Netzwerkbetriebes anhand von vorgegebenen Checklisten umsetzen und vorhandene Planungsunterlagen aus dem Bereich des Netzwerkbetriebes analysieren. Sie können typische Vorgänge aus dem Bereich des Netzwerkbetriebes analysieren und darauf aufbauend entsprechende Planungsunterlagen erstellen.
 Im Bereich Netzwerküberwachung können die Absolventinnen und Absolventen die Funktionsweise von Systemüberwachungsdiensten beschreiben und einen Systemüberwachungsdienst einrichten. Sie können den Output von Systemüberwachungsdiensten interpretieren und analysieren sowie aufgrund der Analyse von Netzwerküberwachungsprotokollen Lösungsszenarien für entsprechende Probleme entwickeln.
+**IT-Sicherheit:**
+Siehe die berufsbezogenen Lernergebnisse in Abschnitt B mit folgenden Ergänzungen:
+Im Bereich Sicherheitstechnologien und Sicherheitsmanagement kennen die Absolventinnen und Absolventen die mathematischen Grundlagen für Verschlüsselungs- und Hashfunktionen sowie typische aktuelle Implementierungsverfahren. Sie kennen die rechtlichen Grundlagen des Datenschutzes sowie der Datensicherheit und können Sicherheitsanalysen gemäß aktueller Standards durchführen.
+Im Bereich Angriffsvektoren und Abwehrmaßnahmen können die Absolventinnen und Absolventen die Funktionsweise von Public Key Infrastruktursystemen (PKI) und deren Funktionselemente erklären. Sie können ein PKI-System implementieren und verschlüsselte Tunnelverbindungen implementieren. Sie können zeitgemäße Bedrohungsszenarien für Netzwerke angeben und die Notwendigkeit für Abwehrmaßnahmen begründen. Sie können Server-, Client- und Netzwerkkomponenten software- und hardwaremäßig absichern, Sicherheits- und Bedrohungsanalysen an Netzwerken durchführen sowie die Ergebnisse interpretieren, Risikoanalysen durchführen und Lösungsszenarien erarbeiten.
 **4. Berufsbezogene Lernergebnisse des Abschnittes B.2:**
 **Softwareentwicklung:**
 Siehe die berufsbezogenen Lernergebnisse in Abschnitt B.
@@ -18149,7 +18164,7 @@ Im Bereich Datenmodelle können die Absolventinnen und Absolventen die Elemente 
 Im Bereich Abfragesprachen kennen die Absolventinnen und Absolventen standardisierte Abfragesprachen und können Abfragen für konkrete Problemstellungen entwickeln und optimieren.
 Im Bereich Datenbankanwendungen kennen die Absolventinnen und Absolventen standardisierte Datenbankschnittstellen, um aus gängigen Anwendungen mit einem Datenbanksystem kommunizieren zu können. Sie können Schnittstellen installieren und konfigurieren, die Einsatzgebiete von serverseitiger Programmierung evaluieren und Programme entwickeln, die Daten eines Informationssystems verwenden.
 Im Bereich Administration von Datenbanksystemen kennen die Absolventinnen und Absolventen marktgängige Datenbanksysteme und können ein den Anforderungen entsprechendes auswählen. Sie können ein Datenbanksystem installieren, die Notwendigkeiten von Accountingsystemen erläutern, Benutzer und Rollen anlegen, Rechte vergeben sowie Backups erstellen.
-Im Bereich Informationssysteme und Contentmanagement können die Absolventinnen und Absolventen die Anforderungen und Klassifizierungen von Informationssystemen skizzieren sowie marktgängige Contentmanagementsysteme installieren und konfigurieren.
+Im Bereich Informationssysteme können die Absolventinnen und Absolventen die Anforderungen und Klassifizierungen von Informationssystemen skizzieren sowie installieren und konfigurieren.
 Im Bereich Integration von Informationssystemen können die Absolventinnen und Absolventen die gebräuchlichsten Dokumentenformate beschreiben, valide semistrukturierte Dokumente erzeugen sowie Daten aus Informationssystemen darstellen und interpretieren.
 **Systemtechnik:**
 Im Bereich Elektrotechnik und Elektronik für Informationstechnologie können die Absolventinnen und Absolventen die wichtigsten Grundgesetze, Bauelemente, Grundschaltungen, Messverfahren und Schutzmaßnahmen erklären und diese Kenntnisse bei Montage- und Umbauarbeiten sowie im Zusammenhang mit Problemen der elektromagnetischen Verträglichkeit anwenden.
@@ -18157,16 +18172,25 @@ Im Bereich Grundlagen der Informatik können die Absolventinnen und Absolventen 
 Im Bereich Betriebssysteme können die Absolventinnen und Absolventen die implementierten Konzepte verstehen und anwenden, Betriebssysteme installieren und wiederkehrende Abläufe bei Wartungsarbeiten automatisieren. Sie können grundlegende Systemdienste erklären, einrichten, konfigurieren und warten sowie Grundkonzepte von Überwachungssoftware erklären.
 **Medientechnik:**
 Siehe die berufsbezogenen Lernergebnisse in Abschnitt B mit folgenden Ergänzungen:
-Im Bereich Akustische und visuelle Wahrnehmung und Gestaltung kennen die Absolventinnen und Absolventen die Elemente des bild- und tonkompositorischen Schaffens und können diese in eigene gestalterische Vorstellungen benutzerorientiert anwenden. Sie können Gestaltungskonzepte unter Zugrundlegung der unterschiedlichen Arten der Wahrnehmung erstellen, analysieren und beurteilen sowie Konzepte basierend auf Corporate Design und Corporate Identity erstellen.
-Im Bereich Datenbereitstellung können die Absolventinnen und Absolventen die verschiedensten Mediendaten bereitstellen und für verschiedene Ausgabemedien in Druck und Screen aufbereiten. Sie können Daten auf ihre Verwendbarkeit und Weiterverarbeitung für medienneutrale Prozesse analysieren und verarbeiten. Sie können Konzepte für den Vertrieb sowie für die nachhaltige Sicherung von Wissen und Medienwerken erstellen und umsetzen.
-Im Bereich Web Technologien können die Absolventinnen und Absolventen Konzepte und Entwicklungen von Webtechnologien erstellen. Sie können durch die Einbindung von heterogenen Datenquellen statische und dynamische Web-Applikationen erstellen sowie webbasierte Anwendungen für unterschiedliche Endgeräte entwickeln.
-Im Bereich Vertiefung Multimedia Hard- und Software können die Absolventinnen und Absolventen Bild-, Video- und Tonmaterial unter Beachtung der Copyright-Rechte beschaffen und mittels gängiger professioneller Werkzeuge bearbeiten und ausgeben. Sie kennen alle dafür erforderlichen technischen Instrumente und können diese in angemessener Weise in komplexen multimedialen Projekten einsetzen.
-Im Bereich 3D-Modellierung, Animation, Interaktion, Simulation können die Absolventinnen und Absolventen unterschiedliche Modellierungstechniken unter Zugrundelegung unterschiedlicher Eigenschaften von Materialien und Lichtquellen anwenden. Sie können alle wesentlichen Geräte und Techniken sowie gängige Softwareprodukte im Bereich der virtuellen Realität, 3D-Modellierung, der Animation und Simulation anwenden und mittels gängiger Programmiersprachen interaktive 2D- und 3D-Produkte erstellen.
-Im Bereich Contentmanagementsysteme und mobile Applikationen können die Absolventinnen und Absolventen die Anforderungen an Contentmanagementsysteme angeben, marktgängige Systeme anwenden und beurteilen, Erweiterungen für solche Systeme entwickeln und die dafür geeigneten Werkzeuge wählen. Des Weiteren können die Absolventinnen und Absolventen mobile Applikationen entwickeln und für den Vertrieb vorbereiten.
-Im Bereich Kommunikationskanäle und Kommunikationssoziologie können die Absolventinnen und Absolventen Befragungen erstellen, diese methodisch auswerten sowie verschiedenste Kommunikationsstrukturen analysieren und vergleichen.
-Im Bereich Grundzüge der Medienwirtschaft, der Werbung und Werbepsychologie können die Absolventinnen und Absolventen aktuelle Methoden des Marketings, der Werbeplanung und der Werbepsychologie für medientechnische Produkte erstellen und anwenden.
-Im Bereich Medienwirtschaft und deren rechtliche Aspekte kennen die Absolventinnen und Absolventen die Grundzüge von Urheber-, Medien- und Wettbewerbsrecht sowie des Datenschutzes und können Projekte in diesem rechtlichen Rahmen abwickeln. Sie kennen und verstehen das E-Commerce-Gesetz und können es anwenden.
+Im Bereich Medienproduktionen können die Absolventinnen und Absolventen Medienassets erstellen und mit Mediensoftware unter Berücksichtigung rechtlicher Rahmenbedingungen und ethischer Aspekte zielgruppenorientiert aufbereiten. Sie können alle wesentlichen Teile einer Medienproduktion erläutern. Sie kennen den Aufbau und die Arbeitsweisen typischer Betriebe der Medienwirtschaft und die Grundzüge des Marketings. Sie kennen unterschiedliche Datenformate und Ausgabemedien.
+Im Bereich Grafik und Gestaltung können die Absolventinnen und Absolventen Medienassets nach gestalterischen Vorgaben entwickeln, typische Drucksorten gestalten, produzieren und für ein Ausgabemedium aufbereiten sowie den Aufbau und die Gestaltung von Standarddruckprodukten erklären. Sie können Gestaltungskonzepte in Medienprojekten umsetzen.
+Im Bereich Webentwicklung können die Absolventinnen und Absolventen Webauftritte auf Basis von Backend-Systemen unter Berücksichtigung von Suchmaschinenoptimierung konzeptionieren und realisieren. Sie können Anwendungen für den Einsatz auf Desktop und mobilen Endgeräten auf Basis aktueller Frameworks entwickeln.
+Im Bereich Entwicklung virtueller Welten können die Absolventinnen und Absolventen einfache virtuelle Welten gestalten und für die Ausgabe optimieren. Sie können Elemente animieren und als Sequenzen bereitstellen. Sie können Assets und visuelle Effekte gestalten und in audiovisuelle Medien integrieren.
+**Web- und App-Entwicklung:**
+Im Bereich Webentwicklung können die Absolventinnen und Absolventen Webanwendungen für Desktop und mobile Endgeräte unter Berücksichtigung der Benutzererfahrung konzeptionieren und realisieren. Sie können Webauftritte auf Basis aktueller Frameworks unter Berücksichtigung von Suchmaschinen-Optimierung gestalten und umsetzen. Sie können unter Berücksichtigung der IT-Sicherheit sowohl Webanwendungen veröffentlichen als auch Serverumgebungen einrichten und damit die Verfügbarkeit, Sicherheit und Zuverlässigkeit von Webanwendungen sicherstellen. Sie können Webanwendungen und Webauftritte auf Basis von Backend-Systemen realisieren und modular erweitern.
+Im Bereich Appentwicklung können die Absolventinnen und Absolventen Anwendungen mit Standardschnittstellen samt zugehörigen Frontends implementieren. Sie können Services von Drittanbietern verwenden, sowie Komponenten in eigene Anwendungen integrieren. Sie können komplexe Anwendungen unter Berücksichtigung der IT-Sicherheit für den Einsatz auf Desktop und mobilen Endgeräten konzeptionieren und realisieren. Sie können Anwendungen paketieren und in Produktivumgebungen installieren.
+**Virtuelle Welten und Spieleentwicklung:**
+Im Bereich Entwicklung virtueller Welten können die Absolventinnen und Absolventen umfangreiche virtuelle Welten mit fortgeschrittenen Modellierungstechniken realisieren und Simulationen für verschiedene Anwendungsbereiche entwickeln. Sie können verschiedene Animationstechniken und deren Kombination anwenden und Charaktere gestalten sowie bewegen. Sie können Methoden der additiven Fertigung anwenden und virtuelle Welten für Virtual Reality und Augmented Reality entwickeln.
+Im Bereich Game Development können die Absolventinnen und Absolventen Spiele für unterschiedliche Einsatzbereiche gestalten und in einer Game Engine umsetzen. Sie können den Einsatz von künstlicher Intelligenz in Spielen erklären, Game Assets gestalten sowie Spiele für unterschiedliche Endgeräte unter Berücksichtigung technischer Eigenschaften und Echtzeit-Anforderungen optimieren.
+Im Bereich Visual Effects können die Absolventinnen und Absolventen komplexe Visual Effects gestalten und in audiovisuelle Medien integrieren. Sie können unter Berücksichtigung unterschiedlicher Eigenschaften von Kameras und Lichtquellen realitätsnahe Kompositionen erstellen und rendern.
+**Mediendesign und Medienproduktionen:**
+Im Bereich Medienproduktionen können die Absolventinnen und Absolventen komplexe multimediale Projekte unter Berücksichtigung vielfältiger Anforderungen, Zielgruppen, Kommunikationskanäle, rechtlicher Rahmenbedingungen sowie ethischer Aspekte planen, kalkulieren und entwickeln. Sie können dafür notwendige Geschichten und Charaktere entwickeln und kennen die dazu benötigten Produktionsplanungssysteme. Sie können multimediale Werke unter Anwendung des Farbmanagements für unterschiedliche Ausgabemedien optimieren. Sie kennen den Aufbau und die Arbeitsweisen typischer Betriebe der Medienwirtschaft.
+Im Bereich Multimediahardware können die Absolventinnen und Absolventen professionelle audiovisuelle Aufnahmegeräte mit unterschiedlichen Lichtquellen situationsbezogen für Veranstaltungen und Medienproduktionen eigenständig einsetzen. Sie können die Interoperabilität zwischen verschiedenen Systemen herstellen und Fehlerquellen in Bezug auf medientechnisches Equipment analysieren. Sie können audiovisuelle Effekte gestalten und mit Multimediahardware umsetzen.
+Im Bereich Medienbearbeitung können die Absolventinnen und Absolventen anspruchsvolle audiovisuelle Aufnahmen von mehreren Quellen in ihrer Qualität beurteilen, diese vorgabenorientiert schneiden, optimieren, stilmäßig bearbeiten und für ein Ausgabemedium aufbereiten. Sie können anspruchsvolle audiovisuelle Effekte und Animationen gestalten und in eigene Aufnahmen integrieren. Sie können die Interoperabilität zwischen verschiedenen Softwareprodukten und Datenformaten herstellen und Fehlerquellen analysieren. Sie können multimediale Manipulationen erkennen und Dokumente entsprechend absichern.
+Im Bereich Grafik und Gestaltung können die Absolventinnen und Absolventen unter Beachtung der Farbmodelle und Farbräume, komplexe grafische Elemente nach gestalterischen Vorgaben entwickeln und umsetzen. Sie können anspruchsvolle Drucksorten gestalten, produzieren und für verschiedene Ausgabemedien aufbereiten.
 **Netzwerktechnik:**
+Siehe die berufsbezogenen Lernergebnisse in Abschnitt B.
+**IT-Sicherheit:**
 Siehe die berufsbezogenen Lernergebnisse in Abschnitt B.
 **IV. SCHULAUTONOME LEHRPLANBESTIMMUNGEN**
 Siehe Anlage 1.
@@ -18242,15 +18266,11 @@ Bereich Matrizen und Stochastik
 - – die Anzahl möglicher Anordnungen von unterscheidbaren und nicht unterscheidbaren Objekten mit und ohne Berücksichtigung der Reihenfolge bestimmen.
 **Lehrstoff:**
 Bereich Algebra und Geometrie
-Rechnen in algebraischen Strukturen:
-Menge, Gruppe, Ring, Körper, Restklassen.
-Codierung und Chiffrierung:
-Algebraische und zahlentheoretische Grundlagen der Codierung und Chiffrierung; symmetrische und asymmetrische Verschlüsselung.
+Rechnen in algebraischen Strukturen: Menge, Gruppe, Ring, Körper, Restklassen.
+Codierung und Chiffrierung: Algebraische und zahlentheoretische Grundlagen der Codierung und Chiffrierung; symmetrische und asymmetrische Verschlüsselung.
 Bereich Matrizen und Stochastik
-Matrizen:
-Inverse Matrix, Matrizen als Operatoren von Abbildungen, homogene Koordinaten, Anwendungen aus der Fachtheorie.
-Kombinatorik:
-Permutationen, Kombinationen, Variationen.
+Matrizen: Inverse Matrix, Matrizen als Operatoren von Abbildungen, homogene Koordinaten, Anwendungen aus der Fachtheorie.
+Kombinatorik: Permutationen, Kombinationen, Variationen.
 V. Jahrgang – Kompetenzmodul 9:
 9. Semester:
 **Bildungs- und Lehraufgabe:**
@@ -18596,16 +18616,16 @@ Bereich Datenbankanwendungen
 - – standardisierte Datenbankschnittstellen installieren und konfigurieren, um aus gängigen Programmiersprachen mit einem Datenbanksystem kommunizieren zu können;
 - – die Einsatzgebiete von datenbankseitiger Programmierung evaluieren und solche Anwendungen entwickeln;
 - – Anwendungen mit Datenanbindung entwickeln.
-Bereich Informationssysteme und Contentmanagement
+Bereich Informationssysteme
 - – die Anforderungen und Klassifizierungen von Informationssystemen angeben;
-- – marktgängige Contentmanagementsysteme installieren und konfigurieren.
+- – Informationssysteme installieren und konfigurieren.
 Bereich Informationsmanagement
 - – Informationsschnittstellen implementieren;
 - – die wichtigsten Aspekte in Geschäftsbeziehungen zwischen Unternehmen, Anbietern und Endverbrauchern beschreiben.
 **Lehrstoff:**
 Bereich Datenbankanwendungen:
 Aufbau, genormte Datenbank-Schnittstellen, Installation, Konfiguration, Vergleich von Schnittstellen; Einsatzgebiete Stored Procedures, Trigger, Functions; Zugriff auf Daten aus gängigen Skript- und Programmiersprachen.
-Bereich Informationssysteme und Contentmanagement:
+Bereich Informationssysteme:
 Installation und Konfiguration, Beurteilung marktgängiger Systeme.
 Bereich Informationsmanagement:
 Betriebliche Informationssysteme: Informationsschnittstellen; Geschäftsprozesse: Beziehungen zwischen Anbietern und Endverbrauchern, Beziehungen zwischen Unternehmen.
@@ -18649,11 +18669,13 @@ Verfahren der Entscheidungsfindung und Optimierung.
 I. Jahrgang (1. und 2. Semester):
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
-Bereich Elektrotechnik und Elektronik für Informationstechnologie (in Verbindung mit den Bereichen Grundlegende physikalische Größen und ihre Messung sowie Physikalische Phänomene und Methoden des Pflichtgegenstandes Naturwissenschaften und in Verbindung mit dem Bereich Systemtechnik des Pflichtgegenstandes Computerpraktikum)
+Bereich Elektrotechnik und Elektronik für Informationstechnologie
+(in Verbindung mit den Bereichen Grundlegende physikalische Größen und ihre Messung sowie Physikalische Phänomene und Methoden des Pflichtgegenstandes Naturwissenschaften und in Verbindung mit dem Bereich Systemtechnik des Pflichtgegenstandes Computerpraktikum)
 - – die wichtigsten elektrotechnischen Grundgesetze sowie die elektrischen Größen und Einheiten erklären;
 - – einfache Gleichstromschaltungen erklären, berechnen, messen und die Messergebnisse bewerten;
 - – die wesentlichen Eigenschaften der passiven Bauelemente beschreiben und elektronische Grundschaltungen erklären.
-Bereich Grundlagen der Informatik (in Verbindung mit den Bereichen Zahlen und Maße sowie Algebra und Geometrie des Pflichtgegenstandes Angewandte Mathematik)
+Bereich Grundlagen der Informatik
+(in Verbindung mit den Bereichen Zahlen und Maße sowie Algebra und Geometrie des Pflichtgegenstandes Angewandte Mathematik)
 - – die in der Computertechnik verwendeten Zahlen- und Kodiersysteme beschreiben und einsetzen;
 - – die Grundlagen der Aussagenlogik beschreiben und einsetzen;
 - – Dokumente mit gängiger Anwendungssoftware erstellen, bearbeiten und lokale Dateisysteme sowie Netzwerkspeicher zur Ablage nutzen.
@@ -18666,10 +18688,12 @@ II. Jahrgang:
 3. Semester – Kompetenzmodul 3:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
-Bereich Elektrotechnik und Elektronik für Informationstechnologie (in Verbindung mit den Bereichen Grundlegende physikalische Größen und ihre Messung sowie Physikalische Phänomene und Methoden des Pflichtgegenstandes Naturwissenschaften und in Verbindung mit dem Bereich Systemtechnik des Pflichtgegenstandes Computerpraktikum)
+Bereich Elektrotechnik und Elektronik für Informationstechnologie
+(in Verbindung mit den Bereichen Grundlegende physikalische Größen und ihre Messung sowie Physikalische Phänomene und Methoden des Pflichtgegenstandes Naturwissenschaften und in Verbindung mit dem Bereich Systemtechnik des Pflichtgegenstandes Computerpraktikum)
 - – sequentielle Schaltungen der Digitaltechnik erklären und analysieren;
 - – Wechselstromschaltungen erklären, messen und die Messergebnisse bewerten.
-Bereich Grundlagen der Informatik (in Verbindung mit den Bereichen Zahlen und Maße sowie Algebra und Geometrie des Pflichtgegenstandes Angewandte Mathematik)
+Bereich Grundlagen der Informatik
+(in Verbindung mit den Bereichen Zahlen und Maße sowie Algebra und Geometrie des Pflichtgegenstandes Angewandte Mathematik)
 - – die Komponenten eines Computersystems und ihr Zusammenwirken beschreiben sowie die unterschiedlichen Anforderungen an Computersysteme erläutern und begründen sowie anforderungsgerechte Workstationhardware auswählen.
 Bereich Betriebssysteme
 - – Architekturen von Betriebssystemen und zugehörige Schichtenmodelle verstehen.
@@ -18683,12 +18707,14 @@ Konzepte moderner Betriebssysteme, Dateisysteme, einführende Übungen zur Insta
 4. Semester – Kompetenzmodul 4:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
-Bereich Elektrotechnik und Elektronik für Informationstechnologie (in Verbindung mit den Bereichen Grundlegende physikalische Größen und ihre Messung sowie Physikalische Phänomene und Methoden des Pflichtgegenstandes Naturwissenschaften)
+Bereich Elektrotechnik und Elektronik für Informationstechnologie
+(in Verbindung mit den Bereichen Grundlegende physikalische Größen und ihre Messung sowie Physikalische Phänomene und Methoden des Pflichtgegenstandes Naturwissenschaften)
 - – Grundlagen der Halbleitertechnik erläutern und deren Einsatz in Systemkomponenten analysieren;
 - – elektronische Grundschaltungen bewerten und analysieren.
-Bereich Grundlagen der Informatik (in Verbindung mit den Bereichen Zahlen und Maße sowie Algebra und Geometrie des Pflichtgegenstandes Angewandte Mathematik)
+Bereich Grundlagen der Informatik
+(in Verbindung mit den Bereichen Zahlen und Maße sowie Algebra und Geometrie des Pflichtgegenstandes Angewandte Mathematik)
 - – Technologie und Arbeitsweise von Bussystemen und Standardschnittstellen von Systemkomponenten beschreiben;
-Auswahlkriterien für Serverhardware erklären;
+- – Auswahlkriterien für Serverhardware erklären;
 - – den Aufbau und den Einsatz eines Mikroprozessors erläutern.
 Bereich Betriebssysteme
 - – systemübergreifenden Dateizugriff zwischen unterschiedlichen Betriebssystemen konfigurieren;
@@ -18704,7 +18730,8 @@ III. Jahrgang:
 5. Semester – Kompetenzmodul 5:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
-Bereich Elektrotechnik und Elektronik für Informationstechnologie (in Verbindung mit den Bereichen Grundlegende physikalische Größen und ihre Messung sowie Physikalische Phänomene und Methoden des Pflichtgegenstandes Naturwissenschaften)
+Bereich Elektrotechnik und Elektronik für Informationstechnologie
+(in Verbindung mit den Bereichen Grundlegende physikalische Größen und ihre Messung sowie Physikalische Phänomene und Methoden des Pflichtgegenstandes Naturwissenschaften)
 - – die Eigenschaften elektrischer und magnetischer Felder erläutern sowie diese Kenntnisse im Zusammenhang mit EMV-Problemen in der Informationstechnik anwenden;
 - – die wichtigsten elektrischen Schutzmaßnahmen beschreiben;
 - – die Grundlagen optoelektronischer Bauteile und der optischen Signalübertragung erklären.
@@ -18721,7 +18748,8 @@ Einführende Übungen zur Konfiguration, Bedienung und Wartung unterschiedlicher
 6. Semester – Kompetenzmodul 6:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
-Bereich Elektrotechnik und Elektronik für Informationstechnologie (in Verbindung mit den Bereichen Grundlegende physikalische Größen und ihre Messung sowie Physikalische Phänomene und Methoden des Pflichtgegenstandes Naturwissenschaften)
+Bereich Elektrotechnik und Elektronik für Informationstechnologie
+(in Verbindung mit den Bereichen Grundlegende physikalische Größen und ihre Messung sowie Physikalische Phänomene und Methoden des Pflichtgegenstandes Naturwissenschaften)
 - – das Betriebsverhalten von Analog-Digital- sowie Digital-Analog-Wandlern erklären und geeignete Typen auswählen;
 - – Verfahren zur Messung nichtelektrischer Größen erklären.
 Bereich Betriebssysteme
@@ -18739,18 +18767,16 @@ IV. Jahrgang:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
 Bereich Industrielle Informationstechnik
-- – den grundlegenden Aufbau und die Funktionsweise von Mikrocontrollersystemen beschreiben sowie diese zur Lösung technischer Aufgaben in typischen Anwendungen der industriellen Informationstechnik einsetzen;
-- – den Aufbau typischer industrieller Bussysteme beschreiben sowie die darin eingesetzten Technologien und Übertragungsverfahren einsetzen.
+- – den grundlegenden Aufbau und die Funktionsweise von Mikrocontrollersystemen beschreiben sowie diese zur Lösung technischer Aufgaben in typischen Anwendungen der industriellen Informationstechnik einsetzen.
 Bereich Systemintegration und Infrastruktur
 - – in Unternehmensnetzwerken ausfallsichere und redundante informationstechnische Systemarchitekturen mit unterschiedlichen Betriebssystemen realisieren;
-- – die für IT-Neuinstallationen und IT-Umstrukturierungen erforderliche Infrastruktur planen sowie deren vorschriftsgemäße Errichtung überwachen und dokumentieren;
-- – die für Netzwerkmanagement eingesetzten Dienste und Protokolle erläutern, Netzwerkmanagementsoftware installieren, konfigurieren und einsetzen und die dabei gewonnenen Daten auswerten und analysieren sowie Mechanismen zur Softwareverteilung implementieren.
+- – die für Netzwerkmanagement eingesetzten Dienste und Protokolle erläutern, Netzwerkmanagementsoftware installieren, konfigurieren und einsetzen und die dabei gewonnenen Daten auswerten und analysieren;
+- – den Aufbau von Verzeichnisdiensten erklären sowie verschiedene Einsatzzwecke beschreiben.
 Bereich Dezentrale Systeme
-- – Eigenschaften und Architekturen dezentraler Systeme sowie die Anforderungen an solche Systeme beschreiben und durch Verkoppeln dezentraler Systeme realisieren sowie Transaktionen in solchen Systemen durchführen;
-- – die in dokumentenbasierten und nachrichtenorientierten Systemen eingesetzten offenen Dokumentenformate und Auszeichnungssprachen erläutern.
+- – Eigenschaften und Architekturen dezentraler Systeme sowie die Anforderungen an solche Systeme beschreiben und durch Verkoppeln dezentraler Systeme realisieren sowie Transaktionen in solchen Systemen durchführen.
 **Lehrstoff:**
 Bereich Industrielle Informationstechnik:
-Aufbau und Funktionsweise von Systemen der Mikrocontrollertechnik, Entwicklung typischer Anwendungen; industrielle Feldbussysteme.
+Aufbau und Funktionsweise von Systemen der Mikrocontrollertechnik, Entwicklung typischer Anwendungen.
 Bereich Systemintegration und Infrastruktur:
 Errichtung bedarfsgerechter System- und Netzwerkarchitekturen; Integration verschiedener Betriebssysteme; Infrastrukturmanagement.
 Bereich Dezentrale Systeme:
@@ -18760,18 +18786,17 @@ Grundlagen dezentraler, dokumentenbasierter und nachrichtenorientierter Systeme.
 Die Schülerinnen und Schüler können im
 Bereich Industrielle Informationstechnik
 - – den grundlegenden Aufbau und die Funktionsweise von Systemen der Prozessdatenverarbeitung und Prozessvisualisierung beschreiben sowie diese zur Lösung technischer Aufgaben in typischen Anwendungen der industriellen Informationstechnik einsetzen;
-- – die zur Prozessdatenverarbeitung und Prozessvisualisierung in industriellen Prozessen erforderliche IT-Infrastruktur planen und handhaben sowie deren Dokumentation und Überwachung durchführen.
+- – den Aufbau typischer industrieller Bussysteme beschreiben sowie die darin eingesetzten Technologien und Übertragungsverfahren einsetzen.
 Bereich Systemintegration und Infrastruktur
 - – in Unternehmensnetzwerken Verzeichnisdienste planen und implementieren sowie Software für die Automatisierung von wiederkehrenden Operationen in Verzeichnisdiensten entwickeln;
 - – unterschiedliche Kommunikationstechnologien erläutern sowie geeignete Informations- und Kommunikationsdienste installieren, konfigurieren und warten.
 Bereich Dezentrale Systeme
-- – die in dokumentenbasierten Systemen eingesetzten offenen Dokumentenformate und Auszeichnungssprachen zur Realisierung solcher Systeme einsetzen;
 - – Programmiertechniken in verteilten Systemen zur Realisierung von entfernten Prozeduren und Methoden anwenden sowie webbasierte und mobile Dienste, Namensdienste und Messaging-Dienste in solchen Systemen implementieren;
 - – den Datenbankentwurf in verteilten Systemen durchführen und zur dynamischen Generierung von Inhalten einsetzten;
 - – ausfallsichere replizierte Datenbanksysteme installieren und warten.
 **Lehrstoff:**
 Bereich Industrielle Informationstechnik:
-Aufbau und Funktionsweise von Systemen der Prozessdatenerfassung und -verarbeitung, Entwicklung typischer Anwendungen; Prozessdatenverarbeitung; Prozessvisualisierung, Prozesskommunikation.
+Aufbau und Funktionsweise von Systemen der Prozessdatenerfassung und -verarbeitung, Entwicklung typischer Anwendungen; Prozessdatenverarbeitung; Prozessvisualisierung, Prozesskommunikation; industrielle Feldbussysteme.
 Bereich Systemintegration und Infrastruktur:
 Implementierung und Betreuung von Verzeichnisdiensten; Einrichten von Informations- und Kommunikationsdiensten.
 Bereich Dezentrale Systeme:
@@ -18781,17 +18806,16 @@ V. Jahrgang – Kompetenzmodul 9:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
 Bereich Industrielle Informationstechnik
-- – ihre Kenntnisse der Mikrocontrollertechnik erfolgreich zur Realisierung auch netzwerk- und echtzeitfähiger Systeme im industriellen Umfeld einsetzen sowie geeignete Mechanismen zur Prozesskommunikation in solchen Systemen implementieren.
+- – ihre Kenntnisse der Mikrocontrollertechnik erfolgreich zur Realisierung auch netzwerk- und echtzeitfähiger Systeme im industriellen Umfeld einsetzen.
 Bereich Systemintegration und Infrastruktur
-- – Sicherheitskonzepte für die unternehmensinterne und unternehmensübergreifende Kommunikation umsetzen;
-- – Fernwartungstechniken beschreiben und diese im Unternehmen geeignet einsetzen.
+- – Sicherheitskonzepte für die unternehmensinterne und unternehmensübergreifende Kommunikation umsetzen.
 Bereich Dezentrale Systeme
 - – Sicherheitskonzepte für verteilte Systeme entwickeln und unter Einsatz verteilter und redundanter Dateisysteme umsetzen.
 **Lehrstoff:**
 Bereich Industrielle Informationstechnik:
 Vertiefung der Mikrocontrollertechnik, Entwicklung und Implementierung von Systemen für spezifische Anforderungen.
 Bereich Systemintegration und Infrastruktur:
-Firewall-Architekturen, Implementierung von Firewalls, VPN-Realisierungen; Backupstrategien und deren Handhabung; Fernwartung.
+Firewall-Architekturen, Implementierung von Firewalls; Backupstrategien und deren Handhabung.
 Bereich Dezentrale Systeme:
 Nebenläufigkeit, Synchronisation, verteilte Dateisysteme.
 10. Semester:
@@ -18810,85 +18834,345 @@ Bereich Systemintegration und Infrastruktur:
 Virtualisierung.
 Bereich Dezentrale Systeme:
 Replikation.
-**5. MEDIENTECHNIK**
+**5.1. CLOUD COMPUTING UND INDUSTRIELLE TECHNOLOGIEN**
+IV. Jahrgang:
+7. Semester – Kompetenzmodul 7:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Industrielle Informationstechnik
+- – hardwarenahe Programmiersprachen für typische Anwendungen von Embedded Systems einsetzen sowie die Grundstrukturen und Schnittstellen von Embedded Systems erläutern und einfache Anwendungen damit erstellen;
+- – notwendige Sicherheitsvorschriften erläutern und befolgen sowie Anwendungen, Komponenten und Funktionen von industriellen Systemen beschreiben.
+Bereich Systemintegration und Infrastruktur
+- – die verschiedenen Ausfallsicherheitsklassen beschreiben und in konkreten Szenarien bestimmen sowie den Unterschied zwischen Ausfallsicherheit und Lastverteilung charakterisieren; einfache Ausfallsicherheit realisieren;
+- – einen Verzeichnisdienst installieren, darin Daten anlegen und verwalten sowie Berechtigungen setzen und den Verzeichnisdienst zur Authentifikation einsetzen;
+- – lokales und verteiltes Containermanagement erklären und umsetzen;
+- – automatisch Software auf mehreren vergleichbaren Systemen installieren.
+Bereich Dezentrale Systeme
+- – die Eigenschaften und Architekturen dezentraler Systeme sowie die Anforderungen an solche Systeme beschreiben und Ansätze zur Integration von dezentralen Systemen erläutern;
+- – ein nachrichtenorientiertes Middleware System erklären und umsetzen.
+Bereich Machine Learning
+- – Datenanalyse- und Visualisierungssoftware anwenden;
+- – Daten durch Regression modellieren.
+**Lehrstoff:**
+Bereich Industrielle Informationstechnik:
+Aufbau und Funktionsweise von Systemen der Mikrocontrollertechnik; Entwicklungstools und Bibliotheken; Hardwarekomponenten, Hardwareschnittstellen, Interrupts.
+Sicherheitsvorschriften; Robotertypen, Bewegungsbereiche, Betriebsparameter.
+Bereich Systemintegration und Infrastruktur:
+Ausfallsicherheitsklassen, Lastverteilung, Container, Provisionierung; Verzeichnisdienste.
+Bereich Dezentrale Systeme:
+Grundlagen dezentraler, dokumentenbasierter und nachrichtenorientierter Systeme.
+Bereich Machine Learning:
+Datenanalyse- und Visualisierungssoftware; Methoden der Regression; explorative Datenanalyse mithilfe von Visualisierungen.
+8. Semester – Kompetenzmodul 8:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Industrielle Informationstechnik
+- – Sensordaten aufnehmen, aufarbeiten und über gängige industrielle Kommunikationssysteme zur Verfügung stellen;
+- – externe Signale in Roboterprogrammen oder Embedded Systems verarbeiten und Signale an externe Systeme weitergeben sowie geeignete Kommunikations-Schnittstellen auswählen.
+Bereich Systemintegration und Infrastruktur
+- – geeignete unternehmensweite Kommunikationsmittel beschreiben, vergleichen, installieren und betreiben und die für Voice over IP benötigten Standards und Protokolle beschreiben sowie geeignete Implementierungen installieren und betreiben;
+- – unterschiedliche Zugriffskontrollmechanismen für Systeme vergleichen und Systeme damit geeignet absichern sowie verschiedene Firewall-Typen beschreiben und geeignete Systeme in einer Topologie an geeigneter Stelle einsetzen, konfigurieren und betreiben.
+Bereich Dezentrale Systeme
+- – in dokumentenbasierten dezentralen Systemen eingesetzte offene Dokumentenformate und Auszeichnungssprachen zur Realisierung solcher Systeme einsetzen und ein dokumentorientiertes Middleware Systemen konzipieren und implementieren.
+Bereich Machine Learning
+- – Problemstellungen des Supervised Learning erklären;
+- – Grundlegende Konzepte anhand von Modellen erklären und anwenden.
+**Lehrstoff:**
+Bereich Industrielle Informationstechnik:
+Prozessdatenverarbeitung; Prozessvisualisierung, Prozesskommunikation; Netzwerktechnologien und Übertragungsverfahren für Embedded Systems, Sensoren und Aktoren.
+Bereich Systemintegration und Infrastruktur:
+Einrichten von Informations- und Kommunikationsdiensten; Voice over IP; Firewall.
+Bereich Dezentrale Systeme:
+Implementierung dokumentenbasierter und nachrichtenorientierter Systeme, Middleware für webbasierte Anwendungen.
+Bereich Data-Science:
+Problemstellungen des Supervised Learning; Methoden der Klassifikation; Machine Learning Modelle.
+V. Jahrgang – Kompetenzmodul 9:
+9. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Industrielle Informationstechnik
+- – Prozessdaten in heterogenen Systemen informationstechnisch aufbereiten sowie Visualisierungen für Prozessdaten erstellen und diese zur Anlagensteuerung einsetzen;
+- – Unterschiede zwischen Hochsprachenprogrammierung und industrieller Programmierung erklären sowie industrielle Programmiermethoden für einfache Aufgaben einsetzen.
+Bereich Systemintegration und Infrastruktur
+- – Fernwartungstechniken beschreiben und diese im Unternehmen geeignet einsetzen;
+- – verschiedene Ansätze für Cloud Computing erklären und konkrete Implementierungen vergleichen sowie in einer Cloud-Umgebung eigene Dienste anbieten und betreiben;
+- – die Unterschiede von netzwerkbasierten Speicherlösungen charakterisieren sowie die verschiedenen Technologien erklären und entsprechende Systeme in Betriebssysteme einbinden.
+Bereich Dezentrale Systeme
+- – Grundlagen der serviceorientierten Architektur erläutern und anhand von bestimmten Anforderungen ein Webservice umsetzen;
+- – zentrale und verteilte Speicherkonzepte erläutern und einsetzen;
+- – in dezentralen Systemen die Prinzipien der Transaktionsverwaltung zur Konsistenzwahrung anwenden;
+- – Methoden zur Lastverteilung auf Applikationsebene implementieren.
+Bereich Machine Learning
+- – Neuronale Netzwerke in gängigen Frameworks modellieren.
+**Lehrstoff:**
+Bereich Industrielle Informationstechnik:
+Vertiefung der Mikrocontrollertechnik, Entwicklung und Implementierung von Systemen für spezifische Anforderungen; Signale in industriellen Steuerungen logisch verknüpfen.
+Bereich Systemintegration und Infrastruktur:
+VPN-Realisierungen; Cloud-Computing; Network Storage, verteilte Dateisysteme; Backupstrategien.
+Bereich Dezentrale Systeme:
+serviceorientierte Architekturen, Microservices; Partitionierung und Allokation in verteilten Datastores; zentrale und cloudbasierte Storagekonzepte; Transaktionsprotokolle und -konflikte; Load-Balancing-Methoden.
+Bereich Machine Learning:
+Neuronale Netze.
+10. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Industrielle Informationstechnik
+- – Anforderungsanalysen für zeitkritische Systeme;
+- – Mechanismen zur Prozesskommunikation und -visualisierung in industriellen Systemen implementieren;
+- – mehrere Handhabungssysteme oder Embedded Systems zu automatisierten Prozessen kombinieren und mit Hilfe von gegebenen Informationssystemen steuern.
+Bereich Systemintegration und Infrastruktur
+- – in einer Cloud Dienste automatisch deployen, skalieren und überwachen;
+- – für konkrete Szenarien geeignete Volumenmanagement Konzepte vorschlagen und diese implementieren.
+Bereich Dezentrale Systeme
+- – ausfallsichere replizierte Datenmanagementsysteme und dezentrale Systeme entwerfen, installieren und warten.
+Bereich Machine Learning
+- – Methoden des maschinellen Lernens und der statistischen Datenanalyse im Rahmen aktueller Anwendungsgebiete umsetzen.
+**Lehrstoff:**
+Bereich Industrielle Informationstechnik:
+Vertiefung der Prozessdatenerfassungstechnik, Implementierung von Systemen für spezifische Anforderungen; Echtzeitsysteme; Sicherheitslevel in der Hardwareprogrammierung; Industriebusse; Übergeordnete Steuerungen.
+Bereich Systemintegration und Infrastruktur:
+Cloud-Computing, Container, Volumenmanagement.
+Bereich Dezentrale Systeme:
+Replikation; ausfallsichere dezentrale Systeme mit hoher Skalierbarkeit; Offline-Szenarien; asynchrone Datenhaltung; Konsistenzprotokolle.
+Bereich Machine Learning:
+Grundlagen des unsupervised Learning, statistische Datenanalyse.
+**5.2. DATA SCIENCE**
+IV. Jahrgang:
+7. Semester – Kompetenzmodul 7:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Dezentrale Systeme
+- – die Anforderungen der Programmierung von heterogenen Prozessoren beschreiben und einfache Algorithmen für generische Prozessoren entwickeln.
+Bereich Data Science
+- – Anwendungen von maschinellem Lernen und statistischen Methoden zur Datenanalyse identifizieren und erläutern;
+- – explorative Datenanalyse durchführen;
+- – Daten durch Regression modellieren.
+**Lehrstoff:**
+Bereich Dezentrale Systeme
+GPGPU, OpenCL.
+Bereich Data Science:
+Einführung in Datenanalyse- und Visualisierungssoftware.
+Datentypen und passende Schätzer; explorative Datenanalyse mithilfe von Visualisierungen.
+Methoden der Regression; Qualitätsmaße für Modelle, graphisch basierte Methoden des maschinellen Lernens.
+8. Semester – Kompetenzmodul 8:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Dezentrale Systeme
+- – die Anforderungen der Programmierung von verteilten Systemen beschreiben und einfache Algorithmen für generische Prozessoren und Multiprozessorsysteme entwickeln.
+Bereich Data Science
+- – Qualitätsüberprüfung und Prozessteuerung anwenden sowie Visualisierungen als Werkzeug zur quantitativen und qualitativen Fehlerdarstellung verwenden;
+- – Probleme der Modellanpassung erklären und erkennen;
+- – Klassifikationsalgorithmen erklären und anwenden;
+- – Methoden zur Dimensionsreduktion erläutern und anwenden.
+**Lehrstoff:**
+Bereich Dezentrale Systeme
+Verteilte Systeme, GPGPU, OpenCL.
+Bereich Data Science:
+Schätzer und Fehlerintervalle; Datenanalyse oder maschinelle Lernprozesse; Trainings- und Testdatensätze, Schätzungen und Prädiktionen, Qualitätsprüfung von Algorithmen, Probleme der Modellanpassung; Konzept von supervised und unsupervised Learning; Konzepte von Distanzmaßen; Methoden der Klassifikation.
+Fluch der Dimensionalität; Hauptkomponentenanalyse, Faktorenanalyse.
+V. Jahrgang – Kompetenzmodul 9:
+9. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Dezentrale Systeme
+- – komplexe Algorithmen für generische Prozessoren und Multiprozessorsysteme entwickeln.
+Bereich Data Science
+- – Hierarchische und Nicht-hierarchische Modelle anpassen;
+- – Graphenbasierte Modelle und Netzwerke visualisieren.
+**Lehrstoff:**
+Bereich Dezentrale Systeme
+Verteilte Systeme, GPGPU, OpenCL.
+Bereich Data Science:
+struktureller Aufbau von hierarchischen Modellen.
+Neuronale Netze.
+Visualisierung von graphenbasierten Netzwerken und Modellen.
+10. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Dezentrale Systeme
+- – komplexe Algorithmen für generische Prozessoren und Multiprozessorsysteme entwickeln.
+Bereich Data Science
+- – die Abläufe von Methoden des maschinellen Lernens und der statistischen Datenanalyse im Rahmen aktueller Anwendungsgebiete umsetzen.
+**Lehrstoff:**
+Bereich Dezentrale Systeme
+Verteilte Systeme, GPGPU, OpenCL.
+Bereich Data Science:
+Verteilungsbasierte Schätzung, Mischmodelle und Mischverteilungen, Zeitreihen.
+**5.3. IT-SECURITY**
+IV. Jahrgang:
+7. Semester – Kompetenzmodul 7:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Systemintegration und Infrastruktur
+- – in Unternehmensnetzwerken ausfallsichere informationstechnische Systemarchitekturen realisieren;
+- – einfache Ausfallsicherheit realisieren und überwachen.
+Bereich IT-Security
+- – Angriffsvektoren auf verbreitete Hardware-, Software- und Netzwerkebene identifizieren;
+- – die typischen verschiedenen Phasen zielgerichteter Angriffe sowie die grundlegenden Verteidigungsmaßnahmen dagegen benennen und erklären.
+Bereich Kryptographie
+- – die Grundlagen von gängigen Kryptosystemen erklären;
+- – gängige Verschlüsselungsmethoden zur Absicherung von Kommunikations- und Datenservices anwenden.
+**Lehrstoff:**
+Bereich Systemintegration und Infrastruktur:
+Ausfallsicherheit.
+Bereich IT-Security:
+Memory Corruptions, OWASP Top Ten.
+Persistent Threats, Cyber Kill Chain, Defense in Depth.
+Bereich Kryptographie:
+X.509-Zertifikate, Transport Layer Security
+8. Semester – Kompetenzmodul 8:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Systemintegration und Infrastruktur
+- – Verzeichnisdienste implementieren und zur Authentifikation einsetzen;
+- – unterschiedliche Zugriffskontrollmechanismen vergleichen und Systeme damit geeignet absichern.
+Bereich IT-Security
+- – Prinzipien von Penetrationstests erläutern und im rechtlichen Rahmen entsprechende Angriffe durchführen;
+- – Systeme und deren Schnittstellen gegen Angriffe schützen und härten.
+Bereich Kryptographie
+- – die Grundlagen kryptographischer Systeme erklären, geeignete Systeme für Anwendungsfälle auswählen und die Entscheidung argumentieren sowie bekannte Schwachstellen in Kryptosystemen erklären.
+**Lehrstoff:**
+Bereich Systemintegration und Infrastruktur:
+Single Sign On, Kerberos.
+Bereich IT-Security:
+Permission-to-Attack, Responsible Disclosure, Data-Privacy, Exploit Frameworks.
+Mandatory-Access-Control, Trusted-Platform; IDS, IPS; Datenintegrität; Fuzzing.
+Bereich Kryptographie
+Layer-Security, Einsatz von Kryptographie-Libraries.
+Zufallszahlen, Public/Private Kryptographie, Block-Cipher-Modes, Forward-Security, Diffie-Hellman-Schlüsseltausch, Key Derivation Functions.
+V. Jahrgang – Kompetenzmodul 9:
+9. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Industrielle Informationstechnik
+- – Embedded Systems für netzwerkfähige Systeme einsetzen und geeignet absichern.
+Bereich Systemintegration und Infrastruktur
+- – Sicherheitskonzepte für die unternehmensinterne und unternehmensübergreifende Kommunikation umsetzen;
+- – Fernwartungstechniken beschreiben und diese im Unternehmen geeignet einsetzen.
+Bereich IT-Security
+- – Angriffe erkennen und aktiv abwehren sowie angegriffene Systeme systematisch analysieren;
+- – Werkzeuge zur automatisierten Sicherheitsüberprüfung und Angriffsanalyse von Hard- und Softwaresystemen einsetzen.
+**Lehrstoff:**
+Bereich Industrielle Informationstechnik:
+IoT.
+Bereich Systemintegration und Infrastruktur:
+Fernwartung.
+Bereich IT-Security:
+automatische Logfile-Analyse, Forensik, Incident-Response, Reverse-Engineering; Speicheranalyse; Analyse von Festplattenabbildern.
+Vulnerability-Scanner.
+10. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Industrielle Informationstechnik
+Embedded Systems für netzwerk- und echtzeitfähige Systeme einsetzen und geeignet absichern.
+Bereich Systemintegration und Infrastruktur
+Virtualisierungstechniken geeignet absichern;
+Cloud-Dienste automatisch deployen und absichern.
+Bereich IT-Security
+mit Frameworks Sicherheitskonzepte in dezentralen Systemen umsetzen und entsprechende Lösungen implementieren;
+Sicherheitsmanagement und Sicherheitsprozesse erklären und einsetzen.
+**Lehrstoff:**
+Bereich Industrielle Informationstechnik:
+IoT.
+Bereich Systemintegration und Infrastruktur:
+Virtualisierung; Cloud-Computing.
+Bereich IT-Security:
+Informationssicherheitsmanagement, Sicherheitsprozesse, Risikomanagement. CIS Controls.
+**6. MEDIENTECHNIK**
 I. Jahrgang (1. und 2. Semester):
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
-Bereich Informationsdarstellung im Internet
-- – eine HTML-Seite nach rein semantischen Grundlagen erstellen;
-- – bei HTML-Seiten streng zwischen Struktur, Formatierung und Inhalt unterscheiden sowie diese auch erstellen.
-Bereich Grafik- und Animationsformate
-- – aus Pixel- und Vektorgrafiken 2D-Animationen erstellen;
-- – pixel- und vektorbasierende Grafiken erstellen und bearbeiten.
+Bereich Webentwicklung
+- – Webseiten nach semantischen Grundlagen erstellen und Medienassets einbinden;
+- – bei Webseiten zwischen Struktur, Formatierung und Inhalt unterscheiden.
+Bereich Grafik und Gestaltung
+- – Gestaltungsregeln für Webauftritte anwenden;
+- – grafische Inhalte erstellen und mediengerecht anpassen.
 **Lehrstoff:**
-Bereich Informationsdarstellung im Internet:
+Bereich Webentwicklung:
 Auszeichnungs- und Formatierungssprachen.
-Bereich Grafik- und Animationsformate:
-Animation; Text-, Bild-, Audio- und Videoformate im Web.
+Bereich Grafik und Gestaltung:
+Gestaltungsgrundregeln für Webauftritte, grundlegende Methoden der Bildbearbeitung, Bildschirmtypographie.
 II. Jahrgang:
 3. Semester – Kompetenzmodul 3:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
-Bereich Clientseitige Skriptingsprachen und Frameworks
-- – ereignisgesteuerte HTML-Seiten mit einer Skriptsprache erstellen;
-- – HTML-Formulare entwerfen und eine geeignete Methode zur Übermittlung von Web- Formularen auswählen.
-Bereich Internet- und Multimedia-Anwendungen
-- – ein Konzept zur multimedialen Aufbereitung eines Themas entwickeln;
-- – geeignete Software zur Erstellung von Web- und multimedialen Projekten einsetzen;
-- – unterschiedliche Medienassets in Webseiten einbinden.
+Bereich Webentwicklung
+- – ereignisgesteuerte Webseiten mit einer Skriptsprache erstellen;
+- – Frameworks zur Frontendgestaltung verwenden.
+Bereich Medienproduktionen
+- – Geräte für visuelle Aufzeichnungen bedienen und Aufnahmen bearbeiten;
+- – geeignete Bildformate anwendungsbezogen einsetzen.
+Bereich Grafik und Gestaltung
+- – die Grundlagen der visuellen Wahrnehmung und der Dramaturgie erklären;
+- – gestalterische Grundregeln erklären und in Skizzen umsetzen;
+- – die Grundlagen der Benutzererfahrung, Bedienbarkeit und Zugänglichkeit erklären.
 **Lehrstoff:**
-Bereich Clientseitige Skriptingsprachen und Frameworks:
-Clientseitige Skriptsprachen, HTML-Formularelemente.
-Bereich Internet- und Multimedia-Anwendungen:
-Standardsoftware für Multimedia-Anwendungen, multimediale Aufbereitung und Präsentation eines Themas.
+Bereich Webentwicklung:
+Clientseitige Skriptsprachen, Frontend-Frameworks.
+Bereich Medienproduktionen:
+Visuelle Aufnahmegeräte, nicht manipulative Bildbearbeitung, Bildformate.
+Bereich Grafik und Gestaltung:
+Licht- und visuelle Wahrnehmung, Dramaturgie, Gestalterische Grundregeln, Skizzen, User Interface Design.
 4. Semester – Kompetenzmodul 4:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
-Bereich Grundlagen der akustischen und visuellen Wahrnehmung
-- – die Begriffe der Psychoakustik und deren Wirkungsweise verstehen;
-- – die Eigenschaften der visuellen Wahrnehmung erklären;
-- – die typografischen Grundlagen und die Grundlagen der Farbenlehre anwenden.
-Bereich Multimediahardware
-- – verschiedene Ein- und Ausgabegeräte für audiovisuelle Anwendungen und deren Eigenschaften beschreiben;
-- – Geräte zur Bildaufnahme bedienen;
-- – einfache Audio- und Videoaufnahmen durchführen;
-- – geeignete Peripheriegeräte im audiovisuellen Bereich auswählen.
+Bereich Webentwicklung
+- – kleine Webauftritte mit Hilfe einfacher Backend-Systeme erstellen;
+- – Frameworks zur Frontendgestaltung auswählen und einsetzen.
+Bereich Medienproduktionen
+- – Audio- und Videoaufnahmen durchführen und mit einfachen Hilfsmitteln bearbeiten;
+- – Web- und multimediale Projekte umsetzen.
+Bereich Grafik und Gestaltung
+- – die Grundlagen der akustischen Wahrnehmung und des Storytellings erklären;
+- – gestalterische Grundregeln in Skizzen und Illustrationen umsetzen;
+- – User Interfaces für unterschiedliche Endgeräte gestalten.
 **Lehrstoff:**
-Bereich Grundlagen der akustischen und visuellen Wahrnehmung:
-Schall, Psychoakustik, Licht- und visuelle Wahrnehmung, Farbpsychologie.
-Bereich Multimediahardware:
-Computer und Peripherie, digitale Bild-, Video- und Kameratechnik, Audiotechnik, Druckverfahren, Visualisierungstechnik, Leistungsmerkmale, Bedienung und Installation.
+Bereich Webentwicklung:
+Content Management Systeme, Backend-Systeme, Frontend-Frameworks.
+Bereich Medienproduktionen:
+Audio- und Video Equipment, Filmschnitt, Audio- und Videoformate, Aufbereitung und projektmäßige Umsetzung eines Themas.
+Bereich Grafik und Gestaltung:
+Schall, Storytelling, Skizzen, Illustrationen, Grafikformate, Responsive Webdesign.
 III. Jahrgang:
 5. Semester – Kompetenzmodul 5:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
-Bereich Farbmodelle und Medienformate
-- – die gängigen Komprimierungsverfahren und Komprimierungsmethoden einsetzen;
-- – Foto-, Video- und Audiomaterial in einem für den Anwendungszweck geeigneten Format speichern;
-- – gängige Farbmodelle beschreiben und diese mittels Farbmanagement anwenden;
-- – Grundbegriffe und Konzepte des Desktop Publishing sowie der Drucktechnik erklären und beschreiben.
-Bereich Grafische Benutzerschnittstellen und Userinterfacedesign
-- – die Bedeutung barrierefreier Benutzerschnittstellen erklären;
-- – die Eigenschaften mobiler Geräte und deren Bedeutung einschätzen;
-- – geeignete Methoden zur Optimierung der Benutzerinteraktion anwenden;
-- – unter Berücksichtigung der spezifischen Eigenschaften verschiedener Ausgabegeräte Anwendungen zur Verfügung stellen;
-- – eigene gestalterische Vorstellungen benutzerorientiert umsetzen.
+Bereich Webentwicklung
+- – multimediale Webauftritte realisieren.
+Bereich Medienproduktionen
+- – Methoden des Storytellings anwenden;
+- – den Aufbau und die Funktionsweise von audiovisuellen Aufnahmegeräten erklären;
+- – audiovisuelle Aufnahmen durchführen und vorgabenorientiert bearbeiten.
+Bereich Grafik und Gestaltung
+- – die grundlegenden Eigenschaften von Farbmodellen, Farbräumen und Ausgabeformaten beschreiben;
+- – grafische Elemente für verschiedene Anwendungen entwerfen und in eigene Layouts integrieren.
 **Lehrstoff:**
-Bereich Farbmodelle und Medienformate:
-Datenformate, verlustfreie Komprimierung, verlustbehaftete Komprimierung, Druckverfahren; Kalibrierung von Ein- und Ausgabegeräten.
-Bereich Grafische Benutzerschnittstellen und Userinterfacedesign:
-Softwareergonomie, Benutzerinteraktion, Usability, GUI.
+Bereich Webentwicklung:
+Webauftritte.
+Bereich Medienproduktionen:
+Dramaturgie, Bild- und Tontechnik, Kalibrierung von Ein- und Ausgabegeräten, Video-, Audio- und Fotobearbeitung
+Bereich Grafik und Gestaltung:
+Farbmodelle, Farbräume, Ausgabeformate
 6. Semester – Kompetenzmodul 6:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
-Bereich Medienbearbeitung
-- – Vektor- und Pixelgrafiken mit geeigneter Software erstellen;
-- – geeignete Werkzeuge zur Bearbeitung vom Foto-, Audio- und Videodateien sowie zur Produktionsplanung einsetzen;
-- – das Medienrohmaterial analysieren und adäquate Manipulationstechniken anwenden.
+Bereich Webentwicklung
+- – multimediale Webauftritte unter Berücksichtigung der Benutzererfahrung realisieren.
+Bereich Medienproduktionen
+- – typische Phasen, Abläufe und Rollen bei Medienproduktionen beschreiben und eigene Produktionen strukturieren;
+- – einzelne Teilbereiche einer Medienproduktion realisieren.
+Bereich Grafik und Gestaltung
+- – Farbmanagement einsetzen und unterschiedliche Ausgabeverfahren erklären;
+- – Layouts für verschiedene Anwendungen umsetzen.
 **Lehrstoff:**
-Bereich Medienbearbeitung:
-Bild-, Ton- und Videobearbeitung bzw. Optimierung, Funktionen von Produktplanungssystemen.
-**6. NETZWERKTECHNIK**
+Bereich Webentwicklung:
+Content Management Systeme, Backend-Systeme, UI/UX Design.
+Bereich Medienproduktionen:
+Medienplanung- und Konzeption, Phasen, Abläufe und Rollen von Medienproduktionen, audiovisuelle Medienproduktionen.
+Bereich Grafik und Gestaltung:
+Farbmanagement, Ausgabeverfahren, Druckverfahren, Layout-Entwurf, Desktop Publishing.
+**7. NETZWERKTECHNIK**
 I. Jahrgang (1. und 2. Semester):
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
@@ -18970,7 +19254,7 @@ Vertiefende Übungen zu Switching und Routing.
 Die Schülerinnen und Schüler können im
 Bereich Übertragungsmedien und Netztopologien
 - – eine Kaufentscheidung für aktive Netzwerkkomponenten treffen;
-- – eine komplexe WLAN basierende Infrastruktur erstellen.
+- – eine WLAN basierende Infrastruktur erstellen.
 Bereich Switching und Routing
 - – ein SOHO-Netzwerk installieren;
 - – Switching- und Routingkonzepte in SOHO-Netzwerken umsetzen.
@@ -18979,7 +19263,7 @@ Bereich Übertragungsmedien und Netztopologien:
 WLAN-Implementierungen in SOHO-Netzen unter Berücksichtigung von Sicherheitsaspekten.
 Bereich Switching und Routing:
 Weiterführende Übungen zu Switching und Routing.
-**7. IT-SICHERHEIT**
+**8. IT-SICHERHEIT**
 I. Jahrgang (1. und 2. Semester):
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
@@ -19031,7 +19315,44 @@ Bereich Grundlagen der IT-Sicherheit:
 Begriffe der Kryptographie, Grundlagen der Verschlüsselung und des Hashing.
 Bereich Methoden und Verfahren der IT-Sicherheit:
 Anwendungen härten, Zugriffsprotokolle, Werkzeuge zur Verschlüsselung, Schadsoftwareschutz, Werkzeuge der Netzwerksicherheit.
-**8. COMPUTERPRAKTIKUM**
+III. Jahrgang:
+5. Semester – Kompetenzmodul 5:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Grundlagen der IT-Sicherheit
+- – rechtliche Grundlagen der Informationssicherheit erklären;
+- – Strategien zur Vermeidung von Datenlecks entwickeln.
+Bereich Methoden und Verfahren der IT-Sicherheit
+- – Benutzerverwaltung einrichten, Zugriffsmechanismen konfigurieren;
+- – Datenspeicherung einrichten.
+Bereich Netzwerksicherheit
+- – einfache Angriffsvektoren in Netzwerken erkennen.
+**Lehrstoff:**
+Bereich Grundlagen der IT-Sicherheit:
+Rechtliche Grundlagen im nationalen Recht, Datenschutzgrundverordnung.
+Bereich Methoden und Verfahren der IT-Sicherheit:
+User Management und Gruppen, Zugriffsschutz und Berechtigungen.
+Bereich Netzwerksicherheit:
+Erkennen einfacher Angriffe im Netzwerk.
+6. Semester – Kompetenzmodul 6:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Grundlagen der IT-Sicherheit
+- – Technische und rechtliche Grundlagen der IT-Sicherheit interpretieren;
+- – Verschiedene Angriffsmethoden und Maßnahmen zur Absicherung benennen und erklären.
+Bereich Methoden und Verfahren der IT-Sicherheit
+- – die Sicherheit eines Systems erhöhen.
+Bereich Netzwerksicherheit
+- – auf Netzwerkgeräte zielende Angriffe abwehren;
+- – Firewalls einrichten und absichern.
+**Lehrstoff:**
+Bereich Grundlagen der IT-Sicherheit:
+Dokumentation, Vulnerability, Security Audits.
+Bereich Methoden und Verfahren der IT-Sicherheit:
+Gerätehärtung; Backups.
+Bereich Netzwerksicherheit:
+Abwehr von Angriffen auf IT-Infrastruktur; Firewalls.
+**9. COMPUTERPRAKTIKUM**
 **Bildungs- und Lehraufgabe aller Bereiche:**
 Die Schülerinnen und Schüler können
 - – die im jeweiligen Bereich gebräuchlichen Werk- und Hilfsstoffe sowie die Arbeitsmethoden gemäß den einschlägigen Regelwerken erläutern;
@@ -19090,7 +19411,7 @@ Siehe den gleichnamigen Pflichtgegenstand in Abschnitt B.
 **1.2 INFORMATIONSTECHNISCHE PROJEKTE**
 Siehe den gleichnamigen Pflichtgegenstand in Abschnitt B.
 **1.3 INFORMATIONSSYSTEME**
-Siehe alle Bereiche im 5. und 6. Semester, im 7. Semester die Bereiche „Abfragesprachen“ und „Administration von Datenbanksystemen“, im 8. Semester die Bereiche „Datenbankanwendungen“ und „Informationssysteme und Contentmanagement“, im 9. Semester die Bereiche „Eigenschaften und Architekturen von Datenbanksystemen“ und „Datenmodelle“ und im 10. Semester den Bereich „Integration von Informationssystemen“ im gleichnamigen Pflichtgegenstand in Abschnitt B.
+Siehe alle Bereiche im 5. und 6. Semester, im 7. Semester die Bereiche „Abfragesprachen“ und „Administration von Datenbanksystemen“, im 8. Semester die Bereiche „Datenbankanwendungen“ und „Informationssysteme“, im 9. Semester die Bereiche „Eigenschaften und Architekturen von Datenbanksystemen“ und „Datenmodelle“ und im 10. Semester den Bereich „Integration von Informationssystemen“ im gleichnamigen Pflichtgegenstand in Abschnitt B.
 **1.4 SYSTEMTECHNIK**
 Siehe die Bereiche „Elektrotechnik und Elektronik für Informationstechnologie“, „Grundlagen der Informatik“ und „Betriebssysteme“ im gleichnamigen Pflichtgegenstand in Abschnitt B.
 **1.5 MEDIENTECHNIK**
@@ -19107,10 +19428,6 @@ Bereich Vertiefende Switching- und Routingkonzepte
 Bereich Kommunikationsnetze
 - – gebräuchliche Telekommunikationsdienste für die Datenübertragung angeben und Anforderungen an diese Dienste charakterisieren;
 - – ein Fallbeispiel eines Telekommunikationsnetzes implementieren und Qualitäts- und Latenzprobleme bei konvergenten Netzen und Diensten interpretieren.
-Bereich Netzwerksicherheit
-- – die rechtlichen Grundlagen des Datenschutzes und der Datensicherheit berücksichtigen;
-- – zeitgemäße Bedrohungsszenarien für Netzwerke angeben und die Notwendigkeit für Abwehrmaßnahmen begründen;
-- – Server-, Client- und Netzwerkkomponenten software- und hardwaremäßig absichern.
 Bereich Server- und Clientsysteme
 - – Konzepte von Verzeichnisdiensten anwenden;
 - – eine automatisierte Benutzerverwaltung umsetzen.
@@ -19119,8 +19436,6 @@ Bereich Vertiefende Switching- und Routingkonzepte:
 Aufbau und Funktionsüberprüfung von Unternehmensnetzwerken; weiterführende graphentheoretische Grundlagen.
 Bereich Kommunikationsnetze:
 Kommunikationsnetze zur Übertragung von Sprache, Daten und Bildern; Konvergenz; isochrone Dienste; Bandbreitenmanagement.
-Bereich Netzwerksicherheit:
-Rechtliche Grundlagen der Netzwerksicherheit auf nationaler und europäischer Ebene; Sicherheitsstandards und –normen; historische, gegenwärtige und zukünftige Angriffsszenarien; Viren; Würmer; Social Engineering; Gerätehärtung; Übungen zur sicheren Kommunikation von Serverdiensten.
 Bereich Server- und Clientsysteme:
 Erweiterte Konzepte und Anwendung der Benutzerverwaltung und Zugriffssteuerung; Fernwartungskonzepte; Verzeichnisdienste.
 8. Semester – Kompetenzmodul 8:
@@ -19134,10 +19449,6 @@ Bereich Kommunikationsnetze
 - – exemplarisch ein Kommunikationsnetz implementieren sowie unterschiedliche Kommunikationsnetze in Bezug auf deren technische Implementierung bewerten und dem Anforderungsprofil gegenüberstellen;
 - – Eigenschaften von Mobilfunknetzen charakterisieren;
 - – aufgrund der Eigenschaften derzeit eingesetzter Kommunikationsnetze Anforderungen an „Next Generation Networks“ konstruieren.
-Bereich Netzwerksicherheit
-- – Sicherheitsanalysen gemäß aktueller Standards durchführen;
-- – Sicherheits- und Bedrohungsanalysen an Netzwerken durchführen sowie die Ergebnisse interpretieren;
-- – aufgrund von Schwachstellenanalysen Lösungskonzepte für Netzwerksicherheitssysteme erarbeiten.
 Bereich Server- und Clientsysteme
 - – Anforderungen an Server- und Clientsysteme bezüglich technischer Dimensionierung und Funktionsumfang charakterisieren;
 - – von Kunden formulierte Anforderungen an Netzwerke und Client-Serversysteme ausschreiben, interpretieren und bewerten sowie darauf aufbauend Lösungskonzepte für neue Netzwerke erarbeiten.
@@ -19146,8 +19457,6 @@ Bereich Vertiefende Switching- und Routingkonzepte:
 Vertiefende Konzepte von Switching und Routing in Weitverkehrsnetzen.
 Bereich Kommunikationsnetze:
 Realisierung von Quality of Servicemaßnahmen in Netzwerken; Systemaufbau, Funktionsweise und Funktionsabläufe von Mobilfunk- und Voice over IP-Systemen (VOIP).
-Bereich Netzwerksicherheit:
-Anforderungen an Netzwerksicherheit; Datenschutz- und Datensicherheitshandbücher; praktische Sicherheitsanalysen; verteilte Angriffe; Absicherung von Diensten; Intrusion Prevention System; Forensic.
 Bereich Server- und Clientsysteme:
 Vertiefende Übungen zu Verzeichnisdiensten; Funktionsaufbau und Handhabung von Serversystemen und Remote-Boot-Systemen.
 V. Jahrgang – Kompetenzmodul 9:
@@ -19157,11 +19466,6 @@ Die Schülerinnen und Schüler können im
 Bereich Internetserviceproviderkonzepte
 - – ein WAN-Trägernetz exemplarisch implementieren und Lösungsansätze, die bei einer redundanten Anbindung eines Kunden an einen Internetserviceprovider notwendig sind, bewerten;
 - – Adresskonzepte für Internetserviceprovider charakterisieren.
-Bereich Datenintegrität und Vertraulichkeit (in Verbindung mit dem Bereich Codierung und Chiffrierung des Pflichtgegenstandes Angewandte Mathematik)
-- – die mathematischen Grundlagen für Verschlüsselungs- und Hashfunktionen darstellen und typische aktuelle Implementierungsverfahren dazu angeben;
-- – verschlüsselte Tunnelverbindungen implementieren.
-Bereich Authentifizierung und Autorisierung
-- – die Funktionsweise von Public Key Infrastruktursystemen erklären und die Funktionselemente Authentifizieren, Autorisieren und Accounting (AAA) erklären.
 Bereich Server- und Clientsysteme
 - – die Eigenschaften unterschiedlicher Server- und Clientimplementierungen evaluieren und daraus Lösungsszenarien ableiten.
 Bereich Storagenetworks
@@ -19177,10 +19481,6 @@ Bereich Netzwerkmanagement
 **Lehrstoff:**
 Bereich Internetserviceproviderkonzepte:
 Netzaufbau und Anforderungen an ISP-Backbones; Redundanz; erweiterte Adresskonzepte; rechtliche Aspekte und Routingkonzepte für Internetserviceprovider.
-Bereich Datenintegrität und Vertraulichkeit:
-Weiterführende mathematische Konzepte von Verschlüsselungsverfahren und Hashfunktionen; Konzepte, Aufbau, Implementierungsformen von VPN-Verbindungen.
-Bereich Authentifizierung und Autorisierung:
-Handhabung von Authentifizierungs-, Autorisierungs- und Accountingdiensten; Anbindung aktiver Netzwerkkomponenten an Verzeichnisdienste.
 Bereich Server- und Clientsysteme:
 Handhabung von client- und serverseitigen Virtualisierungslösungen.
 Bereich Storagenetworks:
@@ -19195,12 +19495,6 @@ Die Schülerinnen und Schüler können im
 Bereich Internetserviceproviderkonzepte
 - – verschiedene Trägernetze angeben;
 - – deren Anwendungsrelevanz für Internetserviceprovider begründen.
-Bereich Datenintegrität und Vertraulichkeit (in Verbindung mit dem Bereich Codierung und Chiffrierung des Pflichtgegenstandes Angewandte Mathematik)
-- – Probleme bei der plattformübergreifenden Implementierung von VPN-Systemen analysieren;
-- – Lösungskonzepte für die gesicherte Datenübertragung durch das Internet entwerfen.
-Bereich Authentifizierung und Autorisierung
-- – ein PKI-System und eine AAA-Funktion im Netzwerk implementieren;
-- – Probleme, die bei der Installation von PKI-Systemen auftreten, bewerten und Lösungsansätze ableiten.
 Bereich Server- und Clientsysteme
 - – Lösungskonzepte zur Dimensionierung und Implementierung von Serversystemen in Midrange-Netzwerken und virtualisierten Umgebungen erarbeiten.
 Bereich Storagenetworks
@@ -19213,10 +19507,6 @@ Bereich Netzwerkmanagement
 **Lehrstoff:**
 Bereich Internetserviceproviderkonzepte:
 Rechtliche Aspekte und Routingkonzepte für Internetserviceprovider; Implementierung von Fallbeispielen.
-Bereich Datenintegrität und Vertraulichkeit:
-Konzepte, Aufbau, Implementierungsformen sowie Handhabung von plattformübergreifenden VPN-Systemen.
-Bereich Authentifizierung und Autorisierung:
-Implementierung von PKI-Systemen und Signatursystemen.
 Bereich Server- und Clientsysteme:
 Konzepte und Sicherheitskonzepte verschiedener client- und serverseitiger Virtualisierungslösungen.
 Bereich Storagenetworks:
@@ -19226,7 +19516,65 @@ Zusammenwirken von verschiedenen Betriebssystemen und Verzeichnisdiensten im het
 Bereich Netzwerkmanagement:
 Ausschreibungsmanagement; Monitoring; Systembelastbarkeit; Schwachstellenanalyse; Betriebsführung; Notfallpläne; Inventarisierung; Festlegung von Zuständigkeiten; Dokumentation; Aktualisierung; Plattformspezifische Netzwerküberwachungssysteme; Syslogging; Problematik der Auswertung von Syslogging.
 **1.7 IT-SICHERHEIT**
-Siehe den gleichnamigen Pflichtgegenstand in Abschnitt B.
+Siehe den gleichnamigen Pflichtgegenstand in Abschnitt B mit folgenden Ergänzungen:
+IV. Jahrgang:
+7. Semester – Kompetenzmodul 7:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Sicherheitstechnologien und Sicherheitsmanagement
+- – mathematischen Grundlagen für Verschlüsselungs- und Hashfunktionen darstellen und Implementierungsverfahren dazu angeben;
+- – Standards und Normen erklären.
+Bereich Angriffsvektoren und Abwehrmaßnahmen
+- – Server und Client absichern;
+- – Aufbau und Ablauf von Penetration Tests erklären;
+- – Aktive Komponenten absichern;
+- – verschlüsselte Tunnelverbindungen implementieren.
+**Lehrstoff:**
+Bereich Sicherheitstechnologien und Sicherheitsmanagement:
+Standards Normen, Verschlüsselungsverfahren und Hashfunktionen.
+Bereich Angriffsvektoren und Abwehrmaßnahmen:
+Penetration Tests, Sichere Kommunikation von Diensten; Konzepte, Aufbau, Implementierungsformen von VPN-Verbindungen; Firewallsysteme.
+8. Semester – Kompetenzmodul 8:
+**Bildungs- und Lehraufgabe**
+Die Schülerinnen und Schüler können im
+Bereich Sicherheitstechnologien und Sicherheitsmanagement
+- – Fachübergreifende Sicherheitskonzepte erkennen;
+- – Risikobewertungen durchführen.
+Bereich Angriffsvektoren und Abwehrmaßnahmen
+- – Sicherheitsanalysen gemäß aktuellen Standards durchführen;
+- – Schwachstellenanalysen durchführen und Schwachstellen beheben.
+**Lehrstoff:**
+Bereich Sicherheitstechnologien und Sicherheitsmanagement:
+Sicherheitsrisiken von verteilten Anwendungen.
+Bereich Angriffsvektoren und Abwehrmaßnahmen:
+Datenschutz- und Datensicherheitshandbücher; praktische Sicherheitsanalysen; verteilte Angriffe; Absicherung von Diensten; Intrusion Prevention Systeme; Next Generation Firewallsysteme.
+V. Jahrgang – Kompetenzmodul 9:
+9. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Sicherheitstechnologien und Sicherheitsmanagement
+- – Public Key Infrastruktursysteme implementieren;
+- – Authentifizierung, Autorisierung und Accounting (AAA) umsetzen;
+- – den Ablauf einer forensischen Analyse erklären.
+Bereich Angriffsvektoren und Abwehrmaßnahmen
+- – die einzelnen Schritte eines Incident Response Prozesses erklären.
+**Lehrstoff:**
+Bereich Sicherheitstechnologien und Sicherheitsmanagement:
+Handhabung von Authentifizierungs-, Autorisierungs- und Accountingsysteme; Anbindung aktiver Netzwerkkomponenten an Verzeichnisdienste; forensische Analysen.
+Bereich Angriffsvektoren und Abwehrmaßnahmen:
+Incident Response Strategien.
+10. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Sicherheitstechnologien und Sicherheitsmanagement
+- – Ausgewählte Themen der IT-Sicherheit umsetzen.
+Bereich Angriffsvektoren und Abwehrmaßnahmen
+- – Probleme bei der plattformübergreifenden Implementierung von VPN-Systemen analysieren.
+**Lehrstoff:**
+Bereich Sicherheitstechnologien und Sicherheitsmanagement:
+Ausgewählte Themen der IT-Sicherheit.
+Bereich Angriffsvektoren und Abwehrmaßnahmen:
+plattformübergreifende VPN-Systeme; Aufgaben zur Ermittlung der Sicherheit von IT-Systemen.
 **1.8 COMPUTERPRAKTIKUM**
 Siehe den gleichnamigen Pflichtgegenstand in Abschnitt B.
 **B.2 Medientechnik**
@@ -19235,7 +19583,7 @@ Siehe den gleichnamigen Pflichtgegenstand in Abschnitt B.
 **2.2 INFORMATIONSTECHNISCHE PROJEKTE**
 Siehe den gleichnamigen Pflichtgegenstand in Abschnitt B.
 **2.3 INFORMATIONSSYSTEME**
-Siehe alle Bereiche im 5. und 6. Semester, im 7. Semester die Bereiche „Abfragesprachen“ und „Administration von Datenbanksystemen“, im 8. Semester die Bereiche „Datenbankanwendungen“ und „Informationssysteme und Contentmanagement“, im 9. Semester die Bereiche „Eigenschaften und Architekturen von Datenbanksystemen“ und „Datenmodelle“ und im 10. Semester den Bereich „Integration von Informationssystemen“ im gleichnamigen Pflichtgegenstand in Abschnitt B.
+Siehe alle Bereiche im 5. und 6. Semester, im 7. Semester die Bereiche „Abfragesprachen“ und „Administration von Datenbanksystemen“, im 8. Semester die Bereiche „Datenbankanwendungen“ und „Informationssysteme“, im 9. Semester die Bereiche „Eigenschaften und Architekturen von Datenbanksystemen“ und „Datenmodelle“ und im 10. Semester den Bereich „Integration von Informationssystemen“ im gleichnamigen Pflichtgegenstand in Abschnitt B.
 **2.4 SYSTEMTECHNIK**
 Siehe die Bereiche „Elektrotechnik und Elektronik für Informationstechnologie“, „Grundlagen der Informatik“ und „Betriebssysteme“ im gleichnamigen Pflichtgegenstand in Abschnitt B.
 **2.5 MEDIENTECHNIK**
@@ -19244,112 +19592,332 @@ IV. Jahrgang:
 7. Semester – Kompetenzmodul 7:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
-Bereich Akustische und visuelle Wahrnehmung und Gestaltung
-- – die Grundregeln der sensitiven Schnittstelle Mensch-Maschine beschreiben;
-- – die Elemente des bild- und tonkompositorischen Schaffens zu eigenen gestalterischen Vorstellungen benutzerorientiert umsetzen;
-- – den Unterschied zwischen Bearbeitung und Manipulation von Bildern erklären;
-- – Gestaltungskonzepte erstellen, analysieren und beurteilen.
-Bereich Datenbereitstellung
-- – Layoutkonzepte für die verschiedenen Ausgabemedien erstellen;
-- – Assets und Daten sowohl für den Print- als auch für den Screenbereich aufbereiten und medienneutral ausgeben.
-Bereich Web Technologien
-- – die Konzepte und Entwicklungen von Webtechnologien angeben;
-- – durch die Einbindung von geeigneten Datenmodellen und Serviceschnittstellen sowohl statische als auch dynamische Web-Applikationen erstellen.
+Bereich Medienproduktionen
+- – verschiedene Medienproduktionen strukturieren und notwendige Vorgänge planen und realisieren;
+- – unterschiedliche Zielgruppen und Kommunikationskanäle für Medienproduktionen beschreiben und analysieren;
+- – unterschiedliche Mediengeräte und Mediensoftware bedienen.
+Bereich Grafik und Gestaltung
+- – grafische Elemente nach gestalterischen Vorgaben umsetzen;
+- – typische Drucksorten gestalten, produzieren und für ein Ausgabemedium aufbereiten.
+- – den Aufbau und die Gestaltung von Standarddruckprodukten unter Einbeziehung typographischer Grundlagen erklären.
+Bereich Webentwicklung
+- – Enterprise Content Management Systemen oder Backend-Systeme installieren, konfigurieren und administrieren.
+Bereich Entwicklung virtueller Welten
+- – einfache Modellierungstechniken anwenden und die Eigenschaften von Materialien erklären;
+- – unterschiedliche Beleuchtungstechniken und deren Einsatz in Zusammenhang mit Materialen erklären;
+- – einfache Modelle mit Material und Beleuchtung entwickeln und für die Ausgabe vorbereiten;
+- – einfache virtuelle Welten gestalten und für die Ausgabe optimieren.
 **Lehrstoff:**
-Bereich Akustische und visuelle Wahrnehmung und Gestaltung:
-Grundlagen der Wahrnehmung und Erkenntnis, Audiodesign, Bild-Tonverhältnis, Bildsprache, Wahrnehmungsproblem, perspektivische Darstellung, Layout, Verantwortung im Einsatz und Umgang mit Bildern.
-Bereich Datenbereitstellung:
-Typographie- und Satztechnik, Produktion von Printmedien, DTP-Software, Farbräume für Print- und Bildschirmsysteme und deren Transformation.
-Bereich Web Technologien:
-Basistechnologien, Verknüpfung von Websites mit Datenquellen zu Webapplikationen.
+Bereich Medienproduktionen:
+Medienhardware und -software, Zielgruppen und Kommunikationskanäle, Farbmanagement-Workflow, Streaming.
+Bereich Grafik und Gestaltung:
+Wahrnehmungs- und Gestaltungslehre, Druckvorstufe, Drucksorten, Graphic Design, Desktop-Publishing, Typographie und Satztechnik.
+Bereich Webentwicklung:
+Enterprise Content Management Systeme, Backend-Systeme.
+Bereich Entwicklung virtueller Welten:
+Material-, Texturierung- und Mapping-Techniken, Beleuchtungen und Schattierungen, Renderings und Render-Engines, Datenexport.
 8. Semester – Kompetenzmodul 8:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
-Bereich Vertiefung Multimedia Hard- und Software
-- – unter Verwendung aktueller Technologien anspruchsvolle Fotos und Audioaufnahmen erstellen;
-- – auftretende Probleme bei Hard- und Software analysieren und lösen;
-- – auf Grund der Kenntnis aktueller Technologien geeignete Hard- und Software für verschiedene multimediale Anforderungen zusammenstellen;
-- – Bild- und Tonmaterial unter Beachtung der Copyright-Rechte beschaffen und mittels gängiger professioneller Werkzeuge bearbeiten;
-- – alle wesentlichen Teile einer Multimedia-Produktion erläutern und eigene Projekte im Team umsetzen.
-Bereich Web Technologien
-- – Webapplikationen für verschiedene Endgeräte und Betriebssysteme entwickeln;
-- – Webapplikationen unter Einbeziehung heterogener Datenquellen und Einbeziehung verschiedener Medienformate entwickeln.
+Bereich Medienproduktionen
+- – Produktionsplanungssysteme für Medienproduktionen erklären;
+- – rechtliche Rahmenbedingungen und ethische Aspekte in Bezug auf Medienproduktionen anwenden;
+- – Medienassets mit Mediengeräten erstellen und mit Mediensoftware aufbereiten.
+Bereich Grafik und Gestaltung
+- – Gestaltungskonzepte in Medienprojekten umsetzen;
+- – Medienassets nach gestalterischen Vorgaben entwickeln.
+Bereich Webentwicklung
+- – Interaktive Komponenten mit Hilfe von Standardschnittstellen in eigene Webentwicklungen integrieren.
+Bereich Entwicklung virtueller Welten
+- – Elemente mit einfachen Techniken animieren und als Sequenzen bereitstellen.
 **Lehrstoff:**
-Bereich Vertiefung Multimedia Hard- und Software:
-Kameratechnik, Beleuchtung, Blitzgeräte, Belichtungsmesser, Mischpult, Mikrofon, Lautsprecher, Kabel und Steckerformate für Audio, digitale Aufzeichnung im mobilen Einsatz, Audioeffektgeräte, Synthesizer, Audio-Interfaces, vertiefende Foto- und Audiobearbeitung.
-Bereich Web Technologien:
-Einsatzgebiete von Webapplikationen, Entwicklung und Umgang mit Webapplikationen.
+Bereich Medienproduktionen:
+Medienhardware und -software, Produktionsnormen, Produktionsstandards, rechtliche und ethische Aspekte.
+Bereich Grafik und Gestaltung:
+Gestaltungskonzepte, Umsetzung von Medienprojekten, Gestaltung von Medienassets.
+Bereich Entwicklung von Webanwendungen:
+Standardschnittstellen, Frameworks.
+Bereich Entwicklung virtueller Welten:
+Animationstechniken.
 V. Jahrgang – Kompetenzmodul 9:
 9. Semester:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
-Bereich Datenbereitstellung
-- – die verschiedensten Mediendaten bereitstellen;
-- – die Bedeutung der nachhaltigen Sicherung von Wissen verstehen;
-- – Daten für verschiedene Ausgabemedien bereitstellen sowie relevante Anforderungen analysieren und daraus den geeigneten Vertrieb wählen;
-- – Konzepte für die langfristige Sicherung von Medienwerken erstellen.
-Bereich Vertiefung Multimedia Hard- und Software
-- – unter Verwendung aktueller Technologien anspruchsvolle Videoaufnahmen erstellen;
-- – alle wesentlichen Teile einer Multimedia-Produktion erläutern und umsetzen;
-- – komplexe multimediale Projekte unter Berücksichtigung vielfältiger Randbedingungen entwickeln.
-Bereich 3D-Modellierung, Animation, Interaktion, Simulation
-- – die unterschiedlichen Modellierungstechniken und die Eigenschaften von Materialien erklären;
-- – diverse Lichtquellen erklären und diese mit den unterschiedlichen Animationstechniken umsetzen;
-- – alle wesentlichen Geräte und Techniken sowie gängige Softwareprodukte im Bereich der virtuellen Realität 3D-Modellierung, Animation und Simulation anwenden.
-Bereich Contentmanagementsysteme und mobile Applikationen
-- – marktgängige Systeme analysieren und aufsetzen;
-- – Erweiterungen für Contentmanagementsysteme entwickeln und die dafür geeigneten Werkzeuge wählen;
-- – die Grundlagen der in gängigen CMS und mobilen Applikationen verwendeten Techniken zur Trennung von Daten, Kontroll- und Ansichtsschicht bzw. die zugehörigen Paradigmen anwenden.
-Bereich Kommunikationskanäle und Kommunikationssoziologie
-- – Methoden und Werkzeuge zur Erfassung und Auswertung des Mediennutzungsverhaltens anwenden;
-- – Befragungen erstellen und diese methodisch auswerten;
-- – die Eigenschaften und Wirkweisen der unterschiedlichen Medien erklären;
-- – unterschiedliche Medien gemäß ihrer Eigenschaften zielgerichtet für eine Medienproduktion auswählen und anwenden.
+Bereich Medienproduktionen
+- – alle wesentlichen Teile einer Medienproduktion erläutern;
+- – den Aufbau und die Arbeitsweisen typischer Betriebe der Medienwirtschaft erklären;
+- – Marketingkonzepte erklären und anwenden;
+- – typisches Equipment für Medienproduktionen vorbereiten und einsetzen.
+Bereich Webentwicklung
+- – aktuelle Enterprise Content Management Systeme oder Backend-Systeme analysieren und anforderungsgerecht einsetzen;
+- – Anwendungen für den Einsatz auf Desktop und mobilen Endgeräten auf Basis aktueller Frameworks konzeptionieren.
+Bereich Entwicklung virtueller Welten
+- – Assets gestalten;
+- – visuelle Effekte gestalten.
 **Lehrstoff:**
-Bereich Datenbereitstellung:
-Synchrone und asynchrone Datenübertragung (Streaming), Hardcopy, nachhaltige Wissenssicherung.
-Bereich Vertiefung Multimedia Hard- und Software:
-Videokamera, Beleuchtung bei Videoproduktionen, Capturing-Devices.
-Bereich 3D-Modellierung, Animation, Interaktion, Simulation:
-Material-, Texturierung- und Mapping-Techniken, Beleuchtungen und Schattierungen, Renderings- und Render-Engines, Sound- und Video-Integration.
-Bereich Contentmanagementsysteme und mobile Applikationen:
-Redaktionsgruppen, Module mit CMS-spezifischen Skriptsprachen, Templates, Datenschutz, Bewertung unterschiedlicher CMS, mobile Apps, App-Store, Hardware-Spezifika von mobilen Devices, Entwicklungsumgebungen.
-Bereich Kommunikationskanäle und Kommunikationssoziologie:
-Vergleich und Analyse von Kommunikationsstrukturen, Befragung, Statistiken und Auswertungen, Kommunikationsmodelle und -analysen, Massenmedien, primäre, sekundäre und tertiäre Medien, Medientheorie, Medienpolitik, gesellschaftliche Auswirkungen des Internets.
+Bereich Medienproduktionen:
+Produktionsplanung, Produktionskalkulation, Zielgruppen, Kommunikationsmodelle, Medienwirtschaft, Marketing, technische Eigenschaften von professionellem Medienequipment.
+Bereich Webentwicklung:
+Redaktionsgruppen, Templates, Datenschutz, Bewertung unterschiedlicher CMS, mobile Webauftritte, Konzeptionierung von Anwendungen.
+Bereich Entwicklung virtueller Welten:
+Gestaltung von Assets, visuelle Effekte.
 10. Semester:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
-Bereich 3D-Modellierung, Animation, Interaktion, Simulation
-- – mittels gängiger Programmiersprachen interaktive 3D-Produkte planen und erstellen;
-- – die Einsatzmöglichkeiten und Randbedingungen für virtuelle Welten und Computeranimationen beurteilen;
-- – den verantwortlichen Einsatz von virtuellen Welten und Computeranimationen einschätzen und umsetzen.
-Bereich Contentmanagementsysteme und mobile Applikationen
-- – mobile Applikationen mit Webtechnologien erstellen.
-Bereich Grundzüge der Medienwirtschaft, der Werbung und Werbepsychologie
-- – die Entwicklung und Arbeitsweisen der Medienwirtschaft beschreiben;
-- – die Methoden des Marketings, der Werbeplanung und Werbepsychologie anwenden;
-- – werbeethische und werberechtliche Aspekte in ihrer Arbeit beachten;
-- – verschiedene Online-Dienste in einem Webauftritt nutzen;
-- – die gesellschaftlichen und politischen Auswirkungen sozialer Netze analysieren und in ihrer Arbeit beachten.
-Bereich Medienwirtschaft und deren rechtliche Aspekte
-- – betriebliche Entscheidungsvorgänge und Zusammenhänge in Medienbetrieben beschreiben;
-- – Kosten von Erzeugnissen des Fachgebietes kalkulatorisch zusammenstellen und Kostenstellen bewerten;
-- – die Grundzüge von Urheber-, Medien- und Wettbewerbsrecht sowie des Datenschutzgesetzes angeben und Projekte in diesem rechtlichen Rahmen abwickeln;
-- – das E-Commerce-Gesetz verstehen und anwenden.
+Bereich Medienproduktionen
+- – Medienprojekte für unterschiedliche Zielgruppen und Kommunikationskanäle entwickeln;
+- – Marketingstrategien für eigene Projekte entwickeln;
+- – Interoperabilität zwischen verschiedenen Softwareprodukten und Datenformaten herstellen.
+Bereich Webentwicklung
+- – Webauftritte auf Basis aktueller Frameworks unter Berücksichtigung von Suchmaschinenoptimierung konzeptionieren und realisieren.
+- – Anwendungen für den Einsatz auf Desktop und mobilen Endgeräten auf Basis aktueller Frameworks realisieren.
+Bereich Entwicklung virtueller Welten
+- – Assets animieren;
+- – visuelle Effekte in audiovisuelle Medien integrieren.
 **Lehrstoff:**
-Bereich 3D-Modellierung, Animation, Interaktion, Simulation:
-3D-Compositing, 3D-Programmierung, psychologische und ethische Auswirkungen von virtuellen Welten und Computeranimationen.
-Bereich Contentmanagementsysteme und mobile Applikationen:
-Entwicklung von CMS-Erweiterungen, Mehrsprachigkeit, Betrachtung von sicher kritischen Aspekten, Responsive Design, Accessibility, App-Vertrieb.
-Bereich Grundzüge der Medienwirtschaft, der Werbung und Werbepsychologie:
-Entwicklung der Medien, Arbeitsweisen von Medienbetrieben, Werbung, Werbepsychologie, Werbeethik.
-Bereich Medienwirtschaft und deren rechtliche Aspekte:
-Urheber- und Medienrecht, Wettbewerbsrecht, Datenschutz, E-Commerce, Menschenrechte in der Informationsgesellschaft, strafrechtliche Aspekte, Kommunikationsfreiheit und Kommunikationsrechte.
-**2.6 NETZWERKTECHNIK**
+Bereich Medienproduktionen:
+Umsetzung und Veröffentlichung von Medienproduktionen, Marketingstrategien, Interoperabilität, Datenformate und -bereitstellung.
+Bereich Webentwicklung:
+Redaktionsgruppen, Templates, Datenschutz, Bewertung unterschiedlicher CMS, mobile Webauftritte, Suchmaschinenoptimierung, Realisierung von Anwendungen.
+Bereich Entwicklung virtueller Welten:
+Animation, visuelle Effekte.
+**2.6.1 WEB- UND APP-ENTWICKLUNG**
+IV. Jahrgang:
+7. Semester – Kompetenzmodul 7:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Webentwicklung
+- – Webanwendungen gegen einfache Angriffsvektoren und Risiken absichern;
+- – Serverumgebungen zur Veröffentlichung von Webauftritten unter Berücksichtigung der IT-Sicherheit einrichten und betreiben.
+Bereich Appentwicklung
+- – Webservices mit Datenbankschnittstelle implementieren;
+- – Frontends für Webservices auf Basis aktueller Frameworks implementieren.
+**Lehrstoff:**
+Bereich Webentwicklung:
+Webhosting, IT-Sicherheit.
+Bereich Appentwicklung:
+Webservices, Datenbankschnittstellen, Frontend-Frameworks.
+8. Semester – Kompetenzmodul 8:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Webentwicklung
+- – Erweiterungen in Enterprise Content Management Systeme einbinden und konfigurieren;
+- – größere Webauftritte mit Hilfe von Enterprise Content Management Systemen realisieren.
+Bereich Appentwicklung
+- – Anforderungen an die Benutzerergonomie und Benutzererfahrung erläutern und anwenden;
+- – Anwendungen unter Berücksichtigung der IT-Sicherheit gestalten und realisieren.
+**Lehrstoff:**
+Bereich Webentwicklung:
+Enterprise Content Management Systeme, CMS Extensions, Umsetzung von Webauftritten.
+Bereich Appentwicklung:
+Webservices, Datenbankschnittstellen, Frontend-Frameworks, Benutzerergonomie, Benutzererfahrung, IT-Sicherheit.
+V. Jahrgang – Kompetenzmodul 9:
+9. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Webentwicklung
+- – Erweiterungen für Enterprise Content Management Systeme oder Backend-Systeme adaptieren und weiterentwickeln;
+- – Komponenten auswählen, installieren, konfigurieren und in Webanwendungen integrieren;
+- – sichere Webanwendungen auf Basis aktueller Frameworks unter Berücksichtigung der Benutzererfahrung konzeptionieren und realisieren.
+Bereich Appentwicklung
+- – Anwendungen für den Einsatz auf Desktop und mobilen Endgeräten auf Basis aktueller Frameworks konzeptionieren und realisieren;
+- – Services von Drittanbietern auf Basis standardisierter Schnittstellen auswählen und verwenden sowie Komponenten in eigene Anwendungen integrieren.
+**Lehrstoff:**
+Bereich Webentwicklung:
+Redaktionsgruppen, Module mit CMS-spezifischen Skriptsprachen, Templates, Datenschutz, mobile Webauftritte, Suchmaschinenoptimierung, UI/UX-Design, Anwendungssicherheit.
+Bereich Appentwicklung:
+Realisierung umfangreicher Anwendungen, Vertiefung Frontend-Frameworks, Deployment, Einbindung von Drittanbieter-Komponenten.
+10. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Webentwicklung
+- – komplexe Webanwendungen auf Basis aktueller Frameworks unter Berücksichtigung der Benutzererfahrung konzeptionieren und realisieren;
+- – die Verfügbarkeit, Sicherheit und Zuverlässigkeit von Webanwendungen sicherstellen.
+Bereich Appentwicklung
+- – komplexe Anwendungen für den Einsatz auf Desktop und mobilen Endgeräten auf Basis aktueller Frameworks konzeptionieren und realisieren;
+- – realisierte Anwendungen paketieren und in Produktivumgebungen installieren.
+**Lehrstoff:**
+Bereich Webentwicklung:
+Komplexe Webanwendungen, Verfügbarkeit und Zuverlässigkeit, Anwendungssicherheit, Logging, Monitoring, Webanwendungs-Firewalls.
+Bereich Appentwicklung:
+Realisierung umfangreicher Anwendungen, Vertiefung Frameworks, Deployment.
+**2.6.2 VIRTUELLE WELTEN UND SPIELEENTWICKLUNG**
+IV. Jahrgang:
+7. Semester – Kompetenzmodul 7:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Entwicklung virtueller Welten
+- – virtuelle Welten mit fortgeschrittenen Modellierungstechniken realisieren;
+- – verschiedene Animationstechniken und deren Kombination erklären;
+- – ausgewählte Anwendungsbereiche erklären und Methoden der additiven Fertigung anwenden.
+Bereich Game Development
+- – grundlegende Konzepte von Game Engines erklären;
+- – grundlegende Spielkonzepte erklären und vorgabenorientiert entwickeln;
+- – Grundlagen der Entwicklung von Game Assets erklären.
+Bereich Visual Effects
+- – unterschiedliche Eigenschaften von Kameras und Lichtquellen erklären und in Kompositionen anwenden.
+**Lehrstoff:**
+Bereich Entwicklung virtueller Welten:
+Realisierung umfangreicher 3D-Projekte, Animationstechniken, prozedurale Modellierung und Simulation, Anwendungsgebiete, additive Fertigung.
+Bereich Game Development:
+Game Engine Frameworks, Spielkonzepte, Asset Development.
+Bereich Visual Effects:
+Lichtquellen und Kameras, Compositing.
+8. Semester – Kompetenzmodul 8:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Entwicklung virtueller Welten
+- – umfangreiche virtuelle Welten mit fortgeschrittenen Modellierungstechniken realisieren;
+- – verschiedene Animationstechniken und deren Kombination anwenden.
+Bereich Game Development
+- – grundlegende Spielkonzepte auf eigenen Entwicklungen anwenden;
+- – verschiedene Game Assets gestalten und für eine Game Engine bereitstellen;
+- – einfache Spiele mit Hilfe einer Game Engine entwickeln.
+Bereich Visual Effects
+- – einfache Visual Effects gestalten und realitätsnahe Kompositionen rendern.
+**Lehrstoff:**
+Bereich Entwicklung virtueller Welten:
+Realisierung umfangreicher 3D-Projekte, Animationstechniken.
+Bereich Game Development:
+Game Engine Frameworks, Spielkonzepte, Asset Development.
+Bereich Visual Effects:
+Motion Graphics, Animationen, Partikeleffekte, Compositing.
+V. Jahrgang – Kompetenzmodul 9:
+9. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Entwicklung virtueller Welten
+- – Charaktere gestalten und bewegen;
+- – virtuelle Welten für Virtual Reality und Augmented Reality gestalten.
+Bereich Game Development
+- – Spiele für unterschiedliche Einsatzbereiche gestalten und in einer Game Engine umsetzen;
+- – den Einsatz von künstlicher Intelligenz in Spielen erklären.
+Bereich Visual Effects
+- – Visual Effects gestalten und in audiovisuelle Medien integrieren.
+**Lehrstoff:**
+Bereich Entwicklung virtueller Welten:
+Character Animation, Rigging, Motion Tracking, Virtual Reality, Augmented Reality.
+Bereich Game Development:
+Vertiefung Game Design und Game Development, Vertiefung Spielkonzepte, Game AI, Game Mechanics.
+Bereich Visual Effects:
+Simulationen, Physik-Engines.
+10. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Entwicklung virtueller Welten
+- – virtuelle Welten für Virtual Reality und Augmented Reality entwickeln;
+- – Simulationen für verschiedene Anwendungsbereiche entwickeln.
+Bereich Game Development
+- – Spiele in einer Game Engine unter Berücksichtigung von Echtzeit-Anforderungen umsetzen;
+- – Spiele für unterschiedliche Endgeräte unter Berücksichtigung technischer Eigenschaften optimieren.
+Bereich Visual Effects
+- – komplexe Visual Effects gestalten und in audiovisuelle Medien integrieren.
+**Lehrstoff:**
+Bereich Entwicklung virtueller Welten:
+Virtual Reality, Augmented Reality, komplexe Simulationen.
+Bereich Game Development:
+Vertiefung Game Design und Game Development, Echtzeit-Anforderungen, Endgeräte.
+Bereich Visual Effects:
+Komplexe Simulationen, Echtzeiteffekte.
+**2.6.3 MEDIENDESIGN UND MEDIENPRODUKTIONEN**
+IV. Jahrgang:
+7. Semester – Kompetenzmodul 7:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Medienproduktionen
+- – verschiedene Medienproduktionen strukturieren und notwendige Vorgänge planen;
+- – Farbmanagement einsetzen und unterschiedliche Druckverfahren erklären;
+- – Geschichten und Charaktere für Medienproduktionen entwickeln.
+Bereich Multimediahardware
+- – professionelle audiovisuelle Aufnahmegeräte mit unterschiedlichen Lichtquellen situationsbezogen einsetzen;
+- – Medienequipment für Veranstaltungen auswählen und einsetzen.
+Bereich Medienbearbeitung
+- – audiovisuelle Aufnahmen von mehreren Quellen vorgabenorientiert schneiden;
+- – audiovisuelle Aufnahmen stilmäßig bearbeiten und für ein Ausgabemedium aufbereiten;
+- – die Qualität von audiovisuellen Aufnahmen beurteilen und optimieren.
+Bereich Grafik und Gestaltung
+- – grafische Elemente nach gestalterischen Vorgaben umsetzen;
+- – Farbmodelle bei der grafischen Gestaltung berücksichtigen;
+- – typische Drucksorten gestalten, produzieren und für ein Ausgabemedium aufbereiten.
+**Lehrstoff:**
+Bereich Medienproduktionen:
+Planung von Medienproduktionen, einfache Produktionsplanung, Plotentwicklung, Charakterentwicklung, Drehbuch, Storyboard, Farbmanagement, Druckverfahren.
+Bereich Multimediahardware:
+Professionelle Kameratechnik, Tontechnik, Lichttechnik, Lichtquellen, Live-Techniken.
+Bereich Medienbearbeitung:
+Erweiterte Schnitttechniken mit mehreren Quellen, Video-, Audio- und Fotobearbeitung, Color-Correction, Synchronisation von Ton und Bild, Qualitätskriterien.
+Bereich Grafik und Gestaltung:
+Farbmodelle, Layout-Entwurf, Desktop Publishing.
+8. Semester – Kompetenzmodul 8:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Medienproduktionen
+- – Produktionsplanungssysteme für Medienproduktionen erklären;
+- – rechtliche Rahmenbedingungen und ethische Aspekte in Bezug auf Medienproduktionen anwenden;
+- – unterschiedliche Zielgruppen und Kommunikationskanäle für Medienproduktionen beschreiben und analysieren.
+Bereich Multimediahardware
+- – professionelle audiovisuelle Aufnahmegeräte in unterschiedlichen Situationen eigenständig einsetzen;
+- – audiovisuelle Effekte gestalten und mit geeigneten Mitteln umsetzen.
+Bereich Medienbearbeitung
+- – anspruchsvolle audiovisuelle Aufnahmen stilmäßig bearbeiten und für unterschiedliche Ausgabemedien aufbereiten;
+- – anspruchsvolle audiovisuelle Effekte und Animationen gestalten und in eigene Aufnahmen integrieren.
+Bereich Grafik und Gestaltung
+- – komplexe grafische Elemente entwickeln;
+- – anspruchsvolle Drucksorten gestalten, produzieren und für verschiedene Ausgabemedien aufbereiten.
+**Lehrstoff:**
+Bereich Medienproduktionen:
+Produktionsplanungssysteme, einschlägige Normen und Gesetzte, ethische Aspekte, Zielgruppenanalyse, Kommunikationskanäle.
+Bereich Multimediahardware:
+Professionelle Kameratechnik, Tontechnik, Lichttechnik, Aufnahmetechnik, Lichtquellen, Foley-Aufnahme, SFX.
+Bereich Medienbearbeitung:
+Vertiefung Video-, Audio- und Fotobearbeitung, Color-Grading, audiovisuelle Effekte, Compositing, Animationen, Datenaustausch.
+Bereich Grafik und Gestaltung:
+Farbmanagement-Workflow, Druckvorstufe, Drucksorten, Vertiefung Graphic Design, Vertiefung Desktop Publishing, Typographie und Satztechnik.
+V. Jahrgang – Kompetenzmodul 9:
+9. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Medienproduktionen
+- – alle wesentlichen Teile einer Medienproduktion erläutern und umsetzen;
+- – komplexe multimediale Projekte unter Berücksichtigung vielfältiger Randbedingungen planen, kalkulieren und entwickeln.
+Bereich Multimediahardware
+- – typisches Equipment für Medienproduktionen vorbereiten und einsetzen;
+- – Interoperabilität zwischen verschiedenen Systemen herstellen.
+Bereich Medienbearbeitung
+- – anspruchsvolle Medienproduktionen bearbeiten und veröffentlichen;
+- – Interoperabilität zwischen verschiedenen Softwareprodukten und Datenformaten herstellen.
+**Lehrstoff:**
+Bereich Medienproduktionen:
+Produktionsplanung, Produktionskalkulation.
+Bereich Multimediahardware:
+Professionelles Medienequipment, Schnittstellen, Interoperabilität.
+Bereich Medienbearbeitung:
+Umsetzung und Veröffentlichung von Medienproduktionen, Authoring, Mastering, Datenformate, Interoperabilität.
+10. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können im
+Bereich Medienproduktionen
+- – den Aufbau und die Arbeitsweisen typischer Betriebe der Medienwirtschaft erklären;
+- – Medienprojekte für unterschiedliche Zielgruppen und Kommunikationskanäle entwickeln.
+Bereich Multimediahardware
+- – typisches Equipment für Medienproduktionen für vielfältige Situationen vorbereiten und eigenständig einsetzen;
+- – Interoperabilität zwischen verschiedenen Systemen herstellen und Fehlerquellen in Bezug auf Equipment für Medienproduktionen analysieren.
+Bereich Medienbearbeitung
+- – anspruchsvolle Medienproduktionen entwickeln und optimieren;
+- – multimediale Manipulationen erkennen und Dokumente entsprechend absichern;
+- – Interoperabilität zwischen verschiedenen Softwareprodukten und Datenformaten herstellen und Fehlerquellen analysieren.
+**Lehrstoff:**
+Bereich Medienproduktionen:
+Produktionsplanung, Produktionskalkulation, Zielgruppen, Kommunikationsmodelle, Medienwirtschaft.
+Bereich Multimediahardware:
+Professionelles Medienequipment, Schnittstellen, Interoperabilität.
+Bereich Medienbearbeitung:
+Umsetzung und Veröffentlichung von Medienproduktionen, Authoring, Mastering, Datenformate, Interoperabilität.
+**2.7 NETZWERKTECHNIK**
 Siehe den gleichnamigen Pflichtgegenstand in Abschnitt B.
-**2.7 IT-SICHERHEIT**
+**2.8 IT-SICHERHEIT**
 Siehe den gleichnamigen Pflichtgegenstand in Abschnitt B.
-**2.8 COMPUTERPRAKTIKUM**
+**2.9 COMPUTERPRAKTIKUM**
 Siehe den gleichnamigen Pflichtgegenstand in Abschnitt B.
 **D. Pflichtpraktikum**
 Siehe Anlage 1.
@@ -28040,7 +28608,7 @@ Für die Pflichtgegenstände der alternativen Ausbildungsschwerpunkte sind die B
 Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehraufgabe sowie der jeweilige Lehrstoff gemäß Abschnitt VII Unterabschnitt E und F anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/17
-<!-- {"label":"Anl. 1/17","id":"NOR40234879","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
+<!-- {"label":"Anl. 1/17","id":"NOR40250527","since":"2022-09-05","amended_by":"BGBl. II Nr. 2/2023"} -->
 
 **Anlage 1.17**
 **LEHRPLAN DER HÖHEREN LEHRANSTALT FÜR MECHATRONIK**
@@ -28049,26 +28617,26 @@ Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehra
 | Jahrgang |
 | I. | II. | III. | IV. | V. |
 | A. | Allgemeinbildende Pflichtgegenstände |
-| 1. | Religion/Ethik11 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
+| 1. | Religion/Ethik2 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
 | 2. | Deutsch | 3 | 2 | 2 | 2 | 2 | 11 | (I) |
 | 3. | Englisch | 2 | 2 | 2 | 2 | 2 | 10 | (I) |
-| 4. | Geografie, Geschichte und Politische Bildung2 | 2 | 2 | 2 | 2 | – | 8 | III |
-| 5. | Wirtschaft und Recht3 | – | – | – | 3 | 2 | 5 | II bzw. III |
+| 4. | Geografie, Geschichte und Politische Bildung3 | 2 | 2 | 2 | 2 | – | 8 | III |
+| 5. | Wirtschaft und Recht4 | – | – | – | 3 | 2 | 5 | II bzw. III |
 | 6. | Bewegung und Sport | 2 | 2 | 2 | 1 | 1 | 8 | (IVa) |
 | 7. | Angewandte Mathematik | 4 | 3 | 3 | 2 | 2 | 14 | (I) |
 | 8. | Naturwissenschaften | 3 | 2 | 2 | 2 | – | 9 | II |
 | B. | Fachtheorie und Fachpraxis |
 | 1. | Mechanik und Elemente des Maschinenbaus | 2 | 3 | 3 | 2 | 2 | 12 | I |
-| 2. | Elektrotechnik und Elektronik4 | – | 3(1) | 4 | 3 | 2 | 12 | I |
+| 2. | Elektrotechnik und Elektronik5 | – | 3(1) | 4 | 3 | 2 | 12 | I |
 | 3. | Mechatronische Systeme und Automatisierung | – | – | 2 | 3 | 3 | 8 | I |
 | 4. | Fertigungs- und Betriebstechnik | 2 | 2 | – | 2 | 2 | 8 | I |
-| 5. | Angewandte Informatik und fachspezifische Informationstechnik4 | 2(2) | 2(2) | 2(1) | 2(1) | 2(1) | 10 | I |
-| 6. | Konstruktion und Projektmanagement5 | 3(3) | 3(3) | 3(3) | 3(3) | 4(4) | 16 | I |
+| 5. | Angewandte Informatik und fachspezifische Informationstechnik5 | 2(2) | 2(2) | 2(1) | 2(1) | 2(1) | 10 | I |
+| 6. | Konstruktion und Projektmanagement6 | 3(3) | 3(3) | 3(3) | 3(3) | 4(4) | 16 | I |
 | 7. | Laboratorium | – | – | 3 | 3 | 3 | 9 | I |
-| 8. | Werkstätte und Produktionstechnik6 | 8 | 8 | 7 | 3 | 3 | 29 | III bzw. IV |
+| 8. | Werkstätte und Produktionstechnik7 | 8 | 8 | 7 | 3 | 3 | 29 | III bzw. IV |
 | Pflichtgegenstände der schulautonomen Vertiefung B.18 | – | – | – | 2(1) | 2(1) | 4 | I |
 | C. | Verbindliche Übung |
-| Soziale und personale Kompetenz7 | 1(1) | 1(1) | – | – | – | 2 | III |
+| Soziale und personale Kompetenz9 | 1(1) | 1(1) | – | – | – | 2 | III |
 | Gesamtwochenstundenzahl | 36 | 37 | 39 | 39 | 34 | 185 |
 | B.1 | Pflichtgegenstände der schulautonomen Vertiefung8 | Wochenstunden | Summe | Lehrverpflichtungsgruppe |
 | Jahrgang |
@@ -28080,12 +28648,13 @@ Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehra
 | 1.5 | Fachspezifische Informationstechnik | – | – | – | 2(1) | 2(1) | 4 | I |
 | 1.6 | Dynamische Systeme | – | – | – | 2(1) | 2(1) | 4 | I |
 | 1.7 | Elektronik | – | – | – | 2(1) | 2(1) | 4 | I |
+| 1.8 | Digitale Case Studies | - | - | - | 2(1) | 2(1) | 4 | I |
 | D. | Pflichtpraktikum | mindestens 8 Wochen in der unterrichtsfreien Zeit vor Eintritt in den V. Jahrgang |
 | Freigegenstände, Unverbindliche Übung, Förderunterricht | Wochenstunden | Lehrverpflichtungsgruppe |
 | Jahrgang |
 | I. | II. | III. | IV. | V. |
 | E. | Freigegenstände |
-| 1. | Zweite lebende Fremdsprache9 | 2 | 2 | 2 | 2 | 2 | (I) |
+| 1. | Zweite lebende Fremdsprache10 | 2 | 2 | 2 | 2 | 2 | (I) |
 | 2. | Kommunikation und Präsentationstechnik | – | – | 2 | 2 | – | III |
 | 3. | Naturwissenschaftliches Laboratorium | – | 2 | – | – | – | III |
 | 4. | Forschen und Experimentieren | 2 | – | – | – | – | III |
@@ -28093,24 +28662,24 @@ Für die Freigegenstände und unverbindliche Übung sind die Bildungs- und Lehra
 | 6. | Darstellende Geometrie | 2 | – | – | – | – | I |
 | F. | Unverbindliche Übung |
 | Bewegung und Sport | 2 | 2 | 2 | 2 | 2 | (IVa) |
-| G. | Förderunterricht10 |
+| G. | Förderunterricht11 |
 | 1. | Deutsch |
 | 2. | Englisch |
 | 3. | Angewandte Mathematik |
 | 4. | Naturwissenschaften |
 | 5. | Fachtheoretische Pflichtgegenstände |
-________________________________
+_______________________
 1 Durch schulautonome Lehrplanbestimmungen kann von dieser Stundentafel im Rahmen des IV. Abschnittes abgewichen werden.
-2 Einschließlich volkswirtschaftlicher Grundlagen.
-3 Die Lehrverpflichtungsgruppe III bezieht sich im Ausmaß von drei Wochenstunden auf den Bereich „Recht“.
-4 Mit Übungen in elektronischer Datenverarbeitung im Ausmaß der in Klammern angeführten Wochenstunden.
-5 Mit Konstruktionsübungen im Ausmaß der in Klammern angeführten Wochenstunden.
-6 Mit Werkstättenlaboratorium-Anteilen im Ausmaß der im IV. und V. Jahrgang angeführten Wochenstunden. Die Lehrverpflichtungsgruppe III bezieht sich auf die Werkstättenlaboratorium-Anteile, im Übrigen Lehrverpflichtungsgruppe IV.
-7 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in Abschnitt A. bzw. B.1 angeführten Pflichtgegenständen.
+2 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+3 Einschließlich volkswirtschaftlicher Grundlagen.
+4 Die Lehrverpflichtungsgruppe III bezieht sich im Ausmaß von drei Wochenstunden auf den Bereich „Recht“.
+5 Mit Übungen in elektronischer Datenverarbeitung im Ausmaß der in Klammern angeführten Wochenstunden.
+6 Mit Konstruktionsübungen im Ausmaß der in Klammern angeführten Wochenstunden.
+7 Mit Werkstättenlaboratorium-Anteilen im Ausmaß der im IV. und V. Jahrgang angeführten Wochenstunden. Die Lehrverpflichtungsgruppe III bezieht sich auf die Werkstättenlaboratorium-Anteile, im Übrigen Lehrverpflichtungsgruppe IV.
 8 Im Rahmen der schulautonomen Vertiefung sind bis zu zwei Pflichtgegenstände auszuwählen, wobei das Höchstausmaß von vier Stunden nicht überschritten werden darf. Mit Übungen im Ausmaß der in Klammern angeführten Wochenstunden.
-9 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
-10 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
-11 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+9 Mit Übungen sowie in Verbindung und inhaltlicher Abstimmung mit einem oder mehreren der in Abschnitt A. bzw. B.1 angeführten Pflichtgegenständen.
+10 In Amtsschriften ist die Bezeichnung der Fremdsprache anzuführen.
+11 Bei Bedarf parallel zum jeweiligen Pflichtgegenstand bis zu 16 Unterrichtseinheiten pro Schuljahr; Einstufung wie der entsprechende Pflichtgegenstand.
 Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
@@ -28119,7 +28688,7 @@ Stundentafel der Deutschförderklasse
 | 4. Pflichtgegenstände der schulautonomen Vertiefung1 |
 | Gesamtwochenstundenzahl | x3 |
 | Freigegenstände und Unverbindliche Übung4 |
-______________________________
+________________________
 1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion), die verbindliche Übung sowie die Pflichtgegenstände der schulautonomen Vertiefung gemäß der Stundentafel der Höheren Lehranstalt für Mechatronik; die Festlegung der weiteren Pflichtgegenstände, der verbindlichen Übung und der Pflichtgegenstände der schulautonomen Vertiefung erfolgt durch die Schulleitung.
 2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände, die verbindliche Übung sowie die Pflichtgegenstände der schulautonomen Vertiefung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände, der verbindlichen Übung sowie der Pflichtgegenstände der schulautonomen Vertiefung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
 3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Höheren Lehranstalt für Mechatronik.
@@ -28128,7 +28697,7 @@ ______________________________
 Siehe Anlage 1.
 **III. FACHBEZOGENES QUALIFIKATIONSPROFIL**
 **1. Einsatzgebiete und Tätigkeitsfelder:**
-Die Absolventinnen und Absolventen der Höheren Lehranstalt für Mechatronik können ingenieurmäßige Tätigkeiten in den Kompetenzfeldern „Mechanik und Elemente des Maschinenbaus“, „Elektrotechnik und Elektronik“, „Mechatronische Systeme und Automatisierung“, „Fertigungs- und Betriebstechnik“ und „Angewandte Informatik und fachspezifische Informationstechnik“ ausführen. Dabei stehen die Planung, Entwicklung, Realisierung, Inbetriebnahme und Wartung von mechatronischen Anlagen, Antrieben und Geräten der Feinwerk- und Automatisierungstechnik sowie deren Programmierung und Visualisierung im Vordergrund.
+Die Absolventinnen und Absolventen der Höheren Lehranstalt für Mechatronik können ingenieurmäßige Tätigkeiten in den Kompetenzfeldern „Mechanik und Elemente des Maschinenbaus“, „Elektrotechnik und Elektronik“, „Mechatronische Systeme und Automatisierung“, „Fertigungs- und Betriebstechnik“ und „Angewandte Informatik und fachspezifische Informationstechnik“ ausführen. Dabei stehen die Planung, Entwicklung, Realisierung, Inbetriebnahme und Wartung von mechatronischen Anlagen, Antrieben und Geräten der Feinwerk- und Automatisierungstechnik sowie deren Programmierung und Visualisierung im Vordergrund. Innovatives und vernetztes Denken soll durch fächerübergreifende Unterrichtsgestaltung sowie Einsatz moderner Unterrichtsmaterialien und Methoden ermöglicht und gefördert werden. Die Vernetzung mit der umliegenden Industrie und Wirtschaftsbetrieben steht nach Möglichkeit im Vordergrund.
 **2. Berufsbezogene Lernergebnisse des Abschnittes B:**
 **Mechanik und Elemente des Maschinenbaus:**
 Im Bereich Grundlagen der Mechanik kennen die Absolventinnen und Absolventen die Grundlagen und Gesetze der technischen Mechanik und können statische sowie dynamische Beanspruchungen an mechatronischen Komponenten beurteilen, analysieren und in der Konstruktion berücksichtigen. Sie können mechanische Bauteile für Anwendungen des Fachgebietes auswählen und auslegen. Sie können anhand computergestützter Methoden Baugruppen der Mechanik und der Fluidtechnik entwerfen und dimensionieren.
@@ -28141,7 +28710,7 @@ Im Bereich Schaltungstechnik können die Absolventinnen und Absolventen die Grun
 Im Bereich Antriebe und Anlagen können die Absolventinnen und Absolventen die Komponenten von elektrischen Antrieben und Anlagen bezüglich ihrer Wirkungsweise erklären. Sie können Fehler in elektrischen Antriebssystemen und Anlagen feststellen und beheben. Sie können Antriebe auslegen und die Antriebskomponenten dimensionieren.
 **Mechatronische Systeme und Automatisierung:**
 Im Bereich Messtechnik kennen die Absolventinnen und Absolventen die Begriffe, Verfahren und Geräte der Messtechnik und können Auswirkungen einer Messwertumformung erklären und beschreiben. Sie können für gegebene Anwendungen Verfahren für die Digitalisierung analoger Signale und deren Rückumwandlung auswählen und anwenden. Sie können Messergebnisse beurteilen und Rückschlüsse auf die Messsystematik ziehen. Sie können Messketten entwerfen, um Messgrößen bestmöglich zu erfassen und aufzubereiten.
-Im Bereich Sensorik und Aktorik kennen die Absolventinnen und Absolventen das Verhalten und die zugrunde liegenden physikalischen Effekte von Sensoren und Aktoren. Sie verstehen die Ähnlichkeit von mechanischen und elektrischen Systemen. Sie können Sensoren und Aktoren auswählen sowie deren Umfeld auslegen. Sie können die Wechselwirkungen zwischen Messung und Messobjekt erkennen. Sie können für industrielle Aufgaben der Automatisierung Sensoren und Aktoren auswählen sowie die entsprechenden Ansteuerungen und Messketten auslegen.
+Im Bereich Sensorik und Aktorik kennen die Absolventinnen und Absolventen das Verhalten und die zu Grunde liegenden physikalischen Effekte von Sensoren und Aktoren. Sie verstehen die Ähnlichkeit von mechanischen und elektrischen Systemen. Sie können Sensoren und Aktoren auswählen sowie deren Umfeld auslegen. Sie können die Wechselwirkungen zwischen Messung und Messobjekt erkennen. Sie können für industrielle Aufgaben der Automatisierung Sensoren und Aktoren auswählen sowie die entsprechenden Ansteuerungen und Messketten auslegen.
 Im Bereich Steuerungs- und Regelungstechnik kennen die Absolventinnen und Absolventen das unterschiedliche Betriebsverhalten von gesteuerten und geregelten Systemen sowie die zugehörigen Grundlagen der Sicherheitstechnik. Sie können sicherheitstechnische Komponenten auswählen sowie Regelstrecken identifizieren und mathematisch beschreiben. Sie können steuerungstechnische Aufgaben nach Vorgaben lösen sowie Regler auswählen und einstellen.
 **Fertigungs- und Betriebstechnik (einschließlich Konstruktion und Projektmanagement sowie Werkstätte und Produktionstechnik):**
 Im Bereich Fertigungs- und Montagetechnik kennen die Absolventinnen und Absolventen die maßgeblichen Verfahren, Werkzeuge und Maschinen für die Herstellung und Montage von mechatronischen Bauteilen und Geräten. Sie können mechatronische Bauteile, Baugruppen und Geräte herstellen und montieren. Im Bereich Mess- und Prüftechnik kennen die Absolventinnen und Absolventen die maßgeblichen Mess- und Prüfverfahren zur Beurteilung von mechatronischen Bauteilen und Geräten und können Prüfverfahren sowie Vorschriften produktspezifisch festlegen.
@@ -28163,13 +28732,13 @@ Die Absolventinnen und Absolventen können Elemente der Handhabungstechnik besch
 Mess-, Steuerungs- und Regelungstechnik:
 Die Absolventinnen und Absolventen können im Bereich der Messtechnik spezielle Messverfahren zur Signalwandlung und Objekterkennung erklären, Probleme der Elektromagnetischen Verträglichkeit bearbeiten und Aufgaben der Steuerungstechnik und Regelungstechnik nach Vorgaben mathematisch beschreiben und lösen, sicherheitstechnische Komponenten auswählen und Regler einstellen.
 Feinwerktechnik:
-Die Absolventinnen und Absolventen können Feinwerktechnische Konstruktionselemente aufzählen und auswählen, im Bereich Gerätekonstruktion Geräte systematisch und produktionsfreundlich konstruieren sowie Projetabläufe planen und durchführen. Sie können Geräte der Feinwerktechnik für Bearbeitungen nutzen und Mehoden der Mikostrukturtechnik anwenden.
+Die Absolventinnen und Absolventen können Feinwerktechnische Konstruktionselemente aufzählen und auswählen, im Bereich Gerätekonstruktion Geräte systematisch und produktionsfreundlich konstruieren sowie Projetabläufe planen und durchführen. Sie können Geräte der Feinwerktechnik für Bearbeitungen nutzen und Methoden der Mikrostrukturtechnik anwenden.
 Fachspezifische Informationstechnik:
-Die Absolventinnen und Absolventen können Mikrocontroller auch unter Verwendung von Interrupts programmieren, geeignete Mikrocontrollerperipherie asuwählen sowie Mikrocontrollersysteme entwerfen, bauen, in Betrieb nehmen, testen und vernetzen. Im Bereich Webprogrammierung können sie Webseiten erstellen sowie Prozessdaten verarbeiten und visualisieren. Im Bereich Realisierung komplexer Projekte können sie mit Mikrocontrollern, Mikrocontrollersystemen und Hostrechnern Leitsysteme bzw. Client-Server-Systeme realisieren.
+Die Absolventinnen und Absolventen können Mikrocontroller auch unter Verwendung von Interrupts programmieren, geeignete Mikrocontrollerperipherie auswählen sowie Mikrocontrollersysteme entwerfen, bauen, in Betrieb nehmen, testen und vernetzen. Im Bereich Webprogrammierung können sie Webseiten erstellen sowie Prozessdaten verarbeiten und visualisieren. Im Bereich Realisierung komplexer Projekte können sie mit Mikrocontrollern, Mikrocontrollersystemen und Hostrechnern Leitsysteme bzw. Client-Server-Systeme realisieren.
 Dynamische Systeme:
 Die Absolventinnen und Absolventen können im Bereich Modellbildung mathematische Modelle für einfache Beispiele entwerfen. Im Bereich Dynamische Modelle können sie Modelle für mechatronische Systeme entwickeln, diese validieren, Simulationen durchführen und analysieren. Im Bereich Numerische Methoden und Simulation können sie Differential- und Differenzengleichungen aufstellen und mit numerischen Methoden lösen. Im Rahmen der Validierung können sie Ergebnisse analysieren sowie Rückschlüsse auf konstruktive Änderungen ableiten und Systeme optimieren.
 Elektronik:
-Die Absolventinnen und Absolventen können im Bereich Schaltungstechnik elektronische Schaltungen mit speziellen Eigenschaften aufbauen und in Betrieb nehmen sowie im Bereich Digitale Systeme elektronische Zähler realisieren. Im Bereich Übertragungstechnik können sie gängige Verfahren zur Mehrfachnutzung von Übertragungskanälen erklären und nutzen sowie die Grundlagen der Wellenausbreitung erläutern. Im Bereich Leistungssteuerung können sie geeignete Komponenten zur Leistungssteeuerung im Wechsel- und Drehstromkreis anwendungsorientiert auswählen, konzipieren und einsetzen.
+Die Absolventinnen und Absolventen können im Bereich Schaltungstechnik elektronische Schaltungen mit speziellen Eigenschaften aufbauen und in Betrieb nehmen sowie im Bereich Digitale Systeme elektronische Zähler realisieren. Im Bereich Übertragungstechnik können sie gängige Verfahren zur Mehrfachnutzung von Übertragungskanälen erklären und nutzen sowie die Grundlagen der Wellenausbreitung erläutern. Im Bereich Leistungssteuerung können sie geeignete Komponenten zur Leistungssteuerung im Wechsel- und Drehstromkreis anwendungsorientiert auswählen, konzipieren und einsetzen.
 **IV. SCHULAUTONOME LEHRPLANBESTIMMUNGEN**
 Siehe Anlage 1.
 **V. DIDAKTISCHE GRUNDSÄTZE**
@@ -28235,11 +28804,9 @@ Bereich Differentialrechnung
 - – Anfangswertprobleme mit linearen Differentialgleichungen erster und zweiter Ordnung mit konstanten Koeffizienten lösen und im Besonderen die Lösungsfälle der linearen und linearisierten Schwingungsgleichung mit konstanten Koeffizienten interpretieren.
 **Lehrstoff:**
 Bereich Fehlerrechnung
-Funktionen mehrerer Variablen:
-Darstellung von Funktionen von zwei Variablen; partielle Ableitungen; totales Differential, lineare Fehlerfortpflanzung und maximaler Fehler.
+Funktionen mehrerer Variablen: Darstellung von Funktionen von zwei Variablen, partielle Ableitungen; totales Differential, lineare Fehlerfortpflanzung und maximaler Fehler.
 Bereich Differentialrechnung
-Lineare Differential- und Differenzengleichungen:
-Lineare Differentialgleichungen erster und zweiter Ordnung mit konstanten Koeffizienten; elementare Lösungsmethoden.
+Lineare Differential- und Differenzengleichungen: Lineare Differentialgleichungen erster und zweiter Ordnung mit konstanten Koeffizienten; elementare Lösungsmethoden.
 8. Semester – Kompetenzmodul 8:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können im
@@ -28392,7 +28959,7 @@ Die Schülerinnen und Schüler können
 - – Berechnungen in linearen Netzwerken durchführen.
 **Lehrstoff:**
 Bereich Elektrotechnische Grundlagen – Gleichstromtechnik:
-Leiterwiderstand, Temperaturverhalten von Widerständen,Ohmsches Gesetz, Kirchhoffsche Gesetze, Überlagerungsprinzip, Ersatzschaltbilder, Arbeit, Energie, Leistung, Wirkungsgrad.
+Leiterwiderstand, Temperaturverhalten von Widerständen, Ohmsches Gesetz, Kirchhoffsche Gesetze, Überlagerungsprinzip, Ersatzschaltbilder, Arbeit, Energie, Leistung, Wirkungsgrad.
 Bereich Schaltungstechnik – Grundschaltungen mit Widerständen:
 Schaltungen von Widerständen.
 4. Semester – Kompetenzmodul 4:
@@ -28487,7 +29054,7 @@ Die Schülerinnen und Schüler können
 **Lehrstoff:**
 Bereich Bauelemente – Leistungshalbleiter:
 Leistungshalbleiter für Gleich- und Wechselstrom, Halbleiterrelais.
-Bereich Schatungstechnik – Elektronische Stromversorgungen:
+Bereich Schaltungstechnik – Elektronische Stromversorgungen:
 Schaltbrücke für Gleichstrom und Wechselstrom.
 Bereich Antriebe und Anlagen – Stromrichter:
 Betriebsarten, Umkehrstromrichter, Frequenzumrichter, Störstrahlung, Netzrückwirkung.
@@ -28864,7 +29431,8 @@ III. Jahrgang:
 Die Schülerinnen und Schüler können
 - – mit Norm- und Herstellerdatenblättern sowie Katalogen von mechanischen, elektrischen bzw. elektronischen Komponenten arbeiten;
 - – einfache technische Dokumentationen unter Einhaltung der gültigen Vorschriften und Normen erstellen;
-- – einfache Konstruktionsaufgaben selbstständig sowie in Teams unter Einhaltung der gültigen Vorschriften und Normen ausführen.
+- – einfache Konstruktionsaufgaben selbstständig sowie in Teams unter Einhaltung der gültigen Vorschriften und Normen ausführen;
+- – Anwendungen von einfachen Projekt- und Zeitmanagement Tools.
 **Lehrstoff:**
 Bereich Konstruktion – Technische Dokumentation:
 Dokumentation eines vorgegebenen mechatronischen Gerätes (Stücklisten, Funktionsbeschreibungen).
@@ -28876,7 +29444,8 @@ Die Schülerinnen und Schüler können
 - – mit Norm- und Herstellerdatenblättern sowie Katalogen von mechanischen, elektrischen bzw. elektronischen Komponenten arbeiten;
 - – technische Dokumentationen erstellen und interpretieren;
 - – Konstruktionsaufgaben selbstständig sowie in Gruppen unter Einhaltung der gültigen Vorschriften und Normen ausführen;
-- – einfache Zeitpläne zu den Projekten erstellen.
+- – einfache Zeitpläne zu den Projekten erstellen;
+- – Anwendungen von einfachen Projekt- und Zeitmanagement Tools in der Praxis anhand von Projekten.
 **Lehrstoff:**
 Bereich Konstruktion – Konstruktion mechatronischer Baugruppen:
 Entwurf von mechatronischen Baugruppen. Darstellung und Dokumentation durch computerunterstütztes Konstruieren.
@@ -28974,13 +29543,13 @@ Zuschneiden, Richten, Bohren, Stanzen, Biegen, Verschrauben und Vernieten von Bl
 Kunststofftechnik:
 Manuelle und maschinelle Bearbeitung und Verarbeitung von Kunststoffen. Oberflächenbearbeitung, Gießharz und Klebetechniken. Wiederverwertung von Kunststoffen.
 Elektrotechnische Grundausbildung:
-Zurichten und Verlegen von blanken und isolierten Leitungen, herstellen von Verbindungen. Kabelkonfektionierung und einfache Installationsschaltungen. Visuelles Erkennen von elektrischen und elektronischen Bauteilen.
+Zurichten und Verlegen von blanken und isolierten Leitungen, Herstellen von Verbindungen. Kabelkonfektionierung und einfache Installationsschaltungen. Visuelles Erkennen von elektrischen und elektronischen Bauteilen.
 II. Jahrgang:
 Die Zuordnung der Bildungs- und Lehraufgaben und des Lehrstoffs der nachstehenden Werkstättenbereiche zum 3. und 4. Semester (Kompetenzmodule 3 und 4) erfolgt nach Maßgabe der räumlichen und sonstigen organisatorischen Gegebenheiten.
 3. und 4. Semester – Kompetenzmodule 3 und 4:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
-- – die im Fachgebiet verwendeten Einrichtungen, Werkzeuge und Maschinen wirtschaftlich handhaben und instand halten;
+- – die im Fachgebiet verwendeten Einrichtungen, Werkzeuge und Maschinen wirtschaftlich handhaben und instandhalten;
 - – facheinschlägige Erzeugnisse höheren Schwierigkeitsgrades herstellen;
 - – die Arbeitsgänge und Arbeitsergebnisse in exakter Fachsprache beschreiben.
 **Lehrstoff:**
@@ -29023,7 +29592,7 @@ Die Zuordnung der Bildungs- und Lehraufgaben und des Lehrstoffs der nachstehende
 7. und 8. Semester – Kompetenzmodule 7 und 8:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
-- – die im Fachgebiet verwendeten Messgeräte und Messsysteme wirtschaftlich handhaben und instand halten;
+- – die im Fachgebiet verwendeten Messgeräte und Messsysteme wirtschaftlich handhaben und instandhalten;
 - – die Aufgaben einer Arbeitsvorbereitung wiedergeben und Planungssoftware einsetzen;
 - – den Aufbau, die Funktion sowie die Steuerungs- und Regelungsmöglichkeiten der in Montagesystemen eingesetzten Komponenten verstehen;
 - – Industrieroboter und in der Zerspanungstechnik eingesetzte Maschinen programmieren.
@@ -29039,7 +29608,7 @@ CNC in der Zerspanungstechnik. Programmieren von Industrierobotern für einfache
 V. Jahrgang – Kompetenzmodul 9:
 Die Zuordnung der Bildungs- und Lehraufgaben und des Lehrstoffs der nachstehenden Laboratoriumsbereiche zum 9. und 10. Semester erfolgt nach Maßgabe der räumlichen und sonstigen organisatorischen Gegebenheiten.
 9. und 10. Semester:
-**Bildungs- und Lehraufgabe :**
+**Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
 - – Industrieroboter programmieren sowie in Fertigungs- und Montagesysteme integrieren;
 - – den Ablauf der CAD/CAM-Technik verstehen und Programme für die Fertigung komplexer Werkstücke an CNC-Maschinen erstellen;
@@ -29347,6 +29916,44 @@ Bereich Übertragungstechnik:
 Wellenausbreitung.
 Bereich Leistungssteuerung:
 Wellenpaketsteuerung, Phasenanschnittsteuerung, Oberwellen.
+**1.8 DIGITALE CASE STUDIES**
+IV. Jahrgang:
+7. Semester – Kompetenzmodul 7:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können
+- – individuelle und in Teamarbeit auszuführende Aufgabenstellungen der Digitalisierung realisieren;
+- – Projekt- und Zeitmanagement Tools anwenden und für ihre Aufgaben einsetzen („3-Ws“);
+- – einfache, industrie-nahe Aufgaben erfassen sowie einfache Prozesse erkennen und analysieren;
+- – Lösungsansätze mit Fokus auf Nachhaltigkeit erarbeiten und formulieren;
+- – Komponenten zur Messwerterfassung, -verarbeitung und der Datenkommunikation auswählen und anwenden;
+- – Prozessdaten verarbeiten.
+**Lehrstoff:**
+Teamarbeit, Projekt- und Zeitmanagement; Applikationen zur Messwert-Erfassung oder/und Verarbeitung.
+8. Semester – Kompetenzmodul 8:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können
+- – einfache industrie-nahe gestellte Aufgaben miteinander vernetzen;
+- – Anwendungen erstellen, Datenanalysen durchführen und darstellen;
+- – Projekt- und Zeitmanagement Tools einsetzen.
+**Lehrstoff:**
+Applikations-Entwurf und Implementierung; Datenanalyse; Projekt- und Zeitmanagement.
+V. Jahrgang – Kompetenzmodul 9:
+9. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können
+- – Komplexe industrienahe gestellte Aufgaben erfassen sowie komplexe Prozesse erkennen und analysieren;
+- – Digitalisierungs-Anwendungen unter Beachtung der Nachhaltigkeit erstellen;
+- – Mensch-Maschine-Interaktionen anwenden.
+**Lehrstoff:**
+Interface Implementierung (Informationen strukturiert darstellen, Orientierung und Navigation, Interaktion); Spezielle Ein- und Ausgabemöglichkeiten (z. B., Sprache, Objekterkennung, Gesten, …), Anwendungsbereiche (Produktion, Digitalisierung, Nachhaltigkeit).
+10. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können
+- – Systeme vernetzen;
+- – Cloud-Dienste anwenden;
+- – Methoden der Softwareentwicklung anwenden.
+**Lehrstoff:**
+Realisierung eines Projektes mit den Inhalten: Netzwerke und Protokolle im Fertigungs- und Produktionsprozess, Clouds und Services, Software Engineering, Interfaces zwischen Komponenten und Systemen unter Berücksichtigung von Nachhaltigkeitsaspekten.
 **D. Pflichtpraktikum**
 Siehe Anlage 1.
 **Freigegenstände, Unverbindliche Übung, Förderunterricht**
