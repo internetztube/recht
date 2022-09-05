@@ -127,7 +127,7 @@ Die Erziehungsberechtigten (§ 62) haben für die Erfüllung der Schulpflicht, i
 (5) Der Schülerheimbeitrag ist von jenen Personen zu leisten, die nach den landarbeitsrechtlichen oder sonstigen Vorschriften für die aus dem Schulbesuch erwachsenden Kosten aufzukommen haben. Ist dieser Beitrag im Hinblick auf die Einkommens-, Vermögens- und Familienverhältnisse des Beitragspflichtigen nicht oder nur teilweise zumutbar, können nichtrückzahlbare Beihilfen aus Landesmitteln in entsprechender Höhe gewährt werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40019940","since":"2018-07-17","amended_by":"LGBl. Nr. 37/2018"} -->
+<!-- {"label":"§ 11","id":"LBG40024316","since":"2022-09-05","amended_by":"LGBl. Nr. 89/2021"} -->
 
 **§ 11**
 **Lehrpläne**
@@ -139,7 +139,7 @@ Die Erziehungsberechtigten (§ 62) haben für die Erfüllung der Schulpflicht, i
 (3) Neben den Pflichtgegenständen können alternative Pflichtgegenstände, Freigegenstände, unverbindliche Übungen sowie Förderunterricht vorgesehen werden. In den Lehrplänen kann auch bestimmt werden, daß zwei oder mehrere der vorgesehenen Pflichtgegenstände als alternative oder als zusammengefaßte Pflichtgegenstände (Gegenstandsgruppen) zu führen sind.
 (4) In den Lehrplänen können die Unterrichtsgegenstände bestimmt werden, in denen aus organisatorischen oder erzieherischen Gründen der Unterricht statt für die gesamte Klasse in Schülergruppen zu erteilen ist. Die Schulleiterin oder der Schulleiter hat unter Bedachtnahme auf die Erfordernisse der Pädagogik, Sicherheit und Schulorganisation nach Maßgabe der der Schule zugeteilten Lehrpersonalressourcen festzulegen unter welchen Voraussetzungen Schülergruppen zu bilden sind. Es können Schülerinnen und Schüler mehrerer Klassen zur Erreichung der Mindestzahl zusammengefasst werden. Die Festlegungen sind der Schulbehörde spätestens vier Wochen vor dem Ende des Unterrichtsjahres, das dem betreffenden Schuljahr vorangeht, zur Genehmigung vorzulegen. Die Schulbehörde hat die Genehmigung bis zum Ende des laufenden Unterrichtsjahres zu erteilen oder aus Gründen der Pädagogik, Sicherheit oder Organisation oder aufgrund der Lehrpersonalressourcen Änderungen vorzunehmen. Die Entscheidung ist ohne Aufschub der Schulleiterin oder dem Schulleiter bekannt zu geben. Diese oder dieser hat die Entscheidung dem Schulgemeinschaftsausschuss umgehend zur Kenntnis zu bringen.
 (5) Im Sinne dieses Gesetzes sind zu verstehen:
-- a) unter Pflichtgegenständen jene Unterrichtsgegenstände, deren Besuch für alle in die betreffende Schule aufgenommenen Schüler Pflicht ist; der Religionsunterricht ist Pflichtgegenstand, sofern nicht auf Grund des § 1 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, eine schriftliche Abmeldung erfolgt ist;
+- a) unter Pflichtgegenständen jene Unterrichtsgegenstände, deren Besuch für alle in die betreffende Schule aufgenommenen Schüler Pflicht ist; der Religionsunterricht ist Pflichtgegenstand, sofern nicht auf Grund des § 1 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, eine schriftliche Abmeldung erfolgt ist. Ab der 9. Schulstufe ist für jene Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen, der Pflichtgegenstand Ethik im Ausmaß von zwei Wochenstunden vorzusehen;
 - b) unter alternativen Pflichtgegenständen jene Unterrichtsgegenstände, deren Besuch zur Wahl gestellt wird, wobei einer von mehreren Unterrichtsgegenständen (Gegenstandsgruppen) gewählt werden muß und der damit gewählte Unterrichtsgegenstand wie ein Pflichtgegenstand gewertet wird;
 - c) unter Freigegenständen jene Unterrichtsgegenstände und unter unverbindlichen Übungen jene Unterrichtsveranstaltungen, zu deren Besuch eine Anmeldung zu Beginn des Schuljahres erforderlich ist und die nicht wie Pflichtgegenstände gewertet werden;
 - d) unter Förderunterricht jene Unterrichtsstunden, deren Besuch nicht verpflichtend ist und die nicht gewertet werden werden für solche Schüler, die zusätzlich zu den Pflichtgegenständen (lit. a und b) eines weiteren Lernangebotes bedürfen;
@@ -156,13 +156,14 @@ Die Erziehungsberechtigten (§ 62) haben für die Erfüllung der Schulpflicht, i
 (4) Hiedurch werden die Vorschriften des Lehrerdienstrechtes, bei Religionslehren auch jene des Religionsunterrichtsrechtes, nicht berührt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40019941","since":"2018-07-17","amended_by":"LGBl. Nr. 37/2018"} -->
+<!-- {"label":"§ 13","id":"LBG40024317","since":"2022-09-05","amended_by":"LGBl. Nr. 89/2021"} -->
 
 **§ 13**
 **Klassenschülerzahl**
 (1) Die Zahl der Schülerinnen und Schüler in einer Klasse ist von der Schulleiterin oder dem Schulleiter unter Bedachtnahme auf die Erfordernisse der Pädagogik, Sicherheit und räumlichen Verhältnisse an der Schule nach Maßgabe der der Schule zugeteilten Lehrpersonalressourcen festzulegen. § 11 Abs. 4 ist anzuwenden.
 (2) Die Zahl der Schüler in einer Klasse darf 30 nicht überschreiten. Wenn die Einhaltung dieser Schülerzahl aus nicht behebbaren personellen und räumlichen Gründen undurchführbar ist, kann die Klassenschülerzahl mit Zustimmung der Schulbehörde auf 36 erhöht werden.
 (3) Die Schulleiterin oder der Schulleiter hat nach Maßgabe der der Schule zugeteilten Lehrpersonalressourcen festzulegen, bei welcher Mindestzahl von Anmeldungen ein alternativer Pflichtgegenstand, ein Freigegenstand oder eine unverbindliche Übung sowie bei welcher Mindestzahl von Schülerinnen und Schülern ein Förderunterricht abzuhalten ist. Sie oder er hat überdies zu bestimmen, bei Unterschreitung welcher Mindestzahl von teilnehmenden Schülerinnen und Schülern ein Freigegenstand oder eine unverbindliche Übung ab Ende des laufenden Beurteilungsabschnittes nicht mehr weiterzuführen ist. Sofern die Mindestzahl für die Führung der erwähnten Unterrichtsveranstaltungen in einer Klasse zu gering ist, können Schülerinnen und Schüler mehrerer Klassen zur Erreichung der Mindestzahl zusammengefasst werden. § 11 Abs. 4 ist anzuwenden.
+(4) Der Pflichtgegenstand Ethik ist möglichst zeitgleich mit dem Religionsunterricht jener gesetzlich anerkannten Kirchen- und Religionsgesellschaften durchzuführen, der die höchste Zahl an Schülerinnen und Schülern der Schule angehört. Wenn Kirchen- und Religionsgesellschaften den Religionsunterricht in kooperativer Form abhalten, so ist für die Ermittlung der Zahl der Schülerinnen und Schüler die Summe aller Angehörigen der an der Kooperation teilnehmenden Kirchen- und Religionsgesellschaften zu bilden. Sind weniger als fünf Schülerinnen oder Schüler einer Klasse zur Teilnahme am Ethikunterricht verpflichtet, so sind sie zunächst mit Schülerinnen oder Schülern anderer Klassen der gleichen Schulstufe, und schließlich anderer Klassen unterschiedlicher Schulstufen zusammenzuziehen, bis die Zahl fünf oder mehr als fünf beträgt.
 
 ## § 13a
 <!-- {"label":"§ 13a","id":"LBG40019942","since":"2018-07-17","amended_by":"LGBl. Nr. 37/2018"} -->
@@ -241,13 +242,13 @@ zu führen.
 (3) Die Berufsschule kann ein bis drei Schulstufen umfassen, wobei jeder Schulstufe - soweit es die Schülerzahl zuläßt - eine Klasse zu entsprechen hat. Bei einer Schülerzahl von weniger als 18 je Schulstufe können unter Bedachtnahme auf die Bestimmungen des § 13 Klassen gleicher Schulstufe verschiedener Fachrichtungen zur Unterrichtserteilung in bestimmten Gegenständen zu einer Klasse zusammengefaßt werden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG12002836","since":"1985-07-30"} -->
+<!-- {"label":"§ 18","id":"LBG40024318","since":"2022-09-05","amended_by":"LGBl. Nr. 89/2021"} -->
 
 **§ 18**
 **Lehrplan**
 (1) Im Lehrplan der Berufsschule sind als Pflichtgegenstände vorzusehen:
 - a) für alle Fachrichtungen:
-Religion, Deutsch (einschließlich Schriftverkehr), Rechnen, Politische Bildung, Lebenskunde, Leibesübungen;
+Religion, Deutsch und Kommunikation (einschließlich Schriftverkehr), Mathematik, Lebende Fremdsprache, Politische Bildung, Ökologie und Umweltkunde, Persönlichkeitsbildung, Bewegung und Sport. Ab der 9. Schulstufe ist für jene Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen, der Pflichtgegenstand Ethik im Ausmaß von zwei Wochenstunden vorzusehen;
 - b) für die Fachrichtung Landwirtschaft:
 Planzenproduktion, Tierproduktion;
 - c) für die Fachrichtung Ländliche Hauwirtschaft:
@@ -311,13 +312,13 @@ zu führen.
 - d) Fachschulen, die auf eine vorgelagerte Berufsausbildung oder eine nach der Erfüllung der allgemeinen Schulpflicht erfolgte Schulausbildung aufbauen (weiterführende Fachschulen).
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG40009613","since":"1997-07-08","amended_by":"LGBl. Nr. 38/1997"} -->
+<!-- {"label":"§ 20","id":"LBG40024319","since":"2022-09-05","amended_by":"LGBl. Nr. 89/2021"} -->
 
 **§ 20**
 **Lehrplan**
 (1) Im Lehrplan der Fachschulen sind als Pflichtgegenstände vorzusehen:
 - a) für alle Fachrichtungen:
-Religion, Deutsch, Mathematik, Politische Bildung, Rechtskunde, Wirtschaftskunde, Betriebswirtschaft und Buchführung, Lebenskunde, Leibesübungen;
+Religion, Deutsch und Kommunikation (einschließlich Schriftverkehr), Mathematik, Lebende Fremdsprache, Politische Bildung, Ökologie und Umweltkunde, Persönlichkeitsbildung, Bewegung und Sport. Ab der 9. Schulstufe ist für jene Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen, der Pflichtgegenstand Ethik im Ausmaß von zwei Wochenstunden vorzusehen;
 - b) für die Fachrichtung Landwirtschaft:
 Pflanzenproduktion, Tierproduktion, Landtechnik und Baukunde;
 - c) für die Fachrichtung Ländliche Hauswirtschaft:
