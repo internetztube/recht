@@ -13,7 +13,7 @@ language_status: "official"
 # Schulzeitverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40231170","since":"2021-09-01","amended_by":"BGBl. II Nr. 51/2021"} -->
+<!-- {"label":"§ 1","id":"NOR40250506","since":"2022-09-05","amended_by":"BGBl. II Nr. 2/2023"} -->
 
 **Allgemeine Bestimmungen**
 § 1. (1) Diese Verordnung gilt für die
@@ -27,7 +27,8 @@ language_status: "official"
 - 8. Schulen für wirtschaftliche Berufe,
 - 9. Höhere land- und forstwirtschaftliche Lehranstalten,
 - 10. Für als Schulen für Berufstätige geführte Kollegs und Lehrgänge an Bildungsanstalten für Elementarpädagogik sowie an Bildungsanstalten für Sozialpädagogik;
-- 11. Höhere technische und gewerbliche Lehranstalten.
+- 11. Höhere technische und gewerbliche Lehranstalten,
+- 12. Gewerbliche, technische und kunstgewerbliche Fachschulen.
 (2) Soweit nicht in den folgenden Paragraphen im Hinblick auf die besonderen Erfordernisse der betreffenden Schulart Sonderbestimmungen getroffen werden, gelten die §§ 2 bis 4 des Schulzeitgesetzes 1985 einschließlich der darin enthaltenen Verordnungsermächtigungen für die im Abs. 1 genannten Schularten.
 
 ## § 2
@@ -102,6 +103,12 @@ language_status: "official"
 
 **Sonderbestimmungen für höhere technische und gewerbliche Lehranstalten**
 § 9a. An der höheren Lehranstalt für Hairstyling, Visagistik und Maskenbildnerei beginnen die Hauptferien für Schülerinnen und Schüler des III. Jahrganges am 1. Juni. Das Schuljahr des IV. Jahrganges beginnt am 1. Montag im Oktober.
+
+## § 9b
+<!-- {"label":"§ 9b","id":"NOR40250508","since":"2022-09-05","amended_by":"BGBl. II Nr. 2/2023"} -->
+
+**Sonderbestimmungen für gewerbliche, technische und kunstgewerbliche Fachschulen**
+§ 9b. An Fachschulen für Keramik und Ofenbau mit Ausbildungsschwerpunkt Keramik, für die nach Maßgabe des Lehrplans die Dauer des Pflichtpraktikums in der unterrichtsfreien Zeit schulautonom mit 16 Wochen festgelegt wurde, beginnt das Schuljahr für Schülerinnen und Schüler der 3. Klassen drei Wochen nach dem im Schulzeitgesetz 1985 geregelten Beginn des Schuljahres.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40238142","since":"2021-10-01","amended_by":"BGBl. II Nr. 415/2021"} -->
