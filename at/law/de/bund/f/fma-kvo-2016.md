@@ -347,7 +347,7 @@ bis zum 30. Juni des Folgejahres zu übermitteln. Etwaige Fremdwährungsbeträge
 - 7. soweit auf Bestimmungen der Verordnung (EU) 2016/1011, in dieser Verordnung BMR genannt, verwiesen wird, so ist die Verordnung (EU) 2016/1011 über Indizes, die bei Finanzinstrumenten und Finanzkontrakten als Referenzwert oder zur Messung der Wertentwicklung eines Investmentfonds verwendet werden, und zur Änderung der Richtlinien 2008/48/EG und 2014/17/EU sowie der Verordnung (EU) Nr. 596/2014, ABl. Nr. L 171 vom 29.06.2016 S. 1, in der Fassung der Verordnung (EU) 2021/168, ABl. Nr. L 49 vom 12.02.2021 S. 6, anzuwenden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40238102","since":"2021-09-29","amended_by":"BGBl. II Nr. 408/2021"} -->
+<!-- {"label":"§ 23","id":"NOR40247020","since":"2022-09-08","amended_by":"BGBl. II Nr. 339/2022"} -->
 
 **Inkrafttreten, Außerkrafttreten und Übergangsbestimmungen**
 § 23. (1) Diese Verordnung tritt mit 1. Jänner 2016 in Kraft.
@@ -366,3 +366,4 @@ bis zum 30. Juni des Folgejahres zu übermitteln. Etwaige Fremdwährungsbeträge
 (10) § 1 Z 2, § 3 Abs. 1 Z 3 lit. a sowie Z 4 und 5, § 4 Abs. 1 und 2, § 6 Abs. 1 Z 3 bis 5 und Abs. 2, § 7 Abs. 4 Z 11 und 12, § 9 Abs. 1, § 17 Abs. 1 und 4, § 20 Abs. 1, § 21a samt Überschriften und § 22 in der Fassung der Verordnung BGBl. II Nr. 368/2020 treten mit 30. September 2020 in Kraft. Unbeschadet bescheidmäßig aufgegebener Meldepflichten gemäß § 28 Abs. 6 letzter Satz FM-GwG sind Referenzdaten gemäß § 21a Abs. 2 erstmalig für den Zeitraum vom 2. Halbjahr 2020 bis zum 1. Halbjahr 2021 gemäß § 21a Abs. 1 bis zum 10. August 2021 zu melden.
 (11) (zu § 21a): Für das FMA-Geschäftsjahr 2020 haben Kostenpflichtige gemäß § 3 Abs. 1 Z 5 einheitlich einen pauschalen Kostenbeitrag in Höhe von 500 Euro und für das FMA-Geschäftsjahr 2021 eine pauschale Vorauszahlung in Höhe von 500 Euro zu leisten.
 (12) § 21a Abs. 3 und 5 und § 22 in der Fassung der Verordnung BGBl. II Nr. 408/2021 treten mit 30. September 2021 in Kraft.
+(13) § 1 Z 3, § 3 Abs. 1 Z 3 lit. h, § 3 Abs. 3, § 6 Abs. 1 Z 3 lit. e, § 7 Abs. 4, § 9 Abs. 1, § 13, § 14 Abs. 1, 3 und 4, § 14a samt Überschrift, § 15 Abs. 5, § 16 Abs. 1, § 17 Abs. 1, 2 und 3, § 19 Abs. 1, § 20 Abs. 1, 2 und 3, § 21 Abs. 1 und Abs. 2 zweiter Satz und § 22 in der Fassung der Verordnung BGBl. II Nr. 339/2022 treten mit 15. September 2022 in Kraft.
