@@ -13,7 +13,7 @@ language_status: "official"
 # FMA-Incoming-Plattformverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40238062","since":"2021-09-27","amended_by":"BGBl. II Nr. 403/2021"} -->
+<!-- {"label":"§ 1","id":"NOR40246994","since":"2022-09-08","amended_by":"BGBl. II Nr. 334/2022"} -->
 
 **Ausschließliche elektronische Einbringung**
 § 1. (1) Die Anzeigen, Übermittlungen, Unterrichtungen, das Zur-Kenntnis-Bringen und das Vorlegen gemäß folgender Bestimmungen haben in elektronischer Form im Wege der Incoming-Plattform der FMA zu erfolgen:
@@ -31,10 +31,12 @@ language_status: "official"
 - 11. § 11 Abs. 2, § 21 Abs. 1, § 23 Abs. 1 und 5, § 24 Abs. 1 bis 3, § 63 Abs. 5, § 65 Abs. 3, § 66 Abs. 3 Z 4, § 79 Abs. 3, § 85 Abs. 2, § 86 Abs. 1, 4 und 5, § 87 Abs. 4, § 92 Abs. 1, 2 und 5, § 100 Abs. 4, § 102 Abs. 1, § 109 Abs. 2 und 4, § 115 Abs. 2 und 4, § 116 Abs. 3, § 122 Abs. 1 und 3, § 123 Abs. 3 und 4, § 127 Abs. 1 bis 3, § 176 Abs. 1, § 185 Abs. 2, § 193 Abs. 3, § 194 Abs. 2 und 3, § 196 Abs. 3, § 202 Abs. 4, § 203 Abs. 2 und 3, § 220 Abs. 1, § 221 Abs. 1 und 3, § 224 Abs. 2, § 225 Abs. 1 in Verbindung mit § 122 Abs. 1 und 3, § 225 Abs. 2, § 248 Abs. 2 bis 6 und 8, § 250 Abs. 1 und 2, § 260 Abs. 1, § 265 Abs. 1, § 272 Abs. 2, § 273 Abs. 4, § 278 Abs. 1, § 279 Abs. 1, § 280 Abs. 1 und 3, § 300 Abs. 3, § 305 Abs. 1 Z 3 und Abs. 6, § 306 Abs. 1 und § 309 Abs. 1 des Versicherungsaufsichtsgesetzes 2016 – VAG 2016, BGBl. I Nr. 34/2015, in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2020;
 - 12. Art. 300 Z. 2, Art. 312, Art. 362, Art. 368, Art. 373 der Delegierten Verordnung (EU) Nr. 35/2015 zur Ergänzung der Richtlinie 2009/138/EG betreffend die Aufnahme und Ausübung der Versicherungs- und Rückversicherungstätigkeit (Solvabilität II), ABl. Nr. L 12 vom 17.01.2015 S. 1, zuletzt geändert durch die Delegierte Verordnung (EU) 2020/442, ABl. Nr. L 92 vom 26.03.2020 S. 1, in der Fassung der Berichtigung ABl. Nr. L 221 vom 10.07.2020 S. 3;
 - 13. § 22 Abs. 5 des Finanzmarktaufsichtsbehördengesetzes – FMABG, BGBl. I Nr. 97/2001, in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2021;
-- 14. § 2 Abs. 6 erster Satz, § 31 Abs. 6 und § 34 Z 1 bis 13 des Einlagensicherungs- und Anlegerentschädigungsgesetzes – ESAEG, BGBl. I Nr. 117/2015, in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018.
+- 14. § 2 Abs. 6 erster Satz, § 31 Abs. 6 und § 34 Z 1 bis 13 des Einlagensicherungs- und Anlegerentschädigungsgesetzes – ESAEG, BGBl. I Nr. 117/2015, in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018;
+- 15. § 13 Abs. 2 und 3 des PEPP-Vollzugsgesetzes, BGBl. I Nr. 74/2022, und gemäß Art. 6, Art. 8 Abs. 1 Buchstabe a und Art. 21 der Verordnung (EU) 2019/1238 über ein Paneuropäisches Privates Pensionsprodukt (PEPP), ABl. Nr. L 198 vom 25.7.2019 S. 1;
+- 16. § 29 Abs. 1 Z 3, 4, 8 und 11 des Pfandbriefgesetzes – PfandBG, BGBl. I Nr. 199/2021.
 (1a) Die Anzeigen, Übermittlungen, Unterrichtungen, das Zur-Kenntnis-Bringen und das Vorlegen gemäß folgender Bestimmungen haben in elektronischer Form im Wege des IMAS Portals zu erfolgen:
 - 1. § 28a Abs. 4 und § 73 Abs. 1 Z 3, 8, 11, Abs. 1a und Abs. 1b Z 1 und 2 BWG, soweit es sich um Einbringungen anlässlich von Änderungen in der Person bei einem bedeutenden beaufsichtigten Unternehmen gemäß Art. 2 Nr. 16 der Verordnung (EU) Nr. 468/2014 zur Einrichtung eines Rahmenwerks für die Zusammenarbeit zwischen der Europäischen Zentralbank und den nationalen zuständigen Behörden und den nationalen benannten Behörden innerhalb des einheitlichen Aufsichtsmechanismus (SSM-Rahmenverordnung) (EZB/2014/17), ABl. Nr. L 141 vom 14.05.2014 S. 1, in der Fassung der Berichtigung ABl. Nr. L 65 vom 08.03.2018 S. 49, handelt;
-- 2. § 9 Abs. 5, § 10 Abs. 2, 5 und 6 BWG, soweit die Anzeigepflicht ein bedeutendes beaufsichtigtes Unternehmen gemäß Art. 2 Nr. 16 der Verordnung (EU) Nr. 468/2014 trifft.
+- 2. § 9 Abs. 5, § 10 Abs. 2, 5 und 6 sowie § 25 Abs. 5 BWG, soweit die Anzeigepflicht ein bedeutendes beaufsichtigtes Unternehmen gemäß Art. 2 Nr. 16 der Verordnung (EU) Nr. 468/2014 trifft.
 (2) Die Pflicht zur elektronischen Einbringung im Wege der Incoming-Plattform der FMA gemäß Abs. 1 sowie im Wege des IMAS Portals des einheitlichen Aufsichtsmechanismus gemäß Abs. 1a besteht nicht,
 - 1. soweit eine Übermittlung gemäß § 21 Abs. 1 BaSAG
   - a) aufgrund einer Verordnung der FMA auf einem anderen Meldeweg einzubringen ist, oder
@@ -49,7 +51,7 @@ language_status: "official"
 § 2. Die Incoming-Plattform ist eine webbasierte Applikation der FMA und der OeNB, welche über die Webauftritte von OeNB und FMA erreichbar ist und die, soweit gesetzlich vorgesehen, der gleichzeitigen Übermittlung von Daten, Meldungen und Dokumenten an beide Institutionen ausschließlich auf elektronischem Weg dient. Sie gewährleistet ein hohes Sicherheitsniveau durch ein mehrstufiges, vollständiges Source-Code-Audit bei der Zertifizierung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40238063","since":"2021-09-25","amended_by":"BGBl. II Nr. 403/2021"} -->
+<!-- {"label":"§ 3","id":"NOR40246995","since":"2022-09-08","amended_by":"BGBl. II Nr. 334/2022"} -->
 
 **In-Kraft-Treten**
 § 3. (1) Diese Verordnung tritt mit 1. Juli 2010 in Kraft.
@@ -64,3 +66,4 @@ language_status: "official"
 (10) § 1 Abs. 1 Z 11 in der Fassung der Verordnung BGBl. II Nr. 411/2019 ist erstmals auf Meldungen zum Stichtag 1. Jänner 2020 anzuwenden.
 (11) § 1 Abs. 1 Z 1a, 11 und 12 in der Fassung der Verordnung BGBl. II Nr. 585/2020 tritt mit 1. Jänner 2021 in Kraft. § 1 Abs. 1 Z 1, Abs. 1a und Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 585/2020 tritt mit 27. Jänner 2021 in Kraft.
 (12) § 1 Abs. 1 Z 1, 10 und 13, Abs. 1a sowie Abs. 2 Z 1 in der Fassung der Verordnung BGBl. II Nr. 403/2021 tritt mit 27. September 2021 in Kraft.
+(13) § 1 Abs. 1 Z 14, 15 und 16 sowie § 1 Abs. 1a Z 2 in der Fassung der Verordnung BGBl. II Nr. 334/2022 treten mit dem der Kundmachung folgenden Tag in Kraft. § 1 Abs. 1a Z 2 ist ab dem von der Europäischen Zentralbank bekannt gegebenen Zeitpunkt der technischen Verfügbarkeit und Einsatzbereitschaft des Moduls des IMAS Portals betreffend Anzeigen über die beabsichtigte Auslagerung wesentlicher bankbetrieblicher Aufgaben gemäß § 25 Abs. 5 BWG anzuwenden, jedenfalls aber ab 1. Jänner 2023.
