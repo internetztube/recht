@@ -44,7 +44,7 @@ language_status: "official"
 § 5. Die Gebühr ist auch dann zu entrichten, wenn die bei der in Betracht kommenden Tarifpost angegebenen Rechtsvorschriften zwar geändert wurden, die gebührenpflichtige Tätigkeit jedoch ihrem Wesen und Inhalt nach unverändert geblieben ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40240256","since":"2021-12-23","amended_by":"BGBl. II Nr. 571/2021"} -->
+<!-- {"label":"§ 6","id":"NOR40247004","since":"2022-09-08","amended_by":"BGBl. II Nr. 340/2022"} -->
 
 § 6. (1) Diese Verordnung tritt mit 1. Juli 2004 in Kraft. Sie ist auf zum Zeitpunkt ihres In-Kraft-Tretens anhängige Verwaltungsverfahren nicht anzuwenden.
 (2) Z 9, Z 51a, Z 52, Z 52a sowie die Z 73 bis 76 im 2. Teil 2. Abschnitt in der Fassung der Verordnung BGBl. II Nr. 234/2005 treten mit 10. August 2005 in Kraft.
@@ -68,6 +68,7 @@ language_status: "official"
 - 1. Der 2. Teil 2. Abschnitt TP I.D.1. samt Überschrift und der 2. Teil 2. Abschnitt TP I.E.1. in der Fassung der Verordnung BGBl. II Nr. 409/2021 treten mit Ablauf des 7. Juli 2022 außer Kraft;
 - 2. der 2. Teil 2. Abschnitt TP I.E.2. in der Fassung der Verordnung BGBl. II Nr. 571/2021 tritt mit 1. Jänner 2022 in Kraft;
 - 3. der 2. Teil 2. Abschnitt TP III.C.1., TP III.C.23., TP III.E.1. und TP III.E.25. in der Fassung der Verordnung BGBl. II Nr. 571/2021 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+(20) Der 2. Teil samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 340/2022 tritt mit 15. September 2022 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40240289","since":"2022-07-08","amended_by":"BGBl. II Nr. 571/2021"} -->
