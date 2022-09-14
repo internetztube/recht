@@ -13,11 +13,11 @@ language_status: "official"
 # Gebarungsrichtlinienverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40238209","since":"2022-07-01","amended_by":"BGBl. II Nr. 430/2021"} -->
+<!-- {"label":"§ 1","id":"NOR40247061","since":"2022-09-14","amended_by":"BGBl. II Nr. 344/2022"} -->
 
 **Geschäftsführung und Bezüge-Obergrenze**
 § 1. (1) Die Geschäftsführung und Verwaltung einer gemeinnützigen Bauvereinigung hat unter eigener Verantwortung der Organe (Vorstand, Geschäftsführer) auf der Grundlage der Bestimmungen des Wohnungsgemeinnützigkeitsgesetzes und der nach diesem Bundesgesetz erlassenen Verordnungen den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu entsprechen.
-(Anm. Abs. 1a mit Auflauf des 30.6.2022 außer Kraft getreten)
+(1a) Bei einer verstärkten Nachfrage an vorübergehender oder dauerhafter Wohnversorgung, insbesondere aufgrund von humanitären Notsituationen infolge gesellschaftlicher oder politischer Entwicklungen – beispielsweise bewaffneter Konflikte – sind die sich daraus ergebenden Änderungen der allgemeinen wirtschaftlichen und sozialen Begleitumstände entsprechend zu berücksichtigen. Kommen Geschäftsführung und Verwaltung einer Bauvereinigung ihrer besonderen sozialen und gesellschaftlichen Verantwortung im Sinne des Volkswohnungswesens nach, derartig auftretende Problemlagen sozial adäquat zu lösen, ist davon auszugehen, dass keine Beeinflussung durch sachfremde Interessen im Sinne der Business Judgement Rule (§ 84 Abs. 1a AktG und § 25 Abs. 1a GmbHG) vorliegt.
 (2) Bei der Gestaltung oder bei der Abänderung der Genossenschaftsverträge (Gesellschaftsverträge, Satzungen) gemeinnütziger Bauvereinigungen ist darauf Bedacht zu nehmen, daß die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit bei der Geschäftsgebarung und Verwaltung gewährleistet erscheinen.
 (3) Der absolute Höchstbetrag für Bezüge gemäß § 26 WGG bestimmt sich unter Anwendung der rechnerischen Regeln und Beträge aufgrund des § 26 Abs. 2 und 4 WGG in der mit 1. Jänner 2019 geltenden Fassung BGBl. Nr. 800/1993 iVm § 2a. Dieser Betrag ist entsprechend der jeweiligen durchschnittlichen Erhöhung der Gehälter nach dem Kollektivvertrag für Angestellte der gemeinnützigen Wohnungswirtschaft zu valorisieren. Die Erhöhung gilt ab dem Kollektivvertragsabschluss nächstfolgenden Monatsersten.
 
@@ -169,7 +169,7 @@ zu berücksichtigen. Für ein nur in begründeten Einzel- und Ausnahmefällen, b
 (2) Ein Fixpreis gemäß Abs. 1 gilt jedenfalls als angemessen im Sinne des § 23 Abs. 4c WGG, wenn sich die Bauvereinigung aus Anlass der erstmaligen Überlassung der Baulichkeit zu einer Fixpreisermittlung gemäß § 15d WGG unter Bedachtnahme auf die Grundsätze des § 15a WGG (in Verbindung mit § 14 Abs. 1a WGG) und § 18a Abs. 1 Entgeltrichtlinienverordnung 1994 verpflichtet.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40238224","since":"2021-10-13","amended_by":"BGBl. II Nr. 430/2021"} -->
+<!-- {"label":"§ 8","id":"NOR40247062","since":"2022-09-14","amended_by":"BGBl. II Nr. 344/2022"} -->
 
 § 8. (1) Diese Verordnung tritt mit 1. Jänner 1980 in Kraft.
 (2) § 5 Abs. 3 in der Fassung der Verordnung BGBl. Nr. 549/1991 tritt mit 1. Jänner 1992 in Kraft; er ist auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 1991 beginnen.
@@ -183,6 +183,7 @@ zu berücksichtigen. Für ein nur in begründeten Einzel- und Ausnahmefällen, b
 (10) § 1 und § 8 in der Fassung der Verordnung BGBl. II Nr. 175/2020 treten mit dem auf die Veröffentlichung im Bundesgesetzblatt folgenden Tag in Kraft.
 (11) § 1 Abs. 1a in der Fassung der Verordnung BGBl. II Nr. 306/2020 tritt mit dem auf die Veröffentlichung im Bundesgesetzblatt folgenden Tag in Kraft und mit 30. Juni 2022 außer Kraft.
 (12) Die §§ 1, 1a, 1c, 2, 2a, 2b, 3 und 6b jeweils samt Überschrift sowie die Überschriften zu den §§ 1b, 3a, 4, 5, 6, 6a, 7 und 7a in der Fassung der Verordnung BGBl. II Nr. 430/2021 treten mit Ablauf des Tages der Kundmachung in Kraft, wobei § 2b Abs. 4 und 5 für nach dem 1. Juli 2022 beginnende Geschäftsjahre anzuwenden sind.
+(13) § 1 Abs. 1a in der Fassung der Verordnung BGBl. II Nr. 344/2022 tritt mit dem auf die Veröffentlichung im Bundesgesetzblatt folgenden Tag in Kraft und am 30. Juni 2024 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12148753","since":"1992-01-01","amended_by":"BGBl. Nr. 549/1991"} -->
