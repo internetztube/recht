@@ -1407,7 +1407,7 @@ hat als Ersatz der Aufwendungen des Bundes einen Pauschalbetrag, der nach Maßga
 (3) Der Verpflichtete gemäß Abs. 2 hat die örtlich zuständige Sicherheitsbehörde zu informieren, sobald die Bildaufnahme an öffentlichen Orten dauerhaft beendet wird.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40243227","since":"2022-04-14","amended_by":"BGBl. I Nr. 50/2022"} -->
+<!-- {"label":"§ 94","id":"NOR40245811","since":"2022-09-17","amended_by":"BGBl. I Nr. 147/2022"} -->
 
 **9. Teil**
 **Schlußbestimmungen**
@@ -1466,8 +1466,11 @@ hat als Ersatz der Aufwendungen des Bundes einen Pauschalbetrag, der nach Maßga
 (51a) § 38a Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2021 tritt mit 1. September 2021 in Kraft. Die Anordnungen des Bundesgesetzes BGBl. I Nr. 124/2021 sind so zu verstehen, dass sie sich auf jene Fassung dieses Bundesgesetzes beziehen, die es durch das Bundesgesetz BGBl. I Nr. 144/2020 erhalten würde.
 (52) Die §§ 6 Abs. 1, 57 Abs. 1 Z 2, 84 Abs. 1a, 91a Abs. 2, 91b Abs. 2 und 96 Abs. 10, die Bezeichnung des 4. Abschnitts des 2. Hauptstücks des 3. Teils sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2021 treten mit 1. Dezember 2021 in Kraft. Gleichzeitig tritt der bisherige 4. Abschnitt des 2. Hauptstücks des 3. Teils außer Kraft.
 (53) § 53 Abs. 3a und 3c sowie § 58e Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I. Nr. 190/2021 (Anm.: richtig: BGBl. I Nr. 190/2021) treten mit dem auf den Tag der Kundmachung folgenden Monatsersten in Kraft.
-(54) Die §§ 24 Abs. 1 Z 4 und 5, 35 Abs. 1 Z 5 lit. a, c und d, 57 Abs. 1 Z 8a und 9 sowie 65 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 206/2021 treten mit dem im Beschluss der Europäischen Kommission gemäß Art. 79 Abs. 2 der Verordnung (EU) 2018/1862 über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS) im Bereich der polizeilichen Zusammenarbeit und der justiziellen Zusammenarbeit in Strafsachen, zur Änderung und Aufhebung des Beschlusses 2007/533/JI und zur Aufhebung der Verordnung (EG) Nr. 1986/2006 und des Beschlusses 2010/261/EU, ABl. Nr. L 312 vom 07.12.2018 S. 56, in der Fassung der Verordnung (EU) 2019/818, ABl. Nr. L 135 vom 22.05.2019 S. 85, festgelegten Tag in Kraft.
+(53a) §§ 45 Abs. 1 Z 1, 47 Abs. 1 sowie das Inhaltsverzeichnis in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2022 treten mit 1. Juli 2023 in Kraft. § 46 samt Überschrift tritt mit Ablauf des 30. Juni 2023 außer Kraft.
+(54) Die §§ 24 Abs. 1 Z 4 und 5, 35 Abs. 1 Z 5 lit. a, c und d, 57 Abs. 1 Z 8a und 9 sowie 65 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 206/2021 treten mit dem im Beschluss der Europäischen Kommission gemäß Art. 79 Abs. 2 der Verordnung (EU) 2018/1862 über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS) im Bereich der polizeilichen Zusammenarbeit und der justiziellen Zusammenarbeit in Strafsachen, zur Änderung und Aufhebung des Beschlusses 2007/533/JI und zur Aufhebung der Verordnung (EG) Nr. 1986/2006 und des Beschlusses 2010/261/EU, ABl. Nr. L 312 vom 07.12.2018 S. 56, in der Fassung der Verordnung (EU) 2019/818, ABl. Nr. L 135 vom 22.05.2019 S. 85, festgelegten Tag in Kraft. (Anm. 1)
 (55) § 36a Abs. 1a und 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2022 treten mit Ablauf des Tages der Kundmachung in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft. Die Änderung des § 36a Abs. 2 erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2022 treten mit Ablauf des Tages der Kundmachung in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft. § 94a in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2022 tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(___________
+Anm. 1: Als Zeitpunkt wurde der 7.3.2023 festgelegt, vgl. Durchführungsbeschluss (EU) 2023/201 der Europäischen Kommission.)
 
 ## § 94a
 <!-- {"label":"§ 94a","id":"NOR40243228","since":"2022-04-14","amended_by":"BGBl. I Nr. 50/2022"} -->
