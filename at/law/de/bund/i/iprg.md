@@ -301,7 +301,7 @@ language_status: "official"
 (3) Versagt auch die im Abs. 2 vorgesehene Anknüpfung, so ist das Recht des Staates maßgebend, in dem der Stellvertreter tätig wird.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40204971","since":"2018-08-15","amended_by":"BGBl. I Nr. 58/2018"} -->
+<!-- {"label":"§ 50","id":"NOR40245814","since":"2022-09-17","amended_by":"BGBl. I Nr. 147/2022"} -->
 
 **ABSCHNITT 8**
 **SCHLUSSBESTIMMUNGEN**
@@ -313,6 +313,7 @@ language_status: "official"
 (6) § 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2013 tritt mit 1. November 2013 in Kraft.
 (7) Die Aufhebung der §§ 28 bis 30 tritt mit 17. August 2015 in Kraft. Sie sind jedoch weiterhin anzuwenden, sofern der Verstorbene vor dem 17. August 2015 gestorben ist und soweit die EuErbVO nicht das maßgebende Recht bestimmt.
 (8) §§ 26 und 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018, treten mit 1. August 2018 in Kraft.
+(9) Die §§ 15 und 26 in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2022, treten mit 1. September 2022 in Kraft. Ist die Vertretung eines Erwachsenen von Gesetzes wegen vor dem Inkrafttreten dieser Bestimmung entstanden, so ist diese wirksam, wenn die Voraussetzungen nach dem in § 15 Abs. 2 bezeichneten Recht oder nach dem zum Zeitpunkt ihrer Entstehung anzuwendenden Recht erfüllt sind. Die Wirkungen und die Beendigung einer vor dem Inkrafttreten dieser Bestimmung entstandenen Vertretung eines Erwachsenen von Gesetzes wegen sind nach dem in § 15 Abs. 2 bezeichneten Recht zu beurteilen; soweit dieses Recht die Wirkungen oder die Beendigung der Vertretung eines Erwachsenen von Gesetzes wegen nicht regelt, ist jenes Recht anzuwenden, nach dem die Vertretung wirksam entstanden ist.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12031337","since":"1979-01-01"} -->
