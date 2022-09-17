@@ -2106,6 +2106,12 @@ Der Beglaubigungsvermerk ist entsprechend dem Antrag entweder auf der Papierurku
 **Inkrafttreten und Übergangsbestimmung zum Bundesgesetz BGBl. I Nr. 58/2018**
 § 207o. §§ 5, 120, 126, 128, 135, 137, 156, 157, 167, 176, 178 und 181 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018, treten mit 1. August 2018 in Kraft.
 
+## § 207p
+<!-- {"label":"§ 207p","id":"NOR40245816","since":"2022-09-17","amended_by":"BGBl. I Nr. 147/2022"} -->
+
+**Inkrafttreten des Bundesgesetzes BGBl. I Nr. 147/2022**
+§ 207p. § 131b in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2022 tritt mit 1. September 2022 in Kraft.
+
 ## § 208
 <!-- {"label":"§ 208","id":"NOR40046836","since":"2005-01-01"} -->
 
