@@ -59,7 +59,7 @@ language_status: "official"
 (Anm.: Abs. 4 bis 12 treten mit 1.10.2022 in Kraft)
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40238006","since":"2021-09-18","amended_by":"BGBl. II Nr. 398/2021"} -->
+<!-- {"label":"§ 46","id":"NOR40247197","since":"2022-09-28","amended_by":"BGBl. II Nr. 357/2022"} -->
 
 **7. Teil**
 **Schlussbestimmungen**
@@ -76,3 +76,4 @@ language_status: "official"
 Diese Einrichtung ist im Zuge einer nachgelagerten Detaillierung der Informationsflüsse sowie der damit verbundenen Rechte und Pflichten für Marktteilnehmer im Rahmen der Sonstigen Marktregeln gemäß § 22 E-ControlG sowie, soweit gesetzlich vorgesehen, in auf diesen Bestimmungen basierenden Allgemeinen Bedingungen der Marktteilnehmer näher auszugestalten. Der MVGM hat bei dieser Einrichtung die Bilanzierungsstelle nach Kräften zu unterstützen.
 (6) Die Allgemeinen Bedingungen des Bilanzgruppenkoordinators gemäß § 87 GWG 2011 haben vorzusehen, dass in der Übergangsphase gemäß Abs. 1 die erforderlichen Sicherheitsleistungen der Bilanzgruppenverantwortlichen auf deren Wunsch laufend auf ein angemessenes Ausmaß reduziert werden können.
 (7) Die sich zum 1. Oktober 2022 ergebende Über- oder Unterdeckung aus den Strukturierungsbeiträgen gemäß § 26 Abs. 6 GMMO-VO 2012 sowie allf. danach erfolgte Nachverrechnungen sind auf das Umlagekonto gemäß § 25 Abs. 2 zu übertragen.
+(8) Endverbraucher mit einer vertraglich vereinbarten Höchstleistung von mehr als 50.000 kWh/h haben sich ab dem 1. Oktober 2022, Endverbraucher mit einer vertraglich vereinbarten Höchstleistung von mehr als 10.000 kWh/h bis 50.000 kWh/h haben sich ab dem 1. November 2022 gemäß § 30 Abs. 2 zu registrieren.
