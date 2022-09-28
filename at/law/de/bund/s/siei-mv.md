@@ -27,11 +27,12 @@ language_status: "official"
 (3) Die Meldungen sind in standardisierter Form mittels elektronischer Übermittlung innerhalb der in § 33 Abs. 1 ESAEG genannten Fristen an die Oesterreichische Nationalbank zu erstatten. Die Übermittlung muss bestimmten, von der FMA nach Anhörung der Oesterreichischen Nationalbank bekannt gegebenen Mindestanforderungen entsprechen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40186776","since":"2016-09-15","amended_by":"BGBl. II Nr. 257/2016"} -->
+<!-- {"label":"§ 3","id":"NOR40247201","since":"2022-09-28","amended_by":"BGBl. II Nr. 359/2022"} -->
 
 **Inkrafttreten**
 § 3. (1) Diese Verordnung tritt mit 31. Dezember 2015 in Kraft und ist erstmals auf Meldungen zum Stichtag 31. Dezember 2015 anzuwenden.
 (2) § 2 Abs. 1 und 3 sowie die Anlage in der Fassung der Verordnung BGBl. II Nr. 257/2016 treten mit dem der Kundmachung folgenden Tag in Kraft und sind erstmals auf die Meldungen zum Stichtag 31. Dezember 2016 anzuwenden.
+(3) § 1a samt Überschrift und die Anlage in der Fassung der Verordnung BGBl. II Nr. 359/2022 treten mit 1. Oktober 2022 in Kraft und sind erstmalig auf Meldungen zum Stichtag 31. Dezember 2022 anzuwenden.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40186777","since":"2016-09-15","amended_by":"BGBl. II Nr. 257/2016"} -->
