@@ -30,7 +30,7 @@ language_status: "official"
 - 4. die Endverbraucherin oder der Endverbraucher über die Energieeffizienz, den Verbrauch an Energie und gegebenenfalls anderer wichtiger Ressourcen sowie über weitere Parameter während des Gebrauchs von Heizungsanlagen und Klimaanlagen informiert wird.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40023935","since":"2021-09-29","amended_by":"LGBl. Nr. 70/2021"} -->
+<!-- {"label":"§ 2","id":"LBG40024973","since":"2022-09-29","amended_by":"LGBl. Nr. 71/2022"} -->
 
 **§ 2**
 **Geltungsbereich**
@@ -42,10 +42,10 @@ language_status: "official"
 - 5. die Überprüfungen von Feuerungsanlagen und Blockheizkraftwerken und
 - 6. die Überprüfungen von Klimaanlagen mit einer Nennleistung von mehr als 12 kW.
 (2) In den Anwendungsbereich dieses Gesetzes fallen Heizungsanlagen und Blockheizkraftwerke (BHKW), deren Betriebszweck die Beheizung von Räumen oder die Beheizung von Räumen und die Warmwasserbereitung ist, sowie Klimaanlagen im Sinne des § 3 Z 32, deren Betriebszweck die Konditionierung von Räumen ist. Der 2. Abschnitt dieses Gesetzes gilt nur für Feuerungsanlagen im Sinne des § 3 Z 20 mit einer Nennleistung bis 400 kW. Der 8. Abschnitt dieses Gesetzes gilt nur für mittelgroße Feuerungsanlagen im Sinne des § 3 Z 35.
-(3) Bei Anlagen gemäß Abs. 2, die nach gewerberechtlichen, abfallrechtlichen oder elektrizitätsrechtlichen Vorschriften des Bundes einer Genehmigung unterliegen, beschränkt sich der Anwendungsbereich auf die Bestimmungen über das Inverkehrbringen von Kleinfeuerungen und die Überprüfung von Heizungsanlagen.
+(3) Bei Anlagen gemäß Abs. 2, die nach gewerberechtlichen, abfallrechtlichen oder elektrizitätsrechtlichen Vorschriften des Bundes einer Genehmigung unterliegen, beschränkt sich der Anwendungsbereich auf die Bestimmungen über das Inverkehrbringen von Feuerungsanlagen bis 400 kW Nennwärmeleistung und die Überprüfung von Heizungsanlagen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40023936","since":"2021-09-29","amended_by":"LGBl. Nr. 70/2021"} -->
+<!-- {"label":"§ 3","id":"LBG40024974","since":"2022-09-29","amended_by":"LGBl. Nr. 71/2022"} -->
 
 **§ 3**
 **Begriffsbestimmungen**
@@ -62,14 +62,24 @@ language_status: "official"
 - 10. Betriebsstunden: der in Stunden ausgedrückte Zeitraum, in dem sich eine Feuerungsanlage in Betrieb befindet und Emissionen in die Luft abgibt, ohne An- und Abfahrzeiten;
 - 11. Bevollmächtigte oder Bevollmächtigter: eine in Österreich, in einem anderen EU-Mitgliedstaat, in einem anderen EWR-Vertragsstaat oder in der Schweiz oder einem anderen gleichgestellten Staat niedergelassene physische oder juristische Person, die von der Herstellerin oder dem Hersteller schriftlich beauftragt worden ist, in ihrem oder seinem Namen den mit diesem Gesetz verbundenen Verpflichtungen und Förmlichkeiten vollständig oder teilweise nachzukommen;
 - 11a. Biogas: methanhaltige Gase, die durch natürliche Fermentationsprozesse gebildet werden; dazu zählen auch Klärgas und Deponiegas;
+- 11b. Biomasse:
+  - a) Produkte land- oder forstwirtschaftlichen Ursprungs aus pflanzlichem Material, die als Brennstoff zur energetischen Rückgewinnung verwendet werden können;
+  - b) nachstehende Abfälle:
+    - aa) pflanzliche Abfälle aus der Land- und Forstwirtschaft;
+    - bb) pflanzliche Abfälle aus der Nahrungsmittelindustrie, falls die erzeugte Wärme genutzt wird;
+    - cc) faserige pflanzliche Abfälle aus der Herstellung von natürlichem Zellstoff und aus der Herstellung von Papier aus Zellstoff, sofern sie am Herstellungsort mitverbrannt werden und die erzeugte Wärme genutzt wird;
+    - dd) Korkabfälle;
+    - ee) Holzabfälle mit Ausnahme von Holzabfällen, die infolge einer Behandlung mit Holzschutzmitteln oder infolge einer Beschichtung halogenorganische Verbindungen oder Schwermetalle enthalten können, und zu denen insbesondere Holzabfälle aus Bau- und Abbruchabfällen gehören;
 - 12. Blockheizkraftwerk: eine stationäre Verbrennungskraftmaschine zur gleichzeitigen Bereitstellung von elektrischem Strom und Wärme für die Raumheizung oder zur Warmwasserbereitung;
 - 13. Boschzahl: der Grad der Schwärzung eines Filterpapiers, verursacht durch die aus der Verbrennung in Verbrennungskraftmaschinen stammenden und emittierten Feststoffteilchen (qualitative Beurteilung);
 - 14. Brennstoffwärmeleistung: die mit dem Brennstoff zugeführte, auf den Heizwert Hi des zulässigen Brennstoffs bezogene durchschnittliche Wärmemenge je Zeiteinheit, die zum Erreichen der auslegungsmäßig vorgesehenen Anlagenleistung im Dauerbetrieb (Nennlast) erforderlich ist;
 - 15. Brennwertgeräte: Feuerungsanlagen, in denen unter normalen Betriebsbedingungen und bei bestimmten Kesselwassertemperaturen der im Abgas enthaltene Wasserdampf kondensiert, damit die latente Wärme des Wasserdampfes für Heizzwecke genutzt wird;
 - 16. CO-Emission: die Emission von Kohlenstoffmonoxid;
-- 16a. Einzelraumheizgeräte: Heizgeräte zur unmittelbaren Beheizung des Aufstellungsraumes oder der Aufstellungsräume (zB Kaminöfen, Kachelöfen, Öl- oder Gasraumheizgeräte, Küchenherde);
+- 16a. Dieselmotor: einen nach dem Dieselprinzip arbeitenden Verbrennungsmotor mit Selbstzündung des Brennstoffs;
+- 16b. Einzelraumheizgeräte: Heizgeräte zur unmittelbaren Beheizung des Aufstellungsraumes oder der Aufstellungsräume (zB Kaminöfen, Kachelöfen, Öl- oder Gasraumheizgeräte, Küchenherde);
 - 17. Emission: Abgabe der Verbrennungsgase ins Freie;
 - 18. Emissionsgrenzwert: die höchstzulässige Menge eines in den Abgasen enthaltenen Inhaltsstoffs, die in einem gegebenen Zeitraum in die Luft abgeleitet werden darf; der Emissionsgrenzwert (ausgenommen die Rußzahl) kann auf den Energieinhalt (Heizwert) des der Feuerungsanlage zugeführten Brennstoffs (mg/MJ) oder auf das Abgasvolumen im Bezugszustand (mg/m3) bezogen werden; die Volumeneinheit ist auf Normbedingungen und auf einen jeweils angegebenen Sauerstoffgehalt bezogen;
+- 18a. Erdgas: natürlich vorkommendes Methangas mit nicht mehr als 20 Volumenprozent Inertgasen und sonstigen Bestandteilen;
 - 19. feste Brennstoffe:
   - a) biogene Brennstoffe, d.h. solche, die ausschließlich erneuerbare Materie (Pflanzen) als Ausgangsmaterial haben, zB Holz, Rinde, Stroh und deren bindemittelfreie Verpressungsprodukte (Pellets),
   - b) fossile Brennstoffe, die aus erdgeschichtlichen Lagerstätten gewonnen werden:
@@ -83,6 +93,10 @@ language_status: "official"
   - a) biogene Brennstoffe, das sind solche, die ausschließlich erneuerbare Materie (Pflanzen) als Ausgangsmaterial haben, zB Ölsaaten,
   - b) flüssige fossile Mineralölprodukte, die dazu bestimmt sind, als Brennstoffe verwendet zu werden, wie vor allem Heizöl extra leicht, Heizöl leicht;
 - 22. gasförmige Brennstoffe: brennbare Gase, die als Brennstoffe verwendet werden dürfen, wie insbesondere Gase der zweiten Gasfamilie (Erdgas, Erdgas-Austauschgas), Gase der dritten Gasfamilie (Flüssiggase wie Propan, Butan und deren Gemische), Biogas, Deponiegas;
+- 22a. Gasmotor: einen nach dem Ottoprinzip arbeitenden Verbrennungsmotor mit Fremdzündung des Brennstoffs;
+- 22b. Gasöl:
+  - a) aus Erdöl gewonnene flüssige Kraft- oder Brennstoffe der KN-Codes 2710 19 25, 2710 19 29, 2710 19 47, 2710 19 48, 2710 20 17 oder 2710 20 19; oder
+  - b) aus Erdöl gewonnene flüssige Kraft- oder Brennstoffe, bei deren Destillation bei 250°C nach der ASTM-D86-Methode weniger als 65 Volumenprozent (einschließlich Verluste) und bei 350°C mindestens 85 Volumenprozent (einschließlich Verluste) übergehen;
 - 23. Gasturbine: jede rotierende Maschine, die thermische Energie in mechanische Arbeit umwandelt und hauptsächlich aus einem Verdichter, aus einer Brennkammer, in der Brennstoff zur Erhitzung des Arbeitsmediums oxidiert wird, und aus einer Turbine besteht; darunter fallen Gasturbinen mit offenem Kreislauf, kombinierte Gas- und Dampfturbinen sowie Gasturbinen mit Kraft-Wärme-Kopplung, alle jeweils mit und ohne Zusatzfeuerung;
 - 24. Händlerin oder Händler: eine Einzelhändlerin oder ein Einzelhändler oder jede andere Person, die Feuerungsanlagen oder Klimaanlagen an Endverbraucherinnen oder Endverbraucher verkauft, vermietet, zum Ratenkauf anbietet oder ausstellt;
 - 24a. Heizgeräte: Geräte bestehend aus einem oder mehreren Wärmeerzeugern, womit Nutzwärme (Raumwärme oder Warmwasser) erzeugt wird; dazu zählen Einzelraumheizgerät, Raumheizgerät, Kombi-Heizgerät, Warmwasserbereiter oder Wärmepumpe;
@@ -110,9 +124,14 @@ language_status: "official"
 - 43. OGC-Emissionen: die Summe der Emissionen gasförmiger organischer Verbindungen, berechnet und angegeben als elementarer Kohlenstoff;
 - 44. Produktgestaltung: die Gesamtheit der Prozesse zur Umsetzung rechtlicher und technischer Anforderungen, von Sicherheits-, Funktions- und Markterfordernissen oder sonstigen Anforderungen an ein Produkt in dessen technischer Beschreibung;
 - 45. Prüfberechtigte und Prüforgane: natürliche oder juristische Personen, die Überprüfungen von Heizungsanlagen oder Klimaanlagen nach diesem Gesetz durchführen dürfen (§§ 37 und 39);
+- 45a. Raffineriebrennstoff: alle festen, flüssigen oder gasförmigen brennbaren Stoffe aus den Destillations- und Konversionsstufen der Rohölraffinierung, einschließlich Raffineriebrenngas, Synthesegas, Raffinerieöle und Petrolkoks;
 - 46. Raumheizgeräte: Heizgeräte mit einem oder mehreren Wärmeerzeugern, die eine wasserbetriebene Zentralheizungsanlage kontrolliert mit Wärme versorgen;
 - 47. Regeln der Technik: ÖNORMEN oder andere gleichwertige technische Richtlinien eines EU-Mitgliedstaats, eines anderen EWR-Vertragsstaats oder der Schweiz;
 - 48. Rußzahl: der Grad der Schwärzung eines Filterpapiers, verursacht durch die aus der Verbrennung in Feuerungsanlagen stammenden und emittierten Feststoffteilchen (qualitative Beurteilungsparameter);
+- 48a. Sanierungsgebiet: Gebiet gemäß § 1 IG-L Maßnahmenkatalog 2016, LGBl. Nr. 2/2017, das gemäß der Richtlinie 2008/50/EG für die Beurteilung und Kontrolle der Luftqualität abgegrenzt worden ist;
+- 48b. Schweröl:
+  - a) aus Erdöl gewonnene flüssige Kraft- oder Brennstoffe der KN-Codes 2710 19 51 bis 2710 19 68, 2710 20 31, 2710 20 35 oder 2710 20 39; oder
+  - b) aus Erdöl gewonnene flüssige Kraft- oder Brennstoffe, mit Ausnahme der unter der Nummer 19 genannten Gasöle, die auf Grund ihres Destillationsbereichs unter die Schweröle fallen, die zur Verwendung als Kraft- oder Brennstoff bestimmt sind und bei deren Destillation bei 250°C nach der ASTM-D86-Methode weniger als 65 Volumenprozent (einschließlich Verluste) übergehen; kann die Destillation nicht anhand der ASTM-D86-Methode bestimmt werden, wird das Erdölerzeugnis ebenfalls als Schweröl eingestuft;
 - 49. Serie: Summe baugleich hergestellter Produkte eines Herstellers mit unterschiedlicher Nennwärmeleistung;
 - 49a. SO2-Emission: die Emission von Schwefeldioxid;
 - 50. Stand der Technik: der auf den einschlägigen wissenschaftlichen Erkenntnissen beruhende Entwicklungsstand fortschrittlicher technologischer Verfahren, Einrichtungen, Bau- oder Betriebsweisen, deren Funktionstüchtigkeit erprobt und erwiesen ist; bei der Bestimmung des Stands der Technik sind insbesondere vergleichbare Verfahren, Einrichtungen, Bau- oder Betriebsweisen heranzuziehen;
@@ -146,7 +165,7 @@ language_status: "official"
 - 67. zusätzliche Angaben: weitere Angaben über die Leistung und Merkmale eines Produkts, die sich auf dessen Verbrauch an Energie oder andere wichtige Ressourcen beziehen oder für die Beurteilung dieses Verbrauchs von Nutzen sind und auf messbaren Daten beruhen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40023937","since":"2021-09-29","amended_by":"LGBl. Nr. 70/2021"} -->
+<!-- {"label":"§ 4","id":"LBG40024975","since":"2022-09-29","amended_by":"LGBl. Nr. 71/2022"} -->
 
 **§ 4**
 **Verordnungsermächtigung**
@@ -178,6 +197,7 @@ language_status: "official"
   - e) den Umfang der Prüfbefugnis für verschiedene Arten von Überprüfungen für Feuerungsanlagen, BHKW, Klimaanlagen oder Wärmepumpen und
 - 3. über Entgelte, die die Betreiberin oder der Betreiber einer Heizungsanlage oder Klimaanlage für die sich aus der Vollziehung dieses Gesetzes ergebenden Tätigkeiten (Überprüfungs-, Informations- und Erfassungstätigkeit) abgestellt auf Art und Dauer der Tätigkeit zu leisten haben.
 (3) Weiters kann die Landesregierung mit Verordnung festlegen, dass für mittelgroße Feuerungsanlagen, die sich nicht in gewerblichen Betriebsanlagen befinden, die Regelungen der Feuerungsanlagen-Verordnung 2019 - FAV 2019 sinngemäß anzuwenden sind.
+(3a) In Sanierungsgebieten gemäß § 3 Z 48a, in denen die Luftqualitätsgrenzwerte gemäß IG-L nicht eingehalten werden, kann die Landesregierung für den Betrieb von mittelgroßen Feuerungsanlagen, die in diesen Gebieten gelegen sind, strengere Emissionsgrenzwerte als nach Anlage 8 der Bgld. HKVO 2019, festlegen, sofern die Anwendung solcher strengerer Emissionsgrenzwerte effektiv zu einer merklichen Verbesserung der Luftqualität beitragen würde. Dabei sind die Ergebnisse des Informationsaustauschs gemäß Art. 6 Abs. 10 der Richtlinie 2015/2193/EU zu berücksichtigen.
 (4) In den Verordnungen können einschlägige ÖNORMEN und andere einschlägige Normen entsprechend dem Stand der Technik für verbindlich erklärt werden.
 (5) Normen, die nach Abs. 4 für verbindlich erklärt wurden, sind in der für die Vollziehung dieses Gesetzes zuständigen Abteilung des Amtes der Burgenländischen Landesregierung während der Amtsstunden zur öffentlichen Einsicht aufzulegen.
 
@@ -546,12 +566,12 @@ Die umfassende Überprüfung kann auch jeweils von drei Monaten vor oder einem M
 (6) § 25 Abs. 5 bis 8 gelten sinngemäß.
 
 ## § 29
-<!-- {"label":"§ 29","id":"LBG40023955","since":"2021-09-29","amended_by":"LGBl. Nr. 70/2021"} -->
+<!-- {"label":"§ 29","id":"LBG40024976","since":"2022-09-29","amended_by":"LGBl. Nr. 71/2022"} -->
 
 **§ 29**
 **Kontinuierliche Überwachung**
 (1) Feuerungsanlagen und Blockheizkraftwerke über 10 MW Brennstoffwärmeleistung sind von der Betreiberin oder dem Betreiber kontinuierlich hinsichtlich ihrer Emissionskonzentrationen zu überwachen.
-(2) Die Ausnahmen des § 25 Abs. 2 Z 1 bis 3 finden Anwendung.
+(2) (Anm.: entfallen mit LGBl. Nr. 71/2022.)
 (3) Für die kontinuierliche Überwachung ist die Feuerungsanlagen-Verordnung 2019 - FAV 2019 sinngemäß anzuwenden.
 
 ## § 30
@@ -861,11 +881,11 @@ Eine aus zwei oder mehreren neuen mittelgroßen Feuerungsanlagen oder Blockheizk
 - 2. die Abgase dieser mittelgroßen Feuerungsanlage nach Ansicht der zuständigen Behörde unter Berücksichtigung technischer und wirtschaftlicher Faktoren über einen gemeinsamen Schornstein abgeleitet werden könnten.
 
 ## § 45
-<!-- {"label":"§ 45","id":"LBG40020934","since":"2019-07-01"} -->
+<!-- {"label":"§ 45","id":"LBG40024977","since":"2022-09-29","amended_by":"LGBl. Nr. 71/2022"} -->
 
 **§ 45**
 **Registrierung**
-(1) Die Betreiberin oder der Betreiber einer neuen mittelgroßen Feuerungsanlage hat diese sowie jede geplante Änderung der Anlage innerhalb von vier Wochen ab Inbetriebnahme sowie ab Änderung mittels Anlagedatenblatt im Onlineregister unter www.edm.gv.at zu registrieren.
+(1) Neue mittelgroße Feuerungsanlagen sind vor Inbetriebnahme von der Betreiberin oder dem Betreiber mittels Anlagendatenblatt im Onlineregister unter www.edm.gv.at zu registrieren. Jede geplante Änderung einer bestehenden mittelgroßen Feuerungsanlage ist innerhalb von vier Wochen ab Änderung in diesem Onlineregister zu registrieren.
 (2) Bei der Registrierung sind folgende Informationen bekanntzugeben:
 - 1. Brennstoffwärmeleistung (MW) der mittelgroßen Feuerungsanlage;
 - 2. Art der mittelgroßen Feuerungsanlage;
@@ -899,13 +919,14 @@ Die in Z 2 bis 5 genannten Daten und Informationen sind mindestens sechs Jahre l
 (6) Die Betreiberin oder der Betreiber hat die An- und Abfahrzeiten mittelgroßer Feuerungsanlagen möglichst kurz zu halten.
 
 ## § 47
-<!-- {"label":"§ 47","id":"LBG40020936","since":"2019-07-01"} -->
+<!-- {"label":"§ 47","id":"LBG40024978","since":"2022-09-29","amended_by":"LGBl. Nr. 71/2022"} -->
 
 **§ 47**
 **Behebung von Mängeln**
 (1) Werden bei einer mittelgroßen Feuerungsanlage andere Mängel als die Überschreitung der mit Verordnung festgelegten Emissionsgrenzwerte festgestellt, ist die Feuerungsanlage ohne vermeidbare Verzögerungen innerhalb einer festgesetzten angemessenen Frist zu sanieren.
 (2) Sämtliche Mängel, die bei einer mittelgroßen Feuerungsanlage im Rahmen einer wiederkehrenden Überprüfung festgestellt werden, sind im Prüfbericht festzuhalten. Die Bestimmungen des § 32 Abs. 3, 4, 6 bis 9 gelten sinngemäß.
 (3) Erlangt die Behörde aufgrund einer Verständigung gemäß § 32 Abs. 4 oder auf sonstige Weise von einem Mangel Kenntnis, so hat sie der Betreiberin oder dem Betreiber einer Anlage nach Durchführung einer außerordentlichen Überprüfung im Sinne des § 30 dessen Behebung ohne vermeidbare Verzögerungen innerhalb einer festgesetzten angemessenen Frist aufzutragen. Ergibt sich bei der außerordentlichen Überprüfung, dass die Voraussetzungen des § 32 Abs. 1 erfüllt sind, ist die Vorgehensweise nach § 32 Abs. 1 einzuhalten.
+(4) Verursachen die festgestellten Mängel eine erhebliche Verschlechterung der Luftqualität vor Ort, so hat die Behörde die Möglichkeit zur sofortigen Aussetzung des Betriebs zu prüfen und nach § 32 Abs. 8 vorzugehen.
 
 ## § 48
 <!-- {"label":"§ 48","id":"LBG40023968","since":"2021-09-29","amended_by":"LGBl. Nr. 70/2021"} -->
@@ -1015,12 +1036,12 @@ Als Erreichbarkeitsdaten gelten Telefonnummern und E-Mail-Adressen. Grundstücks
 (3) Geldstrafen fließen zu 50% dem Land Burgenland und 50% der Gemeinde zu, in der die Übertretung begangen wurde. Die dem Land zufließenden Mittel sind für Zwecke der Luftreinhaltung zu verwenden.
 
 ## § 52
-<!-- {"label":"§ 52","id":"LBG40023972","since":"2021-09-29","amended_by":"LGBl. Nr. 70/2021"} -->
+<!-- {"label":"§ 52","id":"LBG40024979","since":"2022-09-29","amended_by":"LGBl. Nr. 71/2022"} -->
 
 **§ 52**
 **Verweisungen**
 (1) Soweit in diesem Gesetz auf Landesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
-(2) Soweit in diesem Gesetz auf die Burgenländische Heizungs- und Klimaanlagenverordnung 2019 - Bgld. HK-VO 2019, LGBl. Nr. 60/2019, verwiesen wird, ist diese in der Fassung der Verordnung LGBl. Nr. 2/2020 anzuwenden. Soweit in diesem Gesetz auf die Burgenländische Bauverordnung 2008 - Bgld. BauVO 2008, LGBl. Nr. 62/2008, verwiesen wird, ist diese in der Fassung der Verordnung LGBl. Nr. 22/2021 anzuwenden.
+(2) Soweit in diesem Gesetz auf die Burgenländische Heizungs- und Klimaanlagenverordnung 2019 - Bgld. HK-VO 2019, LGBl. Nr. 60/2019, verwiesen wird, ist diese in der Fassung der Verordnung LGBl. Nr. 73/2021 anzuwenden. Soweit in diesem Gesetz auf die Burgenländische Bauverordnung 2008 - Bgld. BauVO 2008, LGBl. Nr. 62/2008, verwiesen wird, ist diese in der Fassung der Verordnung LGBl. Nr. 22/2021 anzuwenden.
 (3) Soweit in diesem Gesetz auf Bundesgesetze oder Bundesverordnungen verwiesen wird, sind diese in der nachstehend angeführten Fassung anzuwenden:
 - 1. Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018;
 - 2. Bundesluftreinhaltegesetz - BLRG, BGBl. I Nr. 137/2002, in der Fassung des Gesetzes BGBl. I Nr. 58/2017;
@@ -1077,7 +1098,7 @@ Als Erreichbarkeitsdaten gelten Telefonnummern und E-Mail-Adressen. Grundstücks
 (2) Das Gesetz in der Fassung LGBl. Nr. 70/2021 wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/EU über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, notifiziert (Notifikationsnummer 2021/115/A).
 
 ## § 56
-<!-- {"label":"§ 56","id":"LBG40023979","since":"2021-09-29","amended_by":"LGBl. Nr. 70/2021"} -->
+<!-- {"label":"§ 56","id":"LBG40024980","since":"2022-09-29","amended_by":"LGBl. Nr. 71/2022"} -->
 
 **§ 56**
 **Inkrafttreten und Außerkrafttreten**
@@ -1087,3 +1108,4 @@ Als Erreichbarkeitsdaten gelten Telefonnummern und E-Mail-Adressen. Grundstücks
 (4) § 27 Abs. 1, § 28 Abs. 1 sowie § 35 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 83/2020 treten mit 1. Jänner 2021 in Kraft.
 (5) § 43 in der Fassung des Gesetzes LGBl. Nr. 31/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (6) Das Inhaltsverzeichnis, die Überschriften des 2., 5., 7. und 9. Abschnittes, § 1 Abs. 1, § 2 Abs. 1 und 2, §§ 3, 4 Abs. 1 bis 3, §§ 7, 8 Abs. 1 bis 3 und 5, § 9 Abs. 1 bis 5, §§ 11, 12 Abs. 1 und 3 bis 5, § 13 Abs. 1, § 14 Abs. 1 und 6, § 16 Abs. 4, §§ 17, 19 Abs. 1, § 20 Abs. 1, 2 und 5 bis 7, § 21 Abs. 1 und 3, § 22 Abs. 9, § 23 Abs. 1 und 2, § 24 Abs. 1 und 4, § 25 Abs. 2 bis 6, §§ 26 und 27, 28 Abs. 1 und 4, § 29 Abs. 3, § 30 Abs. 1 und 3, § 32 Abs. 1, 3, 4, 5, 5a, 5b und 6, § 33 Abs. 3 und 5, § 34, 6. und 6a. Abschnitt samt Überschriften, §§ 37, 38 Abs. 1 bis 3, § 40 Abs. 1, 2, 4 bis 6, § 41 Abs. 1 und 2, § 42 Abs. 2, §§ 43, 48 Abs. 2, § 49 Abs. 1, 2, 4 und 7, § 50 Abs. 3 und 4, § 51 Abs. 1, § 52 Abs. 2 und 3, §§ 53, 54 Abs. 4 und § 55 in der Fassung des Gesetzes LGBl. Nr. 70/2021 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfallen § 3 Z 31 und 55, § 51 Abs. 1 Z 12 und 13 und § 54 Abs. 5 bis 7.
+(7) § 2 Abs. 3, §§ 3, 4 Abs. 3a, § 45 Abs. 1, § 47 Abs. 4 sowie § 52 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 71/2022 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfällt § 29 Abs. 2.
