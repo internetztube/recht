@@ -21,7 +21,7 @@ language_status: "official"
 - 2. den Pädagogischen Hochschulen gemäß § 1 Abs. 1 Z 1 bis 9 des Hochschulgesetzes 2005 – HG, BGBl. I Nr. 30/2006.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40216317","since":"2019-07-01"} -->
+<!-- {"label":"§ 2","id":"NOR40246753","since":"2022-10-01","amended_by":"BGBl. II Nr. 301/2022"} -->
 
 **Einhebung des Studienbeitrages**
 § 2. (1) Anlässlich der Zulassung bzw. der Meldung der Fortsetzung ist der Studienbeitrag folgenden Studierenden vorzuschreiben:
@@ -30,10 +30,10 @@ language_status: "official"
 - 3. außerordentlichen Studierenden gemäß den §§ 91 Abs. 3 UG und 69 Abs. 3 HG, die zum Besuch einzelner Lehrveranstaltungen aus wissenschaftlichen Fächern zugelassen sind.
 (2) Studierende, die zu mehreren Studien, auch an mehreren Universitäten und bzw. oder Pädagogischen Hochschulen, zugelassen sind, haben den Studienbeitrag nur einmal zu entrichten. Dies gilt auch für Studierende, die zu einem gemeinsam eingerichteten Studium zugelassen sind, wobei die Einhebung des Studienbeitrages durch die zulassende Bildungseinrichtung erfolgt. Die ordnungsgemäße Einzahlung des vorgeschriebenen Studienbeitrages und des Studierendenbeitrages samt allfälliger Sonderbeiträge bewirkt an jener Universität oder Pädagogischen Hochschule, auf deren Studienbeitragskonto eingezahlt wurde, die Meldung der Fortsetzung für jedes Studium der oder des betreffenden Studierenden, sofern nicht die Fortsetzungsmeldung studienrechtlich unzulässig ist. Ausgenommen sind Universitätslehrgänge, Hochschullehrgänge gemäß § 39 Abs. 4 HG und Vorbereitungslehrgänge. Eine vor Beginn des jeweiligen Semesters vorgenommene Fortsetzungsmeldung erlangt mit dem jeweiligen Beginn des Semesters Gültigkeit. Die Fortsetzungsmeldung an einer anderen Universität oder Pädagogischen Hochschule hat die oder der Studierende jedenfalls gesondert vorzunehmen, sofern es sich nicht um ein gemeinsam eingerichtetes Studium handelt.
 (3) Die Einhebung des Studierendenbeitrages und eines allfälligen Sonderbeitrages gemäß § 38 des Hochschülerinnen- und Hochschülerschaftsgesetzes 2014 – HSG 2014, BGBl. I Nr. 45/2014, hat gemeinsam mit der Einhebung eines allfälligen Studienbeitrages durch die Rektorin oder den Rektor zu erfolgen. Die Weiterleitung der bis zu diesem Zeitpunkt eingelangten Studierendenbeiträge einschließlich allfälliger Sonderbeiträge an die Österreichische Hochschülerinnen- und Hochschülerschaft hat gemäß § 38 Abs. 4 HSG 2014 spätestens am 31. Jänner, am 30. April, am 31. August und am 30. November eines jeden Jahres zu erfolgen. Hierbei sind die Anzahl der Studierenden und ein genauer und eindeutiger Verwendungszweck, der eine Zuordnung der eingelangten Studierendenbeiträge einschließlich allfälliger Sonderbeiträge zum jeweiligen Semester ermöglicht, anzugeben.
-(4) Der Studienbeitrag ist für jedes Semester im Voraus zu entrichten. Die Studienbeiträge verbleiben der jeweiligen Universität oder Pädagogischen Hochschule. Der Studienbeitrag von Studierenden, die ein von mehreren Universitäten und bzw. oder Pädagogischen Hochschulen gemeinsam eingerichtetes Studium betreiben oder die zu mehreren Studien verschiedener Universitäten und bzw. oder Pädagogischen Hochschulen zugelassen sind, ist unter den beteiligten Universitäten und Pädagogischen Hochschulen gemäß einer abzuschließenden Vereinbarung aufzuteilen.
+(4) Der Studienbeitrag ist für jedes Semester im Voraus bis spätestens zum Ablauf des letzten Tages des an der zulassenden Universität oder Pädagogischen Hochschule geltenden Zeitraumes zu entrichten. Die Studienbeiträge verbleiben der jeweiligen Universität oder Pädagogischen Hochschule. Der Studienbeitrag von Studierenden, die ein von mehreren Universitäten und bzw. oder Pädagogischen Hochschulen gemeinsam eingerichtetes Studium betreiben oder die zu mehreren Studien verschiedener Universitäten und bzw. oder Pädagogischen Hochschulen zugelassen sind, ist unter den beteiligten Universitäten und Pädagogischen Hochschulen gemäß einer abzuschließenden Vereinbarung aufzuteilen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40216318","since":"2019-07-01"} -->
+<!-- {"label":"§ 3","id":"NOR40246754","since":"2022-10-01","amended_by":"BGBl. II Nr. 301/2022"} -->
 
 **Ermittlung der beitragsfreien Zeit**
 § 3. (1) Die Universitäten und Pädagogischen Hochschulen haben von Amts wegen für die an ihrer Universität oder Pädagogischen Hochschule belegten Studien zu ermitteln, ob die Studienzeit gemäß § 91 Abs. 1 UG bzw. § 69 Abs. 1 HG (vorgesehene Studienzeit zuzüglich zwei Semester) überschritten wurde. Jenen Studierenden, die die vorgesehene Studienzeit zuzüglich zwei Semester nicht überschritten haben, ist anlässlich der Meldung der Fortsetzung des Studiums kein Studienbeitrag vorzuschreiben. Bei berufsbegleitendenden Studienangeboten gemäß § 9 Abs. 9 HG wird die vorgesehene Studienzeit mit der Maßgabe berechnet, dass die im betreffenden Curriculum für ein Semester festgelegten ECTS-Anrechnungspunkte an die Stelle der 30 ECTS-Anrechnungspunkte treten.
@@ -48,11 +48,11 @@ language_status: "official"
   - d. im Diplomstudium für das Lehramt absolvierte Semester eines Unterrichtsfaches im Bachelorstudium für das Lehramt für dasselbe Unterrichtsfach nicht zu berücksichtigen sind;
   - e. die in einem Bachelor-, Master- oder Diplomstudium, das kein Lehramtsstudium ist, absolvierten Semester für das Lehramtsstudium im entsprechenden fachlich in Frage kommenden Unterrichtsfach nicht zu berücksichtigen sind;
 - 5. für Erweiterungsstudien gemäß den §§ 54a UG und 38b HG unter Bezugnahme auf die erste und zweite Kennzahl.
-(3) Bei Diplomstudien ist ein Semester dem nächstfolgenden Studienabschnitt zuzuordnen, wenn die den bisherigen Studienabschnitt abschließende Prüfung vor dem Ende der jeweiligen Nachfrist gemäß § 61 Abs. 2 UG abgelegt wurde. Bei Diplomstudien für das Lehramt beginnt ein neuer Studienabschnitt erst dann, wenn in beiden Unterrichtsfächern der vorherige Abschnitt abgeschlossen wurde.
+(3) Bei Diplomstudien ist ein Semester dem nächstfolgenden Studienabschnitt zuzuordnen, wenn die den bisherigen Studienabschnitt abschließende Prüfung im Wintersemester spätestens am 31. Oktober und im Sommersemester spätestens am 31. März abgelegt wurde. Bei Diplomstudien für das Lehramt beginnt ein neuer Studienabschnitt erst dann, wenn in beiden Unterrichtsfächern der vorherige Abschnitt abgeschlossen wurde.
 (4) Die Zahl der bisher zurückgelegten Semester eines Studiums ist bei einem Wechsel der zulassenden Universität oder Pädagogischen Hochschule nicht zu berücksichtigen. Dies gilt nicht für einen Wechsel der zulassenden Bildungseinrichtung bei einem gemeinsam eingerichteten Studium.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40216319","since":"2019-07-01"} -->
+<!-- {"label":"§ 4","id":"NOR40246755","since":"2022-10-01","amended_by":"BGBl. II Nr. 301/2022"} -->
 
 **Erlass und Rückerstattung des Studienbeitrages**
 § 4. (1) Liegt ein Grund für einen Erlass des Studienbeitrages gemäß den §§ 92 Abs. 1 UG bzw. 71 Abs. 1 HG vor, so ist der Studienbeitrag auf Antrag der oder des Studierenden vom Rektorat zu erlassen. Ein Antrag auf Erlass des Studienbeitrages ist für jede Universität und jede Pädagogische Hochschule, an welcher eine Zulassung zu einem Studium besteht, mit Ausnahme von gemeinsam eingerichteten Studien, gesondert vorzunehmen. Der Studienbeitrag kann auch von Amts wegen erlassen werden, wenn die vorliegenden Unterlagen für eine Entscheidung ausreichend sind und daher eine gesonderte Erbringung von Nachweisen durch die Studierende oder den Studierenden nicht erforderlich ist.
@@ -72,9 +72,10 @@ language_status: "official"
 - 1. in den Fällen des § 92 Abs. 1 Z 4 und 7 UG und des § 71 Abs. 1 Z 6 und 8 HG für längstens zwei aufeinander folgende Semester;
 - 2. in den Fällen des § 92 Abs. 1 Z 6 UG und des § 71 Abs. 1 Z 7 HG für die gesamte Studiendauer;
 - 3. in allen anderen Fällen für das jeweilige Semester.
-(5) Der Antrag auf Erlass des Studienbeitrages ist bis längstens 31. Oktober bzw. 31. März des betreffenden Semesters zu stellen, sofern von der jeweiligen Universität oder Pädagogischen Hochschule keine abweichende Regelung getroffen wird. Werden die Nachweise für den Erlass des Studienbeitrages nicht fristgerecht erbracht, so ist der Studienbeitrag zu entrichten.
+(5) Der Antrag auf Erlass des Studienbeitrages ist bis längstens 30. September bzw. 28. oder 29. Februar (letzter Tag vor Beginn des betreffenden Semesters) zu stellen, sofern von der jeweiligen Universität oder Pädagogischen Hochschule keine abweichende Regelung getroffen wird. Werden die Nachweise für den Erlass des Studienbeitrages nicht fristgerecht erbracht, so ist der Studienbeitrag zu entrichten.
 (6) Die Nachweise für den Erlass des Studienbeitrages sind mindestens drei Jahre aufzubewahren.
-(7) Wenn die Nachweise für den Erlass nicht fristgerecht erbracht werden können, kann ein Antrag auf Rückerstattung des Studienbeitrages für das Wintersemester bis zum nächstfolgenden 31. März, ein Antrag auf Rückerstattung des Studienbeitrages für das Sommersemester bis zum nächstfolgenden 31. Oktober gestellt werden. Ein Antrag auf Rückerstattung kann nur an jener Universität oder Pädagogischen Hochschule gestellt werden, an welcher zuvor der Studienbeitrag entrichtet wurde.
+(7) Wenn die Nachweise für den Erlass nicht fristgerecht erbracht werden können, kann ein Antrag auf Rückerstattung des Studienbeitrages für das Wintersemester bis 28. oder 29. Februar, ein Antrag auf Rückerstattung des Studienbeitrages für das Sommersemester bis 30. September gestellt werden. Ein Antrag auf Rückerstattung kann nur an jener Universität oder Pädagogischen Hochschule gestellt werden, an welcher zuvor der Studienbeitrag entrichtet wurde.
+(8) Gemäß § 92 Abs. 5 UG und § 71 Abs. 5 HG ist Studierenden, die auf Grund eines unvorhergesehenen und unabwendbaren Eintritts eines Beurlaubungsgrundes während des Semesters beurlaubt wurden, auf Antrag ein bereits bezahlter Studienbeitrag rückzuerstatten, sofern der Zeitraum der Beurlaubung mehr als die Hälfte des betreffenden Semesters umfasst, wobei die lehrveranstaltungsfreie Zeit nicht zu berücksichtigen ist. Für eine solche Rückerstattung hat daher eine Beurlaubung im Wintersemester bis spätestens 30. November und im Sommersemester bis spätestens 30. April zu erfolgen. Ein solcher Antrag auf Rückerstattung des Studienbeitrages ist für das Wintersemester bis 28. oder 29. Februar, ein Antrag auf Rückerstattung des Studienbeitrages für das Sommersemester ist bis 30. September zu stellen.
 
 ## § 4a
 <!-- {"label":"§ 4a","id":"NOR40246697","since":"2022-08-10","amended_by":"BGBl. II Nr. 304/2022"} -->
@@ -115,7 +116,7 @@ language_status: "official"
 treten mit dem Inkrafttreten dieser Verordnung außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40216325","since":"2019-07-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40246758","since":"2022-10-01","amended_by":"BGBl. II Nr. 301/2022"} -->
 
 **Anlage**
 **Zu § 4 Abs. 2 Z 1**
@@ -165,6 +166,5 @@ treten mit dem Inkrafttreten dieser Verordnung außer Kraft.
 | Togo | Togo |
 | Tuvalu | Tuvalu |
 | Uganda | Uganda |
-| Vanuatu | Vanuatu |
 | Yemen | Jemen |
 | Zambia | Sambia |
