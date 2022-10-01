@@ -23,12 +23,12 @@ Als Mindestversicherungssumme für die in den §§ 61 und 62 des Burgenländisch
 <!-- {"label":"§ 2","id":"LBG40024953","since":"2022-10-01","amended_by":"LGBl. Nr. 67/2022"} -->
 
 **§ 2**
-**Form und Inhalt der zu verwendenden Vordrucke für Jagdkarten, Jagdgastkarten und Jagderlaubnisscheine**
-(1) Zur Ausstellung von Jagdkarten (§ 61 des Burgenländischen Jagdgesetzes 2017, LGBl. Nr. 24/2017) und Jagdgastkarten (§ 62 des Burgenländischen Jagdgesetzes 2017, LGBl. Nr. 24/2017) sind ausschließlich die vom Amt der Burgenländischen Landesregierung aufgelegten, in der Anlage angeführten Vordrucke zu verwenden, und zwar:
-Anlage 1 in weißer Farbe für die Jagdkarte;
-Anlage 2 in grüner Farbe für die 24-stündige Jagdgastkarte;
-Anlage 3 in gelber Farbe für die einmonatige Jagdgastkarte.
-(2) Die Jagderlaubnisscheine gemäß § 66 des Burgenländischen Jagdgesetzes 2017, LGBl. Nr. 24/2017, sind von den Jagdausübungsberechtigten nach dem Muster der Anlage 4 auszustellen.
+**Form und Inhalt der Jagdkarten, Jagdgastkarten und Jagderlaubnisscheine**
+(1) Zur Ausstellung von Jagdkarten und vorläufigen Jagdkarten (§ 62 des Burgenländischen Jagdgesetzes 2017, LGBl. Nr. 24/2017, in der Fassung des Gesetzes LGBl. Nr. 31/2022), und der Jagdgastkarte (§ 62 des Burgenländischen Jagdgesetzes 2017) sind ausschließlich die in den Anlagen vorgegebenen Muster zu verwenden. Die Jagdkarte hat dabei aus Hartplastik zu bestehen, das farbige Lichtbild hat die Größe 45 mm x 35 mm im Hochformat (Passbildformat) aufzuweisen. Folgende Formate und Vordrucke sind zu verwenden:
+- 1. Anlage 1 in weißer Farbe für die Jagdkarte und Anlage 1a für die vorläufige Jagdkarte;
+- 2. Anlage 2 in grüner Farbe für die 24-stündige Jagdgastkarte;
+- 3. Anlage 3 in gelber Farbe für die einmonatige Jagdgastkarte.
+(2) Die Jagderlaubnisscheine gemäß § 66 des Burgenländischen Jagdgesetzes 2017 sind von den Jagdausübungsberechtigten nach dem Muster der Anlage 4 auszustellen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"LBG40023767","since":"2021-10-01","amended_by":"LGBl. Nr. 49/2021"} -->
@@ -270,9 +270,8 @@ Die Angelobung der Jagdschutzorgane hat nach der in Anlage 10 angeführten Gelö
 <!-- {"label":"§ 26","id":"LBG40024954","since":"2022-10-01","amended_by":"LGBl. Nr. 67/2022"} -->
 
 **§ 26**
-**Dienstausweis**
-(1) Die schriftliche Bestätigung der Angelobung ist in einen dem angelobten Jagdschutzorgan auszufolgenden Ausweis einzutragen, in dem die zuständige Bezirksverwaltungsbehörde die jeweils gemäß § 73 Abs. 2 des Burgenländischen Jagdgesetzes 2017, LGBl. Nr. 24/2017, erfolgte Bestellung zur Beaufsichtigung und zum Schutz der Jagd in einem bestimmten Jagdgebiet zu bescheinigen hat.
-(2) Zur Ausfertigung des in Abs. 1 erwähnten Ausweises ist ausschließlich der von dem Amt der Burgenländischen Landesregierung aufgelegte, in Anlage 11 angeführte Vordruck zu verwenden.
+**Nachweis der Jagdschutzorganfunktion**
+Die schriftliche Bestätigung der Angelobung für die jeweiligen Jagdgebiete ist auf der Jagdkarte gemäß § 2 digital zu vermerken.
 
 ## § 27
 <!-- {"label":"§ 27","id":"LBG40019255","since":"2017-06-10"} -->
@@ -316,6 +315,7 @@ Bei Widerruf oder sonstigem Erlöschen der Bestätigung als Jagdschutzorgan sind
 - 1. entfällt § 3 am 1. Oktober 2021;
 - 2. entfallen §§ 15, 22 letzter Satz und § 23 mit dem der Kundmachung folgenden Tag;
 - 3. tritt § 30 am 1. Februar 2023 in Kraft.
+(4) §§ 2 und 26 sowie die Anlagen 1, 1a, 2 und 3 in der Fassung der Verordnung LGBl. Nr. 67/2022 treten am 1. Oktober 2022 in Kraft; gleichzeitig tritt Anlage 11 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40024956","since":"2022-10-01","amended_by":"LGBl. Nr. 67/2022"} -->
