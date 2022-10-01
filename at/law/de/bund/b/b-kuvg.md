@@ -1357,6 +1357,13 @@ Anm. 1: Art. 4 Z 70 der Novelle BGBl. I Nr. 100/2018 lautet: „In der Überschr
 **Aufwandsersatz für geleistetes Krankengeld**
 § 85a. Der Dienstgeber/die Dienstgeberin eines/einer nach § 1 Abs. 1 Z 34 bis 36 Versicherten hat der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau den nachgewiesenen Aufwand für das geleistete Krankengeld nach § 138 ff. ASVG zuzüglich 5% dieses Aufwandes als anteiligen Verwaltungsaufwand jeweils bis zum Ende des folgenden Quartals zu ersetzen.
 
+## § 85b
+<!-- {"label":"§ 85b","id":"NOR40247781","since":"2022-10-01","amended_by":"BGBl. I Nr. 174/2022"} -->
+
+**Anpassung von Kranken-, Rehabilitations- und Wiedereingliederungsgeld**
+§ 85b. (1) Mit Wirksamkeit ab 1. Jänner eines jeden Jahres ist die Bemessungsgrundlage für das Rehabilitationsgeld und das Wiedereingliederungsgeld für jene Personen, die zu diesem Zeitpunkt einen Anspruch auf eine solche Leistung haben, mit dem Anpassungsfaktor zu vervielfachen, sofern der Bemessungszeitraum im vorangegangenen Jahr liegt. Dies gilt auch für jene Personen, bei denen der Anspruch auf eine solche Leistung nach dem 1. Jänner entsteht, sofern der Bemessungszeitraum im vorangegangenen Jahr liegt.
+(2) Durch die Satzung kann die Anpassung nach Abs. 1 auch für das Krankengeld festgelegt werden.
+
 ## § 86
 <!-- {"label":"§ 86","id":"NOR40211635","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
