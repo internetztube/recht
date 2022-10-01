@@ -215,6 +215,26 @@ hat das Bilanzgruppenmitglied den Bilanzgruppenverantwortlichen zeitgerecht vom 
 (4) Die Art der Weiterverrechnung dieser Entgelte und Gebühren werden zwischen dem Bilanzgruppenverantwortlichen und dem unmittelbaren Bilanzgruppenmitglied vereinbart. Sämtliche Mitglieder der Bilanzgruppe sind gleichzustellen.
 (5) Das Entgelt des Bilanzgruppenverantwortlichen für die Erbringung seiner Dienstleistungen ist zwischen dem Bilanzgruppenverantwortlichen und dem unmittelbaren Bilanzgruppenmitglied zu vereinbaren.
 
+## § 21
+<!-- {"label":"§ 21","id":"NOR40238000","since":"2022-10-01","amended_by":"BGBl. II Nr. 398/2021"} -->
+
+**3. Abschnitt**
+**Kommerzielle Bilanzierung**
+**Allokationskomponenten**
+§ 21. (1) Die Bilanzierung erfolgt durch die Bilanzierungsstelle je Bilanzgruppe. Diese umfasst die folgenden Allokationskomponenten als Stundenzeitreihe mit Bezug auf den jeweiligen Gastag:
+- 1. allokierte Nominierungen an den Grenzkopplungspunkten des Marktgebietes inkl. der Ein- und Ausspeisepunkte im Verteilernetz an der Marktgebietsgrenze;
+- 2. allokierte Nominierungen zur Ein- bzw. Ausspeicherung von Gasmengen im Marktgebiet;
+- 3. allokierte Nominierungen von Einspeisungen der Erdgasproduktion;
+- 4. allokierte Nominierungen der saldierten Handelsmenge der Bilanzgruppe am Virtuellen Handelspunkt;
+- 5. allokierte Einspeisungen von Erzeugungsanlagen erneuerbarer Gase;
+- 6. allokierten Ausspeisungen an Endverbraucher.
+(2) Die Allokation gemäß Abs. 1 Z 1 bis 3 erfolgt auf Basis der Nominierungen der Bilanzgruppenverantwortlichen bezogen auf Stundenwerte, wobei Abweichungen zwischen nominierten und gemessenen Werten über Operational Balancing Agreements (OBA) gemäß § 27 auszugleichen sind. An Ein- und Ausspeisepunkten, an denen noch kein OBA zwischen den Netz- bzw. Systemoperatoren zustande gekommen ist, wird die Differenz zwischen Nominierung und Messung im Rahmen der Netzbilanzierung gemäß § 26 von den Netzbetreibern getragen. Für den Bilanzgruppenverantwortlichen gilt, dass bestätigte nominierte Mengen auch den allokierten Mengen entsprechen.
+(3) Die Allokation gemäß Abs. 1 Z 4 erfolgt auf Basis der vom Betreiber des Virtuellen Handelspunktes übermittelten, stündlichen und saldierten Handelsgeschäfte der Bilanzgruppe.
+(4) Die Allokation gemäß Abs. 1 Z 5 erfolgt auf Basis der vom jeweiligen Netzbetreiber übermittelten Messwerte der Einspeisung. Ein allenfalls stündliches Profil von Messwerten wird durch die Bilanzierungsstelle so angepasst, dass die bilanzierungsrelevante Allokation jedenfalls als ein über den relevanten Tag konstantes Tagesband vorliegt.
+(5) Die Allokation gemäß Abs. 1 Z 6 für Endverbraucher mit zugeordnetem, standardisiertem Lastprofil erfolgt als konstantes Tagesband anhand der von den Verteilernetzbetreibern auf Basis der tatsächlich gemessenen Temperatur ermittelten Tagesverbräuche.
+(6) Die Allokation gemäß Abs. 1 Z 6 für Endverbraucher mit Lastprofilzähler, die mit dem Netzbetreiber eine vertragliche Höchstleistung bis zu 300.000 kWh/h je Ausspeise- bzw. Zählpunkt vereinbart haben, erfolgt auf Basis der vom jeweiligen Netzbetreiber übermittelten Messwerte der Entnahme. Ein allenfalls stündliches Profil von Messwerten wird durch die Bilanzierungsstelle so angepasst, dass die bilanzierungsrelevante Allokation grundsätzlich als ein über den relevanten Tag konstantes Tagesband vorliegt. Der MVGM bietet Bilanzgruppenverantwortlichen für Endverbraucher mit Lastprofilzähler, die mit dem Netzbetreiber eine vertragliche Höchstleistung größer 25.000 kWh/h je Ausspeise- bzw. Zählpunkt vereinbart haben, die Möglichkeit über ein geordnetes, transparentes Verfahren zu beantragen, dass die gegenständliche, bilanzierungsrelevante Allokation anstelle eines Tagesbands als stündliches Profil erfolgt. Eine derartige Änderung der Allokationsmethode ist je Endverbraucher einmal jährlich möglich.
+(7) Die Allokation gemäß Abs. 1 Z 6 für Endverbraucher mit Lastprofilzähler, die mit dem Netzbetreiber eine vertragliche Höchstleistung von mehr als 300.000 kWh/h je Ausspeise- bzw. Zählpunkt vereinbart haben, erfolgt auf Basis der vom jeweiligen Netzbetreiber übermittelten Messwerte der Entnahme. Das stündliche Profil der Messwerte stellt die bilanzierungsrelevante Allokation dar.
+
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40220341","since":"2022-10-01"} -->
 
@@ -243,9 +263,17 @@ hat das Bilanzgruppenmitglied den Bilanzgruppenverantwortlichen zeitgerecht vom 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40238001","since":"2022-10-01","amended_by":"BGBl. II Nr. 398/2021"} -->
 
-**(Anm: Erstes und zweites Clearing für Bilanzgruppenverantwortliche und dessen kommerzielle Abwicklung)**
-§ 24. (Anm.: Abs. 1 bis 5 und 7 treten mit Beginn des Gastages 1.10.2022, 6 Uhr, in Kraft)
+**Erstes und zweites Clearing für Bilanzgruppenverantwortliche und dessen kommerzielle Abwicklung**
+§ 24. (1) Die Bilanzierungsstelle veröffentlicht auf ihrer Webseite einen Clearingkalender und führt auf dieser Basis das erste und zweite Clearing für Bilanzgruppenverantwortliche durch.
+(2) Das erste Clearing erfolgt monatlich binnen drei Arbeitstagen nach Clearingschluss des jeweiligen Abrechnungsmonats. Gegenstand dieses Clearings ist die Abrechnung
+- 1. der sich aus den Allokationskomponenten gemäß § 21 Abs. 1 ergebenden Tagesunausgeglichenheit einer Bilanzgruppe zum Ausgleichsenergiepreis des jeweiligen Gastages gemäß § 22;
+- 2. eines allfälligen Kostenbeitrags zur untertägigen Strukturierung gemäß § 23 Abs. 5;
+- 3. einer allfälligen Bilanzierungsumlage gemäß § 25 Abs. 1.
+(3) Das zweite Clearing erfolgt spätestens 14 Monate nach dem ersten Clearing gemäß Abs. 2. Gegenstand dessen ist die Korrektur des ersten Clearings aufgrund von abrechnungsrelevanten Veränderungen von Allokationen anhand von final gemessenen bzw. abgelesenen Energiemengen.
+(4) Im Rahmen des Clearings gemäß Abs. 2 kommt auch ein Clearingentgelt zur Abrechnung. Die Festsetzung des Clearingentgelts sowie der mengenmäßigen Grundlage für die Abrechnung dessen erfolgt durch die Verordnung der Regulierungsbehörde gemäß § 89 GWG 2011.
+(5) Die Bilanzierungsstelle betreibt zur laufenden Bonitätsprüfung ein Risikomanagement-System und ist berechtigt, angemessene und nicht-diskriminierende Sicherheitsleistungen von Bilanzgruppenverantwortlichen zu verlangen. Die Ermittlung der erforderlichen Sicherheiten soll derart gestaltet werden, dass veränderte Situationen bzw. Risiken auch zeitnah reflektiert werden können. Die Form der Sicherheitenerbringung soll sich an Marktbedürfnissen orientieren.
 (6) Für die Korrektur fehlerhafter Allokationsdaten, welche jedoch erst nach Durchführung des eigentlichen Clearings identifiziert werden, hat die Bilanzierungsstelle für einen angemessenen Zeitraum von höchstens drei Jahren eine Nachverrechnung zu ermöglichen. In diesem Fall wird das gesamte Clearing einer Bilanzgruppe für den betroffenen Abrechnungsmonat neu aufgerollt. Diese Nachverrechnung kann entweder die für die Abgabe der betroffenen Allokation verantwortliche Stelle oder der betroffene Bilanzgruppenverantwortliche initiieren. Die Bilanzierungsstelle ist berechtigt, für die Kompensation der damit verbundenen Zusatzaufwände ein Entgelt zu erheben. Die Bilanzierungsstelle hat monatlich eine Dokumentation sämtlicher Nachverrechnungen an die Regulierungsbehörde zu übermitteln.
+(7) Das Prozedere der Verrechnung, Zahlungsabwicklung sowie des Risikomanagements gemäß Abs. 5 ist durch die Bilanzierungsstelle auf Basis ihrer genehmigten Allgemeinen Bedingungen festzulegen. Im Rahmen der Erstellung sind die Marktteilnehmer umfassend zu konsultieren.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40220373","since":"2022-10-01"} -->
@@ -313,6 +341,25 @@ die Netzstabilität gefährden.
 (Anm.: Z 1 bis 5 treten mit 1.10.2022 in Kraft)
 (Anm.: Abs. 4 bis 12 treten mit 1.10.2022 in Kraft)
 
+## § 33
+<!-- {"label":"§ 33","id":"NOR40238004","since":"2022-10-01","amended_by":"BGBl. II Nr. 398/2021"} -->
+
+**Informationen zum individuellen Bilanzgruppenstatus**
+§ 33. (1) Der MVGM stellt den Bilanzgruppenverantwortlichen Informationen zum individuellen Bilanzgruppenstatus in einer webbasierten Plattform bereit. Dies umfasst mengenmäßige Informationen zu sämtlichen Aspekten des ersten bzw. zweiten Clearings gemäß § 24. Die gegenständliche Informationsbereitstellung und die Transparenzinformationen gemäß § 34 sind dabei möglichst umfassend zu integrieren. Die unterschiedlichen Qualitäten der zugrundeliegenden Informationen sind dabei durch eine entsprechend differenzierte Informationsbereitstellung zu reflektieren. Eine ergänzende Informationsbereitstellung für Versorger ist vorzusehen.
+(2) Vorläufige Informationen zum untertägigen Bilanzgruppenstatus bezogen auf den Gastag werden innerhalb eines jeweiligen Gastages stündlich bereitgestellt. Diese basieren auf
+- 1. den allokierten Nominierungen der Bilanzgruppe gemäß § 21 Abs. 1 Z 1 bis 4 auf Basis der Allokationsdaten gemäß § 32 Abs. 5 Z 1, Abs. 6 Z 1, Abs. 7 Z 1, Abs. 8 und Abs. 10 Z 3;
+- 2. den Einspeisemengen von Erzeugungsanlagen erneuerbarer Gase sowie den Ausspeisungen an Endverbraucher der Bilanzgruppe gemäß § 21 Abs. 1 Z 5 und 6 jeweils auf Basis vorläufiger Allokationsdaten gemäß § 32 Abs. 5 Z 6 sowie Abs. 9 Z 3, 4 und 9;
+- 3. den gemäß § 32 Abs. 10 Z 5 näherungsweise berechneten, vorläufigen Allokationsdaten der Bilanzgruppe für Ausspeisungen an Endverbraucher;
+- 4. der SLP-Verbrauchsprognose für die Bilanzgruppe gemäß § 32 Abs. 10 Z 4.
+(3) Aktualisierte Informationen zum Bilanzgruppenstatus an einem jeweiligen Gastag werden auf Basis entsprechend aktualisierter Allokationsdaten täglich am Folgetag bereitgestellt. Diese basieren auf
+- 1. den allokierten Nominierungen der Bilanzgruppe gemäß Abs. 2 Z 1;
+- 2. den Einspeisemengen von Erzeugungsanlagen erneuerbarer Gase sowie den Ausspeisungen an Endverbraucher der Bilanzgruppe gemäß § 21 Abs. 1 Z 5 und 6 jeweils auf Basis aktualisierter Allokationsdaten gemäß § 32 Abs. 5 Z 6, Abs. 9 Z 5 und 9 sowie Abs. 10 Z 7.
+(4) Für die monatliche Abrechnung (erstes Clearing) gemäß § 24 Abs. 2 relevanten Informationen zum Bilanzgruppenstatus an einem jeweiligen Gastag werden nach Ablauf des Monats und Vorliegen abrechnungsrelevanter Allokationsdaten bereitgestellt. Diese basieren auf
+- 1. den allokierten Nominierungen der Bilanzgruppe gemäß Abs. 2 Z 1;
+- 2. den Einspeisemengen von Erzeugungsanlagen erneuerbarer Gase sowie den Ausspeisungen an Endverbraucher der Bilanzgruppe gemäß § 21 Abs. 1 Z 5 und 6 jeweils auf Basis abrechnungsrelevanter Allokationsdaten gemäß § 32 Abs. 5 Z 6 sowie Abs. 9 Z 6, 7 und 9.
+(5) Für das zweite Clearing gemäß § 24 Abs. 3 werden relevante Informationen zum Bilanzgruppenstatus an einem jeweiligen Gastag gemäß Clearingkalender und Vorliegen tatsächlicher finaler Allokationen gemäß § 32 Abs. 9 Z 8 bereitgestellt. Ergänzend sind dabei allfällige Nachverrechnungen gemäß § 24 Abs. 6 zu berücksichtigen.
+(6) In Ergänzung zur Veröffentlichung auf der webbasierten Plattform gemäß Abs. 1 bis 5 stellt der MVGM diese Information den Bilanzgruppenverantwortlichen und Versorgern auf deren Wunsch auch im Wege einer automationsunterstützten, elektronischen Datenübertragung zur Verfügung. Dafür gilt § 35 sinngemäß.
+
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40220375","since":"2022-10-01"} -->
 
@@ -347,6 +394,22 @@ die Netzstabilität gefährden.
 § 36. (1) Die Erstellung der SLP-Verbrauchsprognosen erfolgt unter Berücksichtigung von § 32 Abs. 9 Z 2 in Kooperation zwischen MVGM und dem jeweiligen Verteilernetzbetreiber. Dabei sind die gemäß § 32 Abs. 11 Z 1 von der Bilanzierungsstelle übermittelten standardisierten Lastprofile und eine geeignete Temperaturprognose heranzuziehen.
 (2) Die Übermittlung der SLP-Verbrauchsprognose als Stundenzeitreihe gemäß § 32 Abs. 10 Z 4 für den jeweiligen Folgetag erfolgt bis 12.00 Uhr des jeweiligen Gastages.
 (3) Die SLP-Verbrauchsprognose gemäß Abs. 2 ist anhand aktueller Temperaturprognosen innerhalb des Gastages dreimal täglich vor 24.00 Uhr zu aktualisieren, wobei die erste Aktualisierung vor 12.00 Uhr des jeweiligen Gastages erfolgt.
+
+## § 37
+<!-- {"label":"§ 37","id":"NOR40238005","since":"2022-10-01","amended_by":"BGBl. II Nr. 398/2021"} -->
+
+**5. Teil**
+**Registrierung im Marktgebiet**
+§ 37. (1) Der MVGM organisiert gemäß § 19 das Bilanzgruppensystem und ordnet jedem Bilanzgruppenverantwortlichen und jeder Bilanzgruppe eine eindeutige Identifikationsnummer zu, die von den Vertragsparteien bei jedem Datenaustausch und Schriftverkehr anzuführen ist.
+(2) Der MVGM schließt einen Vertrag mit dem Bilanzgruppenverantwortlichen auf Basis seiner genehmigten allgemeinen Bedingungen ab. Der MVGM schließt überdies Verträge im Namen und auf Rechnung des Betreibers des Virtuellen Handelspunktes und im Namen und auf Rechnung der Bilanzierungsstelle auf Basis der jeweils genehmigten allgemeinen Bedingungen mit dem Bilanzgruppenverantwortlichen ab. Der Betreiber des Virtuellen Handelspunktes und die Bilanzierungsstelle haben den MVGM zum Vertragsabschluss in ihrem Namen und auf ihre Rechnung zu bevollmächtigen.
+(3) Der MVGM hat die Vollmachtgeber über die Vertragsabschlüsse zu informieren. Der MVGM ist bei Vorliegen der jeweiligen Voraussetzungen zum Vertragsabschluss mit dem Bilanzgruppenverantwortlichen berechtigt.
+(4) Der MVGM hat das Angebot zum Abschluss der Verträge binnen fünf Arbeitstagen ab Einlangen des vollständigen Antrags und nach dem Abschluss der Prüfung gemäß Abs. 6 dem Antragsteller zu übermitteln.
+(5) Der Abschluss der Verträge gemäß Abs. 2 muss vom MVGM auf der Online-Plattform angeboten werden. Die dafür notwendigen Informationen und vorgesehenen Dokumente sind auf der Online-Plattform bereitzuhalten.
+(6) Voraussetzung für die Zulassung ist die Durchführung einer Bonitätsprüfung gemäß § 24 Abs. 5 durch die Bilanzierungsstelle und allfällige Erbringung von Sicherheitsleistungen durch den Bilanzgruppenverantwortlichen.
+(7) Der Bilanzgruppenverantwortliche hat vor Aufnahme der operativen Tätigkeit gegenüber seinen Vertragspartnern nachzuweisen, dass er jederzeit den Datenaustausch und die Nominierungsabwicklung auf Basis der festgelegten Formate, Schnittstellen, Kommunikationswege, Sicherheitsstandards und Inhalte sicherstellen kann. Der MVGM koordiniert dazu einen Testlauf mit den jeweiligen Vertragspartnern im Marktgebiet.
+(8) Der MVGM hat nach Vorliegen aller notwendigen Verträge und Unterlagen sowie Schaffung aller Voraussetzungen gemäß Abs. 6 der Regulierungsbehörde schriftlich mitzuteilen, dass die Voraussetzungen für die Aufnahme der Tätigkeit als Bilanzgruppenverantwortlicher erfüllt sind.
+(9) Fällt einer der vom Bilanzgruppenverantwortlichen gemäß Abs. 2 abzuschließenden Verträge nachträglich weg, so sind gemäß § 94 GWG 2011 die Voraussetzungen für die operative Tätigkeit des Bilanzgruppenverantwortlichen nicht mehr gegeben. Darüber hat der jeweilige Vertragspartner jeweils die Regulierungsbehörde, die Bilanzierungsstelle, den MVGM sowie den Betreiber des Virtuellen Handelspunktes unverzüglich zu verständigen.
+(10) Versorger haben sich beim MVGM zu registrieren und laufend deren Zuordnung zu Bilanzgruppen aktualisiert zu halten.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40220357","since":"2022-10-01"} -->
