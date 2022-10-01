@@ -23,7 +23,7 @@ language_status: "official"
 (3) Auf EWR-Bürger und Schweizer Bürger finden die §§ 39 Abs. 3, 43 und 45 keine Anwendung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40231582","since":"2021-05-01","amended_by":"BGBl. I Nr. 54/2021"} -->
+<!-- {"label":"§ 2","id":"NOR40245656","since":"2022-10-01","amended_by":"BGBl. I Nr. 106/2022"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Einreisetitel sind Visa gemäß dem Visakodex, nationale Visa (Visa D) gemäß § 20 Abs. 1 und die Besondere Bewilligung gemäß § 27a.
@@ -63,7 +63,8 @@ language_status: "official"
 - 22a. Schengener Grenzkodex (SGK): die Verordnung (EU) 2016/399 über einen Gemeinschaftskodex für das Überschreiten der Grenzen durch Personen, ABl. Nr. L 77 vom 23.03.2016, S. 1 in der geltenden Fassung;
 - 23. ICT-Richtlinie: die Richtlinie 2014/66/EU über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen im Rahmen eines unternehmensinternen Transfers, ABl. Nr. L 157 vom 27.05.2014 S. 1 in der geltenden Fassung;
 - 24. DSGVO: die Verordnung (EU) Nr. 679/2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (DatenschutzGrundverordnung), ABl. L 119 vom 04.05.2016 S. 1, in der geltenden Fassung;
-- 25. Forscher und Studenten-Richtlinie: die Richtlinie (EU) 2016/801 über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zu Forschungs- oder Studienzwecken, zur Absolvierung eines Praktikums, zur Teilnahme an einem Freiwilligendienst, Schüleraustauschprogrammen oder Bildungsvorhaben und zur Ausübung einer Au-pair-Tätigkeit, ABl. Nr. L 132 vom 21.05.2016, S. 21 in der geltenden Fassung.
+- 25. Forscher und Studenten-Richtlinie: die Richtlinie (EU) 2016/801 über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zu Forschungs- oder Studienzwecken, zur Absolvierung eines Praktikums, zur Teilnahme an einem Freiwilligendienst, Schüleraustauschprogrammen oder Bildungsvorhaben und zur Ausübung einer Au-pair-Tätigkeit, ABl. Nr. L 132 vom 21.05.2016, S. 21 in der geltenden Fassung;
+- 26. Blaue-Karte-EU-Richtlinie: die Richtlinie (EU) 2021/1883 über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zur Ausübung einer hoch qualifizierten Beschäftigung und zur Aufhebung der Richtlinie 2009/50/EG, ABl. Nr. L 382 vom 28.10.2021, S. 1 in der geltenden Fassung.
 (5) Im Sinn dieses Bundesgesetzes sind
 - 1. Binnengrenzen: die Grenzen Österreichs mit anderen Vertragsstaaten (§ 2 Abs. 4 Z 7) sowie die österreichischen Flugplätze für Binnenflüge und die österreichischen Häfen für Binnenschifffahrt;
 - 2. Außengrenzen: die Grenzen Österreichs sowie die österreichischen Flugplätze und Häfen, soweit sie nicht Binnengrenzen sind;
@@ -236,7 +237,7 @@ den Vertretungsbehörden.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 87/2012)
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40205421","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 15","id":"NOR40245657","since":"2022-10-01","amended_by":"BGBl. I Nr. 106/2022"} -->
 
 **4. Hauptstück**
 **Rechtmäßigkeit der Einreise, des Aufenthalts und der Ausreise Fremder**
@@ -250,10 +251,12 @@ den Vertretungsbehörden.
 - 1. wenn kein Vertragsstaat über ihn einen Zurückweisungsgrund mitgeteilt hat;
 - 2. wenn der Fremde, obwohl ein Vertragsstaat über ihn einen Zurückweisungsgrund mitgeteilt hat, einen Aufenthaltstitel eines Vertragsstaates oder einen Einreisetitel Österreichs besitzt;
 - 3. wenn die Einreise an der allenfalls zur Benützung vorgeschriebenen Grenzübergangsstelle erfolgt;
-- 4. wenn der Fremde auf Grund eines Rückübernahmeabkommens (§ 19 Abs. 4) oder internationaler Gepflogenheiten rückgenommen werden musste, im Rahmen einer Durchbeförderung (§ 45b Abs. 1) oder auf Grund einer Durchlieferungsbewilligung gemäß § 67 des Bundesgesetzes vom 4. Dezember 1979 über die Auslieferung und die Rechtshilfe in Strafsachen (Auslieferungs- und Rechtshilfegesetzes – ARHG), BGBl. Nr. 529, eingereist ist; oder
+- 4. wenn der Fremde auf Grund einer zwischenstaatlichen Vereinbarung oder internationaler Gepflogenheiten rückgenommen werden musste, im Rahmen einer Durchbeförderung (§ 45b Abs. 1) oder auf Grund einer Durchlieferungsbewilligung gemäß § 67 des Bundesgesetzes vom 4. Dezember 1979 über die Auslieferung und die Rechtshilfe in Strafsachen (Auslieferungs- und Rechtshilfegesetzes – ARHG), BGBl. Nr. 529, eingereist ist; oder
 - 5. wenn der Fremde Inhaber eines Aufenthaltstitels für unternehmensintern transferierte Arbeitnehmer gemäß ICT-Richtlinie eines anderen Mitgliedstaates ist, der das SDÜ nicht vollständig anwendet;
 - 6. wenn der Fremde gemäß der Forscher und Studenten-Richtlinie Inhaber eines Aufenthaltstitels „Forscher“ eines anderen Mitgliedstaates ist, der das SDÜ nicht vollständig anwendet, oder als dessen Familienangehöriger Inhaber eines Aufenthaltstitels eines anderen Mitgliedstaates ist, der das SDÜ nicht vollständig anwendet;
-- 7. wenn der Fremde gemäß der Forscher und Studenten-Richtlinie Inhaber eines Aufenthaltstitels „Student“ eines anderen Mitgliedstaates ist, der das SDÜ nicht vollständig anwendet, und an einem Unions- oder multilateralen Programm mit Mobilitätsmaßnahmen teilnimmt oder für ihn eine Vereinbarung zwischen zwei oder mehreren Hochschuleinrichtungen besteht.
+- 7. wenn der Fremde gemäß der Forscher und Studenten-Richtlinie Inhaber eines Aufenthaltstitels „Student“ eines anderen Mitgliedstaates ist, der das SDÜ nicht vollständig anwendet, und an einem Unions- oder multilateralen Programm mit Mobilitätsmaßnahmen teilnimmt oder für ihn eine Vereinbarung zwischen zwei oder mehreren Hochschuleinrichtungen besteht;
+- 8. wenn der Fremde gemäß der Blaue-Karte-EU-Richtlinie Inhaber eines Aufenthaltstitels „Blaue Karte EU“ eines anderen Mitgliedstaates, der das SDÜ nicht vollständig anwendet, ist oder
+- 9. wenn der Fremde Familienangehöriger eines Inhabers eines Aufenthaltstitels „Blaue Karte EU“ eines anderen Mitgliedstaates gemäß der Blaue-Karte-EU-Richtlinie ist und einen Aufenthaltstitel eines anderen Mitgliedstaates besitzt, der das SDÜ nicht vollständig anwendet, und die Einreise zur Beantragung eines Aufenthaltstitels gemäß § 50a Abs. 3 NAG erfolgt.
 
 ## § 15a
 <!-- {"label":"§ 15a","id":"NOR40141263","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
@@ -299,12 +302,12 @@ den Vertretungsbehörden.
 (2) Fremden, denen in Österreich der Status des Asylberechtigten oder des subsidiär Schutzberechtigten zukommt und die über kein gültiges Reisedokument verfügen, aber ihre Identität glaubhaft machen können, darf – ungeachtet ihrer Verantwortlichkeit nach den §§ 120 und 121 – die Einreise nicht versagt werden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40141228","since":"2014-01-01","amended_by":"BGBl. I Nr. 87/2012"} -->
+<!-- {"label":"§ 19","id":"NOR40245658","since":"2022-10-01","amended_by":"BGBl. I Nr. 106/2022"} -->
 
 **Übernahmeerklärung**
-§ 19. (1) Eine Übernahmeerklärung ist auf Ersuchen einer zuständigen Behörde eines anderen Staates für einen Fremden auszustellen, der zwangsweise aus dem Gebiet dieses Staates in das Bundesgebiet überstellt werden soll und auf Grund einer zwischenstaatlichen Vereinbarung (Abs. 4), auf Grund eines Abkommens der Europäischen Gemeinschaft oder nach internationalen Gepflogenheiten von der Republik Österreich zu übernehmen ist.
+§ 19. (1) Eine Übernahmeerklärung ist auf Ersuchen einer zuständigen Behörde eines anderen Staates für einen Fremden auszustellen, der zwangsweise aus dem Gebiet dieses Staates in das Bundesgebiet überstellt werden soll und auf Grund einer zwischenstaatlichen Vereinbarung, auf Grund eines Abkommens der Europäischen Union oder nach internationalen Gepflogenheiten von der Republik Österreich zu übernehmen ist.
 (2) Die Übernahmeerklärung ist ausdrücklich als solche zu bezeichnen; aus ihr müssen die Identität und die Staatsangehörigkeit des Fremden zu ersehen sein.
-(3) Die Gültigkeitsdauer der Übernahmeerklärung ist, sofern nicht in einer zwischenstaatlichen Vereinbarung oder einem Abkommen der Europäischen Gemeinschaft anderes bestimmt ist, in dem zur Rückstellung erforderlichen Ausmaß festzusetzen; für die Einreise ist eine bestimmte Grenzübergangsstelle oder ein bestimmter Ort in einem Vertragsstaat vorzuschreiben.
+(3) Die Gültigkeitsdauer der Übernahmeerklärung ist, sofern nicht in einer zwischenstaatlichen Vereinbarung oder einem Abkommen der Europäischen Union anderes bestimmt ist, in dem zur Rückstellung erforderlichen Ausmaß festzusetzen; für die Einreise ist eine bestimmte Grenzübergangsstelle oder ein bestimmter Ort in einem Vertragsstaat vorzuschreiben.
 (4) Sofern die Bundesregierung zum Abschluss von Regierungsübereinkommen gemäß Art. 66 Abs. 2 B-VG ermächtigt ist, kann sie unter der Voraussetzung, dass Gegenseitigkeit gewährt wird, vereinbaren, dass Personen, die vom Bundesgebiet aus unerlaubt in das Gebiet eines anderen Staates eingereist sind oder die dort die Voraussetzungen für die Einreise oder zum Aufenthalt nicht oder nicht mehr erfüllen, zur Wiedereinreise in das Bundesgebiet zugelassen werden (Rückübernahmeabkommen).
 
 ## § 20
@@ -401,7 +404,7 @@ und dadurch das Risiko der nachhaltigen und ernsthaften Gefährdung einer größ
 (3) Die Verordnung hat die Krankheit zu bezeichnen, für die die Voraussetzungen nach Abs. 1 gegeben sind, sowie den Inhalt und die Gültigkeitsdauer des Gesundheitszeugnisses festzulegen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40205424","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 24","id":"NOR40245659","since":"2022-10-01","amended_by":"BGBl. I Nr. 106/2022"} -->
 
 **Sonderbestimmungen zur Erteilung von Visa zu Erwerbszwecken**
 § 24. (1) Die Aufnahme
@@ -412,7 +415,8 @@ und dadurch das Risiko der nachhaltigen und ernsthaften Gefährdung einer größ
 im Bundesgebiet ist nur nach Erteilung eines Visums möglich. In diesem Fall ist dem Fremden, abhängig von der beabsichtigten Tätigkeitsdauer, ein Visum C oder ein Visum D zu erteilen, wenn im Fall der Anwendbarkeit des Ausländerbeschäftigungsgesetzes eine arbeitsmarktbehördliche Bewilligung oder Bescheinigung vorliegt und kein Visumversagungsgrund gegeben ist.
 (2) Abs. 1 findet keine Anwendung auf Fremde, die
 - 1. gemäß der Forscher und Studenten-Richtlinie Inhaber eines gültigen Aufenthaltstitels „Forscher“ eines anderen Mitgliedstaates sind und eine Tätigkeit für eine Forschungseinrichtung ausüben, die gemäß § 1 Abs. 2 lit. h AuslBG vom sachlichen Geltungsbereich des AuslBG ausgenommen ist;
-- 2. gemäß der Forscher und Studenten-Richtlinie Inhaber eines gültigen Aufenthaltstitels „Student“ eines anderen Mitgliedstaates sind und an einem Unions- oder multilateralen Programm mit Mobilitätsmaßnahmen teilnehmen oder für sie eine Vereinbarung zwischen zwei oder mehreren Hochschuleinrichtungen besteht, sofern sie für die Ausübung einer unselbständigen Tätigkeit über eine Beschäftigungsbewilligung gemäß § 4 Abs. 3 Z 6 AuslBG verfügen.
+- 2. gemäß der Forscher und Studenten-Richtlinie Inhaber eines gültigen Aufenthaltstitels „Student“ eines anderen Mitgliedstaates sind und an einem Unions- oder multilateralen Programm mit Mobilitätsmaßnahmen teilnehmen oder für sie eine Vereinbarung zwischen zwei oder mehreren Hochschuleinrichtungen besteht, sofern sie für die Ausübung einer unselbständigen Tätigkeit über eine Beschäftigungsbewilligung gemäß § 4 Abs. 3 Z 6 AuslBG verfügen;
+- 3. gemäß der Blaue-Karte-EU-Richtlinie Inhaber eines gültigen Aufenthaltstitels „Blaue Karte EU“ eines anderen Mitgliedstaates sind und eine geschäftliche Tätigkeit gemäß § 12c Abs. 3 AuslBG ausüben.
 (3) Abs. 1 findet auf Fremde während des Aufenthaltes zur Erbringung einer vorübergehenden Arbeitsleistung gemäß § 18 Abs. 12 oder 13 AuslBG keine Anwendung, wenn sie die Voraussetzungen des Art. 21 SDÜ und die des § 18 Abs. 12 oder 13 AuslBG erfüllen.
 (4) Abs. 1 findet ferner auf Fremde während des Aufenthaltes zur Erbringung einer vorübergehenden Arbeitsleistung gemäß § 18 Abs. 13 AuslBG keine Anwendung, wenn sie Inhaber eines gültigen Aufenthaltstitels für unternehmensintern transferierte Arbeitnehmer eines anderen Mitgliedstaates gemäß ICT-Richtlinie sind, der das SDÜ nicht vollständig anwendet, und § 18 Abs. 13 AuslBG erfüllen.
 (5) Teilt die zuständige regionale Geschäftsstelle des Arbeitsmarktservice der örtlich zuständigen Landespolizeidirektion die erneute Beantragung einer Beschäftigungsbewilligung gemäß § 5 AuslBG auf Basis eines Visums C mit mehrjähriger Gültigkeitsdauer (Art. 24 Visakodex) mit, hat die Landespolizeidirektion unverzüglich zu prüfen, ob Annullierungs- oder Aufhebungsgründe oder eine Gegenstandslosigkeit des Visums vorliegen. Die zuständige regionale Geschäftsstelle des Arbeitsmarktservice ist über das Ergebnis der Prüfung und gegebenenfalls über die Annullierung, Aufhebung oder Gegenstandslosigkeit des Visums zu verständigen.
@@ -520,7 +524,7 @@ die eine Nichterteilung rechtfertigen würden (§ 21 Abs. 1).
 (5) Fremde, denen in Österreich der Status des Asylberechtigten oder des subsidiär Schutzberechtigten zukommt, benötigen für die Rechtmäßigkeit der Einreise kein Visum.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40205425","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 31","id":"NOR40245660","since":"2022-10-01","amended_by":"BGBl. I Nr. 106/2022"} -->
 
 **5. Abschnitt**
 **Voraussetzung für den rechtmäßigen Aufenthalt und die rechtmäßige Ausreise**
@@ -533,10 +537,12 @@ die eine Nichterteilung rechtfertigen würden (§ 21 Abs. 1).
 - 5. bis zur Entscheidung über einen Verlängerungsantrag (§ 2 Abs. 4 Z 17a), solange der Aufenthalt als Saisonier in den vergangenen zwölf Monaten insgesamt die Dauer von neun Monaten nicht überschreitet;
 - 6. wenn sie Inhaber eines gültigen Aufenthaltstitels für unternehmensintern transferierte Arbeitnehmer gemäß ICT-Richtlinie eines anderen Mitgliedstaates sind, der das SDÜ nicht vollständig anwendet, und § 18 Abs. 13 AuslBG erfüllen, solange ihr Aufenthalt im Bundesgebiet in den vergangenen 180 Tagen nicht insgesamt die Dauer von 90 Tagen überschreitet und die Voraussetzungen des Art. 6 Abs. 1 lit. e SGK erfüllt sind;
 - 7. wenn sie gemäß der Forscher und Studenten-Richtlinie Inhaber eines gültigen Aufenthaltstitels „Forscher“ eines anderen Mitgliedstaates sind und eine Tätigkeit für eine Forschungseinrichtung ausüben, die gemäß § 1 Abs. 2 lit. h AuslBG vom sachlichen Anwendungsbereich des AuslBG ausgenommen ist, oder als deren Familienangehörige Inhaber eines gültigen Aufenthaltstitels eines anderen Mitgliedstaates sind, solange jeweils ihr Aufenthalt im Bundesgebiet in den vergangenen 360 Tagen nicht insgesamt die Dauer von 180 Tagen überschreitet und die Voraussetzungen des Art. 6 Abs. 1 lit. e SGK erfüllt sind;
-- 8. wenn sie gemäß der Forscher und Studenten-Richtlinie Inhaber eines gültigen Aufenthaltstitels „Student“ eines anderen Mitgliedstaates sind und an einem Unions- oder multilateralen Programm mit Mobilitätsmaßnahmen teilnehmen oder für sie eine Vereinbarung zwischen zwei oder mehreren Hochschuleinrichtungen besteht, solange ihr Aufenthalt im Bundesgebiet nicht insgesamt die Dauer von 360 Tagen überschreitet und die Voraussetzungen des Art. 6 Abs. 1 lit. e SGK erfüllt sind, oder
-- 9. soweit sich dies aus anderen bundesgesetzlichen Vorschriften ergibt.
+- 8. wenn sie gemäß der Forscher und Studenten-Richtlinie Inhaber eines gültigen Aufenthaltstitels „Student“ eines anderen Mitgliedstaates sind und an einem Unions- oder multilateralen Programm mit Mobilitätsmaßnahmen teilnehmen oder für sie eine Vereinbarung zwischen zwei oder mehreren Hochschuleinrichtungen besteht, solange ihr Aufenthalt im Bundesgebiet nicht insgesamt die Dauer von 360 Tagen überschreitet und die Voraussetzungen des Art. 6 Abs. 1 lit. e SGK erfüllt sind;
+- 9. wenn sie gemäß der Blaue-Karte-EU-Richtlinie Inhaber eines gültigen Aufenthaltstitels „Blaue Karte EU“ eines anderen Mitgliedstaates sind und eine geschäftliche Tätigkeit gemäß § 12c Abs. 3 AuslBG ausüben, solange ihr Aufenthalt im Bundesgebiet in den vergangenen 180 Tagen nicht insgesamt die Dauer von 90 Tagen überschreitet;
+- 10. wenn sie gemäß der Blaue-Karte-EU-Richtlinie Inhaber eines gültigen Aufenthaltstitels „Blaue Karte EU“ eines anderen Mitgliedstaates oder als deren Familienangehörige Inhaber eines gültigen Aufenthaltstitels eines anderen Mitgliedstaates sind, jeweils für die Dauer von bis zu einem Monat ab ihrer Einreise in das Bundesgebiet zur Beantragung eines Aufenthaltstitels gemäß § 50a Abs. 1 oder 3 NAG, oder
+- 11. soweit sich dies aus anderen bundesgesetzlichen Vorschriften ergibt.
 (1a) Liegt kein Fall des Abs. 1 vor, halten sich Fremde nicht rechtmäßig im Bundesgebiet auf; dies insbesondere, wenn sie
-- 1. auf Grund eines Rückübernahmeabkommens (§ 19 Abs. 4) oder internationaler Gepflogenheiten rückgenommen werden mussten,
+- 1. auf Grund einer zwischenstaatlichen Vereinbarung oder internationaler Gepflogenheiten rückgenommen werden mussten,
 - 2. auf Grund einer Durchbeförderungserklärung, sonstiger zwischenstaatlicher Abkommen oder auf Ersuchen eines Mitgliedstaates der Europäischen Union um Durchbeförderung (§ 45b Abs. 1) oder auf Grund einer Durchlieferungsbewilligung gemäß § 47 ARHG oder § 35 des Bundesgesetzes über die justizielle Zusammenarbeit in Strafsachen mit den Mitgliedstaaten der Europäischen Union (EU-JZG), BGBl. I Nr. 36/2004, eingereist sind,
 - 3. geduldet sind (§ 46a) oder
 - 4. eine Frist für die freiwillige Ausreise gemäß § 55 erhalten haben.
@@ -1026,12 +1032,14 @@ Handelt es sich um einen Folgeantrag gemäß § 2 Abs. 1 Z 23 AsylG 2005 so gilt
 (Anm.: Abs. 4 und 5 aufgehoben durch BGBl. I Nr. 87/2012)
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40180804","since":"2016-06-01","amended_by":"BGBl. I Nr. 24/2016"} -->
+<!-- {"label":"§ 61","id":"NOR40245661","since":"2022-10-01","amended_by":"BGBl. I Nr. 106/2022"} -->
 
 **Anordnung zur Außerlandesbringung**
 § 61. (1) Das Bundesamt hat gegen einen Drittstaatsangehörigen eine Außerlandesbringung anzuordnen, wenn
-- 1. dessen Antrag auf internationalen Schutz gemäß §§ 4a oder 5 AsylG 2005 zurückgewiesen wird oder nach jeder weiteren, einer zurückweisenden Entscheidung gemäß §§ 4a oder 5 AsylG 2005 folgenden, zurückweisenden Entscheidung gemäß § 68 Abs. 1 AVG oder
-- 2. er in einem anderen Mitgliedstaat einen Antrag auf internationalen Schutz gestellt hat und dieser Mitgliedstaat vertraglich oder auf Grund der Dublin-Verordnung zur Prüfung dieses Antrages zuständig ist. Dies gilt nicht für begünstigte Drittstaatsangehörige.
+- 1. dessen Antrag auf internationalen Schutz gemäß §§ 4a oder 5 AsylG 2005 zurückgewiesen wird oder nach jeder weiteren, einer zurückweisenden Entscheidung gemäß §§ 4a oder 5 AsylG 2005 folgenden, zurückweisenden Entscheidung gemäß § 68 Abs. 1 AVG,
+- 2. er in einem anderen Mitgliedstaat einen Antrag auf internationalen Schutz gestellt hat und dieser Mitgliedstaat vertraglich oder auf Grund der Dublin-Verordnung zur Prüfung dieses Antrages zuständig ist oder
+- 3. ihm in einem anderen Mitgliedstaat der Status des Asylberechtigten oder des subsidiär Schutzberechtigten zukommt, dieser Mitgliedstaat aufgrund des Unionsrechts, einer zwischenstaatlichen Vereinbarung oder internationaler Gepflogenheiten zur Rückübernahme verpflichtet ist und die Voraussetzungen des § 52 Abs. 1 Z 1 oder Abs. 4 Z 1 oder 4 erfüllt sind. § 52 Abs. 4 vorletzter und letzter Satz und Abs. 6 gelten sinngemäß mit der Maßgabe, dass an die Stelle der Rückkehrentscheidung die Anordnung zur Außerlandesbringung tritt.
+Dies gilt nicht für begünstigte Drittstaatsangehörige.
 (2) Eine Anordnung zur Außerlandesbringung hat zur Folge, dass eine Abschiebung des Drittstaatsangehörigen in den Zielstaat zulässig ist. Die Anordnung bleibt binnen 18 Monaten ab Ausreise des Drittstaatsangehörigen aufrecht.
 (3) Wenn die Durchführung der Anordnung zur Außerlandesbringung aus Gründen, die in der Person des Drittstaatsangehörigen liegen, eine Verletzung von Art. 3 EMRK darstellen würde und diese nicht von Dauer sind, ist die Durchführung für die notwendige Zeit aufzuschieben.
 (4) Die Anordnung zur Außerlandesbringung tritt außer Kraft, wenn das Asylverfahren gemäß § 28 AsylG 2005 zugelassen wird.
