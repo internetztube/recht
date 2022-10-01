@@ -78,7 +78,7 @@ in eine oder mehrere Niederlassungen, die zum gleichen Unternehmen oder zur glei
 (17) Als Forscher im Sinne der Forscher- und Studenten-Richtlinie gelten Ausländer, die über einen Doktorgrad oder einen geeigneten Hochschulabschluss, der diesen den Zugang zu Doktoratsprogrammen ermöglicht, verfügen und im Rahmen einer Forschungseinrichtung eine wissenschaftliche Tätigkeit verrichten, für die normalerweise ein solcher Abschluss erforderlich ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40217640","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 3","id":"NOR40245599","since":"2022-10-01","amended_by":"BGBl. I Nr. 106/2022"} -->
 
 **Voraussetzungen für die Beschäftigung von Ausländern**
 § 3. (1) Ein Arbeitgeber darf, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, einen Ausländer nur beschäftigen, wenn ihm für diesen eine Beschäftigungsbewilligung oder Entsendebewilligung erteilt oder eine Anzeigebestätigung ausgestellt wurde oder wenn der Ausländer eine für diese Beschäftigung gültige „Rot-Weiß-Rot – Karte“, „Blaue Karte EU, Aufenthaltsbewilligung als unternehmensintern transferierter Arbeitnehmer („ICT“), Aufenthaltsbewilligung als mobiler unternehmensintern transferierter Arbeitnehmer („mobile ICT“), Aufenthaltsbewilligung „Familiengemeinschaft“ mit Zugang zum Arbeitsmarkt (§ 20f Abs. 4)“ oder „Niederlassungsbewilligung – Künstler“ oder eine „Rot-Weiß-Rot – Karte plus“, eine „Aufenthaltsberechtigung plus“, einen Befreiungsschein (§ 4c) oder einen Aufenthaltstitel „Familienangehöriger“ oder „Daueraufenthalt – EU“ besitzt.
@@ -86,7 +86,7 @@ in eine oder mehrere Niederlassungen, die zum gleichen Unternehmen oder zur glei
 (3) Bei Eintritt eines anderen Arbeitgebers in das Rechtsverhältnis nach § 2 Abs. 2 durch Übergang des Betriebes oder Änderung der Rechtsform gilt bei sonst unverändertem Fortbestand der Voraussetzungen die Beschäftigungsbewilligung als dem neuen Arbeitgeber erteilt. Auch eine für die Beschäftigung gültige „Rot-Weiß-Rot – Karte“, „Blaue Karte EU, Aufenthaltsbewilligung als unternehmensintern transferierter Arbeitnehmer („ICT“), Aufenthaltsbewilligung als mobiler unternehmensintern transferierter Arbeitnehmer („mobile ICT“), Aufenthaltsbewilligung „Familiengemeinschaft“ mit Zugang zum Arbeitsmarkt (§ 20f Abs. 4)“ oder „Niederlassungsbewilligung – Künstler“ berechtigt bei sonst unverändertem Fortbestand der Voraussetzungen zu einer Beschäftigung beim neuen Arbeitgeber.
 (4) Ausländer, die Konzert- oder Bühnenkünstler oder Angehörige der Berufsgruppen Artisten, Film-, Rundfunk- und Fernsehschaffende oder Musiker sind, dürfen
 - a) einen Tag oder
-- b) vier Wochen im Rahmen einer künstlerischen Gesamtproduktion zur Sicherung eines Konzerts, einer Veranstaltung, einer Vorstellung, einer laufenden Filmproduktion, einer Rundfunk- oder Fernsehlivesendung
+- b) acht Wochen im Rahmen einer künstlerischen Gesamtproduktion zur Sicherung eines Konzerts, einer Veranstaltung, einer Vorstellung, einer laufenden Filmproduktion, einer Rundfunk- oder Fernsehlivesendung
 ohne Beschäftigungsbewilligung beschäftigt werden. Die Beschäftigung ist vom Veranstalter bzw. Produzenten am Tag der Arbeitsaufnahme der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice anzuzeigen.
 (5) Ausländer, die als Volontäre (§ 2 Abs. 14), Ferial- oder Berufspraktikanten (§ 2 Abs. 15) oder Praktikanten (§ 2 Abs. 16) beschäftigt werden, bedürfen keiner Beschäftigungsbewilligung. Die Beschäftigung ist vom Inhaber des Betriebs, in dem der/die AusländerIn beschäftigt wird, spätestens drei Wochen vor Beginn der zuständigen regionalen Geschäftsstelle des Arbeitsmarktservice und der Zentralen Koordinationsstelle für die Kontrolle der illegalen Beschäftigung nach dem Ausländerbeschäftigungsgesetz und dem Lohn- und Sozialdumping-Bekämpfungsgesetz des Amtes für Betrugsbekämpfung anzuzeigen. Die zuständige regionale Geschäftsstelle des Arbeitsmarktservice hat binnen zweier Wochen eine Anzeigebestätigung auszustellen. Nach Ablauf dieser Frist darf die Beschäftigung aber auch vor Ausstellung der Anzeigebestätigung aufgenommen werden. Bei einer allfälligen Ablehnung der Anzeigebestätigung nach Ablauf dieser Frist ist die bereits begonnene Beschäftigung umgehend, spätestens jedoch binnen einer Woche nach Zustellung der Ablehnung, zu beenden. Die Anzeigebestätigung ist nur auszustellen, wenn die Gewähr gegeben ist, dass der wahre wirtschaftliche Gehalt der beabsichtigten Beschäftigung dem eines Volontariates (§ 2 Abs. 14) oder eines Praktikums (§ 2 Abs. 15 oder 16) entspricht.
 (6) Der Arbeitgeber hat die ihm nach diesem Bundesgesetz erteilten Bewilligungen oder Bestätigungen im Betrieb, der Ausländer die ihm nach diesem Bundesgesetz und nach dem NAG erteilten Bewilligungen oder Bestätigungen an seiner Arbeitsstelle zur Einsichtnahme bereitzuhalten.
@@ -149,6 +149,12 @@ es sei denn, er macht glaubhaft, dass die Kündigung oder die Ablehnung der Eins
 - 5. Ausländern, die besonderen Schutz genießen (Abs. 3 Z 9) und
 - 6. registrierten befristet beschäftigten Ausländern im Sinne des § 5 Abs. 6a und Abs. 7.
 
+## § 4a
+<!-- {"label":"§ 4a","id":"NOR40245616","since":"2022-10-01","amended_by":"BGBl. I Nr. 106/2022"} -->
+
+**Projektmitarbeiter**
+§ 4a. Einem Arbeitgeber ist für einen Ausländer, der nicht länger als sechs Monate als Spezialist (§ 2 Abs. 13 Z 2) im Rahmen eines Projekts vorübergehend beschäftigt werden soll, auf Antrag eine Beschäftigungsbewilligung für die Dauer des Projekts zu erteilen, wenn die allgemeinen Voraussetzungen gemäß § 4 Abs. 1 erfüllt sind.
+
 ## § 4b
 <!-- {"label":"§ 4b","id":"NOR40193151","since":"2017-10-01","amended_by":"BGBl. I Nr. 66/2017"} -->
 
@@ -166,7 +172,7 @@ es sei denn, er macht glaubhaft, dass die Kündigung oder die Ablehnung der Eins
 (3) Die Rechte türkischer Staatsangehöriger auf Grund der sonstigen Bestimmungen dieses Bundesgesetzes bleiben unberührt. Für die Verfahrenszuständigkeit und die Durchführung der Verfahren gemäß Abs. 1 und 2 gelten, soweit dem nicht Bestimmungen des ARB Nr. 1/1980 entgegenstehen, die Bestimmungen dieses Bundesgesetzes.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40240954","since":"2022-01-01","amended_by":"BGBl. I Nr. 217/2021"} -->
+<!-- {"label":"§ 5","id":"NOR40245600","since":"2022-10-01","amended_by":"BGBl. I Nr. 106/2022"} -->
 
 **Saisonarbeitskräfte und ErntehelferInnen**
 § 5. (1) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz kann im Falle eines vorübergehenden zusätzlichen Arbeitskräftebedarfs, der weder aus dem im Inland verfügbaren Arbeitskräftepotenzial noch mit EWR-BürgerInnen, SchweizerInnen und gemäß Abs. 6a und 7 registrierten AusländerInnen abgedeckt werden kann, durch Verordnung zahlenmäßige Kontingente
@@ -178,8 +184,8 @@ festlegen. Er hat dabei die allgemeine Lage und Entwicklung des Arbeitsmarktes, 
 (4) Für Saisonarbeitskräfte, die bereits in den vergangenen drei Jahren im Rahmen von Kontingenten für den Wirtschaftszweig Land- und Forstwirtschaft beschäftigt waren, dürfen neuerliche Beschäftigungsbewilligungen in diesem Wirtschaftszweig für eine Gesamtdauer von bis zu neun Monaten erteilt oder verlängert werden.
 (5) Im Rahmen von Kontingenten gemäß Abs. 1 Z 2 werden ErntehelferInnen mittels Beschäftigungsbewilligungen (§ 4) für eine kurzfristige, einen Zeitraum von sechs Wochen nicht überschreitende, Beschäftigung zugelassen.
 (6) Im Rahmen von Kontingenten gemäß Abs. 3 bis 5 erteilte oder verlängerte Beschäftigungsbewilligungen binden für ihre jeweilige Geltungsdauer einen Kontingentplatz. Nach Ablauf der Geltungsdauer der Beschäftigungsbewilligung kann der Kontingentplatz mit einer neuen Beschäftigungsbewilligung belegt werden. Für Saisonarbeitskräfte, die bereits im Rahmen eines Kontingents bewilligt beschäftigt sind, dürfen weitere Beschäftigungsbewilligungen bis zur zulässigen Höchstdauer nach Maßgabe der Abs. 3 bis 5 ungeachtet eines freien Kontingentplatzes erteilt werden. Saisonarbeitskräfte, die bereits zum Aufenthalt im Bundesgebiet berechtigt sind oder mindestens einmal in den vorangegangenen fünf Jahren als Saisonarbeitskraft oder ErntehelferIn im Rahmen eines Kontingents gemäß Abs. 1 Z 1 oder 2 beschäftigt waren, sind bevorzugt zu bewilligen.
-(6a) Beschäftigungsbewilligungen für Saisonarbeitskräfte, die in den Kalenderjahren 2017 bis 2021 in zumindest drei Kalenderjahren im selben Wirtschaftszweig jeweils mindestens drei Monate im Rahmen von Kontingenten gemäß Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2021 befristet beschäftigt waren und sich bis 31. Dezember 2022 bei den regionalen Geschäftsstellen des Arbeitsmarktservice für eine weitere Beschäftigung in diesem Wirtschaftszweig registrieren lassen, können in diesem Wirtschaftszweig außerhalb von Kontingenten gemäß Abs. 1 Z 1 erteilt werden und sind nicht auf Kontingente anzurechnen. Für die zulässige Höchstdauer der Beschäftigungsbewilligungen gelten Abs. 3 und 4. Die Arbeitsmarktprüfung im Einzelfall entfällt (§ 4 Abs. 7 Z 6).
-(7) Beschäftigungsbewilligungen für Saisonarbeitskräfte, die in den Kalenderjahren 2006 bis 2010 im selben Wirtschaftszweig jeweils mindestens vier Monate im Rahmen von Kontingenten gemäß § 5 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 befristet beschäftigt waren und sich bis 30. April 2012 bei den regionalen Geschäftsstellen des Arbeitsmarktservice für eine weitere Beschäftigung in diesem Wirtschaftszweig registrieren haben lassen, können außerhalb von Kontingenten gemäß Abs. 1 Z 1 nach Maßgabe des Abs. 3 erteilt werden und sind nicht auf Kontingente anzurechnen. Die Arbeitsmarktprüfung im Einzelfall entfällt (§ 4 Abs. 7 Z 6).
+(6a) Beschäftigungsbewilligungen für Saisonarbeitskräfte, die in den vorangegangenen fünf Kalenderjahren in zumindest drei Kalenderjahren im selben Wirtschaftszweig jeweils mindestens drei Monate im Rahmen von Kontingenten gemäß Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2021 befristet beschäftigt waren und sich bei den regionalen Geschäftsstellen des Arbeitsmarktservice für eine weitere Beschäftigung in diesem Wirtschaftszweig registrieren lassen, können in diesem Wirtschaftszweig außerhalb von Kontingenten gemäß Abs. 1 Z 1 erteilt werden und sind nicht auf Kontingente anzurechnen. Für die zulässige Höchstdauer der Beschäftigungsbewilligungen gelten Abs. 3 und 4. Die Arbeitsmarktprüfung im Einzelfall entfällt (§ 4 Abs. 7 Z 6).
+(7) Beschäftigungsbewilligungen für Saisonarbeitskräfte, die in den Kalenderjahren 2006 bis 2010 im selben Wirtschaftszweig jeweils mindestens vier Monate im Rahmen von Kontingenten gemäß § 5 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 befristet beschäftigt waren und sich bis 30. April 2012 bei den regionalen Geschäftsstellen des Arbeitsmarktservice für eine weitere Beschäftigung in diesem Wirtschaftszweig registrieren haben lassen, können außerhalb von Kontingenten gemäß Abs. 1 Z 1 nach Maßgabe der Abs. 3 und 4 erteilt werden und sind nicht auf Kontingente anzurechnen. Die Arbeitsmarktprüfung im Einzelfall entfällt (§ 4 Abs. 7 Z 6).
 (8) Die Prüfung des Aufenthaltsrechts gemäß § 4 Abs. 1 Z 1 und das Verfahren gemäß § 11 entfallen, wenn die Beschäftigungsbewilligung im Rahmen von Kontingenten gemäß Abs. 1 Z 1 oder Z 2 beantragt wurde und die Saisonarbeitskraft oder der/die ErntehelferIn der Visumpflicht gemäß § 24 Abs. 1 Z 3 FPG unterliegt. Die Aufnahme der Beschäftigung ist jedoch erst nach Erteilung eines Visums nach Maßgabe des § 24 Abs. 1 Z 3 FPG erlaubt.
 (9) Die zuständige regionale Geschäftsstelle des Arbeitsmarktservice hat Anträge auf Beschäftigungsbewilligungen für AusländerInnen, die über ein Visum C mit mehrjähriger Gültigkeitsdauer verfügen, der örtlich zuständigen Landespolizeidirektion vor der Entscheidung zur Kenntnis zu bringen (§ 24 Abs. 5 FPG).
 (10) Die Landesgeschäftsstellen haben ihre Landesdirektorien und die Interessenvertretungen der Land- und Forstwirtschaft auf Anfrage über die Auslastung der im Bereich der Geschäftsstelle festgelegten Kontingente und über die gemäß Abs. 6a und 7 zugelassenen Arbeitskräfte (Stammsaisoniers) zu informieren.
@@ -246,10 +252,10 @@ festlegen. Er hat dabei die allgemeine Lage und Entwicklung des Arbeitsmarktes, 
 (Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 72/2013)
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40149345","since":"2014-01-01","amended_by":"BGBl. I Nr. 72/2013"} -->
+<!-- {"label":"§ 12","id":"NOR40245601","since":"2022-10-01","amended_by":"BGBl. I Nr. 106/2022"} -->
 
 **Abschnitt III**
-**Zulassung von Schlüsselkräften, Künstlern und niedergelassenen Ausländern**
+**Zulassung zur dauerhaften Beschäftigung**
 **Besonders Hochqualifizierte**
 § 12. Besonders hochqualifizierte Ausländer, welche die erforderliche Mindestpunkteanzahl für die in Anlage A angeführten Kriterien erreichen, werden zu einer Beschäftigung als Schlüsselkraft zugelassen, wenn die beabsichtigte Beschäftigung ihrer Qualifikation und den sonstigen für die Erreichung der Mindestpunkteanzahl maßgeblichen Kriterien entspricht und sinngemäß die Voraussetzungen des § 4 Abs. 1 mit Ausnahme der Z 1 erfüllt sind. Die Arbeitsmarktprüfung im Einzelfall entfällt.
 
@@ -264,19 +270,33 @@ festlegen. Er hat dabei die allgemeine Lage und Entwicklung des Arbeitsmarktes, 
 sinngemäß die Voraussetzungen des § 4 Abs. 1 mit Ausnahme der Z 1 erfüllt sind. Die Arbeitsmarktprüfung im Einzelfall entfällt.
 
 ## § 12b
-<!-- {"label":"§ 12b","id":"NOR40210444","since":"2019-01-01","amended_by":"BGBl. I Nr. 94/2018"} -->
+<!-- {"label":"§ 12b","id":"NOR40245602","since":"2022-10-01","amended_by":"BGBl. I Nr. 106/2022"} -->
 
 **Sonstige Schlüsselkräfte und Studienabsolventen**
 § 12b. Ausländer werden zu einer Beschäftigung als Schlüsselkraft zugelassen, wenn sie
-- 1. die erforderliche Mindestpunkteanzahl für die in Anlage C angeführten Kriterien erreichen und für die beabsichtigte Beschäftigung ein monatliches Bruttoentgelt erhalten, das mindestens 50 vH oder, sofern sie das 30. Lebensjahr überschritten haben, mindestens 60 vH der monatlichen Höchstbeitragsgrundlage gemäß § 108 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, zuzüglich Sonderzahlungen beträgt, oder
-- 2. ein Diplomstudium zumindest ab dem zweiten Studienabschnitt bzw. ein Bachelorstudium, ein Masterstudium oder ein (PhD-)Doktoratsstudium an einer inländischen Universität, Fachhochschule oder akkreditierten Privatuniversität absolviert und erfolgreich abgeschlossen haben und für die beabsichtigte Beschäftigung, die ihrem Ausbildungsniveau zu entsprechen hat, ein monatliches Bruttoentgelt erhalten, das mindestens dem ortsüblichen Entgelt inländischer Studienabsolventen mit einer vergleichbaren Tätigkeit und Berufserfahrung entspricht, jedenfalls aber mindestens 45 vH der monatlichen Höchstbeitragsgrundlage gemäß § 108 Abs. 3 ASVG zuzüglich Sonderzahlungen beträgt,
+- 1. die erforderliche Mindestpunkteanzahl für die in Anlage C angeführten Kriterien erreichen und für die beabsichtigte Beschäftigung ein monatliches Bruttoentgelt erhalten, das mindestens 50 vH der monatlichen Höchstbeitragsgrundlage gemäß § 108 Abs. 3 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, zuzüglich Sonderzahlungen beträgt, oder
+- 2. ein Diplomstudium zumindest ab dem zweiten Studienabschnitt bzw. ein Bachelorstudium, ein Masterstudium oder ein (PhD-)Doktoratsstudium an einer inländischen Universität, Fachhochschule oder akkreditierten Privatuniversität absolviert und erfolgreich abgeschlossen haben und für die beabsichtigte Beschäftigung, die ihrem Ausbildungsniveau zu entsprechen hat, ein monatliches Bruttoentgelt erhalten, das mindestens dem ortsüblichen Entgelt inländischer Studienabsolventen mit einer vergleichbaren Tätigkeit und Berufserfahrung entspricht,
 und sinngemäß die Voraussetzungen des § 4 Abs. 1 mit Ausnahme der Z 1 erfüllt sind. Bei Studienabsolventen gemäß Z 2 entfällt die Arbeitsmarktprüfung im Einzelfall.
 
 ## § 12c
-<!-- {"label":"§ 12c","id":"NOR40127914","since":"2011-07-01","amended_by":"BGBl. I Nr. 25/2011"} -->
+<!-- {"label":"§ 12c","id":"NOR40245603","since":"2022-10-01","amended_by":"BGBl. I Nr. 106/2022"} -->
 
 **Blaue Karte EU**
-§ 12c. Ausländer werden zu einer Beschäftigung als Schlüsselkraft zugelassen, wenn sie über einen Abschluss eines Studiums an einer tertiären Bildungseinrichtung mit dreijähriger Mindestdauer verfügen, für eine dieser Ausbildung entsprechende Beschäftigung ein Bruttojahresgehalt erhalten, das dem Eineinhalbfachen des von der Bundesanstalt „Statistik Österreich“ zuletzt veröffentlichten durchschnittlichen österreichischen Bruttojahresgehalts von Vollzeitbeschäftigten entspricht, und sinngemäß die Voraussetzungen des § 4 Abs. 1 mit Ausnahme der Z 1 erfüllt sind.
+§ 12c. (1) Ausländer werden zu einer Beschäftigung als Schlüsselkraft zugelassen, wenn sie über einen Abschluss eines Studiums an einer tertiären Bildungseinrichtung mit dreijähriger Mindestdauer verfügen, für eine dieser Ausbildung entsprechende Beschäftigung ein Bruttojahresgehalt erhalten, das dem Einfachen des von der Bundesanstalt „Statistik Österreich“ zuletzt veröffentlichten durchschnittlichen österreichischen Bruttojahresgehalts von Vollzeitbeschäftigten entspricht, sinngemäß die Voraussetzungen des § 4 Abs. 1 mit Ausnahme der Z 1 erfüllt sind und im Falle einer Beschäftigung in einem reglementierten Beruf die einschlägige Berufszugangsberechtigung nachgewiesen wird. Der Bundesminister für Arbeit und Wirtschaft kann im Falle einer überdurchschnittlich steigenden Lohnentwicklung oder im Falle einer ungünstigen Entwicklung des Arbeitsmarktes das erforderliche Bruttojahresgehalt durch Verordnung bis zum Eineinhalbfachen erhöhen.
+(2) Abweichend von Abs. 1 werden Ausländer auch ohne Abschluss eines Studiums zu einer Beschäftigung als Schlüsselkraft zugelassen, wenn sie als Führungskräfte, akademische oder vergleichbare Fachkräfte in der Informations- und Kommunikationstechnologie unter die Berufsgruppen 133 oder 25 der ISCO08Klassifikationsliste laut Anhang der Empfehlung 2009/824/EG über die Verwendung der Internationalen Standardklassifikation der Berufe (ISCO08), ABl. Nr. L 292 vom 10.11.2009 S. 31 einzuordnen sind und eine mindestens dreijährige einschlägige Berufserfahrung nachweisen, deren Niveau mit einem Hochschulabschluss mit dreijähriger Mindeststudiendauer vergleichbar ist und die innerhalb der dem Antrag auf eine „Blaue Karte EU“ vorausgegangenen sieben Jahre erworben wurde.
+(3) Für Ausländer, die eine gültige „Blaue Karte EU“ eines anderen Mitgliedstaates der Europäischen Union innehaben, ist zur Ausübung einer geschäftlichen Tätigkeit im Bundesgebiet für eine Dauer von 90 Tagen innerhalb eines Zeitraumes von 180 Tagen keine Entsendebewilligung oder Beschäftigungsbewilligung erforderlich, wenn die Tätigkeit in direktem Zusammenhang mit den geschäftlichen Interessen ihres in dem anderen Mitgliedstaat ansässigen Arbeitgebers und ihren beruflichen Pflichten im Rahmen ihres Beschäftigungsverhältnisses zu dem Arbeitgeber steht.
+(4) Als geschäftliche Tätigkeiten im Sinne des Abs. 3 gelten die Teilnahme an internen oder externen Geschäftssitzungen, an Konferenzen oder Seminaren, an Verhandlungen über Geschäftsabschlüsse, Verkaufs- oder Vermarktungstätigkeiten, die Sondierung von Geschäftsmöglichkeiten oder die Teilnahme an Schulungen.
+(5) Handelt es sich beim Antragsteller um einen Inhaber einer „Rot-Weiß-Rot – Karte“ als besonders Hochqualifizierter (§ 12), als sonstige Schlüsselkraft oder als Studienabsolvent (§ 12b) entfällt die Arbeitsmarktprüfung gemäß § 4b, wenn die Beschäftigung beim selben Arbeitgeber fortgesetzt wird.
+
+## § 12d
+<!-- {"label":"§ 12d","id":"NOR40245617","since":"2022-10-01","amended_by":"BGBl. I Nr. 106/2022"} -->
+
+**Stammmitarbeiter**
+§ 12d. Ausländer werden zu einer Beschäftigung als Stammmitarbeiter zugelassen, wenn
+- 1. sie in den vorangegangenen zwei Kalenderjahren jeweils mindestens sieben Monate als registrierte Stammsaisoniers gemäß § 5 Abs. 6a oder 7 im selben Wirtschaftszweig beschäftigt waren,
+- 2. sie Deutschkenntnisse zur selbständigen Sprachverwendung auf dem Sprachniveau A2 gemäß dem Gemeinsamen Europäischen Referenzrahmen für Sprachen nachweisen,
+- 3. der Arbeitgeber ein unbefristetes Arbeitsverhältnis in Aussicht stellt und
+- 4. sinngemäß die Voraussetzungen des § 4 Abs. 1 mit Ausnahme der Z 1 erfüllt sind, wobei die Arbeitsmarktprüfung im Einzelfall entfällt.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40210433","since":"2019-01-01","amended_by":"BGBl. I Nr. 94/2018"} -->
@@ -296,8 +316,10 @@ und sinngemäß die Voraussetzungen des § 4 Abs. 1 mit Ausnahme der Z 1 erfüll
 (3) Bei begründeten Zweifeln hat der Ausländer oder sein Arbeitgeber die beabsichtigte Ausübung einer künstlerischen Tätigkeit glaubhaft zu machen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40149347","since":"2014-01-01","amended_by":"BGBl. I Nr. 72/2013"} -->
+<!-- {"label":"§ 15","id":"NOR40245604","since":"2022-10-01","amended_by":"BGBl. I Nr. 106/2022"} -->
 
+**Abschnitt IIIa**
+**Unbeschränkter Zugang zum Arbeitsmarkt**
 **Niedergelassene Ausländer**
 § 15. (1) Ausländern, die im Besitz einer „Niederlassungsbewilligung“ oder einer „Niederlassungsbewilligung – Angehöriger“ sind, wird im Rahmen eines Zweckänderungsverfahrens zur Erteilung einer „Rot-Weiß-Rot – Karte plus“ unbeschränkter Arbeitsmarktzugang eingeräumt (§ 17), wenn sie
 - 1. seit zwei Jahren rechtmäßig im Bundesgebiet niedergelassen und fortgeschritten integriert sind oder
@@ -306,9 +328,8 @@ und sinngemäß die Voraussetzungen des § 4 Abs. 1 mit Ausnahme der Z 1 erfüll
 (2) Als fortgeschritten integriert im Sinne des Abs. 1 Z 1 gelten Personen, die bereits erlaubt im Bundesgebiet beschäftigt waren oder deren Zulassung zu einer Beschäftigung im Hinblick auf ihre besondere soziale und familiäre Verankerung in Österreich geboten ist. Dazu gehören insbesondere nachgezogene Familienangehörige, die das Modul I der Integrationsvereinbarung erfüllt haben. Bei Opfern familiärer Gewalt kann vom Erfordernis einer zweijährigen rechtmäßigen Niederlassung abgesehen werden, wenn die Aufnahme einer Beschäftigung zur Sicherung einer selbständigen Lebensführung geboten ist.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40149348","since":"2014-01-01","amended_by":"BGBl. I Nr. 72/2013"} -->
+<!-- {"label":"§ 17","id":"NOR40245605","since":"2022-10-01","amended_by":"BGBl. I Nr. 106/2022"} -->
 
-**Abschnitt IIIa**
 **Unbeschränkter Zugang zum Arbeitsmarkt**
 § 17. Ausländer, die über
 - 1. eine „Rot-Weiß-Rot – Karte plus“ (§ 41a NAG) oder
@@ -317,9 +338,10 @@ und sinngemäß die Voraussetzungen des § 4 Abs. 1 mit Ausnahme der Z 1 erfüll
 verfügen, sind zur Ausübung einer Beschäftigung im gesamten Bundesgebiet berechtigt.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40217641","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 18","id":"NOR40245606","since":"2022-10-01","amended_by":"BGBl. I Nr. 106/2022"} -->
 
 **Abschnitt IV**
+**Entsendung, Überlassung und Unternehmenstransfer**
 **Betriebsentsendung und grenzüberschreitende Arbeitskräfteüberlassung**
 § 18. (1) Ausländer, die von einem ausländischen Arbeitgeber ohne einen im Bundesgebiet vorhandenen Betriebssitz im Inland beschäftigt werden, bedürfen, soweit im folgenden nicht anderes bestimmt ist, einer Beschäftigungsbewilligung. Dauern diese Arbeiten nicht länger als sechs Monate, bedürfen Ausländer einer Entsendebewilligung, welche längstens für die Dauer von vier Monaten erteilt werden darf.
 (2) Für Ausländer nach Abs. 1, die ausschließlich im Zusammenhang mit kurzfristigen Arbeitsleistungen, für die ihrer Art nach inländische Arbeitskräfte nicht herangezogen werden, wie geschäftliche Besprechungen, Besuche von Messeveranstaltungen und Kongressen und dergleichen, beschäftigt werden, ist eine Beschäftigungsbewilligung oder Entsendebewilligung nicht erforderlich.
@@ -411,21 +433,26 @@ in dem gleichen Unternehmen oder der gleichen Unternehmensgruppe beschäftigt wa
 § 20c. (1) Die Landesgeschäftsstelle des Arbeitsmarktservice Wien (Zentrale Ansprechstelle) hat vor Erteilung eines Aufenthaltsvisums zur Arbeitsuche die gemäß § 24a FPG vorgelegten Dokumente zu prüfen und der Vertretungsbehörde mitzuteilen, ob der Antragsteller die Voraussetzungen des § 12 iVm Anlage A erfüllt.
 
 ## § 20d
-<!-- {"label":"§ 20d","id":"NOR40210434","since":"2019-01-01","amended_by":"BGBl. I Nr. 94/2018"} -->
+<!-- {"label":"§ 20d","id":"NOR40245607","since":"2022-10-01","amended_by":"BGBl. I Nr. 106/2022"} -->
 
-**Zulassungsverfahren für besonders Hochqualifizierte, Fachkräfte, sonstige Schlüsselkräfte, Studienabsolventen und Künstler**
-§ 20d. (1) Besonders Hochqualifizierte, Fachkräfte sowie sonstige Schlüsselkräfte und Studienabsolventen haben den Antrag auf eine „Rot-Weiß-Rot – Karte“, Schlüsselkräfte gemäß § 12c den Antrag auf eine „Blaue Karte EU“ und ausländische Künstler den Antrag auf eine „Niederlassungsbewilligung – Künstler“ gemeinsam mit einer schriftlichen Erklärung des Arbeitgebers, die im Antrag angegebenen Beschäftigungsbedingungen einzuhalten, bei der nach dem NAG zuständigen Behörde einzubringen. Der Antrag kann auch vom Arbeitgeber für den Ausländer im Inland eingebracht werden. Die nach dem NAG zuständige Behörde hat den Antrag, sofern er nicht gemäß § 41 Abs. 3 Z 1 oder 2 NAG zurück- oder abzuweisen ist, unverzüglich an die nach dem Betriebssitz des Arbeitgebers zuständige regionale Geschäftsstelle des Arbeitsmarktservice zur Prüfung der jeweiligen Zulassungsvoraussetzungen zu übermitteln. Die regionale Geschäftsstelle hat den Regionalbeirat anzuhören und binnen vier Wochen der nach dem NAG zuständigen Behörde – je nach Antrag – schriftlich zu bestätigen, dass die Voraussetzungen für die Zulassung
-- 1. als besonders Hochqualifizierter gemäß § 12
+**Zulassungsverfahren für „Rot-Weiß-Rot – Karte“, „Blaue Karte EU“ und „Niederlassungsbewilligung – Künstler“**
+§ 20d. (1) Besonders Hochqualifizierte, Fachkräfte, sonstige Schlüsselkräfte, Studienabsolventen und Stammmitarbeiter haben den Antrag auf eine „Rot-Weiß-Rot – Karte“, Schlüsselkräfte gemäß § 12c den Antrag auf eine „Blaue Karte EU“ und ausländische Künstler den Antrag auf eine „Niederlassungsbewilligung – Künstler“ gemeinsam mit einer schriftlichen Erklärung des Arbeitgebers, die im Antrag angegebenen Beschäftigungsbedingungen einzuhalten, bei der nach dem NAG zuständigen Behörde einzubringen. Der Antrag kann für den Ausländer und bei gleichzeitiger Antragstellung auch für dessen Familienangehörige (§ 2 Abs. 1 Z 9 NAG) vom beabsichtigten Arbeitgeber im Inland eingebracht werden. Die nach dem NAG zuständige Behörde hat den Antrag, sofern er nicht gemäß § 41 Abs. 3 Z 1 oder 2 NAG zurück- oder abzuweisen ist, unverzüglich an die nach dem Betriebssitz des Arbeitgebers zuständige regionale Geschäftsstelle des Arbeitsmarktservice zur Prüfung der jeweiligen Zulassungsvoraussetzungen zu übermitteln. Die regionale Geschäftsstelle hat in den Fällen der Z 3 und 5 die Arbeitsmarktprüfung zügig und bedarfsgerecht durchzuführen, in allen Fällen den Regionalbeirat anzuhören und binnen vier Wochen der nach dem NAG zuständigen Behörde – je nach Antrag – schriftlich zu bestätigen, dass die Voraussetzungen für die Zulassung
+- 1. als besonders Hochqualifizierter gemäß § 12,
 - 2. als Fachkraft gemäß § 12a,
 - 3. als Schlüsselkraft gemäß § 12b Z 1,
 - 4. als Schlüsselkraft gemäß § 12b Z 2 (Studienabsolvent),
-- 5. als Schlüsselkraft gemäß § 12c (Anwärter auf eine „Blaue Karte EU“) oder
-- 6. als Künstler gemäß § 14
-erfüllt sind. Die nach dem NAG zuständige Behörde hat die regionale Geschäftsstelle über die Erteilung des jeweiligen Aufenthaltstitels unter Angabe der Geltungsdauer zu verständigen. Bei Nichtvorliegen der Voraussetzungen hat die regionale Geschäftsstelle die Zulassung zu versagen und den diesbezüglichen Bescheid unverzüglich der nach dem NAG zuständigen Behörde zur Zustellung an den Arbeitgeber und den Ausländer zu übermitteln.
+- 5. als Schlüsselkraft gemäß § 12c (Anwärter auf eine „Blaue Karte EU“),
+- 6. als Stammmitarbeiter gemäß § 12d oder
+- 7. als Künstler gemäß § 14
+erfüllt sind. Die Frist von vier Wochen verkürzt sich in den Fällen des § 50a Abs. 1 NAG auf 15 Tage. Die nach dem NAG zuständige Behörde hat die regionale Geschäftsstelle über die Erteilung des jeweiligen Aufenthaltstitels unter Angabe der Geltungsdauer zu verständigen. Bei Nichtvorliegen der Voraussetzungen hat die regionale Geschäftsstelle die Zulassung zu versagen und den diesbezüglichen Bescheid unverzüglich der nach dem NAG zuständigen Behörde zur Zustellung an den Arbeitgeber und den Ausländer zu übermitteln.
 (2) Die Zulassung gemäß Abs. 1 gilt für die Beschäftigung bei dem im Antrag angegebenen Arbeitgeber im gesamten Bundesgebiet. Die regionale Geschäftsstelle des Arbeitsmarktservice hat unverzüglich nach Beginn der Beschäftigung die Anmeldung zur Sozialversicherung zu überprüfen. Entspricht diese nicht den für die Zulassung maßgeblichen Voraussetzungen, ist die nach dem NAG zuständige Behörde zu verständigen (§ 28 Abs. 6 NAG). Bei einem Arbeitgeberwechsel vor Erteilung einer „Rot-Weiß-Rot – Karte plus“ (§ 41a NAG) ist Abs. 1 sinngemäß anzuwenden.
-(3) Die Zulassung für eine Beschäftigung auf Arbeitsplätzen in einem von Streik oder Aussperrung betroffenen Betrieb ist zu versagen.
+(2a) Für Inhaber einer „Blauen Karte EU“ sind die Abs. 1 und 2 bei einem Arbeitgeberwechsel mit der Maßgabe anzuwenden, dass nach einer Beschäftigung von zwölf Monaten die Arbeitsmarktprüfung entfällt und die beantragte neue Beschäftigung sofort vorläufig aufgenommen werden kann. Liegt noch keine zwölfmonatige Beschäftigung vor, kann der Inhaber der „Blauen Karte EU“ nach Ablauf einer Frist von 30 Tagen ab Antragstellung die beantragte neue Beschäftigung vorläufig aufnehmen. Dies gilt auch für Anträge gemäß § 50a Abs. 1 NAG. Die Frist kann durch eine Mitteilung der regionalen Geschäftsstelle des Arbeitsmarktservice an den Antragsteller gehemmt werden, wenn die Prüfung durch den Antragsteller verzögert wurde.
+(3) Die Zulassung für eine Beschäftigung auf Arbeitsplätzen in einem von Streik oder Aussperrung betroffenen Betrieb oder in hauptsächlich zum Zwecke der Erleichterung der Einreise von Drittstaatsangehörigen gegründeten oder geführten Unternehmen ist zu versagen.
 (4) Für die Zulassung von selbständigen Schlüsselkräften gilt § 24.
 (5) Abweichend von Abs. 2 erster Satz ist die Beschäftigung von Fachkräften gemäß § 12a, die in einem Mangelberuf für bestimmte Bundesländer zugelassen werden, auf Betriebsstätten des Arbeitgebers in diesem Bundesland beschränkt. Die Erbringung von Arbeitsleistungen auf auswärtigen Arbeitsstellen iSd § 2 Abs. 3 des Arbeitsinspektionsgesetzes 1993 (ArbIG), BGBl. 27/1993 (Anm.: richtig: BGBl. Nr. 27/1993) ist zulässig.
+(6) Die zum Nachweis von Deutsch- oder Englischkenntnissen vorgelegten Sprachdiplome und Kurszeugnisse dürfen nicht älter als fünf Jahre sein. Für die Prüfung des monatlichen Bruttoentgelts gemäß § 12b und des Zulassungskriteriums Alter in den Anlagen A bis D ist der Zeitpunkt der Antragstellung maßgeblich.
+(7) Die regionale Geschäftsstelle des Arbeitsmarktservice hat Inhabern einer „Blauen Karte EU“ vor einer Mitteilung an die Aufenthaltsbehörde, dass die Voraussetzungen für die „Blaue Karte EU“ nicht mehr erfüllt sind, eine Frist von zumindest sechs Monaten einzuräumen, innerhalb der sie zur Arbeitssuche berechtigt sind und einen Antrag auf eine neue „Blaue Karte EU“ oder einer „Rot-Weiß-Rot – Karte“ stellen können.
+(8) Ausländer, denen nach Maßgabe der Abs. 1 oder 2 eine „Blaue Karte EU“, eine „Rot-Weiß-Rot – Karte“ oder „Niederlassungsbewilligung – Künstler“ ausgestellt wurde, sind auch zur Ausübung einer selbständigen Erwerbstätigkeit berechtigt, wenn diese der Beschäftigung des Ausländers untergeordnet ist und alle gesetzlichen Erfordernisse für deren Ausübung erfüllt sind.
 
 ## § 20e
 <!-- {"label":"§ 20e","id":"NOR40193160","since":"2017-10-01","amended_by":"BGBl. I Nr. 66/2017"} -->
@@ -465,6 +492,19 @@ Im Falle der Z 1 ist vor der Bestätigung der Regionalbeirat anzuhören.
 (5) Im Übrigen gelten die Bestimmungen des Verwaltungsgerichtsverfahrensgesetzes – VwGVG, BGBl. I Nr. 33/2013.
 (6) Wird gegen ein Erkenntnis oder einen Beschluss des Bundesverwaltungsgerichtes Revision erhoben, hat die regionale Geschäftsstelle des Arbeitsmarktservice das Verfahren bis zur Entscheidung des Verwaltungsgerichtshofes auszusetzen.
 
+## § 20h
+<!-- {"label":"§ 20h","id":"NOR40245618","since":"2022-10-01","amended_by":"BGBl. I Nr. 106/2022"} -->
+
+**Servicestelle für die Rot-Weiß-Rot – Karte**
+§ 20h. (1) Die im Bundesministerium für Arbeit und Wirtschaft eingerichtete Austrian Business Agency österreichische Industrieansiedlungs- und WirtschaftswerbungsgmbH (ABA) hat eine zentrale Anlaufstelle zur Beratung von Unternehmen bei der Einstellung von internationalen Fachkräften, insbesondere im Zusammenhang mit Betriebsansiedelungen in Österreich, einzurichten und mit einem flächendeckenden Unterstützungsangebot folgende Aufgaben wahrzunehmen:
+- 1. Basisinformationen über die grundlegenden Rechtsvorschriften zur Erlangung der Rot-Weiß-Rot – Karte und der Blauen Karte EU;
+- 2. Mehrsprachige und digital unterstützte Information und Beratung von Unternehmen über das Verfahren nach Z 1;
+- 3. Anleitung der Antragsteller bei der Einbringung von Anträgen nach Z 1;
+- 4. Begleitung der Antragsteller bei den einzelnen Verfahrensschritten in Verfahren nach Z 1.
+(2) Die ABA kann die beratenen Unternehmen auch in anderen Verfahren zur Erlangung von Berechtigungen nach diesem Bundesgesetz, insbesondere von Beschäftigungsbewilligungen für Projektmitarbeiter (§ 4a), unterstützen.
+(3) Zur Erfüllung der Aufgaben gemäß Abs. 1 ist die ABA berechtigt, bei den jeweils zuständigen Behörden Informationen über den Stand der betreuten Verfahren, über noch einzubringende Unterlagen und über die voraussichtliche Dauer der Verfahren zu erhalten und Einsicht in die Verfahrensakten zu nehmen.
+(4) Die ABA erfüllt ihre Aufgaben gemäß Abs. 1 bis 3 gemeinnützig im Sinne der §§ 34 und 35 des Bundesgesetzes über allgemeine Bestimmungen und das Verfahren für die von den Abgabenbehörden des Bundes, der Länder und Gemeinden verwalteten Abgaben (Bundesabgabenordnung – BAO), BGBl. Nr. 194/1961.
+
 ## § 21
 <!-- {"label":"§ 21","id":"NOR12097764","since":"1990-10-01","amended_by":"BGBl. Nr. 450/1990"} -->
 
@@ -486,7 +526,7 @@ Im Falle der Z 1 ist vor der Bestätigung der Regionalbeirat anzuhören.
 (2) Dem Ausländerausschuß des Landesdirektoriums des Arbeitsmarktservice müssen aus dem Stande der Arbeitgebervertreter zwei Mitglieder auf Grund eines Vorschlages der Kammer der gewerblichen Wirtschaft und aus dem Stande der Arbeitnehmervertreter zwei Mitglieder auf Grund eines Vorschlages der Kammer für Arbeiter und Angestellte angehören.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40193162","since":"2017-10-01","amended_by":"BGBl. I Nr. 66/2017"} -->
+<!-- {"label":"§ 24","id":"NOR40245608","since":"2022-10-01","amended_by":"BGBl. I Nr. 106/2022"} -->
 
 **Abschnitt VI**
 **Gemeinsame Bestimmungen**
@@ -497,7 +537,7 @@ Im Falle der Z 1 ist vor der Bestätigung der Regionalbeirat anzuhören.
 - 2. im Rahmen eines neu zu gründenden Unternehmens innovative Produkte, Dienstleistungen, Verfahren oder Technologien entwickeln und in den Markt einführen,
 - 3. dazu einen schlüssigen Businessplan für die Gründung und den Betrieb des Unternehmens vorlegen,
 - 4. wesentlichen Einfluss auf die Geschäftsführung des geplanten Unternehmens tatsächlich persönlich ausüben und
-- 5. Kapital für das zu gründende Unternehmen in der Höhe von mindestens € 50.000, davon zumindest die Hälfte Eigenkapital, nachweisen.
+- 5. Kapital für das zu gründende Unternehmen in der Höhe von mindestens € 30.000, davon zumindest die Hälfte Eigenkapital, nachweisen.
 (3) Für AusländerInnen nach Abs. 1 oder Abs. 2 hat die nach dem beabsichtigten Betriebssitz zuständige Landesgeschäftsstelle des Arbeitsmarktservice binnen drei Wochen das im aufenthaltsrechtlichen Zulassungsverfahren gemäß § 41 NAG erforderliche Gutachten über das Vorliegen der jeweiligen Voraussetzungen nach Abs. 1 oder Abs. 2 unter Anhörung des Landesdirektoriums zu erstellen.
 (4) AusländerInnen nach Abs. 2 wird im Rahmen eines Zweckänderungsverfahrens zur Erteilung einer „Rot-Weiß-Rot – Karte plus“ nach Maßgabe der §§ 41 Abs. 5 und 41a Abs. 7a NAG ein unbeschränkter Arbeitsmarktzugang eingeräumt (§ 17), wenn sie im gegründeten Unternehmen
 - 1. mindestens zwei Vollzeitarbeitskräfte beschäftigen,
@@ -584,7 +624,7 @@ obwohl § 18 Abs. 12 Z 1 oder 2, im Fall der Überlassung zusätzlich Z 3, nicht
 (8) In den Fällen der Betriebsentsendung, der grenzüberschreitenden Überlassung oder des unternehmensinternen Transfers gilt die Verwaltungsübertretung als in dem Sprengel der Bezirksverwaltungsbehörde begangen, in dem der Arbeits(Einsatz)ort der nach Österreich entsandten, überlassenen oder unternehmensintern transferierten Arbeitnehmer liegt, bei wechselnden Arbeits(Einsatz)orten am Ort der Kontrolle.
 
 ## § 28a
-<!-- {"label":"§ 28a","id":"NOR40217645","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 28a","id":"NOR40245609","since":"2022-10-01","amended_by":"BGBl. I Nr. 106/2022"} -->
 
 **Beteiligung am Verwaltungsstrafverfahren und Bestellung von verantwortlichen Beauftragten**
 § 28a. (1) Das Amt für Betrugsbekämpfung hat in Verwaltungsstrafverfahren nach § 28 Abs. 1 Z 1, 4 und 5, nach § 28 Abs. 1 Z 2 lit. c bis f dann, wenn die Übertretung die Überwachung der Einhaltung der Bestimmungen dieses Bundesgesetzes durch das Amt für Betrugsbekämpfung betrifft, Parteistellung und ist berechtigt, Beschwerden gegen Bescheide sowie Einspruch gegen Strafverfügungen zu erheben. Der Bundesminister für Arbeit, Soziales und Konsumentenschutz und der Bundesminister für Finanzen sind berechtigt, gegen Entscheidungen der Verwaltungsgerichte der Länder Revision an den Verwaltungsgerichtshof zu erheben. Die Verwaltungsgerichte der Länder haben Ausfertigungen solcher Entscheidungen unverzüglich dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz zu übermitteln.
@@ -593,7 +633,7 @@ obwohl § 18 Abs. 12 Z 1 oder 2, im Fall der Überlassung zusätzlich Z 3, nicht
 - 2. § 28 Abs. 1 Z 2 lit. c bis f
 zu bestrafen ist, hat das Amt für Betrugsbekämpfung Strafanzeige an die zuständige Verwaltungsstrafbehörde zu erstatten, im Fall der Z 2 nur dann, wenn die Übertretung die Überwachung der Einhaltung der Bestimmungen dieses Bundesgesetzes durch das Amt für Betrugsbekämpfung betrifft. Mit der Anzeige ist ein bestimmtes Strafausmaß zu beantragen.
 (3) Die Bestellung von verantwortlichen Beauftragten gemäß § 9 Abs. 2 und 3 des Verwaltungsstrafgesetzes 1991 – VStG, BGBl. Nr. 52, in der jeweils geltenden Fassung, für die Einhaltung dieses Bundesgesetzes wird erst rechtswirksam, nachdem bei der Zentralen Koordinationsstelle eine schriftliche Mitteilung über die Bestellung samt einem Nachweis der Zustimmung des Bestellten eingelangt ist. Dies gilt nicht für die Bestellung von verantwortlichen Beauftragten auf Verlangen der Behörde gemäß § 9 Abs. 2 VStG.
-(4) Der Arbeitgeber hat den Widerruf der Bestellung und das Ausscheiden von verantwortlichen Beauftragten nach Abs. 3 dem Amt für Betrugsbekämpfung unverzüglich schriftlich mitzuteilen.
+(4) Der Arbeitgeber hat den Widerruf der Bestellung und das Ausscheiden von verantwortlichen Beauftragten nach Abs. 3 der Zentralen Koordinationsstelle im Amt für Betrugsbekämpfung unverzüglich schriftlich mitzuteilen.
 
 ## § 28b
 <!-- {"label":"§ 28b","id":"NOR40217646","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
@@ -607,7 +647,7 @@ zu bestrafen ist, hat das Amt für Betrugsbekämpfung Strafanzeige an die zustä
 (6) Abs. 4 gilt sinngemäß auch für Bestrafungen gemäß § 28 Abs. 6.
 
 ## § 28c
-<!-- {"label":"§ 28c","id":"NOR40149361","since":"2014-01-01","amended_by":"BGBl. I Nr. 72/2013"} -->
+<!-- {"label":"§ 28c","id":"NOR40245610","since":"2022-10-01","amended_by":"BGBl. I Nr. 106/2022"} -->
 
 **Gerichtlich strafbare Handlungen**
 § 28c. (1) Wer entgegen § 3 Abs. 1 gleichzeitig eine größere Zahl von Ausländern ohne Aufenthaltsrecht im Bundesgebiet oder einen minderjährigen Ausländer ohne Aufenthaltsrecht im Bundesgebiet beschäftigt, ist vom Gericht mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
@@ -618,6 +658,8 @@ zu bestrafen ist, hat das Amt für Betrugsbekämpfung Strafanzeige an die zustä
 beschäftigt.
 (3) Der unerlaubt beschäftigte Ausländer ist nicht als Beitragstäter (§ 12 dritter Fall des Strafgesetzbuches – StGB, BGBl. Nr. 60/1974) zu bestrafen.
 (4) Die Abs. 1 und 2 sind nicht anzuwenden, sofern die Tat nach anderen Bestimmungen mit gleicher oder strengerer Strafe bedroht ist.
+(5) Die Staatsanwaltschaft kann bei der Verfolgung von Straftaten nach § 28c die Hilfe des Amtes für Betrugsbekämpfung und seiner Organe in Anspruch nehmen.
+(6) Die im Abs. 5 genannten Organe sind im Rahmen ihrer Aufgaben verpflichtet, Ermittlungen zu jedem ihnen zur Kenntnis gelangten Anfangsverdacht betreffend Straftaten nach § 28c zu führen. In diesem Umfang werden sie im Dienste der Strafrechtspflege (Art. 10 Abs. 1 Z 6 BVG) tätig und haben die in der Strafprozessordnung den Sicherheitsbehörden zukommenden Aufgaben und Befugnisse unter sinngemäßer Anwendung des § 196 Abs. 4 des Finanzstrafgesetzes, BGBl. Nr. 129/1958, wahrzunehmen.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40127908","since":"2011-07-01","amended_by":"BGBl. I Nr. 25/2011"} -->
@@ -802,7 +844,7 @@ Erfolgt der Austritt des Vereinigten Königreichs Großbritannien und Nordirland
 (2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1 und 61 StGB vorzugehen.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40210438","since":"2019-01-01","amended_by":"BGBl. I Nr. 94/2018"} -->
+<!-- {"label":"Anl. 1","id":"NOR40245612","since":"2022-10-01","amended_by":"BGBl. I Nr. 106/2022"} -->
 
 **Anlage A**
 **Zulassungskriterien für besonders Hochqualifizierte gemäß § 12**
@@ -816,7 +858,7 @@ Erfolgt der Austritt des Vereinigten Königreichs Großbritannien und Nordirland
 | Forschungs- oder Innovationstätigkeit (Patentanmeldungen, Publikationen) | 20 |
 | Auszeichnungen (anerkannte Preisträgerschaft) | 20 |
 | Berufserfahrung (ausbildungsadäquat oder in Führungsposition) | maximal anrechenbare Punkte: 20 |
-| Berufserfahrung (pro Jahr) sechsmonatige Berufserfahrung in Österreich | 2 10 |
+| Berufserfahrung (pro Halbjahr) sechsmonatige Berufserfahrung in Österreich | 1 10 |
 | Sprachkenntnisse | maximal anrechenbare Punkte: 10 |
 | Deutsch- oder Englischkenntnisse zur elementaren Sprachverwendung auf einfachstem Niveau (A 1) oder zur vertieften elementaren Sprachverwendung (A 2) | 5 10 |
 | Alter | maximal anrechenbare Punkte: 20 |
@@ -828,28 +870,26 @@ Erfolgt der Austritt des Vereinigten Königreichs Großbritannien und Nordirland
 | erforderliche Mindestpunkteanzahl | 70 |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40210439","since":"2019-01-01","amended_by":"BGBl. I Nr. 94/2018"} -->
+<!-- {"label":"Anl. 2","id":"NOR40245613","since":"2022-10-01","amended_by":"BGBl. I Nr. 106/2022"} -->
 
 **Anlage B**
 **Zulassungskriterien für Fachkräfte in Mangelberufen gemäß § 12a**
 | Kriterien | Punkte |
 | Qualifikation | maximal anrechenbare Punkte: 30 |
-| abgeschlossene Berufsausbildung im Mangelberuf | 20 |
-| allgemeine Universitätsreife im Sinne des § 64 Abs. 1 des Universitätsgesetzes 2002, BGBl. I Nr. 120 | 25 |
-| Abschluss eines Studiums an einer tertiären Bildungseinrichtung mit dreijähriger Mindestdauer | 30 |
+| abgeschlossene Berufsausbildung im Mangelberuf | 30 |
 | ausbildungsadäquate Berufserfahrung | maximal anrechenbare Punkte: 20 |
-| Berufserfahrung (pro Jahr) Berufserfahrung in Österreich (pro Jahr) | 2 4 |
+| Berufserfahrung (pro Halbjahr) Berufserfahrung in Österreich (pro Halbjahr) | 1 2 |
 | Sprachkenntnisse Deutsch | maximal anrechenbare Punkte: 15 |
 | Deutschkenntnisse zur elementaren Sprachverwendung auf einfachstem Niveau (A 1) Deutschkenntnisse zur vertieften elementaren Sprachverwendung (A 2) Deutschkenntnisse zur selbständigen Sprachverwendung (B 1) | 5 10 15 |
 | Sprachkenntnisse Englisch | maximal anrechenbare Punkte: 10 |
 | Englischkenntnisse zur vertieften elementaren Sprachverwendung (A 2) Englischkenntnisse zur selbständigen Sprachverwendung (B 1) | 5 10 |
 | Alter | maximal anrechenbare Punkte: 15 |
-| bis 30 Jahre bis 40 Jahre | 15 10 |
-| Summe der maximal anrechenbaren Punkte | 90 |
+| bis 30 Jahre bis 40 Jahre bis 50 Jahre | 15 10 5 |
+| Summe der maximal anrechenbaren Punkte Zusatzpunkte für Englischkenntnisse, sofern die vorherrschende Unternehmenssprache Englisch ist | 90 5 |
 | erforderliche Mindestpunkteanzahl | 55 |
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40210443","since":"2019-01-01","amended_by":"BGBl. I Nr. 94/2018"} -->
+<!-- {"label":"Anl. 3","id":"NOR40245614","since":"2022-10-01","amended_by":"BGBl. I Nr. 106/2022"} -->
 
 **Anlage C**
 **Zulassungskriterien für sonstige Schlüsselkräfte gemäß § 12b Z 1**
@@ -858,19 +898,19 @@ Erfolgt der Austritt des Vereinigten Königreichs Großbritannien und Nordirland
 | abgeschlossene Berufsausbildung oder spezielle Kenntnisse oder Fertigkeiten in beabsichtigter Beschäftigung | 20 |
 | allgemeine Universitätsreife im Sinne des § 64 Abs. 1 des Universitätsgesetzes 2002, BGBl. I Nr. 120 | 25 |
 | Abschluss eines Studiums an einer tertiären Bildungseinrichtung mit dreijähriger Mindestdauer | 30 |
-| ausbildungsadäquate Berufserfahrung | maximal anrechenbare Punkte: 20 |
-| Berufserfahrung (pro Jahr) Berufserfahrung in Österreich (pro Jahr) | 2 4 |
+| Berufserfahrung | maximal anrechenbare Punkte: 20 |
+| Berufserfahrung (pro Halbjahr) Berufserfahrung in Österreich (pro Halbjahr) | 1 2 |
 | Sprachkenntnisse Deutsch | maximal anrechenbare Punkte: 15 |
 | Deutschkenntnisse zur elementaren Sprachverwendung auf einfachstem Niveau (A 1) Deutschkenntnisse zur vertieften elementaren Sprachverwendung (A 2) Deutschkenntnisse zur selbständigen Sprachverwendung (B 1) | 5 10 15 |
 | Sprachkenntnisse Englisch | maximal anrechenbare Punkte: 10 |
 | Englischkenntnisse zur vertieften elementaren Sprachverwendung (A 2) Englischkenntnisse zur selbständigen Sprachverwendung (B 1) | 5 10 |
 | Alter | maximal anrechenbare Punkte: 15 |
 | bis 30 Jahre bis 40 Jahre | 15 10 |
-| Summe der maximal anrechenbaren Punkte Zusatzpunkte für Profisportler/innen und Profisporttrainer/innen | 90 20 |
+| Summe der maximal anrechenbaren Punkte Zusatzpunkte für Profisportler/innen und Profisporttrainer/innen Zusatzpunkte für Englischkenntnisse, sofern die vorherrschende Unternehmenssprache Englisch ist | 90 20 5 |
 | erforderliche Mindestpunkteanzahl | 55 |
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40210441","since":"2019-01-01","amended_by":"BGBl. I Nr. 94/2018"} -->
+<!-- {"label":"Anl. 4","id":"NOR40245615","since":"2022-10-01","amended_by":"BGBl. I Nr. 106/2022"} -->
 
 **Anlage D**
 **Zulassungskriterien für Start-up-GründerInnen gemäß § 24 Abs. 2**
@@ -880,7 +920,7 @@ Erfolgt der Austritt des Vereinigten Königreichs Großbritannien und Nordirland
 | Abschluss eines Studiums an einer tertiären Bildungseinrichtung mit zumindest dreijähriger Mindestdauer | 20 |
 | Abschluss eines Diplom-, Bachelor-, Master- oder Doktoratsstudiums oder einer Berufsausbildung in Österreich | 30 |
 | Berufserfahrung | maximal anrechenbare Punkte: 10 |
-| Berufserfahrung (pro Jahr) | 2 |
+| Berufserfahrung (pro Halbjahr) | 1 |
 | Sprachkenntnisse | maximal anrechenbare Punkte: 15 |
 | Deutschkenntnisse zur vertieften elementaren Sprachverwendung (A 2) | 5 |
 | Deutschkenntnisse zur selbständigen oder zur vertieften selbständigen Sprachverwendung (B 1 oder B 2) | 10 |
