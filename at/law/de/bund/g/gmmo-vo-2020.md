@@ -301,6 +301,15 @@ hat das Bilanzgruppenmitglied den Bilanzgruppenverantwortlichen zeitgerecht vom 
 (6) Für die Korrektur fehlerhafter Allokationsdaten, welche jedoch erst nach Durchführung des eigentlichen Clearings identifiziert werden, hat die Bilanzierungsstelle für einen angemessenen Zeitraum von höchstens drei Jahren eine Nachverrechnung zu ermöglichen. In diesem Fall wird das gesamte Clearing einer Bilanzgruppe für den betroffenen Abrechnungsmonat neu aufgerollt. Diese Nachverrechnung kann entweder die für die Abgabe der betroffenen Allokation verantwortliche Stelle oder der betroffene Bilanzgruppenverantwortliche initiieren. Die Bilanzierungsstelle ist berechtigt, für die Kompensation der damit verbundenen Zusatzaufwände ein Entgelt zu erheben. Die Bilanzierungsstelle hat monatlich eine Dokumentation sämtlicher Nachverrechnungen an die Regulierungsbehörde zu übermitteln.
 (7) Das Prozedere der Verrechnung, Zahlungsabwicklung sowie des Risikomanagements gemäß Abs. 5 ist durch die Bilanzierungsstelle auf Basis ihrer genehmigten Allgemeinen Bedingungen festzulegen. Im Rahmen der Erstellung sind die Marktteilnehmer umfassend zu konsultieren.
 
+## § 25
+<!-- {"label":"§ 25","id":"NOR40247192","since":"2022-10-01","amended_by":"BGBl. II Nr. 357/2022"} -->
+
+**Kosten- und Erlösneutralität der Bilanzierungsstelle**
+§ 25. (1) Durch die Bilanzierungsumlage gemäß § 24 Abs. 2 Z 3 wird je Marktgebiet sichergestellt, dass der Bilanzierungsstelle durch die Abwicklung des Clearings gemäß § 24 Abs. 2, 3 und 6, die Netzbilanzierung gemäß § 26, sowie den Einsatz und die Vorhaltung von physikalischer Ausgleichsenergie gemäß § 28 keine Gewinne oder Verluste entstehen.
+(2) Alle Kosten und Erlöse aus den Transaktionen gemäß Abs. 1 werden dafür von der Bilanzierungsstelle auf einem Umlagekonto transparent und nachvollziehbar erfasst. Zielsetzung ist, dass der Kontostand des Umlagekontos unter Berücksichtigung einer allfälligen Liquiditätsreserve möglichst ausgeglichen gehalten wird.
+(3) Die Bilanzierungsstelle prüft quartalsweise ob die Festsetzung einer Umlage erforderlich ist und legt diese allenfalls jeweils für ein Quartal als Betrag in Cent/kWh fest. Die Veröffentlichung der Höhe der Umlage hat im Monat vor Beginn der Gültigkeit zu erfolgen. Eine Differenzierung der Höhe der Umlage für allokierte Ausspeisungen an Endverbraucher der Bilanzgruppe gemäß § 21 Abs. 1 Z 6 und für die Summe sämtlicher Allokationskomponenten der Bilanzgruppe gemäß § 21 Abs. 1 Z 1, soweit sie sich auf Ausspeisungen beziehen, ist zulässig.
+(4) Mengenmäßige Grundlage für die Abrechnung der Bilanzierungsumlage gemäß Abs. 1 im Rahmen des Clearings gemäß § 24 ist die Summe sämtlicher Allokationskomponenten der Bilanzgruppe für einen Gastag gemäß § 21 Abs. 1 Z 1, soweit sie sich auf Ausspeisungen beziehen, sowie gemäß § 21 Abs. 1 Z 6.
+
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40220373","since":"2022-10-01"} -->
 
@@ -321,6 +330,18 @@ hat das Bilanzgruppenmitglied den Bilanzgruppenverantwortlichen zeitgerecht vom 
 (4) Die Fernleitungsnetzbetreiber sind verpflichtet, das maximal technisch mögliche Volumen des Netzpuffers der Fernleitungen, unter Berücksichtigung der Netzintegrität sowie vertraglicher Verpflichtungen, für den MVGM nutzbar zu machen. Um den Fernleitungsnetzbetreibern die Berechnung zu ermöglichen, nominiert der MVGM bei den Fernleitungsnetzbetreibern stündliche Werte für die von ihm geplante Inanspruchnahme des Netzpuffers der Fernleitungen.
 (5) Der Umfang der Nutzung des Netzpuffers sind durch die Fernleitungsnetzbetreiber sowie den MVGM angemessen zu dokumentieren. Der MVGM und die Fernleitungsnetzbetreiber verpflichten sich, die Salden der Netzpuffer- bzw. OBA-Konten im Wege der Nutzung des jeweiligen Netzpuffers oder von Ausgleichsenergieabrufen gemäß § 28 zeitnah zurückzuführen.
 (6) Die Vorhaltung und der Einsatz von Regelenergie aus Netzkopplungsverträgen werden weder bilateral zwischen den Fernleitungsnetzbetreibern sowie zwischen Fernleitungsnetzbetreibern und Verteilernetzbetreibern noch vom MVGM bzw. von der Bilanzierungsstelle gesondert vergütet.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR40247193","since":"2022-10-01","amended_by":"BGBl. II Nr. 357/2022"} -->
+
+**Einsatz von physikalischer Ausgleichsenergie**
+§ 28. (1) Nach Ausnutzung des Netzpuffers gemäß § 27 verbleibende, physikalische Ausgleichsbedarfe werden durch den MVGM mithilfe der in Abs. 2 festgelegten Instrumente und Reihenfolge im Namen und auf Rechnung der Bilanzierungsstelle ausgeglichen. Dafür ermittelt der MVGM auf stündlicher Basis den tatsächlichen bzw. prognostizierten physikalischen Marktgebietssaldo und die für die störungsfreie Steuerung des Marktgebiets erforderliche Menge an physikalischer Ausgleichsenergie.
+(2) Physikalische Ausgleichsenergie muss in Form folgender, nach Priorität gereihter Bilanzierungsinstrumente beschafft werden:
+- 1. über den Handel von standardisierten Produkten an der Erdgasbörse am Virtuellen Handelspunkt;
+- 2. über Standardprodukte der Merit Order List gemäß § 29 Abs. 2 Z 1;
+- 3. über Flexibilitätsprodukte der Merit Order List gemäß § 29 Abs. 2 Z 2,
+- 4. über Abrufe aus der strategischen Gasreserve gemäß § 18c GWG 2011.
+Wenn in der jeweiligen Prioritätsstufe bezogen auf einen vom MVGM als relevant eingestuften Zeitraum keine entsprechenden Angebote verfügbar sind oder lokationsabhängige, kurzfristige oder lastreduzierende Produkte zum Erhalt des störungsfreien Betriebs vom MVGM benötigt werden, kann dieser auf die jeweils nächste Prioritätsstufe zugreifen und dortige Angebote abrufen.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40220348","since":"2022-10-01"} -->
@@ -346,6 +367,16 @@ hat das Bilanzgruppenmitglied den Bilanzgruppenverantwortlichen zeitgerecht vom 
 (14) Die vom MVGM angeforderte Ausgleichsenergie wird in der Bilanzgruppe Ausgleichsenergie und in der Bilanzgruppe des Ausgleichsenergieanbieters bei der Ermittlung der Entgelte für Ausgleichsenergie gemäß § 87 Abs. 4 GWG 2011 berücksichtigt. Die Verrechnung des Energiepreises gemäß Abs. 7 für die vom Ausgleichsenergieanbieters abgerufene Ausgleichsenergie setzt voraus, dass der Ausgleichsenergieanbieter aufgrund des Ausgleichsstatus seiner Bilanzgruppe auch tatsächlich die mit dem Einsatz der physikalischen Ausgleichsenergie erwünschte physikalische Wirkung für das Netz erzeugt. Andernfalls ist die Verrechnung auf die tatsächlich realisierte physikalische Wirkung zu beschränken.
 (15) Im Falle von als ungenügend eingestuften Angeboten von Ausgleichsenergie gemäß § 29 Abs. 2 Z 1 und Z 2, können von der Bilanzierungsstelle Market Maker eingeführt werden. Die durch Market Maker vorzuhaltende Leistung ist vom MVGM festzulegen. Die zugrundeliegenden Analysen sind der Regulierungsbehörde vor Kontrahierung anzuzeigen. Die Einführung und Abwicklung der Market Maker erfolgt entsprechend den allgemeinen Bedingungen der Bilanzierungsstelle.
 
+## § 30
+<!-- {"label":"§ 30","id":"NOR40247194","since":"2022-10-01","amended_by":"BGBl. II Nr. 357/2022"} -->
+
+**Bedingungen für die Erbringung von Ausgleichsleistungen im Rahmen der Merit Order List**
+§ 30. (1) Ein Bilanzgruppenmitglied, das den Registrierungsprozess für Ausgleichsenergieanbieter an der Merit Order List gemäß den Anforderungen in den Allgemeinen Bedingungen der Bilanzierungsstelle erfolgreich abgeschlossen hat, kann mit Zustimmung des Bilanzgruppenverantwortlichen gemäß § 19 Abs. 3 Ausgleichsenergie gemäß § 28 Abs. 2 Z 2 und 3 anbieten. Sofern dem keine schwerwiegenden Gründe entgegenstehen, hat der Bilanzgruppenverantwortliche diese Zustimmung zu erteilen.
+(2) Endverbraucher mit einer vertraglich vereinbarten Höchstleistung von mehr als 10.000 kWh/h haben sich an der Merit Order List gemäß § 28 Abs. 2 Z 3 bei der Bilanzierungsstelle zu registrieren. Der jeweilige Bilanzgruppenverantwortliche hat mit diesen Bilanzgruppenmitgliedern eine Vereinbarung für die Teilnahme und Abwicklung an der Merit Order List zu treffen. Mittelbare Bilanzgruppenmitglieder können sich dazu auch ihres Versorgers bedienen.
+(3) Im Rahmen des Registrierungsprozesses muss das Bilanzgruppenmitglied nachweisen, dass es über geeignete Flexibilisierungspotentiale wie einsetzbare Speichermengen, Gasmengen an Ein- oder Ausspeisepunkten des Marktgebietes oder Endverbraucher mit einer vertraglich vereinbarten Leistung von mehr als 10.000 kWh/h verfügt, an deren Zählpunkt online gemessen wird und eine online Datenübermittlung an den MVGM erfolgt. Der Ausgleichsenergieanbieter hat der Bilanzierungsstelle mitzuteilen, an welchen Punkten er Ausgleichsenergie anbieten wird.
+(4) Die Bilanzierungsstelle übermittelt dem MVGM nach jeder Änderung eine aktualisierte Liste der registrierten Ausgleichsenergieanbieter.
+(5) Das Anbieten von Ausgleichsenergie gemäß Abs. 1 ist nach der Einrichtung des Anbieters bei der Bilanzierungsstelle und der Einrichtung des Ausgleichsenergieangebotspunktes beim MVGM möglich.
+
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40220350","since":"2022-10-01"} -->
 
@@ -354,6 +385,16 @@ hat das Bilanzgruppenmitglied den Bilanzgruppenverantwortlichen zeitgerecht vom 
 - 1. ihren vorläufigen Tagesunausgeglichenheiten gemäß § 33 Abs. 2 und
 - 2. der mithilfe der Großabnehmerfahrpläne gemäß § 32 Abs. 3 Z 5 absehbaren Entwicklung der Tagesunausgeglichenheiten,
 die Netzstabilität gefährden.
+
+## § 31a
+<!-- {"label":"§ 31a","id":"NOR40247200","since":"2022-10-01","amended_by":"BGBl. II Nr. 357/2022"} -->
+
+**Gesonderte Regelungen zur Versorgungssicherheit**
+§ 31a. (1) Sofern für ein Marktgebiet eine Krisenstufe im Sinne des Art. 11 Abs. 1 der Verordnung (EU) 2017/1938 über Maßnahmen zur Gewährleistung der sicheren Gasversorgung und zur Aufhebung der Verordnung (EU) Nr. 994/2010, ABl. Nr. L 280 vom 28.10.2017 S. 1, ausgerufen wurde, gilt
+- 1. bei einer positiven Tagesunausgeglichenheit einer Bilanzgruppe der mengendurchschnittsgewichtete Preis aller physikalischen Ausgleichsenergieverkäufe gemäß § 28 Abs. 2 für den jeweiligen Gastag abzüglich einer kleinen Anpassung idH von drei Prozent;
+- 2. bei einer negativen Tagesunausgeglichenheit einer der mengendurchschnittsgewichtete Preis aller physikalischen Ausgleichsenergiekäufe gemäß § 28 Abs. 2 für den jeweiligen Gastag zuzüglich einer kleinen Anpassung idH von drei Prozent.
+(2) Sofern für ein Marktgebiet die Notfallstufe im Sinne des Art. 11 Abs. 1 lit. c der Verordnung (EU) 2017/1938 ausgerufen wurde, hat der MVGM eine Änderung der Mengenanmeldung jener Bilanzgruppen zu erwirken, deren Bilanzgruppenstatus gemäß § 33 Abs. 2 und der mithilfe der Großabnehmerfahrpläne gemäß § 32 Abs. 3 Z 5 absehbaren Entwicklung eine Tagesunausgeglichenheit für den Gastag aufweisen.
+(3) Sofern für ein Marktgebiet die Notfallstufe im Sinne des Art. 11 Abs. 1 lit. c der Verordnung (EU) 2017/1938 ausgerufen wurde, hat der MVGM nach Ausnutzung des Netzpuffers freie Speicherkapazitäten, die für die Beschaffung der strategischen Gasreserve gemäß § 18a GWG 2011 zur Verfügung stehen, zur Netzpufferung heranzuziehen.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40244103","since":"2022-10-01","amended_by":"BGBl. II Nr. 179/2022"} -->
@@ -456,6 +497,36 @@ die Netzstabilität gefährden.
 (3) An den Grenzkopplungspunkten zwischen den Marktgebieten Tirol und Vorarlberg unmittelbar vorgelagerten Netzen und den Verteilernetzen in den Marktgebieten Tirol und Vorarlberg werden keine Kapazitätsverwaltung und kein Engpassmanagement auf Bilanzgruppenebene durchgeführt.
 (4) Der MVGM erhebt für die Marktgebiete Tirol und Vorarlberg und für die Kapazitätsbedürfnisse gemäß § 13 Abs. 3, unter Berücksichtigung von Wirtschaftlichkeit und Versorgungssicherheit, jährlich den Bedarf an Einspeisekapazitäten aus dem angrenzenden vorgelagerten Marktgebiet je Einspeisepunkt, für einen Zeitraum von fünf Jahren, mittels eines diskriminierungsfreien, transparenten Verfahrens. Die Ergebnisse dieser Kapazitätsbedarfserhebung dienen als Grundlage für die Kapazitätsbuchungen gemäß Abs. 2.
 
+## § 40
+<!-- {"label":"§ 40","id":"NOR40247195","since":"2022-10-01","amended_by":"BGBl. II Nr. 357/2022"} -->
+
+**Gesonderte Grundsätze des Bilanzierungssystems in den Marktgebieten Tirol und Vorarlberg**
+§ 40. (1) In den Marktgebieten Tirol und Vorarlberg umfasst die integrierte Marktgebietsbilanzierung gemäß § 18 Abs. 1 die im jeweiligen Marktgebiet gelegenen Verteilernetze.
+(2) Jeder Bilanzgruppe und deren unmittelbaren Mitgliedern ist der Zugang zum Virtuellen Handelspunkt des angrenzenden vorgelagerten Marktgebietes zu gewährleisten. Dazu ist vom Bilanzgruppenverantwortlichen für jede Bilanzgruppe in den Marktgebieten Tirol und Vorarlberg genau ein korrespondierender Bilanzkreis oder Subbilanzkonto im angrenzenden vorgelagerten Marktgebiet anzugeben.
+(3) Der Bilanzgruppenverantwortliche bewirkt die Übergabe der erforderlichen Gasmengen, die seiner Bilanzgruppe zur Versorgung der Kunden in den Marktgebieten Tirol und Vorarlberg sowie für die Ausspeisung an Grenzkopplungspunkten zugeordnet sind, am Virtuellen Handelspunkt des angrenzenden vorgelagerten Marktgebietes und/oder an Einspeisepunkten des angrenzenden vorgelagerten Marktgebietes unter Berücksichtigung der Verbrauchsprognosen gemäß § 32 Abs. 4 Z 1 und 2 sowie im Umfang der Nominierungen für Grenzkopplungspunkte im Verteilernetz und abzüglich geplanter Einspeisungen erneuerbarer Gase je Bilanzgruppe aus seinem korrespondierenden Bilanzkreis oder Subbilanzkonto in einen Bilanzkreis der Bilanzierungsstelle. Die zur Übergabe am Virtuellen Handelspunkt bzw. an Einspeisepunkten des angrenzenden vorgelagerten Marktgebietes erforderlichen Gasmengen sind zusätzlich vorab beim MVGM getrennt anzumelden. Die erforderlichen Einspeisekapazitäten an Einspeisepunkten des angrenzenden vorgelagerten Marktgebietes sind vom Bilanzgruppenverantwortlichen bereitzustellen und einem Bilanzkreis der Bilanzierungsstelle zuzuordnen.
+(4) Die Übergabe der Gasmengen vom Bilanzgruppenverantwortlichen an die Bilanzkreise der Bilanzierungsstelle gemäß Abs. 3 erfolgt nach den am Virtuellen Handelspunkt bzw. nach den an Einspeisepunkten des angrenzenden vorgelagerten Marktgebiets geltenden Regeln für die Übertragung von Gas zwischen Bilanzkreisen auf der Basis von Nominierungen.
+(5) Der MVGM bewirkt den Transport der von den Bilanzgruppenverantwortlichen nach Abs. 3 übergebenen Gasmengen in die Marktgebiete Tirol und Vorarlberg auf Risiko der jeweiligen Bilanzgruppenverantwortlichen.
+(6) Der MVGM prognostiziert den Summenverbrauch der Endverbraucher in den Marktgebieten Tirol und Vorarlberg, berücksichtigt die Nominierungen für Grenzkopplungspunkte im Verteilernetz sowie die geplante Einspeisung erneuerbarer Gase und nominiert entsprechende Ausspeisungen bei den Marktgebieten Tirol und Vorarlberg angrenzenden vorgelagerten Netzbetreibern. Dabei ist der Einsatz von physikalischer Ausgleichsenergie gemäß § 28 Abs. 2 Z 1 in Verbindung mit § 42 Abs. 3 zu berücksichtigen.
+(7) Der Handel von Gasmengen zwischen Bilanzgruppen ist für die Marktgebiete Tirol und Vorarlberg in Abweichung zu § 18 Abs. 5 nur am Virtuellen Handelspunkt des angrenzenden vorgelagerten Marktgebietes möglich. Die Übertragung von Gasmengen an einen Bilanzkreis der Bilanzierungsstelle für den Transport in die Marktgebiete Tirol und Vorarlberg kann am Virtuellen Handelspunkt sowie an Einspeisepunkten des angrenzenden vorgelagerten Marktgebietes erfolgen.
+
+## § 41
+<!-- {"label":"§ 41","id":"NOR40247196","since":"2022-10-01","amended_by":"BGBl. II Nr. 357/2022"} -->
+
+**Gesonderte Regelungen zur kommerziellen Bilanzierung**
+§ 41. (1) Die Allokationskomponenten als Stundenzeitreihe mit Bezug auf den jeweiligen Gastag gemäß § 21 Abs. 1 werden für die Marktgebiete Tirol und Vorarlberg folgenderweise angepasst:
+- 1. Handelsmengen am Virtuellen Handelspunkt gemäß § 21 Abs. 1 Z 4 werden nicht berücksichtigt;
+- 2. ergänzend berücksichtigt werden die gemäß § 40 Abs. 3 an die Bilanzkreise der Bilanzierungsstelle übergebenen Gasmengen.
+(2) Abweichend zu § 22 Abs. 1 ergibt sich die Tagesunausgeglichenheit einer Bilanzgruppe als mengenmäßige Grundlage der Abrechnung gegenüber dem Bilanzgruppenverantwortlichen gemäß § 24 für die Marktgebiete Tirol und Vorarlberg aus den Allokationskomponenten gemäß Abs. 1. Dabei werden die Mengen der Marktgebiete Tirol und Vorarlberg saldiert betrachtet.
+(3) Wenn die Tagesunausgeglichenheit einer Bilanzgruppe positiv ist (d.h. die saldierten Einspeisungen des jeweiligen Gastages die saldierten Ausspeisungen in den Marktgebiete Tirol und Vorarlberg übersteigen) wird der Grenzverkaufspreis angewendet. Dieser ergibt sich als der niedrigere der beiden folgenden Preise:
+- 1. der niedrigste Preis aller physikalischen Ausgleichsenergieverkäufe gemäß § 43 Abs. 2 für den jeweiligen Gastag, oder
+- 2. der von der Erdgasbörse am Virtuellen Handelspunkt des vorgelagerten Marktgebietes veröffentlichte mengengewichtete Preisindex des jeweiligen Gastags für Spotmarktprodukte abzüglich einer kleinen Anpassung von drei Prozent.
+(4) Wenn die Tagesunausgeglichenheit einer Bilanzgruppe negativ (d.h. die saldierten Einspeisungen des jeweiligen Gastages hinter den saldierten Ausspeisungen in den Marktgebieten Tirol und Vorarlberg zurückbleiben) wird der Grenzankaufspreis angewendet. Dieser ergibt sich als der höhere der beiden folgenden Preise:
+- 1. der höchste Preis aller physikalischen Ausgleichsenergiekäufe gemäß § 43 Abs. 2 für den jeweiligen Gastag, oder
+- 2. der von der Erdgasbörse am Virtuellen Handelspunkt des vorgelagerten Marktgebietes veröffentlichte mengengewichtete Preisindex des jeweiligen Gastags für Spotmarktprodukte zuzüglich einer kleinen Anpassung von drei Prozent.
+(5) Der Toleranzwert (Toleranzmenge) im Rahmen des untertägigen Anreizsystems gemäß § 23 Abs. 2 beträgt für die Marktgebiete Tirol und Vorarlberg vier Prozent. Die dem untertägigen Anreizsystem für Bilanzgruppenverantwortliche zugrundeliegenden Mengen gemäß Abs. 1 werden für die Marktgebiete Tirol und Vorarlberg saldiert betrachtet.
+(6) Die Bestimmungen des § 25 zur Kosten- und Erlösneutralität gelten gleichermaßen für die Marktgebiete Tirol und Vorarlberg. Die Marktgebiete Tirol und Vorarlberg werden dabei jedoch gemeinsam und saldiert betrachtet. Mit der Bilanzierungsumlage sind in Ergänzung zu den Bestandteilen gemäß § 25 Abs. 1 auch allfällige Kosten und Erlöse aus der kommerziellen Abrechnung von Unausgeglichenheiten von OBA-Konten außerhalb des darin festgelegten Toleranzbereichs gemäß § 42 Abs. 1 zu decken.
+(7) Für das Clearing der besonderen Bilanzgruppen wird abweichend von § 26 Abs. 8 der von der Erdgasbörse am Virtuellen Handelspunkt des vorgelagerten Marktgebietes veröffentlichte mengengewichtete Preisindex des jeweiligen Gastags für Spotmarktprodukte herangezogen.
+
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40220361","since":"2022-10-01"} -->
 
@@ -509,6 +580,16 @@ Diese Einrichtung ist im Zuge einer nachgelagerten Detaillierung der Information
 (6) Die Allgemeinen Bedingungen des Bilanzgruppenkoordinators gemäß § 87 GWG 2011 haben vorzusehen, dass in der Übergangsphase gemäß Abs. 1 die erforderlichen Sicherheitsleistungen der Bilanzgruppenverantwortlichen auf deren Wunsch laufend auf ein angemessenes Ausmaß reduziert werden können.
 (7) Die sich zum 1. Oktober 2022 ergebende Über- oder Unterdeckung aus den Strukturierungsbeiträgen gemäß § 26 Abs. 6 GMMO-VO 2012 sowie allf. danach erfolgte Nachverrechnungen sind auf das Umlagekonto gemäß § 25 Abs. 2 zu übertragen.
 (8) Endverbraucher mit einer vertraglich vereinbarten Höchstleistung von mehr als 50.000 kWh/h haben sich ab dem 1. Oktober 2022, Endverbraucher mit einer vertraglich vereinbarten Höchstleistung von mehr als 10.000 kWh/h bis 50.000 kWh/h haben sich ab dem 1. November 2022 gemäß § 30 Abs. 2 zu registrieren.
+
+## § 47
+<!-- {"label":"§ 47","id":"NOR40247198","since":"2022-10-01","amended_by":"BGBl. II Nr. 357/2022"} -->
+
+**Inkrafttreten**
+§ 47. (1) Diese Verordnung tritt, soweit Abs. 2 bis 5 nichts anderes bestimmt, mit Beginn des Gastages 1. Oktober 2022 in Kraft. Gleichzeitig tritt die GMMO-VO 2012 außer Kraft.
+(2) § 26 Abs. 2 und Abs. 4 Z 1 treten mit Beginn des Gastages 1. Jänner 2024 in Kraft, sofern zu diesem Zeitpunkt § 2 Abs. 1 Z 13 der Verordnung gemäß § 70 GWG 2011 je Marktgebiet einen einheitlichen Verrechnungsbrennwert vorsieht. § 32 Abs. 9 Z 12 und § 34 Abs. 1 Z 9 treten mit Beginn des Gastages 1. Jänner 2024 in Kraft, sofern zu diesem Zeitpunkt § 2 Abs. 1 Z 13 der Verordnung gemäß § 70 GWG 2011 anstelle eines einheitlichen Brennwerts je Marktgebiet einen nach Brennwertbezirken und Ist-Brennwerten differenzierten Verrechnungsbrennwert vorsieht.
+(3) § 14, § 26 Abs. 6 sowie § 46 treten mit Beginn des Gastages 1. Jänner 2020 in Kraft. Gleichzeitig treten § 16 und § 24 Abs. 2 GMMO-VO 2012 außer Kraft.
+(4) § 24 Abs. 6 tritt mit dem der Novelle BGBl. II Nr. 398/2021 folgenden Gastag in Kraft. Für den Bilanzgruppenkoordinator gilt diese Bestimmung sinngemäß bis zum Abschluss des letzten zweiten Clearings gemäß § 46 Abs. 1.
+(5) § 2 Abs. 1 Z 2 und § 32 Abs. 5 Z 7, in der Fassung der Verordnung BGBl. II Nr. 179/2022, treten zu dem in Abs. 1 bestimmten Zeitpunkt in Kraft. § 9 Abs. 3 und § 32 Abs. 3 Z 1a, in der Fassung der Verordnung BGBl. II Nr. 179/2022, sowie der Einleitungssatz zu § 32 Abs. 3 treten zu dem in § 21 Abs. 21 GSNE-VO 2013 bestimmten Zeitpunkt in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40220367","since":"2022-10-01"} -->
@@ -585,6 +666,42 @@ Die vertraglich vereinbarte Entnahmeleistung kann in Ausnahmefällen – insbeso
 (4) Im Kapazitätserweiterungsvertrag können zwischen dem Antragsteller, dem MVGM und dem Verteilernetzbetreiber nichtdiskriminierende und sachgerechte Bedingungen vertraglich vereinbart werden, von deren Erfüllung die Umsetzung der Maßnahmen zur Kapazitätserweiterung abhängen. Zur Absicherung der Investitionen, welche mit der Stattgebung des Antrages auf Kapazitätserweiterung ausgelöst werden, ist im Kapazitätserweiterungsvertrag eine Zahlung für die (teilweise) Nichtinanspruchnahme der gemäß Kapazitätserweiterungsvertrag beantragten Anschlussleistung ab dem im Kapazitätserweiterungsvertrag vertraglich vereinbarten Beginn des Transportes im Ausmaß der Nichtinanspruchnahme vertraglich zu vereinbaren. Die Höhe der Zahlung hat bei vollständiger Nichtinanspruchnahme der gemäß Kapazitätserweiterungsvertrag beantragten Anschlussleistung mindestens dem Netzbereitstellungsentgelt, das für die beantragte Anschlussleistung zu entrichten wäre, zu entsprechen und verringert sich bei teilweiser Nichtinanspruchnahme aliquot. Die Zahlung für die (teilweise) Nichtinanspruchnahme der gemäß Kapazitätserweiterungsvertrag beantragten Anschlussleistung verringert sich in dem Ausmaß, in dem die nicht genutzte, gemäß Kapazitätserweiterungsvertrag beantragte Anschlussleistung, von Dritten genutzt wird. Zur Absicherung dieser Zahlung kann die Leistung einer angemessenen Sicherheitsleistung vereinbart werden. Bei (teilweiser) Inanspruchnahme der beantragten Anschlussleistung nach dem im Kapazitätserweiterungsvertrag vertraglich vereinbarten Beginn des Transportes ist eine Aufrechnung der geleisteten Zahlung mit dem Netzbereitstellungsentgelt gemäß der Verordnung gemäß § 70 GWG 2011 nicht zulässig.
 (5) Der Verteilernetzbetreiber verpflichtet sich bei Stattgebung des Antrages auf Kapazitätserweiterung dem Netzbenutzer ab einem bestimmten in der Zukunft liegenden Stichtag Netzzugang zum Verteilernetz gemäß § 27 GWG 2011 zu gewähren.
 (6) Der Netzbenutzer hat nach Bekanntgabe des endgültigen Termins der Kapazitätsbereitstellung durch den Verteilernetzbetreiber, spätestens zehn Arbeitstage vor dem vereinbarten Beginn der Transportleistung, einen Netzzugangsantrag für Neuanlagen gemäß § 11 der Verordnung zu stellen. Der Verteilernetzbetreiber hat den Netzbenutzer im Kapazitätserweiterungsvertrag ausdrücklich auf die Notwendigkeit eines Netzzugangsantrages hinzuweisen. Bei nicht zeitgerechter Abgabe dieses Antrages kann die Transportleistung nicht fristgerecht erbracht werden, unbeschadet der sonstigen Rechte und Pflichten der Vertragspartner aus dem Kapazitätserweiterungsvertrag.
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"NOR40247199","since":"2022-10-01","amended_by":"BGBl. II Nr. 357/2022"} -->
+
+**Anlage 2: Regeln der Technik1**
+**I. Allgemeines**
+Gaswirtschaftliche Richtlinien, Normen und Standards:
+- – ÖVGW-Regeln Gas
+- – ÖNORM
+- – CEN
+- – CENELEC
+- – DIN
+- – ISO
+- – EN
+**II. Gasbeschaffenheit – Gasqualität**
+Die in den Allgemeinen Verteilernetzbedingungen enthaltenen Qualitätsanforderungen, die für die Einspeisung und den Transport von Erdgas gelten, sind nach der jeweils gültigen Fassung der ÖVGW Richtlinie1 G B210 „Gasbeschaffenheit“ zu bestimmen. Der mengengewichtete Ist-Brennwert von Einspeisungen aus der Erzeugung erneuerbarer Gase ist dem Netzbetreiber in einer zur Erfüllung seiner Verpflichtungen gemäß § 32 geeigneten Form zu melden.
+**III. Ermittlung von Energiemengen im Marktgebiet und anwendbare Brennwerte**
+Die Ermittlung der Energiemengen sämtlicher Ein- und Ausspeisungen im Marktgebiet auf Basis der jeweils anwendbaren Brennwerte erfolgt gemäß nachfolgender Tabelle. Die zugrundeliegenden Ist-Brennwerte bestimmen sich dabei grundsätzlich nach den technischen Methoden der ÖVGW Richtlinie G O110 und der Verordnung gemäß § 70 GWG 2011. Diese Energiemengen stellen die Grundlage für das Clearing und sämtliche Abrechnungen sowie die Netzsteuerung dar. Netzbetreiber können die in der Tabelle genannten Nr. 8 (gemessener Eigenverbrauch) und Nr. 9 (ungemessener Eigenverbrauch) für das Clearing gemeinsam in einer Position an die Bilanzierungsstelle übermitteln.
+| Nr. | Allokationskomponente | Netzbilanz Fernleitung | Netzbilanz Verteilernetz | Anwendbarer Brennwert (Mindestanforderungen) |
+| 1 | Allokierte Ein-/Ausspeisungen Grenzübergangspunkte (Fernleitungs- Verteilernetze) | allokiert wie nominiert | gemessen | Ist-Brennwert am Grenzübergangspunkt (Differenzen am OBA erfasst) |
+| 2 | Allokierte Ein-/Ausspeisungen Speicher | allokiert wie nominiert | gemessen | Ist-Brennwert am Netzanschlusspunkt (Differenzen am OBA erfasst) |
+| 3 | Allokierte Ein-/Ausspeisungen Erdgasproduktion | allokiert wie nominiert | gemessen | Ist-Brennwert am Netzanschlusspunkt (Differenzen am OBA erfasst) |
+| 4 | Einspeisungen Erzeugung erneuerbares Gas | gemessen | gemessen | Ist-Brennwert am Netzanschlusspunkt |
+| 5 | Allokierte Ausspeisungen zu Endverbrauchern LPZ | gemessen | gemessen | Verrechnungsbrennwert auf Basis der Verordnung gemäß § 70 GWG 2011 idgF (ausgenommen es erfolgt eine Brennwertmessung vor Ort) |
+| 6 | Allokierte Ausspeisungen zu Endverbrauchern SLP | gemessen (mittels SLP) | gemessen (mittels SLP) | Verrechnungsbrennwert auf Basis der Verordnung gemäß § 70 GWG 2011 idgF |
+| 7 | Gemessene Übergaben an Netzkopplungspunkten zwischen Netzen im Marktgebiet | gemessen | gemessen | Ist-Brennwert am Netzkopplungspunkt |
+| 8 | Gemessener Eigenverbrauch | gemessen | gemessen | Ist-Brennwert (sofern basierend auf Messungen bzw. Brennwertverfolgung für Entnahmepunkte vorhanden, andernfalls als mengengewichteter Ist-Brennwert im jeweiligen Netzgebiet) |
+| 9 | Ungemessener Eigenverbrauch | berechnet | berechnet | Mengengewichteter Ist-Brennwert im jeweiligen Netzgebiet |
+| 10 | Auf-/Abbau des Netzinhalts (Linepacks) als Differenz zwischen dem Netzinhalt zu Beginn und am Ende eines jeweiligen Gastages. | - | berechnet | Mengengewichteten Ist-Brennwert im Netzgebiet eines Netzbetreibers |
+**IV. Verrechnungsbrennwerte für Endverbraucher**
+Die Ermittlung der Daten zur Abrechnung von Endverbrauchern bestimmt sich grundsätzlich nach den technischen Methoden der ÖVGW Richtlinie G O110 und der Verordnung gemäß § 70 GWG 2011.
+Die Feststellung von Volumen und Brennwert (gemäß DIN EN ISO 6976 oder 13686 Erdgas) zur Verrechnung der Systemnutzungsentgelte erfolgt entsprechend den Methoden gemäß den Regeln der Technik. Dabei sind die von den Herstellern vorgegebenen oder empfohlenen Überprüfungsintervalle für Messgeräte zur Brennwertbestimmung einzuhalten. Außerdem ist jährlich von einer unabhängigen Stelle eine Überprüfung vorzunehmen, wobei die Ergebnisse drei Jahre lang aufzubewahren sind.
+Nach der Verordnung gemäß § 70 GWG 2011 in Verbindung mit ÖVGW Richtlinie G O110 kommt bis zum 31. Dezember 2023 für die Abrechnung von Ausspeisungen an Endverbraucher ein einheitlicher Verrechnungsbrennwert zur Anwendung. Dabei bildet der MVGM auf Basis der von Netzbetreibern für einen jeweiligen Monat gemäß § 32 bereitgestellten Einspeisemengen und dazugehörigen Brennwerten einen gewogenen Mittelwert des Brennwerts des gesamten in das jeweilige Marktgebiet eingespeisten Gases und veröffentlicht diesen spätestens bis zum 10. des Folgemonats. Weicht der vom MVGM ermittelte Brennwert nicht mehr als +/- 2 Prozent vom aktuellen Verrechnungsbrennwert entsprechend der Verordnung gemäß § 70 GWG 2011 ab, so ist dieser Verrechnungsbrennwert für die Ermittlung der Energiemenge heranzuziehen.
+Sofern die Verordnung gemäß § 70 GWG 2011 für die Abrechnung von Ausspeisungen an Endverbraucher ab dem 1. Jänner 2024 die Anwendung der jeweiligen Ist-Brennwerte gemäß ÖVGW Richtlinie G O110 als Verrechnungsbrennwert vorsieht, sind diese für die Abrechnung, die Verrechnung der Systemnutzungsentgelte sowie sämtliche Datenmeldungen im Kontext dieser Verordnung heranzuziehen. Sofern für vorläufige oder aktualisierte Allokationsdaten gemäß § 32 aufgrund der zeitlichen Taktung der Informationsflüsse noch keine abrechnungsrelevanten Brennwerte vorliegen, sind nur dafür jeweils die letztgültigen, abrechnungsrelevanten Brennwerte eines jeweiligen Endverbrauchers zu verwenden. Netzbetreiber haben das Zustandekommen der anwendbaren Brennwerte durch geeignete Maßnahmen nachvollziehbar zu validieren; dem MVGM kommt dabei insbesondere für die Netzebene 1 auf Basis der durchgängigen, laufenden Simulation von Brennwerten in der Netzebene 1 gemäß § 32 Abs. 10 Z 6 eine koordinierende Rolle zu; der MVGM kann von den Netzbetreibern auch für die Netzebenen 2 und 3 beauftragt werden, Ist-Brennwerte gemäß den Regeln der Technik zu ermitteln. Netzbetreiber haben eine Beschreibung der zugrundeliegenden Ermittlungsmethode, den geografischen Anwendungsbereich resultierender Brennwerte in Form von Brennwertbezirken inkl. der abrechnungsrelevanten Brennwerte der jeweiligen Brennwertbezirke auf monatlicher Basis inkl. Historie auf ihrer Webseite ausreichend transparent darzulegen.
+_______________
+1 Die Angaben und Referenzen zu Normen, technischen Regeln, etc. sind vorbehaltlich der Änderung von Titeln, Nummern, etc.
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40220369","since":"2022-10-01"} -->
