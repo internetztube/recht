@@ -20,7 +20,7 @@ language_status: "official"
 Als Mindestversicherungssumme für die in den §§ 61 und 62 des Burgenländischen Jagdgesetzes 2017, LGBl. Nr. 24/2017, vorgeschriebene Jagdhaftpflichtversicherung gilt jeweils 2 Millionen Euro für Personenschäden oder für Sachschäden oder für Personen- und Sachschäden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40019230","since":"2017-06-10"} -->
+<!-- {"label":"§ 2","id":"LBG40024953","since":"2022-10-01","amended_by":"LGBl. Nr. 67/2022"} -->
 
 **§ 2**
 **Form und Inhalt der zu verwendenden Vordrucke für Jagdkarten, Jagdgastkarten und Jagderlaubnisscheine**
@@ -267,7 +267,7 @@ Vor der Abnahme der Prüfung hat jede Prüfungswerberin oder jeder Prüfungswerb
 Die Angelobung der Jagdschutzorgane hat nach der in Anlage 10 angeführten Gelöbnisformel zu erfolgen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG40019254","since":"2017-06-10"} -->
+<!-- {"label":"§ 26","id":"LBG40024954","since":"2022-10-01","amended_by":"LGBl. Nr. 67/2022"} -->
 
 **§ 26**
 **Dienstausweis**
@@ -306,7 +306,7 @@ Bei Widerruf oder sonstigem Erlöschen der Bestätigung als Jagdschutzorgan sind
 (3) Die Finanzierung der Weiterbildungskurse hat gemäß § 169 Abs. 1 Z 4 des Burgenländischen Jagdgesetzes 2017, LGBl. Nr. 24/2017, durch die Mittel der Jagdabgabe zu erfolgen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"LBG40023772","since":"2021-07-09","amended_by":"LGBl. Nr. 49/2021"} -->
+<!-- {"label":"§ 31","id":"LBG40024955","since":"2022-10-01","amended_by":"LGBl. Nr. 67/2022"} -->
 
 **§ 31**
 **Inkrafttreten; Außerkrafttreten**
@@ -318,17 +318,22 @@ Bei Widerruf oder sonstigem Erlöschen der Bestätigung als Jagdschutzorgan sind
 - 3. tritt § 30 am 1. Februar 2023 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40019280","since":"2017-06-10"} -->
+<!-- {"label":"Anl. 1","id":"LBG40024956","since":"2022-10-01","amended_by":"LGBl. Nr. 67/2022"} -->
 
 **Anlage 1**
 
+## Anl. 1a
+<!-- {"label":"Anl. 1a","id":"LBG40024960","since":"2022-10-01"} -->
+
+**Anlage 1a**
+
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"LBG40019281","since":"2017-06-10"} -->
+<!-- {"label":"Anl. 2","id":"LBG40024957","since":"2022-10-01","amended_by":"LGBl. Nr. 67/2022"} -->
 
 **Anlage 2**
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"LBG40019282","since":"2017-06-10"} -->
+<!-- {"label":"Anl. 3","id":"LBG40024958","since":"2022-10-01","amended_by":"LGBl. Nr. 67/2022"} -->
 
 **Anlage 3**
 
@@ -368,6 +373,6 @@ Bei Widerruf oder sonstigem Erlöschen der Bestätigung als Jagdschutzorgan sind
 **Anlage 10**
 
 ## Anl. 11
-<!-- {"label":"Anl. 11","id":"LBG40019290","since":"2017-06-10"} -->
+<!-- {"label":"Anl. 11","id":"LBG40024959","since":"2022-10-01","amended_by":"LGBl. Nr. 67/2022"} -->
 
 **Anlage 11**
