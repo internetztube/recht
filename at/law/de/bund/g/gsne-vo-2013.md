@@ -29,7 +29,7 @@ language_status: "official"
 - 4. Entgelt für sonstige Leistungen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40244010","since":"2022-06-01","amended_by":"BGBl. II Nr. 176/2022"} -->
+<!-- {"label":"§ 2","id":"NOR40247101","since":"2022-10-01","amended_by":"BGBl. II Nr. 346/2022"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Im Sinne dieser Verordnung bezeichnet der Ausdruck
@@ -48,7 +48,7 @@ language_status: "official"
 - 11. „Staffel“ jenen Mengenbereich gemäß § 10, der durch einen Mindest- und einen Höchstwert pro Abrechnungsperiode definiert wird. Der Tarif kommt für die gesamte Menge einer Abrechnungsperiode zur Anwendung;
 - 11a. „Standardkapazität“ die Kapazität an den Ein- oder Ausspeisepunkten in das bzw. aus dem Verteilergebiet. Sie setzt sich aus einem festen und einem unterbrechbaren Anteil zusammen, wobei die Verfügbarkeit des festen Anteils dynamisch ist und vom aktuellen Absatz im Verteilergebiet abhängt.
 - 12. „Umrechnungsbrennwert“ der bei der Überführung der bestehenden volumensbasierenden Transportverträge auf energiebasierende Ein- und Ausspeiseverträge zur Ermittlung der Kapazität in kWh/h herangezogene Brennwert in kWh/Nm³ (0 °C). Dieser beträgt für das Marktgebiet Ost 11,19 kWh/Nm³ (0 °C);
-- 13. „Verrechnungsbrennwert“ den bei der Verrechnung an Endverbraucher zur Ermittlung der Energiemenge herangezogenen Brennwert in kWh/Nm3. Dieser beträgt für das Marktgebiet Ost 11,32 kWh/Nm3, für das Marktgebiet Tirol 11,27 kWh/Nm3 und für das Marktgebiet Vorarlberg 11,26 kWh/Nm3. Weicht der vom jeweiligen Verteilergebietsmanager veröffentlichte durchschnittliche Monatswert um mehr als 2 % vom verordneten Verrechnungsbrennwert ab, kommt für diesen Zeitraum der veröffentlichte durchschnittliche Monatswert zur Anwendung;
+- 13. „Verrechnungsbrennwert“ den bei der Verrechnung an Endverbraucher zur Ermittlung der Energiemenge herangezogenen Brennwert in kWh/Nm3. Dieser beträgt für das Marktgebiet Ost 11,49 kWh/Nm3, für das Marktgebiet Tirol 11,46 kWh/Nm3 und für das Marktgebiet Vorarlberg 11,59 kWh/Nm3. Weicht der vom jeweiligen Verteilergebietsmanager veröffentlichte durchschnittliche Monatswert um mehr als 2 % vom verordneten Verrechnungsbrennwert ab, kommt für diesen Zeitraum der veröffentlichte durchschnittliche Monatswert zur Anwendung;
 - 14. „vertraglich vereinbarte Höchstleistung“ den technischen oder, sofern vereinbart den vertraglichen Anschlusswert, der den tatsächlichen Kapazitätsbedürfnissen des Netzzugangsberechtigen zu entsprechen hat. Kurzfristige Änderungen des Nutzungsverhaltens berechtigen nicht zu einer Änderung der vertraglich vereinbarten Höchstleistung;
 - 15. „Zählergröße“ das zum 1. Oktober 2002 nach den OIML-Richtlinien R31 und R32 (G-Reihe) der „International Organisation of Legal Metrology“ festgelegte Maß für den minimalen und maximalen Gasdurchfluss in m³/h;
 - 16. „Zählpunkt“ die Einspeise- bzw. Entnahmestelle, an der eine Gasmenge messtechnisch erfasst und registriert wird. Für jede Kundenanlage ist ein Zählpunkt einzurichten, wobei eine Zusammenfassung mehrerer Kundenanlagen zu einem Zählpunkt nicht zulässig ist. Kann aufgrund des Messbereiches einer bestimmten Zählergröße nicht die gesamte in einer Kundenanlage verbrauchte Gasmenge mit einem Messgerät erfasst werden, sind mehrere Messgeräte in einer Messanlage – mit gleichem Druck und einer Anschlussleitung – zur messtechnischen Verbrauchsabgrenzung zu einem Zählpunkt zusammenzufassen;
