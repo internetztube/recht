@@ -53,7 +53,7 @@ language_status: "official"
 - 10. Die Vermittlung in einen von Streik oder Aussperrung betroffenen Betrieb sowie die Vermittlung von streikenden oder ausgesperrten Dienstnehmern ist unzulässig.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40104462","since":"2009-02-01","amended_by":"BGBl. I Nr. 12/2009"} -->
+<!-- {"label":"§ 4","id":"NOR40245619","since":"2022-10-01","amended_by":"BGBl. I Nr. 106/2022"} -->
 
 **Berechtigung zur Arbeitsvermittlung**
 § 4. (1) Arbeitsvermittlung darf unter Beachtung der Bestimmungen dieses Bundesgesetzes ausgeübt werden
@@ -67,7 +67,7 @@ language_status: "official"
 (5) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat einer gemeinnützigen Einrichtung die Vermittlungstätigkeit zu untersagen, wenn sie diese nicht unentgeltlich im Sinne des § 2 Abs. 2 ausgeübt hat oder wiederholt oder in grober Weise gegen die Vorschriften dieses Bundesgesetzes verstoßen hat. Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat einer gemeinnützigen Einrichtung die Vermittlungstätigkeit auch zu untersagen, wenn auf Grund bestimmter Tatsachen angenommen werden muss, dass die Vermittlungstätigkeit nicht unentgeltlich ausgeübt werden wird oder wiederholt oder in grober Weise gegen die Vorschriften dieses Bundesgesetzes verstoßen werden wird.
 (6) Der Arbeitsvermittler darf nur jene offenen Stellen anbieten, über deren Anforderungen er Auskunft geben kann. Hat der Arbeitsvermittler falsche oder fehlerhafte Angaben gemacht oder Daten über Arbeitsuchende weitergegeben, die er nicht weitergeben darf, hat er den Arbeitsuchenden für den dadurch entstandenen Schaden Ersatz zu leisten.
 (7) Der Arbeitsvermittler muss über angemessene Geschäftsräume verfügen. Die Berechtigung zur Arbeitsvermittlung ist den Kunden in geeigneter Weise mitzuteilen.
-(8) Arbeitsuchende, die nicht die Staatsbürgerschaft einer Vertragspartei des EWR-Abkommens besitzen, dürfen, soweit es sich nicht um Künstler handelt, von den Berechtigten gemäß Abs. 1 Z 3 und 4 nur vermittelt werden, wenn die Arbeitsuchenden zur Ausübung einer unselbständigen Beschäftigung in Österreich ohne Beschäftigungsbewilligung nach dem Ausländerbeschäftigungsgesetz, BGBl. Nr. 218/1975, nachweislich berechtigt sind oder die Vermittlung im Einvernehmen mit dem Arbeitsmarktservice erfolgt.
+(Anm.: Abs. 8 aufgehoben durch Art. 2 Z 1, BGBl. I Nr. 106/2022)
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40094340","since":"2008-01-01","amended_by":"BGBl. I Nr. 104/2007"} -->
