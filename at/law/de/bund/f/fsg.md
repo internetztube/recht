@@ -512,14 +512,14 @@ und auf Verlangen die entsprechenden Dokumente den gemäß § 35 Abs. 2 zuständ
 (5) Zum Zweck der Eintragung der in Abs. 2 genannten Daten in die Personenbindung gemäß § 4 Abs. 5 EGovG sowie zum Zweck des Nachweises deren Bestands in vereinfachter Form gemäß § 4 Abs. 6 EGovG sind diese der Stammzahlenregisterbehörde zugänglich zu machen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40203984","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 16","id":"NOR40245591","since":"2022-10-01","amended_by":"BGBl. I Nr. 121/2022"} -->
 
 **Führerscheinregister – Allgemeines**
 § 16. (1) Verfahren und Amtshandlungen nach diesem Bundesgesetz, die Administration des Sachverständigenwesens, zu leistende Vergütungen für die Fahrprüfung sowie die Erfassung der Fahrschulen, sachverständigen Ärzte und verkehrspsychologischen Untersuchungsstellen sind mittels automationsunterstützter Datenverarbeitung in Form des Führerscheinregisters durchzuführen. Das Führerscheinregister ist entsprechend den Vorschriften der Verordnung (EU) Nr. 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/45/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, (im Folgenden: DSGVO) und des Datenschutzgesetzes – DSG, BGBl. I Nr. 165/1999, durch das Bundesministerium für Verkehr, Innovation und Technologie bei der Bundesrechenzentrum GmbH zu führen. Verantwortlicher im Sinne des Art. 4 Z 7 DSGVO ist aufgrund Art. 10 Abs. 1 Z 9 B-VG das Bundesministerium für Verkehr, Innovation und Technologie, welches auch das Verfahrensverzeichnis gemäß Art. 30 DSGVO führt. Weiters
 - 1. ermitteln und verarbeiten die in § 16b Abs. 2 und 3 genannten Behörden in mittelbarer Bundesverwaltung die personenbezogenen Daten im Führerscheinregister im gesetzlichen Auftrag eigenverantwortlich und werden insoweit als Verantwortliche gemäß Art. 4 Z 7 DSGVO tätig;
 - 2. ist der Landeshauptmann für die in § 16b Abs. 3a und 4b genannten Verarbeitungsvorgänge als Verantwortlicher gemäß Art. 4 Z 7 DSGVO tätig.
 Die in § 16b Abs. 1, 1a und 4 genannten sonstigen Stellen ermitteln und verarbeiten die personenbezogenen Daten im Führerscheinregister als Auftragsverarbeiter für die in Z 1 genannten Behörden gemäß Art. 28 DSGVO.
-(2) Im Rahmen des Führerscheinregisters dürfen von den Behörden die in § 16a genannten personenbezogenen Daten der Parteien, Sachverständigen, Fahrschulen, Vereine von Kraftfahrzeugbesitzern, sofern sie im Kraftfahrbeirat vertreten sind, sachverständigen Ärzte, Amtsärzte und verkehrspsychologischen Untersuchungsstellen verarbeitet werden. Fahrschulen, Vereine von Kraftfahrzeugbesitzern, sofern sie im Kraftfahrbeirat vertreten sind, Aufsichtspersonen, Fahrprüfer und das den Führerschein herstellende Unternehmen haben die in § 16b ihnen zugewiesenen Daten auf elektronischem Weg in die für ihre Anforderungen eingeschränkten Bereiche des Führerscheinregisters einzutragen. Zu diesem Zweck ist von der Bundesrechenzentrum GmbH die Einrichtung dieser eingeschränkten Bereiche des Führerscheinregisters zur Verfügung zu stellen. Personenbezogene Daten der in § 16a Abs. 1 Z 10 bis 14 genannten Dritten dürfen nur verarbeitet werden, wenn deren Auswählbarkeit aus der Gesamtheit der gespeicherten Daten nicht vorgesehen ist.
+(2) Im Rahmen des Führerscheinregisters dürfen von den Behörden die in § 16a genannten personenbezogenen Daten der Parteien, Sachverständigen, Fahrschulen, Vereine von Kraftfahrzeugbesitzern, sofern sie im Kraftfahrbeirat vertreten sind, Schulen, die die theoretische Fahrprüfung für die Klasse AM abnehmen, sachverständigen Ärzte, Amtsärzte und verkehrspsychologischen Untersuchungsstellen verarbeitet werden. Fahrschulen, Vereine von Kraftfahrzeugbesitzern, sofern sie im Kraftfahrbeirat vertreten sind, Schulen, die die theoretische Fahrprüfung für die Klasse AM abnehmen, Aufsichtspersonen, Fahrprüfer und das den Führerschein herstellende Unternehmen haben die in § 16b ihnen zugewiesenen Daten auf elektronischem Weg in die für ihre Anforderungen eingeschränkten Bereiche des Führerscheinregisters einzutragen. Zu diesem Zweck ist von der Bundesrechenzentrum GmbH die Einrichtung dieser eingeschränkten Bereiche des Führerscheinregisters zur Verfügung zu stellen. Personenbezogene Daten der in § 16a Abs. 1 Z 10 bis 14 genannten Dritten dürfen nur verarbeitet werden, wenn deren Auswählbarkeit aus der Gesamtheit der gespeicherten Daten nicht vorgesehen ist.
 (3) Die Behörde hat Daten gemäß § 16a möglichst im Wege der Datenfernübertragung zu übermitteln an:
 - 1. Organe des Bundes (insbesondere das Bundesministerium für Verkehr, Innovation und Technologie), der Länder und der Gemeinden, soweit diese sie für die Wahrnehmung der ihnen gesetzlich übertragenen Aufgaben benötigen;
 - 2. Behörden anderer Staaten, sofern sich eine solche Verpflichtung aus diesem Bundesgesetz, aus unmittelbar anwendbarem Gemeinschaftsrecht oder anderen zwischenstaatlichen Abkommen ergibt.
@@ -528,7 +528,7 @@ Die in § 16b Abs. 1, 1a und 4 genannten sonstigen Stellen ermitteln und verarbe
 (5) Hat eine Person, die gemäß § 37 Abs. 3 Z 1 und 2, Abs. 4 Z 2 oder gemäß § 99 Abs. 1 bis 1b, Abs. 2 lit. a, c und d StVO 1960 bestraft wurde, ihren Wohnsitz nicht innerhalb des örtlichen Wirkungsbereiches der Behörde, die das Verwaltungsstrafverfahren durchgeführt hat, so hat die Strafbehörde erster Instanz die Wohnsitzbehörde von der rechtskräftigen Bestrafung zu verständigen.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR40172243","since":"2015-10-01","amended_by":"BGBl. I Nr. 74/2015"} -->
+<!-- {"label":"§ 16a","id":"NOR40245592","since":"2022-10-01","amended_by":"BGBl. I Nr. 121/2022"} -->
 
 **Führerscheinregister – Gespeicherte Daten**
 § 16a. (1) Zum Zwecke der Erteilung oder Ausdehnung der Lenkberechtigung oder zur Durchführung sonstiger behördlicher Verfahren sind folgende Daten zu verarbeiten:
@@ -636,15 +636,15 @@ Die in § 16b Abs. 1, 1a und 4 genannten sonstigen Stellen ermitteln und verarbe
   - d) den Umfang der Fahrschulbewilligung;
   - e) Namen und Vornamen der Bediensteten der Fahrschule, die berechtigt sind, auf die Daten des Führerscheinregisters zuzugreifen
   - f) Namen, Vornamen und Geburtsdatum der Fahrlehrer und Fahrschullehrer, die Fahrzeugklassen für die sie berechtigt sind die Ausbildung vorzunehmen sowie die Gültigkeitsdauer dieser Berechtigung;
-- 13a. Daten der in § 16 Abs. 2 genannten Vereine von Kraftfahrzeugbesitzern, die im örtlichen Wirkungsbereich der Behörde ihren Sitz haben:
+- 13a. Daten der in § 16 Abs. 2 genannten Vereine von Kraftfahrzeugbesitzern und Schulen, die im örtlichen Wirkungsbereich der Behörde ihren Sitz haben:
   - a) Namen der einzelnen Ausbildungsstellen sowie die Namen des jeweiligen Leiters,
   - b) die Adresse der Ausbildungsstellen,
-  - c) Namen und Vornamen der Bediensteten des Vereines, die berechtigt sind, auf die Daten des Führerscheinregisters zuzugreifen,
+  - c) Namen und Vornamen der Bediensteten des Vereines oder der Schule, die berechtigt sind, auf die Daten des Führerscheinregisters zuzugreifen,
 - 14. Namen der für Nachschulungen ermächtigten Einrichtungen.
 (2) Daten über Mopedausweise sind bis zur Mitteilung über das Ableben des Besitzers des Mopedausweises längstens aber 100 Jahre nach der erstmaligen Ausstellung des Mopedausweises aufzubewahren.
 
 ## § 16b
-<!-- {"label":"§ 16b","id":"NOR40216163","since":"2019-08-01","amended_by":"BGBl. I Nr. 76/2019"} -->
+<!-- {"label":"§ 16b","id":"NOR40245598","since":"2022-10-01","amended_by":"BGBl. I Nr. 121/2022"} -->
 
 **Verarbeitung der Daten des Führerscheinregisters**
 § 16b. (1) Die Fahrschule darf in die in § 16a Abs. 1 Z 1 lit. a bis i, l, m und Z 2 lit. a, b, c (soweit es das Ergebnis der Verkehrszuverlässigkeitsprüfung betrifft), d, e (soweit es das Ergebnis der Untersuchung betrifft), f (jedoch nicht den Grund für die Befristung, Beschränkung oder Auflage), g bis k und Z 3 lit. a bis e und l bis n genannten Daten Einsicht nehmen. Sofern die Lenkberechtigung aufgrund des ärztlichen Gutachtens durch Zahlencodes einzuschränken ist, dürfen diese Zahlencodes ausschließlich für die Erstellung des vorläufigen Führerscheines in nicht verbalisierter Form abgerufen werden. Die Fahrschule hat folgende Daten elektronisch zu erfassen und im Wege der Datenfernübertragung dem Führerscheinregister zu übermitteln:
@@ -653,7 +653,7 @@ Die in § 16b Abs. 1, 1a und 4 genannten sonstigen Stellen ermitteln und verarbe
 - 3. § 16a Abs. 1 Z 3 lit. m und n.
 - 4. § 16a Abs. 1 Z 6, soweit es den Antrag auf Erteilung der Bewilligung von Übungsfahrten (§ 122 KFG 1967) und Ausbildungsfahrten (§ 19) betrifft.
 Bei den in § 16a erster Satz genannten Verfahren hat die Fahrschule eine Anfrage an das Zentrale Melderegister durchzuführen. Diese ist von Gebühren befreit.
-(1a) Der Verein von Kraftfahrzeugbesitzern, sofern er im Kraftfahrbeirat vertreten ist, darf – soweit es für die Erteilung der Lenkberechtigung für die Klasse AM erforderlich ist – in die in § 16a Abs. 1 Z 1 lit. a bis i, l, m und Z 2 lit. a, b, c (soweit es das Ergebnis der Verkehrszuverlässigkeitsprüfung betrifft), e (soweit es das Ergebnis der Untersuchung betrifft), f (jedoch nicht den Grund für die Befristung, Beschränkung oder Auflage), g, h und Z 3 lit. a bis e und l bis n genannten Daten Einsicht nehmen. Der Verein hat folgende Daten elektronisch zu erfassen und im Wege der Datenfernübertragung dem Führerscheinregister zu übermitteln:
+(1a) Der Verein von Kraftfahrzeugbesitzern, sofern er im Kraftfahrbeirat vertreten ist sowie die Schule, dürfen – soweit es für die Erteilung der Lenkberechtigung für die Klasse AM erforderlich ist – in die in § 16a Abs. 1 Z 1 lit. a bis i, l, m und Z 2 lit. a, b, c (soweit es das Ergebnis der Verkehrszuverlässigkeitsprüfung betrifft), e (soweit es das Ergebnis der Untersuchung betrifft), f (jedoch nicht den Grund für die Befristung, Beschränkung oder Auflage), g, h und Z 3 lit. a bis e und l bis n genannten Daten Einsicht nehmen. Der Verein hat folgende Daten elektronisch zu erfassen und im Wege der Datenfernübertragung dem Führerscheinregister zu übermitteln:
 - 1. § 16a Abs. 1 Z 1 lit. a bis i, l und m,
 - 2. § 16a Abs. 1 Z 2 lit. a, b und h soweit es die Lenkberechtigung für die Klasse AM betrifft,
 - 3. § 16a Abs. 1 Z 3 lit. m und n.
