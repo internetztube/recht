@@ -686,7 +686,7 @@ Die Auflösung gemäß Z 1 kann nur über Antrag der Verpächterin oder des Verp
 Ist die Eigentümerin oder der Eigentümer eines unverpachteten Eigenjagdgebietes von der Erlangung einer Jagdkarte ausgeschlossen (§ 64), eine juristische Person, oder steht das Eigenjagdrecht einer Mehrheit von Personen zu, so ist eine Jagdverwalterin oder ein Jagdverwalter, die oder der den Erfordernissen des § 44 Abs. 3 entspricht, zu bestellen und der Bezirksverwaltungsbehörde namhaft zu machen. Kommt die oder der Eigenjagdberechtigte dieser Verpflichtung binnen einer kalendermäßig festzusetzenden Frist nicht nach, so hat die Bezirksverwaltungsbehörde ihr oder ihm den Auftrag zu erteilen, das Eigenjagdgebiet innerhalb einer zu bestimmenden weiteren Frist zu verpachten (§ 58) und, wenn sie oder er diesem Auftrag nicht entspricht, ein Jagdschutzorgan für Rechnung der oder des Eigenjagdberechtigten zur Verwaltung des Eigenjagdgebietes zu bestellen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"LBG40018948","since":"2017-05-01"} -->
+<!-- {"label":"§ 60","id":"LBG40024660","since":"2022-10-01","amended_by":"LGBl. Nr. 31/2022"} -->
 
 **VI. Hauptstück**
 **Erlangung der Berechtigung zum Jagen**
@@ -696,7 +696,7 @@ Ist die Eigentümerin oder der Eigentümer eines unverpachteten Eigenjagdgebiete
 **§ 60**
 **Voraussetzungen für das Jagen**
 (1) Wer jagt, hat
-- 1. eine auf seinen Namen lautende, mit Lichtbild versehene gültige burgenländische Jagdkarte oder
+- 1. eine auf seinen Namen lautende, mit Lichtbild versehene gültige burgenländische Jagdkarte oder vorläufige Jagdkarte oder
 - 2. eine burgenländische Jagdgastkarte in Verbindung mit einer gültigen Jagdkarte eines anderen Bundeslandes oder eines anderen EU-Mitgliedstaates oder EWR-Vertragsstaates oder der Schweizerischen Eidgenossenschaft oder
 - 3. eine burgenländische Jagdgastkarte in Verbindung mit einem beglaubigt übersetztem Nachweis über die Jagdberechtigung in seinem Wohnsitzstaat, sofern es sich um ausländische Staatsangehörige mit ausschließlichem Wohnsitz in nicht in Z 1 und 2 genannten Ländern handelt,
 mit sich zu führen und diese auf Verlangen dem Jagdschutzorgan oder den Organen des öffentlichen Sicherheitsdienstes vorzuweisen.
@@ -705,7 +705,7 @@ mit sich zu führen und diese auf Verlangen dem Jagdschutzorgan oder den Organen
 (4) Jagdpächterinnen und Jagdpächter und Eigenjagdberechtigte, die das Eigenjagdgebiet nicht verpachtet und keine Jagdverwalterin oder keinen Jagdverwalter im Sinne des § 59 bestellt haben, haben sich innerhalb von zwei Monaten nach Beginn des Jagdjahres eine Jagdkarte zu lösen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"LBG40023463","since":"2021-10-01","amended_by":"LGBl. Nr. 8/2021"} -->
+<!-- {"label":"§ 61","id":"LBG40024661","since":"2022-10-01","amended_by":"LGBl. Nr. 31/2022"} -->
 
 **§ 61**
 **Jagdkarte**
@@ -717,7 +717,7 @@ mit sich zu führen und diese auf Verlangen dem Jagdschutzorgan oder den Organen
 (4) Bei erstmaliger Bewerbung um eine Jagdkarte hat die Bewerberin oder der Bewerber den Nachweis der jagdlichen Eignung durch die erfolgreiche Ablegung einer Prüfung vor einer bei der Bezirksverwaltungsbehörde einzurichtenden Prüfungskommission zu erbringen (Jagdprüfung).
 (5) Der Nachweis der jagdlichen Eignung gilt auch als erbracht, wenn die Bewerberin oder der Bewerber im Besitze einer gültigen Jagdkarte für ein anderes Bundesland ist. Erfolgreich abgelegte Prüfungen an der Universität für Bodenkultur oder der erfolgreiche Abschluss einer öffentlichen oder mit Öffentlichkeitsrecht ausgestatteten Schule ersetzen die Jagdprüfung voll oder zum Teil, wenn die Landesregierung durch Verordnung feststellt, dass diese Prüfungen auf Grund der Studien(Lehr)pläne den in § 63 angeführten Prüfungsstoff voll oder zum Teil umfassen.
 (6) Von Staatsangehörigen aus EU-Mitgliedstaaten oder EWR-Vertragsstaaten oder der Schweizerischen Eidgenossenschaft kann der Nachweis der jagdlichen Eignung auch durch Vorlage eines Nachweises (in beglaubigter Übersetzung) erbracht werden, der zur Jagdausübung in seinem Wohnsitzstaat berechtigt. Von österreichischen Staatsbürgerinnen und Staatsbürgern, die einen Wohnsitz ausschließlich in einem solchen Staat haben, kann der Nachweis der jagdlichen Eignung auch durch Vorlage eines Nachweises (in beglaubigter Übersetzung) erbracht werden, der zur Jagdausübung im Staat ihres Wohnsitzes berechtigt. Für die übrigen Staatsangehörigen gilt der Nachweis der jagdlichen Eignung erbracht, wenn sie in den letzten 20 Jahren wenigstens einmal im Besitz einer gültigen Jagdkarte eines Staates waren, in dem vor Ausstellung der ersten Jagdkarte die erfolgreiche Ablegung einer gleichartigen jagdlichen Eignungsprüfung vorgeschrieben ist. Als gleichartig ist eine jagdliche Eignungsprüfung anzusehen, wenn sie im Wesentlichen die Prüfungsthemen des § 63 Abs. 4 beinhaltet.
-(7) Die Bezirksverwaltungsbehörde hat eine Jagdkarte auszustellen, wenn die Voraussetzungen des Abs. 3 vorliegen und die Jagdkartenwerberin oder der Jagdkartenwerber die Entrichtung der Jagdkartenabgabe und den Bestand einer Jagdhaftpflichtversicherung nachweist. Zur Ausstellung der Jagdkarte ist jene Bezirksverwaltungsbehörde zuständig, in deren Bereich die Antragstellerin oder der Antragsteller den Hauptwohnsitz hat. Hat die Antragstellerin oder der Antragsteller den Hauptwohnsitz außerhalb des Burgenlandes, so kann der Antrag bei jeder Bezirksverwaltungsbehörde des Burgenlandes eingebracht werden.
+(7) Die Bezirksverwaltungsbehörde hat eine Jagdkarte auszustellen, wenn die Voraussetzungen des Abs. 3 vorliegen und die Jagdkartenwerberin oder der Jagdkartenwerber die Entrichtung der Jagdkartenabgabe und den Bestand einer Jagdhaftpflichtversicherung nachweist. Sind die Voraussetzungen für die Ausstellung einer Jagdkarte erfüllt, hat die Bezirksverwaltungsbehörde eine vorläufige Jagdkarte auszustellen, die bis zur Zustellung der Jagdkarte, längstens aber auf die Dauer von 42 Tagen, gilt. Bei Vorliegen von wichtigen Gründen kann diese Frist um weitere 42 Tage verlängert werden. Die vorläufige Jagdkarte ist für die Dauer ihrer Gültigkeit der Jagdkarte in allen Rechten und Pflichten gleichgestellt. Zur Ausstellung der Jagdkarte ist jene Bezirksverwaltungsbehörde zuständig, in deren Bereich die Antragstellerin oder der Antragsteller den Hauptwohnsitz hat. Hat die Antragstellerin oder der Antragsteller den Hauptwohnsitz außerhalb des Burgenlandes, so kann der Antrag bei jeder Bezirksverwaltungsbehörde des Burgenlandes eingebracht werden.
 (8) Der Verlust einer Jagdkarte ist unverzüglich der Bezirksverwaltungsbehörde anzuzeigen, die die Jagdkarte ausgestellt hat. Die Behörde hat die Jagdkarte für ungültig zu erklären. Die Kosten sind von der Verlustträgerin oder dem Verlustträger einzubringen.
 (9) Eine Jagdkarte wird auch dann ungültig, wenn die behördlichen Eintragungen, Unterschriften oder Stempel unkenntlich geworden sind, das Lichtbild fehlt oder die Inhaberin oder den Inhaber nicht mehr einwandfrei erkennen lässt.
 
@@ -802,20 +802,20 @@ Wenn Umstände, derentwegen die Ausstellung einer Jagdkarte zu verweigern ist, e
 (6) Für die Ausstellung der Jagderlaubnisscheine sind einheitliche, fortlaufend nummerierte Vordrucke zu verwenden (§ 69).
 
 ## § 67
-<!-- {"label":"§ 67","id":"LBG40023394","since":"2021-02-27","amended_by":"LGBl. Nr. 8/2021"} -->
+<!-- {"label":"§ 67","id":"LBG40024662","since":"2022-10-01","amended_by":"LGBl. Nr. 31/2022"} -->
 
 **2. Abschnitt**
 **Beizjagd**
 **§ 67**
 **Voraussetzungen für die Beizjagd**
 (1) Die Jagd mit Greifvögeln (Beizjagd) darf nur ausgeübt werden, wenn eine solche Berechtigung in der Jagdkarte vermerkt ist.
-(2) Voraussetzung für das Anbringen des Vermerkes gemäß Abs. 1 ist die Eignung zu dieser Jagd. Diese ist bei der erstmaligen Bewerbung um den Vermerk durch Ablegen einer Prüfung vor einer beim Amt der Burgenländischen Landesregierung einzurichtenden Prüfungskommission nachzuweisen. Diese Prüfungskommission besteht aus einer oder einem rechtskundigen Bediensteten des Amtes der Burgenländischen Landesregierung als Vorsitz und aus je einer oder einem Sachverständigen auf dem Gebiet der Beizjagd und des Naturschutzes. Die Bestellung der Mitglieder und Ersatzmitglieder erfolgt durch die Landesregierung auf die Dauer von fünf Jahren.
+(2) Voraussetzung für den Vermerk gemäß Abs. 1 ist die Eignung zu dieser Jagd. Diese ist bei der erstmaligen Bewerbung um den Vermerk durch Ablegen einer Prüfung vor einer beim Amt der Burgenländischen Landesregierung einzurichtenden Prüfungskommission nachzuweisen. Diese Prüfungskommission besteht aus einer oder einem rechtskundigen Bediensteten des Amtes der Burgenländischen Landesregierung als Vorsitz und aus je einer oder einem Sachverständigen auf dem Gebiet der Beizjagd und des Naturschutzes. Die Bestellung der Mitglieder und Ersatzmitglieder erfolgt durch die Landesregierung auf die Dauer von fünf Jahren.
 (3) Die Landesregierung hat durch Verordnung die näheren Bestimmungen über die Prüfung zu regeln, und zwar
 - 1. den Prüfungsstoff, der die geschichtliche Entwicklung der Beizjagd, die Greifvogelkunde und den Greifvogelschutz sowie die Kenntnis über Halten, Pflege und Abtragen von Beizvögeln zu umfassen hat;
 - 2. die Ausschreibung der Prüfungstermine, die Durchführung der Prüfung, die Qualifikation und das auszustellende Prüfungszeugnis und
 - 3. die Höhe der Prüfungsgebühr und der Aufwandsentschädigung für die Prüferinnen und Prüfer.
 (4) Die Wiederholung der Prüfung ist frühestens nach drei Monaten und zwar nur dreimal zulässig.
-(5) Für das Anbringen des Vermerkes gemäß Abs. 1 gilt § 61 Abs. 7 sinngemäß. Der Vermerk ist zu streichen, wenn die Eignung zur Beizjagd nicht mehr vorliegt.
+(5) Für die Eintragung des Vermerkes gemäß Abs. 1 gilt § 61 Abs. 7 sinngemäß. Der Vermerk ist zu streichen, wenn die Eignung zur Beizjagd nicht mehr vorliegt.
 (6) Für den Nachweis der Eignung zur Beizjagd gelten die Voraussetzungen des § 61 Abs. 5 und 6 sinngemäß.
 
 ## § 68
@@ -833,11 +833,11 @@ Wenn Umstände, derentwegen die Ausstellung einer Jagdkarte zu verweigern ist, e
 (2) Die Jagdkartenabgabe ist vom Amt der Burgenländischen Landesregierung oder einer von ihr ermächtigten Stelle einzuheben. Zu diesem Zweck hat das Amt der Burgenländischen Landesregierung oder die von ihr ermächtigte Stelle den Inhaberinnen und Inhabern einer gültigen Jagdkarte vor Ablauf des Jagdjahres eine Zahlungserinnerung zuzusenden.
 
 ## § 69
-<!-- {"label":"§ 69","id":"LBG40018957","since":"2017-05-01"} -->
+<!-- {"label":"§ 69","id":"LBG40024663","since":"2022-10-01","amended_by":"LGBl. Nr. 31/2022"} -->
 
 **§ 69**
 **Jagdkartenvordrucke**
-Die Landesregierung hat Form und Inhalt der zu verwendenden Vordrucke für die Jagdkarten, Jagdgastkarten und Jagderlaubnisscheine mit Verordnung zu regeln.
+Die Landesregierung hat Form und Inhalt der zu verwendenden Vordrucke für die vorläufigen Jagdkarten, Jagdkarten, Jagdgastkarten und Jagderlaubnisscheine mit Verordnung zu regeln.
 
 ## § 70
 <!-- {"label":"§ 70","id":"LBG40018958","since":"2017-05-01"} -->
@@ -882,27 +882,27 @@ Die Landesregierung hat Form und Inhalt der zu verwendenden Vordrucke für die J
 - 2. denen wegen einer anderen strafbaren Handlung die Jagdkarte verweigert oder entzogen wurde, für die Dauer von drei Jahren nach Erlangen oder Wiedererlangen der Voraussetzungen für die Ausstellung einer Jagdkarte.
 
 ## § 73
-<!-- {"label":"§ 73","id":"LBG40018961","since":"2017-05-01"} -->
+<!-- {"label":"§ 73","id":"LBG40024664","since":"2022-10-01","amended_by":"LGBl. Nr. 31/2022"} -->
 
 **§ 73**
 **Bestätigung und Angelobung der Jagdschutzorgane**
 (1) Die Jagdausübungsberechtigten sind verpflichtet, der Bezirksverwaltungsbehörde, in deren Bereich das Jagdgebiet oder ein Teil davon liegt, Name, Geburtsdatum, Anschrift und eine allenfalls vereinbarte Entschädigung der bestellten Jagdschutzorgane, das Gebiet, in dem der Jagdschutzdienst ausgeübt werden soll, und die Art der Ausübung des Jagdschutzdienstes (§ 71 Abs. 1) schriftlich mitzuteilen.
 (2) Die Bestellung eines Jagdschutzorganes bedarf der Bestätigung der Bezirksverwaltungsbehörde und kann längstens für die Dauer einer Jagdperiode erfolgen. Unbeschadet der Voraussetzungen der §§ 71 und 72 ist die Bestellung von Jagdschutzorganen nur dann zu bestätigen, wenn diese Gewähr dafür bieten, dass sie in dem Jagdgebiet, für das sie bestellt wurden, den Jagdschutz ausreichend ausüben werden. Hat das Jagdschutzorgan nicht im Jagdbezirk des Burgenlandes, in dem das betreffende Jagdgebiet gelegen ist oder in einem angrenzenden Jagdbezirk ihren oder seinen gewöhnlichen Aufenthalt, kann diese Person nicht zum Jagdschutzorgan für dieses Jagdgebiet bestellt werden. Auch ist auf Verlangen der Bezirksverwaltungsbehörde vor der Bestellung ein amtsärztliches Zeugnis über die körperliche und geistige Zuverlässigkeit vorzulegen. Ohne Anrechnung auf den Stand der nach § 71 Abs. 2 erforderlichen Anzahl können zusätzliche Jagdschutzorgane, höchstens jedoch die doppelte Anzahl, bestellt und bestätigt werden, auch wenn sie nicht ständig den Jagdschutz ausüben können.
-(3) Das bestätigte Jagdschutzorgan ist von der Bezirksverwaltungsbehörde auf die gewissenhafte Erfüllung seiner Pflichten anzugeloben. Nach der Angelobung ist ihm von der Bezirksverwaltungsbehörde ein Dienstausweis, aus dem seine Identität und seine Eigenschaft als Jagdschutzorgan hervorgehen, auszustellen sowie ein Dienstabzeichen gegen Kostenersatz auszufolgen. In dem Dienstausweis ist auch anzuführen, für welches Gebiet das Jagdschutzorgan bestellt wurde und dass es berechtigt ist, das Dienstabzeichen zu tragen.
-(4) Das Dienstabzeichen hat das Landeswappen und einen Hinweis auf die Eigenschaft der Trägerin oder des Trägers zu enthalten. Die Landesregierung hat die näheren Bestimmungen über den Dienstausweis, das Dienstabzeichen und die Angelobungsformel durch Verordnung zu erlassen.
-(5) Die bestätigten und angelobten Jagdschutzorgane sind verpflichtet, bei Ausübung ihres Dienstes das Dienstabzeichen sichtbar zu tragen und ihren Dienstausweis mit sich zu führen. Der Dienstausweis ist auf Verlangen - bei Gefahr im Verzug erst nach deren Beseitigung - vorzuweisen.
+(3) Das bestätigte Jagdschutzorgan ist von der Bezirksverwaltungsbehörde auf die gewissenhafte Erfüllung seiner Pflichten anzugeloben. Nach der Angelobung ist auf ihrer oder seiner Jagdkarte diese Bestätigung als Jagdschutzorgan zu vermerken, sowie ein Dienstabzeichen gegen Kostenersatz auszufolgen. In dem Dienstausweis ist auch anzuführen, für welches Gebiet das Jagdschutzorgan bestellt wurde und dass es berechtigt ist, das Dienstabzeichen zu tragen.
+(4) Die Landesregierung hat die näheren Bestimmungen über das Dienstabzeichen und die Angelobungsformel durch Verordnung zu regeln.
+(5) Die bestätigten und angelobten Jagdschutzorgane sind verpflichtet, bei Ausübung ihres Dienstes das Dienstabzeichen sichtbar zu tragen und die Jagdkarte mit sich zu führen. Auf Verlangen, bei Gefahr in Verzug erst nach deren Beseitigung, hat sich das Jagdschutzorgan entsprechend auszuweisen.
 (6) Die Bezirksverwaltungsbehörde hat für alle von ihr bestätigten und angelobten Jagdschutzorgane einen Vormerk zu führen. Die Jagdausübungsberechtigten sind verpflichtet, jede Änderung im Stand ihrer Jagdschutzorgane der zuständigen Bezirksverwaltungsbehörde unverzüglich schriftlich zur Kenntnis zu bringen.
 (7) Jagdschutzorgane müssen während des gesamten Jagdjahres im Besitze einer Jagdkarte sein.
 
 ## § 74
-<!-- {"label":"§ 74","id":"LBG40023396","since":"2021-02-27","amended_by":"LGBl. Nr. 8/2021"} -->
+<!-- {"label":"§ 74","id":"LBG40024665","since":"2022-10-01","amended_by":"LGBl. Nr. 31/2022"} -->
 
 **§ 74**
 **Widerruf der Bestätigung als Jagdschutzorgan**
 (1) Wenn Umstände, derentwegen die Bestätigung gemäß § 72 zu verweigern gewesen wäre, nachträglich eintreten oder der Behörde bekannt werden oder mangels gewöhnlichen Aufenthalts des Jagdschutzorganes im Jagdbezirk den Tätigkeiten eines Jagdschutzorganes gemäß § 70 nicht nachkommt, hat die Behörde die Bestätigung zu widerrufen. Ebenso ist die Bestätigung zu widerrufen, wenn das Jagdschutzorgan nicht die Teilnahme an einem Weiterbildungskurs im Ausmaß von vier Stunden innerhalb der ersten drei Kalenderjahre nach ihrer oder seiner Bestellung nachweisen kann. Der Nachweis ist vom Jagdschutzorgan rechtzeitig der Bezirksverwaltungsbehörde vorzulegen. Die Landesregierung hat mit Verordnung die Abhaltung und den Inhalt der Weiterbildungskurse zu regeln.
 (2) In begründeten Fällen kann das Jagdschutzorgan auch auf Antrag der oder des Jagdausübungsberechtigten und nach Anhörung des Jagdschutzorganes durch die Bezirksverwaltungsbehörde abberufen werden.
 (3) Ein Jagdschutzorgan kann ohne Bekanntgabe von Gründen den Widerruf seiner Bestellung bei der Bezirksverwaltungsbehörde beantragen. Die Bezirksverwaltungsbehörde hat sodann die Bestellung zu widerrufen und die oder den Jagdausübungsberechtigten des Jagdrevieres, in dem das Jagdschutzorgan tätig war, in Kenntnis zu setzen und auf § 71 Abs. 2 hinzuweisen.
-(4) Bei jeglicher Beendigung der Tätigkeit des Jagdschutzorganes sind der Dienstausweis sowie die Dienstabzeichen unverzüglich der Bezirksverwaltungsbehörde vorzulegen.
+(4) Bei jeglicher Beendigung der Tätigkeit des Jagdschutzorganes ist der Vermerk der Bestellung auf der Jagdkarte durch die Bezirksverwaltungsbehörde zu löschen. Das Dienstabzeichen ist vom Jagdschutzorgan unverzüglich der Bezirksverwaltungsbehörde vorzulegen.
 
 ## § 75
 <!-- {"label":"§ 75","id":"LBG40023397","since":"2021-02-27","amended_by":"LGBl. Nr. 8/2021"} -->
@@ -2142,7 +2142,7 @@ Die zur Leistung der Jagdabgabe Verpflichteten haben dem Amt der Burgenländisch
 - 3. § 3 Abs. 10 mit 1. Jänner 2023.
 
 ## § 171
-<!-- {"label":"§ 171","id":"LBG40024529","since":"2022-03-02","amended_by":"LGBl. Nr. 13/2022"} -->
+<!-- {"label":"§ 171","id":"LBG40024667","since":"2022-10-01","amended_by":"LGBl. Nr. 31/2022"} -->
 
 **§ 171**
 **Funktionsperioden, Bescheide, Verfahren**
@@ -2159,3 +2159,4 @@ Die zur Leistung der Jagdabgabe Verpflichteten haben dem Amt der Burgenländisch
 (11) Die Körperschaft öffentlichen Rechts Burgenländischer Landesjagdverband endet am 31. Dezember 2022. Die Organe des Burgenländischen Landesjagdverbandes haben bis zu diesem Datum sämtliche laufende Geschäfte zu beenden. Bei Geschäften, bei denen eine pönalfreie ordentliche oder außerordentliche Beendigung nicht möglich ist, ist zudem eine aufsichtsbehördliche Bewilligung einzuholen. Darüber hinaus dürfen mit Inkrafttreten dieser Bestimmung keine Rechtsgeschäfte eingegangen werden, die den Burgenländischen Landesjagdverband über den 31. Dezember 2022 hinaus verpflichten. Auf Verlangen sind der Aufsichtsbehörde sämtliche Unterlagen über bestehende Rechtsgeschäfte vorzulegen.
 (12) Von der in § 50 Abs. 4 und 6 vorgesehenen Vierwochenfrist kann bei Vorliegen außergewöhnlicher, länger dauernder Umstände, welche die Durchführung aus Interesse des Schutzes der Gesundheit der Mitglieder erschweren (COVID-19-Pandemie), abgesehen werden und die Auflage der Liste gemäß § 50 Abs. 4 sowie der Beschluss nach § 50 Abs. 6 beim Wegfall des Hinderungsgrundes umgehend nachgeholt werden.
 (13) Von der alljährlichen Einberufung des Landesjagdtages gemäß § 121 Abs. 5 und der Bezirksjagdtage gemäß § 126 Abs. 3 kann auf Grund der anhaltenden COVID-19-Pandemie im Jahr 2022 abgesehen werden. Die Bestellung der Wahlkommission gemäß § 133 Abs. 1, die Wahl der Delegierten und der Bezirksjägermeisterin oder des Bezirksjägermeisters gemäß § 127 Abs. 1 sowie der Organe des Burgenländischen Landesjagdverbandes gemäß § 121 Abs. 2 wird im Jahr 2022 ausgesetzt. Die mit Inkrafttreten dieser Bestimmung bestellten Wahlkommissionsmitglieder, gewählten Delegierten, die gewählten Bezirksjägermeisterinnen und gewählten Bezirksjägermeister sowie die Organe des Burgenländischen Landesjagdverbandes gemäß § 120 haben ihre Funktion bis zum 31. Dezember 2022 wahrzunehmen.
+(14) Jagdkarten, Vermerke der Beizjagdprüfung und die Dienstausweise der Jagdschutzorgane, die vor Inkrafttreten dieses Gesetzes, LGBl. Nr. 31/2022, ausgestellt wurden, behalten ihre Gültigkeit. Sofern jedoch eine Jagdkarte nach diesem Gesetz beantragt wird, ist die bisherige Jagdkarte zu entwerten oder der Behörde zu retournieren. Erfolgen Änderungen bei der Bestellung von Jagdschutzorganen, sind diese Änderungen auf der Jagdkarte gemäß § 73 Abs. 3 einzutragen.
