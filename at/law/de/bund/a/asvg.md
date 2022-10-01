@@ -2518,7 +2518,7 @@ Alle personenbezogenen Daten sind vor der Übermittlung an die Bundesgesundheits
 (2) Der Anspruch auf Kostenersatz gemäß § 131 Abs. 1 und 3 sowie auf Pflegekostenzuschuß gemäß § 150 steht nach dem Tode eines Versicherten den im Abs. 1 genannten Personen bzw. denjenigen Personen zu, die die Kosten an Stelle des Versicherten getragen haben.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR40174294","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
+<!-- {"label":"§ 108","id":"NOR40248131","since":"2022-10-01","amended_by":"BGBl. I Nr. 174/2022"} -->
 
 **Abschnitt VIa**
 **Aufwertung und Anpassung in der Sozialversicherung**
@@ -2527,18 +2527,16 @@ Alle personenbezogenen Daten sind vor der Übermittlung an die Bundesgesundheits
 (2) Aufwertungszahl (Anm. 1): Die Aufwertungszahl beruht auf der Veränderung der durchschnittlichen Beitragsgrundlage in der gesetzlichen Pensionsversicherung vom jeweils drittvorangegangenen Kalenderjahr zum jeweils zweitvorangegangenen Kalenderjahr. Die Aufwertungszahl ist, soweit im Einzelnen nichts anderes angeordnet wird, für die Erhöhung der Höchstbeitragsgrundlage und der festen Beträge, die der Beitragsberechnung dienen, heranzuziehen.
 (3) Höchstbeitragsgrundlage: Im Jahr 2016 beläuft sich die Höchstbeitragsgrundlage für den Kalendertag auf 155 Euro (Anm. 2), vervielfacht mit der Aufwertungszahl für das Jahr 2016 und zuzüglich von 3 Euro. Für jedes Folgekalenderjahr ergibt sich die Höchstbeitragsgrundlage aus der Vervielfachung der letztgültigen Höchstbeitragsgrundlage mit der Aufwertungszahl des jeweiligen Folgekalenderjahres. Die Höchstbeitragsgrundlage ist auf den vollen Eurobetrag zu runden.
 (4) Aufwertungsfaktoren (Anm. 1): Die Aufwertungsfaktoren eines Kalenderjahres errechnen sich durch Vervielfachung der zuletzt in Geltung gestandenen Aufwertungsfaktoren mit dem Anpassungsfaktor des Vorjahres. Sie sind auf drei Dezimalstellen zu runden. Der Reihe dieser Aufwertungsfaktoren ist der Anpassungsfaktor des Vorjahres als Aufwertungsfaktor für die Beitragsgrundlagen des zweitvorangegangenen Kalenderjahres anzufügen. Die Aufwertungsfaktoren sind für die Aufwertung von Beitragsgrundlagen, die zur Bildung der Bemessungsgrundlage verwendet werden, heranzuziehen.
-(5) Anpassungsfaktor: Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz hat jedes Jahr für das folgende Kalenderjahr den Anpassungsfaktor (§ 108f) bis spätestens 30. November eines jeden Jahres durch Verordnung festzusetzen. Die Verordnung ist der Bundesregierung zur Zustimmung vorzulegen. Der Anpassungsfaktor ist, soweit nichts anderes bestimmt wird, für die Erhöhung der Renten und Pensionen und der leistungsbezogenen festen Beträge in der Sozialversicherung heranzuziehen.
+(5) Anpassungsfaktor: Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz hat jedes Jahr für das folgende Kalenderjahr den Anpassungsfaktor (§ 108f) bis spätestens 31. Oktober eines jeden Jahres durch Verordnung festzusetzen. Die Verordnung ist der Bundesregierung zur Zustimmung vorzulegen. Der Anpassungsfaktor ist, soweit nichts anderes bestimmt wird, für die Erhöhung der Renten und Pensionen und der leistungsbezogenen festen Beträge in der Sozialversicherung heranzuziehen.
 (6) Anpassung und Aufwertung fester Beträge: Zur Vervielfachung mit der Aufwertungszahl oder mit dem Anpassungsfaktor ist der am 31. Dezember des vorangegangenen Jahres geltende feste Betrag heranzuziehen; wird jedoch der feste Betrag mit 1. Jänner eines Jahres in Geltung gesetzt, so ist dieser Betrag zur Vervielfachung heranzuziehen. Der vervielfachte Betrag ist auf Cent zu runden.
 (___________________
-Anm. 1: Aufwertungszahl und Aufwertungsfaktoren vgl. BGBl. II Nr. 417/2015, BGBl. II Nr. 391/2016, BGBl. II Nr. 339/2017, BGBl. II Nr. 329/2018, BGBl. II Nr. 348/2019, BGBl. II Nr. 576/2020 und BGBl. II Nr. 590/2021
+Anm. 1: Aufwertungszahl und Aufwertungsfaktoren vgl. BGBl. II Nr. 590/2021, BGBl. II Nr. 459/2022, BGBl. II Nr. 407/2023, BGBl. II Nr. 417/2024 und BGBl. II Nr. 263/2025
 Anm. 2: tägliche Höchstbeitragsgrundlage
-gemäß BGBl. II Nr. 417/2015 für 2016: 162,00 €
-gemäß BGBl. II Nr. 391/2016 für 2017:166,00 €
-gemäß BGBl. II Nr. 339/2017 für 2018: 171,00 €
-gemäß BGBl. II Nr. 329/2018 für 2019: 174,00 €
-gemäß BGBl. II Nr. 348/2019 für 2020: 179,00 €
-gemäß BGBl. II Nr. 576/2020 für 2021: 185,00 €
-gemäß BGBl. II Nr. 590/2021 für 2022: 189,00 €)
+gemäß BGBl. II Nr. 590/2021 für 2022: 189,00 €
+gemäß BGBl. II Nr. 459/2022 für 2023: 195,00 €
+gemäß BGBl. II Nr. 407/2023 für 2024: 202,00 €
+gemäß BGBl. II Nr. 417/2024 für 2025: 215,00 €
+gemäß BGBl. II Nr. 263/2025 für 2026: 231,00 €)
 
 ## § 108a
 <!-- {"label":"§ 108a","id":"NOR40114513","since":"2010-01-01","amended_by":"BGBl. I Nr. 147/2009"} -->
@@ -2643,11 +2641,18 @@ Liegt der Stichtag im November oder im Dezember des der Anpassung vorangegangene
 (4) An die Stelle des Betrages der Bemessungsgrundlage aus einem früheren Versicherungsfall tritt der Betrag, der sich aus der Vervielfachung dieser Bemessungsgrundlage mit dem Anpassungsfaktor ergibt, der auf die entzogene (erloschene) Pension im Falle ihrer Weitergewährung anzuwenden gewesen wäre. Sind in zeitlicher Folge mehrere Anpassungsfaktoren anzuwenden, ist die Vervielfachung in der Weise vorzunehmen, daß ihr jeweils der für das vorangegangene Jahr ermittelte Betrag zugrunde zu legen ist. Als Anpassungsfaktor für das Jahr 1990 ist das Produkt der Faktoren 1,030 und 1,010 heranzuziehen.
 (5) Abs. 4 gilt entsprechend bei der Anwendung des § 267.
 
+## § 108i
+<!-- {"label":"§ 108i","id":"NOR40248133","since":"2022-10-01","amended_by":"BGBl. I Nr. 174/2022"} -->
+
+**Anpassung von Kranken-, Rehabilitations- und Wiedereingliederungsgeld**
+§ 108i. (1) Mit Wirksamkeit ab 1. Jänner eines jeden Jahres ist die Bemessungsgrundlage für das Rehabilitationsgeld und das Wiedereingliederungsgeld für jene Personen, die zu diesem Zeitpunkt einen Anspruch auf eine solche Leistung haben, mit dem Anpassungsfaktor zu vervielfachen, sofern der Bemessungszeitraum im vorangegangenen Jahr liegt. Dies gilt auch für jene Personen, bei denen der Anspruch auf eine solche Leistung nach dem 1. Jänner entsteht, sofern der Bemessungszeitraum im vorangegangenen Jahr liegt.
+(2) Durch die Satzung kann die Anpassung nach Abs. 1 auch für das Krankengeld, ausgenommen jenes nach § 141 Abs. 5 dieses Bundesgesetzes und § 41 Abs. 1 AlVG, festgelegt werden.
+
 ## § 108k
-<!-- {"label":"§ 108k","id":"NOR12093585","since":"1993-07-01","amended_by":"BGBl. Nr. 335/1993"} -->
+<!-- {"label":"§ 108k","id":"NOR40248132","since":"2022-10-01","amended_by":"BGBl. I Nr. 174/2022"} -->
 
 **Anpassung der Leistungen von Amts wegen**
-§ 108k. Die Anpassung der Leistungen gemäß den Bestimmungen der §§ 108g und 108h ist von Amts wegen vorzunehmen.
+§ 108k. Die Anpassung der Leistungen gemäß den Bestimmungen der „§§ 108g bis 108i ist von Amts wegen vorzunehmen.
 
 ## § 108l
 <!-- {"label":"§ 108l","id":"NOR40021948","since":"2002-01-01","amended_by":"BGBl. I Nr. 67/2001"} -->
