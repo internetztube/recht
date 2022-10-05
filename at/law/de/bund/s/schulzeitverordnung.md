@@ -64,21 +64,25 @@ language_status: "official"
 § 5. Bei der Durchführung von Pflichtpraktika tritt an die Stelle der Unterrichtsstunde die Arbeitsstunde in der Dauer von 60 Minuten. Wenn an einem Tag Unterrichtsstunden und im Rahmen der Pflichtpraktika Arbeitsstunden vorgesehen sind, darf die Gesamtzeit von neun vollen Stunden nicht überschritten werden. Wenn es die Art des Pflichtpraktikums erfordert, kann es auch an einem der nach § 2 Abs. 4 des Schulzeitgesetzes 1985 schulfreien Tage stattfinden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40191922","since":"2017-04-01","amended_by":"BGBl. II Nr. 90/2017"} -->
+<!-- {"label":"§ 6","id":"NOR40247410","since":"2022-10-05","amended_by":"BGBl. II Nr. 368/2022"} -->
 
-**Sonderbestimmungen für die berufsbildenden mittleren und höheren Schulen für Berufstätige (ausgenommen als Schulen für Berufstätige geführte Kollegs und Lehrgänge an den Bildungsanstalten)**
+**Sonderbestimmungen für die berufsbildenden mittleren und höheren Schulen für Berufstätige (ausgenommen als Schulen für Berufstätige geführte Kollegs und Lehrgänge an den Bildungsanstalten sowie Bauhandwerkerschulen für Berufstätige)**
 § 6. (1) Für die berufsbildenden mittleren und höheren Schulen für Berufstätige ist zusätzlich zu den schulfreien Tagen des § 2 Abs. 4 des Schulzeitgesetzes 1985 der 23. Dezember schulfrei.
 (2) Der Unterrichtsbeginn ist von Montag bis Freitag unter Bedachtnahme auf den ortsüblichen Arbeitsschluß und eine für die Mehrzahl der Schüler allenfalls erforderliche Zufahrtszeit festzulegen. An Samstagen darf der Unterricht frühestens um 8 Uhr beginnen, sofern der Samstagvormittag für die Mehrzahl der Schüler arbeitsfrei ist; andernfalls darf der Unterricht erst nach dem ortsüblichen Arbeitsschluß unter Bedachtnahme auf eine entsprechende Mittagspause beginnen. Der Unterricht darf von Montag bis Freitag bis längstens 22 Uhr, an Samstagen bis längstens 18 Uhr dauern.
 (3) Eine Unterrichtsstunde hat 45 Minuten zu dauern.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40086999","since":"2007-04-03","amended_by":"BGBl. II Nr. 81/2007"} -->
+<!-- {"label":"§ 7","id":"NOR40247411","since":"2022-10-05","amended_by":"BGBl. II Nr. 368/2022"} -->
 
-**Sonderbestimmungen für die Bauhandwerkerschulen**
-§ 7. (1) Die Lehrgänge der Bauhandwerkerschulen haben mindestens 13 volle Unterrichtswochen zu umfassen. Sie beginnen frühestens am 15. November und enden spätestens am 6. April des jeweiligen Schuljahres. Die Festsetzung des Beginnes und der Dauer des Lehrganges erfolgt durch den Schulleiter. Schultage sind die innerhalb der Lehrgangsdauer liegenden Tage, soweit sie nicht nach § 2 Abs. 4 bis 7 des Schulzeitgesetzes 1985 schulfrei sind.
+**Sonderbestimmungen für die Bauhandwerkerschulen (einschließlich der Berufstätigenform)**
+§ 7. (1) Die Lehrgänge der Bauhandwerkerschulen haben mindestens 13 volle Unterrichtswochen zu umfassen. Sie beginnen frühestens am 15. November und enden spätestens am 6. April des jeweiligen Schuljahres. Die Festsetzung des Beginnes und der Dauer des Lehrganges – an Bauhandwerkerschulen für Berufstätige auch der Semester – erfolgt durch den Schulleiter.(Anm. 1) Schultage sind die innerhalb der Lehrgangsdauer liegenden Tage, soweit sie nicht nach § 2 Abs. 4 bis 8 des Schulzeitgesetzes 1985 schulfrei sind.(Anm. 2)
 (Anm.: Abs. 2 aufgehoben durch BGBl. II Nr. 81/2007)
 (Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 519/2004)
 (4) Für die in Abs. 1 genannten Schulen gelten die Bestimmungen des § 2 Abs. 2 Z 1 lit. b, Abs. 2a und Abs. 4 Z 5 des Schulzeitgesetzes 1985.
+(___________________
+Anm. 1: Art. 5 Z 3 der Novelle BGBl. II Nr. 368/2022 lautet: „In § 7 Abs. 1 zweiter Satz wird nach dem Wort „Lehrganges“ die Wendung „– an Bauhandwerkerschulen für Berufstätige auch der Semester –“ eingefügt.“ Gemeint ist wohl § 7 Abs. 1 dritter Satz.)
+(___________________
+Anm. 2: Art. 5 Z 4 der Novelle BGBl. II Nr. 368/2022 lautet: „In § 7 Abs. 1 dritter Satz wird das Zitat „§ 2 Abs. 4 bis 7“ durch das Zitat „§ 2 Abs. 4 bis 8“ ersetzt.“ Gemeint ist wohl § 7 Abs. 1 vierter Satz.)
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40186438","since":"2016-09-01","amended_by":"BGBl. II Nr. 223/2016"} -->
@@ -147,7 +151,7 @@ vor dem im Schulzeitgesetz 1985 geregelten Beginn der Hauptferien.
 § 11. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40238143","since":"2021-10-01","amended_by":"BGBl. II Nr. 415/2021"} -->
+<!-- {"label":"§ 12","id":"NOR40247412","since":"2022-10-05","amended_by":"BGBl. II Nr. 368/2022"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 12. (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
@@ -179,3 +183,4 @@ vor dem im Schulzeitgesetz 1985 geregelten Beginn der Hauptferien.
 § 10 Abs. 1 Z 2 tritt mit Ablauf des Tages der Kundmachung der genannten Verordnung außer Kraft.
 (11) § 1 Abs. 1 Z 11, § 9 Abs. 2 und § 9a samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 51/2021 treten mit 1. September 2021 in Kraft.
 (12) § 10 Abs. 1 Z 3 lit. a und Z 4 lit. a treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(13) Die Überschriften der §§ 6 und 7 sowie § 7 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 368/2022 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
