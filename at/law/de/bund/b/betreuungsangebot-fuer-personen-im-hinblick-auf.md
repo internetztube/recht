@@ -13,38 +13,37 @@ language_status: "official"
 # Betreuungsangebot für Personen im Hinblick auf Suchtgiftmissbrauch
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40234226","since":"2021-05-20","amended_by":"BGBl. II Nr. 224/2021"} -->
+<!-- {"label":"Art. 1","id":"NOR40247483","since":"2022-10-14","amended_by":"BGBl. II Nr. 379/2022"} -->
 
 - 1. im Burgenland:
 | Ambulantes Betreuungsangebot |
-| Psychosozialer Dienst Burgenland GmbH |
+| Soziale Dienste Burgenland GmbH |
 | Beratungszentrum und Suchtberatung Eisenstadt |
 | Franz Liszt Gasse 1/III |
 | 7000 Eisenstadt |
-| Psychosozialer Dienst Burgenland GmbH |
+| Soziale Dienste Burgenland GmbH |
 | Beratungszentrum und Suchtberatung Güssing |
 | Dammstraße 4 |
 | 7540 Güssing |
-| Psychosozialer Dienst Burgenland GmbH |
+| Soziale Dienste Burgenland GmbH |
 | Beratungszentrum und Suchtberatung Jennersdorf |
 | Hans Ponstingl Gasse 11/2-3 |
 | 8380 Jennersdorf |
-| Psychosozialer Dienst Burgenland GmbH |
+| Soziale Dienste Burgenland GmbH |
 | Beratungszentrum und Suchtberatung Mattersburg |
 | Angergasse 1 |
 | 7210 Mattersburg |
-| Psychosozialer Dienst Burgenland GmbH |
+| Soziale Dienste Burgenland GmbH |
 | Beratungszentrum und Suchtberatung Neusiedl/See |
 | Kardinal Franz König Platz 1 |
 | 7100 Neusiedl/See |
-| Psychosozialer Dienst Burgenland GmbH |
+| Soziale Dienste Burgenland GmbH |
 | Beratungszentrum und Suchtberatung Oberwart |
 | Wienerstraße 40 |
 | 7400 Oberwart |
-| Psychosozialer Dienst Burgenland GmbH |
-| Sozialpsychiatrisches Ambulatorium und |
-| Suchtberatung Oberpullendorf |
-| Hauptstraße 56 |
+| Soziale Dienste Burgenland GmbH |
+| Sozialpsychiatrisches Ambulatorium und Suchtberatung Oberpullendorf |
+| Spitalstraße 32, Tor 1 |
 | 7350 Oberpullendorf |
 - 2. in Kärnten:
 | Ambulantes Betreuungsangebot |
@@ -53,22 +52,26 @@ language_status: "official"
 | Sankt-Peter-Straße 5 |
 | 9020 Klagenfurt am Wörthersee |
 | AVS – Arbeitsvereinigung der Sozialhilfe Kärntens |
-| Psychosoziales Beratungszentrum |
-| Fischlstraße 40 |
-| 9024 Klagenfurt am Wörthersee |
+| Ambulatorium für Drogenkranke und Drogenberatungsstelle Roots Villach |
+| Jakob-Ghon-Allee 4 |
+| 9500 Villach |
+| AVS – Arbeitsvereinigung der Sozialhilfe Kärntens |
+| Drogenberatungsstelle Völkermarkt |
+| Herzog-Bernhard-Platz 6 |
+| 9100 Völkermarkt |
 | AVS – Arbeitsvereinigung der Sozialhilfe Kärntens |
 | Psychosozialer Dienst |
 | Personalstraße 2 |
 | 9300 St. Veit/Glan |
 | AVS – Arbeitsvereinigung der Sozialhilfe Kärntens |
-| Roots Spittal/Drau |
+| Psychosoziales Beratungszentrum |
+| Fischlstraße 40 |
+| 9024 Klagenfurt am Wörthersee |
+| AVS – Arbeitsvereinigung der Sozialhilfe Kärntens |
+| Roots Drogenberatungsstelle Spittal |
 | Bahnhofstraße 6 |
 | 9800 Spittal/Drau |
-| AVS – Arbeitsvereinigung der Sozialhilfe Kärntens |
-| Roots Völkermarkt |
-| Herzog-Bernhard-Platz 6 |
-| 9100 Völkermarkt |
-| Beratungsstelle Viva |
+| Drogenberatung Viva |
 | Magistrat Klagenfurt |
 | Rudolfsbahngürtel 30 |
 | 9020 Klagenfurt am Wörthersee |
@@ -77,11 +80,6 @@ language_status: "official"
 | Cannabisambulatorium und Beratungsstelle |
 | Pischeldorferstraße 7 |
 | 9020 Klagenfurt am Wörthersee |
-| Roots – Ambulatorium für Drogenkranke der |
-| AVS – Arbeitsvereinigung der Sozialhilfe Kärntens, |
-| des Landes Kärnten und der Stadt Villach |
-| Jakob-Ghon-Allee 4 |
-| 9500 Villach |
 | Stationäres Betreuungsangebot |
 | Klinikum – Klagenfurt am Wörthersee |
 | Abteilung für Neurologie und Psychiatrie des Kindes- und Jugendalters |
@@ -97,35 +95,35 @@ language_status: "official"
 | 9020 Klagenfurt am Wörthersee |
 - 3. in Niederösterreich:
 | Ambulantes Betreuungsangebot |
-| Psychosoziale Zentren GmbH |
+| Psychosoziale Zentren gGmbH |
 | Suchtberatung Bruck/Leitha |
 | Wienergasse 3/Stiege B/2 DG |
 | 2460 Bruck/Leitha |
-| Psychosoziale Zentren GmbH |
+| Psychosoziale Zentren gGmbH |
 | Suchtberatung Gänserndorf |
-| Bahnstraße 2 |
+| Hauptstraße 32 |
 | 2230 Gänserndorf |
-| Psychosoziale Zentren GmbH |
+| Psychosoziale Zentren gGmbH |
 | Suchtberatung Hollabrunn |
 | Kühschelmgasse 5 |
 | 2020 Hollabrunn |
-| Psychosoziale Zentren GmbH |
+| Psychosoziale Zentren gGmbH |
 | Suchtberatung Klosterneuburg |
 | Hundskehle 21/5 |
 | 3400 Klosterneuburg |
-| Psychosoziale Zentren GmbH |
+| Psychosoziale Zentren gGmbH |
 | Suchtberatung Mistelbach |
 | Hauptplatz 7-8/1. Stock |
 | 2130 Mistelbach |
-| Psychosoziale Zentren GmbH |
+| Psychosoziale Zentren gGmbH |
 | Suchtberatung Schwechat |
 | Wienerstraße 1/Top 6 |
 | 2320 Schwechat |
-| Psychosoziale Zentren GmbH |
+| Psychosoziale Zentren gGmbH |
 | Suchtberatung Stockerau |
 | Bahnhofstraße 16 |
 | 2000 Stockerau |
-| Psychosoziale Zentren GmbH |
+| Psychosoziale Zentren gGmbH |
 | Suchtberatung Tulln |
 | Dr. Sigmund Freud Weg 3 |
 | 3430 Tulln |
@@ -139,20 +137,35 @@ language_status: "official"
 | Anton-Aigner-Gasse 8 |
 | 2620 Neunkirchen |
 | Suchtberatung Wiener Neustadt des Anton-Proksch-Instituts |
-| Lange Gasse 18 |
+| Grazerstraße 71/3. Stock/Top 7 |
 | 2700 Wiener Neustadt |
 | Suchtberatung Amstetten der Caritas Diözese St. Pölten |
 | Hauptplatz 37 |
 | 3300 Amstetten |
+| Suchtberatung Gmünd der Caritas Diözese St. Pölten |
+| Pestalozzigasse 3 |
+| 3950 Gmünd |
+| Suchtberatung Horn der Caritas Diözese St. Pölten |
+| Bahnstraße 5 |
+| 3580 Horn |
 | Suchtberatung Krems der Caritas Diözese St. Pölten |
 | Bahnzeile 1 |
 | 3500 Krems |
+| Suchtberatung Lilienfeld der Caritas Diözese St. Pölten |
+| Liese Prokop Straße 14/2. OG |
+| 3180 Lilienfeld |
 | Suchtberatung Melk der Caritas Diözese St. Pölten |
 | Stadtgraben 10 |
 | 3390 Melk |
+| Suchtberatung Scheibbs der Caritas Diözese St. Pölten |
+| Kapuzinerplatz 1 |
+| 3270 Scheibbs |
 | Suchtberatung St. Pölten der Caritas Diözese St. Pölten |
 | Brunngasse 23 |
 | 3100 St. Pölten |
+| Suchtberatung Waidhofen an der Thaya der Caritas Diözese St. Pölten |
+| Bahnhofstraße 18 |
+| 3830 Waidhofen an der Thaya |
 | Suchtberatung Zwettl der Caritas Diözese St. Pölten |
 | Landstraße 29 |
 | 3910 Zwettl |
@@ -168,9 +181,6 @@ language_status: "official"
 | Verein Grüner Kreis – „Binder“ |
 | Mönichkirchen Nr. 99 |
 | 2872 Mönichkirchen |
-| Verein Grüner Kreis – „Ettlhof“ |
-| Spratzau 32 |
-| 2813 Lichtenegg |
 | Verein Grüner Kreis – „Königsberghof“ |
 | Königsberg 10 |
 | 2842 Thomasberg |
@@ -310,13 +320,13 @@ language_status: "official"
 | Bahnstraße 4 |
 | 8720 Knittelfeld |
 | PSN Psychosoziales Netzwerk gemeinnützige GmbH |
+| Drogen- und Suchtberatungsstelle Liezen |
+| Fronleichnamsweg 15 |
+| 8940 Liezen |
+| PSN Psychosoziales Netzwerk gemeinnützige GmbH |
 | Drogen- und Suchtberatungsstelle Murau |
 | Anna Neumannstraße 16 |
 | 8850 Murau |
-| Sera Soziale Dienste gGmbH |
-| Zentrum für soziale Integration und Wohnen |
-| Fronleichnamsweg 4/1 |
-| 8940 Liezen |
 | Sozialmedizinisches Zentrum Liebenau |
 | Verein für praktische Sozialmedizin |
 | Liebenauer Hauptstraße 141 |
@@ -342,29 +352,30 @@ language_status: "official"
 | Liebeneggstraße 2 |
 | 6020 Innsbruck |
 | Drogenambulanz Wörgl |
-| Ambulanz der Abteilung für Psychiatrie des A. ö. Bezirkskrankenhauses Kufstein |
+| Ambulanz der Abteilung für Psychiatrie des |
+| A. ö. Bezirkskrankenhauses Kufstein |
 | Steinbacherstraße 1 |
 | 6300 Wörgl |
 | Drogenberatung Z6 |
 | Dreiheiligenstraße 9 |
 | 6020 Innsbruck |
+| Suchthilfe Tirol |
+| Beratungsstelle Hall in Tirol |
+| Innsbrucker Straße 85/1 |
+| 6060 Hall in Tirol |
+| Suchthilfe Tirol |
+| Beratungsstelle Schwaz |
+| Innsbrucker Straße 5 |
+| 6130 Schwaz |
+| Suchthilfe Tirol |
+| Beratungsstelle Wörgl |
+| Bahnhofstraße 42a, City Center |
+| 6300 Wörgl |
 | Universitätsklinik für Allgemeine Psychiatrie und Sozialpsychiatrie |
 | Sprechstunde für Abhängigkeitserkrankungen |
 | (Drogenambulanz) |
 | Innrain 66a |
 | 6020 Innsbruck |
-| Verein Suchtberatung Tirol |
-| Beratungsstelle Innsbruck |
-| Anichstraße 13/III |
-| 6020 Innsbruck |
-| Verein Suchtberatung Tirol |
-| Beratungsstelle Schwaz |
-| Innsbruckerstraße 5/II |
-| 6130 Schwaz |
-| Verein Suchtberatung Tirol |
-| Beratungsstelle Wörgl |
-| Bahnhofstraße 42a, City Center |
-| 6300 Wörgl |
 | Stationäres Betreuungsangebot |
 | Haus am Seespitz |
 | Kurzzeittherapie für Drogenabhängige |
@@ -453,9 +464,8 @@ language_status: "official"
 | 1110 Wien |
 | Stationäres Betreuungsangebot |
 | Anton-Proksch-Institut Klinikum |
-| Abteilung II : Illegaler Substanzkonsum, Entzug, Stabilisierung, |
-| Kombinationsbehandlung Lang- und Kurzzeittherapien |
-| Gräfin Zichy-Straße 6 (Eingang Hausnummer 4) |
+| Abteilung D – Behandlungsabteilung für Konsument:innen illegaler Substanzen |
+| Gräfin Zichy-Straße 6 |
 | 1230 Wien |
 | Drogeninstitut des Sozialmedizinischen Zentrums |
 | Baumgartner Höhe – Otto Wagner Spital mit Pflegezentrum |
