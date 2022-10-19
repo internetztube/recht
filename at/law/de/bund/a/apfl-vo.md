@@ -13,7 +13,7 @@ language_status: "official"
 # Ausbildungspflicht-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40231163","since":"2021-02-04"} -->
+<!-- {"label":"§ 1","id":"NOR40247606","since":"2022-10-19","amended_by":"BGBl. II Nr. 382/2022"} -->
 
 § 1. (1) Die Ausbildungspflicht wird durch die Teilnahme an folgenden Bildungs- und Ausbildungsmaßnahmen erfüllt:
 - 1. Besuch weiterführender Schulen allgemeinbildender höherer oder berufsbildender Art:
@@ -23,22 +23,23 @@ language_status: "official"
   - d) Privatschulen nach dem Privatschulgesetz, BGBl. Nr. 244/1964;
   - e) Schulen für Land- und Forstwirtschaft;
 - 2. Lehrausbildung nach dem Berufsausbildungsgesetz (BAG), BGBl. Nr. 142/1969, und dem Land- und forstwirtschaftlichen Berufsausbildungsgesetz (LFBAG), BGBl. Nr. 298/1990, einschließlich
-  - a) überbetriebliche Lehrausbildung (ÜBA);
+  - a) überbetriebliche Lehrausbildung (§ 30b BAG);
   - b) verlängerte Lehre (§ 8b Abs. 1 BAG oder § 11a LFBAG), betrieblich oder überbetrieblich;
   - c) Teilqualifizierung (§ 8b Abs. 2 BAG oder § 11b LFBAG), betrieblich oder überbetrieblich.
 - 3. Ausbildung zu Gesundheits- und Sozialberufen:
-  - a) Schulen für Gesundheits- und Krankenpflege (Ausbildung zum gehobenen Dienst für Gesundheits- und Krankenpflege, Pflegeassistenz- und Pflegefachassistenz-Ausbildung);
-  - b) Lehrgänge oder Schulen für medizinische Assistenzberufe (Medizinische Fachassistenz, Desinfektionsassistenz, Gipsassistenz, Laborassistenz, Obduktionsassistenz, Operationsassistenz, Ordinationsassistenz, Röntgenassistenz);
-  - c) Lehrgänge für Ausbildungen in der Pflegeassistenz;
-  - d) Lehrgänge zur Zahnärztlichen Assistenz;
-  - e) Lehrgänge zum Medizinischen Masseur oder zur Medizinischen Masseurin;
-  - f) Lehrgänge zum Heilmasseur oder zur Heilmasseurin;
-  - g) Lehrgänge zum Rettungssanitäter oder zur Rettungssanitäterin;
-  - h) Lehrgänge zum Notfallsanitäter oder zur Notfallsanitäterin;
-  - i) Lehrgänge oder Schulen für Sozialbetreuungsberufe (Diplom-Sozialbetreuer oder Diplom-Sozialbetreuerin, Fach-Sozialbetreuer oder Fach-Sozialbetreuerin, Heimhelfer oder Heimhelferin).
+  - a) Schulen für Gesundheits- und Krankenpflege (Ausbildung zum gehobenen Dienst für Gesundheits- und Krankenpflege, Pflegeassistenz- und Pflegefachassistenz-Ausbildung, Ausbildung zur Operationstechnischen Assistenz);
+  - b) Ausbildungen zur Operationstechnischen Assistenz an Einrichtungen, die Sonderausbildungen in der Pflege im Operationsbereich anbieten
+  - c) Lehrgänge oder Schulen für medizinische Assistenzberufe (Medizinische Fachassistenz, Desinfektionsassistenz, Gipsassistenz, Laborassistenz, Obduktionsassistenz, Operationsassistenz, Ordinationsassistenz, Röntgenassistenz, Operationstechnische Assistenz);
+  - d) Lehrgänge für Ausbildungen in der Pflegeassistenz;
+  - e) Lehrgänge zur Zahnärztlichen Assistenz;
+  - f) Lehrgänge zum Medizinischen Masseur oder zur Medizinischen Masseurin;
+  - g) Lehrgänge zum Heilmasseur oder zur Heilmasseurin;
+  - h) Lehrgänge zum Rettungssanitäter oder zur Rettungssanitäterin;
+  - i) Lehrgänge zum Notfallsanitäter oder zur Notfallsanitäterin;
+  - j) Lehrgänge oder Schulen für Sozialbetreuungsberufe (Diplom-Sozialbetreuer oder Diplom-Sozialbetreuerin, Fach-Sozialbetreuer oder Fach-Sozialbetreuerin, Heimhelfer oder Heimhelferin).
 - 4. Weitere Bildungs- oder Ausbildungsmaßnahmen:
-  - a) Teilnahme an einem für eine weiterführende (Aus-)Bildung erforderlichen Deutsch-Sprachkurs bis zur Erlangung der notwendigen Sprachkenntnisse;
-  - b) Besuch von Schulen oder Ausbildungen im Ausland, wenn diese vergleichbaren österreichischen Schulen oder Ausbildungen gleichwertig sind oder in Österreich nicht angeboten werden;
+  - a) Teilnahme an einem für eine weiterführende (Aus-)Bildung erforderlichen Deutsch-Sprachkurs bis zur Erlangung der individuell notwendigen Sprachkenntnisse;
+  - b) Besuch von Schulen oder Ausbildungen im Ausland, wenn diese vergleichbaren österreichischen Schulen oder Ausbildungen gleichwertig sind oder in Österreich nicht angeboten werden und dadurch kein Nachteil für die Jugendlichen zu erwarten ist;
   - c) Teilnahme an einer Offiziers- oder Unteroffiziersausbildung im Rahmen eines Ausbildungsdienstes oder eines Dienstverhältnisses beim Bundesheer;
   - d) Besuch von auf schulische Externistenprüfungen oder auf spezifische Ausbildungen vorbereitenden Kursen, z. B. Lehrgänge zur Vorbereitung auf die Pflichtschulabschlussprüfung oder Berufsausbildungsmaßnahmen mit Anwesenheitspflicht der Teilnehmerinnen und Teilnehmer und Unterrichtsplänen für alle bzw. individuell abgestimmten Plänen und Anwesenheiten.
 - 5. Vorbereitende Maßnahmen, sofern diese mit einem Perspektiven- oder Betreuungsplan vom Arbeitsmarktservice (AMS) oder Sozialministeriumservice (SMS) – oder in deren Auftrag erstellt – vereinbar sind:
