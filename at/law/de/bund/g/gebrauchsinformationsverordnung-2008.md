@@ -331,9 +331,9 @@ voranzustellen. Weitere geeignete und allgemein verständliche Abkürzungen wie 
 § 38. Bei radioaktiven Arzneispezialitäten, Generatoren, Kits oder Vorstufen radioaktiver Arzneispezialitäten hat die Gebrauchsinformation zusätzlich zu den Anforderungen dieser Verordnung geeignete Vorsichtsmaßnahmen, die der Anwender und der Patient während der Zubereitung und Verabreichung des Erzeugnisses zu ergreifen haben, sowie besondere Vorsichtsmaßnahmen für die Entsorgung des Transportbehälters und seines nicht verwendeten Inhalts, zu enthalten.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40098832","since":"2008-05-29"} -->
+<!-- {"label":"§ 39","id":"NOR40247646","since":"2022-10-20","amended_by":"BGBl. II Nr. 384/2022"} -->
 
-§ 39. Bei Arzneispezialitäten gemäß der Verordnung des Bundesministers für Gesundheit, Sport und Konsumentenschutz betreffend Identifizierungserfordernisse für bestimmte Arzneispezialitäten, BGBl. Nr. 862/1994, hat die Gebrauchsinformation den Hinweis „Jede Verabreichung soll mittels beigefügter Selbstklebeetikette in der Krankengeschichte/im Impfpass dokumentiert werden“ zu enthalten.
+§ 39. Bei Arzneispezialitäten gemäß § 50a der Verordnung der Bundesministerin für Gesundheit, Familie und Jugend über die Kennzeichnung von Arzneispezialitäten 2008 (Kennzeichnungsverordnung 2008), BGBl. II Nr. 174/2008, zuletzt geändert durch BGBl. II Nr. 35/2019, hat die Gebrauchsinformation den Hinweis „Jede Verabreichung soll mittels beigefügter Selbstklebeetikette in der Krankengeschichte/im Impfpass dokumentiert werden“ zu enthalten.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40098833","since":"2008-05-29"} -->
