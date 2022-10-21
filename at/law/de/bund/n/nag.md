@@ -13,7 +13,7 @@ language_status: "official"
 # Niederlassungs- und Aufenthaltsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40245630","since":"2022-10-01","amended_by":"BGBl. I Nr. 106/2022"} -->
+<!-- {"label":"§ 1","id":"NOR40247310","since":"2022-10-21","amended_by":"BGBl. I Nr. 153/2022"} -->
 
 **1. TEIL**
 **ALLGEMEINER TEIL**
@@ -27,7 +27,7 @@ language_status: "official"
 (2) Dieses Bundesgesetz gilt nicht für Fremde, die
 - 1. nach dem Asylgesetz 2005 (AsylG 2005), BGBl. I Nr. 100, oder nach vorigen asylgesetzlichen Bestimmungen zum Aufenthalt berechtigt sind oder faktischen Abschiebeschutz genießen oder sich nach Stellung eines Folgeantrages (§ 2 Abs. 1 Z 23 AsylG 2005) im Zulassungsverfahren (§ 28 AsylG 2005) befinden, soweit dieses Bundesgesetz nicht anderes bestimmt;
 - 2. nach § 5 des Amtssitzgesetzes (ASG), BGBl I Nr. 54/2021, über einen Lichtbildausweis verfügen oder
-- 3. nach § 24 FPG zur Ausübung einer bloß vorübergehenden Erwerbstätigkeit berechtigt sind.
+- 3. nach § 24 FPG zur Ausübung einer bloß vorübergehenden Erwerbstätigkeit berechtigt sind, soweit dieses Bundesgesetz nicht anderes bestimmt.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40205355","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
@@ -281,7 +281,7 @@ Die Stellung eines solchen Antrages ist nur bis zur Erlassung des Bescheides zul
 (12) Unbeschadet des § 24 VwGVG kann eine mündliche Verhandlung durch das Verwaltungsgericht des Landes unterbleiben, wenn der Sachverhalt abschließend feststeht und der Beschwerdeführer im Ausland aufhältig und nicht zur Einreise in das oder zum Aufenthalt im Bundesgebiet berechtigt ist.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40235261","since":"2021-07-01","amended_by":"BGBl. I Nr. 110/2021"} -->
+<!-- {"label":"§ 20","id":"NOR40247312","since":"2022-10-21","amended_by":"BGBl. I Nr. 153/2022"} -->
 
 **Gültigkeitsdauer von Aufenthaltstiteln**
 § 20. (1) Befristete Aufenthaltstitel sind für die Dauer von zwölf Monaten oder für die in diesem Bundesgesetz bestimmte längere Dauer auszustellen, es sei denn, es wurde jeweils eine kürzere Dauer des Aufenthaltstitels beantragt oder das Reisedokument weist nicht die entsprechende Gültigkeitsdauer auf.
@@ -290,6 +290,7 @@ Die Stellung eines solchen Antrages ist nur bis zur Erlassung des Bescheides zul
 - 2. in den letzten zwei Jahren durchgehend rechtmäßig im Bundesgebiet niedergelassen war,
 es sei denn, es wurde eine kürzere Dauer des Aufenthaltstitels beantragt oder das Reisedokument weist nicht die entsprechende Gültigkeitsdauer auf.
 (2) Die Gültigkeitsdauer eines Aufenthaltstitels beginnt mit dem Ausstellungsdatum, die Gültigkeitsdauer eines verlängerten Aufenthaltstitels mit dem auf den letzten Tag des letzten Aufenthaltstitels folgenden Tag, wenn seither nicht mehr als sechs Monate vergangen sind. Der rechtmäßige Aufenthalt im Bundesgebiet im Zeitraum zwischen Ablauf des letzten Aufenthaltstitels und Beginn der Gültigkeitsdauer des verlängerten Aufenthaltstitels ist gleichzeitig mit dessen Erteilung von Amts wegen gebührenfrei mit Bescheid festzustellen.
+(2a) Bei Erteilung eines Aufenthaltstitels an Inhaber eines Visums C gemäß § 24 FPG beginnt die Gültigkeitsdauer des Aufenthaltstitels frühestens mit Ablauf der Gültigkeitsdauer des Visums.
 (3) Inhaber eines Aufenthaltstitels „Daueraufenthalt – EU“ (§ 45) sind in Österreich unbeschadet der befristeten Gültigkeitsdauer des diesen Aufenthaltstiteln entsprechenden Dokuments unbefristet niedergelassen. Dieses Dokument ist für einen Zeitraum von fünf Jahren auszustellen und, soweit keine Maßnahmen nach dem Fremdenpolizeigesetz 2005 durchsetzbar sind, abweichend von § 24 auch nach Ablauf auf Antrag zu verlängern.
 (4) Ein Aufenthaltstitel nach Abs. 3 erlischt, wenn sich der Fremde länger als zwölf aufeinander folgende Monate außerhalb des EWR-Gebietes aufhält. Aus besonders berücksichtigungswürdigen Gründen, wie einer schwerwiegenden Erkrankung, der Erfüllung einer sozialen Verpflichtung oder der Leistung eines der allgemeinen Wehrpflicht oder dem Zivildienst vergleichbaren Dienstes, kann sich der Fremde bis zu 24 Monate außerhalb des EWR-Gebietes aufhalten. Liegt ein berechtigtes Interesse des Fremden vor, hat die Behörde auf Antrag festzustellen, dass der Aufenthaltstitel nicht erloschen ist. Der Nachweis des Aufenthalts im EWR-Gebiet obliegt dem Fremden.
 (4a) Abweichend von Abs. 4 erster Satz erlischt der Aufenthaltstitel „Daueraufenthalt – EU“, der einem Inhaber eines Aufenthaltstitels „Blaue Karte EU“ oder dessen Familienangehörigen erteilt wurde erst, wenn sich der Fremde länger als 24 aufeinander folgende Monate außerhalb des EWR-Gebietes aufhält.
@@ -299,7 +300,7 @@ es sei denn, es wurde eine kürzere Dauer des Aufenthaltstitels beantragt oder d
 er die beabsichtigte Aufgabe der Niederlassung (§ 2 Abs. 2) der Behörde vorher mitgeteilt hat. Das Vorliegen der Voraussetzungen gemäß Z 1 oder 2 hat der Fremde nachzuweisen. Der Aufenthaltstitel „Daueraufenthalt – EU“ ist auch nach Aufgabe der Niederlassung auf Antrag zu verlängern.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40245633","since":"2022-10-01","amended_by":"BGBl. I Nr. 106/2022"} -->
+<!-- {"label":"§ 21","id":"NOR40247313","since":"2022-10-21","amended_by":"BGBl. I Nr. 153/2022"} -->
 
 **Verfahren bei Erstanträgen**
 § 21. (1) Erstanträge sind vor der Einreise in das Bundesgebiet bei der örtlich zuständigen Berufsvertretungsbehörde im Ausland einzubringen. Die Entscheidung ist im Ausland abzuwarten.
@@ -310,7 +311,7 @@ er die beabsichtigte Aufgabe der Niederlassung (§ 2 Abs. 2) der Behörde vorher
 - 4. Kinder im Fall der Familienzusammenführung binnen sechs Monaten nach der Geburt, soweit der Zusammenführende, dem die Pflege und Erziehung zukommt, rechtmäßig aufhältig ist;
 - 5. Fremde, die zur visumfreien Einreise berechtigt sind, nach rechtmäßiger Einreise und während ihres rechtmäßigen Aufenthalts;
 - 6. Fremde, die eine „Niederlassungsbewilligung – Forscher“ (§ 43c) oder einen Aufenthaltstitel „Blaue Karte EU“ beantragen, und deren Familienangehörige sowie Fremde, die eine Aufenthaltsbewilligung „Student“, eine Aufenthaltsbewilligung „Freiwilliger“ oder eine „Niederlassungsbewilligung“ gemäß § 56 Abs. 1 beantragen, jeweils nach rechtmäßiger Einreise und während ihres rechtmäßigen Aufenthalts;
-- 7. Drittstaatsangehörige, die einen Aufenthaltstitel „Rot-Weiß-Rot – Karte“ gemäß § 41 Abs. 1 beantragen, während ihres rechtmäßigen Aufenthaltes im Bundesgebiet mit einem Visum gemäß § 24a FPG;
+- 7. Drittstaatsangehörige, die einen Aufenthaltstitel „Rot-Weiß-Rot – Karte“ gemäß § 41 beantragen, nach rechtmäßiger Einreise und während ihres rechtmäßigen Aufenthalts;
 - 8. Drittstaatsangehörige, die gemäß § 1 Abs. 2 lit. i oder j AuslBG oder § 1 Z 5, 7 oder 9 AuslBVO vom Anwendungsbereich des AuslBG ausgenommen sind oder die unter § 1 Z 4 Personengruppenverordnung 2018 – PersGV 2018, BGBl. II Nr. 63/2019, fallen und die eine „Niederlassungsbewilligung – Sonderfälle unselbständiger Erwerbstätigkeit“ oder eine Aufenthaltsbewilligung „Sonderfälle unselbständiger Erwerbstätigkeit“ beantragen, nach rechtmäßiger Einreise und während ihres rechtmäßigen Aufenthalts;
 - 9. Drittstaatsangehörige, die über ein österreichisches Reife-, Reifeprüfungs- oder Diplomprüfungszeugnis einer in- oder ausländischen Schule verfügen, nach rechtmäßiger Einreise und während ihres rechtmäßigen Aufenthalts und
 - 10. Drittstaatsangehörige, die über einen gültigen Aufenthaltstitel „ICT“ eines anderen Mitgliedstaates (§ 58a) oder einen gültigen Aufenthaltstitel „Forscher“ eines anderen Mitgliedstaates (§ 61) verfügen.
@@ -1237,7 +1238,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu
 (48) Für Drittstaatsangehörige, denen vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 145/2020 ein Aufenthaltstitel „Niederlassungsbewilligung – Angehöriger“ gemäß § 56 Abs. 1 erteilt wurde, gilt § 41a Abs. 7 sinngemäß mit der Maßgabe, dass anstelle der „Niederlassungsbewilligung“ die „Niederlassungsbewilligung – Angehöriger“ tritt.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40245645","since":"2022-07-20","amended_by":"BGBl. I Nr. 106/2022"} -->
+<!-- {"label":"§ 82","id":"NOR40247315","since":"2022-10-21","amended_by":"BGBl. I Nr. 153/2022"} -->
 
 **In-Kraft-Treten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
@@ -1280,6 +1281,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu
 (36) § 13 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 217/2021 tritt mit 1. Jänner 2022 in Kraft. § 13 Abs. 4 tritt mit 31. Dezember 2021 außer Kraft.
 (36a) Die §§ 1 Abs. 1, 8 Abs. 1, 10 Abs. 1, 21 Abs. 2 Z 6, 28 Abs. 6 und 7, 32, 41 Abs. 1, 2 und 5, 41a Abs. 1 Z 1, 42, 43 Abs. 4, 45 Abs. 3, 46 Abs. 1a, 3 und 6, 49, 50a und 63 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2022 treten mit 1. Oktober 2022 in Kraft.
 (37) § 19 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt mit 1. Juli 2022 in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft.
+(38) Die §§ 1 Abs. 2 Z 3, 20 Abs. 2a und 21 Abs. 2 Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2022 treten mit Ablauf des Tages der Kundmachung in Kraft. § 42 Abs. 1a Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2022 tritt mit 1. Oktober 2022 in Kraft.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40193329","since":"2017-10-01","amended_by":"BGBl. I Nr. 68/2017"} -->
