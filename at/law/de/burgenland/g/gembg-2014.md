@@ -142,13 +142,14 @@ beinhalten.
 - 2. das jeweilige Dienstverhältnis durch Zeitablauf oder durch Kündigung seitens der Gemeinde geendet hat.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40016371","since":"2015-01-01"} -->
+<!-- {"label":"§ 12","id":"LBG40025059","since":"2022-10-28","amended_by":"LGBl. Nr. 82/2022"} -->
 
 **§ 12**
 **Dienstvertrag**
 (1) Den Gemeindebediensteten ist eine schriftliche Ausfertigung des Dienstvertrags unverzüglich nach Beginn des Dienstverhältnisses, dessen Änderungen (Nachtrag zum Dienstvertrag) spätestens einen Monat nach deren Wirksamkeitsbeginn, auszufolgen. Die Ausfertigungen sind jeweils von beiden Vertragsteilen zu unterschreiben.
 (2) Der Dienstvertrag hat jedenfalls festzusetzen:
 - 1. den Beginn des Dienstverhältnisses,
+- 1a. die Personalien der oder des Gemeindebediensteten (Vor- und Familienname, Geburtsdatum),
 - 2. die Festlegung des gesamten Gemeindegebietes als Dienstort (§ 29),
 - 3. die Benennung der Person, für die die Gemeindebediensteten zur Vertretung aufgenommen werden,
 - 4. die Art, Dauer und das Ende des Dienstverhältnisses (§ 11 Abs. 2 bis 4)
@@ -2104,7 +2105,7 @@ Die Bereitschaftsentschädigung (§ 80) darf nur unter jenen Voraussetzungen und
 § 125 Abs. 1 Z 6 sowie § 127 Abs. 1 sind mit der Maßgabe anzuwenden, dass auch die Kündigung eines auf bestimmte Zeit eingegangenen Dienstverhältnisses zulässig ist.
 
 ## § 134
-<!-- {"label":"§ 134","id":"LBG40023294","since":"2021-01-01","amended_by":"LGBl. Nr. 92/2020"} -->
+<!-- {"label":"§ 134","id":"LBG40025070","since":"2022-10-28","amended_by":"LGBl. Nr. 82/2022"} -->
 
 **V. HAUPTSTÜCK**
 **Zuständigkeit**
@@ -2115,7 +2116,7 @@ Zuständiges Organ zur Vertretung der Gemeinde in Dienstrechtsangelegenheiten de
   - a) zur Bewilligung eines Sonderurlaubs von mehr als zwei Wochen und zur Bewilligung eines Karenzurlaubs, auf den kein Rechtsanspruch besteht,
   - b) zur befristeten Aufnahme von Bediensteten für länger als sieben Monate, jedoch nicht für mehr als ein Jahr, sowie zur Änderung ihrer Dienstverträge,
   - c) zur befristeten Aufnahme von Bediensteten zur Vertretung, wenn der Vertretungsfall ein Beschäftigungsverbot oder eine Karenz nach dem Bgld. MVKG oder nach gleichartigen bundesgesetzlichen Vorschriften ist, sowie zur Änderung ihrer Dienstverträge,
-  - d) zur befristeten Verlängerung von Dienstverhältnissen, wenn hiedurch eine Gesamtdauer des Dienstverhältnisses von sechs Monaten aber nicht von einem Jahr überschritten wird, sowie in den Fällen der lit. c,
+  - d) zur befristeten Verlängerung von Dienstverhältnissen, wenn hiedurch eine Gesamtdauer des Dienstverhältnisses von sieben Monaten aber nicht von einem Jahr überschritten wird, sowie in den Fällen der lit. c,
   - e) zur einverständlichen Lösung von Dienstverhältnissen (§ 125 Abs. 1 Z 2) gemäß § 24 Abs. 1 Z 2 lit. b Bgld. GemO 2003 sowie zum Abschluss einer Vereinbarung über eine Abfertigung gemäß § 130 Abs. 2 Z 7 anlässlich der einverständlichen Lösung derartiger Dienstverhältnisse,
   - f) zur vorzeitigen Auflösung von Dienstverhältnissen (§ 126) gemäß § 24 Abs. 1 Z 2 lit. b Bgld. GemO 2003,
   - g) (Anm.: entfallen mit LGBl. Nr. 83/2016)
@@ -2813,7 +2814,7 @@ verbessert und
 Abweichend von § 98 tritt der Verfall von Erholungsurlaub, dessen Verbrauch aus den Gründen des § 95 bis 31. Dezember 2021 zulässig war, und der aus dienstlichen Gründen im Zusammenhang mit der COVID-19-Krisensituation nicht verbraucht werden konnte, erst mit 31. Dezember 2022 ein.
 
 ## § 158
-<!-- {"label":"§ 158","id":"LBG40023858","since":"2021-07-10","amended_by":"LGBl. Nr. 55/2021"} -->
+<!-- {"label":"§ 158","id":"LBG40025076","since":"2022-10-28","amended_by":"LGBl. Nr. 82/2022"} -->
 
 **X. HAUPTSTÜCK**
 **Schlussbestimmungen**
@@ -2821,37 +2822,37 @@ Abweichend von § 98 tritt der Verfall von Erholungsurlaub, dessen Verbrauch aus
 **Verweise**
 (1) Soweit in diesem Gesetz auf andere Landesgesetze verwiesen wird und nicht ausdrücklich etwas anderes bestimmt wird, sind diese Landesgesetze in der jeweils geltenden Fassung anzuwenden.
 (2) Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese in der nachstehend angeführten Fassung anzuwenden:
-- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I. Nr. 61/2021,
+- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022,
 - 2. Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018,
-- 3. Arbeitslosenversicherungsgesetz 1977 (AlVG), BGBl. Nr. 609/1977, in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2021,
-- 4. Arbeitsplatz-Sicherungsgesetz 1991 - APSG, BGBl. Nr. 683/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 126/2017,
-- 5. Arbeitsvertragsrechts-Anpassungsgesetz - AVRAG, BGBl. Nr. 459/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2021,
-- 6. Behinderteneinstellungsgesetz (BEinstG), BGBl. Nr. 22/1970, in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2020,
+- 3. Arbeitslosenversicherungsgesetz 1977 (AlVG), BGBl. Nr. 609/1977, in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2022,
+- 4. Arbeitsplatz-Sicherungsgesetz 1991 - APSG, BGBl. Nr. 683/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2021,
+- 5. Arbeitsvertragsrechts-Anpassungsgesetz - AVRAG, BGBl. Nr. 459/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2022,
+- 6. Behinderteneinstellungsgesetz (BEinstG), BGBl. Nr. 22/1970, in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2021,
 - 7. Betriebspensionsgesetz - BPG, BGBl. Nr. 282/1990, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018,
 - 8. Gesetz über das Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung - BAK-G, BGBl. I Nr. 72/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2019,
-- 9. Bundespflegegeldgesetz - BPGG, BGBl. Nr. 110/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2021,
-- 10. Eingetragene Partnerschaft-Gesetz - EPG, BGBl. I Nr. 135/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2017 und der Kundmachung BGBl. I Nr. 161/2017,
-- 11. Einkommensteuergesetz 1988 - EStG 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2021,
-- 12. Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2021,
-- 13. Gehaltsgesetz 1956 - GehG, BGBl. Nr. 54/1956, in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2020,
+- 9. Bundespflegegeldgesetz - BPGG, BGBl. Nr. 110/1993, in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2022,
+- 10. Eingetragene Partnerschaft-Gesetz - EPG, BGBl. I Nr. 135/2009, in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2021 und der Kundmachung BGBl. I Nr. 161/2017,
+- 11. Einkommensteuergesetz 1988 - EStG 1988, BGBl. Nr. 400/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2022,
+- 12. Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376/1967, in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2022,
+- 13. Gehaltsgesetz 1956 - GehG, BGBl. Nr. 54/1956, in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2022,
 - 14. Heeresentschädigungsgesetz - HEG, BGBl. I Nr. 162/2015, in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018,
-- 15. Heeresversorgungsgesetz - HVG, BGBl. Nr. 27/1964, in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2015,
-- 16. Hochschulgesetz 2005, BGBl. I Nr. 30/2006, in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2021,
-- 17. Kriegsopferversorgungsgesetz 1957 - KOVG 1957, BGBl. Nr. 152/1957, in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2020,
-- 18. Landeslehrer-Dienstrechtsgesetz - LDG 1984, BGBl. Nr. 302/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2020,
-- 19. Mutterschutzgesetz 1979 - MSchG, BGBl. Nr. 221/1979, in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2021,
-- 20. Opferfürsorgegesetz, BGBl. Nr. 183/1947, in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2020,
-- 21. Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. I Nr. 19/2021,
-- 22. Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2021,
-- 23. Strafgesetzbuch - StGB, BGBl. Nr. 60/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2020 und der Kundmachung BGBl. I Nr. 154/2020,
-- 24. Strafprozeßordnung 1975 (StPO), BGBl. Nr. 631/1975, in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2020,
+- 15. Heeresversorgungsgesetz - HVG, BGBl. Nr. 27/1964, in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2015,
+- 16. Hochschulgesetz 2005, BGBl. I Nr. 30/2006, in der Fassung des Bundesgesetzes BGBl. I Nr. 232/2021,
+- 17. Kriegsopferversorgungsgesetz 1957 - KOVG 1957, BGBl. Nr. 152/1957, in der Fassung des Bundesgesetzes BGBl. I Nr. 210/2021,
+- 18. Landeslehrer-Dienstrechtsgesetz - LDG 1984, BGBl. Nr. 302/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2022,
+- 19. Mutterschutzgesetz 1979 - MSchG, BGBl. Nr. 221/1979, in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2022,
+- 20. Opferfürsorgegesetz, BGBl. Nr. 183/1947, in der Fassung des Bundesgesetzes BGBl. I Nr. 210/2021,
+- 21. Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2022,
+- 22. Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2022,
+- 23. Strafgesetzbuch - StGB, BGBl. Nr. 60/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 242/2021,
+- 24. Strafprozeßordnung 1975 (StPO), BGBl. Nr. 631/1975, in der Fassung des Bundesgesetzes BGBl. I Nr. 243/2021,
 - 25. Strafregistergesetz 1968, BGBl. Nr. 277/1968, in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2019,
-- 26. Universitätsgesetz 2002 - UG, BGBl. I Nr. 120/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2021,
-- 27. Unvereinbarkeits- und Transparenz-Gesetz (Unv-Transparenz-G), BGBl. Nr. 330/1983, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017,
-- 28. Vertragsbedienstetengesetz 1948 - VBG, BGBl. Nr. 86/1948, in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2020,
+- 26. Universitätsgesetz 2002 - UG, BGBl. I Nr. 120/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 177/2021,
+- 27. Unvereinbarkeits- und Transparenz-Gesetz (Unv-Transparenz-G), BGBl. Nr. 330/1983, in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2021,
+- 28. Vertragsbedienstetengesetz 1948 - VBG, BGBl. Nr. 86/1948, in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2022,
 - 29. Volksgruppengesetz - VoGrG, BGBl. Nr. 396/1976, in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2013,
 - 30. Wehrgesetz 2001 - WG 2001, BGBl. I Nr. 146/2001, in der Fassung des Bundesgesetzes BGBl. I Nr. 102/2019,
-- 31. Zivildienstgesetz 1986 - ZDG, BGBl. Nr. 679/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2020,
+- 31. Zivildienstgesetz 1986 - ZDG, BGBl. Nr. 679/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2021 und der Kundmachungen BGBl. I Nr. 169/2021 sowie BGBl. I Nr. 144/2022,
 - 32. Zustellgesetz - ZustG, BGBl. Nr. 200/1982, in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2020.
 
 ## § 159
@@ -2862,7 +2863,7 @@ Abweichend von § 98 tritt der Verfall von Erholungsurlaub, dessen Verbrauch aus
 Soweit in Landesgesetzen auf Bestimmungen des Gemeindebedienstetengesetzes 1971 Bezug genommen oder verwiesen oder dieses Gesetz für anwendbar erklärt wird, treten an die Stelle der oder zusätzlich zu den bezogenen oder verwiesenen Bestimmungen die Bestimmungen dieses Gesetzes.
 
 ## § 160
-<!-- {"label":"§ 160","id":"LBG40024639","since":"2022-04-21","amended_by":"LGBl. Nr. 27/2022"} -->
+<!-- {"label":"§ 160","id":"LBG40025077","since":"2022-10-28","amended_by":"LGBl. Nr. 82/2022"} -->
 
 **§ 160**
 **Umsetzungshinweise**
@@ -2884,7 +2885,8 @@ Soweit in Landesgesetzen auf Bestimmungen des Gemeindebedienstetengesetzes 1971 
 - 15. Richtlinie 2011/95/EU über Normen für die Anerkennung von Drittstaatsangehörigen oder Staatenlosen als Personen mit Anspruch auf internationalen Schutz, für einen einheitlichen Status für Flüchtlinge oder für Personen mit Anrecht auf subsidiären Schutz und für den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 337 vom 20.12.2011 S. 9,
 - 16. Richtlinie 2011/98/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaats aufzuhalten und zu arbeiten, sowie ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. Nr. L 343 vom 23.12.2011 S. 1,
 - 17. Richtlinie 2011/93/EU zur Bekämpfung des sexuellen Missbrauchs und der sexuellen Ausbeutung von Kindern sowie der Kinderpornographie sowie zur Ersetzung des Rahmenbeschlusses 2004/68/JI des Rates, ABl. Nr. L 335 vom 17.12.2011 S. 1,
-- 18. Richtlinie 2019/1937/EU zum Schutz von Personen, die Verstöße gegen das Unionsrecht melden, ABl. Nr. L 305 vom 26.11.2019 S. 17.
+- 18. Richtlinie 2019/1937/EU zum Schutz von Personen, die Verstöße gegen das Unionsrecht melden, ABl. Nr. L 305 vom 26.11.2019 S. 17,
+- 19. Richtlinie 2019/1152/EU über transparente und vorhersehbare Arbeitsbedingungen in der Europäischen Union, ABl. Nr. L 186 vom 11.07.2019 S. 105.
 (2) Durch § 162 Abs. 7 zweiter und dritter Halbsatz und Abs. 7a wird Art. 16 lit. a der Richtlinie 2000/78/EG zur Festlegung eines allgemeinen Rahmens für die Verwirklichung der Gleichbehandlung in Beschäftigung und Beruf, ABl. Nr. L 303 vom 02.12.2000 S. 16, für den Bereich des Dienstrechts des Landesbediensteten im österreichischen Recht umgesetzt.
 
 ## § 161
@@ -2895,7 +2897,7 @@ Soweit in Landesgesetzen auf Bestimmungen des Gemeindebedienstetengesetzes 1971 
 Die in diesem Gesetz geregelten Aufgaben der Gemeinden sind solche des eigenen Wirkungsbereiches.
 
 ## § 162
-<!-- {"label":"§ 162","id":"LBG40024640","since":"2022-04-21","amended_by":"LGBl. Nr. 27/2022"} -->
+<!-- {"label":"§ 162","id":"LBG40025078","since":"2022-10-28","amended_by":"LGBl. Nr. 82/2022"} -->
 
 **§ 162**
 **Inkrafttreten, Außerkrafttreten**
@@ -2962,6 +2964,10 @@ zum Gegenstand haben.
 - 3. § 62 Abs. 5, § 107 Abs. 1, 2 und 3 in der Fassung der Z 8, § 113 Abs. 4 Z 2, § 116 Abs. 6 Z 1, § 126 Abs. 6, § 127 Abs. 6 sowie § 158 Abs. 2 mit dem der Kundmachung folgenden Tag.
 (21) Das IXa. Hauptstück sowie der entsprechende Eintrag im Inhaltsverzeichnis in der Fassung des Gesetzes LGBl. Nr. 93/2021 treten mit 1. Jänner 2022 in Kraft.
 (22) § 49 und § 160 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 27/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(23) In der Fassung des Gesetzes LGBl. Nr. 82/2022 treten in Kraft:
+- 1. §§ 133d, 133e Abs. 6 Z 2 und § 133f Abs. 1 Z 3 mit 1. Jänner 2021,
+- 2. Das Inhaltsverzeichnis, §§ 57, 58 Abs. 1, § 62 Abs. 1, § 88 Abs. 2, §§ 133g, 133i Abs. 1, § 133j Abs. 1, § 150c Abs. 1, §§ 151, 151c Abs. 1a, § 151e Abs. 1, 3 und 6 sowie § 157k mit 1. Jänner 2022,
+- 3. § 12 Abs. 2 Z 1a, § 134 Z 1, § 158 Abs. 2 und § 160 Abs. 1 mit dem der Kundmachung folgenden Tag.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40018083","since":"2015-11-01"} -->
