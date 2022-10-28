@@ -485,7 +485,7 @@ Disziplinarbehörden sind
 (4) Auf Gemeindebeamtinnen und Gemeindebeamte der Dienstklasse VII, deren Beförderung in die Dienstklasse VII vor dem 1. Jänner 2015 wirksam geworden ist, ist § 22 in der bis zum Ablauf des 31. Dezember 2014 geltenden Fassung weiterhin anzuwenden.
 
 ## § 47
-<!-- {"label":"§ 47","id":"LBG40018516","since":"2016-12-15","amended_by":"LGBl. Nr. 84/2016"} -->
+<!-- {"label":"§ 47","id":"LBG40025126","since":"2022-10-28","amended_by":"LGBl. Nr. 83/2022"} -->
 
 **§ 47**
 **Inkrafttreten, Außerkrafttreten**
@@ -508,6 +508,9 @@ Disziplinarbehörden sind
 - 1. § 22 Abs. 2a mit 1. November 2015,
 - 2. § 3 Abs. 4 und 5 und § 38 Abs. 3a mit 1. September 2016,
 - 3. §§ 4 und 11 Abs. 3 mit 1. Jänner 2017.
+(9) In der Fassung des Gesetzes LGBl. Nr. 83/2022 treten in Kraft:
+- 1. § 3 Abs. 6 und § 38 Abs. 3b mit 1. November 2021,
+- 2. § 3 Abs. 7 und § 38 Abs. 3c mit dem auf die Kundmachung folgenden Kalenderquartalsbeginn.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG12007431","since":"1996-05-21","amended_by":"LGBl. Nr. 54/1996"} -->
