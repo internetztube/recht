@@ -578,7 +578,7 @@ Für die Mitglieder des Landesverwaltungsgerichtes sind folgende Verwendungsbeze
 (2) Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird, sind diese in der in § 197 Abs. 3 LBDG 1997 zitierten Fassung anzuwenden.
 
 ## § 39
-<!-- {"label":"§ 39","id":"LBG40024587","since":"2022-04-21","amended_by":"LGBl. Nr. 25/2022"} -->
+<!-- {"label":"§ 39","id":"LBG40025128","since":"2022-10-28","amended_by":"LGBl. Nr. 84/2022"} -->
 
 **§ 39**
 **Inkrafttreten, Außerkrafttreten**
@@ -604,3 +604,4 @@ Für die Mitglieder des Landesverwaltungsgerichtes sind folgende Verwendungsbeze
 (14) § 7 Abs. 6 in der Fassung des Gesetzes LGBl. Nr. 83/2020 tritt mit 1. Jänner 2021 in Kraft und mit Ablauf des 31. Dezember 2021 außer Kraft.
 (15) § 24 Abs. 4, 7, 8 und 9 in der Fassung des Gesetzes LGBl. Nr. 56/2021 treten mit 1. Jänner 2021 in Kraft.
 (16) § 6 Abs. 1 und 6a, § 17 Abs. 4a und 7, § 19 Abs. 2a, § 22 Abs. 3 und § 33 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 25/2022 treten mit dem der Kundmachung folgenden Tag in Kraft. § 7 Abs. 6 und 7, in der Fassung des Gesetzes LGBl. Nr. 25/2022 treten mit 1. Jänner 2022 in Kraft.
+(17) § 24 Abs. 4, 7, 8 und 9 in der Fassung des Gesetzes LGBl. Nr. 84/2022 treten mit 1. Jänner 2022 in Kraft.
