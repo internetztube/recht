@@ -385,7 +385,7 @@ Der Arbeitnehmer hat den Arbeitgeber unverzüglich über die Verkehrsbeschränku
 (3) Abweichend von § 11 Abs. 1 und Abs. 1a und § 11a Abs. 1 verlängern sich Rahmenfrist und höchstmögliche Dauer der Bildungskarenz oder Bildungsteilzeit um jenen Zeitraum, um den sich die Dauer einer zu einem konkreten Ausbildungsziel führenden Ausbildung auf Grund der durch die Corona-Krise bedingten Einschränkungen verlängert. Dies gilt auch für Arbeitnehmer, die den Landarbeitsordnungen der Bundesländer und in Vorarlberg dem Land- und Forstarbeitsgesetz unterliegen, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes in Kraft sind.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40245761","since":"2022-07-28","amended_by":"BGBl. I Nr. 115/2022"} -->
+<!-- {"label":"§ 19","id":"NOR40247661","since":"2022-10-28","amended_by":"BGBl. I Nr. 162/2022"} -->
 
 **Inkrafttreten und Vollziehung**
 § 19. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 2 mit 1. Juli 1993 in Kraft. § 2 tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum 1) in Kraft.
@@ -442,6 +442,7 @@ Der Arbeitnehmer hat den Arbeitgeber unverzüglich über die Verkehrsbeschränku
 - 50. § 18b Abs. 1, 1a. 1b und 1c in der Fassung des Bundesgesetzes BGBl. I Nr. 180/2021 treten rückwirkend mit 1. September 2021 in Kraft. § 18b Abs. 1, 1a und 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 180/2021 gelten bis 31. Dezember 2021, hinsichtlich des Vergütungsanspruchs des Arbeitgebers und dessen Abwicklung bis 30. Juni 2023.
 - 51. § 17 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 213/2021 tritt mit 1. Jänner 2022 in Kraft. § 18b Abs. 1 und 1a mit Ausnahme des zweiten Satzes in der Fassung des Bundesgesetzes BGBl. I Nr. 213/2021 treten mit 1. Jänner 2022 in Kraft und gelten bis 31. März 2022, hinsichtlich des Vergütungsanspruchs des Arbeitgebers und dessen Abwicklung bis 30. September 2023. Wenn dies auf Grund der epidemiologischen Gesamtsituation erforderlich ist, hat der Bundesminister für Arbeit durch Verordnung den Endtermin 31. März 2022 zu verlängern, jedoch nicht über den 8. Juli 2022 hinaus. § 18b Abs. 1a zweiter Satz der Fassung des Bundesgesetzes BGBl. I Nr. 213/2021 tritt rückwirkend mit 22. November 2021 in Kraft.
 - 52. § 9 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2022 tritt mit 1. Juli 2022 in Kraft.
+- 53. § 18b Abs. 1, 1a, 1b, 1c und 1d in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2022 treten mit 5. September 2022 in Kraft und gelten bis 31. Dezember 2022, hinsichtlich des Vergütungsanspruchs des Arbeitgebers und dessen Abwicklung bis 31. Mai 2024.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 2 Abs. 1 letzter Satz, § 7b Abs. 3 und 6 sowie des § 7f der/die Bundesminister/in für Finanzen;
 - 2. hinsichtlich der übrigen Bestimmungen
