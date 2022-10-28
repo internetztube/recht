@@ -763,7 +763,7 @@ Diese Forderungen sind ausschließlich zur Aufrechnung gegen Abgänge des Ausgle
 Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1.1.2020 ersetzt durch „Dachverband der Sozialversicherungsträger“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40245099","since":"2022-07-01","amended_by":"BGBl. I Nr. 93/2022"} -->
+<!-- {"label":"§ 41","id":"NOR40247540","since":"2022-10-28","amended_by":"BGBl. I Nr. 163/2022"} -->
 
 § 41. (1) Den Dienstgeberbeitrag haben alle Dienstgeber zu leisten, die im Bundesgebiet Dienstnehmer beschäftigen; als im Bundesgebiet beschäftigt gilt ein Dienstnehmer auch dann, wenn er zur Dienstleistung ins Ausland entsendet ist.
 (2) Dienstnehmer sind Personen, die in einem Dienstverhältnis im Sinne des § 47 Abs. 2 des Einkommensteuergesetzes 1988 stehen, freie Dienstnehmer im Sinne des § 4 Abs. 4 ASVG, sowie an Kapitalgesellschaften beteiligte Personen im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988.
@@ -778,8 +778,16 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 - g) die in § 124b Z 350 lit. a des Einkommensteuergesetzes 1988 genannten Zulagen und Bonuszahlungen, die aufgrund der COVID-19-Krise zusätzlich geleistet werden,
 - h) die in § 124b Z 408 lit. a des Einkommensteuergesetzes 1988 genannten Zulagen und Bonuszahlungen, die aufgrund der Teuerung zusätzlich gewährt werden (Teuerungsprämie).
 Übersteigt die Beitragsgrundlage in einem Kalendermonat nicht den Betrag von 1 460 €, so verringert sie sich um 1 095 €.
-(5) Der Beitrag beträgt 4,5 v.H. der Beitragsgrundlage. Im Kalenderjahr 2017 beträgt der Beitrag 4,1 v.H. und ab dem Kalenderjahr 2018 3,9 v.H. der Beitragsgrundlage.
-(5a) Bei Unterschreitung eines oder mehrerer Zielwerte gemäß § 1a Abs. 3 des Arbeitsmarktpolitik-Finanzierungsgesetzes – AMPFG, BGBl. Nr. 315/1994, beträgt der Beitrag für Dienstgeber, die durchschnittlich mindestens 25 vollversicherte (freie) Dienstnehmer/innen, ausgenommen Rehabilitationsgeldbezieher/innen und Lehrlinge, beschäftigen und deren Dienstgeberquote gemäß § 31 Abs. 14 Z 3 ASVG die für das davor liegende Jahr festgestellte Branchenquote gemäß § 31 Abs. 14 Z 2 ASVG erreicht oder überschreitet, in Bezug auf das der Feststellung der Dienstgeberquote nachfolgende Kalenderjahr 3,8 v.H. der Beitragsgrundlage.
+(5) Der Beitrag beträgt 4,5 v.H. der Beitragsgrundlage. Im Kalenderjahr 2017 beträgt der Beitrag 4,1 v.H. und ab dem Kalenderjahr 2018 3,9 v.H. der Beitragsgrundlage. Ab dem Kalenderjahr 2025 beträgt der Beitrag 3,7 v.H. der Beitragsgrundlage.
+(5a) In den Kalenderjahren 2023 und 2024 beträgt der Beitrag 3,7 v.H., soweit dies
+- 1. in einer anderen bundesgesetzlichen Vorschriften,
+- 2. in einer Dienstordnung der Gebietskörperschaften,
+- 3. in einer aufsichtsbehördlich genehmigten Dienst(Besoldungs)ordnung der Körperschaften des öffentlichen Rechts,
+- 4. in der vom Österreichischen Gewerkschaftsbund für seine Bediensteten festgelegten Arbeitsordnung,
+- 5. in einem Kollektivvertrag oder einer Betriebsvereinbarung, die auf Grund besonderer kollektivvertraglicher Ermächtigungen abgeschlossen worden ist,
+- 6. in einer Betriebsvereinbarung, die wegen Fehlens eines kollektivvertragsfähigen Vertragsteiles (§ 4 des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974) auf der Arbeitgeberseite zwischen einem einzelnen Arbeitgeber und dem kollektivvertragsfähigen Vertragsteil auf der Arbeitnehmerseite abgeschlossen wurde, oder
+- 7. innerbetrieblich für alle Arbeitnehmer oder bestimmte Gruppen von Arbeitnehmern
+festgelegt ist.
 (6) Der Dienstgeberbeitrag wird nach Maßgabe des Bundesgesetzes, mit dem die Neugründung von Betrieben gefördert wird, BGBl. I Nr. 106/1999, nicht erhoben.
 (7) Die Steuerbefreiung nach § 50 Abs. 2 des Bundesbahngesetzes, BGBl. Nr. 825/1992, ist in Bezug auf den Dienstgeberbeitrag nicht anzuwenden.
 
@@ -1115,7 +1123,7 @@ Anm. 1: Die automatisierte Datenübermittlung ist ab 16.1.2023 aufzunehmen (vgl.
 § 54. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40246369","since":"2022-07-29","amended_by":"BGBl. I Nr. 135/2022"} -->
+<!-- {"label":"§ 55","id":"NOR40247795","since":"2022-10-28","amended_by":"BGBl. I Nr. 163/2022"} -->
 
 § 55. (1) Die §§ 2 Abs. 8 erster Satz und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2005, treten mit 1. Jänner 2006, nach Maßgabe der Übergangsbestimmungen des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, sowie des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100, in Kraft.
 (2) §§ 39i und 39m Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2006 treten mit 1. Jänner 2006 in Kraft.
@@ -1208,6 +1216,7 @@ Anm. 1: Die automatisierte Datenübermittlung ist ab 16.1.2023 aufzunehmen (vgl.
 - 1. Die Nachzahlungen an Familienbeihilfe für Kinder, die sich ständig in Bulgarien, Deutschland, Estland, Griechenland, Italien, Kroatien, Lettland, Litauen, Malta, Polen, Portugal, Rumänien, Slowakei, Slowenien, Spanien, Tschechien, Ungarn oder Zypern aufgehalten haben oder aufhalten, erfolgen automationsunterstützt, soweit auf Grund der im Familienbeihilfenverfahren vorhandenen Daten eine Auszahlung durchführbar ist. Ist mangels Vorliegen von Daten keine Auszahlung durchführbar, ist ein Antrag zu stellen, wobei § 10 Abs. 3 keine Anwendung findet.
 - 2. Familienbeihilfenbeträge für Kinder, die sich ständig in Belgien, Dänemark, Finnland, Frankreich, Irland, Island, Luxemburg, Niederlande, Norwegen, Schweden, Schweiz oder dem Vereinigten Königreich aufgehalten haben oder aufhalten, gelten bis zum 30. Juni 2022 in Bezug auf die Höhe als rechtmäßig zuerkannt.
 (57) § 3 Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2022 treten rückwirkend mit 12. März 2022 in Kraft und mit dem Tag der Beendigung des Aufenthaltsrechtes nach § 4 Vertriebenen-VO, spätestens jedoch mit 4. März 2024, außer Kraft.
+(59) § 41 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2022 tritt mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft und ist erstmals in Bezug auf das Kalenderjahr 2025 anzuwenden. § 41 Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2022 tritt mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft, ist auf die Kalenderjahre 2023 und 2024 anzuwenden und tritt mit Ablauf des 31. Dezember 2024 außer Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161582","since":"1994-07-13"} -->
