@@ -212,7 +212,7 @@ gemäß BGBl. II Nr. 181/2025 ab 1.9.2025: 173,00 €
 gemäß BGBl. II Nr. 305/2026 ab 1.9.2026: 178,00 €)
 
 ## Art. 2 § 12
-<!-- {"label":"Art. 2 § 12","id":"NOR40247494","since":"2022-09-01","amended_by":"BGBl. I Nr. 161/2022"} -->
+<!-- {"label":"Art. 2 § 12","id":"NOR40247497","since":"2022-10-28","amended_by":"BGBl. I Nr. 161/2022"} -->
 
 **Erhöhung und Verminderung der Grundbeträge für die Schulbeihilfe und die Heimbeihilfe**
 § 12. (1) Die Grundbeträge für die Schul- und Heimbeihilfe erhöhen oder vermindern sich nach Maßgabe der Abs. 2 bis 8; steht nur die Schulbeihilfe oder nur die Heimbeihilfe zu, erhöht bzw. vermindert sich der jeweilige Grundbetrag nur um die Hälfte der sich aus den Abs. 2 bis 8 ergebenden Beträge.
@@ -417,9 +417,9 @@ gemäß BGBl. II Nr. 305/2026 ab 1.9.2026: 139,00 €)
 - 5. im Übrigen der Bundesminister oder die Bundesministerin für Bildung, Wissenschaft und Forschung.
 
 ## Art. 2 § 26
-<!-- {"label":"Art. 2 § 26","id":"NOR40238996","since":"2021-12-14","amended_by":"BGBl. I Nr. 202/2021"} -->
+<!-- {"label":"Art. 2 § 26","id":"NOR40247496","since":"2022-10-28","amended_by":"BGBl. I Nr. 161/2022"} -->
 
-§ 26. (1) § 1 Abs. 7, § 3 Abs. 2, § 8 Abs. 2, § 11 Abs. 1, § 12 Abs. 9 und 11, § 13, § 16 Abs. 2, § 18 Abs. 2 sowie § 25 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 186/1993 treten gleichzeitig mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum *) in Kraft.
+§ 26. (1) § 1 Abs. 7, § 3 Abs. 2, § 8 Abs. 2, § 11 Abs. 1, § 12 Abs. 9 und 11, § 13, § 16 Abs. 2, § 18 Abs. 2 sowie § 25 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 186/1993 treten gleichzeitig mit dem Inkrafttreten des Abkommens über den Europäischen Wirtschaftsraum in Kraft.
 (2) § 1 Abs. 7, § 3, § 4 Abs. 2, § 5 Z 2, § 6, § 9 Abs. 1, § 10, § 11 Abs. 2, § 12 Abs. 2 bis 6 und 8 bis 10, § 18 Abs. 2 und 3 sowie § 24a dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 640/1994 treten mit 1. September 1994 in Kraft.
 (3) Die Aufhebung des § 7, § 9 Abs. 4, § 11 Abs. 5 und des § 12 Abs. 11 durch das Bundesgesetz BGBl. Nr. 640/1994 erfolgt mit 1. September 1994.
 (4) § 1 Abs. 1 und 2, § 11a, § 14 Abs. 1 und § 18 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. Nr. 853/1995 treten mit 1. September 1995 in Kraft.
@@ -461,8 +461,9 @@ gemäß BGBl. II Nr. 305/2026 ab 1.9.2026: 139,00 €)
 - 3. § 13 Z 1 in der Fassung des Art. 56 Z 3 des genannten Bundesgesetzes tritt mit 1. Jänner 2019 in Kraft.
 § 15 Abs. 5, 9 und 10 tritt mit Ablauf des 24. Mai 2018 außer Kraft.
 (21) § 4 Abs. 4, § 9 Abs. 1a, § 10 Abs. 1a, § 11 Abs. 2, § 11a Abs. 1, § 12 Abs. 2, 3, 5, 6, 8, 9 und 10 sowie § 20a in der Fassung des Bundesgesetzes BGBl. I Nr. 202/2021 treten rückwirkend mit 1. September 2021 in Kraft.
-_____________________
-*) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
+(22) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2022 treten wie folgt in Kraft:
+1. § 4 Abs. 4, § 9 Abs. 1a, § 10 Abs. 1a, § 11 Abs. 2, § 11a Abs. 1, § 12 Abs. 2, 3, 5, 6, 8, 9 und 10 sowie § 20a rückwirkend mit 1. September 2022,
+2. § 12 Abs. 4 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12161656","since":"1989-01-01"} -->
