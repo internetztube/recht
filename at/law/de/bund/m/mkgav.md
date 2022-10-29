@@ -252,8 +252,19 @@ in einer Kanzlei oder Teamassistenz von der nachgeordneten Dienstbehörde bis zu
 **Spartenspezifische Grundausbildung für Bedienstete aus anderen Bereichen der Verwaltung**
 § 20. Für Bedienstete aus anderen Bereichen der Verwaltung, die im Zusammenhang mit ihrer bisherigen Verwendung eine Grundausbildung absolviert haben, kann im Einvernehmen mit dem Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz eine den Bedürfnissen der in Aussicht genommenen Verwendung entsprechende spartenspezifische Grundausbildung angeboten werden. Sonstige Anrechnungsmöglichkeiten (§ 30 BDG 1979) in Abstimmung mit dem Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz bleiben davon unberührt.
 
+## § 20a
+<!-- {"label":"§ 20a","id":"NOR40247856","since":"2022-10-29"} -->
+
+**Vorausbildung für den gehobenen Justizdienst**
+§ 20a. Auf Bedienstete, die zu einer Grundausbildung für den gehobenen Justizdienst zugelassen werden sollen und für die die Absolvierung einer fachdienstwertigen Grundausbildung im Bereich der Gerichte und Staatsanwaltschaften lediglich eine Zulassungsvoraussetzung darstellt, sind die Bestimmungen dieser Verordnung mit der Maßgabe anzuwenden, dass
+- 1. an die Stelle der Pflichtmodule (§ 12) ein fünfzehntägiger Ausbildungslehrgang tritt, in dem die Inhalte der in § 12 Abs. 1 Z 1 bis 5 angeführten Pflichtmodule in komprimierter Form vermittelt werden und die praktischen Übungen entfallen, wobei der vorvorletzte Tag des Lehrgangs der Wiederholung, der vorletzte Tag der Vorbereitung auf die Abschlussprüfung und der letzte Tag der Abhaltung der Abschlussprüfung dient;
+- 2. die Anlage 2 mit der Maßgabe zur Anwendung kommt, dass die Ausbildungsinhalte im Straf-, Zivil- und Außerstreitrecht jeweils drei Tage, im Exekutions- und Insolvenzrecht zwei Tage und im Bereich Gebühren und Kosten einen Tag umfassen;
+- 3. die praktische Verwendung gemäß § 10 Abs. 4 zumindest 80 Arbeitstage zu dauern hat, wobei ein möglichst großer Teil vor Beginn des Ausbildungslehrgangs zu absolvieren ist und die jeweiligen praktischen Ausbildungsstationen vom Bundesministerium für Justiz mit Rücksicht auf die in Aussicht genommene Verwendung festzulegen sind;
+- 4. die Abschlussprüfung (§ 12 Abs. 5) an einem Tag stattfindet und sich auf das kommissionelle Fachgespräch beschränkt.
+Die Anrechnungsbestimmungen (§ 18) bleiben unberührt.
+
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40209102","since":"2019-01-01"} -->
+<!-- {"label":"§ 21","id":"NOR40247855","since":"2022-10-29","amended_by":"BGBl. II Nr. 402/2022"} -->
 
 **6. Abschnitt**
 **Schluss- und Übergangsbestimmungen**
@@ -281,6 +292,7 @@ in einer Kanzlei oder Teamassistenz von der nachgeordneten Dienstbehörde bis zu
   - c) Grundausbildung nach der Verordnung des Bundesministers für Justiz, BGBl. Nr. 507/1973, mit der die Ausbildung für die Gerichtsvollzieherfachprüfung und die Gerichtsvollzieherfachprüfung geregelt werden.
 (4) Vor dem Inkrafttreten dieser Verordnung begonnene, zum Teil oder zur Gänze absolvierte Praxiszeiten sowie Ausbildungskurse, Kursteile und Ausbildungsmodule sind in Abstimmung mit dem Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz auf die nach der vorliegenden Verordnung vorgesehenen Zeiten praktischer Verwendung und Module anzurechnen (§ 30 BDG 1979). An gesetzlichen Überstellungsvoraussetzungen (wie beispielsweise den Bestimmungen der Z 3.20 der Anlage 1 zum BDG 1979) tritt dadurch keine Änderung ein. Bereits vor dem Inkrafttreten der vorliegenden Verordnung begonnene Grundausbildungslehrgänge können in Abstimmung mit dem Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz nach den bisher geltenden Bestimmungen abgeschlossen werden.
 (5) Soweit nach den im Abs. 2 genannten Regelungen Prüfungskommissionen eingerichtet wurden, gelten diese bis zum Ablauf der vorgesehenen Funktionsperiode als Prüfungskommissionen nach der vorliegenden Verordnung bestellt.
+(6) § 20a samt Überschrift in der Fassung der Verordnung BGBl. I Nr. 402/2022 tritt mit dem der Kundmachung folgenden Tag in Kraft. Bedienstete, die die Voraussetzungen für eine verkürzte Grundausbildung nach § 20a erfüllen und bereits vor Inkrafttreten des § 20a mit der Grundausbildung nach dem dritten Abschnitt dieser Verordnung begonnen haben, können die begonnene Grundausbildung fortsetzen oder unter Anrechnug der in den letzten sechs Monaten absolvierten Praxiszeiten und Fachinhalte in die verkürzte Grundausbildung nach § 20a wechseln.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40209103","since":"2019-01-01"} -->
