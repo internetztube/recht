@@ -13,30 +13,30 @@ language_status: "official"
 # Anstellungserfordernisse für Elementarpädagoginnen und Elementarpädagogen und Erzieherinnen und Erzieher
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40018099","since":"2016-07-22","amended_by":"LGBl. Nr. 53/2016"} -->
+<!-- {"label":"§ 1","id":"LBG40025080","since":"2022-10-29","amended_by":"LGBl. Nr. 85/2022"} -->
 
 **§ 1**
 **Anstellungserfordernisse**
 (1) Fachliche Anstellungserfordernisse sind:
-- 1. für Kindergärtner(innen):
-  - a) die erfolgreiche Ablegung der Befähigungsprüfung für Kindergärtner(innen) bzw. für Kindergärten oder der Reife- und Befähigungsprüfung für Kindergärten oder
-  - b) die erfolgreiche Ablegung der Reife- und Diplomprüfung für Kindergärten gemäß § 98 Abs. 1 des Schulorganisationsgesetzes (SchOG), BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2015, oder
-  - c) die erfolgreiche Ablegung der Diplomprüfung im Rahmen eines Kollegs gemäß § 95 Abs. 3a SchOG;
-- 2. für Sonderkindergärtner(innen):
-  - a) die erfolgreiche Ablegung der Befähigungsprüfung für Sonderkindergärtner(innen) oder der Befähigungsprüfung für Sonderkindergärten und Frühförderung oder
-  - b) die erfolgreiche Ablegung der Reife- und Diplomprüfung für Sonderkindergärten und Frühförderung gemäß § 98 Abs. 3 SchOG;
-- 3. für Erzieher(innen) an Horten und für Erzieher(innen) an Schülerheimen, die ausschließlich oder vorwiegend für Schüler(innen) von Pflichtschulen bestimmt sind:
-  - a) die erfolgreiche Ablegung der Befähigungsprüfung für Erzieher(innen) oder der Reife- und Befähigungsprüfung für Erzieher(innen) oder
-  - b) die erfolgreiche Ablegung der Reife- und Diplomprüfung für Sozialpädagogik gemäß § 106 Abs. 1 SchOG oder
-  - c) die erfolgreiche Ablegung der Befähigungsprüfung für Kindergärtner(innen) und Horterzieher(innen) oder der Reife- und Befähigungsprüfung für Kindergärten und Horte oder
-  - d) die erfolgreiche Ablegung der Reife- und Diplomprüfung für Kindergärten und Horte gemäß § 98 Abs. 1 SchOG oder
-  - e) die erfolgreiche Ablegung der Diplomprüfung im Rahmen eines Kollegs gemäß § 95 Abs. 3a oder § 103 Abs. 3 SchOG oder
-  - f) die erfolgreiche Ablegung einer Lehrbefähigungs- oder Lehramtsprüfung;
-- 4. für Erzieher(innen) an Sonderhorten und für Erzieher(innen) an Schülerheimen, die ausschließlich oder vorwiegend für Schüler(innen) von Sonderschulen bestimmt sind:
-  - a) die erfolgreiche Ablegung der Befähigungsprüfung für Sondererzieher(innen) oder
-  - b) die erfolgreiche Ablegung der Diplomprüfung für Sondererzieher(innen) gemäß § 106 Abs. 3 SchOG oder
-  - c) die erfolgreiche Ablegung der Lehramtsprüfung für Sonderschulen.
-(2) Für Kindergärtner(innen), die mit der Führung von Gruppen an gemischtsprachigen Kindergärten betraut sind, ist fachliches Anstellungserfordernis überdies eine ausreichende Kenntnis der betreffenden Volksgruppensprache (Kroatisch oder Ungarisch). Der Nachweis dieser Kenntnis ist durch entsprechende Zeugnisse oder den erfolgreichen Besuch von entsprechenden Kursen spätestens ein Jahr nach Anstellung zu erbringen. Falls innerhalb dieser Frist aus Gründen, die der Bewerber (die Bewerberin) nicht zu vertreten hat, ein entsprechender Nachweis nicht erbracht werden konnte, so ist dieser Nachweis unverzüglich nach Abschluß des Kurses zu erbringen. In diesen Fällen ist das Dienstverhältnis auf längstens zwei Jahre zu befristen, wobei nach erfolgreichem Abschluß des Kurses das Dienstverhältnis in ein unbefristetes umgewandelt werden kann.
+- 1. für Elementarpädagoginnen und Elementarpädagogen die erfolgreiche Ablegung eines der folgenden Ausbildungsabschlüsse:
+  - a) Reife- und Diplomprüfung oder Diplomprüfung für Elementarpädagogik oder
+  - b) Reife- und Diplomprüfung oder Diplomprüfung für Kindergärten oder
+  - c) Befähigungsprüfung für Kindergärtnerinnen und Kindergärtner oder Reife- und Befähigungsprüfung für Kindergärten oder
+  - d) Absolvierung des Hochschullehrgangs „Elementarpädagogik“ im Ausmaß von 60 ECTS an einer Pädagogischen Hochschule;
+- 2. für Inklusive Elementarpädagoginnen und Elementarpädagogen die erfolgreiche Ablegung eines der folgenden Ausbildungsabschlüsse:
+  - a) Diplomprüfung für Sonderkindergärten und Frühförderung oder
+  - b) Befähigungsprüfung für Sonderkindergärtnerinnen oder Befähigungsprüfung für Sonderkindergärten und Frühförderung oder
+  - c) Diplomprüfung für Inklusive Elementarpädagogik oder
+  - d) Absolvierung des Hochschullehrgangs „Inklusive Elementarpädagogik“ im Ausmaß von 90 ECTS an einer Pädagogischen Hochschule;
+- 3. für Erzieherinnen und Erzieher an Horten und Schülerheimen, die ausschließlich oder vorwiegend für Schülerinnen und Schüler von Pflichtschulen bestimmt sind:
+  - a) die erfolgreiche Ablegung der Befähigungsprüfung oder der Reife- und Befähigungsprüfung für Erzieherinnen und Erzieher oder
+  - b) die erfolgreiche Ablegung der Befähigungsprüfung für Kindergärtnerinnen und Kindergärtner und Horterzieherinnen und Horterzieher oder der Reife- und Befähigungsprüfung für Kindergärten und Horte oder
+  - c) die erfolgreiche Ablegung einer Lehrbefähigungs- oder Lehramtsprüfung oder
+  - d) Reife- und Diplomprüfung oder Diplomprüfung für Elementarpädagogik mit der Zusatzausbildung Hortpädagogik;
+- 4. für Erzieherinnen und Erzieher an Sonderhorten und an Schülerheimen, die ausschließlich oder vorwiegend für Schülerinnen und Schüler von Sonderschulen bestimmt sind:
+  - a) die erfolgreiche Ablegung der Befähigungsprüfung für Sondererzieherinnen und Sondererzieher oder
+  - b) die erfolgreiche Ablegung der Lehramtsprüfung für Sonderschulen.
+(2) Für Elementarpädagoginnen und Elementarpädagogen, die mit der Führung von Gruppen an gemischtsprachigen Kindergärten betraut sind, ist fachliches Anstellungserfordernis überdies eine ausreichende Kenntnis der betreffenden Volksgruppensprache (Kroatisch oder Ungarisch). Der Nachweis dieser Kenntnis ist durch entsprechende Zeugnisse oder den erfolgreichen Besuch von entsprechenden Kursen spätestens ein Jahr nach Anstellung zu erbringen. Falls innerhalb dieser Frist aus Gründen, die der Bewerber (die Bewerberin) nicht zu vertreten hat, ein entsprechender Nachweis nicht erbracht werden konnte, so ist dieser Nachweis unverzüglich nach Abschluß des Kurses zu erbringen. In diesen Fällen ist das Dienstverhältnis auf längstens zwei Jahre zu befristen, wobei nach erfolgreichem Abschluß des Kurses das Dienstverhältnis in ein unbefristetes umgewandelt werden kann.
 (3) Für die Fälle, in denen keine geeignete Person zur Verfügung steht, welche das in Betracht kommende Anstellungserfordernis nach Abs. 2 erfüllt, werden die Anstellungserfordernisse nach Abs. 1 als ausreichend anerkannt.
 
 ## § 2
@@ -60,11 +60,11 @@ die erfolgreiche Ablegung einer der in § 1 Abs. 1 Z 1 genannten Prüfungen;
 die erfolgreiche Ablegung einer anderen als der in § 1 Abs. 1 Z 4 lit. b genannten Lehrbefähigungs- oder Lehramtsprüfung oder einer der in § 1 Abs. 1 Z 1 oder in § 1 Abs. 1 Z 3 genannten Prüfungen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40018100","since":"2016-07-22","amended_by":"LGBl. Nr. 53/2016"} -->
+<!-- {"label":"§ 3","id":"LBG40025081","since":"2022-10-29","amended_by":"LGBl. Nr. 85/2022"} -->
 
 **§ 3**
 **Zeugnisse und Ausbildungsnachweise**
-(1) Die in den §§ 1 und 2 angeführten Prüfungen sind durch Zeugnisse offentlicher oder mit dem Öffentlichkeitsrecht ausgestatteter Schulen oder staatlicher Prüfungskommissionen, die auf Grund schulrechtlicher Vorschriften eingerichtet sind, nachzuweisen.
+(1) Die in den §§ 1 und 2 angeführten Prüfungen sind durch Zeugnisse öffentlicher oder mit dem Öffentlichkeitsrecht ausgestatteter Schulen oder staatlicher Prüfungskommissionen, die auf Grund schulrechtlicher Vorschriften eingerichtet sind, nachzuweisen.
 (2) Ausländische Zeugnisse sind als Nachweis gemäß Abs. 1 nur zuzulassen, wenn sie schulbehördlich österreichischen Zeugnissen der verlangten Art als gleichwertig anerkannt (nostrifiziert) worden sind. Von der Nostrifikationspflicht ausgenommen sind Zeugnisse im Anwendungsbereich der §§ 3a bis 3e.
 
 ## § 3a
@@ -131,7 +131,7 @@ Den in § 3a genannten Ausbildungsnachweisen sind Nachweise über Ausbildungen o
 Eine in einem anderen Bundesland ausgesprochene Anerkennung von Ausbildungsnachweisen im Sinne des § 3a entspricht der Anerkennung nach diesem Gesetz.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40023615","since":"2021-05-15","amended_by":"LGBl. Nr. 31/2021"} -->
+<!-- {"label":"§ 4","id":"LBG40025082","since":"2022-10-29","amended_by":"LGBl. Nr. 85/2022"} -->
 
 **§ 4**
 **Außerkrafttreten und Inkrafttreten**
@@ -139,6 +139,7 @@ Eine in einem anderen Bundesland ausgesprochene Anerkennung von Ausbildungsnachw
 (2) In der Fassung des Gesetzes LGBl. Nr. 6/2008 treten die §§ 1 bis 5 samt Überschrift mit 1. September 2007 in Kraft.
 (3) § 1 Abs. 1, § 3 Abs. 2, §§ 3a bis 3e und 5 in der Fassung des Gesetzes LGBl. Nr. 53/2016 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig tritt § 3 Abs. 3 bis 9 außer Kraft.
 (4) § 3b Abs. 5 in der Fassung des Gesetzes LGBl. Nr. 31/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(5) Der Titel, § 1 Abs. 1 und 2 sowie § 3 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 85/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 5
 <!-- {"label":"§ 5","id":"LBG40018102","since":"2016-07-22","amended_by":"LGBl. Nr. 53/2016"} -->
