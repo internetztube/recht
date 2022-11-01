@@ -1,0 +1,147 @@
+---
+title: "GAP-Strategieplan-Anwendungsverordnung"
+short: "GSP-AV"
+type: "verordnungen"
+first_published: "BGBl. II Nr. 403/2022"
+source_id: "20012055"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# GAP-Strategieplan-Anwendungsverordnung
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40247861","since":"2022-11-01"} -->
+
+**Verfahren für die Antragstellung**
+§ 4. (1) Die Anträge und Anzeigen sind über die Website „www.eama.at“ bei der AMA durch automationsunterstützte und strukturierte Datenübertragung und unter Verwendung der vorgesehenen Online-Formulare (Online-Antrag) einzureichen. Zur Sicherstellung der Datenintegrität bei Online-Anträgen hat entsprechend dem Stand der Technik jede Übertragung verschlüsselt zu erfolgen (Transportverschlüsselung) und ist auch eine Verschlüsselung der Inhalte durch asymmetrische Verschlüsselungsverfahren vorzusehen (Inhaltsverschlüsselung).
+(2) Abweichend von Abs. 1 können Meldungen sowie Anträge auf elektronischem Weg unter Verwendung der verfügbar gemachten Formulare durch Hochladen eines eigenhändig unterschriebenen Formulars oder Dokuments (E-Antrag), in Papierform, mittels E-Mail oder Telefax eingereicht werden, wenn dies auf der Homepage der AMA sowie auf den verfügbar gemachten Anträgen und Anzeigen ausdrücklich ermöglicht wird.
+(3) Die in Abs. 1 genannten Anträge sind unter Verwendung der vorgesehenen Online-Applikation nach qualifizierter elektronischer Signatur des Antragstellers gemäß § 4 des EGovernment-Gesetzes (E-GovG), BGBl. I Nr. 10/2004, einzureichen. Zur Vermeidung von Missbräuchen ist durch geeignete technische und organisatorische Maßnahmen zu gewährleisten, dass der Antrag oder die Anzeige nur von demjenigen eingebracht werden kann, der als Antragsteller bezeichnet wird.
+(4) Die AMA hat zu protokollieren, wann die Daten der Anträge bei ihr eingelangt sind (Tag und Uhrzeit bei Online-Anträgen bzw. Tag bei den Anträgen gemäß Abs. 2) und dies auf Anfrage dem Einreicher bekannt zu geben; für dieses Protokoll gelten die Aufbewahrungsfristen gemäß § 16 sinngemäß.
+(5) Sofern durch länger andauernde technische Probleme im eAMA-Bereich oder im Bereich der qualifizierten elektronischen Signatur eine fristgerechte Einreichung der Online-Anträge nicht sichergestellt werden kann, hat die AMA auf ihrer Internetseite unverzüglich die notwendigen (Ersatz-)Maßnahmen zur Ermöglichung einer fristgerechten Antragstellung bekanntzugeben.
+(6) Abweichend von den Abs. 1 bis 5 gelten für die Projektmaßnahmen 73-02, 73-07, 73-12, 73-13, 73-14, 73-17 und 75-02 sowie die Projektmaßnahmen 73-15, 77-02 und 78-03, soweit es sich um kofinanzierte Förderungen des Bundesministeriums für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, des Klima- und Energiefonds oder des Bundesministeriums für Arbeit und Wirtschaft – ausgenommen die Themenbereiche Alpenkonvention und Tourismus – handelt, die Festlegungen der jeweils zuständigen Bewilligenden Stelle für die Verfahren zur Antragstellung.
+
+## § 32
+<!-- {"label":"§ 32","id":"NOR40247889","since":"2022-11-01"} -->
+
+**3. Abschnitt**
+**Antragstellung**
+**Sonderbestimmungen zum Antragsverfahren**
+§ 32. (1) Antragsteller, die die in § 4 Abs. 1 genannten Anträge nicht unmittelbar selbst online direkt bei der AMA einreichen, können sich der Landwirtschaftskammer bedienen. Die Landwirtschaftskammer hat den Antragstellern eine derartige Hilfestellung anzubieten.
+(2) Für einen für die Tätigkeit der Landwirtschaftskammer gemäß Abs. 1 notwendigen Zugriff auf einzelbetriebliche Daten sind Datensicherheitsmaßnahmen zu setzen, die unter Berücksichtigung des Stands der Technik und der bei der Durchführung erwachsenden Kosten ein Schutzniveau gewährleisten, das den von der Verwendung ausgehenden Risiken und der Art der zu schützenden Daten angemessen ist. Insbesondere ist Protokoll zu führen, damit tatsächlich durchgeführte Verwendungsvorgänge, wie zB Änderungen, Abfragen und Übermittlungen, im Hinblick auf ihre Zulässigkeit im notwendigen Ausmaß nachvollzogen werden können. Die Verwendung der Daten durch die Landwirtschaftskammer ist nur zulässig, wenn und soweit dies zur ordnungsgemäßen Erfüllung ihrer Tätigkeit zur Hilfestellung für den Antragsteller im Rahmen dieser Verordnung erforderlich ist.
+(3) Wird ein Antrag gemäß Abs. 1 eingereicht, hat der die Eingabe tätigende Bedienstete der Landwirtschaftskammer die Identität des Antragstellers oder, sofern sich der Antragsteller durch eine andere Person vertreten lässt, das Vorliegen einer Bevollmächtigung zur Antragstellung zu prüfen und mit seiner elektronischen Kennung zu bestätigen, dass er im Auftrag und nach den Vorgaben des jeweiligen Antragstellers den Antrag eingegeben hat. Handlungen und Unterlassungen des Bediensteten der Landwirtschaftskammer sind unmittelbar dem Antragsteller zuzurechnen.
+(4) Der Antragsteller hat mit qualifizierter elektronischer Signatur die Einreichung des Antrags zu bestätigen. Abweichend vom ersten Satz kann im begründeten Ausnahmefall ein Antragsteller, der sich gemäß Abs. 1 der Landwirtschaftskammer bedient, anstelle der Nutzung der Handysignatur mittels Hochladen der eigenhändig unterzeichneten Verpflichtungserklärung den Antrag stellen.
+(5) Anträge und Anzeigen gemäß § 4 Abs. 2, die mithilfe der Landwirtschaftskammer abgegeben werden, sind im Original der AMA weiterzuleiten. Für die Rechtzeitigkeit der Antragstellung ist deren Einlangen in der AMA maßgeblich. Für das Verfahren bei der Ausfüllung der E-Anträge oder Papier-Anträge sind die Abs. 1 bis 3 sinngemäß anzuwenden.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR40247890","since":"2022-11-01"} -->
+
+**Einreichfristen des Mehrfachantrags**
+§ 33. (1) Der Mehrfachantrag umfasst den geodatenbasierten Antrag gemäß Art. 65 Abs. 4 lit. a der Verordnung (EU) 2021/2116 sowie allfällige tierbezogene Fördermaßnahmen.
+(2) Die Antragsfrist beginnt mit November des dem Antragsjahr vorangehenden Kalenderjahres. Für die Einreichung gelten folgende Endtermine:
+- 1. bis spätestens am 31. Dezember des dem Antragsjahr vorangehenden Kalenderjahres der Antrag für die Teilnahme an Fördermaßnahmen gemäß den Art. 31, 70 und 72 der Verordnung (EU) 2021/2115 (Maßnahmenantrag),
+- 2. bis spätestens am 15. April des Antragsjahres
+  - a) Antrag auf Direktzahlungen gemäß Art. 16 der Verordnung (EU) 2021/2115,
+  - b) Antrag auf Ausgleichszulage gemäß Art. 71 der Verordnung (EU) 2021/2115,
+  - c) Lage, Ausmaß und Schlagnutzung der Flächen und Landschaftselemente einschließlich allfälliger Codes (Feldstücksliste),
+  - d) Tierliste,
+  - e) Beilage für Tierwohl-Weide im Rahmen der Fördermaßnahme 31-04,
+  - f) Beilage für gefährdete Nutztiere im Rahmen der Fördermaßnahme 70-06 und
+  - g) Anzahl der Bio-Bienenstöcke im Rahmen der Fördermaßnahme 70-02
+- 3. bis spätestens am 15. Juli des Antragsjahres die Almauftriebsliste, wobei für die spätestens zum 15. Juli aufgetriebenen Rinder die Alm/Weidemeldung Rinder gemäß § 8 der Rinderkennzeichnungs-Verordnung 2021, BGBl. II Nr. 174/2021, die Almauftriebsliste ersetzt,
+- 4. bis spätestens am 31. August des Antragsjahres die Zwischenfrucht-Begrünungen für die Varianten 1 bis 3 im Rahmen der Fördermaßnahme 31-01,
+- 5. bis spätestens am 30. September des Antragsjahres die Zwischenfrucht-Begrünungen für die Varianten 4 bis 7 im Rahmen der Fördermaßnahme 31-01 und
+- 6. bis spätestens am 30. November des Antragsjahres die bodennah ausgebrachte bzw. separierte Güllemenge im Rahmen der Fördermaßnahme 70-08.
+(3) Nach Ablauf der in Abs. 2 genannten Termine sind folgende Änderungen zulässig:
+- 1. Korrekturen, die sich als Folge des Flächenmonitorings gemäß § 38 oder von Vorabprüfungen gemäß § 35 ergeben, innerhalb von 14 Kalendertagen nach Erhalt der Information der AMA,
+- 2. sofern der Begünstigte noch nicht auf einen Verstoß hingewiesen wurde oder von der Absicht unterrichtet wurde, eine Vor-Ort-Kontrolle durchzuführen oder bei einer Vor-Ort-Kontrolle ein Verstoß festgestellt wurde,
+  - a) die Änderung der Schlagnutzungsart bis 15. Juli des Antragsjahres,
+  - b) Änderungen der Antragsangaben, die nicht mit Prämienerhöhungen oder anderen förderrelevanten Vorteilen verbunden sind und zum Zeitpunkt der Korrektur noch prüfbar oder belegbar sind,
+  - c) die gänzliche oder teilweise Rücknahme des Förderantrags längstens bis 30. September,
+  - d) die Rücknahme einzelner Flächen oder Tiere nach dem 30. September und
+  - e) die Korrektur der Durchschnittstierliste, sofern dafür geeignete Nachweise erbracht werden.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR40247891","since":"2022-11-01"} -->
+
+**Inhalt des Mehrfachantrags**
+§ 34. (1) Der Antragsteller hat auf den im eAMA verfügbar gemachten Unterlagen
+- 1. bei den vorausgefüllten Formularen die Angaben zu überprüfen, gegebenenfalls zu aktualisieren und die Teilnahme an den jeweiligen Fördermaßnahmen zu beantragen,
+- 2. auf dem geografischen Beihilfeantragsformular innerhalb der Referenzparzellen die Schläge zu digitalisieren und damit deren Lage, Ausmaß und Nutzung anzugeben,
+- 3. zu erklären, dass er von den für die betreffenden Fördermaßnahmen geltenden Voraussetzungen Kenntnis genommen hat und
+- 4. die Angaben zu bestätigen.
+(2) Der Antrag hat zusätzlich folgende Angaben zu enthalten:
+- 1. Name/Firma, Geburtsdatum, Geschlecht und Anschrift des Antragstellers (einschließlich Telefonnummer und E-Mail),
+- 2. Betriebsnummer; verfügt der Antragsteller über mehrere Betriebsnummern, so hat er die Hauptbetriebsnummer zu kennzeichnen,
+- 3. Sozialversicherungsnummer, Firmenbuchnummer oder Vereinsregisterzahl des Antragstellers,
+- 4. gegebenenfalls Steuernummer und Angaben über die Zugehörigkeit zu einer Gruppe gemäß Art. 2 Z 11 der Richtlinie 2013/34/EU über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG, ABl. Nr. L 182 vom 29.6.2013 S. 19, einschließlich der Steuer- und Firmenbuchnummern der verbundenen Mutter- und Tochterunternehmen sowie des obersten Mutterunternehmens,
+- 5. Bankverbindung und Namenskonto bei einem Kreditinstitut,
+- 6. gegebenenfalls den Nachweis eines aktiven Landwirts,
+- 7. Einzelheiten zu den betreffenden Fördermaßnahmen,
+- 8. gegebenenfalls die für die Überprüfung der Förderfähigkeit im Rahmen der betreffenden Fördermaßnahmen erforderlichen Belege,
+- 9. im Fall der Haltung von landwirtschaftlichen Nutztieren außer Rindern die Tierliste zum Stichtag 1. April (Stichtagstierliste) des Antragsjahres, wobei bei im Jahresverlauf schwankenden Tierbeständen zusätzlich zur Stichtagstierliste eine Durchschnittstierliste über den durchschnittlichen Viehbestand des Antragsjahres abzugeben ist,
+- 10. im Falle der Teilnahme an der Fördermaßnahme 31-04 eine tierbezogene Beantragung mit ohrmarkenbezogenen Angaben zu Tierart, Geschlecht, Geburtsdatum für die geweideten Schafe und Ziegen mit Beantragungsstichtag 1. April des Antragsjahres (Weideliste Tierwohl-Weide Schafe und Ziegen). Tierzugänge sind binnen sieben Kalendertagen zu melden; wenn der angegebene Zugangstermin mehr als sieben Kalendertage vor der jeweiligen Meldung liegt, werden sieben Kalendertage vor Abgabe der tierbezogene Meldung anerkannt. Ein Abgang von beantragten Tieren ist zu melden,
+- 11. im Fall des Auftriebs von Tieren auf Almen und Gemeinschaftsweiden
+  - a) die Alpung oder das Weiden von Rindern durch Heranziehung der Alm/Weidemeldung bei Rindern,
+  - b) bei Schafen und Ziegen je Tierhalter die Almauftriebsliste mit ohrmarkenbezogenen Angaben zu Tierart, Geschlecht, Geburtsdatum, gegebenenfalls ob gemolken wird sowie Auftriebsdatum, voraussichtliches Abtriebsdatum und tatsächliches Abtriebsdatum,
+  - c) bei sonstigen Tieren je Tierhalter die Almauftriebsliste mit Angaben zu Tierkategorie und Stückzahl sowie Auf-/Abtriebsdatum und
+  - d) sonstige förderrelevante Angaben für die Fördermaßnahmen 70-12 und 70-13.
+Die in lit. b und c genannte Almauftriebsliste der Tierhalter kann durch den Almverantwortlichen eingereicht werden. Der Altersstichtag für die Angabe der Tierkategorien und für die Berechnung ist für alle Tierkategorien der 1. Juli des Antragsjahres. Tierzugänge bei Rindern sind binnen 14 Kalendertagen und bei Schafen und Ziegen binnen sieben Kalendertagen zu melden; wenn der angegebene Zugangstermin bei Rindern mehr als 14 Kalendertage bzw. bei Schafen und Ziegen mehr als sieben Kalendertage vor der jeweiligen Meldung liegt, werden 14 bzw. sieben Kalendertage vor Abgabe der tierbezogenen Meldung anerkannt. Der sich somit ergebende Tierzugangstag ist für die Ermittlung der Mindestalpungsdauer von 60 Kalendertagen heranzuziehen. Der Tag des Almabtriebes wird bei der Ermittlung der Alpungsdauer nicht berücksichtigt. Ein Abgang von beantragten Tieren ist zu melden,
+- 12. zweckdienliche Angabe zur eindeutigen Identifizierung aller landwirtschaftlichen und gegebenenfalls nicht-landwirtschaftlichen Flächen des Betriebs auf dem geografischen Beihilfeantragsformular in Bezug auf Lage und Ausmaß in ha mit vier Nachkommastellen abgeschnitten, und Schlagnutzung gemäß § 22 Z 2, wobei
+  - a) bei Hanfflächen im Fall des Anbaus verschiedener Hanfsorten je Hanfsorte ein eigener Schlag zu bilden ist, einschließlich Sortenangabe und Angabe der Saatgutmenge pro ha,
+  - b) bei seltenen landwirtschaftlichen Kulturpflanzen je Sorte ein eigener Schlag zu bilden ist, einschließlich Sortenangabe,
+  - c) gegebenenfalls je Sorte und Pflanzjahr bei Weinflächen ein eigener Schlag zu bilden ist,
+  - d) die Landschaftselemente gemäß Anlage 2, die in der Verfügungsgewalt des Antragstellers stehen und im Rahmen von GLÖZ 8 oder für Fördermaßnahmen zu erhalten sind, anzugeben sind,
+  - e) sonstige punktförmige Landschaftselemente, die in der Verfügungsgewalt des Antragstellers stehen und für Fördermaßnahmen zu erhalten sind, anzugeben sind und
+  - f) im Rahmen der Fördermaßnahme 70-02 bei allen Flächen, der Fördermaßnahme 70-03 bei Grünland- und Ackerfutterflächen, der Fördermaßnahmen 70-09 und 70-10 bei Obst-, Hopfen- und Weinflächen sowie der Fördermaßnahme 70-12 bei Almweideflächen und der Fördermaßnahme 70-14 bei Ackerflächen anzugeben ist, ob und welche Art von Pflanzenschutzmitteln auf der Fläche verwendet werden,
+- 13. im Falle der Bewässerung von Flächen die Angabe, ob eine Bewilligung der Wasserrechtsbehörde vorhanden ist.
+(3) Im Fall des Anbaus von Hanf sind Kopien der Originaletiketten zum Nachweis der Verwendung von zertifiziertem Saatgut und, falls nicht aus den Etiketten ersichtlich, zusätzlich eine Kopie des Rechnungsbelegs zum Nachweis der verwendeten Saatgutmenge mit dem Mehrfachantrag oder, sofern die Aussaat nach dem 15. April erfolgt, bis spätestens 30. Juni des Antragsjahres vorzulegen. Bei Anbau von Hanf als Zwischenfrucht sind die Kopien bis spätestens 31. August des Antragsjahres vorzulegen. Die Originaletiketten sind sorgfältig am Betrieb aufzubewahren und auf Anfrage der AMA zu übermitteln.
+(4) Landwirte, die die Anforderungen nach Art. 9 der Verordnung (EU) 2018/848 über die ökologische/biologische Produktion und die Kennzeichnung von ökologischen/biologischen Erzeugnissen und zur Aufhebung der Verordnung (EG) Nr. 834/2007, ABl. Nr. L 150 vom 14.6.2018 S. 1, für die ökologische/biologische Landwirtschaft erfüllen, jedoch nicht an der Fördermaßnahme 70-02 teilnehmen, haben am Antrag darauf hinzuweisen. Erfüllen lediglich Teilbetriebe eines Landwirts die Anforderungen für die ökologische/biologische Landwirtschaft, sind zusätzlich die Flächen zu codieren.
+
+## § 77
+<!-- {"label":"§ 77","id":"NOR40247934","since":"2022-11-01"} -->
+
+**2. Abschnitt**
+**Antragstellung**
+**Förderantrag und Zahlungsantrag**
+§ 77. (1) Förderungen sind mittels eines Förderantrags und eines Zahlungsantrags zu beantragen. Für mehrjährige Projekte, ausschließlich investive Projekte ausgenommen, sind jährliche Teilzahlungsanträge anzustreben.
+(2) Abweichend von Abs. 1 ist die Förderung im Sektor Obst und Gemüse durch Vorlage eines operationellen Programms samt Jahresarbeitsprogrammen sowie durch Vorlage zumindest eines Zahlungsantrags je Jahresarbeitsprogramm zu beantragen.
+(3) Die im Projekt geplanten Leistungen sind im Förderantrag den maßnahmenspezifischen Fördergegenständen zuzuordnen und in die Ebenen Arbeitspakete und Aktivitäten zu gliedern. Der Detailierungsgrad der Darstellung der geplanten Leistungen kann maßnahmenspezifisch vorgegeben werden. Für mehrjährige Projekte kann die Vorlage von Jahresarbeitsprogrammen vorgeschrieben werden.
+(4) Für die Fördermaßnahmen 55-01 und 55-06 können Förder- und Zahlungsanträge im Auftrag von im Bereich der Bienenzucht und Imkereiwirtschaft bundes- und landesweit tätigen Organisationen auch von einer bundesweit tätigen Organisation, die diese Organisationen repräsentiert, gestellt werden, auch wenn der bundesweit tätigen Organisation im Rahmen der betreffenden Sektormaßnahme selbst keine Kosten entstanden sind.
+
+## § 79
+<!-- {"label":"§ 79","id":"NOR40247936","since":"2022-11-01"} -->
+
+**Einreichung Sektormaßnahmen Obst und Gemüse**
+§ 79. (1) Das operationelle Programm ist bis zum 15. September des dem Kalenderjahr, mit dem das operationelle Programm beginnt, vorangegangenen Jahres einzureichen; davon abweichend ist ein im Jahr 2023 beginnendes operationelles Programm einschließlich des Jahresarbeitsprogramms 2023 bis 15. November 2022 einzureichen.
+(2) Das Jahresarbeitsprogramm für das Folgejahr ist bis zum 15. September einzureichen.
+(3) Der Zahlungsantrag für die Endzahlung eines Jahresarbeitsprogramms ist bis zum 15. Februar des Folgejahres einzureichen.
+(4) Teilzahlungsanträge für den dem Monat der Vorlage jeweils vorangegangenen Dreimonatszeitraum sind bis 30. April bzw. 31. Juli und 31. Oktober einzureichen. Anträge auf Teilzahlungen unter 1 000 € sind nicht zulässig. Überschreitet die Höhe der Förderung für das Jahresarbeitsprogramm 100 000 €, sind jedenfalls Teilzahlungen zu beantragen.
+
+## § 81
+<!-- {"label":"§ 81","id":"NOR40247938","since":"2022-11-01"} -->
+
+**Inhalte des Förderantrags**
+§ 81. (1) Der Förderantrag hat jedenfalls zu enthalten:
+- 1. Name des Förderwerbers (bei Personenvereinigungen, im Firmenbuch eingetragene Personengesellschaften und juristischen Personen zusätzlich Angabe des Vertretungsbefugten einschließlich Geburtsdatum und Geschlecht),
+- 2. Anschriften des Förderwerbers (Zustelladresse, Betriebsadresse, E-Mailadresse, Investitionsstandort),
+- 3. Betriebsnummer bzw. Klientennummer (sofern vorhanden), Firmenbuchnummer, ZVR-Zahl und gegebenenfalls Sozialversicherungsnummer,
+- 4. gegebenenfalls Angaben zur Größe des Unternehmens (KMU oder großes Unternehmen),
+- 5. gegebenenfalls Steuernummer und Angaben über die Zugehörigkeit zu einer Gruppe gemäß Art. 2 Z 11 der Richtlinie 2013/34/EU einschließlich der Steuer- und Firmenbuchnummern der verbundenen Mutter- und Tochterunternehmen sowie des obersten Mutterunternehmens,
+- 6. Geburtsdatum und Geschlecht bei natürlichen Personen als Antragssteller,
+- 7. Bankverbindung,
+- 8. Angaben zu Ehegemeinschaft oder gleichgestellten Formen von Partnerschaften,
+- 9. sofern in der Fördermaßnahme relevant bei im Firmenbuch eingetragenen Personengesellschaften, Personenvereinigungen und juristischen Personen Art und Ausmaß der Beteiligung von Gebietskörperschaften,
+- 10. alle für die inhaltliche Beurteilung notwendigen Angaben, insbesondere die Beschreibung des Projekts,
+- 11. Finanzierungsplan, der insbesondere zu enthalten hat:
+  - a) Kosten des Projekts,
+  - b) Angabe der Finanzierungsträger, bei welchen für dieses Projekt Förderanträge geplant sind, Fördermittel beantragt, innerhalb der letzten drei Jahre zugesagt oder schon ausbezahlt worden sind, und Angabe der Höhe jener Mittel,
+  - c) für Projekte mit beantragten Kosten über 5 000 € (netto) Angaben zur Aufbringung der erforderlichen Eigenmittel,
+  - d) Ausweisung, ob die Angabe der Kosten ohne oder mit Umsatzsteuer erfolgt und ob eine Vorsteuerabzugsberechtigung gegeben ist,
+- 12. Unterlagen zur Kostenplausibilisierung,
+- 13. Zeitplan für die Umsetzung des Projekts oder zumindest Durchführungszeitraum des Projekts,
+- 14. Verpflichtungserklärung mit Bestätigung der Richtigkeit der Angaben im Förderantrag sowie in den zugehörigen Unterlagen und
+- 15. Datenschutzinformation.
+(2) Förderanträge, die gemäß § 4 eingereicht werden, dürfen von der AMA nicht angenommen werden, wenn die Inhalte gemäß Abs. 1 Z 1, 2, 3, 6, 7, 8, 11, 13, 14 und 15 nicht vollständig vorliegen. Hinsichtlich Z 10 müssen zumindest ein Projekttitel und eine Projektzusammenfassung vorliegen und Fördergegenstände ausgewählt werden.
