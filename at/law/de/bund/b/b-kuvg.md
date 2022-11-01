@@ -3315,6 +3315,12 @@ Anm. 2: Art. 4 Z 3 BGBl. I Nr. 28/2021 lautet: „In den §§ 258 Abs. 2a und 3 
 (2) § 255 Abs. 7a in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2022 tritt rückwirkend mit 1. Jänner 2022 in Kraft
 (3) § 132 Abs. 6 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2022 tritt rückwirkend mit 3. Jänner 2020 in Kraft.
 
+## § 281
+<!-- {"label":"§ 281","id":"NOR40247782","since":"2022-11-01","amended_by":"BGBl. I Nr. 174/2022"} -->
+
+**Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 174/2022**
+§ 281. § 85b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2022 tritt mit 1. Oktober 2022 in Kraft. Die Anpassung nach § 85b hat erstmalig mit 1. Jänner 2023 zu erfolgen.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
