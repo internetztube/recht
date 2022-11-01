@@ -102,14 +102,14 @@ Umstellungszeitraum ist der Zeitraum vom Beginn des Arbeitsjahres bis zum Ende d
 (2) Die Verpflichtung nach Abs. 1 ist auch dann erfüllt, wenn diese Angaben aus Aufzeichnungen hervorgehen, die der Arbeitgeber zum Nachweis der Erfüllung anderer Verpflichtungen führt.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40031557","since":"2002-07-01","amended_by":"BGBl. I Nr. 89/2002"} -->
+<!-- {"label":"§ 10","id":"NOR40247600","since":"2022-11-01","amended_by":"BGBl. I Nr. 167/2022"} -->
 
 **Ansprüche bei Beendigung des Arbeitsverhältnisses**
 § 10. (1) Dem Arbeitnehmer gebührt für das Urlaubsjahr, in dem das Arbeitsverhältnis endet, zum Zeitpunkt der Beendigung des Arbeitsverhältnisses eine Ersatzleistung als Abgeltung für den der Dauer der Dienstzeit in diesem Urlaubsjahr im Verhältnis zum gesamten Urlaubsjahr entsprechenden Urlaub. Bereits verbrauchter Jahresurlaub ist auf das aliquote Urlaubsausmaß anzurechnen. Urlaubsentgelt für einen über das aliquote Ausmaß hinaus verbrauchten Jahresurlaub ist nicht rückzuerstatten, außer bei Beendigung des Arbeitsverhältnisses durch
 - 1. unberechtigten vorzeitigen Austritt oder
 - 2. verschuldete Entlassung.
 Der Erstattungsbetrag hat dem für den zu viel verbrauchten Urlaub zum Zeitpunkt des Urlaubsverbrauchs erhaltenen Urlaubsentgelt zu entsprechen.
-(2) Eine Ersatzleistung gebührt nicht, wenn der Arbeitnehmer ohne wichtigen Grund vorzeitig austritt.
+(2) Abweichend von Abs. 1 gebührt im Fall eines unberechtigten vorzeitigen Austritts keine Ersatzleistung für die fünfte und sechste Woche des Anspruchs auf Urlaub aus dem laufenden Urlaubsjahr.
 (3) Für nicht verbrauchten Urlaub aus vorangegangenen Urlaubsjahren gebührt anstelle des noch ausständigen Urlaubsentgelts eine Ersatzleistung in vollem Ausmaß des noch ausständigen Urlaubsentgelts, soweit der Urlaubsanspruch noch nicht verjährt ist.
 (4) Endet das Arbeitsverhältnis während einer Teilzeitbeschäftigung gemäß VKG oder MSchG oder Herabsetzung der Normalarbeitszeit nach den §§ 14a und 14b Arbeitsvertragsrechts-Anpassungsgesetz, BGBl. Nr. 459/1993, durch
 - 1. Entlassung ohne Verschulden des Arbeitnehmers,
@@ -196,7 +196,7 @@ nachweislich verhindert, so hat er Anspruch auf Fortzahlung des Entgelts bis zum
 § 18. Gesetzliche Vorschriften, Kollektivverträge, Arbeits- (Dienst)ordnungen, Betriebsvereinbarungen oder Arbeitsverträge, die den Anspruch auf Pflegefreistellung im Sinne des § 16 günstiger regeln, bleiben insoweit unberührt.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40144617","since":"2013-01-11","amended_by":"BGBl. I Nr. 3/2013"} -->
+<!-- {"label":"§ 19","id":"NOR40247601","since":"2022-11-01","amended_by":"BGBl. I Nr. 167/2022"} -->
 
 **Inkrafttreten**
 § 19. (1) § 16 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 tritt mit 1. Jänner 1993 in Kraft.
@@ -211,6 +211,7 @@ nachweislich verhindert, so hat er Anspruch auf Fortzahlung des Entgelts bis zum
 (10) § 16 Abs. 1 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2009 tritt mit 1. Jänner 2010 in Kraft.
 (11) § 1 Abs. 2 Z 7 in der Fassung des Bundesgesetzes BGBl. I. Nr. 100/2010 tritt mit 1. Jänner 2011 in Kraft.
 (12) § 2 Abs. 4 erster Satz, § 10a Abs. 1 sowie § 16 Abs. 1, 2 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2013 treten mit 1. Jänner 2013 in Kraft.
+(13) § 10 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 167/2022 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR40123061","since":"2010-12-15","amended_by":"BGBl. I Nr. 100/2010"} -->
