@@ -13,12 +13,12 @@ language_status: "official"
 # Erneuerbaren-Ausbau-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40242311","since":"2022-02-15","amended_by":"BGBl. I Nr. 7/2022"} -->
+<!-- {"label":"§ 1","id":"NOR40247591","since":"2022-11-01","amended_by":"BGBl. I Nr. 172/2022"} -->
 
 **1. Teil**
 **Allgemeine Bestimmungen**
 **Kompetenzgrundlage und Vollziehung**
-§ 1. (Verfassungsbestimmung) Die Erlassung, Aufhebung und Vollziehung von Vorschriften, wie sie in diesem Bundesgesetz enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich deren das BVG etwas anderes bestimmt. Die in diesen Vorschriften geregelten Angelegenheiten können unmittelbar von den in diesem Bundesgesetz vorgesehenen Einrichtungen versehen werden.
+§ 1. (Verfassungsbestimmung) Die Erlassung, Aufhebung und Vollziehung von Vorschriften, wie sie in diesem Bundesgesetz enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich deren das B-VG etwas anderes bestimmt. Die in diesen Vorschriften geregelten Angelegenheiten können unmittelbar von den in diesem Bundesgesetz vorgesehenen Einrichtungen versehen werden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40236653","since":"2021-07-28"} -->
@@ -136,10 +136,10 @@ language_status: "official"
 (3) Nähere Bestimmungen zu den Nachhaltigkeitskriterien und zu Kriterien für Treibhausgaseinsparungen von flüssigen Biobrennstoffen und Biomasse-Brennstoffen, die zur Erzeugung von erneuerbarem Strom, Wärme und Kälte oder erneuerbarem Gas eingesetzt werden, sind durch Verordnung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit der Bundesministerin für Landwirtschaft, Regionen und Tourismus festzulegen. Dabei ist auf die in Abs. 2 genannten Verordnungen Bedacht zu nehmen. Die Verordnung kann Regelungen zur Überprüfung und Kontrolle der Einhaltung von Nachhaltigkeitskriterien und Treibhausgaseinsparungen vorsehen.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40236658","since":"2021-07-28"} -->
+<!-- {"label":"§ 6a","id":"NOR40247592","since":"2022-11-01","amended_by":"BGBl. I Nr. 172/2022"} -->
 
 **Ökosoziale Kriterien**
-§ 6a. (1) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann im Einvernehmen mit der Bundesministerin für Digitalisierung und Wirtschaftsstandort mit Verordnung Kriterien zur Förderung erhöhter sozialer und arbeitnehmerschutzrechtlicher Standards sowie zur Erhöhung regionaler Wertschöpfung festlegen, die Voraussetzungen für den Erhalt von Förderungen nach diesem Bundesgesetz darstellen.
+§ 6a. (1) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie legt im Einvernehmen mit dem Bundesminister für Arbeit und Wirtschaft bis zum 30. Juni 2023 mit Verordnung Kriterien zur Förderung erhöhter sozialer und arbeitnehmerschutzrechtlicher Standards sowie zur Erhöhung regionaler Wertschöpfung fest, die Voraussetzungen für den Erhalt von Förderungen nach diesem Bundesgesetz darstellen.
 (2) Zu den Kriterien gemäß Abs. 1 zählen beispielsweise:
 - 1. Umsetzung von Maßnahmen zur Förderung der Chancengleichheit, Gleichstellung und Gleichbehandlung unter der Belegschaft;
 - 2. Bereitstellung von besonderen arbeitsplatzbezogenen Qualitätssicherungsmaßnahmen hinsichtlich Sicherheit oder Gesundheit;
@@ -481,14 +481,14 @@ zu erfolgen. Im Fall der Einzahlung auf das Konto der EAGFörderabwicklungsstell
 (4) Die Höhe des Abschlags für Anlagen gemäß Abs. 3 ist mit Verordnung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit der Bundesministerin für Landwirtschaft, Regionen und Tourismus festzulegen. Es sind auch die technischen, ökonomischen und ökologischen Anforderungen festzulegen. Eine Differenzierung zwischen Anlagentypen ist zulässig.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40236685","since":"2022-01-01"} -->
+<!-- {"label":"§ 34","id":"NOR40247593","since":"2022-11-01","amended_by":"BGBl. I Nr. 172/2022"} -->
 
 **Frist zur Inbetriebnahme von Photovoltaikanlagen**
 § 34. (1) Die Frist zur Inbetriebnahme beträgt
 - 1. bei Photovoltaikanlagen mit einer Engpassleistung bis 100 kWpeak und Erweiterungen von Photovoltaikanlagen um eine Engpassleistung von bis zu 100 kWpeak sechs Monate,
 - 2. bei Photovoltaikanlagen mit einer Engpassleistung von mehr als 100 kWpeak und Erweiterungen von Photovoltaikanlagen um eine Engpassleistung von mehr als 100 kWpeak zwölf Monate
 ab Veröffentlichung des Zuschlags auf der Internetseite der EAG-Förderabwicklungsstelle.
-(2) Die Frist gemäß Abs. 1 Z 1 kann von der EAG-Förderabwicklungsstelle einmal um bis zu drei Monate, die Frist gemäß Abs. 1 Z 2 einmal um bis zu zwölf Monate verlängert werden, wenn der Bieter glaubhaft darlegt, dass die Ursachen für die nicht-fristgerechte Inbetriebnahme nicht in seinem Einflussbereich liegen.
+(2) Die Frist gemäß Abs. 1 Z 1 kann von der EAG-Förderabwicklungsstelle zweimal um bis zu neun Monate, die Frist gemäß Abs. 1 Z 2 einmal um bis zu zwölf Monate verlängert werden, wenn der Bieter glaubhaft darlegt, dass die Ursachen für die nicht-fristgerechte Inbetriebnahme nicht in seinem Einflussbereich liegen.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40242324","since":"2022-01-01","amended_by":"BGBl. I Nr. 7/2022"} -->
@@ -728,13 +728,13 @@ verlängert werden, wenn der Bieter glaubhaft darlegt, dass die Ursachen für di
 (6) Die für Förderungen nach dieser Bestimmung aufzubringenden finanziellen Mittel haben auf die jährlichen Ausschreibungs- bzw. Vergabevolumen keinen Einfluss.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40236706","since":"2021-07-28"} -->
+<!-- {"label":"§ 55","id":"NOR40247594","since":"2022-11-01","amended_by":"BGBl. I Nr. 172/2022"} -->
 
 **2. Hauptstück**
 **Investitionszuschüsse für die Neuerrichtung, Revitalisierung und Erweiterung von Anlagen**
 **Allgemeine Bestimmungen**
 § 55. (1) Auf Antrag können Anlagen gemäß den §§ 56, 56a, 57 und 57a, die an das öffentliche Elektrizitätsnetz oder Bahnstromnetz angeschlossen und mit einem Lastprofilzähler oder unterhalb der Grenze des § 17 Abs. 2 ElWOG 2010 mit einem intelligenten Messgerät gemäß § 7 Abs. 1 Z 31 ElWOG 2010 ausgestattet sind, in Form eines Investitionszuschusses gefördert werden. Von dem Erfordernis des Netzanschlusses kann für bestimmte Arten von Anlagen mit Verordnung gemäß § 58 abgesehen werden.
-(2) Anträge auf Gewährung von Investitionszuschüssen sind vor dem Beginn der Arbeiten für die zu fördernde Maßnahme nach Aufforderung zur Einreichung innerhalb eines befristeten Zeitfensters (Fördercall) bei der EAGFörderabwicklungsstelle über die von der EAGFörderabwicklungsstelle bereitzustellende elektronische Anwendung einzubringen.
+(2) Anträge auf Gewährung von Investitionszuschüssen sind vor dem Beginn der Arbeiten für die zu fördernde Maßnahme nach Aufforderung zur Einreichung innerhalb eines befristeten Zeitfensters (Fördercall) bei der EAGFörderabwicklungsstelle über die von der EAGFörderabwicklungsstelle bereitzustellende elektronische Anwendung einzubringen. Für Verbraucher im Sinne des § 1 Abs. 1 Z 2 des Konsumentenschutzgesetzes (KSchG), BGBl. Nr. 140/1979, können in der Verordnung gemäß § 58 von diesem Absatz abweichende Festlegungen getroffen werden.
 (3) Dem Antrag sind die in der Verordnung gemäß § 58 vorgesehenen Unterlagen anzuschließen.
 (4) Nach Ablauf der jeweiligen Einreichfrist hat die EAGFörderabwicklungsstelle die eingelangten Anträge zu prüfen und nach den in den §§ 56 Abs. 6, 56a Abs. 5, 57 Abs. 5 und 57a Abs. 5 vorgesehenen Kriterien zu reihen.
 (5) Investitionszuschüsse werden nach Maßgabe der jeweiligen Reihung und unter Voraussetzung der vorhandenen Fördermittel gewährt und ausbezahlt. Jener Antrag, der die maximalen Fördermittel eines Fördercalls, sofern die Fördermittel in Kategorien vergeben werden, einer Kategorie, erstmals überschreitet, ist in diesem Fördercall noch zu berücksichtigen, sofern noch zumindest 50% der zur Bedeckung des Antrags erforderlichen Mittel vorhanden sind. In diesem Fall sind die Fördermittel des nachfolgenden Fördercalls entsprechend zu reduzieren. Anträge, die im Rahmen eines Fördercalls nicht bedeckt werden können, gelten als zurückgezogen.
@@ -744,7 +744,7 @@ verlängert werden, wenn der Bieter glaubhaft darlegt, dass die Ursachen für di
 (9) Bei der Gewährung des Investitionszuschusses ist sicherzustellen, dass die unionsrechtlichen Beihilfebestimmungen eingehalten werden. Wird für die zu fördernde Maßnahme eine Betriebsförderung nach dem 1. Hauptstück gewährt, ist die Gewährung eines Investitionszuschusses ausgeschlossen. Ob und welche sonstigen Förderungen aus öffentlichen Mitteln einschließlich EUMitteln den Bezug eines Investitionszuschusses ausschließen, ist durch Verordnung gemäß § 58 zu bestimmen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40236707","since":"2021-07-28"} -->
+<!-- {"label":"§ 56","id":"NOR40247595","since":"2022-11-01","amended_by":"BGBl. I Nr. 172/2022"} -->
 
 **Investitionszuschüsse für Photovoltaikanlagen und Stromspeicher**
 § 56. (1) Die Neuerrichtung und die Erweiterung einer Photovoltaikanlage können bis zu 1 000 kWpeak Engpassleistung einer Anlage durch Investitionszuschuss gefördert werden.
@@ -773,7 +773,7 @@ verlängert werden, wenn der Bieter glaubhaft darlegt, dass die Ursachen für di
 (14) Die Anlage, sofern eine Erweiterung erfolgt, die erweiterte Anlage, ist
 - 1. bei einer Engpassleistung bis 100 kWpeak oder Erweiterungen um eine Engpassleistung von bis zu 100 kWpeak innerhalb von sechs Monaten,
 - 2. bei einer Engpassleistung von mehr als 100 kWpeak oder Erweiterungen um eine Engpassleistung von mehr als 100 kWpeak innerhalb von zwölf Monaten
-nach Abschluss des Fördervertrages in Betrieb zu nehmen. Die Frist gemäß Z 1 kann abweichend von § 55 Abs. 8 einmal um bis zu drei Monate verlängert werden, wenn der Fördernehmer glaubhaft darlegt, dass die Ursachen für die nicht fristgerechte Inbetriebnahme nicht in seinem Einflussbereich liegen.
+nach Abschluss des Fördervertrages in Betrieb zu nehmen. Die Frist gemäß Z 1 kann abweichend von § 55 Abs. 8 zweimal um bis zu neun Monate, die Frist gemäß Z 2 einmal um bis zu zwölf Monate verlängert werden, wenn der Fördernehmer glaubhaft darlegt, dass die Ursachen für die nicht fristgerechte Inbetriebnahme nicht in seinem Einflussbereich liegen.
 
 ## § 56a
 <!-- {"label":"§ 56a","id":"NOR40242336","since":"2022-02-15","amended_by":"BGBl. I Nr. 7/2022"} -->
@@ -1476,13 +1476,15 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 10 000 Euro zu
 - 5. im Übrigen die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR40242351","since":"2022-02-15","amended_by":"BGBl. I Nr. 7/2022"} -->
+<!-- {"label":"§ 103","id":"NOR40247596","since":"2022-11-01","amended_by":"BGBl. I Nr. 172/2022"} -->
 
 **Inkrafttreten**
 § 103. (1) (Verfassungsbestimmung) Die Bestimmungen dieses Bundesgesetzes treten, soweit nicht anderes bestimmt wird, mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Die Bestimmungen des 1. Hauptstückes des 2. Teils dieses Bundesgesetzes, mit Ausnahme des § 12, sowie § 98 Abs. 3 Z 1 treten mit dem der Genehmigung oder Nichtuntersagung durch die Europäische Kommission gemäß Art. 108 Abs. 3 AEUV folgenden Monatsersten in Kraft. Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat diesen Zeitpunkt im Bundesgesetzblatt kundzumachen (Anm. 1).
 (3) (Verfassungsbestimmung) § 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2022 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (4) Die Einträge im Inhaltverzeichnis zu § 37, zu § 38, zur Überschrift des 4. Unterabschnitts, zu § 43a, zum 5. Unterabschnitt und zu § 48 sowie § 5 Abs. 1 Z 30a, § 7 Abs. 1 und 3a, § 11 Abs. 3 und 3a, § 12 Abs. 2 und 3, § 14 Abs. 2, 3 und 3a, § 18 Abs. 1, § 20 Z 1 und 7, § 22 Abs. 4, § 24 Abs. 1 Z 8, § 31 Abs. 3, die Paragraphenbezeichnung des § 33, § 33 Abs. 3 Z 2, § 35 Abs. 2, § 36 Abs. 3, die Überschrift des 4. Unterabschnitts, § 40 Abs. 1, § 41 Abs. 1 und 3, § 43, § 43a samt Überschrift, §§ 44a bis 44f samt Überschriften und Überschrift des 5. Unterabschnitts, § 45 Z 1 und 5, § 46 Abs. 5, § 47 Abs. 2 Z 4, § 48 samt Überschrift, § 49 Abs. 2, § 50 Abs. 1 und 2, § 51 Abs. 2 sowie § 100 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2022 treten rückwirkend mit 1. Jänner 2022 in Kraft. Der Eintrag im Inhaltsverzeichnis zu § 103a sowie § 5 Abs. 1 Z 15 und 16, § 6 Abs. 2, § 56a Abs. 1a, 3 und 4, § 57 Abs. 3, § 62 Abs. 3, § 63 Abs. 1 Z 4, § 71 Abs. 3, § 72 Abs. 2, Abs. 3 Z 6, Abs. 5 und 6, § 72a Abs. 2, 3 und 4, § 73 Abs. 1, 1a und 2, § 74 Abs. 4, § 75 Abs. 1 und 1a, § 79 Abs. 4, § 89 Abs. 1, § 91 Abs. 1, Abs. 3 Z 3 und Abs. 5, § 100 Abs. 8 und § 102 in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(5) (Verfassungsbestimmung) § 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 172/2022 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(6) Die §§ 6a Abs. 1, 34 Abs. 2, 55 Abs. 2 und 56 Abs. 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 172/2022 treten mit dem der Kundmachung folgenden Tag in Kraft. § 56 Abs. 4, 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 172/2022 tritt mit 1. Jänner 2023 in Kraft.
 (_________________
 Anm. 1: Die Kundmachung erfolgte mit BGBl. I Nr. 13/2022.)
 
