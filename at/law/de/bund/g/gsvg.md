@@ -697,14 +697,14 @@ des jeweiligen Beitrages des Pflichtversicherten. Hierbei sind für pflichtversi
 (3) Überschneiden sich Zeiten des Besuches einer Bildungseinrichtung, für die eine Selbstversicherung nach § 13a besteht, mit anderen Beitragszeiten nach diesem oder einem anderen Bundesgesetz, so ist die Beitragsgrundlage für die Selbstversicherung nach § 13a abweichend von Abs. 1 so festzusetzen, dass sie zusammen mit den übrigen Beitragsgrundlagen im jeweiligen Kalendermonat die nach der zeitlichen Lagerung geltende monatliche Höchstbeitragsgrundlage (§ 48) nicht übersteigt.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40178453","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 33","id":"NOR40248159","since":"2022-11-01","amended_by":"BGBl. I Nr. 175/2022"} -->
 
 **Beiträge zur Weiterversicherung und zur Höherversicherung in der Pensionsversicherung**
 § 33. (1) Beitragsgrundlage für die Weiterversicherung in der Pensionsversicherung ist ein Zwölftel der Summe der Beitragsgrundlagen des letzten Kalenderjahres vor dem Ausscheiden aus der Pflichtversicherung. Sind hiebei vorläufige Beitragsgrundlagen anzuwenden, so gelten diese im Sinne des § 25 Abs. 7 dieses Bundesgesetzes und des § 23 Abs. 12 BSVG als endgültige. Die Beitragsgrundlage darf die Höchstbeitragsgrundlage (§ 48) nicht übersteigen; sie ist mit dem sich nach Abs. 2 ergebenden Faktor zu vervielfachen.
 (2) Der gemäß Abs. 1 anzuwendende Faktor ergibt sich aus der Teilung der Höchstbeitragsgrundlage des Jahres, für das die Beiträge entrichtet werden, durch die Höchstbeitragsgrundlage des Jahres, aus dem die gemäß Abs. 1 heranzuziehende Beitragsgrundlage stammt.
 (3) Die Weiterversicherung ist auf Antrag des Versicherten, soweit dies nach den wirtschaftlichen Verhältnissen des Antragstellers gerechtfertigt erscheint, auf einer niedrigeren als der gemäß Abs. 1 und 2 in Betracht kommenden Beitragsgrundlage, jedoch nicht unter der Mindestbeitragsgrundlage (§ 25 Abs. 4) zuzulassen. Eine solche Änderung der Beitragsgrundlage gilt jeweils bis zum Ablauf des nächstfolgenden Kalenderjahres. Wurde die Weiterversicherung auf einer niedrigeren als der gemäß Abs. 1 und 2 in Betracht kommenden Beitragsgrundlage zugelassen, so hat der Versicherungsträger bei einer Änderung in den wirtschaftlichen Verhältnissen des Versicherten auf dessen Antrag eine Erhöhung der Beitragsgrundlage bis auf das gemäß Abs. 1 und 2 in Betracht kommende Ausmaß vorzunehmen. Eine solche Erhöhung hat der Versicherungsträger auch von Amts wegen vorzunehmen, wenn ihm eine entsprechende Änderung in den wirtschaftlichen Verhältnissen des Versicherten bekannt wird. Solche Festsetzungen wirken in allen diesen Fällen nur für die Zukunft.
 (4) § 30 Abs. 3 gilt entsprechend.
-(5) Die Beitragsgrundlage ist ab 1. Jänner eines jeden Jahres mit dem Faktor zu vervielfachen, der sich aus der Teilung der Höchstbeitragsgrundlage dieses Jahres durch die Höchstbeitragsgrundlage des vorangegangenen Jahres ergibt. Der vervielfachte Betrag ist auf Cent zu runden. Dieser Betrag darf jedoch die jeweils in Betracht kommende Mindestbeitragsgrundlage (§ 25 Abs. 4 bzw. § 236 lit. a) nicht unterschreiten und die Höchstbeitragsgrundlage (§ 25 Abs. 5) nicht überschreiten.
+(5) Die Beitragsgrundlage ist ab 1. Jänner eines jeden Jahres mit dem Faktor zu vervielfachen, der sich aus der Teilung der Höchstbeitragsgrundlage dieses Jahres durch die Höchstbeitragsgrundlage des vorangegangenen Jahres ergibt. Der vervielfachte Betrag ist auf Cent zu runden. Dieser Betrag darf jedoch die jeweils in Betracht kommende Mindestbeitragsgrundlage (§ 25 Abs. 4 bzw. § 236 lit. a) nicht unterschreiten und die Höchstbeitragsgrundlage (§ 48) nicht überschreiten.
 (6) Die Weiterversicherten haben als Beitrag 22,8% der Beitragsgrundlage zu leisten, soweit im Abs. 9 nicht anderes bestimmt wird.
 (7) Für die Höherversicherung sind Beiträge in einer vom Versicherten gewählten Höhe zu entrichten; der jährliche Beitrag darf sechs Siebentel der doppelten Höchstbeitragsgrundlage gemäß § 48 nicht übersteigen.
 (8) Die Beiträge nach den Abs. 6 und 7 sind vom Versicherten selbst zu tragen, soweit im folgenden Absatz nichts anderes bestimmt wird. Die Beiträge zur Weiterversicherung sind zu Beginn eines jeden Kalendermonates fällig. Die Beiträge zur Höherversicherung sind spätestens am 31. Dezember des Jahres einzuzahlen, für das sie gelten.
@@ -5433,6 +5433,44 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 - 2. eine Invaliditäts(Berufsunfähigkeits)pension in der Höhe, in der sie im August 2022 bei Zutreffen der Voraussetzungen unter Berücksichtigung einer sich nach § 132 Abs. 5 und 6 ergebenden Teilpension gebührt hat.
 (3) Die außerordentliche Einmalzahlung nach Abs. 1 ist kein Pensionsbestandteil, sie ist aber zusammen mit der (höchsten) laufenden Pensionszahlung zum 1. September 2022 auszuzahlen. Diese Zuständigkeit wird durch eine später erworbene zusätzliche Anspruchsberechtigung nach Abs. 1 nicht berührt.
 (4) Die außerordentliche Einmalzahlung gilt nicht als Nettoeinkommen im Sinne des § 149 Abs. 3. Von der außerordentliche Einmalzahlung sind keine Beiträge zur Krankenversicherung zu entrichten. Sie ist von der Einkommensteuer befreit und unpfändbar. Sie gilt als Leistung nach § 7 Abs. 5a des Sozialhilfe-Grundsatzgesetzes, BGBl. I Nr. 41/2019.
+
+## § 401
+<!-- {"label":"§ 401","id":"NOR40248163","since":"2022-11-01","amended_by":"BGBl. I Nr. 175/2022"} -->
+
+**Pensionsanpassung 2023**
+§ 401. (1) Abweichend von § 50 Abs. 1 erster Satz und Abs. 1a bis 2a ist die Pensionserhöhung für das bzw. im Kalenderjahr 2023 nicht mit dem Anpassungsfaktor, sondern wie folgt vorzunehmen: Das Gesamtpensionseinkommen (Abs. 2) ist zu erhöhen
+- 1. wenn es nicht mehr als 5 670 € monatlich beträgt, um 5,8%;
+- 2. wenn es über 5 670 € monatlich beträgt, um 328,86 €.
+Dies gilt auch in den Fällen des Abs. 6.
+(2) Das Gesamtpensionseinkommen einer Person ist die Summe aller ihrer Pensionen aus der gesetzlichen Pensionsversicherung, auf die nach den am 31. Dezember 2022 in Geltung gestandenen Vorschriften Anspruch bestand, jedoch vor Anwendung von Ruhens- und Wegfallsbestimmungen sowie der Bestimmungen nach § 55 Abs. 2 Z 2 dritter und vierter Satz. Ausgenommen sind Kinderzuschüsse, die Ausgleichszulage, der Bonus nach § 156a, befristete Pensionen, deren Anspruchsdauer mit Ablauf des 31. Dezember 2022 endet, sowie Hinterbliebenenpensionen, für die sich am 31. Dezember 2022 durch die Anwendung des § 145 Abs. 2 oder 6a kein Auszahlungsbetrag ergibt. Als Teil des Gesamtpensionseinkommens gelten auch alle Leistungen, die vom Sonderpensionenbegrenzungsgesetz, BGBl. I Nr. 46/2014, erfasst sind, wenn die pensionsbeziehende Person am 31. Dezember 2022 darauf Anspruch hat und die Leistung für das bzw. im Jahr 2023 anzupassen ist. Zum Gesamtpensionseinkommen sind heranzuziehen:
+- 1. eine Hinterbliebenenpension in der Höhe, in der sie im Dezember 2022 bei Zutreffen der Voraussetzungen unter Berücksichtigung einer Erhöhung nach § 145 Abs. 6 oder einer Verminderung nach § 145 Abs. 6a gebührt hat;
+- 2. eine Erwerbsunfähigkeitspension in der Höhe, in der sie im Dezember 2022 bei Zutreffen der Voraussetzungen unter Berücksichtigung einer sich nach § 132 Abs. 5 und 6 ergebenden Teilpension gebührt hat.
+Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach dem Bundestheaterpensionsgesetz, BGBl. Nr. 159/1958, und nach dem Bundesbahn-Pensionsgesetz, BGBl. I Nr. 86/2001, die im Dezember 2022 gebühren und der Pensionsanpassung zum 1. Jänner 2023 unterliegen.
+(3) Bezieht eine Person eine oder mehrere Pensionen aus der gesetzlichen Pensionsversicherung, die zum Gesamtpensionseinkommen nach Abs. 2 zählen, so ist jede einzelne Pension entweder mit dem Prozentsatz nach Abs. 1 Z 1 oder – im Fall des Abs. 1 Z 2 – mit jenem Prozentsatz zu erhöhen, der dem Anteil von 328,86 € am Gesamtpensionseinkommen entspricht. Auf den so ermittelten Anteil des Erhöhungsbetrages ist § 50 Abs. 1a erster Satz entsprechend anzuwenden.
+(4) Bei Hinterbliebenenpensionen, für die sich am 31. Dezember 2022 durch die Anwendung des § 145 Abs. 2 oder 6a kein Auszahlungsbetrag ergibt, ist abweichend von den Abs. 1 und 2 die mit dem Hundertsatz von 60 bemessene Pension mit dem Anpassungsfaktor für das Kalenderjahr 2023 zu vervielfachen.
+(5) Rechtsträger, die Leistungen nach Abs. 2 dritter und letzter Satz auszahlen, haben die Höhe dieser Leistungen dem Versicherungsträger bis zum 31. Dezember 2022 im Wege der zu diesem Zweck beim Dachverband eingerichteten Meldeschiene mitzuteilen, wenn der Versicherungsträger für die gesetzliche Pension leistungszuständig ist. Auf dieselbe Weise hat der Versicherungsträger sodann diesen Rechtsträgern das Gesamtpensionseinkommen nach Abs. 2 mitzuteilen.
+(6) § 50 Abs. 1a ist so anzuwenden, dass die erstmalige Anpassung mindestens in jener Höhe gebührt, die sich aus der Vervielfachung mit dem Faktor 1,029 ergibt; auch Leistungen mit Stichtag im November und Dezember des der Anpassung vorangegangenen Kalenderjahres sind in diesem Ausmaß zu erhöhen.
+
+## § 402
+<!-- {"label":"§ 402","id":"NOR40248164","since":"2022-11-01","amended_by":"BGBl. I Nr. 175/2022"} -->
+
+**Direktzahlung für das Jahr 2023**
+§ 402. (1) Personen, die im Jänner 2023 Anspruch auf eine oder mehrere Pensionen und ihren gewöhnlichen Aufenthalt im Inland haben, gebührt eine Direktzahlung für das Jahr 2023. Die Direktzahlung beläuft sich bei Zutreffen der in der linken Spalte genannten monatlichen Höhe des Gesamtpensionseinkommens auf den in der rechten Spalte genannten Prozentsatz (Betrag):
+| nicht mehr als 1 666,66 € | 30% des Gesamtpensionseinkommens |
+| über 1 666,66 € bis zu 2 000 € | 500 € |
+| ab 2 000 € bis zu 2 500 € | ein Betrag, der von 500 € linear auf 0 € absinkt |
+(2) Das Gesamtpensionseinkommen einer Person ist die Summe aller ihrer Pensionen aus der gesetzlichen Pensionsversicherung, auf die nach den im Jänner 2023 in Geltung gestandenen Vorschriften Anspruch bestand, jedoch vor Anwendung von Ruhens- und Wegfallsbestimmungen sowie der Bestimmungen nach § 55 Abs. 2 Z 2 dritter und vierter Satz. Ausgenommen sind Kinderzuschüsse sowie Hinterbliebenenpensionen, für die sich im Jänner 2023 durch die Anwendung des § 145 Abs. 2 oder 6a kein Auszahlungsbetrag ergibt. Zum Gesamtpensionseinkommen sind heranzuziehen:
+- 1. eine Hinterbliebenenpension in der Höhe, in der sie im Jänner 2023 bei Zutreffen der Voraussetzungen unter Berücksichtigung einer Erhöhung nach § 145 Abs. 6 oder einer Verminderung nach § 145 Abs. 6a gebührt hat;
+- 2. eine Erwerbsunfähigkeitspension in der Höhe, in der sie im Jänner 2023 bei Zutreffen der Voraussetzungen unter Berücksichtigung einer sich nach § 132 Abs. 5 und 6 ergebenden Teilpension gebührt hat.
+Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach dem Pensionsgesetz 1965, BGBl. Nr. 340/1965, nach dem Bundestheaterpensionsgesetz, BGBl. Nr. 159/1958, und nach dem Bundesbahn-Pensionsgesetz, BGBl. I Nr. 86/2001, die im Jänner 2023 gebühren.
+(3) Die Direktzahlung ist kein Pensionsbestandteil, sie ist aber zusammen mit der (höchsten) laufenden Pensionszahlung zum 1. März 2023 auszuzahlen. Diese Zuständigkeit wird durch eine später erworbene zusätzliche Anspruchsberechtigung nach Abs. 1 nicht berührt.
+(4) Die Direktzahlung gilt nicht als Nettoeinkommen im Sinne des § 149 Abs. 3. Von der Direktzahlung sind keine Beiträge zur Krankenversicherung zu entrichten. Sie ist von der Einkommensteuer befreit sowie unpfändbar und gilt als Leistung nach § 7 Abs. 5a des Sozialhilfe-Grundsatzgesetzes, BGBl. I Nr. 41/2019.
+
+## § 403
+<!-- {"label":"§ 403","id":"NOR40248165","since":"2022-11-01","amended_by":"BGBl. I Nr. 175/2022"} -->
+
+**Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 175/2022**
+§ 403. § 150 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 175/2022 tritt mit 1. Jänner 2023 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
