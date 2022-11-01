@@ -31,7 +31,7 @@ language_status: "official"
 - 3. den Inhalt von Verträgen im Sektor Milch.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40231611","since":"2021-03-04","amended_by":"BGBl. II Nr. 97/2021"} -->
+<!-- {"label":"§ 2","id":"NOR40248124","since":"2022-11-01","amended_by":"BGBl. II Nr. 403/2022"} -->
 
 **Zuständigkeit**
 § 2. (1) Für die Vollziehung dieser Verordnung und der in § 1 genannten Rechtsakte ist, soweit nicht in Abs. 3 andere Zuständigkeiten festgelegt sind, die „Agrarmarkt Austria“ (AMA) zuständig.
@@ -39,7 +39,7 @@ language_status: "official"
 - 1. als Zertifizierungsbehörde für Hopfen gemäß Art. 77 der Verordnung (EU) Nr. 1308/2013 und
 - 2. für die Kontrolle des aus Drittländern eingeführten Hopfens gemäß Art. 190 der Verordnung (EU) Nr. 1308/2013.
 (3) Der Bundesminister bzw. die Bundesministerin für Landwirtschaft, Regionen und Tourismus ist zuständig für die Festlegung
-- 1. der nationalen Strategie und des nationalen Rahmens gemäß Art. 36 der Verordnung (EU) Nr. 1308/2013 sowie
+(Anm.: Z 1 aufgehoben durch § 243 Abs. 1 Z 3, BGBl. II Nr. 403/2022)
 - 2. verbindlicher Bestimmungen für die Steuerung des Angebots bei Käse mit geschützter Ursprungsbezeichnung oder geschützter geografischer Angabe gemäß Art. 150 der Verordnung (EU) Nr. 1308/2013.
 
 ## § 3
@@ -235,88 +235,6 @@ anzuschließen.
 **Maßnahmen bei Nichteinhaltung**
 § 17. (1) Einer anerkannten Erzeugerorganisation, einer Vereinigung von Erzeugerorganisationen und einem Branchenverband ist die Anerkennung zu entziehen, wenn die Anerkennungsvoraussetzungen nicht mehr erfüllt sind und innerhalb der von der AMA eingeräumten Frist keine Abhilfemaßnahmen gesetzt wurden.
 (2) Ist der Verstoß gemäß Abs. 1 behebbar, kann anstelle der Entziehung der Anerkennung diese für einen bestimmten Zeitraum ausgesetzt werden, um der Organisation die Wiedererfüllung der Anerkennungsvoraussetzungen zu ermöglichen.
-
-## § 18
-<!-- {"label":"§ 18","id":"NOR40231618","since":"2021-03-04"} -->
-
-**3. Abschnitt**
-**Aufgaben im Sektor Obst und Gemüse**
-**Betriebsfonds**
-§ 18. (1) Im Rahmen des Betriebsfonds gemäß Art. 32 der Verordnung (EU) 1308/2013 sind für jede Aktion des operationellen Programms (einschließlich der Finanzierung von Maßnahmen des Krisenmanagements und der Krisenprävention gemäß § 22) innerhalb der Finanzbuchhaltung Aufzeichnungen zu führen, die es ermöglichen, alle Ausgaben und Einnahmen nachzuvollziehen und einer bestimmten Aktion zuzuordnen.
-(2) Der Referenzzeitraum für die Berechnung der Finanzbeihilfe entspricht dem Bilanzjahr der Erzeugerorganisation. Der Wert der vermarkteten Erzeugung wird aufgrund des Referenzzeitraums ermittelt, der zwei Jahre vor dem Jahr, für das die Finanzbeihilfe beantragt wird, liegt (n-2). Weicht das Bilanzjahr vom Kalenderjahr ab, wird ab der Jahrestranche 2022 auf jenes Bilanzjahr abgestellt, das zwei Jahre vor dem Jahr, für das die Finanzbeihilfe beantragt wird, endet. Liegt eine Rumpfbilanz vor, ist dieser Zeitraum soweit auf den davorliegenden Zeitraum (n-3) auszudehnen, dass der Referenzzeitraum zwölf Monate beträgt.
-(3) Der Wert der vermarkteten Erzeugung ist jährlich auf der Grundlage des tatsächlichen Werts der Erzeugung, die im Referenzzeitraum von der Erzeugerorganisation vermarktet wird, zu berechnen.
-(4) Der Wert der vermarkteten Erzeugung kann vorbehaltlich der Genehmigung durch die AMA auf der Stufe „ab Tochtergesellschaft“ berechnet werden.
-(5) Die Erzeugerorganisation hat der AMA jährlich bis zum 15. September den voraussichtlichen Betrag des Betriebsfonds für das folgende Jahr mitzuteilen. In begründeten Ausnahmefällen kann die AMA einen späteren Zeitpunkt festlegen.
-(6) Der Jahresabschluss einer Erzeugerorganisation hat den erzielten Wert der vermarkteten Erzeugung gesondert auszuweisen. Nebenaufzeichnungen zum Jahresabschluss, welche eindeutig aus der Finanzbuchhaltung nachvollziehbar sind, sind als Anhang dem Jahresabschluss beizufügen und vom Wirtschaftsprüfer zu bestätigen.
-
-## § 19
-<!-- {"label":"§ 19","id":"NOR40231619","since":"2021-03-04"} -->
-
-**Operationelle Programme**
-§ 19. (1) Die Erzeugerorganisation hat der AMA jährlich bis zum 15. September, für das Jahr 2016 jedoch bis zum 15. Oktober 2015, das operationelle Programm für das folgende Jahr mitzuteilen.
-(2) Die Frist für die Einreichung
-- 1. der Anträge auf Vorschusszahlungen wird mit 31. Jänner, 30. April, 31. Juli und 31. Oktober für den Dreimonatszeitraum, der in dem Monat der Vorlage des Vorschussantrages beginnt, und
-- 2. der Anträge auf Teilzahlung wird mit 30. April, 31. Juli und 31. Oktober für den dem Monat der Vorlage jeweils vorangegangenen Dreimonatszeitraum
-festgesetzt. Vorschusszahlungen oder Teilzahlungen, die weniger als 1 000 Euro betragen, können nicht beantragt werden. Überschreitet die Höhe der Beihilfe 100 000 Euro, sind jedenfalls Teilzahlungen gemäß Z 2 zu beantragen.
-(3) Für beihilfefähige Ausgaben im Rahmen der operationellen Programme können Standardpauschalsätze festgelegt werden, sofern dies nach den in § 1 genannten Rechtsakten zulässig ist.
-(3a) Beihilfen für Rechnungen, deren förderwürdiger Betrag weniger als 1 000 Euro beträgt, sind ausgeschlossen.
-(3b) Im Rahmen der Genehmigungsanträge betreffend die operationellen Programme und ihre Änderungen ist
-- 1. zum Beleg der Kohärenz bei allen Aktionen die Notwendigkeit und bei materiellen Investitionen einschließlich Software mit einem voraussichtlichen Investitionsvolumen von mehr als 20 000 Euro auch die Wirtschaftlichkeit nachzuweisen,
-- 2. der Marktwert einer zur Förderung eingereichten Aktion mit einem Volumen
-  - a) bis zu 5 000 Euro mit einer Plausibilisierungsunterlage,
-  - b) mit einem Volumen zwischen 5 000 Euro und 50 000 Euro mit zwei Plausibilisierungsunterlagen und
-  - c) mit einem Volumen von mehr als 50 000 Euro mit drei Plausibilisierungsunterlagen
-zu belegen. Kann die erforderliche Anzahl an Plausibilisierungsunterlagen mangels in Frage kommender Marktteilnehmer nicht vorgelegt werden, ist diese Tatsache gegenüber der AMA mit entsprechenden Anfragen glaubhaft zu machen. Darüber hinaus hat je Aktion ein Zuschlag zu erfolgen und ist für materielle Investitionen einschließlich Software ab einem Volumen über 5 000 Euro ein Lastenheft zu erstellen und
-- 3. der Zeitraum – nach Quartalen, in denen die Aktion jeweils umgesetzt werden soll, bestimmt – anzugeben. Kann eine Aktion nicht wie vorgesehen im angegebenen Zeitraum umgesetzt werden, ist dies umgehend nach Bekanntwerden der AMA zu melden.
-(4) Für abgeschlossene Investitionsvorhaben gilt eine Behaltefrist von fünf Jahren ab Zahlung der letzten Förderrate, die für dieses Investitionsvorhaben bewilligt wurde, jedoch höchstens zehn Jahre ab Inbetriebnahme. Dies bedeutet, dass innerhalb des Zeitraumes von fünf Jahren entweder keine erheblichen Veränderungen an der Investition erfolgt sind oder sich die Besitzverhältnisse nicht verändert haben oder die Betriebstätigkeit nicht aufgegeben wurde. Wechselt ein angeschlossener Erzeuger innerhalb der Behaltefrist einer oder mehrerer von ihm genutzten Investitionen die Erzeugerorganisation und nutzt sie für Erzeugnisse, für welche die zweite Erzeugerorganisation anerkannt ist, weiter, muss die Investition oder ihr Restwert nicht wieder eingezogen werden. Je austretendem Erzeuger ist der AMA eine Übersicht über die sich weiterhin in der Behaltefrist befindlichen Investitionen zu übermitteln.
-(5) Maßnahmen, die sowohl im Zuge der operationellen Programme als auch als Vorhaben im Programm zur Entwicklung des Ländlichen Raums gemäß der Verordnung (EU) Nr. 1305/2013 über die Förderung der ländlichen Entwicklung durch den Europäischen Landwirtschaftsfonds für die Entwicklung des ländlichen Raums (ELER) und zur Aufhebung der Verordnung (EG) Nr. 1698/2005, ABl. Nr. L 347 vom 20.12.2013 S. 487, förderbar sind, sind grundsätzlich im Rahmen der operationellen Programme zu beantragen.
-
-## § 20
-<!-- {"label":"§ 20","id":"NOR40231620","since":"2021-03-04"} -->
-
-**Änderung der operationellen Programme**
-§ 20. (1) Änderungen der operationellen Programme innerhalb des Abwicklungsjahres sind genehmigungspflichtig. Eine derartige Änderung ist bis zu dreimal innerhalb des Abwicklungsjahres bis 15. Oktober zu beantragen. Die allgemeinen Ziele der operationellen Programme müssen bei Änderungen erhalten bleiben und der ursprünglich gebilligte Betrag des Betriebsfonds darf um höchstens 25% überschritten werden.
-(2) Innerhalb des operationellen Programms können ohne vorherige Genehmigung der AMA die bewilligten Mittel einer Aktion um bis zu 20% überschritten werden, sofern der Gesamtbetrag, der für das operationelle Programm genehmigt wurde, nicht überschritten wird. Betriebsfondsmittel können zu diesem Zweck ohne Genehmigung der AMA von einer Aktion zu einer anderen Aktion innerhalb des gesamten operationellen Programms transferiert werden.
-(3) Innerhalb des Abwicklungsjahres ist eine nur teilweise Durchführung des operationellen Programms zulässig, sofern die Höhe des gebilligten Betrages um höchstens 30% unterschritten wird und die AMA unverzüglich, spätestens jedoch bis zum nächstfolgenden 15. Oktober des Jahres, in Kenntnis gesetzt wird. Die allgemeinen Ziele der operationellen Programme müssen erhalten bleiben.
-
-## § 21
-<!-- {"label":"§ 21","id":"NOR40211307","since":"2018-12-28"} -->
-
-**Sonderbestimmungen für Vereinigungen**
-§ 21. (1) Vereinigungen von Erzeugerorganisationen haben sicherzustellen, dass das Risiko einer Doppelfinanzierung ausgeschlossen ist.
-(2) Schließt sich ein Erzeuger direkt einer Vereinigung von Erzeugerorganisationen an, so hat er sich an der Finanzierung von Maßnahmen durch die Vereinigung von Erzeugerorganisationen in jenem Verhältnis zu beteiligen, das seinem Anteil an der Gesamtvermarktungsmenge, ausgedrückt durch den Wert der vermarkteten Erzeugung, entspricht.
-
-## § 22
-<!-- {"label":"§ 22","id":"NOR40175632","since":"2015-10-15"} -->
-
-**Krisenprävention und Krisenmanagement**
-§ 22. (1) Die Ernte vor der Reifung oder das Nichternten von Obst und Gemüse ist keine zulässige Maßnahme im Rahmen der Krisenprävention und des Krisenmanagements.
-(2) Bei Maßnahmen, die im Rahmen der Krisenprävention und des Krisenmanagements getroffen werden, sind die Ziele der nationalen Strategie und des nationalen Rahmens zu verfolgen. Dazu gehören insbesondere:
-- 1. Strukturkonsolidierung und Erhaltung landwirtschaftlicher Flächen und Betriebe in Österreich,
-- 2. Beachtung der Grundsätze der Wirtschaftlichkeit, Zweckmäßigkeit und Sparsamkeit,
-- 3. Berücksichtigung aller eingesetzten öffentlichen Mittel,
-- 4. Schonung der Umwelt und der Ressourcen und
-- 5. Nutzung und Instandhaltung sowie Versicherungspflicht hinsichtlich aller Investitionsgegenstände.
-(3) Bei allen Maßnahmen im Rahmen der Krisenprävention und des Krisenmanagements stellen die Erzeugerorganisationen sicher, dass es sich um zusätzliche und nicht um bereits laufende Maßnahmen handelt:
-(4) Zulässig sind ausschließlich Maßnahmen, die durch die Erzeugerorganisationen rasch umgesetzt und angewendet werden können, um Krisenfällen entsprechend entgegenzuwirken. Die Art der Maßnahmen ist entsprechend den Vorgaben der nationalen Strategie zu wählen.
-(5) Die geplanten Maßnahmen des Krisenmanagements sind gemeinsam mit dem Antrag auf Genehmigung oder auf Abänderung des operationellen Programms der AMA vorzulegen.
-(6) Maßnahmen der Krisenprävention und des Krisenmanagements können auch von Nichtmitgliedern einer Erzeugerorganisation nur über eine solche durchgeführt werden.
-(7) Wird die finanzielle Beihilfe der Gemeinschaft gemäß Art. 34 Abs. 2 zweiter und dritter Unterabsatz der Verordnung (EU) Nr. 1308/2013 erhöht, hat die Umsetzung dieser Erhöhung im Zuge der Genehmigung des operationellen Programms zu erfolgen.
-
-## § 23
-<!-- {"label":"§ 23","id":"NOR40175633","since":"2015-10-15"} -->
-
-**Durchführung der Maßnahmen der Krisenprävention und des Krisenmanagements**
-§ 23. (1) Im Rahmen von Ernteversicherungsmaßnahmen dürfen die Erzeugerorganisationen keine Verträge mit Versicherungsunternehmen abschließen, deren Organe in einem persönlichen oder wirtschaftlichen Naheverhältnis zur Erzeugerorganisation stehen.
-(2) Die Erzeugerorganisationen und ihre Mitglieder lassen jedenfalls jede erdenkliche Sorgfalt walten, um Ernteausfälle zu vermeiden und sie bedienen sich dabei vor allem jener Instrumente, deren Anwendung durch den Zusammenschluss von Erzeugern zu einer Erzeugerorganisation erst ermöglicht wird.
-(3) Die im Rahmen der Einrichtung von Risikofonds auf Gegenseitigkeit zu berücksichtigenden Kosten sind insbesondere Vertragserrichtungskosten, Verwaltungskosten sowie Personalkosten. Durch die Einrichtung eines Risikofonds auf Gegenseitigkeit darf es innerhalb der Erzeugerorganisation zu keiner finanziellen Ungleichgewichtung hinsichtlich einzelner Erzeuger kommen.
-(4) Der Bestimmungszweck der Maßnahme „Marktrücknahme“ besteht ausschließlich in der kostenlosen Verteilung. Hierbei sind als „gemeinnützige Einrichtungen“ jene Einrichtungen anzusehen, die die Voraussetzungen gemäß den §§ 34 bis 47 des Bundesgesetzes über allgemeine Bestimmungen und das Verfahren für die von Abgabenbehörden des Bundes, der Länder und der Gemeinden verwalteten Abgaben (Bundesabgabenordnung – BAO) erfüllen. Die AMA hat eine Liste von Einrichtungen, die gemäß Art. 34 Abs. 4 lit. b der Verordnung (EU) Nr. 1308/2013 in Betracht kommen, zu erstellen. Die Empfänger der Produkte sind hinsichtlich der Marktrücknahme-Maßnahme von der Buchführungspflicht befreit.
-
-## § 23a
-<!-- {"label":"§ 23a","id":"NOR40211312","since":"2018-12-28"} -->
-
-**Absatzförderungs- und Kommunikationsmaßnahmen**
-§ 23a. Die Absatzförderungs- und Kommunikationsmaßnahmen müssen geeignet sein, das Erscheinungsbild der betreffenden Produkte in Bezug auf Produktionsstandards, Qualität und Sicherheit sowie Ernährungsgewohnheiten zu fördern.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40231621","since":"2021-03-04","amended_by":"BGBl. II Nr. 97/2021"} -->
