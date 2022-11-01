@@ -213,12 +213,12 @@ language_status: "official"
 § 22a. Vereinbarungen zwischen Auftraggeber und Heimarbeiter, die für den Nichtverbrauch des Urlaubes Geld oder sonstige vermögenswerte Leistungen des Auftraggebers vorsehen, sind rechtsunwirksam.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12094762","since":"1993-01-01","amended_by":"BGBl. Nr. 836/1992"} -->
+<!-- {"label":"§ 23","id":"NOR40247604","since":"2022-11-01","amended_by":"BGBl. I Nr. 167/2022"} -->
 
 **Abfindung und Urlaubsentschädigung**
-§ 23. (1) Wird das Beschäftigungsverhältnis des Heimarbeiters vor Erwerb eines Urlaubsanspruches (§ 20 Abs. 1) gelöst, so gebührt dem Heimarbeiter eine Abfindung der Anwartschaft auf Urlaub. Diese Abfindung ist je nach der Gesamtdauer des Beschäftigungsverhältnisses mit dem gemäß § 22 in Betracht kommenden Hundertsatz des Arbeitsentgeltes zu bemessen, das für den durch einen Urlaubsanspruch nicht erfaßten Zeitraum gebührt.
+§ 23. (1) Wird das Beschäftigungsverhältnis des Heimarbeiters vor Erwerb eines Urlaubsanspruches (§ 20 Abs. 1) gelöst, so gebührt dem Heimarbeiter eine Abfindung der Anwartschaft auf Urlaub. Diese Abfindung ist je nach der Gesamtdauer des Beschäftigungsverhältnisses mit dem gemäß § 22 in Betracht kommenden Hundertsatz des Arbeitsentg23eltes zu bemessen, das für den durch einen Urlaubsanspruch nicht erfaßten Zeitraum gebührt.
 (2) Wird das Beschäftigungsverhältnis vor Verbrauch des erworbenen Urlaubsanspruches gelöst, so gebührt dem Heimarbeiter eine Urlaubsentschädigung in der Höhe des Urlaubsentgeltes, das gebührt hätte, wenn der Urlaub tatsächlich verbraucht worden wäre. Die Urlaubsentschädigung umfaßt auch den aliquoten Urlaubszuschuß und die aliquote Weihnachtsremuneration für die Zeit des nicht verbrauchten Urlaubes.
-(3) Der Heimarbeiter verliert den Anspruch auf Urlaubsentschädigung und Abfindung, wenn er das Beschäftigungsverhältnis ohne wichtigen Grund vorzeitig auflöst.
+(Anm.: Abs. 3 aufgehoben durch Art. 3 Z 1, BGBl. I Nr. 167/2022)
 (4) Endet das Beschäftigungsverhältnis durch den Tod des Heimarbeiters, so gebührt die Urlaubsentschädigung beziehungsweise die Abfindung den Erben.
 
 ## § 25
@@ -442,7 +442,7 @@ S. 441,
 § 73. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 5 Abs. 6 der Bundesminister für Finanzen, hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit, Soziales und Konsumentenschutz betraut.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40192249","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
+<!-- {"label":"§ 74","id":"NOR40247605","since":"2022-11-01","amended_by":"BGBl. I Nr. 167/2022"} -->
 
 **Inkrafttreten**
 § 74. (1) § 8 Abs. 2 lit. c, Abs. 3 erster Satz, Abs. 5 letzter Satz, Abs. 6 und 7, § 9 Abs. 1, § 10, § 12, § 18, § 23 Abs. 2, § 24, § 25, § 26, § 27 Abs. 1 und 2, § 27a, § 27b, § 30 Abs. 2, 4 und 5, § 32 Abs. 2 letzter Satz, § 39 Abs. 4, 5 und 7 und § 64 in der Fassung des Bundesgesetzes BGBl. Nr. 836/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -453,6 +453,7 @@ S. 441,
 (6) Am 31. Juli 2009 anhängige Verfahren zur Erlassung eines Heimarbeitstarifs sind vom Bundeseinigungsamt fortzuführen, am 31. Juli 2009 anhängige Verfahren zur Hinterlegung eines Heimarbeitsgesamtvertrags sind vom Bundesminister für Arbeit, Soziales und Konsumentenschutz fortzuführen. Die Kataster der Heimarbeitstarife und der Heimarbeitsgesamtverträge sind mit Ablauf des 31. Juli 2009 dem Bundeseinigungsamt bzw. dem Bundesminister für Arbeit, Soziales und Konsumentenschutz zu übermitteln.
 (7) § 5 Abs. 1 und 5, § 10 Abs. 6, § 26 Abs. 1, § 34 Abs. 4, § 47 Z 2, § 49 Abs. 6, § 64 und § 65 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2016 treten mit 1. Jänner 2017 in Kraft. Das VI. Hauptstück tritt mit Ablauf des 31. Dezembers 2016 außer Kraft. In Verwaltungsstrafverfahren nach § 54 sind auf Sachverhalte, die sich vor dem 1. Jänner 2017 ereignet haben, die vor dem Inkrafttreten des Bundesgesetzes BGBl I Nr. 44/2016 geltenden Bestimmungen weiterhin anzuwenden.
 (8) § 8 Abs. 2 in der Fassung des Deregulierungsgesetzes 2017, BGBl. I Nr. 40/2017, tritt mit 1. Juli 2017 in Kraft.
+(9) § 23 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 167/2022 tritt mit dem der Kundmachung folgenden Tag außer Kraft.
 
 ## § 75
 <!-- {"label":"§ 75","id":"NOR12094817","since":"1992-12-30","amended_by":"BGBl. Nr. 836/1992"} -->
