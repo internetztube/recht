@@ -13,7 +13,7 @@ language_status: "official"
 # Allgemeines Pensionsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40071304","since":"2005-01-01","amended_by":"BGBl. I Nr. 132/2005"} -->
+<!-- {"label":"§ 1","id":"NOR40247726","since":"2022-11-01","amended_by":"BGBl. I Nr. 175/2022"} -->
 
 **ABSCHNITT 1**
 **Allgemeine Bestimmungen**
@@ -26,7 +26,7 @@ language_status: "official"
 für alle in der Pensionsversicherung nach dem
 - – Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955,
 - – Gewerblichen Sozialversicherungsgesetz (GSVG), BGBl. Nr. 560/1978,
-- – Bundesgesetz über die Sozialversicherung freiberuflich selbständig Erwerbstätiger (FSVG), BGBl. Nr. 624/1978,
+- – FreiberuflichenSozialversicherungsgesetz (FSVG), BGBl. Nr. 624/1978,
 - – BauernSozialversicherungsgesetz (BSVG), BGBl. Nr. 559/1978,
 versicherten Personen.
 (2) Soweit in diesem Bundesgesetz nichts anderes bestimmt wird, sind auf den von Abs. 1 erfassten Personenkreis die Bestimmungen des ASVG, GSVG, FSVG und BSVG anzuwenden.
