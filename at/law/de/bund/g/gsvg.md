@@ -5479,6 +5479,12 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 § 404. (1) Die §§ 380a samt Überschrift sowie 380c Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 178/2022 treten rückwirkend mit 1. September 2022 in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft.
 (2) Die §§ 396 und 397 samt Überschriften treten rückwirkend mit 20. Juli 2022 außer Kraft. Die Bezahlung des Honorars für die Ausnahmebestätigungen sowie der Kostenersatz des Bundes an die Sozialversicherungsanstalt haben für die bis zu diesem Zeitpunkt ausgestellten Ausnahmebestätigungen zu erfolgen.
 
+## § 405
+<!-- {"label":"§ 405","id":"NOR40248168","since":"2022-11-01","amended_by":"BGBl. I Nr. 179/2022"} -->
+
+**Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 179/2022**
+§ 405. § 400a Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/2022 tritt rückwirkend mit 1. Juli 2022 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
