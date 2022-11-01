@@ -44,7 +44,7 @@ language_status: "official"
 (5) Deutschförderklassen sind keine Klassen im schulrechtlichen Sinn. Bestimmungen dieses Bundesgesetzes, die sich auf Klassen beziehen, gelten nicht für Deutschförderklassen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40196934","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 3","id":"NOR40247608","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
 
 **2. ABSCHNITT**
 **AUFNAHME IN DIE SCHULE**
@@ -153,7 +153,7 @@ geben.
 (3) Der Stundenplan ist derart zu erstellen, dass am Ende des Unterrichtsjahres die Erfüllung der lehrplanmäßig vorgesehenen Unterrichtszeiten durch jeden Schüler und jede Schülerin rechnerisch nachvollziehbar ist. Dies hat mit der Maßgabe zu erfolgen, dass sich in den einzelnen Unterrichtsgegenständen durch die Festlegung von Unterrichtsstunden als Unterrichtseinheiten mit weniger oder mehr als 50 Minuten gemäß den Bestimmungen des Schulzeitgesetzes 1985, BGBl. Nr. 77/1985, die Anzahl der Unterrichtseinheiten je Unterrichtswoche für Schülerinnen und Schüler sowie für Lehrpersonen nicht erhöht; über die Unterrichtswoche hinausgehende Blockungen bleiben davon unberührt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40216848","since":"2020-09-01","amended_by":"BGBl. I Nr. 86/2019"} -->
+<!-- {"label":"§ 11","id":"NOR40247610","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
 
 **Pflichtgegenstände und verbindliche Übungen**
 § 11. (1) Soweit alternative Pflichtgegenstände vorgesehen sind, haben die Schüler zwischen diesen zu wählen. Die Wahl hat anlässlich der Aufnahme in die Schule oder innerhalb einer vom Schulleiter zu Beginn des 2. Semesters der vorangehenden Schulstufe vorzusehenden Frist von mindestens drei Tagen und längstens einer Woche zu erfolgen. Erfolgt innerhalb dieser Fristen keine Wahl, so hat der Schulleiter dem Schüler nach dessen Anhörung einen der alternativen Pflichtgegenstände zuzuweisen. Die Wahl bzw. die Zuweisung gilt für alle Schulstufen, in welchen der Pflichtgegenstand lehrplanmäßig geführt wird. An der Polytechnischen Schule ist die Frist für die Wahl alternativer Pflichtgegenstände innerhalb der ersten zehn Wochen des Unterrichtsjahres festzulegen; dieser ist eine Orientierungsphase von mindestens vier und längstens acht Wochen vorzulagern. Daran anschließend kann eine Schwerpunktphase vorgesehen werden, die spätestens mit Ablauf des ersten Semesters endet.
@@ -309,7 +309,7 @@ Im Fall der Feststellung der Nichteignung eines Unterrichtsmittels im abgekürzt
 (5) Innerhalb der Vorschulstufe und der ersten drei Schulstufen der Volksschule und der Sonderschule sind die Schüler berechtigt, während des Unterrichtsjahres in die nächsthöhere oder nächstniedrigere Schulstufe zu wechseln, wenn dadurch der Lernsituation des Schülers eher entsprochen wird und eine Unter- oder Überforderung in körperlicher oder geistiger Hinsicht nicht zu befürchten ist. Über den Wechsel von Schulstufen während des Unterrichtsjahres hat die Schulkonferenz auf Antrag der Erziehungsberechtigten oder des Klassenlehrers zu entscheiden. Diese Entscheidung ist den Erziehungsberechtigten unverzüglich unter Angabe der Gründe und einer Belehrung über die Widerspruchsmöglichkeit bekanntzugeben.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40240072","since":"2021-12-31","amended_by":"BGBl. I Nr. 232/2021"} -->
+<!-- {"label":"§ 18","id":"NOR40247611","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
 
 **Leistungsbeurteilung**
 § 18. (1) Die Beurteilung der Leistungen der Schüler in den einzelnen Unterrichtsgegenständen hat der Lehrer durch Feststellung der Mitarbeit der Schüler im Unterricht sowie durch besondere in die Unterrichtsarbeit eingeordnete mündliche, schriftliche und praktische oder nach anderen Arbeitsformen ausgerichtete Leistungsfeststellungen zu gewinnen. Maßstab für die Leistungsbeurteilung sind die Forderungen des Lehrplanes unter Bedachtnahme auf den jeweiligen Stand des Unterrichtes.
@@ -379,7 +379,7 @@ geben.
 (3) Im Rahmen der individuellen Lernbegleitung sind methodisch-didaktische Anleitungen und Beratungen zu geben sowie Unterstützung zur Bewältigung der Lehrplananforderungen bereitzustellen. Bei der Planung von Lernsequenzen und der Sicherstellung einer geeigneten individuellen Lernorganisation ist im Besonderen auch auf die Festlegung von lernökonomisch sinnvoll abgestimmten Prüfungsterminen (insbesondere von Semesterprüfungen) zu achten. Der Lernprozess des Schülers ist laufend zu beobachten und durch didaktische Hinweise zu unterstützen. In periodischen Abständen sind Beratungsgespräche in der erforderlichen Zahl, allenfalls unter Hinzuziehung anderer Lehrer, der Erziehungsberechtigten oder sonstiger Personen zu führen und Lernüberprüfungen durchzuführen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40245002","since":"2022-09-01","amended_by":"BGBl. I Nr. 96/2022"} -->
+<!-- {"label":"§ 20","id":"NOR40247612","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
 
 **Leistungsbeurteilung für eine Schulstufe**
 § 20. (1) Der Beurteilung der Leistungen eines Schülers in einem Unterrichtsgegenstand auf einer ganzen Schulstufe hat der Lehrer alle in dem betreffenden Unterrichtsjahr erbrachten Leistungen (§ 18) zugrunde zu legen, wobei dem zuletzt erreichten Leistungsstand das größere Gewicht zuzumessen ist. In der 2. Schulstufe der Volks- und Sonderschulen sind von dieser Beurteilung die im 1. Semester erbrachten Leistungen (§ 18a) mitumfasst. Dabei sind die fachliche Eigenart des Unterrichtsgegenstandes und der Aufbau des Lehrstoffes zu berücksichtigen.
@@ -539,7 +539,7 @@ hiebei darf die Gesamtanzahl der Beurteilungen mit „Nicht genügend“ gemäß
 (2) Wenn nicht schulpflichtige außerordentliche Schülerinnen oder Schüler innerhalb der ersten beiden Monate beantragen, dass ihre Leistungen in den von ihnen besuchten Unterrichtsgegenständen beurteilt werden oder dass, falls eine entsprechende Festlegung gemäß § 18a Abs. 1 erster Satz getroffen wurde, eine Information über die Lern- und Entwicklungssituation zu erfolgen hat, sind die §§ 17 bis 21 und § 23 anzuwenden. In diesem Fall hat die Schulbesuchsbestätigung auch die Beurteilung der Leistungen in den Unterrichtsgegenständen bzw. die Information über die Lern- und Entwicklungssituation zu enthalten.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40235412","since":"2021-09-01","amended_by":"BGBl. I Nr. 170/2021"} -->
+<!-- {"label":"§ 25","id":"NOR40247614","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
 
 **6. ABSCHNITT**
 **AUFSTEIGEN, WIEDERHOLEN VON SCHULSTUFEN**
@@ -754,7 +754,7 @@ Wird der betreffende Unterrichtsgegenstand nur von einer Lehrerin oder einem Leh
 (8) Auf Ansuchen des Schülers kann der Schulleiter die Verlängerung der Dauer für den Abschluß einer mindestens dreistufigen mittleren oder höheren Schule um ein weiteres Schuljahr bewilligen, wenn der längere Schulbesuch durch Krankheit, Wiederholung einer Schulstufe gemäß § 27 Abs. 2 oder gleichwertige Gründe bedingt ist.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40245006","since":"2022-07-01","amended_by":"BGBl. I Nr. 96/2022"} -->
+<!-- {"label":"§ 33","id":"NOR40247615","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
 
 **Beendigung des Schulbesuches**
 § 33. (1) Ein Schüler hört auf, Schüler einer Schule zu sein, wenn er die lehrplanmäßig letzte Schulstufe abgeschlossen hat. Wenn ein Schüler zur Wiederholung der lehrplanmäßig letzten Schulstufe berechtigt ist (§ 27) und von diesem Recht Gebrauch macht, bleibt er bis zum Abschluß der Wiederholung weiterhin Schüler.
@@ -791,7 +791,7 @@ Wird der betreffende Unterrichtsgegenstand nur von einer Lehrerin oder einem Leh
 (4) Der zuständige Bundesminister hat für die betreffenden Schularten (Schulformen, Fachrichtungen) nach deren Aufgaben und Lehrplänen sowie unter Bedachtnahme auf die Gleichwertigkeit der Prüfung durch Verordnung nähere Festlegungen über die Prüfungsform zu treffen. Im Fall von Übergangslehrplänen oder -lehrplanabweichungen gemäß § 6 Abs. 1a des Schulorganisationsgesetzes sind erforderlichenfalls entsprechend abgeänderte Prüfungsordnungen zu erlassen und gemäß § 79 an den betroffenen Schulen kundzumachen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40235399","since":"2021-08-25","amended_by":"BGBl. I Nr. 170/2021"} -->
+<!-- {"label":"§ 35","id":"NOR40247616","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
 
 **Prüfungskommission**
 § 35. (1) Bei der Vorprüfung gehören den Prüfungskommissionen der einzelnen Prüfungsgebiete als Mitglieder an:
@@ -845,7 +845,7 @@ Die zuständige Schulbehörde hat bei der Festlegung von Prüfungsterminen gemä
 (3) Ein nicht gerechtfertigtes Fernbleiben von einer Vorprüfung, einem Prüfungsgebiet der Klausurprüfung oder einer oder mehrerer Teilprüfungen der mündlichen Prüfung oder der Wiederholung der Vorprüfung, einer Klausurprüfung oder einer Teilprüfung der mündlichen Prüfung (ohne eine innerhalb der Anmeldefrist zulässige Zurücknahme des Antrages) führt zum Verlust einer Wiederholungsmöglichkeit (§ 40 Abs. 1) für das betreffende Prüfungsgebiet oder die betreffende Teilprüfung bzw. der mündlichen Kompensationsmöglichkeit.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40235400","since":"2021-09-01","amended_by":"BGBl. I Nr. 170/2021"} -->
+<!-- {"label":"§ 37","id":"NOR40245008","since":"2022-11-01","amended_by":"BGBl. I Nr. 96/2022"} -->
 
 **Prüfungsgebiete, Aufgabenstellungen, Prüfungsvorgang**
 § 37. (1) Der zuständige Bundesminister hat durch Verordnung nach den Aufgaben und dem Lehrplan der betreffenden Schulart (Schulform, Fachrichtung) unter Bedachtnahme auf die Gleichwertigkeit von abschließenden Prüfungen die näheren Bestimmungen über die Prüfungsgebiete, die Aufgabenstellungen und die Durchführung der Prüfungen festzulegen.
@@ -859,6 +859,7 @@ Die zuständige Schulbehörde hat bei der Festlegung von Prüfungsterminen gemä
 (3) Die Prüfung ist so zu gestalten, dass der Prüfungskandidat bei der Lösung der Aufgaben seine Kenntnisse des Prüfungsgebietes, seine Einsicht in die Zusammenhänge zwischen verschiedenen Sachgebieten sowie seine Eigenständigkeit im Denken und in der Anwendung des Lehrstoffes nachweisen kann. Die Aufgabenstellung der abschließenden Arbeit gemäß § 34 Abs. 3 Z 1 ist darüber hinaus unter Beachtung des Bildungszieles der jeweiligen Schulart (Schulform, Fachrichtung) so zu gestalten, dass der Prüfungskandidat umfangreiche Kenntnisse und die Beherrschung von dem jeweiligen Prüfungsgebiet oder der jeweiligen Fachdisziplin angemessenen Methoden sowie seine Selbständigkeit bei der Aufgabenbewältigung und seine Fähigkeit in der Kommunikation und Fachdiskussion im Rahmen der Präsentation und Diskussion unter Beweis stellen kann. Die Aufgabenstellung für fremdsprachige Prüfungsgebiete hat je eine monologische und eine dialogische Aufgabe zu enthalten.
 (3a) Der zuständige Bundesminister hat mit Verordnung festzulegen, ob und inwieweit Aufgabenstellungen bei standardisierten Klausurprüfungen gemäß Abs. 2 Z 3 für Prüfungskandidatinnen und Prüfungskandidaten mit Körper- oder Sinnesbehinderung, die geeignet ist, das Prüfungsergebnis zu beeinflussen, unter Bedachtnahme auf die Gleichwertigkeit von abschließenden Prüfungen, abzuändern sind.
 (3b) Prüfungsaufgaben der Klausurarbeit standardisierter Prüfungsgebiete der Klausurprüfung gemäß Abs. 2 Z 3, deren Aufgabenstellungen durch die zuständige Bundesministerin oder den zuständigen Bundesminister bestimmt werden, sind spätestens im Anschluss an die mündlichen Prüfungen im Haupttermin zum Zweck der Vorbereitung der Schülerinnen und Schüler auf künftige abschließende Prüfungen und zur Information der Öffentlichkeit auf der Internetseite des Bundesministeriums für Bildung, Wissenschaft und Forschung der Öffentlichkeit zur Verfügung zu stellen. Von den Prüfungsaufgaben der mündlichen Kompensationsprüfungen sind Beispiele zu veröffentlichen.
+(3c) Prüfungskandidatinnen und Prüfungskandidaten, die sich in einer längerfristigen stationären medizinischen Behandlung befinden, können die Prüfung auf Antrag und nach Maßgabe ihrer gesundheitlichen Voraussetzungen und der organisatorischen Möglichkeiten am Ort der Behandlung ablegen. Die Betreuung und Beaufsichtigung während der Prüfung kann vor Ort durch eine von der Prüfungskommission oder Schulbehörde entsandte Person erfolgen. § 18b ist anzuwenden.
 (4) Während der Erstellung der abschließenden Arbeit gemäß § 34 Abs. 3 Z 1 ist der Prüfungskandidat in der letzten Schulstufe kontinuierlich vom Prüfer zu betreuen, wobei auf die Selbständigkeit der Leistungen des Prüfungskandidaten zu achten ist.
 (5) Die mündliche Prüfung sowie die Präsentation und Diskussion im Rahmen der abschließenden Arbeit sind öffentlich vor der jeweiligen Prüfungskommission abzuhalten. Dem Vorsitzenden obliegt die Leitung der Prüfung. Der Schulleiter hat einen Schriftführer mit der Anfertigung eines Prüfungsprotokolls zu betrauen.
 
@@ -895,13 +896,13 @@ Die zuständige Schulbehörde hat bei der Festlegung von Prüfungsterminen gemä
 (3) Der zuständige Bundesminister hat durch Verordnung die näheren Bestimmungen über die Gestaltung der Zeugnisformulare zu treffen.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40240074","since":"2021-12-31","amended_by":"BGBl. I Nr. 232/2021"} -->
+<!-- {"label":"§ 40","id":"NOR40245009","since":"2022-11-01","amended_by":"BGBl. I Nr. 96/2022"} -->
 
 **Wiederholung von Teilprüfungen bzw. von Prüfungsgebieten**
 § 40. (1) Wurden Teilprüfungen bzw. Prüfungsgebiete wegen vorgetäuschter Leistungen nicht beurteilt oder mit „Nicht genügend“ beurteilt, so ist der Prüfungskandidat höchstens drei Mal zur Wiederholung dieser Teilprüfungen der Vorprüfung bzw. Prüfungsgebiete der Hauptprüfung zuzulassen.
 (2) Die Wiederholung der abschließenden Arbeit gemäß § 34 Abs. 3 Z 1 hat nach Maßgabe näherer Festlegungen durch Verordnung mit neuer Themenstellung oder in anderer Form zu erfolgen. Die Wiederholung der übrigen Teilprüfungen der Vorprüfung bzw. Prüfungsgebiete der Klausurprüfung und der mündlichen Prüfung hat in der gleichen Art wie die ursprüngliche Prüfung zu erfolgen.
 (3) Die Wiederholung von Teilprüfungen der Vorprüfung bzw. von nicht standardisierten Prüfungsgebieten der Hauptprüfung ist innerhalb von drei Jahren, gerechnet vom Zeitpunkt des erstmaligen Antretens, nach den zu diesem Zeitpunkt geltenden Prüfungsvorschriften durchzuführen. Bei Verordnung von Lehrplänen sind im Falle von Änderungen in standardisierten Prüfungsgebieten der Klausurprüfung für längstens drei Jahre Übergangsregelungen in der jeweiligen Prüfungsordnung vorzusehen. Ab diesem Zeitpunkt ist die abschließende Prüfung nach den jeweils geltenden Prüfungsvorschriften durchzuführen, wobei erfolgreich abgelegte Prüfungen vergleichbaren Umfangs und Inhalts nicht zu wiederholen sind.
-(4) Der Schulleiter hat auf Antrag des Prüfungskandidaten diesem unter Bedachtnahme auf die gemäß § 36 Abs. 4 festgelegten Termine einen konkreten Prüfungstermin für die Wiederholung der Prüfung zuzuweisen.
+(4) Der Schulleiter hat aufgrund eines bis spätestens vier Wochen vor dem gemäß § 36 Abs. 4 verordneten Prüfungstermin zu stellenden Antrages des Prüfungskandidaten diesem unter Bedachtnahme auf die gemäß § 36 Abs. 4 festgelegten Termine einen konkreten Prüfungstermin für die Wiederholung der Prüfung zuzuweisen.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40169437","since":"2010-09-01","amended_by":"BGBl. I Nr. 38/2015"} -->
@@ -912,12 +913,12 @@ Die zuständige Schulbehörde hat bei der Festlegung von Prüfungsterminen gemä
 (3) Die §§ 35 bis 40 finden auf die Zusatzprüfungen zur Reifeprüfung sinngemäß Anwendung.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40235403","since":"2021-08-25","amended_by":"BGBl. I Nr. 170/2021"} -->
+<!-- {"label":"§ 42","id":"NOR40245010","since":"2022-11-01","amended_by":"BGBl. I Nr. 96/2022"} -->
 
 **Externistenprüfungen**
 § 42. (1) Die mit dem Zeugnis über den erfolgreichen Besuch einer Schulstufe oder einer Schulart (Form bzw. Fachrichtung einer Schulart) sowie die mit der erfolgreichen Ablegung einer Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung oder Abschlußprüfung verbundenen Berechtigungen können auch ohne vorhergegangenen Schulbesuch durch die erfolgreiche Ablegung einer entsprechenden Externistenprüfung erworben werden.
 (2) Ferner kann durch die Ablegung einer Externistenprüfung der Nachweis der Beherrschung des Lehrstoffes eines bestimmten Unterrichtsgegenstandes in einer bestimmten Schulstufe oder Schulart erbracht werden. Darüber hinaus kann der zuständige Bundesminister durch Verordnung Prüfungsgebiete aus dem Lehrstoff eines oder mehrerer Unterrichtsgegenstände festlegen, über die gleichfalls eine Externistenprüfung abgelegt werden kann, wenn im Berufsleben Bedarf an einem solchen Nachweis besteht.
-(3) Der zuständige Bundesminister hat durch Verordnung nach den Aufgaben und dem Lehrplan der einzelnen Schularten zu bestimmen, aus welchen Prüfungsgegenständen die Externistenprüfungen im Sinne des Abs. 1 abzulegen sind. Für Externistenprüfungen, die einer Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung oder Abschlußprüfung entsprechen, ist die Aufteilung der Prüfungsgegenstände auf Zulassungsprüfungen und eine Hauptprüfung vorzusehen; wenn in Verordnungen auf Grund des § 34 Abs. 4 Vorprüfungen vorgesehen sind, sind auch für diese Vorprüfungen Externistenprüfungen vorzusehen. Ferner ist vorzusehen, daß Prüfungskandidaten auf Ansuchen von der Ablegung einer Prüfung aus jenen Unterrichtsgegenständen ganz oder zum Teil zu befreien sind, über die sie ein Zeugnis einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schule oder über eine Externistenprüfung vorweisen können, soweit damit der Nachweis der Beherrschung des entsprechenden Prüfungsstoffes gegeben ist.
+(3) Der zuständige Bundesminister hat durch Verordnung nach den Aufgaben und dem Lehrplan der einzelnen Schularten zu bestimmen, aus welchen Prüfungsgegenständen die Externistenprüfungen im Sinne des Abs. 1 abzulegen sind und eine Frist für die Anmeldung vorzusehen. Für Externistenprüfungen, die einer Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung oder Abschlußprüfung entsprechen, ist die Aufteilung der Prüfungsgegenstände auf Zulassungsprüfungen und eine Hauptprüfung vorzusehen; wenn in Verordnungen auf Grund des § 34 Abs. 4 Vorprüfungen vorgesehen sind, sind auch für diese Vorprüfungen Externistenprüfungen vorzusehen. Ferner ist vorzusehen, daß Prüfungskandidaten auf Ansuchen von der Ablegung einer Prüfung aus jenen Unterrichtsgegenständen ganz oder zum Teil zu befreien sind, über die sie ein Zeugnis einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Schule oder über eine Externistenprüfung vorweisen können, soweit damit der Nachweis der Beherrschung des entsprechenden Prüfungsstoffes gegeben ist.
 (4) Die Externistenprüfungen sind vor Prüfungskommissionen abzulegen. Auf die Kommissionen für Externistenprüfungen, die einer Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung oder Abschlussprüfung entsprechen, ist § 35 sinngemäß mit der Maßgabe anzuwenden, dass § 35 Abs. 2 Z 2 und 4 nicht gelten und dass der Vorsitzende mit Stimmrecht ausgestattet ist. In den übrigen Fällen besteht die Prüfungskommission aus dem Leiter der Schule oder einem von ihm zu bestimmenden Lehrer als Vorsitzenden und der erforderlichen Anzahl von Lehrern der in Betracht kommenden Prüfungsgegenstände, die der Schulleiter zu bestimmen hat. Die zuständige Schulbehörde kann jedoch auch Externistenprüfungskommissionen an bestimmten Schulen für einen größeren örtlichen Bereich einrichten und auch Lehrer anderer Schulen als Mitglieder dieser Prüfungskommission bestellen. Der zuständige Bundesminister kann für das ganze Bundesgebiet zuständige Prüfungskommissionen einrichten, wenn dies wegen der einheitlichen Vorbereitung der Prüfungskandidaten oder der geringen Zahl von Prüfern, die für die betreffenden Prüfungsgegenstände zur Verfügung stehen, zweckmäßig erscheint. Ferner kann der zuständige Bundesminister durch Verordnung bestimmen, daß Externistenprüfungen im Sinne des Abs. 2 vor Einzelprüfern abzulegen sind, wenn dadurch eine Vereinfachung und Beschleunigung des Prüfungsganges erreicht wird; hiebei ist vorzusehen, daß die Einzelprüfer Mitglieder der nach diesem Absatz zu bildenden Prüfungskommissionen sind und die Externistenprüfung an der Schule abzulegen ist, an der die Prüfungskommission, der der Einzelprüfer angehört, eingerichtet ist.
 (5) Für die Zulassung zur Ablegung einer Externistenprüfung ist der Vorsitzende der betreffenden Prüfungskommission zuständig.
 (6) Grundvoraussetzung für die Zulassung zur Ablegung einer Externistenprüfung ist, daß der Prüfungskandidat zum (ersten) Prüfungstermin nicht jünger ist als ein Schüler bei Absolvierung des betreffenden Bildungsganges ohne Wiederholen oder Überspringen von Schulstufen wäre. Soweit es sich um eine Externistenprüfung handelt, die einer Reifeprüfung, einer Reife- und Diplomprüfung, einer Diplomprüfung oder einer Abschlußprüfung entspricht, bezieht sich dieses Alterserfordernis auf den Zeitpunkt der Zulassung zur Hauptprüfung. Hat der Prüfungskandidat vor dem Antritt zur Externistenprüfung eine Schule besucht und eine oder mehrere Stufen dieser Schule nicht erfolgreich abgeschlossen, so darf er zur Externistenprüfung über eine Schulstufe der betreffenden Schulart (Form, Fachrichtung) oder über die Schulart (Form, Fachrichtung) frühestens zwölf Monate nach der zuletzt nicht erfolgreich abgeschlossenen Schulstufe antreten.
@@ -1707,7 +1708,7 @@ Protokolle und Aufzeichnungen sind unter Beachtung der Zugriffsbeschränkungen u
 (BGBl. Nr. 231/1977, Art. I Z 33)
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40245013","since":"2022-07-01","amended_by":"BGBl. I Nr. 96/2022"} -->
+<!-- {"label":"§ 82","id":"NOR40247617","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
 
 **Inkrafttreten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. September 1974 in Kraft.
