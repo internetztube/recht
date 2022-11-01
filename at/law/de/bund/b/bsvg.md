@@ -3548,7 +3548,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 (2) Der Bundesminister für soziale Verwaltung hat nach Anhörung des Dachverbandes der Sozialversicherungsträger nähere Vorschriften über den Umfang, den Inhalt und die Form der vom Versicherungsträger zu führenden Aufzeichnungen zu erlassen.
 
 ## § 217
-<!-- {"label":"§ 217","id":"NOR40190959","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 217","id":"NOR40247797","since":"2022-11-01","amended_by":"BGBl. I Nr. 175/2022"} -->
 
 **Mitwirkung von Behörden und gesetzlichen beruflichen Vertretungen**
 § 217. (1) Die Finanzämter, die Behörden der Kriegsopferversorgung und die gesetzlichen beruflichen Vertretungen der nach diesem Bundesgesetz Pflichtversicherten haben dem Versicherungsträger die für die Leistungsansprüche der einzelnen Versicherten bedeutenden, von diesen Stellen im Rahmen ihres Wirkungsbereiches festgestellten Tatsachen bekanntzugeben. Die Auskunftspflicht der Finanzämter erstreckt sich nicht auf Tatsachen, die aus finanzbehördlichen Bescheiden ersichtlich sind.
@@ -3569,7 +3569,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 Sofern ein Einkommensteuerbescheid oder ein Bescheid zur Feststellung von Einkünften ergangen ist und Einkünfte aus land(forst)wirtschaftlicher Tätigkeit enthält, haben die Abgabenbehörden des Bundes darüber hinaus dem Versicherungsträger nach Maßgabe des Abs. 4 die erforderlichen Daten über die dem Bescheid zugrundeliegenden Einkünfte aus Tätigkeiten, deren Beitragsgrundlage gemäß der Anlage 2 nach § 23 Abs. 1 Z 2 und 3 sowie Abs. 1a oder 1b und Abs. 1 Z 4 zu bilden ist, unter Angabe des Namens (Familienname und Vorname), der Anschrift, des Geburtsdatums und der Versicherungsnummer des Steuerpflichtigen sowie des Namens und der Anschrift eines allfälligen Zustellungsbevollmächtigten zu übermitteln. Wird im Falle einer Beitragsgrundlagenoption nach § 23 Abs. 1a oder 1b oder einer Pflichtversicherung als GesellschafterIn nach § 2 Abs. 1 Z 1a ein Einkommensteuerbescheid mangels eines einkommensteuerrechtlich maßgeblichen Einkommens nicht erlassen, so haben die Abgabenbehörden dies dem Versicherungsträger mitzuteilen.
 (2a) Der Versicherungsträger hat nach Maßgabe des Abs. 4 eine Beitragsgrundlagenoption nach § 23 Abs. 1a sowie deren Widerruf unter Angabe des Namens (Familienname und Vorname), der Anschrift und der Versicherungsnummer des Versicherten an die Abgabenbehörden des Bundes zu übermitteln. Weiters hat der Versicherungsträger unter Angabe des Namens (Familienname und Vorname), der Anschrift und der Versicherungsnummer des Versicherten an die Abgabenbehörden des Bundes jene Fälle zu übermitteln, in denen die Beitragsgrundlage nach § 23 Abs. 4e länger als drei Beitragsjahre zur Anwendung gelangt.
 (2b) Der Versicherungsträger hat nach Maßgabe des Abs. 4 den Abgabenbehörden des Bundes Beginn und Ende einer Pflichtversicherung als GesellschafterIn nach § 2 Abs. 1 Z 1a unter Angabe des Namens Familienname und Vorname), der Anschrift und der Versicherungsnummer der versicherten Person mitzuteilen.
-(2c) Die „Agrarmarkt-Austria“ (AMA) nach dem AMA-Gesetz 1992, BGBl. Nr. 376, hat dem Versicherungsträger nach Maßgabe des Abs. 5 die auf die jeweilige Versicherungsnummer bezogenen Basisdaten des im Kalenderjahr gestellten Mantelantrages einschließlich der angeschlossenen Unterlagen für den Hauptbetrieb bzw. die Betriebsstätte(n) zu übermitteln, und zwar gegen Ersatz jener Kosten, die der AMA daraus erwachsen.
+(2c) Die „Agrarmarkt-Austria“ (AMA) nach dem AMA-Gesetz 1992, BGBl. Nr. 376, hat dem Versicherungsträger nach Maßgabe des Abs. 5 die auf die jeweilige Versicherungsnummer bezogenen Basisdaten des im Kalenderjahr gestellten Förderantrages einschließlich der angeschlossenen Unterlagen für den Hauptbetrieb bzw. die Betriebsstätte(n) zu übermitteln, und zwar gegen Ersatz jener Kosten, die der AMA daraus erwachsen.
 (3) Die übermittelten Daten dürfen nur für Zwecke der Feststellung der Versicherungs- und Beitragspflicht sowie zur Feststellung des Bestandes und des Umfanges von Leistungen nach diesem Bundesgesetz verwendet werden.
 (4) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung von in Abs. 2 und 2a genannten Daten sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Arbeit und Soziales nach Maßgabe der technisch-organisatorischen Möglichkeiten zu bestimmen.
 (5) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung der im Abs. 2c genannten Daten sind vom Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft im Einvernehmen mit dem Bundesminister für Arbeit, Soziales und Konsumentenschutz nach Maßgabe der technisch-organisatorischen Möglichkeiten zu bestimmen.
@@ -5858,6 +5858,44 @@ haben.
 - 2. eine Invaliditäts(Berufsunfähigkeits)pension in der Höhe, in der sie im August 2022 bei Zutreffen der Voraussetzungen unter Berücksichtigung einer sich nach § 123 Abs. 5 und 6 ergebenden Teilpension gebührt hat.
 (3) Die außerordentliche Einmalzahlung nach Abs. 1 ist kein Pensionsbestandteil, sie ist aber zusammen mit der (höchsten) laufenden Pensionszahlung zum 1. September 2022 auszuzahlen. Diese Zuständigkeit wird durch eine später erworbene zusätzliche Anspruchsberechtigung nach Abs. 1 nicht berührt.
 (4) Die außerordentliche Einmalzahlung gilt nicht als Nettoeinkommen im Sinne des § 140 Abs. 3. Von der außerordentliche Einmalzahlung sind keine Beiträge zur Krankenversicherung zu entrichten. Sie ist von der Einkommensteuer befreit und unpfändbar. Sie gilt als Leistung nach § 7 Abs. 5a des Sozialhilfe-Grundsatzgesetzes, BGBl. I Nr. 41/2019.
+
+## § 395
+<!-- {"label":"§ 395","id":"NOR40247798","since":"2022-11-01","amended_by":"BGBl. I Nr. 175/2022"} -->
+
+**Pensionsanpassung 2023**
+§ 395. (1) Abweichend von § 46 Abs. 1 erster Satz und Abs. 1a bis 2a ist die Pensionserhöhung für das bzw. im Kalenderjahr 2023 nicht mit dem Anpassungsfaktor, sondern wie folgt vorzunehmen: Das Gesamtpensionseinkommen (Abs. 2) ist zu erhöhen
+- 1. wenn es nicht mehr als 5 670 € monatlich beträgt, um 5,8%;
+- 2. wenn es über 5 670 € monatlich beträgt, um 328,86 €.
+Dies gilt auch in den Fällen des Abs. 6.
+(2) Das Gesamtpensionseinkommen einer Person ist die Summe aller ihrer Pensionen aus der gesetzlichen Pensionsversicherung, auf die nach den am 31. Dezember 2022 in Geltung gestandenen Vorschriften Anspruch bestand, jedoch vor Anwendung von Ruhens- und Wegfallsbestimmungen sowie der Bestimmungen nach § 51 Abs. 2 Z 2 dritter und vierter Satz. Ausgenommen sind Kinderzuschüsse, die Ausgleichszulage, der Bonus nach § 147a, befristete Pensionen, deren Anspruchsdauer mit Ablauf des 31. Dezember 2022 endet, sowie Hinterbliebenenpensionen, für die sich am 31. Dezember 2022 durch die Anwendung des § 136 Abs. 2 oder 6a kein Auszahlungsbetrag ergibt. Als Teil des Gesamtpensionseinkommens gelten auch alle Leistungen, die vom Sonderpensionenbegrenzungsgesetz, BGBl. I Nr. 46/2014, erfasst sind, wenn die pensionsbeziehende Person am 31. Dezember 2022 darauf Anspruch hat und die Leistung für das bzw. im Jahr 2023 anzupassen ist. Zum Gesamtpensionseinkommen sind heranzuziehen:
+- 1. eine Hinterbliebenenpension in der Höhe, in der sie im Dezember 2022 bei Zutreffen der Voraussetzungen unter Berücksichtigung einer Erhöhung nach § 136 Abs. 6 oder einer Verminderung nach § 136 Abs. 6a gebührt hat;
+- 2. eine Erwerbsunfähigkeitspension in der Höhe, in der sie im Dezember 2022 bei Zutreffen der Voraussetzungen unter Berücksichtigung einer sich nach § 123 Abs. 5 und 6 ergebenden Teilpension gebührt hat.
+Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach dem Bundestheaterpensionsgesetz, BGBl. Nr. 159/1958, und nach dem Bundesbahn-Pensionsgesetz, BGBl. I Nr. 86/2001, die im Dezember 2022 gebühren und der Pensionsanpassung zum 1. Jänner 2023 unterliegen.
+(3) Bezieht eine Person eine oder mehrere Pensionen aus der gesetzlichen Pensionsversicherung, die zum Gesamtpensionseinkommen nach Abs. 2 zählen, so ist jede einzelne Pension entweder mit dem Prozentsatz nach Abs. 1 Z 1 oder – im Fall des Abs. 1 Z 2 – mit jenem Prozentsatz zu erhöhen, der dem Anteil von 328,86 € am Gesamtpensionseinkommen entspricht. Auf den so ermittelten Anteil des Erhöhungsbetrages ist § 46 Abs. 1a erster Satz entsprechend anzuwenden.
+(4) Bei Hinterbliebenenpensionen, für die sich am 31. Dezember 2022 durch die Anwendung des § 136 Abs. 2 oder 6a kein Auszahlungsbetrag ergibt, ist abweichend von den Abs. 1 und 2 die mit dem Hundertsatz von 60 bemessene Pension mit dem Anpassungsfaktor für das Kalenderjahr 2023 zu vervielfachen.
+(5) Rechtsträger, die Leistungen nach Abs. 2 dritter und letzter Satz auszahlen, haben die Höhe dieser Leistungen dem Versicherungsträger bis zum 31. Dezember 2022 im Wege der zu diesem Zweck beim Dachverband eingerichteten Meldeschiene mitzuteilen, wenn der Versicherungsträger für die gesetzliche Pension leistungszuständig ist. Auf dieselbe Weise hat der Versicherungsträger sodann diesen Rechtsträgern das Gesamtpensionseinkommen nach Abs. 2 mitzuteilen.
+(6) § 46 Abs. 1a ist so anzuwenden, dass die erstmalige Anpassung mindestens in jener Höhe gebührt, die sich aus der Vervielfachung mit dem Faktor 1,029 ergibt; auch Leistungen mit Stichtag im November und Dezember des der Anpassung vorangegangenen Kalenderjahres sind in diesem Ausmaß zu erhöhen.
+
+## § 396
+<!-- {"label":"§ 396","id":"NOR40247799","since":"2022-11-01","amended_by":"BGBl. I Nr. 175/2022"} -->
+
+**Direktzahlung für das Jahr 2023**
+§ 396. (1) Personen, die im Jänner 2023 Anspruch auf eine oder mehrere Pensionen und ihren gewöhnlichen Aufenthalt im Inland haben, gebührt eine Direktzahlung für das Jahr 2023. Die Direktzahlung beläuft sich bei Zutreffen der in der linken Spalte genannten monatlichen Höhe des Gesamtpensionseinkommens auf den in der rechten Spalte genannten Prozentsatz (Betrag):
+| nicht mehr als 1 666,66 € | 30% des Gesamtpensionseinkommens |
+| über 1 666,66 € bis zu 2 000 € | 500 € |
+| ab 2 000 € bis zu 2 500 € | ein Betrag, der von 500 € linear auf 0 € absinkt |
+(2) Das Gesamtpensionseinkommen einer Person ist die Summe aller ihrer Pensionen aus der gesetzlichen Pensionsversicherung, auf die nach den im Jänner 2023 in Geltung gestandenen Vorschriften Anspruch bestand, jedoch vor Anwendung von Ruhens- und Wegfallsbestimmungen sowie der Bestimmungen nach § 51 Abs. 2 Z 2 dritter und vierter Satz. Ausgenommen sind Kinderzuschüsse sowie Hinterbliebenenpensionen, für die sich im Jänner 2023 durch die Anwendung des § 136 Abs. 2 oder 6a kein Auszahlungsbetrag ergibt. Zum Gesamtpensionseinkommen sind heranzuziehen:
+- 1. eine Hinterbliebenenpension in der Höhe, in der sie im Jänner 2023 bei Zutreffen der Voraussetzungen unter Berücksichtigung einer Erhöhung nach § 136 Abs. 6 oder einer Verminderung nach § 136 Abs. 6a gebührt hat;
+- 2. eine Erwerbsunfähigkeitspension in der Höhe, in der sie im Jänner 2023 bei Zutreffen der Voraussetzungen unter Berücksichtigung einer sich nach § 123 Abs. 5 und 6 ergebenden Teilpension gebührt hat.
+Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach dem Pensionsgesetz 1965, BGBl. Nr. 340/1965, nach dem Bundestheaterpensionsgesetz, BGBl. Nr. 159/1958, und nach dem Bundesbahn-Pensionsgesetz, BGBl. I Nr. 86/2001, die im Jänner 2023 gebühren.
+(3) Die Direktzahlung ist kein Pensionsbestandteil, sie ist aber zusammen mit der (höchsten) laufenden Pensionszahlung zum 1. März 2023 auszuzahlen. Diese Zuständigkeit wird durch eine später erworbene zusätzliche Anspruchsberechtigung nach Abs. 1 nicht berührt.
+(4) Die Direktzahlung gilt nicht als Nettoeinkommen im Sinne des § 140 Abs. 3. Von der Direktzahlung sind keine Beiträge zur Krankenversicherung zu entrichten. Sie ist von der Einkommensteuer befreit sowie unpfändbar und gilt als Leistung nach § 7 Abs. 5a des Sozialhilfe-Grundsatzgesetzes, BGBl. I Nr. 41/2019.
+
+## § 397
+<!-- {"label":"§ 397","id":"NOR40247800","since":"2022-11-01","amended_by":"BGBl. I Nr. 175/2022"} -->
+
+**Schlussbestimmung zu Art. 3 des Bundesgesetzes BGBl. I Nr. 175/2022**
+§ 397. § 141 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 175/2022 tritt mit 1. Jänner 2023 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
