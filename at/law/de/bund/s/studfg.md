@@ -404,14 +404,23 @@ Kalenderjahr 2026 17 677 Euro.)
 (5) Die Freibeträge dürfen jedoch die Summe der Einkünfte der jeweiligen Personen aus nichtselbständiger Arbeit im Sinne des § 25 Abs. 1 EStG 1988 nicht überschreiten.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40244272","since":"2022-09-01","amended_by":"BGBl. I Nr. 75/2022"} -->
+<!-- {"label":"§ 31","id":"NOR40247564","since":"2022-11-01","amended_by":"BGBl. I Nr. 174/2022"} -->
 
-**Studienbeihilfe nach Selbsterhalt**
-§ 31. (1) Die maximale Studienbeihilfe nach Selbsterhalt beträgt monatlich 891 Euro.
-(2) Selbsterhalt liegt vor, wenn sich Studierende vor der Zuerkennung einer Studienbeihilfe nach Selbsterhalt durch Einkünfte im Sinne dieses Bundesgesetzes mindestens vier Jahre zur Gänze selbst erhalten haben und das jährliche Einkommen im Sinne dieses Bundesgesetzes während dieser Zeit wenigstens die Höhe der jährlichen Studienbeihilfe gemäß Abs. 1 erreicht hat.
+Studienbeihilfe nach Selbsterhalt
+§ 31. (1) Die maximale Studienbeihilfe nach Selbsterhalt beträgt monatlich 891 Euro (Anm. 1).
+(2) Selbsterhalt liegt vor, wenn sich Studierende vor der Zuerkennung einer Studienbeihilfe nach Selbsterhalt durch Einkünfte im Sinne dieses Bundesgesetzes mindestens vier Jahre zur Gänze selbst erhalten haben und das jährliche Einkommen im Sinne dieses Bundesgesetzes während dieser Zeit wenigstens die Höhe von 11 000 Euro erreicht hat.
 (3) Zeiten des Präsenz-, Ausbildungs- oder Zivildienstes sowie Zeiten, in denen eine Tätigkeit im Rahmen einer Maßnahme gemäß § 1 Abs. 2 Z 2 des Freiwilligengesetzes, BGBl I Nr. 17/2012, ausgeübt wird, sind für die Dauer des Selbsterhaltes jedenfalls zu berücksichtigen.
-(4) Nach dem vollendeten 27. Lebensjahr beträgt die maximale Studienbeihilfe nach Selbsterhalt 923 Euro.
+(4) Nach dem vollendeten 27. Lebensjahr beträgt die maximale Studienbeihilfe nach Selbsterhalt 923 Euro (Anm. 2).
 (5) Erhöhungsbeträge gemäß § 26 Abs. 7 und 8 gebühren unter Berücksichtigung des § 27 Abs. 3 auch bei einer Studienbeihilfe nach Selbsterhalt.
+(__________________
+Anm. 1: gemäß BGBl. II Nr. 173/2023 ab 1.9.2023: 943 Euro
+gemäß BGBl. II Nr. 212/2024 ab 1.9.2024: 1034 Euro
+gemäß BGBl. II Nr. 77/2025 ab 1.9.2025: 1082 Euro
+gemäß BGBl. II Nr. 221/2026 ab 1.9.2026: 1111 Euro
+Anm. 2: ab 1.9.2023: 977 Euro
+ab 1.9.2024: 1072 Euro
+ab 1.9.2025: 1121 Euro
+ab 1.9.2026: 1151 Euro)
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40244273","since":"2022-09-01","amended_by":"BGBl. I Nr. 75/2022"} -->
@@ -423,6 +432,14 @@ Kalenderjahr 2026 17 677 Euro.)
 - 3. die Unterhaltsleistungen des geschiedenen Ehegatten des Studierenden oder des früheren eingetragenen Partners des Studierenden nach Auflösung der eingetragenen Partnerschaft,
 - 4. Förderungen, die zum Zwecke der Ausbildung für den Zeitraum der Zuerkennung gewährt wurden und auf die ein Rechtsanspruch besteht. Zum Nachweis kann die Studienbeihilfenbehörde die Vorlage einer Entscheidung der zuerkennenden Stelle über das Ansuchen auf Förderung verlangen, sofern dies nicht mit einem unvertretbaren Aufwand für den Studierenden verbunden ist.
 (2) Der so errechnete Jahresbetrag ist durch zwölf zu teilen und dann auf ganze Euro zu runden. Wenn die so errechnete monatliche Studienbeihilfe fünf Euro unterschreitet, besteht kein Anspruch auf Studienbeihilfe.
+
+## § 32a
+<!-- {"label":"§ 32a","id":"NOR40247567","since":"2022-11-01","amended_by":"BGBl. I Nr. 174/2022"} -->
+
+**Jährliche Valorisierung der Studienbeihilfe**
+§ 32a. (1) An die Stelle der Beträge gemäß § 26 Abs. 1, 2, 5, 6 und 7, § 31 Abs. 1 und 4 sowie § 52b Abs. 1 treten ab 1. September eines jeden Jahres, erstmals ab 1. September 2023, die mit dem für dieses Jahr geltenden Anpassungsfaktor des § 108f ASVG vervielfachten und auf Euro gerundeten Beträge. Der Vervielfachung sind die für das jeweils vorangegangene Jahr gemäß Abs. 2 festgestellten Beträge zugrunde zu legen.
+(2) Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung hat die vervielfachten Beträge unter Bedachtnahme auf § 75 Abs. 46 für jedes Studienjahr durch Verordnung festzustellen.
+(3) Studierende, denen eine Studienbeihilfe für das Sommersemester und das folgende Wintersemester bewilligt wurde, erhalten ab 1. September eine Studienbeihilfe in der aufgrund der Verordnung neu berechneten Höhe, ohne dass es eines eigenen Antrags bedarf.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40244274","since":"2022-09-01","amended_by":"BGBl. I Nr. 75/2022"} -->
@@ -940,7 +957,7 @@ Studienunterstützungen (Kostenzuschüsse, Sachzuwendungen) gewähren. Für zwei
 (2) Die durch die Verwaltungsübertretung oder eine gerichtlich strafbare Handlung erlangten Studienbeihilfen oder sonstigen Förderungsmaßnahmen nach diesem Bundesgesetz sind zur Gänze zurückzuzahlen. Allfällige weitere Ansprüche auf Leistungen nach diesem Bundesgesetz gehen für immer verloren.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40244305","since":"2022-09-01","amended_by":"BGBl. I Nr. 75/2022"} -->
+<!-- {"label":"§ 75","id":"NOR40247566","since":"2022-11-01","amended_by":"BGBl. I Nr. 174/2022"} -->
 
 **Übergangsbestimmungen**
 § 75. (1) Für die Beurteilung der sozialen Bedürftigkeit auf Grund von Einkommen in den Kalenderjahren vor 1994 gelten die §§ 9, 10 und 11 Abs. 1 in der bis zum 31. August 1994 geltenden Fassung weiterhin.
@@ -990,6 +1007,8 @@ Weiters gilt abweichend von § 6 Z 4 für die Studienjahre 1996/97 und 1997/98 a
 (42) Wurde aufgrund einer zumutbaren Eigenleistung die errechnete Studienbeihilfe für die Studienjahre 2019/20 und 2020/21 gekürzt, ist nach der abschließenden Berechnung gemäß § 49 Abs. 3 der Differenzbetrag der ausbezahlten Studienbeihilfe zu einer sich nunmehr ergebenden höheren Studienbeihilfe von der Studienbeihilfenbehörde an den Studierenden auszubezahlen.
 (43) Studierende, denen eine Studienbeihilfe für das Sommersemester 2022 und das Wintersemester 2022/23 bewilligt wurde, erhalten ab 1. September 2022 eine Studienbeihilfe in der nach den §§ 26 bis 32 in der Fassung BGBl. I Nr. 75/2022 zu berechnenden Höhe, ohne dass es eines eigenen Antrags bedarf.
 (44) In den Studienjahren 2022/23 und 2023/24 gelten für den Nachweis des Selbsterhalts die Voraussetzungen gemäß § 27 in der am 31. August 2022 geltenden Fassung.
+(Anm.: Abs. 45 tritt mit 1.9.2024 in Kraft)
+(46) Der Faktor, um den gemäß § 27 Abs. 3 der errechnete Jahresbetrag der Studienbeihilfe zu erhöhen ist, reduziert sich jährlich mit 1. September, erstmals am 1. September 2023, um zwei Prozentpunkte. Bis zu seinem vollständigen Auslaufen ist die durch die jährliche Reduktion bewirkte Verminderung der Höchstbeihilfensätze durch eine entsprechende Erhöhung der Beträge gemäß § 26 Abs. 1, 2, 5, 6 und 7 im Zuge der jährlichen Betragsfestsetzung gemäß § 32a auszugleichen.
 
 ## § 76
 <!-- {"label":"§ 76","id":"NOR40244306","since":"2022-09-01","amended_by":"BGBl. I Nr. 75/2022"} -->
