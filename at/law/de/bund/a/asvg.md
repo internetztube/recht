@@ -12193,13 +12193,34 @@ Diese Zuständigkeit wird durch eine später erworbene zusätzliche Anspruchsber
 **Schlussbestimmungen zu Art. 7 des Bundesgesetzes BGBl. I Nr. 108/2022**
 § 773. (1) § 735 Abs. 2 Z 1, 2 und Abs. 2a letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (2) § 49 Abs. 3 Z 31 und 32 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022 tritt mit 1. Juli 2022 in Kraft.
-(3) Die §§ 735 Abs. 3e, 764 und 765 samt Überschriften treten mit dem Ablauf des Tages der Kundmachung dieses Bundesgesetzes außer Kraft. Die Bezahlung des Honorars für die Ausnahmebestätigungen sowie der Kostenersatz des Bundes an die Krankenversicherungsträger nach § 764 Abs. 1 haben für die bis zu diesem Zeitpunkt ausgestellten Ausnahmebestätigungen zu erfolgen.
+(3) Die §§ 735 Abs. 3e, 764 und 765 samt Überschriften treten mit dem Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 108/2022 außer Kraft. Die Bezahlung des Honorars für die Ausnahmebestätigungen sowie der Kostenersatz des Bundes an die Krankenversicherungsträger nach § 764 Abs. 1 haben für die bis zu diesem Zeitpunkt ausgestellten Ausnahmebestätigungen zu erfolgen.
 
 ## § 774
 <!-- {"label":"§ 774","id":"NOR40248134","since":"2022-11-01","amended_by":"BGBl. I Nr. 174/2022"} -->
 
 **Schlussbestimmung zu Art. 1 des Bundesgesetzes BGBl. I Nr. 174/2022**
 § 774. Die §§ 108 Abs. 5 erster Satz, 108i samt Überschrift und 108k in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2022 treten mit 1. Oktober 2022 in Kraft. Die Anpassung nach § 108i hat erstmalig mit 1. Jänner 2023 zu erfolgen.
+
+## § 776
+<!-- {"label":"§ 776","id":"NOR40248140","since":"2022-11-01","amended_by":"BGBl. I Nr. 175/2022"} -->
+
+**Direktzahlung für das Jahr 2023**
+§ 776. (1) Personen, die im Jänner 2023 Anspruch auf eine oder mehrere Pensionen und ihren gewöhnlichen Aufenthalt im Inland haben, gebührt eine Direktzahlung für das Jahr 2023. Die Direktzahlung beläuft sich bei Zutreffen der in der linken Spalte genannten monatlichen Höhe des Gesamtpensionseinkommens auf den in der rechten Spalte genannten Prozentsatz (Betrag):
+| nicht mehr als 1 666,66 € | 30% des Gesamtpensionseinkommens |
+| über 1 666,66 € bis zu 2 000 € | 500 € |
+| ab 2 000 € bis zu 2 500 € | ein Betrag, der von 500 € linear auf 0 € absinkt |
+(2) Das Gesamtpensionseinkommen einer Person ist die Summe aller ihrer Pensionen aus der gesetzlichen Pensionsversicherung, auf die nach den im Jänner 2023 in Geltung gestandenen Vorschriften Anspruch bestand, jedoch vor Anwendung von Ruhens- und Wegfallsbestimmungen sowie der Bestimmungen nach § 86 Abs. 3 Z 2 dritter und vierter Satz. Ausgenommen sind Kinderzuschüsse sowie Hinterbliebenenpensionen, für die sich im Jänner 2023 durch die Anwendung des § 264 Abs. 2 oder 6a kein Auszahlungsbetrag ergibt. Zum Gesamtpensionseinkommen sind heranzuziehen:
+- 1. eine Hinterbliebenenpension in der Höhe, in der sie im Jänner 2023 bei Zutreffen der Voraussetzungen unter Berücksichtigung einer Erhöhung nach § 264 Abs. 6 oder einer Verminderung nach § 264 Abs. 6a gebührt hat;
+- 2. eine Invaliditäts(Berufsunfähigkeits)pension in der Höhe, in der sie im Jänner 2023 bei Zutreffen der Voraussetzungen unter Berücksichtigung einer sich nach § 254 Abs. 6 und 7 ergebenden Teilpension gebührt hat.
+Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach dem Pensionsgesetz 1965, BGBl. Nr. 340/1965, nach dem Bundestheaterpensionsgesetz, BGBl. Nr. 159/1958, und nach dem Bundesbahn-Pensionsgesetz, BGBl. I Nr. 86/2001, die im Jänner 2023 gebühren.
+(3) Die Direktzahlung ist kein Pensionsbestandteil, sie ist aber zusammen mit der (höchsten) laufenden Pensionszahlung zum 1. März 2023 auszuzahlen. Diese Zuständigkeit wird durch eine später erworbene zusätzliche Anspruchsberechtigung nach Abs. 1 nicht berührt.
+(4) Die Direktzahlung gilt nicht als Nettoeinkommen im Sinne des § 292 Abs. 3. Von der Direktzahlung sind keine Beiträge zur Krankenversicherung zu entrichten. Sie ist von der Einkommensteuer befreit sowie unpfändbar und gilt als Leistung nach § 7 Abs. 5a des Sozialhilfe-Grundsatzgesetzes, BGBl. I Nr. 41/2019.
+
+## § 777
+<!-- {"label":"§ 777","id":"NOR40248141","since":"2022-11-01","amended_by":"BGBl. I Nr. 175/2022"} -->
+
+**Schlussbestimmung zu Art. 1 des Bundesgesetzes BGBl. I Nr. 175/2022**
+§ 777. § 293 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 175/2022 tritt mit 1. Jänner 2023 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
