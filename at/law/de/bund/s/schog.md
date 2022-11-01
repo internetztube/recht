@@ -110,7 +110,7 @@ Die Lehrpläne der 10. bis einschließlich der vorletzten Schulstufe an zumindes
 (5) Bei der Erlassung der Lehrpläne für den Religionsunterricht ist auf das Religionsunterrichtsgesetz, BGBl. Nr. 190/1949, in seiner jeweils geltenden Fassung Bedacht zu nehmen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40197606","since":"2017-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 7","id":"NOR40247626","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
 
 **Schulversuche**
 § 7. (1) Soweit dem Bund die Vollziehung auf dem Gebiet des Schulwesens zukommt, kann die zuständige Bundesministerin oder der zuständige Bundesminister zur Erprobung besonderer pädagogischer oder schulorganisatorischer Maßnahmen an bestimmten öffentlichen Schulen Schulversuche durchführen. In Angelegenheiten, die in den schulautonomen Entscheidungsbereich fallen, dürfen keine Schulversuche durchgeführt werden.
@@ -121,7 +121,7 @@ Die Lehrpläne der 10. bis einschließlich der vorletzten Schulstufe an zumindes
 (6) Vor der Durchführung eines Schulversuches an einer Schule ist das Schulforum bzw. der Schulgemeinschaftsausschuss bzw. der Schulclusterbeirat zu hören.
 (7) Schulversuche dürfen an einer Schule nur durchgeführt werden, wenn die Erziehungsberechtigten von mindestens zwei Dritteln der Schülerinnen und Schüler und mindestens zwei Drittel der Lehrerinnen und Lehrer der betreffenden Schule dem Schulversuch zustimmen. Ist ein Schulversuch nur für einzelne Klassen einer Schule geplant, darf ein derartiger Schulversuch nur eingerichtet werden, wenn die Erziehungsberechtigten von mindestens zwei Dritteln der Schülerinnen und Schüler, welche diese Klasse voraussichtlich besuchen werden, und mindestens zwei Drittel der Lehrerinnen und Lehrer, welche in dieser Klasse voraussichtlich unterrichten werden, zustimmen; diese Zustimmung gilt auch für eine Fortsetzung des Schulversuches in den aufsteigenden Klassen. An Berufsschulen tritt an die Stelle der erforderlichen Zustimmung der Erziehungsberechtigten die entsprechende Zustimmung der Schülerinnen und Schüler.
 (8) Die Anzahl der Klassen an öffentlichen und mit dem Öffentlichkeitsrecht ausgestatteten Schulen, an denen Schulversuche durchgeführt werden, darf 5 vH der Klassen an diesen Schulen im Bundesgebiet, soweit es sich aber um Schulversuche an öffentlichen Pflichtschulen und diesen entsprechenden Privatschulen mit Öffentlichkeitsrecht handelt, 5 vH der Klassen an diesen Schulen im jeweiligen Bundesland nicht übersteigen.
-(9) Jeder Schulversuch ist von der zuständigen Schulbehörde zu betreuen, zu beaufsichtigen und nach den Vorgaben der Geschäftsstelle für Qualitätsentwicklung gemäß § 5 Abs. 3 des Bundesgesetzes über die Einrichtung von Bildungsdirektionen in den Ländern zu evaluieren, wobei Einrichtungen der Lehreraus- und -fortbildung herangezogen werden können. Hiebei kommt dem Bundesinstitut für Bildungsforschung, Innovation und Entwicklung des österreichischen Schulwesens gemäß dem BIFIE-Gesetz 2008, BGBl. I Nr. 25/2008, beratende Tätigkeit zu. Zum Zeitpunkt der Beendigung eines Schulversuches hat eine Abschlussevaluierung auch im Hinblick auf eine allfällige Überführung des Schulversuches in das Regelschulwesen zu erfolgen.
+(9) Jeder Schulversuch ist von der zuständigen Schulbehörde zu betreuen, zu beaufsichtigen und nach den Vorgaben der Geschäftsstelle für Qualitätsentwicklung gemäß § 5 Abs. 3 des Bundesgesetzes über die Einrichtung von Bildungsdirektionen in den Ländern zu evaluieren, wobei Einrichtungen der Lehreraus- und -fortbildung herangezogen werden können. Hiebei kommt dem Institut des Bundes für Qualitätssicherung im österreichischen Schulwesen gemäß dem IQSGesetz (IQSG), BGBl. I Nr. 50/2019, beratende Tätigkeit zu. Zum Zeitpunkt der Beendigung eines Schulversuches hat eine Abschlussevaluierung auch im Hinblick auf eine allfällige Überführung des Schulversuches in das Regelschulwesen zu erfolgen.
 
 ## § 7a
 <!-- {"label":"§ 7a","id":"NOR40197601","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -303,13 +303,14 @@ Diese Schulcluster sind als „Schulcluster“ mit einem auf die Region, auf die
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 116/2008)
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40212192","since":"2021-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 10","id":"NOR40247658","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
 
 **Lehrplan der Volksschule**
 § 10. (1) Im Lehrplan (§ 6) der Grundstufe I sind für Kinder, die die Vorschulstufe besuchen, als verbindliche Übungen vorzusehen: Religion, Sprache und Sprechen, Vorbereitung auf Lesen und Schreiben, mathematische Früherziehung, Sachbegegnung, Verkehrserziehung, Bildnerisches Gestalten, Singen und Musizieren, Rhythmisch-musikalische Erziehung, Spiel, Werkerziehung, Bewegung und Sport.
 (2) Im Lehrplan (§ 6) der 1. bis 4. Schulstufe sind vorzusehen:
 - a) als Pflichtgegenstände: Religion, Lesen, Schreiben, Deutsch, Sachunterricht, Mathematik, Musikerziehung, Bildnerische Erziehung, Technisches und textiles Werken, Bewegung und Sport;
 - b) als verbindliche Übungen: Verkehrserziehung und eine lebende Fremdsprache; für Schüler, die für den zweisprachigen Unterricht an Volksschulen für sprachliche Minderheiten angemeldet sind, ist eine lebende Fremdsprache als unverbindliche Übung vorzusehen.
+- 3. eine lebende Fremdsprache in der Grundstufe I als verbindliche Übung und in der Grundstufe II als Pflichtgegenstand und für zumindest teilweise englischsprachig geführte Schulen Englisch als Unterrichtssprache.
 (3) Im Lehrplan (§ 6) der Oberstufe sind vorzusehen:
 - 1. als Pflichtgegenstände: Religion, Deutsch, Lebende Fremdsprache, Geschichte und Sozialkunde, Geschichte und Politische Bildung, Geographie und Wirtschaftskunde, Mathematik, Geometrisches Zeichnen, Biologie und Umweltkunde, Physik und Chemie, Musikerziehung, Bildnerische Erziehung, Technisches Werken, Textiles Werken, Ernährung und Haushalt, Bewegung und Sport;
 - 2. als verbindliche Übung: Berufsorientierung in der 7. und 8. Schulstufe.
@@ -376,11 +377,11 @@ zu führen.
 (3) Unter Beachtung des Prinzips der inklusiven Pädagogik ist Schülerinnen und Schülern mit sonderpädagogischem Förderbedarf, die in eine Mittelschule aufgenommen wurden, eine der Aufgabe der Sonderschule (§ 22) entsprechende Bildung zu vermitteln, wobei entsprechend den Lernvoraussetzungen der Schülerin und des Schülers die Unterrichtsziele der Mittelschule anzustreben sind.
 
 ## § 21b
-<!-- {"label":"§ 21b","id":"NOR40240044","since":"2022-09-01","amended_by":"BGBl. I Nr. 232/2021"} -->
+<!-- {"label":"§ 21b","id":"NOR40247642","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
 
 **Lehrplan der Mittelschule**
 § 21b. (1) Im Lehrplan (§ 6) der Mittelschule sind vorzusehen:
-- 1. als Pflichtgegenstände: Religion, Deutsch, eine Lebende Fremdsprache, Geschichte und Sozialkunde, Geschichte und Politische Bildung, Geographie und Wirtschaftskunde, Mathematik, Biologie und Umweltkunde, Chemie, Physik, Digitale Grundbildung, Musikerziehung, Bildnerische Erziehung, Technisches und textiles Werken, Bewegung und Sport, Ernährung und Haushalt sowie die für (allfällige) einzelne Schwerpunktbereiche erforderlichen Pflichtgegenstände (wie insbesondere Latein, eine weitere lebende Fremdsprache oder Geometrisches Zeichnen). Die Festlegung des Schwerpunktbereichs für den Bildungsgang erfolgt durch den Schulleiter mit Zustimmung der Bildungsdirektion und nach Anhörung des Schulforums. Als Schwerpunktbereiche kommen in Betracht:
+- 1. als Pflichtgegenstände: Religion, Deutsch, eine Lebende Fremdsprache (für zumindest teilweise englischsprachig geführte Schulen Englisch auch als Unterrichtssprache), Geschichte und Sozialkunde, Geschichte und Politische Bildung, Geographie und Wirtschaftskunde, Mathematik, Biologie und Umweltkunde, Chemie, Physik, Digitale Grundbildung, Musikerziehung, Bildnerische Erziehung, Technisches und textiles Werken, Bewegung und Sport, Ernährung und Haushalt sowie die für (allfällige) einzelne Schwerpunktbereiche erforderlichen Pflichtgegenstände (wie insbesondere Latein, eine weitere lebende Fremdsprache oder Geometrisches Zeichnen). Die Festlegung des Schwerpunktbereichs für den Bildungsgang erfolgt durch den Schulleiter mit Zustimmung der Bildungsdirektion und nach Anhörung des Schulforums. Als Schwerpunktbereiche kommen in Betracht:
   - a) Sprachlicher, humanistischer und geisteswissenschaftlicher Schwerpunktbereich,
   - b) naturwissenschaftlicher und mathematischer Schwerpunktbereich,
   - c) ökonomischer und lebenskundlicher (einschließlich praxisbezogener) Schwerpunktbereich,
@@ -392,11 +393,11 @@ zu führen.
 (4) Für Schüler mit sonderpädagogischem Förderbedarf findet der Lehrplan der Mittelschule insoweit Anwendung, als erwartet werden kann, dass ohne Überforderung die Bildungs- und Lehraufgabe des betreffenden Unterrichtsgegenstandes grundsätzlich erreicht wird; im Übrigen findet der der Behinderung entsprechende Lehrplan der Sonderschule Anwendung. Für körperbehinderte und sinnesbehinderte Schüler, die nach erfolgreichem Abschluss der 4. Schulstufe einer Volksschule oder einer nach dem Lehrplan der Volksschule geführten Sonderschule in die Mittelschule aufgenommen werden, hat die zuständige Schulbehörde unter Bedachtnahme auf die Behinderung und die Förderungsmöglichkeiten sowie die grundsätzliche Aufgabe der Mittelschule (§ 21a) Abweichungen vom Lehrplan festzulegen.
 
 ## § 21c
-<!-- {"label":"§ 21c","id":"NOR40212154","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 21c","id":"NOR40247628","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
 
 **Aufnahmsvoraussetzungen**
 § 21c. (1) Die Aufnahme in die Mittelschule setzt den erfolgreichen Abschluss der 4. Stufe der Volksschule voraus. Die Aufnahme von Schülern mit sonderpädagogischem Förderbedarf setzt den Besuch der 4. Stufe der Volksschule oder der entsprechenden Stufe der Sonderschule voraus.
-(2) Die Aufnahme in eine Mittelschule unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung setzt die im Hinblick auf die besondere Aufgabe der Sonderform erforderliche Eignung voraus, die durch eine Eignungsprüfung festzustellen ist.
+(2) Die Aufnahme in eine Mittelschule unter besonderer Berücksichtigung der musischen, der sportlichen oder der englischsprachigen Ausbildung setzt die im Hinblick auf die besondere Aufgabe der Sonderform erforderliche Eignung voraus, die durch eine Eignungsprüfung festzustellen ist.
 
 ## § 21d
 <!-- {"label":"§ 21d","id":"NOR40212155","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
@@ -419,10 +420,10 @@ zu führen.
 Hierüber hat die Bildungsdirektion nach Anhörung des Schulforums und des Schulerhalters zu entscheiden.
 
 ## § 21f
-<!-- {"label":"§ 21f","id":"NOR40212157","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 21f","id":"NOR40247629","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
 
 **Sonderformen der Mittelschule**
-§ 21f. (Grundsatzbestimmung) Als Sonderformen können Mittelschulen oder einzelne ihrer Klassen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung geführt werden.
+§ 21f. (Grundsatzbestimmung) Als Sonderformen können Mittelschulen oder einzelne ihrer Klassen unter besonderer Berücksichtigung der musischen, der sportlichen oder der englischsprachigen Ausbildung geführt werden, wobei die musische oder sportliche Ausbildung auch englischsprachig geführt werden kann.
 
 ## § 21g
 <!-- {"label":"§ 21g","id":"NOR40212158","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
@@ -591,26 +592,26 @@ Hierüber hat die Bildungsdirektion nach Anhörung des Schulgemeinschaftsausschu
 - 2. nur mit Oberstufe: das Oberstufenrealgymnasium.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40163192","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 37","id":"NOR40247630","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
 
 **§ 37. Sonderformen der allgemeinbildenden höheren Schulen**
 (1) Sonderformen der allgemeinbildenden höheren Schulen sind:
 - 1. das Aufbaugymnasium und das Aufbaurealgymnasium,
 - 2. das Gymnasium für Berufstätige, das Realgymnasium für Berufstätige und das Wirtschaftskundliche Realgymnasium für Berufstätige,
-- 3. allgemeinbildende höhere Schulen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung,
+- 3. allgemeinbildende höhere Schulen unter besonderer Berücksichtigung der musischen, der sportlichen oder der englischsprachigen Ausbildung, wobei die musische oder sportliche Ausbildung auch englischsprachig geführt werden kann,
 - 4. das Werkschulheim.
 (2) Das Aufbaugymnasium und das Aufbaurealgymnasium umfassen eine vierjährige Oberstufe; eine einjährige Übergangsstufe kann eingerichtet werden. Sie sind vornehmlich für Schüler bestimmt, die nach erfolgreichem Abschluß der acht Schulstufen der Volksschule das Bildungsziel einer allgemeinbildenden höheren Schule erreichen wollen. Bei größeren Altersunterschieden sind gesonderte Klassen zu führen.
 (3) Das Gymnasium für Berufstätige, das Realgymnasium für Berufstätige und das Wirtschaftskundliche Realgymnasium für Berufstätige umfassen acht Semester. Sie haben die Aufgabe, Personen, die die achte Schulstufe erfolgreich abgeschlossen haben und das 17. Lebensjahr spätestens im Kalenderjahr der Aufnahme vollenden sowie eine Berufsausbildung abgeschlossen haben oder in das Berufsleben eingetreten sind, zum Bildungsziel einer allgemeinbildenden höheren Schule zu führen.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 48/2014)
-(5) Unter Berücksichtigung der musischen oder der sportlichen Ausbildung können allgemeinbildende höhere Schulen oder einzelne ihrer Klassen als Sonderformen geführt werden. Der Ausbildungsgang umfaßt dieselbe Anzahl von Schulstufen wie die entsprechenden im § 36 genannten Formen, sofern nicht eine Verlängerung zur Erreichung des angestrebten Bildungszieles erforderlich ist.
+(5) Unter Berücksichtigung der musischen, der sportlichen oder der englischsprachigen Ausbildung können allgemeinbildende höhere Schulen oder einzelne ihrer Klassen als Sonderformen geführt werden. Der Ausbildungsgang umfasst dieselbe Anzahl von Schulstufen wie die entsprechenden im § 36 genannten Formen, sofern nicht eine Verlängerung zur Erreichung des angestrebten Bildungszieles erforderlich ist.
 (6) Das Werkschulheim umfasst eine fünfjährige Oberstufe, in der neben der höheren Allgemeinbildung eine Handwerksausbildung zu vermitteln ist.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40240046","since":"2022-09-01","amended_by":"BGBl. I Nr. 232/2021"} -->
+<!-- {"label":"§ 39","id":"NOR40247644","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
 
 **§ 39. Lehrplan der allgemeinbildenden höheren Schulen**
 (1) In den Lehrplänen (§ 6) der allgemein bildenden höheren Schulen und deren in § 36 genannten Formen sind als Pflichtgegenstände vorzusehen:
-Religion, Deutsch, eine lebende Fremdsprache, Latein (im Gymnasium, in den anderen Formen alternativ zur weiteren lebenden Fremdsprache), eine weitere Fremdsprache, Geschichte und Sozialkunde, Geschichte und Politische Bildung, Geographie und Wirtschaftskunde, Mathematik, Biologie und Umweltkunde, Physik, Digitale Grundbildung, Chemie, Psychologie und Philosophie, Informations- und Kommunikationstechnologie, Musikerziehung, Bildnerische Erziehung, Technisches und textiles Werken (ausgenommen am Oberstufenrealgymnasium), Bewegung und Sport, ferner die für die einzelnen Formen der allgemein bildenden höheren Schulen im Hinblick auf deren spezifische Bildungsinhalte (§ 36) erforderlichen Pflichtgegenstände. In den Lehrplänen aller Formen der Oberstufe sind weiters in der 6. bis 8. Klasse Wahlpflichtgegenstände als alternative Pflichtgegenstände in einem solchen Stundenausmaß vorzusehen, dass unter Einbeziehung der sonstigen Pflichtgegenstände das Gesamtstundenausmaß der Pflichtgegenstände in der Oberstufe für alle Schüler gleich ist. Die Wahlpflichtgegenstände dienen der Ergänzung, Erweiterung oder Vertiefung der im ersten Satz angeführten Pflichtgegenstände und der spezifischen Bildungsinhalte der einzelnen Formen der allgemein bildenden höheren Schulen (§ 36). Ab der 9. Schulstufe ist für jene Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen, der Pflichtgegenstand Ethik im Ausmaß von zwei Wochenstunden vorzusehen.
+Religion, Deutsch, eine lebende Fremdsprache (für zumindest teilweise englischsprachig geführte Schulen auch Englisch als Unterrichtssprache), Latein (im Gymnasium, in den anderen Formen alternativ zur weiteren lebenden Fremdsprache), eine weitere Fremdsprache, Geschichte und Sozialkunde, Geschichte und Politische Bildung, Geographie und Wirtschaftskunde, Mathematik, Biologie und Umweltkunde, Physik, Digitale Grundbildung, Chemie, Psychologie und Philosophie, Informations- und Kommunikationstechnologie, Musikerziehung, Bildnerische Erziehung, Technisches und textiles Werken (ausgenommen am Oberstufenrealgymnasium), Bewegung und Sport, ferner die für die einzelnen Formen der allgemein bildenden höheren Schulen im Hinblick auf deren spezifische Bildungsinhalte (§ 36) erforderlichen Pflichtgegenstände. In den Lehrplänen aller Formen der Oberstufe sind weiters in der 6. bis 8. Klasse Wahlpflichtgegenstände als alternative Pflichtgegenstände in einem solchen Stundenausmaß vorzusehen, dass unter Einbeziehung der sonstigen Pflichtgegenstände das Gesamtstundenausmaß der Pflichtgegenstände in der Oberstufe für alle Schüler gleich ist. Die Wahlpflichtgegenstände dienen der Ergänzung, Erweiterung oder Vertiefung der im ersten Satz angeführten Pflichtgegenstände und der spezifischen Bildungsinhalte der einzelnen Formen der allgemein bildenden höheren Schulen (§ 36). Ab der 9. Schulstufe ist für jene Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen, der Pflichtgegenstand Ethik im Ausmaß von zwei Wochenstunden vorzusehen.
 (1a) Im Lehrplan (§ 6) der in § 36 Z 1 genannten Formen der allgemein bildenden höheren Schule sind überdies als verbindliche Übungen vorzusehen:
 in der 3. und 4. Klasse Berufsorientierung.
 (2) Eine unterschiedliche Gestaltung der Lehrpläne der Unterstufe der allgemeinbildenden höheren Schule und der Mittelschule darf den Übertritt von Schülerinnen und Schülern der Mittelschule in die allgemeinbildende höhere Schule (§ 40 Abs. 2 bis 3) nicht erschweren. § 21b Abs. 2 zweiter Satz ist anzuwenden.
@@ -619,7 +620,7 @@ in der 3. und 4. Klasse Berufsorientierung.
 (5) Der Lehrplan des Werkschulheims hat sich nach dem Lehrplan einer der in den § 36 genannten Formen zu richten, wobei zur Erfüllung der Aufgaben des Werkschulheims im Sinne des § 37 Abs. 6 in einem ergänzenden Lehrplan die schulmäßige Ausbildung in einem Handwerk vorzusehen ist; dabei sind die Vorschriften über den Lehrplan der entsprechenden berufsbildenden mittleren Schulen (Teil B Abschnitt II) sinngemäß anzuwenden.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40244966","since":"2022-07-01","amended_by":"BGBl. I Nr. 96/2022"} -->
+<!-- {"label":"§ 40","id":"NOR40247631","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
 
 **Aufnahmsvoraussetzungen**
 § 40. (1) Die Aufnahme in die 1. Klasse der allgemeinbildenden höheren Schule setzt voraus, daß die vierte Stufe der Volksschule erfolgreich abgeschlossen wurde und die Beurteilung in Deutsch, Lesen, Schreiben sowie Mathematik für die vierte Schulstufe mit „Sehr gut“ oder „Gut“ erfolgte; die Beurteilung mit „Befriedigend“ in diesen Pflichtgegenständen steht der Aufnahme nicht entgegen, sofern die Schulkonferenz der Volksschule feststellt, daß der Schüler auf Grund seiner sonstigen Leistungen mit großer Wahrscheinlichkeit den Anforderungen der allgemeinbildenden höheren Schule genügen wird. Aufnahmsbewerber, die diese Voraussetzung nicht erfüllen, haben eine Aufnahmsprüfung abzulegen. Abweichend von den vorstehenden Bestimmungen setzt die Aufnahme von Schülern mit sonderpädagogischem Förderbedarf den Besuch der 4. Stufe der Volksschule oder der entsprechenden Stufe der Sonderschule für die Aufnahme in die 1. Klasse der allgemeinbildenden höheren Schule voraus.
@@ -633,7 +634,7 @@ ist berechtigt, zu Beginn des folgenden Schuljahres in die nächsthöhere Klasse
 ist berechtigt, in die 5. Klasse einer allgemeinbildenden höheren Schule überzutreten. Aufnahmsbewerberinnen und Aufnahmsbewerber, die diese Voraussetzungen nicht erfüllen, haben aus jenen Pflichtgegenständen, in denen die Voraussetzungen nicht erfüllt werden, eine Aufnahmsprüfung abzulegen. Eine Aufnahmsprüfung ist jedenfalls in der Fremdsprache abzulegen, die die Schülerin oder der Schüler bisher nicht besucht hat, wenn diese in der angestrebten Klasse der allgemeinbildenden höheren Schule weiterführend unterrichtet wird.
 (4) Schüler der Volksschuloberstufe haben vor Aufnahme in die allgemeinbildende höhere Schule eine Aufnahmsprüfung abzulegen.
 (5) Die Aufnahme in die Übergangsstufe eines Oberstufenrealgymnasiums setzt die erfolgreiche Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht voraus. Bei erfolgreichem Abschluß der Übergangsstufe entfällt die Ablegung einer Aufnahmsprüfung in die 5. Klasse des Oberstufenrealgymnasiums.
-(6) Die Aufnahme in das Aufbaugymnasium oder Aufbaurealgymnasium erfordert die Erfüllung der in den Abs. 3 und 4 und im § 37 Abs. 2 genannten Voraussetzungen; die Ablegung einer Aufnahmsprüfung entfällt bei erfolgreichem Abschluß der Übergangsstufe. Die Aufnahme in ein Gymnasium für Berufstätige oder Realgymnasium für Berufstätige oder Wirtschaftskundliches Realgymnasium für Berufstätige gemäß § 37 Abs. 3 erfordert die Erfüllung der dort genannten Voraussetzungen. Für die Aufnahme in eine Sonderform gemäß § 37 Abs. 1 Z 3 und 4 gelten die Bestimmungen der Abs. 1 bis 4 sinngemäß, wobei die Aufnahme in Schulen unter besonderer Berücksichtigung der musischen oder der sportlichen Ausbildung die im Hinblick auf die besondere Aufgabe der Sonderform erforderliche Eignung, welche durch eine Eignungsprüfung festzustellen ist, voraussetzt.
+(6) Die Aufnahme in das Aufbaugymnasium oder Aufbaurealgymnasium erfordert die Erfüllung der in den Abs. 3 und 4 und im § 37 Abs. 2 genannten Voraussetzungen; die Ablegung einer Aufnahmsprüfung entfällt bei erfolgreichem Abschluß der Übergangsstufe. Die Aufnahme in ein Gymnasium für Berufstätige oder Realgymnasium für Berufstätige oder Wirtschaftskundliches Realgymnasium für Berufstätige gemäß § 37 Abs. 3 erfordert die Erfüllung der dort genannten Voraussetzungen. Für die Aufnahme in eine Sonderform gemäß § 37 Abs. 1 Z 3 und 4 gelten die Bestimmungen der Abs. 1 bis 4 sinngemäß, wobei die Aufnahme in Schulen unter besonderer Berücksichtigung der musischen, der sportlichen oder der englischsprachigen Ausbildung die im Hinblick auf die besondere Aufgabe der Sonderform erforderliche Eignung, welche durch eine Eignungsprüfung festzustellen ist, voraussetzt.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40203720","since":"2018-06-15","amended_by":"BGBl. I Nr. 35/2018"} -->
@@ -753,14 +754,14 @@ Bundeswerkschulheim (unter Anführung der handwerklichen Fachrichtung).
 (4) Zur Ermöglichung eines zeitweisen gemeinsamen Unterrichtes von Schülern ohne sonderpädagogischen Förderbedarf und Schülern mit sonderpädagogischem Förderbedarf können zeitweise Klassen der einjährigen Fachschule für wirtschaftliche Berufe und Sonderschulklassen gemeinsam geführt werden.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40197653","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 54","id":"NOR40247632","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
 
 **§ 54. Arten der berufsbildenden mittleren Schulen.**
 (1) Berufsbildende mittlere Schulen sind:
 - a) Gewerbliche, technische und kunstgewerbliche Fachschulen,
 - b) Handelsschulen,
 - c) Fachschulen für wirtschaftliche Berufe,
-- d) Fachschulen für Sozialberufe,
+- d) Fachschulen für Sozialberufe und Fachschulen für Sozialberufe mit Pflegevorbereitung,
 - e) Fachschulen für pädagogische Assistenzberufe,
 - f) Sonderformen der in lit. a bis e genannten Arten.
 (2) Berufsbildende mittlere Schulen können aus dem Grunde der fachlichen Zusammengehörigkeit berufsbildenden höheren Schulen eingegliedert werden.
@@ -867,20 +868,21 @@ Für die Aufnahme in die Sonderformen ist die Ablegung einer Aufnahmsprüfung ni
 § 62a. Fachschulen für wirtschaftliche Berufe können auch als Schulen für Berufstätige geführt werden, welche in Semester zu gliedern und in Modulen zu organisieren sind. Sie haben die Aufgabe, Personen, welche die 8. Schulstufe erfolgreich abgeschlossen haben und das 17. Lebensjahr spätestens im Kalenderjahr der Aufnahme vollenden sowie eine Berufsausbildung abgeschlossen haben oder in das Berufsleben eingetreten sind, zum Bildungsziel der Fachschule für wirtschaftliche Berufe zu führen. Für den Lehrplan sind die Bestimmungen des § 62 Abs. 3 anzuwenden.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40119297","since":"2010-09-01","amended_by":"BGBl. I Nr. 44/2010"} -->
+<!-- {"label":"§ 63","id":"NOR40247633","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
 
-**§ 63. Fachschulen für Sozialberufe**
-(1) Die Fachschulen für Sozialberufe umfassen einen ein- bis dreijährigen Bildungsgang und dienen unter praktischer Einführung in die Berufstätigkeit der Erwerbung der Fachkenntnisse für die Ausübung eines Berufes auf sozialen Gebieten.
-(2) Die Aufnahme in eine ein- oder zweijährige Fachschule für Sozialberufe setzt die Erfüllung der allgemeinen Schulpflicht, die Aufnahme in eine dreijährige Fachschule für Sozialberufe setzt die erfolgreiche Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht voraus. Für die Aufnahme in eine ein- oder zweijährige Fachschule für Sozialberufe ist die Ablegung einer Aufnahmsprüfung nicht erforderlich.
-(3) Der zuständige Bundesminister hat durch Verordnung die Vollendung eines höheren Aufnahmealters zu bestimmen, sofern dies wegen der für die betreffende Fachschule für Sozialberufe notwendige körperliche oder geistige Reife erforderlich ist. Ferner kann der zuständige Bundesminister als Aufnahmevoraussetzung den erfolgreichen Besuch einer oder mehrerer Klassen einer anderen Schulart oder eine Praxis vorsehen, sofern der Lehrplan auf ein derartiges Wissen oder Können aufbaut.
-(4) In den Lehrplänen (§ 6) der Fachschulen für Sozialberufe sind neben den im § 55a Abs. 1 genannten Pflichtgegenständen die im Hinblick auf die künftige Berufstätigkeit erforderlichen fachtheoretischen, rechtlichen, praktischen, berufskundlichen und musischen Pflichtgegenstände sowie Praktika vorzusehen.
-(5) Die Ausbildung an den Fachschulen für Sozialberufe wird durch die Abschlussprüfung beendet.
+**Fachschulen für Sozialberufe und Fachschulen für Sozialberufe mit Pflegevorbereitung**
+§ 63. (1) Die Fachschulen für Sozialberufe umfassen einen ein- bis dreijährigen Bildungsgang und dienen unter praktischer Einführung in die Berufstätigkeit der Erwerbung der Fachkenntnisse für die Ausübung eines Berufes auf sozialen Gebieten.
+(2) Die Fachschulen für Sozialberufe mit Pflegevorbereitung umfassen einen dreijährigen Bildungsgang und dienen unter praktischer Einführung in die Berufstätigkeit der Erwerbung der Fachkenntnisse für die Ausübung eines Berufes auf sozialen Gebieten. Eine Fachschule für Sozialberufe mit Pflegevorbereitung muss für die Umsetzung des Lehrplanes gemäß Abs. 5 über einen Kooperationsvertrag mit einer für die Ausbildung in den Pflegeassistenzberufen bewilligten Einrichtung verfügen. Im Kooperationsvertrag ist die Durchführung der fachtheoretischen und fachpraktischen Pflegeassistenzausbildung nach den Regelungen des Gesundheits- und Krankenpflegegesetzes (GuKG), BGBl. I Nr. 108/1997, und der Pflegeassistenzberufe-Ausbildungsverordnung (PAPFAAV), BGBl. II Nr. 301/2016, vorzusehen. Ausgenommen von der Anwendung der PAPFAAV sind die Leistungsfeststellung und -beurteilung der theoretischen Ausbildung und der praktischen Ausbildung ohne Patientenkontakt sowie Zeugnisse, Schulnachrichten und Schulbesuchsbestätigungen. Der Abschluss dieses Kooperationsvertrages bedarf der Zustimmung der Schulbehörde.
+(3) Die Aufnahme in eine ein- oder zweijährige Fachschule gemäß Abs. 1 setzt die Erfüllung der allgemeinen Schulpflicht, die Aufnahme in eine dreijährige Fachschule setzt die erfolgreiche Erfüllung der ersten acht Jahre der allgemeinen Schulpflicht voraus. Für die Aufnahme in eine ein- und zweijährige Fachschule ist die Ablegung einer Aufnahmsprüfung nicht erforderlich.
+(4) Der zuständige Bundesminister hat durch Verordnung die Vollendung eines höheren Aufnahmealters zu bestimmen, sofern dies wegen der für die betreffende Fachschule gemäß Abs. 1 notwendigen körperliche oder geistige Reife erforderlich ist. Ferner kann der zuständige Bundesminister als Aufnahmevoraussetzung den erfolgreichen Besuch einer oder mehrerer Klassen einer anderen Schulart oder eine Praxis vorsehen, sofern der Lehrplan auf ein derartiges Wissen oder Können aufbaut.
+(5) In den Lehrplänen (§ 6) der Fachschulen gemäß Abs. 1 sind neben den im § 55a Abs. 1 genannten Pflichtgegenständen die im Hinblick auf die künftige Berufstätigkeit erforderlichen fachtheoretischen, rechtlichen, praktischen, berufskundlichen und musischen Pflichtgegenstände sowie Praktika vorzusehen.
+(6) Die Ausbildung an den Fachschulen gemäß Abs. 1 wird durch die Abschlussprüfung beendet.
 
 ## § 63a
-<!-- {"label":"§ 63a","id":"NOR40136118","since":"2012-09-01","amended_by":"BGBl. I Nr. 9/2012"} -->
+<!-- {"label":"§ 63a","id":"NOR40247634","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
 
-**Sonderform der Fachschule für Sozialberufe**
-§ 63a. Fachschulen für Sozialberufe können auch als Schulen für Berufstätige geführt werden, welche in Semester zu gliedern und in Modulen zu organisieren sind. Sie haben die Aufgabe, Personen, welche die 8. Schulstufe erfolgreich abgeschlossen haben und das 17. Lebensjahr spätestens im Kalenderjahr der Aufnahme vollenden sowie eine Berufsausbildung abgeschlossen haben oder in das Berufsleben eingetreten sind, zum Bildungsziel der Fachschule für Sozialberufe zu führen. Für den Lehrplan sind die Bestimmungen des § 63 Abs. 4 anzuwenden.
+**Sonderformen der Fachschulen für Sozialberufe und Fachschulen für Sozialberufe mit Pflegevorbereitung**
+§ 63a. Fachschulen für Sozialberufe und Fachschulen für Sozialberufe mit Pflegevorbereitung können auch als Schulen für Berufstätige geführt werden, welche in Semester zu gliedern und in Modulen zu organisieren sind. Sie haben die Aufgabe, Personen, welche die 8. Schulstufe erfolgreich abgeschlossen haben und das 17. Lebensjahr spätestens im Kalenderjahr der Aufnahme vollenden sowie eine Berufsausbildung abgeschlossen haben oder in das Berufsleben eingetreten sind, zum Bildungsziel der Fachschule für Sozialberufe oder der Fachschule für Sozialberufe mit Pflegevorbereitung zu führen. Für den Lehrplan sind die Bestimmungen des § 63 anzuwenden.
 
 ## § 63b
 <!-- {"label":"§ 63b","id":"NOR40197674","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -916,13 +918,13 @@ Bundesfachschule für pädagogische Assistenzberufe.
 (4) Bei berufsbildenden mittleren Bundesschulen für Berufstätige ist der im Abs. 2 angeführten Bezeichnung der Ausdruck „für Berufstätige“ anzufügen.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40182175","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 65","id":"NOR40247635","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
 
 **Abschnitt III.**
 **Berufsbildende höhere Schulen.**
 **Allgemeine Bestimmungen.**
 **Aufgabe der berufsbildenden höheren Schulen**
-§ 65. Die berufsbildenden höheren Schulen haben die Aufgabe, den Schülerinnen und Schülern eine höhere allgemeine und fachliche Bildung zu vermitteln, die sie zur Ausübung eines gehobenen Berufes auf technischem, gewerblichem, kunstgewerblichem, kaufmännischem, hauswirtschaftlichem und sonstigem wirtschaftlichen oder elementar- und sozialpädagogischem Gebiet befähigt und sie zugleich zur Universitätsreife zu führen.
+§ 65. Die berufsbildenden höheren Schulen haben die Aufgabe, den Schülerinnen und Schülern eine höhere allgemeine und fachliche Bildung zu vermitteln, die sie zur Ausübung eines gehobenen Berufes auf technischem, gewerblichem, kunstgewerblichem, kaufmännischem, pflegerischem, sozialbetreuerischem, hauswirtschaftlichem und sonstigem wirtschaftlichen oder elementar- und sozialpädagogischen Gebiet befähigt, und sie zugleich zur Universitätsreife zu führen.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40182176","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
@@ -933,7 +935,7 @@ Bundesfachschule für pädagogische Assistenzberufe.
 (3) Die Bestimmung des Abs. 1 gilt nicht für die berufsbildenden höheren Schulen für Berufstätige, Aufbaulehrgänge, Lehrgänge und Kollegs.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40182177","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 67","id":"NOR40247636","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
 
 **§ 67. Arten der berufsbildenden höheren Schulen.**
 Berufsbildende höhere Schulen sind:
@@ -941,8 +943,9 @@ Berufsbildende höhere Schulen sind:
 - b) Handelsakademien,
 - c) Höhere Lehranstalten für wirtschaftliche Berufe,
 - d) Bildungsanstalten für Elementarpädagogik,
-- e) Bildungsanstalten für Sozialpädagogik,
-- f) Sonderformen der in lit. a bis e genannten Arten.
+- e) Bildungsanstalten für Sozialpädagogik,.
+- f) Höhere Lehranstalten für Pflege und Sozialbetreuung und
+- g) Sonderformen der in lit. a bis f genannten Arten.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40212174","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
@@ -1094,7 +1097,7 @@ Aufnahmsbewerberinnen und Aufnahmsbewerber der Mittelschule haben aus jenen leis
 (2) Die Lehrpläne der Lehrgänge für Inklusive Sozialpädagogik (Abs. 1 Z 1) haben sich unter Bedachtnahme auf die besondere Aufgabe dieser Schule im Wesentlichen nach den Lehrplänen gemäß § 80 Abs. 4 zu richten, wobei die im Hinblick auf das Ausbildungsziel erforderlichen Ergänzungen und die im Hinblick auf die Vorbildung möglichen Einschränkungen vorzunehmen sind. Für die Lehrpläne der Kollegs (Abs. 1 Z 2) gelten die Bestimmungen des § 80 Abs. 4 mit der Maßgabe, dass der Unterricht auf jene Unterrichtsgegenstände bzw. Lehrstoffe zu beschränken ist, die nicht im Wesentlichen bereits in dem vor dem Besuch des Kollegs zurückgelegten Bildungsgang vorgesehen sind.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40182182","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 82","id":"NOR40247637","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
 
 **§ 82. Berufsbildende höhere Bundesschulen**
 (1) Die öffentlichen berufsbildenden höheren Schulen sind als „Berufsbildende höhere Bundesschulen“ zu bezeichnen.
@@ -1105,10 +1108,37 @@ Höhere Bundes-Lehr- und Versuchsanstalt,
 Bundeshandelsakademie,
 Höhere Bundeslehranstalt für wirtschaftliche Berufe,
 Bundes-Bildungsanstalt für Elementarpädagogik,
-Bundes-Bildungsanstalt für Sozialpädagogik.
+Bundes-Bildungsanstalt für Sozialpädagogik oder
+Höhere Bundeslehranstalt für Pflege und Sozialbetreuung.
 (2a) Die Festlegung eines Kindergartens als elementarpädagogische Bildungseinrichtung für Kinder vom ersten Lebensjahr bis zum Schuleintritt oder eines Hortes als Besuchskindergarten bzw. Besuchshort für eine Bundes-Bildungsanstalt für Elementarpädagogik hat durch Vereinbarung des Bundes mit dem Erhalter des als Besuchskindergarten bzw. Besuchshort vorgesehenen Kindergartens als elementarpädagogische Bildungseinrichtung für Kinder vom ersten Lebensjahr bis zum Schuleintritt bzw. Hortes zu erfolgen, sofern die betreffende Bildungseinrichtung nicht vom Bund erhalten wird. Bundes-Bildungsanstalten für Sozialpädagogik im Sinne des § 80 Abs. 3 führen die Bezeichnung „Bundesinstitut für Sozialpädagogik“.
 (3) Zur näheren Kennzeichnung einer höheren technischen oder gewerblichen Bundeslehranstalt kann überdies die Fachrichtung angeführt werden. Umfaßt eine Höhere technische oder gewerbliche Bundeslehranstalt mehrere Fachabteilungen, so sind diese mit dem Ausdruck „Höhere Abteilung für ... (Anführung der Fachrichtung)“ zu bezeichnen.
 (4) Bei berufsbildenden höheren Bundesschulen für Berufstätige ist der im Abs. 2 angeführten Bezeichnung der Ausdruck „für Berufstätige“ anzufügen.
+
+## § 83
+<!-- {"label":"§ 83","id":"NOR40247638","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
+
+**Höhere Lehranstalt für Pflege und Sozialbetreuung**
+§ 83. (1) Die Höhere Lehranstalt für Pflege und Sozialbetreuung dient der Erwerbung höherer Bildung sowie der Vermittlung jener Berufsgesinnung und jenes Berufswissens und Berufskönnens, die für die Erfüllung der pflegerischen und sozialbetreuerischen Aufgaben erforderlich sind.
+(2) In den Lehrplänen (§ 6) der Höheren Lehranstalt für Pflege und Sozialbetreuung sind neben den in § 68a Abs. 1 genannten Pflichtgegenständen die im Hinblick auf die künftige Berufstätigkeit erforderlichen pflegerischen, sozialbetreuerischen, kreativen, naturwissenschaftlichen, humanwissenschaftlichen, mathematischen und rechtskundlichen Pflichtgegenstände sowie Pflichtpraktika vorzusehen.
+(3) Eine Höhere Lehranstalt für Pflege und Sozialbetreuung hat für die Umsetzung des Lehrplanes gemäß Abs. 2
+- 1. für die Fachrichtung Pflege und die Fachrichtung Sozialbetreuung mit den Ausbildungsschwerpunkten Altenarbeit, Behindertenarbeit und Familienarbeit über einen Kooperationsvertrag mit einer für die Ausbildung in den Pflegeassistenzberufen bewilligten Einrichtung zu verfügen. Im Kooperationsvertrag ist die Durchführung der fachtheoretischen und fachpraktischen Pflegeassistenz- oder Pflegefachassistenzausbildung nach den Regelungen des Gesundheits- und Krankenpflegegesetzes – GuKG, BGBl. I Nr. 108/1997, und der Pflegeassistenzberufe-Ausbildungsverordnung – PAPFAAV, BGBl. II Nr. 301/2016, vorzusehen. Ausgenommen von der Anwendung der PAPFAAV sind die Leistungsfeststellung und -beurteilung der theoretischen Ausbildung und der praktischen Ausbildung ohne Patientenkontakt sowie Zeugnisse, Schulnachrichten und Schulbesuchsbestätigungen. Der Abschluss dieses Kooperationsvertrages bedarf der Zustimmung der Schulbehörde.
+- 2. für die Fachrichtung Sozialbetreuung mit dem Ausbildungsschwerpunkt Behindertenbegleitung eine Bewilligung für die Durchführung des Ausbildungsmoduls „Unterstützung bei der Basisversorgung“ gemäß der Gesundheits- und Krankenpflege-Basisversorgungs-Ausbildungsverordnung – GuKBAV, BGBl. II Nr. 381/2006, einzuholen.
+
+## § 84
+<!-- {"label":"§ 84","id":"NOR40247639","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
+
+**Sonderformen der Höheren Lehranstalt für Pflege und Sozialbetreuung**
+§ 84. (1) Als Sonderformen der Lehranstalt für Pflege und Sozialbetreuung können geführt werden:
+  - a) Höhere Lehranstalten für Pflege und Sozialbetreuung für Berufstätige, welche die Aufgabe haben, in einem achtsemestrigen Bildungsgang Personen, die das 17. Lebensjahr spätestens im Kalenderjahr der Aufnahme vollenden und eine Berufsausbildung abgeschlossen haben oder in das Berufsleben, einschließlich einer ehrenamtlichen Tätigkeit und der Betreuung von Angehörigen, eingetreten sind, zum Bildungsziel der Höheren Lehranstalt für Pflege und Sozialbetreuung zu führen. Sie sind in Modulen zu organisieren.
+  - b) Aufbaulehrgänge, welche die Aufgabe haben, in einem zwei- bis dreijährigen Bildungsgang Personen, die eine Fachschule, einen Vorbereitungslehrgang gleicher oder verwandter Richtung oder eine Ausbildung in Diplom-Sozialbetreuer, Fach-Sozialbetreuung oder Pflege(fach)assistenz erfolgreich abgeschlossen haben, zum Bildungsziel einer Höheren Lehranstalt für Pflege und Sozialbetreuung zu führen. Der Ausbildungsgang wird durch eine Reife- und Diplomprüfung abgeschlossen. Aufbaulehrgänge können auch als Schulen für Berufstätige, erforderlichenfalls unter Verlängerung der Ausbildungsdauer, geführt werden; sie sind in Semester zu gliedern und in Modulen zu organisieren.
+(2) Die Lehrpläne der Höheren Lehranstalten für Pflege und Sozialbetreuung für Berufstätige (Abs. 1 lit. a) und Aufbaulehrgänge (Abs. 1 lit. b) haben sich unter Bedachtnahme auf die besondere Aufgabe dieser Schule im Wesentlichen nach den Bestimmungen gemäß § 83 zu richten.
+
+## § 85
+<!-- {"label":"§ 85","id":"NOR40247640","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
+
+**Qualifikationen und Fachaufsicht**
+§ 85. (1) Wenn an einer Höheren Lehranstalt für Pflege und Sozialbetreuung ein Fachvorstand bestellt wird, so muss dieser dem gehobenen Dienst für Gesundheits- und Krankenpflege angehören und eine Ausbildung für Lehraufgaben gemäß § 65a GuKG absolviert haben. Bei Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege, die eine Ausbildung für Lehraufgaben gemäß § 65a GuKG absolviert haben, gilt bei einer Bewerbung um die Schulleitung einer Höheren Lehranstalt für Pflege und Sozialbetreuung der Nachweis der Ausbildung gemäß § 65a GuKG als Nachweis eines Lehramtes.
+(2) Mit der unmittelbaren Beaufsichtigung (Fachaufsicht) dieses Lehrpersonals können in den Bildungsdirektionen Fachinspektoren für den Gesundheits- und Krankenpflegeunterricht betraut werden. Es dürfen nur Personen betraut werden, die über eine Ausbildung als diplomiertes Gesundheits- und Krankenpflegepersonal und eine Ausbildung für Lehraufgaben gemäß § 65a GuKG verfügen. Die Wahrnehmungen und Berichte dieser Fachinspektoren sind zumindest jährlich zwischen der Bildungsdirektion und dem jeweiligen Amt der Landesregierung auszutauschen.
 
 ## § 128a
 <!-- {"label":"§ 128a","id":"NOR40212175","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
@@ -1257,7 +1287,7 @@ Private Bildungsanstalten können vom Höchstmaß der Schulveranstaltungen, die 
 § 130d. Sofern in Bestimmungen gemäß dem Bundesgesetz BGBl. I Nr. 101/2018 auf die Mittelschule abgestellt wird, tritt bis zum Ablauf des 31. August 2020 die Neue Mittelschule an die Stelle der Mittelschule.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40244972","since":"2022-07-01","amended_by":"BGBl. I Nr. 96/2022"} -->
+<!-- {"label":"§ 131","id":"NOR40247641","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 131. (1) Dieses Bundesgesetz tritt nach Maßgabe der folgenden Bestimmungen in Kraft:
@@ -1448,6 +1478,10 @@ Teil C des II. Hauptstückes (§§ 94 bis 109) tritt mit Ablauf des 31. August 2
 - 3. (Grundsatzbestimmung) § 8i Abs. 2 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen sechs Monaten zu erlassen und in Kraft zu setzen.
 (47) (Grundsatzbestimmung hinsichtlich der äußeren Organisation öffentlicher Pflichtschulen) Im Schuljahr 2021/22 ist § 8i anzuwenden, wobei Festlegungen, die zur Vorbereitung der Sommerschule dienen, mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt getroffen werden können.
 (48) § 6 Abs. 4, § 8 lit. e, § 8 lit. g sublit. aa, § 8i Abs. 1 erster Satz, § 36 Z 2, § 39 Abs. 1, § 40 Abs. 1, § 55a Abs. 3, § 57 dritter Satz, § 68a Abs. 3, § 71 dritter Satz, § 79 Abs. 1 Z 5, § 128e Abs. 4 Z 3 und § 132c in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2022 treten mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(49) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2022 treten wie folgt in Kraft:
+- 1. § 7 Abs. 9, § 10 Abs. 2 Z 3, § 21b Abs. 1 Z 1 in der Fassung der Z 3, § 21c Abs. 2, § 37 Abs. 1 und 5, § 39 Abs. 1, § 40 Abs. 6, § 54 Abs. 1 lit d, § 63 samt Überschrift, § 63a samt Überschrift, § 65, § 67 lit. f und g, § 82 Abs. 2, § 83 samt Überschrift, § 84 samt Überschrift und § 85 samt Überschrift treten mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 2. § 21b Abs. 1 in der Fassung der Z 4 tritt mit 1. September 2023 in Kraft;
+- 3. (Grundsatzbestimmung) § 21f tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft. Die Ausführungsgesetze sind binnen sechs Monaten zu erlassen und mit 1. September 2023 in Kraft zu setzen.
 
 ## § 131a
 <!-- {"label":"§ 131a","id":"NOR40212199","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
