@@ -153,38 +153,51 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 § 7. Für ein Kind wird Familienbeihilfe nur einer Person gewährt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40245098","since":"2022-07-01","amended_by":"BGBl. I Nr. 93/2022"} -->
+<!-- {"label":"§ 8","id":"NOR40247542","since":"2022-11-01","amended_by":"BGBl. I Nr. 174/2022"} -->
 
 § 8. (1) Der einer Person zustehende Betrag an Familienbeihilfe bestimmt sich nach der Anzahl und dem Alter der Kinder, für die ihr Familienbeihilfe gewährt wird.
 (2) Die Familienbeihilfe beträgt monatlich
 (Anm.: Z 1 mit Ablauf des 31.12.2015 außer Kraft getreten)
 (Anm.: Z 2 mit Ablauf des 31.12.2017 außer Kraft getreten)
 - 3. ab 1. Jänner 2018
-  - a) 114 € für jedes Kind ab Beginn des Kalendermonats der Geburt,
-  - b) 121,9 € für jedes Kind ab Beginn des Kalendermonats, in dem es das 3. Lebensjahr vollendet,
-  - c) 141,5 € für jedes Kind ab Beginn des Kalendermonats, in dem es das 10. Lebensjahr vollendet,
-  - d) 165,1 € für jedes Kind ab Beginn des Kalendermonats, in dem es das 19. Lebensjahr vollendet.
+  - a) 114 € (Anm. 1) für jedes Kind ab Beginn des Kalendermonats der Geburt,
+  - b) 121,9 € (Anm. 2) für jedes Kind ab Beginn des Kalendermonats, in dem es das 3. Lebensjahr vollendet,
+  - c) 141,5 € (Anm. 3) für jedes Kind ab Beginn des Kalendermonats, in dem es das 10. Lebensjahr vollendet,
+  - d) 165,1 € (Anm. 4) für jedes Kind ab Beginn des Kalendermonats, in dem es das 19. Lebensjahr vollendet.
 (3) Die Familienbeihilfe erhöht sich monatlich für jedes Kind
 (Anm.: Z 1 mit Ablauf des 31.12.2015 außer Kraft getreten)
 (Anm.: Z 2 mit Ablauf des 31.12.2017 außer Kraft getreten)
 - 3. ab 1. Jänner 2018, wenn sie
-  - a) für zwei Kinder gewährt wird, um 7,1 €,
-  - b) für drei Kinder gewährt wird, um 17,4 €,
-  - c) für vier Kinder gewährt wird, um 26,5 €,
-  - d) für fünf Kinder gewährt wird, um 32 €,
-  - e) für sechs Kinder gewährt wird, um 35,7 €,
-  - f) für sieben und mehr Kinder gewährt wird, um 52 €.
+  - a) für zwei Kinder gewährt wird, um 7,1 € (Anm. 5),
+  - b) für drei Kinder gewährt wird, um 17,4 € (Anm. 6),
+  - c) für vier Kinder gewährt wird, um 26,5 € (Anm. 7),
+  - d) für fünf Kinder gewährt wird, um 32 € (Anm. 8),
+  - e) für sechs Kinder gewährt wird, um 35,7 € (Anm. 9),
+  - f) für sieben und mehr Kinder gewährt wird, um 52 € (Anm. 10).
 (4) Die Familienbeihilfe erhöht sich monatlich für jedes Kind, das erheblich behindert ist,
 (Anm.: Z 1 mit Ablauf des 31.12.2015 außer Kraft getreten)
 (Anm.: Z 2 mit Ablauf des 31.12.2017 außer Kraft getreten)
-- 3. ab 1. Jänner 2018 um 155,9 €.
+- 3. ab 1. Jänner 2018 um 155,9 € (Anm. 11).
 (5) Als erheblich behindert gilt ein Kind, bei dem eine nicht nur vorübergehende Funktionsbeeinträchtigung im körperlichen, geistigen oder psychischen Bereich oder in der Sinneswahrnehmung besteht. Als nicht nur vorübergehend gilt ein Zeitraum von voraussichtlich mehr als drei Jahren. Der Grad der Behinderung muß mindestens 50 vH betragen, soweit es sich nicht um ein Kind handelt, das voraussichtlich dauernd außerstande ist, sich selbst den Unterhalt zu verschaffen. Für die Einschätzung des Grades der Behinderung sind § 14 Abs. 3 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, in der jeweils geltenden Fassung, und die Verordnung des Bundesministers für Arbeit, Soziales und Konsumentenschutz betreffend nähere Bestimmungen über die Feststellung des Grades der Behinderung (Einschätzungsverordnung) vom 18. August 2010, BGBl. II Nr. 261/2010, in der jeweils geltenden Fassung anzuwenden. Die erhebliche Behinderung ist spätestens nach fünf Jahren neu festzustellen, soweit nicht Art und Umfang eine Änderung ausschließen.
 (6) Der Grad der Behinderung oder die voraussichtlich dauernde Unfähigkeit, sich selbst den Unterhalt zu verschaffen, ist durch eine Bescheinigung des Bundesamtes für Soziales und Behindertenwesen auf Grund eines ärztlichen Sachverständigengutachtens nachzuweisen. Die diesbezüglichen Kosten sind aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu ersetzen.
 (6a) Für eine Person, bei der eine dauernde Erwerbsunfähigkeit nach § 2 Abs. 1 lit. c festgestellt wurde, besteht kein Anspruch auf die erhöhte Familienbeihilfe, wenn sie in einem Kalenderjahr ein Einkommen bezieht, das die in § 5 Abs. 1 festgelegte Grenze übersteigt. Wenn das Einkommen in einem nachfolgenden Kalenderjahr unter der in § 5 Abs. 1 festgelegten Grenze liegt, lebt der Anspruch auf die erhöhte Familienbeihilfe wieder auf. Wenn die Erwerbsunfähigkeit nach § 2 Abs. 1 lit. c als Dauerzustand festgestellt wurde, ist kein weiteres Sachverständigengutachten erforderlich.
 (7) Die Abs. 4 bis 6 gelten sinngemäß für Vollwaisen, die gemäß § 6 Anspruch auf Familienbeihilfe haben.
-(8) Für jedes Kind, das in einem Kalenderjahr das 6. Lebensjahr bereits vollendet hat oder vollendet und das 16. Lebensjahr noch nicht vollendet hat, erhöht sich die Familienbeihilfe für den September dieses Kalenderjahres um 100 €.
+(8) Für jedes Kind, das in einem Kalenderjahr das 6. Lebensjahr bereits vollendet hat oder vollendet und das 16. Lebensjahr noch nicht vollendet hat, erhöht sich die Familienbeihilfe für den August dieses Kalenderjahres um 100 € (Anm. 12).
 (9) Die Familienbeihilfe erhöht sich für den September 2020 um eine Einmalzahlung von 360 € für jedes Kind. Der Aufwand für die Auszahlung dieser Einmalzahlung im September 2020 ist aus Mitteln des COVID-19-Krisenbewältigungsfonds zu tragen.
 (10) Die Familienbeihilfe erhöht sich für den August 2022 um eine Einmalzahlung von 180 Euro für jedes Kind.
+(__________________
+Anm. 1: gemäß BGBl. II Nr. 413/2022 für 2023: 120,6 €
+Anm. 2: für 2023: 129 €
+Anm. 3: für 2023: 149,7 €
+Anm. 4: für 2023: 174,7 €
+Anm. 5: für 2023: 7,5 €
+Anm. 6: für 2023: 18,4 €
+Anm. 7: für 2023: 28 €
+Anm. 8: für 2023: 33,9 €
+Anm. 9: für 2023: 37,8 €
+Anm. 10: für 2023: 55 €
+Anm. 11: für 2023: 164,9 €
+Anm. 12: für 2023: 105,8 €)
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40124755","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
@@ -262,6 +275,12 @@ gemäß BGBl. II Nr. 314/2024 für 2025: 24,4 €)
 
 § 15. (1) Für Personen, die im Zeitraum von einschließlich März 2020 bis einschließlich Februar 2021 für zumindest einen Monat Anspruch auf Familienbeihilfe für ein Kind haben, finden die während dieses Zeitraumes vorliegenden Anspruchsvoraussetzungen im unmittelbaren Anschluss an den Anspruchszeitraum bis März 2021 in Bezug auf dieses Kind weiter Anwendung, solange während dieses Zeitraumes keine andere Person anspruchsberechtigt wird.
 (2) Für die Maßnahme nach Abs. 1 ist ein Betrag von höchstens 102 Mio. Euro aus Mitteln des COVID19-Krisenbewältigungsfonds bereitzustellen.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40247543","since":"2022-11-01","amended_by":"BGBl. I Nr. 174/2022"} -->
+
+§ 16. (1) Mit Wirksamkeit ab 1. Jänner eines jeden Jahres, erstmals mit 1. Jänner 2023, sind die Beträge an Familienbeihilfe gemäß § 8 und Mehrkindzuschlag gemäß § 9 mit dem Anpassungsfaktor des § 108f des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, zu vervielfachen. Der Vervielfachung sind die Beträge zugrunde zu legen, die am 31. Dezember des vorangegangenen Jahres in Geltung stehen. Die vervielfachten Beträge sind kaufmännisch auf eine Dezimalstelle zu runden.
+(2) Die Bundesministerin für Frauen, Familie, Integration und Medien hat für das folgende Kalenderjahr die vervielfachten Beträge des Abs. 1 bis spätestens 15. November eines jeden Jahres zu ermitteln und mit Verordnung kundzumachen.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40217811","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
@@ -1123,7 +1142,7 @@ Anm. 1: Die automatisierte Datenübermittlung ist ab 16.1.2023 aufzunehmen (vgl.
 § 54. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40247795","since":"2022-10-28","amended_by":"BGBl. I Nr. 163/2022"} -->
+<!-- {"label":"§ 55","id":"NOR40248125","since":"2022-11-01","amended_by":"BGBl. I Nr. 174/2022"} -->
 
 § 55. (1) Die §§ 2 Abs. 8 erster Satz und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2005, treten mit 1. Jänner 2006, nach Maßgabe der Übergangsbestimmungen des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, sowie des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100, in Kraft.
 (2) §§ 39i und 39m Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2006 treten mit 1. Jänner 2006 in Kraft.
@@ -1216,6 +1235,7 @@ Anm. 1: Die automatisierte Datenübermittlung ist ab 16.1.2023 aufzunehmen (vgl.
 - 1. Die Nachzahlungen an Familienbeihilfe für Kinder, die sich ständig in Bulgarien, Deutschland, Estland, Griechenland, Italien, Kroatien, Lettland, Litauen, Malta, Polen, Portugal, Rumänien, Slowakei, Slowenien, Spanien, Tschechien, Ungarn oder Zypern aufgehalten haben oder aufhalten, erfolgen automationsunterstützt, soweit auf Grund der im Familienbeihilfenverfahren vorhandenen Daten eine Auszahlung durchführbar ist. Ist mangels Vorliegen von Daten keine Auszahlung durchführbar, ist ein Antrag zu stellen, wobei § 10 Abs. 3 keine Anwendung findet.
 - 2. Familienbeihilfenbeträge für Kinder, die sich ständig in Belgien, Dänemark, Finnland, Frankreich, Irland, Island, Luxemburg, Niederlande, Norwegen, Schweden, Schweiz oder dem Vereinigten Königreich aufgehalten haben oder aufhalten, gelten bis zum 30. Juni 2022 in Bezug auf die Höhe als rechtmäßig zuerkannt.
 (57) § 3 Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2022 treten rückwirkend mit 12. März 2022 in Kraft und mit dem Tag der Beendigung des Aufenthaltsrechtes nach § 4 Vertriebenen-VO, spätestens jedoch mit 4. März 2024, außer Kraft.
+(58) § 8 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2022 tritt mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft und findet erstmals in Bezug auf den August 2023 Anwendung. § 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2022 tritt mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft; die Anpassung hat erstmals für Anspruchszeiträume ab dem Kalenderjahr 2023 zu erfolgen.
 (59) § 41 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2022 tritt mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft und ist erstmals in Bezug auf das Kalenderjahr 2025 anzuwenden. § 41 Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2022 tritt mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft, ist auf die Kalenderjahre 2023 und 2024 anzuwenden und tritt mit Ablauf des 31. Dezember 2024 außer Kraft.
 
 ## Art. 2
