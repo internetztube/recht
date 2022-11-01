@@ -1429,14 +1429,22 @@ ist verboten.
 (2) Für die Dauer einer COVID-19-Pandemie dürfen für Tätigkeiten der Pflegeassistenzberufe auch Personen, die nicht in das Gesundheitsberuferegister eingetragen sind, herangezogen werden, wenn diesen ihr im Ausland erworbener Qualifikationsnachweis gemäß §§ 87 ff anerkannt bzw. nostrifiziert wurde, auch wenn allfällig vorgeschriebene Ausgleichsmaßnahmen oder Ergänzungsausbildungen noch nicht absolviert worden sind.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40185045","since":"2016-09-01","amended_by":"BGBl. I Nr. 75/2016"} -->
+<!-- {"label":"§ 86","id":"NOR40247624","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
 
 **Qualifikationsnachweis – Inland**
 § 86. (1) Als Qualifikationsnachweis in der Pflegeassistenz gilt ein Zeugnis über eine mit Erfolg abgeschlossene
 - 1. Ausbildung in der Pflegeassistenz nach den Bestimmungen dieses Bundesgesetzes oder
 - 2. Pflegehilfeausbildung nach den Bestimmungen dieses Bundesgesetzes vor der Novelle BGBl. I Nr. 75/2016 oder
 - 3. Ausbildung von Pflegehelfern nach den Bestimmungen des Krankenpflegegesetzes.
+(1a) Einem Qualifikationsnachweis gemäß Abs. 1 ist eine von einer Höheren Lehranstalt für Pflege und Sozialbetreuung gemäß §§ 83 und 84 Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung BGBl. I Nr. 165/2022, ausgestellte Urkunde gleichgehalten, sofern sie die Hinweise
+- 1. „Qualifikationsnachweis in der Pflegeassistenz“ und
+- 2. „Qualifikationsnachweis gemäß Artikel 11 lit. b der Richtlinie 2005/36/EG“
+enthält. Diese Hinweise setzen den positiven Abschluss der Pflegeassistenzausbildung voraus.
 (2) Als Qualifikationsnachweis in der Pflegefachassistenz gilt ein Diplom über eine mit Erfolg abgeschlossene Ausbildung in der Pflegefachassistenz nach den Bestimmungen dieses Bundesgesetzes.
+(3) Einem Qualifikationsnachweis gemäß Abs. 2 ist eine von einer Höheren Lehranstalt für Pflege und Sozialbetreuung gemäß §§ 83 und 84 Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung BGBl. I Nr. 165/2022, ausgestellte Urkunde gleichgehalten, sofern sie die Hinweise
+- 1. „Qualifikationsnachweis in der Pflegefachassistenz“ und
+- 2. „Qualifikationsnachweis gemäß Artikel 11 lit. b der Richtlinie 2005/36/EG“
+enthält. Diese Hinweise setzen den positiven Abschluss der Pflegefachassistenzausbildung voraus.
 
 ## § 87
 <!-- {"label":"§ 87","id":"NOR40244598","since":"2022-06-11","amended_by":"BGBl. I Nr. 82/2022"} -->
@@ -1824,7 +1832,7 @@ unterbrochen haben, sind unter der Voraussetzung der erfolgreichen Absolvierung 
 (2) Berufsausweise gemäß § 10, die Angehörigen der Gesundheits- und Krankenpflegeberufe vor dem 1. Juli 2018 ausgestellt wurden, verlieren mit Ausstellung eines Berufsausweises nach dem Gesundheitsberuferegister-Gesetz, spätestens aber mit Ablauf des 31. Dezember 2019, ihre Gültigkeit.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40245774","since":"2022-07-29","amended_by":"BGBl. I Nr. 128/2022"} -->
+<!-- {"label":"§ 117","id":"NOR40247625","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
 
 **Inkrafttreten**
 § 117. (1) Dieses Bundesgesetz tritt mit 1. September 1997 in Kraft.
@@ -1899,6 +1907,7 @@ Die zum Ablauf des 31. Dezember 2019 anhängigen Verfahren gemäß § 32 sind na
 (35) § 17 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 und § 3a Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 treten mit Ablauf des 31. Dezember 2022 außer Kraft.
 (36) § 21 und § 30a Abs. 1 Z 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2022 treten mit 1. Juli 2022 in Kraft.
 (37) § 83 Abs. 4 Z 2a, § 83a Abs. 2 Z 4 und 4a, § 104b und § 117 Abs. 21 und 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2022 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig tritt § 117 Abs. 23 außer Kraft.
+(38) § 86 Abs. 1a und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 118
 <!-- {"label":"§ 118","id":"NOR12140689","since":"1997-09-01"} -->
