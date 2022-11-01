@@ -720,7 +720,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (3) Die vom Dachverband beschlossenen Richtlinien und im Rahmen seines gesetzlichen Wirkungskreises gefassten Beschlüsse sind für die dem Dachverband angehörenden Versicherungsträger verbindlich.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR40220376","since":"2020-01-03","amended_by":"BGBl. I Nr. 5/2020"} -->
+<!-- {"label":"§ 30a","id":"NOR40248143","since":"2022-11-01","amended_by":"BGBl. I Nr. 176/2022"} -->
 
 **Beschlussfassung von Richtlinien**
 § 30a. (1) Zur Förderung der Zweckmäßigkeit und der Einheitlichkeit der Vollzugspraxis der Sozialversicherungsträger sind folgende Richtlinien zu beschließen:
@@ -12188,12 +12188,18 @@ Diese Zuständigkeit wird durch eine später erworbene zusätzliche Anspruchsber
 (4) Die außerordentliche Einmalzahlung gilt nicht als Nettoeinkommen im Sinne des § 292 Abs. 3. Von der außerordentliche Einmalzahlung sind keine Beiträge zur Krankenversicherung zu entrichten. Sie ist von der Einkommensteuer befreit und unpfändbar. Sie gilt als Leistung nach § 7 Abs. 5a des Sozialhilfe-Grundsatzgesetzes, BGBl. I Nr. 41/2019.
 
 ## § 773
-<!-- {"label":"§ 773","id":"NOR40246245","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 773","id":"NOR40248138","since":"2022-11-01","amended_by":"BGBl. I Nr. 175/2022"} -->
 
 **Schlussbestimmungen zu Art. 7 des Bundesgesetzes BGBl. I Nr. 108/2022**
 § 773. (1) § 735 Abs. 2 Z 1, 2 und Abs. 2a letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (2) § 49 Abs. 3 Z 31 und 32 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022 tritt mit 1. Juli 2022 in Kraft.
 (3) Die §§ 735 Abs. 3e, 764 und 765 samt Überschriften treten mit dem Ablauf des Tages der Kundmachung dieses Bundesgesetzes außer Kraft. Die Bezahlung des Honorars für die Ausnahmebestätigungen sowie der Kostenersatz des Bundes an die Krankenversicherungsträger nach § 764 Abs. 1 haben für die bis zu diesem Zeitpunkt ausgestellten Ausnahmebestätigungen zu erfolgen.
+
+## § 774
+<!-- {"label":"§ 774","id":"NOR40248134","since":"2022-11-01","amended_by":"BGBl. I Nr. 174/2022"} -->
+
+**Schlussbestimmung zu Art. 1 des Bundesgesetzes BGBl. I Nr. 174/2022**
+§ 774. Die §§ 108 Abs. 5 erster Satz, 108i samt Überschrift und 108k in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2022 treten mit 1. Oktober 2022 in Kraft. Die Anpassung nach § 108i hat erstmalig mit 1. Jänner 2023 zu erfolgen.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
