@@ -12246,6 +12246,16 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 **Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 177/2022**
 § 778. Die §§ 742a samt Überschrift sowie 742c Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 177/2022 treten rückwirkend mit 1. September 2022 in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft.
 
+## § 779
+<!-- {"label":"§ 779","id":"NOR40248151","since":"2022-11-01","amended_by":"BGBl. I Nr. 179/2022"} -->
+
+**Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 179/2022**
+§ 779. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 179/2022 in Kraft:
+- 1. mit 1. Jänner 2023 die §§ 421 Abs. 1 und 423 Abs. 1;
+- 2. rückwirkend mit 1. Juli 2022 § 772a Abs. 4.
+(2) § 420 Abs. 6 Z 5 tritt mit Ablauf des 31. Dezember 2022 außer Kraft.
+(3) Personen, die vor dem 1. Jänner 2023 als Versicherungsvertreter/innen in einen Verwaltungskörper entsendet werden, haben den Nachweis des Besuchs einer regelmäßig vom Dachverband durchzuführenden Informationsveranstaltung für angehende Versicherungsvertreter/innen bis längstens zum Ablauf des 31. Dezember 2023 bei sonstiger Enthebung zu erbringen.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
