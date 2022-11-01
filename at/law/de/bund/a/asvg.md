@@ -12240,6 +12240,12 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 **Schlussbestimmung zu Art. 1 des Bundesgesetzes BGBl. I Nr. 175/2022**
 § 777. § 293 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 175/2022 tritt mit 1. Jänner 2023 in Kraft.
 
+## § 778
+<!-- {"label":"§ 778","id":"NOR40248146","since":"2022-11-01","amended_by":"BGBl. I Nr. 177/2022"} -->
+
+**Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 177/2022**
+§ 778. Die §§ 742a samt Überschrift sowie 742c Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 177/2022 treten rückwirkend mit 1. September 2022 in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
