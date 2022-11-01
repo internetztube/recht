@@ -1179,14 +1179,14 @@ verlangen.
 (2) Die Verpflichtung nach Abs. 1 ist auch dann erfüllt, wenn diese Angaben aus Aufzeichnungen hervorgehen, die die Arbeitgeberin bzw. der Arbeitgeber zum Nachweis der Erfüllung anderer Verpflichtungen führt.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40232724","since":"2021-07-01"} -->
+<!-- {"label":"§ 105","id":"NOR40247602","since":"2022-11-01","amended_by":"BGBl. I Nr. 167/2022"} -->
 
 **Ersatzleistung**
 § 105. (1) Der Arbeitnehmerin bzw. dem Arbeitnehmer gebührt für das Urlaubsjahr, in dem das Arbeitsverhältnis endet, zum Zeitpunkt der Beendigung des Arbeitsverhältnisses eine Ersatzleistung als Abgeltung für den der Dauer der Dienstzeit in diesem Urlaubsjahr im Verhältnis zum gesamten Urlaubsjahr entsprechenden Urlaub. Bereits verbrauchter Jahresurlaub ist auf das aliquote Urlaubsausmaß anzurechnen. Urlaubsentgelt für einen über das aliquote Ausmaß hinaus verbrauchten Jahresurlaub ist nicht rückzuerstatten, außer bei Beendigung des Arbeitsverhältnisses durch
 - 1. unberechtigten vorzeitigen Austritt oder
 - 2. verschuldete Entlassung.
 Der Erstattungsbetrag hat dem für den zu viel verbrauchten Urlaub zum Zeitpunkt des Urlaubsverbrauchs erhaltenen Urlaubsentgelt zu entsprechen.
-(2) Eine Ersatzleistung gebührt nicht, wenn die Arbeitnehmerin bzw. der Arbeitnehmer ohne wichtigen Grund vorzeitig austritt.
+(2) Abweichend von Abs. 1 gebührt im Fall eines unberechtigten vorzeitigen Austritts keine Ersatzleistung für die fünfte und sechste Woche des Anspruchs auf Urlaub aus dem laufenden Urlaubsjahr.
 (3) Für nicht verbrauchten Urlaub aus vorangegangenen Urlaubsjahren gebührt anstelle des noch ausständigen Urlaubsentgelts eine Ersatzleistung in vollem Ausmaß des noch ausständigen Urlaubsentgelts, soweit der Urlaubsanspruch noch nicht verjährt ist.
 (4) Endet das Arbeitsverhältnis während einer Teilzeitbeschäftigung gemäß § 44, § 45 oder § 51 durch
 - 1. Entlassung ohne Verschulden der Arbeitnehmerin bzw. des Arbeitnehmers,
@@ -5026,7 +5026,7 @@ binnen sechs Wochen ab Kenntnis von der Übertretung und der Person der Täterin
 - 2. soweit sie dem Land zukommt, die Landesregierung.
 
 ## § 430
-<!-- {"label":"§ 430","id":"NOR40245769","since":"2022-07-28","amended_by":"BGBl. I Nr. 115/2022"} -->
+<!-- {"label":"§ 430","id":"NOR40247603","since":"2022-11-01","amended_by":"BGBl. I Nr. 167/2022"} -->
 
 **Inkrafttreten**
 § 430. (1) Dieses Bundesgesetz tritt mit 1. Juli 2021 in Kraft. Abweichend davon tritt § 107 mit 1. Oktober 2021 in Kraft und ist nur auf Kündigungen anzuwenden, die nach dem 30. September 2021 ausgesprochen werden.
@@ -5045,6 +5045,7 @@ binnen sechs Wochen ab Kenntnis von der Übertretung und der Person der Täterin
 (3a) Abweichend von Abs. 3 sind auf Kündigungen des Arbeitsverhältnisses, die vor dem 1. Oktober 2021 ausgesprochen werden, weiterhin die in Ausführung des § 28 des Landarbeitsgesetzes 1984 in der Fassung vor der Novelle BGBl. I Nr. 153/2017 ergangenen Bestimmungen anzuwenden.
 (4) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung können von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt. Sie treten aber frühestens mit dem in Abs. 1 genannten Zeitpunkt in Kraft. Bis zur Erlassung neuer Verordnungen gelten die bisherigen, in Ausführung der in Abs. 3 genannten Rechtsvorschriften erlassenen Verordnungen.
 (5) Das Inhaltsverzeichnis zu § 250a, § 115 Abs. 1, § 194 Abs. 5, § 245 Abs. 2a, § 246 Abs. 5a, § 250a samt Überschrift, § 338 Abs. 3 und § 354 Abs. 3 Z 1 lit. i in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2022 treten mit 1. Juli 2022 in Kraft.
+(6) § 105 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 167/2022 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 431
 <!-- {"label":"§ 431","id":"NOR40233050","since":"2021-07-01"} -->
