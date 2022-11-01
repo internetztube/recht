@@ -104,7 +104,7 @@ ohne Beschäftigungsbewilligung beschäftigt werden. Die Beschäftigung ist vom 
 (10) Die Anzeigebestätigung gemäß Abs. 5 ist zu widerrufen, wenn der Antragsteller anläßlich der Anzeige des Volontariates oder des Ferial- oder Berufspraktikums über wesentliche Tatsachen wissentlich falsche Angaben gemacht oder solche Tatsachen verschwiegen hat oder wenn der Ausländer Tätigkeiten verrichtet, die nicht einem Volontariat gemäß Abs. 5 oder Abs. 9 oder dem von der Bildungseinrichtung vorgeschriebenen Ferial- oder Berufspraktikum entsprechen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40240953","since":"2022-01-01","amended_by":"BGBl. I Nr. 217/2021"} -->
+<!-- {"label":"§ 4","id":"NOR40247486","since":"2022-11-01","amended_by":"BGBl. I Nr. 168/2022"} -->
 
 **Abschnitt II**
 **Beschäftigungsbewilligung**
@@ -148,6 +148,7 @@ es sei denn, er macht glaubhaft, dass die Kündigung oder die Ablehnung der Eins
 - 4. Fachkräften hinsichtlich einer Beschäftigung in einem in der Fachkräfteverordnung (§ 13) festgelegten Mangelberuf,
 - 5. Ausländern, die besonderen Schutz genießen (Abs. 3 Z 9) und
 - 6. registrierten befristet beschäftigten Ausländern im Sinne des § 5 Abs. 6a und Abs. 7.
+(8) Von Abs. 1 Z 3 und 5 kann nach Anhörung des Regionalbeirates abgesehen werden, wenn berücksichtigungswürdige Gründe, wie zB ein geringer Grad des Verschuldens oder eine kurze Dauer des Verstoßes vorliegen und der Arbeitgeber glaubhaft macht, dass er konkrete technische, organisatorische oder personelle Maßnahmen getroffen hat, um weitere Verstöße zu verhindern.
 
 ## § 4a
 <!-- {"label":"§ 4a","id":"NOR40245616","since":"2022-10-01","amended_by":"BGBl. I Nr. 106/2022"} -->
@@ -738,7 +739,7 @@ beschäftigt.
 § 33b. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40245611","since":"2022-07-20","amended_by":"BGBl. I Nr. 106/2022"} -->
+<!-- {"label":"§ 34","id":"NOR40247488","since":"2022-11-01","amended_by":"BGBl. I Nr. 168/2022"} -->
 
 **Wirksamkeitsbeginn**
 § 34. (1) § 32 Abs. 1 tritt mit 1. August 1990, die übrigen Bestimmungen (Anm.: in der Fassung des Bundesgesetzes BGBl. Nr. 450/1990) treten mit 1. Oktober 1990 in Kraft.
@@ -795,7 +796,8 @@ beschäftigt.
 (52) § 1 Abs. 2 lit. c in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2021 tritt mit 1. Mai 2021 in Kraft.
 (53) § 4 Abs. 7 Z 6 und § 5 Abs. 1, 6a und 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 217/2021 treten mit 1. Jänner 2022 in Kraft.
 (54) § 27 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2022 tritt mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 73/2022 außer Kraft.
-(54) § 3 Abs. 4, § 4a samt Überschrift, § 5 Abs. 6a und 7, § 12b Z 1 und 2, § 12c Abs. 1 bis 6, § 12d samt Überschrift, § 20d Abs. 1, 2a, 3, 6, 7 und 8, § 20h samt Überschrift, § 24 Abs. 2 Z 5, § 28a Abs. 4 und § 28c Abs. 5 und 6 sowie die Überschriften zu Abschnitt III, Abschnitt IIIa, Abschnitt IV und § 20d und die Anlagen A, B, C und D in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2022 treten mit 1. Oktober 2022 in Kraft. § 28c Abs. 5 und 6 ist auch auf strafbare Handlungen anwendbar, die vor dessen Inkrafttreten begangen wurden.
+(55) § 3 Abs. 4, § 4a samt Überschrift, § 5 Abs. 6a und 7, § 12b Z 1 und 2, § 12c Abs. 1 bis 6, § 12d samt Überschrift, § 20d Abs. 1, 2a, 3, 6, 7 und 8, § 20h samt Überschrift, § 24 Abs. 2 Z 5, § 28a Abs. 4 und § 28c Abs. 5 und 6 sowie die Überschriften zu Abschnitt III, Abschnitt IIIa, Abschnitt IV und § 20d und die Anlagen A, B, C und D in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2022 treten mit 1. Oktober 2022 in Kraft. § 28c Abs. 5 und 6 ist auch auf strafbare Handlungen anwendbar, die vor dessen Inkrafttreten begangen wurden.
+(56) § 4 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 168/2022 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 ________________________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
