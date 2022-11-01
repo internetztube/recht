@@ -560,7 +560,7 @@ nicht übersteigen.
 (4) Aus berücksichtigungswürdigen Gründen kann die Rückzahlung gestundet werden. Von der Hereinbringung rückforderbarer Leistungen kann Abstand genommen werden, wenn die Hereinbringung eine besondere Härte bedeuten würde oder mit Kosten und Weiterungen verbunden wäre, die in keinem Verhältnis zum Rückforderungsbetrag stehen würden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40239107","since":"2022-01-01","amended_by":"BGBl. I Nr. 210/2021"} -->
+<!-- {"label":"§ 37","id":"NOR40247743","since":"2022-11-01","amended_by":"BGBl. I Nr. 175/2022"} -->
 
 **Auswirkung künftiger Änderungen pensionsrechtlicher Bestimmungen, des Gehaltes und der ruhegenussfähigen Zulagen**
 § 37. (1) Änderungen dieses Bundesgesetzes, durch die weder die Höhe der Leistungen nach diesem Bundesgesetz geändert wird noch die Anspruchsvoraussetzungen auf diese Leistungen geändert werden, gelten auch für Personen, die zum Zeitpunkt ihres In-Kraft-Tretens Anspruch auf monatlich wiederkehrende Geldleistungen nach diesem Bundesgesetz haben. Änderungen von Bemessungsvorschriften oder von Anspruchsvoraussetzungen auf Leistungen gelten für Personen, die zum Zeitpunkt ihres In-Kraft-Tretens Anspruch auf Leistungen nach diesem Bundesgesetz haben, nur dann, wenn dies ausdrücklich bestimmt ist.
@@ -585,6 +585,8 @@ Bei Ruhebezügen, die ab 1. November oder ab 1. Dezember des vorangegangenen Kal
 (5) Die in § 717a Abs. 1 und 2 ASVG für das Kalenderjahr 2019 festgelegte Vorgangsweise bei der Pensionsanpassung ist sinngemäß mit der Maßgabe anzuwenden, dass kein Gesamtpensionseinkommen zu bilden ist. Bei einer Erhöhung nach § 717a Abs. 1 Z 4 ASVG ist der gesamte Erhöhungsbetrag dem Ruhe- oder Versorgungsgenuss zuzurechnen.
 (6) Die in § 728 ASVG für das Kalenderjahr 2020 festgelegte Vorgangsweise bei der Pensionsanpassung ist sinngemäß mit der Maßgabe anzuwenden, dass das Gesamtpensionseinkommen einer Person auch die Summe aller im Dezember 2019 nach diesem Bundesgesetz und nach dem Bundestheaterpensionsgesetz, BGBl. Nr. 159/1958, gebührenden und der Pensionsanpassung zum 1. Jänner 2020 unterliegenden Ruhe- und Versorgungsbezüge umfasst. Bei einer Erhöhung nach § 728 Abs. 1 Z 4 ASVG ist der gesamte Erhöhungsbetrag dem Ruhe- oder Versorgungsgenuss zuzurechnen.
 (7) Die in § 744 Abs. 1 und 2 ASVG für das Kalenderjahr 2021 festgelegte Vorgangsweise bei der Pensionsanpassung ist sinngemäß mit der Maßgabe anzuwenden, dass kein Gesamtpensionseinkommen zu bilden ist. Bei einer Erhöhung nach § 744 Abs. 1 Z 4 ASVG ist der gesamte Erhöhungsbetrag dem Ruhe- oder Versorgungsgenuss zuzurechnen.
+(8) § 775 ASVG ist sinngemäß anzuwenden.
+(9) § 775 Abs. 6 ASVG ist bei der Pensionsanpassung für das Jahr 2023 bei der erstmaligen Anpassung nach Abs. 2 sinngemäß anzuwenden.
 
 ## § 37a
 <!-- {"label":"§ 37a","id":"NOR40089202","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
@@ -1001,7 +1003,7 @@ zugrunde zu legen, sofern die Person, die die selbständige Erwerbstätigkeit au
 § 59. Die im § 56 Abs. 2 Z 3 angeführten Eurobeträge sind erstmals mit Wirkung ab 1. Jänner 2002 mit dem jeweiligen Anpassungsfaktor nach § 108f ASVG zu vervielfachen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40245106","since":"2022-07-01","amended_by":"BGBl. I Nr. 93/2022"} -->
+<!-- {"label":"§ 60","id":"NOR40247744","since":"2022-11-01","amended_by":"BGBl. I Nr. 175/2022"} -->
 
 **Übergangsbestimmungen**
 § 60. (1) Die §§ 55 bis 59 und die Abs. 2 und 3 sind nur auf Pensionen anzuwenden, die nach dem 31. Dezember 2000 erstmals gebühren.
@@ -1033,6 +1035,9 @@ der Vollpension nicht überschreiten.
 (17) § 759b Abs. 1 Z 1, Abs. 2 und 4 ASVG ist sinngemäß mit der Maßgabe anzuwenden, dass der Teuerungsausgleich Personen gebührt, die im Februar 2022 Anspruch auf eine Ergänzungszulage nach § 24 dieses Bundesgesetzes haben. Er ist zusammen mit der für Mai 2022 gebührenden Pension auszuzahlen.
 (18) § 771 Abs. 1 Z 1, Abs. 3 und 5 ASVG ist sinngemäß mit der Maßgabe anzuwenden, dass der Teuerungsausgleich Personen gebührt, die im Juni 2022 Anspruch auf eine Ergänzungszulage nach § 24 dieses Bundesgesetzes haben. Er ist zusammen mit der für September 2022 gebührenden Pension auszuzahlen.
 (19) § 772a ASVG ist sinngemäß mit der Maßgabe anzuwenden, dass das Gesamtpensionseinkommen einer Person die Leistungen dieses Bundesgesetzes sowie die in § 41 Abs. 7 Pensionsgesetz 1965 genannten Leistungen zum Anspruchszeitpunkt 31. August 2022 umfasst.
+(20) § 776 ASVG ist sinngemäß mit der Maßgabe anzuwenden, dass
+- 1. die Direktzahlung zusammen mit der für März 2023 gebührenden (höchsten) laufenden Pensionszahlung auszuzahlen ist;
+- 2. der Anspruch auf Direktzahlung nach diesem Bundesgesetz ausgeschlossen ist, wenn die Direktzahlung nach § 776 ASVG, § 402 GSVG oder § 396 BSVG gebührt.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40020664","since":"2000-10-01"} -->
