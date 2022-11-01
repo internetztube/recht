@@ -331,14 +331,14 @@ zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit gemäß § 4 d
 § 31. Die Höchstdauer des Schulbesuches beträgt das Zweifache der vorgesehenen Ausbildungsdauer.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40173236","since":"2015-08-04","amended_by":"BGBl. I Nr. 97/2015"} -->
+<!-- {"label":"§ 32","id":"NOR40247618","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
 
 **Beendigung des Schulbesuches**
 § 32. (1) Die Eigenschaft als Studierender einer Ausbildung endet:
 - 1. mit erfolgreichem Abschluss (§ 27) der betreffenden Ausbildung,
 - 2. mit dem Zeitpunkt einer schriftlich gegenüber der Schulleitung erklärten Abmeldung vom Schulbesuch,
 - 3. mit dem Zeitpunkt, in dem feststeht, dass ein Studierender im Falle des Weiterbesuches die gemäß § 31 zulässige Höchstdauer des Schulbesuches überschreitet,
-- 4. mit dem Ende eines Halbjahres, wenn nicht in diesem und in dem vorangegangenen Halbjahr Module im Mindestausmaß von 10 Wochenstunden erfolgreich abgeschlossen wurden, sofern dies nicht auf rücksichtswürdige Gründe zurückzuführen ist,
+- 4. mit dem Ende eines Halbjahres, wenn nicht in diesem und in dem vorangegangenen Halbjahr Module im Mindestausmaß von 10 Wochenstunden erfolgreich abgeschlossen wurden, sofern dies nicht auf rücksichtswürdige Gründe zurückzuführen ist oder in einer Höheren Lehranstalt für Pflege und Sozialbetreuung nicht der gemäß § 36 Abs. 1 erforderliche Nachweis erbracht wurde,
 - 5. mit dem Zeitpunkt, in dem die Leistungen des Studierenden bei der letztmöglichen Ablegung oder Wiederholung eines Kolloquiums nicht oder mit „Nicht genügend“ beurteilt wurden,
 - 6. bei Fernbleiben vom Unterricht mit dem ungenützten Ablauf der zweiwöchigen Frist seit der Zustellung der schriftlichen Aufforderung gemäß § 45, sofern diese nicht aus rücksichtswürdigen Gründen unterblieben ist oder
 - 7. mit dem Eintritt der Rechtskraft eines Ausschlusses (§ 46 Abs. 1).
@@ -363,7 +363,7 @@ zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit gemäß § 4 d
 (4) Das zuständige Regierungsmitglied hat für die betreffenden Schularten (Schulformen, Fachrichtungen) nach deren Aufgaben und Lehrplänen sowie unter Bedachtnahme auf die Gleichwertigkeit der Prüfung durch Verordnung nähere Festlegungen über die Prüfungsform zu treffen. Im Fall von Übergangslehrplänen oder -lehrplanabweichungen gemäß § 6 Abs. 1a des Schulorganisationsgesetzes sind entsprechend abgeänderte Prüfungsordnungen zu erlassen und gemäß § 66 an den betroffenen Schulen kundzumachen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40240078","since":"2021-12-31","amended_by":"BGBl. I Nr. 232/2021"} -->
+<!-- {"label":"§ 34","id":"NOR40247619","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
 
 **Prüfungskommission**
 § 34. (1) Bei der Vorprüfung gehören den Prüfungskommissionen der einzelnen Prüfungsgebiete als Mitglieder an:
@@ -380,6 +380,7 @@ zweckmäßig erscheint und dadurch die allgemeine Zugänglichkeit gemäß § 4 d
 - 4. bei Prüfungsgebieten der mündlichen Prüfung sowie bei mündlichen Kompensationsprüfungen der Klausurprüfung eine von der Schulleitung zu bestimmende fachkundige Lehrperson, beim Prüfungsgebiet „Religion“ eine Religionslehrperson (Beisitzender).
 Wenn für ein Prüfungsgebiet mehrere Lehrpersonen als Prüferin oder Prüfer gemäß Z 3 in Betracht kommen, hat die Schulleitung einen, wenn es die fachlichen Anforderungen erfordern jedoch höchstens zwei fachkundige Lehrpersonen als Prüferin oder Prüfer zu bestellen. Bei Bestellung von zwei Personen kommt diesen gemeinsam eine Stimme zu und erfolgt im Fall einer mündlichen Prüfung oder einer mündlichen Kompensationsprüfung keine Bestellung eines Beisitzers oder einer Beisitzerin gemäß Z 4. Wenn für ein Prüfungsgebiet keine fachkundige Lehrperson bzw. Religionslehrperson als Beisitzerin oder Beisitzer gemäß Z 4 zur Verfügung steht, hat die zuständige Schulbehörde eine fachkundige Lehrperson bzw. Religionslehrperson einer anderen Schule als Beisitzerin oder Beisitzer zu bestellen.
 (3) Für einen Beschluss der Prüfungskommission ist die Anwesenheit aller Kommissionsmitglieder und die unbedingte Mehrheit der abgegebenen Stimmen erforderlich. Stimmenthaltungen sind unzulässig. Bei Prüfungsgebieten der mündlichen Prüfung sowie bei mündlichen Kompensationsprüfungen der Klausurprüfung kommt den Prüfern/Prüferinnen und dem Beisitzer/der Beisitzerin jeweils gemeinsam eine Stimme zu. Im Falle der Verhinderung des Vorsitzenden und erforderlichenfalls bei mündlichen Kompensationsprüfungen erfolgt die Vorsitzführung durch eine von der Schulleitung zu bestellende Lehrperson. Wenn ein anderes Mitglied der jeweiligen Prüfungskommission verhindert ist oder wenn die Funktion des Prüfers mit der Funktion eines anderen Kommissionsmitgliedes zusammenfällt, hat die Schulleitung für das betreffende Mitglied eine Stellvertretung zu bestellen.
+(4) An Höheren Lehranstalten für Pflege und Sozialbetreuung hat bei der fachlichen Prüfung in der Fachrichtung Pflege ein weiteres Mitglied der Prüfungskommission anzugehören. Dieses Mitglied muss über eine Ausbildung für Lehraufgaben gemäß § 65a des Gesundheits- und Krankenpflegegesetzes (GuKG), BGBl. I Nr. 108/1997, verfügen und ist von der Leitung der Sanitätsdirektion des Landes zu nominieren.
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40196897","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -406,14 +407,14 @@ Die zuständige Schulbehörde und der Schulleiter oder die Schulleiterin haben b
 (5) Im Falle der gerechtfertigten Verhinderung ist der Prüfungskandidat oder die Prüfungskandidatin berechtigt, die betreffende Prüfung oder die betreffenden Prüfungen nach Wegfall des Verhinderungsgrundes sowie nach Maßgabe der organisatorischen Möglichkeit im selben Prüfungstermin abzulegen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40216857","since":"2019-08-01","amended_by":"BGBl. I Nr. 86/2019"} -->
+<!-- {"label":"§ 36","id":"NOR40247620","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
 
 **Zulassung zur Prüfung**
 § 36. (1) Zur Ablegung der Hauptprüfung sind alle Prüfungskandidaten und Prüfungskandidatinnen berechtigt,
 - 1. die alle Pflichtgegenständen entsprechenden Module erfolgreich abgeschlossen haben,
 - 2. die an allen Verbindlichen Übungen entsprechenden Modulen teilgenommen haben und
 - 3. die alle im Lehrplan vorgesehenen Pflichtpraktika und Praktika zurückgelegt haben.
-Die Bestimmungen des § 35 Abs. 2 Z 1 und 2 sowie Abs. 3 bleiben unberührt.
+Die Bestimmungen des § 35 Abs. 2 Z 1 und 2 sowie Abs. 3 bleiben unberührt. An Höheren Lehranstalten für Pflege und Sozialbetreuung für Berufstätige müssen im Lehrplan vorgesehene Pflichtpraktika erfolgreich zurückgelegt sein. Der Nachweis über den Erfolg ist durch eine Bestätigung des Kooperationspartners zu erbringen.
 (2) Jede Zulassung zum Antreten zur abschließenden Prüfung (einschließlich der Wiederholung von Teilprüfungen) erfolgt auf Antrag des Prüfungskandidaten oder der Prüfungskandidatin. Bei negativer Beurteilung von schriftlichen Klausurarbeiten ist der Prüfungskandidat oder die Prüfungskandidatin auf Antrag im selben Prüfungstermin zu zusätzlichen mündlichen Kompensationsprüfungen zuzulassen. Ein nicht gerechtfertigtes Fernbleiben von einer Teilprüfung oder von einer Wiederholung einer Teilprüfung (ohne eine innerhalb der Anmeldefrist zulässige Zurücknahme des Antrages) führt zu einem Verlust einer Wiederholungsmöglichkeit (§ 40 Abs. 1) bzw. der mündlichen Kompensationsmöglichkeit.
 
 ## § 37
@@ -788,7 +789,7 @@ Protokolle und Aufzeichnungen sind unter Beachtung der Zugriffsbeschränkungen u
 (2) Die Bestimmungen des Religionsunterrichtsgesetzes bleiben unberührt.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40244976","since":"2022-07-01","amended_by":"BGBl. I Nr. 96/2022"} -->
+<!-- {"label":"§ 69","id":"NOR40247621","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
 
 **Inkrafttreten**
 § 69. (1) Dieses Bundesgesetz tritt mit 1. März 1997 in Kraft.
@@ -836,6 +837,7 @@ Anwendung. Mit Zustimmung des Schulgemeinschaftsausschusses können die Bestimmu
 - 3. § 37 Abs. 1a, 2 sowie 3 und § 58 Abs. 2 treten mit 1. September 2021 in Kraft und finden abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit Haupttermin ab dem Schuljahr 2022/23 Anwendung.
 (20) § 34 Abs. 2 Z 2, § 38 Abs. 3 vierter Satz und Abs. 3 letzter Satz sowie § 40 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 232/2021 treten mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; § 72 samt Überschrift tritt mit 1. Mai 2022 außer Kraft.
 (21) § 72b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2022 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(22) § 32 Abs. 1 Z 4, § 34 Abs. 4 und § 36 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2022 treten mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR40202561","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
