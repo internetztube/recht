@@ -127,13 +127,13 @@ Für die Gesetzgebung der Länder auf dem Gebiete der Errichtung, Erhaltung, Auf
 (5) Die Widmung von Baulichkeiten und Liegenschaften für Schulzwecke kann vom gesetzlichen Schulerhalter nur mit Bewilligung der Bildungsdirektion aufgehoben werden. Die Bildungsdirektion kann die Aufhebung der Widmung von Amts wegen anordnen, wenn die Baulichkeiten oder Liegenschaften für Schulzwecke nicht mehr geeignet sind.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40212205","since":"2018-12-23","amended_by":"BGBl. I Nr. 101/2018"} -->
+<!-- {"label":"§ 13","id":"NOR40247622","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
 
 § 13. (1) Für jede öffentliche Pflichtschule hat ein Schulsprengel zu bestehen. Für Vorschulklassen an Volksschulen können von den anderen Stufen der Volksschule abweichende Schulsprengel festgelegt werden.
 (2) Der Schulsprengel kann für Sonderschulen sowie für Mittelschulen – unbeschadet der die Schulpflicht regelnden Vorschriften – in einen Pflichtsprengel und einen Berechtigungssprengel geteilt werden.
 (3) Die Schulsprengel der Volksschulen und der Polytechnischen Schulen sowie zumindest die Berechtigungssprengel der Mittelschulen und der einzelnen Arten der Sonderschulen, ferner die Schulsprengel der für die einzelnen Lehrberufe in Betracht kommenden Berufsschulen haben lückenlos aneinanderzugrenzen.
 (3a) Bestehen in einer Gemeinde oder im Gebiet eines Gemeindeverbandes mehrere Schulen derselben Schulart, so kann für mehrere oder alle Schulen derselben Schulart ein gemeinsamer Schulsprengel festgelegt werden. In diesen Fällen hat die Landesausführungsgesetzgebung zu bestimmen, wer zur Entscheidung darüber zuständig ist, welche dieser Schulen die sprengelangehörigen Schüler zu besuchen haben.
-(3b) Für Mittelschulen und Klassen von Mittelschulen mit besonderer Berücksichtigung der musischen oder sportlichen Ausbildung können eigene Schulsprengel (Berechtigungssprengel) vorgesehen werden, für die Abs. 3 nicht gilt.
+(3b) Für Mittelschulen und Klassen von Mittelschulen mit besonderer Berücksichtigung der musischen, sportlichen oder englischsprachigen Ausbildung sowie für Mittelschulen und Klassen von Mittelschulen und Volksschulen und Klassen von Volksschulen, an denen gemäß § 16 Abs. 3 des Schulunterrichtsgesetzes die Verwendung von Englisch als Unterrichtssprache angeordnet wurde, können eigene Schulsprengel (Berechtigungssprengel) vorgesehen werden, für die Abs. 3 nicht gilt.
 (3c) Um Schülern der Polytechnischen Schulen die Wahlmöglichkeit für verschiedene Fachbereiche einzuräumen, können für Polytechnische Schulen eigene Schulsprengel (Berechtigungssprengel) vorgesehen werden, für die Abs. 3 nicht gilt.
 (4) Soferne sich ein Schulsprengel auf zwei oder mehrere Bundesländer oder auf das gesamte Bundesgebiet erstrecken soll, haben die Bundesländer einvernehmlich vorzugehen.
 (5) Die Festsetzung (Bildung, Änderung und Aufhebung) der Schulsprengel erfolgt durch die Bildungsdirektion nach Anhörung aller betroffenen gesetzlichen Schulerhalter und Gebietskörperschaften.
@@ -182,7 +182,7 @@ Für die Gesetzgebung des Landes Salzburg wird abweichend von den Bestimmungen d
 § 18. Das Wirksamwerden der Aufhebung der auf dem Gesetz vom 24. November 1863, Landes-Gesetz- und Verordnungsblatt für das Herzogtum Salzburg Nr. 18/1864, beruhenden Patronatspflicht des Bundes gegenüber Gemeinden des Landes Salzburg bleibt einem gesonderten Bundesgesetz und einem Ausführungsgesetz des Landes Salzburg vorbehalten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40240135","since":"2021-12-31","amended_by":"BGBl. I Nr. 232/2021"} -->
+<!-- {"label":"§ 19","id":"NOR40247623","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
 
 **Abschnitt IV.**
 **Gemeinsame Bestimmungen.**
@@ -207,6 +207,7 @@ mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt. Die Ausführungsgeset
 - 2. § 11 Abs. 1 und 2, § 12 Abs. 1, 2 und 5 und § 13 Abs. 5 mit 1. Jänner 2019.
 (15) § 1 Abs. 1 und 2, § 3, § 4, § 4a, § 7 Abs. 3, § 13 Abs. 2, 3 und 3b sowie § 16a letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018 treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind innerhalb eines Jahres zu erlassen und mit 1. September 2020 in Kraft zu setzen; abweichend davon sind die Regelungen zum Entfall der Hauptschule spätestens mit 1. September 2019 in Kraft zu setzen.
 (16) § 14 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 232/2021 tritt mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(17) § 13 Abs. 3b in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2022 tritt gegenüber den Ländern mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft. Die Ausführungsgesetze sind binnen sechs Monaten zu erlassen und mit 1. September 2023 in Kraft zu setzen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12118191","since":"1955-08-06"} -->
