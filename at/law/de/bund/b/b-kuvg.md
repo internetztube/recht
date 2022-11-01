@@ -3321,6 +3321,14 @@ Anm. 2: Art. 4 Z 3 BGBl. I Nr. 28/2021 lautet: „In den §§ 258 Abs. 2a und 3 
 **Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 174/2022**
 § 281. § 85b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2022 tritt mit 1. Oktober 2022 in Kraft. Die Anpassung nach § 85b hat erstmalig mit 1. Jänner 2023 zu erfolgen.
 
+## § 282
+<!-- {"label":"§ 282","id":"NOR40247789","since":"2022-11-01","amended_by":"BGBl. I Nr. 178/2022"} -->
+
+**Schlussbestimmungen zu Art. 3 des Bundesgesetzes BGBl. I Nr. 178/2022**
+§ 282. (1) § 258 Abs. 2 Z 1, 2 und Abs. 2a letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 178/2022 tritt rückwirkend mit 20. Juli 2022 in Kraft.
+(2) Die §§ 258 Abs. 3e, 275 und 276 samt Überschriften treten rückwirkend mit 20. Juli 2022 außer Kraft. Die Bezahlung des Honorars für die Ausnahmebestätigungen sowie der Kostenersatz des Bundes an die Versicherungsanstalt haben für die bis zu diesem Zeitpunkt ausgestellten Ausnahmebestätigungen zu erfolgen.
+(3) Die §§ 261a samt Überschrift sowie 261c Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 178/2022 treten rückwirkend mit 1. September 2022 in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
