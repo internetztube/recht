@@ -56,7 +56,7 @@ language_status: "official"
 (2) Im Übrigen gelten die Begriffsbestimmungen gemäß § 7 GWG 2011, § 2 GMMO-VO 2012 und Artikel 2 der Verordnung (EG) Nr. 715/2009 über die Bedingungen für den Zugang zu den Erdgasfernleitungsnetzen und zur Aufhebung der Verordnung (EG) Nr. 1775/2005, ABl. Nr. L 211 vom 14.08.2009.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40244011","since":"2022-06-01","amended_by":"BGBl. II Nr. 176/2022"} -->
+<!-- {"label":"§ 3","id":"NOR40248169","since":"2022-11-04","amended_by":"BGBl. II Nr. 408/2022"} -->
 
 **2. Teil**
 **Systemnutzungsentgelte im Fernleitungsnetz**
@@ -71,7 +71,7 @@ language_status: "official"
 - 6. Murfeld: 0,97
 - 7. Petrzalka: 0,85
 - 8. Reintal: 0,85.
-(2a) Das mengenbasierte Netznutzungsentgelt beträgt für alle Einspeisepunkte in das Fernleitungsnetz 0,08552 EUR/MWh.
+(2a) Das mengenbasierte Netznutzungsentgelt beträgt für alle Einspeisepunkte in das Fernleitungsnetz 0,20772 EUR/MWh.
 (3) Das Netznutzungsentgelt für die Ausspeisung aus dem Fernleitungsnetz für Verträge mit einer Laufzeit von einem Jahr oder länger wird für die folgenden Ausspeisepunkte, bezogen auf die vertraglich vereinbarte Ausspeiseleistung für feste, frei zuordenbare Ausspeisekapazitäten, wie folgt bestimmt:
 - 1. Baumgarten: 1,23
 - 2. Oberkappel: 3,26
@@ -83,7 +83,7 @@ language_status: "official"
 - 8. Reintal: 1,23
 - 9. Verteilergebiet: 0,42
 - 10. Verteilergebiet Kärnten: 3,85.
-(3a) Das mengenbasierte Netznutzungsentgelt beträgt für alle Ausspeisepunkte aus dem Fernleitungsnetz 0,31829 EUR/MWh.
+(3a) Das mengenbasierte Netznutzungsentgelt beträgt für alle Ausspeisepunkte aus dem Fernleitungsnetz 0,69818 EUR/MWh.
 (4) Die Vergabe von neuen oder zusätzlichen Ein- bzw. Ausspeisekapazitäten für die Ein- bzw. Ausspeisepunkte im Fernleitungsnetz erfolgt bis zu dem Zeitpunkt, an dem diese Kapazität erstmals zur Verfügung steht, inklusive eines obligatorischen Mindestaufschlags zum Netznutzungsentgelt gemäß § 3 Abs. 2 bzw. Abs. 3. Der obligatorische Mindestaufschlag bezieht sich auf ein Mindestmengengerüst und reduziert sich im Falle von Buchungen über diesem Mindestmengengerüst proportional. Allfällige Auktionsaufschläge sowie der obligatorische Mindestaufschlag sind zusätzlich zum Netznutzungsentgelt gemäß § 3 Abs. 2 bzw. Abs. 3 für die jeweilige Dauer des Vertrages vom Netzbenutzer zu bezahlen. Ändern sich die Netznutzungsentgelte gemäß § 3 Abs. 2 bzw. Abs. 3 während der Vertragslaufzeit, ist der Gesamtpreis bestehend aus dem Startpreis, dem obligatorischen Mindestaufschlag und einem allfälligen Auktionsaufschlag um die Differenz zwischen ursprünglichem und neuem Startpreis anzupassen. Der obligatorische Mindestaufschlag wird für Verträge mit einer Laufzeit von einem Jahr oder länger für die folgenden Ein- bzw. Ausspeisepunkte, bezogen auf die vertraglich vereinbarte Leistung für feste, frei zuordenbare Kapazitäten, wie folgt bestimmt:
 - 1. Einspeisepunkt Mosonmagyaróvár (Projekt GCA 2021/01, Mindestmengengerüst: 763.726 kWh/h) 1,35;
 - 2. Einspeisepunkt Mosonmagyaróvár (Projekt GCA 2021/01, Mindestmengengerüst: 916.487 kWh/h) 0,98;
@@ -120,14 +120,14 @@ language_status: "official"
 (10) Im Falle von Einschränkungen der Transportdienstleistung aufgrund von ungeplanten Wartungsarbeiten, die vom Fernleitungsnetzbetreiber nicht gemäß Punkt 3.3 Z 1 lit. g des Anhangs 1 zur Verordnung (EG) Nr. 715/2009 42 Tage im Voraus veröffentlicht wurden, sowie von Einschränkungen der Transportdienstleistung an einem Ein- oder Ausspeisepunkt, die eine Gesamtdauer von 360 Stunden pro Gasjahr überschreiten, ist dem Netzbenutzer für die Dauer und in dem Umfang der Transporteinschränkung eine Entgeltreduktion zu gewähren. Die Entgeltkürzung innerhalb eines Leistungsmonats wird vom Entgelt für den betreffenden Leistungsmonat abgezogen. Die vom Fernleitungsnetzbetreiber zu gewährende Entgeltkürzung (Ekm) errechnet sich anhand der Formel gemäß Anlage 2.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40244012","since":"2022-06-01","amended_by":"BGBl. II Nr. 176/2022"} -->
+<!-- {"label":"§ 4","id":"NOR40248170","since":"2022-11-04","amended_by":"BGBl. II Nr. 408/2022"} -->
 
 **Netznutzungsentgelt für Speicherunternehmen**
 § 4. (1) Für das Netznutzungsentgelt für die Ausspeisung aus dem Fernleitungsnetz in Speicheranlagen werden auf Grundlage der Referenzpreismethode gemäß Anlage 3 Entgelte bestimmt, die, sofern nicht besonders ausgewiesen, in EUR/kWh/h pro Jahr und pro Ausspeisepunkt angegeben werden und in denen die Kosten für Verdichterenergie inkludiert sind. Das Entgelt ist vom jeweiligen Speicherunternehmen auch dann zu entrichten, wenn für gemäß § 16 Gas-Marktmodell-Verordnung 2012 gebuchte Kapazität nicht oder nur teilweise nominiert wird.
 (2) Das Netznutzungsentgelt für die Ausspeisung aus dem Fernleitungsnetz in Speicheranlagen wird für Verträge mit einer Laufzeit von einem Jahr für die folgenden Ausspeisepunkte, bezogen auf die vertraglich vereinbarte Leistung für feste, frei zuordenbare Ausspeisekapazitäten wie folgt bestimmt:
 - 1. Speicher 7-fields: 0,44;
 - 2. Speicher MAB: 0,44.
-(2a) Das mengenbasierte Netznutzungsentgelt für die Ausspeisung aus dem Fernleitungsnetz in Speicheranlagen beträgt für alle Arten der Kapazität 0,31829 EUR/MWh.
+(2a) Das mengenbasierte Netznutzungsentgelt für die Ausspeisung aus dem Fernleitungsnetz in Speicheranlagen beträgt für alle Arten der Kapazität 0,69818 EUR/MWh.
 (3) Die Entgelte gemäß Abs. 6 und 7 sind vom Speicherunternehmen monatlich und zusätzlich zum Entgelt gemäß Abs. 2 sowie § 12 Abs. 2 an den Netzbetreiber, an dessen Netz die Speicheranlage angeschlossen ist, zu entrichten. Ist eine Speicheranlage sowohl an das Fernleitungsnetz als auch das Verteilernetz angeschlossen, sind die Mengen für die Berechnung des Netznutzungsentgelts für die grenzüberschreitende Speichernutzung vom Fernleitungsnetzbetreiber zu ermitteln. Auf Basis der vom Fernleitungsnetzbetreiber ermittelten Mengen legen der Verteilernetzbetreiber und der Fernleitungsnetzbetreiber binnen sechs Wochen nach dem jeweiligen Monatsletzten separate Rechnungen an das jeweilige Speicherunternehmen. Die Aufteilung der Erlöse gemäß Abs. 6 zwischen den Netzbetreibern erfolgt je Bilanzgruppe im Verhältnis der im jeweiligen Monat aus der Speicheranlage in das jeweilige Netz eingespeisten Mengen in kWh. Die Aufteilung der Erlöse gemäß Abs. 7 zwischen den Netzbetreibern erfolgt je Bilanzgruppe im Verhältnis der im jeweiligen Monat in die Speicheranlage aus dem jeweiligen Netz ausgespeisten Mengen in kWh.
 (4) Das Entgelt für unterbrechbare Kapazitäten entspricht grundsätzlich dem Entgelt für die gleiche Leistung auf fester Basis. Im Falle von Unterbrechungen ist dem Netzbenutzer eine Refundierung zu gewähren. Eine allfällige Refundierung innerhalb eines Leistungsmonats wird vom Entgelt für den betreffenden Leistungsmonat abgezogen. Das vom Fernleitungsnetzbetreiber zu refundierende Entgelt (ERm) errechnet sich anhand der Formel gemäß Anlage 1. Unterbrechbare Transportdienstleistungen auf Basis von dynamisch zuordenbaren Kapazitäten sind von der Refundierung ausgenommen.
 (5) Im Falle von Einschränkungen der Transportdienstleistung aufgrund von ungeplanten Wartungsarbeiten entsprechend der gemäß § 32 GWG 2011 genehmigten Allgemeinen Bedingungen für den Netzzugang zu Fernleitungsnetzen sowie von Einschränkungen der Transportdienstleistung an einem Ein- oder Ausspeisepunkt, die eine Gesamtdauer von 360 Stunden pro Gasjahr überschreiten, ist dem Netzbenutzer für die Dauer und in dem Umfang der Transporteinschränkung eine Entgeltreduktion zu gewähren. Die Entgeltkürzung innerhalb eines Leistungsmonats wird vom Entgelt für den betreffenden Leistungsmonat abgezogen. Die vom Fernleitungsnetzbetreiber zu gewährende Entgeltkürzung (Ekm) errechnet sich anhand der Formel gemäß Anlage 2.
@@ -166,11 +166,11 @@ Die Fernleitungs- und Verteilernetzbetreiber sind verpflichtet sich wechselseiti
 - 2. für unterbrechbare Kapazitäten: 0,-- EUR/kWh/h
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40244013","since":"2022-06-01","amended_by":"BGBl. II Nr. 176/2022"} -->
+<!-- {"label":"§ 7","id":"NOR40248171","since":"2022-11-04","amended_by":"BGBl. II Nr. 408/2022"} -->
 
 **Ausgleichszahlungen**
 § 7. (1) Die Ausgleichszahlungen zwischen Fernleitungsnetzbetreibern werden als Nettozahlungen, die Jahresbeträge darstellen, festgelegt und sind in zwölf gleichen Teilbeträgen monatlich zu leisten.
-(2) Die Gas Connect Austria GmbH ist verpflichtet, an die TAG GmbH EUR 14.930.464,-- an Ausgleichszahlung zu bezahlen. In Bezug auf das mengenbasierte Entgelt ist die Gas Connect Austria GmbH zusätzlich verpflichtet, in Abweichung zu Abs. 1 monatlich an die TAG GmbH EUR 2,646.010,58 an Ausgleichszahlung zu bezahlen.
+(2) Die Gas Connect Austria GmbH ist verpflichtet, an die TAG GmbH EUR 14.930.464,-- an Ausgleichszahlung zu bezahlen. In Bezug auf das mengenbasierte Entgelt ist die Gas Connect Austria GmbH zusätzlich verpflichtet, in Abweichung zu Abs. 1 monatlich an die TAG GmbH EUR 1.862.178,58 an Ausgleichszahlung zu bezahlen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40223689","since":"2021-01-01","amended_by":"BGBl. II Nr. 254/2020"} -->
@@ -453,7 +453,7 @@ Alle Rechnungen sind am 15. des dem Leistungserbringungsmonat folgenden Monats f
 (5) Die Multiplikatoren gemäß § 3 Abs. 9 Z 3 und Z 4 sind erstmals für day-ahead-Kapazitäten sowie für Rest of the Day- und Within Day-Produkte mit einem Laufzeitbeginn ab 1. Oktober 2017, 6 Uhr, anwendbar; bis zu diesem Zeitpunkt gilt der Multiplikator 1.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40247102","since":"2022-09-23","amended_by":"BGBl. II Nr. 346/2022"} -->
+<!-- {"label":"§ 21","id":"NOR40248172","since":"2022-11-04","amended_by":"BGBl. II Nr. 408/2022"} -->
 
 **Inkrafttreten**
 § 21. (1) Diese Verordnung tritt mit 1. Jänner 2013 in Kraft.
@@ -478,6 +478,7 @@ Alle Rechnungen sind am 15. des dem Leistungserbringungsmonat folgenden Monats f
 (20) § 2 Abs. 1 Z 13, § 10 Abs. 8 Z 1 und 2, § 11 Abs. 1, § 11 Abs. 3 Z 6 und 7, § 12 Abs. 1 und 2, § 13 samt Überschrift, § 14 Abs. 7 Z 1 bis 3, § 16 Abs. 5, § 17 Abs. 2 bis 6 und § 19 Z 1 bis 3, in der Fassung der GSNE-VO 2013 – Novelle 2022, BGBl. II Nr. 557/2021, treten mit Beginn des Gastages 1. Jänner 2022 in Kraft.
 (21) § 1 Abs. 1 Z 1, § 2 Abs. 1 Z 5a und Z 8a, § 3 Abs. 1, Abs. 2a und Abs. 3a, § 3 Abs. 4 Z 1 und Z 2, § 3 Abs. 4a, § 4 Abs. 2a, § 7 Abs. 2 und Anlage 3, jeweils in der Fassung der Verordnung BGBl. II Nr. 176/2022, treten mit Beginn des Gastages 1. Juni 2022 in Kraft.
 (22) § 2 Abs. 1 Z 13 zweiter Satz, in der Fassung der Verordnung BGBl. II Nr. 346/2022, tritt mit Beginn des Gastages 1. Oktober 2022 in Kraft.
+(23) § 3 Abs. 2a und Abs. 3a, § 4 Abs. 2a und § 7 Abs. 2 zweiter Satz, jeweils in der Fassung der Verordnung BGBl. II Nr. 408/2022, treten mit dem der Kundmachung folgenden Gastag in Kraft. Im Monat des Inkrafttretens ist die Ausgleichszahlung nach § 7 Abs. 2 tagesbezogen zu aliquotieren.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40223692","since":"2021-01-01","amended_by":"BGBl. II Nr. 254/2020"} -->
