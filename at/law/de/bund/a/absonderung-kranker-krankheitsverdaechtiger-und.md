@@ -116,16 +116,17 @@ Die von der politischen Bezirksbehörde auf Grund des § 21 des Gesetzes verfüg
 Diese Tafeln sind an augenfälligen Stellen anzubringen und bei Nacht entsprechend zu beleuchten.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40246476","since":"2022-07-28","amended_by":"BGBl. II Nr. 295/2022"} -->
+<!-- {"label":"§ 12","id":"NOR40248321","since":"2022-11-16","amended_by":"BGBl. II Nr. 414/2022"} -->
 
 **§ 12.**
 (1) Diese Verordnung tritt am Tage der Kundmachung in Kraft.
 (2) § 4 in der Fassung der Verordnung BGBl. II Nr. 197/2022 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (3) § 4 und § 4a in der Fassung der Verordnung BGBl. II Nr. 295/2022 treten mit 1. August 2022 in Kraft.
 (4) Mit Inkrafttreten der Verordnung BGBl. II Nr. 295/2022 beenden Bescheide gemäß § 7 des Epidemiegesetzes 1950 (EpiG), BGBl. Nr. 186/1950, die auf Grund von SARS-CoV-2 ausgestellt wurden, ihre Rechtswirkungen.
+(5) Anlage I in der Fassung der Verordnung BGBl. II Nr. 414/2022 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR12129147","since":"1989-02-11","amended_by":"BGBl. Nr. 75/1989"} -->
+<!-- {"label":"Anl. 1","id":"NOR40248322","since":"2022-11-16","amended_by":"BGBl. II Nr. 414/2022"} -->
 
 **Beilage zu § 9.**
 **Belehrung über die Durchführung der Absonderung bei übertragbaren Krankheiten.**
@@ -135,10 +136,8 @@ Hinsichtlich Dauerausscheider und Bazillenträger ist nach den Bestimmungen des 
 Bei ansteckungsverdächtigen Personen hat sich die Überwachung, beziehungsweise Absonderung in der Regel auf einen Zeitraum zu erstrecken, welcher die maximale Inkubationsfrist der betreffenden Krankheit um 24 Stunden überschreitet.
 Bei Aufhebung der Absonderung sowie bei Aufenthaltswechsel des Kranken (Überführung in ein Absonderungshaus usw.) ist eine gründliche Desinfektion vorzunehmen.
 **1. Diphtherie.**
-Kranke sind solange abzusondern, als die klinischen Symptome der Erkrankung bestehen. Nach Abklingen der klinischen Symptome sind die Genesenen solange von Schulen, Kindergärten und ähnlichen Einrichtungen fernzuhalten, als im Rachen- und Nasenabstrich toxinbildende Diphtheriebazillen nachweisbar sind. Diese Verkehrsbeschränkungen sind erst aufzuheben, wenn bei drei in Abständen von je zwei Tagen durchgeführten Untersuchungen toxinbildende Diphtheriebazillen nicht nachweisbar sind.
-Krankheitsverdächtige aus der Umgebung Diphtheriekranker sind solange abzusondern, bis durch bakteriologischen Befund der Krankheitsverdacht widerlegt ist.
-Ansteckungsverdächtige sind von Schulen, Kindergärten und ähnlichen Einrichtungen solange fernzuhalten, bis drei in Abständen von je zwei Tagen durchgeführte Rachen- und Nasenabstriche frei von toxinbildenden Diphtheriebazillen sind. Diese Verkehrsbeschränkungen sind jedoch ohne Rücksicht auf den bakteriologischen Befund spätestens sechs Wochen nach dem letzten Kontakt mit dem Erkrankten aufzuheben, sofern nach dem Gutachten des Amtsarztes nicht besondere Umstände vorliegen, die eine weitere Fernhaltung begründen.
-(Anm.: Z 1a aufgehoben durch Z 2, BGBl. Nr. 309/1983.)
+Kranke sowie Krankheitsverdächtige aus der Umgebung Diphtheriekranker (symptomatische Kontaktpersonen) sind so lange abzusondern, bis bei zwei im Abstand von mindestens 24 Stunden durchgeführten Abstrichen toxinbildende Diphtheriebakterien nicht nachweisbar sind.
+Ansteckungsverdächtige (asymptomatische Kontaktpersonen) sind von Schulen, Kindergärten und ähnlichen Einrichtungen so lange fernzuhalten, bis bei zwei im Abstand von mindestens 24 Stunden durchgeführten Abstrichen toxinbildende Diphtheriebakterien nicht nachweisbar sind. Diese Verkehrsbeschränkungen sind jedoch ohne Rücksicht auf den bakteriologischen Befund spätestens sechs Wochen nach dem letzten Kontakt mit dem Erkrankten aufzuheben, sofern nach Beurteilung des Amtsarztes nicht besondere Umstände vorliegen, die eine weitere Fernhaltung begründen.
 **2. Abdominaltyphus, Paratyphus, Ruhr (Dysenterie).**
 Kranke und Krankheitsverdächtige sind abzusondern.
 Hinsichtlich Dauerausscheider und Bazillenträger ist nach den Bestimmungen des § 5 vorzugehen.
