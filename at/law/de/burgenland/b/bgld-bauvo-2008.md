@@ -334,7 +334,7 @@ Alle Bauteile, insbesondere Außen- und Trennbauteile sowie begehbare Flächen i
 Haustechnische Anlagen, ortsfeste Maschinen und technische Einrichtungen, bei deren Betrieb Schall übertragen wird oder Erschütterungen auftreten können, sind so einzubauen und aufzustellen, dass die Erfüllung der Anforderungen des § 31 Abs. 1 gewährleistet ist.
 
 ## § 34
-<!-- {"label":"§ 34","id":"LBG40018243","since":"2016-10-25","amended_by":"LGBl. Nr. 72/2016"} -->
+<!-- {"label":"§ 34","id":"LBG40025152","since":"2022-11-24","amended_by":"LGBl. Nr. 89/2022"} -->
 
 **6. Abschnitt**
 **Energieeinsparung und Wärmeschutz**
@@ -345,7 +345,7 @@ Haustechnische Anlagen, ortsfeste Maschinen und technische Einrichtungen, bei de
 - 1. Art und Verwendungszweck des Bauwerks,
 - 2. Gewährleistung eines dem Verwendungszweck entsprechenden Raumklimas; insbesondere sind ungünstige Auswirkungen, wie unzureichende Belüftung oder sommerliche Überwärmung, zu vermeiden,
 - 3. die Verhältnismäßigkeit von Aufwand und Nutzen hinsichtlich der Energieeinsparung.
-(3) Beim Neubau und bei größerer Renovierung von Gebäuden muss vor Baubeginn die technische, ökologische und wirtschaftliche Realisierbarkeit des Einsatzes von hocheffizienten alternativen Systemen sofern verfügbar, in Betracht gezogen, berücksichtigt und dokumentiert werden.
+(3) Beim Neubau und bei größerer Renovierung von Gebäuden muss vor Baubeginn die technische, ökologische und wirtschaftliche Realisierbarkeit des Einsatzes von hocheffizienten alternativen Systemen sofern verfügbar, unter Berücksichtigung eines gesunden Raumklimas, von Brandschutz und von Risiken im Zusammenhang mit intensiven seismischen Aktivitäten in Betracht gezogen, berücksichtigt und dokumentiert werden.
 Hocheffiziente alternative Energiesysteme sind insbesondere
 - 1. dezentrale Energieversorgungssysteme auf der Grundlage von Energie aus erneuerbaren Quellen,
 - 2. Kraft-Wärme-Koppelung,
@@ -359,7 +359,7 @@ Für alle Nicht-Wohngebäude der Gebäudekategorien 1 bis 12 gemäß der OIB-Ric
 (8) Neubauten von konditionierten Gebäuden, die von Behörden als Eigentümer benutzt werden, sind ab dem 1. Jänner 2019 (Datum der Bewilligung) als Niedrigstenergiegebäude auszuführen. Davon ausgenommen sind die von der Energieausweispflicht ausgenommenen Neubauten gemäß § 17 Abs. 2 und § 18 Abs. 2 des Burgenländischen Baugesetzes 1997, LGBl. Nr. 10/1998, in der Fassung des Gesetzes LGBl. Nr. 79/2013, und solche, bei denen die Kosten-Nutzen-Analyse über die wirtschaftliche Lebensdauer des Gebäudes negativ ausfällt.
 
 ## § 34a
-<!-- {"label":"§ 34a","id":"LBG40018834","since":"2017-04-07","amended_by":"LGBl. Nr. 17/2017"} -->
+<!-- {"label":"§ 34a","id":"LBG40025153","since":"2022-11-24","amended_by":"LGBl. Nr. 89/2022"} -->
 
 **§ 34a**
 **Energieausweisdatenbank**
@@ -367,7 +367,7 @@ Für alle Nicht-Wohngebäude der Gebäudekategorien 1 bis 12 gemäß der OIB-Ric
 (2) Jeder Aussteller von Energieausweisen ist verpflichtet, bestimmte Indikatoren (Abs. 7) sowie eine elektronische Fassung des Energieausweises in Dateiformat einschließlich der Berechnung in der Energieausweisdatenbank einzugeben und zu registrieren, wobei die technische Nachvollziehbarkeit der Berechnung gegeben sein muss.
 (3) Die Bestimmungen des Bundesgesetzes über das Gebäude- und Wohnungsregister (GWR-Gesetz), BGBl. I Nr. 9/2004, in der Fassung des Gesetzes BGBl. I Nr. 1/2013, sind zu berücksichtigen.
 (4) Der Aussteller von Energieausweisen und der Eigentümer des betreffenden Gebäudes oder der betreffenden Nutzungseinheit haben das Recht auf Online-Zugriff auf alle Daten des Energieausweises dieses Gebäudes bzw. dieser Nutzungseinheit.
-(5) Die Landesregierung hat unter Berücksichtigung der Vorgaben nach Anhang II der Richtlinie 2010/31/EU stichprobenartig die Energieausweise, die in der Energieausweisdatenbank registriert wurden, zu überprüfen. Die Aussteller von Energieausweisen und die Eigentümer der Gebäude oder Nutzungseinheiten, auf die sich der Energieausweis bezieht, haben den von der Landesregierung beauftragten Organen sowie den zugezogenen Sachverständigen auf Verlangen die zur Überprüfung der Energieausweise und den zugrunde liegenden Berichten erforderlichen Auskünfte zu erteilen.
+(5) Die Landesregierung hat unter Berücksichtigung der Vorgaben nach Anhang II der Richtlinie 2010/31/EU, in der Fassung der Richtlinie 2018/844/EU, stichprobenartig die Energieausweise, die in der Energieausweisdatenbank registriert wurden, zu überprüfen. Die Aussteller von Energieausweisen und die Eigentümer der Gebäude oder Nutzungseinheiten, auf die sich der Energieausweis bezieht, haben den von der Landesregierung beauftragten Organen sowie den zugezogenen Sachverständigen auf Verlangen die zur Überprüfung der Energieausweise und den zugrunde liegenden Berichten erforderlichen Auskünfte zu erteilen.
 (6) Die Landesregierung kann mit der Überprüfung nach Abs. 5 geeignete und befugte Dritte als Dienstleister heranziehen.
 (7) Die in der Anlage 9 angeführten Indikatoren sind in der Energieausweisdatenbank zu registrieren.
 
@@ -378,6 +378,21 @@ Für alle Nicht-Wohngebäude der Gebäudekategorien 1 bis 12 gemäß der OIB-Ric
 **Verwendung der Daten**
 (1) Die Landesregierung ist ermächtigt, Daten von Energieausweisen automationsunterstützt zu verwenden.
 (2) Insbesondere darf die Landesregierung personenbezogene Daten des Energieausweises betreffend den Namen, die Anschrift und die Befugnis des Ausstellers zum Zweck der stichprobenartigen Kontrolle automationsunterstützt verwenden. Die nicht personenbezogenen Daten des Energieausweises dürfen automationsunterstützt verwendet werden, soweit dies zur Verfolgung statistischer, energiepolitischer oder förderungspolitischer Zwecke erforderlich ist.
+
+## § 34c
+<!-- {"label":"§ 34c","id":"LBG40025155","since":"2022-11-24","amended_by":"LGBl. Nr. 89/2022"} -->
+
+**§ 34c**
+**Gebäudetechnische Systeme**
+(1) Neue Gebäude sind, sofern technisch und wirtschaftlich realisierbar, mit selbstregulierenden Einrichtungen zur separaten Regelung der Temperatur in jedem Raum oder, sofern gerechtfertigt, in einem bestimmten beheizten Bereich des Gebäudeteils auszustatten. Bei bestehenden Gebäuden sind selbstregulierende Einrichtungen bei einem Austausch des Wärmeerzeugers, sofern technisch und wirtschaftlich realisierbar, zu installieren.
+(2) Nichtwohngebäude mit einer Nennleistung für eine Heizungsanlage oder Klimaanlage von mehr als 290 kW sind bis zum Jahr 2025, sofern technisch und wirtschaftlich realisierbar, mit Systemen für die Gebäudeautomatisierung auszurüsten. Diese Systeme müssen in der Lage sein,
+- 1. den Energieverbrauch kontinuierlich zu überwachen, zu protokollieren, zu analysieren und dessen Anpassung zu ermöglichen;
+- 2. Benchmarks in Bezug auf die Energieeffizienz des Gebäudes aufzustellen, Effizienzverluste von gebäudetechnischen Systemen zu erkennen und die für die Einrichtungen oder das gebäudetechnische Management zuständige Person über mögliche Verbesserungen der Energieeffizienz zu informieren; und
+- 3. die Kommunikation zwischen miteinander verbundenen gebäudetechnischen Systemen und anderen Anwendungen innerhalb des Gebäudes zu ermöglichen und gemeinsam mit anderen Typen gebäudetechnischer Systeme betrieben zu werden, auch bei unterschiedlichen herstellereigenen Technologien, Geräten und Herstellerinnen bzw. Herstellern.
+(3) Bei Installation, Ersatz oder Modernisierung eines heizungsanlagenbezogenen oder klimaanlagenbezogenen Teils eines gebäudetechnischen Systems in einem bestehenden Gebäude ist die Energieeffizienz des veränderten Teils neu zu bewerten und sind die Ergebnisse zu dokumentieren, sofern ohnehin kein neuer Energieausweis zu erstellen ist.
+(4) Die Landesregierung kann durch Verordnung weitere Systemanforderungen - über die Abs. 1 und 2 hinaus - an die ordnungsgemäße Installation und angemessene Dimensionierung, Einstellung und Steuerung von gebäudetechnischen Systemen vorschreiben. Auch diese weiteren Systemanforderungen sind im Einzelfall nur dann umzusetzen, wenn dies technisch und wirtschaftlich realisierbar ist.
+(5) Gebäudetechnische Systeme, die ausdrücklich unter ein vereinbartes Kriterium für die Gesamtenergieeffizienz oder eine vertragliche Abmachung mit einem vereinbarten Niveau der Energieeffizienzverbesserung wie Energieleistungsverträge im Sinne des § 2 Abs. 2 Z 13 der Energieeffizienz-Richtlinienverordnung, BGBl. II Nr. 394/2015, in der Fassung der Verordnung BGBl. II Nr. 172/2016 und der Kundmachung BGBl. II Nr. 83/2019, fallen oder die von einem Versorgungsunternehmen oder einem Netzbetreiber betrieben werden und demnach systemseitigen Maßnahmen zur Überwachung der Effizienz unterliegen, sind von den Anforderungen einer regelmäßigen Inspektion gemäß §§ 25 und 35 Burgenländisches Heizungs- und Klimaanlagengesetz - Bgld. HKG, LGBl. Nr. 33/2019, in der jeweils geltenden Fassung, ausgenommen, falls die Gesamtauswirkungen eines solchen Ansatzes denen, die bei Anwendung von regelmäßigen Inspektionen, gleichwertig sind.
+(6) Ein System für die Gebäudeautomatisierung und -steuerung ist ein System, das sämtliche Produkte, Software und Engineering-Leistungen umfasst, mit denen ein energieeffizienter, wirtschaftlicher und sicherer Betrieb gebäudetechnischer Systeme durch automatische Steuerungen sowie durch die Erleichterung des manuellen Management dieser gebäudetechnischen Systeme unterstützt werden kann.
 
 ## § 35
 <!-- {"label":"§ 35","id":"LBG40014199","since":"2013-02-08","amended_by":"LGBl. Nr. 12/2013"} -->
@@ -507,7 +522,7 @@ ab zehn PKW-Abstellplätzen ist für je 50 angefangene PKW-Abstellplätze (unter
 (5) Diese Novelle, LGBl. Nr. 22/2021, wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/EU über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, der Kommission notifiziert (Notifikationsnummer 2020/843/A).
 
 ## § 43
-<!-- {"label":"§ 43","id":"LBG40023529","since":"2021-04-10","amended_by":"LGBl. Nr. 22/2021"} -->
+<!-- {"label":"§ 43","id":"LBG40025154","since":"2022-11-24","amended_by":"LGBl. Nr. 89/2022"} -->
 
 **§ 43**
 **Inkrafttreten und Übergangsbestimmungen**
@@ -517,3 +532,4 @@ ab zehn PKW-Abstellplätzen ist für je 50 angefangene PKW-Abstellplätze (unter
 (4) § 24 Abs. 3, § 34 Abs. 5, 7 und 8, § 36 Abs. 1, §§ 37a, 40 Abs. 2, § 42 Abs. 1 und 4 sowie die Überschrift zu § 43 in der Fassung der Verordnung LGBl. Nr. 72/2016 treten mit dem auf die Kundmachung folgenden Tag in Kraft; gleichzeitig entfällt § 36 Abs. 2 und 3 und § 39.
 (5) §§ 34a, 34b, 40a und 42 Abs. 1 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 (6) § 24 Abs. 3, § 36 Abs. 1 und 4, § 40a sowie § 42 Abs. 1 und 5 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(7) § 34 Abs. 3, § 34a Abs. 5 und § 34c treten mit dem der Kundmachung folgenden Tag in Kraft.
