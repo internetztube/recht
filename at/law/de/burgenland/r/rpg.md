@@ -873,7 +873,7 @@ Vorbehaltsflächen ausgewiesen werden.
 (4) Für das Verfahren vor dem Landesverwaltungsgericht zur Ermittlung der Entschädigung, für deren Feststellung im Wege des Übereinkommens sowie für die Wahrnehmung der Ansprüche, welche dritten Personen auf die Befriedigung aus der Entschädigung auf Grund ihrer dinglichen Rechte zustehen, ist das Eisenbahn-Enteignungsentschädigungsgesetz - EisbEG, BGBl. Nr. 71/1954, in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2010, anzuwenden.
 
 ## § 53a
-<!-- {"label":"§ 53a","id":"LBG40024718","since":"2022-06-11","amended_by":"LGBl. Nr. 42/2022"} -->
+<!-- {"label":"§ 53a","id":"LBG40025156","since":"2022-11-24","amended_by":"LGBl. Nr. 90/2022"} -->
 
 **§ 53a**
 **Photovoltaikanlagen**
@@ -890,7 +890,7 @@ Vorbehaltsflächen ausgewiesen werden.
 - 5. die Netzeinspeisung mit Energiespeicherung kombinieren oder
 - 6. die Eigenversorgung von Betriebsstätten im Burgenland (Direktleitung) sicherstellen.
 Die Verordnung besteht aus dem Wortlaut und der planlichen Darstellung. Ist vor Erlassung einer Verordnung eine Strategische Umweltprüfung durchzuführen (§ 16 Abs. 1 bis 3), ist der Entwurf für die Dauer von vier Wochen zur Stellungnahme aufzulegen.
-(4) Die Eignungszone ist als Maßnahme der überörtlichen Raumplanung im Flächenwidmungsplan ersichtlich zu machen. Bewilligungen von Photovoltaikanlagen mit einer Flächeninanspruchnahme von über 10 ha auf Grund landesgesetzlicher Vorschriften sind nur zulässig, wenn sie der Verordnung nicht widersprechen. Photovoltaikanlagen, welche die Flächenbegrenzungen des Abs. 2 Z 3 übersteigen und weniger als 10 ha Fläche in Anspruch nehmen, sind überdies nur auf Flächen mit einer entsprechenden Widmung (Ausweisung von Grünflächen nicht landwirtschaftlicher Nutzung gemäß § 40 Abs. 2 für Photovoltaikanlagen) zulässig.
+(4) Die Eignungszone ist als Maßnahme der überörtlichen Raumplanung im Flächenwidmungsplan ersichtlich zu machen. Bewilligungen von Photovoltaikanlagen mit einer Flächeninanspruchnahme von über 10 ha auf Grund landesgesetzlicher Vorschriften sind nur zulässig, wenn sie der Verordnung nicht widersprechen. Photovoltaikanlagen, welche die Flächenbegrenzungen des Abs. 2 Z 3 übersteigen und weniger als 10 ha Fläche in Anspruch nehmen, sind überdies nur auf Flächen mit einer entsprechenden Widmung (Ausweisung von Grünflächen nicht landwirtschaftlicher Nutzung gemäß § 40 Abs. 2 für Photovoltaikanlagen) zulässig. Photovoltaikanlagen, die mittels Direktleitung an Betriebsstätten angebunden sind und deren Energieproduktion zu mindestens 70% zur Versorgung der zugehörigen Betriebsstätte vorgesehen ist (Eigenversorgungsanlagen), können auf sich in einer Eignungszone befindlichen Betriebs- oder Industriegebietsflächen errichtet werden, wenn die betreffende Fläche in einem räumlichen und funktionellen Zusammenhang mit der Betriebsstätte steht. Genehmigungen für Eigenversorgungsanlagen auf Betriebs- oder Industriegebietsflächen nach den Bestimmungen des Burgenländischen Elektrizitätswesengesetzes 2006 - Bgld. ElWG 2006, LGBl. Nr. 59/2006, in der jeweils geltenden Fassung sowie des Burgenländischen Baugesetzes 1997 - Bgld. BauG, LGBl. Nr. 10/1998, in der jeweils geltenden Fassung, erlöschen, wenn der Betrieb der zugehörigen Betriebsstätte dauernd eingestellt wird.
 (5) Die Errichtung und der Betrieb von Photovoltaikanlagen im Sinne des Abs. 4 stellt ein vorrangiges öffentliches Interesse dar.
 
 ## § 53b
@@ -975,7 +975,7 @@ Durch das vorliegende Gesetz werden folgende Richtlinien der Europäischen Gemei
 Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/EU über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, der Kommission und der Bestimmungen der Richtlinie 2006/123/EG über Dienstleistungen im Binnenmarkt, ABl. Nr. L 376 vom 27.12.2006 S. 36 des Europäischen Parlaments und des Rates notifiziert (Notifikationsnummer 2019/116/A).
 
 ## § 59
-<!-- {"label":"§ 59","id":"LBG40024721","since":"2022-06-11","amended_by":"LGBl. Nr. 42/2022"} -->
+<!-- {"label":"§ 59","id":"LBG40025157","since":"2022-11-24","amended_by":"LGBl. Nr. 90/2022"} -->
 
 **§ 59**
 **Inkrafttreten, Außerkrafttreten**
@@ -985,3 +985,4 @@ Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/E
 (4) Das Inhaltsverzeichnis, § 1 Abs. 2 Z 14, § 10 Abs. 1, §§ 24, 24a, 24b, 29 Abs. 3 Z 2, § 30 Abs. 5, § 31 Abs. 2, § 32 Abs. 6, § 33 Abs. 3 Z 4, § 33 Abs. 5, 6 und 7, §§ 33a, 38 Z 3, § 40 Abs. 3, §§ 40a, 42 Abs. 3 Z 2, § 45 Abs. 2, 4, und 7, § 50 Abs. 3a, § 52 Abs. 1, §§ 53a, 53b, 56 Abs. 8 und 9 und § 57 Z 2 in der Fassung des Gesetzes LGBl. Nr. 27/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (5) Das Inhaltsverzeichnis, § 1 Abs. 2, § 13 Abs. 1, § 20 Abs. 2, §§ 21a, 24a Abs. 2 und 5, §§ 36, 45 Abs. 1, § 53a Abs. 2, 4 und 5, § 53b Abs. 1, 2, 5 und 6, § 56 Abs. 9, 11 und 12 in der Fassung des Gesetzes LGBl. Nr. 42/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (6) § 53c in der Fassung des Gesetzes LGBl. Nr. 42/2022 tritt mit 1. September 2022 in Kraft.
+(7) § 53a Abs. 4 in der Fassung des Gesetzes LGBl. Nr. 90/2022 tritt mit dem der Kundmachung folgenden Tag in Kraft.
