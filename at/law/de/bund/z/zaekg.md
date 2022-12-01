@@ -145,7 +145,7 @@ für ein Kammermitglied zu verständigen.
 - 2. von der Österreichischen Zahnärztekammer aus der Zahnärzteliste gestrichen worden ist.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40071843","since":"2006-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40248308","since":"2022-12-01","amended_by":"BGBl. I Nr. 201/2022"} -->
 
 **Rechte der Kammermitglieder**
 § 11. (1) Die Kammermitglieder haben Anspruch auf die Wahrung ihrer beruflichen, sozialen und wirtschaftlichen Interessen durch die Österreichische Zahnärztekammer.
@@ -275,22 +275,24 @@ in die Zahnärzteliste eintragen lassen.
 - 5. Herausgabe eines offiziellen Publikationsorgans der Standesvertretung zur Kundmachung der von der Österreichischen Zahnärztekammer erlassenen Verordnungen und Richtlinien sowie zur Information der Kammermitglieder über die berufsrelevanten fachlichen, rechtlichen und standespolitischen Entwicklungen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40179834","since":"2016-02-27","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 20","id":"NOR40248309","since":"2022-12-01","amended_by":"BGBl. I Nr. 201/2022"} -->
 
 **Übertragener Wirkungsbereich**
 § 20. (1) Im übertragenen Wirkungsbereich hat die Österreichische Zahnärztekammer folgende Aufgaben wahrzunehmen:
 - 1. Führung der Liste der zur Berufsausübung berechtigten Angehörigen des zahnärztlichen Berufs und des Dentistenberufs (Zahnärzteliste);
+- 1a. Zurverfügungstellung von Daten aus der Zahnärzteliste für die Landesregierungen und Landesgesundheitsfonds gemäß § 11a ZÄG;
 - 2. Entgegennahme der Anmeldungen für die Ausübung des zahnärztlichen Berufs oder Dentistenberufs;
 - 3. Ausstellung von Bestätigungen über die Eintragung in die Zahnärzteliste;
 - 4. Ausstellung der Zahnärzte- und Dentistenausweise;
 - 5. Entziehung der Berechtigung zur Ausübung des zahnärztlichen Berufs oder Dentistenberufs;
 - 6. Einschränkung der Ausübung des zahnärztlichen Berufs oder Dentistenberufs;
 - 7. Verleihung und Zurücknahme der Berechtigung zur Führung des Berufstitels „Primarius“/„Primaria“;
-(Anm.: Z 7a und 7b treten mit Ablauf des 31.12.2012 außer Kraft.)
+(Anm.: Z 7a und 7b mit Ablauf des 31.12.2012 außer Kraft getreten)
 - 8. Ausstellung von Bescheinigungen gemäß Artikel 37 der Richtlinie 2005/36/EG (§ 55 Zahnärztegesetz – ZÄG, BGBl. I Nr. 126/2005);
 - 9. Ausstellung von Bescheinigungen über die rechtmäßige Ausübung des zahnärztlichen Berufs in Österreich gemäß § 31 Abs. 4 ZÄG;
 - 10. Anerkennung von Berufsqualifikationen gemäß § 9 ZÄG;
 - 11. Durchführung von Verfahren betreffend die vorübergehende Dienstleistungserbringung gemäß § 31 ZÄG;
+- 12. Qualitätssicherung der zahnärztlichen Berufsausübung.
 (2) Für die in den Angelegenheiten gemäß Abs. 1 durchzuführenden Verfahren
 - 1. ist das Allgemeine Verwaltungsverfahrensgesetz 1991 – AVG, BGBl. Nr. 51, anzuwenden und
 - 2. kann die Österreichische Zahnärztekammer nach den Bestimmungen der Bearbeitungsgebührenverordnung (Abs. 4 Z 3) eine Bearbeitungsgebühr einheben.
@@ -299,7 +301,8 @@ in die Zahnärzteliste eintragen lassen.
 - 1. Vorschriften über Form und Inhalt des Zahnärzte- und Dentistenausweises (Zahnärzteausweisverordnung);
 - 2. Vorschriften über die zahnärztliche Qualitätssicherung (Qualitätssicherungsverordnung);
 - 3. Vorschriften über die Einhebung einer Bearbeitungsgebühr, die sich nach dem mit der Durchführung der Verfahren durchschnittlich verbundenen Personal- und Sachaufwand zu richten hat (Bearbeitungsgebührenverordnung);
-- 4. Vorschriften über die Prüfung ausreichender Kenntnisse der deutschen Sprache (Sprachprüfungsverordnung)
+- 4. Vorschriften über die Prüfung ausreichender Kenntnisse der deutschen Sprache (Sprachprüfungsverordnung);
+- 5. Vorschriften über die hygienischen Anforderungen zahnärztlicher Ordinationsstätten (Hygieneverordnung).
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40071854","since":"2006-01-01"} -->
@@ -668,17 +671,17 @@ der Landeszahnärztekammer gewählt wurden.
 - 4. 25% für jenen Teil dieser Leistung, der über 300% der monatlichen Höchstbeitragsgrundlage liegt.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40203422","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 50","id":"NOR40248310","since":"2022-12-01","amended_by":"BGBl. I Nr. 201/2022"} -->
 
 **4. Hauptstück**
 **1. Abschnitt**
 **Qualitätssicherung**
 **Einrichtung für Qualitätssicherung**
-§ 50. (1) Die Österreichische Zahnärztekammer hat
-- 1. eine Einrichtung zur zahnärztlichen Qualitätssicherung zu errichten,
-- 2. sich an einer Einrichtung mit dem Unternehmensgegenstand der Qualitätssicherung in der Zahnmedizin zu beteiligen oder
-- 3. eine Einrichtung mit dem Unternehmensgegenstand der Qualitätssicherung in der Zahnmedizin mit der Durchführung der zahnärztlichen Qualitätssicherung zu beauftragen
-(Einrichtung für Qualitätssicherung). Diese hat organisatorisch und personell unabhängig von den Organen der Österreichischen Zahnärztekammer zu sein sowie eine objektive und transparente Durchführung der Aufgaben der zahnärztlichen Qualitätssicherung gemäß Abs. 2 zu gewährleisten.
+§ 50. (1) Die Österreichische Zahnärztekammer hat eine Einrichtung mit dem Unternehmensgegenstand der Qualitätssicherung in der Zahnmedizin mit der Durchführung der zahnärztlichen Qualitätssicherung zu beauftragen (Einrichtung für Qualitätssicherung). Diese hat organisatorisch und personell unabhängig von den Organen der Österreichischen Zahnärztekammer zu sein sowie eine objektive und transparente Durchführung der Aufgaben der zahnärztlichen Qualitätssicherung gemäß Abs. 2 zu gewährleisten.
+(1a) Die Beauftragung der Einrichtung für Qualitätssicherung gemäß Abs. 1 hat nach den Bestimmungen des Bundesvergabegesetzes 2018, BGBl. I Nr. 65/2018, mit der Maßgabe zu erfolgen, dass
+- 1. diese jeweils mit höchstens zehn Jahren zu befristen ist,
+- 2. die Festlegung der inhaltlichen Kriterien für die Ausschreibung den Weisungen des/der Bundesministers/Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz unterliegt sowie
+- 3. die Österreichische Zahnärztekammer vor Zuschlagserteilung dem/der Bundesminister/Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz einen Bericht über die Bewerber/Bewerberinnen und deren Beurteilung zu erstatten hat.
 (2) Zu den Aufgaben der Einrichtung für Qualitätssicherung zählen:
 - 1. die Ausarbeitung von zahnmedizinischen Qualitätskriterien einschließlich Kriterien für die Struktur- und Prozessqualität, allenfalls im Zusammenwirken mit inländischen Fachgesellschaften,
 - 2. die Qualitätsevaluierung mittels fachspezifischer Evaluierungsbögen,
@@ -688,7 +691,11 @@ der Landeszahnärztekammer gewählt wurden.
 (4) Wird im Rahmen der Qualitätsevaluierung ein Mangel festgestellt, so hat die Einrichtung für Qualitätssicherung – erforderlichenfalls unter Setzung einer angemessenen Frist – den/die Angehörigen/Angehörige des zahnärztlichen Berufs zur Behebung des Mangels aufzufordern. Die Landeszahnärztekammern haben die Einrichtung für Qualitätssicherung bei der anschließenden Kontrolle der Mängelbehebung zu unterstützen. Wird dem Mängelbehebungsauftrag nicht nachgekommen, so hat die Einrichtung für Qualitätssicherung eine entsprechende Meldung an die Österreichische Zahnärztekammer zu erstatten. Wird dem Mängelbehebungsauftrag nicht nachgekommen, so hat die Einrichtung Disziplinaranzeige beim/bei der Disziplinaranwalt/Disziplinaranwältin der Österreichischen Zahnärztekammer zu erstatten.
 (5) Auf Anfrage eines gesetzlichen Krankenversicherungsträgers sowie einer Krankenfürsorgeeinrichtung sind die Ergebnisse der Evaluierung eines/einer Vertragszahnarztes/Vertragszahnärztin dem/der anfragenden Vertragspartner/Vertragspartnerin bekannt zu geben. Von Kontrollen zahnärztlicher Ordinationsstätten sind der anfragende gesetzliche Krankenversicherungsträger oder die anfragende Krankenfürsorgeeinrichtung zu informieren, wobei diesen das Recht zusteht, einen/eine Angehörigen/Angehörige des zahnärztlichen Berufs zur Teilnahme an der Kontrolle zu bestimmen. Im Falle mehrerer anfragender gesetzlicher Krankenversicherungsträger bzw. Krankenfürsorgeeinrichtungen steht diesen das Recht zu, gemeinsam einen/eine Angehörigen/Angehörige des zahnärztlichen Berufs zur Teilnahme an der Kontrolle zu bestimmen.
 (5a) Hinsichtlich der Verarbeitung personenbezogener Daten gemäß Abs. 2 bis 5 sind die Rechte und Pflichten gemäß Art. 13, 14, 18 und 21 DSGVO ausgeschlossen. Werden diese Daten zu wissenschaftlichen oder historischen Forschungszwecken oder statistischen Zwecken weiterverarbeitet, hat die Weiterverarbeitung in pseudonymisierter Form zu erfolgen, wenn auf diese Weise die Zwecke erreicht werden können. Soweit der Personenbezug für die Verwirklichung des Zwecks unerlässlich ist, können die Rechte der Betroffenen gemäß Art. 15, 16, 18 und 21 DSGVO vom Verantwortlichen insofern ausgeschlossen werden, als diese Rechte die Verwirklichung der spezifischen Zwecke unmöglich machen oder ernsthaft beeinträchtigen würden.
-(6) Die Ergebnisse der Evaluierung und Kontrolle sind dem/der Bundesminister/Bundesministerin für Gesundheit und Frauen anonymisiert zur Verfügung zu stellen.
+(6) Die Einrichtung für zahnärztliche Qualitätssicherung hat in einem Qualitätsbericht
+- 1. die Ergebnisse der Evaluierung und Kontrolle,
+- 2. die Darstellung der aufgrund der Ergebnisse erarbeiteten und durchgeführten qualitätssichernden Maßnahmen der Struktur-, Prozess- und Ergebnisqualität, soweit für die Ergebnisse der Evaluierung und Kontrolle relevant, und
+- 3. die Entwicklung der Strukturen der zahnärztlichen Fortbildung
+dem/der Bundesminister/Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz, den Landeshauptmännern/Landeshauptfrauen und der Österreichischen Zahnärztekammer anonymisiert zur Verfügung zu stellen.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR40071883","since":"2006-01-01"} -->
