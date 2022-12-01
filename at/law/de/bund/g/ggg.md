@@ -109,18 +109,17 @@ sind von jedem Rechtsmittelwerber nur einmal zu entrichten; dies gilt auch dann,
 (3) Wenn ein Betrag in anderer Währung als Euro die Grundlage für die Gebührenermittlung bildet, so ist der entsprechende Eurobetrag nach den für den Bereich der Verkehrsteuern vom Bundesminister für Finanzen verlautbarten Umrechnungswerten zu ermitteln.
 
 ## Art. 1 § 7
-<!-- {"label":"Art. 1 § 7","id":"NOR40243690","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
+<!-- {"label":"Art. 1 § 7","id":"NOR40248541","since":"2022-12-01","amended_by":"BGBl. I Nr. 186/2022"} -->
 
 **IV. Zahlungspflicht**
 § 7. (1) Zahlungspflichtig sind, soweit für die einzelnen Verfahrensarten nicht besondere Bestimmungen bestehen:
 - 1. bei zivilgerichtlichen Verfahren und Exekutionsverfahren der Antragsteller (Kläger, Rechtsmittelwerber, betreibender Gläubiger);
 bei prätorischen Vergleichen (§ 433 ZPO), Mediationsvergleichen, Vergleichen nach dem Alternative-Streitbeilegung-Gesetz (§ 433a ZPO) und Vereinbarungen nach § 55a Abs. 2 EheG jedoch beide vertragschließenden Parteien ohne Rücksicht auf entgegenstehende Abreden; bei sonstigen Vergleichen über Ansprüche, die im außerstreitigen Verfahren geltend zu machen sind, welche aber in einem anderen außerstreitigen oder streitigen Verfahren verglichen werden, jene Person, die die Entscheidungs-, Verfahrens-, Eingaben- oder Vergleichsgebühren zu tragen gehabt hätte, wären die Ansprüche in jenem außerstreitigen Verfahren geltend gemacht worden, das zur Durchsetzung dieser Ansprüche vorgesehen ist; in sozialgerichtlichen Verfahren (TP 1 Z II) entsprechend der Kostentragungsregel des § 77 Abs. 1 ASGG die Versicherungsträger mit Ausnahme der Träger der Sozialversicherung;
 - 1a. bei sonstigen Rechtsmittelverfahren (Anmerkung 1a zur Tarifpost 2 und Tarifpost 3, Tarifpost 5 Z II und III, Tarifpost 6 Z II und III, Tarifpost 12a, Tarifpost 13 lit. d und Tarifpost 13a) der Rechtsmittelwerber;
-- 2. bei Eingaben und den die Eingaben vertretenden Protokollen die einschreitende Partei (Ausnahme Z 2b);
-- 2a. bei Eintragungen der Zugehörigkeit einer Genossenschaft zu einem Revisionsverband oder zu einer sonstigen Revisionseinrichtung oder der Befreiung einer Genossenschaft von der Verbandspflicht sowie der Durchführung der Revision, die betroffene Gesellschaft;
-- 2b. bei Eingaben und den die Eingaben vertretenden Protokollen, mit denen eine in Z 2a angeführte Eintragung begehrt wird, die betroffene Genossenschaft;
+- 2. bei Eingaben und den die Eingaben vertretenden Protokollen die einschreitende Partei;
+(Anm.: Z 2a und 2b aufgehoben durch Art. 7 Z 2, BGBl. I Nr. 186/2022)
 - 3. bei Kopien oder Ausdrucken, Auszügen, Amtsbestätigungen, Registerauskünften und Apostillen derjenige, der diese bestellt, veranlasst beziehungsweise selbst herstellt oder in dessen Interesse die Ausstellung erfolgt;
-- 3a. bei elektronischen Abfragen die mit dem Zugang beauftragten Übermittlungs- oder Verrechnungsstellen, die über Auftrag der Endnutzer Abfragen durchführen;
+- 3a. bei unmittelbaren elektronischen Abfragen die abfragende Person, ansonsten die mit dem Zugang beauftragten Übermittlungs- oder Verrechnungsstellen, die über Auftrag der Endnutzer Abfragen durchführen;
 - 4. bei anderen Amtshandlungen derjenige, der die Amtshandlung veranlaßt hat oder in dessen Interesse sie stattfindet;
 - 5. bei Bekanntmachung der freiwilligen Feilbietung in der Ediktsdatei (TP 14 Z 6) jener Notar, der die Bekanntmachung vornimmt;
 - 6. bei Veröffentlichungen von Rechtsträgern in der Ediktsdatei (TP 14 Z 12) der Rechtsträger sowie die vertretungsbefugten Organe.
@@ -347,14 +346,17 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 (3) Die Bundesministerin für Justiz hat unter Berücksichtigung der Grundsätze einer einfachen und sparsamen Verwaltung durch Verordnung die näheren Umstände und Modalitäten für die zur Ermittlung des Werts erforderlichen Angaben nach § 26 Abs. 2, für die Inanspruchnahme der Begünstigungen nach § 26a Abs. 1 sowie für die Bescheinigungen nach § 26a Abs. 2 nach Maßgabe der technischen Möglichkeiten zu bestimmen.
 
 ## Art. 1 § 26b
-<!-- {"label":"Art. 1 § 26b","id":"NOR40192712","since":"2017-06-01","amended_by":"BGBl. I Nr. 60/2017"} -->
+<!-- {"label":"Art. 1 § 26b","id":"NOR40248542","since":"2022-12-01","amended_by":"BGBl. I Nr. 186/2022"} -->
 
 **IVa. Pauschalgebühren für Abfragen im Grund- und Firmenbuch**
 **Zahlungspflicht für die Abfragegebühr**
 § 26b. (1) Für die Abfragegebühr nach Tarifpost 9 lit. e sind zahlungspflichtig:
 - 1. die mit dem Zugang zur Grundbuchsdatenbank beauftragten Übermittlungs- und Verrechnungsstellen, die über Auftrag der Endnutzer Abfragen nach Tarifpost 9 lit. e Z 1 bis 16 durchführen;
-- 2. die Bundesrechenzentrum GmbH für im Auftrag der Körperschaften öffentlichen Rechts durchgeführte Abfragen.
-(2) Für die Abfragegebühr nach Tarifpost 10 Z IV sind die mit dem Zugang zur Firmenbuchdatenbank beauftragten Übermittlungs- und Verrechnungsstellen, die über Auftrag der Endnutzer Abfragen nach Tarifpost 10 Z IV durchführen, zahlungspflichtig.
+- 2. die Bundesrechenzentrum GmbH für im Auftrag der Körperschaften öffentlichen Rechts durchgeführte Abfragen;
+- 3. bei unmittelbaren elektronischen Abfragen die abfragende Person; die Information wird erst erteilt, wenn die Gebühr entrichtet ist.
+(2) Für die Abfragegebühr nach Tarifpost 10 Z IV sind zahlungspflichtig:
+- 1. die mit dem Zugang zur Firmenbuchdatenbank beauftragten Übermittlungs- und Verrechnungsstellen, die über Auftrag der Endnutzer Abfragen nach Tarifpost 10 Z IV durchführen;
+- 2. bei unmittelbaren elektronischen Abfragen die abfragende Person; die Information wird erst erteilt, wenn die Gebühr entrichtet ist.
 (3) Der Anspruch des Bundes auf die Gebühr wird mit der Abfrage begründet.
 
 ## Art. 1 § 27
@@ -364,16 +366,16 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 § 27. Zahlungspflichtig sind der Antragsteller sowie jede Person, deren Unterschrift beglaubigt oder deren Erklärung beurkundet wird.
 
 ## Art. 1 § 28
-<!-- {"label":"Art. 1 § 28","id":"NOR40167910","since":"2015-07-01","amended_by":"BGBl. I Nr. 19/2015"} -->
+<!-- {"label":"Art. 1 § 28","id":"NOR40248543","since":"2022-12-01","amended_by":"BGBl. I Nr. 186/2022"} -->
 
 **VI. Pauschalgebühren für sonstige Geschäfte des außerstreitigen Verfahrens**
 § 28. Zahlungspflichtig sind:
 - 1. bei Verfahren über die Abgeltung der Mitwirkung eines Ehegatten im Erwerb des anderen (§ 98 ABGB) derjenige, dem die Zahlung eines Abgeltungsbetrages auferlegt wird, wird der Antrag aber zur Gänze abgewiesen, der Antragsteller;
 - 2. bei Verfahren über die Aufteilung ehelichen Gebrauchsvermögens und ehelicher Ersparnisse (§§ 81 bis 98 Ehegesetz) beide Ehegatten;
 - 3. bei Einspruch des Gläubigers gegen die Vornahme eines Tausches von Grundstücken der Gläubiger und die Eigentümer der Liegenschaften;
-- 4. bei Ermittlung der Entschädigung in Enteignungs- und enteignungsähnlichen Fällen derjenige, zu dessen Gunsten die Enteignung oder der enteignungsähnliche Vorgang stattfindet;
-- 5. bei den in § 117 Abs. 4 bis 6 WRG 1959 geregelten Verfahren über den Kostenersatz nach § 31 Abs. 3 und 4 oder § 138 Abs. 3 und 4 WRG 1959 der Bund;
-(Anm.: Z 6 aufgehoben durch BGBl. I Nr. 68/2008)
+- 4. im Verfahren zur Überprüfung des Umtauschverhältnisses nach § 225c AktG oder der Barabfindung nach § 234b Abs. 5 AktG die übernehmende Gesellschaft, im Verfahren zur Überprüfung der Barabfindung nach § 6 GesAusG der Hauptgesellschafter;
+- 5. bei Ermittlung der Entschädigung in Enteignungs- und enteignungsähnlichen Fällen derjenige, zu dessen Gunsten die Enteignung oder der enteignungsähnliche Vorgang stattfindet;
+- 6. bei den in § 117 Abs. 4 bis 6 WRG 1959 geregelten Verfahren über den Kostenersatz nach § 31 Abs. 3 und 4 oder § 138 Abs. 3 und 4 WRG 1959 der Bund;
 - 7. bei Verfahren nach dem Privatstiftungsgesetz der Antragsteller, bei amtswegig eingeleiteten Verfahren derjenige, der die Amtshandlung veranlasst hat oder in dessen Interesse sie stattfindet;
 (Anm.: Z 8 aufgehoben durch BGBl. I Nr. 19/2015)
 - 9. bei Bestellung eines Kinderbeistands nach § 104a AußStrG jede Partei; den Minderjährigen trifft jedoch keine Gebührenpflicht;
@@ -422,7 +424,7 @@ gemäß BGBl. II Nr. 227/2026 ab 1.8.2026: 30 Euro)
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 350 000 Euro sind bei der Neufestsetzung der Gebühren – zusätzlich zu den Änderungen nach Abs. 1 – jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40245663","since":"2022-07-01","amended_by":"BGBl. I Nr. 124/2022"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40248544","since":"2022-12-01","amended_by":"BGBl. I Nr. 186/2022"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes.
@@ -677,67 +679,57 @@ Für solche Eintragungen fallen auch keine Gebühren nach lit. b Z 5 an.
 13. Die Übermittlungs- und Verrechnungsstellen können bei Abfragen nach Tarifpost 9 lit. e einen von der Bundesministerin für Justiz zu genehmigenden für die eigene Tätigkeit angemessenen Zuschlag in Rechnung stellen.
 14. Die Voraussetzungen zur Beauftragung als Übermittlungs- und Verrechnungsstelle für geeignete Rechtsträger legt die Bundesministerin für Justiz im Vertragsweg fest. Die Bundesrechenzentrum GmbH fungiert als Übermittlungs- und Verrechnungsstelle für die Körperschaften öffentlichen Rechts und hat die Gebühr nach Tarifpost 9 lit. e Z 17 auf Grund der Verrechnungsvorgabe der Bundesministerin für Justiz an den Bund zu entrichten.
 15. Auszüge aus dem Hauptbuch des Grundbuchs und aus dessen Hilfsverzeichnissen werden erst ausgefolgt, wenn die Gebühr hierfür beigebracht oder die Ermächtigung zum Gebühreneinzug erteilt ist.
-16. Die Grundbuchsdatenbank ist eine geschützte Datenbank im Sinn von § 76c Urheberrechtsgesetz. Der Bund ist im Sinn von § 76d Urheberrechtsgesetz Inhaber des Schutzrechtes an dieser Datenbank. Die Befugnis zur Grundbuchsabfrage nach Tarifpost 9 lit. e und die Entrichtung der Gebühren nach dieser Tarifpost berechtigen nicht zu Verwertungshandlungen, die dem Bund als Datenbankhersteller nach §§ 76c ff. Urheberrechtsgesetz vorbehalten sind.
+16. Bei unmittelbaren elektronischen Abfragen entfällt die Gebühr nach Tarifpost 9 lit. e Z 16.
 (Anm.: Z 17 aufgehoben durch BGBl. I Nr. 112/2011)
 | Tarifpost | Gegenstand | Höhe der Gebühren |
 | 10 | D. Firmenbuch- und Schiffsregistersachen |
 | I. Firmenbuch |
-| a) Eingabengebühren für Eingaben folgender Rechtsträger: |
-| 1. bei Einzelunternehmern | 19 Euro |
+| a) Gebühren für Eingaben, die auf eine Amtshandlung bei folgenden Rechtsträgern gerichtet sind: |
+| 1. bei Einzelunternehmen | 19 Euro |
 | 2. bei offenen Gesellschaften | 36 Euro |
 | 3. bei Kommanditgesellschaften | 36 Euro |
-| (Anm.: Z 4 und 5 aufgehoben durch BGBl. I Nr. 120/2005) |
-| 6. bei Aktiengesellschaften und Europäischen Gesellschaften (SE) | 162 Euro |
-| 7. bei Gesellschaften mit beschränkter Haftung | 36 Euro |
-| 8. bei Erwerbs- und Wirtschaftsgenossenschaften sowie Europäischen Genossenschaften (SCE) | 23 Euro |
-| 9. bei Versicherungsvereinen auf Gegenseitigkeit | 60 Euro |
-| 10. bei Sparkassen | 106 Euro |
-| 11. bei Privatstiftungen | 220 Euro |
-| 12. bei Europäischen wirtschaftlichen Interessenvereinigungen (EWIV) | 220 Euro |
-| 13. bei sonstigen Rechtsträgern gemäß § 2 Z 13 FBG | 81 Euro |
-| b) Eintragungsgebühren für Neueintragungen und Änderungen betreffend: |
-| 1. Firma | 9,40 Euro |
-| 2. Sitz; bei Zweigniederlassungen Ort der Niederlassung | 9,40 Euro |
-| 3. Geschäftsanschrift | 9,40 Euro |
-| 3a. Adresse der Internetseite eines Rechtsträgers | 9,40 Euro |
-| 3b. Umstand der Börsenotierung | 9,40 Euro |
-| 4. Kapital (auch Kapitalerhöhung und herabsetzung) | 171 Euro |
-| 5. Durchführung der Revision | 9,40 Euro |
-| 5a. Einreichung des Jahresabschlusses und des Konzernabschlusses | 22 Euro |
-| 6. Einbringung | 101 Euro |
-| 7. Vermögensübertragung | 101 Euro |
-| 8. Übernahme oder Übertragung von Betrieben/Teilbetrieben | 101 Euro |
-| 9. Umwandlung einer Kapitalgesellschaft gemäß UmwG | 400 Euro |
-| 10. Umwandlung einer Kapitalgesellschaft gemäß AktG 1965 und SEG sowie einer Genossenschaft nach dem SCEG | 228 Euro |
-| 11. Spaltung | 368 Euro |
-| 12. Realteilung einer Personengesellschaft | 205 Euro |
-| 13. Verschmelzung | 368 Euro |
-| 13a. Ausschluss von Minderheitsgesellschaftern | 368 Euro |
-| 14. Gesellschaftsvertrag (Erklärung über die Errichtung einer Gesellschaft mit beschränkter Haftung), Genossenschaftsvertrag und Gründungsvertrag einer Europäischen wirtschaftlichen Interessenvereinigung (EWIV) |
-| aa) bei Vorlage und Aufnahme des Gesellschaftsvertrags in die Urkundensammlung | 114 Euro |
-| bb) ohne Vorlage des Gesellschaftsvertrags (nur bei Personengesellschaften); | 22 Euro |
-| 15. Satzung, Stiftungs(zusatz)urkunde, Verlegungsplan, die beabsichtigte Verlegung des Sitzes einer Europäischen Gesellschaft (SE) oder einer Europäischen Genossenschaft (SCE) in einen anderen Mitgliedstaat, die beabsichtigte Verschmelzung durch Übertragung des Vermögens einer Gesellschaft auf eine Kapitalgesellschaft oder eine Europäische Gesellschaft (SE) mit Sitz im Ausland, die beabsichtigte Verschmelzung durch Übertragung des Vermögens einer Genossenschaft auf eine Europäische Genossenschaft (SCE) mit Sitz im Ausland und die Erfüllung der Gründungsbedingungen für die beabsichtigte Gründung einer Holding-SE | 171 Euro |
-| 16. Änderung der zu Z 14 und 15 genannten Urkunden | 54 Euro |
-| c) Eintragungsgebühren für Neueintragungen, Änderungen oder Löschungen folgender vertretungsberechtigter Personen und Funktionen: |
-| 1. Inhaber, Pächter | 31 Euro |
-| 2. persönlich haftender Gesellschafter | 45 Euro |
-| 3. Geschäftsführer | 31 Euro |
-| 4. Vorstand, ständiger Vertreter, Hauptbevollmächtigter, Verwaltungsrat und geschäftsführender Direktor einer Europäischen Gesellschaft (SE) oder einer Europäischen Genossenschaft (SCE) | 68 Euro |
-| 5. vertretungsbefugtes Organ | 68 Euro |
-| 6. Prokurist | 27 Euro |
-| 7. Geschäftsleiter | 9,40 Euro |
-| 8. Gesellschafter bei Gesellschaft mit beschränkter Haftung oder Aktionär einer Aktiengesellschaft | 22 Euro |
-| 9. Kommanditist, Mitglied bei Europäischer wirtschaftlicher Interessenvereinigung (EWIV) | 31 Euro |
-| 10. Aufsichtsratsmitglied | 54 Euro |
-| 11. Abwickler (Liquidator) | 68 Euro |
-| 12. Zugehörigkeit einer Genossenschaft zu einem Revisionsverband oder zu einer sonstigen Revisionseinrichtung oder Befreiung einer Genossenschaft von der Verbandspflicht; | 22 Euro |
-| 13. Genehmigungsvorbehalt und Vertreter der Verlassenschaft (§ 32 UGB). | 9,40 Euro |
+| 4. bei Aktiengesellschaften und Europäischen Gesellschaften (SE) | 100 Euro |
+| 5. bei Gesellschaften mit beschränkter Haftung | 36 Euro |
+| 6. bei Erwerbs- und Wirtschaftsgenossenschaften und Europäischen Genossenschaften (SCE) | 36 Euro |
+| 7. bei Versicherungsvereinen auf Gegenseitigkeit | 50 Euro |
+| 8. bei Sparkassen | 100 Euro |
+| 9. bei Privatstiftungen | 200 Euro |
+| 10. bei Europäischen wirtschaftlichen Interessenvereinigungen (EWIV) | 200 Euro |
+| 11. bei sonstigen Rechtsträgern gemäß § 2 Z 13 FBG | 100 Euro |
+| 12. bei Zweigniederlassungen von Gesellschaften gemäß Anhang I der Richtlinie (EU) 2017/1132 über bestimmte Aspekte des Gesellschaftsrechts (Gesellschaftsrechts-Richtlinie), ABl. Nr. L 169 vom 30.06.2017 S. 46, in der Fassung der Berichtigung ABl. Nr. L 20 vom 24.01.2020 S. 24, und bei Zweigniederlassungen von Rechtsträgern mit Sitz außerhalb eines EU-Mitgliedstaats | 100 Euro |
+| 13. bei Zweigniederlassungen von sonstigen Rechtsträgern mit Sitz in einem EU-Mitgliedstaat | 36 Euro |
+| b) Eintragungsgebühren für die Eintragung folgender Rechtsträger: |
+| 1. Einzelunternehmer | 60 Euro |
+| 2. offene Gesellschaften | 130 Euro |
+| 3. Kommanditgesellschaften | 130 Euro |
+| 4. Aktiengesellschaften und Europäische Gesellschaften (SE) | 600 Euro |
+| 5. Gesellschaften mit beschränkter Haftung | 365 Euro |
+| 6. Erwerbs- und Wirtschaftsgenossenschaften und Europäische Genossenschaften (SCE) | 400 Euro |
+| 7. Versicherungsvereine auf Gegenseitigkeit | 400 Euro |
+| 8. Sparkassen | 400 Euro |
+| 9. Privatstiftungen | 265 Euro |
+| 10. Europäische wirtschaftliche Interessenvereinigungen (EWIV) | 400 Euro |
+| 11. sonstige Rechtsträger gemäß § 2 Z 13 FBG | 400 Euro |
+| 12. Zweigniederlassungen von Gesellschaften gemäß Anhang I der Gesellschaftsrechts-Richtlinie und Zweigniederlassungen von Rechtsträgern mit Sitz außerhalb eines EU-Mitgliedstaats | 600 Euro |
+| 13. Zweigniederlassungen von sonstigen Rechtsträgern mit Sitz in einem EU-Mitgliedstaat | 365 Euro |
+| c) Eintragungsgebühren betreffend: |
+| 1. Änderungen beim Kapital (auch Kapitalerhöhung und herabsetzung) | 171 Euro |
+| 2. Vermögensübertragung | 101 Euro |
+| 3. Übernahme oder Übertragung von Betrieben/Teilbetrieben | 101 Euro |
+| 4. Umwandlung einer Kapitalgesellschaft gemäß UmwG | 101 Euro |
+| 5. Umwandlung einer Kapitalgesellschaft gemäß AktG und SEG sowie einer Genossenschaft nach dem SCEG | 368 Euro |
+| 6. Spaltung | 368 Euro |
+| 7. Verschmelzung | 368 Euro |
+| 8. Realteilung einer Personengesellschaft | 101 Euro |
+| 9. Ausschluss von Minderheitsgesellschaftern | 368 Euro |
+| 10. Sonstige Änderungen des Gesellschaftsvertrags (Erklärung über die Errichtung einer Gesellschaft mit beschränkter Haftung), des Genossenschaftsvertrags, des Gründungsvertrags einer Europäischen wirtschaftlichen Interessenvereinigung (EWIV), der Satzung oder der Stiftungs(zusatz)urkunde | 54 Euro |
+| 11. die beabsichtigte Verlegung des Sitzes in einen anderen Mitgliedstaat, die beabsichtigte Verschmelzung durch Übertragung des Vermögens einer Gesellschaft auf eine Kapitalgesellschaft mit Sitz im Ausland, die beabsichtigte Verschmelzung durch Übertragung des Vermögens einer Genossenschaft auf eine Europäische Genossenschaft (SCE) mit Sitz im Ausland und die Erfüllung der Gründungsbedingungen für die beabsichtigte Gründung einer Holding-SE | 171 Euro |
 | II. Schiffsregister |
 | a) Pauschalgebühren für Eintragungen zum Erwerb einer Schiffshypothek | 1,2 vH vom Wert des Rechtes |
 | b) Pauschalgebühren für sonstige Eintragungen | 68 Euro |
 | III. Firmenbuch- und Schiffsregisterauszüge, die einer Partei auf ihr Verlangen erteilt werden |
-| a) Auszüge aus dem Hauptbuch des Firmenbuchs | 15 Euro |
-| b) Jahresabschlüsse | 15 Euro |
+| a) Auszug aus dem Hauptbuch des Firmenbuchs | 15 Euro |
+| b) Unterlage der Rechnungslegung | 15 Euro |
 | c) Schiffsregisterauszüge (Ergänzungen; Abschriften) | für jede angefangene Seite 3,53 Euro |
 | IV. Firmenbuchabfragen |
 | a) Abfragen nach § 34 Abs. 1 Firmenbuchgesetz – FBG (Einzelabfragen) |
@@ -757,34 +749,32 @@ Für solche Eintragungen fallen auch keine Gebühren nach lit. b Z 5 an.
 | (Anm.: lit. b aufgehoben durch BGBl. I Nr. 156/2015) |
 **Anmerkungen**
 Zu Z I lit. a:
-1. Der Eingabengebühr nach Tarifpost 10 I lit. a unterliegen Anträge auf Eintragung in das Firmenbuch, sonstige verfahrenseinleitende Anträge auf Vornahme einer Amtshandlung des Firmenbuchgerichts, Einreichungen gemäß §§ 277 bis 281 UGB sowie Rechtsmittel in Firmenbuchsachen.
+1. Der Eingabengebühren nach Tarifpost 10 I lit. a unterliegen:
+  - a) Anträge auf Eintragung in das Firmenbuch;
+  - b) sonstige verfahrenseinleitende Anträge auf Vornahme einer Amtshandlung des Firmenbuchgerichts, die auf eine Eintragung in das Firmenbuch oder eine Bestellung oder Abberufung von gesetzlichen Vertretern, besonderen Vertretern und Aufsichtsratsmitgliedern, Prüfern, Stiftungskuratoren, Revisoren und Abwicklern (Liquidatoren) gerichtet sind;
+  - c) Einreichungen gemäß §§ 277 bis 281 UGB sowie
+  - d) Rechtsmittel in Firmenbuchsachen.
 1a. Wenn nicht die Eingabe und sämtliche Urkunden im elektronischen Rechtsverkehr übermittelt werden, erhöht sich die Eingabengebühr um 19 Euro.
 2. Die Eingabengebühr ist nur einmal zu entrichten; dies gilt auch dann, wenn die Eingabe mehrere Anträge enthält.
-3. Die Eingabengebühr bestimmt sich nach der bei Einbringung der Eingabe bestehenden Rechtsform des Rechtsträgers.
+3. Die Eingabenge
+bühr bestimmt sich nach der bei Einbringung der Eingabe bestehenden Rechtsform des Rechtsträgers; bei Anträgen zur erstmaligen Eintragung nach der beantragten Rechtsform des Rechtsträgers, dessen Eintragung begehrt wird.
 (Anm.: Z 3a aufgehoben durch BGBl. I Nr. 111/2010)
 4. Die Pflicht zur Entrichtung der Eingabengebühr wird vom Ausgang des Verfahrens nicht berührt; dies gilt auch dann, wenn die Eingabe zu keiner Eintragung im Firmenbuch geführt hat.
-5. Die Anregung auf Vornahme einer amtswegigen Löschung ist gebührenfrei.
+5. Eingaben des Revisionsverbands sind gebührenfrei.
 Zu Z I lit. b und c:
 6. Kosten, die durch Veröffentlichungen von Anzeigungen im Amtsblatt der Europäischen Gemeinschaften entstehen, sind vom Rechtsträger zu ersetzen.
-7. Die Eintragungsgebühr nach Tarifpost 10 I lit. b und c ist bei Zutreffen mehrerer dort angeführter Tatbestände für jede einzelne der Eintragungen zu entrichten.
-8. Bei Eintragungen mehrerer vertretungsberechtigter Personen und Funktionen ist für jede einzelne dieser Eintragungen die Eintragungsgebühr nach Tarifpost 10 I lit. c zu entrichten.
-9. Wird die Eintragung vertretungsberechtigter Personen und Funktionen geändert oder gelöscht, so ist in den Fällen, in denen gleichzeitig die Neueintragung vertretungsberechtigter Personen und Funktionen erfolgt (Wechsel bei den vertretungsberechtigten Personen und Funktionen), sowohl für die Änderung und Löschung als auch für die Neueintragung die Eintragungsgebühr nach Tarifpost 10 I lit. c zu entrichten.
-10. Die Eintragungsgebühr für die Neueintragung, Änderung oder Löschung vertretungsberechtigter Personen und Funktionen ist auch dann für jede einzelne dieser Eintragungen zu entrichten, wenn sich die Vertretungsbefugnis auf mehrere Personen gemeinsam bezieht (Kollektivvertretung) oder wenn Gegenstand der Eintragung eine Änderung im Vertretungsrecht (Änderung von Kollektivvertretung auf Einzelvertretung oder umgekehrt) ist.
-11. Die Eintragung von Namensänderungen ist von den Eintragungsgebühren befreit.
-12. Eintragungen in das Firmenbuch, die sich auf Änderungen der Höhe der Einlage eines Kommanditisten beziehen, unterliegen der Eintragungsgebühr nach Tarifpost 10 I lit. c Z 9; wird bei mehreren Kommanditisten die Höhe der Einlage geändert, so ist für jede Änderung die Gebühr zu entrichten.
-13. Ausländische Rechtsträger, die im Firmenbuch eingetragen werden, weil sie im Inland eine Zweigniederlassung errichten, unterliegen der Gebührenpflicht nach Tarifpost 10 I lit. b und c.
-14. Die Eintragung der Zweigniederlassung eines Rechtsträgers unterliegt der Gebührenpflicht nach Tarifpost 10 I lit. b.
-15. Im Fall der Löschung eines Rechtsträgers sind alle damit verbundenen Löschungen von den Eintragungsgebühren befreit.
-15a. Einreichungen gemäß §§ 277 bis 281 UGB, die mangels Überschreitens der Umsatzerlösgrenze in Papierform erfolgen dürften (§ 277 Abs. 6 zweiter Satz UGB), die aber dennoch im Weg des elektronischen Rechtsverkehrs spätestens sechs Monate nach dem Bilanzstichtag vorgenommen werden, sind von der Eintragungsgebühr nach Tarifpost 10 I lit. b Z 5a befreit; die Gebührenbefreiung ist unter ziffernmäßiger Angabe der Umsatzerlöse geltend zu machen.
-15b. Die Gebühren für die Eintragungen, die unmittelbar im Zusammenhang mit der Neugründung eines Betriebs anfallen, samt der damit im Zusammenhang stehenden Eingabengebühren, sind auch dann nicht zu erheben, wenn der amtliche Vordruck nach § 4 Abs. 1 und 3 NeuFöG bis spätestens 14 Tage nach dem Antrag auf Eintragung beim zuständigen Gericht einlangt und in diesem Antrag ausdrücklich die Gebührenbefreiung nach dem NeuFöG in Anspruch genommen und erklärt worden ist, dass der amtliche Vordruck innerhalb dieser Frist nachgereicht wird.
+7. Die Eintragungsgebühr nach Tarifpost 10 I lit. c ist bei Zutreffen mehrerer dort angeführter Tatbestände für jede einzelne der Eintragungen zu entrichten.
+8. Die Gebühren für die Eintragungen, die unmittelbar im Zusammenhang mit der Neugründung eines Betriebs anfallen, samt der damit im Zusammenhang stehenden Eingabengebühren, sind auch dann nicht zu erheben, wenn der amtliche Vordruck nach § 4 Abs. 1 und 3 NeuFöG bis spätestens 14 Tage nach dem Antrag auf Eintragung beim zuständigen Gericht einlangt und in diesem Antrag ausdrücklich die Gebührenbefreiung nach dem NeuFöG in Anspruch genommen und erklärt worden ist, dass der amtliche Vordruck innerhalb dieser Frist nachgereicht wird.
+9. Die Eintragungsgebühr nach Tarifpost 10 I lit. c Z 2 bis 8 ist auch bei mehrfacher Eintragung ins Firmenbuch nur einmal zu entrichten, und zwar jeweils vom übernehmenden Rechtsträger oder vom Rechtsnachfolger; liegen mehrere übernehmende Rechtsträger oder Rechtsnachfolger vor, so sind diese solidarisch zur Zahlung der Gebühr verpflichtet.
 Zu Z II:
-16. Anmerkung 7 zu Tarifpost 9 gilt sinngemäß, wenn Pfandrechte für dieselbe Forderung an mehreren Schiffen erworben werden.
+10. Anmerkung 7 zu Tarifpost 9 gilt sinngemäß, wenn Pfandrechte für dieselbe Forderung an mehreren Schiffen erworben werden. Als Eintragung nach Tarifpost 10 Z II lit. a gilt auch die Vormerkung einer Schiffshypothek.
+(Anm.: Z 16 aufgehoben durch Art. 7 Z 18, BGBl. I Nr. 186/2022)
 Zu Z III:
-17. Die Firmenbuchdatenbank ist eine geschützte Datenbank im Sinn von § 76c Urheberrechtsgesetz. Der Bund ist im Sinn von § 76d Urheberrechtsgesetz Inhaber des Schutzrechtes an dieser Datenbank. Die Befugnis zur Firmenbuchabfrage nach Tarifpost 10 Z IV und die Entrichtung der Gebühren nach dieser Tarifpost berechtigen nicht zu Verwertungshandlungen, die dem Bund als Datenbankhersteller nach §§ 76c ff. Urheberrechtsgesetz vorbehalten sind.
+(Anm.: Z 17 aufgehoben durch Art. 7 Z 15, BGBl. I Nr. 186/2022)
 (Anm.: Z 17a aufgehoben durch BGBl. I Nr. 59/2005)
 18. Soweit Firmenbuchauszüge aus dem händisch geführten Firmenbuch hergestellt werden, sind die Vorschriften für Schiffsregisterauszüge sinngemäß anzuwenden.
 19. Ergänzungen, die einem bereits ausgefertigten Schiffsregisterauszug fortsetzungsweise beigesetzt werden, unterliegen der Gebühr nach Tarifpost 10 III; die Gebühr ist auch dann zu entrichten, wenn die Ergänzung ohne Verwendung einer weiteren Seite auf der zur Ausfertigung des ursprünglichen Schiffsregisterauszuges verwendeten Seite niedergeschrieben wird.
-20. Auszüge aus dem Hauptbuch des Firmenbuchs, Jahresabschlüsse und Schiffsregisterauszüge (Ergänzungen, Abschriften) werden erst ausgefolgt, wenn die Gebühr hierfür beigebracht oder die Ermächtigung zum Gebühreneinzug erteilt ist.
+20. Auszüge aus dem Hauptbuch des Firmenbuchs, Unterlagen der Rechnungslegung und Schiffsregisterauszüge (Ergänzungen, Abschriften) werden erst ausgefolgt, wenn die Gebühr hierfür beigebracht oder die Ermächtigung zum Gebühreneinzug erteilt ist.
 Zu Z IV:
 21. Abfragen des Bundes, der Länder und der Gemeinden zum Amtsgebrauch sowie sonstiger Körperschaften öffentlichen Rechts zur Erfüllung ihrer Aufgaben im Wege der Bundesrechenzentrum GmbH nach Z 1 bis 17 sind von Abfragegebühren befreit, sofern keine Weitergabe an Dritte erfolgt.
 22. Die Übermittlungs- und Verrechnungsstellen können bei Abfragen nach Tarifpost 10 Z IV einen von der Bundesministerin für Justiz zu genehmigenden für die eigene Tätigkeit angemessenen Zuschlag in Rechnung stellen.
@@ -840,10 +830,10 @@ Zu Z IV:
 | 5. Einspruch des Gläubigers gegen die Vornahme eines Tausches von Grundstücken (§ 11 LiegTeilG), | 87 Euro |
 | 6. Einräumung eines Notwegs, | 87 Euro |
 | 7. Gesuche zwecks Erlags bei der Verwahrungsabteilung; | 87 Euro |
-| d) | (Anm.: Z 1 aufgehoben durch BGBl. I Nr. 68/2008) |
-| 2. Ermittlung der Entschädigung in Enteignungs- und enteignungsähnlichen Fällen, | vom rechtskräftig ermittelten oder verglichenen Entschädigungsbetrag | 1,5 vH |
-| 3. Verfahren über den Kostenersatz nach § 31 Abs. 3 und 4 oder § 138 Abs. 3 und 4 WRG 1959 (§ 117 Abs. 4 bis 6 WRG 1959), | vom rechtskräftig ermittelten oder verglichenen Ersatzbetrag | 1,5 vH |
-| 4. Verfahren vor dem Handelsgericht Wien gemäß § 20 des Wertpapierbereinigungsgesetzes; | vom Nennbetrag des Wertpapiers | 1,5 vH |
+| d) | 1. Verfahren zur Überprüfung des Umtauschverhältnisses nach § 225c AktG oder der Barabfindung nach § 234b Abs. 5 AktG oder nach § 6 GesAusG | vom rechtskräftig ermittelten oder verglichenen Gesamtwert der Zuzahlungen oder der an Stelle der Zuzahlungen zu leistenden Aktien oder der höheren Barabfindung | 1,5 vH, mindestens jedoch 10 000 Euro und höchstens 450 000 Euro |
+| 2. Ermittlung der Entschädigung in Enteignungs- und enteignungsähnlichen Fällen, | vom rechtskräftig ermittelten oder verglichenen Entschädigungsbetrag | 1,5 vH, höchstens jedoch 450 000 Euro |
+| 3. Verfahren über den Kostenersatz nach § 31 Abs. 3 und 4 oder § 138 Abs. 3 und 4 WRG 1959 (§ 117 Abs. 4 bis 6 WRG 1959), | vom rechtskräftig ermittelten oder verglichenen Ersatzbetrag | 1,5 vH, höchstens jedoch 450 000 Euro |
+| 4. Verfahren vor dem Handelsgericht Wien gemäß § 20 des Wertpapierbereinigungsgesetzes; | vom Nennbetrag des Wertpapiers | 1,5 vH, höchstens jedoch 450 000 Euro |
 | e) Verfahren nach dem Privatstiftungsgesetz; | 472 Euro |
 | f) Verfahren zur gerichtlichen Bestellung eines Schiedsrichters (§ 587 oder 591 ZPO), über die Ablehnung eines Schiedsrichters (§ 589 Abs. 3 ZPO) und über die Beendigung des Amtes eines Schiedsrichters (§ 590 ZPO) 1. vor dem Gerichtshof erster Instanz 2. vor dem Obersten Gerichtshof | 472 Euro 2 365 Euro |
 | (Anm.: lit. g aufgehoben durch BGBl. I Nr. 19/2015) |
@@ -861,9 +851,9 @@ Zu Z IV:
 3. Für die Vereinbarung nach § 55a Abs. 2 EheG ist – unabhängig davon, ob sie dem Gericht unterbreitet oder vor Gericht geschlossen wurde – neben der Gebühr nach Tarifpost 12 lit. a Z 2 eine weitere Pauschalgebühr von 312 Euro zu entrichten. Ist Gegenstand der Vereinbarung die Übertragung des Eigentums an einer unbeweglichen Sache oder die Begründung sonstiger bücherlicher Rechte, so beträgt die Pauschalgebühr 468 Euro.
 3a. Verfahren über die Scheidung einer Ehe nach § 55a EheG und Vereinbarungen nach § 55a Abs. 2 EheG sind auf Antrag für diejenige Partei gebührenfrei, deren Vermögen den Wert von 4 944 Euro und deren jährliche Einkünfte 14 834 Euro nicht übersteigen.
 3b. Für sonstige Vereinbarungen in einem außerstreitigen Verfahren, deren Gegenstand bei selbständiger Geltendmachung einem anderen außerstreitigen Verfahren zuzuordnen wäre, ist zusätzlich die für das andere außerstreitige Verfahren vorgesehene Pauschal- oder gegebenenfalls Vergleichsgebühr zu entrichten; die für das Außerstreitverfahren, in dem die Vereinbarung geschlossen wurde, entrichtete oder zu entrichtende Pauschalgebühr ist dabei nicht einzurechnen. Dies gilt sinngemäß auch, wenn die Vereinbarung in einem streitigen Verfahren oder als prätorischer Vergleich geschlossen wird.
-4. Wird eine der in Tarifpost 12 lit. d angeführten Amtshandlungen nicht bis zum Ende durchgeführt, so ist eine Gebühr von 143 Euro zu entrichten.
-5. Mit der Pauschalgebühr nach Tarifpost 12 lit. e sind Eintragungsgebühren nach Tarifpost 10 nicht abgegolten.
-6. Wird in den in der Tarifpost 12 lit. d Z 2 bis 4 genannten Verfahren ein Rekurs gegen die Entscheidung über den Gegenstand des Verfahrens erhoben, so erhöht sich die Gebühr um einen Promillepunkt auf 1,6 vH; wird gegen die Rekursentscheidung ein Revisionsrekurs erhoben, erhöht sich die Gebühr um zwei Promillepunkte auf 1,7 vH. Wird kein Entschädigungs- oder Ersatzbetrag rechtkräftig ermittelt oder verglichen, so ist die Gebühr nach Anmerkung 4 zu entrichten; diese erhöht sich nach Rekurserhebung auf 157 Euro und nach Revisionsrekurserhebung auf 191 Euro
+4. Betrifft ein Verfahren nach lit. d Z 1 eine börsenotierte Gesellschaft, so beträgt die Mindestgebühr 20 000 Euro. Die Mindestgebühr ist in Verfahren nach lit. d Z 1 auch zu entrichten, wenn kein Abfindungs-, Entschädigungs- oder Ersatzbetrag rechtskräftig ermittelt oder verglichen wird. In Verfahren nach lit. d Z 2 bis 4 ist diesfalls eine Gebühr von 143 Euro zu entrichten.
+5. Mit der Pauschalgebühr nach Tarifpost 12 lit. e sind Eintragungsgebühren nach Tarifpost 10 nicht abgegolten. Erfolgt die Bestellung oder Abberufung von gesetzlichen Vertretern, besonderen Vertretern und Aufsichtsratsmitgliedern, Stiftungsprüfern, Stiftungskuratoren und Abwicklern (Liquidatoren) von Amts wegen, so ist anstelle der Eingabengebühr nach Tarifpost 10 die Gebühr nach Tarifpost 12 lit. e zu entrichten.
+6. Wird in den in lit. d genannten Verfahren ein Rekurs gegen die Entscheidung über den Gegenstand des Verfahrens erhoben, so erhöht sich die Gebühr um einen Promillepunkt auf 1,6 vH und die Höchstgebühr auf 480 000 Euro; wird gegen die Rekursentscheidung ein Revisionsrekurs erhoben, erhöht sich die Gebühr um zwei Promillepunkte auf 1,7 vH und die Höchstgebühr auf 510 000 Euro. Die Mindestgebühr nach lit. d Z 1 bzw. Anmerkung 4 Satz 1 erhöht sich bei Erhebung eines Rekurses auf 11 000 Euro bzw. 22 000 Euro und bei Erhebung eines Revisionsrekurses auf 12 000 Euro bzw. 24 000 Euro. Die Gebühren nach Anmerkung 4 dritter Satz erhöhen sich bei Erhebung eines Rekurses auf 157 Euro und bei Erhebung eines Revisionsrekurses auf 191 Euro.
 (Anm.: Z 7 aufgehoben durch BGBl. I Nr. 19/2015)
 8. Die Pflicht zur Entrichtung der Pauschalgebühr nach Tarifpost 12 lit. h wird dadurch nicht berührt, dass die Entscheidung über die Bestellung des Kinderbeistands mit einem Rechtsmittel angefochten ist. Wird die Bestellung eines Kinderbeistands aufgrund eines Rechtsmittels aufgehoben oder stellt sich heraus, dass die Tätigkeit der Familiengerichtshilfe als Besuchsmittler früher geendet hat, so ist die zuviel entrichtete Gebühr rückzuerstatten.
 (Anm.: Z 9 aufgehoben durch BGBl. I Nr. 19/2015)
@@ -876,7 +866,7 @@ Zu Z IV:
   - e) Verfahren über die Regelung der Obsorge und der persönlichen Kontakte (§§ 104 ff AußStrG),
   - f) Verfahren nach dem Haager Kindesentführungsübereinkommen (§§ 111a ff AußStrG),
   - g) Erwachsenenschutzverfahren (§§ 116a ff AußStrG),
-  - k) Verfahren über die Erklärung der Ehemündigkeit nach § 1 Abs. 2 EheG.
+  - h) Verfahren über die Erklärung der Ehemündigkeit nach § 1 Abs. 2 EheG.
 **IVa. Rechtsmittel betreffend sonstige Geschäfte des außerstreitigen Verfahrens**
 | Tarifpost | Gegenstand | Höhe der Gebühren |
 | 12a | Pauschalgebühren für Rechtsmittelverfahren in sonstigen Geschäften des außerstreitigen Verfahrens mit Ausnahme der Verfahren nach Tarifpost 12 lit. d |
