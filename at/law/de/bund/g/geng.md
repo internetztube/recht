@@ -345,9 +345,9 @@ Zur Beschlußfähigkeit der Generalversammlung ist, insoferne der Genossenschaft
 (4) Beschlüsse auf eine Erhöhung der Haftung oder der Geschäftsanteile haben gegen Mitglieder, die bei der Generalversammlung weder anwesend noch vertreten waren oder die gegen den Beschluß gestimmt und noch vor Schluß der Generalversammlung dagegen Widerspruch zu Protokoll erklärt haben, keine rechtliche Wirkung, wenn sie spätestens am vierzehnten Tage nach der Eintragung des Beschlusses in das Protokollbuch die Mitgliedschaft kündigen und gemäß dieser Kündigung ausscheiden.
 
 ## § 33a
-<!-- {"label":"§ 33a","id":"NOR12019895","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 33a","id":"NOR40248536","since":"2022-12-01","amended_by":"BGBl. I Nr. 186/2022"} -->
 
-§ 33a. (1) Die Herabsetzung der Haftung oder der Geschäftsanteile ist nur innerhalb der gesetzlichen Grenzen (§ 2, Absatz 3, und § 76) und nur nach Durchführung eines Aufgebotsverfahrens zulässig. Der Generalversammlungsbeschluß ist vom Vorstande zur Anmerkung im Firmenbuch beim Handelsgericht anzumelden und von diesem mit dem Beifügen bekanntzumachen, daß die Genossenschaft allen Gläubigern für Forderungen, die am Tage der Veröffentlichung dieser Bekanntmachung bestehen, auf Verlangen Befriedigung oder Sicherstellung zu leisten bereit ist und daß Gläubiger, die sich nicht binnen drei Monaten nach dem bezeichneten Tage bei der Genossenschaft melden, als zustimmend erachtet würden. Bekannten Gläubigern hat die Genossenschaft diese Mitteilung unmittelbar zu machen.
+§ 33a. (1) Die Herabsetzung der Haftung oder der Geschäftsanteile ist nur innerhalb der gesetzlichen Grenzen (§ 2, Absatz 3, und § 76) und nur nach Durchführung eines Aufgebotsverfahrens zulässig. Der Generalversammlungsbeschluß ist vom Vorstande zur Anmerkung im Firmenbuch beim Handelsgericht anzumelden und von diesem mit dem Beifügen zu veröffentlichen, daß die Genossenschaft allen Gläubigern für Forderungen, die am Tage dieser Veröffentlichung bestehen, auf Verlangen Befriedigung oder Sicherstellung zu leisten bereit ist und daß Gläubiger, die sich nicht binnen drei Monaten nach dem bezeichneten Tage bei der Genossenschaft melden, als zustimmend erachtet würden. Bekannten Gläubigern hat die Genossenschaft diese Mitteilung unmittelbar zu machen.
 (2) Die Statutenänderung ist nach Ablauf der Anmeldungsfrist von sämtlichen Vorstandsmitgliedern zur Eintragung im Firmenbuch anzumelden. Mit der Anmeldung ist der Nachweis, daß die Gläubiger, die sich gemeldet haben, befriedigt oder sichergestellt sind, und die Erklärung beizubringen, daß sämtlichen bekannten Gläubigern die Mitteilung nach Absatz 1 gemacht worden ist und daß andere Gläubiger sich innerhalb der Frist nicht gemeldet haben. Ist der Nachweis oder die Erklärung falsch, so haften die Vorstandsmitglieder, denen dabei eine Außerachtlassung ihrer Obliegenheiten zur Last fällt, den Gläubigern, bezüglich deren eine falsche Angabe gemacht wurde, für den verursachten Schaden zur ungeteilten Hand.
 
 ## § 34
@@ -377,11 +377,11 @@ Die Genossenschaft wird aufgelöst:
 (Anm.: Z 4 aufgehoben durch BGBl. I Nr. 104/2006)
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12019902","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 40","id":"NOR40248537","since":"2022-12-01","amended_by":"BGBl. I Nr. 186/2022"} -->
 
 **§. 40.**
-(1) Die Auflösung der Genossenschaft muß, wenn sie nicht eine Folge des eröffneten Concurses oder nicht von der Verwaltungsbehörde verfügt ist, durch den Vorstand zur Eintragung in das Firmenbuch angemeldet und durch die für die Bekanntmachung solcher Eintragungen bestimmten Blätter verlautbart werden.
-(2) Durch diese Bekanntmachung müssen die Gläubiger zugleich aufgefordert werden, sich bei der Genossenschaft zu melden.
+(1) Die Auflösung der Genossenschaft muß, wenn sie nicht eine Folge des eröffneten Concurses oder nicht von der Verwaltungsbehörde verfügt ist, durch den Vorstand zur Eintragung in das Firmenbuch angemeldet werden.
+(2) In der Veröffentlichung der Eintragung der Auflösung sind die Gläubiger zugleich aufzufordern, sich bei der Genossenschaft zu melden.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR12019903","since":"1873-07-01"} -->
@@ -545,10 +545,10 @@ Jedes Mitglied einer mit beschränkter Haftung errichteten Genossenschaft haftet
 Die Bestimmungen der §§. 78 und 79 haben auch in Beziehung auf die Fortdauer der Haftung des Genossenschafters aus gekündigten Geschäftsantheilen (§. 77, Absatz 2) und in Beziehung auf deren Rückzahlung zur Anwendung zu kommen.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR12019943","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
+<!-- {"label":"§ 81","id":"NOR40248538","since":"2022-12-01","amended_by":"BGBl. I Nr. 186/2022"} -->
 
 **§. 81.**
-(1) Im Falle der Auflösung der Genossenschaft darf die Zurückzahlung der eingezahlten Geschäftsantheile, sowie die Vertheilung des Ueberschusses an die Genossenschafter (§. 48, Z 2 und 3) nicht eher stattfinden, als nach Ablauf eines Jahres, von dem Tage an gerechnet, an welchem die Bekanntmachung in den hiezu bestimmten öffentlichen Blättern (§. 40) zum dritten Male erfolgt ist.
+(1) Im Falle der Auflösung der Genossenschaft darf die Zurückzahlung der eingezahlten Geschäftsantheile, sowie die Vertheilung des Ueberschusses an die Genossenschafter (§. 48, Z 2 und 3) nicht eher stattfinden, als nach Ablauf eines Jahres ab dem Tag der Eintragung der Auflösung (§ 40).
 (2) Diese Bestimmung hat auch für jene Geschäftsantheile zu gelten, welche zur Zeit des Auflösungsbeschlusses bereits gekündigt waren.
 
 ## § 82
