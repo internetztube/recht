@@ -215,12 +215,18 @@ bei eingetragenen Personengesellschaften außerdem:
 § 20. (1) Der Beschluss des Gerichts über die Eintragung hat auch deren Wortlaut zu enthalten. Eine Begründung kann auch dann unterbleiben, wenn keine der nach § 18 zu verständigenden Personen der Eintragung Einwendungen entgegengesetzt hat. Der Beschluss ist sofort zu vollziehen, außer es wird im Beschluss der Vollzug erst nach Rechtskraft ausdrücklich angeordnet.
 (2) Der Beschluß des Rechtsmittelgerichts, mit dem eine Eintragung rechtskräftig geändert oder aufgehoben wird, ist vom Gericht erster Instanz zu vollziehen.
 
+## § 20a
+<!-- {"label":"§ 20a","id":"NOR40248521","since":"2022-12-01","amended_by":"BGBl. I Nr. 186/2022"} -->
+
+**Eintragung von neuen Rechtsträgern und inländischen Zweigniederlassungen von EURechtsträgern**
+§ 20a. Über Anmeldungen betreffend die erstmalige Eintragung eines Rechtsträgers, sofern es sich nicht um eine Umgründung handelt, und über Anmeldungen der inländischen Zweigniederlassung eines ausländischen Rechtsträgers mit Sitz in einem EUMitgliedstaat ist ehestmöglich zu entscheiden. Kann die Entscheidung in diesen Fällen nicht innerhalb von fünf Arbeitstagen nach dem Einlangen der Anmeldung bei Gericht getroffen werden, so ist dies dem Antragsteller unverzüglich mitzuteilen. Die Mitteilung, in der auch der Grund für die Verzögerung anzugeben ist, kann nach Maßgabe der technischen Möglichkeiten automationsunterstützt erstellt werden.
+
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40070263","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 21","id":"NOR40248514","since":"2022-12-01","amended_by":"BGBl. I Nr. 186/2022"} -->
 
 **Zustellungen**
 § 21. (1) Der Beschluß über die Eintragung ist dem Antragsteller, der zuständigen gesetzlichen Interessenvertretung, bei Eintragungen von Erwerbs- und Wirtschaftsgenossenschaften dem zuständigen gesetzlichen Revisionsverband und dem Betroffenen zuzustellen.
-(2) Für Parteien, denen der Beschluss über die Eintragung nicht nach Abs. 1 zuzustellen ist, treten die Folgen der Zustellung mit der öffentlichen Bekanntmachung ein.
+(2) Für Parteien, denen der Beschluss über die Eintragung nicht nach Abs. 1 zuzustellen ist, treten die Folgen der Zustellung mit der Eintragung ein.
 (3) Misslingt eine Zustellung an der für Zustellungen maßgeblichen Geschäftsanschrift (§ 3 Z 4), weil dort keine Abgabestelle besteht und eine andere nicht festgestellt werden kann, so ist zunächst die Zustellung an den dem Gericht bekannten Privatanschriften des Unternehmers bzw. der Mitglieder des vertretungsbefugten Organs der sonstigen Rechtsträger und eines Prokuristen zu versuchen. Bleibt dies gleichfalls erfolglos, so kann diese Zustellung wie alle weiteren Zustellungen durch Aufnahme in die Ediktsdatei (im Sinn des § 25 Zustellgesetz) erfolgen; hierauf ist in der öffentlichen Bekanntmachung hinzuweisen. Die Zustellung gilt als bewirkt, wenn zwei Wochen seit Aufnahme in die Ediktsdatei verstrichen sind. Das Gericht hat den Umstand, dass eine für Zustellungen maßgebliche Geschäftsanschrift unbekannt ist, von Amts wegen in das Firmenbuch einzutragen (§ 3 Z 4a).
 (4) Bekanntmachungen nach Abs. 3 sind ein Jahr lang abfragbar zu halten.
 (5) Sonstige gesetzliche Zustellungsanordnungen bleiben unberührt.
@@ -264,11 +270,11 @@ bei eingetragenen Personengesellschaften außerdem:
 § 25. Entspricht eine am 1. Jänner 2016 im Firmenbuch aktuell eingetragene Schreibweise mangels Verwendung diakritischer Zeichen nicht der tatsächlichen Schreibweise, so ist die Schreibweise auf Antrag zu berichtigen. Solche Anträge sowie Anträge auf Änderung der Firma, die ausschließlich die Aufnahme diakritischer Zeichen zur Anpassung an eine tatsächliche Schreibweise betreffen, können als vereinfachte Anmeldungen im Sinn des § 11 erfolgen und sind von Gerichtsgebühren befreit, wenn sie bis zum 31. Dezember 2018 gestellt werden, keine anderen Anträge enthalten und auf die Inanspruchnahme der Gebührenbefreiung nach dieser Bestimmung hingewiesen wird.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12035652","since":"1991-01-01"} -->
+<!-- {"label":"§ 26","id":"NOR40248515","since":"2022-12-01","amended_by":"BGBl. I Nr. 186/2022"} -->
 
 **Berichtigungen**
 § 26. (1) Schreibfehler und andere offenbare Unrichtigkeiten einer Eintragung sind auf Antrag oder von Amts wegen zu berichtigen.
-(2) Eine öffentliche Bekanntmachung kann unterbleiben, wenn die Berichtigung einen offensichtlich unwesentlichen Punkt der Eintragung betrifft.
+(2) Eine Veröffentlichung kann unterbleiben, wenn die Berichtigung einen offensichtlich unwesentlichen Punkt der Eintragung betrifft.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR12035653","since":"1991-01-01"} -->
@@ -310,7 +316,7 @@ bei eingetragenen Personengesellschaften außerdem:
 (2) Nach dem Vollzug dürfen Eingabefehler nur noch im Verfahren nach § 26 berichtigt werden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40192668","since":"2017-06-01","amended_by":"BGBl. I Nr. 60/2017"} -->
+<!-- {"label":"§ 33","id":"NOR40248516","since":"2022-12-01","amended_by":"BGBl. I Nr. 186/2022"} -->
 
 **Auszüge und Einsichtnahme bei Gericht**
 § 33. (1) Die Einsicht in das Hauptbuch (§ 9 UGB) ist durch Ausdrucke (Firmenbuchauszüge) zu gewähren.
@@ -318,15 +324,24 @@ bei eingetragenen Personengesellschaften außerdem:
 (2a) Auf Verlangen hat das Gericht kurze Mitteilungen über die in die Urkundensammlung aufgenommenen Urkunden mündlich zu erteilen; statt dessen kann eine dementsprechende Einsicht in die Urkundensammlung mit Hilfe geeigneter technischer Vorrichtungen gewährt werden.
 (3) Auszüge aus dem Firmenbuch sind von jedem in § 120 JN genannten Gerichtshof, nach Maßgabe der technischen Möglichkeiten auch von den Bezirksgerichten zu gewähren.
 (4) Gelöschte Eintragungen werden nur auf besonderen Antrag in den Auszug aufgenommen.
-(5) Im Firmenbuchauszug ist auch die OeNB-Identnummer wiederzugeben.
+(5) Im Firmenbuchauszug sind auch die einheitliche Europäische Kennung (§ 37 Abs. 2) und die OeNB-Identnummer wiederzugeben.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40245828","since":"2022-07-28","amended_by":"BGBl. I Nr. 116/2022"} -->
+<!-- {"label":"§ 34","id":"NOR40248517","since":"2022-12-01","amended_by":"BGBl. I Nr. 186/2022"} -->
 
 **Firmenbuchabfrage**
 § 34. (1) Nach Maßgabe der technischen und personellen Möglichkeiten ist jedermann zur Einzelabfrage aus dem Firmenbuch mittels automationsunterstützter Datenübermittlung befugt.
 (1a) Elektronische Auszüge aus der Datenbank des Firmenbuchs sind zu beglaubigen. Der Beglaubigungsvermerk besteht darin, dass mit der elektronischen Signatur der Justiz (§ 89c Abs. 3 GOG) bestätigt wird, dass die Urkunde mit den in der Firmenbuchdatenbank gespeicherten Daten übereinstimmt.
-(1b) Für die Einzelabfrage ist auch ein Teilauszug (Kurzinformation) anzubieten, der neben der Firmenbuchnummer die Firma, die Rechtsform, den Sitz, den Registerstaat und die Geschäftsanschrift des Rechtsträgers enthält.
+(1b) Für die Einzelabfrage ist auch eine kostenlose Kurzinformation anzubieten, die folgende Angaben über den Rechtsträger enthält:
+- 1. Firma (§ 3 Abs. 1 Z 2) und Rechtsform (§ 3 Abs. 1 Z 3);
+- 2. Sitz und Geschäftsanschrift (§ 3 Abs. 1 Z 4) sowie Registerstaat;
+- 3. Firmenbuchnummer (§ 3 Abs. 1 Z 1) und einheitliche Europäische Kennung (§ 37 Abs. 2);
+- 4. Adresse der Internetseite (§ 3 Abs. 3 oder § 5 Z 4b), falls vorhanden;
+- 5. gegebenenfalls Eintragungen im Insolvenzverfahren (§ 3 Abs. 1 Z 14) sowie sonstige Eintragungen betreffend die Auflösung oder Abwicklung;
+- 6. Geschäftszweig (§ 3 Abs. 1 Z 5);
+- 7. Name und Geburtsdatum des Einzelunternehmers oder der vertretungsbefugten Personen sowie Beginn und Art ihrer Vertretungsbefugnis (§ 3 Abs. 1 Z 8);
+- 8. gegebenenfalls Name und Geburtsdatum der Abwickler (Liquidatoren) sowie Beginn und Art ihrer Vertretungsbefugnis (§ 3 Abs. 1 Z 12);
+- 9. Zweigniederlassungen (§ 3 Abs. 1 Z 6), falls vorhanden.
 (2) Firmenbuchabfragen, die sich auf den gesamten Datenbestand des Firmenbuchs, auf Veränderungen desselben oder auf beides beziehen, können vom Bundesminister für Justiz nach den Bestimmungen des Informationsweiterverwendungsgesetzes 2022 (IWG 2022), BGBl. I Nr. 116/2022 in der jeweils geltenden Fassung, lizenziert werden; die Lizenz darf in Ansehung personenbezogener Daten nur eine Verwendung im Zusammenhang mit den Zwecken des Firmenbuchs erlauben.
 
 ## § 35
@@ -343,11 +358,12 @@ bei eingetragenen Personengesellschaften außerdem:
 (2) Notare haben in ihrer Amtskanzlei die technischen Voraussetzungen zur elektronischen Weiterleitung von Anmeldungen zur Eintragung in das Firmenbuch zu schaffen und sind gegenüber jedermann zur Entgegennahme schriftlicher Anmeldungen an Stelle des Gerichts und zur Weiterleitung der Anmeldungen verpflichtet. Der Bundesminister für Justiz hat nach Anhörung der Österreichischen Notariatskammer unter Bedachtnahme auf die technischen Möglichkeiten des Firmenbuchs und die technischen Möglichkeiten der notariellen Amtsstellen sowie die Erfordernisse einer geordneten Rechtspflege mit Verordnung den Zeitpunkt festzusetzen, bis zu dem die technischen Voraussetzungen für die Weiterleitung von Anmeldungen zur Eintragung in das Firmenbuch geschaffen werden müssen, sowie die näheren Umstände der Entgegennahme und Weiterleitung zu regeln.
 
 ## § 35b
-<!-- {"label":"§ 35b","id":"NOR40078465","since":"2007-01-01","amended_by":"BGBl. I Nr. 103/2006"} -->
+<!-- {"label":"§ 35b","id":"NOR40248518","since":"2022-12-01","amended_by":"BGBl. I Nr. 186/2022"} -->
 
 **Elektronische Einbringung von Eingaben**
 § 35b. (1) Eingaben im Firmenbuchverfahren können im Sinn der §§ 89a ff GOG bei Gericht elektronisch eingebracht werden, sofern sie und allfällige Beilagen nach Umfang und Struktur dafür geeignet sind.
 (2) Die nähere Vorgangsweise bei diesen elektronischen Anbringen, insbesondere die Sicherung der Identität der Einbringer und die Art und Weise, wie Beilagen vorzulegen sind, sowie die zulässigen elektronischen Formate sind in der Verordnung des Bundesministers für Justiz über den Elektronischen Rechtsverkehr (§ 89 Abs. 2 GOG) festzulegen.
+(3) Ein elektronisches Identifizierungsmittel, das von einem anderen EU-Mitgliedstaat ausgestellt wurde und für die Zwecke der grenzüberschreitenden Authentifizierung nach Art. 6 der Verordnung (EU) Nr. 910/2014 über elektronische Identifizierung und Vertrauensdienste für elektronische Transaktionen im Binnenmarkt, ABl. Nr. L 257 vom 28.08.2014 S. 73, in der Fassung der Berichtigung ABl. Nr. L 155 vom 14.06.2016 S. 44, anerkannt wird, kann für die elektronische Einbringung im Firmenbuchverfahren nicht verwendet werden, wenn das Sicherheitsniveau dieses Identifizierungsmittels nicht den in Art. 6 Abs. 1 der genannten Verordnung festgelegten Anforderungen entspricht.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12035662","since":"1991-01-01"} -->
@@ -356,17 +372,21 @@ bei eingetragenen Personengesellschaften außerdem:
 § 36. Für die Abfrage aus dem Firmenbuch können zur Sicherung des ordnungsgemäßen Betriebs Auflagen erteilt werden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40192674","since":"2017-06-01","amended_by":"BGBl. I Nr. 60/2017"} -->
+<!-- {"label":"§ 37","id":"NOR40248519","since":"2022-12-01","amended_by":"BGBl. I Nr. 186/2022"} -->
 
 **Europäisches System der Registervernetzung**
-§ 37. (1) Eintragungen im Hauptbuch und in die Urkundensammlung aufgenommene Urkunden werden nach Maßgabe des Abs. 4 erster Satz auch über das Europäische Justizportal zugänglich gemacht. Zu diesem Zweck wird der Inhalt der Datenbank des Firmenbuchs (§ 29) insoweit an die zentrale Europäische Plattform nach Art. 4a Abs. 1 der Richtlinie 2009/101/EG zur Koordinierung der Schutzbestimmungen, die in den Mitgliedstaaten den Gesellschaften im Sinne des Artikels 48 Absatz 2 des Vertrags im Interesse der Gesellschafter sowie Dritter vorgeschrieben sind, um diese Bestimmungen gleichwertig zu gestalten, ABl. Nr. L 258 vom 01.10.2009 S. 11, zuletzt geändert durch die Richtlinie 2013/24/EU, ABl. Nr. L 158 vom 10.06.2013 S. 365, übermittelt, als dies für die Eröffnung eines Zugangs zu den authentischen Firmenbuchdaten über den Suchdienst des Europäischen Justizportals erforderlich ist.
+§ 37. (1) Eintragungen im Hauptbuch und in die Urkundensammlung aufgenommene Urkunden werden nach Maßgabe des Abs. 4 erster Satz auch über das Europäische Justizportal zugänglich gemacht. Zu diesem Zweck wird der Inhalt der Datenbank des Firmenbuchs (§ 29) insoweit an die zentrale Europäische Plattform nach Art. 22 Abs. 1 der Richtlinie (EU) 2017/1132 über bestimmte Aspekte des Gesellschaftsrechts, ABl. Nr. L 169 vom 30.06.2017 S. 46, in der Fassung der Berichtigung ABl. Nr. L 20 vom 24.01.2020 S. 24,, übermittelt, als dies für die Eröffnung eines Zugangs zu den authentischen Firmenbuchdaten über den Suchdienst des Europäischen Justizportals erforderlich ist.
 (2) Den im Firmenbuch eingetragenen inländischen Rechtsträgern (§ 2) und den inländischen Zweigniederlassungen ausländischer Rechtsträger (§ 12 UGB) wird automationsunterstützt eine einheitliche Europäische Kennung zugeordnet.
-(3) Die Firmenbuchgerichte nehmen in Bezug auf die in Abs. 2 genannten Rechtsträger und Zweigniederlassungen nach Maßgabe des Abs. 4 erster Satz am Informationsaustausch zwischen den Registern über die zentrale Europäische Plattform teil. Zu diesem Zweck übermittelt das für eine Gesellschaft oder einen sonstigen Rechtsträger mit Sitz im Inland zuständige Firmenbuchgericht nach Maßgabe des Abs. 4 an die zentrale Europäische Plattform automationsunterstützt Informationen über
-- 1. die Eintragung der Eröffnung oder Aufhebung eines Insolvenzverfahrens über das Vermögen des Rechtsträgers,
-- 2. die Eintragung der Auflösung der Gesellschaft und die Eintragung über den Schluss der Liquidation oder Abwicklung oder über die Fortsetzung der Gesellschaft,
-- 3. die Löschung des Rechtsträgers sowie
-- 4. das Wirksamwerden einer grenzüberschreitenden Verschmelzung nach § 3 Abs. 2 EU-VerschG in Verbindung mit § 225a Abs. 3 AktG.
-(4) Der Bundesminister für Justiz hat durch Verordnung die Rechtsformen der Rechtsträger und in Bezug auf Zweigniederlassungen ausländischer Rechtsträger auch die Staaten deren Satzungssitzes festzulegen, über die Firmenbuchdaten gemäß Abs. 1 zugänglich gemacht werden und für die ein Informationsaustausch gemäß Abs. 3 stattfindet. Weiters kann der Bundesminister für Justiz durch Verordnung nähere Bestimmungen treffen über
+(3) Die Firmenbuchgerichte nehmen in Bezug auf inländische Kapitalgesellschaften und inländische Zweigniederlassungen ausländischer Kapitalgesellschaften, die ihren Satzungssitz in einem EUMitgliedstaat oder in einem EWRVertragsstaat haben, am Informationsaustausch zwischen den Registern über die zentrale Europäische Plattform teil. Zu diesem Zweck übermittelt das für die Gesellschaft oder die Zweigniederlassung zuständige Firmenbuchgericht nach Maßgabe des Abs. 4 an die zentrale Europäische Plattform automationsunterstützt Informationen über
+- 1. die Änderung der Firma, des Sitzes, der Firmenbuchnummer oder der Rechtsform der Gesellschaft;
+- 2. die Eintragung, Änderung oder Löschung eines Geschäftsführers, eines geschäftsführenden Direktors oder eines Mitglieds des Vorstands, des Aufsichtsrats oder des Verwaltungsrats;
+- 3. die Einreichung von Unterlagen der Rechnungslegung;
+- 4. die Eintragung der Eröffnung oder Aufhebung eines Insolvenzverfahrens über das Vermögen der Gesellschaft;
+- 5. die Eintragung der Auflösung der Gesellschaft und die Eintragung über den Schluss der Liquidation oder Abwicklung oder über die Fortsetzung der Gesellschaft;
+- 6. die Löschung der Gesellschaft;
+- 7. das Wirksamwerden einer grenzüberschreitenden Verschmelzung nach § 3 Abs. 2 EUVerschG in Verbindung mit § 225a Abs. 3 AktG;
+- 8. die Eintragung oder Löschung der Zweigniederlassung.
+(4) Der Bundesminister für Justiz hat durch Verordnung die Rechtsformen der Rechtsträger festzulegen, über die Firmenbuchdaten gemäß Abs. 1 zugänglich gemacht werden. Weiters kann der Bundesminister für Justiz durch Verordnung nähere Bestimmungen treffen über
 - 1. die Struktur, die Zuordnung und die Verwendung der Europäischen Kennung,
 - 2. den Umfang der Mitteilungspflicht im Rahmen des Informationsaustauschs zwischen den Registern und die Liste der dabei zu übermittelnden Daten,
 - 3. die Einzelheiten des elektronischen Datenverkehrs nach den Abs. 1 und 3 einschließlich Vorgaben über Datenformate und Zahlungsmodalitäten sowie
@@ -568,7 +588,7 @@ Mit diesem Bundesgesetz wird die Richtlinie 2009/109/EG zur Änderung der Richtl
 (3) Die Worte „Handelsregister“ und „Genossenschaftsregister“ werden in allen bundesgesetzlichen Regelungen durch das Wort „Firmenbuch“ ersetzt. Dasselbe gilt für Wortverbindungen, in denen diese Worte verwendet werden. Soweit in bundesgesetzlichen Regelungen auf die Abteilungen A oder B (des Handelsregisters) verwiesen wird, hat dieser Hinweis zu entfallen.
 
 ## Art. 23
-<!-- {"label":"Art. 23","id":"NOR40070269","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"Art. 23","id":"NOR40248512","since":"2022-12-01","amended_by":"BGBl. I Nr. 186/2022"} -->
 
 **Artikel XXIII**
 **Übergangsbestimmungen**
@@ -586,7 +606,7 @@ Mit diesem Bundesgesetz wird die Richtlinie 2009/109/EG zur Änderung der Richtl
 (12) § 14 HGB in der Fassung des Art. II Z 5 dieses Bundesgesetzes tritt mit 1. Jänner 1993 in Kraft, kann jedoch schon vor diesem Zeitpunkt vom Rechtsträger angewendet werden.
 (13) Die Liste nach § 26 Abs. 3 GmbHG ist letztmalig im Jänner 1991 vorzulegen.
 (14) Art. XX ist nur auf Amtshandlungen anzuwenden, bezüglich deren der Anspruch auf die Gebühr nach dem 1. Jänner 1991 begründet wird.
-(15) Eintragungen über Einzelunternehmer und eingetragene Personengesellschaften, die in der Datenbank des Firmenbuchs vorgenommen wurden, gelten als bekanntgemacht und müssen nicht veröffentlicht werden.
+(Anm.: Abs. 15 aufgehoben durch Art. 2 Z 11, BGBl. I Nr. 186/2022)
 (16) Der Bundesminister für Justiz hat nach Anhörung der Österreichischen Notariatskammer unter Bedachtnahme auf den Fortschritt der Umstellung des Firmenbuchs auf automationsunterstützte Datenverarbeitung und die technischen Möglichkeiten für die einzelnen Amtsstellen von Amts wegen mit Bescheid den Zeitpunkt festzusetzen, bis zu dem die technischen Voraussetzungen für die Firmenbuchabfrage in der Amtsstelle geschaffen werden müssen.
 
 ## Art. 24
