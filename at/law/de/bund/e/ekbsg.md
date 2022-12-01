@@ -1,0 +1,118 @@
+---
+title: "Energiekrisenbeitrag-Strom"
+short: "EKBSG"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 220/2022"
+source_id: "20012141"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# Energiekrisenbeitrag-Strom
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40250096","since":"2022-12-01"} -->
+
+**Allgemeine Bestimmungen**
+§ 1. (1) Durch dieses Bundesgesetz wird der Energiekrisenbeitrag-Strom (im Folgenden EKBS) näher geregelt und die Verordnung (EU) 2022/1854 über Notfallmaßnahmen als Reaktion auf die hohen Energiepreise, ABl. Nr. L 261 vom 07.10.2022, S. 1, umgesetzt.
+(2) Der EKBS ist eine ausschließliche Bundesabgabe.
+(3) Dem EKBS unterliegt die Veräußerung von im Inland erzeugtem Strom aus Windenergie, Solarenergie (Solarthermie und Fotovoltaik), Erdwärme, Wasserkraft, Abfall, Braunkohle, Steinkohle, Erdölerzeugnissen, Torf und Biomasse-Brennstoffen ausgenommen Biomethan, durch den Stromerzeuger einschließlich der Realisierung von Veräußerungsrechten auf Strom.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40250097","since":"2022-12-01"} -->
+
+**Befreiungen**
+§ 2. Vom EKBS sind befreit
+- 1. die Veräußerung von Strom aus Demonstrationsprojekten gemäß § 7 Abs. 1 Z 7a des Elektrizitätswirtschafts- und -organisationsgesetzes 2010 – ElWOG 2010, BGBl. I Nr. 110/2010;
+- 2. die Veräußerung von Strom durch einen Erzeuger, dessen Erlöse pro MWh erzeugten Strom bereits aufgrund von nicht gemäß Art. 8 der VO (EU) 2022/1854 erlassenen staatlichen oder öffentlichen Maßnahmen begrenzt sind; dazu zählt jedenfalls die Veräußerung von Strom aus Anlagen, die eine Marktprämie nach dem Erneuerbaren-Ausbau-Gesetz – EAG, BGBl. I Nr. 150/2021, erhalten, im Ausmaß, in dem die Erlöse bereits einer Rückzahlungsverpflichtung gemäß § 11 Abs. 6 EAG unterliegen, sowie aus Anlagen, die einen Einspeise- oder Nachfolgetarif nach dem Ökostromgesetz, BGBl. I Nr. 149/2002, oder nach dem Ökostromgesetz 2012, BGBl. I Nr. 75/2011, erhalten;
+- 3. die Veräußerung von Strom, der als Regelarbeit im Sinne von Art. 2 Z 4 der VO (EU) 2017/2195 zur Festlegung einer Leitlinie über den Systemausgleich im Elektrizitätsversorgungssystem, ABl. Nr. L 312 vom 28.11.2017 S. 6, eingesetzt wird;
+- 4. die Veräußerung von Strom, der für Zwecke des Engpassmanagements gemäß § 7 Abs. 1 Z 13a ElWOG 2010 eingesetzt wird;
+- 5. die Veräußerung von Strom, der in inländischen Pumpspeicherkraftwerken erzeugt wird.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40250098","since":"2022-12-01"} -->
+
+**Höhe des Beitrags**
+§ 3. (1) Bemessungsgrundlage für den EKBS ist die Summe der monatlichen Überschusserlöse aus der Veräußerung von Strom gemäß § 1 Abs. 3, die zwischen dem 1. Dezember 2022 und dem 31. Dezember 2023 erzielt wurde. Die Bemessungsgrundlage beinhaltet auch das Ergebnis von derivativen Kontrakten, die in einem engen wirtschaftlichen Zusammenhang mit den Markterlösen stehen. Aufwendungen können nicht berücksichtigt werden.
+(2) Im Sinne dieses Bundesgesetzes bedeuten
+- 1. Überschusserlöse: eine positive Differenz zwischen den Markterlösen des Beitragsschuldners je MWh Strom und der Obergrenze für Markterlöse von 140 Euro je MWh Strom.
+- 2. Markterlöse: die realisierten Erträge, die ein Beitragsschuldner für den Verkauf und die Lieferung von Strom in der Union erhält, unabhängig von der Vertragsform, in der dieser Austausch stattfindet, einschließlich Strombezugsverträgen und anderer Absicherungen gegen Schwankungen auf dem Stromgroßhandelsmarkt und unter Ausschluss jeglicher von Mitgliedstaaten gewährter Unterstützung.
+(3) Liegen die notwendigen direkten Investitions- und Betriebskosten der Energieerzeugung über der Obergrenze für Markterlöse, können diese Kosten zuzüglich eines Aufschlags von 20 % der notwendigen, direkten Investitions- und Betriebskosten als Obergrenze für Markterlöse angesetzt werden, sofern der Beitragspflichtige die Voraussetzungen nachweist.
+(4) Veräußert der Beitragsschuldner Strom im Sinne des § 1 Abs. 3 an verbundene Unternehmen, sind als Markterlöse für den Verkauf und die Lieferung von Strom jene Beträge anzusetzen, die marktüblichen Konditionen mit fremden Dritten auf derselben Stufe der Lieferkette entsprechen.
+(5) Der EKBS beträgt 90 % der Überschusserlöse.
+(6) Der EKBS stellt eine abzugsfähige Betriebsausgabe dar (§ 4 Abs. 4 Einkommensteuergesetz 1988 – EStG 1988, BGBl. Nr. 400/1988).
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40250099","since":"2022-12-01"} -->
+
+**Absetzbetrag für begünstigte Investitionen**
+§ 4. (1) Vom gemäß § 3 ermittelten EKB-S kann ein Absetzbetrag für begünstigte Investitionen in erneuerbare Energien und Energieeffizienz abgezogen werden. Voraussetzung dafür ist, dass Anschaffungs- oder Herstellungskosten von begünstigten Investitionsgütern nach dem 31. Dezember 2021 und vor dem 1. Jänner 2024 anfallen. Erstreckt sich die Anschaffung oder Herstellung von begünstigten Investitionsgütern über diesen Zeitraum hinaus, kann der Absetzbetrag auch für nach dem 31. Dezember 2021 und vor dem 1. Jänner 2024 anfallende Teilbeträge der Anschaffungs- oder Herstellungskosten geltend gemacht werden.
+Begünstigte Investitionen eines verbundenen Unternehmens, das selbst nicht Beitragsschuldner (§ 5 Abs. 1) ist, können dem Beitragsschuldner zugerechnet werden. Sofern eine Zurechnung zu mehreren Beitragsschuldnern in Betracht kommt, ist eine sachgerechte Aufteilung der begünstigten Investitionen unter den Beitragsschuldnern vorzunehmen. Dabei ist nach einem einheitlichen Aufteilungsschlüssel vorzugehen und sicherzustellen, dass es nicht zu einer mehrfachen Berücksichtigung derselben begünstigten Investitionen kommt. Jedenfalls ausgeschlossen von der Zurechnung zum Beitragsschuldner sind von der Regulierungsbehörde anerkannte Investitionen oder Energieeffizienzmaßnahmen eines verbundenen Netzbetreibers.
+(2) Begünstigte Investitionen sind im Ausmaß von 50 % der tatsächlichen Anschaffungs- und Herstellungskosten als Absetzbetrag zu berücksichtigen. Der Absetzbetrag für begünstigte Investitionen beträgt höchstens 36 Euro je MWh Strom bezogen auf die den Markterlösen gemäß § 3 Abs. 2 Z 2 zugrundeliegende gelieferte Menge. In Fällen des § 3 Abs. 3 kann der Absetzbetrag ebenfalls berücksichtigt werden, wobei durch die Geltendmachung des Absetzbetrages bei Erzeugungskosten zwischen 140 Euro und 180 Euro je MWh Strom die Obergrenze von 180 Euro nicht überschritten werden darf.
+(3) Der Absetzbetrag kann im Rahmen der Selbstberechnung vom fälligen Betrag (§ 5 Abs. 2) abgezogen werden.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40250100","since":"2022-12-01"} -->
+
+**Beitragsschuldner, Fälligkeit des Beitrags**
+§ 5. (1) Beitragsschuldner ist
+- 1. der Betreiber einer Anlage (§ 7 Abs. 1 Z 20 ElWOG 2010) zur Erzeugung von Strom gemäß § 1 Abs. 3 mit einer installierten Kapazität von mehr als 1 MW;
+- 2. der Begünstigte eines Strombezugsrechtes aus Erzeugungsanlagen gemäß Z 1. Strombezugsrechte sind langfristige Stromlieferungen, die entweder über Istwertaufschaltung direkt oder über Fahrpläne abgewickelt werden und deren Abgeltung nicht auf einem Marktpreis beruht. In diesen Fällen gilt der Betreiber gemäß Z 1 insoweit nicht als Beitragsschuldner für die auf das Strombezugsrecht entfallenden Strommengen.
+(2) Der EKBS wird zu folgenden Zeitpunkten fällig:
+- 1. am 30. September 2023 für den Zeitraum 1. Dezember 2022 bis 30. Juni 2023;
+- 2. am 31. März 2024 für den Zeitraum 1. Juli 2023 bis 31. Dezember 2023.
+(3) Die Fälligkeit eines gemäß § 201 der Bundesabgabenordnung – BAO, BGBl. Nr. 194/1961, festgesetzten EKBS richtet sich nach Abs. 2.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40250101","since":"2022-12-01"} -->
+
+**Erhebung des Beitrags**
+§ 6. (1) Die Erhebung des Beitrags obliegt dem für die Erhebung der Umsatzsteuer zuständigen Finanzamt.
+(2) Der Beitragsschuldner hat den Beitrag selbst zu berechnen und am Fälligkeitstag (§ 5 Abs. 2) an das zuständige Finanzamt zu entrichten.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40250102","since":"2022-12-01"} -->
+
+**Plausibilitätsprüfung**
+§ 7. Die Energie-Control Austria für die Regulierung der Elektrizitäts- und Erdgaswirtschaft (EControl) hat auf Ersuchen des zuständigen Finanzamtes oder des Bundesfinanzgerichts im Anlassfall eine Plausibilitätsprüfung hinsichtlich einer allfälligen Beitragsschuldnerschaft sowie hinsichtlich der korrekten Höhe des durch den Beitragsschuldner selbst berechneten Beitrags vorzunehmen. Die EControl ist dazu befugt, in alle Daten und Unterlagen des Beitragsschuldners Einsicht zu nehmen und Auskünfte darüber vom Beitragsschuldner anzufordern. Vom Beitragsschuldner sind der EControl innerhalb von sechs Wochen alle Auskünfte zu beantworten sowie alle angefragten Unterlagen vorzulegen.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40250103","since":"2022-12-01"} -->
+
+**Aufzeichnungs- und Übermittlungspflichten**
+§ 8. (1) Der Beitragsschuldner ist verpflichtet, Aufzeichnungen zu führen, aus denen sich die Veräußerung von Strom, der Einkauf von Strom, das Eingehen und die Realisierung von Strombezugs- und -veräußerungsrechten, die nach § 3 relevanten Veräußerungserlöse sowie die Voraussetzungen für die Inanspruchnahme des Absetzbetrages nach § 4 für den Zeitraum von 1. Dezember 2022 bis 31. Dezember 2023 ergeben.
+(2) Der Beitragsschuldner hat dem zuständigen Finanzamt am Fälligkeitstag (§ 5 Abs. 2) eine Aufstellung zu übermitteln, aus der sich die Berechnung des abgeführten Beitrags nachvollziehbar und überprüfbar ergibt.
+(3) Der Beitragsschuldner hat der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie oder einem von ihr beauftragten Dienstleister folgende Daten und Unterlagen zum Zweck der Berichterstattung an die Europäische Kommission zu übermitteln:
+- 1. bis zum 20. Jänner 2023 die von 1. Dezember bis 31. Dezember 2022 erzielten Überschusserlöse und
+- 2. bis zum 20. April 2023 die von 1. Jänner bis 31. März 2023 erzielten Überschusserlöse.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40250104","since":"2022-12-01"} -->
+
+**Verordnungsermächtigungen**
+§ 9. (1) Der Bundesminister für Finanzen wird gemeinsam mit der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie ermächtigt
+- 1. die Ableitung der Markterlöse für erzeugte Strommengen im Sinne des § 3 Abs. 2 Z 2 sowie die Voraussetzungen samt Inlandsbezug für den Absetzbetrag für begünstigte Investitionen gemäß § 4,
+- 2. die Plausibilitätsprüfung gemäß § 7 und
+- 3. die Aufzeichnungs- und Übermittlungspflichten gemäß § 8
+mit Verordnung näher zu konkretisieren.
+(2) Der Bundesminister für Finanzen wird gemeinsam mit der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie ermächtigt auch andere, als die in § 4 Abs. 1 genannten Investitionen, als begünstigte Investitionen anzuerkennen. Voraussetzung dafür ist, dass solche Investitionen im Interesse der Energiewende und der Transformation zur Klimaneutralität gelegen sind. Dabei kann auch vorgesehen werden, dass auch solche Investitionen begünstigt sind, die vor dem 1. Jänner 2024 nachweislich begonnen haben und noch nicht abgeschlossen sind.
+(3) Verordnungen aufgrund dieses Bundesgesetzes dürfen auch rückwirkend in Kraft gesetzt werden.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40250105","since":"2022-12-01"} -->
+
+**Schlussbestimmung und Vollziehung**
+§ 10. (1) Mit der Vollziehung dieses Bundesgesetzes ist
+- 1. hinsichtlich § 3, § 4, und §§ 7 bis 9 der Bundesminister für Finanzen gemeinsam mit der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie,
+- 2. im Übrigen der Bundesminister für Finanzen
+betraut.
+(2) Der EControl sind die aufgrund dieses Gesetzes anfallenden Kosten vom Bundesminister für Finanzen aus den mit dem EKBS erzielten Einnahmen zu erstatten.
+(3) Soweit in diesem Bundesgesetz auf andere Gesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40250106","since":"2022-12-01"} -->
+
+**Inkrafttreten**
+§ 11. Dieses Bundesgesetz tritt mit 1. Dezember 2022 in Kraft.
