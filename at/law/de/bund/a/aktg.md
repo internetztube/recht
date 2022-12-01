@@ -1647,11 +1647,11 @@ Der Zeichnungsschein ist doppelt auszustellen; er hat zu enthalten:
 § 177. Mit der Eintragung des Beschlusses über die Herabsetzung des Grundkapitals ist das Grundkapital herabgesetzt.
 
 ## § 178
-<!-- {"label":"§ 178","id":"NOR40119925","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 178","id":"NOR40248481","since":"2022-12-01","amended_by":"BGBl. I Nr. 186/2022"} -->
 
 **Gläubigerschutz**
-§ 178. (1) Den Gläubigern, deren Forderungen begründet worden sind, bevor die Eintragung des Beschlusses bekanntgemacht worden ist, muß, wenn sie sich binnen sechs Monaten nach der Bekanntmachung zu diesem Zweck melden, Sicherheit geleistet werden, soweit sie nicht Befriedigung verlangen können. Die Gläubiger sind in der Bekanntmachung der Eintragung auf dieses Recht hinzuweisen. Das Recht, Sicherheitsleistung zu verlangen, steht solchen Gläubigern nicht zu, die im Insolvenzverfahren ein Recht auf vorzugsweise Befriedigung aus einer nach gesetzlicher Vorschrift zu ihren Schutz errichteten und staatlich überwachten Deckungsmasse haben.
-(2) Zahlungen an die Aktionäre dürfen auf Grund der Herabsetzung des Grundkapitals erst geleistet werden, nachdem seit der Bekanntmachung der Eintragung sechs Monate verstrichen sind und nachdem den Gläubigern, die sich rechtzeitig gemeldet haben, Befriedigung oder Sicherheit gewährt worden ist. Auch eine Befreiung der Aktionäre von der Verpflichtung zur Leistung von Einlagen wird nicht vor dem bezeichneten Zeitpunkt und nicht vor Befriedigung oder Sicherstellung der Gläubiger wirksam, die sich rechtzeitig gemeldet haben.
+§ 178. (1) Den Gläubigern, deren Forderungen vor der Eintragung der Kapitalherabsetzung begründet worden sind, ist, wenn sie sich binnen sechs Monaten nach der Eintragung zu diesem Zweck melden, Sicherheit zu leisten, soweit sie nicht Befriedigung verlangen können. Die Gläubiger sind in der Veröffentlichung der Eintragung auf dieses Recht hinzuweisen. Das Recht, Sicherheitsleistung zu verlangen, steht solchen Gläubigern nicht zu, die im Insolvenzverfahren ein Recht auf vorzugsweise Befriedigung aus einer nach gesetzlicher Vorschrift zu ihren Schutz errichteten und staatlich überwachten Deckungsmasse haben.
+(2) Zahlungen an die Aktionäre dürfen auf Grund der Herabsetzung des Grundkapitals erst geleistet werden, nachdem seit der Eintragung sechs Monate verstrichen sind und nachdem den Gläubigern, die sich rechtzeitig gemeldet haben, Befriedigung oder Sicherheit gewährt worden ist. Auch eine Befreiung der Aktionäre von der Verpflichtung zur Leistung von Einlagen wird nicht vor dem bezeichneten Zeitpunkt und nicht vor Befriedigung oder Sicherstellung der Gläubiger wirksam, die sich rechtzeitig gemeldet haben.
 (3) Das Recht der Gläubiger, Sicherheitsleistung zu verlangen, ist unabhängig davon, ob Zahlungen an die Aktionäre auf Grund der Herabsetzung des Grundkapitals geleistet werden.
 
 ## § 179
@@ -2235,7 +2235,7 @@ Die Verschmelzungsprüfer haben ihren Prüfungsbericht den Vorständen und den M
 (3) Entsprechen die in den Verschmelzungsberichten (§ 220a), den Prüfungsberichten (§ 220b) oder den Berichten der Aufsichtsräte (§ 220c) enthaltenen Erläuterungen des Umtauschverhältnisses oder der baren Zuzahlungen nicht den gesetzlichen Bestimmungen, so ist ein Antrag gemäß § 225c Abs. 2 jedenfalls als zur zweckentsprechenden Rechtsverfolgung gestellt anzusehen (Abs. 1) und hat die übernehmende Gesellschaft überdies die Kosten der rechtsfreundlichen Vertretung der antragstellenden Aktionäre bis zu jenem Zeitpunkt zur Gänze zu tragen, ab dem diese voraussehen konnten, daß sie einen nicht zweckentsprechenden Verfahrensaufwand verursachen.
 
 ## § 225m
-<!-- {"label":"§ 225m","id":"NOR40216759","since":"2019-08-01","amended_by":"BGBl. I Nr. 63/2019"} -->
+<!-- {"label":"§ 225m","id":"NOR40248482","since":"2022-12-01","amended_by":"BGBl. I Nr. 186/2022"} -->
 
 **Bestellung, Verschwiegenheitspflicht und Vergütungsansprüche der Mitglieder des Gremiums**
 § 225m. (1) Zu Mitgliedern des Gremiums dürfen nur Personen bestellt werden, die das 75. Lebensjahr noch nicht vollendet haben und die Voraussetzungen für das Wahlrecht zum Nationalrat erfüllen.
@@ -2248,13 +2248,13 @@ Die Verschmelzungsprüfer haben ihren Prüfungsbericht den Vorständen und den M
 (3) Die Mitglieder des Gremiums werden für eine einheitliche Funktionsperiode von fünf Jahren bestellt; ihre Wiederbestellung ist zulässig. Die Funktionsperiode von Mitgliedern, die innerhalb der einheitlichen Funktionsperiode bestellt worden sind, endet mit deren Ablauf.
 (4) Der Bundesminister für Justiz hat ein Gremiumsmitglied seiner Funktion zu entheben, wenn die Voraussetzungen für seine Bestellung gemäß Abs. 1 nicht mehr gegeben sind; statt des enthobenen Gremiumsmitglieds ist ein anderes Mitglied zu bestellen.
 (5) Die Mitglieder des Gremiums sind zur Verschwiegenheit verpflichtet und bei Ausübung ihrer Tätigkeit an keine Weisungen gebunden; alle ihnen aus ihrer Tätigkeit im Rahmen des Gremiums bekanntgewordenen Tatsachen dürfen sie nur zur Erfüllung ihrer Aufgaben verwerten.
-(6) Für jede angefangene halbe Stunde einer Sitzung des Gremiums haben der Vorsitzende und der Berichterstatter einen Anspruch auf eine Vergütung im Betrag von 160 Euro, die übrigen Mitglieder des Gremiums einen solchen im Betrag von 80 Euro. Für die Erstattung eines Berichts gemäß § 225g Abs. 6 steht den Mitgliedern des Gremiums überdies ein Betrag von insgesamt 2500 Euro, im Fall der Beteiligung einer börsenotierten Gesellschaft von insgesamt 4000 Euro zu; der Vorsitzende hat einen Vorschlag für die Verteilung dieses Betrags auf einzelne oder alle Mitglieder entsprechend ihrem individuellen Zeitaufwand für die Vorbereitung des Berichts zu erstatten. Die Vergütungen für das Gremium bilden Verfahrenskosten im Sinn des § 225l Abs. 1.
+(6) Für jede angefangene halbe Stunde einer Sitzung des Gremiums haben der Vorsitzende und der Berichterstatter einen Anspruch auf eine Vergütung im Betrag von 200 Euro, die übrigen Mitglieder des Gremiums einen solchen im Betrag von 100 Euro. Für die Erstattung eines Berichts gemäß § 225g Abs. 6 steht den Mitgliedern des Gremiums überdies ein Betrag von insgesamt 2500 Euro, im Fall der Beteiligung einer börsenotierten Gesellschaft von insgesamt 4000 Euro zu; der Vorsitzende hat einen Vorschlag für die Verteilung dieses Betrags auf einzelne oder alle Mitglieder entsprechend ihrem individuellen Zeitaufwand für die Vorbereitung des Berichts zu erstatten. Die Vergütungen für das Gremium bilden Verfahrenskosten im Sinn des § 225l Abs. 1.
 
 ## § 226
-<!-- {"label":"§ 226","id":"NOR40119932","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
+<!-- {"label":"§ 226","id":"NOR40248483","since":"2022-12-01","amended_by":"BGBl. I Nr. 186/2022"} -->
 
 **Gläubigerschutz**
-§ 226. (1) Den Gläubigern der beteiligten Gesellschaften ist, wenn sie sich binnen sechs Monaten nach der Veröffentlichung der Eintragung der Verschmelzung zu diesem Zwecke melden, Sicherheit zu leisten, soweit sie nicht Befriedigung verlangen können; dieses Recht steht den Gläubigern jedoch nur zu, wenn sie glaubhaft machen, daß durch die Verschmelzung die Erfüllung ihrer Forderung gefährdet wird. Die Gläubiger sind in der Veröffentlichung der Eintragung auf dieses Recht hinzuweisen.
+§ 226. (1) Den Gläubigern der beteiligten Gesellschaften ist, wenn sie sich binnen sechs Monaten nach der Eintragung der Verschmelzung zu diesem Zwecke melden, Sicherheit zu leisten, soweit sie nicht Befriedigung verlangen können; dieses Recht steht den Gläubigern jedoch nur zu, wenn sie glaubhaft machen, daß durch die Verschmelzung die Erfüllung ihrer Forderung gefährdet wird. Die Gläubiger sind in der Veröffentlichung der Eintragung auf dieses Recht hinzuweisen.
 (2) Das Recht, Sicherheitsleistung zu verlangen, steht solchen Gläubigern nicht zu, die im Insolvenzverfahren ein Recht auf vorzugsweise Befriedigung aus einer nach gesetzlicher Vorschrift zu ihrem Schutz errichteten und behördlich überwachten Deckungsmasse haben.
 (3) Den Inhabern von Schuldverschreibungen und Genußrechten sind gleichwertige Rechte zu gewähren oder die Änderung der Rechte oder das Recht selbst angemessen abzugelten.
 
@@ -2424,10 +2424,10 @@ Die Prüfung der Angemessenheit der Barabfindung ist nicht erforderlich, wenn si
 § 242. Für den Umtausch der Aktien gegen Geschäftsanteile gilt § 67, bei Zusammenlegung von Aktien § 179 über die Kraftloserklärung von Aktien sinngemäß; einer Genehmigung des Gerichts bedarf es nicht.
 
 ## § 243
-<!-- {"label":"§ 243","id":"NOR40109404","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 243","id":"NOR40248484","since":"2022-12-01","amended_by":"BGBl. I Nr. 186/2022"} -->
 
 **Gläubigerschutz**
-§ 243. Den Gläubigern der Gesellschaft, deren Forderungen vor der Veröffentlichung der Eintragung der Umwandlung in das Firmenbuch begründet sind, ist, wenn sie sich binnen sechs Monaten nach der Veröffentlichung der Eintragung zu diesem Zwecke melden, Sicherheit zu leisten, soweit sie nicht Befriedigung verlangen können. Die Gläubiger sind in der Veröffentlichung auf dieses Recht hinzuweisen.
+§ 243. Den Gläubigern der Gesellschaft, deren Forderungen vor der Eintragung der Umwandlung begründet worden sind, ist, wenn sie sich binnen sechs Monaten nach der Eintragung zu diesem Zweck melden, Sicherheit zu leisten, soweit sie nicht Befriedigung verlangen können. Die Gläubiger sind in der Veröffentlichung der Eintragung auf dieses Recht hinzuweisen.
 
 ## § 244
 <!-- {"label":"§ 244","id":"NOR40109405","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->

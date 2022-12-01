@@ -82,18 +82,21 @@ language_status: "official"
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 120/2005)
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40069782","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 10","id":"NOR40248500","since":"2022-12-01","amended_by":"BGBl. I Nr. 186/2022"} -->
 
 **Veröffentlichungen**
-§ 10. (1) Eintragungen im Firmenbuch und sonstige vom Firmenbuchgericht vorzunehmende Veröffentlichungen sind in der Ediktsdatei (§ 89j GOG) und im „Amtsblatt zur Wiener Zeitung“ bekannt zu machen. Soweit nicht das Gesetz etwas anderes vorschreibt, werden die Eintragungen ihrem ganzen Inhalt nach veröffentlicht. Mit dem im § 89j Abs. 1 letzter Satz GOG genannten Zeitpunkt gilt die Bekanntmachung als vorgenommen; die Bekanntmachung muss zumindest einen Monat lang abfragbar bleiben.
+§ 10. (1) Eintragungen im Firmenbuch gelten mit dem Beginn des Tages ihres Vollzugs (§ 32 Abs. 1 FBG) als bekannt gemacht. Sie sind außerdem in der Ediktsdatei (§ 89j GOG) und, soweit es sich nicht um Eintragungen über Einzelunternehmer oder eingetragene Personengesellschaften handelt, auch im „Amtsblatt zur Wiener Zeitung“ zu veröffentlichen. Soweit nicht das Gesetz etwas anderes vorschreibt, werden die Eintragungen ihrem ganzen Inhalt nach veröffentlicht.
+(1a) Auch sonstige vom Firmenbuchgericht vorzunehmende Veröffentlichungen haben in der Ediktsdatei (§ 89j GOG) und im „Amtsblatt zur Wiener Zeitung“ zu erfolgen; mit dem im § 89j Abs. 1 letzter Satz GOG genannten Zeitpunkt gilt die Veröffentlichung als vorgenommen.
+(1b) Alle Eintragungen und sonstigen Veröffentlichungen sind unverzüglich in die Ediktsdatei aufzunehmen und müssen dort zumindest einen Monat lang abfragbar bleiben.
 (2) Die Veröffentlichungen im „Amtsblatt zur Wiener Zeitung“ sind tunlichst innerhalb eines Zeitraumes von zwei Monaten nach Erteilung der Druckgenehmigung in leicht lesbarer Schrift vorzunehmen; sie können in einer Beilage zum Blatt zusammengefasst werden. Der betroffene Rechtsträger hat das Entgelt für die Veröffentlichung an die Wiener Zeitung GmbH zu bezahlen. Der Bundeskanzler hat durch Verordnung Höchstsätze für diese Entgelte festzusetzen. Diese Höchstsätze müssen sich an marktüblichen Einschaltungskosten orientieren.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40069783","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 11","id":"NOR40248501","since":"2022-12-01","amended_by":"BGBl. I Nr. 186/2022"} -->
 
 **Anmeldungen**
 § 11. (1) Die Anmeldungen zur Eintragung in das Firmenbuch sowie die zur Aufbewahrung bei Gericht bestimmten Zeichnungen von Unterschriften sind in der Regel schriftlich in öffentlich beglaubigter Form einzureichen.
 (2) Die gleiche Form ist für eine Vollmacht zur Anmeldung erforderlich. Rechtsnachfolger eines Beteiligten haben die Rechtsnachfolge soweit tunlich durch öffentliche Urkunden nachzuweisen.
+(3) Anmeldungen zum Firmenbuch, die eine unternehmerisch tätige natürliche Person im Sinn des § 8 Abs. 1 unter Verwendung der Funktion EID (§§ 4 ff. EGovG) mit dem dafür von der Justiz zur Verfügung gestellten Online-Formular selbst vornimmt, sowie die einer solchen Anmeldung angeschlossene Zeichnung der Namensunterschrift dieser Person bedürfen nicht der beglaubigten Form.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40069784","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
@@ -123,11 +126,11 @@ language_status: "official"
 § 24 FBG findet sinngemäß Anwendung. Ist der Unternehmer keine natürliche Person, so richtet sich die Zwangsstrafe gegen die Mitglieder des vertretungsbefugten Organs, im Falle einer inländischen Zweigniederlassung eines Unternehmers mit ausländischer Hauptniederlassung oder mit ausländischem Sitz gegen die für diese vertretungsbefugten Personen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40069787","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 15","id":"NOR40248502","since":"2022-12-01","amended_by":"BGBl. I Nr. 186/2022"} -->
 
 **Publizität des Firmenbuchs**
-§ 15. (1) Solange eine in das Firmenbuch einzutragende Tatsache nicht eingetragen und bekannt gemacht ist, kann sie von demjenigen, in dessen Angelegenheiten sie einzutragen war, einem Dritten nicht entgegengesetzt werden, es sei denn, daß sie diesem bekannt war.
-(2) Ist die Tatsache eingetragen und bekanntgemacht worden, so muß ein Dritter sie gegen sich gelten lassen. Dies gilt nicht bei Rechtshandlungen, die innerhalb von 15 Tagen nach der Bekanntmachung vorgenommen werden, sofern der Dritte beweist, daß er die Tatsache weder kannte noch kennen mußte.
+§ 15. (1) Solange eine in das Firmenbuch einzutragende Tatsache nicht eingetragen ist, kann sie von demjenigen, in dessen Angelegenheiten sie einzutragen war, einem Dritten nicht entgegengesetzt werden, es sei denn, daß sie diesem bekannt war.
+(2) Ist die Tatsache eingetragen worden, so muß ein Dritter sie gegen sich gelten lassen. Dies gilt nicht bei Rechtshandlungen, die innerhalb von 15 Tagen nach der Eintragung vorgenommen werden, sofern der Dritte beweist, daß er die Tatsache weder kannte noch kennen mußte.
 (3) Wer eine unrichtige Eintragung veranlasst oder eine, wenn auch nicht von ihm veranlasste, wohl aber von ihm als unrichtig erkannte oder für ihn als unrichtig erkennbare Eintragung aus Verschulden nicht löschen lässt, muss die unrichtige Eintragung dem Dritten gegenüber im Geschäftsverkehr gegen sich gelten lassen, sofern er nicht beweist, dass der Dritte nicht im Vertrauen auf die Eintragung gehandelt hat oder deren Unrichtigkeit kannte oder grob fahrlässig nicht kannte.
 (4) § 3 bleibt unberührt.
 
@@ -1756,7 +1759,7 @@ Verfolgt die Gesellschaft in Bezug auf einen oder mehrere der in Abs. 2 genannte
 - 3. soweit es sich auch ohne Anwendung des § 221 Abs. 3 zweiter Satz um eine große Aktiengesellschaft handelt, eine Beschreibung des Diversitätskonzepts, das im Zusammenhang mit der Besetzung des Vorstands und des Aufsichtsrats der Gesellschaft in Bezug auf Aspekte wie Alter, Geschlecht, Bildungs- und Berufshintergrund verfolgt wird, der Ziele dieses Diversitätskonzepts sowie der Art und Weise der Umsetzung dieses Konzepts und der Ergebnisse im Berichtszeitraum; wird kein derartiges Konzept angewendet, so ist dies zu begründen.
 
 ## § 243d
-<!-- {"label":"§ 243d","id":"NOR40188998","since":"2016-12-06","amended_by":"BGBl. I Nr. 20/2017"} -->
+<!-- {"label":"§ 243d","id":"NOR40248503","since":"2022-12-01","amended_by":"BGBl. I Nr. 186/2022"} -->
 
 **Bericht über Zahlungen an staatliche Stellen**
 § 243d. (1) Große Gesellschaften und Unternehmen von öffentlichem Interesse, die in der mineralgewinnenden Industrie oder auf dem Gebiet des Holzeinschlags in Primärwäldern tätig sind, haben jährlich einen Bericht über Zahlungen an staatliche Stellen zu erstellen. Gesellschaften, bei denen die Zahlungen an staatliche Stellen im konsolidierten Bericht eines Mutterunternehmens mit Sitz in einem Mitgliedstaat der Europäischen Union oder einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum enthalten sind, der nach den Anforderungen des Art. 44 der Bilanz-Richtlinie erstellt und offengelegt wurde, sind davon befreit, wenn sie im Anhang des Jahresabschlusses angeben, bei welchem Unternehmen sie in den konsolidierten Bericht einbezogen sind und wo dieser erhältlich ist.
@@ -1775,7 +1778,7 @@ Verfolgt die Gesellschaft in Bezug auf einen oder mehrere der in Abs. 2 genannte
 (7) Ist eine staatliche Stelle stimmberechtigter Anteilsinhaber der Gesellschaft, so müssen gezahlte Dividenden oder Gewinnanteile nur berücksichtigt werden, wenn sie
 - 1. nicht unter denselben Bedingungen wie an andere Anteilsinhaber mit vergleichbaren Anteilen gleicher Gattung gezahlt wurden oder
 - 2. anstelle von Produktionsrechten oder Nutzungsentgelten gezahlt wurden.
-(8) Unternehmen, die einen Bericht nach gleichwertigen Berichtspflichten eines Drittlands erstellen und gemäß § 277 offenlegen, sind von der Erstellung eines Berichts nach Abs. 1 ausgenommen. Ob die Berichtspflichten eines Drittlands gleichwertig sind, ist nach den aufgrund des Art. 47 der Bilanz-Richtlinie ergangenen Durchführungsrechtsakten zu beurteilen.
+(8) Unternehmen, die einen Bericht nach gleichwertigen Berichtspflichten eines Drittlands erstellen und gemäß § 277 in deutscher Sprache oder in einer in internationalen Finanzkreisen gebräuchlichen Sprache offenlegen, sind von der Erstellung eines Berichts nach Abs. 1 ausgenommen. Ob die Berichtspflichten eines Drittlands gleichwertig sind, ist nach den aufgrund des Art. 47 der Bilanz-Richtlinie ergangenen Durchführungsrechtsakten zu beurteilen.
 
 ## § 244
 <!-- {"label":"§ 244","id":"NOR40188999","since":"2016-12-06","amended_by":"BGBl. I Nr. 20/2017"} -->
@@ -1800,7 +1803,7 @@ Verfolgt die Gesellschaft in Bezug auf einen oder mehrere der in Abs. 2 genannte
 (7) Bei Meinungsverschiedenheiten über das Vorliegen einer Verpflichtung zur Aufstellung des Konzernabschlusses, des Konzernlageberichts und des konsolidierten Berichts über Zahlungen an staatliche Stellen entscheidet der für den Sitz des Unternehmens zuständige, zur Ausübung der Gerichtsbarkeit in Handelssachen berufene Gerichtshof erster Instanz im Verfahren außer Streitsachen. Vom Mutter- als auch vom Tochterunternehmen sind antragsberechtigt: jedes Vorstands- und Aufsichtsratsmitglied, der Abschlußprüfer und eine Minderheit, deren Anteile den zwanzigsten Teil des Nennkapitals oder den anteiligen Betrag von 700 000 Euro erreichen. Diese Regelung gilt sinngemäß für Personengesellschaften im Sinn des § 189 Abs. 1 Z 2.
 
 ## § 245
-<!-- {"label":"§ 245","id":"NOR40167679","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
+<!-- {"label":"§ 245","id":"NOR40248504","since":"2022-12-01","amended_by":"BGBl. I Nr. 186/2022"} -->
 
 **Befreiende Konzernabschlüsse und Konzernlageberichte**
 § 245. (1) Ein Mutterunternehmen (§ 189a Z 6), das österreichischem Recht unterliegt, braucht bei Erfüllung der Voraussetzungen des Abs. 2 keinen Teilkonzernabschluss samt Konzernlagebericht aufzustellen (befreites Unternehmen), wenn es in den Konzernabschluss eines übergeordneten Mutterunternehmens (befreiender Konzernabschluss) einbezogen ist und
@@ -1815,7 +1818,7 @@ Verfolgt die Gesellschaft in Bezug auf einen oder mehrere der in Abs. 2 genannte
 - 3. der befreiende Konzernabschluss eines übergeordneten Mutterunternehmens nach Abs. 1 Z 2 wurde von einem nach dem anzuwendenden Recht zugelassenen Abschlussprüfer geprüft;
 - 4. der Anhang des Jahresabschlusses des befreiten Unternehmens enthält Angaben über den Namen und den Sitz des übergeordneten Mutterunternehmens, das den befreienden Konzernabschluss aufstellt, sowie einen Hinweis auf die Befreiung von der Verpflichtung, einen Konzernabschluss und einen Konzernlagebericht aufzustellen;
 - 5. der befreiende Konzernabschluss und der Konzernlagebericht des übergeordneten Mutterunternehmens werden unverzüglich in deutscher Sprache oder in einer in internationalen Finanzkreisen gebräuchlichen Sprache beim Firmenbuchgericht offengelegt (§ 280 Abs. 2) und dem Aufsichtsrat sowie der nächsten ordentlichen Hauptversammlung (Generalversammlung) vorgelegt.
-(3) Die Befreiung nach Abs. 1 darf nicht in Anspruch genommen werden, wenn das befreite Unternehmen eine Gesellschaft im Sinn des § 189a Abs. 1 lit. a ist.
+(3) Die Befreiung nach Abs. 1 darf nicht in Anspruch genommen werden, wenn das befreite Unternehmen eine Gesellschaft im Sinn des § 189a Z 1 lit. a ist.
 
 ## § 245a
 <!-- {"label":"§ 245a","id":"NOR40214164","since":"2019-05-29","amended_by":"BGBl. I Nr. 46/2019"} -->
@@ -2077,18 +2080,18 @@ Verfolgt der Konzern in Bezug auf einen oder mehrere dieser Belange kein Konzept
 (7) Ein Mutterunternehmen (§ 189a Z 6), das österreichischem Recht unterliegt, ist von der Verpflichtung zur Aufstellung einer konsolidierten nichtfinanziellen Erklärung befreit, wenn dieses Mutterunternehmen (befreites Unternehmen) und seine Tochterunternehmen in den Konzernlagebericht oder gesonderten konsolidierten nichtfinanziellen Bericht eines anderen Unternehmens einbezogen sind, der im Einklang mit der Bilanz-Richtlinie aufgestellt wurde. Ist das Mutterunternehmen zwar nach § 245 von der Aufstellung eines Teilkonzernabschlusses und Teilkonzernlageberichts befreit, nicht aber von der konsolidierten nichtfinanziellen Erklärung, hat es einen gesonderten konsolidierten nichtfinanziellen Bericht nach Abs. 6 aufzustellen.
 
 ## § 267b
-<!-- {"label":"§ 267b","id":"NOR40195734","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 267b","id":"NOR40248505","since":"2022-12-01","amended_by":"BGBl. I Nr. 186/2022"} -->
 
-**Konsolidierter Corporate-Governance Bericht**
+**Konsolidierter Corporate Governance-Bericht**
 § 267b. Ein Mutterunternehmen, dessen Aktien zum Handel auf einem geregelten Markt im Sinn des § 1 Z 2 BörseG 2018 zugelassen sind oder das ausschließlich andere Wertpapiere als Aktien auf einem solchen Markt emittiert und dessen Aktien mit Wissen des Unternehmens über ein multilaterales Handelssystem im Sinn des § 1 Z 24 WAG 2018 gehandelt werden, hat einen konsolidierten Corporate Governance-Bericht aufzustellen, der die in § 243c vorgeschriebenen Angaben enthält, wobei die erforderlichen Anpassungen vorzunehmen sind, um die Lage der insgesamt in die Konsolidierung einbezogenen Unternehmen bewerten zu können. § 251 Abs. 3 ist entsprechend anzuwenden.
 
 ## § 267c
-<!-- {"label":"§ 267c","id":"NOR40189001","since":"2016-12-06","amended_by":"BGBl. I Nr. 20/2017"} -->
+<!-- {"label":"§ 267c","id":"NOR40248506","since":"2022-12-01","amended_by":"BGBl. I Nr. 186/2022"} -->
 
 **ZEHNTER TITEL**
 **Konsolidierter Bericht über Zahlungen an staatliche Stellen**
 § 267c. (1) Die gesetzlichen Vertreter eines großen (§ 221 Abs. 3) Mutterunternehmens (§ 189a Z 6) haben, wenn es selbst oder eines seiner Tochterunternehmen in der mineralgewinnenden Industrie oder auf dem Gebiet des Holzeinschlags in Primärwäldern tätig ist, auch wenn die Aufstellung des Konzernabschlusses im Einzelfall wegen der Anwendung des § 249 unterbleibt, jährlich einen konsolidierten Bericht über Zahlungen an staatliche Stellen nach den Vorgaben des § 243d aufzustellen und dem Aufsichtsrat und der Hauptversammlung (Generalversammlung) des Mutterunternehmens innerhalb der für die Vorlage des Jahresabschlusses geltenden Fristen vorzulegen. Der konsolidierte Bericht ist von sämtlichen gesetzlichen Vertretern zu unterzeichnen und der Hauptversammlung zusammen mit dem Jahresabschluss des Mutterunternehmens vorzulegen. Er hat sich nur auf Leistungen zu erstrecken, die sich aus der Geschäftstätigkeit in der mineralgewinnenden Industrie oder auf dem Gebiet des Holzeinschlags in Primärwäldern ergeben.
-(2) Von der Erstellung eines konsolidierten Berichts über Zahlungen an staatliche Stellen sind Mutterunternehmen befreit, die gemäß § 246 von der Aufstellung eines Konzernabschlusses befreit sind oder Tochterunternehmen eines Unternehmens sind, das dem Recht eines anderen Mitgliedstaats der Europäischen Union oder eines Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum unterliegt. Von der Einbeziehung eines Tochterunternehmens in den konsolidierten Bericht über Zahlungen an staatliche Stellen kann unter den Voraussetzungen des § 249 Abs. 1 abgesehen werden, wenn das Tochterunternehmen aus diesen Gründen auch nicht in den Konzernabschluss einbezogen wird. Schließlich sind Mutterunternehmen befreit, die einen konsolidierten Bericht nach gleichwertigen Berichtspflichten eines Drittlands erstellen und gemäß § 277 offenlegen. Ob die Berichtspflichten eines Drittlands gleichwertig sind, ist nach den aufgrund des Art. 47 der Bilanz-Richtlinie ergangenen Durchführungsrechtsakten zu beurteilen.
+(2) Von der Erstellung eines konsolidierten Berichts über Zahlungen an staatliche Stellen sind Mutterunternehmen befreit, die gemäß § 246 von der Aufstellung eines Konzernabschlusses befreit sind oder Tochterunternehmen eines Unternehmens sind, das dem Recht eines Mitgliedstaats der Europäischen Union oder eines Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum unterliegt. Von der Einbeziehung eines Tochterunternehmens in den konsolidierten Bericht über Zahlungen an staatliche Stellen kann unter den Voraussetzungen des § 249 Abs. 1 abgesehen werden, wenn das Tochterunternehmen aus diesen Gründen auch nicht in den Konzernabschluss einbezogen wird. Schließlich sind Mutterunternehmen befreit, die einen konsolidierten Bericht nach gleichwertigen Berichtspflichten eines Drittlands erstellen und gemäß § 277 in deutscher Sprache oder in einer in internationalen Finanzkreisen gebräuchlichen Sprache offenlegen. Ob die Berichtspflichten eines Drittlands gleichwertig sind, ist nach den aufgrund des Art. 47 der Bilanz-Richtlinie ergangenen Durchführungsrechtsakten zu beurteilen.
 
 ## § 268
 <!-- {"label":"§ 268","id":"NOR40167718","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
@@ -2254,18 +2257,19 @@ Verfolgt der Konzern in Bezug auf einen oder mehrere dieser Belange kein Konzept
 § 276. Bei Meinungsverschiedenheiten zwischen dem Abschlußprüfer und der Gesellschaft über die Auslegung und Anwendung von gesetzlichen Vorschriften sowie von Bestimmungen des Gesellschaftsvertrags oder der Satzung über den Jahresabschluß, Lagebericht, Konzernabschluß oder Konzernlagebericht entscheidet auf Antrag des Abschlußprüfers oder der gesetzlichen Vertreter der Gesellschaft ausschließlich der für den Sitz des Unternehmens zuständige, zur Ausübung der Gerichtsbarkeit in Handelssachen berufene Gerichtshof erster Instanz im Verfahren außer Streitsachen.
 
 ## § 277
-<!-- {"label":"§ 277","id":"NOR40189004","since":"2016-12-06","amended_by":"BGBl. I Nr. 20/2017"} -->
+<!-- {"label":"§ 277","id":"NOR40248507","since":"2022-12-01","amended_by":"BGBl. I Nr. 186/2022"} -->
 
 **ZWEITER TITEL**
 **Offenlegung, Veröffentlichung und Vervielfältigung, Prüfung durch das Firmenbuchgericht**
 **Offenlegung**
 § 277. (1) Die gesetzlichen Vertreter von Kapitalgesellschaften haben den Jahresabschluss und den Lagebericht sowie gegebenenfalls den gesonderten nichtfinanziellen Bericht, den Corporate Governance-Bericht und den Bericht über Zahlungen an staatliche Stellen nach seiner Behandlung in der Hauptversammlung (Generalversammlung), jedoch spätestens neun Monate nach dem Bilanzstichtag, mit dem Bestätigungsvermerk beim Firmenbuchgericht des Sitzes der Kapitalgesellschaft einzureichen; innerhalb derselben Frist sind der Bericht des Aufsichtsrats und der Beschluss über die Verwendung des Ergebnisses einzureichen. Werden zur Wahrung dieser Frist der Jahresabschluss und der Lagebericht sowie gegebenenfalls der gesonderte nichtfinanzielle Bericht, der Corporate Governance-Bericht und der Bericht über Zahlungen an staatliche Stellen ohne die anderen Unterlagen eingereicht, so sind der Bericht des Aufsichtsrats nach seinem Vorliegen, die Beschlüsse nach der Beschlussfassung und der Vermerk nach der Erteilung unverzüglich einzureichen. Wird der Jahresabschluss bei nachträglicher Prüfung oder Feststellung geändert, so ist auch diese Änderung einzureichen.
 (2) Der Vorstand einer großen Aktiengesellschaft (§ 221 Abs. 3) hat die Veröffentlichung des Jahresabschlusses unmittelbar nach seiner Behandlung in der Hauptversammlung, jedoch spätestens neun Monate nach dem Bilanzstichtag, mit dem Bestätigungsvermerk im „Amtsblatt zur Wiener Zeitung“ zu veranlassen. Der Nachweis über die Veranlassung dieser Veröffentlichung ist gleichzeitig mit den in Abs. 1 bezeichneten Unterlagen beim Firmenbuchgericht einzureichen. Bei der Veröffentlichung ist das Firmenbuchgericht und die Firmenbuchnummer anzugeben. Dies gilt auch für allfällige Änderungen (Abs. 1 letzter Satz).
+(2a) Anstatt die Veröffentlichung nach Abs. 2 selbst zu veranlassen, kann der Vorstand anlässlich der Einreichung der in Abs. 1 bezeichneten Unterlagen vom Firmenbuchgericht verlangen, dass dieses den Jahresabschluss oder allfällige Änderungen (Abs. 1 letzter Satz) zur Veröffentlichung an das „Amtsblatt zur Wiener Zeitung“ übermittelt. Zu diesem Zweck hat der Vorstand auch eine ohne weitere Bearbeitung zum Abdruck geeignete elektronische Fassung des Jahresabschlusses oder der Änderung einzureichen, die vom Firmenbuchgericht ohne weitere Prüfung an die Wiener Zeitung weiterzuleiten ist. Die Wiener Zeitung GmbH hat das Entgelt der Aktiengesellschaft unmittelbar in Rechnung zu stellen.
 (3) In der Offenlegung und der Veröffentlichung können alle Posten in vollen 1 000 Euro angegeben werden, nach Maßgabe der Wesentlichkeit (§ 189a Z 10) auch in größeren Einheiten.
-(4) Die gesetzlichen Vertreter von Kapitalgesellschaften haben spätestens mit den Einreichungen gemäß Abs. 1 und 2 oder auf dem Jahresabschluss selbst anzugeben, in welche der Größenklassen des § 221 Abs. 1 bis 3 die Gesellschaft unter Bedachtnahme auf § 221 Abs. 4 im betreffenden Geschäftsjahr einzuordnen ist und gegebenenfalls, dass die Gesellschaft die Kriterien der § 243b Abs. 1 oder § 243c Abs. 1 erfüllt.
+(4) Die gesetzlichen Vertreter von Kapitalgesellschaften haben spätestens mit den Einreichungen gemäß Abs. 1 oder auf dem Jahresabschluss selbst anzugeben, in welche der Größenklassen des § 221 Abs. 1 bis 3 die Gesellschaft unter Bedachtnahme auf § 221 Abs. 4 im betreffenden Geschäftsjahr einzuordnen ist und gegebenenfalls, dass die Gesellschaft die Kriterien der § 243b Abs. 1 oder § 243c Abs. 1 erfüllt.
 (5) Sonstige Veröffentlichungs- und Informationspflichten bleiben unberührt.
 (6) Die Unterlagen nach Abs. 1 sind elektronisch einzureichen, in die Urkundensammlung des Firmenbuchs aufzunehmen und gemäß §§ 33 f. FBG öffentlich zugänglich zu machen. Überschreiten die Umsatzerlöse in den zwölf Monaten vor dem Abschlussstichtag des einzureichenden Jahresabschlusses nicht 70 000 Euro, kann der Jahresabschluss auch in Papierform eingereicht werden. Die Umsatzerlöse sind gleichzeitig mit der Einreichung bekannt zu geben. In Papierform eingereichte Jahresabschlüsse müssen für die Aufnahme in die Datenbank des Firmenbuchs geeignet sein. Der Bundesminister für Justiz kann durch Verordnung nähere Bestimmungen über die äußere Form der Jahresabschlüsse festlegen.
-(7) Nach der Aufnahme der Jahresabschlüsse in die Datenbank des Firmenbuchs hat sie das Gericht in elektronischer Form der Wirtschaftskammer Österreich, der Österreichischen Bundesarbeitskammer und der Präsidentenkonferenz der Landwirtschaftskammern Österreichs (Landwirtschaftskammer Österreich – LKÖ) zur Verfügung zu stellen; dies gilt jedoch nicht für die Jahresabschlüsse von kleinen Gesellschaften mit beschränkter Haftung (§ 221 Abs. 1).
+(Anm.: Abs. 7 aufgehoben durch Art. 1 Z 12, BGBl. I Nr. 186/2022)
 (8) Die Oesterreichische Nationalbank ist berechtigt, von der BundesrechenzentrumGmbH die elektronische Übermittlung elektronisch eingereichter Jahresabschlüsse gegen kostendeckendes Entgelt zu verlangen, soweit sie diese Daten zur Erfüllung der ihr gesetzlich oder gemeinschaftsrechtlich zugewiesenen Aufgaben benötigt. Sie ist weiters berechtigt, die Daten an die Bundesanstalt Statistik Österreich weiterzugeben, soweit diese die Daten zur Erfüllung der ihr gesetzlich oder gemeinschaftsrechtlich zugewiesenen Aufgaben benötigt.
 
 ## § 278
@@ -2284,18 +2288,18 @@ Verfolgt der Konzern in Bezug auf einen oder mehrere dieser Belange kein Konzept
 - 2. Die Posten des § 231 Abs. 2 Z 1 bis 3 und 5 und Abs. 3 Z 1 bis 3 dürfen zu einem Posten unter der Bezeichnung „Rohergebnis“ zusammengefasst werden.
 
 ## § 280
-<!-- {"label":"§ 280","id":"NOR40189005","since":"2016-12-06","amended_by":"BGBl. I Nr. 20/2017"} -->
+<!-- {"label":"§ 280","id":"NOR40248508","since":"2022-12-01","amended_by":"BGBl. I Nr. 186/2022"} -->
 
 **Offenlegung des Konzernabschlusses**
-§ 280. (1) Die gesetzlichen Vertreter einer Gesellschaft, die einen Konzernabschluss aufzustellen hat, haben den Konzernabschluss und den Konzernlagebericht sowie gegebenenfalls den gesonderten konsolidierten nichtfinanziellen Bericht, den konsolidierten Corporate Governance-Bericht und den konsolidierten Bericht über Zahlungen an staatliche Stellen mit dem Bestätigungsvermerk gleichzeitig mit dem Jahresabschluss beim Firmenbuchgericht des Sitzes der Gesellschaft einzureichen. § 277 Abs. 3 und Abs. 6 erster Satz gelten sinngemäß. § 277 Abs. 2 ist für die Veröffentlichung des Konzernabschlusses sinngemäß anzuwenden, wenn ein Tochterunternehmen eine große Aktiengesellschaft mit Sitz im Inland ist.
+§ 280. (1) Die gesetzlichen Vertreter einer Gesellschaft, die einen Konzernabschluss aufzustellen hat, haben den Konzernabschluss und den Konzernlagebericht sowie gegebenenfalls den gesonderten konsolidierten nichtfinanziellen Bericht, den konsolidierten Corporate Governance-Bericht und den konsolidierten Bericht über Zahlungen an staatliche Stellen mit dem Bestätigungsvermerk gleichzeitig mit dem Jahresabschluss beim Firmenbuchgericht des Sitzes der Gesellschaft einzureichen. § 277 Abs. 3 und Abs. 6 erster Satz gelten sinngemäß. § 277 Abs. 2 und 2a sind für die Veröffentlichung des Konzernabschlusses sinngemäß anzuwenden, wenn ein Tochterunternehmen eine große Aktiengesellschaft mit Sitz im Inland ist.
 (2) Ist ein Tochterunternehmen in einen ausländischen Konzernabschluß mit befreiender Wirkung gemäß § 245 Abs. 1 einbezogen, so hat es diesen in deutscher Sprache oder in einer in internationalen Finanzkreisen gebräuchlichen Sprache bei dem zuständigen Firmenbuchgericht zu hinterlegen; das gleiche gilt, falls eine große Kapitalgesellschaft in einen ausländischen Konzernabschluß einbezogen ist.
 (Anm.: Abs. 3 und 4 aufgehoben durch BGBl. Nr. 304/1996)
 
 ## § 280a
-<!-- {"label":"§ 280a","id":"NOR12038663","since":"1996-07-01","amended_by":"BGBl. Nr. 304/1996"} -->
+<!-- {"label":"§ 280a","id":"NOR40248509","since":"2022-12-01","amended_by":"BGBl. I Nr. 186/2022"} -->
 
 **Offenlegung der Zweigniederlassungen ausländischer Kapitalgesellschaften**
-§ 280a. Bei Zweigniederlassungen von ausländischen Kapitalgesellschaften haben die Vertreter der Zweigniederlassung die Unterlagen der Rechnungslegung, die nach dem für die Hauptniederlassung der Gesellschaft maßgeblichen Recht erstellt, geprüft und offengelegt worden sind, gemäß den §§ 277, 281 und 282 in deutscher Sprache offenzulegen.
+§ 280a. Sofern bei Zweigniederlassungen ausländischer Kapitalgesellschaften Unterlagen der Rechnungslegung nicht über das System der Registervernetzung nach Art. 22 der Richtlinie (EU) 2017/1132 über bestimmte Aspekte des Gesellschaftsrechts, ABl. Nr. L 169 vom 30.06.2017 S. 46, in der Fassung der Berichtigung ABl. Nr. L 20 vom 24.01.2020 S. 24, in deutscher Sprache oder in einer in internationalen Finanzkreisen gebräuchlichen Sprache abrufbar sind, haben die Vertreter der Zweigniederlassung die Unterlagen der Rechnungslegung, die nach dem für die Hauptniederlassung der Gesellschaft maßgeblichen Recht erstellt, geprüft und offengelegt worden sind, gemäß den §§ 277, 281 und 282 in deutscher Sprache oder in einer in internationalen Finanzkreisen gebräuchlichen Sprache offenzulegen.
 
 ## § 281
 <!-- {"label":"§ 281","id":"NOR40167726","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
