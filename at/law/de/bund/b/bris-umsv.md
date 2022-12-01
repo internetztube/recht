@@ -13,17 +13,17 @@ language_status: "official"
 # BRIS-Umsetzungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40193429","since":"2017-06-01"} -->
+<!-- {"label":"§ 1","id":"NOR40249621","since":"2022-12-01","amended_by":"BGBl. II Nr. 497/2022"} -->
 
-§ 1. Die Rechtsformen der inländischen Rechtsträger, über die Firmenbuchdaten gemäß § 37 Abs. 1 FBG zugänglich gemacht werden und für die ein Informationsaustausch gemäß § 37 Abs. 3 FBG stattfindet, sind:
+§ 1. Die Rechtsformen der inländischen Rechtsträger, über die Firmenbuchdaten gemäß § 37 Abs. 1 FBG zugänglich gemacht werden, sind:
 - 1. die Aktiengesellschaft;
 - 2. die Gesellschaft mit beschränkter Haftung;
 - 3. die Europäische Gesellschaft (SE).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40193430","since":"2017-06-01"} -->
+<!-- {"label":"§ 2","id":"NOR40249622","since":"2022-12-01","amended_by":"BGBl. II Nr. 497/2022"} -->
 
-§ 2. In Bezug auf Zweigniederlassungen ausländischer Rechtsträger werden Firmenbuchdaten gemäß § 37 Abs. 1 FBG zugänglich gemacht und findet ein Informationsaustausch gemäß § 37 Abs. 3 FBG statt, wenn es sich um Zweigniederlassungen von Kapitalgesellschaften handelt, die ihren Satzungssitz in einem EU-Mitgliedstaat oder in einem EWR-Vertragsstaat haben.
+§ 2. In Bezug auf Zweigniederlassungen ausländischer Rechtsträger werden Firmenbuchdaten gemäß § 37 Abs. 1 FBG zugänglich gemacht, wenn es sich um Zweigniederlassungen von Kapitalgesellschaften handelt, die ihren Satzungssitz in einem EU-Mitgliedstaat oder in einem EWR-Vertragsstaat haben.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40193431","since":"2017-06-01"} -->
