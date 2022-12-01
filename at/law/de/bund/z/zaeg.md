@@ -201,16 +201,17 @@ nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen. § 6 Dien
 (5) Sofern im Rahmen des Verfahrens festgestellt wird, dass der/die Antragsteller/Antragstellerin gefälschte Berufsqualifikationsnachweise verwendet hat, hat die Österreichische Zahnärztekammer die zuständigen Behörden der anderen EWR-Vertragsstaaten im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger gerichtlicher Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der/die Berufsangehörige schriftlich zu unterrichten, der/die eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40243948","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
+<!-- {"label":"§ 11","id":"NOR40248303","since":"2022-12-01","amended_by":"BGBl. I Nr. 201/2022"} -->
 
 **4. Abschnitt**
 **Zahnärzteliste**
 **Führung der Zahnärzteliste**
-§ 11. (1) Die Österreichische Zahnärztekammer hat in Zusammenarbeit mit den Landeszahnärztekammern die Anmeldungen für die Ausübung des zahnärztlichen Berufs entgegenzunehmen und eine Liste der zur Berufsausübung berechtigten Angehörigen des zahnärztlichen Berufs (Zahnärzteliste) zu führen.
+§ 11. (1) Die Österreichische Zahnärztekammer als Verantwortliche gemäß Art. 4 Z 7 DSGVO hat die Anmeldungen für die Ausübung des zahnärztlichen Berufs entgegenzunehmen und eine elektronische Liste der zur Berufsausübung berechtigten Angehörigen des zahnärztlichen Berufs (Zahnärzteliste) zu führen.
 (2) Die Zahnärzteliste hat folgende Daten zu enthalten:
 - 1. Eintragungsnummer;
 - 2. Vor- und Familiennamen, gegebenenfalls Geburtsname;
 - 2a. akademischer Grad;
+- 2b. Geschlecht;
 - 3. Geburtsdatum und Geburtsort;
 - 4. Staatsangehörigkeit;
 - 5. Nachweis der abgeschlossenen zahnmedizinischen oder bei partiellem Berufszugang (§ 9 Abs. 1a) entsprechenden Hochschulausbildung;
@@ -241,6 +242,30 @@ in die Zahnärzteliste eintragen lassen. Diese Daten dürfen bei Auskünften aus
 - 4. außerordentlichen Kammermitgliedern
 zu gliedern.
 (6) Die Daten gemäß Abs. 2 sind bis zum Ablauf von 20 Jahren nach der Streichung aus der Zahnärzteliste aufzubewahren.
+
+## § 11a
+<!-- {"label":"§ 11a","id":"NOR40248307","since":"2022-12-01","amended_by":"BGBl. I Nr. 201/2022"} -->
+
+**Datenverarbeitung durch die Landesregierungen und Landesgesundheitsfonds**
+§ 11a. (1) Die Österreichische Zahnärztekammer hat den Landesregierungen und Landesgesundheitsfonds zu Zwecken der Erstellung der regionalen Strukturpläne Gesundheit und der Qualitätssicherung der zahnmedizinischen Versorgung einschließlich der Sicherstellung der Angelegenheiten der Zielsteuerung-Gesundheit auf Landesebene gemäß Art. 9 der Vereinbarungen gemäß Art. 15a BVG Zielsteuerung-Gesundheit nach Maßgabe bundes- oder landesgesetzlicher Vorschriften über standardisierte elektronische Schnittstellen die in Abs. 2 angeführten Daten aus der Zahnärzteliste zur Verfügung zu stellen. Die einen Angehörigen/eine Angehörige des zahnärztlichen Berufs oder Dentistenberufs betreffenden Daten sind nur jenen Landesregierungen und Landesgesundheitsfonds zur Verfügung zu stellen, in dessen Bundesland der/die Angehörige des zahnärztlichen Berufs oder Dentistenberufs Berufssitze und/oder Dienstorte oder bei Wohnsitzzahnärzten/Wohnsitzzahnärztinnen den Wohnsitz hat.
+(2) Auf folgende Daten aus der Zahnärzteliste ist gemäß Abs. 1 Zugriff zu gewähren:
+- 1. Jahr der Geburt,
+- 2. Geschlecht,
+- 3. Staatsangehörigkeit,
+- 4. akademische Grade,
+- 5. Berufs- und Ausbildungsbezeichnungen,
+- 6. auf die gegenwärtige zahnärztliche Verwendung hinweisende Zusätze,
+- 7. von der Österreichischen Zahnärztekammer verliehene oder anerkannte Diplome über die erfolgreiche Absolvierung einer fachlichen Fort- oder Weiterbildung,
+- 8. Amtstitel, verliehene Titel und ausländische Titel und Würden samt Nachweis der Berechtigung zu deren Führung,
+- 9. Art der Berufstätigkeit (freiberufliche Berufsausübung oder Berufsausübung im Rahmen eines Dienstverhältnisses),
+- 10. Postleitzahlen der Berufssitze, Dienstorte oder bei Wohnsitzzahnärzten/Wohnsitzzahnärztinnen des Wohnsitzes einschließlich der beabsichtigten Tätigkeit,
+- 11. Beginn und Ende der zahnärztlichen Tätigkeit,
+- 12. Verträge mit Sozialversicherungsträgern und Krankenfürsorgeanstalten,
+- 13. Einstellung, Unterbrechung, Entziehung, Untersagung, Einschränkung und Wiederaufnahme der Berufsausübung,
+- 14. Eröffnung, Erweiterung und Schließung von Gruppenpraxen sowie Beginn und Ende der Beteiligung an einer solchen,
+- 15. Beginn und Ende einer zahnärztlichen Nebentätigkeit.
+(3) Die Landesregierungen und Landesgesundheitsfonds sind in Angelegenheiten des Art. 10 Abs. 1 Z 12 BVG ermächtigt, die in Abs. 2 aufgelisteten Daten zu den in Abs. 1 normierten Zwecken zu verarbeiten, wobei jede Landesregierung und jeder Landesgesundheitsfonds Verantwortliche/Verantwortlicher gemäß Art. 4 Z 7 DSGVO für die ihr/ihm übermittelten Daten ist. Die Landesregierungen und die Landesgesundheitsfonds sind in Angelegenheiten des Art. 10 Abs. 1 Z 12 BVG verpflichtet, die Daten zu löschen, sofern und sobald diese für die verfolgten Zwecke nicht mehr erforderlich sind, spätestens jedoch nach der Streichung des/der Angehörigen des zahnärztlichen Berufs oder Dentistenberufs aus der Zahnärzteliste.
+(4) (Grundsatzbestimmung) Die Landesgesetzgebung hat in Angelegenheiten des Art. 12 Abs. 1 Z 1 B-VG sicherzustellen, dass die Landesregierungen und die Landesgesundheitsfonds ermächtigt sind, die in Abs. 2 aufgelisteten Daten zu den in Abs. 1 normierten Zwecken zu verarbeiten, wobei jede Landesregierung und jeder Landesgesundheitsfonds Verantwortliche/Verantwortlicher gemäß Art. 4 Z 7 DSGVO für die ihr/ihm übermittelten Daten ist. Die Landesgesetzgebung hat in Angelegenheiten des Art. 12 Abs. 1 Z 1 BVG sicherzustellen, dass die Landesregierungen und die Landesgesundheitsfonds verpflichtet sind, die Daten zu löschen, sofern diese für die verfolgten Zwecke nicht mehr erforderlich sind, spätestens jedoch nach der Streichung des/der Angehörigen des zahnärztlichen Berufs oder Dentistenberufs aus der Zahnärzteliste.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40243940","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
@@ -288,7 +313,7 @@ Die Meldungen gemäß Z 1 bis 3 haben binnen einer Woche, die übrigen Meldungen
 - 2. diese ohne Verzug dem örtlich zuständigen Landeshauptmann mitzuteilen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40243949","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
+<!-- {"label":"§ 15","id":"NOR40248304","since":"2022-12-01","amended_by":"BGBl. I Nr. 201/2022"} -->
 
 **Zahnärzteausweis**
 § 15. (1) Die Österreichische Zahnärztekammer hat Angehörigen des zahnärztlichen Berufs, die in die Zahnärzteliste eingetragen sind, einen mit ihrem Lichtbild versehenen Berufsausweis (Zahnärzteausweis) auszustellen.
