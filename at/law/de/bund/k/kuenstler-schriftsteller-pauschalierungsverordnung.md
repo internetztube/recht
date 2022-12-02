@@ -13,9 +13,9 @@ language_status: "official"
 # Künstler/Schriftsteller-Pauschalierungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40013723","since":"2000-12-30"} -->
+<!-- {"label":"§ 1","id":"NOR40248639","since":"2022-12-02","amended_by":"BGBl. II Nr. 433/2022"} -->
 
-§ 1. Bei einer selbständigen künstlerischen Tätigkeit im Sinne des § 10 Abs. 2 Z 5 des Umsatzsteuergesetzes 1994 oder einer schriftstellerischen Tätigkeit können im Rahmen
+§ 1. Bei einer selbständigen künstlerischen Tätigkeit im Sinne des § 10 Abs. 3 Z 4 des Umsatzsteuergesetzes 1994 oder einer schriftstellerischen Tätigkeit können im Rahmen
 - 1. der Gewinnermittlung bestimmte Betriebsausgaben,
 - 2. der Entrichtung der Umsatzsteuer bestimmte abziehbare Vorsteuerbeträge
 jeweils mit Durchschnittssätzen angesetzt werden. Voraussetzung ist, dass keine Buchführungspflicht besteht und auch nicht freiwillig Bücher geführt werden, die eine Gewinnermittlung nach § 4 Abs. 1 des Einkommensteuergesetzes 1988 ermöglichen.
