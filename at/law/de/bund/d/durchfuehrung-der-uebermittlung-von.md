@@ -23,10 +23,10 @@ language_status: "official"
 § 2. Die Sozialversicherungsanstalt der Selbständigen hat die Datenübermittlung gemäß § 229a Abs. 1 GSVG für den einzelnen Versicherten anzufordern. Die Anforderung hat die Steuernummer, die Beitragsnummer, die ersten fünf Buchstaben des Familiennamens und den Zeitraum, für den Daten angefordert werden, zu enthalten. Die Anforderungen sind der Bundesrechenzentrum Gesellschaft mit beschränkter Haftung in magnetisch gespeicherter Form zur Verfügung zu stellen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40220972","since":"2020-02-27","amended_by":"BGBl. II Nr. 38/2020"} -->
+<!-- {"label":"§ 3","id":"NOR40248610","since":"2022-12-02","amended_by":"BGBl. II Nr. 432/2022"} -->
 
 § 3. (1) Die Bundesrechenzentrum Gesellschaft mit beschränkter Haftung hat gemäß § 229a Abs. 2 GSVG – zur Einbeziehung der nach § 2 Abs. 1 Z 4 GSVG Pflichtversicherten und zur Bemessung der Beiträge – unaufgefordert die in § 229a Abs. 1 GSVG angeführten Daten von Personen, die mit Einkünften aus selbständiger Arbeit oder aus Gewerbebetrieb zur Einkommensteuer veranlagt sind, der Sozialversicherungsanstalt der Selbständigen zu übermitteln. Einkünfte aus selbständiger Arbeit und aus Gewerbebetrieb sind auch für die Kalenderjahre 1995, 1996 und 1997 zu übermitteln.
-(2) Für die in Abs. 1 genannten Personen sind zusätzlich die Daten aus einer Kapitalertragsteueranmeldung (§ 96 Abs. 3 EStG 1988) insoweit elektronisch zur Verfügung zu stellen, als sie sich auf Ausschüttungen an Empfänger beziehen, die in dieser als GSVG-pflichtige Gesellschafter-Geschäftsführer einer Gesellschaft mit beschränkter Haftung genannt sind.
+(2) Für die in Abs. 1 genannten Personen sind zusätzlich die Daten aus einer Kapitalertragsteueranmeldung (§ 96 Abs. 3 EStG 1988) insoweit elektronisch zur Verfügung zu stellen, als sie sich auf Ausschüttungen an Empfänger beziehen, die in dieser als GSVG- oder FSVG-pflichtige Gesellschafter einer Gesellschaft mit beschränkter Haftung genannt sind.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40220973","since":"2020-02-27","amended_by":"BGBl. II Nr. 38/2020"} -->
@@ -44,7 +44,8 @@ language_status: "official"
 § 6. Die Übermittlung von Daten ist mit Inkrafttreten der Verordnung aufzunehmen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40220975","since":"2020-02-27","amended_by":"BGBl. II Nr. 38/2020"} -->
+<!-- {"label":"§ 7","id":"NOR40248611","since":"2022-12-02","amended_by":"BGBl. II Nr. 432/2022"} -->
 
 § 7. (1) § 2 und § 5, jeweils in der Fassung der Verordnung BGBl. II Nr. 38/2020, treten mit 1. Juli 2020 in Kraft.
 (2) § 3 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 38/2020 ist erstmals auf Kapitalertragsteueranmeldungen anzuwenden, die Ausschüttungen betreffen, die im Kalenderjahr 2019 zugeflossen sind. Eine Berücksichtigung erfolgt für Beitragszeiträume ab 1. Jänner 2019.
+(3) § 2 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 432/2022, tritt mit 1. Jänner 2023 in Kraft und ist erstmalig auf Kapitalertragsteueranmeldungen anzuwenden, die Ausschüttungen betreffen, die im Kalenderjahr 2019 zugeflossen sind.
