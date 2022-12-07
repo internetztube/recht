@@ -1044,7 +1044,7 @@ sind Geld- und Ersatzfreiheitsstrafen gegen diese Personen zu verhängen. Der Ge
 - 4. Dem Bundes-Berufsausbildungsbeirat gemäß § 31 gehören zwei vom Bundesminister für Gesundheit zu bestellende Mitglieder mit beratender Stimme an.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40244862","since":"2022-07-01","amended_by":"BGBl. I Nr. 86/2022"} -->
+<!-- {"label":"§ 36","id":"NOR40248383","since":"2022-12-07","amended_by":"BGBl. I Nr. 185/2022"} -->
 
 **Inkrafttreten**
 § 36. (1) Dieses Bundesgesetz tritt hinsichtlich seiner Stammfassung, BGBl. Nr. 142/1969, und der Fassungen durch die Novellen durch die Bundesgesetze BGBl. Nr. 22/1974 (§ 162 Abs. 1 Z 5), 399/1974 (Art. IV), 475/1974, 232/1978, 381/1986, 536/1986 (Art. VII), 617/1987 (Art. I), 23/1993, 256/1993 (Art. 17), BGBl. I Nr. 67/1997 und BGBl. I Nr. 100/1998 zu den sich aus diesen Bundesgesetzen ergebenden Zeitpunkten in Kraft. § 8b, § 13 Abs. 2 lit. j und Abs. 6, § 15 Abs. 1 und 2, § 18 Abs. 1, § 27 Abs. 4 und § 35 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2000 treten mit 1. September 2000 in Kraft. § 32 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft. § 2 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2002 tritt mit dem auf die Kundmachung dieses Gesetzes folgenden Monatsersten in Kraft.
@@ -1065,6 +1065,7 @@ sind Geld- und Ersatzfreiheitsstrafen gegen diese Personen zu verhängen. Der Ge
 (14) § 13 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2021 tritt mit 1. April 2021 in Kraft.
 (15) § 13 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2021 tritt mit 1. Juli 2021 in Kraft.
 (16) § 13 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2022 tritt mit 1. Juli 2022 in Kraft.
+(17) § 19c Abs. 2 und 8, § 19e, § 31c samt Überschrift sowie § 35 in der Fassung des Budgetbegleitgesetzes 2023, BGBl. I Nr. 185/2022, treten mit 1. Jänner 2023 in Kraft. Gleichzeitig treten § 19d Abs. 4 und § 19g Abs. 4 außer Kraft.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12160797","since":"1978-08-01"} -->
