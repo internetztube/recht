@@ -50,17 +50,17 @@ language_status: "official"
 (4) Die Haftungen können auf Euro, auf eine im Zeitpunkt des Vertragsabschlusses frei konvertierbare Währung oder auf eine Verrechnungswährung lauten. Werden Haftungen in fremder Währung übernommen, hat die Umrechnung in Euro zu dem von der Europäischen Zentralbank verlautbarten Referenzkurs für Devisen zu erfolgen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40093625","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"§ 4","id":"NOR40248350","since":"2022-12-07","amended_by":"BGBl. I Nr. 193/2022"} -->
 
-§ 4. (1) Der Bundesminister für Finanzen bestimmt mit Zustimmung des Hauptausschusses des Nationalrates durch Verordnung Richtlinien, nach denen Haftungen gemäß §§ 1 und 2 übernommen werden können.
+§ 4. (1) Der Bundesminister für Finanzen bestimmt mit Zustimmung des Hauptausschusses des Nationalrates durch Verordnung Richtlinien, nach denen Haftungen gemäß §§ 1 und 2 übernommen und abgewickelt werden können.
 (2) Die Richtlinien haben auf den Förderungszweck der Haftungsübernahmen entsprechend Bedacht zu nehmen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40145441","since":"2012-12-29","amended_by":"BGBl. I Nr. 121/2012"} -->
+<!-- {"label":"§ 5","id":"NOR40248351","since":"2022-12-07","amended_by":"BGBl. I Nr. 193/2022"} -->
 
 § 5. (1) Der Bundesminister für Finanzen wird ermächtigt, die banktechnische Behandlung (bankkaufmännische Beurteilung durch Bonitätsprüfung und Bearbeitung) der Ansuchen um Haftungsübernahme, die Ausfertigung der Haftungsverträge, den Abschluss von Rechtsgeschäften gemäß § 2a sowie die Wahrnehmung der Rechte des Bundes aus Haftungsverträgen, ausgenommen deren gerichtliche Geltendmachung, einem Bevollmächtigten des Bundes nach § 1002 ff ABGB zu übertragen. Der Bevollmächtigte muss über die entsprechende Berechtigung zum Betrieb von Bankgeschäften gemäß § 1 Abs. 1 Z 1, 3, 4, 7, 8, 10 und 18 BWG oder gemäß § 9 BWG in Österreich verfügen. Ferner muss er eine solide, zuverlässige und kostengünstige Führung des Ausfuhrförderungsverfahrens gewährleisten. Die Bevollmächtigung ist zwischen Vollmachtgeber und Bevollmächtigtem im einzelnen vertraglich zu regeln. Bei Ansuchen um Haftungsübernahme durch den Bevollmächtigten selbst wird die banktechnische Behandlung, bei Ansuchen von inländischen Exportkreditversicherern wird die Bearbeitung der Oesterreichischen Nationalbank übertragen.
 (2) Zur Begutachtung von Ansuchen um Haftungsübernahme im Sinne der §§ 1 und 2, die im Einzelfall fünfhunderttausend Euro übersteigen, wird ein Beirat beim Bundesministerium für Finanzen eingerichtet. Mitglieder des Beirates, der diese Begutachtung unter gesamtwirtschaftlichen einschließlich ökologischen und beschäftigungspolitischen Aspekten vornimmt, sind:
-- 1. Ein Vertreter des Bundesministeriums für Finanzen als Vorsitzender, je ein Vertreter des Bundeskanzleramtes, des Bundesministeriums für Wirtschaft, Familie und Jugend, des Bundesministeriums für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft sowie des Bundesministeriums für europäische und internationale Angelegenheiten;
+- 1. Ein Vertreter des Bundesministeriums für Finanzen als Vorsitzender, je ein Vertreter des Bundeskanzleramtes, des Bundesministeriums für Arbeit und Wirtschaft, des Bundesministeriums für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft, des Bundesministeriums für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie sowie des Bundesministeriums für europäische und internationale Angelegenheiten;
 - 2. je ein Vertreter der Wirtschaftskammer Österreich, der Bundesarbeitskammer, der Präsidentenkonferenz der Landwirtschaftskammer Österreichs und des Österreichischen Gewerkschaftsbundes;
 - 3. ein Vertreter der Oesterreichischen Nationalbank;
 - 4. ein Vertreter des Bevollmächtigten ohne Stimmrecht.
@@ -119,10 +119,10 @@ Das Gremium hat die Möglichkeit, Experten ohne Stimmrecht beizuziehen. Die Gesc
 (9) Der Bundesminister für Finanzen kann zur Wahrung seiner Interessen im Zusammenhang mit der Übernahme von Haftungen und bei der Abwicklung von Maßnahmen gemäß Abs. 2 einen Beauftragten und einen Stellvertreter des Beauftragten bei der Entwicklungsbank bestellen. Diesen Personen steht das Recht zu, in alle Bücher, Urkunden und sonstigen Schriften der Gesellschaft Einsicht zu nehmen und an allen Hauptversammlungen und Sitzungen des Aufsichtsrates teilzunehmen. Für die Tätigkeit des Beauftragten und seines Stellvertreters kann der Gesellschaft die Entrichtung eines jeweils durch den Bundesminister für Finanzen zu bestimmenden, an den Bundesschatz zu entrichtenden jährlichen Pauschalbetrages vorgeschrieben werden. Die Gebühr hat in einem angemessenen Verhältnis zu den mit der Tätigkeit verbundenen Aufwendungen zu stehen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40191811","since":"2017-04-25","amended_by":"BGBl. I Nr. 43/2017"} -->
+<!-- {"label":"§ 10","id":"NOR40248352","since":"2022-12-07","amended_by":"BGBl. I Nr. 193/2022"} -->
 
 § 10. (1) Soweit sich die in diesem Bundesgesetz verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form für beide Geschlechter. Bei der Anwendung dieser Bezeichnungen auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
-(2) Dieses Bundesgesetz tritt mit 31. Dezember 2022 außer Kraft. Vor diesem Zeitpunkt übernommene Haftungen bleiben hievon unberührt.
+(2) Dieses Bundesgesetz tritt mit 31. Dezember 2027 außer Kraft. Vor diesem Zeitpunkt übernommene Haftungen bleiben hievon unberührt.
 (Anm.: Abs. 3 aufgehoben durch Z 5, BGBl. I Nr. 43/2017)
 
 ## § 11
