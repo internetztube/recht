@@ -664,6 +664,11 @@ Früher errichtete Vereine, welche eine Concession zu den im §. 93 bezeichneten
 
 § 94j. § 59 in der Fassung vor der Gesamtreform des Exekutionsrechts – GREx, BGBl. I Nr. 86/2021 tritt mit Ablauf des 30. Juni 2021 außer Kraft.
 
+## § 94k
+<!-- {"label":"§ 94k","id":"NOR40248539","since":"2022-12-07","amended_by":"BGBl. I Nr. 186/2022"} -->
+
+§ 94k. § 33a Abs. 1, § 40 Abs. 1 und 2 sowie § 81 Abs. 1 in der Fassung des Gesellschaftsrechtlichen Digitalisierungsgesetzes 2022, BGBl. I Nr. 186/2022, treten mit 1. Dezember 2022 in Kraft:
+
 ## § 95
 <!-- {"label":"§ 95","id":"NOR12019958","since":"1989-08-01","amended_by":"BGBl. Nr. 343/1989"} -->
 
@@ -690,6 +695,14 @@ Durch dieses Bundesgesetz werden für Genossenschaften geltende Bestimmungen in 
 
 **(Anm.: aus BGBl. Nr. 81/1974, zu den §§ 55, 78 und 79, RGBl. Nr. 70/1873)**
 § 3. Der Art. I Z 9 bis 11 gilt nicht für Genossenschaften, die vor dem Inkrafttreten dieses Bundesgesetzes aufgelöst worden, und für Genossenschafter, die vor diesem Zeitpunkt ausgeschieden sind. Auf sie sind die diesbezüglichen bisherigen Bestimmungen anzuwenden.
+
+## Art. 8
+<!-- {"label":"Art. 8","id":"NOR40248540","since":"2022-12-07"} -->
+
+**Artikel 8**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 186/2022, zu den §§ 33a, 40 und 81 BGBl. Nr. 70/1873)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie (EU) 2019/1151 zur Änderung der Richtlinie (EU) 2017/1132 im Hinblick auf den Einsatz digitaler Werkzeuge und Verfahren im Gesellschaftsrecht, ABl. Nr. L 186 vom 11.07.2019 S. 80.
 
 ## Art. 11 § 1
 <!-- {"label":"Art. 11 § 1","id":"NOR40098054","since":"2008-05-08"} -->
