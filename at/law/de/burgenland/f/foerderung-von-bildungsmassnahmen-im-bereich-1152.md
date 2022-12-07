@@ -13,11 +13,11 @@ language_status: "official"
 # Förderung von Bildungsmaßnahmen im Bereich Basisbildung sowie zum Nachholen des Pflichtschulabschlusses für die Jahre ab 2018
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"LBG40019671","since":"2018-01-01"} -->
+<!-- {"label":"Art. 1","id":"LBG40025265","since":"2022-12-07","amended_by":"LGBl. Nr. 106/2022"} -->
 
 **Artikel 1**
 **Zielsetzung**
-Um Personen ohne ausreichende Mindestqualifikation (Art. 4 Abs. 2 Z 1 und Art. 4 Abs. 3 Z 1) bessere Zugangschancen zum Arbeitsmarkt zu eröffnen sowie deren soziale Integration zu fördern, wurde durch die Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und den Ländern über die Förderung von Lehrgängen für Erwachsene im Bereich Basisbildung/Grundkompetenzen sowie von Lehrgängen zum Nachholen des Pflichtschulabschlusses, BGBl. I Nr. 39/2012, ein österreichweit einheitliches, zwischen dem Bund und den Ländern abgestimmtes Förderprogramm eingerichtet und mit der Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und den Ländern über die Förderung von Bildungsmaßnahmen im Bereich Basisbildung sowie von Bildungsmaßnahmen zum Nachholen des Pflichtschulabschlusses, BGBl. I Nr. 30/2015, für die Jahre 2015 bis 2017 weitergeführt. Dieses Förderprogramm wird in den Jahren 2018 bis 2021 fortgeführt.
+Um Personen ohne ausreichende Mindestqualifikation (Art. 4 Abs. 2 Z 1 und Art. 4 Abs. 3 Z 1) bessere Zugangschancen zum Arbeitsmarkt zu eröffnen sowie deren soziale Integration zu fördern, wurde durch die Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und den Ländern über die Förderung von Lehrgängen für Erwachsene im Bereich Basisbildung/Grundkompetenzen sowie von Lehrgängen zum Nachholen des Pflichtschulabschlusses, BGBl. I Nr. 39/2012, ein österreichweit einheitliches, zwischen dem Bund und den Ländern abgestimmtes Förderprogramm eingerichtet und mit der Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und den Ländern über die Förderung von Bildungsmaßnahmen im Bereich Basisbildung sowie von Bildungsmaßnahmen zum Nachholen des Pflichtschulabschlusses, BGBl. I Nr. 30/2015, für die Jahre 2015 bis 2017 weitergeführt. Dieses Förderprogramm wird in den Jahren ab 2018 fortgeführt.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG40019670","since":"2018-01-01"} -->
@@ -31,7 +31,7 @@ Um Personen ohne ausreichende Mindestqualifikation (Art. 4 Abs. 2 Z 1 und Art. 4
 (5) Die zur operativen Umsetzung und qualitativen Absicherung der Programmbereiche erforderlichen Detailregelungen sind von der Steuerungsgruppe festzulegen und in einem Programmplanungsdokument öffentlich zugänglich zu machen (Art. 5 Abs. 3 Z 2). Das Programmplanungsdokument hat die Funktion eines gemeinsamen Referenzdokuments für die Bildungsträger und die abwickelnden Stellen (Bund und Länder).
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"LBG40019672","since":"2018-01-01"} -->
+<!-- {"label":"Art. 3","id":"LBG40025266","since":"2022-12-07","amended_by":"LGBl. Nr. 106/2022"} -->
 
 **Artikel 3**
 **Finanzierung**
@@ -65,6 +65,7 @@ Um Personen ohne ausreichende Mindestqualifikation (Art. 4 Abs. 2 Z 1 und Art. 4
 | Summe Bund | 5 167 925 | 5 167 925 | 5 167 925 | 5 167 925 | 20 671 700 |
 | Summe ESF | 2 018 461,75 | 2 018 461,75 | 2 018 461,75 | 2 018 461,75 | 8 073 847 |
 | Gesamtsumme | 49 417 247 |
+(2a) Die für das Jahr 2021 gemäß den Abs. 1 und 2 für den Bund und die Länder vorgesehenen Beträge werden auch für die Jahre ab dem Jahr 2022 bis zum Außerkrafttreten des Finanzausgleichsgesetzes 2017, BGBl. I Nr. 116/2016 (Ende der Finanzausgleichsperiode), vereinbart.
 (3) Die Kosten für den Verwaltungsaufwand im jeweiligen Zuständigkeitsbereich trägt jede Vertragspartei selbst, sofern in dieser Vereinbarung nicht anderes bestimmt ist.
 
 ## Art. 4
@@ -93,7 +94,7 @@ verfügen oder
 - 5. Für den Fall, dass die Teilnehmerin oder der Teilnehmer die Bildungsmaßnahme abgebrochen hat oder nicht zu den Prüfungen angetreten ist, werden 80 % des vollen vereinbarten Kostensatzes gemäß Z 3 oder 4 an den Bildungsträger ausbezahlt.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"LBG40019674","since":"2018-01-01"} -->
+<!-- {"label":"Art. 5","id":"LBG40025267","since":"2022-12-07","amended_by":"LGBl. Nr. 106/2022"} -->
 
 **Artikel 5**
 **Steuerungsgruppe**
@@ -106,17 +107,17 @@ verfügen oder
 - 4. Programmaufsicht, Festlegen der Kriterien für das Monitoring und Bewertung der laufenden Bildungsmaßnahmen;
 - 5. Vorbereitung und Beschlussfassung der Programmevaluation sowie Abnahme von Evaluationsberichten;
 - 6. Erarbeitung von Vorschlägen zur Weiterentwicklung und Verbesserung des Programms, sofern dies erforderlich erscheint und soweit die für die Budgetplanung der Länder und des Bundes maßgeblichen Bestimmungen der vorliegenden Vereinbarung davon nicht berührt sind;
-- 7. wechselseitige Information (Bund – Länder – Geschäftsstelle) sowie Informationsweitergabe an die Bildungsträger in den Ländern und beim Bund.
+- 7. wechselseitige Information (Bund - Länder - Geschäftsstelle) sowie Informationsweitergabe an die Bildungsträger in den Ländern und beim Bund.
 Die Kriterien für das Monitoring gemäß Z 4 sind unter Beachtung der Grundsätze des Datenschutzes so festzulegen, dass ein Personenbezug zu einer Teilnehmerin oder einem Teilnehmer einer Bildungsmaßnahme nicht hergestellt werden kann.
 (4) Die Steuerungsgruppe kann zu den Sitzungen Sachverständige und Auskunftspersonen, insbesondere aus dem Bereich der Wissenschaft und Forschung, beiziehen.
-(5) Die Kosten für das vom jeweiligen Land entsendete Mitglied der Steuerungsgruppe werden vom betreffenden Land getragen, die Kosten für die vom Bundesministerium für Bildung entsendeten Mitglieder trägt der Bund.
+(5) Die Kosten für das vom jeweiligen Land entsendete Mitglied der Steuerungsgruppe werden vom betreffenden Land getragen, die Kosten für die vom Bundesministerium für Bildung, Wissenschaft und Forschung entsendeten Mitglieder trägt der Bund.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"LBG40019675","since":"2018-01-01"} -->
+<!-- {"label":"Art. 6","id":"LBG40025268","since":"2022-12-07","amended_by":"LGBl. Nr. 106/2022"} -->
 
 **Artikel 6**
 **Geschäftsstelle**
-(1) Zur Durchführung der operativen Geschäfte der Steuerungsgruppe und der Akkreditierungsgruppe wird vom Bundesministerium für Bildung eine Geschäftsstelle eingerichtet.
+(1) Zur Durchführung der operativen Geschäfte der Steuerungsgruppe und der Akkreditierungsgruppe wird vom Bundesministerium für Bildung, Wissenschaft und Forschung eine Geschäftsstelle eingerichtet.
 (2) Die Aufgaben der Geschäftsstelle sind insbesondere:
 - 1. Beratung und fachliche Betreuung der Bildungsträger, die eine Akkreditierung anstreben;
 - 2. Vorbereitung und Dokumentation der Sitzungen der Steuerungsgruppe und der Akkreditierungsgruppe;
@@ -141,14 +142,14 @@ Die Kriterien für das Monitoring gemäß Z 4 sind unter Beachtung der Grundsät
 (6) Die Kosten für die Mitglieder der Akkreditierungsgruppe trägt der Bund unter Inanspruchnahme von etwaigen Mitteln des Europäischen Sozialfonds.
 
 ## Art. 8
-<!-- {"label":"Art. 8","id":"LBG40019677","since":"2018-01-01"} -->
+<!-- {"label":"Art. 8","id":"LBG40025269","since":"2022-12-07","amended_by":"LGBl. Nr. 106/2022"} -->
 
 **Artikel 8**
 **Zahlungen des Bundes und der Länder**
 (1) Programmbereich „Basisbildung“: Der Anteil des Bundes an den direkten Förderzahlungen gemäß Art. 3 Abs. 1 wird jährlich im Vorhinein zu Jahresbeginn auf die von den Ländern angegebenen Konten ausbezahlt. Die Länder verpflichten sich, diesen Betrag umgehend an die Bildungsträger auszuzahlen. Der Nachweis der widmungsgemäßen Auszahlung der Mittel des Bundes und der Länder erfolgt mit Abrechnungsstichtag 30. November jedes Jahres.
-(2) Programmbereich „Nachholen des Pflichtschulabschlusses“: Der Anteil des Bundes an den direkten Förderzahlungen gemäß Art. 3 Abs. 2 wird jährlich gegen Nachweis der widmungsgemäßen Auszahlungen der Länderanteile durch die Länder auf die von den Ländern angegebenen Konten ausbezahlt. Der Nachweis der widmungsgemäßen Auszahlung der Länder erfolgt mit Abrechnungsstichtag 30. November jedes Jahres. Die Zahlung des Bundes erfolgt im Dezember desselben Jahres. Der letzte Abrechnungsstichtag ist der 30. Juni 2022.
+(2) Programmbereich „Nachholen des Pflichtschulabschlusses“: Der Anteil des Bundes an den direkten Förderzahlungen gemäß Art. 3 Abs. 2 wird jährlich gegen Nachweis der widmungsgemäßen Auszahlungen der Länderanteile durch die Länder auf die von den Ländern angegebenen Konten ausbezahlt. Der Nachweis der widmungsgemäßen Auszahlung der Länder erfolgt mit Abrechnungsstichtag 30. November jedes Jahres. Die Zahlung des Bundes erfolgt im Dezember desselben Jahres. Der letzte Abrechnungsstichtag ist der der letzten Zahlung folgende 30. Juni.
 (3) Als Nachweis der Angebotsförderung hat das Land die Höhe der Förderung je Programmbereich darzustellen, wobei die Förderbeträge getrennt nach den jeweiligen Bildungsträgern auszuweisen sind.
-(4) Die Auszahlung an die Länder erfolgt durch das Bundesministerium für Bildung. Dieses behält sich die Prüfung der widmungsgemäßen Verwendung der Fördermittel durch die Bildungsträger sowie der ordnungsgemäßen Abrechnung vor. Bei der Auszahlung können allfällige Rückzahlungsverpflichtungen gemäß Art. 11 Abs. 6 aufgerechnet werden.
+(4) Die Auszahlung an die Länder erfolgt durch das Bundesministerium für Bildung, Wissenschaft und Forschung. Dieses behält sich die Prüfung der widmungsgemäßen Verwendung der Fördermittel durch die Bildungsträger sowie der ordnungsgemäßen Abrechnung vor. Bei der Auszahlung können allfällige Rückzahlungsverpflichtungen gemäß Art. 11 Abs. 6 aufgerechnet werden.
 
 ## Art. 9
 <!-- {"label":"Art. 9","id":"LBG40019678","since":"2018-01-01"} -->
@@ -159,12 +160,12 @@ Die Kriterien für das Monitoring gemäß Z 4 sind unter Beachtung der Grundsät
 (2) Eine Verschiebung von Finanzmitteln zwischen den Programmbereichen „Basisbildung“ und „Nachholen des Pflichtschulabschlusses“ ist innerhalb eines Landes bis zu einer Höhe von 20% der vereinbarten maximalen Fördersumme gemäß Art. 3 Abs. 1 und 2 möglich, wenn in einem der beiden Programmbereiche die zur Verfügung gestellten Mittel nicht vollständig ausgeschöpft werden, während im anderen Programmbereich ein erhöhter Bedarf zu konstatieren ist. Voraussetzung für eine solche Verschiebung der Mittel ist die Herstellung des Einvernehmens mit dem Bund.
 
 ## Art. 10
-<!-- {"label":"Art. 10","id":"LBG40019679","since":"2018-01-01"} -->
+<!-- {"label":"Art. 10","id":"LBG40025270","since":"2022-12-07","amended_by":"LGBl. Nr. 106/2022"} -->
 
 **Artikel 10**
 **Publizitätsbestimmungen**
 (1) Die Vertragsparteien verpflichten sich, im Rahmen ihrer Öffentlichkeitsarbeit den gemeinsamen Förderansatz zum Ausdruck zu bringen und auf die partnerschaftliche Aufbringung der Mittel hinzuweisen.
-(2) In sämtlichen programmspezifischen Print- und Online-Produkten sind neben dem entsprechenden sprachlichen Hinweis stets auch das in der Anlage enthaltene Logo der Länder-Bund- Förderinitiative, das Logo des Bundesministeriums für Bildung und das des jeweiligen Landes bzw. der beteiligten Länder an gut sichtbarer Stelle und in angemessener Größe zu platzieren.
+(2) In sämtlichen programmspezifischen Print- und Online-Produkten sind neben dem entsprechenden sprachlichen Hinweis stets auch das in der Anlage enthaltene Logo der Länder-Bund- Förderinitiative, das Logo des Bundesministeriums für Bildung, Wissenschaft und Forschung und das des jeweiligen Landes bzw. der beteiligten Länder an gut sichtbarer Stelle und in angemessener Größe zu platzieren.
 
 ## Art. 11
 <!-- {"label":"Art. 11","id":"LBG40019680","since":"2018-01-01"} -->
@@ -206,25 +207,25 @@ Die Kriterien für das Monitoring gemäß Z 4 sind unter Beachtung der Grundsät
 Fördergeber und Bildungsträger haben insbesondere bei der Gestaltung der Förderverträge und deren Abwicklung die Grundsätze des Datenschutzes zu beachten.
 
 ## Art. 13
-<!-- {"label":"Art. 13","id":"LBG40019682","since":"2018-01-01"} -->
+<!-- {"label":"Art. 13","id":"LBG40025271","since":"2022-12-07","amended_by":"LGBl. Nr. 106/2022"} -->
 
 **Artikel 13**
 **Inanspruchnahme von Mitteln des Europäischen Sozialfonds (ESF) (ausgenommen Burgenland)**
 Soweit vom Bund Mittel des Europäischen Sozialfonds in Anspruch genommen werden, finden die Art. 1 bis 12 mit folgenden Maßgaben Anwendung:
 - 1. Abweichend von Art. 2 Abs. 2 erfolgt die Förderentscheidung durch den Bund nach Maßgabe einer Empfehlung durch das jeweilige Land, das dabei die Kriterien gemäß Art. 12 Abs. 1 zu beachten hat;
-- 2. die vom Bund und den Ländern aufgebrachte Summe gemäß Art. 3 und 4 wird aus Mitteln des Europäischen Sozialfonds erhöht; dies erfolgt nach Maßgabe der konkreten Zuweisung der Mittel des Europäischen Sozialfonds durch die ESF-Verwaltungsbehörde im Bundesministerium für Arbeit, Soziales und Konsumentenschutz;
+- 2. die vom Bund und den Ländern aufgebrachte Summe gemäß Art. 3 und 4 wird aus Mitteln des Europäischen Sozialfonds erhöht; dies erfolgt nach Maßgabe der konkreten Zuweisung der Mittel des Europäischen Sozialfonds durch die ESF-Verwaltungsbehörde im Bundesministerium für Arbeit;
 - 3. abweichend von Art. 8 erfolgen Förderzahlungen der Länder und des Bundes inklusive der Mittel des Europäischen Sozialfonds direkt an die Bildungsträger. Der jährliche Anteil des Bundes wird an die Bildungsträger umgehend ausbezahlt. Die Ausbezahlung der Landesmittel erfolgt bis zum 30. November. Der entsprechende ESF-Anteil wird - bis auf 10 % der genehmigten ESF-Mittel - vom Bund an die Bildungsträger ausbezahlt. Der Restbetrag von 10 % der genehmigten ESF- Mittel wird nach Endabrechnung vom Bund an die Bildungsträger ausbezahlt;
 - 4. Verschiebungen von Finanzmitteln gemäß Art. 9 Abs. 2 sind nur vom Programmbereich „Nachholen des Pflichtschulabschlusses“ in den Programmbereich „Basisbildung“ zulässig;
 - 5. bei der Anwendung des Art. 10 sind die entsprechenden Publizitätsbestimmungen der VO (EU) 1303/2013 zusätzlich zu beachten;
 - 6. bei der Anwendung des Art. 11 sind hinsichtlich Monitoring, Evaluierung und Controlling zusätzlich die VO (EU) 1303/2013 und 1304/2013 zu beachten.
 
 ## Art. 14
-<!-- {"label":"Art. 14","id":"LBG40019683","since":"2018-01-01"} -->
+<!-- {"label":"Art. 14","id":"LBG40025272","since":"2022-12-07","amended_by":"LGBl. Nr. 106/2022"} -->
 
 **Artikel 14**
 **Übergangsbestimmungen**
 (1) Bildungsmaßnahmen, die in der Förderperiode 2015 bis 2017 nach der Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und den Ländern über die Förderung von Bildungsmaßnahmen im Bereich Basisbildung sowie von Bildungsmaßnahmen zum Nachholen des Pflichtschulabschlusses, BGBl. I Nr. 30/2015, gefördert wurden und noch nicht abgeschlossen sind, können mit Mitteln aus dieser Vereinbarung weitergefördert werden.
-(2) Bildungsmaßnahmen, die in der Förderperiode 2018 bis 2021 nach dieser Vereinbarung gefördert werden und bis 31. Dezember 2021 noch nicht abgeschlossen sind, können gleichfalls mit Mitteln aus dieser Vereinbarung weitergefördert werden.
+(2) Bildungsmaßnahmen, die in der Förderperiode ab dem Jahr 2018 nach dieser Vereinbarung gefördert werden und bis zum Ende der Finanzausgleichsperiode noch nicht abgeschlossen sind, können gleichfalls mit Mitteln aus dieser Vereinbarung weitergefördert werden.
 (3) Die nach den Art. 5 bis 7 der Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und den Ländern über die Förderung von Bildungsmaßnahmen für Erwachsene im Bereich Basisbildung sowie von Bildungsmaßnahmen zum Nachholen des Pflichtschulabschlusses, BGBl. I Nr. 30/2015, eingerichtete Steuerungsgruppe, Akkreditierungsgruppe und Geschäftsstelle werden fortgeführt und gelten als im Sinne der Art. 5 bis 7 dieser Vereinbarung als eingerichtet.
 
 ## Art. 15
@@ -239,13 +240,13 @@ so tritt die Vereinbarung mit 1. Jänner 2018 zwischen dem Bund und jenen Lände
 (2) Sind die in Abs. 1 erster oder zweiter Satz angeführten Bedingungen eingetreten, so hat das Bundeskanzleramt das Bundesministerium für Bildung sowie die Länder davon in Kenntnis zu setzen und den Zeitpunkt des Inkrafttretens mitzuteilen.
 
 ## Art. 16
-<!-- {"label":"Art. 16","id":"LBG40019685","since":"2018-01-01"} -->
+<!-- {"label":"Art. 16","id":"LBG40025273","since":"2022-12-07","amended_by":"LGBl. Nr. 106/2022"} -->
 
 **Artikel 16**
 **Geltungsdauer**
-(1) Diese Vereinbarung gilt unter Berücksichtigung der Verrechnungszeiträume gemäß Art. 8 Abs. 1 und 2 bis 31. Dezember 2022.
-(2) Die Vertragsparteien stimmen darin überein, dass das Förderprogramm bei entsprechendem Erfolg fortgesetzt und längerfristig abgesichert werden soll. Die Vertragsparteien werden deshalb im Jänner 2020 und auf Basis der bis dahin vorliegenden Evaluierungsergebnisse Verhandlungen über die zukünftige Gestaltung der Förderung von Bildungsmaßnahmen im Bereich Basisbildung sowie von Bildungsmaßnahmen zum Nachholen des Pflichtschulabschlusses aufnehmen.
-(3) Die Länder werden als Voraussetzung für eine allfällige Verlängerung der Förderinitiative bis zum 31. Dezember 2019 eine den landesspezifischen Erfordernissen Rechnung tragende Bedarfsplanung für die Programmbereiche „Basisbildung“ und „Nachholen des Pflichtschulabschlusses“ erstellen, welche regionalen und zielgruppenspezifischen Kriterien entspricht.
+(1) Diese Vereinbarung gilt unter Berücksichtigung der Verrechnungszeiträume gemäß Art. 8 Abs. 1 und 2 bis 31. Dezember des Jahres, das dem Außerkrafttreten des Finanzausgleichsgesetzes 2017 folgt.
+(2) Die Vertragsparteien stimmen darin überein, dass das Förderprogramm bei entsprechendem Erfolg fortgesetzt und längerfristig abgesichert werden soll. Die Vertragsparteien werden deshalb im Jänner des vorletzten Jahres der Finanzausgleichsperiode und auf Basis der bis dahin vorliegenden Evaluierungsergebnisse Verhandlungen über die zukünftige Gestaltung der Förderung von Bildungsmaßnahmen im Bereich Basisbildung sowie von Bildungsmaßnahmen zum Nachholen des Pflichtschulabschlusses aufnehmen.
+(3) Die Länder werden als Voraussetzung für eine allfällige Verlängerung der Förderinitiative bis zum 1. Jänner des vorletzten Jahres der Finanzausgleichsperiode eine den landesspezifischen Erfordernissen Rechnung tragende Bedarfsplanung für die Programmbereiche „Basisbildung“ und „Nachholen des Pflichtschulabschlusses“ erstellen, welche regionalen und zielgruppenspezifischen Kriterien entspricht.
 
 ## Art. 17
 <!-- {"label":"Art. 17","id":"LBG40019686","since":"2018-01-01"} -->
