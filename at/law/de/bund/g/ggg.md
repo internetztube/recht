@@ -1012,7 +1012,7 @@ Mit diesem Bundesgesetz wird die Richtlinie 2012/17/EU zur Änderung der Richtli
 § 1. Verordnungen zur Vollziehung dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Gleiches gilt für Richtlinien und sonstige organisatorische und technische Maßnahmen zur Vorbereitung der zeitgerechten Umsetzung dieses Bundesgesetzes. Die Verordnungen und Richtlinien dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Wirksamkeit gesetzt werden.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40245664","since":"2022-07-28","amended_by":"BGBl. I Nr. 124/2022"} -->
+<!-- {"label":"Art. 6","id":"NOR40248545","since":"2022-12-07","amended_by":"BGBl. I Nr. 186/2022"} -->
 
 **ARTIKEL VI**
 **In-Kraft-Treten, Übergangsbestimmungen, Aufhebungen**
@@ -1123,6 +1123,7 @@ Mit diesem Bundesgesetz wird die Richtlinie 2012/17/EU zur Änderung der Richtli
 - 75. Wenn zwischen dem 1. März 2022 und dem 1. Juli 2023 eine endgültige Indexzahl veröffentlicht wird, durch die sich der Verbraucherpreisindex 2015 im Vergleich zur Indexzahl für Dezember 2020 um mehr als 5 vH ändert, so hat eine Erhöhung nach § 31a Abs. 1 zu unterbleiben. Erst wenn die von der Bundesanstalt Statistik Austria veröffentlichte endgültige Indexzahl für den Monat Mai 2023 oder für einen späteren Monat um mehr als 5 vH über der Indexzahl für Dezember 2020 liegt, hat eine Neufestsetzung um das Ausmaß der Steigerung stattzufinden, wobei die neuen Beträge ab dem der Veröffentlichung der endgültigen Indexzahl drittfolgenden Monatsersten gelten.
 - 76. § 10 Abs. 3 in der Fassung der Zivilverfahrens-Novelle 2022 tritt mit 29. Mai 2021 in Kraft.
 - 77. Die Tarifpost 13a in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2022 tritt mit 1. Juli 2022 in Kraft und ist in Rechtsmittelverfahren betreffend Entscheidungen der Übernahmekommission anzuwenden, die nach dem 30. Juni 2022 erlassen werden; auf Rechtsmittelverfahren betreffend Entscheidungen der Übernahmekommission, die vor dem 1. Juli 2022 erlassen wurden, ist die Tarifpost 13a in der Fassung vor dem Bundesgesetz BGBl. I Nr. 124/2022 anzuwenden. § 31a ist auf die mit dem Bundesgesetz BGBl. I Nr. 124/2022 neu geschaffenen oder geänderten Gebührentatbestände mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung jeweils die für Dezember 2020 veröffentlichte endgültige Indexzahl des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex ist, wobei die Z 75 anzuwenden ist.
+- 78. § 7 Abs. 1 Z 2 und Z 3a, § 26b, § 28, Tarifpost 9 Anmerkung 16, Tarifpost 10 und Tarifpost 12 in der Fassung des Gesellschaftsrechtlichen Digitalisierungsgesetzes 2022, BGBl. I Nr. 186/2022, treten mit 1. Dezember 2022 in Kraft und sind auf Fälle anzuwenden, in denen der Gebühren auslösende Sachverhalt nach dem 30. November 2022 abschließend verwirklicht wird. § 7 Abs. 1 Z 2a und Z 2b treten mit Ablauf des 30. November 2022 außer Kraft und sind nicht mehr anzuwenden, wenn die Fälligkeit der Gebühr nach diesem Zeitpunkt entsteht. § 31a ist auf die mit dem Gesellschaftsrechtlichen Digitalisierungsgesetz 2022 neu geschaffenen oder geänderten Gebührentatbestände mit der Maßgabe anzuwenden, dass Ausgangsgrundlage für die Neufestsetzung die für Dezember 2020 veröffentlichte endgültige Indexzahl des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex ist, wobei die Z 75 anzuwenden ist.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR40137632","since":"2012-04-25","amended_by":"BGBl. I Nr. 35/2012"} -->
@@ -1132,19 +1133,12 @@ Mit diesem Bundesgesetz wird die Richtlinie 2012/17/EU zur Änderung der Richtli
 Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen betraut; in Ansehung des § 29a für die bei der Kriminalpolizei im Rahmen der Gewährung von Akteneinsicht hergestellten Abschriften, Ablichtungen, Kopien oder Ausdrucke jedoch die Bundesministerin für Inneres.
 
 ## Art. 8
-<!-- {"label":"Art. 8","id":"NOR12160300","since":"1994-03-05"} -->
+<!-- {"label":"Art. 8","id":"NOR40248546","since":"2022-12-07"} -->
 
-**Artikel VIII**
-**Inkrafttreten**
-**Schluß- und Übergangsbestimmungen**
-**(Anm.: aus BGBl. Nr. 153/1994, zu § 32, BGBl. Nr. 501/1984)**
-(1) Art. I Z 1, 2, 3 lit. a, Z 4 und 5, Art. II sowie Art. IV bis VII dieses Bundesgesetzes treten mit 1. März 1994 in Kraft.
-(2) Art. I Z 3 lit. b und Z 6 dieses Bundesgesetzes treten mit 1. Jänner 1995 in Kraft.
-(3) Art. I Z 1, 2, 3 lit. a, Z 4 und 5 und Art. II sind auf Verfahren anzuwenden, die nach dem 28. Februar 1994 eingeleitet werden. Wird der Konkurs wieder aufgenommen (§ 158 Abs. 2 KO), so ist der Tag des Wiederaufnahmebeschlusses maßgebend.
-(4) Stellt der Gemeinschuldner in einem am 1. März 1994 anhängigen Konkursverfahren den Antrag auf Abschluß eines Zwangsausgleichs, so ist § 147 KO in der Fassung des Art. I Z 4 anzuwenden.
-(5) § 277 HGB in der Fassung des Art. IV Z 2 dieses Bundesgesetzes, §§ 104, 125, 126, 127, 188, 195, 211 und 258 AktG in der Fassung des Art. V dieses Bundesgesetzes sowie die §§ 22 und 35 GmbHG in der Fassung des Art. VI Z 3 und 4 dieses Bundesgesetzes sind erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 1993 beginnen.
-(6) § 31a GGG (einschließlich der in dieser Gesetzesstelle genannten Ausgangsgrundlage für die Neufestsetzung fester Gebühren) ist auch für die in Art. VII zahlenmäßig angeführten Beträge anzuwenden.
-(7) Art. VII ist auf Verfahren anzuwenden, die nach dem 28. Februar 1994 eingeleitet werden.
+**Artikel 8**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 186/2022, zu den §§ 7, 26b, 28 und 32 BGBl. Nr. 501/1984)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie (EU) 2019/1151 zur Änderung der Richtlinie (EU) 2017/1132 im Hinblick auf den Einsatz digitaler Werkzeuge und Verfahren im Gesellschaftsrecht, ABl. Nr. L 186 vom 11.07.2019 S. 80.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR40130218","since":"2011-07-28"} -->
