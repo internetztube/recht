@@ -2541,7 +2541,7 @@ Die Prüfung der Angemessenheit der Barabfindung ist nicht erforderlich, wenn si
 § 260. Für Aktiengesellschaften, die auf Grund der hiefür geltenden gesetzlichen Bestimmungen als gemeinnützige Bauvereinigungen anerkannt sind, gelten die §§ 201 bis 211, 260, 274 und 275 UGB sinngemäß, die §§ 268 bis 273 und 276 UGB gelten nicht.
 
 ## § 262
-<!-- {"label":"§ 262","id":"NOR40233221","since":"2021-05-15","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 262","id":"NOR40248485","since":"2022-12-07","amended_by":"BGBl. I Nr. 186/2022"} -->
 
 **FÜNFZEHNTER TEIL**
 **Übergangs- und Schlußbestimmungen**
@@ -2590,6 +2590,7 @@ Die Prüfung der Angemessenheit der Barabfindung ist nicht erforderlich, wenn si
 (41) § 77 tritt mit Ablauf des 9. Juni 2019 außer Kraft. Die §§ 78a bis 78e, § 95a, § 98a, § 104 Abs. 2a, § 108 Abs. 1 und 4 sowie § 128 Abs. 4 in der Fassung des Aktienrechts-Änderungsgesetzes 2019, BGBl. I Nr. 63/2019, treten mit 10. Juni 2019 in Kraft. Die Vergütungspolitik gemäß §§ 78a und 78b ist erstmals der ordentlichen Hauptversammlung in dem Geschäftsjahr vorzulegen, das nach diesem Zeitpunkt zu laufen beginnt. Der Vergütungsbericht gemäß §§ 78c bis 78e ist erstmals der ordentlichen Hauptversammlung im darauf folgenden Geschäftsjahr vorzulegen. § 95a ist auf Geschäfte mit nahestehenden Rechtsträgern anzuwenden, die nach dem 31. Juli 2019 abgeschlossen werden. § 128 Abs. 4 in der Fassung dieses Bundesgesetzes ist auf Hauptversammlungen anzuwenden, deren Einberufung nach dem 9. Juni 2019 bekannt gemacht wurde. § 258 Abs. 1 in der Fassung des Aktienrechts-Änderungsgesetzes 2019, BGBl. I Nr. 63/2019, tritt mit dem auf die Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft.
 (42) § 225f Abs. 5, § 225g Abs. 1, 4 und 6, § 225h Abs. 1, § 225i Abs. 1 und 3, § 225k, § 225l Abs. 1 und 2 und § 225m Abs. 2 Z 2 und Abs. 6 in der Fassung des Aktienrechts-Änderungsgesetzes 2019, BGBl. I Nr. 63/2019, treten mit 1. August 2019 in Kraft und sind auf Verfahren anzuwenden, in denen das Gericht den Beschluss gemäß § 225g Abs. 1 in der Fassung dieses Bundesgesetzes nach dem 31. Juli 2019 fasst. Auf Verfahren, in denen das Gremium zur Überprüfung des Umtauschverhältnisses vor dem 1. August 2019 mit der Erstattung eines Gutachtens beauftragt wurde, sind die bisher geltenden Bestimmungen weiter anzuwenden.
 (43) § 45 Abs. 1 in der Fassung der Gesamtreform des Exekutionsrechts – GREx, BGBl. I Nr. 86/2021 tritt mit 1. Juli 2021 in Kraft. § 62 Abs. 4 in der Fassung vor der der Gesamtreform des Exekutionsrechts – GREx, BGBl. I Nr. 86/2021 tritt mit Ablauf des 30. Juni 2021 außer Kraft.
+(44) § 178 Abs. 1 und 2, § 225m Abs. 6, § 226 Abs. 1 sowie § 243 in der Fassung des Gesellschaftsrechtlichen Digitalisierungsgesetzes 2022, BGBl. I Nr. 186/2022, treten mit 1. Dezember 2022 in Kraft.
 
 ## § 266
 <!-- {"label":"§ 266","id":"NOR40109421","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
@@ -2648,12 +2649,12 @@ Mit diesem Bundesgesetz wird die Richtlinie (EU) 2017/828 zur Änderung der Rich
 Die verbindliche Vorgabe der planmäßigen Abgabe von Aktien einer Arbeitgebergesellschaft im Sinne des § 4d Abs. 5 Z 1 EStG 1988 an die Begünstigten einer Mitarbeiterbeteiligungsstiftung im Sinne des § 4d Abs. 4 EStG durch die Arbeitgebergesellschaften (Mitarbeiterbeteiligungsprogramm) begründet keinen beherrschenden Einfluss auf die Mitarbeiterbeteiligungsstiftung im Sinne des § 244 Abs. 2 Z 3 UGB.
 
 ## Art. 8
-<!-- {"label":"Art. 8","id":"NOR40034187","since":"2002-08-10"} -->
+<!-- {"label":"Art. 8","id":"NOR40248486","since":"2022-12-07"} -->
 
-**Artikel VIII**
-**Umsetzung**
-**(Anm.: aus BGBl. I Nr. 118/2002, zu § 57, BGBl. Nr. 98/1965)**
-Mit diesem Bundesgesetz wird die Richtlinie 2000/35/EG zur Bekämpfung von Zahlungsverzug im Geschäftsverkehr, ABl. Nr. L 200 vom 8. August 2000, S 35, umgesetzt.
+**Artikel 8**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 186/2022, zu den §§ 178, 225m, 226, 243, BGBl. Nr. 98/1965)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie (EU) 2019/1151 zur Änderung der Richtlinie (EU) 2017/1132 im Hinblick auf den Einsatz digitaler Werkzeuge und Verfahren im Gesellschaftsrecht, ABl. Nr. L 186 vom 11.07.2019 S. 80.
 
 ## Art. 8 § 1
 <!-- {"label":"Art. 8 § 1","id":"NOR40061661","since":"2004-12-31"} -->

@@ -5698,7 +5698,7 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (2) Die Verjährung beginnt mit dem Ablaufe des Jahres, in welchem die versicherte Reise beendigt ist, und bei der Versicherung auf Zeit mit dem Ablaufe des Tages, an welchem die Versicherungszeit endet. Sie beginnt, wenn das Schiff verschollen ist, mit dem Ablaufe des Tages, an welchem die Verschollenheitsfrist endet.
 
 ## § 906
-<!-- {"label":"§ 906","id":"NOR40233277","since":"2021-05-15","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 906","id":"NOR40248510","since":"2022-12-07","amended_by":"BGBl. I Nr. 186/2022"} -->
 
 **Inkrafttreten**
 § 906. (1) § 17 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 tritt mit 1. Jänner 1999 in Kraft.
@@ -5753,6 +5753,7 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (49) § 242 Abs. 4 und § 243c Abs. 2 in der Fassung des Aktienrechts-Änderungsgesetzes 2019, BGBl. I Nr. 63/2019, treten mit 10. Juni 2019 in Kraft. Die Angaben zu den Gesamtbezügen der einzelnen Vorstandsmitglieder und zu den Grundsätzen der Vergütungspolitik können erstmals im Corporate Governance-Bericht über jenes Geschäftsjahr unterbleiben, das nach dem 10. Juni 2019 beginnt.
 (50) § 242 Abs. 4 und § 243c Abs. 2 in der Fassung des Aktienrechts-Änderungsgesetzes 2019, BGBl. I Nr. 63/2019, treten mit 10. Juni 2019 in Kraft. Die Angaben zu den Gesamtbezügen der einzelnen Vorstandsmitglieder und zu den Grundsätzen der Vergütungspolitik können erstmals im Corporate Governance-Bericht über jenes Geschäftsjahr unterbleiben, das nach dem 10. Juni 2019 beginnt.
 (51) § 31 Abs. 3, § 141 Abs. 2, § 145 Abs. 2, § 146 Abs. 2, 165 und § 184 Abs. 1 in der Fassung der Gesamtreform des Exekutionsrechts – GREx, BGBl. I Nr. 86/2021 treten mit 1. Juli 2021 in Kraft. § 135 tritt mit Ablauf des 30. Juni 2021 außer Kraft.
+(52) § 10 Abs. 1, 1a und 1b, § 11 Abs. 3, § 15 Abs. 1 und 2, § 243d Abs. 8, § 245 Abs. 3, die Überschrift zu § 267b, § 267c Abs. 2, § 277 Abs. 2a und 4, § 280 Abs. 1 sowie § 280a in der Fassung des Gesellschaftsrechtlichen Digitalisierungsgesetzes 2022, BGBl. I Nr. 186/2022, treten mit 1. Dezember 2022 in Kraft. § 277 Abs. 7 tritt mit Ablauf des 30. November 2022 außer Kraft. § 277, § 280 Abs. 1 und § 280a in der Fassung des Gesellschaftsrechtlichen Digitalisierungsgesetzes 2022 sind erstmalig auf Unterlagen der Rechnungslegung für Geschäftsjahre anzuwenden, die nach dem 30. November 2022 beginnen.
 (_____________________
 Anm. 1: Art. 7 Z 8 der Novelle BGBl. I Nr. 86/2021 lautet: „§ 906 Abs. 49 lautet: „(49) § 196a samt Überschrift ....“. § 906 hat zwei Absätze 49. Dem Inhalt nach dürfte der Abs. 49, der mit Novelle BGBl. I Nr. 46/2019 eingefügt wurde, gemeint sein.)
 
@@ -5835,12 +5836,12 @@ Mit diesem Bundesgesetz wird die Richtlinie (EU) 2017/828 zur Änderung der Rich
 § 1. Die Bestimmungen dieses Bundesgesetzes können erstmalig auf Geschäftsjahre angewendet werden, die nach dem 31. Dezember 1997 beginnen.
 
 ## Art. 8
-<!-- {"label":"Art. 8","id":"NOR40034183","since":"2002-08-10"} -->
+<!-- {"label":"Art. 8","id":"NOR40248511","since":"2022-12-07"} -->
 
-**Artikel VIII**
-**Umsetzung**
-**(Anm.: aus BGBl. I Nr. 118/2002, zu den §§ 352 und 353, dRGBl. S 219/1897)**
-Mit diesem Bundesgesetz wird die Richtlinie 2000/35/EG zur Bekämpfung von Zahlungsverzug im Geschäftsverkehr, ABl. Nr. L 200 vom 8. August 2000, S 35, umgesetzt.
+**Artikel 8**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 186/2022, zu den §§ 10, 11, 15, 243d, 245, 267b, 267c, 277, 280 und 280a dRGBl. S. 219/1897)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie (EU) 2019/1151 zur Änderung der Richtlinie (EU) 2017/1132 im Hinblick auf den Einsatz digitaler Werkzeuge und Verfahren im Gesellschaftsrecht, ABl. Nr. L 186 vom 11.07.2019 S. 80.
 
 ## Art. 8 § 1
 <!-- {"label":"Art. 8 § 1","id":"NOR40061614","since":"2004-12-31"} -->
