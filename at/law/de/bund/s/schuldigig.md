@@ -101,13 +101,14 @@ Die Festlegung der Erfordernisse für die technisch organisatorischen Maßnahmen
 § 9. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40243214","since":"2022-04-14","amended_by":"BGBl. I Nr. 52/2022"} -->
+<!-- {"label":"§ 10","id":"NOR40248426","since":"2022-12-07","amended_by":"BGBl. I Nr. 185/2022"} -->
 
 **Inkrafttreten und Außerkrafttreten**
 § 10. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Die nachstehenden Bestimmungen dieses Bundesgesetzes in der Fassung BGBl. I Nr. 52/2022 treten wie folgt in Kraft:
 - 1. § 2 Abs. 3 sowie § 5 Abs. 3 Z 1 bis Z 4 treten rückwirkend mit 1. September 2021 in Kraft,
 - 2. § 4 Abs. 3 und § 5 Abs. 3 letzter Satz treten mit 1. September 2022 in Kraft.
+(3) Der Titel, § 4 Abs. 1 sowie § 5 Abs. 1 und 3 in der Fassung des Budgetbegleitgesetzes 2023, BGBl. I Nr. 185/2022, treten rückwirkend mit 1. September 2022 in Kraft.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40229765","since":"2021-01-08"} -->
