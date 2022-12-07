@@ -70,7 +70,7 @@ language_status: "official"
 - 10. Unrechtmäßiger Eingang: Der Eingang von Tabakwaren in das Zollgebiet der Union, welche nicht gemäß Art. 201 des Zollkodex in den zollrechtlich freien Verkehr überführt wurden und für die gemäß Art. 79 Abs. 1 des Zollkodex eine Einfuhrzollschuld entstanden ist oder entstanden wäre, wenn die Tabakwaren zollpflichtig gewesen wären.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40221536","since":"2020-10-01","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 4","id":"NOR40248347","since":"2022-12-07","amended_by":"BGBl. I Nr. 185/2022"} -->
 
 **Steuersätze**
 § 4. (1) Die Tabaksteuer beträgt:
@@ -102,9 +102,10 @@ language_status: "official"
   - c) den anhand der Daten zu allen im vorangegangenen Kalenderjahr in den steuerrechtlich freien Verkehr überführten Mengen an Tabak zum Erhitzen ermittelten gewichteten Durchschnittspreis nach Abs. 6,
 jeweils aufgerundet auf vier Nachkommastellen, im Amtsblatt zur Wiener Zeitung kundzumachen, sofern er sich gegenüber dem zuletzt kundgemachten geändert hat. Die neu ermittelten gewichteten Durchschnittspreise gelten jeweils ab dem 1. April des laufenden Kalenderjahres und sind den Berechnungen der Tabaksteuer für Zigaretten bzw. Feinschnitt zugrunde zu legen, für die bzw. den die Tabaksteuerschuld vor dem 1. April des Jahres entsteht, für das ein neu ermittelter gewichteter Durchschnittspreis kundgemacht wird.
 (8) Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung das bei der Ermittlung und Kundmachung der gewichteten Durchschnittspreise nach Abs. 4 bis 7 einzuhaltende Verfahren näher zu regeln.
+(9) Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung vorzusehen, dass Steuersätze nach Abs. 1 Z 1 lit. b, c, d und e, Z 2 lit. b, c, d und e, Z 3 lit. b, c, d und e sowie Z 5 lit. b, c, d und e und die in Abs. 3 genannte Mindestverbrauchsteuer erst zu einem späteren als dem jeweils angegebenen Zeitpunkt anwendbar werden, sofern dies die Inflationsentwicklung erfordert, um wirksame und gezielte Preisdämpfungsmaßnahmen setzen zu können.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40211337","since":"2019-04-01","amended_by":"BGBl. I Nr. 6/2019"} -->
+<!-- {"label":"§ 5","id":"NOR40248348","since":"2022-12-07","amended_by":"BGBl. I Nr. 185/2022"} -->
 
 **Bemessungsgrundlage**
 § 5. (1) Kleinverkaufspreis ist der Preis, zu dem Tabakwaren von befugten Tabakwarenhändlern im gewöhnlichen Geschäftsverkehr an Verbraucher abzugeben sind; Preise, zu denen Tabakwaren nur an einen bestimmten Verbraucherkreis abgegeben werden, sind nicht zu berücksichtigen. Abgaben, denen die Tabakwaren unterliegen, gehören zum Kleinverkaufspreis.
@@ -113,6 +114,7 @@ jeweils aufgerundet auf vier Nachkommastellen, im Amtsblatt zur Wiener Zeitung k
 (4) Hersteller mit Sitz in einem Mitgliedstaat können sich bei der Bestimmung des Kleinverkaufspreises durch eine im Steuergebiet ansässige Person, die zum Bezug von Tabakwaren unter Steueraussetzung berechtigt ist, vertreten lassen.
 (5) Der Kleinverkaufspreis (Abs. 1) ist auf Antrag des Herstellers oder Einführers von der Monopolverwaltung GmbH im „Amtsblatt zur Wiener Zeitung“ zu veröffentlichen, es sei denn, es wurde bereits ein Kleinverkaufspreis gemäß § 9 des Tabakmonopolgesetzes 1996, BGBl. Nr. 830/1995, veröffentlicht. Der jeweils veröffentlichte Kleinverkaufspreis bildet so lange die Grundlage für die Bemessung der Tabaksteuer, als keine neuerliche Veröffentlichung erfolgt.
 (6) Befugte Tabakwarenhändler dürfen Tabakwaren nur zu den in der Wiener Zeitung veröffentlichten Preisen verkaufen. Die Gewährung eines Rabattes, eines Skontos, einer Provision oder einer sonstigen Begünstigung, insbesondere die Gewährung von Zugaben jeder Art, ist verboten.
+(7) Der Bundesminister für Finanzen wird ermächtigt, durch Verordnung das Verfahren zur Veröffentlichung von Kleinverkaufspreisen abweichend von Abs. 5 und 6 näher zu regeln, insbesondere um dieses auf ein elektronisches Verfahren umzustellen und vorzusehen, dass die Monopolverwaltung GmbH eine elektronische Datenbank einrichtet und betreibt, über die Informationen im Zusammenhang mit Kleinverkaufspreisen erfasst und verarbeitet werden können. In der Verordnung ist insbesondere zu regeln, dass die technischen Anforderungen von der Monopolverwaltung GmbH zu definieren und den Betroffenen zur Verfügung zu stellen sind, welche technischen Anforderungen von diesen zu erfüllen sind und dass Änderungen an den Anforderungen den Betroffenen in einem angemessenen Zeitraum vor Umsetzung bekannt zu geben sind.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40240672","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
@@ -646,7 +648,7 @@ Anm. 1: Art. 74 Z 3 der Novelle BGBl. I Nr. 104/2019 lautet: „In … § 32 Abs
 (3) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40240697","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
+<!-- {"label":"§ 43","id":"NOR40248349","since":"2022-12-07","amended_by":"BGBl. I Nr. 185/2022"} -->
 
 § 43. (1) Durch das Bundesgesetz BGBl. I Nr. 227/2021 werden die Richtlinie (EU) 2020/262 zur Festlegung des allgemeinen Verbrauchsteuersystems (Neufassung), ABl. Nr. L 58 vom 27.2.2020 S. 4 einschließlich der Richtlinie 2019/2235 zur Änderung der Richtlinie 2006/112/EG über das gemeinsame Mehrwertsteuersystem und der Richtlinie 2008/118/EG über das allgemeine Verbrauchsteuersystem in Bezug auf Verteidigungsanstrengungen im Rahmen der Union, ABl. Nr. L 336 vom 30.12.2019, S. 10, in österreichisches Recht umgesetzt. Bezugnahmen in anderen Rechtsvorschriften auf die Richtlinie 2008/118/EG gelten als Bezugnahmen auf die Richtlinie (EU) 2020/262.
 (2) Soweit in den Abs. 3 bis 7 nicht anderes bestimmt ist,
@@ -661,3 +663,4 @@ Diese Verpflichtungen gelten bis zum Ablauf des 31. Dezember 2023 nicht, wenn di
 (5) § 29 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 227/2021 ist auf Tabakwaren anzuwenden, die eine natürliche Person nach dem 12. Februar 2023 in das Steuergebiet oder aus dem Steuergebiet verbringt oder verbringen lässt.
 (6) Der Gesetzestitel samt Abschnittsüberschrift vor und die Überschrift zu § 1, § 6 Abs. 1 Z 2 und Abs. 3 Z 1, § 9 Abs. 1 Z 1 und Z 2, § 12 Abs. 1 erster und letzter Satz, § 15 Abs. 2 Z 2 und Abs. 4, § 16 Abs. 4, § 17 Abs. 4, § 18 Abs. 1, § 19 Abs. 3, § 22, § 23 Abs. 2, § 24 Abs. 7, § 29 Abs. 1, der Entfall von § 29a, § 30 Abs. 2 erster Satz und Abs. 3, § 34 Abs. 1, § 37 Abs. 2 Z 2 lit. b und § 42 in der Fassung des Bundesgesetzes BGBl. I Nr. 227/2021 sind ab 1. Jänner 2022 anzuwenden.
 (7) §§ 1 bis 45 in der vor dem Bundesgesetz BGBl. I Nr. 227/2021 geltenden Fassung bleiben vorbehaltlich anderweitiger Regelungen in Abs. 6 weiterhin auf Tabakwaren anwendbar, für die die Steuerschuld vor dem 13. Februar 2023 entstanden ist.
+(8) § 4 Abs. 1 Z 1, 2, 3 und 5 sowie Abs. 3 in der Fassung des Budgetbegleitgesetzes 2023, BGBl. I Nr. 185/2022, treten mit 1. April 2023 in Kraft. § 4 Abs. 9 und § 5 Abs. 7 in der Fassung des genannten Bundesgesetzes treten mit dem der Kundmachung folgenden Tag in Kraft. § 4 Abs. 1 Z 1, 2, 3 und 5 und § 4 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 227/2021 sind weiterhin auf Waren anzuwenden, für welche die Steuerschuld vor dem 1. April 2023 entstanden ist.
