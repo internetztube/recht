@@ -383,8 +383,9 @@ sind auf Grundlage einer transparenten internen Kostenrechnung unter Zugrundeleg
 (3) Mit der Vollziehung der §§ 8 Abs. 3 bis 5, 21 Abs. 2 zweiter Satz und Abs. 3, 22 Abs. 6 sowie 23 ist der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40192157","since":"2017-04-26","amended_by":"BGBl. I Nr. 58/2017"} -->
+<!-- {"label":"§ 27","id":"NOR40248330","since":"2022-12-07","amended_by":"BGBl. I Nr. 189/2022"} -->
 
 **Inkrafttreten von Novellenvorschriften**
 § 27. (1) § 3 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2013 tritt am 1. Jänner 2014 in Kraft.
 (2) § 18 Abs. 8 und § 26 Abs. 1 in der Fassung des Verwaltungsreformgesetzes BMLFUW, BGBl. I Nr. 58/2017, treten mit Ablauf des Tages der Kundmachung in Kraft. Gleichzeitig tritt § 20 Abs. 5 außer Kraft.
+(3) Der Titel und § 8 Abs. 3 in der Fassung des Bundesgesetzes, BGBl. I Nr. 189/2022, tritt mit 1. Jänner 2023 in Kraft.
