@@ -13,9 +13,9 @@ language_status: "official"
 # Ausfuhrfinanzierungsförderungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40191829","since":"2017-04-25","amended_by":"BGBl. I Nr. 42/2017"} -->
+<!-- {"label":"§ 1","id":"NOR40248328","since":"2022-12-07","amended_by":"BGBl. I Nr. 192/2022"} -->
 
-§ 1. (1) Der Bundesminister für Finanzen wird ermächtigt, bis 31. Dezember 2023 namens des Bundes Haftungen in Form von Garantien für Kreditoperationen (Anleihen, Darlehen, Kredite oder sonstige Verpflichtungen) zu übernehmen, die von dem Bevollmächtigten des Bundes gemäß § 5 Abs. 1 Ausfuhrförderungsgesetz, BGBl. Nr. 215/1981, in der jeweils geltenden Fassung, durchgeführt werden, wenn der Erlös der Kreditoperationen
+§ 1. (1) Der Bundesminister für Finanzen wird ermächtigt, bis 31. Dezember 2028 namens des Bundes Haftungen in Form von Garantien für Kreditoperationen (Anleihen, Darlehen, Kredite oder sonstige Verpflichtungen) zu übernehmen, die von dem Bevollmächtigten des Bundes gemäß § 5 Abs. 1 Ausfuhrförderungsgesetz, BGBl. Nr. 215/1981, in der jeweils geltenden Fassung, durchgeführt werden, wenn der Erlös der Kreditoperationen
 - (a) zur vollen oder teilweisen Finanzierung von Rechtsgeschäften oder Rechten, für die der Bund die Haftung nach dem Ausfuhrförderungsgesetz, BGBl. Nr. 215/1981, oder dem Ausfuhrförderungsgesetz 1964, BGBl. Nr. 200, in der jeweils geltenden Fassung, übernommen hat, oder
 - (b) zur vollen oder teilweisen Finanzierung von Rechtsgeschäften oder Rechten, die den gesetzlichen Voraussetzungen des Ausfuhrförderungsgesetzes, BGBl. Nr. 215/1981, in der jeweils geltenden Fassung, entsprechen und für die ein von dem Bevollmächtigten des Bundes überprüfter Kreditversicherer die Haftung übernommen hat, oder
 - (c) zur vollen oder teilweisen Finanzierung von Rechtsgeschäften oder Rechten, die den gesetzlichen Voraussetzungen des Ausfuhrförderungsgesetzes, BGBl. Nr. 215/1981, in der jeweils geltenden Fassung, entsprechen und für die eine Haftung der Austria Wirtschaftsservice G.m.b.H. übernommen wurde, oder
