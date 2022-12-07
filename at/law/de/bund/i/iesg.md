@@ -615,6 +615,12 @@ Anm. 1: vgl. BGBl. II Nr. 216/2009)
 **Inkrafttreten der Novelle BGBl. I Nr. 218/2021**
 § 42. § 1 Abs. 5, § 1a Abs. 4, § 1b Abs. 3, § 4, § 5, § 6 Abs. 3 und 4, § 7 Abs. 1, 2, 4 und 6, § 8 Abs. 2, § 9 Abs. 1, § 10, § 13 Abs. 8, § 13a Abs. 2, 3 und 4, § 13c Abs. 1, § 13f samt Überschrift sowie § 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 218/2021 treten mit 1. Juli 2022 in Kraft.
 
+## § 43
+<!-- {"label":"§ 43","id":"NOR40248365","since":"2022-12-07"} -->
+
+**Inkrafttreten der Novelle BGBl. I Nr. 185/2022**
+§ 43. § 12 Abs. 1 in der Fassung des Budgetbegleitgesetzes 2023, BGBl. I Nr. 185/2022, tritt mit 1. Jänner 2023 in Kraft.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40168777","since":"2015-02-21"} -->
 
