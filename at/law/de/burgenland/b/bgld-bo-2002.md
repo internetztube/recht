@@ -13,12 +13,12 @@ language_status: "official"
 # Burgenländische Betriebsordnung für den nichtlinienmäßigen Personenverkehr 2002
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40003141","since":"2002-09-01"} -->
+<!-- {"label":"§ 1","id":"LBG40025158","since":"2022-12-07","amended_by":"LGBl. Nr. 91/2022"} -->
 
 **I. Allgemeine Bestimmungen**
 **1. Abschnitt Geltungsbereich**
 **§ 1**
-(1) Die nachfolgenden Bestimmungen gelten für die Ausübung des Taxigewerbes, des Mietwagengewerbes mit PKW und des Gästewagengewerbes mit PKW im Land Burgenland hinsichtlich
+(1) Die nachfolgenden Bestimmungen gelten für die Ausübung des Taxigewerbes und des Gästewagengewerbes mit PKW im Land Burgenland hinsichtlich
 - 1. der nach der Eigenart des Gewerbes erforderlichen Beschaffenheit, Ausrüstung und Kennzeichnung der bei der Gewerbeausübung verwendeten Fahrzeuge hinsichtlich ihrer Betriebssicherheit und Eignung und
 - 2. der nach der Eigenart des Gewerbes erforderlichen Betriebs- und Beförderungsbedingungen.
 (2) Die nachfolgenden Bestimmungen sind unbeschadet der bundeseinheitlichen Vorschriften über gewerbepolizeiliche Regelungen für die nichtlinienmäßige Beförderung von Personen mit Fahrzeugen des Straßenverkehrs zu beachten.
@@ -54,20 +54,20 @@ Tiere, die den Fahrbetrieb stören, das Fahrzeug verschmutzen oder nicht ordnung
 Im Taxigewerbe dürfen nur Fahrzeuge in Verwendung genommen werden, wenn von der zuständigen Fachgruppe für die Beförderungsgewerbe mit PKW bestätigt wird, dass sie auch den in den §§ 6 bis 8 angeführten Voraussetzungen entsprechen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40014459","since":"2013-05-23","amended_by":"LGBl. Nr. 31/2013"} -->
+<!-- {"label":"§ 6","id":"LBG40025159","since":"2022-12-07","amended_by":"LGBl. Nr. 91/2022"} -->
 
 **§ 6**
-Taxifahrzeuge müssen eine Außenlänge (größte Länge) von mindestens 4 115 mm aufweisen mindestens vier Türen haben und dem Fahrgast ein bequemes Ein- und Aussteigen ermöglichen. Eine Schiebetür darf an Stelle zweier Türen angebracht werden.
+Taxifahrzeuge müssen eine Außenlänge (größte Länge) von mindestens 4 200 mm aufweisen mindestens vier Türen haben und dem Fahrgast ein bequemes Ein- und Aussteigen ermöglichen. Eine Schiebetür darf an Stelle zweier Türen angebracht werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40014460","since":"2013-05-23","amended_by":"LGBl. Nr. 31/2013"} -->
+<!-- {"label":"§ 7","id":"LBG40025160","since":"2022-12-07","amended_by":"LGBl. Nr. 91/2022"} -->
 
 **§ 7**
 (1) Taxifahrzeuge müssen mit einer funktionierenden Klimaanlage ausgestattet sein.
-(2) Taxifahrzeuge müssen mindestens der Emissionsnorm Euro 5 im Sinne der Verordnung (EG) Nr. 715/2007 des Europäischen Parlaments und des Rates vom 20. Juni 2007 über die Typgenehmigung von Kraftfahrzeugen hinsichtlich der Emissionen von leichten Personenkraftwagen und Nutzfahrzeugen (Euro 5 und Euro 6) und über den Zugang zu Reparatur- und Wartungsinformationen für Fahrzeuge, entsprechen. Ausgenommen davon sind Elektrofahrzeuge, Hybridfahrzeuge und mit Erdgas betriebene Fahrzeuge.
+(2) Taxifahrzeuge müssen mindestens den Euro 6 Emissionsgrenzwerten des Anhangs I der Verordnung (EG) Nr. 715/2007 über die Typengenehmigung von Kraftfahrzeugen hinsichtlich der Emissionen von leichten Personenkraftwagen und Nutzfahrzeugen (Euro 5 und Euro 6) und über den Zugang zu Reparatur- und Wartungsinformationen für Fahrzeuge, ABl. Nr. L 171 vom 29.06.2007 S. 1, in der Fassung der Verordnung (EU) Nr. 858/2018, ABl. Nr. L 151 vom 14.06.2018 S. 1, entsprechen. Bis 31. Dezember 2022 können noch Taxifahrzeuge der Emissionsnorm Euro 5 angemeldet werden. Bisher in Verwendung stehende Fahrzeuge sowie bis 31. Dezember 2022 angemeldete Fahrzeuge können durch den Zulassungsbesitzer bis zu ihrer kraftfahrrechtlichen Abmeldung weiterhin im Taxi-Gewerbe verwendet werden. Ausgenommen davon sind Elektrofahrzeuge, Hybridfahrzeuge und mit Erdgas, Wasserstoff oder E-Fuels betriebene Fahrzeuge.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40014461","since":"2013-05-23","amended_by":"LGBl. Nr. 31/2013"} -->
+<!-- {"label":"§ 8","id":"LBG40025161","since":"2022-12-07","amended_by":"LGBl. Nr. 91/2022"} -->
 
 **§ 8**
 (1) Taxifahrzeuge müssen durch ein auf dem Fahrzeugdach angebrachtes, ausreichend beleuchtbares, gut sichtbares Schild mit der Aufschrift „Taxi” sowie durch ein Kennzeichen der Kennzeichenserie TX gekennzeichnet sein. Die Beleuchtung des Schildes muss mit weißem oder gelbem Licht erfolgen und darf nicht blenden. Das Schild ist bei Dunkelheit oder bei schlechter Sicht zu beleuchten.
@@ -76,13 +76,15 @@ Taxifahrzeuge müssen eine Außenlänge (größte Länge) von mindestens 4 115 m
 (4) Auf Verlangen des Fahrgastes ist das Schild nach Abs. 1 abzunehmen
 - a) bei Fahrten innerhalb der Standortgemeinde, wenn es sich um besondere Anlässe (Hochzeiten, Firmungen, Begräbnisse und dergleichen) handelt oder
 - b) bei Fahrten außerhalb der Standortgemeinde.
+(5) Das Schild nach Abs. 1 kann bei Fahrten im Patiententransport, Schülertransport, Behindertentransport sowie bei Fahrten im Auftrag von Gebietskörperschaften und im Kraftfahrlinienverkehr abgenommen werden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40014462","since":"2013-05-23","amended_by":"LGBl. Nr. 31/2013"} -->
+<!-- {"label":"§ 9","id":"LBG40025167","since":"2022-12-07","amended_by":"LGBl. Nr. 91/2022"} -->
 
 **§ 9**
 (1) Die Verwendung von Ersatzfahrzeugen ist nur vorübergehend und nur unter Einhaltung der in den §§ 6 und 7 angeführten Voraussetzungen erlaubt.
 (2) Die Kennzeichentafeln des auf den Gewerbetreibenden zugelassenen Taxifahrzeuges, an dessen Stelle ein Ersatzfahrzeug verwendet wird, sind im Ersatzfahrzeug mitzuführen und auf Verlangen den Organen der öffentlichen Straßenaufsicht vorzuweisen. Auch das Ersatzfahrzeug ist durch ein Schild im Sinne des § 8 zu kennzeichnen.
+(3) An der Innenseite der Heckscheibe des Ersatzfahrzeuges ist zusätzlich ein Hinweis „Ersatzfahrzeug“ von außen gut ersichtlich anzubringen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"LBG40003150","since":"2002-09-01"} -->
@@ -91,10 +93,11 @@ Taxifahrzeuge müssen eine Außenlänge (größte Länge) von mindestens 4 115 m
 In Gemeinden, in denen verbindliche Tarife festgesetzt sind, müssen Taxifahrzeuge mit einem beleuchtbaren Fahrpreisanzeiger ausgestattet sein. Fahrpreisanzeiger müssen nach den Bestimmungen des Maß- und Eichgesetzes, BGBl. Nr. 152/1950 zuletzt geändert durch BGBl. I Nr. 85/2002, in der jeweils geltenden Fassung geeicht sein.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40003151","since":"2002-09-01"} -->
+<!-- {"label":"§ 11","id":"LBG40025162","since":"2022-12-07","amended_by":"LGBl. Nr. 91/2022"} -->
 
 **§ 11**
-Im Fahrzeuginneren sind der Name und der Standort des Gewerbetreibenden sowie das behördliche Kennzeichen des Fahrzeuges und gegebenenfalls die Tarifsätze am Armaturenbrett ersichtlich zu machen; die Angaben müssen eindeutig und gut lesbar sein.
+(1) Im Fahrzeuginneren sind der Name und der Standort des Gewerbetreibenden sowie das behördliche Kennzeichen des Fahrzeuges und gegebenenfalls die Tarifsätze am Armaturenbrett ersichtlich zu machen; die Angaben müssen eindeutig und gut lesbar sein.
+(2) Die Preise (Tarife) sind deutlich sichtbar und verständlich auszuzeichnen. Keine Auszeichnungspflicht besteht für Fahrten im Patiententransport, Schülertransport, Behindertentransport sowie für Fahrten im Auftrag von Gebietskörperschaften und im Kraftfahrlinienverkehr. Die Preisangabe muss folgende Mindestinhalte aufweisen: Ortspauschale, Kilometertarif und Wartezeitentgelt.
 
 ## § 12
 <!-- {"label":"§ 12","id":"LBG40003152","since":"2002-09-01"} -->
@@ -158,12 +161,11 @@ Andere Personen, ausgenommen bei platzweiser Vergabe der Sitzplätze, oder Tiere
 (2) Der Fahrgast kann ein beliebiges Taxifahrzeug aus der Reihe wählen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG40003160","since":"2002-09-01"} -->
+<!-- {"label":"§ 20","id":"LBG40025163","since":"2022-12-07","amended_by":"LGBl. Nr. 91/2022"} -->
 
 **§ 20**
 (1) Fährt ein Taxifahrzeug vom Standplatz weg, haben die übrigen Fahrzeuge anzuschließen; an nicht angeschlossenen Fahrzeugen kann vorbeigefahren werden.
-(2) Der Taxirufapparat ist bei Ertönen des Signals vom Lenker des ersten Fahrzeuges, wenn dieser verhindert ist, vom Lenker des nächsten Fahrzeuges zu bedienen.
-(3) Die Weitergabe einer am Standplatz entgegengenommenen telefonischen Anforderung an eine Funkzentrale oder an eine Mietwagenunternehmung ist untersagt.
+(2) Die Weitergabe einer am Standplatz entgegengenommenen telefonischen Anforderung an eine Funkzentrale oder an eine Mietwagenunternehmung ist untersagt.
 
 ## § 21
 <!-- {"label":"§ 21","id":"LBG40003161","since":"2002-09-01"} -->
@@ -173,13 +175,10 @@ Andere Personen, ausgenommen bei platzweiser Vergabe der Sitzplätze, oder Tiere
 (2) Fahrten dürfen durch Ankündigung von Abfahrtzeiten, Fahrtzeiten und dgl. nur dann angeboten werden, wenn das Taxifahrzeug gleichzeitig bereitgehalten wird. Die Aufstellung von Fahrpreistafeln ist zulässig. Ankündigungen, die im Widerspruch mit den Bestimmungen der §§ 13 Abs. 1 (Beförderungspflicht) und 19 (Fahrbereitschaft) stehen, sind unzulässig.
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG40008344","since":"2008-03-12","amended_by":"LGBl. Nr. 25/2008"} -->
+<!-- {"label":"§ 22","id":"LBG40025164","since":"2022-12-07","amended_by":"LGBl. Nr. 91/2022"} -->
 
-**III. Besondere Bestimmungen für Mietwagengewerbe mit PKW**
 **§ 22**
-(1) Für das mit Personenkraftwagen betriebene Mietwagengewerbe gelten die Vorschriften der §§ 5, 6, 7, 11 und 12 sinngemäß.
-(2) Die Kennzeichnung als Mietwagenfahrzeug darf nur in einer nicht mit der Kennzeichnung als Taxifahrzeug verwechselbaren Weise erfolgen; insbesondere ist die Verwendung von Dachschildern und -leuchten, Freizeichen und Fahrpreisanzeigern nicht gestattet.
-(3) Die Aufnahme der Fahrgäste darf nur am Standort (in der Betriebsstätte) des Gewerbetreibenden oder an dem Ort erfolgen, der auf Grund einer in der Wohnung oder Betriebsstätte des Gewerbetreibenden eingegangenen Bestellung für die Fahrgastaufnahme vorgegeben ist. Dies gilt auch für Fahrzeuge, die mit Funk oder Telefon ausgestattet sind. Mietwagen müssen nach Beendigung des Auftrages wieder zu einer Betriebsstätte des Gewerbeinhabers zurückkehren. Bei Leerfahrten dürfen Fahrgäste nicht aufgenommen werden, es sei denn, es handelt sich um eine in der Betriebsstätte oder in der Wohnung des Gewerbeinhabers eingelangte Bestellung auf Abholung von Fahrgästen.
+(Anm.: Entfallen mit LGBl. Nr. 91/2022)
 
 ## § 23
 <!-- {"label":"§ 23","id":"LBG40008345","since":"2008-03-12","amended_by":"LGBl. Nr. 25/2008"} -->
@@ -197,18 +196,20 @@ Andere Personen, ausgenommen bei platzweiser Vergabe der Sitzplätze, oder Tiere
 Übertretungen von Bestimmungen dieser Verordnung sind als Verwaltungsübertretungen nach § 15 Abs. 1 Z 5 des Gelegenheitsverkehrs-Gesetzes zu bestrafen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40014464","since":"2013-05-23","amended_by":"LGBl. Nr. 31/2013"} -->
+<!-- {"label":"§ 25","id":"LBG40025165","since":"2022-12-07","amended_by":"LGBl. Nr. 91/2022"} -->
 
 **VI. Schlussbestimmungen**
 **§ 25**
 (1) Diese Verordnung tritt mit 1. September 2002 in Kraft. Mit Inkrafttreten dieser Verordnung tritt die Burgenländische Betriebsordnung für den nichtlinienmäßigen Personenverkehr 1994, LGBl. Nr. 28/1994, außer Kraft.
 (2) § 7 in der Fassung der Novelle LGBl. Nr. 31/2013 gilt nicht für Kraftfahrzeuge, die vor dem Inkrafttreten der Novelle als Taxi oder Mietwagen zum Verkehr zugelassen wurden oder für die zu diesem Zeitpunkt bereits eine verbindliche Bestellung oder ein abgeschlossener Kauf- oder Leasingvertrag vorlag.
+(3) § 1 Abs. 1, §§ 6, 7 Abs. 2, § 8 Abs. 5, § 9 Abs. 3, § 11 Abs. 1 und 2, § 20 Abs. 2 (neu) und § 26 Abs. 4 in der Fassung der Verordnung LGBl. Nr. 91/2022 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfallen § 20 Abs. 2 und § 22 samt Überschrift.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG40014465","since":"2013-05-23","amended_by":"LGBl. Nr. 31/2013"} -->
+<!-- {"label":"§ 26","id":"LBG40025166","since":"2022-12-07","amended_by":"LGBl. Nr. 91/2022"} -->
 
 **§ 26**
 **Notifikationshinweis gemäß Artikel 12 der Richtlinie 98/34/EG**
 (1) Diese Rechtsvorschrift wurde einem Informationsverfahren im Sinne der Richtlinie 98/34/EG des Europäischen Parlamentes und des Rates über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften, welche das Verfahren nach der Richtlinie 83/189/EWG, Abl. Nr. L 204 vom 21. Juli 1998, S. 37, in der Fassung der Richtlinie 98/48/EG des Europäischen Parlamentes und des Rates vom 20. Juli 1998 zur Änderung der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften Abl. Nr. L 217 vom 5. August 1998, S. 18, kodifiziert, unterzogen (Notifikationsnummer 2001/481/A).
 (2) § 3 Abs. 2, 3 und 4, § 4 Abs. 2, §§ 5, 7, 9, 18 Abs. 1, § 22 Abs. 1, § 23 Abs. 2, §§ 24 und 25 Abs. 2 in der Fassung der Novelle LGBl. Nr. 25/2008 wurden unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21. 07. 1998 S. 37, in der Fassung der Richtlinien 98/48/EG, ABl. Nr. L 217 vom 05. 08. 1998 S. 18, und 2006/96/EG, ABl. Nr. L 363 vom 20. 12. 2006 S. 81, notifiziert (Notifikationsnummer 2007/561/A).
 (3) § 3 Abs. 1, §§ 4, 5, 6, 7, 8, 9 und 13 Abs. 3 in der Fassung der Novelle LGBl. Nr. 31/2013 wurden unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG vom 22. Juni 1998 über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998 S. 37, in der Fassung der Richtlinie 98/48/EG vom 20. Juli 1998, ABl. Nr. L 217 vom 05.08.1998 S. 18, notifiziert (Notifikationsnummer 2012/0734/A).
+(4) Die Verordnung in der Fassung LGBl. Nr. 91/2022 wurde als technische Vorschrift nach der Richtlinie 2015/1535/EU über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, notifiziert (Notifikationsnummer 2022/0503/A).
