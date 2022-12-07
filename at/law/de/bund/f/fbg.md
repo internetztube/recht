@@ -426,7 +426,7 @@ bei eingetragenen Personengesellschaften außerdem:
 (3) Bei Privatstiftungen haben die Benachrichtigungen und Zustellungen nach § 41 statt an die Gesellschafter an die zuletzt im Firmenbuch eingetragen gewesenen oder noch aktuell eingetragenen Mitglieder des Vorstands und gegebenenfalls des Aufsichtsrats sowie an den derzeitigen oder letzten Stiftungsprüfer zu erfolgen. Soweit Stifter vorhanden sind, sind diese ebenfalls zu verständigen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40245829","since":"2022-07-28","amended_by":"BGBl. I Nr. 116/2022"} -->
+<!-- {"label":"§ 43","id":"NOR40248520","since":"2022-12-07","amended_by":"BGBl. I Nr. 186/2022"} -->
 
 **In-Kraft-Treten**
 § 43. (1) §§ 5a, 6 Z 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2006 treten am 18. August 2006 in Kraft.“
@@ -445,6 +445,7 @@ bei eingetragenen Personengesellschaften außerdem:
 (14) § 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018, tritt mit 1. August 2018 in Kraft. Eintragungen über die Bestellung eines Sachwalters sind nach Ablauf des 30. Juni 2019 über Auftrag des Bundesministers für Verfassung, Reformen, Deregulierung und Justiz automatisiert zu löschen.
 (15) § 22 Abs. 1 sowie § 40 Abs. 1 bis 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
 (16) § 34 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2022 tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(17) § 20a, § 21 Abs. 2, § 26 Abs. 2, § 33 Abs. 5, § 34 Abs. 1b, § 35b Abs. 3 sowie § 37 Abs. 1, 3 und 4 in der Fassung des Gesellschaftsrechtlichen Digitalisierungsgesetzes 2022, BGBl. I Nr. 186/2022, treten mit 1. Dezember 2022 in Kraft. Die Änderung der Verordnung nach § 37 Abs. 4 darf bereits vor dem 1. Dezember 2022 erlassen, jedoch frühestens mit diesem Zeitpunkt in Kraft gesetzt werden.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40168754","since":"2015-02-21"} -->
@@ -478,6 +479,14 @@ Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/138/EG betreffend di
 **Umsetzungshinweis**
 **(Anm.: aus BGBl. I Nr. 60/2017, zu den §§ 13, 22, 33, 34, 37, 40, 41 und 42, BGBl. Nr. 10/1991)**
 Mit diesem Bundesgesetz wird die Richtlinie 2012/17/EU zur Änderung der Richtlinie 89/666/EWG sowie der Richtlinien 2005/56/EG und 2009/101/EG in Bezug auf die Verknüpfung von Zentral-, Handels- und Gesellschaftsregistern, ABl. Nr. L 156 vom 16.06.2012 S. 1, umgesetzt.
+
+## Art. 8
+<!-- {"label":"Art. 8","id":"NOR40248522","since":"2022-12-07"} -->
+
+**Artikel 8**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 186/2022, zu den §§ 20a, 21, 26, 33, 34, 35b und 37 BGBl. Nr. 10/1991)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie (EU) 2019/1151 zur Änderung der Richtlinie (EU) 2017/1132 im Hinblick auf den Einsatz digitaler Werkzeuge und Verfahren im Gesellschaftsrecht, ABl. Nr. L 186 vom 11.07.2019 S. 80.
 
 ## Art. 8 § 1
 <!-- {"label":"Art. 8 § 1","id":"NOR40061657","since":"2004-12-31"} -->
@@ -610,7 +619,7 @@ Mit diesem Bundesgesetz wird die Richtlinie 2009/109/EG zur Änderung der Richtl
 (16) Der Bundesminister für Justiz hat nach Anhörung der Österreichischen Notariatskammer unter Bedachtnahme auf den Fortschritt der Umstellung des Firmenbuchs auf automationsunterstützte Datenverarbeitung und die technischen Möglichkeiten für die einzelnen Amtsstellen von Amts wegen mit Bescheid den Zeitpunkt festzusetzen, bis zu dem die technischen Voraussetzungen für die Firmenbuchabfrage in der Amtsstelle geschaffen werden müssen.
 
 ## Art. 24
-<!-- {"label":"Art. 24","id":"NOR40070270","since":"2005-10-28","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"Art. 24","id":"NOR40248513","since":"2022-12-07","amended_by":"BGBl. I Nr. 186/2022"} -->
 
 **Artikel XXIV**
 **Inkrafttreten, Aufhebung von Rechtsvorschriften, Vollziehungsklausel**
@@ -619,6 +628,7 @@ Mit diesem Bundesgesetz wird die Richtlinie 2009/109/EG zur Änderung der Richtl
 (1b) Art. I § 2 Z 12, Art. I § 5 Z 2, 4a und 6, Art. I § 5a, Art. I § 22 Abs. 2a, Art. I § 33 Abs. 5 und Art. I § 41 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2004 treten am 8. Oktober 2004 in Kraft. Die nach Art. I § 5 Z 2 geforderten Angaben sind mit der nächsten Anmeldung zum Firmenbuch nachzuholen.
 (1c) § 3 Z 4a und Z 14a, § 10 Abs. 4, § 16 Abs. 1, § 18, § 20 Abs. 1, § 21 Abs. 2 bis 5 und § 41 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2004 treten mit 1. Jänner 2005 in Kraft.
 (1d) § 2, § 3 Z 8 und 10, § 4, § 5 Z 3, § 6 Abs. 1 Z 7, § 9, § 14 Abs. 2, § 21 Abs. 3, § 22 Abs. 2 lit. a und lit. c, § 33 Abs. 1, § 35, § 40 Abs. 1 und § 41 FBG sowie Art XXIII Abs. 15 BGBl. Nr. 10/1991 in der Fassung des Handelsrechts-Änderungsgesetzes, BGBl. I Nr. 120/2005, treten mit 1. Jänner 2007 in Kraft; jedoch kann eine Europäische Genossenschaft (SCE) schon mit der Geltung der Verordnung Nr. 1435/2003 des Rates vom 22. Juli 2003 über das Statut der Europäischen Genossenschaft eingetragen werden. § 4 Z 4 und § 25 FBG treten mit Ablauf des 31. Dezember 2006 außer Kraft; jedoch ist § 4 Z 4 auf Personengesellschaften, die vor diesem Zeitpunkt entstanden sind, weiter anzuwenden.
+(1e) Art. XXIII Abs. 15 tritt mit Ablauf des 30. November 2022 außer Kraft.
 (2) Mit Ablauf des 31. Dezember 1990 treten folgende bundesgesetzliche Rechtsvorschriften außer Kraft:
 - 1. die Verordnung, RGBl. Nr. 71/1873, in betreff der Anlegung und Führung des Genossenschaftsregisters, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 91/1976;
 - 2. die §§ 125a bis 130, 132 bis 146 und 148 Abs. 1 des Siebenten Abschnitts „Handelssachen des Gesetzes über die Angelegenheiten der freiwilligen Gerichtsbarkeit, dRGBl. 1898 S 189;
