@@ -832,7 +832,7 @@ zu überweisen, die den Mitteln gemäß § 6 Abs. 1 Z 1 zuzuschlagen sind.
 (2) Die in diesem Bundesgesetz verwendeten Funktionsbezeichnungen sind geschlechtsneutral zu verstehen.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40242588","since":"2022-03-19","amended_by":"BGBl. I Nr. 26/2022"} -->
+<!-- {"label":"§ 53","id":"NOR40248498","since":"2022-12-07","amended_by":"BGBl. I Nr. 185/2022"} -->
 
 **Inkrafttreten**
 § 53. (1) Dieses Bundesgesetz tritt mit 1. April 1993 in Kraft.
@@ -855,7 +855,7 @@ zu überweisen, die den Mitteln gemäß § 6 Abs. 1 Z 1 zuzuschlagen sind.
 (15) § 6 Abs. 2d und § 35 erster und zweiter Satz in der Fassung des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012, treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (16) Die § 1 Z 3, § 6 Abs. 1 Z 4 und 5, Abs. 1a Z 4 und 5 sowie Abs. 3 Z 4 und 5, § 12 Abs. 8 und der 5a. Abschnitt in der Fassung des Budgetbegleitgesetzes 2014, BGBl. I Nr. 40/2014, treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (17) § 6 Abs. 2 in der Fassung des Bundesgesetzes, BGBl. I Nr. 51/2015 tritt mit 1. Jänner 2015 in Kraft.
-(Anm.: Abs. 18 ist mit 31.12.2021 außer Kraft getreten)
+(Anm. : Abs. 18 ist mit 31.12.2021 außer Kraft getreten)
 (19) § 14 in der Fassung des Verwaltungsreformgesetzes BMLFUW, BGBl. I Nr. 58/2017, tritt mit Ablauf des Tages der Kundmachung in Kraft; gleichzeitig tritt § 48 samt Überschrift außer Kraft.
 (20) § 6 Abs. 2f in der Fassung des Bundesgesetzes BGBl. I Nr. 39/2018 tritt mit 1. Jänner 2018 in Kraft.
 (21) § 6 Abs. 2e und § 51 Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 95/2020 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
@@ -864,3 +864,4 @@ zu überweisen, die den Mitteln gemäß § 6 Abs. 1 Z 1 zuzuschlagen sind.
 (24) § 6 Abs. 2f Z 3, § 23 Abs. 1 Z 4, § 23 Abs. 3, § 24 Abs. 1 Z 1a, § 25 Abs, 1 Z 1a und § 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2021 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 (25) § 6 Abs. 2f Z 1a bis 1c in der Fassung des Bundesgesetzes BGBl. I Nr. 202/2021 tritt mit 1. Jänner 2022 in Kraft.
 (26) Der Titel, § 1 Z 1 bis 5, § 2 Abs. 2, § 3 Abs. 2 und 3, § 5, § 6 Abs. 1 samt Überschrift, § 6 Abs. 1a Z 3, 5 und 6, Abs. 1b Z 3, 5 und 6, Abs. 3 Z 2, 3, 5 und 6, Abs. 4, § 6a samt Überschrift, § 7 Z 3 bis 5, § 9 Abs. 2 und 4, § 10 Abs. 4, § 11 Abs. 1, § 11a samt Überschrift, § 12 Abs. 2 und Abs. 8 Z 2, § 13 Abs. 5 Z 1 bis 3, § 23 Abs. 1, § 24 Abs. 1, § 27 Abs. 1 und 2, die Überschrift des 4. Abschnittes, die Überschrift des § 29, § 29a samt Überschrift, § 30 samt Überschrift, § 30a samt Überschrift, § 31, § 34 Abs. 2 der 5b. Abschnitt sowie § 49 Z 1, 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2022 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+(27) § 2 Abs. 1, § 6 Abs. 2a, § 6 Abs. 2f Z 1a bis 3 und Abs. 4, § 12 Abs. 2, § 13 Abs. 5 Z 2, § 17 Abs. 1 Z 3, § 23 Abs. 1, 2 und 4, § 24 Abs. 2, § 25 Abs. 1 Z 1, 1a, 2, 3 und 4, § 26 Abs. 1 und 2, § 49 Z 1 lit. a und b, § 51 Abs. 5a sowie der Anhang in der Fassung des Budgetbegleitgesetzes 2023, BGBl. I Nr. 185/2022, treten mit 1. Jänner 2023 in Kraft.
