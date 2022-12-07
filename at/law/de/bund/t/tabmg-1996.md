@@ -670,3 +670,8 @@ Dieser Zuschlag ist jeweils dem Solidaritäts- und Strukturfonds für Tabaktrafi
 
 § 47l. (1) § 14a Abs. 2, § 16 Abs. 5, § 30, § 35 Abs. 6 und 9, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019, treten mit 1. Jänner 2020 in Kraft.
 (2) § 38 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019 tritt mit 1. April 2020 in Kraft.
+
+## § 47m
+<!-- {"label":"§ 47m","id":"NOR40248356","since":"2022-12-07","amended_by":"BGBl. I Nr. 185/2022"} -->
+
+§ 47m. Der Titel und § 38 Abs. 7 in der Fassung des Budgetbegleitgesetzes 2023, BGBl. I Nr. 185/2022, treten mit 1. April 2023 in Kraft.
