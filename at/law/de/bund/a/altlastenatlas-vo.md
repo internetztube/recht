@@ -115,7 +115,7 @@ language_status: "official"
 | Datum der Prioritätenklassifizierung: | 1.12.2020 |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40243864","since":"2022-06-01","amended_by":"BGBl. II Nr. 168/2022"} -->
+<!-- {"label":"Anl. 2","id":"NOR40248794","since":"2022-12-15","amended_by":"BGBl. II Nr. 447/2022"} -->
 
 **Anhang 2**
 | Kärnten |
@@ -194,11 +194,19 @@ language_status: "official"
 | Bezirk: | Spittal an der Drau |
 | Gemeinde: | Baldramsdorf |
 | Katastralgemeinde: | Baldramsdorf (73402) |
-| Grundstücksnummern: | .151, .225, .226, 1629/1, 1632/1, 1632/4, 1637/1, 1637/3, 1637/4, 1638/1, 1639/1, 1639/2, 1639/3, 1639/4, 1640, 1642, 1665/5 |
+| Grundstücksnummern: | .225, 1632/1, 1639/1, 1639/3, 1639/4, 1640/1, 1640/2, 1640/4, 1642, 1648 |
 | Art der Altlast: | Altablagerung |
 | Datum der Altlastausweisung: | 11.5.1994 |
-| Prioritätenklasse: | 2 |
-| Datum der Prioritätenklassifizierung: | 6.7.1994 |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 15.12.2022” |
+| Bezirk: | Spittal an der Drau |
+| Gemeinde: | Baldramsdorf |
+| Katastralgemeinde: | Baldramsdorf (73402) |
+| Grundstücksnummern: | 1629/1, 1632/4, 1637/1, 1637/3, 1637/4, 1638/1, 1639/1, 1640/3, 1701/27 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 11.5.1994 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 15.12.2022 |
 | ALTLAST K11: ECO Wärmetauscher |
 | Bezirk: | Hermagor |
 | Gemeinde: | Kötschach-Mauthen |
@@ -387,7 +395,7 @@ language_status: "official"
 | Datum der Prioritätenklassifizierung: | 1. Juni 2022 |
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40243865","since":"2022-06-01","amended_by":"BGBl. II Nr. 168/2022"} -->
+<!-- {"label":"Anl. 3","id":"NOR40248795","since":"2022-12-15","amended_by":"BGBl. II Nr. 447/2022"} -->
 
 **Anhang 3**
 | Niederösterreich |
@@ -958,11 +966,11 @@ language_status: "official"
 | Prioritätenklasse*): | saniert |
 | Datum der Prioritätenklassifizierung: | 1.7.2018 |
 | ALTLAST N69: Stolllack |
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Mödling Guntramsdorf Guntramsdorf (16111) 171/1 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummer: | Mödling Guntramsdorf Guntramsdorf (16111) 171/1 |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 1.11.2012 |
-| Prioritätenklasse: | 3 |
-| Datum der Prioritätenklassifizierung: | 1.11.2012 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 15.12.2022 |
 | ALTLAST N70: Deponie Rannersdorf |
 | Bezirk*): Gemeinde: Katastralgemeinde: Grundstücksnummern: | Bruck an der Leitha Schwechat Rannersdorf (05217) 66/8, 66/9, 66/16, 66/17, 66/18, 66/19, 81/2, 81/3, 81/4, 87/14, 87/15, 87/16, 87/17, 87/19 |
 | Art der Altlast: | Altablagerung |
@@ -1164,9 +1172,33 @@ language_status: "official"
 | Datum der Altlastausweisung: | 15.10.2021 |
 | Prioritätenklasse: | 1 |
 | Datum der Prioritätenklassifizierung: | 15.10.2021 |
+| ALTLAST N95: Glasfabrik Stölzle Alt-Nagelberg |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummer: | Gmünd Brand-Nagelberg Nagelberg (07221) 149 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 15.12.2022 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 15.12.2022 |
+| ALTLAST N96: Chemische Reinigung Werzinger |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Tulln Tulln an der Donau Tulln (20189) 73, 476 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 15.12.2022 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 15.12.2022 |
+| ALTLAST N97: Bäckerei Hebenstreit |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Tulln Tulln an der Donau Tulln (20189) 473, 474, 475, 476, 477/1 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 15.12.2022 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 15.12.2022 |
+| ALTLAST N98: VEW/Schoeller-Bleckmann – Teilbereich Infrastruktur |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Neunkirchen Ternitz Dunkelstein (23303) 550/1, 622/28, 758 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 15.12.2022 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 15.12.2022 |
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40243868","since":"2022-06-01","amended_by":"BGBl. II Nr. 168/2022"} -->
+<!-- {"label":"Anl. 4","id":"NOR40248796","since":"2022-12-15","amended_by":"BGBl. II Nr. 447/2022"} -->
 
 **Anhang 4**
 | Oberösterreich |
@@ -1554,12 +1586,11 @@ language_status: "official"
 | Bezirk: | Linz |
 | Gemeinde: | Linz |
 | Katastralgemeinde: | Lustenau (45204) |
-| Grundstücksnummern*): | 555/13, 568/7, 570/3, 570/5, 570/8, 570/12, 593/1, 601/1, 601/5, 631/52, 1495/3, 1615/1, 1615/5, 1616/1, 1616/2, 1625/2, 1625/8, 1625/12, 1625/15, 1625/16, 1625/17, 1625/18, 1625/20, 1625/21, 1625/28, 1625/30, 1625/34, 1625/36, 1625/37, 1625/38, 1625/48, 1625/69, 1625/86, 1625/94, 1625/106, 1625/107, 1625/109, 1625/111, 1629, 1639/5, 1639/9, 1639/11, 1639/12, 1639/14, 1640, 1641/5, 1641/6, 1642, 1643/5, 1644, 1645/4, 1645/5, 1645/6, 1651/1, 1651/2, 1651/4, 1651/6, 1651/11, 1652/1, 1652/2, 1663, 1665, 1670/4, 1671/1, 1679/3, 1679/5, 1679/6, 1679/7, 1679/13, 1679/14, 1679/15, 1679/16, 1679/18, 1679/20, 1745, 1746 |
+| Grundstücksnummern: | 555/13, 568/7, 570/3, 570/5, 570/8, 570/12, 593/1, 601/1, 601/5, 631/52, 1495/3, 1615/1, 1615/5, 1616/1, 1616/2, 1625/2, 1625/8, 1625/12, 1625/15, 1625/16, 1625/17, 1625/18, 1625/20, 1625/21, 1625/28, 1625/30, 1625/34, 1625/36, 1625/37, 1625/38, 1625/48, 1625/69, 1625/86, 1625/94, 1625/106, 1625/107, 1625/109, 1625/111, 1629, 1639/5, 1639/9, 1639/11, 1639/12, 1639/14, 1640, 1641/5, 1641/6, 1642, 1643/5, 1644, 1645/4, 1645/5, 1645/6, 1651/1, 1651/2, 1651/4, 1651/6, 1651/11, 1652/1, 1652/2, 1663, 1665, 1670/4, 1671/1, 1679/3, 1679/5, 1679/6, 1679/7, 1679/13, 1679/14, 1679/15, 1679/16, 1679/18, 1679/20, 1745, 1746 |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 16.12.1999 |
-| Prioritätenklasse: | - |
-| Datum der Prioritätenklassifizierung: | - |
-| *) Mit der Verordnung BGBl. II Nr. 168/2022 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 555/13, 570/12, 601/5, 1615/5, 1625/111, 1639/14, 1652/1, 1652/2, 1679/18, 1679/20 wurden ergänzt und die Grundstücksnummern 1615/2, 1625/10, 1625/11, 1625/24, 1625/25, 1625/26, 1625/32, 1625/56, 1625/60, 1625/105, 1625/108, 1625/112, 1652 wurden gestrichen.“ |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 15.12.2022 |
 | ALTLAST O45: Imprägnieranstalt Enns |
 | Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Linz-Land Enns Lorch (45107) .236, 343/6, 343/7, 344/1, 357, 358, 359, 360/1, 360/3, 361/2, 361/5, 361/9, 365/1, 365/6, 387/1, 387/3, 390/1, 390/6, 1700/1 |
 | Art der Altlast: | Altstandort |
@@ -1894,9 +1925,15 @@ language_status: "official"
 | Datum der Altlastausweisung: | 1. Juni 2022 |
 | Prioritätenklasse: | 2 |
 | Datum der Prioritätenklassifizierung: | 1. Juni 2022 |
+| ALTLAST O88: Deponie Molln |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Kirchdorf an der Krems Molln Molln (49008) 661, 662, 664, 1585 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 15.12.2022 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 15.12.2022 |
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40238204","since":"2021-10-15","amended_by":"BGBl. II Nr. 428/2021"} -->
+<!-- {"label":"Anl. 5","id":"NOR40248797","since":"2022-12-15","amended_by":"BGBl. II Nr. 447/2022"} -->
 
 **Anhang 5**
 | Salzburg |
@@ -2061,6 +2098,12 @@ language_status: "official"
 | Datum der Altlastausweisung: | 15.10.2021 |
 | Prioritätenklasse: | - |
 | Datum der Prioritätenklassifizierung: | - |
+| ALTLAST S23: Flughafen Salzburg – Feuerlöschübungsgelände |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Salzburg Salzburg Maxglan (56531) 1173/21, 1173/70, 1173/71, 1173/75, 1173/96, 1183/3 |
+| Art der Altlast: | Altstandort |
+| Datum der Altlastausweisung: | 15.12.2022 |
+| Prioritätenklasse: | 1 |
+| Datum der Prioritätenklassifizierung: | 15.12.2022 |
 
 ## Anl. 6
 <!-- {"label":"Anl. 6","id":"NOR40238205","since":"2021-10-15","amended_by":"BGBl. II Nr. 428/2021"} -->
@@ -2485,7 +2528,7 @@ language_status: "official"
 | Datum der Prioritätenklassifizierung: | 15.10.2021 |
 
 ## Anl. 9
-<!-- {"label":"Anl. 9","id":"NOR40243869","since":"2022-06-01","amended_by":"BGBl. II Nr. 168/2022"} -->
+<!-- {"label":"Anl. 9","id":"NOR40248798","since":"2022-12-15","amended_by":"BGBl. II Nr. 447/2022"} -->
 
 **Anhang 9**
 | Wien |
@@ -2585,12 +2628,14 @@ language_status: "official"
 | Prioritätenklasse: | gesichert |
 | Datum der Prioritätenklassifizierung: | 15.3.2010 |
 | ALTLAST W14: Mineralöllände Hafen Freudenau I |
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Leopoldstadt Wien, Leopoldstadt Leopoldstadt (1657) 5174, 5175, 5179/1, 5179/5, 5180/1, 5180/2, 5180/4, 5180/5, 5180/6, 5180/11, 5180/12, 5180/15, 5180/16, 5180/17, 5181 |
+| Bezirk: | Leopoldstadt |
+| Gemeinde: | Wien, Leopoldstadt |
+| Katastralgemeinde: | Leopoldstadt (1657) |
 | Art der Altlast: | Altstandort |
+| Grundstücksnummern: | 5180/1, 5180/2, 5180/3, 5180/4, 5180/11, 5180/12, 5180/15, 5180/17, 5181, 5183 |
 | Datum der Altlastausweisung: | 9.3.1992 |
-| Prioritätenklasse: | 2 |
-| Datum der Prioritätenklassifizierung: | 20.4.1992 |
-| *) Mit der Verordnung BGBl. II Nr. 104/2013 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 5179, 5180, 5183 wurden gestrichen, die Grundstücksnummern 5179/1, 5179/5, 5180/1, 5180/2, 5180/4, 5180/5, 5180/6, 5180/11, 5180/12, 5180/15, 5180/16, 5180/17 wurden ergänzt. |
+| Prioritätenklasse: | saniert |
+| Datum der Prioritätenklassifizierung: | 15.12.2022 |
 | ALTLAST W15: Langes Feld |
 | Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Floridsdorf Wien, Floridsdorf Leopoldau (01613) 2449, 2465, 2466, 2467, 2468, 2469, 2470, 2471, 2472, 2473, 2474, 2475, 2476, 2477, 2478, 2479, 2480, 2481, 2482, 2483, 2484, 2485, 2486, 2487, 2488, 2489, 2490, 2491, 2492, 2493, 2494, 2495, 2496, 2497, 2498, 2499, 2535, 2536 |
 | Art der Altlast: | Altablagerung |
