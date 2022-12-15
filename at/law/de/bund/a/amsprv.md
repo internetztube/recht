@@ -266,3 +266,8 @@ und örtlich für ganz Wien zuständig.
 <!-- {"label":"§ 23","id":"NOR40244120","since":"2022-05-11","amended_by":"BGBl. II Nr. 183/2022"} -->
 
 § 23. § 3 Z 5 in der Fassung der Verordnung BGBl. II Nr. 183/2022 tritt mit 20. Juni 2022 in Kraft.
+
+## § 24
+<!-- {"label":"§ 24","id":"NOR40248982","since":"2022-12-15","amended_by":"BGBl. II Nr. 458/2022"} -->
+
+§ 24. § 3 Z 2 bis 4 und § 4 Abs. 2 bis 4 in der Fassung der Verordnung BGBl. II Nr. 458/2022 treten mit 1. Jänner 2023 in Kraft.
