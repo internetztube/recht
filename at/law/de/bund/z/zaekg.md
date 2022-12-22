@@ -1417,7 +1417,7 @@ sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzusch
 § 125. Für Disziplinarvergehen von Angehörigen des zahnärztlichen Berufs, hinsichtlich derer mit Ablauf des 31. Dezember 2005 keine Verfolgungshandlung gesetzt oder kein Einleitungsbeschluss gefasst wurde, wird der Fortlauf der Verjährungsfrist gemäß § 56 Abs. 1 vom 1. Jänner 2006 bis zur Konstituierung der Disziplinarorgane erster Instanz nach den Bestimmungen dieses Bundesgesetzes, spätestens bis 30. Juni 2006, gehemmt.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40243947","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
+<!-- {"label":"§ 126","id":"NOR40248311","since":"2022-12-22","amended_by":"BGBl. I Nr. 201/2022"} -->
 
 **2. Abschnitt**
 **Schlussbestimmungen**
@@ -1439,6 +1439,8 @@ sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzusch
 (11) Das Inhaltsverzeichnis, die Überschrift zu § 6, § 6 Abs. 1, 3 und 4, § 7 Abs. 6, § 9 Abs. 4, § 38 Abs. 8, § 50 Abs. 5a, § 53 Abs. 4, § 54 Abs. 6 und § 69 Abs. 7 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
 (12) Mit 1. Juli 2018 tritt § 9 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 in Kraft.
 (13) § 3 Abs. 1a und § 10 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2022 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig tritt § 10 Abs. 1 Z 2 außer Kraft.
+(14) § 11 Abs. 3, § 20 Abs. 1 Z 1, 1a, 4 und 12, § 20 Abs. 4 Z 1, 4 und 5 sowie § 50 Abs. 1, 1a und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 201/2022 treten mit 1. Dezember 2022 in Kraft.
+(15) § 20 Abs. 1 Z 12 und Abs. 4 Z 2 sowie § 52 samt Überschrift treten mit Ablauf des 30. Juni 2026 außer Kraft.
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR40097463","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
