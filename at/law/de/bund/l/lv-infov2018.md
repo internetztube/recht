@@ -264,7 +264,7 @@ zu informieren.
 (3) Wird das Informationsblatt zu Lebensversicherungsprodukten in Schwarz und Weiß ausgedruckt oder fotokopiert, können die in den Absätzen 1 und 2 genannten Bildzeichen auch in Schwarz und Weiß dargestellt werden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40237193","since":"2021-08-06","amended_by":"BGBl. II Nr. 352/2021"} -->
+<!-- {"label":"§ 26","id":"NOR40249239","since":"2022-12-22","amended_by":"BGBl. II Nr. 471/2022"} -->
 
 **8. Abschnitt**
 **Schlussbestimmungen**
@@ -274,6 +274,7 @@ zu informieren.
 (3) § 14 sowie Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 353/2019 treten mit 1. Juni 2020 in Kraft.
 (4) § 14 in der Fassung der Verordnung BGBl. II Nr. 227/2020 tritt mit 1. Juni 2020 in Kraft und mit Ablauf des 31. Juli 2020 außer Kraft. § 14 in der Fassung der Verordnung BGBl. II Nr. 353/2019 tritt abweichend von Abs. 3 mit 1. August 2020 in Kraft.
 (5) § 3 Abs. 1a, § 5 Z 1 und § 9 in der Fassung der Verordnung BGBl. II Nr. 352/2021 treten mit 1. Jänner 2022 in Kraft; § 5 Z 1 in der Fassung der Verordnung BGBl. II Nr. 352/2021 ist auf Geschäftsjahre anwendbar, die nach dem 31. Dezember 2021 beginnen.
+(6) § 1 Abs. 2 Z 2 und 3, der 8. Abschnitt sowie die Gliederungsbezeichnung des 9. Abschnitts in der Fassung der Verordnung BGBl. II Nr. 471/2022 treten mit 1. Jänner 2023 in Kraft. § 13 Abs. 3 tritt mit Ablauf des 31. Dezember 2022 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40219364","since":"2020-06-01","amended_by":"BGBl. II Nr. 353/2019"} -->
