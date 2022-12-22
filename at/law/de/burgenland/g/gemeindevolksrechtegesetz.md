@@ -123,11 +123,11 @@ Bevollmächtigten, der die Unterzeichner des Antrages vertritt, und eines weiter
 (3) Der Antrag auf Durchführung einer Volksbefragung kann bis zur Entscheidung durch den Gemeinderat (§ 11 Abs. 1) vom Bevollmächtigten zurückgezogen werden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40005238","since":"2005-05-14","amended_by":"LGBl. Nr. 37/2005"} -->
+<!-- {"label":"§ 10","id":"LBG40025204","since":"2022-12-22","amended_by":"LGBl. Nr. 104/2022"} -->
 
 **§ 10**
 **Antragslisten**
-(1) Die Antragsteller (§ 8 Abs. 3 lit. b und c) haben in die Antragslisten ihre eigenhändige Unterschrift und ihren Familien- und Vornamen, ihr Geburtsdatum sowie die Adresse ihres Wohnsitzes im Sinne des § 17 der Gemeindewahlordnung 1992, LGBl Nr. 54, in der jeweils geltenden Fassung, in leserlicher Schrift einzutragen.
+(1) Die Antragsteller (§ 8 Abs. 3 lit. b und c) haben in die Antragslisten eigenhändig ihre Unterschrift, ihren Familien- und Vornamen, ihr Geburtsdatum sowie die Adresse ihres Wohnsitzes im Sinne des § 17 der Gemeindewahlordnung 1992, LGBl Nr. 54, in der jeweils geltenden Fassung, in leserlicher Schrift einzutragen.
 (2) Die Antragslisten sind fortlaufend zu numerieren. Sie haben vor der ersten Eintragung zu enthalten:
 - a) den als Frage formulierten Gegenstand der Volksbefragung,
 - b) die Erklärung, daß über den Gegenstand die Durchführung einer Volksbefragung verlangt wird,
@@ -135,6 +135,7 @@ Bevollmächtigten, der die Unterzeichner des Antrages vertritt, und eines weiter
 Auf den weiteren angeschlossenen Blättern genügt der Hinweis auf den Gegenstand der Volksbefragung.
 (3) Jeder Antragsteller darf sich nur einmal in die Antragslisten eintragen. Mehrfacheintragungen gelten als eine Eintragung.
 (4) Die Antragsteller müssen spätestens mit Ablauf des Tages der Einbringung des Antrages (§ 9 Abs. 1) in der Gemeinde das Wahlrecht zum Gemeinderat besitzen.
+(5) Den Antragslisten ist für jeden Antragsteller eine Bestätigung der Gemeinde anzuschließen, dass der Antragsteller in der Gemeinde-Wählerevidenz eingetragen und zur Wahl des Gemeinderates wahlberechtigt ist (Anlage 1). Diese Bestätigung ist von der Gemeinde nur dann zu erteilen, wenn die in der Bestätigung genannte Person vor der zur Führung der Gemeinde-Wählerevidenz zuständigen Gemeinde persönlich erscheint, ihre Identität durch ein mit Lichtbild ausgestattetes Identitätsdokument (zB Reisepass, Personalausweis, Führerschein und dgl.) nachgewiesen hat, die Bestätigung die Angaben über den Antrag auf Volksbefragung (die Nummer der Antragsliste und die fortlaufende Zahl der Antragsliste) enthält und die Unterschrift der in der Bestätigung genannten Person entweder eigenhändig vor der Gemeinde geleistet wurde oder gerichtlich oder notariell beglaubigt ist. Liegen die genannten Voraussetzungen vor, so haben die Gemeinden solche Bestätigungen auf Verlangen unverzüglich auszustellen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"LBG12003195","since":"1988-10-12"} -->
@@ -162,13 +163,13 @@ Auf den weiteren angeschlossenen Blättern genügt der Hinweis auf den Gegenstan
 (7) Der Antrag auf Durchführung einer Volksbefragung kann bis zur Entscheidung durch den Gemeinderat (Abs. 2) vom Bürgermeister zurückgezogen werden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG12006110","since":"1996-05-21","amended_by":"LGBl. Nr. 55/1996"} -->
+<!-- {"label":"§ 12","id":"LBG40025205","since":"2022-12-22","amended_by":"LGBl. Nr. 104/2022"} -->
 
 **3. Abschnitt**
 **Vorbereitung der Volksbefragung**
 **§ 12**
 **Anordnung**
-(1) Der Gemeinderat hat innerhalb von vier Wochen durch Verordnung eine Volksbefragung anzuordnen, wenn er die Durchführung einer Volksbefragung verlangt oder wenn er dem Antrag auf Durchführung einer Volksbefragung gemäß § 11 Abs. 2 oder § 11a Abs. 3 stattgegeben hat.
+(1) Der Gemeinderat hat innerhalb von vier Wochen, im Fall eines stattgebenden Bescheides gemäß § 11 Abs. 2 oder § 11a Abs. 3 innerhalb von zwei Wochen ab Rechtskraft des Bescheides, durch Verordnung eine Volksbefragung anzuordnen, wenn er die Durchführung einer Volksbefragung verlangt oder wenn er dem Antrag auf Durchführung einer Volksbefragung gemäß § 11 Abs. 2 oder § 11a Abs. 3 stattgegeben hat.
 (2) Die Verordnung hat zu enthalten:
 - a) den Tag der Abstimmung, der ein Sonntag oder ein gesetzlicher Feiertag innerhalb von drei Monaten nach Kundmachung der Verordnung (Abs. 3) sein muß,
 - b) die Frage einschließlich allfälliger Entscheidungsmöglichkeiten,
@@ -176,6 +177,13 @@ Auf den weiteren angeschlossenen Blättern genügt der Hinweis auf den Gegenstan
 - d) den Stichtag, der jedoch nicht vor dem Tag der Anordnung der Volksbefragung liegen darf.
 (3) Die Verordnung ist durch Anschlag an der Amtstafel kundzumachen sowie ortsüblich bekanntzumachen.
 (4) Die Durchführung mehrerer Volksbefragungen an einem Tag ist zulässig. Als Tag der Abstimmung darf kein Tag festgesetzt werden, an dem eine Wahl zu einem allgemeinen Vertretungskörper oder die Wahl des Bundespräsidenten stattfindet.
+
+## § 12a
+<!-- {"label":"§ 12a","id":"LBG40025224","since":"2022-12-22","amended_by":"LGBl. Nr. 104/2022"} -->
+
+**§ 12a**
+**Außerordentliche Verhältnisse**
+Wenn eine Teilnahme der Stimmberechtigten an einer Volksbefragung auf Grund von Maßnahmen zum Schutze der Volksgesundheit oder auf Grund von außergewöhnlichen Ereignissen (zB Katastrophen, sanitätsbehördlichen Einschränkungen des täglichen Lebens und dgl.) eingeschränkt ist, ist der Gemeinderat ermächtigt, mit Verordnung die Anordnung der Volksbefragung aufzuheben und gleichzeitig neu anzuordnen.
 
 ## § 13
 <!-- {"label":"§ 13","id":"LBG12003196","since":"1988-10-12"} -->
@@ -203,60 +211,67 @@ Die Verordnung über die Anordnung der Volksbefragung und eine Information über
 (3) Jeder Stimmberechtigte darf nur einmal in den Stimmlisten eingetragen sein.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG12003197","since":"1988-10-12"} -->
+<!-- {"label":"§ 16","id":"LBG40025206","since":"2022-12-22","amended_by":"LGBl. Nr. 104/2022"} -->
 
 **§ 16**
 **Auflegung der Stimmlisten**
-(1) Spätestens am 21. Tag nach der Kundmachung über die Anordnung der Volksbefragung gemäß § 12 Abs. 3 hat die Gemeinde die Stimmlisten in einem allgemein zugänglichen Amtsraum durch zehn Tage während der Amtsstunden zur allgemeinen Einsichtnahme aufzulegen, wobei auch an Samstagen, Sonn- und Feiertagen für mindestens zwei Stunden Gelegenheit zur Einsichtnahme geboten werden muß.
+(1) Spätestens am 21. Tag nach der Kundmachung über die Anordnung der Volksbefragung gemäß § 12 Abs. 3 hat die Gemeinde die Stimmlisten in einem allgemein zugänglichen Amtsraum für einen Zeitraum von zehn Tagen während der Amtsstunden zur allgemeinen Einsichtnahme aufzulegen, wobei auch an Samstagen für mindestens zwei Stunden Gelegenheit zur Einsichtnahme geboten werden muss. An Sonn- und Feiertagen kann die Ermöglichung der Einsichtnahme unterbleiben.
 (2) Die Auflegung der Stimmlisten ist vom Bürgermeister vor Beginn der Einsichtsfrist durch Anschlag an der Amtstafel kundzumachen sowie ortsüblich bekanntzumachen. Die Kundmachung hat Beginn und Ende der Einsichtsfrist, die für die Einsichtnahme bestimmten Stunden, die Bezeichnung der Amtsräume, in denen die Stimmlisten aufliegen und Einsprüche entgegengenommen werden, und die Bestimmungen des § 17 Abs. 1 und 2 als Belehrung zu enthalten.
-(3) Vom ersten Tag der Auflegung an dürfen Änderungen in den Stimmlisten nur mehr auf Grund des Einspruchsverfahrens vorgenommen werden. Ausgenommen hievon ist die Behebung von Formgebrechen, wie Schreibfehlern und dergleichen.
+(3) Vom ersten Tag der Auflegung an dürfen Änderungen in den Stimmlisten nur mehr auf Grund des Berichtigungsverfahrens oder einer Entscheidung des Landesverwaltungsgerichtes (§§ 17 ff) vorgenommen werden. Ausgenommen hievon ist die Behebung von offenbar ausschließlich auf technisch mangelhaftem Betrieb einer automationsunterstützten Datenverarbeitungsanlage beruhenden Unrichtigkeiten in den Eintragungen von Stimmberechtigten, die Behebung von Formgebrechen und die Berichtigung von Schreibfehlern und dergleichen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG12006113","since":"1996-05-21","amended_by":"LGBl. Nr. 55/1996"} -->
+<!-- {"label":"§ 17","id":"LBG40025207","since":"2022-12-22","amended_by":"LGBl. Nr. 104/2022"} -->
 
 **§ 17**
-**Einsprüche gegen die Stimmlisten**
-(1) Innerhalb der Einsichtsfrist (§ 16 Abs. 1) kann jeder österreichische Staatsbürger und jeder Angehörige eines anderen Mitgliedsstaates der Europäischen Union, der entweder in den Stimmlisten eingetragen ist oder für sich das Stimmrecht im Abstimmungsgebiet in Anspruch nimmt, unter Angabe seines Namens und der Wohnadresse gegen die Stimmlisten wegen Aufnahme vermeintlich Nichtstimmberechtigter oder wegen Nichtaufnahme vermeintlich Stimmberechtigter mündlich oder schriftlich Einspruch erheben.
-(2) Einsprüche gegen die Stimmlisten sind, falls sie schriftlich eingebracht werden, für jeden Einzelfall gesondert einzubringen. Einsprüche müssen beim Gemeindeamt (Magistrat) vor Ablauf der Einsichtsfrist erhoben werden oder einlangen.
-(3) Hat der Einspruch das Aufnahmebegehren eines vermeintlich Stimmberechtigten zum Gegenstand, sind auch die zur Begründung notwendigen Belege anzuschließen. Wird im Einspruch die Streichung eines vermeintlich Nichtstimmberechtigten begehrt, ist der Grund hiefür anzugeben.
-(4) Die Gemeindewahlbehörde (Stadtwahlbehörde) hat die Personen, gegen deren Aufnahme in die Stimmlisten Einspruch erhoben wurde, hievon spätestens am Tage nach dem Einlangen des Einspruches unter gleichzeitiger Bekanntgabe der Gründe nachweislich zu verständigen. Den Betroffenen steht es frei, mündlich oder schriftlich Einwendungen an die Gemeindewahlbehörde (Stadtwahlbehörde) zu erheben. Einwendungen können nur berücksichtigt werden, wenn sie binnen drei Tagen nach Zustellung der Verständigung beim Gemeindeamt (Magistrat) eingebracht oder vorgebracht werden. Die Namen der Einspruchswerber unterliegen dem Amtsgeheimnis.
+**Berichtigungsverfahren**
+(1) Innerhalb der Einsichtsfrist (§ 16 Abs. 1) kann jede Person, die die österreichische Staatsbürgerschaft besitzt und jeder Angehörige eines anderen Mitgliedstaates der Europäischen Union, der entweder in der Stimmliste eingetragen ist oder für sich das Stimmrecht im Abstimmungsgebiet in Anspruch nimmt, unter Angabe seines Namens und der Wohnadresse gegen die Stimmliste wegen Aufnahme vermeintlich Nichtstimmberechtigter oder wegen Nichtaufnahme vermeintlich Stimmberechtigter mündlich durch persönliches Erscheinen oder schriftlich einen Antrag auf Berichtigung der Stimmliste einbringen.
+(2) Berichtigungsanträge gegen die Stimmlisten sind, falls sie schriftlich eingebracht werden, für jeden Einzelfall gesondert einzubringen. Berichtigungsanträge müssen beim Gemeindeamt (Magistrat) vor Ablauf der Einsichtsfrist eingebracht werden oder einlangen.
+(3) Hat der Berichtigungsantrag das Aufnahmebegehren eines vermeintlich Stimmberechtigten zum Gegenstand, sind auch die zur Begründung notwendigen Belege, insbesondere ein vom vermeintlich Stimmberechtigten ausgefülltes Wähleranlageblatt (Muster Anlage 1 des Burgenländischen Wählerevidenz-Gesetzes, LGBl. Nr. 5/1996, in der jeweils geltenden Fassung) anzuschließen. Wird im Berichtigungsantrag die Streichung eines vermeintlich Nichtstimmberechtigten begehrt, ist der Grund hierfür anzugeben. Alle Berichtigungsanträge, auch mangelhaft belegte, sind von der Gemeinde entgegenzunehmen und weiterzuleiten.
+(4) Die Gemeinde hat die Personen, gegen deren Aufnahme in die Stimmliste ein Berichtigungsantrag eingebracht wurde, hievon spätestens am Tage nach dem Einlangen des Berichtigungsantrages unter gleichzeitiger Bekanntgabe der Gründe nachweislich zu verständigen. Den Betroffenen steht es frei, mündlich oder schriftlich Einwendungen an die Gemeindewahlbehörde (Stadtwahlbehörde) zu erheben. Einwendungen können nur berücksichtigt werden, wenn sie binnen vier Tagen nach Zustellung der Verständigung beim Gemeindeamt (Magistrat) einlangen oder vorgebracht werden. Die Namen der Antragsteller unterliegen dem Amtsgeheimnis.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG40015581","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 18","id":"LBG40025208","since":"2022-12-22","amended_by":"LGBl. Nr. 104/2022"} -->
 
 **§ 18**
-**Entscheidung über Einsprüche**
-(1) Über Einsprüche hat die Gemeindewahlbehörde (Stadtwahlbehörde) binnen zehn Tagen mit Bescheid zu entscheiden. Der Bescheid ist dem Einspruchswerber sowie dem durch die Entscheidung Betroffenen nachweislich zuzustellen.
-(2) Verspätet eingelangte Einsprüche sind von der Gemeindewahlbehörde (Stadtwahlbehörde) zurückzuweisen.
+**Entscheidung über Berichtigungsanträge**
+(1) Über Berichtigungsanträge hat die Gemeindewahlbehörde (Stadtwahlbehörde) binnen sechs Tagen nach Ende der Einsichtsfrist (§ 16 Abs. 1) mit Bescheid zu entscheiden. § 7 des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018, findet Anwendung. Der Bescheid ist dem Antragsteller sowie dem durch die Entscheidung Betroffenen unverzüglich nachweislich zuzustellen.
+(2) Verspätet eingelangte Anträge sind von der Gemeindewahlbehörde (Stadtwahlbehörde) zurückzuweisen.
+
+## § 18a
+<!-- {"label":"§ 18a","id":"LBG40025225","since":"2022-12-22","amended_by":"LGBl. Nr. 104/2022"} -->
+
+**§ 18a**
+**Beschwerde an das Landesverwaltungsgericht**
+(1) Gegen die Entscheidung der Gemeindewahlbehörde (Stadtwahlbehörde) kann der Antragsteller sowie der von der Entscheidung Betroffene binnen zwei Tagen nach Zustellung der Entscheidung schriftlich eine Beschwerde an das Landesverwaltungsgericht erheben. Diese Beschwerde ist beim Gemeindeamt (Magistrat) einzubringen.
+(2) Die Gemeinde hat den Beschwerdegegner von der eingebrachten Beschwerde unverzüglich nachweislich mit dem Beifügen zu verständigen, dass es ihm freisteht, innerhalb von zwei Tagen nach Zustellung der Verständigung in die Beschwerde Einsicht und zu den Beschwerdegründen Stellung zu nehmen.
+(3) Die Gemeinde hat sodann die Beschwerde samt allen Unterlagen unverzüglich dem Landesverwaltungsgericht vorzulegen; dieses hat binnen elf Tagen nach Einlagen der Beschwerde zu entscheiden. Die Entscheidung ist der Gemeindewahlbehörde (Stadtwahlbehörde), dem Beschwerdeführer und dem von der Entscheidung Betroffenen unverzüglich schriftlich mitzuteilen.
+(4) § 17 Abs. 2 und 3 sowie § 18 Abs. 2 sind sinngemäß anzuwenden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG12003199","since":"1988-10-12"} -->
+<!-- {"label":"§ 19","id":"LBG40025209","since":"2022-12-22","amended_by":"LGBl. Nr. 104/2022"} -->
 
 **§ 19**
 **Richtigstellung der Stimmlisten**
-Nach Entscheidung der Gemeindewahlbehörde (Stadtwahlbehörde) gemäß § 18 sind die Stimmlisten sofort richtigzustellen. Handelt es sich um die Aufnahme eines vorher in den Stimmlisten nicht enthaltenen Stimmberechtigten, ist sein Name am Schluß der betreffenden Stimmliste mit der dort folgenden fortlaufenden Zahl anzuführen. An der Stelle der Stimmliste, an der er ursprünglich einzutragen gewesen wäre, ist auf die fortlaufende Zahl der neuen Eintragung hinzuweisen.
+Erfordert die Entscheidung der Gemeindewahlbehörde (Stadtwahlbehörde) gemäß § 18 oder des Landesverwaltungsgerichtes gemäß § 18a Abs. 3 eine Richtigstellung der Stimmliste, so hat die Gemeinde nach Eintritt der Rechtskraft der Entscheidung sofort die Richtigstellung der Stimmliste unter Anführung der Entscheidungsdaten durchzuführen. Handelt es sich um die Aufnahme eines vorher in den Stimmlisten nicht enthaltenen Stimmberechtigten, ist sein Name am Schluß der betreffenden Stimmliste mit der dort folgenden fortlaufenden Zahl anzuführen. An der Stelle der Stimmliste, an der er ursprünglich einzutragen gewesen wäre, ist auf die fortlaufende Zahl der neuen Eintragung hinzuweisen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG12003200","since":"1988-10-12"} -->
+<!-- {"label":"§ 20","id":"LBG40025210","since":"2022-12-22","amended_by":"LGBl. Nr. 104/2022"} -->
 
 **§ 20**
-**Abschluß der Stimmlisten**
-(1) Nach Abschluß des Einspruchsverfahrens hat die Gemeinde die Stimmlisten abzuschließen.
+**Abschluss der Stimmlisten**
+(1) Nach Beendigung der Berichtigungs- und Beschwerdeverfahren hat die Gemeinde die Stimmlisten abzuschließen.
 (2) Die abgeschlossenen Stimmlisten sind der Abstimmung zugrundezulegen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG12003201","since":"1988-10-12"} -->
+<!-- {"label":"§ 21","id":"LBG40025211","since":"2022-12-22","amended_by":"LGBl. Nr. 104/2022"} -->
 
 **§ 21**
 **Ausübung des Stimmrechtes**
 (1) An der Abstimmung dürfen nur Stimmberechtigte teilnehmen, deren Namen in den abgeschlossenen Stimmlisten enthalten sind.
-(2) Stimmberechtigte, die infolge Bettlägerigkeit aus Alters-, Krankheits- oder sonstigen Gründen unfähig sind, ihr Stimmrecht in einem Abstimmungslokal auszuüben, können mit Bewilligung der Gemeinde ihr Stimmrecht vor einer Sonderwahlbehörde ausüben; die Erteilung der Bewilligung ist spätestens am dritten Tag vor dem Tag der Abstimmung mündlich oder schriftlich bei der Gemeinde zu beantragen. Beim mündlichen Antrag ist die Identität durch ein Dokument nachzuweisen, beim schriftlichen Antrag kann die Identität auch auf andere Art glaubhaft gemacht werden.
-Der Antrag hat zu enthalten:
-- a) die glaubhafte Angabe, aus welchen Gründen das Stimmrecht nicht in einem Abstimmungslokal ausgeübt werden kann,
-- b) die genaue Angabe des Aufenthaltes des Antragstellers am Tag der Abstimmung, unter genauer Bezeichnung der Aufenthaltsräumlichkeiten.
-(3) Die Gemeinde hat bei Vorliegen der im Abs. 2 genannten Voraussetzungen die Bewilligung zur Ausübung des Stimmrechtes vor der Sonderwahlbehörde zu erteilen.
-(4) Die Erteilung der Bewilligung ist in der Stimmliste in der Rubrik „Anmerkung“ bei dem betreffenden Stimmberechtigten mit den Worten „Bewilligung gemäß § 21 Abs. 3“ in auffälliger Weise (z. B. mittels Buntstiftes) zu vermerken.
-(5) Die Gemeinde hat spätestens zwei Tage vor dem Tag der Abstimmung sämtliche gemäß Abs. 3 erteilten Bewilligungen in ein besonderes Verzeichnis unter genauer Angabe des Aufenthaltsortes und der Aufenthaltsräumlichkeiten des Stimmberechtigten einzutragen und der Sonderwahlbehörde zu übermitteln.
+(2) Stimmberechtigte, die im Besitz einer Stimmkarte sind, können ihr Stimmrecht entweder im Wege der „Briefwahl im Sinne der Gemeindewahlordnung 1992“ oder mittels Stimmkarte ausüben. Für die Ausstellung von Stimmkarten und die Ausübung des Stimmrechtes mittels Stimmkarte oder im Wege der „Briefwahl im Sinne der Gemeindewahlordnung 1992“ gelten die jeweiligen Bestimmungen der Gemeindewahlordnung 1992 - GemWO 1992, LGBl. Nr. 54/1992, in der jeweils geltenden Fassung, sinngemäß. Die Stimmkarte ist als verschließbarer Briefumschlag herzustellen und hat die in der Anlage 2 ersichtlichen Aufdrucke zu enthalten.
+(3) Für die Bewilligung der Ausübung des Stimmrechtes vor der Sonderwahlbehörde gelten die jeweiligen Bestimmungen der GemWO 1992 sinngemäß.
+(4) Die Erteilung der Bewilligung zur Ausübung des Stimmrechtes vor der Sonderwahlbehörde ist in der Stimmliste in der Rubrik „Anmerkung“ bei dem betreffenden Stimmberechtigten mit den Worten „Bewilligung gemäß § 21 Abs. 2“ oder „Sonderwahlbehörde“ in auffälliger Weise zu vermerken.
+(5) Die Gemeinde hat spätestens zwei Tage vor dem Abstimmungstag sämtliche erteilten Bewilligungen zur Ausübung des Stimmrechtes vor der Sonderwahlbehörde in ein besonderes Verzeichnis (Anlage 6) unter genauer Angabe des Aufenthaltsortes und der Aufenthaltsräumlichkeiten des Stimmberechtigten einzutragen und der Sonderwahlbehörde zu übermitteln.
 
 ## § 22
 <!-- {"label":"§ 22","id":"LBG12003202","since":"1988-10-12"} -->
@@ -270,13 +285,14 @@ Der Antrag hat zu enthalten:
 (3) Die gemäß Abs. 1 getroffenen Verfügungen sind von der Gemeindewahlbehörde (Stadtwahlbehörde) spätestens am fünften Tag vor dem Tag der Abstimmung ortsüblich, jedenfalls durch Anschlag am Gebäude des Abstimmungslokales kundzumachen. In der Kundmachung ist auch an das im § 25 Abs. 1 ausgesprochene Verbot der Werbung für die Abstimmung, der Ansammlung von Menschen und des Waffentragens mit dem Beifügen hinzuweisen, daß Übertretungen dieser Verbote bestraft werden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG12003203","since":"1988-10-12"} -->
+<!-- {"label":"§ 23","id":"LBG40025212","since":"2022-12-22","amended_by":"LGBl. Nr. 104/2022"} -->
 
 **§ 23**
 **Abstimmungslokal**
 (1) Das Abstimmungslokal muß für die Durchführung der Abstimmungshandlung geeignet und mit den erforderlichen Einrichtungsgegenständen ausgestattet sein. Hiezu gehören insbesondere ein Tisch für die Wahlbehörde, in seiner unmittelbaren Nähe ein weiterer Tisch für die Vertrauenspersonen, eine Abstimmungsurne und eine Abstimmungszelle.
 (2) Im Gebäude des Abstimmungslokales ist ein entsprechender Warteraum für die Stimmberechtigten vorzusehen.
 (3) In Gemeinden, die in Abstimmungssprengel eingeteilt sind, ist für jeden Abstimmungssprengel innerhalb desselben ein Abstimmungslokal zu bestimmen. Das Abstimmungslokal kann aber auch in ein außerhalb des Abstimmungssprengels liegendes Gebäude verlegt werden, wenn dieses Gebäude ohne besondere Schwierigkeiten von den Stimmberechtigten erreicht werden kann. Auch kann in solchen Gemeinden für mehrere Abstimmungssprengel ein gemeinsames Abstimmungslokal bestimmt werden, soferne das Lokal ausreichend Raum für die Unterbringung der Wahlbehörden und für die gleichzeitige Durchführung mehrerer Abstimmungshandlungen bietet und entsprechende Warteräume für die Stimmberechtigten aufweist.
+(4) Es ist vorzusehen, dass in jeder Gemeinde zumindest ein für alle Menschen mit Behinderungen barrierefrei erreichbares Abstimmungslokal vorhanden ist. Die Gemeinde hat dafür Sorge zu tragen, dass jedem Stimmberechtigten der Zugang zum Abstimmungslokal ermöglicht wird.
 
 ## § 24
 <!-- {"label":"§ 24","id":"LBG12003204","since":"1988-10-12"} -->
@@ -312,7 +328,7 @@ Der Beginn und die Dauer der Stimmabgabe ist so festzusetzen, daß den Stimmbere
 (3) Den Anordnungen des Leiters der Wahlbehörde hat jedermann unbedingt Folge zu leisten.
 
 ## § 28
-<!-- {"label":"§ 28","id":"LBG12003208","since":"1988-10-12"} -->
+<!-- {"label":"§ 28","id":"LBG40025213","since":"2022-12-22","amended_by":"LGBl. Nr. 104/2022"} -->
 
 **§ 28**
 **Beginn der Abstimmungshandlung**
@@ -320,7 +336,7 @@ Der Beginn und die Dauer der Stimmabgabe ist so festzusetzen, daß den Stimmbere
 (2) Unmittelbar vor Beginn der Stimmabgabe hat sich die Wahlbehörde zu überzeugen, daß die Abstimmungsurne leer ist.
 (3) Die Stimmabgabe beginnt damit, daß die stimmberechtigten Mitglieder der Wahlbehörde, die Vertrauenspersonen sowie die eingeteilten Hilfsorgane ihre Stimmen abgeben. Sie können ihr Stimmrecht bei der Wahlbehörde, der sie angehören oder bei der sie tätig sein müssen, auch dann ausüben, wenn sie in der Stimmliste eines anderen Abstimmungssprengels der Gemeinde eingetragen sind. Wenn sie von diesem Recht Gebrauch machen, ist dies in der Niederschrift festzuhalten.
 (4) Auf die Abstimmungshandlung vor der Sonderwahlbehörde ist Abs. 1 mit der Maßgabe anzuwenden, daß anstelle der Stimmliste das Verzeichnis gemäß § 21 Abs. 5 zu treten hat. Der Abs. 3 ist nicht anzuwenden.
-(5) Die Sonderwahlbehörde hat sich sodann zu den im Verzeichnis gemäß § 21 Abs. 5 dargestellten Aufenthaltsorten zu begeben. Durch entsprechende Einrichtungen (Aufstellung eines Wandschirmes udgl.) ist vorzusorgen, daß der Stimmberechtigte unbeobachtet von allen anderen im Raum befindlichen Personen seinen Stimmzettel ausfüllen und in das vom Leiter der Wahlbehörde zu übergebende Stimmkuvert einlegen kann. Im übrigen sind die §§ 29 und 30 sinngemäß anzuwenden.
+(5) Für die Stimmabgabe vor der Sonderwahlbehörde gilt § 55d GemWO 1992 sinngemäß.
 
 ## § 29
 <!-- {"label":"§ 29","id":"LBG12003209","since":"1988-10-12"} -->
@@ -332,19 +348,25 @@ Der Beginn und die Dauer der Stimmabgabe ist so festzusetzen, daß den Stimmbere
 (3) Über die Zulässigkeit der Inanspruchnahme einer Geleitperson entscheidet im Zweifelsfalle die Wahlbehörde. Jede Stimmabgabe mit Hilfe einer Geleitperson ist in der Niederschrift zu vermerken.
 
 ## § 30
-<!-- {"label":"§ 30","id":"LBG12003210","since":"1988-10-12"} -->
+<!-- {"label":"§ 30","id":"LBG40025214","since":"2022-12-22","amended_by":"LGBl. Nr. 104/2022"} -->
 
 **§ 30**
 **Stimmabgabe**
 (1) Zur Stimmabgabe darf nur der gemäß Abs. 5 dem Stimmberechtigten gleichzeitig mit dem Stimmkuvert übergebene amtliche Stimmzettel verwendet werden.
 (2) Jeder Stimmberechtigte tritt vor die Wahlbehörde, nennt seinen Namen, gibt seine Wohnadresse an und legt, soferne er der Mehrheit der Mitglieder der Wahlbehörde nicht persönlich bekannt ist, eine Urkunde oder sonstige amtliche Bescheinigung vor, aus der seine Identität ersichtlich ist.
-(3) Als Urkunden oder amtliche Bescheinigungen zur Glaubhaftmachung der Identität kommen insbesondere in Betracht:
-amtliche Legitimationen jeder Art, Personalausweise, Tauf-, Geburts- und Trauscheine, Heiratsurkunden, Heimatrollenauszüge, Staatsbürgerschaftsnachweise, Anstellungsdekrete, Pässe, Grenzkarten, Jagdkarten, Eisenbahn-, Straßenbahn- und Autobuspermanenzkarten, Führerscheine, Gewerbescheine, Konzessionsdekrete, Lizenen, Diplome, Immatrikulierungsscheine, Meldungs- und Studienbücher einer Hochschule oder Universität, Zeugnisse einer allgemeinbildenden oder berufsbildenden höheren Schule, einer Hochschule oder einer Universität, Postausweiskarten und dergleichen, überhaupt alle unter Beidruck eines Amtsstempels ausgefertigten Urkunden, die den Personenstand des Stimmberechtigten erkennen lassen.
+(3) Als Urkunden oder amtliche Bescheinigungen zur Glaubhaftmachung der Identität kommen mit einem Lichtbild ausgestattete Identitätsdokumente (zB Reisepass, Personalausweis, Führerschein und dgl.) in Betracht.
 (4) Ergeben sich Zweifel über die Identität des Abstimmenden, hat die Wahlbehörde über die Zulassung zur Abstimmung zu entscheiden. Gegen die Zulassung zur Stimmabgabe aus diesem Grunde kann von den Mitgliedern der Wahlbehörde, den Vertrauenspersonen sowie von den allenfalls im Abstimmungslokal befindlichen Stimmberechtigten nur solange Einspruch erhoben werden, als die Person, deren Stimmberechtigung in Zweifel gezogen wird, ihre Stimme nicht abgegeben hat. Die Wahlbehörde hat in jedem Einzelfall vor Fortsetzung der Abstimmungshandlung zu entscheiden. Gegen diese Entscheidung ist kein Rechtsmittel zulässig.
 (5) Ist der Abstimmende der Mehrheit der Mitglieder der Wahlbehörde bekannt oder hat er sich entsprechend ausgewiesen und ist er in der Stimmliste eingetragen, erhält er vom Leiter der Wahlbehörde oder einem vom Leiter der Wahlbehörde bestimmten Mitglied der Wahlbehörde das leere Stimmkuvert und den amtlichen Stimmzettel.
-(6) Der Stimmberechtigte hat sich hierauf in die Abstimmungszelle zu begeben, füllt dort den amtlichen Stimmzettel aus und legt ihn in das Stimmkuvert. Sodann hat er aus der Abstimmungszelle zu treten und das Kuvert dem Leiter der Wahlbehörde oder einem vom Leiter der Wahlbehörde bestimmten Mitglied der Wahlbehörde zu übergeben, der es ungeöffnet in die Abstimmungsurne zu legen hat.
+(6) Der Stimmberechtigte hat sich hierauf in die Abstimmungszelle zu begeben, füllt dort den amtlichen Stimmzettel aus und legt ihn in das Stimmkuvert. Sodann hat er aus der Abstimmungszelle zu treten und das Stimmkuvert ungeöffnet in die Abstimmungsurne zu legen. Will er das nicht, so hat er das Stimmkuvert dem Wahlleiter oder einem von diesem bestimmten Mitglied der Wahlbehörde zu übergeben, worauf dieser das Stimmkuvert in die Abstimmungsurne zu legen hat.
 (7) Ist dem Stimmberechtigten beim Ausfüllen des amtlichen Stimmzettels ein Fehler unterlaufen, so ist ihm auf sein Verlangen ein weiterer amtlicher Stimmzettel auszufolgen; hiebei finden die Abs. 5 und 6 sinngemäß Anwendung. Der Stimmberechtigte hat den ihm zuerst ausgehändigten amtlichen Stimmzettel durch Zerreißen vor der Wahlbehörde unbrauchbar zu machen und zwecks Wahrung des Abstimmungsgeheimnisses mit sich zu nehmen. Die Aushändigung eines weiteren amtlichen Stimmzettels ist im Abstimmungsverzeichnis zu vermerken.
 (8) Der Name des Stimmberechtigten, der seine Stimme abgegeben hat, wird von einem Mitglied oder Hilfsorgan der Wahlbehörde unter fortlaufender Zahl und mit Beisetzung der fortlaufenden Zahl der Stimmliste in ein Abstimmungsverzeichnis eingetragen. Gleichzeitig wird sein Name von einem weiteren Mitglied oder Hilfsorgan der Wahlbehörde in der Stimmliste abgestrichen und darin die fortlaufende Zahl des Abstimmungsverzeichnisses beigesetzt.
+(9) Die Verwendung eines elektronisch geführten Abstimmungsverzeichnisses ist mit folgenden Maßgaben zulässig:
+- 1. Der Aufbau eines elektronisch geführten Abstimmungsverzeichnisses hat den Vorgaben des Abs. 8 zu entsprechen.
+- 2. Sobald eine Seite des elektronisch geführten Abstimmungsverzeichnisses vollständig ausgefüllt ist, ist ein Papierausdruck dieser Seite zu erstellen.
+- 3. Die Daten der Stimmberechtigten dürfen ausschließlich auf einem externen Datenträger gespeichert werden, der nach Abschluss des Abstimmungsvorgangs zu vernichten ist.
+- 4. Die ausgedruckten Seiten des elektronisch geführten Abstimmungsverzeichnisses bilden das der Niederschrift anzuschließende Abstimmungsverzeichnis.
+- 5. Den Mitgliedern der Wahlbehörde, den Vertrauenspersonen und den Vertrauenspersonen gemäß § 38 ist jederzeit Einsicht in das elektronisch geführte Abstimmungsverzeichnis zu gewähren.
+- 6. Bei Ausfall einer der das elektronisch geführte Abstimmungsverzeichnis unterstützenden EDV-Komponenten ist die Abstimmungshandlung zu unterbrechen. Die nicht auf zuvor erstellten Ausdrucken aufscheinenden Namen der Stimmberechtigten sind anhand der Stimmliste zu rekonstruieren und in ein Abstimmungsverzeichnis in Papierform (Anlage 7) einzutragen. Danach ist die Abstimmungshandlung ohne Heranziehung des elektronisch geführten Abstimmungsverzeichnisses fortzusetzen.
 
 ## § 31
 <!-- {"label":"§ 31","id":"LBG12003211","since":"1988-10-12"} -->
@@ -398,7 +420,7 @@ unterhalb des Wortlautes der Frage auf der linken Seite das Wort „Ja“ und da
 (2) Leere Stimmkuverts zählen als ungültige Stimmzettel.
 
 ## § 35
-<!-- {"label":"§ 35","id":"LBG12003215","since":"1988-10-12"} -->
+<!-- {"label":"§ 35","id":"LBG40025215","since":"2022-12-22","amended_by":"LGBl. Nr. 104/2022"} -->
 
 **7. Abschnitt**
 **Ermittlungsverfahren zur Feststellung des Abstimmungsergebnisses**
@@ -406,6 +428,7 @@ unterhalb des Wortlautes der Frage auf der linken Seite das Wort „Ja“ und da
 **Stimmzettelprüfung, Stimmenzählung**
 (1) Wenn die festgesetzte Abstimmungszeit abgelaufen ist und alle bis dahin im Abstimmungslokal oder im vorgesehenen Warteraum erschienenen Stimmberechtigten abgestimmt haben, hat die Wahlbehörde die Stimmabgabe für geschlossen zu erklären und das Abstimmungslokal, in dem nur die Mitglieder der Wahlbehörde, deren Hilfsorgane und die Vertrauenspersonen verbleiben dürfen, zu schließen.
 (2) Die Wahlbehörde hat hierauf festzustellen, wieviele amtliche Stimmzettel insgesamt ausgegeben wurden und ob diese Anzahl mit dem verbliebenen Rest die Zahl der vor Beginn der Abstimmung übernommenen amtlichen Stimmzettel ergibt.
+(2a) Hinsichtlich der bei der Wahlbehörde im Wege der „Briefwahl im Sinne der Gemeindewahlordnung 1992“ eingelangten Stimmkarten gelten die Bestimmungen der GemWO 1992 zur Stimmzettelprüfung und Stimmenzählung sinngemäß.
 (3) Die Wahlbehörde hat sodann die in der Abstimmungsurne befindlichen Stimmkuverts zu mischen, die Abstimmungsurne zu entleeren und festzustellen:
 - a) die Zahl der abgegebenen Stimmkuverts,
 - b) die Zahl der im Abstimmungsverzeichnis eingetragenen
@@ -419,12 +442,12 @@ Stimmberechtigten,
 - e) die Summe der abgegebenen gültigen auf „Ja“ lautenden Stimmen und die Summe der abgegebenen gültigen auf „Nein“ lautendenn Stimmen, wenn die Frage mit „Ja“ oder „Nein“ zu beantworten war,
 - f) die Summe der für die einzelnen Entscheidungsmöglichkeiten abgegebenen gültigen Stimmen, wenn in der Frage zwei oder mehrere Entscheidungsmöglichkeiten zur Wahl gestellt wurden.
 (5) Die Wahlbehörde hat den Abstimmungsvorgang und das Ergebnis der Abstimmung in einer Niederschrift zu beurkunden.
-(6) Die Stimmzettelprüfung durch die Sonderwahlbehörde umfaßt nur die Feststellung, wieviel amtliche Stimmzettel unter Berücksichtigung der im Abstimmungsverzeichnis vermerkten allfälligen zusätzlichen Ausgaben insgesamt ausgegeben wurden, und ob diese Anzahl zusammen mit dem noch verbleibenden nicht ausgegebenen Rest die Zahl der vor Beginn der Abstimmung übernommenen amtlichen Stimmzettel ergibt. Sodann sind sämtliche in der Abstimmungsurne befindlichen Stimmkuverts in die Abstimmungsurne der gemäß § 22 Abs. 2 bestimmten Wahlbehörde zu geben. Hiebei ist eine Niederschrift unter sinngemäßer Anwendung des § 36 Abs. 1 lit. a bis g abzufassen. Der Niederschrift sind das Verzeichnis gemäß § 21 Abs. 5 sowie die Unterlagen gemäß § 36 Abs. 2 lit. b, e und f anzuschließen. § 36 Abs. 3 und 4 ist anzuwenden. Der Abstimmungsakt ist der feststellenden Wahlbehörde zu übergeben und bildet einen Teil deren Abstimmungsaktes.
+(6) Die Stimmzettelprüfung durch die Sonderwahlbehörde umfaßt nur die Feststellung, wieviel amtliche Stimmzettel unter Berücksichtigung der im Abstimmungsverzeichnis vermerkten allfälligen zusätzlichen Ausgaben insgesamt ausgegeben wurden, und ob diese Anzahl zusammen mit dem noch verbleibenden nicht ausgegebenen Rest die Zahl der vor Beginn der Abstimmung übernommenen amtlichen Stimmzettel ergibt. Sodann sind sämtliche in der Abstimmungsurne befindlichen Stimmkuverts in die Abstimmungsurne der gemäß § 22 Abs. 2 bestimmten Wahlbehörde zu geben. Hiebei ist eine Niederschrift unter sinngemäßer Anwendung des § 36 Abs. 1 lit. a bis h abzufassen. Der Niederschrift sind das Verzeichnis gemäß § 21 Abs. 5 sowie die Unterlagen gemäß § 36 Abs. 2 lit. b, g und h anzuschließen. § 36 Abs. 3 und 4 ist anzuwenden. Der Abstimmungsakt ist der feststellenden Wahlbehörde zu übergeben und bildet einen Teil deren Abstimmungsaktes.
 (7) Wenn eine Gemeinde in Abstimmungssprengel eingeteilt ist, haben die Sprengelwahlbehörden die Abstimmungsakten nach Beendigung der Abstimmungshandlung unverzüglich der Gemeindewahlbehörde (Stadtwahlbehörde) zu übermitteln.
 (8) Wenn an einem Tag mehrere Volksbefragungen durchgeführt werden, ist das Verfahren zur Ermittlung des Abstimmungsergebnisses für jede Volksbefragung getrennt durchzuführen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"LBG12003216","since":"1988-10-12"} -->
+<!-- {"label":"§ 36","id":"LBG40025216","since":"2022-12-22","amended_by":"LGBl. Nr. 104/2022"} -->
 
 **§ 36**
 **Niederschrift**
@@ -433,20 +456,22 @@ Stimmberechtigten,
 - b) die Namen der an- und abwesenden Mitglieder der Wahlbehörde,
 - c) die Namen der anwesenden Vertrauenspersonen,
 - d) Beginn und Ende der Abstimmungshandlung,
-- e) die Anzahl der übernommenen und an die Stimmberechtigten
-ausgegebenen amtlichen Stimmzettel,
-- f) die Beschlüsse der Wahlbehörde über die Zulassung oder Nichtzulassung von Personen zur Stimmabgabe,
-- g) sonstige Beschlüsse der Wahlbehörde, die während der Abstimmungshandlung gefaßt wurden (z. B. Unterbrechung der Abstimmungshandlung),
-- h) die Feststellung der Wahlbehörde nach § 35 Abs. 3 und 4, wobei, wenn ungültige Stimmen festgestellt wurden, auch der Grund der Ungültigkeit anzuführen ist,
-- i) die Feststellung über die Einbeziehung der bei der Sonderwahlbehörde abgegebenen Stimmzettel.
+- e) die Anzahl der übernommenen und an die Stimmberechtigten ausgegebenen amtlichen Stimmzettel,
+- f) die Namen der Stimmkartenwähler, deren Stimmkarten wegen Nichtigkeit nicht in die Ergebnisermittlung einbezogen wurden, unter Angabe des Nichtigkeitsgrundes,
+- g) die Beschlüsse der Wahlbehörde über die Zulassung oder Nichtzulassung von Personen zur Stimmabgabe,
+- h) sonstige Beschlüsse der Wahlbehörde, die während der Abstimmungshandlung gefaßt wurden (z. B. Unterbrechung der Abstimmungshandlung),
+- i) die Feststellung der Wahlbehörde nach § 35 Abs. 3 und 4, wobei, wenn ungültige Stimmen festgestellt wurden, auch der Grund der Ungültigkeit anzuführen ist,
+- j) die Feststellung über die Einbeziehung der bei der Sonderwahlbehörde abgegebenen Stimmzettel.
 (2) Der Niederschrift sind anzuschließen:
 - a) die Stimmlisten,
 - b) das Abstimmungsverzeichnis,
-- c) die ungültigen Stimmzettel, die in gesonderten Umschlägen mit entsprechenden Aufschriften zu verpacken sind,
-- d) die gültigen Stimmzettel, die nach Ja-Stimmen und Nein-Stimmen oder nach den für die einzelnen Entscheidungsmöglichkeiten abgegebenen Stimmen geordnet, ebenfalls in gesonderten Umschlägen mit entsprechenden Aufschriften zu verpacken sind,
-- e) die nicht zur Ausgabe gelangten amtlichen Stimmzettel, die ebenfalls in gesonderten Umschlägen mit entsprechenden Aufschriften zu verpacken sind,
-- f) die Empfangsbestätigung über die Anzahl der übernommenen amtlichen Stimmzettel,
-- g) die von der Sonderwahlbehörde gemäß § 35 Abs. 6 verfaßte Niederschrift und die dieser Niederschrift angeschlossenen Unterlagen.
+- c) das vom Bürgermeister unter sinngemäßer Anwendung des § 55a Abs. 4 GemWO 1992 und allenfalls des § 55a Abs. 2 GemWO 1992 ergänzte Verzeichnis mit den Namen der Stimmkartenwähler,
+- d) die Stimmkarten,
+- e) die ungültigen Stimmzettel, die in gesonderten Umschlägen mit entsprechenden Aufschriften zu verpacken sind,
+- f) die gültigen Stimmzettel, die nach Ja-Stimmen und Nein-Stimmen oder nach den für die einzelnen Entscheidungsmöglichkeiten abgegebenen Stimmen geordnet, ebenfalls in gesonderten Umschlägen mit entsprechenden Aufschriften zu verpacken sind,
+- g) die nicht zur Ausgabe gelangten amtlichen Stimmzettel, die ebenfalls in gesonderten Umschlägen mit entsprechenden Aufschriften zu verpacken sind,
+- h) die Empfangsbestätigung über die Anzahl der übernommenen amtlichen Stimmzettel,
+- i) die von der Sonderwahlbehörde gemäß § 35 Abs. 6 verfaßte Niederschrift und die dieser Niederschrift angeschlossenen Unterlagen.
 (3) Die Niederschrift ist von den Mitgliedern der Wahlbehörde zu unterfertigen. Wenn die Niederschrift nicht von allen Mitgliedern unterschrieben wird, ist der Grund hiefür anzugeben. Damit ist die Abstimmungshandlung beendet.
 (4) Die Niederschrift mit ihren Beilagen bildet den Abstimmungsakt der Wahlbehörde.
 
@@ -479,12 +504,12 @@ ausgegebenen amtlichen Stimmzettel,
 (4) Die Abs. 1 bis 3 sind sinngemäß auf die Sonderwahlbehörden anzuwenden.
 
 ## § 39
-<!-- {"label":"§ 39","id":"LBG12003218","since":"1988-10-12"} -->
+<!-- {"label":"§ 39","id":"LBG40025217","since":"2022-12-22","amended_by":"LGBl. Nr. 104/2022"} -->
 
 **§ 39**
 **Maßnahmen bei außergewöhnlichen Ereignissen**
 (1) Wenn Umstände eintreten, die den Anfang, die Fortsetzung oder die Beendigung der Abstimmungshandlung verhindern, kann jede Wahlbehörde in ihrem Bereich die Abstimmungshandlung verlängern oder auf den nächsten Tag verschieben.
-(2) Jede Verlängerung oder Verschiebung ist unverzüglich auf ortsübliche Weise, aber auch durch Anschlag an dem Gebäude, in welchem sich das Abstimmungslokal befindet, zu verlautbaren. Die Gemeindewahlbehörde (Stadtwahlbehörde) ist hievon auf raschestem Weg zu verständigen.
+(2) Jede Verlegung des Abstimmungslokals an einen anderen Ort und jede Verlängerung oder Verschiebung der Abstimmungshandlung ist unverzüglich ortsüblich bekanntzumachen, aber auch durch Anschlag an dem Gebäude, in welchem sich das Abstimmungslokal befindet, zu verlautbaren. Die Gemeindewahlbehörde (Stadtwahlbehörde) ist hievon auf raschestem Weg zu verständigen.
 (3) Wenn die Stimmabgabe bereits begonnen hatte oder wenn das Ermittlungsverfahren unterbrochen wurde, sind die Abstimmungsakten und die Abstimmungsurne mit den darin enthaltenen Stimmkuverts und Stimmzetteln von der Wahlbehörde bis zur Fortsetzung der Abstimmungshandlung oder des Ermittlungsverfahrens unter Verschluß zu nehmen und sicher zu verwahren.
 
 ## § 40
@@ -648,16 +673,17 @@ verlangt wird.
 (3) Der Antrag auf Durchführung einer Volksabstimmung kann bis zur Entscheidung durch den Gemeinderat (§ 54 Abs. 1) vom Bevollmächtigten zurückgezogen werden.
 
 ## § 53
-<!-- {"label":"§ 53","id":"LBG40005241","since":"2005-05-14","amended_by":"LGBl. Nr. 37/2005"} -->
+<!-- {"label":"§ 53","id":"LBG40025222","since":"2022-12-22","amended_by":"LGBl. Nr. 104/2022"} -->
 
 **§ 53**
 **Antragslisten**
-(1) Die zum Gemeinderat wahlberechtigten Antragsteller (§ 50 Abs. 2 lit. b) haben in die Antragslisten ihre eigenhändige Unterschrift und ihren Familien- und Vornamen, ihr Geburtsdatum sowie die Adresse ihres Wohnsitzes im Sinne des § 17 der Gemeindewahlordnung 1992, LGBl. Nr. 54, in der jeweils geltenden Fassung, in leserlicher Schrift einzutragen.
+(1) Die zum Gemeinderat wahlberechtigten Antragsteller (§ 50 Abs. 2 lit. b) haben in die Antragslisten eigenhändig ihre Unterschrift, ihren Familien- und Vornamen, ihr Geburtsdatum sowie die Adresse ihres Wohnsitzes im Sinne des § 17 der Gemeindewahlordnung 1992, LGBl. Nr. 54, in der jeweils geltenden Fassung, in leserlicher Schrift einzutragen.
 (2) Die Antragslisten sind fortlaufend zu numerieren und haben auf jedem Blatt zu enthalten:
 - a) die Bezeichnung und das Datum des Gemeinderatsbeschlusses,
 - b) die Erklärung, daß über den Gemeinderatsbeschluß die Durchführung einer Volksabstimmung verlangt wird.
 (3) Jeder Antragsteller darf sich nur einmal in die Antragslisten eintragen. Mehrfacheintragungen gelten als eine Eintragung.
 (4) Die Antragsteller müssen spätestens mit Ablauf des Tages der Einbringung der Anzeige über die Einbringung eines Antrages auf Durchführung einer Volksabstimmung (§ 51 Abs. 1) das Wahlrecht zum Gemeinderat besitzen.
+(5) Den Antragslisten ist für jeden Antragsteller eine Bestätigung der Gemeinde anzuschließen, dass der Antragsteller in der Gemeinde-Wählerevidenz eingetragen und zur Wahl des Gemeinderates wahlberechtigt ist (Anlage 1). Diese Bestätigung ist von der Gemeinde nur dann zu erteilen, wenn die in der Bestätigung genannte Person vor der zur Führung der Gemeinde-Wählerevidenz zuständigen Gemeinde persönlich erscheint, ihre Identität durch ein mit Lichtbild ausgestattetes Identitätsdokument (zB Reisepass, Personalausweis, Führerschein und dgl.) nachgewiesen hat, die Bestätigung die Angaben über den Antrag auf Volksabstimmung (die Nummer der Antragsliste und die fortlaufende Zahl der Antragsliste) enthält und die Unterschrift der in der Bestätigung genannten Person entweder eigenhändig vor der Gemeinde geleistet wurde oder gerichtlich oder notariell beglaubigt ist. Liegen die genannten Voraussetzungen vor, so haben die Gemeinden solche Bestätigungen auf Verlangen unverzüglich auszustellen.
 
 ## § 54
 <!-- {"label":"§ 54","id":"LBG12006122","since":"1996-05-21","amended_by":"LGBl. Nr. 55/1996"} -->
@@ -689,13 +715,13 @@ verlangt wird.
 (9) Der Antrag auf Durchführung einer Volksabstimmung kann bis zur Entscheidung des Gemeinderates (Abs. 3) vom Bürgermeister zurückgezogen werden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"LBG12006123","since":"1996-05-21","amended_by":"LGBl. Nr. 55/1996"} -->
+<!-- {"label":"§ 55","id":"LBG40025218","since":"2022-12-22","amended_by":"LGBl. Nr. 104/2022"} -->
 
 **3. Abschnitt**
 **Vorbereitungs-, Abstimmungs- und Ermittlungsverfahren**
 **§ 55**
 **Anordnung**
-(1) Der Gemeindrat hat innerhalb von vier Wochen durch Verordnung eine Volksabstimmung anzuordnen, wenn er die Durchführung einer Volksabstimmung verlangt oder wenn er dem Antrag auf Durchführung einer Volksabstimmung gemäß § 54 Abs. 3 oder § 54a Abs. 4 stattgegeben hat.
+(1) Der Gemeindrat hat innerhalb von vier Wochen, im Fall eines stattgebenden Bescheides gemäß § 54 Abs. 3 oder § 54a Abs. 4 innerhalb von zwei Wochen ab Rechtskraft des Bescheides, durch Verordnung eine Volksabstimmung anzuordnen, wenn er die Durchführung einer Volksabstimmung verlangt oder wenn er dem Antrag auf Durchführung einer Volksabstimmung gemäß § 54 Abs. 3 oder § 54a Abs. 4 stattgegeben hat.
 (2) Die Verordnung hat zu enthalten:
 - a) den Tag der Abstimmung, der ein Sonntag oder ein gesetzlicher Feiertag innerhalb von drei Monaten nach Kundmachung der Verordnung (Abs. 3) sein muß,
 - b) den vollen Wortlaut des Gemeinderatsbeschlusses,
@@ -703,6 +729,13 @@ verlangt wird.
 - d) den Stichtag, der jedoch nicht vor dem Tag der Anordnung der Abstimmung liegen darf.
 (3) Die Verordnung ist durch Anschlag an der Amtstafel kundzumachen sowie ortsüblich bekanntzumachen.
 (4) Die Durchführung mehrerer Volksabstimmungen an einem Tag ist zulässig. Als Tag der Abstimmung darf kein Tag festgesetzt werden, an dem eine Wahl zu einem allgemeinen Vertretungskörper oder die Wahl des Bundespräsidenten stattfindet.
+
+## § 55a
+<!-- {"label":"§ 55a","id":"LBG40025226","since":"2022-12-22","amended_by":"LGBl. Nr. 104/2022"} -->
+
+**§ 55a**
+**Außerordentliche Verhältnisse**
+Wenn eine Teilnahme der Stimmberechtigten an einer Volksabstimmung auf Grund von Maßnahmen zum Schutze der Volksgesundheit oder auf Grund von außergewöhnlichen Ereignissen (zB Katastrophen, sanitätsbehördlichen Einschränkungen des täglichen Lebens und dgl.) eingeschränkt ist, ist der Gemeinderat ermächtigt, mit Verordnung die Anordnung der Volksabstimmung aufzuheben und gleichzeitig neu anzuordnen.
 
 ## § 56
 <!-- {"label":"§ 56","id":"LBG12003225","since":"1988-10-12"} -->
@@ -721,11 +754,11 @@ Die Verordnung über die Anordnung der Volksabstimmung und eine Information übe
 (3) Jeder Stimmberechtigte hat eine Stimme.
 
 ## § 58
-<!-- {"label":"§ 58","id":"LBG12006124","since":"1996-05-21","amended_by":"LGBl. Nr. 55/1996"} -->
+<!-- {"label":"§ 58","id":"LBG40025219","since":"2022-12-22","amended_by":"LGBl. Nr. 104/2022"} -->
 
 **§ 58**
 **Stimmlisten, Abstimmungsverfahren**
-Für die Anlegung und Auflegung der Stimmlisten, die Einsprüche, die Entscheidung über Einsprüche, die Richtigstellung und den Abschluß der Stimmlisten, die Ausübung des Stimmrechtes und das Abstimmungsverfahren gelten die §§ 15 bis 31 sinngemäß mit der Maßgabe, daß im § 16 Abs. 1 anstelle des Zitates “§ 12 Abs. 3” das Zitat “§ 55 Abs. 3” tritt.
+Für die Anlegung und Auflegung der Stimmlisten, die Berichtigungsverfahren, die Entscheidungen über Berichtigungsanträge, die Beschwerden an das Landesverwaltungsgericht, die Richtigstellung und den Abschluss der Stimmlisten, die Ausübung des Stimmrechtes und das Abstimmungsverfahren gelten die §§ 15 bis 31 sinngemäß mit der Maßgabe, dass in § 16 Abs. 1 anstelle des Verweises auf § 12 Abs. 3 der Verweis auf § 55 Abs. 3 und in § 21 Abs. 2 anstelle des Verweises auf Anlage 2 der Verweis auf Anlage 4 tritt.
 
 ## § 59
 <!-- {"label":"§ 59","id":"LBG12003227","since":"1988-10-12"} -->
@@ -761,14 +794,15 @@ Für die Gültigkeit und Ungültigkeit des Stimmzettels, das Ermittlungsverfahre
 Geltung.
 
 ## § 62
-<!-- {"label":"§ 62","id":"LBG12003229","since":"1988-10-12"} -->
+<!-- {"label":"§ 62","id":"LBG40025220","since":"2022-12-22","amended_by":"LGBl. Nr. 104/2022"} -->
 
 **VI. Hauptstück**
 **Petitions- und Beschwerderecht**
 **§ 62**
 **Petitionsrecht**
-(1) Jedermann hat das Recht, Petitionen an die Gemeinde zu richten.
+(1) Jedermann hat das Recht, Petitionen an die Gemeinde zu richten. Die Petition ist beim Gemeindeamt einzubringen.
 (2) Petitionen müssen innerhalb von zwei Monaten nach Einlangen beim Gemeindeamt (Magistrat) beantwortet werden.
+(3) Petitionen können sowohl in Angelegenheiten des eigenen sowie des übertragenen Wirkungsbereiches eingebracht werden. Petitionsgegenstände dürfen keine Individualakte, Bescheid- oder Beschwerdeverfahren betreffen.
 
 ## § 63
 <!-- {"label":"§ 63","id":"LBG12003230","since":"1988-10-12"} -->
@@ -793,6 +827,13 @@ Die in diesem Gesetz geregelten Aufgaben der Gemeinde sind solche des eigenen Wi
 **Abgabenfreiheit**
 Die im Verfahren nach diesem Gesetz erforderlichen Eingaben und sonstigen Schriften sind von Verwaltungsabgaben der Gemeinde befreit.
 
+## § 65a
+<!-- {"label":"§ 65a","id":"LBG40025227","since":"2022-12-22","amended_by":"LGBl. Nr. 104/2022"} -->
+
+**§ 65a**
+**Sprachliche Gleichbehandlung**
+Wenn Funktionen nach diesem Gesetz von Personen anderen Geschlechts ausgeübt werden, so kann die jeweilige Form der Bezeichnung, die für die entsprechende Funktion vorgesehen ist, verwendet werden.
+
 ## § 66
 <!-- {"label":"§ 66","id":"LBG12003233","since":"1988-10-12"} -->
 
@@ -815,10 +856,46 @@ Für die in den §§ 8 Abs. 3 lit. b und c, 49 Abs. 1 lit. a und b, 50 Abs. 2 li
 (3) Bei Übertretungen nach Abs. 1 lit. e können die betreffenden Stimmzettel für verfallen erklärt werden.
 
 ## § 68
-<!-- {"label":"§ 68","id":"LBG40020045","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
+<!-- {"label":"§ 68","id":"LBG40025221","since":"2022-12-22","amended_by":"LGBl. Nr. 104/2022"} -->
 
 **§ 68**
 **Inkrafttreten, Außerkrafttreten**
 (1) § 67 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 79/2013 tritt mit 1. Jänner 2014 in Kraft; gleichzeitig entfällt § 18 Abs. 3.
 (2) § 5 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 83/2016 tritt mit Ablauf des in der nächsten, im Landesgesetzblatt kundgemachten Verordnung der Landesregierung über die Ausschreibung der allgemeinen Wahlen des Gemeinderats und des Bürgermeisters im Land Burgenland festgelegten Wahltags in Kraft.
 (3) § 4a in der Fassung des Gesetzes LGBl. Nr. 40/2018 tritt mit 25. Mai 2018 in Kraft.
+(4) § 10 Abs. 1 und 5, § 12 Abs. 1, §§ 12a, 16 Abs. 1 und 3, §§ 17, 18, 18a und 19, die Überschrift zu § 20, § 20 Abs. 1, § 21 Abs. 2 bis 5, § 23 Abs. 4, § 28 Abs. 5, § 30 Abs. 3, 6 und 9, § 35 Abs. 2a und 6, § 36 Abs. 1 und 2, § 39 Abs. 2, § 53 Abs. 1 und 5, § 55 Abs. 1, §§ 55a, 58, 62 Abs. 1 und 3, § 65a sowie die Anlagen 1 bis 7 in der Fassung des Gesetzes LGBl. Nr. 104/2022 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"LBG40025228","since":"2022-12-22","amended_by":"LGBl. Nr. 104/2022"} -->
+
+**Anlage 1**
+
+## Anl. 2
+<!-- {"label":"Anl. 2","id":"LBG40025229","since":"2022-12-22","amended_by":"LGBl. Nr. 104/2022"} -->
+
+**Anlage 2**
+
+## Anl. 3
+<!-- {"label":"Anl. 3","id":"LBG40025230","since":"2022-12-22","amended_by":"LGBl. Nr. 104/2022"} -->
+
+**Anlage 3**
+
+## Anl. 4
+<!-- {"label":"Anl. 4","id":"LBG40025231","since":"2022-12-22","amended_by":"LGBl. Nr. 104/2022"} -->
+
+**Anlage 4**
+
+## Anl. 5
+<!-- {"label":"Anl. 5","id":"LBG40025232","since":"2022-12-22","amended_by":"LGBl. Nr. 104/2022"} -->
+
+**Anlage 5**
+
+## Anl. 6
+<!-- {"label":"Anl. 6","id":"LBG40025233","since":"2022-12-22","amended_by":"LGBl. Nr. 104/2022"} -->
+
+**Anlage 6**
+
+## Anl. 7
+<!-- {"label":"Anl. 7","id":"LBG40025234","since":"2022-12-22","amended_by":"LGBl. Nr. 104/2022"} -->
+
+**Anlage 7**
