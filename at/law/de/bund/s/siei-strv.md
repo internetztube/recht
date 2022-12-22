@@ -38,10 +38,11 @@ language_status: "official"
 | E – sehr schlecht | Der Bereich weist schwerwiegende Mängel auf, aufgrund derer die Sicherungseinrichtung wahrscheinlich ihre Aufgaben nach den Bedingungen des ESAEG nicht wahrnehmen kann und für die unverzügliche Abhilfemaßnahmen erforderlich sind. In diesem Fall ist anzugeben, welche Maßnahmen ergriffen wurden oder geplant sind. |
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40188317","since":"2016-12-19"} -->
+<!-- {"label":"§ 4","id":"NOR40249259","since":"2022-12-22","amended_by":"BGBl. II Nr. 473/2022"} -->
 
 **Inkrafttreten**
-§ 4. Diese Verordnung tritt mit 19. Dezember 2016 in Kraft.
+§ 4. (1) Diese Verordnung tritt mit 19. Dezember 2016 in Kraft.
+(2) § 3 Abs. 3 und 4 sowie die Anlage in der Fassung der Verordnung BGBl. II Nr. 473/2022 treten mit 31. Dezember 2022 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40188319","since":"2016-12-19"} -->
