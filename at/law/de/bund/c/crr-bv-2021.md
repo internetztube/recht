@@ -138,8 +138,9 @@ Einer Kündigung von Geschäftsanteilen sind für die Zwecke der Vorabgenehmigun
 § 12. Der in Art. 469 Abs. 1 Buchstabe c der Verordnung (EU) Nr. 575/2013 genannte Prozentsatz wird hinsichtlich der Posten gemäß Art. 36 Abs. 1 Buchstabe c der Verordnung (EU) Nr. 575/2013, die vor dem 1. Jänner 2014 bestanden, ab dem Kalenderjahr 2022 mit 100 vH festgesetzt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40239982","since":"2022-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40249437","since":"2022-12-23","amended_by":"BGBl. II Nr. 482/2022"} -->
 
 **In- und Außerkrafttretensbestimmungen**
 § 13. (1) Diese Verordnung tritt mit 1. Jänner 2022 in Kraft.
 (2) Die CRR-Begleitverordnung, BGBl. II Nr. 425/2013, zuletzt geändert durch die Verordnung BGBl. II Nr. 584/2020, tritt mit Ablauf des 31. Dezember 2021 außer Kraft.
+(3) § 2 Abs. 1, 2 und 4 Z 1 samt Überschrift, die §§ 6 bis 9 jeweils samt Überschrift sowie § 10 Abs. 1 Z 1 und 2 und Abs. 2 Z 5, 7 und 8 in der Fassung der Verordnung BGBl. II Nr. 482/2022 treten mit 1. Jänner 2023 in Kraft. Auf Rückzahlungen von Geschäftsguthaben im Kalenderjahr 2021 ist § 2 in der Fassung der Verordnung BGBl. II Nr. 542/2021 weiterhin anzuwenden.
