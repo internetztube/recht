@@ -147,7 +147,7 @@ hatten.
 § 12. Soweit in dieser Verordnung personenbezogene Begriffe verwendet werden, kommt ihnen keine geschlechtsspezifische Bedeutung zu. Sie sind bei der Anwendung auf bestimmte Personen in der jeweils geschlechtsspezifischen Form zu verwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40157754","since":"2013-10-30","amended_by":"BGBl. II Nr. 327/2013"} -->
+<!-- {"label":"§ 13","id":"NOR40249678","since":"2022-12-24","amended_by":"BGBl. II Nr. 493/2022"} -->
 
 **Schluss- und Übergangsbestimmungen**
 § 13. (1) Diese Verordnung tritt mit 1. Jänner 2008 in Kraft.
@@ -155,6 +155,8 @@ hatten.
 (3) § 11 Abs. 1 Z 1 in der Fassung der Verordnung BGBl. II Nr. 315/2007 findet auf die Veröffentlichung von Ergebnissen für Berichtsperioden ab Jänner 2009 Anwendung. Die Ergebnisse der Konjunkturstatistik über Berichtsperioden bis einschließlich Dezember 2008 sind gemäß § 10a Abs. 1 Z 1 in der Fassung BGBl. II Nr. 70/2005 zu veröffentlichen.
 (4) Der Titel, die § 3 Abs. 1, 5 und 6, § 4 Abs. 1 Z 2 bis 5 sowie § 4 Abs. 2 Z 2, § 5 Abs. 1 Z 1 lit. a, § 5 Abs. 3, § 6, § 7, § 8, § 11 Abs. 1 Z 2 lit. a, § 11 Abs. 1 Z 2 lit. d und e, § 14 in der Fassung der Verordnung BGBl. II Nr. 327/2013 treten mit 1. Jänner 2014 in Kraft.“
 (5) Die §§ 3 bis 8 und 11 in der Fassung BGBl. II Nr. 315/2007 finden auf Berichtsperioden bis einschließlich Dezember 2013 Anwendung.
+(6) Der Titel, § 1, § 3 Abs. 1, 5 und 6, § 4 Abs. 1 Z 2 bis 5 und Abs. 2 Z 2, § 5 Abs. 1 Z 1 b), § 6, § 8 Abs. 1, § 9, § 11 Abs. 1 Z 1 und Z 2 a) und d), § 14 und die Punkte 2. und 3. der Anlage in der Fassung der Verordnung BGBl. II Nr. 493/2022 treten mit 1. Jänner 2023 in Kraft.
+(7) Die §§ 3 bis 8 und 11 in der Fassung der Verordnung BGBl. II Nr. 327/2013 finden auf die Berichtsperioden bis einschließlich Dezember 2022 Anwendung.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40157755","since":"2014-01-01","amended_by":"BGBl. II Nr. 327/2013"} -->
