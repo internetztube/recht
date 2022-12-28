@@ -596,7 +596,7 @@ gewerbsmäßig angeboten oder erbracht werden dürfen. Z 2 lit. d gilt nicht fü
 (2) Der Erlassung einer Verordnung auf Grund des zweiten Abschnittes dieses Gesetzes hat die Anhörung der Körperschaften voranzugehen, denen gesetzlich die Vertretung der in Betracht kommenden Interessen obliegt.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40245460","since":"2022-07-20","amended_by":"BGBl. I Nr. 110/2022"} -->
+<!-- {"label":"§ 44","id":"NOR40248265","since":"2022-12-28","amended_by":"BGBl. I Nr. 204/2022"} -->
 
 **Inkrafttreten**
 § 44. (1) Die §§ 2 Abs. 1 bis 6, 28a, 29 Abs. 2 und 43 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 185/1999 treten mit 1. April 2000 in Kraft.
@@ -612,6 +612,7 @@ gewerbsmäßig angeboten oder erbracht werden dürfen. Z 2 lit. d gilt nicht fü
 (11) Die §§ 13, 25 Abs. 3 und 26a bis 26j in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2018 treten mit Ablauf eines Monats nach der Kundmachung in Kraft.
 (12) Die Überschrift des 6. Unterabschnitts, § 35, § 36 Abs. 1 und § 37 Abs. 1 und 3 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
 (13) Die §§ 1, 2, 2a, 7, 9, 13, 14, 14a, 16, 18, 21, 22, 23, 26e, 34, 45 und 46 sowie Z 11a und Z 23a bis 23c des Anhangs in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2022 treten mit dem der Kundmachung folgenden Tag in Kraft. §§ 22 und 23 sind auf Verstöße nach Inkrafttreten dieses Bundesgesetzes anzuwenden. § 9c samt Überschrift tritt mit dem der Kundmachung folgenden Tag außer Kraft.
+(14) § 33 Abs. 1 und 1a und § 42 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 204/2022 treten vier Monate nach dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40245461","since":"2022-07-20","amended_by":"BGBl. I Nr. 110/2022"} -->
