@@ -42,6 +42,7 @@ language_status: "official"
 § 4. Die erstmalige Datenübermittlung erfolgt am 8. Juni 2017.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40193433","since":"2017-06-01"} -->
+<!-- {"label":"§ 5","id":"NOR40249623","since":"2022-12-28","amended_by":"BGBl. II Nr. 497/2022"} -->
 
-§ 5. Diese Verordnung tritt mit 1. Juni 2017 in Kraft.
+§ 5. (1) Diese Verordnung tritt mit 1. Juni 2017 in Kraft.
+(2) Die §§ 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 497/2022 treten mit 1. Dezember 2022 in Kraft.
