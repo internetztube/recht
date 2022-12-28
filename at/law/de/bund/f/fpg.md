@@ -896,7 +896,7 @@ Werden der Behörde nach dem NAG Tatsachen bekannt, die eine Rückkehrentscheidu
 (3) Dem Drittstaatsangehörigen sind bei Aufnahme in die Betreuungseinrichtung gemäß § 6 Abs. 2a GVG-B 2005 die Gebietsbeschränkung gemäß Abs. 1, die Grenzen des Gebietes und die Folgen einer allfälligen Missachtung der Gebietsbeschränkung nachweislich zur Kenntnis zu bringen. Dies gilt auch bei Aufnahme eines Drittstaatsangehörigen in eine Betreuungseinrichtung, die in einer Verordnung gemäß § 5 Abs. 1 GVG-B 2005 genannt ist, wenn dem Drittstaatsangehörigen gemäß § 57 Abs. 3 aufgetragen wurde, in dieser Betreuungseinrichtung Unterkunft zu nehmen.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40205432","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 53","id":"NOR40249582","since":"2022-12-28","amended_by":"BGBl. I Nr. 202/2022"} -->
 
 **Einreiseverbot**
 § 53. (1) Mit einer Rückkehrentscheidung kann vom Bundesamt mit Bescheid ein Einreiseverbot erlassen werden. Das Einreiseverbot ist die Anweisung an den Drittstaatsangehörigen, für einen festgelegten Zeitraum nicht in das Hoheitsgebiet der Mitgliedstaaten einzureisen und sich dort nicht aufzuhalten.
@@ -907,7 +907,7 @@ Werden der Behörde nach dem NAG Tatsachen bekannt, die eine Rückkehrentscheidu
 - 3. wegen einer Übertretung dieses Bundesgesetzes oder des Niederlassungs- und Aufenthaltsgesetzes rechtskräftig bestraft worden ist, sofern es sich dabei nicht um eine in Abs. 3 genannte Übertretung handelt;
 - 4. wegen vorsätzlich begangener Finanzvergehen oder wegen vorsätzlich begangener Zuwiderhandlungen gegen devisenrechtliche Vorschriften rechtskräftig bestraft worden ist;
 - 5. wegen eines Verstoßes gegen die Vorschriften, mit denen die Prostitution geregelt ist, rechtskräftig bestraft worden ist;
-- 6. den Besitz der Mittel zu seinem Unterhalt nicht nachzuweisen vermag;
+(Anm.: aufgehoben durch VfGH, BGBl. I Nr. 202/2022)
 - 7. bei einer Beschäftigung betreten wird, die er nach dem AuslBG nicht ausüben hätte dürfen, es sei denn, der Drittstaatsangehörige hätte nach den Bestimmungen des Ausländerbeschäftigungsgesetzes für denselben Dienstgeber eine andere Beschäftigung ausüben dürfen und für die Beschäftigung, bei der der Drittstaatsangehörige betreten wurde, wäre keine Zweckänderung erforderlich oder eine Zweckänderung zulässig gewesen;
 - 8. eine Ehe geschlossen oder eine eingetragene Partnerschaft begründet hat und sich für die Erteilung oder Beibehaltung eines Aufenthaltstitels, für den Erwerb oder die Aufrechterhaltung eines unionsrechtlichen Aufenthaltsrechts, für den Erwerb der österreichischen Staatsbürgerschaft, zwecks Zugangs zum heimischen Arbeitsmarkt oder zur Hintanhaltung aufenthaltsbeendender Maßnahmen auf diese Ehe oder eingetragene Partnerschaft berufen, aber mit dem Ehegatten oder eingetragenen Partner ein gemeinsames Familienleben im Sinne des Art. 8 EMRK nicht geführt hat oder
 - 9. an Kindes statt angenommen wurde und die Erteilung oder Beibehaltung eines Aufenthaltstitels, der Erwerb oder die Aufrechterhaltung eines unionsrechtlichen Aufenthaltsrechts, der Erwerb der österreichischen Staatsbürgerschaft, der Zugang zum heimischen Arbeitsmarkt oder die Hintanhaltung aufenthaltsbeendender Maßnahmen ausschließlicher oder vorwiegender Grund für die Annahme an Kindes statt war, er jedoch das Gericht über die wahren Verhältnisse zu den Wahleltern getäuscht hat.
