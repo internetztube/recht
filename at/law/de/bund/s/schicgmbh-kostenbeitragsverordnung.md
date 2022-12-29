@@ -55,7 +55,8 @@ language_status: "official"
 § 6. Abweichend von § 1 sind für den Zeitraum vom 1. Jänner 2004 bis 31. Mai 2004 auch jene Eisenbahnunternehmen, die in diesem Zeitraum Zugang zur Schieneninfrastruktur von Nebenbahnen, die nicht mit anderen Haupt- oder Nebenbahnen vernetzt sind, ausgeübt haben, kostenbeitragspflichtig.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40058385","since":"2005-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40249693","since":"2022-12-29","amended_by":"BGBl. II Nr. 501/2022"} -->
 
 **In-Kraft-Treten, Außer-Kraft-Treten**
-§ 7. Diese Verordnung tritt mit 1. Jänner 2005 in Kraft. Mit dem In-Kraft-Treten dieser Verordnung tritt die SchiCGmbH-Kostenbeitragsverordnung, BGBl. II Nr. 365/2000, außer Kraft.
+§ 7. (1) Diese Verordnung tritt mit 1. Jänner 2005 in Kraft. Mit dem In-Kraft-Treten dieser Verordnung tritt die SchiCGmbH-Kostenbeitragsverordnung, BGBl. II Nr. 365/2000, außer Kraft.
+(2) § 2 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 501/2022 tritt mit 1. Juli 2022 in Kraft.
