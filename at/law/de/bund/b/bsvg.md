@@ -5659,10 +5659,10 @@ Anm. 2: Art. 3 Z 5 der Novelle BGBl. I Nr. 28/2021 lautet: „Im § 372 Abs. 2 b
 (5) § 135a in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2021 ist auf Pensionen anzuwenden, deren Stichtag nach dem 31. Dezember 2021 liegt.
 
 ## § 378
-<!-- {"label":"§ 378","id":"NOR40244929","since":"2022-07-01","amended_by":"BGBl. I Nr. 92/2022"} -->
+<!-- {"label":"§ 378","id":"NOR40250314","since":"2022-12-30","amended_by":"BGBl. I Nr. 206/2022"} -->
 
 **Impfung gegen SARS-CoV-2 im niedergelassenen Bereich**
-§ 378. (1) Die im niedergelassenen Bereich tätigen Ärztinnen und Ärzte, Gruppenpraxen bzw. Primärversorgungseinheiten sowie die selbständigen Ambulatorien sind bis 31. Dezember 2022 berechtigt, Impfungen gegen SARS-CoV-2 mit dem vom Bund zur Verfügung gestellten und finanzierten Impfstoff auf Rechnung der Sozialversicherungsanstalt durchzuführen.
+§ 378. (1) Die im niedergelassenen Bereich tätigen Ärztinnen und Ärzte, Gruppenpraxen bzw. Primärversorgungseinheiten sowie die selbständigen Ambulatorien sind bis 30. Juni 2023 berechtigt, Impfungen gegen SARS-CoV-2 mit dem vom Bund zur Verfügung gestellten und finanzierten Impfstoff auf Rechnung der Sozialversicherungsanstalt durchzuführen.
 (2) Die Sozialversicherungsanstalt hat für die Durchführung der Impfung sowie für die Dokumentation ein pauschales Honorar zu bezahlen. Zuzahlungen der Patientinnen und Patienten sind unzulässig. Der Bund hat der Sozialversicherungsanstalt die ausgewiesenen tatsächlichen Kosten für das Honorar aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
 (2a) Die Sozialversicherungsanstalt hat den Leistungserbringerinnen und Leistungserbringern nach Abs. 1 sowie den öffentlichen Apotheken für einen Ausdruck aus dem Elektronischen Impfpass bzw. Ausstellung eines Impfzertifikats nach § 4e Abs. 4 Epidemiegesetz 1950 ein Honorar in Höhe von drei Euro zu bezahlen. Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat durch Verordnung nähere Bestimmungen über die Voraussetzungen für die Abrechenbarkeit der Leistungen sowie die Anzahl der maximal zu honorierenden Ausdrucke je Quartal festzulegen. Diese darf rückwirkend in Kraft treten. Abs. 2 letzter Satz ist anzuwenden.
 (3) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat durch Verordnung für die Durchführung der Impfung nach Abs. 1 die Priorisierung der Zielgruppen sowie die Höhe des Honorars festzulegen. Diese Verordnung darf rückwirkend in Kraft treten.
@@ -5781,11 +5781,11 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 § 389. § 75 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 29/2022 tritt mit 1. Jänner 2022 in Kraft.
 
 ## § 392
-<!-- {"label":"§ 392","id":"NOR40244930","since":"2022-07-01","amended_by":"BGBl. I Nr. 92/2022"} -->
+<!-- {"label":"§ 392","id":"NOR40250315","since":"2022-12-30","amended_by":"BGBl. I Nr. 206/2022"} -->
 
 **Schlussbestimmungen zu Art. 2 des Bundesgesetzes BGBl. I Nr. 41/2022**
-§ 392. (1) § 374b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2022 tritt mit 9. April 2022 in Kraft und mit Ablauf des 30. Juni 2022 außer Kraft. Dauert die COVID-19-Pandemie über den 30. Juni 2022 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung das Außerkrafttreten bis längstens 31. Dezember 2022 verschieben.
-(2) § 374c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2022 tritt rückwirkend mit 21. März 2022 in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft.
+§ 392. (1) § 374b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2022 tritt mit 9. April 2022 in Kraft und mit Ablauf des 30. Juni 2022 außer Kraft. Dauert die COVID-19-Pandemie über den 30. Juni 2022 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung das Außerkrafttreten bis längstens 30. Juni 2023 verschieben.
+(2) § 374c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2022 tritt rückwirkend mit 21. März 2022 in Kraft und mit Ablauf des 30. Juni 2023 außer Kraft.
 
 ## § 392a
 <!-- {"label":"§ 392a","id":"NOR40246539","since":"2022-07-29","amended_by":"BGBl. I Nr. 138/2022"} -->
@@ -5826,10 +5826,10 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 (7) Die außerordentliche Gutschrift ist unpfändbar.
 
 ## § 393
-<!-- {"label":"§ 393","id":"NOR40244931","since":"2022-07-01","amended_by":"BGBl. I Nr. 92/2022"} -->
+<!-- {"label":"§ 393","id":"NOR40250316","since":"2022-12-30","amended_by":"BGBl. I Nr. 206/2022"} -->
 
 **Schlussbestimmung zu Art. 3 des Bundesgesetzes BGBl. I Nr. 92/2022**
-§ 393. § 374c erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2022 tritt rückwirkend mit 21. März 2022 in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft.
+§ 393. § 374c erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2022 tritt rückwirkend mit 21. März 2022 in Kraft und mit Ablauf des 30. Juni 2023 außer Kraft.
 
 ## § 394
 <!-- {"label":"§ 394","id":"NOR40245141","since":"2022-07-01","amended_by":"BGBl. I Nr. 93/2022"} -->
@@ -5898,10 +5898,10 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 § 397. § 141 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 175/2022 tritt mit 1. Jänner 2023 in Kraft.
 
 ## § 398
-<!-- {"label":"§ 398","id":"NOR40247803","since":"2022-11-01","amended_by":"BGBl. I Nr. 178/2022"} -->
+<!-- {"label":"§ 398","id":"NOR40250317","since":"2022-12-30","amended_by":"BGBl. I Nr. 206/2022"} -->
 
 **Schlussbestimmungen zu Art. 2 des Bundesgesetzes BGBl. I Nr. 178/2022**
-§ 398. (1) Die §§ 374a samt Überschrift sowie 374c Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 178/2022 treten rückwirkend mit 1. September 2022 in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft.
+§ 398. (1) Die §§ 374a samt Überschrift sowie 374c Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 178/2022 treten rückwirkend mit 1. September 2022 in Kraft und mit Ablauf des 30. Juni 2023 außer Kraft.
 (2) Die §§ 390 und 391 samt Überschriften treten rückwirkend mit 20. Juli 2022 außer Kraft. Die Bezahlung des Honorars für die Ausnahmebestätigungen sowie der Kostenersatz des Bundes an die Sozialversicherungsanstalt haben für die bis zu diesem Zeitpunkt ausgestellten Ausnahmebestätigungen zu erfolgen.
 
 ## § 399
