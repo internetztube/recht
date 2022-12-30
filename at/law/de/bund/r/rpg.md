@@ -13,9 +13,11 @@ language_status: "official"
 # Rechtspraktikantengesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40124623","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 1","id":"NOR40249246","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
+**I. ABSCHNITT**
 **Gerichtspraxis**
+**Zwecke der Gerichtspraxis**
 § 1. (1) Die Gerichtspraxis soll Personen, die die vorgesehene wissenschaftliche Berufsvorbereitung für einen Beruf abgeschlossenen haben, für den die Gerichtspraxis gesetzlich als Berufs-, Ernennungs- oder Eintragungserfordernis vorgesehen ist, die Möglichkeit geben, ihre Berufsvorbildung durch eine Tätigkeit in der Gerichtsbarkeit fortzusetzen und dabei ihre Rechtskenntnisse zu erproben und zu vertiefen.
 (2) Rechtspraktikanten sind Personen, die in Gerichtspraxis stehen.
 (3) Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke umfassen Frauen und Männer gleichermaßen.
@@ -221,14 +223,56 @@ Bei einem bereits erfolgten Verbrauch des Freistellungsanspruchs über das aliqu
 (2) In der Amtsbestätigung ist der wesentliche Inhalt des Ausbildungsausweises hinsichtlich der absolvierten Ausbildungsstationen (§ 8) darzustellen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40180941","since":"2017-01-01","amended_by":"BGBl. I Nr. 39/2016"} -->
+<!-- {"label":"§ 27","id":"NOR40249251","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Zuständigkeit und Verfahren**
-§ 27. Zuständige Behörde für die nach diesem Bundesgesetz durchzuführenden Verfahren ist die Präsidentin bzw. der Präsident des Oberlandesgerichts. Beschwerden gegen Bescheide, mit denen die Ausschließung von der Gerichtspraxis verfügt wird oder mit denen der Ausbildungsbeitrag gekürzt wird, haben keine aufschiebende Wirkung.
+§ 27. Zuständige Behörde für die nach diesem Abschnitt durchzuführenden Verfahren ist die Präsidentin bzw. der Präsident des Oberlandesgerichts. Beschwerden gegen Bescheide, mit denen die Ausschließung von der Gerichtspraxis verfügt wird oder mit denen der Ausbildungsbeitrag gekürzt wird, haben keine aufschiebende Wirkung.
+
+## § 27a
+<!-- {"label":"§ 27a","id":"NOR40249254","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
+
+**II. ABSCHNITT**
+**Rechtshörerinnen und Rechtshörer**
+**Zwecke der Tätigkeit als Rechtshörerin oder Rechtshörer**
+§ 27a. (1) Personen, die ein Studium des österreichischen Rechts an einer Universität zurücklegen (§ 2a Abs. 1 Richter- und Staatsanwaltschaftsdienstgesetz – RStDG, BGBl. Nr. 305/1961) oder an einer ausländischen Hochschule ein rechtswissenschaftliches Studium absolvieren (§ 25), soll die Möglichkeit gegeben werden, als Rechtshörerin oder Rechtshörer den Geschäftsbetrieb und die Aktenbearbeitung bei einem Gericht oder einer Staatsanwaltschaft kennen zu lernen. Die Tätigkeit als Rechtshörerin oder Rechtshörer erfolgt freiwillig und unentgeltlich.
+(2) Rechtshörerinnen und Rechtshörer haben die ihnen übertragenen Aufgaben mit Gewissenhaftigkeit, Interesse und ernsthaftem Engagement wahrzunehmen.
+(3) Unter dem Begriff Gericht ist in diesem Abschnitt sowohl ein ordentliches Gericht als auch das Bundesverwaltungsgericht zu verstehen.
+
+## § 27b
+<!-- {"label":"§ 27b","id":"NOR40249255","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
+
+**Zulassung als Rechtshörerin oder Rechtshörer**
+§ 27b. (1) Auf die Zulassung als Rechtshörerin oder Rechtshörer besteht kein Rechtsanspruch. Nach Maßgabe der personellen und räumlichen Kapazitäten können die in § 27a Abs. 1 genannten Personen zugelassen werden. § 2 Abs. 2 Z 1 bis 3 gilt sinngemäß.
+(2) Der Antrag auf Zulassung als Rechtshörerin oder Rechtshörer ist schriftlich mitsamt einer Studienbestätigung bei einem Gericht oder einer Staatsanwaltschaft einzubringen und hat Angaben darüber zu enthalten, ab wann und in welcher Dauer eine Zulassung als Rechtshörerin oder Rechtshörer begehrt wird sowie über welchen Ausbildungsstand die Antragstellerin oder der Antragsteller verfügt. Eine Zulassung ist nur in dem von der Antragstellerin oder dem Antragsteller bekanntgegebenen Zeitraum möglich. Die Dauer der Tätigkeit als Rechtshörerin oder Rechtshörer soll zwei bis acht Wochen betragen.
+(3) Die Vorsteherin oder der Vorsteher oder die Präsidentin oder der Präsident des jeweiligen Gerichts oder die Leiterin oder der Leiter der jeweiligen Staatsanwaltschaft hat die Zulassungsvoraussetzungen nach § 27b Abs. 1 zu prüfen. § 2 Abs. 3a zweiter bis fünfter Satz gilt sinngemäß. Sie oder er entscheidet über die Zulassung und die Dauer.
+(4) Die Entscheidung ist der Antragstellerin oder dem Antragsteller im Wege einer schriftlichen Mitteilung bekanntzugeben.
+(5) Die Zulassung kann jederzeit widerrufen werden. Ebenso kann die Rechtshörerin oder der Rechtshörer die Tätigkeit als Rechtshörerin oder Rechtshörer jederzeit ohne Angabe von Gründen durch schriftliche Mitteilung beenden.
+(6) Durch die Zulassung und Tätigkeit als Rechtshörerin oder Rechtshörer wird weder ein Dienst- noch ein Ausbildungsverhältnis begründet.
+(7) Mit Zustimmung der Dienstbehörde können in Ausnahmefällen auch über den in § 27a Abs. 1 genannten Personenkreis hinaus Personen als Rechtshörerinnen oder Rechtshörer zugelassen werden. Die vorangehenden Absätze gelten sinngemäß mit der Maßgabe, dass dem Antrag auf Zulassung als Rechtshörerin oder Rechtshörer keine Studienbestätigung beigelegt werden muss.
+
+## § 27c
+<!-- {"label":"§ 27c","id":"NOR40249256","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
+
+**Ablauf und Gestaltung der Tätigkeit als Rechtshörerin oder Rechtshörer**
+§ 27c. (1) Die Vorsteherin oder der Vorsteher oder die Präsidentin oder der Präsident des jeweiligen Gerichts oder die Leiterin oder der Leiter der jeweiligen Staatsanwaltschaft führt die Aufsicht über die Tätigkeit als Rechtshörerin oder Rechtshörer. Sie oder er hat die Rechtshörerin oder den Rechtshörer einer Richterin oder einem Richter, einer Staatsanwältin oder einem Staatsanwalt zuzuteilen, die oder der eingewilligt hat, Rechtshörerinnen oder Rechtshörer zu betreuen (Betreuende). Eine Zuteilung zu mehreren Richterinnen oder Richtern, Staatsanwältinnen oder Staatsanwälten ist zulässig.
+(2) Die Tätigkeit als Rechtshörerin oder Rechtshörer dient dazu, der Rechtshörerin oder dem Rechtshörer einen Einblick in den Geschäftsbetrieb und in die Aktenbearbeitung bei einem Gericht oder einer Staatsanwaltschaft zu ermöglichen. Die Betreuenden sollen Rechtshörerinnen und Rechtshörer insbesondere über den Geschäftsgang bei Gericht oder einer Staatsanwaltschaft unterrichten, in Inhalt und Ablauf eines Verfahrens unterweisen sowie die Tätigkeit der bei Gericht oder einer Staatsanwaltschaft tätigen Personen und die Funktionsweise der Justiz näherbringen.
+(3) Rechtshörerinnen und Rechtshörern ist die Teilnahme an öffentlichen und nichtöffentlichen Tagsatzungen und Verhandlungen zu ermöglichen, wobei das Gericht anlässlich eines Ausschlusses der Öffentlichkeit auch den Ausschluss der Rechtshörerin oder des Rechtshörers verfügen kann. Die Teilnahme an nichtöffentlichen Sitzungen kann vom Gericht gestattet werden.
+(4) Rechtshörerinnen und Rechtshörer dürfen nicht als Schriftführerin oder Schriftführer herangezogen werden. Auch sonst sind sie nicht zur Mitarbeit bei Gericht oder Staatsanwaltschaft verpflichtet. Zugang zu Akten und Aktenbestandteilen darf ihnen nur mit Einverständnis der oder des Betreuenden und nach vorangegangener expliziter schriftlicher Belehrung über die gesetzlich vorgesehenen Verschwiegenheits- und Geheimhaltungspflichten gewährt werden.
+(5) Die Pflicht zur Verschwiegenheit bestimmt sich sinngemäß nach § 58 Abs. 1 bis 3 RStDG mit der Maßgabe, dass die jeweilige Dienststellenleitung zur Entscheidung berufen ist; die Pflicht zur Verschwiegenheit besteht auch nach Beendigung der Tätigkeit als Rechtshörerin oder Rechtshörer fort.
+(6) Rechtshörerinnen und Rechtshörer sind nicht verpflichtet, eine Dienstzeit einzuhalten. Um eine den Zwecken der Tätigkeit als Rechtshörerin oder Rechtshörer entsprechende Betreuung zu gewährleisten, haben sie jedoch mit der oder dem Betreuenden zu vereinbaren, wann und wo sie sich bei Gericht oder bei der Staatsanwaltschaft einzufinden und aufzuhalten haben. Abwesenheiten sind der oder dem Betreuenden anzuzeigen.
+(7) Wünschen der Rechtshörerin oder des Rechtshörers zur Gestaltung ihrer Tätigkeit soll nach Maßgabe der dienstlichen Interessen tunlichst entsprochen werden.
+
+## § 27d
+<!-- {"label":"§ 27d","id":"NOR40249257","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
+
+§ 27d. (1) Nach Beendigung ihrer oder seiner Tätigkeit ist der Rechtshörerin oder dem Rechtshörer auf ihr oder sein Verlangen eine Bestätigung darüber auszustellen, in welchem Zeitraum, bei welchem Gericht oder welcher Staatsanwaltschaft, bei welcher oder welchem Betreuenden und in welchen Geschäftsgattungen sie oder er als Rechtshörerin oder Rechtshörer tätig war. Eine allfällige Vereinbarung über das Ausmaß der Anwesenheit bei Gericht oder Staatsanwaltschaft zwischen Rechtshörerin oder Rechtshörer und Betreuender oder Betreuendem kann in die Bestätigung aufgenommen werden.
+(2) Jedes Gericht und jede Staatsanwaltschaft hat, sofern diese Daten nicht auf andere Weise erhoben werden können, bis Ende Jänner eines jeden Jahres der jeweiligen Dienstbehörde ein Verzeichnis über alle Personen, die im abgelaufenen Kalenderjahr als Rechtshörerin oder Rechtshörer tätig waren, und einen Bericht über die Wahrnehmungen bei der Ausbildung der Rechtshörerinnen und Rechtshörer zu übermitteln.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12034253","since":"1988-01-01"} -->
+<!-- {"label":"§ 28","id":"NOR40249252","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
+**III. ABSCHNITT**
+**Schlussbestimmungen**
 **Verweisungen**
 § 28. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
@@ -239,7 +283,7 @@ Bei einem bereits erfolgten Verbrauch des Freistellungsanspruchs über das aliqu
 § 28a. Auf Zulassungswerber, die bis spätestens 30. Juni 2011 einen Antrag auf Zulassung zur Gerichtspraxis gestellt und zum Zeitpunkt der Antragstellung sämtliche Zulassungsvoraussetzungen nach § 1 Abs. 1 und § 2 erfüllt haben, ist (auch im Fall späterer Unterbrechungen) die bis zum Ablauf des 30. Juni 2011 geltende Rechtslage weiter anzuwenden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40229919","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 29","id":"NOR40249253","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Aufhebung von Rechtsvorschriften, Inkrafttreten und Vollziehung**
 § 29. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1988 in Kraft.
@@ -264,6 +308,9 @@ Bei einem bereits erfolgten Verbrauch des Freistellungsanspruchs über das aliqu
 (2l) § 2 Abs. 3a in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft; gleichzeitig tritt § 26a samt Überschrift außer Kraft.
 (2m) § 6 Abs. 2 und § 26 Abs. 2 in der Fassung der 2. Dienstrechts-Novelle 2018, BGBl. I Nr. 102/2018, treten mit 1. Jänner 2019 in Kraft.
 (2n) § 13 Abs. 3 bis 8 in der Fassung der Dienstrechts-Novelle 2020, BGBl. I Nr. 153/2020, tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(2o) In der Fassung der 2. Dienstrechts-Novelle 2022, BGBl. I Nr. 205/2022, treten in Kraft:
+- 1. § 2 Abs. 2, § 6 Abs. 3, § 12 Abs. 3a und § 17 Abs. 1 mit 1. Jänner 2023,
+- 2. die Überschrift zu § 1, § 27, §§ 27a bis 27d samt Überschriften und die Abschnittsüberschriften mit dem der Kundmachung folgenden Tag. Die Bestimmungen sind auf zum Zeitpunkt des Inkrafttretens bereits zugelassene Rechtshörerinnen und Rechtshörer nicht anzuwenden.
 (3) Folgende Rechtsvorschriften werden aufgehoben:
 - 1. §§ 16 und 17 des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896,
 - 2. das Gesetz RGBl. Nr. 1/1911 über die Gerichtspraxis der nicht im richterlichen Vorbereitungsdienste stehenden Rechtspraktikanten und
