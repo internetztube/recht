@@ -12257,6 +12257,14 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 (2) § 420 Abs. 6 Z 5 tritt mit Ablauf des 31. Dezember 2022 außer Kraft.
 (3) Personen, die vor dem 1. Jänner 2023 als Versicherungsvertreter/innen in einen Verwaltungskörper entsendet werden, haben den Nachweis des Besuchs einer regelmäßig vom Dachverband durchzuführenden Informationsveranstaltung für angehende Versicherungsvertreter/innen bis längstens zum Ablauf des 31. Dezember 2023 bei sonstiger Enthebung zu erbringen.
 
+## § 780
+<!-- {"label":"§ 780","id":"NOR40250356","since":"2022-12-30","amended_by":"BGBl. I Nr. 217/2022"} -->
+
+**Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 217/2022**
+§ 780. Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 217/2022 in Kraft:
+- 1. mit 1. Jänner 2023 die §§ 18a Abs. 2 und 18b Abs. 1a;
+- 2. rückwirkend mit 25. Mai 2018 die §§ 30c Abs. 1a und 460e.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
