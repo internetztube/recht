@@ -272,7 +272,7 @@ Bei Abschluß des Dienstvertrages hat sich die Bundeskanzlerin/den Bundeskanzler
 (2) Zuschüsse des Filminstitutes zur Förderung der Stoffentwicklung sowie der beruflichen Weiterbildung im Sinne des § 2 Abs. 5 lit. a und e dieses Bundesgesetzes sind von der Einkommensteuer befreit.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40165356","since":"2014-11-22","amended_by":"BGBl. I Nr. 81/2014"} -->
+<!-- {"label":"§ 18","id":"NOR40250201","since":"2022-12-30","amended_by":"BGBl. I Nr. 219/2022"} -->
 
 **Schlußbestimmungen**
 § 18. (1) Dieses Bundesgesetz tritt am 1. Jänner 1981 in Kraft.
@@ -281,6 +281,7 @@ Bei Abschluß des Dienstvertrages hat sich die Bundeskanzlerin/den Bundeskanzler
 (4) Die Bestimmungen der §§ 1, 2, 2a, 4, 5, 6, 7, 8, 10, 11, 11a, 12, 14, 17, 18 und 19 samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 170/2004 treten mit 1. Jänner 2005 in Kraft.
 (5) Innerhalb von drei Monaten nach In-Kraft-Treten des Bundesgesetzes, BGBl. I Nr. 170/2004, sind der Aufsichtsrat und die Projektkommission neu zu konstituieren. Bis zur Neukonstituierung der beiden Organe fungieren die bisherigen Mitglieder des Kuratoriums als Mitglieder des Aufsichtsrates und die bisherigen Mitglieder der Auswahlkommission als Mitglieder der Projektkommission. Auch für diese Übergangszeit ist für die Beschlussfassung in der Projektkommission § 6 Abs. 5 in der Fassung des Bundesgesetzes, BGBl. I Nr. 170/2004, anzuwenden.
 (6) § 5 Abs. 1 lit. b in der Fassung BGBl. I Nr. 81/2014 tritt in Bezug auf die Änderung der Bezeichnung „Fachverband der Audiovisions- und Filmindustrie“ auf die Bezeichnung „Fachverband der Film– und Musikwirtschaft“ mit 1. Jänner 2015 in Kraft.
+(7) § 1, § 2 Abs. 1, 2 und 4 bis 8, § 3 Abs. 1, § 4, § 5 Abs. 1 bis 6 und 8 bis 13, § 6, § 7 samt Überschrift, § 8, § 9, § 10 Abs. 1 bis 5 und 7, § 11 Abs. 1, 2, 4 und 8, § 11a Abs. 3, § 12, § 12a samt Überschrift, § 13, § 14 Abs. 2, § 15, § 17, die Überschrift zu § 18, § 18 Abs. 2 sowie § 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 219/2022 treten mit 1. Jänner 2023 in Kraft.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40165357","since":"2014-11-22","amended_by":"BGBl. I Nr. 81/2014"} -->
