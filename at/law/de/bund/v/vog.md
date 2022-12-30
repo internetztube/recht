@@ -229,12 +229,12 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 (4) Hilfe nach § 2 Z 7 ruht während einer mit voller Verpflegung verbundenen Heilbehandlung ab dem Tag, der auf den Beginn der Heilbehandlung folgt. § 12 Abs. 1 des Heeresversorgungsgesetzes ist sinngemäß anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40149770","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
+<!-- {"label":"§ 11","id":"NOR40249300","since":"2022-12-30","amended_by":"BGBl. I Nr. 215/2022"} -->
 
 **Einkommensteuer- und Gebührenfreiheit von Hilfeleistungen**
 § 11. (1) Die auf Grund dieses Bundesgesetzes erbrachten Geldleistungen unterliegen nicht der Einkommensteuer.
 (2) Alle Amtshandlungen, Eingaben, Vollmachten und sonstige Urkunden über Rechtsgeschäfte sowie Zeugnisse in Angelegenheiten der Durchführung der Verbrechensopferentschädigung einschließlich der Fürsorgemaßnahmen, soweit diese den mit der Verbrechensopferentschädigung betrauten Behörden obliegen, sind von bundesgesetzlich geregelten Gebühren und Verwaltungsabgaben mit Ausnahme der Gerichts- und Justizverwaltungsgebühren nach dem Gerichtsgebührengesetz, BGBl. Nr. 501/1984, befreit. Die Befreiung gilt auch im Verfahren vor dem Bundesverwaltungsgericht, dem Verwaltungsgerichtshof und dem Verfassungsgerichtshof.
-(3) Die Gebühren für die Zustellung der nach diesem Bundesgesetz gewährten in Geld bestehenden Entschädigungsleistungen im Inland trägt der Bund.
+(3) Die Gebühren für die Zustellung der nach diesem Bundesgesetz gewährten in Geld bestehenden Entschädigungsleistungen trägt der Bund.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40149746","since":"2013-05-01","amended_by":"BGBl. I Nr. 59/2013"} -->
@@ -379,6 +379,16 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 <!-- {"label":"§ 15p","id":"NOR40239088","since":"2021-12-14","amended_by":"BGBl. I Nr. 210/2021"} -->
 
 § 15p. Abweichend von den Bestimmungen dieses Bundesgesetzes ist die Anpassung von Versorgungsleistungen und Beträgen für das Jahr 2022 mit dem Faktor 1,030 vorzunehmen.
+
+## § 15q
+<!-- {"label":"§ 15q","id":"NOR40249301","since":"2022-12-30","amended_by":"BGBl. I Nr. 215/2022"} -->
+
+**Einmalzahlung, Teuerungsausgleich und Direktzahlung**
+§ 15q. (1) Versorgungsberechtigte, die im Oktober 2022 Anspruch auf eine einkommensabhängige Zusatzleistung gemäß § 3a haben und keine auf diese anzurechnende wiederkehrende Geldleistung nach sozialversicherungsrechtlichen Vorschriften beziehen, erhalten eine Einmalzahlung für das Kalenderjahr 2022. Die Einmalzahlung für das Kalenderjahr 2022 ist unter sinngemäßer Anwendung des § 772a Abs. 1 ASVG zu errechnen. Der Berechnung ist der Betrag der jeweils laufenden einkommensabhängigen Zusatzleistung gemäß § 3a zugrundezulegen.
+(2) Versorgungsberechtigten nach Abs. 1 gebührt zusätzlich ein Teuerungsausgleich. Dieser ist unter sinngemäßer Anwendung der §§ 759b Abs. 1 und 771 Abs. 1 ASVG betraglich festzusetzen.
+(3) Versorgungsberechtigte, die im Jänner 2023 Anspruch auf eine einkommensabhängige Leistung gemäß § 3a haben und keine auf diese Rente anzurechnende wiederkehrende Geldleistung nach sozialversicherungsrechtlichen Vorschriften beziehen, erhalten eine Direktzahlung für das Kalenderjahr 2023. Die Direktzahlung für das Kalenderjahr 2023 ist unter sinngemäßer Anwendung des § 776 Abs. 1 ASVG zu errechnen, Abs. 1 letzter Satz gilt sinngemäß.
+(4) Die Leistungen nach den vorstehenden Absätzen sind mit Ausnahme der Direktzahlung für das Kalenderjahr 2023 gemäß Abs. 3, die mit den Leistungen für März 2023 auszuzahlen ist, im Dezember 2022 anzuweisen.
+(5) Die Einmalzahlung, der Teuerungsausgleich und die Direktzahlung gelten nicht als Einkommen im Sinne bundesgesetzlicher Vorschriften. Von diesen Leistungen sind keine Beträge zur Krankenversicherung zu entrichten. Einmalzahlung, Teuerungsausgleich und Direktzahlung sind von der Einkommensteuer befreit, unpfändbar und gelten als Leistungen nach § 7 Abs. 5a des Sozialhilfe-Grundsatzgesetzes, BGBl. I Nr. 41/2019.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40218029","since":"2019-10-30","amended_by":"BGBl. I Nr. 105/2019"} -->
