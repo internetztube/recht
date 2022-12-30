@@ -64,14 +64,15 @@ Wer im Sinne dieses Bundesgesetzes als Leiterin oder Leiter der zusammengefasste
 (4) Die Zusammenfassung oder Trennung von Dienststellen ist im „Amtsblatt zur Wiener Zeitung“ und an den Amtstafeln der betroffenen Dienststellen, im Wirkungsbereich des Bundesministeriums für Landesverteidigung jedoch nur an der Amtstafel dieses Bundesministeriums, kundzumachen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40109084","since":"2009-08-19","amended_by":"BGBl. I Nr. 77/2009"} -->
+<!-- {"label":"§ 5","id":"NOR40249278","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Dienststellenversammlung**
 § 5. (1) In Dienststellen mit mindestens fünf Bediensteten bildet die Gesamtheit der Bediensteten die Dienststellenversammlung.
 (2) Der Dienststellenversammlung obliegt:
 - a) die Behandlung von Berichten des Dienststellenausschusses (Vertrauenspersonen);
 - b) die Beschlussfassung über die Enthebung des Dienststellenausschusses (Vertrauenspersonen);
-- c) die Beschlussfassung über den Übergang der Zuständigkeiten des Dienststellenausschusses an den Fach(Zentral)ausschuss nach § 23 Abs. 3.
+- c) die Beschlussfassung über den Übergang der Zuständigkeiten des Dienststellenausschusses an den Fach(Zentral)ausschuss nach § 23 Abs. 3;
+- d) die Beschlussfassung über die Übertragung der Zuständigkeiten des Dienststellenausschusses auf den Fach(Zentral)ausschuss, wenn mangels ausreichender Mindestanzahl an Wahlwerberinnen oder Wahlwerbern kein Dienststellenausschuss gewählt werden kann.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40109085","since":"2009-08-19","amended_by":"BGBl. I Nr. 77/2009"} -->
@@ -101,7 +102,7 @@ Wer im Sinne dieses Bundesgesetzes als Leiterin oder Leiter der zusammengefasste
 (4) Bundesbedienstete (ausgenommen Lehrlinge des Bundes) gehören im Sinne dieses Bundesgesetzes jener Dienststelle an, der sie zur dauernden Dienstleistung zugewiesen sind. Vom Dienst befreite, enthobene, vorübergehend einer anderen Dienststelle zur Dienstleistung zugewiesene oder sonst abwesende Bundesbedienstete bleiben Angehörige dieser Dienststelle. Ein Lehrling gehört jener Dienststelle an, in der er überwiegend ausgebildet wird.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40241244","since":"2020-12-24","amended_by":"BGBl. I Nr. 224/2021"} -->
+<!-- {"label":"§ 9","id":"NOR40249279","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 § 9. (1) Der Dienststellenausschuss ist zur Erfüllung aller jener im § 2 umschriebenen Aufgaben berufen, die nicht ausdrücklich anderen Einrichtungen der Personalvertretung vorbehalten sind. Dabei sind beabsichtigte Maßnahmen vor ihrer Durchführung mit dem Ziel einer Verständigung gemäß § 10 rechtzeitig und eingehend mit dem Dienststellenausschuss zu verhandeln. In diesem Sinne obliegt dem Dienststellenausschuss insbesondere die Mitwirkung:
 - a) bei der Durchführung und Überwachung der Einhaltung von Vorschriften und Anordnungen über den Dienstnehmerschutz und die Sozialversicherung; in diesen Belangen kann erforderlichenfalls die zuständige Aufsichtsbehörde angerufen werden;
@@ -138,7 +139,7 @@ bei der Anordnung von mehr als zwölf Überstunden für eine Bedienstete oder ei
 - j) bei der Auswahl der persönlichen Schutzausrüstung;
 - k) bei der Ermittlung und Beurteilung der Gefahren und der Festlegung der Maßnahmen;
 - l) bei der Planung und Organisation der Unterweisung;
-- m) bei der Bestellung und Abberufung von Sicherheitsfachkräften (sicherheitstechnischen Zentren), Arbeitsmedizinern (arbeitsmedizinischen Zentren) sowie von Personen, die für die Erste Hilfe, die Brandbekämpfung und Evakuierung zuständig sind;
+- m) bei der Bestellung und Abberufung von Sicherheitsfachkräften (sicherheitstechnischen Zentren), Arbeitsmedizinern (arbeitsmedizinischen Zentren) sowie von Personen, die für die Erste Hilfe, die Brandbekämpfung und Evakuierung zuständig sind, weiters über die beabsichtigte Beiziehung eines arbeitsmedizinischen Fachdienstes;
 - n) bei der Durchführung einer Kontrollmaßnahme unter Verarbeitung von personenbezogenen Daten oder besonderen Kategorien personenbezogener Daten der IKT-Nutzung bei einem begründeten Verdacht einer gröblichen Dienstpflichtverletzung;
 - o) bei der Festsetzung eines längeren Beobachtungszeitraumes als vier Wochen zur Durchführung einer Kontrollmaßnahme unter Verarbeitung von personenbezogenen Daten oder besonderen Kategorien personenbezogener Daten der IKT-Nutzung.
 (3) Dem Dienststellenausschuss sind schriftlich mitzuteilen:
@@ -150,7 +151,7 @@ bei der Anordnung von mehr als zwölf Überstunden für eine Bedienstete oder ei
 - f) die gewährten Belohnungen und Leistungsprämien;
 - g) die beabsichtigte Ausschreibung einer Funktion oder eines Arbeitsplatzes nach § 5 des Ausschreibungsgesetzes 1989 (AusG), BGBl. Nr. 85, sowie der Wortlaut der Ausschreibung;
 - h) die Verständigung von einer Ausschreibung nach § 23 AusG oder einer sonstigen Ausschreibung, mit der eine Aufnahme in den Bundesdienst herbeigeführt werden soll und die nicht von der lit. g erfasst ist, in Form einer Kopie des Ausschreibungstextes;
-- i) halbjährlich das Personalverzeichnis oder die mit Hilfe automatisierter Verfahren aufgezeichneten Daten der Bediensteten im Umfang der im Personalverzeichnis enthaltenen Daten, soweit technisch möglich in Form eines elektronischen Datensatzes.
+- i) vierteljährlich das Personalverzeichnis oder die mit Hilfe automatisierter Verfahren aufgezeichneten Daten der Bediensteten im Umfang der im Personalverzeichnis enthaltenen Daten, soweit technisch möglich in Form eines elektronischen Datensatzes, wenn nicht alle Mitglieder des Dienststellenausschusses einen Zugriff auf diese Daten haben;
 - j) die Bediensteten, die sich zur Leistung von über die zulässige Wochendienstzeit hinausgehenden längeren Diensten bereit erklärt haben;
 - k) die Verständigung vom Angebot eines Ersatzarbeitsplatzes bei einer wegen Bedarfsmangels möglichen Kündigung;
 - l) die beabsichtigte Ausgliederung, Auflassung oder Zusammenlegung von Dienststellen oder die beabsichtigte Auflassung von Arbeitsplätzen;
@@ -298,13 +299,13 @@ innehaben, mit Ausnahme der Bediensteten der Finanzprokuratur, der Bundesfinanza
 (3) Bei der Einführung von Kontrollmaßnahmen bezüglich des Umgangs von Bediensteten mit automatisierten Datenverarbeitungssystemen ist mit dem Zentralausschuss im Sinne des § 10 das Einvernehmen herzustellen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40230406","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 15","id":"NOR40249280","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Berufung der Mitglieder der Dienststellenausschüsse**
-§ 15. (1) Die Mitglieder der Dienststellenausschüsse werden durch unmittelbare geheime Wahl auf die Dauer von fünf Jahren vom Tage der Wahl an gerechnet berufen. Die Wahl ist nach den Grundsätzen des Verhältniswahlrechtes durchzuführen.
+§ 15. (1) Die Mitglieder der Dienststellenausschüsse werden durch unmittelbare geheime Wahl auf die Dauer von fünf Jahren – vom Tage der Wahl an gerechnet – berufen. Die Wahl ist nach den Grundsätzen des Verhältniswahlrechtes durchzuführen.
 (2) Wahlberechtigt sind, sofern nicht ein Ausschließungsgrund nach Abs. 3 vorliegt, die Bediensteten, die am Stichtag mindestens drei Wochen dem Bundesdienst angehören oder Lehrlinge des Bundes sind. Stichtag ist der 49. Tag vor dem Wahltag.
 (3) Vom Wahlrecht sind Bedienstete ausgeschlossen, die vom Wahlrecht in den Nationalrat ausgeschlossen sind, wobei der Nichtbesitz der österreichischen Staatsbürgerschaft unerheblich ist.
-(4) Zur Wahl des Dienststellenausschusses sind jene Bediensteten berechtigt, die am Stichtag gemäß § 15 Abs. 2 der Dienststelle angehören, deren Dienststellenausschuss gewählt wird, sowie am Tage der Ausübung des Wahlrechtes in einem aufrechten Dienst- oder Lehrverhältnis zum Bund stehen und einer Dienststelle angehören, die in den Anwendungsbereich dieses Bundesgesetzes fällt. Besitzt eine Bedienstete oder ein Bediensteter das Wahlrecht mehrfach, so darf sie oder er dieses für dasselbe Personalvertretungsorgan nur einmal ausüben; für den Fach- bzw. Zentralausschuss ist das Wahlrecht bei der Dienststelle, bei der das größte Beschäftigungsausmaß gegeben ist (bei Lehrerinnen oder Lehrern an der Stammschule), auszuüben. Bedienstete, die nicht an einer Dienststelle des Bundes verwendet werden, sind nur für die Wahl des nach ihrem Dienstort zuständigen Fachausschusses soweit ein solcher für die Dienststellen, deren Personalstand diese Bediensteten angehören, besteht und des Zentralausschusses wahlberechtigt.
+(4) Zur Wahl des Dienststellenausschusses sind jene Bediensteten berechtigt, die am Stichtag gemäß § 15 Abs. 2 der Dienststelle angehören, deren Dienststellenausschuss gewählt wird, sowie am Tage der Ausübung des Wahlrechtes in einem aufrechten Dienst- oder Lehrverhältnis zum Bund stehen und einer Dienststelle angehören, die in den Anwendungsbereich dieses Bundesgesetzes fällt. Besitzt eine Bedienstete oder ein Bediensteter das Wahlrecht mehrfach, so darf sie oder er dieses für dasselbe Personalvertretungsorgan nur einmal ausüben; für den Fach- bzw. Zentralausschuss ist das Wahlrecht bei der Dienststelle, bei der das größte Beschäftigungsausmaß gegeben ist (bei Lehrerinnen oder Lehrern an der Stammschule), auszuüben. Bedienstete, die nicht an einer Dienststelle des Bundes verwendet werden, sind nur für die Wahl des nach ihrem Dienstort zuständigen Fachausschusses – soweit ein solcher für die Dienststellen, deren Personalstand diese Bediensteten angehören, besteht – und des Zentralausschusses wahlberechtigt.
 (5) Wählbar sind alle wahlberechtigten Bediensteten, die am Stichtag gemäß § 15 Abs. 2
 - 1. das 15. Lebensjahr vollendet haben,
 - 2. sich mindestens sechs Monate in einem Dienst- oder Lehrverhältnis zum Bund befinden und
@@ -312,7 +313,7 @@ innehaben, mit Ausnahme der Bediensteten der Finanzprokuratur, der Bundesfinanza
   - b) den unbeschränkten Zugang zum österreichischen Arbeitsmarkt
 besitzen.
 (5a) Wird eine Dienststelle durch Gesamtrechtsnachfolge des Bundes hinsichtlich einer eigenrechtsfähigen Gesellschaft oder Körperschaft neu geschaffen, so ist für das Erfordernis nach Abs. 5 Z 2 die von der oder dem Bediensteten zuvor verbrachte Zeit in jener Beschäftigung, die auf den Bund übergegangen ist, anzurechnen.
-(5b) Im Fall des Abs. 5 Z 3 lit. b besteht die Wählbarkeit nicht für Organe, deren Wirkungsbereich zumindest eine Bedienstete oder einen Bediensteten in gemäß § 42a BDG 1979 oder § 6c Abs. 1 des Vertragsbedienstetengesetzes 1948, BGBl. Nr. 86, Inländerinnen oder Inländern vorbehaltener Verwendung umfasst.
+(5b) Im Fall des Abs. 5 Z 3 lit. b besteht die Wählbarkeit nicht für Organe, deren Wirkungsbereich zumindest eine Bedienstete oder einen Bediensteten in gemäß § 42a BDG 1979 oder § 6c Abs. 1 des Vertragsbedienstetengesetzes 1948 – VBG, BGBl. Nr. 86/1948, Inländerinnen oder Inländern vorbehaltener Verwendung umfasst.
 (6) Vom passiven Wahlrecht sind ausgeschlossen:
 - a) die Mitglieder der Bundesregierung, die Staatssekretärinnen oder Staatssekretäre, die Präsidentin oder der Präsident des Rechnungshofes sowie die Mitglieder einer Landesregierung (des Wiener Stadtsenates),
 - b) anlässlich der Wahl der Dienststellenausschüsse die Leiterinnen oder Leiter jener Dienststellen, bei denen der Dienststellenausschuss errichtet ist, anlässlich der Wahl der Fachausschüsse die Leiter jener Dienststellen, bei denen die Fachausschüsse errichtet sind, und anlässlich der Wahl der Zentralausschüsse die Leiter jener Dienststellen, bei denen die Zentralausschüsse errichtet sind, sowie die ständigen Vertreterinnen oder Vertreter dieser Dienststellenleiterinnen oder Dienststellenleiter, weiters Bedienstete, die als Repräsentantinnen oder Repräsentanten der Dienstbehörde (des Dienstgebers) gegenüber den Dienststellenangehörigen fungieren (Personalreferentinnen oder Personalreferenten), alle diese, soweit sie maßgebenden Einfluss auf Personalangelegenheiten haben.
@@ -388,18 +389,19 @@ besitzen.
 (6) Über das Ruhen oder Erlöschen der Mitgliedschaft zum Dienststellen(Fach-, Zentral)ausschuss entscheidet im Streitfalle der Zentralwahlausschuss auf Antrag der betroffenen Personalvertreterin oder des betroffenen Personalvertreters oder des Ausschusses, dem diese Personalvertreterin oder dieser Personalvertreter angehört. Kommt ein Antrag dieses Ausschusses nicht zustande, so ist jedes Mitglied dieses Ausschusses berechtigt, den Antrag an den Zentralwahlausschuss zu stellen. Auf das einzuleitende Verfahren ist das AVG anzuwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40164084","since":"2014-09-01","amended_by":"BGBl. I Nr. 58/2014"} -->
+<!-- {"label":"§ 22","id":"NOR40249281","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Geschäftsführung des Dienststellenausschusses**
 § 22. (1) Die erste Sitzung des Dienststellenausschusses ist von seinem an Lebensjahren ältesten Mitglied, im Falle seiner Verhinderung oder Säumigkeit vom jeweils nächstältesten Mitglied, spätestens drei Wochen nach der Verlautbarung des Wahlergebnisses für einen Sitzungstermin spätestens acht Wochen nach der Verlautbarung des Wahlergebnisses einzuberufen. In der ersten Sitzung wählt der Dienststellenausschuss aus seiner Mitte eine Vorsitzende oder einen Vorsitzenden und ihre oder seine Stellvertreterin (Stellvertreterinnen) bzw. ihren (ihre) oder seinen (seine) Stellvertreter sowie die Schriftführerin (Schriftführerinnen) oder den (die) Schriftführer. Die oder der Vorsitzende ist aus jener Wählergruppe zu wählen, die bei der Wahl als stärkste hervorgegangen ist. Gehören weniger als zwei Drittel der Mitglieder des Dienststellenausschusses ein und derselben Wählergruppe an, so ist die oder der (von mehreren die oder der erste) Vorsitzendenstellvertreterin oder Vorsitzendenstellvertreter aus jener Wählergruppe zu wählen, die bei der Wahl als zweitstärkste hervorgegangen ist. Die Stärke einer Wählergruppe ist nach der Anzahl ihrer Mandate im Dienststellenausschuss, bei gleichem Mandatsstand nach der Zahl der für sie abgegebenen gültigen Wählerstimmen zu beurteilen.
 (2) Die Sitzungen des Dienststellenausschusses sind von der Vorsitzenden oder vom Vorsitzenden und im Falle ihrer oder seiner Verhinderung von ihrem Stellvertreter oder ihrer Stellvertreterin oder seiner Stellvertreterin oder seinem Stellvertreter einzuberufen und vorzubereiten. Sie oder er hat den Dienststellenausschuss innerhalb zweier Wochen einzuberufen, wenn es unter Angabe des Grundes wenigstens von einem Viertel der Mitglieder verlangt wird. Im Falle der Verhinderung der oder des Vorsitzenden und ihrer Stellvertreterin oder ihres Stellvertreters oder seiner Stellvertreterin oder seines Stellvertreters und im Falle ihrer Säumigkeit sind die Sitzungen des Dienststellenausschusses von dem an Lebensjahren ältesten Mitglied des Dienststellenausschusses und im Falle der Verhinderung oder Säumigkeit dieses Mitgliedes vom jeweils nächstältesten Mitglied des Dienststellenausschusses einzuberufen und vorzubereiten.
+(2a) Die Sitzungen des Dienststellenausschusses können in Präsenz, als Videokonferenz oder als Mischform derselben abgehalten werden. Über die Abhaltungsform entscheidet die Person, die die Sitzungen des Dienststellenausschusses gemäß Abs. 2 einzuberufen hat, wobei auf die technischen Möglichkeiten der Mitglieder des Dienststellenausschusses Bedacht zu nehmen ist.
 (3) Das zu einer Sitzung des Dienststellenausschusses einberufene Mitglied des Dienststellenausschusses hat an ihr teilzunehmen. Ein Mitglied des Dienststellenausschusses, das verhindert ist, seine Funktion auszuüben, kann sich durch ein Ersatzmitglied im Sinne des § 21 Abs. 4 vertreten lassen. Mitglieder, die drei aufeinanderfolgenden Sitzungen ohne genügenden Entschuldigungsgrund fernbleiben, können vom Dienststellenausschuss, dem sie angehören, ausgeschlossen werden. Dieser Beschluss bedarf der Zweidrittelmehrheit der abgegebenen Stimmen.
-(4) Der Dienststellenausschuss ist beschlussfähig, wenn mindestens die Hälfte seiner Mitglieder anwesend ist. Der Dienststellenausschuss beschließt, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, mit einfacher Mehrheit der abgegebenen Stimmen. Bei Stimmengleichheit ist die Meinung angenommen, für die die oder der Vorsitzende gestimmt hat, sofern sie oder er der stimmenstärksten Wählergruppe angehört.
+(4) Der Dienststellenausschuss ist unbeschadet des Abs. 2a beschlussfähig, wenn mindestens die Hälfte seiner Mitglieder anwesend ist. Der Dienststellenausschuss beschließt, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, mit einfacher Mehrheit der abgegebenen Stimmen. Bei Stimmengleichheit ist die Meinung angenommen, für die die oder der Vorsitzende gestimmt hat, sofern sie oder er der stimmenstärksten Wählergruppe angehört.
 (5) Der Dienststellenausschuss kann beschließen, dass bestimmte Aufgaben einem Unterausschuss des Dienststellenausschusses zur Beratung und Vorbereitung übertragen werden. Unterausschüsse des Dienststellenausschusses können entweder für die Funktionsdauer des Dienststellenausschusses oder für den Einzelfall gebildet werden. Wenn der Dienststellenausschuss aus mehr als 25 Mitgliedern besteht, so sind Unterausschüsse für die Funktionsdauer des Dienststellenausschusses zu bilden.
 (6) Den Beratungen des Dienststellenausschusses und den Beratungen eines Unterausschusses im Sinne des Abs. 5 können auch sachverständige Bedienstete beigezogen werden, die dem Ausschuss als Mitglieder nicht angehören. Diese Bediensteten dürfen wegen Äußerungen oder Handlungen, die sie als Sachverständige gemacht bzw. gesetzt haben, nur mit Zustimmung des Ausschusses, dem sie beigezogen wurden, dienstrechtlich zur Verantwortung gezogen werden. Im Übrigen finden die Bestimmungen des § 28 sinngemäß Anwendung.
 (7) Die näheren Bestimmungen über die Geschäftsführung sind durch Verordnung zu erlassen.
 (8) Der Dienststellenausschuss kann durch Beschluss die Erfüllung einzelner von ihm genau zu umschreibender Aufgaben einem seiner Mitglieder übertragen; ein solcher Beschluss bedarf der Mehrheit von zwei Dritteln der abgegebenen Stimmen. Ist die Übertragung nicht durch einstimmigen Beschluss des Dienststellenausschusses erfolgt, so hat das betraute Mitglied die in der Minderheit gebliebenen Mitglieder des Dienststellenausschusses auf deren Verlangen über seine Tätigkeit zu informieren. Im Übrigen hat das betraute Mitglied in jeder Sitzung des Dienststellenausschusses über seine Tätigkeit zu berichten. Das betraute Mitglied handelt hinsichtlich der ihm übertragenen Aufgaben für den Dienststellenausschuss und unterliegt insoweit der Aufsicht der Personalvertretungsaufsichtsbehörde (§ 41 Abs. 1 bis 3).
-(9) Die oder der Vorsitzende des Dienststellenausschusses kann die Beschlussfassung durch Einholung der Zustimmung der anderen Mitglieder im Umlaufweg ersetzen. Für Entscheidungen im Umlaufweg ist Stimmeneinhelligkeit sowie das Vorliegen eines begründeten Beschlussantrages der oder des Vorsitzenden erforderlich. Die Zustimmung kann mündlich, telefonisch oder in jeder anderen technisch möglichen Weise erteilt werden. Eine nicht schriftlich erteilte Zustimmung ist in einem Aktenvermerk festzuhalten (§ 16 AVG).
+(9) Die oder der Vorsitzende des Dienststellenausschusses kann die Beschlussfassung durch Einholung der Zustimmung der anderen Mitglieder im Umlaufweg ersetzen. Angelegenheiten des § 9 Abs. 1 lit. i (mit Ausnahme der einverständlichen Auflösung des Dienstverhältnisses und der Kündigung gemäß § 32 Abs. 2 Z 7 und 8 VBG) sowie Angelegenheiten des § 27 Abs. 2 und § 28 sind von einer Beschlussfassung im Umlaufweg ausgeschlossen. Für Entscheidungen im Umlaufweg ist Stimmeneinhelligkeit sowie das Vorliegen eines begründeten Beschlussantrages der oder des Vorsitzenden erforderlich. Die Zustimmung kann mündlich, telefonisch oder in jeder anderen technisch möglichen Weise erteilt werden. Eine nicht schriftlich erteilte Zustimmung ist in einem Aktenvermerk festzuhalten (§ 16 AVG).
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40149947","since":"2014-01-01","amended_by":"BGBl. I Nr. 82/2013"} -->
@@ -580,12 +582,12 @@ im Ausland verwendet, so ruht ihre oder seine Funktion für die Dauer ihrer oder
 (6) (Verfassungsbestimmung) Die Mitglieder der Aufsichtsbehörde sind in Ausübung dieses Amtes weisungsfrei.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40230416","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 40","id":"NOR40249282","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 § 40. (1) Zu Mitgliedern der Aufsichtsbehörde dürfen Beamtinnen oder Beamte, gegen die ein Disziplinarverfahren anhängig ist oder über die eine Disziplinarstrafe rechtskräftig verhängt wurde, nicht bestellt werden.
-(2) Außerdem dürfen Bedienstete, die vom passiven Wahlrecht gemäß § 15 Abs. 6 ausgeschlossen sind, nicht zu Mitgliedern der Aufsichtsbehörde bestellt werden.
+(2) Außerdem dürfen Bedienstete, die vom passiven Wahlrecht gemäß § 15 Abs. 6 lit. a ausgeschlossen sind, nicht zu Mitgliedern der Aufsichtsbehörde bestellt werden.
 (3) Die Mitgliedschaft zur Aufsichtsbehörde ruht mit der Einleitung eines Disziplinarverfahrens bis zu dessen rechtskräftigem Abschluss, der (vorläufigen) Suspendierung vom Dienst (Enthebung), der Außerdienststellung und des Antritts eines Urlaubes oder einer Karenz von mehr als drei Monaten.
-(4) Die Mitgliedschaft zur Aufsichtsbehörde endet mit Ablauf der Bestellungsdauer, der rechtskräftigen Verhängung einer Disziplinarstrafe sowie der Versetzung ins Ausland. Außerdem verliert das Mitglied seine Mitgliedschaft zur Aufsichtsbehörde, wenn es vom passiven Wahlrecht gemäß § 15 Abs. 6 ausgeschlossen ist.
+(4) Die Mitgliedschaft zur Aufsichtsbehörde endet mit Ablauf der Bestellungsdauer, der rechtskräftigen Verhängung einer Disziplinarstrafe sowie der Versetzung ins Ausland. Außerdem verliert das Mitglied seine Mitgliedschaft zur Aufsichtsbehörde, wenn es vom passiven Wahlrecht gemäß § 15 Abs. 6 lit. a ausgeschlossen ist.
 (5) Die Bundespräsidentin oder der Bundespräsident hat ein Mitglied der Aufsichtsbehörde zu entheben, wenn es darum ansucht, aus gesundheitlichen Gründen sein Amt dauernd nicht mehr ausüben kann oder die ihm auf Grund dieses Bundesgesetzes obliegenden Amtspflichten verletzt hat.
 (6) Scheiden Mitglieder der Aufsichtsbehörde während der Bestellungsdauer aus, so sind, soweit erforderlich, für den Rest der Bestellungsdauer andere Aufsichtsbehördenmitglieder zu bestellen.
 
@@ -790,7 +792,7 @@ und die Bestimmung des § 4 bezüglich der Bildung mehrerer Personalvertretungen
 (2) Mit der Vollziehung des Abschnittes V ist, soweit sie nicht den Ländern obliegt, die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung, sofern aber Landeslehrerinnen oder Landeslehrer an land- und forstwirtschaftlichen Berufs- und Fachschulen betroffen sind, die Bundesministerin oder der Bundesminister für Landwirtschaft, Regionen und Tourismus betraut.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40241245","since":"2021-12-31","amended_by":"BGBl. I Nr. 224/2021"} -->
+<!-- {"label":"§ 45","id":"NOR40249283","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Inkrafttreten**
 § 45. (1) § 1 Abs. 2 und § 11 Abs. 1 Z 15 und 16 in der Fassung des Bundesgesetzes BGBl. Nr. 16/1994 treten mit 1. Jänner 1994 in Kraft.
@@ -884,6 +886,7 @@ Der nach § 11 Abs. 1 Z 4 lit. b in der bisherigen Fassung eingerichtete Fachaus
 - 3. § 11 Abs. 1 Z 6 und 9, § 13 Abs. 1 Z 2 und Z 4 in der Fassung des Art. 19 Z 7, § 35 Abs. 4 Z 1, § 36 Abs. 1, § 39 Abs. 1 und 5, § 41a, § 41b Abs. 1 bis 3, § 41d Abs. 3 und 4, § 41f, § 44 Abs. 2 und Artikel III mit 29. Jänner 2020,
 - 4. § 9 Abs. 3 lit. i, § 14 Abs. 1 lit. d und g, § 15 Abs. 5a und 5b, § 16 Abs. 6, § 25 Abs. 4 und § 40 Abs. 3 mit dem der Kundmachung folgenden Tag.
 (48) § 9 Abs. 1 in der Fassung der 2. Dienstrechts-Novelle 2021, BGBl. I Nr. 224/2021, tritt mit 1. September 2020 in Kraft.
+(49) § 5 Abs. 2, § 9 Abs. 2 lit. m, § 9 Abs. 3 lit. i, § 15 Abs. 5b, § 22 Abs. 2a, 4 und 9 sowie § 40 Abs. 2 und 4 in der Fassung der 2. Dienstrechts-Novelle 2022, BGBl. I Nr. 205/2022, treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40053727","since":"2004-07-15","amended_by":"BGBl. I Nr. 76/2004"} -->
