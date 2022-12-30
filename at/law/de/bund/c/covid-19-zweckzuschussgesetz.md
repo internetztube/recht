@@ -92,10 +92,15 @@ Weiters gelten als Krankenanstalten im Sinn des Abs. 1 auch von sonstigen Träge
 (5) Kostenersätze an Gemeinden werden im Wege der Länder bei der Bundesministerin bzw. bei dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz angemeldet und im Wege der Länder ausbezahlt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40242712","since":"2022-03-19","amended_by":"BGBl. I Nr. 24/2022"} -->
+<!-- {"label":"§ 2","id":"NOR40249175","since":"2022-12-30","amended_by":"BGBl. I Nr. 206/2022"} -->
 
 **Richtlinie**
-§ 2. Die Bundesministerin bzw. der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz legt in einer Richtlinie die näheren Grundsätze über die konkrete Verwendung der Zweckzuschüsse und über die Abwicklung im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Finanzen und nach Anhörung der Länder spätestens 4 Wochen nach Inkrafttreten dieses Bundesgesetzes fest.
+§ 2. (1) Die Bundesministerin bzw. der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz legt in einer Richtlinie die näheren Grundsätze über die konkrete Verwendung der Zweckzuschüsse und über die Abwicklung im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Finanzen und nach Anhörung der Länder spätestens 4 Wochen nach Inkrafttreten dieses Bundesgesetzes fest.
+(2) Die für die Geltendmachung und die Abrechnung der Zweckzuschüsse erforderlichen Unterlagen sind von den Ländern oder Gemeinden der Bundesministerin bzw. dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz für ersatzfähige Aufwendungen
+- aus den Jahren 2020 und 2021 bis längstens 31. März 2023,
+- aus dem Jahr 2022 bis längstens 30. Juni 2023
+- aus dem Jahr 2023 bis längstens 31. Oktober 2023
+bei sonstigem Anspruchsverlust vorzulegen. In begründeten Fällen, insbesondere wenn die erforderlichen Unterlagen und Nachweise aus sachlichen Gründen nicht rechtzeitig beigebracht werden können, kann diese Frist auf Antrag durch die Bundesministerin bzw. den Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz unter Angabe einer neuen Frist verlängert werden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40242713","since":"2022-03-19","amended_by":"BGBl. I Nr. 24/2022"} -->
@@ -104,7 +109,7 @@ Weiters gelten als Krankenanstalten im Sinn des Abs. 1 auch von sonstigen Träge
 § 3. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin bzw. der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz, hinsichtlich des § 2 im Einvernehmen mit der Bundesministerin bzw. dem Bundesminister für Finanzen, betraut.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40243163","since":"2022-04-09","amended_by":"BGBl. I Nr. 40/2022"} -->
+<!-- {"label":"§ 4","id":"NOR40249176","since":"2022-12-30","amended_by":"BGBl. I Nr. 206/2022"} -->
 
 **Inkrafttreten**
 § 4. (1) Dieses Bundesgesetz tritt mit Ablauf des Tages der Kundmachung in Kraft.
@@ -129,3 +134,6 @@ Bei Aufwandsentschädigungen, die von den Ländern und Gemeinden an nicht hauptb
 (13) § 1 Abs. 1 Z 1 und 2 sowie Z 4 bis 6, § 1a Z 4, § lb Abs. 1 und 3, § 1e Abs. 1, § 1f Abs. 2 Z 1 und 2, Abs. 3 Z 2, Abs. 4 und 5, § 2 und § 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2022 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (14) § 1b Abs. 1 und § 1d samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 40/2022 treten mit 9. April 2022 in Kraft.
 (15) § 1d samt Überschrift tritt mit Ablauf des 30. Juni 2022 außer Kraft. Verschiebt die Bundesministerin bzw. der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch eine Verordnung nach § 768 ASVG das Außerkrafttreten des § 742b ASVG, so tritt § 1d mit dem in dieser Verordnung für § 742b ASVG genannten Datum für das Außerkrafttreten außer Kraft.
+(16) In der Fassung des Bundesgesetzes BGBI. I Nr. 206/2022 treten in Kraft
+- 1. § 1 Abs. 1 Z 2, 4, 5 und 6 sowie § 1b Abs. 3 mit Ablauf des 31. Dezember 2022,
+- 2. § 2 mit dem der Kundmachung folgenden Tag.
