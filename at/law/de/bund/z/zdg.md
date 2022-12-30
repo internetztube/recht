@@ -953,11 +953,13 @@ Sofern diesen Empfängern eine Abfragemöglichkeit im Wege des Datenfernverkehrs
 (2) Anträge auf Aufschub des Antritts des ordentlichen Zivildienstes, die vor dem 1. Jänner 1997 eingebracht wurden, sind nach den Bestimmungen dieses Bundesgesetzes zu behandeln. Als für den Anspruch auf Aufschub maßgeblicher Zeitpunkt gilt das Datum der Einbringung des Antrages.
 
 ## § 76a
-<!-- {"label":"§ 76a","id":"NOR40235178","since":"2021-07-07","amended_by":"BGBl. I Nr. 131/2021"} -->
+<!-- {"label":"§ 76a","id":"NOR40249168","since":"2022-12-30","amended_by":"BGBl. I Nr. 208/2022"} -->
 
 § 76a. (1) § 4 Abs. 1 letzter Satz, § 8a Abs. 3, § 21 Abs. 1 letzter Satz und die Abs. 5 bis 8, § 28 Abs. 6 bis 11 und § 34b Abs. 2 in der Fassung BGBl. I Nr. 16/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit 31. August 2021 außer Kraft.
 (2) § 23a Abs. 6 und § 28 Abs. 6, Abs. 7 erster und dritter Satz, Abs. 8 erster Satz und Abs. 11 in der Fassung BGBl. I Nr. 23/2020 treten mit dem der Kundmachung folgenden Tag in Kraft und mit 31. August 2021 außer Kraft.
 (3) § 25a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 131/2021, tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(4) (Verfassungsbestimmung) § 1 Abs. 2 und Abs. 5 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 208/2022 tritt mit 1. Jänner 2023 in Kraft.
+(5) § 8 Abs. 4 letzter Satz, § 25a Abs. 2 Z 1, § 28 Abs. 3 bis 5, § 28a Abs. 1 und § 31 Abs. 1 letzter Satz, § 34 Abs. 2 bis 4, § 34b Abs. 2 und § 77 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 208/2022 treten mit 1. Jänner 2023 in Kraft; gleichzeitig tritt § 28 Abs. 2 außer Kraft.
 
 ## § 76b
 <!-- {"label":"§ 76b","id":"NOR40211695","since":"2019-07-01","amended_by":"BGBl. I Nr. 107/2018"} -->
