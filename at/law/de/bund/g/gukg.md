@@ -1832,7 +1832,7 @@ unterbrochen haben, sind unter der Voraussetzung der erfolgreichen Absolvierung 
 (2) Berufsausweise gemäß § 10, die Angehörigen der Gesundheits- und Krankenpflegeberufe vor dem 1. Juli 2018 ausgestellt wurden, verlieren mit Ausstellung eines Berufsausweises nach dem Gesundheitsberuferegister-Gesetz, spätestens aber mit Ablauf des 31. Dezember 2019, ihre Gültigkeit.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40247625","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
+<!-- {"label":"§ 117","id":"NOR40249062","since":"2022-12-30","amended_by":"BGBl. I Nr. 211/2022"} -->
 
 **Inkrafttreten**
 § 117. (1) Dieses Bundesgesetz tritt mit 1. September 1997 in Kraft.
@@ -1904,7 +1904,7 @@ Die zum Ablauf des 31. Dezember 2019 anhängigen Verfahren gemäß § 32 sind na
 (32) Mit 1. Juli 2018 treten § 3b Abs. 3 Z 2, § 3c Abs. 2 Z 1, § 27 Abs. 1 Z 1, § 40 Abs. 6 Z 1, § 67 Abs. 2 Z 16, § 85 Z 1 und § 91 Abs. 6 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 in Kraft.
 (33) § 3a Abs. 7 und § 17 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 sowie § 27 Abs. 3 und § 85 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 gelten nur im Rahmen der Bekämpfung der Ausbreitung des Erregers SARS-CoV-2 (COVID-19); Berechtigungen auf Grund dieser Bestimmungen bestehen noch weiter, längstens bis zum Ablauf des 31. Dezember 2021.
 (34) § 27 Abs. 3 und § 85 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 253/2021 treten mit 1. Jänner 2022 in Kraft und mit Ablauf des 31. Dezember 2023 außer Kraft.
-(35) § 17 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 und § 3a Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 treten mit Ablauf des 31. Dezember 2022 außer Kraft.
+(35) § 17 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 und § 3a Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 treten mit Ablauf des 30. Juni 2023 außer Kraft.
 (36) § 21 und § 30a Abs. 1 Z 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 15/2022 treten mit 1. Juli 2022 in Kraft.
 (37) § 83 Abs. 4 Z 2a, § 83a Abs. 2 Z 4 und 4a, § 104b und § 117 Abs. 21 und 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2022 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig tritt § 117 Abs. 23 außer Kraft.
 (38) § 86 Abs. 1a und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
