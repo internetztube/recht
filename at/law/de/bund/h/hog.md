@@ -93,10 +93,10 @@ der für die Gewährung der Pension, des Ruhegenusses oder die Feststellung des 
 § 9. Wurden Leistungen zu Unrecht empfangen, so sind sie dem Entscheidungsträger zu ersetzen, wenn der Antragsteller oder sein Vertreter den Bezug durch bewusst unwahre Angaben oder bewusste Verschweigung wesentlicher Tatsachen herbeigeführt hat oder wenn das Opfer oder sein Vertreter erkennen musste, dass die Leistung nicht gebührte. Bezüglich des Ersatzes und der Hereinbringung gelten die beim jeweiligen Entscheidungsträger anzuwendenden Bestimmungen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40193699","since":"2017-07-01"} -->
+<!-- {"label":"§ 10","id":"NOR40249302","since":"2022-12-30","amended_by":"BGBl. I Nr. 215/2022"} -->
 
 **Auszahlung**
-§ 10. Bezüglich der Auszahlung der Leistung gelten die beim jeweiligen Entscheidungsträger anzuwendenden Bestimmungen.
+§ 10. Bezüglich der Auszahlung der Leistung gelten die beim jeweiligen Entscheidungsträger anzuwendenden Bestimmungen. Die Gebühren für die Zustellung der Leistung trägt der Bund.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40204776","since":"2017-07-01","amended_by":"BGBl. I Nr. 49/2018"} -->
