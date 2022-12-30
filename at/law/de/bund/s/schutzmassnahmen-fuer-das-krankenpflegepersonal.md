@@ -46,7 +46,7 @@ language_status: "official"
 - 2. Nachtschwerarbeit im Sinne des § 2 leisten.
 
 ## Art. 5 § 2
-<!-- {"label":"Art. 5 § 2","id":"NOR12106329","since":"1993-01-01"} -->
+<!-- {"label":"Art. 5 § 2","id":"NOR40249874","since":"2022-12-30","amended_by":"BGBl. I Nr. 214/2022"} -->
 
 § 2. (1) Nachtschwerarbeit leistet ein Arbeitnehmer, der in der Zeit zwischen 22 und 6 Uhr mindestens 6 Stunden in nachstehenden Einrichtungen beschäftigt ist und während dieser Zeit unmittelbar Betreuungs- und Behandlungsarbeit für Patienten leistet, sofern nicht in diese Arbeitszeit regelmäßig und in erheblichem Ausmaß Arbeitsbereitschaft fällt:
 - 1. Intensivstationen;
@@ -67,8 +67,8 @@ language_status: "official"
 - 16. Neurochirurgien und Neurologien (chirurgische und neurologische Abteilungen);
 - 17. Transplantationschirurgien.
 (2) Der Kollektivvertrag kann Arbeitnehmer in anderen Organisationseinheiten von Krankenanstalten, die Arbeiten verrichten, welche vergleichbare Erschwernisse wie die in Abs. 1 genannten aufweisen oder die der Einwirkung von Schadstoffen oder Strahlen ausgesetzt sind oder deren Tätigkeit sonst eine außergewöhnliche Beanspruchung mit sich bringt, in den Geltungsbereich dieses Gesetzes einbeziehen.
-(3) Arbeitnehmer, für die infolge Fehlens einer kollektivvertragsfähigen Körperschaft auf Arbeitgeberseite kein Kollektivvertrag abgeschlossen werden kann, sind unter den in Abs. 2 genannten Voraussetzungen durch Verordnung des Bundesministers für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Gesundheit, Sport und Konsumentenschutz in den Geltungsbereich dieses Gesetzes einzubeziehen.
-(4) Arbeitnehmer, für die kein Kollektivvertrag wirksam ist und die in einem Dienstverhältnis zum Bund stehen, sind unter den in Abs. 2 genannten Voraussetzungen durch Verordnung des Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundeskanzler in den Geltungsbereich dieses Gesetzes einzubeziehen.
+(3) Arbeitnehmer, für die infolge Fehlens einer kollektivvertragsfähigen Körperschaft auf Arbeitgeberseite kein Kollektivvertrag abgeschlossen werden kann, sind unter den in Abs. 2 genannten Voraussetzungen durch Verordnung des Bundesministers für Arbeit und Wirtschaft im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz in den Geltungsbereich dieses Gesetzes einzubeziehen.
+(4) Arbeitnehmer, für die kein Kollektivvertrag wirksam ist und die in einem Dienstverhältnis zum Bund stehen, sind unter den in Abs. 2 genannten Voraussetzungen durch Verordnung des Bundesminister für Arbeit und Wirtschaft im Einvernehmen mit dem Bundesminister für Kunst, Kultur, öffentlicher Dienst und Sport in den Geltungsbereich dieses Gesetzes einzubeziehen.
 (5) Arbeitnehmer, für die kein Kollektivvertrag wirksam ist und die in einem Dienstverhältnis zu einem Land, einem Gemeindeverband oder einer Gemeinde stehen, sind unter den in Abs. 2 genannten Voraussetzungen durch Verordnung des Landeshauptmannes in den Geltungsbereich dieses Gesetzes einzubeziehen.
 
 ## Art. 5 § 3
@@ -87,10 +87,12 @@ Der Verbrauch dieses Zeitguthabens ist anläßlich der nächsten Dienstzeiteinte
 (2) Besteht bei einer Bezirksverwaltungsbehörde der Verdacht einer Zuwiderhandlung durch ein Organ einer Gebietskörperschaft, so hat sie, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, dem das der Zuwiderhandlung verdächtigte Organ untersteht, in allen anderen Fällen aber eine Anzeige an die Aufsichtsbehörde zu erstatten.
 
 ## Art. 5 § 5
-<!-- {"label":"Art. 5 § 5","id":"NOR40022533","since":"2001-08-08","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"Art. 5 § 5","id":"NOR40249875","since":"2022-12-30","amended_by":"BGBl. I Nr. 214/2022"} -->
 
 § 5. (1) Art. V tritt mit 1. Jänner 1993 in Kraft.
 (1a) § 4 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
+(1b) § 1 Z. 1, § 2 Abs. 1 Z 11, § 3a samt Überschrift, § 4 Abs. 1 und § 5 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 214/2022 tritt mit 1. Jänner 2023 in Kraft.
+(1c) Abweichend von § 3a Abs 4 letzter Satz sowie § 4 Abs 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 214/2022 können Ansprüche aus § 3a Abs. 2 abgelöst werden, die spätestens im Kalenderjahr 2026 angefallen sind, sofern eine Inanspruchnahme aus nicht von der Arbeitnehmerin oder dem Arbeitnehmer zu vertretenden Umständen nicht möglich war.
 (2) Mit der Vollziehung dieses Artikels sind betraut:
 - 1. hinsichtlich des § 2 Abs. 3 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Gesundheit, Sport und Konsumentenschutz,
 - 2. hinsichtlich des § 2 Abs. 4 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundeskanzler,
