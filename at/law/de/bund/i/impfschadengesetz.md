@@ -68,15 +68,18 @@ zu leisten.
 (4) Eine Entschädigung nach Abs. 2 oder 3 steht einer Entschädigung für später hervorkommende Dauerfolgen nicht entgegen und ist auf eine solche nicht anzurechnen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40202401","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 3","id":"NOR40249297","since":"2022-12-30","amended_by":"BGBl. I Nr. 215/2022"} -->
 
 § 3. (Anm.: Abs. 1 aufgehoben durch BGBl. I Nr. 59/2013)
 (2) Über Ansprüche auf Entschädigung nach diesem Bundesgesetz entscheidet das Bundesamt für Soziales und Behindertenwesen.
-(3) Soweit dieses Bundesgesetz nicht Abweichendes bestimmt, sind die §§ 2, 31a, 54 bis 60, 65 bis 67, 69 bis 72, 73a, 82, 83 Abs. 1, 85 Abs. 1 erster Satz und Abs. 2, 86, 87, 88, 88a, 92 bis 94a und 98a Abs. 7 und 8 HVG sinngemäß anzuwenden. Die §§ 5 und 6 des Heeresentschädigungsgesetzes, BGBl. I Nr. 162/2015, sind sinngemäß mit der Maßgabe anzuwenden, dass an die Stelle der Allgemeinen Unfallversicherungsanstalt das Bundesamt für Soziales und Behindertenwesen tritt und die Mitwirkungspflicht sich nicht auf die militärischen Dienststellen bezieht.
+(3) Soweit dieses Bundesgesetz nicht Abweichendes bestimmt, sind die §§ 2, 31a, 54 bis 60, 65 bis 67, 69, 70 Abs. 1, 71, 72,, 73a, 82, 83 Abs. 1, 85 Abs. 1 erster Satz und Abs. 2, 86, 87, 88, 88a, 92 bis 94a und 98a Abs. 7 und 8 HVG sinngemäß anzuwenden. Die §§ 5 und 6 des Heeresentschädigungsgesetzes, BGBl. I Nr. 162/2015, sind sinngemäß mit der Maßgabe anzuwenden, dass an die Stelle der Allgemeinen Unfallversicherungsanstalt das Bundesamt für Soziales und Behindertenwesen tritt und die Mitwirkungspflicht sich nicht auf die militärischen Dienststellen bezieht.
 (4) Der Bundesminister für Arbeit und Soziales hat den für den Bereich des ASVG festgesetzten Anpassungsfaktor auch für den Bereich dieses Bundesgesetzes durch Verordnung für verbindlich zu erklären. Diese Verordnung kann auch rückwirkend in Kraft gesetzt werden. § 46b HVG ist sinngemäß anzuwenden. Die jährliche Anpassung ist auch hinsichtlich des im § 2a Abs. 2 genannten Betrages vorzunehmen. (Anm. 1)
 (5) Zur Wertsicherung der Renten kann Beziehern von Versorgungsleistungen nach diesem Bundesgesetz ohne Anspruch auf eine einkommensabhängige Leistung ein Wertausgleich entsprechend der Bestimmung des § 299a des Allgemeinen Sozialversicherungsgesetzes gewährt werden.
 (___________________
-Anm. 1: gemäß BGBl. II Nr. 419/2022 Anpassungsfaktor für 2023: 1,058)
+Anm. 1: gemäß BGBl. II Nr. 419/2022 Anpassungsfaktor für 2023: 1,058
+gemäß BGBl. II Nr. 402/2023 Anpassungsfaktor für 2024: 1,097
+gemäß BGBl. II Nr. 364/2024 Anpassungsfaktor für 2025: 1,046
+gemäß BGBl. II Nr. 247/2025 Anpassungsfaktor für 2026: 1,027)
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12131782","since":"1973-08-01"} -->
@@ -84,10 +87,11 @@ Anm. 1: gemäß BGBl. II Nr. 419/2022 Anpassungsfaktor für 2023: 1,058)
 § 5. Andere, über die Leistungen nach diesem Bundesgesetz hinausgehende Ansprüche auf Grund anderer Rechtsvorschriften bleiben unberührt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40149325","since":"2014-01-01","amended_by":"BGBl. I Nr. 71/2013"} -->
+<!-- {"label":"§ 6","id":"NOR40249298","since":"2022-12-30","amended_by":"BGBl. I Nr. 215/2022"} -->
 
 § 6. (1) Die auf Grund dieses Bundesgesetzes gewährten, in Geld bestehenden Versorgungsleistungen unterliegen nicht der Einkommensteuer.
 (2) Alle Amtshandlungen, Eingaben, Vollmachten und sonstige Urkunden über Rechtsgeschäfte sowie Zeugnisse in Angelegenheiten der Durchführung der Impfschadenentschädigung einschließlich der Fürsorgemaßnahmen, soweit diese den mit der Impfschadenentschädigung betrauten Behörden obliegen, sind von bundesgesetzlich geregelten Gebühren und Verwaltungsabgaben mit Ausnahme der Gerichts- und Justizverwaltungsgebühren nach dem Gerichtsgebührengesetz, BGBl. Nr. 501/1984, befreit. Die Befreiung gilt auch im Verfahren vor dem Bundesverwaltungsgericht, dem Verwaltungsgerichtshof und dem Verfassungsgerichtshof.
+(3) Die Gebühren für die Zustellung der nach diesem Bundesgesetz gewährten in Geld bestehenden Versorgungsleistungen trägt der Bund.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12131784","since":"1973-08-01"} -->
@@ -178,6 +182,16 @@ Anm. 1: gemäß BGBl. II Nr. 419/2022 Anpassungsfaktor für 2023: 1,058)
 <!-- {"label":"§ 8n","id":"NOR40239087","since":"2021-12-14","amended_by":"BGBl. I Nr. 210/2021"} -->
 
 § 8n. Abweichend von den Bestimmungen dieses Bundesgesetzes ist die Anpassung von Versorgungsleistungen und Beträgen für das Jahr 2022 mit dem Faktor 1,030 vorzunehmen.
+
+## § 8o
+<!-- {"label":"§ 8o","id":"NOR40249299","since":"2022-12-30","amended_by":"BGBl. I Nr. 215/2022"} -->
+
+**Einmalzahlung, Teuerungsausgleich und Direktzahlung**
+§ 8o. (1) Versorgungsberechtigte, die im Oktober 2022 Anspruch auf eine einkommensabhängige Rente oder einen entsprechenden Erhöhungsbetrag nach diesem Bundesgesetz haben und keine auf diese Rente anzurechnende wiederkehrende Geldleistung nach sozialversicherungsrechtlichen Vorschriften beziehen, erhalten eine Einmalzahlung für das Kalenderjahr 2022. Die Einmalzahlung für das Kalenderjahr 2022 ist unter sinngemäßer Anwendung des § 772a Abs. 1 ASVG zu errechnen. Der Berechnung ist der Betrag der jeweils laufenden einkommensabhängigen Rente zugrundezulegen.
+(2) Versorgungsberechtigten nach Abs. 1 gebührt zusätzlich ein Teuerungsausgleich. Dieser ist unter sinngemäßer Anwendung der §§ 759b Abs. 1 und 771 Abs. 1 ASVG betraglich festzusetzen. Der Teuerungsausgleich gebührt unter der Voraussetzung, dass die in jedem Einzelfall zustehende einkommensabhängige Rente den für die versorgungsberechtigte Person zutreffenden Richtsatz gemäß § 293 ASVG nicht überschreitet, Abs. 1 letzter Satz gilt sinngemäß.
+(3) Versorgungsberechtigte, die im Jänner 2023 Anspruch auf eine einkommensabhängige Rente oder einen entsprechenden Erhöhungsbetrag nach diesem Bundesgesetz haben und keine auf diese Rente anzurechnende wiederkehrende Geldleistung nach sozialversicherungsrechtlichen Vorschriften beziehen, erhalten eine Direktzahlung für das Kalenderjahr 2023. Die Direktzahlung für das Kalenderjahr 2023 ist unter sinngemäßer Anwendung des § 776 Abs. 1 ASVG zu errechnen, Abs. 1 letzter Satz gilt sinngemäß.
+(4) Die Leistungen nach den vorstehenden Absätzen sind mit Ausnahme der Direktzahlung für das Kalenderjahr 2023 gemäß Abs. 3, die mit dem Leistungsbetrag für März 2023 auszuzahlen ist, im Dezember 2022 anzuweisen.
+(5) Die Einmalzahlung, der Teuerungsausgleich und die Direktzahlung gelten nicht als Einkommen im Sinne bundesgesetzlicher Vorschriften. Von diesen Leistungen sind keine Beträge zur Krankenversicherung zu entrichten. Einmalzahlung, Teuerungsausgleich und Direktzahlung sind von der Einkommensteuer befreit, unpfändbar und gelten als Leistungen nach § 7 Abs. 5a des Sozialhilfe-Grundsatzgesetzes, BGBl. I Nr. 41/2019.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40202402","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
