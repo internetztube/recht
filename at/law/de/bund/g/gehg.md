@@ -332,7 +332,7 @@ Spätere Vorrückungen sind sowohl beim Monatsbezug gemäß Z 1 als auch bei dem
 § 12j. Einer Beamtin oder einem Beamten, der oder dem eine Herabsetzung der regelmäßigen Wochendienstzeit nach § 50f BDG 1979 (Wiedereingliederungsteilzeit) gewährt wurde, gebührt der Monatsbezug in jenem Ausmaß, das der Beamtin oder dem Beamten bei Anwendung des § 13c gebühren würde, mindestens jedoch im tatsächlichen Beschäftigungsausmaß.
 
 ## § 12k
-<!-- {"label":"§ 12k","id":"NOR40244700","since":"2022-06-11","amended_by":"BGBl. I Nr. 81/2022"} -->
+<!-- {"label":"§ 12k","id":"NOR40250207","since":"2022-12-30"} -->
 
 **Dienstfreistellung wegen Zugehörigkeit zur COVID-19-Risikogruppe**
 § 12k. (1) Auf die Beamtin oder den Beamten ist § 258 Abs. 1 bis 3 des Beamten-Kranken- und Unfallversicherungsgesetzes – B-KUVG, BGBl. Nr. 200/1967, sinngemäß anzuwenden.
@@ -500,7 +500,7 @@ gebühren dem Beamten abweichend vom § 15 Abs. 2 bis 5 keine pauschalierten Neb
 (3) Abs. 1 erster Satz gilt nicht für die Leistung von Journaldiensten gemäß § 155 Abs. 5a BDG 1979. Auf die Bemessung der hiefür gebührenden Journaldienstzulage sind die Grundsätze des § 16 anzuwenden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40249889","since":"2022-07-07","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 16","id":"NOR40249980","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Überstundenvergütung**
 § 16. (1) Dem Beamten gebührt für Überstunden,
@@ -532,12 +532,12 @@ der Grundvergütung.
 (5) Erfüllt ein Beamter im Bereich des Bundesministeriums für Landesverteidigung innerhalb desselben Monats die Voraussetzung für die Pauschalvergütung einer bestimmten Höhe nicht für den gesamten Kalendermonat, so entfällt auf jeden Kalendertag der verhältnismäßige Teil der entsprechenden Pauschalvergütung. In diesem Fall gilt § 15 Abs. 6 zweiter Satz nicht.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40213829","since":"2019-04-25","amended_by":"BGBl. I Nr. 32/2019"} -->
+<!-- {"label":"§ 17","id":"NOR40249890","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Sonn- und Feiertagsvergütung (Sonn- und Feiertagszulage)**
 § 17. (1) Soweit im Abs. 4 nichts anderes bestimmt ist, gebührt dem Beamten für jede Stunde der Dienstleistung an einem Sonntag oder gesetzlichen Feiertag an Stelle der Überstundenvergütung nach § 16 eine Sonn- und Feiertagsvergütung. Die Sonn- und Feiertagsvergütung gebührt auch, wenn die Beamtin oder der Beamte gemäß § 68 Abs. 4 BDG 1979 zum Dienst herangezogen wird.
 (2) Die Sonn- und Feiertagsvergütung besteht aus der Grundvergütung nach § 16 Abs. 3 und einem Zuschlag. Der Zuschlag beträgt für Dienstleistungen bis einschließlich der achten Stunde 100 vH und ab der neunten Stunde 200 vH der Grundvergütung.
-(2a) Für Zeiten einer zusätzlichen Dienstleistung nach § 23 Abs. 10 MSchG, nach § 10 Abs. 12 VKG und nach § 50c Abs. 3 BDG 1979 beträgt der Zuschlag abweichend von Abs. 2 für Dienstleistungen bis einschließlich der achten Stunde 25% und ab der neunten Stunde 50%.
+(Anm.: Abs. 2a aufgehoben durch Art. 2 Z 4, BGBl. I Nr. 205/2022)
 (3) Ist bei Schicht- oder Wechseldienst regelmäßig an Sonn- und Feiertagen Dienst zu leisten und wird der Beamte turnusweise zu solchen Sonn- und Feiertagsdiensten unter Gewährung einer entsprechenden Ersatzruhezeit eingeteilt, so gilt der Dienst an dem Sonn- und Feiertag als Werktagsdienst; wird der Beamte während der Ersatzruhezeit zur Dienstleistung herangezogen, so gilt dieser Dienst als Sonntagsdienst.
 (4) Dem unter Abs. 3 fallenden Beamten, der an einem Sonntag oder gesetzlichen Feiertag Dienst leistet, gebührt für jede Stunde einer solchen Dienstleistung eine Sonn- oder Feiertagszulage im Ausmaß von 1,5 vT des Referenzbetrages gemäß § 3 Abs. 4.
 (5) Abrechnungszeitraum für die Sonn- und Feiertagsvergütung ist der Kalendermonat. Die im Kalendermonat an Sonn- oder Feiertagen geleisteten Überstunden und die gemäß § 68 Abs. 4 BDG 1979 geleisteten Stunden sind zusammenzuzählen. Für Bruchteile von Überstunden, die sich dabei ergeben, gebührt dem Beamten der verhältnismäßige Teil der Sonn- und Feiertagsvergütung.
@@ -1031,7 +1031,7 @@ zu erfolgen hat.
 (2) Die Vergütungen, die eine juristische Person des privaten Rechts nach den für sie maßgebenden Bestimmungen einem Beamten für seine Nebentätigkeit in einem ihrer Organe zu leisten hätte, sind – mit Ausnahme der Sitzungsgelder und des Reisekostenersatzes – dem Bund (Bundesministerium für Finanzen) abzuführen. Die Bemessung der Vergütung, die dem Beamten für eine solche Nebentätigkeit aus Bundesmitteln gebührt, bedarf abweichend vom Abs. 1 der Zustimmung des Bundesministers für Finanzen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40066725","since":"2005-07-01","amended_by":"BGBl. I Nr. 80/2005"} -->
+<!-- {"label":"§ 26","id":"NOR40249892","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Abfertigung**
 § 26. (1) Dem Beamten der ohne Anspruch auf einen laufenden Ruhegenuß aus dem Dienststand ausscheidet, gebührt eine Abfertigung.
@@ -1048,7 +1048,7 @@ zu erfolgen hat.
   - c) eines von ihm in unentgeltliche Pflege übernommenen Kindes (§ 15c Abs. 1 Z 2 MSchG oder § 5 Abs. 1 Z 2 VKG),
 das im Zeitpunkt des Ausscheidens noch lebt,
 - 3. einem Beamten, der vor Ablauf einer Karenz nach dem MSchG oder dem VKG,
-- 4. einem Beamten, der während einer Teilzeitbeschäftigung nach dem MSchG oder nach dem VKG,
+- 4. einem Beamten, der während einer Teilzeitbeschäftigung nach dem MSchG oder nach dem VKG oder einer Herabsetzung gemäß § 50b Abs. 1 bis 5 BDG 1979,
 freiwillig aus dem Dienstverhältnis austritt. Aus dem Anlaß seiner Eheschließung kann nur einer der beiden Ehegatten und auch das nur einmal die Abfertigung in Anspruch nehmen. Die Abfertigung nach der Z 2 kann für ein und dasselbe Kind nur einmal in Anspruch genommen werden. Stehen beide Ehepartner bzw. beide Elternteile (Adoptivelternteile, Pflegeelternteile) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft und hatten beide Anspruch auf Abfertigung aus Anlaß derselben Eheschließung oder wegen desselben Kindes, so geht der früher entstandene Anspruch dem später entstandenen vor. Bei gleichzeitigem Entstehen der Ansprüche geht im Falle der Z 1 der Anspruch des älteren Ehegatten, in den Fällen der Z 2 der Anspruch der Mutter (Adoptivmutter, Pflegemutter) vor. Eine Abfertigung nach Z 1 und 2 gebührt nicht, wenn im Zeitpunkt des Austritts ein weiteres Dienstverhältnis zu einer inländischen Gebietskörperschaft besteht.
 
 ## § 27
@@ -1285,7 +1285,7 @@ Abweichend von lit. a und b gebührt der Beamtin oder dem Beamten der Funktionsg
 - 2. diese Verwendung einer höheren Verwendungsgruppe zugeordnet ist als jener, der der Beamte angehört.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40031124","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
+<!-- {"label":"§ 35","id":"NOR40249898","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Verwendungsänderung und Versetzung**
 § 35. (1) Wird ein Beamter durch Verwendungsänderung oder durch Versetzung von seinem bisherigen Arbeitsplatz abberufen oder ändert sich die Verwendung des Beamten durch Änderung der Bewertung des Arbeitsplatzes gemäß § 2 Abs. 3 BDG 1979 und ist in diesen Fällen für die neue Verwendung
@@ -1302,9 +1302,10 @@ oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordne
 angehört hat,
 - 2. keine Funktionszulage, wenn er zuvor einer niedrigeren als der im Abs. 2 angeführten Funktionsgruppe oder der Grundlaufbahn angehört hat.
 (4) Hat der Beamte die Gründe für die Versetzung oder die Verwendungsänderung zu vertreten, gelten die Abs. 2 und 3 mit der Maßgabe, daß bei der Bemessung des Monatsbezuges die Grundlaufbahn der betreffenden Verwendungsgruppe an die Stelle der im Abs. 2 Z 1 bis 4 angeführten Funktionsgruppen tritt.
-(5) Gründe, die vom Beamten nicht zu vertreten sind, sind insbesondere
-- 1. Organisationsänderungen und
-- 2. Krankheit oder Gebrechen, wenn sie der Beamte nicht vorsätzlich herbeigeführt hat.
+(5) Gründe, die von der Beamtin oder vom Beamten nicht zu vertreten sind, sind insbesondere
+- 1. Organisationsänderungen,
+- 2. Krankheit oder Gebrechen, wenn sie die Beamtin oder der Beamte nicht vorsätzlich herbeigeführt hat oder
+- 3. eine neuerliche Verwendungsänderung oder eine Versetzung, wenn diese auf Grund einer Bewerbung im Zuge einer Ausschreibung oder einer Interessentensuche gemäß § 7 des Bundes-Gleichbehandlungsgesetzes – BGlBG, BGBl. Nr. 100/1993, oder gemäß § 20 des Ausschreibungsgesetzes – AusG, BGBl. Nr. 85/1989, oder einer Ausschreibung gemäß den §§ 2 bis 4 AusG erfolgt und der neu zugewiesene Arbeitsplatz einer höheren Funktionsgruppe zugeordnet ist als der zuletzt innegehabte Arbeitsplatz.
 (6) Endet der Zeitraum einer befristeten Ernennung oder einer befristeten Betrauung nach § 141 Abs. 2 Z 2 BDG 1979 ohne Weiterbestellung oder wird der Beamte von einem Arbeitsplatz der Funktionsgruppen 7, 8 oder 9 der Verwendungsgruppe A 1 oder von einem Arbeitsplatz, mit dem er gemäß § 141a Abs. 9 und 10 BDG 1979 nicht dauernd betraut worden ist, abberufen, gebührt ihm ab dem nächstfolgenden Monatsersten das für die neue Einstufung vorgesehene Fixgehalt oder das für die neue Einstufung vorgesehene Gehalt einschließlich einer allfälligen Funktionszulage. Die Abs. 2 und 3 sind in diesen Fällen nicht anzuwenden.
 (6a) Solange der Beamte der betreffenden Verwendungsgruppe angehört und er nicht schriftlich einer niedrigeren Einstufung zustimmt, bleibt eine auf Grund der Wahrungsbestimmungen der Abs. 2 oder 3 Z 1 oder auf Grund des Abs. 6 für die Bemessung der Funktionszulage heranzuziehende Funktionsgruppe auch bei neuerlichen Verwendungsänderungen oder Versetzungen gewahrt, wenn diese aus Gründen erfolgen, die vom Beamten nicht zu vertreten sind.
 (7) Erfolgt die Verwendungsänderung oder die Versetzung mit einem Monatsersten, so werden die besoldungsrechtlichen Folgen abweichend von den Abs. 1 und 6 mit dem betreffenden Monatsersten wirksam.
@@ -1980,7 +1981,7 @@ endet, gebührt im Ausmaß von 50 vH des niedrigsten für die jeweilige Verwendu
 (13) Wird eine Leiterin oder ein Leiter mit der zusätzlichen Leitung einer weiteren Schule oder mehrerer weiterer Schulen betraut, so gebührt eine Dienstzulage. Diese Dienstzulage ist in der Weise zu bemessen, wie die Dienstzulage einer Schulleitung zu bemessen wäre, wenn die geleiteten Schulen eine einzelne Schule wären.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40241137","since":"2022-01-01","amended_by":"BGBl. I Nr. 224/2021"} -->
+<!-- {"label":"§ 58","id":"NOR40249913","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 § 58. (1) Eine Dienstzulage gebührt
 - 1. den Direktorstellvertretern an Höheren Internatsschulen des Bundes,
@@ -2003,7 +2004,7 @@ endet, gebührt im Ausmaß von 50 vH des niedrigsten für die jeweilige Verwendu
 - 1. Fremdsprachlehrern an Mittelschulen und Polytechnischen Schulen,
 - 2. Musiklehrern an mittleren und höheren Schulen sowie an den den Akademien verwandten Lehranstalten mit der Lehrbefähigungsprüfung (Staatsprüfung) aus Gesang,
 - 3. Lehrern für Werkerziehung an Mittelschulen, Sonderschulen oder Polytechnischen Schulen mit der Befähigung zum Unterricht in Werkerziehung (für Mädchen) und Hauswirtschaft an Mittelschulen,
-- 4. Lehrerinnen für Werkerziehung (für Mädchen) oder für Hauswirtschaft an mittleren und höheren Schulen (einschließlich der Übungsschulen) mit der Befähigung zum Unterricht in Werkerziehung (für Mädchen) und Hauswirtschaft an Mittelschulen.
+- 4. Lehrerinnen für Werkerziehung (für Mädchen) oder für Hauswirtschaft an mittleren und höheren Schulen (einschließlich der Praxisschulen) mit der Befähigung zum Unterricht in Werkerziehung (für Mädchen) und Hauswirtschaft an Mittelschulen.
 Lehrern, die auf den in Z 3 und 4 angeführten Arbeitsplätzen verwendet werden und die auch die dort angeführte Befähigung aufweisen, gebührt eine Dienstzulage auch dann, wenn sie der Verwendungsgruppe L 2b 1 angehören.
 (6) Die im Abs. 5 angeführte Dienstzulage beträgt
 | in der Verwendungsgruppe | in der Zulagenstufe |
@@ -2082,7 +2083,7 @@ gebührt für die Dauer dieser Verwendung eine monatliche Dienstzulage, wenn sie
 (Anm.: Abs. 13 aufgehoben durch BGBl. I Nr. 138/1997)
 
 ## § 59a
-<!-- {"label":"§ 59a","id":"NOR40246054","since":"2022-07-29","amended_by":"BGBl. I Nr. 137/2022"} -->
+<!-- {"label":"§ 59a","id":"NOR40249915","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 § 59a. (1) Klassenlehrern an Volksschulen (Sonderschulklassen) mit mehreren Schulstufen gebührt für die Dauer dieser Verwendung eine Dienstzulage. Die Dienstzulage beträgt für Klassenlehrer
 - 1. an Volksschulklassen (Sonderschulklassen) mit mehreren Schulstufen in mehrklassigen Volksschulen (Sonderschulen), soweit nicht Z 2 anzuwenden ist, 100,3 €,
@@ -2093,12 +2094,12 @@ Diese Dienstzulage gebührt nicht aus Anlaß des Unterrichtes eines oder mehrere
 (2a) Lehrern im Sinne des § 16a Z 3 des Minderheiten-Schulgesetzes für Kärnten, BGBl. Nr. 101/1959, mit Zusatzausbildung in Slowenisch gebührt, wenn Abs. 2 auf sie nicht anzuwenden ist, eine Dienstzulage von 21,8 €.
 (3) Lehrern an der Höheren technischen Bundeslehranstalt, Bundes-Handelsakademie und Bundes-Handelsschule Wien III, an Blindeninstituten und an Instituten für Gehörlosenbildung, die in Klassen zu unterrichten haben oder als Erzieher oder Sonderkindergärtnerinnen Gruppen zu betreuen haben, in denen sich Schüler mit verschiedenen Arten von Behinderungen befinden, gebührt für die Dauer einer solchen Verwendung eine Dienstzulage von 152,2 €; § 58 Abs. 7 gilt sinngemäß.
 (4) Eine Dienstzulage gebührt
-- 1. Klassenlehrern der Verwendungsgruppe L 2a 1 oder L 2a 2 an Volksschulen, die mit der Führung einer ganzjährig praxisschulmäßig eingerichteten Praxisschulklasse betraut sind, Lehrern für Sonderschulen der Verwendungsgruppe L 2a 2, die als für Kinder mit sonderpädagogischem Förderbedarf an der Volksschule zusätzlich eingesetzte Lehrer mit der Erteilung praxisschulmäßigen Unterrichts für die Ausbildung von Studierenden für das Lehramt für Sonderschulen ganzjährig mit der Erteilung praxisschulmäßigen Unterrichts an Volksschulen betraut sind, sowie Religionslehrern der Verwendungsgruppe
+- 1. Klassenlehrern der Verwendungsgruppe L 2a 1 oder L 2a 2 an Volksschulen, die mit der Führung einer ganzjährig praxisschulmäßig eingerichteten Praxisschulklasse betraut sind, Lehrern für Sonderschulen der Verwendungsgruppe L 2a 2, die als für Kinder mit sonderpädagogischem Förderbedarf an der Volksschule zusätzlich eingesetzte Lehrer mit der Erteilung praxisschulmäßigen Unterrichts für die Ausbildung von Studierenden für den Schwerpunkt Inklusion/Sonderpädagogik ganzjährig mit der Erteilung praxisschulmäßigen Unterrichts an Volksschulen betraut sind, sowie Religionslehrern der Verwendungsgruppe
 L 2a 1 oder L 2a 2, die als Praxisschullehrer an Volksschulen ganzjährig mit der Erteilung praxisschulmäßigen Religionsunterrichts betraut sind,
 - 2. Klassenlehrern der Verwendungsgruppe L 2b 1 an Volksschulen, die mit der Führung einer ganzjährig praxisschulmäßig eingerichteten Praxisschulklasse betraut sind, sowie Religionslehrern der Verwendungsgruppe L 2b 1, die als Praxisschullehrer an Volksschulen ganzjährig mit der Erteilung praxisschulmäßigen Religionsunterrichts betraut sind,
 - 3. Lehrern der Verwendungsgruppe L 2a 2, die
   - a) an Mittelschulen, Sonderschulen oder Polytechnischen Schulen ganzjährig mit der Erteilung praxisschulmäßigen Unterrichts im Umfang des Unterrichts an Praxisschulen betraut sind,
-  - b) als Praxisschullehrer an Pädagogischen Hochschulen oder als Religionslehrer an Praxisschulen der Pädagogischen Hochschulen verwendet werden,
+  - b) an Praxisschulen der Pädagogischen Hochschulen als Praxisschullehrperson oder als Religionslehrperson an Praxisschulen der Pädagogischen Hochschulen im praxisschulmäßigen Unterricht oder im praxisschulmäßigen Religionsunterricht verwendet werden,
   - c) an Berufsschulen mit der Führung einer lehrgangsmäßig oder ganzjährig praxisschulmäßig eingerichteten Berufsschulklasse sowie an berufsbildenden mittleren und höheren Schulen mit der Führung einer ganzjährig praxisschulmäßig eingerichteten Praxisschulklasse betraut sind,
 - 4. Lehrern der Verwendungsgruppe L 2b 1, die an Mittelschulen, an Polytechnischen Schulen oder an Sonderschulen ganzjährig mit der Erteilung praxisschulmäßigen Unterrichts in den im Rahmen der Ausbildung der Lehrpersonen an Mittelschulen oder Sonderschulen vorgesehenen Gegenständen „Textiles Werken“ und „Ernährung und Haushalt“ oder an Volksschulen ganzjährig mit der Erteilung praxisschulmäßigen Unterrichts in dem im Rahmen der Volksschullehrer-Ausbildung vorgesehenen Gegenstand „Textiles Werken“ jeweils im Umfang des Unterrichts an Praxisschulen betraut sind,
 - 5. Lehrern der Verwendungsgruppen
@@ -2124,7 +2125,7 @@ Bei der Verwendung mehrerer Lehrer in derselben Klasse gebührt die Dienstzulage
 - 1. Ist auf einen Lehrer der Verwendungsgruppe L 2a 2 § 64a anzuwenden, so bemißt sich der Unterschiedsbetrag zwischen dem Gehalt (einschließlich einer allfälligen Dienstalterszulage) des Lehrers und dem Gehalt, das dem Lehrer gebühren würde, wenn er ausgehend von der sich aus § 64a ergebenden besoldungsrechtlichen Stellung zum Lehrer der Verwendungsgruppe L 1 ernannt worden wäre.
 - 2. Im Falle des Abs. 4 Z 3 beträgt die Dienstzulage mindestens 121,1 €.
 - 3. Wird der Unterricht im halben Umfang des Unterrichts an einer einer Pädagogischen Hochschule eingegliederten Praxisschule erteilt, so gebührt die Hälfte des sich aus Abs. 5 und den Z 1 und 2 ergebenden Betrages.
-(Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 138/1997)
+(6) Eine praxisschulmäßig eingerichtete Praxisschulklasse ist eine Klasse, an der an mindestens zwei Halbtagen je Woche die Betreuung der (nicht im Dienstverhältnis als Lehrperson stehenden) Lehramtsstudierenden stattfindet. Eine Betrauung mit der Erteilung praxisschulmäßigen Unterrichts (Religionsunterrichts) bzw. eine Verwendung in einem solchen Unterricht liegt vor, wenn die Lehrperson für die Betreuung der (nicht im Dienstverhältnis als Lehrperson stehenden) Lehramtsstudierenden im Rahmen der Schulpraxis der Pädagogischen Hochschulen oder Universitäten im Umfang von zwei Halbtagen je Woche herangezogen wird. Der Umfang des Unterrichts an den den Pädagogischen Hochschulen eingegliederten Praxisschulen beträgt mindestens zwei Halbtage je Woche.
 
 ## § 59b
 <!-- {"label":"§ 59b","id":"NOR40246055","since":"2022-09-01","amended_by":"BGBl. I Nr. 137/2022"} -->
@@ -2317,7 +2318,7 @@ als Erzieher an Internatsschulen oder Schülerheimen des Bundes oder an gleichar
 (2) Der mit Leitungsaufgaben teilbetrauten Lehrperson (§ 213a Abs. 1 oder 2 BDG 1979) gebührt für die Dauer dieser Teilbetrauung eine Vergütung. Diese ist nach den Bestimmungen über die Dienstzulage nach § 57 und dem Ausmaß der Teilbetrauung zu bemessen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40241143","since":"2022-01-01","amended_by":"BGBl. I Nr. 224/2021"} -->
+<!-- {"label":"§ 61","id":"NOR40249919","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Vergütung für Mehrdienstleistung**
 § 61. (1) Überschreitet der Lehrer durch
@@ -2365,9 +2366,7 @@ Wird die Nachtdienststunde an einer im § 10 Abs. 5 BLVG angeführten Lehranstal
 - 4. Darüber hinaus geleistete Vertretungsstunden sind nach Abs. 8 zu vergüten.
 (10) Die Supplierverpflichtung gilt hinsichtlich des betreffenden Schuljahres als erfüllt, sobald sie weniger als eine Stunde einer zwanzigstündigen Lehrverpflichtung beträgt.
 (11) Stunden einer Aufsichtsführung während der Klausurprüfung im Rahmen einer Reifeprüfung, einer Reife- und Diplomprüfung, einer Diplomprüfung gemäß dem Schulorganisationsgesetz, BGBl. Nr. 242/1962, und einer Abschlussprüfung gelten unter den Voraussetzungen des Abs. 8 erster Satz als Vertretungsstunden im Sinne der Abs. 8 bis 10.
-(12) Auf einen Lehrer, dessen Lehrverpflichtung nach den §§ 50a, 50b oder 50e BDG 1979 oder nach § 8 BLVG herabgesetzt worden ist oder der eine Teilzeitbeschäftigung nach dem MSchG oder nach dem VKG in Anspruch nimmt, sind die Abs. 1 bis 11 mit folgenden Abweichungen anzuwenden:
-- 1. Die herabgesetzte Lehrverpflichtung des Lehrers gilt als wöchentliche Lehrverpflichtung im Sinne des Abs. 1.
-- 2. Für Zeiten, mit denen der Lehrer lediglich das Ausmaß der herabgesetzten – und nicht einer vollen – Lehrverpflichtung überschreitet, tritt an Stelle der im Abs. 2 angeführten Vergütung eine Vergütung von 1,2% des Gehaltes des Lehrers.
+(12) Auf eine Lehrperson, deren Lehrverpflichtung nach den §§ 50a, 50b oder 50e BDG 1979 oder nach § 8 BLVG herabgesetzt worden ist oder die eine Teilzeitbeschäftigung nach dem MSchG oder nach dem VKG in Anspruch nimmt, sind die Abs. 1 bis 11 mit der Abweichung anzuwenden, dass die herabgesetzte Lehrverpflichtung der Lehrperson als wöchentliche Lehrverpflichtung im Sinne des Abs. 1 gilt.
 (13) Der Lehrer kann durch Erklärung bewirken, dass Mehrdienstleistungen, die mit einer Vergütung gemäß Abs. 2 (gegebenenfalls in Verbindung mit Abs. 4) abzugelten wären, zur Gänze oder zu einem bestimmten Hundertsatz nicht zu vergüten sind, sondern mit der Zahl von Unterrichtsstunden im Sinne des Abs. 2 (Wochen-Werteinheiten) seinem Zeitkonto gutgeschrieben werden (Teilgutschrift).
 (14) Die Erklärung gemäß Abs. 13 bezieht sich auf ein Unterrichtsjahr. Sie ist bis 30. September des betreffenden Unterrichtsjahres abzugeben und ist unwiderruflich.
 (15) Die von Erklärungen gemäß Abs. 13 und 14 erfassten Unterrichtsjahre bilden die Ansparphase. Die Summe der während der Ansparphase je Unterrichtsjahr erworbenen Teilgutschriften bildet die Gesamtgutschrift. Die jeweiligen Teilgutschriften und die Gesamtgutschrift sind dem Lehrer auf Verlangen einmal jährlich mitzuteilen.
@@ -2388,13 +2387,13 @@ gemäß Abs. 2 unter Zugrundelegung der besoldungsrechtlichen Stellung im Zeitpu
 (19) Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung hat im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport der Bundesregierung jährlich, erstmals im Jahr 2010, einen schriftlichen Bericht über die Inanspruchnahme des Zeitkontomodells und über die aufgrund von Freistellungen erforderlichen Neuaufnahmen vorzulegen.
 
 ## § 61a
-<!-- {"label":"§ 61a","id":"NOR40241144","since":"2022-01-01","amended_by":"BGBl. I Nr. 224/2021"} -->
+<!-- {"label":"§ 61a","id":"NOR40249920","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Vergütung für die Führung der Klassenvorstandsgeschäfte**
 § 61a. (1) Einem Lehrer, der mit der Führung der Klassenvorstandsgeschäfte für ein Schuljahr betraut ist, gebührt in den Monaten September bis Juni des betreffenden Schuljahres eine monatliche Vergütung in der Höhe von
 - 1. 219,1 € in der Verwendungsgruppe L 1,
 - 2. 192,6 € in den übrigen Verwendungsgruppen.
-(2) Abs. 1 ist auf Lehrer der Verwendungsgruppe L PH sowie auf Klassenlehrer an allgemein bildenden Praxisschulen, die einer Pädagogischen Hochschule eingegliedert sind, nicht anzuwenden.
+(2) Auf Klassenlehrpersonen an Praxisvolksschulen, die einer Pädagogischen Hochschule eingegliedert sind, ist § 61c Abs. 1 Z 1 anzuwenden.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 119/2002)
 (4) Wird während eines Monates ein anderer Lehrer mit der Führung der Klassenvorstandsgeschäfte betraut, ist die Vergütung für diesen Monat unter den betreffenden Lehrern entsprechend der Dauer der Betrauung aufzuteilen. Für Kalendermonate, in denen diese Tätigkeit nicht ausgeübt wird, entfällt die Vergütung zur Gänze.
 (5) Bei Schularten mit einem gemäß Schulzeitgesetz abweichendem Ablauf des Unterrichtsjahres gebührt die Vergütung nach Abs. 1 beginnend mit dem ersten Monat des betreffenden Unterrichtsjahres, höchstens aber zehnmal pro Schuljahr.
@@ -2801,7 +2800,7 @@ Es gebührt die jeweils höchste Funktionsstufe, zumindest aber die Funktionsstu
 (6) Durch eine Verwendungszulage nach Abs. 5 gelten alle Mehrleistungen des Beamten in zeitlicher und mengenmäßiger Hinsicht als abgegolten. 30,89% dieser Verwendungszulage gelten als Abgeltung für zeitliche Mehrleistungen.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40038896","since":"2003-01-01","amended_by":"BGBl. I Nr. 7/2003"} -->
+<!-- {"label":"§ 76","id":"NOR40249938","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Verwendungsänderung und Versetzung**
 § 76. (1) Wird ein Beamter des Exekutivdienstes durch Verwendungsänderung oder durch Versetzung von seinem bisherigen Arbeitsplatz abberufen oder ändert sich die Verwendung des Beamten durch Änderung der Bewertung des Arbeitsplatzes gemäß § 2 Abs. 3 BDG 1979 und ist in diesen Fällen für die neue Verwendung
@@ -2816,9 +2815,10 @@ oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordne
 - 1. die Funktionszulage der im Abs. 3 vorgesehenen Funktionsgruppe, wenn er zuvor dieser Funktionsgruppe oder einer höheren Funktionsgruppe derselben Verwendungsgruppe angehört hat,
 - 2. keine Funktionszulage, wenn er zuvor einer niedrigeren als der im Abs. 3 angeführten Funktionsgruppe oder der Grundlaufbahn angehört hat.
 (5) Hat der Beamte des Exekutivdienstes die Gründe für die Versetzung oder die Verwendungsänderung zu vertreten, gelten die Abs. 3 und 4 mit der Maßgabe, daß bei der Bemessung des Monatsbezuges die Grundlaufbahn der betreffenden Verwendungsgruppe an die Stelle der im Abs. 3 Z 1 oder 2 angeführten Funktionsgruppen tritt.
-(6) Gründe, die vom Beamten des Exekutivdienstes nicht zu vertreten sind, sind insbesondere
-- 1. Organisationsänderungen und
-- 2. Krankheit oder Gebrechen, wenn sie der Beamte nicht vorsätzlich herbeigeführt hat.
+(6) Gründe, die von der Beamtin oder dem Beamten des Exekutivdienstes nicht zu vertreten sind, sind insbesondere
+- 1. Organisationsänderungen,
+- 2. Krankheit oder Gebrechen, wenn sie die Beamtin oder der Beamte nicht vorsätzlich herbeigeführt hat oder
+- 3. eine neuerliche Verwendungsänderung oder eine Versetzung, wenn diese auf Grund einer Bewerbung im Zuge einer Interessentensuche gemäß § 7 des Bundes-Gleichbehandlungsgesetzes, BGBl. Nr. 100/1993, oder gemäß § 20 AusG oder im Zuge einer Ausschreibung gemäß den §§ 2 bis 4 AusG erfolgt und der neu zugewiesene Arbeitsplatz einer höheren Funktionsgruppe zugeordnet ist als der zuletzt innegehabte Arbeitsplatz.
 (7) Wird der Beamte des Exekutivdienstes von einem Arbeitsplatz, mit dem er gemäß § 145b Abs. 9 und 10 BDG 1979 nicht dauernd betraut worden ist, abberufen, gebührt ihm ab dem nächstfolgenden Monatsersten das für die neue Einstufung vorgesehene Gehalt einschließlich einer allfälligen Funktionszulage. Die Abs. 3 und 4 sind in diesem Fall nicht anzuwenden.
 (8) Solange der Beamte des Exekutivdienstes der betreffenden Verwendungsgruppe angehört und er nicht schriftlich einer niedrigeren Einstufung zustimmt, bleibt eine auf Grund der Wahrungsbestimmungen der Abs. 3 oder 4 Z 1 oder auf Grund des Abs. 7 für die Bemessung der Funktionszulage heranzuziehende Funktionsgruppe auch bei neuerlichen Verwendungsänderungen oder Versetzungen gewahrt, wenn diese aus Gründen erfolgen, die vom Beamten nicht zu vertreten sind.
 (9) Wird der Bescheid, mit dem die Versetzung oder Verwendungsänderung nach Abs. 1 verfügt worden ist, im Zuge des betreffenden Verfahrens aufgehoben, so gebührt dem Beamten des Exekutivdienstes für die Zeit, in der er wegen dieser Versetzung oder Verwendungsänderung wegen Anwendung der Abs. 1 bis 6 einen geringeren Monatsbezug erhalten hat, anstelle dieses Monatsbezuges jener Monatsbezug, der ihm gebührt hätte, wenn er auf dem bisherigen Arbeitsplatz verblieben wäre.
@@ -3280,7 +3280,7 @@ In der Verwendungsgruppe M ZO 3 gilt ausschließlich die Verwendungsgruppe M ZO 
 - 2. diese Verwendung einer höheren Verwendungsgruppe zugeordnet ist als jener, der die Militärperson angehört.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40189540","since":"2017-01-01","amended_by":"BGBl. I Nr. 119/2016"} -->
+<!-- {"label":"§ 93","id":"NOR40249947","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Verwendungsänderung und Versetzung**
 § 93. (1) Wird eine Militärperson durch Verwendungsänderung oder durch Versetzung von ihrem bisherigen Arbeitsplatz abberufen oder ändert sich die Verwendung der Militärperson durch Änderung der Bewertung des Arbeitsplatzes gemäß § 2 Abs. 3 BDG 1979 und ist in diesen Fällen für die neue Verwendung
@@ -3297,8 +3297,9 @@ oder einer höheren Funktionsgruppe der betreffenden Verwendungsgruppe zugeordne
 - 2. keine Funktionszulage, wenn die Militärperson zuvor einer niedrigeren als der im Abs. 2 angeführten Funktionsgruppe oder der Grundlaufbahn angehört hat.
 (4) Hat die Militärperson die Gründe für die Versetzung oder die Verwendungsänderung zu vertreten, gelten die Abs. 2 und 3 mit der Maßgabe, daß bei der Bemessung des Monatsbezuges die Grundlaufbahn der betreffenden Verwendungsgruppe an die Stelle der im Abs. 2 Z 1 bis 3 angeführten Funktionsgruppen tritt.
 (5) Gründe, die von der Militärperson nicht zu vertreten sind, sind insbesondere
-- 1. Organisationsänderungen und
-- 2. Krankheit oder Gebrechen, wenn sie der Beamte nicht vorsätzlich herbeigeführt hat.
+- 1. Organisationsänderungen,
+- 2. Krankheit oder Gebrechen, wenn sie die Militärperson nicht vorsätzlich herbeigeführt hat oder
+- 3. eine neuerliche Verwendungsänderung oder eine Versetzung, wenn diese auf Grund einer Bewerbung im Zuge einer Interessentensuche gemäß § 7 des Bundes-Gleichbehandlungsgesetzes, BGBl. Nr. 100/1993, oder gemäß § 20 AusG oder im Zuge einer Ausschreibung gemäß den §§ 2 bis 4 AusG erfolgt und der neu zugewiesene Arbeitsplatz einer höheren Funktionsgruppe zugeordnet ist als der zuletzt innegehabte Arbeitsplatz.
 (6) Endet der Zeitraum einer befristeten Ernennung oder einer befristeten Betrauung nach § 152b Abs. 2 Z 2 BDG 1979 ohne Weiterbestellung oder wird die Militärperson von einem Arbeitsplatz der Funktionsgruppen 7, 8 oder 9 der Verwendungsgruppe M BO 1 oder von einem Arbeitsplatz, mit dem sie gemäß § 152c Abs. 11 und 12 BDG 1979 nicht dauernd betraut worden ist, abberufen, gebührt ihr ab dem nächstfolgenden Monatsersten das für die neue Einstufung vorgesehene Fixgehalt oder das für die neue Einstufung vorgesehene Gehalt einschließlich einer allfälligen Funktionszulage. Die Abs. 2 und 3 sind in diesen Fällen nicht anzuwenden.
 (6a) Solange die Militärperson der betreffenden Verwendungsgruppe angehört und sie nicht schriftlich einer niedrigeren Einstufung zustimmt, bleibt eine auf Grund der Wahrungsbestimmungen der Abs. 2 oder 3 Z 1 oder auf Grund des Abs. 6 für die Bemessung der Funktionszulage heranzuziehende Funktionsgruppe auch bei neuerlichen Verwendungsänderungen oder Versetzungen gewahrt, wenn diese aus Gründen erfolgen, die von der Militärperson nicht zu vertreten sind.
 (7) Erfolgt die Verwendungsänderung oder die Versetzung mit einem Monatsersten, so werden die besoldungsrechtlichen Folgen abweichend von den Abs. 1 und 6 mit dem betreffenden Monatsersten wirksam.
@@ -5853,7 +5854,7 @@ mit 1. Jänner 2022 um 2,85% und danach um 6,40 € und werden sodann kaufmänni
 § 174a. Soweit dieses Bundesgesetz Mitwirkungsbefugnisse der Bundesregierung oder der Bundesministerin oder des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport bei Rechtsakten anderer Behörden vorsieht, beziehen sich diese nicht auf Rechtsakte der Bundespräsidentin oder des Bundespräsidenten, der Präsidentin oder des Präsidenten des Nationalrates, der Präsidentin oder des Präsidenten des Verfassungsgerichtshofes, der Präsidentin oder des Präsidenten des Verwaltungsgerichtshofes, der Präsidentin oder des Präsidenten des Rechnungshofes und der oder des Vorsitzenden der Volksanwaltschaft.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40246058","since":"2022-07-29","amended_by":"BGBl. I Nr. 137/2022"} -->
+<!-- {"label":"§ 175","id":"NOR40250208","since":"2022-12-30","amended_by":"BGBl. I Nr. 206/2022"} -->
 
 **Inkrafttreten**
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
@@ -6381,7 +6382,7 @@ gemäß BGBl. II Nr. 238/2021 bis zum Ablauf des 30.6.2021)
 (7) Entschädigungen nach den Abs. 1 bis 6 dürfen jeweils nur für die Dauer der Durchführung des Schulversuches gewährt werden.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR40241202","since":"2022-01-01","amended_by":"BGBl. I Nr. 224/2021"} -->
+<!-- {"label":"Art. 4","id":"NOR40249888","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Artikel IV**
 **(Anm.: aus BGBl. Nr. 662/1977, zu § 48 Abs. 1, BGBl. Nr. 54/1956)**
@@ -6433,6 +6434,7 @@ gemäß BGBl. II Nr. 238/2021 bis zum Ablauf des 30.6.2021)
 (29) Abs. 3 in der Fassung der 3. Dienstrechts-Novelle 2019, BGBl. I Nr. 112/2019, tritt mit 1. Jänner 2020 in Kraft.
 (30) Abs. 3 in der Fassung der Dienstrechts-Novelle 2020, BGBl. I Nr. 153/2020, tritt mit 1. Jänner 2021 in Kraft.
 (31) Abs. 3 in der Fassung der 2. Dienstrechts-Novelle 2021, BGBl. I Nr. 224/2021, tritt mit 1. Jänner 2022 in Kraft.
+(32) Abs. 3 in der Fassung der 2. Dienstrechts-Novelle 2022, BGBl. I Nr. 205/2022, tritt mit 1. Jänner 2023 in Kraft.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR12161511","since":"1988-09-01"} -->
