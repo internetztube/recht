@@ -469,7 +469,7 @@ language_status: "official"
 § 44. (Anm.: Änderung des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896)
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40243570","since":"2022-04-15","amended_by":"BGBl. I Nr. 61/2022"} -->
+<!-- {"label":"§ 45","id":"NOR40249231","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Inkrafttreten**
 § 45. (1) Dieses Bundesgesetz tritt am 1. Jänner 1986 in Kraft.
@@ -489,6 +489,7 @@ language_status: "official"
 (15) § 17a in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2019 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (16) § 17 in der Fassung des Bundesgesetzes Gesamtreform des Exekutionsrechts – GREx, BGBl. I Nr. 86/2021, tritt mit 1. Juli 2021 in Kraft.
 (17) § 17 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2022 tritt mit 1. Mai 2022 in Kraft.
+(18) § 23 in der Fassung der 2. Dienstrechts-Novelle 2022, BGBl. I Nr. 205/2022, tritt mit 1. Jänner 2023 in Kraft.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40192665","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
