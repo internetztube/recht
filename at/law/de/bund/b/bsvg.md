@@ -5910,6 +5910,13 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 **Schlussbestimmung zu Art. 3 des Bundesgesetzes BGBl. I Nr. 179/2022**
 § 399. § 394a Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/2022 tritt rückwirkend mit 1. Juli 2022 in Kraft.
 
+## § 400
+<!-- {"label":"§ 400","id":"NOR40250318","since":"2022-12-30","amended_by":"BGBl. I Nr. 216/2022"} -->
+
+**Übergangsbestimmungen zur Hauptfeststellung 2023**
+§ 400. (1) Soweit nach sozialversicherungsrechtlichen Vorschriften Einheitswerte land- und forstwirtschaftlicher Betriebe heranzuziehen sind, sind Änderungen dieser Einheitswerte anlässlich der Hauptfeststellung zum 1. Jänner 2023 (§ 20d BewG 1955) für die Zeit vor dem 1. Jänner 2024 nicht zu berücksichtigen.
+(2) Personen, die am 31. Dezember 2023 der Pflichtversicherung in der Kranken- und Pensionsversicherung nach diesem Bundesgesetz unterliegen und nur durch das sozialversicherungsrechtliche Wirksamwerden der Hauptfeststellung der Einheitswerte für wirtschaftliche Einheiten des land- und forstwirtschaftlichen Vermögens zum 1. Jänner 2023 nach § 20d BewG 1955 die Versicherungsgrenze von 1 500 € nach § 2 Abs. 2 dieses Bundesgesetzes unterschreiten, können bis zum 31. Dezember 2024 bei der Sozialversicherungsanstalt beantragen, dass ihre Pflichtversicherung aufrecht bleibt. Die Aufrechterhaltung der Pflichtversicherung kann zum Letzten eines jeden Kalendermonats widerrufen werden.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
