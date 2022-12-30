@@ -1147,7 +1147,7 @@ Die AIFM haben der FMA alle erforderlichen Auskünfte über die Grundlagen der K
 (4) Die FMA als zuständige Behörde des Referenzmitgliedstaats des betreffenden Nicht-EU-AIFM kann ESMA auffordern, einen Beschluss gemäß Art. 47 Abs. 5 ff der Richtlinie 2011/61/EU zu überprüfen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40243420","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
+<!-- {"label":"§ 60","id":"NOR40243424","since":"2022-12-30","amended_by":"BGBl. I Nr. 36/2022"} -->
 
 **Verwaltungsstrafen und Veröffentlichungen**
 § 60. (1) Wer
@@ -1168,7 +1168,7 @@ begeht eine Verwaltungsübertretung und ist hiefür von der FMA mit einer Geldst
 - 10. die Pflichten gemäß § 19 verletzt;
 - 11. gegen die Bestimmungen der §§ 21 bis 23 verstößt;
 - 11a. gegen die Verpflichtung zur Transparenz bei der Berücksichtigung von Nachhaltigkeitsrisiken gemäß Art. 6 Abs. 1 oder 2 der Verordnung (EU) 2019/2088 verstößt;
-- 11b. (Anm.: tritt mit 30.12.2022 in Kraft)
+- 11b. gegen die Verpflichtung zur Transparenz bei nachteiligen Nachhaltigkeitsauswirkungen auf Ebene des Finanzprodukts gemäß Art. 7 Abs. 1 oder 2 der Verordnung (EU) 2019/2088 verstößt;
 - 11c. gegen die Verpflichtung zur Transparenz bei der Bewerbung ökologischer oder sozialer Merkmale in vorvertraglichen Informationen gemäß Art. 8 Abs. 1 oder 2 der Verordnung (EU) 2019/2088 verstößt;
 - 11d. gegen die Verpflichtung zur Transparenz in vorvertraglichen Informationen bei nachhaltigen Investitionen gemäß Art. 9 Abs. 1, 2, 3 oder 4 der Verordnung (EU) 2019/2088 verstößt;
 - 11e. gegen die Verpflichtung zur Transparenz in vorvertraglichen Informationen und regelmäßigen Berichten
