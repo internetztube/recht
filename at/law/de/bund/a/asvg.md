@@ -835,7 +835,7 @@ Arzneispezialitäten und Stoffe für magistrale Zubereitungen können nur dann a
 § 31. Der Dachverband hat für die Krankenversicherungsträger nach diesem Bundesgesetz jährlich eine Verordnung zu erlassen, in der festgestellt wird, ob und in welcher Höhe ein Kostenbeitrag bei Inanspruchnahme ärztlicher Hilfe (§ 135), bei Inanspruchnahme chirurgischer oder konservierender Zahnbehandlung (§ 153) und bei Behandlung in einer Spitalsambulanz (§ 26 KAKuG) im nächstfolgenden Kalenderjahr zu entrichten ist. Er hat hiebei insbesondere auf die wirtschaftlichen Verhältnisse der Versicherten Bedacht zu nehmen. Der Kostenbeitrag ist für die genannten Versicherungsträger einheitlich unter Zugrundelegung der von ihnen im Durchschnitt des vorangegangenen Kalenderjahres erbrachten tariflichen Leistungen festzusetzen. Diese Verordnung bedarf zu ihrer Wirksamkeit der Genehmigung der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz.
 
 ## § 31a
-<!-- {"label":"§ 31a","id":"NOR40213389","since":"2020-01-01","amended_by":"BGBl. I Nr. 23/2019"} -->
+<!-- {"label":"§ 31a","id":"NOR40250326","since":"2022-12-30","amended_by":"BGBl. I Nr. 212/2022"} -->
 
 **4. Unterabschnitt**
 **Elektronisches Verwaltungssystem und Elektronische Gesundheitsakte**
@@ -11707,7 +11707,7 @@ Anm. 2: Art. 1 Z 7 des Sozialversicherungs-Änderungsgesetzes 2020, BGBl. I Nr. 
 § 734. § 175 Abs. 1a und 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt rückwirkend mit 11. März 2020 in Kraft und mit Ablauf des 31. März 2021 außer Kraft. Die Regelung ist auf jene Versicherungsfälle anzuwenden, die ab dem 11. März 2020 eingetreten sind.
 
 ## § 735
-<!-- {"label":"§ 735","id":"NOR40246244","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 735","id":"NOR40250321","since":"2022-12-30"} -->
 
 **COVID-19-Risiko-Attest**
 § 735. (1) Der Dachverband hat einen Dienstnehmer, eine geringfügig beschäftigte Person oder einen Lehrling (im Folgenden: betroffene Person) über seine Zuordnung zur COVID-19-Risikogruppe zu informieren. Die Definition dieser allgemeinen Risikogruppe, die insbesondere schwere Erkrankungen zu berücksichtigen hat und sich aus medizinischen Erkenntnissen und wenn möglich aus der Einnahme von Arzneimitteln herleitet, ist durch Verordnung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz im Einvernehmen mit der Bundesministerin für Arbeit, Familie und Jugend auf Grundlage der Empfehlung einer Expertengruppe, die das Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz und das Bundesministerium für Arbeit, Familie und Jugend einrichten, festzulegen. Der Expertengruppe gehören jeweils drei Experten des Bundesministeriums für Soziales, Gesundheit, Pflege und Konsumentenschutz, des Dachverbandes und der Österreichischen Ärztekammer sowie ein Experte des Bundesministeriums für Arbeit, Familie und Jugend an. Die Verordnung kann rückwirkend mit dem Tag der Kundmachung dieses Bundesgesetzes in Kraft treten.
@@ -11925,10 +11925,10 @@ Anm. 2: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 (7) Für Vertragspartnerinnen und Vertragspartner im Sinne des Abs. 6, die 2019 noch in keinem Vertragsverhältnis gestanden sind, gilt Abs. 6 mit der Maßgabe, dass anstelle des Honorars im individuellen Vergleichszeitraums des Vorjahres ein Durchschnittswert des Fachgebietes im jeweiligen Bundesland des Vergleichszeitraumes des Vorjahres zur Bemessung der allfälligen Differenz heranzuziehen ist.
 
 ## § 747
-<!-- {"label":"§ 747","id":"NOR40244921","since":"2022-07-01","amended_by":"BGBl. I Nr. 92/2022"} -->
+<!-- {"label":"§ 747","id":"NOR40250322","since":"2022-12-30","amended_by":"BGBl. I Nr. 206/2022"} -->
 
 **Impfung gegen SARS-CoV-2 im niedergelassenen Bereich**
-§ 747. (1) Die im niedergelassenen Bereich tätigen Ärztinnen und Ärzte, Gruppenpraxen bzw. Primärversorgungseinheiten sowie die selbständigen Ambulatorien sind bis 31. Dezember 2022 berechtigt, Impfungen gegen SARS-CoV-2 mit dem vom Bund zur Verfügung gestellten und finanzierten Impfstoff auf Rechnung der Österreichischen Gesundheitskasse durchzuführen.
+§ 747. (1) Die im niedergelassenen Bereich tätigen Ärztinnen und Ärzte, Gruppenpraxen bzw. Primärversorgungseinheiten sowie die selbständigen Ambulatorien sind bis 30. Juni 2023 berechtigt, Impfungen gegen SARS-CoV-2 mit dem vom Bund zur Verfügung gestellten und finanzierten Impfstoff auf Rechnung der Österreichischen Gesundheitskasse durchzuführen.
 (2) Die Österreichische Gesundheitskasse hat für die Durchführung der Impfung sowie für die Dokumentation ein pauschales Honorar zu bezahlen. Zuzahlungen der Patientinnen und Patienten sind unzulässig. Der Bund hat der Österreichischen Gesundheitskasse die ausgewiesenen tatsächlichen Kosten für das Honorar aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
 (2a) Für den Fall, dass der nach Abs. 1 oder nach § 384 Abs. 1 GSVG, § 378 Abs. 1 BSVG beziehungsweise § 263 Abs. 1 BKUVG vom Bund zur Verfügung gestellte Impfstoff im Wege der öffentlichen Apotheken bezogen wird, hat die Österreichische Gesundheitskasse diesen für ihre Leistung ein Honorar in Höhe von fünf Euro pro Vial (Impffläschchen) zu bezahlen. Abs. 2 letzter Satz ist anzuwenden.
 (2b) Die Österreichische Gesundheitskasse hat den Leistungserbringerinnen und Leistungserbringern nach Abs. 1 sowie den öffentlichen Apotheken für einen Ausdruck aus dem Elektronischen Impfpass bzw. Ausstellung eines Impfzertifikats nach § 4e Abs. 4 Epidemiegesetz 1950 ein Honorar in Höhe von drei Euro zu bezahlen. Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat durch Verordnung nähere Bestimmungen über die Voraussetzungen für die Abrechenbarkeit der Leistung sowie die Anzahl der maximal zu honorierenden Ausdrucke je Quartal festzulegen. Diese darf rückwirkend in Kraft treten. Abs. 2 letzter Satz ist anzuwenden.
@@ -12122,11 +12122,11 @@ Diese Zuständigkeit wird durch eine später erworbene zusätzliche Anspruchsber
 § 767. Die §§ 5 Abs. 1 Z 17 bis 19, 7 Z 4 und 53a Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2022 treten mit 1. Jänner 2023 in Kraft.
 
 ## § 768
-<!-- {"label":"§ 768","id":"NOR40244922","since":"2022-07-01","amended_by":"BGBl. I Nr. 92/2022"} -->
+<!-- {"label":"§ 768","id":"NOR40250323","since":"2022-12-30","amended_by":"BGBl. I Nr. 206/2022"} -->
 
 **Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 42/2022**
-§ 768. (1) § 742b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2022 tritt mit 9. April 2022 in Kraft und mit Ablauf des 30. Juni 2022 außer Kraft. Dauert die COVID-19-Pandemie über den 30. Juni 2022 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung das Außerkrafttreten bis längstens 31. Dezember 2022 verschieben.
-(2) § 742c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2022 tritt rückwirkend mit 21. März 2022 in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft.
+§ 768. (1) § 742b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2022 tritt mit 9. April 2022 in Kraft und mit Ablauf des 30. Juni 2022 außer Kraft. Dauert die COVID-19-Pandemie über den 30. Juni 2022 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung das Außerkrafttreten bis längstens 30. Juni 2023 verschieben.
+(2) § 742c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2022 tritt rückwirkend mit 21. März 2022 in Kraft und mit Ablauf des 30. Juni 2023 außer Kraft.
 
 ## § 769
 <!-- {"label":"§ 769","id":"NOR40244696","since":"2022-06-11","amended_by":"BGBl. I Nr. 81/2022"} -->
@@ -12135,10 +12135,10 @@ Diese Zuständigkeit wird durch eine später erworbene zusätzliche Anspruchsber
 § 769. § 759b Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2022 tritt rückwirkend mit 19. März 2022 in Kraft.
 
 ## § 770
-<!-- {"label":"§ 770","id":"NOR40244923","since":"2022-07-01","amended_by":"BGBl. I Nr. 92/2022"} -->
+<!-- {"label":"§ 770","id":"NOR40250324","since":"2022-12-30","amended_by":"BGBl. I Nr. 206/2022"} -->
 
 **Schlussbestimmung zu Art. 1 des Bundesgesetzes BGBl. I Nr. 92/2022**
-§ 770. (1) § 742c erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2022 tritt rückwirkend mit 21. März 2022 in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft.
+§ 770. (1) § 742c erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2022 tritt rückwirkend mit 21. März 2022 in Kraft und mit Ablauf des 30. Juni 2023 außer Kraft.
 (2) § 718 Abs. 7a in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2022 tritt rückwirkend mit 1. Jänner 2022 in Kraft.
 
 ## § 771
@@ -12241,10 +12241,10 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 § 777. § 293 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 175/2022 tritt mit 1. Jänner 2023 in Kraft.
 
 ## § 778
-<!-- {"label":"§ 778","id":"NOR40248146","since":"2022-11-01","amended_by":"BGBl. I Nr. 177/2022"} -->
+<!-- {"label":"§ 778","id":"NOR40250325","since":"2022-12-30","amended_by":"BGBl. I Nr. 206/2022"} -->
 
 **Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 177/2022**
-§ 778. Die §§ 742a samt Überschrift sowie 742c Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 177/2022 treten rückwirkend mit 1. September 2022 in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft.
+§ 778. Die §§ 742a samt Überschrift sowie 742c Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 177/2022 treten rückwirkend mit 1. September 2022 in Kraft und mit Ablauf des 30. Juni 2023 außer Kraft.
 
 ## § 779
 <!-- {"label":"§ 779","id":"NOR40248151","since":"2022-11-01","amended_by":"BGBl. I Nr. 179/2022"} -->
