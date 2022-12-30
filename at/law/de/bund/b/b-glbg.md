@@ -490,13 +490,13 @@ Wiederbestellungen sind zulässig.
 (7) Die oder der Vorsitzende des Senates I hat die Tätigkeit der Kommission zu koordinieren und insbesondere die Senate zu bilden.
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"NOR40052852","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
+<!-- {"label":"§ 22a","id":"NOR40249276","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Senate**
 § 22a. (1) Die Kommission hat in Senaten zu entscheiden. Die beiden einzurichtenden Senate sind für folgende Bereiche zuständig:
 - 1. Senat I für die Gleichbehandlung von Frauen und Männern (I. Teil, 1. Hauptstück),
 - 2. Senat II für die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder der Weltanschauung, des Alters oder der sexuellen Orientierung (I. Teil, 2. Hauptstück).
-(2) Betrifft ein von der Kommission zu behandelnder Fall sowohl die Gleichbehandlung von Frauen und Männern als auch die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder Weltanschauung, des Alters oder der sexuellen Orientierung, so ist Senat I zuständig. Er hat dabei auch die Bestimmungen über die Gleichbehandlung ohne Unterschied der Rasse oder ethnischen Herkunft, der Religion oder Weltanschauung, des Alters oder der sexuellen Orientierung (I. Teil, 2. Hauptstück) anzuwenden.
+(2) Betrifft ein von der Kommission zu behandelnder Fall sowohl die Gleichbehandlung von Frauen und Männern als auch die Gleichbehandlung ohne Unterschied der ethnischen Zugehörigkeit, der Religion oder Weltanschauung, des Alters oder der sexuellen Orientierung, so ist Senat I zuständig. Er hat dabei auch die Bestimmungen über die Gleichbehandlung ohne Unterschied der ethnischen Herkunft, der Religion oder Weltanschauung, des Alters oder der sexuellen Orientierung (I. Teil, 2. Hauptstück) anzuwenden.
 
 ## § 22b
 <!-- {"label":"§ 22b","id":"NOR40229500","since":"2021-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
@@ -858,7 +858,7 @@ tritt.
 § 46a. Der Fortlauf einer am 16. März 2020 laufenden oder nach diesem Tag zu laufen beginnenden 14-tägigen Frist nach § 20 Abs. 1 oder 4 wird bis 30. April 2020 gehemmt.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40229505","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 47","id":"NOR40249277","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Inkrafttreten**
 § 47. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag, § 21 mit 1. März 1993 in Kraft.
@@ -909,6 +909,7 @@ tritt.
 - 1. § 6a Abs. 1 und 3, § 22 Abs. 2 Z 3, § 22b Abs. 2 Z 3, § 32 Abs. 4 und § 40 Z 14 mit 29. Jänner 2020,
 - 2. § 47 Abs. 28 mit 16. März 2020,
 - 3. § 17 Abs. 2 mit dem der Kundmachung folgenden Tag.
+(30) § 22a Abs. 2 in der Fassung der 2. Dienstrechts-Novelle 2022, BGBl. I Nr. 205/2022, tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40052880","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
