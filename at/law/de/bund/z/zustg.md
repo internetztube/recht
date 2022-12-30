@@ -21,7 +21,7 @@ language_status: "official"
 § 1. Dieses Bundesgesetz regelt die Zustellung der von Gerichten und Verwaltungsbehörden in Vollziehung der Gesetze zu übermittelnden Dokumente sowie die durch sie vorzunehmende Zustellung von Dokumenten ausländischer Behörden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40192228","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
+<!-- {"label":"§ 2","id":"NOR40249210","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes bedeuten die Begriffe:
@@ -32,7 +32,7 @@ language_status: "official"
 - 5. „elektronische Zustelladresse“: eine vom Empfänger der Behörde für die Zustellung in einem anhängigen oder gleichzeitig anhängig gemachten Verfahren angegebene elektronische Adresse;
 - 6. „Post“: die Österreichische Post AG (§ 3 Z 1 des Postmarktgesetzes – PMG, BGBl. I Nr. 123/2009);
 - 7. „Zustelldienst“: ein Universaldienstbetreiber (§ 3 Z 4 PMG) sowie ein Zustelldienst im Anwendungsbereich des 3. Abschnitts;
-- 8. „Ermittlungs- und Zustelldienst“: der Zustelldienst, der die Leistungen gemäß § 29 Abs. 2 zu erbringen hat;
+(Anm.: Z 8 aufgehoben durch Art. 24 Z 1, BGBl. I Nr. 205/2022)
 - 9. „Kunde“: Person, gegenüber der sich ein Zustelldienst, der die Leistungen gemäß § 29 Abs. 1 zu erbringen hat, zur Zustellung behördlicher Dokumente verpflichtet hat.
 
 ## § 3
@@ -438,7 +438,7 @@ Soweit dies erforderlich ist, hat der Bundesminister für Digitalisierung und Wi
 § 39. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich der §§ 28a, 28b, 30 bis 32 und § 37b der Bundesminister für Digitalisierung und Wirtschaftsstandort, hinsichtlich der übrigen Bestimmungen die Bundesregierung betraut.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40223177","since":"2020-05-15","amended_by":"BGBl. I Nr. 42/2020"} -->
+<!-- {"label":"§ 40","id":"NOR40249214","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Inkrafttretens- und Übergangsbestimmungen**
 § 40. (1) § 15 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 tritt mit 1. Jänner 1998 in Kraft. Die §§ 1 Abs. 2, 2a samt Überschrift, 7 samt Überschrift, die Überschrift vor § 8a, die §§ 8a, 9, 10, 24 samt Überschrift, 26 Abs. 2 und 26a in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 treten mit 1. Jänner 1999 in Kraft. § 1 Abs. 3, § 1a und die Überschrift zu § 10 treten mit Ablauf des 31. Dezember 1998 außer Kraft.
@@ -458,6 +458,9 @@ Soweit dies erforderlich ist, hat der Bundesminister für Digitalisierung und Wi
 (12) § 28a samt Überschrift und § 37b Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2018 treten mit Ablauf des Tages der Kundmachung in Kraft. § 28 Abs. 2 bis 4, § 28b Abs. 1 bis 3 und 6, § 29 Abs. 1 und 3 bis 5, § 30 Abs. 1, 3 bis 5, § 31, § 34 samt Überschrift, § 35 Abs. 1 bis 5, § 36 samt Überschrift, § 37 Abs. 1a bis 5, § 37b Abs. 1, 2, 4, 6 und 8 sowie § 39 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2018 treten mit Beginn des siebenten auf den Tag der Kundmachung der Verfügbarkeit des Teilnehmerverzeichnisses gemäß § 28a Abs. 3 folgenden Monats in Kraft. Zugleich treten § 29 Abs. 2 und 6, § 32 samt Überschrift, § 33 samt Überschrift, § 35 Abs. 9 und § 40 Abs. 6 außer Kraft. Die Überschrift zu § 28b und § 28b Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2018 treten mit Beginn des zweiten auf den Tag der Kundmachung der Verfügbarkeit des Teilnehmerverzeichnisses gemäß § 28a Abs. 3 folgenden Monats in Kraft (Anm. 2).
 (13) § 26a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft.
 (14) § 26a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2020 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 30. Juni 2020 außer Kraft. Dass bei Zustellvorgängen, die sich im Zeitraum vom 22. März 2020 bis zum Ablauf des Tages der Kundmachung des genannten Bundesgesetzes ereignet haben, die Beurkundung der Form der Verständigung von der Zustellung sowie gegebenenfalls der Gründe, aus denen eine Verständigung nicht möglich war, aus technischen Gründen nicht elektronisch erfolgt ist, gilt dann nicht als Zustellmangel, wenn ihre Beurkundung in einer dem § 26a Z 3 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 42/2020 entsprechenden Weise erfolgt ist und die betreffenden Daten dem Absender nachträglich unverzüglich übermittelt werden oder bereits übermittelt worden sind.
+(15) In der Fassung der 2. Dienstrechts-Novelle 2022, BGBl. I Nr. 205/2022, treten in Kraft:
+- 1. § 28 Abs. 2 und Abs. 3 Z 3, § 34 Abs. 1 und § 37b Abs. 2 sowie der Entfall des § 28 Abs. 3 Z 4 mit 1. Juli 2023;
+- 2. der Entfall des § 2 Z 8 mit dem der Kundmachung folgenden Tag.
 (__________________
 Anm. 1: Die Kundmachung erfolgte am 30.5.2018 mit BGBl. I Nr. 33/2018.
 Anm. 2: Die Kundmachung erfolgte am 28.5.2019 mit BGBl. II Nr. 140/2019.)
