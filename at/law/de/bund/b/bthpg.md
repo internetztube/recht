@@ -80,10 +80,10 @@ language_status: "official"
 (6) Kommt der Bundestheaterbedienstete den im Abs. 4 oder 5 vorgesehenen Anordnungen des Dienstgebers nicht nach, entfällt ab dem Zeitpunkt der Weigerung bis zur Erfüllung der vorgesehenen Verpflichtung sein Ruhegenuss. Ebenso entfällt der Ruhegenuss während des Zeitraumes einer nicht genehmigten erwerbsmäßigen Tätigkeit. Ein entstandener Übergenuss ist hereinzubringen. Eine Nachzahlung findet nicht statt.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40043464","since":"2004-01-01","amended_by":"BGBl. I Nr. 71/2003"} -->
+<!-- {"label":"§ 2a","id":"NOR40249269","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Mitwirkung der Pensionsversicherungsanstalt**
-§ 2a. Soweit die Beurteilung der (weiteren) Dienstunfähigkeit nach § 2 Abs. 1, 2 und 4 oder § 2b Abs. 1 oder 2 von der Beantwortung von Fragen abhängt, die in das Gebiet ärztlichen oder berufskundlichen Fachwissens fallen, ist von der Pensionsversicherungsanstalt Befund und Gutachten einzuholen.
+§ 2a. Soweit die Beurteilung der (weiteren) Dienstunfähigkeit nach § 2 Abs. 1, 2 und 4 oder § 2b Abs. 3 oder 4 von der Beantwortung von Fragen abhängt, die in das Gebiet ärztlichen oder berufskundlichen Fachwissens fallen, ist von der Pensionsversicherungsanstalt Befund und Gutachten einzuholen.
 
 ## § 2b
 <!-- {"label":"§ 2b","id":"NOR40185819","since":"2017-09-02","amended_by":"BGBl. I Nr. 64/2016"} -->
@@ -669,7 +669,7 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 (8) Die Kontoerstgutschrift bzw. die Gesamtgutschrift für das Jahr 2013 ist bei nachträglichen Änderungen der für die Bemessung maßgebenden Werte neu zu berechnen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40239096","since":"2021-12-14","amended_by":"BGBl. I Nr. 210/2021"} -->
+<!-- {"label":"§ 22","id":"NOR40249270","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **ABSCHNITT IV**
 **SCHLUSSBESTIMMUNGEN**
@@ -702,7 +702,7 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 - 2. § 5 samt Überschrift in der Fassung des Art. XX Z 1, § 6 Abs. 3 in der Fassung des Art. XX Z 3, § 6a Abs. 4 in der Fassung des Art. XX Z 6, § 8 Abs. 1 in der Fassung des Art. XX Z 8, § 10 Abs. 1 und 3 in der Fassung der Art. XX Z 10 und 13, § 11 und § 18c Abs. 4 und 5 mit 1. Jänner 1998,
 - 3. § 18c Abs. 6 und 7 mit 1. Jänner 2000,
 - 4. die §§ 5 bis 5b samt Überschriften in der Fassung des Art. XX Z 2, § 6 Abs. 3 in der Fassung des Art. XX Z 4, § 6a Abs. 3, § 6a Abs. 4 in der Fassung des Art. XX Z 7, § 8 Abs. 1 in der Fassung des Art. XX Z 9, § 10 Abs. 1 bis 3 in der Fassung des Art. XX Z 11, 12 und 14 und § 18c Abs. 1 bis 3 mit 1. Jänner 2003.
-(15) Die §§ 18d bis 18f samt Überschrift treten mit 1. Jänner 2003 in Kraft und mit Ablauf des 31. Dezember 2024 außer Kraft. Im Zeitraum vom 1. Jänner 2020 bis zum 31. Dezember 2024 sind sie nur auf Bundestheaterbedienstete anzuwenden, die ihr 60. Lebensjahr vor dem 1. Dezember 2019 vollendet haben. Die angeführten Bestimmungen sind auf Ruhe- und Versorgungsgenüsse, bei deren Bemessung sie anzuwenden waren, auch nach dem Zeitpunkt des Außer-Kraft-Tretens weiter anzuwenden.
+(15) Die §§ 18d bis 18f samt Überschrift treten mit 1. Jänner 2003 in Kraft. Ab 1. Jänner 2020 sind sie nur auf Bundestheaterbedienstete anzuwenden, die ihr 60. Lebensjahr vor dem 1. Dezember 2019 vollendet haben.
 (16) Die Aufhebung des § 1 Abs. 4 durch das Bundesgesetz BGBl. I Nr. 127/1999 tritt mit 1. Juli 1998 in Kraft.
 (17) § 18f Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2000 tritt mit 1. Jänner 2003 in Kraft.
 (18) Es treten in Kraft:
@@ -785,6 +785,7 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 - 1. § 23 mit 29. Jänner 2020,
 - 2. § 2e Abs. 3 mit 1. Jänner 2021.
 (50) § 11 Abs. 1 sowie § 19 Abs. 3, 5 und 6 treten mit 1. Jänner 2022 in Kraft.
+(51) Die §§ 2a und 22 Abs. 15 in der Fassung der 2. Dienstrechts-Novelle 2022, BGBl. I Nr. 205/2022, treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40229509","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
