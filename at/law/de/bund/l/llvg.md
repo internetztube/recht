@@ -309,7 +309,7 @@ an Dienstleistung entfallen.
 (2) Die Inhaberin oder der Inhaber der Leitungsfunktion hat für ihre oder seine Vertretung eine Diensteinteilung dahingehend zu treffen, dass während ihrer oder seiner Abwesenheit eine dauernde Vertretung sicher gestellt ist.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40241236","since":"2022-01-01","amended_by":"BGBl. I Nr. 224/2021"} -->
+<!-- {"label":"§ 19","id":"NOR40249841","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Entgelt**
 § 19. (1) Das Monatsentgelt für vollbeschäftigte Landesvertragslehrpersonen im Pädagogischen Dienst beträgt:
@@ -323,7 +323,9 @@ an Dienstleistung entfallen.
 | 7 | 5 167,6 |
 (2) Bei der Anwendung des § 15 VBG gelten
 - 1. Vertragsbedienstete im Pädagogischen Dienst, die einen Bachelor of Education im Ausmaß von 180 oder 240 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 erworben haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12a der Anlage 1 zum BDG 1979 aufweisen,
-- 2. Vertragsbedienstete im Pädagogischen Dienst, die ein Masterstudium gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 abgeschlossen haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12 der Anlage 1 zum BDG 1979 aufweisen.
+- 2. Vertragsbedienstete im Pädagogischen Dienst, die ein Masterstudium gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 abgeschlossen haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12 der Anlage 1 zum BDG 1979 aufweisen,
+- 3. Vertragsbedienstete im Pädagogischen Dienst, die ein Diplom einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Pädagogischen, Berufspädagogischen, Land- und forstwirtschaftlichen berufspädagogischen oder Religionspädagogischen Akademie gemäß dem Akademien-Studiengesetz 1999 – AStG, BGBl. I Nr. 94/1999, erworben sowie einen Lehrgang zur hochschulischen Nachqualifizierung im Gesamtausmaß von 39 ECTSAnrechnungspunkten gemäß § 65a HG absolviert haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12a der Anlage 1 zum BDG 1979 aufweisen,
+(2a) Der Erwerb eines Bachelorgrades nach Abschluss eines Lehramtsstudiums im Ausmaß von 180 ECTS-Anrechnungspunkten gemäß § 65 HG und die Absolvierung eines Erweiterungsstudiums für Absolventinnen und Absolventen sechssemestriger Lehramtsstudien gemäß § 38d HG oder § 82c HG in der bis 30. September 2019 geltenden Fassung gelten für die Anwendung des § 15 VBG in Verbindung mit § 38 VBG als Bachelorstudium mit zumindest 240 ECTSAnrechnungspunkten. Die Ermittlung der gemäß § 15 Abs. 4 VBG vom individuellen Vorbildungsausgleich umfassten angerechneten Vordienstzeiten erfolgt für das abgeschlossene Lehramt und für das abgeschlossene Erweiterungsstudium jeweils gesondert. Bei der Anwendung des § 15 Abs. 5 VBG sind die ersten zwölf Monate (60 ECTSAnrechnungspunkte) des absolvierten Erweiterungsstudiums dem absolvierten Bachelorstudium zuzurechnen.
 (3) § 26 Abs. 3 VBG ist mit der Maßgabe anzuwenden, dass mit Wirkung für die Dauer der Zugehörigkeit zur Entlohnungsgruppe pd nach dieser Bestimmung Zeiten bis zum Höchstausmaß von zwölf Jahren berücksichtigt werden können.
 (4) Abweichend von den allgemeinen Bestimmungen über die Vorrückung betragen die für die Vorrückung in weitere Entlohnungsstufen erforderlichen Zeiträume in der Entlohnungsgruppe pd
 - 1. in die Entlohnungsstufe 2 drei Jahre und sechs Monate,
@@ -399,16 +401,14 @@ an Dienstleistung entfallen.
 (4) Auf die Vergütung ist § 15 Abs. 5 GehG sinngemäß mit der Maßgabe anzuwenden, dass an die Stelle der Monatsfrist ein Zeitraum von zwei Wochen tritt.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40241241","since":"2022-01-01","amended_by":"BGBl. I Nr. 224/2021"} -->
+<!-- {"label":"§ 24","id":"NOR40249847","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Vergütung für Mehrdienstleistung**
 § 24. (1) Überschreitet die Landesvertragslehrperson durch dauernde Unterrichtserteilung oder Betreuung von Lernzeiten gemäß § 8 Abs. 2 Z 1 das Ausmaß von 24 Wochenstunden gemäß § 8 Abs. 3 so gebührt ihr hiefür an Stelle der in § 22 Abs. 1 VBG in Verbindung mit den §§ 16 bis 18 GehG angeführten Nebengebühren eine besondere Vergütung. Aus Tätigkeiten gemäß § 8 Abs. 3 dritter Satz besteht weder Anspruch auf besondere Vergütung noch auf die in § 22 Abs. 1 VBG in Verbindung mit den §§ 16 bis 18 GehG angeführten Nebengebühren. Im Vertretungsfall ist die Lehrfächerverteilung entsprechend abzuändern, sobald feststeht, dass die Vertretungsdauer zwei Wochen übersteigen wird.
 (2) Die Vergütung beträgt für jede Unterrichts- oder Betreuungsstunde, mit der das Ausmaß von 24 Wochenstunden in der betreffenden Kalenderwoche (Montag bis Sonntag) überschritten wird, 1,3% des Monatsentgelts gemäß § 19; für die Bemessung sind Dienstzulagen, Vergütungen und Abgeltungen dem Monatsentgelt nicht zuzuzählen. Fällt die betreffende Kalenderwoche in zwei Kalendermonate und steht für diese Monate das Monatsentgelt in unterschiedlicher Höhe zu, sind die unterschiedlichen Bemessungsgrundlagen in dem Ausmaß anteilig heranzuziehen, der den Anteilen der auf die beiden Monate entfallenden Teile der Kalenderwoche entspricht.
 (3) Die Vergütung für dauernde Mehrdienstleistungen ist nach Maßgabe des § 61 Abs. 5 bis 7 GehG einzustellen.
 (4) Einer Landesvertragslehrperson, die außerhalb ihrer laut Diensteinteilung zu haltenden Unterrichtsstunden zur Vertretung einer vorübergehend an der Erfüllung ihrer lehramtlichen Pflichten gehinderten Lehrkraft herangezogen wird, gebührt für jede Vertretungsstunde, die im jeweiligen Unterrichtsjahr über 24 Vertretungsstunden hinausgeht, eine Vergütung von 40,5 €. Auf Landesvertragslehrpersonen in Teilbeschäftigung tritt an die Stelle von 24 Vertretungsstunden die ihrem Beschäftigungsausmaß entsprechende anteilige Zahl von Vertretungsstunden. Auf Landesvertragslehrpersonen an Berufsschulen gebührt die Vergütung bereits ab der ersten Vertretungsstunde pro Woche.
-(5) Auf Landesvertragslehrpersonen, deren Beschäftigungsausmaß herabgesetzt ist, die in Teilbeschäftigung stehen oder eine Teilzeitbeschäftigung nach dem MSchG oder nach dem VKG in Anspruch nehmen, sind die Abs. 1 und 2 mit folgenden Abweichungen anzuwenden:
-- 1. Das dem Beschäftigungsausmaß entsprechende Unterrichtsausmaß der Landesvertragslehrperson gilt als Unterrichtsausmaß im Sinne des Abs. 1.
-- 2. Für Zeiten, mit denen die Landesvertragslehrperson lediglich das Ausmaß des herabgesetzten – und nicht des vollen – Unterrichtsausmaßes überschreitet, tritt an Stelle der im Abs. 2 angeführten Vergütung eine Vergütung von 1,2% des Monatsentgeltes gemäß § 19.
+(5) Auf Landesvertragslehrpersonen, deren Beschäftigungsausmaß herabgesetzt ist, die in Teilbeschäftigung stehen oder eine Teilzeitbeschäftigung nach dem MSchG oder nach dem VKG in Anspruch nehmen, sind die Abs. 1 und 2 mit der Abweichung anzuwenden, dass das dem Beschäftigungsausmaß entsprechende Unterrichtsausmaß der Landesvertragslehrperson als Unterrichtsausmaß im Sinne des Abs. 1 gilt.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40241242","since":"2022-01-01","amended_by":"BGBl. I Nr. 224/2021"} -->
@@ -492,7 +492,7 @@ sowie § 22 Abs. 4 bis 6 des Land- und forstwirtschaftlichen Landeslehrpersonen-
 § 30. Mit dem Inkrafttreten dieses Bundesgesetzes wird das Landesvertragslehrergesetz 1949, BGBl. Nr. 189, in der Fassung der 1. Landesvertragslehrergesetz-Novelle, BGBl. Nr. 58/1962, aufgehoben.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40246392","since":"2022-07-29","amended_by":"BGBl. I Nr. 137/2022"} -->
+<!-- {"label":"§ 31","id":"NOR40249850","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 § 31. (1) Dieses Bundesgesetz tritt am 1. September 1969 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Sie treten jedoch frühestens gleichzeitig mit diesem Bundesgesetz in Kraft.
@@ -560,6 +560,12 @@ Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältn
 - 1. § 5 Abs. 2 bis 12, § 6 und § 7 Abs. 1 mit 1. September 2022 und
 - 2. § 7 Abs. 3 sowie § 14 Abs. 3 und 4 mit dem der Kundmachung folgenden Tag.
 (27) Landesvertragslehrpersonen, die die Induktionsphase gemäß § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 211/2013 vor dem Schuljahr 2022/23 bereits angetreten und noch nicht abgeschlossen haben, setzen die Induktionsphase ab dem 1. September 2022 nach § 5 und § 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2022 unter Anrechnung der bereits absolvierten Induktionszeiten und Berücksichtigung der für diese Zeiten abzugebenden Beurteilung fort.
+(28) In der Fassung der 2. Dienstrechts-Novelle 2022, BGBl. I Nr. 205/2022, treten in Kraft:
+- 1. § 3 Abs. 2a mit 1. September 2022,
+- 2. § 3 Abs. 12, § 19 Abs. 1, § 20 Abs. 4 bis 7, § 21 Abs. 2, § 22 Abs. 2, § 23 Abs. 2, § 24 Abs. 4 und § 25 mit 1. Jänner 2023,
+- 3. § 3 Abs. 4, § 8 Abs. 18, § 22a, § 26, § 31 Abs. 10 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 211/2013 mit 1. September 2023 und
+- 4. § 19 Abs. 2 Z 2 und 3 und Abs. 2a sowie § 24 Abs. 5 mit dem der Kundmachung folgenden Tag.
+(29) Vertragsbediensteten im Pädagogischen Dienst, die ein Diplom einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Pädagogischen, Berufspädagogischen, Land- und forstwirtschaftlichen berufspädagogischen oder Religionspädagogischen Akademie gemäß dem Akademien-Studiengesetz 1999 – AStG, BGBl. I Nr. 94/1999, erworben sowie einen Lehrgang zur hochschulischen Nachqualifizierung im Gesamtausmaß von 39 ECTSAnrechnungspunkten gemäß § 65a HG absolviert haben, ist auf Antrag der Vorbildungsausgleich neu zu bemessen. Die Neubemessung des Vorbildungsausgleichs wird mit dem der Absolvierung des Lehrgangs zur hochschulischen Nachqualifizierung folgenden Monatsersten wirksam.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40229594","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
