@@ -697,7 +697,7 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 § 58b. Die Richterin oder der Richter sowie die Staatsanwältin oder der Staatsanwalt, die oder der im guten Glauben den begründeten Verdacht einer in § 4 Abs. 1 des Bundesgesetzes über die Einrichtung und Organisation des Bundesamts zur Korruptionsprävention und Korruptionsbekämpfung, BGBl. I Nr. 72/2009, genannten strafbaren Handlung meldet, darf durch die Vertreterin oder den Vertreter des Dienstgebers als Reaktion auf eine solche Meldung nicht benachteiligt werden. Dasselbe gilt, wenn die Richterin oder der Richter sowie die Staatsanwältin oder der Staatsanwalt von ihrem oder seinem Melderecht gemäß § 5 des Bundesgesetzes über die Einrichtung und Organisation des Bundesamts zur Korruptionsprävention und Korruptionsbekämpfung Gebrauch macht.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40212317","since":"2018-12-23","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 59","id":"NOR40249643","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Verbot der Geschenkannahme**
 § 59. (1) Der Richterin oder dem Richter ist es verboten, im Hinblick auf ihre oder seine amtliche Stellung oder Amtsführung für sich oder eine Dritte oder einen Dritten ein Geschenk oder einen sonstigen Vorteil zu fordern oder anzunehmen. Ebenso ist es der Richterin oder dem Richter verboten, im Hinblick auf ihre oder seine amtliche Stellung oder Amtsführung sich oder einer oder einem Dritten ein Geschenk oder einen sonstigen Vorteil zu verschaffen oder versprechen zu lassen.
@@ -710,6 +710,13 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 - 2. dem üblichen Standard vergleichbarer Veranstaltungen entspricht,
 - 3. einen inhaltlichen Bezug zu dieser Veranstaltung hat und
 - 4. abgesehen von Z 3 in keinem Konnex zu einem konkreten Amtsgeschäft steht.
+(7) Ein Geschenk oder sonstiger Vorteil im Sinne des Abs. 1 liegt nicht vor, wenn
+- 1. die Richterin durch ihr oder der Richter durch sein Verhalten im Sinne des Abs. 1 eine durch Gesetz, Verordnung oder sonstige generelle Anordnung vorgesehene Zuständigkeit oder einen von zuständiger Stelle ergangenen ausdrücklichen Dienstauftrag erfüllt,
+- 2. diese Zuwendung ausschließlich dem Bund oder dem Rechtsträger zukommt, für den die Richterin als solche oder der Richter als solcher tätig ist,
+- 3. diese Zuwendung darüber hinaus in keinem Konnex zu einem konkreten Amtsgeschäft steht,
+- 4. bereits der Anschein einer möglichen Beeinflussung oder Abhängigkeit der Amtsführung ausgeschlossen werden kann,
+- 5. der gesamte Vorgang ordnungsgemäß aktenmäßig dokumentiert wird und
+- 6. keine dienstlichen Interessen entgegenstehen.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR40048379","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -2571,11 +2578,20 @@ Es beträgt:
 (3) Die Dienstbehörde darf gegen eine Delegierte Europäische Staatsanwältin oder einen Delegierten Europäischen Staatsanwalt nicht ohne Zustimmung der Europäischen Generalstaatsanwältin oder des Europäischen Generalstaatsanwalts aus Gründen, die im Zusammenhang mit ihren oder seinen Pflichten nach der Verordnung (EU) 2017/1939 stehen, einen Antrag auf Einleitung des Disziplinarverfahrens stellen. Erteilt die Europäische Generalstaatsanwältin oder der Europäische Generalstaatsanwalt ihre oder seine Zustimmung nicht, so kann die Dienstbehörde das Kollegium gemäß Art. 9 der Verordnung (EU) 2017/1939 um Überprüfung der Angelegenheit ersuchen.
 (4) Während einer aufrechten Beurlaubung gegen Entfall der Bezüge nach § 204 Abs. 1 hat eine Dienstbeschreibung einer Delegierten Europäischen Staatsanwältin oder eines Delegierten Europäischen Staatsanwalts zu unterbleiben. Dies gilt auch, wenn die Delegierte Europäische Staatsanwältin oder der Delegierte Europäische Staatsanwalt für das vorangegangene Kalenderjahr zu beschreiben wäre. In diesem Fall hat die nächste Dienstbeschreibung für das erste volle Kalenderjahr nach dem Ende des Karenzurlaubs zu erfolgen.
 
+## § 204b
+<!-- {"label":"§ 204b","id":"NOR40249663","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
+
+**Zentrale Staatsanwaltschaft zur Verfolgung von Wirtschaftsstrafsachen und Korruption (WKStA)**
+§ 204b. (1) Die WKStA gilt als Staatsanwaltschaft im Sprengel der Oberstaatsanwaltschaft Wien.
+(2) Abweichend von § 192 und von § 199 gebührt
+- 1. dem Leiter der WKStA in der Gehaltsgruppe St 2 eine Dienstzulage gemäß § 192 Z 5, in der Gehaltsgruppe II eine Dienstzulage gemäß § 199 Abs. 2 Z 4,
+- 2. dem Ersten Stellvertreter des Leiters der WKStA in der Gehaltsgruppe St 2 eine Dienstzulage gemäß § 192 Z 2, in der Gehaltsgruppe II ein Zuschlag zur Dienstzulage gemäß § 199 Abs. 5 Z 2.
+
 ## § 205
-<!-- {"label":"§ 205","id":"NOR40230492","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 205","id":"NOR40249664","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Staatsanwälte im Bundesministerium für Justiz**
-§ 205. (1) In der Zentralstelle des Bundesministeriums für Justiz können die Planstellen der Verwendungsgruppe A 1, soweit im Folgenden nichts anderes bestimmt ist, nach Maßgabe der folgenden Zuordnung mit Staatsanwältinnen oder Staatsanwälten besetzt werden. Davon ausgenommen sind die Generaldirektion für den Strafvollzug und den Vollzug freiheitsentziehender Maßnahmen (Sektion II) sowie der Verfassungsdienst (Sektion V). Im Bereich der Generaldirektion für den Strafvollzug und den Vollzug freiheitsentziehender Maßnahmen (Sektion II) können diese Planstellen mit jenen Staatsanwältinnen oder Staatsanwälten besetzt werden, die zum Stichtag 1.1.2013 auf A 1-Planstellen in der Vollzugsdirektion bzw. der Abteilung III/1 in der Zentralstelle tätig waren:
+§ 205. (1) In der Zentralstelle des Bundesministeriums für Justiz können die Planstellen der Verwendungsgruppe A 1, soweit im Folgenden nichts anderes bestimmt ist, nach Maßgabe der folgenden Zuordnung mit Staatsanwältinnen oder Staatsanwälten besetzt werden. Davon ausgenommen sind die Generaldirektion für den Strafvollzug und den Vollzug freiheitsentziehender Maßnahmen (Sektion II), die Stabsstelle für Datenschutz und die Stabsstelle für Vergaberecht. Im Bereich der Generaldirektion für den Strafvollzug und den Vollzug freiheitsentziehender Maßnahmen (Sektion II) können diese Planstellen mit jenen Staatsanwältinnen oder Staatsanwälten besetzt werden, die zum Stichtag 1.1.2013 auf A 1-Planstellen in der Vollzugsdirektion bzw. der Abteilung III/1 in der Zentralstelle tätig waren:
 - 1. Funktionsgruppe 6: Leitender Staatsanwalt nach § 192 Z 4 oder nach § 199 Abs. 2 Z 3,
 - 2. Funktionsgruppe 5: Leitender Staatsanwalt nach § 192 Z 3 oder nach § 199 Abs. 2 Z 2,
 - 3. Funktionsgruppe 4: Oberstaatsanwalt,
@@ -2648,7 +2664,7 @@ Es beträgt:
 § 211b. Bei Bediensteten, bei denen das Besoldungsdienstalter nach § 12 GehG festgesetzt wird, sind Zeiten der Gerichtspraxis als Zeiten nach § 12 Abs. 3 GehG anrechenbar, soweit sie die Dauer nach § 5 Abs. 2 des Rechtspraktikantengesetzes (RPG), BGBl. Nr. 644/1987, überschreiten.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR40241215","since":"2021-12-31","amended_by":"BGBl. I Nr. 224/2021"} -->
+<!-- {"label":"§ 212","id":"NOR40249665","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **7. Teil**
 **Inkrafttreten und Vollziehung**
@@ -2848,6 +2864,10 @@ anzuwenden und
 (76) In der Fassung der 2. Dienstrechts-Novelle 2021, BGBl. I Nr. 224/2021, treten in Kraft:
 - 1. § 66 Abs. 1 und 12, § 67, § 68, § 168 Abs. 2, § 169a, § 170 Abs. 1, § 190 Abs. 1 und 7, § 192, § 197 Abs. 2, § 198 und § 200 Abs. 1 mit 1. Jänner 2022,
 - 2. Artikel IIa Abs. 3 mit dem der Kundmachung folgenden Tag.
+(77) In der Fassung der 2. Dienstrechts-Novelle 2022, BGBl. I Nr. 205/2022, treten in Kraft:
+- 1. § 2a Abs. 5, § 3 Abs. 1 und 2, § 7 Abs. 4 bis 6, § 16 Abs. 3a, § 19a samt Überschrift, § 26 Abs. 1, § 32 Abs. 1, 2, 4a und 4b, § 32b samt Überschrift, § 33 Abs. 4, § 34 samt Überschrift, § 47 Abs. 5 und 6, § 48 Abs. 3 Z 2, § 66 Abs. 1 und 12, § 67 Z 1 und 2, § 68, § 71 Abs. 4, § 75c Abs. 1 Z 1 und Abs. 7, § 76a Abs. 2, Abs. 3 Z 1 und Abs. 6, § 76b Abs. 1 Z 1, § 76d Abs. 4, § 76j samt Überschrift, § 100 Abs. 1 Z 6, § 168 Abs. 2, § 169a, § 170 Abs. 1, § 175 Abs. 1 Z 6, § 186 Abs. 2a, 3 und 3a und § 190 Abs. 1, Abs. 2 Z 2 und Abs. 7, § 192, § 197 Abs. 2, § 198 und § 200 Abs. 1 sowie der Entfall des § 3 Abs. 4 und des § 35 samt Überschrift mit 1. Jänner 2023,
+- 2. Art. IIa Abs. 2 Z 1 und Abs. 3 sowie Art. VIII samt Überschrift mit 1. April 2023,
+- 3. § 59 Abs. 7, § 204b und § 205 Abs. 1 mit dem der Kundmachung folgenden Tag.
 
 ## § 212a
 <!-- {"label":"§ 212a","id":"NOR40168568","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
