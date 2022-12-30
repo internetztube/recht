@@ -3107,20 +3107,20 @@ Hinsichtlich der Z 1 bis 3 gilt dies nur insofern, als Personen aus dem Kreis de
 Anm. 1: Art. 4 Z 2 BGBl. I Nr. 28/2021 lautet: „…der Ausdruck „31. Dezember 2020“ wird durch den Ausdruck „31. März 2021“ ersetzt ...“. Die Anweisung konnte nicht durchgeführt werden.)
 
 ## § 258
-<!-- {"label":"§ 258","id":"NOR40247786","since":"2022-07-20","amended_by":"BGBl. I Nr. 178/2022"} -->
+<!-- {"label":"§ 258","id":"NOR40249284","since":"2022-12-30"} -->
 
 **COVID-19-Risiko-Attest**
 § 258. (1) Der Dachverband hat einen Dienstnehmer, eine geringfügig beschäftigte Person oder einen Lehrling (im Folgenden: betroffene Person) über seine Zuordnung zur COVID-19-Risikogruppe zu informieren. Für die Definition dieser allgemeinen Risikogruppe gilt § 735 Abs. 1 ASVG.
 (2) Der die betroffene Person behandelnde Arzt hat auf der Grundlage der Definition der COVID-19-Risikogruppe nach Abs. 1 die individuelle Risikosituation der betroffenen Person zu beurteilen und ein Attest ohne Angabe von Diagnosen über die Zugehörigkeit oder Nichtzugehörigkeit zur Risikogruppe auszustellen (positives oder negatives COVID-19-Risiko-Attest). Die Ausstellung eines positiven COVID-19-Risiko-Attests über die Zugehörigkeit zur Risikogruppe ist nur zulässig, sofern
 - 1. bei der betroffenen Person trotz drei Impfungen gemäß Impfschema für immunsupprimierte Personen mit einem zentral zugelassenen Impfstoff gegen COVID19 medizinische Gründe vorliegen, die einen schweren Krankheitsverlauf von COVID-19 annehmen lassen oder
 - 2. die betroffene Person aus medizinischen Gründen nicht gegen COVID19 geimpft und mittels Antikörperpräparaten nicht ausreichend geschützt werden kann.
-(2a) Die Versicherungsanstalt hat jedem behandelnden Arzt für die erstmalige Ausstellung des COVID-19-Risiko-Attests nach Abs. 2 ein pauschales Honorar in Höhe von 50 Euro zu bezahlen. Für ein nach dem 30. Juni 2021 ausgestelltes Folgeattest hat diese ein pauschales Honorar in Höhe von 20 Euro zu bezahlen. Zuzahlungen der betroffenen Person sind unzulässig. Hat die betroffene Person allerdings mehr als einen Arzt aufgesucht, so ist die Versicherungsanstalt berechtigt, den 50 Euro bzw. den 20 Euro übersteigenden Betrag des ausbezahlten Honorars von der betroffenen Person zurückzufordern. Der Bund hat der Versicherungsanstalt die ausgewiesenen tatsächlichen Kosten für das Honorar aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen. Eine Kostentragung des Bundes über den 31. Dezember 2022 hinaus ist ausgeschlossen.
+(2a) Die Versicherungsanstalt hat jedem behandelnden Arzt für die erstmalige Ausstellung des COVID-19-Risiko-Attests nach Abs. 2 ein pauschales Honorar in Höhe von 50 Euro zu bezahlen. Für ein nach dem 30. Juni 2021 ausgestelltes Folgeattest hat diese ein pauschales Honorar in Höhe von 20 Euro zu bezahlen. Zuzahlungen der betroffenen Person sind unzulässig. Hat die betroffene Person allerdings mehr als einen Arzt aufgesucht, so ist die Versicherungsanstalt berechtigt, den 50 Euro bzw. den 20 Euro übersteigenden Betrag des ausbezahlten Honorars von der betroffenen Person zurückzufordern. Der Bund hat der Versicherungsanstalt die ausgewiesenen tatsächlichen Kosten für das Honorar aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen. Eine Kostentragung des Bundes über den 30. Juni 2023 hinaus ist ausgeschlossen.
 (3) Legt eine betroffene Person ihrem Dienstgeber dieses COVID-19-Risiko-Attest vor, so hat sie Anspruch auf Freistellung von der Arbeitsleistung und Fortzahlung des Entgelts, außer
 - 1. die betroffene Person kann ihre Arbeitsleistung in der Wohnung erbringen (Homeoffice) oder
 - 2. die Bedingungen für die Erbringung ihrer Arbeitsleistung in der Arbeitsstätte können durch geeignete Maßnahmen so gestaltet werden, dass eine Ansteckung mit COVID-19 mit größtmöglicher Sicherheit ausgeschlossen ist; dabei sind auch Maßnahmen für den Arbeitsweg mit einzubeziehen.
 Die Freistellung kann bis längstens 31. Mai 2020 dauern. Dauert die COVID-19 Krisensituation über den 31. Mai 2020 hinaus an, so hat die Bundesministerin für Arbeit, Familie und Jugend im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung den Zeitraum, in dem eine Freistellung möglich ist, zu verlängern, längstens jedoch bis zum 30. Juni 2021(Anm. 2). Eine Kündigung, die wegen der Inanspruchnahme der Dienstfreistellung ausgesprochen wird, kann bei Gericht angefochten werden. (Anm. 1)
 (3a) Ab dem 1. Juli 2021 kann der Bundesminister für Arbeit im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung Zeiträume bis längstens 14. Dezember 2021 festlegen, in denen eine Freistellung nach Abs. 3 möglich ist, wenn dies aufgrund der epidemiologischen Gesamtsituation erforderlich ist.
-(3b) Ab dem 15. Dezember 2021 kann der Bundesminister für Arbeit im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung Zeiträume bis längstens 31. Dezember 2022 festlegen, in denen eine Freistellung nach Abs. 3 möglich ist, wenn dies aufgrund der epidemiologischen Gesamtsituation erforderlich ist. Ab diesem Zeitpunkt dürfen nur mehr Personen nach Abs. 2 Z 1 und 2 freigestellt werden.
+(3b) Ab dem 15. Dezember 2021 kann der Bundesminister für Arbeit im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung Zeiträume bis längstens 30. Juni 2023 festlegen, in denen eine Freistellung nach Abs. 3 möglich ist, wenn dies aufgrund der epidemiologischen Gesamtsituation erforderlich ist. Ab diesem Zeitpunkt dürfen nur mehr Personen nach Abs. 2 Z 1 und 2 freigestellt werden.
 (3c) Auf Verlangen des Dienstgebers hat die betroffene Person das durch den behandelnden Arzt ausgestellte COVID-19-Risiko-Attest durch ein amtsärztliches Zeugnis oder den chef- und kontrollärztlichen Dienst der Versicherungsanstalt bestätigen zu lassen. Wird diesem Verlangen nicht innerhalb von zwei Wochen nachgekommen, so endet der Anspruch auf Freistellung nach Abs. 3.
 (3d) COVID-19-Risikoatteste, die vor dem 3. Dezember 2021 ausgestellt wurden, verlieren mit Ablauf des 14. Dezember 2021 ihre Gültigkeit. Wird eine Verordnung nach Abs. 3b erlassen, so besteht in den darin festgelegten Zeiträumen Anspruch auf Freistellung von der Arbeitsleistung und Fortzahlung des Entgelts nach Abs. 3, sofern die betroffene Person ihrem Dienstgeber ein nach dem 2. Dezember 2021 ausgestelltes COVID-19-Risikoattest vorlegt und die Maßnahmen nach Abs. 3 Z 1 und 2 nicht möglich sind.
 (Anm. Abs. 3e aufgehoben durch Art. 3 Z 4, BGBl. I Nr. 178/2022)
@@ -3142,6 +3142,7 @@ gemäß BGBl. II Nr. 126/2022 bis zum Ablauf des 31.5.2022
 gemäß BGBl. II Nr. 200/2022 bis zum Ablauf des 30.6.2022
 gemäß BGBl. II Nr. 293/2022 bis zum Ablauf des 31.10.2022
 gemäß BGBl. II Nr. 396/2022 bis zum Ablauf des 31.12.2022
+gemäß BGBl. II Nr. 506/2022 bis zum Ablauf des 30.4.2023
 Anm. 2: Art. 4 Z 3 BGBl. I Nr. 28/2021 lautet: „In den §§ 258 Abs. 2a und 3 sowie 259 Abs. 3 bis 5 wird der Ausdruck „31. Dezember 2020“ jeweils durch den Ausdruck „30. Juni 2021“ ersetzt.“. Die Anweisung konnte nicht durchgeführt werden.)
 
 ## § 259
@@ -3210,10 +3211,10 @@ Anm. 2: Art. 4 Z 3 BGBl. I Nr. 28/2021 lautet: „In den §§ 258 Abs. 2a und 3 
 § 262. § 261 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2020 tritt mit dem auf den Tag der Kundmachung folgenden Tag in Kraft.
 
 ## § 263
-<!-- {"label":"§ 263","id":"NOR40244935","since":"2022-07-01","amended_by":"BGBl. I Nr. 92/2022"} -->
+<!-- {"label":"§ 263","id":"NOR40249285","since":"2022-12-30","amended_by":"BGBl. I Nr. 206/2022"} -->
 
 **Impfung gegen SARS-CoV-2 im niedergelassenen Bereich**
-§ 263. (1) Die im niedergelassenen Bereich tätigen Ärztinnen und Ärzte, Gruppenpraxen bzw. Primärversorgungseinheiten sowie die selbständigen Ambulatorien sind bis 31. Dezember 2022 berechtigt, Impfungen gegen SARS-CoV-2 mit dem vom Bund zur Verfügung gestellten und finanzierten Impfstoff auf Rechnung der Versicherungsanstalt durchzuführen.
+§ 263. (1) Die im niedergelassenen Bereich tätigen Ärztinnen und Ärzte, Gruppenpraxen bzw. Primärversorgungseinheiten sowie die selbständigen Ambulatorien sind bis 30. Juni 2023 berechtigt, Impfungen gegen SARS-CoV-2 mit dem vom Bund zur Verfügung gestellten und finanzierten Impfstoff auf Rechnung der Versicherungsanstalt durchzuführen.
 (2) Die Versicherungsanstalt hat für die Durchführung der Impfung sowie für die Dokumentation ein pauschales Honorar zu bezahlen. Zuzahlungen der Patientinnen und Patienten sind unzulässig. Der Bund hat der Versicherungsanstalt die ausgewiesenen tatsächlichen Kosten für das Honorar aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
 (2a) Die Versicherungsanstalt hat den Leistungserbringerinnen und Leistungserbringern nach Abs. 1 sowie den öffentlichen Apotheken für einen Ausdruck aus dem Elektronischen Impfpass bzw. Ausstellung eines Impfzertifikats nach § 4e Abs. 4 Epidemiegesetz 1950 ein Honorar in Höhe von drei Euro zu bezahlen. Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat durch Verordnung nähere Bestimmungen über die Voraussetzungen für die Abrechenbarkeit der Leistungen sowie die Anzahl der maximal zu honorierenden Ausdrucke je Quartal festzulegen. Diese darf rückwirkend in Kraft treten. Abs. 2 letzter Satz ist anzuwenden.
 (3) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat durch Verordnung für die Durchführung der Impfung nach Abs. 1 die Priorisierung der Zielgruppen sowie die Höhe des Honorars festzulegen. Diese Verordnung darf rückwirkend in Kraft treten.
@@ -3301,17 +3302,17 @@ Anm. 2: Art. 4 Z 3 BGBl. I Nr. 28/2021 lautet: „In den §§ 258 Abs. 2a und 3 
 § 278. Die §§ 1 Abs. 1 Z 18, 38 und 39 sowie Abs. 2 Z 1, 2 Abs. 1 Z 5, 5 Abs. 1 Z 8a, 6 Abs. 1 Z 1, 7a Abs. 2 Z 1, 13 Abs. 1 Z 7 und 8, 19 Abs. 1 Z 7, 26 Abs. 1 Z 4, 30a, 84 Abs. 1, 93 Abs. 3a und 151a Z 1 sowie die Überschriften zu Abschnitt VI des Ersten Teiles und zum 3. Unterabschnitt des Abschnittes II des Zweiten Teiles in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2022 treten mit 1. Jänner 2023 in Kraft.
 
 ## § 279
-<!-- {"label":"§ 279","id":"NOR40244936","since":"2022-07-01","amended_by":"BGBl. I Nr. 92/2022"} -->
+<!-- {"label":"§ 279","id":"NOR40249286","since":"2022-12-30","amended_by":"BGBl. I Nr. 206/2022"} -->
 
 **Schlussbestimmungen zu Art. 3 des Bundesgesetzes BGBl. I Nr. 41/2022**
-§ 279. (1) § 261b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2022 tritt mit 9. April 2022 in Kraft und mit Ablauf des 30. Juni 2022 außer Kraft. Dauert die COVID-19-Pandemie über den 30. Juni 2022 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung das Außerkrafttreten bis längstens 31. Dezember 2022 verschieben.
-(2) § 261c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2022 tritt rückwirkend mit 21. März 2022 in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft.
+§ 279. (1) § 261b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2022 tritt mit 9. April 2022 in Kraft und mit Ablauf des 30. Juni 2022 außer Kraft. Dauert die COVID-19-Pandemie über den 30. Juni 2022 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung das Außerkrafttreten bis längstens 30. Juni 2023 verschieben.
+(2) § 261c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 41/2022 tritt rückwirkend mit 21. März 2022 in Kraft und mit Ablauf des 30. Juni 2023 außer Kraft.
 
 ## § 280
-<!-- {"label":"§ 280","id":"NOR40244937","since":"2022-07-01","amended_by":"BGBl. I Nr. 92/2022"} -->
+<!-- {"label":"§ 280","id":"NOR40249287","since":"2022-12-30","amended_by":"BGBl. I Nr. 206/2022"} -->
 
 **Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 92/2022**
-§ 280. (1) § 261c erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2022 tritt rückwirkend mit 21. März 2022 in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft.
+§ 280. (1) § 261c erster Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2022 tritt rückwirkend mit 21. März 2022 in Kraft und mit Ablauf des 30. Juni 2023 außer Kraft.
 (2) § 255 Abs. 7a in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2022 tritt rückwirkend mit 1. Jänner 2022 in Kraft
 (3) § 132 Abs. 6 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 92/2022 tritt rückwirkend mit 3. Jänner 2020 in Kraft.
 
@@ -3322,12 +3323,12 @@ Anm. 2: Art. 4 Z 3 BGBl. I Nr. 28/2021 lautet: „In den §§ 258 Abs. 2a und 3 
 § 281. § 85b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2022 tritt mit 1. Oktober 2022 in Kraft. Die Anpassung nach § 85b hat erstmalig mit 1. Jänner 2023 zu erfolgen.
 
 ## § 282
-<!-- {"label":"§ 282","id":"NOR40247789","since":"2022-11-01","amended_by":"BGBl. I Nr. 178/2022"} -->
+<!-- {"label":"§ 282","id":"NOR40249288","since":"2022-12-30","amended_by":"BGBl. I Nr. 206/2022"} -->
 
 **Schlussbestimmungen zu Art. 3 des Bundesgesetzes BGBl. I Nr. 178/2022**
 § 282. (1) § 258 Abs. 2 Z 1, 2 und Abs. 2a letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 178/2022 tritt rückwirkend mit 20. Juli 2022 in Kraft.
 (2) Die §§ 258 Abs. 3e, 275 und 276 samt Überschriften treten rückwirkend mit 20. Juli 2022 außer Kraft. Die Bezahlung des Honorars für die Ausnahmebestätigungen sowie der Kostenersatz des Bundes an die Versicherungsanstalt haben für die bis zu diesem Zeitpunkt ausgestellten Ausnahmebestätigungen zu erfolgen.
-(3) Die §§ 261a samt Überschrift sowie 261c Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 178/2022 treten rückwirkend mit 1. September 2022 in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft.
+(3) Die §§ 261a samt Überschrift sowie 261c Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 178/2022 treten rückwirkend mit 1. September 2022 in Kraft und mit Ablauf des 30. Juni 2023 außer Kraft.
 
 ## § 283
 <!-- {"label":"§ 283","id":"NOR40247785","since":"2022-11-01","amended_by":"BGBl. I Nr. 179/2022"} -->
