@@ -198,7 +198,7 @@ Z 6 ist auf jene Dienststellen im Bereich des Bundesministeriums für Landesvert
 - 2. wenn und solange hinreichende Gründe für die Annahme vorliegen, die Strafbarkeit der Tat werde binnen kurzem durch schadenbereinigende Maßnahmen entfallen.
 
 ## § 5c
-<!-- {"label":"§ 5c","id":"NOR40235994","since":"2021-07-27","amended_by":"BGBl. I Nr. 136/2021"} -->
+<!-- {"label":"§ 5c","id":"NOR40249696","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Telearbeit**
 § 5c. (1) Soweit nicht dienstliche oder sonstige öffentliche Interessen entgegenstehen, kann mit einer oder einem Vertragsbediensteten als Telearbeit vereinbart werden, dass sie oder er regelmäßig bestimmte dienstliche Aufgaben in der Wohnung (Homeoffice) oder einer von ihr oder ihm selbst gewählten, nicht zu ihrer oder seiner Dienststelle gehörigen Örtlichkeit unter Einsatz der dafür erforderlichen Informations- und Kommunikationstechnik verrichtet, wenn
@@ -212,6 +212,7 @@ Z 6 ist auf jene Dienststellen im Bereich des Bundesministeriums für Landesvert
 - 4. die Anlassfälle und Zeiten, in denen die oder der Telearbeit verrichtende Vertragsbedienstete verpflichtet ist, an der Dienststelle anwesend zu sein und
 - 5. die Zurverfügungstellung und der Umfang der zur Verrichtung von Telearbeit erforderlichen technischen Ausstattung sowie der dafür notwendigen Arbeitsmittel.
 (3) Telearbeit kann höchstens für die Dauer eines Jahres vereinbart werden. Verlängerungen um jeweils höchstens ein Jahr sind zulässig.
+(3a) Wird trotz Anregung der oder des Vertragsbediensteten keine entsprechende Vereinbarung nach Abs. 1 abgeschlossen, ist dies schriftlich zu begründen.
 (4) Die zur Verrichtung von Telearbeit erforderliche technische Ausstattung sowie die dafür notwendigen Arbeitsmittel sind der oder dem Vertragsbediensteten vom Bund zur Verfügung zu stellen. Davon kann für die Dauer der vereinbarten Telearbeit durch Vereinbarung mit der oder dem Vertragsbediensteten abgewichen werden, soweit nicht dienstliche oder sonstige öffentliche Interessen entgegenstehen.
 (5) Im Falle einer Abweichung gemäß Abs. 4 zweiter Satz gebührt der oder dem Vertragsbediensteten für die zur Verrichtung von Telearbeit zur Verfügung gestellte erforderliche technische Ausstattung eine Aufwandsentschädigung nach § 22 Abs. 1 in Verbindung mit § 20 GehG.
 (6) Die Vereinbarung von Telearbeit endet
@@ -806,13 +807,13 @@ ist der Berechnung der Ersatzleistung im Sinne des Abs. 2 jenes Beschäftigungsa
 (8) Eine vor der Kundmachung des Bundesgesetzes BGBl. I Nr. 64/2016 bemessene Urlaubsersatzleistung, bei der die Beträge nach Abs. 2 Z 2 bis 4 nicht in die Bemessungsbasis eingerechnet wurden, ist nur auf Antrag neu zu bemessen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40206093","since":"2018-08-15","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 29","id":"NOR40249700","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Heimaturlaub**
 § 29. (1) Der Vertragsbedienstete, der an einer Dienststelle des Bundes außerhalb Europas oder als Vertreter (Beobachter) Österreichs bei einer zwischenstaatlichen Einrichtung außerhalb Europas verwendet wird, hat Anspruch auf Heimaturlaub nach Maßgabe der Abs. 2 bis 8.
 (2) Heimaturlaub gebührt an Stelle des Erholungsurlaubes nach einer ununterbrochenen Verwendungsdauer
-- 1. von jeweils zwölf Monaten in Abu Dhabi, Abuja, Addis Abeba, Astana, Bagdad, Bangkok, Brasilia, Dakar, Damaskus, Doha, Guatemala City, Hanoi, Havanna, Hongkong, Islamabad, Jakarta, Kuala Lumpur, Kuwait, Manila, Mexiko, New Delhi, Peking, Riyadh, Sao Paulo, Shanghai, Singapur, Teheran oder Tripolis,
-- 2. von jeweils 18 Monaten in Algier, Amman, Ankara, Beirut, Buenos Aires, Caracas, Kairo, Lima, Nairobi, Rabat, Santa Fe de Bogota, Santiago, Seoul oder Tokio oder
+- 1. von jeweils zwölf Monaten in Abu Dhabi, Abuja, Addis Abeba, Astana, Bagdad, Bangkok, Brasilia, Chengdu, Dakar, Damaskus, Doha, Guatemala City, Hanoi, Havanna, Hongkong, Islamabad, Jakarta, Kuala Lumpur, Kuwait, Manila, Maskat, Mexiko, New Delhi, Peking, Riyadh, Sao Paulo, Shanghai, Singapur, Teheran oder Tripolis,
+- 2. von jeweils 18 Monaten in Algier, Amman, Ankara, Beirut, Bogota, Buenos Aires, Caracas, Kairo, Lima, Nairobi, Rabat, Santiago de Chile, Seoul oder Tokio oder
 - 3. von jeweils 24 Monaten an einem sonstigen Dienstort außerhalb Europas.
 Die Verwendungsdauer wird durch einen Urlaub unter Entfall der Bezüge (Karenzurlaub) unterbrochen.
 (3) Wird ein außerhalb Europas verwendeter Vertragsbediensteter unmittelbar an einen anderen außerhalb Europas gelegenen Dienstort versetzt, ist eine seit dem Dienstantritt oder seit dem letzten Heimaturlaub verbliebene restliche Verwendungsdauer am früheren Dienstort der Verwendungsdauer am neuen Dienstort im Verhältnis der nach Abs. 2 Z 1 bis 3 jeweils in Betracht kommenden Monate hinzuzuzählen.
@@ -927,7 +928,7 @@ Der gemeinsame Haushalt nach Z 1 besteht weiter, wenn sich das behinderte Kind n
 (9) Im Fall der notwendigen Pflege ihres oder seines erkrankten Kindes (Wahl- oder Pflegekindes) hat auch jene Vertragsbedienstete oder jener Vertragsbediensteter Anspruch auf Pflegefreistellung nach Abs. 1 Z 1, Abs. 4 und 7, die oder der nicht mit ihrem oder seinem erkrankten Kind (Wahl- oder Pflegekind) im gemeinsamen Haushalt lebt.
 
 ## § 29g
-<!-- {"label":"§ 29g","id":"NOR40145418","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 29g","id":"NOR40249702","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Dienstfreistellung für Gemeindemandatare**
 § 29g. (1) Dem vollbeschäftigten Vertragsbediensteten, der
@@ -941,7 +942,7 @@ ist, ist auf sein Ansuchen die zur Ausübung des Mandates erforderliche Dienstfr
 - 2. durch Gewährung der erforderlichen freien Zeit bis zum Höchstausmaß von 90 Stunden je Kalenderjahr, bei Bürgermeistern bis zum Höchstausmaß von 180 Stunden je Kalenderjahr,
 nicht das Auslangen gefunden werden kann. Eine Maßnahme nach Z 2 ist nur zulässig, wenn Maßnahmen nach Z 1 nicht möglich sind oder nicht ausreichen.
 (3) Eine Dienstfreistellung darf nicht gewährt werden, wenn der Vertragsbedienstete eine Teilzeitbeschäftigung nach dem MSchG oder nach dem VKG in Anspruch nimmt.
-(4) Die Dienstfreistellung kann bis zum Ausmaß der Hälfte der regelmäßigen Wochendienstzeit des Vertragsbediensteten gewährt werden. Dieses Ausmaß verkürzt sich um jene Stunden freier Zeit, die dem Vertragsbediensteten gemäß Abs. 2 Z 2 gewährt werden. Die Dienstfreistellung darf nur in vollen Stunden gewährt werden.
+(4) Die Dienstfreistellung kann bis zum Ausmaß der Hälfte der regelmäßigen Wochendienstzeit der oder des Vertragsbediensteten gewährt werden. Dieses Ausmaß der Dienstfreistellung verkürzt sich um jene Stunden freier Zeit, die der oder dem Vertragsbediensteten gemäß Abs. 2 Z 2 gewährt werden. Die Dienstfreistellung darf nur in vollen Stunden gewährt werden.
 (5) Dienstfreistellung, Dienstplanerleichterungen und Gewährung der erforderlichen freien Zeit dürfen nicht zu einer erheblichen Beeinträchtigung des Dienstbetriebes führen und sind unter Berücksichtigung der dienstlichen Interessen und unter Bedachtnahme auf die zur Ausübung des Mandates erforderlichen Zeiträume möglichst gleichmäßig und bleibend im vorhinein datums- und uhrzeitmäßig festzulegen.
 (5a) Die Gewährung der erforderlichen freien Zeit soll im Monatsdurchschnitt eines Kalenderhalbjahres acht Stunden, bei Bürgermeistern 16 Stunden nicht überschreiten. Die Dienstfreistellung soll im Monatsdurchschnitt eines Kalenderhalbjahres 78 Stunden nicht überschreiten. In einer Kalenderwoche darf höchstens die Hälfte der als Monatsdurchschnitt festgelegten Dienstfreistellung in Anspruch genommen werden.
 (6) Der Ersatz für die Dienstfreistellung hat zu umfassen:
@@ -1032,7 +1033,7 @@ zu gewähren. Eine solche Maßnahme ist auch für die Sterbebegleitung von Schwi
 (8) Die Abs. 1 bis 7 sind abweichend von § 1 auf alle vertraglich Bediensteten des Bundes anzuwenden.
 
 ## § 29p
-<!-- {"label":"§ 29p","id":"NOR40244702","since":"2022-06-11","amended_by":"BGBl. I Nr. 81/2022"} -->
+<!-- {"label":"§ 29p","id":"NOR40250043","since":"2022-12-30"} -->
 
 **Dienstfreistellung wegen Zugehörigkeit zur COVID-19-Risikogruppe**
 § 29p. (1) Auf die Vertragsbedienstete oder den Vertragsbediensteten ist § 258 Abs. 1 bis 3 des Beamten-Kranken- und Unfallversicherungsgesetzes – B-KUVG, BGBl. Nr. 200/1967, sinngemäß anzuwenden.
@@ -1300,7 +1301,7 @@ Wenn die Vertragslehrperson bis zum Tag der Wirksamkeit der Überstellung die Ü
 (2) Ist eine Planstelle unvorhergesehen frei geworden und ist sie so rasch zu besetzen, dass zuvor ein Ausschreibungs- und Bewerbungsverfahren nicht mehr durchführbar ist, kann sie bis zum Ende des laufenden Unterrichtsjahres auch ohne Durchführung eines solchen Verfahrens besetzt werden. Solche Vertragslehrpersonen dürfen jedoch über das Ende des laufenden Unterrichtsjahres hinaus nur aufgrund des Ergebnisses eines Ausschreibungs- und Bewerbungsverfahrens gemäß Abs. 1 verwendet werden.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40246078","since":"2022-09-01","amended_by":"BGBl. I Nr. 137/2022"} -->
+<!-- {"label":"§ 38","id":"NOR40249709","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Zuordnung**
 § 38. (1) Für Vertragsbedienstete im Pädagogischen Dienst (Vertragslehrpersonen) ist die Entlohnungsgruppe pd vorgesehen.
@@ -1312,13 +1313,13 @@ Wenn die Vertragslehrperson bis zum Tag der Wirksamkeit der Überstellung die Ü
 (2b) Bei einer Verwendung in Unterrichtsgegenständen der Berufsbildung ist die den Unterrichtsgegenständen entsprechende Lehrbefähigung nachzuweisen durch
   - 1. a) den Erwerb eines Bachelorgrades nach Abschluss eines Lehramtsstudiums im Ausmaß von mindestens 240 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 HG oder
   - b) den Erwerb eines Bachelorgrades gemäß lit. a sowie eines darauf aufbauenden Mastergrades nach Abschluss eines Lehramts-Masterstudiums im Ausmaß von 60 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 HG und
-- 2. eine nach dem Erwerb des Bachelorgrades zurückzulegende Berufspraxis im Ausmaß von drei Jahren.
+- 2. eine nach dem Erwerb des Bachelorgrades zurückzulegende fachlich geeignete Berufspraxis im Ausmaß von drei Jahren.
 (2c) Bei einer Verwendung in Unterrichtsgegenständen der Fachtheorie im Fachbereich der Wirtschaftspädagogik ist die Lehrbefähigung nachzuweisen durch
 - 1. den Erwerb eines Master- oder Diplomgrades gemäß § 87 Abs. 1 UG nach Abschluss eines polyvalenten Bachelor- und Masterstudiums oder eines polyvalenten Diplomstudiums, das für pädagogische und außerpädagogische Berufsfelder qualifiziert, im Ausmaß von mindestens 270 ECTS-Anrechnungspunkten und
-- 2. die nach dem Erwerb eines facheinschlägigen Mastergrades (Diplomgrades) zurückzulegende zweijährige Berufspraxis.
+- 2. die nach dem Erwerb eines facheinschlägigen Mastergrades (Diplomgrades) zurückzulegende zweijährige fachlich geeignete Berufspraxis.
 (3) Die Zuordnungsvoraussetzungen zur Entlohnungsgruppe pd werden auch erfüllt durch
 - 1. eine der Verwendung entsprechende abgeschlossene Hochschulbildung gemäß Z 1.12 der Anlage 1 bzw. § 235 BDG 1979,
-- 2. eine nach dem Erwerb des Mastergrades bzw. Diplomgrades zurückzulegende dreijährige facheinschlägige Berufspraxis sowie
+- 2. eine nach dem Erwerb des Mastergrades bzw. Diplomgrades zurückzulegende dreijährige fachlich geeignete Berufspraxis sowie
 - 3. die Absolvierung einer ergänzenden pädagogisch-didaktischen Ausbildung im Ausmaß von 60 ECTS-Anrechnungspunkten.
 Bei einer Verwendung in der Berufsbildung ist die ergänzende pädagogisch-didaktische Ausbildung gemäß Z 3 durch ein facheinschlägiges Studium ergänzendes Bachelorstudium für das Lehramt Sekundarstufe (Berufsbildung) gemäß § 38 Abs. 1a Z 4 HG zu erbringen.
 (3a) Im Zuge der Ergänzung des Lehrpersonals werden, solange nicht ausreichend Personen zur Verfügung stehen, die die gemäß Abs. 2 bis 3 für die Verwendung vorgesehenen Zuordnungserfordernisse erfüllen, die Zuordnungsvoraussetzungen zur Entlohnungsgruppe pd weiters erfüllt durch
@@ -1358,7 +1359,7 @@ Hat eine Bewerberin oder ein Bewerber diese Lehrveranstaltungen noch nicht besuc
 (3) § 4 Abs. 4 ist nicht anzuwenden. Übersteigt die Dauer eines oder mehrerer mit einer Vertragslehrperson eingegangenen befristeten Dienstverhältnisse fünf Jahre, gilt das zuletzt eingegangene Dienstverhältnis ab diesem Zeitpunkt als unbefristetes Dienstverhältnis.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40246080","since":"2022-09-01","amended_by":"BGBl. I Nr. 137/2022"} -->
+<!-- {"label":"§ 39","id":"NOR40249710","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Induktionsphase**
 § 39. (1) Die Induktionsphase dient der berufsbegleitenden Einführung in das Lehramt. Die Vertragslehrperson in der Induktionsphase ist durch eine Mentorin oder einen Mentor zu begleiten.
@@ -1372,7 +1373,7 @@ Hat eine Bewerberin oder ein Bewerber diese Lehrveranstaltungen noch nicht besuc
 (9) Ist die Mentorin oder der Mentor mehr als einen Monat vom Dienst abwesend, kann an ihrer oder seiner Stelle für die Dauer dieser Abwesenheit eine andere Lehrperson als Mentorin oder als Mentor eingeteilt werden.
 (10) Die Vertragslehrperson in der Induktionsphase hat mit der Mentorin oder dem Mentor (den Mentorinnen oder den Mentoren) zusammenzuarbeiten und ihre Tätigkeit den Vorgaben entsprechend auszurichten. Sie hat den Unterricht anderer Lehrpersonen nach Möglichkeit zu beobachten. Ferner hat die Vertragslehrperson in der Induktionsphase an den Vernetzungs- und Beratungsveranstaltungen gemäß § 39a Abs. 4 und gegebenenfalls an einem durch die Pädagogischen Hochschulen angebotenen Coaching teilzunehmen. Der Vertragslehrperson in der Induktionsphase ist für die Erfüllung dieser Aufgaben eine Wochenstunde der weiteren zwei zu erbringenden Wochenstunden (§ 40a Abs. 3 dritter Satz) anzurechnen.
 (11) Vertragslehrpersonen in der Induktionsphase, die über eine Lehramtsausbildung verfügen, sind im Rahmen ihrer Lehrbefähigung zu verwenden. Weiters sind sie nicht für die Wahrnehmung der Funktion einer Klassenvorständin oder eines Klassenvorstandes sowie zu dauernden Mehrdienstleistungen heranzuziehen. Die Heranziehung zur Klassenlehrerin oder zum Klassenlehrer an einer Volksschule ist jedoch zulässig.
-(12) Auf Vertragslehrpersonen, die als Landesvertragslehrpersonen die Induktionsphase erfolgreich abgeschlossen haben oder die eine mindestens einjährige Lehrpraxis im Ausmaß einer Vollbeschäftigung oder einer Teilbeschäftigung von mindestens 25% an einer Schule oder mehreren Schulen, deren Schulart im Schulorganisationsgesetz – SchOG, BGBl. Nr. 242/1962, im Bundessportakademiengesetz, BGBl. Nr. 140/1974, oder im Land- und forstwirtschaftlichen Bundesschulgesetz, BGBl. Nr. 175/1966, geregelt ist, oder einer vergleichbaren Schule in einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, der Türkischen Republik oder der Schweizerischen Eidgenossenschaft aufweisen, sind die Bestimmungen über die Induktionsphase nicht anzuwenden.
+(12) Auf Vertragslehrpersonen, die als Landesvertragslehrpersonen die Induktionsphase erfolgreich abgeschlossen haben oder die die Voraussetzungen für die Zuordnung in die Entlohnungsgruppe pd gemäß § 38 Abs. 7 in Verbindung mit Anlage 1 Z 23.1 Abs. 1 und Abs. 7 BDG 1979 erfüllen oder die eine mindestens einjährige Lehrpraxis im Ausmaß einer Vollbeschäftigung oder einer Teilbeschäftigung von mindestens 25% an einer Schule oder mehreren Schulen, deren Schulart im Schulorganisationsgesetz – SchOG, BGBl. Nr. 242/1962, im Bundessportakademiengesetz, BGBl. Nr. 140/1974, oder im Land- und forstwirtschaftlichen Bundesschulgesetz, BGBl. Nr. 175/1966, geregelt ist, oder einer vergleichbaren Schule in einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, der Türkischen Republik oder der Schweizerischen Eidgenossenschaft aufweisen, sind die Bestimmungen über die Induktionsphase nicht anzuwenden.
 
 ## § 39a
 <!-- {"label":"§ 39a","id":"NOR40246081","since":"2022-09-01","amended_by":"BGBl. I Nr. 137/2022"} -->
@@ -1566,7 +1567,7 @@ an Dienstleistung entfallen.
 (5) Die Personalstelle kann die Vertragslehrperson in der Funktion Schulleitung bei Nichtbewährung nach Befassung des zuständigen Personalvertretungsorganes gemäß § 9 Abs. 3 lit. a Bundes-Personalvertretungsgesetz (PVG), BGBl. Nr. 133/1967, von der Leitungsfunktion (vorzeitig) abberufen.
 
 ## § 44a
-<!-- {"label":"§ 44a","id":"NOR40197770","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 44a","id":"NOR40249713","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Pflichten und Rechte der Schulleitung**
 § 44a. (1) Der Schulleiterin oder dem Schulleiter obliegt die Leitung der Schule (Schulmanagement) in pädagogischer Hinsicht, in rechtlich-organisatorisch-administrativer Hinsicht, in personeller und in wirtschaftlicher Hinsicht sowie die Vertretung der Schule nach außen. Die Vertragslehrperson in der Funktion Schulleitung hat alle ihr aus dem Schul- und Dienstrecht zukommenden Aufgaben und die sonstigen sich aus der Leitungsfunktion ergebenden Aufgaben umsichtig und sorgfältig wahrzunehmen.
@@ -1576,6 +1577,7 @@ an Dienstleistung entfallen.
 (5) Die Vertragslehrperson in der Funktion Schulleitung hat bezüglich der an der Schule zu besetzenden Stellen das Recht, zu den Bewerbungen Stellung zu nehmen und der Personalstelle Vorschläge zu übermitteln.
 (6) Die Schulleitung (Schulcluster-Leitung) hat mit jeder Lehrperson regelmäßig einzeln oder in Kleingruppen Gespräche zur Planung der individuellen Fort- und Weiterbildung für die kommenden drei Schuljahre zu führen. Die Ergebnisse dieser Gespräche sind schriftlich zusammenzufassen und von der Schulleitung (Schulcluster-Leitung) sowie der Lehrperson zu unterfertigen. Eine Ausfertigung dieser Zusammenfassung verbleibt bei der Lehrperson.
 (7) Die Führung der Fort- und Weiterbildungsplanungsgespräche darf einer Abteilungsvorstehung oder einer Fachvorstehung bezüglich der diesen unterstehenden Lehrpersonen ganz oder zum Teil übertragen werden. Eine Ausfertigung der Zusammenfassungen ist der Schulleitung (Schulcluster-Leitung) zu übermitteln.
+(8) Im Zuge der Planung der individuellen Fort- und Weiterbildungen hat die Schulleitung (Schulcluster-Leitung) bzw. die Abteilungs- oder Fachvorstehung bei Vertragslehrpersonen eine Beurteilung der digitalen Kompetenzen vorzunehmen und gegebenenfalls die Absolvierung entsprechender einschlägiger Fortbildungen anzuordnen.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40160606","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
@@ -1618,7 +1620,7 @@ an Dienstleistung entfallen.
 (2) Die Inhaberin oder der Inhaber der Leitungsfunktion hat für ihre oder seine Vertretung eine Diensteinteilung dahingehend zu treffen, dass während ihrer oder seiner Abwesenheit eine dauernde Vertretung sicher gestellt ist.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40246084","since":"2022-09-01","amended_by":"BGBl. I Nr. 137/2022"} -->
+<!-- {"label":"§ 46","id":"NOR40249714","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Entgelt**
 § 46. (1) Das Monatsentgelt für vollbeschäftigte Vertragsbedienstete im Pädagogischen Dienst beträgt:
@@ -1632,7 +1634,9 @@ an Dienstleistung entfallen.
 | 7 | 5 167,6 |
 (2) Bei der Anwendung des § 15 gelten
 - 1. Vertragsbedienstete im Pädagogischen Dienst, die einen Bachelor of Education im Ausmaß von 180 oder 240 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 erworben haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12a der Anlage 1 zum BDG 1979 aufweisen,
-- 2. Vertragsbedienstete im Pädagogischen Dienst, die ein Masterstudium gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 abgeschlossen haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12 der Anlage 1 zum BDG 1979 aufweisen.
+- 2. Vertragsbedienstete im Pädagogischen Dienst, die ein Masterstudium gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 abgeschlossen haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12 der Anlage 1 zum BDG 1979 aufweisen,
+- 3. Vertragsbedienstete im Pädagogischen Dienst, die ein Diplom einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Pädagogischen, Berufspädagogischen, Land- und forstwirtschaftlichen berufspädagogischen oder Religionspädagogischen Akademie gemäß dem Akademien-Studiengesetz 1999 – AStG, BGBl. I Nr. 94/1999, erworben sowie einen Lehrgang zur hochschulischen Nachqualifizierung im Gesamtausmaß von 39 ECTSAnrechnungspunkten gemäß § 65a HG absolviert haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12a der Anlage 1 zum BDG 1979 aufweisen.
+(2a) Der Erwerb eines Bachelorgrades nach Abschluss eines Lehramtsstudiums im Ausmaß von 180 ECTSAnrechnungspunkten gemäß § 65 HG und die Absolvierung eines Erweiterungsstudiums für Absolventinnen und Absolventen sechssemestriger Lehramtsstudien gemäß § 38d HG oder § 82c HG in der bis 30. September 2019 geltenden Fassung gelten für die Anwendung des § 15 in Verbindung mit § 38 als Bachelorstudium mit zumindest 240 ECTSAnrechnungspunkten. Die Ermittlung der gemäß § 15 Abs. 4 vom individuellen Vorbildungsausgleich umfassten angerechneten Vordienstzeiten erfolgt für das abgeschlossene Lehramt und für das abgeschlossene Erweiterungsstudium jeweils gesondert. Bei der Anwendung des § 15 Abs. 4a gelten mehr als 60 ECTSAnrechnungspunkte umfassende Erweiterungsstudien als Erweiterungsstudien, deren Regelstudiendauer ein Jahr (60 ECTSAnrechnungspunkte) beträgt. Bei der Anwendung des § 15 Abs. 5 sind die ersten zwölf Monate (60 ECTSAnrechnungspunkte) des absolvierten Erweiterungsstudiums dem absolvierten Bachelorstudium zuzurechnen.
 (3) § 26 Abs. 3 ist mit der Maßgabe anzuwenden, dass mit Wirkung für die Dauer der Zugehörigkeit zur Entlohnungsgruppe pd nach dieser Bestimmung Zeiten bis zum Höchstausmaß von zwölf Jahren berücksichtigt werden können. Durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers können berufliche Tätigkeiten, die wegen ihrer Nützlichkeit die inhaltlichen Erfordernisse des § 26 Abs. 3 erfüllen, festgelegt werden.
 (4) Abweichend von den allgemeinen Bestimmungen über die Vorrückung betragen die für die Vorrückung in weitere Entlohnungsstufen erforderlichen Zeiträume in der Entlohnungsgruppe pd
 - 1. in die Entlohnungsstufe 2 drei Jahre und sechs Monate,
@@ -1754,7 +1758,7 @@ an Dienstleistung entfallen.
 § 46f. Der Koordinatorin oder dem Koordinator im Fachbereich Inklusiv- und Sonderpädagogik an der Bildungsdirektion gebührt eine Dienstzulage in der Höhe von 994,1 €.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40241294","since":"2022-01-01","amended_by":"BGBl. I Nr. 224/2021"} -->
+<!-- {"label":"§ 47","id":"NOR40249720","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Vergütung für Mehrdienstleistung**
 § 47. (1) Überschreitet die Vertragslehrperson durch dauernde Unterrichtserteilung oder qualifizierte Betreuung von Lernzeiten gemäß § 40a Abs. 2 Z 1 das Ausmaß von 24 Wochenstunden gemäß § 40a Abs. 3 so gebührt ihr hiefür an Stelle der in § 22 Abs. 1 in Verbindung mit den §§ 16 bis 18 GehG angeführten Nebengebühren eine besondere Vergütung. Aus Tätigkeiten gemäß § 40a Abs. 3 dritter Satz besteht weder Anspruch auf eine besondere Vergütung noch auf die in § 22 Abs. 1 in Verbindung mit den §§ 16 bis 18 GehG angeführten Nebengebühren. Im Vertretungsfall ist die Lehrfächerverteilung entsprechend abzuändern, sobald feststeht, dass die Vertretungsdauer zwei Wochen übersteigen wird.
@@ -1762,9 +1766,7 @@ an Dienstleistung entfallen.
 (3) Die Vergütung für dauernde Mehrdienstleistungen ist nach Maßgabe des § 61 Abs. 5 bis 7 GehG einzustellen.
 (4) Einer Vertragslehrperson, die außerhalb ihrer laut Diensteinteilung zu haltenden Unterrichtsstunden zur Vertretung einer vorübergehend an der Erfüllung ihrer lehramtlichen Pflichten gehinderten Lehrkraft herangezogen wird, gebührt für jede Vertretungsstunde, die im jeweiligen Unterrichtsjahr über 24 Vertretungsstunden hinausgeht, eine Vergütung von 40,5 €. Auf Vertragslehrpersonen in Teilbeschäftigung tritt an die Stelle von 24 Vertretungsstunden die ihrem Beschäftigungsausmaß entsprechende anteilige Zahl von Vertretungsstunden.
 (5) Stunden einer Aufsichtsführung während der Klausurprüfung einer abschließenden Prüfung gemäß den schulunterrichtsrechtlichen Bestimmungen, die die Vertragslehrperson außerhalb ihrer laut Diensteinteilung zu haltenden Unterrichtsstunden zu leisten hat, gelten als Vertretungsstunden im Sinne des Abs. 4.
-(6) Auf Vertragslehrpersonen, deren Beschäftigungsausmaß herabgesetzt ist, die in Teilbeschäftigung stehen oder eine Teilzeitbeschäftigung nach dem MSchG oder nach dem VKG in Anspruch nehmen, sind die Abs. 1 und 2 mit folgenden Abweichungen anzuwenden:
-- 1. Das dem Beschäftigungsausmaß entsprechende Unterrichtsausmaß der Vertragslehrperson gilt als Unterrichtsausmaß im Sinne des Abs. 1.
-- 2. Für Zeiten, mit denen die Vertragslehrperson lediglich das Ausmaß des herabgesetzten – und nicht des vollen – Unterrichtsausmaßes überschreitet, tritt an Stelle der im Abs. 2 angeführten Vergütung eine Vergütung von 1,2% des Monatsentgeltes gemäß § 46; für die Bemessung sind Dienstzulagen und Vergütungen dem Monatsentgelt nicht zuzuzählen.
+(6) Auf Vertragslehrpersonen, deren Beschäftigungsausmaß herabgesetzt ist, die in Teilbeschäftigung stehen oder eine Teilzeitbeschäftigung nach dem MSchG oder nach dem VKG in Anspruch nehmen, sind die Abs. 1 und 2 mit der Abweichung anzuwenden, dass das dem Beschäftigungsausmaß entsprechende Unterrichtsausmaß der Vertragslehrperson als Unterrichtsausmaß im Sinne des Abs. 1 gilt.
 
 ## § 47a
 <!-- {"label":"§ 47a","id":"NOR40241295","since":"2022-01-01","amended_by":"BGBl. I Nr. 224/2021"} -->
@@ -1917,10 +1919,10 @@ der Verwendungsgruppe PH 3 die Entlohnungsgruppe ph 3.
 (3) Die Vertragshochschullehrperson kann aus dienstlichen Gründen im Auftrag der Personalstelle mit ihrer Zustimmung vorübergehend auch an einer anderen (privaten) Pädagogischen Hochschule, einem Studiengang, Hochschullehrgang oder Lehrgang (§§ 1 und 4 Hochschulgesetz 2005) verwendet werden.
 
 ## § 48g
-<!-- {"label":"§ 48g","id":"NOR40230393","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 48g","id":"NOR40249726","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Dienstpflichten**
-§ 48g. (1) Die Vertragshochschullehrperson hat zur Erfüllung aller der den Pädagogischen Hochschulen gemäß § 8 Abs. 1 bis 6 und 8 des Hochschulgesetzes 2005 übertragenen Aufgaben beizutragen und die sich daraus ergebenden Obliegenheiten wahrzunehmen.
+§ 48g. (1) Die Vertragshochschullehrperson hat zur Erfüllung aller der den Pädagogischen Hochschulen gemäß § 8 Abs. 1 bis 3 des Hochschulgesetzes 2005 übertragenen Aufgaben beizutragen und die sich daraus ergebenden Obliegenheiten wahrzunehmen.
 (2) Nach Maßgabe ihrer Qualifikation und der Beauftragung hat sie insbesondere
 - 1. Lehrveranstaltungen (einschließlich solcher unter Einbeziehung von Formen des Fernstudiums und elektronischen Lernumgebungen) sowie Prüfungen abzuhalten,
 - 2. Aufgaben in der wissenschaftlich-berufsfeldbezogenen Forschung zu erfüllen,
@@ -1991,7 +1993,7 @@ gewährt werden. Die Zeit der Freistellung nach Z 2 ist für Rechte, die von der
 (2) Jede Vertragshochschullehrperson hat das Recht, eigene wissenschaftlich-berufsfeldbezogene oder künstlerische Arbeiten selbstständig zu veröffentlichen. Bei der Veröffentlichung der Ergebnisse der Forschung sind Vertragshochschullehrpersonen, die einen eigenen wissenschaftlichen oder künstlerischen Beitrag zu dieser Arbeit geleistet haben, als Mitautorinnen oder Mitautoren zu nennen.
 
 ## § 48n
-<!-- {"label":"§ 48n","id":"NOR40230396","since":"2021-09-01","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 48n","id":"NOR40249728","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Sonderbestimmungen**
 § 48n. (1) Auf Vertragshochschullehrpersonen ist § 27a Abs. 4 nicht anzuwenden.
@@ -2003,7 +2005,7 @@ gewährt werden. Die Zeit der Freistellung nach Z 2 ist für Rechte, die von der
 - 5. § 20a (Sabbatical) mit den Maßgaben und dem zeitlichen Anwendungsbereich, die für Vertragslehrpersonen im § 91d vorgesehen sind.
 (3) Auf Vertragshochschullehrpersonen ist § 83 Abs. 3 (Lehrervermittlungs- und Austauschprogramm) anzuwenden.
 (4) Bei der Festlegung der Aufgaben in der Lehre der Vertragshochschullehrpersonen, die überwiegend in der Fortbildung eingesetzt sind, darf die Zahl von 320 Lehrveranstaltungsstunden (§ 48h Abs. 2 zweiter Satz) um bis zu 160 Lehrveranstaltungsstunden unterschritten werden, wenn dies aus Gründen, die in der fachlichen Spezialisierung in Verbindung mit dem Bedarf gelegen sind, erforderlich ist.
-(5) Bei der Festlegung der Aufgaben in der Lehre der Vertragshochschullehrpersonen der Entlohnungsgruppen ph 2 und ph 3 darf die Zahl von 320 Lehrveranstaltungsstunden (§ 48h Abs. 2 zweiter Satz) um bis zu 160 Lehrveranstaltungsstunden unterschritten werden, wenn die Vertragshochschullehrperson überwiegend für die Begleitung von Schulentwicklungsprozessen verwendet wird.
+(5) Bei der Festlegung der Aufgaben in der Lehre der Vertragshochschullehrpersonen der Entlohnungsgruppen ph 2 und ph 3 darf die Zahl von 320 Lehrveranstaltungsstunden (§ 48h Abs. 2 zweiter Satz) um bis zu 160 Lehrveranstaltungsstunden unterschritten werden, wenn die Vertragshochschullehrperson überwiegend für die Beratung im Rahmen von Schulentwicklungsprozessen verwendet wird.
 (Anm.: Abs. 6 tritt mit Ablauf des 31.8.2021 außer Kraft)
 (7) Das Ausmaß des Erholungsurlaubes beträgt für Vertragshochschullehrpersonen, die vor dem 1. September 2013 in ein (nunmehr) der Pädagogischen Hochschule zugeordnetes Dienstverhältnis aufgenommen worden sind und seit diesem Zeitpunkt ununterbrochen in einem solchen Dienstverhältnis stehen, in jedem Kalenderjahr 240 Stunden.
 
@@ -2055,7 +2057,7 @@ Für Lehrveranstaltungsstunden, mit denen kein ganzzahliges Vielfaches von 32 er
 (4) § 19 GehG ist auf Vertragshochschullehrpersonen nicht anzuwenden.
 
 ## § 48r
-<!-- {"label":"§ 48r","id":"NOR40212541","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 48r","id":"NOR40249731","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Abschnitt IIb**
 **Sonderbestimmungen für Vertragsbedienstete des Schulqualitätsmanagements**
@@ -2065,11 +2067,11 @@ Für Lehrveranstaltungsstunden, mit denen kein ganzzahliges Vielfaches von 32 er
 (3) Der Besetzung einer Planstelle des Schulqualitätsmanagements und der Besetzung der Funktion Leitung einer Bildungsregion hat eine Ausschreibung durch die Bundesministerin oder den Bundesminister für Bildung, Wissenschaft und Forschung voranzugehen. Spezifische Erfordernisse an die Qualifikation der Bewerberinnen und Bewerber, die sich auf Grund der verschiedenen Schularten des differenzierten österreichischen Schulsystems ergeben, sind in der Ausschreibung angemessen zu berücksichtigen. Auf das Ausschreibungs- und Besetzungsverfahren ist das Ausschreibungsgesetz 1989 mit der Maßgabe anzuwenden, dass der Begutachtungskommission anstelle der beiden Mitglieder, die gemäß § 7 Abs. 2 zweiter Satz Ausschreibungsgesetz 1989 durch die Leiterin oder den Leiter der Zentralstelle zu bestellen sind, folgende Personen angehören:
 - 1. die Bildungsdirektorin oder der Bildungsdirektor oder eine von der Bildungsdirektorin oder vom Bildungsdirektor bestellte Vertretung als Vorsitzende oder als Vorsitzender,
 - 2. die Leiterin oder der Leiter des Bereichs Pädagogischer Dienst oder eine von der Leiterin oder vom Leiter des Bereichs Pädagogischer Dienst bestellte Vertretung als weiteres Mitglied.
-Die Entscheidung über die Auswahl obliegt der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung.
+Die Begutachtungskommission kann die zuständige Personalstelle mit der Prüfung der Erfüllung der Erfordernisse des Abs. 4 beauftragen. In Bezug auf Landeslehrpersonen bedarf die Einholung der Information der vorhergehenden Zustimmung der Landeslehrperson. Die Entscheidung über die Auswahl obliegt der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung.
 (4) Voraussetzung für die Zuordnung zur Entlohnungsgruppe „sqm“ ist
 - 1. die Erfüllung der Erfordernisse
-  - a) gemäß § 38 Abs. 2, 2a, 3 oder 3a oder
-  - b) gemäß § 2 Abs. 2, 3 oder 3a LVG oder
+  - a) gemäß § 38 Abs. 2, 2a, 2b, 2c, 3 oder 7 oder
+  - b) gemäß § 3 Abs. 2, 2a, 2b, 3 oder 7 LVG oder
   - c) gemäß Anlage 1 Z 28 lit. a BDG 1979,
 - 2. eine mindestens fünfjährige erfolgreiche Lehr- oder Schulleitungspraxis an einer Schule, deren Schulart im Schulorganisationsgesetz – SchOG, BGBl. Nr. 242/1962, im Bundessportakademiengesetz, BGBl. Nr. 140/1974, oder im Land- und forstwirtschaftlichen Bundesschulgesetz, BGBl. Nr. 175/1966, geregelt ist, oder an einer vergleichbaren Schule in einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, der Türkischen Republik oder der Schweizerischen Eidgenossenschaft;
 - 3. im Bereich des Minderheitenschulwesens überdies die im Minderheiten-Schulgesetz für Kärnten oder im Minderheiten-Schulgesetz für das Burgenland festgelegten weiteren besonderen Erfordernisse.
@@ -3423,13 +3425,15 @@ gilt § 4a Abs. 4 mit der Maßgabe, daß Zeiten, die vor dem Beginn des Jahres 1
 § 83b. § 29c Abs. 4 Z 2 lit. e gilt nur für am 1. Jänner 2005 noch nicht beendete und nach dem 31. Dezember 2004 neu angetretene Karenzurlaube.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40212529","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 84","id":"NOR40249748","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Abfertigung**
 § 84. (1) Auf die nachstehend angeführten Vertragsbediensteten sind die folgenden Abs. 1a bis 8 anzuwenden:
 - 1. auf Vertragsbedienstete der Entlohnungsschemata v, h, I, II, k und der Entlohnungsgruppe u1, wenn ihr Dienstverhältnis vor dem 1. Jänner 2003 begonnen hat,
 - 2. auf Vertragslehrer, soweit sich aus § 91l nicht anderes ergibt und ihr Dienstverhältnis vor dem 1. Jänner 2003 begonnen hat,
 - 2a. auf Vertragshochschullehrpersonen, wenn ihr Dienstverhältnis vor dem 1. Jänner 2003 begonnen hat,
+- 2b. auf Vertragsbedienstete des Schulqualitätsmanagements, wenn ihr Dienstverhältnis vor dem 1. Jänner 2003 begonnen hat,
+- 2c. auf Vertragsbedienstete der Schulevaluation, wenn ihr Dienstverhältnis vor dem 1. Jänner 2003 begonnen hat,
 - 3. auf Universitätslehrer gemäß Abschnitt IIc, 2. und 3. Unterabschnitt, soweit sich für bestimmte Universitätslehrer aus den §§ 49k und 49r nicht anderes ergibt,
 - 4. auf Universitätslehrer gemäß den Abschnitten III und IV, soweit sich aus den §§ 54f und 58c für bestimmte Universitätslehrer nicht anderes ergibt,
 - 5. auf Vertragsbedienstete, deren Dienstzeiten in einem früheren Dienstverhältnis zu einer inländischen Gebietskörperschaft für die Vorrückung angerechnet werden, wenn bei Beendigung des Dienstverhältnisses keine Abfertigung gebührte oder diese rückerstattet worden ist. Dies gilt nicht, wenn das frühere Dienstverhältnis in einer Weise beendet worden ist, durch die ein Abfertigungsanspruch erloschen ist, oder, falls Abs. 2 auf das Dienstverhältnis anzuwenden gewesen wäre, erloschen wäre.
@@ -3451,9 +3455,9 @@ Die Anwendbarkeit von Bestimmungen der Abs. 1a bis 8 schließt eine Anwendung de
   - b) Annahme eines von ihm allein oder gemeinsam mit seinem Ehegatten an Kindes Statt angenommenen Kindes, das das zweite Lebensjahr noch nicht vollendet hat, oder
   - c) Übernahme eines Kindes in unentgeltliche Pflege (§ 15c Abs. 1 Z 2 MSchG oder § 5 Abs. 1 Z 2 VKG), das das zweite Lebensjahr noch nicht vollendet hat, wenn das Kind im Zeitpunkt des Ausscheidens noch lebt, oder
 - 3. spätestens zwei Monate vor Ablauf einer Karenz nach dem MSchG oder dem VKG oder
-- 4. während einer Teilzeitbeschäftigung nach dem MSchG oder nach dem VKG
+- 4. während einer Teilzeitbeschäftigung nach dem MSchG oder nach dem VKG oder einer Herabsetzung gemäß § 50b Abs. 1 bis 5 BDG 1979 in Verbindung mit § 20 Abs. 1 und 2
 das Dienstverhältnis kündigt.
-(3a) Aus dem Anlaß seiner Eheschließung kann nur einer der beiden Ehegatten und auch das nur einmal die Abfertigung in Anspruch nehmen. Die Abfertigung nach Abs. 3 Z 2 bis 4 kann für ein und dasselbe Kind nur einmal in Anspruch genommen werden. Stehen beide Ehepartner oder beide Elternteile (Adoptivelternteile, Pflegeelternteile) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft und hätten beide Anspruch auf Abfertigung aus Anlaß derselben Eheschließung oder wegen desselben Kindes, so geht der früher entstandene Anspruch dem später entstandenen vor. Bei gleichzeitigem Entstehen der Ansprüche geht im Falle des Abs. 3 Z 1 der Anspruch des älteren Ehegatten, in den Fällen des Abs. 3 Z 2 bis 4 der Anspruch der Mutter (Adoptivmutter, Pflegemutter) vor. Der Anspruch nach Abs. 3 gebührt nicht, wenn im Zeitpunkt des Ausscheidens ein weiteres Dienstverhältnis zu einer inländischen Gebietskörperschaft besteht.
+(3a) Aus dem Anlaß seiner Eheschließung kann nur einer der beiden Ehegatten – und auch das nur einmal – die Abfertigung in Anspruch nehmen. Die Abfertigung nach Abs. 3 Z 2 bis 4 kann für ein und dasselbe Kind nur einmal in Anspruch genommen werden. Stehen beide Ehepartner oder beide Elternteile (Adoptivelternteile, Pflegeelternteile) in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft und hätten beide Anspruch auf Abfertigung aus Anlaß derselben Eheschließung oder wegen desselben Kindes, so geht der früher entstandene Anspruch dem später entstandenen vor. Bei gleichzeitigem Entstehen der Ansprüche geht im Falle des Abs. 3 Z 1 der Anspruch des älteren Ehegatten, in den Fällen des Abs. 3 Z 2 bis 4 der Anspruch der Mutter (Adoptivmutter, Pflegemutter) vor. Der Anspruch nach Abs. 3 gebührt nicht, wenn im Zeitpunkt des Ausscheidens ein weiteres Dienstverhältnis zu einer inländischen Gebietskörperschaft besteht.
 (3b) Abweichend von Abs. 2 gebührt eine Abfertigung einem Vertragsbediensteten auch dann, wenn das Dienstverhältnis
 - 1. mindestens zehn Jahre ununterbrochen gedauert hat und bei Männern nach der Vollendung des 65. Lebensjahres, bei Frauen nach der Vollendung des 60. Lebensjahres oder
 - 2. wegen Inanspruchnahme einer Pension aus einer gesetzlichen Pensionsversicherung
@@ -3877,14 +3881,14 @@ bei der Anwendung des § 15 als Vertragsbedienstete, die eine Hochschulbildung g
 | l 3 | 1 035,6 |
 
 ## § 90p
-<!-- {"label":"§ 90p","id":"NOR40241316","since":"2022-01-01","amended_by":"BGBl. I Nr. 224/2021"} -->
+<!-- {"label":"§ 90p","id":"NOR40249754","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Dienstzulagen und Erzieherzulage der Vertragslehrer des Entlohnungsschemas II L**
 § 90p. (1) Den nachstehend angeführten Gruppen von Vertragslehrern der Entlohnungsgruppe l 3 des Entlohnungsschemas II L gebührt für jede Jahreswochenstunde eine Dienstzulage:
 - 1. Fremdsprachlehrern an Mittelschulen und Polytechnischen Schulen,
 - 2. Musiklehrern an mittleren und höheren Schulen sowie an den Akademien mit der Lehrbefähigungsprüfung (Staatsprüfung) aus Gesang,
 - 3. Lehrern für Werkerziehung an Mittelschulen, Sonderschulen oder Polytechnischen Schulen mit der Befähigung zum Unterricht in Werkerziehung (für Mädchen) und Hauswirtschaft an Hauptschulen,
-- 4. Lehrerinnen für Werkerziehung (für Mädchen) oder für Hauswirtschaft an mittleren und höheren Schulen (einschließlich der Übungsschulen) mit der Befähigung zum Unterricht in Werkerziehung (für Mädchen) und Hauswirtschaft an Hauptschulen.
+- 4. Lehrerinnen für Werkerziehung (für Mädchen) oder für Hauswirtschaft an mittleren und höheren Schulen (einschließlich der Praxisschulen) mit der Befähigung zum Unterricht in Werkerziehung (für Mädchen) und Hauswirtschaft an Hauptschulen.
 (2) Vertragslehrern des Entlohnungsschemas II L, die auf den in Abs. 1 Z 3 und 4 angeführten Arbeitsplätzen verwendet werden und die auch die dort angeführte Befähigung aufweisen, gebührt eine Dienstzulage auch dann, wenn sie der Entlohnungsgruppe l 2b 1 angehören. Die Dienstzulage beträgt für jede Jahreswochenstunde
 in der Entlohnungsgruppe l 3 ..................... 71,5 €,
 in der Entlohnungsgruppe l 2b 1 .................. 21,8 €.
@@ -4318,7 +4322,7 @@ ist mit Zustimmung der Bundesministerin oder des Bundesministers für Kunst, Kul
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40249871","since":"2022-09-01","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 100","id":"NOR40250045","since":"2022-12-30","amended_by":"BGBl. I Nr. 206/2022"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 100. (1) Es treten in Kraft:
