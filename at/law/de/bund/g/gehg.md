@@ -506,11 +506,11 @@ gebühren dem Beamten abweichend vom § 15 Abs. 2 bis 5 keine pauschalierten Neb
 **Überstundenvergütung**
 § 16. (1) Dem Beamten gebührt für Überstunden,
 - 1. die nicht in Freizeit oder
-- 2. die gemäß § 49 Abs. 4 Z 3 oder Abs. 5 Z 3 BDG 1979 im Verhältnis 1 : 1 in Freizeit
+- 2. die gemäß § 49 Abs. 4 Z 3 BDG 1979 im Verhältnis 1 : 1 in Freizeit
 ausgeglichen werden, eine Überstundenvergütung.
 (2) Die Überstundenvergütung umfasst
-- 1. im Fall des § 49 Abs. 4 Z 2 oder Abs. 5 Z 2 BDG 1979 die Grundvergütung und den Überstundenzuschlag,
-- 2. im Fall des § 49 Abs. 4 Z 3 oder Abs. 5 Z 3 BDG 1979 den Überstundenzuschlag.
+- 1. im Fall des § 49 Abs. 4 Z 2 BDG 1979 die Grundvergütung und den Überstundenzuschlag,
+- 2. im Fall des § 49 Abs. 4 Z 3 BDG 1979 den Überstundenzuschlag.
 (3) Die Grundvergütung für die Überstunde ist durch die Teilung des die Bemessungsgrundlage bildenden Betrages durch die 4,33fache Anzahl der für den Beamten gemäß § 48 Abs. 2 BDG 1979 geltenden Wochenstundenzahl zu ermitteln. Die Bemessungsgrundlage besteht aus dem Gehalt zuzüglich einer allfälligen im § 15 Abs. 3 angeführten Zulage des Beamten.
 (4) Der Überstundenzuschlag beträgt
 - 1. außerhalb der Nachtzeit 50%,
@@ -519,8 +519,7 @@ der Grundvergütung.
 (5) Die Überstundenvergütung gebührt bereits vor Ablauf der im § 49 Abs. 8 BDG 1979 angeführten Frist, wenn feststeht, daß ein Freizeitausgleich bis zum Ablauf dieser Frist nicht möglich sein wird.
 (6) Abrechnungszeitraum für die Überstundenvergütung ist das Kalendervierteljahr. Die im Kalendervierteljahr geleisteten Überstunden sind zusammenzuzählen. Für Bruchteile von Überstunden gemäß § 49 Abs. 4 Z 2 und 3 BDG 1979, die sich dabei ergeben, gebührt dem Beamten der verhältnismäßige Teil der Überstundenvergütung.
 (7) Die Teilnahme an Empfängen und gesellschaftlichen Veranstaltungen begründet, auch wenn sie dienstlich notwendig ist, weder einen Anspruch auf Freizeitausgleich noch einen Anspruch auf Überstundenvergütung.
-(8) Wären zusätzliche Dienstleistungen nach § 23 Abs. 10 MSchG, nach § 10 Abs. 12 VKG oder nach § 50c Abs. 3 BDG 1979, mit denen die regelmäßige Wochendienstzeit nach § 48 Abs. 2 oder 6 BDG 1979 überschritten wird, mit verschieden hohen Überstundenzuschlägen abzugelten, so sind zunächst jene Dienstleistungen abzugelten, für die die höheren Überstundenzuschläge gebühren.
-(9) Der Zuschlag nach Abs. 4 Z 2 gebührt nicht, wenn bei gleitender Dienstzeit die Wochendienstzeit innerhalb des Kalendervierteljahres im Durchschnitt nicht überschritten wird.
+(Anm.: Abs. 8 und 9 aufgehoben durch Art. 2 Z 3, BGBl. I Nr. 205/2022)
 
 ## § 16a
 <!-- {"label":"§ 16a","id":"NOR40230202","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
