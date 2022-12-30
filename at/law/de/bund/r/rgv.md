@@ -798,7 +798,7 @@ verbunden sind, haben Lehrer abweichend von den Bestimmungen dieses Bundesgesetz
 § 76. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40229448","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 77","id":"NOR40249292","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 77. (1) § 21 Abs. 1 und § 25c Abs. 4 in der Fassung des Bundesgesetzes BGBl. Nr. 256/1993 treten mit 1. Juli 1993 in Kraft.
@@ -882,6 +882,7 @@ Mit Ablauf des 31. Juli 1999 tritt § 62 samt Überschrift in der bis zu diesem 
 (42) In der Fassung der Dienstrechts-Novelle 2020, BGBl. I Nr. 153/2020, treten in Kraft:
 - 1. die Überschrift zu § 68 und § 68 Abs. 1 in der Fassung des Art. 11 Z 3 mit 1. Jänner 2020,
 - 2. § 2 Abs. 5, § 20 Abs. 4, § 21 Abs. 1, § 25c Abs. 4, § 40, § 45 Abs. 1, § 49a Abs. 1, § 67 Abs. 2 und § 68 Abs. 1 in der Fassung des Art. 11 Z 1 mit 29. Jänner 2020.
+(43) § 2a samt Überschrift, § 6 Abs. 1, § 7 Abs. 2, 2a und 5 sowie § 10 Abs. 1, 2 und 2a in der Fassung der 2. Dienstrechts-Novelle 2022, BGBl. I Nr. 205/2022, treten mit 1. Jänner 2023 in Kraft. Auf Reisebewegungen auf Grund vor dem 1. Jänner 2023 erteilter Dienstaufträge und Bestätigungen gemäß § 10 Abs. 2 ist § 10 in der bis zum 31. Dezember 2022 geltenden Fassung weiterhin anzuwenden.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12107159","since":"1993-04-21","amended_by":"BGBl. Nr. 256/1993"} -->
