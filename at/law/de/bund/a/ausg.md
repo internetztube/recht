@@ -1040,10 +1040,10 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
 (3) Ressorts im Sinne dieses Bundesgesetzes sind die Zentralstellen mit den ihnen nachgeordneten Dienststellen.
 
 ## § 88a
-<!-- {"label":"§ 88a","id":"NOR40229855","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 88a","id":"NOR40249274","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Datenverarbeitung und Datenaufbewahrung**
-§ 88a. (1) Hinsichtlich des Bewerbungsmanagements und der Jobbörse (standardisierten IKT-Lösungen und IT-Verfahren im Sinne von § 280b Abs. 2 BDG 1979) sind die Leiterinnen und Leiter der Zentralstellen jeweils für den Wirkungsbereich ihres Ressorts zusammen mit der Bundeskanzlerin oder dem Bundeskanzler und der Bundesministerin oder der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport gemeinsam Verantwortliche gemäß Art. 4 Z 7 in Verbindung mit Art. 26 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (im Folgenden: DSGVO), ABl. Nr. L 119 vom 04.05.2016, S. 1, in der Fassung der Berichtigung ABl. Nr. L 127 vom 23.05.2018 S. 2. Die Verantwortlichkeit der Bundesministerin oder der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport besteht für das Bewerbungsmanagement und die Jobbörse im Zusammenhang mit der Rollenverwaltung, Bezug habenden Mitwirkungsbefugnissen gemäß § 280 Abs. 5 BDG 1979, der Unterstützung bei der Erfüllung der Informations- und Auskunftspflicht und der fachlich-inhaltlichen Neu- und Weiterentwicklung.
+§ 88a. (1) Hinsichtlich des Bewerbungsmanagements und der Jobbörse (standardisierten IKT-Lösungen und IT-Verfahren im Sinne von § 280b Abs. 2 BDG 1979) sind die Leiterinnen und Leiter der Zentralstellen jeweils für den Wirkungsbereich ihres Ressorts zusammen mit der Bundeskanzlerin oder dem Bundeskanzler und der Bundesministerin oder der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport gemeinsam Verantwortliche gemäß Art. 4 Z 7 in Verbindung mit Art. 26 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung) (im Folgenden: DSGVO), ABl. Nr. L 119 vom 04.05.2016, S. 1, in der Fassung der Berichtigung ABl. Nr. L 74 vom 04.03.2021 S. 35. Die Verantwortlichkeit der Bundesministerin oder der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport besteht für das Bewerbungsmanagement und die Jobbörse im Zusammenhang mit der Rollenverwaltung, Bezug habenden Mitwirkungsbefugnissen gemäß § 280 Abs. 5 BDG 1979, der Unterstützung bei der Erfüllung der Informations- und Auskunftspflicht und der fachlich-inhaltlichen Neu- und Weiterentwicklung.
 (2) Im Sinne von § 280a Abs. 7 4. und 5. Satz BDG 1979 gilt unmittelbar kraft Gesetzes die Frist von drei Jahren und drei Monaten als Aufbewahrungspflicht für die im Bewerbungsmanagement und der Jobbörse verarbeiteten Daten. § 280a Abs. 6 1. Satz BDG 1979 findet in diesem Fall keine Anwendung.
 (3) Abweichend von § 280a BDG 1979 sind Testdaten von Bewerberinnen und Bewerbern, die von einem Testanbieter (Auftragsverarbeiter) gemäß einer im Hinblick auf § 41 mit dem Bundesministerium für Kunst, Kultur, öffentlichen Dienst und Sport geschlossenen Rahmenvereinbarung verarbeitet werden, 92 Tage sowie damit zusammenhängende Protokolldaten ein Jahr aufzubewahren. Die gemäß § 44 Abs. 4 festgestellte Punktezahl ist gemäß der in Abs. 2 genannten Frist vom Verantwortlichen zu dokumentieren. Eine darüber hinaus gehende Pflicht zur Datenaufbewahrung der Verantwortlichen besteht nicht.
 
@@ -1054,7 +1054,7 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
 § 89. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese Bundesgesetze in der jeweils geltenden Fassung anzuwenden.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40235999","since":"2021-07-27","amended_by":"BGBl. I Nr. 136/2021"} -->
+<!-- {"label":"§ 90","id":"NOR40249275","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Inkrafttreten**
 § 90. (Anm.: Abs. 1 durch Art. 2 § 2 Abs. 2 Z 28, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
@@ -1134,6 +1134,7 @@ den dort bestehenden Organen der Vertretung der Dienstnehmer und Dienstnehmerinn
 - 3. § 8 Z 3 und 4, § 34 Abs. 2 und 3 sowie § 88a Abs. 1 in der Fassung des Art. 18 Z 12 mit dem der Kundmachung folgenden Tag.
 (16) § 5 Abs. 2 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (17) § 5 Abs. 4, § 20 samt Überschrift und § 23 Abs. 1 in der Fassung der Dienstrechts-Novelle 2021, BGBl. I Nr. 136/2021, treten mit 1. September 2021 in Kraft.
+(18) § 88a Abs. 1 in der Fassung der 2. Dienstrechts-Novelle 2022, BGBl. I Nr. 205/2022, tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR12105113","since":"1991-07-11","amended_by":"BGBl. Nr. 366/1991"} -->

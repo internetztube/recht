@@ -46,7 +46,7 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 (14) § 20c VBG ist auf Landesvertragslehrpersonen mit der Maßgabe anzuwenden, dass während der Wiedereingliederungsteilzeit die regelmäßige Wochendienstzeit 30vH der Lehrverpflichtung nicht unterschreiten darf, wobei eine Werteinheit 1,2 Wochenstunden entspricht. Im Anwendungsbereich des § 8 Abs. 8 steht hinsichtlich der Heranziehung einer Landesvertragslehrperson zur anteiligen Supplierverpflichtung (gemäß § 23 Abs. 4) § 20c Abs. 3 VBG nicht entgegen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40246371","since":"2022-09-01","amended_by":"BGBl. I Nr. 137/2022"} -->
+<!-- {"label":"§ 3","id":"NOR40249782","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Zuordnung**
 § 3. (1) Für Vertragsbedienstete im Pädagogischen Dienst (Landesvertragslehrpersonen) ist die Entlohnungsgruppe pd vorgesehen.
@@ -56,10 +56,10 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 (2a) Bei einer Verwendung im Unterrichtsgegenstand Religion kann die dem Unterrichtsgegenstand entsprechende Lehrbefähigung gemäß Abs. 2 Z 1 und 2 auch durch den Erwerb eines Bachelor- und Mastergrades gemäß § 87 Abs. 1 UG nach Abschluss eines polyvalenten Masterstudiums, das für pädagogische und außerpädagogische theologische Berufsfelder qualifiziert, im Ausmaß von mindestens 300 ECTS-Anrechnungspunkten nachgewiesen werden.
 (2b) Bei einer Verwendung in den Unterrichtsgegenständen der Berufsbildung ist die den Unterrichtsgegenständen entsprechende Lehrbefähigung nachzuweisen durch
 - 1. den Erwerb eines Bachelorgrades nach Abschluss eines Lehramtsstudiums im Ausmaß von mindestens 240 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 HG und
-- 2. eine vor oder nach dem Erwerb des Bachelorgrades zurückzulegende dreijährige Berufspraxis.
+- 2. eine vor oder nach dem Erwerb des Bachelorgrades zurückzulegende dreijährige fachlich geeignete Berufspraxis.
 (3) Die Zuordnungsvoraussetzungen zur Entlohnungsgruppe pd werden ausgenommen für Verwendungen an Volks- und Sonderschulen auch erfüllt durch
 - 1. eine der Verwendung entsprechende abgeschlossene Hochschulbildung gemäß Z 1.12 der Anlage 1 bzw. § 235 BDG 1979,
-- 2. eine nach dem Erwerb des Mastergrades bzw. Diplomgrades zurückzulegende dreijährige facheinschlägige Berufspraxis sowie
+- 2. eine nach dem Erwerb des Mastergrades bzw. Diplomgrades zurückzulegende dreijährige fachlich geeignete Berufspraxis sowie
 - 3. die Absolvierung einer ergänzenden pädagogisch-didaktischen Ausbildung im Ausmaß von 60 ECTS-Anrechnungspunkten; dieses Erfordernis entfällt, wenn die der Verwendung entsprechende abgeschlossene Hochschulbildung durch den Abschluss eines polyvalenten Diplom- oder Masterstudiums, das für pädagogische und außerpädagogische Berufsfelder qualifiziert, im Ausmaß von mindestens 270 ECTS-Anrechnungspunkten erworben worden ist.
 (3a) Im Zuge der Ergänzung des Lehrpersonals, solange nicht ausreichend Personen zur Verfügung stehen, die die gemäß Abs. 2 bis 3 für die Verwendung vorgesehenen Zuordnungserfordernisse erfüllen, werden ausgenommen für Verwendungen an Volks- und Sonderschulen, die Zuordnungsvoraussetzungen zur Entlohnungsgruppe pd weiters erfüllt durch
 - 1. eine für die vorgesehene unterrichtliche Verwendung fachlich geeignete abgeschlossene Hochschulbildung gemäß Z 1.12 oder Z 1.12a der Anlage 1 bzw. § 235 BDG 1979,
@@ -124,7 +124,7 @@ Hat eine Bewerberin oder ein Bewerber diese Lehrveranstaltungen noch nicht besuc
 (3) § 4 Abs. 4 VBG ist nicht anzuwenden. Übersteigt die Dauer eines oder mehrerer mit einer Landesvertragslehrperson eingegangenen befristeten Dienstverhältnisse fünf Jahre, gilt das zuletzt eingegangene Dienstverhältnis ab diesem Zeitpunkt als unbefristetes Dienstverhältnis.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40246373","since":"2022-09-01","amended_by":"BGBl. I Nr. 137/2022"} -->
+<!-- {"label":"§ 5","id":"NOR40250480","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Induktionsphase**
 § 5. (1) Die Induktionsphase dient der berufsbegleitenden Einführung in das Lehramt. Die Landesvertragslehrperson in der Induktionsphase ist durch eine Mentorin oder einen Mentor zu begleiten.
@@ -138,7 +138,9 @@ Hat eine Bewerberin oder ein Bewerber diese Lehrveranstaltungen noch nicht besuc
 (9) Ist die Mentorin oder der Mentor mehr als einen Monat vom Dienst abwesend, kann an ihrer oder seiner Stelle für die Dauer dieser Abwesenheit eine andere Lehrperson als Mentorin oder als Mentor eingeteilt werden.
 (10) Die Landesvertragslehrperson in der Induktionsphase hat mit der Mentorin oder dem Mentor (den Mentorinnen oder den Mentoren) zusammenzuarbeiten und ihre Tätigkeit den Vorgaben entsprechend auszurichten. Sie hat den Unterricht anderer Lehrpersonen nach Möglichkeit zu beobachten. Ferner hat die Landesvertragslehrperson in der Induktionsphase an den Vernetzungs- und Beratungsveranstaltungen gemäß § 6 Abs. 4 und gegebenenfalls an einem durch die Pädagogischen Hochschulen angebotenen Coaching teilzunehmen. Der Landesvertragslehrperson in der Induktionsphase ist für die Erfüllung dieser Aufgaben eine Wochenstunde der weiteren zwei zu erbringenden Wochenstunden (§ 8 Abs. 3 dritter Satz) anzurechnen.
 (11) Landesvertragslehrpersonen in der Induktionsphase, die über eine Lehramtsausbildung verfügen, sind im Rahmen ihrer Lehrbefähigung zu verwenden. Weiters sind sie nicht für die Wahrnehmung der Funktion einer Klassenvorständin oder eines Klassenvorstandes sowie zu dauernden Mehrdienstleistungen heranzuziehen. Die Heranziehung zur Klassenlehrerin oder zum Klassenlehrer an einer Volksschule oder an einer Sonderschule ist jedoch zulässig.
-(12) Auf Landesvertragslehrpersonen, die als Bundes- oder als Landesvertragslehrpersonen die Induktionsphase erfolgreich abgeschlossen haben oder die eine mindestens einjährige Lehrpraxis im Ausmaß einer Vollbeschäftigung oder einer Teilbeschäftigung von mindestens 25% an einer Schule oder mehreren Schulen, deren Schulart im Schulorganisationsgesetz – SchOG, BGBl. Nr. 242/1962, im Bundessportakademiengesetz, BGBl. Nr. 140/1974, oder im Land- und forstwirtschaftlichen Bundesschulgesetz, BGBl. Nr. 175/1966, geregelt ist, oder einer vergleichbaren Schule in einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, der Türkischen Republik oder der Schweizerischen Eidgenossenschaft aufweisen, sind die Bestimmungen über die Induktionsphase nicht anzuwenden.
+(12) Auf Landesvertragslehrpersonen, die als Bundes- oder als Landesvertragslehrpersonen die Induktionsphase erfolgreich abgeschlossen haben oder die die Voraussetzungen für die Zuordnung in die Entlohnungsgruppe pd gemäß § 3 Abs. 7 in Verbindung mit Artikel I Abs. 14a der Anlage zum LDG 1984 erfüllen (Anm. 1) oder die eine mindestens einjährige Lehrpraxis im Ausmaß einer Vollbeschäftigung oder einer Teilbeschäftigung von mindestens 25% an einer Schule oder mehreren Schulen, deren Schulart im Schulorganisationsgesetz – SchOG, BGBl. Nr. 242/1962, im Bundessportakademiengesetz, BGBl. Nr. 140/1974, oder im Land- und forstwirtschaftlichen Bundesschulgesetz, BGBl. Nr. 175/1966, geregelt ist, oder einer vergleichbaren Schule in einem Vertragsstaat des Abkommens über den Europäischen Wirtschaftsraum, der Türkischen Republik oder der Schweizerischen Eidgenossenschaft aufweisen, sind die Bestimmungen über die Induktionsphase nicht anzuwenden.
+(__________________
+Anm. 1: Art. 7 Z 5 der Novelle BGBl. I Nr. 205/2022 lautet: „In § 5 Abs 12 wird nach der Wortfolge „die als Bundes- oder als Landesvertragslehrpersonen die Induktionsphase abgeschlossen haben“ die Wortfolge „oder die die Voraussetzungen für die Zuordnung in die Entlohnungsgruppe pd gemäß § 3 Abs. 7 in Verbindung mit Artikel I Abs. 14a der Anlage zum LDG 1984 erfüllen“ eingefügt.“. Richtig wäre: „In § 5 Abs. 12 wird nach der Wortfolge „die als Bundes- oder als Landesvertragslehrpersonen die Induktionsphase erfolgreich abgeschlossen haben“ die Wortfolge „oder die die Voraussetzungen für die Zuordnung in die Entlohnungsgruppe pd gemäß § 3 Abs. 7 in Verbindung mit Artikel I Abs. 14a der Anlage zum LDG 1984 erfüllen“ eingefügt.“.)
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40246374","since":"2022-09-01","amended_by":"BGBl. I Nr. 137/2022"} -->
@@ -293,7 +295,7 @@ an Dienstleistung entfallen.
 (4) Wird eine Landesvertragslehrperson im Sinne dieses Abschnittes mit der Schulleitung (Abs. 1 zweiter Satz) betraut, sind auf sie § 8 Abs. 17 und gegebenenfalls § 19 Abs. 10 anzuwenden. Wird eine Lehrperson im Sinne des § 2 Z 4 GehG mit der Schulleitung (Abs. 1 zweiter Satz) betraut, sind auf sie §§ 51 und 52 LDG 1984 sowie § 106 Abs. 2 Z 9 LDG 1984 anzuwenden. Wird eine Landesvertragslehrperson im Sinne des § 26 Abs. 1a mit der Schulleitung (Abs. 1 zweiter Satz) betraut, sind auf sie § 106 Abs. 1 Z 1 LDG 1984 in Verbindung mit § 59 GehG und § 26 Abs. 2 lit. p anzuwenden.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR40197225","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 14a","id":"NOR40249787","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Schulcluster und Schulcluster-Leitung**
 § 14a. (1) Mit dem Zeitpunkt der Errichtung des Schulclusters (§ 26c LDG 1984) endet an den Schulen im Schulcluster die Funktionen Schulleitung und die Funktionen gemäß § 17; diese Funktionen sind nicht nachzubesetzen; § 26b Abs. 7 und 8 LDG 1984 ist sinngemäß anzuwenden. Weiters enden Betrauungen mit solchen Funktionen und Betrauungen gemäß § 14 Abs. 1 zweiter Satz. Für das erste Schuljahr ab dem Zeitpunkt der Errichtung des Schulclusters ist jeweils die bisherige Landesvertragslehrperson in der Funktion Schulleitung mit der Funktion Bereichsleitung betraut. Für die Schule, an welcher die Schulcluster-Leitung eingerichtet ist, ist keine Bereichsleitung vorzusehen.
@@ -304,7 +306,7 @@ an Dienstleistung entfallen.
 (6) Die Landesvertragslehrperson in der Funktion Schulcluster-Leitung führt die Verwendungsbezeichnung „Schulcluster-Leiterin“ oder „Schulcluster-Leiter“.
 (7) Die Bereichsleitung beinhaltet die im § 55d des Schulunterrichtsgesetzes – SchUG, BGBl. Nr. 476/1986, umschriebenen Aufgaben; bei den Aufgaben gemäß § 55d Z 3 SchUG kommt ihr Vorgesetztenfunktion gegenüber den Landesvertragslehrpersonen an der Schule zu. Die Schulcluster-Leitung hat im Rahmen der Lehrfächerverteilung die Zuweisungen gemäß § 26c Abs. 7 und 8 vorzunehmen.
 (8) Landesvertragslehrpersonen im Anwendungsbereich des § 8 Abs. 22 haben die Schulcluster-Leitung in ihrem gesamten Aufgabenbereich zu unterstützen, soweit die Einrechnung gemäß § 8 Abs. 22 das Ausmaß der Einrechnung aus anderen Funktionen übersteigt.
-(9) Die Unterrichtsverpflichtung der Schulcluster-Leitung vermindert sich nach Maßgabe der Zuweisung gemäß § 26c Abs. 8 Z 1 LDG 1984.
+(9) Die Unterrichtsverpflichtung der Schulcluster-Leitung vermindert sich nach Maßgabe der Zuweisung gemäß § 26c Abs. 8 Z 1 LDG 1984, wobei als Unterrichtsverpflichtung der Schulleitung eine zwanzigstündige Unterrichtsverpflichtung gilt.
 (10) Dienststelle ist der Schulcluster. Im reisegebührenrechtlichen Sinn gilt jedoch jene Schule als Dienststelle, an der die Landesvertragslehrperson überwiegend verwendet wird. Bei gleicher Verwendung an zwei oder mehreren Standorten entscheidet die Schulcluster-Leitung.
 (11) Bei einem aus Pflicht- und Bundesschulen bestehenden Schulcluster ist § 26f LDG 1984 sinngemäß anzuwenden.
 
@@ -320,7 +322,7 @@ an Dienstleistung entfallen.
 (Anm.: Abs. 6 mit Ablauf des 30.06.2021 außer Kraft getreten)
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40197217","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 16","id":"NOR40249788","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Pflichten und Rechte der Schulleitung**
 § 16. (1) Der Schulleiterin oder dem Schulleiter obliegt die Leitung der Schule (Schulmanagement) in pädagogischer Hinsicht, in rechtlich-organisatorisch-administrativer Hinsicht, in personeller und in wirtschaftlicher Hinsicht sowie die Vertretung der Schule nach außen. Die Landesvertragslehrperson in der Funktion Schulleitung hat alle ihr aus dem Schul- und Dienstrecht zukommenden Aufgaben und die sonstigen sich aus der Leitungsfunktion ergebenden Aufgaben umsichtig und sorgfältig wahrzunehmen.
@@ -330,6 +332,7 @@ an Dienstleistung entfallen.
 (5) Die Landesvertragslehrperson in der Funktion Schulleitung hat bezüglich der an der Schule zu besetzenden Stellen das Recht, zu den Bewerbungen Stellung zu nehmen und der Personalstelle Vorschläge zu übermitteln.
 (6) Die Schulleitung (Schulcluster-Leitung) hat mit jeder Lehrperson regelmäßig einzeln oder in Kleingruppen Gespräche zur Planung der individuellen Fort- und Weiterbildung für die kommenden drei Schuljahre zu führen. Die Ergebnisse dieser Gespräche sind schriftlich zusammenzufassen und von der Schulleitung (Schulcluster-Leitung) sowie der Lehrperson zu unterfertigen. Eine Ausfertigung dieser Zusammenfassung verbleibt bei der Lehrperson.
 (7) Die Führung der Fort- und Weiterbildungsplanungsgespräche darf einer Berufsschulleitung-Stellvertretung ganz oder zum Teil übertragen werden. Eine Ausfertigung der Zusammenfassungen ist der Schulleitung (Schulcluster-Leitung) zu übermitteln.
+(8) Im Zuge der Planung der individuellen Fort- und Weiterbildungen hat die Schulleitung (Schulcluster-Leitung) bei Landesvertragslehrpersonen eine Beurteilung der digitalen Kompetenzen vorzunehmen und gegebenenfalls die Absolvierung entsprechender einschlägiger Fortbildungen anzuordnen.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40159346","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
@@ -350,7 +353,7 @@ an Dienstleistung entfallen.
 (3) Soweit für den Bereich der Berufsschulen eine Stellvertretung für die Leiterin oder den Leiter bestellt ist, übt diese oder dieser die teilweise Vertretung gemäß Abs. 1 aus. Sofern durch die Maßnahme die Stellvertreterin oder der Stellvertreter mehr als eine volle Freistellung aufweisen würde, ist für die aus Anlass der Vertretung anfallenden zusätzlichen Abzugsstunden eine Landesvertragslehrperson mit der zusätzlichen Unterstützung zu betrauen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40246378","since":"2022-09-01","amended_by":"BGBl. I Nr. 137/2022"} -->
+<!-- {"label":"§ 18","id":"NOR40249789","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Entgelt**
 § 18. (1) Das Monatsentgelt für vollbeschäftigte Vertragsbedienstete im Pädagogischen Dienst beträgt:
@@ -365,7 +368,9 @@ an Dienstleistung entfallen.
 (1a) Einer Landesvertragslehrperson, der eine Freistellung gemäß § 8 Abs. 6a gewährt wird, gebührt für das Schuljahr das Entgelt, das jeweils gemessen nach der Anzahl der Öffnungstage der Schule dem Durchschnitt der während der Dienstleistungszeit der Schule zu erbringenden Unterrichtsverpflichtung und dem Entfall der Dienstleistung während der Freistellung entspricht. § 20b Abs. 1 bis 3 VBG sind sinngemäß anzuwenden.
 (2) Bei der Anwendung des § 15 VBG gelten
 - 1. Vertragsbedienstete im Pädagogischen Dienst, die einen Bachelor of Education im Ausmaß von 180 oder 240 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 erworben haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12a der Anlage 1 zum BDG 1979 aufweisen,
-- 2. Vertragsbedienstete im Pädagogischen Dienst, die ein Masterstudium gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 abgeschlossen haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12 der Anlage 1 zum BDG 1979 aufweisen.
+- 2. Vertragsbedienstete im Pädagogischen Dienst, die ein Masterstudium gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 abgeschlossen haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12 der Anlage 1 zum BDG 1979 aufweisen,
+- 3. Vertragsbedienstete im Pädagogischen Dienst, die ein Diplom einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Pädagogischen, Berufspädagogischen, Land- und forstwirtschaftlichen berufspädagogischen oder Religionspädagogischen Akademie gemäß dem Akademien-Studiengesetz 1999 – AStG, BGBl. I Nr. 94/1999, erworben sowie einen Lehrgang zur hochschulischen Nachqualifizierung im Gesamtausmaß von 39 ECTSAnrechnungspunkten gemäß § 65a HG absolviert haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12a der Anlage 1 zum BDG 1979 aufweisen.
+(2a) Der Erwerb eines Bachelorgrades nach Abschluss eines Lehramtsstudiums im Ausmaß von 180 ECTSAnrechnungspunkten gemäß § 65 HG und die Absolvierung eines Erweiterungsstudiums für Absolventinnen und Absolventen sechssemestriger Lehramtsstudien gemäß § 38d HG oder § 82c HG in der bis 30. September 2019 geltenden Fassung gelten für die Anwendung des § 15 VBG in Verbindung mit § 38 VBG als Bachelorstudium mit zumindest 240 ECTSAnrechnungspunkten. Die Ermittlung der gemäß § 15 Abs. 4 VBG vom individuellen Vorbildungsausgleich umfassten angerechneten Vordienstzeiten erfolgt für das abgeschlossene Lehramt und für das abgeschlossene Erweiterungsstudium jeweils gesondert. Bei der Anwendung des § 15 Abs. 5 VBG sind die ersten 12 Monate (60 ECTSAnrechnungspunkte) des absolvierten Erweiterungsstudiums dem absolvierten Bachelorstudium zuzurechnen.
 (3) § 26 Abs. 3 VBG ist mit der Maßgabe anzuwenden, dass mit Wirkung für die Dauer der Zugehörigkeit zur Entlohnungsgruppe pd nach dieser Bestimmung Zeiten bis zum Höchstausmaß von zwölf Jahren berücksichtigt werden können. Durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers können berufliche Tätigkeiten, die wegen ihrer Nützlichkeit die inhaltlichen Erfordernisse des § 26 Abs. 3 VBG erfüllen, festgelegt werden.
 (4) Abweichend von den allgemeinen Bestimmungen über die Vorrückung betragen die für die Vorrückung in weitere Entlohnungsstufen erforderlichen Zeiträume in der Entlohnungsgruppe pd
 - 1. in die Entlohnungsstufe 2 drei Jahre und sechs Monate,
@@ -467,16 +472,14 @@ betraut sind, gebührt eine Dienstzulage. In den Fällen des § 14a Abs. 1 gebü
 (4) Auf die Vergütung ist § 15 Abs. 5 GehG sinngemäß mit der Maßgabe anzuwenden, dass an die Stelle der Monatsfrist ein Zeitraum von zwei Wochen tritt.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40241231","since":"2022-01-01","amended_by":"BGBl. I Nr. 224/2021"} -->
+<!-- {"label":"§ 23","id":"NOR40249796","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Vergütung für Mehrdienstleistung**
 § 23. (1) Überschreitet die Landesvertragslehrperson durch dauernde Unterrichtserteilung oder qualifizierte Betreuung von Lernzeiten gemäß § 8 Abs. 2 Z 1 das Ausmaß von 24 Wochenstunden gemäß § 8 Abs. 3, so gebührt ihr hiefür an Stelle der in § 22 Abs. 1 VBG in Verbindung mit den §§ 16 bis 18 GehG angeführten Nebengebühren eine besondere Vergütung. Aus Tätigkeiten gemäß § 8 Abs. 3 dritter Satz besteht weder Anspruch auf eine besondere Vergütung noch auf die in § 22 Abs. 1 VBG in Verbindung mit den §§ 16 bis 18 GehG angeführten Nebengebühren. Im Vertretungsfall ist die Lehrfächerverteilung entsprechend abzuändern, sobald feststeht, dass die Vertretungsdauer zwei Wochen übersteigen wird.
 (2) Die Vergütung beträgt für jede Unterrichts- oder Betreuungsstunde, mit der das Ausmaß von 24 Wochenstunden in der betreffenden Kalenderwoche (Montag bis Sonntag) überschritten wird, 1,3% des Monatsentgelts gemäß § 18; für die Bemessung sind Dienstzulagen, Vergütungen und Abgeltungen dem Monatsentgelt nicht zuzuzählen. Fällt die betreffende Kalenderwoche in zwei Kalendermonate und steht für diese Monate das Monatsentgelt in unterschiedlicher Höhe zu, sind die unterschiedlichen Bemessungsgrundlagen in dem Ausmaß anteilig heranzuziehen, der den Anteilen der auf die beiden Monate entfallenden Teile der Kalenderwoche entspricht.
 (3) Die Vergütung für dauernde Mehrdienstleistungen ist nach Maßgabe des § 61 Abs. 5 bis 7 GehG einzustellen.
 (4) Einer Landesvertragslehrperson, die außerhalb ihrer laut Diensteinteilung zu haltenden Unterrichtsstunden zur Vertretung einer vorübergehend an der Erfüllung ihrer lehramtlichen Pflichten gehinderten Lehrkraft herangezogen wird, gebührt für jede Vertretungsstunde, die im jeweiligen Unterrichtsjahr über 24 Vertretungsstunden hinausgeht, eine Vergütung von 40,5 €. Auf Landesvertragslehrpersonen in Teilbeschäftigung tritt an die Stelle von 24 Vertretungsstunden die ihrem Beschäftigungsausmaß entsprechende anteilige Zahl von Vertretungsstunden. Auf Landesvertragslehrpersonen an Berufsschulen gebührt die Vergütung bereits ab der ersten Vertretungsstunde pro Woche.
-(5) Auf Landesvertragslehrpersonen, deren Beschäftigungsausmaß herabgesetzt ist, die in Teilbeschäftigung stehen oder eine Teilzeitbeschäftigung nach dem Mutterschutzgesetz 1979 – MSchG, BGBl. Nr. 409/1980, oder nach dem Väter-Karenzgesetz – VKG, BGBl. Nr. 299/1990, in Anspruch nehmen, sind die Abs. 1 und 2 mit folgenden Abweichungen anzuwenden:
-- 1. Das dem Beschäftigungsausmaß entsprechende Unterrichtsausmaß der Landesvertragslehrperson gilt als Unterrichtsausmaß im Sinne des Abs. 1.
-- 2. Für Zeiten, mit denen die Landesvertragslehrperson lediglich das Ausmaß des herabgesetzten – und nicht des vollen – Unterrichtsausmaßes überschreitet, tritt an Stelle der im Abs. 2 angeführten Vergütung eine Vergütung von 1,2% des Monatsentgeltes gemäß § 18.
+(5) Auf Landesvertragslehrpersonen, deren Beschäftigungsausmaß herabgesetzt ist, die in Teilbeschäftigung stehen oder eine Teilzeitbeschäftigung nach dem Mutterschutzgesetz 1979 – MSchG, BGBl. Nr. 409/1980, oder nach dem Väter-Karenzgesetz – VKG, BGBl. Nr. 299/1990, in Anspruch nehmen, sind die Abs. 1 und 2 mit der Abweichung anzuwenden, dass das dem Beschäftigungsausmaß entsprechende Unterrichtsausmaß der Landesvertragslehrperson als Unterrichtsausmaß im Sinne des Abs. 1 gilt.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40241232","since":"2022-01-01","amended_by":"BGBl. I Nr. 224/2021"} -->
@@ -504,14 +507,14 @@ Die Vergütung gebührt in voller Höhe bei zehntägiger Ausübung der Leitung d
 (9) Abs. 1 bis 8 finden auch auf die im Rahmen der Sommerschule verwendeten Landesvertragslehrpersonen nach dem 3. Abschnitt Anwendung.
 
 ## § 24b
-<!-- {"label":"§ 24b","id":"NOR40246382","since":"2022-07-29","amended_by":"BGBl. I Nr. 137/2022"} -->
+<!-- {"label":"§ 24b","id":"NOR40249799","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Lehramtliche Verwendung von Studierenden oder Absolventinnen und Absolventen eines Lehramtsstudiums in der Sommerschule**
-§ 24b. (1) Studierende oder Absolventinnen und Absolventen eines Lehramtsstudiums dürfen im Rahmen eines vertraglichen Landeslehrpersonendienstverhältnisses aufgenommen werden. Als Beginn des Dienstverhältnisses ist der erste Schultag der Unterrichtstätigkeit in der Sommerschule und als Ende der letzte Werktag der Verwendung in der Sommerschule zu vereinbaren.
+§ 24b. (1) Studierende oder Absolventinnen und Absolventen eines Lehramtsstudiums sind im Rahmen eines vertraglichen Landeslehrpersonendienstverhältnisses zu verwenden. Als Beginn des Dienstverhältnisses ist der erste Schultag der Unterrichtstätigkeit in der Sommerschule und als Ende der letzte Werktag der Verwendung in der Sommerschule zu vereinbaren.
 (2) § 24a Abs. 2 ist anzuwenden.
 (3) Abweichend von § 3a hat die zuständige Personalstelle vor der Zuweisung der Studierenden oder der Absolventinnen und Absolventen zur Unterrichtserteilung in der Sommerschule die Anzahl an verfügbaren Verwendungen in geeigneter Weise bekanntzumachen. Bei der Auswahl durch die Bildungsdirektion sind § 3b Abs. 2 in Verbindung mit § 3 VBG anzuwenden.
 (4) Den Studierenden oder den Absolventinnen und Absolventen gebührt für die Verwendung in der Sommerschule je vereinbarte Wochenstunde eine Vergütung in Höhe von 30,0 €. Damit sind alle Ersatzleistungen und Sonderzahlungen abgegolten.
-(5) Auf Personen gemäß Abs. 1 sind, soweit § 24b nicht anderes bestimmt, § 4 Abs. 4 und 7, §§ 5 bis 7, § 8a, § 15, § 19, § 22, § 26, § 28b, §§ 29g bis 29j sowie § 30a VBG nicht anzuwenden.
+(5) Auf Personen gemäß Abs. 1 sind, soweit § 24b nicht anderes bestimmt, § 4 Abs. 4 und Abs. 7, § 5 Abs. 3, § 8a, § 15, § 19, § 22, § 26, § 28b, die §§ 29g bis 29j sowie § 30a VBG und die §§ 5 bis 7 nicht anzuwenden.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40246380","since":"2022-09-01","amended_by":"BGBl. I Nr. 137/2022"} -->
@@ -525,7 +528,7 @@ Die Vergütung gebührt in voller Höhe bei zehntägiger Ausübung der Leitung d
 Auf die Fünfjahresfrist ist § 32 Abs. 3 VBG sinngemäß anzuwenden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40249801","since":"2022-09-01","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 26","id":"NOR40249809","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **3. Abschnitt**
 **Übergangsbestimmungen**
@@ -606,7 +609,7 @@ gebührt für jeden Tag der Vertretung eine Vergütung in Höhe des verhältnism
 § 31. Auf Berufsschullehrpersonen, welche im Studienjahr 2017/18 die Ausbildung für das Bachelor-Studium „Lehramt an Berufsschulen“ im Rahmen des 180 ECTS-Lehramtsstudiums absolvieren, ist § 30 in der bis 31. August 2017 geltenden Fassung weiterhin anzuwenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40249810","since":"2022-09-01","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 32","id":"NOR40249812","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 § 32. (1) Dieses Bundesgesetz tritt am 1. September 1966 in Kraft.
 (2) Der Titel sowie § 1, § 2 Abs. 2 lit. d bis i und § 4 in der Fassung des Bundesgesetzes BGBl. Nr. 644/1994 treten mit 1. September 1994 in Kraft.
