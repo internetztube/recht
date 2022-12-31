@@ -46,7 +46,7 @@ language_status: "official"
 - 10. alle erforderlichen Maßnahmen zu ergreifen, damit die Öffentlichkeit ordnungsgemäß über die Bereitstellung eines Referenzwertes informiert wird, unter anderem durch die Richtigstellung vergangener Beiträge zum Referenzwert oder zu den Referenzwert-Werten, einschließlich der Verpflichtung des jeweiligen Administrators oder einer Person, die den Referenzwert veröffentlicht oder verbreitet hat, oder beiden, eine Berichtigung zu veröffentlichen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40239667","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
+<!-- {"label":"§ 4","id":"NOR40239670","since":"2022-12-31","amended_by":"BGBl. I Nr. 198/2021"} -->
 
 **Strafbestimmungen**
 § 4. (1) Wer ohne die nach Art. 34 der Verordnung (EU) 2016/1011 erforderliche Zulassung oder Registrierung als Administrator tätig ist, begeht eine Verwaltungsübertretung und ist von der FMA
@@ -61,7 +61,7 @@ in beiden Fällen bis zu dem Dreifachen des aus dem Verstoß erzielten Gewinns o
 - 5. gegen die Anforderungen in Bezug auf die Meldung von Verstößen gemäß Art. 14 der Verordnung (EU) 2016/1011,
 - 6. gegen den Verhaltenskodex gemäß Art. 15 der Verordnung (EU) 2016/1011,
 - 6a. gegen die Anforderungen in Bezug auf einen EU-Referenzwert für den klimabedingten Wandel oder einen Paris-abgestimmten EU-Referenzwert gemäß Art. 19a Abs. 1 und Art. 19c der Verordnung (EU) 2016/1011 verstößt,
-(Anm.: Z 6b tritt mit 31.12.2022 in Kraft)
+- 6b. gegen die Anforderungen in Bezug auf einen EU-Referenzwert für den klimabedingten Wandel gemäß Art. 19b der Verordnung (EU) 2016/1011 verstößt,
 - 7. gegen die Anforderungen in Bezug auf einen kritischen Referenzwert gemäß Art. 21 und 23 der Verordnung (EU) 2016/1011,
 - 8. gegen die Anforderungen in Bezug auf einen signifikanten Referenzwert gemäß Art. 24 und 25 der Verordnung (EU) 2016/1011,
 - 9. gegen die Anforderungen in Bezug auf einen nicht signifikanten Referenzwert gemäß Art. 26 der Verordnung (EU) 2016/1011,
@@ -91,7 +91,7 @@ verstößt, begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstra
 (3) Die nach Abs. 1 Z 2 verfallenen Vermögenswerte fließen dem Bund zu.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40239668","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
+<!-- {"label":"§ 6","id":"NOR40239671","since":"2022-12-31","amended_by":"BGBl. I Nr. 198/2021"} -->
 
 **Strafbestimmungen betreffend juristische Personen**
 § 6. (1) Die FMA kann Geldstrafen gegen juristische Personen verhängen, wenn natürliche Personen, die entweder allein oder als Teil eines Organs der juristischen Person gehandelt haben und eine Führungsposition innerhalb der juristischen Person aufgrund der Befugnis zur Vertretung der juristischen Person oder der Befugnis, Entscheidungen im Namen der juristischen Person zu treffen, oder eine Kontrollbefugnis innerhalb der juristischen Person innehaben,
@@ -103,7 +103,7 @@ verstößt, begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstra
 - 6. gegen den Verhaltenskodex gemäß Art. 15 der Verordnung (EU) 2016/1011,
 - 7. gegen die Anforderungen in Bezug auf die Unternehmensführung und Kontrolle gemäß Art. 16 der Verordnung (EU) 2016/1011,
 - 7a. gegen die Anforderungen in Bezug auf einen EU-Referenzwert für den klimabedingten Wandel oder einen Paris-abgestimmten EU-Referenzwert gemäß Art. 19a Abs. 1 und Art. 19c der Verordnung (EU) 2016/1011,
-(Anm.: Z 7b tritt mit 31.12.2022 in Kraft)
+- 7b. gegen die Anforderungen in Bezug auf einen EU-Referenzwert für den klimabedingten Wandel gemäß Art. 19b der Verordnung (EU) 2016/1011,
 - 8. gegen die Anforderungen in Bezug auf einen kritischen Referenzwert gemäß Art. 21 und 23 der Verordnung (EU) 2016/1011,
 - 9. gegen die Anforderungen in Bezug auf einen signifikanten Referenzwert gemäß Art. 24 und 25 der Verordnung (EU) 2016/1011,
 - 10. gegen die Anforderungen in Bezug auf einen nicht signifikanten Referenzwert gemäß Art. 26 der Verordnung (EU) 2016/1011,
