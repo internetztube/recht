@@ -1897,7 +1897,7 @@ Anm. 1: Art. 1 Z 79 der Strafvollzugsnovelle 2026, BGBl. I Nr. 91/2026 lautet: �
 (5) Die Untersuchung und Bestrafung der Verwaltungsübertretung steht der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, aber der Landespolizeidirektion zu.
 
 ## § 181
-<!-- {"label":"§ 181","id":"NOR40243573","since":"2022-04-15","amended_by":"BGBl. I Nr. 61/2022"} -->
+<!-- {"label":"§ 181","id":"NOR40250235","since":"2022-12-31","amended_by":"BGBl. I Nr. 223/2022"} -->
 
 **Siebenter Teil**
 **Schlußbestimmungen**
@@ -1932,6 +1932,7 @@ Anm. 1: Art. 1 Z 79 der Strafvollzugsnovelle 2026, BGBl. I Nr. 91/2026 lautet: �
 (29) Die §§ 9 Abs. 5, 10 Abs. 1, 13, 14 Abs. 1 und 3, 14a Abs. 1, Abs. 2 Z 2 und Abs. 3, 15a, 15b samt Überschrift, 15c Abs. 1 und 5, 16a Abs. 1 Z 2 und 3, 18a Abs. 3, 24 Abs. 3, 52 Abs. 2, 69 Abs. 1, 78 Abs. 1 und 2, 80 Abs. 2, 84 Abs. 1 und 3, 97, 99 Abs. 5a, 101 Abs. 2 und 3, 106 Abs. 3, 116 Abs. 1, 121 Abs. 5, 121b Abs. 4, 134 Abs. 1 und 6, 135 Abs. 2, 156b Abs. 2 und 3, 161, 179a Abs. 1 und 3 sowie 182 samt Überschrift in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 (30) § 144a und § 152 Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 159/2021 treten mit 1. Jänner 2022 in Kraft.
 (31) § 54 Abs. 2 und § 156b Abs. 3a und 3b in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2022 treten mit 1. Mai 2022 in Kraft.
+(32) Die §§ 3 Abs. 2, 5 Abs. 3 Z 3, 6 Abs. 1, 152 Abs. 2a, 157a bis 157k samt Überschriften, die Überschrift des § 158, § 158 Abs. 1 und 2, die §§ 161, 162 Abs. 2 und 3, die Überschrift des Dritten Abschnitts des Vierten Teils, die §§ 164 Abs. 1, 167a Abs. 1 und 3 sowie 178a Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 223/2022 treten mit 1. März 2023 in Kraft.
 
 ## § 181a
 <!-- {"label":"§ 181a","id":"NOR40156043","since":"2014-01-01","amended_by":"BGBl. I Nr. 190/2013"} -->
