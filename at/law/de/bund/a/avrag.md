@@ -369,7 +369,7 @@ begründet ist.
 § 18a. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen noch nicht geschlechtsneutral formuliert sind, gilt die gewählte Form für beide Geschlechter.
 
 ## § 18b
-<!-- {"label":"§ 18b","id":"NOR40247657","since":"2022-09-05","amended_by":"BGBl. I Nr. 162/2022"} -->
+<!-- {"label":"§ 18b","id":"NOR40250319","since":"2022-12-31","amended_by":"BGBl. I Nr. 230/2022"} -->
 
 **Bestimmungen in Zusammenhang mit COVID-19**
 § 18b. (1) Im Zeitraum zwischen dem 5. September 2022 und dem 31. Dezember 2022 hat der Arbeitnehmer Anspruch auf eine Sonderbetreuungszeit gegen Fortzahlung des Entgelts für die notwendige Betreuung von
@@ -381,11 +381,11 @@ Der Arbeitnehmer hat den Arbeitgeber unverzüglich über die Verkehrsbeschränku
 (1b) Eine zu Unrecht bezogene Vergütung ist zurückzuzahlen.
 (1c) Dienstfreistellungen von Arbeitnehmerinnen und Arbeitnehmern nach § 8 Abs. 3 AngG, § 1154b Abs. 5 Allgemeines bürgerliches Gesetzbuch, JGS 1811/946, § 8 Abs. 4 GAngG oder § 16 Abs. 1 Z 1 und 3, Abs. 2 und Abs. 4 UrlG für die Abs. 1 genannten Fälle, die im Zeitraum vom 5. September 2022 bis zur Kundmachung dieses Bundesgesetzes erfolgen, gelten ab dem Zeitpunkt der Kundmachung des Bundesgesetzes als Sonderbetreuungszeiten im Sinne des Abs. 1.
 (1d) Abs. 1 bis 1c gelten sinngemäß auch für Arbeitnehmer, die dem Land- und Forstarbeiter-Dienstrechtsgesetz oder dem Landarbeitsgesetz 2021 unterliegen.
-(2) Der Fortlauf von laufenden gesetzlichen, kollektivvertraglichen und vertraglichen Verjährungs- und Verfallfristen betreffend Ansprüche aus dem Arbeitsverhältnis, die am 16. März 2020 läuft oder nach diesem Tag zu laufen beginnt, wird bis 30. April 2020 gehemmt. Dies gilt auch für Arbeitnehmer, die den Landarbeitsordnungen der Bundesländer und in Vorarlberg dem Land- und Forstarbeitsgesetz sowie dem Land- und Forstarbeiter-Dienstrechtsgesetz BGBl. Nr. 280/1980 unterliegen, die zum Zeitpunkt des Gesetzes in Kraft sind.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 230/2022)
 (3) Abweichend von § 11 Abs. 1 und Abs. 1a und § 11a Abs. 1 verlängern sich Rahmenfrist und höchstmögliche Dauer der Bildungskarenz oder Bildungsteilzeit um jenen Zeitraum, um den sich die Dauer einer zu einem konkreten Ausbildungsziel führenden Ausbildung auf Grund der durch die Corona-Krise bedingten Einschränkungen verlängert. Dies gilt auch für Arbeitnehmer, die den Landarbeitsordnungen der Bundesländer und in Vorarlberg dem Land- und Forstarbeitsgesetz unterliegen, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes in Kraft sind.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40247661","since":"2022-10-28","amended_by":"BGBl. I Nr. 162/2022"} -->
+<!-- {"label":"§ 19","id":"NOR40250328","since":"2022-12-31","amended_by":"BGBl. I Nr. 230/2022"} -->
 
 **Inkrafttreten und Vollziehung**
 § 19. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 2 mit 1. Juli 1993 in Kraft. § 2 tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum 1) in Kraft.
@@ -443,6 +443,7 @@ Der Arbeitnehmer hat den Arbeitgeber unverzüglich über die Verkehrsbeschränku
 - 51. § 17 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 213/2021 tritt mit 1. Jänner 2022 in Kraft. § 18b Abs. 1 und 1a mit Ausnahme des zweiten Satzes in der Fassung des Bundesgesetzes BGBl. I Nr. 213/2021 treten mit 1. Jänner 2022 in Kraft und gelten bis 31. März 2022, hinsichtlich des Vergütungsanspruchs des Arbeitgebers und dessen Abwicklung bis 30. September 2023. Wenn dies auf Grund der epidemiologischen Gesamtsituation erforderlich ist, hat der Bundesminister für Arbeit durch Verordnung den Endtermin 31. März 2022 zu verlängern, jedoch nicht über den 8. Juli 2022 hinaus. § 18b Abs. 1a zweiter Satz der Fassung des Bundesgesetzes BGBl. I Nr. 213/2021 tritt rückwirkend mit 22. November 2021 in Kraft.
 - 52. § 9 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2022 tritt mit 1. Juli 2022 in Kraft.
 - 53. § 18b Abs. 1, 1a, 1b, 1c und 1d in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2022 treten mit 5. September 2022 in Kraft und gelten bis 31. Dezember 2022, hinsichtlich des Vergütungsanspruchs des Arbeitgebers und dessen Abwicklung bis 31. Mai 2024.
+- 54. § 18b Abs. 1, 1a, 1b und 1c in der Fassung des Bundesgesetzes BGBl. I Nr. 230/2022 treten mit 1. Jänner 2023 in Kraft und gelten bis zum Ablauf des 7. Juli 2023, hinsichtlich des Vergütungsanspruchs des Arbeitgebers und dessen Abwicklung bis 30. November 2024. § 18b Abs. 2 tritt mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag außer Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 2 Abs. 1 letzter Satz, § 7b Abs. 3 und 6 sowie des § 7f der/die Bundesminister/in für Finanzen;
 - 2. hinsichtlich der übrigen Bestimmungen
