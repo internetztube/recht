@@ -68,15 +68,15 @@ und
   - - die Beleuchtung mit 10%.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40219020","since":"2019-11-01","amended_by":"BGBl. II Nr. 314/2019"} -->
+<!-- {"label":"§ 4","id":"NOR40250219","since":"2022-12-31","amended_by":"BGBl. II Nr. 504/2022"} -->
 
 **Privatnutzung des arbeitgebereigenen Kraftfahrzeuges**
-§ 4. (1) Besteht für den Arbeitnehmer die Möglichkeit, ein arbeitgebereigenes Kraftfahrzeug gemäß § 2 Abs. 1 Z 1 Kraftfahrgesetz 1967 für nicht beruflich veranlasste Fahrten einschließlich Fahrten zwischen Wohnung und Arbeitsstätte zu benützen, gilt Folgendes:
+§ 4. (1) Besteht für den Arbeitnehmer die Möglichkeit, ein arbeitgebereigenes Kraftfahrzeug gemäß § 2 Z 1 Kraftfahrgesetz 1967 für nicht beruflich veranlasste Fahrten einschließlich Fahrten zwischen Wohnung und Arbeitsstätte zu benützen, gilt Folgendes:
 - 1. Es ist ein Sachbezug von 2% der tatsächlichen Anschaffungskosten des Kraftfahrzeuges (einschließlich Umsatzsteuer und Normverbrauchsabgabe), maximal 960 Euro monatlich, anzusetzen.
 - 2. Abweichend von Z 1 ist für Kraftfahrzeuge mit einem CO2-Emissionswert von nicht mehr als 141 Gramm pro Kilometer ein Sachbezug von 1,5% der tatsächlichen Anschaffungskosten des Kraftfahrzeuges (einschließlich Umsatzsteuer und Normverbrauchsabgabe), maximal 720 Euro monatlich, anzusetzen. Dabei gilt:
   - a) Der CO2-Emissionswert von 141 Gramm pro Kilometer gilt im Kalenderjahr 2020 für erstmalig nach dem 31. März 2020 zugelassene Kraftfahrzeuge und verringert sich beginnend ab dem Kalenderjahr 2021 bis zum Kalenderjahr 2025 um jährlich 3 Gramm. Für die Ermittlung des Sachbezugs ist die CO2-Emissionswert-Grenze im Kalenderjahr der erstmaligen Zulassung maßgeblich.
   - b) Sofern für ein Kraftfahrzeug kein CO2-Emissionswert vorliegt, ist Z 1 anzuwenden.
-- 3. Abweichend von Z 1 und Z 2 ist für Kraftfahrzeuge mit einem CO2-Emissionswert von 0 Gramm pro Kilometer ab dem Kalenderjahr 2016 ein Sachbezugswert von Null anzusetzen.
+- 3. Abweichend von Z 1 und Z 2 ist für Kraftfahrzeuge mit einem CO2-Emissionswert von 0 Gramm pro Kilometer ab dem Kalenderjahr 2016 ein Sachbezugswert von Null anzusetzen. Ein Sachbezugswert von Null ist auch für die Zurverfügungstellung derartiger Kraftfahrzeuge im Rahmen einer (befristeten oder unbefristeten) Umwandlung überkollektivvertraglich gewährter Bruttobezüge anzusetzen. Eine vereinbarte Reduktion der Bruttobezüge und damit in Verbindung stehende zusätzliche Gewährung eines Sachbezugs stellt keine Bezugsverwendung dar.
 - 4. Als maßgeblicher CO2-Emissionswert ist entsprechend § 6 Abs. 3 des Normverbrauchsabgabegesetzes (NoVAG 1991) folgender Wert laut Typenschein bzw. Einzelgenehmigungsbescheid gemäß Kraftfahrgesetz 1967 heranzuziehen:
   - a) der kombinierte WLTP-Wert der CO2-Emissionen in Gramm pro Kilometer, ermittelt nach dem weltweit harmonisierten Prüfverfahren für leichte Nutzfahrzeuge (WLTP),
   - b) bei extern aufladbaren Elektro-Hybridfahrzeugen der gewichtet kombinierte WLTP-Wert der CO2-Emissionen in Gramm pro Kilometer, ermittelt nach dem weltweit harmonisierten Prüfverfahren für leichte Nutzfahrzeuge (WLTP),
@@ -102,10 +102,25 @@ pro Kilometer Fahrtstrecke im Sinne des Abs. 1 ein um mehr als 50% geringerer Sa
 (3) Parkraumbewirtschaftung im Sinne des Abs. 1 liegt vor, wenn das Abstellen von Kraftfahrzeugen auf öffentlichen Verkehrsflächen für einen bestimmten Zeitraum gebührenpflichtig ist.
 
 ## § 4b
-<!-- {"label":"§ 4b","id":"NOR40219022","since":"2019-11-01","amended_by":"BGBl. II Nr. 314/2019"} -->
+<!-- {"label":"§ 4b","id":"NOR40250220","since":"2022-12-31","amended_by":"BGBl. II Nr. 504/2022"} -->
 
 **Privatnutzung eines arbeitgebereigenen Fahrrads oder Kraftrads**
-§ 4b. Besteht für den Arbeitnehmer die Möglichkeit, ein arbeitgebereigenes Fahrrad oder Kraftrad mit einem CO2-Emissionswert von 0 Gramm pro Kilometer für nicht beruflich veranlasste Fahrten einschließlich Fahrten zwischen Wohnung und Arbeitsstätte zu benützen, ist ein Sachbezugswert von Null anzusetzen. Für andere Krafträder ist § 4 anzuwenden.
+§ 4b. Besteht für den Arbeitnehmer die Möglichkeit, ein arbeitgebereigenes Fahrrad oder Kraftrad mit einem CO2-Emissionswert von 0 Gramm pro Kilometer für nicht beruflich veranlasste Fahrten einschließlich Fahrten zwischen Wohnung und Arbeitsstätte zu benützen, ist ein Sachbezugswert von Null anzusetzen. Ein Sachbezugswert von Null ist auch für die Zurverfügungstellung derartiger Fahrräder oder Krafträder im Rahmen einer (befristeten oder unbefristeten) Umwandlung überkollektivvertraglich gewährter Bruttobezüge anzusetzen. Eine vereinbarte Reduktion der Bruttobezüge und damit in Verbindung stehende zusätzliche Gewährung eines Sachbezugs stellt keine Bezugsverwendung dar. Für andere Krafträder ist § 4 anzuwenden.
+
+## § 4c
+<!-- {"label":"§ 4c","id":"NOR40250222","since":"2022-12-31","amended_by":"BGBl. II Nr. 504/2022"} -->
+
+**Aufladen emissionsfreier Kraftfahrzeuge**
+§ 4c. (1) Stellt der Arbeitgeber dem Arbeitnehmer ein Kraftfahrzeug gemäß § 4 Abs. 1 Z 3 für nicht beruflich veranlasste Fahrten einschließlich Fahrten zwischen Wohnung und Arbeitsstätte zur Verfügung, gilt Folgendes:
+- 1. Für das unentgeltliche Aufladen dieses Kraftfahrzeuges beim Arbeitgeber ist ein Sachbezugswert von Null anzusetzen.
+- 2. Ersetzt oder trägt der Arbeitgeber die Kosten für das Aufladen dieses Kraftfahrzeuges, ist keine Einnahme anzusetzen, wenn
+  - a) die Kosten des Aufladens an einer öffentlichen Ladestation nachgewiesen werden, oder
+  - b) die vom Arbeitnehmer verwendete Ladeeinrichtung die Zuordnung der Lademenge zu diesem Kraftfahrzeug sicherstellt und die Höhe des Kostenersatzes wie folgt berechnet wird:
+    - – Die Kosten werden auf Basis des von der Energie-Control Austria für die Regulierung der Elektrizitäts- und Erdgaswirtschaft (E-Control) für das erste Halbjahr des vorherigen Kalenderjahres festgelegten durchschnittlichen Strom-Gesamtpreises (Cent pro kWh) der Haushaltspreise (öffentliches Netz) ermittelt.
+    - – Der für das Folgejahr anzuwendende Strompreis ist vom Bundesminister für Finanzen spätestens bis 30. November jeden Jahres im Rechts- und Fachinformationssystem des Finanzressorts (http://findok.bmf.gv.at/findok) zu veröffentlichen.
+- 3. Ersetzt der Arbeitgeber dem Arbeitnehmer ganz oder teilweise die Kosten für die Anschaffung einer Ladeeinrichtung für dieses Kraftfahrzeug oder schafft er für den Arbeitnehmer eine Ladeeinrichtung für dieses Kraftfahrzeug an, ist nur der 2 000 Euro übersteigende Wert als Einnahme bzw. geldwerter Vorteil anzusetzen.
+(2) Besteht für den Arbeitnehmer die Möglichkeit, ein nicht arbeitgebereigenes Kraftfahrzeug gemäß § 2 Z 1 Kraftfahrgesetz 1967 mit einem CO2-Emissionswert von 0 Gramm pro Kilometer (§ 4 Abs. 1 Z 4) beim Arbeitgeber unentgeltlich aufzuladen, ist ein Sachbezugswert von Null anzusetzen.
+(3) Die Abs. 1 und 2 gelten auch für Fahrräder oder Krafträder mit einem CO2-Emissionswert von 0 Gramm pro Kilometer.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40174611","since":"2015-09-02","amended_by":"BGBl. II Nr. 243/2015"} -->
@@ -163,7 +178,7 @@ Unentgeltlich oder verbilligt bereitgestellte landwirtschaftliche Maschinen und 
 § 7. Der Wert von an Mitarbeiter kostenlos oder verbilligt abgegebenen Optionen, die Wirtschaftsgüter darstellen, zum Erwerb von Beteiligungen (zB Aktien) ist mit dem gemeinen Wert der Option anzusetzen. Bei Optionen, die an einer Börse notieren, entspricht der gemeine Wert dem Börsenkurs am Tag des Überganges der Verfügungsmacht (der Einräumung der Option). Notiert die Option nicht an der Börse, ist der Wert der Option unter Berücksichtigung des inneren Wertes und des Zeitwertes zu ermitteln. Der innere Wert der Option ergibt sich aus der Differenz des gemeinen Wertes der Beteiligung (bei börsenotierten Wertpapieren der Börsenkurs) zum Zeitpunkt der Einräumung der Option und des (niedrigeren) Ausübungspreises. Bei einem über dem Tageskurs liegenden Ausübungspreis ergibt sich ein negativer innerer Wert. Der Zeitwert der Option ist in Höhe eines Prozentsatzes pro Kalendermonat der Laufzeit der Option vom gemeinen Wert der Beteiligung (bei börsenotierten Wertpapieren der Börsenkurs) zum Zeitpunkt der Einräumung der Option anzusetzen. Dieser Prozentsatz berücksichtigt den nicht erforderlichen Kapitaleinsatz für das Halten der Beteiligung sowie den Ausschluss eines Kursrisikos unter Abzug einer allfälligen Dividendenzahlung während der Laufzeit der Option. Für die ersten zwölf Monate der Laufzeit beträgt der Prozentsatz 1,4% pro Kalendermonat, für die restliche Laufzeit 1% pro Kalendermonat. Der gemeine Wert ergibt sich aus der Summe des inneren Wertes und des Zeitwertes, wobei durch einen negativen inneren Wert der Zeitwert maximal auf ein Drittel reduziert werden kann.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40223399","since":"2020-05-21","amended_by":"BGBl. II Nr. 221/2020"} -->
+<!-- {"label":"§ 8","id":"NOR40250221","since":"2022-12-31","amended_by":"BGBl. II Nr. 504/2022"} -->
 
 § 8. (1) Die Verordnung ist erstmals für Lohnzahlungszeiträume anzuwenden, die nach dem 31. Dezember 2001 enden. § 5 Abs. 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 582/2003 ist erstmals für Lohnzahlungszeiträume anzuwenden, die nach dem 31. Dezember 2003 enden. § 4 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 467/2004 sowie § 4 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 467/2004 ist anzuwenden, wenn
 - – die Einkommensteuer veranlagt wird, erstmals bei der Veranlagung für das Kalenderjahr 2005,
@@ -193,3 +208,6 @@ Unentgeltlich oder verbilligt bereitgestellte landwirtschaftliche Maschinen und 
     - b) für Kraftfahrzeuge, für die nach dem 31. März 2020 im Typenschein bzw. Einzelgenehmigungsbescheid gemäß Kraftfahrgesetz 1967 kein WLTP-Wert bzw. WMTC-Wert der CO2-Emissionen ausgewiesen ist (wie insbesondere bei Kraftfahrzeugen gemäß § 15 Abs. 22 NoVAG 1991).
   - 2a. Für Kraftfahrzeuge, für die vor dem 1. April 2020 ein gültiger Kaufvertrag bzw. Leasingvertrag abgeschlossen wurde, die nachweislich aufgrund der COVID-19 Krise nicht vor 1. April 2020 erstmalig zugelassen werden konnten und es deshalb zu einem höheren Sachbezugswert kommt, kann für Lohnzahlungszeiträume, die nach dem 31. März 2020 enden, für Erstzulassungen bis 30. Mai 2020 weiterhin § 4 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 395/2015 zur Anwendung kommen.
   - 3. § 4 Abs. 6 in der Fassung der Verordnung BGBl. II Nr. 314/2019 gilt für Vorführkraftfahrzeuge, die nach dem 31. Dezember 2019 erstmalig zugelassen werden und ist erstmals für Lohnzahlungszeiträume anzuwenden, die nach dem 31. Dezember 2019 enden. Für Vorführkraftfahrzeuge, die vor dem 1. Jänner 2020 erstmalig zugelassen werden, kommt für Lohnzahlungszeiträume, die nach dem 31. Dezember 2019 enden, weiterhin § 4 Abs. 6 in der Fassung der Verordnung BGBl. II Nr. 395/2015 zur Anwendung.
+(9) § 4c in der Fassung der Verordnung BGBl. II Nr. 504/2022 ist erstmals für Lohnzahlungszeiträume anzuwenden, die nach dem 31. Dezember 2022 enden.
+- 1. Der für einen Kostenersatz maßgebliche Strompreis im Sinne des § 4c Abs. 1 Z 2 lit. b zweiter Teilstrich beträgt für das Kalenderjahr 2023 22,247 Cent/kWh.
+- 2. Abweichend von § 4c Abs. 1 Z 2 lit. b kann der Arbeitgeber für Lohnzahlungszeiträume, die nach dem 31. Dezember 2022 und vor dem 1. Jänner 2026 enden, die Kosten des Arbeitnehmers für das Aufladen eines arbeitgebereigenen Kraftfahrzeuges bis zu einem Betrag von 30 Euro pro Kalendermonat ersetzen, ohne dass eine Einnahme anzusetzen ist, wenn die für das Aufladen des Kraftfahrzeuges vom Arbeitnehmer verwendete Ladeeinrichtung nachweislich nicht in der Lage ist, die Lademenge diesem Kraftfahrzeug zuzuordnen.
