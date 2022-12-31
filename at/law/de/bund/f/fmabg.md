@@ -666,7 +666,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 § 27. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40244506","since":"2022-06-11","amended_by":"BGBl. I Nr. 74/2022"} -->
+<!-- {"label":"§ 28","id":"NOR40249866","since":"2022-12-31","amended_by":"BGBl. I Nr. 237/2022"} -->
 
 **In-Kraft-Treten und Vollziehung**
 § 28. (1) Die Bestimmungen der § 2, § 12, § 13, § 15 Abs. 1 Z 1 und Abs. 2 bis 9, § 18, § 19, § 20, § 21, § 22 und § 23 dieses Bundesgesetzes samt Überschriften treten mit 1. April 2002 in Kraft.
@@ -715,6 +715,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 (45) § 2 Abs. 3 Z 18, § 22b Abs. 1, § 22c Abs. 1 und § 22d Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 225/2021 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 (46) § 19 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2022 ist auf Geschäftsjahre der FMA anzuwenden, die nach dem 31. Dezember 2021 beginnen.
 (47) § 2 Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2022 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(48) § 2 Abs. 3 Z 23, § 19 Abs. 1 und 5e sowie § 26b Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 237/2022 treten mit 1. Februar 2023 in Kraft.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40020515","since":"2001-08-08"} -->
