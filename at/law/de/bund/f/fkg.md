@@ -299,7 +299,7 @@ Anm. 1: Art. 19 Z 1 der Novelle BGBl. I Nr. 107/2017 lautet: „In § 16 Abs. 2 
 § 17. Die FMA hat jede Aufsichtsmaßnahme zu ergreifen, die sie für erforderlich hält, um ein Umgehen der Branchenvorschriften durch die von ihr beaufsichtigten Unternehmen eines Finanzkonglomerats zu verhindern und gegen ein solches Vorgehen einzuschreiten.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40195202","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 18","id":"NOR40249858","since":"2022-12-31","amended_by":"BGBl. I Nr. 237/2022"} -->
 
 **3. HAUPTSTÜCK**
 **ÜBERGANGS- UND SCHLUSSBESTIMMUNGEN**
@@ -314,6 +314,7 @@ Anm. 1: Art. 19 Z 1 der Novelle BGBl. I Nr. 107/2017 lautet: „In § 16 Abs. 2 
 (9) § 6 Abs. 6 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 tritt mit 1. Jänner 2016 in Kraft.
 (10) § 2 Z 9, 10, 11, 12, 12a und 14 lit. a sublit. aa und § 5 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2015 treten mit 20. Juli 2015 in Kraft.
 (11) § 16 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 tritt mit 3. Jänner 2018 in Kraft. § 16 Abs. 3 und 5 tritt mit Ablauf des 2. Jänner 2018 außer Kraft.
+(12) § 2 Z 6 und § 20 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 237/2022 treten mit 1. Februar 2023 in Kraft.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40053607","since":"2005-01-01"} -->
