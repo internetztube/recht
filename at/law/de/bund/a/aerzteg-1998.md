@@ -359,12 +359,12 @@ Gleiches gilt sinngemäß für die Zahl der festgesetzten Ausbildungsstellen.
 (4) Ist das Verfahren gemäß Abs. 1 nicht bis zum Ablauf der Anerkennung oder der Bewilligung bescheidmäßig abgeschlossen, gilt die Anerkennung oder Bewilligung bis zum Ende des Verfahrens weiter.
 
 ## § 13b
-<!-- {"label":"§ 13b","id":"NOR40235489","since":"2021-08-27","amended_by":"BGBl. I Nr. 172/2021"} -->
+<!-- {"label":"§ 13b","id":"NOR40235498","since":"2022-12-31","amended_by":"BGBl. I Nr. 172/2021"} -->
 
 **Verordnung über die Einhebung einer Bearbeitungsgebühr**
 § 13b. Die Österreichische Ärztekammer kann eine Verordnung über die Einhebung einer Bearbeitungsgebühr für die in den Angelegenheiten der
 - 1. § 5a,
-- 2. § 6a Abs. 3 Z 2 und §§ 9, 10, 11a, 12, 12a, 13 und 13a unter Berücksichtigung von § 128a Abs. 5 Z 3 sowie
+(Anm.: Z 2 mit 31.12.2022 außer Kraft getreten)
 - 3. §§ , 14, 15 Abs. 2, 3 und 5, 27 Abs. 11, 28, 30 Abs. 2, 35, 37, 39 Abs. 2, 40 Abs. 2 Z 2 und Abs. 6 in Verbindung mit 15 Abs. 1 und 5, 40 Abs. 9 sowie 40a Abs. 1 und 2 in Verbindung mit 15 Abs. 1 und 5 und 40a Abs. 4 und 5
 durchzuführenden Verfahren erlassen. Die Höhe der Bearbeitungsgebühr hat sich nach dem mit der Durchführung der Verfahren durchschnittlich verbundenen Personal- und Sachaufwand zu richten.
 
@@ -485,7 +485,7 @@ zu erbringen. In der Bescheinigung (den Bescheinigungen) darf keine Verurteilung
 (13) Gleichzeitig mit den Meldungen zur Sozialversicherung (§ 41 Allgemeines Sozialversicherungsgesetz [ASVG], BGBl. Nr. 189/1955, § 15a Beamten-Kranken- und Unfallversicherungsgesetz [B-KUVG], BGBl. Nr. 200/1967) haben die Dienstgeber die für die Eintragung in die Ärzteliste erforderlichen Daten (§ 27 Abs. 1 Z 2 bis 6, 8 und 10) der bei ihnen als Dienstnehmer beschäftigten Ärzte der Österreichischen Ärztekammer zum Zwecke der ordnungsgemäßen Führung der Ärzteliste bekannt zu geben.
 
 ## § 27a
-<!-- {"label":"§ 27a","id":"NOR40235500","since":"2021-08-27","amended_by":"BGBl. I Nr. 172/2021"} -->
+<!-- {"label":"§ 27a","id":"NOR40235501","since":"2022-12-31","amended_by":"BGBl. I Nr. 172/2021"} -->
 
 **Datenverarbeitung durch die Landesregierungen und Landesgesundheitsfonds**
 § 27a. (1) Die Österreichische Ärztekammer hat den
@@ -510,10 +510,7 @@ zu erbringen. In der Bescheinigung (den Bescheinigungen) darf keine Verurteilung
 - 15. Hinweise auf Einstellung, Verzicht, Wiederaufnahme, Untersagung und Erlöschen der Berufsausübung,
 - 16. Hinweise auf Eröffnung und Schließung von Ordinationen, Ordinations- und Apparategemeinschaften sowie Beginn und Ende der Beteiligung an einer solchen sowie
 - 17. Hinweise auf Eröffnung, Erweiterung und Schließung von Gruppenpraxen sowie Beginn und Ende der Beteiligung an einer solchen.
-(3) Aus der Ausbildungsstellenverwaltung (§ 11 Abs. 7, § 12 Abs. 8, § 12a Abs. 9) sind folgende Daten zur Verfügung zu stellen:
-- 1. Beginn, Änderung und Abschluss der Basisausbildung,
-- 2. Beginn, Änderung und Abschluss der Ausbildung zur Ärztin/zum Arzt für Allgemeinmedizin und
-- 3. Beginn, Änderung und Abschluss der Ausbildung zur Fachärztin/zum Facharzt.
+(Anm.: Abs. 3 mit 31.12.2022 außer Kraft getreten)
 (4) Die Landesregierungen und Landesgesundheitsfonds sind in Angelegenheiten des Art. 10 Abs. 1 Z 12 B-VG ermächtigt, die in Abs. 2 und 3 aufgelisteten Daten zu den in Abs. 1 normierten Zwecken zu verarbeiten, wobei jede Landesregierung und jeder Landesgesundheitsfonds Verantwortliche/Verantwortlicher gemäß Art. 4 Z 7 DSGVO für die ihr/ihm übermittelten Daten ist. Die Landesregierungen und die Landesgesundheitsfonds sind in Angelegenheiten des Art. 10 Abs. 1 Z 12 BVG verpflichtet, die Daten zu löschen, sofern diese für die verfolgten Zwecke nicht mehr erforderlich sind, spätestens jedoch nach der Streichung der Ärztin/des Arztes aus der Ärzteliste gemäß § 59 Abs. 3.
 (5) (Grundsatzbestimmung) Die Landesgesetzgebung hat in Angelegenheiten des Art. 12 Abs. 1 Z 1 B-VG sicherzustellen, dass die Landesregierungen und die Landesgesundheitsfonds ermächtigt sind, die in Abs. 2 und 3 aufgelisteten Daten zu den in Abs. 1 normierten Zwecken zu verarbeiten, wobei jede Landesregierung und jeder Landesgesundheitsfonds Verantwortliche/Verantwortlicher gemäß Art. 4 Z 7 DSGVO für die ihr/ihm übermittelten Daten ist. Die Landesgesetzgebung hat in Angelegenheiten des Art. 12 Abs. 1 Z 1 B-VG sicherzustellen, dass die Landesregierungen und die Landesgesundheitsfonds verpflichtet sind, die Daten zu löschen, sofern diese für die verfolgten Zwecke nicht mehr erforderlich sind, spätestens jedoch nach der Streichung der Ärztin/des Arztes aus der Ärzteliste gemäß § 59 Abs. 3.
 
@@ -2114,11 +2111,11 @@ hiezu kann sich die Österreichische Ärztekammer auch der Österreichischen Aka
 - 14. Rechnungsabschluss.
 
 ## § 117c
-<!-- {"label":"§ 117c","id":"NOR40237575","since":"2021-08-27","amended_by":"BGBl. I Nr. 172/2021"} -->
+<!-- {"label":"§ 117c","id":"NOR40237576","since":"2022-12-31","amended_by":"BGBl. I Nr. 172/2021"} -->
 
 **Übertragener Wirkungsbereich**
 § 117c. (1) Die Österreichische Ärztekammer hat im übertragenen Wirkungsbereich folgende Aufgaben wahrzunehmen:
-- 1. Durchführung von Verfahren und Besorgung von Angelegenheiten gemäß §§ 6a Abs. 3 Z 2, 9, 10, 11, 11a, 12, 12a, 13 und 13a einschließlich der Führung der Ausbildungsstättenverzeichnisse und der Ausbildungsstellenverwaltung,
+(Anm.: Z 1 mit 31.12.2022 außer Kraft getreten)
 - 2. elektronische Zurverfügungstellung der in § 27a aufgelisteten Daten aus der Ärzteliste und der Ausbildungsstellenverwaltung für die Landesregierungen und Landesgesundheitsfonds,
 (Anm.: Z 3 aufgehoben durch Z 17, BGBl. I Nr. 86/2020)
 - 4. Qualitätssicherung der ärztlichen Berufsausübung ausgenommen im Bereich der Fortbildung, im Hinblick auf überwiegende Interessen der Allgemeinheit durch
@@ -2131,10 +2128,10 @@ Bei der Aufgabenerfüllung kann sich die Österreichische Ärztekammer hilfsweis
 - 6. Führung der Ärzteliste sowie Durchführung sämtlicher mit der Ärzteliste und der Berufsberechtigung im Zusammenhang stehender Verfahren einschließlich Besorgung diesbezüglicher Verwaltungsangelegenheiten gemäß den §§ 4 bis 5a, 14, 15, 27 bis 30, 34 bis 37, 39 Abs. 2, 47, 52c, 59, 62 und 63,
 - 7. laufende elektronische Übermittlung der gemäß dem Gesundheitstelematikgesetz 2012 (GTelG 2012), BGBl. I Nr. 111/2012, erforderlichen Daten aus der Ärzteliste an die Bundesministerin/den Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz sowie
 - 8. die Anerkennung von notärztlichen Lehrgängen (§ 40 Abs. 2 Z 2) und Weiterbildungslehrgängen (§ 40a Abs. 1) sowie die Ausstellung und Einziehung von notärztlichen Diplomen (§ 40 Abs. 6 und § 40a Abs. 2 jeweils in Verbindung mit § 15 Abs. 1 und 5).
-(1a) Über Beschwerden gegen Bescheide in den Verfahren gemäß Abs. 1 entscheidet das Bundesverwaltungsgericht.
+(Anm.: Abs. 1a mit 31.12.2022 außer Kraft getreten)
 (2) Im übertragenen Wirkungsbereich obliegt der Österreichischen Ärztekammer die Erlassung nachfolgender Verordnungen:
 - 1. Verordnung über die Einhebung einer Bearbeitungsgebühr (§ 13b) für die Angelegenheiten gemäß §§ 35, 37, 39 Abs. 2, 40 und 40a und darüber hinaus für die Angelegenheiten gemäß § 27 Abs. 11 und § 30 Abs. 2, jeweils hinsichtlich Personen mit Bewilligungen gemäß § 35,
-- 1a. Verordnung über die Einhebung einer Bearbeitungsgebühr (§ 13b) für die Angelegenheiten gemäß § 6a Abs. 3 Z 2 und §§ 9, 10, 11a, 12, 12a, 13 und 13a unter Berücksichtigung von § 128a Abs. 5 Z 3,
+(Anm.: Z 1a mit 31.12.2022 außer Kraft getreten)
 - 2. Verordnung über die für Basisausbildung sowie für die Fachgebiete in der Ausbildung zum Arzt für Allgemeinmedizin, für die jeweilige Sonderfach-Grundausbildung und die jeweilige Sonderfach-Schwerpunktausbildung erforderlichen Kenntnisse, Erfahrungen und Fertigkeiten (§ 24 Abs. 2),
 - 3. Verordnung über den Lehr- und Lernzielkatalog (§ 25),
 - 4. Verordnung über die Ausgestaltung und Form einschließlich der Einführung von Ausbildungsbüchern als integrative Bestandteile der Rasterzeugnisse und über die Ausgestaltung der Prüfungszertifikate (§ 26),
