@@ -13,7 +13,7 @@ language_status: "official"
 # Elektrizitätswirtschafts- und -organisationsgesetz 2010
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40241921","since":"2022-02-15","amended_by":"BGBl. I Nr. 7/2022"} -->
+<!-- {"label":"§ 1","id":"NOR40249052","since":"2022-12-31","amended_by":"BGBl. I Nr. 234/2022"} -->
 
 **1. Teil**
 **Grundsätze**
@@ -1086,12 +1086,13 @@ Die in den Z 1, 2, 4, 5, 6 und 7 angeführten Entgelte sind durch Verordnung der
 (4) Ist für die Abrechnung eine rechnerische Ermittlung des Verbrauchs notwendig, so ist diese bei Zählpunkten ohne Lastprofilzähler vom Netzbetreiber ausschließlich anhand der geltenden, standardisierten Lastprofile transparent und nachvollziehbar durchzuführen. Netzbetreiber mit einer jährlichen Abgabemenge von maximal 10 GWh können zur Verwaltungsvereinfachung vereinfachte Verfahren anwenden. Weicht eine rechnerische Verbrauchswertermittlung von den tatsächlichen Werten ab, so ist eine unentgeltliche Rechnungskorrektur vorzunehmen.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40123961","since":"2011-03-03"} -->
+<!-- {"label":"§ 53","id":"NOR40249053","since":"2022-12-31","amended_by":"BGBl. I Nr. 234/2022"} -->
 
 **Netzverlustentgelt**
 § 53. (1) Durch das Netzverlustentgelt werden jene Kosten abgegolten, die dem Netzbetreiber für die transparente und diskriminierungsfreie Beschaffung von angemessenen Energiemengen zum Ausgleich physikalischer Netzverluste entstehen, bei der Ermittlung angemessener Energiemengen sind Durchschnittsbetrachtungen zulässig. Das Netzverlustentgelt ist von Entnehmern und Einspeisern zu entrichten. Einspeiser, einschließlich Kraftwerksparks, mit einer Anschlussleistung bis inklusive fünf MW sind von der Entrichtung des Netzverlustentgelts befreit.
 (2) Das Netzverlustentgelt ist arbeitsbezogen festzulegen und regelmäßig in Rechnung zu stellen. Sofern die Eigentumsgrenze einer Anlage in einer anderen Netzebene liegt als die Messeinrichtung, ist für die Bemessung des Netzverlustentgelts jene Netzebene maßgeblich, in der sich die Messeinrichtung befindet.
 (3) Ist für die Abrechnung eine rechnerische Ermittlung des Verbrauchs notwendig, so ist diese bei Zählpunkten ohne Lastprofilzähler vom Netzbetreiber ausschließlich anhand der geltenden, standardisierten Lastprofile transparent und nachvollziehbar durchzuführen. Netzbetreiber mit einer jährlichen Abgabemenge von maximal 10 GWh können zur Verwaltungsvereinfachung vereinfachte Verfahren anwenden. Weicht eine rechnerische Verbrauchswertermittlung von den tatsächlichen Werten ab, so ist eine unentgeltliche Rechnungskorrektur vorzunehmen.
+(4) (Verfassungsbestimmung) Kosten für die Beschaffung von Netzverlustenergie für das erste Halbjahr 2023 werden im Ausmaß von 173 Euro pro MWh durch Bundesmittel bedeckt. Die dafür benötigten Bundesmittel werden im Rahmen des Budgetvollzugs 2023 bereitgestellt. Der Bund hat die Mittel den Netzbetreibern bedarfsgerecht zur Verfügung zu stellen. Wird die Netzverlustenergie für mehrere Netzbetreiber über eine gemeinsame Beschaffung zentral beschafft, können die Mittel auch direkt jenem Unternehmen, dem die gemeinsame Beschaffung obliegt, zur Verfügung gestellt werden. In den Verfahren zur Feststellung der Kostenbasis gemäß § 48 sind lediglich jene Kosten und Mengen festzustellen, die nicht aus Bundesmitteln bedeckt werden. Im Verfahren zur Bestimmung der Systemnutzungsentgelte gemäß § 49 sind die nach diesem Absatz bereitgestellten Bundesmittel ausschließlich bei der Festlegung der Netzverlustentgelte für Entnehmer zu berücksichtigen.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR40236265","since":"2021-07-28"} -->
@@ -1451,6 +1452,21 @@ Die Angaben sind durch den abgeschlossenen Netzzugangsvertrag sowie weitere geei
 (8) Der zugeordnete Kunde kann den Vertrag jedenfalls unter Einhaltung einer zweiwöchigen Frist kündigen. Der neue Lieferant kann den Vertrag unter Einhaltung einer achtwöchigen Frist kündigen.
 (9) Alle betroffenen Marktteilnehmer haben sich wechselseitig nach bestem Vermögen zu unterstützen, um die lückenlose Versorgung der betroffenen Kunden sicherzustellen.
 
+## § 77b
+<!-- {"label":"§ 77b","id":"NOR40249058","since":"2022-12-31","amended_by":"BGBl. I Nr. 234/2022"} -->
+
+**Versorgung nach Marktaustritt eines Lieferanten**
+§ 77b. (1) Kündigt ein Lieferant alle Verträge mit Verbrauchern im Sinne des § 1 Abs. 1 Z 2 KSchG, hat der Lieferant die Kündigung der Vertragsverhältnisse und den Zeitpunkt der Vertragsbeendigung der Regulierungsbehörde und den Netzbetreibern, in deren Netz sich betroffene Zählpunkte befinden, mindestens acht Wochen vor Marktaustritt mitzuteilen. Mindestens vier Wochen vor Ende des Vertragsverhältnisses hat der Lieferant jene Kunden, für die noch kein Verfahren gemäß § 76 eingeleitet wurde, schriftlich an das Ende des Vertragsverhältnisses zu erinnern und über die notwendigen Schritte für den Abschluss eines neuen Liefervertrages zu informieren.
+(2) Kunden, die bis zum Ende des Vertragsverhältnisses keinen Vertrag mit einem neuen Lieferanten abgeschlossen haben, sind mit dem auf das Ende des Vertragsverhältnisses folgenden Tag von jenem Lieferanten zu versorgen, der zum 31. Dezember des Vorjahres über die größte Anzahl an Kunden gemäß Abs. 1 im Netzbereich verfügte. Die Regulierungsbehörde hat den betroffenen Lieferanten über den Eintritt der Versorgung nach Marktaustritt zu informieren.
+(3) Jeder Netzbetreiber hat der Regulierungsbehörde zu melden, welcher Lieferant in seinem Netzgebiet zum Stichtag 31. Dezember über die größte Anzahl an Kunden gemäß Abs. 1 verfügt und wie hoch diese Anzahl ist. Die Meldung hat jeweils bis zum 15. Februar des Folgejahres bei der Regulierungsbehörde einzugehen. Bis zum Einlangen dieser Meldung gilt die Meldung des Vorjahres. Die Regulierungsbehörde hat den Lieferanten gemäß Abs. 2 je Netzbereich auf ihrer Internetseite zu veröffentlichen.
+(4) Lieferanten gemäß Abs. 2 haben die ihnen zugeordneten Kunden zu angemessenen Preisen zu versorgen, wobei sie nicht zu höheren Preisen versorgt werden dürfen als die Kunden, die zu den Haushaltstarifen des jeweiligen Lieferanten versorgt werden.
+(5) Lieferanten gemäß Abs. 2 haben die ihnen zugeordneten Kunden unverzüglich über das Bestehen, die Dauer und die wesentlichen Inhalte des neuen Vertragsverhältnisses sowie darüber, dass der Kunde jederzeit zu einem Lieferanten seiner Wahl wechseln kann, zu informieren.
+(6) Wird über einen Zählpunkt eingespeist, übernimmt der neue Lieferant die eingespeiste Energie zu Marktpreisen abzüglich der aliquoten Aufwendungen für Ausgleichsenergie für die eingespeiste Energie.
+(7) Die Versorgung der zugeordneten Kunden erfolgt zu den bei der Behörde angezeigten Allgemeinen Bedingungen. In den Allgemeinen Bedingungen enthaltene Bindungsfristen, Fristen und Termine für eine Kündigung des Vertrages gelten nicht.
+(8) Netzbetreiber, in deren Netzgebiet Kunden gemäß Abs. 2 zugeordnet werden, haben dem Lieferanten gemäß Abs. 2 die Anzahl der betroffenen Zählpunkte sowie alle Daten, die für die Zwecke der Versorgung gemäß Abs. 2 notwendig sind, spätestens zum Zeitpunkt des Vertragsendes elektronisch zu übermitteln.
+(9) Die Versorgung gemäß Abs. 2 endet spätestens nach drei Monaten. Der zugeordnete Kunde kann den Vertrag jedenfalls unter Einhaltung einer zweiwöchigen Frist kündigen.
+(10) Alle betroffenen Marktteilnehmer haben sich wechselseitig nach bestem Vermögen zu unterstützen, um die lückenlose Versorgung der betroffenen Kunden sicherzustellen.
+
 ## § 78
 <!-- {"label":"§ 78","id":"NOR40236271","since":"2021-07-28"} -->
 
@@ -1541,7 +1557,7 @@ Die Darstellung dieser Ausweisung wird einheitlich für alle Versorger aus der H
 § 81b. Endverbrauchern ohne Lastprofilzähler, deren Verbrauch nicht mithilfe eines intelligenten Messgeräts gemessen wird, ist eine detaillierte, klare und verständliche Verbrauchs- und Stromkosteninformation mit der Rechnung zu übermitteln. Darüber hinaus hat der Netzbetreiber diesen Endverbrauchern die Möglichkeit einzuräumen, einmal vierteljährlich Zählerstände bekannt zu geben. Der Netzbetreiber ist im Fall der Zählerstandsbekanntgabe verpflichtet, dem Lieferanten unverzüglich, spätestens jedoch binnen zehn Tagen nach Übermittlung durch den Endverbraucher, die Verbrauchsdaten zu senden. Dem Endverbraucher ist innerhalb von zwei Wochen eine detaillierte, klare und verständliche Verbrauchs- und Stromkosteninformation kostenlos auf elektronischem Wege zu übermitteln. § 81a gilt sinngemäß. Auf ausdrücklichen Wunsch des Endverbrauchers ist diese Verbrauchs- und Stromkosteninformation nicht zu übermitteln.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40241924","since":"2022-02-15","amended_by":"BGBl. I Nr. 7/2022"} -->
+<!-- {"label":"§ 82","id":"NOR40249054","since":"2022-12-31","amended_by":"BGBl. I Nr. 234/2022"} -->
 
 **Abschaltung der Netzverbindung und Information der Kunden**
 § 82. (1) Netzbetreiber haben Endverbrauchern folgende Informationen einfach und unmittelbar zugänglich im Internet sowie im Rahmen eines einmal jährlich einer Rechnung beizulegenden Informationsblattes kostenlos zur Verfügung zu stellen:
@@ -1566,6 +1582,7 @@ Die Darstellung dieser Ausweisung wird einheitlich für alle Versorger aus der H
 (2a) Netzbetreiber und Lieferanten haben Verbrauchern im Sinne des § 1 Abs. 1 Z 2 KSchG und Kleinunternehmern für den Fall einer aus einer Jahresabrechnung resultierenden Nachzahlung die Möglichkeit einer Ratenzahlung für die Dauer von bis zu 18 Monaten einzuräumen. Die Regulierungsbehörde kann nähere Modalitäten der Ratenzahlung binnen drei Monaten ab Inkrafttreten dieser Bestimmung durch Verordnung festlegen. Die Regulierungsbehörde hat diese Bestimmung zwei Jahre nach Inkrafttreten auf deren soziale Treffsicherheit zu evaluieren.
 (3) Der Netzbetreiber ist in Fällen der Vertragsverletzung, insbesondere bei Zahlungsverzug oder Nichtleistung einer Vorauszahlung oder Sicherheitsleistung, verpflichtet zumindest zweimal inklusive einer jeweils mindestens zweiwöchigen Nachfristsetzung zu mahnen. Die zweite Mahnung hat auch eine Information über die Folge einer Abschaltung des Netzzuganges nach Verstreichen der zweiwöchigen Nachfrist sowie über die damit einhergehenden voraussichtlichen Kosten einer allfälligen Abschaltung zu enthalten. Die letzte Mahnung hat mit eingeschriebenem Brief zu erfolgen. Netzbetreiber haben bei jeder Mahnung im Sinne des ersten Satzes auf die Möglichkeit zur Inanspruchnahme von Beratungsstellen gemäß Abs. 7 sowie auf das Recht auf Versorgung gemäß § 77 hinzuweisen, wobei hierfür eine von der Regulierungsbehörde zur Verfügung gestellte Musterformulierung zu verwenden ist. Wurde der Vertrag zur Belieferung mit elektrischer Energie (Energieliefervertrag) verletzt, so hat der Lieferant dieses Mahnverfahren einzuhalten.
 (4) Im Falle der Beendigung eines Energieliefervertrages aufgrund ordentlicher Kündigung, Zeitablauf oder Widerspruch gemäß § 80 Abs. 2 ist weder durch Netzbetreiber noch durch Lieferanten ein Mahnverfahren gemäß Abs. 3 durchzuführen. Dies gilt auch bei missbräuchlichem Verhalten des Endverbrauchers, wie etwa Manipulation von Messeinrichtungen.
+(4a) Wird ein Energieliefervertrag aus anderen Gründen als einer Vertragsverletzung (Abs. 3) durch den Lieferanten beendet, jedenfalls in den Fällen des Abs. 4, sind Netzbetreiber dazu verpflichtet, Endverbraucher, die in offener Kündigungsfrist noch keinen neuen Energielieferanten namhaft gemacht oder keinen neuen Energieliefervertrag abgeschlossen haben, schriftlich darüber zu informieren, dass im Falle eines fehlenden Energieliefervertrages die Abschaltung droht; auf den letzten Tag der Belieferung auf Grundlage des noch aufrechten Energieliefervertrages und die notwendigen Schritte für den Abschluss eines neuen Energieliefervertrages ist explizit hinzuweisen. Dieses Informationsschreiben hat mittels eingeschriebenem Brief zeitgerecht vor Ende des noch aufrechten Energieliefervertrages zu erfolgen.
 (5) Wird eine Sicherheitsleistung oder Vorauszahlung durch den Netzbetreiber oder Lieferanten gefordert, hat jeder Endverbraucher ohne Lastprofilzähler, unbeschadet der ihm gemäß § 77 eingeräumten Rechte, stattdessen das Recht auf Nutzung eines Zählgerätes mit Prepaymentfunktion.
 (6) Netzbetreiber und bisheriger Lieferant haben dem Kunden spätestens sechs Wochen nach Vollziehung des Lieferantenwechsels oder nach Vertragsbeendigung die Rechnung zu legen. Der Netzbetreiber hat die Rechnung für die Netznutzung innerhalb von drei Wochen an den bisherigen Lieferanten zu übermitteln, sofern der bisherige Lieferant auch die Rechnung für die Netznutzung legt.
 (7) Lieferanten, die mehr als 49 Beschäftigte und einen Umsatz von über 10 Millionen Euro oder eine Bilanzsumme von über 10 Millionen Euro aufweisen, haben ab 1. Jänner 2015 eine Anlauf- und Beratungsstelle für ihre Kunden für Fragen zu den Themen Stromkennzeichnung, Lieferantenwechsel, Energieeffizienz, Stromkosten und Energiearmut einzurichten.
@@ -1959,18 +1976,19 @@ sind vom Gericht mit einer Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (4) Die Zuständigkeit zur Durchführung des Hauptverfahrens wegen Missbrauchs einer Insider- Information obliegt dem Landesgericht für Strafsachen Wien. Dies gilt auch für das Verfahren wegen einer Tat, die zugleich den Tatbestand des Missbrauchs einer Insider-Information und den einer gerichtlich strafbaren Handlung anderer Art erfüllt.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40241925","since":"2022-02-15","amended_by":"BGBl. I Nr. 7/2022"} -->
+<!-- {"label":"§ 109","id":"NOR40249055","since":"2022-12-31","amended_by":"BGBl. I Nr. 234/2022"} -->
 
 **15. Teil**
 **Übergangs- und Schlussbestimmungen**
 **Inkrafttreten und Aufhebung von Rechtsvorschriften des Bundes**
-§ 109. (1) (Verfassungsbestimmung) § 1, § 21 Abs. 2, § 23 Abs. 9, § 41, § 47, § 86 Abs. 5, § 87 Abs. 4, § 88 Abs. 8, § 97, § 109 Abs. 1, § 113 Abs. 2 und § 114 Abs. 2 treten mit 3. März 2011 in Kraft; gleichzeitig treten § 12 Abs. 3, § 20 Abs. 2, § 22 Abs. 2 Z 5a, § 22a Abs. 5, § 24, § 31, § 46 Abs. 5, § 47 Abs. 4, § 61, § 66b, § 70 Abs. 2 und § 71 Abs. 3 sowie 9 bis 11 des Elektrizitätswirtschafts- und organisationsgesetzes, BGBl. I Nr. 143/1999 (Anm.: richtig: BGBl. I Nr. 143/1998), in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2008, außer Kraft. § 1 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2017 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+§ 109. (1) (Verfassungsbestimmung) § 1, § 21 Abs. 2, § 23 Abs. 9, § 41, § 47, § 86 Abs. 5, § 87 Abs. 4, § 88 Abs. 8, § 97, § 109 Abs. 1, § 113 Abs. 2 und § 114 Abs. 2 treten mit 3. März 2011 in Kraft; gleichzeitig treten § 12 Abs. 3, § 20 Abs. 2, § 22 Abs. 2 Z 5a, § 22a Abs. 5, § 24, § 31, § 46 Abs. 5, § 47 Abs. 4, § 61, § 66b, § 70 Abs. 2 und § 71 Abs. 3 sowie 9 bis 11 des Elektrizitätswirtschafts- und organisationsgesetzes, BGBl. I Nr. 143/1999 (Anm.: richtig: BGBl. I Nr. 143/1998), in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2008, außer Kraft. § 1 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2017 tritt mit dem der Kundmachung folgenden Tag in Kraft. § 53 Abs. 4 tritt mit Ablauf des 31. Dezember 2023 außer Kraft.
 (2) Die Bestimmungen unmittelbar anwendbaren Bundesrechts dieses Bundesgesetzes treten, soweit Abs. 3 nichts anderes bestimmt, mit 3. März 2011 in Kraft; gleichzeitig treten die Bestimmungen unmittelbar anwendbaren Bundesrechts des Elektrizitätswirtschafts- und organisationsgesetzes, BGBl. I Nr. 143/1999 (Anm.: richtig: BGBl. I Nr. 143/1998), in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2008, mit Ausnahme von § 68a Abs. 6 und § 69, außer Kraft.
 (3) § 112 Abs. 1 tritt mit dem der Kundmachung folgenden Tag in Kraft. § 35 tritt mit 3. März 2013 in Kraft. § 59 Abs. 6 Z 6 tritt mit 1. Jänner 2013 in Kraft.
 (4) § 2 Z 5 und 6 samt Schlussteil, § 10a, § 99 Abs. 1 Z 7 bis Z 16, § 99 Abs. 4 und 5 und § 108a in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2013, treten mit dem, der Kundmachung folgenden Monatsersten in Kraft. § 48 Abs. 2, § 50 Abs. 4 und § 89 Abs. 2, in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2013, treten am 1. Jänner 2014 in Kraft
 (5) Das Inhaltsverzeichnis, § 16a, § 18a Abs. 1 und 2 samt Überschrift, § 19 Abs. 3, § 28 Abs. 4, § 64, § 88 Abs. 2 und Abs. 8, § 99 Abs. 2 und § 104 Abs. 1 treten mit Ablauf des Tages der Kundmachung in Kraft; zugleich treten § 30 Abs. 1 Z 2 letzter Satz, § 31 Abs. 2 zweiter Satz, § 99 Abs. 3, § 108 samt Überschrift und § 109 Abs. 3 außer Kraft.
 (6) § 92 Abs. 1 tritt am 1. Jänner 2018 in Kraft.
 (7) § 16b Abs. 6, § 80 Abs. 2 bis 2b, Abs. 3 Z 9 und Abs. 5, § 82 Abs. 1 Z 7, Abs. 2 Z 5, Abs. 2a und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2022 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(8) § 77b tritt mit Ablauf des 31. Dezember 2024 außer Kraft.
 
 ## § 110
 <!-- {"label":"§ 110","id":"NOR40194939","since":"2017-07-27","amended_by":"BGBl. I Nr. 108/2017"} -->
@@ -2013,11 +2031,11 @@ sind vom Gericht mit einer Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (3) Soweit auf einer Starkstromleitung, die die Staatsgrenze gegenüber einem Drittstaat überschreitet, ein marktorientiertes Verfahren zur Kapazitätszuteilung betrieben wird, sind Energielieferungen, die ausschließlich der Erfüllung von zum Zeitpunkt des Inkrafttretens dieses Gesetzes bestehenden völkerrechtlichen Verpflichtungen gegenüber dem betreffenden Drittstaat dienen, von dem Verfahren zur Kapazitätszuteilung ausgenommen, soweit die Energielieferung 10 vH der technisch verfügbaren Kapazität der Leitung nicht übersteigt.
 
 ## § 114
-<!-- {"label":"§ 114","id":"NOR40230570","since":"2021-01-08","amended_by":"BGBl. I Nr. 17/2021"} -->
+<!-- {"label":"§ 114","id":"NOR40249056","since":"2022-12-31"} -->
 
 **Vollziehung**
 § 114. (1) Mit der Wahrnehmung der Rechte des Bundes gemäß Art. 15 Abs. 8 B-VG ist hinsichtlich der in diesem Bundesgesetz enthaltenen Grundsatzbestimmungen die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie betraut.
-(2) (Verfassungsbestimmung) Mit der Vollziehung von § 1, § 21 Abs. 2, § 23 Abs. 9, § 41, § 47, § 86 Abs. 5, § 87 Abs. 4, § 109 Abs. 1, § 113 Abs. 2 und § 114 Abs. 2 ist die Bundesregierung betraut.
+(2) (Verfassungsbestimmung) Mit der Vollziehung von § 1, § 21 Abs. 2, § 23 Abs. 9, § 41, § 47, § 53 Abs. 4, § 86 Abs. 5, § 87 Abs. 4, § 109 Abs. 1, § 113 Abs. 2 und § 114 Abs. 2 ist die Bundesregierung betraut.
 (3) Mit der Vollziehung der Bestimmungen unmittelbar anwendbaren Bundesrechts sind betraut:
 - 1. hinsichtlich § 22 Abs. 2 und 3 sowie § 104 bis § 108 die Bundesministerin für Justiz;
 - 2. hinsichtlich § 112 Abs. 1 der Bundesminister für Finanzen;
