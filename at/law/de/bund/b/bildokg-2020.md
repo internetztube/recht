@@ -13,7 +13,7 @@ language_status: "official"
 # Bildungsdokumentationsgesetz 2020
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40230937","since":"2021-01-08"} -->
+<!-- {"label":"§ 1","id":"NOR40250450","since":"2022-12-31","amended_by":"BGBl. I Nr. 227/2022"} -->
 
 **1. Abschnitt**
 **Allgemeine und allgemeine datenschutzrechtliche Bestimmungen**
@@ -23,7 +23,7 @@ language_status: "official"
 - 2. die Führung der Gesamtevidenzen der Schülerinnen und Schüler bzw. der Studierenden und der Evidenzen über den Aufwand für Bildungseinrichtungen für Zwecke der Planung, der Steuerung, der Wahrung der gesetzlichen Aufsichtspflichten, der Bundesstatistik und der Verwaltungsstatistik;
 - 3. die Verarbeitung von Daten aus den Evidenzen der Bildungseinrichtungen für Zwecke der Bundesstatistik zum Bildungswesen und des Bildungsstandregisters, die von der Bundesanstalt „Statistik Österreich“ besorgt werden;
 - 4. die Verarbeitung von Daten für Zwecke des Bildungscontrollings gemäß § 5 Abs. 1, 2 und 4 des Bildungsdirektionen-Einrichtungsgesetzes – BD-EG, BGBl. I Nr. 138/2017, insbesondere um eine transparente und einheitliche Datenbasis für die Qualitätsentwicklung und Qualitätssicherung im Schulbereich zu erhalten und durch die Festlegung der Verantwortlichen im Sinne des Art. 4 Z 7 DSGVO die Datensicherheit zu gewährleisten, sowie
-- 5. die Verarbeitung von Daten für Zwecke der periodischen Überprüfung von Lernergebnissen der Schülerinnen und Schüler, der Unterrichts- und Förderplanung in Verbindung mit durch die zuständigen Lehrpersonen nach schulrechtlichen Bestimmungen geführten Gesprächen, des Qualitätsmanagements und der Qualitätsentwicklung im Schulwesen gemäß § 5 Abs. 2 Z 2, 4 und 6 BD-EG sowie hinsichtlich Kompetenzerhebungen gemäß § 17 Abs. 1a des Schulunterrichtsgesetzes – SchUG, BGBl. Nr. 472/1986.
+- 5. die Verarbeitung von Daten für Zwecke der Überprüfung von Lernergebnissen der Schülerinnen und Schüler, der Unterrichts- und Förderplanung in Verbindung mit durch die zuständigen Lehrpersonen nach schulrechtlichen Bestimmungen geführten Gesprächen, des Qualitätsmanagements und der Qualitätsentwicklung im Schulwesen gemäß § 5 Abs. 2 Z 2, 4 und 6 BD-EG sowie hinsichtlich Kompetenzerhebungen gemäß § 17 Abs. 1a des Schulunterrichtsgesetzes – SchUG, BGBl. Nr. 472/1986.
 (2) Soweit dieses Bundesgesetz keine abweichenden Bestimmungen enthält, sind der 1. und 2. Abschnitt des Forschungsorganisationsgesetzes, BGBl. Nr. 341/1981, auch im Anwendungsbereich dieses Bundesgesetzes anzuwenden.
 
 ## § 2
@@ -130,12 +130,12 @@ nach dem Abgang der Schülerin oder des Schülers von der Bildungseinrichtung au
 (8) Die Bundesanstalt „Statistik Österreich“ hat hinsichtlich der gemäß § 18 Abs. 2 für Zwecke der Bundesstatistik zum Bildungswesen übermittelten Daten in jedem Datensatz spätestens 60 Jahre nach der letzten Datenmeldung zu dieser Schülerin oder diesem Schüler bzw. dieser oder diesem Studierenden den Personenbezug zu löschen. Davon abweichend ist der Personenbezug zum Datum gemäß § 18 Abs. 2 Z 1 lit. o spätestens 20 Jahre nach der letzten Datenmeldung zu dieser Schülerin oder diesem Schüler zu löschen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40230942","since":"2022-09-01"} -->
+<!-- {"label":"§ 5","id":"NOR40250451","since":"2022-12-31","amended_by":"BGBl. I Nr. 227/2022"} -->
 
 **2. Abschnitt**
 **Datenverarbeitungen hinsichtlich der Schülerinnen und Schüler**
 **Evidenzen der Schülerinnen und Schüler**
-§ 5. (1) Die Schulleiterin oder der Schulleiter hat für die Vollziehung des Schulunterrichtsgesetzes, des Schulunterrichtsgesetzes für Berufstätige, Kollegs und Vorbereitungslehrgänge sowie der sonstigen schulrechtlichen Normen folgende schülerinnen- und schülerbezogene Daten nach Maßgabe der technischen Möglichkeiten automationsunterstützt zu verarbeiten:
+§ 5. (1) Die Schulleiterin oder der Schulleiter hat für die Vollziehung des Schulunterrichtsgesetzes, des Schulunterrichtsgesetzes für Berufstätige, Kollegs und Vorbereitungslehrgänge sowie der sonstigen schulrechtlichen Normen und des § 46a Abs. 2 Z 5 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376/1967, folgende schülerinnen- und schülerbezogene Daten nach Maßgabe der technischen Möglichkeiten automationsunterstützt zu verarbeiten:
 - 1. die Schulkennzahl;
 - 2. die Schulformkennzahl;
 - 3. ein bildungseinrichtungsspezifisches Personenkennzeichen;
@@ -425,12 +425,12 @@ durchzuführen. Schulleiterinnen und Schulleiter, Lehrpersonen, Schülerinnen un
 (5) Die näheren Bestimmungen zu den Stichtagen, Verfahrensabläufen, technischen Verfahren und Formaten der Datenverarbeitung sind durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers festzulegen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40230954","since":"2021-09-01"} -->
+<!-- {"label":"§ 16","id":"NOR40250452","since":"2022-12-31","amended_by":"BGBl. I Nr. 227/2022"} -->
 
 **Datenverarbeitungen hinsichtlich Kompetenzerhebungen**
-§ 16. (1) Die Schulleiterin oder der Schulleiter hat zum Zweck der periodischen, standardisierten Überprüfung von Lernergebnissen der Schülerinnen und Schüler, der Unterrichts- und Förderplanung in Verbindung mit durch die zuständigen Lehrpersonen nach schulrechtlichen Bestimmungen geführten Gesprächen, des Qualitätsmanagements und der Qualitätsentwicklung im Schulwesen gemäß § 5 Abs. 2 Z 2, 4 und 6 BD-EG hinsichtlich der verpflichtend durchzuführenden Aufgabenstelllungen der Kompetenzerhebungen gemäß § 17 Abs. 1a SchUG schülerinnen- und schülerbezogene Daten gemäß § 5 Abs. 1 sowie Anlage 10 nach Maßgabe der technischen Möglichkeiten automationsunterstützt zu verarbeiten. § 4 Abs. 2 IQS-G findet Anwendung.
-(2) Die Schulleiterin oder der Schulleiter hat zu gemäß Abs. 4 festzulegenden Stichtagen die Daten gemäß Anlage 10 unter Angabe der Schule, an der die Kompetenzerhebung durchgeführt wird, nach Maßgabe der technischen Möglichkeiten im automationsunterstützten Datenverkehr unter Verwendung des bPK-AS in verschlüsselter Form und des bPK-BF dem IQS zu übermitteln. Die Datensätze sind vom IQS auf Vollständigkeit und Schlüssigkeit zu überprüfen.
-(3) Das IQS hat als Verantwortlicher gemäß Art. 4 Z 7 DSGVO die Datensätze gemäß Anlage 10 Z 1 bis 7 und 9 bis 18 der für die Vollziehung des IQS-G zuständigen Bundesministerin oder dem für die Vollziehung des IQS-G zuständigen Bundesminister zum Zweck der Sicherung und Weiterentwicklung der Qualität gemäß § 5 Abs. 2 BD-EG sowie der Sicherstellung der Grundsätze der Leistungsbeurteilung gemäß § 11 der Leistungsbeurteilungsverordnung, BGBl. Nr. 371/1974, in der Fassung der Verordnung BGBl. II Nr. 259/2019, zu übermitteln.
+§ 16. (1) Die Schulleiterin oder der Schulleiter hat zum Zweck der standardisierten Überprüfung von Lernergebnissen der Schülerinnen und Schüler, der Unterrichts- und Förderplanung in Verbindung mit durch die zuständigen Lehrpersonen nach schulrechtlichen Bestimmungen geführten Gesprächen, des Qualitätsmanagements und der Qualitätsentwicklung im Schulwesen gemäß § 5 Abs. 2 Z 2, 4 und 6 BD-EG hinsichtlich verpflichtender und ergänzender Kompetenzerhebungen gemäß § 17 Abs. 1a SchUG schülerinnen- und schülerbezogene Daten gemäß § 5 Abs. 1 sowie Anlage 10 nach Maßgabe der technischen Möglichkeiten automationsunterstützt zu verarbeiten. § 4 Abs. 2 IQS-G findet Anwendung.
+(2) Die Schulleiterin oder der Schulleiter hat zu gemäß Abs. 4 festzulegenden Stichtagen die Daten verpflichtender und ergänzender Kompetenzerhebungen gemäß Anlage 10 unter Angabe der Schule, an der die Kompetenzerhebung durchgeführt wird, nach Maßgabe der technischen Möglichkeiten im automationsunterstützten Datenverkehr unter Verwendung des bPK-AS in verschlüsselter Form und des bPK-BF dem IQS zu übermitteln. Die Datensätze sind vom IQS auf Vollständigkeit und Schlüssigkeit zu überprüfen.
+(3) Das IQS hat als Verantwortlicher gemäß Art. 4 Z 7 DSGVO hinsichtlich verpflichtender periodischer Kompetenzerhebungen die Datensätze gemäß Anlage 10 Z 1 bis 7 und 9 bis 18 der für die Vollziehung des IQS-G zuständigen Bundesministerin oder dem für die Vollziehung des IQS-G zuständigen Bundesminister zum Zweck der Sicherung und Weiterentwicklung der Qualität gemäß § 5 Abs. 2 BD-EG sowie der Sicherstellung der Grundsätze der Leistungsbeurteilung gemäß § 11 der Leistungsbeurteilungsverordnung, BGBl. Nr. 371/1974, in der Fassung der Verordnung BGBl. II Nr. 259/2019, zu übermitteln.
 (4) Die näheren Bestimmungen zu den Stichtagen und Berichtszeiträumen, Abfrageberechtigungen, Verfahrensabläufen, technischen Verfahren und Formaten der Datenübermittlung sind durch Verordnung der für die Vollziehung des IQS-G zuständigen Bundesministerin oder des für die Vollziehung des IQS-G zuständigen Bundesministers festzulegen.
 
 ## § 17
@@ -557,7 +557,7 @@ Anm. 1: Der Verfassungsgerichtshof hat mit Erkenntnis vom 7. Oktober 2025, G 26/
 vgl. BGBl. I Nr. 81/2025.)
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40244500","since":"2022-06-11","amended_by":"BGBl. I Nr. 76/2022"} -->
+<!-- {"label":"§ 22","id":"NOR40250453","since":"2022-12-31","amended_by":"BGBl. I Nr. 227/2022"} -->
 
 **Inkrafttreten**
 § 22. (1) Dieses Bundesgesetz tritt wie folgt in Kraft:
@@ -568,6 +568,7 @@ vgl. BGBl. I Nr. 81/2025.)
 - 1. § 8 sowie Anlage 6 auf abschließende Prüfungen, Externistenprüfungen, die einer abschließenden Prüfung entsprechen, sowie Berufsreifeprüfungen mit Haupttermin ab 2022 anzuwenden, sowie
 - 2. § 4 Abs. 3, 4 und 5, § 6, § 7, § 8, § 14 hinsichtlich der Bildungseinrichtungen gemäß § 2 Z 1, § 15 mit Ausnahme des Abs. 3, sowie die Anlagen 4, 5 und 6 bis zum Außerkrafttreten der Verordnungen aufgrund des Bildungsdokumentationsgesetzes, BGBl. I Nr. 12/2002, deren Weitergeltung als Bundesgesetze gemäß § 23 Abs. 3 festgelegt wurde, nicht anzuwenden.
 (3) Das Inhaltsverzeichnis sowie § 5a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2022 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(4) § 1 Abs. 1 Z 5, § 5 Abs. 1, § 16 Abs. 1 bis 3, die Anlage 1 Z 14 sowie die Anlage 10 Z 17 und 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 227/2022 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; gleichzeitig tritt Anlage 2 Z 11 und 12 außer Kraft. Anlage 10 Z 18 in der Fassung des genannten Bundesgesetzes findet bis zum Beginn des Schuljahres 2025/26 keine Anwendung.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40230962","since":"2021-01-08"} -->
@@ -620,7 +621,7 @@ berechtigt, die genannten Daten im Wege des Dachverbandes der österreichischen 
 betraut.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40230966","since":"2021-01-08"} -->
+<!-- {"label":"Anl. 1","id":"NOR40250454","since":"2022-12-31","amended_by":"BGBl. I Nr. 227/2022"} -->
 
 **Anlage 1 zu § 5 Abs. 1 Z 19**
 **Verarbeitung von Daten im Zusammenhang mit dem Schulbesuch:**
@@ -640,10 +641,10 @@ Die Schulleiterin oder der Schulleiter hat insbesondere folgende Daten gemäß �
 - 11. den Besuch des Betreuungsteiles ganztägiger Schulformen unter Angabe der Anzahl der angemeldeten Schultage (alle Schultage oder einzelne Tage einer Woche) und die Organisationsform der besuchten ganztägigen Schulform;
 - 12. Verfahren und Maßnahmen im Zusammenhang mit Schulpflichtverletzungen gemäß dem Schulpflichtgesetz 1985;
 - 13. die Ergebnisse der abschließenden Prüfungen Abschlussprüfungen, Diplomprüfungen, Externistenprüfungen, die einer abschließenden Prüfung, einer Abschlussprüfung oder Diplomprüfung entsprechen, sowie der Berufsreifeprüfung, einschließlich der Ergebnisse der standardisierten Prüfungsgebiete auf Aufgabenebene;
-- 14. die Informationen aus Kompetenzerhebungen.
+- 14. Leistungsdaten aus verpflichtenden und ergänzenden Kompetenzerhebungen.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40230967","since":"2021-01-08"} -->
+<!-- {"label":"Anl. 2","id":"NOR40250455","since":"2022-12-31","amended_by":"BGBl. I Nr. 227/2022"} -->
 
 **Anlage 2 zu § 5 Abs. 1 Z 20**
 **Verarbeitung von an der jeweiligen Schule erforderlichen Daten:**
@@ -658,8 +659,7 @@ Die Schulleiterin oder der Schulleiter hat insbesondere folgende Daten gemäß �
 - 8. zur Durchführung von abschließenden Prüfungen, Abschlussprüfungen, Diplomprüfungen und Externistenprüfungen erforderliche Daten;
 - 9. Kontaktdaten der Erziehungsberechtigten, einschließlich jener für die elektronische Kommunikation gemäß § 70a SchUG;
 - 10. Kontaktdaten der Vertreterinnen und Vertreter von Schülerinnen und Schülern sowie Eltern, einschließlich jener für die elektronische Kommunikation gemäß § 70a SchUG;
-- 11. im Rahmen der Kompetenzerhebung erhobene Daten;
-- 12. die Dokumentation über die erfolgte Durchführung der Gespräche im Rahmen der Kompetenzerhebung und
+(Anm.: Z 11 und 12 aufgehoben durch Art. 3 Z 8, BGBl. I Nr. 227/2022)
 - 13. die Inanspruchnahme der Schulbuchaktion sowie der Schülerfreifahrt.
 
 ## Anl. 3
@@ -950,7 +950,7 @@ Die Bundesanstalt „Statistik Österreich“ hat folgende Daten gemäß § 15 A
   - e) der Arbeitsmarktstatus.
 
 ## Anl. 10
-<!-- {"label":"Anl. 10","id":"NOR40230975","since":"2021-09-01"} -->
+<!-- {"label":"Anl. 10","id":"NOR40250456","since":"2022-12-31","amended_by":"BGBl. I Nr. 227/2022"} -->
 
 **Anlage 10 zu § 16 Abs. 1 und 2**
 **Verarbeitung von Daten hinsichtlich Kompetenzerhebungen:**
@@ -975,7 +975,7 @@ Die Schulleiterin oder der Schulleiter hat folgende Daten gemäß § 16 Abs. 1 u
 - 16. die Begründung für eine allfällige Nichtteilnahme:
   - a) begründet gemäß § 9 des Schulpflichtgesetzes 1985 oder einer sonstigen schulrechtlichen Norm oder
   - b) unbegründet;
-- 17. im Rahmen der Kompetenzerhebung erhobene Leistungs- und Kontextdaten;
+- 17. im Rahmen der Kompetenzerhebung erhobene Leistungsdaten;
 - 18. die Dokumentation über die erfolgte Durchführung der Gespräche;
 - 19. Identifikatoren der fachspezifischen Unterrichtsgruppe und
 - 20. Identifikatoren der fachspezifischen Lehrperson.
