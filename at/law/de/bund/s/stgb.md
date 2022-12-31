@@ -3739,12 +3739,13 @@ Artikel 1 Z 1 bis 3 und 6 bis 11 dieses Bundesgesetzes dient der Umsetzung der R
 (2) Die §§ 52b und 53 Abs. 5 des Strafgesetzbuches in der Fassung dieses Bundesgesetzes sind auch auf vor dem 1. Jänner 2022 begangene Taten anzuwenden, sofern die bedingte Entlassung nach dem 31. Dezember 2021 ausgesprochen wird.
 
 ## Art. 6
-<!-- {"label":"Art. 6","id":"NOR40235986","since":"2021-07-28"} -->
+<!-- {"label":"Art. 6","id":"NOR40250139","since":"2022-12-31"} -->
 
 **Artikel 6**
-**Umsetzung von Richtlinien der Europäischen Union**
-**(Anm.: aus BGBl. I Nr. 159/2021, zu den §§ 33 und 165, BGBl. Nr. 60/1974)**
-Artikel 1 Z 4 und 8 dieses Bundesgesetzes dient der Umsetzung der Richtlinie (EU) 2018/1673 über die strafrechtliche Bekämpfung der Geldwäsche, ABl. Nr. L 284 vom 12.11.2018 S 22.
+**Inkrafttreten und Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 223/2022, zu den §§ 21, 22, 23, 24, 25, 45, 47, 48, 51, 52b, 54, und 59, BGBl. Nr. 60/1974)**
+(1) Artikel 1 dieses Bundesgesetz tritt am 1. März 2023 in Kraft.
+(2) Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes Untergebrachte, bei denen die erstmalige Überprüfung der Notwendigkeit der weiteren Unterbringung nach Inkrafttreten ergibt, dass sie nach den Bestimmungen dieses Bundesgesetzes überhaupt nicht untergebracht werden dürften, sind unverzüglich ohne Bestimmung einer Probezeit zu entlassen. Auf Betroffene, deren Unterbringung im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes gemäß § 45 Abs. 1 StGB in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2001, bedingt nachgesehen ist, sind die §§ 157a ff StVG in der Fassung dieses Bundesgesetzes anzuwenden.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR40093665","since":"2008-01-01"} -->
