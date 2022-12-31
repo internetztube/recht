@@ -1368,7 +1368,7 @@ geschaffen.
 § 73. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Finanzen betraut.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40245925","since":"2022-07-20","amended_by":"BGBl. I Nr. 112/2022"} -->
+<!-- {"label":"§ 74","id":"NOR40249781","since":"2022-12-31","amended_by":"BGBl. I Nr. 237/2022"} -->
 
 **Inkrafttreten**
 § 74. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 35 bis 37, §§ 39 bis 46, § 56 Abs. 5 und 6 und § 60 mit 22. Juli 2013 in Kraft. § 60 tritt mit dem der Kundmachung folgenden Tag in Kraft. §§ 35 bis 37 und §§ 39 bis 46 gelten gemäß dem von der Europäischen Kommission nach Artikel 67 Abs. 6 der Richtlinie 2011/61/EU erlassenen delegierten Rechtsakte und erst ab dem darin bestimmten Zeitpunkt.
@@ -1389,6 +1389,7 @@ geschaffen.
 (16) § 51 Abs. 3, § 54 Abs. 3, § 56 Abs. 2 Z 5 und Z 9, § 60 Abs. 2 Z 11a, 11c, 11d und 11e, § 71 Abs. 2 Z 25 bis 27 und § 71a Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2022 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 (17) § 60 Abs. 2 Z 11b in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2022 tritt mit 30. Dezember 2022 in Kraft.
 (18) In § 48 treten die Abs. 5 Z 7, Abs. 7 Z 11, Abs. 8a Z 6, Abs. 8c Z 10 und Abs. 8e Z 5, in § 49 die Abs. 3 Z 5 und Abs. 4 und § 71a Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2022 mit 1. Jänner 2023 in Kraft.
+(19) § 4 Abs. 6, § 7 Abs. 5 und § 71 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 237/2022 treten mit 1. Februar 2023 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40195157","since":"2017-07-27"} -->
