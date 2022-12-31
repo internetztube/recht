@@ -1238,7 +1238,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu
 (48) Für Drittstaatsangehörige, denen vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 145/2020 ein Aufenthaltstitel „Niederlassungsbewilligung – Angehöriger“ gemäß § 56 Abs. 1 erteilt wurde, gilt § 41a Abs. 7 sinngemäß mit der Maßgabe, dass anstelle der „Niederlassungsbewilligung“ die „Niederlassungsbewilligung – Angehöriger“ tritt.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40247315","since":"2022-10-21","amended_by":"BGBl. I Nr. 153/2022"} -->
+<!-- {"label":"§ 82","id":"NOR40249205","since":"2022-12-31","amended_by":"BGBl. I Nr. 221/2022"} -->
 
 **In-Kraft-Treten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
@@ -1276,12 +1276,14 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu
 (32) Die §§ 8 Abs. 1 Z 12 und 13, 12 Abs. 1 Z 1, 13 Abs. 1 und 2 Z 3, 21 Abs. 2 Z 6 und 8, 41 Abs. 1 und 2, 41a Abs. 2 Z 1, 43d, 46 Abs. 1 Z 2, 56 Abs. 1 und 3, 57a sowie 80 Abs. 2 und 81 Abs. 48 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2020 treten mit Ablauf des Tages der Kundmachung in Kraft. Die §§ 8 Abs. 1 Z 10 sowie 43b und 62 samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2020 treten drei Monate nach Kundmachung des Bundesgesetzes BGBl. I Nr. 145/2020 in Kraft.
 (33) Die §§ 1 Abs. 2 Z 2 und 44 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2021 treten mit 1. Mai 2021 in Kraft.
 (33a) § 27 Abs. 3 Z 2 in der Fassung des Bundesgesetzes, BGBl. I Nr. 86/2021, tritt mit 1. Juli 2021 in Kraft.
-(34) Die Änderung des § 20 Abs. 4 durch die Novelle BGBl. I Nr. 110/2021 tritt mit Ablauf des Tages der Kundmachung in Kraft und mit 31. März 2023 außer Kraft.
-(35) Die §§ 2 Abs. 1 Z 20a bis 20c, 11 Abs. 1 Z 2 und 2a und Abs. 3, 28 Abs. 2 und 36 in der Fassung des Bundesgesetzes BGBl. I Nr. 206/2021 treten mit dem im Beschluss der Europäischen Kommission gemäß Art. 66 Abs. 2 der Verordnung SIS-Grenze festgelegten Tag in Kraft.
+(34) Die Änderung des § 20 Abs. 4 durch die Novelle BGBl. I Nr. 110/2021 tritt mit Ablauf des Tages der Kundmachung in Kraft und mit 30. September 2023 außer Kraft.
+(35) Die §§ 2 Abs. 1 Z 20a bis 20c, 11 Abs. 1 Z 2 und 2a und Abs. 3, 28 Abs. 2 und 36 in der Fassung des Bundesgesetzes BGBl. I Nr. 206/2021 treten mit dem im Beschluss der Europäischen Kommission gemäß Art. 66 Abs. 2 der Verordnung SIS-Grenze festgelegten Tag in Kraft.(Anm. 1)
 (36) § 13 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 217/2021 tritt mit 1. Jänner 2022 in Kraft. § 13 Abs. 4 tritt mit 31. Dezember 2021 außer Kraft.
 (36a) Die §§ 1 Abs. 1, 8 Abs. 1, 10 Abs. 1, 21 Abs. 2 Z 6, 28 Abs. 6 und 7, 32, 41 Abs. 1, 2 und 5, 41a Abs. 1 Z 1, 42, 43 Abs. 4, 45 Abs. 3, 46 Abs. 1a, 3 und 6, 49, 50a und 63 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2022 treten mit 1. Oktober 2022 in Kraft.
-(37) § 19 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt mit 1. Juli 2022 in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft.
+(37) § 19 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt mit 1. Juli 2022 in Kraft und mit Ablauf des 30. Juni 2023 außer Kraft.
 (38) Die §§ 1 Abs. 2 Z 3, 20 Abs. 2a und 21 Abs. 2 Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2022 treten mit Ablauf des Tages der Kundmachung in Kraft. § 42 Abs. 1a Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2022 tritt mit 1. Oktober 2022 in Kraft.
+(___________
+Anm. 1: Als Zeitpunkt wurde der 7. März 2023 festgelegt, vgl. Durchführungsbeschluss (EU) 2023/201 der Europäischen Kommission.)
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40193329","since":"2017-10-01","amended_by":"BGBl. I Nr. 68/2017"} -->
