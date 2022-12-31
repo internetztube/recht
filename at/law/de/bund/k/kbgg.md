@@ -25,7 +25,7 @@ language_status: "official"
 Der Bezug von pauschalem Kinderbetreuungsgeld als Konto schließt einen Bezug von Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens aus und umgekehrt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40247316","since":"2022-03-12","amended_by":"BGBl. I Nr. 154/2022"} -->
+<!-- {"label":"§ 2","id":"NOR40248116","since":"2022-12-31","amended_by":"BGBl. I Nr. 174/2022"} -->
 
 **Abschnitt 2**
 **Pauschales Kinderbetreuungsgeld als Konto**
@@ -46,7 +46,7 @@ Für nachgeborene Kinder wird das Kinderbetreuungsgeld rückwirkend gewährt. Gl
 (4) Bei Mehrlingsgeburten gebührt Kinderbetreuungsgeld gemäß § 3a nur, wenn die Anspruchsvoraussetzungen nach diesem Bundesgesetz für jedes Mehrlingskind erfüllt sind.
 (5) Auf den Anspruch auf Kinderbetreuungsgeld kann verzichtet werden, wodurch sich der Anspruchszeitraum (§ 8) um den Zeitraum des Verzichts verkürzt. Ein Verzicht ist nur für ganze Kalendermonate möglich. Zeitpunkt und Dauer müssen im Vorhinein bekanntgegeben werden. Der Verzicht kann widerrufen werden. Ein Widerruf ist nur für ganze Kalendermonate und maximal für 182 Tage rückwirkend möglich.
 (6) Ein gemeinsamer Haushalt im Sinne dieses Gesetzes liegt nur dann vor, wenn der Elternteil und das Kind in einer dauerhaften (mindestens 91 Tage durchgehend) Wohn- und Wirtschaftsgemeinschaft an derselben Wohnadresse leben und beide an dieser Adresse auch hauptwohnsitzlich gemeldet sind. Eine höchstens bis zu 10 Tage verspätet (§ 3 Abs. 1 MeldeG) erfolgte Hauptwohnsitzmeldung des Kindes an dieser Wohnadresse schadet nicht. Der gemeinsame Haushalt gilt bei mehr als 91-tägiger tatsächlicher oder voraussichtlicher Dauer einer Abwesenheit des Elternteiles oder des Kindes als aufgelöst. Bei einem 91 Tage übersteigenden Krankenhausaufenthalt des Kindes wird bei persönlicher Pflege und Betreuung des Kindes durch diesen Elternteil im Mindestausmaß von durchschnittlich vier Stunden täglich ausnahmsweise der gemeinsame Haushalt des Kindes mit diesem Elternteil im Sinne dieses Absatzes angenommen. Eine Krisenpflegeperson hat unabhängig davon, dass nie eine dauerhafte Wohn- und Wirtschaftsgemeinschaft mit dem Krisenpflegekind vorliegt, Anspruch auf Kinderbetreuungsgeld für dieses Krisenpflegekind, sofern sie es mindestens 91 Tage durchgehend in einer Wohn- und Wirtschaftsgemeinschaft betreut.
-(7) Der Anspruch eines Elternteiles auf Kinderbetreuungsgeld für ein Kind reduziert sich um den Anspruch dieses Elternteiles auf den Familienzeitbonus für Väter nach dem Familienzeitbonusgesetz (FamZeitbG), BGBl. I Nr. 53/2016, und vergleichbare Leistungen nach anderen in- oder ausländischen Rechtsvorschriften.
+(Anm.: Abs. 7 aufgehoben durch Art. 5, Z 2, BGBl. I Nr. 174/2022)
 (8) Bei getrennt lebenden Eltern muss der antragstellende Elternteil, der mit dem Kind im gemeinsamen Haushalt lebt, obsorgeberechtigt sein und die Anspruchsvoraussetzung nach Abs. 1 Z 1 in eigener Person erfüllen.
 (9) Als Tage im Sinne dieses Bundesgesetzes sind Kalendertage zu verstehen.
 
@@ -612,7 +612,7 @@ sind, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 (24) § 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2009 tritt mit 1. Jänner 2010 in Kraft und ist auf Geburten nach dem 30. September 2009 anzuwenden.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40248119","since":"2022-11-01","amended_by":"BGBl. I Nr. 174/2022"} -->
+<!-- {"label":"§ 50","id":"NOR40249544","since":"2022-12-31","amended_by":"BGBl. I Nr. 225/2022"} -->
 
 § 50. (1) §§ 24a Abs. 1, 25 Abs. 2 und 3, 31 Abs. 4, 32 Abs. 1 und 3, 36 Abs. 2, 37 Abs. 1, 38 Abs. 2 und 3, 42 und 43 samt Überschriften sowie 45 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2011 treten mit 1. Jänner 2012 in Kraft.
 (2) §§ 8 Abs. 1 Z 2, 8b Abs. 1 Z 1 und 2, 24 Abs 1 Z 2 und Abs. 2 sowie 24a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2011 treten mit 1. Jänner 2012 in Kraft und sind für Geburten nach dem 31. Dezember 2011 anzuwenden.
