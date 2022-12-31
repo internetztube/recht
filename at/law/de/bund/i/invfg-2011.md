@@ -2836,7 +2836,7 @@ geschaffen.
 - 3. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 200
-<!-- {"label":"§ 200","id":"NOR40245916","since":"2022-07-20","amended_by":"BGBl. I Nr. 112/2022"} -->
+<!-- {"label":"§ 200","id":"NOR40249870","since":"2022-12-31","amended_by":"BGBl. I Nr. 237/2022"} -->
 
 **Inkrafttreten**
 § 200. (1) Dieses Bundesgesetz tritt mit 1. September 2011 in Kraft.
@@ -2877,6 +2877,7 @@ geschaffen.
 (33) § 2 Abs. 3 tritt mit 1. Juli 2022 in Kraft.
 (34) § 3 Abs. 2 Z 35 und 36, § 10 Abs. 1 Z 9 bis 11, § 14 Abs. 2 Z 9, § 22 Abs. 3, § 30 Abs. 6 und 7, § 86 Abs. 2, § 196 Abs. 2 Z 26 und § 196a Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2022 treten mit 1. August 2022 in Kraft.
 (35) § 134 Abs. 6, § 137 Abs. 4, § 138 Abs. 8, § 142 Abs. 3, § 196 Abs. 2 Z 27 und § 196a Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2022 treten mit 1. Jänner 2023 in Kraft.
+(36) § 6 Abs. 2 Z 12 lit. a, § 8 Abs. 2 und § 196 Abs. 2 Z 3, 7, 13, 17 und 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 237/2022 treten mit 1. Februar 2023 in Kraft. § 6 Abs. 2 Z 12 lit. c tritt mit Ablauf des 31. Januar 2023 außer Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40200808","since":"2018-04-25"} -->
