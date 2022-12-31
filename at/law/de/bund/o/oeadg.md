@@ -26,14 +26,15 @@ language_status: "official"
 (8) Soweit dieses Bundesgesetz keine abweichenden Bestimmungen enthält, sind der 1. und 2. Abschnitt des Forschungsorganisationsgesetzes (FOG), BGBl. Nr. 341/1981, auch im Anwendungsbereich dieses Bundesgesetzes anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40225149","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
+<!-- {"label":"§ 2","id":"NOR40249044","since":"2022-12-31","amended_by":"BGBl. I Nr. 228/2022"} -->
 
 **Vermögensübertragung**
 § 2. (1) Das Vermögen des Vereins „Österreichischer Austauschdienst (ÖAD) – Agentur für Internationale Bildungs- und Wissenschaftskooperation“, eingetragen im Zentralen Vereinsregister (§ 18 Vereinsgesetz 2002, BGBl. I Nr. 66/2002) unter der ZVR-Zahl 307983193, ist auf Basis des Jahresabschlusses zum 31. Dezember 2008 auf die OeAD-GmbH zu übertragen, wobei alle Rechte und Pflichten im Wege der Gesamtrechtsnachfolge unentgeltlich mit Wirkung vom 1. Jänner 2009 übertragen werden. Die Verwendung des Vermögens des genannten Vereins gilt als Verwendung für gemeinnützige Zwecke im Sinne des § 39 Z 5 der Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961,.
 (2) Das Vermögen des Vereins „KulturKontakt Austria“, eingetragen im Zentralen Vereinsregister unter der ZVR-Zahl 617182667, ist auf Basis des Jahresabschlusses zum 31. Dezember 2019 auf die OeAD-GmbH zu übertragen, wobei alle Rechte und Pflichten im Wege der Gesamtrechtsnachfolge unentgeltlich mit Wirkung vom 1. Jänner 2020 übertragen werden. Die Verwendung des Vermögens des genannten Vereins gilt als Verwendung für gemeinnützige Zwecke im Sinne des § 39 Z 5 BAO.
+(3) Das Vermögen des Vereins „erinnern.at (Nationalsozialismus und Holocaust: Gedächtnis und Gegenwart)“, eingetragen im Zentralen Vereinsregister unter der ZVRZahl 760359793, ist auf Basis des Jahresabschlusses zum 31. Dezember 2021 auf die OeADGmbH zu übertragen, wobei alle Rechte und Pflichten im Wege der Gesamtrechtsnachfolge unentgeltlich mit Wirkung vom 1. Jänner 2022 übertragen werden. Die Verwendung des Vermögens des genannten Vereins gilt als Verwendung für gemeinnützige Zwecke im Sinne des § 39 Z 5 BAO.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40225150","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
+<!-- {"label":"§ 3","id":"NOR40249045","since":"2022-12-31","amended_by":"BGBl. I Nr. 228/2022"} -->
 
 **Unternehmensgegenstand und Aufgaben**
 § 3. (1) Die OeAD-GmbH hat ihre Tätigkeit ausschließlich nach den Grundsätzen der Gemeinnützigkeit im Sinne der §§ 34 ff BAO zu erfüllen. Sie ist nicht gewinnorientiert, nach den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu führen und zu Objektivität, Unparteilichkeit und Transparenz verpflichtet.
@@ -51,8 +52,9 @@ language_status: "official"
 - 11. Unterstützung nationaler Stellen für internationale Netzwerke sowie für europäische Netzwerke und Transparenzinstrumente,
 - 12. Mitwirkung an der Gestaltung von Schule,
 - 13. Evaluierung der Leistungen und Analyse der Systemwirkungen der Programme im Kooperationsbereich,
-- 14. Weiterbildungsmaßnahmen im Kooperationsbereich (§ 1 Abs. 1) sowie
-- 15. Einrichtung und Betrieb der zentralen Mobilitäts- und Kooperationsdatenbank gemäß § 10a.
+- 14. Weiterbildungsmaßnahmen im Kooperationsbereich (§ 1 Abs. 1),
+- 15. Einrichtung und Betrieb der zentralen Mobilitäts- und Kooperationsdatenbank gemäß § 10a sowie
+- 16. Übernahme, Durchführung und Weiterentwicklung des Programmes von _erinnern.at_ als Programm für das Lehren und Lernen über „Nationalsozialismus und Holocaust“.
 (3) Die OeAD-GmbH ist zu allen Geschäften und Maßnahmen berechtigt, die zur Verfolgung des Unternehmensgegenstandes notwendig und nützlich erscheinen.
 (4) Zur Erfüllung ihrer Aufgaben, insbesondere gemäß Abs. 2 Z 1 und 7, ist die OeAD-GmbH berechtigt insbesondere folgende Daten von den in § 2b Z 7 FOG genannten Personen zu verarbeiten:
 - 1. Angaben gemäß § 10a Abs. 4,
@@ -115,7 +117,7 @@ erfolgen.
 § 5. Für alle Arbeitnehmerinnen und Arbeitnehmer der OeAD-GmbH und anderer Gesellschaften, an denen die OeAD-GmbH zumindest mehrheitlich beteiligt ist, gilt das Arbeitsverfassungsgesetz (ArbVG), BGBl. Nr. 22/1974. Sämtliche Arbeitsstätten der OeAD-GmbH bilden einen einheitlichen Betrieb gemäß § 34 ArbVG. Ebenso sind die Bestimmungen des Arbeitsvertragsrechts-Anpassungsgesetzes (AVRAG), BGBl. Nr. 459/1993, anzuwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40225153","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
+<!-- {"label":"§ 6","id":"NOR40249046","since":"2022-12-31","amended_by":"BGBl. I Nr. 228/2022"} -->
 
 **Aufsichtsrat**
 § 6. (1) Die OeAD-GmbH hat einen Aufsichtsrat. Der Aufsichtsrat besteht aus den gemäß Abs. 2 und 3 ernannten, sowie den vom Betriebsrat entsandten Mitgliedern. Die Funktionsdauer beträgt fünf Jahre. Wiederentsendungen sind zulässig.
@@ -126,22 +128,25 @@ erfolgen.
 (2) Je ein Aufsichtsratsmitglied wird auf Vorschlag
 - 1. der Bundesministerin oder des Bundesministers für europäische und internationale Angelegenheiten,
 - 2. der Bundesministerin oder des Bundesministers für Finanzen,
-- 3. der für Bildung (Untergliederung 30) zuständigen Organisationseinheit im Bundesministerium für Bildung, Wissenschaft und Forschung,
+- 3. der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung aus dem Bereich Schulwesen,
 - 4. der Österreichischen Universitätenkonferenz,
 - 5. der Österreichischen Fachhochschulkonferenz sowie
-- 6. der für Bildung (Untergliederung 30) zuständigen Organisationseinheit im Bundesministerium für Bildung, Wissenschaft und Forschung aus dem Kreis der Rektorinnen und Rektoren öffentlicher und anerkannter privater Pädagogischen Hochschulen
-von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung ernannt.
-(3) Zwei weitere Aufsichtsratsmitglieder werden von der für Wissenschaft und Forschung (Untergliederung 31) zuständigen Organisationseinheit im Bundesministerium für Bildung, Wissenschaft und Forschung ernannt, wobei ein Mitglied aus dem Bereich der österreichischen Universitäten nach Anhörung der Österreichischen Universitätenkonferenz auszuwählen ist.
-(4) Den Vorsitz hat ein nach Abs. 3 entsandtes Mitglied zu führen. Die Vorsitzstellvertretung obliegt einem von der für Bildung (Untergliederung 30) zuständigen Organisationseinheit im Bundesministerium für Bildung, Wissenschaft und Forschung vorgeschlagenen Mitglied. Die Vorsitzende oder der Vorsitzende und die Stellvertreterin oder der Stellvertreter werden von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung bestellt.
+- 6. der Rektorinnen- und Rektorenkonferenz der österreichischen Pädagogischen Hochschulen sowie
+- 7. der Bundeskanzlerin oder des Bundeskanzlers
+von der gemäß § 1 Abs. 3 zuständigen Bundesministerin oder dem gemäß § 1 Abs. 3 zuständigen Bundesminister ernannt.
+(3) Ein weiteres Aufsichtsratsmitglied wird von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung aus dem Bereich der Wissenschaften ernannt.
+(4) Den Vorsitz hat das nach Abs. 3 entsandte Mitglied zu führen. Die Stellvertretung der oder des Vorsitzenden obliegt dem gemäß Abs. 2 Z 3 vorgeschlagenen Mitglied. Die Vorsitzende oder der Vorsitzende und die Stellvertreterin oder der Stellvertreter werden von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung bestellt.
 (5) Die Errichtung programmspezifischer Beiräte durch den Aufsichtsrat der OeAD-GmbH ist zulässig. Es ist ein Strategiebeirat einzurichten, der die Geschäftsführung zu unterstützen hat.
 (6) Auf die Entsendung der Mitglieder der betrieblichen Arbeitnehmerinnen- und Arbeitnehmervertretung sind die einschlägigen Bestimmungen des ArbVG anzuwenden.
+(7) Zu Mitgliedern des Aufsichtsrats dürfen nur geeignete und zuverlässige Personen bestellt werden. Dem Aufsichtsrat dürfen Mitglieder der Bundesregierung, Staatssekretärinnen und Staatssekretäre, Mitglieder einer Landesregierung, Mitglieder des Nationalrats, des Bundesrats oder eines sonstigen allgemeinen Vertretungskörpers und Funktionäre einer politischen Partei auf Bundes- oder Landesebene sowie Personen nicht angehören, die eine dieser Funktionen in den letzten vier Jahren ausgeübt haben.
+(8) Bei der Zusammensetzung des Aufsichtsrats ist eine ausgeglichene Repräsentanz der Geschlechter anzustreben.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40225154","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
+<!-- {"label":"§ 7","id":"NOR40249047","since":"2022-12-31","amended_by":"BGBl. I Nr. 228/2022"} -->
 
 **Geschäftsführung**
 § 7. (1) Für die OeAD-GmbH ist eine Geschäftsführerin/ein Geschäftsführer auf die Dauer von höchstens fünf Jahren zu bestellen, wobei das Stellenbesetzungsgesetz, BGBl. I Nr. 26/1998, anzuwenden ist. Wiederbestellungen sind zulässig. Vor Bestellung und Abberufung der Geschäftsführerin/des Geschäftsführers ist eine Stellungnahme des Aufsichtsrates einzuholen.
-(2) Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung hat ehestmöglich die für die Bestellung der ersten Geschäftsführerin/des ersten Geschäftsführers der OeAD-GmbH erforderlichen Veranlassungen zu treffen, insbesondere die Stellenausschreibung vorzunehmen und die Bestellungsakte zu setzen.
+(2) Die gemäß § 1 Abs. 3 zuständige Bundesministerin oder der gemäß § 1 Abs. 3 zuständige Bundesminister hat ehestmöglich die für die Bestellung der Geschäftsführerin oder des Geschäftsführers der OeADGmbH erforderlichen Veranlassungen zu treffen, insbesondere die Stellenausschreibung vorzunehmen und die Bestellungsakte zu setzen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40225155","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
@@ -166,15 +171,15 @@ vorzulegen;
 zu operationalisieren.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40225157","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
+<!-- {"label":"§ 10","id":"NOR40249048","since":"2022-12-31","amended_by":"BGBl. I Nr. 228/2022"} -->
 
 **Planungs- und Berichterstattungssystem**
 § 10. (1) Die Geschäftsführung hat für die Einrichtung eines Planungs- und Berichterstattungssystems zu sorgen, das die Erfüllung der Berichterstattungspflichten nach gesetzlichen Vorschriften sowie der Verordnung gemäß § 67 Abs. 2 des Bundeshaushaltsgesetzes 2013, BGBl. I Nr. 139/2009, sichert und eine Bewertung der Zielsetzungen, Maßnahmen und ihrer Zielerreichung ermöglicht.
-(2) Der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung sind die notwendigen Daten für die Erfüllung ihrer oder seiner Planungs-, Strategie- und Controllingaufgaben zur Verfügung zu stellen. Die OeAD-GmbH hat auf Anforderung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung Berichte und Vorschläge zu erstatten.
+(2) Der gemäß § 1 Abs. 3 zuständigen Bundesministerin oder dem gemäß § 1 Abs. 3 zuständigen Bundesminister sind die notwendigen Daten für die Erfüllung ihrer oder seiner Planungs-, Strategie- und Controllingaufgaben zur Verfügung zu stellen. Die OeADGmbH hat auf Anforderung der gemäß § 1 Abs. 3 zuständigen Bundesministerin oder des gemäß § 1 Abs. 3 zuständigen Bundesministers Berichte und Vorschläge zu erstatten.
 (Anm.: Abs. 3 aufgehoben durch Art. 12 Z 14, BGBl. I Nr. 31/2018)
 
 ## § 10a
-<!-- {"label":"§ 10a","id":"NOR40225158","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
+<!-- {"label":"§ 10a","id":"NOR40249049","since":"2022-12-31","amended_by":"BGBl. I Nr. 228/2022"} -->
 
 **Mobilitäts- und Kooperationsdatenbank**
 § 10a. (1) Zum Zweck der evidenzbasierten Verwaltung und der Stärkung internationaler Beziehungen im Bereich Bildung, Wissenschaft und Forschung ist von der OeAD-GmbH eine zentrale Mobilitäts- und Kooperationsdatenbank einzurichten und zu betreiben.
@@ -213,7 +218,7 @@ zu operationalisieren.
   - e) Angaben zu Art89-Mitteln sowie
   - f) Angaben zur inhaltlichen Einordnung des Kooperationsabkommens sowie des geförderten Vorhabens.
 (5) Die Daten gemäß Abs. 4 sind automationsunterstützt bereitzustellen von:
-- 1. der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung,
+- 1. der gemäß § 1 Abs. 3 zuständigen Bundesministerin oder dem gemäß § 1 Abs. 3 zuständigen Bundesminister,
 - 2. Art-89-Förder- und Zuwendungsstellen (§ 2b Z 1 FOG), die Mobilitäten fördern sowie
 - 3. die Institutionen, die über eine aufrechte Teilnahmevereinbarung gemäß Abs. 8 verfügen, hinsichtlich
   - a) jener natürlichen Personen, die
@@ -221,17 +226,20 @@ zu operationalisieren.
     - bb) in einem Ausbildungs-, Arbeits-, Auftrags- oder Förderverhältnis zur abfrageberechtigten Institution stehen sowie
   - b) der von ihnen eingetragenen Kooperationsabkommen.
 (5a) Die Daten gemäß Abs. 4 dürfen zu Zwecken gemäß Abs. 1 und Abs. 2 automationsunterstützt bereitgestellt werden von:
-- 1. Universitäten gemäß Universitätsgesetz 2002 (UG), BGBl. I Nr. 120/2002 sowie
-- 2. Fachhochschul-Studiengängen und Fachhochschulen gemäß Fachhochschul-Studiengesetz (FHStG), BGBl. Nr. 340/1993.
+- 1. Universitäten gemäß dem Universitätsgesetz 2002 – UG, BGBl. I Nr. 120/2002,
+- 2. Fachhochschulen gemäß dem Fachhochschulgesetz – FHG, BGBl. Nr. 340/1993,
+- 3. Privathochschulen gemäß dem Privathochschulgesetz – PrivHG, BGBl. I Nr. 77/2020 und
+- 4. Pädagogischen Hochschulen gemäß dem Hochschulgesetz 2005 (HG), BGBl. I Nr. 30/2006.
+(5b) Die von der Europäischen Kommission gemäß der Verordnung (EU) Nr. 1288/2013 zur Einrichtung von „Erasmus+“, dem Programm der Union für allgemeine und berufliche Bildung, Jugend und Sport, und zur Aufhebung der Beschlüsse Nr. 1719/2006/EG, Nr. 1720/2006/EG und Nr. 1298/2008/EG, ABl. Nr. L 347 S. 50 für den Zeitraum 2014-2021 bzw. der Verordnung (EU) Nr. 2021/817 zur Einrichtung von Erasmus+, dem Programm der Union für allgemeine und berufliche Bildung, Jugend und Sport, und zur Aufhebung der Verordnung (EU) Nr. 1288/2013, ABl. Nr. L 189 vom 28.05.2021 S. 1 für den Zeitraum 2021-2027 bzw. den Nachfolgeverordnungen ab 2027 bereitgestellten Daten gemäß Abs. 4 dürfen zu Zwecken gemäß Abs. 1 und Abs. 2 automationsunterstützt verarbeitet werden.
 (6) Zu Zwecken gemäß Abs. 1 und 2 dürfen personenbezogene Berichte über Mobilitäten abfragen:
 - 1. die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung, hinsichtlich aller in der Mobilitäts- und Kooperationsdatenbank eingetragener natürlicher Personen,
 - 2. Art-89-Förder- und Zuwendungsstellen (§ 2b Z 1 FOG), die Mobilitäten fördern, hinsichtlich jener natürlichen Personen, zu denen sie Daten gemäß Abs. 5 Z 2 bereitgestellt haben sowie
-- 3. Institutionen, die über eine aufrechte Teilnahmevereinbarung gemäß Abs. 8 verfügen, sowie Universitäten gemäß UG und Fachhochschul-Studiengänge und Fachhochschulen gemäß FHStG hinsichtlich jener natürlichen Personen, die
+- 3. Institutionen, die über eine aufrechte Teilnahmevereinbarung gemäß Abs. 8 verfügen, sowie Universitäten gemäß UG, Fachhochschulen gemäß FHG, Privathochschulen gemäß PrivHG und Pädagogische Hochschulen gemäß HG hinsichtlich jener natürlichen Personen, die
   - a) an einem Mobilitätsprogramm teilnehmen und
   - b) in einem Ausbildungs-, Arbeits-, Auftrags- oder Förderverhältnis zur abfrageberechtigten Institution stehen.
-(7) Zu Zwecken gemäß Abs. 1 und 2 dürfen nichtpersonenbezogene Berichte über Kooperationsabkommen dürfen abfragen:
+(7) Zu Zwecken gemäß Abs. 1 und 2 dürfen nichtpersonenbezogene Berichte über Kooperationsabkommen abfragen:
 - 1. die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung,
-- 2. Universitäten gemäß UG und Fachhochschul-Studiengänge und Fachhochschulen gemäß FHStG sowie die Institutionen, die über eine aufrechte Teilnahmevereinbarung gemäß Abs. 8 verfügen, jeweils über die von ihnen gemeldeten Kooperationsabkommen.
+- 2. Universitäten gemäß UG, Fachhochschulen gemäß FHG, Privathochschulen gemäß PrivHG und Pädagogische Hochschulen gemäß HG sowie die Institutionen, die über eine aufrechte Teilnahmevereinbarung gemäß Abs. 8 verfügen, jeweils über die von ihnen gemeldeten Kooperationsabkommen.
 (8) Institutionen mit Sitz im Inland, zu denen die in § 2b Z 7 FOG genannten Personen in einem Ausbildungs-, Arbeits-, Auftrags- oder Förderverhältnis stehen sowie Institutionen mit Sitz im Inland, die Kooperationsabkommen geschlossen haben, dürfen mit der OeAD-GmbH eine Vereinbarung über die Teilnahme an der zentralen Mobilitäts- und Kooperationsdatenbank gemäß den Abs. 5 bis 7 schließen. Ein Muster der jeweils aktuellen Fassung der Vereinbarung ist von der OeAD-GmbH im Internet zu veröffentlichen. Bereitgestellte Daten sind auch nach Kündigung einer derartigen Vereinbarung nicht aus der zentralen Mobilitäts- und Kooperationsdatenbank zu löschen.
 (9) Die OeAD-GmbH ist Verantwortlicher gemäß Art. 4 Nr. 7 DSGVO.
 (10) Soweit keine personenbezogenen Daten gemäß Art. 9 Abs. 1 DSGVO verarbeitet werden, erfüllen die im Rahmen der zentralen Mobilitäts- und Kooperationsdatenbank vorgenommenen Datenverarbeitungen die Voraussetzungen des Art. 35 Abs. 10 DSGVO für einen Entfall der Datenschutz-Folgenabschätzung, sodass insbesondere die OeAD-GmbH keine Datenschutz-Folgenabschätzung durchführen muss.
@@ -255,13 +263,14 @@ zu operationalisieren.
 § 12. Die OeAD-GmbH ist berechtigt, gegen Entgelt die Beratung und Vertretung der Finanzprokuratur in Anspruch zu nehmen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40225160","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
+<!-- {"label":"§ 13","id":"NOR40249050","since":"2022-12-31","amended_by":"BGBl. I Nr. 228/2022"} -->
 
 **Inkraft- und Außerkrafttreten**
 § 13. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2009 in Kraft.
 (2) § 1 Abs. 8, § 3 Abs. 2 Z 12, Abs. 4 und 5 sowie § 10a samt Überschrift in der Fassung des Datenschutz-Anpassungsgesetzes 2018 – Wissenschaft und Forschung, BGBl. I Nr. 31/2018, treten mit 25. Mai 2018 in Kraft.
 (3) § 9 Abs. 4 und § 10 Abs. 3 treten mit Ablauf des 24. Mai 2018 außer Kraft.
 (4) Das Inhaltsverzeichnis, § 1 Abs. 1 bis 3, § 2, § 3 Abs. 1, 2, 4 bis 4d und 5, § 4, § 5 zweiter Satz, § 6 Abs. 1a, Abs. 2 Z 1 und Abs 5, § 7 Abs. 1 letzter Satz, § 8 samt Überschrift, § 9 samt Überschrift, § 10 Abs. 1, § 10a Abs. 4 Z 8 lit. b und c, Abs. 5 Z 2 sowie Abs. 5a bis 8, § 11 Abs. 2, 3 und 6, die Überschrift zu § 13, § 13a samt Überschrift sowie § 14 in der Fassung der Forschungsfinanzierungsnovelle 2020, BGBl. I Nr. 75/2020, treten mit 1. Jänner 2021 in Kraft.
+(5) § 2 Abs. 3, § 3 Abs. 2 Z 14 bis 16, § 6 Abs. 2 Z 3, 6 und 7 und Schlussteil, § 6 Abs. 3 und 4 sowie 7 und 8, § 7 Abs. 2, § 10 Abs. 2, § 10a Abs. 5 Z 1, § 10a Abs. 5a und 5b, der Einleitungsteil des § 10a Abs. 6 Z 3, der Einleitungsteil des § 10a Abs. 7 sowie § 10a Abs. 7 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 228/2022 treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 13a
 <!-- {"label":"§ 13a","id":"NOR40225162","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
