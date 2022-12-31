@@ -4603,7 +4603,7 @@ Anm. 1: Art. 1 Z 75 der Novelle BGBl. I Nr. 157/2024 lautet: „In § 471 wird d
 § 513. Bei den Erhebungen im Gnadenverfahren sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 sinngemäß anzuwenden. Dem Verurteilten ist auf Verlangen Einsicht in die Ergebnisse der Erhebungen zu gewähren.
 
 ## § 514
-<!-- {"label":"§ 514","id":"NOR40240949","since":"2022-01-01","amended_by":"BGBl. I Nr. 243/2021"} -->
+<!-- {"label":"§ 514","id":"NOR40250164","since":"2022-12-31","amended_by":"BGBl. I Nr. 223/2022"} -->
 
 **6. TEIL**
 **Schlussbestimmungen**
@@ -4673,6 +4673,7 @@ Anm. 1: Art. 1 Z 75 der Novelle BGBl. I Nr. 157/2024 lautet: „In § 471 wird d
 (48) § 30 Abs. 1 Z 9b und 9c, § 31 Abs. 4 Z 2, § 100 Abs. 2 Z 1 und § 496 in der Fassung des Bundesgesetzes BGBl. I Nr. 159/2021 treten mit 1. September 2021 in Kraft.
 (49) § 76a, 134 Z 2, 2a, 2b, 3 und 5 und § 138 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 190/2021 treten mit dem auf den Tag der Kundmachung folgenden Monatsersten in Kraft.
 (50) § 209a Abs. 1 und § 209b in der Fassung des Bundesgesetzes BGBl. I Nr. 243/2021 treten mit 1. Jänner 2022 in Kraft. § 209b in der Fassung des genannten Bundesgesetzes ist auf Verfahren anzuwenden, in denen die Verständigung des Bundeskartellanwalts gemäß § 209b Abs. 1 nach dem 31. Dezember 2021 bei der Staatsanwaltschaft eingelangt ist; für andere Verfahren gilt weiterhin § 209b in der Fassung des Bundesgesetzes BGBl. I Nr. 27/2018. § 209a und § 209b in der Fassung des Bundesgesetzes BGBl. I Nr. 243/2021 treten mit Ablauf des 31. Dezember 2028 außer Kraft.
+(51) Die Einträge im Inhaltsverzeichnis zum 21. Hauptstück, § 48 Abs. 2, § 61 Abs. 1 Z 2, § 66a Abs. 2 Z 5, § 281 Abs. 1 Z 3 und 5 (Anm.: offensichtlich gemeint Z 3 und Z 8), § 345 Abs. 1 Z 4, die Abschnittsbezeichnung und Abschnittsüberschrift zum 1. Abschnitt des 21. Hauptstücks, §§ 429 bis 434g, die Abschnittsbezeichnung und Abschnittsüberschrift zum 2. Abschnitt des 21. Hauptstücks, § 435 Abs. 1, § 437, § 438, § 439 Abs. 1 und 2, § 440, § 441, § 442, die Abschnittsbezeichnung und Abschnittsüberschrift zum 3. und 4. Abschnitt des 21. Hauptstücks, § 492 Abs. 1, § 494a Abs. 2, § 495 Abs. 1 und § 497 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 223/2022, treten mit 1. März 2023 in Kraft; gleichzeitig tritt § 436 außer Kraft.
 
 ## § 515
 <!-- {"label":"§ 515","id":"NOR40050676","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
@@ -4682,7 +4683,7 @@ Anm. 1: Art. 1 Z 75 der Novelle BGBl. I Nr. 157/2024 lautet: „In § 471 wird d
 (2) Soweit in diesem Gesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 516
-<!-- {"label":"§ 516","id":"NOR40164041","since":"2014-08-12","amended_by":"BGBl. I Nr. 71/2014"} -->
+<!-- {"label":"§ 516","id":"NOR40250165","since":"2022-12-31","amended_by":"BGBl. I Nr. 223/2022"} -->
 
 **Übergangsbestimmungen**
 § 516. (1) Die durch das Strafprozessreformgesetz und das Bundesgesetz, BGBl. I Nr. 93/2007, geänderten Verfahrensbestimmungen dieses Bundesgesetzes sind in Strafverfahren nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines solchen Urteils ist jedoch im Sinne der neuen Verfahrensbestimmungen vorzugehen.
@@ -4697,9 +4698,10 @@ Anm. 1: Art. 1 Z 75 der Novelle BGBl. I Nr. 157/2024 lautet: „In § 471 wird d
 (8) Darüber hinaus kann die Oberstaatsanwaltschaft Wien Ermittlungsverfahren, die am 1. September 2011 bei einer Staatsanwaltschaft in ihrem Sprengel wegen der in § 20a Abs. 1 in der Fassung BGBl. I Nr. 108/2010 genannten Straftaten anhängig sind, der zuständigen Staatsanwaltschaft abnehmen und der WKStA übertragen, soweit dies aus den in § 20b Abs. 1 in der Fassung BGBl. I Nr. 108/2010genannten Gründen und zur Wahrung der Kontinuität des Ermittlungsverfahrens erforderlich ist.
 (9) Die Bestimmungen der §§ 194 Abs. 3 Z 1 und 209a Abs. 1 Z 1 in der Fassung des Bundesgesetzes, BGBl. I Nr. 108/2010, sind, soweit sie auf die Zuständigkeit der WKStA verweisen, bis zum Inkrafttreten der Bestimmungen über die Zuständigkeit der WKStA gemäß § 514 Abs. 13 in der Fassung des Bundesgesetzes, BGBl. I Nr. 108/2010 auf die KStA anzuwenden.
 (10) Die Bestimmungen der § 32 Abs. 1 und Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 sind in Strafverfahren nicht anzuwenden, in denen vor ihrem Inkrafttreten Anklage eingebracht wurde. Die Bestimmung des § 108a in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 ist in jenen Strafverfahren anzuwenden, die nach ihrem Inkrafttreten beginnen (§ 1 Abs. 2).
+(11) § 438 in der Fassung BGBl. I Nr. 71/2014 ist auf Betroffene nach § 21 Abs. 2 StGB bis zum 28. Februar 2027 anzuwenden.
 
 ## § 516a
-<!-- {"label":"§ 516a","id":"NOR40240950","since":"2022-01-01","amended_by":"BGBl. I Nr. 243/2021"} -->
+<!-- {"label":"§ 516a","id":"NOR40250166","since":"2022-12-31","amended_by":"BGBl. I Nr. 223/2022"} -->
 
 **Umsetzung von Richtlinien der Europäischen Union**
 § 516a. (1) §§ 50, 171 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 195/2013 dienen der Umsetzung der Richtlinie 2012/13/EU über das Recht auf Belehrung und Unterrichtung in Strafverfahren ABl. Nr. L 142 vom 01. 06. 2012 S 1.
@@ -4716,6 +4718,7 @@ Anm. 1: Art. 1 Z 75 der Novelle BGBl. I Nr. 157/2024 lautet: „In § 471 wird d
 (11) § 59 Abs. 5, § 61 Abs. 2, § 62 Abs. 2a und § 171 Abs. 4 Z 2 in der Fassung des Bundesgesetzes BGBl. I. Nr. 20/2020 dienen der Umsetzung der Richtlinie (EU) 2016/1919 über Prozesskostenhilfe für Verdächtige und beschuldigte Personen in Strafverfahren sowie für gesuchte Personen in Verfahren zur Vollstreckung eines Europäischen Haftbefehls, ABl. Nr. L 297 vom 04.11.2016 S. 1.
 (12) § 66b in der Fassung des Bundesgesetzblattes BGBl. I Nr. 148/2020 dient der Umsetzung der Richtlinie 2012/29/EU über Mindeststandards für die Rechte, die Unterstützung und den Schutz von Opfern von Straftaten sowie zur Ersetzung des Rahmenbeschlusses 2001/220/JI, ABl. Nr. L 315 vom 14.11.2012, S. 57.
 (13) § 209b in der Fassung des Bundesgesetzes BGBl. I Nr. 243/2021 dient der Umsetzung der Richtlinie 2019/1/EU zur Stärkung der Wettbewerbsbehörden der Mitgliedstaaten im Hinblick auf eine wirksamere Durchsetzung der Wettbewerbsvorschriften und zur Gewährleistung des reibungslosen Funktionierens des Binnenmarkts, ABl. Nr. L 11 vom 14.01.2019 S. 3.
+(14) § 66a Abs. 2 Z 5, § 431 Abs. 4 und § 434g Abs. 7 in der Fassung des Bundesgesetzblattes BGBl. I Nr. 223/2022 dienen der Umsetzung der Richtlinie 2012/29/EU über Mindeststandards für die Rechte, die Unterstützung und den Schutz von Opfern von Straftaten sowie zur Ersetzung des Rahmenbeschlusses 2001/220/JI, ABl. Nr. L 315 vom 14.11.2012 S. 57.
 
 ## § 517
 <!-- {"label":"§ 517","id":"NOR40050678","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
