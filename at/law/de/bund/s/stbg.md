@@ -740,12 +740,12 @@ und er dies der Behörde (§ 39) unter Bezugnahme auf dieses Bundesgesetz schrif
 § 64. Wer sich unter Berufung auf eine gemäß § 63c Abs. 1 erschlichene Staatsbürgerschaft, Bestätigung oder Urkunde soziale Leistungen, insbesondere Leistungen einer Kranken-, Unfall- oder Pensionsversicherung oder Leistungen aus dem Titel der Sozialhilfe, in Anspruch genommen hat, ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen. Wer soziale Leistungen in Anspruch genommen hat, deren Wert 3 000 Euro übersteigt, ist vom Gericht mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 
 ## § 64a
-<!-- {"label":"§ 64a","id":"NOR40244838","since":"2022-07-01","amended_by":"BGBl. I Nr. 83/2022"} -->
+<!-- {"label":"§ 64a","id":"NOR40249198","since":"2022-12-31","amended_by":"BGBl. I Nr. 221/2022"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 64a. (1) § 37 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
 (2) Die §§ 4, 5, 10 Abs. 1 bis 5, 10a, 11, 11a, 12, 13, 15, 16, 17, 19, 20, 24, 28, 34, 36, 38, 41, 46 und 66 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/1998 treten mit 1. Jänner 1999 in Kraft.
-(Anm.: Abs. 3 durch Art. 2 § 2 Abs. 2 Z 20, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
+(Anm. : Abs. 3 durch Art. 2 § 2 Abs. 2 Z 20, BGBl. I Nr. 2/2008, als nicht mehr geltend festgestellt)
 (4) Verfahren auf Grund eines vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 37/2006 erlassenen Zusicherungsbescheides nach § 20 Abs. 1 sind nach den Bestimmungen dieses Bundesgesetzes in der vor der durch das Bundesgesetz BGBl. I Nr. 37/2006 geänderten Fassung zu Ende zu führen.
 (5) Für Staatsbürgerschaftswerber, die vor dem 1. Jänner 2006 die Integrationsvereinbarung nach § 50a FrG 1997 eingegangen sind und diese entsprechend § 50c Abs. 1 FrG 1997, in der am 31. Dezember 2005 geltenden Fassung erfüllt haben, gilt der Nachweis nach § 10a Abs. 1 Z 1 als erbracht.
 (6) § 11a Abs. 4 Z 1, § 16 Abs. 1 Z 2 lit. c, § 16 Abs. 2 und § 41 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 4/2008 treten mit 1. Juli 2008 in Kraft.
@@ -780,12 +780,13 @@ Die Anzeige ist binnen neun Monaten ab Inkrafttreten dieser Bestimmung schriftli
 (31) § 22 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt mit Ablauf des Tages der Kundmachung in Kraft und mit Ablauf des 30. Juni 2022 außer Kraft. Mit dem Außerkrafttreten des § 22 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt § 22 Abs. 1 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 24/2020 wieder in Kraft.
 (32) Die §§ 9 und 16 Abs. 1 Z 2 lit. c in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2021 treten mit 1. Mai 2021 in Kraft.
 (33) Die §§ 10 Abs. 4 Z 2, 33 Abs. 3, 39a Abs. 8a und 58c Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2021 treten mit Ablauf des Tages der Kundmachung in Kraft. § 44 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2021 tritt mit Ablauf des Tages der Kundmachung in Kraft und findet ab dem Zeitpunkt Anwendung, den der Bundesminister für Inneres gemäß § 24 Abs. 6 letzter Satz EGovG im Bundesgesetzblatt kundmacht (Anm. 1).
-(34) § 39a Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 206/2021 tritt mit dem im Beschluss der Europäischen Kommission gemäß Art. 66 Abs. 2 der Verordnung (EU) 2018/1861 über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS) im Bereich der Grenzkontrollen, zur Änderung des Übereinkommens zur Durchführung des Übereinkommens von Schengen und zur Änderung und Aufhebung der Verordnung (EG) Nr. 1987/2006, ABI. Nr. L 312 vom 07.12.2018 S. 14, in der Fassung der Verordnung (EU) 2019/817, ABl. Nr. L 135 vom 22.05.2019 S. 27 festgelegten Tag in Kraft.
+(34) § 39a Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 206/2021 tritt mit dem im Beschluss der Europäischen Kommission gemäß Art. 66 Abs. 2 der Verordnung (EU) 2018/1861 über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS) im Bereich der Grenzkontrollen, zur Änderung des Übereinkommens zur Durchführung des Übereinkommens von Schengen und zur Änderung und Aufhebung der Verordnung (EG) Nr. 1987/2006, ABI. Nr. L 312 vom 07.12.2018 S. 14, in der Fassung der Verordnung (EU) 2019/817, ABl. Nr. L 135 vom 22.05.2019 S. 27 festgelegten Tag in Kraft (Anm. 2).
 (35) Die §§ 46 Abs. 1, 58c und 66 in der Fassung des Bundesgesetzes BGBl. I Nr. 48/2022 treten mit dem Monatsersten nach Kundmachung des Bundesgesetzes BGBl. I Nr. 48/2022 in Kraft. § 58c Abs. 5 ist auf Sachverhalte anzuwenden, in denen die Staatsbürgerschaft ab Inkrafttreten dieses Bundesgesetzes verloren wurde.
 (36) § 14 Abs. 1 Z 5 tritt mit dem Monatsersten nach Kundmachung des Bundesgesetzes BGBl. I Nr. 49/2022 in Kraft.
-(37) § 22 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt mit 1. Juli 2022 in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft. Mit dem Außerkrafttreten des § 22 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt § 22 Abs. 1 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 24/2020 wieder in Kraft.
+(37) § 22 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt mit 1. Juli 2022 in Kraft und mit Ablauf des 30. Juni 2023 außer Kraft. Mit dem Außerkrafttreten des § 22 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt § 22 Abs. 1 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 24/2020 wieder in Kraft.
 (_________________
-Anm. 1: gemäß BGBl. II Nr. 340/2023: 5.12.2023)
+Anm. 1: gemäß BGBl. II Nr. 340/2023: 5.12.2023
+Anm. 2: gemäß Art. 1 Durchführungsbeschluss (EU) 2023/201: 7.3.2023)
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40243225","since":"2022-05-01","amended_by":"BGBl. I Nr. 48/2022"} -->
