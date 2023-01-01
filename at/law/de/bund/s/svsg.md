@@ -180,7 +180,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 3. die Landesstellenausschüsse.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40244938","since":"2020-01-03","amended_by":"BGBl. I Nr. 92/2022"} -->
+<!-- {"label":"§ 17","id":"NOR40248127","since":"2023-01-01","amended_by":"BGBl. I Nr. 179/2022"} -->
 
 **Versicherungsvertreter/innen**
 § 17. (1) Die Verwaltungskörper bestehen aus Vertretern und Vertreterinnen der Versicherten (Versicherungsvertreter/innen).
@@ -197,10 +197,10 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 2. Bedienstete eines Versicherungsträgers und des Dachverbandes;
 - 3. Personen, die auf Grund einer von ihnen ausgeübten Erwerbstätigkeit mit einem Versicherungsträger oder dem Dachverband in regelmäßigen geschäftlichen Beziehungen stehen;
 - 4. Personen, über deren Vermögen ein Insolvenzverfahren eröffnet ist;
-- 5. Personen, deren fachliche Eignung nicht durch den Besuch einer regelmäßig vom Dachverband durchzuführenden Informationsveranstaltung für angehende Versicherungsvertreter/innen nachgewiesen ist.
+(Anm.: Z 5 aufgehoben durch Art. 4 Z 1, BGBl. I Nr. 179/2022)
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40210648","since":"2020-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR40248128","since":"2023-01-01","amended_by":"BGBl. I Nr. 179/2022"} -->
 
 **Bestellung der Versicherungsvertreter/innen**
 § 18. (1) Die Versicherungsvertreter/innen sind von den geschäftsführenden Organen der örtlich und sachlich zuständigen gesetzlichen beruflichen Vertretungen der nach dem GSVG, FSVG und BSVG Versicherten zu entsenden. Die gesetzlichen beruflichen Vertretungen haben die Entsendung nach dem Mandatsergebnis der Wahl zu ihrem jeweiligen satzungsgebenden Organ, die Wirtschaftskammern jedoch nach dem Mandatsergebnis der Wahlen zu den Fachorganisationen (Fachvertretungen), nach dem System d’Hondt unter sinngemäßer Anwendung von Abs. 2 lit. a und b vorzunehmen. Die Interessenvertretungen haben dabei möglichst im Einvernehmen mit den wahlwerbenden Gruppen vorzugehen. Soweit Versicherungsvertreter/innen für Landesstellenausschüsse zu nominieren sind, ist das Wahlergebnis auf Landesebene zu berücksichtigen. Bestehen solche Interessenvertretungen nicht, so sind die Versicherungsvertreter/innen von der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz zu entsenden.
@@ -214,7 +214,7 @@ Die Aufteilung gilt jeweils für die betreffende Amtsdauer. Vor Aufteilung der Z
 (3) Die Aufsichtsbehörde hat die in Betracht kommenden entsendeberechtigten Stellen aufzufordern, die Vertreter/innen innerhalb einer angemessenen Frist, die mindestens einen Monat zu betragen hat, zu entsenden. Verstreicht diese Frist ungenützt, so hat die Aufsichtsbehörde selbst die Versicherungsvertreter/innen zu bestellen. Im Fall der Säumigkeit einer gesetzlichen beruflichen Vertretung hat die Aufsichtsbehörde die auf diese gesetzliche berufliche Vertretung entfallenden Versicherungsvertreter/innen dabei nach dem System d’Hondt unter Zugrundelegung des Mandatsergebnisses der Wahl zum satzungsgebenden Organ dieser gesetzlichen beruflichen Vertretung unter sinngemäßer Anwendung des Abs. 1 zu bestellen, ohne an einen Vorschlag gebunden zu sein.
 (4) Die Versicherungsvertreter/innen der nach dem GSVG und nach dem FSVG Versicherten sind von den geschäftsführenden Organen der örtlich und sachlich zuständigen gesetzlichen beruflichen Vertretungen und auf die einzelnen von den entsendeberechtigten Stellen jeweils zu vertretenden Berufsgruppen in die Verwaltungskörper des Versicherungsträgers zu entsenden. Die gesetzlichen beruflichen Vertretungen haben die Entsendung nach dem Mandatsergebnis der Wahl zu ihrem jeweiligen satzungsgebenden Organ, die Wirtschaftskammern jedoch nach dem Mandatsergebnis der Wahlen zu den Fachorganisationen (Fachvertretungen), nach dem System d’Hondt unter sinngemäßer Anwendung von Abs. 2 lit. a und b vorzunehmen. Die Interessenvertretungen haben dabei im möglichsten Einvernehmen mit den wahlwerbenden Gruppen vorzugehen. Soweit Versicherungsvertreter/innen für Landesstellenausschüsse zu nominieren sind, ist das Wahlergebnis auf Landesebene zu berücksichtigen. Bestehen solche Interessenvertretungen nicht, so sind die Versicherungsvertreter/innen von der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz für die nach den ausgeübten artverwandten Erwerbstätigkeiten in Berufsgruppen zusammengefassten Versichertengruppen nach dem System d’Hondt zu entsenden.
 (5) Die Versicherungsvertreter/innen der nach dem BSVG Versicherten sind von den geschäftsführenden Organen der örtlich und sachlich zuständigen gesetzlichen beruflichen Vertretungen im Wege der Präsidentenkonferenz der Landwirtschaftskammern Österreichs in die Verwaltungskörper des Versicherungsträgers zu entsenden. Die Präsidentenkonferenz der Landwirtschaftskammern Österreichs hat die Entsendung in die Verwaltungskörper auf Vorschlag der jeweils wahlwerbenden Gruppe nach dem System d’Hondt unter sinngemäßer Anwendung von Abs. 2 lit. a und b vorzunehmen. Dabei ist die Summe der auf die einzelnen wahlwerbenden Gruppen entfallenden gültigen Stimmen bei den Wahlen zu den satzungsgebenden Organen der gesetzlichen beruflichen Vertretungen der nach dem BSVG Versicherten zu Grunde zu legen. Soweit Versicherungsvertreter/innen für Landesstellenausschüsse zu nominieren sind, ist das Wahlergebnis auf Landesebene zu berücksichtigen.
-(6) Bei der Entsendung nach den Abs. 1, 4 und 5 ist auf die fachliche Eignung (§ 17 Abs. 6 Z 5) und durch ein ausgewogenes Verhältnis an Versicherungsvertreterinnen und Versicherungsvertretern auf das Erreichen der Geschlechterparität in den Verwaltungskörpern Bedacht zu nehmen. Unzulässig ist die gleichzeitige Entsendung ein und derselben Person als Versicherungsvertreter/in
+(6) Bei der Entsendung nach den Abs. 1, 4 und 5 ist auf die fachliche Eignung und durch ein ausgewogenes Verhältnis an Versicherungsvertreterinnen und Versicherungsvertretern auf das Erreichen der Geschlechterparität in den Verwaltungskörpern Bedacht zu nehmen. Unzulässig ist die gleichzeitige Entsendung ein und derselben Person als Versicherungsvertreter/in
 - 1. sowohl in den Verwaltungsrat als auch in einen Landesstellenausschuss desselben Versicherungsträgers;
 - 2. in die Verwaltungskörper mehrerer Versicherungsträger.
 (7) Scheidet ein Versicherungsvertreter/eine Versicherungsvertreterin dauernd aus seinem/ihrem Amt aus, so hat die Stelle, die die ausgeschiedene Person entsendet hat, für den Rest der Amtsdauer einen neuen Versicherungsvertreter/eine neue Versicherungsvertreterin zu bestellen. Ist die Neubestellung durch eine Enthebung (§ 20) erforderlich geworden und tritt nachträglich die Entscheidung über diese Enthebung außer Kraft, so erlöschen mit dem gleichen Zeitpunkt die rechtlichen Wirkungen der Neubestellung.
@@ -227,7 +227,7 @@ Die Aufteilung gilt jeweils für die betreffende Amtsdauer. Vor Aufteilung der Z
 (2) Der Versicherungsvertreter/Die Versicherungsvertreterin hat von der Annahme seiner/ihrer Bestellung den Versicherungsträger nachweislich in Kenntnis zu setzen und ist unbeschadet des § 22 zweiter Satz ab dem Zeitpunkt des Einlangens dieser Mitteilung bei der Versicherungsanstalt zur Ausübung seines/ihres Amtes ab dem Zeitpunkt, ab dem er/sie bestellt ist, berechtigt.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40210650","since":"2020-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR40248129","since":"2023-01-01","amended_by":"BGBl. I Nr. 179/2022"} -->
 
 **Enthebung von Versicherungsvertreter/inne/n**
 § 20. (1) Ein Versicherungsvertreter/eine Versicherungsvertreterin ist seines/ihres Amtes zu entheben:
@@ -235,8 +235,9 @@ Die Aufteilung gilt jeweils für die betreffende Amtsdauer. Vor Aufteilung der Z
 - 2. wenn der Versicherungsvertreter/die Versicherungsvertreterin seine/ihre Pflichten verletzt;
 - 3. wenn ein Versicherungsvertreter/eine Versicherungsvertreterin, unbeschadet der Bestimmung des § 17 Abs. 2 zweiter Satz, seit mehr als drei Monaten nicht mehr jener Gruppe der Versicherten angehört, für die er/sie bestellt wurde;
 - 4. wenn ein wichtiger persönlicher Grund zur Enthebung vorliegt und der Versicherungsvertreter/die Versicherungsvertreterin seine/ihre Enthebung unter Berufung darauf beantragt;
-- 5. wenn einer der im § 17 Abs. 6 genannten Ausschließungsgründe nach der Entsendung eingetreten ist.
-Vor der Enthebung des Versicherungsvertreters/der Versicherungsvertreterin nach Z 4 oder 5 ist die zur Entsendung berufene Stelle anzuhören.
+- 5. wenn einer der im § 17 Abs. 6 genannten Ausschließungsgründe nach der Entsendung eingetreten ist;
+- 6. wenn er/sie den Besuch einer regelmäßig vom Dachverband durchzuführenden Informationsveranstaltung für angehende Versicherungsvertreter/innen nicht innerhalb von zwölf Monaten nach der Entsendung nachweist.
+Vor der Enthebung des Versicherungsvertreters/der Versicherungsvertreterin nach den Z 4 bis 6 ist die zur Entsendung berufene Stelle anzuhören.
 (2) Die Enthebung des Obmannes/der Obfrau und seines/ihres Stellvertreters bzw. seiner/ihrer Stellvertreterin sowie der Vorsitzenden der Landesstellenausschüsse und ihrer Stellvertreter/innen steht der Aufsichtsbehörde, die der sonstigen Versicherungsvertreter/innen dem Obmann/der Obfrau bzw. dem/der Vorsitzenden des jeweiligen Landesstellenausschusses zu.
 (3) Die Aufsichtsbehörde kann Versicherungsvertreter/innen auf begründeten Antrag der zur Entsendung berufenen Stelle ihres Amtes entheben.
 (4) Vor der Enthebung eines Versicherungsvertreters/einer Versicherungsvertreterin nach Abs. 1 Z 1 bis 3 sowie Abs. 2 und 3 ist diesem/dieser Gelegenheit zur Äußerung zu geben und gleichzeitig die zur Entsendung berufene Stelle zu verständigen. Der vom Obmann/der Obfrau oder vom/von der Vorsitzenden eines Landesstellenausschusses enthobenen Person steht das Recht der Beschwerde zu. Sie ist binnen zwei Wochen nach Zustellung des Beschlusses über die Enthebung bei der Aufsichtsbehörde einzubringen.
