@@ -25,7 +25,7 @@ language_status: "official"
 § 2. Sind Einkünfte aus der Gestellung von Arbeitskräften zur inländischen Arbeitsausübung von im Ausland ansässigen Personen auf Grund von Doppelbesteuerungsabkommen von einer inländischen Abzugsbesteuerung zu entlasten, kann diese Entlastung nach Maßgabe der folgenden Bestimmungen in unmittelbarer Anwendung der Doppelbesteuerungsabkommen an der Quelle (§ 3) oder im Wege einer Rückerstattung (§ 4) herbeigeführt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40246882","since":"2022-09-01"} -->
+<!-- {"label":"§ 3","id":"NOR40246887","since":"2023-01-01"} -->
 
 **Entlastung an der Quelle**
 § 3. (1) Für die Entlastung an der Quelle gelten die §§ 1 bis 6 der Verordnung des Bundesministers für Finanzen betreffend die Entlastung von der Abzugsbesteuerung auf Grund von Doppelbesteuerungsabkommen – DBA-Entlastungsverordnung, BGBl. III Nr. 92/2005, in der jeweils geltenden Fassung.
@@ -34,7 +34,7 @@ language_status: "official"
   - a) 70 % der Abzugsteuer vom Gestellungsentgelt (§ 1) einbehalten und abgeführt wird oder
   - b) für die überlassenen Arbeitskräfte ein Lohnsteuerabzug im Sinne des § 47 Abs. 1 lit. b EStG 1988 durchgeführt wird.
 - 2. In allen anderen Fällen kann das Finanzamt für Großbetriebe über Antrag eines abkommensberechtigten Arbeitskräfteüberlassungsunternehmens bei Vergütungen für die Gestellung von Arbeitskräften zur inländischen Arbeitsausübung zeitlich befristet durch Bescheid eine Entlastung an der Quelle zulassen, wenn sichergestellt ist, dass keine Umgehungsgestaltung vorliegt und
-(Anm.: lit. a tritt mit 1.1.2023 in Kraft)
+  - a) 70 % der Abzugsteuer vom Gestellungsentgelt (§ 1) einbehalten und abgeführt wird oder
   - b) für die überlassenen Arbeitskräfte ein Lohnsteuerabzug im Sinne des § 47 Abs. 1 lit. b EStG 1988 vorgenommen wird sowie das ausländische Arbeitskräfteüberlassungsunternehmen die Pflichten des Arbeitgebers im Sinne des § 82 EStG 1988 wahrnimmt.
 Gestellungsnehmer können die Entlastung an der Quelle für jene Zeiträume vornehmen, für die ihnen eine Kopie dieses Bescheides (Befreiungsbescheid) vorliegt.
 (3) Das Arbeitskräfteüberlassungsunternehmen hat vor Stellung des Antrages im Sinne des Abs. 2 Z 2 elektronisch eine Vorausmeldung beim Finanzamt für Großbetriebe abzugeben (Abs. 4). Der Antrag kann ausschließlich mittels des mit einer Übermittlungsbestätigung versehenen, unterfertigten und mit der Ansässigkeitsbescheinigung der ausländischen Abgabenverwaltung ergänzten Ausdruckes der Vorausmeldung gestellt werden.
@@ -48,7 +48,7 @@ Gestellungsnehmer können die Entlastung an der Quelle für jene Zeiträume vorn
   - d) das voraussichtliche Bruttoleistungsentgelt;
   - e) der Beginn und das voraussichtliche Ende der Gestellung;
   - f) Daten zu den überlassenen Arbeitnehmern: Vor- und Familienname, Staatsbürgerschaft, Geburtsdatum, Sozialversicherungsträger und -nummer, Adresse und Staat des Wohnsitzes, Art der Tätigkeit und Verwendung des Arbeitnehmers, Angaben über das Vorhandensein einer Ansässigkeitsbescheinigung des eingesetzten Arbeitnehmers, Angaben über das dem Arbeitnehmer nach österreichischen Rechtsvorschriften gebührende Entgelt;
-(Anm.: lit. g tritt mit 1.1.2023 in Kraft)
+  - g) Erklärung, ob eine pauschale Entlastung an der Quelle gemäß Abs. 2 Z 2 lit. a in Anspruch genommen wird;
   - h) Zusätzlich zu den nach lit. a bis g erforderlichen Angaben können weitere ergänzende Angaben sowie die Übermittlung ergänzender Unterlagen vorgesehen werden.
 - 4. Das ausgefüllte Web-Formular im Sinne der Z 1 ist über die im Web-Formular vorgesehene elektronische Übermittlungsfunktion einzureichen. Nach Einlangen des Web-Formulars (Vorausmeldung) ist elektronisch ein Antrag in einem plattformunabhängigen Dateiformat zu erzeugen, der mit einer zu generierenden Transaktionsnummer zu versehen und dem Arbeitskräfteüberlassungsunternehmen zur Verfügung zu stellen ist.
 
