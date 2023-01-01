@@ -43,7 +43,7 @@ und
 (2) Vom Erfordernis einer Gerichtspraxis kann bei einem Aufnahmewerber, der als Rechtspfleger tätig war, teilweise abgesehen werden. Das Ausmaß der Nachsicht hat sich nach dem Verwendungserfolg, dem Arbeitsgebiet und der Dauer der bisherigen Rechtspflegertätigkeit zu richten.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40125864","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 2a","id":"NOR40249632","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Studium des österreichischen Rechts**
 § 2a. (1) Das zur Aufnahme in den richterlichen Vorbereitungsdienst erforderliche Studium des österreichischen Rechts ist an einer Universität zurückzulegen und mit einem rechtswissenschaftlichen akademischen Grad abzuschließen, wobei diesem auch mehrere Studien (§§ 54 ff Universitätsgesetz 2002, BGBl. I Nr. 120/2002) zu Grunde liegen können. Die Studiendauer hat mindestens vier Jahre mit einem Arbeitsaufwand von zumindest 240 ECTS-Anrechnungspunkten (§ 51 Abs. 2 Z 26 Universitätsgesetz 2002) zu betragen.
@@ -59,15 +59,16 @@ Diese Wissensgebiete sind in einem zur Sicherstellung der für die Ausübung des
 150 ECTS-Anrechnungspunkte zu entfallen haben. Der Nachweis der Kenntnisse ist durch positiv abgelegte Prüfungen und/oder positiv beurteilte schriftliche Arbeiten einschließlich der Arbeit nach Abs. 4 zu erbringen, wobei der Gegenstand der Prüfung oder Arbeit jeweils auch mehreren Wissengebieten entnommen sein kann.
 (3) Im Rahmen des Studiums ist auch eine schriftliche, positiv beurteilte Arbeit zu erstellen, deren inhaltlicher Schwerpunkt auf einem oder mehreren der in Abs. 2 genannten rechtswissenschaftlichen Wissensgebiete gelegen sein muss und die dem Nachweis der Fähigkeit zum selbständigen rechtswissenschaftlichen Arbeiten dient.
 (4) Ein von einem österreichischen Staatsangehörigen an einer Universität zurückgelegtes und mit einem rechtswissenschaftlichen akademischen Grad abgeschlossenes anderes rechtswissenschaftliches Studium entspricht nur bei Gleichwertigkeit den Erfordernissen nach Abs. 1. Die Gleichwertigkeit der Ausbildung und ihrer Inhalte ist dann gegeben, wenn die Kenntnisse und Fähigkeiten des Studienabsolventen den durch Absolvierung eines Studiums des österreichischen Rechts nach den Abs. 2 und 3 bescheinigten Kenntnissen und Fähigkeiten entsprechen. Die Prüfung der Gleichwertigkeit, gegebenenfalls auch deren Herstellung bei nur teilweiser Entsprechung hat nach den Vorschriften des ersten Abschnittes des Ausbildungs- und Berufsprüfungsanrechnungsgesetzes (ABAG), BGBl. Nr. 523/1987, zu erfolgen.
+(5) Ist fraglich, ob das von der Aufnahmewerberin oder dem Aufnahmewerber abgeschlossene Studium des österreichischen Rechts den Voraussetzungen der Abs. 1 bis 4 entspricht, kann die Präsidentin oder der Präsident des Oberlandesgerichts als oder im Wege der oder des Präses der gemäß des § 5 Abs. 3 Ausbildungs- und Berufsprüfungs-Anrechnungsgesetzes – ABAG, BGBl. Nr. 523/1987, zuständigen Ausbildungsprüfungskommission ein Gutachten eines oder mehrerer Prüfungskommissärinnen oder Prüfungskommissäre aus dem Kreis der Universitätsprofessorinnen und Universitätsprofessoren (§ 3 Abs. 2 ABAG) einholen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40230440","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 3","id":"NOR40249633","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Aufnahmeverfahren**
-§ 3. (1) Die Präsidentin oder der Präsident des Oberlandesgerichtes hat das Vorliegen der Aufnahmeerfordernisse zu prüfen und dabei durch die dafür erforderliche Einsichtnahme in die Verfahrensautomation Justiz im Rahmen einer schriftlich dokumentierten Verarbeitung zu erheben, ob der Ausschlussgrund nach § 2 Abs. 1a Z 2 vorliegt. Die abgefragten personenbezogenen Daten und besonderen Kategorien personenbezogener Daten dürfen nur solange verarbeitet werden, als dies zur Zweckerreichung unbedingt erforderlich ist. Die Präsidentin oder der Präsident des Oberlandesgerichtes hat überdies eine Strafregisterauskunft gemäß § 9 des Strafregistergesetzes 1968, BGBl. Nr. 277/1968, einzuholen und schriftlich dokumentiert zu verarbeiten und diese nach ihrer Überprüfung unverzüglich zu löschen. Der weiteren Prüfung sind die Äußerungen der während der Gerichtspraxis mit der Ausbildung der Aufnahmewerberin oder des Aufnahmewerbers beauftragt gewesenen Richterinnen und Richter sowie der Leiterinnen und Leiter der Übungskurse zugrunde zu legen. Hat die Aufnahmewerberin oder der Aufnahmewerber weitere gemäß § 15 einrechenbare Praxiszeiten zurückgelegt, ist auch auf die darüber ausgestellten Zeugnisse oder Verwendungsbestätigungen Bedacht zu nehmen. In jedem Fall hat sich die Präsidentin oder der Präsident des Oberlandesgerichtes persönlich oder durch beauftragte Richterinnen und Richter in einem Gespräch mit der Aufnahmewerberin oder dem Aufnahmewerber von deren oder dessen Eignung zu vergewissern und einen Eindruck über die Gesamtpersönlichkeit zu verschaffen.
-(2) Die Präsidentin oder der Präsident des Oberlandesgerichtes hat nach Maßgabe der zur Verfügung stehenden Planstellen der Bundesministerin oder dem Bundesminister für Justiz Aufnahmewerber zur Ernennung vorzuschlagen. Der Vorschlag ist zu begründen und samt den Aufnahmegesuchen und den Nachweisen über die Aufnahmeerfordernisse vorzulegen.
+§ 3. (1) Die Präsidentin oder der Präsident des Oberlandesgerichtes hat das Vorliegen der Aufnahmeerfordernisse zu prüfen und dabei durch die dafür erforderliche Einsichtnahme in die Verfahrensautomation Justiz im Rahmen einer schriftlich dokumentierten Verarbeitung zu erheben, ob der Ausschlussgrund nach § 2 Abs. 1a Z 2 vorliegt. Die abgefragten personenbezogenen Daten und besonderen Kategorien personenbezogener Daten dürfen nur solange verarbeitet werden, als dies zur Zweckerreichung unbedingt erforderlich ist. Die Präsidentin oder der Präsident des Oberlandesgerichtes hat überdies eine Strafregisterauskunft gemäß § 9 des Strafregistergesetzes 1968, BGBl. Nr. 277/1968, einzuholen und schriftlich dokumentiert zu verarbeiten und diese nach ihrer Überprüfung unverzüglich zu löschen. Der weiteren Prüfung sind die Äußerungen der während der Gerichtspraxis mit der Ausbildung der Aufnahmewerberin oder des Aufnahmewerbers beauftragt gewesenen Richterinnen und Richter sowie der Leiterinnen und Leiter der Übungskurse zugrunde zu legen. Hat die Aufnahmewerberin oder der Aufnahmewerber weitere gemäß § 15 einrechenbare Praxiszeiten zurückgelegt, ist auch auf die darüber ausgestellten Zeugnisse oder Verwendungsbestätigungen Bedacht zu nehmen. In jedem Fall hat sich die Präsidentin oder der Präsident des Oberlandesgerichts persönlich oder durch beauftragte Richterinnen und Richter in einem Gespräch mit der Bewerberin oder dem Bewerber vom Vorliegen der Aufnahmeerfordernisse zu vergewissern, einen Eindruck über die Gesamtpersönlichkeit zu verschaffen und unter Einbindung der Oberstaatsanwaltschaft, der Vereinigung der österreichischen Richterinnen und Richter (§ 73a Abs. 2 des Gerichtsorganisationsgesetzes – GOG, RGBl. Nr. 217/1896) und der Gewerkschaft Öffentlicher Dienst dem Außensenat beim Oberlandesgericht (§ 36a) die Bewerberinnen und Bewerber bekannt zu geben. Anzuschließen sind eine kurze Einschätzung, ob die Aufnahmeerfordernisse vorliegen oder nicht, allfällige Stellungnahmen der Oberstaatsanwaltschaft, der Vereinigung der österreichischen Richterinnen und Richter und der Gewerkschaft Öffentlicher Dienst sowie alle relevanten Bewerbungsunterlagen zu jenen Bewerberinnen und Bewerbern, bei denen das Vorliegen der Aufnahmeerfordernisse bejaht wird. Über Anforderung des Außensenates sind diesem auch Bewerbungsunterlagen für nicht als geeignet eingeschätzte Bewerberinnen oder Bewerber vorzulegen.
+(2) Der Außensenat beim Oberlandesgericht hat der Bundesministerin oder dem Bundesminister für Justiz aus den Bewerberinnen und Bewerbern einen Besetzungsvorschlag zu erstatten. Die Oberstaatsanwaltschaft ist auf ihren Antrag anzuhören und kann dem Außensenat eine Äußerung vorlegen. Sie hat das Recht, bei einer Anhörung nach § 32a Abs. 1 anwesend zu sein und an die Bewerberin oder den Bewerber Fragen zu stellen.
 (3) Unter mehreren Aufnahmewerbern ist denjenigen der Vorzug zu geben, bei denen nach Abwägung der sich aus § 54 Abs. 1 ergebenden Eignungskriterien die Eignung für den Richterberuf in höherem Maße gegeben ist.
-(4) Ist fraglich, ob das vom Aufnahmewerber abgeschlossene Studium des österreichischen Rechts den Voraussetzungen des § 2a entspricht, kann die Präsidentin oder der Präsident des Oberlandesgerichtes als oder im Wege des Präses der gemäß § 5 Abs. 3 Ausbildungs- und Berufsprüfungs-Anrechnungsgesetz – ABAG, BGBl. Nr. 523/1987, zuständigen Ausbildungsprüfungskommission ein Gutachten eines oder mehrerer Prüfungskommissäre aus dem Kreis der Universitätsprofessoren (§ 3 Abs. 2 ABAG) einholen.
+(Anm.: Abs. 4 aufgehoben durch Art. 4 Z 7, BGBl. I Nr. 205/2022)
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR12094556","since":"1979-07-01","amended_by":"BGBl. Nr. 136/1979"} -->
@@ -89,7 +90,7 @@ Ich gelobe, daß ich die in der Republik Österreich geltende Rechtsordnung unve
 § 6. Die dienstliche Anwesenheit des Richteramtsanwärters hat sich nach den Erfordernissen der Ausbildung zu bestimmen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12107789","since":"1995-10-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 7","id":"NOR40249634","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Kündigung des Dienstverhältnisses**
 § 7. (1) Das Dienstverhältnis kann vom Präsidenten des Oberlandesgerichtes mit Bescheid zum Ende jedes Kalendermonates gekündigt werden. Die Kündigungsfrist beträgt während des ersten halben Jahres des richterlichen Vorbereitungsdienstes ein Monat, danach zwei Monate und nach dem zweiten Jahr des richterlichen Vorbereitungsdienstes drei Monate. Bei der Berechnung der Dauer des richterlichen Vorbereitungsdienstes ist § 13 sinngemäß anzuwenden.
@@ -101,6 +102,15 @@ Ich gelobe, daß ich die in der Republik Österreich geltende Rechtsordnung unve
 - 5. unbefriedigender Arbeitserfolg;
 - 6. pflichtwidriges Verhalten im oder außer Dienst.
 (3) Die Kündigung wegen pflichtwidrigen Verhaltens ist während eines Disziplinarverfahrens über dieses Verhalten unzulässig. Die Kündigung ist auch unzulässig, wenn das pflichtwidrige Verhalten Gegenstand eines Disziplinarverfahrens gewesen ist, das durch Einstellung oder Freispruch geendet hat.
+(4) Die oder der Bedienstete im provisorischen Dienstverhältnis darf nicht aufgrund der Beantragung, Inanspruchnahme oder Ausübung
+- 1. einer Herabsetzung der Auslastung zur Betreuung eines Kindes nach § 76a,
+- 2. einer Pflegeteilzeit nach § 76e,
+- 3. einer zulässigen Nebenbeschäftigung nach § 63,
+- 4. eines Frühkarenzurlaubes nach § 75f oder
+- 5. einer Pflegefreistellung nach § 75c
+gekündigt werden. Gleiches gilt für das Verlangen nach Zurverfügungstellung von Informationen zum Dienstverhältnis gemäß Art. VIII.
+(5) Wird die oder der Bedienstete während der Probezeit gekündigt und ist sie oder er der Ansicht, aufgrund eines in Abs. 4 genannten Umstandes gekündigt worden zu sein, kann sie oder er eine schriftliche Begründung der Kündigung verlangen.
+(6) Ist die oder der Bedienstete der Ansicht, aufgrund eines in Abs. 4 Z 3 bis 5 genannten Umstandes oder des Verlangens nach Zurverfügungstellung von Informationen zum Dienstverhältnis gemäß Art. VIII gekündigt worden zu sein, trägt der Dienstgeber die Beweislast dafür, dass die Kündigung aus anderen Gründen erfolgt ist.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40048345","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -207,12 +217,13 @@ stattfinden.
 § 15. Die vor der Ernennung zum Richteramtsanwärter zurückgelegte Praxis als Rechtspraktikant, bei der Finanzprokuratur oder bei einer anderen Dienststelle der Verwaltung, als Rechtsanwaltsanwärter oder Notariatskandidat ist vom Präsidenten des Oberlandesgerichtes ganz oder teilweise in den Ausbildungsdienst einzurechnen, soweit durch diese Praxis eine den Zwecken des Ausbildungsdienstes entsprechende Verwendung und Ausbildung des Richteramtsanwärters gewährleistet ist. Im Einrechnungsbescheid ist festzustellen, ob, welche und in welchem Umfang im § 9 Abs. 2 aufgezählte Ausbildungsstationen ersetzt werden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40125865","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 16","id":"NOR40249635","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Richteramtsprüfung**
 § 16. (1) Durch die Richteramtsprüfung sollen die für den Gerichtsdienst nötigen theoretischen und praktischen Kenntnisse und die Fähigkeit des Kandidaten zur gewandten und richtigen rechtlichen Beurteilung und Entscheidung von Zivil- und von Straffällen nachgewiesen werden.
 (2) Die Richteramtsprüfung ist schriftlich und mündlich abzulegen. Sie hat mit der schriftlichen Prüfung zu beginnen.
 (3) Gegenstand der schriftlichen Prüfung sind zwei an Hand von Gerichtsakten unter Aufsicht zu verfassende Klausurarbeiten über je ein Thema aus dem Zivilrecht und dem Strafrecht. Diese Arbeiten sind an zwei verschiedenen Tagen innerhalb eines Zeitraumes von längstens je zehn Stunden anzufertigen. Dem Kandidaten ist die Benützung der Gesetzesausgaben und der literarischen Behelfe gestattet; ausgenommen sind Sammlungen von Musterbeispielen und Formularbücher.
+(3a) Verwendet eine Prüfungswerberin oder ein Prüfungswerber unerlaubte Hilfsmittel, bedient sie oder er sich bei der Ablegung der Prüfung unzulässigerweise einer anderen Person oder liegt aus sonstigen Gründen eine vorgetäuschte Leistung vor, so ist die Prüfung nicht zu beurteilen oder deren bereits erfolgte Beurteilung im Nachhinein für ungültig zu erklären. Die nicht beurteilte oder in ihrer Beurteilung für ungültig erklärte Prüfung ist auf die Gesamtzahl der Prüfungsantritte (§ 23 Abs. 1) anzurechnen.
 (4) Folgende Gebiete der österreichischen Rechtsordnung – hinsichtlich der Z 1 bis 8 unter Berücksichtigung bestehender europarechtlicher und internationaler Bezüge – sind insbesondere in ihrer praktischen Anwendung durch die Gerichte Gegenstände der mündlichen Prüfung:
 - 1. bürgerliches Recht einschließlich des Internationalen Privatrechts sowie das Arbeits- und Sozialrecht;
 - 2. Unternehmensrecht einschließlich des Wechsel- und Scheckrechts, des Immaterialgüterrechts sowie des gewerblichen Rechtsschutzes;
@@ -224,7 +235,7 @@ stattfinden.
 - 8. Verfahrensleitung und Verhandlungsführung durch den Richter einschließlich des adäquaten Umgangs mit besonderen Verhandlungssituationen, die Gestaltung richterlicher Entscheidungen und Verfügungen, die Besorgung der Aufgaben der Staatsanwaltschaft, die Zusammenarbeit und Koordination zwischen Justiz- und Exekutivorganen sowie Opferschutzeinrichtungen und Interventionsstellen sowie die Gewaltprävention und das Gewaltschutzrecht;
 - 9. Grundzüge des materiellen und formellen Europarechts, insbesondere Vorabentscheidungsverfahren.
 (5) Die mündliche Prüfung ist nicht öffentlich und soll mindestens zwei Stunden dauern. Die gleichzeitige Vornahme der Prüfung ist nur mit zwei Kandidaten zulässig; in diesem Falle soll die Prüfung mindestens drei Stunden dauern.
-(6) (Anm.: aufgehoben durch BGBl. I Nr. 96/2007)
+(Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 96/2007)
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40048352","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -246,6 +257,12 @@ stattfinden.
 § 19. (1) Die mündliche Richteramtsprüfung ist vor fünf Prüfungskommissären abzulegen; mindestens zwei müssen Richter, einer Rechtsanwalt sein. Von den Richtern muß einer Mitglied des Oberlandesgerichtes sein.
 (2) Der Präsident des Oberlandesgerichtes hat für die einzelne Richteramtsprüfung den Vorsitzenden und die anderen Prüfungskommissäre zu bestimmen. Die Auswahl und Begutachtung der schriftlichen Arbeiten hat er Prüfungskommissären zu übertragen, die Richter sind oder waren.
 (3) Wer zu einem Kandidaten in einem im § 34 angeführten Angehörigkeitsverhältnis steht oder diesen gemäß § 9a ausgebildet hat, kann nicht dessen Prüfungskommissär sein.
+
+## § 19a
+<!-- {"label":"§ 19a","id":"NOR40249667","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
+
+**Vergütung für Prüfungstätigkeit**
+§ 19a. Soweit § 25 Abs. 1 des Gehaltsgesetzes 1956 – GehG, BGBl. Nr. 54/1956, nicht bereits unmittelbar anwendbar ist, haben die Mitglieder der Richteramtsprüfungskommission unter sinngemäßer Anwendung dieser Bestimmung einen Anspruch auf Vergütung für ihre Prüfungstätigkeit.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40230443","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
@@ -309,14 +326,14 @@ stattfinden.
 (4) Die Ernennung des Richters auf eine andere Planstelle derselben Gehaltsgruppe (Versetzung) bedarf weder eines Bewerbungsgesuches noch der Einholung eines Besetzungsvorschlages der Personalsenate, wenn sie in Vollziehung eines Erkenntnisses des Disziplinargerichtes oder des Dienstgerichtes erfolgt. Die Bundesministerin oder der Bundesminister für Justiz soll jedoch vor Durchführung von Versetzungen innerhalb eines Oberlandesgerichtssprengels ein Gutachten des Personalsenates des Oberlandesgerichtes, in anderen Fällen ein Gutachten des Personalsenates des Obersten Gerichtshofes einholen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40230445","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 26","id":"NOR40249636","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Ernennungserfordernisse**
 § 26. (1) Zum Richter kann nur ernannt werden, wer
 - 1. die für den richterlichen Vorbereitungsdienst vorgesehenen Aufnahmeerfordernisse erfüllt,
 - 2. die Richteramtsprüfung bestanden hat und
 - 3. eine insgesamt vierjährige Rechtspraxis, davon zumindest ein Jahr im richterlichen Vorbereitungsdienst zurückgelegt hat.
-Die restliche Zeit der Rechtspraxis kann in jeder der im § 15 genannten Verwendungen zurückgelegt worden sein. Bei der Berechnung der Dauer der außerhalb des Ausbildungsdienstes zurückgelegten Rechtspraxis ist § 13 anzuwenden.
+Bei der Berechnung der Dauer der außerhalb des Ausbildungsdienstes zurückgelegten Rechtspraxis ist § 13 anzuwenden.
 (2) Universitätsprofessoren der rechtswissenschaftlichen Fakultät einer inländischen Universität, die für die im § 16 Abs. 4 Z 1 bis 4 angeführten Fächer ernannt sind, können auch ohne die Erfordernisse nach Abs. 1 zu Richtern ernannt werden.
 (3) Vom Erfordernis der einjährigen Rechtspraxis im richterlichen Vorbereitungsdienst nach Abs. 1 Z 3 kann die Bundesministerin oder der Bundesminister für Justiz Nachsicht erteilen, wenn kein gleichwertiger Mitbewerber aufgetreten ist, der die Ernennungserfordernisse erfüllt.
 
@@ -361,13 +378,18 @@ Ich schwöre, daß ich die in der Republik Österreich geltende Rechtsordnung un
 (3) Die Bewerbungsgesuche sind im Dienstweg an den Präsidenten des Gerichtshofes zu richten, dessen Personalsenat zur Erstattung des ersten Besetzungsvorschlages zuständig ist. Bewerbungsgesuche um die Planstellen des Präsidenten und der Vizepräsidenten des Obersten Gerichtshofes sind an das Bundesministerium für Justiz zu richten.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40230448","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 32","id":"NOR40249637","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Besetzungsvorschläge**
-§ 32. (1) Für die Planstellen bei den Bezirksgerichten und beim Gerichtshof erster Instanz, mit Ausnahme der Planstellen der (des) Vizepräsidenten und des Präsidenten, hat der Personalsenat des Gerichtshofes erster Instanz einen Besetzungsvorschlag zu erstatten. Der Besetzungsvorschlag ist dem Oberlandesgericht vorzulegen, dessen Außensenat einen weiteren Besetzungsvorschlag zu erstatten hat. Beide Besetzungsvorschläge sind an das Bundesministerium für Justiz weiterzuleiten.
-(2) Für die Planstellen der Vizepräsidenten und der Präsidenten der Gerichtshöfe erster Instanz und für die Planstellen beim Oberlandesgericht, mit Ausnahme der Planstellen des Vizepräsidenten und des Präsidenten, hat der Personalsenat des Oberlandesgerichtes einen Besetzungsvorschlag zu erstatten. Der Besetzungsvorschlag ist dem Obersten Gerichtshof vorzulegen, dessen Außensenat einen weiteren Besetzungsvorschlag zu erstatten hat. Beide Besetzungsvorschläge sind an das Bundesministerium für Justiz weiterzuleiten.
+§ 32. (1) Für die Planstellen bei den Bezirksgerichten und beim Gerichtshof erster Instanz, mit Ausnahme der Planstellen der (des) Vizepräsidenten und des Präsidenten, hat der Personalsenat des Gerichtshofes erster Instanz einen Besetzungsvorschlag zu erstatten. Der Besetzungsvorschlag ist dem Oberlandesgericht vorzulegen, dessen Außensenat einen weiteren Besetzungsvorschlag zu erstatten hat. Beide Besetzungsvorschläge sind an das Bundesministerium für Justiz, jener des Außensenats auch an den Personalsenat weiterzuleiten.
+(2) Für die Planstellen der Vizepräsidenten und der Präsidenten der Gerichtshöfe erster Instanz und für die Planstellen beim Oberlandesgericht, mit Ausnahme der Planstellen des Vizepräsidenten und des Präsidenten, hat der Personalsenat des Oberlandesgerichtes einen Besetzungsvorschlag zu erstatten. Der Besetzungsvorschlag ist dem Obersten Gerichtshof vorzulegen, dessen Außensenat einen weiteren Besetzungsvorschlag zu erstatten hat. Beide Besetzungsvorschläge sind an das Bundesministerium für Justiz, jener des Außensenats auch an den Personalsenat weiterzuleiten.
 (3) Für die Planstellen der Richter für den Sprengel des Oberlandesgerichtes ist nur vom Außensenat des Oberlandesgerichtes ein Besetzungsvorschlag zu erstatten und dem Bundesministerium für Justiz vorzulegen.
 (4) Für die Planstellen der Vizepräsidenten und der Präsidenten der Oberlandesgerichte und für die Planstellen beim Obersten Gerichtshof, ausgenommen die der Vizepräsidenten und des Präsidenten, ist ein Besetzungsvorschlag vom Personalsenat des Obersten Gerichtshofes zu erstatten und an das Bundesministerium für Justiz weiterzuleiten.
+(4a) Für die Planstellen der Vizepräsidentinnen und Vizepräsidenten sowie der Präsidentin oder des Präsidenten des Obersten Gerichtshofs hat ein eigener Personalsenat, in dem die Präsidentin oder der Präsident des Oberlandesgerichts mit der längsten Dienstzeit in dieser Funktion, bei gleich langer Dauer dieser Dienstzeit mit der längeren Dienstzeit als Richterin oder Richter und Staatsanwältin oder Staatsanwalt den Vorsitz führt und dem die Wahlmitglieder des Personalsenats und des Außensenats beim Obersten Gerichtshof angehören, die Bewerberinnen und Bewerber anzuhören, einen Besetzungsvorschlag zu erstatten und diesen an das Bundesministerium für Justiz weiterzuleiten.
+(4b) Für den gemäß Abs. 4a gebildeten Personalsenat gelten die §§ 47 Abs. 1 und 3 bis 5, 48 Abs. 1 und 49 mit folgenden Maßgaben:
+- 1. Bei Verhinderung der oder des Vorsitzenden hat die Präsidentin oder der Präsident des Oberlandesgerichts mit der nächstlängsten Dienstzeit auf dieser Planstelle, bei gleich langer Dauer dieser Dienstzeit mit der längeren Dienstzeit als Richterin oder Richter und Staatsanwältin oder Staatsanwalt den Vorsitz zu führen.
+- 2. Die Sitzungen des Personalsenats sind von der oder dem Vorsitzenden unter Bezeichnung des Gegenstands einzuberufen. Einer Tagesordnung bedarf es nicht.
+- 3. Über einen allfälligen Ausschluss gemäß § 49 Abs. 4 entscheidet die oder der Vorsitzende auch dann, wenn sie oder er selbst allein oder mit anderen Mitgliedern des Personalsenats von dem Ausschlussgrund betroffen ist.
 (5) Jeder Besetzungsvorschlag ist ohne Verzug zu erstatten und weiterzuleiten.
 (6) Bewerbungsgesuche, die nach Ablauf der Bewerbungsfrist oder im Fall des § 31 Abs. 1 nach Ablauf der Nachfrist eingebracht werden, dürfen nicht berücksichtigt werden.
 (7) Unverzüglich nach Einlangen der Besetzungsvorschläge sind auf der Internethomepage des Bundesministerium für Justiz zu veröffentlichen:
@@ -382,16 +404,16 @@ Ich schwöre, daß ich die in der Republik Österreich geltende Rechtsordnung un
 (2) Über den Inhalt von Anhörungen ist ein Protokoll aufzunehmen und dem Besetzungsvorschlag anzuschließen.
 
 ## § 32b
-<!-- {"label":"§ 32b","id":"NOR12107796","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 32b","id":"NOR40249638","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
-**Rechte der Gleichbehandlungsbeauftragten im Ernennungsverfahren**
-§ 32b. (1) Falls Personen verschiedenen Geschlechts als Bewerber auftreten, hat die Gleichbehandlungsbeauftragte (§ 26 des Bundes-Gleichbehandlungsgesetzes), in deren Vertretungsbereich die ausgeschriebene Planstelle systemisiert ist, das Recht, in die eingelangten Bewerbungsgesuche samt Standesbögen und in die Bewerberübersicht Einsicht zu nehmen.
-(2) Unter der Voraussetzung des Abs. 1 ist die Gleichbehandlungsbeauftragte auf ihren Antrag vom Personalsenat anzuhören und kann diesem eine Äußerung vorlegen. Wird ein Bewerber nach § 32a Abs. 1 angehört, hat sie das Recht, bei der Anhörung anwesend zu sein und an den Bewerber Fragen zu stellen.
-(3) Anstatt ihrer Anhörung kann die Gleichbehandlungsbeauftragte dem Personalsenat bis zu dessen Beschlußfassung eine schriftliche Äußerung darüber vorlegen, welche Kriterien bei der Reihung der Bewerber besonders berücksichtigt werden sollten.
-(4) Das Protokoll über die Anhörung der Gleichbehandlungsbeauftragten oder ihre Äußerung ist dem Besetzungsvorschlag anzuschließen.
+**Rechte der oder des Gleichbehandlungsbeauftragten im Ernennungsverfahren**
+§ 32b. (1) Der oder dem Gleichbehandlungsbeauftragten (§ 26 des Bundes-Gleichbehandlungsgesetzes, BGBl. Nr. 100/1993), in deren oder dessen Vertretungsbereich die ausgeschriebene Planstelle systemisiert ist, sind sämtliche entscheidungswesentliche Unterlagen zur Verfügung zu stellen.
+(2) Die oder der Gleichbehandlungsbeauftragte ist auf ihren oder seinen Antrag vom Personalsenat anzuhören und kann diesem eine Äußerung vorlegen. Sie oder er hat das Recht, bei einer Anhörung nach § 32a Abs. 1 anwesend zu sein und an die Bewerberin oder den Bewerber Fragen zu stellen.
+(3) Anstatt ihrer oder seiner Anhörung kann die oder der Gleichbehandlungsbeauftragte dem Personalsenat bis zu dessen Beschlussfassung eine schriftliche Äußerung darüber vorlegen, welche Kriterien bei der Reihung der Bewerberinnen oder Bewerber besonders berücksichtigt werden sollten.
+(4) Das Protokoll über die Anhörung der oder des Gleichbehandlungsbeauftragten oder ihre oder seine Äußerung ist dem Besetzungsvorschlag anzuschließen. Jeder Besetzungsvorschlag ist ohne Verzug an die Gleichbehandlungsbeauftragte oder den Gleichbehandlungsbeauftragten weiterzuleiten.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40126307","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 33","id":"NOR40249639","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Grundsätze für die Erstattung der Besetzungsvorschläge**
 § 33. (1) Jeder Besetzungsvorschlag hat, wenn genügend geeignete Bewerber auftreten, mindestens drei Personen, wenn aber mehr als eine Planstelle zu besetzen ist, mindestens doppelt so viele Personen zu umfassen, als Richter zu ernennen sind. Für jeden in den Besetzungsvorschlag aufgenommenen Bewerber, dessen letzte Ernennung noch nicht 18 Monate zurückliegt, erhöht sich die Mindestzahl der vorzuschlagenden Bewerber um eine Person.
@@ -399,7 +421,7 @@ Ich schwöre, daß ich die in der Republik Österreich geltende Rechtsordnung un
 - 1. bei Ersternennungen die längere Rechtspraxis (§ 26 Abs. 1),
 - 2. bei Folgeernennungen die längere Dienstzeit als Richterin oder Richter und Staatsanwältin oder Staatsanwalt; bei einem Besetzungsvorschlag für die Planstelle einer Senatspräsidentin oder eines Senatspräsidenten des Oberlandesgerichtes oder des Obersten Gerichtshofes ist zwischen Bewerberinnen und Bewerbern, die bereits auf Richterplanstellen bei dem betreffenden Gerichtshof ernannt sind, die Dienstzeit als Richterin oder Richter nur insoweit entscheidend, als sie bei dem betreffenden Gerichtshof zurückgelegt worden ist.
 (3) Bei der Erstattung von Besetzungsvorschlägen für Planstellen beim Obersten Gerichtshof ist bei gleicher Eignung, sofern nichts anderes bestimmt ist, Bewerbern aus unterrepräsentierten Oberlandesgerichtssprengeln der Vorzug zu geben.
-(4) § 4 des Bundes-Gleichbehandlungsgesetzes ist mit der Maßgabe anzuwenden, daß von der „Herabsetzung der Wochendienstzeit“ auch die „Herabsetzung der Auslastung“ und von der „Teilbeschäftigung“ auch die „Teilauslastung“ erfaßt sind.
+(4) § 5 des Bundes-Gleichbehandlungsgesetzes ist mit der Maßgabe anzuwenden, daß von der „Herabsetzung der Wochendienstzeit“ auch die „Herabsetzung der Auslastung“ und von der „Teilbeschäftigung“ auch die „Teilauslastung“ erfaßt sind.
 (5) Der Personalsenat hat seinen Besetzungsvorschlag zu begründen und sich in der Begründung über das Maß der Eignung jedes einzelnen Bewerbers zu äußern.
 
 ## § 33a
@@ -411,17 +433,12 @@ Ich schwöre, daß ich die in der Republik Österreich geltende Rechtsordnung un
 (3) Die Bundesministerin oder der Bundesminister für Justiz hat bei Vorlage ihres oder seines Ernennungsvorschlags an die Bundespräsidentin oder den Bundespräsidenten allfällige Stellungnahmen nach Abs. 2 sowie die Erwägungen nach Abs. 1, die zu einer Abweichung von der Reihung der Personalsenate geführt haben, anzuschließen. Die Personalsenate sind darüber schriftlich in Kenntnis zu setzen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR12117531","since":"1999-01-01","amended_by":"BGBl. I Nr. 127/1999"} -->
+<!-- {"label":"§ 34","id":"NOR40249640","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
-**Hindernis des Angehörigenverhältnisses**
-§ 34. (1) Bei demselben Bezirksgericht dürfen Richter, zwischen denen Verwandtschaft in auf- und absteigender Linie, Seitenverwandtschaft oder Schwägerschaft bis zum dritten Grad, ein Ehe- oder Wahlkindschaftsverhältnis oder ein anderes im § 75c Abs. 2 aufgezähltes Angehörigenverhältnis besteht, nicht ernannt oder verwendet werden.
-(2) Bei den Gerichtshöfen dürfen Richter, zwischen denen ein Angehörigenverhältnis nach Abs. 1 besteht, nicht im selben Senat verwendet werden.
-
-## § 35
-<!-- {"label":"§ 35","id":"NOR12107799","since":"1994-07-01"} -->
-
-**Hinweis auf ein Angehörigenverhältnis im Bewerbungsgesuch**
-§ 35. Der Bewerber hat im Bewerbungsgesuch auf ein Angehörigenverhältnis nach § 34 zu einem Richter des Gerichtes, bei dem die Planstelle zu besetzen ist, hinzuweisen.
+**Angehörigenverhältnis**
+§ 34. (1) Bei Gerichten, bei denen weniger als zehn richterliche Planstellen systemisiert sind, dürfen Richterinnen und Richter, zwischen denen Verwandtschaft in auf- und absteigender Linie, Seitenverwandtschaft oder Schwägerschaft bis zum dritten Grad, ein Ehe- oder Wahlkindschaftsverhältnis oder ein anderes im § 75c Abs. 2 aufgezähltes Angehörigenverhältnis besteht, nicht ernannt oder verwendet werden.
+(2) Bei den Gerichtshöfen und Verwaltungsgerichten des Bundes dürfen Richterinnen und Richter, zwischen denen ein Angehörigenverhältnis nach Abs. 1 besteht, nicht im selben Senat verwendet werden.
+(3) Die Bewerberin oder der Bewerber hat im Bewerbungsgesuch auf ein Angehörigenverhältnis nach Abs. 1 zu einer Richterin oder einem Richter des Gerichts, bei dem die Planstelle zu besetzen ist, hinzuweisen.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40134079","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
@@ -551,24 +568,25 @@ bekanntzugeben. Die gesammelten Wahlergebnisse sind im „Amtsblatt der österre
 (6) Nimmt ein Wahlmitglied die Wahl zum Außensenatsmitglied oder Außensenatsersatzmitglied an, so scheidet es als Wahlmitglied oder Ersatzmitglied des Personalsenates des Oberlandesgerichtes aus.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12107813","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 47","id":"NOR40249641","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Einberufung des Personalsenates**
 § 47. (1) Die Sitzungen des Personalsenates sind vom Präsidenten des Gerichtshofes, bei dessen Verhinderung von seinem Stellvertreter unter Anschluß der vorgesehenen Tagesordnung einzuberufen. Jedes Mitglied hat das schriftlich auszuübende Recht, Tagesordnungspunkte auf die Tagesordnung setzen zu lassen. Die Einberufung der Sitzung und die Tagesordnung sowie allfällige Ergänzungen dazu sollen den Mitgliedern des Personalsenates mehr als fünf Arbeitstage vor dem Sitzungstag zugestellt werden.
 (2) Der Personalsenat ist auch einzuberufen, wenn zwei Mitglieder es unter Anführung eines Tagesordnungspunktes beim Präsidenten des Gerichtshofes schriftlich beantragen. Dieser hat die Personalsenatssitzung für einen Termin innerhalb der nächsten 15 Arbeitstage ab Einlangen des Antrages anzuberaumen.
 (3) Soweit nicht Wahlmitglieder aus dem Personalsenat ausgeschieden sind oder ihre Mitgliedschaft (Ersatzmitgliedschaft) ruht (§ 37 Abs. 3), ist die Einberufung von Ersatzmitgliedern nur soweit zulässig, als Mitglieder zum vorgesehenen Sitzungstermin vom Dienst befreit sind, aus dienstlichen Gründen vom Dienstort abwesend sein werden oder schriftlich mitteilen, daß sie zum vorgesehenen Sitzungstermin aus dienstlichen oder privaten Gründen nicht erscheinen können.
 (4) Eine auf Grund einer Absage eines Wahlmitgliedes (Ersatzmitgliedes) allenfalls erforderliche Einberufung eines Ersatzmitgliedes soll samt der vorgesehenen Tagesordnung mehr als 48 Stunden vor dem Sitzungsbeginn zugestellt werden.
-(5) Der Sitzungstermin und die Tagesordnung sowie allfällige Ergänzungen dazu sind jeweils unter einem auch der zuständigen Gleichbehandlungsbeauftragten (§ 26 des Bundes-Gleichbehandlungsgesetzes) mitzuteilen.
+(5) Der Sitzungstermin und die Tagesordnung sowie allfällige Ergänzungen dazu sind jeweils unter einem auch der oder dem zuständigen Gleichbehandlungsbeauftragten (§ 26 des Bundes-Gleichbehandlungsgesetzes) mitzuteilen.
+(6) Die Durchführung einer Sitzung in Form einer Videokonferenz ist zulässig. Über die Durchführung als Videokonferenz entscheidet die oder der Vorsitzende des Personalsenats. Eine Sitzung ist in Präsenz einzuberufen, wenn das ein Mitglied des Personalsenats spätestens fünf Arbeitstage vor dem Sitzungstag bei der oder dem Vorsitzenden schriftlich beantragt.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR12107814","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
+<!-- {"label":"§ 48","id":"NOR40249642","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Beschlußfähigkeit des Personalsenates**
 § 48. (1) Der Personalsenat hat seine Beschlüsse in Vollsitzungen zu fassen.
 (2) Beschlüsse dürfen nur zu Tagesordnungspunkten gefaßt werden, die auf der rechtzeitig (§ 47 Abs. 1 und 4) zugestellten Tagesordnung enthalten waren, sofern nicht der Personalsenat die Tagesordnung stimmeneinhellig annimmt oder ergänzt.
 (3) Ausnahmsweise kann ohne Einberufung einer Sitzung eine Beschlußfassung auf schriftlichem Weg erfolgen, wenn
-- 1. alle Mitglieder des Personalsenates ohne Heranziehung von Ersatzmitgliedern gemäß § 47 Abs. 3 einer solchen Beschlußfassung zustimmen,
-- 2. die Voraussetzung des § 32b Abs. 1 nicht gegeben ist und
+- 1. alle Mitglieder des Personalsenates – ohne Heranziehung von Ersatzmitgliedern gemäß § 47 Abs. 3 – einer solchen Beschlußfassung zustimmen,
+- 2. im Falle eines Ernennungsverfahrens die oder der zuständige Gleichbehandlungsbeauftragte (§ 26 des Bundes-Gleichbehandlungsgesetzes) dieser Vorgehensweise zustimmt und
 - 3. der Erledigungsvorschlag stimmeneinhellig angenommen wird und nicht einer der Stimmführer die Behandlung des Vorschlages in einer Vollsitzung verlangt.
 
 ## § 49
@@ -831,27 +849,27 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 119/2016)
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40241204","since":"2022-01-01","amended_by":"BGBl. I Nr. 224/2021"} -->
+<!-- {"label":"§ 66","id":"NOR40249644","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Gehalt des Richters**
 § 66. (1) Das Gehalt der Richterin oder des Richters wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
 | in der | in der Gehaltsgruppe |
 | Gehalts- | R 1a | R 1b | R 1c | R 2 | R 3 |
 | stufe | Euro |
-| 1 | 4 227,7 | 4 227,7 | 4 227,7 | -- | -- |
-| 2 | 4 612,8 | 4 612,8 | 4 612,8 | -- | -- |
-| 3 | 5 192,9 | 5 192,9 | 5 192,9 | -- | -- |
-| 4 | 5 752,5 | 5 752,5 | 5 925,6 | 6 634,1 | -- |
-| 5 | 6 311,9 | 6 416,2 | 6 683,4 | 7 053,6 | 8 872,0 |
-| 6 | 6 836,8 | 7 004,2 | 7 354,1 | 7 724,4 | 9 361,3 |
-| 7 | 7 269,2 | 7 437,7 | 7 884,9 | 8 394,9 | 10 144,3 |
-| 8 | 7 626,9 | 7 794,2 | 8 278,0 | 9 032,3 | 11 225,4 |
-| 9 | 7 753,0 | 7 920,4 | 8 409,9 | 9 263,7 | 11 700,1 |
+| 1 | 4 530,0 | 4 530,0 | 4 530,0 | -- | -- |
+| 2 | 4 942,6 | 4 942,6 | 4 942,6 | -- | -- |
+| 3 | 5 564,2 | 5 564,2 | 5 564,2 | -- | -- |
+| 4 | 6 163,8 | 6 163,8 | 6 349,3 | 7 108,4 | -- |
+| 5 | 6 763,2 | 6 875,0 | 7 161,3 | 7 557,9 | 9 506,3 |
+| 6 | 7 325,6 | 7 505,0 | 7 879,9 | 8 276,7 | 10 030,6 |
+| 7 | 7 788,9 | 7 969,5 | 8 448,7 | 8 995,1 | 10 869,6 |
+| 8 | 8 172,2 | 8 351,5 | 8 869,9 | 9 678,1 | 12 028,0 |
+| 9 | 8 307,3 | 8 486,7 | 9 011,2 | 9 926,1 | 12 536,7 |
 Ein festes Gehalt gebührt:
-- 1. der Präsidentin oder dem Präsidenten des Oberlandesgerichtes im Ausmaß von 12 924,6 €,
-- 2. der Vizepräsidentin oder dem Vizepräsidenten des Obersten Gerichtshofes im Ausmaß von 12 877,4 €,
-- 3. der Präsidentin oder dem Präsidenten des Obersten Gerichtshofes im Ausmaß von 14 206,2 €,
-- 4. der Präsidentin oder dem Präsidenten des Bundesverwaltungsgerichts und des Bundesfinanzgerichts im Ausmaß von 11 699,0 €.
+- 1. der Präsidentin oder dem Präsidenten des Oberlandesgerichtes im Ausmaß von 13 848,7 €,
+- 2. der Vizepräsidentin oder dem Vizepräsidenten des Obersten Gerichtshofes im Ausmaß von 13 798,1 €,
+- 3. der Präsidentin oder dem Präsidenten des Obersten Gerichtshofes im Ausmaß von 15 221,9 €,
+- 4. der Präsidentin oder dem Präsidenten des Bundesverwaltungsgerichts und des Bundesfinanzgerichts im Ausmaß von 12 535,5 €.
 (2) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach dem für die Vorrückung in höhere Bezüge maßgebenden Besoldungsdienstalter. Für die Vorrückungen ist § 8 Abs. 1 und 2 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, dass anstelle eines zweijährigen Zeitraumes ein vierjähriger Zeitraum erforderlich ist.
 (3) Mit dem Gehalt sind alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten. Ausgenommen sind bei Richtern der für Strafsachen zuständigen Gerichtshöfe erster Instanz Nebengebühren für Journaldienste, für Rufbereitschaft und für Dienstleistungen auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft.
 (4) Die Richterin oder der Richter der Gehaltsgruppe R 1a oder R 1b erreicht die Gehaltsstufe 4 nur dann, wenn sie oder er mindestens eine ihrem oder seinem Besoldungsdienstalter entsprechende Durchschnittsleistung erbringt.
@@ -871,33 +889,33 @@ Ein festes Gehalt gebührt:
 (Anm.: Abs. 9 aufgehoben durch BGBl. I Nr. 140/2011)
 (10) Durch die Ernennung einer Richterin oder eines Richters zur Richterin oder zum Richter einer anderen Gehaltsgruppe ändert sich das Besoldungsdienstalter nicht. Bei einer Ernennung zur Richterin oder zum Richter der Gehaltsgruppe R 3 wird das Besoldungsdienstalter jedoch mit 17 Jahren und sechs Monaten im Zeitpunkt des Wirksamwerdens der Ernennung festgesetzt, wenn ihr oder sein Besoldungsdienstalter diese Dauer nicht überschreitet. In diesem Fall wird bei späterer Ernennung auf eine nicht der Gehaltsgruppe R 3 zugeordnete Planstelle das Besoldungsdienstalter wieder mit dem vor Wirksamwerden der Ernennung auf die Planstelle der Gehaltsgruppe R 3 erreichten Ausmaß festgesetzt, wobei die seitdem vergangene für die Vorrückung wirksame Zeit entsprechend zu berücksichtigen ist.
 (Anm.: Abs. 11 aufgehoben durch BGBl. I Nr. 65/2015)
-(12) Der Präsidentin oder dem Präsidenten eines Gerichtshofes erster Instanz gebührt statt des Gehalts nach Abs. 1 ein Gehalt im Ausmaß von 8 648,4 €. Dieses Gehalt erhöht sich ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten auf das Ausmaß von 9 263,7 €.
+(12) Der Präsidentin oder dem Präsidenten eines Gerichtshofes erster Instanz gebührt statt des Gehalts nach Abs. 1 ein Gehalt im Ausmaß von 9 266,8 €. Dieses Gehalt erhöht sich ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten auf das Ausmaß von 9 926,1 €.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40241205","since":"2022-01-01","amended_by":"BGBl. I Nr. 224/2021"} -->
+<!-- {"label":"§ 67","id":"NOR40249645","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Gehalt des Richteramtsanwärters**
 § 67. Das Gehalt beträgt
-- 1. für Richteramtsanwärter ohne Prüfung 2 791,1 € und
-- 2. für Richteramtsanwärter mit Prüfung 2 864,7 €.
+- 1. für Richteramtsanwärter ohne Prüfung 3 457,8 € und
+- 2. für Richteramtsanwärter mit Prüfung 3 850,0 €.
 § 66 Abs. 3 erster Satz ist anzuwenden.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40241206","since":"2022-01-01","amended_by":"BGBl. I Nr. 224/2021"} -->
+<!-- {"label":"§ 68","id":"NOR40249646","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Dienstzulage**
 § 68. Eine ruhegenussfähige Dienstzulage gebührt folgenden Richterinnen und Richtern im nachgenannten Ausmaß:
-- 1. Vorsteherin oder Vorsteher eines Bezirksgerichtes, bei dem zumindest eine ganze Richterplanstelle und 0,6 Richterplanstellenanteile systemisiert sind 171,9 €,
-- 2. Vorsteherin oder Vorsteher eines Bezirksgerichtes, bei dem zumindest drei ganze Richterplanstellen systemisiert sind 251,4 €,
-- 3. Vorsteherin oder Vorsteher eines Bezirksgerichtes, bei dem zumindest zehn ganze Richterplanstellen systemisiert sind 387,5 €,
-- 4. Vorsteherin oder Vorsteher eines Bezirksgerichtes, bei dem zumindest 20 ganze Richterplanstellen systemisiert sind 456,7 €,
-- 5. Vorsteherin oder Vorsteher des Bezirksgerichtes Innere Stadt Wien 581,4 €,
-- 6. Vizepräsidentin oder Vizepräsident eines Gerichtshofes erster Instanz 387,5 €,
-- 7. Präsidentin oder Präsident eines Gerichtshofes erster Instanz, soweit er nicht unter Z 8 angeführt ist 1 070,5 €,
+- 1. Vorsteherin oder Vorsteher eines Bezirksgerichtes, bei dem zumindest eine ganze Richterplanstelle und 0,6 Richterplanstellenanteile systemisiert sind 184,5 €,
+- 2. Vorsteherin oder Vorsteher eines Bezirksgerichtes, bei dem zumindest drei ganze Richterplanstellen systemisiert sind 269,8 €,
+- 3. Vorsteherin oder Vorsteher eines Bezirksgerichtes, bei dem zumindest zehn ganze Richterplanstellen systemisiert sind 415,9 €,
+- 4. Vorsteherin oder Vorsteher eines Bezirksgerichtes, bei dem zumindest 20 ganze Richterplanstellen systemisiert sind 490,1 €,
+- 5. Vorsteherin oder Vorsteher des Bezirksgerichtes Innere Stadt Wien 624,0 €,
+- 6. Vizepräsidentin oder Vizepräsident eines Gerichtshofes erster Instanz 415,9 €,
+- 7. Präsidentin oder Präsident eines Gerichtshofes erster Instanz, soweit er nicht unter Z 8 angeführt ist 1 148,9 €,
   - 8. a) Präsidentin oder Präsident des Landesgerichtes für Zivilrechtssachen Wien,
-  - b) Präsidentin oder Präsident des Landesgerichtes für Strafsachen Wien 1 332,3 €,
-- 9. Vizepräsidentin oder Vizepräsident eines Oberlandesgerichtes, des Bundesverwaltungsgerichtes und des Bundesfinanzgerichtes 979,3 €,
-- 10. für die Leitung der Controllingstelle des Bundesverwaltungsgerichtes 684,0 €.
+  - b) Präsidentin oder Präsident des Landesgerichtes für Strafsachen Wien 1 429,8 €,
+- 9. Vizepräsidentin oder Vizepräsident eines Oberlandesgerichtes, des Bundesverwaltungsgerichtes und des Bundesfinanzgerichtes 1 051,0 €,
+- 10. für die Leitung der Controllingstelle des Bundesverwaltungsgerichtes 734,1 €.
 
 ## § 68a
 <!-- {"label":"§ 68a","id":"NOR40171956","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
@@ -968,12 +986,13 @@ Ein festes Gehalt gebührt:
 (6) Die Abs. 1 bis 5 gelten sinngemäß auch für Grundstücke, Hausgärten, Garagen und Abstellplätze, es sei denn, daß für die Benützung eine privatrechtliche Vereinbarung maßgebend ist.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40048388","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
+<!-- {"label":"§ 71","id":"NOR40249647","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Urlaubsanspruch**
 § 71. (1) Der Richter hat in jedem Kalenderjahr Anspruch auf einen Erholungsurlaub.
 (2) Dem Richter kann bei Vorliegen besonders berücksichtigungswürdiger Umstände auf seinen Antrag der Verbrauch des ganzen oder eines Teiles des im nächsten Kalenderjahr gebührenden Urlaubes gewährt werden.
 (3) Die kalendermäßige Festlegung des Erholungsurlaubes ist unter Berücksichtigung der dienstlichen Interessen und der persönlichen Interessen des Richters so vorzunehmen, daß der Erholungsurlaub nach Möglichkeit ungeteilt verbraucht werden kann.
+(4) Abweichend von Abs. 3 kann die Richterin oder der Richter an einem Tag pro Kalenderjahr Erholungsurlaub einseitig in Anspruch nehmen, sofern sie oder er für diesen Tag für ihre oder seine Vertretung in geeigneter Weise Vorsorge getroffen hat („persönlicher Feiertag“). Die Richterin oder der Richter hat das Datum der Inanspruchnahme drei Monate im Vorhinein bekannt zu geben.
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR40230461","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
@@ -1091,11 +1110,11 @@ Der gemeinsame Haushalt nach Z 1 besteht weiter, wenn sich das behinderte Kind n
 (8) Die Dienstbehörde kann auf Antrag des Richters die vorzeitige Beendigung des Karenzurlaubes verfügen, wenn keine wichtigen dienstlichen Interessen entgegenstehen.
 
 ## § 75c
-<!-- {"label":"§ 75c","id":"NOR40230462","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 75c","id":"NOR40249648","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Pflegefreistellung**
 § 75c. (1) Der Richter hat – unbeschadet des § 74 – Anspruch auf Pflegefreistellung, wenn er aus einem der folgenden Gründe nachweislich an der Dienstleistung verhindert ist:
-- 1. wegen der notwendigen Pflege eines im gemeinsamen Haushalt lebenden erkrankten oder verunglückten nahen Angehörigen oder Kindes der Person, mit der der Richter in Lebensgemeinschaft lebt oder
+- 1. wegen der notwendigen Pflege einer oder eines erkrankten oder verunglückten nahen Angehörigen oder einer im gemeinsamen Haushalt lebenden erkrankten oder verunglückten Person oder
 - 2. wegen der notwendigen Betreuung seines Kindes, Wahl- oder Pflegekindes, Stiefkindes oder des Kindes der Person, mit der der Richter in Lebensgemeinschaft lebt, wenn die Person, die das Kind ständig betreut hat, aus den Gründen des § 15d Abs. 2 Z 1 bis 4 MSchG für diese Pflege ausfällt oder
 - 3. wegen der Begleitung seines erkrankten Kindes, Wahl- oder Pflegekindes, Stiefkindes oder des Kindes der Person, mit der er in Lebensgemeinschaft lebt, bei einem stationären Aufenthalt in einer Heil- und Pflegeanstalt, sofern das Kind das zehnte Lebensjahr noch nicht vollendet hat.
 (2) Als nahe Angehörige im Sinne des Abs. 1 sind der Ehegatte und Personen anzusehen, die mit dem Richter in gerader Linie verwandt sind, ferner Geschwister, Stief-, Wahl- und Pflegekinder sowie die Person, mit der der Richter in Lebensgemeinschaft lebt.
@@ -1105,7 +1124,7 @@ Der gemeinsame Haushalt nach Z 1 besteht weiter, wenn sich das behinderte Kind n
 - 2. wegen der notwendigen Pflege seines im gemeinsamen Haushalt lebenden erkrankten Kindes (einschließlich Wahl-, Pflege- oder Stiefkindes oder Kindes der Person, mit der der Richter in Lebensgemeinschaft lebt), das das zwölfte Lebensjahr noch nicht überschritten hat oder für das erhöhte Familienbeihilfe im Sinne des § 8 Abs. 4 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376/1967, gewährt wird, an der Dienstleistung neuerlich oder weiterhin verhindert ist.
 (5) Ist der Anspruch auf Pflegefreistellung erschöpft, kann zu einem in Abs. 4 genannten Zweck noch nicht verbrauchter Erholungsurlaub ohne vorherige kalendermäßige Festlegung nach § 71 Abs. 3 angetreten werden.
 (6) Die Dauer einer Urlaubsunterbrechung gemäß § 72b Abs. 5 ist auf das Ausmaß nach den Abs. 3 und 4 anzurechnen.
-(7) Im Fall der notwendigen Pflege ihres oder seines erkrankten Kindes (Wahl- oder Pflegekindes) hat auch jene Richterin oder jener Richter Anspruch auf Pflegefreistellung nach Abs. 1 Z 1, Abs. 4 und 5, die oder der nicht mit ihrem oder seinem erkrankten Kind (Wahl- oder Pflegekind) im gemeinsamen Haushalt lebt.
+(7) Im Fall der notwendigen Pflege ihres oder seines erkrankten Kindes (Wahl- oder Pflegekindes) hat auch jene Richterin oder jener Richter Anspruch auf Pflegefreistellung nach Abs. 4 und 5, die oder der nicht mit ihrem oder seinem erkrankten Kind (Wahl- oder Pflegekind) im gemeinsamen Haushalt lebt.
 
 ## § 75d
 <!-- {"label":"§ 75d","id":"NOR40171958","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
@@ -1165,7 +1184,7 @@ zu gewähren. Auf die Ermäßigung des regelmäßigen Dienstes ist § 76c Abs. 1
 (2) Konnte ein Richter wegen einer solchen abändernden Verfügung den Erholungsurlaub nicht zum festgesetzten Tag antreten oder ist der Richter aus dem Urlaub zurückberufen worden, sind ihm die hiedurch entstandenen unvermeidlichen Mehrauslagen zu ersetzen, soweit sie nicht gemäß § 15 der Reisegebührenvorschrift 1955 zu ersetzen sind. Die Ersatzpflicht umfaßt auch die entstandenen unvermeidlichen Mehrauslagen für die mit ihm im gemeinsamen Haushalt lebenden nahen Angehörigen im Sinne des § 75c Abs. 2, wenn ihnen ein Urlaubsantritt oder eine Fortsetzung des Urlaubes ohne den Richter nicht zumutbar ist.
 
 ## § 76a
-<!-- {"label":"§ 76a","id":"NOR40159742","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 76a","id":"NOR40249649","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Herabsetzung der Auslastung zur Betreuung eines Kindes**
 § 76a. (1) Der regelmäßige Dienst der Richterin oder des Richters ist auf ihren oder seinen Antrag zur Betreuung
@@ -1173,21 +1192,21 @@ zu gewähren. Auf die Ermäßigung des regelmäßigen Dienstes ist § 76c Abs. 1
 - 2. eines Wahl- oder Pflegekindes oder
 - 3. eines sonstigen Kindes, für dessen Unterhalt die Richterin oder der Richter und (oder) ihr Ehegatte oder seine Ehegattin überwiegend aufkommen,
 bis auf die Hälfte zu ermäßigen (Herabsetzung der Auslastung).
-(2) Die Herabsetzung wird für die Dauer eines Jahres oder eines Vielfachen eines Jahres oder bis zum Schuleintritt des Kindes wirksam. Sie endet spätestens mit dem Schuleintritt des Kindes.
+(2) Die Herabsetzung wird für die Dauer eines Jahres oder eines Vielfachen eines Jahres oder bis zur Vollendung des achten Lebensjahres des Kindes wirksam. Sie endet spätestens mit der Vollendung des achten Lebensjahres des Kindes.
 (3) Eine solche Herabsetzung ist nur zulässig, wenn
-- 1. das Kind dem Haushalt der Richterin oder des Richters angehört und noch nicht schulpflichtig ist und
+- 1. das Kind dem Haushalt der Richterin oder des Richters angehört und
 - 2. die Richterin oder der Richter das Kind überwiegend selbst betreuen will.
 (4) Die Richterin oder der Richter hat den Antrag auf Herabsetzung der Auslastung spätestens zwei Monate vor dem gewollten Wirksamkeitsbeginn zu stellen.
 (5) Abweichend von Abs. 1 und 2 ist der Richterin oder dem Richter für die von ihr oder ihm beantragte Dauer, während der sie oder er Anspruch auf Kinderbetreuungsgeld hat, eine Herabsetzung der Auslastung auch unter die Hälfte zu gewähren.
-(6) Abweichend von Abs. 2 und 3 ist eine Herabsetzung der Auslastung zur Pflege oder Betreuung eines im gemeinsamen Haushalt lebenden behinderten Kindes, für das erhöhte Familienbeihilfe im Sinne des § 8 Abs. 4 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376/1967, bezogen wird, auch nach dem Schuleintritt des Kindes oder über den Schuleintritt des Kindes hinaus zu gewähren. Der gemeinsame Haushalt nach Abs. 3 Z 1 besteht weiter, wenn sich das behinderte Kind nur zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält.
+(6) Abweichend von Abs. 2 und 3 ist eine Herabsetzung der Auslastung zur Pflege oder Betreuung eines im gemeinsamen Haushalt lebenden behinderten Kindes, für das erhöhte Familienbeihilfe im Sinne des § 8 Abs. 4 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376/1967, bezogen wird, auch nach der Vollendung des achten Lebensjahres des Kindes oder über die Vollendung des achten Lebensjahres des Kindes hinaus zu gewähren. Der gemeinsame Haushalt nach Abs. 3 Z 1 besteht weiter, wenn sich das behinderte Kind nur zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält.
 
 ## § 76b
-<!-- {"label":"§ 76b","id":"NOR40159743","since":"2014-01-01","amended_by":"BGBl. I Nr. 210/2013"} -->
+<!-- {"label":"§ 76b","id":"NOR40249650","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 § 76b. (1) Der regelmäßige Dienst des Richters kann auf seinen Antrag bis auf die Hälfte ermäßigt werden (Herabsetzung der Auslastung), wenn
-- 1. dies zur Betreuung eines schulpflichtigen Kindes (§ 76a Abs. 1) notwendig ist und
+- 1. dies zur Betreuung eines Kindes nach Vollendung des achten Lebensjahres (§ 76a Abs. 1) notwendig ist und
 - 2. wichtige dienstliche Interessen nicht entgegenstehen.
-(2) (Anm.: aufgehoben durch BGBl. I Nr. 210/2013)
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 210/2013)
 (3) Die Auslastung darf nach Abs. 1 nur ausgenommen im Falle des § 76c Abs. 5 für mindestens ein Jahr herabgesetzt werden. Für einen Richter dürfen die Zeiträume dieser Herabsetzung insgesamt zehn Jahre nicht überschreiten.
 (4) § 76a Abs. 4 ist anzuwenden.
 
@@ -1201,7 +1220,7 @@ bis auf die Hälfte zu ermäßigen (Herabsetzung der Auslastung).
 (5) Soweit für eine neuerliche Herabsetzung der Auslastung nur mehr weniger als ein Jahr zur Verfügung steht, kann abweichend vom § 76a Abs. 2 die Auslastung für diesen kürzeren Zeitraum herabgesetzt werden.
 
 ## § 76d
-<!-- {"label":"§ 76d","id":"NOR40230464","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 76d","id":"NOR40249651","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 § 76d. (1) Der Monatsbezug und die Aufwandsentschädigung des Richters nach den §§ 68c oder 170a gebühren im aliquoten Ausmaß, wenn
 - 1. seine Auslastung nach den §§ 75e, 75g, 76a, 76b, 76e oder 76f herabgesetzt worden ist oder
@@ -1211,7 +1230,7 @@ Diese Verminderung wird abweichend vom § 6 des Gehaltsgesetzes 1956 für den Ze
 (3) § 15a des Gehaltsgesetzes 1956 und § 59 Abs. 2 des Pensionsgesetzes 1965 sind mit der Maßgabe anzuwenden, daß
 - 1. an die Stelle des Begriffes der Herabsetzung der regelmäßigen Wochendienstzeit der Begriff der Herabsetzung der Auslastung und
 - 2. an die Stelle des Begriffes der Teilzeitbeschäftigung der Begriff der Teilauslastung treten.
-(4) Ein Zuschlag gemäß § 16 Gehaltsgesetz 1956 für zusätzliche Dienstleistungen (zB auf Grund einer Inanspruchnahme im Rahmen der Rufbereitschaft) gebührt nur dann, wenn damit das Ausmaß des regelmäßigen Dienstes bei voller Auslastung überschritten wird.
+(4) Eine Richterin oder ein Richter, deren oder dessen regelmäßige Auslastung nach den §§ 75e, 75g, 76a, 76b, 76e oder 76f herabgesetzt worden ist, kann über die für sie oder ihn maßgebende Auslastung hinaus zur Dienstleistung nur herangezogen werden, wenn die Dienstleistung zur Vermeidung eines Schadens unverzüglich notwendig ist und eine Richterin oder ein Richter, dessen regelmäßige Auslastung nicht herabgesetzt ist, nicht zur Verfügung steht.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 140/2011)
 
 ## § 76e
@@ -1254,6 +1273,13 @@ der oder des nahen Angehörigen.
 
 **Kontrollmaßnahmen**
 § 76i. Die Einführung und Verwendung von Kontrollmaßnahmen und technischen Systemen, welche die Menschenwürde berühren, ist unzulässig.
+
+## § 76j
+<!-- {"label":"§ 76j","id":"NOR40249668","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
+
+**Sonstige Rechte**
+§ 76j. (1) Die oder der Bedienstete, die oder der eine zulässige Nebenbeschäftigung gemäß § 63 ausübt, eine Herabsetzung der Auslastung zur Betreuung eines Kindes nach § 76a, eine Pflegeteilzeit nach § 76e, einen Frühkarenzurlaub nach § 75f oder eine Pflegefreistellung nach § 75c beantragt oder in Anspruch nimmt, darf deswegen durch die Vertreterin oder den Vertreter des Dienstgebers nicht benachteiligt werden.
+(2) Die oder der Bedienstete, darf als Reaktion auf eine angestrebte Durchsetzung eines der in Abs. 1 aufgezählten Rechte nicht benachteiligt werden. Dasselbe gilt für das Recht auf Zurverfügungstellung von Informationen zum Dienstverhältnis gemäß Art. VIII.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR40212323","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
@@ -1443,7 +1469,7 @@ ist für die Dauer dieser Funktion oder Mandatsausübung unter Entfall der Bezü
 § 99. Der Richter tritt mit Ablauf des Monats, in dem er sein 65. Lebensjahr vollendet, in den Ruhestand („gesetzliches Pensionsalter“).
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40185743","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 100","id":"NOR40249652","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Auflösung des Dienstverhältnisses**
 § 100. (1) Das Dienstverhältnis wird aufgelöst durch
@@ -1453,7 +1479,7 @@ ist für die Dauer dieser Funktion oder Mandatsausübung unter Entfall der Bezü
 - 3a. rechtskräftige Verurteilung durch ein inländisches Gericht ausschließlich oder auch wegen eines ab dem 1. Jänner 2013 begangenen Vorsatzdelikts gemäß den §§ 92, 201 bis 217, 312 und 312a StGB,
 - 4. Amtsverlust gemäß § 27 Abs. 1 des Strafgesetzbuches, BGBl. Nr. 60/1974,
 - 5. Begründung eines Dienstverhältnisses zu einem Land (zur Gemeinde Wien) als Mitglied eines Landesverwaltungsgerichts,
-- 6. Eintritt der Unzulässigkeit der Zurückziehung eines Antrages auf Leistung eines besonderen Erstattungsbetrages an das Versorgungssystem der Europäischen Union nach § 2 Abs. 2 des EU-Beamten-Sozialversicherungsgesetzes (EUB-SVG) oder an die Pensionsversicherung für das Staatspersonal nach § 2 Abs. 2 des Bundesgesetzes über die Leistung eines besonderen Erstattungsbetrages anlässlich der Aufnahme in ein Dienstverhältnis zum Fürstentum Liechtenstein als Richter oder Staatsanwalt, BGBl. I Nr. 71/2003.
+- 6. Eintritt der Unzulässigkeit der Zurückziehung eines Antrages auf Leistung eines besonderen Erstattungsbetrages an das Versorgungssystem der Europäischen Union nach § 2 Abs. 2 des EU-Beamten-Sozialversicherungsgesetzes (EUB-SVG) oder an die zuständige liechtensteinische Vorsorgeeinrichtung nach § 2 Abs. 2 des Bundesgesetzes über die Leistung eines besonderen Erstattungsbetrages anlässlich der Aufnahme in ein Dienstverhältnis zum Fürstentum Liechtenstein als Richter oder Staatsanwalt, BGBl. I Nr. 71/2003.
 (2) Den Austritt aus dem Dienstverhältnis kann der Richter nur schriftlich erklären. Die Erklärung wird frühestens mit Ablauf des auf die Einbringung nächstfolgenden Kalendermonates, ansonsten mit Ablauf des in der Erklärung angegebenen Kalendermonates wirksam.
 (3) Die Austrittserklärung kann vom Richter bis spätestens einen Monat vor ihrem Wirksamkeitsbeginn widerrufen werden. Der Widerruf ist nicht mehr zulässig, wenn die Planstelle des Richters bereits im,Amtsblatt zur Wiener Zeitung` zur Besetzung ausgeschrieben worden ist.
 (4) Abs. 1 Z 1, 5 und 6, und die Abs. 2 und 3 sind auch auf Richter des Ruhestandes anzuwenden. Ansonsten wird das Dienstverhältnis eines Richters des Ruhestandes nur aufgelöst durch die Rechtskraft der
@@ -2044,7 +2070,7 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 (4) Eine Ernennung auf eine Planstelle der Gehaltsgruppen I bis III mit einem nach dem 31. Jänner 1999 gelegenen Wirksamkeitstermin ist nur mehr für jene Personen zulässig, die am 31. Jänner 1999 auf eine Planstelle dieser Gehaltsgruppen ernannt sind.
 
 ## § 168
-<!-- {"label":"§ 168","id":"NOR40241207","since":"2022-01-01","amended_by":"BGBl. I Nr. 224/2021"} -->
+<!-- {"label":"§ 168","id":"NOR40249653","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Planstellen und ihre Zuordnung zu den Gehaltsgruppen I bis III**
 § 168. (1) Für die in den Gehaltsgruppen I bis III ernannten Richter sind folgende Planstellen vorgesehen:
@@ -2065,23 +2091,23 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 | in der | in der Gehaltsgruppe |
 | Gehalts- | I | II | III |
 | stufe | Euro |
-| 1 | 2 933,4 | -- | -- |
-| 2 | 3 007,9 | -- | -- |
-| 3 | 3 305,0 | -- | -- |
-| 4 | 3 602,9 | -- | -- |
-| 5 | 3 900,9 | -- | -- |
-| 6 | 4 202,5 | -- | -- |
-| 7 | 4 501,7 | -- | -- |
-| 8 | 4 778,0 | 5 178,1 | -- |
-| 9 | 4 997,2 | 5 252,6 | 5 547,2 |
-| 10 | 5 281,3 | 5 551,8 | 5 621,7 |
-| 11 | 5 567,8 | 5 853,3 | 5 997,8 |
-| 12 | 5 853,3 | 6 152,6 | 6 674,3 |
-| 13 | 6 138,7 | 6 454,1 | 7 425,2 |
-| 14 | 6 428,7 | 6 829,0 | 7 725,5 |
-| 15 | 6 728,2 | 7 429,7 | 8 025,7 |
-| 16 | 7 029,4 | 7 954,8 | 8 325,0 |
-| 17 | 7 254,2 | 8 180,6 | 8 552,0 |
+| 1 | 3 143,1 | -- | -- |
+| 2 | 3 223,0 | -- | -- |
+| 3 | 3 541,3 | -- | -- |
+| 4 | 3 860,5 | -- | -- |
+| 5 | 4 179,8 | -- | -- |
+| 6 | 4 503,0 | -- | -- |
+| 7 | 4 823,6 | -- | -- |
+| 8 | 5 119,6 | 5 548,3 | -- |
+| 9 | 5 354,5 | 5 628,2 | 5 943,8 |
+| 10 | 5 658,9 | 5 948,8 | 6 023,7 |
+| 11 | 5 965,9 | 6 271,8 | 6 426,6 |
+| 12 | 6 271,8 | 6 592,5 | 7 151,5 |
+| 13 | 6 577,6 | 6 915,6 | 7 956,1 |
+| 14 | 6 888,4 | 7 317,3 | 8 277,9 |
+| 15 | 7 209,3 | 7 960,9 | 8 599,5 |
+| 16 | 7 532,0 | 8 523,6 | 8 920,2 |
+| 17 | 7 772,9 | 8 765,5 | 9 163,5 |
 (3) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach dem für die Vorrückung in höhere Bezüge maßgebenden Besoldungsdienstalter.
 (4) Die Richterin oder der Richter der Gehaltsgruppe I erreicht die Gehaltsstufe 8 nur dann, wenn sie oder er mindestens eine ihrem oder seinem Dienstalter entsprechende Durchschnittsleistung erbringt.
 (5) Durch die Ernennung eines Richters zum Richter einer anderen Gehaltsgruppe ändern sich, sofern sich nicht aus Abs. 6 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht.
@@ -2118,32 +2144,32 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 | b) Präsidenten eines Gerichtshofes erster Instanz | 14,12. |
 
 ## § 169a
-<!-- {"label":"§ 169a","id":"NOR40241208","since":"2022-01-01","amended_by":"BGBl. I Nr. 224/2021"} -->
+<!-- {"label":"§ 169a","id":"NOR40249654","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Dienstalterszulage der Richterinnen und Richter der Gehaltsgruppen I bis III**
 § 169a. Der Richterin oder dem Richter der Gehaltsgruppe I, II oder III gebührt nach zwei Jahren, die sie oder er in der jeweils höchsten Gehaltsstufe verbracht hat, eine ruhegenussfähige Dienstalterszulage („kleine Daz“). Die Dienstalterszulage erhöht sich nach vier in der jeweils höchsten Gehaltsstufe verbrachten Jahren („große Daz“). Die §§ 8 und 10 sind auf diese Zeiten anzuwenden. Die Dienstalterszulage beträgt:
 | Zulage | Euro |
-| kleine Daz | 116,4 |
-| große Daz | 467,2 |
+| kleine Daz | 124,9 |
+| große Daz | 501,4 |
 
 ## § 170
-<!-- {"label":"§ 170","id":"NOR40241209","since":"2022-01-01","amended_by":"BGBl. I Nr. 224/2021"} -->
+<!-- {"label":"§ 170","id":"NOR40249655","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Leistungsstrukturzulage für bestimmte Richter der Gehaltsgruppen I und II**
 § 170. (1) Eine Leistungsstrukturzulage gebührt in folgendem Ausmaß:
 - 1. den Richterinnen und Richtern der Gehaltsgruppe I
-  - a) ab einem Besoldungsdienstalter von 19 Jahren und sechs Monaten 143,1 €,
-  - b) ab einem Besoldungsdienstalter von 21 Jahren und sechs Monaten 131,4 €,
-  - c) ab einem Besoldungsdienstalter von 23 Jahren und sechs Monaten 120,1 €,
-  - d) ab einem Besoldungsdienstalter von 25 Jahren und sechs Monaten 109,7 €,
-  - e) ab einem Besoldungsdienstalter von 27 Jahren und sechs Monaten 98,1 €,
-  - f) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 85,4 €,
-  - g) ab einem Besoldungsdienstalter von 31 Jahren und sechs Monaten 75,0 €,
+  - a) ab einem Besoldungsdienstalter von 19 Jahren und sechs Monaten 153,6 €,
+  - b) ab einem Besoldungsdienstalter von 21 Jahren und sechs Monaten 141,0 €,
+  - c) ab einem Besoldungsdienstalter von 23 Jahren und sechs Monaten 128,9 €,
+  - d) ab einem Besoldungsdienstalter von 25 Jahren und sechs Monaten 117,7 €,
+  - e) ab einem Besoldungsdienstalter von 27 Jahren und sechs Monaten 105,3 €,
+  - f) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 91,7 €,
+  - g) ab einem Besoldungsdienstalter von 31 Jahren und sechs Monaten 80,5 €,
 - 2. den Richterinnen und Richtern der Gehaltsgruppe II
-  - a) ab einem Besoldungsdienstalter von 25 Jahren und sechs Monaten 102,7 €,
-  - b) ab einem Besoldungsdienstalter von 27 Jahren und sechs Monaten 92,3 €,
-  - c) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 80,6 €,
-  - d) ab einem Besoldungsdienstalter von 31 Jahren und sechs Monaten 69,2 €.
+  - a) ab einem Besoldungsdienstalter von 25 Jahren und sechs Monaten 110,2 €,
+  - b) ab einem Besoldungsdienstalter von 27 Jahren und sechs Monaten 99,1 €,
+  - c) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 86,5 €,
+  - d) ab einem Besoldungsdienstalter von 31 Jahren und sechs Monaten 74,3 €.
 (2) Steht dem Richter die Dienstalterszulage zu, gebührt keine Leistungsstrukturzulage.
 
 ## § 170a
@@ -2193,7 +2219,7 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 (3) Wird eine Richteramtsanwärterin oder ein Richteramtsanwärter unter Nachsichterteilung nach Abs. 2 ernannt, gilt mit dieser das zeitliche Definitivstellungserfordernis (§ 11 Abs. 1 Z 2 BDG 1979) als erfüllt.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40230500","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 175","id":"NOR40249656","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Planstellen und Amtstitel**
 § 175. (1) Für Staatsanwälte sind nachstehende Planstellen und Amtstitel vorgesehen:
@@ -2203,7 +2229,7 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 | 3. | Leiter einer staatsanwaltschaftlichen Gruppe (Gruppenleiter) | Staatsanwalt |
 | 4. | Erster Stellvertreter des Leiters der Staatsanwaltschaft | Erster Staatsanwalt |
 | 5. | Leiter der Staatsanwaltschaft und Leiter der Zentralen Staatsanwaltschaft zur Verfolgung von Wirtschaftsstrafsachen und Korruption (WKStA) | Leitender Staatsanwalt |
-| 6. | Stellvertreter des Leiters der Oberstaatsanwaltschaft, Erster Stellvertreter des Leiters der Zentralen Staatsanwaltschaft zur Verfolgung von Wirtschaftsstrafsachen und Korruption (WKStA), Stellvertreter des Leiters der Zentralen Staatsanwaltschaft zur Verfolgung von Wirtschaftsstrafsachen und Korruption (WKStA) | Oberstaatsanwalt |
+| 6. | Stellvertreter des Leiters der Oberstaatsanwaltschaft, Erster Stellvertreter des Leiters der Zentralen Staatsanwaltschaft zur Verfolgung von Wirtschaftsstrafsachen und Korruption (WKStA),Leiterin oder Leiter einer staatsanwaltschaftlichen Gruppe (Gruppenleiterin oder Gruppenleiter) der Zentralen Staatsanwaltschaft zur Verfolgung von Wirtschaftsstrafsachen und Korruption (WKStA), Stellvertreter des Leiters der Zentralen Staatsanwaltschaft zur Verfolgung von Wirtschaftsstrafsachen und Korruption (WKStA) | Oberstaatsanwalt |
 | 7. | Erster Stellvertreter des Leiters der Oberstaatsanwaltschaft | Erster Oberstaatsanwalt |
 | 8. | Leiter der Oberstaatsanwaltschaft | Leitender Oberstaatsanwalt |
 | 9. | Stellvertreter des Leiters der Generalprokuratur | Generalanwalt |
@@ -2312,11 +2338,16 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 (2) Im Bedarfsfall ist die Personalkommission durch Neuentsendung von Mitgliedern zu ergänzen.
 
 ## § 186
-<!-- {"label":"§ 186","id":"NOR40230485","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 186","id":"NOR40249657","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 § 186. (1) Auf das Verfahren der Personalkommission sind die Bestimmungen der §§ 6 Abs. 1, 7, 13, 14 bis 16 sowie 18 bis 22, 32, 33, 45 und 46 des Allgemeinen Verwaltungsverfahrensgesetzes 1991, BGBl. Nr. 51/1991, sinngemäß anzuwenden.
 (2) Die Sitzungen der Personalkommission sind von deren Vorsitzendem einzuberufen und vorzubereiten.
-(3) Zur Beschlussfähigkeit der Personalkommission ist die Anwesenheit sämtlicher vier Mitglieder erforderlich.
+(2a) Die Durchführung einer Sitzung in Form einer Videokonferenz ist zulässig. Über die Durchführung als Videokonferenz entscheidet die oder der Vorsitzende der Personalkommission. Eine Sitzung ist in Präsenz einzuberufen, wenn das ein Mitglied der Personalkommission spätestens fünf Arbeitstage vor dem Sitzungstag bei der oder dem Vorsitzenden schriftlich beantragt.
+(3) Zur Beschlussfähigkeit der Personalkommission ist unbeschadet des Abs. 2a die Anwesenheit sämtlicher vier Mitglieder erforderlich.
+(3a) Ausnahmsweise kann ohne Einberufung einer Sitzung eine Beschlussfassung auf schriftlichem Weg erfolgen, wenn
+- 1. alle Mitglieder der Personalkommission einer solchen Beschlussfassung zustimmen,
+- 2. im Falle eines Ernennungsverfahrens die oder der zuständige Gleichbehandlungsbeauftragte (§ 26 des Bundes-Gleichbehandlungsgesetzes) dieser Vorgehensweise zustimmt und
+- 3. der Erledigungsvorschlag stimmeneinhellig angenommen wird und nicht eines der Mitglieder die Behandlung des Vorschlags in einer Vollsitzung verlangt.
 (4) Die Personalkommission hat ihre Beschlüsse mit Stimmenmehrheit zu fassen. Eine Stimmenthaltung ist unzulässig. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden.
 (5) Bei der Abstimmung haben als erstes das von der gesetzlichen Personalvertretung der Staatsanwälte entsendete Mitglied, sodann das von der Gewerkschaft entsendete Mitglied, zuletzt der Vorsitzende seine Stimme abzugeben.
 (6) Die Personalkommission hat ihren Vorschlag innerhalb eines Monats nach Ablauf der Bewerbungsfrist der Bundesministerin oder dem Bundesminister für Justiz zu erstatten. Jedes Kommissionsmitglied, das bei der Abstimmung in der Minderheit geblieben ist, kann verlangen, dass auch seine Meinung samt Begründung im Vorschlag festgehalten werde.
@@ -2338,23 +2369,23 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 § 189. Die Bewerbungsgesuche und deren Auswertung sind vertraulich zu behandeln. Über sie ist gegen jedermann, dem gegenüber keine Verpflichtung zu einer amtlichen Mitteilung besteht, Stillschweigen zu beobachten. Nicht untersagt ist jedoch die Bekanntgabe der Namen und einer Reihung der Bewerber.
 
 ## § 190
-<!-- {"label":"§ 190","id":"NOR40241210","since":"2022-01-01","amended_by":"BGBl. I Nr. 224/2021"} -->
+<!-- {"label":"§ 190","id":"NOR40249658","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Gehalt des Staatsanwaltes**
 § 190. (1) Das Gehalt der Staatsanwältin oder des Staatsanwalts wird durch die Gehaltsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
 | in der | in der Gehaltsgruppe |
 | Gehalts- | St 1 | St 2 | St 3 |
 | stufe | Euro |
-| 1 | 4 484,4 | -- | -- |
-| 2 | 4 869,7 | -- | -- |
-| 3 | 5 451,0 | -- | -- |
-| 4 | 6 009,2 | 6 634,1 | -- |
-| 5 | 6 569,9 | 7 053,6 | 8 872,0 |
-| 6 | 7 093,8 | 7 724,4 | 9 361,3 |
-| 7 | 7 527,1 | 8 394,9 | 10 144,3 |
-| 8 | 7 884,9 | 9 032,3 | 11 225,4 |
-| 9 | 8 010,8 | 9 263,7 | 11 700,1 |
-Ein festes Gehalt gebührt der Leiterin oder dem Leiter der Generalprokuratur im Ausmaß von 13 154,9 €.
+| 1 | 4 805,0 | -- | -- |
+| 2 | 5 217,9 | -- | -- |
+| 3 | 5 840,7 | -- | -- |
+| 4 | 6 438,9 | 7 108,4 | -- |
+| 5 | 7 039,6 | 7 557,9 | 9 506,3 |
+| 6 | 7 601,0 | 8 276,7 | 10 030,6 |
+| 7 | 8 065,3 | 8 995,1 | 10 869,6 |
+| 8 | 8 448,7 | 9 678,1 | 12 028,0 |
+| 9 | 8 583,6 | 9 926,1 | 12 536,7 |
+Ein festes Gehalt gebührt der Leiterin oder dem Leiter der Generalprokuratur im Ausmaß von 14 095,5 €.
 (2) Es haben Anspruch auf ein Gehalt der
 - 1. Gehaltsgruppe St 1:
   - a) Staatsanwälte für den Sprengel der Oberstaatsanwaltschaft (Sprengelstaatsanwälte),
@@ -2367,8 +2398,9 @@ Ein festes Gehalt gebührt der Leiterin oder dem Leiter der Generalprokuratur im
   - b) Erste Stellvertreter des Leiters einer Oberstaatsanwaltschaft,
   - c) Leiter einer Oberstaatsanwaltschaft,
   - d) Stellvertreter des Leiters der WKStA,
-  - e) Erster Stellvertreter des Leiters der WKStA,
-  - f) Leiter der WKStA;
+  - e) Leiterin oder Leiter einer staatsanwaltschaftlichen Gruppe (Gruppenleiterin oder Gruppenleiter) der WKStA,
+  - f) Erster Stellvertreter des Leiters der WKStA,
+  - g) Leiter der WKStA;
 - 3. Gehaltsgruppe St 3:
   - a) Stellvertreter des Leiters der Generalprokuratur,
   - b) Erste Stellvertreter des Leiters der Generalprokuratur.
@@ -2378,30 +2410,30 @@ Ein festes Gehalt gebührt der Leiterin oder dem Leiter der Generalprokuratur im
 (Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 65/2015)
 (7) Als monatliches Gehalt gebühren abweichend von der Tabelle in Abs. 1
 - 1. der Leiterin oder dem Leiter der Oberstaatsanwaltschaft
-  - a) bis zu einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 10 438,0 €
-  - b) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 11 700,1 €
+  - a) bis zu einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 11 184,3 €
+  - b) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 12 536,7 €
 - 2. der Ersten Stellvertreterin oder dem Ersten Stellvertreter der Leiterin oder des Leiters der Oberstaatsanwaltschaft
-  - a) bis zu einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 8 648,4 €
-  - b) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 9 263,7 €
+  - a) bis zu einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 9 266,8 €
+  - b) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 9 926,1 €
 - 3. der Leiterin oder dem Leiter der Staatsanwaltschaft
-  - a) bis zu einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 8 648,4 €
-  - b) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 9 263,7 €.
+  - a) bis zu einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 9 266,8 €
+  - b) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 9 926,1 €.
 
 ## § 192
-<!-- {"label":"§ 192","id":"NOR40241211","since":"2022-01-01","amended_by":"BGBl. I Nr. 224/2021"} -->
+<!-- {"label":"§ 192","id":"NOR40249659","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Dienstzulage**
 § 192. Eine ruhegenussfähige Dienstzulage gebührt folgenden Staatsanwälten in folgendem Ausmaß:
-- 1. Leiter einer staatsanwaltschaftlichen Gruppe (Gruppenleiter) 308,0 €,
-- 2. Erster Stellvertreter des Leiters einer Staatsanwaltschaft 387,5 €,
-- 3. Leiter einer Staatsanwaltschaft, der nicht unter Z 4 oder 5 angeführt ist, 808,6 €,
+- 1. Leiter einer staatsanwaltschaftlichen Gruppe (Gruppenleiter) 330,5 €,
+- 2. Erster Stellvertreter des Leiters einer Staatsanwaltschaft 415,9 €,
+- 3. Leiter einer Staatsanwaltschaft, der nicht unter Z 4 oder 5 angeführt ist, 867,8 €,
   - 4. a) Leiter einer Staatsanwaltschaft am Sitz eines Oberlandesgerichtes, soweit er nicht unter Z 5 angeführt ist,
   - b) Leiter der Staatsanwaltschaft Klagenfurt,
-  - c) Leiter der Staatsanwaltschaft Salzburg 1 070,5 €,
-- 5. Leiter der Staatsanwaltschaft Wien 1 332,3 €,
-- 6. Erster Stellvertreter des Leiters einer Oberstaatsanwaltschaft 979,3 €,
-- 7. Leiter einer Oberstaatsanwaltschaft 125,7 €,
-- 8. Erster Stellvertreter des Leiters der Generalprokuratur 354,0 €.
+  - c) Leiter der Staatsanwaltschaft Salzburg 1 148,9 €,
+- 5. Leiter der Staatsanwaltschaft Wien 1 429,8 €,
+- 6. Erster Stellvertreter des Leiters einer Oberstaatsanwaltschaft 1 051,0 €,
+- 7. Leiter einer Oberstaatsanwaltschaft 134,9 €,
+- 8. Erster Stellvertreter des Leiters der Generalprokuratur 379,9 €.
 
 ## § 193
 <!-- {"label":"§ 193","id":"NOR40093764","since":"2008-01-01","amended_by":"BGBl. I Nr. 96/2007"} -->
@@ -2434,7 +2466,7 @@ Ein festes Gehalt gebührt der Leiterin oder dem Leiter der Generalprokuratur im
 (4) Eine Ernennung auf eine Planstelle der Gehaltsgruppen I bis III mit einem nach dem 31. Jänner 1999 gelegenen Wirksamkeitstermin ist nur mehr für jene Personen zulässig, die am 31. Jänner 1999 auf eine Planstelle dieser Gehaltsgruppen ernannt sind.
 
 ## § 197
-<!-- {"label":"§ 197","id":"NOR40241212","since":"2022-01-01","amended_by":"BGBl. I Nr. 224/2021"} -->
+<!-- {"label":"§ 197","id":"NOR40249660","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Planstellen für Staatsanwälte der Gehaltsgruppen I bis III**
 § 197. (1) Für die in den Gehaltsgruppen I bis III ernannten Staatsanwälte sind folgende Planstellen vorgesehen:
@@ -2457,23 +2489,23 @@ Es beträgt:
 | in der | in der Gehaltsgruppe |
 | Gehalts- | I | II | III |
 | stufe | Euro |
-| 1 | 2 933,4 | -- | -- |
-| 2 | 3 007,9 | -- | -- |
-| 3 | 3 305,0 | -- | -- |
-| 4 | 3 602,9 | -- | -- |
-| 5 | 3 900,9 | -- | -- |
-| 6 | 4 202,5 | -- | -- |
-| 7 | 4 501,7 | -- | -- |
-| 8 | 4 778,0 | 5 178,1 | -- |
-| 9 | 4 997,2 | 5 252,6 | 5 547,2 |
-| 10 | 5 281,3 | 5 551,8 | 5 621,7 |
-| 11 | 5 567,8 | 5 853,3 | 5 997,8 |
-| 12 | 5 853,3 | 6 152,6 | 6 674,3 |
-| 13 | 6 138,7 | 6 454,1 | 7 425,2 |
-| 14 | 6 428,7 | 6 829,0 | 7 725,5 |
-| 15 | 6 728,2 | 7 429,7 | 8 025,7 |
-| 16 | 7 029,4 | 7 954,8 | 8 325,0 |
-| 17 | 7 254,2 | 8 180,6 | 8 552,0 |
+| 1 | 3 143,1 | -- | -- |
+| 2 | 3 223,0 | -- | -- |
+| 3 | 3 541,3 | -- | -- |
+| 4 | 3 860,5 | -- | -- |
+| 5 | 4 179,8 | -- | -- |
+| 6 | 4 503,0 | -- | -- |
+| 7 | 4 823,6 | -- | -- |
+| 8 | 5 119,6 | 5 548,3 | -- |
+| 9 | 5 354,5 | 5 628,2 | 5 943,8 |
+| 10 | 5 658,9 | 5 948,8 | 6 023,7 |
+| 11 | 5 965,9 | 6 271,8 | 6 426,6 |
+| 12 | 6 271,8 | 6 592,5 | 7 151,5 |
+| 13 | 6 577,6 | 6 915,6 | 7 956,1 |
+| 14 | 6 888,4 | 7 317,3 | 8 277,9 |
+| 15 | 7 209,3 | 7 960,9 | 8 599,5 |
+| 16 | 7 532,0 | 8 523,6 | 8 920,2 |
+| 17 | 7 772,9 | 8 765,5 | 9 163,5 |
 (3) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach dem für die Vorrückung in höhere Bezüge maßgebenden Besoldungsdienstalter.
 (4) Durch die Ernennung eines Staatsanwalts zum Staatsanwalt einer anderen Gehaltsgruppe ändern sich, sofern sich nicht aus Abs. 5 oder 6 anderes ergibt, die Gehaltsstufe und der Vorrückungstermin nicht.
 (5) Abweichend vom Abs. 4 gebührt dem Staatsanwalt, der in eine höhere Gehaltsgruppe ernannt wird und die in dieser Gehaltsgruppe vorgesehene Anfangsgehaltsstufe noch nicht erreicht hat, die Anfangsgehaltsstufe der neuen Gehaltsgruppe. Eine Vorrückung in die nächsthöhere Gehaltsstufe erfolgt in der Gehaltsgruppe II nach Maßgabe der gemäß Abs. 3 für die Vorrückung ermittelten Dienstzeit, in der Gehaltsgruppe III nach Maßgabe des § 8 Abs. 2 GehG zwei Jahre nach der Ernennung. Bei späterer Ernennung auf eine Planstelle der Gehaltsgruppe I oder II gebühren die Gehaltsstufe und der Vorrückungstermin, die sich aus Abs. 3 ergeben.
@@ -2482,13 +2514,13 @@ Es beträgt:
 (8) Dem Leiter der Oberstaatsanwaltschaft gebührt eine ruhegenussfähige Ergänzungszulage im Ausmaß des Unterschiedsbetrages zwischen seinem Gehalt und dem Gehalt der gleichen Gehaltsstufe der Gehaltsgruppe III.
 
 ## § 198
-<!-- {"label":"§ 198","id":"NOR40241213","since":"2022-01-01","amended_by":"BGBl. I Nr. 224/2021"} -->
+<!-- {"label":"§ 198","id":"NOR40249661","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Dienstalterszulage der Staatsanwältinnen und Staatsanwälte der Gehaltsgruppen I bis III**
 § 198. Der Staatsanwältin oder dem Staatsanwalt der Gehaltsgruppe I, II oder III gebührt nach zwei Jahren, die sie oder er in der jeweils höchsten Gehaltsstufe verbracht hat, eine ruhegenussfähige Dienstalterszulage („kleine Daz“). Die Dienstalterszulage erhöht sich nach vier in der jeweils höchsten Gehaltsstufe verbrachten Jahren („große Daz“). Die §§ 8 und 10 sind auf diese Zeiten anzuwenden. Die Dienstalterszulage beträgt:
 | Zulage | Euro |
-| kleine Daz | 116,4 |
-| große Daz | 467,2 |
+| kleine Daz | 124,9 |
+| große Daz | 501,4 |
 
 ## § 199
 <!-- {"label":"§ 199","id":"NOR40168564","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
@@ -2512,23 +2544,23 @@ Es beträgt:
 | 4. Leiter einer Oberstaatsanwaltschaft | 28,24 |
 
 ## § 200
-<!-- {"label":"§ 200","id":"NOR40241214","since":"2022-01-01","amended_by":"BGBl. I Nr. 224/2021"} -->
+<!-- {"label":"§ 200","id":"NOR40249662","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Leistungsstrukturzulage für bestimmte Staatsanwälte der Gehaltsgruppen I und II**
 § 200. (1) Eine Leistungsstrukturzulage gebührt in folgendem Ausmaß:
 - 1. den Staatsanwältinnen und Staatsanwälten der Gehaltsgruppe I
-  - a) ab einem Besoldungsdienstalter von 19 Jahren und sechs Monaten 143,1 €,
-  - b) ab einem Besoldungsdienstalter von 21 Jahren und sechs Monaten 131,4 €,
-  - c) ab einem Besoldungsdienstalter von 23 Jahren und sechs Monaten 120,1 €,
-  - d) ab einem Besoldungsdienstalter von 25 Jahren und sechs Monaten 109,7 €,
-  - e) ab einem Besoldungsdienstalter von 27 Jahren und sechs Monaten 98,1 €,
-  - f) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 85,4 €,
-  - g) ab einem Besoldungsdienstalter von 31 Jahren und sechs Monaten 75,0 €,
+  - a) ab einem Besoldungsdienstalter von 19 Jahren und sechs Monaten 153,6 €,
+  - b) ab einem Besoldungsdienstalter von 21 Jahren und sechs Monaten 141,0 €,
+  - c) ab einem Besoldungsdienstalter von 23 Jahren und sechs Monaten 128,9 €,
+  - d) ab einem Besoldungsdienstalter von 25 Jahren und sechs Monaten 117,7 €,
+  - e) ab einem Besoldungsdienstalter von 27 Jahren und sechs Monaten 105,3 €,
+  - f) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 91,7 €,
+  - g) ab einem Besoldungsdienstalter von 31 Jahren und sechs Monaten 80,5 €,
 - 2. den Staatsanwältinnen und Staatsanwälten der Gehaltsgruppe II
-  - a) ab einem Besoldungsdienstalter von 25 Jahren und sechs Monaten 102,7 €,
-  - b) ab einem Besoldungsdienstalter von 27 Jahren und sechs Monaten 92,3 €,
-  - c) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 80,6 €,
-  - d) ab einem Besoldungsdienstalter von 31 Jahren und sechs Monaten 69,2 €.
+  - a) ab einem Besoldungsdienstalter von 25 Jahren und sechs Monaten 110,2 €,
+  - b) ab einem Besoldungsdienstalter von 27 Jahren und sechs Monaten 99,1 €,
+  - c) ab einem Besoldungsdienstalter von 29 Jahren und sechs Monaten 86,5 €,
+  - d) ab einem Besoldungsdienstalter von 31 Jahren und sechs Monaten 74,3 €.
 (2) Steht dem Staatsanwalt die Dienstalterszulage zu, gebührt keine Leistungsstrukturzulage.
 
 ## § 201
