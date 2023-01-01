@@ -50,6 +50,22 @@ language_status: "official"
 (4) Der Stichtag gemäß Abs. 2 und 3 ist der Tag des Einlangens der Mitteilung des Klubs über die Konstituierung bzw. die Veränderung der Zahl der Mitglieder eines Klubs bei der Präsidentin oder dem Präsidenten des Nationalrates.
 (5) Sinkt die Zahl der Mitglieder eines Klubs während eines Quartals, so erfolgt die Anpassung der Höhe der Beiträge und Zuwendungen nach den §§ 2 bis 4 unter Berücksichtigung von § 4a ab dem Quartal, das dem Tag des Ausscheidens des Mitglieds folgt. Bei einer nächstfolgenden vierteljährlichen Anweisung ist ein allfälliger Übergenuss einzubehalten.
 
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR40245722","since":"2023-01-01","amended_by":"BGBl. I Nr. 142/2022"} -->
+
+§ 5a. (1) Klubs dürfen keine Spenden annehmen.
+(2) Spende ist jede Zahlung, Sachleistung oder lebende Subvention (zur Verfügung gestelltes Personal), die natürlichen oder juristischen Personen dem Rechtsträger ohne entsprechende Gegenleistung gewähren.
+(3) Nicht als Spende anzusehen sind
+- 1. Zuwendungen aufgrund dieses Bundesgesetzes oder anderer Bundesgesetze;
+- 2. Mitgliedsbeiträge, sofern diese Beiträge ihrer Art und Höhe nach in einer der Rechtsgrundlagen oder mittels Organbeschlüssen des Rechtsträgers geregelt sind;
+- 3. Beiträge von Mandataren des Klubs (§ 1 Abs. 1 Z 3) oder Funktionären der politischen Partei (§ 1 Abs. 1 Z 3), sofern diese Beiträge ihrer Art und Höhe nach in einer der Rechtsgrundlagen oder Organbeschlüsse der Partei oder des Klubs geregelt sind;
+- 4. Zuwendungen von politischen Parteien;
+- 5. zweckgebundene Förderungen öffentlich-rechtlicher Körperschaften, sofern diese unter den gleichen Voraussetzungen allgemein gewährt werden;
+- 6. Einzelzuwendungen und Sachleistungen im Einzelfall im Wert von bis zu € 150,- sowie
+- 7. die unentgeltliche Zurverfügungstellung der eigenen Arbeitskraft sowie eigener Sachen, sofern diese nicht von einem Unternehmer für dieselben Zwecke zur Verfügung gestellt werden, für die er sie überwiegend in seinem Unternehmen verwendet hat, sowie
+- 8. Kooperationen mit Bildungseinrichtungen und anderen Rechtsträgern nach diesem Bundesgesetz und Rechtsträgern gemäß entsprechender Landesgesetze.
+(4) Spenden sind spätestens vier Monate nach Erhalt dem Spender rückzuerstatten. Wenn das nicht möglich ist, sind Spenden unverzüglich an Einrichtungen weiterzuleiten, die mildtätigen oder wissenschaftlichen Zwecken dienen.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40245721","since":"2022-07-29","amended_by":"BGBl. I Nr. 142/2022"} -->
 
