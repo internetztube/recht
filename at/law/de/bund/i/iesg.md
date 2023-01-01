@@ -241,7 +241,7 @@ Berücksichtigungswürdige Gründe liegen insbesondere vor, wenn dem Arbeitnehme
 (3) Ist jedoch der Anspruch nach Abs. 1 auf den Insolvenz-Entgelt-Fonds übergegangen, so ist ein Zugriff auf künftiges Vermögen, das der Arbeitgeber nach der Aufhebung des Insolvenzverfahrens erworben hat, insoweit ausgeschlossen. Das gleiche gilt sinngemäß in den im § 1 Abs. 1 Z 1 bis 6 angeführten Fällen, jedoch nicht, wenn die nach dem Sanierungsplan, Zahlungsplan oder Abschöpfungsverfahren dem Insolvenz-Entgelt-Fonds zustehenden Zahlungen (Quotenzahlungen, Abschöpfungserträge), einschließlich solcher allenfalls noch aushaftender Masseforderungen, noch nicht erfolgt sind. Wird der Arbeitgeber bzw. dessen Organ im Zusammenhang mit der Insolvenz nach § 1 allerdings wegen schweren Betruges (§ 147 StGB), wegen gewerbsmäßigen Betruges (§ 148 StGB), wegen Vorenthaltens von Dienstnehmerbeiträgen zur Sozialversicherung (§ 153c StGB), wegen betrügerischen Vorenthaltens von Sozialversicherungsbeiträgen und Zuschlägen nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz (§ 153d StGB), wegen organisierter Schwarzarbeit (§ 153e StGB), wegen Sachwuchers (§ 155 StGB), wegen betrügerischer Krida (§ 156 StGB), wegen Schädigung fremder Gläubiger (§ 157 StGB) oder wegen Begünstigung eines Gläubigers (§ 158 StGB) verurteilt, so ist der Insolvenz-Entgelt-Fonds berechtigt, zur Hereinbringung der auf ihn übergegangenen und nicht hereingebrachten Forderungen auf das Vermögen des Verurteilten zu greifen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40161703","since":"2014-05-01","amended_by":"BGBl. I Nr. 30/2014"} -->
+<!-- {"label":"§ 12","id":"NOR40248364","since":"2023-01-01","amended_by":"BGBl. I Nr. 185/2022"} -->
 
 **Aufbringung der Mittel und Deckung des Aufwandes**
 § 12. (1) Die Ausgaben des Insolvenz-Entgelt-Fonds werden bestritten aus:
@@ -316,21 +316,6 @@ Berücksichtigungswürdige Gründe liegen insbesondere vor, wenn dem Arbeitnehme
 **Beiträge nach dem Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetz**
 § 13d. (1) Für die vom Arbeitgeber zu leistenden Beiträge gemäß § 6 Abs. 1 BMSVG oder nach gleichartigen österreichischen Rechtsvorschriften gilt § 13a mit der Maßgabe, dass an die Stelle der Dienstnehmerbeitragsanteile zur gesetzlichen Sozialversicherung die BV-Kassenbeiträge treten.
 (2) Abs. 1 gilt für die dem Sachbereich der Abfertigungsregelung nach dem Bauarbeiter-Urlaubs- und Abfertigungsgesetz unterliegenden Arbeitnehmer (Lehrlinge) und die diese beschäftigenden Betriebe (Unternehmungen) mit der Maßgabe, dass an die Stelle des Sozialversicherungsträgers die Bauarbeiter-Urlaubs- und Abfertigungskasse tritt.
-
-## § 13e
-<!-- {"label":"§ 13e","id":"NOR40212483","since":"2018-05-17"} -->
-
-**Beiträge zur Förderung der Ausbildung und Beschäftigung Jugendlicher**
-§ 13e. (1) Der Insolvenz-Entgelt-Fonds hat dem Bund jährlich zum Zweck der besonderen Förderung der Ausbildung und Beschäftigung Jugendlicher Mittel im Ausmaß der bei einem Zuschlag in der Höhe von 0,2 vH erzielten jährlichen Einnahmen aus den Zuschlägen zur Verfügung zu stellen. Diese Mittel können zur Gewährung von Beihilfen gemäß § 19c des Berufsausbildungsgesetzes (BAG), BGBl. Nr. 142/1969, durch die Lehrlingsstellen (§ 19 BAG) und nach Maßgabe des Abs. 4 auch zur Finanzierung von Maßnahmen in einer Einrichtung gemäß § 18 Abs. 7 Z 3 AlVG verwendet werden. Werden diese Mittel in einem Kalenderjahr nicht zur Gänze ausgeschöpft, so sind die nicht benötigten Mittel dem Insolvenz-Entgelt-Fonds zur Bestreitung der Ausgaben für Insolvenz-Entgelt zur Verfügung zu stellen; in diesem Fall sind die im Folgejahr dem Bund zum Zweck der besonderen Förderung der Ausbildung und Beschäftigung Jugendlicher zur Verfügung zu stellenden Mittel um den entsprechenden Betrag zu erhöhen. Darüber hinaus kann der Bundesminister für Arbeit, Soziales und Konsumentenschutz den Insolvenz-Entgelt-Fonds anweisen, für diesen Zweck weitere Mittel aus vorhandenem Finanzvermögen zur Verfügung zu stellen.
-(2) Der Insolvenz-Entgelt-Fonds hat dem Bund zur anteiligen Bedeckung der zum Zwecke der besonderen Förderung der Beschäftigung von Lehrlingen gewährten Lehrlingsausbildungsprämie gemäß § 108f EStG 1988 in den Jahren 2008 bis 2010 Mittel in folgender Höhe zur Verfügung zu stellen:
-- 1. im Jahr 2008 113,75 Mio. €;
-- 2. im Jahr 2009 62,75 Mio. €;
-- 3. im Jahr 2010 29,75 Mio. €.
-Diese Mittel sind auf die gemäß Abs. 1 erster Satz zur Verfügung zu stellenden Mittel betragsmindernd anzurechnen.
-(3) Akontierungen der gemäß Abs. 1 und 2 zu gewährenden Mittel auf der Grundlage des Voranschlages gemäß § 13 Abs. 2 sind zulässig.
-(4) In den Jahren 2009 und 2010 sind Mittel in Höhe von insgesamt 3 Mio. € zur Finanzierung von Maßnahmen in einer Einrichtung gemäß § 18 Abs. 7 Z 3 AlVG zur Verfügung zu stellen.
-(5) Der Insolvenz-Entgelt-Fonds hat dem Bund die zur Bedeckung der Aufwendungen der Lehrberechtigten für die Tragung von Internatskosten für Lehrlinge während des Besuches der Berufsschule gemäß § 9 Abs. 5 BAG und § 130 Abs. 4a des Landarbeitsgesetzes 1984 (LAG), BGBl. Nr. 287/1984 durch die Lehrlingsstellen erforderlichen Mittel zur Verfügung zu stellen. Dies gilt nicht für Lehrberechtigte beim Bund, bei einem Land, einer Gemeinde oder einem Gemeindeverband.
-(Anm.: Abs. 6 aufgehoben durch Art. 27 Z 1, BGBl. I Nr. 30/2018)
 
 ## § 13f
 <!-- {"label":"§ 13f","id":"NOR40240778","since":"2022-07-01","amended_by":"BGBl. I Nr. 218/2021"} -->
