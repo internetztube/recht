@@ -54,38 +54,37 @@ Im Falle spezifischer Anforderungen des Arbeitsplatzes:
 § 5. Die Ausbildungsleitung ist von der für die Grundausbildung zuständigen Organisationseinheit im Österreichischen Patentamt wahrzunehmen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40220614","since":"2020-01-01","amended_by":"BGBl. II Nr. 13/2020"} -->
+<!-- {"label":"§ 6","id":"NOR40253032","since":"2023-01-01","amended_by":"BGBl. II Nr. 152/2023"} -->
 
 **Ausbildungsplan**
 § 6. (1) Durch die Ausbildungsleitung ist für alle Auszubildenden innerhalb von sechs Monaten nach Dienstantritt ein Ausbildungsplan für die Grundausbildung zu erstellen. In die Erarbeitung des Ausbildungsplanes sind die Dienstvorgesetzten und die Auszubildenden einzubeziehen. Auf die individuellen Erfordernisse der Auszubildenden ist dabei angemessen Rücksicht zu nehmen.
 (2) Der Ausbildungsplan hat zu beinhalten:
-- 1. den Hinweis, dass die allgemeine theoretische Ausbildung inklusive der dazugehörigen Prüfungen im Rahmen des modularen Grundausbildungsprogrammes der Verwaltungsakademie des Bundes erfolgt;
-- 2. die von den Auszubildenden gemäß § 8 Abs. 2 zu absolvierenden Module samt allfälliger Reihenfolge ihrer Absolvierung;
+- 1. den Hinweis, dass die allgemeine theoretische Ausbildung inklusive der dazugehörigen Prüfungen im Rahmen des Basislehrgangs der Verwaltungsakademie des Bundes sowie der allfälligen Absolvierung zusätzlicher Kurse erfolgt;
+- 2. das im Rahmen des Basislehrgangs von den Auszubildenden zu absolvierende Curriculum sowie die allfällig darüber hinaus zu absolvierenden Kurse;
 - 3. die Dauer der Ausbildungsphase;
 - 4. die von den Auszubildenden gemäß § 11 allenfalls zu absolvierenden Bereichsmodule;
 - 5. die anderweitigen Ausbildungen oder sonstigen Qualifizierungsmaßnahmen, Berufserfahrungen und selbständigen Arbeiten, die den Auszubildenden gemäß § 30 BDG 1979 auf die Grundausbildung angerechnet werden;
 - 6. den Hinweis, dass die rechtzeitige Absolvierung aller Bestandteile der Grundausbildung innerhalb der gesetzlich festgelegten Ausbildungsphase eine grundsätzliche Voraussetzung für die Erreichung einer höheren Funktionszulage nach dem Besoldungssystem darstellt;
-- 7. den Hinweis, dass den Auszubildenden ein Sonderurlaub zur Prüfungsvorbereitung im Ausmaß von zwei Wochen während der Ausbildungsphase zusteht, der auch tageweise in Anspruch genommen werden kann;
+- 7. den Hinweis, dass den Auszubildenden ein Sonderurlaub zur Prüfungsvorbereitung im in der Zeitordnung des Patentamtes festgelegten Ausmaß während der Ausbildungsphase zusteht, der auch tageweise in Anspruch genommen werden kann;
 - 8. allenfalls die zu absolvierenden Zuteilungen zu anderen Organisationseinheiten gemäß § 10;
 - 9. bei Auszubildenden, die im rechtskundigen oder höheren technischen Dienst tätig sind, die Form der schriftlichen Prüfung gemäß § 9 Abs. 3.
 (3) Der Ausbildungsplan ist derart zu gestalten, dass ein Abschluss der Grundausbildung innerhalb der gesetzlich festgelegten Ausbildungsphase möglich ist.
 (4) Mit der Kenntnisnahme des Ausbildungsplanes gelten die Auszubildenden als zur Grundausbildung zugewiesen.
 (5) Die Teilnahme an Lehrveranstaltungen im Rahmen der theoretischen Ausbildung gilt als Dienst.
-(6) Die Grundausbildung ist zu evaluieren. Zu diesem Zweck ist jeder Ausbildungsabschnitt von den Auszubildenden zu beurteilen; die Beurteilung ist der Ausbildungsleitung zu übermitteln.
+(6) Die Grundausbildung ist durch die Ausbildungsleitung zu evaluieren.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40220615","since":"2020-01-01","amended_by":"BGBl. II Nr. 13/2020"} -->
+<!-- {"label":"§ 7","id":"NOR40253033","since":"2023-01-01","amended_by":"BGBl. II Nr. 152/2023"} -->
 
 **Erstorientierung**
-§ 7. (1) Die Erstorientierung beginnt mit dem Dienstantritt und umfasst die Vermittlung jener Kenntnisse, die für die Dienstverrichtung unmittelbar notwendig sind.
-(2) Die Erstorientierung hat der allgemeinen theoretischen Ausbildung zeitlich voranzugehen und durch Verwendung der Auszubildenden in jenen Organisationseinheiten zu erfolgen, in denen sich deren Stammarbeitsplätze befinden.
+§ 7. Die Erstorientierung beginnt mit dem Dienstantritt und umfasst die Vermittlung jener Kenntnisse, die für die Dienstverrichtung unmittelbar notwendig sind. Sie hat der allgemeinen theoretischen Ausbildung zeitlich voranzugehen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40220616","since":"2020-01-01","amended_by":"BGBl. II Nr. 13/2020"} -->
+<!-- {"label":"§ 8","id":"NOR40253034","since":"2023-01-01","amended_by":"BGBl. II Nr. 152/2023"} -->
 
 **Allgemeine theoretische Ausbildung**
-§ 8. (1) Die allgemeine theoretische Ausbildung inklusive der dazugehörigen Prüfungen erfolgt für die Auszubildenden im Österreichischen Patentamt im Rahmen des modularen Grundausbildungsprogrammes der Verwaltungsakademie des Bundes.
-(2) Inhalte und Mindeststunden der allgemeinen theoretischen Ausbildung für die einzelnen Verwendungsgruppen sind in der Anlage 1 geregelt.
+§ 8. (1) Die allgemeine theoretische Ausbildung inklusive der dazugehörigen Prüfungen erfolgt für die Auszubildenden im Österreichischen Patentamt im Rahmen des Basislehrganges der Verwaltungsakademie des Bundes für die jeweilige dienstrechtliche Einstufung.
+(2) Darüber hinaus können unter Rücksichtnahme auf die persönlichen Qualifikationen oder Spezifika der Stammarbeitsplätze der Auszubildenden von der Ausbildungsleitung weitere zu absolvierende Kurse festgelegt werden, die das Ausmaß von 120 Stunden nicht überschreiten dürfen.
 (3) Die Zeugnisse über die erfolgreiche Absolvierung dieses Ausbildungsabschnittes sind der Dienstprüfungskommission (Prüfungssenat) von den Auszubildenden im Wege der Ausbildungsleitung vorzulegen.
 
 ## § 9
@@ -125,11 +124,11 @@ Im Falle spezifischer Anforderungen des Arbeitsplatzes:
 (5) Die Mitgliedschaft zur Dienstprüfungskommission endet mit Ablauf der Bestellungsdauer, mit der rechtskräftigen Verhängung einer Disziplinarstrafe sowie mit dem Ausscheiden aus dem Dienststand.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40220621","since":"2020-01-01","amended_by":"BGBl. II Nr. 13/2020"} -->
+<!-- {"label":"§ 13","id":"NOR40253035","since":"2023-01-01","amended_by":"BGBl. II Nr. 152/2023"} -->
 
 **Prüfungsordnung**
 § 13. (1) Die in der Grundausbildung erworbenen Kenntnisse und Fähigkeiten sind im Rahmen einer Dienstprüfung nachzuweisen. Die Dienstprüfung besteht aus Teilprüfungen.
-(2) Die im Rahmen des modularen Grundausbildungsprogrammes der Verwaltungsakademie des Bundes absolvierten Teilprüfungen zur allgemeinen theoretischen Ausbildung gelten als Teilprüfungen gemäß Abs. 1.
+(2) Die im Rahmen des Basislehrgangs der Verwaltungsakademie des Bundes absolvierten Teilprüfungen zur allgemeinen theoretischen Ausbildung gelten als Teilprüfungen gemäß Abs. 1.
 (3) Zur Vorbereitung auf die Dienstprüfung ist den Auszubildenden angemessene Zeit und entsprechende Unterstützung zu gewähren.
 (4) Die Dienstprüfung gilt als erfolgreich abgelegt, wenn alle Teilprüfungen der theoretischen Ausbildung bestanden wurden und allenfalls die Ausbildungsabschnitte „Zuteilung zu anderen Organisationseinheiten“ und „Bereichsmodule“ absolviert wurden.
 (5) Über die bestandene Dienstprüfung ist vom vorsitzenden Mitglied der Dienstprüfungskommission ein Zeugnis auszustellen. Wurde eine Teilprüfung mit Auszeichnung abgeschlossen, so ist dies im Zeugnis zu vermerken. Die anderweitigen Ausbildungen oder sonstigen Qualifizierungsmaßnahmen, Berufserfahrungen und selbstständigen Arbeiten, die den Auszubildenden gemäß § 30 BDG 1979 auf die Grundausbildung angerechnet wurden, sind im Zeugnis anzuführen; ebenso sind die allenfalls absolvierten Bereichsmodule gemäß § 11 sowie die Organisationseinheiten anzugeben, denen die Bediensteten allenfalls gemäß § 10 zugeteilt waren.
@@ -143,68 +142,9 @@ Im Falle spezifischer Anforderungen des Arbeitsplatzes:
 § 14. Soweit in dieser Verordnung auf Bestimmungen von Bundesgesetzen verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40220623","since":"2020-01-01","amended_by":"BGBl. II Nr. 13/2020"} -->
+<!-- {"label":"§ 15","id":"NOR40253036","since":"2023-01-01","amended_by":"BGBl. II Nr. 152/2023"} -->
 
 **Inkrafttretens- und Übergangsbestimmungen**
 § 15. (1) § 2, § 4 Z 2 lit. c, § 5 samt Überschrift, § 6, § 7 Abs. 2, §§ 8 und 9, § 10 samt Überschrift, § 11, § 12 Abs. 1 bis 3, § 13 Abs. 2 bis 6, §§ 14 und 15 jeweils samt Überschrift sowie die Anlage 1 in der Fassung der Verordnung, BGBl. II Nr. 13/2020, treten am 1. Jänner 2020 in Kraft. Gleichzeitig tritt die Anlage 2 außer Kraft.
 (2) Auf die Grundausbildung von Auszubildenden, die ihrer Grundausbildung vor Inkrafttreten dieser Verordnung gemäß § 6 Abs. 4 zugewiesen wurden, ist – mit Ausnahme von § 9 Abs. 3 und § 10 –weiterhin die vor BGBl. II Nr. 13/2020 geltende Rechtslage anzuwenden.
-
-## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40220624","since":"2020-01-01"} -->
-
-**Anlage 1**
-**zu § 8 Abs. 2**
-**Inhalte und Mindeststunden der allgemeinen theoretischen Ausbildung gemäß § 8 Abs. 2**
-- 1. Rechtskundige Bedienstete der Verwendungs- bzw. Entlohnungsgruppe A1 bzw. v1 haben Module gemäß dem aktuellen Bildungsprogramm der Verwaltungsakademie des Bundes im Ausmaß von mindestens 118 Stunden aus folgenden Themengebieten zu absolvieren:
-| a. Juristische Module | Mindeststunden | Prüfung |
-| aa. Gerichtsbarkeit des öffentlichen Rechts und europäische Gerichtsbarkeit | 21 | Ja |
-| bb. Anwendung des Unionsrechts im innerstaatlichen Bereich | 21 | Ja |
-| cc. Der Entstehungsprozess von Gesetzen | 21 | Ja |
-| b. Organisatorische und ökonomische Module: |
-| aa. Der öffentliche Dienst | 21 | Ja |
-| bb. Eines der nachfolgend genannten Module nach Wahl der Auszubildenden: |
-| bb.a. Das Bundesministerium als Zentralstelle und der nachgeordnete (bzw. ausgegliederte) Bereich | 14 | Ja |
-| bb.b. Der Bund als Träger von Privatrechten: Öffentliche Auftragsvergabe und Förderung | 14 | Ja |
-| bb.c. Grundzüge des Haushaltswesens | 14 | Ja |
-| c. Soziale Kompetenzen: Kundenorientierung in der Verwaltung | 14 | Nein |
-| d. Compliance in der öffentlichen Verwaltung: Grundlagen | 6 | Nein |
-- 2. Sonstige Bedienstete der Verwendungs- bzw. Entlohnungsgruppe A1 bzw. v1 sowie der Verwendungs- bzw. Entlohnungsgruppe A2 bzw. v2 haben Module gemäß dem aktuellen Bildungsprogramm der Verwaltungsakademie des Bundes im Ausmaß von mindestens 111 Stunden aus folgenden Themengebieten zu absolvieren:
-| Mindeststunden | Prüfung |
-| a. Einführungsmodul: Staat – Bundesverwaltung – Gesellschaft | 14 | Ja |
-| b. Juristische Module |
-| aa. Einführung in das öffentliche Recht unter Berücksichtigung des Unionsrechtes | 21 | Ja |
-| bb. Einführung in das AVG-Verfahren | 21 | Ja |
-| c. Organisatorische und ökonomische Module: |
-| aa. Der öffentliche Dienst | 21 | Ja |
-| bb. Eines der nachfolgend genannten Module nach Wahl der Auszubildenden: |
-| bb.a. Das Bundesministerium als Zentralstelle und der nachgeordnete (bzw. ausgegliederte) Bereich | 14 | Ja |
-| bb.b. Der Bund als Träger von Privatrechten: Öffentliche Auftragsvergabe und Förderung | 14 | Ja |
-| bb.c. Grundzüge des Haushaltswesens | 14 | Ja |
-| d. Soziale Kompetenzen: Kundenorientierung in der Verwaltung | 14 | Nein |
-| e. Compliance in der öffentlichen Verwaltung: Grundlagen | 6 | Nein |
-- 3. Bedienstete der Verwendungs- bzw. Entlohnungsgruppen A3, A4 und A5 bzw. v3 und v4 bzw. h1, h2 und h3 haben Module gemäß dem aktuellen Bildungsprogramm der Verwaltungsakademie des Bundes im Ausmaß von mindestens 69 Stunden aus folgenden Themengebieten zu absolvieren:
-| Mindeststunden | Prüfung |
-| a. Einführungsmodul: Staat – Bundesverwaltung – Gesellschaft | 14 | Ja |
-| b. Juristische Module: Einführung in das öffentliche Recht unter Berücksichtigung des Unionsrechtes | 21 | Ja |
-| c. Organisatorische und ökonomische Module: Der öffentliche Dienst | 14 | Ja |
-| d. Soziale Kompetenzen: Kundenorientierung in der Verwaltung | 14 | Nein |
-| e. Compliance in der öffentlichen Verwaltung: Grundlagen | 6 | Nein |
-- 4. Zusätzlich zu den in den Z 1 bis 4 vorgeschriebenen Modulen haben Bedienstete, die für spezifische Verwendungen vorgesehen sind, Module gemäß dem aktuellen Bildungsprogramm der Verwaltungsakademie des Bundes aus folgenden Themengebieten zu absolvieren:
-  - a. Bedienstete der Verwendungs- bzw. Entlohnungsgruppen A1 und A2 bzw. v1 und v2, die für Aufgaben im Zusammenhang mit der Vergabe öffentlicher Aufträge vorgesehen sind:
-| Mindeststunden | Prüfung |
-| Vergaberecht: Grundlagen | 14 | Nein |
-  - b. Bedienstete der Verwendungs- bzw. Entlohnungsgruppen A1 und A2 bzw. v1 und v2, die für EU-Aufgaben vorgesehen sind:
-| Mindeststunden | Prüfung |
-| Specialised English Communication | 21 | Nein |
-  - c. Bedienstete der Verwendungs- bzw. Entlohnungsgruppen A1, A2 und A3 bzw. v1, v2 und v3, die für Aufgaben der Personalverwaltung vorgesehen sind:
-| Mindeststunden | Prüfung |
-| Lehrgang Personal | 35 | Nein |
-  - d. Bedienstete der Verwendungs- bzw. Entlohnungsgruppen A1 und A2 bzw. v1 und v2, die für haushaltsrechtliche Aufgaben vorgesehen sind:
-| Mindeststunden | Prüfung |
-| aa. Haushaltsrecht des Bundes | 8 | Nein |
-| bb. Doppelte Buchführung im Bundeshaushalt I | 16 | Nein |
-| cc. Doppelte Buchführung im Bundeshaushalt II | 16 | Nein |
-| dd. Doppelte Buchführung im Bundeshaushalt III | 16 | Nein |
-  - e. Bedienstete der Verwendungs- bzw. Entlohnungsgruppen A3 und A4 bzw. v3 und v4, die als Sekretariatskräfte vorgesehen sind:
-| Mindeststunden | Prüfung |
-| ECDL (Europäischer Computerführerschein) | 49 | Ja |
+(3) § 6 Abs. 2 Z 1, 2 und 7, § 6 Abs. 6, § 7, § 8 Abs. 1 und 2, § 13 Abs. 2 sowie § 15 Abs. 3 in der Fassung der Verordnung, BGBl. II Nr. 152/2023, treten am 1. Jänner 2023 in Kraft. Gleichzeitig tritt die Anlage 1 außer Kraft.
