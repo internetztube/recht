@@ -166,7 +166,7 @@ Insbesondere zählen dazu: die Gebietsbauleitungen des Forsttechnischen Dienstes
 (11) Sicherheitsfachkräfte oder Arbeitsmedizinerinnen und Arbeitsmediziner dürfen, sofern sie Bedienstete sind, gleichzeitig auch als Sicherheitsvertrauenspersonen bestellt sein.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40094198","since":"2008-01-01","amended_by":"BGBl. I Nr. 2/2008"} -->
+<!-- {"label":"§ 11","id":"NOR40249262","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Aufgaben und Beteiligung der Sicherheitsvertrauenspersonen**
 § 11. (1) Die Sicherheitsvertrauenspersonen haben in allen Fragen der Sicherheit und des Gesundheitsschutzes
@@ -180,7 +180,7 @@ Insbesondere zählen dazu: die Gebietsbauleitungen des Forsttechnischen Dienstes
 (2) Die Sicherheitsvertrauenspersonen sind bei Ausübung ihrer in diesem Bundesgesetz geregelten Aufgaben an keine Weisungen gebunden.
 (3) Die Sicherheitsvertrauenspersonen sind berechtigt, in allen Fragen der Sicherheit und des Gesundheitsschutzes beim Dienstgeber die notwendigen Maßnahmen zu verlangen, Vorschläge für die Verbesserung der Arbeitsbedingungen zu erstatten und die Beseitigung von Mängeln zu verlangen.
 (4) Der Dienstgeber ist verpflichtet, die Sicherheitsvertrauenspersonen in allen Angelegenheiten der Sicherheit und des Gesundheitsschutzes anzuhören.
-(5) Die Sicherheitsvertrauenspersonen sind zur etwaigen Hinzuziehung externer Präventivdienste im Voraus zu hören und vor der Bestellung und Abberufung von Sicherheitsfachkräften, von Arbeitsmedizinern sowie von für die Erste Hilfe, die Brandbekämpfung und Evakuierung zuständigen Personen zu informieren. Die beabsichtigte Bestellung oder Abberufung ist mit den Sicherheitsvertrauenspersonen zu beraten, außer wenn Personalvertretungsorgane errichtet sind.
+(5) Die Sicherheitsvertrauenspersonen sind zur etwaigen Hinzuziehung externer Präventivdienste im Voraus zu hören und vor der Bestellung und Abberufung von Sicherheitsfachkräften, von Arbeitsmedizinern sowie von für die Erste Hilfe, die Brandbekämpfung und Evakuierung zuständigen Personen und von der etwaigen Beiziehung eines arbeitsmedizinischen Fachdienstes zu informieren. Die beabsichtigte Bestellung oder Abberufung ist mit den Sicherheitsvertrauenspersonen zu beraten, außer wenn Personalvertretungsorgane errichtet sind.
 (6) Der Dienstgeber ist verpflichtet,
 - 1. den Sicherheitsvertrauenspersonen Zugang zu den Sicherheits- und Gesundheitsschutzdokumenten sowie zu den Aufzeichnungen und Berichten über Arbeitsunfälle zu gewähren,
 - 2. den Sicherheitsvertrauenspersonen folgende Unterlagen zur Verfügung zu stellen:
@@ -1121,7 +1121,7 @@ Stunden.
 (5) Der Dienstgeber hat dafür zu sorgen, daß alle Bediensteten sich auf Wunsch einer regelmäßigen geeigneten Überwachung der Gesundheit je nach den Gefahren für ihre Sicherheit und Gesundheit am Arbeitsplatz durch die Arbeitsmediziner unterziehen können. Die Regelungen über besondere Eignungs- und Folgeuntersuchungen bleiben unberührt.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40206024","since":"2017-08-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 78","id":"NOR40249263","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Tätigkeiten der Arbeitsmediziner**
 § 78. (1) Die Arbeitsmediziner sind mindestens im Ausmaß von 75 vH der für sie gemäß Abs. 2 und 3 ermittelten jährlichen Präventionszeit zu beschäftigen. Zumindest im Ausmaß der restlichen 25 vH der jährlichen Präventionszeit hat der Dienstgeber je nach der in der Dienststelle gegebenen Gefährdungs- und Belastungssituation gemäß § 74 Abs. 3 oder § 77 Abs. 3 beizuziehende sonstige geeignete Fachleute, wie Chemiker, Toxikologen, Ergonomen, insbesondere jedoch Arbeitspsychologen, oder die Präventivfachkräfte zu beschäftigen.
@@ -1140,7 +1140,8 @@ Stunden.
 - 6. die arbeitsmedizinische Untersuchung von Bediensteten bis zum Höchstausmaß von 20 vH der für sie festgelegten jährlichen Präventionszeit,
 - 7. die Durchführung von Schutzimpfungen, die mit der Tätigkeit der Bediensteten im Zusammenhang stehen,
 - 8. die Tätigkeit im Rahmen des Arbeitsschutzausschusses und des zentralen Arbeitsschutzausschusses,
-- 9. die Dokumentation der Tätigkeit und der Ergebnisse von Untersuchungen sowie die Erstellung von Berichten und Programmen auf dem Gebiet des Gesundheitsschutzes und der Gesundheitsförderung.
+- 9. die Dokumentation der Tätigkeit und der Ergebnisse von Untersuchungen sowie die Erstellung von Berichten und Programmen auf dem Gebiet des Gesundheitsschutzes und der Gesundheitsförderung,
+- 10. bei eigenen Arbeitsmedizinerinnen oder Arbeitsmedizinern (§ 76 Abs. 2 Z 1) die Weiterbildung bis zum Höchstausmaß von 15 vH der für sie festgelegten jährlichen Präventionszeit.
 
 ## § 78a
 <!-- {"label":"§ 78a","id":"NOR40048803","since":"2003-12-31","amended_by":"BGBl. I Nr. 131/2003"} -->
@@ -1150,6 +1151,23 @@ Stunden.
 (2) Die Präventivfachkräfte, Personalvertreter und sonstigen Fachleute haben zusammenzuarbeiten.
 (3) § 80 Abs. 1 gilt auch für die sonstigen Fachleute. Die sonstigen Fachleute haben, sofern ihre Beschäftigung innerhalb der Präventionszeit ein Kalenderjahr nicht überschreitet, nach Beendigung ihrer Tätigkeit, ansonsten jährlich, dem Dienstgeber einen zusammenfassenden Bericht über ihre Tätigkeit samt Vorschlägen zur Verbesserung der Arbeitsbedingungen vorzulegen, der auch eine systematische Darstellung der Auswirkungen ihrer Tätigkeit zu enthalten hat. Im Übrigen gilt § 80 Abs. 3 zweiter bis vierter Satz.
 (4) Besteht in der Arbeitsstätte ein Arbeitsschutzausschuss (§ 84) und findet eine Sitzung des Ausschusses während der Beschäftigung sonstiger Fachleute innerhalb der Präventionszeit statt, sind sie der Sitzung beizuziehen und hat die Tagesordnung dieser Sitzung die Behandlung ihrer Berichte vorzusehen. Für diese gilt § 80 Abs. 2 zweiter Satz.
+
+## § 78b
+<!-- {"label":"§ 78b","id":"NOR40249268","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
+
+Arbeitsmedizinischer Fachdienst
+§ 78b. (1) Als arbeitsmedizinischer Fachdienst dürfen Personen beschäftigt werden, die
+- 1. eine Ausbildung sowie eine mindestens zweijährige Berufserfahrung in einem Gesundheitsberuf gemäß Abs. 2 und
+- 2. eine Ausbildung für den arbeitsmedizinischen Fachdienst mit einer Gesamtstundenanzahl von mindestens 208 Stunden an einer Akademie für Arbeitsmedizin, die gemäß § 38 Abs. 4 des Ärztegesetzes 1998, BGBl. I Nr. 169/1998, anerkannte Ausbildungslehrgänge durchführt,
+absolviert haben. Die Voraussetzungen der Z 2 sind auch dann erfüllt, wenn eine gemäß § 82c Abs. 8 oder 9 ASchG anerkannte Qualifikation vorliegt.
+(2) Gesundheitsberufe im Sinn des Abs. 1 Z 1 sind:
+- 1. gehobener Dienst für Gesundheits- und Krankenpflege gemäß dem Gesundheits- und Krankenpflegegesetz, BGBl. I Nr. 108/1997,
+- 2. physiotherapeutischer Dienst (Physiotherapeutin oder Physiotherapeut), ergotherapeutischer Dienst (Ergotherapeutin oder Ergotherapeut), logopädisch-phoniatrisch-audiologischer Dienst (Logopädin oder Logopäde), orthoptischer Dienst (Orthoptistin oder Orthoptist), medizinisch-technischer Laboratoriumsdienst (Biomedizinische Analytikerin oder Biomedizinischer Analytiker), radiologisch-technischer Dienst (Radiologietechnologin oder Radiologietechnologe) sowie Diätdienst und ernährungsmedizinischer Beratungsdienst (Diätologin oder Diätologe) gemäß dem MTDGesetz, BGBl. Nr. 460/1992.
+(3) Werden Tätigkeiten gemäß § 78 Abs. 4 durch den arbeitsmedizinischen Fachdienst durchgeführt, darf die dafür aufgewendete Zeit bis zu maximal 30 vH in die jährliche Präventionszeit der Arbeitsmedizinerinnen oder Arbeitsmediziner gemäß § 78 eingerechnet werden. Das in § 78 Abs. 4 Z 6 und 10 festgelegte Höchstausmaß darf dadurch nicht überschritten werden.
+(4) Die Tätigkeit des arbeitsmedizinischen Fachdienstes hat unter Leitung der Arbeitsmedizinerin oder des Arbeitsmediziners zu erfolgen.
+(5) Der arbeitsmedizinische Fachdienst hat an der Zusammenarbeit gemäß § 81 mitzuwirken. § 80 Abs. 1 gilt. Werden gemeinsame Aufzeichnungen mit der Arbeitsmedizinerin oder dem Arbeitsmediziner geführt, muss ersichtlich sein, welche Tätigkeiten der arbeitsmedizinische Fachdienst durchgeführt hat.
+(6) Besteht in der Arbeitsstätte ein Arbeitsschutzausschuss, ist der arbeitsmedizinische Fachdienst erforderlichenfalls den Sitzungen beizuziehen.
+(7) Als arbeitsmedizinischer Fachdienst dürfen auch Personen beschäftigt werden, die in den Kalenderjahren 2017 bis 2021 eine Abs. 1 Z 2 entsprechende Ausbildung der Österreichischen Akademie für Arbeitsmedizin und Prävention in Kooperation mit der Medizinischen Universität Graz (Universitätslehrgang Arbeitsmedizinische FachAssistentin/Arbeitsmedizinischer Fach-Assistent) oder der Medizinischen Universität Wien (Universitätslehrgang Arbeitsmedizinische Fach-Assistenz) absolviert haben.
 
 ## § 79
 <!-- {"label":"§ 79","id":"NOR40115510","since":"2009-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
