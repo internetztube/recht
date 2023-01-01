@@ -13,7 +13,7 @@ language_status: "official"
 # EU-Amtshilfegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40218392","since":"2020-07-01","amended_by":"BGBl. I Nr. 91/2019"} -->
+<!-- {"label":"§ 1","id":"NOR40246207","since":"2023-01-01","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
@@ -31,7 +31,7 @@ language_status: "official"
 (5) Soweit dieses Bundesgesetz nicht etwas anderes bestimmt, richtet sich die Beschaffung erbetener Informationen oder die Durchführung erbetener behördlicher Ermittlungen nach den Vorschriften des Amtshilfe-Durchführungsgesetzes – ADG, BGBl. I Nr. 102/2009.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40185981","since":"2016-08-02","amended_by":"BGBl. I Nr. 77/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40246208","since":"2023-01-01","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Im Sinne dieses Bundesgesetzes bedeutet der Ausdruck
@@ -88,7 +88,7 @@ Die grenzüberschreitende Transaktion kann unter anderem Investitionen, die Bere
 (2) Der Bund leistet auf Ersuchen eines Landes oder einer Gemeinde Amtshilfe nach Maßgabe dieses Bundesgesetzes bei der Erhebung von Landes- und Gemeindeabgaben. Amtshilfeersuchen in Angelegenheiten der Landes- und Gemeindeabgaben sind von den Landes- oder Gemeindebehörden an das zentrale Verbindungsbüro im Sinne des Abs. 1 zu übermitteln.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40144723","since":"2013-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40246209","since":"2023-01-01","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **2. Abschnitt**
 **Informationsaustausch auf Ersuchen**
@@ -104,8 +104,22 @@ Die grenzüberschreitende Transaktion kann unter anderem Investitionen, die Bere
 (5) Abs. 3 ist in keinem Fall so auszulegen, als könne Österreich die Erteilung von Informationen nur deshalb ablehnen, weil sich die Informationen bei einer Bank, einem sonstigen Kreditinstitut, einem Bevollmächtigten, Vertreter oder Treuhänder befinden oder weil sie sich auf Eigentumsanteile an einer Person beziehen.
 (6) Ungeachtet des Abs. 5 erteilt das zentrale Verbindungsbüro keine Informationen, wenn diese Informationen vor dem 1. Jänner 2011 liegende Besteuerungszeiträume betreffen und wenn die Übermittlung dieser Informationen auf der Grundlage des Art. 8 Abs. 1 der Richtlinie 77/799/EWG über die gegenseitige Amtshilfe zwischen den zuständigen Behörden der Mitgliedstaaten im Bereich der direkten Steuern, ABl. Nr. L 336 vom 27.12.1977 S. 15 gemäß § 4 EG-Amtshilfegesetz – EG-AHG, BGBl. Nr. 657/1994 in der am 11. März 2011 geltenden Fassung, hätte verweigert werden können, falls vor diesem Zeitpunkt um sie ersucht worden wäre.
 
+## § 4a
+<!-- {"label":"§ 4a","id":"NOR40246220","since":"2023-01-01"} -->
+
+**Voraussichtliche Erheblichkeit**
+§ 4a. (1) Für die Zwecke eines Ersuchens gemäß § 4 sind die erbetenen Informationen voraussichtlich erheblich, wenn die ersuchende Behörde zum Zeitpunkt des Ersuchens der Ansicht ist, dass ihrem nationalen Recht zufolge die realistische Möglichkeit besteht, dass die erbetenen Informationen für die Steuerangelegenheiten eines oder mehrerer anhand des Namens oder anderer Kriterien identifizierter Steuerpflichtiger erheblich und für die Zwecke der Ermittlung gerechtfertigt sein werden.
+(2) Zum Nachweis der voraussichtlichen Erheblichkeit der erbetenen Informationen übermittelt die ersuchende Behörde der ersuchten Behörde mindestens die folgenden Informationen:
+- 1. den steuerlichen Zweck, zu dem die Informationen beantragt werden, und
+- 2. eine Spezifizierung der für Verwaltungszwecke oder die Durchsetzung des nationalen Rechts erforderlichen Informationen.
+(3) Bezieht sich das Ersuchen gemäß § 4 auf eine Gruppe von Steuerpflichtigen, die nicht einzeln identifiziert werden können, übermittelt die ersuchende Behörde der ersuchten Behörde mindestens die folgenden Informationen:
+- 1. eine ausführliche Beschreibung der Gruppe,
+- 2. eine Erläuterung des anwendbaren Rechts und des Sachverhalts, der Anlass zu der Vermutung gibt, dass die Steuerpflichtigen dieser Gruppe das anwendbare Recht nicht eingehalten haben,
+- 3. eine Erläuterung, wie die erbetenen Informationen dazu beitragen würden, die Einhaltung des anwendbaren Rechts durch die Steuerpflichtigen der Gruppe festzustellen, und
+- 4. Sachverhalt und Umstände in Bezug auf die Beteiligung eines Dritten, der aktiv zur potenziellen Nichteinhaltung des anwendbaren Rechts durch die Steuerpflichtigen der Gruppe beigetragen hat (sofern relevant).
+
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40144724","since":"2013-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40246210","since":"2023-01-01","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Fristen**
 § 5. (1) Das zentrale Verbindungsbüro stellt die in § 4 Abs. 1 genannten Informationen möglichst rasch, spätestens jedoch sechs Monate nach dem Zeitpunkt des Eingangs des Ersuchens zur Verfügung. Ist das zentrale Verbindungsbüro jedoch bereits im Besitz dieser Informationen, so werden sie innerhalb von zwei Monaten ab jenem Zeitpunkt zur Verfügung gestellt.
@@ -123,7 +137,7 @@ Die grenzüberschreitende Transaktion kann unter anderem Investitionen, die Bere
 (2) Das zentrale Verbindungsbüro stellt ein Ersuchen gemäß Abs. 1 nur unter der Voraussetzung, dass die zuständigen Abgabenbehörden die üblichen Informationsquellen ausgeschöpft haben, die ihnen zur Erlangung der erbetenen Informationen zur Verfügung stehen, ohne dabei die Erreichung des Ziels zu gefährden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40218393","since":"2020-07-01","amended_by":"BGBl. I Nr. 91/2019"} -->
+<!-- {"label":"§ 7","id":"NOR40246211","since":"2023-01-01","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **3. Abschnitt**
 **Weiterer Informationsaustausch**
@@ -141,7 +155,7 @@ Die grenzüberschreitende Transaktion kann unter anderem Investitionen, die Bere
 (6) Die Durchführung des durch die Richtlinie (EU) 2018/822 zur Änderung der Richtlinie 2011/16/EU bezüglich der Verpflichtung zum automatischen Austausch von Informationen im Bereich der Besteuerung, ABl. Nr. L 139 vom 05.06.2018, eingeführten verpflichtenden automatischen Informationsaustauschs im Bereich der Besteuerung über meldepflichtige grenzüberschreitende Gestaltungen richtet sich nach den Bestimmungen des EU-Meldepflichtgesetzes – EU-MPfG, BGBl. I Nr. 91/2019.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40185984","since":"2016-08-02","amended_by":"BGBl. I Nr. 77/2016"} -->
+<!-- {"label":"§ 7a","id":"NOR40246212","since":"2023-01-01","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Umfang und Voraussetzungen des automatischen Informationsaustauschs über grenzüberschreitende Vorbescheide und Vorabverständigungen über die Verrechnungspreisgestaltung**
 § 7a. (1) Das zentrale Verbindungsbüro übermittelt den zuständigen Behörden aller anderen Mitgliedstaaten sowie, vorbehaltlich des Abs. 7, der Europäischen Kommission im Wege des automatischen Informationsaustauschs Informationen über grenzüberschreitende Vorbescheide sowie über Vorabverständigungen über die Verrechnungspreisgestaltung, die nach dem 31. Dezember 2016 erteilt bzw. getroffen, geändert oder erneuert werden.
@@ -192,7 +206,7 @@ Für grenzüberschreitende Vorbescheide oder Vorabverständigungen über die Ver
 (3) Die zuständigen Abgabenbehörden prüfen diese Informationen und leiten allfällige Feststellungen im Sinne des § 8 Abs. 1 lit. e unverzüglich an das zentrale Verbindungsbüro weiter.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40144729","since":"2013-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40246213","since":"2023-01-01","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **4. Abschnitt**
 **Sonstige Formen der Verwaltungszusammenarbeit**
@@ -205,7 +219,7 @@ Für grenzüberschreitende Vorbescheide oder Vorabverständigungen über die Ver
 (4) Befugte Bedienstete der ersuchenden Behörde, die sich gemäß Abs. 1 in Österreich aufhalten, müssen jederzeit eine schriftliche Vollmacht vorlegen können, aus der ihre Identität und dienstliche Stellung hervorgehen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40144730","since":"2013-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40246214","since":"2023-01-01","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Anwesenheit von inländischen Bediensteten in anderen Mitgliedstaaten**
 § 11. (1) Das zentrale Verbindungsbüro kann mit einem anderen Mitgliedstaat vereinbaren, dass unter den vom ersuchten Mitgliedstaat festgelegten Bedingungen ordnungsgemäß befugte Bedienstete des zentralen Verbindungsbüros bzw. der zuständigen Abgabenbehörde zum Zweck des Informationsaustausches gemäß § 1 Abs. 1:
@@ -222,6 +236,30 @@ Für grenzüberschreitende Vorbescheide oder Vorabverständigungen über die Ver
 § 12. (1) Auf Vorschlag der zuständigen Abgabenbehörde kann das zentrale Verbindungsbüro mit einem oder mehreren Mitgliedstaaten vereinbaren, im jeweils eigenen Hoheitsgebiet eine gleichzeitige Prüfung einer oder mehrerer Personen von gemeinsamem oder ergänzendem Interesse durchzuführen. Ziel ist es die dabei erlangten Informationen sowie die für die Vereinbarung der Prüfung im Vorfeld erforderlichen Kenntnisse auszutauschen, soweit dies nach § 4 zulässig ist.
 (2) Die zuständige Abgabenbehörde bestimmt, welche Person oder welche Personen sie für eine gleichzeitige Prüfung vorschlägt. Das zentrale Verbindungsbüro unterrichtet die betroffenen Mitgliedstaaten darüber, begründet die Auswahl und gibt den Zeitraum an, in welchem die gleichzeitige Prüfung durchgeführt werden soll.
 (3) Schlägt ein anderer Mitgliedstaat eine gleichzeitige Prüfung vor, so entscheidet die zuständige Abgabenbehörde, ob sie an der gleichzeitigen Prüfung teilnehmen wird. Das zentrale Verbindungsbüro teilt binnen 60 Tagen nach Erhalt des Vorschlags dem anderen Mitgliedstaat das Einverständnis oder die begründete Ablehnung mit.(4) Das zentrale Verbindungsbüro benennt einen für die Beaufsichtigung und die Koordinierung der gleichzeitigen Prüfung verantwortlichen Bediensteten.
+
+## § 12a
+<!-- {"label":"§ 12a","id":"NOR40246221","since":"2023-01-01"} -->
+
+**Gemeinsame Prüfungen im Inland**
+§ 12a. (1) Die zuständige Behörde eines oder mehrerer Mitgliedstaaten kann das zentrale Verbindungsbüro ersuchen, eine gemeinsame Prüfung durchzuführen. Das zentrale Verbindungsbüro hat das Ersuchen um eine gemeinsame Prüfung innerhalb von 60 Tagen nach dessen Erhalt zu beantworten. In begründeten Fällen kann das zentrale Verbindungsbüro das Ersuchen ablehnen.
+(2) Gemeinsame Prüfungen sind in vorab vereinbarter und koordinierter Weise, einschließlich der Sprachenregelung, im Einklang mit den österreichischen Vorschriften durchzuführen. Das zentrale Verbindungsbüro hat einen Vertreter zu benennen, der für die Beaufsichtigung und Koordinierung der gemeinsamen Prüfung in Österreich zuständig ist.
+(3) Die Rechte und Pflichten der an der gemeinsamen Prüfung teilnehmenden Bediensteten der anderen Mitgliedstaaten werden – sofern diese bei Tätigkeiten in Österreich zugegen sind – nach österreichischem Recht festgelegt. Die Bediensteten eines anderen Mitgliedstaats haben die österreichischen Rechtsvorschriften zu befolgen, sie dürfen dabei jedoch keine Befugnisse ausüben, die über die Befugnisse hinausgehen würden, die ihnen nach dem Recht ihres Mitgliedstaats zustehen.
+(4) Die österreichische Abgabenbehörde hat die erforderlichen Maßnahmen zu ergreifen, um
+- 1. zu ermöglichen, dass Bedienstete aus anderen Mitgliedstaaten, die an den gemeinsamen Prüfungstätigkeiten teilnehmen, zusammen mit den österreichischen Bediensteten und unter Einhaltung der österreichischen Verfahrensregelungen Einzelpersonen befragen und Aufzeichnungen prüfen können;
+- 2. sicherzustellen, dass die bei diesen gemeinsamen Prüfungstätigkeiten gesammelten Beweise, auch hinsichtlich ihrer Zulässigkeit, unter den gleichen rechtlichen Bedingungen bewertet werden können wie im Fall einer in Österreich durchgeführten Prüfung, an der nur österreichische Bedienstete teilnehmen; dies gilt auch während jeglicher Rechtsmittelverfahren; und
+- 3. sicherzustellen, dass die Personen, die einer gemeinsamen Prüfung unterzogen werden oder davon betroffen sind, über dieselben Rechte verfügen und dieselben Pflichten haben wie im Fall einer Prüfung, die ausschließlich durch österreichische Bedienstete durchgeführt wird; dies gilt auch für alle Verfahren, auf die sich der Prüfungsvorgang auswirkt – auch wenn sie erst nach Abschluss der Prüfung geführt werden.
+(5) Die an einer gemeinsamen Prüfung beteiligten Organe haben sich zu bemühen, sich auf den Sachverhalt und die Umstände, die für die gemeinsame Prüfung relevant sind, zu einigen und auf der Grundlage der Ergebnisse der gemeinsamen Prüfung zu einer Einigung über den steuerlichen Status der geprüften Personen zu gelangen. Die Feststellungen der gemeinsamen Prüfung sind in einem Prüfungsbericht darzulegen. Punkte, in denen sich die an der gemeinsamen Prüfung beteiligten Organe einig sind, sind im Prüfungsbericht wiederzugeben.
+(6) Die geprüften Personen sind über das Ergebnis der gemeinsamen Prüfung zu unterrichten, wozu auch eine Kopie des Prüfungsberichts gehört, die innerhalb von 60 Tagen nach seiner Erstellung übermittelt wird. Eine Kopie des Prüfungsberichts ist jeweils an alle teilnehmenden Organe der beteiligten Behörden zu übermitteln.
+
+## § 12b
+<!-- {"label":"§ 12b","id":"NOR40246222","since":"2023-01-01"} -->
+
+**Gemeinsame Prüfungen in anderen Mitgliedstaaten**
+§ 12b. (1) Das zentrale Verbindungsbüro kann die zuständige Behörde eines anderen Mitgliedstaats oder mehrerer anderer Mitgliedstaaten ersuchen, eine gemeinsame Prüfung durchzuführen.
+(2) Gemeinsame Prüfungen sind in vorab vereinbarter und koordinierter Weise, einschließlich der Sprachenregelung, im Einklang mit den Rechts- und Verfahrensvorschriften des Mitgliedstaats, in dem die gemeinsamen Prüfungstätigkeiten stattfinden, durchzuführen.
+(3) Die Rechte und Pflichten der an der gemeinsamen Prüfung teilnehmenden Bediensteten werden – sofern diese bei Tätigkeiten in einem anderen Mitgliedstaat zugegen sind – nach dem Recht des Mitgliedstaats festgelegt, in dem diese gemeinsamen Prüfungstätigkeiten stattfinden. Die Bediensteten haben die Rechtsvorschriften des Mitgliedstaats, in dem die gemeinsamen Prüfungstätigkeiten stattfinden, zu befolgen. Sie üben dabei jedoch keine Befugnisse aus, die über die Befugnisse hinausgehen würden, die ihnen nach österreichischem Recht zustehen.
+(4) Die an einer gemeinsamen Prüfung beteiligten Organe haben sich zu bemühen, sich auf den Sachverhalt und die Umstände, die für die gemeinsame Prüfung relevant sind, zu einigen und auf der Grundlage der Ergebnisse der gemeinsamen Prüfung zu einer Einigung über den steuerlichen Status der geprüften Personen zu gelangen. Die Feststellungen der gemeinsamen Prüfung sind in einem Prüfungsbericht darzulegen. Punkte, in denen sich die an der gemeinsamen Prüfung beteiligten Organe einig sind, sind im Prüfungsbericht wiederzugeben.
+(5) Ist eine geprüfte Person von keinem anderen Mitgliedstaat über das Ergebnis der gemeinsamen Prüfung unterrichtet worden, hat ihr die zuständige österreichische Abgabenbehörde die Übermittlung einer Kopie des Prüfungsberichts auf Antrag zu übermitteln.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40144732","since":"2013-01-01"} -->
@@ -240,7 +278,7 @@ Für grenzüberschreitende Vorbescheide oder Vorabverständigungen über die Ver
 (2) Das zentrale Verbindungsbüro teilt der ersuchenden Behörde unverzüglich mit, was aufgrund des Zustellungsersuchens veranlasst wurde, und insbesondere, an welchem Tag der Akt oder die Entscheidung dem Adressaten zugestellt wurde.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40144734","since":"2013-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40246216","since":"2023-01-01","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **5. Abschnitt**
 **Allgemeine Durchführungsvorschriften**
@@ -259,7 +297,7 @@ Für grenzüberschreitende Vorbescheide oder Vorabverständigungen über die Ver
 § 16. Übermittelt eine zuständige Behörde Informationen gemäß den §§ 4 oder 8, so kann sie die zuständige Behörde, die die Informationen erhält, um eine Rückmeldung dazu bitten. Wird um eine Rückmeldung gebeten, so übermittelt die zuständige Behörde, die die Informationen erhalten hat, unbeschadet der geltenden Vorschriften ihres Mitgliedstaats zum Schutz der abgabenrechtlichen Geheimhaltung und zum Datenschutz, der zuständigen Behörde, die die Informationen übermittelt hat, die Rückmeldung so bald wie möglich und spätestens drei Monate nach Bekanntwerden des Ergebnisses der Verwendung der erbetenen Informationen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40185983","since":"2016-08-02","amended_by":"BGBl. I Nr. 77/2016"} -->
+<!-- {"label":"§ 17","id":"NOR40246217","since":"2023-01-01","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Standardformblätter und Kommunikationsmittel**
 § 17. (1) Ersuchen um Informationen und behördliche Ermittlungen gemäß §§ 4 und 6 sowie die entsprechenden Antworten, Empfangsbestätigungen, Ersuchen um zusätzliche Hintergrundinformationen und Mitteilungen über das Unvermögen zur oder die Ablehnung der Erfüllung des Ersuchens gemäß § 4 Abs. 3 und 6 und § 5 Abs. 3 bis 6 werden soweit möglich mit Hilfe eines Standardformblatts übermittelt, das die Europäische Kommission nach dem Verfahren gemäß Art. 26 Abs. 2 der Amtshilferichtlinie annimmt. Dem Standardformblatt können Berichte, Bescheinigungen und andere Schriftstücke oder beglaubigte Kopien von Schriftstücken oder Auszüge daraus beigefügt werden.
@@ -282,10 +320,18 @@ Die ersuchende Behörde übermittelt, soweit bekannt, Name und Anschrift jeder P
 - 4. das betroffene Drittland sich zu der Zusammenarbeit verpflichtet hat, die für den Nachweis der Unregelmäßigkeit oder der Rechtswidrigkeit von mutmaßlich gegen die Steuervorschriften verstoßenden oder ihnen zuwiderlaufenden Transaktionen erforderlich ist.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40205409","since":"2018-05-25","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 19","id":"NOR40246218","since":"2023-01-01","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Datenschutz**
 § 19. Bei der Vollziehung dieses Bundesgesetzes bestehen die Informationspflichten gemäß Art. 13 und 14 DSGVO sowie das Auskunftsrecht gemäß Art. 15 DSGVO insoweit nicht, soweit dies zum Schutz wichtiger außenpolitischer, wirtschaftlicher oder finanzieller Interessen der Republik Österreich, eines anderen Mitgliedstaats oder der Europäischen Union geeignet, erforderlich und angemessen ist.
+
+## § 19a
+<!-- {"label":"§ 19a","id":"NOR40246223","since":"2023-01-01"} -->
+
+**Datenschutzverletzung**
+§ 19a. (1) Die österreichische zuständige Behörde meldet eine im Inland stattgefundene Datenschutzverletzung und alle nachfolgenden Abhilfemaßnahmen unverzüglich der Europäischen Kommission. Sofern die Datenschutzverletzung nicht umgehend und angemessen eingedämmt werden kann, beantragt die österreichische zuständige Behörde die Aussetzung des Zugangs zum CCN.
+(2) Die österreichische zuständige Behörde hat die Behebung einer gemäß Abs. 1 gemeldeten Datenschutzverletzung der Europäischen Kommission anzuzeigen.
+(3) Die österreichische zuständige Behörde setzt bei einer Datenschutzverletzung in einem oder mehreren Mitgliedstaaten, den Informationsaustausch mit diesen Mitgliedstaaten aus und informiert die Europäische Kommission und jeden betroffenen Mitgliedstaat schriftlich über die Aussetzung des Informationsaustauschs. Die Aussetzung ist unmittelbar wirksam.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40144739","since":"2013-01-01"} -->
