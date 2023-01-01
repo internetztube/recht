@@ -28,7 +28,7 @@ language_status: "official"
 Anhänger, die von einem Kraftfahrzeug eines anderen Steuerschuldners gezogen werden, sind bei der Feststellung, ob überzählige Anhänger vorhanden sind, nicht zu berücksichtigen; für sie ist die Steuer für den Kalendermonat, in dem die Verwendung erfolgt, zu erheben.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40218268","since":"2020-10-01","amended_by":"BGBl. I Nr. 103/2019"} -->
+<!-- {"label":"§ 2","id":"NOR40246204","since":"2023-01-01","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Steuerbefreiungen**
 § 2. (1) Von der Steuer sind befreit:
@@ -40,7 +40,7 @@ Anhänger, die von einem Kraftfahrzeug eines anderen Steuerschuldners gezogen we
 - 6. Kraftfahrzeuge der Klassen L1e, L2e, L3e, L4e und L5e (Krafträder), deren Hubraum 100 Kubikzentimeter nicht übersteigt;
 - 7. Zugmaschinen und Motorkarren, die ausschließlich oder vorwiegend in land- und forstwirtschaftlichen Betrieben verwendet werden und ausschließlich von jenen gezogene Anhänger;
 - 8. kraftfahrrechtlich als selbstfahrende Arbeitsmaschine und als Anhänger-Arbeitsmaschine genehmigte Fahrzeuge;
-- 9. Kraftfahrzeuge, die ausschließlich elektrisch angetrieben werden;
+- 9. Kraftfahrzeuge, die auf Grund ihres Antriebes (insbesondere Elektro oder Wasserstoff) einen CO2Emissionswert von 0 g/km aufweisen;
 - 10. Kraftfahrzeuge, für die die Bescheinigung der Zulassung und die Kennzeichentafeln bei der zuständigen Behörde hinterlegt werden,
   - – bei Fahrzeugen, deren höchstes zulässiges Gesamtgewicht mehr als 3,5 Tonnen beträgt, für einen Zeitraum von mindestens zehn Tagen,
   - – bei anderen Fahrzeugen für einen Zeitraum von mindestens 45 Tagen;
@@ -79,7 +79,7 @@ der Tag, an dem die Hinterlegung erfolgt, und der Tag der Wiederausfolgung werde
 (3) Kommt es zu einer Änderung der für die Steuerbemessung maßgeblichen Verhältnisse, so ist dies ab dem Tag der Änderung zu berücksichtigen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40218264","since":"2020-10-01","amended_by":"BGBl. I Nr. 103/2019"} -->
+<!-- {"label":"§ 5","id":"NOR40246205","since":"2023-01-01","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Steuersatz**
 § 5. (1) Die Steuer beträgt je Monat bei
@@ -87,7 +87,7 @@ der Tag, an dem die Hinterlegung erfolgt, und der Tag der Wiederausfolgung werde
   - a) die vor dem 1. Oktober 2020 erstmalig zugelassen wurden, je Kubikzentimeter Hubraum 0,0275 Euro,
   - b) die nach dem 30. September 2020 erstmalig zugelassen werden, 0,014 Euro je Kubikzentimeter des um 52 Kubikzentimeter verringerten Hubraums sowie 0,20 Euro je Gramm des um 52 verringerten Wertes der CO2-Emissionen in Gramm pro Kilometer, die nach dem World Motorcycle Test Cycle (WMTC) gemäß der Verordnung (EU) Nr. 168/2013 über die Genehmigung und Marktüberwachung von zwei- oder dreirädrigen und vierrädrigen Fahrzeugen, ABl. Nr. L 60 vom 2. März 2013, Seite 52 zuletzt geändert durch Verordnung (EU) Nr. 129/2019 zur Änderung der Verordnung (EU) Nr. 168/2013 hinsichtlich der Anwendung der Stufe Euro 5 auf die Typgenehmigung von zwei- oder dreirädrigen und vierrädrigen Fahrzeugen, ABl. Nr. L 30 vom 16. Januar 2019, Seite 106, ermittelt wurden, mindestens aber 10 Gramm pro Kilometer.
 - 2. Kraftfahrzeugen mit einem höchsten zulässigen Gesamtgewicht bis 3,5 Tonnen
-  - a) der Klasse M1,
+  - a) der Klasse M1,ausgenommen Wohnmobile der Aufbauart „SA“, bei denen das Basisfahrzeug ein Kraftfahrzeug der Klasse N ist,
     - aa) die vor dem 1. Oktober 2020 erstmalig zugelassen wurden, je Kilowatt der um 24 Kilowatt verringerten Leistung des Verbrennungsmotors
       - – für die ersten 66 Kilowatt 0,682 Euro,
       - – für die weiteren 20 Kilowatt 0,726 Euro
@@ -113,7 +113,7 @@ Bei Sattelanhängern ist das kraftfahrrechtlich höchste zulässige Gesamtgewich
 - – gemäß Abs. 1 Z 1 lit. a ein Hubraum von 350 Kubikzentimeter,
 - – gemäß Abs. 1 Z 1 lit. b ein Hubraum von 350 Kubikzentimeter oder ein CO2-Ausstoß von 85 Gramm pro Kilometer,
 - – gemäß Abs. 1 Z 2 lit. a sublit. aa und cc sowie lit. b eine Leistung des Verbrennungsmotors von 50 Kilowatt,
-- – gemäß Abs. 1 Z 2 lit. b sublit. bb eine Leistung des Verbrennungsmotors von 85 Kilowatt oder ein CO2-Ausstoß von 125 Gramm pro Kilometer,
+- – gemäß Abs. 1 Z 2 lit. a sublit. bb eine Leistung des Verbrennungsmotors von 85 Kilowatt oder ein CO2-Ausstoß von 125 Gramm pro Kilometer,
 - – gemäß Abs. 1 Z 3 ein höchstes zulässiges Gesamtgewicht von 8 Tonnen anzusetzen.
 (3) Zur Berechnung der Steuer ist der Monat mit 30 Tagen anzusetzen. Angefangene Tage zählen als volle Tage.
 (4) Für ein in einem ausländischen Zulassungsverfahren zugelassenes Kraftfahrzeug, das vorübergehend im Inland benützt wird, beträgt der Tagessteuersatz für:
