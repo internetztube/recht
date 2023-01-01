@@ -39,7 +39,7 @@ language_status: "official"
 (4) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40245926","since":"2022-07-28","amended_by":"BGBl. I Nr. 116/2022"} -->
+<!-- {"label":"§ 2a","id":"NOR40245929","since":"2023-01-01","amended_by":"BGBl. I Nr. 116/2022"} -->
 
 **2. Abschnitt**
 **Durchführung der Datenschutz-Grundverordnung und ergänzende Regelungen**
@@ -80,7 +80,7 @@ language_status: "official"
 unberührt.
 
 ## § 2b
-<!-- {"label":"§ 2b","id":"NOR40245927","since":"2022-07-28","amended_by":"BGBl. I Nr. 116/2022"} -->
+<!-- {"label":"§ 2b","id":"NOR40245930","since":"2023-01-01","amended_by":"BGBl. I Nr. 116/2022"} -->
 
 **Begriffsbestimmungen**
 § 2b. Im Sinne dieses Abschnitts bedeuten:
@@ -139,7 +139,7 @@ erfolgt;
 - 13. „Wissenstransfer“: die Bereitstellung von Wissen durch Teile der Gesellschaft an andere Teile der Gesellschaft.
 
 ## § 2c
-<!-- {"label":"§ 2c","id":"NOR40243541","since":"2022-04-15","amended_by":"BGBl. I Nr. 60/2022"} -->
+<!-- {"label":"§ 2c","id":"NOR40243544","since":"2023-01-01","amended_by":"BGBl. I Nr. 60/2022"} -->
 
 **Zulässigkeit des Einsatzes bereichsspezifischer Personenkennzeichen**
 § 2c. (1) Die folgenden wissenschaftlichen Einrichtungen sind jedenfalls berechtigt bereichsspezifische Personenkennzeichen im Sinne dieses Abschnitts zu erhalten und einzusetzen:
@@ -619,105 +619,6 @@ in Mitgliedstaaten der Europäischen Union zulässig.
 **Anzuwendende Bestimmungen**
 § 17. Für die der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung unterstehenden wissenschaftlichen Einrichtungen und die Bundesmuseen gelangen neben § 1 die nachstehenden Bestimmungen zur Anwendung.
 
-## § 18
-<!-- {"label":"§ 18","id":"NOR40201755","since":"2018-05-17"} -->
-
-**Geologische Bundesanstalt**
-§ 18. (1) Die Geologische Bundesanstalt ist eine Einrichtung des Bundes und untersteht der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung. Sie dient dem Bund als zentrale Informations- und Beratungsstelle im Bereich der Geowissenschaften und hat bei ihrer Tätigkeit auf die Entwicklung der Wissenschaften, auf die Wirtschaftlichkeit und auf die gesellschaftlichen Bedürfnisse Bedacht zu nehmen.
-(2) Ihre Aufgaben umfassen insbesondere:
-- 1. Untersuchungen und Forschung in den Bereichen der Geowissenschaften und Geotechnik mittels dem jeweiligen Stand der Technik und Forschung entsprechenden Methoden. Im Besonderen sind dies die geowissenschaftliche Landesaufnahme, die Erfassung und Bewertung von geogen bedingten Naturgefahren, von Vorkommen mineralischer Roh- und Grundstoffe mit dem besonderen Zweck der Durchforschung des Bundesgebietes nach nutzbaren Lagerstätten, sowie die hydrogeologische Erfassung und Bewertung von Trink- und Nutzwasservorkommen;
-- 2. Erstellung von Gutachten und Planungsunterlagen in diesen Bereichen;
-- 3. Sammlung, Bearbeitung und Evidenthaltung der Ergebnisse ihrer Untersuchungen und Forschung sowie Dokumentation über diese Bereiche unter Anwendung moderner Informationstechnologien;
-- 4. Zusammenarbeit mit den Einrichtungen des staatlichen Krisenmanagements.
-(3) Die gesammelten und/oder gespeicherten geowissenschaftlichen Daten sind weder amtliche Werke im Sinne des Urheberrechtsgesetzes, BGBl. Nr. 111/1936, noch Daten im Sinne des § 2 des Umweltinformationsgesetzes, BGBl. Nr. 495/1993, mit Ausnahme solcher über die Böden- und Gewässergüte gemäß Abs. 2 Z 3. Entsprechende Daten dienen ausschließlich der Information über Fragen des Umweltschutzes und dürfen keinesfalls kommerziell genutzt werden.
-(4) Sofern es die Erfüllung der fachlichen Aufgaben für die Bundesverwaltung zulässt, hat die Anstalt auch anderen natürlichen und juristischen Personen im Rahmen ihres Aufgabenbereiches Leistungen zu erbringen. Arbeiten für Gebietskörperschaften und Arbeiten, die im öffentlichen Interesse liegen, sind bevorzugt zu behandeln.
-(5) Der Geologischen Bundesanstalt können von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung im öffentlichen Interesse liegende wissenschaftliche Arbeiten übertragen werden, sofern die ordnungsgemäße Erfüllung der Aufgaben dieser Anstalt durch solche Arbeiten nicht beeinträchtigt wird. Ein Anspruch auf ein Entgelt für solche Arbeiten besteht nicht. Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung kann der Anstalt auch Forschungsaufträge und Aufträge zur Durchführung sonstiger wissenschaftlicher Untersuchungen unter Anwendung der §§ 12, 13 in Verbindung mit § 18a Abs. 1 Z 2 erteilen.
-
-## § 18a
-<!-- {"label":"§ 18a","id":"NOR40201756","since":"2018-05-17"} -->
-
-**Teilrechtsfähigkeit der Geologischen Bundesanstalt**
-§ 18a. (1) Der Geologischen Bundesanstalt kommt insofern Rechtspersönlichkeit zu, als sie berechtigt ist, im eigenen Namen
-- 1. durch unentgeltliche Rechtsgeschäfte Vermögen und Rechte zu erwerben;
-- 2. Verträge über die Durchführung wissenschaftlicher Arbeiten in ihrem Aufgabenbereich im Auftrag Dritter (einschließlich Bundesdienststellen) abzuschließen;
-- 3. Druckwerke, Ton-, Bild- und sonstige Datenträger, Repliken sowie sonstige Artikel, die mit der Tätigkeit der Anstalt in unmittelbarem Zusammenhang stehen, beispielsweise durch Beteiligung an Gesellschaften und Genossenschaften herzustellen bzw. zu verlegen und zu vertreiben sowie von ihr entwickelte Methoden und deren Ergebnisse zu vertreiben;
-- 4. Fachveranstaltungen durchzuführen;
-- 5. mit Genehmigung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung die Mitgliedschaft zu Vereinen, anderen juristischen Personen und zwischenstaatlichen Organisationen, deren Zweck ihren Aufgaben entspricht, zu erwerben;
-- 6. Förderungen des Bundes, soweit sie im Zusammenhang mit der Beteiligung an internationalen Forschungsprogrammen stehen, sowie Förderungen anderer Rechtsträger entgegenzunehmen;
-- 7. von Vermögen und Rechten, die sie aus Rechtsgeschäften gemäß Z 1 bis 6 erworben hat, zur Erfüllung ihrer Zwecke Gebrauch zu machen.
-(2) Im Rahmen der Teilrechtsfähigkeit wird die Geologische Bundesanstalt durch ihre Leiterin oder ihren Leiter vertreten. Bei der Durchführung von Verträgen im Rahmen der Teilrechtsfähigkeit kann die Leiterin oder der Leiter die oder den im jeweiligen Vertrag mit der Vertragserfüllung verantwortlich betraute Dienststellenangehörige oder betrauten Dienststellenangehörigen (Projektleiterin/Projektleiter) zum Abschluss der für die Vertragserfüllung erforderlichen Rechtsgeschäfte namens der Anstalt und zur Verfügung über Geldmittel im Rahmen der Einnahmen aus diesen Verträgen ermächtigen. Für Verbindlichkeiten, die im Rahmen der Teilrechtsfähigkeit entstehen, trifft den Bund keine Haftung.
-(3) Auf Arbeitsverhältnisse im Rahmen der Teilrechtsfähigkeit ist das privatrechtlich jeweils erforderliche Gesetz, wie zum Beispiel das Angestelltengesetz, anzuwenden.
-(4) Soweit die Anstalt im Rahmen ihrer Teilrechtsfähigkeit tätig wird, hat sie die Grundsätze eines ordentlichen Kaufmannes zu beachten. Sie hat der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung in der von dieser oder diesem festzusetzenden Form jährlich einen Gebarungsvorschlag sowie einen Rechnungsabschluss vorzulegen. Die Geschäftsabwicklung, die Buchführung sowie die sonstige Vermögens-, Personal- und Inventarverwaltung im Rahmen des Abs. 1 kann die Anstalt selbst besorgen oder durch Dritte besorgen lassen; gegen Entgelt können auch Einrichtungen des Bundes damit beauftragt werden.
-(5) Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung kann Wirtschaftstreuhänderinnen oder Wirtschaftstreuhänder mit der Prüfung der teilrechtsfähigen Gebarung der Anstalt hinsichtlich der Erfüllung der Verpflichtungen eines ordentlichen Kaufmanns beauftragen. Die Kosten dafür sind von der Anstalt zu ersetzen.
-(6) Die Geologische Bundesanstalt als teilrechtsfähige Einrichtung unterliegt nach Maßgabe der folgenden Bestimmungen bei Besorgung ihrer Angelegenheiten der Aufsicht der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung sowie der Kontrolle des Rechnungshofes. Die Aufsicht erstreckt sich auf:
-- 1. die Einhaltung der Gesetze und Verordnungen,
-- 2. die Erfüllung der der Geologischen Bundesanstalt obliegenden Aufgaben.
-(6a) Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung ist berechtigt, sich über alle Angelegenheiten der Geologischen Bundesanstalt zu informieren. Die Geologische Bundesanstalt ist verpflichtet, der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung Auskünfte über alle Angelegenheiten der Geologischen Bundesanstalt zu erteilen, Geschäftsstücke und Unterlagen über die von ihr oder ihm bezeichneten Gegenstände vorzulegen, von ihr oder ihm angeordnete Erhebungen anzustellen und Überprüfungen an Ort und Stelle vornehmen zu lassen.
-(6b) Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung hat im Rahmen ihres oder seines Aufsichtsrechts den ihrem oder seinem Genehmigungsvorbehalt oder Untersagungsrecht unterliegenden Entscheidungen die Genehmigung zu verweigern oder die Durchführung von in Aussicht genommenen Maßnahmen zu untersagen, wenn die betreffende Entscheidung:
-- 1. von einem unzuständigen Organ herrührt;
-- 2. unter Außerachtlassung von Verfahrensvorschriften zustande gekommen ist, bei deren Einhaltung das Organ zu einer anderen Entscheidung hätte kommen können;
-- 3. im Widerspruch zu geltenden Gesetzen und Verordnungen steht, insbesondere auch wegen einer damit erfolgten Diskriminierung auf Grund des Geschlechts;
-- 4. wegen der finanziellen Auswirkungen nicht durchführbar ist;
-- 5. wegen der organisatorischen Auswirkungen die Geologische Bundesanstalt oder einzelne Bereiche an der Erfüllung ihrer Aufgaben hindert.
-(6c) Die Geologische Bundesanstalt ist im Fall des Abs. 6b verpflichtet, den der Rechtsanschauung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung entsprechenden Rechtszustand mit den ihr rechtlich zu Gebote stehenden Mitteln bei sonstiger Ersatzvornahme durch die Bundesministerin oder den Bundesminister für Bildung, Wissenschaft und Forschung unverzüglich herzustellen.
-(7) Die Übernahme von wissenschaftlichen Arbeiten gemäß Abs. 1 Z 2 ist nur zulässig, wenn dadurch die ordnungsgemäße Erfüllung der Aufgaben der Anstalt nicht beeinträchtigt wird. Ein schriftlicher Vertrag ist auszufertigen, der insbesondere den Ersatz der Kosten zu enthalten hat. Die Vereinbarung eines darüber hinausgehenden Entgeltes ist zulässig. Die Verträge sind vom Leiter oder der Leiterin der Geologischen Bundesanstalt zu unterfertigen. Wenn die zu vereinbarende Tätigkeit voraussichtlich länger als ein Jahr dauern wird oder das zu vereinbarende Gesamtentgelt eines derartigen Vertrages EUR 400.000,- übersteigt, bedarf der Vertragsabschluss der vorherigen Genehmigung der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung. Über die Erteilung dieser Genehmigung ist innerhalb eines Monats zu entscheiden. Erfolgt binnen eines Monats keine diesbezügliche Entscheidung der Bundesministerin oder des Bundesministers gilt die Genehmigung als erteilt. Wenn es sich voraussichtlich um laufende gleiche Arbeiten handelt und die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung die Leiterin oder den Leiter zum Abschluss solcher Verträge generell ermächtigt, entfällt die Vorlage des Vertragsentwurfs im Einzelfall.
-(8) Die für die Durchführung von Arbeiten gemäß Abs. 1 sowie die für die Inanspruchnahme der Ressourcen dieser Anstalt zu entrichtenden Kostenersätze sind im Sinne des § 17 Abs. 5 des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986, zweckgebunden für die Nutzung von Personal, Räumen, Geräten und Dienstleistungen der Anstalt zu verwenden.
-(9) Die Geologische Bundesanstalt kann die von ihr genutzten Räumlichkeiten und Liegenschaften nach Maßgabe der einschlägigen haushaltsrechtlichen Bestimmungen des Bundes auch natürlichen und juristischen Personen außerhalb des Bundes zur Verfügung stellen, soweit sie hiedurch bei der Erfüllung ihrer Aufgaben nicht beeinträchtigt wird. Diesbezügliche Vereinbarungen bedürfen jedoch der Genehmigung durch die Bundesministerin oder den Bundesminister für Bildung, Wissenschaft und Forschung. Diese oder dieser kann jedoch im Rahmen der haushaltsrechtlichen Bestimmungen der Leiterin oder dem Leiter das Recht zur Entscheidung ohne Genehmigungsvorbehalt übertragen. Abs. 8 ist sinngemäß anzuwenden.
-(10) Auf Diensterfindungen gemäß § 7 Abs. 3 Patentgesetz, BGBl. Nr. 259/1970, die an der Geologischen Bundesanstalt im Rahmen eines öffentlich-rechtlichen oder privatrechtlichen Dienst- oder Ausbildungsverhältnisses zum Bund oder im Rahmen eines Arbeits- oder Ausbildungsverhältnisses zur Geologischen Bundesanstalt gemacht werden, ist das Patentgesetz mit der Maßgabe anzuwenden, dass die Geologische Bundesanstalt als Dienstgeber gemäß § 7 Abs. 2 Patentgesetz gilt. Jede Diensterfindung ist der Leiterin oder dem Leiter der Geologischen Bundesanstalt unverzüglich zur Kenntnis zu bringen. Will die Geologische Bundesanstalt die Diensterfindung zur Gänze oder ein Benützungsrecht daran für sich in Anspruch nehmen, hat sie dies der Erfinderin oder dem Erfinder innerhalb von drei Monaten mitzuteilen. Andernfalls steht dieses Recht der Erfinderin oder dem Erfinder zu. Einnahmen der Geologischen Bundesanstalt aus der Patentverwertung sind im Sinne des § 17 Abs. 5 des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1986, zweckgebunden für die Nutzung von Personal, Räumen, Geräten und Dienstleistungen der Geologischen Bundesanstalt zu verwenden.
-
-## § 19
-<!-- {"label":"§ 19","id":"NOR40201757","since":"2018-05-17"} -->
-
-**Anstaltsordnung**
-§ 19. (1) Die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung hat unbeschadet des § 5 des Bundesministeriengesetzes, BGBl. Nr. 76/1986, im Sinne des § 18 dieses Bundesgesetzes für die Geologische Bundesanstalt eine Anstaltsordnung zu erlassen.
-(2) Die Anstaltsordnung hat insbesondere nähere Bestimmungen zu enthalten über:
-- 1. die organisatorische Gliederung der Anstalt,
-- 2. die nähere Regelung für den Dienstbetrieb sowie für die Inanspruchnahme der Leistungen der Anstalt,
-- 3. die Erstellung von Arbeitsprogrammen und Tätigkeitsberichten,
-- 4. die Zusammenarbeit der Anstalt mit anderen Bundesdienststellen.
-(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 74/2004)
-
-## § 20
-<!-- {"label":"§ 20","id":"NOR40201758","since":"2018-05-17"} -->
-
-**Entgelt**
-§ 20. (1) Die Höhe der für die Inanspruchnahme der Tätigkeit der Anstalt zu entrichtenden Entgelte ist nach dem Grundsatz der Kostendeckung in einem Anstaltstarif im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen festzusetzen, wobei in Fällen, in denen die Anstaltstätigkeit überwiegend im öffentlichen Interesse liegt, die Ermäßigung oder Erlassung des Entgelts vorgesehen werden kann.
-(Anm.: Abs. 2 aufgehoben durch BGBl. Nr. 663/1989.)
-
-## § 21
-<!-- {"label":"§ 21","id":"NOR40201759","since":"2018-05-17"} -->
-
-**Sonstige Befugnisse**
-§ 21. (1) Die Bestimmungen des Lagerstättengesetzes, BGBl. Nr. 246/1947, bleiben unberührt.
-(2) Vor der Löschung gemäß § 10 Abs. 6 des Datenschutzgesetzes sind die Daten der Zentralanstalt für Meteorologie und Geodynamik (ZAMG) zu übermitteln. Die ZAMG hat Namensangaben in diesen Daten durch bereichsspezifische Personenkennzeichen des Tätigkeitsbereichs „Forschung“ (bPK-BF-FO) zu ersetzen und diese Daten anderen Forschungseinrichtungen auf Anfrage unentgeltlich zur Verfügung zu stellen.
-
-## § 22
-<!-- {"label":"§ 22","id":"NOR40201760","since":"2018-05-17"} -->
-
-**Zentralanstalt für Meteorologie und Geodynamik**
-§ 22. (1) Die Zentralanstalt für Meteorologie und Geodynamik ist eine Einrichtung des Bundes und untersteht der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung.
-(2) Ihre Aufgaben umfassen insbesondere:
-- 1. Führung eines meteorologischen Dienstes insbesondere für synoptische, klimatologische und aerologische Zwecke, einschließlich des Betriebes von entsprechenden Observatorien, Laboratorien, Meßnetzen, von geeigneten Einrichtungen zur Beobachtung der freien Atmosphäre und des Empfangs sowie der Verarbeitung von Satellitendaten;
-- 2. Führung eines geophysikalischen Dienstes insbesondere für seismische, erdmagnetische, gravimetrische und geoelektrische Zwecke, einschließlich des Betriebes von entsprechenden Observatorien, Laboratorien und Meßnetzen;
-- 3. Behandlung einschlägiger meteorologischer und geophysikalischer Fragen des Umweltschutzes;
-- 4. Arbeiten zur klimatologischen und geophysikalischen Landesaufnahme Österreichs;
-- 5. Forschung im gesamten Bereich der Meteorologie und Geophysik einschließlich ihrer Randgebiete,
-- 6. Auskunfts-, Gutachter- und Beratungstätigkeit für die Bundesverwaltung, Gebietskörperschaften und sonstige natürliche und juristische Personen;
-- 7. Förderung der interdisziplinären Zusammenarbeit von Meteorologie und Geophysik mit anderen wissenschaftlichen Fachgebieten;
-- 8. Sammlung, Bearbeitung und Evidenzhaltung der Ergebnisse meteorologischer und geophysikalischer Untersuchungen und Beobachtungen für das gesamte Bundesgebiet sowie Information und Dokumentation in allen Bereichen. Diesbezügliches Datenmaterial ist der Zentralanstalt auf Verlangen von Bundesdienststellen kostenlos zur Verfügung zu stellen.
-- 9. Bereithaltung meteorologischer und geophysikalischer Daten und Informationen für das staatliche Krisenmanagement und vergleichbare internationale Überwachungseinrichtungen hinsichtlich der Beherrschung von der Natur oder von Menschen ausgelöster Katastrophen, insbesondere auch aller notwendigen katastrophenbezogenen Daten für Präventionsmaßnahmen gemäß § 21 Abs. 2.
-(3) Die Anstalt hat bei ihrer Tätigkeit auf die Entwicklung der Wissenschaften sowie auf die Wirtschaftlichkeit der Durchführung ihrer Aufgaben Bedacht zu nehmen.
-(4) Sofern es die Erfüllung der fachlichen Aufgaben für die Bundesverwaltung zuläßt, hat die Anstalt auch anderen natürlichen und juristischen Personen im Rahmen ihres Aufgabenbereiches Leistungen zu erbringen. Arbeiten für Gebietskörperschaften und Arbeiten, die im öffentlichen Interesse gelegen sind, sind bevorzugt zu behandeln.
-(5) § 2 des Bundesgesetzes vom 22. Oktober 1947 über die Durchforschung des Bundesgebietes nach nutzbaren Mineralien (Lagerstättengesetz), BGBl. Nr. 246, gilt sinngemäß.
-(6) Die meteorologischen und geophysikalischen Daten sind als Datensätze in einer Datenbank gemäß der Urheberrechtsnovelle 1997, BGBl. I Nr. 25/1998, zu halten. Die gesammelten und/oder erstellten Daten sind weder amtliche Werke im Sinne des Urheberrechtsgesetzes noch Daten im Sinne des Umweltinformationsgesetzes, mit Ausnahme solcher über die Boden-, Gewässer- und Luftgüte gemäß Abs. 2 Z 3. Allenfalls gemäß Umweltinformationsgesetz zugänglich gemachte Daten dienen ausschließlich der Information über Fragen des Umweltschutzes und dürfen keinesfalls kommerziell verwendet werden.
-
-## § 23
-<!-- {"label":"§ 23","id":"NOR40201761","since":"2018-05-17"} -->
-
-**Teilrechtsfähigkeit der Zentralanstalt für Meteorologie und Geodynamik**
-§ 23. (1) Wissenschaftliche Arbeiten schließen auch Arbeiten ein, die mit standardisierten wissenschaftlichen Methoden Aussagen oder Vorhersagen über die zeitliche und/oder räumliche Verteilung meteorologischer oder geophysikalischer Größen treffen einschließlich der anschaulichen Darstellung und Präsentation der Ergebnisse.
-(2) § 18 Abs. 5, § 18a sowie die §§ 19 und 20 gelten sinngemäß.
-
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40053710","since":"2004-07-15","amended_by":"BGBl. I Nr. 74/2004"} -->
 
@@ -735,22 +636,34 @@ in Mitgliedstaaten der Europäischen Union zulässig.
 (4) Die Bundesmuseen gemäß Abs. 1 können die von ihnen genutzten Räumlichkeiten und Liegenschaften nach Maßgabe der einschlägigen haushaltsrechtlichen Bestimmungen des Bundes auch natürlichen und juristischen Personen außerhalb des Bundes zur Verfügung stellen, soweit sie hiedurch bei der Erfüllung ihrer Aufgaben nicht beeinträchtigt werden. Diesbezügliche Vereinbarungen bedürfen der Genehmigung durch die zuständige Bundesministerin oder den zuständigen Bundesminister. Diese oder dieser kann jedoch im Rahmen der haushaltsrechtlichen Bestimmungen der Leiterin oder dem Leiter eines Bundesmuseums gemäß Abs. 1 das Recht zur Entscheidung ohne Genehmigungsvorbehalt übertragen. Im übrigen ist Abs. 3 anzuwenden.
 
 ## § 31a
-<!-- {"label":"§ 31a","id":"NOR40201762","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 31a","id":"NOR40243542","since":"2023-01-01","amended_by":"BGBl. I Nr. 60/2022"} -->
 
 **Teilrechtsfähigkeit der Bundesmuseen**
 § 31a. (1) Den Bundesmuseen kommt insofern Rechtspersönlichkeit zu, als sie berechtigt sind,
 - 1. durch unentgeltliche Rechtsgeschäfte, gemischte Schenkungen (mit Ausnahme von Förderungen aus Bundesmitteln) oder Sponsorverträge Vermögen und Rechte zu erwerben oder Überschüsse zu erzielen, die in den jährlichen Rechnungsabschlüssen auszuweisen sind, und hievon mit Ausnahme der Veräußerung von Sammlungsobjekten im eigenen Namen zur Erfüllung ihrer Zwecke Gebrauch zu machen;
-- 2. Verträge über die Durchführung von Arbeiten im Auftrag Dritter in sinngemäßer Anwendung des § 18 Abs. 7 und 8 abzuschließen;
+- 2. Verträge über die Durchführung von Arbeiten im Auftrag Dritter abzuschließen;
 - 3. außerbudgetäre Sonderausstellungen und sonstige Fachveranstaltungen auf der Grundlage vorausschauender Planung und im Einvernehmen mit der zuständigen Bundesministerin oder dem zuständigen Bundesminister durchzuführen;
 - 4. Druckwerke, Ton- und Bildträger, Repliken, Andenkenartikel und ähnliche Gegenstände, die mit der Tätigkeit der Bundesmuseen in unmittelbarem Zusammenhang stehen, herzustellen bzw. zu verlegen und in Bundesmuseen sowie im Rahmen ihrer Ausstellungstätigkeit zu vertreiben. Soweit Rechte des Bundes dadurch berührt sind, ist deren Verwertung für die vorangeführten Zwecke unentgeltlich zu gestatten;
 - 5. mit Genehmigung der zuständigen Bundesministerin oder des zuständigen Bundesministers die Mitgliedschaft zu Vereinen, anderen juristischen Personen und zwischenstaatlichen Organisationen zum Zweck der Förderung von Museumsaufgaben zu erwerben.
+(1a) Die Übernahme von wissenschaftlichen Arbeiten gemäß Abs. 1 Z 2 ist nur zulässig, wenn dadurch die ordnungsgemäße Erfüllung der Aufgaben des jeweiligen Bundesmuseums nicht beeinträchtigt wird. Ein schriftlicher Vertrag ist auszufertigen, der insbesondere den Ersatz der Kosten vorzusehen hat. Die Vereinbarung eines darüber hinausgehenden Entgeltes ist zulässig. Die Verträge sind vom Leiter oder der Leiterin des jeweiligen Bundesmuseums zu unterfertigen. Wenn die zu vereinbarende Tätigkeit voraussichtlich länger als ein Jahr dauern wird oder das zu vereinbarende Gesamtentgelt eines derartigen Vertrages 400 000 € übersteigt, bedarf der Vertragsabschluss der vorherigen Genehmigung der zuständigen Bundesministerin oder des zuständigen Bundesministers. Über die Erteilung dieser Genehmigung ist innerhalb eines Monats zu entscheiden. Erfolgt binnen eines Monats keine diesbezügliche Entscheidung der zuständigen Bundesministerin oder des zuständigen Bundesministers, gilt die Genehmigung als erteilt. Wenn es sich voraussichtlich um laufende, gleiche Arbeiten handelt und die zuständige Bundesministerin oder der zuständige Bundesminister die Leiterin oder den Leiter zum Abschluss solcher Verträge generell ermächtigt, entfällt die Vorlage des Vertragsentwurfs im Einzelfall.
+(1b) Die für die Durchführung von Arbeiten gemäß Abs. 1 sowie die für die Inanspruchnahme der Ressourcen des jeweiligen Bundesmuseums zu entrichtenden Kostenersätze sind im Sinne des § 36 BHG 2013 zweckgebunden für die Nutzung von Personal, Räumen, Geräten und Dienstleistungen des Bundesmuseums zu verwenden.
 (2) Auf Dienstverträge, die im Rahmen des Abs. 1 abgeschlossen werden, ist das privatrechtlich jeweils erforderliche Gesetz, beispielsweise das Angestelltengesetz, anzuwenden.
 (3) Ein Bundesmuseum wird im Rahmen seiner Tätigkeit nach Abs. 1 durch die Leiterin oder den Leiter oder nach Maßgabe der Museumsordnung durch deren oder dessen Stellvertreterin oder Stellvertreter nach außen vertreten. Über grundsätzliche und längerfristige Entscheidungen des jeweiligen Bundesmuseums, insofern ihm Rechtspersönlichkeit zukommt, sind die zuständigen Organe des Dienststellenausschusses durch die Leiterin oder den Leiter, durch deren oder dessen Stellvertreterin oder Stellvertreter, zu informieren.
 (4) Für Verbindlichkeiten, die aus Rechtsgeschäften gemäß Abs. 1 entstehen, trifft den Bund keine Haftung.
 (5) Soweit die Bundesmuseen im Rahmen des Abs. 1 tätig werden, haben sie nach den Grundsätzen eines ordentlichen Kaufmanns zu gebaren. Sie haben der zuständigen Bundesministerin oder dem zuständigen Bundesminister jährlich einen Gebarungsvorschlag sowie einen Rechnungsabschluss vorzulegen und jederzeit Einsicht in die Gebarungsunterlagen zu gewähren. Die Geschäftsabwicklung, die Buchführung sowie die sonstige Vermögens-, Personal- und Inventarverwaltung im Rahmen des Abs. 1 können die betreffenden Bundesmuseen selbst besorgen oder durch Dritte besorgen lassen; gegen Entgelt können auch Einrichtungen des Bundes damit beauftragt werden.
 (6) Soweit Bundesmuseen im Rahmen des Abs. 1 dem Bund Geldmittel zur Einstellung von Bundesbediensteten gemäß Vertragsbedienstetengesetz 1948, BGBl. Nr 86, zur Verfügung stellen, sind diese Geldmittel im Sinne des § 17 Abs. 5 des Bundeshaushaltsgesetzes zweckgebunden für die Personalkosten dieser Bundesbediensteten zu verwenden.
 (7) Die Tätigkeit der Bundesmuseen gemäß Abs. 1 wird frei von Weisungen der zuständigen Bundesministerin oder des zuständigen Bundesministers ausgeübt.
-(8) Die Tätigkeit der Bundesmuseen gemäß Abs. 1 unterliegt der Aufsicht des Bundes und der Kontrolle durch den Rechnungshof. § 18a Abs. 6 bis 6c gilt sinngemäß.
+(8) Die Tätigkeit der Bundesmuseen gemäß Abs. 1 unterliegt nach Maßgabe der folgenden Bestimmungen bei Besorgung ihrer Angelegenheiten der Aufsicht der zuständigen Bundesministerin oder des zuständigen Bundesministers sowie der Kontrolle des Rechnungshofes. Die Aufsicht erstreckt sich auf
+- 1. die Einhaltung der Gesetze und Verordnungen sowie
+- 2. die Erfüllung der dem jeweiligen Bundesmuseum obliegenden Aufgaben.
+(9) Die zuständige Bundesministerin oder der zuständige Bundesminister ist berechtigt, sich über alle Angelegenheiten des jeweiligen Bundesmuseums zu informieren. Das jeweilige Bundesmuseum ist verpflichtet, der zuständigen Bundesministerin oder dem zuständigen Bundesminister Auskünfte über alle Angelegenheiten des jeweiligen Bundesmuseums zu erteilen, Geschäftsstücke und Unterlagen über die von ihr oder ihm bezeichneten Gegenstände vorzulegen, von ihr oder ihm angeordnete Erhebungen anzustellen und Überprüfungen an Ort und Stelle vornehmen zu lassen.
+(10) Die zuständige Bundesministerin oder der zuständige Bundesminister hat im Rahmen ihres oder seines Aufsichtsrechts den ihrem oder seinem Genehmigungsvorbehalt oder Untersagungsrecht unterliegenden Entscheidungen die Genehmigung zu verweigern oder die Durchführung von in Aussicht genommenen Maßnahmen zu untersagen, wenn die betreffende Entscheidung
+- 1. von einem unzuständigen Organ herrührt oder
+- 2. unter Außerachtlassung von Verfahrensvorschriften zustande gekommen ist, bei deren Einhaltung das Organ zu einer anderen Entscheidung hätte kommen können oder
+- 3. im Widerspruch zu geltenden Gesetzen und Verordnungen steht, insbesondere auch wegen einer damit erfolgten Diskriminierung auf Grund des Geschlechts oder
+- 4. wegen der finanziellen Auswirkungen nicht durchführbar ist oder
+- 5. wegen der organisatorischen Auswirkungen das jeweilige Bundesmuseum oder einzelne Bereiche an der Erfüllung seiner Aufgaben hindert.
+(11) Das jeweilige Bundesmuseum ist im Fall des Abs. 10 verpflichtet, den der Rechtsanschauung der zuständigen Bundesministerin oder des zuständigen Bundesministers entsprechenden Rechtszustand mit den ihm rechtlich zu Gebote stehenden Mitteln bei sonstiger Ersatzvornahme durch die zuständige Bundesministerin oder den zuständigen Bundesminister unverzüglich herzustellen.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40201763","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
