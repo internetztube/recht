@@ -32,17 +32,6 @@ language_status: "official"
 (3) In die Förderung nach diesem Bundesgesetz sind Bereiche des Kunstlebens nicht einzubeziehen, deren Förderung durch den Bund sondergesetzlich geregelt ist.
 (4) Ein der Bedeutung der zeitgenössischen Kunst angemessener Anteil der Förderungsmittel ist für diesen Bereich des künstlerischen Schaffens und seine Veröffentlichung oder Präsentation zu verwenden.
 
-## § 2a
-<!-- {"label":"§ 2a","id":"NOR40229417","since":"2020-12-24","amended_by":"BGBl. I Nr. 149/2020"} -->
-
-**Fonds für Besondere Förderung im Zusammenhang mit COVID19**
-§ 2a. (1) Zusätzlich zu den Mitteln gemäß § 1 Abs. 1 können abweichend von § 2 in den Jahren 2020 bis 2022 weitere Mittel aus einem Fonds für besondere Förderungen insbesondere auch für Strukturmaßnahmen im Bereich der Kulturwirtschaft gewährt werden. Der Fonds ist beim Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport eingerichtet, mit 10 Millionen Euro dotiert und hat keine eigene Rechtspersönlichkeit.
-(2) Folgende Voraussetzungen müssen für eine solche Förderung vorliegen:
-- 1. Besondere wirtschaftliche Betroffenheit der Branche durch den Ausbruch von COVID19, die diese existenziell gefährdet;
-- 2. Existenzielle Gefährdung trotz Ausschöpfung anderer zur Bewältigung der Folgen vom COVID19 geschaffener Unterstützungsmaßnahmen und
-- 3. Negative Folgeauswirkungen auf das Kunst- und Kulturleben in Österreich, wenn keine Unterstützung gewährt wird
-(3) Für die Förderung nach diesem Paragraphen ist eine eigene Richtlinie gemäß § 8 zu erlassen. Voraussetzung für diese Förderung ist ein Antrag beim Bundesministerium für Kunst, Kultur, öffentlichen Dienst und Sport.
-
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40014264","since":"2000-12-30","amended_by":"BGBl. I Nr. 132/2000"} -->
 
