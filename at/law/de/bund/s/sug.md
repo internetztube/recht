@@ -24,6 +24,11 @@ Weiters ist Voraussetzung für den Anspruch auf Sonderunterstützung, dass die P
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 153/1996)
 (Anm.: Abs. 4 bis 6 aufgehoben durch BGBl. Nr. 297/1995)
 
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR40235910","since":"2023-01-01","amended_by":"BGBl. I Nr. 158/2021"} -->
+
+§ 1a. Beginnend mit 1. Jänner 2023 ist die Altersgrenze für den Zugang zur Sonderunterstützung gemäß § 1 Abs. 1 Z 1 jährlich bis 2035 mit 1. Jänner um neun Monate zu erhöhen.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40009822","since":"2001-01-01","amended_by":"BGBl. I Nr. 44/2000"} -->
 
@@ -169,7 +174,7 @@ Gleiches gilt in den Fällen der Z 1 auch wenn die Personen am 31. März 1996 ni
 (5) Der Bund hat der Versicherungsanstalt des österreichischen Bergbaues aus der Gebarung Arbeitsmarktpolitik den Aufwand für die Herstellung der Voraussetzungen zur Vollziehung dieses Bundesgesetzes in der Höhe von 1 764 764 Schilling abzüglich der Beträge gemäß dem zweiten Satz mit Fälligkeit am 30. April 1996 zu ersetzen. Von vorgenannter Summe sind die Pensionsversicherungsbeiträge (§ 18 Abs. 4), die von den Arbeitgebern für den Monat April 1996 geleistet wurden, abzuziehen.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR40235909","since":"2021-07-28","amended_by":"BGBl. I Nr. 158/2021"} -->
+<!-- {"label":"Art. 5","id":"NOR40235911","since":"2023-01-01","amended_by":"BGBl. I Nr. 158/2021"} -->
 
 **Artikel V**
 **Wirksamkeitsbeginn**
