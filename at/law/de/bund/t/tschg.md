@@ -133,11 +133,14 @@ in der jeweils geltenden Fassung nicht berührt.
 (5) Die Bundesministerin/der Bundesminister für Gesundheit und Frauen hat durch Verordnung das Nähere in Bezug auf Maßnahmen der Ausbildung von Diensthunden – hinsichtlich der Sicherheitsexekutive im Einvernehmen mit der Bundesministerin/dem Bundesminister für Inneres und hinsichtlich des Bundesheeres im Einvernehmen mit der Bundesministerin/dem Bundesminister für Landesverteidigung und Sport – festzulegen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40209526","since":"2019-01-01","amended_by":"BGBl. I Nr. 86/2018"} -->
+<!-- {"label":"§ 6","id":"NOR40245981","since":"2023-01-01","amended_by":"BGBl. I Nr. 130/2022"} -->
 
 **Verbot der Tötung**
 § 6. (1) Es ist verboten, Tiere ohne vernünftigen Grund zu töten.
 (2) Es ist verboten, Hunde oder Katzen zur Gewinnung von Nahrung oder anderen Produkten zu töten.
+(2a) Das Schreddern von lebendigen Küken ist verboten. Ebenso ist das Töten lebensfähiger Küken verboten, sofern diese nicht der Futtergewinnung dienen. Dieser Verwendungszweck ist jederzeit auf Verlangen von der Brüterei der Bezirksverwaltungsbehörde nachzuweisen.
+(2b) Im Falle einer Anwendung einer Methode zur Früherkennung des Geschlechts während der Brut und der Aussortierung von Küken im Embryonalstadium ist dies ab dem siebenten Bebrütungstag nur mit Betäubung erlaubt. Nach dem 14. Bebrütungstag ist die Aussortierung verboten.
+(2c) Die Tötung sowie das Verbringen zum Zweck der Schlachtung von Säugetieren, die sich offensichtlich im letzten Drittel der Trächtigkeit befinden, ist verboten. Das Verbot gilt nicht, wenn die Tötung eines solchen Tieres im Einzelfall nach tierärztlicher Indikation geboten ist und überwiegende Gründe des Tierschutzes der Tötung bzw. dem Verbringen zum Zweck der Schlachtung nicht entgegenstehen.
 (3) Die Tötung von Tieren zum Zweck der Aus-, Fort- und Weiterbildung ist nur an wissenschaftlichen Einrichtungen und nur insoweit zulässig, als sie für den angestrebten Zweck unerlässlich ist und nicht durch alternative Methoden ersetzt werden kann.
 (4) Unbeschadet der Verbote nach Abs. 1 und 2 darf das wissentliche Töten von Wirbeltieren nur durch Tierärzte erfolgen. Dies gilt nicht
 - 1. für die fachgerechte Tötung von landwirtschaftlichen Nutztieren und von Futtertieren (§ 32),
@@ -276,11 +279,12 @@ Dies gilt auch für derartige Aktivitäten im Internet.
 (5) Die Fütterungs- und Tränkeeinrichtungen sind sauber zu halten und müssen so gestaltet sein, dass eine artgemäße Futter- und Wasseraufnahme möglich ist. Sie müssen so angeordnet sein und betrieben werden, dass alle Tiere ihren Bedarf decken können.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40192436","since":"2017-04-26","amended_by":"BGBl. I Nr. 61/2017"} -->
+<!-- {"label":"§ 18","id":"NOR40245988","since":"2023-01-01","amended_by":"BGBl. I Nr. 130/2022"} -->
 
 **Bauliche Ausstattung und Haltungsvorrichtungen**
 § 18. (1) Das für die bauliche Ausstattung der Unterkünfte und die Haltungsvorrichtungen verwendete Material, mit dem die Tiere in Berührung kommen können, muss für die Tiere ungefährlich sein und sich angemessen reinigen lassen.
 (2) Die Unterkünfte sowie die Vorrichtungen, mit denen die Tiere angebunden oder räumlich umschlossen werden, sind so auszuführen und zu warten, dass die Tiere keine Verletzungen insbesondere durch scharfe Kanten oder Unebenheiten erleiden können.
+(2a) Die Haltung von Absetzferkeln, Zuchtläufern und Mastschweinen in unstrukturierten Vollspaltenbuchten ohne Funktionsbereich ist verboten.
 (3) Für Käfige und andere Haltungssysteme zur Haltung von Legehennen gilt Folgendes:
 - 1. Käfige gemäß Art. 5 der Richtlinie 1999/74/EG zur Festlegung von Mindestanforderungen zum Schutz von Legehennen, ABl. Nr. L 203 vom 03.08.1999 S. 53, in der Fassung der Verordnung (EG) Nr. 806/2003, ABl. Nr. L 122 vom 16.05.2003 S. 1:
   - a) Der Bau oder die erste Inbetriebnahme ist verboten.
