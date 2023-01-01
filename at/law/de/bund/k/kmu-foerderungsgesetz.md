@@ -13,7 +13,7 @@ language_status: "official"
 # KMU-Förderungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40248392","since":"2022-12-07","amended_by":"BGBl. I Nr. 185/2022"} -->
+<!-- {"label":"§ 1","id":"NOR40248391","since":"2023-01-01","amended_by":"BGBl. I Nr. 185/2022"} -->
 
 **Zielsetzung**
 § 1. (1) Aufgabe des Bundes nach diesem Bundesgesetz ist es, kleine und mittlere Unternehmen (KMU) durch die im Abs. 2 umschriebenen Förderungsmaßnahmen des Bundesministers für Arbeit und Wirtschaft zu unterstützen. Eine weitere Aufgabe des Bundes ist es, die durch die COVID19Krisensituation zum Erliegen gekommene Planung und Durchführung von Veranstaltungen und Kongressen – unabhängig von der Unternehmensgröße des Veranstalters – wieder zu ermöglichen. Eine weitere Aufgabe des Bundes ist es, das bei der Absicherung der Ansprüche von Reisenden gemäß der Richtlinie (EU) 2015/2302 über Pauschalreisen und verbundene Reiseleistungen, zur Änderung der Verordnung (EG) Nr. 2006/2004 und der Richtlinie 2011/2083/EU sowie zur Aufhebung der Richtlinie 90/314/EWG, ABl. Nr. L 326 vom 11.12.2015 S. 1, im Falle der Insolvenz von Reiseleistungsausübungsberechtigten im zweiten Halbjahr 2020 eingetretene Marktversagen zeitlich befristet auszugleichen.
@@ -51,7 +51,7 @@ language_status: "official"
 (5) Als Abwicklungsstelle gelten jeweils die AWS und jede sonstige vom Bundesminister für Arbeit und Wirtschaft gemäß § 3 Abs. 1 beauftragte Abwicklungsstelle.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40248396","since":"2022-12-07","amended_by":"BGBl. I Nr. 185/2022"} -->
+<!-- {"label":"§ 4","id":"NOR40235238","since":"2023-01-01","amended_by":"BGBl. I Nr. 111/2021"} -->
 
 **Richtlinien**
 § 4. (1) Für die Durchführung von Förderungsmaßnahmen sind Richtlinien zu erlassen.
@@ -68,7 +68,7 @@ language_status: "official"
   - d) Kontrollrechte
   - e) Einstellung und Rückforderung der Förderung;
 - 7. den Gerichtsstand.
-(2a) Die Richtlinien für die Maßnahmen zur Abdeckung des Risikos im Sinne des § 3 Abs. 1 der PRV sind vom Bundesminister für Arbeit und Wirtschaft zu erlassen.
+(Anm.: Abs. 2a mit Ablauf des 31.12.2022 außer Kraft getreten)
 (3) Diese Richtlinien sind im „Amtsblatt zur Wiener Zeitung“ kundzumachen. Aus besonderen in der Eigenart der betreffenden Förderung gelegenen Gründen, insbesondere wegen des Umfanges solcher Richtlinien, kann die Kundmachung auf den Hinweis beschränkt werden, daß Richtlinien erlassen wurden und wo in diese Einsicht genommen werden kann oder wo solche erhältlich sind. Die Abwicklungsstelle hat die Richtlinien auch im Internet zur Abfrage bereit zu halten.
 
 ## § 5
@@ -86,7 +86,7 @@ language_status: "official"
 (2) Förderungsmaßnahmen gemäß § 2 für Veranstaltungen und Kongresse dürfen einen kumulierten Gesamtbetrag von 300 Millionen Euro nicht übersteigen und dürfen pro Veranstalter maximal 10 Millionen Euro betragen. Die Förderungen dürfen nur für Veranstaltungen und Kongresse gewährt werden, deren Planung eine Durchführung bis spätestens 30. Juni 2023 vorsieht.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40248400","since":"2022-12-07","amended_by":"BGBl. I Nr. 185/2022"} -->
+<!-- {"label":"§ 7","id":"NOR40248399","since":"2023-01-01","amended_by":"BGBl. I Nr. 185/2022"} -->
 
 **Haftungen**
 § 7. (1) Der Bundesminister für Finanzen wird ermächtigt, sich namens des Bundes vertraglich zu verpflichten, die AWS und die vom Bundesminister für Arbeit und Wirtschaft beauftragte Abwicklungsstelle für die gewerbliche Tourismusförderung schadlos zu halten, wenn diese auf Grund von Förderungsmaßnahmen gemäß § 2 Abs. 2 entweder Ausfälle wegen Uneinbringlichkeit von durch sie selbst eingeräumten Darlehen erleiden oder Zahlungen aus von ihnen übernommenen Haftungen zu leisten haben, soweit diese Ausfälle und Zahlungen nicht im Rahmen jener Mittel Bedeckung finden, die der AWS und der vom Bundesminister für Arbeit und Wirtschaft beauftragten Abwicklungsstelle für die gewerbliche Tourismusförderung für die Abdeckung derartiger Ausfälle oder für die Zahlungen zur Erfüllung von Leistungen aus übernommenen Haftungen zur Verfügung stehen. In dem jeweiligen Vertrag ist jedenfalls auf die Abs. 2 bis 7 Bedacht zu nehmen sowie Aufbau und Verwendung einer Rücklage für Schadensfälle (in der AWS sind dies die Rücklagen gemäß § 1 Abs. 9 des Austria Wirtschaftsservice-Gesetzes, BGBl. I Nr. 130/2002,) zu regeln.
@@ -120,7 +120,7 @@ language_status: "official"
 (3) Bei allen bis zum 31. Dezember 2021 gemäß diesem Bundesgesetz sowie gemäß Garantiegesetz 1977 ausgestellten Garantien der AWS und der ÖHT erstreckt sich die Schadloshaltungsverpflichtung des Bundes auch auf die von der AWS und der ÖHT garantierten anteiligen Zinsen und Kosten. Bei bereits schlagend gewordenen Garantien der AWS und der ÖHT, bei denen sich die Schadloshaltungsverpflichtung nicht ausdrücklich auf Zinsen und Kosten erstreckt hat, ist der Aufwand der AWS und der ÖHT, sofern dies nicht aus der Rücklage für Schadensfälle oder im Rahmen der Schadloshaltungsverpflichtung des Bundes abgedeckt wurde, gemäß § 3 Abs. 2 Z 4 dieses Bundesgesetzes sowie gemäß § 2 Abs. 4 Z 1 Austria Wirtschaftsservice-Gesetz abzudecken.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40248405","since":"2022-12-07","amended_by":"BGBl. I Nr. 185/2022"} -->
+<!-- {"label":"§ 10","id":"NOR40248404","since":"2023-01-01","amended_by":"BGBl. I Nr. 185/2022"} -->
 
 **Schlußbestimmungen**
 § 10. (1) Mit der Vollziehung dieses Bundesgesetzes ist, sofern Abs. 2 nicht anderes bestimmt, der Bundesminister für Arbeit und Wirtschaft, hinsichtlich der Verträge gemäß § 3 und der Richtlinien gemäß § 4 diese im Einvernehmen mit dem Bundesminister für Finanzen betraut.
