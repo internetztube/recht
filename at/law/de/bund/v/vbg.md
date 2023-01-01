@@ -1360,7 +1360,7 @@ Bei einer Verwendung in der Berufsbildung ist die ergänzende pädagogisch-didak
 (10) Die in den §§ 204 bis 206 BDG 1979 enthaltenen Bestimmungen gelten als Bestimmungen über die Voraussetzungen für die Zuordnung.
 (10a) Die Erfüllung der Voraussetzungen gemäß Anlage 1 Z 23.1 Abs. 1 oder Abs. 4 BDG 1979 gilt als Nachweis der Lehrbefähigung im Sinne des Abs. 2 Z 1 und 2.
 (11) Solange geeignete Personen, die die für ihre Verwendung gemäß Abs. 2 vorgeschriebenen Zuordnungsvoraussetzungen erfüllen, trotz Ausschreibung der Planstelle nicht gefunden werden, dürfen auch Personen aufgenommen werden, die den Nachweis der Zuordnungsvoraussetzungen nicht zur Gänze erbringen, wenn zu erwarten ist, dass sie die Zuordnungsvoraussetzungen erfüllen werden.
-(11a) Solange trotz Ausschreibung der Planstelle geeignete Personen, die die für ihre Verwendung vorgeschriebenen Zuordnungsvoraussetzungen erfüllen oder gemäß Abs. 11 aufgenommen werden dürfen, nicht gefunden werden, dürfen Personen mittels Sondervertrag gemäß § 36 aufgenommen werden, wobei das sondervertraglich festgelegte Monatsentgelt das bei einer Einstufung in die Entlohnungsgruppe pd vorgesehene Entgelt um bis zu 30% unterschreiten kann.
+(11a) Solange trotz Ausschreibung der Planstelle geeignete Personen, die die für ihre Verwendung vorgeschriebenen Zuordnungsvoraussetzungen erfüllen, nicht gefunden werden, dürfen Personen mittels Sondervertrag gemäß § 36 aufgenommen werden, wobei das sondervertraglich festgelegte Monatsentgelt das bei einer Einstufung in die Entlohnungsgruppe pd vorgesehene Entgelt um bis zu 30% unterschreiten kann.
 (12) Zusätzlich zu den Erfordernissen gemäß Abs. 2 bis 3a, Abs. 7 sowie Abs. 10 bis 11a hat eine Bewerberin oder ein Bewerber, deren oder dessen Dienstverhältnis mit dem Schuljahr beginnen soll, als Voraussetzung für das Wirksamwerden des Dienstvertrages den Besuch der Lehrveranstaltungen der Pädagogischen Hochschulen zur Einführung in die Strukturen und Rechtsgrundlagen des Schulwesens und die Methoden zur Durchführung und Auswertung von Unterricht nachzuweisen. Diese Verpflichtung umfasst für
 - 1. Bewerberinnen und Bewerber mit einem abgeschlossenen Lehramtsstudium oder einem abgeschlossenen polyvalenten Studium mindestens mit Bachelor-Niveau den Besuch einer fünftägigen Lehrveranstaltung,
 - 2. für alle übrigen Bewerberinnen und Bewerber den Besuch einer zehntägigen Lehrveranstaltung.
@@ -1638,13 +1638,13 @@ an Dienstleistung entfallen.
 **Entgelt**
 § 46. (1) Das Monatsentgelt für vollbeschäftigte Vertragsbedienstete im Pädagogischen Dienst beträgt:
 | in der Entlohnungs-stufe | Euro |
-| 1 | 2 908,2 |
-| 2 | 3 309,4 |
-| 3 | 3 711,7 |
-| 4 | 4 114,0 |
-| 5 | 4 516,6 |
-| 6 | 4 919,0 |
-| 7 | 5 167,6 |
+| 1 | 3 116,1 |
+| 2 | 3 546,0 |
+| 3 | 3 977,1 |
+| 4 | 4 408,2 |
+| 5 | 4 839,5 |
+| 6 | 5 270,7 |
+| 7 | 5 537,1 |
 (2) Bei der Anwendung des § 15 gelten
 - 1. Vertragsbedienstete im Pädagogischen Dienst, die einen Bachelor of Education im Ausmaß von 180 oder 240 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 erworben haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12a der Anlage 1 zum BDG 1979 aufweisen,
 - 2. Vertragsbedienstete im Pädagogischen Dienst, die ein Masterstudium gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 abgeschlossen haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12 der Anlage 1 zum BDG 1979 aufweisen,
@@ -1680,19 +1680,19 @@ an Dienstleistung entfallen.
 (6) Eine Betrauung mit der Funktion Praxisschulunterricht liegt vor, wenn die Vertragslehrperson für die Betreuung der (nicht im Dienstverhältnis als Lehrperson stehenden) Lehramtsstudierenden im Rahmen der Schulpraxis der Pädagogischen Hochschulen oder Universitäten im Umfang von mindestens zwei Halbtagen je Woche herangezogen wird. Sollten zu wenige Lehrpersonen zur Verfügung stehen, kann diese Dienstzulage auch für einen Halbtag je Woche gewährt werden, wobei der zustehende Betrag in diesen Fällen zu halbieren ist.
 (7) Die Anzahl der Vertragslehrpersonen, die an der Schule mit der Funktion Bildungsberatung (Abs. 2), Berufsorientierungskoordination (Abs. 3) und Lerndesign Mittelschule (Abs. 4) betraut werden dürfen, ist unter Bedachtnahme auf die Zahl der zu betreuenden Schülerinnen und Schüler und auf mit entsprechenden Aufgaben betraute Lehrkräfte, die den Bestimmungen dieses Abschnittes nicht unterliegen, durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers festzulegen.
 (8) Die Dienstzulage gemäß Abs. 1 Z 1 beträgt für die Betreuung
-- 1. einer Vertragslehrperson in der Induktionsphase 108,3 €,
-- 2. von zwei Vertragslehrpersonen in der Induktionsphase 144,1 € und
-- 3. von drei Vertragslehrpersonen in der Induktionsphase 179,9 €.
-(9) Die Dienstzulage gemäß Abs. 1 Z 2 bis 6 beträgt jeweils 179,9 €.
-(10) Vertragslehrpersonen, auf die § 40a Abs. 17 Z 2 anzuwenden ist, gebührt eine Dienstzulage in Höhe von 359,9 €, ab einer Funktionsdauer von fünf Jahren in Höhe von 539,9 €.
+- 1. einer Vertragslehrperson in der Induktionsphase 116,2 €,
+- 2. von zwei Vertragslehrpersonen in der Induktionsphase 154,6 € und
+- 3. von drei Vertragslehrpersonen in der Induktionsphase 193,1 €.
+(9) Die Dienstzulage gemäß Abs. 1 Z 2 bis 6 beträgt jeweils 193,1 €.
+(10) Vertragslehrpersonen, auf die § 40a Abs. 17 Z 2 anzuwenden ist, gebührt eine Dienstzulage in Höhe von 386,2 €, ab einer Funktionsdauer von fünf Jahren in Höhe von 579,4 €.
 (11) Vertragslehrpersonen, die mit der verwaltungsmäßigen Unterstützung und Vertretung der Schulleitung betraut sind, gebührt eine Dienstzulage in der Höhe von
-- 1. im Fall des § 40a Abs. 18 Z 1: 479,9 €,
-- 2. im Fall des § 40a Abs. 18 Z 2: 718,7 €,
-- 3. im Fall des § 40a Abs. 18 Z 3: 862,9 €.
+- 1. im Fall des § 40a Abs. 18 Z 1: 515,0 €,
+- 2. im Fall des § 40a Abs. 18 Z 2: 771,3 €,
+- 3. im Fall des § 40a Abs. 18 Z 3: 926,1 €.
 (11a) Einer Vertragslehrperson, die nach § 40a Abs. 18a mit der Funktion Administration im Schulcluster betraut ist, gebührt eine Dienstzulage
-- 1. im Fall einer Zuweisung von zehn bis unter 15 Werteinheiten (12,000 bis 17,999 Wochenstunden) in der Höhe von 383,9 €,
-- 2. im Fall einer Zuweisung von 15 bis unter 20 Werteinheiten (18,000 bis 23,999 Wochenstunden) in der Höhe von 574,8 € und
-- 3. im Fall einer Zuweisung von 20 Werteinheiten (24,000 Wochenstunden) in der Höhe von 690,3 €.
+- 1. im Fall einer Zuweisung von zehn bis unter 15 Werteinheiten (12,000 bis 17,999 Wochenstunden) in der Höhe von 412,0 €,
+- 2. im Fall einer Zuweisung von 15 bis unter 20 Werteinheiten (18,000 bis 23,999 Wochenstunden) in der Höhe von 616,9 € und
+- 3. im Fall einer Zuweisung von 20 Werteinheiten (24,000 Wochenstunden) in der Höhe von 740,8 €.
 (11b) Einer Vertragslehrperson, die nach § 40a Abs. 18b mit der Funktion Bereichsleitung betraut ist, gebührt eine Dienstzulage nach Maßgabe des Abs. 10. In den Fällen des § 43b Abs. 1 gebührt keine Dienstzulage für die Bereichsleitung. Dienstzulagen für leitende Funktionen und für Funktionen im Schulcluster gebühren nur in dem Ausmaß, in dem sie die gemäß § 46b Abs. 5 gebührende Dienstzulage übersteigen.
 (11c) Einer Vertragslehrperson, die nach § 41 Abs. 4c oder 4d mit der Funktion Fachinspektion betraut ist, gebührt nach Maßgabe der eingerichteten Planstelle eine Dienstzulage und eine Vergütung. Für die Bemessung der Höhe der Dienstzulage und der Vergütung findet § 168 GehG Anwendung.
 (12) Bezüglich der Dienstzulagen gemäß Abs. 1 Z 1 bis 4 und gemäß Abs. 10, 11, 11a, 11b und 11c ist § 21 Abs. 1 nicht anzuwenden. Wird die Vertragslehrperson nur mit einem Teil ihrer Unterrichtsverpflichtung in der Spezialfunktion „Sonder- und Heilpädagogik“ verwendet, so gebührt die Dienstzulage gemäß Abs. 1 Z 5 entsprechend dem Anteil der Verwendung im Bereich Sonder- und Heilpädagogik an der Unterrichtsverpflichtung.
@@ -1777,7 +1777,7 @@ an Dienstleistung entfallen.
 § 47. (1) Überschreitet die Vertragslehrperson durch dauernde Unterrichtserteilung oder qualifizierte Betreuung von Lernzeiten gemäß § 40a Abs. 2 Z 1 das Ausmaß von 24 Wochenstunden gemäß § 40a Abs. 3 so gebührt ihr hiefür an Stelle der in § 22 Abs. 1 in Verbindung mit den §§ 16 bis 18 GehG angeführten Nebengebühren eine besondere Vergütung. Aus Tätigkeiten gemäß § 40a Abs. 3 dritter Satz besteht weder Anspruch auf eine besondere Vergütung noch auf die in § 22 Abs. 1 in Verbindung mit den §§ 16 bis 18 GehG angeführten Nebengebühren. Im Vertretungsfall ist die Lehrfächerverteilung entsprechend abzuändern, sobald feststeht, dass die Vertretungsdauer zwei Wochen übersteigen wird.
 (2) Die Vergütung beträgt für jede Unterrichts- oder Betreuungsstunde, mit der das Ausmaß von 24 Wochenstunden in der betreffenden Kalenderwoche (Montag bis Sonntag) überschritten wird, 1,3% des Monatsentgelts gemäß § 46; für die Bemessung sind Dienstzulagen, Vergütungen und Abgeltungen dem Monatsentgelt nicht zuzuzählen. Fällt die betreffende Kalenderwoche in zwei Kalendermonate und steht für diese Monate das Monatsentgelt in unterschiedlicher Höhe zu, sind die unterschiedlichen Bemessungsgrundlagen in dem Ausmaß anteilig heranzuziehen, der den Anteilen der auf die beiden Monate entfallenden Teile der Kalenderwoche entspricht.
 (3) Die Vergütung für dauernde Mehrdienstleistungen ist nach Maßgabe des § 61 Abs. 5 bis 7 GehG einzustellen.
-(4) Einer Vertragslehrperson, die außerhalb ihrer laut Diensteinteilung zu haltenden Unterrichtsstunden zur Vertretung einer vorübergehend an der Erfüllung ihrer lehramtlichen Pflichten gehinderten Lehrkraft herangezogen wird, gebührt für jede Vertretungsstunde, die im jeweiligen Unterrichtsjahr über 24 Vertretungsstunden hinausgeht, eine Vergütung von 40,5 €. Auf Vertragslehrpersonen in Teilbeschäftigung tritt an die Stelle von 24 Vertretungsstunden die ihrem Beschäftigungsausmaß entsprechende anteilige Zahl von Vertretungsstunden.
+(4) Einer Vertragslehrperson, die außerhalb ihrer laut Diensteinteilung zu haltenden Unterrichtsstunden zur Vertretung einer vorübergehend an der Erfüllung ihrer lehramtlichen Pflichten gehinderten Lehrkraft herangezogen wird, gebührt für jede Vertretungsstunde, die im jeweiligen Unterrichtsjahr über 24 Vertretungsstunden hinausgeht, eine Vergütung von 43,5 €. Auf Vertragslehrpersonen in Teilbeschäftigung tritt an die Stelle von 24 Vertretungsstunden die ihrem Beschäftigungsausmaß entsprechende anteilige Zahl von Vertretungsstunden.
 (5) Stunden einer Aufsichtsführung während der Klausurprüfung einer abschließenden Prüfung gemäß den schulunterrichtsrechtlichen Bestimmungen, die die Vertragslehrperson außerhalb ihrer laut Diensteinteilung zu haltenden Unterrichtsstunden zu leisten hat, gelten als Vertretungsstunden im Sinne des Abs. 4.
 (6) Auf Vertragslehrpersonen, deren Beschäftigungsausmaß herabgesetzt ist, die in Teilbeschäftigung stehen oder eine Teilzeitbeschäftigung nach dem MSchG oder nach dem VKG in Anspruch nehmen, sind die Abs. 1 und 2 mit der Abweichung anzuwenden, dass das dem Beschäftigungsausmaß entsprechende Unterrichtsausmaß der Vertragslehrperson als Unterrichtsausmaß im Sinne des Abs. 1 gilt.
 
@@ -2050,8 +2050,8 @@ bei der Anwendung des § 15 Abs. 4 und 5 als Vertragsbedienstete, die eine Hochs
 **Lehrvergütung**
 § 48p. (1) Der Vertragshochschullehrperson, die im Rahmen der Festlegung der Dienstpflichten mit der Abhaltung von mehr als 320 Lehrveranstaltungsstunden (§ 48h Abs. 2) betraut ist, gebührt eine monatliche Vergütung.
 (2) Die Vergütung beträgt für jeweils 32 Lehrveranstaltungsstunden, die den Grenzwert gemäß Abs. 1 oder 4 übersteigen,
-- 1. in der Entlohnungsgruppe ph 1: 96,8 €,
-- 2. in den übrigen Entlohnungsgruppen: 48,4 €.
+- 1. in der Entlohnungsgruppe ph 1: 103,9 €,
+- 2. in den übrigen Entlohnungsgruppen: 51,9 €.
 Für Lehrveranstaltungsstunden, mit denen kein ganzzahliges Vielfaches von 32 erreicht wird, gebührt der aliquote Betrag.
 (3) Auf die Vergütung gemäß Abs. 1 ist § 15 Abs. 5 GehG anzuwenden.
 (4) Auf Vertragshochschullehrpersonen, die mit der Leitung eines Institutes einer Pädagogischen Hochschule betraut sind (§ 48i), tritt an die Stelle von 320 Lehrveranstaltungsstunden (Abs. 1) die Zahl von 64 Lehrveranstaltungsstunden.
@@ -3672,25 +3672,25 @@ aufweisen.
 | in der Entlohnungs-stufe | in der Entlohnungsgruppe |
 | l ph | l 1 | l 2a 2 | l 2a 1 | l 2b 1 | l 3 |
 | Euro |
-| 1 | 2 949,5 | 2 779,6 | 2 528,8 | 2 369,5 | 2 130,8 | 1 919,9 |
-| 2 | 3 009,0 | 2 866,9 | 2 601,0 | 2 434,7 | 2 167,6 | 1 950,2 |
-| 3 | 3 249,8 | 2 986,1 | 2 670,8 | 2 501,2 | 2 206,0 | 1 979,3 |
-| 4 | 3 490,5 | 3 190,1 | 2 760,3 | 2 583,8 | 2 246,2 | 2 008,6 |
-| 5 | 3 732,6 | 3 403,4 | 2 911,7 | 2 718,9 | 2 333,6 | 2 047,8 |
-| 6 | 3 974,3 | 3 614,4 | 3 083,6 | 2 857,6 | 2 441,6 | 2 107,2 |
-| 7 | 4 218,3 | 3 821,8 | 3 263,7 | 3 002,1 | 2 550,6 | 2 181,2 |
-| 8 | 4 462,8 | 4 036,4 | 3 461,9 | 3 159,2 | 2 656,9 | 2 259,6 |
-| 9 | 4 705,7 | 4 250,6 | 3 661,4 | 3 318,4 | 2 764,7 | 2 341,4 |
-| 10 | 4 951,1 | 4 450,1 | 3 863,2 | 3 480,4 | 2 873,9 | 2 423,3 |
-| 11 | 5 197,4 | 4 662,2 | 4 065,0 | 3 639,6 | 3 010,1 | 2 506,8 |
-| 12 | 5 442,8 | 4 874,3 | 4 266,7 | 3 801,2 | 3 158,1 | 2 589,5 |
-| 13 | 5 687,0 | 5 087,5 | 4 468,4 | 3 962,8 | 3 306,1 | 2 674,3 |
-| 14 | 5 956,5 | 5 298,4 | 4 664,5 | 4 120,0 | 3 452,6 | 2 774,1 |
-| 15 | 6 294,8 | 5 520,8 | 4 846,9 | 4 263,3 | 3 589,2 | 2 888,8 |
-| 16 | 6 620,3 | 5 722,7 | 5 039,3 | 4 414,7 | 3 723,4 | 3 003,2 |
-| 17 | 6 944,7 | 5 822,5 | 5 234,2 | 4 570,6 | 3 867,8 | 3 115,7 |
-| 18 | 7 187,7 | 6 124,8 | 5 374,0 | 4 680,7 | 4 005,3 | 3 230,3 |
-| 19 | -- | -- | -- | -- | 4 037,4 | 3 287,7 |
+| 1 | 3 160,4 | 2 978,3 | 2 709,6 | 2 539,5 | 2 300,8 | 2 089,9 |
+| 2 | 3 224,1 | 3 071,9 | 2 787,0 | 2 608,8 | 2 337,6 | 2 120,2 |
+| 3 | 3 482,2 | 3 199,6 | 2 861,8 | 2 680,0 | 2 376,0 | 2 149,3 |
+| 4 | 3 740,1 | 3 418,2 | 2 957,7 | 2 768,5 | 2 416,2 | 2 178,6 |
+| 5 | 3 999,5 | 3 646,7 | 3 119,9 | 2 913,3 | 2 503,6 | 2 217,8 |
+| 6 | 4 258,5 | 3 872,8 | 3 304,1 | 3 061,9 | 2 616,2 | 2 277,2 |
+| 7 | 4 519,9 | 4 095,1 | 3 497,1 | 3 216,8 | 2 733,0 | 2 351,2 |
+| 8 | 4 781,9 | 4 325,0 | 3 709,4 | 3 385,1 | 2 846,9 | 2 429,6 |
+| 9 | 5 042,2 | 4 554,5 | 3 923,2 | 3 555,7 | 2 962,4 | 2 511,4 |
+| 10 | 5 305,1 | 4 768,3 | 4 139,4 | 3 729,2 | 3 079,4 | 2 596,6 |
+| 11 | 5 569,0 | 4 995,5 | 4 355,6 | 3 899,8 | 3 225,3 | 2 686,0 |
+| 12 | 5 832,0 | 5 222,8 | 4 571,8 | 4 073,0 | 3 383,9 | 2 774,6 |
+| 13 | 6 093,6 | 5 451,3 | 4 787,9 | 4 246,1 | 3 542,5 | 2 865,5 |
+| 14 | 6 382,4 | 5 677,2 | 4 998,0 | 4 414,6 | 3 699,5 | 2 972,4 |
+| 15 | 6 744,9 | 5 915,5 | 5 193,5 | 4 568,1 | 3 845,8 | 3 095,3 |
+| 16 | 7 093,7 | 6 131,9 | 5 399,6 | 4 730,4 | 3 989,6 | 3 217,9 |
+| 17 | 7 441,2 | 6 238,8 | 5 608,4 | 4 897,4 | 4 144,3 | 3 338,5 |
+| 18 | 7 701,6 | 6 562,7 | 5 758,2 | 5 015,4 | 4 291,7 | 3 461,3 |
+| 19 | -- | -- | -- | -- | 4 326,1 | 3 522,8 |
 (2) Den Vertragslehrpersonen des Entlohnungsschemas I L gebühren Dienstzulagen, die Vertretungsabgeltung und die Erzieherzulage im Ausmaß der um 5 vH erhöhten Dienstzulagen bzw. Erzieherzulage oder Vertretungsabgeltung, auf die die vergleichbaren Lehrpersonen, die im öffentlich-rechtlichen Dienstverhältnis stehen, nach den §§ 57 bis 60b GehG, Anspruch haben. Hiebei ist § 60a Abs. 1 Z 2 und Abs. 5 des Gehaltsgesetzes 1956 mit der Maßgabe anzuwenden, daß die dort angeführte Erziehertätigkeit nicht neben einer unterrichtlichen Verwendung ausgeübt werden muß. § 17 bleibt unberührt. Die Dienstzulagen, auf die § 58 Abs. 7, § 59a Abs. 5 oder 5a, § 59b, § 59c oder § 60 Abs. 6 bis 8 des Gehaltsgesetzes 1956 anzuwenden sind, und die Erzieherzulage bleiben vom § 21 unberührt.
 (3) Vertragslehrer des Entlohnungsschemas I L, die an land- und forstwirtschaftlichen Lehranstalten zwar für eine dauernde Beschäftigung aufgenommen werden, aber nur während eines Teiles des Schuljahres zur Unterrichtserteilung herangezogen werden oder deren Beschäftigungsausmaß sich während des Schuljahres ändert, gebührt während der Zeit der Unterrichtserteilung das Monatsentgelt nach dem durchschnittlichen Beschäftigungsausmaß. Während der Hauptferien gebührt ein Monatsentgelt in der Höhe von je einem Zehntel der Summe der während der Unterrichtserteilung im betreffenden Schuljahr bezogenen Monatsentgelte.
 (4) Den Vertragslehrern des Entlohnungsschemas I L gebühren bei Vorliegen der gesetzlichen Voraussetzungen
@@ -3856,26 +3856,26 @@ bei der Anwendung des § 15 als Vertragsbedienstete, die eine Hochschulbildung g
 - 3. Lehrern für Werkerziehung an Mittelschulen, Sonderschulen oder Polytechnischen Schulen mit der Befähigung zum Unterricht in Werkerziehung (für Mädchen) und Hauswirtschaft an Hauptschulen,
 - 4. Lehrerinnen für Werkerziehung (für Mädchen) oder für Hauswirtschaft an mittleren und höheren Schulen (einschließlich der Praxisschulen) mit der Befähigung zum Unterricht in Werkerziehung (für Mädchen) und Hauswirtschaft an Hauptschulen.
 (2) Vertragslehrern des Entlohnungsschemas II L, die auf den in Abs. 1 Z 3 und 4 angeführten Arbeitsplätzen verwendet werden und die auch die dort angeführte Befähigung aufweisen, gebührt eine Dienstzulage auch dann, wenn sie der Entlohnungsgruppe l 2b 1 angehören. Die Dienstzulage beträgt für jede Jahreswochenstunde
-in der Entlohnungsgruppe l 3 ..................... 71,5 €,
-in der Entlohnungsgruppe l 2b 1 .................. 21,8 €.
-In der Entlohnungsgruppe l 3 erhöht sich diese Dienstzulage bei den in Abs. 1 Z 1 genannten Fremdsprachlehrern an Polytechnischen Schulen und bei den in Abs. 1 Z 3 genannten Lehrern für Werkerziehung an Polytechnischen Schulen um 26,6 € jährlich. In der Entlohnungsgruppe l 2b 1 erhöht sich die im zweiten Satz angeführte Dienstzulage bei den in Abs. 1 Z 3 genannten Lehrern für Werkerziehung an Polytechnischen Schulen um 8,1 € jährlich.
-(3) Vertragslehrern der Entlohnungsgruppe l 2b 1 des Entlohnungsschemas II L, die an Mittelschulen Fremdsprachen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 48,4 € jährlich. Vertragslehrern der Entlohnungsgruppe l 2b 1 des Entlohnungsschemas II L, die an Polytechnischen Schulen Fremdsprachen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 87,7 € jährlich.
+in der Entlohnungsgruppe l 3 ..................... 76,7 €,
+in der Entlohnungsgruppe l 2b 1 .................. 23,4 €.
+In der Entlohnungsgruppe l 3 erhöht sich diese Dienstzulage bei den in Abs. 1 Z 1 genannten Fremdsprachlehrern an Polytechnischen Schulen und bei den in Abs. 1 Z 3 genannten Lehrern für Werkerziehung an Polytechnischen Schulen um 28,5 € jährlich. In der Entlohnungsgruppe l 2b 1 erhöht sich die im zweiten Satz angeführte Dienstzulage bei den in Abs. 1 Z 3 genannten Lehrern für Werkerziehung an Polytechnischen Schulen um 8,7 € jährlich.
+(3) Vertragslehrern der Entlohnungsgruppe l 2b 1 des Entlohnungsschemas II L, die an Mittelschulen Fremdsprachen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 51,9 € jährlich. Vertragslehrern der Entlohnungsgruppe l 2b 1 des Entlohnungsschemas II L, die an Polytechnischen Schulen Fremdsprachen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 94,1 € jährlich.
 (4) Vertragslehrern des Entlohnungsschemas II L
-- 1. der Entlohnungsgruppe l 2a 1, die, ohne die Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2a 2 zu erfüllen, an Mittelschulen, Sonderschulen, Polytechnischen Schulen oder an Berufsschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 48,4 € jährlich;
-- 2. der Entlohnungsgruppe l 2b 1, die, ohne die bis zum 31. Dezember 1977 geltenden Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2b 2 zu erfüllen, an Mittelschulen oder Sonderschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 48,4 € jährlich;
-- 3. der Entlohnungsgruppe l 2b 1, die, ohne die bis zum 31. Dezember 1977 geltenden Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2b 3 zu erfüllen, an Polytechnischen Schulen oder an Berufsschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 87,7 € jährlich.
+- 1. der Entlohnungsgruppe l 2a 1, die, ohne die Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2a 2 zu erfüllen, an Mittelschulen, Sonderschulen, Polytechnischen Schulen oder an Berufsschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 51,9 € jährlich;
+- 2. der Entlohnungsgruppe l 2b 1, die, ohne die bis zum 31. Dezember 1977 geltenden Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2b 2 zu erfüllen, an Mittelschulen oder Sonderschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 51,9 € jährlich;
+- 3. der Entlohnungsgruppe l 2b 1, die, ohne die bis zum 31. Dezember 1977 geltenden Voraussetzungen für die Einreihung in die Entlohnungsgruppe l 2b 3 zu erfüllen, an Polytechnischen Schulen oder an Berufsschulen unterrichten, gebührt für jede Jahreswochenstunde eine Dienstzulage von 94,1 € jährlich.
 (Anm.: Z 4 aufgehoben durch BGBl. I Nr. 119/2002)
-(5) Für jede Jahreswochenstunde gebührt eine Dienstzulage von 32,3 € jährlich:
+(5) Für jede Jahreswochenstunde gebührt eine Dienstzulage von 34,7 € jährlich:
 - 1. Vertragslehrern der Entlohnungsgruppe l 3 des Entlohnungsschemas II L, die, ohne die im Abs. 1 Z 3 oder 4 angeführten Befähigungen aufzuweisen, in einer der in diesen Bestimmungen angeführten Verwendungen beschäftigt werden, und
 - 2. Religionslehrern der Entlohnungsgruppe l 3 des Entlohnungsschemas II L, die an Mittelschulen, Sonderschulen oder Polytechnischen Schulen verwendet werden;
-die Dienstzulage erhöht sich bei den an Polytechnischen Schulen verwendeten Vertragslehrern um 26,6 €. Der erste Satz ist auf Vertragslehrer der Entlohnungsgruppe l 2b 1 des Entlohnungsschemas II L, die die gemäß § 90m Abs. 2 auf Vertragslehrer der Entlohnungsgruppe l 2b 1 anzuwendenden Erfordernisse der Anlage 1 zum BDG 1979 ausschließlich nach Z 26.2 lit. b oder Z 26.8 in der gemäß § 248a Abs. 1 BDG 1979 anzuwendenden Fassung dieser Anlage erfüllen, sinngemäß mit der Maßgabe anzuwenden, daß die Dienstzulage 10,3 € und die für die Verwendung an Polytechnischen Schulen vorgesehene Erhöhung der Dienstzulage 8,1 € beträgt; Abs. 4 ist auf diese Lehrer nicht anzuwenden.
-(6) Vertragslehrern des Entlohnungsschemas II L an zweisprachigen Schulklassen mit der Befähigung zur Unterrichtserteilung in beiden Sprachen gebührt, wenn sie den Unterricht tatsächlich in beiden Sprachen zu erteilen haben, für die Dauer dieser Verwendung für jede Jahreswochenstunde eine Dienstzulage von 54,3 € jährlich.
-(7) Vertragslehrern des Entlohnungsschemas II L im Sinne des § 16a Z 3 des Minderheiten-Schulgesetzes für Kärnten, BGBl. Nr. 101/1959, mit Zusatzausbildung in Slowenisch gebührt, wenn Abs. 6 auf sie nicht anzuwenden ist, für jede Jahreswochenstunde eine Dienstzulage von 11,4 € jährlich.
+die Dienstzulage erhöht sich bei den an Polytechnischen Schulen verwendeten Vertragslehrern um 28,5 €. Der erste Satz ist auf Vertragslehrer der Entlohnungsgruppe l 2b 1 des Entlohnungsschemas II L, die die gemäß § 90m Abs. 2 auf Vertragslehrer der Entlohnungsgruppe l 2b 1 anzuwendenden Erfordernisse der Anlage 1 zum BDG 1979 ausschließlich nach Z 26.2 lit. b oder Z 26.8 in der gemäß § 248a Abs. 1 BDG 1979 anzuwendenden Fassung dieser Anlage erfüllen, sinngemäß mit der Maßgabe anzuwenden, daß die Dienstzulage 11,1 € und die für die Verwendung an Polytechnischen Schulen vorgesehene Erhöhung der Dienstzulage 8,7 € beträgt; Abs. 4 ist auf diese Lehrer nicht anzuwenden.
+(6) Vertragslehrern des Entlohnungsschemas II L an zweisprachigen Schulklassen mit der Befähigung zur Unterrichtserteilung in beiden Sprachen gebührt, wenn sie den Unterricht tatsächlich in beiden Sprachen zu erteilen haben, für die Dauer dieser Verwendung für jede Jahreswochenstunde eine Dienstzulage von 58,3 € jährlich.
+(7) Vertragslehrern des Entlohnungsschemas II L im Sinne des § 16a Z 3 des Minderheiten-Schulgesetzes für Kärnten, BGBl. Nr. 101/1959, mit Zusatzausbildung in Slowenisch gebührt, wenn Abs. 6 auf sie nicht anzuwenden ist, für jede Jahreswochenstunde eine Dienstzulage von 12,2 € jährlich.
 (8) Vertragslehrern des Entlohnungsschemas II L gebührt für die Dauer einer Verwendung als Klassenlehrer an Volksschulen (Sonderschulklassen) mit mehreren Schulstufen eine Dienstzulage. Die Dienstzulage beträgt für jede Jahreswochenstunde der Verwendung als Klassenlehrer
-- 1. an Volksschulklassen (Sonderschulklassen) mit mehreren Schulstufen in mehrklassigen Volksschulen (Sonderschulen), soweit nicht Z 2 anzuwenden ist, 51,9 € und
-- 2. an ungeteilten einklassigen Volksschulen (Sonderschulen) und an geteilten Klassen zweiklassiger Volksschulen (Sonderschulen) 79,5 €
+- 1. an Volksschulklassen (Sonderschulklassen) mit mehreren Schulstufen in mehrklassigen Volksschulen (Sonderschulen), soweit nicht Z 2 anzuwenden ist, 55,7 € und
+- 2. an ungeteilten einklassigen Volksschulen (Sonderschulen) und an geteilten Klassen zweiklassiger Volksschulen (Sonderschulen) 85,3 €
 jährlich.
-(9) Vertragslehrern des Entlohnungsschemas II L an der Höheren technischen Bundeslehranstalt, Bundes-Handelsakademie und Bundes-Handelsschule Wien III, an Blindeninstituten und an Instituten für Gehörlosenbildung, die in Klassen zu unterrichten oder als Erzieher oder Sonderkindergärtnerinnen Gruppen zu betreuen haben, in denen sich Schüler mit verschiedenen Arten von Behinderungen befinden, gebührt für die Dauer einer solchen Verwendung für jede Jahreswochenstunde eine Dienstzulage von 92,3 € jährlich.
+(9) Vertragslehrern des Entlohnungsschemas II L an der Höheren technischen Bundeslehranstalt, Bundes-Handelsakademie und Bundes-Handelsschule Wien III, an Blindeninstituten und an Instituten für Gehörlosenbildung, die in Klassen zu unterrichten oder als Erzieher oder Sonderkindergärtnerinnen Gruppen zu betreuen haben, in denen sich Schüler mit verschiedenen Arten von Behinderungen befinden, gebührt für die Dauer einer solchen Verwendung für jede Jahreswochenstunde eine Dienstzulage von 99,1 € jährlich.
 
 ## § 90q
 <!-- {"label":"§ 90q","id":"NOR40249755","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
