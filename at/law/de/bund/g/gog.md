@@ -169,12 +169,12 @@ language_status: "official"
 (5) Sind in einem Gerichtsgebäude mehrere Dienststellen untergebracht, sind die in Abs. 3 Z 1 und Z 5 genannten Aufgaben tunlichst von jener oder jenem Sicherheitsbeauftragten im Einvernehmen mit den anderen betroffenen Sicherheitsbeauftragten wahrzunehmen, die oder der jener Dienststelle angehört, die den größten Teil des Gerichtsgebäudes nutzt.
 
 ## § 15b
-<!-- {"label":"§ 15b","id":"NOR40233237","since":"2021-05-15","amended_by":"BGBl. I Nr. 87/2021"} -->
+<!-- {"label":"§ 15b","id":"NOR40249232","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Zentrale Anlaufstellen in Bedrohungsfällen**
 § 15b. (1) Die Präsidentin oder der Präsident des Oberlandesgerichts hat in jedem Bundesland ihres oder seines Sprengels zumindest eine zentrale Anlaufstelle in Bedrohungsfällen (zentrale Anlaufstelle) vorzusehen, wobei diese beim Oberlandesgericht oder bei den Gerichtshöfen I. Instanz eingerichtet werden kann.
 (2) Die Leitung der jeweiligen zentralen Anlaufstelle obliegt der Präsidentin oder dem Präsidenten des Gerichtshofs, die oder der diese Funktion einer Richterin oder einem Richter des Gerichtshofs, allenfalls auch der oder dem Sicherheitsbeauftragten des Gerichtshofs, sofern diese oder dieser dem höheren oder dem gehobenen Dienst angehört, übertragen kann. Für den Fall der Verhinderung ist zumindest eine Stellvertreterin oder ein Stellvertreter vorzusehen. § 15a Abs. 4 gilt sinngemäß.
-(3) Aufgabe der zentralen Anlaufstellen ist es, Justizangehörige und deren Familienmitglieder in Bedrohungssituationen, die sich aus der dienstlichen Tätigkeit ergeben, zu unterstützen und einen Beitrag zur Erhöhung der Sicherheit zu leisten. Dazu haben sie
+(3) Aufgabe der zentralen Anlaufstellen ist es, Justizangehörige und deren Familienmitglieder sowie Angehörige der Familien- und Jugendgerichtshilfe in Bedrohungssituationen, die sich aus der dienstlichen Tätigkeit ergeben, zu unterstützen und einen Beitrag zur Erhöhung der Sicherheit zu leisten. Dazu haben sie
 - 1. alle Mitteilungen über Angriffe und Drohungen in ihrem Zuständigkeitsbereich entgegen zu nehmen und zu dokumentieren,
 - 2. sich daraus ergebende geeignete justizinterne Erhebungen vorzunehmen sowie allenfalls die Sicherheitsbehörden zu befassen,
 - 3. die jeweilige Dienstbehörde von festgestellten Gefährdungspotentialen umgehend zu verständigen,
@@ -208,14 +208,14 @@ sowie vorfallbezogene Daten und Verwaltungsdaten verarbeiten.
 (3) Die Übermittlung von Daten gemäß Abs. 1 ist an Sicherheitsbehörden für Zwecke der Sicherheitspolizei und Strafrechtspflege, an Staatsanwaltschaften für Zwecke der Strafrechtspflege und an alle Justizbehörden für die in Abs. 1 genannten Zwecke zulässig, im Übrigen aber nur, wenn dies gesetzlich ausdrücklich vorgesehen ist.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40192184","since":"2017-05-01","amended_by":"BGBl. I Nr. 52/2017"} -->
+<!-- {"label":"§ 16","id":"NOR40249233","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Hausordnung**
-§ 16. (1) Die jeweilige Dienststellenleitung hat in Ausübung ihres Hausrechts für die dem Betrieb des Gerichts bzw. der Staatsanwaltschaft gewidmeten Teile des Gebäudes eine Hausordnung zu erlassen. Diese ist durch Auflage zur öffentlichen Einsicht im Amtsgebäude und Bereitstellung im Internet kundzumachen.
+§ 16. (1) Die jeweilige Dienststellenleitung hat in Ausübung ihres Hausrechts für die dem Betrieb des Gerichts und der Familien- und Jugendgerichtshilfe bzw. der Staatsanwaltschaft gewidmeten Teile des Gebäudes eine Hausordnung zu erlassen. Diese ist durch Auflage zur öffentlichen Einsicht im Amtsgebäude und Bereitstellung im Internet kundzumachen.
 (2) Die Hausordnung hat jedenfalls einen Hinweis auf das Waffenverbot gemäß § 1 und auf die Zulässigkeit von Sicherheitskontrollen nach den Bestimmungen der §§ 3 ff zu enthalten.
 (3) Aus besonderem Anlass kann die Dienststellenleitung weitergehende Sicherheitsmaßnahmen anordnen, wie insbesondere
-- 1. Personen- und Sachenkontrollen durch Organe der Sicherheitsbehörden oder durch andere Kontrollorgane (§ 3 Abs. 1) im gesamten Gebäude des Gerichts bzw. der Staatsanwaltschaft, soweit dadurch nicht die der bzw. dem Vorsitzenden einer Verhandlung während und am Ort der Verhandlung zukommende Sitzungspolizei beschränkt wird,
-- 2. Verbote des Zugangs bestimmter Personen in das Gebäude des Gerichts bzw. der Staatsanwaltschaft oder Verfügungen, dass bestimmte Personen dieses zu verlassen haben (Hausverbote), und
+- 1. Personen- und Sachenkontrollen durch Organe der Sicherheitsbehörden oder durch andere Kontrollorgane (§ 3 Abs. 1) im gesamten Gebäude des Gerichts und der Familien- und Jugendgerichtshilfe bzw. der Staatsanwaltschaft, soweit dadurch nicht die der bzw. dem Vorsitzenden einer Verhandlung während und am Ort der Verhandlung zukommende Sitzungspolizei beschränkt wird,
+- 2. Verbote des Zugangs bestimmter Personen in das Gebäude des Gerichts und der Familien- und Jugendgerichtshilfe bzw. der Staatsanwaltschaft oder Verfügungen, dass bestimmte Personen dieses zu verlassen haben (Hausverbote), und
 - 3. das Gestatten des Zugangs nur unter der Bedingung der Hinterlegung eines Ausweises oder eines sonstigen Nachweises der Identität oder der Ausstellung eines Besucherausweises.
 Ein entsprechender Hinweis auf die weitergehenden Sicherheitsmaßnahmen ist in die Hausordnung aufzunehmen.
 (4) Ist der Zugang einer Person zum Gebäude des Gerichts bzw. der Staatsanwaltschaft zur Rechtsverfolgung oder Rechtsverteidigung unbedingt erforderlich und besteht ein Hausverbot (Abs. 3 Z 2) gegen diese Person, so ist diese Person während ihres Aufenthalts im Gebäude des Gerichts bzw. der Staatsanwaltschaft von einem oder mehreren Kontrollorganen (§ 3 Abs. 1) oder einem oder mehreren Organen der Sicherheitsbehörden zu begleiten.
@@ -539,11 +539,11 @@ Soweit im gegenwärtigen Gesetze oder in der Jurisdictionsnorm, der Civilprocess
 (2) Die näheren Regelungen über die Organisation der Geschäftsstelle und die dort verwendeten Personen sind durch Verordnung zu treffen. In dieser ist insbesondere auch festzustellen, wie weit bei Gerichten für die Erledigung von Rechnungsarbeiten durch die Bestellung von Bediensteten der Geschäftsstelle Vorsorge zu treffen ist, die zum Rechnungsdienst befähigt oder sonst rechnungsverständig sind.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR12014403","since":"1993-03-01","amended_by":"BGBl. Nr. 91/1993"} -->
+<!-- {"label":"§ 50","id":"NOR40249234","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **§. 50.**
 (1) Zum Beamten der Gerichtskanzlei darf nur ernannt werden, wer den Besitz der für sämmtliche Zweige des Kanzleidienstes erforderlichen Kenntnisse und praktischen Gewandtheit durch eine mit gutem Erfolg abgelegte Prüfung nachgewiesen hat. Der Prüfung muss ein Vorbereitungsdienst vorangehen. Die Prüfung ist bei dem Oberlandesgerichte abzulegen. Den Vorsitz in der Prüfungscommission hat ein Rath des Oberlandesgerichtes zu führen; als Commissionsmitglieder sind Räthe des Gerichtshofes erster Instanz am Sitze des Oberlandesgerichtes und Vorsteher oder leitende Beamte der Gerichtskanzlei beizuziehen. Ist der Vorbereitungsdienst in einem Lande vollstreckt worden, in dem kein Oberlandesgericht besteht, so kann die Prüfung auch bei dem Landesgerichte dieses Landes abgelegt werden. Die Prüfungskommission ist in diesem Falle aus Richtern und Kanzleibeamten des Gerichtshofes zu bilden.
-(2) Wer seit mindestens einem Jahre als Auscultant oder Rechtspraktikant im richterlichen Vorbereitungsdienste steht, ist von der Ablegung der Prüfung befreit.
+(2) Wer seit mindestens einem Jahr als Richteramtsanwärterin oder als Richteramtsanwärter in einem provisorischen Dienstverhältnis oder als Rechtspraktikantin oder als Rechtspraktikant in einem Ausbildungsverhältnis steht, ist von der Ablegung der Prüfung befreit.
 (3) Die nähere Bestimmung der Erfordernisse für die Anstellung als Beamter der Gerichtskanzlei, die Festsetzung der Gegenstände und die Einrichtung der in Absatz 1 erwähnten Prüfung, die Regelung des Vorbereitungsdienstes und seiner Dauer bleiben den im Verordnungswege zu erlassenden Dienstvorschriften und den zu deren Durchführung vom Justizminister zu erlassenden Anordnungen vorbehalten.
 (4) Die Erfordernisse für die Ernennung zu Beamten der gerichtlichen Rechnungsdepartments und Depositenämter sind bis zu Erlassung neuer Anordnungen nach den bei Beginn der Wirksamkeit dieses Gesetzes darüber bestehenden Vorschriften zu beurtheilen.
 
@@ -661,11 +661,11 @@ Die einzelnen Abtheilungen der Gerichtskanzlei haben die dienstlichen Aufträge 
 (3) Die Gerichte und Staatsanwaltschaften sind hinsichtlich der Geschäfte der monokratischen Justizverwaltung dem Bundesminister für Justiz untergeordnet. Diese Geschäfte werden von Richtern und Staatsanwälten geführt und mit der erforderlichen Unterstützung durch die jeweils zugeordneten Beamten und Vertragsbediensteten besorgt. Im Rahmen der Geschäftseinteilung für die Justizverwaltungssachen können bestimmte Aufgaben der Justizverwaltung hiefür besonders ausgebildeten Beamten des gehobenen Dienstes zur eigenverantwortlichen Ausführung übertragen werden.
 
 ## § 73a
-<!-- {"label":"§ 73a","id":"NOR40192190","since":"2017-05-01","amended_by":"BGBl. I Nr. 52/2017"} -->
+<!-- {"label":"§ 73a","id":"NOR40249235","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Vereinigung der österreichischen Richterinnen und Richter**
 § 73a. (1) Die Bundesministerin oder der Bundesminister für Justiz informiert die Vereinigung der österreichischen Richterinnen und Richter zur Wahrung der Interessen der Richterinnen und Richter über wichtige Änderungen des Dienstbetriebs und gibt ihr Gelegenheit, vor grundlegenden Umgestaltungen des richterlichen Arbeitsumfelds angehört zu werden und Beratungen darüber zu verlangen. Darüber hinaus kann die Vereinigung der österreichischen Richterinnen und Richter zum Zweck der Förderung des Dienstbetriebs in der Justiz Vorschläge an die Bundesministerin oder den Bundesminister für Justiz erstatten und Stellungnahmen abgeben. Überdies beteiligt sich die Vereinigung der österreichischen Richterinnen und Richter am richterlichen Fortbildungsprogramm durch eigene Fortbildungsveranstaltungen und erhält dafür von der Bundesministerin oder dem Bundesminister für Justiz Unterstützung.
-(2) Jedenfalls anzuhören ist die Vereinigung der österreichischen Richterinnen und Richter vor Erlassung der näheren Vorschriften zu den §§ 78a und 78b und bei der inhaltlichen Gestaltung des Auswahlverfahrens sowie des richterlichen Vorbereitungsdienstes. Weiters ist sie in den einzelnen Verfahren zur Aufnahme in den richterlichen Vorbereitungsdienst über deren Ergebnisse zu informieren und ihr Gelegenheit zur Stellungnahme zu geben.
+(2) Jedenfalls anzuhören ist die Vereinigung der österreichischen Richterinnen und Richter vor Erlassung der näheren Vorschriften zu den §§ 78a und 78b und bei der inhaltlichen Gestaltung des Auswahlverfahrens sowie des richterlichen Vorbereitungsdienstes. Weiters ist sie in den einzelnen Verfahren zur Aufnahme in den richterlichen Vorbereitungsdienst über die Ergebnisse der von der Präsidentin oder dem Präsidenten vorzunehmenden Prüfung der Aufnahmeerfordernisse zu informieren und ihr Gelegenheit zur Stellungnahme zu geben.
 
 ## § 74
 <!-- {"label":"§ 74","id":"NOR12014797","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
