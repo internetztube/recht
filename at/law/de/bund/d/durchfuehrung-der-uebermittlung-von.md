@@ -18,9 +18,10 @@ language_status: "official"
 § 1. Die Übermittlung der im § 229a Abs. 1 bis 3 GSVG genannten Daten hat unbeschadet der Bestimmungen des § 5 in magnetisch gespeicherter Form zu erfolgen. Die Durchführung obliegt den Abgabenbehörden des Bundes. Diese haben sich der Bundesrechenzentrum Gesellschaft mit beschränkter Haftung zu bedienen, die in Angelegenheiten des § 2 Abs. 3 Z 1 des Bundesgesetzes über die Bundesrechenzentrum GmbH, BGBl. Nr. 757/1996, in ihrer Eigenschaft als Auftragsverarbeiter im Sinne des Art. 4 Z 8 der Datenschutz-Grundverordnung, ABl. Nr. L 119 vom 04.05.2016, S. 1, tätig ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40220971","since":"2020-07-01","amended_by":"BGBl. II Nr. 38/2020"} -->
+<!-- {"label":"§ 2","id":"NOR40248609","since":"2023-01-01","amended_by":"BGBl. II Nr. 432/2022"} -->
 
-§ 2. Die Sozialversicherungsanstalt der Selbständigen hat die Datenübermittlung gemäß § 229a Abs. 1 GSVG für den einzelnen Versicherten anzufordern. Die Anforderung hat die Steuernummer, die Beitragsnummer, die ersten fünf Buchstaben des Familiennamens und den Zeitraum, für den Daten angefordert werden, zu enthalten. Die Anforderungen sind der Bundesrechenzentrum Gesellschaft mit beschränkter Haftung in magnetisch gespeicherter Form zur Verfügung zu stellen.
+§ 2. (1) Die Sozialversicherungsanstalt der Selbständigen hat die Datenübermittlung gemäß § 229a Abs. 1 GSVG für den einzelnen Versicherten anzufordern. Die Anforderung hat die Steuernummer, die Beitragsnummer, die ersten fünf Buchstaben des Familiennamens und den Zeitraum, für den Daten angefordert werden, zu enthalten. Die Anforderungen sind der Bundesrechenzentrum Gesellschaft mit beschränkter Haftung in magnetisch gespeicherter Form zur Verfügung zu stellen.
+(2) In den Fällen des Abs. 1 sind die Daten aus einer Kapitalertragsteueranmeldung (§ 96 Abs. 3 EStG 1988) insoweit elektronisch zur Verfügung zu stellen, als sie sich auf Ausschüttungen an Empfänger beziehen, die in dieser als GSVG- oder FSVG-pflichtige Gesellschafter einer Gesellschaft mit beschränkter Haftung genannt sind.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40248610","since":"2022-12-02","amended_by":"BGBl. II Nr. 432/2022"} -->
