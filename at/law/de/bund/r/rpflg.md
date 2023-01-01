@@ -267,12 +267,12 @@ language_status: "official"
 - 7. Angelegenheiten nach dem GesAusG.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR12033916","since":"1986-01-01"} -->
+<!-- {"label":"§ 23","id":"NOR40249230","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **III. ABSCHNITT**
 **Ausbildung zum Rechtspfleger**
 **Voraussetzungen für die Zulassung**
-§ 23. Gerichtsbedienstete, die die Erfordernisse für die Ernennung auf eine Planstelle der Verwendungsgruppe B (Gehobener Dienst) erfüllen und die Gerichtskanzleiprüfung sowie die Prüfung für den Fachdienst bei Gericht erfolgreich abgelegt haben, sind nach Maßgabe des § 24 Abs. 2 zur Ausbildung zum Rechtspfleger zuzulassen.
+§ 23. Gerichtsbedienstete, die die Erfordernisse für die Ernennung auf eine Planstelle der Verwendungsgruppe A 2 (Gehobener Dienst) erfüllen, sind nach Maßgabe des § 24 Abs. 2 zur Ausbildung zur Rechtspflegerin oder zum Rechtspfleger zuzulassen.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40103898","since":"2009-01-01","amended_by":"BGBl. I Nr. 147/2008"} -->
