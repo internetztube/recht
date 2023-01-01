@@ -13,17 +13,17 @@ language_status: "official"
 # Zivildienstgesetz 1986
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40068137","since":"2006-01-01","amended_by":"BGBl. I Nr. 106/2005"} -->
+<!-- {"label":"§ 1","id":"NOR40249159","since":"2023-01-01","amended_by":"BGBl. I Nr. 208/2022"} -->
 
 **Abschnitt I**
 **Allgemeine Grundsätze**
 § 1. (Verfassungsbestimmung) (1) Wehrpflichtige im Sinne des Wehrgesetzes 2001 – WG 2001, BGBl. I Nr. 146, die zum Wehrdienst tauglich befunden wurden, können erklären (Zivildiensterklärung),
 - 1. die Wehrpflicht nicht erfüllen zu können, weil sie es – von den Fällen der persönlichen Notwehr oder Nothilfe abgesehen – aus Gewissensgründen ablehnen, Waffengewalt gegen Menschen anzuwenden, und daher bei Leistung des Wehrdienstes in Gewissensnot geraten würden und
 - 2. deshalb Zivildienst leisten zu wollen.
-(2) Die Ausübung dieses Rechtes ist dem Wehrpflichtigen mindestens sechs Monate nach Abschluß jenes Stellungsverfahrens, bei dem er erstmals für den Wehrdienst tauglich befunden wurde, gewährleistet, es sei denn, der Wehrpflichtige hätte darauf ausdrücklich und schriftlich verzichtet. Das Recht ruht vom zweiten Tag vor einer Einberufung zum Präsenzdienst bis zur Entlassung aus diesem oder bis zur Behebung des Einberufungsbefehls. Wird nach der Einberufung zum Grundwehrdienst dieser vollständig geleistet, ruht das Recht darüber hinaus drei Jahre, gerechnet vom Tage, für den der Wehrpflichtige einberufen war.
+(2) Die Ausübung dieses Rechtes ist dem Wehrpflichtigen mindestens sechs Monate nach Abschluß jenes Stellungsverfahrens, bei dem er erstmals für den Wehrdienst tauglich befunden wurde, gewährleistet, es sei denn, der Wehrpflichtige hätte darauf ausdrücklich und schriftlich verzichtet. Das Recht ruht vom zweiten Tag vor einer Einberufung zum Präsenzdienst bis zur Entlassung aus diesem oder bis zur Behebung des Einberufungsbefehls. Wird nach der Einberufung zum Grundwehrdienst dieser vollständig geleistet, ruht das Recht darüber hinaus drei Jahre, gerechnet vom Tage, für den der Wehrpflichtige einberufen war. Die für die Einberufung zum Grundwehrdienst zuständige Behörde hat den Wehrpflichtigen mindestens 21 Tage vor Zustellung des Einberufungsbefehls über dessen bevorstehende Erlassung zu informieren.
 (3) Die Zivildiensterklärung darf nicht an Vorbehalte und Bedingungen gebunden werden; ihr sind Angaben zum Lebenslauf (Schul- und Berufsausbildung sowie beruflicher Werdegang) anzuschließen. Das Recht, eine Zivildiensterklärung abzugeben, kann ausgeschlossen sein. Die näheren Bestimmungen trifft dieses Bundesgesetz.
 (4) Mit Einbringung einer mängelfreien Zivildiensterklärung wird der Wehrpflichtige von der Wehrpflicht befreit und zivildienstpflichtig; er hat nach Maßgabe dieses Bundesgesetzes Zivildienst zu leisten. Bei Wehrpflichtigen, die den Grundwehrdienst bereits vollständig geleistet haben, tritt diese Wirkung erst nach Ablauf eines Jahres ein; der Ablauf dieser Frist wird durch die Einberufung zum Einsatzpräsenzdienst (§ 24 Abs. 3 WG 2001) oder zu außerordentlichen Übungen (§ 24 Abs. 4 WG 2001) bis zur Entlassung des Wehrpflichtigen gehemmt.
-(5) Der Zivildienst ist außerhalb des Bundesheeres zu leisten.
+(5) Der Zivildienst ist außerhalb des Bundesheeres zu leisten. Die Besorgung von einzelnen Geschäften der finanziellen Ansprüche Zivildienstleistender durch dem für die Belange der militärischen Landesverteidigung zuständigen Bundesminister nachgeordnete und außerhalb der Heeresorganisation stehende Dienststellen ist zulässig, soweit diese Ansprüche jenen von Soldaten im Präsenz- und Ausbildungsdienst gleichartig sind.
 - 1. Für Zivildienstpflichtige, die nach dem 31. Dezember 2005 ihren Zivildienst antreten, dauert der ordentliche Zivildienst, sofern keine Präsenzdienstzeit anzurechnen ist, neun Monate;
 - 2. für Zivildienstpflichtige, die vor dem 1. Jänner 2006 ihren Zivildienst angetreten haben, dauert der ordentliche Zivildienst, sofern keine Präsenzdienstzeit anzurechnen ist, zwölf Monate;
 - 3. Zivildienstpflichtige, deren Zivildienstpflicht durch die Zivildienstkommission oder Zivildienstoberkommission verfügt wurde, haben unbeschadet der Anrechnungsbestimmungen des § 7 Abs. 2 eine Dienstzeit von acht Monaten zu leisten.
@@ -163,12 +163,12 @@ versehen zu können. Dazu muss er glaubhaft machen, dass er Dienst in einer von 
 (Anm.: Abs. 6 aufgehoben durch BGBl. I Nr. 106/2005)
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40211680","since":"2019-01-01","amended_by":"BGBl. I Nr. 107/2018"} -->
+<!-- {"label":"§ 8","id":"NOR40249160","since":"2023-01-01","amended_by":"BGBl. I Nr. 208/2022"} -->
 
 § 8. (1) Der Zivildienstpflichtige ist von der Zivildienstserviceagentur einer gemäß § 4 anerkannten Einrichtung zur Leistung des ordentlichen Zivildienstes durch Bescheid zuzuweisen. Hierbei ist die Zivildienstserviceagentur ermächtigt, soweit Erfordernisse im Bereich des Rettungswesens, der Sozial- und Behindertenhilfe und der Katastrophenhilfe dies notwendig machen, an Einrichtungen aus diesen Bereichen bevorzugt zuzuweisen.
 (2) Zivildienstpflichtige, die zum ordentlichen Zivildienst zugewiesen werden sollen, haben einen Anspruch darauf, dass der Zuweisungsbescheid von der Zivildienstserviceagentur spätestens sechs Wochen vor dem Tag des vorgesehenen Dienstantrittes genehmigt wird, es sei denn, die Einhaltung dieser Frist wäre nicht mit dem Zweck des Einsatzes vereinbar. Der Bescheid ist unverzüglich mit Zustellnachweis zuzustellen. Die Genehmigung des Zuweisungsbescheides durch die Zivildienstserviceagentur ist bis zu drei Werktage vor dem Tag des vorgesehenen Dienstantritts zulässig, sofern der Zivildienstpflichtige zugestimmt hat und mit der Auszahlung der ihm für den ersten Monat der Dienstleistung gebührenden Pauschalvergütung an dem dem Dienstantritt folgenden Monatsersten einverstanden ist.
 (3) Außer in den Fällen des § 4 Abs. 1 Z 2 dürfen Zivildienstpflichtige der Einrichtung in keiner größeren Anzahl zugewiesen werden, als der Rechtsträger durch Bedarfsanmeldung beantragt. Handelt es sich bei dem Rechtsträger um eine Gemeinde, so fällt die Antragstellung in deren eigenen Wirkungsbereich. Die Zivildienstserviceagentur hat den Rechtsträger aufzufordern, innerhalb eines Monats den gesamten Jahresbedarf für das nächstfolgende Jahr bekannt zu geben. Der Rechtsträger kann einen Wunsch auf Zuweisung bestimmter Zivildienstpflichtiger äußern. Dieser Wunsch ist nach Maßgabe der Erfordernisse des Zivildienstes zu berücksichtigen. Teilt ein Rechtsträger der Zivildienstserviceagentur mit, dass er bis auf weiteres während des gesamten Jahres mindestens zwei Drittel der vom Landeshauptmann zugelassenen Zivildienstplätze besetzt haben möchte, so hat die Zivildienstserviceagentur entsprechende Zuweisungen vorzunehmen, soweit nicht Erfordernisse des Zivildienstes entgegenstehen. Während der Geltungsdauer dieser Mitteilung bedarf es keiner weiteren Bedarfsanmeldung durch den Rechtsträger.
-(4) Auf Antrag eines Rechtsträgers kann die Zivildienstserviceagentur über die Zahl der zuletzt tatsächlich zugewiesenen Zivildienstpflichtigen hinaus Zuweisungen zu diesem Rechtsträger bis zum Ausmaß einer Besetzung aller Plätze vornehmen. Die hiefür zu entrichtende Vergütung richtet sich nach § 28 Abs. 2.
+(4) Auf Antrag eines Rechtsträgers kann die Zivildienstserviceagentur über die Zahl der zuletzt tatsächlich zugewiesenen Zivildienstpflichtigen hinaus Zuweisungen zu diesem Rechtsträger bis zum Ausmaß einer Besetzung aller Plätze vornehmen. Im Falle der bescheidmäßigen Anerkennung zusätzlicher Plätze durch den Landeshauptmann („Aufstockung“), steht ab dem der Rechtskraft dieses Bescheides nächstfolgenden Monatsersten für die Anzahl der zusätzlich zugesprochenen Plätze neun Monate kein Zivildienstgeld gemäß § 28 Abs. 3 und 4 zu.
 (5) Einrichtungen, die von einem Streik oder einer Aussperrung betroffen sind, dürfen keine Zivildienstpflichtigen zugewiesen werden.
 (6) Bei der Zuweisung ist darauf Bedacht zu nehmen, dass dadurch weder bestehende Arbeitsplätze gefährdet werden noch Arbeitsuchenden das Finden geeigneter Arbeitsplätze erschwert wird.
 (Anm.: Abs. 7 aufgehoben durch Art. 81 Z 7, BGBl. I Nr. 32/2018)
@@ -438,11 +438,11 @@ Soweit nicht ausdrücklich anderes bestimmt ist, sind Geldleistungen an den Zivi
 (5) Die Exekutionsordnung, RGBl. Nr. 79/1896, regelt, inwieweit Ansprüche nach diesem Bundesgesetz pfändbar sind.
 
 ## § 25a
-<!-- {"label":"§ 25a","id":"NOR40235177","since":"2021-07-07","amended_by":"BGBl. I Nr. 131/2021"} -->
+<!-- {"label":"§ 25a","id":"NOR40249161","since":"2023-01-01","amended_by":"BGBl. I Nr. 208/2022"} -->
 
 § 25a. (1) Dem Zivildienstleistenden gebührt eine Pauschalvergütung (Grundvergütung und Zuschlag). (Anm. 1)
 (2) Die Höhe der monatlichen Pauschalvergütung (Grundvergütung und Zuschlag) bestimmt sich nach dem Referenzbetrag gemäß § 3 Abs. 4 des Gehaltsgesetzes 1956 (GehG), BGBl. Nr. 54/1956, und beträgt
-- 1. für die Grundvergütung bei ordentlichem oder außerordentlichem Zivildienst 12,87 vH und
+- 1. für die Grundvergütung bei ordentlichem oder außerordentlichem Zivildienst 17,76 vH und
 - 2. für den Zuschlag zur Grundvergütung bei Einsätzen
   - a) nach § 8a Abs. 6 59,60 vH und
   - b) nach § 21 Abs. 1 55,19 vH
@@ -450,9 +450,10 @@ dieses Referenzbetrages
 (3) Erstreckt sich der Anspruch nach Abs. 2 nur auf Bruchteile eines Monats, so steht er dem Zivildienstleistenden für jeden Kalendertag mit je einem Dreißigstel dieser Bruchteile zu. Das gilt jedoch nicht, wenn der Zivildienst bis längstens zum 5. des Monats angetreten wird, für die zwischen dem ersten und dem fünften liegenden Tage. In diesem Fall gebührt der Anspruch auch für diese Tage.
 (_______________
 Anm. 1:
-ab 1.1.2020 gemäß BGBl. II Nr. 2/2020: Grundvergütung: € 346,70 Zuschlag: € 189,90
-ab 1.1.2021 gemäß BGBl. II Nr. 26/2021: Grundvergütung: € 351,70, Zuschlag: € 192,70
-ab 1.1.2022 gemäß BGBl. II Nr. 15/2022: Grundvergütung: € 362,60, Zuschlag nach Abs. 2 Z 2 lit. a: € 1.678,90, Zuschlag nach Abs. 2 Z 2 lit. b: € 1.554,70)
+ab 1.1.2023 gemäß BGBl. II Nr. 513/2022: Grundvergütung: € 536,10, Zuschlag nach Abs. 2 Z 2 lit. a: € 1.798,90, Zuschlag nach Abs. 2 Z 2 lit. b: € 1.665,80
+ab 1.1.2024 gemäß BGBl. II Nr. 436/2023: Grundvergütung: € 585,10, Zuschlag nach Abs. 2 Z 2 lit. a: € 1.963,50, Zuschlag nach Abs. 2 Z 2 lit. b: € 1.818,30
+ab 1.1.2025 gemäß BGBl. II Nr. 418/2024: Grundvergütung: € 605,60, Zuschlag nach Abs. 2 Z 2 lit. a: € 2.032,30, Zuschlag nach Abs. 2 Z 2 lit. b: € 1.881,90
+ab 1.7.2026 gemäß BGBl. II Nr. 112/2026: Grundvergütung: € 625,60, Zuschlag nach Abs. 2 Z 2 lit. a: € 2.099,40, Zuschlag nach Abs. 2 Z 2 lit. b: € 1.944,00)
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40021220","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
@@ -470,27 +471,27 @@ ab 1.1.2022 gemäß BGBl. II Nr. 15/2022: Grundvergütung: € 362,60, Zuschlag 
 (3) Dienstort im Sinne dieses Bundesgesetzes ist jene Ortsgemeinde, in der der Zivildienstleistende seinen Dienst regelmäßig beginnt und beendet.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40221550","since":"2021-09-01","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 28","id":"NOR40249162","since":"2023-01-01","amended_by":"BGBl. I Nr. 208/2022"} -->
 
 § 28. (1) Die Rechtsträger der Einrichtungen haben dafür Sorge zu tragen, dass die Zivildienstleistenden angemessen verpflegt werden, sie die für die Leistung des Zivildienstes erforderliche Ausbildung, Bekleidung samt deren Reinigung erhalten, die Beiträge für Kranken- und Unfallversicherung im Umfang der nach dem Allgemeinen Sozialversicherungsgesetz – ASVG, BGBl. Nr. 189/1955, vorgesehenen Leistungen entrichtet werden und ihnen die Pauschalvergütung gemäß § 25a geleistet wird.
-(2) Die Rechtsträger der Einrichtungen haben dem Bund eine monatliche Vergütung von 130 Euro je Zivildienstleistendem zu leisten.
-(3) Rechtsträger von Einrichtungen, die Dienstleistungen im Rettungswesen, in der Katastrophenhilfe, in der Sozial- und Behindertenhilfe, in der Altenbetreuung, in der Krankenbetreuung, in der Betreuung von Drogenabhängigen, Vertriebenen, Asylwerbern und Flüchtlingen sowie von Menschen in Schubhaft erbringen, sind von der Vergütungsleistung nach Abs. 2 ausgenommen, es sei denn, es handelt sich um eine Einrichtung einer Gebietskörperschaft oder eines Rechtsträgers, den eine Gebietskörperschaft durch finanzielle oder sonstige wirtschaftliche oder organisatorische Maßnahmen beherrscht. Als solche Beherrschung gilt nicht, wenn der Rechtsträger die Dienstleistung – ohne sonst an die Gebietskörperschaft gebunden zu sein – für diese auf Grund eines Vertrages erbringt.
-(4) Der Bund hat den nach Abs. 3 begünstigten Rechtsträgern ein Zivildienstgeld auszuzahlen. Dieses beträgt je Zivildienstleistendem und Monat für Dienst
-- 1. im Rettungswesen und in der Katastrophenhilfe 600 Euro und
-- 2. in der Sozial- und Behindertenhilfe, in der Altenbetreuung, in der Krankenbetreuung, in der Betreuung von Drogenabhängigen, von Vertriebenen, Asylwerbern und Flüchtlingen sowie von Menschen in Schubhaft 410 Euro.
-(5) Wird der Zivildienst nur während Bruchteilen eines Monats geleistet, so gebührt für jeden Kalendertag ein Dreißigstel der in Abs. 2 und 4 genannten Beträge. Keine Verpflichtungen bestehen für Zeiten, die in den Zivildienst nicht eingerechnet werden. Vom Bund gemäß Abs. 4 geleistete Beträge sind entsprechend zurückzuzahlen.
+(Anm.: Abs. 2 aufgehoben durch Z 5, BGBl. I Nr. 208/2022)
+(3) Der Bund hat den Rechtsträgern von Einrichtungen, die Dienstleistungen im Rettungswesen, in der Katastrophenhilfe, in der Sozial- und Behindertenhilfe, in der Altenbetreuung, in der Krankenbetreuung, in der Betreuung von Drogenabhängigen, Vertriebenen, Asylwerbern, Flüchtlingen oder von Menschen in Schubhaft erbringen, ein Zivildienstgeld auszubezahlen, es sei denn, es handelt sich um eine Einrichtung einer Gebietskörperschaft oder eines Rechtsträgers, den eine Gebietskörperschaft durch finanzielle oder sonstige wirtschaftliche oder organisatorische Maßnahmen beherrscht. Als solche Beherrschung gilt nicht, wenn der Rechtsträger die Dienstleistung – ohne sonst an die Gebietskörperschaft gebunden zu sein – für diese auf Grund eines Vertrages erbringt.
+(4) Das Zivildienstgeld für Rechtsträger von Einrichtungen beträgt je Zivildienstleistendem und Monat für Dienst
+- 1. im Rettungswesen und in der Katastrophenhilfe 740 Euro und
+- 2. in der Sozial- und Behindertenhilfe, in der Altenbetreuung, in der Krankenbetreuung, in der Betreuung von Drogenabhängigen, Vertriebenen, Asylwerbern, Flüchtlingen oder von Menschen in Schubhaft 550 Euro.
+(5) Wird der Zivildienst nur während Bruchteilen eines Monats geleistet, so gebührt für jeden Kalendertag ein Dreißigstel der in Abs. 4 genannten Beträge. Keine Verpflichtungen bestehen für Zeiten, die in den Zivildienst nicht eingerechnet werden. Vom Bund gemäß Abs. 4 geleistete Beträge sind entsprechend zurückzuzahlen.
 (Anm.: Abs. 6 bis 11 mit Ablauf des 31.9.2021 außer Kraft getreten)
 
 ## § 28a
-<!-- {"label":"§ 28a","id":"NOR40154849","since":"2013-10-01","amended_by":"BGBl. I Nr. 163/2013"} -->
+<!-- {"label":"§ 28a","id":"NOR40249163","since":"2023-01-01","amended_by":"BGBl. I Nr. 208/2022"} -->
 
-§ 28a. (1) Auf Antrag eines Rechtsträgers hat der Landeshauptmann über die Zugehörigkeit einer Einrichtung zu einem der in § 28 Abs. 2 bis 4 genannten Gebiete mit Bescheid zu erkennen. Bei der Anerkennung neuer Einrichtungen ist hierüber im Anerkennungsbescheid (§ 4 Abs. 1) abzusprechen.
+§ 28a. (1) Auf Antrag eines Rechtsträgers hat der Landeshauptmann über die Zugehörigkeit einer Einrichtung zu einem der in § 28 Abs. 3 und 4 genannten Gebiete mit Bescheid zu erkennen. Bei der Anerkennung neuer Einrichtungen ist hierüber im Anerkennungsbescheid (§ 4 Abs. 1) abzusprechen.
 (1a) Im Falle einer unrichtigen Zuordnung kann der Bundesminister für Inneres in Ausübung des Aufsichtsrechts den Bescheid von Amts wegen abändern. Bestehen Zweifel an den Ermittlungen des Landeshauptmannes, ob eine Beherrschung der Einrichtung durch eine Gebietskörperschaft gemäß § 28 Abs. 3 vorliegt, ist der Bescheid vom Bundesminister für Inneres aufzuheben. Bis zu einer neuerlichen Entscheidung durch den Landeshauptmann hat die Zuweisung von Zivildienstpflichtigen zur Einrichtung zu unterbleiben, sofern nicht § 8 Abs. 4 Anwendung findet.
 (2) Auf Grund eines gemäß § 55 Abs. 5 festgestellten Verstoßes eines Rechtsträgers gegen seine Verpflichtung nach § 28 Abs. 1 ist der Bund ermächtigt, betroffenen Zivildienstleistenden eine Aushilfe bis zur Höhe der ihm nach § 28 Abs. 1 monatlich gebührenden Leistungen zu gewähren. Ansprüche von Zivildienstleistenden gegenüber dem Rechtsträger gehen in derselben Höhe auf den Bund über. Der Bund kann die an ihn übergegangenen Ansprüche unbeschadet der Geltendmachung im Klagsweg nach § 42 mit Forderungen des Rechtsträgers an den Bund gegenverrechnen.
 (3) In besonderen Härtefällen ist § 56 HGG auf Zivildienstleistende anzuwenden. Nach der Entscheidung durch das Heerespersonalamt erfolgt die Ausgleichsleistung durch die Zivildienstserviceagentur.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40202750","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 31","id":"NOR40249164","since":"2023-01-01","amended_by":"BGBl. I Nr. 208/2022"} -->
 
 § 31. (1) Dem Zivildienstpflichtigen sind die notwendigen Fahrtkosten für folgende Reisen zu ersetzen:
 - 1. Bei Antritt des Zivildienstes die Anreise von der Wohnung oder Arbeitsstelle des Zivildienstpflichtigen im Inland, sofern aber diese im Ausland gelegen sind, von der Staatsgrenze zur Einrichtung (Dienstverrichtungsstelle),
@@ -500,9 +501,10 @@ ab 1.1.2022 gemäß BGBl. II Nr. 15/2022: Grundvergütung: € 362,60, Zuschlag 
 - 4. vier Fahrten im Monat während des ordentlichen Zivildienstes in beliebiger Richtung auf der in Z 1 genannten Strecke, soweit im selben Monat nicht Z 2 oder Z 3 anzuwenden ist und sofern es die jeweiligen Erfordernisse des Zivildienstes sonst zulassen, daß der Zivildienstleistende seine Einrichtung verläßt,
 - 5. bei Versetzung nach § 18 die Reise von der bisherigen Einrichtung zur neuen Einrichtung,
 - 6. die täglichen Fahrten zwischen der Unterkunft (Wohnung) im Dienstort und der Einrichtung (Dienstverrichtungsstelle),
-  - 6a. Reisen im Auftrag einer Überwachungsbehörde (§ 55),
-  - 7. die täglichen Fahrten nach § 27 Abs. 2,
-  - 8. Reisen im Auftrag der Einrichtung.
+- 6a. Reisen im Auftrag einer Überwachungsbehörde (§ 55),
+- 7. die täglichen Fahrten nach § 27 Abs. 2,
+- 8. Reisen im Auftrag der Einrichtung.
+Der Ersatz gilt mit der Zurverfügungstellung einer bundesweit gültigen Netzkarte des öffentlichen Personenverkehrs (wie insbesondere des KlimaTicket Ö Zivildienst) als abgegolten. Abs. 7 bleibt hiervon unberührt.
 (2) Notwendige Fahrtkosten im Sinne des Abs. 1 sind jene Kosten, die bei Benützung eines Massenbeförderungsmittels unter Bedachtnahme auf die den Zivildienstpflichtigen zumutbare sowie den dienstlichen Erfordernissen entsprechende Fahrtdauer den geringsten Aufwand verursachen. § 6 der Reisegebührenvorschrift 1955 ist sinngemäß anzuwenden.
 (3) Der Bundesminister für Inneres kann für die nach Abs. 1 Z 6 und 7 gebührenden Vergütungen durch Verordnung Pauschalsätze und den Auszahlungstermin festlegen. Bei Festsetzung dieser Vergütungen ist auf Abs. 2 Bedacht zu nehmen.
 (4) Der Anspruch auf die pauschalierte Fahrtkostenvergütung nach Abs. 3 wird durch eine Dienstverhinderung infolge Krankheit oder eine Dienstfreistellung nach § 23a nicht berührt. Ist der Zivildienstleistende länger als einen Monat vom Dienst abwesend, hat die Zivildienstserviceagentur die nach Abs. 1 Z 6 und 7 gebührenden Vergütungen von dem auf den Ablauf dieser Frist folgenden Monatsersten bis zum letzten Tag des Monats, in dem der Zivildienstleistende den Dienst wieder antritt, einzustellen.
@@ -539,31 +541,24 @@ Die Abs. 5 und 6 sind sinngemäß anzuwenden.
 (2) Der Zivildienstserviceagentur obliegen die An- und Abmeldungen der Zivildienstpflichtigen gemäß § 33 ASVG. Eine rückwirkende An- oder Abmeldung eines Zivildienstpflichtigen durch die Zivildienstserviceagentur ist nur zulässig, wenn eine rechtzeitige An- oder Abmeldung auf Grund von Verfahren nach diesem Bundesgesetz nicht möglich war.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40154852","since":"2014-01-01","amended_by":"BGBl. I Nr. 163/2013"} -->
+<!-- {"label":"§ 34","id":"NOR40249166","since":"2023-01-01","amended_by":"BGBl. I Nr. 208/2022"} -->
 
 § 34. (1) Der Zivildienstpflichtige, der
 - 1. einen ordentlichen Zivildienst oder
 - 2. einen außerordentlichen Zivildienst gemäß § 8a Abs. 6 im Anschluss an einen in Z 1 genannten Zivildienst leistet,
 hat Anspruch auf Familienunterhalt, Partnerunterhalt und Wohnkostenbeihilfe, wie er einem Wehrpflichtigen nach § 23 HGG 2001 zusteht.
-(2) Auf den Familienunterhalt, den Partnerunterhalt und die Wohnkostenbeihilfe sind die Bestimmungen des 5. Hauptstückes des HGG 2001 sowie dessen §§ 50, 51 Abs. 1, 54 Abs. 1 bis 5 und 55 nach Maßgabe des Abs. 3 anzuwenden. Dabei treten an die Stelle
-- 1. der militärischen Dienststelle die Einrichtung, die im Zuweisungsbescheid angegeben ist (§ 11 Abs. 1) und
-(Anm.: Z 2 aufgehoben durch BGBl. I Nr. 163/2013)
-- 3. der Wirksamkeit der Einberufung im Sinne des § 23 Abs. 3 HGG 2001 die Genehmigung des Zuweisungsbescheides.
+(2) Auf den Familienunterhalt, den Partnerunterhalt und die Wohnkostenbeihilfe sind die Bestimmungen des 5. Hauptstückes des HGG 2001 sowie dessen §§ 50, 51 Abs. 1, 54 Abs. 1 bis 5 und 55 nach Maßgabe des Abs. 3 anzuwenden. Dabei tritt an die Stelle
+- 1. der militärischen Dienststelle die Einrichtung, die im Zuweisungsbescheid angegeben ist (§ 11 Abs. 1), und
+- 2. der Wirksamkeit der Einberufung im Sinne des § 23 Abs. 3 HGG 2001 die Genehmigung des Zuweisungsbescheides.
 (3) Zur Erlassung von Bescheiden über Familienunterhalt, Partnerunterhalt und Wohnkostenbeihilfe von Zivildienstpflichtigen ist das Heerespersonalamt zuständig. Der Antrag auf Zuerkennung oder Änderung von Familienunterhalt, Partnerunterhalt oder Wohnkostenbeihilfe kann auch bei der Gemeinde eingebracht werden, in der der Zivildienstpflichtige seinen Hauptwohnsitz hat. Diese hat den Antrag an das Heerespersonalamt weiterzuleiten. Die Auszahlung des Familienunterhalts, des Partnerunterhaltes und der Wohnkostenbeihilfe erfolgt durch die Zivildienstserviceagentur. Die dem Zivildienstleistenden gebührenden Geldleistungen sind so rechtzeitig zu überweisen, dass ihm diese am Dienstantrittstag für den laufenden Monat, für die übrige Zeit jeweils am ersten jeden Monats im Voraus zur Verfügung stehen.
 (4) Über Beschwerden gegen Bescheide des Heerespersonalamtes gemäß Abs. 3 entscheidet das Bundesverwaltungsgericht.
 
 ## § 34b
-<!-- {"label":"§ 34b","id":"NOR40221938","since":"2021-09-01","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 34b","id":"NOR40249167","since":"2023-01-01","amended_by":"BGBl. I Nr. 208/2022"} -->
 
 § 34b. (1) Der Zivildienstpflichtige, der einen außerordentlichen Zivildienst gemäß § 21 Abs. 1 leistet, hat für die Dauer eines solchen Dienstes Anspruch auf Entschädigung oder Fortzahlung der Dienstbezüge, wie er einem Wehrpflichtigen zusteht, der gemäß § 2 Abs. 1 lit. a WG 2001 einen Einsatzpräsenzdienst leistet.
-(Anm.: Abs. 2 mit Ablauf des 31.8.2021 außer Kraft getreten) (Anm. 1)
+(2) Zur Erlassung von Bescheiden über Entschädigung oder Fortzahlung der Dienstbezüge von Zivildienstpflichtigen ist das Heerespersonalamt zuständig. Dabei sind die Bestimmungen des 6. Hauptstückes des HGG 2001 sowie dessen §§ 50, 51 Abs. 1, 54 Abs. 1 bis 5 und 55 anzuwenden. Dabei tritt an die Stelle der in § 44 Abs. 2 Z 1 HGG 2001 genannten militärischen Dienststelle die Zivildienstserviceagentur.
 (Anm.: Abs. 3 aufgehoben durch Art. 81 Z 11, BGBl. I Nr. 32/2018)
-(_______________________
-Anm. 1: Der Verfassungsgerichtshof hat mit Erkenntnis vom 17. Juni 2021, G 47-75/2021-8, G 184/20214, G 194/2021-4, dem Bundeskanzler zugestellt am 19. Juli 2021, zu Recht erkannt:
-- „I. Die Zeichenfolge „51 Abs. 1,“ in § 34b Abs. 2 ZDG, BGBl. Nr. 679/1986 (WV), in der Fassung BGBl. I Nr. 16/2020 wird als verfassungswidrig aufgehoben.
-- II. Die Aufhebung tritt mit Ablauf des 31. August 2021 in Kraft.
-- III. Frühere gesetzliche Bestimmungen treten nicht wieder in Kraft.“
-vgl. BGBl. I Nr. 169/2021)
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR12061659","since":"1986-12-24"} -->
@@ -1034,11 +1029,11 @@ Sofern diesen Empfängern eine Abfragemöglichkeit im Wege des Datenfernverkehrs
 § 76e. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich, soweit dies inhaltlich in Betracht kommt, auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40176868","since":"2016-01-01","amended_by":"BGBl. I Nr. 146/2015"} -->
+<!-- {"label":"§ 77","id":"NOR40249170","since":"2023-01-01","amended_by":"BGBl. I Nr. 208/2022"} -->
 
 § 77. (1) Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich
 - 1. des § 10 Abs. 3, § 37a Abs. 3, § 44, § 45, § 47, § 52 Abs. 2 sowie § 54 Abs. 1 die Bundesregierung;
-- 2. des § 5 Abs. 1 bis 3, 4 letzter Halbsatz, § 6 Abs. 5, § 32 Abs. 6, § 34 Abs. 3 sowie § 76a Abs. 2 der Bundesminister für Landesverteidigung und Sport;
+- 2. des § 5 Abs. 1 bis 3, 4 letzter Halbsatz, § 6 Abs. 5, § 32 Abs. 6, § 34 Abs. 3 sowie § 76a Abs. 2 der Bundesminister für Landesverteidigung;
 - 3. des § 5a Abs. 3 Z 1 der Bundesminister für Landesverteidigung im Einvernehmen mit dem Bundesminister für Inneres,
 - 4. des § 38 Abs. 4 der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Arbeit und Soziales,
 - 5. des § 12a Abs. 1 der Bundesminister für Inneres im Einvernehmen mit dem Bundeskanzler,
