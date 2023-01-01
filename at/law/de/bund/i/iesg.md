@@ -248,9 +248,8 @@ Berücksichtigungswürdige Gründe liegen insbesondere vor, wenn dem Arbeitnehme
 - 1. Mitteln, die dem Insolvenz-Entgelt-Fonds auf Grund übergegangener Ansprüche (§ 11) zufließen,
 - 2. Eingänge der gemäß § 16 Abs. 1 verhängten Geldstrafen,
 - 3. Zinsen aus dem Geldverkehr,
-- 4. einem vom Arbeitgeber zu tragenden Zuschlag zu dem vom Dienstgeber zu leistenden Anteil des Arbeitslosenversicherungsbeitrages gemäß § 2 des Arbeitsmarktpolitik-Finanzierungsgesetzes (AMPFG), BGBl. Nr. 315/1994,
-- 5. Mitteln aus der Gebarung Arbeitsmarktpolitik nach Maßgabe des § 14 AMPFG und
-- 6. sonstigen dem Insolvenz-Entgelt-Fonds zufließenden Mitteln.
+- 4. einem vom Arbeitgeber zu tragenden Zuschlag zu dem vom Dienstgeber zu leistenden Anteil des Arbeitslosenversicherungsbeitrages gemäß § 2 des Arbeitsmarktpolitik-Finanzierungsgesetzes (AMPFG), BGBl. Nr. 315/1994, und
+- 5. sonstigen dem Insolvenz-Entgelt-Fonds zufließenden Mitteln.
 (2) Die Arbeitgeber von Personen im Sinne des § 1 Abs. 6 haben für diese Personen keinen Zuschlag gemäß Abs. 1 Z 4 zu entrichten. Für Lehrlinge ist für die gesamte Lehrzeit kein Zuschlag zu entrichten. Für Personen, die das 63. Lebensjahr vollendet haben, ist ab Beginn des folgenden Kalendermonates kein Zuschlag zu entrichten.
 (3) Der Zuschlag gemäß Abs. 1 Z 4 beträgt ab dem Beitragsjahr 2015 0,45 vH. Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat darauf zu achten, dass eine ausgeglichene Gebarung des Insolvenz-Entgelt-Fonds gewährleistet ist und den Zuschlag
 - 1. zu erhöhen, wenn der voraussichtliche Leistungsaufwand des laufenden Jahres oder des Folgejahres unter Berücksichtigung allfälliger Reserven und der Kreditmöglichkeiten gemäß § 13 Abs. 3 nicht gedeckt ist,
