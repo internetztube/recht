@@ -155,10 +155,10 @@ gelten die Verpflichtungen der §§ 8, 10 sowie 11 nicht.
 § 6a. Für bepfandete Einweggetränkeverpackungen aus Kunststoff oder Metall gemäß einer Verordnung nach § 14c AWG 2002 gelten die Verpflichtungen der §§ 8, 16b, 17, 20, 21, 21a und 22 nicht.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40163970","since":"2015-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40240489","since":"2023-01-01","amended_by":"BGBl. II Nr. 597/2021"} -->
 
 **Ausnahmebestimmung für bestimmte Verpackungen**
-§ 7. Hersteller, Importeure, Abpacker, Vertreiber und Versandhändler gemäß § 13g Abs. 1 AWG 2002 von Verpackungen, die mit gefährlichen Abfällen im Sinne des AWG 2002 oder mit Anhaftungen in einer Weise verunreinigt sind, dass sie die Wiederverwendung oder Verwertung verhindern oder unverhältnismäßig erschweren, unterliegen hinsichtlich dieser Verpackungen nicht dem § 8 dem § 10 Abs. 2, 5 und 7 und dem § 11.
+§ 7. Hersteller, Importeure, Abpacker, Vertreiber und Versandhändler gemäß § 13g Abs. 1 AWG 2002 von Verpackungen, die mit gefährlichen Abfällen im Sinne des AWG 2002 oder mit Anhaftungen in einer Weise verunreinigt sind, dass sie die Wiederverwendung oder Verwertung verhindern oder unverhältnismäßig erschweren, unterliegen hinsichtlich dieser Verpackungen nicht dem § 8, dem § 10 und dem § 11.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40163971","since":"2015-01-01"} -->
@@ -172,7 +172,7 @@ gelten die Verpflichtungen der §§ 8, 10 sowie 11 nicht.
 (4) Ein Wechsel zwischen verschiedenen Sammel- und Verwertungssystemen oder die Änderung der Kriterien der Aufteilung innerhalb einer Tarifkategorie gemäß Abs. 3 ist nur mit Ende eines Kalenderquartals zulässig.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40240507","since":"2022-01-01","amended_by":"BGBl. II Nr. 597/2021"} -->
+<!-- {"label":"§ 9","id":"NOR40240508","since":"2023-01-01","amended_by":"BGBl. II Nr. 597/2021"} -->
 
 **Sammel- und Verwertungssysteme für Haushaltsverpackungen**
 § 9. (1) Sammel- und Verwertungssysteme für Haushaltsverpackungen haben Haushaltsverpackungen in den jeweils genehmigten Sammelkategorien entsprechend den gemäß § 29b Abs. 4 AWG 2002 veröffentlichten Marktanteilen zu erfassen und unter Berücksichtigung des Abs. 5 und des Abs. 5a zu recyclieren. Sammel- und Verwertungssysteme für Haushaltsverpackungen haben auch Verpackungen, die im Rahmen von Reinigungsaktionen von Gemeinden und Gemeindeverbänden nach Sammelkategorien gemäß Anhang 5 Punkt 1 getrennt gesammelt werden, entsprechend ihrem Marktanteil zu übernehmen.
@@ -230,7 +230,7 @@ beizufügen.
 (Anm.: Abs. 8 aufgehoben durch Z 22, BGBl. II Nr. 597/2021)
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40240491","since":"2022-01-01","amended_by":"BGBl. II Nr. 597/2021"} -->
+<!-- {"label":"§ 10","id":"NOR40240509","since":"2023-01-01","amended_by":"BGBl. II Nr. 597/2021"} -->
 
 **3. Abschnitt**
 **Pflichten für gewerbliche Verpackungen**
@@ -244,30 +244,14 @@ beizufügen.
 (7) Soweit die Primärverpflichteten gemäß § 13g Abs. 1 Z 1 bis 3 AWG 2002 die Rücknahmeverpflichtungen des Abs. 5 Z 2 nicht zu 100% erfüllt haben, haben sie hinsichtlich der Differenzmasse zwischen dem tatsächlich erreichten Rücklauf und 100% der in Verkehr gesetzten gewerblichen Verpackungsmasse binnen drei Monaten nach Ablauf jedes Kalenderjahres rückwirkend gesamthaft an einem dafür genehmigten Sammel- und Verwertungssystem teilzunehmen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40163974","since":"2015-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40240492","since":"2023-01-01","amended_by":"BGBl. II Nr. 597/2021"} -->
 
 **Letztvertreiber**
-§ 11. (1) Wer gewerbliche Verpackungen auch an Letztverbraucher abgibt (Letztvertreiber), hat jedenfalls für diese Verpackungen entweder nachweislich an einem Sammel- und Verwertungssystem teilzunehmen oder Maßnahmen im Sinne des § 10 Abs. 5 zu setzen, soweit nicht bereits ein vorgelagerter Hersteller, Importeur, Abpacker oder Vertreiber nachweislich für die jeweils übergebenen gewerblichen Verpackungen an einem Sammel- und Verwertungssystem teilnimmt und dies schriftlich bestätigt. Für einen Letztvertreiber, der an eine Großanfallstelle liefert, gilt § 10 Abs. 1.
-(2) Als Nachweis gilt die rechtsverbindliche Erklärung des jeweiligen vorgelagerten Herstellers, Importeurs, Abpackers oder Vertreibers, dass dieser im erklärten Ausmaß für die Erfüllung der Verpflichtung sorgt. Diese rechtsverbindliche Erklärung hat zumindest jährlich oder bei einer wesentlichen Änderung zu erfolgen und kann insbesondere auf der jeweiligen Rechnung oder auf dem jeweiligen Lieferschein erfolgen. Dabei sind jene gewerblichen Verpackungen nach Packstoffen und Masse auszuweisen, für die keine Inanspruchnahme eines Sammel- und Verwertungssystems erfolgt. Letztvertreiber haben die an sie übermittelten rechtsverbindlichen Erklärungen mindestens sieben Jahre aufzubewahren und der Behörde auf Verlangen vorzulegen.
-
-## § 12
-<!-- {"label":"§ 12","id":"NOR40163975","since":"2015-01-01"} -->
-
-**Kleinstabgeber**
-§ 12. Abweichend von den §§ 10 Abs. 2 bis 6 und § 11 unterliegen Vertreiber und Abpacker von gewerblichen Verpackungen nicht den Verpflichtungen gemäß § 10 Abs. 5 und § 11, sofern nachweislich
-- 1. ein Gesamtjahresumsatz von € 730 000,-- nicht überschritten wird oder
-- 2. keine der folgenden Mengenschwellen der im Kalenderjahr insgesamt in Verkehr gesetzten Verpackungen überschritten wird:
-| Packstoff | Mengenschwelle |
-| Papier, Pappe, Karton, Wellpappe | 300 kg |
-| Glas | 800 kg |
-| Metalle | 100 kg |
-| Kunststoffe | 100 kg |
-| Holz | 100 kg |
-| alle übrigen Packstoffe insgesamt | 50 kg |
-Dies gilt jedoch nicht für die von Herstellern oder Importeuren in Verkehr gesetzten gewerblichen Serviceverpackungen, für die von Abpackern erstmals eingesetzten gewerblichen Verpackungen, die keine Serviceverpackungen sind, und für die von Importeuren in Verkehr gesetzten gewerblichen Verpackungen der von ihnen importierten Waren oder Güter. Die Verpflichtungen gemäß § 10 Abs. 1 bleiben für Kleinstabgeber bestehen.
+§ 11. (1) Wer gewerbliche Verpackungen auch an Letztverbraucher abgibt (Letztvertreiber), hat jedenfalls für diese Verpackungen nachweislich an einem Sammel- und Verwertungssystem teilzunehmen, soweit nicht bereits eine vorgelagerte Vertriebsstufe nachweislich für die jeweils übergebenen gewerblichen Verpackungen an einem Sammel- und Verwertungssystem teilnimmt und dies schriftlich bestätigt. Für einen Letztvertreiber, der an eine Großanfallstelle liefert, gilt § 10 Abs. 5.
+(2) Als Nachweis gilt die rechtsverbindliche Erklärung der jeweiligen vorgelagerten Vertriebsstufe, dass diese im erklärten Ausmaß für die Erfüllung der Verpflichtung sorgt. Diese rechtsverbindliche Erklärung hat zumindest jährlich oder bei einer wesentlichen Änderung zu erfolgen und kann insbesondere auf der jeweiligen Rechnung oder auf dem jeweiligen Lieferschein erfolgen. Letztvertreiber haben die an sie übermittelten rechtsverbindlichen Erklärungen mindestens sieben Jahre aufzubewahren und der Behörde auf Verlangen vorzulegen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40240511","since":"2022-01-01","amended_by":"BGBl. II Nr. 597/2021"} -->
+<!-- {"label":"§ 13","id":"NOR40240512","since":"2023-01-01","amended_by":"BGBl. II Nr. 597/2021"} -->
 
 **Sammel- und Verwertungssysteme für gewerbliche Verpackungen**
 § 13. (1) Sammel- und Verwertungssysteme für gewerbliche Verpackungen haben
@@ -324,6 +308,14 @@ beizufügen.
 § 14.
 (Anm.: Abs. 1 mit Ablauf des 31.12.2021 außer Kraft getreten)
 (2) Sammel- und Verwertungssysteme von gewerblichen Verpackungen haben ab dem Kalenderjahr 2022 sämtliche von den nicht mit Haushalten vergleichbaren Anfallstellen (sonstige gewerbliche Anfallstellen) übernommene Verpackungen, die recyclingfähig sind, einer Recyclinganlage zuzuführen und unter Berücksichtigung der Berechnungsmethode des § 5 Abs. 6 und ihres Marktanteils sicherzustellen, dass die jeweils zutreffenden Recyclingquoten des § 5, bezogen auf die im jeweiligen Kalenderjahr in Österreich in Verkehr gesetzte Masse an gewerblichen Verpackungen, für ganz Österreich erreicht werden.
+
+## § 14a
+<!-- {"label":"§ 14a","id":"NOR40240514","since":"2023-01-01","amended_by":"BGBl. II Nr. 597/2021"} -->
+
+**Sonstige gewerbliche Anfallstellen**
+§ 14a. (1) Inhaber von Anfallstellen, die hinsichtlich der anfallenden Verpackungen nicht mit Haushalten vergleichbar sind (§ 13h Abs. 1 AWG 2002), haben die bei ihnen anfallenden Verpackungen zumindest nach den jeweiligen Sammelkategorien gemäß Anhang 5 Punkt 2 sowie Glasverpackungen und Getränkeverbundkartons getrennt zu erfassen. Ist die getrennte Erfassung am Anfallsort technisch nicht möglich oder mit unverhältnismäßigen Kosten verbunden, so hat der Inhaber dieser sonstigen gewerblichen Anfallstelle die Verpackungen zumindest getrennt von anderen Abfällen zu erfassen und eine Trennung in die Sammelkategorien in einer dafür genehmigten Behandlungsanlage zu veranlassen. In diesem Fall hat der Betreiber der Anfallstelle die Kosten des Transports zur Behandlungsanlage und der Sortierung abweichend zu § 13 Abs. 2 Z 2 zu tragen.
+(2) Inhaber von sonstigen gewerblichen Anfallstellen haben die entpflichteten, getrennt gesammelten Verpackungen in die dafür vorgesehene Sammlung der Sammel- und Verwertungssysteme einzubringen. Die Inhaber von sonstigen gewerblichen Anfallstellen können sich für den Transport der Verpackungen der Sammelkategorien gemäß Anhang 5 Punkt 2 zur nächstgelegenen Übergabestelle eines frei wählbaren befugten Sammlers oder Transporteurs (vgl. § 24a AWG 2002) bedienen.
+(3) Die Sammel- und Verwertungssysteme für gewerbliche Verpackungen haben die gemäß Abs. 1 getrennt erfassten oder in einer Behandlungsanlage getrennten Verpackungen unentgeltlich zu übernehmen und insbesondere die angemessenen Kosten des Transports ab der Anfallstelle oder im Fall einer von der Anfallstelle beauftragten Trennung ab der Behandlungsanlage und die Kosten der weiteren Behandlung zu tragen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40240495","since":"2022-01-01","amended_by":"BGBl. II Nr. 597/2021"} -->
@@ -857,37 +849,49 @@ Im Fall, dass ein Sammel- und Verwertungssystem trotz Mahnung durch die Aufsicht
 Der Marktanteil wird jeweils auf zwei Kommastellen errechnet.
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40163994","since":"2015-01-01"} -->
+<!-- {"label":"Anl. 5","id":"NOR40240505","since":"2023-01-01","amended_by":"BGBl. II Nr. 597/2021"} -->
 
 **Anhang 5**
 **1. Sammel- und Tarifkategorien für Haushaltsverpackungen**
-| Sammelkategorien | Tarifkategorien |
-| Papier | Papier Haushalt |
-| Glas | Glas Haushalt |
-| Metall | Eisenmetall Haushalt |
+| Sammelkategorien (getrennte Sammelfraktionen) | Tarifkategorien |
+| Papier, Karton, Pappe und Wellpappe | Papier Haushalt |
+| Glas | Glas |
+| Metalle | Eisenmetalle Haushalt |
 | Aluminium Haushalt |
 | Leichtverpackungen | Kunststoff Haushalt |
-| Getränkeverbundkarton Haushalt |
-| Sonstige Materialverbunde Haushalt |
+| Getränkeverbundkarton |
+| Verbundverpackungen Haushalt, ausgenommen Getränkeverbundkarton |
 | Keramik Haushalt |
 | Holz Haushalt |
 | Textile Faserstoffe Haushalt |
 | Biogene Packstoffe Haushalt |
+Verbundverpackungen, bei denen ein Packstoff zumindest 80 Gewichtsprozent der Verpackungseinheit ausmacht, sind der jeweiligen Tarifkategorie des Hauptbestandteils zuzuordnen, ausgenommen Getränkeverbundkartons.
+Beidseitig beschichtetes Papier und ein- oder beidseitig mit Paraffin oder Wachs beschichtetes Papier ist der Tarifkategorie „Verbundverpackungen Haushalt“ zuzuordnen.
+Abweichend zum ersten Satz sind Verbundverpackungen, bei denen der Hauptbestandteil Kunststoff gemäß § 2 Abs. 10 Z 2 AWG 2002 ist und dieser Bestandteil unter 95 Gewichtsprozent beträgt, der Tarifkategorie „Verbundverpackungen Haushalt“ zuzuordnen.
+Die Sammel- und Verwertungssysteme haben für die in Anhang 6 Punkt 2.1. genannten Verpackungen jeweils die bundesweit einheitlichen Zuschläge bzw. Kostenersätze (vgl. § 9 Abs. 2a) gesondert auszuweisen, die die angemessenen Kosten für Reinigungsaktionen und für die Bereitstellung geeigneter Informationen für die Letztverbraucher beinhalten.
 **2. Sammel- und Tarifkategorien für gewerbliche Verpackungen**
-| Sammelkategorien | Tarifkategorien |
-| Papier | Papier gewerblich |
-| Glas | Glas gewerblich |
+| Sammelkategorien (getrennte Sammelfraktionen) | Tarifkategorien |
+| Papier, Karton, Pappe und Wellpappe | Papier gewerblich |
 | Metalle | Eisenmetalle gewerblich |
 | Aluminium gewerblich |
-| Kunststoffe | Folien gewerblich, einschließlich Umreifungsbänder und Klebebänder |
-| Hohlkörper gewerblich |
+| Kunststoffe Folien | Folien gewerblich, Umreifungsbänder und Klebebänder aus Kunststoff |
+| Kunststoffe Hohlkörper | Hohlkörper gewerblich |
 | EPS | EPS gewerblich |
-| Getränkeverbundkarton | Getränkeverbundkarton gewerblich |
-| Sonstige Materialverbunde | Sonstige Materialverbunde gewerblich |
-| Keramik | Keramik gewerblich |
 | Holz | Holz gewerblich |
-| Textilien | Textile Faserstoffe gewerblich |
-| Biogene Packstoffe | Biogene Packstoffe gewerblich |
+| Sonstige Verpackungen | Verbundverpackungen gewerblich |
+| Keramik gewerblich |
+| Textile Faserstoffe gewerblich |
+| Biogene Packstoffe gewerblich |
+Verbundverpackungen, bei denen ein Packstoff zumindest 80 Gewichtsprozent der Verpackungseinheit ausmacht, sind der jeweiligen Tarifkategorie des Hauptbestandteils zuzuordnen.
+Beidseitig beschichtetes Papier und ein- oder beidseitig mit Paraffin oder Wachs beschichtetes Papier ist der Tarifkategorie „Verbundverpackungen gewerblich“ zuzuordnen.
+Abweichend zum ersten Satz sind Verbundverpackungen, bei denen der Hauptbestandteil Kunststoff gemäß § 2 Abs. 10 Z 2 AWG 2002 ist und dieser Bestandteil unter 95 Gewichtsprozent beträgt, der Tarifkategorie „Verbundverpackungen Haushalt“ zuzuordnen.
+**3. Kategorien für den Kostenersatz für zusätzliche Einwegkunststoffprodukte (ausgenommen Verpackungen)**
+| Kategorien |
+| Feuchttücher |
+| Luftballons |
+| Tabakprodukte |
+| Fanggeräte gemäß § 3 Z 27 |
+Die Sammel- und Verwertungssysteme haben für diese den bundesweit einheitlichen Kostenersatz (vgl. § 9 Abs. 2a) gesondert auszuweisen, der die angemessenen Kosten für Reinigungsaktionen und für die Bereitstellung geeigneter Informationen für die Letztverbraucher beinhaltet.
 
 ## Anl. 6
 <!-- {"label":"Anl. 6","id":"NOR40240524","since":"2021-12-30","amended_by":"BGBl. II Nr. 597/2021"} -->
