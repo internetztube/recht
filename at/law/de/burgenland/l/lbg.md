@@ -23,34 +23,34 @@ language_status: "official"
 (3) Die die Mitglieder des Burgenländischen Landtages betreffenden Bestimmungen dieses Gesetzes gelten auch für einen Vertreter eines in Karenzurlaub befindlichen Mitgliedes des Burgenländischen Landtages (Artikel 22 Abs. 5 L-VG, § 17 Abs. 4 bis 6 Geschäftsordnung des Burgenländischen Landtages).
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40014141","since":"2012-07-01","amended_by":"LGBl. Nr. 7/2013"} -->
+<!-- {"label":"§ 2","id":"LBG40025449","since":"2023-01-01","amended_by":"LGBl. Nr. 17/2023"} -->
 
 **2. Abschnitt**
 **Bezüge und Sonderzahlungen**
 **§ 2**
 **Ausgangsbetrag**
-(1) Der Ausgangsbetrag für die Bezüge der Organe ist der monatliche Bezug eines Mitgliedes des Nationalrates und beträgt 7.418,62 Euro.
+(1) Der Ausgangsbetrag für die Bezüge der Organe ist der monatliche Bezug eines Mitgliedes des Nationalrates und beträgt 9 872,57 Euro.
 (2) Die Anpassung des Ausgangsbetrages richtet sich nach § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40024508","since":"2022-03-02","amended_by":"LGBl. Nr. 12/2022"} -->
+<!-- {"label":"§ 3","id":"LBG40025450","since":"2023-01-01","amended_by":"LGBl. Nr. 17/2023"} -->
 
 **§ 3**
 **Höhe der Bezüge**
 (1) Die Bezüge betragen für
-| 1. | den Landeshauptmann | 185%, |
-| 2. | den Landeshauptmannstellvertreter | 175%, |
-| 3. | ein Mitglied der Landesregierung, das weder Landeshauptmann noch Landeshauptmannstellvertreter ist | 165%, |
-| 4. | den Präsidenten des Landtages (wenn kein weiterer Beruf mit Erwerbsabsicht ausgeübt wird) | 135%, |
-| 5. | einen Klubobmann im Landtag (wenn kein weiterer Beruf mit Erwerbsabsicht ausgeübt wird) | 125%, |
-| 6. | den Direktor des Landes-Rechnungshofes | 105%, |
-| 7. | den Präsidenten des Landtages (wenn ein weiterer Beruf mit Erwerbsabsicht ausgeübt wird) | 95%, |
-| 8. | den 2. Präsidenten und den 3. Präsidenten des Landtages | 85%, |
-| 9. | einen Klubobmann im Landtag (wenn ein weiterer Beruf mit Erwerbsabsicht ausgeübt wird) | 85%, |
-| 10. | (Anm: enfallen mit LGBl. Nr. 12/2022) |
-| 11. | (Anm: entfallen mit LGBl. Nr. 38/2015) |
-| 12. | einen Abgeordneten zum Landtag | 65% |
-| 13. | (Anm: entfallen mit LGBl. Nr. 38/2015) |
+| 1. | den Landeshauptmann | 178,73% |
+| 2. | den Landeshauptmannstellvertreter | 169,23% |
+| 3. | ein Mitglied der Landesregierung, das weder Landeshauptmann noch Landeshauptmannstellvertreter ist | 159,73% |
+| 4. | den Präsidenten des Landtages (wenn kein weiterer Beruf mit Erwerbsabsicht ausgeübt wird) | 131,24% |
+| 5. | einen Klubobmann im Landtag (wenn kein weiterer Beruf mit Erwerbsabsicht ausgeübt wird) | 121,75% |
+| 6. | den Direktor des Landes-Rechnungshofes | 102,75% |
+| 7. | den Präsidenten des Landtages (wenn ein weiterer Beruf mit Erwerbsabsicht ausgeübt wird) | 93,26% |
+| 8. | den 2. Präsidenten und den 3. Präsidenten des Landtages | 83,76% |
+| 9. | einen Klubobmann im Landtag (wenn ein weiterer Beruf mit Erwerbsabsicht ausgeübt wird) | 83,76% |
+| 10. | (entfallen mit LGBl. Nr. 12/2022) |
+| 11. | (entfallen mit LGBl. Nr. 38/2015) |
+| 12. | einen Abgeordneten zum Landtag | 64,77% |
+| 13. | (entfallen mit LGBl. Nr. 38/2015) |
 des Ausgangsbetrages nach § 2.
 (2) Hätte ein Organ gleichzeitig Anspruch auf mehrere Bezüge nach Abs. 1, gebührt ihm nur der jeweils höchste Bezug.
 (3) Der Präsident des Landtages sowie jeder Klubobmann im Landtag haben innerhalb von vier Wochen nach Übernahme der Funktion zu erklären, ob auf die weitere Ausübung eines Berufes mit Erwerbsabsicht verzichtet wird.
@@ -103,22 +103,22 @@ besteht.
 (3) Das Organ hat dafür zu sorgen, daß die ihm gebührenden Geldleistungen unbar auf ein Konto überwiesen werden können. Ergeben sich bei Berechnung des demgemäß gebührenden Nettobetrags Centbeträge, so sind diese Beträge auf volle 10 Cent zu runden; dabei sind Restbeträge von weniger als 5 Cent zu vernachlässigen und Beträge von 5 Cent oder mehr auf volle 10 Cent zu ergänzen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG12007109","since":"1998-07-01"} -->
+<!-- {"label":"§ 8","id":"LBG40025451","since":"2023-01-01","amended_by":"LGBl. Nr. 17/2023"} -->
 
 **3. Abschnitt**
 **Sonstige Ansprüche**
 **§ 8**
 **Dienstwagen**
 (1) Dem Präsidenten des Burgenländischen Landtages und den Mitgliedern der Burgenländischen Landesregierung gebührt ein Dienstwagen.
-(2) Die Anspruchsberechtigten haben für die Benützung des Dienstwagens einen monatlichen Beitrag von 1,5 % des Anschaffungspreises dieses Dienstwagens, höchstens aber von 7 % des Ausgangsbetrages nach § 2 zu leisten.
+(2) Die Anspruchsberechtigten haben für die Benützung des Dienstwagens einen monatlichen Beitrag von 1,5 % des Anschaffungspreises dieses Dienstwagens, höchstens aber von 6,86% des Ausgangsbetrages nach § 2 zu leisten.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG12007110","since":"1998-07-01"} -->
+<!-- {"label":"§ 9","id":"LBG40025452","since":"2023-01-01","amended_by":"LGBl. Nr. 17/2023"} -->
 
 **§ 9**
 **Vergütungen der Aufwendungen von Mitgliedern des Burgenländischen Landtages**
-(1) Den Mitgliedern des Burgenländischen Landtages gebührt für alle Aufwendungen, die ihnen durch die Ausübung des Mandates entstehen (Fahrtkosten, Aufenthaltskosten, Bürokosten einschließlich der Betriebsausgaben und Ausgaben für Mitarbeiter, alle sonstigen Aufwendungen mit Ausnahme allfälliger Bewirtungskosten), eine Vergütung in der Höhe der tatsächlichen Kosten, höchstens aber bis zu 6% des Ausgangsbetrages nach § 2 je Monat.
-(2) Für Mitglieder des Burgenländischen Landtages, deren Wohnsitz vom Sitz des Landtages so weit entfernt ist, daß die Anreise zum Sitz des Landtages unter Berücksichtigung der tatsächlichen Verkehrsverhältnisse länger als eine Stunde dauert, erhöht sich der Betrag nach Abs. 1 um je 3% des Ausgangsbetrages nach § 2 für jede angefangene halbe Stunde der nach den Abs. 3 und 4 ermittelten zusätzlichen Anreisedauer.
+(1) Den Mitgliedern des Burgenländischen Landtages gebührt für alle Aufwendungen, die ihnen durch die Ausübung des Mandates entstehen (Fahrtkosten, Aufenthaltskosten, Bürokosten einschließlich der Betriebsausgaben und Ausgaben für Mitarbeiter, alle sonstigen Aufwendungen mit Ausnahme allfälliger Bewirtungskosten), eine Vergütung in der Höhe der tatsächlichen Kosten, höchstens aber bis zu 5,70% des Ausgangsbetrages nach § 2 je Monat.
+(2) Für Mitglieder des Burgenländischen Landtages, deren Wohnsitz vom Sitz des Landtages so weit entfernt ist, daß die Anreise zum Sitz des Landtages unter Berücksichtigung der tatsächlichen Verkehrsverhältnisse länger als eine Stunde dauert, erhöht sich der Betrag nach Abs. 1 um je 2,85% des Ausgangsbetrages nach § 2 für jede angefangene halbe Stunde der nach den Abs. 3 und 4 ermittelten zusätzlichen Anreisedauer.
 (3) Nach der Angelobung des Mitgliedes ist mit Bescheid festzustellen, wie lange es nach den tatsächlichen Verkehrsverhältnissen im Durchschnitt zur Anreise von seinem Wohnsitz zum Landtag benötigt.
 (4) Der Ermittlung der Anreisedauer ist das für das Mitglied zeitlich günstigste Verkehrsmittel zugrunde zu legen.
 (5) Die Aufwendungen im Sinne des Abs. 1 sind bei der Landtagsdirektion spätestens drei Monate nach Ende des Kalenderjahres, in dem diese Aufwendungen entstanden sind, geltend zu machen. Verspätet geltend gemachte Aufwendungen sind der Bemessung der Vergütung nicht zugrunde zu legen. Für Aufwendungen, die in offener Frist geltend gemacht werden, ist die Vergütung in der Höhe der geltend gemachten Aufwendungen, höchstens aber bis zu dem auf das Mitglied des Burgenländischen Landtages für das betreffende Kalenderjahr entfallenden Gesamtbetrag auszuzahlen.
@@ -243,7 +243,7 @@ Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird, sind diese in der nach
 - 5. Gewerbliches Sozialversicherungsgesetz - GSVG, BGBl. Nr. 560/1978, in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2017.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG40024512","since":"2022-03-02","amended_by":"LGBl. Nr. 12/2022"} -->
+<!-- {"label":"§ 18","id":"LBG40025453","since":"2023-01-01","amended_by":"LGBl. Nr. 17/2023"} -->
 
 **§ 18**
 **Inkrafttreten**
@@ -261,6 +261,7 @@ Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird, sind diese in der nach
 (10) Die in § 2 Abs. 2 vorgesehene Anpassung des Ausgangsbetrags gemäß § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre entfällt bis 31. Dezember 2018.
 (11) § 17 Z 1 bis 5 und § 18 Abs. 10 in der Fassung des Gesetzes LGBl. Nr. 14/2018 treten mit 1. Jänner 2018 in Kraft.
 (12) § 1 Abs. 1, § 3 Abs. 1 Z 6, § 4 Abs. 1, § 10 Abs. 1 und § 14 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 12/2022 treten mit dem der Kundmachung folgenden Tag in Kraft; zugleich entfällt § 3 Abs. 1 Z 10.
+(13) § 2 Abs. 1, § 3 Abs. 1, § 8 Abs. 2 und § 9 Abs. 1 und 2 in der Fassung des Gesetzes LGBl. Nr. 17/2023 treten mit 1. Jänner 2023 in Kraft.
 
 ## § 19
 <!-- {"label":"§ 19","id":"LBG40015016","since":"2013-11-30","amended_by":"LGBl. Nr. 66/2013"} -->

@@ -386,7 +386,7 @@ In den Verfahren gemäß den §§ 20a bis 20d sind alle Schriftsätze der Partei
 Für die Mitglieder des Landesverwaltungsgerichtes gelten - bei voller Wahrung ihrer Unabhängigkeit - die Bestimmungen des Dienst-, Besoldungs- und Pensionsrechts der Landesbeamtinnen und Landesbeamten sinngemäß, soweit in diesem Landesgesetz nicht anderes bestimmt ist.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40025127","since":"2022-01-01","amended_by":"LGBl. Nr. 84/2022"} -->
+<!-- {"label":"§ 24","id":"LBG40025438","since":"2023-01-01","amended_by":"LGBl. Nr. 17/2023"} -->
 
 **§ 24**
 **Anwendbarkeit des Burgenländischen Landesbeamten-Besoldungsrechtsgesetzes 2001**
@@ -398,15 +398,15 @@ Für die Mitglieder des Landesverwaltungsgerichtes gelten - bei voller Wahrung i
 (4) Das Gehalt der Mitglieder des Landesverwaltungsgerichtes wird durch die Verwendungsgruppe und in ihr durch die Gehaltsstufe bestimmt. Es beträgt:
 | in der Gehaltsstufe | in der Verwendungsgruppe R |
 | Euro |
-| 1 | 4.842,70 |
-| 2 | 4.842,70 |
-| 3 | 5.192,40 |
-| 4 | 5.751,90 |
-| 5 | 6.416,50 |
-| 6 | 7.003,70 |
-| 7 | 7.437,10 |
-| 8 | 7.794,00 |
-| 9 | 7.919,90 |
+| 1 | 5.142,70 |
+| 2 | 5.142,70 |
+| 3 | 5.492,40 |
+| 4 | 6.051,90 |
+| 5 | 6.716,50 |
+| 6 | 7.303,70 |
+| 7 | 7.737,10 |
+| 8 | 8.094,00 |
+| 9 | 8.219,90 |
 (5) Die Gehaltsstufe und der Vorrückungstermin bestimmen sich nach dem für die Vorrückung in höhere Bezüge maßgebenden Besoldungsdienstalter. Für die Vorrückungen ist § 8 Abs. 1 und 2 LBBG 2001 mit der Maßgabe anzuwenden, dass anstelle eines zweijährigen Zeitraumes ein vierjähriger Zeitraum erforderlich ist.
 (6) Mit dem Gehalt sind alle mengenmäßigen und zeitlichen Mehrleistungen abgegolten.
 (7) Der Präsidentin oder dem Präsidenten des Landesverwaltungsgerichtes gebührt eine ruhegenussfähige Dienstzulage im Ausmaß von 2 724,20 Euro.

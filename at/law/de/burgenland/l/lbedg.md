@@ -1560,7 +1560,7 @@ Beim Ausscheiden aus dem Dienstverhältnis ist der oder dem Bediensteten ein sch
 
 **§ 116**
 **Rechte der Verwaltungspraktikantinnen und Verwaltungspraktikanten**
-(1) Der Verwaltungspraktikantin oder dem Verwaltungspraktikanten gebührt für die Dauer der ordnungsgemäßen Teilnahme am Verwaltungspraktikum ein monatlicher Ausbildungsbeitrag. Dieser gebührt in folgenden Prozentsätzen des Referenzbetrages gemäß § 4 Abs. 4 LBBG 2001:
+(1) Der Verwaltungspraktikantin oder dem Verwaltungspraktikanten gebührt für die Dauer der ordnungsgemäßen Teilnahme am Verwaltungspraktikum ein monatlicher Ausbildungsbeitrag. Dieser gebührt in folgenden Prozentsätzen des vollen Gehaltes der Gehaltsstufe 2, Dienstklasse V, einer Beamtin oder eines Beamten der Allgemeinen Verwaltung:
 | Ausbildung der Verwaltungspraktikantin oder dem Verwaltungspraktikanten | erstes bis einschließlich sechstes Monat des Verwaltungspraktikums | ab dem siebten Monat des Verwaltungspraktikums |
 | 1. | Absolventinnen und Absolventen eines Diplom-, Master- oder Doktoratsstudiums gemäß § 87 Abs. 1 des Universitätsgesetzes 2002 und Absolventinnen und Absolventen eines Fachhochschul-Masterstudienganges oder eines Fachhochschul-Diplomstudienganges gemäß § 6 Abs. 2 des Fachhochschul-Studiengesetzes | 45% | 90% |
 | 2. | Absolventinnen und Absolventen einer höheren Schule (Reife- und Diplomprüfung oder Reifeprüfung) | 35,5% | 71% |

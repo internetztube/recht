@@ -22,12 +22,12 @@ language_status: "official"
 (2) Die im Abs. 1 angeführten Personen werden in ihrer Gesamtheit als “Organe der Gemeinden” bezeichnet.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40008283","since":"2008-01-01","amended_by":"LGBl. Nr. 17/2008"} -->
+<!-- {"label":"§ 2","id":"LBG40025454","since":"2023-01-01","amended_by":"LGBl. Nr. 17/2023"} -->
 
 **2. Abschnitt**
 **§ 2**
 **Bezüge und Sonderzahlungen**
-(1) Der Ausgangsbetrag für die Bezüge der Organe ist der Ausgangsbetrag des monatlichen Bezugs eines Mitglieds des Nationalrats, wie er mit Wirksamkeit zum 1. Juli 2007 vom Präsidenten des Rechnungshofs im Amtsblatt zur Wiener Zeitung kundgemacht wurde.
+(1) Der Ausgangsbetrag für die Bezüge der Organe ist der Ausgangsbetrag des monatlichen Bezugs eines Mitglieds des Nationalrats, wie er mit Wirksamkeit zum 1. Jänner 2023 vom Präsidenten des Rechnungshofs im Amtsblatt zur Wiener Zeitung kundgemacht wurde.
 (2) Die Anpassung des Ausgangsbetrages richtet sich nach § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre.
 
 ## § 3
@@ -57,23 +57,23 @@ Außer den Bezügen gebührt dem Organ der Gemeinde für jedes Kalenderviertelja
 (3) Das Organ der Gemeinde hat dafür zu sorgen, daß die ihm gebührenden Geldleistungen unbar auf ein Konto überwiesen werden können. Der auszuzahlende Nettobetrag ist auf volle 10 Cent zu runden; dabei sind Restbeträge von weniger als 5 Cent zu vernachlässigen und Beträge von 5 Cent oder mehr auf volle 10 Cent zu ergänzen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40018502","since":"2017-01-01","amended_by":"LGBl. Nr. 83/2016"} -->
+<!-- {"label":"§ 6","id":"LBG40025455","since":"2023-01-01","amended_by":"LGBl. Nr. 17/2023"} -->
 
 **3. Abschnitt**
 **Höhe der Bezüge der Organe, die nach der Burgenländischen Gemeindeordnung, LGBl. Nr. 37/1965, vorgesehen sind**
 **§ 6**
 **Bezug der Bürgermeisterin oder des Bürgermeisters**
 Der Bürgermeisterin oder dem Bürgermeister gebührt ein Bezug in der Höhe des nachstehenden Prozentsatzes des Ausgangsbetrages gemäß § 2:
-in Gemeinden bis 500 Einwohnerinnen oder Einwohner 25 %
-in Gemeinden von 501 bis 1000 Einwohnerinnen oder Einwohner 29 %
-in Gemeinden von 1001 bis 1500 Einwohnerinnen oder Einwohner 32 %
-in Gemeinden von 1501 bis 2000 Einwohnerinnen oder Einwohner 34 %
-in Gemeinden von 2001 bis 2500 Einwohnerinnen oder Einwohner 36 %
-in Gemeinden von 2501 bis 3000 Einwohnerinnen oder Einwohner 39 %
-in Gemeinden von 3001 bis 4000 Einwohnerinnen oder Einwohner 42 %
-in Gemeinden von 4001 bis 5000 Einwohnerinnen oder Einwohner 45 %
-in Gemeinden von 5001 bis 7000 Einwohnerinnen oder Einwohner 48 %
-in Gemeinden über 7000 Einwohnerinnen oder Einwohner 53 %
+in Gemeinden bis 500 Einwohnerinnen oder Einwohner 27,76%
+in Gemeinden von 501 bis 1 000 Einwohnerinnen oder Einwohner 31,72%
+in Gemeinden von 1 001 bis 1 500 Einwohnerinnen oder Einwohner 34,69%
+in Gemeinden von 1 501 bis 2 000 Einwohnerinnen oder Einwohner 36,66%
+in Gemeinden von 2 001 bis 2 500 Einwohnerinnen oder Einwohner 38,64%
+in Gemeinden von 2 501 bis 3 000 Einwohnerinnen oder Einwohner 41,61%
+in Gemeinden von 3 001 bis 4 000 Einwohnerinnen oder Einwohner 44,58%
+in Gemeinden von 4 001 bis 5 000 Einwohnerinnen oder Einwohner 47,54%
+in Gemeinden von 5 001 bis 7 000 Einwohnerinnen oder Einwohner 50,51%
+in Gemeinden über 7 000 Einwohnerinnen oder Einwohner 54,13%
 
 ## § 7
 <!-- {"label":"§ 7","id":"LBG12006984","since":"1998-07-01"} -->
@@ -97,24 +97,24 @@ Den übrigen Mitgliedern des Gemeindevorstandes und dem Kassenführer, der Mitgl
 Der Gemeinderat kann den mit anderen besonderen Aufgaben betrauten Mitgliedern des Gemeinderates einen Bezug bis jeweils zur Höhe von 10% des Bezuges des Bürgermeisters zuerkennen. Hierbei sind die für das Ausmaß der Arbeitsbelastung maßgebenden Umstände und ein etwaiger Verdienstentgang zu berücksichtigen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40008285","since":"2008-01-01","amended_by":"LGBl. Nr. 17/2008"} -->
+<!-- {"label":"§ 10","id":"LBG40025456","since":"2023-01-01","amended_by":"LGBl. Nr. 17/2023"} -->
 
 **§ 10**
 **Bezug der Ortsvorsteherin oder des Ortsvorstehers**
-Der Ortsvorsteherin oder dem Ortsvorsteher gebührt ein Bezug in der Höhe des nachstehenden Prozentsatzes des Ausgangsbetrags gemäß § 2:
-in Ortsverwaltungsteilen bis 350 Einwohnerinnen oder Einwohner 3,5 %
-in Ortsverwaltungsteilen von 351 bis 700 Einwohnerinnen oder Einwohner 4,5 %
-in Ortsverwaltungsteilen von 701 bis 1000 Einwohnerinnen oder Einwohner 6 %
-in Ortsverwaltungsteilen über 1000 Einwohnerinnen oder Einwohner 7,5 %
+Der Ortsvorsteherin oder dem Ortsvorsteher gebührt ein Bezug in der Höhe des nachstehenden Prozentsatzes des Ausgangsbetrages gemäß § 2:
+in Ortsverwaltungsteilen bis 350 Einwohnerinnen oder Einwohner 3,57%
+in Ortsverwaltungsteilen von 351 bis 700 Einwohnerinnen oder Einwohner 4,59%
+in Ortsverwaltungsteilen von 701 bis 1 000 Einwohnerinnen oder Einwohner 6,12%
+in Ortsverwaltungsteilen über 1 000 Einwohnerinnen oder Einwohner 7,65%
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40008286","since":"2008-01-01","amended_by":"LGBl. Nr. 17/2008"} -->
+<!-- {"label":"§ 11","id":"LBG40025457","since":"2023-01-01","amended_by":"LGBl. Nr. 17/2023"} -->
 
 **4. Abschnitt**
 **Höhe der Bezüge der Organe, die nach dem Eisenstädter Stadtrecht, LGBl. Nr. 38/1965, vorgesehen sind**
 **§ 11**
 **Bezug der Bürgermeisterin oder des Bürgermeisters**
-Der Bürgermeisterin oder dem Bürgermeister gebührt ein Bezug in der Höhe von 80 % des Ausgangsbetrags gemäß § 2.
+Der Bürgermeisterin oder dem Bürgermeister gebührt ein Bezug in der Höhe von 80,15% des Ausgangsbetrags gemäß § 2.
 
 ## § 12
 <!-- {"label":"§ 12","id":"LBG12006989","since":"1998-07-01"} -->
@@ -152,13 +152,13 @@ Der Gemeinderat kann den sonstigen Mitgliedern des Gemeinderates einen einheitli
 Der Gemeinderat kann dem Stadtbezirksvorsteher einen Bezug bis zur Höhe von 20 % des Bezuges eines Bürgermeisters zuerkennen. Hierbei sind die Einwohnerzahl der Stadtbezirke, sonstige für das Ausmaß der Arbeitsbelastung maßgebenden Umstände und ein etwaiger Verdienstentgang pauschal zu berücksichtigen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40018503","since":"2017-01-01","amended_by":"LGBl. Nr. 83/2016"} -->
+<!-- {"label":"§ 17","id":"LBG40025458","since":"2023-01-01","amended_by":"LGBl. Nr. 17/2023"} -->
 
 **5. Abschnitt**
 **Höhe der Bezüge der Organe, die nach dem Ruster Stadtrecht, LGBl. Nr. 39/1965, vorgesehen sind**
 **§ 17**
 **Bezug der Bürgermeisterin oder des Bürgermeisters**
-Der Bürgermeisterin oder dem Bürgermeister gebührt ein Bezug in der Höhe von 37 % des Ausgangsbetrags gemäß § 2.
+Der Bürgermeisterin oder dem Bürgermeister gebührt ein Bezug in der Höhe von 39,63% des Ausgangsbetrags gemäß § 2.
 
 ## § 18
 <!-- {"label":"§ 18","id":"LBG12006995","since":"1998-07-01"} -->
@@ -368,7 +368,7 @@ Ein Verzicht auf Bezüge und Sitzungsgelder ist zulässig.
 Die Gemeinden haben ihre in diesem Gesetz geregelten Aufgaben im eigenen Wirkungsbereich zu besorgen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40018506","since":"2017-01-01","amended_by":"LGBl. Nr. 83/2016"} -->
+<!-- {"label":"§ 33","id":"LBG40025459","since":"2023-01-01","amended_by":"LGBl. Nr. 17/2023"} -->
 
 **§ 33**
 **Inkrafttreten**
@@ -382,6 +382,7 @@ Die Gemeinden haben ihre in diesem Gesetz geregelten Aufgaben im eigenen Wirkung
 (6) Die in § 2 Abs. 2 vorgesehene Anpassung des Ausgangsbetrags gemäß § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre richtet sich für das Kalenderjahr 2014 nach § 11 Abs. 21 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre.
 (7) § 31 Abs. 1 Z 1 bis 3 und § 33 Abs. 6 in der Fassung des Gesetzes LGBl. Nr. 7/2014 treten mit 1. Jänner 2014 in Kraft.
 (8) §§ 6, 17, 22, 25, 25b und 25c in der Fassung des Gesetzes LGBl. Nr. 83/2016 treten mit 1. Jänner 2017 in Kraft.
+(9) § 2 Abs. 1, §§ 6, 10, 11 und 17 in der Fassung des Gesetzes LGBl. Nr. 17/2023 treten mit 1. Jänner 2023 in Kraft.
 
 ## § 34
 <!-- {"label":"§ 34","id":"LBG12007010","since":"1998-07-01"} -->

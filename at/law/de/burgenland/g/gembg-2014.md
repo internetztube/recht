@@ -752,46 +752,46 @@ der Verwendungsgruppe P4 die Entlohnungsgruppe gh4,
 der Verwendungsgruppe P5 die Entlohnungsgruppe gh5.
 
 ## § 57
-<!-- {"label":"§ 57","id":"LBG40025060","since":"2022-01-01","amended_by":"LGBl. Nr. 82/2022"} -->
+<!-- {"label":"§ 57","id":"LBG40025440","since":"2023-01-01","amended_by":"LGBl. Nr. 17/2023"} -->
 
 **§ 57**
 **Monatsentgelt des Entlohnungsschemas I**
 Das Monatsentgelt der vollbeschäftigten Gemeindebediensteten des Entlohnungsschemas I beträgt:
 | Entlohnungs- stufe | Entlohnungsgruppe |
 | gv1 | gv2 | gv3 | gv4 | gv5 |
-| 1 | 3.729,30 | 2.837,70 | 2.308,20 | 2.159,40 | 2.088,00 |
-| 2 | 3.918,50 | 2.963,30 | 2.367,50 | 2.195,30 | 2.117,10 |
-| 3 | 4.107,70 | 3.088,90 | 2.428,10 | 2.231,30 | 2.146,20 |
-| 4 | 4.296,70 | 3.214,60 | 2.488,60 | 2.267,10 | 2.175,10 |
-| 5 | 4.486,10 | 3.340,30 | 2.549,40 | 2.302,80 | 2.204,20 |
-| 6 | 4.675,20 | 3.466,10 | 2.610,30 | 2.338,70 | 2.233,20 |
-| 7 | 4.864,50 | 3.591,50 | 2.670,80 | 2.374,70 | 2.262,20 |
-| 8 | 5.053,50 | 3.717,30 | 2.731,60 | 2.411,10 | 2.291,50 |
-| 9 | 5.242,60 | 3.842,80 | 2.792,30 | 2.448,10 | 2.320,40 |
-| 10 | 5.431,80 | 3.968,60 | 2.852,90 | 2.484,60 | 2.349,40 |
-| 11 | 5.502,90 | 4.094,10 | 2.913,70 | 2.521,10 | 2.378,50 |
-| 12 | - | 4.172,80 | 2.959,10 | 2.548,90 | 2.400,90 |
+| 1 | 4.029,30 | 3.137,70 | 2.608,20 | 2.459,40 | 2.388,00 |
+| 2 | 4.218,50 | 3.263,30 | 2.667,50 | 2.495,30 | 2.417,10 |
+| 3 | 4.407,70 | 3.388,90 | 2.728,10 | 2.531,30 | 2.446,20 |
+| 4 | 4.596,70 | 3.514,60 | 2.788,60 | 2.567,10 | 2.475,10 |
+| 5 | 4.786,10 | 3.640,30 | 2.849,40 | 2.602,80 | 2.504,20 |
+| 6 | 4.975,20 | 3.766,10 | 2.910,30 | 2.638,70 | 2.533,20 |
+| 7 | 5.164,50 | 3.891,50 | 2.970,80 | 2.674,70 | 2.562,20 |
+| 8 | 5.353,50 | 4.017,30 | 3.031,60 | 2.711,10 | 2.591,50 |
+| 9 | 5.542,60 | 4.142,80 | 3.092,30 | 2.748,10 | 2.620,40 |
+| 10 | 5.731,80 | 4.268,60 | 3.152,90 | 2.784,60 | 2.649,40 |
+| 11 | 5.802,90 | 4.394,10 | 3.213,70 | 2.821,10 | 2.678,50 |
+| 12 | - | 4.472,80 | 3.259,10 | 2.848,90 | 2.700,90 |
 
 ## § 58
-<!-- {"label":"§ 58","id":"LBG40025061","since":"2022-01-01","amended_by":"LGBl. Nr. 82/2022"} -->
+<!-- {"label":"§ 58","id":"LBG40025441","since":"2023-01-01","amended_by":"LGBl. Nr. 17/2023"} -->
 
 **§ 58**
 **Monatsentgelt des Entlohnungsschemas II**
 (1) Das Monatsentgelt der vollbeschäftigten Gemeindebediensteten des Entlohnungsschemas II beträgt:
 | Entlohnungs- stufe | Entlohnungsgruppe |
 | gh1 | gh2 | gh3 | gh4 | gh5 |
-| 1 | 2.258,30 | 2.166,90 | 2.128,20 | 2.088,00 | 2.045,30 |
-| 2 | 2.311,40 | 2.210,90 | 2.165,20 | 2.117,10 | 2.061,70 |
-| 3 | 2.364,50 | 2.255,00 | 2.203,10 | 2.146,20 | 2.077,60 |
-| 4 | 2.418,70 | 2.299,20 | 2.240,60 | 2.175,10 | 2.093,80 |
-| 5 | 2.473,20 | 2.343,40 | 2.278,00 | 2.204,20 | 2.109,70 |
-| 6 | 2.527,60 | 2.387,50 | 2.315,50 | 2.233,20 | 2.125,90 |
-| 7 | 2.582,10 | 2.432,60 | 2.353,00 | 2.262,20 | 2.141,90 |
-| 8 | 2.636,60 | 2.477,60 | 2.390,90 | 2.291,50 | 2.158,00 |
-| 9 | 2.690,90 | 2.522,80 | 2.429,20 | 2.320,40 | 2.174,10 |
-| 10 | 2.745,30 | 2.567,90 | 2.467,60 | 2.349,40 | 2.190,20 |
-| 11 | 2.799,60 | 2.612,90 | 2.505,90 | 2.378,50 | 2.206,40 |
-| 12 | 2.840,50 | 2.646,70 | 2.534,50 | 2.400,90 | 2.218,30 |
+| 1 | 2.558,30 | 2.466,90 | 2.428,20 | 2.388,00 | 2.345,30 |
+| 2 | 2.611,40 | 2.510,90 | 2.465,20 | 2.417,10 | 2.361,70 |
+| 3 | 2.664,50 | 2.555,00 | 2.503,10 | 2.446,20 | 2.377,60 |
+| 4 | 2.718,70 | 2.599,20 | 2.540,60 | 2.475,10 | 2.393,80 |
+| 5 | 2.773,20 | 2.643,40 | 2.578,00 | 2.504,20 | 2.409,70 |
+| 6 | 2.827,60 | 2.687,50 | 2.615,50 | 2.533,20 | 2.425,90 |
+| 7 | 2.882,10 | 2.732,60 | 2.653,00 | 2.562,20 | 2.441,90 |
+| 8 | 2.936,60 | 2.777,60 | 2.690,90 | 2.591,50 | 2.458,00 |
+| 9 | 2.990,90 | 2.822,80 | 2.729,20 | 2.620,40 | 2.474,10 |
+| 10 | 3.045,30 | 2.867,90 | 2.767,60 | 2.649,40 | 2.490,20 |
+| 11 | 3.099,60 | 2.912,90 | 2.805,90 | 2.678,50 | 2.506,40 |
+| 12 | 3.140,50 | 2.946,70 | 2.834,50 | 2.700,90 | 2.518,30 |
 (2) Ergibt sich die Notwendigkeit, Gemeindebedienstete des Entlohnungsschemas II vorübergehend zu Arbeiten heranzuziehen, die von Gemeindebediensteten einer höheren Entlohnungsgruppe des Entlohnungsschemas II versehen werden, so gebührt ihnen für die Dauer dieser Verwendung eine Ergänzungszulage auf das Monatsentgelt, auf das sie in der höheren Entlohnungsgruppe Anspruch hätten, jedoch nur dann, wenn die vorübergehende Verwendung ununterbrochen länger als einen Monat dauert. Die Dauer dieser Verwendung darf sechs Monate nicht überschreiten.
 
 ## § 59
@@ -1953,25 +1953,25 @@ der Entlohnungsgruppe gb3 die Entlohnungsgruppe kb3.
 (2) § 32 Abs. 2 Gemeindebedienstetengesetz 1971 ist sinngemäß anzuwenden.
 
 ## § 133g
-<!-- {"label":"§ 133g","id":"LBG40025067","since":"2022-01-01","amended_by":"LGBl. Nr. 82/2022"} -->
+<!-- {"label":"§ 133g","id":"LBG40025442","since":"2023-01-01","amended_by":"LGBl. Nr. 17/2023"} -->
 
 **§ 133g**
 **Monatsentgelt des Entlohnungsschemas Ia**
 Das Monatsentgelt der vollbeschäftigten Gemeindebediensteten des Entlohnungsschemas Ia beträgt:
 | Entlohnungs- stufe | Entlohnungsgruppe |
 | bv1 | bv2 | bv3 | bv4 | bv5 |
-| 1 | 4.069,00 | 3.375,80 | 2.577,70 | 2.546,80 | 2.526,20 |
-| 2 | 4.170,10 | 3.476,60 | 2.589,40 | 2.546,80 | 2.526,20 |
-| 3 | 4.271,20 | 3.544,40 | 2.601,10 | 2.546,80 | 2.526,20 |
-| 4 | 4.372,30 | 3.611,30 | 2.612,80 | 2.546,80 | 2.526,20 |
-| 5 | 4.473,40 | 3.679,20 | 2.624,50 | 2.546,80 | 2.526,20 |
-| 6 | 4.574,50 | 3.746,00 | 2.636,30 | 2.546,80 | 2.526,20 |
-| 7 | 4.675,60 | 3.813,90 | 2.648,00 | 2.546,80 | 2.526,20 |
-| 8 | 4.776,70 | 3.880,80 | 2.659,70 | 2.546,80 | 2.526,20 |
-| 9 | 4.877,80 | 3.914,70 | 2.671,40 | 2.546,80 | 2.526,20 |
-| 10 | 4.978,90 | 3.914,70 | 2.683,20 | 2.546,80 | 2.526,20 |
-| 11 | 5.080,00 | 3.914,70 | 2.694,90 | 2.546,80 | 2.526,20 |
-| 12 | 5.181,10 | 3.914,70 | 2.706,60 | 2.546,80 | 2.526,20 |
+| 1 | 4.369,00 | 3.675,80 | 2.877,70 | 2.846,80 | 2.826,20 |
+| 2 | 4.470,10 | 3.776,60 | 2.889,40 | 2.846,80 | 2.826,20 |
+| 3 | 4.571,20 | 3.844,40 | 2.901,10 | 2.846,80 | 2.826,20 |
+| 4 | 4.672,30 | 3.911,30 | 2.912,80 | 2.846,80 | 2.826,20 |
+| 5 | 4.773,40 | 3.979,20 | 2.924,50 | 2.846,80 | 2.826,20 |
+| 6 | 4.874,50 | 4.046,00 | 2.936,30 | 2.846,80 | 2.826,20 |
+| 7 | 4.975,60 | 4.113,90 | 2.948,00 | 2.846,80 | 2.826,20 |
+| 8 | 5.076,70 | 4.180,80 | 2.959,70 | 2.846,80 | 2.826,20 |
+| 9 | 5.177,80 | 4.214,70 | 2.971,40 | 2.846,80 | 2.826,20 |
+| 10 | 5.278,90 | 4.214,70 | 2.983,20 | 2.846,80 | 2.826,20 |
+| 11 | 5.380,00 | 4.214,70 | 2.994,90 | 2.846,80 | 2.826,20 |
+| 12 | 5.481,10 | 4.214,70 | 3.006,60 | 2.846,80 | 2.826,20 |
 
 ## § 133h
 <!-- {"label":"§ 133h","id":"LBG40023306","since":"2021-01-01","amended_by":"LGBl. Nr. 92/2020"} -->
@@ -1981,47 +1981,47 @@ Das Monatsentgelt der vollbeschäftigten Gemeindebediensteten des Entlohnungssch
 In den Entlohnungsgruppen bv1 und bv2 gebührt das jeweilige Monatsentgelt (§ 55 Abs. 2) in den ersten zwei Jahren der Ausbildungsphase in einem um 5% verminderten Ausmaß. Auf die Entlohnungsgruppen bv3 und bv4 ist § 60 Abs. 1 nicht anzuwenden.
 
 ## § 133i
-<!-- {"label":"§ 133i","id":"LBG40025068","since":"2022-01-01","amended_by":"LGBl. Nr. 82/2022"} -->
+<!-- {"label":"§ 133i","id":"LBG40025443","since":"2023-01-01","amended_by":"LGBl. Nr. 17/2023"} -->
 
 **§ 133i**
 **Monatsentgelt des Entlohnungsschemas IIa**
 (1) Das Monatsentgelt der vollbeschäftigten Gemeindebediensteten des Entlohnungsschemas IIa beträgt:
 | Entlohnungs- stufe | Entlohnungsgruppe |
 | bh1 | bh2 | bh3 | bh4 | bh5 |
-| 1 | 2.642,40 | 2.554,00 | 2.526,20 | 2.526,20 | 2.526,20 |
-| 2 | 2.720,60 | 2.604,40 | 2.577,70 | 2.577,70 | 2.526,20 |
-| 3 | 2.774,10 | 2.655,80 | 2.629,10 | 2.629,10 | 2.526,20 |
-| 4 | 2.826,50 | 2.706,20 | 2.680,50 | 2.629,10 | 2.526,20 |
-| 5 | 2.879,00 | 2.757,60 | 2.680,50 | 2.629,10 | 2.526,20 |
-| 6 | 2.931,50 | 2.757,60 | 2.680,50 | 2.629,10 | 2.526,20 |
-| 7 | 2.958,20 | 2.757,60 | 2.680,50 | 2.629,10 | 2.526,20 |
-| 8 | 2.958,20 | 2.757,60 | 2.680,50 | 2.629,10 | 2.526,20 |
-| 9 | 2.958,20 | 2.757,60 | 2.680,50 | 2.629,10 | 2.526,20 |
-| 10 | 2.958,20 | 2.757,60 | 2.680,50 | 2.629,10 | 2.526,20 |
-| 11 | 2.958,20 | 2.757,60 | 2.680,50 | 2.629,10 | 2.526,20 |
-| 12 | 2.958,20 | 2.757,60 | 2.680,50 | 2.629,10 | 2.526,20 |
+| 1 | 2.942,40 | 2.854,00 | 2.826,20 | 2.826,20 | 2.826,20 |
+| 2 | 3.020,60 | 2.904,40 | 2.877,70 | 2.877,70 | 2.826,20 |
+| 3 | 3.074,10 | 2.955,80 | 2.929,10 | 2.929,10 | 2.826,20 |
+| 4 | 3.126,50 | 3.006,20 | 2.980,50 | 2.929,10 | 2.826,20 |
+| 5 | 3.179,00 | 3.057,60 | 2.980,50 | 2.929,10 | 2.826,20 |
+| 6 | 3.231,50 | 3.057,60 | 2.980,50 | 2.929,10 | 2.826,20 |
+| 7 | 3.258,20 | 3.057,60 | 2.980,50 | 2.929,10 | 2.826,20 |
+| 8 | 3.258,20 | 3.057,60 | 2.980,50 | 2.929,10 | 2.826,20 |
+| 9 | 3.258,20 | 3.057,60 | 2.980,50 | 2.929,10 | 2.826,20 |
+| 10 | 3.258,20 | 3.057,60 | 2.980,50 | 2.929,10 | 2.826,20 |
+| 11 | 3.258,20 | 3.057,60 | 2.980,50 | 2.929,10 | 2.826,20 |
+| 12 | 3.258,20 | 3.057,60 | 2.980,50 | 2.929,10 | 2.826,20 |
 (2) Ergibt sich die Notwendigkeit, Gemeindebedienstete des Entlohnungsschemas IIa vorübergehend zu Arbeiten heranzuziehen, die von Gemeindebediensteten einer höheren Entlohnungsgruppe des Entlohnungsschemas IIa versehen werden, so gebührt ihnen für die Dauer dieser Verwendung eine Ergänzungszulage auf das Monatsentgelt, auf das sie in der höheren Entlohnungsgruppe Anspruch hätten, jedoch nur dann, wenn die vorübergehende Verwendung ununterbrochen länger als ein Monat dauert. Die Dauer dieser Verwendung darf sechs Monate nicht überschreiten.
 
 ## § 133j
-<!-- {"label":"§ 133j","id":"LBG40025069","since":"2022-01-01","amended_by":"LGBl. Nr. 82/2022"} -->
+<!-- {"label":"§ 133j","id":"LBG40025444","since":"2023-01-01","amended_by":"LGBl. Nr. 17/2023"} -->
 
 **§ 133j**
 **Monatsentgelt des Entlohnungsschemas kb**
 (1) Das Monatsentgelt der Gemeindebediensteten des Entlohnungsschemas kb beträgt:
 | Entlohnungs- stufe | Entlohnungsgruppe |
 | kb1 | kb2 | kb3 |
-| 1 | 2.922,20 | 2.670,20 | 2.546,80 |
-| 2 | 2.982,90 | 2.670,20 | 2.546,80 |
-| 3 | 3.040,50 | 2.685,60 | 2.546,80 |
-| 4 | 3.102,20 | 2.685,60 | 2.546,80 |
-| 5 | 3.159,80 | 2.685,60 | 2.546,80 |
-| 6 | 3.220,50 | 2.701,10 | 2.546,80 |
-| 7 | 3.279,10 | 2.701,10 | 2.546,80 |
-| 8 | 3.338,70 | 2.701,10 | 2.546,80 |
-| 9 | 3.397,40 | 2.716,50 | 2.546,80 |
-| 10 | 3.457,00 | 2.716,50 | 2.546,80 |
-| 11 | 3.517,70 | 2.716,50 | 2.546,80 |
-| 12 | 3.576,30 | 2.731,90 | 2.546,80 |
+| 1 | 3.222,20 | 2.970,20 | 2.846,80 |
+| 2 | 3.282,90 | 2.970,20 | 2.846,80 |
+| 3 | 3.340,50 | 2.985,60 | 2.846,80 |
+| 4 | 3.402,20 | 2.985,60 | 2.846,80 |
+| 5 | 3.459,80 | 2.985,60 | 2.846,80 |
+| 6 | 3.520,50 | 3.001,10 | 2.846,80 |
+| 7 | 3.579,10 | 3.001,10 | 2.846,80 |
+| 8 | 3.638,70 | 3.001,10 | 2.846,80 |
+| 9 | 3.697,40 | 3.016,50 | 2.846,80 |
+| 10 | 3.757,00 | 3.016,50 | 2.846,80 |
+| 11 | 3.817,70 | 3.016,50 | 2.846,80 |
+| 12 | 3.876,30 | 3.031,90 | 2.846,80 |
 (2) Die §§ 150e und 151o sind sinngemäß anzuwenden.
 
 ## § 133k
@@ -2320,7 +2320,7 @@ Bei Betreuungspersonen mit einer Gesamtverwendungsdauer von weniger als fünf Ja
 Unbeschadet des § 32 Abs. 1 des Gemeindebedienstetengesetzes 1971 ist dieser Abschnitt auf jene Betreuungspersonen anzuwenden, die bereits am 31. August 2016 als Betreuungsperson oder als pädagogische Fachkraft (§ 151a Abs. 1) in einem Dienstverhältnis zu einer burgenländischen Gemeinde gestanden sind und keine Erklärung nach § 157g abgegeben haben.
 
 ## § 150c
-<!-- {"label":"§ 150c","id":"LBG40025071","since":"2022-01-01","amended_by":"LGBl. Nr. 82/2022"} -->
+<!-- {"label":"§ 150c","id":"LBG40025445","since":"2023-01-01","amended_by":"LGBl. Nr. 17/2023"} -->
 
 **§ 150c**
 **Monatsentgelt**
@@ -2328,25 +2328,25 @@ Unbeschadet des § 32 Abs. 1 des Gemeindebedienstetengesetzes 1971 ist dieser Ab
 | in der Entlohnungsstufe | in der Entlohnungsgruppe |
 | l2b1 | l3 |
 | Euro |
-| 1 | 2.130,60 | 1.921,40 |
-| 2 | 2.167,40 | 1.951,00 |
-| 3 | 2.205,20 | 1.980,50 |
-| 4 | 2.245,00 | 2.010,20 |
-| 5 | 2.333,30 | 2.048,10 |
-| 6 | 2.440,20 | 2.106,90 |
-| 7 | 2.548,90 | 2.181,10 |
-| 8 | 2.656,40 | 2.259,20 |
-| 9 | 2.764,40 | 2.339,70 |
-| 10 | 2.872,30 | 2.422,60 |
-| 11 | 3.011,40 | 2.505,70 |
-| 12 | 3.160,70 | 2.589,00 |
-| 13 | 3.309,80 | 2.673,30 |
-| 14 | 3.458,50 | 2.772,90 |
-| 15 | 3.594,60 | 2.888,60 |
-| 16 | 3.730,70 | 3.003,70 |
-| 17 | 3.876,70 | 3.118,30 |
-| 18 | 4.015,10 | 3.233,30 |
-| 19 | 4.049,00 | 3.290,80 |
+| 1 | 2.430,60 | 2.221,40 |
+| 2 | 2.467,40 | 2.251,00 |
+| 3 | 2.505,20 | 2.280,50 |
+| 4 | 2.545,00 | 2.310,20 |
+| 5 | 2.633,30 | 2.348,10 |
+| 6 | 2.740,20 | 2.406,90 |
+| 7 | 2.848,90 | 2.481,10 |
+| 8 | 2.956,40 | 2.559,20 |
+| 9 | 3.064,40 | 2.639,70 |
+| 10 | 3.172,30 | 2.722,60 |
+| 11 | 3.311,40 | 2.805,70 |
+| 12 | 3.460,70 | 2.889,00 |
+| 13 | 3.609,80 | 2.973,30 |
+| 14 | 3.758,50 | 3.072,90 |
+| 15 | 3.894,60 | 3.188,60 |
+| 16 | 4.030,70 | 3.303,70 |
+| 17 | 4.176,70 | 3.418,30 |
+| 18 | 4.315,10 | 3.533,30 |
+| 19 | 4.349,00 | 3.590,80 |
 (2) Abweichend von § 66 Abs. 2 beträgt der Vorrückungszeitraum zwei Jahre.
 
 ## § 150d
@@ -2367,7 +2367,7 @@ Dieser Abschnitt ist auf jene Betreuungspersonen anzuwenden, die zwischen dem 1.
 Mindestens die Hälfte der Vor- und Nachbereitungszeit (§ 148 Abs. 2 und 4) ist in der Schule abzuleisten. Die in der Schule abzuleistende Vor- und Nachbereitungszeit ist unter Berücksichtigung der dienstlichen Erfordernisse durch einen Dienstplan möglichst gleichmäßig bleibend aufzuteilen. § 151o Abs. 2 und 3 ist mit der Maßgabe sinngemäß anzuwenden, dass an die Stelle einer wöchentlichen Aufsichtspflicht von zwei Stunden eine solche von einer Stunde tritt.
 
 ## § 151
-<!-- {"label":"§ 151","id":"LBG40025072","since":"2022-01-01","amended_by":"LGBl. Nr. 82/2022"} -->
+<!-- {"label":"§ 151","id":"LBG40025446","since":"2023-01-01","amended_by":"LGBl. Nr. 17/2023"} -->
 
 **§ 151**
 **Monatsentgelt**
@@ -2375,18 +2375,18 @@ Das Monatsentgelt der Gemeindebediensteten des Entlohnungsschemas gb, Entlohnung
 | in der Entlohnungsstufe | in der Entlohnungsgruppe |
 | gb1 | gb2 |
 | Euro |
-| 1 | 2.669,10 | 2.397,80 |
-| 2 | 2.787,10 | 2.461,00 |
-| 3 | 2.905,20 | 2.524,20 |
-| 4 | 3.023,20 | 2.587,10 |
-| 5 | 3.141,70 | 2.650,30 |
-| 6 | 3.259,60 | 2.713,50 |
-| 7 | 3.377,80 | 2.776,60 |
-| 8 | 3.495,70 | 2.839,80 |
-| 9 | 3.613,90 | 2.902,90 |
-| 10 | 3.732,10 | 2.965,90 |
-| 11 | 3.850,10 | 3.029,10 |
-| 12 | 3.924,00 | 3.076,40 |
+| 1 | 2.969,10 | 2.697,80 |
+| 2 | 3.087,10 | 2.761,00 |
+| 3 | 3.205,20 | 2.824,20 |
+| 4 | 3.323,20 | 2.887,10 |
+| 5 | 3.441,70 | 2.950,30 |
+| 6 | 3.559,60 | 3.013,50 |
+| 7 | 3.677,80 | 3.076,60 |
+| 8 | 3.795,70 | 3.139,80 |
+| 9 | 3.913,90 | 3.202,90 |
+| 10 | 4.032,10 | 3.265,90 |
+| 11 | 4.150,10 | 3.329,10 |
+| 12 | 4.224,00 | 3.376,40 |
 
 ## § 151a
 <!-- {"label":"§ 151a","id":"LBG40018069","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
@@ -2409,7 +2409,7 @@ Das Monatsentgelt der Gemeindebediensteten des Entlohnungsschemas gb, Entlohnung
 (2) Auf Helferinnen und Helfer sind die Aufnahmevoraussetzungen des § 14 Abs. 2 Bgld. KBBG 2009 anzuwenden.
 
 ## § 151c
-<!-- {"label":"§ 151c","id":"LBG40025073","since":"2022-01-01","amended_by":"LGBl. Nr. 82/2022"} -->
+<!-- {"label":"§ 151c","id":"LBG40025447","since":"2023-01-01","amended_by":"LGBl. Nr. 17/2023"} -->
 
 **§ 151c**
 **Einstufung**
@@ -2417,18 +2417,18 @@ Das Monatsentgelt der Gemeindebediensteten des Entlohnungsschemas gb, Entlohnung
 (1a) Helferinnen und Helfer sind in das Entlohnungsschema gb, Entlohnungsgruppe gb3, einzustufen. Das Monatsentgelt in der Entlohnungsgruppe gb3 beträgt:
 | in der Entlohnungsstufe | in der Entlohnungsgruppe gb3 |
 | Euro |
-| 1 | 2.159,40 |
-| 2 | 2.195,30 |
-| 3 | 2.231,30 |
-| 4 | 2.267,10 |
-| 5 | 2.302,80 |
-| 6 | 2.338,70 |
-| 7 | 2.374,70 |
-| 8 | 2.411,10 |
-| 9 | 2.448,10 |
-| 10 | 2.484,60 |
-| 11 | 2.521,10 |
-| 12 | 2.548,90 |
+| 1 | 2.459,40 |
+| 2 | 2.495,30 |
+| 3 | 2.531,30 |
+| 4 | 2.567,10 |
+| 5 | 2.602,80 |
+| 6 | 2.638,70 |
+| 7 | 2.674,70 |
+| 8 | 2.711,10 |
+| 9 | 2.748,10 |
+| 10 | 2.784,60 |
+| 11 | 2.821,10 |
+| 12 | 2.848,90 |
 (2) Im Dienstvertrag ist die Anzahl der Stunden
 - 1. der gesicherten Verwendung und
 - 2. der nicht gesicherten Verwendung
@@ -2897,7 +2897,7 @@ Soweit in Landesgesetzen auf Bestimmungen des Gemeindebedienstetengesetzes 1971 
 Die in diesem Gesetz geregelten Aufgaben der Gemeinden sind solche des eigenen Wirkungsbereiches.
 
 ## § 162
-<!-- {"label":"§ 162","id":"LBG40025078","since":"2022-10-28","amended_by":"LGBl. Nr. 82/2022"} -->
+<!-- {"label":"§ 162","id":"LBG40025448","since":"2023-01-01","amended_by":"LGBl. Nr. 17/2023"} -->
 
 **§ 162**
 **Inkrafttreten, Außerkrafttreten**
@@ -2968,6 +2968,7 @@ zum Gegenstand haben.
 - 1. §§ 133d, 133e Abs. 6 Z 2 und § 133f Abs. 1 Z 3 mit 1. Jänner 2021,
 - 2. Das Inhaltsverzeichnis, §§ 57, 58 Abs. 1, § 62 Abs. 1, § 88 Abs. 2, §§ 133g, 133i Abs. 1, § 133j Abs. 1, § 150c Abs. 1, §§ 151, 151c Abs. 1a, § 151e Abs. 1, 3 und 6 sowie § 157k mit 1. Jänner 2022,
 - 3. § 12 Abs. 2 Z 1a, § 134 Z 1, § 158 Abs. 2 und § 160 Abs. 1 mit dem der Kundmachung folgenden Tag.
+(24) §§ 57, 58 Abs. 1, §§ 133g, 133i Abs. 1, § 133j Abs. 1, § 150c Abs. 1, §§ 151 und 151c Abs. 1a in der Fassung des Gesetzes LGBl. Nr. 17/2023 treten mit 1. Jänner 2023 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40018083","since":"2015-11-01"} -->
