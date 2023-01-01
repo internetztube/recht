@@ -340,12 +340,12 @@ Vor der Enthebung eines Mitglieds (Ersatzmitglieds) ist der Monitoringausschuss 
 § 21. Der Bundesminister für Arbeit und Soziales kann dem Bundesamt für Soziales und Behindertenwesen zur Erreichung des im § 1 umschriebenen Zieles weitere Aufgaben aus den Sachgebieten übertragen, die dem Bundesministerium für Arbeit und Soziales in der Anlage zu § 2 des Bundesministeriengesetzes 1986, BGBl. Nr. 76, in der jeweils geltenden Fassung zugewiesen sind.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40018831","since":"2001-07-01","amended_by":"BGBl. I Nr. 60/2001"} -->
+<!-- {"label":"§ 22","id":"NOR40248418","since":"2023-01-01","amended_by":"BGBl. I Nr. 185/2022"} -->
 
 **ABSCHNITT IV**
 **UNTERSTÜTZUNGSFONDS FÜR MENSCHEN MIT BEHINDERUNG**
 **Fonds, Begünstigte**
-§ 22. (1) Zur besonderen Hilfe für Menschen mit Behinderung wird ein Fonds errichtet. Dieser Fonds trägt die Bezeichnung „Unterstützungsfonds für Menschen mit Behinderung“. Zuwendungen aus dem Fonds können Menschen mit Behinderung gewährt werden, die durch ein insbesondere mit ihrer Behinderung im Zusammenhang stehendes Ereignis in eine soziale Notlage geraten sind, sofern rasche Hilfestellung die Notlage zu mildern oder zu beseitigen vermag. Vor Gewährung einer Zuwendung von mehr als 1 817 Euro ist die Vereinigung, auf die die Voraussetzungen des § 10 Abs. 1 Z 6 zutreffen, anzuhören.
+§ 22. (1) Zur besonderen Hilfe für Menschen mit Behinderung wird ein Fonds errichtet. Dieser Fonds trägt die Bezeichnung „Unterstützungsfonds für Menschen mit Behinderung“. Zuwendungen aus dem Fonds können Menschen mit Behinderung gewährt werden, die durch ein insbesondere mit ihrer Behinderung im Zusammenhang stehendes Ereignis in eine soziale Notlage geraten sind, sofern rasche Hilfestellung die Notlage zu mildern oder zu beseitigen vermag. Vor Gewährung einer Zuwendung von mehr als 1 817 Euro ist die Vereinigung, auf die die Voraussetzungen des § 10 Abs. 1 Z 6 zutreffen, anzuhören. Projekte und Maßnahmen gemäß § 33 können mit Mitteln gemäß § 28 Abs. 2 gefördert werden.
 (2) Empfänger von Zuwendungen aus dem Fonds können nur sein:
 - 1. behinderte Menschen, die österreichische Staatsbürger sind oder ihren ständigen Aufenthalt im Bundesgebiet haben;
 - 2. Personen, die nach dem Ableben eines behinderten Menschen Kosten zu tragen haben, für die eine Zuwendung gemäß Z 1 beantragt war und auch in Betracht gekommen wäre, sofern dadurch eine soziale Härte beseitigt werden kann;
@@ -382,12 +382,13 @@ Vor der Enthebung eines Mitglieds (Ersatzmitglieds) ist der Monitoringausschuss 
 § 27. Die Ansuchen um Gewährung von Zuwendungen sind unter Anschluss der Nachweise für das Vorliegen der Voraussetzungen beim Bundesministerium für Arbeit, Soziales und Konsumentenschutz, beim Bundesamt für Soziales und Behindertenwesen oder bei einem Rehabilitationsträger gemäß § 3 einzubringen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR12104713","since":"1990-07-01"} -->
+<!-- {"label":"§ 28","id":"NOR40248419","since":"2023-01-01","amended_by":"BGBl. I Nr. 185/2022"} -->
 
 **Mittel**
-§ 28. Die Mittel des Fonds werden insbesondere aufgebracht durch:
-- 1. Zuwendungen, Schenkungen, Erbschaften und Vermächtnisse;
+§ 28. (1) Die Mittel des Fonds werden insbesondere aufgebracht durch
+- 1. Zuwendungen, Schenkungen, Erbschaften und Vermächtnisse sowie
 - 2. Zinsen und sonstige Erträgnisse des Fondsvermögens.
+(2) Zur Erfüllung der Aufgaben des Fonds gemäß § 33 werden die erforderlichen Mittel insbesondere durch Zuwendungen aus allgemeinen Budgetmitteln des Bundeshaushalts in Höhe von je 50 Mio. Euro in den Jahren 2023 und 2024 aufgebracht.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40035671","since":"2003-01-01","amended_by":"BGBl. I Nr. 150/2002"} -->
@@ -412,6 +413,15 @@ Vor der Enthebung eines Mitglieds (Ersatzmitglieds) ist der Monitoringausschuss 
 
 **Kostentragung**
 § 32. Der aus der Vollziehung der Bestimmungen über den Unterstützungsfonds für Menschen mit Behinderung erwachsende Verwaltungsaufwand ist vom Bund zu tragen.
+
+## § 33
+<!-- {"label":"§ 33","id":"NOR40248422","since":"2023-01-01","amended_by":"BGBl. I Nr. 185/2022"} -->
+
+**Förderung von Teilhabeprojekten**
+§ 33. Die Mittel des Fonds gemäß § 28 Abs. 2 können für Projekte und Maßnahmen von gemeinnützigen Organisationen, Gebietskörperschaften, Gemeindeverbänden und Fonds öffentlichen Rechts gewährt werden, wenn diese zur Umsetzung des Übereinkommens über die Rechte von Menschen mit Behinderungen sowie des Fakultativprotokolls zum Übereinkommen über die Rechte von Menschen mit Behinderungen, BGBl. III Nr. 155/2008, verwendet werden und von überregionaler Bedeutung sind. Solche Projekte sind insbesondere:
+- 1. Maßnahmen zur Qualitätssicherung,
+- 2. Öffentlichkeitsarbeit zur Bewusstseinsbildung für Anliegen von Menschen mit Behinderungen und
+- 3. innovative Maßnahmen zur Harmonisierung der Projekte und Angebote im Bereich der Behindertenhilfe.
 
 ## § 39a
 <!-- {"label":"§ 39a","id":"NOR40198310","since":"2018-01-01","amended_by":"BGBl. I Nr. 155/2017"} -->
@@ -528,14 +538,13 @@ Vor der Enthebung eines Mitglieds (Ersatzmitglieds) ist der Monitoringausschuss 
 (2) Die Träger der Sozialversicherung sind verpflichtet, auf Ersuchen des Bundesamtes für Soziales und Behindertenwesen in Ermittlungsverfahren im Sinne dieses Bundesgesetzes mitzuwirken. Im Rahmen dieser Mitwirkungspflicht haben sie für die im Folgenden genannten Zwecke die erforderlichen personenbezogenen Daten betreffend Generalien der Antragswerber, Versicherungsnummer, Minderung der Erwerbsfähigkeit/Grad der Behinderung, Gesundheitsschädigungen sowie Art und Höhe von Geldleistungen an das Bundesamt für Soziales und Behindertenwesen zum Zweck der Gewährung von Zuwendungen aus dem Unterstützungsfonds für Menschen mit Behinderung, der Ausstellung eines Behindertenpasses, Förder-, Beratungs- und Unterstützungsmaßnahmen oder der Einräumung einer Fahrpreisermäßigung zu übermitteln.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40202320","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 53","id":"NOR40248420","since":"2023-01-01","amended_by":"BGBl. I Nr. 185/2022"} -->
 
 **Verarbeitung von Daten**
 § 53. (1) Die zur Durchführung des Behinderteneinstellungsgesetzes automationsunterstützt verarbeiteten personenbezogenen Daten über begünstigte Personen und Förderungswerber betreffend Name, Adresse, Versicherungsnummer, Grad der Behinderung, Gesundheitsschädigungen und Einkommen dürfen vom Bundesamt für Soziales und Behindertenwesen zu den im § 52 Abs. 2 angeführten Zwecken verarbeitet werden.
 (Anm.: Abs. 2 aufgehoben durch Art. 31 Z 8, BGBl. I Nr. 32/2018)
 (3) Das Bundesministerium für Arbeit, Soziales und Konsumentenschutz und das Bundesamt für Soziales und Behindertenwesen sind insoweit zur Verarbeitung von personenbezogenen Daten ermächtigt, als dies zur Erfüllung der ihnen gesetzlich zum Zweck der Angelegenheiten der Gewährung von Zuwendungen aus dem Unterstützungsfonds für Menschen mit Behinderung, der Ausstellung eines Behindertenpasses, der Einräumung einer Fahrpreisermäßigung oder der Vollziehung dieses Bundesgesetzes übertragenen Aufgaben eine wesentliche Voraussetzung ist. Personenbezogene Daten betreffend eine Behinderung im Sinne der Z 3 dürfen vom Bundesministerium für Arbeit, Soziales und Konsumentenschutz und dem Bundesamt für Soziales und Behindertenwesen nur für Zwecke der Angelegenheiten der Gewährung von Zuwendungen aus dem Unterstützungsfonds für Menschen mit Behinderung, der Ausstellung eines Behindertenpasses, der Einräumung einer Fahrpreisermäßigung oder der Förder-, Beratungs- und Unterstützungsmaßnahmen verarbeitet werden. Verpflichtungen, die sich auf Grund anderer Rechtsvorschriften ergeben, bleiben unberührt.
-Die in Frage kommenden Datenarten sind:
-- 1. Stammdaten der Behindertenpassinhaber, einschließlich antragsstellende Personen (§§ 40ff), Beratung suchende Menschen mit Behinderung (§§14, 17) und Förderungswerber (§ 22):
+- 1. Stammdaten der Behindertenpassinhaber, einschließlich antragsstellende Personen (§§ 40 ff), Beratung suchende Menschen mit Behinderung (§§ 14 und 17), Förderungswerber (§§ 22 und 33) und Personen, denen Sach- oder Geldleistungen im Rahmen von Projekten gemäß § 33 gewährt werden:
   - a) Namen (Vornamen, Familiennamen),
   - b) Sozialversicherungsnummer und Geburtsdatum,
   - c) Geschlecht,
