@@ -575,12 +575,13 @@ als die Besonderheiten der Tätigkeiten einer Anwendung dieser Bestimmungen zwin
 (2) In den Fällen des Abs. 1 ist vorzusorgen, dass unter Berücksichtigung des mit den nicht anzuwendenden Bestimmungen verbundenen Schutzzweckes ein größtmöglicher Schutz der Gesundheit und eine größtmögliche Sicherheit der Bediensteten gewährleistet ist.
 
 ## § 45
-<!-- {"label":"§ 45","id":"LBG40021792","since":"2020-01-01"} -->
+<!-- {"label":"§ 45","id":"LBG40025111","since":"2023-01-01","amended_by":"LGBl. Nr. 80/2022"} -->
 
 **§ 45**
 **Reisezeit**
 (1) Reisezeit ist die im Rahmen einer Dienstreise für die Zurücklegung der Wegstrecke von der Dienststelle zum Dienstverrichtungsort, vom Dienstverrichtungsort zu einem anderen Dienstverrichtungsort und vom Dienstverrichtungsort zur Dienststelle notwendige Zeit, während der keine Dienstleistung erbracht wird. Reisezeiten gelten als Arbeitszeit, soweit die Reisezeiten in der Zeit von 6:30 Uhr bis 18:00 Uhr anfallen.
-(2) Abweichend von Abs. 1 gilt für Bedienstete, deren Aufgabenbereich im Lenken von Dienstkraftwagen besteht, die Reisezeit im Ausmaß von 100% als Arbeitszeit.
+(1a) Reisezeiten, die in der Zeit von 18:00 Uhr bis 6:30 Uhr anfallen, sind ausschließlich im Verhältnis 1 : 1 in Freizeit auszugleichen.
+(2) Abweichend von Abs. 1 und Abs. 1a gilt für Bedienstete, deren Aufgabenbereich im Lenken von Dienstkraftwagen besteht, die Reisezeit im Ausmaß von 100% als Arbeitszeit.
 
 ## § 46
 <!-- {"label":"§ 46","id":"LBG40025112","since":"2020-01-01","amended_by":"LGBl. Nr. 80/2022"} -->
@@ -1555,7 +1556,7 @@ Beim Ausscheiden aus dem Dienstverhältnis ist der oder dem Bediensteten ein sch
 - 9. der 18. Abschnitt (Schlussbestimmungen).
 
 ## § 116
-<!-- {"label":"§ 116","id":"LBG40023812","since":"2021-07-10","amended_by":"LGBl. Nr. 53/2021"} -->
+<!-- {"label":"§ 116","id":"LBG40025430","since":"2023-01-01","amended_by":"LGBl. Nr. 17/2023"} -->
 
 **§ 116**
 **Rechte der Verwaltungspraktikantinnen und Verwaltungspraktikanten**
@@ -1807,7 +1808,7 @@ wenn und insoweit dies der Dienstgeber schriftlich genehmigt.
 Auf Bedienstete gemäß § 132 sind anstelle von § 37 (Begriffsbestimmungen), § 38 (Dienstplan), § 39 (Höchstgrenze der Arbeitszeit), § 40 (Ruhepausen), § 41 (Tägliche Ruhezeiten), § 42 (Wochenruhezeit), § 43 (Nachtarbeit), § 44 (Ausnahmen von Arbeitszeitbeschränkungen) und § 46 (Zeitliche Mehrdienstleistungen) die Bestimmungen des Krankenanstalten-Arbeitszeitgesetzes (KA-AZG) anzuwenden.
 
 ## § 135
-<!-- {"label":"§ 135","id":"LBG40025118","since":"2022-01-01","amended_by":"LGBl. Nr. 80/2022"} -->
+<!-- {"label":"§ 135","id":"LBG40025469","since":"2023-01-01","amended_by":"LGBl. Nr. 18/2023"} -->
 
 **§ 135**
 **Zeitliche Mehrdienstleistungen, Sonn- und Feiertagszulage, Nachtdienstpauschale**
@@ -1997,7 +1998,7 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 14. Richtlinie 2019/1937/EU zum Schutz von Personen, die Verstöße gegen das Unionsrecht melden, ABl. Nr. L 305 vom 26.11.2019 S. 17.
 
 ## § 144
-<!-- {"label":"§ 144","id":"LBG40025121","since":"2022-10-28","amended_by":"LGBl. Nr. 80/2022"} -->
+<!-- {"label":"§ 144","id":"LBG40025431","since":"2023-01-01","amended_by":"LGBl. Nr. 16/2023"} -->
 
 **§ 144**
 **Inkrafttreten, Außerkrafttreten**
@@ -2023,6 +2024,6 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 **Anlage 1**
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"LBG40025122","since":"2022-01-01","amended_by":"LGBl. Nr. 80/2022"} -->
+<!-- {"label":"Anl. 2","id":"LBG40025432","since":"2023-01-01","amended_by":"LGBl. Nr. 17/2023"} -->
 
 **Anlage 2**
