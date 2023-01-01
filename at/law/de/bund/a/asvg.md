@@ -516,10 +516,11 @@ In den Fällen, in denen gemäß § 410 Abs. 1 Z 1 oder 2 ein Bescheid zu erlass
 
 **Selbstversicherung in der Pensionsversicherung für Zeiten der Pflege eines behinderten Kindes**
 § 18a. (1) Personen, die ein behindertes Kind, für das erhöhte Familienbeihilfe im Sinne des § 8 Abs. 4 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, gewährt wird, unter überwiegender Beanspruchung ihrer Arbeitskraft in häuslicher Umgebung pflegen, können sich, solange sie während dieses Zeitraumes ihren Wohnsitz im Inland haben, längstens jedoch bis zur Vollendung des 40. Lebensjahres des Kindes, in der Pensionsversicherung selbstversichern. Der gemeinsame Haushalt besteht weiter, wenn sich das behinderte Kind nur zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält. Eine Selbstversicherung in der Pensionsversicherung für Zeiten der Pflege eines behinderten Kindes kann jeweils nur für eine Person bestehen.
-(2) Die Selbstversicherung ist für eine Zeit ausgeschlossen, während der
-(Anm.: Z 1 aufgehoben durch BGBl. I Nr. 2/2015)
-- 2. eine Ausnahme von der Vollversicherung gemäß § 5 Abs. 1 Z 3 besteht oder auf Grund eines der dort genannten Dienstverhältnisse ein Ruhegenuß bezogen wird oder
-- 3. eine Ersatzzeit gemäß § 227 Abs. 1 Z 3 bis 6 oder § 227a vorliegt.
+(2) Die Selbstversicherung ist ausgeschlossen
+- 1. für die Zeit, in der ein bescheidmäßig zuerkannter Anspruch auf eine monatlich wiederkehrende Geldleistung aus einer eigenen gesetzlichen Pensionsversicherung besteht;
+- 2. für die Zeit einer Ausnahme von der Vollversicherung nach § 5 Abs. 1 Z 3 oder des Bezuges eines Ruhegenusses auf Grund eines der dort genannten Dienstverhältnisse;
+- 3. für die Zeit des Vorliegens einer Teilpflichtversicherung nach § 8 Abs. 1 Z 2 lit. a bis c oder g bzw. einer Ersatzzeit nach § 227 Abs. 1 Z 3 bis 6 oder nach § 227a;
+- 4. für die Zeit, in der eine Selbstversicherung nach Abs. 1 bereits auf Grund eines anderen Pflegefalles besteht oder eine Selbstversicherung nach § 18b vorliegt.
 (3) Eine überwiegende Beanspruchung der Arbeitskraft im Sinne des Abs. 1 wird jedenfalls dann angenommen, wenn und so lange das behinderte Kind
 - 1. das Alter für den Beginn der allgemeinen Schulpflicht (§ 2 des Schulpflichtgesetzes 1985, BGBl. Nr. 76/1985) noch nicht erreicht hat und ständiger persönlicher Hilfe und besonderer Pflege bedarf,
 - 2. während der Dauer der allgemeinen Schulpflicht wegen Schulunfähigkeit (§ 15 des Schulpflichtgesetzes 1985) entweder von der allgemeinen Schulpflicht befreit ist oder ständiger persönlicher Hilfe und besonderer Pflege bedarf,
@@ -537,7 +538,10 @@ Ab dem erstmaligen Beginn der Selbstversicherung (Abs. 5) gelten die Voraussetzu
 
 **Selbstversicherung in der Pensionsversicherung für Zeiten der Pflege naher Angehöriger**
 § 18b. (1) Personen, die einen nahen Angehörigen oder eine nahe Angehörige mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 3 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze unter erheblicher Beanspruchung ihrer Arbeitskraft in häuslicher Umgebung pflegen, können sich, solange sie während des Zeitraumes dieser Pflegetätigkeit ihren Wohnsitz im Inland haben, in der Pensionsversicherung selbstversichern. Je Pflegefall kann nur eine Person selbstversichert sein. Die Pflege in häuslicher Umgebung wird durch einen zeitweiligen stationären Pflegeaufenthalt der pflegebedürftigen Person nicht unterbrochen.
-(1a) Die Selbstversicherung ist für die Zeit einer Pflichtversicherung nach § 8 Abs. 1 Z 2 lit. j auf Grund des Bezuges eines aliquoten Pflegekarenzgeldes ausgeschlossen.
+(1a) Die Selbstversicherung ist ausgeschlossen
+- 1. für die Zeit, in der ein bescheidmäßig zuerkannter Anspruch auf eine monatlich wiederkehrende Geldleistung aus einer eigenen gesetzlichen Pensionsversicherung besteht;
+- 2. für die Zeit einer Pflichtversicherung nach § 8 Abs. 1 Z 2 lit. j auf Grund des Bezuges eines aliquoten Pflegekarenzgeldes;
+- 3. für die Zeit, in der eine Selbstversicherung nach Abs. 1 bereits auf Grund eines anderen Pflegefalles besteht oder eine Selbstversicherung nach § 18a vorliegt.
 (2) Die Selbstversicherung beginnt mit dem Zeitpunkt, den die pflegende Person wählt, frühestens mit dem ersten Tag des Monats, in dem die Pflege aufgenommen wird, spätestens jedoch mit dem Monatsersten, der dem Tag der Antragstellung folgt.
 (3) Die Selbstversicherung endet mit dem Ende des Kalendermonats,
 - 1. in dem die Pflegetätigkeit oder eine sonstige Voraussetzung nach Abs. 1 weggefallen ist oder
