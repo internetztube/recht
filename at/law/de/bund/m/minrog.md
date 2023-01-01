@@ -294,9 +294,9 @@ voraussichtlich mit wirtschaftlichem Nutzen abgebaut werden können und durch de
 (2) Als Partei ist auch das Land, in dessen Gebiet das begehrte oder umgelagerte Grubenmaß oder Grubenfeld gelegen ist, anzusehen, soweit durch die Verleihung ihm zur Vollziehung zukommende Angelegenheiten des Naturschutzes, der Raumordnung, des Fremdenverkehrs oder des Umweltschutzes berührt werden. Hiedurch wird eine allfällige Parteistellung des Landes als Träger von Privatrechten (Abs. 1) nicht beeinträchtigt.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR12091345","since":"1999-01-01"} -->
+<!-- {"label":"§ 31","id":"NOR40243529","since":"2023-01-01","amended_by":"BGBl. I Nr. 60/2022"} -->
 
-§ 31. Vor Verleihung der Bergwerksberechtigungen sind die Geologische Bundesanstalt und, soweit hiedurch öffentliche Interessen berührt werden, die zu ihrer Wahrnehmung berufenen Verwaltungsbehörden zu hören. Dies gilt besonders in den Fällen des § 149 Abs. 4.
+§ 31. Vor Verleihung der Bergwerksberechtigungen sind die GeoSphere Austria – Bundesanstalt für Geologie, Geophysik, Klimatologie und Meteorologie (in weiterer Folge „GeoSphere Austria“) gemäß GeoSphere Austria-Gesetz, BGBl. I Nr. 60/2022, und, soweit hiedurch öffentliche Interessen berührt werden, die zu ihrer Wahrnehmung berufenen Verwaltungsbehörden zu hören. Dies gilt besonders in den Fällen des § 149 Abs. 4.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR12091346","since":"1999-01-01"} -->
@@ -361,9 +361,9 @@ voraussichtlich mit wirtschaftlichem Nutzen abgebaut werden können und durch de
 (2) Als Partei ist auch das Land, in dessen Gebiet die begehrte Überschar gelegen ist, anzusehen, soweit durch die Verleihung ihm zur Vollziehung zukommende Angelegenheiten des Naturschutzes, der Raumordnung, des Fremdenverkehrs oder des Umweltschutzes berührt werden. Hiedurch wird eine allfällige Parteistellung des Landes als Träger von Privatrechten (Abs. 1) nicht beeinträchtigt.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR12091352","since":"1999-01-01"} -->
+<!-- {"label":"§ 38","id":"NOR40243530","since":"2023-01-01","amended_by":"BGBl. I Nr. 60/2022"} -->
 
-§ 38. Vor Verleihung der Bergwerksberechtigung sind die Geologische Bundesanstalt und, soweit hiedurch öffentliche Interessen berührt werden, die zu ihrer Wahrnehmung berufenen Verwaltungsbehörden zu hören. Dies gilt besonders in den Fällen des § 149 Abs. 4.
+§ 38. Vor Verleihung der Bergwerksberechtigung sind die GeoSphere Austria und, soweit hiedurch öffentliche Interessen berührt werden, die zu ihrer Wahrnehmung berufenen Verwaltungsbehörden zu hören. Dies gilt besonders in den Fällen des § 149 Abs. 4.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40026396","since":"2002-01-01","amended_by":"BGBl. I Nr. 21/2002"} -->
@@ -490,18 +490,18 @@ voraussichtlich mit wirtschaftlichem Nutzen abgebaut werden können und durch de
 § 57. Für das Zwangsversteigerungsverfahren gelten die Bestimmungen der Exekutionsordnung über die Exekution auf das unbewegliche Vermögen durch Zwangsversteigerung, insbesondere die §§ 241 bis 247 der Exekutionsordnung.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12091372","since":"1999-01-01"} -->
+<!-- {"label":"§ 58","id":"NOR40243531","since":"2023-01-01","amended_by":"BGBl. I Nr. 60/2022"} -->
 
 § 58. (1) Ist die aufzulassende Bergwerksberechtigung nicht mit Hypotheken belastet oder ist ein Zwangsversteigerungsverfahren nach den §§ 56 und 57 nicht eingeleitet worden oder hat dieses zu keinem Ergebnis geführt, so hat die Behörde den Abschlußbetriebsplan zu prüfen, wenn ein solcher der Auflassungserklärung beizufügen war. Der Abschlußbetriebsplan ist, erforderlichenfalls unter Festsetzung von Bedingungen, Auflagen und Fristen, zu genehmigen, wenn die zum Schutz des Lebens und der Gesundheit von Personen, ferner zum Schutz von fremden nicht zur Benützung überlassenen Sachen, der Umwelt, von Lagerstätten, der Oberfläche und zur Sicherung der Oberflächennutzung nach Beendigung der Bergbautätigkeit (§ 159) vorgesehenen Maßnahmen als ausreichend anzusehen sind. War der Auflassungserklärung kein Abschlußbetriebsplan beizufügen, so hat die Behörde zu prüfen, ob noch Sicherheitsmaßnahmen zum Schutz des Lebens oder der Gesundheit von Personen und zum Schutz der Umwelt zu treffen sind, und erforderlichenfalls solche anzuordnen. Es ist jeweils auch festzusetzen, wie lange eine allenfalls für erforderlich erachtete regelmäßige Kontrolle des Bergbaugeländes nach Löschung der Bergwerksberechtigung im Bergbuch vorzunehmen ist, und ferner anzugeben, in welchen Bereichen und Zeiträumen voraussichtlich noch mit dem Auftreten von Bergschäden (§ 160) zu rechnen ist, welcher Art diese voraussichtlich sein werden und welches Ausmaß sie voraussichtlich haben werden. Weiters ist zu prüfen, ob auf Grund der Angaben in der Auflassungserklärung eine allenfalls für erforderlich erachtete regelmäßige Kontrolle des Bergbaugeländes nach Löschung der Bergwerksberechtigung im Bergbuch und der Ersatz von allenfalls danach noch auftretenden Bergschäden als gesichert gelten kann. Im Zweifelsfall sind der Behörde entsprechende Nachweise vorzulegen. Diese hat nötigenfalls die Leistung einer angemessenen Sicherstellung zu verlangen. Außerdem sind jene Vorrichtungen zu bezeichnen, die aus Sicherheitsgründen angebracht worden sind oder noch angebracht werden und unter Aufrechterhaltung ihrer Zweckbestimmung nach Löschung der Bergwerksberechtigung im Bergbuch in das Eigentum des Grundeigentümers fallen. Für den Ausspruch über die Sicherstellung gilt der § 149 Abs. 6 sinngemäß. Eine solche Prüfung entfällt jedoch, wenn auf Grund der aufzulassenden Bergwerksberechtigung keine Tätigkeiten nach § 2 Abs. 1 ausgeübt worden sind.
 (2) Parteien im Verfahren nach Abs. 1 sind der Bergwerksberechtigte, ist die Ausübung der Bergwerksberechtigung einem anderen überlassen worden, so auch dieser, die Eigentümer der Grundstücke, auf denen das von der Auflassung der Bergwerksberechtigung betroffene Grubenmaß oder die betroffene Überschar gelegen ist, die Eigentümer der Grundstücke, auf denen sich Bergbauanlagen befinden, ferner die Eigentümer der Grundstücke im Bergbaugebiet sowie die Inhaber von sich auf dieses ganz oder teilweise beziehenden Gewinnungsberechtigungen oder Speicherbewilligungen.
-(3) Vor Genehmigung des Abschlußbetriebsplanes sind die Geologische Bundesanstalt und, sofern dadurch öffentliche Interessen berührt werden, die zu ihrer Wahrnehmung berufenen Verwaltungsbehörden zu hören. Dies gilt besonders in den Fällen des § 149 Abs. 4 und für die den Gemeinden zur Vollziehung zukommenden Angelegenheiten der örtlichen Sicherheitspolizei.
+(3) Vor Genehmigung des Abschlußbetriebsplanes sind die GeoSphere Austria und, sofern dadurch öffentliche Interessen berührt werden, die zu ihrer Wahrnehmung berufenen Verwaltungsbehörden zu hören. Dies gilt besonders in den Fällen des § 149 Abs. 4 und für die den Gemeinden zur Vollziehung zukommenden Angelegenheiten der örtlichen Sicherheitspolizei.
 (4) Wesentliche Änderungen und Ergänzungen des Abschlußbetriebsplanes, besonders die Durchführung anderer als der ursprünglich vorgesehenen oder zusätzlichen Arbeiten oder Maßnahmen, bedürfen der Genehmigung der Behörde. Die Abs. 1 bis 3 gelten sinngemäß.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR12091373","since":"1999-01-01"} -->
+<!-- {"label":"§ 59","id":"NOR40243532","since":"2023-01-01","amended_by":"BGBl. I Nr. 60/2022"} -->
 
 § 59. (1) Die Beendigung der Abschlußarbeiten ist der Behörde anzuzeigen. Gleichzeitig ist anzugeben, ob das in den vorgelegten Verzeichnissen ausgewiesene Karten- und Unterlagenmaterial vom Bergwerksberechtigten weiterhin aufbewahrt wird und bejahendenfalls an welchem Ort. Der Aufbewahrungsort muß sich im Inland befinden.
-(2) Wird das im Abs. 1 bezeichnete Karten- und Unterlagenmaterial nicht weiterhin vom Bergwerksberechtigten aufbewahrt, so hat die Behörde nach Auswahl der von ihr beanspruchten Teile die verbleibenden geologisch-lagerstättenkundlichen Unterlagen der Geologischen Bundesanstalt und den verbleibenden Teil des sonstigen Karten- und Unterlagenmaterials der Montanuniversität Leoben mit der Aufforderung bekanntzugeben, ihr mitzuteilen, welche Teile des Karten- und Unterlagenmaterials zur Aufbewahrung übernommen werden. Der dann noch verbleibende Teil des Karten- und Unterlagenmaterials ist dem Archiv desjenigen Landes zu überlassen, in dessen Gebiet das Grubenmaß oder die Überschar, für welche die aufzulassende Bergwerksberechtigung verliehen worden ist, zumindest überwiegend gelegen ist.
+(2) Wird das im Abs. 1 bezeichnete Karten- und Unterlagenmaterial nicht weiterhin vom Bergwerksberechtigten aufbewahrt, so hat die Behörde nach Auswahl der von ihr beanspruchten Teile die verbleibenden geologisch-lagerstättenkundlichen Unterlagen der GeoSphere Austria und den verbleibenden Teil des sonstigen Karten- und Unterlagenmaterials der Montanuniversität Leoben mit der Aufforderung bekanntzugeben, ihr mitzuteilen, welche Teile des Karten- und Unterlagenmaterials zur Aufbewahrung übernommen werden. Der dann noch verbleibende Teil des Karten- und Unterlagenmaterials ist dem Archiv desjenigen Landes zu überlassen, in dessen Gebiet das Grubenmaß oder die Überschar, für welche die aufzulassende Bergwerksberechtigung verliehen worden ist, zumindest überwiegend gelegen ist.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR12091374","since":"1999-01-01"} -->
@@ -534,11 +534,11 @@ voraussichtlich mit wirtschaftlichem Nutzen abgebaut werden können und durch de
 § 64. Für Sicherstellungen im Sinn des § 58 Abs. 1 gelten die Vorschriften des bürgerlichen Rechtes. Über die Freigabe solcher Sicherstellungen oder von Teilen davon entscheidet die Behörde.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12091379","since":"1999-01-01"} -->
+<!-- {"label":"§ 65","id":"NOR40243533","since":"2023-01-01","amended_by":"BGBl. I Nr. 60/2022"} -->
 
 § 65. (1) Das die aufgelassene Bergwerksberechtigung betreffende, in den vorgelegten Verzeichnissen ausgewiesene Karten- und Unterlagenmaterial ist geschützt und gesichert aufzubewahren.
 (2) Will der frühere Bergwerksberechtigte das Karten- und Unterlagenmaterial oder auch nur Teile davon nicht mehr aufbewahren, so hat er dies der Behörde anzuzeigen. Der § 59 Abs. 2 gilt sinngemäß.
-(3) Falls die Geologische Bundesanstalt oder die Montanuniversität Leoben das ihnen ausgehändigte Karten- und Unterlagenmaterial oder auch nur Teile davon nicht mehr aufbewahren wollen, haben sie dies der Behörde bekanntzugeben. Der § 59 Abs. 2 letzter Satz gilt sinngemäß.
+(3) Falls die GeoSphere Austria oder die Montanuniversität Leoben das ihnen ausgehändigte Karten- und Unterlagenmaterial oder auch nur Teile davon nicht mehr aufbewahren wollen, haben sie dies der Behörde bekanntzugeben. Der § 59 Abs. 2 letzter Satz gilt sinngemäß.
 (4) Das Karten- und Unterlagenmaterial darf nur mit Zustimmung der Behörde vernichtet werden. Dies gilt auch für Teile davon.
 (5) Die Einsicht in das Karten- und Unterlagenmaterial ist jedem zu gestatten, der ein berechtigtes Interesse darlegt. In Zweifelsfällen entscheidet die Behörde.
 
@@ -647,9 +647,9 @@ voraussichtlich mit wirtschaftlichem Nutzen abgebaut werden können und durch de
 § 76. Parteien im Verfahren wegen Anerkennung eines Gewinnungsfeldes sind der Ansuchende, ferner, soweit sie durch die Anerkennung des Gewinnungsfeldes berührt werden, Gewinnungsberechtigte, Speicherberechtigte sowie die Eigentümer der Grundstücke, auf denen das begehrte Gewinnungsfeld zu liegen kommt.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR12091391","since":"1999-01-01"} -->
+<!-- {"label":"§ 77","id":"NOR40243534","since":"2023-01-01","amended_by":"BGBl. I Nr. 60/2022"} -->
 
-§ 77. Vor Anerkennung des Gewinnungsfeldes sind die Geologische Bundesanstalt und, soweit hiedurch öffentliche Interessen berührt werden, die zu ihrer Wahrnehmung berufenen Verwaltungsbehörden zu hören. Dies gilt besonders in den Fällen des § 149 Abs. 4.
+§ 77. Vor Anerkennung des Gewinnungsfeldes sind die GeoSphere Austria und, soweit hiedurch öffentliche Interessen berührt werden, die zu ihrer Wahrnehmung berufenen Verwaltungsbehörden zu hören. Dies gilt besonders in den Fällen des § 149 Abs. 4.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12091392","since":"1999-01-01"} -->
@@ -797,9 +797,9 @@ festgelegt oder ausgewiesen sind (Abbauverbotsbereich). Dies gilt auch für Grun
 § 92. Parteien im Verfahren zur Erteilung einer Speicherbewilligung sind der Bewilligungswerber, ferner, soweit sie durch die Erteilung der Speicherbewilligung berührt werden, Gewinnungsberechtigte, Speicherberechtigte, weiters die Eigentümer der Grundstücke, auf denen das begehrte Speicherfeld zu liegen kommt, wenn die festgestellte nichtkohlenwasserstofführende geologische Struktur oder der festgestellte Teil einer solchen im oberflächennahen Bereich der Grundstücke gelegen ist.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR12091407","since":"1999-01-01"} -->
+<!-- {"label":"§ 93","id":"NOR40243535","since":"2023-01-01","amended_by":"BGBl. I Nr. 60/2022"} -->
 
-§ 93. Vor Erteilung der Speicherbewilligung sind die Geologische Bundesanstalt und, soweit hiedurch öffentliche Interessen berührt werden, die zu ihrer Wahrnehmung berufenen Verwaltungsbehörden zu hören. Dies gilt besonders in den Fällen des § 149 Abs. 4.
+§ 93. Vor Erteilung der Speicherbewilligung sind die GeoSphere Austria und, soweit hiedurch öffentliche Interessen berührt werden, die zu ihrer Wahrnehmung berufenen Verwaltungsbehörden zu hören. Dies gilt besonders in den Fällen des § 149 Abs. 4.
 
 ## § 94
 <!-- {"label":"§ 94","id":"NOR12091408","since":"1999-01-01"} -->
@@ -1967,13 +1967,13 @@ festzusetzen und den gemäß den zur Verfügung gestellten Notfallplänen (§ 18
 (4) Die Bewilligung ist von der Behörde zu widerrufen, wenn Tatsachen bekannt werden, die eine ordnungsgemäße Durchführung der Fremdenbefahrungen als nicht mehr gewährleistet erscheinen lassen.
 
 ## § 190
-<!-- {"label":"§ 190","id":"NOR12091504","since":"1999-01-01"} -->
+<!-- {"label":"§ 190","id":"NOR40243536","since":"2023-01-01","amended_by":"BGBl. I Nr. 60/2022"} -->
 
 **XII. Hauptstück**
 **Bergbaubeirat**
 § 190. (1) Zur Beratung des Bundesministers für wirtschaftliche Angelegenheiten in Bergbauangelegenheiten wird ein Beirat gebildet, der den Namen „Bergbaubeirat“ führt.
 (2) Der Bundesminister für wirtschaftliche Angelegenheiten hat den Bergbaubeirat bei Ausarbeitung von Rechtsvorschriften auf dem Gebiet des Bergwesens und in sonstigen grundsätzlichen Angelegenheiten, die den Bergbau betreffen, zu hören. Der Bergbaubeirat hat auf Ersuchen des Bundesministers für wirtschaftliche Angelegenheiten in angemessener Frist Gutachten zu erstatten.
-(3) Der Bergbaubeirat besteht aus dem Bundesminister für wirtschaftliche Angelegenheiten als Vorsitzendem, je einem Vertreter des Bundesministeriums für Wissenschaft und Verkehr, des Bundesministeriums für Finanzen, des Bundesministeriums für Umwelt, Jugend und Familie, des Bundesministeriums für Land- und Forstwirtschaft, des Bundesministeriums für Arbeit, Gesundheit und Soziales, der Verbindungsstelle der österreichischen Bundesländer, des Österreichischen Städtebundes, des Österreichischen Gemeindebundes und der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, je zwei Vertretern der Wirtschaftskammer Österreich und der Bundeskammer für Arbeiter und Angestellte (Bundesarbeitskammer), je einem Vertreter der Montanuniversität Leoben für Bergtechnik, für Tiefbohr- und Erdölgewinnungstechnik sowie für Markscheide- und Bergschadenkunde und einem Vertreter der Geologischen Bundesanstalt. Die Vertreter müssen fachkundig sein.
+(3) Der Bergbaubeirat besteht aus dem Bundesminister für wirtschaftliche Angelegenheiten als Vorsitzendem, je einem Vertreter des Bundesministeriums für Wissenschaft und Verkehr, des Bundesministeriums für Finanzen, des Bundesministeriums für Umwelt, Jugend und Familie, des Bundesministeriums für Land- und Forstwirtschaft, des Bundesministeriums für Arbeit, Gesundheit und Soziales, der Verbindungsstelle der österreichischen Bundesländer, des Österreichischen Städtebundes, des Österreichischen Gemeindebundes und der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, je zwei Vertretern der Wirtschaftskammer Österreich und der Bundeskammer für Arbeiter und Angestellte (Bundesarbeitskammer), je einem Vertreter der Montanuniversität Leoben für Bergtechnik, für Tiefbohr- und Erdölgewinnungstechnik sowie für Markscheide- und Bergschadenkunde und einem Vertreter der GeoSphere Austria. Die Vertreter müssen fachkundig sein.
 (4) Die Mitglieder des Bergbaubeirates werden vom Bundesminister für wirtschaftliche Angelegenheiten auf Grund von Vorschlägen der im Abs. 3 angeführten Institutionen ernannt und abberufen. Die Funktionsdauer des Bergbaubeirates beträgt drei Jahre.
 (5) Der Bergbaubeirat kann zur Mitwirkung an seinen Arbeiten oder zur Behandlung von Sonderfragen Sachverständige heranziehen und die Behandlung von Sonderfragen Unterausschüssen übertragen.
 (6) Den Vorsitz im Bergbaubeirat kann der Bundesminister für wirtschaftliche Angelegenheiten im Verhinderungsfall einem von ihm bestimmten Beamten seines Bundesministeriums übertragen. Die Geschäftsführung obliegt dem Bundesminister für wirtschaftliche Angelegenheiten.
