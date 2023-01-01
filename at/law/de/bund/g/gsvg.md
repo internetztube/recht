@@ -2529,46 +2529,37 @@ für 2023: 67,00 €
 für 2024: 69,00 €)
 
 ## § 150
-<!-- {"label":"§ 150","id":"NOR40216132","since":"2020-01-01","amended_by":"BGBl. I Nr. 84/2019"} -->
+<!-- {"label":"§ 150","id":"NOR40248160","since":"2023-01-01","amended_by":"BGBl. I Nr. 175/2022"} -->
 
 **Richtsätze**
 § 150. (1) Der Richtsatz beträgt unbeschadet des Abs. 2
 - a) für Pensionsberechtigte aus eigener Pensionsversicherung,
-  - aa) wenn sie mit dem Ehegatten (der Ehegattin) oder dem (der) eingetragenen PartnerIn im gemeinsamen Haushalt leben 1 120,00 € (Anm. 1, 1a, 1b),
-  - bb) wenn die Voraussetzungen nach sublit. aa nicht zutreffen 726,00 € (Anm. 2),
-(Anm.: sublit. cc aufgehoben durch Art. 2 Z 2, BGBl. I Nr. 84/2019)
-- b) für Pensionsberechtigte auf Witwen(Witwer)pension oder Pension nach § 137 726,00 € (Anm. 2),
+  - aa) wenn sie mit dem Ehegatten/der Ehegattin oder dem/der eingetragenen Partner/in im gemeinsamen Haushalt leben 1 751,56 € (Anm. 1),
+  - bb) wenn die Voraussetzungen nach sublit. aa nicht zutreffen 1 110,26 € (Anm. 2),
+- b) für Pensionsberechtigte auf Witwen/Witwerpension oder Pension nach § 137 1 110,26 € (Anm. 2),
 - c) für Pensionsberechtigte auf Waisenpension:
-  - aa) bis zur Vollendung des 24. Lebensjahres 274,76 € (Anm. 3),
-falls beide Elternteile verstorben sind 412,54 € (Anm. 4),
-  - bb) nach Vollendung des 24. Lebensjahres 488,24 € (Anm. 5),
-falls beide Elternteile verstorben sind 726,00 € (Anm. 2).
-Der Richtsatz nach lit. a erhöht sich um 120,96 € (Anm. 6) für jedes Kind (§ 128), dessen Nettoeinkommen den Richtsatz für einfach verwaiste Kinder bis zur Vollendung des 24. Lebensjahres nicht erreicht.
-(2) An die Stelle der Richtsätze und der Richtsatzerhöhung gemäß Abs. 1 treten ab 1. Jänner eines jeden Jahres die unter Bedachtnahme auf § 51 mit dem Anpassungsfaktor (§ 47) vervielfachten Beträge. Ist die Erhöhung auf Grund der Anpassung mit dem Anpassungsfaktor niedriger als die Erhöhung der Verbraucherpreise nach § 156a Abs. 2, so ist die Erhöhung der Richtsätze auf Grund der Erhöhung der Verbraucherpreise nach § 156a Abs. 2 vorzunehmen.
+  - aa) bis zur Vollendung des 24. Lebensjahres 408,36 € (Anm. 3),
+falls beide Elternteile verstorben sind 613,16 € (Anm. 4),
+  - bb) nach Vollendung des 24. Lebensjahres 725,67 € (Anm. 5),
+falls beide Elternteile verstorben sind 1 110,26 € (Anm. 2).
+Der Richtsatz nach lit. a erhöht sich um 171,31 € (Anm. 6) für jedes Kind (§ 128), dessen Nettoeinkommen den Richtsatz für einfach verwaiste Kinder bis zur Vollendung des 24. Lebensjahres nicht erreicht.
+(2) An die Stelle der Richtsätze und der Richtsatzerhöhung gemäß Abs. 1 treten ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2024, die unter Bedachtnahme auf § 51 mit dem Anpassungsfaktor (§ 47) vervielfachten Beträge. Ist die Erhöhung auf Grund der Anpassung mit dem Anpassungsfaktor niedriger als die Erhöhung der Verbraucherpreise nach § 156a Abs. 2, so ist die Erhöhung der Richtsätze auf Grund der Erhöhung der Verbraucherpreise nach § 156a Abs. 2 vorzunehmen.
 (3) Hat eine Person Anspruch auf mehrere Pensionen aus einer Pensionsversicherung nach diesem oder einem anderen Bundesgesetz, so ist der höchste der in Betracht kommenden Richtsätze anzuwenden. In diesem Fall gebührt die Ausgleichszulage zu der Pension, zu der vor Anfall der weiteren Pension Anspruch auf Ausgleichszulage bestanden hat, sonst zur höheren Pension.
 (4) Haben beide Ehegatten oder eingetragene PartnerInnen Anspruch auf eine Pension aus einer Pensionsversicherung nach diesem oder einem anderen Bundesgesetz und leben sie im gemeinsamen Haushalt, so besteht der Anspruch auf Ausgleichszulage bei der Pension, bei der er früher entstanden ist.
 (Anm.: Abs. 5 aufgehoben durch Z 68 BGBl. Nr. 412/1996)
-(__________________
-Anm. 1: gemäß BGBl. II Nr. 348/2019 für 2020: 1 472,00 €
-gemäß BGBl. II Nr. 348/2020 für 2021: 1 578,36 €
-gemäß BGBl. II Nr. 590/2021 für 2022: 1 625,71 €
-Anm. 1a: Art. 22 Z 6b der Novelle BGBl. I Nr. 103/2019 lautet: „In § 150 Abs. 1 lit. a sublit. aa wird der Ausdruck „1 398,97 €“ durch den Ausdruck „1 472,00 €“ ersetzt.“. Da die Beträge jährlich nur durch Kundmachung angepasst und nicht gesetzlich geändert wurden, konnte die Anweisung nicht durchgeführt werden.
-Anm. 1b: § 376 Z 3 idF BGBl. I Nr. 21/2020 lautet: „Der Richtsatz nach § 150 Abs. 1 lit. a sublit. aa in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019 ist abweichend von § 150 Abs. 2 für das Kalenderjahr 2020 (rückwirkend) mit dem Faktor 1,036 zu vervielfachen.“
-Anm. 2: für 2020: 966,65 €
-für 2021: 1 000,48 €
-für 2022: 1 030,49 €
-Anm. 3: für 2020: 355,54 €
-für 2021: 367,98 €
-für 2022: 379,02 €
-Anm. 4: für 2020: 533,85 €
-für 2021: 552,53 €
-für 2022: 569,11 €
-Anm. 5: für 2020: 631,80 €
-für 2021: 653,91 €
-für 2022: 673,53 €
-Anm. 6: für 2020: 149,15 €
-für 2021: 154,37 €
-für 2022: 159,00 €)
+(_________________
+Anm. 1: gemäß BGBl. II Nr. 407/2023 für 2024: 1 921,46 €
+gemäß BGBl. II Nr. 417/2024 für 2025: 2 009,85 €
+Anm. 2: für 2024: 1 217,96 €
+für 2025: 1 273,99 €
+Anm. 3: für 2024: 447,97 €
+für 2025: 468,58 €
+Anm. 4: für 2024: 672,64 €
+für 2025: 703,58 €
+Anm. 5: für 2024: 796,06 €
+für 2025: 832,68 €
+Anm. 6: für 2024: 187,93 €
+für 2025: 196,57 €)
 
 ## § 151
 <!-- {"label":"§ 151","id":"NOR40241510","since":"2021-12-31","amended_by":"BGBl. I Nr. 238/2021"} -->
@@ -5452,7 +5443,7 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 (6) § 50 Abs. 1a ist so anzuwenden, dass die erstmalige Anpassung mindestens in jener Höhe gebührt, die sich aus der Vervielfachung mit dem Faktor 1,029 ergibt; auch Leistungen mit Stichtag im November und Dezember des der Anpassung vorangegangenen Kalenderjahres sind in diesem Ausmaß zu erhöhen.
 
 ## § 402
-<!-- {"label":"§ 402","id":"NOR40248164","since":"2022-11-01","amended_by":"BGBl. I Nr. 175/2022"} -->
+<!-- {"label":"§ 402","id":"NOR40252090","since":"2023-01-01","amended_by":"BGBl. I Nr. 36/2023"} -->
 
 **Direktzahlung für das Jahr 2023**
 § 402. (1) Personen, die im Jänner 2023 Anspruch auf eine oder mehrere Pensionen und ihren gewöhnlichen Aufenthalt im Inland haben, gebührt eine Direktzahlung für das Jahr 2023. Die Direktzahlung beläuft sich bei Zutreffen der in der linken Spalte genannten monatlichen Höhe des Gesamtpensionseinkommens auf den in der rechten Spalte genannten Prozentsatz (Betrag):
