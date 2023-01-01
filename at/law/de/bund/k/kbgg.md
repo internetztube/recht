@@ -33,7 +33,7 @@ Der Bezug von pauschalem Kinderbetreuungsgeld als Konto schließt einen Bezug vo
 § 2. (1) Anspruch auf Kinderbetreuungsgeld hat ein Elternteil (Adoptivelternteil, Pflegeelternteil) für sein Kind (Adoptivkind, Pflegekind) bzw. eine Krisenpflegeperson für ein Krisenpflegekind, sofern
 - 1. für dieses Kind Anspruch auf Familienbeihilfe nach dem Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376, besteht und Familienbeihilfe für dieses Kind tatsächlich bezogen wird,
 - 2. der Elternteil mit diesem Kind im gemeinsamen Haushalt lebt,
-- 3. der Gesamtbetrag der maßgeblichen Einkünfte (§ 8 Abs. 1) des Elternteiles im Kalenderjahr den absoluten Grenzbetrag von 16.200 € oder den höheren individuellen Grenzbetrag nach § 8b nicht übersteigt,
+- 3. der Gesamtbetrag der maßgeblichen Einkünfte (§ 8 Abs. 1) des Elternteiles im Kalenderjahr den absoluten Grenzbetrag von 18 000 € oder den höheren individuellen Grenzbetrag nach § 8b nicht übersteigt,
 - 4. der Elternteil und das Kind den Mittelpunkt der Lebensinteressen im Bundesgebiet haben und
 - 5. der Elternteil und das Kind sich nach §§ 8 und 9 des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, oder nach § 54 des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100/2005 idF BGBl. I Nr. 87/2012, rechtmäßig in Österreich aufhalten, es sei denn, es handelt sich
   - a) um österreichische Staatsbürger oder
@@ -46,9 +46,8 @@ Für nachgeborene Kinder wird das Kinderbetreuungsgeld rückwirkend gewährt. Gl
 (4) Bei Mehrlingsgeburten gebührt Kinderbetreuungsgeld gemäß § 3a nur, wenn die Anspruchsvoraussetzungen nach diesem Bundesgesetz für jedes Mehrlingskind erfüllt sind.
 (5) Auf den Anspruch auf Kinderbetreuungsgeld kann verzichtet werden, wodurch sich der Anspruchszeitraum (§ 8) um den Zeitraum des Verzichts verkürzt. Ein Verzicht ist nur für ganze Kalendermonate möglich. Zeitpunkt und Dauer müssen im Vorhinein bekanntgegeben werden. Der Verzicht kann widerrufen werden. Ein Widerruf ist nur für ganze Kalendermonate und maximal für 182 Tage rückwirkend möglich.
 (6) Ein gemeinsamer Haushalt im Sinne dieses Gesetzes liegt nur dann vor, wenn der Elternteil und das Kind in einer dauerhaften (mindestens 91 Tage durchgehend) Wohn- und Wirtschaftsgemeinschaft an derselben Wohnadresse leben und beide an dieser Adresse auch hauptwohnsitzlich gemeldet sind. Eine höchstens bis zu 10 Tage verspätet (§ 3 Abs. 1 MeldeG) erfolgte Hauptwohnsitzmeldung des Kindes an dieser Wohnadresse schadet nicht. Der gemeinsame Haushalt gilt bei mehr als 91-tägiger tatsächlicher oder voraussichtlicher Dauer einer Abwesenheit des Elternteiles oder des Kindes als aufgelöst. Bei einem 91 Tage übersteigenden Krankenhausaufenthalt des Kindes wird bei persönlicher Pflege und Betreuung des Kindes durch diesen Elternteil im Mindestausmaß von durchschnittlich vier Stunden täglich ausnahmsweise der gemeinsame Haushalt des Kindes mit diesem Elternteil im Sinne dieses Absatzes angenommen. Eine Krisenpflegeperson hat unabhängig davon, dass nie eine dauerhafte Wohn- und Wirtschaftsgemeinschaft mit dem Krisenpflegekind vorliegt, Anspruch auf Kinderbetreuungsgeld für dieses Krisenpflegekind, sofern sie es mindestens 91 Tage durchgehend in einer Wohn- und Wirtschaftsgemeinschaft betreut.
-(Anm.: Abs. 7 aufgehoben durch Art. 5, Z 2, BGBl. I Nr. 174/2022)
-(8) Bei getrennt lebenden Eltern muss der antragstellende Elternteil, der mit dem Kind im gemeinsamen Haushalt lebt, obsorgeberechtigt sein und die Anspruchsvoraussetzung nach Abs. 1 Z 1 in eigener Person erfüllen.
-(9) Als Tage im Sinne dieses Bundesgesetzes sind Kalendertage zu verstehen.
+(7) Bei getrennt lebenden Eltern muss der antragstellende Elternteil, der mit dem Kind im gemeinsamen Haushalt lebt, obsorgeberechtigt sein und die Anspruchsvoraussetzung nach Abs. 1 Z 1 in eigener Person erfüllen.
+(8) Als Tage im Sinne dieses Bundesgesetzes sind Kalendertage zu verstehen.
 
 ## § 2a
 <!-- {"label":"§ 2a","id":"NOR40213399","since":"2018-07-01","amended_by":"BGBl. I Nr. 24/2019"} -->
