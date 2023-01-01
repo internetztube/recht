@@ -30,15 +30,6 @@ language_status: "official"
 - 2. Angaben zu Einzelwertpapieren gemäß der Anlage 2 und
 - 3. Angaben zu durchgerechneten Anteilscheinen von Investmentfonds gemäß § 30 Abs. 2 Z 5 oder Alternativen Investmentfonds gemäß § 30 Abs. 2 Z 5a BMSVG gemäß der Anlage 3.
 
-## § 3
-<!-- {"label":"§ 3","id":"NOR40118307","since":"2010-05-26"} -->
-
-**Zukunftsvorsorgegeschäft**
-§ 3. Sofern eine Betriebliche Vorsorgekasse das Zukunftsvorsorgegeschäft im Sinne von § 108h Abs. 2 EStG betreibt, haben die Quartalsausweise zusätzlich zu enthalten:
-- 1. Angaben betreffend Eigenmittel gemäß § 108h Abs. 2 EStG in Verbindung mit § 20 BMSVG gemäß der Gliederung in der Anlage 4.
-- 2. Angaben im Sinne des § 30 BMSVG betreffend die Vermögensaufstellung der für das Zukunftsvorsorgegeschäft gebildeten Veranlagungsgemeinschaften gemäß der Gliederung in den Anlagen 5 und 6.
-- 3. Angaben im Sinne des § 31 Abs. 1 Z 3a BMSVG gemäß der Gliederung in der Anlage 8.
-
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40231717","since":"2022-01-01","amended_by":"BGBl. II Nr. 102/2021"} -->
 
@@ -94,38 +85,3 @@ language_status: "official"
 **Betriebliches Vorsorgekassengeschäft – Angaben zu durchgerechneten Anteilscheinen von Investmentfonds gemäß § 30 Abs. 2 Z 5 oder Alternativen Investmentfonds gemäß § 30 Abs. 2 Z 5a BMSVG**
 **gemäß § 2 Z 3 BVQA-V**
 (Anm.: Anlage 3 als PDF dokumentiert)
-
-## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40158860","since":"2013-12-13"} -->
-
-**Anlage 4**
-**Quartalsweise Angaben von Betrieblichen Vorsorgekassen betreffend Eigenmittel beim Zukunftsvorsorgegeschäft (§ 108h Abs. 2 EStG 1988, Teil 2 der Verordnung (EU) Nr. 575/2013, § 20 BMSVG)**
-(Anm.: Anlage 4 als PDF dokumentiert)
-
-## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40158861","since":"2013-12-13"} -->
-
-**Anlage 5**
-**Quartalsweise Angaben von Betrieblichen Vorsorgekassen betreffend die Vermögensaufstellung jeder Veranlagungsgemeinschaft (§ 30 BMSVG) für das Zukunftsvorsorgegeschäft (§ 108h Abs. 2 EStG 1988) – Gesamtdarstellung**
-(Anm.: Anlage 5 als PDF dokumentiert)
-
-## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40158862","since":"2013-12-13"} -->
-
-**Anlage 6**
-**Quartalsweise Angaben von Betrieblichen Vorsorgekassen betreffend die Vermögensaufstellung jeder Veranlagungsgemeinschaft (§ 30 Abs. 3 BMSVG) für das Zukunftsvorsorgegeschäft (§ 108h Abs. 2 EStG 1988) – Einzelpositionen**
-(Anm.: Anlage 6 ils PDF dokumentiert)
-
-## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR40158863","since":"2013-12-13"} -->
-
-**Anlage 7**
-**Quartalsweise Angaben von Betrieblichen Vorsorgekassen betreffend die gemäß § 31 Abs. 1 Z 3a BMSVG bewerteten Wertpapiere für das Betriebliche Vorsorgekassengeschäft**
-(Anm.: Anlage 7 als PDF dokumentiert)
-
-## Anl. 8
-<!-- {"label":"Anl. 8","id":"NOR40131365","since":"2011-08-18"} -->
-
-**Anlge 8**
-**Quartalsweise Angaben von Betrieblichen Vorsorgekassen betreffend die gemäß § 31 Abs. 1 Z 3a BMSVG bewerteten Wertpapiere für das Zukunftsvorsorgegeschäft (§108h Abs. 2 EStG 1988)**
-(Anm.: Anlage 8 als PDF dokumentiert)
