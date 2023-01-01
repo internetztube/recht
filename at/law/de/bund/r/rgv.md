@@ -49,6 +49,13 @@ erwächst.
 - 3. die eingetragene Partnerin der Beamtin oder der eingetragene Partner des Beamten nach dem Bundesgesetz über die eingetragene Partnerschaft (Eingetragene Partnerschaft-Gesetz – EPG), BGBl. I Nr. 135/2009,
 wenn sie dem Haushalt der Beamtin oder des Beamten angehören.
 
+## § 2a
+<!-- {"label":"§ 2a","id":"NOR40249293","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
+
+**Subsidiarität und Ökologisierung**
+§ 2a. (1) Ein Dienstauftrag oder eine Dienstinstruktion für die Durchführung einer Dienstreise oder Dienstverrichtung im Dienstort darf nur dann erteilt werden, wenn die Reisebewegung notwendig ist oder der Zweck der Dienstverrichtung nicht auf andere Weise, insbesondere im Wege elektronischer Kommunikation, erreicht werden kann.
+(2) Bei der Gestaltung notwendiger Dienstreisen oder Dienstverrichtungen im Dienstort ist auf ökologische Aspekte und das Ziel nachhaltiger Mobilität Bedacht zu nehmen.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40125128","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
@@ -77,23 +84,25 @@ sie umfassen die zusätzlichen Kosten, die über die üblichen, mit der Durchfü
 - 2. mehr als fünf Kilometer, so gebührt gegen Nachweis der Ersatz der Kosten für die Benützung eines Taxis.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12103937","since":"1989-05-01","amended_by":"BGBl. Nr. 244/1989"} -->
+<!-- {"label":"§ 6","id":"NOR40249289","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
-§ 6. (1) Massenbeförderungsmittel im Sinne dieser Verordnung ist jedes Beförderungsmittel, das der Vermittlung des Verkehrs zwischen bestimmten Orten (Ortsteilen) dient und dessen Inanspruchnahme mehreren Personen gleichzeitig, jedoch unabhängig voneinander gegen Entrichtung eines allgemein festgesetzten Fahrpreises offen steht. Zuschlagspflichtige Züge dürfen für Entfernungen bis zu 50 Bahnkilometern nur mit Bewilligung der Dienststelle benützt werden. Schlafwagenplätze dürfen nur in Ausnahmefällen, Luxuszüge und Flugzeuge in der Regel nur bei Dienstreisen in das Ausland bei zwingender Notwendigkeit benützt werden; in allen diesen Fällen ist überdies die Bewilligung durch den zuständigen Bundesminister erforderlich.
+§ 6. (1) Massenbeförderungsmittel im Sinne dieser Verordnung ist jedes Beförderungsmittel, das der Vermittlung des Verkehrs zwischen bestimmten Orten (Ortsteilen) dient und dessen Inanspruchnahme mehreren Personen gleichzeitig, jedoch unabhängig voneinander gegen Entrichtung eines allgemein festgesetzten Fahrpreises offen steht. Zuschlagspflichtige Züge dürfen für Entfernungen bis zu 50 Bahnkilometern nur mit Bewilligung der Dienststelle benützt werden. Luxuszüge und Flugzeuge dürfen in der Regel nur bei Dienstreisen in das Ausland bei zwingender Notwendigkeit benützt werden; in allen diesen Fällen ist überdies die Bewilligung durch den zuständigen Bundesminister erforderlich.
 (2) Massenbeförderungsmittel sind ohne Fahrtunterbrechung zu benützen. Wenn es die Wichtigkeit und Dringlichkeit der Dienstreise verlangt, ist der Beamte verpflichtet, auch die in der Nachtzeit (22 Uhr bis 6 Uhr) verkehrenden Massenbeförderungsmittel zu benützen.
 (3) Führen außer der Eisenbahn noch andere Massenbeförderungsmittel zu demselben Ziel, so dürfen sich bei ihrer Benützung die gesamten Reisegebühren nicht höher stellen als bei Benützung der Eisenbahn.
 (4) Der Fahrpreis wird nach den jeweils geltenden Tarifen vergütet. Von bestehenden allgemeinen Tarifermäßigungen ist Gebrauch zu machen. Für Strecken, auf denen der Beamte, aus welchem Titel immer, zur freien Fahrt mit dem benützten Massenbeförderungsmittel berechtigt ist, gebührt keine Vergütung.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40185812","since":"2016-07-31","amended_by":"BGBl. I Nr. 64/2016"} -->
+<!-- {"label":"§ 7","id":"NOR40249290","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 § 7. (1) Die Beamtin oder der Beamte hat bei Eisenbahnfahrten Anspruch auf Ersatz der Kosten für
 - 1. die Benützung der zweiten Wagenklasse,
 - 2. die Benützung allenfalls zuschlagspflichtiger Züge gegen Nachweis und
 - 3. eine Platzreservierung gegen Nachweis.
-(2) Der Beamtin oder dem Beamten gebührt gegen Nachweis der Ersatz der Kosten für die erste Wagenklasse nur dann, wenn die vorgesetzte Dienststelle bestätigt, dass die Benützung der ersten Wagenklasse im Dienstinteresse liegt.
+(2) Der Beamtin oder dem Beamten gebührt gegen Nachweis der Ersatz der Kosten für die erste Wagenklasse, wenn die Reisedauer mit der Eisenbahn mehr als drei Stunden beträgt. Liegt die Reisedauer darunter, gebührt der Ersatz nur dann, wenn die vorgesetzte Dienststelle bestätigt, dass die Benützung der ersten Wagenklasse im dienstlichen Interesse liegt.
+(2a) Bei Eisenbahnfahrten mit Nachtzügen gebührt gegen Nachweis der Ersatz der Kosten für die Benützung eines Einzelabteils, wenn die vorgesetzte Dienststelle bestätigt, dass die Benützung des Einzelabteils im dienstlichen Interesse liegt.
 (3) Der Beamtin oder dem Beamten sind für Eisenbahnfahrten entweder die entsprechenden Fahrausweise oder, wenn dies zweckmäßiger und die Vollziehbarkeit sichergestellt ist, sonstige Tarifermäßigungen zur Verfügung zu stellen.
 (4) Auf Verlangen der Beamtin oder des Beamten ist anstelle der nachzuweisenden Auslagen für die Beförderung mit einem oder mehreren Massenbeförderungsmitteln ein Beförderungszuschuss auszuzahlen. Dieser beträgt je Wegstrecke für die ersten 50 Kilometer 0,20 Euro je Kilometer, für die weiteren 250 Kilometer 0,10 Euro je Kilometer und für jeden weiteren Kilometer 0,05 Euro. Insgesamt darf der Beförderungszuschuss 52,00 Euro nicht übersteigen. Bei Weglängen bis acht Kilometer beträgt der Beförderungszuschuss 1,64 Euro je Wegstrecke. Für die Ermittlung der Weglänge ist die kürzeste Wegstrecke maßgebend. Der Ersatz der Kosten für die Benützung der Massenbeförderungsmittel ist damit abgegolten. Allfällige Ansprüche auf Ersatz von Beförderungskosten für Reise- oder Dienstgepäck werden davon nicht berührt.
+(5) Die Beträge nach Abs. 4 erhöhen sich für die ersten 50 Kilometer auf 0,30 Euro je Kilometer, für die weiteren 250 Kilometer auf 0,15 Euro je Kilometer und für jeden weiteren Kilometer auf 0,08 Euro, wenn die Beamtin oder der Beamte glaubhaft macht, dass für die Reisebewegung Massenbeförderungsmittel im Sinne des § 6 Abs. 1 benutzt wurden. Insgesamt darf der erhöhte Beförderungszuschuss 79,70 Euro nicht übersteigen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40125132","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
@@ -106,17 +115,23 @@ sie umfassen die zusätzlichen Kosten, die über die üblichen, mit der Durchfü
 § 9. Bei Benützung eines Flugzeuges wird der Flugpreis für das zur Benützung vorgeschriebene Flugzeug vergütet.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40125133","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 10","id":"NOR40249291","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
-§ 10. (1) Die Benützung von Beförderungsmitteln, die nicht Massenbeförderungsmittel im Sinne des § 6 Abs. 1 sind, ist zulässig, wenn nur durch die Benützung dieses Beförderungsmittels der Ort der Dienstverrichtung zeitgerecht erreicht und so der Zweck der Dienstverrichtung erfüllt werden kann. Hiebei gebührt dem Beamten, soweit nicht in den folgenden Absätzen etwas anderes bestimmt ist, der Ersatz der tatsächlich aufgelaufenen Kosten. Reisen in einem solchen Falle mehrere Beamte gemeinsam, so haben sie das Beförderungsmittel nach Maßgabe der vorhandenen Sitzplätze gemeinsam zu benützen.
-(2) Der Beamte erhält für die Benützung eines eigenen Kraftfahrzeuges eine besondere Entschädigung an Stelle der sonst in Betracht kommenden Reisekostenvergütung nur dann, wenn die vorgesetzte Dienststelle bestätigt, daß die Benützung des eigenen Kraftfahrzeuges im Dienstesinteresse liegt. Sind die Voraussetzungen des ersten Satzes nicht gegeben, so steht dem Beamten der Reisekostenersatz in der aus § 7 sich ergebenden Höhe oder der Ersatz des Fahrpreises eines sonstigen Massenbeförderungsmittels zu.
+§ 10. (1) Die Benützung von Beförderungsmitteln, die nicht Massenbeförderungsmittel im Sinne des § 6 Abs. 1 sind, ist zulässig, wenn die Benützung dieses Beförderungsmittels im dienstlichen Interesse liegt. Hiebei gebührt dem Beamten, soweit nicht in den folgenden Absätzen etwas anderes bestimmt ist, der Ersatz der tatsächlich aufgelaufenen Kosten. Reisen in einem solchen Falle mehrere Beamte gemeinsam, so haben sie das Beförderungsmittel nach Maßgabe der vorhandenen Sitzplätze gemeinsam zu benützen.
+(2) Der Beamte erhält für die Benützung eines eigenen Kraftfahrzeuges eine besondere Entschädigung an Stelle der sonst in Betracht kommenden Reisekostenvergütung nur dann, wenn die vorgesetzte Dienststelle bestätigt, daß die Benützung des eigenen Kraftfahrzeuges im dienstlichen Interesse liegt. Sind die Voraussetzungen des ersten Satzes nicht gegeben, so steht dem Beamten der Reisekostenersatz in der aus § 7 sich ergebenden Höhe oder der Ersatz des Fahrpreises eines sonstigen Massenbeförderungsmittels zu.
+(2a) Ein dienstliches Interesse im Sinne des Abs. 1 und 2 liegt vor, wenn
+- 1. durch die Benützung von Massenbeförderungsmitteln im Sinne des § 6 Abs. 1
+  - a) der Zweck der Dienstverrichtung nicht oder nicht vollständig oder
+  - b) der Ort der Dienstverrichtung nicht zeitgerecht
+erreicht werden kann und ein Dienstkraftfahrzeug nicht zur Verfügung steht oder
+- 2. der Beamtin oder dem Beamten die Benützung von Massenbeförderungsmitteln im Sinne des § 6 Abs. 1 nicht zumutbar ist.
 (3) Die besondere Entschädigung gemäß Abs. 2 beträgt:
 - 1. für Motorfahrräder und Motorräder je Fahrkilometer 0,24 €
 - 2. für Personen- und Kombinationskraftwagen je Fahrkilometer 0,42 €
 (4) Für jede Person, deren Mitbeförderung in einem Personen- oder Kombinationskraftwagen dienstlich notwendig ist, gebührt ein Zuschlag von 0,05 € je Fahrkilometer.
 (5) Bei Benützung eines eigenen Fahrrades gelten die Bestimmungen über das Kilometergeld (§ 11).
 (6) Bei Benützung eines dem Beamten unentgeltlich zur Verfügung gestellten Kraftfahrzeuges gebührt keine Reisekostenvergütung.
-(7) (Anm.: aufgehoben durch BGBl. I Nr. 111/2010)
+(Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 111/2010)
 (8) Patrouillengänge und Dienstgänge der Beamten des Exekutivdienstes und der Wache- und sonstigen Aufsichts- und Schutzorgane sowie Zustellgänge aller Art begründen keinen Anspruch auf eine Entschädigung nach Abs. 2 bis 7.
 
 ## § 11
