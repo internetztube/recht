@@ -53,7 +53,7 @@ language_status: "official"
 - 18. Personen, die ihren Wohnsitz im Inland haben und
   - a) eine Pension nach dem Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, beziehen oder
   - b) Übergangsgeld nach § 306 ASVG beziehen, ohne dass die Pension nach § 86 Abs. 3 Z 2 letzter Satz ASVG angefallen ist, und die auch nicht nach § 4 Abs. 1 Z 8 ASVG versichert sind,
-wenn sie auf Grund ihrer letzten Beschäftigung vor dem Anfall der Pension oder vor dem Tag, ab dem das Übergangsgeld gebührt, nach Z 17, 19, 21, 22 oder 23 in der Krankenversicherung pflichtversichert waren;
+wenn sie auf Grund ihrer letzten Beschäftigung vor dem Anfall der Pension oder vor dem Tag, ab dem das Übergangsgeld gebührt, nach Z 17, 19, 21, 22, 23 oder 39 in der Krankenversicherung pflichtversichert waren;
 - 19. Wissenschaftliche (Künstlerische) MitarbeiterInnen (in Ausbildung) nach § 6 des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste, BGBl. Nr. 463/1974;
 - 20. BezieherInnen von Kinderbetreuungsgeld nach dem Kinderbetreuungsgeldgesetz (KBGG), BGBl. I Nr. 103/2001, wenn nach § 28 KBGG die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau zuständig ist;
 - 21. ArbeitnehmerInnen der Universitäten nach dem Universitätsgesetz 2002, BGBl. I Nr. 120/2002;
@@ -76,11 +76,11 @@ wenn sie auf Grund ihrer letzten Beschäftigung vor dem Anfall der Pension oder 
 - 35. die am 31. Dezember 2003 bei den Österreichischen Bundesbahnen beschäftigten Sondervertragsangestellten, die im Erkrankungsfall Anspruch auf Weiterzahlung ihrer Dienstbezüge durch mindestens sechs Monate haben und denen aus ihrem Dienstverhältnis die Anwartschaft auf eine Pensionsleistung zusteht, auch wenn ihre Dienstverhältnisse nach dem 31. Dezember 2003 infolge eines (auch mehrmaligen) Betriebsüberganges auf ein anderes Unternehmen übergehen oder solange sie bei einem der in Art. I des Bundesbahnstrukturgesetzes 2003 genannten Unternehmen, einer Rechtsnachfolgerin eines dieser Unternehmen oder einem Unternehmen, das durch Maßnahmen der Umgründung im Rahmen des bestehenden Gesellschaftsrechts aus einer der Gesellschaften hervorgegangen ist, beschäftigt sind;
 - 36. Personen, die am 31. Dezember 2003 einen außerordentlichen Versorgungsgenuss von den Österreichischen Bundesbahnen bezogen haben, solange sie von den Österreichischen Bundesbahnen, einem der in Art. I des Bundesbahnstrukturgesetzes 2003 genannten Unternehmen, einer Rechtsnachfolgerin eines dieser Unternehmen oder einem Unternehmen, das durch Maßnahmen der Umgründung im Rahmen des bestehenden Gesellschaftsrechts aus einer der Gesellschaften hervorgegangen ist, einen außerordentlichen Versorgungsgenuss beziehen;
 - 37. die Bediensteten der WIENER LINIEN GmbH Co KG sowie die dieser Gesellschaft zur Dienstleistung zugewiesenen, in einem bis 31. Dezember 2000 durch Vertrag begründeten Dienstverhältnis zur Gemeinde Wien stehenden Beschäftigten;
-- 38. die in einem Lehrverhältnis stehenden Personen (Lehrlinge), sofern sie als Dienstnehmer der Pflichtversicherung nach diesem Bundesgesetz unterliegen würden.
-(Anm.: Z 39 tritt mit 1.1.2023 in Kraft)
+- 38. die in einem Lehrverhältnis stehenden Personen (Lehrlinge), sofern sie als Dienstnehmer der Pflichtversicherung nach diesem Bundesgesetz unterliegen würden;
+- 39. die Arbeitnehmer/innen nach dem GeoSphere Austria-Gesetz (GSAG), BGBl. I Nr. 60/2022;
 - 40. Personen, die Sonderwochengeld nach § 163 ASVG beziehen, wenn nach § 163 Abs. 4 ASVG die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau zuständig ist.
 (2) Die Unfallversicherung erstreckt sich bei Personen
-- 1. nach Abs. 1 Z 1 bis 5, 17, 22, 25 bis 28, 31 bis 33, 34 lit. a und b, 35 und 37 auf ihr Dienstverhältnis zu den dort bezeichneten Dienstgebern,
+- 1. nach Abs. 1 Z 1 bis 5, 17, 22, 25 bis 28, 31 bis 33, 34 lit. a und b, 35, 37 und 39 auf ihr Dienstverhältnis zu den dort bezeichneten Dienstgebern,
 - 2. nach Abs. 1 Z 6, 8 bis 11, 13, 15, 19 und 23 auf die Tätigkeiten, die sie auf Grund der dort bezeichneten Funktionen ausüben,
 - 3. nach Abs. 1 Z 14 lit. a auf ihre Dienstleistung bei dem dort bezeichneten Betrieb und
 - 4. nach Abs. 1 Z 21 auf ihr Arbeitsverhältnis zur Universität;
@@ -119,7 +119,7 @@ Kranken- und Unfallfürsorge der Tiroler Gemeindebeamten,
 Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 (Anm.: Z 3 aufgehoben durch BGBl. Nr. 414/1996)
 - 4. die Versicherungsvertreter/innen, Senior/inn/envertreter/innen und Behindertenvertreter/innen in den Verwaltungskörpern der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau;
-- 5. die in § 1 Abs. 1 Z 1 bis 5, 8 bis 11, 14 lit. a, 16, 17, 21, 22, 25 bis 28, 31 bis 33, 34 lit. a und b, 35 und 37 bezeichneten Personen, wenn ihre Beitragsgrundlage oder die Summe ihrer Beitragsgrundlagen nach § 19 den im § 5 Abs. 2 ASVG genannten Betrag nicht übersteigen würden;
+- 5. die in § 1 Abs. 1 Z 1 bis 5, 8 bis 11, 14 lit. a, 16, 17, 21, 22, 25 bis 28, 31 bis 33, 34 lit. a und b, 35, 37 und 39 bezeichneten Personen, wenn ihre Beitragsgrundlage oder die Summe ihrer Beitragsgrundlagen nach § 19 den im § 5 Abs. 2 ASVG genannten Betrag nicht übersteigen würden;
 - 6. die ehrenamtlich tätigen Bewährungshelfer/innen im Sinne des Bewährungshilfegesetzes sowie die ehrenamtlich tätigen gerichtlichen Erwachsenenvertreter/innen im Sinne des Erwachsenenschutzvereinsgesetz;
 - 7. die Mitglieder der Vollzugskommissionen nach § 18 des Strafvollzugsgesetzes;
 - 8. die im § 1 Abs. 1 bezeichneten Personen, die Zivildienst im Sinne des Zivildienstgesetzes 1986, BGBl. Nr. 679, leisten.
@@ -157,6 +157,7 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 - 6. bei den im § 1 Abs. 1 Z 20 genannten Pflichtversicherten mit dem Tag, ab dem das Kinderbetreuungsgeld gebührt oder nur deshalb nicht gebührt, weil der Anspruch nach § 6 Abs. 1 Z 1 KBGG ruht;
 - 7. bei den im § 1 Abs. 1 Z 24 genannten Pflichtversicherten mit dem Tag, ab dem der Familienzeitbonus gebührt;
 - 8. bei den in § 1 Abs. 1 Z 38 genannten Versicherten mit dem Tag des Beginnes des Lehrverhältnisses;
+- 8a. bei den in § 1 Abs. 1 Z 39 genannten Versicherten mit dem Tag der Begründung des Arbeitsverhältnisses;
 - 9. bei den in § 1 Abs. 6 genannten Versicherten mit dem Tag des Beginnes der Beschäftigung bzw. im Fall der Erlassung eines Bescheides nach § 410 Abs. 1 Z 8 ASVG mit dem Tag der Erlassung dieses Bescheides;
 - 10. bei den im § 1 Abs. 1 Z 40 genannten Pflichtversicherten mit dem Tag, ab dem das Sonderwochengeld gebührt.
 (2) Die Aufnahme in ein öffentlich-rechtliches Dienstverhältnis im Anschluß an eine Pflichtversicherung nach dem Allgemeinen Sozialversicherungsgesetz wird hinsichtlich der Kranken- und Unfallversicherung mit dem Tag des Dienstantrittes wirksam.
@@ -167,7 +168,7 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 
 **Ende der Versicherung**
 § 6. (1) Die Versicherung endet
-- 1. bei den in § 1 Abs. 1 Z 1 bis 5, 17, 22, 25 bis 28, 31 bis 33, 34 lit. a und b, 35 und 37 genannten Versicherten mit dem Tag der Beendigung des die Versicherung begründenden Dienstverhältnisses, bei den in § 1 Abs. 1 Z. 14 lit. a genannten Versicherten mit dem Tag der Beendigung der die Versicherung begründenden Dienstleistung, bei den in § 1 Abs. 1 Z 21 genannten Versicherten mit dem Tag der Beendigung des die Versicherung begründenden Arbeitsverhältnisses;
+- 1. bei den in § 1 Abs. 1 Z 1 bis 5, 17, 22, 25 bis 28, 31 bis 33, 34 lit. a und b, 35, 37 und 39 genannten Versicherten mit dem Tag der Beendigung des die Versicherung begründenden Dienstverhältnisses, bei den in § 1 Abs. 1 Z. 14 lit. a genannten Versicherten mit dem Tag der Beendigung der die Versicherung begründenden Dienstleistung, bei den in § 1 Abs. 1 Z 21 genannten Versicherten mit dem Tag der Beendigung des die Versicherung begründenden Arbeitsverhältnisses;
 - 2. bei den in § 1 Abs. 1 Z 7, 12, 14 lit. b, 18, 29, 30, 34 lit. c und 36 genannten Versicherten mit dem Ablauf des Kalendermonates, für den letztmalig die dort bezeichneten Pensionsleistungen ausgezahlt werden bzw. das Übergangsgeld bzw. das Rehabilitationsgeld ausgezahlt wird;
 - 3. bei den in § 1 Abs. 1 Z 6, 8 bis 11, 13, 15, 16, 19 und 23 genannten Versicherten, sofern im Abs. 3 nichts anderes bestimmt wird, mit dem Ende der die Versicherung begründenden Tätigkeit;
 - 4. bei den nach § 4 durch Verordnung einbezogenen Versicherten mit dem Tag der Beendigung des Dienstverhältnisses beziehungsweise mit dem Ablauf des Kalendermonates, für den letztmalig der Ruhe(Versorgungs)bezug ausgezahlt wird;
@@ -1321,9 +1322,9 @@ notwendig sind und sich nicht aus der Benützung öffentlicher Verkehrsmittel in
 <!-- {"label":"§ 84","id":"NOR40262637","since":"2023-01-01","amended_by":"BGBl. I Nr. 64/2024"} -->
 
 **3. Unterabschnitt**
-**Sonderbestimmungen über das Leistungsrecht der Versicherten nach § 1 Abs. 1 Z 17 bis 33, 37 und 38 sowie Abs. 6(Anm. 1) sowie der Selbstversicherten nach § 7a Abs. 2 Z 1 mit Ausnahme der in § 1 Abs. 1 Z 5 genannten Personen**
+**Sonderbestimmungen über das Leistungsrecht der Versicherten nach § 1 Abs. 1 Z 17 bis 33 und 37 bis 39 sowie Abs. 6 (Anm. 1) sowie der Selbstversicherten nach § 7a Abs. 2 Z 1 mit Ausnahme der in § 1 Abs. 1 Z 5 genannten Personen**
 **Anwendung von Bestimmungen des Abschnittes VI des Ersten Teiles und des Zweiten Teiles des Allgemeinen Sozialversicherungsgesetzes**
-§ 84. (1) Unbeschadet der Geltung der Bestimmungen des Zweiten Teiles für die gemäß § 1 Abs. 1 Z 17 bis 19, 21 bis 33, 37 und 38 sowie Abs. 6 Versicherten sind für diesen Personenkreis folgende Bestimmungen des Allgemeinen Sozialversicherungsgesetzes anzuwenden:
+§ 84. (1) Unbeschadet der Geltung der Bestimmungen des Zweiten Teiles für die gemäß § 1 Abs. 1 Z 17 bis 19, 21 bis 33 und 37 bis 39 sowie Abs. 6 Versicherten sind für diesen Personenkreis folgende Bestimmungen des Allgemeinen Sozialversicherungsgesetzes anzuwenden:
 Verwirkung des Leistungsanspruches gemäß § 88,
 Zusammentreffen eines Pensionsanspruches aus eigener Pensionsversicherung mit einem Anspruch auf Krankengeld gemäß § 90,
 Berücksichtigung von Erwerbseinkommen bei Leistungen gemäß § 91,
