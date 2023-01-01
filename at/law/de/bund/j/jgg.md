@@ -234,7 +234,7 @@ nicht geboten erscheint, um den Beschuldigten von der Begehung strafbarer Handlu
 (3) Gerichte haben ab der ersten Amtshandlung zu prüfen, ob die Informationen nach Abs. 1 tatsächlich erteilt wurden und gegebenenfalls Ergänzungen vorzunehmen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40177403","since":"2016-01-01","amended_by":"BGBl. I Nr. 154/2015"} -->
+<!-- {"label":"§ 33","id":"NOR40250212","since":"2023-01-01","amended_by":"BGBl. I Nr. 223/2022"} -->
 
 **Verständigungen**
 § 33. (1) Die Staatsanwaltschaft hat den Kinder- und Jugendhilfeträger und das Pflegschaftsgericht von der Einleitung eines Strafverfahrens gegen einen Jugendlichen zu verständigen.
@@ -247,7 +247,7 @@ nicht geboten erscheint, um den Beschuldigten von der Begehung strafbarer Handlu
 - 3. daß der Beschuldigte verurteilt worden ist und entweder
   - a) die Verurteilung nicht der beschränkten Auskunft aus dem Strafregister unterliegt oder
   - b) der Verurteilte Angehöriger eines Wachkörpers des Bundes oder Vertragsbediensteter des Bundes ist, der zur Aufnahme in einen solchen Wachkörper ausgebildet wird.
-(6) Die §§ 407, 503 Abs. 1 und 4 StPO, die §§ 3 bis 5 des Strafregistergesetzes 1968, § 24 des Suchtmittelgesetzes (SMG) und Art. IV des Verkehrsrecht-Anpassungsgesetzes 1971 bleiben unberührt.
+(6) Die §§ 407, 503 Abs. 1 und 4 StPO, die §§ 3 bis 5 des Strafregistergesetzes 1968, Art. III Abs. 4 des Einführungsgesetzes zu den Verwaltungsverfahrensgesetzen 2008 (EGVG), BGBl. I Nr. 87/2008, und Art. IV des Verkehrsrecht-Anpassungsgesetzes 1971 bleiben unberührt.
 
 ## § 34
 <!-- {"label":"§ 34","id":"NOR40093029","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
@@ -393,11 +393,12 @@ kann die Strafsache gegen den Erwachsenen abgesondert geführt werden.
 (2) Der Bundesminister für Justiz kann mit gemeinnützigen therapeutischen Einrichtungen oder Vereinigungen über die Höhe der nach Abs. 1 vom Bund zu übernehmenden Kosten Verträge nach bürgerlichem Recht abschließen. Die Vereinbarung von verbindlichen Pauschalbeträgen ist zulässig. Der Bundesminister für Justiz kann die Grundsätze der Pauschalierung mit Verordnung festlegen. Dabei ist insbesondere das Betreuungsangebot der Einrichtung oder Vereinigung zu berücksichtigen.
 
 ## § 46a
-<!-- {"label":"§ 46a","id":"NOR40177410","since":"2016-01-01","amended_by":"BGBl. I Nr. 154/2015"} -->
+<!-- {"label":"§ 46a","id":"NOR40250213","since":"2023-01-01","amended_by":"BGBl. I Nr. 223/2022"} -->
 
 **Verfahrensbestimmungen für Strafsachen junger Erwachsener**
 § 46a. (1) Das Strafverfahren wegen einer vor Vollendung des 21. Lebensjahres begangenen Tat obliegt dem die Gerichtsbarkeit in Jugendstrafsachen ausübenden Gericht. Die §§ 28 und 30 sind anzuwenden.
-(2) Die §§ 31, 32, 35 Abs. 1 zweiter Satz und 1b, 35a, 36, 37, 40, 42, 43 Abs. 1, 45, 46, § 48 Z 1 und 4, 49 sowie 50 gelten in allen Fällen, in denen die Tat vor Vollendung des einundzwanzigsten Lebensjahres begangen wurde beziehungsweise der Beschuldigte im Zeitpunkt der Verfahrenshandlung das einundzwanzigste Lebensjahr noch nicht vollendet hat, entsprechend.
+(2) Die §§ 31, 32, 35 Abs. 1 zweiter Satz und 1b, 35a, 36, 37 Abs. 2 und 3, 40, 42, 43 Abs. 1, 45, 46, § 48 Z 1 und 4, 49 sowie 50 gelten in allen Fällen, in denen die Tat vor Vollendung des einundzwanzigsten Lebensjahres begangen wurde beziehungsweise der Beschuldigte im Zeitpunkt der Verfahrenshandlung das einundzwanzigste Lebensjahr noch nicht vollendet hat, entsprechend.
+(3) Der Vernehmung eines jungen Erwachsenen (§§ 164 und 165 StPO) ist, soweit er nicht durch einen Verteidiger vertreten ist, auf sein Verlangen eine Person seines Vertrauens beizuziehen. Über dieses Recht ist der junge Erwachsene in der Rechtsbelehrung (§ 50 StPO) und in der Ladung (§ 153 Abs. 2 StPO), spätestens jedoch vor Beginn der Vernehmung (§ 164 Abs. 1 und 2 StPO) zu informieren. Erforderlichenfalls ist die Vernehmung bis zum Eintreffen des Verteidigers oder der Vertrauensperson aufzuschieben, so lange das mit dem Zweck der Vernehmung vereinbar ist, es sei denn, dass damit eine unangemessene Verlängerung einer Anhaltung verbunden wäre. § 164 Abs. 2 fünfter Satz StPO gilt nicht.
 
 ## § 47
 <!-- {"label":"§ 47","id":"NOR40177411","since":"2016-01-01","amended_by":"BGBl. I Nr. 154/2015"} -->
