@@ -202,14 +202,13 @@ Werden zwei Fachrichtungen innerhalb einer Klasse alternativ geführt, so ist di
 (4) Im Lehrplan kann vorgesehen werden, daß die Praxis auch in der schulfreien Zeit und in den Hauptferien zu leisten ist. Weiters kann vorgesehen werden, daß die Praxis auch außerhalb des elterlichen Betriebes als Fremdpraxis zu leisten ist, wenn hiefür geeignete Betriebe in ausreichender Zahl vorhanden sind. Die Landesregierung hat mit Verordnung festzulegen, unter welchen persönlichen und ausstattungsmäßigen Voraussetzungen ein Betrieb als geeignet anzusehen ist.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG40024535","since":"2022-03-02","amended_by":"LGBl. Nr. 13/2022"} -->
+<!-- {"label":"§ 16","id":"LBG40024540","since":"2023-01-01","amended_by":"LGBl. Nr. 13/2022"} -->
 
 **§ 16**
 **Unterrichtsstunden**
 (1) Die durch den Lehrplan bestimmte Gesamtwochenstundenzahl ist vom Schulleiter möglichst gleichmäßig auf die einzelnen Unterrichtstage der Woche aufzuteilen.
 (2) Die Schulbehörde kann aus wirtschaftlichen oder organisatorischen Gründen durch Verordnung bestimmen, daß in einzelnen oder allen Schulen der erforderliche vollschulartige Unterricht (§ 17 Abs. 2 lit. b und § 19 Abs. 4) auf fünf Tage in der Woche unter Wahrung der im Lehrplan vorgesehenen Gesamtwochenstundenzahl zusammengezogen wird.
 (3) Die Schulbehörde kann aus organisatorischen oder erzieherischen Gründen durch Verordnung bestimmen, daß Unterrichtsgegenstände ganz oder teilweise als zusammengezogener Unterricht zeitlich geschlossen in Kursform unterrichtet werden. Dieser Unterricht kann auch außerhalb der Schule stattfinden.
-(3a) Die Schulbehörde kann mit Verordnung für bestimmte Zeiträume, in denen gleichzeitig Maßnahmen auf Grund von Bundesgesetzen oder anderen Landesgesetzen zur Verhinderung der Verbreitung von COVID19 aufrecht sind, eine alternative Form des Unterrichts (ortsungebundener Unterricht, Schichtbetrieb) anordnen.
 (4) Der Unterricht darf nicht vor sieben Uhr beginnen und am Vormittag höchstens fünf Unterrichtsstunden, wenn mindestens drei Stunden auf praktischen Unterricht entfallen, höchstens sechs Unterrichtsstunden dauern. Zwischen dem Vormittags- und Nachmittagsunterricht hat ein Zeitraum von mindestens einer Unterrichtsstunde zuzüglich der dazugehörigen Pause zu liegen. Der Nachmittagsunterricht darf nicht länger als bis 18 Uhr dauern. Am Samstag darf der Unterricht höchstens sechs Unterrichtsstunden, längstens aber bis 14 Uhr dauern.
 (5) An Schulen, denen zur Durchführung des praktischen Unterrichtes ein Lehr- und Versuchsbetrieb angeschlossen ist, darf der praktische Unterricht frühestens um sechs Uhr begonnen werden und hat spätestens um 20 Uhr zu enden.
 (6) Die Unterrichtsstunde hat 50 Minuten zu dauern. Die Schulbehörde kann aus Gründen des Lehrplanes oder wegen der Notwendigkeit von Wechselunterricht durch Verordnung die Dauer aller oder einzelner Unterrichtstunden für einzelne Schulen mit 45 Minuten festsetzen.
