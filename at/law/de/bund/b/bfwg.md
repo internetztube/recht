@@ -124,7 +124,7 @@ Erfassung, Kartierung und Evidenthaltung von Daten über die Bodenverhältnisse 
 § 7. Das Forschungszentrum ist ermächtigt, durch Vertrag geeignete Personen und Einrichtungen zur Aufgabenwahrnehmung zu beauftragen, wenn dies aus Gründen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit geboten ist und dem weder schutzwürdige Interessen der Betroffenen noch öffentliche Interessen entgegenstehen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40053943","since":"2004-07-16"} -->
+<!-- {"label":"§ 8","id":"NOR40248329","since":"2023-01-01","amended_by":"BGBl. I Nr. 189/2022"} -->
 
 **Entgeltlichkeit der Leistungen und Bundesmittel**
 § 8. (1) Das Forschungszentrum erbringt seine Leistungen gegen Entgelt oder Kostenersatz, sofern in diesem Gesetz nicht anderes bestimmt ist.
@@ -134,7 +134,7 @@ Erfassung, Kartierung und Evidenthaltung von Daten über die Bodenverhältnisse 
 - 3. der Beherbergungsbeiträge und
 - 4. der Exkursions- und Lehrmittelbeiträge
 sind auf Grundlage einer transparenten internen Kostenrechnung unter Zugrundelegung der Prinzipien der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit nach dem Grundsatz der Kostendeckung festzulegen.
-(3) Der Bund hat dem Forschungszentrum für die Aufwendungen, die ihm im Zusammenhang mit der Erfüllung seiner Aufgaben entstehen, eine Basiszuwendung in der Höhe von 15,5 Millionen Euro jährlich zu leisten.
+(3) Der Bund hat dem Forschungszentrum für die Aufwendungen, die ihm im Zusammenhang mit der Erfüllung seiner Aufgaben entstehen, eine Basiszuwendung in der Höhe von 17,5 Millionen Euro jährlich zu leisten.
 (4) Der Bund hat dem Forschungszentrum jeweils ein Zwölftel der Basiszuwendung zum ersten Tag jeden Monats im Voraus zu überweisen.
 (5) Zusätzlich zu den Zuwendungen gemäß Abs. 3 kann der Bund nach Maßgabe der im jährlichen Bundesfinanzgesetz für diese Zwecke vorgesehenen Mittel, insbesondere aufgrund der Übertragung weiterer Aufgaben gemäß § 25 Abs. 15, erhöhte Aufwendungen unter der Voraussetzung vergüten, dass dies trotz wirtschaftlicher, sparsamer und zweckmäßiger Gebarung des Forschungszentrums und unter Bedachtnahme auf Rationalisierungsmaßnahmen erforderlich ist.
 (6) Einnahmen, wie insbesondere Gebühreneinnahmen, sind Einnahmen des Forschungszentrums.
