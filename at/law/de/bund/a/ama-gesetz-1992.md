@@ -218,7 +218,7 @@ language_status: "official"
 § 21. Die Organe der AMA haben für die Haushaltsführung die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu beachten.
 
 ## § 21a
-<!-- {"label":"§ 21a","id":"NOR40249997","since":"2022-12-30","amended_by":"BGBl. I Nr. 209/2022"} -->
+<!-- {"label":"§ 21a","id":"NOR40250015","since":"2023-01-01","amended_by":"BGBl. I Nr. 209/2022"} -->
 
 **2. Abschnitt**
 **Beitragszweck**
@@ -234,41 +234,45 @@ language_status: "official"
 kein schriftlicher Widerspruch durch den Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft erfolgt.
 
 ## § 21b
-<!-- {"label":"§ 21b","id":"NOR40153608","since":"2014-01-01","amended_by":"BGBl. I Nr. 177/2013"} -->
+<!-- {"label":"§ 21b","id":"NOR40249998","since":"2023-01-01","amended_by":"BGBl. I Nr. 209/2022"} -->
 
 **Begriffsbestimmungen**
-§ 21b. Im Sinne dieses Abschnitts sind:
+§ 21b. Im Sinne dieses Abschnitts ist bzw. sind:
 - 1. Milch: Kuhmilch, frisch, weder eingedickt noch gezuckert;
-- 2. Versand: die Übernahme von Milch und deren Weiterleitung zur Bearbeitung oder Verarbeitung;
-- 3. Bearbeitungs- und Verarbeitungsbetrieb:
-Abnehmer im Sinne des Art. 5 lit. e der Verordnung (EG) Nr. 1788/2003 über die Erhebung einer Abgabe im Milchsektor (ABl. Nr. L 270 vom 21.10.2003, S. 123);
-- 4. Getreide: Weizen, Roggen, Gerste, Mais, Hafer, Triticale und Menggetreide, für den menschlichen Genuß;
+- 2. Übernahme von Milch: die körperliche Übernahme der Milch zum Zweck des Transports, der Bearbeitung oder der Verarbeitung oder der gemeinsame Vertrieb für Mitglieder;
+- 3. Milchübernehmer: der Transporteur oder Erstankäufer gemäß Art. 151 der Verordnung (EU) Nr. 1308/2013 über eine gemeinsame Marktorganisation für landwirtschaftliche Erzeugnisse und zur Aufhebung der Verordnungen (EWG) Nr. 922/72, (EWG) Nr. 234/79, (EG) Nr. 1037/2001 und (EG) Nr. 1234/2007, ABl. Nr. L 347 vom 20.12.20113 S. 671;
+- 4. Getreide: Weizen, Roggen, Gerste, Mais, Hafer, Triticale und Menggetreide, für den menschlichen Genuss;
 - 5. Handelsvermahlung: jede Vermahlung, die keine Lohnvermahlung für landwirtschaftliche Selbstversorger ist;
-- 6. Schlachtgeflügel: Masthühner und Truthühner, die zum Schlachten bestimmt sind;
-- 7. Legehennen: Hennen ab dem ersten Legebeginn;
+- 6. Schlachtgeflügel: Hühner, Truthühner, Enten und Gänse, die zum Schlachten bestimmt sind;
+- 7. Legehennen: die Legehennenplätze gemäß Legehennenregister;
 - 8. Kälber: Jungrinder bis zu acht Monaten, die zum Schlachten bestimmt sind;
-- 9. Obst: Kern-, Stein- und Beerenobst;
-- 10. Gartenbauerzeugnisse: Schnittblumen, Zierpflanzen, Zier- und Nutzgehölze oder deren Pflanzgut (ausgenommen Forstpflanzgut);
-- 11. Großhandel: Weiterverkauf einer Ware ohne eigene Bearbeitung oder Verarbeitung an andere als an Letztverbraucher;
-- 12. Übernahme: Erwerb der Verfügungsmacht über eine Ware;
-  - 13. Erzeugerzusammenschluß: Vereinigung mehrerer Erzeuger in welcher Rechtsform auch immer zum Zweck der gemeinsamen Vermarktung von Obst, Gemüse und Kartoffeln;
-- 14. Wein: Wein, Landwein, Qualitätswein, Schaumwein, Schaumwein mit zugesetzter Kohlensäure, Perlwein, Perlwein mit zugesetzter Kohlensäure und Sturm im Sinn der Gemeinsamen Organisation der Agrarmärkte und des österreichischen Weingesetzes;
-- 15. Ernte- und Erzeugungsmeldung: Meldung gemäß der Gemeinsamen Organisation der Agrarmärkte und des österreichischen Weingesetzes;
-- 16. Bestandsmeldung: Meldung gemäß der Gemeinsamen Organisation der Agrarmärkte und des österreichischen Weingesetzes;
-- 17. Begleitpapiere: Papiere gemäß der Gemeinsamen Organisation der Agrarmärkte und des österreichischen Weingesetzes.
+- 9. Produktbeitrag Obst, Gemüse und Speisekartoffeln: die sich für die gemäß Mehrfachantrag mit Obst, Gemüse und Speisekartoffeln bewirtschafteten Flächen ergebende Beitragsschuld;
+- 10. Produktbeitrag Gartenbauerzeugnisse: die sich für die gemäß Mehrfachantrag mit Blumen, Zierpflanzen, Topfkräutern oder Zier- und Nutzgehölzen oder deren Pflanzgut (ausgenommen Forstpflanzgut) bebauten Flächen ergebende Beitragsschuld;
+- 11. Flächenbeitrag: die sich aus den im Mehrfachantrag angemeldeten Flächen ergebende Beitragsschuld;
+- 12. angemeldete Flächen: alle landwirtschaftlich oder für den Gartenbau genutzten Flächen sowie in einem für die Beweidung oder den Anbau geeigneten Zustand gehaltene Flächen, jedoch ausgenommen Weinflächen;
+- 13. Bewirtschafter: der Einreicher des Mehrfachantrags;
+- 14. Wein: Wein, Landwein, Qualitätswein, Schaumwein, Schaumwein mit zugesetzter Kohlensäure, Perlwein, Perlwein mit zugesetzter Kohlensäure und Sturm im Sinn der Gemeinsamen Organisation der Agrarmärkte und des Weingesetzes 2009, BGBl. I Nr. 111/2009;
+- 15. Ernte- und Erzeugungsmeldung: Meldung gemäß der Gemeinsamen Organisation der Agrarmärkte und des Weingesetzes 2009;
+- 16. Bestandsmeldung: Meldung gemäß der Gemeinsamen Organisation der Agrarmärkte und des Weingesetzes 2009;
+- 17. Begleitpapiere: Papiere gemäß der Gemeinsamen Organisation der Agrarmärkte und des Weingesetzes 2009;
+- 18. Mehrfachantrag: der Antrag gemäß § 33 der GAPStrategieplan-Anwendungsverordnung – GSPAV, BGBl. II Nr. 403/2022, für flächenbezogene Interventionen im Rahmen des integrierten Verwaltungs- und Kontrollsystems nach Art. 65 der Verordnung (EU) 2021/2116 über die Finanzierung, Verwaltung und Überwachung der Gemeinsamen Agrarpolitik und zur Aufhebung der Verordnung (EU) Nr. 1306/2013, ABl. Nr. L 435 vom 6.12.2021 S. 187, oder die Abgabe für Zwecke der Beitragserklärung;
+- 19. Legehennenregister: das gemäß § 6 der Verordnung über Vermarktungsnormen für Eier, BGBl. II Nr. 365/2009, geführte Register,
+- 20. Gewächshaus: das Gewächs- oder Treibhaus aus Glas (Glashaus), Kunststoffplatten und Kunststofffolien (Foliengewächshaus), die das geschützte, kontrollierte Kultivieren von Pflanzen, einschließlich Obst- und Sonderkulturen, ermöglichen;
+- 21. Folientunnel: nicht beheizbare Bogenkonstruktion, über die eine Folie gespannt ist und die eine Basisbreite von mindestens 3,5 Metern aufweist, sowie Flächen unter Niederglas, die das geschützte Kultivieren von Pflanzen ermöglichen;
+- 22. Freiland: nicht überdachte Kulturfläche und Plastikfolientunnel mit einer Basisbreite von weniger als 3,5 Meter sowie Kulturen unter Flachfolien, Schlitzfolien oder Vlies.
 
 ## § 21c
-<!-- {"label":"§ 21c","id":"NOR40153594","since":"2013-08-01","amended_by":"BGBl. I Nr. 177/2013"} -->
+<!-- {"label":"§ 21c","id":"NOR40249999","since":"2023-01-01","amended_by":"BGBl. I Nr. 209/2022"} -->
 
 **Beitragsgegenstand**
 § 21c. (1) Bei
-- 1. Übernahme von Milch zum Versand oder zur Bearbeitung oder Verarbeitung,
+- 1. Übernahme von Milch,
 - 2. Vermahlung von Getreide im Rahmen einer Handelsvermahlung,
-- 3. Schlachtung von Rindern, Kälbern, Schweinen, Lämmern, Schafen und Schlachtgeflügel,
+- 3. Schlachtung von Rindern, Kälbern, Schweinen, Lämmern, Schafen, Ziegen und Schlachtgeflügel,
 - 4. Haltung von Legehennen zur Erzeugung von Hühnereiern,
-- 5. Erzeugung von Gemüse und Obst,
-- 6. Erzeugung von Kartoffeln (ausgenommen Kartoffeln zur Stärke- und Alkoholerzeugung),
-- 7. Erzeugung oder Kultivierung von Gartenbauerzeugnissen,
+- 5. Erzeugung von Gemüse, Obst und Speisekartoffeln,
+- 6. Bewirtschaftung landwirtschaftlicher Flächen,
+- 7. Bebauung von Flächen mit Blumen, Zierpflanzen, Topfkräutern, Zier- und Nutzgehölzen oder deren Pflanzgut (ausgenommen Forstpflanzgut),
 - 8. Ernte einer Traubenmenge pro Weinwirtschaftsjahr (1. August bis 31. Juli), die mehr als 3 000 l Wein entspricht,
 - 9. Abfüllung und Verkauf von mehr als 3 000 l Wein in Behältnissen mit einem Inhalt bis zu 60 l sowie Verbringung oder Export von Wein in Behältnissen mit einem Inhalt über 60 l außerhalb des Bundesgebietes und
 ist nach Maßgabe der folgenden Bestimmungen ein Beitrag zu entrichten.
@@ -276,109 +280,123 @@ ist nach Maßgabe der folgenden Bestimmungen ein Beitrag zu entrichten.
 (3) Auf außerhalb des Bundesgebiets verbrachten oder exportierten Wein wird kein Beitrag erhoben, wenn vom Beitragsschuldner nachgewiesen wird, dass dieser Wein im Ausland nicht als Wein im Sinne des § 21b Z 14 in Behältnissen mit einem Inhalt unter 60 l vermarktet wird.
 
 ## § 21d
-<!-- {"label":"§ 21d","id":"NOR40154165","since":"2014-01-01","amended_by":"BGBl. I Nr. 177/2013"} -->
+<!-- {"label":"§ 21d","id":"NOR40250000","since":"2023-01-01","amended_by":"BGBl. I Nr. 209/2022"} -->
 
 **Beitragshöhe**
-§ 21d. (1) Die AMA hat durch Verordnung die Beitragshöhe für die in § 21c Abs. 1 genannten Erzeugnisse unter Bedachtnahme auf die Marktlage der jeweiligen Erzeugnisse und die Notwendigkeit und Zweckmäßigkeit der Durchführung von Marketingmaßnahmen, höchstens aber bis zu den in Abs. 2 jeweils angeführten Sätzen, festzusetzen. Dabei ist insbesondere auf die Absatzentwicklung und die Erlössituation inländischer Erzeugnisse in Österreich und im Ausland Rücksicht zu nehmen.
-(1a) Die durch Verordnung der AMA, Verlautbarungsblatt der AMA Nr. 11/2006, für das Kalenderjahr 2007 festgesetzten Beitragssätze bleiben bis zu einer Neufestsetzung gemäß Abs. 1 weiter in Geltung.
-(2) Der Höchstbeitrag in Euro je Bezugseinheit beträgt für
-| 1. | Milch ………………………………………….. | 5,50 € je t übernommene Milch |
-| 2. | Getreide ……………………………………….. | 3,50 € je t Handelsvermahlung |
-| 3. | Rinder, zum Schlachten bestimmt …………….. | 11,00 € je Stück geschlachtetes Rind |
-| 4. | Kälber, zum Schlachten bestimmt …………….. | 2,50 € je Stück geschlachtetes Kalb |
-| 5. | Schweine, zum Schlachten bestimmt ………….. | 2,50 € je Stück geschlachtetes Schwein |
-| 6. | Lämmer, Schafe, zum Schlachten bestimmt …... | 2,50 € je Stück geschlachtetes Lamm, Schaf |
-| 7. | Schlachtgeflügel ……………………………….. | 2,50 € je 100 kg Schlachtgewicht |
-| 8. | Legehennen ……………………………………. | 7,00 € je 100 Stück Legehennen |
-| 9. | Gemüse und Obst, im Gewächshaus gezogen ... | 727,00 € je ha |
-| 10. | Gemüse, im Folientunnel gezogen …………… | 509,00 € je ha |
-| 11. | Frischmarktgemüse intensiv (mit mindestens zwei Ernten pro Jahr und Fläche) ……………… | 94,50 € je ha |
-| 12. | Frischmarktgemüse extensiv (eine Ernte pro Jahr und Fläche) …………………………………….. | 47,50 € je ha |
-| 13. | Einlegegurken ………………………………….. | 36,50 € je ha |
-| 14. | sonstiges Verarbeitungsgemüse ………………... | 15,00 € je ha |
-| 15. | Intensivobstbau ………………………………… | 73,00 € je ha |
-| 16. | Kartoffeln ………………………………………. | 29,50 € je ha |
-| 17. | Gartenbauerzeugnisse ………………………….. | 2,50 € je zehn Flächeneinheiten |
-| 18. | Wein …………………………………………….. | 1,50 € je 100 l Wein oder einer |
-| entsprechenden Traubenmenge laut Ernte- und Erzeugungsmeldung sowie 1,50 € je 100 l Wein laut Bestandsmeldung oder Begleitpapieren. |
-(3) Die AMA wird ermächtigt, durch Verordnung die in Abs. 2 angeführten Höchstbeträge neu festzusetzen, sobald und soweit sich der von der Bundesanstalt „Statistik Österreich“ verlautbarte Verbraucherpreisindex 2010 oder der an seine Stelle tretende Index gegenüber der für März 2012 veröffentlichten und in der Folge gegenüber der der letzten Festsetzung zugrunde gelegten Indexzahl um mehr als 5 vH geändert hat. Die neuen Beträge sind aus den Höchstbeträgen gemäß Abs. 2 im Verhältnis der Veränderung der für März 2012 verlautbarten Indexzahl zu der für die Neufestsetzung maßgebenden aktuellen Indexzahl zu berechnen. Die so berechneten Beträge sind auf 0,50 €-Beträge kaufmännisch zu runden. Die neuen Beträge gelten mit Beginn des nächstfolgenden Kalenderjahres bzw. im Falle des Abs. 2 Z 18 mit Beginn des nächstfolgenden Weinwirtschaftsjahres.
-(4) Die AMA wird ermächtigt, durch Verordnung hinsichtlich der Entrichtung des Agrarmarketingbeitrags nähere Bestimmungen festzulegen, insbesondere die Voraussetzungen und näheren Bedingungen, unter denen von der Beitragsentrichtung abgesehen werden kann.
-(5) Die AMA wird ermächtigt, durch Verordnung hinsichtlich der Entrichtung des Agrarmarketingbeitrags für Wein nähere Bestimmungen festzulegen und in Hinblick auf § 21f Abs. 1 Z 6 sowie unter Berücksichtigung des Abs. 6 Übergangsregelungen vorzusehen, um beim Wechsel von Kalenderjahr auf Weinwirtschaftsjahr sowie beim Abgang von der quartalsweisen Entrichtung Doppelzahlungen sowie einen möglichen Ausfall von Zahlungen zu verhindern.
-(6) Der Agrarmarketingbeitrag gemäß § 21c Abs. 1 Z 9 ist erstmals für das Weinwirtschaftsjahr 2013/2014 einzuheben. Ein auf Basis des Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2008 für Zeiträume des Weinwirtschaftsjahres 2012/13 bereits entrichteter Agrarmarketingbeitrag ist in Abzug zu bringen. Für Weingartenflächen, welche durch Frostschäden bedingte Ernteausfälle von mehr als 50 % im Weinwirtschaftsjahr 2012/13 aufweisen, ist kein Beitrag zu entrichten, wenn die betroffene Fläche (je Feldstück) und das Ausmaß durch Schadensprotokolle von autorisierten Stellen ausgewiesen werden.
+§ 21d. (1) Der Beitrag in Euro je Bezugseinheit beträgt für
+| 1. Almweideflächen oder andere extensiv genutzte Flächen | 1,00 €/ha angemeldete Fläche |
+| 2. andere landwirtschaftliche Flächen | 5,00 €/ha angemeldete Fläche |
+| 3. Milch | 2,20 €/t übernommene Milch |
+| 4. Rinder, zum Schlachten bestimmt | 2,70 €/geschlachtetes Rind |
+| 5. Kälber, zum Schlachten bestimmt | 1,10 €/geschlachtetes Kalb |
+| 6. Schweine, zum Schlachten bestimmt | 0,75€/geschlachtetes Schwein |
+| 7. Schlachtgeflügel | 0,60 €/100 kg Schlachtgewicht |
+| 8. Legehennen | 3,75 €/100 Legehennen |
+| 9. Gemüse im Gewächshaus | 730,00 €/ha |
+| 10. Gemüse im Folientunnel | 500,00 €/ha |
+| 11. Gemüse im Freiland | 50,00 €/ha |
+| 12. Obst im Gewächshaus | 730,00 €/ha |
+| 13. Obst im Folientunnel | 500,00 €/ha |
+| 14. Obst im Freiland | 75,00 €/ha |
+| 15. Speisekartoffel | 30,00 €/ha |
+| 16. Gartenbauerzeugnisse im Gewächshaus | 1 500,00 €/ha |
+| 17. Gartenbauerzeugnisse im Folientunnel | 500,00 €/ha |
+| 18. Gartenbauerzeugnisse im Freiland | 100,00 €/ha |
+| 19. Wein | 1,10 €/100 l Wein |
+Der in Z 19 angeführte Produktbeitrag Wein wird für die gemäß Ernte- und Erzeugungsmeldung geerntete Menge Wein oder entsprechende Traubenmenge und für die gemäß Bestandsmeldung oder Begleitpapiere in Verkehr gebrachte Menge Wein erhoben.
+(2) Die AMA kann durch Verordnung unter Bedachtnahme auf die Marktlage der jeweiligen Erzeugnisse und die Notwendigkeit und Zweckmäßigkeit der Durchführung von Marketingmaßnahmen
+- 1. innerhalb des in Abs. 1 Z 6 angeführten Produktbeitrags differenzieren und für Zuchteber und ältere Sauen einen höheren Beitrag bis zu einem Höchstbeitrag von 2,00 €/Tier festlegen,
+- 2. innerhalb der in Abs. 1 Z 9 bis 18 angeführten Produktbeiträge differenzieren und für Verarbeitungsware einen geringeren Beitrag festlegen oder innerhalb des in Abs. 1 Z 12 bis 14 angeführten Produktbeitrags nach Produkten differenzieren,
+- 3. für die in § 21c Abs. 1 Z 1 und 3 bis 7 genannten Beitragsgegenstände unter zusätzlicher Bedachtnahme auf die Absatzentwicklung und die Erlössituation inländischer Erzeugnisse in Österreich und im Ausland die in Abs. 1 Z 1 bis 18 festgelegten Beitragshöhen innerhalb einer Bandbreite von jeweils 10 % erhöhen oder verringern,
+- 4. für Getreide, das gemäß § 21c Abs. 1 Z 2 für den menschlichen Genuss verarbeitet wird, eine Beitragspflicht bis zu einem Höchstbeitrag von 3,50 € je t Handelsvermahlung vorsehen,
+- 5. für Schafe, Lämmer und Ziegen, die zum Schlachten bestimmt sind, eine Beitragspflicht bis zu einem Höchstbeitrag von 0,75 €/Tier vorsehen,
+- 6. für den in § 21c Abs. 1 Z 7 genannten Beitragsgegenstand, insbesondere, wenn nicht-produktive Elemente Bestandteil der angemeldeten Fläche sind, den Produktbeitrag reduzieren und
+- 7. hinsichtlich der Entrichtung des Agrarmarketingbeitrags nähere Bestimmungen festlegen, insbesondere die Voraussetzungen und näheren Bedingungen, unter denen von der Beitragsentrichtung beispielsweise
+  - a) des Produktbeitrags für bestimmte Kategorien von in Abs. 1 Z 7 genanntem Schlachtgeflügel,
+  - b) des Produktbeitrags für in Abs. 1 genannte Produkte, die nachweislich nicht für den menschlichen Genuss geeignet sind bzw. verwendet werden,
+  - c) des Produktbeitrags in Fällen pflanzenbaulich- oder witterungsbedingter Nichternte oder längeren Leerstandszeiten bei Legehennen,
+  - d) des Produktbeitrags bei bestimmten Vermarktungskonstellationen und
+  - e) für in Abs. 1 genannte Beiträge, wenn vom Beitragspflichtigen eine festzulegende Untergrenze nicht überschritten wird,
+abgesehen werden kann.
+(3) Die AMA kann durch Verordnung unter Bedachtnahme auf die Marktlage der jeweiligen Erzeugnisse die in Abs. 1 angeführten Beträge neu festsetzen, sobald und soweit sich der von der Bundesanstalt „Statistik Österreich“ verlautbarte Verbraucherpreisindex 2022 oder der an seine Stelle tretende Index gegenüber der für März 2023 veröffentlichten und in der Folge gegenüber der der letzten Festsetzung zugrunde gelegten Indexzahl um mehr als 5 vH geändert hat. Die neuen Beträge sind im Verhältnis der Veränderung der für März 2023 verlautbarten Indexzahl zu der für die Neufestsetzung maßgebenden aktuellen Indexzahl zu berechnen. Die so berechneten Beträge sind auf 0,05 €Beträge kaufmännisch zu runden. Die neuen Beträge gelten mit Beginn des nächstfolgenden Kalenderjahres bzw. im Falle des Abs. 1 Z 19 mit Beginn des nächstfolgenden Weinwirtschaftsjahres.
 
 ## § 21e
-<!-- {"label":"§ 21e","id":"NOR40153596","since":"2013-08-01","amended_by":"BGBl. I Nr. 177/2013"} -->
+<!-- {"label":"§ 21e","id":"NOR40250001","since":"2023-01-01","amended_by":"BGBl. I Nr. 209/2022"} -->
 
 **Beitragsschuldner**
 § 21e. (1) Beitragsschuldner ist:
-- 1. für Milch der Versender oder der Inhaber des Bearbeitungs- und Verarbeitungsbetriebs, soweit nicht bereits ein Versender oder Inhaber eines anderen Bearbeitungs- und Verarbeitungsbetriebs beitragspflichtig ist;
+- 1. für Milch der Milchübernehmer, wobei der Transporteur nur beitragspflichtig ist, wenn der Erstankäufer nicht als Beitragsschuldner agiert;
 - 2. für Getreide der Inhaber der Mühle;
-- 3. für Rinder, Kälber, Schweine, Lämmer und Schafe, die zum Schlachten bestimmt sind, der Inhaber des Betriebs, in dem die der Untersuchungspflicht nach dem Lebensmittelsicherheits- und Verbraucherschutzgesetz – LMSVG, BGBl. I Nr. 13/2006 in der jeweils geltenden Fassung(Anm. 1), unterliegenden Tiere geschlachtet werden und monatlich jeweils mehr als fünf Tiere geschlachtet werden;
+- 3. für Rinder, Kälber, Schweine, Lämmer, Schafe und Ziegen, die zum Schlachten bestimmt sind, der Inhaber des Betriebs, in dem die der Untersuchungspflicht nach dem Lebensmittelsicherheits- und Verbraucherschutzgesetz – LMSVG, BGBl. I Nr. 13/2006, unterliegenden Tiere geschlachtet werden und monatlich jeweils mehr als fünf Tiere geschlachtet werden;
 - 4. für Schlachtgeflügel der Inhaber der Geflügelschlächterei, sofern jährlich mindestens 5 000 Tiere geschlachtet werden;
-- 5. für Legehennen der Inhaber des Betriebs, der mehr als 500 Legehennen hält;
-- 6. für Gemüse und Obst der Bewirtschafter der Gemüse- und Obstanbauflächen, soweit die Flächen je Bewirtschafter bei Glashaus- oder Folienbewirtschaftung ein Mindestausmaß von 400 m², bei Freilandbewirtschaftung ein Mindestausmaß von 0,5 ha aufweisen;
-- 7. für Kartoffeln der Bewirtschafter der Kartoffelanbauflächen, die je Bewirtschafter ein Mindestausmaß von 0,5 ha aufweisen;
-- 8. für Gartenbauerzeugnisse der Inhaber des Betriebs, der Schnittblumen, Zierpflanzen, Zier- und Nutzgehölze oder deren Pflanzgut (ausgenommen Forstpflanzgut) auf einer Mindestgrundfläche von 200 Flächeneinheiten erzeugt oder kultiviert. Als Flächeneinheiten gelten folgende Anbauflächen:
-  - a) bei Schnittblumen, Zierpflanzen oder deren Pflanzgut:
-10,0 m2 Freiland, 2,0 m2 Niederglasflächen (befestigte Mist- und Frühbeete), 1,0 m2 Gewächshaus oder beheizbares Folienhaus.
-  - b) bei Zier- und Nutzgehölzen oder deren Pflanzgut: 20,0 m2 Freiland.
-Werden die unter den lit. a und b genannten Pflanzen miteinander im zeitlichen Wechsel oder gemischt angebaut, gelten als Flächeneinheit die Quadratmetersätze derjenigen Pflanzen, deren Anbau überwiegt;
+- 5. für Legehennen der Inhaber des Betriebs, der laut Legehennenregister mindestens 350 Legehennenplätze hat;
+- 6. für den Flächenbeitrag der Bewirtschafter der im Mehrfachantrag angemeldeten Flächen;
+- 7. für den Produktbeitrag Gemüse, Obst und Speisekartoffeln der Bewirtschafter der im Mehrfachantrag angemeldeten Gemüse-, Obst- und Speisekartoffelanbauflächen, soweit die Flächen je Bewirtschafter bei Gewächshaus- oder Folienbewirtschaftung ein Mindestausmaß von 0,1 ha, bei Freilandbewirtschaftung ein Mindestausmaß von 0,5 ha aufweisen;
+- 8. für den Produktbeitrag Gartenbauerzeugnisse der Inhaber des Betriebs, der Blumen, Zierpflanzen, Topfkräuter, Zier- und Nutzgehölze oder deren Pflanzgut (ausgenommen Forstpflanzgut) im Freiland auf einer Mindestgrundfläche von 0,2 ha, im Folientunnel auf einer Mindestgrundfläche von 0,04 ha oder im Gewächshaus auf einer Mindestgrundfläche von 0,02 ha erzeugt oder kultiviert; bei zeitlich hintereinander liegendem Anbau von Gemüse und Gartenbauerzeugnissen auf gleicher Fläche gelten die Hektarsätze derjenigen Pflanzen, deren zeitlicher Anbau überwiegt;
 - 9. für Wein jeder Inhaber eines Betriebs, der laut Ernte- und Erzeugungsmeldung eine Traubenmenge pro Weinwirtschaftsjahr geerntet hat, die mehr als 3 000 l Wein entspricht, sowie jeder Inhaber eines Betriebs, der laut Bestandsmeldung mindestens 3 000 l Wein in Behältnisse mit einem Inhalt bis zu 60 l abfüllt und verkauft oder laut Begleitpapieren in Behältnissen mit einem Inhalt über 60 l außerhalb des Bundesgebietes verbringt oder exportiert.
 (2) Der Verwaltungsrat kann festlegen, in welchem Ausmaß in den Fällen des Abs. 1 Z 1, 2, 3 und 4 der zu entrichtende Beitrag auf den jeweiligen Erzeuger überwälzt werden kann.
-______________
-(Anm. 1: Art. 3 Z 23 der Novelle BGBl. I Nr. 55/2007 lautet: „In § 21e Abs. 1 Z 3 wird die Wortfolge „Fleischuntersuchungsgesetz, BGBl. Nr. 522/1982“ durch die Wortfolge „Lebensmittelsicherheits- und Verbraucherschutzgesetz – LMSVG, BGBl. I Nr. 13/2006 in der jeweils geltenden Fassung,“ ersetzt.“. Die Anweisung konnte nur teilweise durchgeführt werden, da der Begriff „Fleischuntersuchungsgeetz“ bereits mit Novelle BGBl. I Nr. 13/2006 ersetzt wurde.
 
 ## § 21f
-<!-- {"label":"§ 21f","id":"NOR40153609","since":"2014-01-01","amended_by":"BGBl. I Nr. 177/2013"} -->
+<!-- {"label":"§ 21f","id":"NOR40250002","since":"2023-01-01","amended_by":"BGBl. I Nr. 209/2022"} -->
 
 **Entstehung der Beitragsschuld**
 § 21f. (1) Die Beitragsschuld entsteht
 - 1. in den Fällen des § 21c Abs. 1 Z 1 im Zeitpunkt der Übernahme der Waren durch den Beitragsschuldner,
 - 2. in den Fällen des § 21c Abs. 1 Z 2 im Zeitpunkt der Vermahlung des Getreides,
 - 3. in den Fällen des § 21c Abs. 1 Z 3 im Zeitpunkt der Schlachtung,
-- 4. in den Fällen des § 21c Abs. 1 Z 4 jeweils am 1. Jänner, 1. April, 1. Juli und 1. Oktober für die in den vorangegangenen drei Monaten jeweils am Monatsletzten durchschnittlich gehaltenen Legehennen,
-- 5. in den Fällen
-  - a) des § 21c Abs. 1 Z 5 und 6 jeweils am 15. Oktober für die im laufenden Kalenderjahr für die Erzeugung von Gemüse, Obst und Kartoffeln genutzten Flächen und
-  - b) des § 21c Abs. 1 Z 7 jeweils am 15. April für die im vorangegangenen Kalenderjahr mit Gartenbauerzeugnissen bebauten Flächeneinheiten,
+- 4. in den Fällen des § 21c Abs. 1 Z 4 jeweils am 1. Jänner, 1. April, 1. Juli und 1. Oktober für die Legehennenplätze gemäß Legehennenregister,
+- 5. in den Fällen des § 21c Abs. 1 Z 5 bis 7 jeweils am 15. November für die im laufenden Kalenderjahr bewirtschafteten landwirtschaftlichen Flächen oder für die Erzeugung von Gemüse, Obst und Speisekartoffeln genutzten Flächen bzw. mit Gartenbauerzeugnissen bebauten Flächen,
 - 6. in den Fällen
   - a) des § 21c Abs. 1 Z 8 jeweils am 1. Jänner für die im laufenden Weinwirtschaftsjahr geerntete Menge an Trauben bzw. Wein und
   - b) des § 21c Abs. 1 Z 9 jeweils am 1. September für die im vorangegangenen Weinwirtschaftsjahr abgefüllten und verkauften Mengen an Wein in Behältnissen mit einem Inhalt bis zu 60 l sowie außerhalb des Bundesgebietes verbrachten oder exportierten Mengen an Wein in Behältnissen mit einem Inhalt über 60 l.
-(2) Der Beitrag ist spätestens am letzten Tag des der Entstehung folgenden Kalendermonats, in den Fällen des Abs. 1 Z 6 spätestens vier Monate nach dem Zeitpunkt der Entstehung an die AMA zu entrichten.
-(3) Wenn der Beitragsschuldner der AMA glaubhaft macht, daß in den Fällen des Abs. 1 Z 1 bis 3 im Jahresdurchschnitt der gemäß Abs. 2 zu entrichtende Beitrag geringer als 363 € ist, kann die AMA eine Entrichtung für jeweils drei Kalendermonate genehmigen oder verfügen. Die abweichende Entrichtungsform ist zu widerrufen, wenn die Beitragsschuld in drei aufeinanderfolgenden Monaten jeweils mehr als 363 € beträgt oder wenn die Einbringlichkeit gefährdet erscheint.
+(2) Der Beitrag ist
+- 1. im Falle des Abs. 1 Z 1 spätestens am letzten Tag des zweiten Monats nach der Entstehung,
+- 2. im Falle des Abs. 1 Z 5, falls keine Aufrechnung oder nur eine teilweise Aufrechnung nach § 21i Abs. 4 erfolgt, spätestens am 31. Jänner des Folgejahres und
+- 3. in den übrigen Fällen spätestens am letzten Tag des der Entstehung folgenden Kalendermonats
+an die AMA zu entrichten.
+(3) Wenn der Beitragsschuldner der AMA glaubhaft macht, dass in den Fällen des Abs. 1 Z 1 bis 3 im Jahresdurchschnitt der gemäß Abs. 2 Z 1 oder 3 zu entrichtende Beitrag geringer als 400 € ist, kann die AMA eine Entrichtung für jeweils drei Kalendermonate genehmigen oder verfügen. Die abweichende Entrichtungsform ist zu widerrufen, wenn die Beitragsschuld in drei aufeinanderfolgenden Monaten jeweils mehr als 400 € beträgt oder wenn die Einbringlichkeit gefährdet erscheint.
+(4) Errechnet sich für das gesamte Kalenderjahr eine Beitragsschuld von weniger als 50 € und besteht keine Möglichkeit, diesen Beitrag im Wege der Aufrechnung gemäß § 21i Abs. 4 einzubringen, entfällt die Beitragsschuld.
+(5) Die AMA kann durch Verordnung den Zeitpunkt der Entrichtung des Beitrags gemäß § 21f Abs. 2 Z 2 um maximal fünf Monate erstrecken, wenn durch die Erstreckung die Kompensationsmöglichkeit nicht beeinträchtigt ist.
 
 ## § 21g
-<!-- {"label":"§ 21g","id":"NOR40244448","since":"2022-06-11","amended_by":"BGBl. I Nr. 77/2022"} -->
+<!-- {"label":"§ 21g","id":"NOR40250003","since":"2023-01-01","amended_by":"BGBl. I Nr. 209/2022"} -->
 
 **Beitragserklärung**
 § 21g. (1) Der Beitragsschuldner hat bis zu dem sich aus § 21f Abs. 2 oder 3 ergebenden Termin unter Verwendung eines hierfür von der AMA aufgelegten Vordrucks eine Beitragserklärung einzureichen, in der er in den Fällen
 - 1. des § 21f Abs. 1 Z 1 bis 3 den für den Vormonat,
-- 2. des § 21f Abs. 1 Z 5 lit. a und § 21f Abs. 1 Z 6 lit. a den für das laufende Kalender- bzw. Weinwirtschaftsjahr,
-- 3. des § 21f Abs. 1 Z 4 den für die jeweils vorangehenden drei Monate und
-- 4. des § 21f Abs. 1 Z 5 lit. b und § 21f Abs. 1 Z 6 lit. b den für das vorangegangene Kalender- bzw. Weinwirtschaftsjahr
-zu entrichtenden Beitrag selbst zu berechnen hat.
+- 2. des § 21f Abs. 1 Z 4 den für die jeweils vorangegangenen drei Monate,
+- 3. des § 21f Abs. 1 Z 5 und § 21f Abs. 1 Z 6 lit. a den für das laufende Kalender- bzw. Weinwirtschaftsjahr und
+- 4. des § 21f Abs. 1 Z 6 lit. b den für das vorangegangene Weinwirtschaftsjahr zu entrichtenden Beitrag
+selbst zu berechnen hat.
 (1a) Als Einreichung der Beitragserklärung im Sinne des Abs. 1 gelten im Falle
-- 1. des § 21f Abs. 1 Z 6 lit. a die Ernte- und Erzeugungsmeldung sowie
-- 2. des § 21f Abs. 1 Z 6 lit. b die Bestandsmeldung sowie die Begleitpapiere,
-die der AMA von der Bundesministerin für Landwirtschaft, Regionen und Tourismus in Form eines Online-Zugangs zur Weindatenbank zugänglich zu machen sind.
-(2) Wird der Beitrag vom Beitragsschuldner nicht, nicht rechtzeitig oder nicht in der richtigen Höhe entrichtet, so hat die AMA den Beitrag mit Bescheid vorzuschreiben.
+- 1. des § 21f Abs. 1 Z 1 die Monatsmeldung gemäß § 8 Abs. 1 Z 1 und 8 Agrarmarkttransparenzverordnung, BGBl. II Nr. 312/2021,
+- 2. des § 21f Abs. 1 Z 4 die gemäß Legehennenregister zum jeweiligen Stichtag bestehenden Legehennenplätze,
+- 3. des § 21f Abs. 1 Z 5 der eingereichte Mehrfachantrag,
+- 4. des § 21f Abs. 1 Z 6 lit. a die Ernte- und Erzeugungsmeldung sowie
+- 5. des § 21f Abs. 1 Z 6 lit. b die Bestandsmeldung sowie die Begleitpapiere.
+Dafür sind der AMA in Form eines Online-Zugangs Ernte- und Erzeugungsmeldung und die Bestandsmeldung vom Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft zugänglich zu machen.
+(1b) Jeder Beitragsschuldner, der
+- 1. mindestens 1,5 ha landwirtschaftliche Fläche,
+- 2. mindestens 0,2 ha mit Gartenbauerzeugnissen genutzte Freilandfläche, mindestens 0,04 ha mit Gartenbauerzeugnissen genutzte Folientunnelflächen bzw. mindestens 0,02 ha mit Gartenbauerzeugnissen genutzte Gewächshausflächen oder
+- 3. mindestens 0,1 ha andere als als Freiland bzw. mindestens 0,5 ha als Freiland für Obst-, Gemüse- und Speisekartoffelerzeugung genutzte Fläche
+bewirtschaftet, hat zum Zwecke der Einhebung eines Agrarmarketingbeitrags einen Mehrfachantrag abzugeben, unabhängig davon, ob damit die Beantragung von flächen- oder tierbezogenen Fördermaßnahmen im Rahmen der Gemeinsamen Agrarpolitik verbunden ist. Soweit die in den Z 2 und 3 genannten, mit Gartenbauerzeugnissen oder für Obst-, Gemüse- und Speisekartoffelerzeugung genutzten Flächen mangels Digitalisierung nicht im Flächensystem der AMA erfasst sind, hat der Beitragsschuldner bis 15. November des laufenden Kalenderjahres eine gesonderte Beitragserklärung einzureichen.
+(1c) Die AMA kann durch Verordnung nähere Vorgaben zu den Modalitäten bei der Heranziehung der in Abs. 1a genannten Formen der Beitragseinhebung vorsehen.
+(2) Wird der Beitrag vom Beitragsschuldner nicht, nicht rechtzeitig oder nicht in der richtigen Höhe entrichtet, so hat die AMA den ausstehenden Beitrag mit Bescheid vorzuschreiben. Der vorzuschreibende Betrag reduziert sich im Ausmaß der Aufrechnung nach § 21i Abs. 4.
 (3) Stellt die AMA fest, dass der Beitrag nicht oder nicht in der richtigen Höhe entrichtet wurde, kann sie eine Erhöhung bis zum Zweifachen des Beitrags vorschreiben. Bei der Festsetzung dieser Erhöhung ist zu berücksichtigen, inwieweit dem Beitragsschuldner bei Beachtung der Bestimmungen dieses Bundesgesetzes das Erkennen der Beitragsschuld zugemutet werden konnte und die Nichtentrichtung oder nicht richtige Entrichtung erstmalig oder wiederholt erfolgt ist. Bei verspäteter Entrichtung kann die AMA, soweit es im Einzelfall keine unbillige Härte bedeutet, Säumniszuschläge vorschreiben.
 
 ## § 21h
-<!-- {"label":"§ 21h","id":"NOR40154669","since":"2013-08-01","amended_by":"BGBl. I Nr. 177/2013"} -->
+<!-- {"label":"§ 21h","id":"NOR40250004","since":"2023-01-01","amended_by":"BGBl. I Nr. 209/2022"} -->
 
 **Aufzeichnungspflicht**
 § 21h. (1) Der Beitragsschuldner hat zur Feststellung des Beitrags und der Grundlage seiner Berechnung geeignete Aufzeichnungen zu führen, die mindestens zu enthalten haben:
-- 1. Tag, Monat und Jahr des Entstehens der Beitragsschuld in den Fällen des § 21c Abs. 1 Z 1 bis 4,
-- 2. Flächeneinheiten, aufgeschlüsselt nach einzelnen Kategorien gemäß § 21e Z 8 lit. a und b und deren überwiegender Bebauung mit den einzelnen Gartenbauerzeugnissen im vergangenen Jahr, in den Fällen des § 21c Abs. 1 Z 7,
-- 3. Art und Menge des vermahlenen Getreides in den Fällen des § 21c Abs. 1 Z 2,
-- 4. Art und Menge der übernommenen Erzeugnisse in den Fällen des § 21c Abs. 1 Z 1,
-- 5. Anzahl der geschlachteten Tiere in den Fällen des § 21c Abs. 1 Z 3,
-- 6. Anzahl der gehaltenen Legehennen in den Fällen des § 21c Abs. 1 Z 4,
-- 7. Art und Ausmaß der für die Gemüse-, Obst- und Kartoffelerzeugung genutzten Flächen in den Fällen des § 21c Abs. 1 Z 5 und 6,
-- 8. Anzahl der Flächeneinheiten in den Fällen des § 21c Abs. 1 Z 7,
-- 9. Menge der geernteten Trauben pro Weinwirtschaftsjahr, die mehr als 3 000 l Wein entspricht, in den Fällen des § 21c Abs. 1 Z 8,
-- 10. Menge des abgefüllten und verkauften Weins, soweit diese 3 000 l Wein übersteigt, in Behältnissen mit einem Inhalt bis zu 60 l sowie Verbringung oder Export von Wein in Behältnissen mit einem Inhalt über 60 l außerhalb des Bundesgebietes in den Fällen des § 21c Abs. 1 Z 9,
-- 11. Name und Anschrift des Beitragsschuldners.
+- 1. Tag, Monat und Jahr des Entstehens der Beitragsschuld in den Fällen des § 21c Abs. 1 Z 1 bis 3,
+- 2. Art und Menge des vermahlenen Getreides in den Fällen des § 21c Abs. 1 Z 2,
+- 3. Art und Menge der übernommenen Erzeugnisse in den Fällen des § 21c Abs. 1 Z 1,
+- 4. Anzahl der geschlachteten Tiere in den Fällen des § 21c Abs. 1 Z 3,
+- 5. Art und Ausmaß der landwirtschaftlich oder für die Gemüse, Obst und Speisekartoffelerzeugung oder für Gartenbau genutzten Flächen in den Fällen des § 21c Abs. 1 Z 5 bis 7, wobei der jährlich eingereichte Mehrfachantrag die Führung gesonderter Aufzeichnungen ersetzen kann,
+- 6. Menge der geernteten Trauben pro Weinwirtschaftsjahr, die mehr als 3 000 l Wein entspricht, in den Fällen des § 21c Abs. 1 Z 8,
+- 7. Menge des abgefüllten und verkauften Weins, soweit diese 3 000 l Wein übersteigt, in Behältnissen mit einem Inhalt bis zu 60 l sowie Verbringung oder Export von Wein in Behältnissen mit einem Inhalt über 60 l außerhalb des Bundesgebietes in den Fällen des § 21c Abs. 1 Z 9,
+- 8. Name und Anschrift des Beitragsschuldners.
 (2) Die der AMA im Zusammenhang mit der Beitragserhebung bekanntgewordenen Daten dürfen ohne ausdrückliche schriftliche Zustimmung des Beitragsschuldners nur zur Wahrnehmung der auf Grund dieses Abschnitts durchzuführenden Aufgaben herangezogen werden.
 
 ## § 21i
@@ -399,7 +417,7 @@ die der AMA von der Bundesministerin für Landwirtschaft, Regionen und Tourismus
 (3) Die restlichen Einnahmen aus dem Beitragsaufkommen bei Wein sind der Österreich Wein Marketing GmbH als Finanzierungsanteil des Bundes zur Durchführung von Marketingmaßnahmen im Weinbereich zur Verfügung zu stellen. Soweit diese Einnahmen bei der Österreich Wein Marketing GmbH nicht zur Durchführung von Marketingmaßnahmen im Weinbereich verwendet werden oder werden können, gilt Abs. 2.
 
 ## § 21k
-<!-- {"label":"§ 21k","id":"NOR40250005","since":"2022-12-30","amended_by":"BGBl. I Nr. 209/2022"} -->
+<!-- {"label":"§ 21k","id":"NOR40250016","since":"2023-01-01","amended_by":"BGBl. I Nr. 209/2022"} -->
 
 **Auskunftspflicht und Überprüfung**
 § 21k. (1) Die AMA wird ermächtigt, zur Überprüfung der Einhaltung der Bestimmungen dieses Abschnitts durch ihre Organe oder die von ihr beauftragten Sachverständigen im gesamten Bundesgebiet die in Betracht kommenden Wirtschaftsräume, Betriebsflächen, Transportmittel und Aufzeichnungen zu überprüfen sowie von den Beitragsschuldnern Berichte und Nachweise zu fordern. Insbesondere
@@ -638,7 +656,7 @@ zu bedecken.
 § 39a. Die AMA kann für die Durchführung der ihr gemäß § 3 Abs. 1 zugewiesenen Aufgaben Kapitalgesellschaften in Form von Gesellschaften mit beschränkter Haftung errichten.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40244461","since":"2022-06-11","amended_by":"BGBl. I Nr. 77/2022"} -->
+<!-- {"label":"§ 40","id":"NOR40250014","since":"2023-01-01","amended_by":"BGBl. I Nr. 209/2022"} -->
 
 **Datenverarbeitung und Datenübermittlung**
 § 40. (1) Die AMA kann personenbezogene Daten zu Rinderhaltern und Tierdaten, die im Rahmen der Vollziehung des Systems zur Kennzeichnung und Registrierung von Rindern ermittelt werden, den zur Vollziehung der Tierzuchtgesetze der Länder zuständigen Stellen bzw. deren Beauftragten übermitteln, soweit diese Daten auch eine wesentliche Voraussetzung zur Vollziehung der Tierzuchtgesetze bilden.
@@ -651,6 +669,7 @@ zu bedecken.
 (5) Die AMA kann personenbezogene Daten an gemäß § 39a errichtete Gesellschaften übermitteln, sofern diese Daten für Zweck der Vertragserfüllung inkl. Vertragsanbahnung erforderlich sind. Weiters kann zwischen der AMA und den gemäß § 39a errichteten Gesellschaften diesbezüglich ein wechselseitiger Datenabgleich vorgenommen werden.
 (6) Der AMA sind vom Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz jeweils zu Jahresbeginn die im Veterinärinformationssystem registrierten personenbezogenen Daten der in Österreich gemeldeten Schweineschlachtungen des jeweiligen Vorjahres, getrennt nach Betrieben und unter Angabe der jeweiligen Betriebsnummern, für Zwecke der Vollziehung des § 9 Schlachtkörper-Klassifizierungs-Verordnung 2018, BGBl. II Nr. 23/2019, zu übermitteln.
 (7) Der AMA sind vom Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz jeweils zu Monatsbeginn die im Veterinärinformationssystem registrierten personenbezogenen Daten von Schlachtbetrieben nach § 8 Abs. 3 Z 2 lit. f des Tierseuchengesetzes, RGBl. Nr. 177/1909, der im Vormonat geschlachteten Schweine, Schafe und Ziegen, getrennt nach Stammdaten der Betriebe nach § 8 Abs. 3 Abs. 1 TSG, für Zwecke der Vollziehung des 2. Abschnitts, zu übermitteln.
+(8) Der AMA ist vom Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft jeweils am 1. Jänner, 1. April, 1. Juli und 1. Oktober die Anzahl der behördlich festgelegten Legehennenplätze, getrennt nach Stammdaten der Betriebe nach § 6 der Verordnung über Vermarktungsnormen für Eier, BGBl. II Nr. 365/2009, für Zwecke der Vollziehung des 2. Abschnitts zu übermitteln.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40244462","since":"2022-06-11","amended_by":"BGBl. I Nr. 77/2022"} -->
@@ -673,7 +692,7 @@ zu bedecken.
 (3) Die AMA ist nach Maßgabe ihrer Zuständigkeit von den Verwaltungsbehörden und Gerichten über den Ausgang der bei ihnen auf Grund dieser Bestimmung anhängigen Strafverfahren zu verständigen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40250017","since":"2022-12-30","amended_by":"BGBl. I Nr. 209/2022"} -->
+<!-- {"label":"§ 43","id":"NOR40250018","since":"2023-01-01","amended_by":"BGBl. I Nr. 209/2022"} -->
 
 **Inkrafttreten**
 § 43. (1) Dieses Bundesgesetz tritt
