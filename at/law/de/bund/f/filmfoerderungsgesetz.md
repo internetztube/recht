@@ -298,9 +298,9 @@ Die Direktorin bzw. der Direktor hat ordnungsgemäß eingebrachte Förderungsans
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40250204","since":"2023-01-01","amended_by":"BGBl. I Nr. 219/2022"} -->
 
-**Schlußbestimmungen**
+**Schlussbestimmungen**
 § 18. (1) Dieses Bundesgesetz tritt am 1. Jänner 1981 in Kraft.
-(2) Staatsangehörige von Vertragsparteien des AEUV und des EWR sind österreichischen Staatsbürgerinnen/Staatsbürgern gleichgestellt.
+(2) Staatsangehörige von Vertragsparteien des AEUV, des EWR und der Schweiz sind österreichischen Staatsbürgerinnen und Staatsbürgern gleichgestellt.
 (3) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 (4) Die Bestimmungen der §§ 1, 2, 2a, 4, 5, 6, 7, 8, 10, 11, 11a, 12, 14, 17, 18 und 19 samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 170/2004 treten mit 1. Jänner 2005 in Kraft.
 (5) Innerhalb von drei Monaten nach In-Kraft-Treten des Bundesgesetzes, BGBl. I Nr. 170/2004, sind der Aufsichtsrat und die Projektkommission neu zu konstituieren. Bis zur Neukonstituierung der beiden Organe fungieren die bisherigen Mitglieder des Kuratoriums als Mitglieder des Aufsichtsrates und die bisherigen Mitglieder der Auswahlkommission als Mitglieder der Projektkommission. Auch für diese Übergangszeit ist für die Beschlussfassung in der Projektkommission § 6 Abs. 5 in der Fassung des Bundesgesetzes, BGBl. I Nr. 170/2004, anzuwenden.
