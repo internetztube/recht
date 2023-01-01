@@ -13,9 +13,9 @@ language_status: "official"
 # Verlängerung der Bestimmungen über die Abgabe von SARS-CoV-2-Antigentests zur Eigenanwendung durch öffentliche Apotheken
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40244791","since":"2022-07-01"} -->
+<!-- {"label":"§ 1","id":"NOR40250223","since":"2023-01-01","amended_by":"BGBl. II Nr. 511/2022"} -->
 
-§ 1. Das Außerkrafttreten der §§ 742b ASVG, 380b GSVG, 374b BSVG und 261b B-KUVG samt Überschriften wird bis 31. Dezember 2022 verschoben.
+§ 1. Das Außerkrafttreten der §§ 742b ASVG, 380b GSVG, 374b BSVG und 261b B-KUVG samt Überschriften wird bis 30. Juni 2023 verschoben.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40250224","since":"2022-12-31","amended_by":"BGBl. II Nr. 511/2022"} -->
