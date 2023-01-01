@@ -1880,7 +1880,7 @@ sein. Insbesondere darf eine Werbung, die eine Aufforderung zum Erwerb von Antei
 (3) Soweit Anteilscheine nicht von der Verwaltungsgesellschaft verwahrt werden oder diese die Übermittlung von Informationen selbst nicht vornehmen kann, hat sie den depotführenden Stellen der Anteilinhaber die Informationen in angemessener Weise für eine Übermittlung an die Anteilinhaber bereitzustellen. Die depotführenden Stellen haben die Informationen unverzüglich nach der Bereitstellung den Anteilinhabern zu übermitteln.
 
 ## § 134
-<!-- {"label":"§ 134","id":"NOR40195270","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 134","id":"NOR40245909","since":"2023-01-01","amended_by":"BGBl. I Nr. 112/2022"} -->
 
 **3. Abschnitt**
 **Wesentliche Informationen für den Anleger – Kundeninformationsdokument**
@@ -1890,6 +1890,7 @@ sein. Insbesondere darf eine Werbung, die eine Aufforderung zum Erwerb von Antei
 (3) Aufgrund des KID, einschließlich der Übersetzung, alleine kann der Anleger noch keine zivilrechtliche Haftung ableiten, es sei denn, die Informationen sind irreführend, unrichtig oder nicht mit den einschlägigen Teilen des Prospekts vereinbar. Das KID muss eine eindeutige diesbezügliche Warnung enthalten.
 (4) Das KID ist kurz zu halten und in allgemein verständlicher Sprache abzufassen. Es ist in einem einheitlichen Format zu erstellen, um Vergleiche zu ermöglichen, und in einer Weise zu präsentieren, die für Kleinanleger im Sinne von § 1 Z 36 WAG 2018 aller Voraussicht nach verständlich ist. Dabei sind die Vorgaben der Verordnung (EU) Nr. 583/2010 einzuhalten. Die FMA kann mittels Verordnung unter Berücksichtigung der europäischen Gepflogenheiten in diesem Bereich nähere Angaben zu Art. 8 und Art. 10 Abs. 2 Buchstabe b sowie Annex I der Verordnung (EU) Nr. 583/2010 insbesondere im Hinblick auf die Übergangsbestimmungen, die Beschreibung eines synthetischen Indikators, auf die Risikokategorien, die Wertentwicklungen des OGAW sowie die laufenden Kosten festlegen.
 (5) Das KID ist in allen Mitgliedstaaten, in denen der Vertrieb der OGAW-Anteile gemäß § 139 notifiziert wurde, abgesehen von der Übersetzung, ohne Änderungen oder Ergänzungen zu verwenden.
+(6) Hat die Verwaltungsgesellschaft oder gegebenenfalls Investmentgesellschaft ein Basisinformationsblatt im Sinne der Verordnung (EU) Nummer 1286/2014 über Basisinformationsblätter für verpackte Anlageprodukte für Kleinanleger und Versicherungsanlageprodukte (PRIIP), ABl. Nr. L 352 vom 09.12.2014 S. 1 für ein Anlageprodukt erstellt, ist kein Kundeninformationsdokument gemäß Abs. 1 zu erstellen und gelten die Vorgaben der Abs. 2 bis 5 und des § 135 als erfüllt.
 
 ## § 135
 <!-- {"label":"§ 135","id":"NOR40173469","since":"2016-03-18","amended_by":"BGBl. I Nr. 115/2015"} -->
@@ -1932,7 +1933,7 @@ Die Rechenschaftsberichte und Halbjahresberichte müssen der Öffentlichkeit an 
 (5) Im Fall von Veröffentlichungen in elektronischer Form gemäß Abs. 4 Z 3 und 4 mit Ausnahme der nach Abs. 3 zu veröffentlichenden Angaben (Ausgabe- und Rücknahmepreis) muss dem Anleger von der Verwaltungsgesellschaft, vom Anbieter, von der die Zulassung zum Handel beantragenden Person oder von den Finanzintermediären, die die Anteile platzieren oder verkaufen, auf Verlangen eine Papierversion kostenlos zur Verfügung gestellt werden. Im Fall einer Veröffentlichung in Papierform gemäß Abs. 4 Z 2 hat die Verwaltungsgesellschaft auf Verlangen des Anlegers eine elektronische Version gemäß § 133 zu übermitteln.
 
 ## § 137
-<!-- {"label":"§ 137","id":"NOR40239679","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
+<!-- {"label":"§ 137","id":"NOR40245910","since":"2023-01-01","amended_by":"BGBl. I Nr. 112/2022"} -->
 
 **Information an die FMA**
 § 137. (1) Ein in Österreich bewilligter OGAW hat der FMA
@@ -1942,9 +1943,10 @@ Die Rechenschaftsberichte und Halbjahresberichte müssen der Öffentlichkeit an 
 zu übermitteln. Die in Z 1 und 2 genannten Unterlagen sind der FMA im Wege der Meldestelle (§ 23 KMG 2019) gemäß § 129 Abs. 2 zu übermitteln. Auf Ersuchen der zuständigen Behörden des Herkunftmitgliedstaates der Verwaltungsgesellschaft hat der OGAW die Unterlagen gemäß Z 1 bis 3 auch diesen Behörden zu Verfügung zu stellen.
 (2) Zusätzlich zu den in Abs. 1 genannten Unterlagen hat der in Österreich bewilligte Feeder-OGAW der FMA den Prospekt, das in § 134 genannte KID einschließlich jeder einschlägigen Änderung sowie die Rechenschaftsberichte und Halbjahresberichte des Master-OGAW innerhalb der Fristen des Abs. 3 in deutscher oder englischer Sprache oder sonst entsprechend dem Sprachenregime gemäß Art. 27 der Verordnung (EU) 2017/1129 zu übermitteln.
 (3) Der geprüfte Rechenschaftsbericht und der Prüfbericht über den Rechenschaftsbericht oder im Falle der Abwicklung der Abwicklungsbericht und der Prüfbericht über den Abwicklungsbericht sind von der Verwaltungsgesellschaft längstens innerhalb von vier Monaten nach Abschluss des Rechnungsjahres des OGAW der FMA vorzulegen. Der Halbjahresbericht ist der FMA innerhalb von zwei Monaten nach Ende des Berichtszeitraumes vorzulegen.
+(4) Hat die Verwaltungsgesellschaft oder gegebenenfalls Investmentgesellschaft ein Basisinformationsblatt im Sinne der Verordnung (EU) Nummer 1286/2014 erstellt, ist kein Kundeninformationsdokument gemäß Abs. 1 und 2 zu übermitteln und gemäß Abs. 1 zur Verfügung zu stellen.
 
 ## § 138
-<!-- {"label":"§ 138","id":"NOR40239680","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
+<!-- {"label":"§ 138","id":"NOR40245911","since":"2023-01-01","amended_by":"BGBl. I Nr. 112/2022"} -->
 
 **Zeitpunkt und Art der Bereitstellung von Prospekt, KID und Rechenschaftsberichten für die Anleger**
 § 138. (1) Die Verwaltungsgesellschaft hat für jeden OGAW, den sie verwaltet und den sie direkt oder über eine andere natürliche oder juristische Person, die in ihrem Namen und unter ihrer vollen und unbedingten Haftung handelt, verkauft, den Anlegern rechtzeitig vor der angebotenen Zeichnung der Anteile des OGAW
@@ -1964,6 +1966,7 @@ zur Verfügung zu stellen.
 (5) Unbeschadet der Pflichten gemäß Abs. 2 bis 4 ist den Anteilinhabern auf Anfrage und kostenlos eine Papierfassung des Kundeninformationsdokuments in aktueller Fassung, des Prospektes, des Rechenschaftsberichtes und Halbjahresberichts, im Falle der Abwicklung des Abwicklungsberichts und im Falle eines Master-Feeder-OGAW weiters des Prospektes sowie des Rechenschaftsberichtes und Halbjahresberichts, im Falle der Abwicklung des Abwicklungsberichts des Master-OGAW durch den Feeder-OGAW zur Verfügung zu stellen.
 (6) Weiters ist im Falle einer Verschmelzung den Anteilinhabern des übertragenden OGAW eine aktuelle Fassung des Kundeninformationsdokuments des übernehmenden OGAW gemäß § 133 zu dem in § 120 Abs. 6 angegebenen Zeitpunkt zur Verfügung zu stellen. Werden aufgrund der vorgeschlagenen Verschmelzung Änderungen am Kundeninformationsdokument für die Anleger des übernehmenden OGAW vorgenommen, so ist das geänderte Kundeninformationsdokument den Anteilinhabern des übernehmenden OGAW gemäß § 133 zu dem in § 120 Abs. 6 angegebenen Zeitpunkt zu übermitteln.
 (7) Ein in Österreich bewilligter OGAW hat den Anlegern in Österreich sämtliche Unterlagen und Informationen gemäß diesem Hauptstück jedenfalls in deutscher Sprache zur Verfügung zu stellen. Im Hinblick auf einen in einem anderen Mitgliedstaat bewilligten OGAW gilt § 142.
+(8) Hat die Verwaltungsgesellschaft oder gegebenenfalls Investmentgesellschaft ein Basisinformationsblatt im Sinne der Verordnung (EU) Nummer 1286/2014 bereitgestellt und auf ihrer Website veröffentlicht, gelten die Vorgaben gemäß Abs. 1 Z 1, Abs. 2, Abs. 3 Z 1, Abs. 5 und Abs. 6 als erfüllt. Abs. 4 ist mit der Maßgabe anzuwenden, dass die im Basisinformationsdokument beschriebene Form zu befolgen ist.
 
 ## § 139
 <!-- {"label":"§ 139","id":"NOR40245912","since":"2022-07-20","amended_by":"BGBl. I Nr. 112/2022"} -->
@@ -2038,7 +2041,7 @@ Die in Z 1 und 2 genannten Informationen enthalten eine eindeutige Beschreibung 
 (4) Für die Bearbeitung der Anzeige gemäß Abs. 1 ist an die FMA eine Gebühr von 750 Euro zu entrichten. Diese Gebühr erhöht sich bei Fonds, die mehrere Teilfonds enthalten (Umbrella-Fonds), ab dem zweiten bis zum zehnten Teilfonds für jeden weiteren Teilfonds um 150 Euro und ab dem elften bis zum 15. Teilfonds für jeden weiteren Teilfonds um 100 Euro. Gebührenbeiträge, die nicht spätestens am Fälligkeitstag entrichtet wurden, sind vollstreckbar. Die FMA hat einen als Exekutionstitel geltenden Rückstandsausweis auszufertigen. Dieser hat Namen und Anschrift des Gebührenpflichtigen, den Betrag der Schuld und den Vermerk zu enthalten, dass die Schuld vollstreckbar geworden ist. Die nicht fristgerechte Entrichtung der Gebühr ist ein Vertriebsuntersagungsgrund gemäß § 162 Abs. 3.
 
 ## § 142
-<!-- {"label":"§ 142","id":"NOR40216226","since":"2019-07-21","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 142","id":"NOR40245913","since":"2023-01-01","amended_by":"BGBl. I Nr. 112/2022"} -->
 
 **Informationspflichten des in einem anderen Mitgliedstaat bewilligten OGAW**
 § 142. (1) Ein in einem anderen Mitgliedstaat bewilligter OGAW, der seine Anteile in Österreich vertreibt, hat den Anlegern in Österreich alle Informationen und Unterlagen sowie deren Änderungen zur Verfügung zu stellen, die er gemäß Kapitel IX der Richtlinie 2009/65/EG den Anlegern in seinem Herkunftmitgliedstaat zur Verfügung stellen muss, und zwar:
@@ -2047,6 +2050,7 @@ Die in Z 1 und 2 genannten Informationen enthalten eine eindeutige Beschreibung 
 - 3. andere Informationen oder Unterlagen als das in § 134 genannte Kundeninformationsdokument sowie dessen Änderungen sind nach Wahl des OGAW in die deutsche Sprache oder in die englische Sprache oder in eine Sprache entsprechend dem Sprachenregime gemäß Art. 27 der Verordnung (EU) 2017/1129 zu übersetzen; und
 - 4. Übersetzungen von Informationen und Unterlagen gemäß Z 2 und 3 sind unter der Verantwortung des OGAW zu erstellen und müssen den Inhalt der ursprünglichen Informationen getreu wiedergeben.
 (2) Die Häufigkeit der Veröffentlichung der Ausgabe-, Verkaufs- oder Rücknahmepreise für die OGAW-Anteile richtet sich nach den Rechts- und Verwaltungsvorschriften des Herkunftmitgliedstaats des OGAW.
+(3) Hat die Verwaltungsgesellschaft oder gegebenenfalls Investmentgesellschaft ein Basisinformationsblatt im Sinne der Verordnung (EU) Nr. 1286/2014 erstellt, gehört das Kundeninformationsdokument nicht zu den Informationen und Unterlagen gemäß Abs. 1, die gemäß Kapitel IX der Richtlinie 2009/65/EG den Anlegern zur Verfügung zu stellen sind.
 
 ## § 143
 <!-- {"label":"§ 143","id":"NOR40243398","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
@@ -2748,7 +2752,7 @@ Die Bestimmungen des VStG bleiben durch diesen Paragrafen unberührt.
 - 4. Die Herausgabeansprüche gemäß Z 3 verjähren mit Ablauf des 31. Dezember 2032.
 
 ## § 196
-<!-- {"label":"§ 196","id":"NOR40245914","since":"2022-08-01","amended_by":"BGBl. I Nr. 112/2022"} -->
+<!-- {"label":"§ 196","id":"NOR40245917","since":"2023-01-01","amended_by":"BGBl. I Nr. 112/2022"} -->
 
 **Verweise und Verordnungen**
 § 196. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden, außer es ist ausdrücklich anderes angeordnet.
@@ -2782,7 +2786,7 @@ Die Bestimmungen des VStG bleiben durch diesen Paragrafen unberührt.
 (4) Soweit in anderen Bundesgesetzen auf Bestimmungen des InvFG 1993 verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## § 196a
-<!-- {"label":"§ 196a","id":"NOR40245915","since":"2022-08-01","amended_by":"BGBl. I Nr. 112/2022"} -->
+<!-- {"label":"§ 196a","id":"NOR40245918","since":"2023-01-01","amended_by":"BGBl. I Nr. 112/2022"} -->
 
 **Umsetzungshinweis**
 § 196a. (1) Mit dem Bundesgesetz BGBl. I Nr. 77/2011 werden
