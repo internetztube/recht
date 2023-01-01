@@ -366,11 +366,6 @@ Wird eine der in den Z 1 und 2 genannten Tätigkeiten nach erfolgter Bestellung 
 (2) Ergibt sich auch hiebei nicht die erforderliche Stimmenmehrheit, ist eine neue Abstimmung vorzunehmen, bei der die gestellten Anträge nötigenfalls in mehrere Fragepunkte zu zerlegen sind.
 (3) Der über einen Punkt gefasste Beschluss ist der Beratung und Beschlussfassung über alle folgenden Punkte in der Art zugrunde zu legen, dass ihn auch die Stimmführer, die dem früheren Beschluss nicht zugestimmt haben, als Grundlage anzunehmen und danach weiter abzustimmen haben.
 
-## § 34
-<!-- {"label":"§ 34","id":"NOR40147820","since":"2014-01-01"} -->
-
-§ 34. Eine Wiederaufnahme des Verfahrens kann nur in den Fällen der Art. 137, 143 und 144 B-VG stattfinden. Über ihre Zulässigkeit entscheidet der Verfassungsgerichtshof in nichtöffentlicher Sitzung.
-
 ## § 35
 <!-- {"label":"§ 35","id":"NOR40166292","since":"2015-01-01","amended_by":"BGBl. I Nr. 92/2014"} -->
 
@@ -383,7 +378,7 @@ Wird eine der in den Z 1 und 2 genannten Tätigkeiten nach erfolgter Bestellung 
 § 36. Für Exekutionen, die auf Grund des Art. 126a, des Art. 127c Z 1 oder des Art. 137 B-VG durchzuführen sind, bildet das Erkenntnis des Verfassungsgerichtshofes den Exekutionstitel.
 
 ## § 36a
-<!-- {"label":"§ 36a","id":"NOR40153313","since":"2013-08-01","amended_by":"BGBl. I Nr. 122/2013"} -->
+<!-- {"label":"§ 36a","id":"NOR40245702","since":"2023-01-01","amended_by":"BGBl. I Nr. 125/2022"} -->
 
 **2. Hauptstück**
 **Besondere Bestimmungen**
