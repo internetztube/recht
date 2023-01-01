@@ -1201,8 +1201,8 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 - b) 3 000 Euro, wenn die Umsatzerlöse des Antragstellers in den zwölf Monaten vor dem letzten Abschlussstichtag den Betrag von 400 000 Euro überschreiten,
 - c) 5 000 Euro, wenn die Umsatzerlöse des Antragstellers in den zwölf Monaten vor dem letzten Abschlussstichtag den Betrag von 700 000 Euro überschreiten,
 - d) 10 000 Euro, wenn die Umsatzerlöse des Antragstellers in den zwölf Monaten vor dem letzten Abschlussstichtag den Betrag nach § 221 Abs. 1 Z 2 UGB überschreiten,
-- e) 20 000 Euro, wenn die Umsatzerlöse des Antragstellers in den zwölf Monaten vor dem letzten Abschlussstichtag den Betrag nach § 221 Abs. 2 Z 2 UGB überschreiten oder wenn der Antragsteller oder einer von mehreren Antragstellern Teil eines Konzerns iSd UGB ist, für den eine Verpflichtung zur Aufstellung eines Konzernabschlusses gemäß § 244 iVm § 246 UGB besteht.
-Wird der Antrag von mehreren Parteien gestellt, so sind sie Gesamtschuldner. Für die Höhe des Beitrages ist die Summe ihrer Umsatzerlöse maßgebend.
+- e) 20 000 Euro, wenn die Umsatzerlöse des Antragstellers in den zwölf Monaten vor dem letzten Abschlussstichtag den Betrag nach § 221 Abs. 2 Z 2 UGB überschreiten oder wenn der Antragsteller oder einer von mehreren Antragstellern Teil eines Konzerns ist, für den eine Verpflichtung zur Aufstellung eines Konzernabschlusses gemäß § 244 iVm § 246 UGB oder einer vergleichbaren Bestimmung ausländischen Rechts besteht.
+Wird der Antrag von mehreren Parteien gestellt, so sind sie Gesamtschuldner. Für die Höhe des Beitrages ist die Summe ihrer Umsatzerlöse maßgebend, soweit nicht mindestens ein Antragsteller Teil eines Konzerns ist (lit. e zweiter Fall).
 (11) Der Verwaltungskostenbeitrag beträgt lediglich 500 Euro, wenn der Antrag
 - a) zurückgewiesen,
 - b) gemäß § 85 Abs. 2 als zurückgenommen erklärt oder
@@ -1561,7 +1561,7 @@ Unternehmer haben jede Änderung der tatsächlichen Verhältnisse für die Erlas
 - b) zur Prüfung, ob die Voraussetzungen für eine Wiederaufnahme des Verfahrens (§ 303) gegeben sind;
 - c) im Beschwerdeverfahren auf Veranlassung (§ 269 Abs. 2) des Verwaltungsgerichtes, jedoch nur zur Prüfung der Begründung der Bescheidbeschwerde (§ 250 Abs. 1 lit. d) oder neuer Tatsachen und Beweise (§ 270);
 - d) zur Durchführung der noch erforderlichen Ermittlungen nach einer Aufhebung und Zurückverweisung der Sache gemäß § 278 Abs. 1;
-(Anm.: lit. e tritt mit 1.1.2023 in Kraft)
+- e) aufgrund eines Amts- oder Rechtshilfeersuchens oder einer grenzüberschreitenden Zusammenarbeit nach dem Recht der Europäischen Union.
 (3a) Für ein Veranlagungsjahr bzw. – bei nicht zu veranlagenden Abgaben – für ein Kalenderjahr, für das ein Bescheid gemäß § 153d gilt, darf ein Prüfungsauftrag ohne Zustimmung des Abgabepflichtigen nur erteilt werden
 - 1. zur Prüfung von Abgabenarten, die nicht von einem Auftrag zur begleitenden Kontrolle (§ 153f Abs. 3) umfasst waren,
 - 2. aufgrund eines Amts- oder Rechtshilfeersuchens oder einer grenzüberschreitenden Zusammenarbeit nach dem Recht der Europäischen Union,
@@ -2099,7 +2099,7 @@ Liegen die Voraussetzungen für eine bescheidmäßige Festsetzung gemäß § 201
 § 205. (1) Differenzbeträge an Einkommensteuer und Körperschaftsteuer, die sich aus Abgabenbescheiden unter Außerachtlassung von Anzahlungen (Abs. 3), nach Gegenüberstellung mit Vorauszahlungen oder mit der bisher festgesetzt gewesenen Abgabe ergeben, sind für den Zeitraum ab 1. Oktober des dem Jahr des Entstehens des Abgabenanspruchs folgenden Jahres bis zum Zeitpunkt der Bekanntgabe dieser Bescheide zu verzinsen (Anspruchszinsen). Dies gilt sinngemäß für Differenzbeträge aus
 - a) Aufhebungen von Abgabenbescheiden,
 - b) Bescheiden, die aussprechen, dass eine Veranlagung unterbleibt,
-- c) auf Grund völkerrechtlicher Verträge oder gemäß § 240 Abs. 3 erlassenen Rückzahlungsbescheiden.
+- c) auf Grund völkerrechtlicher Verträge oder gemäß § 240 Abs. 3 oder 4 erlassenen Rückzahlungsbescheiden.
 (2) Die Anspruchszinsen betragen pro Jahr 2% über dem Basiszinssatz. Anspruchszinsen, die den Betrag von 50 Euro nicht erreichen, sind nicht festzusetzen. Anspruchszinsen sind für einen Zeitraum von höchstens 48 Monaten festzusetzen.
 (3) Der Abgabepflichtige kann, auch wiederholt, auf Einkommensteuer oder Körperschaftsteuer Anzahlungen dem Finanzamt bekannt geben. Anzahlungen sowie Mehrbeträge zu bisher bekannt gegebenen Anzahlungen gelten für die Verrechnung nach § 214 am Tag der jeweiligen Bekanntgabe als fällig. Wird eine Anzahlung in gegenüber der bisher bekannt gegebenen Anzahlung verminderter Höhe bekannt gegeben, so wirkt die hieraus entstehende, auf die bisherige Anzahlung zu verrechnende Gutschrift auf den Tag der Bekanntgabe der verminderten Anzahlung zurück. Entrichtete Anzahlungen sind auf die Einkommensteuer- bzw. Körperschaftsteuerschuld höchstens im Ausmaß der Nachforderung zu verrechnen. Soweit keine solche Verrechnung zu erfolgen hat, sind die Anzahlungen gutzuschreiben; die Gutschrift wird mit Bekanntgabe des im Abs. 1 genannten Bescheides wirksam. Mit Ablauf des Zeitraumes des Abs. 2 dritter Satz sind noch nicht verrechnete und nicht bereits gutgeschriebene Anzahlungen gutzuschreiben.
 (4) Die Bemessungsgrundlage für Anspruchszinsen zu Lasten des Abgabepflichtigen (Nachforderungszinsen) wird durch Anzahlungen in ihrer jeweils maßgeblichen Höhe vermindert. Anzahlungen (Abs. 3) mindern die Bemessungsgrundlage für die Anspruchszinsen nur insoweit, als sie entrichtet sind.
@@ -2551,7 +2551,8 @@ wenn dies zu einer ungerechtfertigten Bereicherung des Abgabepflichtigen führen
 - b) ein Ausgleich im Wege der Veranlagung erfolgt ist,
 - c) ein Ausgleich im Wege der Veranlagung zu erfolgen hat oder im Fall eines Antrages auf Veranlagung zu erfolgen hätte.
 Der Antrag kann bis zum Ablauf des fünften Kalenderjahres, das auf das Jahr der Einbehaltung folgt, gestellt werden. Soweit nicht § 61 Abs. 4 anzuwenden ist, ist für die Rückzahlung jene Abgabenbehörde zuständig, der die Erhebung der betroffenen Abgabe obliegt.
-(Anm.: Abs. 4 bis 6 aufgehoben durch BGBl. I Nr. 142/2000)
+(4) Auf Antrag des Abgabepflichtigen hat die Rückzahlung des einbehaltenen und entrichteten Betrages aufgrund eines Abkommens zur Vermeidung der Doppelbesteuerung insoweit zu erfolgen, als nicht ein Ausgleich im Wege der Veranlagung erfolgt ist oder zu erfolgen hat. Der Antrag kann ungeachtet allfälliger im Abkommen vereinbarter kürzerer Fristen bis zum Ablauf des fünften Kalenderjahres, das auf das Jahr der Einbehaltung folgt, gestellt werden. Abweichend davon und ungeachtet der Verjährung ist der Antrag bis zum Ablauf eines Jahres nach Bekanntgabe des Bescheides zulässig, wenn der Rückzahlungsanspruch auf einem Bescheid gemäß § 48 Abs. 2 oder 4 beruht. Im Haftungsweg nachgeforderte Beträge sind nur insoweit rückzuzahlen, als sie dem Abzugsverpflichteten (§ 78, § 95 Abs. 2 oder § 100 Abs. 2 EStG 1988) vom Abgabepflichtigen ersetzt wurden.
+(Anm.: Abs. 5 und 6 aufgehoben durch BGBl. I Nr. 142/2000)
 
 ## § 240a
 <!-- {"label":"§ 240a","id":"NOR40246320","since":"2023-01-01","amended_by":"BGBl. I Nr. 108/2022"} -->

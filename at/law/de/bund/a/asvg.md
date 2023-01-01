@@ -167,15 +167,16 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
   - b) ihre Ausbildung im Rahmen eines der Vollversicherung unterliegenden Dienstverhältnisses nach §§ 25 oder 26g MABG durchgeführt wird oder
   - c) sie ihre Ausbildung zu einem Pflegeassistenzberuf (§ 82 GuKG) an einer Schule im Sinne des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, oder an einer Privatschule im Sinne des Privatschulgesetzes, BGBl. Nr. 244/1962, absolvieren;
 - 17. die nach § 2 Abs. 2a Z 3 FSVG pflichtversicherten Ärzte und Ärztinnen.
-- 17. die Zusteller/innen von Zeitungen und sonstigen Druckwerken.
+- 18. die Zusteller/innen von Zeitungen und sonstigen Druckwerken;
+- 19. die Arbeitnehmer/innen nach dem GeoSphere Austria-Gesetz (GSAG), BGBl. I Nr. 60/2022.
 (2) Ein Beschäftigungsverhältnis gilt als geringfügig, wenn daraus im Kalendermonat kein höheres Entgelt als 425,70 € (Anm. 1) gebührt. An die Stelle dieses Betrages tritt ab Beginn jedes Beitragsjahres (§ 242 Abs. 10) der unter Bedachtnahme auf § 108 Abs. 6 mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1) vervielfachte Betrag.
 (3) Kein geringfügiges Beschäftigungsverhältnis liegt vor, wenn
 - 1. das im Kalendermonat gebührende Entgelt den in Abs. 2 genannten Betrag nur deshalb nicht übersteigt, weil infolge Arbeitsmangels im Betrieb die sonst übliche Zahl von Arbeitsstunden nicht erreicht wird (Kurzarbeit) oder die für mindestens einen Monat oder auf unbestimmte Zeit vereinbarte Beschäftigung im Lauf des betreffenden Kalendermonates begonnen oder geendet hat oder unterbrochen wurde;
 - 2. es sich um eine Beschäftigung als HausbesorgerIn nach dem Hausbesorgergesetz, BGBl. Nr. 16/1970, handelt, außer während der Zeit eines Beschäftigungsverbotes nach den §§ 3 und 5 des Mutterschutzgesetzes 1979 (MSchG), BGBl. Nr. 221/1979, oder einer Karenz nach dem MSchG oder dem Väter-Karenzgesetz (VKG), BGBl. Nr. 651/1989, oder bei Anspruch auf Wochen- oder Sonderwochengeld.
 (_________________
-Anm. 1: gemäß BGBl. II Nr. 348/2019 für 2020: 460,66 €
-gemäß BGBl. II Nr. 576/2020 für 2021: 475,86 €
-gemäß BGBl. II Nr. 590/2021 für 2022: 485,85 €)
+Anm. 1: gemäß BGBl. II Nr. 459/2022 für 2023: 500,91 €
+gemäß BGBl. II Nr. 407/2023 für 2024: 518,44 €
+gemäß BGBl. II Nr. 417/2024 für 2025: 551,1 €)
 
 ## § 5a
 <!-- {"label":"§ 5a","id":"NOR40211199","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
@@ -217,7 +218,7 @@ gemäß BGBl. II Nr. 590/2021 für 2022: 485,85 €)
 (Anm.: lit. b aufgehoben durch Art. 1 Z 12, BGBl. I Nr. 100/2018)
   - c) die öffentlichen Verwalter, soweit sie unmittelbar vor ihrer Bestellung zu öffentlichen Verwaltern ausschließlich selbständig erwerbstätig gewesen sind;
 (Anm.: lit. d aufgehoben durch BGBl. I Nr. 139/1997)
-- 4. in der Pensionsversicherung, wenn das ihnen aus einem oder mehreren Beschäftigungsverhältnissen im Sinne der lit. a bis o im Kalendermonat gebührende Entgelt den im § 5 Abs. 2 genannten Betrag übersteigt
+- 4. in der Pensionsversicherung, wenn das ihnen aus einem oder mehreren Beschäftigungsverhältnissen im Sinne der lit. a bis p im Kalendermonat gebührende Entgelt den im § 5 Abs. 2 genannten Betrag übersteigt
   - a) die Vertragsbediensteten des Bundes, deren Dienstverhältnis gemäß dem Vertragsbedienstetengesetz 1948 nach Ablauf des 31. Dezember 1998 begründet wird;
 (Anm.: lit. b aufgehoben durch BGBl. I Nr. 62/2010)
   - c) Bedienstete der Länder, Gemeindeverbände und Gemeinden,
@@ -238,6 +239,7 @@ gemäß BGBl. II Nr. 590/2021 für 2022: 485,85 €)
   - m. Beschäftigte jener Betriebe, für deren Beschäftigte die Betriebskrankenkasse Pengg am 31. Dezember 2001 die Pflichtversicherung in der Krankenversicherung durchgeführt hat;
   - n. die Bediensteten der WIENER LINIEN GmbH Co KG sowie die dieser Gesellschaft zur Dienstleistung zugewiesenen, in einem bis 31. Dezember 2000 durch Vertrag begründeten Dienstverhältnis zur Gemeinde Wien stehenden Beschäftigten;
   - o) die freien Dienstnehmer/innen nach § 1 Abs. 6 BKUVG;
+  - p) die Arbeitnehmer/innen nach dem GSAG.
 - 5. in der Pensionsversicherung überdies Lehrlinge, sofern sie nach den Vorschriften über die Krankenversicherung öffentlich Bediensteter bei der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau versichert sind.
 
 ## § 8
@@ -1421,7 +1423,7 @@ Sofern § 1 Z 10 der Ausländerbeschäftigungsverordnung, BGBl. Nr. 609/1990, an
   - f) für die übrigen Vollversicherten 7,65%,
   - g) für Lehrlinge 3,35%
 der allgemeinen Beitragsgrundlage;
-- 2. in der Unfallversicherung 1,2%
+- 2. in der Unfallversicherung 1,1%
 der allgemeinen Beitragsgrundlage;
 - 3. in der Pensionsversicherung 22,8%
 der allgemeinen Beitragsgrundlage.
