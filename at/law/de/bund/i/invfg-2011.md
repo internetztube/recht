@@ -2782,6 +2782,7 @@ Die Bestimmungen des VStG bleiben durch diesen Paragrafen unberührt.
 - 24. Verordnung (EU) 2019/2088 über nachhaltigkeitsbezogene Offenlegungspflichten im Finanzdienstleistungssektor, ABl. Nr. L 17 vom 09.12.2019 S. 1, in der Fassung der Verordnung (EU) 2020/852, ABl. Nr. L 198 vom 22.06.2020 S. 13;
 - 25. Verordnung (EU) 2020/852 über die Einrichtung eines Rahmens zur Erleichterung nachhaltiger Investitionen und zur Änderung der Verordnung (EU) 2019/2088, ABl. Nr. L 198 vom 22.06.2020 S. 13;
 - 26. Delegierte Richtlinie (EU) 2021/1270 zur Änderung der Richtlinie 2010/43/EU in Bezug auf die von Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) zu berücksichtigenden Nachhaltigkeitsrisiken und – faktoren, ABl. Nr. L 277 vom 02.08.2021 S. 141;
+- 27. Verordnung (EU) Nr. 1286/2014 über Basisinformationsblätter für verpackte Anlageprodukte für Kleinanleger und Versicherungsanlageprodukte (PRIIP), ABl. Nr. L 352 vom 09.12.2014 S. 1 in der Fassung der Verordnung (EU) 2019/1156 zur Erleichterung des grenzüberschreitenden Vertriebs von Organismen für gemeinsame Anlagen und zur Änderung der Verordnungen (EU) Nr. 345/2013, (EU) Nr. 346/2013 und (EU) Nr. 1286/2014, ABl. Nr. L 188 vom 12.07.2019 S. 55.
 (3) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
 (4) Soweit in anderen Bundesgesetzen auf Bestimmungen des InvFG 1993 verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes.
 
@@ -2810,6 +2811,7 @@ geschaffen.
 - 1. der Verordnung (EU) 2019/2088 über nachhaltigkeitsbezogene Offenlegungspflichten im Finanzdienstleistungssektor, ABl. Nr. L 17 vom 09.12.2019 S. 1, in der Fassung der Verordnung (EU) 2020/852, ABl. Nr. L 198 vom 22.06.2020 S. 13, und
 - 2. der Verordnung (EU) 2020/852 über die Einrichtung eines Rahmens zur Erleichterung nachhaltiger Investitionen und zur Änderung der Verordnung (EU) 2019/2088, ABl. Nr. L 198 vom 22.06.2020 S. 13.
 (7) Das Bundesgesetz BGBl. I Nr. 112/2022 dient dem Wirksamwerden der delegierten Richtlinie (EU) 2021/1270 vom 21. April 2021 zur Änderung der Richtlinie 2010/43/EU in Bezug auf die von Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) zu berücksichtigenden Nachhaltigkeitsrisiken und – faktoren, ABl. Nr. L 277 vom 02.08.2021 S. 141.
+(8) Das Bundesgesetz BGBl. I Nr. 112/2022 dient dem Wirksamwerden der Richtlinie (EU) 2021/2261 zur Änderung der Richtlinie 2009/65/EG im Hinblick auf die Verwendung von Basisinformationsblättern durch Verwaltungsgesellschaften von Organismen für gemeinsame Anlagen in Wertpapieren (OGAW), ABl. Nr. L 455 vom 20.12.2021 S. 15.
 
 ## § 197
 <!-- {"label":"§ 197","id":"NOR40130946","since":"2011-09-01"} -->
