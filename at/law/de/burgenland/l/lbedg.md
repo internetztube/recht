@@ -2017,6 +2017,9 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 3. § 99 Abs. 2, § 127 Abs. 7, § 135 Abs. 2, 5 bis 7, § 136 Abs. 2 und die Anlage 2 mit 1. Jänner 2022,
 - 4. § 141 mit dem auf die Kundmachung folgenden Tag,
 - 5. § 45 Abs. 1a und 2 mit dem auf die Kundmachung folgenden Kalenderquartalsbeginn.
+(8) Das Inhaltsverzeichnis und § 105a in der Fassung des Gesetzes LGBl. Nr. 16/2023 treten rückwirkend mit 1. Jänner 2022 in Kraft und mit Ablauf des 31. Dezember 2023 außer Kraft.
+(9) § 116 Abs. 1 und die Anlage 2 in der Fassung des Gesetzes LGBl. Nr. 17/2023 treten mit 1. Jänner 2023 in Kraft.
+(10) Das Inhaltsverzeichnis, § 135 Abs. 7 und 8 und § 136a in der Fassung des Gesetzes LGBl. Nr. 18/2023 treten rückwirkend mit 1. Jänner 2023 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40022018","since":"2020-01-01"} -->
