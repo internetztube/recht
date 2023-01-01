@@ -345,6 +345,112 @@ Der Chocolatier/Die Chocolatière wählt im Rahmen der rechtlichen und betriebli
 | 6.4.9 die Notwendigkeit der Inventur erklären und Arbeiten im Rahmen der Inventur durchführen. | x |
 (7) Bei der Vermittlung sämtlicher Berufsbildpositionen ist den Bestimmungen des Kinder- und Jugendlichen-Beschäftigungsgesetzes 1987 (KJBG), BGBl. Nr. 599/1987, in der jeweils geltenden Fassung, und der KJBG-VO, BGBl. II Nr. 436/1998, in der jeweils geltenden Fassung, zu entsprechen.
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR40236622","since":"2023-01-01"} -->
+
+**Lehrabschlussprüfung**
+**Allgemeine Bestimmungen**
+§ 4. (1) Die Lehrabschlussprüfung gliedert sich in eine theoretische und praktische Prüfung.
+(2) Die theoretische Prüfung ist grundsätzlich vor der praktischen Prüfung abzuhalten.
+(3) Die Aufgaben der Lehrabschlussprüfung haben nach Umfang und Niveau deren Zweck und den Anforderungen der Berufspraxis zu entsprechen.
+(4) Die Verwendung von Rechenbehelfen ist zulässig.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40236623","since":"2023-01-01"} -->
+
+**Theoretische Prüfung**
+**Allgemeine Bestimmungen**
+§ 5. (1) Die Prüfung besteht aus den Gegenständen Schokoladenerzeugnisse und Konfektwaren und Angewandte Mathematik und hat schriftlich zu erfolgen.
+(2) Die Prüfung kann computerunterstützt erfolgen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40236624","since":"2023-01-01"} -->
+
+**Schokoladenerzeugnisse und Konfektwaren**
+§ 6. (1) Die zur Prüfung antretende Person hat kompetenzorientierte Aufgaben aus den nachfolgenden Bereichen zu bearbeiten:
+- 1. facheinschlägige Rechtsvorschriften und Richtlinien,
+- 2. Rezepte und Optimierungen,
+- 3. Rohstoffe, Hilfsstoffe und Halbfabrikate,
+- 4. Schokoladenerzeugnisse und Konfektwaren,
+- 5. Verpackung und Produktkennzeichnung,
+- 6. Qualitätskontrolle, Analyse und Dokumentation,
+- 7. Waren- und Lagerwirtschaft,
+- 8. Kundenberatung.
+(2) Für die Bewertung sind folgende Kriterien maßgebend:
+- 1. fachliche Richtigkeit,
+- 2. Vollständigkeit der Aufgabenlösung.
+(3) Die Aufgaben sind so zu konzipieren, dass sie im Regelfall in 90 Minuten bearbeitet werden können. Die Prüfung ist nach 105 Minuten zu beenden.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40236625","since":"2023-01-01"} -->
+
+**Angewandte Mathematik**
+§ 7. (1) Die zur Prüfung antretende Person hat kompetenzorientierte Aufgaben aus den nachfolgenden Bereichen zu bearbeiten:
+- 1. Rezeptberechnungen/Rezeptkalkulationen (zB Umrechnungen, Anpassung von Produktionsmengengen),
+- 2. Berechnungen im Zusammenhang mit der Entwicklung von Schokoladenerzeugnissen und Konfektwaren (Materialverbrauch, Bearbeitungsverluste, Materialkosten usw.),
+- 3. Berechnungen im Zusammenhang mit der Verpackung von Schokoladenerzeugnissen und Konfektwaren (Zutatenkennzeichnungsrechnung (Quid), Nährwertberechnungen usw.),
+- 4. Brutto-, Netto- und Taragewichtrechnung.
+(2) Für die Bewertung sind folgende Kriterien maßgebend:
+- 1. fachliche Richtigkeit,
+- 2. Vollständigkeit der Aufgabenlösung.
+(3) Die Aufgaben sind so zu konzipieren, dass sie im Regelfall in 60 Minuten bearbeitet werden können. Die Prüfung ist nach 80 Minuten zu beenden.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40236626","since":"2023-01-01"} -->
+
+**Praktische Prüfung**
+§ 8. Die praktische Prüfung gliedert sich in die Gegenstände Prüfarbeit und Fachgespräch.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40236627","since":"2023-01-01"} -->
+
+**Prüfarbeit**
+§ 9. (1) Die Prüfarbeit besteht aus einem praktischen und einem mündlichen Teil. Sie ist mit einer Note zu bewerten.
+(2) Im praktischen Teil hat die zur Prüfung antretende Person nach Angabe der Prüfungskommission nachfolgende Aufgaben zu bearbeiten:
+Er/Sie hat auf der Basis von betrieblichen Arbeitsaufträgen
+- 1. ein Konzept zur Gestaltung eines Dekorstückes aus Schokolade (zB Hohl- und Vollware) und anderen Grundstoffen zu entwickeln und dieses umzusetzen,
+- 2. Pralinen in verschiedenen Ausführungen sowie gefüllte und ungefüllte Schokoladen, Konfektwaren oder Bonbons herzustellen, zu dekorieren und auszufertigen.
+(3) Dabei sind folgende Kompetenzen nachzuweisen:
+Er/Sie hat
+- 1. aus Rezepten relevante Informationen zu ermitteln und sie anwendungsbezogen abzuändern,
+- 2. Schokoladenerzeugnisse und Konfektwaren unter Verwendung verschiedener, selbst hergestellter Halbfabrikate, wie zB unterschiedliche Füllungen, Fondant, Zuckermasse, Karamell, Marzipan, Grillage, Nougat, Trüffelmasse, Tunkmasse, Ganache und Streumaterial herzustellen. Bei der Ausgestaltung sind zumindest vier der nachfolgenden Techniken nachzuweisen: Ausstechen, Glasieren, Eindecken, Belegen, Spritzen, Tunken, Sprühen, Färben, Bemalen, Verzieren, Modellieren, Doublieren, Dressieren und Formen,
+- 3. Schokoladenerzeugnisse und Konfektwaren zu verkosten,
+- 4. an den erzeugten Endprodukten eine Qualitätskontrolle durchzuführen und diese fachgerecht zu dokumentieren,
+- 5. die erzeugten Endprodukte fachgerecht und gesetzeskonform zu kennzeichnen (zB Zutaten- und Nährwertkennzeichnung).
+(4) Der mündliche Prüfungsteil ist vor der gesamten Prüfungskommission abzulegen. Er hat ausgehend vom praktischen Prüfungsteil eine Präsentation der hergestellten Schokoladenerzeugnisse und Konfektwaren und darauf bezogene Aufgabenstellungen der Prüfungskommission zu umfassen.
+(5) Für die Bewertung des praktischen Teils sind folgende Kriterien maßgebend:
+- 1. fachgerechtes Verwenden der richtigen Werkzeuge, Geräte, Maschinen und Anlagen,
+- 2. fachlich richtiger Umgang mit den Rohstoffen, Hilfsstoffen und Halbfabrikaten,
+- 3. fachgerechte Umsetzung,
+- 4. Geschmack und Aussehen,
+- 5. rationeller Arbeitsablauf und wirtschaftliches Arbeiten,
+- 6. Hygiene und Sauberkeit.
+(6) Für die Bewertung des mündlichen Teils sind folgende Kriterien maßgebend:
+- 1. Präsentation der Waren (zB optischer Gesamteindruck, verkaufsfertiges Arrangieren und Zusammenstellen),
+- 2. professionelles Präsentationsverhalten.
+(7) Die Aufgaben im praktischen Teil sind von der Prüfungskommission so zu konzipieren, dass sie in sieben Stunden bearbeitet werden können. Die Prüfung ist nach acht Stunden zu beenden.
+(8) Der mündliche Prüfungsteil soll für jede zur Prüfung antretende Person zumindest zehn Minuten dauern. Er ist nach 15 Minuten zu beenden. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung der zur Prüfung antretenden Person nicht möglich ist.
+(9) Die zur Prüfung antretende Person kann die ihm/ihr bekannt gegebenen eigenen Materialien, Maschinen und Geräte verwenden. Sind diese für die zweifelsfreie Bewertung der Lernergebnisse nicht geeignet, kann die Prüfungskommission sie von der Verwendung ausschließen.
+(10) Die zur Prüfung antretende Person hat die ihm/ihr bekannt gegebenen Halbfertigteile zur Prüfung mitzubringen.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40236628","since":"2023-01-01"} -->
+
+**Fachgespräch**
+§ 10. (1) Das Fachgespräch ist vor der gesamten Prüfungskommission abzulegen.
+(2) Im Fachgespräch ist im Rahmen eines Gesprächs, das sich auf konkrete Situationen aus dem beruflichen Alltag bezieht, die berufliche Kompetenz der zur Prüfung antretenden Person festzustellen. Dabei sind die Besonderheiten des Lehrbetriebs der zur Prüfung antretenden Person zu berücksichtigen. Inhalte aus den Bereichen Hygiene, Sicherheit, Qualitätssicherung und Umweltschutz sind miteinzubeziehen.
+(3) Für die Bewertung sind folgende Kriterien maßgebend:
+- 1. fachliche Richtigkeit und Praxistauglichkeit,
+- 2. professionelle Gesprächsführung.
+(4) Das Fachgespräch soll für jede zur Prüfung antretende Person zumindest 20 Minuten dauern. Es ist nach 25 Minuten zu beenden. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung der zur Prüfung antretenden Person nicht möglich ist.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40236629","since":"2023-01-01"} -->
+
+**Wiederholungsprüfung**
+§ 11. (1) Die Lehrabschlussprüfung kann wiederholt werden.
+(2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungsgegenstände zu prüfen.
+
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40236630","since":"2021-08-01"} -->
 
