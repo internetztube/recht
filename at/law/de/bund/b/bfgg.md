@@ -181,7 +181,7 @@ language_status: "official"
 - 2. die Hälfte des im § 18 Abs. 1 Z 1 GebAG jeweils genannten Betrags als Entschädigung für Zeitversäumnis unabhängig vom Vorliegen eines Vermögensnachteils.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40149221","since":"2013-04-18","amended_by":"BGBl. I Nr. 70/2013"} -->
+<!-- {"label":"§ 13","id":"NOR40246274","since":"2023-01-01","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **3. Abschnitt**
 **Geschäftsverteilung**
@@ -203,13 +203,13 @@ language_status: "official"
 (9) Wegen Veränderungen im Personalstand, wegen Überlastung oder zu geringer Beschäftigung einzelner Richterinnen und Richter oder Senate oder aus anderen wichtigen Gründen kann die Geschäftsverteilung vom Geschäftsverteilungsausschuss auch während eines Kalenderjahres im Voraus geändert werden.
 (10) Beschließt der Geschäftsverteilungsausschuss nötige Änderungen der Geschäftsverteilung im Sinne des Abs. 9 nicht innerhalb von sechs Wochen, hat die Präsidentin oder der Präsident diese Änderungen durch Erlassung einer vorläufigen Geschäftsverteilung vorzunehmen. In diesem Fall hat die Präsidentin oder der Präsident unverzüglich den Geschäftsverteilungsausschuss zur Beschlussfassung über die endgültige Geschäftsverteilung zu einer Sitzung einzuberufen, die spätestens vier Wochen nach Erlassung der vorläufigen Geschäftsverteilung stattzufinden hat. Mit der Beschlussfassung über die endgültige Geschäftsverteilung tritt die vorläufige Geschäftsverteilung außer Kraft.
 (11) Hat der Geschäftsverteilungsausschuss bis zum Ablauf des Kalenderjahres keine Geschäftsverteilung beschlossen, gilt die bisherige Geschäftsverteilung bis zur Beschlussfassung über eine neue Geschäftsverteilung weiter.
-(12) Die Geschäftsverteilung ist von der Präsidentin oder vom Präsidenten zur allgemeinen Einsicht am Sitz (§ 2 Abs. 1) und an allen Außenstellen (§ 2 Abs. 2) aufzulegen und auf geeignete Weise elektronisch bereitzustellen.
+(12) Die Geschäftsverteilung ist von der Präsidentin oder vom Präsidenten auf geeignete Weise elektronisch bereitzustellen.
 (13) Der Sitz und die Außenstellen gelten als Dienststellen im Sinn des § 13 des Volksgruppengesetzes (VoGrG), BGBl. Nr. 396/1976.
 (14) Die Geschäftsverteilungsübersicht ist nach der aufsteigenden Nummerierung der Gerichtsabteilungen (§ 14) zu gliedern. In ihr sind auszuweisen:
 - 1. die Namen der Einzelrichterinnen und Einzelrichter und ihrer Vertreterinnen und Vertreter;
 - 2. die Namen der Vorsitzenden und Beisitzer der Senate sowie die Namen der Stellvertreterinnen und Stellvertreter und Ersatzbeisitzerinnen und Ersatzbeisitzer;
 - 3. die den Einzelrichterinnen und Einzelrichtern und Senaten zugewiesenen Geschäftsgebiete.
-(15) Die Geschäftsverteilungsübersicht ist von der Präsidentin oder vom Präsidenten durch Anschlag an der Amtstafel zu veröffentlichen und auf geeignete Weise elektronisch bereitzustellen.
+(15) Die Geschäftsverteilungsübersicht ist von der Präsidentin oder vom Präsidenten auf geeignete Weise elektronisch bereitzustellen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40146310","since":"2013-01-12"} -->
@@ -297,7 +297,7 @@ language_status: "official"
 (6) Die Bundesministerin oder der Bundesminister für Finanzen ist ermächtigt, durch Verordnung nähere Bestimmungen im Hinblick auf technische Standards der Entscheidungsdokumentation festzulegen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40233244","since":"2021-05-15","amended_by":"BGBl. I Nr. 87/2021"} -->
+<!-- {"label":"§ 24","id":"NOR40246275","since":"2023-01-01","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **2. Teil**
 **Verfahren und Vollstreckung**
@@ -309,6 +309,7 @@ language_status: "official"
 (5) Nach Maßgabe der vorhandenen technischen und organisatorischen Voraussetzungen sind die Akten in elektronischer Form vorzulegen.
 (6) Die §§ 1 bis 14 und 15a bis 15c GOG sind sinngemäß anzuwenden.
 (7) Nach Maßgabe der vorhandenen technischen und organisatorischen Voraussetzungen können Zustellungen elektronisch vorgenommen werden. Für elektronische Zustellungen an den Bundesminister für Finanzen, die Finanzämter, das Zollamt Österreich und das Amt für Betrugsbekämpfung sind die Bestimmungen der BAO anzuwenden. Andere elektronische Zustellungen sind nach dem 3. Abschnitt des Zustellgesetzes (ZustG), BGBl. Nr. 200/1982, über ein Zustellsystem gemäß § 28 Abs. 3 ZustG vorzunehmen.
+(8) § 25 Abs. 1 ZustG gilt mit der Maßgabe, dass an die Stelle der Kundmachung an der Amtstafel des Bundesfinanzgerichtes die elektronische Veröffentlichung auf der Website des Bundesfinanzgerichtes tritt.
 
 ## § 24a
 <!-- {"label":"§ 24a","id":"NOR40205414","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
