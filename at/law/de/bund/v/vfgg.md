@@ -382,7 +382,7 @@ Wird eine der in den Z 1 und 2 genannten Tätigkeiten nach erfolgter Bestellung 
 
 **2. Hauptstück**
 **Besondere Bestimmungen**
-**A. Bei Meinungsverschiedenheiten über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit des Rechnungshofes oder eines Landesrechnungshofes regeln (Art. 126a und Art. 127c Z 1 B-VG)**
+**A. Bei Meinungsverschiedenheiten über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit des Rechnungshofes oder eines Landesrechnungshofes regeln (Art. 126a und Art. 127c Z 1 B-VG und § 10 Abs. 10 des Parteiengesetzes 2012)**
 § 36a. (1) Bei Meinungsverschiedenheiten zwischen dem Rechnungshof und einem Rechtsträger (Art. 121 Abs. 1 B-VG) über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit des Rechnungshofes regeln, können der Rechnungshof sowie in Angelegenheiten der Bundesgebarung die Bundesregierung und in Angelegenheiten der Länder-, Gemeindeverbände- und Gemeindegebarung die Landesregierung den Antrag auf Entscheidung durch den Verfassungsgerichtshof stellen. Eine Meinungsverschiedenheit liegt vor, wenn ein Rechtsträger die Zuständigkeit des Rechnungshofes zur Gebarungsüberprüfung ausdrücklich bestreitet oder die Gebarungsüberprüfung tatsächlich nicht zulässt, oder aber der Rechnungshof sich weigert, besondere Akte der Gebarungsüberprüfung durchzuführen.
 (2) Ein Antrag ist nicht mehr zulässig, wenn seit dem Auftreten der Meinungsverschiedenheit ein Jahr vergangen ist.
 
@@ -412,6 +412,11 @@ Wird eine der in den Z 1 und 2 genannten Tätigkeiten nach erfolgter Bestellung 
 
 § 36f. (1) In Verfahren über eine Meinungsverschiedenheit zwischen einer Gebietskörperschaft und dem Rechnungshof werden Kosten nicht zugesprochen.
 (2) In Verfahren über eine Meinungsverschiedenheit zwischen anderen Rechtsträgern und dem Rechnungshof kann der unterlegenen Partei sowie einer Partei, die ihren Antrag vor der mündlichen Verhandlung zurückgezogen hat, auf Antrag der Ersatz der Prozesskosten auferlegt werden.
+
+## § 36g
+<!-- {"label":"§ 36g","id":"NOR40245704","since":"2023-01-01","amended_by":"BGBl. I Nr. 125/2022"} -->
+
+§ 36g. Bei Meinungsverschiedenheiten zwischen dem Rechnungshof und einer politischen Partei über die Zulässigkeit einer Überprüfung kann der Rechnungshof oder die politische Partei den Antrag auf Entscheidung durch den Verfassungsgerichtshof stellen (§ 10 Abs. 10 des Parteiengesetzes 2012, BGBl. I Nr. 56/2012). Die vorstehenden Bestimmungen dieses Abschnittes sind sinngemäß anzuwenden
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40147825","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->

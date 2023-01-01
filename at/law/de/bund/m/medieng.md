@@ -347,18 +347,20 @@ nach dem Tag des Einlangens zu veröffentlichen. Die Gegendarstellung oder nacht
 (5) Für ein Medium im Sinne von § 1 Abs. 1 Z 5a lit. b und c, das keinen über die Darstellung des persönlichen Lebensbereichs oder die Präsentation des Medieninhabers hinausgehenden Informationsgehalt aufweist, der geeignet ist, die öffentliche Meinungsbildung zu beeinflussen, sind nur der Name oder die Firma, gegebenenfalls der Unternehmensgegenstand, sowie der Wohnort oder der Sitz des Medieninhabers anzugeben. Abs. 3 und 4 finden auf solche Medien keine Anwendung.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR12010106","since":"1982-01-01"} -->
+<!-- {"label":"§ 26","id":"NOR40245699","since":"2023-01-01","amended_by":"BGBl. I Nr. 125/2022"} -->
 
-**Kennzeichnung entgeltlicher Veröffentlichungen**
-§ 26. Ankündigungen, Empfehlungen sowie sonstige Beiträge und Berichte, für deren Veröffentlichung ein Entgelt geleistet wird, müssen in periodischen Medien als „Anzeige“, „entgeltliche Einschaltung“ oder „Werbung“ gekennzeichnet sein, es sei denn, daß Zweifel über die Entgeltlichkeit durch Gestaltung oder Anordnung ausgeschlossen werden können.
+**Kennzeichnung entgeltlicher Veröffentlichungen und politischer Werbung**
+§ 26. (1) Ankündigungen, Empfehlungen sowie sonstige Beiträge und Berichte, für deren Veröffentlichung ein Entgelt geleistet wird, müssen in periodischen Medien als „Anzeige“, „entgeltliche Einschaltung“ oder „Werbung“ gekennzeichnet sein, es sei denn, dass Zweifel über die Entgeltlichkeit durch Gestaltung oder Anordnung ausgeschlossen werden können.
+(2) Bei allen entgeltlichen Veröffentlichungen (Abs. 1) mit Bezugnahme auf eine Wahl zum Nationalrat, zum Europäischen Parlament und zum Bundespräsidenten, mit Bezugnahme auf eine politische Partei gemäß § 2 Z 1 PartG, BGBl. I Nr. 56/2012, eine wahlwerbende Partei gemäß § 2 Z 2 PartG, eine nahestehende Organisation gemäß § 2 Z. 3 PartG oder ein Personenkomitee gem. § 2 Z. 3a PartG, auf Wahlwerber oder den Wahltag, ist im Zeitraum zwischen Stichtag der Wahl und Wahltag neben der Kennzeichnung gemäß Abs. 1 auch der Name des Auftraggebers der entgeltlichen Veröffentlichung zu nennen. Dies gilt auch für Veröffentlichungen, bei denen gemäß Abs. 1 kein Zweifel über die Entgeltlichkeit besteht.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40139211","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
+<!-- {"label":"§ 27","id":"NOR40245700","since":"2023-01-01","amended_by":"BGBl. I Nr. 125/2022"} -->
 
 **Verwaltungsübertretung**
 § 27. (1) Eine Verwaltungsübertretung begeht und ist hiefür von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit Geldstrafe bis zu 20 000 Euro zu bestrafen, wer
 - 1. der ihm obliegenden Pflicht zur Veröffentlichung eines Impressums oder der im § 25 Abs. 2 und 3 bezeichneten Angaben nicht oder nicht rechtzeitig nachkommt oder bei Veröffentlichung unrichtige oder unvollständige Angaben macht oder seine Auskunftspflicht verletzt;
-- 2. als Medieninhaber oder verantwortlicher Beauftragter bewirkt, daß Ankündigungen, Empfehlungen, sonstige Beiträge und Berichte entgegen den Vorschriften des § 26 veröffentlicht werden.
+- 2. als Medieninhaber oder verantwortlicher Beauftragter bewirkt, dass Ankündigungen, Empfehlungen, sonstige Beiträge und Berichte entgegen den Vorschriften des § 26 Abs. 1 veröffentlicht werden;
+- 3. als Medieninhaber oder verantwortlicher Beauftragter bewirkt, dass entgeltliche Veröffentlichungen entgegen den Vorschriften des § 26 Abs. 2 veröffentlicht werden.
 (2) Für die örtliche Zuständigkeit ist im Fall der Verletzung des § 24 der Herstellungsort, sonst der Sitz des Medienunternehmens, wenn aber das Medium nicht von einem Medienunternehmen verbreitet wird, der Verlagsort maßgeblich.
 
 ## § 28
