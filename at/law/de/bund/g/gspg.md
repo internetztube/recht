@@ -341,10 +341,10 @@ für alle weiteren Beträge 27,5 vH;
 - 4. den Ermessensspielräumen, die dem Konzessionär zustehen, Rechnung zu tragen und die Risikobewertungen, die diesem Ermessensspielraum zugrunde liegen, sowie die Eignung und Umsetzung der internen Strategien, Kontrollen und Verfahren des Konzessionärs in angemessener Weise überprüfen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40189744","since":"2016-12-31","amended_by":"BGBl. I Nr. 118/2016"} -->
+<!-- {"label":"§ 20","id":"NOR40248333","since":"2023-01-01","amended_by":"BGBl. I Nr. 187/2022"} -->
 
 **Sportförderung**
-§ 20. Der Bund stellt für Zwecke der Sportförderung nach den §§ 7 bis 19 Bundes-Sportförderungsgesetz 2013 (BSFG 2013), BGBl. I Nr. 100/2013, in der jeweils geltenden Fassung, jährlich einen Betrag von 80 Millionen Euro aus den Abgabenmitteln des Konzessionärs nach § 14 zur Verfügung. Dieser Betrag erhöht sich jährlich, erstmals im Jahr 2013, in dem Ausmaß, in dem die glückspielrechtlichen Bundesabgaben des Konzessionärs nach § 14 im Vorjahr gegenüber dem vorletzten Jahr gestiegen sind.
+§ 20. Der Bund stellt für Zwecke der Sportförderung nach den §§ 6 bis 13 Bundes-Sportförderungsgesetz 2017 – BSFG 2017, BGBl. I Nr. 100/2017, in der jeweils geltenden Fassung, jährlich einen Betrag von 120 Millionen Euro aus den Abgabenmitteln des Konzessionärs nach § 14 zur Verfügung. Dieser Betrag erhöht sich jährlich, erstmals im Jahr 2024, in dem Ausmaß, in dem die glückspielrechtlichen Bundesabgaben des Konzessionärs nach § 14 im Vorjahr gegenüber dem vorletzten Jahr gestiegen sind.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40217901","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
