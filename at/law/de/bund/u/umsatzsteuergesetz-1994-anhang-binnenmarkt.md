@@ -304,34 +304,33 @@ Art. 24a. Die Bestimmungen des § 24a Abs. 1 lit. b und § 24a Abs. 2 lit. a gel
 Art. 24b. Die Verordnungsermächtigung des § 24b gilt sinngemäß für Erwerbe von Gegenständen, die in eine im § 24b Abs. 1 Z 2 genannte Regelung überführt werden sollen.
 
 ## Art. 25
-<!-- {"label":"Art. 25","id":"NOR40173901","since":"2015-08-15","amended_by":"BGBl. I Nr. 118/2015"} -->
+<!-- {"label":"Art. 25","id":"NOR40246183","since":"2023-01-01","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Dreiecksgeschäft**
-Begriff
-Art. 25. (1) Ein Dreiecksgeschäft liegt vor, wenn drei Unternehmer in drei verschiedenen Mitgliedstaaten über denselben Gegenstand Umsatzgeschäfte abschließen, dieser Gegenstand unmittelbar vom ersten Lieferer an den letzten Abnehmer gelangt und die in Abs. 3 genannten Voraussetzungen erfüllt werden. Das gilt auch, wenn der letzte Abnehmer eine juristische Person ist, die nicht Unternehmer ist oder den Gegenstand nicht für ihr Unternehmen erwirbt.
+**Begriff**
+Art. 25. (1) Ein Dreiecksgeschäft liegt vor, wenn bei einem Reihengeschäft (§ 3 Abs. 15) die in Abs. 3 genannten Voraussetzungen erfüllt werden.
 Ort des innergemeinschaftlichen Erwerbs beim Dreiecksgeschäft
-(2) Der innergemeinschaftliche Erwerb im Sinne des Art. 3 Abs. 8 zweiter Satz gilt als besteuert, wenn der Unternehmer (Erwerber) nachweist, daß ein Dreiecksgeschäft vorliegt und daß er seiner Erklärungspflicht gemäß Abs. 6 nachgekommen ist. Kommt der Unternehmer seiner Erklärungspflicht nicht nach, fällt die Steuerfreiheit rückwirkend weg.
+(2) Der innergemeinschaftliche Erwerb im Sinne des Art. 3 Abs. 8 zweiter Satz gilt als besteuert, wenn der Unternehmer, der den innergemeinschaftlichen Erwerb bewirkt (Erwerber), nachweist, dass ein Dreiecksgeschäft vorliegt und dass er seiner Erklärungspflicht gemäß Abs. 6 nachgekommen ist. Kommt der Unternehmer seiner Erklärungspflicht nicht nach, fällt die Steuerfreiheit rückwirkend weg.
 Steuerbefreiung beim innergemeinschaftlichen Erwerb von Gegenständen
 (3) Der innergemeinschaftliche Erwerb ist unter folgenden Voraussetzungen von der Umsatzsteuer befreit:
-- a) Der Unternehmer (Erwerber) hat keinen Wohnsitz oder Sitz im Inland, wird jedoch im Gemeinschaftsgebiet zur Umsatzsteuer erfaßt;
-- b) der Erwerb erfolgt für Zwecke einer anschließenden Lieferung des Unternehmers (Erwerbers) im Inland an einen Unternehmer oder eine juristische Person, der bzw. die für Zwecke der Umsatzsteuer im Inland erfaßt ist;
-- c) die erworbenen Gegenstände stammen aus einem anderen Mitgliedstaat als jenem, in dem der Unternehmer (Erwerber) zur Umsatzsteuer erfaßt wird;
-- d) die Verfügungsmacht über die erworbenen Gegenstände wird unmittelbar vom ersten Unternehmer oder ersten Abnehmer dem letzten Abnehmer (Empfänger) verschafft;
-- e) die Steuer wird gemäß Abs. 5 vom Empfänger geschuldet.
+- a) Der Erwerber betreibt im Inland weder sein Unternehmen noch hat er dort eine Betriebstätte;
+- b) der Erwerber verwendet für den Erwerb eine Umsatzsteuer-Identifikationsnummer, die weder eine inländische noch eine des Mitgliedstaates ist, aus dem die Gegenstände stammen;
+- c) der Erwerb erfolgt für Zwecke einer anschließenden Lieferung des Erwerbers im Inland an einen Unternehmer oder eine juristische Person, der bzw. die für Zwecke der Umsatzsteuer im Inland erfasst ist (Abnehmer);
+- d) die Steuer für die anschließende Lieferung wird gemäß Abs. 5 vom Abnehmer geschuldet.
 Rechnungsausstellung durch den Erwerber
 (4) Die Rechnungsausstellung richtet sich nach den Vorschriften des Mitgliedstaates, von dem aus der Erwerber sein Unternehmen betreibt. Wird die Lieferung von der Betriebsstätte des Erwerbers ausgeführt, ist das Recht des Mitgliedstaates maßgebend, in dem sich die Betriebsstätte befindet. Rechnet der Leistungsempfänger, auf den die Steuerschuld übergeht, mittels Gutschrift ab, richtet sich die Rechnungsausstellung nach den Vorschriften des Mitgliedstaates, in dem die Lieferung ausgeführt wird.
 Sind für die Rechnungsausstellung die Vorschriften dieses Bundesgesetzes maßgebend, muss die Rechnung zusätzlich folgende Angaben enthalten:
-- – einen ausdrücklichen Hinweis auf das Vorliegen eines innergemeinschaftlichen Dreiecksgeschäftes und die Steuerschuldnerschaft des letzten Abnehmers,
-- – die Umsatzsteuer-Identifikationsnummer, unter der der Unternehmer (Erwerber) den innergemeinschaftlichen Erwerb und die nachfolgende Lieferung der Gegenstände bewirkt hat, und
-- – die Umsatzsteuer-Identifikationsnummer des Empfängers der Lieferung.
+- – einen ausdrücklichen Hinweis auf das Vorliegen eines innergemeinschaftlichen Dreiecksgeschäftes und die Steuerschuldnerschaft des Abnehmers,
+- – die Umsatzsteuer-Identifikationsnummer, unter der der Erwerber den innergemeinschaftlichen Erwerb und die nachfolgende Lieferung der Gegenstände bewirkt hat, und
+- – die Umsatzsteuer-Identifikationsnummer des Abnehmers.
 Steuerschuldner
-(5) Bei einem Dreiecksgeschäft wird die Steuer vom Empfänger der steuerpflichtigen Lieferung geschuldet, wenn die vom Erwerber ausgestellte Rechnung dem Abs. 4 entspricht.
+(5) Bei einem Dreiecksgeschäft wird die Steuer vom Abnehmer der steuerpflichtigen Lieferung geschuldet, wenn die vom Erwerber ausgestellte Rechnung dem Abs. 4 entspricht.
 Pflichten des Erwerbers
-(6) Zur Erfüllung seiner Erklärungspflicht im Sinne des Abs. 2 hat der Unternehmer in der Zusammenfassenden Meldung folgende Angaben zu machen:
+(6) Zur Erfüllung seiner Erklärungspflicht im Sinne des Abs. 2 hat der Erwerber in der Zusammenfassenden Meldung folgende Angaben zu machen:
 - – die Umsatzsteuer-Identifikationsnummer im Inland, unter der er den innergemeinschaftlichen Erwerb und die nachfolgende Lieferung der Gegenstände bewirkt hat;
-- – die Umsatzsteuer-Identifikationsnummer des Empfängers der vom Unternehmer bewirkten nachfolgenden Lieferung, die diesem im Bestimmungsmitgliedstaat der versandten oder beförderten Gegenstände erteilt worden ist;
-- – für jeden einzelnen dieser Empfänger die Summe der Entgelte der auf diese Weise vom Unternehmer im Bestimmungsmitgliedstaat der versandten oder beförderten Gegenstände bewirkten Lieferungen. Diese Beträge sind für den Meldezeitraum gemäß Art. 21 Abs. 3 anzugeben, in dem die Steuerschuld entstanden ist.
-Pflichten des Empfängers
+- – die Umsatzsteuer-Identifikationsnummer des Abnehmers der vom Erwerber bewirkten nachfolgenden Lieferung, die diesem im Bestimmungsmitgliedstaat der versandten oder beförderten Gegenstände erteilt worden ist;
+- – für jeden einzelnen dieser Abnehmer die Summe der Entgelte der auf diese Weise vom Erwerber im Bestimmungsmitgliedstaat der versandten oder beförderten Gegenstände bewirkten Lieferungen. Diese Beträge sind für den Meldezeitraum gemäß Art. 21 Abs. 3 anzugeben, in dem die Steuerschuld entstanden ist.
+Pflichten des Abnehmers
 (7) Bei der Berechnung der Steuer gemäß § 20 ist dem ermittelten Betrag der nach Abs. 5 geschuldete Betrag hinzuzurechnen.
 
 ## Art. 25a
