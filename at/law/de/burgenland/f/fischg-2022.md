@@ -349,6 +349,14 @@ Falls erforderlich hat die Landesregierung die Verordnung aufzuheben oder entspr
 - 3. die von Gerichts wegen des Verbrechens oder Vergehens der Tierquälerei in den letzten drei Jahren verurteilt wurden von einem bis zu drei Jahre.
 (2) Bei der Bemessung der Dauer der Verhinderung oder Entziehung ist auf die Art und Schwere der gesetzten Handlung einzugehen.
 
+## § 29
+<!-- {"label":"§ 29","id":"LBG40024445","since":"2023-01-01"} -->
+
+**§ 29**
+**Fischereiliche Eignung**
+(1) Die fischereiliche Eignung ist bei der erstmaligen Ausstellung einer Jahresfischereikarte von der Antragstellerin oder dem Antragsteller nachzuweisen.
+(2) Der Nachweis erfolgt durch die Ablegung einer Prüfung gemäß § 30 oder auf Grund der Vorlage einer Fischereikarte eines anderen Bundeslandes oder eines Mitgliedstaates der Europäischen Union, für deren Erwerb eine gleichwertige Prüfung erforderlich ist.
+
 ## § 30
 <!-- {"label":"§ 30","id":"LBG40024446","since":"2022-01-01"} -->
 
