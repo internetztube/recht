@@ -131,7 +131,7 @@ wenn sie aus dieser Tätigkeit ein Entgelt beziehen, die Dienstleistungen im wes
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 39/1997)
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40264321","since":"2022-09-01","amended_by":"BGBl. I Nr. 106/2024"} -->
+<!-- {"label":"§ 5","id":"NOR40264322","since":"2023-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Ausnahmen von der Vollversicherung.**
 § 5. (1) Von der Vollversicherung nach § 4 sind – unbeschadet einer nach § 7 oder nach § 8 eintretenden Teilversicherung – ausgenommen:
@@ -196,7 +196,7 @@ gemäß BGBl. II Nr. 590/2021 für 2022: 485,85 €)
 § 6. Die Gleichwertigkeit der Anwartschaft auf Ruhe- und Versorgungsgenüsse mit den Leistungen der Pensions- oder Unfallversicherung im Sinne des § 5 Abs. 1 Z. 3 ist als gegeben anzunehmen, wenn die Anwartschaft auf bundesgesetzlicher oder einer der bundesgesetzlichen Regelung gleichartigen landesgesetzlichen Regelung beruht. Andernfalls entscheidet das Bundesministerium für soziale Verwaltung über die Gleichwertigkeit, wobei die Gesamtansprüche mit Rücksicht auf den besonderen Personenkreis nach Billigkeit zu veranschlagen sind. Die Gleichwertigkeit ist jedenfalls nicht gegeben, wenn auf die vom Dienstgeber zugesicherten Ruhe- und Versorgungsgenüsse nach den hiefür maßgebenden dienstrechtlichen Bestimmungen Leistungen aus der Pensions- beziehungsweise Unfallversicherung anzurechnen sind.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40264324","since":"2021-12-04","amended_by":"BGBl. I Nr. 106/2024"} -->
+<!-- {"label":"§ 7","id":"NOR40264325","since":"2023-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Teilversicherung von im § 4 genannten Personen.**
 § 7. Nur in den nachstehend angeführten Versicherungen sind von den im § 4 genannten Personen auf Grund dieses Bundesgesetzes versichert (teilversichert):
@@ -512,7 +512,7 @@ In den Fällen, in denen gemäß § 410 Abs. 1 Z 1 oder 2 ein Bescheid zu erlass
 (3) Die Dauer der Selbstversicherung darf die in § 227 Abs. 1 Z 1 jeweils angegebenen Höchstgrenzen für die Berücksichtigung als Ersatzzeiten nicht überschreiten.
 
 ## § 18a
-<!-- {"label":"§ 18a","id":"NOR40167609","since":"2015-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
+<!-- {"label":"§ 18a","id":"NOR40250329","since":"2023-01-01","amended_by":"BGBl. I Nr. 217/2022"} -->
 
 **Selbstversicherung in der Pensionsversicherung für Zeiten der Pflege eines behinderten Kindes**
 § 18a. (1) Personen, die ein behindertes Kind, für das erhöhte Familienbeihilfe im Sinne des § 8 Abs. 4 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, gewährt wird, unter überwiegender Beanspruchung ihrer Arbeitskraft in häuslicher Umgebung pflegen, können sich, solange sie während dieses Zeitraumes ihren Wohnsitz im Inland haben, längstens jedoch bis zur Vollendung des 40. Lebensjahres des Kindes, in der Pensionsversicherung selbstversichern. Der gemeinsame Haushalt besteht weiter, wenn sich das behinderte Kind nur zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält. Eine Selbstversicherung in der Pensionsversicherung für Zeiten der Pflege eines behinderten Kindes kann jeweils nur für eine Person bestehen.
@@ -533,7 +533,7 @@ Ab dem erstmaligen Beginn der Selbstversicherung (Abs. 5) gelten die Voraussetzu
 (7) Das Ende der Selbstversicherung steht hinsichtlich der Berechtigung zur Weiterversicherung in der Pensionsversicherung dem Ausscheiden aus der Pflichtversicherung im Sinne des § 17 Abs. 1 Z 1 lit. a gleich.
 
 ## § 18b
-<!-- {"label":"§ 18b","id":"NOR40154270","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
+<!-- {"label":"§ 18b","id":"NOR40250330","since":"2023-01-01","amended_by":"BGBl. I Nr. 217/2022"} -->
 
 **Selbstversicherung in der Pensionsversicherung für Zeiten der Pflege naher Angehöriger**
 § 18b. (1) Personen, die einen nahen Angehörigen oder eine nahe Angehörige mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 3 nach § 5 des Bundespflegegeldgesetzes oder nach den Bestimmungen der Landespflegegeldgesetze unter erheblicher Beanspruchung ihrer Arbeitskraft in häuslicher Umgebung pflegen, können sich, solange sie während des Zeitraumes dieser Pflegetätigkeit ihren Wohnsitz im Inland haben, in der Pensionsversicherung selbstversichern. Je Pflegefall kann nur eine Person selbstversichert sein. Die Pflege in häuslicher Umgebung wird durch einen zeitweiligen stationären Pflegeaufenthalt der pflegebedürftigen Person nicht unterbrochen.
@@ -1322,7 +1322,7 @@ gemäß BGBl. II Nr. 417/2024 für 2025: 2 300,10 €
 gemäß BGBl. II Nr. 263/2025 für 2026: 2 468,01 €)
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40246243","since":"2022-07-01","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 49","id":"NOR40250357","since":"2023-01-01","amended_by":"BGBl. I Nr. 236/2022"} -->
 
 **Entgelt.**
 § 49. (1) Unter Entgelt sind die Geld- und Sachbezüge zu verstehen, auf die der pflichtversicherte Dienstnehmer (Lehrling) aus dem Dienst(Lehr)verhältnis Anspruch hat oder die er darüber hinaus auf Grund des Dienst(Lehr)verhältnisses vom Dienstgeber oder von einem Dritten erhält.
@@ -1404,7 +1404,7 @@ Sofern § 1 Z 10 der Ausländerbeschäftigungsverordnung, BGBl. Nr. 609/1990, an
 (3) Ist die Höhe des geldwerten Vorteils nicht mit Verordnung nach Abs. 2 festgelegt, so ist für MitarbeiterInnenrabatte der geldwerte Vorteil abweichend von Abs. 1 von jenem um übliche Preisnachlässe verminderten Endpreis zu bemessen, zu dem der Dienstgeber Waren oder Dienstleistungen fremden Letztverbraucher/inne/n im allgemeinen Geschäftsverkehr anbietet. Sind die AbnehmerInnen des Dienstgebers keine LetztverbraucherInnen (zum Beispiel Großhandel), so ist der übliche Endpreis des Abgabeortes anzusetzen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40264336","since":"2021-07-01","amended_by":"BGBl. I Nr. 106/2024"} -->
+<!-- {"label":"§ 51","id":"NOR40264337","since":"2023-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Allgemeine Beiträge für Vollversicherte.**
 § 51. (1) Für vollversicherte Dienstnehmer (Lehrlinge) sowie für die gemäß § 4 Abs. 1 Z 3, 8 und 10 und Abs. 4 pflichtversicherten, nicht als Dienstnehmer beschäftigten Personen ist, sofern im folgenden nichts anderes bestimmt wird, als allgemeiner Beitrag zu leisten:
@@ -1502,15 +1502,15 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 7,35 €)
 (4) Im Falle des § 47 lit. c hat der Dienstgeber den Beitrag zur Gänze zu entrichten. Er ist berechtigt, unbeschadet der Bestimmungen des § 60 Abs. 1 auch den Unterschiedsbetrag zwischen dem Beitrag, der sich auf Grund der Beitragsgrundlage nach § 47 lit. c und der allgemeinen Beitragsgrundlage nach § 44 ergibt, vom Entgelt in barem abzuziehen.
 
 ## § 53a
-<!-- {"label":"§ 53a","id":"NOR40211042","since":"2021-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 53a","id":"NOR40245133","since":"2023-01-01","amended_by":"BGBl. I Nr. 93/2022"} -->
 
 **Beiträge für Versicherte, die in geringfügigen Beschäftigungsverhältnissen stehen**
-§ 53a. (1) Der Dienstgeber hat für alle bei ihm nach § 5 Abs. 2 beschäftigten Personen einen Beitrag zur Unfallversicherung in der Höhe von 1,2% der allgemeinen Beitragsgrundlage zu leisten.
+§ 53a. (1) Der Dienstgeber hat für alle bei ihm nach § 5 Abs. 2 beschäftigten Personen einen Beitrag zur Unfallversicherung in der Höhe von 1,1% der allgemeinen Beitragsgrundlage zu leisten.
 (Anm.: Abs. 2 aufgehoben durch VfGH, BGBl. I Nr. 74/2002)
 (3) Vollversicherte, die in einem oder mehreren geringfügigen Beschäftigungsverhältnissen nach diesem Bundesgesetz oder dem Dienstleistungsscheckgesetz stehen, haben hinsichtlich dieser geringfügigen Beschäftigungsverhältnisse einen Pauschalbeitrag zu leisten. Für jeden Kalendermonat beträgt dieser Pauschalbeitrag 14,12% der allgemeinen Beitragsgrundlage. Davon entfallen
 - a) auf die Krankenversicherung als allgemeiner Beitrag 3,87%,
 - b) auf die Pensionsversicherung als allgemeiner Beitrag 9,25% und als Zusatzbeitrag 1%.
-(3a) Für in der Pensionsversicherung teilversicherte Personen nach § 7 Z 4 lit. a bis e, die in einem oder mehreren geringfügigen Beschäftigungsverhältnissen stehen, ist Abs. 3 lit. b entsprechend anzuwenden.
+(3a) Für in der Pensionsversicherung teilversicherte Personen nach § 7 Z 4, die in einem oder mehreren geringfügigen Beschäftigungsverhältnissen stehen, ist Abs. 3 lit. b entsprechend anzuwenden.
 (Anm.: Abs. 3b ist mit 31.12.2020 außer Kraft getreten)
 (4) Beiträge zur Krankenversicherung und zur Pensionsversicherung für Vollversicherte gemäß Abs. 3 oder für Teilversicherte gemäß Abs. 3a sind nur so weit vorzuschreiben, als die Summe der allgemeinen Beitragsgrundlagen aus allen Beschäftigungsverhältnissen im Kalendermonat das Dreißigfache der Höchstbeitragsgrundlage (§ 45 Abs. 1) nicht überschreitet.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 142/2004)
@@ -5539,7 +5539,7 @@ für 2023: 67,00 €
 für 2024: 69,00 €)
 
 ## § 293
-<!-- {"label":"§ 293","id":"NOR40216121","since":"2020-01-01","amended_by":"BGBl. I Nr. 84/2019"} -->
+<!-- {"label":"§ 293","id":"NOR40248135","since":"2023-01-01","amended_by":"BGBl. I Nr. 175/2022"} -->
 
 **Richtsätze**
 § 293. (1) Der Richtsatz beträgt unbeschadet des Abs. 2
@@ -6006,14 +6006,12 @@ gelten als Versicherungsmonate im Sinne dieses Bundesgesetzes, wenn sie im Über
 (2) Der Ersatzanspruch ist ausgeschlossen, wenn er nicht spätestens sechs Monate nach Beendigung der Leistungen bei dem zum Ersatz Verpflichteten geltend gemacht wird. Hat der Ersatzberechtigte ohne sein Verschulden erst nach Ablauf dieser Zeit davon Kenntnis erhalten, daß die Voraussetzungen für einen Ersatzanspruch zutreffen, so kann er noch innerhalb von zwei Wochen nach dem Tage, an dem er diese Kenntnis erlangt hat, den Anspruch geltend machen.
 
 ## § 319a
-<!-- {"label":"§ 319a","id":"NOR40211206","since":"2020-01-01"} -->
+<!-- {"label":"§ 319a","id":"NOR40245134","since":"2023-01-01","amended_by":"BGBl. I Nr. 93/2022"} -->
 
 **Besonderer Pauschbetrag**
-§ 319a. (1) Die Ersatzansprüche im Verhältnis zwischen der Österreichischen Gesundheitskasse zu der Allgemeinen Unfallversicherungsanstalt werden durch die Zahlung eines jährlichen Pauschbetrages abgegolten; zwischen diesen Versicherungsträgern sind die Bestimmungen der §§ 315 bis 319 nicht anzuwenden.
-(2) Für die Jahre 2018 bis einschließlich 2022 beträgt der jährliche Pauschbetrag 209 Mio. Euro.
-(Anm.: Abs. 3 und 4 aufgehoben durch BGBl. Nr. 775/1974)
-(5) Der Pauschbetrag ist monatlich im vorhinein mit einem Zwölftel dem Dachverband zu überweisen; dieser hat die einlangenden Beträge nach einem Schlüssel unter Berücksichtigung der Zahl der Versicherten und der eingetretenen Arbeitsunfälle bei den im Abs. 1 genannten Krankenversicherungsträgern auf diese aufzuteilen.
-(Anm.: Abs. 6 aufgehoben durch Art. 1 Z 99, BGBl. I Nr. 100/2018)
+§ 319a. (1) Die Ersatzansprüche im Verhältnis zwischen der Österreichischen Gesundheitskasse und der Allgemeinen Unfallversicherungsanstalt werden durch die Zahlung eines jährlichen Pauschbetrages abgegolten; zwischen diesen Versicherungsträgern sind die §§ 315 bis 319 nicht anzuwenden.
+(2) Der Pauschbetrag wird für die Kalenderjahre 2023 bis 2025 mit 140 Millionen Euro festgesetzt. An die Stelle dieses Betrages tritt für jedes folgende Kalenderjahr, erstmals mit 1. Jänner 2026, ein vom Dachverband festgesetzter Betrag. Bei der Festsetzung des Pauschbetrages sind die Veränderungen der Anzahl der Arbeitsunfälle und der Fälle von Berufskrankheiten des vorangegangenen Jahres gegenüber dem zweitvorangegangenen Jahr bei der Allgemeinen Unfallversicherungsanstalt unter Berücksichtigung des durchschnittlichen Behandlungsaufwandes pro Fall heranzuziehen. Der Pauschbetrag ist im Internet zu verlautbaren.
+(3) Der Pauschbetrag ist monatlich im Vorhinein mit einem Zwölftel der Österreichischen Gesundheitskasse zu überweisen.
 
 ## § 320
 <!-- {"label":"§ 320","id":"NOR12093855","since":"1977-01-01","amended_by":"BGBl. Nr. 704/1976"} -->
@@ -7166,7 +7164,7 @@ bejaht, so sind die Krankenversicherungsträger, die Sozialversicherungsanstalt 
 - 3. die Landesstellenausschüsse am Sitz der Landesstellen.
 
 ## § 420
-<!-- {"label":"§ 420","id":"NOR40220371","since":"2020-01-03","amended_by":"BGBl. I Nr. 5/2020"} -->
+<!-- {"label":"§ 420","id":"NOR40248147","since":"2023-01-01","amended_by":"BGBl. I Nr. 179/2022"} -->
 
 **Versicherungsvertreter/innen**
 § 420. (1) Die Verwaltungskörper bestehen aus Vertreter/inne/n der Dienstnehmer/innen und der Dienstgeber/innen (Versicherungsvertreter/innen).
@@ -7194,7 +7192,7 @@ Abs. 8 aufgehoben durch VfGH, BGBl. I Nr. 5/2020)
 Anm. 1: Die Wortfolge „samt erfolgreich absolviertem Eignungstest“ in Abs. 6 Z 5 wurde durch den VfGH aufgehoben, vgl. BGBl. I Nr. 3/2020 und BGBl. I Nr. 5/2020.)
 
 ## § 421
-<!-- {"label":"§ 421","id":"NOR40211146","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 421","id":"NOR40248148","since":"2023-01-01","amended_by":"BGBl. I Nr. 179/2022"} -->
 
 **Bestellung der Versicherungsvertreter/innen**
 § 421. (1) Die Versicherungsvertreter/innen sind von den geschäftsführenden Organen der örtlich und sachlich zuständigen öffentlich-rechtlichen Interessenvertretungen der Dienstnehmer/innen und der Dienstgeber/innen unter Bedachtnahme auf ihre fachliche Eignung (§ 420 Abs. 6 Z 5) und auf die einzelnen von den entsendeberechtigten Stellen jeweils zu vertretenden Berufsgruppen in die Verwaltungskörper der Versicherungsträger zu entsenden. Dabei ist die Geschlechterparität durch ein ausgewogenes Verhältnis an Versicherungsvertreterinnen und Versicherungsvertretern in den Verwaltungskörpern zu beachten.
@@ -7220,7 +7218,7 @@ Die Aufteilung gilt jeweils für die betreffende Amtsdauer. Vor der Aufteilung d
 (2) Der Versicherungsvertreter/Die Versicherungsvertreterin hat von der Annahme seiner/ihrer Bestellung (§ 421) den Versicherungsträger nachweislich in Kenntnis zu setzen und ist unbeschadet des § 425 zweiter Satz ab dem Zeitpunkt des Einlangens dieser Mitteilung beim Versicherungsträger zur Ausübung seines/ihres Amtes ab dem Zeitpunkt, ab dem er/sie bestellt ist, berechtigt.
 
 ## § 423
-<!-- {"label":"§ 423","id":"NOR40211148","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 423","id":"NOR40248149","since":"2023-01-01","amended_by":"BGBl. I Nr. 179/2022"} -->
 
 **Enthebung von Versicherungsvertreter/inne/n**
 § 423. (1) Ein Versicherungsvertreter/eine Versicherungsvertreterin ist seines/ihres Amtes zu entheben:
@@ -12222,7 +12220,7 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 (7) (Verfassungsbestimmung) Die Anpassung für das Kalenderjahr 2023 von Leistungen, die vom Sonderpensionenbegrenzungsgesetz, BGBl. I Nr. 46/2014, erfasst sind, darf die Erhöhung nach Abs. 1 unter Heranziehung des Gesamtpensionseinkommens (Abs. 2) und unter Berücksichtigung des Abs. 3 nicht überschreiten. Umfasst sind jedenfalls jene auf landesgesetzlichen Regelungen basierenden Leistungen, für die nach § 10 Abs. 6 BezBegrBVG, BGBl. I Nr. 64/1997, eine Befugnis zur Festlegung eines Sicherungsbeitrages besteht.
 
 ## § 776
-<!-- {"label":"§ 776","id":"NOR40248140","since":"2022-11-01","amended_by":"BGBl. I Nr. 175/2022"} -->
+<!-- {"label":"§ 776","id":"NOR40252085","since":"2023-01-01","amended_by":"BGBl. I Nr. 36/2023"} -->
 
 **Direktzahlung für das Jahr 2023**
 § 776. (1) Personen, die im Jänner 2023 Anspruch auf eine oder mehrere Pensionen und ihren gewöhnlichen Aufenthalt im Inland haben, gebührt eine Direktzahlung für das Jahr 2023. Die Direktzahlung beläuft sich bei Zutreffen der in der linken Spalte genannten monatlichen Höhe des Gesamtpensionseinkommens auf den in der rechten Spalte genannten Prozentsatz (Betrag):
