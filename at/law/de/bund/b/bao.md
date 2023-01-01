@@ -1075,6 +1075,11 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 
 § 104. Abgabenbehörden gegenüber besteht die Verpflichtung zur Mitteilung im Sinne des § 8 Abs. 1 des Zustellgesetzes für Abgabepflichtige auch so lange, als von ihnen Abgaben, ausgenommen durch Einbehaltung im Abzugswege zu entrichtende, wiederkehrend zu erheben sind. § 8 Abs. 2 des Zustellgesetzes ist sinngemäß anzuwenden.
 
+## § 105
+<!-- {"label":"§ 105","id":"NOR40246289","since":"2023-01-01","amended_by":"BGBl. I Nr. 108/2022"} -->
+
+§ 105. § 25 Abs. 1 ZustG gilt mit der Maßgabe, dass an die Stelle der Kundmachung an der Amtstafel einer Einrichtung der Bundesfinanzverwaltung die elektronische Veröffentlichung auf der Website des Bundesministeriums für Finanzen tritt.
+
 ## § 108
 <!-- {"label":"§ 108","id":"NOR12043881","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
 
@@ -1151,7 +1156,7 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 (2) Entscheidungen der Gerichte, durch die privatrechtliche Vorfragen als Hauptfragen entschieden wurden, sind von der Abgabenbehörde im Sinn des Abs. 1 zu beurteilen. Eine Bindung besteht nur insoweit, als in dem gerichtlichen Verfahren, in dem die Entscheidung ergangen ist, bei der Ermittlung des Sachverhaltes von Amts wegen vorzugehen war.
 
 ## § 118
-<!-- {"label":"§ 118","id":"NOR40246288","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 118","id":"NOR40246290","since":"2023-01-01","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **B. Auskunftsbescheid, Forschungsbestätigung und multilaterale Risikobewertung**
 **Auskunftsbescheid**
@@ -1317,11 +1322,11 @@ Wird durch einen anzeigepflichtigen Vorgang die Betragsgrenze der lit. a oder b 
 (5) Bei einem land- und forstwirtschaftlichen Betrieb braucht sich die jährliche Bestandsaufnahme nicht auf das stehende Holz zu erstrecken. Dies gilt sowohl in Fällen einer steuerlichen Buchführungspflicht nach Abs. 1 und § 124 als auch im Fall einer freiwilligen Buchführung. Der Bundesminister für Finanzen kann durch Verordnung bestimmen, welche besonderen Zusammenstellungen, Verzeichnisse und Register von buchführenden Land- und Forstwirten für steuerliche Zwecke zu führen sind.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR12050427","since":"1989-12-30","amended_by":"BGBl. Nr. 660/1989"} -->
+<!-- {"label":"§ 126","id":"NOR40246292","since":"2023-01-01","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 § 126. (1) Die Abgabepflichtigen und die zur Einbehaltung und Abfuhr von Abgaben verpflichteten Personen haben jene Aufzeichnungen zu führen, die nach Maßgabe der einzelnen Abgabenvorschriften zur Erfassung der abgabepflichtigen Tatbestände dienen.
 (2) Insbesondere haben Abgabepflichtige, soweit sie weder nach §§ 124 oder 125 zur Führung von Büchern verpflichtet sind, noch ohne gesetzliche Verpflichtung Bücher führen und soweit Abgabenvorschriften nicht anderes bestimmen, für Zwecke der Erhebung der Abgaben vom Einkommen und Ertrag ihre Betriebseinnahmen und Betriebsausgaben aufzuzeichnen und zum Ende eines jeden Jahres zusammenzurechnen.
-(3) Abs. 2 gilt sinngemäß für die Ermittlung der Einkünfte aus Vermietung und Verpachtung und der sonstigen Einkünfte.
+(3) Abs. 2 gilt sinngemäß für die Ermittlung der nicht endbesteuerten Einkünfte aus Kapitalvermögen, der Einkünfte aus Vermietung und Verpachtung und der sonstigen Einkünfte.
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR12050444","since":"1990-01-01","amended_by":"BGBl. Nr. 660/1989"} -->
@@ -1547,7 +1552,7 @@ Unternehmer haben jede Änderung der tatsächlichen Verhältnisse für die Erlas
 (2) Auf Prüfungen, die nur den Zweck verfolgen, die Zahlungsfähigkeit eines Abgabepflichtigen und deren voraussichtliche Entwicklung festzustellen, finden die Bestimmungen des § 148 Abs. 3 und die §§ 149 und 150 keine Anwendung.
 
 ## § 148
-<!-- {"label":"§ 148","id":"NOR40246295","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 148","id":"NOR40246296","since":"2023-01-01","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 § 148. (1) Die von der Abgabenbehörde mit der Vornahme von Außenprüfungen beauftragten Organe haben sich zu Beginn der Amtshandlung unaufgefordert über ihre Person auszuweisen und den Auftrag der Abgabenbehörde auf Vornahme der Prüfung (Prüfungsauftrag) vorzuweisen.
 (2) Der Prüfungsauftrag hat den Gegenstand der vorzunehmenden Prüfung zu umschreiben. Soweit es sich nicht um eine unter § 147 Abs. 2 fallende Prüfung handelt, hat der Prüfungsauftrag die den Gegenstand der Prüfung bildenden Abgabenarten und Zeiträume zu bezeichnen.
@@ -2069,10 +2074,10 @@ wenn an den Einkünften derselben Einkunftsart mehrere Personen beteiligt sind.
 Liegen die Voraussetzungen für eine bescheidmäßige Festsetzung gemäß § 201 vor, so ist von der Festsetzung abzusehen, wenn der Abgabepflichtige nachträglich die Selbstberechnung berichtigt.
 
 ## § 202
-<!-- {"label":"§ 202","id":"NOR40104669","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 202","id":"NOR40246303","since":"2023-01-01","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 § 202. (1) Die §§ 201 und 201a gelten sinngemäß, wenn nach den Abgabenvorschriften die Selbstberechnung einer Abgabe einem abgabenrechtlich Haftungspflichtigen obliegt. Hiebei sind Nachforderungen mittels Haftungsbescheides (§ 224 Abs. 1) geltend zu machen.
-(2) Abs. 1 gilt nicht, soweit ein zu Unrecht einbehaltener Betrag gemäß § 240 Abs. 3 zurückgezahlt wurde oder im Fall einer Antragstellung nach dieser Bestimmung zurückzuzahlen wäre.
+(2) Abs. 1 gilt nicht, soweit ein einbehaltener Betrag gemäß § 240 Abs. 3 oder 4 zurückgezahlt wurde oder im Fall einer Antragstellung nach dieser Bestimmung zurückzuzahlen wäre.
 
 ## § 203
 <!-- {"label":"§ 203","id":"NOR40246304","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
@@ -2088,7 +2093,7 @@ Liegen die Voraussetzungen für eine bescheidmäßige Festsetzung gemäß § 201
 (4) Zinsen sind mit einem Tageszinssatz zu berechnen, wobei ein Jahr mit 365 Tagen zugrunde zu legen ist. Der Tageszinssatz ist auf vier Kommastellen zu runden.
 
 ## § 205
-<!-- {"label":"§ 205","id":"NOR40246306","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 205","id":"NOR40246307","since":"2023-01-01","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Anspruchszinsen**
 § 205. (1) Differenzbeträge an Einkommensteuer und Körperschaftsteuer, die sich aus Abgabenbescheiden unter Außerachtlassung von Anzahlungen (Abs. 3), nach Gegenüberstellung mit Vorauszahlungen oder mit der bisher festgesetzt gewesenen Abgabe ergeben, sind für den Zeitraum ab 1. Oktober des dem Jahr des Entstehens des Abgabenanspruchs folgenden Jahres bis zum Zeitpunkt der Bekanntgabe dieser Bescheide zu verzinsen (Anspruchszinsen). Dies gilt sinngemäß für Differenzbeträge aus
@@ -2242,7 +2247,7 @@ Stundungszinsen in Höhe von viereinhalb Prozent über dem jeweils geltenden Bas
 (4) Die für Ansuchen um Zahlungserleichterungen geltenden Vorschriften sind auf Bescheidbeschwerden gegen die Abweisung derartiger Ansuchen und auf solche Beschwerden betreffende Vorlageanträge (§ 264) sinngemäß anzuwenden.
 
 ## § 212a
-<!-- {"label":"§ 212a","id":"NOR40215996","since":"2019-09-01","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 212a","id":"NOR40246309","since":"2023-01-01","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 § 212a. (1) Die Einhebung einer Abgabe, deren Höhe unmittelbar oder mittelbar von der Erledigung einer Bescheidbeschwerde abhängt, ist auf Antrag des Abgabepflichtigen von der Abgabenbehörde insoweit auszusetzen, als eine Nachforderung unmittelbar oder mittelbar auf einen Bescheid, der von einem Anbringen abweicht, oder auf einen Bescheid, dem kein Anbringen zugrunde liegt, zurückzuführen ist, höchstens jedoch im Ausmaß der sich bei einer dem Begehren des Abgabepflichtigen Rechnung tragenden Beschwerdeerledigung ergebenden Herabsetzung der Abgabenschuld. Dies gilt sinngemäß, wenn mit einer Bescheidbeschwerde die Inanspruchnahme für eine Abgabe angefochten wird.
 (2) Die Aussetzung der Einhebung ist nicht zu bewilligen,
@@ -2250,6 +2255,11 @@ Stundungszinsen in Höhe von viereinhalb Prozent über dem jeweils geltenden Bas
 - b) soweit mit der Bescheidbeschwerde ein Bescheid in Punkten angefochten wird, in denen er nicht von einem Anbringen des Abgabepflichtigen abweicht, oder
 - c) wenn das Verhalten des Abgabepflichtigen auf eine Gefährdung der Einbringlichkeit der Abgabe gerichtet ist.
 (2a) Ungeachtet einer nicht erfolgten oder nicht zu bewilligenden Aussetzung der Einhebung gemäß Abs. 1 in Verbindung mit Abs. 2 ist auf Antrag des Abgabepflichtigen die Einhebung der Abgabe in der sich aus dem Bescheid gemäß § 48 Abs. 1 ergebenden Höhe auszusetzen. Dem Antrag ist der Bescheid gemäß § 48 Abs. 1 beizulegen.
+(2b) Der Antrag auf Aussetzung der Einhebung ist zurückzuweisen, wenn
+- 1. keine Beschwerde eingebracht wurde,
+- 2. der Bescheid keine Nachforderung im Sinne des Abs. 1 ausweist,
+- 3. er nach Ergehen einer Entscheidung des Verwaltungsgerichts im Beschwerdeverfahren eingebracht wird oder
+- 4. zum Zeitpunkt der Antragstellung ein Insolvenzverfahren anhängig ist.
 (3) Anträge auf Aussetzung der Einhebung können bis zur Entscheidung über die Bescheidbeschwerde (Abs. 1) gestellt werden. Sie haben die Darstellung der Ermittlung des gemäß Abs. 1 für die Aussetzung in Betracht kommenden Abgabenbetrages zu enthalten. Weicht der vom Abgabepflichtigen ermittelte Abgabenbetrag von dem sich aus Abs. 1 ergebenden nicht wesentlich ab, so steht dies der Bewilligung der Aussetzung im beantragten Ausmaß nicht entgegen.
 (4) Die für Anträge auf Aussetzung der Einhebung geltenden Vorschriften sind auf Bescheidbeschwerden gegen die Abweisung derartiger Anträge und auf solche Beschwerden betreffende Vorlageanträge (§ 264) sinngemäß anzuwenden.
 (5) Die Wirkung einer Aussetzung der Einhebung besteht in einem Zahlungsaufschub. Dieser endet mit Ablauf der Aussetzung oder ihrem Widerruf (§ 294). Der Ablauf der Aussetzung ist anlässlich einer (eines) über die Beschwerde (Abs. 1) ergehenden
@@ -2268,10 +2278,10 @@ Wurden dem Abgabepflichtigen für einen Abgabenbetrag sowohl Zahlungserleichteru
 erfolgte.
 (7) Für die Entrichtung einer Abgabe, deren Einhebung ausgesetzt wurde, steht dem Abgabepflichtigen eine Frist bis zum Ablauf eines Monats ab Bekanntgabe des Bescheides über den Ablauf der Aussetzung (Abs. 5 oder 5a) oder eines die Aussetzung betreffenden Bescheides gemäß § 294 zu. Soweit einem vor Ablauf der für die Entrichtung einer Abgabe zur Verfügung stehenden Frist oder während der Dauer eines diese Abgabe betreffenden Zahlungsaufschubes im Sinn des § 212 Abs. 2 zweiter Satz eingebrachten Antrag auf Aussetzung der Einhebung nicht stattgegeben wird, steht dem Abgabepflichtigen für die Entrichtung eine Nachfrist von einem Monat ab Bekanntgabe des den Antrag erledigenden Bescheides zu.
 (8) Zur Entrichtung oder Tilgung von Abgabenschuldigkeiten, deren Einhebung ausgesetzt ist, dürfen Zahlungen, sonstige Gutschriften (§ 213 Abs. 1) sowie Guthaben (§ 215 Abs. 4) nur auf Verlangen des Abgabepflichtigen verwendet werden. Hiebei ist § 214 Abs. 4 sinngemäß anzuwenden, wenn bei Bekanntgabe des Verwendungszweckes auf den Umstand der Aussetzung der Einhebung der zu entrichtenden oder zu tilgenden Abgabenschuldigkeit ausdrücklich hingewiesen wurde.
-(9) Für Abgabenschuldigkeiten sind
-- a) solange auf Grund eines Antrages auf Aussetzung der Einhebung, über den noch nicht entschieden wurde, Einbringungsmaßnahmen weder eingeleitet noch fortgesetzt werden (§ 230 Abs. 6) oder
-- b) soweit infolge einer Aussetzung der Einhebung ein Zahlungsaufschub eintritt,
-Aussetzungszinsen in Höhe von zwei Prozent über dem jeweils geltenden Basiszinssatz pro Jahr zu entrichten. Aussetzungszinsen, die den Betrag von 50 Euro nicht erreichen, sind nicht festzusetzen. Im Fall der nachträglichen Herabsetzung einer Abgabenschuld hat die Berechnung der Aussetzungszinsen unter rückwirkender Berücksichtigung des Herabsetzungsbetrages zu erfolgen. Wird einem Antrag auf Aussetzung der Einhebung nicht stattgegeben, so sind Aussetzungszinsen vor der Erlassung des diesen Antrag erledigenden Bescheides nicht festzusetzen. Im Fall der Bewilligung der Aussetzung der Einhebung sind Aussetzungszinsen vor der Verfügung des Ablaufes (Abs. 5 oder 5a) oder des Widerrufes der Aussetzung nicht festzusetzen.
+(9) Ab dem Zeitpunkt des Einlangens eines Antrages auf Aussetzung der Einhebung sind
+- 1. bis zu dessen Ab- oder Zurückweisung oder
+- 2. bei Bewilligung für die Dauer des Zahlungsaufschubes
+Aussetzungszinsen in Höhe von zwei Prozent über dem jeweils geltenden Basiszinssatz pro Jahr zu entrichten. Im Fall der nachträglichen Herabsetzung der Abgabenschuld bis zur Verfügung des Ablaufes (Abs. 5, Abs. 5a) anlässlich der rechtskräftigen Erledigung der Bescheidbeschwerde (Abs. 1) hat die Berechnung der Aussetzungszinsen unter rückwirkender Berücksichtigung des Herabsetzungsbetrages zu erfolgen. Aussetzungszinsen, die den Betrag von 50 Euro nicht erreichen, sind nicht festzusetzen.
 
 ## § 212b
 <!-- {"label":"§ 212b","id":"NOR40161287","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
@@ -2532,7 +2542,7 @@ Dies gilt sinngemäß, soweit eine Verrechnungsweisung im Sinn des § 214 Abs. 4
 wenn dies zu einer ungerechtfertigten Bereicherung des Abgabepflichtigen führen würde.
 
 ## § 240
-<!-- {"label":"§ 240","id":"NOR40246318","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 240","id":"NOR40246319","since":"2023-01-01","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 § 240. (1) Bei Abgaben, die für Rechnung eines Abgabepflichtigen ohne dessen Mitwirkung einzubehalten und abzuführen sind, ist der Abfuhrpflichtige berechtigt, während eines Kalenderjahres zu Unrecht einbehaltene Beträge bis zum Ablauf dieses Kalenderjahres auszugleichen oder auf Verlangen des Abgabepflichtigen zurückzuzahlen.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 111/2010)
@@ -2544,9 +2554,9 @@ Der Antrag kann bis zum Ablauf des fünften Kalenderjahres, das auf das Jahr der
 (Anm.: Abs. 4 bis 6 aufgehoben durch BGBl. I Nr. 142/2000)
 
 ## § 240a
-<!-- {"label":"§ 240a","id":"NOR40205374","since":"2019-01-01","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 240a","id":"NOR40246320","since":"2023-01-01","amended_by":"BGBl. I Nr. 108/2022"} -->
 
-§ 240a. (1) Beschränkt Steuerpflichtige haben vor der Stellung eines Antrags auf Rückzahlung (Zurückzahlung) oder Erstattung (Zurückerstattung) der von Abfuhrpflichtigen einbehaltenen Lohnsteuer, Kapitalertragsteuer oder Abzugsteuer gemäß § 99 EStG auf der Grundlage von § 240 Abs. 3, § 94 Z 2 oder Z 10 oder § 98 oder § 99 EStG 1988, § 21 Abs. 1 Z 1a KStG 1988 oder einer Bestimmung eines Doppelbesteuerungsabkommens eine Vorausmeldung bei dem für die Rückzahlung oder Erstattung zuständigen Finanzamt abzugeben. Die Vorausmeldung ist erst nach Ablauf des Jahres der Einbehaltung zulässig. Die Abgabe der Vorausmeldung hat elektronisch zu erfolgen. Der Bundesminister für Finanzen wird ermächtigt, den Inhalt und das Verfahren der elektronischen Vorausmeldung mit Verordnung festzulegen.
+§ 240a. (1) Beschränkt Steuerpflichtige haben vor der Stellung eines Antrags auf Rückzahlung (Zurückzahlung) oder Erstattung (Zurückerstattung) der von Abfuhrpflichtigen einbehaltenen Lohnsteuer, Kapitalertragsteuer oder Abzugsteuer gemäß § 99 EStG 1988 auf der Grundlage von § 94 Z 2 oder Z 10, § 98, § 99, § 99a Abs. 8 EStG 1988 oder § 21 Abs. 1 Z 1a KStG 1988 oder § 240 Abs. 3 oder Abs. 4 eine Vorausmeldung bei dem für die Rückzahlung oder Erstattung zuständigen Finanzamt abzugeben. Die Vorausmeldung ist erst nach Ablauf des Jahres der Einbehaltung zulässig. Die Abgabe der Vorausmeldung hat elektronisch zu erfolgen. Der Bundesminister für Finanzen wird ermächtigt, den Inhalt und das Verfahren der elektronischen Vorausmeldung mit Verordnung festzulegen.
 (2) Der Antrag auf Rückzahlung (Zurückzahlung) oder Erstattung (Zurückerstattung) kann ausschließlich mittels des mit einer Übermittlungsbestätigung versehenen, unterfertigten und mit der Ansässigkeitsbescheinigung der ausländischen Abgabenverwaltung ergänzten Ausdruckes der Vorausmeldung (Abs. 1) gestellt werden.
 (3) Abs. 1 und 2 gelten auch für Anträge auf Rückzahlung an ausländische Einrichtungen im Sinne des § 5 Z 4 des Pensionskassengesetzes – PKG, BGBl. Nr. 281/1990, die sich auf die Steuerbefreiung gemäß § 6 Abs. 1 KStG 1988 stützen.
 
