@@ -406,6 +406,24 @@ die eine durchschnittliche Breite von 2 m nicht überschreiten,
 - 2. Landschaftselemente gemäß GLÖZ 8, soweit nicht für bestimmte Fördermaßnahmen diese ausdrücklich ausgeschlossen sind, sowie
 - 3. Landschaftselemente und sonstige natürliche Merkmale mit einer Größe von weniger als 100 m², wenn deren Gesamtausmaß 6% der Gesamtfläche der landwirtschaftlichen Parzelle nicht überschreitet.
 
+## § 30
+<!-- {"label":"§ 30","id":"NOR40275087","since":"2023-01-01","amended_by":"BGBl. II Nr. 1/2026"} -->
+
+**Ausmaß der förderfähigen Fläche bei Almen und Hutweiden (Pro-rata-System)**
+§ 30. (1) Für Almen und Hutweiden werden innerhalb der Referenzparzelle zur Beweidung geeignete Teilflächen (Segmente) mit einheitlicher Bodenbedeckung gebildet und wird das Ausmaß der förderfähigen Fläche nach Maßgabe der Abs. 2 und 3 ermittelt.
+(2) Der Baumanteil je Segment wird mittels Beschirmungslayer, mit dem der Grad der Beschirmung (Wuchshöhe von mehr als 3 m und Kronenfläche von mehr als 200 m²) festgestellt wird, bestimmt und abgezogen, wobei
+- 1. bei einem Bestand mit Bäumen, wie Lärchen, Ahorn oder anderen Baumarten, der eine beinahe vollständige Beweidung zulässt, ein Abzug des Grades der Beschirmung von 10% und
+- 2. bei mehr als 80% Beschirmung ein Ausschluss von der Förderfähigkeit
+angewendet wird.
+(3) Segmente – nach Abzug der Beschirmung – mit einem Anteil an landwirtschaftlich genutzter Fläche
+- 1. von mindestens 90% sind zur Gänze förderfähig,
+- 2. von weniger als 20% sind
+  - a) bei Almen zu 10% förderfähig, sofern sie aufgrund der vorhandenen Vegetation als förderfähig einzustufen sind, und
+  - b) in den restlichen Fällen nicht förderfähig und
+- 3. von weniger als 90% und mehr als 20% sind teilweise förderfähig. Dabei wird für alle nicht-förderfähigen Elemente entsprechend dem Vorhandensein dieser Elemente ein in 10%-Schritte gegliederter und jeweils auf den Mittelwert innerhalb der 10%-Stufe festgelegter Verringerungskoeffizient angewendet.
+(4) Die Festlegung der maximal förderfähigen Fläche hat durch die AMA mittels einer einmaligen Erstellung von Segmenten auf Basis der aktuellsten Orthofotos, einer teilautomatisierten Feststellung der Beschirmung je Segment und einer manuellen Einstufung des Anteils an landwirtschaftlich genutzter Fläche zu erfolgen. Die jährliche Qualitätssicherung aller Segmente hat auf Basis satellitengestützter Analysen zu Veränderungen der Landbedeckung (Change Detection) einschließlich einer jährlichen Wartung von Segmenten mit festgestellter Änderung der Landbedeckung zu erfolgen.
+(5) Die Bewirtschaftungsgrenzen einschließlich der Möglichkeit, Segmente auf den tatsächlichen Naturstand oder auf Null zu setzen, sind durch den Antragsteller im Rahmen der jährlichen Mehrfachantragstellung bekanntzugeben.
+
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40247888","since":"2023-01-01"} -->
 
