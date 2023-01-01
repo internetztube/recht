@@ -295,7 +295,7 @@ Artikel 19. (1) Die obersten Organe der Vollziehung sind der Bundespräsident, d
 (2) Durch Bundesgesetz kann die Zulässigkeit der Betätigung der im Abs. 1 bezeichneten Organe und von sonstigen öffentlichen Funktionären in der Privatwirtschaft beschränkt werden.
 
 ## Art. 20
-<!-- {"label":"Art. 20","id":"NOR40139661","since":"2014-01-01","amended_by":"BGBl. I Nr. 51/2012"} -->
+<!-- {"label":"Art. 20","id":"NOR40245775","since":"2023-01-01","amended_by":"BGBl. I Nr. 141/2022"} -->
 
 Artikel 20. (1) Unter der Leitung der obersten Organe des Bundes und der Länder führen nach den Bestimmungen der Gesetze auf Zeit gewählte Organe, ernannte berufsmäßige Organe oder vertraglich bestellte Organe die Verwaltung. Sie sind den ihnen vorgesetzten Organen für ihre amtliche Tätigkeit verantwortlich und, soweit in Gesetzen gemäß Abs. 2 nicht anderes bestimmt ist, an deren Weisungen gebunden. Das nachgeordnete Organ kann die Befolgung einer Weisung ablehnen, wenn die Weisung entweder von einem unzuständigen Organ erteilt wurde oder die Befolgung gegen strafgesetzliche Vorschriften verstoßen würde.
 (2) Durch Gesetz können Organe
@@ -310,6 +310,7 @@ Artikel 20. (1) Unter der Leitung der obersten Organe des Bundes und der Länder
 von der Bindung an Weisungen der ihnen vorgesetzten Organe freigestellt werden. Durch Landesverfassungsgesetz können weitere Kategorien weisungsfreier Organe geschaffen werden. Durch Gesetz ist ein der Aufgabe des weisungsfreien Organs angemessenes Aufsichtsrecht der obersten Organe vorzusehen, zumindest das Recht, sich über alle Gegenstände der Geschäftsführung der weisungsfreien Organe zu unterrichten, und – soweit es sich nicht um Organe gemäß den Z 2, 5 und 8 handelt – das Recht, weisungsfreie Organe aus wichtigem Grund abzuberufen.
 (3) Alle mit Aufgaben der Bundes-, Landes- und Gemeindeverwaltung betrauten Organe sowie die Organe anderer Körperschaften des öffentlichen Rechts sind, soweit gesetzlich nicht anderes bestimmt ist, zur Verschwiegenheit über alle ihnen ausschließlich aus ihrer amtlichen Tätigkeit bekannt gewordenen Tatsachen verpflichtet, deren Geheimhaltung im Interesse der Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit, der umfassenden Landesverteidigung, der auswärtigen Beziehungen, im wirtschaftlichen Interesse einer Körperschaft des öffentlichen Rechts, zur Vorbereitung einer Entscheidung oder im überwiegenden Interesse der Parteien geboten ist (Amtsverschwiegenheit). Die Amtsverschwiegenheit besteht für die von einem allgemeinen Vertretungskörper bestellten Funktionäre nicht gegenüber diesem Vertretungskörper, wenn er derartige Auskünfte ausdrücklich verlangt.
 (4) Alle mit Aufgaben der Bundes-, Landes- und Gemeindeverwaltung betrauten Organe sowie die Organe anderer Körperschaften des öffentlichen Rechts haben über Angelegenheiten ihres Wirkungsbereiches Auskünfte zu erteilen, soweit eine gesetzliche Verschwiegenheitspflicht dem nicht entgegensteht; berufliche Vertretungen sind nur gegenüber den ihnen jeweils Zugehörigen auskunftspflichtig und dies insoweit, als dadurch die ordnungsgemäße Erfüllung ihrer gesetzlichen Aufgaben nicht verhindert wird. Die näheren Regelungen sind hinsichtlich der Organe des Bundes sowie der durch die Bundesgesetzgebung zu regelnden Selbstverwaltung in Gesetzgebung und Vollziehung Bundessache, hinsichtlich der Organe der Länder und Gemeinden sowie der durch die Landesgesetzgebung zu regelnden Selbstverwaltung in der Grundsatzgesetzgebung Bundessache, in der Ausführungsgesetzgebung und in der Vollziehung Landessache.
+(5) Alle mit Aufgaben der Bundes-, Landes- und Gemeindeverwaltung betrauten Organe haben Studien, Gutachten und Umfragen, die sie in Auftrag gegeben haben, samt deren Kosten in einer für jedermann zugänglichen Art und Weise zu veröffentlichen, solange und soweit deren Geheimhaltung nicht gemäß Abs. 3 geboten ist.
 
 ## Art. 21
 <!-- {"label":"Art. 21","id":"NOR40197293","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -1429,19 +1430,19 @@ Artikel 121. (1) Zur Überprüfung der Gebarung des Bundes, der Länder, der Gem
 (4) Der Rechnungshof hat bei Unternehmungen und Einrichtungen, die seiner Kontrolle unterliegen und für die eine Berichterstattungspflicht an den Nationalrat besteht, jedes zweite Jahr die durchschnittlichen Einkommen einschließlich aller Sozial- und Sachleistungen sowie zusätzliche Leistungen für Pensionen von Mitgliedern des Vorstandes und des Aufsichtsrates sowie aller Beschäftigten durch Einholung von Auskünften bei diesen Unternehmungen und Einrichtungen zu erheben und darüber dem Nationalrat zu berichten. Die durchschnittlichen Einkommen der genannten Personenkreise sind hiebei für jede Unternehmung und jede Einrichtung gesondert auszuweisen.
 
 ## Art. 122
-<!-- {"label":"Art. 122","id":"NOR40180900","since":"2017-01-01","amended_by":"BGBl. I Nr. 41/2016"} -->
+<!-- {"label":"Art. 122","id":"NOR40245776","since":"2023-01-01","amended_by":"BGBl. I Nr. 141/2022"} -->
 
 Artikel 122. (1) Der Rechnungshof untersteht unmittelbar dem Nationalrat. Er ist in Angelegenheiten der Bundesgebarung und der Gebarung der gesetzlichen beruflichen Vertretungen, soweit sie in die Vollziehung des Bundes fallen, als Organ des Nationalrates, in Angelegenheiten der Länder-, Gemeindeverbände- und Gemeindegebarung sowie der Gebarung der gesetzlichen beruflichen Vertretungen, soweit sie in die Vollziehung der Länder fallen, als Organ des betreffenden Landtages tätig.
 (2) Der Rechnungshof ist von der Bundesregierung und den Landesregierungen unabhängig und nur den Bestimmungen des Gesetzes unterworfen.
 (3) Der Rechnungshof besteht aus einem Präsidenten und den erforderlichen Beamten und Hilfskräften.
-(4) Der Präsident des Rechnungshofes wird auf Vorschlag des Hauptausschusses vom Nationalrat für eine Funktionsperiode von zwölf Jahren gewählt; eine Wiederwahl ist unzulässig. Er leistet vor Antritt seines Amtes dem Bundespräsidenten die Angelobung.
+(4) Der Präsident des Rechnungshofes wird auf Vorschlag des Hauptausschusses vom Nationalrat für eine Funktionsperiode von zwölf Jahren gewählt; eine Wiederwahl ist unzulässig. Der Hauptausschuss erstellt seinen Vorschlag bei Anwesenheit von mindestens der Hälfte seiner Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen. Ebenso wählt der Nationalrat den Präsidenten des Rechnungshofes bei Anwesenheit von mindestens der Hälfte seiner Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen. Der Präsident des Rechnungshofes leistet vor Antritt seines Amtes dem Bundespräsidenten die Angelobung. Der Präsident des Nationalrates hat das Amt möglichst vier Monate vor seiner voraussichtlichen Erledigung beziehungsweise unverzüglich nach Erledigung auszuschreiben.
 (5) Der Präsident des Rechnungshofes muss zum Nationalrat wählbar sein, darf weder einem allgemeinen Vertretungskörper noch dem Europäischen Parlament angehören und in den letzten fünf Jahren nicht Mitglied der Bundesregierung oder einer Landesregierung gewesen sein.
 
 ## Art. 123
-<!-- {"label":"Art. 123","id":"NOR40045829","since":"2004-01-01","amended_by":"BGBl. I Nr. 100/2003"} -->
+<!-- {"label":"Art. 123","id":"NOR40245777","since":"2023-01-01","amended_by":"BGBl. I Nr. 141/2022"} -->
 
 Artikel 123. (1) Der Präsident des Rechnungshofes ist hinsichtlich der Verantwortlichkeit den Mitgliedern der Bundesregierung oder den Mitgliedern der in Betracht kommenden Landesregierung gleichgestellt, je nachdem der Rechnungshof als Organ des Nationalrates oder eines Landtages tätig ist.
-(2) Er kann durch Beschluss des Nationalrates abberufen werden.
+(2) Er kann durch Beschluss des Nationalrates bei Anwesenheit von mindestens der Hälfte der Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen abberufen werden.
 
 ## Art. 123a
 <!-- {"label":"Art. 123a","id":"NOR40094636","since":"2009-01-01","amended_by":"BGBl. I Nr. 1/2008"} -->
