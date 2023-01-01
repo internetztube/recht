@@ -284,7 +284,7 @@ zu informieren.
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40249242","since":"2023-01-01","amended_by":"BGBl. II Nr. 471/2022"} -->
 
-**8. Abschnitt**
+**9. Abschnitt**
 **Schlussbestimmungen**
 **In- und Außerkrafttreten**
 § 26. (1) Diese Verordnung tritt mit 1. Oktober 2018 in Kraft. Die Lebensversicherung Informationspflichtenverordnung (LV-InfoV), BGBl. II Nr. 294/2015, tritt mit Ablauf des 30. September 2018 außer Kraft.
