@@ -3889,14 +3889,14 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 (5) Soweit jedoch der Privatbeteiligte mit seinen privatrechtlichen Ansprüchen auf den Zivilrechtsweg verwiesen worden ist, bilden die zur zweckentsprechenden Geltendmachung seiner Ansprüche im Strafverfahren aufgewendeten Kosten seines Vertreters einen Teil der Kosten des zivilgerichtlichen Verfahrens, in dem über den Anspruch erkannt wird.
 
 ## § 393a
-<!-- {"label":"§ 393a","id":"NOR40164035","since":"2015-01-01","amended_by":"BGBl. I Nr. 71/2014"} -->
+<!-- {"label":"§ 393a","id":"NOR40247664","since":"2023-01-01","amended_by":"BGBl. I Nr. 152/2022"} -->
 
 § 393a. (1) Wird ein nicht lediglich auf Grund einer Privatanklage oder der Anklage eines Privatbeteiligten (§ 72) Angeklagter freigesprochen oder das Strafverfahren nach Durchführung einer Hauptverhandlung gemäß § 227 oder nach einer gemäß den §§ 353, 362 oder 363a erfolgten Wiederaufnahme oder Erneuerung des Strafverfahrens eingestellt, so hat ihm der Bund auf Antrag einen Beitrag zu den Kosten der Verteidigung zu leisten. Der Beitrag umfaßt die nötig gewesenen und vom Angeklagten wirklich bestrittenen baren Auslagen und außer im Fall des § 61 Abs. 2 auch einen Pauschalbeitrag zu den Kosten des Verteidigers, dessen sich der Angeklagte bedient. Der Pauschalbeitrag ist unter Bedachtnahme auf den Umfang und die Schwierigkeit der Verteidigung und das Ausmaß des notwendigen oder zweckmäßigen Einsatzes des Verteidigers festzusetzen. Er darf folgende Beträge nicht übersteigen:
 - 1. im Verfahren vor dem Landesgericht als Geschworenengericht 10 000 Euro,
 - 2. im Verfahren vor dem Landesgericht als Schöffengericht 5 000 Euro,
 - 3. im Verfahren vor dem Einzelrichter des Landesgerichts 3 000 Euro,
 - 4. im Verfahren vor dem Bezirksgericht 1 000 Euro.
-(2) Wird ein Angeklagter in einem Strafverfahren, in dem die Vertretung durch einen Verteidiger in der Hauptverhandlung zwingend vorgeschrieben war (§ 61 Abs. 1 Z 4 und 5), lediglich einer in die Zuständigkeit der Bezirksgerichte fallenden strafbaren Handlung für schuldig erkannt, so gebührt ihm ein angemessener Teil des im Fall eines Freispruches oder einer Einstellung nach Abs. 1 Z 1, 2 oder 3 zustehenden Betrages.
+(Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 152/2022, VfGH)
 (3) Der Ersatzanspruch ist ausgeschlossen, soweit der Angeklagte den das Verfahren begründenden Verdacht vorsätzlich herbeigeführt hat oder das Verfahren lediglich deshalb beendet worden ist, weil der Angeklagte die Tat im Zustand der Zurechnungsunfähigkeit begangen hat oder weil die Ermächtigung zur Strafverfolgung in der Hauptverhandlung zurückgenommen worden ist. Der Ersatzanspruch steht auch dann nicht zu, wenn die Strafbarkeit der Tat aus Gründen entfällt, die erst nach Einbringung der Anklageschrift oder des Antrages auf Bestrafung eingetreten sind.
 (4) Der Antrag ist bei sonstigem Ausschluß innerhalb von drei Jahren nach der Entscheidung oder Verfügung zu stellen.
 (5) Einer rechtzeitig eingebrachten Beschwerde gegen einen Beschluss, mit dem über den Antrag entschieden worden ist, kommt aufschiebende Wirkung zu.
