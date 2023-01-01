@@ -37,16 +37,16 @@ language_status: "official"
 (Anm.: Änderung des Arbeitsverfassungsgesetzes, BGBl. Nr. 22/1974)
 
 ## Art. 5 § 1
-<!-- {"label":"Art. 5 § 1","id":"NOR12106402","since":"1993-01-01","amended_by":"BGBl. Nr. 662/1992"} -->
+<!-- {"label":"Art. 5 § 1","id":"NOR40249202","since":"2023-01-01","amended_by":"BGBl. I Nr. 214/2022"} -->
 
 **Artikel V**
 **Schutzmaßnahmen für das Krankenpflegepersonal**
 § 1 (Anm.: richtig: § 1.) Art. V gilt für Arbeitnehmer, die
-- 1. in Krankenanstalten (Heil- und Pflegeanstalten) im Sinne des § 2 Abs. 1 Z 1 bis 6 des Krankenanstaltengesetzes, BGBl. Nr. 1/1957 in der geltenden Fassung oder in Pflegestationen von Pflegeheimen beschäftigt sind,
+- 1. in Krankenanstalten (Heil- und Pflegeanstalten) im Sinne des § 2 Abs. 1 Z 1 bis 6 des Krankenanstaltengesetzes, BGBl. Nr. 1/1957 in der geltenden Fassung oder in Einrichtungen der stationären Langzeitpflege beschäftigt sind,
 - 2. Nachtschwerarbeit im Sinne des § 2 leisten.
 
 ## Art. 5 § 2
-<!-- {"label":"Art. 5 § 2","id":"NOR40249874","since":"2022-12-30","amended_by":"BGBl. I Nr. 214/2022"} -->
+<!-- {"label":"Art. 5 § 2","id":"NOR40249876","since":"2023-01-01","amended_by":"BGBl. I Nr. 214/2022"} -->
 
 § 2. (1) Nachtschwerarbeit leistet ein Arbeitnehmer, der in der Zeit zwischen 22 und 6 Uhr mindestens 6 Stunden in nachstehenden Einrichtungen beschäftigt ist und während dieser Zeit unmittelbar Betreuungs- und Behandlungsarbeit für Patienten leistet, sofern nicht in diese Arbeitszeit regelmäßig und in erheblichem Ausmaß Arbeitsbereitschaft fällt:
 - 1. Intensivstationen;
@@ -80,14 +80,26 @@ language_status: "official"
 Der Verbrauch dieses Zeitguthabens ist anläßlich der nächsten Dienstzeiteinteilung zu vereinbaren. Das Zeitguthaben ist jedoch spätestens sechs Monate nach seinem Entstehen zu verbrauchen und darf nicht in Geld abgelöst werden.
 (2) Auf Arbeitnehmer im Sinne der §§ 1 und 2, die in der Pensionsversicherung nach dem ASVG versichert sind, ist Art. IX des Nachtschwerarbeitsgesetzes, BGBl. Nr. 354/1981 in der jeweils geltenden Fassung, anzuwenden.
 
-## Art. 5 § 4
-<!-- {"label":"Art. 5 § 4","id":"NOR40022532","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+## Art. 5 § 3a
+<!-- {"label":"Art. 5 § 3a","id":"NOR40249204","since":"2023-01-01","amended_by":"BGBl. I Nr. 214/2022"} -->
 
-§ 4. (1) Arbeitgeber, die den Ausgleich für das gemäß § 3 Abs. 1 gebührende Zeitguthaben nicht innerhalb von sechs Monaten gewähren oder das Zeitguthaben in Geld ablösen, sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 36 Euro bis 2 180 Euro zu bestrafen.
+**Entlastungswoche als Schutzmaßnahme für das Pflegepersonal**
+§ 3a. (1) Die Abs. 2 bis 4 gelten abweichend vom Geltungsbereich der §§ 1 und 2 für alle Arbeitnehmerinnen oder Arbeitnehmer, die in einem der in § 1 GuKG, BGBl. I Nr. 108/1997, in der Fassung BGBl. I Nr. 165/2022, angeführten Berufe beschäftigt werden.
+(2) Arbeitnehmerinnen oder Arbeitnehmern nach Abs. 1 ist ab dem Kalenderjahr, in dem sie das 43. Lebensjahr vollenden, eine Entlastungswoche im Ausmaß einer vereinbarten wöchentlichen Normalarbeitszeit, höchstens jedoch 40 Stunden, in jedem Kalenderjahr zu gewähren. Diese Entlastungswoche gebührt zusätzlich zu einem allfälligen Anspruch auf Zeitguthaben nach § 3.
+(3) Auf die Entlastungswoche gemäß Abs. 2 sind Ansprüche aus § 10a Urlaubsgesetz, BGBl. Nr. 390/1976, in geltender Fassung nicht anzurechnen. Auf Gesetzen, Verordnungen, Arbeits(Dienst)ordnungen oder sonstige Normen der kollektiven Rechtsgestaltung beruhende Urlaubsansprüche sind anzurechnen, soweit sie über den gesetzlichen Mindestanspruch von 30 Werktagen hinausgehen. Eine Anrechnung erfolgt jedoch nicht, sofern eine nach Inkrafttreten dieses Bundesgesetzes, BGBl. I Nr. 214/2022 beschlossene Norm der kollektiven Rechtsgestaltung diese Anrechnung, wenn auch nur teilweise, ausschließt.
+(4) Der Verbrauch dieser Entlastungswoche ist zwischen Arbeitnehmerinnen oder Arbeitnehmern und Arbeitgeberinnen oder Arbeitgebern zu vereinbaren und in den Arbeitszeitaufzeichnungen auszuweisen. Die Entlastungswoche darf nicht in Geld abgelöst werden.
+
+## Art. 5 § 4
+<!-- {"label":"Art. 5 § 4","id":"NOR40249203","since":"2023-01-01","amended_by":"BGBl. I Nr. 214/2022"} -->
+
+§ 4. (1) ArbeitgeberInnen, die
+- 1. den Ausgleich für das gemäß § 3 Abs. 1 gebührende Zeitguthaben nicht innerhalb von sechs Monaten gewähren oder das Zeitguthaben in Geld ablösen, oder
+- 2. die gemäß § 3a Abs. 2 gebührende Entlastungswoche nicht in den Arbeitszeitaufzeichnungen ausweisen oder in Geld ablösen,
+sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unterliegt, von der Bezirksverwaltungsbehörde mit einer Geldstrafe von 36 Euro bis 2 180 Euro zu bestrafen.
 (2) Besteht bei einer Bezirksverwaltungsbehörde der Verdacht einer Zuwiderhandlung durch ein Organ einer Gebietskörperschaft, so hat sie, wenn es sich um ein Organ des Bundes oder eines Landes handelt, eine Anzeige an das oberste Organ, dem das der Zuwiderhandlung verdächtigte Organ untersteht, in allen anderen Fällen aber eine Anzeige an die Aufsichtsbehörde zu erstatten.
 
 ## Art. 5 § 5
-<!-- {"label":"Art. 5 § 5","id":"NOR40249875","since":"2022-12-30","amended_by":"BGBl. I Nr. 214/2022"} -->
+<!-- {"label":"Art. 5 § 5","id":"NOR40249877","since":"2023-01-01","amended_by":"BGBl. I Nr. 214/2022"} -->
 
 § 5. (1) Art. V tritt mit 1. Jänner 1993 in Kraft.
 (1a) § 4 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
