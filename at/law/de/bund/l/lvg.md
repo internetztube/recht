@@ -75,7 +75,7 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 (9) Landesvertragslehrpersonen an zweisprachigen Schulen oder Klassen sowie an Schulen oder Klassen mit einer anderen als der deutschen Sprache als Unterrichtssprache haben die der Schulart entsprechende Befähigung zur Erteilung des Unterrichtes auch in der betreffenden Unterrichtssprache nachzuweisen, sofern sie in dieser Unterrichtssprache tatsächlich Unterricht zu erteilen haben. Dies gilt auch für von der Unterrichtsverpflichtung befreite Landesvertragslehrpersonen in der Funktion Schulleitung.
 (10) Die in Anlage Art. I Abs. 6 bis 11c LDG 1984 enthaltenen Bestimmungen gelten als Bestimmungen über die Voraussetzungen für die Zuordnung.
 (11) Solange geeignete Personen, die die für ihre Verwendung gemäß Abs. 2 vorgeschriebenen Zuordnungsvoraussetzungen erfüllen, trotz Ausschreibung der Planstelle nicht gefunden werden, dürfen auch Personen aufgenommen werden, die den Nachweis der Zuordnungsvoraussetzungen nicht zur Gänze erbringen, wenn zu erwarten ist, dass sie die Zuordnungsvoraussetzungen erfüllen werden.
-(11a) Solange trotz Ausschreibung der Planstelle geeignete Personen, die die für ihre Verwendung vorgeschriebenen Zuordnungsvoraussetzungen erfüllen oder gemäß Abs. 11 aufgenommen werden dürfen, nicht gefunden werden, dürfen Personen mittels Sondervertrag gemäß § 36 aufgenommen werden, wobei das sondervertraglich festgelegte Monatsentgelt das bei einer Einstufung in die Entlohnungsgruppe pd vorgesehene Entgelt um bis zu 30% unterschreiten kann.
+(11a) Solange trotz Ausschreibung der Planstelle geeignete Personen, die die für ihre Verwendung vorgeschriebenen Zuordnungsvoraussetzungen erfüllen, nicht gefunden werden, dürfen Personen mittels Sondervertrag gemäß § 36 aufgenommen werden, wobei das sondervertraglich festgelegte Monatsentgelt das bei einer Einstufung in die Entlohnungsgruppe pd vorgesehene Entgelt um bis zu 30% unterschreiten kann.
 (12) Zusätzlich zu den Erfordernissen gemäß Abs. 2 bis 3a, Abs. 7 sowie Abs. 10 bis 11a hat eine Bewerberin oder ein Bewerber, deren oder dessen Dienstverhältnis mit dem Schuljahr beginnen soll, als Voraussetzung für das Wirksamwerden des Dienstvertrages den Besuch der Lehrveranstaltungen der Pädagogischen Hochschulen zur Einführung in die Strukturen und Rechtsgrundlagen des Schulwesens und die Methoden zur Durchführung und Auswertung von Unterricht nachzuweisen. Diese Verpflichtung umfasst für
 - 1. Bewerberinnen und Bewerber mit einem abgeschlossenen Lehramtsstudium oder einem abgeschlossenen polyvalenten Studium mindestens mit Bachelor-Niveau den Besuch einer fünftägigen Lehrveranstaltung,
 - 2. für alle übrigen Bewerberinnen und Bewerber den Besuch einer zehntägigen Lehrveranstaltung.
@@ -347,13 +347,13 @@ an Dienstleistung entfallen.
 **Entgelt**
 § 18. (1) Das Monatsentgelt für vollbeschäftigte Vertragsbedienstete im Pädagogischen Dienst beträgt:
 | in der Entlohnungs-stufe | Euro |
-| 1 | 2 908,2 |
-| 2 | 3 309,4 |
-| 3 | 3 711,7 |
-| 4 | 4 114,0 |
-| 5 | 4 516,6 |
-| 6 | 4 919,0 |
-| 7 | 5 167,6 |
+| 1 | 3 116,1 |
+| 2 | 3 546,0 |
+| 3 | 3 977,1 |
+| 4 | 4 408,2 |
+| 5 | 4 839,5 |
+| 6 | 5 270,7 |
+| 7 | 5 537,1 |
 (1a) Einer Landesvertragslehrperson, der eine Freistellung gemäß § 8 Abs. 6a gewährt wird, gebührt für das Schuljahr das Entgelt, das jeweils gemessen nach der Anzahl der Öffnungstage der Schule dem Durchschnitt der während der Dienstleistungszeit der Schule zu erbringenden Unterrichtsverpflichtung und dem Entfall der Dienstleistung während der Freistellung entspricht. § 20b Abs. 1 bis 3 VBG sind sinngemäß anzuwenden.
 (2) Bei der Anwendung des § 15 VBG gelten
 - 1. Vertragsbedienstete im Pädagogischen Dienst, die einen Bachelor of Education im Ausmaß von 180 oder 240 ECTS-Anrechnungspunkten gemäß § 65 Abs. 1 des Hochschulgesetzes 2005 erworben haben, als Vertragsbedienstete, die eine Hochschulbildung gemäß Z 1.12a der Anlage 1 zum BDG 1979 aufweisen,
@@ -389,11 +389,11 @@ an Dienstleistung entfallen.
 (6) Eine Betrauung mit der Funktion Praxisschulunterricht liegt vor, wenn die Landesvertragslehrperson für die Betreuung der (nicht im Dienstverhältnis als Lehrperson stehenden) Lehramtsstudierenden im Rahmen der Schulpraxis der Pädagogischen Hochschulen oder Universitäten im Umfang von mindestens zwei Halbtagen je Woche herangezogen wird. Sollten zu wenige Lehrpersonen zur Verfügung stehen, kann diese Dienstzulage auch für einen Halbtag je Woche gewährt werden, wobei der zustehende Betrag in diesen Fällen zu halbieren ist.
 (7) Die Anzahl der Vertragslehrpersonen, die an der Schule mit der Funktion Schülerberatung (Abs. 2), Berufsorientierungskoordination (Abs. 3) und Lerndesign Mittelschule (Abs. 4) betraut werden dürfen, ist unter Bedachtnahme auf die Zahl der zu betreuenden Schülerinnen und Schüler und auf mit entsprechenden Aufgaben betraute Lehrkräfte, die den Bestimmungen dieses Abschnittes nicht unterliegen, durch Verordnung der zuständigen Bundesministerin oder des zuständigen Bundesministers festzulegen.
 (8) Die Dienstzulage gemäß Abs. 1 Z 1 beträgt für die Betreuung
-- 1. einer Landesvertragslehrperson in der Induktionsphase 108,3 €,
-- 2. von zwei Landesvertragslehrpersonen in der Induktionsphase 144,1 € und
-- 3. von drei Landesvertragslehrpersonen in der Induktionsphase 179,9 €.
-(9) Die Dienstzulage gemäß Abs. 1 Z 2 bis 6 beträgt jeweils 179,9 €.
-(10) Landesvertragslehrpersonen, auf die § 8 Abs. 17 Z 2 anzuwenden ist, gebührt eine Dienstzulage in Höhe von 359,9 €, ab einer Funktionsdauer von fünf Jahren in Höhe von 539,9 €.
+- 1. einer Landesvertragslehrperson in der Induktionsphase 116,2 €,
+- 2. von zwei Landesvertragslehrpersonen in der Induktionsphase 154,6 € und
+- 3. von drei Landesvertragslehrpersonen in der Induktionsphase 193,1 €.
+(9) Die Dienstzulage gemäß Abs. 1 Z 2 bis 6 beträgt jeweils 193,1 €.
+(10) Landesvertragslehrpersonen, auf die § 8 Abs. 17 Z 2 anzuwenden ist, gebührt eine Dienstzulage in Höhe von 386,2 €, ab einer Funktionsdauer von fünf Jahren in Höhe von 579,4 €.
 (10a) Einer Vertragslehrperson, die nach § 9 Abs. 4c oder 4d mit der Funktion Fachinspektion betraut ist, gebührt nach Maßgabe der eingerichteten Planstelle eine Dienstzulage und eine Vergütung. Für die Bemessung der Höhe der Dienstzulage und der Vergütung findet § 168 GehG Anwendung.
 (11) Bezüglich der Dienstzulagen gemäß Abs. 1 Z 1 bis 5 und gemäß Abs. 10 ist § 21 Abs. 1 VBG nicht anzuwenden. Wird die Landesvertragslehrperson nur mit einem Teil ihrer Unterrichtsverpflichtung in der Spezialfunktion „Sonder- und Heilpädagogik“ verwendet, so gebührt die Dienstzulage gemäß Abs. 1 Z 5 entsprechend dem Anteil der Verwendung im Bereich Sonder- und Heilpädagogik an der Unterrichtsverpflichtung.
 
@@ -467,7 +467,7 @@ betraut sind, gebührt eine Dienstzulage. In den Fällen des § 14a Abs. 1 gebü
 § 23. (1) Überschreitet die Landesvertragslehrperson durch dauernde Unterrichtserteilung oder qualifizierte Betreuung von Lernzeiten gemäß § 8 Abs. 2 Z 1 das Ausmaß von 24 Wochenstunden gemäß § 8 Abs. 3, so gebührt ihr hiefür an Stelle der in § 22 Abs. 1 VBG in Verbindung mit den §§ 16 bis 18 GehG angeführten Nebengebühren eine besondere Vergütung. Aus Tätigkeiten gemäß § 8 Abs. 3 dritter Satz besteht weder Anspruch auf eine besondere Vergütung noch auf die in § 22 Abs. 1 VBG in Verbindung mit den §§ 16 bis 18 GehG angeführten Nebengebühren. Im Vertretungsfall ist die Lehrfächerverteilung entsprechend abzuändern, sobald feststeht, dass die Vertretungsdauer zwei Wochen übersteigen wird.
 (2) Die Vergütung beträgt für jede Unterrichts- oder Betreuungsstunde, mit der das Ausmaß von 24 Wochenstunden in der betreffenden Kalenderwoche (Montag bis Sonntag) überschritten wird, 1,3% des Monatsentgelts gemäß § 18; für die Bemessung sind Dienstzulagen, Vergütungen und Abgeltungen dem Monatsentgelt nicht zuzuzählen. Fällt die betreffende Kalenderwoche in zwei Kalendermonate und steht für diese Monate das Monatsentgelt in unterschiedlicher Höhe zu, sind die unterschiedlichen Bemessungsgrundlagen in dem Ausmaß anteilig heranzuziehen, der den Anteilen der auf die beiden Monate entfallenden Teile der Kalenderwoche entspricht.
 (3) Die Vergütung für dauernde Mehrdienstleistungen ist nach Maßgabe des § 61 Abs. 5 bis 7 GehG einzustellen.
-(4) Einer Landesvertragslehrperson, die außerhalb ihrer laut Diensteinteilung zu haltenden Unterrichtsstunden zur Vertretung einer vorübergehend an der Erfüllung ihrer lehramtlichen Pflichten gehinderten Lehrkraft herangezogen wird, gebührt für jede Vertretungsstunde, die im jeweiligen Unterrichtsjahr über 24 Vertretungsstunden hinausgeht, eine Vergütung von 40,5 €. Auf Landesvertragslehrpersonen in Teilbeschäftigung tritt an die Stelle von 24 Vertretungsstunden die ihrem Beschäftigungsausmaß entsprechende anteilige Zahl von Vertretungsstunden. Auf Landesvertragslehrpersonen an Berufsschulen gebührt die Vergütung bereits ab der ersten Vertretungsstunde pro Woche.
+(4) Einer Landesvertragslehrperson, die außerhalb ihrer laut Diensteinteilung zu haltenden Unterrichtsstunden zur Vertretung einer vorübergehend an der Erfüllung ihrer lehramtlichen Pflichten gehinderten Lehrkraft herangezogen wird, gebührt für jede Vertretungsstunde, die im jeweiligen Unterrichtsjahr über 24 Vertretungsstunden hinausgeht, eine Vergütung von 43,5 €. Auf Landesvertragslehrpersonen in Teilbeschäftigung tritt an die Stelle von 24 Vertretungsstunden die ihrem Beschäftigungsausmaß entsprechende anteilige Zahl von Vertretungsstunden. Auf Landesvertragslehrpersonen an Berufsschulen gebührt die Vergütung bereits ab der ersten Vertretungsstunde pro Woche.
 (5) Auf Landesvertragslehrpersonen, deren Beschäftigungsausmaß herabgesetzt ist, die in Teilbeschäftigung stehen oder eine Teilzeitbeschäftigung nach dem Mutterschutzgesetz 1979 – MSchG, BGBl. Nr. 409/1980, oder nach dem Väter-Karenzgesetz – VKG, BGBl. Nr. 299/1990, in Anspruch nehmen, sind die Abs. 1 und 2 mit der Abweichung anzuwenden, dass das dem Beschäftigungsausmaß entsprechende Unterrichtsausmaß der Landesvertragslehrperson als Unterrichtsausmaß im Sinne des Abs. 1 gilt.
 
 ## § 24
@@ -502,7 +502,7 @@ Die Vergütung gebührt in voller Höhe bei zehntägiger Ausübung der Leitung d
 § 24b. (1) Studierende oder Absolventinnen und Absolventen eines Lehramtsstudiums sind im Rahmen eines vertraglichen Landeslehrpersonendienstverhältnisses zu verwenden. Als Beginn des Dienstverhältnisses ist der erste Schultag der Unterrichtstätigkeit in der Sommerschule und als Ende der letzte Werktag der Verwendung in der Sommerschule zu vereinbaren.
 (2) § 24a Abs. 2 ist anzuwenden.
 (3) Abweichend von § 3a hat die zuständige Personalstelle vor der Zuweisung der Studierenden oder der Absolventinnen und Absolventen zur Unterrichtserteilung in der Sommerschule die Anzahl an verfügbaren Verwendungen in geeigneter Weise bekanntzumachen. Bei der Auswahl durch die Bildungsdirektion sind § 3b Abs. 2 in Verbindung mit § 3 VBG anzuwenden.
-(4) Den Studierenden oder den Absolventinnen und Absolventen gebührt für die Verwendung in der Sommerschule je vereinbarte Wochenstunde eine Vergütung in Höhe von 30,0 €. Damit sind alle Ersatzleistungen und Sonderzahlungen abgegolten.
+(4) Den Studierenden oder den Absolventinnen und Absolventen gebührt für die Verwendung in der Sommerschule je vereinbarte Wochenstunde eine Vergütung in Höhe von 32,2 €. Damit sind alle Ersatzleistungen und Sonderzahlungen abgegolten.
 (5) Auf Personen gemäß Abs. 1 sind, soweit § 24b nicht anderes bestimmt, § 4 Abs. 4 und Abs. 7, § 5 Abs. 3, § 8a, § 15, § 19, § 22, § 26, § 28b, die §§ 29g bis 29j sowie § 30a VBG und die §§ 5 bis 7 nicht anzuwenden.
 
 ## § 25
