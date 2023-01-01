@@ -56,6 +56,22 @@ language_status: "official"
 
 § 5. Für Rechtsstreitigkeiten über den Anspruch auf Förderung (§ 3 Abs. 1), den Widerruf der Förderungswürdigkeit (§ 3 Abs. 1) sowie die Rückforderung von Förderungsmitteln (§ 4 Abs. 3) sind die ordentlichen Gerichte zuständig.
 
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR40245725","since":"2023-01-01","amended_by":"BGBl. I Nr. 142/2022"} -->
+
+§ 5a. (1) Nach diesem Bundesgesetz geförderte Rechtsträger dürfen keine Spenden annehmen.
+(2) Spende ist jede Zahlung, Sachleistung oder lebende Subvention (zur Verfügung gestelltes Personal), die natürlichen oder juristischen Personen dem Rechtsträger ohne entsprechende Gegenleistung gewähren.
+(3) Nicht als Spende anzusehen sind
+- 1. Zuwendungen aufgrund dieses Bundesgesetzes oder anderer Bundesgesetze;
+- 2. Mitgliedsbeiträge, sofern diese Beiträge ihrer Art und Höhe nach in einer der Rechtsgrundlagen oder mittels Organbeschlüssen des Rechtsträgers geregelt sind;
+- 3. Beiträge von Mandataren des Klubs (§ 1 Abs. 1 Z 3) oder Funktionären der politischen Partei (§ 1 Abs. 1 Z 3), sofern diese Beiträge ihrer Art und Höhe nach in einer der Rechtsgrundlagen oder Organbeschlüsse der Partei oder des Klubs geregelt sind;
+- 4. Zuwendungen von parlamentarischen Klubs, Landtagsklubs und politischen Parteien;
+- 5. zweckgebundene Förderungen öffentlich-rechtlicher Körperschaften, sofern diese unter den gleichen Voraussetzungen allgemein gewährt werden;
+- 6. Einzelzuwendungen und Sachleistungen im Einzelfall im Wert von bis zu € 150,-;
+- 7. die unentgeltliche Zurverfügungstellung der eigenen Arbeitskraft sowie eigener Sachen, sofern diese nicht von einem Unternehmer für dieselben Zwecke zur Verfügung gestellt werden, für die er sie überwiegend in seinem Unternehmen verwendet hat, sowie
+- 8. Kooperationen mit Bildungseinrichtungen und anderen Rechtsträgern nach diesem Bundesgesetz und Rechtsträgern gemäß entsprechender Landesgesetze.
+(4) Spenden sind spätestens vier Monate nach Erhalt dem Spender rückzuerstatten. Wenn das nicht möglich ist, sind Spenden unverzüglich an Einrichtungen weiterzuleiten, die mildtätigen oder wissenschaftlichen Zwecken dienen.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12010875","since":"1984-09-21"} -->
 
@@ -95,7 +111,7 @@ language_status: "official"
 (2) Die Verteilung der Förderungsmittel nach Maßgabe der Förderungswürdigkeit obliegt der nach dem KommAustria-Gesetz, Art. I BGBl. I Nr. 32/2001, eingerichteten Kommunikationsbehörde Austria (KommAustria); diese hat bei der Zuteilung auf die Vorschläge des gemäß § 9 eingerichteten Beirates Bedacht zu nehmen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40229963","since":"2021-01-08","amended_by":"BGBl. I Nr. 10/2021"} -->
+<!-- {"label":"§ 9","id":"NOR40229965","since":"2023-01-01","amended_by":"BGBl. I Nr. 10/2021"} -->
 
 § 9. (1) Bei der KommAustria ist ein Beirat einzurichten.
 Ihm gehören an:
