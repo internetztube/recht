@@ -83,7 +83,7 @@ language_status: "official"
 (4) Die Ergebnisse der Konstituierung eines Klubs sowie Veränderungen derselben sind dem Präsidenten unverzüglich schriftlich mitzuteilen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40180907","since":"2017-01-01","amended_by":"BGBl. I Nr. 41/2016"} -->
+<!-- {"label":"§ 8","id":"NOR40245779","since":"2023-01-01","amended_by":"BGBl. I Nr. 141/2022"} -->
 
 **§ 8**
 (1) Die Präsidenten und die Obmänner der Klubs bilden die Präsidialkonferenz. Die Obmänner der Klubs können sich vertreten lassen.
@@ -93,6 +93,8 @@ language_status: "official"
 - 2. die Anwendung des Shapley’schen Verfahrens (§ 32 Abs. 2),
 - 3. die Erstellung einer Liste von Personen zur Wahl des Verfahrensrichters, des Verfahrensanwalts bzw. deren Stellvertreter gemäß § 7 Abs. 1 der Anlage 1: „Verfahrensordnung für parlamentarische Untersuchungsausschüsse“ (VO-UA),
 - 4. die Vorschläge an den Geschäftsordnungsausschuss zur Wahl des Verfahrensrichters, des Verfahrensanwalts bzw. deren Stellvertreter gemäß § 7 Abs. 2 VO-UA.
+- 5. die Erstellung einer Liste von Personen gemäß § 31g Abs. 1,
+- 6. die Ermächtigung des Präsidenten, ein öffentlich einsehbares Verzeichnis (Klubregister) zu führen, welches das Ergebnis der Konstituierung gemäß § 7 Abs. 4, den Namen des Klubs und die für die Klubs vertretungsbefugten Personen zu enthalten hat. Das Klubregister ist vom Präsidenten in geeigneter Weise im Internet zu veröffentlichen.
 (4) Ebenso bedürfen die Verfügungen des Präsidenten hinsichtlich
 - 1. der Liste der Abgeordneten (§ 14 Abs. 7),
 - 2. der Anzahl der Verlangen gemäß § 28b Abs. 4 und § 31c Abs. 13,
@@ -378,7 +380,7 @@ Die Bundesregierung kann ihre Vorlagen bis zum Beginn der Abstimmung im Ausschu�
 (5) Gemeinsam mit einem Verlangen gemäß Abs. 4 2. Satz kann der Klub auch verlangen, dass der betreffende Bericht im Rahmen der zwei auf das Verlangen nächstfolgenden Sitzungswochen im Sinne des § 13 Abs. 5 vom Nationalrat behandelt wird.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40238119","since":"2021-12-01","amended_by":"BGBl. I Nr. 178/2021"} -->
+<!-- {"label":"§ 29","id":"NOR40245780","since":"2023-01-01","amended_by":"BGBl. I Nr. 141/2022"} -->
 
 **VI. Bildung der Ausschüsse und Geschäftsbehandlung in deren Sitzungen**
 **§ 29**
@@ -392,7 +394,7 @@ Die Bundesregierung kann ihre Vorlagen bis zum Beginn der Abstimmung im Ausschu�
 - f) Vorberatung über einen Antrag auf Abhaltung einer Volksbefragung gemäß Art. 49b B-VG;
 - g) Herstellung des Einvernehmens mit der Bundesregierung oder einem Bundesminister über bestimmte Verordnungen, für die dies gemäß Art. 55 B-VG durch Bundesgesetz festgesetzt ist;
 - h) Entgegennahme von Berichten der Bundesregierung oder eines Bundesministers, soweit dies durch Bundesgesetz gemäß Art. 55 B-VG vorgesehen ist;
-- i) Erstattung eines Vorschlages für die Wahl des Präsidenten des Rechnungshofes gemäß Art. 122 Abs. 4 B-VG;
+- i) Erstattung eines Vorschlages für die Wahl des Präsidenten des Rechnungshofes gemäß Art. 122 Abs. 4 B-VG nach Durchführung einer Anhörung;
 - j) Erstattung eines Gesamtvorschlages für die Wahl der Mitglieder der Volksanwaltschaft gemäß Art. 148g Abs. 2 B-VG;
 - k) Erstattung eines Gesamtvorschlages für die Wahl der Mitglieder der Parlamentarischen Bundesheerkommission gemäß § 4 Abs. 9 Wehrgesetz 2001;
 - l) Erstattung eines Vorschlages für die Wahl der Mitglieder der unabhängigen Kontrollkommission Verfassungsschutz gemäß § 17a Abs. 5 Staatsschutz- und Nachrichtendienst-Gesetz, BGBl. I Nr. 148/2021.
@@ -486,6 +488,12 @@ Wenn der Hauptausschuss nichts anderes beschließt, sind Stellungnahmen und Besc
 (4) Der Befragte hat innerhalb von zehn Arbeitstagen nach Übergabe der Anfrage an den Präsidenten schriftlich zu antworten. Ist dem Befragten eine Erteilung der gewünschten Auskunft nicht möglich, so hat er dies in der Beantwortung zu begründen. Vorlagen, Dokumente, Berichte, Informationen und Mitteilungen zu einem Vorhaben im Rahmen der Europäischen Union, die dem Nationalrat gemäß § 2 Abs. 1, 2 oder 3 des EU-Informationsgesetzes bereits zur Verfügung stehen, müssen vom Befragten in der Beantwortung nicht angeführt werden.
 (5) Die Verteilung der Beantwortung erfolgt gemäß § 31b.
 (6) Eine Anfrage gemäß Abs. 1 kann auch außerhalb einer Tagung an ein Mitglied der Bundesregierung gerichtet werden. In diesem Fall hat der Befragte binnen 20 Arbeitstagen nach Übergabe der Anfrage an den Präsidenten des Nationalrates zu antworten.
+
+## § 31g
+<!-- {"label":"§ 31g","id":"NOR40245785","since":"2023-01-01","amended_by":"BGBl. I Nr. 141/2022"} -->
+
+§ 31g. (1) Der Präsident hat nach vorheriger Beratung in der Präsidialkonferenz aus den aufgrund des Ausschreibungsverfahrens gemäß Art. 122 Abs. 4 B-VG eingelangten Bewerbungen eine Liste zu erstellen, die höchstens so viele Personen umfasst, wie sie der Anzahl der Klubs im Nationalrat entspricht. Darüber hinaus kann jeder Klub aus den aufgrund des Ausschreibungsverfahrens gemäß Art. 122 Abs. 4 B-VG eingelangten Bewerbungen höchstens eine weitere Person namhaft machen.
+(2) Aus dem Kreis an Personen, der sich aus der Liste des Präsidenten und der seitens der Klubs namhaft gemachten Personen ergibt, schlägt der Hauptausschuss bei Anwesenheit von mindestens der Hälfte seiner Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen nach Durchführung einer Anhörung in medienöffentlicher Sitzung (§ 37a Abs. 1a) dem Nationalrat eine Person zur Wahl des Rechnungshofpräsidenten vor. Über die Anhörung ist eine auszugsweise Darstellung zu verfassen, die unmittelbar nach ihrer Fertigstellung dem Amtlichen Protokoll der Sitzung beizufügen ist und deren Veröffentlichung der Präsident veranlasst.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40232228","since":"2021-04-01","amended_by":"BGBl. I Nr. 63/2021"} -->
@@ -675,7 +683,7 @@ in Österreich gewählte Mitglieder des Europäischen Parlaments mit beratender 
 (7) Jeder Ausschuss kann von Sitzungen oder Teilen einer Sitzung alle Personen ausschließen, die weder dem Nationalrat angehören noch gemäß den §§ 18 Abs. 1 und 20 Abs. 1 und 5 zur Teilnahme an den Verhandlungen berechtigt sind. Die Präsidenten des Nationalrates können niemals von der Sitzung eines Ausschusses ausgeschlossen werden.
 
 ## § 37a
-<!-- {"label":"§ 37a","id":"NOR40166745","since":"2015-01-01","amended_by":"BGBl. I Nr. 99/2014"} -->
+<!-- {"label":"§ 37a","id":"NOR40245781","since":"2023-01-01","amended_by":"BGBl. I Nr. 141/2022"} -->
 
 § 37a. (1) In öffentlichen Sitzungen der Ausschüsse des Nationalrates wird der Öffentlichkeit nach Maßgabe der räumlichen Möglichkeiten, unter Bevorzugung von Medienvertretern, Zutritt gewährt. Ton- und Bildaufnahmen sind zulässig. Öffentlich sind
 - 1. die Debatte und Abstimmung über Berichte der Bundesregierung und ihrer Mitglieder sowie über Berichte der Bundesminister in EU-Angelegenheiten gemäß § 28b,
@@ -683,6 +691,7 @@ in Österreich gewählte Mitglieder des Europäischen Parlaments mit beratender 
 - 3. die Anhörung von Sachverständigen und Auskunftspersonen bei der Vorberatung von bedeutsamen Gesetzentwürfen und Staatsverträgen, sofern dies ein Ausschuss beschließt,
 - 4. die Generaldebatte oder eine umfangreiche Erörterung eines Volksbegehrens unter Beiziehung von Sachverständigen oder Auskunftspersonen, und
 - 5. die Anhörung von Auskunftspersonen bei der Vorberatung von Berichten des Rechnungshofes, wenn der Rechnungshofausschuss dies beschließt, wobei Ton- und Bildaufnahmen unzulässig sind.
+(1a) Bei der Anhörung von Personen zur Erstattung eines Vorschlags zur Wahl des Präsidenten des Rechnungshofes im Hauptausschuss wird Medienvertretern vom Präsidenten nach Maßgabe der räumlichen Möglichkeiten Zutritt gewährt. Ton- und Bildaufnahmen sind ausschließlich für Zwecke der Protokollierung gestattet.
 (2) Sitzungen der Ausschüsse des Nationalrates sind nicht-öffentlich, soweit nicht anderes bestimmt ist. Ton- und Bildaufnahmen sind unzulässig.
 (3) Die Ausschüsse können beschließen, dass und inwieweit ihre Verhandlungen sowie die von ihnen gefassten Beschlüsse vertraulich sind. Jedenfalls vertraulich sind Verhandlungen und Beratungen eines Ausschusses, wenn klassifizierte Informationen der Stufen 1 und 2 oder ESM-Verschlusssachen nach dem Informationsordnungsgesetz verwendet werden. Vertraulich sind weiters die Verhandlungen der Unterausschüsse gemäß §§ 32a, 32e, 32f und 35, soweit diese nicht anderes beschließen.
 (4) Verhandlungen und Beratungen eines Ausschusses, in denen klassifizierte Informationen der Stufen 3 und 4 nach dem Informationsordnungsgesetz verwendet werden, sind geheim. Die Sitzungen der Ständigen Unterausschüsse gemäß § 32b sind geheim, sofern nicht anderes beschlossen wird.
@@ -1263,14 +1272,15 @@ Eine Teiländerung der Bundesverfassung ist nach Beendigung des Verfahrens gemä
 (2) Die Abgeordneten, die ein Begehren im Sinne des Abs. 1 gestellt haben, haben außerdem einen oder mehrere Bevollmächtigte für ihre Vertretung im Verfahren vor dem Verfassungsgerichtshof zu bezeichnen.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40238123","since":"2021-12-01","amended_by":"BGBl. I Nr. 178/2021"} -->
+<!-- {"label":"§ 87","id":"NOR40245782","since":"2023-01-01","amended_by":"BGBl. I Nr. 141/2022"} -->
 
 **§ 87**
 (1) Wahlen im Nationalrat bilden einen eigenen Gegenstand der Tagesordnung (§ 50 Abs. 2). Abweichend hievon kann die Wahl eines besonderen Ausschusses zur Vorberatung einer Vorlage vor deren Zuweisung durch den Präsidenten oder in der ersten Lesung eines Gesetzesvorschlages beantragt werden.
 (2) Wahlen sind in der Regel mit Stimmzetteln durchzuführen und werden durch unbedingte Mehrheit der gültigen Stimmen entschieden. Wahlen mit Stimmzetteln sind geheim durchzuführen. Für die Wahl der Ausschüsse gelten die Bestimmungen der §§ 30, 32 und 33.
 (3) Wahlvorschläge, die dem Präsidenten vor Beginn des Wahlvorganges schriftlich überreicht wurden, sind von diesem dem Nationalrat zur Kenntnis zu bringen, doch sind auch Stimmzettel gültig, die auf einen anderen wählbaren Kandidaten lauten.
-(4) Der Präsident des Rechnungshofes, die Mitglieder der Volksanwaltschaft sowie die Vorsitzenden der Parlamentarischen Bundesheerkommission gemäß § 4 Wehrgesetz werden auf Vorschlag des Hauptausschusses gewählt.
-(4a) Die Mitglieder der unabhängigen Kontrollkommission Verfassungsschutz gemäß § 17a Abs. 5 Staatsschutz- und Nachrichtendienst-Gesetz, BGBl. I Nr. 148/2021, werden auf Vorschlag des Hauptausschusses in Anwesenheit von mindestens der Hälfte der Abgeordneten und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen gewählt.
+(4) Die Mitglieder der Volksanwaltschaft sowie die Vorsitzenden der Parlamentarischen Bundesheerkommission gemäß § 4 Wehrgesetz werden auf Vorschlag des Hauptausschusses gewählt.
+(4a) Der Präsident des Rechnungshofes wird auf Vorschlag des Hauptausschusses (§ 31g) bei Anwesenheit von mindestens der Hälfte seiner Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen gewählt.
+(4b) Die Mitglieder der unabhängigen Kontrollkommission Verfassungsschutz gemäß § 17a Abs. 5 Staatsschutz- und Nachrichtendienst-Gesetz, BGBl. I Nr. 148/2021, werden auf Vorschlag des Hauptausschusses in Anwesenheit von mindestens der Hälfte der Abgeordneten und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen gewählt.
 (5) Wird bei der ersten Wahl keine unbedingte Mehrheit der gültigen Stimmen erzielt, so wird eine zweite Wahl vorgenommen. Ergibt sich auch bei dieser keine unbedingte Stimmenmehrheit, so findet die engere Wahl statt. In diese kommen diejenigen, welche bei der zweiten Wahl die meisten Stimmen erhielten, in der doppelten Anzahl der zu Wählenden. Haben bei der zweiten Wahl mehrere gleich viele Stimmen, so entscheidet das Los, wer von ihnen in die engere Wahl kommt. Ergibt sich auch bei der engeren Wahl Stimmengleichheit, so entscheidet ebenfalls das Los.
 (6) Erzielt keiner der eingebrachten Wahlvorschläge bei der ersten oder zweiten Wahl die erforderliche Mehrheit, so können diese zugunsten eines einzigen Wahlvorschlages zurückgezogen werden.
 (7) Liegt nur ein Wahlvorschlag vor, so kann auf Vorschlag des Präsidenten über diesen gemäß § 66 Abs. 1 oder 2 abgestimmt werden. Wird jedoch eine Einwendung erhoben, hat es bei der Wahl mit Stimmzetteln zu bleiben. Die Wahl des Präsidenten, des Zweiten und des Dritten Präsidenten ist stets mit Stimmzetteln durchzuführen. Der Präsident kann, wenn ihm das Ergebnis einer gemäß § 66 Abs. 1 oder 2 durchgeführten Wahl zweifelhaft erscheint, eine Wahl mit Stimmzetteln anordnen.
@@ -1399,12 +1409,12 @@ Der Nationalrat ist befugt, die Geschäftsführung der Bundesregierung zu überp
 (5) Die dem Teilnehmerkreis der Enquete angehörenden Abgeordneten können beschließen, das Stenographische Protokoll als Verhandlungsgegenstand dem Nationalrat vorzulegen.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR12014664","since":"1993-09-15","amended_by":"BGBl. Nr. 569/1993"} -->
+<!-- {"label":"§ 99","id":"NOR40245783","since":"2023-01-01","amended_by":"BGBl. I Nr. 141/2022"} -->
 
 **XV. Prüfungsaufträge an den Rechnungshof**
 § 99. (1) Der Nationalrat kann auf Grund eines Selbständigen Antrages (§§ 26 und 27) beschließen, den Rechnungshof mit der Durchführung besonderer Akte der Gebarungsüberprüfung zu beauftragen.
-(2) Eine Gebarungsüberprüfung ist auch ohne Beschluß des Nationalrates durchzuführen, wenn ein gemäß § 26 eingebrachter Antrag von mindestens 20 Abgeordneten schriftlich unterstützt ist und sich auf einen bestimmten Vorgang in einer der Kontrolle des Rechnungshofes unterliegenden Angelegenheit der Bundesgebarung (Art. 122 Abs. 1 B-VG) bezieht.
-(3) Sind bereits drei Gebarungsüberprüfungen gemäß Abs. 2 anhängig, darf kein weiteres Verlangen gestellt werden. Überdies darf kein Abgeordneter desselben Klubs ein diesbezügliches Verlangen unterstützen, solange zwei Gebarungsüberprüfungen, die auf Grund eines Verlangens von Abgeordneten des Klubs, dem er angehört, unterstützt wurden, anhängig sind. Als anhängig gilt eine Gebarungsüberprüfung bis zur Erstattung des Berichtes des Rechnungshofes an den Nationalrat.
+(2) Eine Gebarungsüberprüfung ist auch ohne Beschluss des Nationalrates durchzuführen, wenn ein gemäß § 26 eingebrachter Antrag von mindestens 20 Abgeordneten schriftlich unterstützt ist und sich auf einen bestimmten Vorgang in einer der Kontrolle des Rechnungshofes unterliegenden Angelegenheit der Bundesgebarung (Art. 122 Abs. 1 B-VG) bezieht. Gehören einem Klub weniger als 20 Abgeordnete an, so kann ein solches Verlangen dennoch gültig gestellt werden, wenn dieses von allen Abgeordneten, die einem solchen Klub angehören, unterstützt wird.
+(3) Ein Abgeordneter, der ein Verlangen gemäß Abs. 2 unterstützt hat, darf bis zur Erstattung des Berichtes des Rechnungshofes an den Nationalrat (Abs. 6) oder bis zum Ablauf von 24 Monaten nach Einbringung eines von ihm unterstützten Verlangens kein anderes Verlangen gemäß Abs. 2 unterstützen.
 (4) Ein den Erfordernissen der Abs. 2 und 3 genügendes Verlangen ist vom Präsidenten am Ende der Sitzung dem Nationalrat bekanntzugeben.
 (5) Der Präsident hat einen Beschluß im Sinne des Abs. 1 beziehungsweise ein Verlangen im Sinne des Abs. 2 unverzüglich dem Rechnungshof mitzuteilen.
 (6) Der Rechnungshof hat dem Nationalrat über die Durchführung der Gebarungsüberprüfung gemäß Abs. 1 oder Abs. 2 zu berichten.
