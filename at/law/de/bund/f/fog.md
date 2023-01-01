@@ -59,13 +59,14 @@ language_status: "official"
 - 12. des Forschungsförderungsgesellschaftsgesetzes (FFGG), BGBl. I Nr. 73/2004,
 - 13. des FTE-Nationalstiftungsgesetzes (FTEG), BGBl. I Nr. 133/2003,
 - 14. des Gentechnikgesetzes, BGBl. Nr. 510/1994,
+- 14a. des GeoSphere Austria-Gesetzes (GSAG), BGBl. I Nr. 60/2022,
 - 15. des Gesundheitstelematikgesetzes 2012, BGBl. I Nr. 111/2012,
 - 16. des Gewebesicherheitsgesetzes, BGBl. I Nr. 49/2008,
 - 17. des Gewerblichen Sozialversicherungsgesetzes, BGBl. Nr. 560/1978,
 - 18. des Hochschul-Qualitätssicherungsgesetzes, BGBl. I Nr. 74/2011,
 - 19. des Hochschülerinnen- und Hochschülerschaftsgesetzes 2014, BGBl. I Nr. 45/2014,
 - 20. des Hochschulgesetzes 2005, BGBl. I Nr. 30/2006,
-- 21. des Informationsweiterverwendungsgesetzes 2022, BGBl. I Nr. 116/2022,
+- 21. des Informationsweiterverwendungsgesetzes 2022, BGBl. I Nr. 116/2022,,
 - 22. des Innovationsstiftung-Bildung-Gesetzes (ISBG), BGBl. I Nr. 28/2017,
 - 23. des IST-Austria-Gesetzes (ISTAG), BGBl. I Nr. 69/2006,
 - 24. des Klima- und Energiefondsgesetzes, BGBl. I Nr. 40/2007,
@@ -94,7 +95,7 @@ unberührt.
   - g) Stiftungen gemäß § 2 Abs. 1 des Bundes-Stiftungs- und Fondsgesetzes 2015, BGBl. I Nr. 160/2015, oder
   - h) Substiftungen gemäß § 4 Abs. 5 ISBG;
 - 2. „Art89-Mittel“: geldwerte Vorteile, die für Zwecke gemäß Art. 89 Abs. 1 DSGVO wissenschaftlichen Einrichtungen (Z 12) zukommen, wie insbesondere
-  - a) Förderungen des Bundes gemäß § 30 Abs. 5 des Bundeshaushaltsgesetzes 2013, BGBl. I Nr. 130/2009, oder
+  - a) Förderungen des Bundes gemäß § 30 Abs. 5 des Bundeshaushaltsgesetzes 2013 (BHG 2013), BGBl. I Nr. 130/2009, oder
   - b) zins- oder amortisationsbegünstigte Gelddarlehen, Annuitäten-, Zinsen- oder Kreditkostenzuschüsse sowie sonstige Geldzuwendungen von Ländern, Gemeinden oder Privaten oder
   - c) Forschungsaufträge und Aufträge des Bundes gemäß § 12 oder
   - d) nach den Bestimmungen des Privatrechtes zu beurteilende Vereinbarungen von Ländern, Gemeinden oder Privaten mit von diesen verschiedenen Rechtsträgern im Bereich gemäß Art. 89 Abs. 1 DSGVO gegen eine bestimmte oder bestimmbare Gegenleistung;
@@ -160,7 +161,7 @@ erhalten haben, für die vereinbarte Dauer, mindestens jedoch fünf Jahre ab Zue
 - 12. die Universität für Weiterbildung Krems gemäß § 1 UWKG,
 - 13. Universitäten nach dem Universitätsgesetz 2002,
 - 14. wissenschaftliche Bibliotheken,
-- 15. die Zentralanstalt für Meteorologie und Geodynamik (ZAMG) gemäß § 22,
+(Anm.: Z 15 aufgehoben durch Art. 5 Z 5, BGBl. I Nr. 60/2022)
 - 16. das Institut des Bundes für Qualitätssicherung im österreichischen Schulwesen nach dem IQS-Gesetz, BGBl. I Nr. 50/2019,
 - 17. die Gesundheit Österreich GmbH, nach dem Bundesgesetz über die Gesundheit Österreich GmbH, BGBl. I Nr. 132/2006, sowie
 - 18. öffentliche Stellen (§ 2b Z 8), die gesetzlich mit Aufgaben gemäß Art. 89 DSGVO betraut sind.
