@@ -23,15 +23,16 @@ language_status: "official"
 (3) Die in diesem Bundesgesetz verwendeten personenbezogenen Ausdrücke umfassen Frauen und Männer gleichermaßen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40202313","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40249247","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Zulassung zur Gerichtspraxis**
 § 2. (1) Auf die Zulassung zur Gerichtspraxis besteht in dem Ausmaß ein Rechtsanspruch, in dem die Gerichtspraxis gesetzlich als Berufs-, Ernennungs- oder Eintragungserfordernis vorgesehen ist. Die Zulassung für einen längeren Zeitraum kann nach Maßgabe der budgetären, personellen und räumlichen Möglichkeiten erfolgen.
 (2) Von der Gerichtspraxis sind Personen ausgeschlossen,
 - 1. die nicht die volle Handlungsfähigkeit besitzen,
 - 2. die wegen einer mit Vorsatz begangenen strafbaren Handlung zu einer drei Monate übersteigenden Freiheitsstrafe verurteilt worden sind, solange die Verurteilung nicht der Beschränkung der Auskunft aus dem Strafregister unterliegt oder getilgt ist,
-- 3. gegen die wegen eines Verbrechens ein Strafverfahren eingeleitet ist oder
-- 4. die für einen noch nicht abgelaufenen Zeitraum von der Gerichtspraxis ausgeschlossen wurden (§ 12 Abs. 3).
+- 3. gegen die wegen eines Verbrechens ein Strafverfahren eingeleitet ist,
+- 4. die für einen noch nicht abgelaufenen Zeitraum von der Gerichtspraxis ausgeschlossen wurden (§ 12 Abs. 3) oder
+- 5. die auf Grund mangelnder Vertrauenswürdigkeit dauerhaft von der Gerichtspraxis ausgeschlossen wurden (§ 12 Abs. 3a).
 (3) Dem Antrag auf Zulassung zur Gerichtspraxis sind ein Lebenslauf und zwei Lichtbilder der Zulassungswerberin oder des Zulassungswerbers anzuschließen. Der Antrag hat die Erklärung zu enthalten, ob die Zulassungswerberin oder der Zulassungswerber die Aufnahme in den richterlichen Vorbereitungsdienst anstrebt. Die Rechtspraktikantin oder der Rechtspraktikant kann die Erklärung, ob sie oder er die Aufnahme in den richterlichen Vorbereitungsdienst anstrebt, jederzeit schriftlich abändern.
 (3a) Die Präsidentin oder der Präsident des Oberlandesgerichtes hat die Zulassungsvoraussetzungen nach § 2 Abs. 2 zu prüfen. Sie oder er hat dabei insbesondere durch die dafür erforderliche Einsichtnahme in die Verfahrensautomation Justiz im Rahmen einer schriftlich dokumentierten Verarbeitung zu erheben, ob der Ausschlussgrund nach § 2 Abs. 2 Z 3 vorliegt. Die abgefragten personenbezogenen Daten und besonderen Kategorien personenbezogener Daten dürfen nur solange verarbeitet werden, als dies zur Zweckerreichung unbedingt erforderlich ist. Die Präsidentin oder der Präsident des Oberlandesgerichtes hat überdies eine Strafregisterauskunft gemäß § 9 des Strafregistergesetzes 1968, BGBl. Nr. 277/1968, einzuholen und schriftlich dokumentiert zu verarbeiten. Die Strafregisterauskunft ist nach ihrer Überprüfung unverzüglich zu löschen.
 (4) Durch die Zulassung zur Gerichtspraxis und deren Ableistung wird kein Dienstverhältnis, sondern ein Ausbildungsverhältnis begründet.
@@ -60,7 +61,7 @@ language_status: "official"
 (4) Wünschen des Rechtspraktikanten zu der vom Präsidenten des Oberlandesgerichtes und vom Vorsteher des Gerichtes zu treffenden Auswahl soll nach Maßgabe der Erfordernisse der Ausbildung und der dienstlichen Interessen tunlichst entsprochen werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40211890","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 6","id":"NOR40249248","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Gestaltung der Ausbildung**
 § 6. (1) Die Ausbildung ist so zu gestalten, daß der Rechtspraktikant durch Mithilfe an der Bearbeitung der bei Gericht vorkommenden Angelegenheiten der Rechtspflege einen möglichst umfassenden Einblick in die richterliche Tätigkeit sowie in die Aufgaben der Geschäftsstelle erhält und die sonstigen gerichtlichen Einrichtungen kennenlernt. Er ist soviel wie möglich zur Ausarbeitung von Entscheidungsentwürfen und zu anderer konzeptiver Vorarbeit heranzuziehen. Er ist – soweit dies mit dem Zweck der Ausbildung vereinbar ist – auch als Schriftführer einzusetzen. Die Verwendung als Schriftführer hat grundsätzlich nicht im bloßen Schreiben nach Ansage zu bestehen.
@@ -70,8 +71,9 @@ language_status: "official"
 - 2. bei einer Oberstaatsanwaltschaft,
 - 3. beim Obersten Gerichtshof, wie insbesondere im Evidenzbüro,
 - 4. bei der Generalprokuratur,
-- 5. in einer Justizanstalt und
-- 6. im Bundesministerium für Justiz
+- 5. in einer Justizanstalt,
+- 6. im Bundesministerium für Justiz und
+- 7. beim Bundesverwaltungsgericht
 ausgebildet werden.
 
 ## § 7
@@ -113,12 +115,13 @@ ausgebildet werden.
 (2) Der Meldung über den Bestand, die Aufnahme oder die Änderung eines Dienstverhältnisses ist eine Bestätigung des Dienstgebers anzuschließen, daß der Rechtspraktikant (weiterhin) die gerichtlichen Dienststunden einhalten kann.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40124629","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 12","id":"NOR40249249","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Pflichtenverletzung**
 § 12. (1) Ein Rechtspraktikant, der schuldhaft seine Pflichten verletzt, ist durch den Vorsteher des Gerichtes, dem er zur Ausbildung zugewiesen ist, nachweislich zu ermahnen.
 (2) Einem Rechtspraktikanten, der trotz Ermahnung weiterhin seine Pflichten verletzt, ist der Ausbildungsbeitrag je nach dem Grad der Pflichtverletzung zu kürzen.
 (3) Bei einer nach Art und Schwere besonders ins Gewicht fallenden Pflichtverletzung ist der Rechtspraktikant ohne daß es einer Ermahnung nach Abs. 1 bedarf von der Gerichtspraxis auszuschließen. Je nach den Umständen des Einzelfalles ist eine Frist von mindestens drei Monaten und höchstens zwei Jahren zu setzen, bis zu deren Ablauf der Rechtspraktikant von einer neuerlichen Zulassung zur Gerichtspraxis ausgeschlossen bleibt.
+(3a) Wurde eine Rechtspraktikantin oder ein Rechtspraktikant bereits einmal nach Abs. 3 von der Gerichtspraxis ausgeschlossen, ist sie oder er bei einer weiteren nach Art und Schwere besonders ins Gewicht fallenden Pflichtverletzung dauerhaft davon auszuschließen, sofern bei ihr oder ihm unter Bedachtnahme auf die Art und Schwere der Pflichtverletzung, die daraus entstandenen Nachteile, den Grad des Verschuldens sowie ihr oder sein gesamtes bisheriges Verhalten die Vertrauenswürdigkeit nicht mehr in dem für eine weitere Tätigkeit in der Gerichtsbarkeit erforderlichen Maß gegeben ist.
 (4) In dringenden Fällen können sowohl der Vorsteher des Bezirksgerichtes als auch der Präsident des Gerichtshofes erster Instanz die einstweilige Ausschließung des Rechtspraktikanten von der Gerichtspraxis verfügen; sie sind jedoch verpflichtet, hievon gleichzeitig und unmittelbar dem Präsidenten des Oberlandesgerichtes Mitteilung zu machen, der ohne Verzug über die Aufrechterhaltung der getroffenen Maßnahme zu entscheiden hat.
 (5) Tritt nachträglich ein Umstand ein oder kommt hervor, auf Grund dessen der Rechtspraktikant nicht zur Gerichtspraxis zugelassen worden wäre, ist mit einer Ausschließung vorzugehen; Abs. 4 ist sinngemäß anzuwenden.
 
@@ -161,10 +164,10 @@ Bei einem bereits erfolgten Verbrauch des Freistellungsanspruchs über das aliqu
 § 16. Den Rechtspraktikanten gebührt für die Dauer der Gerichtspraxis ein Ausbildungsbeitrag.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40180940","since":"2017-01-01","amended_by":"BGBl. I Nr. 39/2016"} -->
+<!-- {"label":"§ 17","id":"NOR40249250","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Höhe des Ausbildungsbeitrages**
-§ 17. (1) Der Ausbildungsbeitrag beträgt für einen Kalendermonat 50% des Monatsentgelts einer Vertragsbediensteten oder eines Vertragsbediensteten während der Ausbildungsphase (§ 72 Abs. 1 VBG) der Entlohnungsgruppe v1, Entlohnungsstufe 1.
+§ 17. (1) Der Ausbildungsbeitrag beträgt für einen Kalendermonat 50% des Monatsentgelts einer Vertragsbediensteten oder eines Vertragsbediensteten der Entlohnungsgruppe v1, Entlohnungsstufe 1 (§ 71 Abs. 1 VBG).
 (2) Für je drei Monate der Gerichtspraxis gebührt eine Sonderzahlung in Höhe von 50 vH des Ausbildungsbeitrages gemäß Abs. 1 und der Kinderzulage gemäß § 19.
 
 ## § 18
