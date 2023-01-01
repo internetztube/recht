@@ -1932,7 +1932,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 - 2. Bedienstete eines Sozialversicherungsträgers und des Dachverbandes der Sozialversicherungsträger;
 - 3. Personen, die auf Grund einer von ihnen ausgeübten Erwerbstätigkeit mit einem Sozialversicherungsträger oder dem Dachverband der Sozialversicherungsträger in regelmäßigen geschäftlichen Beziehungen stehen;
 - 4. Personen, über deren Vermögen ein Insolvenzverfahren eröffnet ist;
-- 5. Personen, deren fachliche Eignung nicht durch den Besuch einer regelmäßig vom Dachverband der Sozialversicherungsträger durchzuführenden Informationsveranstaltung für angehende Versicherungsvertreter/innen nachgewiesen ist.
+(Anm.: Z 5 aufgehoben durch Art. 5 Z 1, BGBl. I Nr. 179/2022)
 
 ## § 134
 <!-- {"label":"§ 134","id":"NOR40211603","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
@@ -1953,8 +1953,9 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
   - c) wenn er/sie sich seit mehr als drei Monaten im Ruhestand befindet,
 in allen diesen Fällen jedoch nur, wenn er/sie nicht zu den Vorstandsmitgliedern bzw. Bediensteten gesetzlicher beruflicher Vertretungen oder von Organisationen der Dienstnehmer/innen oder zu den Vertreter/inne/n der Dienstgeber/innen nach diesem Bundesgesetz zählt;
 - 4. wenn ein wichtiger persönlicher Grund zur Enthebung vorliegt und der Versicherungsvertreter/die Versicherungsvertreterin seine/ihre Enthebung unter Berufung darauf beantragt;
-- 5. wenn einer der im § 132 Abs. 6 genannten Ausschließungsgründe nach der Entsendung eingetreten ist.
-Vor der Enthebung des Versicherungsvertreters/der Versicherungsvertreterin nach Z 4 oder 5 ist, sofern nicht die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz zur Entsendung berechtigt war, die zur Entsendung berufene Stelle anzuhören.
+- 5. wenn einer der im § 132 Abs. 6 genannten Ausschließungsgründe nach der Entsendung eingetreten ist;
+- 6. wenn er/sie den Besuch einer regelmäßig vom Dachverband durchzuführenden Informationsveranstaltung für angehende Versicherungsvertreter/innen nicht innerhalb von zwölf Monaten nach der Entsendung nachweist.
+Vor der Enthebung des Versicherungsvertreters/der Versicherungsvertreterin nach den Z 4 bis 6 ist, sofern nicht die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz zur Entsendung berechtigt war, die zur Entsendung berufene Stelle anzuhören.
 (2) Die Enthebung des Obmannes/der Obfrau und seines/ihres Stellvertreters bzw. seiner/ihrer Stellvertreterin sowie der Vorsitzenden der Landesstellenausschüsse und ihrer Stellvertreter/innen steht der Aufsichtsbehörde, die der sonstigen Versicherungsvertreter/innen dem Obmann/der Obfrau bzw. dem/der Vorsitzenden des jeweiligen Landesstellenausschusses zu.
 (3) Die Aufsichtsbehörde kann Versicherungsvertreter/innen auf begründeten Antrag der zur Entsendung berufenen Stelle ihres Amtes entheben.
 (4) Vor der Enthebung eines Versicherungsvertreters/einer Versicherungsvertreterin nach Abs. 1 Z 1 bis 3 sowie Abs. 2 und 3 ist diesem/dieser Gelegenheit zur Äußerung zu geben und gleichzeitig die entsendeberechtigte Stelle (§ 133) zu verständigen. Der vom Obmann/der Obfrau oder vom/von der Vorsitzenden eines Landesstellenausschusses enthobenen Person steht das Recht der Beschwerde zu. Sie ist binnen zwei Wochen nach Zustellung des Beschlusses über die Enthebung bei der Aufsichtsbehörde einzubringen.
