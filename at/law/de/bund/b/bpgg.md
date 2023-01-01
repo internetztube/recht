@@ -242,10 +242,10 @@ für 2026: 2 214,80 €)
 (5) Bestehen über die Zuständigkeit zur Entscheidung und Leistung Zweifel, bestimmt der Bundesminister für Arbeit, Soziales und Konsumentenschutz, welcher Entscheidungsträger zuständig ist.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40019287","since":"2002-01-01","amended_by":"BGBl. I Nr. 69/2001"} -->
+<!-- {"label":"§ 7","id":"NOR40245787","since":"2023-01-01","amended_by":"BGBl. I Nr. 129/2022"} -->
 
 **Anrechnung**
-§ 7. Geldleistungen, die wegen Pflegebedürftigkeit nach anderen bundesgesetzlichen oder ausländischen Vorschriften gewährt werden, sind auf das Pflegegeld nach diesem Bundesgesetz anzurechnen. Von der Erhöhung der Familienbeihilfe für erheblich behinderte Kinder gemäß § 8 Abs. 4 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, ist ein Betrag von 60,00 Euro monatlich anzurechnen.
+§ 7. Geldleistungen, die wegen Pflegebedürftigkeit nach anderen bundesgesetzlichen oder ausländischen Vorschriften gewährt werden, sind auf das Pflegegeld nach diesem Bundesgesetz anzurechnen. Ausgenommen davon ist die Erhöhung der Familienbeihilfe für erheblich behinderte Kinder gemäß § 8 Abs. 4 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376/1967.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12107003","since":"1993-07-01"} -->
@@ -408,7 +408,7 @@ Liegt ein Überwiegen im Sinne der Z 1 oder 2 nicht vor, besteht die Bezugsberec
 (3) Die Gebühren für die Zustellung der nach diesem Bundesgesetz gewährten Pflegegelder im Inland trägt der Bund bzw. der zuständige Unfallversicherungsträger.
 
 ## § 21a
-<!-- {"label":"§ 21a","id":"NOR40215212","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 21a","id":"NOR40245788","since":"2023-01-01","amended_by":"BGBl. I Nr. 129/2022"} -->
 
 **3a. ABSCHNITT**
 **Zuwendungen aus dem Unterstützungsfonds**
@@ -417,8 +417,8 @@ Liegt ein Überwiegen im Sinne der Z 1 oder 2 nicht vor, besteht die Bezugsberec
   - a) eine pflegebedürftige Person, der zumindest ein Pflegegeld der Stufe 3 nach diesem Bundesgesetz gebührt, oder
   - b) eine nachweislich demenziell erkrankte pflegebedürftige Person, der zumindest ein Pflegegeld der Stufe 1 nach diesem Bundesgesetz gebührt, oder
   - c) eine pflegebedürftige minderjährige Person, der zumindest ein Pflegegeld der Stufe 1 nach diesem Bundesgesetz gebührt,
-überwiegend pflegt, und
-- 2. an der Erbringung der Pflegeleistung wegen Krankheit, Urlaub oder aus sonstigen wichtigen Gründen verhindert ist.
+überwiegend pflegt, und an der Erbringung der Pflegeleistung wegen Krankheit, Urlaub oder aus sonstigen wichtigen Gründen verhindert ist oder
+- 2. als naher Angehöriger einer pflegebedürftigen Person, der zumindest ein Pflegegeld der Stufe 1 nach diesem Bundesgesetz gebührt, an einem oder mehreren Kursen zur Wissensvermittlung im Bereich Pflege und Betreuung teilnimmt oder
 (2) Ansuchen auf Gewährung einer Zuwendung nach Abs. 1 sind unter Anschluss der erforderlichen Unterlagen beim Sozialministeriumservice einzubringen.
 (3) Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz hat nähere Bestimmungen über die Voraussetzungen, unter denen eine Zuwendung im Sinne des Abs. 1 gewährt werden kann (wie die Höhe der Zuwendung, besonders berücksichtigungswürdige Umstände), in Form von Richtlinien zu erlassen. Vor Erlassung dieser Richtlinien ist der Bundesbehindertenbeirat (§ 8 des Bundesbehindertengesetzes) zu hören. Diese Richtlinien haben sowohl im Bundesministerium für soziale Sicherheit, Generationen und Konsumentenschutz als auch im Sozialministeriumservice zur Einsichtnahme aufzuliegen.
 (4) § 24 des Bundesbehindertengesetzes ist auf Zuwendungen nach diesem Abschnitt nicht anzuwenden; §§ 25 und 26 des Bundesbehindertengesetzes gelten sinngemäß.
@@ -450,7 +450,7 @@ Liegt ein Überwiegen im Sinne der Z 1 oder 2 nicht vor, besteht die Bezugsberec
 (7) Das Bundesamt für Soziales und Behindertenwesen ist ermächtigt, die in Abs. 6 Z 1 angeführten Datenarten im Einzelfall aus der Anwendung Pflegegeldinformation – PFIF des Dachverbandes der Sozialversicherungsträger abzufragen.
 
 ## § 21b
-<!-- {"label":"§ 21b","id":"NOR40245789","since":"2022-07-29","amended_by":"BGBl. I Nr. 129/2022"} -->
+<!-- {"label":"§ 21b","id":"NOR40245797","since":"2023-01-01","amended_by":"BGBl. I Nr. 129/2022"} -->
 
 § 21b. (1) Zum Zweck der Unterstützung der 24-Stunden-Betreuung pflegebedürftiger Personen im Sinne des HBeG können nach Maßgabe der dafür zur Verfügung stehenden Mittel aus dem Unterstützungsfonds für Menschen mit Behinderung (§ 22 des Bundesbehindertengesetzes) Zuwendungen an pflegebedürftige Personen oder deren Angehörige gewährt werden.
 (2) Voraussetzungen für die Gewährung einer Zuwendung sind:
@@ -502,7 +502,7 @@ Eine dieser Voraussetzungen muss ab 1. Jänner 2009 erfüllt sein. Von der Vorau
 (Anm.: Abs. 12 aufgehoben durch Art. 33 Z 6, BGBl. I Nr. 32/2018)
 
 ## § 21c
-<!-- {"label":"§ 21c","id":"NOR40245790","since":"2022-07-29","amended_by":"BGBl. I Nr. 129/2022"} -->
+<!-- {"label":"§ 21c","id":"NOR40245798","since":"2023-01-01","amended_by":"BGBl. I Nr. 129/2022"} -->
 
 **3b. Abschnitt**
 **Pflegekarenzgeld**
@@ -520,7 +520,7 @@ in Anspruch nehmen, gebührt für die Dauer der Familienhospizkarenz ein Pflegek
 (6) Die Aufwendungen für das Pflegekarenzgeld und die sozialrechtliche Absicherung für die Bediensteten, für die bundes- oder landesgesetzliche dienstrechtliche Regelungen im Sinne des Art. 10 Abs. 1 Z 16, Art. 14, Art. 14a oder Art. 21 des B-VG gelten, werden vom Bundesministerium für Arbeit, Soziales und Konsumentenschutz vorfinanziert. Das Bundesministerium für Finanzen ist verpflichtet, dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz die vorfinanzierten Aufwendungen auf Basis einer Abrechnung (erstmalig im August 2014) jährlich zu ersetzen (erstmalig im Februar 2015). Ergeben sich nachträgliche Änderungen in den jeweiligen Auszahlungsbeträgen für die Bediensteten im Sinne des ersten Satzes, werden diese im Rahmen der nächsten Abrechnung berücksichtigt und entsprechend gegengerechnet.
 
 ## § 21d
-<!-- {"label":"§ 21d","id":"NOR40245791","since":"2022-07-29","amended_by":"BGBl. I Nr. 129/2022"} -->
+<!-- {"label":"§ 21d","id":"NOR40245799","since":"2023-01-01","amended_by":"BGBl. I Nr. 129/2022"} -->
 
 § 21d. (1) Über die Gewährung, Entziehung oder Neubemessung eines Pflegekarenzgeldes entscheidet das Bundesamt für Soziales und Behindertenwesen mittels Mitteilung. Der Antragsteller hat das Recht, binnen vier Wochen nach Zustellung dieser Mitteilung darüber einen Bescheid zu verlangen.
 (2) Anträge auf Gewährung eines Pflegekarenzgeldes sind unter Anschluss
@@ -535,7 +535,7 @@ beim Bundesamt für Soziales und Behindertenwesen einzubringen. Wird der Antrag 
 (4) § 9 Abs. 4 ist sinngemäß anzuwenden; die Entziehung oder Neubemessung des Pflegekarenzgeldes sowie der Kinderzuschläge wird mit dem Tag wirksam, an dem diese Änderung eingetreten ist.
 
 ## § 21e
-<!-- {"label":"§ 21e","id":"NOR40215214","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 21e","id":"NOR40245792","since":"2023-01-01","amended_by":"BGBl. I Nr. 129/2022"} -->
 
 § 21e. (1) Wenn ein Angehöriger erklärt, eine Pflegekarenz oder Pflegeteilzeit in Anspruch nehmen zu wollen, und das Verfahren auf Gewährung oder Erhöhung des Pflegegeldes noch nicht abgeschlossen ist, hat der Entscheidungsträger (§ 22) dieses Verfahren grundsätzlich binnen zwei Wochen ab Einlangen der Erklärung abzuschließen.
 (2) Die Auszahlung des Pflegekarenzgeldes sowie der Kinderzuschläge erfolgt jeweils an einem bestimmten Tag im Monat für einen Monat im Nachhinein. Diese Geldleistungen sind bargeldlos zu erbringen, wenn und solange der Anspruchsberechtigte nicht ausdrücklich Barzahlung verlangt.
@@ -561,13 +561,13 @@ beim Bundesamt für Soziales und Behindertenwesen einzubringen. Wird der Antrag 
   - a) Namen (Vornamen, Familiennamen),
   - b) Sozialversicherungsnummer und Geburtsdatum,
   - c) Pflegegeldstufe.
-(7) Für Zeiträume, in denen ein Pflegekarenzgeld gebührt, sind finanzielle Zuwendungen gemäß § 21a nicht möglich. Personen, die eine Pflegekarenz gemäß § 14c AVRAG oder eine Pflegeteilzeit gemäß § 14d AVRAG vereinbart haben, können für die vereinbarte Dauer keine Zuwendungen gemäß § 21b beziehen, wenn der zu betreuende Angehörige Dienstleistungen im Sinne einer 24-Stunden-Betreuung in Anspruch nimmt, für die eine Förderung gemäß § 21b für denselben Zeitraum gewährt wird. Die §§ 10, 11, 15, 18 Abs. 4, 21, 24, 26, 27 Abs. 5, 32 und 33a gelten sinngemäß.
+(7) Für Zeiträume, in denen ein Pflegekarenzgeld gebührt, sind finanzielle Zuwendungen gemäß § 21a nicht möglich. Personen, die eine Pflegekarenz gemäß § 14c AVRAG oder eine Pflegeteilzeit gemäß § 14d AVRAG vereinbart oder auf Grund eines Rechtsanspruchs in Anspruch genommen haben, können für diese Dauer keine Zuwendungen gemäß § 21b beziehen, wenn der zu betreuende Angehörige Dienstleistungen im Sinne einer 24-Stunden-Betreuung in Anspruch nimmt, für die eine Förderung gemäß § 21b für denselben Zeitraum gewährt wird. Die §§ 10, 11, 15, 18 Abs. 4, 21, 24, 26, 27 Abs. 5, 32 und 33a gelten sinngemäß.
 
 ## § 21f
-<!-- {"label":"§ 21f","id":"NOR40154083","since":"2014-01-01","amended_by":"BGBl. I Nr. 138/2013"} -->
+<!-- {"label":"§ 21f","id":"NOR40245793","since":"2023-01-01","amended_by":"BGBl. I Nr. 129/2022"} -->
 
-§ 21f. (1) Bei Auflösung des Arbeitsverhältnisses während der Pflegekarenz oder der Pflegeteilzeit endet der Anspruch auf Pflegekarenzgeld mit dem Ende des Arbeitsverhältnisses. Wenn aber das Arbeitsverhältnis durch den Arbeitgeber während der Pflegekarenz aufgelöst wird, gebührt das Pflegekarenzgeld für die ursprünglich vereinbarte Dauer der Pflegekarenz.
-(2) Wird das Arbeitsverhältnis vom Arbeitgeber während einer Pflegeteilzeit aufgelöst, so gebührt ab dem Ende des Arbeitsverhältnisses anstelle des aliquoten Pflegekarenzgeldes bis zum Ende der vereinbarten Dauer der Pflegeteilzeit das Pflegekarenzgeld in voller Höhe.
+§ 21f. (1) Bei Auflösung des Arbeitsverhältnisses während der Pflegekarenz oder der Pflegeteilzeit endet der Anspruch auf Pflegekarenzgeld mit dem Ende des Arbeitsverhältnisses. Wenn aber das Arbeitsverhältnis durch den Arbeitgeber während der Pflegekarenz aufgelöst wird, gebührt das Pflegekarenzgeld für die ursprünglich vereinbarte oder beabsichtigte Dauer Dauer der Pflegekarenz.
+(2) Wird das Arbeitsverhältnis vom Arbeitgeber während einer Pflegeteilzeit aufgelöst, so gebührt ab dem Ende des Arbeitsverhältnisses anstelle des aliquoten Pflegekarenzgeldes bis zum Ende der vereinbarten oder beabsichtigten Dauer Dauer der Pflegeteilzeit das Pflegekarenzgeld in voller Höhe.
 (3) In Fällen einer Familienhospizkarenz sind die Abs. 1 und 2 sinngemäß anzuwenden.
 
 ## § 22
@@ -843,7 +843,7 @@ Solche Projekte sind insbesondere:
 (2) Allen am 1. Juli 1993 noch nicht rechtskräftig abgeschlossenen Verfahren sind für die Zeit bis zum 30. Juni 1993 die bis zu diesem Zeitpunkt jeweils für die Beurteilung des Anspruches geltenden Bestimmungen der im § 3 genannten Normen zugrunde zu legen; § 38 Abs. 1 erster Satz und Abs. 2 gelten sinngemäß. Dies gilt auch für gerichtliche Verfahren.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40215951","since":"2020-01-01","amended_by":"BGBl. I Nr. 80/2019"} -->
+<!-- {"label":"§ 44","id":"NOR40245794","since":"2023-01-01","amended_by":"BGBl. I Nr. 129/2022"} -->
 
 § 44. (1) Ab 1. Juli 1993 ist ein Ausgleich zu leisten, wenn
 - 1. das Pflegegeld gemäß § 38 oder § 40 betragsmäßig geringer ist als die bisherige pflegebezogene Geldleistung (einschließlich allfälliger Sonderzahlungsanteile),
@@ -861,6 +861,7 @@ Der Ausgleich nach Z 1 und 2 ist in Höhe des Unterschiedsbetrages zwischen dem 
 Der Vervielfachung sind die für das Jahr 2008 gebührenden Beträge zugrunde zu legen.
 (7) Die Ausgleiche gemäß Abs. 1 sind mit Wirkung vom 1. Jänner 2016 von Amts wegen um 2% zu erhöhen und gemäß § 18 Abs. 4 auf Beträge von vollen 10 Cent zu runden. Der Vervielfachung sind die für das Jahr 2015 gebührenden Beträge zugrunde zu legen.
 (8) Die Ausgleiche gemäß Abs. 1 sind mit Wirkung vom 1. Jänner 2020 und in der Folge mit 1. Jänner jeden Jahres von Amts wegen mit dem Anpassungsfaktor des § 108f ASVG zu vervielfachen und gemäß § 18 Abs. 4 auf Beträge von vollen 10 Cent zu runden. Der Vervielfachung sind die für das jeweils vorangegangene Jahr ermittelten und gerundeten Beträge zugrunde zu legen.
+(9) Die Ausgleiche gemäß Abs. 1 zu einem Pflegegeld, bei dem die Anrechung der Erhöhung der Familienbeihilfe für erheblich behinderte Kinder aufgrund der Änderung des § 7 entfällt, sind aus diesem Grund mit Wirkung vom 1. Jänner 2023 von Amts wegen nicht neu zu bemessen.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40202372","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
