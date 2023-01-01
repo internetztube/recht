@@ -39,15 +39,17 @@ im Einvernehmen mit der Bundeskanzlerin oder dem Bundeskanzler und der Bundesmin
 (3) Der von der Bundesregierung beschlossene FTI-Pakt ist zu veröffentlichen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40225042","since":"2020-07-25"} -->
+<!-- {"label":"§ 3","id":"NOR40243364","since":"2023-01-01","amended_by":"BGBl. I Nr. 60/2022"} -->
 
 **Zentrale Forschungs- und Forschungsförderungseinrichtungen**
 § 3. (1) Zentrale Forschungseinrichtungen im Sinne dieses Bundesgesetzes sind:
 - 1. die AIT Austrian Institute of Technology GmbH, eingetragen im Firmenbuch (§ 3 Abs. 1 Z 1 des Firmenbuchgesetzes, BGBl. Nr. 10/1991) unter der Firmenbuchnummer 115980 i,
+- 1a. die GeoSphere Austria – Bundesanstalt für Geologie, Geophysik, Klimatologie und Meteorologie (in weiterer Folge „GeoSphere Austria“) nach dem GeoSphere Austria-Gesetz, BGBl. I Nr. 60/2022,
 - 2. das Institute of Science and Technology – Austria gemäß § 1 des IST-Austria-Gesetzes (ISTAG), BGBl. I Nr. 69/2006,
+- 2a. die Ludwig Boltzmann Gesellschaft – Österreichische Vereinigung zur Förderung der wissenschaftlichen Forschung, eingetragen im Zentralen Vereinsregister (§ 18 des Vereinsgesetzes 2002, BGBl. I Nr. 66/2002) unter der ZVR-Zahl 875209001,
 - 3. die Österreichische Akademie der Wissenschaften gemäß § 1 des ÖAW-Gesetzes (ÖAWG), BGBl. Nr. 569/1921 sowie
-- 4. die Silicon Austria Labs GmbH gemäß § 1 des Bundesgesetzes über den Beteiligungserwerb an der Si.A. Errichtungs-GmbH und der Aufnahme weiterer Gesellschafter im Wege einer Kapitalerhöhung, BGBl. I Nr. 30/2018, sowie
-- 5. die Ludwig Boltzmann Gesellschaft – Österreichische Vereinigung zur Förderung der wissenschaftlichen Forschung, eingetragen im Zentralen Vereinsregister (§ 18 des Vereinsgesetzes 2002, BGBl. I Nr. 66/2002) unter der ZVR-Zahl 875209001.
+- 4. die Silicon Austria Labs GmbH gemäß § 1 des Bundesgesetzes über den Beteiligungserwerb an der Si.A. Errichtungs-GmbH und der Aufnahme weiterer Gesellschafter im Wege einer Kapitalerhöhung, BGBl. I Nr. 30/2018.
+(Anm.: Z 5 aufgehoben durch Art. 4 Z 4, BGBl. I Nr. 60/2022)
 (2) Zentrale Forschungsförderungseinrichtungen im Sinne dieses Bundesgesetzes sind:
 - 1. die Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung gemäß § 1 des Austria Wirtschaftsservice-Gesetzes (AWSG), BGBl. I Nr. 130/2002,
 - 2. die Christian Doppler Forschungsgesellschaft, eingetragen im Zentralen Vereinsregister (§ 18 des Vereinsgesetzes 2002, BGBl. I Nr. 66/2002) unter der ZVR-Zahl 852775650,
@@ -147,13 +149,13 @@ abzuschließen; hiebei ist § 60 Abs. 5 zweiter Satz des Bundeshaushaltsgesetzes
 (2) § 3 Abs. 1 Z 1a, 2a und 4, § 10 Abs. 2 Z 2 sowie § 11 Z 1 in der Fassung des GeoSphere Austria-Errichtungsgesetzes, BGBl. I Nr. 60/2022, treten mit 1. Jänner 2023 in Kraft. Gleichzeit tritt § 3 Abs. 1 Z 5 mit Ablauf des 31. Dezember 2022 außer Kraft.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40225049","since":"2020-07-25"} -->
+<!-- {"label":"§ 10","id":"NOR40243366","since":"2023-01-01","amended_by":"BGBl. I Nr. 60/2022"} -->
 
 **Übergangs- und Schlussbestimmungen**
 § 10. (1) Abweichend von § 2 Abs. 1 ist der erste FTI-Pakt für die Kalenderjahre 2021 bis 2023 bis 31. Dezember 2020 zu beschließen.
 (2) Die erste Leistungs- und Finanzierungsperiode (§ 5 Abs. 4) umfasst die Kalenderjahre 2021 bis 2023. Davon abweichend ist
 - 1. mit der AIT Austrian Institute of Technology GmbH (§ 3 Abs. 1 Z 1) bis zum Ablauf des 31. Dezember 2021 eine Leistungsvereinbarung abzuschließen und die bisherige Rahmenvereinbarung für das erste Jahr der dreijährigen Leistungsvereinbarung zu berücksichtigen;
-- 2. mit der Silicon Austria Labs GmbH (§ 3 Abs. 1 Z 4) eine Leistungsvereinbarung erst ab der zweiten Leistungsperiode für die Kalenderjahre 2024 bis 2026 abzuschließen;
+- 2. mit der GeoSphere Austria (§ 3 Abs. 1 Z 1a) und der Silicon Austria Labs GmbH (§ 3 Abs. 1 Z 4) eine Leistungsvereinbarung erst ab der zweiten Leistungsperiode für die Kalenderjahre 2024 bis 2026 abzuschließen;
 - 3. mit der Ludwig Boltzmann Gesellschaft – Österreichische Vereinigung zur Förderung der wissenschaftlichen Forschung (§ 3 Abs. 1 Z 5) bis zum Ablauf des 31. Dezember 2021
   - a. eine Leistungsvereinbarung abzuschließen und
   - b. der bisherige Förderungsvertrag für das erste Jahr der dreijährigen Leistungsvereinbarung zu berücksichtigen;
@@ -165,11 +167,11 @@ abzuschließen; hiebei ist § 60 Abs. 5 zweiter Satz des Bundeshaushaltsgesetzes
 (3) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40225050","since":"2020-07-25"} -->
+<!-- {"label":"§ 11","id":"NOR40243367","since":"2023-01-01","amended_by":"BGBl. I Nr. 60/2022"} -->
 
 **Vollziehung**
 § 11. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
-- 1. hinsichtlich des § 3 Abs. 1 Z 2, 3 und 5 sowie Abs. 2 Z 3 und 4 die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung,
+- 1. hinsichtlich des § 3 Abs. 1 Z 1a, 2, 2a und 3 sowie Abs. 2 Z 3 und 4 die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung,
 - 2. hinsichtlich des § 3 Abs. 2 Z 1, 2 und 5 die Bundesministerin oder der Bundesminister für Digitalisierung und Wirtschaftsstandort,
 - 3. hinsichtlich des § 3 Abs. 1 Z 1 und 4 sowie Abs. 2 Z 1 und 5 die Bundesministerin oder der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie,
 - 4. hinsichtlich des § 2 Abs. 2 die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung, die Bundesministerin oder der Bundesminister für Digitalisierung und Wirtschaftsstandort und die Bundesministerin oder der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie gemeinsam im Einvernehmen mit der Bundeskanzlerin oder dem Bundeskanzler und der Bundesministerin oder dem Bundesminister für Finanzen,
