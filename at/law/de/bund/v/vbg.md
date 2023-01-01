@@ -3463,6 +3463,15 @@ innerhalb von sechs Monaten nach Beendigung dieses Dienstverhältnisses in ein �
 **Verwaltungspraktikum**
 § 84b. Auf Verwaltungspraktika, die vor dem 1. Jänner 2023 begonnen wurden, sind § 36a Abs. 1 und 2 und § 36b Abs. 1 weiterhin in der bis zum Ablauf des 31. Dezember 2022 geltenden Fassung mit der Maßgabe anzuwenden, dass bei der Bemessung des Ausbildungsbeitrags das Monatsentgelt gemäß § 71 Abs. 1 an die Stelle des Monatsentgelts einer oder eines Vertragsbediensteten während der Ausbildungsphase tritt.
 
+## § 84c
+<!-- {"label":"§ 84c","id":"NOR40265689","since":"2023-01-01","amended_by":"BGBl. I Nr. 143/2024"} -->
+
+**Funktionszulage und Entfall der Ausbildungsphase**
+§ 84c. (1) Abweichend von § 73 Abs. 2a gebührt
+- 1. Vertragsbediensteten, die zum Ablauf des 31. Dezember 2022 bereits Anspruch auf eine Funktionszulage gemäß § 73 in der bis zum Ablauf des 31. Dezember 2022 geltenden Fassung haben oder gehabt hätten, wenn sie einer Bewertungsgruppe zugeordnet gewesen wären, für die eine Funktionszulage vorgesehen war, ab 1. Jänner 2023 die Funktionszulage der Regelstufe, und
+- 2. Vertragsbediensteten, die sich zum Ablauf des 31. Dezember 2022 in der Ausbildungsphase befinden, die Funktionszulage der Regelstufe spätestens mit jenem Tag, der auf den Tag folgt, mit dem die Ausbildungsphase nach § 66 in der bis zum Ablauf des 31. Dezember 2022 geltenden Fassung abgelaufen wäre.
+(2) Abweichend von § 71 Abs. 1 gebührt Vertragsbediensteten der Entlohnungsstufe 1 der Entlohnungsgruppe v1, welche die Ausbildungsphase bis zum Ablauf des 31. Dezember 2022 abgeschlossen haben, bis zum Erreichen der Entlohnungsstufe 2 ein Monatsentgelt von 3 268,3 €.
+
 ## § 85
 <!-- {"label":"§ 85","id":"NOR40031297","since":"2002-05-29","amended_by":"BGBl. I Nr. 87/2002"} -->
 
