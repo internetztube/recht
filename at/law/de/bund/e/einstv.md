@@ -13,7 +13,7 @@ language_status: "official"
 # Einstufungsverordnung zum Bundespflegegeldgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40103103","since":"2009-01-01","amended_by":"BGBl. II Nr. 469/2008"} -->
+<!-- {"label":"§ 1","id":"NOR40248558","since":"2023-01-01","amended_by":"BGBl. II Nr. 426/2022"} -->
 
 **Betreuung**
 § 1. (1) Unter Betreuung sind alle in relativ kurzer Folge notwendigen Verrichtungen anderer Personen zu verstehen, die vornehmlich den persönlichen Lebensbereich betreffen und ohne die der pflegebedürftige Mensch der Verwahrlosung ausgesetzt wäre.
@@ -37,7 +37,7 @@ Abweichungen von diesen Zeitwerten sind nur dann zu berücksichtigen, wenn der t
 (5) Bei der Festsetzung des Pflegebedarfes gemäß Abs. 1 bis 4 sind für schwerst behinderte Kinder und Jugendliche unter den Voraussetzungen des § 4 Abs. 3 und 4 des Bundespflegegeldgesetzes (BPGG) in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2008 zusätzlich folgende auf einen Monat bezogene fixe Zeitwerte als Erschwerniszuschlag zu berücksichtigen:
 | bis zum vollendeten 7. Lebensjahr .......................................................................... | 50 Stunden |
 | ab dem vollendeten 7. Lebensjahr bis zum vollendeten 15. Lebensjahr ................. | 75 Stunden. |
-(6) Bei der Festsetzung des Pflegebedarfes gemäß Abs. 1 bis 4 ist für Personen mit einer schweren geistigen oder einer schweren psychischen Behinderung, insbesondere einer demenziellen Erkrankung, ab dem vollendeten 15. Lebensjahr (§ 4 Abs. 5 und 6 des Bundespflegegeldgesetzes) zusätzlich ein auf einen Monat bezogener fixer Zeitwert als Erschwerniszuschlag von 25 Stunden zu berücksichtigen.
+(6) Bei der Festsetzung des Pflegebedarfs gemäß Abs. 1 bis 4 ist für Personen mit einer schweren geistigen oder einer schweren psychischen Behinderung, insbesondere einer demenziellen Erkrankung, ab dem vollendeten 15. Lebensjahr (§ 4 Abs. 5 und 6 des Bundespflegegeldgesetzes) zusätzlich ein auf einen Monat bezogener fixer Zeitwert als Erschwerniszuschlag von 45 Stunden zu berücksichtigen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40103104","since":"2009-01-01","amended_by":"BGBl. II Nr. 469/2008"} -->
