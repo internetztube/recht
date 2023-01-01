@@ -834,7 +834,7 @@ betrieben werden.
 (13) Der von einer Veröffentlichung gemäß Abs. 12 Betroffene kann eine Überprüfung der Rechtmäßigkeit der Veröffentlichung in einem bescheidmäßig zu erledigenden Verfahren bei der FMA beantragen. Die FMA hat diesfalls die Einleitung eines solchen Verfahrens in gleicher Weise wie die zu überprüfende Veröffentlichung bekannt zu machen. Wird im Rahmen der Überprüfung die Rechtswidrigkeit der Veröffentlichung festgestellt, so hat die FMA die Veröffentlichung richtigzustellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40216279","since":"2019-10-01","amended_by":"BGBl. I Nr. 62/2019"} -->
+<!-- {"label":"§ 48","id":"NOR40245921","since":"2023-01-01","amended_by":"BGBl. I Nr. 112/2022"} -->
 
 **8.Teil**
 **Vertrieb an Privatkunden**
@@ -858,7 +858,7 @@ betrieben werden.
 - 4. für den AIF eine Hebelfinanzierung eingesetzt wird, bei der das Engagement (Exposure), berechnet nach der Commitment-Methode, den Nettoinventarwert des AIF nicht um mehr als das Zweifache übersteigt;
 - 5. sämtliche Vertriebsunterlagen an drucktechnisch hervorgehobener Stelle einen Hinweis auf das besondere mit dieser Veranlagung verbundene Risiko (Risikohinweis) enthalten;
 - 6. ein Halbjahresbericht spätestens 2 Monate nach Ablauf des Halbjahres erstellt wird;
-- 7. ein Kundeninformationsdokument in deutscher Sprache, das die wesentlichen Anlegerinformationen enthält und dem KID gemäß § 134 InvFG 2011 sowie der dazu erlassenen Verordnung gleichwertig ist, vorliegt. Alternativ zu einem KID kann ein Vereinfachter Prospekt, der dem Vereinfachten Prospekt gemäß § 7 ImmoInvFG entspricht, in deutscher Sprache vorliegen;
+(Anm.: aufgehoben durch Art. 2 Z 25, BGBl. I Nr. 112/2022)
 - 8. sichergestellt ist, dass keine Vorzugsbehandlung einer Gruppe von Anlegern gemäß § 10 Abs. 1 Z 6 gegeben ist, welche die Interessen dieser Gruppe über die Interessen von Privatanlegern stellt;
 - 9. sichergestellt ist, dass sich die Verwahrstelle bei Verlust von Finanzinstrumenten, die von einem Dritten gemäß § 19 Abs. 11 verwahrt werden, gegenüber dem AIF nicht von der Haftung befreien kann.
 (6) Dem Antrag auf Bewilligung sind beizufügen:
@@ -888,7 +888,7 @@ betrieben werden.
 - 8. ein von Z 7 lit. a abweichendes Konfidenzintervall und eine von Z 7 lit. b abweichende Haltedauer vom Managed-Futures-Fonds nur herangezogen werden kann, wenn das Konfidenzintervall 95 vH nicht unterschreitet und die Haltedauer einen Monat (20 Geschäftstage) nicht überschreitet; bei Anwendung dieser Berechnungsparameter ist eine Umrechnung der 35 vH-Grenze zur jeweiligen Haltedauer und zum jeweiligen Konfidenzintervall vorzunehmen; diese Umrechnung darf jedoch nur unter der Annahme einer Normalverteilung mit einer identen und unabhängigen Verteilung der Risikofaktoren sowie der Bezugnahme auf die Quantile der Normalverteilung und der mathematischen Wurzel-Zeit-Formel („Square root of time“-Regel) angewendet werden;
 - 9. sämtliche Vertriebsunterlagen an drucktechnisch hervorgehobener Stelle einen Hinweis auf das besondere mit dieser Veranlagung verbundene Risiko (Risikohinweis) enthalten;
 - 10. ein Halbjahresbericht spätestens 2 Monate nach Ablauf des Halbjahres erstellt wird;
-- 11. ein Kundeninformationsdokument in deutscher Sprache, das die wesentlichen Anlegerinformationen enthält und dem KID gemäß § 134 InvFG 2011 sowie der dazu erlassenen Verordnung gleichwertig ist, vorliegt;
+(Anm.: aufgehoben durch Art. 2 Z 26, BGBl. I Nr. 112/2022)
 - 12. sichergestellt ist, dass keine Vorzugsbehandlung einer Gruppe von Anlegern gemäß § 10 Abs. 1 Z 6 gegeben ist, welche die Interessen dieser Gruppe über die Interessen von Privatanlegern stellt;
 - 13. sichergestellt ist, dass sich die Verwahrstelle bei Verlust von Finanzinstrumenten, die von einem Dritten gemäß § 19 Abs. 11 verwahrt werden, gegenüber dem AIF nicht von der Haftung befreien kann.
 (8) Dem Antrag auf Bewilligung eines Managed-Futures-Fonds gemäß Abs. 7 sind beizufügen:
@@ -902,7 +902,7 @@ betrieben werden.
 - 3. für den Private-Equity-Dachfonds keine Hebelfinanzierung eingesetzt wird. Es darf ebenso in keine AIF investiert werden, welche Hebelfinanzierung einsetzen. Wenn die Satzung oder die Veranlagungsbestimmungen eines AIF, in welchen investiert wird, dies vorsehen, sind kurzfristige Kredite bis zur Höhe von 20 vH des Fondsvermögens des AIF auf dessen Rechnung zulässig;
 - 4. sämtliche Vertriebsunterlagen an drucktechnisch hervorgehobener Stelle einen Hinweis auf das besondere mit dieser Veranlagung verbundene Risiko (Risikohinweis) und die eingeschränkte Liquidität enthalten;
 - 5. ein Halbjahresbericht spätestens zwei Monate nach Ablauf des Halbjahres erstellt wird;
-- 6. ein Kundeninformationsdokument in deutscher Sprache, das die wesentlichen Anlegerinformationen enthält und dem KID gemäß § 134 InvFG 2011 sowie der dazu erlassenen Verordnung gleichwertig ist, vorliegt;
+(Anm.: aufgehoben durch durch Art. 2 Z 27, BGBl. I Nr. 112/2022)
 - 7. der Privatkunde korrekte Informationenvorlegt, dass er über unbelastete Bankguthaben und Finanzinstrumente gemäß § 1 Z 7 WAG 2018 im Wert von mehr als 100 000 Euro verfügt;
 - 8. der Privatkunde höchstens 10 vH der Summe aus seinen zur Verfügung stehenden Bankguthaben und Finanzinstrumenten gemäß § 1 Z 7 WAG 2018, mindestens aber 10 000 Euro in einen Private-Equity-Dachfonds veranlagt;
 - 9. sichergestellt ist, dass keine Vorzugsbehandlung einer Gruppe von Anlegern gemäß § 10 Abs. 1 Z 6 gegeben ist, welche die Interessen dieser Gruppe über die Interessen von Privatanlegern stellt;
@@ -922,7 +922,7 @@ betrieben werden.
 - 7. der gemäß § 17 ermittelte Nettoinventarwert des AIF in Unternehmensbeteiligungen jedes Mal dann veröffentlicht wird, wenn eine Ausgabe oder eine Rücknahme der Anteile des AIF in Unternehmensbeteiligungen stattfindet, mindestens aber einmal im Quartal;
 - 8. sämtliche Vertriebsunterlagen an drucktechnisch hervorgehobener Stelle einen Hinweis auf das besondere mit dieser Veranlagung verbundene Risiko (Risikohinweis) und die eingeschränkte Liquidität enthalten;
 - 9. ein Halbjahresbericht spätestens zwei Monate nach Ablauf des Halbjahres erstellt wird;
-- 10. ein Kundeninformationsdokument in deutscher Sprache, das die wesentlichen Anlegerinformationen enthält und dem KID gemäß § 134 InvFG 2011 sowie der dazu erlassenen Verordnung gleichwertig ist, vorliegt;
+(Anm.: aufgehoben durch durch Art. 2 Z 28, BGBl. I Nr. 112/2022)
 - 11. der Privatkunde korrekte Informationen vorlegt, dass er über unbelastete Bankguthaben und Finanzinstrumente gemäß § 1 Z 7 WAG 2018 im Wert von mehr als 100 000 Euro verfügt;
 - 12. der Privatkunde höchstens 10 vH der Summe aus seinen zur Verfügung stehenden Bankguthaben und Finanzinstrumenten gemäß § 1 Z 7 WAG 2018, mindestens aber 10 000 Euro in einen AIF in Unternehmensbeteiligungen veranlagt;
 - 13. sichergestellt ist, dass keine Vorzugsbehandlung einer Gruppe von Anlegern gemäß § 10 Abs. 1 Z 6 gegeben ist, welche die Interessen dieser Gruppe über die Interessen von Privatanlegern stellt;
@@ -937,7 +937,7 @@ betrieben werden.
 - 2. der gemäß § 17 ermittelte Nettoinventarwert des AIF im Sinne des § 6b KStG 1988 jedes Mal dann veröffentlicht wird, wenn eine Ausgabe oder eine Rücknahme der Anteile des AIF im Sinne des § 6b KStG 1988 stattfindet, mindestens aber einmal im Quartal;
 - 3. sämtliche Vertriebsunterlagen an drucktechnisch hervorgehobener Stelle einen Hinweis auf das besondere mit dieser Veranlagung verbundene Risiko (Risikohinweis) und die eingeschränkte Liquidität enthalten;
 - 4. ein Halbjahresbericht spätestens zwei Monate nach Ablauf des Halbjahres erstellt wird;
-- 5. ein Kundeninformationsdokument in deutscher Sprache, das die wesentlichen Anlegerinformationen enthält und dem KID gemäß § 134 InvFG 2011 sowie der dazu erlassenen Verordnung gleichwertig ist, vorliegt;
+(Anm.: aufgehoben durch durch Art. 2 Z 29, BGBl. I Nr. 112/2022)
 - 6. der Privatkunde korrekte Informationen vorlegt, dass er über unbelastete Bankguthaben und Finanzinstrumente gemäß § 1 Z 7 WAG 2018 im Wert von mehr als 100 000 Euro verfügt;
 - 7. der Privatkunde höchstens 10 vH der Summe aus seinen zur Verfügung stehenden Bankguthaben und Finanzinstrumenten gemäß § 1 Z 7 WAG 2018, mindestens aber 10 000 Euro in einen AIF im Sinne des § 6b KStG 1988 veranlagt;
 - 8. sichergestellt ist, dass keine Vorzugsbehandlung einer Gruppe von Anlegern gemäß § 10 Abs. 1 Z 6 gegeben ist, welche die Interessen dieser Gruppe über die Interessen von Privatanlegern stellt;
@@ -973,7 +973,7 @@ eingesetzt wird. § 52 findet keine Anwendung.
 Für die Zwecke der Z 2 hat – sofern die Aufgaben durch einen Dritten erfüllt werden sollen – die Benennung dieses Dritten in einem schriftlichen Vertrag vereinbart zu werden, in dem festzulegen ist, welche der in Abs. 1 genannten Aufgaben nicht von dem AIFM erfüllt werden sollen und dass der Dritte von dem AIFM alle relevanten Informationen und Unterlagen zu erhalten hat.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40239615","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
+<!-- {"label":"§ 49","id":"NOR40245922","since":"2023-01-01","amended_by":"BGBl. I Nr. 112/2022"} -->
 
 **Vertrieb von EU-AIF aus anderen Mitgliedstaaten und Nicht-EU-AIF durch österreichische AIFM oder von AIF durch EU-AIFM mit Sitz in einem anderen Mitgliedstaat oder durch Nicht-EU-AIFM an Privatkunden und qualifizierte Privatkunden**
 § 49. (1) Inländische AIFM können EU-AIF aus anderen Mitgliedstaaten sowie gemäß der Richtlinie 2011/61/EU verwaltete Nicht-EU-AIF, EU-AIFM mit Sitz in einem anderen Mitgliedstaat sowie Nicht-EU-AIFM können von ihnen gemäß der Richtlinie 2011/61/EU verwaltete EU-AIF und Nicht-EU-AIF in Österreich an Privatkunden vertreiben, wenn:
@@ -991,9 +991,9 @@ Für die Zwecke der Z 2 hat – sofern die Aufgaben durch einen Dritten erfüllt
 - 2. eine Bestätigung der zuständigen Behörde des Herkunftsstaates des Nicht-EU-AIFM oder Nicht-EU-AIF, dass dieser alle in der Richtlinie 2011/61/EU, mit Ausnahme derer im 6. Kapitel, sowie auf Basis dieser Richtlinie erlassenen delegierten Rechtsakten festgelegten Anforderungen erfüllt, sowie, im Falle des Abs. 1 Z 3 lit. e, dass der AIF materiell einem OGAW gemäß der Richtlinie 2009/65/EU gleichwertig ist;
 - 3. eine Bestätigung der zuständigen Behörde des Herkunftsstaates des AIF, dass der AIF im Herkunftsstaat zum Vertrieb für Privatkunden zugelassen ist;
 - 4. ein Halbjahresbericht, der spätestens 2 Monate nach Ablauf des Halbjahres zu erstellen ist;
-- 5. ein Kundeninformationsdokument in deutscher Sprache, das die wesentlichen Anlegerinformationen enthält, dem KID gemäß § 134 InvFG 2011 sowie der dazu erlassenen Verordnung gleichwertig ist. Alternativ zu einem KID kann ein Vereinfachter Prospekt, der dem Vereinfachten Prospekt gemäß § 7 ImmoInvFG entspricht, in deutscher Sprache beigefügt werden;
+(Anm.: aufgehoben durch durch Art. 2 Z 30, BGBl. I Nr. 112/2022)
 - 6. der Nachweis über die Entrichtung der Gebühr gemäß Abs. 6.
-(4) In das KID beziehungsweise den Vereinfachten Prospekt gemäß Abs. 3 Z 5 sowie in jede Werbeunterlage des AIF oder des AIFM ist, so es sich nicht um einen in Österreich konzessionierten AIFM handelt, ein drucktechnisch hervorgehobener Warnhinweis aufzunehmen, dass weder der AIF noch der AIFM einer Aufsicht durch eine österreichische Behörde unterliegen, weder ein etwaiger Prospekt noch KID oder Vereinfachter Prospekt von einer österreichischen Behörde geprüft wurden und keine österreichische Behörde die Haftung für Richtigkeit oder Vollständigkeit dieser Unterlagen trägt.
+(4) In eine Anlage zum Basisinformationsblatt gemäß der Verordnung (EU) Nr. 1286/2014 über Basisinformationsblätter für verpackte Anlageprodukte für Kleinanleger und Versicherungsprodukte, ABl. Nr. L 352 vom 9.12.2014 S 1, beziehungsweise in den Vereinfachten Prospekt gemäß Abs. 3 Z 5 sowie in jede Werbeunterlage des AIF oder des AIFM ist, so es sich nicht um einen in Österreich konzessionierten AIFM handelt, ein drucktechnisch hervorgehobener Warnhinweis aufzunehmen, dass weder der AIF noch der AIFM einer Aufsicht durch eine österreichische Behörde unterliegen, weder ein etwaiger Prospekt noch KID oder Vereinfachter Prospekt von einer österreichischen Behörde geprüft wurden und keine österreichische Behörde die Haftung für Richtigkeit oder Vollständigkeit dieser Unterlagen trägt.
 (5) Die FMA kann mittels Verordnung die Ausgestaltung der Warnhinweise gemäß Abs. 4 festlegen sowie weitere Hinweise vorschreiben.
 (6) Für die Bearbeitung der Anzeige gemäß Abs. 3 ist an die FMA eine Gebühr von 2 200 Euro zu entrichten. Diese Gebühr erhöht sich bei AIF, die mehrere Teilfonds enthalten (Umbrella-Fonds), ab dem zweiten Teilfonds für jeden Fonds um 440 Euro. Für die Prüfung der nach Abs. 2 und 3 vorgeschriebenen Unterlagen ist weiters zu Beginn eines jeden Kalenderjahres, spätestens bis zum 15. Jänner dieses Jahres, eine jährliche Gebühr von 1 200 Euro an die FMA zu entrichten; diese Gebühr erhöht sich bei Fonds, die mehrere Teilfonds enthalten (Umbrella-Fonds), ab dem zweiten Teilfonds für jeden Teilfonds um 400 Euro. Gebührenbeiträge, die nicht spätestens am Fälligkeitstag entrichtet wurden, sind vollstreckbar. Die FMA hat einen als Exekutionstitel geltenden Rückstandsausweis auszufertigen. Dieser hat Namen und Anschrift des Gebührenpflichtigen, den Betrag der Schuld und den Vermerk zu enthalten, dass die Schuld vollstreckbar geworden ist. Die nicht fristgerechte Entrichtung der Gebühr ist ein Vertriebsuntersagungsgrund gemäß § 50.
 (7) Die FMA hat die Anzeige auf ihre formale Vollständigkeit zu prüfen, eine darüber hinausgehende inhaltliche Prüfung hat nicht zu erfolgen. Spätestens 4 Monate nach Eingang des vollständigen Anzeigeschreibens nach Abs. 3 hat die FMA dem AIFM mitzuteilen, ob er im Inland mit dem Vertrieb des im Anzeigeschreiben genannten AIF an Privatkunden beginnen kann. Im Falle einer positiven Entscheidung kann der AIFM ab dem Datum der diesbezüglichen Mitteilung der FMA mit dem Vertrieb des AIF beginnen. § 13 Abs. 3 letzter Satz AVG findet keine Anwendung.
