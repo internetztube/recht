@@ -13,7 +13,7 @@ language_status: "official"
 # Besonders belastende Berufstätigkeiten
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40076342","since":"2007-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40241626","since":"2023-01-01","amended_by":"BGBl. II Nr. 31/2022"} -->
 
 **Anwendung von Bestimmungen der Schwerarbeitsverordnung**
 § 1. Die Verordnung der Bundesministerin für soziale Sicherheit, Generationen und Konsumentenschutz über besonders belastende Berufstätigkeiten samt Anlage, BGBl. II Nr. 104/2006, (Schwerarbeitsverordnung), ist auf Beamte und Bundestheaterbedienstete mit den Maßgaben anzuwenden, dass
@@ -21,8 +21,9 @@ language_status: "official"
 - 2. ein Schwerarbeitsmonat dann vorliegt, wenn eine oder mehrere besonders belastende Tätigkeiten im Sinne des § 1 Abs. 1 der Schwerarbeitsverordnung mindestens in der Dauer von 15 Kalendertagen in einem Kalendermonat ausgeübt wurden. Dienstfreie Zeiten, während der kein Anspruch auf Monatsbezug besteht, bleiben dabei außer Betracht;
 - 3. anstelle der Meldung der Schwerarbeitszeiten nach § 5 an den Krankenversicherungsträger die Schwerarbeitsmonate nach Z 2 von den Dienstbehörden bzw. von den personalführenden Stellen automationsunterstützt zu verarbeiten sind;
 - 4. als Schwerarbeit auch Tätigkeiten mit erhöhter Gefährdung gelten, bei denen das tatsächliche regelmäßige Risiko für Leib und Leben im Einsatz die Grenze von allgemein akzeptierter Gefahr in erheblichem Ausmaß übersteigt. Als solche gelten ausschließlich Tätigkeiten von
-  - a) Exekutivorganen des öffentlichen Sicherheitsdienstes nach dem Sicherheitspolizeigesetz (SPG), BGBl. Nr. 566/1991, die zumindest die Hälfte ihrer monatlichen Dienstzeit tatsächlich als wachespezifischen Außendienst zur Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit ausüben, und
-  - b) Soldaten während eines Auslandseinsatzes nach dem Bundesverfassungsgesetz über Kooperation und Solidarität bei der Entsendung von Einheiten und Einzelpersonen in das Ausland (KSE-BVG), BGBl. I Nr. 38/1997, sofern der Anteil des Außendienstes im Rahmen des Auslandseinsatzes dem nach lit. a maßgebenden entspricht.
+  - a) Exekutivorganen des öffentlichen Sicherheitsdienstes nach dem Sicherheitspolizeigesetz (SPG), BGBl. Nr. 566/1991, die zumindest die Hälfte ihrer monatlichen Dienstzeit tatsächlich als wachespezifischen Außendienst zur Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit ausüben,
+  - b) Bediensteten der Justizwache, die zumindest die Hälfte ihrer monatlichen Dienstzeit tatsächlich in Abteilungen, in denen Insassinnen und Insassen untergebracht sind, sowie in Anstaltsbetrieben und Werkstätten, in denen Insassinnen und Insassen ausgebildet und beschäftigt werden oder bei Vorführungen von Insassinnen und Insassen innerhalb und Ausführungen außerhalb der Justizanstalten eingesetzt sind, und
+  - c) Soldatinnen und Soldaten während eines Auslandseinsatzes nach dem Bundesverfassungsgesetz über Kooperation und Solidarität bei der Entsendung von Einheiten und Einzelpersonen in das Ausland (KSE-BVG), BGBl. I Nr. 38/1997, sofern der Anteil des Außendienstes im Rahmen des Auslandseinsatzes dem nach lit. a maßgebenden entspricht.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40241627","since":"2022-01-27","amended_by":"BGBl. II Nr. 31/2022"} -->
