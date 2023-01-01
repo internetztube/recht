@@ -122,7 +122,7 @@ language_status: "official"
 § 8. Die KommAustria wird in der Vollversammlung, in Senaten oder durch einzelne Mitglieder tätig.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40229946","since":"2021-01-08","amended_by":"BGBl. I Nr. 10/2021"} -->
+<!-- {"label":"§ 9","id":"NOR40229951","since":"2023-01-01","amended_by":"BGBl. I Nr. 10/2021"} -->
 
 **Vollversammlung**
 § 9. (1) Die Vollversammlung besteht aus allen Mitgliedern. Die Vollversammlung ist bei Anwesenheit von mindestens drei Mitgliedern beschlussfähig und entscheidet mit einfacher Mehrheit der anwesenden Mitglieder. Eine Stimmenthaltung ist unzulässig.(Anm. 1)
@@ -138,7 +138,7 @@ language_status: "official"
 Anm. 1: Art. 2 Z 5 der Novelle BGBl. I Nr. 150/2020 lautet: „In § 9 Abs. 1 Z 3 wird nach dem Wort „den“ die Wortfolge „die Berichtsteile der Einzelmitglieder beinhaltenden und zusammenfassenden“ eingefügt.“. Die Anweisung konnte nicht durchgeführt werden. Möglicherweise sollte die Wortfolge in § 9 Abs. 3 Z 3 eingefügt werden.)
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40229947","since":"2021-01-08","amended_by":"BGBl. I Nr. 10/2021"} -->
+<!-- {"label":"§ 10","id":"NOR40229952","since":"2023-01-01","amended_by":"BGBl. I Nr. 10/2021"} -->
 
 **Senate**
 § 10. (1) Durch die Geschäftsordnung ist die zur Erfüllung der gesetzlichen Aufgaben erforderliche Anzahl von Senaten einzurichten.
@@ -455,13 +455,13 @@ Anm. 1: Die Novellierungsanweisung in Art. 2 Z 13, BGBl. I Nr. 150/2020 lautet: 
 (3) Die RTR-GmbH hat die Bücher in Bezug auf die Aufgaben nach den Bestimmungen der Abs. 1 und 2 und der §§ 27 und 28 in einem gesonderten Rechnungskreis oder kostenrechnungsmäßig gesondert zu führen. Außerdem ist im Jahresabschluss der Gesellschaft dieser Aufgabenbereich in einem gesonderten Abschnitt auszuweisen. Aus den für die Zwecke der Fernsehproduktion zur Verfügung stehenden Mitteln sind auch der Personal- und Sachaufwand der RTR-GmbH für die Besorgung der Geschäfte nach den §§ 26 bis 28 zu bestreiten.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40119392","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
+<!-- {"label":"§ 27","id":"NOR40250205","since":"2023-01-01","amended_by":"BGBl. I Nr. 219/2022"} -->
 
 **Besondere Bestimmungen für die Richtlinien zur Fernsehfilmförderung**
 § 27. (1) Für die Gewährung von Förderungen und die Erstellung von Richtlinien gelten § 23 mit der Maßgabe, dass die Herstellung des Einvernehmens sowie das Stellungnahmerecht der KommAustria entfallen, § 24 sowie § 25 sinngemäß, soweit nicht im Folgenden Abweichendes bestimmt ist.
 (2) Die Förderungen sind in Form nicht rückzahlbarer Zuschüsse für Projekte unabhängiger Produzenten zur Verfügung zu stellen. Die Richtlinien haben auf Grund von Kriterien wie insbesondere der Eigentumsverhältnisse an der Produktionsgesellschaft, der Kontrolle der Produktion, dem Umfang der ein und demselben Fernsehveranstalter gelieferten Programme und dem Eigentum an Verwertungsrechten festzulegen, unter welchen Voraussetzungen ein Produzent als von Rundfunkveranstaltern unabhängig anzusehen ist. Ein Produzent gilt insbesondere dann nicht als unabhängig, wenn eine Mehrheitsbeteiligung eines Fernsehveranstalters am Produktionsunternehmen vorliegt. Eine Mehrheitsbeteiligung liegt jedenfalls dann vor, wenn ein einzelner Fernsehveranstalter (über direkte oder indirekte Beteiligungen) mehr als 25% der Anteile oder Stimmrechte hält oder wenn zwei oder mehrere Fernsehveranstalter zusammen mehr als 50% der Anteile oder Stimmrechte halten.
 (3) Die Richtlinien haben besondere Bedingungen für die Gewährung von Förderungen festzulegen, indem sie insbesondere Anforderungen an Förderungswerber, Pflichten des Förderungsempfängers, die konkrete Verwendung der Förderung, die maximale Förderungshöhe getrennt nach Förderkategorien, einen erforderlichen Eigenanteil, Zeitpunkt und Form der Auszahlung näher regeln. Von der Förderung sind jedenfalls Industrie-, Image- oder Werbefilme ausgenommen. In den Richtlinien können für die Gewährung von Förderungen auch Bedingungen hinsichtlich einer Mindestlänge des zu fördernden Films festgelegt werden.
-(4) Förderungen nach diesen Bestimmungen können mit Förderungen anderer Institutionen oder Gebietskörperschaften (ausgenommen Förderungen von anderer Seite aus Bundesmitteln) kumuliert werden.
+(4) Förderungen nach diesen Bestimmungen können mit Förderungen anderer Institutionen oder Gebietskörperschaften (ausgenommen Förderungen von anderer Seite aus Bundesmitteln) kumuliert werden. Eine Förderung von Produktionen, die eine Förderung nach dem Filmstandortgesetz 2023, BGBl. I Nr. 219/2022, erhalten haben, ist zulässig, sofern diese die Voraussetzungen gemäß Abs. 6 erfüllen.
 (5) Die Richtlinien haben nähere Regelungen über die Voraussetzungen und das Ausmaß der Förderung für Gemeinschaftsproduktionen (Koproduktionen), wie insbesondere über die Mindestanzahl der an einer Produktion finanziell beteiligten (natürlichen oder juristischen) Personen zu enthalten. In die Richtlinien können auch Bestimmungen aufgenommen werden, die die Gewährung einer Förderung davon abhängig machen, dass ein bestimmter Anteil der Arbeiten im Inland durchgeführt werden muss. Derartige Bedingungen dürfen nur für maximal 80% des Produktionsbudgets eines geförderten Werks vorgesehen werden. Die Höhe der Förderung kann maximal 20% des Produktionsbudgets betragen.
 (6) Abweichend vom vorstehenden Absatz kann die Höhe der Förderung in Ausnahmefällen auf höchstens 30 % des Produktionsbudgets angehoben werden, wenn die Zielsetzungen der Förderung in besonderem Maße erfüllt werden, beispielsweise durch das Vorliegen eines herausragenden österreichischen Beschäftigungseffektes, die Umsetzung technischer Innovationen bei der Produktion oder besondere Verwertungs- und Vermarktungsmaßnahmen. Die RTR-GmbH hat in den Richtlinien nähere Bedingungen festzulegen; insbesondere können prozentuelle sowie betragsmäßige Höchstgrenzen für die Anhebung der Förderung bei Erfüllung der genannten Kriterien festgelegt werden. Der Förderungswerber hat entsprechende Nachweise über die Erfüllung der Voraussetzungen vorzulegen.
 (7) Zusätzlich zu den Produktionskosten und über die in Abs. 5 und 6 genannten Höchstgrenzen hinaus, können folgende Maßnahmen gefördert werden:
@@ -472,7 +472,7 @@ Die Förderung ist hinsichtlich der Z 1 mit 80 %, hinsichtlich der Z 2 und 3 mit
 (8) Der nach Abs. 1 in Verbindung mit § 23 Abs. 4 zu erstellende Bericht der RTR-GmbH hat auch Daten über die Entwicklung im Bereich der Fernsehfilmproduktion zu enthalten.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40229948","since":"2021-01-08","amended_by":"BGBl. I Nr. 10/2021"} -->
+<!-- {"label":"§ 28","id":"NOR40229953","since":"2023-01-01","amended_by":"BGBl. I Nr. 10/2021"} -->
 
 **Fachbeirat**
 § 28. (1) Zur Beratung der RTR-GmbH bei der Vergabe von Mitteln aus dem Fonds an Förderungswerber und bei der Erstellung der diesbezüglichen Richtlinien wird ein Fachbeirat eingerichtet.
@@ -533,7 +533,7 @@ ist nicht zulässig.
 (8) Nicht durch Zahlungen in Anspruch genommene sowie durch Förderungszusage gebundene aber noch nicht ausbezahlte Mittel des Fonds sind jährlich einer Rücklage für die Zwecke der Förderung zuzuführen. Die Rücklage wird gebildet aus vorhandenen Rücklagemitteln des Vorjahres und den sich jährlich bildenden Reserven einschließlich der anfallenden Nettozinsen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40229949","since":"2021-01-08","amended_by":"BGBl. I Nr. 10/2021"} -->
+<!-- {"label":"§ 32","id":"NOR40229954","since":"2023-01-01","amended_by":"BGBl. I Nr. 10/2021"} -->
 
 **Fachbeirat**
 § 32. (1) Zur Beratung der RTR-GmbH bei der Vergabe von Mitteln aus den beiden Fonds nach § 29 und § 30 und bei der Erstellung der diesbezüglichen Richtlinien wird ein Fachbeirat eingerichtet.
