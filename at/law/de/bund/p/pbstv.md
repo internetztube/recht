@@ -158,7 +158,7 @@ Die Weiterbildung gemäß Z 1 wird von der Bundeskammer der Architekten und Inge
 - 7. sie muß die Prüfvorschrift nach Anlage 5 erfüllen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40200983","since":"2018-05-20","amended_by":"BGBl. II Nr. 65/2018"} -->
+<!-- {"label":"§ 8","id":"NOR40245309","since":"2023-01-01","amended_by":"BGBl. II Nr. 258/2022"} -->
 
 **Ermächtigung zur Herstellung von Begutachtungsplaketten**
 § 8. (1) Die Ermächtigung zur Herstellung von Begutachtungsplaketten (§ 57a Abs. 7 KFG 1967) kann nur erteilt werden, wenn der Antragsteller die Gewerbeberechtigung zur Ausübung des Gewerbes der Schilderhersteller und des Gewerbes der Kunststoffverarbeiter besitzt. Bei juristischen Personen muß der gewerberechtliche Geschäftsführer diese Voraussetzungen erfüllen.
@@ -171,7 +171,7 @@ Die Weiterbildung gemäß Z 1 wird von der Bundeskammer der Architekten und Inge
 - 4.2 Organisation und Leitung von Produktionen, die hohen Sicherheitsanforderungen unterliegen,
 - 4.3 geordnete und kontrollierte Bestell- und Lieferorganisation.
 (3) Der Hersteller der Begutachtungsplakette hat in diese über Anordnung der bestellenden Behörde das Kennzeichen der mit der Begutachtungsplakette gemeinsam zu liefernden Kennzeichentafel in die Begutachtungsplakette einzuperforieren und der Kennzeichentafel beizupacken. Der Hersteller der Begutachtungsplakette hat den von ihm belieferten Behörden kostenlos eine Maschine zum Anbringen der Kennzeichenperforation beizustellen und diese kostenlos zu warten und betriebsfähig zu halten sowie für die Dauer dieser Arbeiten unentgeltlich eine Ersatzmaschine zur Verfügung zu stellen. Der Hersteller der Begutachtungsplakette hat weiters in angemessenem Zeitraum den ermächtigten Stellen kostenlos eine Software zur Erfassung der Daten des Begutachtungsformblattes zur Verfügung zu stellen und für erforderliche Anpassungen und Aktualisierungen dieser Software zu sorgen. Diese Software muss auch die erforderlichen Applikationen für die im Rahmen der Qualitätssicherung durchzuführenden Revisionen des Landeshauptmannes aufweisen. Diese Leistungen sind Bestandteil der Herstellungskosten.
-(4) Das Entgelt für den Hersteller wird mit 1,90 Euro pro Begutachtungsplakette festgesetzt. Werden ausschließlich rote Begutachtungsplaketten bestellt, so können bei einer Bestellmenge von bis zu 100 Stück auch angemessene Versandkosten verrechnet werden.
+(4) Das Entgelt für den Hersteller wird mit 2,30 Euro pro Begutachtungsplakette festgesetzt. Werden ausschließlich rote Begutachtungsplaketten bestellt, so können bei einer Bestellmenge von bis zu 100 Stück auch angemessene Versandkosten verrechnet werden.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40129684","since":"2011-06-30","amended_by":"BGBl. II Nr. 207/2011"} -->
