@@ -1844,6 +1844,7 @@ Die Pauschalbeträge erhöhen sich im selben Prozentsatz wie sich der Referenzbe
 | Sonstige Bedienstete gemäß § 132 Abs. 1 mit Ausnahme der Fachschwerpunktleiterinnen bzw. Fachschwerpunktleiter und Abteilungsleiterinnen bzw. Abteilungsleiter | 4,20 |
 Die Stundensätze erhöhen sich im selben Prozentsatz wie sich der Referenzbetrag gemäß § 4 Abs. 4 LBBG 2001 erhöht.
 (7) Bediensteten gemäß § 132 Abs. 1 gebührt, mit Ausnahme der Bediensteten der Berufsfamilie „Ärztinnen bzw. Ärzte“, die zwischen 22:00 und 6:00 Uhr durchgehend mindestens 6 Stunden Dienst versehen, eine Nachtdienstpauschale in der Höhe von 61,40 Euro (Wert 2022) für jeden derartigen Dienst. Das Pauschale erhöht sich im selben Prozentsatz wie sich der Referenzbetrag gemäß § 4 Abs. 4 LBBG 2001 erhöht.
+(8) Bediensteten, die einer Verlängerung der durchschnittlichen Wochenarbeitszeit im Rahmen des § 4 Abs. 4b und § 8 Abs. 1 letzter Satz KA-AZG, BGBl. I Nr. 8/1997 idF BGBl. I Nr. 15/2022 im jeweiligen Durchrechnungszeitraum fristgerecht zugestimmt haben und am Ende des definierten Durchrechnungszeitraums mehr als durchschnittlich 48 Stunden gearbeitet haben, gebührt ab der 49. bis zur 55. Stunde je Kalenderwoche in der festgelegten Wochenarbeitszeitbetrachtung ein Zuschlag in der Höhe von 44,- Euro pro Stunde.
 
 ## § 136
 <!-- {"label":"§ 136","id":"LBG40025119","since":"2022-01-01","amended_by":"LGBl. Nr. 80/2022"} -->
@@ -1855,6 +1856,29 @@ Die Stundensätze erhöhen sich im selben Prozentsatz wie sich der Referenzbetra
 - 2. körperliche Beanspruchung wie beispielsweise Hand- und Armarbeit im Sitzen, Stehen oder Gehen, Einsatz des ganzen Körpers.
 (2) Den mit einem Arbeitsplatz gemäß Abs. 1 betrauten Bediensteten gebührt zur Abgeltung der mit der Tätigkeit verbundenen besonderen Erschwernisse eine Erschwernisvergütung von monatlich 156,90 Euro (Wert 2022) auf Basis eines Vollzeitbeschäftigungsverhältnisses, die sich im selben Prozentsatz wie der Referenzbetrag gemäß § 4 Abs. 4 LBBG 2001 erhöht. Dieser Betrag ist im Hinblick auf § 79 im Gehalt der Gehaltsbänder der Berufsfamilien gemäß Abs. 1 enthalten.
 (3) Bei Vorliegen der Voraussetzungen des § 68 Abs. 5 des Einkommensteuergesetzes 1988 erfolgt die steuerliche Behandlung der Vergütung gemäß Abs. 2 dementsprechend.
+
+## § 136a
+<!-- {"label":"§ 136a","id":"LBG40025468","since":"2023-01-01","amended_by":"LGBl. Nr. 18/2023"} -->
+
+**§ 136a**
+**Marktzulage für Ärztinnen und Ärzte**
+(1) Im Gehaltsschema B2 gebührt den Bediensteten der Berufsfamilie „Ärztinnen bzw. Ärzte“ eine Marktzulage die durch das Gehaltsband der Modellfunktion und die Gehaltsstufe bestimmt wird.
+(2) Die Marktzulage beträgt monatlich
+| 1. | in den Gehaltsbändern B2/14 bis B2/16 in allen Gehaltsstufen | € 500 |
+| 2. | im Gehaltsband B2/17 in allen Gehaltsstufen |
+| a) | für die Modellfunktionen „Ausbildungsärztinnen und Ausbildungsärzte“ sowie „Ärztinnen und Ärzte in Ausbildung zu Fachärztinnen und Fachärzten“ | € 500 |
+| b) | für die Modellfunktionen „Allgemeinmedizinerinnen und Allgemeinmediziner“ | € 1.000 |
+| 3. | im Gehaltsband B2/18 in allen Gehaltsstufen | € 1.000 |
+| 4. | im Gehaltsband B2/19 in allen Gehaltsstufen | € 1.500 |
+| 5. | in Gehaltsbändern B2/20 bis B2/22 |
+| a) | in den Gehaltsstufen 1 bis 3 | € 1.500 |
+| b) | in den Gehaltsstufen 4 bis 7 | € 1.600 |
+| c) | ab der Gehaltsstufe 8 | € 2.200 |
+| 6. | im Gehaltsband B2/23 | € 2.500 |
+| 7. | in den Gehaltsbändern B2/24 bis B2/25 | € 3.000 |
+(3) Soweit in diesem Gesetz Ansprüche nach dem Monatsbezug zu bemessen sind, ist die Marktzulage nur für die Sonderzahlung (§ 80) und die Bezugsfortzahlung bei Dienstverhinderung (§ 88) zu berücksichtigen.
+(4) Bei der Ermittlung der Grundvergütung für die Bemessung einer Überstundenvergütung (§ 92), einer Sonn- und Feiertagsvergütung (§ 93) oder einer Treueprämie (§ 103) ist die Marktzulage nicht zu berücksichtigen.
+(5) Die Marktzulage gemäß Abs. 1 gebührt nur bei einem Beschäftigungsausmaß von mindestens 20 Wochenstunden. Abweichend davon gebührt die Marktzulage aliquot wenn ein Anspruch auf Teilzeitbeschäftigung nach dem Bgld. MVKG, auf Herabsetzung der regelmäßigen Wochenarbeitszeit zur Betreuung eines Kindes (§ 49), Pflegeteilzeit (§ 52) und Wiedereingliederungsteilzeit (§ 53) besteht.
 
 ## § 137
 <!-- {"label":"§ 137","id":"LBG40021884","since":"2020-01-01"} -->
