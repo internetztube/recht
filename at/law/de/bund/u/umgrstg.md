@@ -135,7 +135,7 @@ in der Zeit zwischen dem Umwandlungsstichtag und dem Tag des Umwandlungsbeschlus
 (5) Umwandlungsstichtag ist der Tag, zu dem die Schlußbilanz aufgestellt ist, die der Umwandlung zugrunde gelegt wird. Zum Umwandlungsstichtag ist weiters eine Umwandlungsbilanz aufzustellen, in der die nach Abs. 1 oder 2 steuerlich maßgebenden Buchwerte oder Werte und das sich daraus ergebende Umwandlungskapital unter Berücksichtigung nachträglicher Veränderungen im Sinne des Abs. 4 darzustellen sind.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40178803","since":"2015-12-29","amended_by":"BGBl. I Nr. 163/2015"} -->
+<!-- {"label":"§ 9","id":"NOR40241741","since":"2023-01-01","amended_by":"BGBl. I Nr. 10/2022"} -->
 
 **Rechtsnachfolger**
 § 9. (1) Für die Rechtsnachfolger gilt Folgendes:
@@ -144,7 +144,11 @@ in der Zeit zwischen dem Umwandlungsstichtag und dem Tag des Umwandlungsbeschlus
 - 3. Soweit das Besteuerungsrecht der Republik Österreich entsteht, gilt Folgendes:
   - – Das übernommene Vermögen ist mit dem gemeinen Wert anzusetzen.
   - – Wird Vermögen ganz oder teilweise übernommen, für das die Abgabenschuld bei einem Rechtsnachfolger oder bei einer konzernzugehörigen Körperschaft eines Rechtsnachfolgers nicht festgesetzt worden ist oder gemäß § 16 Abs. 1a nicht entstanden ist, sind die fortgeschriebenen Buchwerte oder die ursprünglichen Anschaffungskosten, höchstens aber die gemeinen Werte anzusetzen. Die spätere Veräußerung oder das sonstige Ausscheiden gilt nicht als rückwirkendes Ereignis im Sinn des § 295a der Bundesabgabenordnung. Weist die übernehmende Körperschaft nach, dass Wertsteigerungen im übrigen EU/EWR-Raum eingetreten sind, sind diese vom Veräußerungserlös abzuziehen.
-  - – Soweit das Besteuerungsrecht der Republik Österreich hinsichtlich der Anteile an der durch eine errichtende Umwandlung entstandenen Personengesellschaft entsteht, ist der Unterschiedsbetrag zwischen dem Buchwert und dem gemeinen Wert der Anteile am Umwandlungsstichtag bei einer späteren Realisierung der Anteile bei natürlichen Personen als Rechtsnachfolger mit einem besonderen Steuersatz von 25% zu besteuern. Dies gilt sinngemäß für verschmelzende Umwandlungen auf natürliche Personen als Rechtsnachfolger.
+  - – Soweit das Besteuerungsrecht der Republik Österreich hinsichtlich der Anteile an der durch eine errichtende Umwandlung entstandenen Personengesellschaft entsteht, ist der Unterschiedsbetrag zwischen dem Buchwert und dem gemeinen Wert der Anteile am Umwandlungsstichtag bei einer späteren Realisierung der Anteile bei natürlichen Personen als Rechtsnachfolger mit einem besonderen Steuersatz von
+    - – 25% für vor dem 1. Jänner 2023 gelegene Umgründungsstichtage;
+    - – 24% für zwischen dem 31. Dezember 2022 und dem 1. Jänner 2024 gelegene Umgründungsstichtage;
+    - – 23% für nach dem 31. Dezember 2023 gelegene Umgründungsstichtage
+zu besteuern. Dies gilt sinngemäß für verschmelzende Umwandlungen auf natürliche Personen als Rechtsnachfolger.
 (2) Auf Buchgewinne und Buchverluste ist § 3 Abs. 2 und 3 anzuwenden. Dies gilt sinngemäß auch für Umwandlungsgewinne und Umwandlungsverluste in Bezug auf die Anschaffungskosten von außerbetrieblich gehaltenen Anteilen an der übertragenen Körperschaft.
 (3) Auf einen durch die Umwandlung bewirkten Wechsel der Gewinnermittlungsart ist § 4 Abs. 10 des Einkommensteuergesetzes 1988 anzuwenden. Diese Bestimmung gilt auch für den Fall des durch die Umwandlung bewirkten Ausscheidens von Wirtschaftsgütern aus dem Betriebsvermögen und für Gewinnerhöhungen, die sich aus der Änderung der Besteuerungsgrundsätze ergeben. Ein sich daraus insgesamt ergebender Gewinn ist in dem dem Umwandlungsstichtag folgenden Wirtschaftsjahr zu berücksichtigen; auf Antrag der Rechtsnachfolger ist der Gewinn einschließlich eines steuerwirksamen Buchgewinnes im Sinne des Abs. 2 in den dem Umwandlungsstichtag folgenden drei Wirtschaftsjahren gleichmäßig verteilt zu berücksichtigen.
 (4) Für internationale Schachtelbeteiligungen im Sinne des § 10 Abs. 2 des Körperschaftsteuergesetzes 1988 gilt folgendes:
