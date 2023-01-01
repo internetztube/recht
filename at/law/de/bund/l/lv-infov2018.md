@@ -13,14 +13,15 @@ language_status: "official"
 # Lebensversicherung Informationspflichtenverordnung 2018
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40207649","since":"2018-10-01"} -->
+<!-- {"label":"§ 1","id":"NOR40249237","since":"2023-01-01","amended_by":"BGBl. II Nr. 471/2022"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
 § 1. (1) Diese Verordnung legt Mindestinhalte der Informationen fest, die Versicherungsunternehmen gemäß § 135c Abs. 1 bis 3 und § 135d Abs. 1 des Versicherungsaufsichtsgesetzes 2016 (VAG 2016), BGBl. I Nr. 34/2015, an Versicherungsnehmer zu richten haben.
 (2) Für die Zwecke dieser Verordnung sind
 - 1. kapitalbildende Lebensversicherungen: Lebensversicherungen, die zumindest teilweise eine Leistung im Erlebensfall vorsehen;
-- 2. Risikolebensversicherungen: Lebensversicherungen gemäß § 5 Z 63 lit. b VAG 2016.
+- 2. Risikolebensversicherungen: Lebensversicherungen gemäß § 5 Z 63 lit. b VAG 2016;
+- 3. PEPP: Paneuropäische Private Pensionsprodukte gemäß Art. 2 Nr. 2 der Verordnung (EU) 2019/1238 über ein Paneuropäisches Privates Pensionsprodukt (PEPP), ABl. Nr. L 198 vom 25.07.2019 S. 1.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40207650","since":"2018-10-01"} -->
@@ -139,7 +140,7 @@ zu informieren.
 § 12. Im Fall der Änderung der Veranlagungsstrategie ist der Versicherungsnehmer gemäß § 135d Abs. 1 Z 2 VAG 2016 darüber zu informieren.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40207661","since":"2018-10-01"} -->
+<!-- {"label":"§ 13","id":"NOR40249238","since":"2023-01-01","amended_by":"BGBl. II Nr. 471/2022"} -->
 
 **5. Abschnitt**
 **Besondere Informationspflichten für die fonds- und indexgebundene Lebensversicherung**
@@ -152,7 +153,7 @@ zu informieren.
 1. den Emittenten der Kapitalanlage, dessen Kreditrisiko und den Indexanbieter sowie
 2. Name, Sitz und Homepage des Emittenten und Indexanbieters
 zu informieren.
-(3) Sofern vorhanden, ist die bisherige Wertentwicklung des Kapitalanlagefonds in der fondsgebundenen Lebensversicherung oder des Referenzwerts in der indexgebundenen Lebensversicherung grafisch zumindest über einen Zeitraum von fünf Jahren darzustellen. Hierbei hat ein deutlicher Hinweis auf die Unverbindlichkeit zu erfolgen und darauf, dass die Wertenwicklung der Vergangenheit keine verlässlichen Rückschlüsse auf die zukünftige Entwicklung zulässt.
+(Anm.: Abs. 3 aufgehoben durch Z 2, BGBl. II Nr. 471/2022)
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40219362","since":"2020-08-01","amended_by":"BGBl. II Nr. 353/2019"} -->
@@ -263,8 +264,25 @@ zu informieren.
 (2) Sämtliche Bildzeichen werden im Einklang mit dem in Anlage 3 beschriebenen Standardformat abgebildet.
 (3) Wird das Informationsblatt zu Lebensversicherungsprodukten in Schwarz und Weiß ausgedruckt oder fotokopiert, können die in den Absätzen 1 und 2 genannten Bildzeichen auch in Schwarz und Weiß dargestellt werden.
 
+## § 25a
+<!-- {"label":"§ 25a","id":"NOR40249240","since":"2023-01-01","amended_by":"BGBl. II Nr. 471/2022"} -->
+
+**8. Abschnitt**
+**Besondere Informationspflichten für PEPP**
+**Ausnahmen von Informationspflichten**
+§ 25a. Bei Lebensversicherungen, bei denen es sich um PEPP handelt,
+- 1. kann den Informationspflichten gemäß § 2 Abs. 1 Z 1, 3, 4 und 5 und Abs. 3 nachgekommen werden, indem die Informationen gemäß Kapitel IV Abschnitt II der Verordnung (EU) 2019/1238 unter Berücksichtigung der Vorgaben der Delegierten Verordnung (EU) 2021/473 zur Ergänzung der Verordnung (EU) 2019/1238 durch technische Regulierungsstandards zur Präzisierung der Anforderungen an die Informationsblätter, die für die Kostenobergrenze zu berücksichtigenden Kosten und Gebühren und die Risikominderungstechniken für das Paneuropäische Private Pensionsprodukt (PEPP), ABl. Nr. L 99 vom 22.03.2021 S. 1, erteilt werden;
+- 2. kann den Informationspflichten gemäß § 2 Abs. 5 nachgekommen werden, indem die Informationen gemäß Art. 5 der Delegierten Verordnung (EU) 2021/473 unter Berücksichtigung von § 2 Abs. 5 Z 3 und 4 erteilt werden;
+- 3. kann den Informationspflichten gemäß den §§ 5, 10, 12 und 15 nachgekommen werden, indem die Informationen gemäß Kapitel IV Abschnitt IV der Verordnung (EU) 2019/1238 unter Berücksichtigung der Vorgaben der Delegierten Verordnung (EU) 2021/473 erteilt werden.
+
+## § 25b
+<!-- {"label":"§ 25b","id":"NOR40249241","since":"2023-01-01","amended_by":"BGBl. II Nr. 471/2022"} -->
+
+**Modellrechnung**
+§ 25b. Der Modellrechnung gemäß § 3 Abs. 1 in Verbindung mit den §§ 8 und 14 sowie der Anlage 2 sind bei Lebensversicherungen, bei denen es sich um PEPP handelt, die Wertentwicklungsszenarien gemäß Art. 4 Abs. 3 der Delegierten Verordnung (EU) 2021/473 zugrunde zu legen. Anstelle der jeweiligen Gesamtverzinsung und der angenommenen Wertentwicklung in Prozent gemäß § 3 Abs. 2 sind bei Lebensversicherungen, bei denen es sich um PEPP handelt, die Wertentwicklungsszenarien gemäß Art. 4 Abs. 3 der Delegierten Verordnung (EU) 2021/473 anzugeben.
+
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40249239","since":"2022-12-22","amended_by":"BGBl. II Nr. 471/2022"} -->
+<!-- {"label":"§ 26","id":"NOR40249242","since":"2023-01-01","amended_by":"BGBl. II Nr. 471/2022"} -->
 
 **8. Abschnitt**
 **Schlussbestimmungen**
