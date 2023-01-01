@@ -51,7 +51,7 @@ language_status: "official"
 (2) Die administrative Unterstützung der KommAustria in Angelegenheiten dieses Bundesgesetzes obliegt der RTR-GmbH unter der Verantwortung des Geschäftsführers für den Fachbereich Rundfunk.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40229960","since":"2021-01-08","amended_by":"BGBl. I Nr. 10/2021"} -->
+<!-- {"label":"§ 4","id":"NOR40229962","since":"2023-01-01","amended_by":"BGBl. I Nr. 10/2021"} -->
 
 **Presseförderungskommission**
 § 4. (1) Zur Beratung der KommAustria in Fragen, die dieses Bundesgesetz betreffen, wird die Presseförderungskommission eingerichtet.
@@ -66,7 +66,7 @@ für die Dauer von zwei Jahren zu bestellen. Die Wiederbestellung ist möglich. 
 - 2. Diese sechs Mitglieder haben sich binnen zweier Wochen nach Konstituierung auf einen nicht aus ihrem Kreis stammenden Vorsitzenden zu einigen, widrigenfalls ist diese Person vom Präsidentenrat des Österreichischen Rechtsanwaltskammertages binnen weiterer zwei Wochen zu bestimmen. Bis zur Wahl bzw. Bestimmung wird der Vorsitz durch eines der vom Bundeskanzler bestellten Mitglieder geführt. Die Funktionsperiode des Vorsitzenden beträgt zwei Jahre. Scheidet der Vorsitzende vorzeitig aus, hat für den Rest der Funktionsperiode eine Neuwahl stattzufinden. Wiederwahl ist möglich.
 - 3. Der Vorsitzende und die anderen Presseförderungskommissionsmitglieder dürfen in keinem Arbeits- oder Gesellschaftsverhältnis zu einer Tages- oder Wochenzeitung oder zu einem sonstigen Ansuchenden um Presseförderung stehen.
 - 4. Die Presseförderungskommission ist beschlussfähig, wenn mindestens die Hälfte der Mitglieder und der Vorsitzende anwesend sind. Sie fasst ihre Beschlüsse, soweit in diesem Bundesgesetz nicht anderes bestimmt ist, mit einfacher Mehrheit der abgegebenen Stimmen. Der Vorsitzende ist stimmberechtigt.
-- 4a. Im Fall außergewöhnlicher Verhältnisse ist eine Beschlussfassung im Umlaufweg oder in einer Videokonferenz zulässig.
+(Anm.: Z 4a mit Ablauf des 31.12.2022 außer Kraft getreten)
 - 5. Die Presseförderungskommission hat sich eine Geschäftsordnung zu geben, deren Zustandekommen einer Mehrheit von mindestens zwei Dritteln der abgegebenen Stimmen bedarf.
 - 6. Die Presseförderungskommission kann zu ihren Beratungen Auskunftspersonen beiziehen.
 (4) Der Presseförderungskommission obliegt es,
