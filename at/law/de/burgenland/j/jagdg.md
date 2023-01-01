@@ -45,7 +45,7 @@ Dieses Gesetz hat zum Ziel,
 (6) Personen, die nur auf Grund und im Rahmen einer Jagderlaubnis oder auf Grund eines Abschussauftrages (Abschussbeauftragte) jagen, sind nicht jagdausübungsberechtigt im Sinne dieses Gesetzes.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40023386","since":"2021-02-27","amended_by":"LGBl. Nr. 8/2021"} -->
+<!-- {"label":"§ 3","id":"LBG40023465","since":"2023-01-01","amended_by":"LGBl. Nr. 31/2022"} -->
 
 **§ 3**
 **Begriffsbestimmungen**
@@ -1084,28 +1084,28 @@ beauftragen. Die Beauftragung hat auch die Verpflichtung zur Führung von Aufzei
 (3) Kümmerndes, offensichtlich krankes oder sichtbar verletztes Wild darf unbeschadet der Bestimmungen des Tierseuchengesetzes - TSG, RGBl. Nr. 177/1909, in der Fassung des Gesetzes BGBl. I Nr. 163/2015 über den genehmigten Abschussplan selbst während der Schonzeit erlegt werden, wenn dies zur Gesunderhaltung des Bestandes oder zur Behebung von Qualen des Wildes unerlässlich ist. Die Erlegung ist unverzüglich nach dem Abschuss unter Darlegung der hiefür maßgebenden Gründe der Bezirksverwaltungsbehörde bekannt zu geben und ihr oder ihm auf Verlangen vorzulegen. Für verletzte Stücke ist ein tierärztliches Gutachten über die Art und Ursache der Verletzung der Anzeige anzuschließen.
 
 ## § 85
-<!-- {"label":"§ 85","id":"LBG40022467","since":"2020-04-23","amended_by":"LGBl. Nr. 27/2020"} -->
+<!-- {"label":"§ 85","id":"LBG40023400","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
 **§ 85**
 **Abschussliste**
 (1) Die oder der Jagdausübungsberechtigte ist verpflichtet, das während des Jagdjahres in ihrem oder seinem Jagdgebiet erlegte, verendete, verendet aufgefundene oder gefallene Wild aller Art in einer für jedes Jagdgebiet gesondert geführten Abschussliste unverzüglich zu verzeichnen. Angeschossenes Wild, das in einem fremden Jagdgebiet zur Strecke gekommen ist, ist in der Abschussliste für jenes Jagdgebiet zu verzeichnen, dessen Jagdausübungsberechtigten das Wildstück, bei Trophäenträgern die Trophäe, zufällt. Bei jedem abschussplanpflichtigen Wildstück ist ferner der Tag der Erlegung, das Gewicht, - davon ausgenommen sind das Auer- und Trappwild - bei Trophäenträgern die Altersklasse, Name und Anschrift der Erlegerin oder des Erlegers sowie Art der Verwertung bzw. die Unverwertbarkeit des Wildstückes zu vermerken. Die Landesregierung hat durch Verordnung die Art und den näheren Inhalt der zu führenden Abschusslisten festzulegen.
 (2) Zur Führung der Abschussliste ist ausschließlich die durch Verordnung festgelegte Form zu verwenden und vollständig auszufüllen.
-(3) Die Abschussliste ist während des Jagdjahres von der Jagdleiterin oder dem Jagdleiter in der von der Landesregierung bereit gestellten Form gemäß § 158 Abs. 4 zu führen. Die Eintragungen gemäß Abs. 1 sind unverzüglich vorzunehmen, können aber binnen 14 Tagen noch von der Jagdleiterin oder dem Jagdleiter verändert werden, nach Ablauf dieser 14 Tage nur mehr von der Bezirksverwaltungsbehörde auf Grund einer Mitteilung der Jagdleiterin oder des Jagdleiters. Danach können Änderungen nur mehr von Amts wegen durch die Bezirksverwaltungsbehörde erfolgen. Die Bezirksverwaltungsbehörde ist berechtigt, durch ihre Amtsorgane jederzeit in die Abschussliste Einsicht zu nehmen. Zur Einsichtnahme in die Abschussliste während des jeweilig laufenden Jagdjahres sind ferner die Bezirksjägermeisterin oder der Bezirksjägermeister, die Hegeringleiterin oder der Hegeringleiter und die Vertrauenspersonen in ihrem jeweiligen Zuständigkeitsbereich berechtigt.
+(3) Die Abschussliste ist während des Jagdjahres von der Jagdleiterin oder dem Jagdleiter in der von der Landesregierung bereit gestellten Form gemäß § 158 Abs. 4 zu führen. Die Eintragungen gemäß Abs. 1 sind unverzüglich vorzunehmen, können aber binnen 14 Tagen noch von der Jagdleiterin oder dem Jagdleiter verändert werden, nach Ablauf dieser 14 Tage nur mehr von der Bezirksverwaltungsbehörde auf Grund einer Mitteilung der Jagdleiterin oder des Jagdleiters. Danach können Änderungen nur mehr von Amts wegen durch die Bezirksverwaltungsbehörde erfolgen. Die Bezirksverwaltungsbehörde ist berechtigt, durch ihre Amtsorgane jederzeit in die Abschussliste Einsicht zu nehmen. Zur Einsichtnahme in die Abschussliste während des jeweilig laufenden Jagdjahres sind ferner die Hegeringleiterin oder der Hegeringleiter und die Vertrauenspersonen in ihrem jeweiligen Zuständigkeitsbereich berechtigt.
 (4) Die Abschussliste ist mit Ablauf des Jagdjahres abzuschließen und bis spätestens 1. Februar jeden Jahres der Bezirksverwaltungsbehörde im Wege der Datenbank gemäß § 158 Abs. 4 zu übermitteln.
 (5) Für umfriedete Eigenjagdgebiete gilt ausschließlich die Bestimmung des § 10 Abs. 4.
 
 ## § 86
-<!-- {"label":"§ 86","id":"LBG40018974","since":"2017-05-01"} -->
+<!-- {"label":"§ 86","id":"LBG40023401","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
 **§ 86**
-**Hegeschau**
-(1) Die Bezirksverwaltungsbehörde hat zur Besprechung der jagdwirtschaftlichen Situation und zur Überprüfung der getätigten Abschüsse von Amts wegen oder auf Antrag des Burgenländischen Landesjagdverbandes durch Verordnung die Durchführung einer öffentlichen Hegeschau und die kommissionelle Bewertung anzuordnen. Die Hegeschau ist vom Burgenländischen Landesjagdverband zu veranstalten und kann den ganzen Verwaltungsbezirk oder auch nur Teile davon umfassen. Zur Hegeschau sind die Pächterinnen und Pächter in geeigneter Form einzuladen.
-(2) Vor der Hegeschau sind die erlegten trophäentragenden Stücke des Schalenwildes, ausgenommen Schwarzwild, zu bewerten.
-(3) Beim Rehwild erfolgt die Bewertung durch die Hegeringleiterin oder den Hegeringleiter, die oder der die Bewertung auch zu organisieren hat, und durch zwei von der Hegeringleiterin oder vom Hegeringleiter beauftragte Personen. Dabei sind von der Erlegerin oder vom Erleger die Trophäen der Rehböcke der Klasse I mit dem linken Unterkieferast und der Rehböcke der Klasse II zur Bewertung samt Trophäenanhänger vorzulegen. Zur Hegeschau sind nur die Trophäen der Klasse I vorzulegen, wobei das Bewertungsergebnis und der Name der Erlegerin oder des Erlegers nicht aufscheinen müssen.
-(4) Bei Rot-, Dam- und Muffelwild erfolgt die bezirksweise Bewertung durch eine Kommission, bestehend aus der jeweiligen Bezirksjägermeisterin oder dem jeweiligen Bezirksjägermeister oder dessen Stellvertretung und durch eine von ihnen namhaft gemachte Person sowie durch eine jagdfachliche Amtssachverständige oder einen jagdfachlichen Amtssachverständigen bzw. deren oder dessen Stellvertretung. Die Bestellung der oder des Amtssachverständigen bzw. deren oder dessen Stellvertretung erfolgt durch das für das Jagdwesen zuständige Mitglied der Burgenländischen Landesregierung für die Dauer von jeweils einem Jahr. Die Mitglieder der Kommission haben ihre Befähigung zur Altersbeurteilung an Hand der Trophäe und den dazugehörenden Unterkiefern durch die Teilnahme an einem Kurs beim Burgenländischen Landesjagdverband oder einer gleichwertigen Einrichtung nachzuweisen. Für die Bewertung sind beim Rot- und Damwild neben den Trophäen auch die linken Unterkiefer der erlegten Hirsche von der Erlegerin oder dem Erleger vorzulegen. Die Rothirschtrophäen sind zusätzlich mit dem Oberkiefer samt Trophäenanhänger von der Erlegerin oder dem Erleger vorzulegen. Die bewerteten Trophäen können zur Hegeschau mit dem linken Unterkieferast ohne Namen der Erlegerin oder des Erlegers vorgelegt werden. Die Bewertung ist von der jeweiligen Bezirksjägermeisterin oder vom jeweiligen Bezirksjägermeister zu organisieren.
-(5) Die zu bewertenden Trophäen sind, soweit gemäß Abs. 4 vorgesehen, mit dem linken Unterkieferast während des laufenden und des folgenden Jagdjahres, längstens jedoch bis zur Beurteilung der Trophäe oder bis zum Abschluss eines etwaig anhängigen Verfahrens, von der oder dem Jagdausübungsberechtigten aufzubewahren und auf Verlangen der Behörde vorzulegen.
-(6) Bis spätestens 1. März des dem Jagdjahr folgenden Jahres ist zur Beurteilung der Erfüllung der verfügten bzw. bewilligten Abschüsse der Trophäenträger des Schalenwildes, ausgenommen jener des Rehwildes, durch die Behörde der Termin für Ab- und Rückgabe mit Angabe des Vorlageortes für die Trophäen den Jagdausübungsberechtigten vorzuschreiben. Die Beurteilung der Rehwildabschüsse über die Vorlage der Rehwildtrophäen des abgelaufenen Jahres, ist durch die Hegeringleiterin oder den Hegeringleiter innerhalb des gleichen Zeitraumes im Rahmen einer Hegeringsitzung zu organisieren.
-(7) Bei der Hegeschau ist der Gesamtabschuss nach Geschlechtergruppen und Altersklassen sowohl in den einzelnen Jagdgebieten als auch innerhalb des gesamten Bereiches nach biologischen und jagdwirtschaftlichen Gesichtspunkten durch den Burgenländischen Landesjagdverband zu beurteilen und ist insbesondere auch die Wildschadensituation zu besprechen. Die vorgelegten Trophäen sind dauerhaft zu kennzeichnen. Die Landesregierung hat mit Verordnung die Kriterien der Bewertung sowie ein Muster für die Trophäenanhänger betreffend die Zuordnung der Erlegerin oder des Erlegers zur Trophäe festzulegen.
+**Trophäenbewertung**
+(1) Die Bezirksverwaltungsbehörde hat zur Überprüfung und Bewertung der getätigten Abschüsse von Amts wegen oder auf Antrag der Hegeringleiterin oder des Hegeringleiters, der Jagdleiterin oder des Jagdleiters, der oder des Eigenjagdberechtigten oder der Jagdverwalterin oder des Jagdverwalters die Durchführung der Bewertung von Trophäen zu veranlassen.
+(2) Beim Rehwild erfolgt die Bewertung durch die Hegeringleiterin oder den Hegeringleiter und durch die Bezirksverwaltungsbehörde. Dabei sind von der Erlegerin oder dem Erleger die Trophäen der Rehböcke der Klasse I mit dem linken Unterkieferast und die Trophäen der Rehböcke der Klasse II zur Bewertung samt Trophäenanhänger vorzulegen. Die Bewertung ist durch die Bezirksverwaltungsbehörde zu organisieren.
+(3) Bei männlichem adultem Rot-, Dam- und Muffelwild erfolgt die Bewertung durch eine Kommission bestehend aus der jeweils zuständigen Hegeringleiterin oder dem jeweils zuständigen Hegeringleiter, der Bezirksjägermeisterin oder dem Bezirksjägermeister und einer Bezirksjägermeisterin oder einem Bezirksjägermeister eines anderen Bezirkes. Für die Bewertung sind beim Muffelwild die Trophäen, bei Rot- und Damwild neben den Trophäen auch der linke Unterkiefer der erlegten Hirsche von der Erlegerin oder dem Erleger vorzulegen. Die Rothirschtrophäen sind zusätzlich mit dem Oberkiefer samt Trophäenanhänger von der Erlegerin oder dem Erleger vorzulegen. Ist die Erlegerin oder der Erleger oder die oder der Jagdausübungsberechtigte mit dem Ergebnis der Bewertung durch die Bewertungskommission nicht einverstanden, ist von der Bezirksverwaltungsbehörde, in dem das Jagdgebiet liegt, auf Basis des Bewertungsergebnisses mit Bescheid zu entscheiden.
+(4) Die zu bewertenden Trophäen sind, soweit gemäß Abs. 3 vorgesehen, gemeinsam mit dem linken Unterkiefer während des laufenden und des folgenden Jagdjahres, längstens jedoch bis zur Beurteilung der Trophäe oder bis zum Abschluss eines etwaig anhängigen Verfahrens, von der oder dem Jagdausübungsberechtigten aufzubewahren und auf Verlangen der Behörde vorzulegen.
+(5) Der Bewertungstermin ist von der Bezirksverwaltungsbehörde, in der das Jagdgebiet liegt, im Einvernehmen mit der Hegeringleiterin oder dem Hegeringleiter festzulegen. Die Bewertung kann während des Jagdjahres erfolgen oder nach Abschluss des Jagdjahres spätestens bis zum 1. März des dem Jagdjahr folgenden Jahres. Nach Möglichkeit ist über die Vorgangsweise im Bescheid gemäß § 82 darüber abzusprechen. Die Vorlage hat an dem von der Behörde nach Rücksprache mit der Hegeringleiterin oder dem Hegeringleiter festgesetzten Ort zu erfolgen. Die vorgelegten Trophäen sind dauerhaft zu kennzeichnen.
+(6) Die Landesregierung hat mit Verordnung die Kriterien der Bewertung sowie ein Muster für die Trophäenanhänger betreffend Zuordnung der Erlegerin oder des Erlegers zur Trophäe festzulegen.
+(7) Die Bezirksverwaltungsbehörde hat jährlich mit den Jagdleiterinnen und Jagdleitern, der Eigenjagdberechtigten oder dem Eigenjagdberechtigten, der Jagdverwalterin oder dem Jagdverwalter sowie den Hegeringleiterinnen und Hegeringleitern eine Aussprache zur jagdwirtschaftlichen Situation und betreffend die Wildschadensituation durchzuführen. Diese Aussprache kann auch in den einzelnen Hegeringen durchgeführt werden. Dabei sind auch die Vertreterinnen und Vertreter der Burgenländischen Landwirtschaftskammer einzuladen.
 (8) Die Bestimmungen des Abs. 1 bis 7 gelten nicht für umfriedete Eigenjagdgebiete und Wildgehege.
 
 ## § 87
@@ -1179,7 +1179,7 @@ Wenn die oder der Jagdausübungsberechtigte und die von ihr oder ihm im Jagdbetr
 (3) Die Landesregierung hat durch Verordnung die Gebrauchshundegruppe mit den jeweiligen Prüfungsvoraussetzungen festzulegen.
 
 ## § 93
-<!-- {"label":"§ 93","id":"LBG40018981","since":"2017-05-01"} -->
+<!-- {"label":"§ 93","id":"LBG40023404","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
 **§ 93**
 **Fangen von Wild**
@@ -1187,11 +1187,11 @@ Wenn die oder der Jagdausübungsberechtigte und die von ihr oder ihm im Jagdbetr
 (2) Im Jagdbetrieb dürfen unbeschadet des Abs. 3 nur solche Vorrichtungen verwendet werden, die sich in einwandfreiem Zustand befinden und die durch die Einrichtung die Gewähr dafür bieten, dass das Tier unversehrt gefangen wird (Lebendfangfallen).
 (3) Die Bezirksverwaltungsbehörde darf zum Fangen von Haarraubwild für die Zeit von November bis einschließlich Februar für einen örtlich begrenzten Bereich die Verwendung von sofort tötenden Fallen (Prügelfallen, Scherenfallen, Abzugeisen) höchstens für die Dauer der Jagdperiode bewilligen, wenn öffentliche Interessen an der Aufstellung solcher Fallen, insbesondere die Bekämpfung von Tierseuchen oder die übermäßige Vermehrung einer Tierart, andere öffentliche Interessen, insbesondere solche des Tier- und Artenschutzes, überwiegen.
 (4) Eine Bewilligung für Abzugeisen gemäß Abs. 3 darf nur unter den Voraussetzungen erteilt werden, dass
-- 1. die Fallen von befähigten Personen aufgestellt werden; die Befähigung ist durch eine Bestätigung des Burgenländischen Landesjagdverbandes über den erfolgreichen Abschluss eines Kurses für Fallenstellerinnen und Fallensteller nachzuweisen;
-- 2. die Fallen mit einer Prüfnummer des Burgenländischen Landesjagdverbandes versehen werden;
+- 1. die Fallen von befähigten Personen aufgestellt werden; die Befähigung ist durch eine Bestätigung über den erfolgreichen Abschluss eines Kurses für Fallenstellerinnen und Fallensteller nachzuweisen, wobei der Kurs den Kriterien des in der mit Verordnung der Landesregierung festgelegten Lehrinhaltes entsprechen muss;
+- 2. die Fallen von der zuständigen Bezirksverwaltungsbehörde registriert sind;
 - 3. gewährleistet ist, dass die Fallen täglich kontrolliert werden.
-(5) Jedes Abzugeisen ist vor dem erstmaligen Aufstellen in der jeweiligen Jagdperiode dem vom Burgenländischen Landesjagdverband namhaft gemachten Organ vorzuweisen, der es auf seine Eignung zu überprüfen hat. Der Burgenländische Landesjagdverband hat geeignete Abzugeisen mit einer Prüfnummer zu versehen. Diese Prüfnummer sowie Name und Anschrift der zur Aufstellung berechtigten Person sind unverzüglich der Bezirksverwaltungsbehörde bekannt zu geben, in deren örtlichen Wirkungsbereich die Falle aufgestellt werden soll.
-(6) Die Landesregierung hat mit Verordnung Bestimmungen über die Dauer, die Lehrinhalte und die Prüfung der vom Burgenländischen Landesjagdverband abzuhaltenden Kurse für Fallenstellerinnen und Fallensteller sowie über die Art und die Prüfung der Fallen und ihre Kennzeichnung mit Prüfnummern zu erlassen.
+(5) Jedes Abzugeisen ist vor dem erstmaligen Aufstellen in der jeweiligen Jagdperiode von der Jagdleiterin oder dem Jagdleiter der Bezirksverwaltungsbehörde vorzuweisen, die es auf seine Eignung zu überprüfen hat und mit einer Registernummer zu versehen hat. Diese Registernummer ist in ein Verzeichnis gemeinsam mit dem Jagdrevier und dem Namen und der Anschrift der Fallenstellerin oder des Fallenstellers aufzunehmen.
+(6) Die Landesregierung hat mit Verordnung Bestimmungen über die Dauer und Lehrinhalte von Fallenstellerkursen sowie über die Art und die Prüfung der von der Bezirksverwaltungsbehörde durchzuführenden Prüfung und über die Fallen und ihre Kennzeichnung mit Prüfnummern zu erlassen.
 
 ## § 94
 <!-- {"label":"§ 94","id":"LBG40022468","since":"2020-04-23","amended_by":"LGBl. Nr. 27/2020"} -->
@@ -1399,13 +1399,13 @@ Schäden, welche an Grund und Boden, an land- und forstwirtschaftlichen Kulturen
 (5) In allen Fällen ist bei der Feststellung der Höhe des Schadens auch eine allfällige Minderung der künftigen Ertragsfähigkeit zu berücksichtigen.
 
 ## § 111
-<!-- {"label":"§ 111","id":"LBG40018999","since":"2017-05-01"} -->
+<!-- {"label":"§ 111","id":"LBG40023410","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
 **3. Abschnitt**
 **Verfahren**
 **§ 111**
 **Schlichtungsorgane**
-(1) Die Landesregierung hat nach Anhörung der Burgenländischen Landwirtschaftskammer und des Burgenländischen Landesjagdverbandes für die Dauer der Jagdperiode die erforderliche Anzahl von fachlich geeigneten Schlichtungsorganen für die Feststellung von Schäden in der Landwirtschaft und im Wald zu bestellen und auf die gewissenhafte Erfüllung ihrer Aufgaben anzugeloben. Erforderlichenfalls sind für verschiedene landwirtschaftliche Betriebszweige Schlichtungsorgane zu bestellen. Besteht über die Beauftragung einer Person als Schlichter in einem konkreten Schadensfall kein Einvernehmen zwischen der geschädigten Person und der oder dem Jagdausübungsberechtigten, so entscheiden der Burgenländische Landesjagdverband und die Burgenländische Landwirtschaftskammer einvernehmlich über die Beauftragung.
+(1) Die Landesregierung hat auf Vorschlag der Burgenländischen Landwirtschaftskammer für die Dauer der Jagdperiode die erforderliche Anzahl von fachlich geeigneten Schlichtungsorganen für die Feststellung von Schäden in der Landwirtschaft und im Wald zu bestellen und auf eine gewissenhafte Erfüllung ihrer Aufgaben anzugeloben. Besteht über die Beauftragung einer Person als Schlichterin oder Schlichter in einem konkreten Fall kein Einvernehmen zwischen der geschädigten Person und der oder dem Jagdausübungsberechtigten, entscheidet die Bezirksverwaltungsbehörde über die Beauftragung.
 (2) Namen und Anschriften der Schlichtungsorgane sind getrennt nach Betriebszweigen den Gemeinden bekannt zu geben.
 
 ## § 112
@@ -1448,48 +1448,26 @@ Schäden, welche an Grund und Boden, an land- und forstwirtschaftlichen Kulturen
 (2) Das Schlichtungsorgan hat Anspruch auf Ersatz der notwendigen Reisekosten sowie auf eine Aufwandsentschädigung. Die Höhe der Aufwandsentschädigung wird von der Landesregierung mit Verordnung bestimmt.
 
 ## § 116
-<!-- {"label":"§ 116","id":"LBG40019004","since":"2017-05-01"} -->
+<!-- {"label":"§ 116","id":"LBG40023424","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
 **XI. Hauptstück**
 **Interessenvertretung der Burgenländischen Jägerinnen und Jäger - Burgenländischer Landesjagdverband**
 **1. Abschnitt**
 **Burgenländischer Landesjagdverband und Organe**
-**§ 116**
-**Burgenländischer Landesjagdverband**
-(1) Zur Vertretung der Interessen der im Burgenland die Jagd ausübenden Personen, zur Förderung der Jagd und der Jagdwirtschaft, zur Pflege des Weidwerkes, zur Erhaltung und Förderung der bodenständigen jagdlichen Sitten und Gebräuche wird der Burgenländische Landesjagdverband am Sitze der Landesregierung errichtet.
-(2) Der Burgenländische Landesjagdverband ist eine Körperschaft des öffentlichen Rechtes. Der Wirkungsbereich des Burgenländischen Landesjagdverbandes erstreckt sich auf das gesamte Landesgebiet, das in Jagdbezirke gegliedert ist. Die Jagdbezirke entsprechen den politischen Bezirken, wobei jedoch der politische Bezirk Eisenstadt-Umgebung und die Freistädte Eisenstadt und Rust zu einem Jagdbezirk (Jagdbezirk Eisenstadt) zusammengefasst sind.
-(3) Im Burgenländischen Landesjagdverband werden alle Inhaberinnen und Inhaber einer nach diesem Gesetz ausgestellten Jagdkarte zusammengefasst. Die Mitgliedschaft beginnt mit der Ausfertigung der Jagdkarte. Die Mitgliedschaft erlischt drei Monate nach Ablauf der Gültigkeit der Jagdkarte, durch Entzug der Jagdkarte (§ 65) oder durch Tod.
-(4) Der Burgenländische Landesjagdverband ist berechtigt, Personen, die seine Bestrebungen unterstützen und sich Verdienste um den Burgenländischen Landesjagdverband erworben haben und die nicht von Gesetzes wegen bereits ordentliche Mitglieder sind, als Ehrenmitglieder aufzunehmen. Den Ehrenmitgliedern steht kein aktives Wahlrecht zu; ihnen erwachsen aus den Bestimmungen dieses Gesetzes keine Pflichten gegenüber dem Burgenländischen Landesjagdverband.
-(5) Der Burgenländische Landesjagdverband ist berechtigt, das Landeswappen zu führen.
+(Anm.: § 116 entfallen mit LGBl. Nr. 8/2021)
 
 ## § 117
-<!-- {"label":"§ 117","id":"LBG40019005","since":"2017-05-01"} -->
+<!-- {"label":"§ 117","id":"LBG40023425","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
-**§ 117**
-**Rechte und Pflichten der Verbandsmitglieder**
-(1) Alle Mitglieder des Burgenländische Landesjagdverbandes sind berechtigt, seine Einrichtungen unter den von ihm festgesetzten Bedingungen zu benützen und das Mitgliedsabzeichen zu tragen.
-(2) Alle Mitglieder sind verpflichtet, sich im Sinne der jagdgesetzlichen Vorschriften zu verhalten.
-(3) Auf Rückerstattung bereits entrichteter Beitragsleistungen besteht im Falle des Erlöschens der Mitgliedschaft kein Rechtsanspruch.
-(4) Alle Mitglieder sind verpflichtet, den Verband bei Durchführung seiner Aufgaben zu unterstützen, das Ansehen der Jägerinnen und Jäger stets zu wahren, sich jederzeit weidgerecht und dem bodenständigen Brauchtum entsprechend zu verhalten und die Interessen des Tier- und Naturschutzes zu berücksichtigen.
+(Anm.: § 117 entfallen mit LGBl. Nr. 8/2021)
 
 ## § 118
-<!-- {"label":"§ 118","id":"LBG40019006","since":"2017-05-01"} -->
+<!-- {"label":"§ 118","id":"LBG40023426","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
-**§ 118**
-**Aufgaben des Burgenländischen Landesjagdverbandes**
-(1) Zur Erfüllung der im § 116 Abs. 1 bezeichneten Aufgaben obliegt dem Burgenländischen Landesjagdverband insbesondere,
-- 1. die Jagdprüfungswerberinnen und Jagdprüfungswerber und die Bewerberinnen und Bewerber zur Prüfung als Jagdschutzorgan auszubilden und die Verbandsmitglieder, in allen Belangen der Jagd sowie des Natur- und Tierschutzes weiterzubilden;
-- 2. Personen zu ehren, die sich um die Jagd im Burgenland besondere Verdienste erworben haben;
-- 3. die Jagdhundezucht und -führung zu unterstützen und die Verbreitung brauchbarer Jagdhunde zu fördern;
-- 4. den Landesjagdtag, Bezirksjagdtage, Jagdausstellungen, Preis- und Übungsschießen und Hundeprüfungen zu veranstalten, Hegeschauen zu beantragen und zu veranstalten sowie das jagdliche Brauchtum zu pflegen und das jagdliche Schrifttum zu fördern;
-- 5. bei der Durchführung behördlicher Maßnahmen zur Hintanhaltung von Wildkrankheiten mitzuwirken.
-(2) Ferner obliegt dem Burgenländischen Landesjagdverband die Führung von Zusammenstellungen und Nachweisen, die der jagdlichen Verwaltung dienen. Der Burgenländische Landesjagdverband hat alljährlich der Landesregierung einen „Jagdlichen Bericht“ über die jagdlichen Zustände, Wildverhältnisse, Einwirkungen der Umwelt und über die Erfolge der Hege im abgelaufenen Jagdwirtschaftsjahr vorzulegen.
-(3) Die näheren Bestimmungen über die Einrichtung, die Aufgaben und die Tätigkeit der Organe des Burgenländischen Landesjagdverbandes sowie über die Aufgaben seiner Geschäftsstelle enthalten die Satzungen des Burgenländischen Landesjagdverbandes.
-(4) Die nach § 119 Abs. 4 erforderliche Genehmigung der Satzungen und deren Abänderung dürfen nur versagt werden, wenn die Satzungen gesetzwidrige Bestimmungen enthalten oder offensichtlich eine dem Gesetz entsprechende Verbandstätigkeit nicht gewährleisten.
-(5) Die Satzungen sind im Landesamtsblatt für das Burgenland kundzumachen.
+(Anm.: § 118 entfallen mit LGBl. Nr. 8/2021)
 
 ## § 119
-<!-- {"label":"§ 119","id":"LBG40023411","since":"2021-02-27","amended_by":"LGBl. Nr. 8/2021"} -->
+<!-- {"label":"§ 119","id":"LBG40023461","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
 **§ 119**
 **Stellung des Burgenländischen Landesjagdverbandes zu den Behörden**
@@ -1502,83 +1480,27 @@ Schäden, welche an Grund und Boden, an land- und forstwirtschaftlichen Kulturen
 (7) Die Behörden haben der Landesgeschäftsstelle des Burgenländischen Landesjagdverbandes die für die jagdliche Verwaltung erforderlichen Unterlagen zur Verfügung zu stellen, sofern diese Daten nicht aus dem digitalen Jagdkataster ersichtlich sind. Insbesondere sind die Feststellungsbescheide (§ 13), die rechtswirksamen Anzeigen der Verpachtung im Wege der öffentlichen Versteigerung (§ 42), der Verpachtungen im Wege des freien Übereinkommens (§§ 36 ff), ferner die Verpachtungen von Eigenjagdgebieten (§ 58), Bescheide über die Verweigerung und den Entzug von Jagdkarten (§§ 64 und 65) sowie je ein Exemplar der genehmigten Abschusspläne und der Abschusslisten zur Verfügung zu stellen.
 
 ## § 120
-<!-- {"label":"§ 120","id":"LBG40019008","since":"2017-05-01"} -->
+<!-- {"label":"§ 120","id":"LBG40023427","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
-**§ 120**
-**Organe des Burgenländischen Landesjagdverbandes**
-Die Organe des Burgenländischen Landesjagdverbandes sind
-- 1. die Vollversammlung (Landesjagdtag),
-- 2. der Ausschuss,
-- 3. der Vorstand,
-- 4. die oder der Verbandsvorsitzende, mit dem Titel Landesjägermeisterin oder Landesjägermeister,
-- 5. der Finanzkontrollausschuss,
-- 6. die Verbandsanwältin oder der Verbandsanwalt zur Interessensvertretung der Verbandsmitglieder,
-- 7. in den Jagdbezirken die Bezirksversammlung (Bezirksjagdtag), die Delegierten, die Bezirksjägermeisterin oder der Bezirksjägermeister und die Hegeringleiterin oder der Hegeringleiter.
+(Anm.: § 120 entfallen mit LGBl. Nr. 8/2021)
 
 ## § 121
-<!-- {"label":"§ 121","id":"LBG40019009","since":"2017-05-01"} -->
+<!-- {"label":"§ 121","id":"LBG40023428","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
-**§ 121**
-**Vollversammlung (Landesjagdtag)**
-(1) Die Vollversammlung (der Landesjagdtag) besteht aus den Delegierten (§ 127). An der Vollversammlung nehmen mit beratender Stimme die Mitglieder des Vorstandes und des Ausschusses, die Referentinnen und Referenten (§ 122 Abs. 3 Z 9) und der Vorsitz des Finanzkontrollausschusses teil. Die Teilnehmerinnen und Teilnehmer haben ihre Identität zu Beginn der Vollversammlung bei Bedarf mit einem amtlichen Lichtbildausweis nachzuweisen.
-(2) Die Vollversammlung hat aus der Mitte der Verbandsmitglieder auf die Dauer von fünf Jahren zu wählen
-- 1. den Vorsitz (Landesjägermeisterin oder Landesjägermeister) und die Stellvertretung,
-- 2. ein weiteres Vorstandsmitglied sowie ein Ersatzmitglied,
-- 3. je drei Mitglieder und Ersatzmitglieder des Finanzkontrollausschusses,
-- 4. eine Verbandsanwältin oder einen Verbandsanwalt und zwei Ersatzmitglieder.
-(3) Der Vollversammlung obliegt ferner
-- 1. die Beschlussfassung über den Jahresvoranschlag und Rechnungsabschluss, über den Verbandsbeitrag und außerordentliche Umlagen sowie über Verfügungen, die das Verbandsvermögen betreffen, soweit sie nicht bereits im genehmigten Jahresvoranschlag vorgesehen sind;
-- 2. die Beschlussfassung über die Satzungen, die Geschäftsordnung und die Dienstordnung der Bediensteten des Burgenländischen Landesjagdverbandes;
-- 3. die Beschlussfassung über Anträge, die von Verbandsmitgliedern gemäß der Geschäftsordnung rechtzeitig eingebracht werden;
-- 4. die Überwachung der Geschäftsführung der Verbandsorgane;
-- 5. die Beschlussfassung über die Entlastung der Verbandsorgane auf Grund des Tätigkeitsberichtes;
-- 6. die Genehmigung des jährlichen „Jagdlichen Berichtes“;
-- 7. die Verleihung der Ehrenmitgliedschaft an Personen, die sich in hervorragender Weise um die Jagd im Burgenland verdient gemacht haben;
-- 8. die Beschlussfassung über die Verleihung der Funktion einer Ehrenlandesjägermeisterin oder eines Ehrenlandesjägermeisters oder einer Ehrenbezirksjägermeisterin oder eines Ehrenbezirksjägermeisters auf Grund eines Antrages des Verbandsausschusses.
-(4) Die Vollversammlung ist vom Verbandsvorsitz oder im Falle der Verhinderung von der Stellvertretung einzuberufen. Die Einberufung hat schriftlich unter Bekanntgabe der Tagesordnung mindestens zwei Wochen vorher, eine Vollversammlung, in der Wahlen gemäß Abs. 2 durchzuführen sind, mindestens acht Wochen vorher, zu erfolgen.
-(5) Die Vollversammlung ist alljährlich mindestens einmal einzuberufen. Sie muss außerdem dann einberufen werden, wenn dies von der Landesregierung verlangt oder von mindestens einem Drittel der Delegierten oder zumindest von drei Bezirksjägermeisterinnen oder Bezirksjägermeistern schriftlich unter Angabe der Verhandlungsgegenstände beantragt wird. Ferner ist die Vollversammlung auf Grund der Beschlussunfähigkeit des Vorstandes durch die Geschäftsführung einzuberufen.
-(6) Über jede Vollversammlung ist eine Niederschrift aufzunehmen und vom Vorsitz zu unterfertigen. Die Niederschrift ist von der nächsten Vollversammlung zu genehmigen.
-(7) Zu einem Beschluss der Vollversammlung sind die Anwesenheit von mindestens der Hälfte der Delegierten und die einfache Mehrheit der abgegebenen Stimmen erforderlich. Bei Stimmengleichheit gilt der Antrag als abgelehnt.
+(Anm.: § 121 entfallen mit LGBl. Nr. 8/2021)
 
 ## § 122
-<!-- {"label":"§ 122","id":"LBG40019010","since":"2017-05-01"} -->
+<!-- {"label":"§ 122","id":"LBG40023429","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
-**§ 122**
-**Ausschuss**
-(1) Der Ausschuss setzt sich aus dem Vorstand, den Bezirksjägermeisterinnen und Bezirksjägermeistern und deren Stellvertretung im jeweiligen Jagdbezirk zusammen. Scheidet eines der sieben weiteren Mitglieder aus dem jeweiligen Jagdbezirk vor Ablauf der Funktionsperiode aus, rückt das jeweilige Ersatzmitglied nach. Im Falle der Verhinderung hat das Ausschussmitglied sein Ersatzmitglied zu entsenden.
-(2) Den Ausschusssitzungen können die Referentinnen und Referenten mit beratender Stimme beigezogen werden.
-(3) Dem Ausschuss obliegt die Beratung und Beschlussfassung in nachstehenden Angelegenheiten:
-- 1. die Erstellung einer Geschäftsordnung für die Tätigkeit der Organe und der Geschäftsstellen des Burgenländischen Landesjagdverbandes;
-- 2. die Bestellung der Bediensteten der Landesgeschäftsstelle;
-- 3. die Genehmigung von Geschäften, die über den Rahmen der laufenden Gebarung hinausgehen;
-- 4. die Einholung von Berichten des Vorstandes;
-- 5. die Erstellung des Voranschlages für das kommende und die Verfassung des Rechnungsabschlusses für das vergangene Geschäftsjahr und deren Vorlage an die Vollversammlung zur Beschlussfassung;
-- 6. die Festlegung von Reise- und Aufwandsentschädigungen für die in Verbandsangelegenheiten tätigen Personen;
-- 7. die Antragstellung an die Vollversammlung über die Höhe des Verbandsbeitrages, über die Einhebung außerordentlicher Umlagen und über Verfügungen über das Verbandsvermögen;
-- 8. die Durchführung der erforderlichen Vorbereitungen für die Abhaltung der Vollversammlung und die Bestimmungen des Zeitpunktes;
-- 9. die Bestellung von Referentinnen und Referenten im Rahmen der jagdlichen Verwaltung für einzelne Sachgebiete;
-- 10. die Zuerkennung jagdlicher Ehrenzeichen an verdiente Verbandsmitglieder.
-(4) Die Sitzungen des Ausschusses sind vom Verbandsvorsitz nach Bedarf, mindestens aber zweimal in jedem Jahr sowie dann einzuberufen, wenn dies von drei Bezirksjägermeisterinnen oder Bezirksjägermeistern oder von drei Ausschussmitgliedern verlangt wird. Die Einberufung hat schriftlich unter Bekanntgabe der Verhandlungsgegenstände mindestens zwei Wochen vorher zu erfolgen.
-(5) Der Ausschuss ist bei Anwesenheit des Verbandsvorsitzes oder der Stellvertretung und von neun Ausschussmitgliedern beschlussfähig. Die Beschlüsse werden mit einfacher Stimmenmehrheit gefasst, bei Stimmengleichheit entscheidet die Stimme der oder des Vorsitzenden.
-(6) Der für eine Funktionsperiode gewählte Ausschuss hat seine Tätigkeit bis zur erfolgten Neuwahl auszuüben.
+(Anm.: § 122 entfallen mit LGBl. Nr. 8/2021)
 
 ## § 123
-<!-- {"label":"§ 123","id":"LBG40021680","since":"2019-12-01","amended_by":"LGBl. Nr. 89/2019"} -->
+<!-- {"label":"§ 123","id":"LBG40023430","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
-**§ 123**
-**Vorstand**
-(1) Der Vorstand besteht aus dem Verbandsvorsitz (Landesjägermeisterin oder Landesjägermeister), der Stellvertretung, einem weiteren Mitglied und den zwei weiteren gemäß § 119 Abs. 1 von der Aufsichtsbehörde entsandten Personen, welche dem Vorstand mit beratender Stimme angehören. Die oder der leitende Angestellte der Landesgeschäftsstelle und die Verbandsanwältin oder der Verbandsanwalt gehören dem Vorstand mit beratender Stimme an. Im Falle der Verhinderung hat jedes Vorstandsmitglied sein Ersatzmitglied zu entsenden.
-(2) Dem Vorstand obliegt insbesondere
-- 1. die Vorbereitung sämtlicher Obliegenheiten des Ausschusses sowie die Führung der laufenden Geschäfte des Burgenländischen Landesjagdverbandes im Rahmen des Voranschlages und der Beschlüsse des Ausschusses;
-- 2. die Erstattung von Anträgen und Stellungnahmen an die Behörden, insbesondere zu Gesetzes- und Verordnungsentwürfen;
-- 3. die Erstellung einer Dienstordnung für die Bediensteten der Landesgeschäftsstelle.
-(3) Die Vorstandssitzungen sind nach Bedarf, jedenfalls aber dann einzuberufen, wenn mindestens zwei stimmberechtigte Vorstandsmitglieder dies verlangen. Die Einberufung hat unter Bekanntgabe der Verhandlungsgegenstände mindestens zwei Wochen vorher zu erfolgen.
-(4) Der Vorstand ist bei Anwesenheit des Vorsitzes und einem weiteren stimmberechtigten Vorstandsmitglied beschlussfähig. Die Beschlüsse werden mit einfacher Stimmenmehrheit gefasst; bei Stimmengleichheit entscheidet die Stimme der oder des Vorsitzenden. Beschlüsse können auch im Umlaufweg gefasst werden. Dazu ist der maßgebliche Sachverhalt den Mitgliedern des Vorstandes nachweislich schriftlich zur Kenntnis zu bringen. Diese können binnen drei Tagen ab Zustellung des Sachverhaltes Stellungnahmen an den Verbandsvorsitz übermitteln. Nach Ablauf dieser drei Tage kann der Beschluss im Umlaufweg erfolgen und ist bei der nächsten Vorstandssitzung allen Mitgliedern zur Kenntnis zu bringen.
-(5) Sind die oder der Verbandsvorsitzende oder deren oder dessen Stellvertretung oder das andere Mitglied bzw. das Ersatzmitglied aus dem Vorstand vor Ablauf ihrer Funktionsperiode ausgeschieden, so ist für die restliche Dauer der Funktionsperiode binnen einem Monat eine Ersatzwahl vorzunehmen. Wenn jedoch nur eines der drei gewählten Vorstandsmitglieder ausscheidet, so hat die Ersatzwahl bei der nächsten Vollversammlung zu erfolgen.
-(6) Der für eine Funktionsperiode gewählte Vorstand hat seine Tätigkeit bis zur erfolgten Neuwahl auszuüben.
+(Anm.: § 123 entfallen mit LGBl. Nr. 8/2021)
 
 ## § 124
-<!-- {"label":"§ 124","id":"LBG40023412","since":"2022-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
+<!-- {"label":"§ 124","id":"LBG40023462","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
 **§ 124**
 **Verbandsvorsitz (Landesjägermeisterin oder Landesjägermeister)**
@@ -1586,56 +1508,24 @@ Die Organe des Burgenländischen Landesjagdverbandes sind
 (2) Während der Dauer einer zeitweiligen Verhinderung der oder des Verbandsvorsitzenden sind deren oder dessen Funktionen von der Stellvertretung, falls aber auch diese verhindert ist, vom verbleibenden gewählten Vorstandsmitglied, auszuüben. Sollte das verbleibende gewählte Vorstandsmitglied ebenso verhindert sein, tritt an dessen Stelle das Ersatzmitglied.
 
 ## § 125
-<!-- {"label":"§ 125","id":"LBG40019013","since":"2017-05-01"} -->
+<!-- {"label":"§ 125","id":"LBG40023431","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
-**§ 125**
-**Finanzkontrollausschuss**
-(1) Der Finanzkontrollausschuss besteht aus drei Mitgliedern, die aus ihrer Mitte für die Dauer der Funktionsperiode eine Vorsitzende oder einen Vorsitzenden wählen. Im Falle ihrer oder seiner Verhinderung ist ein anderes Mitglied für die Dauer der Verhinderung mit dem Vorsitz zu betrauen. Für jedes ausgeschiedene Mitglied hat ein Ersatzmitglied nachzurücken. Für jedes ausgeschiedene Mitglied oder Ersatzmitglied ist ein neues Mitglied oder Ersatzmitglied bei der nächsten Vollversammlung zu wählen.
-(2) Die Mitglieder des Finanzkontrollausschusses dürfen keinem anderen Organ des Burgenländischen Landesjagdverbandes angehören und haben über die für ihre Funktion erforderlichen Kenntnisse und Erfahrungen zu verfügen.
-(3) Dem Finanzkontrollausschuss obliegt die Überprüfung der Finanzgebarung des Burgenländischen Landesjagdverbandes und seiner Einrichtungen.
-(4) Die Überprüfung hat sich nicht nur auf ziffernmäßige Richtigkeit der vorgenommenen Buchungen und der ihnen zugrundeliegenden Belege, sondern auch auf die Wirtschaftlichkeit und Zweckmäßigkeit der Gebarung sowie auf deren Übereinstimmung mit den bestehenden Vorschriften und den Beschlüssen der Vollversammlung zu erstrecken.
-(5) Die Mitglieder des Finanzkontrollausschusses sind berechtigt, jederzeit Bucheinsicht zu nehmen und die Vorlage sämtlicher Rechnungsbelege zu verlangen. Der Vorstand und der Ausschuss sind dem Finanzkontrollausschuss gegenüber zur Auskunftserteilung verpflichtet, soweit die Auskunftserteilung mit der Tätigkeit des Finanzkontrollausschusses im Zusammenhang steht.
-(6) Das Ergebnis der Überprüfung ist vom Finanzkontrollausschuss dem Vorstand und Ausschuss schriftlich zur Kenntnis zu bringen und der Vollversammlung zu berichten.
-(7) Zur Beschlussfähigkeit des Finanzkontrollausschusses ist die Anwesenheit aller drei Mitglieder erforderlich. Die Beschlüsse werden mit einfacher Stimmenmehrheit gefasst.
+(Anm.: § 125 entfallen mit LGBl. Nr. 8/2021)
 
 ## § 126
-<!-- {"label":"§ 126","id":"LBG40019014","since":"2017-05-01"} -->
+<!-- {"label":"§ 126","id":"LBG40023432","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
-**§ 126**
-**Bezirksjagdtag**
-(1) Der Bezirksjagdtag ist ein Organ des Burgenländischen Landesjagdverbandes. Dem Bezirksjagdtag eines Jagdbezirkes gehören alle Mitglieder des Burgenländischen Landesjagdverbandes an, die
-- 1. ihre Mitgliedschaft vom Besitz einer Jagdkarte ableiten, die von einer im Jagdbezirk gelegenen Bezirksverwaltungsbehörde ausgestellt wurde,
-- 2. im Jagdbezirk das Jagdausübungsrecht besitzen oder
-- 3. im Jagdbezirk den Jagdschutz ausüben.
-(2) Dem Bezirksjagdtag obliegt
-- 1. die Wahl der Delegierten und deren Ersatz;
-- 2. die Entgegennahme des Tätigkeitsberichtes der Bezirksjägermeisterin oder des Bezirksjägermeisters;
-- 3. die Aufklärung und Unterrichtung der Verbandsmitglieder über alle in den Aufgabenkreis des Burgenländischen Landesjagdverbandes fallenden Angelegenheiten.
-(3) Die Bezirksjägermeisterin oder der Bezirksjägermeister hat den Bezirksjagdtag mindestens einmal jährlich unter Bekanntgabe der Tagesordnung schriftlich einzuberufen. Die Einberufung hat spätestens eine Woche vorher zu erfolgen. Die Bezirksjägermeisterin oder der Bezirksjägermeister führt den Vorsitz des Bezirksjagdtages. Im Falle ihrer oder seiner Verhinderung hat die Stellvertretung den Vorsitz zu führen. Ist diese auch verhindert, ist der Bezirksjagdtag neu einzuberufen.
-(4) Zu einem Beschluss des Bezirksjagdtages ist die Anwesenheit eines Viertels der Mitglieder des Jagdbezirkes (Abs. 1) erforderlich. Wird bei Beginn des Bezirksjagdtages diese Anzahl nicht erreicht, so hat nach Ablauf einer halben Stunde der Bezirksjagdtag stattzufinden, der ohne Rücksicht auf die Zahl der Anwesenden beschlussfähig ist.
-(5) Für Beschlüsse ist die einfache Stimmenmehrheit erforderlich. Bei Stimmengleichheit kommt ein Beschluss nicht zustande.
-(6) Die Landesregierung und die Bezirksverwaltungsbehörde sind befugt, zum Bezirksjagdtag eine Vertretung zu entsenden. Die Bezirksjägermeisterin oder der Bezirksjägermeister hat zu diesem Zweck der Landesregierung und der Bezirksverwaltungsbehörde die Abhaltung des Bezirksjagdtages gleichzeitig mit dessen Einberufung mitzuteilen. Die Vertreterinnen und Vertreter der Landesregierung und der Bezirksverwaltungsbehörde müssen beim Bezirksjagdtag jederzeit gehört werden.
-(7) Inhaber einer burgenländischen Landesjagdkarte, unabhängig vom Sitz der Ausstellungsbehörde, haben in allen Bezirken des Burgenlandes das Recht, am Bezirksjagdtag gehört zu werden.
+(Anm.: § 126 entfallen mit LGBl. Nr. 8/2021)
 
 ## § 127
-<!-- {"label":"§ 127","id":"LBG40019015","since":"2017-05-01"} -->
+<!-- {"label":"§ 127","id":"LBG40023433","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
-**§ 127**
-**Delegierte**
-(1) Die Delegierten und ihre Ersatzpersonen werden vom Bezirksjagdtag aus seiner Mitte nach den Grundsätzen des Verhältniswahlrechtes auf die Dauer von fünf Jahren gewählt.
-(2) In Jagdbezirken bis zu 100 Mitgliedern sind drei Delegierte, für je weitere 100 Mitglieder ist je eine weitere Delegierte oder ein weiterer Delegierter zu wählen. Für die Ermittlung der Delegiertenzahl eines Jagdbezirkes sind jene Mitglieder heranzuziehen, die dem Bezirksjagdtag dieses Jagdbezirkes am 31. Dezember des dem Wahljahr vorangegangenen Jahres angehört haben.
-(3) Die Delegierten haben aus ihrer Mitte die Bezirksjägermeisterin oder den Bezirksjägermeister und die Stellvertretung zu wählen. Sie vertreten den Jagdbezirk beim Landesjagdtag (§ 121 Abs. 1).
+(Anm.: § 127 entfallen mit LGBl. Nr. 8/2021)
 
 ## § 128
-<!-- {"label":"§ 128","id":"LBG40019016","since":"2017-05-01"} -->
+<!-- {"label":"§ 128","id":"LBG40023434","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
-**§ 128**
-**Bezirksjägermeisterin oder Bezirksjägermeister**
-(1) Der Bezirksjägermeisterin oder dem Bezirksjägermeister obliegt neben der Besorgung der ihr oder ihm in diesem Gesetz ausdrücklich übertragenen Aufgaben der Vollzug der Beschlüsse des Bezirksjagdtages, die Erstattung von Tätigkeitsberichten an den Bezirksjagdtag, die Besorgung der ihr oder ihm vom Burgenländischen Landesjagdverband übertragenen Aufgaben und die Führung der Bezirksgeschäftsstelle.
-(2) Die Bezirksjägermeisterin oder der Bezirksjägermeister ist berechtigt, die im Bereich des Jagdbezirkes gelegenen Jagdgebiete ohne Jagdwaffen zu kontrollieren, jederzeit in die Abschusspläne und Abschusslisten Einsicht zu nehmen und die im laufenden Jagdjahr erbeuteten Trophäen zu besichtigen. Die Jagdausübungsberechtigten sind verpflichtet, der Bezirksjägermeisterin oder dem Bezirksjägermeister die Ausübung dieser Berechtigungen zu gewährleisten. Die Bezirksjägermeisterin oder der Bezirksjägermeister hat mit den Hegeringleiterinnen und Hegeringleitern, den Einzelpächterinnen oder den Einzelpächtern und den Jagdleiterinnen oder den Jagdleitern und den Eigenjagdberechtigten und den Jagdverwalterinnen oder den Jagdverwaltern und den Jagdschutzorganen mindestens einmal im Jagdjahr Besprechungen über sie betreffende jagdliche Angelegenheiten abzuhalten.
-(3) Die Bezirksjägermeisterin oder der Bezirksjägermeister beruft den Bezirksjagdtag ein und führt dort, ausgenommen bei der Wahl der Delegierten, den Vorsitz.
-(4) Die Bezirksverwaltungsbehörde hat die Bezirksjägermeisterin oder den Bezirksjägermeister als fachliche Unterstützung bei der Durchführung der jagdlichen Verwaltung, bei jagdfachlichen Verfahren, der Abschussplanerstellung, der Bildung von Hegeringen oder der Erteilung von Ausnahmegenehmigungen bei Verboten sachlicher Art im Sinne des § 95 zu hören.
-(5) Die Bezirksjägermeisterin oder der Bezirksjägermeister wird im Falle der Verhinderung durch die Stellvertretung vertreten.
+(Anm.: § 128 entfallen mit LGBl. Nr. 8/2021)
 
 ## § 129
 <!-- {"label":"§ 129","id":"LBG40019017","since":"2017-05-01"} -->
@@ -1649,278 +1539,141 @@ Die Organe des Burgenländischen Landesjagdverbandes sind
 (5) Die Hegeringleiterinnen und die Hegeringleiter sind berechtigt, die dem Hegering angehörigen Jagdgebiete ohne Jagdwaffen zu kontrollieren. Weiters sind sie berechtigt, in die Abschusspläne und Abschusslisten jederzeit Einsicht zu nehmen und die im laufenden Jagdjahr erbeuteten Trophäen zu besichtigen. Über Wahrnehmungen haben sie der Bezirksjägermeisterin oder dem Bezirksjägermeister zu berichten.
 
 ## § 130
-<!-- {"label":"§ 130","id":"LBG40019018","since":"2017-05-01"} -->
+<!-- {"label":"§ 130","id":"LBG40023435","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
-**§ 130**
-**Landesgeschäftsstelle; Bezirksgeschäftsstellen**
-(1) Die Geschäfte des Burgenländischen Landesjagdverbandes werden durch die Landesgeschäftsstelle besorgt. Sie ist von der Landesjägermeisterin oder dem Landesjägermeister zu leiten. Ihr örtlicher Wirkungsbereich erstreckt sich auf das ganze Burgenland.
-(2) Zur Unterstützung der Landesgeschäftsstelle ist vom Vorstand für den Bereich jedes Jagdbezirkes eine Bezirksgeschäftsstelle zu errichten. Die Leitung obliegt der Bezirksjägermeisterin oder dem Bezirksjägermeister.
-(3) Die Bezirksgeschäftsstelle ist für alle Mitglieder des Bezirksjagdtages zuständig.
-(4) Die Agenden der Geschäftsführerin oder des Geschäftsführers des Burgenländischen Landesjagdverbandes werden über die Geschäftsordnung des Burgenländischen Landesjagdverbandes geregelt.
+(Anm.: § 130 entfallen mit LGBl. Nr. 8/2021)
 
 ## § 131
-<!-- {"label":"§ 131","id":"LBG40019019","since":"2017-05-01"} -->
+<!-- {"label":"§ 131","id":"LBG40023436","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
 **2. Abschnitt**
 **Wahl der Organe des Burgenländischen Landesjagdverbandes im Jagdbezirk**
-**§ 131**
-**Wahlrecht und Wählbarkeit**
-(1) Wahlberechtigt zur Wahl der Delegierten und Ersatzpersonen eines Jagdbezirkes sind alle Mitglieder des Burgenländischen Landesjagdverbandes, die dem Bezirksjagdtag dieses Jagdbezirkes zum Zeitpunkt der Wahlausschreibung angehören. Das Wahlrecht darf nur in einem Jagdbezirk ausgeübt werden.
-(2) Wählbar als Delegierte oder Delegierter eines Jagdbezirkes sind alle, die zum Zeitpunkt der Wahlausschreibung die Voraussetzungen als Mitglied des Bezirksjagdtages dieses Jagdbezirkes erfüllen und in den dem Tag der Wahlausschreibung vorangegangenen fünf Jahren laufend im Besitz einer gültigen burgenländischen Jagdkarte waren.
+(Anm.: § 131 entfallen mit LGBl. Nr. 8/2021)
 
 ## § 132
-<!-- {"label":"§ 132","id":"LBG40019020","since":"2017-05-01"} -->
+<!-- {"label":"§ 132","id":"LBG40023437","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
-**§ 132**
-**Wahl der Delegierten**
-(1) Die Delegierten und die Ersatzpersonen (§ 127 Abs. 1) sind vom Bezirksjagdtag zu wählen und füllen diese Funktion bis zum Zeitpunkt einer neuerlichen Wahl aus.
-(2) Die Wahl ist vom Vorstand des Burgenländischen Landesjagdverbandes nach Anhörung der für den Jagdbezirk zuständigen Wahlkommission, unter Bekanntgabe des Wahltages spätestens zehn Wochen vor dem Wahltag auszuschreiben und durch Anschlag an der Amtstafel der Bezirksverwaltungsbehörde kundzumachen. In den Medien des Burgenländischen Landesjagdverbandes ist die Ausschreibung zusätzlich zu verlautbaren. In der Ausschreibung ist die Zahl der dem Jagdbezirk zustehenden Delegierten und die Zahl der für einen Wahlvorschlag erforderlichen Unterschriften anzuführen.
+(Anm.: § 132 entfallen mit LGBl. Nr. 8/2021)
 
 ## § 133
-<!-- {"label":"§ 133","id":"LBG40019021","since":"2017-05-01"} -->
+<!-- {"label":"§ 133","id":"LBG40023438","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
-**§ 133**
-**Wahlkommission**
-(1) Zur Leitung der Wahl, zur Entscheidung über das Wahlrecht und über die Wählbarkeit sowie zur Feststellung des Wahlergebnisses ist jeweils eine Wahlkommission für jeden Jagdbezirk zu bestellen. Diese besteht aus der Bezirkshauptfrau oder dem Bezirkshauptmann oder der von ihr oder ihm bestellten Stellvertretung als Vorsitzende oder Vorsitzenden und drei Mitgliedern, die von der Bezirkshauptfrau oder dem Bezirkshauptmann auf Vorschlag der Bezirksjägermeisterin oder des Bezirksjägermeisters zu bestellen sind. Auf die gleiche Weise ist für jedes Mitglied ein Ersatzmitglied zu bestellen, das bei Verhinderung des Mitgliedes an dessen Stelle tritt. Im Jagdbezirk Eisenstadt obliegt die Aufgabe der oder des Vorsitzenden der Bezirkshauptfrau oder dem Bezirkshauptmann des Bezirkes Eisenstadt-Umgebung bzw. deren oder dessen Stellvertretung. Die zu bestellenden Mitglieder der Wahlkommission müssen mit Ausnahme der oder des Vorsitzenden Mitglieder des Burgenländischen Landesjagdverbandes sein.
-(2) Die Vorschläge für die Bestellung der Wahlkommission sind jeweils in den ersten vier Wochen jenes Jagdjahres, in dem die Delegierten zu wählen sind, zu erstatten. Die Bestellung hat innerhalb von zwei Wochen nach Einbringung der Vorschläge zu erfolgen.
-(3) Der Wahlkommission obliegt:
-- 1. die Anlegung der Wahlliste, die Entscheidung über das Wahlrecht, die Auflage der Wahlliste und die Entscheidung über Einwendungen gegen die Wahlliste,
-- 2. die Prüfung und Zulassung der Wahlvorschläge und die Entscheidung über die Wählbarkeit,
-- 3. die Kundmachung der Wahlvorschläge,
-- 4. die Festsetzung des genauen Zeitpunktes und Ortes der Wahl,
-- 5. die Leitung der Wahl, die Ermittlung und Feststellung des Wahlergebnisses,
-- 6. die Leitung der Wahl der Bezirksjägermeisterin oder des Bezirksjägermeisters.
-(4) Die Wahlkommission wird von der oder dem Vorsitzenden einberufen. Beschlüsse der Wahlkommission werden mit einfacher Stimmenmehrheit gefasst. Bei Stimmengleichheit entscheidet die Stimme der oder des Vorsitzenden. Die Wahlkommission ist bei Anwesenheit der oder des Vorsitzenden und zweier Mitglieder (Ersatzmitglieder) beschlussfähig.
-(5) Die Tätigkeit der Wahlkommission endet im Zeitpunkt des ersten Zusammentretens der an ihre Stelle tretenden neubestellten Wahlkommission.
+(Anm.: § 133 entfallen mit LGBl. Nr. 8/2021)
 
 ## § 134
-<!-- {"label":"§ 134","id":"LBG40019022","since":"2017-05-01"} -->
+<!-- {"label":"§ 134","id":"LBG40023439","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
-**§ 134**
-**Wahlzeuginnen und Wahlzeugen**
-Jede für die Wahl der Delegierten kandidierende wahlwerbende Gruppe hat das Recht auf Entsendung zweier Wahlzeuginnen oder Wahlzeugen. Diese Wahlzeuginnen und Wahlzeugen sind von den wahlwerbenden Gruppen der oder dem Vorsitzenden der Wahlkommission spätestens am vierten Tag vor der Wahl bekannt zu geben. Die Wahlzeuginnen und Wahlzeugen sind berechtigt, an den Sitzungen der Wahlkommission ohne Stimmrecht teilzunehmen.
+(Anm.: § 134 entfallen mit LGBl. Nr. 8/2021)
 
 ## § 135
-<!-- {"label":"§ 135","id":"LBG40019023","since":"2017-05-01"} -->
+<!-- {"label":"§ 135","id":"LBG40023440","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
-**§ 135**
-**Wahlliste**
-(1) Die Wahlkommission hat die Wahlberechtigten in einer Wahlliste zu verzeichnen und diese acht Wochen vor der Wahl fünf Arbeitstage hindurch in den Räumen der Bezirksverwaltungsbehörde des Jagdbezirkes während der Amtsstunden zur Einsicht aufzulegen. Die Auflage der Wahlliste ist durch Anschlag an der Amtstafel der Bezirksverwaltungsbehörde kundzumachen. In den Medien des Burgenländischen Landesjagdverbandes ist auf die Auflage hinzuweisen.
-(2) Gegen die Wahlliste kann jedes Verbandsmitglied spätestens fünf Arbeitstage nach Ende der Auflagefrist wegen der Aufnahme vermeintlich nicht Wahlberechtigter oder der Nichtaufnahme vermeintlich Wahlberechtigter schriftlich Einwendungen erheben. Jede Einwendung darf sich nur auf eine einzelne Person beziehen, ist zu begründen und bei der Bezirksverwaltungsbehörde des Jagdbezirkes, in dem die Wahlliste aufgelegt wurde, einzubringen. Verspätet eingebrachte Einwendungen haben unberücksichtigt zu bleiben.
-(3) Über Einwendungen hat die Wahlkommission binnen fünf Arbeitstage endgültig zu entscheiden. Die Entscheidung ist durch Anschlag an der Amtstafel der Bezirksverwaltungsbehörde drei Tage hindurch kundzumachen.
-(4) Ist ein Mitglied in einem Jagdbezirk nur deshalb wahlberechtigt, weil es in einem Jagdbezirk das Jagdausübungsrecht besitzt oder den Jagdschutz ausübt, so darf es in die Wahlliste dieses Jagdbezirkes nur dann eingetragen werden, wenn es spätestens neun Wochen vor der Wahl sowohl gegenüber der Bezirksverwaltungsbehörde, die die Jagdkarte ausgestellt hat, als auch gegenüber der Bezirksverwaltungsbehörde, in deren Bereich es jagdausübungsberechtigt ist oder den Jagdschutz ausübt, die Erklärung abgibt, dass es in jenem Jagdbezirk die Wahl ausüben will, in dem es jagdausübungsberechtigt ist oder den Jagdschutz ausübt.
-(5) Die Bezirksverwaltungsbehörden haben den Wahlkommissionen die für die Anlegung der Wahlliste erforderlichen Daten bekannt zu geben.
-(6) Gegen Ersatz der Kosten hat die Leiterin oder der Leiter der Wahlkommission auf Verlangen jeder wahlberechtigten Person eine Ausfertigung der rechtskräftigen Wahlliste auszufolgen.
+(Anm.: § 135 entfallen mit LGBl. Nr. 8/2021)
 
 ## § 136
-<!-- {"label":"§ 136","id":"LBG40019024","since":"2017-05-01"} -->
+<!-- {"label":"§ 136","id":"LBG40023441","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
-**§ 136**
-**Wahlausschreibung**
-Die Ausschreibung hat zu enthalten:
-- 1. den Stichtag, das ist der Tag der Ausschreibung der Wahl;
-- 2. den Wahltag, der auf einen Samstag, Sonntag oder anderen öffentlichen Ruhetag festzusetzen ist;
-- 3. die Zahl der dem Jagdbezirk zustehenden Delegierten (§ 127 Abs. 2) und die Zahl der für einen Wahlvorschlag erforderlichen Unterschriften;
-- 4. die Anordnung, dass Wahlvorschläge spätestens vier Wochen vor der Wahl bei der Bezirksverwaltungsbehörde (im Jagdbezirk Eisenstadt bei der Bezirkshauptmannschaft Eisenstadt-Umgebung) schriftlich einzubringen sind;
-- 5. die Angabe, dass die zugelassenen Wahlvorschläge an der Amtstafel der Bezirksverwaltungsbehörde (im Jagdbezirk Eisenstadt an der Amtstafel der Bezirkshauptmannschaft Eisenstadt-Umgebung) spätestens ab dem siebenten Tag vor dem Wahltag kundgemacht werden.
+(Anm.: § 136 entfallen mit LGBl. Nr. 8/2021)
 
 ## § 137
-<!-- {"label":"§ 137","id":"LBG40019025","since":"2017-05-01"} -->
+<!-- {"label":"§ 137","id":"LBG40023442","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
-**§ 137**
-**Wahlvorschläge**
-(1) Wahlvorschläge sind spätestens vier Wochen vor der Wahl zu den Amtsstunden bei der Bezirksverwaltungsbehörde (im Jagdbezirk Eisenstadt bei der Bezirkshauptmannschaft Eisenstadt-Umgebung) schriftlich einzubringen. Fällt das Ende dieser Frist auf einen Sonn- oder Feiertag, so ist der Arbeitstag danach als letzter Tag der Frist anzusehen. Die Bezirksverwaltungsbehörde hat auf dem Wahlvorschlag den Tag und die Uhrzeit des Einlangens zu vermerken. Die Wahlvorschläge müssen die Unterschriften der im Jagdbezirk Wahlberechtigten im Ausmaß von mindestens der doppelten Anzahl der im Jagdbezirk zu wählenden Delegierten aufweisen. Die Wahlvorschläge dürfen nicht mehr Bewerberinnen und Bewerber als die doppelte Anzahl der zu wählenden Delegierten enthalten. Enthält ein Wahlvorschlag mehr Bewerberinnen und Bewerber, so gelten jene, die die doppelte Zahl der zu wählenden Delegierten übersteigen, als nicht angeführt. Von jeder Bewerberin und jedem Bewerber sind im Wahlvorschlag Familien- und Vornamen, Geburtsdatum und Anschrift anzugeben. Überdies muss der Wahlvorschlag die Zustimmung der Bewerberinnen und Bewerber und die Erklärung, sich nicht auf einem Wahlvorschlag in einem anderen Jagdbezirk als Delegierte oder Delegierter zu bewerben, enthalten. Jeder Wahlvorschlag ist nach dem Familiennamen der oder des an erster Stelle aufscheinenden Bewerberin oder Bewerbers zu benennen. Diese Person gilt als zustellbevollmächtigte Person.
-(2) Die Wahlkommission hat jeden Wahlvorschlag sofort nach seinem Einlangen hinsichtlich der Wählbarkeit der Bewerberinnen und Bewerber und des Wahlrechts der unterzeichnenden Personen zu überprüfen und die Zustellbevollmächtigten zur Beseitigung etwaiger Mängel binnen dreier Tage aufzufordern. Wahlwerberinnen und Wahlwerber, die auf mehreren Wahlvorschlägen enthalten sind, oder Wahlberechtigte, die mehrere Wahlvorschläge unterzeichnet haben, sind von der Wahlkommission zur Erklärung aufzufordern, für welchen Wahlvorschlag sie sich entscheiden. Unterbleibt eine solche Erklärung, wird der Name in allen Wahlvorschlägen gestrichen.
-(3) Die Wahlkommission hat über die Zulassung der Wahlvorschläge binnen fünf Arbeitstagen nach Ablauf der im Abs. 1 oder 2 festgesetzten Frist zu entscheiden. Die zugelassenen Wahlvorschläge sind an der Amtstafel der Bezirksverwaltungsbehörde (im Jagdbezirk Eisenstadt an der Amtstafel der Bezirkshauptmannschaft Eisenstadt-Umgebung) spätestens ab dem siebenten Tag vor dem Wahltag kundzumachen. Wahlvorschläge können bis zur Zulassung zurückgezogen werden.
-(4) Beschlüsse der Wahlkommission über die Nichtzulassung eines Wahlvorschlages können nur im Wege der Anfechtung der gesamten Wahl angefochten werden.
+(Anm.: § 137 entfallen mit LGBl. Nr. 8/2021)
 
 ## § 138
-<!-- {"label":"§ 138","id":"LBG40019026","since":"2017-05-01"} -->
+<!-- {"label":"§ 138","id":"LBG40023443","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
-**§ 138**
-**Abstimmungsverfahren**
-(1) Die Wahl hat im jeweiligen Jagdbezirk stattzufinden. Wahlort und Wahlzeit bestimmt die Wahlkommission. Die Bezirksjägermeisterin oder der Bezirksjägermeister hat bei der Einberufung des Bezirksjagdtages, an dem die Delegiertenwahl stattfindet, die Wahlvorschläge sowie Wahlort und Wahlzeit mitzuteilen. Die Wahl hat mittels Stimmzettel zu erfolgen. Diese hat die Wahlkommission vorzubereiten.
-(2) Der Raum, in dem die Wahl stattfindet, muss hiefür geeignet und mit den erforderlichen Einrichtungsgegenständen versehen sein. Hiezu gehören insbesondere ein Tisch für die Wahlbehörde, eine Wahlurne und zumindest eine Wahlzelle.
-(3) Die oder der Vorsitzende der Wahlkommission hat dafür Sorge zu tragen, dass bei der Wahlhandlung die Ruhe und Ordnung aufrechterhalten wird und die jagdgesetzlichen Bestimmungen eingehalten werden. Ihren oder seinen Anordnungen ist unbedingt Folge zu leisten.
-(4) Die oder der Vorsitzende der Wahlkommission eröffnet zur festgesetzten Stunde die Wahlhandlung und übergibt der Wahlkommission die Wahlliste, das Abstimmungsverzeichnis, die leeren Wahlkuverts und die Stimmzettel.
-(5) Unmittelbar vor Beginn der Stimmenabgabe hat sich die Wahlkommission zu überzeugen, dass die Wahlurne leer ist.
-(6) Zuerst haben die wahlberechtigten Mitglieder der Wahlkommission und die Wahlzeuginnen und Wahlzeugen ihre Stimme abzugeben. Das Wahlrecht ist persönlich auszuüben. Jeder wahlberechtigten Person steht nur eine Stimme zu.
-(7) Die Wählerin oder der Wähler hat vor der Wahlkommission ihren oder seinen Namen zu nennen und, sofern diese Person der Wahlkommission nicht bekannt ist, durch Vorweis ihrer oder seiner Jagdkarte oder eines Lichtbildausweises ihre oder seine Identität nachzuweisen.
+(Anm.: § 138 entfallen mit LGBl. Nr. 8/2021)
 
 ## § 139
-<!-- {"label":"§ 139","id":"LBG40019027","since":"2017-05-01"} -->
+<!-- {"label":"§ 139","id":"LBG40023444","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
-**§ 139**
-**Wahlkuverts und Stimmzettel**
-(1) Die Wahlkuverts haben aus undurchsichtigem Papier zu bestehen und haben einheitliche Größe, Form und Farbe aufzuweisen.
-(2) Die Wahl hat mit Stimmzettel zu erfolgen. Die Stimmzettel hat die Wahlkommission vorzubereiten. Die Stimmzettel haben die wahlwerbenden Gruppen in der Reihenfolge, in der die Wahlvorschläge bei der Bezirksverwaltungsbehörde eingelangt sind, und Rubriken mit einem Kreis zu enthalten. Die Größe der Stimmzettel hat ungefähr 14 bis 16 cm in der Breite und 21 bis 23 cm in der Länge oder nach Notwendigkeit ein Vielfaches davon zu betragen. Für die einzelnen Bezeichnungen der wahlwerbenden Gruppen sind die gleiche Größe der Rechtecke und der Buchstaben zu verwenden. Zur Stimmenabgabe darf nur der von der Wahlkommission übergebene Stimmzettel verwendet werden. Gibt es nur eine wahlwerbende Gruppe, so ist diese am Stimmzettel zu bezeichnen und darunter die Worte „Ja“ oder „Nein“ zu setzen.
-(3) Der Stimmzettel ist gültig ausgefüllt, wenn aus ihm eindeutig zu erkennen ist, welche wahlwerbende Gruppe die Wählerin oder der Wähler wählen wollte oder ob im Falle, dass nur eine wahlwerbende Gruppe angetreten ist, dieser Gruppe mit „Ja“ zugestimmt oder diese Gruppe mit „Nein“ abgelehnt wurde. Dies ist der Fall, wenn die Wählerin oder der Wähler in einem der neben jeder Bezeichnung der wahlwerbenden Gruppe vorgedruckten Kreise ein liegendes Kreuz oder ein anderes Zeichen mit Tinte, Farbstift oder Bleistift anbringt. Der Stimmzettel ist auch dann gültig ausgefüllt, wenn die Wahl der wahlwerbenden Gruppe auf andere Weise wie zB durch Anhaken, Unterstreichen oder sonstige Kennzeichnung einer wahlwerbenden Gruppe eindeutig zu erkennen ist.
-(4) Der Stimmzettel ist ungültig ausgefüllt, wenn
-- 1. er durch Abreißen eines Teiles derart beeinträchtigt ist, dass nicht mehr eindeutig hervorgeht, welche wahlwerbende Gruppe die Wählerin oder der Wähler wählen wollte oder
-- 2. keine wahlwerbende Gruppe angezeichnet und auch kein Name einer Wahlwerberin oder eines Wahlwerbers beigefügt ist oder
-- 3. zwei oder mehrere wahlwerbende Gruppen angezeichnet wurden oder
-- 4. aus dem von der Wählerin oder dem Wähler angebrachten Zeichen oder der sonstigen Kennzeichnung nicht eindeutig hervorgeht, welche wahlwerbende Gruppe sie oder er wählen wollte.
+(Anm.: § 139 entfallen mit LGBl. Nr. 8/2021)
 
 ## § 140
-<!-- {"label":"§ 140","id":"LBG40019028","since":"2017-05-01"} -->
+<!-- {"label":"§ 140","id":"LBG40023445","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
-**§ 140**
-**Verkündung des Wahlergebnisses**
-(1) Wenn die für die Wahlhandlung festgesetzte Zeit abgelaufen ist, hat die oder der Vorsitzende die Abstimmung für beendet zu erklären. Die Anzahl der auf die einzelnen wahlwerbenden Gruppen entfallenden Delegierten sind sodann mittels der Wahlzahl, die auf zwei Dezimalstellen zu berechnen ist, zu ermitteln.
-Die Wahlzahl wird wie folgt berechnet:
-- 1. die Zahlen der für jede wahlwerbende Gruppe abgegebenen gültigen Stimmen werden nach ihrer Größe geordnet nebeneinandergeschrieben; unter jede dieser Zahlen wird die Hälfte, unter diese ihr Drittel, Viertel und nach Bedarf auch ihr Fünftel usw. geschrieben. Als Wahlzahl gilt, wenn drei Delegierte zu wählen sind, die drittgrößte, bei vier Delegierten die viertgrößte usw. der angeschriebenen Zahlen;
-- 2. jeder wahlwerbenden Gruppe werden so viele Delegierte zugeschrieben, als die Wahlzahl in der Zahl der für sie abgegebenen gültigen Stimmen enthalten ist;
-- 3. haben nach dieser Berechnung mehrere wahlwerbende Gruppen den gleichen Anspruch auf eine Delegiertenstelle, so entscheidet das Los.
-(2) Die auf die wahlwerbende Gruppe entfallenden Delegiertenstellen sind den im Wahlvorschlag angegebenen Bewerberinnen und Bewerbern nach der Reihenfolge ihrer Nennung zuzuteilen. Die übrigen im Wahlvorschlag verzeichneten Personen gelten als Ersatzpersonen, die bei Ausfall oder Verhinderung einer oder eines Delegierten der Reihe nach an deren oder dessen Stelle rücken.
-(3) Erscheint eine Wahlwerberin oder ein Wahlwerber, die oder der in mehreren Wahlvorschlägen genannt ist, als mehrfach gewählt, so hat diese Person über Aufforderung der Wahlkommission sofort zu erklären, für welchen Wahlvorschlag sie sich entscheidet. Nach Abgabe ihrer Erklärung ist sie auf den anderen Listen zu streichen. Gibt die Wahlwerberin oder der Wahlwerber keine Erklärung ab, so ist diese Person auf sämtlichen Listen zu streichen.
-(4) Ist nur eine wahlwerbende Gruppe zur Wahl angetreten und hat die Mehrheit der abgegebenen Stimmzettel auf „Ja“ gelautet, so ist gemäß Abs. 2 vorzugehen. Hat die Mehrheit der abgegebenen Stimmzettel auf „Nein“ gelautet, so ist innerhalb von zwei Monaten ein neuerlicher Bezirksjagdtag für die Wahl der Delegierten einzuberufen.
-(5) Die oder der Vorsitzende der Wahlkommission hat das Wahlergebnis mündlich zu verkünden.
-(6) Über den Wahlvorgang ist von der Wahlkommission eine Niederschrift aufzunehmen. Diese hat
-- 1. die Namen der Mitglieder der Wahlkommission,
-- 2. den Beginn und das Ende der Wahlhandlung,
-- 3. die Beschlüsse der Wahlkommission während des Wahlvorganges,
-- 4. die Zahl der Abstimmenden,
-- 5. die Zahl der gültigen und ungültigen Stimmen,
-- 6. die Zahl der auf die einzelnen wahlwerbenden Gruppen entfallenden Stimmen,
-- 7. die Zahl der auf die einzelnen wahlwerbenden Gruppen entfallenden Delegierten und
-- 8. die Namen der gewählten Delegierten
-zu enthalten. Diese Niederschrift ist von den Mitgliedern der Wahlkommission zu unterfertigen.
+(Anm.: § 140 entfallen mit LGBl. Nr. 8/2021)
 
 ## § 141
-<!-- {"label":"§ 141","id":"LBG40019029","since":"2017-05-01"} -->
+<!-- {"label":"§ 141","id":"LBG40023446","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
-**§ 141**
-**Anfechtung der Wahl der Delegierten**
-(1) Das Wahlergebnis kann von allen im Jagdbezirk wahlberechtigten Mitgliedern des Burgenländischen Landesjagdverbandes und von jeder wahlwerbenden Gruppe, die sich an der Wahl beteiligt hat, sowohl wegen behaupteter Unrichtigkeit der Ermittlung des Wahlergebnisses, als auch wegen angeblich gesetzwidriger Vorgänge im Wahlverfahren, die auf das Wahlergebnis von Einfluss waren, angefochten werden.
-(2) Die Anfechtung der Wahl ist innerhalb von acht Tagen nach Verkündung des Wahlergebnisses (§ 140 Abs. 5) schriftlich bei der zuständigen Bezirksverwaltungsbehörde (im Jagdbezirk Eisenstadt bei der Bezirkshauptmannschaft Eisenstadt-Umgebung) einzubringen und binnen fünf Tagen samt den dazugehörigen Wahlakten der Landesregierung vorzulegen, die entscheidet.
-(3) Im Verfahren sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 -AVG, BGBl. Nr. 51/1991, in der Fassung des Gesetzes BGBl. I Nr. 161/2013, anzuwenden.
-(4) Auf Grund der Anfechtung ist die Wahl soweit für ungültig zu erklären, als Unrichtigkeiten der Ermittlung festgestellt oder Bestimmungen über das Wahlverfahren verletzt wurden und durch diese Rechtswidrigkeit das Wahlergebnis beeinflusst werden konnte.
+(Anm.: § 141 entfallen mit LGBl. Nr. 8/2021)
 
 ## § 142
-<!-- {"label":"§ 142","id":"LBG40019030","since":"2017-05-01"} -->
+<!-- {"label":"§ 142","id":"LBG40023447","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
-**§ 142**
-**Delegiertenausweis**
-Wurde das Wahlergebnis nicht angefochten oder über eine Beschwerde rechtskräftig entschieden, so ist allen gewählten Delegierten und Ersatzpersonen ein vom Vorsitz der Wahlkommission unterfertigter Ausweis auszuhändigen, der zur Stimmabgabe am Landesjagdtag berechtigt. Die Landesregierung hat im Verordnungsweg ein Muster festzulegen.
+(Anm.: § 142 entfallen mit LGBl. Nr. 8/2021)
 
 ## § 143
-<!-- {"label":"§ 143","id":"LBG40019031","since":"2017-05-01"} -->
+<!-- {"label":"§ 143","id":"LBG40023448","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
-**§ 143**
-**Wahl der Bezirksjägermeisterin oder des Bezirksjägermeisters und der Stellvertretung**
-(1) Die Delegierten haben nach Verkündung ihrer Wahl unter Leitung der Wahlkommission am Bezirksjagdtag in geheimer Wahl mit einfacher Stimmenmehrheit aus ihrer Mitte die Bezirksjägermeisterin oder den Bezirksjägermeister und deren oder dessen Stellvertretung zu wählen. Kommt bei der ersten Abstimmung keine Stimmenmehrheit zustande, ist eine Stichwahl durchzuführen. Bei dieser haben sich die Delegierten auf die beiden Personen zu beschränken, die bei der ersten Abstimmung die relativ meisten Stimmen erhalten haben. Bei Stimmengleichheit steht die Bezirksjägermeisterin oder der Bezirksjägermeister jenem Wahlvorschlag zu, der bei der Wahl die größte Stimmenanzahl erhalten hat. Wenn auch hier Stimmengleichheit gegeben ist, entscheidet das Los.
-(2) Muss der Bezirksjagdtag zu einer neuerlichen Wahl gemäß § 140 Abs. 4 zusammentreten, so erfolgt die Wahl der Bezirksjägermeisterin oder des Bezirksjägermeisters erst nach der Wahl der neuen Delegierten.
-(3) Die Vorsitzende oder der Vorsitzende der Wahlkommission hat das Wahlergebnis mündlich zu verkünden. Über die Durchführung der Wahl ist eine Niederschrift aufzunehmen.
+(Anm.: § 143 entfallen mit LGBl. Nr. 8/2021)
 
 ## § 144
-<!-- {"label":"§ 144","id":"LBG40019032","since":"2017-05-01"} -->
+<!-- {"label":"§ 144","id":"LBG40023449","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
-**§ 144**
-**Anfechtung der Wahl der Bezirksjägermeisterin oder des Bezirksjägermeisters und der Stellvertretung**
-(1) Das Wahlergebnis kann von allen Delegierten sowohl wegen behaupteter Unrichtigkeit der Ermittlung des Wahlergebnisses, als auch wegen angeblich gesetzwidriger Vorgänge im Wahlverfahren, die auf das Wahlergebnis von Einfluss waren, angefochten werden.
-(2) Die Anfechtung der Wahl ist innerhalb von acht Tagen nach Verkündung des Wahlergebnisses (§ 143 Abs. 3) schriftlich bei der Bezirksverwaltungsbehörde (im Jagdbezirk Eisenstadt bei der Bezirkshauptmannschaft Eisenstadt-Umgebung) einzubringen und binnen fünf Tagen samt den dazugehörigen Wahlakten der Landesregierung vorzulegen, die entscheidet. § 141 Abs. 3 und 4 sind anzuwenden.
+(Anm.: § 144 entfallen mit LGBl. Nr. 8/2021)
 
 ## § 145
-<!-- {"label":"§ 145","id":"LBG40019033","since":"2017-05-01"} -->
+<!-- {"label":"§ 145","id":"LBG40023450","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
-**§ 145**
-**Nähere Bestimmungen über die Wahlen**
-Konkretisierende Bestimmungen über die Durchführung der Wahlen können durch Verordnung der Landesregierung erlassen werden.
+(Anm.: § 145 entfallen mit LGBl. Nr. 8/2021)
 
 ## § 146
-<!-- {"label":"§ 146","id":"LBG40019034","since":"2017-05-01"} -->
+<!-- {"label":"§ 146","id":"LBG40023451","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
 **3. Abschnitt**
 **Wahl der Organe des Burgenländischen Landesjagdverbandes auf Landesebene**
-**§ 146**
-**Wahlrecht und Wählbarkeit**
-(1) Wahlberechtigt zur Vornahme der in § 121 Abs. 2 angeführten Wahlen sind die in den Landesjagdtag entsendeten Delegierten.
-(2) Wählbar bei den gemäß § 121 Abs. 2 vorzunehmenden Wahlen sind alle gemäß § 131 Abs. 2 wählbaren Verbandsmitglieder, die die österreichische Staatsbürgerschaft besitzen, gleichgültig welchem Bezirksjagdtag sie angehören.
-(3) Die Verbandsanwältin oder der Verbandsanwalt und deren oder dessen Vertretung müssen rechtskundig sein.
+(Anm.: § 146 entfallen mit LGBl. Nr. 8/2021)
 
 ## § 147
-<!-- {"label":"§ 147","id":"LBG40019035","since":"2017-05-01"} -->
+<!-- {"label":"§ 147","id":"LBG40023452","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
-**§ 147**
-**Wahlkommission**
-Zur Durchführung und Leitung der Wahlen, zur Entscheidung über das Wahlrecht und die Wählbarkeit sowie zur Feststellung des Wahlergebnisses ist eine Wahlkommission zu bestellen. Diese besteht aus dem Vorstand oder der Stellvertretung der für das Jagdwesen zuständigen Abteilung des Amtes der Landesregierung als Vorsitzende oder Vorsitzenden und vier weiteren Mitgliedern, die vom Vorsitz auf Vorschlag des Vorstandes des Burgenländischen Landesjagdverbandes zu bestellen sind. Die Bestimmungen der § 133 Abs. 4 und 5 sowie § 134 gelten sinngemäß.
+(Anm.: § 147 entfallen mit LGBl. Nr. 8/2021)
 
 ## § 148
-<!-- {"label":"§ 148","id":"LBG40019036","since":"2017-05-01"} -->
+<!-- {"label":"§ 148","id":"LBG40023453","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
-**§ 148**
-**Wahlausschreibung**
-Die Wahl ist vom Vorstand des Burgenländischen Landesjagdverbandes nach Anhörung der zuständigen Wahlkommission unter Bekanntgabe des Wahltages, der Uhrzeit und des Wahlortes gemäß den Bestimmungen des § 121 Abs. 4 auszuschreiben.
+(Anm.: § 148 entfallen mit LGBl. Nr. 8/2021)
 
 ## § 149
-<!-- {"label":"§ 149","id":"LBG40019037","since":"2017-05-01"} -->
+<!-- {"label":"§ 149","id":"LBG40023454","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
-**§ 149**
-**Wahlvorschläge**
-(1) Wahlvorschläge sind bei der Wahlkommission gemäß § 147 abzugeben. Für jeden Wahlgang ist je ein gesonderter Wahlvorschlag zu erstatten, und zwar für die Wahl
-- 1. des Vorsitzes (Landesjägermeisterin oder Landesjägermeister),
-- 2. der Stellvertreterin oder des Stellvertreters der Landesjägermeisterin oder des Landesjägermeisters,
-- 3. eines weiteren Vorstandsmitgliedes und eines Ersatzmitgliedes,
-- 4. von drei Mitgliedern und Ersatzmitgliedern des Finanzkontrollausschusses,
-- 5. der Verbandsanwältin oder des Verbandsanwaltes und der zwei Ersatzmitglieder.
-(2) 20 Delegierte können für alle oder für einzelne der in Abs. 1 genannten Organe eigene Wahlvorschläge erstatten.
-(3) Die Wahlvorschläge nach Abs. 1 und 2 sind spätestens vier Wochen vor der Wahl bei der Wahlkommission gemäß § 147 schriftlich einzubringen. Fällt das Ende dieser Frist auf einen Sonn- oder Feiertag, so ist der Arbeitstag danach als letzter Tag der Frist anzusehen. Nicht rechtzeitig eingebrachte Wahlvorschläge sind von der Wahlkommission als nicht zulässig zu bezeichnen. Zulässige Wahlvorschläge sind an der Amtstafel des Amtes der Landesregierung spätestens ab dem dritten Tag vor dem Wahltag kundzumachen. Hiebei sind überzählige Bewerberinnen und Bewerber für Organe gemäß Abs. 1 Z 3 bis 5 zu streichen.
+(Anm.: § 149 entfallen mit LGBl. Nr. 8/2021)
 
 ## § 150
-<!-- {"label":"§ 150","id":"LBG40019038","since":"2017-05-01"} -->
+<!-- {"label":"§ 150","id":"LBG40023455","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
-**§ 150**
-**Abstimmungsverfahren**
-(1) Wurden von der Wahlkommission mehrere Wahlvorschläge zugelassen, sind die Organe anlässlich eines Landesjagdtages (§ 121 Abs. 1) in geheimer Wahl zu wählen.
-(2) Wurden für alle Organe gemäß § 149 Abs. 1 getrennte Wahlvorschläge (Gesamtwahlvorschläge) erstattet, so ist über sie in einem Wahlgang abzustimmen. Als gewählt gelten die Bewerberinnen und Bewerber des Wahlvorschlages, für den die absolute Mehrheit der Delegiertenstimmen abgegeben wurde. Wird in diesem Wahlgang eine absolute Mehrheit nicht erreicht, wird im folgenden Wahlgang nur über die zwei Wahlvorschläge abgestimmt, auf die die meisten Stimmen entfielen. Bei Stimmengleichheit entscheidet das Los.
-(3) Wurden nur für einzelne Organe gemäß § 149 Abs. 1 getrennte Wahlvorschläge (Teilwahlvorschläge) erstattet, so ist über alle Organe einzeln abzustimmen. Erstattete Gesamtvorschläge sind in diesem Fall wie Teilwahlvorschläge für einzelne Organe zu behandeln. Als gewählt gilt die Bewerberin oder der Bewerber des Wahlvorschlages, für die oder den die absolute Mehrheit der Delegiertenstimmen abgegeben wurde. Wird in diesem Wahlgang eine absolute Mehrheit nicht erreicht, wird im folgenden Wahlgang nur über die zwei Wahlvorschläge abgestimmt, auf die die meisten Stimmen entfielen. Bei Stimmengleichheit entscheidet das Los. Erst nach Abschluss dieses Wahlvorganges über das betroffene Organ kann über den Wahlvorschlag für das nächste Organ abgestimmt werden. Es ist zwingend mit der Wahl des Vorsitzes zu beginnen.
-(4) Wurde nur ein Gesamtwahlvorschlag zugelassen bzw. gibt es für einzelne Organe nur einen zugelassenen Teilwahlvorschlag, so gilt dieser Wahlvorschlag als angenommen, wenn er in einem Abstimmungsverfahren die Mehrheit der abgegebenen Stimmen erlangt.
-(5) Bei den Abstimmungen sind die von der Wahlkommission vorbereiteten Stimmzettel zu verwenden.
-(6) Die Stimmzettel haben im Fall getrennter Wahlvorschläge
-- 1. für alle Organe (Gesamtwahlvorschläge) die wahlwerbenden Gruppen,
-- 2. für einzelne Organe (Teilwahlvorschläge) die Namen der Bewerberinnen und Bewerber
-zu enthalten. Im Falle nur eines Wahlvorschlages hat der Stimmzettel neben dem Wahlvorschlag die Worte „Ja“ oder „Nein“ zu enthalten.
-(7) Ein Stimmzettel ist gültig, wenn aus ihm eindeutig hervorgeht, dass der zur Abstimmung gebrachte Wahlvorschlag entweder die Zustimmung oder die Ablehnung der oder des Delegierten gefunden hat.
-(8) Über die Wahl ist eine Niederschrift unter sinngemäßer Anwendung des § 140 Abs. 6 aufzunehmen.
+(Anm.: § 150 entfallen mit LGBl. Nr. 8/2021)
 
 ## § 151
-<!-- {"label":"§ 151","id":"LBG40019039","since":"2017-05-01"} -->
+<!-- {"label":"§ 151","id":"LBG40023456","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
-**§ 151**
-**Verkündung des Wahlergebnisses**
-Das Wahlergebnis ist vom Vorsitz der Wahlkommission mündlich zu verkünden.
+(Anm.: § 151 entfallen mit LGBl. Nr. 8/2021)
 
 ## § 152
-<!-- {"label":"§ 152","id":"LBG40019040","since":"2017-05-01"} -->
+<!-- {"label":"§ 152","id":"LBG40023457","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
-**§ 152**
-**Anfechtung der Wahlen**
-(1) Das Wahlergebnis kann von allen Delegierten sowohl wegen behaupteter Unrichtigkeit der Ermittlung des Wahlergebnisses, als auch wegen angeblich gesetzwidriger Vorgänge im Wahlverfahren, die auf das Wahlergebnis von Einfluss waren, angefochten werden.
-(2) Die Anfechtung der Wahl ist innerhalb von acht Tagen nach Verkündung des Wahlergebnisses (§ 151) schriftlich beim Amt der Landesregierung einzubringen; darüber entscheidet die Landesregierung.
+(Anm.: § 152 entfallen mit LGBl. Nr. 8/2021)
 
 ## § 153
-<!-- {"label":"§ 153","id":"LBG40019041","since":"2017-05-01"} -->
+<!-- {"label":"§ 153","id":"LBG40023458","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
-**§ 153**
-**Verlautbarung des Wahlergebnisses**
-Wurde das Wahlergebnis nicht angefochten oder über etwa erhobene Beschwerden rechtskräftig entschieden, so hat die Landesjägermeisterin oder der Landesjägermeister das Wahlergebnis im Landesamtsblatt für das Burgenland zu verlautbaren.
+(Anm.: § 153 entfallen mit LGBl. Nr. 8/2021)
 
 ## § 154
-<!-- {"label":"§ 154","id":"LBG40019042","since":"2017-05-01"} -->
+<!-- {"label":"§ 154","id":"LBG40023459","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
-**§ 154**
-**Angelobung der Landesjägermeisterin oder des Landesjägermeisters und der Stellvertretung**
-Die Landesjägermeisterin oder der Landesjägermeister und die Stellvertretung sind nach rechtskräftiger Wahl durch den Landeshauptmann, im Verhinderungsfall durch das für das Jagdwesen zuständige Mitglied der Landesregierung auf die gewissenhafte Erfüllung ihrer Pflichten anzugeloben.
+(Anm.: § 154 entfallen mit LGBl. Nr. 8/2021)
 
 ## § 155
-<!-- {"label":"§ 155","id":"LBG40019043","since":"2017-05-01"} -->
+<!-- {"label":"§ 155","id":"LBG40023460","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
-**§ 155**
-**Nähere Bestimmungen über die Wahlen**
-Konkretisierende Bestimmungen über die Durchführung der Wahlen können durch Verordnung der Landesregierung erlassen werden.
+(Anm.: § 155 entfallen mit LGBl. Nr. 8/2021)
 
 ## § 156
-<!-- {"label":"§ 156","id":"LBG40023421","since":"2021-02-27","amended_by":"LGBl. Nr. 8/2021"} -->
+<!-- {"label":"§ 156","id":"LBG40023413","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
 **XII. Hauptstück**
 **Behörden, Jagdkataster und Jagdstatistik**
@@ -1938,7 +1691,7 @@ Konkretisierende Bestimmungen über die Durchführung der Wahlen können durch V
 (Anm.: § 157 entfallen mit LGBL. Nr. 74/2019)
 
 ## § 158
-<!-- {"label":"§ 158","id":"LBG40020350","since":"2018-11-30","amended_by":"LGBl. Nr. 63/2018"} -->
+<!-- {"label":"§ 158","id":"LBG40023414","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
 **§ 158**
 **Jagdkataster, digitale Abschusserfassung und Jagdstatistik**
@@ -1952,12 +1705,11 @@ Konkretisierende Bestimmungen über die Durchführung der Wahlen können durch V
 - 5. Abschusslistendaten (laufende Nummer, Wildart und Kategorie, Datum und Uhrzeit der Erlegung/Auffindung, Gewicht in Kilogramm, Name der Erlegerin/Finderin oder des Erlegers/Finders, Gründe für die Nichterfüllung des Abschussplanes)
 - 6. Daten zur Wildfleischuntersuchung (Name, Anschrift und Nummer der kundigen Person nach dem Lebensmittelsicherheits- und Verbraucherschutzgesetz - LMSVG, BGBl. I Nr. 13/2006, in der Fassung des Gesetzes BGBl. I Nr. 37/2018, Tag und Uhrzeit der Besichtigung/Untersuchung durch kundige Person, Beanstandungen, Art der Verwertung, Abnehmerinnen und Abnehmer, Daten zu veterinärfachlichen Untersuchungen)
 - 7. Wildschäden (Höhe der Wildschäden, Verursacherinnen und Verursacher und Art der Schäden), Angaben über die Art und Anzahl der Schadensfälle
-(4) Die Jagdausübungsberechtigten, vertreten durch die Jagdleiterin oder den Jagdleiter, oder die oder der Eigenjagdberechtigte oder die Jagdverwalterin oder der Jagdverwalter oder die Einzelpächterin oder der Einzelpächter haben die im Abs. 3 Z 3, 5, 6 und 7 genannten Daten in die von der Landesregierung bereit gestellte Datenbank einzugeben, wobei den dazu Verpflichteten ein Online-Zugang eingeräumt wird. Ebenso hat der Burgenländische Landesjagdverband die Mitteilungen gemäß § 68 Abs. 4 in diese Datenbank einzugeben.
+(4) Die Jagdausübungsberechtigten, vertreten durch die Jagdleiterin oder den Jagdleiter, oder die oder der Eigenjagdberechtigte oder die Jagdverwalterin oder der Jagdverwalter oder die Einzelpächterin oder der Einzelpächter haben die im Abs. 3 Z 3, 5, 6 und 7 genannten Daten in die von der Landesregierung bereit gestellte Datenbank einzugeben, wobei den dazu Verpflichteten ein Online-Zugang eingeräumt wird.
 (5) Die Bezirksverwaltungsbehörden sind im Rahmen ihrer Zuständigkeiten nach dem Gesetz ermächtigt, die Daten gemäß Abs. 3 gemeinsam zu verarbeiten. Die Erfüllung von Informations-, Auskunfts-, Berichtigungs-, Löschungs- und sonstigen Pflichten nach der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 314 vom 22.11.2016 S. 72, obliegt jedem Verantwortlichen hinsichtlich jener personenbezogenen Daten, die im Zusammenhang mit den von ihm wahrgenommenen Aufgaben verarbeitet werden. Nimmt eine betroffene Person ein Recht nach der Datenschutz- Grundverordnung gegenüber einem gemäß dem zweiten Satz unzuständigen Verantwortlichen wahr, ist sie an den zuständigen Verantwortlichen zu verweisen.
-(6) Die Bezirksverwaltungsbehörde kann die in der Jagddatenbank verarbeiteten Daten zur Erhebung und Bekämpfung von Seuchen und Krankheiten an die zuständigen Behörden gemäß den Bestimmungen des Lebensmittelsicherheits- und Verbraucherschutzgesetzes - LMSVG, BGBl. I Nr. 13/2006, in der Fassung des Gesetzes BGBl. I Nr. 37/2018, übermitteln. Ebenso dürfen die gemäß Abs. 3 Z 4, 5 und 7 erhobenen und verarbeiteten Daten an den Burgenländischen Landesjagdverband zur jährlichen Erstellung des „Jagdlichen Berichtes“ übermittelt werden.
-(7) Die Bezirksverwaltungsbehörde kann zusätzlich zu den Daten gemäß § 119 Abs. 7 die in der Jagddatenbank verarbeiteten Daten gemäß Abs. 3 an den Burgenländischen Landesjagdverband zur Erfüllung seiner gesetzlichen Aufgaben übermitteln. Zusätzlich kann die Bezirksverwaltungsbehörde Daten betreffend Jagdgebiete gemäß Abs. 3 Z 4 an die Organe des öffentlichen Sicherheitsdienstes aus Gründen der Verkehrssicherheit sowie die Daten des Abs. 3 Z 7 an die Forstbehörden gemäß den Bestimmungen des Forstgesetzes 1975, BGBl. Nr. 440/1975, in der Fassung des Gesetzes BGBl. I Nr. 56/2016, übermitteln.
+(6) Die Bezirksverwaltungsbehörde kann die in der Jagddatenbank verarbeiteten Daten zur Erhebung und Bekämpfung von Seuchen und Krankheiten an die zuständigen Behörden gemäß den Bestimmungen des Lebensmittelsicherheits- und Verbraucherschutzgesetzes - LMSVG, BGBl. I Nr. 13/2006, in der Fassung des Gesetzes BGBl. I Nr. 37/2018, übermitteln.
+(7) Zusätzlich kann die Bezirksverwaltungsbehörde Daten betreffend Jagdgebiete gemäß Abs. 3 Z 4 an die Organe des öffentlichen Sicherheitsdienstes aus Gründen der Verkehrssicherheit sowie die Daten des Abs. 3 Z 7 an die Forstbehörden gemäß den Bestimmungen des Forstgesetzes 1975, BGBl. Nr. 440/1975, in der Fassung des Gesetzes BGBl. I Nr. 56/2016, übermitteln.
 (8) Sowohl die Jagdgenossenschaft als auch die Gemeinden sind berechtigt jene Daten, die zur Durchführung der Wahlen gemäß § 23 erforderlich sind, zu verarbeiten.
-(9) Der Burgenländische Landesjagdverband ist berechtigt, die auf Grund dieses Gesetzes von ihm erhobenen Daten und die ihm von den Bezirksverwaltungsbehörden auf Grund dieses Gesetzes übermittelten Daten zu verarbeiten.
 
 ## § 159
 <!-- {"label":"§ 159","id":"LBG40019047","since":"2017-05-01"} -->
@@ -2142,7 +1894,7 @@ Die zur Leistung der Jagdabgabe Verpflichteten haben dem Amt der Burgenländisch
 - 3. § 3 Abs. 10 mit 1. Jänner 2023.
 
 ## § 171
-<!-- {"label":"§ 171","id":"LBG40024667","since":"2022-10-01","amended_by":"LGBl. Nr. 31/2022"} -->
+<!-- {"label":"§ 171","id":"LBG40024538","since":"2023-01-01","amended_by":"LGBl. Nr. 13/2022"} -->
 
 **§ 171**
 **Funktionsperioden, Bescheide, Verfahren**
