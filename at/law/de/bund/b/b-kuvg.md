@@ -13,7 +13,7 @@ language_status: "official"
 # Beamten-Kranken- und Unfallversicherungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40264463","since":"2022-09-01","amended_by":"BGBl. I Nr. 106/2024"} -->
+<!-- {"label":"§ 1","id":"NOR40264443","since":"2023-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **ERSTER TEIL**
 **Allgemeine Bestimmungen**
@@ -96,7 +96,7 @@ wenn sie auf Grund ihrer letzten Beschäftigung vor dem Anfall der Pension oder 
 - 4. dass es sich um eine Tätigkeit als Kunstschaffender, insbesondere als Künstler im Sinne des § 2 Abs. 1 des Künstler-Sozialversicherungsfondsgesetzes, handelt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40264465","since":"2021-12-04","amended_by":"BGBl. I Nr. 106/2024"} -->
+<!-- {"label":"§ 2","id":"NOR40264444","since":"2023-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Ausnahmen von der Krankenversicherung**
 § 2. (1) Von der Krankenversicherung sind – unbeschadet Abs. 2 – jeweils nur hinsichtlich der, von den folgenden Ausnahmetatbeständen umfassten Tätigkeiten ausgenommen:
@@ -145,7 +145,7 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 § 4. Die Dienstnehmer einer gesetzlichen beruflichen Vertretung, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs sowie der Wiener Börsekammer und der Kammer der Börse für landwirtschaftliche Produkte in Wien, auf die die in § 1 Abs. 1 Z. 2 lit. a und b genannten Voraussetzungen zutreffen und bei denen nicht ein Ausnahmegrund nach § 2 Abs. 1 Z. 2 bzw. § 3 Z. 2 gegeben ist, sind auf Antrag des Dienstgebers durch Verordnung des Bundesministers für soziale Verwaltung in die Kranken- bzw. Unfallversicherung nach diesem Bundesgesetz einzubeziehen, wenn der Einbeziehung nicht öffentliche Rücksichten vom Gesichtspunkt der Sozialversicherung entgegenstehen. Im Falle der Einbeziehung der Dienstnehmer einer gesetzlichen beruflichen Vertretung, der Präsidentenkonferenz der Landwirtschaftskammern Österreichs sowie der Wiener Börsekammer und der Kammer der Börse für landwirtschaftliche Produkte in Wien in die Krankenversicherung sind auch diejenigen Personen versichert, die auf Grund eines früheren Dienstverhältnisses von dieser gesetzlichen beruflichen Vertretung (der Präsidentenkonferenz der Landwirtschaftskammern Österreichs, der Wiener Börsekammer bzw. der Kammer der Börse für landwirtschaftliche Produkte in Wien) Ruhe(Versorgungs)bezüge erhalten, sofern sie ihren Wohnsitz im Inland haben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40262630","since":"2022-09-01","amended_by":"BGBl. I Nr. 64/2024"} -->
+<!-- {"label":"§ 5","id":"NOR40262631","since":"2023-01-01","amended_by":"BGBl. I Nr. 64/2024"} -->
 
 **Beginn der Versicherung**
 § 5. (1) Die Versicherung beginnt, unabhängig von der Erstattung der Anmeldung,
@@ -163,7 +163,7 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 (3) Nach Wegfall eines Ausnahmegrundes nach den §§ 2 und 3 beziehungsweise nach dem Ende des Urlaubes gegen Einstellung der Bezüge, der die Unterbrechung der Krankenversicherung bewirkt (§ 7), beginnt die Versicherung mit dem dem Wegfall des Ausnahme(Unterbrechungs)grundes folgenden Tag. Abweichend davon beginnt die Versicherung nach Wegfall des Ausnahmegrundes nach § 2 Abs. 1 Z 5 mit dem Tag des Wegfalles dieses Ausnahmegrundes.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40262634","since":"2022-09-01","amended_by":"BGBl. I Nr. 64/2024"} -->
+<!-- {"label":"§ 6","id":"NOR40262635","since":"2023-01-01","amended_by":"BGBl. I Nr. 64/2024"} -->
 
 **Ende der Versicherung**
 § 6. (1) Die Versicherung endet
@@ -193,12 +193,12 @@ Krankenfürsorgeeinrichtung der Beamten der Stadtgemeinde Hallein;
 (3) Eine Unterbrechung der Unfallversicherung tritt nicht ein für den Zeitraum, in dem Versicherte während einer Karenz nach dem MSchG, nach dem VKG, nach gleichartigen landesgesetzlichen Regelungen oder während eines Frühkarenzurlaubes für Väter an beruflichen Aus- und Fortbildungsveranstaltungen teilnehmen, soweit dieser Besuch geeignet ist, das berufliche Fortkommen der/des Versicherten zu fördern.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40211567","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 7a","id":"NOR40243375","since":"2023-01-01","amended_by":"BGBl. I Nr. 60/2022"} -->
 
 **Selbstversicherung bei geringfügiger Beschäftigung**
 § 7a. (1) Personen, die nach § 2 Abs. 1 Z 5 von der Krankenversicherung nach diesem Bundesgesetz ausgenommen und auch sonst weder in der Krankenversicherung noch in der Pensionsversicherung nach diesem oder einem anderen Bundesgesetz pflichtversichert sind, können sich, solange sie ihren Wohnsitz im Inland haben, auf Antrag selbstversichern. Die Pensionsversicherung nach § 8 Abs. 1 Z 2 lit. g ASVG, nach § 3 Abs. 3 Z 4 GSVG und nach § 4a Z 4 BSVG gilt nicht als Pflichtversicherung im Sinne des ersten Satzes. Ausgeschlossen von dieser Selbstversicherung sind jedoch die im § 56 Abs. 9 und 10 genannten Personen sowie Personen, die einen bescheidmäßig zuerkannten Anspruch auf eine laufende Leistung aus einer eigenen gesetzlichen Pensionsversicherung haben.
 (2) Die Selbstversicherung erstreckt sich
-- 1. für die in § 1 Abs. 1 Z 5, 17, 21, 22, 25 bis 28, 31 bis 33 und 37 genannten Personen auf die Krankenversicherung nach diesem Bundesgesetz und auf die Pensionsversicherung nach den für die Pensionsversicherung von Selbstversicherten nach § 19a ASVG geltenden Bestimmungen;
+- 1. für die in § 1 Abs. 1 Z 5, 17, 21, 22, 25 bis 28, 31 bis 33, 37 und 39 genannten Personen auf die Krankenversicherung nach diesem Bundesgesetz und auf die Pensionsversicherung nach den für die Pensionsversicherung von Selbstversicherten nach § 19a ASVG geltenden Bestimmungen;
 - 2. für alle nicht in Z 1 genannten Personen auf die Krankenversicherung nach diesem Bundesgesetz.
 (3) Die Selbstversicherung in der Krankenversicherung hat die gleichen Rechtswirkungen wie eine Pflichtversicherung, soweit im Folgenden nichts anderes bestimmt ist.
 (4) Die Selbstversicherung beginnt
@@ -291,7 +291,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 12a. Die zum Zweck der Ermittlung und Erfassung der zur Durchführung einer Befragung der Kammerzugehörigen im Jahr 1996 notwendigen personenbezogenen Daten (§ 45a des Arbeiterkammergesetzes 1992) sind von den Dienstgebern der Versicherungsanstalt innerhalb der im § 11 genannten Fristen zu melden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40211572","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 13","id":"NOR40243376","since":"2023-01-01","amended_by":"BGBl. I Nr. 60/2022"} -->
 
 **Dienstgeber**
 § 13. (1) Als Dienstgeber im Sinne dieses Bundesgesetzes gilt
@@ -302,7 +302,8 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 4. bei den in § 1 Abs. 1 Z 7, 12, 14 lit. b, 34 lit. c und 36 genannten Versicherten die Körperschaft beziehungsweise die Einrichtung, die die dort bezeichneten Pensionsleistungen gewährt;
 - 5. bei den nach § 4 durch Verordnung einbezogenen Versicherten die Einrichtung, die mit dem Versicherten den Dienstvertrag abgeschlossen hat, beziehungsweise die Einrichtung, die den Ruhe(Versorgungs)bezug gewährt, soweit es sich jedoch um einen Pensionsbestandteil gemäß § 19 Abs. 2 Z 2 handelt, der Versicherungsträger, der die Pension auszahlt;
 - 6. bei den im § 1 Abs. 1 Z 18, 29 und 30 genannten Versicherten der die jeweilige Pension auszahlende Versicherungsträger;
-- 7. bei den in § 1 Abs. 1 Z 19 und 21 genannten Versicherten die Universität (Universität der Künste) der der (die) Versicherte angehört.
+- 7. bei den im § 1 Abs. 1 Z 19 und 21 genannten Versicherten die Universität (Universität der Künste) der der (die) Versicherte angehört;
+- 8. bei den in § 1 Abs. 1 Z 39 genannten Versicherten die GeoSphere Austria – Bundesanstalt für Geologie, Geophysik, Klimatologie und Meteorologie nach § 2 GSAG.
 (2) Die Erfüllung der Pflichten des Dienstgebers obliegt
 - 1. bezüglich der in § 1 Abs. 1 Z 8, 9, 10 lit. a, 11, 15 und 16 genannten Versicherten dem Bund bzw. dem Land, dessen Landtag, Landesregierung oder Landes-(Stadt)Schulrat der Versicherte angehört;
 - 2. bezüglich der in § 1 Abs. 1 Z 10 lit. b genannten Versicherten der Gemeinde, deren Gemeindevertretung der Versicherte angehört bzw. in der er als Ortsvorsteher (Ortsvertreter) tätig ist;
@@ -357,7 +358,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 § 18. Die Mittel zur Bestreitung der Aufwendungen in der Krankenversicherung nach diesem Bundesgesetz werden, soweit sie nicht durch sonstige Einnahmen gedeckt sind, durch Beiträge der Dienstgeber und der Dienstnehmer aufgebracht.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40211575","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 19","id":"NOR40243377","since":"2023-01-01","amended_by":"BGBl. I Nr. 60/2022"} -->
 
 **Beitragsgrundlage**
 § 19. (1) Grundlage für die Bemessung der allgemeinen Beiträge ist
@@ -374,7 +375,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 - 4. für die in § 1 Abs. 1 Z. 12 genannten Versicherten die dort bezeichneten Leistungen;
 - 5. für die im § 1 Abs. 1 Z 17 genannten Versicherten das Entgelt im Sinne des § 49 ASVG sowie Vergütungen für sonstige Tätigkeiten, zu denen der Versicherte durch den Dienstgeber oder dessen Beauftragten herangezogen wurde;
 - 6. für die im § 1 Abs. 1 Z 19 genannten Versicherten der Ausbildungsbeitrag nach § 6f des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste einschließlich einer gesonderten Abgeltung für die Mitwirkung an der Durchführung der Aufgaben der Universität (Universität der Künste) im Rahmen der Teilrechtsfähigkeit;
-- 7. für die in § 1 Abs. 1 Z 21, 22, 25 bis 28, 31 bis 33, 34 lit. a und b, 35, 37 und 38 sowie § 1 Abs. 6 genannten Versicherten das Entgelt im Sinne des § 49 ASVG;
+- 7. für die in § 1 Abs. 1 Z 21, 22, 25 bis 28, 31 bis 33, 34 lit. a und b, 35, 37, 38 und 39 sowie § 1 Abs. 6 genannten Versicherten das Entgelt im Sinne des § 49 ASVG;
 - 8. für die in § 1 Abs. 1 Z 23 genannten Versicherten der Beitrag nach § 3a Abs. 5 des Lehrbeauftragtengesetzes.
 (2) Für die nach § 4 durch Verordnung einbezogenen Versicherten gelten, soweit es sich um Dienstnehmer handelt, die Bestimmungen des Abs. 1 Z. 1 entsprechend. Soweit es sich um Empfänger von Pensionsleistungen handelt, ist für die Bemessung der Beiträge
 - 1. Abs. 1 Z 2 sinngemäß anzuwenden, wobei Bestandteile der Pensionsleistung gemäß Z 2 außer Betracht bleiben;
@@ -387,9 +388,10 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (8) Monatliche Beitragsgrundlage für die in der Krankenversicherung nach § 7a Selbstversicherten ist der Betrag gemäß § 5 Abs. 2 ASVG.
 (___________________
 Anm. 1: die Höchstbeitragsgrundlage beträgt
-gemäß BGBl. II Nr. 348/2019 für 2020: 5 370,00 €
-gemäß BGBl. II Nr. 576/2020 für 2021: 5 550,00 €
-gemäß BGBl. II Nr. 590/2021 für 2022: 5 670,00 €)
+gemäß BGBl. II Nr. 459/2022 für 2023: 5 850,00 €
+gemäß BGBl. II Nr. 407/2023 für 2024: 6 060,00 €
+gemäß BGBl. II Nr. 417/2024 für 2025: 6 450,00 €
+gemäß BGBl. II Nr. 263/2025 für 2026: 6 930,00 €)
 
 ## § 19a
 <!-- {"label":"§ 19a","id":"NOR40066228","since":"2006-01-01","amended_by":"BGBl. I Nr. 71/2005"} -->
@@ -533,7 +535,7 @@ Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels d
 (2) Abweichend von Abs. 1 ist für Lehrlinge für die Dauer des gesamten Lehrverhältnisses sowie für Personen, die das 60. Lebensjahr vollendet haben und nach § 1 Abs. 1 Z 25 bis 28, 31 bis 33, 34 lit. a und b sowie 35 und 37 pflichtversichert sind, der Beitrag zur Unfallversicherung aus Mitteln der Unfallversicherung zu zahlen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40211582","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 26","id":"NOR40243378","since":"2023-01-01","amended_by":"BGBl. I Nr. 60/2022"} -->
 
 **Beitragsgrundlage**
 § 26. (1) Grundlage für die Bemessung der Beiträge ist (sind)
@@ -545,7 +547,7 @@ Eine Zurechnung zum Nettoeinkommen erfolgt nur in der Höhe eines Vierzehntels d
   - e) finanzielle Zuwendungen, die eine (ausgegliederte) Einrichtung ihr zur Dienstleistung zugewiesenen Bundes-(Landes-, Gemeinde)Bediensteten gewährt;
 - 2. für die in § 1 Abs. 1 Z. 3 genannten Versicherten die Dienstbezüge, soweit diese nach den Bestimmungen des Bundestheaterpensionsgesetzes als Ruhegenußermittlungsgrundlage gelten;
 - 3. für die in § 1 Abs. 1 Z 8 bis 10 lit. a, 11 und 16 genannten Versicherten der auf den Kalendermonat entfallende Teil der Entschädigung, die auf Grund der in Betracht kommenden gesetzlichen Vorschrift gebührt; § 19 Abs. 1 Z 3 zweiter Halbsatz ist anzuwenden;
-- 4. für die im § 1 Abs. 1 Z 17, 21, 22, 25 bis 28, 31 bis 33, 34 lit. a und b, 35 und 37 genannten Versicherten das Entgelt im Sinne des § 49 ASVG;
+- 4. für die im § 1 Abs. 1 Z 17, 21, 22, 25 bis 28, 31 bis 33, 34 lit. a und b, 35, 37 und 39 genannten Versicherten das Entgelt im Sinne des § 49 ASVG;
 - 5. für die im § 1 Abs. 1 Z 19 genannten Versicherten der Ausbildungsbeitrag nach § 6f des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste einschließlich einer gesonderten Abgeltung für die Mitwirkung an der Durchführung der Aufgaben der Universität (Unversität der Künste) im Rahmen der Teilrechtsfähigkeit;
 - 6. für die in § 1 Abs. 1 Z 23 genannten Versicherten der Beitrag nach § 3a Abs. 5 des Lehrbeauftragtengesetzes.
 (2) Sonderzahlungen sind bei der Bemessung der Beiträge außer Betracht zu lassen.
@@ -654,12 +656,12 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 29,25 €)
 § 30. Für die Befreiung von Abgaben gelten die Bestimmungen der §§ 109 und 110 des Allgemeinen Sozialversicherungsgesetzes entsprechend.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR40242809","since":"2022-03-19","amended_by":"BGBl. I Nr. 32/2022"} -->
+<!-- {"label":"§ 30a","id":"NOR40243379","since":"2023-01-01","amended_by":"BGBl. I Nr. 60/2022"} -->
 
 **Abschnitt VI**
-**Sonderbestimmungen über das Versicherungs-, Melde- und Beitragsrecht der Versicherten nach § 1 Abs. 1 Z 17 bis 19, 21 bis 30 und 31 bis 33, 37 und 38 sowie Abs. 6**
+**Sonderbestimmungen über das Versicherungs-, Melde- und Beitragsrecht der Versicherten nach § 1 Abs. 1 Z 17 bis 19, 21 bis 30, 31 bis 33 und 37 bis 39 sowie Abs. 6**
 **Anwendung von Bestimmungen der Abschnitte II, IV und V des Ersten Teiles des Allgemeinen Sozialversicherungsgesetzes**
-§ 30a. (1) Unbeschadet der Geltung der Bestimmungen des Ersten Teiles für die gemäß § 1 Abs. 1 Z 17 bis 19 und 21 bis 30, und 31 bis 33, 37 und 38 sowie Abs. 6 Versicherten sind für diesen Personenkreis folgende Bestimmungen des Allgemeinen Sozialversicherungsgesetzes anzuwenden:
+§ 30a. (1) Unbeschadet der Geltung der Bestimmungen des Ersten Teiles für die gemäß § 1 Abs. 1 Z 17 bis 19, 21 bis 33 und 37 bis 39 sowie Abs. 6 Versicherten sind für diesen Personenkreis folgende Bestimmungen des Allgemeinen Sozialversicherungsgesetzes anzuwenden:
 Vorläufiger Beginn der Krankenversicherung für Pensionisten nach § 10 Abs. 7,
 Verlängerung bzw. Weiterbestand der Pflichtversicherung nach § 11 Abs. 2,
 Wirkung der An- und Abmeldung der Pflichtversicherten nach § 33 Abs. 1 zweiter Satz,
@@ -1316,7 +1318,7 @@ notwendig sind und sich nicht aus der Benützung öffentlicher Verkehrsmittel in
 § 83a. § 31c ASVG ist mit der Maßgabe anzuwenden, dass in der Satzung vorzusehen ist, von welchen anspruchsberechtigten Personen ein Service-Entgelt einzuheben ist. Die Satzung hat hiebei auf die finanzielle Leistungsfähigkeit der Versicherungsanstalt Bedacht zu nehmen.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40262636","since":"2022-09-01","amended_by":"BGBl. I Nr. 64/2024"} -->
+<!-- {"label":"§ 84","id":"NOR40262637","since":"2023-01-01","amended_by":"BGBl. I Nr. 64/2024"} -->
 
 **3. Unterabschnitt**
 **Sonderbestimmungen über das Leistungsrecht der Versicherten nach § 1 Abs. 1 Z 17 bis 33, 37 und 38 sowie Abs. 6(Anm. 1) sowie der Selbstversicherten nach § 7a Abs. 2 Z 1 mit Ausnahme der in § 1 Abs. 1 Z 5 genannten Personen**
@@ -1446,14 +1448,14 @@ Anm. 1: Art. 4 Z 70 der Novelle BGBl. I Nr. 100/2018 lautet: „In der Überschr
 (3) Eine Krankheit, die ihrer Art nach nicht in Anlage 1 zum Allgemeinen Sozialversicherungsgesetz im Sinne des Abs. 1 oder 2 enthalten ist, gilt im Einzelfall als Berufskrankheit, wenn die Versicherungsanstalt auf Grund gesicherter wissenschaftlicher Erkenntnisse feststellt, daß diese Krankheit ausschließlich oder überwiegend durch die Verwendung schädigender Stoffe oder Strahlen bei einer vom Versicherten ausgeübten Beschäftigung oder bei einem Auslandseinsatz (§ 91 Abs. 2) entstanden ist; diese Feststellung bedarf zu ihrer Wirksamkeit der Zustimmung des Bundesministeriums für soziale Verwaltung.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40206256","since":"2018-07-01","amended_by":"BGBl. I Nr. 54/2018"} -->
+<!-- {"label":"§ 93","id":"NOR40243381","since":"2023-01-01","amended_by":"BGBl. I Nr. 60/2022"} -->
 
 **Bemessungsgrundlage**
 § 93. (1) Bemessungsgrundlage ist unbeschadet der Bestimmungen der Abs. 2, 3, 3a und 3b das Gehalt (der sonstige monatliche Bezug) bzw. die Entschädigung des Versicherten im Zeitpunkt des Eintrittes des Versicherungsfalles einschließlich der ruhegenußfähigen (pensionsfähigen) Zulagen, der Zulagen, die Anspruch auf eine Zulage zum Ruhegenuß (zur Pension) begründen, allfällige Teuerungszulagen und finanzielle Zuwendungen einer (ausgegliederten) Einrichtung, ausgenommen die anspruchsbegründenden Nebengebühren im Sinne des Pensionsgesetzes 1965. Kürzungen des Gehaltes (des sonstigen monatlichen Bezuges) im Einzelfall auf Grund dienstrechtlicher Vorschriften bleiben außer Betracht.
 (1a) Bei der Ermittlung der Bemessungsgrundlage hat eine Wiedereingliederungsteilzeit außer Betracht zu bleiben.
 (2) Bemessungsgrundlage für die im § 1 Abs. 1 Z. 3 genannten Versicherten ist ihr Dienstbezug im Zeitpunkt des Eintrittes des Versicherungsfalles, soweit dieser nach den Bestimmungen des Bundestheaterpensionsgesetzes, BGBl. Nr. 159/1958, als Ruhegenußermittlungsgrundlage gilt.
 (3) Bemessungsgrundlage für die in § 1 Abs. 1 Z. 10 lit. b, 13 und 15 genannten Versicherten ist der Betrag von 188,95 €.
-(3a) Bemessungsgrundlage für die im § 1 Abs. 1 Z 17, 21 und 22 genannten Versicherten ist ihr Entgelt im Sinne des § 49 ASVG im Monat des Eintrittes des Versicherungsfalles.
+(3a) Bemessungsgrundlage für die im § 1 Abs. 1 Z 17, 21 , 22 und 39 genannten Versicherten ist ihr Entgelt im Sinne des § 49 ASVG im Monat des Eintrittes des Versicherungsfalles.
 (3b) Die Bemessungsgrundlage für die im § 91 Abs. 2 genannten Personen ist, sofern die betreffende Person nicht nach diesem Bundesgesetz unfallversichert ist, nach § 181a Abs. 2 erster Satz ASVG oder nach § 182 ASVG zu ermitteln.
 (3c) Bemessungsgrundlage für die in § 7 Abs. 3 genannten Personen ist die letzte unmittelbar vor der Karenzierung bestandene Beitragsgrundlage.
 (4) Die Bemessungsgrundlage nach Abs. 1 bis 3c ändert sich jeweils um den auf eine Dezimalstelle gerundeten Hundertsatz, um den sich der Referenzbetrag nach § 3 Abs. 4 des Gehaltsgesetzes 1956 ändert. Die Renten sind unter Berücksichtigung der neuen Bemessungsgrundlage von Amts wegen festzustellen.
@@ -1913,7 +1915,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 (5) Die Versicherungsanstalt kann, soweit eine im Verhältnis zu den Versicherten und den Dienstgeber/inne/n örtlich nahe Verwaltung zweckmäßig ist, Außenstellen einrichten.
 
 ## § 132
-<!-- {"label":"§ 132","id":"NOR40244932","since":"2020-01-03","amended_by":"BGBl. I Nr. 92/2022"} -->
+<!-- {"label":"§ 132","id":"NOR40247783","since":"2023-01-01","amended_by":"BGBl. I Nr. 179/2022"} -->
 
 **Versicherungsvertreter/innen**
 § 132. (1) Die Verwaltungskörper bestehen aus Vertreter/inne/n der Dienstnehmer/innen und der Dienstgeber/innen (Versicherungsvertreter/innen).
@@ -1940,7 +1942,7 @@ Die unter lit. c genannte Voraussetzung entfällt, wenn
 (2) Der Versicherungsvertreter/die Versicherungsvertreterin hat von der Annahme seiner/ihrer Entsendung (§ 133) die Versicherungsanstalt nachweislich in Kenntnis zu setzen und ist unbeschadet des § 137 zweiter Satz ab dem Zeitpunkt des Einlangens dieser Mitteilung bei der Versicherungsanstalt zur Ausübung seines/ihres Amtes ab dem Zeitpunkt, ab dem er/sie entsandt ist, berechtigt.
 
 ## § 135
-<!-- {"label":"§ 135","id":"NOR40211604","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 135","id":"NOR40247784","since":"2023-01-01","amended_by":"BGBl. I Nr. 179/2022"} -->
 
 **Enthebung von Versicherungsvertreter/inne/n**
 § 135. (1) Ein Versicherungsvertreter/eine Versicherungsvertreterin ist seines/ihres Amtes zu entheben:
@@ -2090,11 +2092,11 @@ nur dann fassen, wenn ein Bedarf für das jeweilige Bauvorhaben besteht. Die Bed
 (6) Die Träger der Sozialversicherung und der Dachverband haben den Jahresbericht im Internet nach den Weisungen gemäß Abs. 5 zu veröffentlichen. Die von der Hauptversammlung beschlossene Erfolgsrechnung ist jedenfalls binnen vier Monaten nach der Beschlussfassung im Internet zu verlautbaren.
 
 ## § 151a
-<!-- {"label":"§ 151a","id":"NOR40211641","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 151a","id":"NOR40243382","since":"2023-01-01","amended_by":"BGBl. I Nr. 60/2022"} -->
 
 **Gebarungsaufzeichnungen**
 § 151a. Die Versicherungsanstalt hat getrennte Aufzeichnungen über die Gebarung der in der Kranken-, Pensions- und Unfallversicherung
-- 1. der nach § 1 Abs. 1 Z 1 bis 24 sowie
+- 1. der nach § 1 Abs. 1 Z 1 bis 24 und 39 sowie
 - 2. der nach § 1 Abs. 1 Z 25 bis 36
 pflichtversicherten Personen zu führen. Die nach § 1 Abs. 1 Z 37 pflichtversicherten Personen sind dabei in der Krankenversicherung der Personengruppe nach Z 1, in der Pensions- und Unfallversicherung der Personengruppe nach Z 2 zuzurechnen. Die nach § 1 Abs. 1 Z 38 und Abs. 6 pflichtversicherten Personen sind dabei jeweils jener Personengruppe zuzurechnen, der sie als Dienstnehmer/innen angehören würden.
 
