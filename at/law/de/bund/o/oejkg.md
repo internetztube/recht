@@ -13,30 +13,31 @@ language_status: "official"
 # Österreichisch-Jüdisches Kulturerbegesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40231853","since":"2020-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40256601","since":"2023-01-01","amended_by":"BGBl. I Nr. 131/2023"} -->
 
 **Zielsetzung**
-§ 1. Der Bund leistet der Israelitischen Religionsgesellschaft jährlich eine Zuwendung in Höhe von vier Millionen Euro; diese hat der nachhaltigen Realisierung folgender Ziele für ein lebendiges jüdisches Leben zu dienen:
+§ 1. Der Bund leistet der Israelitischen Religionsgesellschaft jährlich eine finanzielle Zuwendung aus Mitteln des Bundes; diese hat der nachhaltigen Realisierung folgender Ziele für ein lebendiges jüdisches Leben zu dienen:
 - 1. Schutz jüdischer Einrichtungen,
-- 2. Erhaltung und Pflege des gemeinsamen zukunftsorientierten österreichisch-jüdischen materiellen und immateriellen Kulturerbes,
-- 3. Aufrechterhaltung des jüdischen Gemeindelebens und seiner Struktur in Österreich,
-- 4. Dialog der Religionen,
-- 5. Förderung von Projekten mit und zugunsten der jungen Generation und
-- 6. Förderung von Initiativen des gesellschaftlichen Austausches und des Zusammenhalts.
+- 2. Erhaltung, Pflege und Zugänglichmachung des gemeinsamen zukunftsorientierten österreichisch-jüdischen materiellen und immateriellen Kulturerbes,
+- 3. Aufrechterhaltung und Förderung des jüdischen Gemeindelebens im gesamten Bundesgebiet und seiner Struktur,
+- 4. Dialog der Kulturen und Religionen,
+- 5. Förderung von Bildung, Bildungs- und Sporteinrichtungen sowie von Projekten und Maßnahmen mit und zugunsten der jungen Generation einschließlich Stipendien für Mitglieder der jüdischen Gemeinde für jüdische Bildung,
+- 6. Förderung von Initiativen des gesellschaftlichen Austausches und des sozialen Zusammenhalts.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40231854","since":"2020-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40256602","since":"2023-01-01","amended_by":"BGBl. I Nr. 131/2023"} -->
 
-**Art der Auszahlung**
-§ 2. Die in § 1 genannte Zuwendung ist in vier jährlichen Teilbeträgen zu je einer Million Euro jeweils zum Ende der Monate März, Juni, September und November vom Bundeskanzleramt an die Israelitische Religionsgesellschaft anzuweisen.
+**Art und Höhe der Auszahlung**
+§ 2. (1) Die in § 1 genannte Zuwendung in Höhe von jährlich sieben Millionen Euro ist in vier gleichen Teilbeträgen jeweils zum Ende der Monate März, Juni, September und November vom Bundeskanzleramt an die Israelitische Religionsgesellschaft anzuweisen.
+(2) Die Zuwendung kann nach einer erfolgten Evaluierung und Anhörung der Israelitischen Religionsgesellschaft, erstmals mit 1. Jänner 2027, angepasst werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40231855","since":"2020-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40256603","since":"2023-01-01","amended_by":"BGBl. I Nr. 131/2023"} -->
 
 **Berichtslegung und Evaluierung**
 § 3. (1) Bis zum 31. Mai jeden Kalenderjahres ist dem Bundeskanzleramt von der Israelitischen Religionsgesellschaft der zahlenmäßige Nachweis über die zweckgebundene Verwendung der Zuwendung im vorangegangenen Kalenderjahr zu übermitteln und ein Bericht über die zur Erreichung der in § 1 genannten Ziele gesetzten Maßnahmen vorzulegen. Der zahlenmäßige Nachweis hat durch eine von einem unabhängigen Wirtschaftsprüfer oder einer unabhängigen Wirtschaftsprüferin oder einer unabhängigen Wirtschaftsprüfungsgesellschaft unterzeichnete, systematische Belegaufstellung in Höhe der gewährten Zuwendung zu erfolgen und die Bestätigung dieses Wirtschaftsprüfers oder dieser Wirtschaftsprüferin oder dieser Wirtschaftsprüfungsgesellschaft zu enthalten, dass den angeführten Belegen die entsprechenden Zuwendungsmittel tatsächlich zugrunde liegen und diese zweckgebunden verwendet wurden.
 (2) Erfolgt der Nachweis nicht fristgerecht oder nicht vollständig, so kann der Israelitischen Religionsgesellschaft die Nachreichung der ausständigen Nachweise innerhalb einer angemessenen Frist mit der Wirkung aufgetragen werden, dass bei Unterbleiben der Nachreichung die im entsprechenden Berichtszeitraum erfolgte Zuwendung, soweit für deren zweckgebundene Verwendung kein oder kein vollständiger Nachweis erbracht wurde, zurückzuzahlen ist und die Auszahlung der folgenden Teilbeträge bis zum vollständigen Nachweis unterbleibt.
-(3) Die Höhe der Zuwendung gemäß § 1 ist nach drei Jahren ab dem Inkrafttreten dieses Bundesgesetzes einer Evaluierung zu unterziehen.
+(3) Die Höhe der Zuwendung gemäß § 1 ist nach drei Jahren ab dem Inkrafttreten dieses Bundesgesetzes einer Evaluierung zu unterziehen. Danach hat alle vier Jahre eine neuerliche Evaluierung zu erfolgen. Eine Anpassung der Zuwendung gemäß § 2 Abs. 1 tritt rückwirkend zum 1. Jänner des Jahres, in dem die Evaluierung zu erfolgen hat, in Kraft.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40231856","since":"2020-01-01"} -->
