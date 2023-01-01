@@ -13,7 +13,7 @@ language_status: "official"
 # Burgenländisches Heilvorkommen- und Kurortegesetz 1963
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40010528","since":"1998-01-16","amended_by":"LGBl. Nr. 2/1998"} -->
+<!-- {"label":"§ 1","id":"LBG40024931","since":"2023-01-01","amended_by":"LGBl. Nr. 61/2022"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
@@ -32,6 +32,14 @@ language_status: "official"
 (8) Neben den im Abs. 7 genannten Behandlungsarten ist auch die Anwendung solcher Zusatztherapien zulässig, die zur Ergänzung der Kurbehandlung nach ärztlicher Anordnung angewendet werden und bei denen nach dem Stand der medizinischen Wissenschaft davon auszugehen ist, daß die ärztliche Aufsicht über den Betrieb ausreicht, um schädliche Wirkungen auf das Leben oder die Gesundheit der behandelten Personen auszuschließen.
 (9) Die Verwendung von Produkten anderer Heilvorkommen im Rahmen von Zusatztherapien ist zulässig, wenn für diese Produkte eine Vertriebsbewilligung vorliegt.
 (10) Die Behandlung in Kuranstalten und Kureinrichtungen im Rahmen von Zusatztherapien hat nach den Grundsätzen und anerkannten Methoden der medizinischen Wissenschaft zu erfolgen.
+(11) Kurmittel im Sinne dieses Gesetzes sind Heilvorkommen, die für die Behandlung von Personen zur Anwendung kommen sowie Kuranwendungen.
+(12) Kuranwendungen im Sinne dieses Gesetzes sind alle Heilbehandlungen, unabhängig von der Kurmittelanwendung, sowie therapeutische Verfahren, die am Kurort zur Anwendung kommen. Allgemein medizinische Behandlungen ohne Bezug zur jeweiligen Kur sind davon ausgenommen.
+(13) Unterkunftsgeber im Sinne dieses Gesetzes sind
+- 1. die natürliche oder juristische Person, die
+  - a) in dem von ihr geführten Gewerbebetrieb, oder sonst in ihren Räumen (zB Privatzimmervermietung) oder als Verfügungsberechtigter über ein zum Campieren verwendetes Grundstück, oder
+  - b) auf Wasserfahrzeug- oder Schwimmkörperliegeplätzen die Beherbergung von Gästen anbietet;
+- 2. Betreiber von Mobilheimplätzen sowie
+- 3. jeder, der die Aufstellung von Mobilheimen oder Wohnmobilen zu Übernachtungszwecken außerhalb von öffentlichen Verkehrsflächen ermöglicht.
 
 ## § 2
 <!-- {"label":"§ 2","id":"LBG40018149","since":"2016-07-01","amended_by":"LGBl. Nr. 55/2016"} -->
@@ -220,78 +228,70 @@ Staubgehalt und Verunreinigung der Luft müssen wenigstens durch eine gelegentli
 (Anm.: entfallen mit LGBl. Nr. 54/2018)
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40018151","since":"2016-07-01","amended_by":"LGBl. Nr. 55/2016"} -->
+<!-- {"label":"§ 17","id":"LBG40024932","since":"2023-01-01","amended_by":"LGBl. Nr. 61/2022"} -->
 
 **§ 17**
 **Kurfonds**
-(1) Die Anerkennung als Kurort (§ 12) bewirkt die Errichtung eines Fonds mit eigener Rechtspersönlichkeit, der insbesondere berechtigt ist, Vermögen aller Art zu besitzen, zu erwerben und darüber zu verfügen, Dienstverträge abzuschließen, den Haushalt selbständig zu führen und wirtschaftliche Unternehmungen zu betreiben, soweit diese zur Erfüllung seiner Aufgaben unerläßlich sind.
-(2) Der Fonds hat seinen Sitz in der Gemeinde, die mit dem größten Gebiet dem Kurbezirk angehört und hat die Bezeichnung „Kurfonds (Name des Kurortes)“ zu führen. Der Kurfonds ist zur Führung des Wappens jener Gemeinde berechtigt, in der er seinen Sitz hat.
+(1) Die Anerkennung als Kurort (§ 12) bewirkt die Errichtung eines Fonds mit eigener Rechtspersönlichkeit, der insbesondere berechtigt ist, Vermögen aller Art zu besitzen, zu erwerben und darüber zu verfügen, Dienstverträge abzuschließen, den Haushalt selbständig zu führen und wirtschaftliche Unternehmungen zu betreiben, soweit diese zur Erfüllung seiner Aufgaben unerlässlich sind.
+(2) Der Fonds hat seinen Sitz in der Gemeinde, die im Anerkennungsverfahren gemäß § 12 als Sitz angeführt wurde und hat die Bezeichnung „Kurfonds (Name des Kurortes)“ zu führen. Der Kurfonds ist entweder zur Führung des Wappens jener Gemeinde berechtigt, in der er seinen Sitz hat oder zur gemeinsamen gleichstehenden Führung der Wappen jener Gemeinden über die sich der Kurort erstreckt.
 (3) Die Mittel des Kurfonds werden aufgebracht durch
-- a) 70 % des Grundbetrags der Kurtaxe (§ 21 Abs. 1);
+- a) die Mittel gemäß § 21;
 - b) die Widmung von Geldstrafen sowie des Erlöses verfallener Gegenstände (§ 37 Abs. 4);
-- c) die freiwilligen Beiträge der örtlichen Tourismusinteressenten;
-- d) die Tourismusförderungsbeiträge und die Tourismusabgabe von Ferienwohnungen gemäß § 26 Abs. 2 Z 1 und 2 des Burgenländischen Tourismusgesetzes 2014, LGBl. Nr. 63/2014, in der Fassung des Gesetzes LGBl. Nr. 5/2016;
-- e) die Förderungsbeiträge des Landes;
-- f) die sonstigen Zuwendungen und Einnahmen.
-(4) Unbeschadet der Zuständigkeit der Gemeinden, die dem Kurbezirk angehören, hat der Kurfonds im Kurort alle Angelegenheiten des Kurwesens zu besorgen. Er hat die öffentlichen Interessen an der Erhaltung, Weiterentwicklung und Ausgestaltung des Kurortes wahrzunehmen. Insbesondere obliegt dem Kurfonds im Rahmen dieses Wirkungsbereiches:
-- a) die öffentlichen Kuranlagen und die dem Wohle, der Bequemlichkeit und dem Vergnügen der Kurgäste dienenden Einrichtungen zu erhalten, zu vermehren und auszugestalten;
+- c) die freiwilligen Beiträge der am Kurbetrieb Interessierten;
+- d) die Förderungsbeiträge anderer Körperschaften;
+- e) die sonstigen Zuwendungen und Einnahmen.
+(4) Unbeschadet der Zuständigkeit der Gemeinden, die dem Kurort angehören, hat der Kurfonds im Kurort alle Angelegenheiten des Kurwesens zu besorgen. Er hat die öffentlichen Interessen an der Erhaltung, Weiterentwicklung und Ausgestaltung des Kurortes wahrzunehmen. Insbesondere obliegt dem Kurfonds im Rahmen dieses Wirkungsbereiches:
+- a) die öffentlichen Kuranlagen und die dem Wohle, der Bequemlichkeit und dem Vergnügen der Gäste dienenden Einrichtungen zu erhalten, zu vermehren und auszugestalten;
 - b) Gutachten und Vorschläge an die Behörden in allen Angelegenheiten des Kurbetriebes zu erstatten;
-- c) auf eine entsprechende Unterbringung und Verpflegung der Kurgäste durch außerbehördliche Maßnahmen Einfluß zu nehmen;
-- d) die Kur- und Fremdenliste sowie allgemeine im Interesse des Kurbetriebes gelegene Informationen auszugeben;
-- e) unbeschadet gewerberechtlicher Befugnisse für den Kurort zu werben;
-- f) Jahresberichte über den Betrieb des Kurortes an die Gemeinden, die dem Kurbezirk angehören, und an die Landesregierung zu erstatten;
+- c) auf eine entsprechende Unterbringung und Verpflegung der Gäste durch außerbehördliche Maßnahmen Einfluss zu nehmen;
+- d) die Kurliste sowie allgemeine im Interesse des Kurbetriebes gelegene Informationen auszugeben;
+- e) unbeschadet gewerberechtlicher Befugnisse und nur in Abstimmung mit dem gebietsmäßig zuständigen Tourismusverband für den Kurort zu werben;
+- f) Jahresberichte über den Betrieb des Kurortes an die Gemeinden, die dem Kurort angehören, und an die Landesregierung zu erstatten;
 - g) die Geschäfte zu besorgen, die dem Kurfonds nach anderen Rechtsvorschriften zugewiesen sind;
-- h) die Entwicklungen und Veränderungen im Bereich der Infrastruktur (Verkehr, Betriebsanlagen) des Kurbezirkes zu verfolgen, etwaige auftretende Mißstände durch Rauch-, Staub-, Lärm- und Geruchsbelästigungen aufzuzeigen und, sofern deren Abhilfe nicht umgehend möglich ist, entsprechende Verbesserungsvorschläge an die zuständigen Stellen zu erstatten.
-(5) Unbeschadet der in Abs. 1 bis 4 vorgesehenen Rechte und Aufgaben des Kurfonds übernimmt dieser in anerkannten Kurorten die Rechte und Aufgaben des Tourismusverbandes gemäß § 13 des Burgenländischen Tourismusgesetzes 2014, LGBl. Nr. 63/2014, in der Fassung des Gesetzes LGBl. Nr. 5/2016. Die Organe des Kurfonds sind die Kurversammlung und die Kurkommission.
-(6) Der Kurfonds kann sich mit einem anderen Tourismusverband oder mehreren anderen Tourismusverbänden nach übereinstimmender Beschlussfassung des Kurfonds und der anderen beteiligten Tourismusverbände zu einem mehrgemeindigen Tourismusverband gemäß § 14 des Burgenländischen Tourismusgesetzes 2014, LGBl. Nr. 63/2014, in der Fassung des Gesetzes LGBl. Nr. 5/2016, zusammenschließen. Der Beschluss über den Zusammenschluss ist beim Kurfonds durch die Kurkommission und beim Tourismusverband durch den Vorstand zu fassen. Die Rechte und Aufgaben des Kurfonds als örtlicher Tourismusverband gehen im Fall des Zusammenschlusses auf den neu gegründeten, mehrgemeindigen Tourismusverband über. Ansonsten sind auf den Zusammenschluss die Bestimmungen des Burgenländischen Tourismusgesetzes 2014, LGBl. Nr. 63/2014, in der Fassung des Gesetzes LGBl. Nr. 5/2016, über den Zusammenschluss von Tourismusverbänden sinngemäß anzuwenden. Unbeschadet davon bleibt die eigene Rechtspersönlichkeit des Kurfonds gemäß Abs. 1 aufrecht und ist über die finanziellen Auswirkungen des Zusammenschlusses eine Vereinbarung gemäß § 21 Abs. 6 zu treffen.
+- h) die Entwicklungen und Veränderungen im Bereich der Infrastruktur (Verkehr, Betriebsanlagen) des Kurortes zu verfolgen, etwaige auftretende Missstände durch Rauch-, Staub-, Lärm- und Geruchsbelästigungen aufzuzeigen und, sofern deren Abhilfe nicht umgehend möglich ist, entsprechende Verbesserungsvorschläge an die zuständigen Stellen zu erstatten.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"LBG40018152","since":"2016-07-01","amended_by":"LGBl. Nr. 55/2016"} -->
+<!-- {"label":"§ 17a","id":"LBG40024933","since":"2023-01-01","amended_by":"LGBl. Nr. 61/2022"} -->
 
 **§ 17a**
-**Kurversammlung**
-(1) Die Aufgaben der Kurversammlung sind:
-- a) Entsendung der Delegierten (Unternehmervertreter) in die Kurkommission (§ 18 Abs. 2 lit. d);
-- b) Beratung der Kurkommission in grundsätzlichen Angelegenheiten auf dem Gebiet der örtlichen Tourismuswirtschaft.
-(2) Der Kurversammlung gehören als Mitglieder sämtliche Unternehmer im Sinne des § 2 Abs. 1 des Burgenländischen Tourismusgesetzes 2014, LGBl. Nr. 63/2014, in der Fassung des Gesetzes LGBl. Nr. 5/2016, an.
-(3) Die Einberufung zur konstituierenden Sitzung der Kurversammlung hat durch den Bürgermeister jener Gemeinde, in der der Kurfonds seinen Sitz hat, zu erfolgen. Der Vorsitzende (Vorsitzende-Stellvertreter) hat die Kurversammlung zu weiten Sitzungen bei Bedarf, mindestens jedoch einmal jährlich einzuberufen. Die Einberufung hat durch schriftliche Einladung, welche den Mitgliedern spätestens am 14. Tage vor der Sitzung zugehen muß, unter Bekanntgabe von Zeit, Ort und Tagesordnung zu erfolgen.
-(4) Die Kurversammlung wählt mit mehr als der Hälfte der Stimmen der Anwesenden aus ihrer Mitte einen Vorsitzenden und einen Vorsitzenden-Stellvertreter. Der Vorsitzende, im Fall seiner Verhinderung sein Stellvertreter, eröffnet und schließt die Sitzung, stellt ihre Beschlußfähigkeit fest und leitet die Verhandlungen.
-(5) Die Kurversammlung ist beschlußfähig, wenn sämtliche Mitglieder ordnungsgemäß eingeladen wurden, der Vorsitzende oder der Vorsitzende-Stellvertreter und mindestens die Hälfte der Mitglieder der Kurversammlung anwesend sind. Ist zu dem für den Beginn der Sitzung festgesetzten Zeitpunkt nicht mindestens die Hälfte aller Mitglieder anwesend, so ist die Kurversammlung nach einer Wartezeit von einer halben Stunde ohne Rücksicht auf die Anzahl der anwesenden Mitglieder beschlußfähig, wenn in der Einladung ausdrücklich darauf hingeweisen wurde. Zu einem Beschluß ist mehr als die Hälfte der Stimmen der Anwesenden erforderlich.
+(Anm.: § 17a entfällt mit LGBl. Nr. 61/2022)
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG40018153","since":"2016-07-01","amended_by":"LGBl. Nr. 55/2016"} -->
+<!-- {"label":"§ 18","id":"LBG40024934","since":"2023-01-01","amended_by":"LGBl. Nr. 61/2022"} -->
 
 **§ 18**
 **Kurkommission**
 (1) Die Kurkommission ist in den anerkannten Kurorten für alle Angelegenheiten des Kurwesens zuständig, sofern nicht einzelne Angelegenheiten ausdrücklich anderen Organen zugewiesen sind. Insbesondere obliegt ihr die Wahrnehmung der im § 17 vorgesehenen Rechte und Pflichten des Kurfonds.
 (2) Der Kurkommission gehören als Mitglieder an:
 - a) der Bürgermeister jener Gemeinde, in der der Kurfonds seinen Sitz hat, als Vorsitzender der Kommission;
-- b) zwei weitere Vertreter jener Gemeinde, in der der Kurfonds seinen Sitz hat, sowie je ein Vertrter der dem Kurbezirk weiters angehörenden Gemeinden;
-- c) ein Vertreter der Eigentümer der Kurmittel;
-- d) acht Unternehmervertreter; diese Zahl erhöht sich entsprechend, falls gemäß lit. b mehr als zwei oder gemäß lit. g mehr als ein Vertreter zu entsenden sind;
+- b) zwei weitere Vertreter jener Gemeinde, in der der Kurfonds seinen Sitz hat, sowie je einen Vertreter der dem Kurort weiters angehörenden Gemeinden;
+- c) je einen Vertreter der Eigentümer der Kurmittel, Kureinrichtungen und Kuranstalten;
+- d) zwei Vertreter der im Kurort ansässigen Gewerbebetriebe; diese Zahl erhöht sich entsprechend, falls gemäß lit. b mehr als zwei oder gemäß lit. g mehr als ein Vertreter zu entsenden sind;
 - e) ein Dienstnehmervertreter der örtlichen Kuranstalten und Kureinrichtungen;
-- f) ein Vertreter der im Kurbezirk niedergelassenen Ärzte;
-- g) je ein Vertreter der in Betracht kommenden Sozialversicherungsträger, sofern diese im Kurbezirk Kuranstalten (Kurheime) zur Unterbringung ihrer Versicherten und Anstaltsangehörigen unterhalten oder Vertragsplätze in anderen Kuranstalten (Kurheimen) des Kurbezirkes mit ihren Versicherten und Anstaltsangehörigen zu mehr als 50 % belegen.
-- h) der Geschäftsführer des an den Kurbezirk räumlich angrenzenden Tourismusverbandes oder der Geschäftsführer des mehrgemeindigen Tourismusverbandes, dem sich die Unternehmer des Kurbezirkes angeschlossen haben.
+- f) ein Vertreter der im Kurort niedergelassenen Ärzte;
+- g) je ein Vertreter der in Betracht kommenden Sozialversicherungsträger, sofern diese im Kurort Vertragsplätze in Kuranstalten (Kurheimen) mit ihren Versicherten und Anstaltsangehörigen zu mehr als 50% belegen und nicht schon einen Vertreter als Eigentümer eines Kurmittels, einer Kureinrichtung oder einer Kuranstalt entsenden;
+- h) ein Vertreter des gebietsmäßig zuständigen Tourismusverbandes;
+- i) ein Vertreter der Burgenland Tourismus GmbH.
 (3) Es werden entsendet:
 - a) die im Abs. 2 lit. b angeführten Vertreter von dem jeweils in Betracht kommenden Gemeinderat, wobei die Vertreter der Sitzgemeinde nach dem Grundsatz der Verhältniswahl zu wählen sind;
-- b) der im Abs. 2 lit. c angeführte Vertreter vom betreffenden Eigentümer des Kurmittels. Sind in einem Kurort mehrere Eigentümer ansässig, so ist der Vertreter einvernehmlich zu delegieren; kommt ein Einvernehmen nicht zustande, geht die Delegierungsbefugnis an den zuständigen Gemeinderat über;
-- c) die im Abs. 2 lit. d angeführten Vertreter von der Kurversammlung;
-- d) der im Abs. 2 lit. e angeführte Vertreter vom zuständigen Betriebsrat. Sind in einem Kurbezirk mehrere Kuranstalten und Kureinrichtungen ansässig, ist der Vertreter von den betroffenen Betriebsräten zu delegieren;
+- b) je einen Vertreter der Eigentümer der Kurmittel, Kureinrichtungen und Kuranstalten;
+- c) die im Abs. 2 lit. d angeführten Vertreter aus dem Kreis der am Kurort niedergelassenen und tätigen sowie nicht in der Kurkommission vertretenen Gewerbebetriebe, die zu diesem Zweck vom Bürgermeister mittels einer öffentlichen Verlautbarung zu einer Versammlung einzuladen sind und aus diesem Kreise die Vertreter mit einfacher Mehrheit wählen können;
+- d) der in Abs. 2 lit. e angeführte Vertreter vom zuständigen Betriebsrat. Sind in einem Kurort mehrere Kuranstalten und Kureinrichtungen ansässig, ist der Vertreter von den betroffenen Betriebsräten einvernehmlich zu entsenden;
 - e) der im Abs. 2 lit. f angeführte Vertreter von der Ärztekammer für Burgenland;
-- f) der (die) im Abs. 2 lit. g angeführte(n) Vertreter vom Hauptverband der Österreichischen Sozialversicherungsträger.
-(4) Für jedes der im Abs. 2 lit. b bis g angeführten Mitglieder der Kurkommission ist von der entsendenden Stelle ein Ersatzmitglied zu bestimmen, das im Verhinderungsfall das Mitglied zu vertreten hat. Der Vorsitzende der Kurkommission ist im Verhinderungsfall von einem Stellvertreter zu vertreten, der von der Kurkommission aus dem Kreise der in Abs. 2 lit. b angeführten Mitglieder mit einfacher Stimmenmehrheit zu wählen ist.
-(5) Die Mitglieder (Ersatzmitglieder) der Kurkommission müssen österreichische Staatsbürger oder Angehörige einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sein, das 21. Lebensjahr vollendet haben und dürfen keine gerichtlichen Verurteilungen aufweisen, die einen Wahlausschließungsgrund im Sinne des § 22 der Nationalrats-Wahlordnung 1992, BGBl. Nr. 471, zuletzt geändert mit Bundesgesetz BGBl. Nr. 117/1996, darstellen würden.
+- f) der (die) im Abs. 2 lit. g angeführte(n) Vertreter vom Dachverband der Sozialversicherungsträger;
+- g) ein Vertreter der Burgenland Tourismus GmbH.
+(4) Für jedes der im Abs. 2 lit. b bis i angeführten Mitglieder der Kurkommission ist von der entsendenden Stelle ein Ersatzmitglied zu bestimmen, das im Verhinderungsfall das Mitglied zu vertreten hat. Der Vorsitzende der Kurkommission ist im Verhinderungsfall von einem Stellvertreter zu vertreten, der von der Kurkommission aus dem Kreise der in Abs. 2 lit. b angeführten Mitglieder mit einfacher Stimmenmehrheit zu wählen ist.
+(5) Die Mitglieder (Ersatzmitglieder) der Kurkommission müssen österreichische Staatsbürger oder Angehörige einer Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum sein, das 21. Lebensjahr vollendet haben und dürfen keine gerichtlichen Verurteilungen aufweisen, die einen Wahlausschließungsgrund im Sinne des § 22 der Nationalrats-Wahlordnung 1992 - NRWO, BGBl. Nr. 471/1992, in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018, darstellen würden.
 (6) Die entsendende (bestimmende) Stelle kann ein Mitglied (Ersatzmitglied) jederzeit abberufen und durch ein anderes ersetzen. Sie hat dies zu veranlassen, wenn das Mitglied (Ersatzmitglied) die Voraussetzungen des Abs. 5 nicht mehr erfüllt.
 (7) Die Funktionsperiode der Kurkommission hat mit der Amtsperiode der Gemeindevertretung jener Gemeinde übereinzustimmen, in der der Kurfonds seinen Sitz hat.
 (8) Das Hilfsorgan des Kurfonds ist die Kurverwaltung. Die Bediensteten des Kurfonds unterstehen dem Vorsitzenden der Kurkommission.
+(9) Der Vorsitzende (Vorsitzende-Stellvertreter) der Kurkommission hat bei Bedarf, mindestens jedoch einmal jährlich, oder auf Verlangen von mehr als der Hälfte der Mitglieder innerhalb von 21 Tagen, Sitzungen einzuberufen. Er führt den Vorsitz, hat die Belange des Kurfonds nach außen zu vertreten und ist dabei an die Beschlüsse der Kurkommission gebunden. Die Einberufung zu Sitzungen hat durch schriftliche Einladung, welche den Mitgliedern spätestens am achten Tage vor der Sitzung zugehen muss, unter Bekanntgabe von Zeit, Ort und Tagesordnung, zu erfolgen.
 
 ## § 18a
-<!-- {"label":"§ 18a","id":"LBG12004908","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
+<!-- {"label":"§ 18a","id":"LBG40024935","since":"2023-01-01","amended_by":"LGBl. Nr. 61/2022"} -->
 
 **§ 18a**
-**Vorsitzender der Kurkommission**
-Der Vorsitzende (Vorsitzende-Stellvertreter) der Kurkommission hat bei Bedarf, mindestens jedoch einmal jährlich, oder auf Verlangen von mehr als der Häfte der Mitglieder unter Beachtung des § 17a Abs. 3 Sitzungen einzuberufen. Er führt den Vorsitz und hat die Belange des Kurfonds nach außen zu vertreten und ist dabei an die Beschlüsse der Kurkommission gebunden.
+(Anm.: § 18a entfällt mit LGBl. Nr. 61/2022)
 
 ## § 19
 <!-- {"label":"§ 19","id":"LBG40010542","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
@@ -302,91 +302,110 @@ Der Vorsitzende (Vorsitzende-Stellvertreter) der Kurkommission hat bei Bedarf, m
 (2) Die Aufnahme von Krediten für Zwecke der laufenden Kassengebarung (Kassenkredit) bedarf keiner aufsichtsbehördlichen Genehmigung, insoweit der Kassenkredit 10 % der laufenden Einnahmen nicht übersteigt und bis zum 31. Oktober, der dem Zeitpunkt der Kreditaufnahme folgt, zurückgezahlt wird. Kassenkredite, die bis zum vorgenannten Zeitpunkt nicht zurückgezahlt sind, sind auf das Ausmaß der ohne Genehmigung zulässigen neuerlichen Inanspruchnahme anzurechnen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG40010543","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
+<!-- {"label":"§ 20","id":"LBG40024936","since":"2023-01-01","amended_by":"LGBl. Nr. 61/2022"} -->
 
 **§ 20**
 **Verwendung von Bezeichnungen**
-Wem die Bezeichnung “Kurfonds”, “Kurversammlung” oder Kurkommission im Sinne dieses Gesetzes nicht zukommt, ist es verboten, diese Bezeichnung oder eine solche zu führen, die den Anschein erwecken könnte, daß es sich um einen Kurfonds, eine Kurversammlung oder eine Kurkommission im Sinne dieses Gesetzes handelt.
+Wem die Bezeichnung „Kurfonds“, „Kurkommission“ oder „Kurverwaltung“ im Sinne dieses Gesetzes nicht zukommt, ist es verboten, diese Bezeichnung oder eine solche zu führen, die den Anschein erwecken könnte, dass es sich um einen Kurfonds, eine Kurkommission oder die Kurverwaltung im Sinne dieses Gesetzes handelt.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40018154","since":"2016-07-01","amended_by":"LGBl. Nr. 55/2016"} -->
+<!-- {"label":"§ 21","id":"LBG40024937","since":"2023-01-01","amended_by":"LGBl. Nr. 61/2022"} -->
 
 **§ 21**
 **Kurtaxe**
-(1) Zur Deckung der für das Kurwesen erforderlichen Ausgaben werden von den Kurgästen Kurtaxen eingehoben, die sich aus einem Grundbetrag und einem Marketingbeitrag zusammensetzen.
-(2) Der Grundbetrag der Kurtaxe gemäß § 25 Abs. 1 fließt zu 70 % dem Kurfonds, zu 20 % den die Kurtaxen einhebenden Gemeinden und zu 10 % der Burgenland Tourismus GmbH zu.
-(3) Der Marketingbeitrag gebührt zur Gänze der Burgenland Tourismus GmbH.
-(4) Der Grundbetrag darf nur für kurörtliche Belange, die Ausgestaltung, die Verbesserung der hygienischen und sanitären sowie der für die Wohlfahrt und das Vergnügen der Kurgäste bestimmten Einrichtungen verwendet werden.
-(5) Der Marketingbeitrag ist ausschließlich für Werbemaßnahmen des burgenländischen Tourismus zu verwenden.
-(6) Die Verteilung und Verwendung aller eingehobenen und ursprünglich dem Kurfonds (Tourismusverband des Kurorts) zustehenden Mittel ist im Falle des Zusammenschlusses zu einem mehrgemeindigen Tourismusverband zwischen den Beteiligten mittels einer schriftlichen Vereinbarung abschließend zu regeln. Die Einschränkungen des Abs. 4 sind dabei zu beachten.
+(1) Zur Deckung der für das Kurwesen erforderlichen Ausgaben werden von den Kurgästen gemäß § 22 Abs. 1 und 2 Kurtaxen eingehoben. Touristische Gäste gemäß § 22 Abs. 4 unterliegen dem Burgenländischen Tourismusgesetz 2021 - Bgld. TG 2021, LGBl. Nr. 6/2021, in der geltenden Fassung, insbesondere den Regelungen zu den Ortstaxen gemäß §§ 20 und 21 Bgld. TG 2021.
+(2) Die Kurtaxe gemäß Abs. 1 fließt zu 20% den Gemeinden, zu 60% dem Kurfonds sowie zu 20% der Burgenland Tourismus GmbH zu. Die Ortstaxe fließt gemäß Bgld. TG 2021 den Begünstigten gemäß Bgld. TG 2021 zu.
+(3) Die Kurtaxe darf nur für kurörtliche Belange, die Ausgestaltung, die Verbesserung der hygienischen und sanitären sowie der für die Wohlfahrt und das Vergnügen der Gäste bestimmten Einrichtungen sowie die Aufgaben gemäß § 17 Abs. 4 und die Aufgaben gemäß Bgld. TG 2021 verwendet werden.
+(4) Die Ortstaxe unterliegt den Bestimmungen des Bgld. TG 2021.
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG40012117","since":"2012-01-01","amended_by":"LGBl. Nr. 40/2011"} -->
+<!-- {"label":"§ 22","id":"LBG40024938","since":"2023-01-01","amended_by":"LGBl. Nr. 61/2022"} -->
 
 **§ 22**
-**Kurgäste: Begriffsbestimmungen**
-(1) Als Kurgäste sind ohne Rücksicht auf ihre Staatsangehörigkeit alle Besucher des Kurbezirkes zu betrachten, die im Kurbezirk verweilen, gleichgültig, ob sie die Kurmittel gebrauchen oder nicht. Diese Besucher sind für sich und ihre Begleitung zur Zahlung der Kurtaxe verpflichtet, doch ist die Kurtaxe nur bis einschließlich der dritten Person desselben Familienverbandes einzuheben. Als demselben Familienverband angehörig gelten: die Ehegattin, die Eltern, Kinder (auch Wahl- und Pflegekinder) und Enkelkinder, die ständig sich im Familienhaushalt befinden.
-(2) Eigentümer (Beisitzer) und Mieter von im Kurbezirk befindlichen Wohngebäuden sin, sofern sie nicht mehr als sechs Monate ständig im Kurbezirk wohnen, als Kurgäste zu betrachten, haben jedoch für sich und ihre Familienangehörigen (Abs. 1) nur die halbe Kurtaxe zu entrichten.
-(3) Von ortsfremden Personen, die zwar nicht im Kurbezirk nächtigen, aber zur Benützung der Kurmittel vorübergehend den Kurbezirk aufsuchen, ist die Kurtaxe gleichfalls einzuheben.
-(4) Von ortsfremden Personen, die aus Anlass der medizinischen Rehabilitation oder Gesundheitsvorsorge in einer Sonderkrankenanstalt gemäß dem Burgenländischen Krankenanstaltengesetz 2000 - Bgld. KAG 2000, LGBl. Nr. 52, in der jeweils geltenden Fassung, oder in einer Kuranstalt oder Kureinrichtung innerhalb des Kurbezirkes nächtigen, ist die Kurtaxe gleichfalls einzuheben.
+**Arten von Besuchern des Kurortes**
+(1) Als Kurgäste sind alle Besucher des Kurortes zu betrachten, die im Kurort gegen Entgelt beherbergt werden oder Kurmittel (gemäß § 1 Abs. 11) sowie Kuranwendungen (gemäß § 1 Abs. 12) in Anspruch nehmen. Diese Gäste sind zur Zahlung der Kurtaxe verpflichtet.
+(2) Von ortsfremden Personen, die aus Anlass der medizinischen Rehabilitation oder Gesundheitsvorsorge in einer Sonderkrankenanstalt gemäß dem Burgenländischen Krankenanstaltengesetz 2000 - Bgld. KAG 2000, LGBl. Nr. 52/2000, in der geltenden Fassung, oder in einer Kuranstalt oder Kureinrichtung innerhalb des Kurortes nächtigen, ist die Kurtaxe gleichfalls einzuheben.
+(3) Touristische Gäste sind Besucher des Kurortes, die keine Kurmittel oder Kuranwendungen in Anspruch nehmen und weiters nicht in einer Kuranstalt, einer Kureinrichtung oder einer Sonderkrankenanstalt gemäß Bgld. KAG 2000 beherbergt werden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG40012118","since":"2011-05-27","amended_by":"LGBl. Nr. 40/2011"} -->
+<!-- {"label":"§ 23","id":"LBG40024939","since":"2023-01-01","amended_by":"LGBl. Nr. 61/2022"} -->
 
 **§ 23**
 **Befreiung von der Entrichtung der Kurtaxe**
-Von der Entrichtung der Kurtaxe sind befreit:
-- a) Kinder bis zur Vollendung des 10. Lebensjahres;
-- b) Familienangehörige der im Kurbezirk dauernd wohnhaften Personen, wenn sie im gleichen Haushalt leben, keine Kurmittel gebrauchen und nur zu Besuch verweilen;
-- c) Personen, die aus Anlass der Berufsausbildung, des Schulbesuches oder der Teilnahme an Veranstaltungen von Schulen im Kurbezirk verweilen;
-- d) Personen, die bei einem Arbeitgeber im Kurbezirk beschäftigt sind;
-- e) schwer Behinderte, bei welchen der Grad der Behinderung oder die Minderung der Erwerbsfähigkeit mindestens 90 % beträgt, sowie Blinde, sofern diese ihre Behinderung durch Vorlage eines von einer Behörde ausgestellten Behindertenpasses nachweisen können;
-- f) Begleitpersonen von schwer Behinderten und Blinden gemäß lit. e, sofern die schwer Behinderten und Blinden laut ärztlicher Bestätigung auf eine ständige Begleitung angewiesen sind und die Begleitpersonen selbst keine Kurmittel gebrauchen.
+(1) Von der Entrichtung der Kurtaxe gemäß § 21 Abs. 1 sind befreit:
+- a) Personen bis zur Vollendung des 18. Lebensjahres;
+- b) Familienangehörige der im Kurort dauernd wohnhaften Personen, wenn sie im gleichen Haushalt leben, keine Kurmittel oder Kuranwendungen in Anspruch nehmen und entweder einen Nebenwohnsitz im Kurort haben oder nur zu Besuch verweilen;
+- c) Personen, die aus Anlass der Berufsausbildung, des Schulbesuches oder der Teilnahme an Veranstaltungen von Schulen im Kurort verweilen;
+- d) Personen, die bei einem Arbeitgeber im Kurort beschäftigt sind;
+- e) Menschen mit Behinderung, deren Grad der Behinderung oder die Minderung deren Erwerbsfähigkeit mindestens 90% beträgt, sowie blinde Menschen, sofern diese ihre Behinderung durch Vorlage eines von einer Behörde ausgestellten Behindertenpasses nachweisen können;
+- f) Begleitpersonen von Menschen mit Behinderung und blinden Menschen gemäß lit. e, sofern die Menschen mit Behinderung und blinden Menschen laut ärztlicher Bestätigung auf eine ständige Begleitung angewiesen sind und die Begleitpersonen selbst keine Kurmittel oder Kuranwendungen in Anspruch nehmen;
+- g) Angehörige der freiwilligen Feuerwehren, ehrenamtliche Angehörige von Berg- und Wasserrettung, Rotem Kreuz, Arbeitersamariterbund, Johanniter-Unfallhilfe und Angehörige des Milizstandes des Österreichischen Bundesheeres, welche für die unmittelbare Dauer von behördlich oder gesetzmäßig angeordneten Übungen oder Einsätzen in Beherbergungsbetrieben untergebracht werden müssen, und
+- h) Personen, die im Zuge von Kriseneinsätzen zwecks Ausübung einer beruflichen oder freiwilligen Tätigkeit zur Aufrechterhaltung von kritischer Infrastruktur oder der Versorgungssicherheit in Beherbergungsbetrieben untergebracht werden und eine entsprechende behördliche Bestätigung vorweisen können.
+(2) Personen, die eine Ausnahme von der Abgabenpflicht nach Abs. 1 beanspruchen, haben die hierfür maßgebenden Umstände nachzuweisen und der Unterkunftsgeber hat dies zu dokumentieren.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40012119","since":"2011-05-27","amended_by":"LGBl. Nr. 40/2011"} -->
+<!-- {"label":"§ 24","id":"LBG40024940","since":"2023-01-01","amended_by":"LGBl. Nr. 61/2022"} -->
 
 **§ 24**
-**Ermäßigung der Kurtaxe**
-Für folgende Personen wird eine Ermäßigung des Grundbetrags der Kurtaxe im nachstehenden Ausmaß gewährt:
-| a) | schwer Behinderte, bei welchen der Grad der Behinderung oder die Minderung der Erwerbsfähigkeit mindestens 50 % beträgt und nicht 90 % erreicht, sofern sie ihre Behinderung durch Vorlage eines von einer Behörde ausgestellten Behindertenpasses nachweisen können |
-| 70 % |
-| b) | Personen vom vollendeten 10. bis zum vollendeten 16. Lebensjahr | 50 % |
-| c) | Personen, die von einem Sozialversicherungsträger eingewiesen werden | 25 % |
+(Anm.: § 24 entfällt mit LGBl. Nr. 61/2022)
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40012120","since":"2012-01-01","amended_by":"LGBl. Nr. 40/2011"} -->
+<!-- {"label":"§ 25","id":"LBG40024941","since":"2023-01-01","amended_by":"LGBl. Nr. 61/2022"} -->
 
 **§ 25**
 **Ausmaß und Berechnung der Kurtaxen**
-(1) Der Grundbetrag der Kurtaxe beträgt pro Person und Nächtigung mindestens 1,60 Euro und höchstens 2,50 Euro; der Marketingbeitrag der Kurtaxe beträgt 0,20 Euro. Innerhalb dieses Rahmens hat die Landesregierung die tatsächliche Höhe der Kurtaxe in den einzelnen Kurordnungen unter Berücksichtigung von Art und Umfang der vorhandenen Kuranlagen und Einrichtungen (§ 17 Abs. 4 lit. a) festzusetzen. Dabei kann eine Staffelung der Kurtaxe nach innerem und äußerem Kurbezirk sowie nach Vor-, Haupt- und Nachsaison vorgenommen werden.
-(2) Bei der Berechnung der Kurtaxe wird bei einem mehr als dreitägigem Aufenthalt der Ankunfts- und Abreisetag als 1 Tag gezählt. Die Kurtaxe darf nur für eine Aufenthaltsdauer bis zu 3 Monaten berechnet werden.
+(1) Die Kurtaxe gemäß § 21 Abs. 1 beträgt pro Person und Aufenthaltstag mindestens 2,50 Euro und höchstens 3,50 Euro. Innerhalb dieses Rahmens hat die Landesregierung, auf Antrag der Kurkommission, die tatsächliche Höhe der Kurtaxe in den einzelnen Kurordnungen unter Berücksichtigung von Art und Umfang der vorhandenen Kuranlagen und Einrichtungen (§ 17 Abs. 4 lit. a) festzusetzen. Dabei kann eine Staffelung der Kurtaxe nach Haupt- und Nebensaison vorgenommen werden.
+(2) Die Kurtaxe darf nur für eine Aufenthaltsdauer bis zu zwei Monaten berechnet werden.
+(3) Die Landesregierung hat den Betrag gemäß Abs. 1 entsprechend den Änderungen des von der Statistik Austria verlautbarten Verbraucherpreisindex 2020 oder eines an dessen Stelle tretenden Index neu festzusetzen, wenn die Änderung des Index seit der letzten Festsetzung mindestens 5% beträgt. Dabei sind Beträge ab einschließlich 0,5 Cent auf den nächsten vollen Centbetrag aufzurunden und Beträge unter 0,5 Cent abzurunden.
+(4) Durch Verordnung gemäß § 29 kann für folgende Personen eine Ermäßigung der Kurtaxe im nachstehenden Ausmaß gewährt werden:
+- 1. Für ambulante Kurbehandlungen oder die ambulante Inanspruchnahme von Kurmittel durch Kurgäste, die sich außer zur ambulanten Kurbehandlung oder der ambulanten Inanspruchnahme von Kurmittel nicht am Kurort aufhalten, kann die Kurtaxe um bis zu 80% reduziert werden.
+- 2. Für Menschen mit Behinderung, bei welchen der Grad der Behinderung oder die Minderung der Erwerbsfähigkeit mindestens 50% beträgt und nicht 90% erreicht, sofern sie ihre Behinderung durch Vorlage eines von einer Behörde ausgestellten Behindertenpasses nachweisen können, kann die Kurtaxe um bis zu 50% reduziert werden.
+- 3. Für sozial Bedürftige, sofern sie ihre soziale Bedürftigkeit durch Vorlage eines von einer Behörde ausgestellten Nachweises belegen können, kann die Kurtaxe entsprechend ihrer Bedürftigkeit reduziert werden.
+(5) Personen, die eine Ausnahme von der Abgabenpflicht nach Abs. 4 beanspruchen, haben die hierfür maßgebenden Umstände nachzuweisen und der Unterkunftsgeber hat dies zu dokumentieren.
 
 ## § 26
-<!-- {"label":"§ 26","id":"LBG12000538","since":"1963-12-01"} -->
+<!-- {"label":"§ 26","id":"LBG40024942","since":"2023-01-01","amended_by":"LGBl. Nr. 61/2022"} -->
 
 **§ 26**
 **Einhebung der Kurtaxe**
 **Pflichten der Unterkunftsgeber und der Inhaber der Kurmittel**
-(1) Die Unterkunftsgeber sind bei entgeltlicher Gewährung von Unterkunft verpflichtet, die in ihr Quartier aufgenommenen Personen, ohne Rücksicht auf die Aufenthaltsdauer, der Kurkommission bekanntzugeben. Die nähere Form dieser Bekanntgabe regelt die Landesregierung in der Kurordnung.
-(2) Die Unterkunftsgeber bzw. die Inhaber der Kurmittel sind verpflichtet, die Kurtaxe von den Kurgästen einzuheben, und zwar spätestens bei Begleichung der Rechnung für den Gebrauch der Kurmittel oder für die Nächtigung. Sie haben die eingehobene Kurtaxe bis 10. des nächstfolgenden Monates an die Gemeinde abzuführen. Die Einhebungspflichtigen haften für die richtige Abfuhr der Kurtaxe, wenn ihre Rechnung vom Kurgast beglichen wurde.
-(3) Wird die Kurtaxe vom Kurgast nicht oder nicht vollständig geleistet, so hat der Unterkunftsgeber diese Tatsache der zuständigen Gemeinde bekanntzugeben, welche den ausständigen Betrag mittels Bescheid dem Kurgast vorzuschreiben hat.
-(4) Die in den Absätzen 1 bis 3 festgesetzten Pflichten der Unterkunftsgeber bestehen nur dann, wenn die Unterkunft entgeltlich gewährt wird.
+(1) Die Unterkunftsgeber und die Inhaber der Kurmittel gemäß § 1 Abs. 11 oder Kureinrichtungen sind verpflichtet, die Kurtaxe von den abgabepflichtigen Personen einzuheben. Die Kurtaxe ist am letzten Aufenthaltstag, spätestens jedoch nach einer ununterbrochenen Aufenthaltsdauer von zwei Monaten, fällig. Die Unterkunftsgeber sowie die Inhaber der Kurmittel und Kureinrichtungen haften für die Entrichtung und Abfuhr der Kurtaxe an die Gemeinde.
+(2) Unterkunftsgeber, die touristische Gäste gemäß § 22 Abs. 3 beherbergen, haben die Bestimmungen zu den Ortstaxen gemäß §§ 20 und 21 Bgld. TG 2021 zu befolgen.
+(3) Die Unterkunftsgeber gemäß Abs. 1 haben
+- 1. Für die Abgabenermittlung geeignete Aufzeichnungen über alle Aufenthalte zu führen und diese im Wege der automationsunterstützten Datenverarbeitung an die Gemeinde sowie an die Burgenland Tourismus GmbH und den Kurfonds zu übermitteln;
+- 2. den Gast am Tag der Anreise im Gästeverzeichnis zu erfassen;
+- 3. über Verlangen der Gemeinde jede Ankunft und Abreise, die mit einem Aufenthalt verbunden ist, innerhalb von 72 Stunden nach der Ankunft oder Abreise zu melden. Diese Meldung gilt mit der Übermittlung der Daten nach den melderechtlichen Bestimmungen als erfüllt. Die Gemeinden haben sicherzustellen, dass die Übermittlung im Wege der automationsunterstützten Datenverarbeitung erfolgt;
+- 4. die Kurtaxe von den Gästen einzuheben;
+- 5. für die Kurtaxe bei der Gemeinde für jeden Kalendermonat bis zum 10. des nächstfolgenden Monats eine Abgabenerklärung mit folgendem Inhalt einzureichen:
+  - a) die Zahl der beherbergten Personen;
+  - b) die Zahl der Tagesgäste welche Kurmittel in den Räumlichkeiten des Unterkunftsgebers in Anspruch genommen haben;
+  - c) die Zahl der Aufenthalte abgabenpflichtiger Personen;
+  - d) die Zahl der Aufenthalte abgabenbefreiter Personen;
+  - e) die sich aus lit. a bis c ergebenden Abgabenbeträge;
+- 6. Die eingehobenen Beträge bis zum Zeitpunkt nach Z 5 an die Gemeinde abzuführen.
+(4) Die Inhaber von Kurmittel oder Kureinrichtungen haben
+- 1. für die Abgabenermittlung geeignete Aufzeichnungen zu führen und diese im Wege der automationsunterstützten Datenverarbeitung an die Gemeinde und den Kurfonds zu übermitteln;
+- 2. den Kurgast am Tag der Anreise zu erfassen;
+- 3. die Kurtaxe von den Kurgästen einzuheben;
+- 4. die eingehobenen Beträge und die entsprechenden Meldungen gemäß der Kurordnung an die Gemeinde abzuführen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"LBG40018155","since":"2016-07-01","amended_by":"LGBl. Nr. 55/2016"} -->
+<!-- {"label":"§ 27","id":"LBG40024943","since":"2023-01-01","amended_by":"LGBl. Nr. 61/2022"} -->
 
 **§ 27**
-**Abführung der Kurtaxen durch die Gemeinden**
-Die Gemeinden haben jeweils am Monatsende 70 % des bei ihnen eingezahlten Grundbetrags der Kurtaxen an den Kurfonds und 10 % an die Burgenland Tourismus GmbH abzuführen. Der Marketingbeitrag der Kurtaxen ist zur Gänze an die Burgenland Tourismus GmbH abzuführen.
+**Aufteilung der Kurtaxen durch die Gemeinden**
+(1) Die Gemeinden haben die ordnungsgemäße und vollständige Einhebung der Kurtaxe gemäß § 26 zu überwachen.
+(2) Die Gemeinden haben die eingehobenen Kurtaxen jeweils bis zum 10. Tag des Folgemonats gemäß § 21 Abs. 2 und die Ortstaxen gemäß § 21 Abs. 4 Bgld. TG 2021 aufzuteilen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"LBG40010554","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
+<!-- {"label":"§ 28","id":"LBG40024944","since":"2023-01-01","amended_by":"LGBl. Nr. 61/2022"} -->
 
 **§ 28**
 **Überwachung der Einhebung und Verwendung der Kurtaxen**
-(1) Die Überwachung der gesamten Tätigkeit der Gemeinden und des Kurfonds bezüglich der Einhebung und Verwendung der vereinnahmten Kurtaxen obliegt der Landesregierung.
-(2) Die Landesregierung ist jederzeit berechtigt, in alle Akten, Bücher, Rechnungen und sonstige Zahlungs- bzw. Buchungsbelege Einblick zu nehmen und wahrgenommene Mängel abzustellen.
+(1) Die Überwachung der gesamten Tätigkeit der Gemeinden und des Kurfonds bezüglich der Einhebung, Aufteilung und Verwendung der vereinnahmten Kurtaxen obliegt der Landesregierung.
+(2) Die Überwachung der gesamten Tätigkeit der Gemeinden bezüglich der Einhebung, Aufteilung und Verwendung der vereinnahmten Ortstaxen obliegt der Landesregierung gemäß § 20 Abs. 9 Bgld. TG 2021.
+(3) Die Landesregierung oder die in ihrem Auftrag tätige Burgenland Tourismus GmbH ist ermächtigt, die ordnungsgemäße und vollständige Dokumentation der An- und Abreise und die in diesem Zusammenhang stehende Einhebung der Kurtaxe zu überprüfen und die Mitwirkung der Gemeinden zu überwachen. Die gemäß § 26 zur Einhebung der Kurtaxe Verpflichteten, haben der Landesregierung und der Gemeinde auf Verlangen alle für die Bemessung der Abgabe dienlichen Nachweise vorzulegen, über Verlangen Einsicht in die nach den melderechtlichen Vorschriften zu führenden Unterlagen zu gewähren und alle für die Festsetzung oder Kontrolle der Abgabe notwendigen Auskünfte zu erteilen.
+(4) Die Landesregierung ist jederzeit berechtigt, in alle Akten, Bücher, Rechnungen und sonstige Zahlungs- sowie Buchungsbelege des Kurfonds Einblick zu nehmen und wahrgenommene Mängel abzustellen. Die Burgenland Tourismus GmbH ist im Auftrag der Landesregierung jederzeit berechtigt, in alle die Kurtaxen betreffenden Akten, Bücher, Rechnungen und sonstige Zahlungs- sowie Buchungsbelege des Kurfonds Einblick zu nehmen.
 
 ## § 29
 <!-- {"label":"§ 29","id":"LBG40010555","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
@@ -499,18 +518,18 @@ Auf die Zurücknahme der Betriebsbewilligung für eine Kuranstalt oder Kureinric
 - e) die Entschädigung für enteignete Grundstücke hat in erster Linie durch ein entsprechendes Ersatzgrundstück zu erfolgen. Auf Verlangen des Eigentümers ist das ganze Grundstück abzulösen, wenn der nach einer Enteignung verbleibende Rest nicht mehr zweckentsprechend zu nutzen ist.
 
 ## § 37
-<!-- {"label":"§ 37","id":"LBG40002066","since":"2002-01-01","amended_by":"LGBl. Nr. 32/2001"} -->
+<!-- {"label":"§ 37","id":"LBG40024945","since":"2023-01-01","amended_by":"LGBl. Nr. 61/2022"} -->
 
 **§ 37**
 **Strafbestimmungen**
 (1) Eine Verwaltungsübertretung begeht, wer
-- a) den Bestimmungen der §§ 6 Abs. 5 und 6, 7 Abs. 2 und 3, 8 Abs. 1, 2 und 4, 9 Abs. 4, 14, 15, 20 und 32 Abs. 1 und 2 zuwiderhandelt, oder
-- b) Produkte von Heilvorkommen entgegen den Bestimmungen des § 10 vertreibt bzw. versendet oder
-- c) eine Kuranstalt oder Kureinrichtung ohne Bewilligung entgegen den Bestimmungen des § 31 betreibt, oder
+- a) den Bestimmungen der § 6 Abs. 5 und 6, § 7 Abs. 2 und 3, § 8 Abs. 1, 2 und 4, § 9 Abs. 4, §§ 14, 15, 19, 20, 21 Abs. 3, §§ 26, 27, 28 und § 32 Abs. 1 und 2 zuwiderhandelt, oder
+- b) Produkte von Heilvorkommen entgegen den Bestimmungen des § 10 vertreibt oder versendet oder
+- c) eine Kuranstalt oder Kureinrichtung ohne Bewilligung entgegen den Bestimmungen des § 31 betreibt,
 - d) die Bestimmungen der Verschwiegenheitspflicht gemäß § 34 verletzt.
-(2) Übertretungen nach Abs. 1 sind mit Geldstrafe bis zu 2.200 Euro, im Falle der Uneinbringlichkeit der Geldstrafe mit Freiheitsstrafe bis zu vier Wochen zu bestrafen.
+(2) Übertretungen nach Abs. 1 sind, je Fall, mit einer Geldstrafe bis zu 3 500 Euro, im Falle der Uneinbringlichkeit der Geldstrafe mit einer Freiheitsstrafe bis zu vier Wochen zu bestrafen.
 (3) Produkte, die entgegen den Bestimmungen dieses Gesetzes vertrieben oder versendet werden, und Werbematerial, das den Bestimmungen dieses Gesetzes nicht entspricht, sind für verfallen zu erklären.
-(4) Geldstrafen und der Erlös verfallener Gegenstände aus in einem Kurort begangenen Verwaltungsübertretungen (Abs. 1) haben dem in Betracht kommenden Kurfonds zuzufließen.
+(4) Geldstrafen und der Erlös verfallener Gegenstände aus in einem Kurort begangenen Verwaltungsübertretungen (Abs. 1) haben, mit Ausnahme von Verwaltungsübertretungen gemäß §§ 26, 27 und 28, dem in Betracht kommenden Kurfonds zuzufließen. Geldstrafen aus Verwaltungsübertretungen gegen §§ 26, 27 und 28 haben dem örtlich zuständigen Tourismusverband zuzufließen.
 
 ## § 38
 <!-- {"label":"§ 38","id":"LBG12000541","since":"1963-12-01"} -->
@@ -556,7 +575,7 @@ Folgende in diesem Gesetz geregelten Aufgaben der Gemeinde sind solche des eigen
 - d) Stellung eines Antrages auf Enteignung zugunsten einer Gemeinde (§ 36 Abs. 1).
 
 ## § 41
-<!-- {"label":"§ 41","id":"LBG40020257","since":"2018-10-26","amended_by":"LGBl. Nr. 54/2018"} -->
+<!-- {"label":"§ 41","id":"LBG40024946","since":"2023-01-01","amended_by":"LGBl. Nr. 61/2022"} -->
 
 **5. Abschnitt**
 **Schlußbestimmungen**
@@ -573,6 +592,7 @@ Folgende in diesem Gesetz geregelten Aufgaben der Gemeinde sind solche des eigen
 (6) § 33 Abs. 3, § 36 Abs. 4, § 39 Abs. 9, § 40a sowie die Überschrift zu § 41 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft; gleichzeitig entfallen § 31 Abs. 6, § 31a Abs. 3 und § 32 Abs. 4.
 (7) § 2 Abs. 4, § 14 Abs. 2, § 17 Abs. 3 lit. d, § 17 Abs. 5 und 6, § 17a Abs. 1 und 2, § 18 Abs. 2 lit. h, § 21 Abs. 2, 3 und 6, § 27 und § 31 Abs. 4 lit. f und g in der Fassung des Gesetzes LGBl. Nr. 55/2016 treten mit 1. Juli 2016 in Kraft.
 (8) § 16 in der Fassung des Gesetzes LGBl. Nr. 55/2016 tritt mit dem der Kundmachung folgenden Tag außer Kraft.
+(9) § 1 Abs. 11, 12 und 13 sowie §§ 17, 18, 20, 21, 22, 23, 25, 26, 27, 28 und 37 in der Fassung des Gesetzes LGBl. Nr. 61/2022 treten mit 1. Jänner 2023 in Kraft; gleichzeitig entfallen §§ 17a, 18a und 24.
 
 ## § 42
 <!-- {"label":"§ 42","id":"LBG12004923","since":"1994-03-01","amended_by":"LGBl. Nr. 7/1994"} -->
