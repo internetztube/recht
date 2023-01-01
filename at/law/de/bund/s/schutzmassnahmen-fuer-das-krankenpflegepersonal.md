@@ -59,7 +59,7 @@ language_status: "official"
 - 8. Akutdialysestationen;
 - 9. Aufnahmestationen;
 - 10. Aids-Stationen;
-- 11. Pflegestationen in Pflegeheimen;
+- 11. Einrichtungen der stationären Langzeitpflege;
 - 12. Pflegestationen in psychiatrischen Krankenanstalten und psychiatrischen Krankenabteilungen sowie in psychiatrischen Akutstationen;
 - 13. Unfallstationen, orthopädische Stationen sowie Stationen in Rehabilitationszentren mit vergleichbarer Arbeitsbelastung;
 - 14. onkologische und chemotherapeutische Stationen;
@@ -106,6 +106,6 @@ sind, sofern die Tat nicht nach anderen Vorschriften einer strengeren Strafe unt
 (1b) § 1 Z. 1, § 2 Abs. 1 Z 11, § 3a samt Überschrift, § 4 Abs. 1 und § 5 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 214/2022 tritt mit 1. Jänner 2023 in Kraft.
 (1c) Abweichend von § 3a Abs 4 letzter Satz sowie § 4 Abs 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 214/2022 können Ansprüche aus § 3a Abs. 2 abgelöst werden, die spätestens im Kalenderjahr 2026 angefallen sind, sofern eine Inanspruchnahme aus nicht von der Arbeitnehmerin oder dem Arbeitnehmer zu vertretenden Umständen nicht möglich war.
 (2) Mit der Vollziehung dieses Artikels sind betraut:
-- 1. hinsichtlich des § 2 Abs. 3 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Gesundheit, Sport und Konsumentenschutz,
-- 2. hinsichtlich des § 2 Abs. 4 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundeskanzler,
-- 3. hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit und Soziales.
+- 1. hinsichtlich des § 2 Abs. 3 der Bundesminister für Arbeit und Wirtschaft im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz,
+- 2. hinsichtlich des § 2 Abs. 4 der Bundesminister für Arbeit und Wirtschaft im Einvernehmen mit dem Bundesminister für Kunst, Kultur, öffentlicher Dienst und Sport,
+- 3. hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit und Wirtschaft.
