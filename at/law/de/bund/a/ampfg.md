@@ -113,10 +113,16 @@ language_status: "official"
 § 6. Die Überweisungen an das Arbeitsmarktservice gemäß § 1 Abs. 2 Z 11 sind zum Ausgleich der Gebarung Arbeitsmarktpolitik in der Höhe zu leisten, in der in einem Kalenderjahr die Einnahmen gemäß § 1 Abs. 1 die Ausgaben gemäß § 1 Abs. 2, ausgenommen Z 11, übersteigen.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40142979","since":"2013-01-01","amended_by":"BGBl. I Nr. 98/2012"} -->
+<!-- {"label":"§ 6a","id":"NOR40248357","since":"2023-01-01","amended_by":"BGBl. I Nr. 185/2022"} -->
 
-§ 6a. (1) Der Bund hat dem Sozial- und Weiterbildungsfonds gemäß § 22a des Arbeitskräfteüberlassungsgesetzes (AÜG) im Jahr 2013 drei Mio. €, in den Jahren 2014 und 2015 jeweils vier Mio. €, in den Jahren 2016 und 2017 jeweils 2 Mio. € und ab dem Jahr 2018 jährlich eineinhalb Mio. € für Zwecke der Weiterbildung der (ehemaligen) überlassenen Arbeitnehmer/innen zu überweisen.
-(2) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz hat dafür Sorge zu tragen, dass die Auswirkungen der Weiterbildungsmaßnahmen auf die Lage der (ehemaligen) überlassenen Arbeitnehmer/innen am Arbeitsmarkt im Jahr 2018 evaluiert werden.
+**Überweisungsbetrag an den Sozial- und Weiterbildungsfonds**
+§ 6a. Der Bund hat dem Sozial- und Weiterbildungsfonds gemäß § 22a des Arbeitskräfteüberlassungsgesetzes (AÜG) ab dem Jahr 2027 jährlich eineinhalb Mio. € für Zwecke der Weiterbildung der (ehemaligen) überlassenen Arbeitnehmer/innen zu überweisen.
+
+## § 6b
+<!-- {"label":"§ 6b","id":"NOR40248360","since":"2023-01-01","amended_by":"BGBl. I Nr. 185/2022"} -->
+
+**Überweisungsbetrag für Pflegestipendien**
+§ 6b. Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat der Gebarung Arbeitsmarktpolitik ab dem Jahr 2023 jährlich 30 Millionen Euro für Zwecke der Förderung der Pflegeausbildung durch das Arbeitsmarktservice zu überweisen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40059368","since":"2005-01-01","amended_by":"BGBl. I Nr. 136/2004"} -->
@@ -239,37 +245,31 @@ language_status: "official"
 (5) § 18 und § 19 treten mit Ablauf des 31. Dezember 2018 außer Kraft.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40099664","since":"2008-06-27","amended_by":"BGBl. I Nr. 82/2008"} -->
+<!-- {"label":"§ 12","id":"NOR40248359","since":"2023-01-01","amended_by":"BGBl. I Nr. 185/2022"} -->
 
 **Übergangsbestimmungen**
 § 12. (1) § 1 Abs. 1 Z 3 und § 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 gelten weiterhin für Rückflüsse gemäß § 52 KGG.
 (2) § 1 Abs. 1 Z 4 und § 6 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 gelten weiterhin für die Kostenbeteiligung der Gemeinden zur Sondernotstandshilfe auf Grund von Leistungen an Elternteile, die vor dem 1. Jänner 2002 gemäß § 39 AlVG in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 oder ab dem 1. Jänner 2002 gemäß § 80 Abs. 11 AlVG in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2001 in Verbindung mit § 39 AlVG in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 erbracht wurden.
 (3) § 1 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2007 gilt hinsichtlich der nach dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 82/2008 anfallenden Verpflichtungen auf Grund von Vereinbarungen nach dem Jugendausbildungs-Sicherungsgesetz (JASG), BGBl. I Nr. 91/1998, weiter.
+(4) Die Lehrlingsstellen haben dem Bund die gemäß § 13e IESG und § 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 202/2021 bereitgestellten Budgetmittel, die bis Jahresende 2022 nicht zweckentsprechend ausbezahlt worden sind, im Jahr 2023 zurückzuzahlen. Diese Mittel sind dem Insolvenz-Entgeltfonds zu überweisen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40244866","since":"2022-07-01","amended_by":"BGBl. I Nr. 86/2022"} -->
+<!-- {"label":"§ 13","id":"NOR40248361","since":"2023-01-01","amended_by":"BGBl. I Nr. 185/2022"} -->
 
 **Finanzielle Bedeckung bestimmter Beihilfen nach dem AMSG**
-§ 13. (1) Beihilfen bei Kurzarbeit gemäß § 37b AMSG und Beihilfen bei Kurzarbeit mit Qualifizierung gemäß § 37c AMSG sind bis zu einer Obergrenze von 20 Mio. € jährlich wie Ausgaben nach dem AlVG zu behandeln. Der Bundesminister für Arbeit wird ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen die Obergrenze von 1 000 Millionen Euro in den Jahren 2020 bis 2022 mit Verordnung an die Erfordernisse zur Bewältigung von besonderen wirtschaftlichen Schwierigkeiten anzupassen.
-(1a) Die Bundesministerin für Arbeit, Familie und Jugend hat dem Ausschuss für Arbeit und Soziales des Nationalrats monatlich einen Bericht vorzulegen, in dem sämtliche nach Abs. 1 ergriffenen Maßnahmen detailliert dargestellt sind. Der Bericht hat dabei insbesondere die materiellen und finanziellen Auswirkungen der gesetzten Maßnahmen auszuweisen.
-(1b) Beschäftigungsbeihilfen des Arbeitsmarktservice zur Sicherung der Saisonbeschäftigung (Saison-Start-Hilfe) während der COVID-19-Pandemie sind im Jahr 2022 bis zu einer Obergrenze von 90 Mio. € wie Ausgaben nach dem AlVG zu behandeln, sofern folgende Beihilfenkriterien erfüllt sind:
-- 1. Die Beihilfe richtet sich an Saisonbetriebe (§ 53 Abs. 6 ArbVG), die von einem behördlichen Betretungsverbot betroffen waren, und kann für Personen mit einem Beschäftigungseintritt zwischen dem 3. November 2021 und dem Ende des Betretungsverbots gewährt werden.
-- 2. Die Beihilfe ersetzt höchstens 65 vH der entstandenen Lohnkosten im Zeitraum, der zwischen dem Betretungsverbot und dem frühestmöglichen Eintritt in die Kurzarbeit liegt.
-Der Verwaltungsrat hat auf Vorschlag des Vorstandes eine Richtlinie über die weiteren Voraussetzungen für die Beihilfe zur Sicherung der Saisonbeschäftigung festzulegen.
-(1c) Die Ausgaben für den Langzeit-KUA-Bonus gemäß § 37e AMSG im Jahr 2022 sind wie Ausgaben nach dem AlVG zu behandeln.
+§ 13. (1) Beihilfen bei Kurzarbeit gemäß § 37b AMSG und Beihilfen bei Kurzarbeit mit Qualifizierung gemäß § 37c AMSG sind bis zu einer Obergrenze von 20 Mio. € jährlich wie Ausgaben nach dem AlVG zu behandeln. Der Bundesminister für Arbeit wird ermächtigt, im Einvernehmen mit dem Bundesminister für Finanzen die Obergrenze von 1 000 Millionen Euro in den Jahren 2020 bis 2023 mit Verordnung an die Erfordernisse zur Bewältigung von besonderen wirtschaftlichen Schwierigkeiten anzupassen.
+(Anm.: Abs 1a – 1c mit Ablauf des 31.12.2022 außer Kraft getreten)
 (2) Die Obergrenze für die Bedeckung von Beihilfen und Maßnahmen aus dem für Leistungen nach dem AlVG vorgesehenen Aufwand beträgt für Personen, die das 50. Lebensjahr vollendet haben und länger als 90 Tage beim Arbeitsmarktservice vorgemerkt sind oder zwar kürzer als 90 Tage vorgemerkt sind, aber deren Beschäftigungschancen wegen gesundheitlicher Einschränkungen oder langer Abwesenheit vom Arbeitsmarkt (WiedereinsteigerInnen, arbeitsmarktferne Personen) erschwert sind, jährlich bis zu 165 Mio. € und für Personen, die beim Arbeitsmarktservice vorgemerkt sind und deren Arbeitslosigkeit im Geschäftsfall 365 Tage überschreitet, jährlich bis zu 105 Mio. €. Von den Mitteln für diese Personengruppen sind im Bundesdurchschnitt 60 vH für arbeitsplatznahe Qualifizierungen (Programm AQUA, Implacementstiftungen), Eingliederungsbeihilfen und Kombilohn zu verwenden.
 (3) Ausgaben zur Eingliederung von arbeitsfähigen Asylberechtigten und subsidiär Schutzberechtigten sowie von Personen, die mit hoher Wahrscheinlichkeit den Status des/der Asylberechtigten oder subsidiär Schutzberechtigten erhalten werden, in den Arbeitsmarkt im Rahmen eines Integrationsjahres nach dem IJG (§ 1 Abs. 2 Z 17) sind im Jahr 2018 bis zu einer Obergrenze von 50 Mio. € wie Ausgaben nach dem AlVG zu behandeln.
 (4) Ausgaben für Beihilfen und Maßnahmen im Rahmen der Beschäftigungsaktion 20.000 zur Schaffung und Förderung von Arbeitsplätzen in Gemeinden, über gemeinnützige Trägervereine und Unternehmen für über 50-jährige Langzeitbeschäftigungslose sind ab Juli 2017 bis 30. Juni 2019 bis zu einer Obergrenze von 185 Mio. € wie Ausgaben nach dem AlVG zu behandeln.
 (5) Über die Bestimmungen der Abs. (1) bis (4) hinaus, sind zusätzliche Ausgaben für Beihilfen, Maßnahmen und Beschäftigungsprojekte zur Schaffung und Förderung von Arbeitsplätzen für über 50jährige Arbeitslose insbesondere Langzeitbeschäftigungslose (Zielgruppe der Aktion 20.000) in den Jahren 2019 und 2020 zusammen bis zu einer Obergrenze von 50 Mio. € wie Ausgaben nach dem ALVG zu behandeln.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40238977","since":"2022-01-01","amended_by":"BGBl. I Nr. 202/2021"} -->
+<!-- {"label":"§ 14","id":"NOR40248362","since":"2023-01-01","amended_by":"BGBl. I Nr. 185/2022"} -->
 
-**Überweisung an den Insolvenz-Entgelt-Fonds**
-§ 14. (1) Die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz hat dem Insolvenz-Entgelt-Fonds als Beitrag zur Erfüllung seiner Verpflichtungen ab dem Jahr 2011 Mittel aus der Gebarung Arbeitsmarktpolitik im Ausmaß von jeweils 41 vH der auf Grund der Neuregelung des § 2 Abs. 8 durch das Bundesgesetz BGBl. I Nr. 39/2011 sowie des Entfalls des § 2 Abs. 8 durch das 2. Stabilitätsgesetz 2012, BGBl. I Nr. 35/2012, durch Beitragsleistungen für Personen, die das 60. Lebensjahr noch nicht vollendet haben, erzielten zusätzlichen Mehreinnahmen zur Verfügung zu stellen.
-(2) Die betreffenden Mittel sind jeweils zu akontieren und auf der Grundlage einer gesonderten Berechnung des Dachverbandes abzurechnen. Die Abrechnung hat jeweils im September des Folgejahres zu erfolgen. Die Differenz zwischen der Akontierung und den tatsächlichen bei der Abrechnung festgestellten Einnahmen ist mit der jeweils nächstfolgenden Akontierung gegen zu rechnen. Die Akontierung hat auf der Grundlage einer Prognose ausgehend von den bis dahin vorliegenden Daten betreffend die Entwicklung der Beschäftigung und der Einkommen der arbeitslosenversicherungs(beitrags)pflichtigen unselbständig Beschäftigten, die das 58. Lebensjahr vollendet haben, zu erfolgen.
-(3) Die Akontierung der Mittel hat für das Jahr 2011 im Dezember 2011 und ab 2012 jeweils im Oktober des betreffenden Jahres zu erfolgen. Im Jahr 2014 hat im Juni eine Anzahlung auf die in Abs. 2 genannte Akontierung iHv 70 %, ab dem Jahr 2015 im Februar iHv jeweils 40 %, und im Juni iHv 30 % zu erfolgen.
-(4) Im Jahr 2022 entfällt die Überweisung der Mittel nach Abs. 1, 2 und 3.
+**Überweisung zum Zweck der Lehrlingsförderung**
+§ 14. (1) Der Bundesminister für Arbeit und Wirtschaft hat den Lehrlingsstellen der Landeskammern der gewerblichen Wirtschaft als Beitrag zur Erfüllung ihrer Aufgaben gemäß § 19c des Berufsausbildungsgesetzes (BAG), BGBl. Nr. 142/1969, Mittel aus der Gebarung Arbeitsmarktpolitik im Jahr 2023 im Ausmaß von bis zu 270 Mio. € und ab dem Jahr 2024 im Ausmaß von bis zu 280 Mio. € zur Verfügung zu stellen. Diese Mittel dienen auch als Beitrag zur Bedeckung der Aufwendungen der Lehrberechtigten für die Tragung von Internatskosten für Lehrlinge während des Besuches der Berufsschule gemäß § 9 Abs. 5 BAG und § 130 Abs. 4a des Landarbeitsgesetzes 1984 (LAG), BGBl. Nr. 287/1984.
+(2) Die betreffenden Mittel sind im erforderlichen Ausmaß zu akontieren und im Folgejahr abzurechnen. Die Lehrlingsstellen haben dem Bund die gemäß Abs. 1 bereitgestellten Budgetmittel, die bis Jahresende nicht zweckentsprechend ausbezahlt worden sind, im Folgejahr zugunsten der Gebarung Arbeitsmarktpolitik zurückzuzahlen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40238978","since":"2022-01-01","amended_by":"BGBl. I Nr. 202/2021"} -->
