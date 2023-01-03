@@ -151,7 +151,7 @@ vor dem im Schulzeitgesetz 1985 geregelten Beginn der Hauptferien.
 § 11. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40247412","since":"2022-10-05","amended_by":"BGBl. II Nr. 368/2022"} -->
+<!-- {"label":"§ 12","id":"NOR40250507","since":"2023-01-03","amended_by":"BGBl. II Nr. 2/2023"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 12. (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
@@ -184,3 +184,4 @@ vor dem im Schulzeitgesetz 1985 geregelten Beginn der Hauptferien.
 (11) § 1 Abs. 1 Z 11, § 9 Abs. 2 und § 9a samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 51/2021 treten mit 1. September 2021 in Kraft.
 (12) § 10 Abs. 1 Z 3 lit. a und Z 4 lit. a treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (13) Die Überschriften der §§ 6 und 7 sowie § 7 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 368/2022 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(14) § 1 Abs. 1 Z 11 und 12 sowie § 9b samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 2/2023 treten mit dem Schuljahr 2022/23 in Kraft.
