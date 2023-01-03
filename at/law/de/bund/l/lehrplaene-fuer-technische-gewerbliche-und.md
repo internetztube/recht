@@ -61,7 +61,7 @@ language_status: "official"
 § 3. Die Unterrichtsgegenstände der in den Anlagen zu dieser Verordnung enthaltenen Lehrpläne werden, soweit sie nicht schon in den Anlagen 1 bis 6 des Bundeslehrer-Lehrverpflichtungsgesetzes (BVLG), BGBl. Nr. 244/1965, in der Fassung des Bundesgesetzes BGBl. I Nr. 211/2013, erfasst sind, in die in den schulautonomen Lehrplanbestimmungen sowie in den Rubriken „Lehrverpflichtungsgruppe“ der Stundentafeln der Lehrpläne angeführten Lehrverpflichtungsgruppen eingereiht. Hinsichtlich jener Unterrichtsgegenstände, die bereits in den Anlagen 1 bis 6 BLVG erfasst sind, wird in den Stundentafeln die Lehrverpflichtungsgruppe in Klammern gesetzt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40237787","since":"2021-09-04","amended_by":"BGBl. II Nr. 383/2021"} -->
+<!-- {"label":"§ 4","id":"NOR40250547","since":"2023-01-03","amended_by":"BGBl. II Nr. 2/2023"} -->
 
 § 4. (1) Diese Verordnung und die Anlagen zu dieser Verordnung treten (mit Ausnahme der Lehrpläne für den Religionsunterricht) hinsichtlich der 1. Klasse mit 1. September 2016 sowie hinsichtlich der weiteren Klassen jeweils mit 1. September der Folgejahre klassenweise aufsteigend in Kraft.
 (2) Der Abschnitt VII der Anlage 1, die Abschnitte I.1, I.2 und IX der Anlage 1.1, die Abschnitte I.1, I.2 und IX der Anlage 1.2, die Abschnitte I.1, I.2 und IX der Anlage 1.3, die Abschnitte I.1, I.2 und IX der Anlage 1.4, die Abschnitte I.1, I.2 und IX der Anlage 1.5, die Abschnitte I.1, I.2 und IX der Anlage 1.6, die Abschnitte I.1, I.2 und IX der Anlage 1.7, die Abschnitte I.1, I.2 und IX der Anlage 1.8, die Abschnitte I.1, I.2 und IX der Anlage 1.10, die Abschnitte I.1, I.2 und IX der Anlage 1.11, die Abschnitte I.1, I.2 und IX der Anlage 1.12, die Abschnitte I und IX der Anlage 1.13, die Abschnitte I und IX der Anlage 1.14, die Abschnitte I.1, I.2 und IX der Anlage 1.15, die Abschnitte I und IX der Anlage 1.16, die Abschnitte I und IX der Anlage 1.17, die Abschnitte I.1, I.2 und IX der Anlage 1.18, die Abschnitte I.1, I.2 und IX der Anlage 1.19, die Abschnitte I und IX der Anlage 1.20 die Abschnitte I.1, I.2 und IX der Anlage 1.21, die Abschnitte I.1, I.2 und IX der Anlage 1.22, die Abschnitte I.1, I.2 und IX der Anlage 1.23, die Abschnitte I.1, I.2 und IX der Anlage 1.24, die Abschnitte I.1, I.2 und IX der Anlage 1.25, die Abschnitte I.1, I.2 und IX der Anlage 1.26, die Abschnitte I.1, I.2 und IX der Anlage 1.27 und die Abschnitte I und IX der Anlage 1.28 treten mit 1. September 2019 in Kraft.
@@ -69,6 +69,9 @@ language_status: "official"
 (4) Die nachstehend genannten Bestimmungen dieser Verordnung sowie die Anlagen zu dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 383/2021 treten wie folgt in Kraft:
 - 1. Anlage 1.11, Anlage 1.13 sowie Anlage 1.14 treten (mit Ausnahme der Lehrpläne für den Religionsunterricht) hinsichtlich der 1. und 2. Klassen mit 1. September 2021 sowie hinsichtlich der weiteren Klassen jeweils mit 1. September der Folgejahre klassenweise aufsteigend in Kraft;
 - 2. Anlage 1 VII. Teil tritt mit 1. September 2021 in Kraft.
+(5) Die nachstehend genannten Bestimmungen dieser Verordnung sowie die Anlagen zu dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 2/2023 treten wie folgt in Kraft:
+- 1. § 1a sowie die Anlagen 2 und 2.1 (mit Ausnahme der Lehrpläne für den Religionsunterricht) treten mit dem Schuljahr 2022/23 in Kraft;
+- 2. Anlage 1.15 tritt (mit Ausnahme der Lehrpläne für den Religionsunterricht) hinsichtlich der 1. Klasse mit dem Schuljahr 2022/23 sowie hinsichtlich der weiteren Klassen jeweils mit 1. September der Folgejahre klassenweise aufsteigend in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40186648","since":"2016-09-01"} -->
