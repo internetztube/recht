@@ -308,18 +308,18 @@ An höheren Schulen (§ 1 Abs. 1 Z 1 und 4 bis 6) sind nach Wahl der Prüfungska
 (3) Die Prüfungsgebiete „Fachkolloquium“ und „Wirtschaftsrechtlich-betriebstechnisches Kolloquium“ gemäß Abs. 1 Z 2 lit. a und b umfassen jeweils nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten den Lehrstoff von höchstens zwei Pflichtgegenständen aus dem Fachbereich, die in den letzten vier Semestern in einem Gesamtausmaß von mindestens drei Wochenstunden unterrichtet wurden und nicht Gegenstand des Prüfungsgebietes gemäß Abs. 1 Z 1 sind.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40227193","since":"2020-11-05","amended_by":"BGBl. II Nr. 465/2020"} -->
+<!-- {"label":"§ 30","id":"NOR40250509","since":"2023-01-03"} -->
 
 **3. Unterabschnitt**
 **Abschlussprüfung an den Meister-, Werkmeister- und Bauhandwerkerschulen (ausgenommen die Meisterschulen für Damenkleidermacher/innen und Herrenkleidermacher/innen)**
 **Abschlussarbeit**
-§ 30. Das Prüfungsgebiet „Abschlussarbeit“ umfasst den Lehrstoff der fachtheoretischen und fachpraktischen Pflichtgegenstände.
+§ 30. Das Prüfungsgebiet „Abschlussarbeit“ umfasst den Lehrstoff der fachtheoretischen und fachpraktischen Pflichtgegenstände, wobei zumindest ein fachtheoretischer Pflichtgegenstand den Zuteilungsgegenständen des Prüfungsgebiets „Schwerpunktkolloquium“ (§ 32 Abs. 1 Z 1) zuzuordnen ist. Die Präsentation und Diskussion kann im Rahmen der Ablegung der mündlichen Teilprüfung im Prüfungsgebiet „Schwerpunktkolloquium“ erfolgen. In diesem Fall hat die Dauer der Präsentation und der Diskussion abweichend von § 9 Abs. 4 höchstens 10 Minuten pro Prüfungskandidatin und Prüfungskandidat zu betragen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40171594","since":"2015-06-23","amended_by":"BGBl. II Nr. 160/2015"} -->
+<!-- {"label":"§ 31","id":"NOR40250510","since":"2023-01-03","amended_by":"BGBl. II Nr. 2/2023"} -->
 
 **Klausurprüfung**
-§ 31. (1) Die Klausurprüfung umfasst eine Klausurarbeit im Prüfungsgebiet „Fachklausur“ (300 Minuten, graphisch und/oder praktisch).
+§ 31. (1) Die Klausurprüfung umfasst eine Klausurarbeit im Prüfungsgebiet „Fachklausur“ (120 Minuten, schriftlich und/oder graphisch und/oder praktisch).
 (2) Das Prüfungsgebiet „Fachklausur“ umfasst den Lehrstoff der Pflichtgegenstände aus dem Fachbereich.
 
 ## § 32
@@ -1988,7 +1988,7 @@ in der Fassung vor der Novelle BGBl. II Nr. 231/2018 sind bis zum Wirksamwerden 
 § 94. Auf Abschlussprüfungen an der Handelsschule sind bis zum Wirksamwerden der Bestimmungen des 4. Abschnittes Unterabschnitt 16 (§§ 71 bis 73) gemäß § 95 Abs. 2 Z 5 auf abschließende Prüfungen ab dem Haupttermin 2017 die Übergangsbestimmungen gemäß Anlage 2 auf abschließende Prüfungen im Haupttermin 2016 (sowie auf Wiederholungen dieser Prüfungen auch nach diesem Zeitpunkt) anzuwenden.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40243985","since":"2022-05-03","amended_by":"BGBl. II Nr. 175/2022"} -->
+<!-- {"label":"§ 95","id":"NOR40250511","since":"2023-01-03","amended_by":"BGBl. II Nr. 2/2023"} -->
 
 **Inkrafttreten**
 § 95. (1) Diese Verordnung, die §§ 10, 25 Abs. 1 Z 1 und 2, § 28 Abs. 1, § 31 Abs. 1, § 35 Abs. 1, § 39 Abs. 1, § 42 Abs. 1, § 45 Abs. 1, § 48 Abs. 1 Z 1 und 2, § 51 Abs. 1, § 57 Abs. 1 sowie § 66 Abs. 1 Z 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 265/2012, tritt mit 1. September 2012 in Kraft und findet abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit Haupttermin ab 2016 Anwendung.
@@ -2023,6 +2023,7 @@ in der Fassung vor der Novelle BGBl. II Nr. 231/2018 sind bis zum Wirksamwerden 
 - 2. § 17 Abs. 3 erster Satz tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und findet abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit Haupttermin ab 2022 Anwendung;
 - 3. § 20 Abs. 3, § 21 Abs. 3 und § 23 Abs. 4a treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf Reife- und Diplomprüfungen mit Haupttermin ab dem Schuljahr 2022/23 Anwendung;
 - 4. § 91 Abs. 5 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und findet abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit Haupttermin ab 2024 Anwendung.
+(9) § 30 sowie § 31 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 2/2023 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf Abschlussprüfungen mit Haupttermin ab dem Schuljahr 2022/23 Anwendung.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40190868","since":"2016-09-01","amended_by":"BGBl. II Nr. 30/2017"} -->
