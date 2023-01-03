@@ -33,7 +33,7 @@ language_status: "official"
 § 4. Artikel I § 1, § 3 und die Anlagen 1 bis 3 dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 451/1995 sowie der Entfall des Artikels I § 2 durch die Verordnung BGBl. Nr. 451/1995 treten mit 1. September 1995 in Kraft.
 
 ## Art. 1 § 5
-<!-- {"label":"Art. 1 § 5","id":"NOR40226192","since":"2020-09-01","amended_by":"BGBl. II Nr. 379/2020"} -->
+<!-- {"label":"Art. 1 § 5","id":"NOR40250486","since":"2023-01-03","amended_by":"BGBl. II Nr. 1/2023"} -->
 
 § 5. (1) Anlage 1 vierter Teil Abschnitt C sowie siebenter Teil Abschnitt B dieser Verordnung in der Fassung der Verordnung 356/1996 tritt mit 1. September 1996 in Kraft.
 (2) Die Anlagen 1 vierter und siebenter Teil, 2 siebenter Teil und 3 siebenter Teil dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 303/1998 treten wie folgt in Kraft:
@@ -58,6 +58,9 @@ Ablauf des 31. August 2002 und hinsichtlich der 4. Klasse mit Ablauf des 31. Aug
 (7) Anlage 2 in der Fassung der Verordnung BGBl. II Nr. 190/2014 tritt mit 1. August 2014 in Kraft.
 (8) Die Anlagen 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 174/2015 treten mit 1. September 2015 in Kraft.
 (9) Der Titel der Verordnung sowie die Anlagen 1, 2 und 3 in der Fassung der Verordnung BGBl. II Nr. 379/2020 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; gleichzeitig treten Artikel I § 1 Z 4 und die Anlage 4 außer Kraft.
+(10) Die nachstehenden Bestimmungen dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 1/2023 treten wie folgt in Kraft:
+- 1. Art. I § 1 sowie die Anlagen 1, 2 und 3 treten hinsichtlich der Vorschulstufe sowie der 1. Schulstufe mit 1. September 2023, hinsichtlich der 2. Schulstufe mit 1. September 2024, hinsichtlich der 3. Schulstufe mit 1. September 2025 und hinsichtlich der 4. Schulstufe mit 1. September 2026 in Kraft;
+- 2. die Anlagen 1, 2 und 3, jeweils Erster Teil Z 4, treten hinsichtlich der 5. Schulstufe mit 1. September 2023, hinsichtlich der 6. Schulstufe mit 1. September 2024 und hinsichtlich der weiteren Schulstufen jeweils mit 1. September der Folgejahre schulstufenweise aufsteigend in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40027549","since":"1966-07-16"} -->
