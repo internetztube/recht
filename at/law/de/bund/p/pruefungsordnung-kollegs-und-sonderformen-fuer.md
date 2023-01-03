@@ -87,19 +87,19 @@ An den höheren Schulen gemäß § 1 Z 2 und 5 sind nach Wahl der Prüfungskandi
 (4) Die Dauer der Präsentation und der Diskussion hat höchstens 15 Minuten pro Prüfungskandidatin und Prüfungskandidat zu betragen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40191019","since":"2016-09-01"} -->
+<!-- {"label":"§ 7","id":"NOR40250514","since":"2023-01-03","amended_by":"BGBl. II Nr. 2/2023"} -->
 
 **Prüfungstermine der abschließenden Arbeit**
 § 7. (1) Die erstmalige Abgabe des schriftlichen Teils der abschließenden Arbeit hat bis spätestens vier Wochen vor Beginn der Klausurprüfung zu erfolgen. Die Zeiträume für die Abgabe im Falle der Wiederholung der abschließenden Arbeit sind die erste Unterrichtswoche, die ersten fünf Unterrichtstage im Dezember und die letzten fünf Unterrichtstage im März. In allen Fällen hat die Abgabe sowohl in digitaler Form (in jeder technisch möglichen Form, nicht jedoch mit E-Mail) als auch in zweifach ausgedruckter Form (bei Einbeziehung praktischer und/oder grafischer Arbeitsformen auch unter physischer Beigabe der praktischen und/oder grafischen Arbeiten) zu erfolgen.
-(2) Abweichend von Abs. 1 hat die erstmalige Abgabe der Diplomarbeit an Höheren technischen und gewerblichen (einschließlich kunstgewerblichen) Lehranstalten für Berufstätige gemäß Unterabschnitt 1 des 3. Abschnittes sowie an technischen und gewerblichen (einschließlich kunstgewerblichen) Kollegs (einschließlich der Kollegs für Berufstätige) gemäß Unterabschnitt 3 des 3. Abschnittes spätestens zwei Wochen vor Beginn der Klausurprüfung und hat die erstmalige Abgabe der Abschlussarbeit an Werkmeisterschulen für Berufstätige spätestens drei Wochen vor Beginn der mündlichen Prüfung zu erfolgen.
+(2) Abweichend von Abs. 1 hat die erstmalige Abgabe der Diplomarbeit an Höheren technischen und gewerblichen (einschließlich kunstgewerblichen) Lehranstalten für Berufstätige gemäß dem 1. Unterabschnitt des 3. Abschnittes, an technischen und gewerblichen (einschließlich kunstgewerblichen) Kollegs (einschließlich der Kollegs für Berufstätige) gemäß dem 3. Unterabschnitt des 3. Abschnittes sowie die erstmalige Abgabe der Abschlussarbeit an gewerblichen, technischen und kunstgewerblichen Fachschulen für Berufstätige gemäß dem 1b. Unterabschnitt des 3. Abschnittes spätestens zwei Wochen vor Beginn der Klausurprüfung und hat die erstmalige Abgabe der Abschlussarbeit an Werkmeister- und Bauhandwerkerschulen für Berufstätige spätestens zwei Wochen vor Beginn der mündlichen Prüfung zu erfolgen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40191020","since":"2016-09-01"} -->
+<!-- {"label":"§ 8","id":"NOR40250515","since":"2023-01-03","amended_by":"BGBl. II Nr. 2/2023"} -->
 
 **2. Unterabschnitt**
 **Klausurprüfung**
 **Prüfungstermine der Klausurprüfung**
-§ 8. (1) Die Klausurprüfung findet, soweit Abs. 2 nicht anderes anordnet, an den in § 35 SchUG-BKV genannten Prüfungsterminen statt. Abweichend davon findet die Klausurprüfung an Werkmeisterschulen für Berufstätige innerhalb der ersten sechs Wochen des der erstmaligen Zulassung folgenden Halbjahres und in den übrigen Terminen jeweils innerhalb der ersten sechs Wochen eines Halbjahres statt.
+§ 8. (1) Die Klausurprüfung findet, soweit Abs. 2 nicht anderes anordnet, an den in § 35 SchUG-BKV genannten Prüfungsterminen statt. Abweichend davon kann die Klausurprüfung an Werkmeister- und Bauhandwerkerschulen für Berufstätige innerhalb der ersten sechs Wochen des der erstmaligen Zulassung folgenden Halbjahres und in den übrigen Terminen jeweils innerhalb der ersten sechs Wochen eines Halbjahres stattfinden.
 (2) Die Prüfungstermine für die standardisierten Prüfungsgebiete (Klausurarbeiten und mündliche Kompensationsprüfungen) werden gemäß § 35 Abs. 4 Z 2 und 3 SchUG-BKV gesondert verordnet.
 
 ## § 9
@@ -173,12 +173,12 @@ An den höheren Schulen gemäß § 1 Z 2 und 5 sind nach Wahl der Prüfungskandi
 (3) Für die Durchführung gilt § 21 Abs. 2, 3 und 4 mit der Maßgabe, dass zur Vorbereitung eine angemessene, mindestens 30 Minuten umfassende Frist einzuräumen ist und die Prüfungsdauer 25 Minuten nicht überschreiten darf.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40191029","since":"2016-09-01"} -->
+<!-- {"label":"§ 17","id":"NOR40250516","since":"2023-01-03","amended_by":"BGBl. II Nr. 2/2023"} -->
 
 **3. Unterabschnitt**
 **Mündliche Prüfung**
 **Prüfungstermine der mündlichen Prüfung**
-§ 17. Die mündliche Prüfung findet an den in § 35 SchUG-BKV genannten Prüfungsterminen statt. Abweichend davon findet die mündliche Prüfung an Werkmeisterschulen für Berufstätige innerhalb der ersten sechs Wochen des der erstmaligen Zulassung folgenden Halbjahres und in den übrigen Terminen jeweils innerhalb der ersten sechs Wochen eines Halbjahres statt.
+§ 17. Die mündliche Prüfung findet an den in § 35 SchUG-BKV genannten Prüfungsterminen statt. Abweichend davon kann die mündliche Prüfung an Werkmeister- und Bauhandwerkerschulen für Berufstätige innerhalb der ersten sechs Wochen des der erstmaligen Zulassung folgenden Halbjahres und in den übrigen Terminen jeweils innerhalb der ersten sechs Wochen eines Halbjahres stattfinden.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40243992","since":"2022-05-03","amended_by":"BGBl. II Nr. 175/2022"} -->
@@ -274,19 +274,48 @@ An den höheren Schulen gemäß § 1 Z 2 und 5 sind nach Wahl der Prüfungskandi
 § 24c. (1) Die mündliche Prüfung umfasst eine mündliche Teilprüfung im Prüfungsgebiet „Angewandte Mode- und Fachtheorie“.
 (2) Das Prüfungsgebiet „Angewandte Mode- und Fachtheorie“ gemäß Abs. 1 umfasst die Pflichtgegenstände „Textiltechnologie“, „Kund/innenberatung“, „Schnittkonstruktion, Modellgestaltung und Schnittoptimierung“ sowie „Werkstätte und Fertigungstechnik“.
 
-## § 25
-<!-- {"label":"§ 25","id":"NOR40191037","since":"2016-09-01"} -->
+## § 24d
+<!-- {"label":"§ 24d","id":"NOR40250520","since":"2023-01-03"} -->
 
-**2. Unterabschnitt**
-**Abschlussprüfung an den Werkmeisterschulen für Berufstätige**
+**1b. Unterabschnitt**
+**Abschlussprüfung an den gewerblichen, technischen und kunstgewerblichen Fachschulen für Berufstätige (ausgenommen die Meister-, Werkmeister- und Bauhandwerkerschulen für Berufstätige)**
 **Abschlussarbeit**
-§ 25. Das Prüfungsgebiet „Abschlussarbeit“ umfasst den Lehrstoff der fachtheoretischen und fachpraktischen Pflichtgegenstände.
+§ 24d. Das Prüfungsgebiet „Abschlussarbeit“ umfasst den Lehrstoff der fachtheoretischen und fachpraktischen Pflichtgegenstände.
 
-## § 26
-<!-- {"label":"§ 26","id":"NOR40191038","since":"2016-09-01"} -->
+## § 24e
+<!-- {"label":"§ 24e","id":"NOR40250521","since":"2023-01-03","amended_by":"BGBl. II Nr. 2/2023"} -->
 
 **Klausurprüfung**
-§ 26. (1) Die Klausurprüfung umfasst eine Klausurarbeit im Prüfungsgebiet „Fachklausur“ (300 Minuten, schriftlich und/oder grafisch und/oder praktisch).
+§ 24e. (1) Die Klausurprüfung umfasst
+- 1. eine Klausurarbeit im Prüfungsgebiet „Deutsch“ (180 Minuten, schriftlich) und
+- 2. eine Klausurarbeit im Prüfungsgebiet „Fachklausur“ (480 Minuten, graphisch und/oder praktisch).
+(2) Das Prüfungsgebiet „Fachklausur“ umfasst den Lehrstoff von höchstens zwei Pflichtgegenständen, die im Gesamtausmaß von mindestens vier Semesterwochenstunden in den letzten vier Semestern unterrichtet wurden (Zuteilungsgegenstände, bei denen es sich in zumindest einem Fall um einen fachpraktischen Pflichtgegenstand handeln muss). Die zugeteilten Pflichtgegenstände sind von der Schulleiterin oder vom Schulleiter innerhalb der ersten drei Wochen nach Beginn jedes Halbjahres für die Prüfungen im folgenden Halbjahr durch Anschlag in der Schule bekanntzumachen.
+
+## § 24f
+<!-- {"label":"§ 24f","id":"NOR40250522","since":"2023-01-03","amended_by":"BGBl. II Nr. 2/2023"} -->
+
+**Mündliche Prüfung**
+§ 24f. (1) Die mündliche Prüfung umfasst
+- 1. eine mündliche Teilprüfung im Prüfungsgebiet „Schwerpunktkolloquium“ und
+- 2. eine mündliche Teilprüfung nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten im Prüfungsgebiet
+  - a) „Fachkolloquium“ oder
+  - b) „Wirtschaftlich-betriebstechnisches Kolloquium“.
+(2) Das Prüfungsgebiet „Schwerpunktkolloquium“ gemäß Abs. 1 Z 1 umfasst den Lehrstoff von höchstens zwei Pflichtgegenständen aus dem Fachbereich (Zuteilungsgegenstände), die in den letzten vier Semestern in einem Gesamtausmaß von mindestens vier Semesterwochenstunden unterrichtet wurden und nicht Gegenstand des Prüfungsgebietes gemäß § 24e Abs. 1 Z 2 sind. Die zugeteilten Pflichtgegenstände sind von der Schulleiterin oder vom Schulleiter innerhalb der ersten drei Wochen nach Beginn jedes Halbjahres für die Prüfungen im folgenden Halbjahr durch Anschlag in der Schule bekanntzumachen.
+(3) Die Prüfungsgebiete „Fachkolloquium“ und „Wirtschaftsrechtlich-betriebstechnisches Kolloquium“ gemäß Abs. 1 Z 2 lit. a und b umfassen jeweils nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten den Lehrstoff von höchstens zwei Pflichtgegenständen aus dem Fachbereich, die in den letzten vier Semestern in einem Gesamtausmaß von mindestens drei Semesterwochenstunden unterrichtet wurden und nicht Gegenstand des Prüfungsgebietes gemäß Abs. 1 Z 1 sind.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR40250517","since":"2023-01-03"} -->
+
+**2. Unterabschnitt**
+**Abschlussprüfung an den Werkmeister- und Bauhandwerkerschulen für Berufstätige**
+**Abschlussarbeit**
+§ 25. Das Prüfungsgebiet „Abschlussarbeit“ umfasst den Lehrstoff der fachtheoretischen und fachpraktischen Pflichtgegenstände, wobei zumindest ein fachtheoretischer Pflichtgegenstand den Zuteilungsgegenständen des Prüfungsgebiets „Schwerpunktkolloquium“ (§ 27 Abs. 1 Z 1) zuzuordnen ist. Die Präsentation und Diskussion kann im Rahmen der Ablegung der mündlichen Teilprüfung im Prüfungsgebiet „Schwerpunktkolloquium“ erfolgen. In diesem Fall hat die Dauer der Präsentation und der Diskussion abweichend von § 6 Abs. 4 höchstens 10 Minuten pro Prüfungskandidatin und Prüfungskandidat zu betragen.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR40250518","since":"2023-01-03","amended_by":"BGBl. II Nr. 2/2023"} -->
+
+**Klausurprüfung**
+§ 26. (1) Die Klausurprüfung umfasst eine Klausurarbeit im Prüfungsgebiet „Fachklausur“ (120 Minuten, schriftlich und/oder grafisch und/oder praktisch).
 (2) Das Prüfungsgebiet „Fachklausur“ umfasst den Lehrstoff der Pflichtgegenstände aus dem Fachbereich.
 
 ## § 27
@@ -1036,7 +1065,7 @@ finden auf abschließende Prüfungen bis zum Wirksamwerden dieser Verordnung gem
 (2) Wenn gemäß § 69 Abs. 9 Z 2 lit. b SchUG-BKV durch Verordnung des Bundesministers oder der Bundesministerin für Bildung das Wirksamwerden der §§ 33 bis 41 SchUG-BKV für einzelne Schulen für abschließende Prüfungen mit späterem Haupttermin als 2017 festgelegt wurde, ist die in Abs. 1 genannte Verordnung an den betreffenden Standorten bis zum festgelegten Zeitpunkt des Wirksamwerdens weiterhin anzuwenden.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40243995","since":"2022-05-03","amended_by":"BGBl. II Nr. 175/2022"} -->
+<!-- {"label":"§ 65","id":"NOR40250519","since":"2023-01-03","amended_by":"BGBl. II Nr. 2/2023"} -->
 
 **Inkrafttreten**
 § 65. (1) Diese Verordnung tritt
@@ -1055,6 +1084,7 @@ finden auf abschließende Prüfungen bis zum Wirksamwerden dieser Verordnung gem
 - 1. Das Inhaltsverzeichnis betreffend den 12a. Unterabschnitt des 3. Abschnitts sowie der 12a. Unterabschnitt des 3. Abschnitts treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
 - 2. § 14 Abs. 3 erster Satz tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und findet abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit Haupttermin ab 2022 Anwendung;
 - 3. § 18 Abs. 3, § 19 Abs. 3 und § 21 Abs. 4a treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf Reife- und Diplomprüfungen sowie Diplomprüfungen mit Haupttermin ab dem Schuljahr 2022/23 Anwendung.
+(7) Das Inhaltsverzeichnis, § 7 Abs. 2, § 8 Abs. 1, § 17, der 1b. Unterabschnitt des 3. Abschnittes, die Überschrift des 2. Unterabschnittes des 3. Abschnittes, § 25 sowie § 26 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 2/2023 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf Abschlussprüfungen der Bauhandwerkerschulen für Berufstätige mit Haupttermin ab dem Schuljahr 2023/24 und im übrigen auf abschließende Prüfungen mit Haupttermin ab dem Schuljahr 2022/23 Anwendung.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40191078","since":"2016-09-01"} -->
