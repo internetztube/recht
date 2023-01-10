@@ -171,11 +171,11 @@ zu melden.
 (3) Brieftaubenwettbewerbe dürfen dabei außerhalb der in Anlage 1 genannten Gebiete auch grenzüberschreitend innerhalb des Gemeinschaftsgebietes der Europäischen Union gestattet werden, wenn gesichert ist, dass derartige Wettbewerbe nur außerhalb von Hochrisikogebieten gestartet und beendet werden und die Tiere auch keine solchen Gebiete sowie in Anlage 1 genannte Gebiete überqueren.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40242944","since":"2022-03-16","amended_by":"BGBl. II Nr. 108/2022"} -->
+<!-- {"label":"§ 8","id":"NOR40250481","since":"2023-01-10"} -->
 
 **Pflichten des Tierhalters in Gebieten mit erhöhtem Geflügelpest-Risiko**
 § 8. (1) In den in Anlage 1 Teil A genannten Gebieten sind Geflügel und andere in Gefangenschaft gehaltene Vögel dauerhaft in Stallungen oder jedenfalls in geschlossenen Haltungsvorrichtungen, die zumindest oben abgedeckt sind, so zu halten, dass der Kontakt zu Wildvögeln und deren Kot bestmöglich hintangehalten wird und zu wildlebenden Wasservögeln jedenfalls ausgeschlossen ist.
-(2) Ausgenommen von den Anforderungen von Abs. 1 sind Betriebe mit weniger als 350 Tieren, wenn sich diese in Haltungen befinden, bei denen sichergestellt ist, dass in allen gemischten Haltungen von Geflügel und anderen in Gefangenschaft gehaltenen Vögeln eine Trennung der Enten und Gänse von anderem Geflügel derart erfolgt, dass ein direkter und indirekter Kontakt ausgeschlossen ist und
+(2) Ausgenommen von den Anforderungen von Abs. 1 sind Betriebe mit weniger als 50 Tieren, wenn sich diese in Haltungen befinden, bei denen sichergestellt ist, dass in allen gemischten Haltungen von Geflügel und anderen in Gefangenschaft gehaltenen Vögeln eine Trennung der Enten und Gänse von anderem Geflügel derart erfolgt, dass ein direkter und indirekter Kontakt ausgeschlossen ist und
 - 1. das Geflügel durch Netze, Dächer, horizontal angebrachte Gewebe oder andere geeignete Mittel vor dem Kontakt mit Wildvögeln geschützt ist oder
 - 2. die Fütterung und Tränkung der Tiere nur im Stall oder unter einem Unterstand erfolgt, der das Zufliegen von Wildvögeln erschwert und verhindert, dass Wildvögel mit Futter oder Wasser, das für Geflügel und andere in Gefangenschaft gehaltene Vögel bestimmt ist, in Berührung kommt und die Ausläufe gegenüber Oberflächengewässern, an denen sich wildlebende Wasservögel aufhalten können, ausbruchssicher abgezäunt sind.
 (2a) In den in Anlage 1 Teil B genannten Gebieten sind Geflügel und andere in Gefangenschaft gehaltene Vögel in Haltungen zu halten, bei denen sichergestellt ist, dass in allen gemischten Haltungen von Geflügel und anderen in Gefangenschaft gehaltenen Vögeln eine Trennung der Enten und Gänse von anderem Geflügel derart erfolgt, dass ein direkter und indirekter Kontakt ausgeschlossen ist und
@@ -844,7 +844,7 @@ zu erfolgen.
 - 3. die Entscheidung 2006/437/EG über die Genehmigung eines Handbuchs zur Diagnose der Aviären Influenza gemäß der Richtlinie 2005/94/EG, ABl. Nr. L 237 vom 31.08.2006 S. 1.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40242945","since":"2022-03-16","amended_by":"BGBl. II Nr. 108/2022"} -->
+<!-- {"label":"§ 62","id":"NOR40250482","since":"2023-01-10","amended_by":"BGBl. II Nr. 6/2023"} -->
 
 **In-Kraft-Treten**
 § 62. (1) Diese Verordnung tritt mit 1. November 2007, nicht aber vor Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt, in Kraft.
@@ -857,18 +857,16 @@ zu erfolgen.
 (6) Die Anlage 1 in der Fassung von BGBl. II Nr. 598/2021 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (7) Die Anlage 1 in der Fassung von BGBl. II Nr. 27/2022 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (8) Der § 8 sowie die Anlage 1 in der Fassung von BGBl. II Nr. 108/2022 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(9) § 8 Abs. 2 sowie die Anlage 1 in der Fassung von BGBl. II Nr. 6/2023 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40242946","since":"2022-03-16","amended_by":"BGBl. II Nr. 108/2022"} -->
+<!-- {"label":"Anl. 1","id":"NOR40250483","since":"2023-01-10","amended_by":"BGBl. II Nr. 6/2023"} -->
 
 **Anlage 1**
 **(zu § 8)**
 **Teil A**
 **Gebiete mit stark erhöhtem Geflügelpest-Risiko**
-(dzt. keine Gebiete)
-**Teil B**
-**Gebiete mit erhöhtem Geflügelpest-Risiko**
-Als Gebiete mit erhöhtem Risiko gelten folgende Verwaltungseinheiten:
+Als Gebiete mit stark erhöhtem Risiko gelten folgende Verwaltungseinheiten:
 **I. Burgenland**
 **Die Bezirke:**
 - 1. Rust (Stadt)
@@ -1472,6 +1470,10 @@ Graz
 - 5. Meiningen
 **IX. Wien**
 Das gesamte Bundesland
+**Teil B**
+**Gebiete mit erhöhtem Geflügelpest-Risiko**
+Als Gebiete mit erhöhtem Risiko gelten folgende Verwaltungseinheiten:
+Das gesamte Bundesgebiet mit Ausnahme der Gebiete in Teil A.
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40092023","since":"2007-11-10"} -->
