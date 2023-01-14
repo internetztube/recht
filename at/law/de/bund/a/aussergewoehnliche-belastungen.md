@@ -13,12 +13,12 @@ language_status: "official"
 # Außergewöhnliche Belastungen
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40123612","since":"2010-12-17","amended_by":"BGBl. II Nr. 430/2010"} -->
+<!-- {"label":"§ 1","id":"NOR40250564","since":"2023-01-14","amended_by":"BGBl. II Nr. 11/2023"} -->
 
 § 1. (1) Hat der Steuerpflichtige Aufwendungen
 - – durch eine eigene körperliche oder geistige Behinderung,
 - – bei Anspruch auf den Alleinverdienerabsetzbetrag durch eine Behinderung des (Ehe-)Partners (§ 106 Abs. 3 EStG 1988),
-- – ohne Anspruch auf den Alleinverdienerabsetzbetrag durch eine Behinderung des (Ehe-)Partners (§ 106 Abs. 3 EStG 1988), wenn dieser Einkünfte im Sinne des § 33 Abs. 4 Z 1 EStG 1988 von höchstens 6 000 Euro jährlich erzielt, oder
+- – ohne Anspruch auf den Alleinverdienerabsetzbetrag durch eine Behinderung des (Ehe-)Partners (§ 106 Abs. 3 EStG 1988), wenn dessen Einkünfte den jährlichen Höchstbetrag gemäß § 33 Abs. 4 Z 1 EStG 1988 nicht übersteigen, oder
 - – bei Anspruch des Steuerpflichtigen selbst oder seines (Ehe-)Partners auf den Kinderabsetzbetrag oder den Unterhaltsabsetzbetrag, durch eine Behinderung des Kindes (§ 106 Abs. 1 und 2 EStG 1988), für das keine erhöhte Familienbeihilfe gemäß § 8 Abs. 4 des Familienlastenausgleichsgesetzes 1967 gewährt wird,
 so sind die in den §§ 2 bis 4 dieser Verordnung genannten Mehraufwendungen als außergewöhnliche Belastungen zu berücksichtigen.
 (2) Eine Behinderung liegt vor, wenn das Ausmaß der Minderung der Erwerbsfähigkeit (Grad der Behinderung) mindestens 25% beträgt.
