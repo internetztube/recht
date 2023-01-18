@@ -221,7 +221,7 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 (4) Bei Verwendung von Formaldehyd und Quarzfeinstaub gilt Abs. 1 nicht, wenn sichergestellt ist, dass die in Anhang 1 festgelegten Grenzwerte dauerhaft nicht überschritten werden. Dies ist insbesondere dann der Fall, wenn gemäß § 28 Abs. 5 keine Grenzwert-Vergleichsmessungen erforderlich sind, oder wenn gemäß § 29 Abs. 2 letzter Satz Kontrollmessungen entfallen können, oder wenn die Einhaltung des Grenzwertes durch eine kontinuierlich messende Einrichtung überwacht wird.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40226246","since":"2020-09-03","amended_by":"BGBl. II Nr. 382/2020"} -->
+<!-- {"label":"§ 16","id":"NOR40226253","since":"2023-01-18","amended_by":"BGBl. II Nr. 382/2020"} -->
 
 **3. Abschnitt**
 **Sonderbestimmungen für Holzstaub**
@@ -230,7 +230,7 @@ Die in Z 1 bis 5 angegebenen Gehalte sind als Gewichtsprozent in der Flüssigkei
 (2) Wenn die Ermittlung und Beurteilung der Gefahren ergibt, dass an einem Arbeitsplatz wegen Verwendung einer der in Abs. 3 angeführten Holzbearbeitungsmaschinen der Grenzwert von 2 mg/m³ nicht eingehalten werden kann, gilt Folgendes:
 - 1. Es sind alle technisch und organisatorisch möglichen Maßnahmen so auszuschöpfen, dass dieser Grenzwert im Einzelfall so wenig wie möglich überschritten wird,
 - 2. Arbeitgeber/innen müssen dafür sorgen, dass Arbeitnehmer/innen Atemschutz tragen und
-- 3. abweichend von § 3 Abs. 1 gilt an diesem Arbeitsplatz ein TRK-Wert von 5 mg/m³, wenn es sich ausschließlich um Weichholzstaub (Stäube von Nadelhölzern) handelt. Für Hartholzstaub (Stäube von Laubhölzern) gilt ein TRK-Wert von 3 mg/m³ bis 17. Jänner 2023.
+- 3. abweichend von § 3 Abs. 1 gilt an diesem Arbeitsplatz ein TRK-Wert von 5 mg/m³, wenn es sich ausschließlich um Weichholzstaub (Stäube von Nadelhölzern) handelt.
 (3) Abs. 2 gilt bei Verwendung folgender Holzbearbeitungsmaschinen:
 - 1. Doppelabkürzkreissägemaschinen, sofern sie keine Ausrückeinrichtung haben,
 - 2. Tischbandsägemaschinen,
