@@ -34,7 +34,7 @@ language_status: "official"
 § 3. Auf Anträge von Studierenden, die am Prayner Konservatorium für Musik und Dramatische Kunst spätestens im Studienjahr 2008/09 den Hauptstudiengang „Schauspiel“ oder am Vienna Konservatorium spätestens im Studienjahr 2009/10 die Hauptstudiengänge „Modern Dance“ oder „Schauspiel“ begonnen haben, ist die Verordnung BGBl. II Nr. 390/2004 in der Fassung BGBl. II Nr. 415/2008 weiterhin anzuwenden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40243108","since":"2022-03-26","amended_by":"BGBl. II Nr. 125/2022"} -->
+<!-- {"label":"§ 4","id":"NOR40250649","since":"2023-01-20","amended_by":"BGBl. II Nr. 15/2023"} -->
 
 **In-Kraft-Treten**
 § 4. (1) Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt in Kraft und ist auf Anträge betreffend Studienbeihilfe ab dem Studienjahr 2004/05 anzuwenden.
@@ -54,6 +54,7 @@ language_status: "official"
 (15) Z 7 und Z 14 der Anlage in der Fassung der Verordnung BGBl. II Nr. 209/2020 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und sind auf Anträge betreffend Studienbeihilfe ab dem Studienjahr 2019/20 anzuwenden.
 (16) Z 12 der Anlage in der Fassung der Verordnung BGBl. II Nr. 260/2021 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (17) Die Anlage in der Fassung der Verordnung BGBl. II Nr. 125/2022 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(18) Z 6 und Z 9 der Anlage in der Fassung der Verordnung BGBl. II Nr. 15/2023 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und sind auf Anträge betreffend Studienbeihilfe ab dem Studienjahr 2022/23 anzuwenden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40235080","since":"2021-06-12","amended_by":"BGBl. II Nr. 260/2021"} -->
@@ -65,7 +66,7 @@ language_status: "official"
 (4) Z 2, 7 und 8 der Anlage treten mit Ablauf des Tages der Kundmachung der Verordnung BGBl. II Nr. 260/2021 im Bundesgesetzblatt außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40243109","since":"2022-03-26","amended_by":"BGBl. II Nr. 125/2022"} -->
+<!-- {"label":"Anl. 1","id":"NOR40250650","since":"2023-01-20","amended_by":"BGBl. II Nr. 15/2023"} -->
 
 **Anlage**
 **Hauptstudiengänge an Konservatorien, die die Voraussetzungen gemäß § 5 Abs. 3 des Studienförderungsgesetzes 1992 erfüllen:**
@@ -163,6 +164,7 @@ language_status: "official"
 **6. Vienna Music Institute des Herrn Mag. Ernst Ritsch**
 | Hauptstudiengang | Studiendauer (in Semestern) |
 | Diplomstudium künstlerischer Richtung (Konzertfach) | 8 |
+| Diplomstudium Creative Musicianship | 8 |
 | Komposition | 8 |
 | Kompositionspädagogik | 8 |
 | Instrumental(Gesangs)pädagogik | 8 |
@@ -192,10 +194,10 @@ language_status: "official"
 | Tuba, Basstuba-Kontrabasstuba-Cimbasso | 12 |
 | Schlagwerk | 12 |
 | Gesang | 12 |
-**9. International Academy of Music and Performing Arts Vienna der Jam Music Lab GmbH**
+**9. Friedrich Gulda School of Music Wien der JAM MUSIC LAB GmbH**
 | Hauptstudiengang | Studiendauer (in Semestern) |
 | Künstlerisches Diplomstudium Jazz und Popularmusik | 8 |
 | Künstlerisches Diplomstudium Klassik | 8 |
 | Diplomstudium Instrumental- und Gesangspädagogik Jazz und Popularmusik | 8 |
 | Diplomstudium Instrumental- und Gesangspädagogik Klassik | 8 |
-| Künstlerisches Diplomstudium Music Theater | 8 |
+| Künstlerisches Diplomstudium Musical | 8 |
