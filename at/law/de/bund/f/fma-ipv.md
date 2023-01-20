@@ -51,7 +51,7 @@ language_status: "official"
 § 2. Die Incoming-Plattform ist eine webbasierte Applikation der FMA und der OeNB, welche über die Webauftritte von OeNB und FMA erreichbar ist und die, soweit gesetzlich vorgesehen, der gleichzeitigen Übermittlung von Daten, Meldungen und Dokumenten an beide Institutionen ausschließlich auf elektronischem Weg dient. Sie gewährleistet ein hohes Sicherheitsniveau durch ein mehrstufiges, vollständiges Source-Code-Audit bei der Zertifizierung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40246995","since":"2022-09-08","amended_by":"BGBl. II Nr. 334/2022"} -->
+<!-- {"label":"§ 3","id":"NOR40250698","since":"2023-01-20","amended_by":"BGBl. II Nr. 17/2023"} -->
 
 **In-Kraft-Treten**
 § 3. (1) Diese Verordnung tritt mit 1. Juli 2010 in Kraft.
@@ -67,3 +67,4 @@ language_status: "official"
 (11) § 1 Abs. 1 Z 1a, 11 und 12 in der Fassung der Verordnung BGBl. II Nr. 585/2020 tritt mit 1. Jänner 2021 in Kraft. § 1 Abs. 1 Z 1, Abs. 1a und Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 585/2020 tritt mit 27. Jänner 2021 in Kraft.
 (12) § 1 Abs. 1 Z 1, 10 und 13, Abs. 1a sowie Abs. 2 Z 1 in der Fassung der Verordnung BGBl. II Nr. 403/2021 tritt mit 27. September 2021 in Kraft.
 (13) § 1 Abs. 1 Z 14, 15 und 16 sowie § 1 Abs. 1a Z 2 in der Fassung der Verordnung BGBl. II Nr. 334/2022 treten mit dem der Kundmachung folgenden Tag in Kraft. § 1 Abs. 1a Z 2 ist ab dem von der Europäischen Zentralbank bekannt gegebenen Zeitpunkt der technischen Verfügbarkeit und Einsatzbereitschaft des Moduls des IMAS Portals betreffend Anzeigen über die beabsichtigte Auslagerung wesentlicher bankbetrieblicher Aufgaben gemäß § 25 Abs. 5 BWG anzuwenden, jedenfalls aber ab 1. Jänner 2023.
+(14) § 1 Z 8a in der Fassung der Verordnung BGBl. II Nr. 17/2023 tritt mit 1. Februar 2023 in Kraft.
