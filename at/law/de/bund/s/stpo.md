@@ -2015,7 +2015,7 @@ Ist die schriftliche Belehrung in einer Sprache, die der Beschuldigten versteht,
 (4) Die Sicherheit ist vom Gericht auf Antrag der Staatsanwaltschaft oder von Amts wegen mit Beschluss für verfallen zu erklären, wenn sich der Beschuldigte dem Verfahren oder der Vollstreckung der Strafe und der Kosten des Verfahrens oder der Zahlung der Entschädigung an den Privatbeteiligten entzieht, insbesondere dadurch, dass er eine Ladung oder die Aufforderung zum Strafantritt oder Zahlung der Geldstrafe oder der Kosten des Verfahrens nicht befolgt. § 180 Abs. 4 letzter Satz und Abs. 5 gelten sinngemäß.
 
 ## § 173
-<!-- {"label":"§ 173","id":"NOR40217881","since":"2019-12-28","amended_by":"BGBl. I Nr. 105/2019"} -->
+<!-- {"label":"§ 173","id":"NOR40250709","since":"2023-01-21","amended_by":"BGBl. I Nr. 1/2023"} -->
 
 **3. Abschnitt**
 **Untersuchungshaft**
@@ -2041,7 +2041,7 @@ Ist die schriftliche Belehrung in einer Sprache, die der Beschuldigten versteht,
 - 7. vorläufige Bewährungshilfe nach § 179,
 - 8. die Leistung einer Sicherheit nach den §§ 180 und 181,
 - 9. mit Zustimmung des Beschuldigten die Weisung, sich einer Entwöhnungsbehandlung, sonst einer medizinischen Behandlung oder einer Psychotherapie (§ 51 Abs. 3 StGB) oder einer gesundheitsbezogenen Maßnahme (§ 11 Abs. 2 SMG) zu unterziehen.
-(6) Wenn es sich um ein Verbrechen handelt, bei dem nach dem Gesetz auf mindestens zehnjährige Freiheitsstrafe zu erkennen ist, muss die Untersuchungshaft verhängt werden, es sei denn, dass auf Grund bestimmter Tatsachen anzunehmen ist, das Vorliegen aller im Abs. 2 angeführten Haftgründe sei auszuschließen.
+(Abs. 6 aufgehoben durch VfGH, BGBl. I Nr. 1/2023)
 
 ## § 173a
 <!-- {"label":"§ 173a","id":"NOR40120416","since":"2010-09-01","amended_by":"BGBl. I Nr. 64/2010"} -->
