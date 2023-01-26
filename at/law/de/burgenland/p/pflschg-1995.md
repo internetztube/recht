@@ -24,15 +24,15 @@ language_status: "official"
 (3) Nicht unter die Bestimmungen dieses Gesetzes fallen öffentliche Praxisschulen und öffentliche Praxisschülerheime, die einer öffentlichen Schule zum Zwecke lehrplanmäßig vorgesehener Übungen eingegliedert sind, sowie öffentliche Schülerheime, die ausschließlich oder vorwiegend für Schüler solcher Praxisschulen bestimmt sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40022915","since":"2020-09-01","amended_by":"LGBl. Nr. 60/2020"} -->
+<!-- {"label":"§ 2","id":"LBG40025287","since":"2023-01-26","amended_by":"LGBl. Nr. 4/2023"} -->
 
 **§ 2**
 **Gesetzliche Schulerhalter und gesetzliche Heimerhalter**
-(1) Die Errichtung, Erhaltung und Auflassung der öffentlichen Pflichtschulen sowie die Bestimmung und Aufhebung der Bestimmung einer öffentlichen Volksschule, Mittelschule oder Sonderschule oder einer öffentlichen Polytechnischen Schule als ganztägige Schulform obliegt den gesetzlichen Schulerhaltern. Die Errichtung, Erhaltung und Auflassung der öffentlichen Schülerheime kommt den gesetzlichen Heimerhaltern zu.
+(1) Die Errichtung, Erhaltung, Verlegung und Auflassung der öffentlichen Pflichtschulen sowie die Bestimmung und Aufhebung der Bestimmung einer öffentlichen Volksschule, Mittelschule oder Sonderschule oder einer öffentlichen Polytechnischen Schule als ganztägige Schulform obliegt den gesetzlichen Schulerhaltern. Die Errichtung, Erhaltung und Auflassung der öffentlichen Schülerheime kommt den gesetzlichen Heimerhaltern zu.
 (2) Gesetzliche Schulerhalter sind
 - a) das Land für die Landesberufsschulen Eisenstadt und Pinkafeld sowie für öffentliche Sonderschulen, wenn sich deren Schulsprengel auf das gesamte Landesgebiet erstreckt;
 - b) die Gemeinde oder ein Gemeindeverband für die öffentlichen Pflichtschulen, soferne diese nicht unter lit. a fallen.
-(3) Die gesetzlichen Schulerhalter haben, vorbehaltlich anderer Formen der (gemeinsamen) Kostentragung bei in Schulclustern geführten Schulen und unbeschadet der in diesem Gesetz vorgesehenen Beitragsleistungen, für die Kosten der Errichtung, Erhaltung und Auflassung der öffentlichen Pflichtschulen aufzukommen.
+(3) Die gesetzlichen Schulerhalter haben, vorbehaltlich anderer Formen der (gemeinsamen) Kostentragung bei in Schulclustern geführten Schulen und unbeschadet der in diesem Gesetz vorgesehenen Beitragsleistungen, für die Kosten der Errichtung, Erhaltung, Verlegung und Auflassung der öffentlichen Pflichtschulen aufzukommen.
 (4) Gesetzlicher Heimerhalter ist der gesetzliche Schulerhalter jener öffentlichen Pflichtschulen, für deren Schüler das öffentliche Schülerheim ausschließlich oder vorwiegend bestimmt ist.
 (5) Die Beistellung der für die öffentlichen Pflichtschulen erforderlichen Lehrer obliegt dem Land.
 (6) Die gesetzlichen Schulerhalter haben für die Beistellung von Schulärzten sowie an ganztägigen Schulformen für die Beistellung der für die Tagesbetreuung (ausgenommen Lernzeiten) erforderlichen Lehrerinnen und Lehrer, Erzieherinnen und Erzieher oder Erzieherinnen und Erzieher für die Lernhilfe oder Freizeitpädagoginnen und Freizeitpädagogen oder auf Grund besonderer Qualifikation zur Erfüllung der Aufgaben im Freizeitteil geeigneten Personen (§ 8 lit. j sublit. cc Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Gesetzes BGBl. I Nr. 138/2017) in einer Weise vorzusorgen, dass die ihnen auf Grund schulrechtlicher Vorschriften obliegenden Aufgaben durchgeführt werden können.
@@ -406,10 +406,10 @@ Die Schulleiterin oder der Schulleiter einer Berufsschule hat unter Bedachtnahme
 Es können Schülerinnen und Schüler mehrerer Klassen einer oder mehrerer Schulen zur Erreichung der Mindestzahl zusammengefasst werden. § 8a Abs. 2 Schulorganisationsgesetz, BGBl. Nr. 242/1962, ist anzuwenden.
 
 ## § 30
-<!-- {"label":"§ 30","id":"LBG40020167","since":"2019-01-01","amended_by":"LGBl. Nr. 44/2018"} -->
+<!-- {"label":"§ 30","id":"LBG40025288","since":"2023-01-26","amended_by":"LGBl. Nr. 4/2023"} -->
 
 **Abschnitt III**
-**Errichtung, Erhaltung, Auflassung und Sprengel der öffentlichen Pflichtschulen; öffentliche Schülerheime**
+**Errichtung, Verlegung, Erhaltung, Auflassung, Schulcluster und Schulsprengel der öffentlichen Pflichtschulen und öffentliche Schülerheime**
 **§ 30**
 **Errichtung**
 (1) Im Sinne dieses Gesetzes ist unter Errichtung einer Schule ihre Gründung und die Festsetzung ihrer örtlichen Lage zu verstehen.
@@ -474,15 +474,24 @@ Es können Schülerinnen und Schüler mehrerer Klassen einer oder mehrerer Schul
 (3) Wenn die Voraussetzungen für das Bestehen einer öffentlichen Berufsschule für einen Lehrberuf (eine Lehrberufsgruppe) nicht gegeben sind, können Berufsschulklassen für bestimmte Lehrberufe oder Lehrberufsgruppen einer anderen öffentlichen Berufsschule angeschlossen werden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"LBG12005272","since":"1995-06-23"} -->
+<!-- {"label":"§ 37","id":"LBG40025289","since":"2023-01-26","amended_by":"LGBl. Nr. 4/2023"} -->
 
 **§ 37**
 **Errichtung öffentlicher Schülerheime**
 (1) Öffentliche Schülerheime, die ausschließlich oder vorwiegend für Schüler von Pflichtschulen bestimmt sind, können entweder selbständig oder im organisatorischen Zusammenhang mit einer öffentlichen Pflichtschule bestehen.
-(2) Die Bestimmungen der §§ 2 Abs. 3, 30 Abs. 1 und 39 Abs. 1, 2 und 4 sowie der §§ 40 bis 46 sind auf solche Schülerheime sinngemäß mit der Maßgabe anzuwenden, daß unter Erhaltung eines Schülerheimes auch die Beistellung der erforderlichen Erzieher zu verstehen ist.
+(2) Die Bestimmungen der §§ 2 Abs. 3, 30 Abs. 1 und 39 Abs. 1 und 2 sowie der §§ 40 bis 46 sind auf solche Schülerheime sinngemäß mit der Maßgabe anzuwenden, daß unter Erhaltung eines Schülerheimes auch die Beistellung der erforderlichen Erzieher zu verstehen ist.
+
+## § 37a
+<!-- {"label":"§ 37a","id":"LBG40025295","since":"2023-01-26","amended_by":"LGBl. Nr. 4/2023"} -->
+
+**§ 37a**
+**Verlegung**
+(1) Im Sinne dieses Gesetzes ist unter Verlegung einer Schule die Veränderung der örtlichen Lage zu verstehen. Eine allgemeinbildende öffentliche Pflichtschule kann verlegt werden, wenn sich der Einzugsbereich der Schule durch die Bevölkerungsentwicklung verlagert hat.
+(2) Die Verlegung einer allgemeinbildenden öffentlichen Pflichtschule bedarf der Bewilligung der Bildungsdirektion. Auf das Verfahren findet § 40 sinngemäß Anwendung.
+(3) Bei der Verlegung einer allgemeinbildenden öffentlichen Pflichtschule erlischt die Bewilligung der Bildungsdirektion gemäß § 31.
 
 ## § 38
-<!-- {"label":"§ 38","id":"LBG40022927","since":"2020-09-01","amended_by":"LGBl. Nr. 60/2020"} -->
+<!-- {"label":"§ 38","id":"LBG40025290","since":"2023-01-26","amended_by":"LGBl. Nr. 4/2023"} -->
 
 **§ 38**
 **Schulsprengel**
@@ -504,7 +513,7 @@ Es können Schülerinnen und Schüler mehrerer Klassen einer oder mehrerer Schul
 - a) der gesetzliche Schulerhalter die Aufnahme des dem Schulsprengel nicht angehörigen Schulpflichtigen verweigert (Abs. 8),
 - b) in der sprengelmäßig zuständigen Schule eine Klassenzusammenlegung eintreten,
 - c) in der sprengelmäßig zuständigen Schule die für die Führung einer Klasse erforderliche Mindestzahl an Schülerinnen und Schülern unterschritten würde oder
-- d) in der um die Aufnahme ersuchten sprengelfremden Schule eine Vermehrung der Anzahl der Klassen eintreten
+- d) in der um die Aufnahme ersuchten sprengelfremden Schule eine Vermehrung der Anzahl der Klassen eintreten würde, außer, wenn das schulpflichtige Kind, aufgrund dessen die Vermehrung der Anzahl der Klassen eintreten würde, unmittelbar davor bereits eine elementarpädagogische Einrichtung der sprengelfremden Gemeinde besucht hat oder der Schülertransport unzumutbar wäre.
 würde.
 (13) Der sprengelfremde Schulbesuch nach Abs. 11 kann von der Bildungsdirektion untersagt werden, wenn der beabsichtigte Schulwechsel nicht mit dem Beginn des Schuljahres zusammenfällt oder die mit dem sprengelfremden Schulbesuch für den Schulpflichtigen verbundenen Vorteile die bei der Schulsprengelfestsetzung berücksichtigten Interessen nicht überwiegen.
 (14) Zur Entscheidung nach Abs. 12 und 13 berufen ist, auch dann, wenn sich der Schulsprengel auf den Bereich mehrerer Verwaltungsbezirke erstreckt oder die um Aufnahme ersuchte Schule in einem anderen Verwaltungsbezirk liegt, die Bildungsdirektion.
@@ -547,20 +556,20 @@ würde.
 (2) Die Bildung solcher Schulcluster erfolgt nach den Bestimmungen des Schulorganisationsgesetzes.
 
 ## § 39
-<!-- {"label":"§ 39","id":"LBG40022928","since":"2020-09-01","amended_by":"LGBl. Nr. 60/2020"} -->
+<!-- {"label":"§ 39","id":"LBG40025291","since":"2023-01-26","amended_by":"LGBl. Nr. 4/2023"} -->
 
 **§ 39**
 **Bauliche Gestaltung und Einrichtung**
 (1) In jeder Schule ist eine der Anzahl der Klassen entsprechende Zahl von Unterrichts- und Nebenräumen einzurichten.
 (2) Jede Schule hat in ihrer baulichen Gestaltung und in ihrer Einrichtung den Grundsätzen der Pädagogik und der Schulhygiene zu entsprechen und jene Lehrmittel aufzuweisen, die nach dem Lehrplan für die betreffende Schulart notwendig sind. Als staatliche Symbole sind in jedem Klassenraum das Bundes- und das Landeswappen und in jeder Schule ein Bild des Bundespräsidenten anzubringen. In jedem Klassenraum ist überdies ein Kreuz anzubringen.
-(3) Die Schulen, insbesondere die Volksschulen, Mittelschulen und Sonderschulen, die Polytechnischen Schulen sowie die Berufsschulen, haben nach Tunlichkeit mit einem Turn- und Spielplatz und - vor allem die Mittelschulen - mit einem Turnsaal, ferner nach Bedarf mit einer Schulküche, einer Schulwerkstätte und einem Schulgarten, die Polytechnischen Schulen sowie die Berufsschulen mit den für die praktischen Unterrichtsgegenstände erforderlichen Lehrwerkstätten und Unterrichtsräumen ausgestattet zu sein. Die Bildungsdirektion hat nähere Vorschriften über den Bau und die Einrichtung der öffentlichen Pflichtschulen durch Verordnung zu regeln; diese Vorschriften haben Bestimmungen über Lage, Ausmaß und Anlage der Gebäude und sonstigen Schulliegenschaften sowie über Art, Größe, Belichtung, Beleuchtung, Belüftung, Beheizung und Einrichtung der Räume sowie über die Wasserversorgung und behindertengerechte Gestaltung zu enthalten.
+(3) Die Schulen, insbesondere die Volksschulen, Mittelschulen und Sonderschulen, die Polytechnischen Schulen sowie die Berufsschulen, haben nach Tunlichkeit mit einem Turn- und Spielplatz und - vor allem die Mittelschulen - mit einem Turnsaal, ferner nach Bedarf mit einer Schulküche, einer Schulwerkstätte und einem Schulgarten, die Polytechnischen Schulen sowie die Berufsschulen mit den für die praktischen Unterrichtsgegenstände erforderlichen Lehrwerkstätten und Unterrichtsräumen ausgestattet zu sein. Die Bildungsdirektion hat nähere Vorschriften über den Bau und die Einrichtung der öffentlichen Pflichtschulen durch Verordnung zu regeln; diese Vorschriften haben Bestimmungen über Lage, Ausmaß und Anlage der Gebäude und sonstigen Schulliegenschaften sowie über Art, Größe, Belichtung, Beleuchtung, Belüftung, Beheizung und Einrichtung der Räume sowie über die Wasserversorgung und barrierefreie Gestaltung zu enthalten.
 
 ## § 40
-<!-- {"label":"§ 40","id":"LBG40020172","since":"2019-01-01","amended_by":"LGBl. Nr. 44/2018"} -->
+<!-- {"label":"§ 40","id":"LBG40025292","since":"2023-01-26","amended_by":"LGBl. Nr. 4/2023"} -->
 
 **§ 40**
 **Bauplatz-, Bauplan- und Verwendungsbewilligung; Widmung, widmungsgemäße Verwendung und Entwidmung**
-(1) Plätze, Gebäude, einzelne Räume oder sonstige Liegenschaften oder Liegenschaftsteile dürfen für Schulzwecke nur in Verwendung genommen werden, wenn die Bildungsdirektion die Bewilligung hiefür erteilt hat. Im Bewilligungsverfahren hat eine durch Augenschein vorzunehmende Überprüfung durch eine Kommission stattzufinden, der jedenfalls ein Beamter der Schulaufsicht, ein Amtsarzt und ein Beamter des höheren Baudienstes angehören.
+(1) Plätze, Gebäude, einzelne Räume oder sonstige Liegenschaften oder Liegenschaftsteile dürfen für Schulzwecke nur in Verwendung genommen werden, wenn die Bildungsdirektion die Bewilligung hiefür erteilt hat. Im Bewilligungsverfahren hat eine durch Augenschein vorzunehmende Überprüfung durch eine Kommission stattzufinden, der jedenfalls eine Bedienstete oder ein Bediensteter des Schulqualitätsmanagements, eine Amtsärztin oder ein Amtsarzt und eine bautechnische Sachverständige oder ein bautechnischer Sachverständiger angehören.
 (2) Einer Bewilligung der Bildungsdirektion bedarf - unbeschadet der baurechtlichen Vorschriften - überdies der Bauplan der Herstellung sowie jeder baulichen Umgestaltung eines Schulgebäudes oder sonstiger Schulliegenschaften.
 (3) Nach erteilter Bewilligung gemäß Abs. 1 dürfen die in Betracht kommenden Baulichkeiten und Liegenschaften - soweit sich aus Abs. 4 und 5 nicht anderes ergibt - nur mehr für Schulzwecke verwendet werden.
 (4) Baulichkeiten und Liegenschaften, die gemäß Abs. 3 Schulzwecken gewidmet sind, darf der Schulerhalter - von Katastrophenfällen abgesehen - einer wenn auch nur vorübergehenden Mitverwendung für andere Zwecke nur mit vorheriger Bewilligung der Bildungsdirektion zuführen. Die Bewilligung ist zu versagen, wenn dadurch die Verwendung für Schulzwecke beeinträchtigt wird. Die Bildungsdirektion kann die Mitverwendung von Schulliegenschaften, insbesondere für Zwecke der Volksbildung oder der körperlichen Ertüchtigung generell durch Verordnung bewilligen, soweit dadurch die Verwendung für Schulzwecke nicht beeinträchtigt wird. Das ist jedenfalls dann nicht der Fall, wenn Betreuungsangebote in den Ferienzeiten erfolgen.
@@ -789,7 +798,7 @@ Die Bildungsdirektion kann zur Erprobung von Schulzeitregelungen Schulversuche d
 Die bestehenden Hauptschulen werden beginnend mit dem Schuljahr 2012/2013 nach Maßgabe des § 130a Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Gesetzes BGBl. I Nr. 129/2017, zu Neuen Mittelschulen weiterentwickelt. Dabei ist vom Fortbestand der bestehenden Schulen (Schulstandorte) auszugehen; jeweils bestehende Bewilligungen erstrecken sich fortan auf die Neue Mittelschule. Gleiches gilt für die Überleitung einer Neuen Mittelschule in eine Mittelschule mit 1. September 2020.
 
 ## § 58
-<!-- {"label":"§ 58","id":"LBG40024841","since":"2022-07-09","amended_by":"LGBl. Nr. 51/2022"} -->
+<!-- {"label":"§ 58","id":"LBG40025293","since":"2023-01-26","amended_by":"LGBl. Nr. 4/2023"} -->
 
 **§ 58**
 **Wirksamkeitsbeginn, Außerkrafttreten früherer Rechtsvorschriften**
@@ -829,19 +838,20 @@ hinsichtlich der 4. und 8. Schulstufe mit 1. September 1997,
 - 1. § 1 Abs. 1, § 2 Abs. 1, § 11 Abs. 3 Z 1, die Überschrift B. des Abschnitts II, die Überschrift 2. des Abschnitts II, § 17a Abs. 1, 2, 3 und 4, § 17b Abs. 1, 2 und 3, § 17c Abs. 1 und 2, § 17d Abs. 1 und 2, § 18 Abs. 3, § 19 Abs. 1, 3, 4 und 6, § 23 Abs. 1, die Überschrift des § 33 sowie § 33 Abs. 1, 2 und 3, § 38 Abs. 2, 3 und 4, § 39 Abs. 3, § 42 Abs. 7, § 47 Abs. 3 und 4, die Überschrift des Abschnitts IV, § 48 Abs. 5 und 6, § 57 sowie Anhang C mit 1. September 2020; gleichzeitig entfällt § 1 Abs. 1a;
 - 2. § 3a, § 19 Abs. 5, § 36 Abs. 1, 2 und 3, § 59 mit dem der Kundmachung folgenden Tag.
 (17) Die Änderungen des § 7a, § 48 Abs. 7, § 51 Abs. 5 sowie § 59 in der Fassung der Novelle LGBl. Nr. 51/2022 treten mit dem der Kundmachung folgenden Tag in Kraft. Im Schuljahr 2021/22 ist § 7a bereits anzuwenden. Festlegungen, die zur Vorbereitung der Sommerschule dienen, können bereits mit Ablauf des 30. Dezember 2021 getroffen werden.
+(18) § 2 Abs. 1 und 3, die Überschrift des Abschnitts III, § 37 Abs. 2, §§ 37a, 38 Abs. 12, § 39 Abs. 3, § 40 Abs. 1 sowie § 59 in der Fassung des Gesetzes LGBl. Nr. 4/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 59
-<!-- {"label":"§ 59","id":"LBG40024842","since":"2022-07-09","amended_by":"LGBl. Nr. 51/2022"} -->
+<!-- {"label":"§ 59","id":"LBG40025294","since":"2023-01-26","amended_by":"LGBl. Nr. 4/2023"} -->
 
 **§ 59**
 **Verweisungen**
 Soweit in diesem Landesgesetz auf Bundesgesetze verwiesen wird, sind diese, wenn nicht eine bestimmte Fassung angeführt ist, in folgender Fassung anzuwenden:
-- 1. Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. I Nr. 232/2021;
+- 1. Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2022;
 - 2. Pflichtschulerhaltungs-Grundsatzgesetz, BGBl. Nr. 163/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 232/2021;
-- 3. Landeslehrer-Dienstrechtsgesetz - LDG 1984, BGBl. Nr. 302/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 224/2021;
-- 4. Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 232/2021;
-- 5. Schulzeitgesetz 1985, BGBl. Nr. 77/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 232/2021;
-- 6. Schulunterrichtsgesetz - SchUG, BGBl. Nr. 472/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 232/2021;
+- 3. Landeslehrer-Dienstrechtsgesetz - LDG 1984, BGBl. Nr. 302/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2022;
+- 4. Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2022;
+- 5. Schulzeitgesetz 1985, BGBl. Nr. 77/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2022;
+- 6. Schulunterrichtsgesetz - SchUG, BGBl. Nr. 472/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2022;
 - 7. Minderheiten-Schulgesetz für das Burgenland, BGBl. Nr. 641/1994, in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018.
 
 ## Art. 2
