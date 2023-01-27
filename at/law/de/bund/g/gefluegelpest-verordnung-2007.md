@@ -844,7 +844,7 @@ zu erfolgen.
 - 3. die Entscheidung 2006/437/EG über die Genehmigung eines Handbuchs zur Diagnose der Aviären Influenza gemäß der Richtlinie 2005/94/EG, ABl. Nr. L 237 vom 31.08.2006 S. 1.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40250482","since":"2023-01-10","amended_by":"BGBl. II Nr. 6/2023"} -->
+<!-- {"label":"§ 62","id":"NOR40250730","since":"2023-01-27","amended_by":"BGBl. II Nr. 22/2023"} -->
 
 **In-Kraft-Treten**
 § 62. (1) Diese Verordnung tritt mit 1. November 2007, nicht aber vor Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt, in Kraft.
@@ -858,9 +858,10 @@ zu erfolgen.
 (7) Die Anlage 1 in der Fassung von BGBl. II Nr. 27/2022 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (8) Der § 8 sowie die Anlage 1 in der Fassung von BGBl. II Nr. 108/2022 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (9) § 8 Abs. 2 sowie die Anlage 1 in der Fassung von BGBl. II Nr. 6/2023 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft
+(10) Die Anlage 1 in der Fassung von BGBl. II Nr. 22/2023 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40250483","since":"2023-01-10","amended_by":"BGBl. II Nr. 6/2023"} -->
+<!-- {"label":"Anl. 1","id":"NOR40250731","since":"2023-01-27","amended_by":"BGBl. II Nr. 22/2023"} -->
 
 **Anlage 1**
 **(zu § 8)**
@@ -871,6 +872,9 @@ Als Gebiete mit stark erhöhtem Risiko gelten folgende Verwaltungseinheiten:
 **Die Bezirke:**
 - 1. Rust (Stadt)
 - 2. Neusiedl am See
+- 3. Mattersburg
+- 4. Güssing
+- 5. Jennersdorf
 **im Bezirk Eisenstadt-Umgebung die Gemeinden:**
 - 1. Breitenbrunn am Neusiedler See
 - 2. Donnerskirchen
@@ -881,8 +885,6 @@ Als Gebiete mit stark erhöhtem Risiko gelten folgende Verwaltungseinheiten:
 - 7. Oggau am Neusiedler See
 - 8. Purbach am Neusiedler See
 - 9. Wimpassing an der Leitha
-**im Bezirk Mattersburg die Gemeinde**
-Neudörfl
 **II. Kärnten**
 **Der Bezirk:**
 - 1. Klagenfurt (Stadt)
@@ -962,74 +964,100 @@ Neudörfl
 - 1. Krems an der Donau
 - 2. St. Pölten
 - 3. Wiener Neustadt
+**Der Bezirk:**
+- 1. Bruck an der Leitha
+- 2. Krems-Land
+- 3. Tulln
+- 4. Waidhofen an der Thaya
 **im Bezirk Amstetten die Gemeinden:**
-- 1. Ardagger
-- 2. Aschbach-Markt
-- 3. Behamberg
-- 4. Biberbach
-- 5. Ennsdorf
-- 6. Ernsthofen
-- 7. Ertl
-- 8. Haag
-- 9. Haidershofen
-- 10. Neustadtl an der Donau
-- 11. St. Pantaleon-Erla
-- 12. St. Peter in der Au
-- 13. St. Valentin
-- 14. Seitenstetten
-- 15. Strengberg
-- 16. Wallsee-Sindelburg
-- 17. Weistrach
-- 18. Wolfsbach
+- 1. Amstetten
+- 2. Ardagger
+- 3. Aschbach-Markt
+- 4. Behamberg
+- 5. Biberbach
+- 6. Ennsdorf
+- 7. Ernsthofen
+- 8. Ertl
+- 9. Haag
+- 10. Haidershofen
+- 11. Neustadtl an der Donau
+- 12. Oed-Oehling
+- 13. St. Georgen am Ybbsfelde
+- 14. St. Pantaleon-Erla
+- 15. St. Peter in der Au
+- 16. St. Valentin
+- 17. Seitenstetten
+- 18. Strengberg
+- 19. Viehdorf
+- 20. Wallsee-Sindelburg
+- 21. Weistrach
+- 22. Wolfsbach
+- 23. Zeillern
 **im Bezirk Baden die Gemeinden:**
-- 1. Pottendorf
-- 2. Seibersdorf
-**im Bezirk Bruck an der Leitha die Gemeinden:**
-- 1. Au am Leithaberge
-- 2. Bad Deutsch-Altenburg
-- 3. Bruck an der Leitha
-- 4. Enzersdorf an der Fischa
-- 5. Götzendorf an der Leitha
-- 6. Hainburg a.d. Donau
-- 7. Haslau-Maria Ellend
-- 8. Hof am Leithaberge
-- 9. Mannersdorf am Leithagebirge
-- 10. Petronell-Carnuntum
-- 11. Prellenkirchen
-- 12. Rohrau
-- 13. Scharndorf
-- 14. Sommerein
-- 15. Trautmannsdorf an der Leitha
-- 16. Wolfsthal
-- 17. Fischamend
-- 18. Klein-Neusiedl
-- 19. Rauchenwarth
-- 20. Schwechat
+- 1. Baden
+- 2. Ebreichsdorf
+- 3. Günselsdorf
+- 4. Kottingbrunn
+- 5. Leobersdorf
+- 6. Mitterndorf an der Fischa
+- 7. Oberwaltersdorf
+- 8. Pfaffstätten
+- 9. Pottendorf
+- 10. Reisenberg
+- 11. Schönau an der Triesting
+- 12. Seibersdorf
+- 13. Tattendorf
+- 14. Teesdorf
+- 15. Traiskirchen
+- 16. Trumau
 **im Bezirk Gänserndorf die Gemeinden:**
-- 1. Angern an der March
-- 2. Deutsch-Wagram
-- 3. Drösing
-- 4. Dürnkrut
-- 5. Eckartsau
-- 6. Engelhartstetten
-- 7. Groß-Enzersdorf
-- 8. Hohenau an der March
-- 9. Jedenspeigen
-- 10. Mannsdorf an der Donau
-- 11. Marchegg
-- 12. Orth an der Donau
-- 13. Ringelsdorf-Niederabsdorf
-- 14. Weiden an der March
+- 1. Anderlsdorf
+- 2. Angern an der March
+- 3. Deutsch-Wagram
+- 4. Drösing
+- 5. Dürnkrut
+- 6. Ebenthal
+- 7. Eckartsau
+- 8. Engelhartstetten
+- 9. Glinzendorf
+- 10. Großhofen
+- 11. Groß-Enzersdorf
+- 12. Haringsee
+- 13. Hohenau an der March
+- 14. Jedenspeigen
+- 15. Lassee
+- 16- Leopoldsdorf im Marchfelde
+- 17. Mannsdorf an der Donau
+- 18. Marchegg
+- 19. Orth an der Donau
+- 20. Parbasdorf
+- 21. Raasdorf
+- 22. Ringelsdorf-Niederabsdorf
+- 23. Spannberg
+- 24. Sulz im Weinviertel
+- 25. Untersiebenbrunn
+- 26. Velm-Götzendorf
+- 27. Weiden an der March
+- 28. Zistersdorf
 **im Bezirk Gmünd die Gemeinden:**
-- 1 Gmünd
-- 2. Großdietmanns
-- 3. Haugschlag
-- 4. Hoheneich
-- 5. Litschau
-- 6. St. Martin
-- 7. Schrems
-- 8. Unserfrau-Altweitra
-- 9. Weitra
+- 1. Amaliendorf-Aalfang
+- 2. Brand-Nagelberg
+- 3. Eggern
+- 4. Eisgarn
+- 5. Gmünd
+- 6. Großdietmanns
+- 7. Haugschlag
+- 8. Heidenreichstein
+- 10. Hoheneich
+- 11. Kirchberg am Walde
+- 12. Litschau
+- 13. Moorbach-Harbach
+- 14. Reingers
+- 15. St. Martin
+- 16. Schrems
+- 17. Unserfrau-Altweitra
+- 18. Waldenstein
+- 19. Weitra
 **im Bezirk Hollabrunn die Gemeinden:**
 - 1. Alberndorf im Pulkautal
 - 2. Hadres
@@ -1050,42 +1078,19 @@ Neudörfl
 - 6. Langau
 - 7. Rosenburg-Mold
 **im Bezirk Korneuburg die Gemeinden:**
-- 1. Korneuburg
-- 2. Langenzersdorf
-- 3. Leitzersdorf
-- 4. Leobendorf
-- 5. Spillern
-- 6. Stockerau
-- 7. Gerasdorf bei Wien
-**im Bezirk Krems Land die Gemeinden:**
-- 1. Aggsbach
-- 2. Albrechtsberg an der Großen Krems
-- 3. Bergern im Dunkelsteinerwald
-- 4. Dürnstein
-- 5. Grafenegg
-- 6. Furth bei Göttweig
-- 7. Gedersdorf
-- 8. Gföhl
-- 9. Hadersdorf-Kammern
-- 10. Jaidhof
-- 11. Krumau am Kamp
-- 12. Langenlois
-- 13. Lengenfeld
-- 14. Lichtenau im Waldviertel
-- 15. Maria Laach am Jauerling
-- 16. Mautern an der Donau
-- 17. Rastenfeld
-- 18. Rohrendorf bei Krems
-- 19. Rossatz-Arnsdorf
-- 20. St. Leonhard am Hornerwald
-- 21. Senftenberg
-- 22. Spitz
-- 23. Straß im Straßertale
-- 24. Stratzing
-- 25. Weinzierl am Walde
-- 26. Weißenkirchen in der Wachau
-- 27. Schönberg am Kamp
-- 28. Droß
+- 1. Bisamberg
+- 2. Enzersfeld im Weinviertel
+- 3. Gerasdorf bei Wien
+- 4. Hagenbrunn
+- 5. Hausleiten
+- 6. Korneuburg
+- 7. Langenzersdorf
+- 8. Leitzersdorf
+- 9. Leobendorf
+- 10. Spillern
+- 11. Stetteldorf am Wagram
+- 12. Stetten
+- 13. Stockerau
 **im Bezirk Lilienfeld die Gemeinden:**
 - 1. Eschenau
 - 2. Lilienfeld
@@ -1094,20 +1099,22 @@ Neudörfl
 - 5. Türnitz
 **im Bezirk Melk die Gemeinden:**
 - 1. Bergland
-- 2. Hofamt Priel
-- 3. Klein-Pöchlarn
-- 4. Krummnußbaum
-- 5. Leiben
-- 6. Marbach an der Donau
-- 7. Melk
-- 8. Nöchling
-- 9. Persenbeug-Gottsdorf
-- 10. Pöchlarn
-- 11. St. Martin-Karlsbach
-- 12. Schönbühel-Aggsbach
-- 13. Ybbs an der Donau
-- 14. Zelking-Matzleinsdorf
-- 15. Emmersdorf an der Donau
+- 2. Blindenmarkt
+- 3. Erlauf
+- 4. Hofamt Priel
+- 5. Klein-Pöchlarn
+- 6. Krummnußbaum
+- 7. Leiben
+- 8. Marbach an der Donau
+- 9. Melk
+- 10. Nöchling
+- 11. Persenbeug-Gottsdorf
+- 12. Pöchlarn
+- 13. St. Martin-Karlsbach
+- 14. Schönbühel-Aggsbach
+- 15. Ybbs an der Donau
+- 16. Zelking-Matzleinsdorf
+- 17. Emmersdorf an der Donau
 **im Bezirk Mistelbach die Gemeinden:**
 - 1. Bernhardsthal
 - 2. Drasenhofen
@@ -1118,203 +1125,89 @@ Neudörfl
 - 7. Schrattenberg
 - 8. Wildendürnbach
 - 9. Ottenthal
+**im Bezirk Mödling die Gemeinden:**
+- 1. Achau
+- 2. Biedermannsdorf
+- 3. Brunn am Gebirge
+- 4. Gumpoldskirchen
+- 5. Guntramsdorf
+- 6. Hennersdorf
+- 7. Laxenburg
+- 8. Maria Enzersdorf
+- 9. Mödling
+- 10. Münchendorf
+- 11. Pertoldsdorf
+- 12. Vösendorf
+- 13. Wiener Neudorf
 **im Bezirk Neunkirchen die Gemeinden:**
 - 1. Altendorf
-- 2. Breitenstein
-- 3. Buchbach
-- 4. Enzenreith
-- 5. Feistritz am Wechsel
-- 6. Gloggnitz
-- 7. Grafenbach-St. Valentin
-- 8. Kirchberg am Wechsel
-- 9. Otterthal
-- 10. Payerbach
-- 11. Prigglitz
-- 12. Puchberg am Schneeberg
-- 13. Raach am Hochgebirge
-- 14. Reichenau an der Rax
-- 15. Schottwien
-- 16. Semmering
-- 17. Ternitz
-- 18. Trattenbach
-- 19. Bürg-Vöstenhof
-- 20. Warth
+- 2. Breitenau
+- 3. Breitenstein
+- 4. Buchbach
+- 5. Bürg-Vöstenhof
+- 6. Enzenreith
+- 7. Feistritz am Wechsel
+- 8. Gloggnitz
+- 9. Grafenbach-St. Valentin
+- 10. Kirchberg am Wechsel
+- 11. Natschbach-Loipersbach
+- 12. Neunkirchen
+- 13. Otterthal
+- 14. Payerbach
+- 15. Prigglitz
+- 16. Puchberg am Schneeberg
+- 17. Raach am Hochgebirge
+- 18. Reichenau an der Rax
+- 19. Schottwien
+- 20. Schwarzau am Steinfeld
+- 21. Semmering
+- 22. Ternitz
+- 23. Trattenbach
+- 24. Warth
+- 25. Wartmannstetten
+- 26. Wimpassing im Schwarzatale
 **im Bezirk Sankt Pölten Land die Gemeinden:**
 - 1. Asperhofen
-- 2. Herzogenburg
-- 3. Inzersdorf-Getzersdorf
-- 4. Neulengbach
-- 5. Nußdorf ob der Traisen
-- 6. Traismauer
-- 7. Wilhelmsburg
-**im Bezirk Tulln die Gemeinden:**
-- 1. Fels am Wagram
-- 2. Grafenwörth
-- 3. Großriedenthal
-- 4. Großweikersdorf
-- 5. Judenau-Baumgarten
-- 6. Kirchberg am Wagram
-- 7. Königsbrunn am Wagram
-- 8. Langenrohr
-- 9. Michelhausen
-- 10. Sieghartskirchen
-- 11. Tulln an der Donau
-- 12. Zeiselmauer-Wolfpassing
-- 13. Zwentendorf an der Donau
-- 14. St. Andrä-Wördern
-- 15. Muckendorf-Wipfing
-- 16. Klosterneuburg
-**im Bezirk Waidhofen an der Thaya die Gemeinden:**
-- 1. Dobersberg
-- 2. Karlstein an der Thaya
-- 3. Ludweis-Aigen
-- 4. Raabs an der Thaya
-- 5. Thaya
-- 6. Vitis
-- 7. Waidhofen an der Thaya
-- 8. Waidhofen an der Thaya-Land
-- 9. Waldkirchen an der Thaya
-- 10. Windigsteig
+- 2. Böheimkirchen
+- 3. Herzogenburg
+- 4. Inzersdorf-Getzersdorf
+- 5. Kapelln
+- 6. Kirchstetten
+- 7. Maria-Anzbach
+- 8. Neulengbach
+- 9. Nußdorf ob der Traisen
+- 10. Perschling
+- 11. Traismauer
+- 12. Wilhelmsburg
 **im Bezirk Wiener Neustadt Land die Gemeinden:**
-- 1. Ebenfurth
-- 2. Eggendorf
-- 3. Katzelsdorf
-- 4. Lanzenkirchen
-- 5. Lichtenwörth
-- 6. Zillingdorf
+- 1. Bad Erlach
+- 2. Ebenfurth
+- 3. Eggendorf
+- 4. Katzelsdorf
+- 5. Lanzenkirchen
+- 6. Lichtenwörth
+- 7. Walpersbach
+- 8. Zillingdorf
 **im Bezirk Zwettl die Gemeinden:**
 - 1. Allentsteig
 - 2. Echsenbach
 - 3. Grafenschlag
-- 4. Großgöttfritz
-- 5. Pölla
-- 6. Rappottenstein
-- 7. Sallingberg
-- 8. Schwarzenau
-- 9. Waldhausen
-- 10. Zwettl-Niederösterreich
+- 4. Göpfritz an der Wild
+- 5. Großgöttfritz
+- 6. Pölla
+- 7. Rappottenstein
+- 8. Sallingberg
+- 9. Schwarzenau
+- 10. Schweiggers
+- 11. Waldhausen
+- 12. Zwettl-Niederösterreich
 **IV. Oberösterreich**
-**Die Städte:**
-- 1. Linz
-- 2. Steyr
-- 3. Wels
-**die Bezirke:**
-- 1. Braunau am Inn
-- 2. Ried im Innkreis
-- 3. Rohrbach
-- 4. Schärding
-- 5. Urfahr-Umgebung
-- 6. Vöcklabruck
-**im Bezirk Eferding die Gemeinden:**
-- 1. Alkoven
-- 2. Aschach an der Donau
-- 3. Haibach ob der Donau
-- 4. Hartkirchen
-- 5. Pupping
-**im Bezirk Gmunden die Gemeinden:**
-- 1. Altmünster
-- 2. Ebensee am Traunsee
-- 3. Gmunden
-- 4. Grünau im Almtal
-- 5. Gschwandt
-- 6. Kirchham
-- 7. Laakirchen
-- 8. Ohlsdorf
-- 9. Pinsdorf
-- 10. Roitham am Traunfall
-- 11. St. Konrad
-- 12. St. Wolfgang im Salzkammergut
-- 13. Traunkirchen
-- 14. Scharnstein
-- 15. Vorchdorf
-**im Bezirk Grieskirchen die Gemeinden:**
-- 1. Geboltskirchen
-- 2. St. Agatha
-**im Bezirk Kirchdorf an der Krems die Gemeinden:**
-- 1. Grünburg
-- 2. Inzersdorf im Kremstal
-- 3. Kirchdorf an der Krems
-- 4. Kremsmünster
-- 5. Micheldorf in Oberösterreich
-- 6. Nußbach
-- 7. Oberschlierbach
-- 8. Pettenbach
-- 9. Ried im Traunkreis
-- 10. Schlierbach
-- 11. Steinbach am Ziehberg
-- 12. Steinbach an der Steyr
-- 13. Wartberg an der Krems
-**im Bezirk Linz Land die Gemeinden:**
-- 1. Allhaming
-- 2. Ansfelden
-- 3. Eggendorf im Traunkreis
-- 4. Enns
-- 5. Hörsching
-- 6. Kematen an der Krems
-- 7. Kronstorf
-- 8. Leonding
-- 9. Neuhofen an der Krems
-- 10. Piberbach
-- 11. Pucking
-- 12. St. Marien
-- 13. Wilhering
-**im Bezirk Perg die Gemeinden:**
-- 1. Baumgartenberg
-- 2. Grein
-- 3. Langenstein
-- 4. Luftenberg an der Donau
-- 5. Mauthausen
-- 6. Mitterkirchen im Machland
-- 7. Naarn im Machlande
-- 8. St. Nikola an der Donau
-- 9. Saxen
-- 10. Waldhausen im Strudengau
-**im Bezirk Steyr-Land die Gemeinden:**
-- 1. Adlwang
-- 2. Bad Hall
-- 3. Dietach
-- 4. Pfarrkirchen bei Bad Hall
-- 5. Rohr im Kremstal
-- 6. St. Ulrich bei Steyr
-- 7. Sierning
-- 8. Waldneukirchen
-**im Bezirk Wels-Land die Gemeinden:**
-- 1. Bad Wimsbach-Neydharting
-- 2. Eberstalzell
-- 3. Edt bei Lambach
-- 4. Fischlham
-- 5. Gunskirchen
-- 6. Lambach
-- 7. Marchtrenk
-- 8. Neukirchen bei Lambach
-- 9. Sattledt
-- 10. Schleißheim
-- 11. Sipbachzell
-- 12. Stadl-Paura
-- 13. Steinerkirchen an der Traun
-- 14. Steinhaus
-- 15. Thalheim bei Wels
-- 16. Weißkirchen an der Traun
+Das gesamte Bundesland.
 **V. Salzburg**
 **Die Stadt:**
 Salzburg
-**im Bezirk Salzburg-Umgebung die Gemeinden:**
-- 1. Anif
-- 2. Anthering
-- 3. Bergheim
-- 4. Berndorf bei Salzburg
-- 5. Bürmoos
-- 6. Dorfbeuern
-- 7. Elsbethen
-- 8. Göming
-- 9. Lamprechtshausen
-- 10. Mattsee
-- 11. Nußdorf am Haunsberg
-- 12. Oberndorf bei Salzburg
-- 13. Obertrum am See
-- 14. Sankt Georgen bei Salzburg
-- 15. Seeham
-- 16. Wals-Siezenheim
+**Der Bezirk:**
+Salzburg-Umgebung (Flachgau)
 **VI. Steiermark**
 **Die Stadt**
 Graz
@@ -1322,6 +1215,10 @@ Graz
 - 1. Deutschlandsberg
 - 2. Hartberg-Fürstenfeld
 - 3. Leibnitz
+**im Bezirk Bruck-Mürzzuschlag die Gemeinden:**
+- 1. Pernegg an der Mur
+- 2. Spital am Semmering
+- 3. Bruck an der Mur
 **im Bezirk Graz-Umgebung die Gemeinden:**
 - 1. Feldkirchen bei Graz
 - 2. Gössendorf
@@ -1357,6 +1254,12 @@ Graz
 - 7. Sankt Michael in Obersteiermark (nur die Katastralgemeinden Brunn, Jassing, Liesingthal, St. Michael in Obersteiermark, Vorderlainsach)
 - 8. Sankt Stefan ob Leoben (nur die Katastralgemeinden Kaisersberg, Lichtensteinerberg, Niederdorf, St. Stefan)
 - 9. Traboch
+**im Bezirk Liezen die Gemeinden:**
+- 1. Altausee
+- 2. Bad Aussee
+- 3. Bad Mitterndorf
+- 4. Grundlsee
+- 5. Mitterberg-St. Martin (nur die Katastralgemeinde St. Martin)
 **im Bezirk Murau die Gemeinden:**
 - 1. Niederwölz
 - 2. Murau (nur die Katastralgemeinden Egidi, Laßnitz-Murau, Murau, Stolzalpe, Triebendorf)
@@ -1365,31 +1268,6 @@ Graz
 - 5. Scheifling (nur die Katastralgemeinden Lind, St. Lorenzen und Scheifling)
 - 6. Stadl-Predlitz
 - 7. Teufenbach-Katsch
-**im Bezirk Voitsberg die Gemeinden:**
-- 1. Krottendorf-Gaisfeld
-- 2. Ligist (nur die Katastralgemeinden Ligist und Grabenwarth)
-- 3. Mooskirchen
-- 4. Rosental an der Kainach
-- 5. Voitsberg (nur die Katastralgemeinden Arnstein, Kowald, Lobming, Voitsberg Stadt, Thallein, Tregist, Voitsberg Vorstadt)
-- 6. Bärnbach
-- 7. Kainach bei Voitsberg (nur die Katastralgemeinde Kohlschwarz)
-- 8. Köflach (nur die Katastralgemeinde Piber)
-- 9. Söding-Sankt Johann (nur die Katastralgemeinden Großsöding, Hallersdorf, Hausdorf, Kleinsöding, Köppling, Moosing, St. Johann ob Hohenburg)
-**Im Bezirk Weiz die Gemeinden:**
-- 1. Albersdorf-Prebuch
-- 2. Markt Hartmannsdorf
-- 3. Hofstätten an der Raab
-- 4. Ludersdorf-Wilfersdorf
-- 5. Mitterdorf an der Raab
-- 6. Rettenegg
-- 7. St. Margarethen an der Raab
-- 8. Gleisdorf
-- 9. Sankt Ruprecht an der Raab
-- 10. Puch bei Weiz
-- 11. Sinabelkirchen
-- 12. Gersdorf an der Feistritz
-- 13. Ilztal
-- 14. Pischelsdorf am Kulm
 **im Bezirk Murtal die Gemeinden:**
 - 1. Fohnsdorf
 - 2. Kobenz (nur die Katastralgemeinden Kobenz und Raßnitz)
@@ -1405,10 +1283,6 @@ Graz
 - 12. Sankt Margarethen bei Knittelfeld (Mitterbach, Pichl, Preg, St. Lorenzen, St. Margarethen)
 - 13. Spielberg (nur die Katastralgemeinden Laing, Lind, Pausendorf und Weyern)
 - 14. Weißkirchen in Steiermark (nur die Katastralgemeinden Maria Buch, Feistritz, Allersdorf und Fisching)
-**im Bezirk Bruck-Mürzzuschlag die Gemeinden:**
-- 1. Pernegg an der Mur
-- 2. Spital am Semmering
-- 3. Bruck an der Mur
 **im Bezirk Südoststeiermark die Gemeinden:**
 - 1. Edelsbach bei Feldbach
 - 2. Eichkögl
@@ -1434,8 +1308,93 @@ Graz
 - 22. Sankt Peter am Ottersbach
 - 23. Sankt Stefan im Rosental
 - 24. Straden
+- 25. Unterlamm
+**im Bezirk Voitsberg die Gemeinden:**
+- 1. Krottendorf-Gaisfeld
+- 2. Ligist (nur die Katastralgemeinden Ligist und Grabenwarth)
+- 3. Mooskirchen
+- 4. Rosental an der Kainach
+- 5. Voitsberg (nur die Katastralgemeinden Arnstein, Kowald, Lobming, Voitsberg Stadt, Thallein, Tregist, Voitsberg Vorstadt)
+- 6. Bärnbach
+- 7. Kainach bei Voitsberg (nur die Katastralgemeinde Kohlschwarz)
+- 8. Köflach (nur die Katastralgemeinde Piber)
+- 9. Söding-Sankt Johann (nur die Katastralgemeinden Großsöding, Hallersdorf, Hausdorf, Kleinsöding, Köppling, Moosing, St. Johann ob Hohenburg)
+**Im Bezirk Weiz die Gemeinden:**
+- 1. Albersdorf-Prebuch
+- 2. Markt Hartmannsdorf
+- 3. Hofstätten an der Raab
+- 4. Ludersdorf-Wilfersdorf
+- 5. Mitterdorf an der Raab
+- 6. Rettenegg
+- 7. St. Margarethen an der Raab
+- 8. Gleisdorf
+- 9. Sankt Ruprecht an der Raab
+- 10. Puch bei Weiz
+- 11. Sinabelkirchen
+- 12. Gersdorf an der Feistritz
+- 13. Ilztal
+- 14. Pischelsdorf am Kulm
 **VII. Tirol**
-(dzt. keine Gebiete)
+**Die Stadt**
+Innsbruck
+**Im Bezirk Innsbruck-Land die Gemeinden:**
+- 1. Absam
+- 2. Ampass
+- 3. Baumkirchen
+- 4. Flaurling
+- 5. Fritzens
+- 6. Hall in Tirol
+- 7. Hatting
+- 8. Inzing
+- 9. Kematen
+- 10. Kolsass
+- 11. Oberhofen im Inntal
+- 12. Pettnau
+- 13. Pfaffenhofen
+- 14. Polling
+- 15. Rum
+- 16. Telfs
+- 17. Thaur
+- 18. Tulfes
+- 19. Unterperfuss
+- 20. Volders
+- 21. Völs
+- 22. Wattens
+- 23. Zirl
+**Im Bezirk Kufstein die Gemeinden:**
+- 1. Angath
+- 2. Angerberg
+- 3. Breitenbach am Inn
+- 4. Brixlegg
+- 5. Ebbs
+- 6. Erl
+- 7. Kirchbichl
+- 8. Kramsach
+- 9. Kufstein
+- 10. Kundl
+- 11. Langkampfen
+- 12. Münster
+- 13. Niederndorf
+- 14. Niederndorferberg
+- 15. Radfeld
+- 16. Rattenberg
+- 17. Reith im Alpachtal
+- 18. Schwoich
+- 19. Wörgl
+**Im Bezirk Schwaz die Gemeinden:**
+- 1. Achenkirch
+- 2. Buch in Tirol
+- 3. Eben am Achensee
+- 4. Gallzein
+- 5. Jenbach
+- 6. Pill
+- 7. Schwaz
+- 8. Stans
+- 9. Strass im Zillertal
+- 10. Terfens
+- 11. Vomp
+- 12. Weer
+- 13. Wiesing
 **VIII. Vorarlberg**
 **Im Bezirk Bregenz die Gemeinden:**
 - 1. Alberschwende
@@ -1468,6 +1427,7 @@ Graz
 - 3. Koblach
 - 4. Mäder
 - 5. Meiningen
+- 6. Rankweil
 **IX. Wien**
 Das gesamte Bundesland
 **Teil B**
