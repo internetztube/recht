@@ -48,10 +48,11 @@ language_status: "official"
 (3) Abweichend von Abs. 1 gilt für landwirtschaftliche Betriebe, die insgesamt weniger als fünf Hektar landwirtschaftliche Nutzflächen ohne Bodenbedenkung auf mindestens zwei Schlägen bewirtschaften, eine Einarbeitungsfrist von acht Stunden nach dem Zeitpunkt der Ausbringung.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40247767","since":"2023-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40250738","since":"2023-01-28","amended_by":"BGBl. II Nr. 24/2023"} -->
 
 **Harnstoffdünger**
-§ 4. Harnstoff als Düngemittel für Böden darf nur noch aufgebracht werden, soweit ihm ein Ureasehemmstoff zugegeben ist oder er unverzüglich, jedoch spätestens innerhalb von vier Stunden nach dem Zeitpunkt der Ausbringung, eingearbeitet wird. Die Einarbeitungsfrist beginnt mit der Beendigung des Ausbringungsvorgangs auf einem Schlag. § 3 Abs. 2 gilt sinngemäß.
+§ 4. (1) Harnstoff als Düngemittel für Böden darf nur noch aufgebracht werden, soweit ihm ein Ureasehemmstoff zugegeben ist oder er unverzüglich, jedoch spätestens innerhalb von vier Stunden nach dem Zeitpunkt der Ausbringung, eingearbeitet wird. Die Einarbeitungsfrist beginnt mit der Beendigung des Ausbringungsvorgangs auf einem Schlag. § 3 Abs. 2 gilt sinngemäß.
+(2) Abweichend von Abs. 1 darf unstabilisierter Harnstoffdünger im Pflanzenbestand nach der Saat (Kopfdüngung) noch bis einschließlich 30. Juni 2023 ohne Verpflichtung zur Einarbeitung aufgebracht werden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40247768","since":"2023-01-01"} -->
@@ -105,7 +106,8 @@ language_status: "official"
 § 10. Soweit in dieser Verordnung auf Bestimmungen von Bundesgesetzen oder Verordnungen des Bundes verwiesen wird und nicht anderes angegeben ist, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40247774","since":"2023-01-01"} -->
+<!-- {"label":"§ 11","id":"NOR40250739","since":"2023-01-28","amended_by":"BGBl. II Nr. 24/2023"} -->
 
 **Inkrafttreten**
-§ 11. Diese Verordnung tritt mit 1. Jänner 2023 in Kraft.
+§ 11. (1) Diese Verordnung tritt mit 1. Jänner 2023 in Kraft.
+(2) § 4 in der Fassung der Verordnung BGBl. II Nr. 24/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft.
