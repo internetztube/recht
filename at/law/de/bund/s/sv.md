@@ -603,7 +603,7 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 (2) Erzeuger und Arzneimittelgroßhändler, denen für das Jahr 1997 eine Bewilligung gemäß § 2 der Suchtgiftverordnung, BGBl. Nr. 390/1979, erteilt worden ist, haben dem Bundesministerium für Arbeit, Gesundheit und Soziales bis 31. Jänner 1998 in dreifacher Ausfertigung Nachweisungen über den Verkehr mit Suchtgift sowie die Erzeugung, Verarbeitung oder Umwandlung von Suchtgift im Jahr 1997 gemäß § 6 der Verordnung BGBl. Nr. 390/1979 vorzulegen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40245283","since":"2022-07-01","amended_by":"BGBl. II Nr. 261/2022"} -->
+<!-- {"label":"§ 35","id":"NOR40250734","since":"2023-01-28","amended_by":"BGBl. II Nr. 23/2023"} -->
 
 § 35. (1) Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung BGBl. Nr. 390/1979, zuletzt geändert durch die Verordnung BGBl. II Nr. 177/1997, außer Kraft.
@@ -624,9 +624,10 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 (17) § 35 Abs. 14 in der Fassung der Verordnung BGBl. II Nr. 280/2021 tritt mit 1. Juli 2021 in Kraft. Die Anhänge I.1.b., IV.1. sowie V.2. in der Fassung der Verordnung BGBl. II Nr. 280/2021 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (18) § 35 Abs. 14 in der Fassung der Verordnung BGBl. II Nr. 596/2021 tritt mit 1. Jänner 2022 in Kraft.
 (19) § 35 Abs. 14 in der Fassung der Verordnung BGBl. II Nr. 261/2022 tritt mit 1. Juli 2022 in Kraft.
+(20) § 18 Abs. 1 dritter Satz, Abs. 1a und Abs. 3 sowie § 19 Abs. 1 Z 7 erster Teilsatz in der Fassung der Verordnung BGBl. II Nr. 23/2023 treten mit 1. Juli 2023 in Kraft. Die Anhänge I.1.b., IV.1. und V.2. in der Fassung der Verordnung BGBl. II Nr. 23/2023 treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40235512","since":"2021-06-30","amended_by":"BGBl. II Nr. 280/2021"} -->
+<!-- {"label":"Anl. 1","id":"NOR40250735","since":"2023-01-28","amended_by":"BGBl. II Nr. 23/2023"} -->
 
 **Anhang I**
 **I.1. Stoffe und Zubereitungen gemäß § 2 Abs. 1 Suchtmittelgesetz:**
@@ -673,6 +674,7 @@ Betameprodin
 Betamethadol
 Betaprodin
 Bezitramid
+Brorphin
 Butyrfentanyl
 Carfentanil
 Clonitazen
@@ -725,6 +727,7 @@ Methyldesorphin
 Methyldihydromorphin
 3-Methylfentanyl
 3-Methylthiofentanyl
+Metonitazen
 Metopon
 Moramid-Zwischenprodukt
 Morpheridin
@@ -832,7 +835,7 @@ Zubereitungen von Difenoxin, wenn diese je Einzeldosis nicht mehr als 0,5 mg Dif
 Zubereitungen von Diphenoxylat, wenn diese je Einzeldosis nicht mehr als 2,5 mg Diphenoxylat (berechnet als Base) und mindestens 1 Prozent dieser Menge Atropinsulfat enthalten
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40235513","since":"2021-06-30","amended_by":"BGBl. II Nr. 280/2021"} -->
+<!-- {"label":"Anl. 4","id":"NOR40250736","since":"2023-01-28","amended_by":"BGBl. II Nr. 23/2023"} -->
 
 **Anhang IV**
 **IV.1. Stoffe und Zubereitungen des Anhangs II des Übereinkommens der Vereinten Nationen über psychotrope Stoffe (§ 2 Abs. 2 Suchtmittelgesetz):**
@@ -849,6 +852,7 @@ Delta-9-Tetrahydrocannabinol und dessen stereochemischen Varianten
 Diphenidin
 Ethylon
 Ethylphenidat
+Eutylon
 5F-AMB-PINACA, 5F-AMB, 5F-MMB-PINACA
 5F-APINACA, 5F-AKB-48
 Fenetyllin
@@ -899,7 +903,7 @@ Tramadol
 abgesehen von den in Anhang III bezeichneten Zubereitungen
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40235514","since":"2021-06-30","amended_by":"BGBl. II Nr. 280/2021"} -->
+<!-- {"label":"Anl. 5","id":"NOR40250737","since":"2023-01-28","amended_by":"BGBl. II Nr. 23/2023"} -->
 
 **Anhang V**
 **V.1. Stoffe und Zubereitungen des Anhangs I des Übereinkommens der Vereinten Nationen über psychotrope Stoffe (§ 2 Abs. 2 Suchtmittelgesetz):**
@@ -943,6 +947,7 @@ sämtliche Zubereitungen der in diesem Anhang angeführten Suchtgifte, wenn sie 
 **V.2. Stoffe und Zubereitungen, die auf Grund ihrer Wirkung und Verbreitung ein den Suchtgiften nach V.1. vergleichbares Gefährdungspotential aufweisen und daher diesen gleichgestellt sind (§ 2 Abs. 3 Suchtmittelgesetz):**
 ADB-CHMINACA
 5-(2-Aminopropyl)indol
+3-Chlor-Methcathinon, 3-CMC
 2C-I
 2C-T-2
 2C-T-7
@@ -953,6 +958,7 @@ MBDB
 MDE
 4-Methylamphetamin
 4-Methyl-Methcathinon
+3-Methyl-Methcathinon, 3-MMC
 4-MTA
 PMMA
 TMA-2
