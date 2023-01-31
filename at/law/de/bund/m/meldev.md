@@ -200,7 +200,7 @@ language_status: "official"
 § 19b. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, ist die zum Zeitpunkt des Inkrafttretens der Verordnung geltende Fassung maßgeblich.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40213368","since":"2019-03-01","amended_by":"BGBl. II Nr. 59/2019"} -->
+<!-- {"label":"§ 20","id":"NOR40250750","since":"2023-01-31","amended_by":"BGBl. II Nr. 26/2023"} -->
 
 **In- und Außer-Kraft-Treten sowie Übergangsbestimmungen**
 § 20. (1) Diese Verordnung tritt mit 1. März 2002 in Kraft, gleichzeitig tritt die Meldedatensicherheitsmaßnahmen-Verordnung, BGBl. II Nr. 174/2001, außer Kraft.
@@ -211,6 +211,9 @@ language_status: "official"
 (6) § 17 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 88/2017 tritt mit 1. April 2017 in Kraft. § 19 Abs. 4 und 5 in der Fassung der Verordnung BGBl. II Nr. 88/2017 sowie die Anlage A in der Fassung der Verordnung BGBl. II Nr. 88/2017 treten mit 1. Mai 2017 in Kraft.
 (7) § 1, § 2, § 3 samt Überschrift, §§ 4 bis 6a, § 7 Abs. 1 und 2, § 8 Abs. 3 und 4, § 9 Abs. 1 und 4, § 10 samt Überschrift, § 11 samt Überschrift, § 12 samt Überschrift, § 13, § 14 Abs. 1 und 2, § 15 Abs. 1 bis 3a, 5 und 6, § 17, § 18 Abs. 2 und 3 sowie § 19 Abs. 4 und 5 in der Fassung der Verordnung BGBl. II Nr. 104/2018 treten mit 25. Mai 2018 in Kraft; gleichzeitig tritt § 16 samt Überschrift außer Kraft.
 (8) Die §§ 6a, 18a, 19a und 19b in der Fassung der Verordnung BGBl. II Nr. 59/2019 treten mit 1. März 2019 in Kraft.
+(9) § 16 samt Überschrift, § 19 Abs. 6 sowie die Anlage A in der Fassung der Verordnung BGBl. II Nr. 26/2023 treten gleichzeitig mit dem Bundesgesetz, mit dem das Meldegesetz 1991 geändert wird, BGBl. I Nr. 173/2022, in Kraft. Die Überschrift zu § 18 und § 18a, § 18 Abs. 1, 2 und 4 sowie § 18a Abs. 1, 2 und 4 in der Fassung der Verordnung BGBl. II Nr. 26/2023 treten mit dem vom Bundesminister für Inneres gemäß § 24 Abs. 6 letzter Satz E-GovG kundzumachenden Zeitpunkt in Kraft. (Anm. 1)
+(_______________________
+Anm. 1: gemäß BGBl. II Nr. 340/2023 ist der Zeitpunkt der 5.12.2023)
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40191866","since":"2017-05-01","amended_by":"BGBl. II Nr. 88/2017"} -->
