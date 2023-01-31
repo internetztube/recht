@@ -44,6 +44,7 @@ sofern diese vor dem 24. Februar 2022 bereits als Familienangehörige einer in �
 (3) Das Aufenthaltsrecht gemäß §§ 1 oder 3 erlischt, wenn der Betreffende das Bundesgebiet nicht bloß kurzfristig verlässt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40242895","since":"2022-03-12"} -->
+<!-- {"label":"§ 5","id":"NOR40250754","since":"2023-01-31","amended_by":"BGBl. II Nr. 27/2023"} -->
 
-§ 5. Diese Verordnung tritt mit Ablauf des Tages der Kundmachung in Kraft.
+§ 5. (1) Diese Verordnung tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(2) § 4 in der Fassung der Verordnung der Bundesregierung, BGBl. II Nr. 27/2023, tritt eine Woche nach der Kundmachung in Kraft.
