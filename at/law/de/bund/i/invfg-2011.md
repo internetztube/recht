@@ -127,7 +127,7 @@ nach Maßgabe von § 69 mit Ausnahme der in § 73 genannten Techniken und Instru
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 115/2015)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40195262","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 6","id":"NOR40249867","since":"2023-02-01","amended_by":"BGBl. I Nr. 237/2022"} -->
 
 **Konzessionsantrag und Konzessionserteilung**
 § 6. (1) Der Antragsteller hat dem Antrag auf Erteilung einer Konzession die in § 4 Abs. 3 Z 1, 2, 4, 5 und 6 BWG genannten Angaben und Unterlagen anzuschließen sowie einen Geschäftsplan, aus dem der organisatorische Aufbau der Verwaltungsgesellschaft, die geplanten Strategien und Verfahren zur Überwachung, Steuerung und Begrenzung der in § 86 Abs. 3 beschriebenen Risken und die Verfahren und Pläne gemäß §§ 86 bis 89 hervorgehen.
@@ -144,9 +144,9 @@ nach Maßgabe von § 69 mit Ausnahme der in § 73 genannten Techniken und Instru
 - 10. sämtliche Geschäftsleiter aufgrund ihrer Vorbildung fachlich geeignet sind und Leitungserfahrung sowie die für den Betrieb einer Verwaltungsgesellschaft erforderliche Erfahrung haben, und mindestens zwei Geschäftsleiter auch in Bezug auf den Typ des von der Verwaltungsgesellschaft verwalteten OGAW über ausreichende praktische und theoretische Erfahrung verfügen;
 - 11. angemessene und wirksame Risikomanagement-Grundsätze, Vorkehrungen, Prozesse und Verfahren gemäß § 86 Abs. 3 vorgesehen sind;
 - 12. im Falle der Erbringung von Tätigkeiten gemäß § 5 Abs. 2 Z 3 oder Z 3 und 4 weiters
-  - a) das Anfangskapital mindestens in der Höhe des gemäß § 10 Abs. 5 Z 1 WAG 2018 zu ermittelnden Betrages den Geschäftsleitern unbeschränkt und zur freien Verfügung im Inland zur Verfügung steht;
+  - a) das Anfangskapital in Höhe von mindestens 25 vH der fixen Gemeinkosten des letzten festgestellten Jahresabschlusses gemäß Art. 13 der Verordnung (EU) 2019/2033 über Aufsichtsanforderungen an Wertpapierfirmen und zur Änderung der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 575/2013, (EU) Nr. 600/2014 und (EU) Nr. 806/2014, ABl. Nr. L 314 vom 05.12.2019 S. 1, in der Fassung der Berichtigung ABl. Nr. L 261 vom 22.07.2021 S. 60, den Geschäftsleitern unbeschränkt und zur freien Verfügung im Inland zur Verfügung steht;
   - b) die Geschäftsleiter zusätzlich zu den Voraussetzungen der Z 10 die Voraussetzungen gemäß § 3 Abs. 5 Z 3 WAG 2018 erfüllen;
-  - c) die Bedingungen des § 3 Abs. 5 Z 4 WAG 2018 eingehalten werden;
+(Anm.: lit. c aufgehoben durch Art. 7 Z 2, BGBl. I Nr. 237/2022)
 - 13. sowie die Voraussetzungen des § 5 Abs. 1 Z 2 bis 4a, 6, 7 und 9 bis 14 BWG erfüllt sind.
 (3) Die FMA hat dem Antragsteller binnen sechs Monaten nach Eingang des Antrages oder, wenn dieser unvollständig ist, binnen sechs Monaten nach Übermittlung aller für den Bescheid erforderlichen Angaben entweder die Konzession zu erteilen oder die Ablehnung des Antrages mittels Bescheid schriftlich mitzuteilen. Die Konzession ist bei sonstiger Nichtigkeit schriftlich zu erteilen; sie kann mit entsprechenden Bedingungen und Auflagen versehen werden, wobei auch festzulegen ist, inwieweit die Verwaltungsgesellschaft zur Erbringung von Dienstleistungen gemäß § 5 Abs. 2 Z 2 bis 4 berechtigt ist und gegebenenfalls auf welche Arten von OGAW sich ihre Bewilligung zur kollektiven Portfolioverwaltung erstreckt.
 (4) Die §§ 5 Abs. 2 Satz 1 und 3 BWG und § 160 Abs. 1 dieses Bundesgesetzes sind auf das Verfahren zur Erteilung der Konzession anzuwenden.
@@ -164,13 +164,13 @@ nach Maßgabe von § 69 mit Ausnahme der in § 73 genannten Techniken und Instru
 (3) Eine Verwaltungsgesellschaft kann ihre Auflösung nicht beschließen, bevor ihr Recht zur Verwaltung aller OGAW gemäß § 60 geendet hat.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40195263","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 8","id":"NOR40249868","since":"2023-02-01","amended_by":"BGBl. I Nr. 237/2022"} -->
 
 **2. Abschnitt**
 **Bedingungen für die Ausübung der Tätigkeit**
 **Eigenmittel**
 § 8. (1) Die Eigenmittel der Verwaltungsgesellschaft dürfen zu keiner Zeit unter den in § 6 Abs. 2 Z 5 genannten Betrag sinken; andernfalls hat die FMA gemäß § 70 Abs. 4 BWG vorzugehen.
-(2) Unabhängig vom Eigenmittelerfordernis gemäß Abs. 1 dürfen die Eigenmittel der Verwaltungsgesellschaft zu keiner Zeit unter den gemäß § 10 Abs. 5 Z 1 WAG 2018 zu ermittelnden Betrag absinken.
+(2) Unabhängig vom Eigenmittelerfordernis gemäß Abs. 1 dürfen die Eigenmittel der Verwaltungsgesellschaft zu keiner Zeit unter den gemäß Art. 13 Abs. 1 der Verordnung (EU) 2019/2033 zu ermittelnden Betrag absinken.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40130758","since":"2011-09-01"} -->
@@ -2752,27 +2752,27 @@ Die Bestimmungen des VStG bleiben durch diesen Paragrafen unberührt.
 - 4. Die Herausgabeansprüche gemäß Z 3 verjähren mit Ablauf des 31. Dezember 2032.
 
 ## § 196
-<!-- {"label":"§ 196","id":"NOR40245917","since":"2023-01-01","amended_by":"BGBl. I Nr. 112/2022"} -->
+<!-- {"label":"§ 196","id":"NOR40249869","since":"2023-02-01","amended_by":"BGBl. I Nr. 237/2022"} -->
 
 **Verweise und Verordnungen**
 § 196. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden, außer es ist ausdrücklich anderes angeordnet.
 (2) Wenn in diesem Bundesgesetz auf folgende Rechtsakte der Europäischen Union verwiesen wird, sind diese, sofern nichts Anderes angeordnet ist, jeweils in der folgenden Fassung anzuwenden:
 - 1. Richtlinie 2009/65/EG zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW), ABl. Nr. L 302 vom 17.11.2009 S. 32, in der Fassung der Richtlinie (EU) 2021/2261 zur Änderung der Richtlinie 2009/65/EG im Hinblick auf die Verwendung von Basisinformationsblättern durch Verwaltungsgesellschaften von Organismen für gemeinsame Anlagen in Wertpapieren (OGAW), ABl. Nr. L 455 vom 20.12.2021 S. 15;
 - 2. Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen und zur Änderung der Richtlinie 2002/87/EG über die zusätzliche Beaufsichtigung der Kreditinstitute, Versicherungsunternehmen und Wertpapierfirmen eines Finanzkonglomerats, ABl. Nr. L 176 vom 27.06.2013 S. 338 in der Fassung der Richtlinie (EU) 2021/338, ABl. Nr. L 68 vom 26.02.2021 S. 14;
-- 3. Richtlinie 2010/43/EU zur Durchführung der Richtlinie 2009/65/EG im Hinblick auf organisatorische Anforderungen, Interessenkonflikte, Wohlverhalten, Risikomanagement und den Inhalt der Vereinbarung zwischen Verwahrstelle und Verwaltungsgesellschaft (ABl. Nr. L 176 vom 10.7.2010, S. 42);
+- 3. Richtlinie 2010/43/EU zur Durchführung der Richtlinie 2009/65/EG im Hinblick auf organisatorische Anforderungen, Interessenkonflikte, Wohlverhalten, Risikomanagement und den Inhalt der Vereinbarung zwischen Verwahrstelle und Verwaltungsgesellschaft, ABl. Nr. L 176 vom 10.07.2010 S. 42, in der Fassung der Delegierten Richtlinie (EU) 2021/1270, ABl. Nr. L 277 vom 02.08.2021 S. 141;
 - 4. Richtlinie 2010/44/EU zur Durchführung der Richtlinie 2009/65/EG in Bezug auf Bestimmungen über Fondsverschmelzungen, Master-Feeder-Strukturen und das Anzeigeverfahren, ABl. Nr. L 176 vom 10.07.2010 S. 28 in der Fassung der Berichtigung der Richtlinie, ABl. Nr. L 179 vom 14.07.2010 S. 16;
 - 5. Verordnung (EU) Nr. 583/2010 zur Durchführung der Richtlinie 2009/65/EG im Hinblick auf die wesentlichen Informationen für den Anleger und die Bedingungen, die einzuhalten sind, wenn die wesentlichen Informationen für den Anleger oder der Prospekt auf einem anderen dauerhaften Datenträger als Papier oder auf einer Website zur Verfügung gestellt werden, ABl. Nr. L 176 vom 10.07.2010 S. 1 in der Fassung der Berichtigung, ABl. Nr. L 108 vom 28.04.2011 S. 38;
 - 6. Verordnung (EU) Nr. 584/2010 zur Durchführung der Richtlinie 2009/65/EG im Hinblick auf Form und Inhalt des Standardmodells für das Anzeigeschreiben und die OGAW-Bescheinigung, die Nutzung elektronischer Kommunikationsmittel durch die zuständigen Behörden für die Anzeige und die Verfahren für Überprüfungen vor Ort und Ermittlungen sowie für den Informationsaustausch zwischen den zuständigen Behörden (ABl. Nr. L 176 vom 10.7.2010, S. 16);
-- 7. Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, in der Fassung der Verordnung (EU) 2020/1504, ABl. Nr. L 347 vom 20.10.2020 S. 50;
+- 7. Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, in der Fassung der Richtlinie (EU) 2021/338, ABl. Nr. L 68 vom 26.02.2021 S. 14;
 (Anm.: Z 8 und 9 aufgehoben durch Art. 3 Z 28, BGBl. I Nr. 198/2021)
 - 10. Verordnung (EU) Nr. 1095/2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Wertpapier- und Marktaufsichtsbehörde), zur Änderung des Beschlusses Nr. 716/2009/EG und zur Aufhebung des Beschlusses 2009/77/EG, ABl. Nr. L 331 vom 15.12.2010 S. 84 in der Fassung der Verordnung (EU) 2019/2175 zur Änderung der Verordnung (EU) Nr. 1093/2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Bankenaufsichtsbehörde), der Verordnung (EU) Nr. 1094/2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Aufsichtsbehörde für das Versicherungswesen und die betriebliche Altersversorgung), der Verordnung (EU) Nr. 1095/2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Wertpapier- und Marktaufsichtsbehörde), der Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente, der Verordnung (EU) 2016/1011 über Indizes, die bei Finanzinstrumenten und Finanzkontrakten als Referenzwert oder zur Messung der Wertentwicklung eines Investmentfonds verwendet werden und der Verordnung (EU) 2015/847 über die Übermittlung von Angaben bei Geldtransfers, ABl. Nr. L 334 vom 27.12.2019 S. 1;
 - 11. Verordnung (EU) Nr. 1092/2010 vom 24. November 2010 über die Finanzaufsicht der Europäischen Union auf Makroebene und zur Errichtung eines Europäischen Ausschusses für Systemrisiken, ABl. Nr. L 331 vom 15.12.2010 S. 1 in der Fassung der Verordnung (EU) 2019/2176 zur Änderung der Verordnung (EU) Nr. 1092/2010 über die Finanzaufsicht der Europäischen Union auf Makroebene und zur Errichtung eines Europäischen Ausschusses für Systemrisiken, ABl. Nr. L 334 vom 27.12.2019 S. 146;
 (Anm.: Z 12 aufgehoben durch Art. 16 Z 11, BGBl. I Nr. 118/2016)
-- 13. Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1 in der Fassung der Berichtigung, ABl. I Nr. 127 vom 23.05.2018 S. 2;
+- 13. Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 074 vom 04.03.2021 S. 35;
 (Anm.: Z 14 aufgehoben durch Art. 3 Z 30, BGBl. I Nr. 198/2021)
 (Anm.: Z 15 aufgehoben durch Art. 16 Z 11, BGBl. I Nr. 118/2016)
 - 16. Richtlinie 2007/16/EG vom 19. März 2007 zur Durchführung der Richtlinie 85/611/EWG des Rates zur Koordinierung der Rechts- und Verwaltungsvorschriften betreffend bestimmte Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) im Hinblick auf die Erläuterung gewisser Definitionen (ABl. Nr. L 79 vom 20.3.2007, S. 11);
-- 17. Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.6.2013 S. 1 in der Fassung der Durchführungsverordnung (EU) 2021/1043 der Kommission vom 24.06.2021 zur Verlängerung der in der Verordnung (EU) Nr. 575/2013 vorgesehenen Übergangsbestimmungen zu den Eigenmittelanforderungen für Risikopositionen gegenüber zentralen Gegenparteien, ABl. Nr. L 225 vom 25.06.2021 S. 52;
+- 17. Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, in der Fassung der Durchführungsverordnung (EU) 2021/1043, ABl. Nr. L 225 vom 25.06.2021 S. 52 und der Berichtigung, ABl. Nr. L 398 vom 11.11.2021 S. 32;
 - 18. Richtlinie 98/26/EG über die Wirksamkeit von Abrechnungen in Zahlungs- sowie Wertpapierliefer- und –abrechnungssystemen, ABl. Nr. L 166 vom 11.06.1998 S. 45 in der Fassung der Richtlinie (EU) 2019/879 zur Änderung der Richtlinie 2014/59/EU in Bezug auf die Verlustabsorptions- und Rekapitalisierungskapazität von Kreditinstituten und Wertpapierfirmen und der Richtlinie 98/26/EG, ABl. 150 vom 07.06.2019 S. 296;
 - 19. Richtlinie 2013/34/EU über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG, ABl. Nr. L 182 vom 29.06.2013 S. 19, in der Fassung der Richtlinie (EU) 2021/2101 zur Änderung der Richtlinie 2013/34/EU im Hinblick auf die Offenlegung von Ertragsteuerinformationen durch bestimmte Unternehmen und Zweigniederlassungen, ABl. Nr. L 429 vom 01.12.2021 S. 1;
 - 20. Delegierte Verordnung (EU) 2016/438 zur Ergänzung der Richtlinie 2009/65/EG in Bezug auf die Pflichten der Verwahrstellen, ABl. Nr. L 78 vom 24.03.2016 S. 11 in der Fassung der Delegierten Verordnung (EU) 2018/1619 der Kommission vom 12. Juli 2018 zur Änderung der Delegierten Verordnung (EU) 2016/438 in Bezug auf die Verwahrungspflichten von Verwahrstellen, ABl. Nr. L 271 vom 30.10.2018 S. 6;
@@ -2783,6 +2783,7 @@ Die Bestimmungen des VStG bleiben durch diesen Paragrafen unberührt.
 - 25. Verordnung (EU) 2020/852 über die Einrichtung eines Rahmens zur Erleichterung nachhaltiger Investitionen und zur Änderung der Verordnung (EU) 2019/2088, ABl. Nr. L 198 vom 22.06.2020 S. 13;
 - 26. Delegierte Richtlinie (EU) 2021/1270 zur Änderung der Richtlinie 2010/43/EU in Bezug auf die von Organismen für gemeinsame Anlagen in Wertpapieren (OGAW) zu berücksichtigenden Nachhaltigkeitsrisiken und – faktoren, ABl. Nr. L 277 vom 02.08.2021 S. 141;
 - 27. Verordnung (EU) Nr. 1286/2014 über Basisinformationsblätter für verpackte Anlageprodukte für Kleinanleger und Versicherungsanlageprodukte (PRIIP), ABl. Nr. L 352 vom 09.12.2014 S. 1 in der Fassung der Verordnung (EU) 2019/1156 zur Erleichterung des grenzüberschreitenden Vertriebs von Organismen für gemeinsame Anlagen und zur Änderung der Verordnungen (EU) Nr. 345/2013, (EU) Nr. 346/2013 und (EU) Nr. 1286/2014, ABl. Nr. L 188 vom 12.07.2019 S. 55.
+- 27. Verordnung (EU) 2019/2033 über Aufsichtsanforderungen an Wertpapierfirmen und zur Änderung der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 575/2013, (EU) Nr. 600/2014 und (EU) Nr. 806/2014, ABl. Nr. L 314 vom 05.12.2019 S. 1, in der Fassung der Berichtigung ABl. Nr. L 261 vom 22.07.2021 S. 60;
 (3) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
 (4) Soweit in anderen Bundesgesetzen auf Bestimmungen des InvFG 1993 verwiesen wird, treten an deren Stelle die entsprechenden Bestimmungen dieses Bundesgesetzes.
 
