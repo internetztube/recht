@@ -39,7 +39,7 @@ Auf Rechtsträger gemäß Z 2 bis 4 ist dieses Bundesgesetz nur dann anzuwenden,
 (4) Dieses Bundesgesetz ist nicht auf Unternehmen anzuwenden, die auch gemäß Art. 14 der Verordnung (EU) Nr. 648/2012 zugelassen sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40239164","since":"2022-07-08","amended_by":"BGBl. I Nr. 199/2021"} -->
+<!-- {"label":"§ 2","id":"NOR40250081","since":"2023-02-01","amended_by":"BGBl. I Nr. 237/2022"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieses Bundesgesetzes gelten folgende Begriffsbestimmungen:
@@ -47,8 +47,9 @@ Auf Rechtsträger gemäß Z 2 bis 4 ist dieses Bundesgesetz nur dann anzuwenden,
 - 1a. Einheitlicher Abwicklungsmechanismus: Der durch die Verordnung (EU) Nr. 806/2014 geschaffene einheitliche Abwicklungsmechanismus, der einheitliche Vorschriften und ein einheitliches Verfahren für die Abwicklung von Unternehmen gemäß Art. 2 der Verordnung (EU) Nr. 806/2014 vorsieht und durch einen einheitlichen Abwicklungsfonds unterstützt wird;
 - 1b. Einheitlicher Abwicklungsfonds: Der Fonds, der gemäß Art. 67 Abs. 1 der Verordnung (EU) Nr. 806/2014 errichtet wird, und im Übergangszeitraum gemäß den im Übereinkommen verankerten Regelungen über die Übertragung der auf nationaler Ebene erhobenen Mittel gemäß Art. 8 der Durchführungsverordnung (EU) Nr. 2015/81, ABl. Nr. L 15 vom 22.01.2015, S. 1, befüllt wird;
 - 2. CRR-Kreditinstitute: Kreditinstitute gemäß Art. 4 Abs. 1 Nr. 1 der Verordnung (EU) Nr. 575/2013, mit Ausnahme der Unternehmen gemäß Art. 2 Abs. 5 der Richtlinie 2013/36 über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG des Europäischen Parlaments und des Rates, ABl. Nr. L 176 vom 27.6.2013 S. 338;
-- 3. CRRWertpapierfirmen: Wertpapierfirmen gemäß Art. 4 Abs. 1 Nr. 2 der Verordnung (EU) Nr. 575/2013, die den in § 3 Abs. 6 Z 2 des Wertpapieraufsichtsgesetzes 2018 – WAG 2018, BGBl. I Nr. 107/2017, den im BWG oder den in Art. 28 Abs. 2 der Richtlinie 2013/36/EU festgelegten Anforderungen bezüglich des Anfangskapitals unterliegen;
+- 3. CRRWertpapierfirmen: Wertpapierfirmen gemäß Art. 4 Abs. 1 Nr. 22 der Verordnung (EU) 2019/2033 über Aufsichtsanforderungen an Wertpapierfirmen und zur Änderung der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 575/2013, (EU) Nr. 600/2014 und (EU) Nr. 806/2014, ABl. Nr. L 314 vom 05.12.2019 S. 1, in der Fassung der Berichtigung ABl. Nr. L 261 vom 22.07.2021 S. 60, die den in § 13 Z 1 des Wertpapierfirmengesetzes – WPFG, BGBl. I Nr. 237/2022, festgelegten Anforderungen bezüglich des Anfangskapitals unterliegen;
 - 3a. Bestimmte Wertpapierfirmen: CRR-Wertpapierfirmen, die nicht in den Anwendungsbereich der Verordnung (EU) Nr. 806/2014 fallen;
+- 3b. Bestehende Bestimmte Wertpapierfirmen: Bestimmte Wertpapierfirmen gemäß § 2 Z 3a, die bereits vor dem Zeitpunkt des Inkrafttretens des WPFG in Österreich als CRRWertpapierfirmen zugelassen waren.
 - 4. CRR-Finanzinstitut: ein Finanzinstitut gemäß Art. 4 Abs. 1 Nr. 26 der Verordnung (EU) Nr. 575/2013;
 - 5. Tochterunternehmen:
   - a) ein Tochterunternehmen gemäß Art. 4 Abs. 1 Nr. 16 der Verordnung (EU) Nr. 575/2013 und
@@ -71,7 +72,7 @@ Auf Rechtsträger gemäß Z 2 bis 4 ist dieses Bundesgesetz nur dann anzuwenden,
 - 18a. Ausschuss: Der Ausschuss für einheitliche Abwicklung gemäß Art. 42 der Verordnung (EU) Nr. 806/2014;
 - 19. Abwicklungsinstrument: eines der in § 74 Abs. 2 genannten Abwicklungsinstrumente;
 - 20. Abwicklungsbefugnis: eine der in den §§ 58 bis 69 genannten Befugnisse;
-- 21. zuständige Behörde: eine zuständige Behörde gemäß Art. 4 Abs. 1 Nr. 40 der Verordnung (EU) Nr. 575/2013 und die Europäische Zentralbank bei der Wahrnehmung der ihr durch die Verordnung (EU) Nr. 1024/2013 zur Übertragung besonderer Aufgaben im Zusammenhang mit der Aufsicht über Kreditinstitute auf die Europäische Zentralbank des Rates, ABl. Nr. L 287 vom 29.10.2013 S. 63, übertragenen besonderen Aufgaben;
+- 21. zuständige Behörde: eine zuständige Behörde gemäß Art. 4 Abs. 1 Nr. 40 der Verordnung (EU) Nr. 575/2013 und die Europäische Zentralbank bei der Wahrnehmung der ihr durch die Verordnung (EU) Nr. 1024/2013 zur Übertragung besonderer Aufgaben im Zusammenhang mit der Aufsicht über Kreditinstitute auf die Europäische Zentralbank, ABl. Nr. L 287 vom 29.10.2013 S. 63, übertragenen besonderen Aufgaben (Bankenaufsicht) oder eine zuständige Behörde gemäß § 2 Z 6 WPFG bei der Wahrnehmung von Aufgaben im Zusammenhang mit der Aufsicht über Wertpapierfirmen (Wertpapieraufsicht);
 - 22. zuständige Ministerien: die Finanzministerien oder andere Ministerien der Mitgliedstaaten, die auf nationaler Ebene je nach den nationalen Zuständigkeiten für wirtschafts-, finanz- und haushaltspolitische Entscheidungen zuständig sind und die gemäß Art. 3 Abs. 5 der Richtlinie 2014/59/EU benannt wurden;
 - 23. Institut: ein CRR-Kreditinstitut (Z 2) oder eine CRR-Wertpapierfirma (Z 3);
 - 24. Leitungsorgan: Leitungsorgan gemäß § 2 Z 1a BWG;
@@ -199,7 +200,7 @@ Auf Rechtsträger gemäß Z 2 bis 4 ist dieses Bundesgesetz nur dann anzuwenden,
 - 115. nationale Kammer: Kammer einer Vertragspartei, die aufgrund des Art. 4 des Übereinkommens eingerichtet wird.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40243233","since":"2022-08-12","amended_by":"BGBl. I Nr. 57/2022"} -->
+<!-- {"label":"§ 3","id":"NOR40250082","since":"2023-02-01","amended_by":"BGBl. I Nr. 237/2022"} -->
 
 **Die Abwicklungsbehörde und das zuständige Ministerium**
 § 3. (1) Die FMA ist die Abwicklungsbehörde für die Zwecke dieses Bundesgesetzes und die nationale Abwicklungsbehörde (Art. 3 Abs. 1 Nr. 3 der Verordnung (EU) Nr. 806/2014) und betreffende nationale Abwicklungsbehörde (Art. 3 Abs. 1 Nr. 4 der Verordnung (EU) Nr. 806/2014) für die Zwecke der Verordnung (EU) Nr. 806/2014. Soweit der FMA durch dieses Bundesgesetz oder durch die Verordnung (EU) Nr. 806/2014 abwicklungsbehördliche Aufgaben, Befugnisse und Pflichten eingeräumt werden, hat sie diese unter Einhaltung der Voraussetzungen gemäß Abs. 3 und 4 wahrzunehmen und wird als „Abwicklungsbehörde“ bezeichnet.
@@ -208,7 +209,7 @@ Auf Rechtsträger gemäß Z 2 bis 4 ist dieses Bundesgesetz nur dann anzuwenden,
 (3) Die FMA hat für die Erfüllung ihrer Aufgaben als Abwicklungsbehörde gemäß Abs. 1 eine eigene Organisationseinheit innerhalb ihrer Organisationsstruktur zu bilden, die neben den Aufgaben gemäß Abs. 1 ausschließlich Aufgaben als Abwicklungsbehörde gemäß § 2 Abs. 1a des Zentrale Gegenparteien-Vollzugsgesetzes (ZGVG), BGBl. I Nr. 97/2012, erfüllen darf. Dabei hat die FMA im Rahmen ihrer Aufbauorganisation sicherzustellen, dass diese Organisationseinheit operativ gänzlich unabhängig von allen anderen Organisationseinheiten der FMA handeln kann und keine Interessenkonflikte zwischen der Abwicklungstätigkeit und der im FMABG festgelegten sonstigen Tätigkeiten der FMA auftreten können. Der Leiter der mit der Abwicklungstätigkeit betrauten Organisationseinheit ist im Rahmen der Aufbauorganisation direkt dem Vorstand der FMA zu unterstellen und nur diesem gegenüber berichtspflichtig. Die FMA hat sicherzustellen, dass Mitarbeiter der mit der Abwicklungstätigkeit betrauten Organisationseinheit, mit Ausnahme der Wahrnehmung von Funktionen und Aufgaben gemäß § 2 Abs. 1a ZGVG, nicht zeitgleich Funktionen oder Aufgaben im Rahmen sonstiger im FMABG festgelegter Tätigkeiten der FMA wahrnehmen.
 (4) Die FMA hat sicherzustellen, dass die mit der Abwicklungstätigkeit betraute Organisationseinheit und die Organisationseinheiten, die die im FMABG festgelegten sonstigen Tätigkeiten der FMA ausführen, bei der Vorbereitung, Planung und Anwendung von Abwicklungsentscheidungen eng miteinander zusammenarbeiten. Die Oesterreichische Nationalbank hat der Abwicklungsbehörde den gemäß § 79 Abs. 3 BWG vorgesehenen jederzeitigen automationsunterstützten Zugriff auf die gemeinsame Datenbank zu ermöglichen. Weiters hat die Oesterreichische Nationalbank der Abwicklungsbehörde auf Aufforderung alle Analyseergebnisse und Informationen aus ihrer laufenden Einzelbankanalyse gemäß § 79 Abs. 4a BWG zur Verfügung zu stellen.
 (4a) Soweit die FMA interne Vorschriften erlässt, um den Vorgaben der Abs. 3 bis 4 zu entsprechen, hat sie diese zu veröffentlichen.
-(5) Die FMA, die Abwicklungsbehörde und die Oesterreichische Nationalbank arbeiten zur wirksamen Erfüllung ihrer jeweiligen Aufgaben nach Maßgabe dieses Bundesgesetzes des BWG, der Verordnung (EU) Nr. 575/2013 oder der Verordnung (EU) Nr. 806/2014 eng zusammen. § 79 BWG ist mit der Maßgabe anzuwenden, dass die dort für den Bereich der Bankenaufsicht geregelten Aufgaben der Oesterreichischen Nationalbank für die Zwecke dieses Bundesgesetzes oder der Verordnung (EU) Nr. 806/2014 für den Bereich der Sanierung und Abwicklung von Unternehmen gemäß § 1 Abs. 1 gelten; davon ausgenommen sind die §§ 54 bis 79, 81 bis 83, 85 bis 92, 95 bis 98, 114 bis 131 und 152 bis 159 dieses Bundesgesetzes und die Art. 20 bis 22, 24 bis 27 und 67 bis 79 der Verordnung (EU) Nr. 806/2014. Die Abwicklungsbehörde kann in Ausnahmefällen auch Bankprüfer, Wirtschaftsprüfer, Wirtschaftsprüfungsgesellschaften und sonstige Sachverständige alle erforderlichen Prüfungen, Gutachten und Analysen vornehmen lassen; die Erteilung von Auskünften durch die Abwicklungsbehörde an die von ihr Beauftragten ist zulässig, soweit dies zur Erfüllung des Auftrags zweckdienlich ist.
+(5) Die FMA, die Abwicklungsbehörde und die Oesterreichische Nationalbank arbeiten zur wirksamen Erfüllung ihrer jeweiligen Aufgaben nach Maßgabe dieses Bundesgesetzes, des BWG, der Verordnung (EU) Nr. 575/2013, der Verordnung (EU) Nr. 806/2014, des WPFG und der Verordnung (EU) 2019/2033 eng zusammen. § 79 BWG ist mit der Maßgabe anzuwenden, dass die dort für den Bereich der Bankenaufsicht geregelten Aufgaben der Oesterreichischen Nationalbank für die Zwecke dieses Bundesgesetzes oder der Verordnung (EU) Nr. 806/2014 für den Bereich der Sanierung und Abwicklung von Unternehmen gemäß § 1 Abs. 1 gelten; davon ausgenommen sind die §§ 54 bis 79, 81 bis 83, 85 bis 92, 95 bis 98, 114 bis 131 und 152 bis 159 dieses Bundesgesetzes und die Art. 20 bis 22, 24 bis 27 und 67 bis 79 der Verordnung (EU) Nr. 806/2014. Die Abwicklungsbehörde kann in Ausnahmefällen auch Bankprüfer, Wirtschaftsprüfer, Wirtschaftsprüfungsgesellschaften und sonstige Sachverständige alle erforderlichen Prüfungen, Gutachten und Analysen vornehmen lassen; die Erteilung von Auskünften durch die Abwicklungsbehörde an die von ihr Beauftragten ist zulässig, soweit dies zur Erfüllung des Auftrags zweckdienlich ist.
 (6) Die Abwicklungsbehörde hat den Bundesminister für Finanzen über von ihr oder dem Ausschuss getroffene Entscheidungen zu informieren. Bei Entscheidungen, die mit unmittelbaren fiskalischen Auswirkungen oder mit systemischen Auswirkungen verbunden sind, hat die Abwicklungsbehörde vor der Durchführung der Entscheidung die Zustimmung des Bundesministers für Finanzen einzuholen.
 (7) Bei allen Entscheidungen, die die FMA oder die Abwicklungsbehörde gemäß diesem Bundesgesetz treffen, sind die potenziellen Auswirkungen der Entscheidung in allen Mitgliedstaaten, in denen das betroffene Institut oder die betroffene Gruppe tätig ist, zu berücksichtigen und darauf Bedacht zu nehmen, dass die negativen Auswirkungen auf die finanzielle Stabilität und die negativen wirtschaftlichen und gesellschaftlichen Folgen in den Mitgliedstaaten möglichst gering gehalten werden.
 (8) Die Abwicklungsbehörde hat der EBA mitzuteilen, dass sie in Österreich als Abwicklungsbehörde gemäß Art. 3 Abs. 1 der Richtlinie 2014/59/EU bestimmt wurde. Diese Mitteilung hat auch eine Beschreibung der Funktionen und Zuständigkeiten zu beinhalten, die durch die Abwicklungsbehörde ausgeübt werden.
@@ -256,15 +257,15 @@ Bei der Festlegung der Planinhalte haben die FMA und die Abwicklungsbehörde auf
 (4) Die FMA und die Abwicklungsbehörde haben die EBA darüber zu unterrichten, wie sie Abs. 1 und 2 sowie die §§ 6 und 7 auf die Institute in ihrem Hoheitsgebiet anwenden.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR40234656","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
+<!-- {"label":"§ 4a","id":"NOR40250083","since":"2023-02-01","amended_by":"BGBl. I Nr. 237/2022"} -->
 
 **Meldungen**
-§ 4a. (1) Die Institute und verantwortlichen Unternehmen (§ 30 Abs. 6 BWG) haben der Abwicklungsbehörde und der Oesterreichischen Nationalbank Meldungen gemäß § 105c sowie Art. 12 Abs. 2 der Verordnung (EU) Nr. 806/2014 zu übermitteln.
-(2) Die Institute und verantwortlichen Unternehmen (§ 30 Abs. 6 BWG) haben der Abwicklungsbehörde und der Oesterreichischen Nationalbank Meldungen zur Erstellung und Fortschreibung von Abwicklungsplänen gemäß der Anlage zu § 21 zur Verfügung zu stellen und nach Maßgabe der Verordnung gemäß Abs. 6 zu übermitteln.
-(3) Die Institute und verantwortlichen Unternehmen (§ 30 Abs. 6 BWG) haben der Abwicklungsbehörde Meldungen
+§ 4a. (1) Die Unternehmen gemäß § 1 Abs. 1 und gegebenenfalls verantwortlichen Unternehmen (§ 30 Abs. 6 BWG) haben der Abwicklungsbehörde und der Oesterreichischen Nationalbank Meldungen gemäß § 105c sowie Art. 12 Abs. 2 der Verordnung (EU) Nr. 806/2014 zu übermitteln.
+(2) Die Unternehmen gemäß § 1 Abs. 1 und gegebenenfalls verantwortlichen Unternehmen (§ 30 Abs. 6 BWG) haben der Abwicklungsbehörde und der Oesterreichischen Nationalbank Meldungen zur Erstellung und Fortschreibung von Abwicklungsplänen gemäß der Anlage zu § 21 zur Verfügung zu stellen und nach Maßgabe der Verordnung gemäß Abs. 6 zu übermitteln.
+(3) Die Unternehmen gemäß § 1 Abs. 1 und gegebenenfalls die verantwortlichen Unternehmen (§ 30 Abs. 6 BWG) haben der Abwicklungsbehörde Meldungen
 - 1. gemäß Abs. 2 unverzüglich nach Ablauf eines jeden Kalenderjahres,
 - 2. abweichend von Z 1 zu einem Zeitpunkt, der dazu geeignet ist, den Vorgaben des Ausschusses für einheitliche Abwicklung (§ 2 Z 18a) nachzukommen, zu übermitteln.
-(4) Die Institute haben die Meldungen gemäß Abs. 1 und 2 gesamthaft zu übermitteln. Verantwortliche Unternehmen (§ 30 Abs. 6 BWG) haben diese Meldungen für die Kreditinstitutsgruppe gemäß § 30 BWG vorzunehmen.
+(4) Die Unternehmen gemäß § 1 Abs. 1 haben die Meldungen gemäß Abs. 1 und 2 gesamthaft zu übermitteln. Verantwortliche Unternehmen (§ 30 Abs. 6 BWG) haben diese Meldungen für die Kreditinstitutsgruppe gemäß § 30 BWG vorzunehmen.
 (5) Die Meldungen gemäß Abs. 1 und 2 sind in standardisierter Form mittels elektronischer Übermittlung zu erstatten. Die Übermittlung hat bestimmten von der Abwicklungsbehörde nach Anhörung der Oesterreichischen Nationalbank bekannt zu gebenden Mindestanforderungen zu entsprechen.
 (6) Die FMA hat auf Ersuchen der Abwicklungsbehörde Meldestichtage, Gliederungen und Inhalte der Meldungen und die Meldeintervalle gemäß Abs. 1 und 2 durch Verordnung festzusetzen. Die Abwicklungsbehörde hat dabei folgendes zu beachten:
 - 1. die europaweit vereinheitlichten Meldeinhalte, Intervalle und Stichtage von Rechtsakten, die in die Zuständigkeit der Abwicklungsbehörde fallen und deren Anwendungsbereich;
@@ -920,7 +921,7 @@ Sofern es die Umstände notwendig machen, kann die FMA die Aufgaben, Befugnisse 
 (6) Liegen die Abwicklungsvoraussetzungen gemäß Abs. 1 Z 1 und 2 vor und stellt die Abwicklungsbehörde fest, dass jene gemäß Abs. 1 Z 3 nicht vorliegt, teilt die Abwicklungsbehörde dies der FMA mit. Die FMA hat daraufhin geeignete Maßnahmen gemäß §§ 6, 70 oder 81 bis 91 BWG zu ergreifen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40166998","since":"2015-01-01"} -->
+<!-- {"label":"§ 50","id":"NOR40250084","since":"2023-02-01","amended_by":"BGBl. I Nr. 237/2022"} -->
 
 **Anordnung von Abwicklungsmaßnahmen**
 § 50. (1) Die Abwicklungsbehörde kann bei Vorliegen der Abwicklungsvoraussetzungen gemäß § 49 nach Maßgabe dieses Bundesgesetzes alle zur Erreichung der Abwicklungsziele gemäß § 48 erforderlichen Maßnahmen anordnen, insbesondere kann sie:
@@ -928,8 +929,8 @@ Sofern es die Umstände notwendig machen, kann die FMA die Aufgaben, Befugnisse 
 - 2. bezüglich oder neben Anordnungen gemäß Z 1 Anordnungen nach Maßgabe der Befugnisse gemäß § 58 bis 69 treffen.
 (2) Die Abwicklungsbehörde hat jene Abwicklungsinstrumente und Abwicklungsbefugnisse anzuwenden, mit denen sich die Abwicklungsziele im Einzelfall am besten erreichen lassen.
 (3) Bei der Anwendung der Abwicklungsinstrumente hat die Abwicklungsbehörde die allgemeinen Grundsätze gemäß § 74 zu berücksichtigen. Die Anwendung erfolgt nach Maßgabe der Bestimmungen zum einzelnen Instrument.
-(4) Liegen die Abwicklungsvoraussetzungen gemäß § 49 vor, hat die Abwicklungsbehörde jedenfalls das Instrument der Beteiligung von Inhabern relevanter Kapitalinstrumente gemäß § 70 anzuwenden. Ist die Beteiligung der Inhaber relevanter Kapitalinstrumente ausreichend, um die Abwicklungsziele zu erreichen, hat die Abwicklungsbehörde davon Abstand nehmen, weitere Abwicklungsinstrumente anzuwenden.
-(5) Wenn es für die effiziente Anwendung der Abwicklungsmaßnahmen oder des Instruments der Beteiligung von Inhabern relevanter Kapitalinstrumente förderlich ist, kann die Abwicklungsbehörde gemäß § 69 bei einem in Abwicklung befindlichen Institut oder Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 eine Umwandlung der Rechtsform anordnen.
+(4) Liegen die Abwicklungsvoraussetzungen gemäß § 49 vor, hat die Abwicklungsbehörde jedenfalls das Instrument der Beteiligung von Inhabern relevanter Kapitalinstrumente gemäß § 70 und berücksichtigungsfähigen Verbindlichkeiten anzuwenden. Ist die Beteiligung der Inhaber relevanter Kapitalinstrumente und berücksichtigungsfähigen Verbindlichkeiten ausreichend, um die Abwicklungsziele zu erreichen, hat die Abwicklungsbehörde davon Abstand nehmen, weitere Abwicklungsinstrumente anzuwenden.
+(5) Wenn es für die effiziente Anwendung der Abwicklungsmaßnahmen oder des Instruments der Beteiligung von Inhabern relevanter Kapitalinstrumente und berücksichtigungsfähigen Verbindlichkeiten förderlich ist, kann die Abwicklungsbehörde gemäß § 69 bei einem in Abwicklung befindlichen Institut oder Unternehmen gemäß § 1 Abs. 1 Z 2 bis 4 eine Umwandlung der Rechtsform anordnen.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR40195710","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
@@ -1823,7 +1824,7 @@ wobei die Stellungnahmen der in Z 1 bis 3 genannten Institutionen schriftlich de
 (5) Das FinStaG findet auf Maßnahmen gemäß Abs. 3 und 4 keine Anwendung. Jedoch haben Maßnahmen gemäß Abs. 3 und 4 im Gesamtbetrag gemäß § 2 Abs. 4 Finanzmarktstabilitätsgesetz, BGBl. I Nr. 136/2008, Deckung zu finden.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40234691","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
+<!-- {"label":"§ 100","id":"NOR40250085","since":"2023-02-01","amended_by":"BGBl. I Nr. 237/2022"} -->
 
 **7. Abschnitt**
 **Mindestbetrag an Eigenmitteln und berücksichtigungsfähigen Verbindlichkeiten**
@@ -1832,7 +1833,11 @@ wobei die Stellungnahmen der in Z 1 bis 3 genannten Institutionen schriftlich de
 (2) Die in Abs. 1 genannte Anforderung wird als Betrag der Eigenmittel und berücksichtigungsfähigen Verbindlichkeiten gemäß § 102 Abs. 4 bis 12 oder Abs. 15 bis 21 berechnet und ausgedrückt als prozentualer Anteil:
 - 1. des gemäß Art. 92 Abs. 3 der Verordnung (EU) Nr. 575/2013 berechneten Gesamtrisikobetrags des betreffenden in Abs. 1 genannten Unternehmens und
 - 2. der gemäß den Art. 429 und 429a der Verordnung (EU) Nr. 575/2013 berechneten Gesamtrisikopositionsmessgröße des betreffenden in Abs. 1 genannten Unternehmens.
-(3) Die von den Anforderungen des Abs. 1 ausgenommenen Institute sind nicht in die in § 104 Abs. 3 genannte Konsolidierung einzubeziehen.
+(3) Bezugnahmen auf Art. 92 der Verordnung (EU) Nr. 575/2013 in diesem Bundesgesetz in Bezug auf die Eigenmittelanforderungen auf Einzelbasis an CRRWertpapierfirmen, die keine Wertpapierfirmen im Sinne von Art. 1 Abs. 2 der Verordnung (EU) 2019/2033 sind, sind wie folgt zu verstehen:
+- 1. Bezugnahmen auf Art. 92 Abs. 1 Buchstabe c der Verordnung (EU) Nr. 575/2013 in Bezug auf die Anforderung an die Gesamtkapitalquote beziehen sich auf Art. 11 Abs. 1 der Verordnung (EU) 2019/2033.
+- 2. Bezugnahmen auf Art. 92 Abs. 3 der Verordnung (EU) Nr. 575/2013 in Bezug auf den Gesamtrisikobetrag beziehen sich auf die Anforderung gemäß Art. 11 Abs. 1 der Verordnung (EU) 2019/2033, multipliziert mit 12,5.
+(4) Bezugnahmen auf § 70b BWG in diesem Bundesgesetz in Bezug auf die zusätzlichen Eigenmittelanforderungen an CRRWertpapierfirmen, die keine Wertpapierfirmen im Sinne von Art. 1 Abs. 2 der Verordnung (EU) 2019/2033 sind, sind als Bezugnahmen auf § 29 WPFG zu verstehen.
+(5) Die von den Anforderungen des Abs. 1 ausgenommenen Institute sind nicht in die in § 104 Abs. 3 genannte Konsolidierung einzubeziehen.
 
 ## § 101
 <!-- {"label":"§ 101","id":"NOR40239165","since":"2021-12-11","amended_by":"BGBl. I Nr. 199/2021"} -->
@@ -2409,7 +2414,7 @@ Eine Offenlegung gemäß diesem Absatz darf nur dann erfolgen, wenn zuvor eine B
 (3) Soweit die Voraussetzungen gemäß Abs. 1 Z 1 und 2 sowie gemäß Kapitel V der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1 erfüllt sind, umfasst die Befugnis zum Informationsaustausch auch die Verarbeitung und Übermittlung von personenbezogenen Daten an Drittlandsbehörden.
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR40177879","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
+<!-- {"label":"§ 123","id":"NOR40250086","since":"2023-02-01","amended_by":"BGBl. I Nr. 237/2022"} -->
 
 **5. Teil**
 **Abwicklungsfinanzierungsmechanismus und Einheitlicher Abwicklungsfonds**
@@ -2424,7 +2429,7 @@ Eine Offenlegung gemäß diesem Absatz darf nur dann erfolgen, wenn zuvor eine B
 (5) Sämtliche Beiträge sind von der Abwicklungsbehörde per Bescheid vorzuschreiben. Vorschreibungen von Beiträgen und Sonderbeiträgen durch die Abwicklungsbehörde sind mit Fälligkeit vollstreckbar, auch wenn sie dem Grunde und der Höhe nach bestritten werden.
 (6) Die Abwicklungsbehörde hat sämtliche Beiträge zum Abwicklungsfinanzierungsmechanismus über die Österreichische Bundesfinanzierungsagentur (ÖBFA) zu veranlagen. Zu diesem Zweck hat die Abwicklungsbehörde ein Konto bei der OeNB einzurichten. Die ÖBFA hat nach Aufforderung des Bundesministers für Finanzen gemäß § 2 Abs. 1 Z 10 des Bundesgesetzes über die Verwaltung und Koordination der Finanz- und sonstigen Bundesschulden – Bundesfinanzierungsgesetz, BGBl. I Nr. 763/1992, die Veranlagungen sämtlicher Beiträge für den Abwicklungsfinanzierungsmechanismus durchzuführen.
 (7) Die Abwicklungsbehörde hat dem Bundesminister für Finanzen jährlich oder auf dessen Ersuchen Informationen über die eingehobenen Beiträge und den Stand der Mittelausstattung des Abwicklungsfinanzierungsmechanismus zu übermitteln.
-(8) Die FMA ist berechtigt, auf Ersuchen der Abwicklungsbehörde durch Verordnung gemäß § 74 Abs. 6 BWG den Bestimmten Wertpapierfirmen und EU-Zweigstellen die für die Bemessung der Beiträge erforderliche aussagekräftige Ausweisung der Berechnungsgrundlage vorzuschreiben.
+(Anm.: Abs. 8 aufgehoben durch Art. 8 Z 8, BGBl. I Nr. 237/2022)
 
 ## § 123a
 <!-- {"label":"§ 123a","id":"NOR40177898","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
@@ -2493,24 +2498,24 @@ und diesem einen begründeten Vorschlag zur weiteren Vorgehensweise zu unterbrei
 (3) Die Mittel aus dem Abwicklungsfinanzierungsmechanismus sind nicht direkt zu verwenden, um die Verluste einer Bestimmten Wertpapierfirma oder einer EU-Zweigstelle auszugleichen oder um eine Bestimmte Wertpapierfirma oder EU-Zweigstelle zu rekapitalisieren. Führt die Verwendung der Mittel aus dem Abwicklungsfinanzierungsmechanismus für die in Abs. 1 genannten Maßnahmen indirekt dazu, dass Teile der Verluste einer Bestimmten Wertpapierfirma oder EU-Zweigstelle auf den Abwicklungsfinanzierungsmechanismus abgewälzt werden, so gelten die Grundsätze für die Inanspruchnahme des Abwicklungsfinanzierungsmechanismus gemäß § 87.
 
 ## § 125
-<!-- {"label":"§ 125","id":"NOR40177881","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
+<!-- {"label":"§ 125","id":"NOR40250087","since":"2023-02-01","amended_by":"BGBl. I Nr. 237/2022"} -->
 
 **Zielausstattung des Abwicklungsfinanzierungsmechanismus**
-§ 125. (1) Bestimmte Wertpapierfirmen und EU-Zweigstellen haben Beiträge und außerordentliche Beiträge zu leisten. Bis zum 31. Dezember 2024 haben die im Rahmen des Abwicklungsfinanzierungsmechanismus verfügbaren Mittel unter Berücksichtigung der Beiträge, die an den Einheitlichen Abwicklungsfonds gemäß § 123a übertragen werden, 1 vH der gesicherten Einlagen aller in Österreich zugelassenen Institute zu betragen.
-(2) In der Aufbauphase gemäß Abs. 1 hat die Abwicklungsbehörde die gemäß § 126 eingehobenen Beiträge zeitlich so gleichmäßig wie möglich, aber unter entsprechender Berücksichtigung der Konjunkturphase und etwaiger Auswirkungen prozyklischer Beiträge auf die Finanzlage der beitragenden Institute zu staffeln, bis die Zielausstattung erreicht ist.
-(3) Hat der Abwicklungsfinanzierungsmechanismus insgesamt Auszahlungen von mehr als 0,5 vH der Summe der gesicherten Einlagen aller in Österreich EU-Zweigstellen und in Österreich zugelassenen Bestimmten Wertpapierfirmen vorgenommen, so kann die Aufbauphase um höchstens vier Jahre verlängert werden.
-(4) Liegt nach der in Abs. 1 genannten Aufbauphase der Betrag der verfügbaren Mittel unter der Zielausstattung, so hat die Abwicklungsbehörde im Einklang mit § 126 erneut reguläre Beiträge einzuheben, bis die Zielausstattung erreicht ist. Nachdem die Zielausstattung das erste Mal erreicht wurde und daraufhin die verfügbaren Finanzmittel auf weniger als zwei Drittel der Zielausstattung reduziert wurden, sind diese Beiträge in einer Höhe festzulegen, die es ermöglicht, die Zielausstattung binnen sechs Jahren zu erreichen.
+§ 125. (1) Die Zielausstattung des Abwicklungsfinanzierungsmechanismus setzt sich aus den von der Abwicklungsbehörde Bestimmten Wertpapierfirmen und EUZweigstellen unter Berücksichtigung ihrer jeweiligen Größe und ihres jeweiligen Risikoprofils vorgeschriebenen Beiträgen zusammen und beträgt zumindest 1 vH der gesicherten Einlagen dieser Unternehmen, wobei eine angemessene Mittelausstattung gemäß § 123 Abs. 1 sicherzustellen ist. Bei der Festlegung der angemessenen Mittelausstattung hat die Abwicklungsbehörde die Größenverhältnisse aller in Österreich niedergelassenen Bestimmten Wertpapierfirmen und in Österreich niedergelassenen oder tätigen EUZweigstellen zu berücksichtigen sowie der Wahrscheinlichkeit Rechnung zu tragen, dass eine dieser Bestimmten Wertpapierfirmen oder EUZweigstellen tatsächlich abgewickelt werden muss und der Abwicklungsfinanzierungsmechanismus zum Einsatz kommt.
+(2) In der Aufbauphase gemäß § 126 Abs. 1 hat die Abwicklungsbehörde die gemäß § 126 eingehobenen Beiträge zeitlich so gleichmäßig wie möglich, aber unter entsprechender Berücksichtigung der Konjunkturphase und etwaiger Auswirkungen prozyklischer Beiträge auf die Finanzlage der beitragenden Institute zu staffeln, bis die Zielausstattung erreicht ist.
+(3) Hat der Abwicklungsfinanzierungsmechanismus insgesamt Auszahlungen von mehr als 0,5 vH der Zielausstattung des Abwicklungsfinanzierungsmechanismus aller in Abs. 1 genannten Bestimmten Wertpapierfirmen und EUZweigstellen vorgenommen, so kann die Aufbauphase bzw. Wiederauffüllung um höchstens vier Jahre verlängert werden.
+(4) Liegt nach der in § 126 Abs. 1 genannten Aufbauphase der Betrag der verfügbaren Mittel unter der Zielausstattung, so hat die Abwicklungsbehörde im Einklang mit § 126 erneut reguläre Beiträge einzuheben, bis die Zielausstattung erreicht ist. Nachdem die Zielausstattung das erste Mal erreicht wurde und daraufhin die verfügbaren Finanzmittel auf weniger als zwei Drittel der Zielausstattung reduziert wurden, sind diese Beiträge in einer Höhe festzulegen, die es ermöglicht, die Zielausstattung binnen sechs Jahren zu erreichen.
 (5) Der reguläre Beitrag ist unter Berücksichtigung der Konjunkturphase und der Auswirkungen festzulegen, die prozyklische Beiträge im Zusammenhang mit der Festlegung von Jahresbeiträgen im Rahmen des Abs. 4 haben könnten.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40177882","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
+<!-- {"label":"§ 126","id":"NOR40250088","since":"2023-02-01","amended_by":"BGBl. I Nr. 237/2022"} -->
 
 **Beiträge zum Abwicklungsfinanzierungsmechanismus**
-§ 126. (1) Sofern dies erforderlich ist, um die in § 125 genannte Zielausstattung zu erreichen, hat die Abwicklungsbehörde zugelassenen Bestimmten Wertpapierfirmen und EU-Zweigstellen Beiträge vorzuschreiben und diese zu erheben.
-(2) Die Abwicklungsbehörde hat die Beiträge von den einzelnen Bestimmten Wertpapierfirmen und EU-Zweigstellen anteilig zur Höhe ihrer Verbindlichkeiten (ohne Eigenmittel) minus gesicherte Einlagen im Verhältnis zu den aggregierten Verbindlichkeiten (ohne Eigenmittel) minus gesicherte Einlagen aller in Österreich zugelassenen Institute einzuheben. Diese Beiträge sind entsprechend dem Risikoprofil der Bestimmten Wertpapierfirmen und EU-Zweigstellen anzupassen, wobei die in Abs. 5 festgelegten Kriterien zugrunde zu legen sind.
+§ 126. (1) Bestehende Bestimmte Wertpapierfirmen und EUZweigstellen haben zur Erreichung der Zielausstattung des Abwicklungsfinanzierungsmechanismus bis zum 31. Dezember 2024 Beiträge und außerordentliche Beiträge zu leisten. Sofern keine Bestehenden Bestimmten Wertpapierfirmen und EUZweigstellen in Österreich zugelassen sind, beginnt die Aufbauphase für den Abwicklungsfinanzierungsmechanismus für Bestimmte Wertpapierfirmen, die ihren Sitz im Inland neu begründen, und EUZweigstellen, die ihren Sitz im Inland neu begründen oder eine Tätigkeit im Inland aufnehmen, mit der erstmaligen Konzessionierung einer Bestimmten Wertpapierfirma oder der Aufnahme der Geschäftstätigkeit oder Begründung eines Sitzes im Inland durch eine EUZweigstelle. Bestimmte Wertpapierfirmen und EUZweigstellen haben Beiträge und außerordentliche Beiträge zu leisten, wobei die Zielausstattung gemäß § 125 Abs. 1 innerhalb von 10 Jahren ab Beginn der Aufbauphase zu erreichen ist.
+(2) Die Abwicklungsbehörde hat den in Abs. 1 genannten Unternehmen Beiträge und gegebenenfalls außerordentliche Beiträge vorzuschreiben und zu erheben. Die Abwicklungsbehörde hat die Beiträge von den einzelnen Bestimmten Wertpapierfirmen und EUZweigstellen anteilig zur Höhe ihrer Verbindlichkeiten (ohne Eigenmittel) minus gesicherte Einlagen im Verhältnis zu den aggregierten Verbindlichkeiten (ohne Eigenmittel) minus gesicherte Einlagen aller in Österreich niedergelassenen Bestimmten Wertpapierfirmen und niedergelassenen oder tätigen EUZweigstellen einzuheben. Diese Beiträge sind entsprechend der Größe und dem Risikoprofil dieser Unternehmen anzupassen, wobei die in Abs. 5 festgelegten Kriterien zugrunde zu legen sind.
 (3) Die verfügbaren Finanzmittel, die mit Blick auf die Erreichung der Zielausstattung gemäß § 125 zu berücksichtigen sind, können mit Genehmigung der Abwicklungsbehörde unwiderrufliche Zahlungsverpflichtungen umfassen, die in vollem Umfang durch Sicherheiten mit niedrigem Risiko abgesichert sind, welche nicht durch Rechte Dritter belastet, frei verfügbar und ausschließlich der Verwendung durch die Abwicklungsbehörde für die in § 124 Abs. 1 genannten Maßnahmen vorbehalten sind. Der Anteil unwiderruflicher Zahlungsverpflichtungen darf 30 vH des Gesamtbetrags der eingehobenen Beiträge nicht übersteigen.
 (4) Die von in Abwicklung befindlichen Bestimmten Wertpapierfirmen oder von EU-Zweigstellen oder dem Brückeninstitut erhaltenen Beträge, Zinsen und sonstigen Erträge aus Anlagen und etwaigen weiteren Einnahmen können dem Abwicklungsfinanzierungsmechanismus zugeführt werden.
-(5) Die Bemessung der Beiträge hat nach folgenden Kriterien zu erfolgen:
+(5) Die Bemessung der Beiträge und außerordentlichen Beiträge hat entsprechend der Größe und dem Risikoprofil der in Abs. 1 genannten Unternehmen unter Berücksichtigung folgender Kriterien zu erfolgen, wobei die im 2. Abschnitt der Delegierten Verordnung (EU) 2015/63 festgelegte Methodik und gegebenenfalls die in der FMAVerordnung gemäß § 126 Abs. 6 vorgesehenen methodischen Vorgaben anzuwenden sind:
 - 1. Risikoexponiertheit des Instituts, einschließlich Umfang seiner Handelstätigkeiten, seiner außerbilanziellen Positionen und seines Fremdfinanzierungsanteils;
 - 2. Stabilität und Diversifizierung der Finanzierungsquellen des Unternehmens sowie unbelastete hochliquide Vermögensgegenstände;
 - 3. Finanzlage des Instituts;
@@ -2519,13 +2524,13 @@ und diesem einen begründeten Vorschlag zur weiteren Vorgehensweise zu unterbrei
 - 6. Komplexität der Struktur des Instituts und seine Abwicklungsfähigkeit;
 - 7. Bedeutung des Instituts für die Stabilität des Finanzsystems oder der Wirtschaft eines oder mehrerer Mitgliedstaaten oder der Union;
 - 8. die Tatsache, dass das Institut Teil eines institutsbezogenen Sicherungssystems ist.
-(6) Die FMA kann auf Ersuchen der Abwicklungsbehörde unter Anwendung der Delegierten Verordnung (EU) 2015/63, ABl. Nr. L 11 vom 17.01.2015 S. 44, durch Verordnung bestimmen, welche Parameter im Rahmen der Kriterien gemäß Abs. 5 für die Bemessung der Beiträge im Jahr 2015 zu berücksichtigen sind.
+(6) Die FMA kann auf Ersuchen der Abwicklungsbehörde unter Anwendung der in der Delegierten Verordnung (EU) 2015/63 festgelegten Methodik durch Verordnung bestimmen, welche Parameter im Rahmen der Kriterien gemäß Abs. 5 für die Bemessung der Beiträge bei den in Abs. 1 genannten Unternehmen zu berücksichtigen sind und für welche Bestimmten Wertpapierfirmen und EUZweigstellen Pauschalbeiträge im Sinne der Delegierten Verordnung (EU) 2015/63 vorzuschreiben und zu erheben sind. Ist es zur größen- und risikoadäquaten Einstufung und Beitragsberechnung von beitragspflichtigen Unternehmen erforderlich, kann die FMA dabei auch Abweichungen von der Berechnungsmethodik der Delegierten Verordnung (EU) 2015/63 vornehmen und eine adäquate Methodik zur Beitragsberechnung unter Berücksichtigung der Kriterien gemäß Abs. 5 festlegen. Für Unternehmen, die voraussichtlich nicht abgewickelt werden, ist ein jährlicher Pauschalbeitrag zwischen 1 000 und höchstens 50 000 Euro vorzuschreiben. Die FMA ist außerdem berechtigt, auf Ersuchen der Abwicklungsbehörde durch Verordnung den Bestimmten Wertpapierfirmen und EUZweigstellen die für die Bemessung der Beiträge erforderliche aussagekräftige Ausweisung der Berechnungsgrundlage vorzuschreiben. Darüber hinaus kann die FMA auf Ersuchen der Abwicklungsbehörde durch Verordnung die Methodik der Zusammensetzung der angemessenen Mittelausstattung gemäß § 125 Abs. 1 konkretisieren.
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR40177883","since":"2015-12-29","amended_by":"BGBl. I Nr. 159/2015"} -->
+<!-- {"label":"§ 127","id":"NOR40250089","since":"2023-02-01","amended_by":"BGBl. I Nr. 237/2022"} -->
 
 **Außerordentliche nachträglich eingehobene Beiträge**
-§ 127. (1) Reichen die verfügbaren Finanzmittel nicht aus, um Verluste, Kosten und sonstige Aufwendungen im Zusammenhang mit der Nutzung des Abwicklungsfinanzierungsmechanismus zu decken, so hat die Abwicklungsbehörde von EU-Zweigstellen und den in Österreich zugelassenen Bestimmten Wertpapierfirmen nachträglich außerordentliche Beiträge einzuheben, um die zusätzlichen Aufwendungen zu decken. Die Berechnung der Höhe der auf die einzelnen Bestimmten Wertpapierfirmen und EU-Zweigstellen entfallenden außerordentlichen nachträglich eingehobenen Beiträge hat gemäß den in § 126 Abs. 2 festgelegten Regeln zu erfolgen. Die außerordentlichen nachträglich eingehobenen Beiträge dürfen den dreifachen Jahresbetrag der gemäß § 126 festgelegten Beiträge nicht überschreiten.
+§ 127. (1) Reichen die verfügbaren Finanzmittel nicht aus, um Verluste, Kosten und sonstige Aufwendungen im Zusammenhang mit der Nutzung des Abwicklungsfinanzierungsmechanismus zu decken, so hat die Abwicklungsbehörde von den in § 125 Abs. 1 genannten Unternehmen nachträglich außerordentliche Beiträge einzuheben, um die zusätzlichen Aufwendungen zu decken. Die Berechnung der Höhe der auf die einzelnen Bestimmten Wertpapierfirmen und EU-Zweigstellen entfallenden außerordentlichen nachträglich eingehobenen Beiträge hat gemäß den in § 126 Abs. 2 festgelegten Regeln zu erfolgen. Die außerordentlichen nachträglich eingehobenen Beiträge dürfen den dreifachen Jahresbetrag der gemäß § 126 festgelegten Beiträge nicht überschreiten.
 (2) Für die gemäß diesem Paragraphen eingehobenen Beiträge gilt § 126 Absätze 4 und 5.
 (3) Die Abwicklungsbehörde kann die Pflicht einer Bestimmten Wertpapierfirma oder EU-Zweigstelle zur Zahlung außerordentlicher nachträglich eingehobener Beiträge an den Abwicklungsfinanzierungsmechanismus ganz oder teilweise aufschieben, wenn durch die Entrichtung dieser Beiträge die Liquidität oder die Solvenz der Bestimmten Wertpapierfirma oder EU-Zweigstelle gefährdet würde. Ein solcher Aufschub ist für höchstens sechs Monate zu gewähren, kann jedoch auf Antrag der Bestimmten Wertpapierfirma oder EU-Zweigstelle verlängert werden. Der gemäß diesem Absatz aufgeschobene Beitrag ist zu entrichten, sobald die Liquidität oder die Solvenz der Bestimmten Wertpapierfirma oder EU-Zweigstelle durch die Entrichtung des Betrags nicht länger gefährdet wird.
 
@@ -2982,15 +2987,20 @@ Die Bestimmungen des VStG bleiben durch diesen Absatz unberührt.
 (2) Abweichend von Abs. 1 fließen Beträge aus Geldbußen und Zwangsgeldern, die aufgrund eines Beschlusses des Ausschusses gemäß den Art. 38 und 39 der Verordnung (EU) Nr. 806/2014 verhängt werden, dem Einheitlichen Abwicklungsfonds zu.
 
 ## § 160
-<!-- {"label":"§ 160","id":"NOR40167108","since":"2015-01-01"} -->
+<!-- {"label":"§ 160","id":"NOR40250090","since":"2023-02-01","amended_by":"BGBl. I Nr. 237/2022"} -->
 
 **9. Teil**
 **Kosten, Übergangs- und Schlussbestimmungen**
 **Kostenbestimmung**
-§ 160. (1) Die Kosten der FMA für ihre Tätigkeit nach diesem Bundesgesetz sind Kosten des Rechnungskreises 1 (Kosten der Bankenaufsicht) gemäß § 19 Abs. 1 Z 1 FMABG. Für die Zuordnung der Kosten ist § 69a BWG sinngemäß und mit der Maßgabe anzuwenden, dass
-- 1. Institute und
-- 2. Finanzholdinggesellschaften und gemischte Finanzholdinggesellschaften, sofern sie Teil einer Kreditinstitutsgruppe gemäß § 30 BWG sind,
+§ 160. (1) Die Kosten der FMA für ihre Tätigkeit nach diesem Bundesgesetz einschließlich ihrer Tätigkeit als Abwicklungsbehörde hinsichtlich der in Z 1 bis 3 genannten Unternehmen sind Kosten des Rechnungskreises 1 (Kosten der Bankenaufsicht) gemäß § 19 Abs. 1 Z 1 FMABG. Für die Zuordnung der Kosten ist § 69a BWG sinngemäß und mit der Maßgabe anzuwenden, dass
+- 1. Institute,
+- 2. Finanzholdinggesellschaften und gemischte Finanzholdinggesellschaften, sofern sie Teil einer Kreditinstitutsgruppe gemäß § 30 BWG sind, und
+- 3. EUZweigstellen mit Sitz oder Tätigkeit im Inland, die im Inland Bankdienstleistungen oder bankbezogene Nebendienstleistungen erbringen,
 kostenpflichtig sind. Die FMA hat zu diesem Zweck im Rechnungskreis Bankenaufsicht einen Subrechnungskreis für diese Kostenpflichtigen zu bilden.
+(1a) Die Kosten der FMA für ihre Tätigkeit nach diesem Bundesgesetz einschließlich ihrer Tätigkeit als Abwicklungsbehörde hinsichtlich der in Z 1 und 2 genannten Unternehmen sind Kosten des Rechnungskreises 3 (Kosten der Wertpapieraufsicht) gemäß § 19 Abs. 1 Z 3 FMABG. Für die Zuordnung der Kosten ist § 89 WAG 2018 sinngemäß und mit der Maßgabe anzuwenden, dass
+- 1. CRRWertpapierfirmen und
+- 2. EUZweigstellen mit Sitz oder Tätigkeit im Inland, die im Inland Wertpapierdienstleistungen oder wertpapierbezogene Nebendienstleistungen erbringen,
+kostenpflichtig sind. Die FMA hat zu diesem Zweck im Rechnungskreis Wertpapieraufsicht einen Subrechnungskreis für diese Kostenpflichtigen zu bilden.
 (2) Die Vorschreibungen der Vorauszahlungen für das Geschäftsjahr 2015 für die Kostenpflichtigen dieses Bundesgesetzes haben bis zum 15. Juni 2015 durch die FMA zu erfolgen. Aufgrund dieser Vorschreibungen haben die Kostenpflichtigen den vorgeschriebenen Betrag abweichend von § 19 Abs. 5 FMABG in zwei gleichen Teilen jeweils bis spätestens 15. Juli und 15. Oktober 2015 zu leisten.
 
 ## § 161
@@ -3068,17 +3078,22 @@ Das Vorliegen der Voraussetzung gemäß Z 1 bis 3 ist durch den Bankprüfer zu b
 § 163. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 164
-<!-- {"label":"§ 164","id":"NOR40243235","since":"2022-08-12","amended_by":"BGBl. I Nr. 57/2022"} -->
+<!-- {"label":"§ 164","id":"NOR40250091","since":"2023-02-01","amended_by":"BGBl. I Nr. 237/2022"} -->
 
 **Verweise**
 § 164. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
-(2) Soweit in diesem Bundesgesetz auf die Richtlinie 2014/59/EU oder auf die Verordnung (EU) Nr. 806/2014 verwiesen wird, so ist, sofern nichts anderes angeordnet ist, die folgende Fassung anzuwenden:
-- 1. Richtlinie 2014/59/EU zur Festlegung eines Rahmens für die Sanierung und Abwicklung von Kreditinstituten und Wertpapierfirmen und zur Änderung der Richtlinie 82/891/EWG, der Richtlinien 2001/24/EG, 2002/47/EG, 2004/25/EG, 2005/56/EG, 2007/36/EG, 2011/35/EU, 2012/30/EU und 2013/36/EU sowie der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 190, zuletzt geändert durch die Richtlinie (EU) 2019/879, ABl. Nr. L 150 vom 07.06.2019 S. 296;
-- 2. Verordnung (EU) Nr. 806/2014 zur Festlegung einheitlicher Vorschriften und eines einheitlichen Verfahrens für die Abwicklung von Kreditinstituten und bestimmten Wertpapierfirmen im Rahmen eines einheitlichen Abwicklungsmechanismus und eines einheitlichen Abwicklungsfonds sowie zur Änderung der Verordnung (EU) Nr. 1093/2010, ABl. Nr. L 225 vom 30.07.2014 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 877/2019, ABl. Nr. L 150 vom 07.06.2019 S. 226;
-(3) Soweit in diesem Bundesgesetz auf die Richtlinie 2013/36/EU oder auf die Verordnung (EU) Nr. 575/2013 verwiesen wird, so ist, sofern nichts anderes angeordnet ist, die folgende Fassung anzuwenden:
-- 1. Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und Wertpapierfirmen, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.06.2013 S. 338, in der Fassung der Berichtigung ABl. Nr. L 208 vom 02.08.2013 S. 73, zuletzt geändert durch die Richtlinie (EU) 2019/878, ABl. Nr. L 150 vom 07.06.2019 S. 253;
-- 2. Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und Wertpapierfirmen und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, in der Fassung der Berichtigung, ABl. Nr. L 321 vom 30.11.2013 S. 6, zuletzt geändert durch die Verordnung (EU) 2019/876, ABl. Nr. L 150 vom 07.06.2019 S. 1.132.
-(4) Soweit in diesem Bundesgesetz auf die Verordnung (EU) 2021/23 verwiesen wird, so ist, sofern nichts anderes angeordnet ist, die Verordnung (EU) 2021/23 über einen Rahmen für die Sanierung und Abwicklung zentraler Gegenparteien und zur Änderung der Verordnungen (EU) Nr. 1095/2010, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 806/2014 und (EU) 2015/2365 sowie der Richtlinien 2002/47/EG, 2004/25/EG, 2007/36/EG, 2014/59/EU und (EU) 2017/1132, ABl. Nr. L 22 vom 22.01.2021 S. 1, anzuwenden.
+(2) Soweit in diesem Bundesgesetz auf Rechtsakte der Europäischen Union verwiesen wird, sind diese, sofern nichts Anderes angeordnet ist, jeweils in der folgenden Fassung anzuwenden:
+- 1. Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.06.2013 S. 338, in der Fassung der Richtlinie (EU) 2021/338, ABl. Nr. L 68 vom 26.02.2021 S. 14 und der Berichtigung ABl. Nr. L 214 vom 17.06.2021 S. 74.
+- 2. Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, in der Fassung der Durchführungsverordnung (EU) 2021/1043, ABl. Nr. L 225 vom 25.06.2021 S. 52 und der Berichtigung ABl. Nr. L 398 vom 11.11.2021 S. 32.
+- 3. Verordnung (EU) Nr. 1024/2013 zur Übertragung besonderer Aufgaben im Zusammenhang mit der Aufsicht über Kreditinstitute auf die Europäische Zentralbank, ABl. Nr. L 287 vom 29.10.2013 S. 63, in der Fassung der Berichtigung ABl. L 218 vom 19.08.2015, 82.
+- 4. Richtlinie 2014/59/EU zur Festlegung eines Rahmens für die Sanierung und Abwicklung von Kreditinstituten und Wertpapierfirmen und zur Änderung der Richtlinie 82/891/EWG, der Richtlinien 2001/24/EG, 2002/47/EG, 2004/25/EG, 2005/56/EG, 2007/36/EG, 2011/35/EU, 2012/30/EU und 2013/36/EU sowie der Verordnungen (EU) Nr. 1093/2010 und (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 190, in der Fassung der Verordnung (EU) 2021/23, ABl. Nr. L 22 vom 22.01.2021 S. 1.
+- 5. Verordnung (EU) Nr. 806/2014 zur Festlegung einheitlicher Vorschriften und eines einheitlichen Verfahrens für die Abwicklung von Kreditinstituten und bestimmten Wertpapierfirmen im Rahmen eines einheitlichen Abwicklungsmechanismus und eines einheitlichen Abwicklungsfonds sowie zur Änderung der Verordnung (EU) Nr. 1093/2010, ABl. Nr. L 225 vom 30.07.2014 S. 1, in der Fassung der Verordnung (EU) Nr. 2021/23, ABl. Nr. L 22 vom 22.02.2021 S. 1.
+- 6. Delegierte Verordnung (EU) 2015/63 zur Ergänzung der Richtlinie 2014/59/EU im Hinblick auf im Voraus erhobene Beiträge zu Abwicklungsfinanzierungsmechanismen, ABl. Nr. L 11 vom 17.1.2015 S. 44, in der Fassung der Berichtigung ABl. Nr. L 156 vom 20.06.2017 S. 38.
+- 7. Richtlinie (EU) 2019/879 zur Änderung der Richtlinie 2014/59/EU in Bezug auf die Verlustabsorptions- und Rekapitalisierungskapazität von Kreditinstituten und Wertpapierfirmen und der Richtlinie 98/26/EG, ABl. Nr. L 150 vom 07.06.2019 S. 296, in der Fassung der Berichtigung ABl. Nr. L 283 vom 31.08.2020 S. 2.
+- 8. Verordnung (EU) 2019/2033 über Aufsichtsanforderungen an Wertpapierfirmen und zur Änderung der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 575/2013, (EU) Nr. 600/2014 und (EU) Nr. 806/2014, ABl. Nr. L 314 vom 05.12.2019 S. 1, in der Fassung der Berichtigung ABl. Nr. L 261 vom 22.07.2021 S. 60.
+- 9. Richtlinie (EU) 2019/2034 über die Beaufsichtigung von Wertpapierfirmen und zur Änderung der Richtlinien 2002/87/EG, 2009/65/EG, 2011/61/EG, 2013/36/EU, 2014/59/EU und 2014/65/EU, ABl. Nr. L 314 vom 05.12.2019 S. 64, in der Fassung der Berichtigung ABl. Nr. L 214 vom 17.06.2021, S. 74.
+- 10. Verordnung (EU) 2021/23 über einen Rahmen für die Sanierung und Abwicklung zentraler Gegenparteien und zur Änderung der Verordnungen (EU) Nr. 1095/2010, (EU) Nr. 648/2012, (EU) Nr. 600/2014, (EU) Nr. 806/2014 und (EU) 2015/2365 sowie der Richtlinien 2002/47/EG, 2004/25/EG, 2007/36/EG, 2014/59/EU und (EU) 2017/1132, ABl. Nr. L 22 vom 22.01.2021 S. 1.
+(Anm.: Abs. 3 und 4 aufgehoben durch Art. 8 Z 17, BGBl. I Nr. 237/2022)
 
 ## § 165
 <!-- {"label":"§ 165","id":"NOR40234704","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
@@ -3094,9 +3109,9 @@ Das Vorliegen der Voraussetzung gemäß Z 1 bis 3 ist durch den Bankprüfer zu b
 § 166. Mit der Vollziehung dieses Bundesgesetzes ist bezüglich der Befreiung von Gebühren nach dem GGG 1984 der Bundesminister für Justiz, hinsichtlich § 32 Abs. 4, § 59, § 60, § 117, § 118 Abs. 5 und § 119 der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Justiz und hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 167
-<!-- {"label":"§ 167","id":"NOR40243236","since":"2022-04-15","amended_by":"BGBl. I Nr. 57/2022"} -->
+<!-- {"label":"§ 167","id":"NOR40250094","since":"2023-02-01","amended_by":"BGBl. I Nr. 237/2022"} -->
 
-**Inkrafttreten**
+**Inkrafttreten und Anwendung**
 § 167. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2015 in Kraft.
 (2) Das Inhaltsverzeichnis hinsichtlich des § 99, § 2 Z 109, § 74 Abs. 6 und 7, § 84 Abs. 8a, § 99 und § 126 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 127/2015 treten mit 1. Juli 2015 in Kraft.
 (3) § 123d Abs. 1 und 2 treten mit 31. Dezember 2015 in Kraft.
@@ -3107,12 +3122,15 @@ Das Vorliegen der Voraussetzung gemäß Z 1 bis 3 ist durch den Bankprüfer zu b
 (8) § 105c Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2021 tritt mit 1. Jänner 2024 in Kraft.
 (9) § 2 Z 95 in der Fassung des Bundesgesetzes BGBl. I Nr. 199/2021 tritt mit 8. Juli 2022 in Kraft.
 (10) § 1 Abs. 4, § 3 Abs. 3, § 65 Abs. 4 und § 164 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2022 treten mit 12. August 2022 in Kraft.
+(11) § 160 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 237/2022 ist erstmalig auf das FMAGeschäftsjahr 2023 anzuwenden. Vorauszahlungen sind erstmalig für das FMAGeschäftsjahr 2024 vorzuschreiben.
+(12) § 2 Z 3, 3b und 21, § 3 Abs. 5, § 4a Abs. 1 bis 4, § 50 Abs. 4 und 5, § 100 Abs. 3 bis 5, § 125 Abs. 1 bis 4, § 126 Abs. 1, 2, 5 und 6, § 127 Abs. 1, § 160 Abs. 1 und 1a, § 164 Abs. 2, § 167 und § 168 in der Fassung des Bundesgesetzes BGBl. I Nr. 237/2022 treten mit 1. Februar 2023 in Kraft. § 123 Abs. 8 und § 164 Abs. 3 und 4 treten mit Ablauf des 31. Januar 2023 außer Kraft.
 
 ## § 168
-<!-- {"label":"§ 168","id":"NOR40234717","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
+<!-- {"label":"§ 168","id":"NOR40250093","since":"2023-02-01","amended_by":"BGBl. I Nr. 237/2022"} -->
 
 **Umsetzungshinweis**
-§ 168. Mit dem Bundesgesetz BGBl. I Nr. 98/2021 wird die Richtlinie (EU) 2019/879 zur Änderung der Richtlinie 2014/59/EU in Bezug auf die Verlustabsorptions- und Rekapitalisierungskapazität von Kreditinstituten und Wertpapierfirmen und der Richtlinie 98/26/EG, ABl. Nr. L 150 vom 07.06.2019 S. 296, umgesetzt.
+§ 168. (1) Mit dem Bundesgesetz BGBl. I Nr. 98/2021 wird die Richtlinie (EU) 2019/879 zur Änderung der Richtlinie 2014/59/EU in Bezug auf die Verlustabsorptions- und Rekapitalisierungskapazität von Kreditinstituten und Wertpapierfirmen und der Richtlinie 98/26/EG, ABl. Nr. L 150 vom 07.06.2019 S. 296, umgesetzt.
+(2) Mit dem Bundesgesetz BGBl. I Nr. 237/2022 wird die Richtlinie (EU) 2019/2034 über die Beaufsichtigung von Wertpapierfirmen und zur Änderung der Richtlinien 2002/87/EG, 2009/65/EG, 2011/61/EG, 2013/36/EU, 2014/59/EU und 2014/65/EU, ABl. Nr. L 314 vom 05.12.2019 S. 64, in der Fassung der Berichtigung ABl. Nr. L 214 vom 17.06.2021 S. 74, umgesetzt.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40195726","since":"2017-07-27"} -->

@@ -21,7 +21,7 @@ language_status: "official"
 § 1. Dieses Bundesgesetz regelt die zusätzliche Beaufsichtigung der Kreditinstitute, Versicherungsunternehmen und Wertpapierfirmen eines Finanzkonglomerats. Die Beaufsichtigung nach den Branchenvorschriften bleibt durch die Bestimmungen dieses Bundesgesetzes unberührt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40171361","since":"2015-07-20","amended_by":"BGBl. I Nr. 68/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40249857","since":"2023-02-01","amended_by":"BGBl. I Nr. 237/2022"} -->
 
 **Begriffsbestimmungen**
 § 2. Für die Zwecke dieses Bundesgesetzes gelten folgende Begriffsbestimmungen:
@@ -33,7 +33,12 @@ language_status: "official"
 - 3a. „Verwalter alternativer Investmentfonds“ ist ein Verwalter alternativer Investmentfonds gemäß Art. 4 Abs. 1 lit. b, l und ab der Richtlinie 2011/61/EU oder ein Unternehmen, das seinen Sitz in einem Drittland hat und das gemäß der Richtlinie 2011/61/EU eine Zulassung benötigen würde, wenn sich sein Sitz in der Union befände.
 - 4. „Rückversicherungsunternehmen“ ist ein Rückversicherungsunternehmen im Sinne des Art. 13 Z 4, 5 oder 6 der Richtlinie 2009/138/EG oder eine Zweckgesellschaft gemäß Art. 13 Z 26 der Richtlinie 2009/138/EG.
 - 5. „Beaufsichtigte Unternehmen“ sind Kreditinstitute, Versicherungsunternehmen, Rückversicherungsunternehmen, Wertpapierfirmen und Verwalter alternativer Investmentfonds.
-- 6. „Branchenvorschriften“ sind die Rechtsvorschriften, mit welchen die Bankenaufsicht, die Versicherungsaufsicht und die Wertpapieraufsicht geregelt werden.
+- 6. „Branchenvorschriften“ sind die Rechtsakte der Europäischen Union im Bereich der Finanzaufsicht, insbesondere die
+  - a) Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, in der Fassung der Durchführungsverordnung (EU) 2021/1043, ABl. Nr. L 225 vom 25.06.2021 S. 52 und der Berichtigung, ABl. Nr. L 398 vom 11.11.2021 S. 32;
+  - b) Verordnung (EU) 2019/2033 über Aufsichtsanforderungen an Wertpapierfirmen und zur Änderung der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 575/2013, (EU) Nr. 600/2014 und (EU) Nr. 806/2014, ABl. Nr. L 314 vom 05.12.2019 S. 1, in der Fassung der Berichtigung ABl. Nr. L 261 vom 22.07.2021 S. 60;
+  - c) Richtlinie 2013/36/EU über den Zugang zur Tätigkeit von Kreditinstituten und die Beaufsichtigung von Kreditinstituten, zur Änderung der Richtlinie 2002/87/EG und zur Aufhebung der Richtlinien 2006/48/EG und 2006/49/EG, ABl. Nr. L 176 vom 27.06.2013 S. 338, in der Fassung der Richtlinie (EU) 2021/338, ABl. Nr. L 068 vom 26.02.2021 S. 14 und der Berichtigung ABl. Nr. L 214 vom 17.06.2021 S. 74;
+  - d) Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, in der Fassung der Richtlinie (EU) 2021/338, ABl. Nr. L 68 vom 26.02.2021 S. 14;
+  - e) Richtlinie (EU) 2019/2034 über die Beaufsichtigung von Wertpapierfirmen und zur Änderung der Richtlinien 2002/87/EG, 2009/65/EG, 2011/61/EU, 2013/36/EU, 2014/59/EU und 2014/65/EU, ABl. Nr. L 314 vom 05.12.2019 S. 64, in der Fassung der Berichtigung ABl. Nr. L 214 vom 17.06.2021 S. 74.
 - 7. „Finanzbranche“ ist eine Branche, die eine oder mehrere der nachstehenden Unternehmen umfasst:
   - a) Kreditinstitute, Finanzinstitute oder Anbieter von Nebendienstleistungen gemäß Art. 4 Abs. 1 Nummer 18 der Verordnung (EU) Nr. 575/2013, Wertpapierfirmen gemäß Art. 4 Abs. 1 Nummer 2 der Verordnung (EU) Nr. 575/2013 sowie Vermögensverwaltungsgesellschaften gemäß Art. 2 Abs. 1 lit. b der Richtlinie 2009/65/EG (Banken- und Wertpapierdienstleistungsbranche),
   - b) Versicherungsunternehmen, Rückversicherungsunternehmen oder Versicherungs-Holdinggesellschaften im Sinne des Art. 13 Z 1, 2, 4 oder 5 oder von Art. 212 Abs. 1 lit. f der Richtlinie 2009/138/EG (Versicherungsbranche).
@@ -322,10 +327,10 @@ Anm. 1: Art. 19 Z 1 der Novelle BGBl. I Nr. 107/2017 lautet: „In § 16 Abs. 2 
 § 19. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 13 Abs. 3 zweiter bis fünfter Satz und Abs. 4 der Bundesminister für Justiz, hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen betraut.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40163768","since":"2014-08-02","amended_by":"BGBl. I Nr. 59/2014"} -->
+<!-- {"label":"§ 20","id":"NOR40249859","since":"2023-02-01","amended_by":"BGBl. I Nr. 237/2022"} -->
 
 § 20. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nicht anderes bestimmt ist, in ihrer jeweils geltenden Fassung anzuwenden.
-(2) Soweit in diesem Bundesgesetz auf die Richtlinie 2002/87/EG verwiesen wird, so ist, sofern nicht Anderes angeordnet ist, die Richtlinie 2002/87/EG über die zusätzliche Beaufsichtigung der Kreditinstitute, Versicherungsunternehmen und Wertpapierfirmen eines Finanzkonglomerats und zur Änderung der Richtlinien 73/239/EWG, 79/267/EWG, 92/49/EWG, 92/96/EWG, 93/6/EWG und 93/22/EWG des Rates und der Richtlinien 98/78/EG und 2000/12/EG, ABl. Nr. L 35 vom 11.02.2003 S. 1, zuletzt geändert durch die Richtlinie 2013/36/EU, ABl. Nr. L 176 vom 27.06.2013 S. 338, anzuwenden.
+(2) Soweit in diesem Bundesgesetz auf die Richtlinie 2002/87/EG verwiesen wird, so ist, sofern nicht Anderes angeordnet ist, die Richtlinie 2002/87/EG über die zusätzliche Beaufsichtigung der Kreditinstitute, Versicherungsunternehmen und Wertpapierfirmen eines Finanzkonglomerats und zur Änderung der Richtlinien 73/239/EWG, 79/267/EWG, 92/49/EWG, 92/96/EWG, 93/6/EWG und 93/22/EWG und der Richtlinien 98/78/EG und 2000/12/EG, ABl. Nr. L 35 vom 11.02.2003 S. 1, in der Fassung der Richtlinie (EU) 2019/2034, ABl. Nr. L 314 vom 05.12.2019 S. 64, anzuwenden.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40195200","since":"2017-07-27"} -->
