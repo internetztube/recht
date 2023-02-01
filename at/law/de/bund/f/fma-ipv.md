@@ -13,7 +13,7 @@ language_status: "official"
 # FMA-Incoming-Plattformverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40246994","since":"2022-09-08","amended_by":"BGBl. II Nr. 334/2022"} -->
+<!-- {"label":"§ 1","id":"NOR40250697","since":"2023-02-01","amended_by":"BGBl. II Nr. 17/2023"} -->
 
 **Ausschließliche elektronische Einbringung**
 § 1. (1) Die Anzeigen, Übermittlungen, Unterrichtungen, das Zur-Kenntnis-Bringen und das Vorlegen gemäß folgender Bestimmungen haben in elektronischer Form im Wege der Incoming-Plattform der FMA zu erfolgen:
@@ -26,6 +26,7 @@ language_status: "official"
 - 6. § 6 Abs. 3, § 7, § 10 des E-Geldgesetzes 2010, BGBl. I Nr. 107/2010, in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2016 in Verbindung mit § 28 Abs. 1 ZaDiG 2018, § 15 des E-Geldgesetzes 2010 in Verbindung mit § 21 Abs. 3 und § 22 Abs. 1 ZaDiG 2018 und § 14 Abs. 7 des E-Geldgesetzes 2010;
 - 7. § 6a Abs. 1 und 2, § 7 Abs. 7, § 11f Abs. 3, § 11h Abs. 4, § 12 Abs. 5, § 12a Abs. 1 Z 6, § 21e Abs. 5, § 22a Abs. 4, § 26 Abs. 1, § 30a Abs. 1 und 1a, § 31 Abs. 2, § 33b Abs. 1 und 2 sowie § 36 Abs. 1 und 2 des Pensionskassengesetzes – PKG, BGBl. Nr. 281/1990, in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2018;
 - 8. § 7 des Wertpapieraufsichtsgesetzes 2018 – WAG 2018, BGBl. I Nr. 107/2017 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018,, in Verbindung mit § 73 Abs. 1 Z 1 bis 8 und 11 BWG, § 12 Abs. 8, § 14 Abs. 4 Z 1, § 18 Abs. 1, 3 bis 5, § 20 Abs. 1, 6 und 7, § 44, § 71 Abs. 2 und § 72 Abs. 2 WAG 2018;
+- 8a. § 47 Abs. 1 und 2 des Wertpapierfirmengesetzes – WPFG, BGBl. I Nr. 237/2022, in Verbindung mit der Wertpapierfirmen-Stammdatenmeldeverordnung – WPF-StDMV, BGBl. II Nr. 17/2023;
 - 9. § 1 Abs. 5 Z 4, 5 und 5a, § 8 Abs. 1, § 18 Abs. 1 Z 1, § 22 Abs. 1 bis 5 und 7, § 25 Abs. 1, § 29 Abs. 2, § 30 Abs. 2 und 6, § 32 Abs. 2, 3 und 6, § 38 Abs. 2, 6 und 7 und § 48 Abs. 6 Alternative Investment Fonds Manager-Gesetz – AIFMG, BGBl. I Nr. 135/2013, in der Fassung des Bundesgesetzes BGBl. I Nr. 67/2018;
 - 10. § 12 Abs. 1 und § 21 Abs. 1 des Sanierungs- und Abwicklungsgesetzes – BaSAG, BGBl. I Nr. 98/2014;, in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2021;
 - 11. § 11 Abs. 2, § 21 Abs. 1, § 23 Abs. 1 und 5, § 24 Abs. 1 bis 3, § 63 Abs. 5, § 65 Abs. 3, § 66 Abs. 3 Z 4, § 79 Abs. 3, § 85 Abs. 2, § 86 Abs. 1, 4 und 5, § 87 Abs. 4, § 92 Abs. 1, 2 und 5, § 100 Abs. 4, § 102 Abs. 1, § 109 Abs. 2 und 4, § 115 Abs. 2 und 4, § 116 Abs. 3, § 122 Abs. 1 und 3, § 123 Abs. 3 und 4, § 127 Abs. 1 bis 3, § 176 Abs. 1, § 185 Abs. 2, § 193 Abs. 3, § 194 Abs. 2 und 3, § 196 Abs. 3, § 202 Abs. 4, § 203 Abs. 2 und 3, § 220 Abs. 1, § 221 Abs. 1 und 3, § 224 Abs. 2, § 225 Abs. 1 in Verbindung mit § 122 Abs. 1 und 3, § 225 Abs. 2, § 248 Abs. 2 bis 6 und 8, § 250 Abs. 1 und 2, § 260 Abs. 1, § 265 Abs. 1, § 272 Abs. 2, § 273 Abs. 4, § 278 Abs. 1, § 279 Abs. 1, § 280 Abs. 1 und 3, § 300 Abs. 3, § 305 Abs. 1 Z 3 und Abs. 6, § 306 Abs. 1 und § 309 Abs. 1 des Versicherungsaufsichtsgesetzes 2016 – VAG 2016, BGBl. I Nr. 34/2015, in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2020;
