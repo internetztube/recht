@@ -1265,11 +1265,17 @@ An Orten, an denen die Jagd die Ordnung oder Sicherheit stören oder das Leben v
 Angrenzende Jagdgebiete oder Teile von angrenzenden Jagdgebieten, die ähnliche Lebensräume aufweisen und möglichst durch natürliche Grenzen von anderen Jagdgebieten abgeschlossen sind, sind in dem Umfang, als dies eine nachhaltige Jagdbewirtschaftung erfordert, zu einem Hegering zusammenzufassen. Die Bildung der Hegeringe hat nach Anhörung der betroffenen Hegeringleiterinnen und Hegeringleiter und des Bezirksjagdbeirates durch die örtlich zuständige Bezirksverwaltungsbehörde, wenn sich der Hegering aber über mehrere Verwaltungsbezirke erstrecken soll, durch die Landesregierung zu erfolgen.
 
 ## § 99
-<!-- {"label":"§ 99","id":"LBG40018987","since":"2017-05-01"} -->
+<!-- {"label":"§ 99","id":"LBG40023408","since":"2023-02-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
 **§ 99**
 **Hegeringleitung**
-Für jeden Hegering sind nach Maßgabe der Bestimmungen des § 129 eine Hegeringleiterin oder ein Hegeringleiter und bei Bedarf zwei Vertrauenspersonen zu bestellen.
+(1) Für jeden Hegering sind eine Hegeringleiterin oder ein Hegeringleiter und bei Bedarf zwei Vertrauenspersonen für die Dauer der Jagdperiode zu wählen.
+(2) Die Wahl erfolgt durch die Einzelpächterin oder den Einzelpächter oder die Jagdleiterin oder den Jagdleiter oder die Eigenjagdberechtigte oder den Eigenjagdberechtigten oder die Jagdverwalterin oder den Jagdverwalter jener Reviere, die zu einem Hegering zusammengefasst sind, in geheimer Wahl für die Dauer der Jagdperiode. Jedem Jagdrevier steht eine Stimme zu. Die Wahl ist durch die Bezirksverwaltungsbehörde in einer Sitzung mit den Wahlberechtigten zu organisieren. Wahlvorschläge sind spätestens bis vor Beginn der Wahlhandlung bei der Vertreterin oder dem Vertreter der Bezirksverwaltungsbehörde abzugeben und haben die Zustimmung der Person, die sich der Wahl stellt, zu enthalten. Als gewählt gilt jene Person, bei Anwesenheit von zwei Dritteln der Stimmberechtigten, die die absolute Mehrheit auf sich vereinigen kann. Bei Stimmengleichheit entscheidet das Los. Zu der Sitzung, in der Wahlen stattfinden, ist acht Tage vorher nachweislich schriftlich einzuladen. Zu Hegeringleiterinnen oder Hegeringleitern und Vertrauenspersonen dürfen nur Jagdausübungsberechtigte aus dem Hegering gewählt werden. Scheidet die Hegeringleiterin oder der Hegeringleiter oder die allenfalls gewählten Vertrauenspersonen aus, ist eine neuerliche Wahl durchzuführen. Die Funktionsperiode endet dann mit dem Ende der Jagdperiode.
+(3) Wird trotz zweier getrennt abgehaltener Wahlversuche keine Hegeringleiterin oder kein Hegeringleiter gewählt, ist von der Bezirksverwaltungsbehörde eine Person aus den in Abs. 2 genannten Personen mit den Aufgaben vorübergehend zu betrauen.
+(4) Die Hegeringleiterin oder der Hegeringleiter ist berechtigt, in die Abschusspläne und Abschusslisten jederzeit Einsicht zu nehmen und die im laufenden Jagdjahr erbeuteten Trophäen zu besichtigen.
+(5) Die Hegeringleiterin oder der Hegeringleiter hat die ihr oder ihm in diesem Gesetz übertragenen Aufgaben wahrzunehmen und die Interessen der Jagdreviere des Hegeringes zu vertreten.
+(6) Die Hegeringleiterin oder der Hegeringleiter hat zur Wahrnehmung ihrer oder seiner Obliegenheiten bei Bedarf, jedoch mindestens dreimal pro Kalenderjahr, alle Jagdleiterinnen und Jagdleiter und Jagdschutzorgane ihres oder seines Hegeringes zu einer Hegeringsitzung unter ihrem oder seinem Vorsitz schriftlich einzuladen.
+(7) Aus der Mitte der Hegeringleiterinnen und Hegeringleiter sind zwei Vertreterinnen oder Vertreter für den Bezirksjagdbeirat zu wählen. Diese Wahl ist durch die Bezirksverwaltungsbehörde zu organisieren. Abs. 2 ist sinngemäß anzuwenden.
 
 ## § 100
 <!-- {"label":"§ 100","id":"LBG40018988","since":"2017-05-01"} -->
@@ -1520,15 +1526,9 @@ Schäden, welche an Grund und Boden, an land- und forstwirtschaftlichen Kulturen
 (Anm.: § 128 entfallen mit LGBl. Nr. 8/2021)
 
 ## § 129
-<!-- {"label":"§ 129","id":"LBG40019017","since":"2017-05-01"} -->
+<!-- {"label":"§ 129","id":"LBG40023423","since":"2023-02-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
-**§ 129**
-**Hegeringleitung**
-(1) Für jeden Hegering ist durch die Einzelpächterin oder den Einzelpächter oder die Jagdleiterin oder den Jagdleiter oder die Eigenjagdberechtigte oder den Eigenjagdberechtigten oder die Jagdverwalterin oder den Jagdverwalter des Hegeringes eine Hegeringleitung in geheimer Wahl für die Dauer der Jagdperiode zu wählen. Die Wahl ist durch die Bezirksjägermeisterin oder den Bezirksjägermeister oder deren Stellvertretung zu organisieren. Zu Hegeringleiterinnen oder Hegeringleitern und Vertrauenspersonen dürfen nur solche Inhaberinnen und Inhaber von Jagdkarten gewählt werden, die die Voraussetzungen für ein Jagdschutzorgan erbringen und die mit den jagdlichen Verhältnissen in ihrem Hegering vertraut sind. Die Wahl der Hegeringleiterinnen und Hegeringleiter ist der zuständigen Bezirksverwaltungsbehörde mitzuteilen.
-(2) Die Hegeringleiterin oder der Hegeringleiter hat die zu ihrem oder seinem Hegering gehörenden Jagdausübungsberechtigten im Hinblick auf die im § 2 genannten Rechte zu beraten und aufzuklären, die Wildstandsverhältnisse und die Einhaltung der Abschusspläne zu beobachten, bei der Aufstellung der Abschusspläne (§ 82 Abs. 3) mitzuwirken und die Einhaltung der Bestimmungen über die Wildfütterung zu überwachen.
-(3) Die Hegeringleiterin oder der Hegeringleiter hat zur Wahrnehmung ihrer oder seiner Obliegenheiten bei Bedarf, jedoch mindestens dreimal pro Kalenderjahr, alle Jagdausübungsberechtigten und Jagdschutzorgane ihres oder seines Hegeringes zu einer Hegeringsitzung unter ihrem oder seinem Vorsitz schriftlich einzuladen.
-(4) Die Bezirksverwaltungsbehörde ist berechtigt, zur Hegeringsitzung Vertreterinnen oder Vertreter zu entsenden. Ebenso können die Mitglieder des Bezirksjagdbeirates der Hegeringsitzung mit beratender Stimme beiwohnen. Die Hegeringleiterin oder der Hegeringleiter hat zu diesem Zweck der Bezirksverwaltungsbehörde die Abhaltung der Hegeringsitzung gleichzeitig mit deren Einberufung mitzuteilen. Die Vertreterinnen und Vertreter der Bezirksverwaltungsbehörde und die Bezirksjägermeisterin oder der Bezirksjägermeister müssen bei der Hegeringsitzung jederzeit gehört werden.
-(5) Die Hegeringleiterinnen und die Hegeringleiter sind berechtigt, die dem Hegering angehörigen Jagdgebiete ohne Jagdwaffen zu kontrollieren. Weiters sind sie berechtigt, in die Abschusspläne und Abschusslisten jederzeit Einsicht zu nehmen und die im laufenden Jagdjahr erbeuteten Trophäen zu besichtigen. Über Wahrnehmungen haben sie der Bezirksjägermeisterin oder dem Bezirksjägermeister zu berichten.
+(Anm.: § 129 tritt mit LGBl. Nr. 8/2021 außer Kraft)
 
 ## § 130
 <!-- {"label":"§ 130","id":"LBG40023435","since":"2023-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
@@ -1815,7 +1815,7 @@ Die Ausübung des Eigenjagdrechtes und die Pachtung von Jagdeinschlüssen (§ 34
 Schadenersatzansprüche, die aus der Verletzung des Jagdrechtes abgeleitet werden, stehen bei unverpachteten Eigenjagden der oder dem Eigenjagdberechtigten, im Falle der Verpachtung der Eigenjagd aber der Pächterin oder dem Pächter zu. Bei Genossenschaftsjagden stehen derartige Schadenersatzansprüche der Pächterin oder dem Pächter, wenn aber die Genossenschaftsjagd durch eine Genossenschaftsjagdverwalterin oder einen Genossenschaftsjagdverwalter ausgeübt wird, der Jagdgenossenschaft zu. Solche Ersatzansprüche können nur im ordentlichen Rechtsweg geltend gemacht werden.
 
 ## § 166
-<!-- {"label":"§ 166","id":"LBG40023422","since":"2022-01-01","amended_by":"LGBl. Nr. 8/2021"} -->
+<!-- {"label":"§ 166","id":"LBG40023415","since":"2023-02-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
 **XV. Hauptstück**
 **Jagdabgabe**
@@ -1828,11 +1828,11 @@ Schadenersatzansprüche, die aus der Verletzung des Jagdrechtes abgeleitet werde
 (5) Auf das Verfahren zur Vorschreibung, Einhebung und Einbringung der Jagdabgabe sind die für Landesabgaben geltenden Bestimmungen der Bundesabgabenordnung - BAO, BGBl. Nr. 194/1961, in der Fassung des Gesetzes BGBl. I Nr. 77/2016, anzuwenden.
 
 ## § 167
-<!-- {"label":"§ 167","id":"LBG40019055","since":"2017-05-01"} -->
+<!-- {"label":"§ 167","id":"LBG40023416","since":"2023-02-01","amended_by":"LGBl. Nr. 8/2021"} -->
 
 **§ 167**
 **Jagdwert**
-(1) Bei verpachteten Jagden entspricht der Jagdwert dem Jahrespachtbetrag einschließlich des Wertes allenfalls ausbedungener Nebenleistungen. Wurde bei der Verpachtung einer Eigenjagd eine Wildschadenspauschale ausbedungen, so ist der Betrag der Pauschalsumme, der ein Drittel der Jagdpachtsumme übersteigt, dem Jagdwert zuzurechnen.
+(1) Bei verpachteten Jagden oder zum Teil verpachteten Eigenjagden entspricht der Jagdwert dem Jahrespachtbetrag einschließlich des Wertes allenfalls ausbedungener Nebenleistungen gemäß Abs. 2. Wurde bei der Verpachtung einer Eigenjagd jedoch eine Wildschadenspauschale ausbedungen, dann ist nur der Betrag der Pauschalsumme, der ein Drittel des Jagdpachtbetrages übersteigt, dem Jagdwert zuzurechnen. Der Jagdwert von nicht verpachteten Jagden oder von jenem Teil von Eigenjagden, die nicht verpachtet sind, ergibt sich aus der Vervielfachung des für den Bereich des Hegeringes ermittelten durchschnittlichen Jagdpachtbetrages pro Hektar für verpachtete Jagdgebiete, mit der Hektaranzahl der nicht verpachteten Jagd. Bei Eigenjagden, die nur zum Teil verpachtet sind, ist die Summe aus den beiden oben ermittelten Jagdwerten für die verpachtete und die unverpachtete Fläche zu ermitteln. Der Pachtbetrag gemäß § 166 Abs. 3 ergibt sich aus dem Quotient des Jagdwertes der Jagd als Dividend und der verpachteten und allenfalls unverpachteten Jagdfläche in Hektar als Divisor.
 (2) Nebenleistungen sind alle Geld- und Sachleistungen der Pächterin oder des Pächters an die Verpächterin oder den Verpächter, die nicht die Wildhege oder die Aufrechterhaltung des Jagdschutzes betreffen.
 (3) Bei der Regelung des Jagdwertes hat die Umsatzsteuer außer Betracht zu bleiben.
 
