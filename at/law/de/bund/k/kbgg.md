@@ -25,13 +25,13 @@ language_status: "official"
 Der Bezug von pauschalem Kinderbetreuungsgeld als Konto schließt einen Bezug von Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens aus und umgekehrt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40248117","since":"2023-01-01","amended_by":"BGBl. I Nr. 174/2022"} -->
+<!-- {"label":"§ 2","id":"NOR40255882","since":"2023-02-01","amended_by":"BGBl. I Nr. 115/2023"} -->
 
 **Abschnitt 2**
 **Pauschales Kinderbetreuungsgeld als Konto**
 **Anspruchsberechtigung**
 § 2. (1) Anspruch auf Kinderbetreuungsgeld hat ein Elternteil (Adoptivelternteil, Pflegeelternteil) für sein Kind (Adoptivkind, Pflegekind) bzw. eine Krisenpflegeperson für ein Krisenpflegekind, sofern
-- 1. für dieses Kind Anspruch auf Familienbeihilfe nach dem Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376, besteht und Familienbeihilfe für dieses Kind tatsächlich bezogen wird,
+- 1. für dieses Kind Anspruch auf Familienbeihilfe nach dem Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376, besteht und Familienbeihilfe für dieses Kind tatsächlich bezogen wird oder für dieses Kind nur deswegen kein Anspruch besteht, weil Anspruch auf eine gleichartige Leistung aus einem Mitgliedstaat der Europäischen Union, des Europäischen Wirtschaftsraumes oder der Schweiz besteht und diese tatsächlich bezogen wird,
 - 2. der Elternteil mit diesem Kind im gemeinsamen Haushalt lebt,
 - 3. der Gesamtbetrag der maßgeblichen Einkünfte (§ 8 Abs. 1) des Elternteiles im Kalenderjahr den absoluten Grenzbetrag von 18 000 € oder den höheren individuellen Grenzbetrag nach § 8b nicht übersteigt,
 - 4. der Elternteil und das Kind den Mittelpunkt der Lebensinteressen im Bundesgebiet haben und
