@@ -21,7 +21,7 @@ language_status: "official"
 (3) Die Bestimmungen der Gewerbeordnung 1994 – GewO 1994, BGBl. Nr. 194/1994, sind auf die FMA nicht anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40244505","since":"2022-07-08","amended_by":"BGBl. I Nr. 74/2022"} -->
+<!-- {"label":"§ 2","id":"NOR40249863","since":"2023-02-01","amended_by":"BGBl. I Nr. 237/2022"} -->
 
 § 2. (1) Zur Bankenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
 - 1. im Bankwesengesetz – BWG, BGBl. Nr. 532/1993 Art. I,
@@ -78,6 +78,7 @@ geregelt und der FMA zugewiesen sind.
 - 17. im STS-VVG,
 - 18. im Schwarmfinanzierung-Vollzugsgesetz, BGBl. I Nr. 225/2021,
 - 19. im PEPP-Vollzugsgesetz,
+- 23. im Wertpapierfirmengesetz – WPFG, BGBl. I Nr. 237/2022,
 geregelt und der FMA zugewiesen sind.
 (4) Zur Pensionskassenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
 - 1. im Pensionskassengesetz – PKG, BGBl. Nr. 281/1990,
@@ -334,7 +335,7 @@ In jenen Fällen, in denen der Vorstand der FMA von der Veranlassung einer Aussc
 (6) Der Vorstand hat den geprüften und vom Aufsichtsrat genehmigten Jahresabschluss in der Internet-Homepage der FMA zu veröffentlichen und eine Hinweisbekanntmachung mit Angabe der Internet-Adresse der FMA in der Wiener Zeitung oder einem anderen im gesamten Bundesgebiet erhältlichen Bekanntmachungsblatt zu veranlassen. Der Jahresabschluss ist jeweils bis zur Veröffentlichung des nächstfolgenden Jahresabschlusses zur Einsicht im Internet bereit zu halten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40243394","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
+<!-- {"label":"§ 19","id":"NOR40249864","since":"2023-02-01","amended_by":"BGBl. I Nr. 237/2022"} -->
 
 **Kosten der Aufsicht**
 § 19. (1) Die FMA hat für jeden der in § 2 Abs. 1 bis 4 genannten Aufsichtsbereiche einen eigenen Rechnungskreis zu bilden. Sie hat bei der internen Organisation für die weitestmögliche direkte Zuordnung der Aufsichtskosten (Personal- und Sachaufwand, Abschreibungen und sonstige Aufwendungen) zu diesen Rechnungskreisen Vorsorge zu treffen. Jene Kosten, die einem bestimmten Rechnungskreis nicht direkt zugeordnet werden können, sind gemäß Abs. 2 auf die einzelnen Rechnungskreise aufzuteilen. Diese Rechnungskreise sind:
@@ -342,7 +343,7 @@ In jenen Fällen, in denen der Vorstand der FMA von der Veranlassung einer Aussc
 - 2. Rechnungskreis 2 für die Kosten der Versicherungsaufsicht;
 - 3. Rechnungskreis 3 für die Kosten der Wertpapieraufsicht;
 - 4. Rechnungskreis 4 für die Kosten der Pensionskassenaufsicht.
-Mit dem Jahresabschluss gemäß § 18 ist auch eine rechnungskreisbezogene Kostenabrechnung zu erstellen. Die von der Oesterreichischen Nationalbank mitgeteilten Kosten der Bankenaufsicht gemäß § 79 Abs. 4b BWG, soweit sie acht Millionen Euro nicht übersteigen, und gemäß § 3 Abs. 5 BaSAG in Verbindung mit § 79 Abs. 4b BWG, soweit sie zwei Millionen Euro nicht übersteigen, und gemäß § 6 Abs. 6 ESAEG, soweit sie 500 000 Euro nicht übersteigen, sind dem Rechnungskreis 1 zuzuordnen. Die von der Oesterreichischen Nationalbank gemäß § 182 Abs. 7 VAG 2016 mitgeteilten Kosten der Versicherungsaufsicht sind dem Rechnungskreis 2 zuzuordnen, soweit sie 500 000 Euro nicht übersteigen.
+Mit dem Jahresabschluss gemäß § 18 ist auch eine rechnungskreisbezogene Kostenabrechnung zu erstellen. Die von der Oesterreichischen Nationalbank mitgeteilten Kosten der Bankenaufsicht gemäß § 79 Abs. 4b BWG, soweit sie acht Millionen Euro nicht übersteigen, und gemäß § 3 Abs. 5 BaSAG in Verbindung mit § 79 Abs. 4b BWG, soweit sie zwei Millionen Euro nicht übersteigen, und gemäß § 6 Abs. 6 ESAEG, soweit sie 500 000 Euro nicht übersteigen, sind dem Rechnungskreis 1 zuzuordnen. Die von der Oesterreichischen Nationalbank gemäß § 182 Abs. 7 VAG 2016 mitgeteilten Kosten der Versicherungsaufsicht sind dem Rechnungskreis 2 zuzuordnen, soweit sie 500 000 Euro nicht übersteigen. Die von der Oesterreichischen Nationalbank mitgeteilten Kosten der Wertpapieraufsicht gemäß § 26 Abs. 4 WPFG sind dem Rechnungskreis 1 zuzuordnen, soweit sie 500 000 Euro nicht übersteigen.
 (2) Die FMA hat auf Grund der für die Rechnungskreise 1 bis 4 ermittelten direkt zurechenbaren Kosten die Verhältniszahlen der Kosten je Rechnungskreis zueinander zu ermitteln. Unter Anwendung dieser Verhältniszahlen sind die nicht gemäß Abs. 1 direkt einem Rechnungskreis zuordenbaren Kosten auf die einzelnen Rechnungskreise aufzuteilen. Zu den nicht direkt zuordenbaren Kosten zählt auch die gemäß § 20 erlaubte Rücklagendotierung.
 (3) Die Summe der gemäß Abs. 1 direkt und Abs. 2 verhältnismäßig einem Rechnungskreis zugeordneten Kosten bilden die Gesamtkosten des Rechnungskreises. Die Summe der Gesamtkosten der Rechnungskreise 1 bis 4 bilden die Gesamtkosten der FMA.
 (4) Der Bund leistet pro Geschäftsjahr der FMA einen Beitrag von 4 600 000 Euro. Dieser Beitrag sowie Erträge, die nicht auf Grund des Ersatzes von Aufsichtskosten oder diesbezüglichen Vorauszahlungen oder gemäß Abs. 10 der FMA zufließen, sind von den Gesamtkosten der FMA abzuziehen. Der verbleibende Differenzbetrag ist in Anwendung der Verhältniszahlen gemäß Abs. 2 auf die Rechnungskreise 1 bis 4 aufzuteilen. Die sich hieraus je Rechnungskreis ergebenden Beträge stellen nach Abzug der auf Grund von Abs. 10 erhaltenen Bewilligungsgebühren jene Kosten dar, die von den der Aufsicht der FMA unterliegenden natürlichen und juristischen Personen gemäß den jeweiligen Kostenbestimmungen in den in § 2 genannten Gesetzen nach Vorschreibung durch die FMA zu ersetzen sind.
@@ -351,6 +352,7 @@ Mit dem Jahresabschluss gemäß § 18 ist auch eine rechnungskreisbezogene Koste
 (5b) Die FMA hat der Oesterreichischen Nationalbank für die Kosten der gutachtlichen Äußerungen gemäß § 182 Abs. 5 VAG 2016 Erstattungsbeträge zu leisten. Die Erstattungsbeträge sind auf Grund der für das jeweils vorangegangene Geschäftsjahr gemäß § 182 Abs. 7 VAG 2016 mitgeteilten Kosten zu bemessen und betragen höchstens 500 000 Euro. Die Erstattung erfolgt bis spätestens Ende März des nächstfolgenden Geschäftsjahres.
 (5c) Die FMA hat der Oesterreichischen Nationalbank für die Kosten ihrer Tätigkeit für den Bereich der Sanierung und Abwicklung von Unternehmen gemäß § 3 Abs. 5 BaSAG in Verbindung mit § 79 BWG Erstattungsbeiträge zu leisten. Die Erstattungsbeiträge sind auf Grund der für das jeweils vorausgegangene Geschäftsjahr gemäß § 3 Abs. 5 BaSAG in Verbindung mit § 79 Abs. 4b BWG mitgeteilten Kosten der Aufsicht nach dem BaSAG zu bemessen und betragen höchstens zwei Millionen Euro. Die Erstattung erfolgt bis spätestens Ende März des nächstfolgenden Geschäftsjahres.
 (5d) Die FMA hat der Oesterreichischen Nationalbank für die Kosten ihrer Tätigkeit für den Bereich der Beaufsichtigung der Sicherungseinrichtungen gemäß § 5 Abs. 2 Z 4 ESAEG und § 6 ESAEG Erstattungsbeiträge zu leisten. Die Erstattungsbeiträge sind auf Grund der für das jeweils vorausgegangene Geschäftsjahr gemäß § 6 Abs. 6 ESAEG mitgeteilten Kosten der Aufsicht nach dem ESAEG zu bemessen und betragen höchstens 500 000 Euro. Die Erstattung erfolgt bis spätestens Ende März des nächstfolgenden Geschäftsjahres.
+(5e) Die FMA hat der Oesterreichischen Nationalbank für die Kosten ihrer Tätigkeiten gemäß § 26 Abs. 2 WPFG Erstattungsbeiträge zu leisten. Die Erstattungsbeiträge sind auf Grund der für das jeweils vorausgegangene Geschäftsjahr mitgeteilten Kosten der Aufsicht nach dem WPFG zu bemessen und betragen höchstens 500 000 Euro. Die Erstattung erfolgt bis spätestens Ende März des nächstfolgenden Geschäftsjahres.
 (6) Die FMA hat in den Kostenbescheiden gemäß Abs. 5 abzusprechen über:
 - 1. die Höhe der auf den einzelnen Kostenpflichtigen im jeweiligen Rechnungskreis entfallenden Kosten aus der Jahresabrechnung für das vorangegangene Geschäftsjahr;
 - 2. die für das vorangegangene Geschäftsjahr von ihm geleisteten Vorauszahlungen;
@@ -629,7 +631,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 (11) Die FMA kann ab Kundmachung des Bundesgesetzes BGBl. I Nr. 141/2006 für die in diesem Bundesgesetz enthaltenen bewilligungspflichtigen Tatbestände in der Gebührenverordnung angemessene Gebühren festsetzen.
 
 ## § 26b
-<!-- {"label":"§ 26b","id":"NOR40094694","since":"2008-01-01","amended_by":"BGBl. I Nr. 108/2007"} -->
+<!-- {"label":"§ 26b","id":"NOR40249865","since":"2023-02-01","amended_by":"BGBl. I Nr. 237/2022"} -->
 
 § 26b.
 - 1. (zu § 5 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2007) § 5 Abs. 2 ist erstmals auf Bestellungen anwendbar, die nach dem 31. Dezember 2007 erfolgen.
@@ -638,6 +640,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
   - b) der Antrag auf Dienstfreistellung muss innerhalb von drei Monaten nach Inkrafttreten des Bundesgesetzes BGBl. I Nr. 108/2007 gestellt werden;
   - c) die OeNB hat für die betreffenden Beamten die in § 78c Abs. 4 Beamten-Dienstrechtsgesetz 1979 genannten Leistungen an die FMA zu entrichten. § 15 Abs. 4 ist auf diese Beamten weiterhin anzuwenden.
 - 3. (zu § 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2007) Der Erstattungsbetrag ist der Oesterreichischen Nationalbank erstmals für das Geschäftsjahr 2008 auf Grund der im Jahr 2009 gemäß § 79 Abs. 4b BWG mitgeteilten direkten Kosten im Geschäftsjahr 2010 zu erstatten.
+- 4. (zu § 19 Abs. 5e in der Fassung des Bundesgesetzes BGBl. I Nr. 237/2022) Der Erstattungsbetrag ist der Oesterreichischen Nationalbank erstmals für das Geschäftsjahr 2022 auf Grund der im Jahr 2022 gemäß § 26 Abs. 4 WPFG mitgeteilten direkten Kosten im Geschäftsjahr 2023 zu erstatten.
 
 ## § 26c
 <!-- {"label":"§ 26c","id":"NOR40153812","since":"2013-07-22","amended_by":"BGBl. I Nr. 135/2013"} -->
