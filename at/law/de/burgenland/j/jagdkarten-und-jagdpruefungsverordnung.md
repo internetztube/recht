@@ -296,13 +296,12 @@ Personen, die nicht als bestätigte und angelobte Jagdschutzorgane im Dienst ste
 Bei Widerruf oder sonstigem Erlöschen der Bestätigung als Jagdschutzorgan sind Dienstausweis und Dienstabzeichen der Bezirksverwaltungsbehörde umgehend, längstens binnen sieben Werktagen, abzuliefern.
 
 ## § 30
-<!-- {"label":"§ 30","id":"LBG40019258","since":"2017-06-10"} -->
+<!-- {"label":"§ 30","id":"LBG40023771","since":"2023-02-01","amended_by":"LGBl. Nr. 49/2021"} -->
 
 **§ 30**
 **Weiterbildung der Jagdschutzorgane**
-(1) Der Burgenländische Landesjagdverband hat die Weiterbildungskurse für die Jagdschutzorgane zu veranstalten. Dabei sind die Jagdschutzorgane insbesondere über die gesetzlichen Bestimmungen und fachlichen Kenntnisse, die sich für ihre Tätigkeit als Jagdschutzorgan aus den Bestimmungen des Burgenländischen Jagdgesetzes 2017, LGBl. Nr. 24/2017, ergeben, zu unterrichten. Der Burgenländische Landesjagdverband kann sich dabei natürlicher oder juristischer Personen für die Durchführung der Weiterbildungskurse bedienen.
-(2) Der Burgenländische Landesjagdverband hat Art und Umfang der Weiterbildungskurse festzulegen und der Burgenländischen Landesregierung vorweg zur Genehmigung vorzulegen.
-(3) Die Finanzierung der Weiterbildungskurse hat gemäß § 169 Abs. 1 Z 4 des Burgenländischen Jagdgesetzes 2017, LGBl. Nr. 24/2017, durch die Mittel der Jagdabgabe zu erfolgen.
+(1) Die Bezirksverwaltungsbehörden haben die Weiterbildungskurse für die Jagdschutzorgane zu organisieren. Sie können sich dabei natürlicher oder juristischer Personen für die Durchführung bedienen.
+(2) Die Jagdschutzorgane sind insbesondere über die gesetzlichen Bestimmungen und fachlichen Kenntnisse, die sich für ihre Tätigkeit als Jagdschutzorgan aus den Bestimmungen des Burgenländischen Jagdgesetzes 2017 - Bgld. JagdG 2017, LGBl. Nr. 24/2017, in der Fassung des Gesetzes LGBl. Nr. 11/2021, ergeben, zu unterrichten.
 
 ## § 31
 <!-- {"label":"§ 31","id":"LBG40024955","since":"2022-10-01","amended_by":"LGBl. Nr. 67/2022"} -->
