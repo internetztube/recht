@@ -122,7 +122,7 @@ Die Weiterbildung gemäß Z 1 wird von der Bundeskammer der Architekten und Inge
 (2) Bei Verwendung von Geräten, bei denen ein Ausdruck von Messergebnissen vorgeschrieben ist, ist der Messschrieb mit den Ergebnissen dem Prüfgutachten zuordenbar aufzubewahren. Die Aufbewahrung kann auch in elektronischer Form erfolgen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40245306","since":"2022-07-01","amended_by":"BGBl. II Nr. 258/2022"} -->
+<!-- {"label":"§ 5","id":"NOR40245319","since":"2023-02-02","amended_by":"BGBl. II Nr. 258/2022"} -->
 
 **Begutachtungsformblatt**
 § 5. (1) Das auf Grund der wiederkehrenden Begutachtung gemäß § 57a Abs. 4 KFG 1967 auszustellende Gutachten ist auf einem Begutachtungsformblatt auszustellen. Die Ausgabe einer Begutachtungsplakette oder die Anbringung einer Begutachtungsplakette an einem Fahrzeug darf erst nach vollständiger Speicherung des Gutachtens in der zentralen Begutachtungsplakettendatenbank erfolgen. Die Inhalte der Prüfpositionen müssen zumindest dem Muster der Anlage 1 entsprechen, wobei nur die jeweils festgestellten Mängel aufgedruckt werden müssen. Die komplette Liste der möglichen Mängel ist in der ermächtigten Stelle an gut einsehbarer Stelle auszuhängen oder als Info-Blatt aufzulegen. Auf dem Begutachtungsformblatt muss die ermächtigte Stelle nachvollziehbar erkennbar sein. Das Layout der Begutachtungsformblätter bedarf der Genehmigung durch den Bundesminister oder die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie.
@@ -688,7 +688,7 @@ Die Prüfung hat in Anlehnung an DIN 53289 zu erfolgen. Anschließend an den Sch
   - b) es muß im abgeschälten Bereich das Schutzzeichen deutlich erkennbar beschädigt sein; dies ist nach Z 2 lit. b zu prüfen, dh. das Schutzzeichen muß bei visueller Prüfung nach Z 2 lit. c eindeutig sichtbar sein, oder es müssen durch Augenschein deutlich erkennbare Veränderungen des Folienkörpers (Risse, Schuppen an der Oberfläche der Folie, deutliche Verwerfungen, Stauchungen des Folienkörpers) aufgetreten sein.
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40200990","since":"2018-05-20","amended_by":"BGBl. II Nr. 65/2018"} -->
+<!-- {"label":"Anl. 6","id":"NOR40245317","since":"2023-02-02","amended_by":"BGBl. II Nr. 258/2022"} -->
 
 **Anlage 6**
 **(§ 10)**
@@ -807,6 +807,7 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | 1.1.14 | Bremstrommeln, Bremsscheiben |
 | Bremstrommel oder Bremsscheibe trägt nur auf weniger als 90% der Reibfläche | LM |
 | Bremstrommel oder Bremsscheibe trägt nur auf weniger als 75% der Reibfläche | SM |
+| Trommel oder Scheibe abgenutzt | SM |
 | Trommel oder Scheibe übermäßig abgenutzt, übermäßige Riefenbildung | GV |
 | Trommel oder Scheibe gerissen | GV |
 | Trommel oder Scheibe ungenügend gesichert oder gebrochen | GV |
@@ -889,20 +890,18 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | 1.2.2 | Wirksamkeit |
 | Abbremswirkung, bezogen auf die zulässige Höchstmasse oder, im Fall von Sattelanhängern, auf die Summe der zulässigen Achslasten, wenn durchführbar, von weniger als den unten angegebenen Werten. | SM | Anmerkung: Hochrechnung bzw. Ballastierung ist nicht erforderlich bei Fahrzeugen der Klassen M1, N1, O1 und O2. Hochrechnung bzw. Ballastierung ist außerdem nicht erforderlich bei Fahrzeugen der Klassen M2, M3, N2, N3, O3 und O4, wenn nachgewiesen wird, dass das Fahrzeug zum Zeitpunkt der Prüfung alle Bestimmungen über die Verteilung der Bremskraft auf die Achsen und über die Kompatibilität zwischen Zugfahrzeugen und Anhängern im vorgeführten Zustand einhält („EG-Bremsbänder“). Die Ballastierung oder Niederspannung ist außerdem nicht erforderlich, wenn die Prüfmasse 80 % des technischen Höchstgewichtes beträgt. |
 | Mindestbremswirksamkeit |
-| Klasse M1:…………………………………………………………………………………. 58 % | 50% bei Fahrzeugen mit erstmaliger Zulassung vor dem 25.07.2010 |
+| Klasse M1 bis 3 500 kg:…………………………….……………………………………. 58 % | 50% bei Fahrzeugen mit erstmaliger Zulassung vor dem 25.07.2010 |
 | Klasse N1: ……………………………………………………………………………….. 50 % |
-| Klasse M2, M3:………………………………………………………………………….. 50 % | 48% bei Fahrzeugen, die nicht mit ABV ausgerüstet sind oder mit erstmaliger Zulassung vor dem 1.10.1991 |
-| Klasse N2, N3:……………………………………………………………………………... 50 % | 43% bei Fahrzeugen mit erstmaliger Zulassung vor dem 01.01.1989 45% bei Fahrzeugen mit erstmaliger Zulassung vom 01.01.1989 bis zum 30.06.2012 |
-| Klasse T5, C5: …………………………………………………………………………… 45 % |
+| Klasse M1 3 500 kg, M2, M3:…………………………………...…………………….. 50 % | 48% bei Fahrzeugen, die nicht mit ABV ausgerüstet sind oder mit erstmaliger Zulassung vor dem 1.10.1991 |
+| Klasse N2, N3:……………………………………………………………….…………... 50 % | 43% bei Fahrzeugen mit erstmaliger Zulassung vor dem 01.01.1989 45% bei Fahrzeugen mit erstmaliger Zulassung vom 01.01.1989 bis zum 30.06.2012 |
+| Klasse T, C jeweils über 40 km/h: ………………………………………………………… 45 % |
 | Klasse O1, O2, R:………………………………………………………………………….. 43% | 40% bei Fahrzeugen mit erstmaliger Zulassung vor dem 01.01.1989 |
 | Klasse O3, O4: | 40% bei Fahrzeugen mit erstmaliger Zulassung vor dem 01.01.1989 43% bei Fahrzeugen mit erstmaliger Zulassung vom 01.01.1989 bis zum 30.06.2012 |
 | Sattelanhänger: …………………………………………………………………………… 45% |
 | Anhängewagen: ………………………………………………………………………….. .50% |
 | Zentralachsanhänger:…………………………………………………………………….. .50% |
-| Zugmaschinen (25 bis 40 km/h)T1, T2, T3, T4 |
-| C1, C2, C3, C4 |
-| bei Hinterradbremse ……………………………………………………………………... 30 % |
-| bei automatisch abschaltbarem Allradantrieb……………………………………………. 40 % |
+| Klasse T, C jeweils bis 40 km/h ………………………………………………………… 30 % |
+| bei Allradbremse (permanent oder automatisch zugeschaltet; mit und ohne automatisch zuschaltendem Allradantrieb)…………………………………………………………… 40 % |
 | Klassen L (beide Bremsanlagen): |
 | Klasse L1e,……………………………………………………………………….…….... 42 % |
 | Klasse L2e, L6e:………………………………………………............................................ 40 % |
@@ -1536,17 +1535,17 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Sicherheitsgurtretraktor beschädigt oder funktioniert nicht einwandfrei | SM |
 | 7.1.3 | Kraftbegrenzer der Sicherheitsgurte |
 | Kraftbegrenzer fehlt oder ist offensichtlich nicht für das Fahrzeug geeignet | SM |
-| System zeigt über die elektronische Fahrzeugschnittstelle Fehler an | SM, GV |
+| System zeigt über die elektronische Fahrzeugschnittstelle Fehler an | SM |
 | 7.1.4 | Gurtstraffer |
 | Fehlt, offensichtlich defekt oder ist offensichtlich nicht für das Fahrzeug geeignet | SM |
-| System zeigt über die elektronische Fahrzeugschnittstelle Fehler an | SM, GV |
+| System zeigt über die elektronische Fahrzeugschnittstelle Fehler an | SM |
 | 7.1.5 | Airbag |
 | fehlt oder ist offensichtlich nicht für das Fahrzeug geeignet | SM |
-| System zeigt über die elektronische Fahrzeugschnittstelle Fehler an | SM, GV |
+| System zeigt über die elektronische Fahrzeugschnittstelle Fehler an | SM |
 | funktioniert offensichtlich nicht | SM |
 | 7.1.6 | Zusätzliche Rückhaltesysteme (SRS) |
 | SRS-Störungsanzeige (MIL) weist auf Fehler im System hin | SM |
-| System zeigt über die elektronische Fahrzeugschnittstelle Fehler an | SM, GV |
+| System zeigt über die elektronische Fahrzeugschnittstelle Fehler an | SM |
 | 7.2 | Feuerlöscher (falls erforderlich) |
 | fehlt | SM, VM |
 | Befestigung mangelhaft | LM, SM |
@@ -1584,17 +1583,16 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | nicht vorschriftsmäßig eingebaut | SM, VM |
 | funktioniert nicht, offensichtlich falsche oder mangelhafte Aufzeichnung | SM |
 | Verplombung schadhaft oder fehlt | SM |
-| Kalibrierungsplakette fehlt, ist unleserlich oder veraltet | SM, VM |
+| Einbauplakette ungültig, fehlt oder ist unleserlich | SM |
 | pos. Prüfnachweis fehlt bzw. offensichtliche Abweichungen | SM, VM |
 | unbefugter Eingriff oder offensichtliche Manipulation | SM, VM |
 | Größe der Reifen entspricht nicht den Kalibrierungsparametern | SM |
 | 7.10 | Geschwindigkeitsbegrenzer (falls eingebaut / vorgeschrieben) |
 | nicht vorschriftsmäßig eingebaut | SM, VM |
-| Einbauschild ungültig, fehlt oder ist unleserlich | SM |
+| Einbauplakette ungültig, fehlt oder ist unleserlich | SM |
 | funktioniert offensichtlich nicht | SM |
 | Abregelgeschwindigkeit falsch eingestellt (falls geprüft) | SM |
 | Verplombung schadhaft oder fehlt | SM, VM |
-| Kalibrierungsplakette fehlt, ist unleserlich oder abgelaufen | SM, VM |
 | pos. Prüfnachweis fehlt bzw. offensichtliche Abweichungen | SM, VM | Anm: Prüfnachweis muss bei Begutachtung vorgelegt werden |
 | Größe der Reifen entspricht nicht den Kalibrierungsparametern | SM |
 | 7.11 | Kilometerzähler (falls vorhanden) |
@@ -1654,6 +1652,25 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | 7.24 | Schneeketten (Fahrzeug M2, M3, N2, N3) |
 | geeignete Schneeketten für die Räder mindestens einer Antriebsachse fehlen | VM | im Zeitraum vom 1. November bis |
 | 15. April |
+| 7.25 | eCall (falls eingebaut, gemäß den EU-Typgenehmigungsvorschriften) | Sichtprüfung und – sofern die technischen Merkmale des Fahrzeugs dies ermöglichen und die erforderlichen Daten zur Verfügung gestellt werden – ergänzt durch die Verwendung einer elektronischen Schnittstelle |
+| 7.25.1 | Einbau und Konfiguration |
+| System oder Bauteil fehlt | SM |
+| falsche Softwareversion | LM |
+| falsche Systemkodierung | LM |
+| 7.25.2 | Zustand |
+| System oder Bauteile beschädigt | LM |
+| eCall-Störungsanzeige (MIL) weist auf Fehler im System hin | LM |
+| Ausfall der elektronischen e-Call Steuereinheit | LM |
+| Ausfall der Mobilfunknetz-Kommunikationsausrüstung | LM |
+| Ausfall des GPS-Signals | LM |
+| Audiokomponenten nicht angeschlossen | LM |
+| Stromquelle nicht angeschlossen oder unzureichende Ladung | LM |
+| System zeigt über die elektronische Fahrzeugschnittstelle Fehler an | LM |
+| 7.25.3 | Leistung |
+| Mindestdatensatz (MSD) fehlerhaft | LM |
+| Audiokomponenten funktionieren nicht ordnungsgemäß | LM |
+| 7.26 | Radar- oder Laserblocker |
+| Radar- oder Laserblocker angebracht | GV | Für Prüfungen gem. § 56 KFG 1967 und § 58 KFG 1967 relevant |
 | 8 | Umweltbelastung |
 | 8.1 | Lärmentwicklung |
 | Auspuffanlage undicht, schadhaft (vgl. auch 6.1.2) | LM, SM |
@@ -1676,8 +1693,8 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | Bei Kraftfahrzeugen mit Benzinmotor, ausgenommen Fahrzeuge der Klasse L gilt: |
 | a) Abgasemissionen überschreiten die spezifischen Werte nach Herstellerangabe | SM |
 | b) oder, falls hierzu keine Angaben vorliegen, überschreiten HC-Gehalt und/oder CO-Emissionen folgende Werte |
-| i) bei Kraftfahrzeugen ohne modernes Abgasnachbehandlungssystem wie z. B. 3-Wege-Katalysatator mit Lambdasondenregelung HC-Gehalt über 600 ppm, CO-Gehalt über → 4,5 % für Kraftfahrzeuge mit erstmaliger Zulassung vor 1.1.1980 oder → 3,5 % für Kraftfahrzeuge mit erstmaliger Zulassung ab 1.1.1980 | SM |
-| ii) bei Kraftfahrzeugen mit modernem Abgasnachbehandlungssystem wie z. B. 3-Wege-Katalysatator mit Lambdasondenregelung je nach Datum der Erstzulassung oder Erstinbetriebnahme gemäß den einschlägigen Vorschriften HC-Wert über 60 ppm → bei Leerlauf des Motors: 0,5 % → bei erhöhter Leerlaufdrehzahl: 0,3 % oder für Kraftfahrzeuge mit erstmaliger Zulassung nach dem 01. Juli 2002 oder solchen, welche gemäß den Grenzwerten der Richtlinie 70/220 /EWG idF. 98/69/EG oder später geänderten Fassungen ( d.h. ab EURO III) genehmigt wurden → bei Leerlauf des Motors: 0,3 % → bei erhöhter Leerlaufdrehzahl: 0,2 % | SM |
+| i) bei Kraftfahrzeugen ohne modernes Abgasnachbehandlungssystem wie z. B. 3-Wege-Katalysatator mit Lambdasondenregelung HC-Gehalt im Leerlauf des Motors über 600 ppm, CO-Gehalt über → 4,5 % für Kraftfahrzeuge mit erstmaliger Zulassung vor 1.1.1980 oder → 3,5 % für Kraftfahrzeuge mit erstmaliger Zulassung ab 1.1.1980 | SM |
+| ii) bei Kraftfahrzeugen mit modernem Abgasnachbehandlungssystem wie z. B. 3-Wege-Katalysatator mit Lambdasondenregelung je nach Datum der Erstzulassung oder Erstinbetriebnahme gemäß den einschlägigen Vorschriften HC-Wert im Leerlauf des Motors über 60 ppm CO-Gehalt über → bei Leerlauf des Motors: 0,5 % → bei erhöhter Leerlaufdrehzahl: 0,3 % oder für Kraftfahrzeuge mit erstmaliger Zulassung nach dem 01. Juli 2002 oder solchen, welche gemäß den Grenzwerten der Richtlinie 70/220 /EWG idF. 98/69/EG oder später geänderten Fassungen ( d.h. ab EURO III) genehmigt wurden → bei Leerlauf des Motors: 0,3 % → bei erhöhter Leerlaufdrehzahl: 0,2 % | SM |
 | c) Lambda außerhalb des Bereichs 1 ± 0,03 oder nicht in Übereinstimmung mit Herstellerangaben | SM |
 | d) bordeigenes Diagnosesystem zeigt erhebliche Störung an | SM |
 | bei Einschalten der Zündung leuchtet OBD-Kontrollleuchte nicht | SM |
