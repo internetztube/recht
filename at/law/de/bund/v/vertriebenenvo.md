@@ -37,11 +37,13 @@ sofern diese vor dem 24. Februar 2022 bereits als Familienangehörige einer in �
 (2) Staatsangehörige der Ukraine, die am 24. Februar 2022 rechtmäßig im Bundesgebiet aufhältig waren und die aufgrund des bewaffneten Konfliktes nicht in die Ukraine oder in den Staat ihres Wohnsitzes zurückkehren können, haben nach Ablauf ihres visumfreien oder visumpflichtigen Aufenthaltes ebenfalls ein vorübergehendes Aufenthaltsrecht im Bundesgebiet, sofern nicht Ausschlussgründe im Sinne des Art. 28 Abs. 1 der Richtlinie 2001/55/EG vorliegen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40242894","since":"2022-03-12"} -->
+<!-- {"label":"§ 4","id":"NOR40250753","since":"2023-02-06","amended_by":"BGBl. II Nr. 27/2023"} -->
 
-§ 4. (1) Das vorübergehende Aufenthaltsrecht besteht bis 3. März 2023. Wird dieses nicht gemäß Art. 6 Abs. 1 lit. b der Richtlinie 2001/55/EG beendet, verlängert es sich automatisch um jeweils sechs Monate, längstens jedoch um ein Jahr.
-(2) Ergeht ein Beschluss des Rates gemäß Art. 6 Abs. 1 lit. b oder Abs. 2 der Richtlinie 2001/55/EG, endet das Aufenthaltsrecht zu dem im Beschluss genannten Zeitpunkt.
+§ 4. (1) Das vorübergehende Aufenthaltsrecht besteht bis 4. März 2024.
+(2) Ergeht ein Beschluss des Rates gemäß Art. 6 Abs. 1 lit. b oder 4 Abs. 2 der Richtlinie 2001/55/EG, endet das Aufenthaltsrecht zu dem im Beschluss genannten Zeitpunkt. (Anm. 1)
 (3) Das Aufenthaltsrecht gemäß §§ 1 oder 3 erlischt, wenn der Betreffende das Bundesgebiet nicht bloß kurzfristig verlässt.
+(_____________
+Anm. 1: Das vorübergehende Aufenthaltsrecht besteht bis 4. März 2028 (vgl. Durchführungsbeschluss (EU) 2026/1912 des Rates)
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40250754","since":"2023-01-31","amended_by":"BGBl. II Nr. 27/2023"} -->
