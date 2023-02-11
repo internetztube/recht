@@ -25,11 +25,10 @@ language_status: "official"
 § 2. Die automatisierte Datenübermittlung ist ab 16.01.2023 aufzunehmen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40250577","since":"2023-01-16"} -->
+<!-- {"label":"§ 3","id":"NOR40251070","since":"2023-02-11","amended_by":"BGBl. II Nr. 43/2023"} -->
 
 **Durchführung der automatisierten Datenübermittlung**
-§ 3. (1) Die in § 46a Abs. 2 Z 6 lit. a bis d des Familienlastenausgleichsgesetzes 1967 genannten Daten sind dem Finanzamt Österreich von den Lehrlingsstellen der Wirtschaftskammerorganisationen im Wege eines Register- und Systemverbundes nach § 1 Abs. 3 Z 2 in Verbindung mit § 6 USPG monatlich automatisiert zu übermitteln.
-(2) Anlassfallbezogene Abfragen des Finanzamtes Österreich an die von den Lehrlingsstellen der Wirtschaftskammerorganisation gemäß § 19 des Berufsausbildungsgesetzes (BAG) betriebene Schnittstelle zum Register- und Systemverbund sind laufend automatisiert möglich.
+§ 3. Anlassfallbezogene Abfragen des Finanzamtes Österreich an die von den Lehrlingsstellen der Wirtschaftskammerorganisation gemäß § 19 des Berufsausbildungsgesetzes (BAG) betriebene Schnittstelle zum Register- und Systemverbund sind laufend automatisiert möglich.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40250578","since":"2023-01-16"} -->
