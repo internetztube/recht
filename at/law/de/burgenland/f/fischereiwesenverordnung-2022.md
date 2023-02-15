@@ -36,14 +36,17 @@ Die Fischwässer des Landes werden in folgende Gebiete eingeteilt:
 - 7. Fischereigebiet VII.: Lafnitz mit Zuflüssen, Raab mit Zuflüssen, Klausenbach mit Lendavabach
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40024474","since":"2022-02-02"} -->
+<!-- {"label":"§ 3","id":"LBG40025357","since":"2023-02-15","amended_by":"LGBl. Nr. 13/2023"} -->
 
 **§ 3**
 **Dienstausweis, Gelöbnisformel, Jahresfischereikarte, Fischereigastkarte**
-(1) Als Dienstausweis für das Fischereischutzorgan gemäß § 19 Abs. 7 Bgld. FischG 2022 ist das Muster der Anlage 3 zu verwenden.
-(2) Als Gelöbnisformel gemäß § 19 Abs. 7 Bgld. FischG 2022 ist der Text der Anlage 4 zu verwenden.
-(3) Als Jahresfischereikarte im Sinne des § 26 Bgld. FischG 2022 ist das Muster der Anlage 5 zu verwenden.
+(1) Als Gelöbnisformel gemäß § 19 Abs. 7 Bgld. FischG 2022 für die Fischereischutzorgane ist der Text der Anlage 4 zu verwenden.
+(2) Zur Ausstellung der Jahresfischereikarte und des Dienstausweises als Bestätigung für Fischereischutzorgane und der Fischereigastkarte (§ 19 Abs. 7, §§ 26 und 27 Bgld. FischG 2022) sind ausschließlich die in den Anlagen vorgegebenen Muster zu verwenden. Die Jahresfischereikarte hat dabei aus Hartplastik zu bestehen, das farbige Lichtbild hat die Größe 45 mm x 35 mm im Hochformat (Passbildformat) aufzuweisen. Folgende Formate und Vordrucke sind zu verwenden:
+- 1. Anlage 5 für die Jahresfischereikarte und den Dienstausweis für Fischereischutzorgane in blauer Farbe
+- 2. Anlage 6 für die Fischereigastkarte
+(3) Bis durch die Behörde die Ausstellung der Jahresfischereikarte gemäß Abs. 2 Z 1 erfolgt, ist als Nachweis für die Jahresfischereikarte und der Bestätigung als Fischereischutzorgan das Muster der Anlage 5a zu verwenden.
 (4) Als Fischereigastkarte im Sinne des § 27 Bgld. FischG 2022 ist das Muster der Anlage 6 zu verwenden.
+(5) Die Bestätigung als Fischereischutzorgan ist auf der Jahresfischereikarte gemäß Abs. 2 Z 1 digital zu vermerken.
 
 ## § 4
 <!-- {"label":"§ 4","id":"LBG40024475","since":"2022-02-02"} -->
@@ -128,11 +131,12 @@ Die Fischwässer des Landes werden in folgende Gebiete eingeteilt:
 (2) Im Neusiedlersee ist jeder Fischfang mit Stell- und Zugnetzen vom 16. Februar bis 31. Mai untersagt. In diesem Gewässer wird die Schonzeit für Hechte für die Zeit vom 1. Februar bis 31. März und für Karpfen für die Zeit vom 1. bis 31. Mai festgesetzt. Ablaichende Fische dürfen auch außerhalb der Schonzeit nur für Zwecke der Laichentnahme und für wissenschaftliche Untersuchungen gefangen werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40024476","since":"2022-02-02"} -->
+<!-- {"label":"§ 5","id":"LBG40025358","since":"2023-02-15","amended_by":"LGBl. Nr. 13/2023"} -->
 
 **§ 5**
 **Inkrafttreten, Außerkrafttreten**
-Diese Verordnung sowie die Anlagen 1 bis 6 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt die 2. Fischereiverordnung, LGBl. Nr. 9/1953, in der Fassung der Verordnung LGBl. Nr. 26/1973, außer Kraft.
+(1) Diese Verordnung sowie die Anlagen 1 bis 6 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt die 2. Fischereiverordnung, LGBl. Nr. 9/1953, in der Fassung der Verordnung LGBl. Nr. 26/1973, außer Kraft.
+(2) § 3 sowie die Anlagen 5 und 5a in der Fassung der Verordnung LGBl. Nr. 13/2023 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfällt Anlage 3.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40024478","since":"2022-02-02"} -->
@@ -145,7 +149,7 @@ Diese Verordnung sowie die Anlagen 1 bis 6 treten mit dem der Kundmachung folgen
 **Anlage 2**
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"LBG40024480","since":"2022-02-02"} -->
+<!-- {"label":"Anl. 3","id":"LBG40025361","since":"2023-02-15","amended_by":"LGBl. Nr. 13/2023"} -->
 
 **Anlage 3**
 
@@ -155,7 +159,7 @@ Diese Verordnung sowie die Anlagen 1 bis 6 treten mit dem der Kundmachung folgen
 **Anlage 4**
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"LBG40024482","since":"2022-02-02"} -->
+<!-- {"label":"Anl. 5","id":"LBG40025359","since":"2023-02-15","amended_by":"LGBl. Nr. 13/2023"} -->
 
 **Anlage 5**
 
