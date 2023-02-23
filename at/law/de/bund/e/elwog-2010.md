@@ -13,12 +13,12 @@ language_status: "official"
 # Elektrizitätswirtschafts- und -organisationsgesetz 2010
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40249052","since":"2022-12-31","amended_by":"BGBl. I Nr. 234/2022"} -->
+<!-- {"label":"§ 1","id":"NOR40250782","since":"2023-02-23","amended_by":"BGBl. I Nr. 5/2023"} -->
 
 **1. Teil**
 **Grundsätze**
 **Kompetenzgrundlage und Vollziehung**
-§ 1. (Verfassungsbestimmung) Die Erlassung, Aufhebung und Vollziehung von Vorschriften, wie sie in § 2, § 3, § 8, § 9, § 10a, § 11, § 16 Abs. 2, § 16a bis § 16e, § 17a, § 18a, § 19, § 19a, § 20, § 22 Abs. 1, § 22a, § 23a bis § 23d, § 24 bis § 36, § 37 Abs. 7, § 38, § 39, § 48 bis § 65, § 69, § 72, § 73 Abs. 2 und 3, § 76, § 77a bis § 79, § 81 bis § 84a, § 88 Abs. 2 bis 8, § 89, § 92 bis § 94, § 99 bis § 103, § 109 Abs. 2 bis 7, § 110 bis § 112, § 113 Abs. 1 und § 114 Abs. 1 und 3 enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich deren das BVG etwas anderes bestimmt. Die in diesen Vorschriften geregelten Angelegenheiten können in unmittelbarer Bundesverwaltung besorgt werden.
+§ 1. (Verfassungsbestimmung) Die Erlassung, Aufhebung und Vollziehung von Vorschriften, wie sie in § 2, § 3, § 8, § 9, § 10a, § 11, § 16 Abs. 2, § 16a bis § 16e, § 17a, § 18a, § 19, § 19a, § 20, § 22 Abs. 1, § 22a, § 23a bis § 23d, § 24 bis § 36, § 37 Abs. 7, § 38, § 39, § 48 bis § 65, § 69, § 72, § 73 Abs. 2 und 3, § 76, § 77a bis § 79, § 81 bis § 84a, § 88 Abs. 2 bis 8, § 89, § 92 bis § 94, § 99 bis § 103, § 109 Abs. 2 bis 7, § 110 bis § 112, § 113 Abs. 1 und § 114 Abs. 1 und 3 enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich deren das B-VG etwas anderes bestimmt. Die in diesen Vorschriften geregelten Angelegenheiten können in unmittelbarer Bundesverwaltung besorgt werden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40154970","since":"2013-09-01"} -->
@@ -1086,13 +1086,13 @@ Die in den Z 1, 2, 4, 5, 6 und 7 angeführten Entgelte sind durch Verordnung der
 (4) Ist für die Abrechnung eine rechnerische Ermittlung des Verbrauchs notwendig, so ist diese bei Zählpunkten ohne Lastprofilzähler vom Netzbetreiber ausschließlich anhand der geltenden, standardisierten Lastprofile transparent und nachvollziehbar durchzuführen. Netzbetreiber mit einer jährlichen Abgabemenge von maximal 10 GWh können zur Verwaltungsvereinfachung vereinfachte Verfahren anwenden. Weicht eine rechnerische Verbrauchswertermittlung von den tatsächlichen Werten ab, so ist eine unentgeltliche Rechnungskorrektur vorzunehmen.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40249053","since":"2022-12-31","amended_by":"BGBl. I Nr. 234/2022"} -->
+<!-- {"label":"§ 53","id":"NOR40250783","since":"2023-02-23","amended_by":"BGBl. I Nr. 5/2023"} -->
 
 **Netzverlustentgelt**
 § 53. (1) Durch das Netzverlustentgelt werden jene Kosten abgegolten, die dem Netzbetreiber für die transparente und diskriminierungsfreie Beschaffung von angemessenen Energiemengen zum Ausgleich physikalischer Netzverluste entstehen, bei der Ermittlung angemessener Energiemengen sind Durchschnittsbetrachtungen zulässig. Das Netzverlustentgelt ist von Entnehmern und Einspeisern zu entrichten. Einspeiser, einschließlich Kraftwerksparks, mit einer Anschlussleistung bis inklusive fünf MW sind von der Entrichtung des Netzverlustentgelts befreit.
 (2) Das Netzverlustentgelt ist arbeitsbezogen festzulegen und regelmäßig in Rechnung zu stellen. Sofern die Eigentumsgrenze einer Anlage in einer anderen Netzebene liegt als die Messeinrichtung, ist für die Bemessung des Netzverlustentgelts jene Netzebene maßgeblich, in der sich die Messeinrichtung befindet.
 (3) Ist für die Abrechnung eine rechnerische Ermittlung des Verbrauchs notwendig, so ist diese bei Zählpunkten ohne Lastprofilzähler vom Netzbetreiber ausschließlich anhand der geltenden, standardisierten Lastprofile transparent und nachvollziehbar durchzuführen. Netzbetreiber mit einer jährlichen Abgabemenge von maximal 10 GWh können zur Verwaltungsvereinfachung vereinfachte Verfahren anwenden. Weicht eine rechnerische Verbrauchswertermittlung von den tatsächlichen Werten ab, so ist eine unentgeltliche Rechnungskorrektur vorzunehmen.
-(4) (Verfassungsbestimmung) Kosten für die Beschaffung von Netzverlustenergie für das erste Halbjahr 2023 werden im Ausmaß von 173 Euro pro MWh durch Bundesmittel bedeckt. Die dafür benötigten Bundesmittel werden im Rahmen des Budgetvollzugs 2023 bereitgestellt. Der Bund hat die Mittel den Netzbetreibern bedarfsgerecht zur Verfügung zu stellen. Wird die Netzverlustenergie für mehrere Netzbetreiber über eine gemeinsame Beschaffung zentral beschafft, können die Mittel auch direkt jenem Unternehmen, dem die gemeinsame Beschaffung obliegt, zur Verfügung gestellt werden. In den Verfahren zur Feststellung der Kostenbasis gemäß § 48 sind lediglich jene Kosten und Mengen festzustellen, die nicht aus Bundesmitteln bedeckt werden. Im Verfahren zur Bestimmung der Systemnutzungsentgelte gemäß § 49 sind die nach diesem Absatz bereitgestellten Bundesmittel ausschließlich bei der Festlegung der Netzverlustentgelte für Entnehmer zu berücksichtigen.
+(4) (Verfassungsbestimmung) Kosten für die Beschaffung von Netzverlustenergie für das Jahr 2023 werden im Ausmaß von 186 Euro pro MWh durch Bundesmittel bedeckt. Die dafür benötigten Bundesmittel werden im Rahmen des Budgetvollzugs 2023 bereitgestellt. Der Bund hat die Mittel den Netzbetreibern bedarfsgerecht zur Verfügung zu stellen. Wird die Netzverlustenergie für mehrere Netzbetreiber über eine gemeinsame Beschaffung zentral beschafft, können die Mittel auch direkt jenem Unternehmen, dem die gemeinsame Beschaffung obliegt, zur Verfügung gestellt werden. In den Verfahren zur Feststellung der Kostenbasis gemäß § 48 sind lediglich jene Kosten und Mengen festzustellen, die nicht aus Bundesmitteln bedeckt werden. Im Verfahren zur Bestimmung der Systemnutzungsentgelte gemäß § 49 sind die nach diesem Absatz bereitgestellten Bundesmittel ausschließlich bei der Festlegung der Netzverlustentgelte für Entnehmer zu berücksichtigen.
 
 ## § 54
 <!-- {"label":"§ 54","id":"NOR40236265","since":"2021-07-28"} -->
