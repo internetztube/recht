@@ -378,6 +378,13 @@ die §§ 25 Abs. 7 GSVG und 23 Abs. 12 BSVG sind in diesen Fällen nicht anzuwen
 **Ausnahme vom Wegfall der Alterspension infolge der Coronavirus-Pandemie**
 § 32. § 9 Abs. 1 ist auf Antrag der pensionsbeziehenden Person oder aufgrund einer entsprechenden Mitteilung des Dienstgebers nicht auf Zeiträume in den Jahren 2020 bis 2022 und im ersten Halbjahr 2023 anzuwenden, in denen eine ab dem 11. März 2020 neu aufgenommene gesundheitsberufliche Erwerbstätigkeit ausschließlich zum Zweck der Bewältigung der Coronavirus-Pandemie aufgenommen und ausgeübt wird.
 
+## § 33
+<!-- {"label":"§ 33","id":"NOR40251098","since":"2023-02-25","amended_by":"BGBl. I Nr. 11/2023"} -->
+
+**Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 11/2023**
+§ 33. (1) § 16 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2023 tritt mit 1. Juli 2023 in Kraft.
+(2) § 16 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2023 ist auch auf Pensionen aus eigener Pensionsversicherung mit einem Stichtag vor dem 1. Juli 2023 anzuwenden, wenn bei dieser Leistung eine Verminderung nach den §§ 5 Abs. 2 und 25 Abs. 5 festgestellt wurde. Gleiches gilt für Hinterbliebenenpensionen, die sich aus dieser Leistung ableiten. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
+
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40110395","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
 
