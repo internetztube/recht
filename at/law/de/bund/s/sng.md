@@ -275,7 +275,7 @@ __________________
 (5) Der Rechtsschutzbeauftragte hat dem Ständigen Unterausschuss für Auskünfte über wesentliche Entwicklungen zur Verfügung zu stehen; zudem steht es dem Rechtsschutzbeauftragten frei, in solchen Angelegenheiten jederzeit von sich aus an den Ständigen Unterausschuss heranzutreten. In einem solchen Fall hat er seine Absicht dem Vorsitzenden des Ständigen Unterausschusses mitzuteilen.
 
 ## § 17a
-<!-- {"label":"§ 17a","id":"NOR40236125","since":"2021-12-01","amended_by":"BGBl. I Nr. 148/2021"} -->
+<!-- {"label":"§ 17a","id":"NOR40250775","since":"2023-02-25","amended_by":"BGBl. I Nr. 8/2023"} -->
 
 **4a. Hauptstück**
 **Unabhängige Kontrollkommission Verfassungsschutz**
@@ -283,7 +283,7 @@ __________________
 § 17a. (1) Zum Zweck der Sicherstellung der gesetzmäßigen Aufgabenerfüllung der Organisationseinheiten gemäß § 1 Abs. 3 ist beim Bundesminister für Inneres eine unabhängige Kontrollkommission Verfassungsschutz (Kontrollkommission) eingerichtet. Dieser obliegt die begleitende Kontrolle der Tätigkeit der Organisationseinheiten gemäß § 1 Abs. 3. Angelegenheiten, die dem Rechtsschutz durch den Rechtsschutzbeauftragten (§§ 14 ff) oder einer sonstigen Rechtsschutzeinrichtung unterliegen, sind davon nicht umfasst; im Übrigen ist die operative Kontrolle von Einzelfällen frühestens nach Abschluss der Ermittlungen zulässig. Die Kontrollkommission kann aus eigenem oder über Ersuchen des Bundesministers für Inneres tätig werden.
 (2) (Verfassungsbestimmung) Die Kontrollkommission kann auch über Ersuchen des Ständigen Unterausschusses tätig werden. Wird ein Ersuchen des Ständigen Unterausschusses an den Vorsitzenden der Kontrollkommission gerichtet, hat die Kontrollkommission dem Ständigen Unterausschuss nach Möglichkeit binnen drei Monaten einen schriftlichen Bericht vorzulegen.
 (3) Die Kontrollkommission hat ihr zur Kenntnis gebrachten, nicht offenkundig unbegründeten Vorwürfen gegen die Tätigkeit der Organisationseinheiten gemäß § 1 Abs. 3 nachzugehen. Die Kontrollkommission erfüllt weder sicherheits- oder kriminalpolizeiliche, noch dienst- oder disziplinarbehördliche Aufgaben.
-(4) Die Kontrollkommission besteht aus drei Mitgliedern, von denen jeweils eines für die Dauer eines Jahres den Vorsitz ausübt und die sich jedes Jahr in der Vorsitzführung abwechseln. Die Mitglieder der Kontrollkommission sind bei der Besorgung ihrer Aufgaben unabhängig und weisungsfrei. Sie unterliegen der Amtsverschwiegenheit sowie den sonstigen Geheimhaltungspflichten, die im Zusammenhang mit der Wahrnehmung der Tätigkeiten der Organisationseinheiten gemäß § 1 Abs. 3 zur Anwendung kommen. Darüber hinaus sind sie nicht verpflichtet, die Identität einer Auskunftsperson preiszugeben oder in ihrer Funktion als Kontrollkommission wahrgenommenes gerichtlich strafbares Verhalten oder Dienstpflichtverletzungen anzuzeigen.
+(4) Die Kontrollkommission besteht aus fünf Mitgliedern, von denen jeweils eines für die Dauer eines Jahres den Vorsitz ausübt und die sich jedes Jahr in der Vorsitzführung abwechseln. Die Mitglieder der Kontrollkommission sind bei der Besorgung ihrer Aufgaben unabhängig und weisungsfrei. Sie unterliegen der Amtsverschwiegenheit sowie den sonstigen Geheimhaltungspflichten, die im Zusammenhang mit der Wahrnehmung der Tätigkeiten der Organisationseinheiten gemäß § 1 Abs. 3 zur Anwendung kommen. Darüber hinaus sind sie nicht verpflichtet, die Identität einer Auskunftsperson preiszugeben oder in ihrer Funktion als Kontrollkommission wahrgenommenes gerichtlich strafbares Verhalten oder Dienstpflichtverletzungen anzuzeigen.
 (5) (Verfassungsbestimmung) Die Mitglieder der Kontrollkommission werden auf Vorschlag des Hauptausschusses vom Nationalrat in Anwesenheit von mindestens der Hälfte der Mitglieder mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen für eine Funktionsperiode von zehn Jahren gewählt; eine Wiederwahl ist unzulässig. Sie leisten vor Antritt ihres Amtes dem Bundespräsidenten die Angelobung. Bei Wegfall der Voraussetzungen (§ 17b Abs. 1 und 2) können die Mitglieder durch Beschluss des Nationalrats in Anwesenheit von mindestens der Hälfte der Mitglieder mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen abberufen werden.
 (6) Die Kontrollkommission entscheidet, sofern gesetzlich nichts anderes bestimmt ist, einstimmig, wobei eine Stimmenthaltung nicht zulässig ist, und hat nähere Regelungen zu ihrem Zusammenwirken, insbesondere über die Reihenfolge der Vorsitzenden, die Vertretung des Vorsitzenden im Verhinderungsfall und die Einberufung von Sitzungen, in einer Geschäftsordnung zu treffen.
 
@@ -329,7 +329,7 @@ __________________
 begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 1 000 Euro, im Wiederholungsfall mit Geldstrafe bis zu 4 600 Euro, im Falle ihrer Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu vier Wochen zu bestrafen. § 86 SPG gilt.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40238328","since":"2021-10-29","amended_by":"BGBl. I Nr. 190/2021"} -->
+<!-- {"label":"§ 18","id":"NOR40250776","since":"2023-02-25","amended_by":"BGBl. I Nr. 8/2023"} -->
 
 **Inkrafttreten**
 § 18. (1) Dieses Bundesgesetz tritt mit 1. Juli 2016 in Kraft.
@@ -339,6 +339,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 1 000 Euro, im
 (5) Der Titel, die §§ 1 und 2 samt Überschrift, § 2a Abs. 1, 4 und 7, die §§ 2b bis 4 samt Überschriften, § 6, die §§ 6a bis 8 samt Überschriften, das 2a. Hauptstück samt Überschrift, § 9 Abs. 2, § 10 samt Überschrift, § 11 Abs. 1, 1a und 3, § 12, § 13 Abs. 1, § 14, § 15 Abs. 1 und 3, § 16 Abs. 1 und 2, § 17 samt Überschrift, § 17a Abs. 1, 3, 4 und 6 samt Überschrift, die §§ 17b bis 17e samt Überschriften sowie die Überschriften zum 2., 3., 4., 4a und 5. Hauptstück in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2021 treten mit 1. Dezember 2021 in Kraft.
 (6) (Verfassungsbestimmung) § 17a Abs. 2 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2021 tritt mit 1. Dezember 2021 in Kraft.
 (7) § 11 Abs. 1 Z 5 und 7 in der Fassung des Bundesgesetzes BGBl. I. Nr. 190/2021 (Anm.: richtig: BGBl. I Nr. 190/2021) tritt mit dem auf den Tag der Kundmachung folgenden Monatsersten in Kraft.
+(8) § 17a Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2023 tritt nach Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40180158","since":"2016-07-01"} -->
