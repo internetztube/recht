@@ -37,27 +37,27 @@ language_status: "official"
 (7) Für Zwecke der Eintragung der Kapitalerhöhung in das Firmenbuch sind die nach handelsrechtlichen Grundsätzen aufgestellten und geprüften Jahresabschlüsse der TIG, des FFF und des BIT vorzulegen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40225092","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
+<!-- {"label":"§ 3","id":"NOR40250779","since":"2023-02-25","amended_by":"BGBl. I Nr. 10/2023"} -->
 
 **Aufgaben der Gesellschaft**
-§ 3. (1) Aufgabe der Gesellschaft ist die Förderung von Forschung, Technologie, Entwicklung, Innovation und Digitalisierung (FTEI+D) zum Nutzen Österreichs.
-(2) Die Gesellschaft ist zur Durchführung und Abwicklung von jeglichen Maßnahmen und Tätigkeiten auf nationaler und internationaler Ebene, die der FTEI+D dienen, berechtigt. Dazu zählen insbesondere:
+§ 3. (1) Hauptaufgabe der Gesellschaft ist die Förderung von Forschung, Technologie, Entwicklung, Innovation und Digitalisierung (FTEI+D) zum Nutzen Österreichs. Darüber hinaus können der Gesellschaft im öffentlichen Interesse liegende Förderungsmaßnahmen übertragen werden.
+(2) Die Gesellschaft ist zur Durchführung und Abwicklung von jeglichen Maßnahmen und Tätigkeiten auf nationaler und internationaler Ebene berechtigt. Dazu zählen insbesondere:
 - 1. Förderung von FTEI+D-Vorhaben natürlicher und juristischer Personen;
-- 2. Durchführung und Abwicklung strategischer Fördermaßnahmen und -programme für FTEI+D;
+- 2. Durchführung und Abwicklung strategischer Förderungsmaßnahmen und -programme für FTEI+D;
 - 3. Förderung der Kooperation von Wissenschaft und Wirtschaft;
 - 4. Unterstützung der österreichischen Wirtschaft und Wissenschaft in allen Belangen der Teilnahme an europäischen und internationalen Forschungs- und Technologiekooperationen sowie der Digitalisierung;
 - 5. Vertretung der österreichischen Interessen gegenüber den relevanten europäischen und internationalen Institutionen im Auftrag des Bundes;
 - 6. Unterstützung des Bundes bei der Konzeption und Weiterentwicklung von FTEI+D-Förderungsmaßnahmen und -programmen;
 - 7. Sensibilisierung der Öffentlichkeit für die Bedeutung von FTEI+D;
-- 8. Unterstützung des Bundes bei Beratungsleistungen, Mittlungsleistungen sowie durch Entwicklung, Umsetzung und Monitoring von strategischen und operativen Maßnahmen.
-Die Gesellschaft hat bis zum 30. Juni eines jeden Kalenderjahres über die Maßnahmen und Tätigkeiten im Bereich der Digitalisierung des abgelaufenen Kalenderjahres dem Nationalrat Bericht zu erstatten.
-(3) Die Gesellschaft hat bei Erfüllung ihrer Aufgaben die Grundsätze der Wirtschaftlichkeit, Sparsamkeit und Zweckmäßigkeit zu beachten.
+- 8. Unterstützung des Bundes bei Beratungsleistungen, Mittlungsleistungen sowie durch Entwicklung, Umsetzung und Monitoring von strategischen und operativen Maßnahmen;
+- 9. Die Abwicklung sonstiger, im öffentlichen Interesse liegender Förderungsmaßnahmen, die der Gesellschaft durch Gesetz oder Vertrag übertragen werden.
+Die Gesellschaft hat bis zum 30. Juni eines jeden Kalenderjahres über die Maßnahmen und Tätigkeiten im Bereich der Digitalisierung des abgelaufenen Kalenderjahres dem Nationalrat Bericht zu erstatten.(3) Die Gesellschaft hat bei Erfüllung ihrer Aufgaben die Grundsätze der Wirtschaftlichkeit, Sparsamkeit und Zweckmäßigkeit zu beachten.
 (4) Bei der Bestellung der Organe und Beiräte ist der Frage eines ausgewogenen Geschlechterverhältnisses besondere Beachtung zu schenken.
 (5) Von Ruhe- und Versorgungsgenüssen aus direkten Leistungszusagen der Gesellschaft, soweit diese die Höhe der jeweils geltenden monatlichen Höchstbeitragsgrundlage (§ 45 ASVG) überschreiten, ist von der Gesellschaft, für jene Anteile, welchen den aus dem ASVG stammenden Teil übersteigen, ein Pensionssicherungsbeitrag nach Maßgabe folgender Bestimmungen einzubehalten:
-- 1. 5% für jenen Teil des Ruhe- und Versorgungsgenusses, der über 100% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 150% der monatlichen Höchstbeitragsgrundlage beträgt,
-- 2. 10% für jenen Teil des Ruhe- und Versorgungsgenusses, der über 150% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 200% der monatlichen Höchstbeitragsgrundlage beträgt,
-- 3. 20% für jenen Teil des Ruhe- und Versorgungsgenusses, der über 200% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 300% der monatlichen Höchstbeitragsgrundlage beträgt und
-- 4. 25% für jenen Teil des Ruhe- und Versorgungsgenusses, der über 300% der monatlichen Höchstbeitragsgrundlage liegt.
+1. 5% für jenen Teil des Ruhe- und Versorgungsgenusses, der über 100% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 150% der monatlichen Höchstbeitragsgrundlage beträgt,
+2. 10% für jenen Teil des Ruhe- und Versorgungsgenusses, der über 150% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 200% der monatlichen Höchstbeitragsgrundlage beträgt,
+3. 20% für jenen Teil des Ruhe- und Versorgungsgenusses, der über 200% der monatlichen Höchstbeitragsgrundlage liegt, aber nicht mehr als 300% der monatlichen Höchstbeitragsgrundlage beträgt und
+4. 25% für jenen Teil des Ruhe- und Versorgungsgenusses, der über 300% der monatlichen Höchstbeitragsgrundlage liegt.
 Dies gilt auch für Sonderzahlungen.
 (6) Bezugsberechtigte von Ruhe- und Versorgungsbezügen aus direkten Leistungszusagen von Tochtergesellschaften der Gesellschaft, die der Kontrolle des Rechnungshofs unterliegen, haben, soweit diese Ruhe- und Versorgungsbezüge die Höhe der jeweils geltenden monatlichen Höchstbeitragsgrundlage (§ 45 ASVG) überschreiten, für jene Anteile, welchen den aus dem ASVG stammenden Teil übersteigen, einen Pensionssicherungsbeitrag an jene Tochtergesellschaft zu leisten, von der sie diese Bezüge beziehen. Dieser Pensionssicherungsbeitrag ist von der auszahlenden Tochtergesellschaft einzubehalten, seine Höhe bestimmt sich nach Abs. 6.
 
@@ -71,16 +71,17 @@ Dies gilt auch für Sonderzahlungen.
 (4) Die Gesellschaft, deren Errichtungserklärung die Gewährung langfristiger Investitionskredite für Forschungszwecke an die gewerbliche Wirtschaft in Österreich als einen Hauptzweck der Gesellschaft vorzusehen hat, ist berechtigt, Darlehen gemäß § 5 Abs. 2 Z 2 des Bundesgesetzes über die Verwaltung der ERP-Counterpart-Mittel (ERP-Fonds-Gesetz), BGBl. Nr. 207/1962, zuletzt geändert durch BGBl. I Nr. 133/2003, zu erhalten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40225094","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
+<!-- {"label":"§ 5","id":"NOR40250780","since":"2023-02-25","amended_by":"BGBl. I Nr. 10/2023"} -->
 
 **Finanzierung**
-§ 5. Die Finanzierung der Gesellschaft erfolgt aus:
+§ 5. (1) Die Finanzierung der Gesellschaft erfolgt aus:
 - 1. Zuwendungen, die ihr der Bund aufgrund einer Finanzierungsvereinbarung gemäß §§ 5 ff des Forschungsfinanzierungsgesetzes (FoFinaG), BGBl. I Nr. 75/2020, zur Umsetzung der operationellen Maßnahmen, sowie zur Deckung der damit einhergehenden administrativen Aufwendungen leistet (operationellen und administrativen Kosten);
 - 2. Zuwendungen durch den Bund zur Deckung der administrativen Aufwendungen, die ihr in Erfüllung von Aufgaben außerhalb der Z 1 entstehen;
 - 3. Entgelten für die Erbringung von Leistungen an Dritte;
 - 4. Einnahmen aus Beauftragungsverträgen;
 - 5. sonstigen öffentlichen oder privaten Zuwendungen und
 - 6. sonstigen Einnahmen.
+(2) Der Abschluss von Beauftragungsverträgen gemäß Abs. 1 Z 4 für Abwicklungen gemäß § 3 Abs. 2 Z 9 mit Dritten oder mit dem Bund, sofern dieser dabei nicht durch einen der Eigentümervertreter gemäß § 1 Abs. 2 selbst vertreten wird, bedarf der einvernehmlichen Zustimmung der Bundesministerin oder des Bundesministers für Arbeit und Wirtschaft sowie der Bundesministerin oder des Bundesministers für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40225095","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
@@ -176,7 +177,7 @@ Dies gilt auch für Sonderzahlungen.
 § 16. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf beide Geschlechter in gleicher Weise.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40227887","since":"2020-12-16","amended_by":"BGBl. I Nr. 135/2020"} -->
+<!-- {"label":"§ 17","id":"NOR40250781","since":"2023-02-25","amended_by":"BGBl. I Nr. 10/2023"} -->
 
 **Inkraft- und Außerkrafttreten**
 § 17. (1) Dieses Bundesgesetz tritt mit 1. September 2004 in Kraft.
@@ -184,6 +185,7 @@ Dies gilt auch für Sonderzahlungen.
 (3) § 1 Abs. 7 sowie § 9 Abs. 4 in der Fassung des Datenschutz-Anpassungsgesetzes 2018 – Wissenschaft und Forschung, BGBl. I Nr. 31/2018, treten mit 25. Mai 2018 in Kraft.
 (4) § 1 Abs. 1 bis 3, § 3 Abs. 2 Z 2, § 4 Abs. 2, § 5 Z 1, 2 und 5, § 6 Abs. 2, § 7 Abs. 1 und 3, § 8 samt Überschrift, § 10 Abs. 1, 3 und 3a, § 11 Abs. 1 und 5,§ 14 Abs. 2 und 3 sowie § 18 Z 3, 4 und 5 in der Fassung der Forschungsfinanzierungsnovelle 2020, BGBl. I Nr. 75/2020, treten mit 1. Jänner 2021 in Kraft. § 14 Abs. 5 in der Fassung des genannten Bundesgesetzes tritt nicht in Kraft.
 (5) § 10 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2020 tritt mit 1. Jänner 2021 in Kraft.
+(6) § 3 Abs. 1 und Abs. 2 und § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40225102","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
