@@ -694,14 +694,15 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 § 57a. Richterinnen, Richter, Staatsanwältinnen und Staatsanwälte haben als Vorgesetzte ihren Mitarbeiterinnen und Mitarbeitern und als Mitarbeiterinnen oder Mitarbeiter ihren Vorgesetzten sowie einander mit Achtung zu begegnen und zu einem guten Funktionieren der dienstlichen Zusammenarbeit beizutragen. Sie haben im Umgang mit ihren Kolleginnen und Kollegen sowie Mitarbeiterinnen und Mitarbeitern Verhaltensweisen oder das Schaffen von Arbeitsbedingungen zu unterlassen, die deren menschliche Würde verletzen oder dies bezwecken oder sonst diskriminierend sind.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR12094610","since":"1988-01-01","amended_by":"BGBl. Nr. 641/1987"} -->
+<!-- {"label":"§ 58","id":"NOR40251048","since":"2023-02-25","amended_by":"BGBl. I Nr. 6/2023"} -->
 
 **Amtsverschwiegenheit**
-§ 58. (1) Der Richter ist über alle ihm ausschließlich aus seiner amtlichen Tätigkeit bekanntgewordenen Tatsachen, deren Geheimhaltung im Interesse der Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit, der umfassenden Landesverteidigung, der auswärtigen Beziehungen, im wirtschaftlichen Interesse einer Körperschaft des öffentlichen Rechts, zur Vorbereitung einer Entscheidung oder im überwiegenden Interesse der Parteien geboten ist, gegenüber jedermann, dem er über solche Tatsachen nicht eine dienstliche Mitteilung zu machen hat, zur Verschwiegenheit verpflichtet.
-(2) Hat der Richter vor Gericht oder vor einer Verwaltungsbehörde auszusagen und läßt sich aus der Ladung erkennen, daß der Gegenstand der Aussage der Amtsverschwiegenheit unterliegen könnte, so hat er dies seiner Dienstbehörde zu melden. Die Dienstbehörde hat zu entscheiden, ob der Richter von der Pflicht zur Amtsverschwiegenheit zu entbinden ist. Sie hat dabei das Interesse an der Geheimhaltung gegen das Interesse an der Aussage abzuwägen, wobei der Zweck des Verfahrens sowie der dem Richter allenfalls drohende Schaden zu berücksichtigen sind. Die Dienstbehörde kann die Entbindung unter der Voraussetzung aussprechen, daß die Öffentlichkeit von dem Teil der Aussage, der den Gegenstand der Entbindung bildet, ausgeschlossen wird.
-(3) Läßt sich aus der Ladung nicht erkennen, daß der Gegenstand der Aussage der Amtsverschwiegenheit unterliegen könnte, und stellt sich dies erst bei der Vernehmung des Richters heraus, so hat der Richter die Beantwortung weiterer Fragen zu verweigern. Bei fortdauerndem Interesse an der Aussage hat das Gericht oder die Verwaltungsbehörde die Entbindung des Richters von der Pflicht zur Amtsverschwiegenheit bei der Dienstbehörde zu beantragen. Die Dienstbehörde hat die Entscheidung nach den im Abs. 2 festgelegten Grundsätzen zu treffen.
+§ 58. (1) Die Richterin oder der Richter sowie die Staatsanwältin oder der Staatsanwalt ist über alle ihr oder ihm ausschließlich aus ihrer oder seiner amtlichen Tätigkeit bekanntgewordenen Tatsachen, deren Geheimhaltung im Interesse der Aufrechterhaltung der öffentlichen Ruhe, Ordnung und Sicherheit, der umfassenden Landesverteidigung, der auswärtigen Beziehungen, im wirtschaftlichen Interesse einer Körperschaft des öffentlichen Rechts, zur Vorbereitung einer Entscheidung oder im überwiegenden Interesse der Parteien geboten ist, gegenüber jedermann, dem sie oder er über solche Tatsachen nicht eine dienstliche Mitteilung zu machen hat, zur Verschwiegenheit verpflichtet.
+(2) Hat die Richterin oder der Richter oder die Staatsanwältin oder der Staatsanwalt vor Gericht oder vor einer Verwaltungsbehörde auszusagen und lässt sich aus der Ladung erkennen, dass der Gegenstand der Aussage der Amtsverschwiegenheit unterliegen könnte, so hat sie oder er dies ihrer oder seiner Dienstbehörde zu melden. Die Dienstbehörde hat zu entscheiden, ob die Richterin oder der Richter oder die Staatsanwältin oder der Staatsanwalt von der Pflicht zur Amtsverschwiegenheit zu entbinden ist. Sie hat dabei das Interesse an der Geheimhaltung gegen das Interesse an der Aussage abzuwägen, wobei der Zweck des Verfahrens sowie der der Richterin oder dem Richter oder der Staatsanwältin oder dem Staatsanwalt allenfalls drohende Schaden zu berücksichtigen sind. Die Dienstbehörde kann die Entbindung unter der Voraussetzung aussprechen, dass die Öffentlichkeit von dem Teil der Aussage, der den Gegenstand der Entbindung bildet, ausgeschlossen wird.
+(3) Lässt sich aus der Ladung nicht erkennen, dass der Gegenstand der Aussage der Amtsverschwiegenheit unterliegen könnte, und stellt sich dies erst bei der Vernehmung der Richterin oder des Richters oder der Staatsanwältin oder des Staatsanwalts heraus, so hat sie oder er die Beantwortung weiterer Fragen zu verweigern. Bei fortdauerndem Interesse an der Aussage hat das Gericht oder die Verwaltungsbehörde die Entbindung der Richterin oder des Richters oder der Staatsanwältin oder des Staatsanwalts von der Pflicht zur Amtsverschwiegenheit bei der Dienstbehörde zu beantragen. Die Dienstbehörde hat die Entscheidung nach den im Abs. 2 festgelegten Grundsätzen zu treffen.
 (4) Die Pflicht zur Amtsverschwiegenheit besteht im Verhältnis außer Dienst und im Ruhestand sowie nach Auflösung des Dienstverhältnisses unverändert fort.
-(5) Der Richter darf seine Ansicht über die von ihm zu erledigenden Rechtssachen außerdienstlich nicht äußern.
+(5) Die Richterin oder der Richter sowie die Staatsanwältin oder der Staatsanwalt darf ihre oder seine Ansicht über die von ihr oder ihm zu erledigenden Rechtssachen außerdienstlich nicht äußern.
+(6) Eine Meldung oder Hinweisgebung gemäß § 58b zweiter Satz gilt als amtliche Mitteilung im Sinne des Abs. 1 und stellt keine Verletzung der Verschwiegenheitspflicht gemäß § 4 des Informationssicherheitsgesetzes – InfoSiG, BGBl. I Nr. 23/2002, dar. Die Richterin oder der Richter sowie die Staatsanwältin oder der Staatsanwalt, die oder der nachweislich ausreichend über den Umgang mit klassifizierten Informationen unterwiesen wurde, hat unbeschadet dessen den gesetzlichen Handlungsanweisungen des Geheimschutzes Folge zu leisten.
 
 ## § 58a
 <!-- {"label":"§ 58a","id":"NOR12103656","since":"1988-05-01","amended_by":"BGBl. Nr. 230/1988"} -->
@@ -709,10 +710,10 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 § 58a. Der Richter ist verpflichtet, ihm zugeteilte Richteramtsanwärter und Rechtspraktikanten vorschriftsmäßig auszubilden. Einem Richter dürfen nicht mehr als zwei Richteramtsanwärter oder Rechtspraktikanten gleichzeitig zur Ausbildung zugeteilt sein.
 
 ## § 58b
-<!-- {"label":"§ 58b","id":"NOR40134082","since":"2012-01-01","amended_by":"BGBl. I Nr. 140/2011"} -->
+<!-- {"label":"§ 58b","id":"NOR40251049","since":"2023-02-25","amended_by":"BGBl. I Nr. 6/2023"} -->
 
 **Schutz vor Benachteiligung**
-§ 58b. Die Richterin oder der Richter sowie die Staatsanwältin oder der Staatsanwalt, die oder der im guten Glauben den begründeten Verdacht einer in § 4 Abs. 1 des Bundesgesetzes über die Einrichtung und Organisation des Bundesamts zur Korruptionsprävention und Korruptionsbekämpfung, BGBl. I Nr. 72/2009, genannten strafbaren Handlung meldet, darf durch die Vertreterin oder den Vertreter des Dienstgebers als Reaktion auf eine solche Meldung nicht benachteiligt werden. Dasselbe gilt, wenn die Richterin oder der Richter sowie die Staatsanwältin oder der Staatsanwalt von ihrem oder seinem Melderecht gemäß § 5 des Bundesgesetzes über die Einrichtung und Organisation des Bundesamts zur Korruptionsprävention und Korruptionsbekämpfung Gebrauch macht.
+§ 58b. Die Richterin oder der Richter sowie die Staatsanwältin oder der Staatsanwalt, die oder der im guten Glauben den begründeten Verdacht einer in § 4 Abs. 1 des Gesetzes über das Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung – BAKG, BGBl. I Nr. 72/2009, genannten strafbaren Handlung oder einen Hinweis gemäß dem HinweisgeberInnenschutzgesetz – HSchG, BGBl. I Nr. 6/2023, gibt, darf durch die Vertreterin oder den Vertreter des Dienstgebers als Reaktion auf eine solche Meldung oder Hinweisgebung nicht benachteiligt werden. Dasselbe gilt, wenn die Richterin oder der Richter sowie die Staatsanwältin oder der Staatsanwalt von ihrem oder seinem Melderecht gemäß § 5 BAKG oder von ihrem oder seinem Recht auf Hinweisgebung gemäß § 6 HSchG an die gemäß § 12 HSchG zuständige interne Stelle oder an die gemäß § 15 Abs. 1 und 3 HSchG zuständige externe Stelle oder gemäß § 14 Abs. 2 HSchG Gebrauch macht. Das 4. Hauptstück des HSchG ist sinngemäß auf Personen im Zusammenhang mit Meldungen oder Hinweisgebungen nach diesem Paragraphen anzuwenden.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR40249643","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
@@ -802,7 +803,7 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 - 5. Besitz eines Bescheides nach § 14 Abs. 1 oder 2 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970.
 
 ## § 64b
-<!-- {"label":"§ 64b","id":"NOR40171953","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 64b","id":"NOR40251050","since":"2023-02-25","amended_by":"BGBl. I Nr. 6/2023"} -->
 
 **Dienstweg**
 § 64b. (1) Der Richter hat Anbringen, die sich auf sein Dienstverhältnis oder auf Rechte und Pflichten aus dem Dienstverhältnis beziehen, beim Präsidenten (Vorsteher) des Gerichtes, bei dem er tätig ist, einzubringen. Dieser hat das Anbringen unverzüglich weiterzuleiten.
@@ -811,6 +812,7 @@ tätig zu werden, wenn die Ausübung dieser Tätigkeit geeignet ist, das Vertrau
 - 2. Säumnisbeschwerden und Fristsetzungsanträge,
 - 3. Anträge auf Wiederaufnahme des Verfahrens und auf Wiedereinsetzung in den vorigen Stand.
 (3) Im Disziplinar- und im Dienstgerichtsverfahren ist der Dienstweg nicht einzuhalten; ebenso nicht bei Beschwerden an den Verfassungsgerichtshof und Revisionen an den Verwaltungsgerichtshof.
+(4) Meldungen und Hinweisgebungen gemäß § 58b zweiter Satz können ohne Einhaltung des Dienstweges eingebracht werden.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR40048383","since":"2003-12-31","amended_by":"BGBl. I Nr. 130/2003"} -->
@@ -2696,7 +2698,7 @@ Es beträgt:
 § 211b. Bei Bediensteten, bei denen das Besoldungsdienstalter nach § 12 GehG festgesetzt wird, sind Zeiten der Gerichtspraxis als Zeiten nach § 12 Abs. 3 GehG anrechenbar, soweit sie die Dauer nach § 5 Abs. 2 des Rechtspraktikantengesetzes (RPG), BGBl. Nr. 644/1987, überschreiten.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR40249665","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 212","id":"NOR40251051","since":"2023-02-25","amended_by":"BGBl. I Nr. 6/2023"} -->
 
 **7. Teil**
 **Inkrafttreten und Vollziehung**
@@ -2900,6 +2902,7 @@ anzuwenden und
 - 1. § 2a Abs. 5, § 3 Abs. 1 und 2, § 7 Abs. 4 bis 6, § 16 Abs. 3a, § 19a samt Überschrift, § 26 Abs. 1, § 32 Abs. 1, 2, 4a und 4b, § 32b samt Überschrift, § 33 Abs. 4, § 34 samt Überschrift, § 47 Abs. 5 und 6, § 48 Abs. 3 Z 2, § 66 Abs. 1 und 12, § 67 Z 1 und 2, § 68, § 71 Abs. 4, § 75c Abs. 1 Z 1 und Abs. 7, § 76a Abs. 2, Abs. 3 Z 1 und Abs. 6, § 76b Abs. 1 Z 1, § 76d Abs. 4, § 76j samt Überschrift, § 100 Abs. 1 Z 6, § 168 Abs. 2, § 169a, § 170 Abs. 1, § 175 Abs. 1 Z 6, § 186 Abs. 2a, 3 und 3a und § 190 Abs. 1, Abs. 2 Z 2 und Abs. 7, § 192, § 197 Abs. 2, § 198 und § 200 Abs. 1 sowie der Entfall des § 3 Abs. 4 und des § 35 samt Überschrift mit 1. Jänner 2023,
 - 2. Art. IIa Abs. 2 Z 1 und Abs. 3 sowie Art. VIII samt Überschrift mit 1. April 2023,
 - 3. § 59 Abs. 7, § 204b und § 205 Abs. 1 mit dem der Kundmachung folgenden Tag.
+(77) Art. IIa Abs. 2 Z 2 und Abs. 3, § 58, § 58b und § 64b Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 212a
 <!-- {"label":"§ 212a","id":"NOR40168568","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
@@ -2933,18 +2936,18 @@ anzuwenden und
 Richter im Sinne dieses Bundesgesetzes sind die gemäß Artikel 86 Abs. 1 des Bundes-Verfassungsgesetzes zur Ausübung der Gerichtsbarkeit ernannten Organe.
 
 ## Art. 2a
-<!-- {"label":"Art. 2a","id":"NOR40241203","since":"2021-12-31","amended_by":"BGBl. I Nr. 224/2021"} -->
+<!-- {"label":"Art. 2a","id":"NOR40251046","since":"2023-02-25","amended_by":"BGBl. I Nr. 6/2023"} -->
 
 **Artikel IIa**
 **Staatsanwältinnen und Staatsanwälte**
 (1) Staatsanwältinnen und Staatsanwälte im Sinne dieses Bundesgesetzes sind die in Art. 90a des Bundes-Verfassungsgesetzes genannten Organe.
 (2) Für Staatsanwältinnen und Staatsanwälte enthält der 4. Teil dieses Bundesgesetzes besondere Vorschriften. Darüber hinaus finden insbesondere folgende Bestimmungen dieses Bundesgesetzes auf Staatsanwältinnen und Staatsanwälte Anwendung:
 - 1. die Artikel I, IIa, IV, V und VII,
-- 2. im ersten Teil die Abschnitte I, II, im Abschnitt III die §§ 26 und 32b, Abschnitt V mit Ausnahme von § 52, im Abschnitt VI die §§ 57, 57a, 58a und 58b, im Abschnitt VII die §§ 68a, 72, 76g bis 76i, im Abschnitt VIII §§ 78a und 79,
+- 2. im ersten Teil die Abschnitte I, II, im Abschnitt III die §§ 26 und 32b, Abschnitt V mit Ausnahme von § 52, im Abschnitt VI die §§ 57, 57a, 58, 58a und 58b, im Abschnitt VII die §§ 68a, 72, 76g bis 76i, im Abschnitt VIII §§ 78a und 79,
 - 3. der 2. Teil,
 - 4. im 3. Teil § 170b sowie
 - 5. der 6. und 7. Teil.
-(3) Im Sinne des § 1 Abs. 3 Beamten-Dienstrechtsgesetzes 1979 – BDG 1979, BGBl. Nr. 333/1979, gelten für Staatsanwältinnen und Staatsanwälte der Allgemeine Teil des BDG 1979 mit Ausnahme der §§ 4, 17 bis 19, 22, 43, 43a, 53a, 65 und 78e, des 5. Unterabschnitts und 5a. Unterabschnitts des 6. Abschnitts, des 7. und des 8. Abschnitts.
+(3) Im Sinne des § 1 Abs. 3 Beamten-Dienstrechtsgesetzes 1979 – BDG 1979, BGBl. Nr. 333/1979, gelten für Staatsanwältinnen und Staatsanwälte der Allgemeine Teil des BDG 1979 mit Ausnahme der §§ 4, 17 bis 19, 22, 43, 43a, 46, 53a, 65 und 78e, des 5. Unterabschnitts und 5a. Unterabschnitts des 6. Abschnitts, des 7. und des 8. Abschnitts.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40230439","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
