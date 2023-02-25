@@ -293,12 +293,12 @@ zu einer nicht bedingt nachgesehenen Freiheitsstrafe von mindestens einem Jahr o
 (5) Hinsichtlich der Verarbeitung personenbezogener Daten nach diesem Bundesgesetz besteht kein Widerspruchsrecht gemäß Art. 21 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, sowie kein Recht auf Einschränkung der Verarbeitung gemäß Art. 18 der Datenschutz-Grundverordnung. Darüber sind die Betroffenen in geeigneter Weise zu informieren.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12016990","since":"1998-01-01","amended_by":"BGBl. I Nr. 30/1998"} -->
+<!-- {"label":"§ 24","id":"NOR40251025","since":"2023-02-25","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Ort der Eintragung**
 § 24. (1) Jeder Wahlberechtigte ist in das Wählerverzeichnis des Ortes (der Gemeinde, des Wahlsprengels) einzutragen, wo er am Stichtag seinen Hauptwohnsitz hat. Für im Ausland lebende Wahlberechtigte bestimmt sich der Ort ihrer Eintragung in das Wählerverzeichnis nach den Angaben in der Wählerevidenz.
 (2) Jeder Wahlberechtigte darf in den Wählerverzeichnissen nur einmal eingetragen sein.
-(3) Wahlberechtigte, die zum Präsenz- oder Ausbildungsdienst einberufen oder zum Zivildienst zugewiesen werden, sind, außer im Fall einer Verlegung ihres Hauptwohnsitzes während der Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes, in das Wählerverzeichnis der Gemeinde einzutragen, in der sie vor dem Zeitpunkt, für den sie einberufen oder zugewiesen wurden, ihren Hauptwohnsitz hatten.
+(Anm.: Abs. 3 aufgehoben durch Art. 1 Z 21, BGBl. I Nr. 7/2023)
 (4) Ist ein Wahlberechtigter im Wählerverzeichnis mehrerer Orte (Gemeinden, Wahlsprengel) eingetragen, so ist er unverzüglich aus dem Wählerverzeichnis, in das er zu Unrecht eingetragen wurde, zu streichen. Hiervon sind der Wahlberechtigte und die Gemeinde, in deren Wählerverzeichnis er zu verbleiben hat, unverzüglich zu verständigen.
 
 ## § 25
@@ -1342,7 +1342,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 § 128. Mit der Vollziehung des § 1 Abs. 2 und 3 ist die Bundesregierung, mit der Vollziehung des § 20a Abs. 1, 2, 3 und 8 ist der Bundesminister für europäische und internationale Angelegenheiten, hinsichtlich des Abs. 8 im Einvernehmen mit dem Bundesminister für Inneres, und mit der Vollziehung des § 125 ist der Bundesminister für Finanzen betraut. Mit der Vollziehung der übrigen Bestimmungen ist der Bundesminister für Inneres, hinsichtlich des § 22 im Einvernehmen mit dem Bundesminister für Justiz, hinsichtlich der §§ 20a Abs. 4, 39 Abs. 1, 52 Abs. 8, 76 Abs. 3 und 87 Abs. 2 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten, hinsichtlich der §§ 39 Abs. 8 und 52 Abs. 7 im Einvernehmen mit dem Bundesminister für Arbeit und Wirtschaft und hinsichtlich des § 60 Abs. 2 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und dem Bundesminister für Landesverteidigung betraut.
 
 ## § 129
-<!-- {"label":"§ 129","id":"NOR40245542","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
+<!-- {"label":"§ 129","id":"NOR40250872","since":"2023-02-25","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Inkrafttreten**
 § 129. (1) Dieses Bundesgesetz tritt mit 1. Mai 1993 in Kraft.
@@ -1365,6 +1365,8 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 (11) Die § 23 Abs. 1 bis 3, § 25 Abs. 3, § 26 Abs. 3, die Wortfolge „Ausdrucke“ in der Überschrift zu § 27, § 27 Abs. 1 und 4, § 28 Abs. 3, § 31, § 33 samt Überschrift, § 34 Abs. 2, § 36 Abs. 4, § 39 Abs. 2 und 5, § 40 Abs. 1 und 3, § 42 Abs. 4, § 116 Abs. 2 sowie die Anlage 2 in der Fassung BGBl. I Nr. 106/2016 treten mit 1. Jänner 2018 in Kraft.
 (12) § 23 Abs. 1 und 5, § 27 Abs. 1, § 46 Abs. 1, § 52 Abs. 7 sowie § 106 Abs. 5 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 (13) § 21 Abs. 1, § 35, § 41 Abs. 1, § 52 Abs. 4, die Absatzbezeichnung „(5)“ des bisherigen § 52 Abs. 4, die Absatzbezeichnung „(6)“ des bisherigen § 52 Abs. 5, § 52 Abs. 6, die Absatzbezeichnung „(7)“ des bisherigen § 52 Abs. 6 und die Absatzbezeichnung „(8)“ des bisherigen § 52 Abs. 7, § 69 Abs. 2, § 86 Abs. 5, § 96 Abs. 6, § 126 samt Überschrift, § 128 sowie die Anlage 5 in der Fassung des Wahlrechtsänderungsgesetzes 2022, BGBl. I Nr. 101/2022, treten mit Ablauf des Tages der Kundmachung in Kraft.
+(14) § 2 Abs. 2, § 6 Abs. 6, § 7 Abs. 2, § 8 Abs. 1 bis 3, § 9 Abs. 3, § 13 Abs. 2, § 15 Abs. 2, 3 und 6, § 16 Abs. 2 und 3, § 17 Abs. 1 und 3, § 19 Abs. 3 und 5, § 20 samt Überschrift, § 20a Abs. 4 Z 2, § 23 Abs. 1, § 24 Abs. 1 sowie die Absatzbezeichnung „(3)“ des bisherigen § 24 Abs. 4, § 25 Abs. 2 bis 5, § 26, § 27 Abs. 1 und 5, § 30 Abs. 1, die Absatzbezeichnung „(1)“ des bisherigen § 31 sowie § 31 Abs. 2, § 33 samt Überschrift, § 34 Abs. 2, § 35 Abs. 1, § 36 Abs. 3, § 38 Abs. 2, § 39 Abs. 1 und 3 bis 5, § 40 Abs. 1 und 4 bis 7, § 42 Abs. 3, § 43 Abs. 1 Z 2, § 49 Abs. 5, 6 und 8, § 52 Abs. 2 und 4, § 52 Abs. 6 und 7 im Wortlaut der Novellierungsanordnung Z 49 des Wahlrechtsänderungsgesetzes 2023, BGBl. I Nr. 7/2023, § 54, § 56 Abs. 1, § 57 Abs. 4 und 6, § 60 Abs. 2 und 3 bis 6, § 61 Abs. 1, § 62 Abs. 3 und 4, § 64 Abs. 1 und 3, § 65 Abs. 1, § 66 Abs. 1 bis 6, § 68 Abs. 1, § 69, § 70 Abs. 1, § 71 Abs. 1, § 72 samt Überschrift, § 73 samt Überschrift, § 74, § 75 Abs. 2 und 4, § 81 Abs. 2, § 84 Abs. 1, die Absatzbezeichnungen „(4)“, „(5)“, „(6)“ und „(7)“ der bisherigen § 84 Abs. 3, 4, 5 und 6, § 84 Abs. 3 (neu), 4 (neu) und 6 (neu), § 85 Abs. 2, 3 und 9, § 86 Abs. 1, 2, und 5, § 87 Abs. 4, § 88 § 89 samt Überschrift, § 90 Abs. 1, 2 und 5, § 96 Abs. 1 und 2, § 106 Abs. 4, 6 und 7, § 107 Abs. 9, § 111 Abs. 3, § 124 Abs. 1 und 2, § 127 Z 2, sowie die Anlagen 2 bis 4 und 6 bis 8 in der Fassung des Wahlrechtsänderungsgesetzes 2023 treten mit 1. Jänner 2024 in Kraft. Zugleich tritt der bisherige § 84 Abs. 7 außer Kraft.
+(15) § 52 Abs. 6 und 7 im Wortlaut der Novellierungsanordnung Z 49 des Wahlrechtsänderungsgesetzes 2023 tritt mit Ablauf des 31. Dezember 2027 außer Kraft und § 52 Abs. 6 und 7 im Wortlaut der Novellierungsanordnung Z 50 des Wahlrechtsänderungsgesetzes 2023 tritt mit 1. Jänner 2028 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40188355","since":"2017-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
