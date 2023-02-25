@@ -170,10 +170,10 @@ eingegangen wurde, gilt eine befristete Fortsetzung des Dienstverhältnisses nic
 Z 6 ist auf jene Dienststellen im Bereich des Bundesministeriums für Landesverteidigung nicht anzuwenden, durch deren Anführung im Personalverzeichnis militärische Geheimnisse verletzt werden könnten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40212486","since":"2019-01-01","amended_by":"BGBl. I Nr. 102/2018"} -->
+<!-- {"label":"§ 5","id":"NOR40251039","since":"2023-02-25","amended_by":"BGBl. I Nr. 6/2023"} -->
 
 **Allgemeine Dienstpflichten und Pflichtenangelobung**
-§ 5. (1) § 43, § 43a, § 45a, § 45b, § 46 Abs. 1 bis 4, § 47, § 53, § 53a, § 54 Abs. 1 und 2 und die §§ 55 bis 59 BDG 1979, BGBl. Nr. 333, sind anzuwenden. Bei der Anwendung des § 56 Abs. 4 BDG 1979 tritt in Z 1 an die Stelle einer Herabsetzung nach § 50f BDG 1979 eine Wiedereingliederungsteilzeit nach § 20c und in Z 3 an die Stelle eines Karenzurlaubes nach § 75c BDG 1979 ein Karenzurlaub nach § 29e.
+§ 5. (1) § 43, § 43a, § 45a, § 45b, § 46 Abs. 1 bis 4 und Abs. 6, § 47, § 53, § 53a, § 54 Abs. 1, 2 und 4 und die §§ 55 bis 59 BDG 1979, BGBl. Nr. 333, sind anzuwenden. Bei der Anwendung des § 56 Abs. 4 BDG 1979 tritt in Z 1 an die Stelle einer Herabsetzung nach § 50f BDG 1979 eine Wiedereingliederungsteilzeit nach § 20c und in Z 3 an die Stelle eines Karenzurlaubes nach § 75c BDG 1979 ein Karenzurlaub nach § 29e.
 (2) Die für bestimmte Verwaltungszweige erlassenen Sondervorschriften binden auch die dort verwendeten Vertragsbediensteten.
 (3) Der Vertragsbedienstete hat beim Dienstantritt durch Handschlag zu geloben, die Gesetze der Republik Österreich zu befolgen und alle mit seinem Dienst verbundenen Pflichten treu und gewissenhaft zu erfüllen.
 
@@ -1499,10 +1499,10 @@ auf die Unterrichtsverpflichtung anzurechnen.
 (5) Die Vertragslehrperson unterliegt für die Dauer einer Verwendung gemäß Abs. 3, soweit sie nicht in der Ausübung des Lehramtes besteht, den für die Bediensteten dieser Dienststelle geltenden Bestimmungen über die dienstliche Tätigkeit, die Pflichten, die Feiertagsruhe und den Urlaub.
 
 ## § 41a
-<!-- {"label":"§ 41a","id":"NOR40160599","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+<!-- {"label":"§ 41a","id":"NOR40251040","since":"2023-02-25","amended_by":"BGBl. I Nr. 6/2023"} -->
 
 **Amtsverschwiegenheit, Meldepflichten, Nebenbeschäftigung**
-§ 41a. (1) Auf Lehrpersonen, die Privatschulen zur Dienstleistung zugewiesen sind, ist § 46 BDG 1979 mit der Maßgabe anzuwenden, dass sie auch über Tatsachen, deren Geheimhaltung im Interesse der Privatschule geboten ist, Stillschweigen zu bewahren haben.
+§ 41a. (1) Auf Lehrpersonen, die Privatschulen zur Dienstleistung zugewiesen sind, ist § 46 Abs. 1 bis 4 und 6 BDG 1979 mit der Maßgabe anzuwenden, dass sie auch über Tatsachen, deren Geheimhaltung im Interesse der Privatschule geboten ist, Stillschweigen zu bewahren haben. Eine Meldung gemäß § 5 des Gesetzes über das Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung – BAKG, BGBl. I Nr. 72/2009, oder eine Hinweisgebung gemäß § 6 des HinweisgeberInnenschutzgesetzes – HSchG, BGBl. I Nr. 6/2023, an die gemäß § 12 HSchG zuständige interne Stelle oder an die gemäß § 15 Abs. 1 und 3 HSchG zuständige externe Stelle oder gemäß § 14 Abs. 2 HSchG stellt keine Verletzung der Geheimhaltungsverpflichtung gemäß dem ersten Satz dar.
 (2) Die während der Hauptferien beurlaubte Vertragslehrperson hat für ihre Erreichbarkeit angemessene Vorsorge zu treffen. Eine Vertragslehrperson in der Funktion Schulleitung hat diese Vorsorge auch für die Zeit der Weihnachts-, Semester- und Osterferien zu treffen. Die gerechtfertigt vom Dienst abwesende Vertragslehrperson hat die Aufenthaltnahme außerhalb des Wohnsitzes der unmittelbar vorgesetzten Dienststelle zu melden.
 (3) § 56 BDG 1979 ist auf Vertragslehrpersonen mit der Maßgabe anzuwenden, dass der Betrieb einer Privatschule oder einer Privatlehr- und Erziehungsanstalt sowie die Erteilung des Privatunterrichtes an Schülerinnen oder Schüler der eigenen Schule und die Aufnahme solcher Schüler in Kost und Quartier der vorhergehenden Genehmigung der Personalstelle bedarf.
 
@@ -2006,13 +2006,13 @@ gewährt werden. Die Zeit der Freistellung nach Z 2 ist für Rechte, die von der
 (2) Jede Vertragshochschullehrperson hat das Recht, eigene wissenschaftlich-berufsfeldbezogene oder künstlerische Arbeiten selbstständig zu veröffentlichen. Bei der Veröffentlichung der Ergebnisse der Forschung sind Vertragshochschullehrpersonen, die einen eigenen wissenschaftlichen oder künstlerischen Beitrag zu dieser Arbeit geleistet haben, als Mitautorinnen oder Mitautoren zu nennen.
 
 ## § 48n
-<!-- {"label":"§ 48n","id":"NOR40249728","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 48n","id":"NOR40251041","since":"2023-02-25","amended_by":"BGBl. I Nr. 6/2023"} -->
 
 **Sonderbestimmungen**
 § 48n. (1) Auf Vertragshochschullehrpersonen ist § 27a Abs. 4 nicht anzuwenden.
 (2) Auf die Vertragshochschullehrperson sind mit folgenden Maßgaben anzuwenden:
 - 1. § 5 Abs. 1 in Verbindung mit den §§ 45a und 45b BDG 1979 (Mitarbeitergespräch, Teamarbeitsbesprechung) mit der Maßgabe, dass als Vorgesetzte oder Vorgesetzter je nach organisatorischer Zuordnung neben der Institutsleiterin oder dem Institutsleiter auch die Vizerektorin, der Vizerektor, die Rektorin oder der Rektor in Betracht kommt;
-- 2. § 5 Abs. 1 in Verbindung mit § 46 Abs. 1 bis 4 BDG 1979 (Amtsverschwiegenheit) mit der Maßgabe, dass auch über Tatsachen, deren Geheimhaltung im Interesse des privaten Trägers geboten ist, Stillschweigen zu bewahren ist;
+- 2. § 5 Abs. 1 in Verbindung mit § 46 Abs. 1 bis 4 und 6 BDG 1979 (Amtsverschwiegenheit) mit der Maßgabe, dass auch über Tatsachen, deren Geheimhaltung im Interesse des privaten Trägers geboten ist, Stillschweigen zu bewahren ist; eine Meldung gemäß § 5 BAKG oder eine Hinweisgebung gemäß § 6 HSchG an die gemäß § 12 HSchG zuständige interne Stelle oder an die gemäß § 15 Abs. 1 und 3 HSchG zuständige externe Stelle oder gemäß § 14 Abs. 2 HSchG stellt keine Verletzung der Geheimhaltungsverpflichtung gemäß dem ersten Satz dar;
 - 3. § 27e Abs. 1 (Erholungsurlaub) mit der Maßgabe, dass die Vereinbarung über den Verbrauch des Erholungsurlaubes nicht der Terminisierung der Lehrveranstaltungsstunden (§ 48h Abs. 2) widersprechen darf, im Übrigen aber nicht an die lehrveranstaltungsfreie Zeit gebunden ist; einem Urlaubstag entsprechen dabei acht Stunden;
 - 4. § 20 mit der Maßgabe, dass § 47a, § 48 Abs. 1, Abs. 2 dritter Satz, Abs. 2a erster und zweiter Satz und Abs. 3 bis 6, die §§ 48a bis 48e und § 49 BDG 1979 nicht anzuwenden sind;
 - 5. § 20a (Sabbatical) mit den Maßgaben und dem zeitlichen Anwendungsbereich, die für Vertragslehrpersonen im § 91d vorgesehen sind.
@@ -3318,11 +3318,11 @@ Die Aufhebung der Verordnung kann in den Fällen der lit. a und lit. b nur erfol
 (10) Der Kollektivvertrag des Bundes und Kollektivverträge gemäß Abs. 8 können auch Regelungen entsprechend § 3 Abs. 1a BPG für überlassene Arbeitskräfte enthalten, die auf Grund von § 10 Abs. 1a des Arbeitskräfteüberlassungsgesetzes (AÜG), BGBl. Nr. 196/1988, nach Maßgabe dieser Kollektivverträge in deren Pensionskassenregelungen einzubeziehen sind.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR12116844","since":"1999-01-01","amended_by":"BGBl. I Nr. 10/1999"} -->
+<!-- {"label":"§ 79","id":"NOR40251042","since":"2023-02-25","amended_by":"BGBl. I Nr. 6/2023"} -->
 
 **ABSCHNITT VII**
 **Verschwiegenheitspflicht sonstiger Organe**
-§ 79. Für Organe, die mit Aufgaben der Bundesverwaltung betraut sind und für die keine dienstrechtliche Regelung über die Amtsverschwiegenheit besteht, gilt § 46 Abs. 1 bis 4 BDG 1979.
+§ 79. Für Organe, die mit Aufgaben der Bundesverwaltung betraut sind und für die keine dienstrechtliche Regelung über die Amtsverschwiegenheit besteht, gilt § 46 Abs. 1 bis 4 und 6 BDG 1979.
 
 ## § 79a
 <!-- {"label":"§ 79a","id":"NOR40230183","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
@@ -4288,7 +4288,7 @@ ist mit Zustimmung der Bundesministerin oder des Bundesministers für Kunst, Kul
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40250045","since":"2022-12-30","amended_by":"BGBl. I Nr. 206/2022"} -->
+<!-- {"label":"§ 100","id":"NOR40251043","since":"2023-02-25","amended_by":"BGBl. I Nr. 6/2023"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 100. (1) Es treten in Kraft:
@@ -4672,6 +4672,7 @@ Die im Bundesgesetz BGBl. I Nr. 32/2015 und im Bundesgesetz BGBl. I Nr. 65/2015 
 (106) Für Vertragslehrpersonen, die sich im Schuljahr 2022/23 in der Induktionsphase befinden, ist eine Heranziehung für die Wahrnehmung der Funktion einer Klassenvorständin oder eines Klassenvorstandes auch dann zulässig, wenn dies aus organisatorischen Gründen unbedingt erforderlich ist.
 (107) Solange trotz Ausschreibung der Planstelle geeignete Personen für die Verwendung in der individuellen Lernzeit oder im Freizeitteil im Rahmen der Tagesbetreuung an allgemein bildenden höheren Schulen nicht gefunden werden, dürfen mit der Zustimmung der Vertragslehrperson bis zum Schuljahr 2024/2025 abweichend von § 40a Abs. 2 Z 1 auch Vertragslehrpersonen im Entlohnungsschema pd für höchstens vier zu haltende Wochenstunden in der individuellen Lernzeit oder dem Freizeitteil eingesetzt werden. Betreffend die Einrechnung in die Unterrichtsverpflichtung ist § 40a Abs. 19 Z 4 sinngemäß anzuwenden.
 (108) § 29p Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 206/2022 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(108) § 5 Abs. 1, § 41a Abs. 1, § 48n Abs. 2 Z 2 und § 79 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (109) In der Fassung der 2. Dienstrechts-Novelle 2022, BGBl. I Nr. 205/2022, treten in Kraft:
 - 1. § 48p Abs. 5 mit 1. Oktober 2021,
 - 2. § 40 Abs. 3 mit 29. Juli 2022,
