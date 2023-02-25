@@ -220,7 +220,7 @@ soweit es sich um Fälle gemäß § 1 Abs. 2 handelt
 § 19f. Abweichend von den Bestimmungen dieses Bundesgesetzes ist die Anpassung der Rentenleistung für das Jahr 2022 mit dem Faktor 1,030 vorzunehmen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40206250","since":"2018-08-15","amended_by":"BGBl. I Nr. 59/2018"} -->
+<!-- {"label":"§ 20","id":"NOR40250788","since":"2023-02-25","amended_by":"BGBl. I Nr. 12/2023"} -->
 
 **Inkrafttreten**
 § 20. (1) (Verfassungsbestimmung) § 2 Abs. 3 und § 15 samt Überschrift dieses Bundesgesetzes treten mit 1. Juli 2017 in Kraft.
@@ -230,3 +230,5 @@ soweit es sich um Fälle gemäß § 1 Abs. 2 handelt
 (5) § 5 Abs. 3 erster Satz und § 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 treten mit 1. Juli 2018 in Kraft.
 (6) § 1 Abs. 1, 2, 3 und 4, § 2 Abs. 1 zweiter Satz, § 3 Abs. 1 Z 1, § 11 Abs. 1, 3, 4 Z 2 lit a und b und § 19b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2018 treten mit 1. Juli 2017 in Kraft.“
 „(7) (Verfassungsbestimmung) § 15 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2018 tritt mit 1. Juli 2017 in Kraft.
+(8) § 1 Abs. 1 und 3a, § 11 Abs. 1 und § 19b Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2023 treten mit 1. Jänner 2023 in Kraft.
+(9) (Verfassungsbestimmung) § 15 Abs. 1 zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2023 tritt mit 1. Jänner 2023 in Kraft.
