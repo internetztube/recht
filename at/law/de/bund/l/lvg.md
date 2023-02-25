@@ -234,10 +234,10 @@ Eine volle Lehrverpflichtung (§ 8 Abs. 3; § 43, §§ 52 und 53 LDG 1984) entsp
 (7) Die Landesvertragslehrperson unterliegt für die Dauer einer solchen Verwendung, soweit sie nicht in der Ausübung des Lehramtes besteht, den für die Bediensteten dieser Dienststelle geltenden Bestimmungen über die dienstliche Tätigkeit, die Pflichten, die Feiertagsruhe und den Urlaub.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40159339","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+<!-- {"label":"§ 10","id":"NOR40251067","since":"2023-02-25","amended_by":"BGBl. I Nr. 6/2023"} -->
 
 **Amtsverschwiegenheit, Meldepflichten, Nebenbeschäftigung**
-§ 10. (1) Auf Landesvertragslehrpersonen, die Privatschulen zur Dienstleistung zugewiesen sind, ist § 46 BDG 1979 mit der Maßgabe anzuwenden, dass sie auch über Tatsachen, deren Geheimhaltung im Interesse der Privatschule geboten ist, Stillschweigen zu bewahren haben.
+§ 10. (1) Auf Landesvertragslehrpersonen, die Privatschulen zur Dienstleistung zugewiesen sind, ist § 46 Abs. 1 bis 4 und 6 BDG 1979 mit der Maßgabe anzuwenden, dass sie auch über Tatsachen, deren Geheimhaltung im Interesse der Privatschule geboten ist, Stillschweigen zu bewahren haben. Eine Meldung gemäß § 5 des Gesetzes über das Bundesamt zur Korruptionsprävention und Korruptionsbekämpfung– BAKG, BGBl. I Nr. 72/2009, oder eine Hinweisgebung gemäß § 6 des HinweisgeberInnenschutzgesetzes – HSchG, BGBl. I Nr. 6/2023, an eine landesgesetzlich vorgesehene zuständige Stelle oder gemäß § 14 Abs. 2 HSchG stellt keine Verletzung der Geheimhaltungsverpflichtung gemäß dem ersten Satz dar.
 (2) Die während der Hauptferien beurlaubte Landesvertragslehrperson hat für ihre Erreichbarkeit angemessene Vorsorge zu treffen. Eine Vertragslehrperson in der Funktion Schulleitung hat diese Vorsorge auch für die Zeit der Weihnachts-, Semester- und Osterferien zu treffen. Die gerechtfertigt vom Dienst abwesende Vertragslehrperson hat die Aufenthaltnahme außerhalb des Wohnsitzes der unmittelbar vorgesetzten Dienststelle zu melden.
 (3) § 56 BDG 1979 ist auf Landesvertragslehrpersonen mit der Maßgabe anzuwenden, dass der Betrieb einer Privatschule oder einer Privatlehr- und Erziehungsanstalt sowie die Erteilung des Privatunterrichtes an Schülerinnen oder Schüler der eigenen Schule und die Aufnahme solcher Schülerinnen oder Schüler in Kost und Quartier der vorhergehenden Genehmigung der Personalstelle bedarf.
 
@@ -599,7 +599,7 @@ gebührt für jeden Tag der Vertretung eine Vergütung in Höhe des verhältnism
 § 31. Auf Berufsschullehrpersonen, welche im Studienjahr 2017/18 die Ausbildung für das Bachelor-Studium „Lehramt an Berufsschulen“ im Rahmen des 180 ECTS-Lehramtsstudiums absolvieren, ist § 30 in der bis 31. August 2017 geltenden Fassung weiterhin anzuwenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40249812","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 32","id":"NOR40251068","since":"2023-02-25","amended_by":"BGBl. I Nr. 6/2023"} -->
 
 § 32. (1) Dieses Bundesgesetz tritt am 1. September 1966 in Kraft.
 (2) Der Titel sowie § 1, § 2 Abs. 2 lit. d bis i und § 4 in der Fassung des Bundesgesetzes BGBl. Nr. 644/1994 treten mit 1. September 1994 in Kraft.
@@ -699,6 +699,7 @@ Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältn
 - 4. § 3 Abs. 11a, § 14 Abs. 2, § 18 Abs. 1, § 19 Abs. 8 bis 10, § 20 Abs. 2, § 21 Abs. 2, § 21b, § 22 Abs. 2, § 23 Abs. 4, § 24, § 24a Abs. 4 und 6 und § 24b Abs. 4 sowie der Entfall des § 15 mit 1. Jänner 2023,
 - 5. § 3 Abs. 4, § 8 Abs. 14a, § 21a, § 25 Abs. 1 bis 4, § 32 Abs. 15 dritter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 211/2013 in der Fassung des Art. 7 Z 23 und § 32 Abs. 33 zweiter Satz mit 1. September 2023,
 - 6. § 5 Abs. 12 mit dem der Kundmachung folgenden Tag.
+(38) § 10 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (39) Vertragsbediensteten im Pädagogischen Dienst, die ein Diplom einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Pädagogischen, Berufspädagogischen, Land- und forstwirtschaftlichen berufspädagogischen oder Religionspädagogischen Akademie gemäß dem Akademien-Studiengesetz 1999 – AStG, BGBl. I Nr. 94/1999, erworben sowie einen Lehrgang zur hochschulischen Nachqualifizierung im Gesamtausmaß von 39 ECTSAnrechnungspunkten gemäß § 65a HG absolviert haben, ist auf Antrag der Vorbildungsausgleich neu zu bemessen. Die Neubemessung des Vorbildungsausgleichs wird mit dem der Absolvierung des Lehrgangs zur hochschulischen Nachqualifizierung folgenden Monatsersten wirksam.
 (______________
 Anm. 1: In Art. 7 der Novelle BGBl. I Nr. 205/2022 findet sich keine spezielle Anweisung zu § 15 Abs. 2 und 3, sondern nur der Entfall des gesamten § 15 (siehe Art. 7 Z 10). Diese Außerkrafttretensanordnung scheint ein redaktionelles Versehen zu sein.)
