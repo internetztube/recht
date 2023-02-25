@@ -172,7 +172,7 @@ gemäß BGBl. II Nr. 94/2026 ab 1.5.2026: 0,54 Euro)
 § 18. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres, hinsichtlich des § 4 Abs. 1 im Einvernehmen mit dem Bundesminister für Arbeit und Wirtschaft und hinsichtlich des § 15 Abs. 2 im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40245564","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
+<!-- {"label":"§ 19","id":"NOR40251007","since":"2023-02-25","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **In- und Außerkrafttreten**
 § 19. (1) Dieses Bundesgesetz tritt in Kraft:
@@ -181,6 +181,7 @@ gemäß BGBl. II Nr. 94/2026 ab 1.5.2026: 0,54 Euro)
 (2) § 17 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2018 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (3) § 2 Abs. 7, § 4 Abs. 1, 2, 3, 4 und 6 sowie § 5 Abs. 2 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft. § 19 Abs. 1 in der Fassung des genannten Bundesgesetzes tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (4) § 1 Abs. 3, § 2 Abs. 1, § 17 samt Überschrift und Eintrag im Inhaltsverzeichnis, § 18 sowie die Absatzbezeichnung „(3)“ des bisherigen § 19 Abs. 2 in der Fassung des Wahlrechtsänderungsgesetzes 2022, BGBl. I Nr. 101/2022, treten mit Ablauf des Tages der Kundmachung in Kraft.
+(5) § 2 Abs. 3 und 6, § 3 Abs. 6, § 4 Abs. 2, § 5 Abs. 1 sowie § 9 Abs. 1 in der Fassung des Wahlrechtsänderungsgesetztes 2023, BGBl. I Nr. 7/2023 treten mit 1. Jänner 2024 in Kraft. Zugleich tritt § 2 Abs. 4 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40188297","since":"2018-01-01"} -->

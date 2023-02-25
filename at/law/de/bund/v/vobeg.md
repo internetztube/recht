@@ -26,7 +26,7 @@ language_status: "official"
 (2) Im Übrigen sind auf diese Wahlbehörde die einschlägigen Bestimmungen der NRWO sinngemäß anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40191084","since":"2018-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 3","id":"NOR40250987","since":"2023-02-25","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Einbringung der Anmeldung**
 § 3. (1) Die Anmeldung des Verfahrens für ein Volksbegehren (Abs. 3) sowie die Beantragung der Einleitung des Verfahrens für ein Volksbegehren (Abs. 5) ist beim Bundesminister für Inneres vorzunehmen. Das Volksbegehren muss eine durch Bundesgesetz zu regelnde Angelegenheit betreffen und kann in Form eines Gesetzesantrages oder einer Anregung gestellt werden.
@@ -34,12 +34,12 @@ language_status: "official"
 (3) Die Anmeldung (Muster Anlage 1) hat zu enthalten:
 - 1. den Text des Volksbegehrens in Form eines Gesetzesantrages oder in Form einer Anregung, wobei für einen mehr als 500 Zeichen umfassenden Text ein Beiblatt anzuschließen ist oder mehrere Beiblätter anzuschließen sind;
 - 2. eine Kurzbezeichnung, die höchstens drei Worte umfassen darf;
-- 3. die Bezeichnung eines Bevollmächtigten sowie eines Stellvertreters (Familienname, Vorname, Beruf, Adresse), der, ist der Bevollmächtigte an der Ausübung seiner Funktion verhindert, ermächtigt ist, die Unterstützer des Antrags zu vertreten;
+- 3. die Bezeichnung eines Bevollmächtigten sowie eines Stellvertreters (Familienname, Vorname, Geburtsdatum Beruf, Adresse), der, ist der Bevollmächtigte an der Ausübung seiner Funktion verhindert, ermächtigt ist, die Unterstützer des Antrags zu vertreten;
 - 4. die Unterschriften des Bevollmächtigten sowie des Stellvertreters;
-- 5. eine Bestätigung über die Einzahlung eines Kostenbeitrags in der Höhe von 500 (Anm. 1) Euro auf ein Konto des Bundesministeriums für Inneres;
+- 5. eine Bestätigung über die Einzahlung eines Kostenbeitrags in der Höhe von 500 Euro (Anm. 1) auf ein Konto des Bundesministeriums für Inneres;
 - 6. allenfalls eine E-Mail-Adresse des Bevollmächtigten.
 (4) Der Einleitungsantrag (Muster Anlage 2) hat zu enthalten:
-- 1. den Text des Volksbegehrens laut Anmeldung gemäß Abs. 3 Z 1;
+- 1. die Registrierungsnummer;
 - 2. die Kurzbezeichnung laut Anmeldung gemäß Abs. 3 Z 2;
 - 3. die Bezeichnung des Bevollmächtigten, seines Stellvertreters sowie von drei weiteren Stellvertretern (Familienname, Vorname, Beruf, Adresse), die, ist der Bevollmächtigte an der Ausübung seiner Funktion verhindert, in der bezeichneten Reihenfolge ermächtigt sind, die Unterzeichner des Einleitungsantrags zu vertreten;
 - 4. die Unterschriften des Bevollmächtigten sowie der Stellvertreter.
@@ -52,7 +52,9 @@ language_status: "official"
 - 4. allenfalls ein Beiblatt oder mehrere Beiblätter, wenn der Text des Volksbegehrens das Ausmaß von 500 Zeichen übersteigt.
 (_________________
 Anm. 1:
-gemäß BGBl. II Nr. 131/2022 ab 1.4.2022 559,40 Euro)
+gemäß BGBl. II Nr. 131/2022 ab 1.4.2022: 559,40 Euro
+gemäß BGBl. II Nr. 80/2023 ab 1.4.2023: 622,-- Euro
+gemäß BGBl. II Nr. 94/2026 ab 1.5.2026: 685,40 Euro)
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40202846","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
@@ -91,10 +93,10 @@ gemäß BGBl. II Nr. 131/2022 ab 1.4.2022 559,40 Euro)
 § 7. Stimmberechtigt ist, wer am letzten Tag des Eintragungszeitraums (§ 6 Abs. 3) das Wahlrecht zum Nationalrat besitzt und zum Stichtag in der Wählerevidenz einer Gemeinde eingetragen ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40188251","since":"2018-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40250988","since":"2023-02-25","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Eintragungsbehörden**
-§ 8. (1) Eintragungen werden, sofern sie nicht online getätigt werden, von der Eintragungsbehörde (Gemeinde im übertragenen Wirkungsbereich) entgegengenommen. Die Gemeinde hat die Eintragungsorte, in denen Stimmberechtigte die Eintragungen vornehmen können, zu bestimmen. In jeder Gemeinde, in Wien in jedem Gemeindebezirk, ist zumindest ein Eintragungslokal vorzusehen. Die Eintragungslokale in diesen Orten sind an Werktagen zumindest von 8.00 bis 16.00 Uhr, an zwei Werktagen zusätzlich bis 20.00 Uhr, und an Samstagen zumindest von 8.00 bis 12.00 Uhr offenzuhalten. In Gemeinden mit weniger als 2.500 Einwohnern kann an Samstagen die Eintragungszeit auf zwei aufeinanderfolgende Stunden verkürzt werden. An Sonntagen sowie an gesetzlichen Feiertagen können die Eintragungslokale geschlossen bleiben. Nach Maßgabe der technischen Möglichkeiten ist in jeder Gemeinde, in Wien in jedem Bezirk, zumindest ein für Körperbehinderte barrierefrei erreichbares Eintragungslokal vorzusehen. Für blinde und schwer sehbehinderte Stimmberechtigte sind nach Maßgabe der technischen Möglichkeiten geeignete Leitsysteme vorzusehen.
+§ 8. (1) Eintragungen werden, sofern sie nicht online getätigt werden, von der Eintragungsbehörde (Gemeinde im übertragenen Wirkungsbereich) entgegengenommen. Die Gemeinde hat die Eintragungsorte, in denen Stimmberechtigte die Eintragungen vornehmen können, zu bestimmen. In jeder Gemeinde, in Wien in jedem Gemeindebezirk, ist zumindest ein Eintragungslokal vorzusehen. Die Eintragungslokale in diesen Orten sind an Werktagen, ausgenommen an Samstagen, zumindest von 8.00 bis 16.00 Uhr und an einem Werktag zusätzlich bis 20.00 Uhr offenzuhalten. An Samstagen, Sonntagen sowie an gesetzlichen Feiertagen können die Eintragungslokale geschlossen bleiben. Nach Maßgabe der technischen Möglichkeiten ist in jeder Gemeinde, in Wien in jedem Bezirk, zumindest ein für Körperbehinderte barrierefrei erreichbares Eintragungslokal vorzusehen. Für blinde und schwer sehbehinderte Stimmberechtigte sind nach Maßgabe der technischen Möglichkeiten geeignete Leitsysteme vorzusehen.
 (2) Jeder Stimmberechtigte darf nur einmal eine Eintragung tätigen.
 
 ## § 9
@@ -110,10 +112,10 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023: 2 799,50 Euro
 gemäß BGBl. II Nr. 94/2026 ab 1.5.2026: 3 085 Euro)
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40188253","since":"2018-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40250989","since":"2023-02-25","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Verlautbarung des Eintragungsverfahrens**
-§ 10. Ist ein Eintragungsverfahren durchzuführen, so hat die Eintragungsbehörde unter Berufung auf die gemäß § 6 Abs. 4 veröffentlichte Entscheidung in ortsüblicher Weise, jedenfalls aber auch durch öffentlichen Anschlag, zu verlautbaren, dass die Stimmberechtigten innerhalb des Eintragungszeitraums (§ 6 Abs. 3) in den Text des Volksbegehrens Einsicht nehmen und ihre Zustimmung zu dem beantragten Volksbegehren durch einmalige eigenhändige Eintragung ihrer Unterschrift auf einem Eintragungsformular oder mittels Online-Eintragung erklären können. In gleicher Weise sind auch die Eintragungsorte, an denen die Eintragungen getätigt werden können, sowie die Tagesstunden (Eintragungszeit), während welcher die Eintragungen getätigt werden können, zu verlautbaren. An jedem Eintragungsort ist von der Eintragungsbehörde der Text des Volksbegehrens samt Begründung an einer sichtbaren Stelle anzuschlagen oder zugänglich zu machen. Die Verlautbarungen sind spätestens vier Wochen nach der gemäß § 6 Abs. 4 veröffentlichten Entscheidung vorzunehmen.
+§ 10. Ist ein Eintragungsverfahren durchzuführen, so hat die Eintragungsbehörde unter Berufung auf die gemäß § 6 Abs. 4 veröffentlichte Entscheidung in ortsüblicher Weise, jedenfalls aber auch durch öffentlichen Anschlag, zu verlautbaren, dass die Stimmberechtigten innerhalb des Eintragungszeitraums (§ 6 Abs. 3) in den Text des Volksbegehrens Einsicht nehmen und ihre Zustimmung zu dem beantragten Volksbegehren durch einmalige eigenhändige Eintragung ihrer Unterschrift auf einem Eintragungsformular oder mittels Online-Eintragung erklären können. In gleicher Weise sind auch die Eintragungsorte, an denen die Eintragungen getätigt werden können, sowie die Tagesstunden (Eintragungszeit), während welcher die Eintragungen getätigt werden können, zu verlautbaren. An jedem Eintragungsort ist von der Eintragungsbehörde der Text des Volksbegehrens samt Begründung an einer sichtbaren Stelle anzuschlagen oder zugänglich zu machen. Die Verlautbarungen sind spätestens am Stichtag vorzunehmen.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40202849","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
@@ -220,6 +222,12 @@ gemäß BGBl. II Nr. 94/2026 ab 1.5.2026: 0,44 Euro)
 **Verweisungen**
 § 23. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweiligen Fassung anzuwenden.
 
+## § 24
+<!-- {"label":"§ 24","id":"NOR40250993","since":"2023-02-25","amended_by":"BGBl. I Nr. 7/2023"} -->
+
+**Übergangsbestimmung**
+§ 24. Die Eintragungsbehörden können Verlautbarungen gemäß §10 letzter Satz, die vor Inkrafttreten des Wahlrechtsänderungsgesetzes 2023, BGBl. I Nr 7/2023, ergangen sind, den geänderten Vorgaben des § 8 anpassen. Die Anpassung hat spätestens zum Stichtag des von der Verlautbarung betroffenen Volksbegehrens zu erfolgen.
+
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40188268","since":"2018-01-01"} -->
 
@@ -227,7 +235,7 @@ gemäß BGBl. II Nr. 94/2026 ab 1.5.2026: 0,44 Euro)
 § 25. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres, hinsichtlich des § 20 Abs. 1 im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40245567","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
+<!-- {"label":"§ 26","id":"NOR40250990","since":"2023-02-25","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Inkrafttreten**
 § 26. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2018 in Kraft. Gleichzeitig tritt das Volksbegehrengesetz 1973, BGBl. Nr. 344/1973, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 12/2012, außer Kraft.
@@ -235,18 +243,19 @@ gemäß BGBl. II Nr. 94/2026 ab 1.5.2026: 0,44 Euro)
 (3) § 4 Abs. 4, § 5 Abs. 1, 2, 3 und 4, § 6 Abs. 1 und 5, § 11 Abs. 1, 2 und 5 sowie § 13 Abs. 1 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft. § 26 Abs. 1 in der Fassung des genannten Bundesgesetzes tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (4) § 24 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt mit Ablauf des Tages der Kundmachung in Kraft und mit Ablauf des 30. September 2022 außer Kraft.
 (5) § 12, § 22 samt Überschrift und Eintrag im Inhaltsverzeichnis sowie die Absatzbezeichnung „(3)“ des bisherigen § 26 Abs. 2 und die Absatzbezeichnung „(4)“ des bisherigen § 26 Abs. 3 in der Fassung des Wahlrechtsänderungsgesetzes 2022, BGBl. I Nr. 101/2022, treten mit Ablauf des Tages der Kundmachung in Kraft.
+(6) § 3 Abs. 3 Z 3, Abs. 4 Z 1, § 8 Abs. 1, § 10, § 24 sowie die Anlagen 1 und 2 in der Fassung des Wahlrechtsänderungsgesetztes 2023, BGBl. I Nr. 7/2023 treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40188270","since":"2018-01-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40250991","since":"2023-02-25","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Anlage 1**
-/Dokumente/Bundesnormen/NOR40188270/hauptdokument.img1is.jpg
+/Dokumente/Bundesnormen/NOR40250991/hauptdokument.img1is.png
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40188271","since":"2018-01-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40250992","since":"2023-02-25","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Anlage 2**
-/Dokumente/Bundesnormen/NOR40188271/hauptdokument.img1is.jpg
+/Dokumente/Bundesnormen/NOR40250992/hauptdokument.img1is.png
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40188272","since":"2018-01-01"} -->
