@@ -5908,6 +5908,13 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 § 400. (1) Soweit nach sozialversicherungsrechtlichen Vorschriften Einheitswerte land- und forstwirtschaftlicher Betriebe heranzuziehen sind, sind Änderungen dieser Einheitswerte anlässlich der Hauptfeststellung zum 1. Jänner 2023 (§ 20d BewG 1955) für die Zeit vor dem 1. Jänner 2024 nicht zu berücksichtigen.
 (2) Personen, die am 31. Dezember 2023 der Pflichtversicherung in der Kranken- und Pensionsversicherung nach diesem Bundesgesetz unterliegen und nur durch das sozialversicherungsrechtliche Wirksamwerden der Hauptfeststellung der Einheitswerte für wirtschaftliche Einheiten des land- und forstwirtschaftlichen Vermögens zum 1. Jänner 2023 nach § 20d BewG 1955 die Versicherungsgrenze von 1 500 € nach § 2 Abs. 2 dieses Bundesgesetzes unterschreiten, können bis zum 31. Dezember 2024 bei der Sozialversicherungsanstalt beantragen, dass ihre Pflichtversicherung aufrecht bleibt. Die Aufrechterhaltung der Pflichtversicherung kann zum Letzten eines jeden Kalendermonats widerrufen werden.
 
+## § 401
+<!-- {"label":"§ 401","id":"NOR40251096","since":"2023-02-25","amended_by":"BGBl. I Nr. 11/2023"} -->
+
+**Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 11/2023**
+§ 401. (1) § 295 Abs. 9 und 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2023 tritt mit 1. Juli 2023 in Kraft.
+(2) § 295 Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2023 ist auch auf Pensionen aus eigener Pensionsversicherung mit einem Stichtag vor dem 1. Juli 2023 anzuwenden, wenn bei dieser Leistung eine Verminderung nach § 130 Abs. 4 dieses Bundesgesetzes bzw. nach den §§ 5 Abs. 2 und 25 Abs. 5 APG festgestellt wurde. Gleiches gilt für Hinterbliebenenpensionen, die sich aus dieser Leistung ableiten. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
