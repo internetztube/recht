@@ -92,12 +92,12 @@ ausgebildet werden.
 (4) Nach Beendigung der Gerichtspraxis ist der Ausbildungsausweis von der Präsidentin bzw. vom Präsidenten des Oberlandesgerichts aufzubewahren.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40124627","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 9","id":"NOR40251074","since":"2023-02-25","amended_by":"BGBl. I Nr. 6/2023"} -->
 
 **Allgemeine Pflichten**
 § 9. (1) Der Rechtspraktikant hat sich mit Fleiß und Eifer der Ausbildung zu widmen und die ihm im Rahmen der Ausbildung übertragenen Aufgaben gewissenhaft und zielstrebig zu erfüllen. Er hat die Anordnungen der mit seiner Ausbildung betrauten Organe zu befolgen.
 (2) Der Rechtspraktikant hat die Befolgung einer Anordnung abzulehnen, wenn sie entweder von einem unzuständigen Organ erteilt wurde oder die Befolgung gegen strafgesetzliche Vorschriften verstoßen würde.
-(3) Die Pflicht zur Verschwiegenheit bestimmt sich sinngemäß nach § 58 Abs. 1 bis 3 RStDG; sie besteht auch nach Beendigung der Gerichtspraxis fort.
+(3) Die Pflicht zur Verschwiegenheit bestimmt sich sinngemäß nach § 58 Abs. 1 bis 3 RStDG; sie besteht auch nach Beendigung der Gerichtspraxis fort. Eine Meldung oder Hinweisgebung gemäß § 58b zweiter Satz RStDG gilt als amtliche Mitteilung im Sinne des § 58 Abs. 1 RStDG und stellt keine Verletzung der Verschwiegenheitspflicht gemäß § 4 des Informationssicherheitsgesetzes – InfoSiG, BGBl. I Nr. 23/2002, dar. Die Rechtspraktikantin oder der Rechtspraktikant, die oder der nachweislich ausreichend über den Umgang mit klassifizierten Informationen unterwiesen wurde, hat unbeschadet dessen den gesetzlichen Handlungsanweisungen des Geheimschutzes Folge zu leisten.
 (4) Der Rechtspraktikant hat die gerichtlichen Dienststunden einzuhalten. Soweit es der Dienst- und Verhandlungsablauf ausnahmsweise erfordern, hat er auf Anordnung auch außerhalb der gerichtlichen Dienststunden zur Verfügung zu stehen. Eine Heranziehung außerhalb der gerichtlichen Dienststunden ist durch Freizeit auszugleichen.
 (5) Während der Ausbildung in Strafsachen muß der Rechtspraktikant sofern er nicht durch eine körperliche Behinderung beeinträchtigt ist in der Lage sein, Verhandlungsprotokolle mit durchschnittlichem Schwierigkeitsgrad ohne Beeinträchtigung des Verhandlungsverlaufes aufzunehmen und wiederzugeben.
 
@@ -108,11 +108,12 @@ ausgebildet werden.
 § 10. Ist ein Rechtspraktikant durch Krankheit oder aus anderen wichtigen Gründen verhindert, die gerichtlichen Dienststunden einzuhalten, so hat er dies ohne Verzug dem Vorsteher des Gerichtes, dem er zur Ausbildung zugewiesen ist, anzuzeigen und auf dessen Verlangen den Grund der Verhinderung zu bescheinigen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40124628","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 11","id":"NOR40251075","since":"2023-02-25","amended_by":"BGBl. I Nr. 6/2023"} -->
 
 **Meldepflichten**
 § 11. (1) Der Rechtspraktikant hat Änderungen seines Namens, seines Familienstandes oder seines Wohnsitzes, den Bestand, die Aufnahme, Änderung oder Beendigung eines Dienstverhältnisses, die Einleitung eines Strafverfahrens nach der Strafprozessordnung 1975 (StPO), BGBl. Nr. 631/1975, eine strafgerichtliche Verurteilung sowie den Verlust der vollen Handlungsfähigkeit dem Präsidenten des Oberlandesgerichtes im Wege des Vorstehers des Gerichtes, dem er zur Ausbildung zugewiesen ist, zu melden. Allfällige weitere Meldepflichten bleiben unberührt.
 (2) Der Meldung über den Bestand, die Aufnahme oder die Änderung eines Dienstverhältnisses ist eine Bestätigung des Dienstgebers anzuschließen, daß der Rechtspraktikant (weiterhin) die gerichtlichen Dienststunden einhalten kann.
+(3) § 58b RStDG gilt sinngemäß.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40249249","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
@@ -286,7 +287,7 @@ Bei einem bereits erfolgten Verbrauch des Freistellungsanspruchs über das aliqu
 § 28a. Auf Zulassungswerber, die bis spätestens 30. Juni 2011 einen Antrag auf Zulassung zur Gerichtspraxis gestellt und zum Zeitpunkt der Antragstellung sämtliche Zulassungsvoraussetzungen nach § 1 Abs. 1 und § 2 erfüllt haben, ist (auch im Fall späterer Unterbrechungen) die bis zum Ablauf des 30. Juni 2011 geltende Rechtslage weiter anzuwenden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40249253","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 29","id":"NOR40251076","since":"2023-02-25","amended_by":"BGBl. I Nr. 6/2023"} -->
 
 **Aufhebung von Rechtsvorschriften, Inkrafttreten und Vollziehung**
 § 29. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1988 in Kraft.
@@ -314,6 +315,7 @@ Bei einem bereits erfolgten Verbrauch des Freistellungsanspruchs über das aliqu
 (2o) In der Fassung der 2. Dienstrechts-Novelle 2022, BGBl. I Nr. 205/2022, treten in Kraft:
 - 1. § 2 Abs. 2, § 6 Abs. 3, § 12 Abs. 3a und § 17 Abs. 1 mit 1. Jänner 2023,
 - 2. die Überschrift zu § 1, § 27, §§ 27a bis 27d samt Überschriften und die Abschnittsüberschriften mit dem der Kundmachung folgenden Tag. Die Bestimmungen sind auf zum Zeitpunkt des Inkrafttretens bereits zugelassene Rechtshörerinnen und Rechtshörer nicht anzuwenden.
+(2o) § 9 Abs. 3 und § 11 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (3) Folgende Rechtsvorschriften werden aufgehoben:
 - 1. §§ 16 und 17 des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896,
 - 2. das Gesetz RGBl. Nr. 1/1911 über die Gerichtspraxis der nicht im richterlichen Vorbereitungsdienste stehenden Rechtspraktikanten und
