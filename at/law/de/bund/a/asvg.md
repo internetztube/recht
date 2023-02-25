@@ -12252,11 +12252,18 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 (2) § 420 Abs. 6 Z 5 tritt mit Ablauf des 31. Dezember 2022 außer Kraft.
 (3) Personen, die vor dem 1. Jänner 2023 als Versicherungsvertreter/innen in einen Verwaltungskörper entsendet werden, haben den Nachweis des Besuchs einer regelmäßig vom Dachverband durchzuführenden Informationsveranstaltung für angehende Versicherungsvertreter/innen bis längstens zum Ablauf des 31. Dezember 2023 bei sonstiger Enthebung zu erbringen.
 
-## § 780
-<!-- {"label":"§ 780","id":"NOR40250358","since":"2022-12-31","amended_by":"BGBl. I Nr. 236/2022"} -->
+## § 781
+<!-- {"label":"§ 781","id":"NOR40251093","since":"2023-02-25","amended_by":"BGBl. I Nr. 11/2023"} -->
 
-**Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 236/2022**
-§ 780. § 49 Abs. 3 Z 28 in der Fassung des Bundesgesetzes BGBl. I Nr. 236/2022 tritt mit 1. Jänner 2023 in Kraft.
+**Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 236/2022**
+§ 781. § 49 Abs. 3 Z 28 in der Fassung des Bundesgesetzes BGBl. I Nr. 236/2022 tritt mit 1. Jänner 2023 in Kraft.
+
+## § 782
+<!-- {"label":"§ 782","id":"NOR40251094","since":"2023-02-25","amended_by":"BGBl. I Nr. 11/2023"} -->
+
+**Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 11/2023**
+§ 782. (1) § 617 Abs. 11 und 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2023 tritt mit 1. Juli 2023 in Kraft.
+(2) § 617 Abs. 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2023 ist auch auf Pensionen aus eigener Pensionsversicherung mit einem Stichtag vor dem 1. Juli 2023 anzuwenden, wenn bei dieser Leistung eine Verminderung nach § 261 Abs. 4 dieses Bundesgesetzes bzw. nach den §§ 5 Abs. 2 und 25 Abs. 5 APG festgestellt wurde. Gleiches gilt für Hinterbliebenenpensionen, die sich aus dieser Leistung ableiten. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
