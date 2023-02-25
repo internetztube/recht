@@ -5476,6 +5476,13 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 **Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 179/2022**
 § 405. § 400a Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 179/2022 tritt rückwirkend mit 1. Juli 2022 in Kraft.
 
+## § 406
+<!-- {"label":"§ 406","id":"NOR40251091","since":"2023-02-25","amended_by":"BGBl. I Nr. 11/2023"} -->
+
+**Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 11/2023**
+§ 406. (1) § 306 Abs. 9 und 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2023 tritt mit 1. Juli 2023 in Kraft.
+(2) § 306 Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2023 ist auch auf Pensionen aus eigener Pensionsversicherung mit einem Stichtag vor dem 1. Juli 2023 anzuwenden, wenn bei dieser Leistung eine Verminderung nach § 139 Abs. 4 dieses Bundesgesetzes bzw. nach den §§ 5 Abs. 2 und 25 Abs. 5 APG festgestellt wurde. Gleiches gilt für Hinterbliebenenpensionen, die sich aus dieser Leistung ableiten. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
