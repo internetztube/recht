@@ -61,10 +61,16 @@ erfolgen.
 (2) In Vereinbarungen gemäß Abs. 1 sind von § 82 des BHG 2013 abweichende Regelungen zulässig.
 (3) Die Ermächtigung gemäß Abs. 1 gilt ab dem Zeitpunkt der Veröffentlichung der entsprechenden Verordnung im EU-Amtsblatt und endet spätestens mit der letzten Rückzahlung von Darlehen, die nach dieser Verordnung vergeben werden.
 
-## § 3
-<!-- {"label":"§ 3","id":"NOR40223162","since":"2020-05-15","amended_by":"BGBl. I Nr. 44/2020"} -->
+## § 2e
+<!-- {"label":"§ 2e","id":"NOR40250778","since":"2023-02-28","amended_by":"BGBl. I Nr. 16/2023"} -->
 
-§ 3. Bei der Vergabe von Darlehen gemäß § 1 und bei der Übernahme von Haftungen und Garantien gemäß § 2a, § 2c sowie § 2d ist jeweils das Einvernehmen zwischen dem Bundesminister für Finanzen und dem Vizekanzler herzustellen.
+§ 2e. (1) Der Bundesminister für Finanzen wird ermächtigt, in Abstimmung mit anderen Mitgliedstaaten der Europäischen Union namens des Bundes Haftungen in Form von Garantien bis zu einem Betrag von 102 Millionen Euro zu übernehmen, mit denen Darlehen der Europäischen Union für die Ukraine gestützt auf Art. 212 des Vertrags über die Arbeitsweise der Europäischen Union abgesichert werden.
+(2) In Vereinbarungen gemäß Abs. 1 sind von § 82 BHG 2013 abweichende Regelungen zulässig.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40250777","since":"2023-02-28","amended_by":"BGBl. I Nr. 16/2023"} -->
+
+§ 3. Bei der Vergabe von Darlehen gemäß § 1 und bei der Übernahme von Haftungen und Garantien gemäß § 2a, § 2c, § 2d sowie § 2e ist jeweils das Einvernehmen zwischen dem Bundesminister für Finanzen und dem Vizekanzler herzustellen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40106279","since":"2009-06-18"} -->
