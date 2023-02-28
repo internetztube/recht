@@ -81,7 +81,7 @@ zu übermitteln. Die Weitergabe von Daten durch Empfänger gemäß Z 1 und 2 ist
 (4) Werden Daten gemäß Abs. 1 und 2 zu wissenschaftlichen oder historischen Forschungszwecken oder statistischen Zwecken weiterverarbeitet, hat die Weiterverarbeitung in pseudonymisierter Form zu erfolgen, wenn auf diese Weise die Zwecke erreicht werden können. Soweit der Personenbezug für die Verwirklichung des Zwecks unerlässlich ist, können die Rechte der Betroffenen gemäß Art. 15, 16, 18 und 21 DSGVO vom Verantwortlichen insofern ausgeschlossen werden, als diese Rechte die Verwirklichung der spezifischen Zwecke unmöglich machen oder ernsthaft beeinträchtigen würden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40203419","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 7","id":"NOR40250666","since":"2023-02-28","amended_by":"BGBl. I Nr. 18/2023"} -->
 
 **Amtshilfe**
 § 7. (1) Die Österreichische Zahnärztekammer und die Landeszahnärztekammern sind gegenüber den Organen des Bundes, der Länder und der Gemeinden im Rahmen ihres gesetzmäßigen Wirkungsbereichs zur Hilfeleistung verpflichtet.
@@ -89,8 +89,8 @@ zu übermitteln. Die Weitergabe von Daten durch Empfänger gemäß Z 1 und 2 ist
 (3) Die Österreichische Zahnärztekammer und die Landeszahnärztekammern haben innerhalb ihres Wirkungsbereichs den Behörden, gesetzlichen beruflichen Vertretungen, den Trägern der Sozialversicherung, den gesetzlich eingerichteten Patientenanwaltschaften sowie der Volksanwaltschaft auf Verlangen die zur Erfüllung derer Obliegenheiten erforderlichen Auskünfte zu erteilen und sie in ihrer Wirksamkeit zu unterstützen.
 (4) Die Österreichische Zahnärztekammer und die Landeszahnärztekammern haben innerhalb ihres Wirkungsbereichs im Rahmen der Anwendung der
 - 1. der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/55/EU, ABl. Nr. L 354 vom 28.12.2013 S. 132, in der Fassung der Berichtigung ABl. Nr. L 305 vom 24.10.2014 S. 115, sowie
-- 2. der Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl. Nr. L 88 vom 4.4.2011 S. 45,
-mit den zuständigen Behörden der anderen EWR-Vertragsstaaten und der Schweizerischen Eidgenossenschaft zusammenzuarbeiten, Amtshilfe zu leisten und die erforderlichen Auskünfte gemäß Abs. 5, insbesondere im Wege des Binnenmarktinformationssystems (IMI), im Sinne der Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems und zur Aufhebung der Entscheidung 2008/49/EG der Kommission („IMI-Verordnung“), ABl. Nr. L 316 vom 14.11.2012 S. 1, zuletzt geändert durch die Richtlinie 2014/67/EU, ABl. Nr. L 159 vom 28.5.2014 S. 11, einzuholen und zu erteilen.
+- 2. der Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl. Nr. L 88 vom 4.4.2011 S. 45, in der Fassung der Richtlinie 2013/64/EU, ABl. Nr. L 353 vom 28.12.2013 S. 8,
+mit den zuständigen Behörden der anderen EWR-Vertragsstaaten und der Schweizerischen Eidgenossenschaft zusammenzuarbeiten, Amtshilfe zu leisten und die erforderlichen Auskünfte gemäß Abs. 5, insbesondere im Wege des Binnenmarktinformationssystems (IMI), im Sinne der Verordnung (EU) Nr. 1024/2012 über die Verwaltungszusammenarbeit mit Hilfe des Binnenmarkt-Informationssystems und zur Aufhebung der Entscheidung 2008/49/EG der Kommission („IMI-Verordnung“), ABl. Nr. L 316 vom 14.11.2012 S. 1, zuletzt geändert durch die Verordnung (EU) 2020/1055, ABl. Nr. L 249 vom 31.7.2020 S. 17, einzuholen und zu erteilen.
 (5) Die Auskunftspflicht gemäß Abs. 4 umfasst Informationen betreffend Angehörige des zahnärztlichen Berufs,
 - 1. die in Österreich in die Zahnärzteliste eingetragen sind oder waren, insbesondere über das Vorliegen von disziplinarrechtlichen, strafrechtlichen oder verwaltungsstrafrechtlichen Maßnahmen oder sonstige schwerwiegende, genau bestimmte Sachverhalte, die sich auf die Ausübung des zahnärztlichen Berufs auswirken könnten, und
 - 2. die in Österreich den zahnärztlichen Beruf ausüben und in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft vorübergehend zahnärztliche Dienstleistungen erbringen wollen, über die Rechtmäßigkeit der Ausübung des zahnärztlichen Berufs des/der Berufsangehörigen in Österreich sowie über die Tatsache, dass keine berufsbezogenen disziplinarrechtlichen oder strafrechtlichen Sanktionen vorliegen.
@@ -507,14 +507,14 @@ so hat der Bundesausschuss ehest möglich aus dem Kreis seiner Mitglieder einen/
 - 5. die Landesrechnungsprüfer/Landesrechnungsprüferinnen.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40135638","since":"2012-05-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+<!-- {"label":"§ 37","id":"NOR40250667","since":"2023-02-28","amended_by":"BGBl. I Nr. 18/2023"} -->
 
 **Delegierte**
 § 37. (1) Der Landesausschuss besteht
 - 1. in Bundesländern mit bis zu 250 Kammermitgliedern aus mindestens drei und höchstens fünf Delegierten,
 - 2. in Bundesländern mit 251 bis 500 Kammermitgliedern aus mindestens fünf und höchstens sieben Delegierten,
 - 3. in Bundesländern mit 501 bis 750 Kammermitgliedern aus mindestens sieben und höchstens neun Delegierten,
-- 4. in Bundesländern mit 750 bis 1000 Kammermitgliedern aus mindestens neun und höchstens elf Delegierten und
+- 4. in Bundesländern mit 751 bis 1000 Kammermitgliedern aus mindestens neun und höchstens elf Delegierten und
 - 5. in Bundesländern mit mehr als 1000 Kammermitgliedern aus mindestens elf und höchstens dreizehn Delegierten.
 (2) Auf Antrag des Landesausschusses hat der Bundesausschuss die Zahl der Delegierten (Abs. 1) sowie deren Funktionen (Abs. 3) festzulegen.
 (3) Jeder Delegierte wird für eine festgelegte Funktion gewählt, wobei
@@ -740,7 +740,7 @@ durch Verordnung zu regeln.
 (6) Hinsichtlich der Verarbeitung personenbezogener Daten im Rahmen des kollegialen Schlichtungsverfahrens sind die Rechte und Pflichten gemäß Art. 13, 14, 18 und 21 der Datenschutz-Grundverordnung ausgeschlossen.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40071887","since":"2006-01-01"} -->
+<!-- {"label":"§ 55","id":"NOR40250668","since":"2023-02-28","amended_by":"BGBl. I Nr. 18/2023"} -->
 
 **5. Hauptstück**
 **Disziplinarrecht**
@@ -759,7 +759,7 @@ Werden in einem oder mehreren Urteilen gemäß Z 2 Freiheitsstrafen und Geldstra
 unterliegen den disziplinarrechtlichen Vorschriften hinsichtlich der im Inland begangenen Disziplinarvergehen.
 (4) Auf Kammermitglieder, die ihren Beruf im Rahmen eines Dienstverhältnisses bei einer Gebietskörperschaft oder einer anderen Körperschaft öffentlichen Rechts mit eigenem Disziplinarrecht ausüben, sind die disziplinarrechtlichen Vorschriften dieses Bundesgesetzes hinsichtlich ihrer dienstlichen Tätigkeit und der damit verbundenen Berufspflichten nicht anzuwenden. Wird das Dienstverhältnis zur Körperschaft öffentlichen Rechts allerdings vor rechtskräftigem Abschluss eines dort anhängigen Disziplinarverfahrens beendet, so finden auf Disziplinarvergehen nach diesem Bundesgesetz die disziplinarrechtlichen Vorschriften dieses Bundesgesetzes Anwendung. Die Beendigung des Disziplinarverfahrens wegen Ausscheidens des Kammermitglieds aus dem Dienstverhältnis ist von der Körperschaft öffentlichen Rechts der Österreichischen Zahnärztekammer unverzüglich bekanntzugeben.
 (5) Die disziplinäre Verfolgung wird nicht dadurch ausgeschlossen, dass der dem angelasteten Disziplinarvergehen zugrunde liegende Sachverhalt einen gerichtlichen Straftatbestand oder einen Verwaltungsstraftatbestand bildet.
-(6) Die disziplinäre Verfolgung ist jedoch ausgeschlossen, soweit das Kammermitglied bereits von einem anderen für ihn zuständigen Träger der Disziplinargewalt hinsichtlich derselben Tat disziplinär bestraft worden ist. Bis zur Erledigung eines vor diesem anhängig gemachten Verfahrens ist das Verfahren vor dem Disziplinarrat oder Disziplinarsenat zu unterbrechen.
+(6) Die disziplinäre Verfolgung ist jedoch ausgeschlossen, soweit das Kammermitglied bereits von einem anderen für ihn zuständigen Träger der Disziplinargewalt hinsichtlich derselben Tat disziplinär bestraft worden ist. Bis zur Erledigung eines vor diesem anhängig gemachten Verfahrens ist das Verfahren vor dem Disziplinarrat oder Verwaltungsgericht des Landes zu unterbrechen.
 (7) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, genügt für die Strafbarkeit fahrlässiges Verhalten (§ 6 Strafgesetzbuch – StGB, BGBl. Nr. 60/1974).
 (8) Ein Disziplinarvergehen ist vom Disziplinarrat nicht zu verfolgen, wenn die Schuld des Kammermitglieds gering ist und sein Verhalten keine oder nur unbedeutende Folgen nach sich gezogen hat.
 
@@ -925,12 +925,12 @@ so hat er/sie die Anzeige zurückzulegen und hievon den/die Bundesminister/Bunde
 (5) Solange der/die Angezeigte keine Äußerung erstattet hat, kann der/die Disziplinaranwalt/Disziplinaranwältin unabhängig davon, ob die Voraussetzungen für eine Wiederaufnahme vorliegen, auch nach Zurücklegung der Anzeige einen Antrag auf Durchführung von Erhebungen oder, wenn solche nicht erforderlich sind, auf Einleitung des Verfahrens stellen.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40150239","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 72","id":"NOR40250669","since":"2023-02-28","amended_by":"BGBl. I Nr. 18/2023"} -->
 
 § 72. (1) Tritt der/die Vorsitzende des Disziplinarrats dem Antrag des/der Disziplinaranwalts/Disziplinaranwältin auf Durchführung von Erhebungen bei, so hat er/sie den/die Untersuchungsführer/Untersuchungsführerin mit der Durchführung der von ihm/ihr für erforderlich erachteten Erhebungen zu beauftragen. An den Inhalt der Erhebungsanträge des/der Disziplinaranwalts/Disziplinaranwältin ist der/die Vorsitzende hiebei nicht gebunden.
 (2) Hält der/die Vorsitzende des Disziplinarrats dafür, dass Grund zur Zurücklegung der Anzeige besteht, so hat er den Disziplinarrat einzuberufen. Erachtet der Disziplinarrat, dass ein Disziplinarvergehen nicht vorliegt oder die Verfolgung aus einem der in diesem Bundesgesetz genannten Gründe ausgeschlossen ist, so hat er einen Rücklegungsbeschluss zu fassen. Findet der Disziplinarrat Grund zur Verfolgung des/der Beschuldigten, so hat er die Durchführung von Erhebungen oder, wenn solche nicht erforderlich sind, sogleich die Einleitung des Disziplinarverfahrens zu beschließen.
 (3) Von dem Rücklegungsbeschluss sind
-- 1. der/die Disziplinaranwalt/Disziplinaranwältin, der/die dagegen innerhalb von vier Wochen Beschwerde an den Disziplinarsenat erheben kann,
+- 1. der/die Disziplinaranwalt/Disziplinaranwältin, der/die dagegen innerhalb von vier Wochen Beschwerde an das Verwaltungsgericht des Landes erheben kann,
 - 2. die Österreichische Zahnärztekammer,
 - 3. die für den/die
 Disziplinarbeschuldigten/Disziplinarbeschuldigte zuständige Landeszahnärztekammer sowie
@@ -1417,7 +1417,7 @@ sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzusch
 § 125. Für Disziplinarvergehen von Angehörigen des zahnärztlichen Berufs, hinsichtlich derer mit Ablauf des 31. Dezember 2005 keine Verfolgungshandlung gesetzt oder kein Einleitungsbeschluss gefasst wurde, wird der Fortlauf der Verjährungsfrist gemäß § 56 Abs. 1 vom 1. Jänner 2006 bis zur Konstituierung der Disziplinarorgane erster Instanz nach den Bestimmungen dieses Bundesgesetzes, spätestens bis 30. Juni 2006, gehemmt.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40248311","since":"2022-12-22","amended_by":"BGBl. I Nr. 201/2022"} -->
+<!-- {"label":"§ 126","id":"NOR40250670","since":"2023-02-28","amended_by":"BGBl. I Nr. 18/2023"} -->
 
 **2. Abschnitt**
 **Schlussbestimmungen**
@@ -1441,6 +1441,8 @@ sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzusch
 (13) § 3 Abs. 1a und § 10 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2022 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig tritt § 10 Abs. 1 Z 2 außer Kraft.
 (14) § 11 Abs. 3, § 20 Abs. 1 Z 1, 1a, 4 und 12, § 20 Abs. 4 Z 1, 4 und 5 sowie § 50 Abs. 1, 1a und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 201/2022 treten mit 1. Dezember 2022 in Kraft.
 (15) § 20 Abs. 1 Z 12 und Abs. 4 Z 2 sowie § 52 samt Überschrift treten mit Ablauf des 30. Juni 2026 außer Kraft.
+(16) § 7 Abs. 4, § 37 Abs. 1 Z 4, § 55 Abs. 6 und § 72 Abs. 3 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(17) § 20 Abs. 1 Z 12 und 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2023 tritt mit 1. September 2023 in Kraft.
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR40097463","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
