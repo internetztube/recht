@@ -23,14 +23,14 @@ language_status: "official"
 (2) Unter die Bezeichnung „Angehörige des zahnärztlichen Berufs“ im Sinne dieses Bundesgesetzes fallen, sofern nicht anderes bestimmt ist, Zahnärzte/Zahnärztinnen, Fachärzte/Fachärztinnen für Zahn-, Mund- und Kieferheilkunde und Berufsangehörige, denen ein partieller Berufszugang gewährt wurde.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40179796","since":"2016-01-18","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40250652","since":"2023-02-28","amended_by":"BGBl. I Nr. 18/2023"} -->
 
 **Umsetzung von Unionsrecht**
 § 2. Durch dieses Bundesgesetz werden
 - 1. die Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen, ABl. Nr. L 255 vom 30.09.2005 S. 22, zuletzt geändert durch die Richtlinie 2013/55/EU, ABl. Nr. L 354 vom 28.12.2013 S. 132, in der Fassung der Berichtigung ABl. Nr. L 305 vom 24.10.2014 S. 115;
 - 2. das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6, zuletzt geändert durch den Beschluss Nr. 1/2015 des Gemischten Ausschusses, ABl. Nr. L 148 vom 13.06.2015 S. 38;
-- 3. die Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl. Nr. L 88 vom 4.4.2011 S. 45;
-- 4. die Durchführungsverordnung (EU) 2015/983 betreffend das Verfahren zur Ausstellung des Europäischen Berufsausweises und die Anwendung des Vorwarnmechanismus gemäß der Richtlinie 2005/36/EG, ABl. Nr. L 159 vom 25.06.2015 S. 27;
+- 3. die Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl. Nr. L 88 vom 4.4.2011 S. 45, in der Fassung der Richtlinie 2013/64/EU, ABl. Nr. L 353 vom 28.12.2013 S. 8;
+- 4. die Durchführungsverordnung (EU) 2015/983 betreffend das Verfahren zur Ausstellung des Europäischen Berufsausweises und die Anwendung des Vorwarnmechanismus gemäß der Richtlinie 2005/36/EG, ABl. Nr. L 159 vom 25.6.2015 S. 27, in der Fassung der Berichtigung ABl. Nr. L 262 vom 12.8.2020 S. 4;
 in österreichisches Recht umgesetzt.
 
 ## § 2a
@@ -54,7 +54,7 @@ unter Einhaltung der DSGVO und des DSG zu verarbeiten und zu übermitteln.
 (4) Werden Daten gemäß Abs. 1 und 2 zu wissenschaftlichen oder historischen Forschungszwecken oder statistischen Zwecken weiterverarbeitet, hat die Weiterverarbeitung in pseudonymisierter Form zu erfolgen, wenn auf diese Weise die Zwecke erreicht werden können. Soweit der Personenbezug für die Verwirklichung des Zwecks unerlässlich ist, können die Rechte der Betroffenen gemäß Art. 15, 16, 18 und 21 DSGVO vom Verantwortlichen insofern ausgeschlossen werden, als diese Rechte die Verwirklichung der spezifischen Zwecke unmöglich machen oder ernsthaft beeinträchtigen würden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40179797","since":"2016-02-27","amended_by":"BGBl. I Nr. 8/2016"} -->
+<!-- {"label":"§ 3","id":"NOR40250653","since":"2023-02-28","amended_by":"BGBl. I Nr. 18/2023"} -->
 
 **Geltungsbereich**
 § 3. (1) Der zahnärztliche Beruf darf nur nach Maßgabe dieses Bundesgesetzes ausgeübt werden.
@@ -68,6 +68,7 @@ unter Einhaltung der DSGVO und des DSG zu verarbeiten und zu übermitteln.
 - 4. Gesundheits- und Krankenpflegegesetz – GuKG, BGBl. I Nr. 108/1997,
 - 5. Hebammengesetz – HebG, BGBl. Nr. 310/1994,
 - 6. Kardiotechnikergesetz – KTG, BGBl. I Nr. 96/1998,
+- 6a. Medizinische Assistenzberufe-Gesetz – MABG, BGBl. I Nr. 89/2012,
 - 7. Medizinischer Masseur- und Heilmasseurgesetz – MMHmG, BGBl. I Nr. 169/2002,
 - 8. MTD-Gesetz, BGBl. Nr. 460/1992,
 - 9. MTF-SHD-G, BGBl. Nr. 102/1961,
@@ -201,7 +202,7 @@ nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen. § 6 Dien
 (5) Sofern im Rahmen des Verfahrens festgestellt wird, dass der/die Antragsteller/Antragstellerin gefälschte Berufsqualifikationsnachweise verwendet hat, hat die Österreichische Zahnärztekammer die zuständigen Behörden der anderen EWR-Vertragsstaaten im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger gerichtlicher Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der/die Berufsangehörige schriftlich zu unterrichten, der/die eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40248303","since":"2022-12-01","amended_by":"BGBl. I Nr. 201/2022"} -->
+<!-- {"label":"§ 11","id":"NOR40250656","since":"2023-02-28","amended_by":"BGBl. I Nr. 18/2023"} -->
 
 **4. Abschnitt**
 **Zahnärzteliste**
@@ -229,7 +230,7 @@ nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen. § 6 Dien
 - 17. Eröffnung, Erweiterung und Schließung von Gruppenpraxen sowie Beginn und Ende der Beteiligung an einer solchen;
 - 18. Beginn und Ende einer zahnärztlichen Nebentätigkeit;
 (Anm.: Z 19 aufgehoben durch BGBl. I Nr. 57/2008)
-(3) Die unter Abs. 2 Z 1 bis 2a sowie 8 bis 19 angeführten Daten sind öffentlich. Jeder ist berechtigt, in den öffentlichen Teil der Zahnärzteliste Einsicht zu nehmen sowie gegen Kostenersatz Kopien zu erhalten.
+(3) Die unter Abs. 2 Z 1 bis 2a sowie 8 bis 18 angeführten Daten sind öffentlich. Jeder ist berechtigt, in den öffentlichen Teil der Zahnärzteliste Einsicht zu nehmen sowie gegen Kostenersatz Kopien zu erhalten.
 (4) Angehörige des zahnärztlichen Berufs können darüber hinaus
 - 1. zahnmedizinische Tätigkeitsbereiche,
 - 2. sonstige die Berufsausübung betreffende besondere Kenntnisse und Fertigkeiten sowie
@@ -1308,7 +1309,7 @@ zuwiderhandelt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe
 (6) Auch der Versuch gemäß Abs. 1 bis 5 ist strafbar.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40248306","since":"2022-12-22","amended_by":"BGBl. I Nr. 201/2022"} -->
+<!-- {"label":"§ 90","id":"NOR40250660","since":"2023-02-28","amended_by":"BGBl. I Nr. 18/2023"} -->
 
 **Inkrafttreten**
 § 90. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
@@ -1337,6 +1338,8 @@ außer Kraft.
 (13) Zahnärzteausweise, die gemäß § 15 in der Fassung vor der Novelle BGBl. I Nr. 65/2022 ausgestellt wurden, behalten ihre Gültigkeit.
 (14) Das Inhaltsverzeichnis, § 11 Abs. 1 und Abs. 2 Z 2b, § 11a samt Überschrift sowie § 15 Abs. 1 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 201/2022 treten mit 1. Dezember 2022 in Kraft.
 (15) § 22 Abs. 3 tritt mit Ablauf des 30. Juni 2026 außer Kraft.
+(16) § 2 Z 3 und 4, § 3 Abs. 5 Z 6a und § 11 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(17) Das Inhaltsverzeichnis, § 5 Abs. 1a und 3, § 9 Abs. 1c, 2 und 4, § 11 Abs. 2 Z 5a und Abs. 5 Z 1a, § 15 Abs. 2 Z 3, § 31 Abs. 3 Z 1, der 6a. Abschnitt des 1. Hauptstücks samt Überschrift, § 54 Abs. 2a und Abs. 3 Z 2 sowie § 91 in der Fassung des Bundesgesetzes 18/2023 treten mit 1. September 2023 in Kraft. Verordnungen gemäß § 9 Abs. 2, § 42b Abs. 2 und § 42c Abs. 2 in der Fassung des Bundesgesetzes 18/2023 können bereits ab dem der Kundmachung des BGBl. I Nr. 18/2023 folgenden Tag erlassen werden und treten frühestens mit 1. September 2023 in Kraft.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR40135633","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
