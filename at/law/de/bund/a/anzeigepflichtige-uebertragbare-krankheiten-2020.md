@@ -13,11 +13,12 @@ language_status: "official"
 # Anzeigepflichtige übertragbare Krankheiten 2020
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40244246","since":"2022-05-25","amended_by":"BGBl. II Nr. 197/2022"} -->
+<!-- {"label":"§ 1","id":"NOR40251241","since":"2023-02-28","amended_by":"BGBl. II Nr. 56/2023"} -->
 
-§ 1. Der Anzeigepflicht nach dem Epidemiegesetz 1950 unterliegen Verdachts-, Erkrankungs- und Todesfälle an SARS-CoV-2 und Affenpocken.
+§ 1. Der Anzeigepflicht nach dem Epidemiegesetz 1950 unterliegen Verdachts-, Erkrankungs- und Todesfälle an SARS-CoV-2 und Mpox.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40244247","since":"2022-05-25","amended_by":"BGBl. II Nr. 197/2022"} -->
+<!-- {"label":"§ 2","id":"NOR40251242","since":"2023-02-28","amended_by":"BGBl. II Nr. 56/2023"} -->
 
-§ 2. § 1 in der Fassung der Verordnung BGBl. II Nr. 197/2022 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+§ 2. (1) § 1 in der Fassung der Verordnung BGBl. II Nr. 197/2022 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(2) § 1 in der Fassung der Verordnung BGBl. II Nr. 56/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft.
