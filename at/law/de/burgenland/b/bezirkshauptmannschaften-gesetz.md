@@ -100,23 +100,18 @@ language_status: "official"
 Die Bezirkshauptmannschaften sind personell und sachlich so auszustatten, dass sie die ihnen obliegenden Aufgaben nach den im § 2 Abs. 2 genannten Grundsätzen besorgen können.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40020991","since":"2019-06-14"} -->
+<!-- {"label":"§ 9","id":"LBG40025504","since":"2023-03-01","amended_by":"LGBl. Nr. 23/2023"} -->
 
 **§ 9**
-**Geschäftsordnung**
-Zur Gewährung der Einheitlichkeit und im Interesse einer ökonomischen Führung der Verwaltung hat der Landeshauptmann oder die Landeshauptfrau mittels Verordnung eine Geschäftsordnung zu erlassen, die die Geschäftsführung in den Bezirkshauptmannschaften regelt. Die Geschäftsordnung hat insbesondere Bestimmungen zu enthalten über
-- 1. den Posteingang und den Postausgang;
-- 2. die Aufteilung der Geschäftsstücke;
-- 3. die Vorgangsweise bei der Sachbearbeitung;
-- 4. die Genehmigung und die Fertigung von Akten;
-- 5. die Aufgaben der Kanzlei und der Registratur;
-- 6. die Art und Form des Schriftverkehrs sowie
-- 7. die Aufbewahrung und Vernichtung von Akten.
+**Geschäftsordnung, Büroordnung**
+(1) Zur Gewährung der Einheitlichkeit und im Interesse einer ökonomischen Führung der Verwaltung und unter Bedachtnahme auf ihre Aufgaben gemäß § 2 hat der Landeshauptmann oder die Landeshauptfrau mittels Verordnung eine Geschäftsordnung zu erlassen, die die Geschäftsführung in den Bezirkshauptmannschaften regelt.
+(2) Die kanzleimäßige Behandlung der von der Bezirkshauptmannschaft zu besorgenden Aufgaben ist in einer Büroordnung zu regeln, die vom Landesamtsdirektor oder der Landesamtsdirektorin zu erlassen ist. Die Büroordnung hat insbesondere Bestimmungen über den Posteingang und -ausgang, die Aufteilung der Geschäftsstücke, die Vorgangsweise bei der Sachbearbeitung, die Genehmigung und die Fertigung von Akten, die Art und Form des Schriftverkehrs und der kanzleitechnischen Behandlung sowie die Aufbewahrung von Akten und die Aktenvernichtung zu enthalten..
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40020992","since":"2019-06-14"} -->
+<!-- {"label":"§ 10","id":"LBG40025505","since":"2023-03-01","amended_by":"LGBl. Nr. 23/2023"} -->
 
 **§ 10**
 **Inkrafttreten und Außerkrafttreten**
 (1) Dieses Gesetz tritt mit dem auf seine Verlautbarung im Landesgesetzblatt folgenden Tag in Kraft.
 (2) Mit Inkrafttreten dieses Gesetzes tritt das Gesetz über die Organisation der Bezirkshauptmannschaften im Burgenland, LGBl. Nr. 26/2003, außer Kraft.
+(3) § 9 in der Fassung des Gesetzes LGBl. Nr. 23/2023 tritt mit 1. März 2023 in Kraft.
