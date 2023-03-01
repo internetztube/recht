@@ -534,7 +534,7 @@ aufzuheben.
 (7) Bis zum 31. März eines jeden Jahres hat der Rechtschutzbeauftragte dem Bundesminister für Justiz einen Bericht über seine Tätigkeit und seine Wahrnehmungen im Rahmen seiner Aufgabenerfüllung (§§ 23 Abs. 1a, 147, 195 Abs. 2a) im vorangegangenen Jahr zu übermitteln.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40164015","since":"2015-01-01","amended_by":"BGBl. I Nr. 71/2014"} -->
+<!-- {"label":"§ 48","id":"NOR40250146","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
 
 **3. Hauptstück**
 **Beschuldigter und Verteidiger**
@@ -547,7 +547,7 @@ aufzuheben.
 - 3. „Angeklagter“ jeder Beschuldigte, gegen den Anklage eingebracht worden ist,
 - 4. „Betroffener“ jede Person, die durch Anordnung oder Durchführung von Zwang in ihren Rechten unmittelbar beeinträchtigt wird,
 - 5. „Verteidiger“ eine zur Ausübung der Rechtsanwaltschaft, eine sonst gesetzlich zur Vertretung im Strafverfahren berechtigte oder eine Person, die an einer inländischen Universität die Lehrbefugnis für Strafrecht und Strafprozessrecht erworben hat, sobald sie der Beschuldigte als Rechtsbeistand bevollmächtigt hat, und eine Person, die dem Beschuldigten nach den Bestimmungen dieses Gesetzes als Rechtsbeistand bestellt wurde.
-(2) Soweit die Bestimmungen dieses Gesetzes auf den Beschuldigten verweisen und im Einzelnen nichts anderes bestimmt wird, sind sie auch auf Verdächtige, Angeklagte und auf Personen anzuwenden, gegen die ein Verfahren zur Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 1 StGB geführt wird.
+(2) Soweit die Bestimmungen dieses Gesetzes auf den Beschuldigten verweisen und im Einzelnen nichts anderes bestimmt wird, sind sie auch auf Verdächtige, Angeklagte und auf Personen anzuwenden, gegen die ein Verfahren zur Unterbringung in einem forensisch-therapeutischen Zentrum nach § 21 StGB geführt wird.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40229376","since":"2021-01-01","amended_by":"BGBl. I Nr. 148/2020"} -->
@@ -673,12 +673,12 @@ Ergibt sich im weiteren Verfahren, dass die Erklärung des Beschuldigten falsch 
 (3) Der Ausschluss ist aufzuheben, sobald seine Voraussetzungen weggefallen sind.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40221670","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
+<!-- {"label":"§ 61","id":"NOR40250147","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
 
 **Beigebung eines Verteidigers**
 § 61. (1) In folgenden Fällen muss der Beschuldigte durch einen Verteidiger vertreten sein (notwendige Verteidigung):
 - 1. im gesamten Verfahren, wenn und solange er in Untersuchungshaft oder gemäß § 173 Abs. 4 in Strafhaft angehalten wird,
-- 2. im gesamten Verfahren zur Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 StGB (§§ 429 Abs. 2, 430 Abs. 3, 436, 439 Abs. 1),
+- 2. im gesamten Verfahren zur Unterbringung in einem forensisch-therapeutischen Zentrum nach § 21 StGB (§ 430 Abs. 1),
 - 3. in der Hauptverhandlung zur Unterbringung in einer der in den §§ 22 und 23 StGB genannten Anstalten (§ 439 Abs. 1),
 - 4. in der Hauptverhandlung vor dem Landesgericht als Geschworenen- oder Schöffengericht,
 - 5. in der Hauptverhandlung vor dem Landesgericht als Einzelrichter, wenn für die Straftat, außer in den Fällen des § 129 Abs. 2 Z 1 und 164 Abs. 4 StGB, eine drei Jahre übersteigende Freiheitsstrafe angedroht ist,
@@ -761,7 +761,7 @@ und er deshalb nicht in der Lage ist, sich selbst zu verteidigen,
 (Anm.: Abs. 4 aufgehoben durch Art. 10 Z 5, BGBl. I Nr. 148/2020)
 
 ## § 66a
-<!-- {"label":"§ 66a","id":"NOR40217874","since":"2019-12-28","amended_by":"BGBl. I Nr. 105/2019"} -->
+<!-- {"label":"§ 66a","id":"NOR40250148","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
 
 **Besondere Schutzbedürftigkeit von Opfern**
 § 66a. (1) Opfer haben das Recht auf ehestmögliche Beurteilung und Feststellung ihrer besonderen Schutzbedürftigkeit nach Maßgabe ihres Alters, ihres seelischen und gesundheitlichen Zustands sowie der Art und konkreten Umstände der Straftat. Als besonders schutzbedürftig gelten jedenfalls Opfer,
@@ -774,7 +774,7 @@ und er deshalb nicht in der Lage ist, sich selbst zu verteidigen,
 - 2. die Beantwortung von Fragen nach Einzelheiten der Straftat, deren Schilderung sie für unzumutbar halten, oder nach Umständen aus ihrem höchstpersönlichen Lebensbereich zu verweigern (§ 158 Abs. 1 Z 2 und 3, Abs. 2),
 - 3. zu verlangen, im Ermittlungsverfahren und in der Hauptverhandlung auf schonende Weise vernommen zu werden (§§ 165, 250 Abs. 3), und zwar ein minderjähriges Opfer, das durch die dem Beschuldigten zur Last gelegte Straftat in seiner Geschlechtssphäre verletzt worden sein könnte, jedenfalls auf die in § 165 Abs. 3 beschriebene Art und Weise, gegebenenfalls durch einen Sachverständigen,
 - 4. zu verlangen, die Öffentlichkeit der Hauptverhandlung auszuschließen (§ 229 Abs. 1),
-- 5. unverzüglich von Amts wegen im Sinne der §§ 172 Abs. 4, 177 Abs. 5 und 181a informiert zu werden,
+- 5. unverzüglich von Amts wegen im Sinne der § 172 Abs. 4, § 177 Abs. 5, § 181a, § 431 Abs. 4 und § 434g Abs. 7 informiert zu werden,
 - 6. einer Vernehmung eine Person ihres Vertrauens beizuziehen (§ 160 Abs. 2).
 (3) Ist ein gesetzlicher Vertreter des minderjährigen Opfers der Straftat verdächtig oder überwiesen, besteht sonst die Gefahr eines Widerstreitens der Interessen des minderjährigen Opfers und seines gesetzlichen Vertreters oder kann dem minderjährigen Opfer im Strafverfahren kein gesetzlicher Vertreter beistehen, so ist beim Pflegschaftsgericht die Bestellung eines Kurators anzuregen.
 (4) Einem Opfer, dem auf Antrag Rechte nach Abs. 2 nicht gewährt werden, sind die Gründe dafür mitzuteilen.
@@ -2986,19 +2986,19 @@ Den Beteiligten des Verfahrens steht es frei, die Feststellung einzelner Punkte 
 § 280. Gegen die Urteile der Landesgerichte als Schöffengerichte (§ 31 Abs. 3) stehen nur die Rechtsmittel der Nichtigkeitsbeschwerde und der Berufung offen. Die Nichtigkeitsbeschwerde geht an den Obersten Gerichtshof, die Berufung an das Oberlandesgericht.
 
 ## § 281
-<!-- {"label":"§ 281","id":"NOR40093270","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
+<!-- {"label":"§ 281","id":"NOR40250181","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
 
 § 281. (1) Die Nichtigkeitsbeschwerde kann gegen ein freisprechendes Urteil nur zum Nachteile, gegen ein verurteilendes sowohl zum Vorteile als auch zum Nachteile des Angeklagten ergriffen werden, jedoch, sofern sie nicht nach besonderen gesetzlichen Vorschriften auch in anderen Fällen zugelassen ist, nur wegen eines der folgenden Nichtigkeitsgründe:
 - 1. wenn das Schöffengericht nicht gehörig besetzt war, wenn nicht alle Richter der ganzen Verhandlung beiwohnten oder wenn sich ein ausgeschlossener Richter (§§ 43 und 46) an der Entscheidung beteiligte; es sei denn, daß der die Nichtigkeit begründende Tatumstand dem Beschwerdeführer noch vor oder während der Hauptverhandlung bekannt und von ihm nicht gleich beim Beginne der Hauptverhandlung oder sofort, nachdem er in dessen Kenntnis gelangt war, geltend gemacht wurde;
 - 1a. wenn der Angeklagte nicht während der ganzen Hauptverhandlung durch einen Verteidiger vertreten war, obwohl dies zwingend vorgeschrieben war;
 - 2. wenn ein Protokoll oder ein anderes amtliches Schriftstück über eine nichtige Erkundigung oder Beweisaufnahme im Ermittlungsverfahren trotz Widerspruchs des Beschwerdeführers in der Hauptverhandlung verlesen wurde;
-- 3. wenn in der Hauptverhandlung eine Bestimmung verletzt oder missachtet worden ist, deren Einhaltung das Gesetz bei sonstiger Nichtigkeit anordnet (§§ 126 Abs. 4, 140 Abs. 1, 144 Abs. 1, 155 Abs. 1, 157 Abs. 2 und 159 Abs. 3, 221 Abs. 2, 228, 240a, 250, 252, 260, 271, 427, 430 Abs. 3 und 4 sowie 439 Abs. 1 und 2);
+- 3. wenn in der Hauptverhandlung eine Bestimmung verletzt oder missachtet worden ist, deren Einhaltung das Gesetz bei sonstiger Nichtigkeit anordnet (§§ 126 Abs. 4, 140 Abs. 1, 144 Abs. 1, 155 Abs. 1, 157 Abs. 2 und 159 Abs. 3, 221 Abs. 2, 228, 240a, 250, 252, 260, 271, 427, 434d Abs. 1 und 2 sowie 439 Abs. 1 und 2);
 - 4. wenn während der Hauptverhandlung über einen Antrag des Beschwerdeführers nicht erkannt worden ist oder wenn durch einen gegen seinen Antrag oder Widerspruch gefassten Beschluss Gesetze oder Grundsätze des Verfahrens hintangesetzt oder unrichtig angewendet worden sind, deren Beobachtung durch grundrechtliche Vorschriften, insbesondere durch Art. 6 der Europäischen Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, oder sonst durch das Wesen eines die Strafverfolgung und die Verteidigung sichernden, fairen Verfahrens geboten ist;
 - 5. wenn der Ausspruch des Schöffengerichts über entscheidende Tatsachen (§ 270 Abs. 2 Z. 4 und 5) undeutlich, unvollständig oder mit sich selbst im Widerspruch ist; wenn für diesen Ausspruch keine oder nur offenbar unzureichende Gründe angegeben sind; oder wenn zwischen den Angaben der Entscheidungsgründe über den Inhalt einer bei den Akten befindlichen Urkunde oder über eine Aussage und der Urkunde oder dem Vernehmungs- oder Sitzungsprotokoll selbst ein erheblicher Widerspruch besteht;
 - 5a. wenn sich aus den Akten erhebliche Bedenken gegen die Richtigkeit der dem Ausspruch über die Schuld zugrunde gelegten entscheidenden Tatsachen ergeben;
 - 6. wenn das Schöffengericht zu Unrecht seine Unzuständigkeit (§ 261) ausgesprochen hat;
 - 7. wenn das ergangene Endurteil die Anklage nicht erledigt oder
-- 8. diese gegen die Vorschrift der §§ 262, 263 und 267 überschritten hat;
+- 8. diese gegen die Vorschrift der § 262, § 263, § 267 und § 434b Abs. 3 überschritten hat;
 - 9. wenn durch den Ausspruch über die Frage,
   - a) ob die dem Angeklagten zur Last fallende Tat eine zur Zuständigkeit der Gerichte gehörige strafbare Handlung begründe,
   - b) ob Umstände vorhanden seien, durch die die Strafbarkeit der Tat aufgehoben oder die Verfolgung wegen der Tat ausgeschlossen ist, endlich
@@ -3500,13 +3500,13 @@ Die Geschworenen haben sich bei ihrer Abstimmung ständig ihre beschworene Pflic
 § 344. Gegen die Urteile der Geschworenengerichte stehen die Rechtsmittel der Nichtigkeitsbeschwerde und der Berufung offen. Die für Rechtsmittel gegen Urteile der Schöffengerichte und für das Verfahren über solche Rechtsmittel geltenden Vorschriften (§§ 280 bis 296a) sind auf Rechtsmittel gegen Urteile der Geschworenengerichte dem Sinne nach anzuwenden, soweit im folgenden nichts anderes bestimmt ist. An die Stelle der in den §§ 285a und 285d bezeichneten Nichtigkeitsgründe treten die folgenden Nichtigkeitsgründe des § 345 Abs. 1, und zwar im § 285a die der Z. 1 bis 13 und im § 285d die der Z. 1 bis 5, 10a und 13.
 
 ## § 345
-<!-- {"label":"§ 345","id":"NOR40093302","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
+<!-- {"label":"§ 345","id":"NOR40250150","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
 
 § 345. (1) Die Nichtigkeitsbeschwerde kann, sofern sie nicht nach besonderen gesetzlichen Vorschriften auch in anderen Fällen zugelassen ist, nur wegen eines der folgenden Nichtigkeitsgründe ergriffen werden:
 - 1. wenn der Schwurgerichtshof oder die Geschworenenbank nicht gehörig besetzt war, wenn nicht alle Richter und Geschworenen der ganzen Verhandlung beigewohnt haben oder wenn sich ein ausgeschlossener Richter oder Geschworener (§§ 43 und 46) an der Verhandlung beteiligt hat; als nicht gehörig besetzt gilt die Geschworenenbank auch dann, wenn in einer Jugendstrafsache nicht Geschworene für Jugendstrafsachen oder nicht mindestens zwei im Lehrberufe tätige oder tätig gewesene Personen der Geschworenenbank angehört haben;
 - 2. wenn die Hauptverhandlung ohne Beiziehung eines Verteidigers geführt worden ist;
 - 3. wenn ein Protokoll oder ein anderes amtliches Schriftstück über eine nichtige Erkundigung oder Beweisaufnahme im Ermittlungsverfahren trotz Widerspruchs des Beschwerdeführers in der Hauptverhandlung verlesen wurde;
-- 4. wenn in der Hauptverhandlung eine Bestimmung verletzt oder missachtet worden ist, deren Einhaltung das Gesetz bei sonstiger Nichtigkeit anordnet (§§ 126 Abs. 4, 140 Abs. 1, 144 Abs. 1, 155 Abs. 1, 157 Abs. 2 und 159 Abs. 3, 221 Abs. 2, 228, 250, 252, 260, 271, 305, 310, 329, 340, 427, 430 Abs. 3 und 4 sowie 439 Abs. 1 und 2);
+- 4. wenn in der Hauptverhandlung eine Bestimmung verletzt oder missachtet worden ist, deren Einhaltung das Gesetz bei sonstiger Nichtigkeit anordnet (§§ 126 Abs. 4, 140 Abs. 1, 144 Abs. 1, 155 Abs. 1, 157 Abs. 2 und 159 Abs. 3, 221 Abs. 2, 228, 250, 252, 260, 271, 305, 310, 329, 340, 427, 434d Abs. 1 und 2 sowie 439 Abs. 1 und 2);
 - 5. wenn in der Hauptverhandlung über einen Antrag des Beschwerdeführers nicht erkannt worden ist oder wenn durch einen gegen seinen Antrag oder Widerspruch gefassten Beschluss Gesetze oder Grundsätze des Verfahrens hintangesetzt oder unrichtig angewendet worden sind, deren Beobachtung durch grundrechtliche Vorschriften, insbesondere durch Art. 6 der Europäischen Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, oder sonst durch das Wesen eines die Strafverfolgung und die Verteidigung sichernden, fairen Verfahrens geboten ist;
 - 6. wenn eine der in den §§ 312 bis 317 enthaltenen Vorschriften verletzt worden ist;
 - 7. wenn an die Geschworenen eine Frage mit Verletzung der Vorschrift des § 267 gestellt und diese Frage bejaht worden ist;
@@ -4056,108 +4056,167 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 § 428. Durch das Nichterscheinen eines Angeklagten und das dadurch veranlaßte Ungehorsamverfahren darf das Verfahren gegen die anwesenden Mitangeklagten nicht verzögert werden. Werden in solchen Fällen Gegenstände, die zur Überweisung der Angeklagten dienen können, den Eigentümern zurückgestellt, so kann diesen die Verpflichtung auferlegt werden, die Beweisstücke auf Begehren wieder beizubringen. Zugleich ist eine genaue Beschreibung der zurückgestellten Gegenstände zu den Akten zu bringen.
 
 ## § 429
-<!-- {"label":"§ 429","id":"NOR40129480","since":"2011-07-08","amended_by":"BGBl. I Nr. 43/2011"} -->
+<!-- {"label":"§ 429","id":"NOR40250151","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
 
 **21. Hauptstück**
 **Verfahren bei vorbeugenden Maßnahmen und beim Verfall, beim erweiterten Verfall, bei der Einziehung und bei der Ausschließung vom Wahlrecht**
-**I. Vom Verfahren zur Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 1 StGB**
-§ 429. (1) Liegen hinreichende Gründe für die Annahme vor, daß die Voraussetzungen des § 21 Abs. 1 StGB gegeben seien, so hat die Staatsanwaltschaft einen Antrag auf Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher zu stellen. Für diesen Antrag gelten die Bestimmungen über die Anklageschrift (§§ 210 bis 215) dem Sinne nach. Für das Verfahren auf Grund eines solchen Antrages gelten sinngemäß die Bestimmungen über das Strafverfahren, soweit im folgenden nichts anderes bestimmt wird.
-(2) Für das Ermittlungsverfahren gelten folgende Besonderheiten:
-- 1. Der Verteidiger ist berechtigt, zugunsten des Betroffenen (§ 48 Abs. 2) auch gegen dessen Willen Anträge zu stellen.
-- 2. Der Betroffene ist mindestens durch einen Sachverständigen aus dem Gebiet der Psychiatrie zu untersuchen.
-- 3. Zu jeder Vernehmung des Betroffenen können ein oder zwei Sachverständige beigezogen werden.
-- 4. Ist anzunehmen, dass die Hauptverhandlung in Abwesenheit des Betroffenen wird durchgeführt werden müssen (§ 430 Abs. 5), so ist die abschließende Vernehmung des Betroffenen auf die im § 165 beschriebene Weise durchzuführen.
-- 5. Von Vernehmungen des Betroffenen ist abzusehen, soweit sie wegen seines Zustandes nicht oder nur unter erheblicher Gefährdung seiner Gesundheit möglich sind.
-(3) Das nach § 109 Jurisdiktionsnorm zuständige Gericht ist sogleich vom Verfahren zu verständigen.
-(4) Liegt einer der im § 173 Abs. 2 und 6 angeführten Haftgründe vor, kann der Betroffene nicht ohne Gefahr für sich oder andere auf freiem Fuß bleiben oder ist seine ärztliche Beobachtung erforderlich, so ist seine vorläufige Anhaltung in einer Anstalt für geistig abnorme Rechtsbrecher oder seine Einweisung in eine öffentliche Krankenanstalt für Geisteskrankheiten anzuordnen. Diese Krankenanstalten sind verpflichtet, den Betroffenen aufzunehmen und für die erforderliche Sicherung seiner Person zu sorgen. § 71 Abs. 2 des Strafvollzugsgesetzes gilt sinngemäß.
-(5) Über die Zulässigkeit der vorläufigen Anhaltung ist in sinngemäßer Anwendung der §§ 172 bis 178 zu entscheiden. Auf die vorläufige Anhaltung in einer Anstalt für geistig abnorme Rechtsbrecher sind die Bestimmungen über den Vollzug der Anhaltung in einer solchen Anstalt dem Sinne nach anzuwenden.
-(6) Im Falle eines Strafurteils (§ 434) ist die vorläufige Anhaltung auf Freiheits- und Geldstrafen anzurechnen (§ 38 StGB).
+**1. Abschnitt**
+**Verfahren zur Unterbringung in einem forensisch-therapeutischen Zentrum nach § 21 StGB**
+**Verfahren zur Unterbringung**
+§ 429. Für die Unterbringung eines Betroffenen (§ 48 Abs. 2) in einem forensisch-therapeutischen Zentrum (§ 21 StGB) gelten die Bestimmungen über das Strafverfahren sinngemäß, soweit im Folgenden nichts anderes bestimmt wird.
 
 ## § 430
-<!-- {"label":"§ 430","id":"NOR40202509","since":"2018-06-01","amended_by":"BGBl. I Nr. 27/2018"} -->
+<!-- {"label":"§ 430","id":"NOR40250167","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
 
-§ 430. (1) Zur Entscheidung über den Antrag auf Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 1 StGB ist das Gericht berufen, das für ein Strafverfahren auf Grund einer Anklage oder eines Strafantrages gegen den Betroffenen wegen seiner Tat zuständig wäre; an Stelle des Einzelrichters ist jedoch das Landesgericht als Schöffengericht berufen.
-(2) Das Gericht entscheidet über den Antrag nach öffentlicher mündlicher Hauptverhandlung, die in sinngemäßer Anwendung der Bestimmungen des 14. und 15. Hauptstückes durchzuführen ist, durch Urteil.
-(3) Während der ganzen Hauptverhandlung muß bei sonstiger Nichtigkeit ein Verteidiger des Betroffenen anwesend sein, der zur Stellung von Anträgen zugunsten des Betroffenen auch gegen dessen Willen berechtigt ist.
-(4) Der Hauptverhandlung ist bei sonstiger Nichtigkeit ein Sachverständiger (§ 429 Abs. 2 Z. 2) beizuziehen.
-(5) Soweit der Zustand des Betroffenen eine Beteiligung an der Hauptverhandlung innerhalb angemessener Frist nicht gestattet oder von einer solchen Beteiligung eine erhebliche Gefährdung seiner Gesundheit zu besorgen wäre, ist die Hauptverhandlung in Abwesenheit des Betroffenen durchzuführen. Hierüber entscheidet das Gericht nach Vernehmung der Sachverständigen und Durchführung der allenfalls sonst erforderlichen Erhebungen mit Beschluß. Der Beschluß kann auch schon vor der Hauptverhandlung vom Vorsitzenden gefaßt werden und ist in diesem Fall durch das binnen vierzehn Tagen einzubringende Rechtsmittel der Beschwerde gesondert anfechtbar. Ein Beschluß, die Hauptverhandlung zur Gänze in Abwesenheit des Betroffenen durchzuführen, darf nur gefaßt werden, nachdem der Betroffene vom Termin der Hauptverhandlung verständigt wurde und sich der Vorsitzende vom Zustand des Betroffenen überzeugt und mit ihm gesprochen hat. Wird von der Vernehmung des Betroffenen ganz oder teilweise abgesehen, wurde er aber im Ermittlungsverfahren vernommen, so ist das hierüber aufgenommene Protokoll zu verlesen oder die Ton- oder Bildaufnahme einer solchen Vernehmung vorzuführen.
-(6) Ein Anschluß an das Verfahren wegen privatrechtlicher Ansprüche ist unzulässig.
+**Besonderheiten des Verfahrens**
+§ 430. (1) Sobald aufgrund bestimmter Anhaltspunkte (§ 1 Abs. 3 StPO) angenommen werden kann, dass die Voraussetzungen für die Unterbringung in einem forensisch-therapeutischen Zentrum vorliegen, gelten folgende Besonderheiten:
+- 1. Der Verteidiger ist berechtigt, im Verfahren zur Unterbringung nach § 21 Abs. 1 StGB zugunsten des Betroffenen auch gegen dessen Willen Anträge zu stellen.
+- 2. Der Betroffene ist durch einen Sachverständigen der Psychiatrie, vorzugsweise eines solchen, der auch für das Fachgebiet psychiatrische Kriminalprognostik eingetragen ist, zu untersuchen. Steht ein Sachverständiger der Psychiatrie nicht oder nicht rechtzeitig zur Verfügung, so kann ein Sachverständiger der klinischen Psychologie bestellt werden.
+- 3. Zu jeder Vernehmung des Betroffenen können ein oder mehrere Sachverständige im Sinne der Z 2 beigezogen werden.
+- 4. Verhängung und Fortsetzung der Untersuchungshaft sind unzulässig. Befindet sich der Betroffene bereits in Untersuchungshaft, so hat das Gericht von Amts wegen über die vorläufige Unterbringung zu entscheiden (§ 431).
+- 5. Im Verfahren zur Unterbringung nach § 21 Abs. 1 StGB ist ein Anschluss wegen privatrechtlicher Ansprüche unzulässig.
+(2) Das nach § 109 Jurisdiktionsnorm, RGBl. Nr. 111/1895, zuständige Gericht ist unverzüglich vom Verfahren und von dessen Beendigung, gegebenenfalls mit der Anregung, einen Erwachsenenvertreter zu bestellen, zu verständigen. Hat der Betroffene einen gesetzlichen Vertreter, so ist auch dieser zu verständigen.
 
 ## § 431
-<!-- {"label":"§ 431","id":"NOR40093528","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
+<!-- {"label":"§ 431","id":"NOR40250168","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
 
-§ 431. (1) Hat der Betroffene einen gesetzlichen Vertreter, so sind diesem der Antrag und sämtliche gerichtlichen Entscheidungen auf dieselbe Weise bekanntzumachen wie dem Betroffenen selbst. Der gesetzliche Vertreter ist auch zur Hauptverhandlung zu laden.
-(2) Der gesetzliche Vertreter ist berechtigt, für den Betroffenen auch gegen dessen Willen Einspruch gegen den Antrag (§§ 212 bis 215) zu erheben und alle Rechtsmittel zu ergreifen, die das Gesetz dem Betroffenen gewährt. Die Frist zur Erhebung von Rechtsmitteln läuft für den gesetzlichen Vertreter von dem Tage, an dem ihm die Entscheidung bekannt gemacht wird.
-(3) Hat der Betroffene keinen gesetzlichen Vertreter, ist dieser der Beteiligung an der mit Strafe bedrohten Handlung des Betroffenen verdächtig oder überwiesen, kann er dem Betroffenen aus anderen Gründen im Verfahren nicht beistehen oder ist er trotz ordnungsgemäßer Ladung zur Hauptverhandlung nicht erschienen, so stehen die Rechte des gesetzlichen Vertreters dem Verteidiger des Betroffenen zu.
-(4) Von der Anordnung der Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 1 StGB ist das nach § 109 Jurisdiktionsnorm zuständige Gericht zu verständigen.
+**Vorläufige Unterbringung**
+§ 431. (1) Ist der Betroffene einer strafbaren Handlung dringend verdächtig und liegen hinreichende Gründe für die Annahme, dass die Voraussetzungen des § 21 Abs. 1 oder 2 StGB gegeben seien, sowie einer der in § 173 Abs. 2 und 6 angeführten Haftgründe vor, so ist der Betroffene vorläufig in einem forensisch-therapeutischen Zentrum unterzubringen. Über die Zulässigkeit der vorläufigen Unterbringung ist in sinngemäßer Anwendung des § 173 Abs. 1, 3 und 5 sowie der §§ 174 bis 178 zu entscheiden.
+(2) Die vorläufige Unterbringung darf nicht angeordnet, aufrechterhalten oder fortgesetzt werden, wenn ihr Zweck durch den gleichzeitigen Vollzug einer Unterbringung in einem forensisch-therapeutischen Zentrum oder auch dadurch erreicht werden kann, dass der Betroffene ohne eine solche behandelt und betreut wird. Das Gericht kann den Leiter einer Geschäftsstelle der Bewährungshilfe vor der Entscheidung über das Absehen von der vorläufigen Unterbringung mit der Durchführung einer Sozialnetzkonferenz (§ 29e BewHG) und der Vorlage eines Plans für die Anwendung alternativer Maßnahmen und nach Entscheidung über das Absehen von der vorläufigen Unterbringung mit der Überwachung der festgelegten Bedingungen sowie der Berichterstattung an das Gericht beauftragen. §§ 157a bis 157e StVG über die Festlegung von Bedingungen für ein vorläufiges Absehen vom Vollzug einer Unterbringung gelten sinngemäß.
+(3) Dem Vollzug einer Unterbringung in einem forensisch-therapeutischen Zentrum ist in Verfahren zur Unterbringung nach § 21 Abs. 2 StGB der Vollzug einer Strafhaft gleichzusetzen. Die Staatsanwaltschaft hat in diesem Fall die Abweichungen vom Vollzug anzuordnen, die für die Zwecke der vorläufigen Unterbringung unentbehrlich sind. Wird die vorläufige Unterbringung dennoch angeordnet, so tritt eine Unterbrechung des Vollzugs der Unterbringung oder der Strafhaft ein.
+(4) § 172 Abs. 4 und § 181a gelten sinngemäß.
 
 ## § 432
-<!-- {"label":"§ 432","id":"NOR12036983","since":"1994-01-01","amended_by":"BGBl. Nr. 526/1993"} -->
+<!-- {"label":"§ 432","id":"NOR40250169","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
 
-§ 432. Im geschworenengerichtlichen Verfahren ist den Geschworenen eine Zusatzfrage zu stellen, ob der Betroffene zur Zeit der Tat zurechnungsunfähig war. Haben die Geschworenen diese Frage bejaht und etwaige andere Zusatzfragen (§ 313) verneint, so ist vom Schwurgerichtshof gemeinsam mit den Geschworenen über die Unterbringung zu entscheiden (§ 303).
+**Ort der vorläufigen Unterbringung**
+§ 432. (1) Die vorläufige Unterbringung erfolgt in einem forensisch-therapeutischen Zentrum, wobei vorläufig Untergebrachte nicht in Gemeinschaft mit rechtskräftig Untergebrachten angehalten werden sollen. Sie kann in einer öffentlichen Krankenanstalt für Psychiatrie oder in einer öffentlichen Krankenanstalt mit einer Abteilung für Psychiatrie erfolgen, wenn dies zweckmäßig ist und der Betroffene dort angemessen behandelt und betreut werden kann. Die öffentlichen Krankenanstalten für Psychiatrie und die öffentlichen Krankenanstalten mit einer Abteilung für Psychiatrie sind verpflichtet, den Betroffenen aufzunehmen und für die erforderliche Sicherung seiner Person zu sorgen. § 71 Abs. 2 StVG gilt sinngemäß mit der Maßgabe, dass für den Fall, dass durch die strafrechtliche Unterbringung in öffentlichen Krankenanstalten zusätzliche Aufwendungen entstehen, der Bund mit dem Rechtsträger der Krankenanstalt eine Vereinbarung über die Vergütung solcher Aufwendungen abschließen kann.
+(2) Der Betroffene ist in einem dem zuständigen Gericht möglichst nahe liegenden geeigneten forensisch-therapeutischen Zentrum unterzubringen. Näheres bestimmt die Bundesministerin für Justiz durch Verordnung. Die Bundesministerin für Justiz kann im Einzelfall den Vollzug in einem anderen forensisch-therapeutischen Zentrum oder in einer anderen öffentlichen Krankenanstalt für Psychiatrie oder einer anderen öffentlichen Krankenanstalt mit einer Abteilung für Psychiatrie anordnen, wenn dies im Interesse des Betroffenen oder zur Erreichung des Unterbringungszwecks geboten ist. Mit Zustimmung des Betroffenen kann eine solche Anordnung auch zur Vermeidung eines Überbelags getroffen werden. Beantragt der Betroffene eine Änderung des Unterbringungsortes, so hat die Bundesministerin für Justiz darüber binnen vier Wochen zu entscheiden; § 16a StVG gilt sinngemäß.
+(3) Befindet sich der Betroffene in Untersuchungshaft, so ist er nach Entscheidung über die vorläufige Unterbringung in das forensisch-therapeutische Zentrum zu überstellen, in dem die vorläufige Unterbringung zu vollziehen ist.
+(4) Vor einer Änderung des Unterbringungsortes nach Abs. 2 sind der Betroffene und dessen gesetzlicher Vertreter, die Staatsanwaltschaft und das Gericht zu hören; nach der Überstellung sind die Staatsanwaltschaft, das Gericht, der Verteidiger und der gesetzliche Vertreter des Betroffenen durch das nunmehr zuständige forensisch-therapeutische Zentrum unverzüglich zu verständigen.
 
 ## § 433
-<!-- {"label":"§ 433","id":"NOR40093529","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
+<!-- {"label":"§ 433","id":"NOR40250170","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
 
-§ 433. (1) Das Urteil kann in sinngemäßer Anwendung der §§ 281 (345) und 283 (346) zugunsten und zum Nachteil des Betroffenen mit Nichtigkeitsbeschwerde und Berufung angefochten werden. Im Falle der Unterbringung stehen diese Rechtsmittel auch dem Betroffenen und seinen Angehörigen (§ 282 Abs. 1) zu. Die Anmeldung der Nichtigkeitsbeschwerde oder der Berufung hat aufschiebende Wirkung.
-(2) Für die Wiederaufnahme und die Erneuerung des Strafverfahrens sowie für die Wiedereinsetzung in den vorigen Stand gelten die Bestimmungen des 16. Hauptstückes dem Sinne nach.
+**Vollzug der vorläufigen Unterbringung**
+§ 433. (1) Für den Vollzug der vorläufigen Unterbringung gelten die Bestimmungen über den Vollzug der Unterbringung in einem forensisch-therapeutischen Zentrum nach §§ 164 bis 167a StVG sinngemäß.
+(2) Für den Verkehr mit der Außenwelt gelten § 188 und § 189 sinngemäß.
+(3) Der Betroffene ist mit dem Ziel zu behandeln und zu betreuen, seinen Zustand nach Möglichkeit so weit zu bessern, dass die Anordnung einer Unterbringung durch das erkennende Gericht entbehrlich wird oder vom Vollzug vorläufig abgesehen werden kann (§ 434g; § 157a StVG). Der Leiter des forensisch-therapeutischen Zentrums hat den Behandlungsplan und die entsprechende Umsetzungsdokumentation der Staatsanwaltschaft, nach Einbringung des Antrags auf Unterbringung oder der Anklageschrift dem Gericht zu übermitteln und über den bisherigen Behandlungserfolg zu berichten. Die Pflichten des Leiters des forensisch-therapeutischen Zentrums treffen im Fall der vorläufigen Unterbringung in einer öffentlichen Krankenanstalt für Psychiatrie oder in einer öffentlichen Krankenanstalt mit einer Abteilung für Psychiatrie den Leiter der Krankenanstalt bzw. der Abteilung.
+(4) Kann auf Grund bestimmter Tatsachen angenommen werden, dass im Falle einer Unterbringung von deren Vollzug vorläufig abgesehen werden könnte (§ 157a StVG, § 434g), so hat das Gericht auf Antrag des Betroffenen oder der Staatsanwaltschaft, auf Anregung des Leiters des forensisch-therapeutischen Zentrums oder von Amts wegen bereits während der vorläufigen Unterbringung vorläufige Bewährungshilfe (§ 179) anzuordnen.
+(5) Im Falle eines Strafurteils (§ 21 Abs. 2 StGB, § 434b Abs. 1 zweiter Satz) ist die vorläufige Unterbringung auf Freiheits- und Geldstrafen anzurechnen (§ 38 StGB).
 
 ## § 434
-<!-- {"label":"§ 434","id":"NOR40093530","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
+<!-- {"label":"§ 434","id":"NOR40250171","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
 
-§ 434. (1) Erachtet das Gericht in einem Verfahren, das auf die Unterbringung einer Person in einer Anstalt für geistig abnorme Rechtsbrecher gerichtet ist, daß der Betroffene wegen der Tat bestraft werden könnte, so hat es die Staatsanwaltschaft und den Betroffenen hierüber zu hören. In der Hauptverhandlung ist über einen allfälligen Vertagungsantrag zu entscheiden. Das gleiche gilt, wenn das Gericht in einem Strafverfahren zur Auffassung gelangt, daß eine Unterbringung nach § 21 Abs. 1 StGB in Betracht kommt. Wird das Verfahren vom Einzelrichter geführt, so hat dieser bei sonstiger Nichtigkeit (§ 468 Abs. 1 Z 2) seine Unzuständigkeit auszusprechen (§ 261).
-(2) Der Antrag auf Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher steht einer Anklageschrift gleich. Die Staatsanwaltschaft hat jedoch das Recht, den Antrag bis zum Beginn der Hauptverhandlung gegen eine Anklageschrift auszutauschen.
-(3) Auf Grund der Anklageschrift kann eine Unterbringung nach § 21 Abs. 1 StGB nur angeordnet werden, wenn in der Hauptverhandlung die Vorschriften des § 430 Abs. 3 und 4 und des § 431 Abs. 1 letzter Satz beobachtet worden sind. Erforderlichenfalls ist die Hauptverhandlung zu vertagen (§ 276).
+**Antrag auf Unterbringung**
+§ 434. (1) Liegen hinreichende Gründe für die Unterbringung nach § 21 Abs. 1 StGB vor, so hat die Staatsanwaltschaft einen Antrag auf Unterbringung zu stellen. Für diesen Antrag gelten die Bestimmungen über die Anklageschrift (§§ 210 bis 215) sinngemäß. Im Fall des § 21 Abs. 2 StGB ist die Unterbringung in einem forensisch-therapeutischen Zentrum in der Anklageschrift zu beantragen.
+(2) Über den Antrag auf Unterbringung entscheidet das Landesgericht, das für ein Strafverfahren auf Grund einer Anklage oder eines Strafantrages gegen den Betroffenen wegen seiner Tat (§ 21 Abs. 3 StGB) zuständig ist oder zuständig wäre. Anstelle des Einzelrichters des Landesgerichts entscheidet jedoch das Landesgericht als Schöffengericht in der Besetzung mit zwei Berufsrichtern und zwei Schöffen (§ 32 Abs. 1a).
+
+## § 434a
+<!-- {"label":"§ 434a","id":"NOR40250173","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
+
+**Entscheidung durch Urteil**
+§ 434a. Das Gericht entscheidet über die Unterbringung nach öffentlicher mündlicher Hauptverhandlung, die in sinngemäßer Anwendung der Bestimmungen des 14. und 15. Hauptstücks durchzuführen ist, durch Urteil.
+
+## § 434b
+<!-- {"label":"§ 434b","id":"NOR40250174","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
+
+**Gleichwertigkeit von Anklage und Antrag auf Unterbringung**
+§ 434b. (1) Das Gericht kann eine Unterbringung bei Vorliegen der Voraussetzungen auch dann anordnen, wenn die Tat (§ 21 Abs. 3 StGB) Gegenstand einer Anklage ist und die Unterbringung in der Anklageschrift nicht beantragt wurde. In gleicher Weise kann das Gericht aufgrund eines Antrags auf Unterbringung auf eine Strafe oder eine Strafe und eine Unterbringung nach § 21 Abs. 2 StGB erkennen, wenn es zum Ergebnis kommt, dass der Betroffene wegen der Tat (§ 21 Abs. 3 StGB) bestraft werden kann oder die Voraussetzungen für eine Unterbringung nach § 21 Abs. 2 StGB vorliegen.
+(2) Ist das Landesgericht als Einzelrichter der Ansicht, dass die Voraussetzungen der Unterbringung vorliegen, so hat es, nachdem die Beteiligten des Verfahrens zu den geänderten Umständen gehört wurden, mit Urteil seine Unzuständigkeit auszusprechen. § 261 gilt sinngemäß.
+(3) Das Gericht hat den Angeklagten oder Betroffenen in den Fällen des Abs. 1 über den geänderten rechtlichen Gesichtspunkt zu hören und über einen allfälligen Vertagungsantrag zu entscheiden. Für das Verfahren vor dem Landesgericht als Geschworenengericht gilt § 434e.
+(4) Eine Unterbringung darf nur dann ausgesprochen werden, wenn während der gesamten Hauptverhandlung die Voraussetzungen nach § 434 Abs. 2 zweiter Satz und § 434d Abs. 1 und 2 erfüllt waren, widrigenfalls die Hauptverhandlung zu vertagen (§ 276) und zu wiederholen (§ 276a zweiter Satz) ist.
+
+## § 434c
+<!-- {"label":"§ 434c","id":"NOR40250175","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
+
+**Rechte des gesetzlichen Vertreters**
+§ 434c. (1) Hat der Betroffene einen gesetzlichen Vertreter, dessen Wirkungsbereich die Vertretung im Verfahren zur Unterbringung umfasst, so sind diesem die Anklage oder der Antrag auf Unterbringung sowie sämtliche gerichtlichen Entscheidungen auf dieselbe Weise bekanntzumachen wie dem Betroffenen. Der gesetzliche Vertreter ist zur Hauptverhandlung zu laden.
+(2) Der gesetzliche Vertreter ist berechtigt, für den Betroffenen auch gegen dessen Willen Einspruch gegen die Anklageschrift oder den Antrag auf Unterbringung zu erheben (§§ 212 bis 215) und gegen das Urteil alle Rechtsmittel zu ergreifen, die dem Betroffenen zustehen. Die Frist zur Erhebung von Rechtsmitteln läuft für den gesetzlichen Vertreter ab dem Tag, an dem ihm die Entscheidung bekannt gemacht wird.
+(3) Hat der Betroffene einen gesetzlichen Vertreter und ist dieser der Beteiligung an der mit Strafe bedrohten Handlung des Betroffenen verdächtig oder überwiesen, kann er dem Betroffenen aus anderen Gründen im Verfahren nicht beistehen oder ist er zur Hauptverhandlung nicht erschienen, so hat der Verteidiger auch die Rechte des gesetzlichen Vertreters. Gleiches gilt, wenn der Betroffene in den Fällen des § 21 Abs. 1 StGB keinen gesetzlichen Vertreter hat.
+(4) Wird die vorläufige Unterbringung des Betroffenen angeordnet oder aufgehoben, so ist der gesetzliche Vertreter davon zu verständigen. Das Recht auf Besuch durch den gesetzlichen Vertreter steht einem vorläufig Angehaltenen in gleichem Umfang zu wie das Recht auf Besuch von einem Rechtsbeistand.
+
+## § 434d
+<!-- {"label":"§ 434d","id":"NOR40250176","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
+
+**Besonderheiten der Hauptverhandlung**
+§ 434d. (1) Während der gesamten Hauptverhandlung muss bei sonstiger Nichtigkeit ein Verteidiger des Betroffenen anwesend sein.
+(2) Der Hauptverhandlung ist bei sonstiger Nichtigkeit für die gesamte Dauer ein Sachverständiger (§ 430 Abs. 1 Z 2) beizuziehen.
+(3) Ist in der Hauptverhandlung, in der über die Unterbringung einer Person entschieden werden soll, entgegen Abs. 1 erster Satz kein Verteidiger anwesend oder ist dieser entgegen Abs. 2 kein Sachverständiger beigezogen, so ist sie zu vertagen (§ 276) und zu wiederholen (§ 276a zweiter Satz).
+(4) Wird über mehrere Taten gleichzeitig erkannt und eine Unterbringung angeordnet, so ist im Urteil auszusprechen, welche Taten Anlass für die Unterbringung waren; die Unterbringung darf nur einmal angeordnet werden.
+
+## § 434e
+<!-- {"label":"§ 434e","id":"NOR40250177","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
+
+**Verfahren vor dem Landesgericht als Geschworenengericht**
+§ 434e. (1) Im Verfahren zur Unterbringung nach § 21 Abs. 1 StGB vor dem Landesgericht als Geschworenengericht ist den Geschworenen eine Zusatzfrage zu stellen, ob der Betroffene zur Zeit der Tat zurechnungsunfähig war. Für etwaige andere Zusatzfragen und das Verfahren über einen Antrag auf Unterbringung nach § 21 Abs. 2 StGB gilt § 313 sinngemäß.
+(2) Über die Anordnung der Unterbringung entscheidet der Schwurgerichtshof gemeinsam mit den Geschworenen (§ 303).
+
+## § 434f
+<!-- {"label":"§ 434f","id":"NOR40250178","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
+
+**Rechtsmittel**
+§ 434f. (1) Das Urteil kann hinsichtlich des Ausspruchs über die Unterbringung in sinngemäßer Anwendung der § 281 und § 283, im Falle eines Urteils des Landesgerichts als Geschworenengericht in sinngemäßer Anwendung der § 345 und § 346, zugunsten und zum Nachteil des Betroffenen mit Nichtigkeitsbeschwerde und Berufung angefochten werden. Die Anmeldung der Nichtigkeitsbeschwerde oder der Berufung hat aufschiebende Wirkung.
+(2) Für die Wiederaufnahme und die Erneuerung des Unterbringungsverfahrens sowie für die Wiedereinsetzung in den vorigen Stand gelten die Bestimmungen des 16. Hauptstücks sinngemäß.
+
+## § 434g
+<!-- {"label":"§ 434g","id":"NOR40250179","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
+
+**Verfahren beim vorläufigen Absehen vom Vollzug der Unterbringung**
+§ 434g. (1) Das Gericht hat von Amts wegen zu prüfen, ob vom Vollzug der Unterbringung nach § 157a StVG durch Festlegung von Bedingungen und Anordnung der Bewährungshilfe (§ 157b StVG) vorläufig abzusehen ist. Ist der Betroffene vorläufig untergebracht, so hat das Gericht den Leiter des forensisch-therapeutischen Zentrums, in dem der Betroffene vorläufig untergebracht ist, zu beauftragen, das Vorliegen der Voraussetzungen für ein vorläufiges Absehen von der Unterbringung – gegebenenfalls unter Ausrichtung einer Sozialnetzkonferenz (§ 29e BewHG) – zu erheben und darüber zu berichten, ob ein vorläufiges Absehen vom Vollzug der Unterbringung befürwortet werden kann sowie gegebenenfalls spätestens in der Hauptverhandlung einen Plan für die Anwendung alternativer Maßnahmen (§§ 157a bis 157e StVG) vorzulegen. § 433 Abs. 3 letzter Satz gilt sinngemäß. Wird der Betroffene sonst wegen seiner psychischen Störung ärztlich behandelt, so ist die behandelnde Stelle um eine entsprechende Stellungnahme zu ersuchen. Soweit dies zur Beurteilung des vorläufigen Absehens vom Vollzug der Unterbringung erforderlich ist, hat das Gericht Äußerungen von psychiatrischen Einrichtungen und von anderen Betreuungseinrichtungen, in denen der Betroffene zuletzt behandelt oder betreut wurde, einzuholen.
+(2) Das Gutachten des Sachverständigen (§ 430 Abs. 1 Z 2) hat sich auch darauf zu erstrecken, ob es alternative Behandlungs- oder Betreuungsmaßnahmen gibt, die ein vorläufiges Absehen vom Vollzug einer Unterbringung ermöglichen könnten (§ 157a StVG).
+(3) Ist vorläufige Bewährungshilfe angeordnet (§ 433 Abs. 4), so hat der Leiter einer Geschäftsstelle der Bewährungshilfe seinen Bericht spätestens bis zum Beginn der Hauptverhandlung vorzulegen, der Bewährungshelfer ist vor der Entscheidung zu hören.
+(4) Soweit das Gericht dies für erforderlich hält, kann die Hauptverhandlung mit Zustimmung des Betroffenen zur Klärung der Voraussetzungen des Absehens vom Vollzug der Unterbringung für längstens zwei Monate vertagt werden.
+(5) Das vorläufige Absehen vom Vollzug der Unterbringung in einem forensisch-therapeutischen Zentrum (§ 157a StVG) ist Teil des Ausspruches über die Unterbringung und kann zugunsten und zum Nachteil des Betroffenen mit Berufung angefochten werden.
+(6) Zugleich legt das Gericht mit Beschluss die Bedingungen für das vorläufige Absehen vom Vollzug der Unterbringung fest (§ 157a Abs. 4 StVG). Der Beschluss ist gesondert anfechtbar (§ 87).
+(7) Wird eine Bedingung festgelegt, die die Interessen des Opfers unmittelbar berührt, so ist das Opfer über deren Inhalt und ihre Bedeutung zu verständigen.
 
 ## § 435
-<!-- {"label":"§ 435","id":"NOR40105159","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+<!-- {"label":"§ 435","id":"NOR40250152","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
 
-**II. Vom Verfahren zur Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 2 StGB, in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher nach § 22 StGB oder in einer Anstalt für gefährliche Rückfallstäter nach § 23 StGB und zur Verhängung eines Tätigkeitsverbotes nach § 220b StGB**
-§ 435. (1) Über die Anwendung der in den §§ 21 Abs. 2, 22, 23 und 220b StGB vorgesehenen vorbeugenden Maßnahmen ist in der Regel (§ 441) im Strafurteil zu entscheiden.
+**2. Abschnitt**
+**Verfahren zur Unterbringung in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher nach § 22 StGB oder in einer Anstalt für gefährliche Rückfallstäter nach § 23 StGB und zur Verhängung eines Tätigkeitsverbotes nach § 220b StGB**
+§ 435. (1) Über die Anwendung der in den § 22, § 23 und § 220b StGB vorgesehenen vorbeugenden Maßnahmen ist in der Regel (§ 441) im Strafurteil zu entscheiden.
 (2) Die Anordnung der Unterbringung in einer der in diesen Bestimmungen genannten Anstalten oder ihr Unterbleiben sowie die Anordnung eines Tätigkeitsverbotes oder deren Unterbleiben bilden einen Teil des Ausspruches über die Strafe und können zugunsten und zum Nachteil des Verurteilten mit Nichtigkeitsbeschwerde und mit Berufung angefochten werden.
 
-## § 436
-<!-- {"label":"§ 436","id":"NOR40093531","since":"2008-01-01"} -->
-
-§ 436. Für das Ermittlungsverfahren gelten im Fall des § 21 Abs. 2 StGB die im § 429 Abs. 2 Z 1 bis 3 geregelten Besonderheiten.
-
 ## § 437
-<!-- {"label":"§ 437","id":"NOR40105160","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+<!-- {"label":"§ 437","id":"NOR40250153","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
 
-§ 437. Einen Antrag auf Unterbringung in einer der in den §§ 21 Abs. 2, 22 oder 23 StGB vorgesehenen Anstalten oder auf Anordnung eines Tätigkeitsverbotes hat die Staatsanwaltschaft in der Anklage zu stellen. Das Gericht kann jedoch auch ohne einen solchen Antrag die Unterbringung oder das Tätigkeitsverbot anordnen.
+§ 437. Einen Antrag auf Unterbringung in einer der in den § 22 und § 23 StGB vorgesehenen Anstalten oder auf Anordnung eines Tätigkeitsverbotes hat die Staatsanwaltschaft in der Anklage zu stellen. Das Gericht kann jedoch auch ohne einen solchen Antrag die Unterbringung oder das Tätigkeitsverbot anordnen.
 
 ## § 438
-<!-- {"label":"§ 438","id":"NOR40164037","since":"2015-01-01","amended_by":"BGBl. I Nr. 71/2014"} -->
+<!-- {"label":"§ 438","id":"NOR40250154","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
 
-§ 438. Liegen hinreichende Gründe für die Annahme, daß die Voraussetzungen der §§ 21 Abs. 2 oder 22 StGB gegeben seien, und Haftgründe (§ 173 Abs. 2 und 6) vor, kann der Beschuldigte aber nicht ohne Schwierigkeiten in einer Justizanstalt eines Landesgerichts angehalten werden, so ist mit Beschluß anzuordnen, daß die Untersuchungshaft durch vorläufige Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher oder in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher zu vollziehen ist. Auf den Vollzug der Untersuchungshaft sind in diesem Fall die Bestimmungen über den Vollzug dieser vorbeugenden Maßnahmen dem Sinne nach anzuwenden.
+§ 438. Liegen hinreichende Gründe für die Annahme, dass die Voraussetzungen des § 22 StGB gegeben seien, und Haftgründe (§ 173 Abs. 2 und 6) vor, kann der Beschuldigte aber nicht ohne Schwierigkeiten in einer Justizanstalt angehalten werden, so ist mit Beschluss anzuordnen, dass die Untersuchungshaft durch vorläufige Unterbringung in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher zu vollziehen ist. Auf den Vollzug der Untersuchungshaft sind in diesem Fall die Bestimmungen über den Vollzug dieser vorbeugenden Maßnahmen dem Sinne nach anzuwenden. Auf den Vollzug der Untersuchungshaft sind in diesem Fall die Bestimmungen über den Vollzug dieser vorbeugenden Maßnahmen dem Sinne nach anzuwenden.
 
 ## § 439
-<!-- {"label":"§ 439","id":"NOR40105161","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+<!-- {"label":"§ 439","id":"NOR40250155","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
 
-§ 439. (1) Die Anordnung der in den §§ 21 Abs. 2, 22 und 23 StGB vorgesehenen vorbeugenden Maßnahmen ist nichtig, wenn nicht während der ganzen Hauptverhandlung ein Verteidiger des Beschuldigten anwesend war. Die Anordnung eines Tätigkeitsverbotes (§ 220b StGB) ist nichtig, wenn deren Voraussetzungen in der Hauptverhandlung nicht erörtert wurden.
-(2) Die Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 2 StGB, in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher oder in einer Anstalt für gefährliche Rückfallstäter darf bei sonstiger Nichtigkeit überdies nur nach Beiziehung zumindest eines Sachverständigen (§ 429 Abs. 2 Z 2) angeordnet werden.
+§ 439. (1) Die Anordnung der in den § 22 und § 23 StGB vorgesehenen vorbeugenden Maßnahmen ist nichtig, wenn nicht während der ganzen Hauptverhandlung ein Verteidiger des Beschuldigten anwesend war. Die Anordnung eines Tätigkeitsverbotes (§ 220b StGB) ist nichtig, wenn deren Voraussetzungen in der Hauptverhandlung nicht erörtert wurden.
+(2) Die Unterbringung in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher oder in einer Anstalt für gefährliche Rückfallstäter darf bei sonstiger Nichtigkeit überdies nur nach Beiziehung zumindest eines Sachverständigen (§ 430 Abs. 1 Z 2) angeordnet werden.
 (3) Sieht das Gericht von der Unterbringung in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher wegen der Höhe der ausgesprochenen Strafe ab (§ 22 Abs. 2 StGB), so hat es diesen Umstand in den Entscheidungsgründen auszusprechen.
 
 ## § 440
-<!-- {"label":"§ 440","id":"NOR12030772","since":"1975-12-31"} -->
+<!-- {"label":"§ 440","id":"NOR40250156","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
 
-§ 440. Hat der Beschuldigte einen gesetzlichen Vertreter, so ist in einem Verfahren, in dem hinreichende Gründe für die Annahme der Voraussetzungen der §§ 21 Abs. 2 oder 22 StGB vorliegen, § 431 dem Sinne nach anzuwenden.
+§ 440. Hat der Beschuldigte einen gesetzlichen Vertreter, so ist in einem Verfahren, in dem hinreichende Gründe für die Annahme der Voraussetzungen des § 22 oder § 23 StGB vorliegen, § 434c sinngemäß anzuwenden.
 
 ## § 441
-<!-- {"label":"§ 441","id":"NOR40105162","since":"2009-06-01","amended_by":"BGBl. I Nr. 40/2009"} -->
+<!-- {"label":"§ 441","id":"NOR40250157","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
 
-§ 441. (1) Liegen hinreichende Gründe für die Annahme vor, dass die Voraussetzungen für die selbständige Anordnung der in den §§ 21 Abs. 2, 22, 23 und 220b StGB vorgesehenen vorbeugenden Maßnahmen gegeben seien (§ 65 Abs. 5 StGB), so hat die Staatsanwaltschaft einen Antrag auf Anordnung einer der in diesen Bestimmungen genannten vorbeugenden Maßnahmen zu stellen. Für diesen Antrag gelten die Bestimmungen über die Anklageschrift dem Sinne nach.
-(2) Die §§ 430 Abs. 1 und 2, 433, 436, 439 Abs. 1 und 2 sowie 440 gelten in diesem Fall entsprechend.
+§ 441. (1) Liegen hinreichende Gründe für die Annahme vor, dass die Voraussetzungen für die selbständige Anordnung der in den § 22, § 23 und § 220b StGB vorgesehenen vorbeugenden Maßnahmen gegeben seien (§ 65 Abs. 5 StGB), so hat die Staatsanwaltschaft einen Antrag auf Anordnung einer der in diesen Bestimmungen genannten vorbeugenden Maßnahmen zu stellen. Für diesen Antrag gelten die Bestimmungen über die Anklageschrift dem Sinne nach.
+(2) § 439 Abs. 1 und 2 sowie § 440 gelten in diesem Fall sinngemäß.
 
 ## § 442
-<!-- {"label":"§ 442","id":"NOR40093537","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
+<!-- {"label":"§ 442","id":"NOR40250158","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
 
-§ 442. Liegt einer der im § 173 Abs. 2 genannten Haftgründe vor, so ist die vorläufige Anhaltung des Betroffenen in einer der im § 441 Abs. 1 genannten Anstalten anzuordnen. § 429 Abs. 5 und 6 gilt dem Sinne nach.
+§ 442. Liegt einer der im § 173 Abs. 2 genannten Haftgründe vor, so ist die vorläufige Anhaltung des Betroffenen in einer der im § 441 Abs. 1 genannten Anstalten anzuordnen. § 432 und § 433 gelten sinngemäß.
 
 ## § 443
-<!-- {"label":"§ 443","id":"NOR40124238","since":"2011-01-01","amended_by":"BGBl. I Nr. 108/2010"} -->
+<!-- {"label":"§ 443","id":"NOR40250172","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
 
-**III. Vom Verfahren beim Verfall, beim erweiterten Verfall und bei der Einziehung**
+**3. Abschnitt**
+**Verfahren beim Verfall, beim erweiterten Verfall und bei der Einziehung**
 § 443. (1) Über den Verfall, den erweiterten Verfall, die Einziehung und andere vermögensrechtliche Anordnungen (Haftung für Geldstrafen, Verfalls- und Wertersatz) ist im Strafurteil zu entscheiden, soweit in diesem Abschnitt nichts anderes bestimmt wird.
 (2) Wenn die Ergebnisse des Strafverfahrens weder an sich noch nach Durchführung von Beweisaufnahmen, die die Entscheidung in der Schuld- und Straffrage nicht erheblich verzögern, ausreichen, um über die im Abs. 1 angeführten vermögensrechtlichen Anordnungen verläßlich urteilen zu können, kann ihr Ausspruch durch Beschluß einer gesonderten Entscheidung (§§ 445, 445a) vorbehalten bleiben, außer welchem Falle eine solche Anordnung wegen der betroffenen Vermögenswerte oder Gegenstände nicht mehr zulässig ist.
 (3) Die Entscheidung über vermögensrechtliche Anordnungen steht, außer im Fall des § 445a, dem Ausspruch über die Strafe gleich und kann zugunsten und zum Nachteil des Verurteilten oder des Haftungsbeteiligten (§§ 64, 444) mit Berufung angefochten werden.
@@ -4189,9 +4248,10 @@ ein Gesetz verletzt oder unrichtig angewendet worden ist;
 § 446. Ergeben sich die Voraussetzungen für das selbständige Verfahren erst in der Hauptverhandlung, so kann die Entscheidung auch in einem Urteil ergehen, in dem der Angeklagte freigesprochen oder der Antrag auf Anstaltsunterbringung abgewiesen wird.
 
 ## § 446a
-<!-- {"label":"§ 446a","id":"NOR40129482","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
+<!-- {"label":"§ 446a","id":"NOR40250247","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
 
-**IV. Vom Verfahren bei der Ausschließung vom Wahlrecht**
+**4. Abschnitt**
+**Verfahren bei der Ausschließung vom Wahlrecht**
 § 446a. (1) Über die Ausschließung vom Wahlrecht (§ 22 der Nationalrats-Wahlordnung 1992 – NRWO, BGBl. Nr. 471 und § 3 des Europa-Wählerevidenzgesetzes – EuWEG, BGBl. Nr. 118/1996) ist im Strafurteil zu entscheiden. Die Entscheidung steht dem Ausspruch über die Strafe gleich und kann zugunsten und zum Nachteil des Verurteilten mit Berufung angefochten werden.
 (2) Wenn nachträglich Umstände eintreten oder bekannt werden, bei deren Vorliegen im Zeitpunkt des Urteils kein Ausspruch nach Abs. 1 gefällt worden wäre, so ist nach § 410 vorzugehen.
 
@@ -4435,12 +4495,12 @@ Anm. 1: Art. 1 Z 75 der Novelle BGBl. I Nr. 157/2024 lautet: „In § 471 wird d
 § 491b. (Aufgehoben; BGBl. Nr. 423/1974, Art. I Z. 148)
 
 ## § 492
-<!-- {"label":"§ 492","id":"NOR40173778","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
+<!-- {"label":"§ 492","id":"NOR40250160","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
 
 **24. Hauptstück**
 **Verfahren bei bedingter Strafnachsicht, bedingter Nachsicht von vorbeugenden Maßnahmen, Erteilung von Weisungen und Anordnung der Bewährungshilfe**
 **I. Bedingte Nachsicht einer Strafe, der Unterbringung in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher und einer Rechtsfolge**
-§ 492. (1) Die bedingte Nachsicht einer Strafe, der Unterbringung in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher, der Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher und einer Rechtsfolge ist in das Urteil aufzunehmen.
+§ 492. (1) Die bedingte Nachsicht einer Strafe, der Unterbringung in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher und einer Rechtsfolge ist in das Urteil aufzunehmen.
 (2) Das Gericht hat den Verurteilten über den Sinn der bedingten Nachsicht zu belehren und ihm, sobald die Entscheidung darüber rechtskräftig geworden ist, eine Urkunde zuzustellen, die kurz und in einfachen Worten den wesentlichen Inhalt der Entscheidung, die ihm auferlegten Verpflichtungen und die Gründe angibt, aus denen die Nachsicht widerrufen werden kann.
 
 ## § 493
@@ -4457,7 +4517,7 @@ Anm. 1: Art. 1 Z 75 der Novelle BGBl. I Nr. 157/2024 lautet: „In § 471 wird d
 (2) Wird dem Rechtsbrecher eine Weisung erteilt, welche die Interessen des Verletzten unmittelbar berührt, so ist dieser hievon zu verständigen.
 
 ## § 494a
-<!-- {"label":"§ 494a","id":"NOR40093590","since":"2008-01-01","amended_by":"BGBl. I Nr. 93/2007"} -->
+<!-- {"label":"§ 494a","id":"NOR40250161","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
 
 **III. Widerruf einer bedingten Nachsicht**
 § 494a. (1) Wird jemand wegen einer strafbaren Handlung verurteilt, die er vor Ablauf der Probezeit nach einem Schuldspruch unter Vorbehalt der Strafe, einer bedingten Nachsicht oder bedingten Entlassung begangen hat, so hat das erkennende Gericht nach den folgenden Bestimmungen vorzugehen:
@@ -4465,7 +4525,7 @@ Anm. 1: Art. 1 Z 75 der Novelle BGBl. I Nr. 157/2024 lautet: „In § 471 wird d
 - 2. Liegen die Voraussetzungen für das Absehen vom Widerruf einer bedingten Nachsicht oder bedingten Entlassung vor, so ist auszusprechen, daß von einem Widerruf aus Anlaß der neuen Verurteilung abgesehen wird.
 - 3. Liegen die Voraussetzungen für einen nachträglichen Ausspruch der Strafe (§§ 15, 16 JGG) vor, so ist die Strafe in einem Ausspruch so zu bemessen, wie wenn die Verurteilung wegen beider strafbarer Handlungen gemeinsam erfolgt wäre; im übrigen ist auszusprechen, daß in dem Verfahren, in dem der Schuldspruch unter Vorbehalt der Strafe ergangen ist, ein nachträglicher Strafausspruch nicht mehr in Betracht kommt.
 - 4. Liegen die Voraussetzungen für den Widerruf einer bedingten Nachsicht oder bedingten Entlassung vor, so ist der Widerruf auszusprechen.
-(2) Ein Ausspruch nach Abs. 1 Z. 4 steht dem Einzelrichter beim Landesgericht nur bei Strafen und Strafresten zu, die das Ausmaß von je fünf Jahren nicht übersteigen, und dem Bezirksgericht nur bei Strafen und Strafresten, die das Ausmaß von je einem Jahr nicht übersteigen. Der Widerruf einer bedingten Nachsicht der Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 1 StGB oder der bedingten Entlassung aus einer solchen Unterbringung oder einer lebenslangen Freiheitsstrafe ist dem Schöffen- oder Geschworenengericht vorbehalten; der Widerruf einer bedingten Nachsicht der Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 2 StGB oder der bedingten Entlassung aus einer solchen Unterbringung steht dem Bezirksgericht nicht zu. Soweit das erkennende Gericht sonach eine Entscheidung nach Abs. 1 Z. 4 nicht treffen darf, hat es auszusprechen, daß die Entscheidung über den Widerruf dem Gericht vorbehalten bleibt, dem sonst die Entscheidung zukäme.
+(2) Ein Ausspruch nach Abs. 1 Z. 4 steht dem Einzelrichter beim Landesgericht nur bei Strafen und Strafresten zu, die das Ausmaß von je fünf Jahren nicht übersteigen, und dem Bezirksgericht nur bei Strafen und Strafresten, die das Ausmaß von je einem Jahr nicht übersteigen. Der Widerruf einer bedingten Entlassung aus einer Unterbringung nach § 21 Abs. 1 oder 2 StGB oder einer lebenslangen Freiheitsstrafe ist dem Landesgericht als Schöffen- oder Geschworenengericht vorbehalten. Soweit das erkennende Gericht sonach eine Entscheidung nach Abs. 1 Z. 4 nicht treffen darf, hat es auszusprechen, daß die Entscheidung über den Widerruf dem Gericht vorbehalten bleibt, dem sonst die Entscheidung zukäme.
 (3) Vor der Entscheidung hat das Gericht den Ankläger, den Angeklagten und den Bewährungshelfer zu hören und Einsicht in die Akten über die frühere Verurteilung zu nehmen. Von der Anhörung des Angeklagten kann abgesehen werden, wenn das Urteil in seiner Abwesenheit gefällt wird und ein Ausspruch nach Abs. 1 Z. 1 oder 2 erfolgt. Von der Anhörung des Bewährungshelfers kann abgesehen werden, wenn das Gericht einen nachträglichen Strafausspruch oder einen Widerruf nicht in Betracht zieht. Anstelle der Einsicht in die Akten kann sich das Gericht mit der Einsicht in eine Abschrift des früheren Urteils begnügen, wenn dieses eine ausreichende Grundlage für die Entscheidung nach Abs. 1 darzustellen vermag.
 (4) Die Entscheidungen nach Abs. 1 mit Ausnahme des Strafausspruches nach Z. 3 erster Satz sowie der Vorbehalt nach Abs. 2 ergehen mit Beschluß. Der Beschluß ist gemeinsam mit dem Urteil zu verkünden und auszufertigen. Der Beschluß und sein Unterbleiben können mit Beschwerde angefochten werden.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 55/1999)
@@ -4478,9 +4538,9 @@ Anm. 1: Art. 1 Z 75 der Novelle BGBl. I Nr. 157/2024 lautet: „In § 471 wird d
 § 494b. Hat das erkennende Gericht bei der Urteilsfällung einen Ausspruch nach § 494a Abs. 1 Z 3 oder 4 zu Unrecht unterlassen oder im Fall eines Ausspruches nach § 494a Abs. 1 Z 2 die Probezeit nicht verlängert und hat der Ankläger das Unterbleiben einer solchen Entscheidung nicht angefochten, so darf ein nachträglicher Ausspruch der Strafe, ein Widerruf der bedingten Nachsicht oder Entlassung oder eine Verlängerung der Probezeit aus Anlaß der neuen Verurteilung nicht mehr erfolgen, sofern die frühere Verurteilung oder die bedingte Entlassung aktenkundig war.
 
 ## § 495
-<!-- {"label":"§ 495","id":"NOR40023213","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
+<!-- {"label":"§ 495","id":"NOR40250162","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
 
-§ 495. (1) Außer in den Fällen des § 494a entscheidet über den Widerruf der bedingten Nachsicht einer Strafe oder eines Strafteiles, der Unterbringung in einer Anstalt für geistig abnorme oder entwöhnungsbedürftige Rechtsbrecher oder einer Rechtsfolge das Gericht in nichtöffentlicher Sitzung mit Beschluß, das in jenem Verfahren, in dem die bedingte Nachsicht ausgesprochen worden ist, in erster Instanz erkannt hat.
+§ 495. (1) Außer in den Fällen des § 494a entscheidet über den Widerruf der bedingten Nachsicht einer Strafe oder eines Strafteiles, der Unterbringung in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher oder einer Rechtsfolge das Gericht in nichtöffentlicher Sitzung mit Beschluß, das in jenem Verfahren, in dem die bedingte Nachsicht ausgesprochen worden ist, in erster Instanz erkannt hat.
 (2) Die Beschlußfassung über einen Widerruf bei nachträglicher Verurteilung (§ 55 StGB) obliegt unter Gerichten gleicher Ordnung jenem, dessen Urteil eine bedingte Nachsicht enthält und zuletzt rechtskräftig wurde; unter Gerichten verschiedener Ordnung entscheidet jenes höherer Ordnung, dessen Urteil eine bedingte Nachsicht enthält und zuletzt rechtskräftig wurde.
 (3) Vor der Entscheidung hat das Gericht den Ankläger, den Verurteilten und den Bewährungshelfer zu hören und eine Strafregisterauskunft einzuholen. Von der Anhörung des Verurteilten kann abgesehen werden, wenn sich erweist, daß sie ohne unverhältnismäßigen Aufwand nicht durchführbar ist.
 
@@ -4491,10 +4551,10 @@ Anm. 1: Art. 1 Z 75 der Novelle BGBl. I Nr. 157/2024 lautet: „In § 471 wird d
 (2) Wenn auf Grund bestimmter Tatsachen anzunehmen ist, dass ein Verurteilter, der unter gerichtlicher Aufsicht nach § 52a oder § 52b StGB steht, ihm erteilte Weisungen nicht befolgt oder sich dem Einfluss des Bewährungshelfers entzieht, ist die Vorführung des Verurteilten zur sofortigen Erteilung einer förmlichen Mahnung zulässig. Zur Vorführung ist die Kriminalpolizei von sich aus berechtigt, wenn wegen Gefahr im Verzug eine Anordnung des Gerichts nicht rechtzeitig eingeholt werden kann.
 
 ## § 497
-<!-- {"label":"§ 497","id":"NOR40023214","since":"2002-01-01","amended_by":"BGBl. I Nr. 130/2001"} -->
+<!-- {"label":"§ 497","id":"NOR40250163","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
 
 **IV. Endgültige Nachsicht**
-§ 497. (1) Der Ausspruch, daß die bedingte Nachsicht einer Strafe, der Unterbringung in einer Anstalt für geistig abnorme oder entwöhnungsbedürftige Rechtsbrecher oder einer Rechtsfolge endgültig geworden ist, hat durch Beschluß des Vorsitzenden zu erfolgen.
+§ 497. (1) Der Ausspruch, daß die bedingte Nachsicht einer Strafe, der Unterbringung in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher oder einer Rechtsfolge endgültig geworden ist, hat durch Beschluß des Vorsitzenden zu erfolgen.
 (2) Vor der Entscheidung ist der Ankläger zu hören und eine Strafregisterauskunft einzuholen.
 
 ## § 498
