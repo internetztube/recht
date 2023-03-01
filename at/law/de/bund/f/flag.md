@@ -83,10 +83,10 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (7) Personen, denen aufgrund der Vertriebenen-VO gemäß § 62 Abs. 1 Asylgesetz 2005 ein vorübergehendes Aufenthaltsrecht zukommt, haben zumindest für die Zeit des bewaffneten Konflikts in der Ukraine den Mittelpunkt ihrer Lebensinteressen nach § 2 Abs. 8 im Bundesgebiet.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12111637","since":"1996-05-01","amended_by":"BGBl. Nr. 201/1996"} -->
+<!-- {"label":"§ 4","id":"NOR40249599","since":"2023-03-01","amended_by":"BGBl. I Nr. 226/2022"} -->
 
 § 4. (1) Personen, die Anspruch auf eine gleichartige ausländische Beihilfe haben, haben keinen Anspruch auf Familienbeihilfe.
-(2) Österreichische Staatsbürger, die gemäß Abs. 1 oder gemäß § 5 Abs. 5 vom Anspruch auf die Familienbeihilfe ausgeschlossen sind, erhalten eine Ausgleichszahlung, wenn die Höhe der gleichartigen ausländischen Beihilfe, auf die sie oder eine andere Person (§ 5 Abs. 5) Anspruch haben, geringer ist als die Familienbeihilfe, die ihnen nach diesem Bundesgesetz ansonsten zu gewähren wäre.
+(2) Österreichische Staatsbürger, die gemäß Abs. 1 oder gemäß § 5 Abs. 3 vom Anspruch auf die Familienbeihilfe ausgeschlossen sind, erhalten eine Ausgleichszahlung, wenn die Höhe der gleichartigen ausländischen Beihilfe, auf die sie oder eine andere Person Anspruch haben, geringer ist als die Familienbeihilfe, die ihnen nach diesem Bundesgesetz ansonsten zu gewähren wäre.
 (3) Die Ausgleichszahlung wird in Höhe des Unterschiedsbetrages zwischen der gleichartigen ausländischen Beihilfe und der Familienbeihilfe, die nach diesem Bundesgesetz zu gewähren wäre, geleistet.
 (4) Die Ausgleichszahlung ist jährlich nach Ablauf des Kalenderjahres, wenn aber der Anspruch auf die gleichartige ausländische Beihilfe früher erlischt, nach Erlöschen dieses Anspruches über Antrag zu gewähren.
 (5) Die in ausländischer Währung gezahlten gleichartigen ausländischen Beihilfen sind nach den vom Bundesministerium für Finanzen auf Grund des § 4 Abs. 8 des Umsatzsteuergesetzes 1972, BGBl. Nr. 223/1972, in der „Wiener Zeitung“ kundgemachten jeweiligen Durchschnittskursen in inländische Währung umzurechnen.
@@ -153,7 +153,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 § 7. Für ein Kind wird Familienbeihilfe nur einer Person gewährt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40247542","since":"2022-11-01","amended_by":"BGBl. I Nr. 174/2022"} -->
+<!-- {"label":"§ 8","id":"NOR40249600","since":"2023-03-01","amended_by":"BGBl. I Nr. 226/2022"} -->
 
 § 8. (1) Der einer Person zustehende Betrag an Familienbeihilfe bestimmt sich nach der Anzahl und dem Alter der Kinder, für die ihr Familienbeihilfe gewährt wird.
 (2) Die Familienbeihilfe beträgt monatlich
@@ -178,8 +178,8 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (Anm.: Z 1 mit Ablauf des 31.12.2015 außer Kraft getreten)
 (Anm.: Z 2 mit Ablauf des 31.12.2017 außer Kraft getreten)
 - 3. ab 1. Jänner 2018 um 155,9 € (Anm. 11).
-(5) Als erheblich behindert gilt ein Kind, bei dem eine nicht nur vorübergehende Funktionsbeeinträchtigung im körperlichen, geistigen oder psychischen Bereich oder in der Sinneswahrnehmung besteht. Als nicht nur vorübergehend gilt ein Zeitraum von voraussichtlich mehr als drei Jahren. Der Grad der Behinderung muß mindestens 50 vH betragen, soweit es sich nicht um ein Kind handelt, das voraussichtlich dauernd außerstande ist, sich selbst den Unterhalt zu verschaffen. Für die Einschätzung des Grades der Behinderung sind § 14 Abs. 3 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, in der jeweils geltenden Fassung, und die Verordnung des Bundesministers für Arbeit, Soziales und Konsumentenschutz betreffend nähere Bestimmungen über die Feststellung des Grades der Behinderung (Einschätzungsverordnung) vom 18. August 2010, BGBl. II Nr. 261/2010, in der jeweils geltenden Fassung anzuwenden. Die erhebliche Behinderung ist spätestens nach fünf Jahren neu festzustellen, soweit nicht Art und Umfang eine Änderung ausschließen.
-(6) Der Grad der Behinderung oder die voraussichtlich dauernde Unfähigkeit, sich selbst den Unterhalt zu verschaffen, ist durch eine Bescheinigung des Bundesamtes für Soziales und Behindertenwesen auf Grund eines ärztlichen Sachverständigengutachtens nachzuweisen. Die diesbezüglichen Kosten sind aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu ersetzen.
+(5) Als erheblich behindert gilt ein Kind, bei dem eine nicht nur vorübergehende Funktionsbeeinträchtigung im körperlichen, geistigen oder psychischen Bereich oder in der Sinneswahrnehmung besteht. Als nicht nur vorübergehend gilt ein Zeitraum von voraussichtlich mehr als sechs Monaten. Der Grad der Behinderung muß mindestens 50 vH betragen, soweit es sich nicht um ein Kind handelt, das voraussichtlich dauernd außerstande ist, sich selbst den Unterhalt zu verschaffen. Für die Einschätzung des Grades der Behinderung sind § 14 Abs. 3 des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, in der jeweils geltenden Fassung, und die Verordnung des Bundesministers für Arbeit, Soziales und Konsumentenschutz betreffend nähere Bestimmungen über die Feststellung des Grades der Behinderung (Einschätzungsverordnung) vom 18. August 2010, BGBl. II Nr. 261/2010, in der jeweils geltenden Fassung anzuwenden. Die erhebliche Behinderung ist spätestens alle fünf Jahre neu festzustellen, wenn nach Art und Umfang eine mögliche Änderung zu erwarten ist.
+(6) Der Grad der Behinderung oder die voraussichtlich dauernde Unfähigkeit, sich selbst den Unterhalt zu verschaffen, ist vom Bundesamt für Soziales und Behindertenwesen (Sozialministeriumservice) dem Finanzamt Österreich durch eine Bescheinigung auf Grund eines ärztlichen Sachverständigengutachtens nachzuweisen. Die Kosten für dieses ärztliche Sachverständigengutachten sind aus Mitteln des Ausgleichsfonds für Familienbeihilfen zu ersetzen. Das ärztliche Sachverständigengutachten ist vom Bundesamt für Soziales und Behindertenwesen (Sozialministeriumservice) gegen Ersatz der Kosten aus Mitteln des Ausgleichsfonds für Familienbeihilfen an die antragstellende Person zu übermitteln, eine Übermittlung des gesamten ärztlichen Sachverständigengutachtens an das Finanzamt Österreich hat nicht zu erfolgen. Der Nachweis des Grades der Behinderung in Form der Bescheinigung entfällt, sofern der Grad der Behinderung durch Übermittlung der anspruchsrelevanten Daten durch das Bundesamt für Soziales und Behindertenwesen (Sozialministeriumservice) aufgrund des Verfahrens nach § 40 des Bundesbehindertengesetzes (BBG), BGBl. Nr. 283/1990, zur Ausstellung eines Behindertenpasses, nachgewiesen wird.
 (6a) Für eine Person, bei der eine dauernde Erwerbsunfähigkeit nach § 2 Abs. 1 lit. c festgestellt wurde, besteht kein Anspruch auf die erhöhte Familienbeihilfe, wenn sie in einem Kalenderjahr ein Einkommen bezieht, das die in § 5 Abs. 1 festgelegte Grenze übersteigt. Wenn das Einkommen in einem nachfolgenden Kalenderjahr unter der in § 5 Abs. 1 festgelegten Grenze liegt, lebt der Anspruch auf die erhöhte Familienbeihilfe wieder auf. Wenn die Erwerbsunfähigkeit nach § 2 Abs. 1 lit. c als Dauerzustand festgestellt wurde, ist kein weiteres Sachverständigengutachten erforderlich.
 (7) Die Abs. 4 bis 6 gelten sinngemäß für Vollwaisen, die gemäß § 6 Anspruch auf Familienbeihilfe haben.
 (8) Für jedes Kind, das in einem Kalenderjahr das 6. Lebensjahr bereits vollendet hat oder vollendet und das 16. Lebensjahr noch nicht vollendet hat, erhöht sich die Familienbeihilfe für den August dieses Kalenderjahres um 100 € (Anm. 12).
@@ -187,17 +187,41 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (10) Die Familienbeihilfe erhöht sich für den August 2022 um eine Einmalzahlung von 180 Euro für jedes Kind.
 (__________________
 Anm. 1: gemäß BGBl. II Nr. 413/2022 für 2023: 120,6 €
+gemäß BGBl. II Nr. 328/2023 für 2024: 132,3 €
+gemäß BGBl. II Nr. 314/2024 für 2025: 138,4 €
 Anm. 2: für 2023: 129 €
+für 2024: 141,5 €
+für 2025: 148 €
 Anm. 3: für 2023: 149,7 €
+für 2024: 164,2 €
+für 2025: 171,8 €
 Anm. 4: für 2023: 174,7 €
+für 2024: 191,6 €
+für 2025: 200,4 €
 Anm. 5: für 2023: 7,5 €
+für 2024: 8,2 €
+für 2025: 8,6 €
 Anm. 6: für 2023: 18,4 €
+für 2024: 20,2 €
+für 2025: 21,1 €
 Anm. 7: für 2023: 28 €
+für 2024: 30,7 €
+für 2025: 32,1 €
 Anm. 8: für 2023: 33,9 €
+für 2024: 37,2 €
+für 2025: 38,9 €
 Anm. 9: für 2023: 37,8 €
+für 2024: 41,5 €
+für 2025: 43,4 €
 Anm. 10: für 2023: 55 €
+für 2024: 60,3 €
+für 2025: 63,1 €
 Anm. 11: für 2023: 164,9 €
-Anm. 12: für 2023: 105,8 €)
+für 2024: 180,9 €
+für 2025: 189,2 €
+Anm. 12: für 2023: 105,8 €
+für 2024: 116,1 €
+für 2025: 121,4 €)
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40124755","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
@@ -832,7 +856,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 (2) Für die Erhebung des Beitrages gemäß Abs. 1 ist das Finanzamt Österreich zuständig; die Bestimmungen des Grundsteuergesetzes 1955 finden sinngemäß Anwendung. Die Beiträge sind von dem Grundstückeigentümer zu entrichten.
 
 ## § 46a
-<!-- {"label":"§ 46a","id":"NOR40243165","since":"2022-04-14","amended_by":"BGBl. I Nr. 43/2022"} -->
+<!-- {"label":"§ 46a","id":"NOR40249601","since":"2023-03-01","amended_by":"BGBl. I Nr. 226/2022"} -->
 
 **Abschnitt IIIa**
 **IT-Verfahren**
@@ -854,7 +878,7 @@ im Ausmaß von 125 v. H. der Beitragsgrundlage zu entrichten. Die Beitragsgrundl
 - 15. Kontonummern,
 - 16. Zahlungsbeträge,
 - 17. Vertreter, Zahlungsempfänger sowie die Art und Dauer der Vollmacht,
-- 18. vom Sozialministeriumservice übermittelte Nachweise nach § 8 Abs. 6.
+- 18. vom Bundesamt für Soziales und Behindertenwesen (Sozialministeriumservice) übermittelte Nachweise nach § 8 Abs. 6.
 (2) Zur Überprüfung der Anspruchsvoraussetzungen ist
 - 1. mit dem Dachverband der Sozialversicherungsträger eine automatisierte Datenübermittlung einzurichten, in deren Rahmen dem Dachverband der Sozialversicherungsträger die Versicherungsnummer und die Namen der anspruchsberechtigten Personen, der im gemeinsamen Haushalt lebenden Ehegatten oder Lebensgefährten und der Kinder zu übermitteln sind; der Dachverband der Sozialversicherungsträger hat zu diesen Angaben zu übermitteln, ob
   - a) die Versicherungsnummer und der Name mit den Angaben im Dachverband der Sozialversicherungsträger übereinstimmt und wenn nicht, die Angabe des zu der Versicherungsnummer verarbeiteten Namens,
@@ -883,6 +907,22 @@ Der positive Abschluss des Verfahrens zur Gewährung von Familienbeihilfe ist vo
   - b) übergangsweise (§ 55 Abs. 53) bis zur Ausstattung mit bereichsspezifischen Personenkennzeichen: Vornamen, Familiennamen und Geburtsdaten der Kinder, für die die Familienbeihilfe beantragt wurde oder gewährt wurde bzw. wird,
   - c) Lehrvertragsart und Lehrvertragsnummer,
   - d) Beginn und (voraussichtliches) Ende der Lehrzeit, vorzeitige Beendigung der Lehre, Datum und Ergebnis der Lehrabschlussprüfung (bestanden oder nicht bestanden).
+- 7. eine automatisierte Datenübermittlung mit dem Bundesamt für Soziales und Behindertenwesen (Sozialministeriumservice) einzurichten. In diesem Rahmen sind vom Finanzamt Österreich folgende Daten samt den von der antragstellenden Person vorgelegten Dokumenten an das Bundesamt für Soziales und Behindertenwesen (Sozialministeriumservice) zu übermitteln:
+  - a) die verschlüsselten bereichsspezifischen Personenkennzeichen (vbPK-SA und vbPK-GS gemäß § 9 E-GovG) der Kinder, für die der Erhöhungsbetrag nach § 8 Abs. 4 beantragt wurde oder gewährt wurde bzw. wird, der antragstellenden Person sowie des Vertreters,
+  - b) Datum, ab dem der Erhöhungsbetrag nach § 8 Abs. 4 beantragt wurde,
+  - c) Art der erheblichen Behinderung (für die Zuweisung an den fachkundigen Arzt),
+  - d) Informationen zur Anforderung.
+- 7a. in Bezug auf die Z 7 zu den vbPK vom Bundesamt für Soziales und Behindertenwesen (Sozialministeriumservice) an das Finanzamt Österreich zum Zweck der Prüfung des Anspruches auf den Erhöhungsbetrag eine automatisierte Übermittlung folgender anspruchsrelevanter Daten (aus dem Verfahren nach § 40 BBG zur Ausstellung eines Behindertenpasses oder aus der Bescheinigung) vorzunehmen:
+  - a) vbPK-GS der Kinder, für die der Erhöhungsbetrag beantragt wurde oder gewährt wurde bzw. wird,
+  - b) Daten zum Verfahren nach § 40 BBG zur Ausstellung eines Behindertenpasses oder zum Bescheinigungsverfahren,
+  - c) Daten zum Behindertenpass oder Daten zur Bescheinigung,
+  - d) Daten zur erheblichen Behinderung:
+    - aa) Information, ob der Grad der Behinderung mindestens 50 vH erreicht und ab wann dieser vorliegt,
+    - bb) Information, ob und seit wann eine voraussichtlich dauernde Erwerbsunfähigkeit vorliegt, und, ob sie vor dem 18. Lebensjahr oder vor dem 21. Lebensjahr eingetreten ist,
+    - cc) Information, ob eine Nachuntersuchung erforderlich ist samt Datum einer erforderlichen Nachuntersuchung,
+    - dd) Information, ob die Beeinträchtigung nicht nur vorübergehend besteht,
+    - ee) Information, ob der Grad der Behinderung aus Gründen der Unerheblichkeit nicht festgestellt wurde,
+    - ff) Erklärungen zur erheblichen Behinderung.
 (3) Der Beginn und die Durchführung des automationsunterstützten Datenverkehrs gemäß Abs. 2 Z 1 und 3 sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Umwelt, Jugend und Familie und dem Bundesminister für Arbeit und Soziales nach Anhörung des Dachverbandes der Sozialversicherungsträger nach Maßgabe der technisch-organisatorischen Möglichkeiten durch Verordnung zu bestimmen.
 (4) Der Beginn und die Durchführung des automationsunterstützten Datenverkehrs gemäß Abs. 2 Z 4 sind vom Bundesminister für Finanzen im Einvernehmen mit der Bundesministerin für Frauen, Familie und Integration nach Anhörung des Bundesministeriums für Bildung, Wissenschaft und Forschung sowie der Österreichischen Hochschülerinnen- und Hochschülerschaft nach Maßgabe der technisch-organisatorischen Möglichkeiten durch Verordnung zu bestimmen.
 (5) Der Beginn und die Durchführung der automatisierten Datenübermittlung gemäß Abs. 2 Z 5 sind vom Bundesminister für Finanzen im Einvernehmen mit der Bundesministerin für Frauen, Familie, Integration und Medien nach Anhörung des Bundesministeriums für Bildung, Wissenschaft und Forschung und des Bundesministeriums für Digitalisierung und Wirtschaftsstandort nach Maßgabe der technisch-organisatorischen Möglichkeiten durch Verordnung zu bestimmen.
