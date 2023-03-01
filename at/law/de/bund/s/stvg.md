@@ -32,13 +32,13 @@ language_status: "official"
 § 2. Für den Jugendstrafvollzug und für den Vollzug der mit Freiheitsentziehung verbundenen vorbeugenden Maßnahmen an Jugendlichen gilt dieses Bundesgesetz nur insoweit, als das Jugendgerichtsgesetz 1988 nicht etwas anderes bestimmt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40114276","since":"2010-01-01","amended_by":"BGBl. I Nr. 142/2009"} -->
+<!-- {"label":"§ 3","id":"NOR40250225","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
 
 **ZWEITER TEIL**
 **Anordnung des Vollzuges der auf Freiheitsstrafe lautenden Strafurteile**
 **Anordnung des Vollzuges**
 § 3. (1) Ist an einem Verurteilten eine Freiheitsstrafe zu vollziehen, so ist der Strafvollzug anzuordnen und die nach § 9 zur Einleitung oder Durchführung des Strafvollzuges zuständige Anstalt von der Anordnung zu verständigen. Zugleich mit dieser Verständigung oder so bald wie möglich ist der Anstalt auch eine Ausfertigung des Strafurteiles zu übersenden. Der Vollzug einer Ersatzfreiheitsstrafe hat jedoch zu unterbleiben, soweit der Verurteilte die ausständige Geldstrafe erlegt, durch eine öffentliche Urkunde nachweist, dass sie gezahlt ist, oder gemeinnützige Leistungen (§ 3a) erbringt. Darüber ist er in der Aufforderung zum Strafantritt zu informieren, wobei ihm auch das Ausmaß der zu erbringenden gemeinnützigen Leistungen mitzuteilen ist. Eine Gleichschrift dieser Mitteilung ist auch einer in der Sozialarbeit erfahrenen Person (§ 29b Bewährungshilfegesetz) zu übermitteln. Ist der psychische Zustand des Verurteilten oder sein sonstiger Gesundheitszustand im Zuge des Strafverfahrens durch sachverständige Personen untersucht worden, so ist der Verständigung auch eine Abschrift des Gutachtens anzuschließen.
-(2) Tritt ein Verurteilter, der sich auf freiem Fuße befindet, die Strafe nicht sofort an, so ist er schriftlich aufzufordern, die Strafe binnen einem Monat nach der Zustellung anzutreten. Die Aufforderung hat die Bezeichnung der zuständigen Anstalt und die Androhung zu enthalten, daß der Verurteilte im Falle seines Ausbleibens vorgeführt wird. Kommt der Verurteilte dieser Aufforderung nicht nach, so ist seine Vorführung zum Strafantritt anzuordnen. Die Vorführung ist auch anzuordnen, wenn der Verurteilte versucht, sich dem Vollzuge der Freiheitsstrafe durch die Flucht zu entziehen, wenn begründete Besorgnis besteht, daß er das versuchen werde, oder wenn seine Unterbringung in einer Anstalt für geistig abnorme oder entwöhnungsbedürftige Rechtsbrecher oder für gefährliche Rückfallstäter angeordnet worden ist.
+(2) Tritt ein Verurteilter, der sich auf freiem Fuße befindet, die Strafe nicht sofort an, so ist er schriftlich aufzufordern, die Strafe binnen einem Monat nach der Zustellung anzutreten. Die Aufforderung hat die Bezeichnung der zuständigen Anstalt und die Androhung zu enthalten, daß der Verurteilte im Falle seines Ausbleibens vorgeführt wird. Kommt der Verurteilte dieser Aufforderung nicht nach, so ist seine Vorführung zum Strafantritt anzuordnen. Die Vorführung ist auch anzuordnen, wenn der Verurteilte versucht, sich dem Vollzuge der Freiheitsstrafe durch die Flucht zu entziehen, wenn begründete Besorgnis besteht, daß er das versuchen werde, oder wenn seine strafrechtliche Unterbringung in einem forensisch-therapeutischen Zentrum oder seine Unterbringung in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher oder für gefährliche Rückfallstäter angeordnet worden ist.
 (3) Kann die Vorführung nicht vollzogen werden, weil der Verurteilte flüchtig oder sein Aufenthalt unbekannt ist, so ist neben einer Sachenfahndung und der Personenfahndung zur Festnahme auch
 - 1. eine Sicherstellung und Beschlagnahme von Gegenständen,
 - 2. eine Identitätsfeststellung, eine Durchsuchung von Orten und Gegenständen,
@@ -65,7 +65,7 @@ zulässig, wenn auf Grund bestimmter Tatsachen zu erwarten ist, dass dadurch der
 § 4. Wird der Verurteilte an eine ausländische Behörde ausgeliefert, so ist vom Vollzug einer über ihn verhängten Freiheitsstrafe vorläufig abzusehen, es sei denn, daß es aus besonderen Gründen des unverzüglichen Vollzuges bedarf, um der Begehung strafbarer Handlungen durch andere entgegenzuwirken. Kehrt der Ausgelieferte in das Bundesgebiet zurück, so ist die Strafe zu vollziehen. Vom nachträglichen Strafvollzug ist aber abzusehen und die Strafe ganz oder teilweise bedingt nachzusehen, soweit an dem Verurteilten im Ausland eine Strafe vollzogen worden ist und der Verurteilte durch den Strafvollzug ungünstiger gestellt wäre, als wenn über alle Handlungen ein österreichisches Gericht entschieden hätte.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12028165","since":"1975-01-01","amended_by":"BGBl. Nr. 424/1974"} -->
+<!-- {"label":"§ 5","id":"NOR40250226","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
 
 **Aufschub des Strafvollzuges wegen Vollzugsuntauglichkeit**
 § 5. (1) Ist ein dem Wesen der Freiheitsstrafe (§ 20) entsprechender Strafvollzug wegen einer Krankheit oder Verletzung, wegen Invalidität oder eines sonstigen körperlichen oder geistigen Schwächezustandes auch unter Berücksichtigung der Möglichkeit einer Strafvollzugsortsänderung (§ 10) mit den Einrichtungen der in Betracht kommenden Anstalten zum Vollzug von Freiheitsstrafen nicht durchführbar oder wäre im Hinblick auf einen dieser Zustände das Leben des Verurteilten durch die Überstellung in die betreffende Anstalt gefährdet, so ist die Einleitung des Strafvollzuges so lange aufzuschieben, bis der Zustand aufgehört hat.
@@ -75,16 +75,16 @@ zulässig, wenn auf Grund bestimmter Tatsachen zu erwarten ist, dass dadurch der
   - a) für die Sicherheit des Staates oder der Person oder
   - b) für die Sicherheit des Eigentums besonders gefährlich ist;
 - 2. die Freiheitsstrafe drei Jahre übersteigt und anzunehmen ist, daß sich der Verurteilte im Falle des Aufschubes dem Vollzug der Freiheitsstrafe entziehen würde, oder
-- 3. die Unterbringung des Verurteilten in einer Anstalt für geistig abnorme oder entwöhnungsbedürftige Rechtsbrecher oder für gefährliche Rückfallstäter angeordnet worden ist.
+- 3. die strafrechtliche Unterbringung des Verurteilten in einem forensisch-therapeutischen Zentrum oder in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher oder für gefährliche Rückfallstäter angeordnet worden ist.
 In den Fällen der Z. 1 lit. b sowie in den Fällen der Z. 2 darf diese Haft jedoch nur vollzogen werden, wenn der Verurteilte in der dafür unter Berücksichtigung der Möglichkeit einer Strafvollzugsortsänderung (§ 10) in Betracht kommenden Anstalt zum Vollzug von Freiheitsstrafen sachgemäß behandelt werden kann und sein Leben durch die Überstellung in diese Anstalt nicht gefährdet wäre; in den Fällen der Z. 1 lit. a oder 3 ist dagegen erforderlichenfalls der Vollzug in einer öffentlichen Krankenanstalt (§ 71 Abs. 2) durchzuführen.
 (4) Für die an die Stelle der Freiheitsstrafe tretende Haft gelten sinngemäß die Vorschriften dieses Bundesgesetzes für den Vollzug von Freiheitsstrafen. Die Freiheitsstrafe gilt nach Maßgabe der Dauer der Haft als vollzogen.
 (Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 424/1974)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40050432","since":"2004-05-01","amended_by":"BGBl. I Nr. 15/2004"} -->
+<!-- {"label":"§ 6","id":"NOR40250227","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
 
 **Aufschub des Strafvollzuges aus anderen Gründen**
-§ 6. (1) Ist der Verurteilte nach der Art und dem Beweggrund der strafbaren Handlung, derentwegen er verurteilt worden ist, und nach seinem Lebenswandel weder für die Sicherheit des Staates, noch für die der Person oder des Eigentums besonders gefährlich und ist auch nicht seine Unterbringung in einer Anstalt für geistig abnorme oder entwöhnungsbedüftige Rechtsbrecher oder für gefährliche Rückfallstäter angeordnet worden, so ist die Einleitung des Vollzuges einer Freiheitsstrafe aufzuschieben,
+§ 6. (1) Ist der Verurteilte nach der Art und dem Beweggrund der strafbaren Handlung, derentwegen er verurteilt worden ist, und nach seinem Lebenswandel weder für die Sicherheit des Staates, noch für die der Person oder des Eigentums besonders gefährlich und ist auch nicht seine strafrechtliche Unterbringung in einem forensisch-therapeutischen Zentrum oder in einer Anstalt für entwöhnungsbedüftige Rechtsbrecher oder für gefährliche Rückfallstäter angeordnet worden, so ist die Einleitung des Vollzuges einer Freiheitsstrafe aufzuschieben,
 - 1. wenn das Ausmaß der zu vollziehenden Freiheitsstrafe drei Jahre nicht übersteigt und der Verurteilte den Aufschub aus wichtigen persönlichen Gründen beantragt, insbesondere um im Inland
   - a) einen Angehörigen (§ 72 des Strafgesetzbuches) oder einen anderen ihm besonders nahestehenden Menschen, der lebensgefährlich erkrankt oder verletzt ist, aufzusuchen,
   - b) an dem Begräbnis einer dieser Personen teilzunehmen oder
@@ -1601,7 +1601,7 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 (4) Ist der Verurteilte aus der Strafhaft in eine Anstalt für gefährliche Rückfallstäter zu überstellen, so ist die Überstellung so zeitig vorzunehmen, daß sich der Verurteilte in dem Zeitpunkt, in dem die Strafzeit endet, schon in der Anstalt für gefährliche Rückfallstäter befindet. Zu diesem Zweck kann die Überstellung bis zu zwei Wochen vor dem Ende der Strafzeit eingeleitet werden. Die im Strafvollzug als Eigengeld, Hausgeld oder Rücklage gutgeschriebenen Geldbeträge sind dem Verurteilten mit dem Tag der Überstellung im Vollzug der Unterbringung in einer Anstalt für gefährliche Rückfallstäter gutzuschreiben. Soweit Ordnungsstrafen im Zeitpunkt der Überstellung noch nicht oder noch nicht zur Gänze vollzogen sind, ist ihr Vollzug unbeschadet des § 116 Abs. 6 in der Anstalt für gefährliche Rückfallstäter durchzuführen.
 
 ## § 152
-<!-- {"label":"§ 152","id":"NOR40235959","since":"2022-01-01","amended_by":"BGBl. I Nr. 159/2021"} -->
+<!-- {"label":"§ 152","id":"NOR40250228","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
 
 **Sechster Unterabschnitt**
 **Entscheidung über eine bedingte Entlassung**
@@ -1610,7 +1610,7 @@ Die Unterbrechung darf nur gewährt werden, wenn eine Unterkunft und der Unterha
 - 2. zwei Drittel der zeitlichen Freiheitsstrafe verbüßt haben wird.
 Die Entscheidung steht in jedem Fall dem Vollzugsgericht zu (§ 16 Abs. 2 Z 12). Das Gericht kann in der Entscheidung aussprechen, dass die bedingte Entlassung erst zu einem späteren, nicht mehr als drei Monate nach der Entscheidung gelegenen Zeitpunkt wirksam wird, wenn das zur Vorbereitung des Strafgefangenen auf das Leben in Freiheit notwendig oder zweckmäßig erscheint. Zu diesem Zweck kann es auch unmittelbar Bewährungshilfe (§ 52 StGB) anordnen.
 (2) Vor jeder Entscheidung über eine bedingte Entlassung hat das Gericht in die Akten über das Strafverfahren und in den Personalakt des Strafgefangenen Einsicht zu nehmen. Wenn eine bedingte Entlassung nicht schon mangels Erfüllung der zeitlichen Voraussetzungen ausgeschlossen ist, hat das Gericht ferner eine Äußerung des Strafgefangenen, des Anstaltsleiters und der Staatsanwaltschaft einzuholen. Der Anstaltsleiter hat in seiner Äußerung insbesondere dazu Stellung zu nehmen, welche Anhaltspunkte sich aus der Person des Strafgefangenen, seiner Aufführung im Vollzug und aus den zu erwartenden äußeren Umständen im Zeitpunkt einer allfälligen Entlassung für die Lebensführung des Verurteilten in Freiheit ergeben. Der Einholung von Äußerungen bedarf es insoweit nicht, als der Strafgefangene, der Anstaltsleiter oder die Staatsanwaltschaft selbst den Entlassungsantrag gestellt und entsprechend begründet haben. Vor jeder Entscheidung über die bedingte Entlassung eines wegen einer strafbaren Handlung gegen die sexuelle Integrität und Selbstbestimmung Verurteilten ist eine Äußerung der Begutachtungs- und Evaluationsstelle für Gewalt- und Sexualstraftäter einzuholen. Das Gericht hat dem Bundesminister für Inneres zur Vorbeugung und Verhinderung von mit Strafe bedrohter Handlungen gegen die sexuelle Integrität und Selbstbestimmung mittels Analyse (§ 58d Sicherheitspolizeigesetz BGBl. Nr. 566/1991) eine Ausfertigung oder Ablichtung dieser Äußerung zu übersenden.
-(2a) Vor jeder Entscheidung über die bedingte Entlassung eines wegen einer strafbaren Handlung nach dem Verbotsgesetz, wegen staatsfeindlicher Verbindung (§ 246 StGB), staatsfeindlicher Bewegung (§ 247a StGB) oder religiös motivierter extremistischer Verbindung (§ 247b StGB), wegen terroristischer Vereinigung (§ 278b StGB), terroristischer Straftaten (§ 278c StGB), Terrorismusfinanzierung (§ 278d StGB), Ausbildung für terroristische Zwecke (§ 278e StGB), Anleitung zur Begehung einer terroristischen Straftat (§ 278f StGB), Reisen für terroristische Zwecke (§ 278g StGB) oder Aufforderung zu terroristischen Straftaten und Gutheißung terroristischer Straftaten (§ 282a StGB) oder nach dem fünfundzwanzigsten Abschnitt des Besonderen Teils des StGB Verurteilten hat das Vollzugsgericht eine Fallkonferenz (§ 52b Abs. 3 StGB) einzuberufen. Die Organisationseinheien gemäß § 1 Abs. 3 PStSG und die Koordinationsstelle für Extremismusprävention und Deradikalisierung im Straf- und Maßnahmenvollzug haben daran mitzuwirken.
+(2a) Vor jeder Entscheidung über die bedingte Entlassung eines wegen einer strafbaren Handlung nach dem Verbotsgesetz, wegen staatsfeindlicher Verbindung (§ 246 StGB), staatsfeindlicher Bewegung (§ 247a StGB) oder religiös motivierter extremistischer Verbindung (§ 247b StGB), wegen terroristischer Vereinigung (§ 278b StGB), terroristischer Straftaten (§ 278c StGB), Terrorismusfinanzierung (§ 278d StGB), Ausbildung für terroristische Zwecke (§ 278e StGB), Anleitung zur Begehung einer terroristischen Straftat (§ 278f StGB), Reisen für terroristische Zwecke (§ 278g StGB) oder Aufforderung zu terroristischen Straftaten und Gutheißung terroristischer Straftaten (§ 282a StGB) oder nach dem fünfundzwanzigsten Abschnitt des Besonderen Teils des StGB Verurteilten hat das Vollzugsgericht eine Fallkonferenz (§ 52b Abs. 3 StGB) einzuberufen. Die Organisationseinheien gemäß § 1 Abs. 3 Bundesgesetz über die Organisation, Aufgaben und Befugnisse des Verfassungsschutzes (Staatsschutz- und Nachrichtendienst-Gesetz – SNG), BGBl. I Nr. 5/2016, und die Koordinationsstelle für Extremismusprävention und Deradikalisierung im Straf- und Maßnahmenvollzug haben daran mitzuwirken.
 (3) Ist die Unterbringung des Strafgefangenen in einer Anstalt für gefährliche Rückfallstäter angeordnet, so ist vor der Entscheidung über eine bedingte Entlassung auch den Sicherheitsbehörden, in deren Sprengel sich der Entlassene zuletzt aufgehalten hat und voraussichtlich aufhalten wird, Gelegenheit zur Stellungnahme zu geben.
 
 ## § 152a
@@ -1703,14 +1703,113 @@ Die Entscheidung steht in jedem Fall dem Vollzugsgericht zu (§ 16 Abs. 2 Z 12).
 (2) Ist der Vollzug einer mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme drei Jahre, nachdem die Maßnahme vollstreckbar geworden ist, noch nicht eingeleitet worden, so darf die Maßnahme nur vollzogen werden, wenn festgestellt wird, daß die Gefährlichkeit, gegen die sich die Maßnahme richtet, noch besteht. Die Entscheidung, daß die Gefährlichkeit nicht mehr besteht, steht einer bedingten Entlassung aus der betreffenden Maßnahme gleich.
 (3) Für die Entscheidung nach Abs. 2 gilt § 7 dem Sinne nach.
 
+## § 157a
+<!-- {"label":"§ 157a","id":"NOR40250236","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
+
+**Vorläufiges Absehen vom Vollzug**
+§ 157a. (1) Vom Vollzug der strafrechtlichen Unterbringung ist vorläufig abzusehen, wenn und solange der Betroffene außerhalb eines forensisch-therapeutischen Zentrums behandelt und betreut werden kann und so sowie durch allfällige weitere Maßnahmen der Gefahr, der die strafrechtliche Unterbringung entgegenwirken soll (§ 21 StGB), begegnet werden kann. Dabei sind insbesondere die Person des Betroffenen, sein Vorleben, Art und Schwere der Anlasstat, der Gesundheitszustand des Betroffenen und die daraus resultierende Gefährlichkeit, der bisher erzielte Behandlungserfolg sowie die Möglichkeiten und Notwendigkeiten einer angemessenen Betreuung und die Aussichten auf das redliche Fortkommen zu berücksichtigen. Wird der Betroffene auch zu einer Strafe verurteilt (§ 21 Abs. 2 StGB), so darf vom Vollzug der strafrechtlichen Unterbringung nur dann vorläufig abgesehen werden, wenn die Strafe bedingt nachgesehen wird.
+(2) Über das vorläufige Absehen vom Vollzug entscheidet das erkennende Gericht (§ 434g der Strafprozeßordnung 1975 – StPO, BGBl. Nr. 631/1975).
+(3) Das Gericht hat die Bedingungen festzusetzen, unter denen vom Vollzug vorläufig abgesehen wird, und die erforderlichen Anordnungen zu treffen.
+(4) Das Gericht hat in seinem Beschluss (§ 434g Abs. 6 StPO) eine Probezeit von einem bis zu fünf Jahren festzusetzen. Dabei sind insbesondere die in Abs. 1 genannten Kriterien zu berücksichtigen.
+(5) Die Probezeit kann in den letzten sechs Monaten vor ihrem Ablauf um höchstens drei Jahre verlängert werden, wenn es aus zwingenden Gründen der weiteren Erprobung des Betroffenen bedarf. Dies kann auch mehrfach geschehen.
+(6) Mit Ablauf der Probezeit wird von der strafrechtlichen Unterbringung endgültig abgesehen, wenn nicht das vorläufige Absehen vom Vollzug innerhalb der ursprünglichen oder verlängerten Probezeit widerrufen und der Vollzug der strafrechtlichen Unterbringung angeordnet wird.
+
+## § 157b
+<!-- {"label":"§ 157b","id":"NOR40250237","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
+
+**Festlegung von Bedingungen und Anordnung der Bewährungshilfe**
+§ 157b. (1) Wird vom Vollzug der strafrechtlichen Unterbringung vorläufig abgesehen, so hat das Gericht jene Bedingungen für das Absehen festzulegen, die notwendig oder zweckmäßig sind, um die Gefahr hintanzuhalten, derentwegen die strafrechtliche Unterbringung angeordnet wurde.
+(2) Bewährungshilfe ist anzuordnen, soweit sie nicht aus besonderen Gründen entbehrlich ist.
+(3) Die Bedingungen sowie die Anordnung der Bewährungshilfe gelten für die Dauer des vom Gericht bestimmten Zeitraums, höchstens bis zum Ende der Probezeit, soweit sie nicht vorher aufgehoben oder gegenstandslos werden. Die Bedingungen können von Amts wegen oder auf Antrag des Betroffenen oder der Staatsanwaltschaft jederzeit geändert oder aufgehoben werden. Sie sind zu ändern, wenn es erforderlich ist, um der Gefahr der Begehung einer mit gerichtlicher Strafe bedrohten Handlung mit schweren Folgen entgegenzuwirken; sie sind aufzuheben, wenn sie entbehrlich werden.
+
+## § 157c
+<!-- {"label":"§ 157c","id":"NOR40250238","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
+
+**Bedingungen**
+§ 157c. (1) Als Bedingungen kommen alle Anordnungen und Aufträge in Betracht, deren Einhaltung geeignet erscheint, den Betroffenen von weiteren mit gerichtlicher Strafe bedrohten Handlungen abzuhalten. Bedingungen, die einen unzumutbaren Eingriff in die Persönlichkeitsrechte oder in die Lebensführung des Betroffenen darstellen würden, sind unzulässig.
+(2) Dem Betroffenen kann insbesondere aufgetragen werden,
+- 1. an einem bestimmten Ort, bei einer bestimmten Familie, in einem bestimmten Heim oder in einer sozialtherapeutischen Wohneinrichtung zu wohnen;
+- 2. sich einer sonstigen ambulanten Betreuungsform zu unterziehen oder sich sonst in einer Tagesstruktur betreuen zu lassen;
+- 3. eine bestimmte Wohnung, bestimmte Orte oder einen bestimmten Umgang, insbesondere den Kontakt zu gefährdeten Personen, zu meiden;
+- 4. sich alkoholischer Getränke oder anderer berauschender Mittel zu enthalten;
+- 5. einen geeigneten, seinen Kenntnissen, Fähigkeiten und Neigungen tunlichst entsprechenden Beruf zu erlernen oder auszuüben;
+- 6. jeden Wechsel seines Aufenthaltsortes oder Arbeitsplatzes anzuzeigen und
+- 7. sich in bestimmten Zeitabständen bei Gericht oder einer anderen Stelle zu melden.
+(3) Mit seiner Einwilligung kann dem Betroffenen unter den Voraussetzungen des Abs. 1 auch aufgetragen werden, sich einer Entwöhnungsbehandlung, einer medizinischen, einer klinisch-psychologischen oder einer psycho- oder sozialtherapeutischen Behandlung zu unterziehen. Die Anordnung, dass sich der Betroffene einem operativen Eingriff unterziehen müsse, darf jedoch auch mit Zustimmung des Betroffenen nicht getroffen werden.
+(4) Ist der Betroffene nicht entscheidungsfähig, so darf eine Behandlung im Sinne des Abs. 3 nur mit Zustimmung seines gesetzlichen Vertreters (§ 1034 ABGB) als Bedingung festgelegt werden. Abs. 3 letzter Satz gilt sinngemäß. Im Übrigen bedarf eine medizinische Behandlung, die gewöhnlich mit einer schweren oder nachhaltigen Beeinträchtigung der körperlichen Unversehrtheit oder der Persönlichkeit verbunden ist, der schriftlichen Zustimmung des gesetzlichen Vertreters.
+(5) Personen und Einrichtungen, die den Betroffenen im Rahmen der Erfüllung einer Bedingung behandeln oder betreuen, haben das Gericht zu verständigen, soweit sie Grund zur Annahme haben, dass sich der Gesundheitszustand des Betroffenen in einer für die Erfüllung der Bedingung relevanten Weise erheblich verschlechtert, die Bedingung in erheblichem Maße nicht eingehalten wird oder nicht ausreicht und dadurch die konkrete Gefahr besteht, dass der Betroffene aufgrund seines psychischen Zustandes eine mit gerichtlicher Strafe bedrohte Handlung mit schweren Folgen begehen werde.
+(6) Das Gericht hat während der Probezeit Anordnungen auch nachträglich zu erteilen oder erteilte Anordnungen zu ändern oder aufzuheben, soweit dies geboten erscheint (§ 157b Abs. 3).
+
+## § 157d
+<!-- {"label":"§ 157d","id":"NOR40250239","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
+
+**Kosten**
+§ 157d. Wird dem Betroffenen aufgetragen, sich einer Entwöhnungsbehandlung, einer medizinischen, einer klinisch-psychologischen oder einer therapeutischen Behandlung zu unterziehen, in einer geeigneten sozialtherapeutischen Wohneinrichtung oder einem geeigneten Heim zu wohnen, sich einer sonstigen ambulanten Betreuungsform zu unterziehen oder sich sonst in einer Tagesstruktur betreuen zu lassen, so gilt § 179a sinngemäß.
+
+## § 157e
+<!-- {"label":"§ 157e","id":"NOR40250240","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
+
+**Bewährungshilfe**
+§ 157e. (1) Wurde Bewährungshilfe angeordnet (§ 157b Abs. 2), so hat der Leiter der zuständigen Geschäftsstelle für Bewährungshilfe dem Betroffenen einen Bewährungshelfer zu bestellen und diesen dem Gericht bekanntzugeben. Der Bewährungshelfer hat den Betroffenen mit Rat und Tat zu unterstützen. Er hat im Interesse des Betroffenen und der Allgemeinheit darauf hinzuwirken, dass sich der Betroffene entsprechend seinem psychischen Zustand behandeln und betreuen lässt und die festgesetzten Bedingungen einhält. Soweit es dazu nötig ist, hat er ihn auf geeignete Weise bei seinen Bemühungen zu unterstützen, wesentliche Lebensbedürfnisse zu decken, insbesondere Unterkunft und Arbeit zu finden.
+(2) Der Bewährungshelfer hat dem Gericht über seine Tätigkeit und seine Wahrnehmungen zu berichten,
+- 1. wenn es das Gericht verlangt;
+- 2. soweit es erforderlich oder zweckmäßig ist, um den Zweck der Bewährungshilfe zu erreichen;
+- 3. wenn Anlass besteht, die Bewährungshilfe aufzuheben;
+- 4. jedenfalls sechs Monate nach Anordnung der Bewährungshilfe sowie bei deren Beendigung.
+(3) Soweit Umstände im Sinne des § 157c Abs. 5 für den Bewährungshelfer erkennbar sind, hat auch dieser das Gericht entsprechend zu verständigen.
+
+## § 157f
+<!-- {"label":"§ 157f","id":"NOR40250241","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
+
+**Widerruf des vorläufigen Absehens vom Vollzug**
+§ 157f. Das Gericht hat das vorläufige Absehen vom Vollzug zu widerrufen und die strafrechtliche Unterbringung vollziehen zu lassen, wenn die festgesetzten Bedingungen in erheblichem Maße nicht eingehalten werden oder sich – insbesondere weil sich der Gesundheitszustand des Betroffenen verschlechtert hat – als unzureichend erweisen und auch durch eine Änderung und Ergänzung der Bedingungen (§ 157b Abs. 3) nicht erreicht werden kann, dass außerhalb eines forensisch-therapeutischen Zentrums der Gefahr, derentwegen die strafrechtliche Unterbringung angeordnet wurde, hinreichend entgegengewirkt wird.
+
+## § 157g
+<!-- {"label":"§ 157g","id":"NOR40250242","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
+
+**Krisenintervention**
+§ 157g. (1) Anstelle eines Widerrufs hat das Gericht das vorläufige Absehen vom Vollzug (§ 157a) für eine Dauer von höchstens drei Monaten auszusetzen und die strafrechtliche Unterbringung vorübergehend in Vollzug zu setzen, wenn angenommen werden kann, dass durch die Behandlung und Betreuung in einem forensisch-therapeutischen Zentrum, in einer öffentlichen Krankenanstalt für Psychiatrie oder in einer öffentlichen Krankenanstalt mit einer Abteilung für Psychiatrie während dieser Zeit der Zustand des Betroffenen so weit gebessert werden kann, dass eine Fortsetzung des vorläufigen Absehens vom Vollzug wieder möglich ist.
+(2) Die Krisenintervention hat in jener Anstalt zu erfolgen, in der der Betroffene zuletzt strafrechtlich untergebracht war. War er bisher noch nicht strafrechtlich untergebracht, so ist er zur Krisenintervention in jene Anstalt aufzunehmen, die für den Vollzug einer vorläufigen strafrechtlichen Unterbringung zuständig wäre (§ 432 Abs. 2 StPO), wobei an die Stelle der Nähe zum Gericht die Nähe zum gewöhnlichen Aufenthalt des Betroffenen tritt. Für einen Wechsel des Unterbringungsortes gilt § 161.
+
+## § 157h
+<!-- {"label":"§ 157h","id":"NOR40250243","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
+
+**Weiteres Vorgehen bei der Krisenintervention**
+§ 157h. (1) Das Gericht kann die Krisenintervention nach Einholung eines Gutachtens eines Sachverständigen der Psychiatrie, vorzugsweise eines solchen, der auch für das Fachgebiet psychiatrische Kriminalprognostik eingetragen ist, oder, sofern ein solcher nicht oder nicht rechtzeitig zur Verfügung steht, eines Sachverständigen der klinischen Psychologie bis auf insgesamt sechs Monate verlängern. Es hat die Krisenintervention vor Ablauf ihrer festgesetzten Dauer aufzuheben, wenn ihr Zweck früher erreicht ist.
+(2) Erweist sich die Krisenintervention als nicht erfolgreich, hat das Gericht das vorläufige Absehen vom Vollzug zu widerrufen und die Unterbringung vollziehen zu lassen.
+
+## § 157i
+<!-- {"label":"§ 157i","id":"NOR40250244","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
+
+**Begehung einer mit gerichtlicher Strafe bedrohten Handlung durch den Betroffenen**
+§ 157i. Wird gegen eine Person, deren strafrechtliche Unterbringung angeordnet ist, ein Ermittlungsverfahren geführt, hat die Staatsanwaltschaft das erkennende Gericht unverzüglich zu verständigen. Über den Fortgang des Verfahrens ist es auf dem Laufenden zu halten. Aufgrund dessen hat das erkennende Gericht zu prüfen, ob es erforderlich ist, die festgelegten Bedingungen anzupassen, eine Krisenintervention zu veranlassen oder das vorläufige Absehen zu widerrufen und die strafrechtliche Unterbringung in Vollzug zu setzen.
+
+## § 157j
+<!-- {"label":"§ 157j","id":"NOR40250245","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
+
+**Entscheidungsbefugnis**
+§ 157j. (1) Über eine Krisenintervention (§ 157g), einen Widerruf des vorläufigen Absehens vom Vollzug der strafrechtlichen Unterbringung (§ 157f), eine Änderung oder Aufhebung der Bedingungen (§ 157b Abs. 3) sowie eine Verlängerung der Probezeit (§ 157a Abs. 5) entscheidet der Vorsitzende des erkennenden Gerichts mit Beschluss.
+(2) Vor der Entscheidung sind die Staatsanwaltschaft, der Betroffene, sein gesetzlicher Vertreter und der Bewährungshelfer zu hören.
+
+## § 157k
+<!-- {"label":"§ 157k","id":"NOR40250246","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
+
+**Festnahme**
+§ 157k. (1) Ist auf Grund bestimmter Tatsachen anzunehmen, dass die Voraussetzungen für die Krisenintervention (§ 157g) oder für einen Widerruf des vorläufigen Absehens vom Vollzug (§ 157f) vorliegen und
+- 1. der Betroffene aus diesem Grund flüchten oder sich verborgen halten werde (§ 173 Abs. 2 Z 1 und Abs. 3 StPO) oder
+- 2. dass die Begehung mit gerichtlicher Strafe bedrohter Handlungen mit schweren Folgen unmittelbar bevorstehe,
+so kann der Betroffene auf Anordnung des erkennenden Gerichts festgenommen werden. Er ist unverzüglich in das zuständige (§ 157g Abs. 2) forensisch-therapeutische Zentrum, in die zuständige öffentliche Krankenanstalt für Psychiatrie oder in die zuständige öffentliche Krankenanstalt mit einer Abteilung für Psychiatrie zu überstellen und dort wie bei einer Krisenintervention (§ 157h) zu behandeln.
+(2) Der Betroffene kann aufgrund einer Anordnung nach Abs. 1 bis zur gerichtlichen Entscheidung über die Krisenintervention oder den Widerruf des vorläufigen Absehens vom Vollzug, längstens aber einen Monat, im forensisch-therapeutischen Zentrum, in der öffentlichen Krankenanstalt für Psychiatrie oder in der öffentlichen Krankenanstalt mit einer Abteilung für Psychiatrie angehalten werden, wenn dies notwendig ist, um der Gefahr nach Abs. 1 Z 1 oder 2 zu begegnen; auf seinen Antrag entscheidet das Gericht unverzüglich über die Zulässigkeit dieser Anhaltung.
+(3) Im Übrigen gelten die Bestimmungen des 9. Hauptstücks der StPO sinngemäß.
+
 ## § 158
-<!-- {"label":"§ 158","id":"NOR40145186","since":"2013-01-01","amended_by":"BGBl. I Nr. 2/2013"} -->
+<!-- {"label":"§ 158","id":"NOR40250229","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
 
 **Zweiter Abschnitt**
 **EINRICHTUNGEN UND BEHÖRDEN DES VOLLZUGES DER MIT FREIHEITSENTZIEHUNG VERBUNDENEN VORBEUGENDEN MASSNAHMEN**
-**Anstalten für geistig abnorme Rechtsbrecher**
-§ 158. (1) Die Unterbringung geistig abnormer Rechtsbrecher ist in den dafür besonders bestimmten Anstalten oder in den dafür besonders bestimmten Außenstellen der Anstalten zum Vollzug von Freiheitsstrafen zu vollziehen, soweit in diesem Bundesgesetz nichts anderes bestimmt wird. § 8 Abs. 4 gilt dem Sinne nach.
-(2) In den Anstalten für geistig abnorme Rechtsbrecher darf auch der Strafvollzug an Strafgefangenen durchgeführt werden, die wegen ihres psychischen Zustandes in anderen Vollzugsanstalten nicht sachgemäß behandelt werden können oder die sich wegen psychischer Besonderheiten nicht für den allgemeinen Vollzug eignen. Dies gilt für den Vollzug der Unterbringung in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher und für den Vollzug der Unterbringung in einer Anstalt für gefährliche Rückfallstäter dem Sinne nach.
+**Forensisch-therapeutische Zentren**
+§ 158. (1) Die strafrechtliche Unterbringung in einem forensisch-therapeutischen Zentrum ist in den dafür besonders bestimmten Anstalten oder in den dafür besonders bestimmten Außenstellen der Anstalten zum Vollzug von Freiheitsstrafen zu vollziehen, soweit in diesem Bundesgesetz nichts anderes bestimmt wird. § 8 Abs. 4 gilt dem Sinne nach.
+(2) In den forensisch-therapeutischen Zentren darf auch der Strafvollzug an Strafgefangenen durchgeführt werden, die wegen ihres psychischen Zustandes in anderen Vollzugsanstalten nicht sachgemäß behandelt werden können oder die sich wegen psychischer Besonderheiten nicht für den allgemeinen Vollzug eignen. Dies gilt für den Vollzug der Unterbringung in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher und für den Vollzug der Unterbringung in einer Anstalt für gefährliche Rückfallstäter dem Sinne nach.
 (3) Bei der Einrichtung von Anstalten, die der Unterbringung nach § 21 Abs. 1 des Strafgesetzbuches dienen, ist insbesondere auf die Erfordernisse Bedacht zu nehmen, die sich im Zusammenhang mit der psychiatrischen Behandlung der Untergebrachten (§ 165) ergeben. Die Anstalten sind zur Führung und Aufbewahrung von Krankengeschichten zu verpflichten.
 (4) Die Unterbringung nach § 21 Abs. 1 des Strafgesetzbuches darf durch Aufnahme in eine öffentliche Krankenanstalt für Psychiatrie vollzogen werden, wenn
 - 1. unter Berücksichtigung des Zustandes des unterzubringenden Rechtsbrechers mit den Einrichtungen das Auslangen gefunden werden kann, wie sie in der öffentlichen Krankenanstalt für die Unterbringung von psychisch Kranken nach dem Unterbringungsgesetz bestehen, im Fall einer besonderen Vereinbarung (§ 167a Abs. 3 zweiter Satz) aber mit den danach vorgesehenen Einrichtungen;
@@ -1733,21 +1832,21 @@ Die Entscheidung steht in jedem Fall dem Vollzugsgericht zu (§ 16 Abs. 2 Z 12).
 (2) In besonderen Abteilungen für gefährliche Rückfallstäter darf auch der Strafvollzug an Strafgefangenen durchgeführt werden (§ 10).
 
 ## § 161
-<!-- {"label":"§ 161","id":"NOR40203112","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 161","id":"NOR40250230","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
 
 **Bestimmung der Zuständigkeit**
-§ 161. Die Entscheidung darüber, in welcher von mehreren Anstalten für geistig abnorme Rechtsbrecher, für entwöhnungsbedürftige Rechtsbrecher und für gefährliche Rückfallstäter der Vollzug allgemein oder im Einzelfall durchzuführen ist, steht dem Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz zu. Ebenso stehen die Entscheidungen darüber, ob ein Vollzug in den Fällen der §§ 158 Abs. 2, 4 und 5, 159 Abs. 1 und 2 und 160 Abs. 1 und 2 in einer der dort genannten Anstalten und in welcher davon durchzuführen ist, dem Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz zu. § 10 Abs. 1 gilt dem Sinne nach.
+§ 161. Die Entscheidung darüber, in welchem forensisch-therapeutischen Zentrum oder in welcher Anstalt für entwöhnungsbedürftige Rechtsbrecher oder für gefährliche Rückfallstäter der Vollzug allgemein oder im Einzelfall durchzuführen ist, steht der Bundesministerin für Justiz zu. Ebenso stehen die Entscheidungen darüber, wo ein Vollzug in den Fällen der §§ 158 Abs. 2, 4 und 5, 159 Abs. 1 und 2 und 160 Abs. 1 und 2 durchzuführen ist, der Bundesministerin für Justiz zu. § 10 Abs. 1 und Abs. 1a gilt dem Sinne nach.
 
 ## § 162
-<!-- {"label":"§ 162","id":"NOR40106145","since":"2009-06-18","amended_by":"BGBl. I Nr. 52/2009"} -->
+<!-- {"label":"§ 162","id":"NOR40250231","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
 
 **Vollzugsgericht**
 § 162. (1) Vollzugsgericht (§ 16) ist auch das in Strafsachen tätige Landesgericht, in dessen Sprengel die mit Freiheitsentziehung verbundene vorbeugende Maßnahme vollzogen wird.
 (2) Das Vollzugsgericht nach Abs. 1, in den Fällen des § 24 Abs. 2 des Strafgesetzbuches aber das Vollzugsgericht nach § 16, entscheidet auch:
-- 1. über die Notwendigkeit der Unterbringung oder weiteren Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher, in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher oder in einer Anstalt für gefährliche Rückfallstäter (§§ 24, 25 des Strafgesetzbuches), über die bedingte Entlassung aus einer dieser Anstalten und die damit zusammenhängenden Anordnungen, über den Widerruf der bedingten Entlassung und darüber, daß die bedingte Entlassung endgültig geworden ist, soweit in den §§ 179 und 180 nichts anderes bestimmt wird (§§ 47 bis 52, 54 und 56 des Strafgesetzbuches);
+- 1. über die Notwendigkeit der Unterbringung oder weiteren Unterbringung in einem forensisch-therapeutischen Zentrum, in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher oder in einer Anstalt für gefährliche Rückfallstäter (§§ 24, 25 des Strafgesetzbuches), über die bedingte Entlassung aus einer dieser Einrichtungen und die damit zusammenhängenden Anordnungen, über den Widerruf der bedingten Entlassung und darüber, daß die bedingte Entlassung endgültig geworden ist, soweit in den §§ 179 und 180 nichts anderes bestimmt wird (§§ 47 bis 52, 54 und 56 des Strafgesetzbuches);
 - 2. über die unbedingte Entlassung aus einer Anstalt für entwöhnungsbedürftige Rechtsbrecher, wenn eine Fortsetzung oder Ergänzung der Entwöhnungsbehandlung keinen Erfolg verspräche (§ 47 des Strafgesetzbuches);
-- 3. über die Zulässigkeit von Beschränkungen der Bewegungsfreiheit und des Verkehrs mit der Außenwelt sowie von Behandlungsmaßnahmen im Falle der Unterbringung eines geistig abnormen Rechtsbrechers nach § 21 Abs. 1 des Strafgesetzbuches in einer öffentlichen Krankenanstalt für Psychiatrie (§ 167a).
-(3) Über die Notwendigkeit der Unterbringung oder weiteren Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher, in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher oder in einer Anstalt für gefährliche Rückfallstäter (§§ 24, 25 des Strafgesetzbuches), über die bedingte Entlassung aus einer dieser Anstalten und die damit zusammenhängenden Anordnungen, sofern es sich nicht ausschließlich um die Erteilung von Weisungen oder die Bestellung eines Bewährungshelfers handelt, sowie über den Widerruf der bedingten Entlassung entscheidet das Vollzugsgericht in einem Senat von drei Richtern, sonst als Einzelrichter.
+- 3. über die Zulässigkeit von Beschränkungen der Bewegungsfreiheit und des Verkehrs mit der Außenwelt sowie von Behandlungsmaßnahmen im Falle der strafrechtlichen Unterbringung nach § 21 Abs. 1 des Strafgesetzbuches in einer öffentlichen Krankenanstalt für Psychiatrie oder in einer öffentlichen Krankenanstalt mit einer Abteilung für Psychiatrie (§ 167a).
+(3) Über die Notwendigkeit der Unterbringung oder weiteren Unterbringung in einem forensisch-therapeutischen Zentrum, in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher oder in einer Anstalt für gefährliche Rückfallstäter (§§ 24, 25 des Strafgesetzbuches), über die bedingte Entlassung aus einer dieser Einrichtungen und die damit zusammenhängenden Anordnungen, sofern es sich nicht ausschließlich um die Erteilung von Weisungen oder die Bestellung eines Bewährungshelfers handelt, sowie über den Widerruf der bedingten Entlassung entscheidet das Vollzugsgericht in einem Senat von drei Richtern, sonst als Einzelrichter.
 
 ## § 163
 <!-- {"label":"§ 163","id":"NOR12028326","since":"1975-01-01","amended_by":"BGBl. Nr. 424/1974"} -->
@@ -1756,12 +1855,12 @@ Die Entscheidung steht in jedem Fall dem Vollzugsgericht zu (§ 16 Abs. 2 Z 12).
 § 163. Die §§ 11 bis 15 und 17 bis 19 gelten dem Sinne nach.
 
 ## § 164
-<!-- {"label":"§ 164","id":"NOR12028327","since":"1975-01-01","amended_by":"BGBl. Nr. 424/1974"} -->
+<!-- {"label":"§ 164","id":"NOR40250232","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
 
 **Dritter Abschnitt**
-**UNTERBRINGUNG IN EINER ANSTALT FÜR GEISTIG ABNORME RECHTSBRECHER**
+**Unterbringung in einem forensisch-therapeutischen Zentrum**
 **Zwecke der Unterbringung**
-§ 164. (1) Die Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher soll die Untergebrachten davon abhalten, unter dem Einfluß ihrer geistigen oder seelischen Abartigkeit mit Strafe bedrohte Handlungen zu begehen. Die Unterbringung soll den Zustand der Untergebrachten soweit bessern, daß von ihnen die Begehung mit Strafe bedrohter Handlungen nicht mehr zu erwarten ist, und den Untergebrachten zu einer rechtschaffenen und den Erfordernissen des Gemeinschaftslebens angepaßten Lebenseinstellung verhelfen.
+§ 164. (1) Die strafrechtliche Unterbringung in einem forensisch-therapeutischen Zentrum soll die Untergebrachten davon abhalten, unter dem maßgeblichen Einfluss ihrer schwerwiegenden und nachhaltigen psychischen Störung mit Strafe bedrohte Handlungen zu begehen. Die Unterbringung soll den Zustand der Untergebrachten soweit bessern, daß von ihnen die Begehung mit Strafe bedrohter Handlungen nicht mehr zu erwarten ist, und den Untergebrachten zu einer rechtschaffenen und den Erfordernissen des Gemeinschaftslebens angepaßten Lebenseinstellung verhelfen.
 (2) Soweit die Zeit der Anhaltung auf die zugleich mit ihrer Anordnung ausgesprochene Strafe anzurechnen ist (§ 24 Abs. 1 des Strafgesetzbuches), soll der Vollzug auch den Unwert des der Verurteilung zugrunde liegenden Verhaltens aufzeigen.
 
 ## § 165
@@ -1791,15 +1890,15 @@ Die Entscheidung steht in jedem Fall dem Vollzugsgericht zu (§ 16 Abs. 2 Z 12).
 (2) Vor der Entscheidung über eine bedingte Entlassung ist auch den Sicherheitsbehörden, in deren Sprengel sich der Entlassene zuletzt aufgehalten hat und voraussichtlich aufhalten wird, Gelegenheit zur Stellungnahme zu geben.
 
 ## § 167a
-<!-- {"label":"§ 167a","id":"NOR40116525","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
+<!-- {"label":"§ 167a","id":"NOR40250233","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
 
 **Vollzug durch Aufnahme in öffentliche Krankenanstalten für Psychiatrie**
-§ 167a. (1) Die öffentlichen Krankenanstalten für Psychiatrie sind verpflichtet, die nach den §§ 158 Abs. 4 und 161 eingewiesenen Personen aufzunehmen und anzuhalten.
+§ 167a. (1) Die öffentlichen Krankenanstalten für Psychiatrie und die öffentlichen Krankenanstalten mit einer Abteilung für Psychiatrie sind verpflichtet, die nach den §§ 158 Abs. 4 und 161 eingewiesenen Personen aufzunehmen und anzuhalten.
 (2) Unterbrechungen, Ausgänge und Entlassungen sind nur nach Maßgabe der §§ 162 und 166 Z 2 dieses Bundesgesetzes sowie des § 47 des Strafgesetzbuches zulässig. Im übrigen gelten für die Vollziehung der Anhaltung die §§ 33 bis 38 des Unterbringungsgesetzes, BGBl. Nr. 155/1990, in der jeweils geltenden Fassung mit folgenden Maßgaben sinngemäß:
 - 1. Anstelle des Unterbringungsgerichtes entscheidet das Vollzugsgericht.
 - 2. Beschränkungen der Bewegungsfreiheit, des Verkehrs mit der Außenwelt oder eines sonstigen Rechts sind auch zulässig, soweit sie zur Abwehr einer Gefahr im Sinne des § 21 Abs. 1 des Strafgesetzbuches notwendig sind.
 - 3. Auf § 164 ist nach Möglichkeit Bedacht zu nehmen.
-(3) § 71 Abs. 2 letzter Satz gilt sinngemäß. Soweit ein Bedarf danach besteht, daß hinsichtlich der zur Anhaltung von psychisch Kranken bestehenden Einrichtungen (§ 158 Abs. 4 Z 1) zur Unterbringung geistig abnormer Rechtsbrecher zusätzliche Aufwendungen vorgenommen werden, kann der Bund mit dem Rechtsträger der Krankenanstalt eine Vereinbarung über die Vergütung solcher Aufwendungen abschließen.
+(3) § 71 Abs. 2 letzter Satz gilt sinngemäß. Soweit ein Bedarf danach besteht, daß hinsichtlich der zur Anhaltung von psychisch Kranken bestehenden Einrichtungen (§ 158 Abs. 4 Z 1) zur strafrechtlichen Unterbringung nach § 21 Abs. 1 StGB zusätzliche Aufwendungen vorgenommen werden, kann der Bund mit dem Rechtsträger der Krankenanstalt eine Vereinbarung über die Vergütung solcher Aufwendungen abschließen.
 (4) § 48 Abs. 3 gilt dem Sinne nach, ebenso § 54 Abs. 3 mit der Maßgabe, daß der Bund die entsprechenden Beträge für die Untergebrachten zu überweisen hat. Die Krankenanstalten haben die zur Beurteilung der Anspruchsvoraussetzungen erforderlichen Auskünfte zu erteilen.
 
 ## § 168
@@ -1849,13 +1948,13 @@ Anm. 1: Art. 1 Z 79 der Strafvollzugsnovelle 2026, BGBl. I Nr. 91/2026 lautet: �
 § 178. Soweit die §§ 171 bis 177 nichts anderes bestimmen, gelten die §§ 20 bis 98, 100 bis 129, 131 bis 135, 144 bis 150 und 152 dem Sinne nach. Eine Anhörung des Untergebrachten durch das Gericht vor der Entscheidung über die bedingte Entlassung (§ 152a) hat mindestens einmal innerhalb von zwei Jahren stattzufinden.
 
 ## § 178a
-<!-- {"label":"§ 178a","id":"NOR12028343","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
+<!-- {"label":"§ 178a","id":"NOR40250234","since":"2023-03-01","amended_by":"BGBl. I Nr. 223/2022"} -->
 
 **Sechster Abschnitt**
 **ZUSAMMENTREFFEN VON FREIHEITSSTRAFEN UND VORBEUGENDEN MASSNAHMEN**
-§ 178a. (1) Bei der Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher und in einer Anstalt für gefährliche Rückfallstäter ist die im § 24 des Strafgesetzbuches bestimmte Reihenfolge des Vollzuges gegenüber einer an demselben Rechtsbrecher zu vollziehenden Freiheitsstrafe auch dann einzuhalten, wenn die Freiheitsstrafe nicht zugleich mit der Anordnung der Unterbringung verhängt worden ist.
+§ 178a. (1) Bei der Unterbringung in einem forensisch-therapeutischen Zentrum und in einer Anstalt für gefährliche Rückfallstäter ist die im § 24 des Strafgesetzbuches bestimmte Reihenfolge des Vollzuges gegenüber einer an demselben Rechtsbrecher zu vollziehenden Freiheitsstrafe auch dann einzuhalten, wenn die Freiheitsstrafe nicht zugleich mit der Anordnung der Unterbringung verhängt worden ist.
 (2) Sind an derselben Person die Unterbringung in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher und eine oder mehrere Freiheitsstrafen, deren Strafzeit insgesamt zwei Jahre übersteigt, zu vollziehen, so ist nach § 68a Abs. 1 lit. b vorzugehen.
-(3) Die Zeit der Anhaltung in einer Anstalt für geistig abnorme oder entwöhnungsbedürftige Rechtsbrecher ist auch auf Strafen anzurechnen, die nicht zugleich mit der Unterbringung angeordnet worden sind.
+(3) Die Zeit der Anhaltung in einem forensisch-therapeutischen Zentrum oder einer Anstalt für entwöhnungsbedürftige Rechtsbrecher ist auch auf Strafen anzurechnen, die nicht zugleich mit der Unterbringung angeordnet worden sind.
 
 ## § 179
 <!-- {"label":"§ 179","id":"NOR40093816","since":"2008-01-01","amended_by":"BGBl. I Nr. 109/2007"} -->
