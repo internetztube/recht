@@ -1678,7 +1678,7 @@ zu übermitteln.
 (4) In den von der Österreichischen Notariatskammer nach § 140b Abs. 4 zu erlassenden Richtlinien ist auch der nach Maßgabe der technischen und personellen Möglichkeiten festzusetzende Zeitpunkt der Aufnahme des Betriebs des Zeitstempelregisters zu regeln.
 
 ## § 140h
-<!-- {"label":"§ 140h","id":"NOR40204986","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
+<!-- {"label":"§ 140h","id":"NOR40244406","since":"2023-03-01","amended_by":"BGBl. I Nr. 71/2022"} -->
 
 § 140h. (1) Das „Österreichische Zentrale Vertretungsverzeichnis“ (ÖZVV) dient der Eintragung einer
 - 1. Vorsorgevollmacht,
@@ -1687,9 +1687,12 @@ zu übermitteln.
 - 4. Erwachsenenvertreter-Verfügung und einer
 - 5. gerichtlichen Erwachsenenvertretung.
 (2) Ebenso ist einzutragen
-- 1. die Änderung, die Kündigung, der Widerruf und die sonstige Beendigung einer Vorsorgevollmacht sowie der Eintritt und der Wegfall des Vorsorgefalls einer Vorsorgevollmacht,
-- 2. die Änderung, die Kündigung, der Widerruf und die sonstige Beendigung einer gewählten Erwachsenenvertretung,
-- 3. die Erklärung, der gesetzlichen Erwachsenenvertretung vorab zu widersprechen und der Widerruf dieser Erklärung sowie der Widerspruch gegen eine bestehende gesetzliche Erwachsenenvertretung,
+- 1. die Änderung, die gerichtliche Einschränkung, die Kündigung, der Widerruf und die sonstige Beendigung einer Vorsorgevollmacht sowie der Eintritt und der Wegfall des Vorsorgefalls einer Vorsorgevollmacht,
+- 2. die Änderung, die gerichtliche Einschränkung, die Kündigung, der Widerruf und die sonstige Beendigung einer gewählten Erwachsenenvertretung,
+  - 3. a) die Erklärung, der gesetzlichen Erwachsenenvertretung vorab zu widersprechen, und der Widerruf dieser Erklärung,
+  - b) die Änderung oder gerichtliche Einschränkung der Vertretungsbefugnis eines gesetzlichen Erwachsenenvertreters und die erneute Eintragung einer bestehenden gesetzlichen Erwachsenenvertretung,
+  - c) der Widerspruch gegen eine bestehende gesetzliche Erwachsenenvertretung und
+  - d) die sonstige Beendigung einer gesetzlichen Erwachsenenvertretung,
 - 4. der Widerruf der Erwachsenenvertreter-Verfügung,
 - 5. die Änderung, Übertragung, Einleitung des Erneuerungsverfahrens, Erneuerung und Beendigung einer gerichtlichen Erwachsenenvertretung und
 - 6. die Änderung von Personaldaten.
