@@ -23,7 +23,7 @@ language_status: "official"
 (3) Auf EWR-Bürger und Schweizer Bürger finden die §§ 39 Abs. 3, 43 und 45 keine Anwendung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40245656","since":"2022-10-01","amended_by":"BGBl. I Nr. 106/2022"} -->
+<!-- {"label":"§ 2","id":"NOR40239024","since":"2023-03-07","amended_by":"BGBl. I Nr. 206/2021"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Einreisetitel sind Visa gemäß dem Visakodex, nationale Visa (Visa D) gemäß § 20 Abs. 1 und die Besondere Bewilligung gemäß § 27a.
@@ -65,6 +65,8 @@ language_status: "official"
 - 24. DSGVO: die Verordnung (EU) Nr. 679/2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (DatenschutzGrundverordnung), ABl. L 119 vom 04.05.2016 S. 1, in der geltenden Fassung;
 - 25. Forscher und Studenten-Richtlinie: die Richtlinie (EU) 2016/801 über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zu Forschungs- oder Studienzwecken, zur Absolvierung eines Praktikums, zur Teilnahme an einem Freiwilligendienst, Schüleraustauschprogrammen oder Bildungsvorhaben und zur Ausübung einer Au-pair-Tätigkeit, ABl. Nr. L 132 vom 21.05.2016, S. 21 in der geltenden Fassung;
 - 26. Blaue-Karte-EU-Richtlinie: die Richtlinie (EU) 2021/1883 über die Bedingungen für die Einreise und den Aufenthalt von Drittstaatsangehörigen zur Ausübung einer hoch qualifizierten Beschäftigung und zur Aufhebung der Richtlinie 2009/50/EG, ABl. Nr. L 382 vom 28.10.2021, S. 1 in der geltenden Fassung.
+- 26. Verordnung SIS-Rückkehr: die Verordnung (EU) 2018/1860 über die Nutzung des Schengener Informationssystems für die Rückkehr illegal aufhältiger Drittstaatsangehöriger, ABl. Nr. L 312 vom 07.12.2018 S. 1;
+- 27. Verordnung SIS-Grenze: die Verordnung (EU) 2018/1861 über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS) im Bereich der Grenzkontrollen, zur Änderung des Übereinkommens zur Durchführung des Übereinkommens von Schengen und zur Änderung und Aufhebung der Verordnung (EG) Nr. 1987/2006, ABI. Nr. L 312 vom 07.12.2018 S. 14 in der Fassung der Verordnung (EU) 2019/817, ABl. Nr. L 135 vom 22.05.2019 S. 27.
 (5) Im Sinn dieses Bundesgesetzes sind
 - 1. Binnengrenzen: die Grenzen Österreichs mit anderen Vertragsstaaten (§ 2 Abs. 4 Z 7) sowie die österreichischen Flugplätze für Binnenflüge und die österreichischen Häfen für Binnenschifffahrt;
 - 2. Außengrenzen: die Grenzen Österreichs sowie die österreichischen Flugplätze und Häfen, soweit sie nicht Binnengrenzen sind;
@@ -340,7 +342,7 @@ den Vertretungsbehörden.
 (Anm.: Abs. 7 mit Ablauf des 30.6.2021 außer Kraft getreten)
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40205423","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 21","id":"NOR40239025","since":"2023-03-07","amended_by":"BGBl. I Nr. 206/2021"} -->
 
 **Allgemeine Voraussetzungen für die Erteilung von Visa D**
 § 21. (1) Visa gemäß § 20 Abs. 1 Z 1, 3 bis 5 und 8 bis 10 können einem Fremden auf Antrag erteilt werden, wenn
@@ -354,7 +356,7 @@ In den Fällen des § 20 Abs. 1 Z 4 und 5 hat die Vertretungsbehörde von der Vo
 - 3. der Fremde nicht über einen alle Risiken abdeckenden Krankenversicherungsschutz verfügt oder er im Gesundheitszeugnis gemäß § 23 eine schwerwiegende Erkrankung aufweist;
 - 4. der Fremde nicht über ausreichende eigene Mittel für seinen Unterhalt und in den Fällen des § 20 Abs. 1 Z 1, 3 und 7 bis 10 für die Wiederausreise verfügt;
 - 5. der Aufenthalt des Fremden zu einer finanziellen Belastung einer Gebietskörperschaft führen könnte, es sei denn, diese Belastung ergäbe sich aus der Erfüllung eines vor der Einreise bestehenden gesetzlichen Anspruchs;
-- 6. der Fremde im SIS zur Einreiseverweigerung ausgeschrieben ist;
+- 6. der Fremde im SIS zur Rückkehr oder zur Einreise- und Aufenthaltsverweigerung ausgeschrieben ist;
 - 7. der Aufenthalt des Fremden die öffentliche Ordnung oder Sicherheit gefährden würde;
 - 8. gegen den Fremden ein rechtskräftiges Einreise- oder Aufenthaltsverbot besteht, außer im Fall des § 26a (Visa zur Wiedereinreise) oder des § 27a (Wiedereinreise während der Gültigkeitsdauer eines Einreiseverbotes oder Aufenthaltsverbotes);
 - 9. der Aufenthalt des Fremden die Beziehungen der Republik Österreich zu einem anderen Staat beeinträchtigen würde;
@@ -1355,7 +1357,7 @@ Entzogene Identitätskarten sind dem Bundesamt unverzüglich vorzulegen. Sie ste
 (2) Das Reisedokument hat jedenfalls den Namen, das Geburtsdatum, die Größe und die Staatsangehörigkeit des Drittstaatsangehörigen sowie das Zielland der Reise zu enthalten. Die nähere Gestaltung des Reisedokumentes legt der Bundesminister für Inneres mit Verordnung fest.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40202936","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 98","id":"NOR40239026","since":"2023-03-07","amended_by":"BGBl. I Nr. 206/2021"} -->
 
 **12. Hauptstück**
 **Erkennungs- und Ermittlungsdienst**
@@ -1372,6 +1374,7 @@ Entzogene Identitätskarten sind dem Bundesamt unverzüglich vorzulegen. Sie ste
 notwendig und verhältnismäßig ist.
 (5) Im Falle einer Nichterteilung der Auskunft gemäß Abs. 4 hat der Verantwortliche den Betroffenen schriftlich über diese und die dafür maßgeblichen Gründe zu informieren, es sei denn, die Erteilung dieser Information würde den in Abs. 4 genannten Zwecken zuwiderlaufen. Diesfalls sind die für die Nichterteilung der Auskunft maßgeblichen Gründe mit Aktenvermerk festzuhalten.
 (6) Die Verfahrensdaten sind zu löschen, sobald sie nicht mehr benötigt werden, spätestens fünf Jahre nach Eintritt der Rechtskraft der Entscheidung.
+(7) Die Behörden nach Abs. 1 sind ermächtigt, dem SIRENE-Büro (§ 4 Abs. 1 des Bundeskriminalamt-Gesetzes, BGBl. I Nr. 22/2002) die nach diesem Bundesgesetz verarbeiteten personenbezogenen Daten zu übermitteln, soweit dies zum Zweck der Erfüllung der in der Verordnung SIS-Rückkehr und der Verordnung SIS-Grenze genannten Aufgaben erforderlich ist.
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR40202937","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
