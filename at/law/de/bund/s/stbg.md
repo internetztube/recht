@@ -451,9 +451,10 @@ die Staatsbürgerschaft verliert, es sei denn der andere Elternteil ist weiterhi
 (2) Örtlich zuständig ist jene Landesregierung, in deren Bereich die Person, auf die sich der Bescheid bezieht, ihren Hauptwohnsitz hat, sonst die Landesregierung, in deren Bereich die Evidenzstelle (§ 49 Abs. 2) liegt. Die Zuständigkeit zur Erstreckung der Verleihung richtet sich nach der Zuständigkeit zur Verleihung der Staatsbürgerschaft.
 
 ## § 39a
-<!-- {"label":"§ 39a","id":"NOR40235971","since":"2021-07-28","amended_by":"BGBl. I Nr. 162/2021"} -->
+<!-- {"label":"§ 39a","id":"NOR40239033","since":"2023-03-07","amended_by":"BGBl. I Nr. 206/2021"} -->
 
 § 39a. (1) Die Behörden nach diesem Bundesgesetz dürfen personenbezogene Daten nur verarbeiten, soweit dies zur Erfüllung der ihnen übertragenen Aufgaben erforderlich ist.
+(1a) Die Behörden nach diesem Bundesgesetz dürfen darüber hinaus personenbezogene Daten eines Fremden im Schengener Informationssystem ermitteln, soweit sie diese zur Entscheidung über den Erwerb der Staatsbürgerschaft durch Verleihung, durch Erstreckung der Verleihung oder durch Anzeige gemäß den §§ 57, 58c und 59 benötigen.
 (2) Hinsichtlich der Verarbeitung personenbezogener Daten nach diesem Bundesgesetz besteht kein Widerspruchsrecht gemäß Art. 21 DSGVO sowie kein Recht auf Einschränkung der Verarbeitung gemäß Art. 18 DSGVO. Darüber sind die Betroffenen in geeigneter Weise zu informieren.
 (3) Eine Auskunftserteilung gemäß Art. 15 DSGVO zur Verarbeitung personenbezogener Daten nach diesem Bundesgesetz hat zu unterbleiben, soweit dies
 - 1. zum Schutz der nationalen Sicherheit und Landesverteidigung,
