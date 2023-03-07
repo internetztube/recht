@@ -392,7 +392,7 @@ Abweichend von Z 3 sind Informationen betreffend ohne Befristung erworbene Recht
 - 11. Daten, die für die Einreise- und Aufenthaltsberechtigung und für die Zulässigkeit der Anhaltung in Schubhaft maßgeblich sind,
 - 12. Fahndungsdaten zur Festnahme nach diesem Bundesgesetz oder dem FPG,
 - 13. Lichtbilder,
-- 14. Papillarlinienabdrücke der Finger,
+- 14. Papillarlinienabdrücke,
 - 15. Unterschrift,
 - 16. verbale Beschreibung äußerlicher körperlicher Merkmale,
 - 17. Ergebnisse einer multifaktoriellen Untersuchung zur Altersdiagnose,
@@ -400,6 +400,7 @@ Abweichend von Z 3 sind Informationen betreffend ohne Befristung erworbene Recht
 - 19. die Sozialversicherungsnummer,
 - 20. Auflagen, Gebietsbeschränkungen, Anordnungen der Unterkunftnahme oder Wohnsitzbeschränkungen nach §§ 46a Abs. 2, 52a, 56, 57, 71 oder 77 FPG, §§ 12 Abs. 2, 15b oder 15c AsylG 2005 und
 - 21. das bereichsspezifische Personenkennzeichen (bPK).
+Darüber hinaus dürfen im Zentralen Fremdenregister Daten gemäß Art. 4 Abs. 1 der Verordnung SISRückkehr sowie Daten gemäß Art. 20 Abs. 2 der Verordnung SISGrenze, soweit sie nicht bereits unter Z 1 bis 21 fallen, gemeinsam verarbeitet werden.
 (2) Abfragen aus dem Fremdenregister sind nur zulässig, wenn der Fremde zumindest nach dem Namen, einer ihm zugeordneten Zahl, seinem Lichtbild oder einem Papillarlinienabdruck bestimmt wird. Für Zwecke des § 32 Abs. 2 dürfen als Anfragekriterium auch Daten zur Gültigkeit von Einreise- und Aufenthaltstiteln verwendet werden. Soweit nicht ein Papillarlinienabdruck als Auswahlkriterium verwendet wird, dürfen Papillarlinienabdrücke und die Unterschrift nur beauskunftet werden, wenn dies eine notwendige Voraussetzung für die Erfüllung einer behördlichen Aufgabe darstellt.
 (3) Personenbezogene Daten dritter Personen dürfen nur verarbeitet werden, wenn deren Auswählbarkeit aus der Gesamtmenge der gespeicherten Daten nicht vorgesehen ist. Dies steht einer Beauskunftung der Gesamtzahl der diese dritte Person betreffenden Datensätze samt einem Hinweis auf den jeweiligen Verantwortlichen dieser Verarbeitungen nicht entgegen, soweit dies nur im Rahmen der Verarbeitung der Daten eines Fremden erfolgt, auf den sich eine Amtshandlung unmittelbar bezieht.
 (4) Alphanumerische Daten, Lichtbilder, Papillarlinienabdrücke und Unterschriften sind physisch getrennt zu verarbeiten.
