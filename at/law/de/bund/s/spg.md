@@ -300,14 +300,15 @@ besteht. § 5 Abs. 3 StPO bleibt unberührt.
 (3) Die Sicherheitsbehörde hat Menschen, denen durch den Aufschub des Einschreitens ein Schaden entstanden ist, über diesen sowie über die ihnen gemäß § 92 Z 1 offenstehende Möglichkeit zu informieren.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40206145","since":"2018-08-15","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 24","id":"NOR40239007","since":"2023-03-07","amended_by":"BGBl. I Nr. 206/2021"} -->
 
 **Fahndung**
 § 24. (1) Den Sicherheitsbehörden obliegt die Ermittlung des Aufenhaltsortes eines Menschen, nach dem gesucht wird (Personenfahndung), weil
 - 1. eine Anordnung zur Festnahme nach Art. 4 Abs. 1, 2 oder 4 des Bundesverfassungsgesetzes über den Schutz der persönlichen Freiheit, BGBl. Nr. 684/1988, besteht;
 - 2. befürchtet wird, ein Abgängiger werde Selbstmord begehen oder sei Opfer einer Gewalttat oder eines Unfalles geworden;
 - 3. der Mensch auf Grund einer psychischen Beeinträchtigung hilflos ist oder Leben oder Gesundheit anderer ernstlich und erheblich gefährdet;
-- 4. ein Ersuchen gemäß § 162 Abs. 1 ABGB oder § 111c Außerstreitgesetz – AußStrG, BGBl. I Nr. 111/2013, vorliegt, an der Ermittlung des Aufenthaltes eines Minderjährigen mitzuwirken.
+- 4. ein Ersuchen gemäß § 162 Abs. 1 ABGB oder gemäß den §§ 107 Abs. 3 Z 4 oder 111c des Außerstreitgesetzes – AußStrG, BGBl. I Nr. 111/2003, vorliegt, an der Ermittlung des Aufenthaltes eines Minderjährigen mitzuwirken;
+- 5. ein Gericht zur Sicherung des Wohls eine Verfügung gemäß § 259 Abs. 4 ABGB getroffen hat.
 (2) Den Sicherheitsbehörden obliegt das Aufsuchen von Gegenständen, die einem Menschen durch einen gefährlichen Angriff gegen das Vermögen entzogen worden sind oder die für die Klärung eines gefährlichen Angriffes (§ 22 Abs. 3) benötigt werden (Sachenfahndung).
 
 ## § 25
@@ -423,7 +424,7 @@ besteht. § 5 Abs. 3 StPO bleibt unberührt.
 § 34. Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, von Menschen Auskunft zu verlangen, von denen anzunehmen ist, sie könnten in Fällen der ersten allgemeinen Hilfeleistungspflicht sachdienliche Hinweise über das Vorliegen einer Gefährdung und über die Gefahrenquelle geben. Die Ausübung von Zwangsgewalt zur Durchsetzung dieser Befugnis ist unzulässig.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40217789","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
+<!-- {"label":"§ 35","id":"NOR40239008","since":"2023-03-07","amended_by":"BGBl. I Nr. 206/2021"} -->
 
 **Identitätsfeststellung**
 § 35. (1) Die Organe des öffentlichen Sicherheitsdienstes sind zur Feststellung der Identität eines Menschen ermächtigt,
@@ -434,9 +435,10 @@ besteht. § 5 Abs. 3 StPO bleibt unberührt.
 - 3. wenn er sich anscheinend im Zustand der Hilflosigkeit befindet und die Feststellung der Identität für die Hilfeleistung erforderlich scheint;
 - 4. wenn der dringende Verdacht besteht, daß sich an seinem Aufenthaltsort Fremde befinden, die nicht zum Aufenthalt im Bundesgebiet berechtigt sind;
 - 5. wenn auf Grund bestimmter Tatsachen anzunehmen ist, es handle sich
-  - a) um einen abgängigen Minderjährigen (§ 162 Abs. 1 ABGB oder § 111c AußStrG) oder
+  - a) um einen abgängigen Minderjährigen (§ 162 Abs. 1 ABGB, §§ 107 Abs. 3 Z 4 oder 111c AußStrG) oder
   - b) um einen Menschen, der auf Grund einer psychischen Krankheit das Leben oder die Gesundheit anderer ernstlich und erheblich gefährdet oder
-  - c) um einen Untersuchungshäftling oder Strafgefangenen, der sich der Haft entzogen hat.
+  - c) um einen Untersuchungshäftling oder Strafgefangenen, der sich der Haft entzogen hat oder
+  - d) um einen Menschen, zu dessen Wohl ein Gericht eine Verfügung gemäß § 259 Abs. 4 ABGB getroffen hat;
 - 6. wenn nach den Umständen anzunehmen ist, der Betroffene habe im Zuge einer noch andauernden Reisebewegung die Binnengrenze überschritten oder werde sie überschreiten;
 - 7. wenn der Betroffene entlang eines vom internationalen Durchzugsverkehr benützten Verkehrsweges unter Umständen angetroffen wird, die für grenzüberschreitend begangene gerichtlich strafbare Handlungen typisch sind;
 - 8. wenn dies für die Verhängung eines Betretungsverbots nach § 36a oder eines Betretungs- und Annäherungsverbots nach § 38a sowie für die Überprüfung und Durchsetzung derselben notwendig ist;
@@ -912,7 +914,7 @@ Für die Übermittlung personenbezogener Daten für Zwecke der internationalen p
 Vor Abschluss des Vertrages durch den Bundesminister für Inneres ist der Datenschutzrat zu hören. Von der Behörde gemäß Abs. 1 Z 3a übermittelte Daten sowie vom Vertragspartner gemäß Z 4 angefertigte Protokolle sind vom Österreichischen Fußballbund und der Österreichischen Fußball-Bundesliga mit Ablauf eines gemäß Abs. 1 Z 3a verhängten Sportstättenbetretungsverbotes, spätestens aber nach Ablauf von zwei Jahren ab dem Zeitpunkt der Übermittlung zu löschen. Hat der jeweilige Vertragspartner innerhalb von sechs Monaten ab dem Zeitpunkt der Übermittlung kein Sportstättenbetretungsverbot gegen den Betroffenen verhängt, sind die Daten und Protokolle mit Ablauf dieser Frist zu löschen. Der Betroffene ist von der Sicherheitsbehörde von Datenübermittlungen nach Abs. 1 Z 3a schriftlich zu verständigen. Sicherheitsbehörden sind ermächtigt zu überprüfen, ob die Vertragspartner ihren Pflichten nach Z 1 bis 4 nachkommen. Kommt ein Vertragspartner einer Pflicht nach Z 1 bis 5 nicht nach, ist eine erneute Datenübermittlung an diesen erst nach Ablauf von drei Jahren ab Feststellung der Vertragsverletzung zulässig.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40239011","since":"2021-12-14","amended_by":"BGBl. I Nr. 206/2021"} -->
+<!-- {"label":"§ 57","id":"NOR40239012","since":"2023-03-07","amended_by":"BGBl. I Nr. 206/2021"} -->
 
 **Zentrale Informationssammlung; Zulässigkeit der Ermittlung, Verarbeitung und Übermittlung**
 § 57. (1) Soweit dies jeweils für die Erreichung des Zweckes der Datenverarbeitung erforderlich ist, dürfen die Sicherheitsbehörden als gemeinsam Verantwortliche Namen, Geschlecht, frühere Namen, Staatsangehörigkeit, Geburtsdatum, Geburtsort und Wohnanschrift, Namen der Eltern, Aliasdaten, das bereichsspezifische Personenkennzeichen (bPK, § 9 E-Government-Gesetz – E-GovG, BGBl. I Nr. 10/2004) sowie ein Lichtbild eines Menschen ermitteln und im Rahmen einer Zentralen Informationssammlung samt dem für die Speicherung maßgeblichen Grund, einer allenfalls vorhandenen Beschreibung des Aussehens eines Menschen und seiner Kleidung sowie einem Hinweis auf bereits vorhandene, gemäß § 75 Abs. 1 verarbeitete erkennungsdienstliche Daten und einem allenfalls erforderlichen Hinweis auf das gebotene Einschreiten für Auskünfte auch an andere Behörden gemeinsam verarbeiten, wenn
@@ -1054,7 +1056,7 @@ Namen, Geschlecht, frühere Namen, Geburtsdatum sowie Geburtsort und Wohnanschri
 (6) Soweit die Zulässigkeit einer Maßnahme nach diesem Hauptstück vom Verdacht abhängt, der Betroffene habe eine mit gerichtlicher Strafe bedrohte vorsätzliche Handlung begangen, bleibt diese Voraussetzung auch nach einer rechtskräftigen Verurteilung wegen der entsprechenden gerichtlich strafbaren Handlung (§ 16 Abs. 2) bestehen.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40202138","since":"2018-05-25","amended_by":"BGBl. I Nr. 29/2018"} -->
+<!-- {"label":"§ 65","id":"NOR40239009","since":"2023-03-07","amended_by":"BGBl. I Nr. 206/2021"} -->
 
 **Erkennungsdienstliche Behandlung**
 § 65. (1) Die Sicherheitsbehörden sind ermächtigt, einen Menschen, der im Verdacht steht, eine mit gerichtlicher Strafe bedrohte vorsätzliche Handlung begangen zu haben, erkennungsdienstlich zu behandeln, wenn er im Rahmen einer kriminellen Verbindung tätig wurde oder dies wegen der Art oder Ausführung der Tat oder der Persönlichkeit des Betroffenen zur Vorbeugung gefährlicher Angriffe erforderlich scheint.
@@ -1062,7 +1064,7 @@ Namen, Geschlecht, frühere Namen, Geburtsdatum sowie Geburtsort und Wohnanschri
 (3) Die Sicherheitsbehörden sind ermächtigt, Menschen erkennungsdienstlich zu behandeln, deren Identität gemäß § 35 Abs. 1 festgestellt werden muß, sofern eine Anknüpfung an andere Umstände nicht möglich ist oder unverhältnismäßig wäre.
 (4) Wer erkennungsdienstlich zu behandeln ist, hat an den dafür erforderlichen Handlungen mitzuwirken.
 (Anm.: Abs. 5 aufgehoben durch Art. 1 Z 59, BGBl. I Nr. 29/2018)
-(6) Die Sicherheitsbehörden sind ermächtigt, Namen, Geschlecht, frühere Namen, Geburtsdatum, Geburtsort, Staatsangehörigkeit, Namen der Eltern, Ausstellungsbehörde, Ausstellungsdatum und Nummer mitgeführter Dokumente, allfällige Hinweise über die Gefährlichkeit beim Einschreiten einschließlich besonderer Kategorien personenbezogener Daten, soweit deren Verarbeitung zur Wahrung lebenswichtiger Interessen erforderlich ist, und Aliasdaten eines Menschen (erkennungsdienstliche Identitätsdaten), den sie erkennungsdienstlich behandelt haben, zu ermitteln und zusammen mit den erkennungsdienstlichen Daten und mit dem für die Ermittlung maßgeblichen Grund zu verarbeiten. In den Fällen des Abs. 1 sind die Sicherheitsbehörden ermächtigt, eine Personsfeststellung vorzunehmen.
+(6) Die Sicherheitsbehörden sind ermächtigt, Namen, Geschlecht, frühere Namen, Geburtsdatum, Geburtsort, Staatsangehörigkeit, Namen der Eltern, Ausstellungsbehörde, Ausstellungsdatum, Nummer sowie eine Kopie mitgeführter Dokumente, allfällige Hinweise über die Gefährlichkeit beim Einschreiten einschließlich besonderer Kategorien personenbezogener Daten, soweit deren Verarbeitung zur Wahrung lebenswichtiger Interessen erforderlich ist, und Aliasdaten eines Menschen (erkennungsdienstliche Identitätsdaten), den sie erkennungsdienstlich behandelt haben, zu ermitteln und zusammen mit den erkennungsdienstlichen Daten und mit dem für die Ermittlung maßgeblichen Grund zu verarbeiten. In den Fällen des Abs. 1 sind die Sicherheitsbehörden ermächtigt, eine Personsfeststellung vorzunehmen.
 
 ## § 65a
 <!-- {"label":"§ 65a","id":"NOR40032763","since":"2002-10-01","amended_by":"BGBl. I Nr. 104/2002"} -->
