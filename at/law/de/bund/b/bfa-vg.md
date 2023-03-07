@@ -22,11 +22,11 @@ language_status: "official"
 § 1. Dieses Bundesgesetz regelt die allgemeinen Bestimmungen, die für alle Fremden, die sich in einem Verfahren vor dem Bundesamt für Fremdenwesen und Asyl (Bundesamt), vor den Vertretungsbehörden gemäß dem 11. Hauptstück des Fremdenpolizeigesetzes 2005 (FPG), BGBl. I Nr. 100, oder einem Verfahren gemäß § 3 Abs. 2 Z 1 bis 6 vor dem Bundesverwaltungsgericht befinden, gelten. Weitere Verfahrensbestimmungen im Asylgesetz 2005 (AsylG 2005), BGBl. I Nr. 100, und dem FPG bleiben davon unberührt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40202903","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40239013","since":"2023-03-07","amended_by":"BGBl. I Nr. 206/2021"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Im Sinne dieses Bundesgesetzes ist ein rechtmäßiger Aufenthalt: der Aufenthalt eines Fremden im Bundesgebiet gemäß § 31 Abs. 1 und 4 FPG.
-(2) Im Übrigen gelten die § 2 Abs. 1 Z 1, 2, 8, 10, 11, 13 bis 17, 18, 20 bis 20b, 25 und 27 und Abs. 2 AsylG 2005 und § 2 Abs. 3 und 4 Z 1, 2, 2a, 4, 5, 7, 11, 15, 18 und 24 sowie Abs. 5 Z 3 FPG.
+(2) Im Übrigen gelten die § 2 Abs. 1 Z 1, 2, 8, 10, 11, 13 bis 17, 18, 20 bis 20b, 25 und 27 und Abs. 2 AsylG 2005 und § 2 Abs. 3 und 4 Z 1, 2, 2a, 4, 5, 7, 11, 15, 18, 24, 26 und 27 sowie Abs. 5 Z 3 FPG.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40171227","since":"2015-07-20","amended_by":"BGBl. I Nr. 70/2015"} -->
@@ -373,7 +373,7 @@ Abweichend von Z 3 sind Informationen betreffend ohne Befristung erworbene Recht
 (7) Für in dem Zentralen Fremdenregister verarbeitete Daten gilt § 23 Abs. 6.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40239015","since":"2022-01-14","amended_by":"BGBl. I Nr. 206/2021"} -->
+<!-- {"label":"§ 27","id":"NOR40239018","since":"2023-03-07","amended_by":"BGBl. I Nr. 206/2021"} -->
 
 **Datenverarbeitung im Rahmen des Zentralen Fremdenregisters**
 § 27. (1) Im Zentralen Fremdenregister dürfen folgende personenbezogene Daten von Fremden gemeinsam verarbeitet werden:
@@ -494,12 +494,12 @@ das Bundesamt zum frühestmöglichen Zeitpunkt zu verständigen. Nach Maßgabe d
 (3) Der Bundesminister für Inneres hat nach einem Jahr nach Aufnahme der in Abs. 2 vorgesehenen Maßnahmen diese einer Zweckmäßigkeitsprüfung zu unterziehen und dem Datenschutzrat darüber zu berichten.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40202914","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 33","id":"NOR40239016","since":"2023-03-07","amended_by":"BGBl. I Nr. 206/2021"} -->
 
 **Internationaler Datenverkehr**
 § 33. (1) Sofern die Bundesregierung gemäß Art. 66 Abs. 2 B-VG zum Abschluss von Staatsverträgen ermächtigt ist, kann sie unter der Voraussetzung, dass Gegenseitigkeit gewährt wird, zwischenstaatliche Vereinbarungen über das Übermitteln von Daten gemäß §§ 27 oder 28 an bestimmte Empfänger abschließen. Hierbei ist die Übermittlung dieser Daten dem Bundesminister für Inneres vorzubehalten und vorzusehen, dass die Löschung übermittelter Daten unter denselben inhaltlichen Voraussetzungen wie im Inland erfolgt und dass Staatsangehörige der Vertragsstaaten vom Geltungsbereich dieser Vereinbarungen ausgenommen sind.
 (2) Personenbezogene Daten von Fremden, die auf Grund einer gemäß Abs. 1 abgeschlossenen Vereinbarung aus dem Ausland übermittelt wurden, dürfen in der Zentralen Verfahrensdatei (§ 28) und im Zentralen Fremdenregister (§ 26) nach Maßgabe der DSGVO verarbeitet werden.
-(3) Die Übermittlung personenbezogener Daten eines Fremden an den Herkunftsstaat ist gemäß Art. 49 Abs. 1 lit. d DSGVO zulässig, soweit es sich um Daten handelt, die zur Beschaffung einer Bewilligung gemäß § 46 Abs. 2a FPG oder zur Überprüfung der Erfüllung einer Verpflichtung gemäß § 46 Abs. 2 oder 2b FPG erforderlich sind.
+(3) Die Übermittlung personenbezogener Daten eines Fremden an den Herkunftsstaat oder einen sonstigen Drittstaat ist gemäß Art. 49 Abs. 1 lit. d DSGVO zulässig, soweit es sich um Daten handelt, die zur Beschaffung einer Bewilligung gemäß § 46 Abs. 2a FPG oder zur Überprüfung der Erfüllung einer Verpflichtung gemäß § 46 Abs. 2 oder 2b FPG erforderlich sind.
 (4) Die Übermittlung personenbezogener Daten eines Asylwerbers an den Herkunftsstaat ist, unbeschadet Abs. 5, nicht zulässig. Daten, die zur Beschaffung einer Bewilligung gemäß § 46 Abs. 2a FPG oder zur Überprüfung der Erfüllung einer Verpflichtung gemäß § 46 Abs. 2 oder 2b FPG erforderlich sind, dürfen jedoch gemäß Art. 49 Abs. 1 lit. d DSGVO übermittelt werden, wenn der Antrag – wenn auch nicht rechtskräftig – ab- oder zurückgewiesen worden ist oder dem Asylwerber ein faktischer Abschiebeschutz nicht zukommt. Der Umstand, dass ein Antrag auf internationalen Schutz gestellt wurde, darf bei einer solchen Übermittlung keinesfalls hervorkommen.
 (5) Die Übermittlung personenbezogener Daten an den Herkunftsstaat für Zwecke der Sicherheitspolizei und der Strafrechtspflege ist jedoch zulässig, wenn
 - 1. dieser ein sicherer Herkunftsstaat ist,
