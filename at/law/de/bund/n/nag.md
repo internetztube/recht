@@ -30,7 +30,7 @@ language_status: "official"
 - 3. nach § 24 FPG zur Ausübung einer bloß vorübergehenden Erwerbstätigkeit berechtigt sind, soweit dieses Bundesgesetz nicht anderes bestimmt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40205355","since":"2018-09-01","amended_by":"BGBl. I Nr. 56/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40239019","since":"2023-03-07","amended_by":"BGBl. I Nr. 206/2021"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Im Sinne dieses Bundesgesetzes ist
@@ -54,6 +54,9 @@ language_status: "official"
 (Anm.: Z 18 aufgehoben durch BGBl. I Nr. 87/2012)
 - 19. Freizügigkeitsrichtlinie: die Richtlinie 2004/38/EG über das Recht der Unionsbürger und ihrer Familienangehörigen, sich im Hoheitsgebiet der Mitgliedstaaten frei zu bewegen und aufzuhalten, zur Änderung der Verordnung (EWG) Nr. 1612/68 und zur Aufhebung der Richtlinien 64/221/EWG, 68/360/EWG, 72/194/EWG, 73/148/EWG, 75/34/EWG, 75/35/EWG, 90/364/EWG, 90/365/EWG und 93/96/EWG, ABl. Nr. L 158 vom 30.04.2004 S. 77 in der Fassung der Berichtigung ABl. Nr. L 229 vom 29.06.2004 S. 35;
 - 20. Freizügigkeitsabkommen EG-Schweiz: das Abkommen zwischen der Europäischen Gemeinschaft und ihren Mitgliedstaaten einerseits und der Schweizerischen Eidgenossenschaft andererseits über die Freizügigkeit, ABl. Nr. L 114 vom 30.04.2002 S. 6 und BGBl. III Nr. 133/2002;
+- 20a. Rückführungsrichtlinie: die Richtlinie 2008/115/EG über gemeinsame Normen und Verfahren in den Mitgliedstaaten zur Rückführung illegal aufhältiger Drittstaatsangehöriger, ABl. Nr. L 348 vom 24.12.2008 S. 98 ff.;
+- 20b. Verordnung SIS-Rückkehr: die Verordnung (EU) 2018/1860 über die Nutzung des Schengener Informationssystems für die Rückkehr illegal aufhältiger Drittstaatsangehöriger, ABl. Nr. L 312 vom 07.12.2018 S. 1;
+- 20c. Verordnung SIS-Grenze: die Verordnung (EU) 2018/1861 über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS) im Bereich der Grenzkontrollen, zur Änderung des Übereinkommens zur Durchführung des Übereinkommens von Schengen und zur Änderung und Aufhebung der Verordnung (EG) Nr. 1987/2006, ABI. Nr. L 312 vom 07.12.2018 S. 14, in der Fassung der Verordnung (EU) 2019/817, ABl. Nr. L 135 vom 22.05.2019 S. 27;
 - 21. DSGVO: die Verordnung (EU) Nr. 679/2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (DatenschutzGrundverordnung), ABl. L 119 vom 04.05.2016 S. 1, in der geltenden Fassung;
 - 22. Unions- oder multilaterale Programme mit Mobilitätsmaßnahmen: von der Europäischen Union oder der Republik Österreich finanzierte Programme, die die Mobilität von Drittstaatsangehörigen in der Europäischen Union oder in Österreich fördern.
 (2) Niederlassung ist der tatsächliche oder zukünftig beabsichtigte Aufenthalt im Bundesgebiet zum Zweck
@@ -185,14 +188,15 @@ betrauen und als dezentrale Informationszentren bezeichnen.
 (5) Ungültige, gegenstandslose oder erloschene Dokumente sind der Behörde abzuliefern. Jede Behörde, die eine Amtshandlung nach einem Bundesgesetz führt, ist ermächtigt, abzuliefernde Dokumente einzuziehen; Staatsbürgerschaftsbehörden sind hiezu verpflichtet. Ebenso sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, abzuliefernde Dokumente einzuziehen; diese sind der Behörde unverzüglich vorzulegen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40198392","since":"2017-10-19","amended_by":"BGBl. I Nr. 145/2017"} -->
+<!-- {"label":"§ 11","id":"NOR40239020","since":"2023-03-07","amended_by":"BGBl. I Nr. 206/2021"} -->
 
 **4. Hauptstück**
 **Allgemeine Voraussetzungen**
 **Allgemeine Voraussetzungen für einen Aufenthaltstitel**
 § 11. (1) Aufenthaltstitel dürfen einem Fremden nicht erteilt werden, wenn
 - 1. gegen ihn ein aufrechtes Einreiseverbot gemäß § 53 FPG oder ein aufrechtes Aufenthaltsverbot gemäß § 67 FPG besteht;
-- 2. gegen ihn eine Rückführungsentscheidung eines anderen EWR-Staates oder der Schweiz besteht;
+- 2. gegen ihn ein aufrechtes Einreiseverbot (Art. 3 Z 6 der Rückführungsrichtlinie) eines anderen EWR-Mitgliedstaats oder der Schweiz besteht;
+- 2a. gegen ihn eine Rückkehrentscheidung (Art. 3 Z 4 der Rückführungsrichtlinie) eines anderen EWR-Mitgliedstaats oder der Schweiz besteht;
 - 3. gegen ihn eine durchsetzbare Rückkehrentscheidung erlassen wurde und seit seiner Ausreise nicht bereits achtzehn Monate vergangen sind, sofern er nicht einen Antrag gemäß § 21 Abs. 1 eingebracht hat, nachdem er seiner Ausreiseverpflichtung freiwillig nachgekommen ist;
 - 4. eine Aufenthaltsehe, Aufenthaltspartnerschaft oder Aufenthaltsadoption (§ 30 Abs. 1 oder 2) vorliegt;
 - 5. eine Überschreitung der Dauer des erlaubten visumfreien oder visumpflichtigen Aufenthalts im Zusammenhang mit § 21 Abs. 6 vorliegt oder
@@ -205,7 +209,7 @@ betrauen und als dezentrale Informationszentren bezeichnen.
 - 5. durch die Erteilung eines Aufenthaltstitels die Beziehungen der Republik Österreich zu einem anderen Staat oder einem anderen Völkerrechtssubjekt nicht wesentlich beeinträchtigt werden;
 - 6. der Fremde im Fall eines Verlängerungsantrages (§ 24) das Modul 1 der Integrationsvereinbarung gemäß § 9 Integrationsgesetz (IntG), BGBl. I Nr. 68/2017, rechtzeitig erfüllt hat, und
 - 7. in den Fällen der §§ 58 und 58a seit der Ausreise in einen Drittstaat gemäß § 58 Abs. 5 mehr als vier Monate vergangen sind.
-(3) Ein Aufenthaltstitel kann trotz Vorliegens eines Erteilungshindernisses gemäß Abs. 1 Z 3, 5 oder 6 sowie trotz Ermangelung einer Voraussetzung gemäß Abs. 2 Z 1 bis 7 erteilt werden, wenn dies zur Aufrechterhaltung des Privat- und Familienlebens im Sinne des Art. 8 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten (Europäische Menschenrechtskonvention – EMRK), BGBl. Nr. 210/1958, geboten ist. Bei der Beurteilung des Privat- und Familienlebens im Sinne des Art. 8 EMRK sind insbesondere zu berücksichtigen:
+(3) Ein Aufenthaltstitel kann trotz Vorliegens eines Erteilungshindernisses gemäß Abs. 1 Z 2a, 3, 5 oder 6 sowie trotz Ermangelung einer Voraussetzung gemäß Abs. 2 Z 1 bis 7 erteilt werden, wenn dies zur Aufrechterhaltung des Privat- und Familienlebens im Sinne des Art. 8 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten (Europäische Menschenrechtskonvention – EMRK), BGBl. Nr. 210/1958, geboten ist. Bei der Beurteilung des Privat- und Familienlebens im Sinne des Art. 8 EMRK sind insbesondere zu berücksichtigen:
 - 1. die Art und Dauer des bisherigen Aufenthalts und die Frage, ob der bisherige Aufenthalt des Drittstaatsangehörigen rechtswidrig war;
 - 2. das tatsächliche Bestehen eines Familienlebens;
 - 3. die Schutzwürdigkeit des Privatlebens;
@@ -406,14 +410,11 @@ Der Zeitraum zwischen Ablauf der Gültigkeitsdauer des letzten Aufenthaltstitels
 (4) Der Familienangehörige hat die Umstände nach Abs. 1 bis 3 der Behörde unverzüglich, längstens jedoch binnen einem Monat, bekannt zu geben.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40245634","since":"2022-10-01","amended_by":"BGBl. I Nr. 106/2022"} -->
+<!-- {"label":"§ 28","id":"NOR40239021","since":"2023-03-07","amended_by":"BGBl. I Nr. 206/2021"} -->
 
 **Rückstufung und Entziehung eines Aufenthaltstitels**
 § 28. (1) Liegen gegen einen Inhaber eines Aufenthaltstitels „Daueraufenthalt – EU“ (§ 45) die Voraussetzungen des § 52 Abs. 5 FPG für die Erlassung einer Rückkehrentscheidung vor, kann diese Maßnahme aber im Hinblick auf § 9 BFA-VG nicht verhängt werden, hat die Behörde das Ende des unbefristeten Niederlassungsrechts mit Bescheid festzustellen und von Amts wegen einen befristeten Aufenthaltstitel „Rot-Weiß-Rot – Karte plus“ auszustellen (Rückstufung).
-(2) Drittstaatsangehörigen, die im Besitz eines Aufenthaltstitels sind, kann dieser entzogen werden, wenn gegen sie eine rechtskräftige, vollstreckbare Rückführungsentscheidung (Aufenthaltsverbot) eines anderen EWR-Mitgliedstaates vorliegt, der mit einer akuten Gefahr für die öffentliche Sicherheit und Ordnung oder nationale Sicherheit begründet wird und das Aufenthaltsverbot
-- 1. auf der strafrechtlichen Verurteilung einer mit mindestens einjähriger Freiheitsstrafe bedrohten vorsätzlichen Straftat beruht;
-- 2. erlassen wurde, weil ein begründeter Verdacht besteht, dass der Drittstaatsangehörige Straftaten nach Z 1 begangen habe oder konkrete Hinweise bestehen, dass er solche Straftaten im Hoheitsgebiet eines EWR-Mitgliedstaates plante, oder
-- 3. erlassen wurde, weil der Drittstaatsangehörige gegen die Einreise- und Aufenthaltsbestimmungen des Entscheidungsstaates verstoßen hat.
+(2) Drittstaatsangehörigen, die im Besitz eines Aufenthaltstitels sind, kann dieser entzogen werden, wenn auf Grund der im Rahmen eines Konsultationsverfahrens gemäß Art. 10 bis 12 der Verordnung SIS-Rückkehr oder Art. 28 bis 30 der Verordnung SIS-Grenze ausgetauschten Informationen eine Gefahr für die öffentliche Sicherheit und Ordnung oder nationale Sicherheit vorliegt.
 (3) Die Entziehung des Aufenthaltstitels nach Abs. 2 ist unzulässig, wenn durch die Vollstreckung der Rückführungsentscheidung Art. 2 und 3 EMRK, das Protokoll Nr. 6 zur Konvention zum Schutze der Menschenrechte und Grundfreiheiten über die Abschaffung der Todesstrafe, BGBl. Nr. 138/1985, oder das Protokoll Nr. 13 zur Konvention zum Schutze der Menschenrechte und Grundfreiheiten über die vollständige Abschaffung der Todesstrafe, BGBl. III Nr. 22/2005, verletzt würde.
 (4) Würde durch die Entziehung des Aufenthaltstitels nach Abs. 2 in das Privat- oder Familienleben des Fremden eingegriffen werden, so ist diese Entziehung nur zulässig, wenn dies zur Erreichung der im Art. 8 Abs. 2 EMRK genannten Ziele dringend geboten ist.
 (5) Aufenthaltstitel sind zu entziehen, wenn die besonderen Erteilungsvoraussetzungen des 2. Teiles nicht mehr vorliegen. Von einer Entziehung kann abgesehen werden, wenn ein Fall des § 27 Abs. 1 bis 3 vorliegt oder dem Fremden im Rahmen eines Zweckänderungsverfahrens (§ 26) ein anderer Aufenthaltstitel zu erteilen ist. § 10 Abs. 3 Z 1 gilt.
@@ -492,10 +493,10 @@ notwendig und verhältnismäßig ist.
 (3) Die Behörde hat einen Fremden, den sie einer erkennungsdienstlichen Behandlung zu unterziehen hat, unter Bekanntgabe des maßgeblichen Grundes formlos hiezu aufzufordern. Kommt der Betroffene der Aufforderung nicht nach, ist er schriftlich, unter Hinweis auf die Folgen einer mangelnden Mitwirkung, ein weiteres Mal zur Vornahme der erkennungsdienstlichen Behandlung aufzufordern.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40202976","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 36","id":"NOR40239022","since":"2023-03-07","amended_by":"BGBl. I Nr. 206/2021"} -->
 
 **Zentrale Verfahrensdatei**
-(Anm.: § 36.) (1) Die Behörden nach diesem Bundesgesetz und die Verwaltungsgerichte der Länder sind als gemeinsam Verantwortliche gemäß Art. 4 Z 7 in Verbindung mit Art. 26 Abs. 1 DSGVO ermächtigt, die von ihnen ermittelten Informationen zum Verfahrensstand (Verfahrensdaten), insbesondere über Anträge, Entscheidungen und Rechtsmittel, gemeinsam in der Art zu verarbeiten, dass jeder Verantwortliche auch auf jene Daten in der Datenverarbeitung Zugriff hat, die dieser von den anderen Verantwortlichen zur Verfügung gestellt wurden (Zentrale Verfahrensdatei). Die Verarbeitung der Verfahrensdaten durch die Verwaltungsgerichte der Länder erfolgt im Rahmen der Justizverwaltung.
+§ 36. (1) Die Behörden nach diesem Bundesgesetz und die Verwaltungsgerichte der Länder sind als gemeinsam Verantwortliche gemäß Art. 4 Z 7 in Verbindung mit Art. 26 Abs. 1 DSGVO ermächtigt, die von ihnen ermittelten Informationen zum Verfahrensstand (Verfahrensdaten), insbesondere über Anträge, Entscheidungen und Rechtsmittel, gemeinsam in der Art zu verarbeiten, dass jeder Verantwortliche auch auf jene Daten in der Datenverarbeitung Zugriff hat, die dieser von den anderen Verantwortlichen zur Verfügung gestellt wurden (Zentrale Verfahrensdatei). Die Verarbeitung der Verfahrensdaten durch die Verwaltungsgerichte der Länder erfolgt im Rahmen der Justizverwaltung.
 (2) Die Erfüllung von Auskunfts-, Informations-, Berichtigungs-, Löschungs- und sonstigen Pflichten nach den Bestimmungen der DSGVO gegenüber dem Betroffenen obliegt jedem Verantwortlichen hinsichtlich jener Daten, die im Zusammenhang mit den von ihm geführten Verfahren verarbeitet werden. Nimmt ein Betroffener unter Nachweis seiner Identität ein Recht nach der DSGVO gegenüber einem gemäß dem ersten Satz unzuständigen Verantwortlichen wahr, ist er an den zuständigen Verantwortlichen zu verweisen.
 (3) Der Bundesminister für Inneres übt die Funktion des Auftragsverarbeiters gemäß Art. 4 Z 8 in Verbindung mit Art. 28 Abs. 1 DSGVO aus. Er ist in dieser Funktion verpflichtet, die Datenschutzpflichten gemäß Art. 28 Abs. 3 lit. a bis h DSGVO wahrzunehmen. Zudem ist er berechtigt, weitere Auftragsverarbeiter in Anspruch zu nehmen.
 (4) Die Behörden nach diesem Bundesgesetz und die Verwaltungsgerichte der Länder sind ermächtigt, vom Bundesamt für Fremdenwesen und Asyl, vom Bundesverwaltungsgericht und von den Landespolizeidirektionen verarbeitete Verfahrensdaten zu ermitteln, wenn dies zur Erfüllung ihrer Aufgaben unbedingt erforderlich ist. Die Ermittlung der Verfahrensdaten durch die Verwaltungsgerichte der Länder erfolgt im Rahmen der Justizverwaltung.
@@ -503,6 +504,7 @@ notwendig und verhältnismäßig ist.
 (6) Für in der Zentralen Verfahrensdatei verarbeitete Daten gilt § 34 Abs. 6. Löschungspflichten nach anderen bundes- oder landesgesetzlichen Vorschriften bleiben unberührt.
 (7) Die Behörden nach diesem Bundesgesetz sind ermächtigt, die in der Zentralen Verfahrensdatei verarbeiteten Daten zum Wohnsitz des Fremden durch regelmäßigen und automatischen Abgleich mit den im Zentralen Melderegister verarbeiteten Daten zu aktualisieren. Dabei ist nach Maßgabe der technischen Möglichkeiten das Verfahren gemäß § 16c des Meldegesetzes 1991 anzuwenden.
 (8) Protokolldaten über tatsächlich durchgeführte Verarbeitungsvorgänge, wie insbesondere Änderungen, Abfragen und Übermittlungen, sind drei Jahre lang aufzubewahren.
+(9) Die Behörden nach diesem Bundesgesetz sind ermächtigt, dem SIRENE-Büro (§ 4 Abs. 1 des Bundeskriminalamt-Gesetzes, BGBl. I Nr. 22/2002) die nach diesem Bundesgesetz verarbeiteten personenbezogenen Daten zu übermitteln, soweit dies zum Zweck der Erfüllung der in der Verordnung SIS-Rückkehr und der Verordnung SIS-Grenze genannten Aufgaben erforderlich ist.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40202977","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
