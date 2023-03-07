@@ -13,14 +13,19 @@ language_status: "official"
 # EU – Polizeikooperationsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40226986","since":"2020-11-15","amended_by":"BGBl. I Nr. 117/2020"} -->
+<!-- {"label":"§ 1","id":"NOR40239041","since":"2023-03-07","amended_by":"BGBl. I Nr. 206/2021"} -->
 
 **1. Teil**
 **Allgemeines**
 **Anwendungsbereich**
-§ 1. (1) Dieses Bundesgesetz regelt die polizeiliche Kooperation zwischen den Sicherheitsbehörden und Sicherheitsbehörden der anderen Mitgliedstaaten der Europäischen Union sowie die erforderlichen Konkretisierungen für die Kooperation mit
+§ 1. (1) Dieses Bundesgesetz regelt die polizeiliche Kooperation zwischen den Sicherheitsbehörden und Sicherheitsbehörden der anderen Mitgliedstaaten der Europäischen Union und enthält die erforderlichen Durchführungsbestimmungen für die Kooperation mit
 - 1. der Agentur der Europäischen Union für die Zusammenarbeit auf dem Gebiet der Strafverfolgung (Europol) aufgrund der Verordnung (EU) 2016/794 über die Agentur der Europäischen Union für die Zusammenarbeit auf dem Gebiet der Strafverfolgung (Europol) und zur Ersetzung und Aufhebung der Beschlüsse 2009/371/JI, 2009/934/JI, 2009/935/JI, 2009/936/JI und 2009/968/JI, ABl. Nr. L 135 vom 24.05.2016 S. 53, (im Folgenden Europol-VO) und
 - 2. der Europäischen Agentur für die Grenz- und Küstenwache aufgrund der Verordnung (EU) 2019/1896 über die Europäische Grenz- und Küstenwache und zur Aufhebung der Verordnungen (EU) Nr. 1052/2013 und (EU) 2016/1624, ABl. Nr. L 295/1 vom 14.11.2019 S. 1, (im Folgenden Frontex-VO).
+(1a) Dieses Bundesgesetz enthält die erforderlichen Durchführungsbestimmungen aufgrund
+- 1. der Verordnung (EU) 2018/1860 über die Nutzung des Schengener Informationssystems für die Rückkehr illegal aufhältiger Drittstaatsangehöriger, ABl. Nr. L 312 vom 07.12.2018 S. 1, (im Folgenden SIS-VO Rückkehr);
+- 2. der Verordnung (EU) 2018/1861 über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS) im Bereich der Grenzkontrollen, zur Änderung des Übereinkommens zur Durchführung des Übereinkommens von Schengen und zur Änderung und Aufhebung der Verordnung (EG) Nr. 1987/2006, ABl. Nr. L 312 vom 07.12.2018 S. 14, in der Fassung der Verordnung (EU) 2019/817, ABl. Nr. L 135 vom 22.05.2019 S. 27, (im Folgenden SIS-VO Grenze);
+- 3. der Verordnung (EU) 2018/1862 über die Einrichtung, den Betrieb und die Nutzung des Schengener Informationssystems (SIS) im Bereich der polizeilichen Zusammenarbeit und der justiziellen Zusammenarbeit in Strafsachen, zur Änderung und Aufhebung des Beschlusses 2007/533/JI und zur Aufhebung der Verordnung (EG) Nr. 1986/2006 und des Beschlusses 2010/261/EU, ABl. Nr. L 312 vom 07.12.2018 S. 56, in der Fassung der Verordnung (EU) 2019/818, ABl. Nr. L 135 vom 22.05.2019 S. 85, (im Folgenden SIS-VO Polizei und Justiz);
+- 4. der Verordnung (EU) 2017/2226 über ein Einreise-/Ausreisesystem (EES) zur Erfassung der Ein- und Ausreisedaten sowie der Einreiseverweigerungsdaten von Drittstaatsangehörigen an den Außengrenzen der Mitgliedstaaten und zur Festlegung der Bedingungen für den Zugang zum EES zu Gefahrenabwehr- und Strafverfolgungszwecken und zur Änderung des Übereinkommens zur Durchführung des Übereinkommens von Schengen sowie der Verordnungen (EG) Nr. 767/2008 und (EU) Nr. 1077/2011, ABl. Nr. L 327 vom 09.12.2017 S. 20, in der Fassung der Verordnung (EU) 2018/1240, ABl. Nr. L 236 vom 19.09.2018 S. 1, (im Folgenden EES-VO).
 (2) Soweit dieses Bundesgesetz nicht ausdrücklich anderes bestimmt, gelten das Bundesgesetz über die internationale polizeiliche Kooperation (Polizeikooperationsgesetz – PolKG), BGBl. I Nr. 104/1997, das Sicherheitspolizeigesetz (SPG), BGBl. Nr. 566/1991, das Informationssicherheitsgesetz (InfoSiG), BGBl. I Nr. 23/2002, das Amtshaftungsgesetz, BGBl. Nr. 20/1949, und das Datenschutzgesetz (DSG), BGBl. I Nr. 165/1999. Die justizielle Zusammenarbeit nach dem Bundesgesetz über die justizielle Zusammenarbeit in Strafsachen mit den Mitgliedstaaten der Europäischen Union (EU-JZG), BGBl. I Nr. 36/2004, nach dem Auslieferungs- und Rechtshilfegesetz (ARHG), BGBl. Nr. 529/1979 oder nach zwischenstaatlichen Vereinbarungen bleibt unberührt.
 
 ## § 2
@@ -32,12 +37,13 @@ language_status: "official"
 - 2. Drittstaat: ein Staat, der nicht unter Z 1 fällt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40226987","since":"2020-11-15","amended_by":"BGBl. I Nr. 117/2020"} -->
+<!-- {"label":"§ 3","id":"NOR40239042","since":"2023-03-07","amended_by":"BGBl. I Nr. 206/2021"} -->
 
 **Haftung**
 § 3. (1) Soweit durch unrichtige oder unrechtmäßige Verarbeitung von Daten durch Europol in Österreich ein Schaden entstanden ist, haftet der Bund nach den Bestimmungen des Amtshaftungsgesetzes mit der Maßgabe, dass in jedem Fall das Landesgericht für Zivilrechtssachen Wien in erster Instanz zuständig ist.
 (2) Der Bund hat einem Mitgliedstaat auf dessen Verlangen jenen Betrag zu erstatten, den der Mitgliedstaat an die Geschädigten zu leisten hatte, wenn österreichische Organe des öffentlichen Sicherheitsdienstes bei einem Einsatz in diesem Mitgliedstaat einen Schaden verursacht haben. Verursachen Organe von Sicherheitsbehörden anderer Mitgliedsstaaten in Österreich einen Schaden und hat der Bund Schadenersatz nach dem Amtshaftungsgesetz zu leisten, ist dieser Betrag von jenem Mitgliedstaat einzufordern, dessen Organe den Schaden verursacht haben; dies gilt nicht für vom Bund ersetzte Schäden, die das Organ bei seinem Einsatz bei Massenveranstaltungen, Katastrophen und schweren Unglücksfällen verursacht hat. Verursachen Teammitglieder im Sinne des Art. 2 Z 17 der Frontex-VO in Österreich einen Schaden und hat der Bund Schadenersatz nach dem Amtshaftungsgesetz zu leisten, richtet sich die Einforderung des geleisteten Betrags nach Art. 84 Abs. 2 und 3 der Frontex-VO.
-(3) Soweit durch unrichtige oder unrechtmäßige Verarbeitung von Daten im Schengener Informationssystem durch seine Organe ein Schaden entstanden ist, haftet der Bund nach den Bestimmungen des Amtshaftungsgesetzes. Gleiches gilt für Schäden, die durch einen dem Bund zuzurechnenden Zugriff auf das Schengener Informationssystem verursacht worden sind. Soweit dem Bund aus dem Zugriff eines am Schengener Informationssystem teilnehmenden Staates auf das Schengener Informationssystem ein Schaden entstanden ist, hat der Bund bei diesem Mitgliedstaat Regress zu nehmen.
+(3) Soweit durch eine rechtswidrige Verarbeitung personenbezogener Daten im Schengener Informationssystem oder durch eine andere gegen die SIS-VO Rückkehr, die SIS-VO Grenze oder die SIS-VO Polizei und Justiz verstoßende Handlung durch seine Organe ein Schaden entstanden ist, haftet der Bund nach den Bestimmungen des Amtshaftungsgesetzes. Gleiches gilt für Schäden, die durch einen dem Bund zuzurechnenden Zugriff auf das Schengener Informationssystem verursacht worden sind.
+(4) Soweit durch eine rechtswidrige Verarbeitung personenbezogener Daten im Einreise-/Ausreisesystem oder durch eine andere gegen die EES-VO verstoßende Handlung durch seine Organe ein Schaden entstanden ist, haftet der Bund nach den Bestimmungen des Amtshaftungsgesetzes. Gleiches gilt für Schäden, die durch einen dem Bund zuzurechnenden Zugriff auf das Einreise-/Ausreisesystem verursacht worden sind.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40203045","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
@@ -197,140 +203,50 @@ zu verwenden.
 (2) Liegen Anhaltspunkte vor, wonach im VIS verarbeitete Daten unrichtig oder unrechtmäßig gespeichert sein könnten, so ist jene Stelle davon in Kenntnis zu setzen, die die Daten in das VIS eingegeben hat.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40217593","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 33","id":"NOR40239043","since":"2023-03-07","amended_by":"BGBl. I Nr. 206/2021"} -->
 
 **5. Teil**
 **Schengener Informationssystem**
-**Schengener Informationssystem**
-§ 33. (1) Der Bundesminister für Inneres führt als Verantwortlicher im Sinne des § 36 Abs. 2 Z 8 DSG zum Zweck der Ausschreibung von Personen und Sachen eine zentrale Datenverarbeitung, das nationale Schengener Informationssystem (N.SIS II). Er hat diese Daten anderen Mitgliedstaaten im Wege des zentralen Schengener Informationssystems (zentrales SIS II) zur Verfügung zu stellen. Er ist ermächtigt, Ausschreibungen der zuständigen Stellen anderer Mitgliedstaaten im Wege des zentralen Schengener Informationssystems zu ermitteln und mit den anderen Daten im N.SIS II zu verarbeiten.
-(2) Im Schengener Informationssystem dürfen nur folgende Daten zu Personen verarbeitet werden:
-- 1. Familienname(n) und Vorname(n), Geburtsname(n) und frühere(r) Name(n) sowie Aliasnamen;
-- 2. besondere unveränderliche körperliche Merkmale;
-- 3. Geburtsort und -datum;
-- 4. Geschlecht;
-- 5. Lichtbilder;
-- 6. Fingerabdrücke;
-- 7. Staatsangehörigkeit(en);
-- 8. der Hinweis, ob die Person bewaffnet oder gewalttätig ist oder ob sie entflohen ist;
-- 9. Ausschreibungsgrund;
-- 10. ausschreibende Behörde;
-- 11. eine Bezugnahme auf die Entscheidung, die der Ausschreibung zu Grunde liegt;
-- 12. zu ergreifende Maßnahme;
-- 13. Verknüpfungen zu anderen Ausschreibungen im System;
-- 14. die Art der Straftat.
-(3) Fingerabdrücke und Lichtbilder dürfen nur zur Überprüfung der Identität nach einer alphanumerischen Abfrage verarbeitet werden. Darüber hinaus dürfen Fingerabdrücke, soweit die technischen und unionsrechtlichen Voraussetzungen dafür bestehen, auch als Auswahlkriterium für eine Abfrage verarbeitet werden.
-(4) Ausschreibungen müssen jedenfalls die Angaben zu Abs. 2 Z 1, 4 und 12 und zutreffendenfalls Z 11 enthalten. Darüber hinaus sind alle in Abs. 2 genannten Datenarten anzuführen, soweit sie vorhanden sind.
-(5) Ausschreibungen im Schengener Informationssystem dürfen nur vorgenommen werden, wenn dies im Hinblick auf die Maßnahme unbedingt geboten erscheint (§ 29 SPG).
-(6) Abgesehen von den Sicherheitsbehörden und dem Bundesamt für Fremdenwesen und Asyl sowie unbeschadet der der Bundesfinanzverwaltung nach sonstigen Rechtsvorschriften eingeräumten Abfrageberechtigungen darf eine Abfrageberechtigung im Wege des Datenfernverkehrs nur dem Bundesminister für Justiz sowie den ordentlichen Gerichten und Staatsanwaltschaften für Zwecke eines Strafverfahrens eingeräumt werden, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist.
-(7) Daten, die gemäß Abs. 1 verarbeitet werden, dürfen von Sicherheitsbehörden nicht an Behörden von Drittstaaten oder internationalen Organisationen übermittelt werden.
-(8) Über die in Abs. 2 genannten Datenarten hinaus dürfen keine personenbezogenen Daten verarbeitet werden, welche die rassische Herkunft, politische Anschauungen oder religiöse oder andere Überzeugungen erkennen lassen oder die Gesundheit oder das Sexualleben betreffen.
+**Nationales Schengener Informationssystem**
+§ 33. Der Bundesminister für Inneres führt als Verantwortlicher im Sinne des § 36 Abs. 2 Z 8 DSG zum Zweck der Ausschreibung von Personen und Sachen das nationale Schengener Informationssystem (N.SIS) als zentrale Datenverarbeitung nach Art. 4 Abs. 1 lit. b der SIS-VO Polizei und Justiz sowie nach Art. 4 Abs. 1 lit. b der SIS-VO Grenze.“
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40148917","since":"2013-04-09","amended_by":"BGBl. I Nr. 65/2013"} -->
+<!-- {"label":"§ 34","id":"NOR40239044","since":"2023-03-07","amended_by":"BGBl. I Nr. 206/2021"} -->
 
 **Zusatzinformationen**
-§ 34. (1) Die Sicherheitsbehörden stellen dem Bundesminister für Inneres im Wege des Sirene-Büros alle Unterlagen zur Verfügung, die den Ausschreibungen im Schengener Informationssystem zu Grunde liegen.
-(2) Soweit Sicherheitsbehörden anderer Mitgliedstaaten Zusatzinformationen zu Ausschreibungen der Sicherheitsbehörden benötigen, werden diese vom Sirene-Büro auf Grund der Unterlagen gemäß Abs. 1 erteilt.
-(3) Erfolgt der Austausch von Zusatzinformationen automationsunterstützt, sind personenbezogene Daten zu löschen, wenn sie für den verfolgten Zweck nicht mehr benötigt werden. Sie sind jedenfalls spätestens ein Jahr nach der Löschung der entsprechenden Ausschreibung zu löschen.
-(4) § 33 Abs. 8 gilt auch für Zusatzinformationen.
+§ 34. Die Sicherheitsbehörden stellen dem Bundesminister für Inneres im Wege des Sirene-Büros alle Unterlagen zur Verfügung, die den Ausschreibungen im Schengener Informationssystem zu Grunde liegen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40154674","since":"2014-01-01","amended_by":"BGBl. I Nr. 161/2013"} -->
+<!-- {"label":"§ 35","id":"NOR40239045","since":"2023-03-07","amended_by":"BGBl. I Nr. 206/2021"} -->
 
-**Ausschreibung von Personen zum Zwecke der Übergabe oder Auslieferung**
-§ 35. (1) Der Bundesminister für Inneres ist ermächtigt, auf Ersuchen der ordentlichen Gerichte oder Staatsanwaltschaften Daten zu Personen im Schengener Informationssystem zu verarbeiten, nach denen mit Europäischem Haftbefehl zum Zwecke der Übergabe oder nach denen für Zwecke der Auslieferung gesucht wird.
-(2) Abs. 1 gilt auch für Personen, nach denen zum Zwecke der Übergabehaft mit Haftbefehl gefahndet wird, der auf Grund eines Übereinkommens zwischen der EU und einem Drittstaat, in dem eine Ausschreibung solcher Haftbefehle im Schengener Informationssystem vorgesehen ist, ausgestellt wurde.
-(3) Im Falle einer Ausschreibung auf Grund eines Europäischen Haftbefehls ist dieser in einer Kopie des Originals im Schengener Informationssystem zu verarbeiten.
-(4) Im Falle einer Ausschreibung zum Zweck der Übergabe- oder Auslieferungshaft sind den Behörden der anderen Mitgliedstaaten als Zusatzinformationen (§ 34) jedenfalls zu Verfügung zu stellen:
-- 1. die Identität und die Staatsangehörigkeit der gesuchten Person;
-- 2. Name, Adresse, Telefon- und Telefaxnummer sowie E-Mail-Adresse der ausstellenden ordentlichen Gerichte oder Staatsanwaltschaften;
-- 3. die Angabe, ob ein vollstreckbares Urteil, ein Haftbefehl oder eine andere vollstreckbare justizielle Entscheidung mit gleicher Rechtswirkung vorliegt;
-- 4. die Art und rechtliche Würdigung der Straftat;
-- 5. die Beschreibung der Umstände, unter denen die Straftat begangen wurde, einschließlich der Tatzeit, des Tatortes und der Art der Tatbeteiligung der gesuchten Person;
-- 6. im Fall eines rechtskräftigen Urteils die verhängte Strafe oder der für die betreffende Straftat im Ausstellungsmitgliedstaat gesetzlich vorgeschriebene Strafrahmen;
-- 7. soweit möglich, die anderen Folgen der Straftat.
-(5) Ist die Durchführung der Übergabe- oder Auslieferungshaft auf Grund anderer gesetzlicher Bestimmungen oder internationaler Verpflichtungen nicht möglich, so ist das Sirene-Büro jenes Mitgliedstaates, der die Ausschreibung veranlasst hat, zu ersuchen, die Ausschreibung entsprechend zu kennzeichnen. Solcher Art gekennzeichnete Ausschreibungen gelten als Ausschreibungen zur Aufenthaltsermittlung.
-(6) Einer Ausschreibung nach Abs. 1 und 2 kommen die Wirkungen einer Anordnung der Festnahme und ihrer Ausschreibung nach den Bestimmungen der Strafprozessordnung 1975 zu. Wird daher eine Person auf Grund einer Ausschreibung gemäß Abs. 1 oder 2 im Inland betreten, so ist sie unter unverzüglicher Verständigung der Staatsanwaltschaft festzunehmen, und in die Justizanstalt des zuständigen ordentlichen Gerichtes einzuliefern (§ 172 StPO).
-
-## § 36
-<!-- {"label":"§ 36","id":"NOR40113887","since":"2010-01-01"} -->
-
-**Behandlung von Ausschreibungen eines Mitgliedstaates zum Zwecke der Übergabe oder Auslieferung gesuchter Personen**
-§ 36. Ist eine Festnahme wegen einer die Festnahme ablehnenden gerichtlichen Entscheidung oder im Falle einer Ausschreibung zum Zwecke der Auslieferungshaft wegen einer noch nicht abgeschlossenen Prüfung nicht möglich, so ist die Ausschreibung als Ausschreibung zur Aufenthaltsermittlung zu behandeln.
-
-## § 37
-<!-- {"label":"§ 37","id":"NOR40148919","since":"2013-04-09"} -->
-
-**Ausschreibung von Abgängigen**
-§ 37. (1) Der Bundesminister für Inneres ist ermächtigt, in den in § 57 Abs. 1 Z 7 bis 9 SPG genannten Fällen Ausschreibungen auch im Schengener Informationssystem vorzunehmen.
-(2) Wird eine im Schengener Informationssystem von Sicherheitsbehörden eines anderen Staates als abgängig ausgeschriebene Person angetroffen, ist dem ausschreibenden Sirene-Büro der Aufenthalt des Abgängigen mitzuteilen. Ist die abgängige Person volljährig, bedarf die Mitteilung der Einwilligung des Aufgefundenen. Jedenfalls zulässig ist, das ausschreibende Sirene-Büro sowie die Person, die den Betroffenen als abgängig gemeldet hat, darüber zu informieren, dass die Person aufgefunden wurde, ohne dass dabei Angaben zum Aufenthaltsort mitgeteilt werden.
-
-## § 38
-<!-- {"label":"§ 38","id":"NOR40154675","since":"2014-01-01"} -->
-
-**Ausschreibung von Personen, die im Hinblick auf ihre Teilnahme an einem ordentlichen Gerichtsverfahren gesucht werden**
-§ 38. (1) Der Bundesminister für Inneres ist ermächtigt, auf Ersuchen der ordentlichen Gerichte oder Staatsanwaltschaften für Zwecke der Feststellung des Wohnsitzes oder des Aufenthalts Daten zu folgenden Personen im Schengener Informationssystem zu verarbeiten:
-- 1. die als Zeugen in einem gerichtlichen Strafverfahren gesucht werden;
-- 2. die als Beschuldigte, die im Rahmen eines Strafverfahrens wegen Taten, deretwegen sie verfolgt werden, vor ein ordentliches Gericht geladen sind oder die zum Zwecke der Ladung gesucht werden;
-- 3. denen ein Strafurteil oder andere Schriftstücke im Rahmen eines Strafverfahrens wegen Taten, deretwegen sie verfolgt werden, zuzustellen ist;
-- 4. denen als Verurteilte die Ladung zum Antritt einer gerichtlichen Freiheitsstrafe zugestellt werden muss.
-(2) Wird der Wohnsitz oder der Aufenthalt einer nach Abs. 1 ausgeschriebenen Person festgestellt, ist der ausschreibende Mitgliedstaat zu informieren und ihm der Wohnsitz oder der Aufenthalt bekanntzugeben.
+**Ausschreibung von Personen zum Zwecke der Übergabe oder Auslieferung nach Art. 26 der SIS-VO Polizei und Justiz**
+§ 35. Einer Ausschreibung nach Art. 26 der SIS-VO Polizei und Justiz kommen die Wirkungen einer Anordnung zur Festnahme und ihrer Ausschreibung nach den Bestimmungen der Strafprozeßordnung 1975 zu. Wird daher eine Person auf Grund einer Ausschreibung nach Art. 26 der SIS-VO Polizei und Justiz im Inland betreten, so ist sie unter unverzüglicher Verständigung der Staatsanwaltschaft festzunehmen und in die Justizanstalt des zuständigen ordentlichen Gerichtes einzuliefern (§ 172 StPO).
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40185321","since":"2016-08-01","amended_by":"BGBl. I Nr. 61/2016"} -->
+<!-- {"label":"§ 39","id":"NOR40239046","since":"2023-03-07","amended_by":"BGBl. I Nr. 206/2021"} -->
 
-**Ausschreibung von Personen und Sachen zum Zwecke der verdeckten Kontrolle**
-§ 39. (1) Der Bundesminister für Inneres ist ermächtigt, zur Aufklärung und Verfolgung gerichtlich strafbarer Handlungen sowie zur Abwehr gefährlicher Angriffe Personen für Zwecke einer verdeckten Kontrolle im Schengener Informationssystem auszuschreiben, wenn
-- 1. auf Grund bestimmter Tatsachen anzunehmen ist, dass eine Person eine mit beträchtlicher Strafe bedrohte Handlung nach dem Anhang I Teil A zum EU-JZG plant oder begeht, oder
-- 2. die Gesamtbeurteilung einer Person, insbesondere aufgrund der bisher von ihr begangenen Straftaten, erwarten lässt, dass sie künftig eine mit beträchtlicher Strafe bedrohte Handlung nach dem Anhang I Teil A zum EU-JZG begehen wird.
-(2) Ausschreibungen von Land-, Wasser- und Luftfahrzeugen und Containern für verdeckte Kontrollen im Schengener Informationssystem sind zulässig, wenn Anhaltspunkte dafür vorliegen, dass eine Verbindung zu den in Abs. 1 Z 1 und 2 angeführten Fällen besteht.
-(3) Bei Vorliegen einer Ausschreibung nach Abs. 1 sind die Sicherheitsbehörden ermächtigt, folgende Informationen verdeckt zu ermitteln und der ausschreibenden Stelle gesondert zu übermitteln:
-- 1. Daten zu den Insassen und Begleitpersonen des Land-, Wasser- oder Luftfahrzeuges, bei denen begründeterweise davon ausgegangen werden kann, dass sie mit den ausgeschriebenen Personen in Verbindung stehen;
-- 2. Reiseweg und Reiseziel;
-- 3. die Auffindung der ausgeschriebenen Person oder des ausgeschriebenen Land-, Wasser- oder Luftfahrzeuges oder Containers;
-- 4. nähere Umstände des Auffindens der Person oder des Land-, Wasser- oder Luftfahrzeuges oder Containers;
-- 5. Ort, Zeit oder Anlass der Kontrolle;
-- 6. Angaben zum benutzten Land-, Wasser- oder Luftfahrzeug oder zum benutzten Container;
-- 7. sowie über allenfalls mitgeführte Gegenstände.
-(4) Soweit im Schengener Informationssystem Ausschreibungen für gezielte Kontrollen aufscheinen, sind diese als Ausschreibungen zu verdeckten Kontrollen zu behandeln.
+**Ausschreibung von Personen und Sachen zum Zwecke der verdeckten Kontrolle nach Art. 36 der SIS-VO Polizei und Justiz**
+§ 39. (1) Der Bundesminister für Inneres ist ermächtigt, Personen und Sachen für Zwecke einer verdeckten Kontrolle im Sinne des Art. 36 der SIS-VO Polizei und Justiz im Schengener Informationssystem auszuschreiben.
+(2) Soweit im Schengener Informationssystem Ausschreibungen für Ermittlungsanfragen oder gezielte Kontrollen im Sinne des Art. 37 Abs. 4 und 5 der SIS-VO Polizei und Justiz aufscheinen, sind diese als Ausschreibungen zu verdeckten Kontrollen nach Art. 37 Abs. 3 der SIS-VO Polizei und Justiz zu behandeln.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40185322","since":"2016-08-01","amended_by":"BGBl. I Nr. 61/2016"} -->
+<!-- {"label":"§ 40","id":"NOR40239047","since":"2023-03-07","amended_by":"BGBl. I Nr. 206/2021"} -->
 
-**Ausschreibung von Sachen zur Sicherstellung oder Beweissicherung**
-§ 40. (1) Der Bundesminister für Inneres ist ermächtigt, Sachen im Schengener Informationssystem zur Fahndung auszuschreiben, wenn sie entweder zur Sicherstellung oder zur Beweissicherung in Strafverfahren gesucht werden.
-(2) Folgende Sachen können gemäß Abs. 1 ausgeschrieben werden:
-- 1. Kraftfahrzeuge mit einem Hubraum von mehr als 50 ccm, Wasserfahrzeuge und Luftfahrzeuge;
-- 2. Anhänger mit einem Leergewicht von mehr als 750 kg, Wohnwagen, industrielle Ausrüstungen, Außenbordmotoren und Container;
-- 3. Schusswaffen;
-- 4. gestohlene, unterschlagene oder sonst abhanden gekommene Blankodokumente;
-- 5. gestohlene, unterschlagene, sonst abhanden gekommene oder für ungültig erklärte ausgefüllte Identitätsdokumente wie insbesondere Pässe, Personalausweise, Führerscheine, Aufenthaltstitel und Reisedokumente;
-- 6. gestohlene, unterschlagene, sonst abhanden gekommene oder für ungültig erklärte Kfz-Zulassungsbescheinigungen und Kfz-Kennzeichen;
-- 7. Banknoten (Registriergeld);
-- 8. gestohlene, unterschlagene, sonst abhanden gekommene oder für ungültig erklärte Wertpapiere und Zahlungsmittel wie Schecks, Kreditkarten, Obligationen, Aktien und Anteilspapiere.
-(3) Ergibt eine Abfrage, dass eine Sachenfahndungsausschreibung von Sicherheitsbehörden eines anderen Mitgliedstaates vorliegt, so ist der ausschreibende Mitgliedstaat darüber zu informieren und es sind ihm die näheren Umstände bekannt zu geben. Hierfür ist auch die Übermittlung personenbezogener Daten nach § 33 Abs. 2 Z 1 zulässig. Liegt keine Sicherstellungsanordnung vor, so können die Sicherheitsbehörden von sich aus eine Sicherstellung für Zwecke des Strafverfahrens unter den Voraussetzungen des § 110 Abs. 3 StPO durchführen. Die weitere Vorgangsweise richtet sich diesfalls nach den Bestimmungen über die Sicherstellung oder die Beschlagnahme von Sachen im Strafverfahren. Für ungültig erklärte ausgefüllte ausländische Identitätsdokumente sind dem Betroffenen abzunehmen und der zuständigen Vertretungsbehörde zu übergeben.
-(4) Der Bundesminister für Inneres ist ermächtigt, Daten zu Sachen gemäß Abs. 2 Z 1, 2 und 6 mit Daten zugelassener Kraftfahrzeuge und Anhänger (§§ 37 ff KFG 1967), die in der zentralen Zulassungsevidenz gemäß § 47 Abs. 4 KFG 1967 verarbeitet werden, zu vergleichen.
-
-## § 41
-<!-- {"label":"§ 41","id":"NOR40148923","since":"2013-04-09"} -->
-
-**Speicherfristen**
-§ 41. Der Bundesminister für Inneres hat die in das Schengener Informationssystem eingegebenen österreichischen Ausschreibungen von Personen längstens alle drei Jahre ab ihrer Eingabe auf die Notwendigkeit der weiteren Speicherung hin zu überprüfen. Für Zwecke der verdeckten Kontrolle beträgt diese Frist in Bezug auf Personenausschreibungen ein Jahr und auf Sachenausschreibungen fünf Jahre. Ausschreibungen für Zwecke der Sicherstellung oder zur Beweissicherung in Strafverfahren sind längstens alle zehn Jahre daraufhin zu überprüfen, ob eine über diesen Zeitraum hinausgehende Speicherung erforderlich ist.
+**Maßnahmen aufgrund einer Ausschreibung von Sachen zur Sicherstellung oder Beweissicherung nach Art. 38 der SIS-VO Polizei und Justiz**
+§ 40. (1) Ergibt eine Abfrage eine Sachenfahndungsausschreibung nach Art. 38 der SIS-VO Polizei und Justiz von Sicherheitsbehörden eines anderen Mitgliedstaates und liegt keine Sicherstellungsanordnung vor, so können die Sicherheitsbehörden von sich aus eine Sicherstellung für Zwecke des Strafverfahrens unter den Voraussetzungen des § 110 Abs. 3 StPO durchführen. Die weitere Vorgangsweise richtet sich diesfalls nach den Bestimmungen über die Sicherstellung oder die Beschlagnahme von Sachen im Strafverfahren. Für ungültig erklärte ausgefüllte ausländische Identitätsdokumente sind dem Betroffenen abzunehmen und der zuständigen Vertretungsbehörde zu übergeben.
+(2) Der Bundesminister für Inneres ist ermächtigt, für Zwecke des Art. 45 der SIS-VO Polizei und Justiz auf Daten zugelassener Kraftfahrzeuge und Anhänger (§§ 37 ff KFG 1967), die in der zentralen Zulassungsevidenz gemäß § 47 Abs. 4 KFG 1967 verarbeitet werden, zuzugreifen.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40148924","since":"2013-04-09","amended_by":"BGBl. I Nr. 65/2013"} -->
+<!-- {"label":"§ 42","id":"NOR40239048","since":"2023-03-07","amended_by":"BGBl. I Nr. 206/2021"} -->
 
 **Richtigstellung und Ergänzung von Ausschreibungen**
-§ 42. (1) Änderungen, Ergänzungen, Richtigstellungen und Aktualisierungen von Daten im Schengener Informationssystem dürfen nur hinsichtlich der österreichischen Ausschreibungen durchgeführt werden.
-(2) Hat eine Sicherheitsbehörde Anhaltspunkte dafür, dass Daten einer Ausschreibung im Schengener Informationssystem unrichtig oder unrechtmäßig gespeichert wurden, teilt sie dies, soweit es sich um Ausschreibungen anderer Mitgliedstaaten handelt, diesen im Wege des Bundesministers für Inneres (Sirene-Büros des Bundeskriminalamtes) unverzüglich, jedoch längstens innerhalb von 10 Tagen, mit.
-(3) Kommen Anhaltspunkte hervor, die Zweifel an der eindeutigen Unterscheidbarkeit ausgeschriebener Personen aufkommen lassen, so sind die betreffenden Ausschreibungen um zusätzliche Informationen zu ergänzen. Zu diesem Zweck sind, soweit es sich nicht um eine vom Bundesminister für Inneres veranlasste Ausschreibung handelt, im Wege des Sirene-Büros Zusatzinformationen mit der ausschreibenden Stelle auszutauschen.
-(4) Besteht die Möglichkeit, dass eine Person die tatsächlich Gegenstand einer Ausschreibung ist, mit einer Person, deren Identität missbraucht wurde, verwechselt wird, kann mit ausdrücklicher Zustimmung der betroffenen Person die Ausschreibung um deren Namen, besondere unveränderliche körperliche Merkmale, Geburtsdatum und –ort, Geschlecht, Lichtbild, Fingerabdruck, Staatsangehörigkeit und Daten von Ausweisdokumenten ergänzt werden. Betroffene sind auf diese Möglichkeit hinzuweisen. Ihre Daten dürfen nur zur Feststellung, dass sie von der Ausschreibung nicht betroffen sind, verwendet werden.
+§ 42. Hat eine Sicherheitsbehörde Anhaltspunkte dafür, dass Daten einer Ausschreibung im Schengener Informationssystem unrichtig oder unrechtmäßig gespeichert wurden oder zu einer Ausschreibung relevante ergänzende oder geänderte Daten vorliegen, hat sie dies, soweit es sich um Ausschreibungen anderer Mitgliedstaaten handelt, dem Bundesminister für Inneres (Sirene-Büro des Bundeskriminalamtes) unverzüglich mitzuteilen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40203052","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 43","id":"NOR40239049","since":"2023-03-07","amended_by":"BGBl. I Nr. 206/2021"} -->
 
 **Auskunftsrecht**
-§ 43. Im Falle einer Auskunft nach § 44 DSG dürfen Daten, die von einem anderen Mitgliedstaat eingegeben wurden, nur mitgeteilt werden, wenn dem Mitgliedstaat, der die Daten eingegeben hat, Gelegenheit zur Stellungnahme über das Vorliegen einer Voraussetzung gemäß § 43 Abs. 4 DSG gegeben worden ist.
+§ 43. Im Falle einer Auskunft nach § 44 DSG zu Daten, die ein anderer Mitgliedstaat eingegeben hat, richtet sich die Vorgehensweise nach Art. 67 Abs. 2 der SIS-VO Polizei und Justiz oder nach Art. 53 Abs. 2 der SIS-VO Grenze. Im Übrigen gelten die §§ 43 Abs. 4 und 44 Abs. 2 und Abs. 3 DSG.
 
 ## § 44
 <!-- {"label":"§ 44","id":"NOR40113895","since":"2010-01-01"} -->
