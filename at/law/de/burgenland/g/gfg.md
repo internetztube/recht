@@ -87,11 +87,11 @@ Organe des Burgenländischen Gesundheitsfonds sind:
 - 3. der Intramurale Rat.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40019777","since":"2017-01-01"} -->
+<!-- {"label":"§ 7","id":"LBG40025368","since":"2023-03-08","amended_by":"LGBl. Nr. 15/2023"} -->
 
 **§ 7**
 **Geschäftsstelle**
-(1) Die Geschäftsstelle des Burgenländischen Gesundheitsfonds kann bei der Burgenländischen Krankenanstalten-Gesellschaft m. b. H. eingerichtet sein. Die Leitung kann der Geschäftsführerin oder dem Geschäftsführer der Burgenländischen Krankenanstalten-Gesellschaft m. b. H. obliegen. Die diesbezüglichen Festlegungen obliegen der Landesregierung.
+(1) (Anm.: entfallen mit LGBl. Nr. 15/2023)
 (2) Der Geschäftsstelle obliegt die Besorgung der laufenden Geschäfte des Burgenländischen Gesundheitsfonds, insbesondere die Vorbereitung und Vollziehung der Beschlüsse der Organe des Burgenländischen Gesundheitsfonds.
 (3) Der Geschäftsstelle obliegt ferner die Besorgung aller administrativen Angelegenheiten im Zusammenhang mit der leistungsorientierten Krankenanstaltenfinanzierung.
 
@@ -273,7 +273,7 @@ Weiters können der Österreichische Städtebund und die Interessenvertretungen 
 Der RSG und seine Änderungen sind vom Landeshauptmann nach einvernehmlicher Beschlussfassung in der Landes-Zielsteuerungskommission jedenfalls im Landesgesetzblatt sowie auf der Website der Landesregierung zu veröffentlichen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"LBG40025373","since":"2022-01-01","amended_by":"LGBl. Nr. 15/2023"} -->
+<!-- {"label":"§ 16","id":"LBG40025383","since":"2023-03-08","amended_by":"LGBl. Nr. 15/2023"} -->
 
 **§ 16**
 **Zusammensetzung des Intramuralen Rates**
@@ -319,10 +319,10 @@ Der Intramurale Rat hat folgende Aufgaben:
 - 5. Ausübung der Wirtschaftsaufsicht über die Krankenanstaltenträger, die durch Wirtschaftsprüfer nach dem Maßstab der einschlägigen handelsrechtlichen Vorschriften zu erfolgen hat.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG40019789","since":"2017-01-01"} -->
+<!-- {"label":"§ 19","id":"LBG40025374","since":"2023-03-08","amended_by":"LGBl. Nr. 15/2023"} -->
 
 **4. Abschnitt**
-**Informationspflicht, Aufsicht**
+**Informationspflicht, Aufsicht, Datenverarbeitung**
 **§ 19**
 **Informationspflicht gegenüber der Bundesgesundheitsagentur**
 Die Geschäftsstelle hat der Bundesgesundheitsagentur zu übermitteln:
@@ -349,6 +349,14 @@ Die Geschäftsstelle hat der Bundesgesundheitsagentur zu übermitteln:
 **§ 21**
 **Informationspflicht gegenüber der Sozialversicherung**
 Die Geschäftsstelle hat die Sozialversicherung laufend über die festgelegten vorläufigen und endgültigen Punktewerte im Bereich der leistungsorientierten Krankenanstaltenfinanzierung zu informieren.
+
+## § 21a
+<!-- {"label":"§ 21a","id":"LBG40025384","since":"2023-03-08","amended_by":"LGBl. Nr. 15/2023"} -->
+
+§ 21a
+**Datenverarbeitung durch den Burgenländischen Gesundheitsfonds**
+(1) Der Burgenländische Gesundheitsfonds ist als Verantwortlicher gemäß Art. 4 Z 7 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 314 vom 22.11.2016 S. 72, ermächtigt, zu Zwecken der Erstellung der regionalen Strukturpläne Gesundheit und der Qualitätssicherung einschließlich der Sicherstellung der Angelegenheiten der Zielsteuerung-Gesundheit auf Landesebene gemäß Art. 9 der Vereinbarungen gemäß Art. 15a B-VG Zielsteuerung-Gesundheit jene personenbezogenen Daten aus der Ärzteliste und der Ausbildungsstellenverwaltung gemäß § 27a Abs. 2 und 3 ÄrzteG 1998, BGBl. I Nr. 169/1998, in der Fassung des Gesetzes BGBl. I Nr. 172/2021, zu verarbeiten, die die Österreichische Ärztekammer gemäß § 27a ÄrzteG 1998 über standardisierte elektronische Schnittstellen zur Verfügung zu stellen hat.
+(2) Eine Ärztin oder einen Arzt betreffende personenbezogene Daten gemäß Abs. 1 sind zu löschen, sofern diese für die verfolgten Zwecke nicht mehr erforderlich sind, spätestens jedoch nach der Streichung dieser Ärztin oder dieses Arztes aus der Ärzteliste gemäß § 59 Abs. 3 ÄrzteG 1998, BGBl. I Nr. 169/1998, in der Fassung des Gesetzes BGBl. I Nr. 172/2021.
 
 ## § 22
 <!-- {"label":"§ 22","id":"LBG40019792","since":"2017-01-01"} -->
@@ -432,23 +440,27 @@ Für Entscheidungen der Schlichtungsstelle ist die einfache Mehrheit erforderlic
 zur Kenntnis zu bringen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"LBG40022686","since":"2020-01-01","amended_by":"LGBl. Nr. 53/2020"} -->
+<!-- {"label":"§ 28","id":"LBG40025378","since":"2023-03-08","amended_by":"LGBl. Nr. 15/2023"} -->
 
 **4. Hauptstück**
 **Schlussbestimmungen**
 **§ 28**
 **Verweisungen auf Bundes- und Landesgesetze**
 Die in diesem Gesetz enthaltenen Verweisungen auf Bundes- und Landesgesetze sind in folgender Fassung anzuwenden:
-- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2019
-- 2. Finanzausgleichsgesetz 2017 - FAG 2017, BGBl. I Nr. 116/2016, in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019
+- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 179/2022
+- 2. Finanzausgleichsgesetz 2017 - FAG 2017, BGBl. I Nr. 116/2016, in der Fassung des Bundesgesetzes BGBl. I Nr. 133/2022
 - 3. Gesundheits- und Sozialbereich-Beihilfengesetz - GSBG, BGBl. Nr. 746/1996, in der Fassung des Bundesgesetzes BGBl. I Nr. 104 /2019
 - 4. Burgenländisches Krankenanstaltengesetz 2000 - Bgld. KAG 2000, LGBl. Nr. 52/2000, in der geltenden Fassung.
 
 ## § 29
-<!-- {"label":"§ 29","id":"LBG40022687","since":"2020-01-01","amended_by":"LGBl. Nr. 53/2020"} -->
+<!-- {"label":"§ 29","id":"LBG40025379","since":"2023-03-08","amended_by":"LGBl. Nr. 15/2023"} -->
 
 **§ 29**
 **Übergangsbestimmung, Inkrafttreten, Außerkrafttreten**
 (1) Ein aufgrund des Burgenländischen Gesundheitswesengesetzes 2017 in der Fassung des Gesetzes LGBL. Nr. 6/2018 bestelltes Mitglied der Organe des BURGEF bleibt so lange Mitglied der aufgrund dieses Gesetzes eingerichteten Organe, bis für dieses ein anderes Mitglied bestellt wird. Dies gilt ebenso für Ersatzmitglieder, Koordinatorinnen oder Koordinatoren sowie für die oder den Vorsitzenden des Ausschusses der Gesundheitsplattform.
 (2) Dieses Gesetz tritt mit 1. Jänner 2017 in Kraft. Gleichzeitig tritt das Burgenländische Gesundheitswesengesetz 2013, LGBl. Nr. 73/2013, außer Kraft.
 (3) § 9 Abs. 1 Z 7, § 9 Abs. 2, § 12 Abs. 4, § 13 Abs. 4 und 5, § 16 Abs. 1 Z 5 und der Entfall der Z 6, § 27 Abs. 2 Z 4, § 28 Z 1 bis 3 und § 29 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 53/2020 treten mit 1. Jänner 2020 in Kraft.
+(4) In der Fassung des Gesetzes LGBl. Nr. 15/2023 treten in Kraft:
+- 1. § 1 Z 1, § 2 Abs. 2, § 11 Abs. 5 mit 1. Jänner 2021,
+- 2. die Einträge im Inhaltsverzeichnis zu den §§ 25, 26 und 27, § 1 Z 2, § 2 Abs. 3, § 9 Abs. 1 Z 10, § 12 Abs. 1 Z 6, § 15 Abs. 1, § 16 Abs. 1 Z 4, die Überschrift des § 25, § 25 Abs. 2 und 4, die Überschriften der §§ 26 und 27, § 27 Abs. 1, 2 und Abs. 3 Z 3 mit 1. Jänner 2022,
+- 3. die Einträge im Inhaltsverzeichnis zur Überschrift des 4. Abschnitts des 1. Hauptstücks und zu § 21a, § 16 Abs. 1 erster Satz sowie Z 2 und 6, die Überschrift des 4. Abschnitts des 1. Hauptstücks, § 21a samt Überschrift und § 28 Z 1 und 2 mit dem der Kundmachung folgenden Tag; gleichzeitig entfällt § 7 Abs. 1.
