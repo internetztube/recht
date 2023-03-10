@@ -13,7 +13,7 @@ language_status: "official"
 # Burgenländisches Heilvorkommen- und Kurortegesetz 1963
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40024931","since":"2023-01-01","amended_by":"LGBl. Nr. 61/2022"} -->
+<!-- {"label":"§ 1","id":"LBG40025488","since":"2023-03-10","amended_by":"LGBl. Nr. 21/2023"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
@@ -32,8 +32,8 @@ language_status: "official"
 (8) Neben den im Abs. 7 genannten Behandlungsarten ist auch die Anwendung solcher Zusatztherapien zulässig, die zur Ergänzung der Kurbehandlung nach ärztlicher Anordnung angewendet werden und bei denen nach dem Stand der medizinischen Wissenschaft davon auszugehen ist, daß die ärztliche Aufsicht über den Betrieb ausreicht, um schädliche Wirkungen auf das Leben oder die Gesundheit der behandelten Personen auszuschließen.
 (9) Die Verwendung von Produkten anderer Heilvorkommen im Rahmen von Zusatztherapien ist zulässig, wenn für diese Produkte eine Vertriebsbewilligung vorliegt.
 (10) Die Behandlung in Kuranstalten und Kureinrichtungen im Rahmen von Zusatztherapien hat nach den Grundsätzen und anerkannten Methoden der medizinischen Wissenschaft zu erfolgen.
-(11) Kurmittel im Sinne dieses Gesetzes sind Heilvorkommen, die für die Behandlung von Personen zur Anwendung kommen sowie Kuranwendungen.
-(12) Kuranwendungen im Sinne dieses Gesetzes sind alle Heilbehandlungen, unabhängig von der Kurmittelanwendung, sowie therapeutische Verfahren, die am Kurort zur Anwendung kommen. Allgemein medizinische Behandlungen ohne Bezug zur jeweiligen Kur sind davon ausgenommen.
+(11) Kurmittel im Sinne dieses Gesetzes sind Heilvorkommen, die für die Behandlung von Personen zur Anwendung kommen.
+(12) Kuranwendungen im Sinne dieses Gesetzes sind alle Heilbehandlungen sowie therapeutische Verfahren die am Kurort zur Anwendung kommen. Allgemeinmedizinische Behandlungen ohne Bezug zur jeweiligen Kur sind davon ausgenommen.
 (13) Unterkunftsgeber im Sinne dieses Gesetzes sind
 - 1. die natürliche oder juristische Person, die
   - a) in dem von ihr geführten Gewerbebetrieb, oder sonst in ihren Räumen (zB Privatzimmervermietung) oder als Verfügungsberechtigter über ein zum Campieren verwendetes Grundstück, oder
@@ -309,21 +309,21 @@ Staubgehalt und Verunreinigung der Luft müssen wenigstens durch eine gelegentli
 Wem die Bezeichnung „Kurfonds“, „Kurkommission“ oder „Kurverwaltung“ im Sinne dieses Gesetzes nicht zukommt, ist es verboten, diese Bezeichnung oder eine solche zu führen, die den Anschein erwecken könnte, dass es sich um einen Kurfonds, eine Kurkommission oder die Kurverwaltung im Sinne dieses Gesetzes handelt.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40024937","since":"2023-01-01","amended_by":"LGBl. Nr. 61/2022"} -->
+<!-- {"label":"§ 21","id":"LBG40025489","since":"2023-03-10","amended_by":"LGBl. Nr. 21/2023"} -->
 
 **§ 21**
 **Kurtaxe**
-(1) Zur Deckung der für das Kurwesen erforderlichen Ausgaben werden von den Kurgästen gemäß § 22 Abs. 1 und 2 Kurtaxen eingehoben. Touristische Gäste gemäß § 22 Abs. 4 unterliegen dem Burgenländischen Tourismusgesetz 2021 - Bgld. TG 2021, LGBl. Nr. 6/2021, in der geltenden Fassung, insbesondere den Regelungen zu den Ortstaxen gemäß §§ 20 und 21 Bgld. TG 2021.
+(1) Zur Deckung der für das Kurwesen erforderlichen Ausgaben werden von den Kurgästen gemäß § 22 Abs. 1 und 2 Kurtaxen eingehoben. Touristische Gäste gemäß § 22 Abs. 3 unterliegen dem Burgenländischen Tourismusgesetz 2021 - Bgld. TG 2021, LGBl. Nr. 6/2021, in der geltenden Fassung, insbesondere den Regelungen zu den Ortstaxen gemäß §§ 20 und 21 Bgld. TG 2021.
 (2) Die Kurtaxe gemäß Abs. 1 fließt zu 20% den Gemeinden, zu 60% dem Kurfonds sowie zu 20% der Burgenland Tourismus GmbH zu. Die Ortstaxe fließt gemäß Bgld. TG 2021 den Begünstigten gemäß Bgld. TG 2021 zu.
 (3) Die Kurtaxe darf nur für kurörtliche Belange, die Ausgestaltung, die Verbesserung der hygienischen und sanitären sowie der für die Wohlfahrt und das Vergnügen der Gäste bestimmten Einrichtungen sowie die Aufgaben gemäß § 17 Abs. 4 und die Aufgaben gemäß Bgld. TG 2021 verwendet werden.
 (4) Die Ortstaxe unterliegt den Bestimmungen des Bgld. TG 2021.
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG40024938","since":"2023-01-01","amended_by":"LGBl. Nr. 61/2022"} -->
+<!-- {"label":"§ 22","id":"LBG40025490","since":"2023-03-10","amended_by":"LGBl. Nr. 21/2023"} -->
 
 **§ 22**
 **Arten von Besuchern des Kurortes**
-(1) Als Kurgäste sind alle Besucher des Kurortes zu betrachten, die im Kurort gegen Entgelt beherbergt werden oder Kurmittel (gemäß § 1 Abs. 11) sowie Kuranwendungen (gemäß § 1 Abs. 12) in Anspruch nehmen. Diese Gäste sind zur Zahlung der Kurtaxe verpflichtet.
+(1) Kurgäste sind alle Besucher des Kurortes die Kurmittel (gemäß § 1 Abs. 11) oder Kuranwendungen (gemäß § 1 Abs. 12) in Anspruch nehmen, ungeachtet ob sie im Kurort gegen Entgelt beherbergt werden. Diese Gäste sind zur Zahlung der Kurtaxe verpflichtet.
 (2) Von ortsfremden Personen, die aus Anlass der medizinischen Rehabilitation oder Gesundheitsvorsorge in einer Sonderkrankenanstalt gemäß dem Burgenländischen Krankenanstaltengesetz 2000 - Bgld. KAG 2000, LGBl. Nr. 52/2000, in der geltenden Fassung, oder in einer Kuranstalt oder Kureinrichtung innerhalb des Kurortes nächtigen, ist die Kurtaxe gleichfalls einzuheben.
 (3) Touristische Gäste sind Besucher des Kurortes, die keine Kurmittel oder Kuranwendungen in Anspruch nehmen und weiters nicht in einer Kuranstalt, einer Kureinrichtung oder einer Sonderkrankenanstalt gemäß Bgld. KAG 2000 beherbergt werden.
 
