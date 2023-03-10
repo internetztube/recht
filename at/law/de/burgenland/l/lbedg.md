@@ -348,7 +348,7 @@ Die oder der Bedienstete hat, wenn es die dienstlichen Interessen erfordern, an 
 (4) Die oder der Bedienstete hat ihr oder ihm zur Verfügung gestellte Dienstkleidung, Dienstabzeichen, Dienstausweise und sonstige Sachbehelfe sorgsam zu behandeln.
 
 ## § 28
-<!-- {"label":"§ 28","id":"LBG40021775","since":"2020-01-01"} -->
+<!-- {"label":"§ 28","id":"LBG40025471","since":"2023-03-10","amended_by":"LGBl. Nr. 19/2023"} -->
 
 **3. Abschnitt**
 **Verwendung**
@@ -357,7 +357,7 @@ Die oder der Bedienstete hat, wenn es die dienstlichen Interessen erfordern, an 
 (1) Die Verwendungen sind gemäß Anlage 1 dem Gehaltsschema B1 „Verwaltung“ oder dem Gehaltsschema B2 „Gesundheit“, innerhalb der Schemata Berufsfamilien und innerhalb dieser Modellfunktionen mit dem dazugehörigen Gehaltsbändern beginnend mit der Ziffer 1 (niederwertigste Modellstelle) bis zur Ziffer 26 (höherwertigste Modellstelle) zugeordnet.
 (2) Die Landesregierung hat durch Verordnung die einzelnen Modellstellen innerhalb der Modellfunktionen festzulegen und zu einem Gehaltsschema und einem Gehaltsband zuzuordnen (Modellstellen-Verordnung). Für die Zuordnung der Modellstellen sind die Funktionsbeschreibungen der jeweiligen Modellfunktionen gemäß Anlage 1 heranzuziehen.
 (3) Die Landesregierung hat für die Modellfunktionen, ausgenommen jener der Berufsfamilie „Führung“ und der Berufsfamilie „Führung-Gesundheit“ im Gehaltsschema B1, durch Verordnung die für die Einreihung erforderliche Ausbildung und die facheinschlägige Erfahrung festzulegen (Zugangsverordnung), soweit die Voraussetzungen nicht durch Berufsgesetze geregelt sind. Die Facheinschlägigkeit ist anhand jener Tätigkeiten zu beurteilen, die mit der jeweiligen Modellfunktion verbunden sind.
-(4) Die Betrauung mit Arbeitsplätzen der Modellstellen der Modellfunktionen „Führung I“ und „Führung II“ des Gehaltsschemas B1 hat jeweils befristet auf fünf Jahre zu erfolgen.
+(4) Die Betrauung mit Arbeitsplätzen der Modellstellen der Modellfunktionen „Führung I“ und „Führung II“ des Gehaltsschemas B1 hat jeweils unbefristet oder befristet auf fünf Jahre zu erfolgen.
 (5) Bedienstete dürfen nur mit Arbeitsplätzen betraut werden, für die die gesetzlichen und die in der Zugangsverordnung gemäß Abs. 3 festgelegten Voraussetzungen der Modellstelle, der der Arbeitsplatz zugeordnet ist, erfüllt werden.
 (6) Sämtliche Dienstposten sind vom Dienstgeber nach Maßgabe der in Anlage 1 zu diesem Gesetz enthaltenen Beschreibungen der Modellfunktionen und der jeweils aktuellen Stellenbeschreibungen, Anforderungsprofilen und Organigrammen jeweils einer Berufsfamilie (Anlage 1), innerhalb dieser einer Modellfunktion einer konkreten Modellstelle zuzuordnen. Modellstellen sind abstrakte Stellen.
 
@@ -377,11 +377,12 @@ Diese Verwendungsbeschränkungen gelten auch im Verhältnis zwischen Bedienstete
 (3) Die Landesregierung kann Ausnahmen von den Verwendungsbeschränkungen des Abs. 2 genehmigen, wenn aus besonderen Gründen eine Beeinträchtigung dienstlicher Interessen nicht zu befürchten ist.
 
 ## § 30
-<!-- {"label":"§ 30","id":"LBG40021777","since":"2020-01-01"} -->
+<!-- {"label":"§ 30","id":"LBG40025472","since":"2023-03-10","amended_by":"LGBl. Nr. 19/2023"} -->
 
 **§ 30**
-**Ende der befristeten Betrauung mit einem Arbeitsplatz**
+**Ende der Betrauung mit einem Arbeitsplatz**
 (1) Endet der Zeitraum einer befristeten Betrauung mit einem Arbeitsplatz einer Modellstelle der Berufsfamilie „Führung“ oder der Berufsfamilie „Führung-Gesundheit“ des Gehaltsschemas B1 ohne Weiterbestellung oder wird die oder der Bedienstete vor dem Ablauf der Betrauungsdauer vom Arbeitsplatz abberufen, ist ihr oder ihm ein anderer Arbeitsplatz zuzuweisen. Die Wertigkeit des Arbeitsplatzes darf die Wertigkeit des Arbeitsplatzes vor der befristeten Betrauung nur mit schriftlicher Zustimmung der oder des Bediensteten unterschritten werden. Unterbleibt eine solche Zuweisung des Arbeitsplatzes, ist die oder der Bedienstete kraft Gesetzes unter Berücksichtigung der Dauer der befristeten Betrauung besoldungsmäßig so eingestuft, wie vor der befristeten Betrauung.
+(1a) Wird ein unbefristet betrauter Bediensteter einer Modellstelle der Berufsfamilie „Führung“ oder der Berufsfamilie „Führung-Gesundheit“ des Gehaltsschemas B1 vom Arbeitsplatz abberufen, ist ihr oder ihm ein anderer Arbeitsplatz zuzuweisen. Die Wertigkeit des Arbeitsplatzes darf die Wertigkeit des Arbeitsplatzes vor der unbefristeten Betrauung nur mit schriftlicher Zustimmung der oder des Bediensteten unterschritten werden. Unterbleibt eine solche Zuweisung des Arbeitsplatzes, ist die oder der Bedienstete kraft Gesetzes für die Dauer von drei Jahren besoldungsmäßig so eingestuft, wie vor der unbefristeten Betrauung.
 (2) Die oder der Bedienstete kann bei sonstiger Unwirksamkeit vor dem Ablauf der Betrauungsdauer vom Arbeitsplatz von Amts wegen nur dann abberufen werden, wenn ein wichtiges dienstliches Interesse (zB Organisationsänderung) daran besteht.
 (3) Abs. 1 gilt auch für weitere Verwendungsänderungen, die innerhalb von drei Jahren nach dem Enden der befristeten Betrauung mit einem Arbeitsplatz gemäß Abs. 1 oder nach der vorzeitigen Abberufung wirksam werden.
 
@@ -2022,7 +2023,7 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 14. Richtlinie 2019/1937/EU zum Schutz von Personen, die Verstöße gegen das Unionsrecht melden, ABl. Nr. L 305 vom 26.11.2019 S. 17.
 
 ## § 144
-<!-- {"label":"§ 144","id":"LBG40025431","since":"2023-01-01","amended_by":"LGBl. Nr. 16/2023"} -->
+<!-- {"label":"§ 144","id":"LBG40025422","since":"2023-03-10","amended_by":"LGBl. Nr. 19/2023"} -->
 
 **§ 144**
 **Inkrafttreten, Außerkrafttreten**
@@ -2044,6 +2045,7 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 (8) Das Inhaltsverzeichnis und § 105a in der Fassung des Gesetzes LGBl. Nr. 16/2023 treten rückwirkend mit 1. Jänner 2022 in Kraft und mit Ablauf des 31. Dezember 2023 außer Kraft.
 (9) § 116 Abs. 1 und die Anlage 2 in der Fassung des Gesetzes LGBl. Nr. 17/2023 treten mit 1. Jänner 2023 in Kraft.
 (10) Das Inhaltsverzeichnis, § 135 Abs. 7 und 8 und § 136a in der Fassung des Gesetzes LGBl. Nr. 18/2023 treten rückwirkend mit 1. Jänner 2023 in Kraft.
+(11) Das Inhaltsverzeichnis, § 28 Abs. 4, die Überschrift des § 30 und § 30 Abs. 1a in der Fassung des Gesetzes LGBl. Nr. 19/2023 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40022018","since":"2020-01-01"} -->
