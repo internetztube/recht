@@ -30,11 +30,12 @@ language_status: "official"
 Das Landeswappen des Burgenlandes ist in goldenem Schild ein roter, golden gekrönter und bewehrter, rot bezungter, widersehender Adler mit ausgebreiteten Schwingen, der auf einem schwarzen Felsen steht, in den Oberecken von zwei schwarzen, breitendigen Kreuzchen begleitet wird und dessen Brust mit einem dreimal von rot und kürsch gespaltenen und golden eingefaßten Schildchen belegt ist. Es kann in Farbe oder in Schwarz-Weiß geführt werden. Eine bildliche Darstellung des Landeswappens ist aus den einen Bestandteil dieses Gesetzes bildenden Anlagen 2 und 3 ersichtlich.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG12003934","since":"1991-03-05"} -->
+<!-- {"label":"§ 3","id":"LBG40025500","since":"2023-03-11","amended_by":"LGBl. Nr. 22/2023"} -->
 
 **§ 3**
 **Landessiegel des Burgenlandes**
-Das Landessiegel des Burgenlandes ist rund und weist das Landeswappen mit der Umschrift “Land Burgenland” auf.
+(1) Das Landessiegel des Burgenlandes ist rund und weist das Landeswappen mit der Umschrift “Land Burgenland” auf.
+(2) Dem Landessiegel entsprechende Hartdruck- und Farbstampiglien gelten als Siegel im Sinne des Abs. 1.
 
 ## § 4
 <!-- {"label":"§ 4","id":"LBG12003935","since":"1991-03-05"} -->
@@ -54,13 +55,13 @@ Die Landeshymne des Burgenlandes ist das Lied „Mein Heimatvolk, mein Heimatlan
 (2) Die Bezirksverwaltungsbehörde hat die Verwendung der Farben, das Hissen, Aufstellen, Anbringen oder Tragen der Flagge zu untersagen, wenn dies erforderlich ist, um eine Herabsetzung des Ansehens des Burgenlandes hintanzuhalten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG12003936","since":"1991-03-05"} -->
+<!-- {"label":"§ 6","id":"LBG40025501","since":"2023-03-11","amended_by":"LGBl. Nr. 22/2023"} -->
 
 **§ 6**
 **Führung des Landeswappens**
 (1) Das Recht zur Führung des Landeswappens steht dem Landtag, der Landesregierung und den Behörden, Ämtern, Anstalten und Betrieben des Landes zu.
 (2) Im übrigen darf das Landeswappen nur führen, wer hiezu auf Grund eines anderen Landesgesetzes oder auf Grund einer nach den Bestimmungen dieses Gesetzes erteilten Berechtigung befugt ist.
-(3) Unter Führung des Landeswappens im Sinne dieses Gesetzes ist der Gebrauch desselben in einer Art zu verstehen, durch die der Eindruck einer öffentlichen Stellung, Berechtigung, Auszeichnung oder ähnlichem entsteht. Als Führung gilt jedenfalls die Benützung des Landeswappens als Kopfaufdruck auf Brief- und Geschäftspapier, in Verlautbarungen und auf Druckschriften, in äußeren Geschäftsbezeichnungen, auf Schildern, Tafeln und sonstigen Ankündigungen sowie in Siegeln und Stempeln.
+(3) Unter Führung des Landeswappens im Sinne dieses Gesetzes ist der Gebrauch desselben in einer Art zu verstehen, durch die der Eindruck einer öffentlichen Stellung, Berechtigung, Auszeichnung oder ähnlichem entsteht. Als Führung gilt jedenfalls die Benützung des Landeswappens als Kopfaufdruck auf Brief- und Geschäftspapier, in Verlautbarungen und auf Druckschriften, in äußeren Geschäftsbezeichnungen, auf Schildern, Tafeln und sonstigen Ankündigungen, in Siegeln und Stempeln sowie im Rahmen einer Amtssignatur gemäß § 19 EGovernment-Gesetz - EGovG, BGBl. I Nr. 10/2004 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2022, oder einer qualifizierten elektronischen Signatur gemäß § 3 Abs. 2 Signatur- und Vertrauensdienstegesetz - SVG, BGBl. I Nr. 50/2016, in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2018.
 (4) Durch die Bestimmungen der Abs. 1 bis 3 wird die Kompetenz des Bundes zur Schaffung von Ehrenzeichen für Verdienste um die Republik Österreich nicht berührt.
 
 ## § 7
@@ -107,12 +108,13 @@ Die würdige Verwendung des Landeswappens oder von Teilen desselben, die nicht a
 (2) Bewegliche Gegenstände, die mit der unbefugten Führung oder mißbräuchlichen Verwendung des Landeswappens im Zusammenhang stehen, sind von der Bezirksverwaltungsbehörde einzuziehen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG12003941","since":"1991-03-05"} -->
+<!-- {"label":"§ 11","id":"LBG40025502","since":"2023-03-11","amended_by":"LGBl. Nr. 22/2023"} -->
 
 **§ 11**
 **Landessiegel**
 (1) Das Recht auf Verwendung des Landessiegels steht nur dem Landtag, der Landesregierung und den ihnen unterstellten Ämtern zu.
 (2) Die Verwendung von sonstigen Rundsiegeln mit dem Landeswappen ist unzulässig.
+(3) Das Recht zur Führung von Hartdruck- und Farbstampiglien aller Art, die sich vom Landessiegel dadurch unterscheiden, dass die Umschrift die Organbezeichnung wiedergibt, sowie die Führung des Landeswappens in elektronischen Signaturen im Sinne des § 6 Abs. 3, steht nur den Behörden, Ämtern und sonstigen Dienststellen des Landes zu.
 
 ## § 12
 <!-- {"label":"§ 12","id":"LBG12003942","since":"1991-03-05"} -->
@@ -138,13 +140,14 @@ Als Verwaltungsübertretung ist von der Bezirksverwaltungsbehörde mit Geldstraf
 der Landeshymne sowie das Spielen oder Singen der Landeshymne unter Begleitumständen, die nach allgemeinen Empfinden die ihr gebührende Achtung verletzen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40015881","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 14","id":"LBG40025503","since":"2023-03-11","amended_by":"LGBl. Nr. 22/2023"} -->
 
 **§ 14**
 **Schluß- und Übergangsbestimmungen**
 (1) Mit dem Inkrafttreten dieses Gesetzes verliert das Gesetz vom 2. März 1971 über die burgenländischen Landessymbole, LGBl. Nr. 16, seine Wirksamkeit.
 (2) Die zum Zeitpunkt des Inkrafttretenes dieses Gesetzes bestehenden Berechtigungen gelten als Berechtigungen im Sinne dieses Gesetzes weiter.
 (3) § 7 Abs. 2, § 8 Abs. 2 und § 13 Z 2 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
+(4) §§ 3, 6 Abs. 3 und § 11 Abs. 3 in der Fassung des Gesetzes LGBl. Nr. 22/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40016132","since":"1991-03-05"} -->
