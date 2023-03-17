@@ -45,13 +45,18 @@ language_status: "official"
 § 4. Der Erfolgsausweis gemäß der Anlage A2 ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber bis zum zwanzigsten Bankarbeitstag des Folgemonats zu übermitteln.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40238243","since":"2022-01-01","amended_by":"BGBl. II Nr. 432/2021"} -->
+<!-- {"label":"§ 5","id":"NOR40251609","since":"2023-03-17","amended_by":"BGBl. II Nr. 67/2023"} -->
 
 **Risikoausweis**
 § 5. (1) Kreditinstitute haben den Risikoausweis gemäß § 74 Abs. 1 BWG entsprechend folgender Anlagen zu gliedern:
 - 1. Anlage A3b, sofern kein Zinsrisiko vorliegt, ist eine Leermeldung zu erstatten;
 (Anm.: Z 2 aufgehoben durch BGBl. II Nr. 432/2021)
-- 3. Anlage A3e und A3f, wobei die Meldung gemäß Anlage A3f entfallen kann, wenn das Kreditinstitut nachgeordnetes Institut ist und das verantwortliche Unternehmen gemäß § 30 Abs. 6 BWG der Meldepflicht gemäß § 10a für die Kreditinstitutsgruppe nachkommt;
+- 3. Anlage REMBM, REMGAP, REMHE und REMHR, wobei hievon abweichend
+  - a) kleine und nicht komplexe Institute gemäß Art. 4 Abs. 1 Nr. 145 der Verordnung (EU) Nr. 575/2013 von der Anlage REMBM nur die Tabellen R01.00, R03.00 und R12.00 melden,
+  - b) Kreditinstitute mit insgesamt zumindest 250 Mitarbeitern, aber weniger als 250 gemäß § 39b Abs. 1 und 2 BWG identifizierten Mitarbeitern von der Tabelle R06.00.b in der Anlage REMGAP zu den Spalten 0040, 0050, 0080 und 0090 nur die Zeile 0050 melden,
+  - c) Kreditinstitute mit insgesamt weniger als 250, aber zumindest 50 Mitarbeitern von der Tabelle R06.00.b in der Anlage REMGAP nur die Zeile 0050 melden,
+  - d) Kreditinstitute mit insgesamt weniger als 50 Mitarbeitern die Anlage REMGAP nicht melden, sowie
+  - e) Kreditinstitute, die nachgeordnete Institute einer Kreditinstitutsgruppe gemäß § 30 BWG sind oder die gemäß § 30a BWG einer Zentralorganisation ständig zugeordnet sind und deren verantwortliches Unternehmen gemäß § 30 Abs. 6 BWG oder deren Zentralorganisation die Anlage REMHE gemäß § 10a für die Kreditinstitutsgruppe oder den Kreditinstitute-Verbund meldet, die Anlage REMHE nicht melden.
 - 4. Anlage A3g, wobei eine Beschwerde im Sinne der Anlage A3g jede Äußerung der Unzufriedenheit ist, die eine natürliche oder juristische Person im Zusammenhang mit der Erbringung
   - a) einer Bankdienstleistung gemäß § 1 Abs. 1 BWG, mit Ausnahme der Bankgeschäfte gemäß § 1 Abs. 1 Z 13, Z 13a und Z 21 BWG,
   - b) einer Wertpapierdienstleistung gemäß § 1 Z 3 des Wertpapieraufsichtsgesetzes 2018 – WAG 2018, BGBl. I Nr. 107/2017,
@@ -62,10 +67,10 @@ an ein gemäß dieser Ziffer meldendes Kreditinstitut richtet.
 (2) Kreditinstitute aus Mitgliedstaaten, die in Österreich gemäß § 9 Abs. 1 BWG über eine Zweigstelle tätig werden, haben den Risikoausweis gemäß § 74 Abs. 1 BWG gemäß der Anlage A3g zu gliedern.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40238244","since":"2021-12-30","amended_by":"BGBl. II Nr. 432/2021"} -->
+<!-- {"label":"§ 6","id":"NOR40251610","since":"2023-03-17","amended_by":"BGBl. II Nr. 67/2023"} -->
 
 § 6. (1) Der Risikoausweis gemäß der Anlage A3b ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber zu den in Art. 3 der Durchführungsverordnung (EU) 2021/451 festgelegten Einreichungsterminen für vierteljährliche Meldungen an die Oesterreichische Nationalbank zu übermitteln.
-(2) Der Risikoausweis gemäß den Anlagen A3e und A3f ist unverzüglich nach Ablauf jenes Kalendervierteljahres zu melden, das sechs Monate nach Abschluss des Geschäftsjahres endet.
+(2) Der Risikoausweis gemäß den Anlagen REMBM und REMHE ist nach Ablauf eines jeden Geschäftsjahres, spätestens aber bis zum 15. Tag des sechstfolgenden Monats zu melden. Der Risikoausweis gemäß der Anlage REMHR ist nach Ablauf jedes zweiten Geschäftsjahres, spätestens aber bis zum 15. Tag des sechstfolgenden Monats zu melden. Der Risikoausweis gemäß der Anlage REMGAP ist nach Ablauf jedes dritten Geschäftsjahres, spätestens aber bis zum 15. Tag des sechstfolgenden Monats zu melden.
 (3) Der Risikoausweis gemäß der Anlage A3g ist unverzüglich nach Ablauf eines jeden Kalenderjahres, spätestens aber bis zum zwanzigsten Bankarbeitstag nach dem Meldestichtag zu übermitteln.
 
 ## § 6a
@@ -129,11 +134,11 @@ an ein gemäß dieser Ziffer meldendes Kreditinstitut richtet.
 § 8. Der Vermögens- und Erfolgsausweis gemäß der Anlage B1 ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber zwei Monate nach dem Meldestichtag zu übermitteln.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40238248","since":"2021-10-15","amended_by":"BGBl. II Nr. 432/2021"} -->
+<!-- {"label":"§ 9","id":"NOR40251617","since":"2023-03-17"} -->
 
 § 9. (1) Verantwortliche Unternehmen gemäß § 30 Abs. 6 BWG haben den Risikoausweis gemäß § 74 Abs. 1 BWG entsprechend der Anlage B3b zu gliedern, sofern ein Konzernabschluss gemäß § 59 BWG erstellt wird. Sofern kein Zinsrisiko vorliegt, ist eine Leermeldung zu erstatten.
 (2) Verantwortliche Unternehmen gemäß § 30 Abs. 6 BWG haben den Risikoausweis gemäß § 74 Abs. 1 BWG entsprechend der Anlage C3b zu gliedern, sofern ein Konzernabschluss gemäß § 59a BWG erstellt wird. Sofern kein Zinsrisiko vorliegt, ist eine Leermeldung zu erstatten.
-(3) Die Konsolidierung für den Zweck der Meldungen gemäß Abs. 1 und 2 ist gemäß § 59 oder § 59a BWG vorzunehmen.
+(Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 67/2023)
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40238249","since":"2021-10-15","amended_by":"BGBl. II Nr. 432/2021"} -->
@@ -142,9 +147,9 @@ an ein gemäß dieser Ziffer meldendes Kreditinstitut richtet.
 (2) Wird die in Abs. 1 normierte Grenze überschritten, so hat die Übermittlung des Vermögens-, Erfolgs- und Risikoausweises gemäß §§ 7 bis 9 ab dem ersten Meldestichtag des auf den Bilanzstichtag, an dem das Überschreiten festgestellt wurde, folgenden Geschäftsjahres zu erfolgen.
 
 ## § 10a
-<!-- {"label":"§ 10a","id":"NOR40238250","since":"2021-10-15","amended_by":"BGBl. II Nr. 432/2021"} -->
+<!-- {"label":"§ 10a","id":"NOR40251611","since":"2023-03-17","amended_by":"BGBl. II Nr. 67/2023"} -->
 
-§ 10a. Verantwortliche Unternehmen gemäß § 30 Abs. 6 BWG haben den Risikoausweis für die Kreditinstitutsgruppe gemäß § 30 BWG entsprechend den Anlagen F3e und F3f zu gliedern.
+§ 10a. Verantwortliche Unternehmen gemäß § 30 Abs. 6 BWG haben den Risikoausweis für die Kreditinstitutsgruppe gemäß § 30 BWG entsprechend den Anlagen REMBM und REMHE zu gliedern, wobei hievon abweichend verantwortliche Unternehmen von Kreditinstitutsgruppen, in denen alle Institute kleine und nicht komplexe Institute gemäß Art. 4 Abs. 1 Nr. 145 der Verordnung (EU) Nr. 575/2013 sind, von der Anlage REMBM nur die Tabellen R01.00, R03.00 und R12.00 melden.
 
 ## § 10b
 <!-- {"label":"§ 10b","id":"NOR40238251","since":"2021-10-15","amended_by":"BGBl. II Nr. 432/2021"} -->
@@ -178,10 +183,10 @@ an ein gemäß dieser Ziffer meldendes Kreditinstitut richtet.
 - 2. sofern die konsolidierte Bilanzsumme der Kreditinstitutsgruppe zum 31. Dezember 2019 fünf Milliarden Euro nicht überstieg, Meldungen gemäß der Anlage J2.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40224935","since":"2020-12-31","amended_by":"BGBl. II Nr. 328/2020"} -->
+<!-- {"label":"§ 11","id":"NOR40251612","since":"2023-03-17","amended_by":"BGBl. II Nr. 67/2023"} -->
 
 § 11. (1) Der Risikoausweis gemäß den Anlagen B3b und C3b ist unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber zwei Monate nach dem Meldestichtag zu übermitteln.
-(2) Der Risikoausweis gemäß den Anlagen F3e und F3f ist unverzüglich nach Ablauf jenes Kalendervierteljahres zu melden, das sechs Monate nach Abschluss des Geschäftsjahres endet.
+(2) Der Risikoausweis gemäß den Anlagen REMBM und REMHE für die Kreditinstitutsgruppe ist nach Ablauf eines jeden Geschäftsjahres, spätestens aber bis zum 15. Tag des sechstfolgenden Monats zu melden.
 (3) Der Risikoausweis gemäß der Anlage G1 ist unverzüglich nach Ablauf eines jeden Kalenderjahres, spätestens aber bis zum 15. März des auf den Meldestichtag folgenden Jahres zu übermitteln.
 
 ## § 11a
@@ -259,7 +264,7 @@ Die Meldungen gemäß dieser Ziffer sind mit Stand an den Meldestichtagen gemä�
 - 7. soweit auf Bestimmungen der Kreditinstitute-Immobilienfinanzierungsmaßnahmen-Verordnung – KIM-V, BGBl. II Nr. 230/2022, verwiesen wird, ist diese in der Stammfassung anzuwenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40244859","since":"2022-06-18","amended_by":"BGBl. II Nr. 230/2022"} -->
+<!-- {"label":"§ 17","id":"NOR40251618","since":"2023-03-17","amended_by":"BGBl. II Nr. 67/2023"} -->
 
 **Übergangs- und Schlussbestimmungen**
 § 17. (1) Diese Verordnung tritt mit 1. Jänner 2007 in Kraft. § 5 Abs. 1 Z 1 sowie die §§ 7 bis 14, ausgenommen § 9 Abs. 1 Z 4 in Verbindung mit § 10, und § 13 Abs. 1 Z 3 sind erstmalig auf Meldungen zum Stichtag 31. März 2008 anzuwenden.
@@ -288,6 +293,7 @@ Die Meldungen gemäß dieser Ziffer sind mit Stand an den Meldestichtagen gemä�
 - 1. für den Zeitraum 1. Juli 2022 bis 30. September 2022 mit Stichtag 30. September 2022 sowie
 - 2. für den Zeitraum 1. Oktober 2022 bis 31. Dezember 2022 mit Stichtag 31. Dezember 2022
 eine Meldung gemäß § 6a Abs. 1 zu erstatten. Für den Zeitraum von 1. Juli bis 31. Dezember 2022 ist keine über Z 1 und 2 hinausgehende halbjährliche Meldung zu erstatten.
+(24) Die Anlage A1a in der Fassung der Verordnung BGBl. II Nr. 67/2023 tritt mit 31. März 2023 in Kraft und ist erstmals auf Meldungen zum Stichtag 31. März 2023 anzuwenden. Die Anlagen A3b, B3b und C3b, D3b und E3b in der Fassung der Verordnung BGBl. II Nr. 67/2023 treten mit 30. Juni 2023 in Kraft und sind erstmals auf Meldungen zum Stichtag 30. Juni 2023 anzuwenden. Die Anlage A1c in der Fassung der Verordnung BGBl. II Nr. 67/2023 tritt mit 31. Dezember 2023 in Kraft und ist erstmals auf Meldungen zum Stichtag 31. Dezember 2023 anzuwenden. § 5 Abs. 1 Z 3, § 6 Abs. 2, § 10a und § 11 Abs. 2 sowie die Anlagen REMBM, REMGAP, REMHE und REMHR in der Fassung der Verordnung BGBl. II Nr. 67/2023 treten mit dem auf die Kundmachung folgenden Tag in Kraft und sind erstmals auf nach diesem Datum zu erstattende Meldungen mit der Maßgabe anzuwenden, dass Meldungen aufgrund dieser Bestimmungen im Kalenderjahr 2023 jedenfalls bis zum 31. August 2023 erstattet werden können. Der Risikoausweis ist erstmals für im Kalenderjahr 2023 zu erstattende Meldungen entsprechend den Anlagen REMBM, REMHE und REMHR und erstmals für im Kalenderjahr 2024 zu erstattende Meldungen entsprechend der Anlage REMGAP zu gliedern. § 9 Abs. 3 sowie die Anlagen A3e, A3f, F3e und F3f treten mit Ablauf des Tags der Kundmachung der Verordnung BGBl. II Nr. 67/2023 außer Kraft. § 6c und § 10d sowie die Anlagen J1 und J2 treten mit Ablauf des 12. Mai 2023 außer Kraft und sind letztmalig auf Meldungen zum Meldestichtag 31. März 2023 anzuwenden.
 (__________________
 Anm. 1: richtig wäre „§ 14a Abs. 2 vorletzter und letzter Satz“)
 
@@ -334,27 +340,6 @@ Anm. 1: richtig wäre „§ 14a Abs. 2 vorletzter und letzter Satz“)
 **Zinsrisiko gemäß § 5 Abs. 1 Z 1 VERA-V**
 (Anm.: Anlage A3b als PDF dokumentiert)
 
-## Anl. 1/3e
-<!-- {"label":"Anl. 1/3e","id":"NOR40188378","since":"2016-12-31"} -->
-
-**Anlage A3e**
-**zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
-**Vergütungspolitik – Allgemeine Daten**
-**unkonsolidiert**
-**gemäß § 5 Abs. 1 Z 3 VERA-V**
-(Anm.: Anlage A3e als PDF dokumentiert)
-
-## Anl. 1/3f
-<!-- {"label":"Anl. 1/3f","id":"NOR40202901","since":"2018-06-05"} -->
-
-**Anlage A3f**
-**zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
-**Vergütungspolitik – Höchstverdiener**
-**(„High Earners“)**
-**unkonsolidiert**
-**gemäß § 5 Abs. 1 Z 3 VERA-V**
-(Anm.: Anlage A3f als PDF dokumentiert)
-
 ## Anl. 1/3g
 <!-- {"label":"Anl. 1/3g","id":"NOR40224943","since":"2020-12-31","amended_by":"BGBl. II Nr. 328/2020"} -->
 
@@ -400,26 +385,6 @@ Anm. 1: richtig wäre „§ 14a Abs. 2 vorletzter und letzter Satz“)
 **Zinsrisiko**
 **gemäß § 13 Abs. 1 und 2 VERA-V**
 (Anm.: Anlage D3b und E3b als PDF dokumentiert)
-
-## Anl. 6/3e
-<!-- {"label":"Anl. 6/3e","id":"NOR40166544","since":"2014-12-31"} -->
-
-**Anlage F3e**
-**Vergütungspolitik – Allgemeine Daten**
-**konsolidiert**
-**gemäß § 10a VERA-V**
-(Anm.: Anlage F3e als PDF dokumentiert)
-
-## Anl. 6/3f
-<!-- {"label":"Anl. 6/3f","id":"NOR40202902","since":"2018-06-05"} -->
-
-**Anlage F3f**
-**zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
-**Vergütungspolitik – Höchstverdiener**
-**(„High Earners“)**
-**konsolidiert**
-**gemäß § 10a VERA-V**
-(Anm.: Anlage F3f als PDF dokumentiert)
 
 ## Anl. 7/1
 <!-- {"label":"Anl. 7/1","id":"NOR40224949","since":"2020-12-31","amended_by":"BGBl. II Nr. 328/2020"} -->
@@ -656,3 +621,38 @@ _____________________________
 **Ausweis COVID-19-bezogener Informationen**
 **gemäß § 6c sowie § 10d Z 2 VERA-V**
 (Anm.: Anlage J2 als PDF dokumentiert)
+
+## Anl. 11
+<!-- {"label":"Anl. 11","id":"NOR40251613","since":"2023-03-17","amended_by":"BGBl. II Nr. 67/2023"} -->
+
+**Anlage REMBM**
+**zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V**
+**Vergütungspolitik – Allgemeine Daten**
+**konsolidiert/unkonsolidiert**
+(Anm.: Anlage REMBM als PDF dokumentiert)
+
+## Anl. 12
+<!-- {"label":"Anl. 12","id":"NOR40251614","since":"2023-03-17","amended_by":"BGBl. II Nr. 67/2023"} -->
+
+**Anlage REMGAP**
+**zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V**
+**Vergütungspolitik – Informationen zum geschlechtsspezifischen Lohngefälle**
+(Anm.: Anlage REMGAP als PDF dokumentiert)
+
+## Anl. 13
+<!-- {"label":"Anl. 13","id":"NOR40251615","since":"2023-03-17","amended_by":"BGBl. II Nr. 67/2023"} -->
+
+**Anlage REMHE**
+**zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V**
+**Vergütungspolitik – Höchstverdiener**
+**konsolidiert/unkonsolidiert**
+(Anm.: Anlage REMHE als PDF dokumentiert)
+
+## Anl. 14
+<!-- {"label":"Anl. 14","id":"NOR40251616","since":"2023-03-17","amended_by":"BGBl. II Nr. 67/2023"} -->
+
+**Anlage REMHR**
+**zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V**
+**Vergütungspolitik – Gebilligte höhere Höchstwerte für das Verhältnis zwischen variabler und fester Vergütung**
+**unkonsolidiert**
+(Anm.: Anlage REMHR als PDF dokumentiert)
