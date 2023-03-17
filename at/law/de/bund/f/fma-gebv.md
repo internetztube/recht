@@ -44,7 +44,7 @@ language_status: "official"
 § 5. Die Gebühr ist auch dann zu entrichten, wenn die bei der in Betracht kommenden Tarifpost angegebenen Rechtsvorschriften zwar geändert wurden, die gebührenpflichtige Tätigkeit jedoch ihrem Wesen und Inhalt nach unverändert geblieben ist.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40247004","since":"2022-09-08","amended_by":"BGBl. II Nr. 340/2022"} -->
+<!-- {"label":"§ 6","id":"NOR40251553","since":"2023-03-17","amended_by":"BGBl. II Nr. 66/2023"} -->
 
 § 6. (1) Diese Verordnung tritt mit 1. Juli 2004 in Kraft. Sie ist auf zum Zeitpunkt ihres In-Kraft-Tretens anhängige Verwaltungsverfahren nicht anzuwenden.
 (2) Z 9, Z 51a, Z 52, Z 52a sowie die Z 73 bis 76 im 2. Teil 2. Abschnitt in der Fassung der Verordnung BGBl. II Nr. 234/2005 treten mit 10. August 2005 in Kraft.
@@ -69,6 +69,7 @@ language_status: "official"
 - 2. der 2. Teil 2. Abschnitt TP I.E.2. in der Fassung der Verordnung BGBl. II Nr. 571/2021 tritt mit 1. Jänner 2022 in Kraft;
 - 3. der 2. Teil 2. Abschnitt TP III.C.1., TP III.C.23., TP III.E.1. und TP III.E.25. in der Fassung der Verordnung BGBl. II Nr. 571/2021 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 (20) Der 2. Teil samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 340/2022 tritt mit 15. September 2022 in Kraft.
+(21) Der 2. Teil 2. Hauptstück 1. Abschnitt TP I.A.93. sowie 3. Abschnitt TP III.B.1. bis TP III.B.4. samt Überschrift, TP III.B.10. bis TP III.B.22. und TP III.N.1. bis TP III.N.4. samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 66/2023 tritt mit 23. März 2023 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40247022","since":"2022-09-15","amended_by":"BGBl. II Nr. 340/2022"} -->
