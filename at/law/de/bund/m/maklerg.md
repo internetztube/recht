@@ -333,12 +333,14 @@ sie haben die im § 21 Abs. 1 bezeichneten Angaben zu enthalten. Das Eingetragen
 § 40. Von § 4 Abs. 2, § 6, § 7 und § 13 kann nicht zum Nachteil des Auftraggebers abgegangen werden.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40212705","since":"2018-12-29","amended_by":"BGBl. I Nr. 112/2018"} -->
+<!-- {"label":"§ 41","id":"NOR40251273","since":"2023-03-23","amended_by":"BGBl. I Nr. 24/2023"} -->
 
+**Inkrafttreten**
 § 41. (1) § 26 Abs. 2, § 27 Abs. 2, § 28 Z 1 und § 31a in der Fassung BGBl. I Nr. 131/2004 treten mit 15. Jänner 2005 in Kraft.
 (2) § 28 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2012 tritt mit 1. Juli 2012 in Kraft.
 (3) § 19 Abs. 2 tritt mit Ablauf des 2. Jänner 2018 außer Kraft.
 (4) § 27 Abs. 2 und § 28 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2018 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(5) § 17a und § 18 in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2023 treten mit 1. Juli 2023 in Kraft und sind auf Verträge und Tathandlungen anzuwenden, die ab diesem Zeitpunkt geschlossen bzw. gesetzt werden.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40195286","since":"2017-07-27"} -->
