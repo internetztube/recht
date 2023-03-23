@@ -197,7 +197,7 @@ Anm. 2: Z 8 der Novelle BGBl. I Nr. 101/2021 lautet: „In den §§ … 15, … 
 (5) Sind fernablesbare Zähler oder Heizkostenverteiler installiert, so sind den Abnehmern von den Abgebern ab dem 1. Jänner 2022 innerhalb der Heiz- und Kühlperioden Verbrauchsinformationen auf Grundlage des tatsächlichen Verbrauchs oder der Ablesewerte von Heizkostenverteilern mindestens monatlich bereitzustellen. Diese Informationen können auch über das Internet zur Verfügung gestellt und so oft aktualisiert werden, wie es die eingesetzten Messgeräte und Messsysteme zulassen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40234277","since":"2021-06-05","amended_by":"BGBl. I Nr. 101/2021"} -->
+<!-- {"label":"§ 18","id":"NOR40251314","since":"2023-03-23","amended_by":"BGBl. I Nr. 22/2023"} -->
 
 **Information über die Abrechnung (Abrechnungsübersicht)**
 § 18. (1) Jedem Abnehmer ist eine Information zu übersenden, die in übersichtlicher Form mindestens zu enthalten hat:
@@ -209,7 +209,7 @@ Anm. 2: Z 8 der Novelle BGBl. I Nr. 101/2021 lautet: „In den §§ … 15, … 
 - 3. die versorgbare Gesamtnutzfläche des Gebäudes (der wirtschaftlichen Einheit),
 - 4. den ermittelten Gesamtverbrauch für das Gebäude (für die wirtschaftliche Einheit),
 - 5. die versorgbare Nutzfläche des jeweiligen Nutzungsobjekts,
-- 6. die für das jeweilige Nutzungsobjekt ermittelten Verbrauchsanteile,
+- 6. die für das jeweilige Nutzungsobjekt ermittelten Verbrauchsanteile samt Erklärung über die zugrundeliegende Ermittlungs- und Berechnungsmethode und deren Kosten,
 - 6.a den Vergleich der gegenwärtigen für das jeweilige Nutzungsobjekt ermittelten Verbrauchsanteile mit seinem Energieverbrauch im gleichen Zeitraum der vorhergegangen Abrechnungsperiode, vorzugsweise in grafischer Form, mit einer dem Stand der Technik entsprechenden klimabezogenen Korrektur für die Wärmeversorgung,
 - 7. das Verhältnis zwischen den nach Verbrauchsanteilen und den nach versorgbarer Nutzfläche zu tragenden Energiekosten,
 - 8. den auf das jeweilige Nutzungsobjekt entfallenden betragsmäßigen Anteil an den Energiekosten und bei Abgebern im Sinne des § 4 Abs. 2 zumindest gemäß § 2 Z 10 aufgeschlüsselten sonstigen Kosten des Betriebes,
@@ -220,6 +220,7 @@ Anm. 2: Z 8 der Novelle BGBl. I Nr. 101/2021 lautet: „In den §§ … 15, … 
 - 13. Kontaktinformationen, darunter Internetadressen, von Verbraucherorganisationen, Energieagenturen oder ähnlichen Einrichtungen, bei denen Informationen über angebotene Maßnahmen zur Energieeffizienzverbesserung, Endnutzer-Vergleichsprofile und objektive technische Spezifikationen für energiebetriebene Geräte eingeholt werden können,
 - 14. Informationen über damit verbundene Beschwerdeverfahren, Dienste von Bürgerbeauftragten oder alternative Streitbeilegungsverfahren,
 - 15. Vergleiche mit dem durch Vergleichstests ermittelten Durchschnittsabnehmer derselben Nutzerkategorie derselben Liegenschaft. Im Fall elektronischer Rechnungen kann ein solcher Vergleich alternativ online bereitgestellt und in der Rechnung entsprechend darauf verwiesen werden.
+(1a) Die Informationen über die Abrechnungen gemäß Abs. 1 und – soweit verfügbar – die historischen Verbrauchs- oder Ablesewerte sind auf Anweisung des Abnehmers kostenlos an einen von ihm genannten Dritten zu übersenden.
 (2) Einem Abnehmer, der sein Benützungsrecht am Nutzungsobjekt nicht selbst ausübt und dem Abgeber einen inländischen Wohnsitz oder gewöhnlichen Aufenthalt oder einen Zustellungsbevollmächtigten im Inland bekanntgegeben hat, ist die Information über die Abrechnung an die angegebene Anschrift zu übersenden. Unterlässt der Abnehmer diese Bekanntgabe, so genügt für eine gehörige Rechnungslegung ihm gegenüber die Zusendung der Information über die Abrechnung an die Anschrift des Nutzungsobjekts.
 (3) Ein Wohnungseigentümer, der sein Benützungsrecht am Nutzungsobjekt nicht selbst ausübt, sondern dieses vermietet hat, hat dem Mieter eine Ausfertigung (Abschrift, Ablichtung) der Information über die Abrechnung zu übermitteln, es sei denn, der Abgeber ist gegenüber dem Mieter zur Übermittlung einer solchen Information verpflichtet (§ 24b).
 (4) Die Kosten der Abrechnungsinformationen und Verbrauchsinformationen über den individuellen Verbrauch von Wärme, Kälte und Warmwasser sind auf nichtkommerzieller Grundlage (Selbstkostenpreis) als sonstige Kosten des Betriebes gemäß § 2 Z 10 aufzuteilen.
@@ -347,7 +348,7 @@ festzustellen.
 § 28. (Anm.: Änderung des Mietrechtsgesetzes, BGBl. Nr. 520/1981)
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40234286","since":"2021-06-05","amended_by":"BGBl. I Nr. 101/2021"} -->
+<!-- {"label":"§ 29","id":"NOR40251315","since":"2023-03-23","amended_by":"BGBl. I Nr. 22/2023"} -->
 
 **VIII. Abschnitt**
 **Schluß- und Übergangsbestimmungen**
@@ -357,6 +358,7 @@ festzustellen.
 (1c) § 2 Z 5 und Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2002 sind erst auf jene Abrechnungsperioden anzuwenden, die nach dem 30. Juni 2002 beginnen.
 (1d) § 11 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit 31. Dezember 2020 außer Kraft.
 (1e) Titel, § 1, § 2 samt Überschrift, § 3 samt Überschrift, § 4 samt Überschrift, die Überschrift des II. Abschnitts, § 5 samt Überschrift, § 6, § 7 Abs. 1, § 8, § 9 samt Überschrift, § 10 samt Überschrift, § 11, § 12 samt Überschrift, § 13 samt Überschrift, § 14 samt Überschrift, § 15, § 16 samt Überschrift, § 17 samt Überschrift, § 18 samt Überschrift, § 19, § 20, § 21, § 22, § 23, § 24, § 24a, § 24b samt Überschrift, § 25 mit der Maßgabe, dass die Bestimmung in dieser Fassung nicht auf bereits anhängige gerichtliche Verfahren anwendbar ist, § 29, § 29a samt Überschrift und § 30 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2021 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(1f) § 18 Abs. 1 Z 6 und Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2023 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (2) Auf die Heiz- und Warmwasserkosten, die einer Abrechnungsperiode zugeordnet werden (§ 17), die vor dem 1. Oktober 1992 begonnen hat, findet dieses Bundesgesetz nur Anwendung, wenn die folgenden Absätze dies anordnen.
 (3) Für Abrechnungsperioden, die vor dem 1. Jänner 1994 enden, gelten die in der letzten vor dem 1. Jänner 1993 gelegten Abrechnung angewendeten Aufteilungsgrundsätze als im Sinn des § 13 Abs. 1 vereinbart; gerichtliche Entscheidungen über die Aufteilungsgrundsätze werden aber hievon nicht berührt. Anmerkungen nach § 19 Abs. 3 WEG 1975 bleiben so lange wirksam.
 (4) Mangels einstimmiger anderer Vereinbarung nach § 13 Abs. 1 Z 3 ist für Abrechnungsperioden, die nach dem 31. Dezember 1993 enden, jener Teil der Energiekosten, der nicht nach Verbrauchsanteilen zu tragen ist, nach den versorgbaren Nutzflächen aufzuteilen. Ebenso sind die sonstigen Kosten des Betriebs nach den versorgbaren Nutzflächen aufzuteilen.
