@@ -72,7 +72,7 @@ language_status: "official"
 (21) Der 2. Teil 2. Hauptstück 1. Abschnitt TP I.A.93. sowie 3. Abschnitt TP III.B.1. bis TP III.B.4. samt Überschrift, TP III.B.10. bis TP III.B.22. und TP III.N.1. bis TP III.N.4. samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 66/2023 tritt mit 23. März 2023 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40247022","since":"2022-09-15","amended_by":"BGBl. II Nr. 340/2022"} -->
+<!-- {"label":"Anl. 1","id":"NOR40251554","since":"2023-03-23","amended_by":"BGBl. II Nr. 66/2023"} -->
 
 **2. Teil**
 **Gebühren**
@@ -185,6 +185,7 @@ language_status: "official"
 | I.A.90. | Genehmigung der Anwendung einer niedrigeren Abflussrate bei nicht in Anspruch genommenen Kredit- oder Liquiditätsfazilitäten gemäß Art. 29 Abs. 1 der Delegierten Verordnung (EU) 2015/61 [vormals TP I.B.103.] | 1 000 |
 | I.A.91. | Genehmigung einer Ausnahme von der Obergrenze für Zuflüsse gemäß Art. 33 Abs. 2, 3 oder 4 der Delegierten Verordnung (EU) 2015/61 [vormals TP I.B.104.] | 1 000 |
 | I.A.92. | Genehmigung der Anwendung einer höheren Zuflussrate bei nicht in Anspruch genommenen Kredit- oder Liquiditätsfazilitäten gemäß Art. 34 Abs. 1 oder 3 der Delegierten Verordnung (EU) 2015/61 [vormals TP I.B.105.] | 1 000 |
+| I.A.93. | Bewilligung der Berechnung von Eigenmittelanforderungen anhand alternativer interner Modelle nach Art. 325ba der Verordnung (EU) Nr. 575/2013 gemäß Art. 325az der Verordnung (EU) Nr. 575/2013 | 6 000 |
 **Bausparkassengesetz**
 | Tarifpost | Gegenstand | Euro |
 | I.C.1. | Bewilligung der treuhändigen Entgegennahme von Bauspareinlagen (§ 6 Abs. 1 des Bausparkassengesetzes – BSpG, BGBl. Nr. 532/1993) | 750 |
@@ -317,12 +318,20 @@ language_status: "official"
 | III.A.13. | Feststellung über die Einhaltung der Bestimmungen für Datenbereitstellungsdienste durch eine Wertpapierfirma oder einen Marktbetreiber, die oder der einen Handelsplatz betreibt und die Erbringung von Datenbereitstellungsdiensten beabsichtigt, gemäß Art. 27b Abs. 1 Unterabs. 2 der Verordnung (EU) Nr. 600/2014 | 2 000 |
 | III.A.14. | Gewährung des Zugangs zu einer zentralen Gegenpartei gemäß Art. 35 Abs. 4 der Verordnung (EU) Nr. 600/2014 | 2 000 |
 | III.A.15. | Gewährung des Zugangs zu einem Handelsplatz gemäß Art. 36 Abs. 4 der Verordnung (EU) Nr. 600/2014 | 2 000 |
-**Wertpapieraufsichtsgesetz 2018**
+**Wertpapieraufsichtsgesetz 2018, Wertpapierfirmengesetz und IFR (Investment Firms Regulation) – Verordnung (EU) 2019/2033**
 | Tarifpost | Gegenstand | Euro |
-| III.B.1. | Erteilung der Konzession zur Erbringung von Wertpapierdienstleistungen gemäß § 3 Abs. 2 des Wertpapieraufsichtsgesetzes 2018 – WAG 2018, BGBl. I Nr. 107/2017, die die Berechtigung zur Erbringung von Wertpapierdienstleistungen gemäß § 3 Abs. 2 Z 4 und 5 WAG 2018 nicht umfasst | 3 000 |
-| III.B.2. | Erteilung der Konzession zur Erbringung von Wertpapierdienstleistungen gemäß § 3 Abs. 2 WAG 2018, die die Berechtigungen zur Erbringung von Wertpapierdienstleistungen gemäß § 3 Abs. 2 Z 2 sowie § 3 Abs. 2 Z 4 und 5 WAG 2018 nicht umfasst | 2 000 |
-| III.B.3. | Erweiterung der Konzession zur Erbringung von Wertpapierleistungen gemäß § 3 Abs. 2 WAG 2018, die sich nicht auf die Berechtigung zur Erbringung von Wertpapierdienstleistungen gemäß § 3 Abs. 2 Z 4 und 5 WAG 2018 bezieht | 1 000 |
-| III.B.4. | Erteilung der Konzession zur Erbringung von Wertpapierdienstleistungen gemäß § 3 Abs. 2 Z 4 und 5 WAG 2018 | 10 000 |
+| III.B.1. | Erteilung der Konzession zur Erbringung von Wertpapierdienstleistungen gemäß § 3 Abs. 2 des Wertpapieraufsichtsgesetzes 2018 – WAG 2018, BGBl. I Nr. 107/2017, die |
+| a) | ein Anfangskapital gemäß § 13 Z 1 des Wertpapierfirmengesetzes – WPFG, BGBl. I Nr. 237/2022, erfordert, | 8 000 |
+| b) | ein Anfangskapital gemäß § 13 Z 2 WPFG erfordert, | 3 000 |
+| c) | ein Anfangskapital gemäß § 13 Z 3 WPFG erfordert, | 5 000 |
+| d) | ein Anfangskapital gemäß § 4 Abs. 2 Z 3 WAG 2018 erfordert, | 2 000 |
+| III.B.2. | Erteilung der Konzession zur Erbringung von Wertpapierdienstleistungen gemäß § 3 Abs. 2 Z 4 und 5 WAG 2018, ohne dass bereits eine Berechtigung zur Erbringung von Wertpapierdienstleistungen gemäß § 3 Abs. 2 WAG 2018 besteht | 10 000 |
+| III.B.3. | Erteilung der Konzession zur Erbringung von Wertpapiernebendienstleistungen gemäß § 3 Abs. 2 Z 10 bis Z 14 WAG 2018 | 1 500 |
+| III.B.4. | Erweiterung der Konzession zur Erbringung von Wertpapierdienstleistungen gemäß § 3 Abs. 2 WAG 2018 um die Berechtigung zur Erbringung von Wertpapierdienstleistungen, |
+| a) | die das Anfangskapitalerfordernis auf den Umfang gemäß § 13 Z 1 erhöht oder bei diesem Umfang belässt, | 6 000 |
+| b) | die das Anfangskapitalerfordernis bei dem Umfang gemäß § 13 Z 2 belässt, | 2 250 |
+| c) | die das Anfangskapitalerfordernis auf den Umfang gemäß § 13 Z 3 erhöht oder bei diesem Umfang belässt, | 3 750 |
+| d) | und zwar um die Berechtigung zur Erbringung von Wertpapierdienstleistungen gemäß § 3 Abs. 2 Z 4 und 5 WAG 2018 | 7 500 |
 | III.B.5. | Bewilligung für |
 | a) | die Verschmelzung oder Vereinigung von Wertpapierfirmen und Wertpapierdienstleistungsunternehmen gemäß § 7 Abs. 1 WAG 2018 in Verbindung mit § 21 Abs. 1 Z 1 BWG | 1 000 |
 | b) | die Änderung der Rechtsform gemäß § 7 Abs. 1 WAG 2018 in Verbindung mit § 21 Abs. 1 Z 3 BWG | 1 000 |
@@ -333,6 +342,19 @@ language_status: "official"
 | III.B.7. | Benachrichtigung der Übermittlung der Unterlagen an zuständige Behörden von Mitgliedstaaten zur Ausübung der Dienstleistungsfreiheit (§ 18 Abs. 2 WAG 2018) | 250 |
 | III.B.8. | Benachrichtigung der Übermittlung der Unterlagen an zuständige Behörden von Mitgliedstaaten zur Ausübung der Niederlassungsfreiheit (§ 20 Abs. 3 WAG 2018) | 300 |
 | III.B.9. | Erteilung der Zulassung für die Zweigstelle einer Drittlandfirma (§ 23 Abs. 1 WAG 2018) | 7 500 |
+| III.B.10. | Erteilung einer Bewilligung gemäß Art. 1 Abs. 5 der Verordnung (EU) 2019/2033, ABl. Nr. L 314 vom 05.12.2019 S. 1, auf Einzelebene die Anforderungen der Verordnung (EU) Nr. 575/2013 anstelle der Anforderungen der Verordnung (EU) 2019/2033 anzuwenden | 500 |
+| III.B.11. | Erteilung einer Bewilligung gemäß Art. 7 Abs. 4 der Verordnung (EU) 2019/2033 für die Ausnahme des Mutterunternehmens einer Wertpapierfirmengruppe von der Einhaltung der im Teil 5 der Verordnung (EU) 2019/2033 festgelegten Pflichten auf Basis ihrer konsolidierten Lage | 7 000 |
+| III.B.12. | Erteilung einer Bewilligung gemäß Art. 8 Abs. 1 der Verordnung (EU) 2019/2033 zur Anwendung des Gruppenkapitaltests | 1 000 |
+| III.B.13. | Erteilung einer Bewilligung gemäß Art. 8 Abs. 4 der Verordnung (EU) 2019/2033 zum Halten eines niedrigeren Eigenkapitals im Rahmen des Gruppenkapitaltests | 1 000 |
+| III.B.14. | Erteilung einer Bewilligung für die Einstufung von Instrumenten als hartes Kernkapital gemäß Art. 9 Abs. 4 der Verordnung (EU) 2019/2033 | 2 000 |
+| III.B.15. | Erteilung einer Bewilligung zur Berechnung der Eigenmittelanforderungen für Risikokategorien mit Hilfe eines alternativen internen Modells gemäß Art. 22 Abs. 1 Buchstabe c der Verordnung (EU) 2019/2033 in Verbindung mit Art. 325az der Verordnung (EU) Nr. 575/2013 | 6 000 |
+| III.B.16. | Erteilung einer Bewilligung gemäß Art. 23 Abs. 1 der Verordnung (EU) 2019/2033, die Anforderung für das Marktrisiko im Hinblick auf die geeigneten Positionen mithilfe von K-CMG anstelle von K-NPR zu berechnen | 4 000 |
+| III.B.17. | Erteilung einer Bewilligung gemäß Art. 25 Abs. 3 der Verordnung (EU) 2019/2033, im Rahmen der Anforderung für das Gegenparteiausfallrisiko bei K-TCD Geschäfte mit verbundenen Gegenparteien unberücksichtigt zu lassen | 1 000 |
+| III.B.18. | Erteilung einer Bewilligung gemäß Art. 25 Abs. 4 der Verordnung (EU) 2019/2033, den Risikopositionswert bestimmter Geschäfte nach der Marktbewertungsmethode, der Ursprungsrisikomethode oder einer auf einem internen Modell beruhenden Methode zu berechnen | 6 000 |
+| III.B.19. | Erteilung einer Bewilligung gemäß Art. 29 Abs. 6 der Verordnung (EU) 2019/2033 für die eigenständige Berechnung des Aufsichtsdeltas im Rahmen von Optionen und Swaptions | 2 000 |
+| III.B.20. | Erteilung einer Bewilligung gemäß Art. 41 Abs. 2 der Verordnung (EU) 2019/2033, bestimmte Risikopositionen ganz oder teilweise von der Berechnung des Konzentrationsrisikos auszunehmen | 2 000 |
+| III.B.21. | Erteilung einer Bewilligung gemäß Art. 43 Abs. 1 Unterabs. 2 der Verordnung (EU) 2019/2033 für die Ausnahme von der Anwendung der Liquiditätsanforderungen | 1 000 |
+| III.B.22. | Erteilung einer Bewilligung gemäß Art. 44 Abs. 1 der Verordnung (EU) 2019/2033 vorübergehend die Höhe der gehaltenen liquiden Aktiva zu verringern | 500 |
 **Investmentfondsgesetz 2011**
 | Tarifpost | Gegenstand | Euro |
 | III.C.1. | Erteilung einer Konzession zur Erbringung von Tätigkeiten einer Verwaltungsgesellschaft gemäß § 6 Abs. 2 in Verbindung mit § 5 Abs. 1 und 2 des Investmentfondsgesetzes 2011 – InvFG 2011, BGBl. I Nr. 77/2011 | 10 000 |
@@ -482,6 +504,12 @@ language_status: "official"
 | d) | „Platzierung“ – ohne feste Übernahmeverpflichtung – von übertragbaren Wertpapieren und für Schwarmfinanzierungszwecke zugelassenen Instrumenten, die von Projektträgern oder einer Zweckgesellschaft ausgegeben wurden, die die Berechtigung für die Dienstleistung „Annahme und Übermittlung“ von Kundenaufträgen in Bezug auf übertragbare Wertpapiere und für Schwarmfinanzierungszwecke zugelassene Instrumente nicht umfasst | 2 500 |
 | e) | „Annahme und Übermittlung“ von Kundenaufträgen in Bezug auf übertragbare Wertpapiere und für Schwarmfinanzierungszwecke zugelassene Instrumente, die die Berechtigung für die Dienstleistung der „Platzierung“ – ohne feste Übernahmeverpflichtung – von übertragbaren Wertpapieren und für Schwarmfinanzierungszwecke zugelassenen Instrumenten, die von Projektträgern oder einer Zweckgesellschaft ausgegeben wurden, nicht umfasst | 2 000 |
 | III.M.2. | Benachrichtigung der Übermittlung der Unterlagen an zuständige Behörden von Mitgliedstaaten gemäß Art. 18 Abs. 2 der Verordnung (EU) 2020/1503 | 300 |
+**DLT-Pilot-Verordnung – Verordnung (EU) 2022/858**
+| Tarifpost | Gegenstand | Euro |
+| III.N.1. | Erteilung einer besonderen Genehmigung für den Betrieb eines DLT-MTF gemäß Art. 8 der Verordnung (EU) 2022/858 über eine Pilotregelung für auf Distributed-Ledger-Technologie basierende Marktinfrastrukturen und zur Änderung der Verordnungen (EU) Nr. 600/2014 und (EU) Nr. 909/2014 sowie der Richtlinie 2014/65/EU, ABl. Nr. L 151 vom 02.06.2022 S. 1 | 5 000 |
+| III.N.2. | Erteilung einer besonderen Genehmigung für den Betrieb eines DLT-SS gemäß Art. 9 der Verordnung (EU) 2022/858 | 5 000 |
+| III.N.3. | Erteilung einer besonderen Genehmigung für den Betrieb eines DLT-TSS gemäß Art. 10 der Verordnung (EU) 2022/858 | 10 000 |
+| III.N.4. | Bewilligung einer neuen besonderen Genehmigung, Ausnahme oder Änderung gemäß Art. 8 Abs. 13, Art. 9 Abs. 13 oder Art. 10 Abs. 13 der Verordnung (EU) 2022/858 | 2 000 |
 **4. Abschnitt**
 **Rechnungskreis 4 (Pensionskassenaufsicht)**
 **Pensionskassengesetz**
