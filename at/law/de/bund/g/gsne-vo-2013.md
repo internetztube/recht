@@ -453,7 +453,7 @@ Alle Rechnungen sind am 15. des dem Leistungserbringungsmonat folgenden Monats f
 (5) Die Multiplikatoren gemäß § 3 Abs. 9 Z 3 und Z 4 sind erstmals für day-ahead-Kapazitäten sowie für Rest of the Day- und Within Day-Produkte mit einem Laufzeitbeginn ab 1. Oktober 2017, 6 Uhr, anwendbar; bis zu diesem Zeitpunkt gilt der Multiplikator 1.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40249072","since":"2022-12-17","amended_by":"BGBl. II Nr. 465/2022"} -->
+<!-- {"label":"§ 21","id":"NOR40251752","since":"2023-03-24","amended_by":"BGBl. II Nr. 74/2023"} -->
 
 **Inkrafttreten**
 § 21. (1) Diese Verordnung tritt mit 1. Jänner 2013 in Kraft.
@@ -480,6 +480,7 @@ Alle Rechnungen sind am 15. des dem Leistungserbringungsmonat folgenden Monats f
 (22) § 2 Abs. 1 Z 13 zweiter Satz, in der Fassung der Verordnung BGBl. II Nr. 346/2022, tritt mit Beginn des Gastages 1. Oktober 2022 in Kraft.
 (23) § 3 Abs. 2a und Abs. 3a, § 4 Abs. 2a und § 7 Abs. 2 zweiter Satz, jeweils in der Fassung der Verordnung BGBl. II Nr. 408/2022, treten mit dem der Kundmachung folgenden Gastag in Kraft. Im Monat des Inkrafttretens ist die Ausgleichszahlung nach § 7 Abs. 2 tagesbezogen zu aliquotieren.
 (24) § 2 Abs. 1 Z 13, § 10 Abs. 8 Z 1 und 2, § 11 Abs. 3 Z 6 und 7, § 12 Abs. 2 und 6, § 13 Abs. 2 Z 1 bis 3, § 14 Abs. 7 Z 1 bis 3, § 17 Abs. 2 bis 6 und § 19, in der Fassung der GSNE-VO 2013 – Novelle 2023, BGBl. II Nr. 465/2022, treten mit Beginn des Gastages 1. Jänner 2023 in Kraft.
+(25) § 2 Abs. 1 Z 13 zweiter Satz, in der Fassung der Verordnung BGBl. II Nr. 74/2023, tritt mit Beginn des Gastages 1. April 2023 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40223692","since":"2021-01-01","amended_by":"BGBl. II Nr. 254/2020"} -->
