@@ -13,22 +13,24 @@ language_status: "official"
 # Erstellung von Indizes der Preisentwicklung von Importen
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40179446","since":"2016-01-29","amended_by":"BGBl. II Nr. 27/2016"} -->
+<!-- {"label":"§ 1","id":"NOR40251789","since":"2023-03-25","amended_by":"BGBl. II Nr. 75/2023"} -->
 
 **Anordnung zur Erstellung von Preisindizes**
-§ 1. Die Bundesanstalt Statistik Österreich (Bundesanstalt) hat zur Erfüllung der Verpflichtungen Österreichs auf Grund
-- 1. der Verordnung (EG) Nr. 1165/98 über Konjunkturstatistiken über Konjunkturstatistiken, ABl. Nr. L 162 vom 05.06.1998 S. 1;
-- 2. der Verordnung (EG) Nr. 657/2007 zur Durchführung der Verordnung (EG) Nr. 1165/98 des Rates über Konjunkturstatistiken im Hinblick auf die Aufstellung von europäischen Stichprobenplänen, ABl. L 155 vom 15.6.2007, S. 7 und
-- 3. der Verordnung (EU) Nr. 549/2013 zum Europäischen System Volkswirtschaftlicher Gesamt-rechnungen auf nationaler und regionaler Ebene in der Europäischen Union, ABl. Nr. L 174 vom 26.06.2013 S. 1,
+§ 1. Die Bundesanstalt „Statistik Österreich“ (Bundesanstalt) hat zur Erfüllung der Verpflichtungen Österreichs auf Grund
+- 1. der Verordnung (EU) 2152/2019 über europäische Unternehmensstatistiken, zur Aufhebung von zehn Rechtsakten im Bereich Unternehmensstatistiken;
+- 2. der Durchführungsverordnung (EU) 1197/2020 zur Festlegung technischer Spezifikationen und Einzelheiten nach der Verordnung (EU) 2152/2019;
+- 3. der Verordnung (EG) Nr. 1165/98 über Konjunkturstatistiken;
+- 4. der Verordnung (EG) Nr. 657/2007 zur Durchführung der Verordnung (EG) Nr. 1165/98 über Konjunkturstatistiken im Hinblick auf die Aufstellung von europäischen Stichprobenplänen und
+- 5. der Verordnung (EU) Nr. 549/2013 zum Europäischen System Volkswirtschaftlicher Gesamtrechnungen auf nationaler und regionaler Ebene in der Europäischen Union
 Preiserhebungen durchzuführen und Indizes der Importpreise zu erstellen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40179447","since":"2016-01-29","amended_by":"BGBl. II Nr. 27/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40251790","since":"2023-03-25","amended_by":"BGBl. II Nr. 75/2023"} -->
 
 **Periodizität, Erhebungsstichtag**
 § 2. (1) Es sind zu erheben:
-- 1. die Importpreise und die damit zusammenhängenden Erhebungsmerkmale (§ 4 Abs. 1 Z 2) für folgende Klassen der ÖCPA 2008 monatlich: 06.10 (Erdöl), 21.10 (Pharmazeutische Grundstoffe), 21.20 (Pharmazeutische Spezialitäten und sonstige pharmazeutische Erzeugnisse), 24.41 (Edelmetalle und Halbzeug daraus), 26.20 (Datenverarbeitungsgeräte und periphere Geräte), 26.30 (Geräte und Einrichtungen der Telekommunikationstechnik), 29.10 (Kraftwagen und Kraftwagenmotoren) und 29.32 (Andere Teile und anderes Zubehör für Kraftwagen);
-- 2. die Importpreise und die damit zusammenhängenden Erhebungsmerkmale (§ 4 Abs. 1 Z 2) für Güter der Abschnitte A (Erzeugnisse der Landwirtschaft, Forstwirtschaft und Fischerei), B (Bergbauerzeugnisse; Steine und Erden), C (Hergestellte Waren) und D (Energie und Dienstleistungen der Energieversorgung) der ÖCPA 2008 vierteljährlich;
+- 1. die Importpreise und die damit zusammenhängenden Erhebungsmerkmale (§ 4 Abs. 1 Z 2) für folgende Klassen der ÖCPA 2015 monatlich: 06.10 (Erdöl), 21.10 (Pharmazeutische Grundstoffe), 21.20 (Pharmazeutische Spezialitäten und sonstige pharmazeutische Erzeugnisse), 24.41 (Edelmetalle und Halbzeug daraus), 26.20 (Datenverarbeitungsgeräte und periphere Geräte), 26.30 (Geräte und Einrichtungen der Telekommunikationstechnik), 29.10 (Kraftwagen und Kraftwagenmotoren) und 29.32 (Andere Teile und anderes Zubehör für Kraftwagen);
+- 2. die Importpreise und die damit zusammenhängenden Erhebungsmerkmale (§ 4 Abs. 1 Z 2) für Güter der Abschnitte A (Erzeugnisse der Landwirtschaft, Forstwirtschaft und Fischerei), B (Bergbauerzeugnisse; Steine und Erden), C (Hergestellte Waren) und D (Energie und Dienstleistungen der Energieversorgung) der ÖCPA 2015 vierteljährlich;
 - 3. die produktspezifischen Strukturdaten gemäß § 4 Abs. 1 Z 2 jährlich.
 (2) Die Erhebungen gemäß Abs. 1 haben stichtagsbezogen zu erfolgen. Der Stichtag ist
 - 1. für die Erhebungen gemäß Abs. 1 Z 1 der 15. jeden Monats und
@@ -36,14 +38,14 @@ Preiserhebungen durchzuführen und Indizes der Importpreise zu erstellen.
 (3) Fällt bei den Erhebungen gemäß Abs. 2 der Stichtag auf einen Sonn- oder Feiertag, so ist der Stichtag der darauf folgende Arbeitstag.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40109673","since":"2009-09-01","amended_by":"BGBl. II Nr. 276/2009"} -->
+<!-- {"label":"§ 3","id":"NOR40251791","since":"2023-03-25","amended_by":"BGBl. II Nr. 75/2023"} -->
 
 **Statistische Einheiten**
 § 3. (1) Statistische Einheiten im Sinne dieser Verordnung sind:
 - 1. Unternehmen und fachliche Einheiten auf örtlicher Ebene (Betriebe) gemäß Art. 1 und 2 der Verordnung (EWG) Nr. 696/93 betreffend die statistischen Einheiten für die Beobachtung und Analyse der Wirtschaft in der Gemeinschaft und
 - 2. Betriebe im Sinne des § 2 des Körperschaftsteuergesetzes 1988, sofern diese Unternehmer im Sinne des § 2 Abs. 3 des Umsatzsteuergesetzes 1994 sind, sowie Schlachthöfe,
 die Tätigkeiten gemäß Abs. 2 verrichten.
-(2) Tätigkeiten im Sinne des Abs. 1 sind Wirtschaftstätigkeiten im Sinne der nach § 4 Abs. 5 des Bundesstatistikgesetzes 2000 in der Bundesanstalt aufgelegten und unter der Internetadresse www.statistik.at veröffentlichten Systematik der Wirtschaftstätigkeiten ÖNACE 2008, sofern dabei Waren der Abschnitte A bis D gemäß der nach § 4 Abs. 5 des Bundesstatistikgesetzes 2000 in der Bundesanstalt aufgelegten und unter der Internetadresse www.statistik.at veröffentlichten Grundsystematik der Güter, ÖCPA 2008, bzw. Waren der Abschnitte I – XX gemäß der nach § 4 Abs. 5 des Bundesstatistikgesetzes 2000 in der Bundesanstalt aufgelegten und unter der Internetadresse www.statistik.at veröffentlichen Kombinierten Nomenklatur (KN) importiert werden (Importgüter).
+(2) Tätigkeiten im Sinne des Abs. 1 sind Wirtschaftstätigkeiten im Sinne der nach § 4 Abs. 5 des Bundesstatistikgesetzes 2000 in der Bundesanstalt aufgelegten und unter der Internetadresse www.statistik.at veröffentlichten Systematik der Wirtschaftstätigkeiten ÖNACE 2008, sofern dabei Waren der Abschnitte A bis D gemäß der nach § 4 Abs. 5 des Bundesstatistikgesetzes 2000 in der Bundesanstalt aufgelegten und unter der Internetadresse www.statistik.at veröffentlichten Grundsystematik der Güter, ÖCPA 2015, bzw. Waren der Abschnitte I – XX gemäß der nach § 4 Abs. 5 des Bundesstatistikgesetzes 2000 in der Bundesanstalt aufgelegten und unter der Internetadresse www.statistik.at veröffentlichen Kombinierten Nomenklatur (KN) importiert werden (Importgüter).
 (3) Die örtliche Ebene im Sinne des Abs. 1 Z 1 ist durch den Standort, die fachliche Einheit durch Zuordnung der jeweiligen Tätigkeit zu den in Abs. 2 angeführten Gliederungsebenen der ÖNACE 2008 bestimmt.
 
 ## § 4
@@ -66,22 +68,21 @@ die Tätigkeiten gemäß Abs. 2 verrichten.
 (3) Die Befragung kann je nach Zweckmäßigkeit schriftlich oder mündlich erfolgen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40085187","since":"2007-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40251792","since":"2023-03-25","amended_by":"BGBl. II Nr. 75/2023"} -->
 
 **Auswahl der Erhebungseinheiten; Stichprobe**
 § 6. (1) Die Bundesanstalt hat jene Erhebungseinheiten sowie Waren für die Erhebung auszuwählen, die als repräsentativ gelten (Prinzip der repräsentativen Auswahl).
 (2) Als repräsentativ gemäß Abs. 1 gelten:
 - 1. Erhebungseinheiten, wenn sie produktspezifisch eine solche Importumsatzbedeutung aufweisen, dass sie aller Voraussicht nach die Preisentwicklung der repräsentierten Produktgruppe ausreichend zuverlässig abbilden und
 - 2. Waren, wenn sie am Importwert einen solchen Anteil aufweisen, dass davon ausgegangen werden kann, dass sie die Preisentwicklung der gehandelten Waren ausreichend zuverlässig abbilden.
-(3) Die Bundesanstalt hat die Erhebungseinheiten auf Grundlage der Daten des Registers gemäß § 25 des Bundesstatistikgesetzes 2000 auszuwählen.
+(3) Die Bundesanstalt hat die Erhebungseinheiten auf Grundlage der Daten des Registers gemäß § 25a des Bundesstatistikgesetzes 2000 auszuwählen.
 (4) Die Bundesanstalt hat bei der konkreten Auswahl der zu befragenden Erhebungseinheiten auf den Grundsatz der Respondentenentlastung im Sinne des § 7 Abs. 3 des Bundesstatistikgesetzes 2000 Bedacht zu nehmen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40085188","since":"2007-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40251793","since":"2023-03-25","amended_by":"BGBl. II Nr. 75/2023"} -->
 
 **Erhebungsunterlagen**
-§ 7. (1) Die Bundesanstalt hat für eine kostenlose Zustellung der Erhebungsformulare an die auskunftspflichtigen Meldeeinheiten zu sorgen. Auf Verlangen sind die Erhebungsformulare auf elektronischem Wege zur Verfügung zu stellen.
-(2) Die Bundesanstalt hat Vorsorge zu treffen, dass die Auskunftserteilung und die Übermittlung der Erhebungsformulare auf elektronischem Wege erfolgen können.
+§ 7. Die Bundesanstalt hat Vorsorge zu treffen, dass die Auskunftserteilung und die Übermittlung der Erhebungsformulare auf elektronischem Wege erfolgen können. Soweit beim Auskunftspflichtigen offensichtlich die technischen Voraussetzungen für eine elektronische Meldung gegeben sind, sind diesem die Erhebungsunterlagen auf elektronischem Weg zur Verfügung zu stellen. Sind die technischen Voraussetzungen für eine elektronische Meldung beim Auskunftspflichtigen nicht vorhanden, so hat der Auskunftspflichtige dies innerhalb von zwei Wochen nach Erhalt der Zugangsberechtigung für die Erhebungsformulare der Bundesanstalt schriftlich mitzuteilen. Die Bundesanstalt hat dem Auskunftspflichtigen aufgrund einer solchen Mitteilung die Erhebungsformulare in Papierform kostenlos zu übermitteln und der Auskunftspflichtige hat diese bis zu der in § 10 Abs. 3 genannten Frist ausgefüllt postalisch zu retournieren.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40085189","since":"2007-01-01"} -->
@@ -105,53 +106,56 @@ die Tätigkeiten gemäß Abs. 2 verrichten.
 (4) Die Bundesanstalt hat die Auskunfts- und Mitwirkungspflichtigen über die Rechtsfolgen gemäß § 66 des Bundesstatistikgesetzes 2000 bei Verweigerung der Mitwirkung oder Auskunft und bei wissentlich unvollständigen oder nicht dem besten Wissen entsprechenden Angaben zu belehren.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40109675","since":"2009-09-01","amended_by":"BGBl. II Nr. 276/2009"} -->
+<!-- {"label":"§ 11","id":"NOR40251794","since":"2023-03-25","amended_by":"BGBl. II Nr. 75/2023"} -->
 
 **Veröffentlichung der Ergebnisse**
 § 11. (1) Die Bundesanstalt hat die Indizes innerhalb von 45 Tagen nach Ende der Berichtsperiode der Öffentlichkeit kostenlos im Internet zugänglich zu machen.
-(2) Die Veröffentlichung gemäß Abs. 1 hat in Teilindizes auf der Ebene der Abteilungen der ÖCPA 2008 zu erfolgen.
+(2) Die Veröffentlichung gemäß Abs. 1 hat in Teilindizes auf der Ebene der Abteilungen der ÖCPA 2015 zu erfolgen.
 (3) Die Bundesanstalt hat die Berechnung der Indizes durch Metadaten entsprechend dem Special Data Dissemination Standard des Internationalen Währungsfonds zu dokumentieren. Insbesondere sind für den Index das jeweils gültige Gewichtungsschema und die Verkettungsfaktoren (für alle existierenden alten Indexreihen) auf der Homepage der Bundesanstalt kostenlos zur Verfügung zu stellen.
 (4) In der von der Bundesanstalt veröffentlichten Index-Reihe ist der jeweils aktuelle Indexwert als vorläufig anzusehen. Ein als vorläufig veröffentlichter Index ist in der folgenden Periode in endgültiger Form vorzulegen.
 (5) In der von der Bundesanstalt veröffentlichten Index-Reihe sind Revisionen deutlich zu kennzeichnen.
 (6) Die Veröffentlichungstermine für den Importpreisindex sind bis 31. Dezember des der Veröffentlichung des Indizes vorangehenden Jahres der Öffentlichkeit bekannt zu geben.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40209475","since":"2018-11-22","amended_by":"BGBl. II Nr. 286/2018"} -->
+<!-- {"label":"§ 12","id":"NOR40251795","since":"2023-03-25","amended_by":"BGBl. II Nr. 75/2023"} -->
 
 **Kostenersatz**
-§ 12. (1) Der Bundesanstalt gebührt ein zusätzlicher jährlicher Kostenersatz für das Jahr 2018 in der Höhe von 341.617 Euro. Der Anspruch auf Kostenersatz besteht gegenüber dem Bundesminister für Digitalisierung und Wirtschaftsstandort (BMDW) und dem Bundesminister für Finanzen (BMF) für die Erhebungsjahre 2018 bis 2022 jeweils in folgender Höhe:
-| BMDW | BMF |
-| 2018 | 114 561 Euro | 227 056 Euro |
-| 2019 | 117 425 Euro | 232 732 Euro |
-| 2020 | 120 361 Euro | 238 551 Euro |
-| 2021 | 123 370 Euro | 244 514 Euro |
-| 2022 | 126 454 Euro | 250 627 Euro |
-Im Jahr 2022 sind die Kosten für die Durchführung der Statistik nach dieser Verordnung einer Evaluierung zu unterziehen und für die Erhebungsjahre ab 2023 neu festzulegen.
-(2) Die Bundesanstalt ist verpflichtet, bei der Europäischen Union alle möglichen Zuwendungen für die Durchführung der Statistiken nach dieser Verordnung in Anspruch zu nehmen. Der Kostenersatz reduziert sich jeweils um den Betrag, den die Bundesanstalt von der Europäischen Union erhält.
+§ 12. (1) Die Bundesanstalt hat gegenüber dem Bundesminister für Arbeit und Wirtschaft (BMAW) und dem Bundesminister für Finanzen (BMF) Anspruch auf Kostenersatz, welcher für die Erhebungsjahre 2023 bis 2027 jeweils in folgender Höhe gebührt:
+| BMAW | BMF |
+| 2023 | 127 136 Euro | 254 271 Euro |
+| 2024 | 129 858 Euro | 259 716 Euro |
+| 2025 | 133 754 Euro | 267 508 Euro |
+| 2026 | 137 767 Euro | 275 533 Euro |
+| 2027 | 141 900 Euro | 283 799 Euro |
+Im Jahr 2027 sind die Kosten für die Durchführung der Statistik nach dieser Verordnung einer Evaluierung zu unterziehen und für die Erhebungsjahre ab 2028 neu festzulegen.
+(2) Die Bundesanstalt ist verpflichtet, bei der Europäischen Union alle möglichen Zuwendungen für die Durchführung der Statistiken nach dieser Verordnung in Anspruch zu nehmen. Der Kostenersatz reduziert sich jeweils um den Betrag, den die Bundesanstalt von der Europäischen Union erhält, im Verhältnis der Anteile der von den Bundesministern gemäß Abs. 1 zu tragenden Beträge zum Gesamtbetrag.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40085194","since":"2007-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40251796","since":"2023-03-25","amended_by":"BGBl. II Nr. 75/2023"} -->
 
 **Verwendung der geschlechtsspezifischen Form**
-§ 13. Soweit in dieser Verordnung personenbezogene Bezeichnungen verwendet werden, gilt die gewählte Form für beide Geschlechter.
+§ 13. Soweit in dieser Verordnung personenbezogene Bezeichnungen verwendet werden, gilt die gewählte Form für alle Geschlechter.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40209476","since":"2018-11-22","amended_by":"BGBl. II Nr. 286/2018"} -->
+<!-- {"label":"§ 14","id":"NOR40251797","since":"2023-03-25","amended_by":"BGBl. II Nr. 75/2023"} -->
 
 **Verweisungen**
 § 14. Soweit in dieser Verordnung auf andere Rechtvorschriften verwiesen wird, sind diese in folgender Fassung anzuwenden:
-- 1. Verordnung (EG) Nr. 1165/98 über Konjunkturstatistiken, ABl. Nr. L 162 vom 05.06.1998 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 461/2012, ABl. Nr. L 142 vom 01.06.2012 S. 26;
-- 2. Verordnung (EG) Nr. 657/2007 zur Durchführung der Verordnung (EG) Nr. 1165/98 des Rates über Konjunkturstatistiken im Hinblick auf die Aufstellung von europäischen Stichprobenplänen, ABl. Nr. L 155 vom 15.06.2007 S. 7, zuletzt geändert durch die Verordnung (EU) 2015/458, ABl. Nr. L 76 vom 20.03.2015 S. 3;
-- 3. Verordnung (EU) Nr. 549/2013 zum Europäischen System Volkswirtschaftlicher Gesamt-rechnungen auf nationaler und regionaler Ebene in der Europäischen Union, ABl. Nr. L 174 vom 21.5.2013, S. 1, zuletzt geändert durch die Delegierte Verordnung (EU) 2015/1342, ABl. Nr. L 207 vom 04.08.2015 S. 35;
-- 4. Verordnung (EWG) Nr. 696/93 betreffend die statistischen Einheiten für die Beobachtung und Analyse der Wirtschaft in der Gemeinschaft, ABl. Nr. L 76 vom 30.03.1993 S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 1137/2008, ABl. Nr. L 311 vom 21.11.2008 S. 1;
-- 5. Verordnung (EG) Nr. 1503/2006 zur Durchführung und Änderung der Verordnung (EG) Nr. 1165/98 des Rates über Konjunkturstatistiken im Hinblick auf die Definition der Variablen, die Liste der Variablen und die Häufigkeit der Datenerstellung, ABl. Nr. L 281 vom 12.10.2006 S. 15, zuletzt geändert durch die Verordnung (EU) Nr. 461/2012, ABl. Nr. L 142 vom 01.06.2012 S. 26;
-- 6. Körperschaftsteuergesetz 1988 – KStG 1988, BGBl. Nr. 401, in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2017;
-- 7. Umsatzsteuergesetz 1994 – UStG 1994, BGBl. Nr. 663, in der Fassung des Bundesgesetzes BGBl. I Nr. 12/2018;
-- 8. Handelsstatistisches Gesetz 1995 – HStG 1995, BGBl. Nr. 173, in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2004.
+- 1. Verordnung (EU) 2152/2019 über europäische Unternehmensstatistiken, zur Aufhebung von zehn Rechtsakten im Bereich Unternehmensstatistiken, ABl. Nr. L 327 vom 17.12.2019 S. 1;
+- 2. Durchführungsverordnung (EU) 1197/2020 zur Festlegung technischer Spezifikationen und Einzelheiten nach der Verordnung (EU) 2152/2019, ABl. Nr. L 271 vom 18.8.2020 S. 1;
+- 3. Verordnung (EG) Nr. 1165/98 über Konjunkturstatistiken, ABl. Nr. L 162 vom 05.06.1998 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 461/2012, ABl. Nr. L 142 vom 01.06.2012 S. 26;
+- 4. Verordnung (EG) Nr. 657/2007 zur Durchführung der Verordnung (EG) Nr. 1165/98 über Konjunkturstatistiken im Hinblick auf die Aufstellung von europäischen Stichprobenplänen, ABl. Nr. L 155 vom 15.06.2007 S. 7, zuletzt geändert durch die Verordnung (EU) 458/2015, ABl. Nr. L 76 vom 20.03.2015 S. 3;
+- 5. Verordnung (EU) Nr. 549/2013 zum Europäischen System Volkswirtschaftlicher Gesamtrechnungen auf nationaler und regionaler Ebene in der Europäischen Union, ABl. Nr. L 174 vom 26.06.2013, S. 1, zuletzt geändert durch die Delegierte Verordnung (EU) 1342/2015, ABl. Nr. L 207 vom 04.08.2015 S. 35;
+- 6. Verordnung (EWG) Nr. 696/93 betreffend die statistischen Einheiten für die Beobachtung und Analyse der Wirtschaft in der Gemeinschaft, ABl. Nr. L 76 vom 30.03.1993 S. 1, zuletzt geändert durch die Verordnung (EG) Nr. 1137/2008, ABl. Nr. L 311 vom 21.11.2008 S. 1;
+- 7. Verordnung (EG) Nr. 1503/2006 zur Durchführung und Änderung der Verordnung (EG) Nr. 1165/98 über Konjunkturstatistiken im Hinblick auf die Definition der Variablen, die Liste der Variablen und die Häufigkeit der Datenerstellung, ABl. Nr. L 281 vom 12.10.2006 S. 15, zuletzt geändert durch die Verordnung (EU) Nr. 461/2012, ABl. Nr. L 142 vom 01.06.2012 S. 26;
+- 8. Körperschaftsteuergesetz 1988 (KStG 1988), BGBl. Nr. 401/1988, in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022;
+- 9. Umsatzsteuergesetz 1994 (UStG 1994), BGBl. Nr. 663/1994, in der Fassung des Bundesgesetzes BGBl. I Nr. 194/2022;
+- 10. Handelsstatistisches Gesetz 1995 (HStG 1995), BGBl. Nr. 173/1995, in der Fassung des Bundesgesetzes BGBl. I Nr. 186/2021.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40109678","since":"2009-09-01","amended_by":"BGBl. II Nr. 276/2009"} -->
+<!-- {"label":"§ 15","id":"NOR40251798","since":"2023-03-25","amended_by":"BGBl. II Nr. 75/2023"} -->
 
 **In-Kraft-Treten**
 § 15. (1) Diese Verordnung tritt mit 1. Jänner 2007 in Kraft.
 (2) Der Titel, § 2 Abs. 1 Z 1 und 2, § 3 Abs. 1 Z 2, § 3 Abs. 2 und 3, § 4 Abs. 3, § 11 Abs. 2, § 14 Z 1 bis 8 und § 15 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 276/2009 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(3) Der Titel, § 1, § 2 Abs. 1 Z 1 und 2, § 3 Abs. 2, § 6 Abs. 3, § 7, § 11 Abs. 2, § 12 Abs. 1, § 13 und § 14 in der Fassung der Verordnung BGBl. II Nr. 75/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
