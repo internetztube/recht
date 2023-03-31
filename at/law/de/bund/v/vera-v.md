@@ -264,7 +264,7 @@ Die Meldungen gemäß dieser Ziffer sind mit Stand an den Meldestichtagen gemä�
 - 7. soweit auf Bestimmungen der Kreditinstitute-Immobilienfinanzierungsmaßnahmen-Verordnung – KIM-V, BGBl. II Nr. 230/2022, verwiesen wird, ist diese in der Stammfassung anzuwenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40251618","since":"2023-03-17","amended_by":"BGBl. II Nr. 67/2023"} -->
+<!-- {"label":"§ 17","id":"NOR40251824","since":"2023-03-31","amended_by":"BGBl. II Nr. 79/2023"} -->
 
 **Übergangs- und Schlussbestimmungen**
 § 17. (1) Diese Verordnung tritt mit 1. Jänner 2007 in Kraft. § 5 Abs. 1 Z 1 sowie die §§ 7 bis 14, ausgenommen § 9 Abs. 1 Z 4 in Verbindung mit § 10, und § 13 Abs. 1 Z 3 sind erstmalig auf Meldungen zum Stichtag 31. März 2008 anzuwenden.
@@ -294,11 +294,12 @@ Die Meldungen gemäß dieser Ziffer sind mit Stand an den Meldestichtagen gemä�
 - 2. für den Zeitraum 1. Oktober 2022 bis 31. Dezember 2022 mit Stichtag 31. Dezember 2022
 eine Meldung gemäß § 6a Abs. 1 zu erstatten. Für den Zeitraum von 1. Juli bis 31. Dezember 2022 ist keine über Z 1 und 2 hinausgehende halbjährliche Meldung zu erstatten.
 (24) Die Anlage A1a in der Fassung der Verordnung BGBl. II Nr. 67/2023 tritt mit 31. März 2023 in Kraft und ist erstmals auf Meldungen zum Stichtag 31. März 2023 anzuwenden. Die Anlagen A3b, B3b und C3b, D3b und E3b in der Fassung der Verordnung BGBl. II Nr. 67/2023 treten mit 30. Juni 2023 in Kraft und sind erstmals auf Meldungen zum Stichtag 30. Juni 2023 anzuwenden. Die Anlage A1c in der Fassung der Verordnung BGBl. II Nr. 67/2023 tritt mit 31. Dezember 2023 in Kraft und ist erstmals auf Meldungen zum Stichtag 31. Dezember 2023 anzuwenden. § 5 Abs. 1 Z 3, § 6 Abs. 2, § 10a und § 11 Abs. 2 sowie die Anlagen REMBM, REMGAP, REMHE und REMHR in der Fassung der Verordnung BGBl. II Nr. 67/2023 treten mit dem auf die Kundmachung folgenden Tag in Kraft und sind erstmals auf nach diesem Datum zu erstattende Meldungen mit der Maßgabe anzuwenden, dass Meldungen aufgrund dieser Bestimmungen im Kalenderjahr 2023 jedenfalls bis zum 31. August 2023 erstattet werden können. Der Risikoausweis ist erstmals für im Kalenderjahr 2023 zu erstattende Meldungen entsprechend den Anlagen REMBM, REMHE und REMHR und erstmals für im Kalenderjahr 2024 zu erstattende Meldungen entsprechend der Anlage REMGAP zu gliedern. § 9 Abs. 3 sowie die Anlagen A3e, A3f, F3e und F3f treten mit Ablauf des Tags der Kundmachung der Verordnung BGBl. II Nr. 67/2023 außer Kraft. § 6c und § 10d sowie die Anlagen J1 und J2 treten mit Ablauf des 12. Mai 2023 außer Kraft und sind letztmalig auf Meldungen zum Meldestichtag 31. März 2023 anzuwenden.
+(25) § 6a Abs. 2 Z 14 und 15 sowie die Anlage H in der Fassung der Verordnung BGBl. II Nr. 79/2023 treten mit 1. April 2023 in Kraft. Für den Berichtszeitraum 1. Jänner bis 31. März 2023 sowie für den Berichtszeitraum 1. April bis 30. Juni 2023 sind dazu getrennte Meldungen jeweils bis zum 45. Bankarbeitstag nach dem 30. Juni 2023 zu erstatten. Meldungen sind erstmals für den Berichtszeitraum 1. April bis 30. Juni 2023 gemäß § 6a sowie gemäß der Anlage H in der Fassung der Verordnung BGBl. II Nr. 79/2023 zu erstatten.
 (__________________
 Anm. 1: richtig wäre „§ 14a Abs. 2 vorletzter und letzter Satz“)
 
 ## Anl. 1/1a
-<!-- {"label":"Anl. 1/1a","id":"NOR40224944","since":"2020-12-31","amended_by":"BGBl. II Nr. 328/2020"} -->
+<!-- {"label":"Anl. 1/1a","id":"NOR40251619","since":"2023-03-31","amended_by":"BGBl. II Nr. 67/2023"} -->
 
 **Anlage A1a**
 **zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
