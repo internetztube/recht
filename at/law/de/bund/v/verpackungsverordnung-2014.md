@@ -230,7 +230,7 @@ beizufügen.
 (Anm.: Abs. 8 aufgehoben durch Z 22, BGBl. II Nr. 597/2021)
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40240509","since":"2023-01-01","amended_by":"BGBl. II Nr. 597/2021"} -->
+<!-- {"label":"§ 10","id":"NOR40240510","since":"2023-04-01","amended_by":"BGBl. II Nr. 597/2021"} -->
 
 **3. Abschnitt**
 **Pflichten für gewerbliche Verpackungen**
@@ -240,8 +240,7 @@ beizufügen.
 (3) Vertreiber von gewerblichen Verpackungen haben die nachfolgende Vertriebsstufe über die Teilnahme des Primärverpflichteten gemäß § 13g Abs. 1 Z 1 bis 3 AWG 2002 in geeigneter Weise, einschließlich der Angabe des jeweiligen Sammel- und Verwertungssystems und der Tarifkategorie, zumindest jährlich oder bei einer wesentlichen Änderung zu informieren, wie beispielsweise auf Bestell- oder Lieferpapieren.
 (4) Im Fall der Teilnahme einer vor- oder nachgelagerten Vertriebsstufe des Primärverpflichteten gemäß § 13g Abs. 1 Z 1 bis 3 AWG 2002 hat der Teilnehmende dem Primärverpflichteten einen Nachweis in Form einer rechtsverbindlichen Erklärung über die Teilnahme zu übermitteln. Diese rechtsverbindliche Erklärung hat die Angabe des Sammel- und Verwertungssystems, des Zeitraums und der Tarifkategorie sowie das Ausmaß der Beteiligung zu enthalten und ist zumindest jährlich oder bei einer wesentlichen Änderung abzugeben und kann insbesondere auf der jeweiligen Rechnung oder auf dem jeweiligen Lieferschein erfolgen. Die Primärverpflichteten gemäß § 13g Abs. 1 Z 1 bis 3 AWG 2002 haben die an sie übermittelten Nachweise mindestens sieben Jahre aufzubewahren und der Behörde auf Verlangen vorzulegen.
 (5) Primärverpflichtete gemäß § 13g Abs. 1 Z 1 bis 3 AWG 2002 haben für gewerbliche Verpackungen, soweit sie nachweislich an Großanfallstellen geliefert werden und dafür keine Teilnahme an einem Sammel- und Verwertungssystem erfolgt, getrennt nach Großanfallstellen und gegliedert nach Packstoffen und Verbundverpackungen und die jeweilige Masse aufzuzeichnen. Diese Aufzeichnungen sind der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie jederzeit auf Verlangen vorzulegen. Meldungen für das Kalenderjahr 2021 sind gemäß Anhang 3 in der Fassung der Verpackungsverordnung 2014, BGBl. II Nr. 184/2014, abzugeben.
-(Anm.: Abs. 6 aufgehoben durch Z 25, BGBl. II Nr. 597/2021)
-(7) Soweit die Primärverpflichteten gemäß § 13g Abs. 1 Z 1 bis 3 AWG 2002 die Rücknahmeverpflichtungen des Abs. 5 Z 2 nicht zu 100% erfüllt haben, haben sie hinsichtlich der Differenzmasse zwischen dem tatsächlich erreichten Rücklauf und 100% der in Verkehr gesetzten gewerblichen Verpackungsmasse binnen drei Monaten nach Ablauf jedes Kalenderjahres rückwirkend gesamthaft an einem dafür genehmigten Sammel- und Verwertungssystem teilzunehmen.
+(Anm.: Abs. 6 und 7 aufgehoben durch Z 25, BGBl. II Nr. 597/2021)
 (8) Primärverpflichtete gemäß § 13g Abs. 1 Z 1 bis 3 AWG 2002 für gewerbliche Verpackungen, für die keine Teilnahme an einem Sammel- und Verwertungssystem erfolgt, haben die Meldungen für das Kalenderjahr 2022 gemäß Anhang 3 in der Fassung der Verpackungsverordnung 2014, BGBl. II Nr. 184/2014, abzugeben.
 
 ## § 11
