@@ -74,7 +74,7 @@ an ein gemäß dieser Ziffer meldendes Kreditinstitut richtet.
 (3) Der Risikoausweis gemäß der Anlage A3g ist unverzüglich nach Ablauf eines jeden Kalenderjahres, spätestens aber bis zum zwanzigsten Bankarbeitstag nach dem Meldestichtag zu übermitteln.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40244857","since":"2022-10-01","amended_by":"BGBl. II Nr. 230/2022"} -->
+<!-- {"label":"§ 6a","id":"NOR40251826","since":"2023-04-01","amended_by":"BGBl. II Nr. 79/2023"} -->
 
 **Meldungen zu Fremdkapitalfinanzierungen von Immobilien**
 § 6a. (1) CRR-Kreditinstitute gemäß § 1a Abs. 1 Z 1 BWG mit Sitz im Inland sowie CRR-Kreditinstitute aus Mitgliedstaaten, die in Österreich gemäß § 9 Abs. 1 BWG über eine Zweigstelle tätig werden, haben die Meldungen zu privaten Wohnimmobilienfinanzierungen entsprechend der Anlage H halbjährlich auf unkonsolidierter Basis zu übermitteln.
@@ -100,7 +100,8 @@ an ein gemäß dieser Ziffer meldendes Kreditinstitut richtet.
 - 11. Marktwert: im Hinblick auf Immobilien der Marktwert gemäß Art. 4 Abs. 1 Nr. 76 der Verordnung (EU) Nr. 575/2013;
 - 12. Einkommen: bei natürlichen Personen als Kreditnehmer das Einkommen im Sinne des § 8 Abs. 4 KIM-V;
 - 13. Laufzeit: die Laufzeit beginnend mit der Auszahlung der Kreditsumme, bei Auszahlungen in mehreren Teilen mit der Auszahlung des ersten Teils, bei Rahmenkrediten mit der ersten Möglichkeit des Abrufs durch den Kreditnehmer;
-- 14. Geringfügigkeitsgrenze: die kreditnehmerbezogene Geringfügigkeitsgrenze gemäß § 5 Abs. 1 KIM-V unter Berücksichtigung der Berechnungsvorschriften gemäß § 9 KIM-V.
+- 14. Geringfügigkeitsgrenze: die kreditnehmerbezogene Geringfügigkeitsgrenze gemäß § 5 Abs. 1 KIM-V unter Berücksichtigung der Berechnungsvorschriften gemäß § 9 KIM-V;
+- 15. Zwischenfinanzierung: eine Zwischenfinanzierung gemäß § 3 Z 4 KIM-V.
 (3) Bei der Angabe des Kreditvolumens sowie bei der Berechnung der jeweiligen Kennzahlen und Indikatoren sind für die Abschnitte A bis C der Anlage H die Werte zum Zeitpunkt der Vergabe der privaten Wohnimmobilienfinanzierung heranzuziehen und für Abschnitt D der Anlage H die Werte zum Meldestichtag gemäß Abs. 4.
 (4) Meldestichtage für Meldungen gemäß Abs. 1 sind der 30. Juni für den Berichtszeitraum 1. Jänner bis 30. Juni und der 31. Dezember für den Berichtszeitraum 1. Juli bis 31. Dezember. Meldungen zu den Abschnitten A bis C der Anlage H sind anhand der im jeweiligen Berichtszeitraum neu vergebenen privaten Wohnimmobilienfinanzierungen zu erstatten. Meldungen zu Abschnitt D der Anlage H sind anhand der am jeweiligen Meldestichtag bestehenden privaten Wohnimmobilienfinanzierungen zu erstatten. Die Meldungen sind unverzüglich, spätestens aber bis zum 45. Bankarbeitstag nach dem Meldestichtag zu übermitteln.
 
@@ -396,7 +397,7 @@ Anm. 1: richtig wäre „§ 14a Abs. 2 vorletzter und letzter Satz“)
 (Anm.: Anlage G1 als PDF dokumentiert)
 
 ## Anl. 8
-<!-- {"label":"Anl. 8","id":"NOR40244860","since":"2022-10-01","amended_by":"BGBl. II Nr. 230/2022"} -->
+<!-- {"label":"Anl. 8","id":"NOR40251825","since":"2023-04-01","amended_by":"BGBl. II Nr. 79/2023"} -->
 
 **Anlage H**
 **zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
@@ -414,11 +415,10 @@ Anm. 1: richtig wäre „§ 14a Abs. 2 vorletzter und letzter Satz“)
 | Schuldendienstquote (DSTI, in %) |
 | Laufzeit (in Monaten) |
 | Anfängliche Zinsbindung (in Monaten) |
-| Ausfallwahrscheinlichkeit (PD, in %) 1 |
-| Verlust bei Ausfall (LGD, in %) 1 |
+| Ausfallwahrscheinlichkeit (PD, in %) (1) |
+| Verlust bei Ausfall (LGD, in %) (1) |
 | Risikogewicht (in %) |
-_____________________________
-1 Angabe allein bei Verwendung eines auf internen Einstufungen basierenden Ansatzes (IRB-Ansatz gemäß Teil 3, Titel II, Kapitel 3 der Verordnung (EU) Nr. 575/2013).
+- (1) Angabe allein bei Verwendung eines auf internen Einstufungen basierenden Ansatzes (IRB-Ansatz gemäß Teil 3, Titel II, Kapitel 3 der Verordnung (EU) Nr. 575/2013).
 **B. Neukredite für Wohnraumbeschaffung und -erhalt (Einfacher Ausweis)**
 | Region: | [2 … Wien 3 … Landeshauptstädte (ohne Wien) 4 … Übrige Regionen] |
 | Verwendungszweck: | [1 … Eigenbedarf 2 … Vermietung] |
@@ -449,7 +449,7 @@ _____________________________
 | nicht zuordenbar |
 | unbesichert |
 **B.3 Eigenfinanzierungsanteil**
-| Anzahl Kreditnehmer (in Einern) | hievon: unbesichert | Kreditvolumen(in EUR) | hievon: unbesichert |
+| Anzahl Kreditnehmer (in Einern) | hievon: unbesichert | Kreditvolumen (in EUR) | hievon: unbesichert |
 | 0 bis 10 % |
 | 10 % bis 20 % |
 | 20 % bis 30 % |
@@ -466,6 +466,7 @@ _____________________________
 | Verwendungszweck: | [1 … Eigenbedarf 2 … Vermietung] |
 | DSTI-Bänder: | [1 … = 10 % 2 … 10 % bis 20 % 3 … 20 % bis 30 % 4 … 30 % bis 40 % 5 … 40 % bis 50 % 6 … 50 % bis 60 % 7 … über 60 % 8 … nicht zuordenbar] |
 | Geringfügigkeitsgrenze: | [1…geringfügig 2…nicht geringfügig] |
+| Zwischenfinanzierung: | [1 … Zwischenfinanzierung mit Tilgung aus Verkauf gemäß § 3 Z 4 lit. a KIM-V 2 … Zwischenfinanzierung von Förderungen gemäß § 3 Z 4 lit. b KIM-V 3 … keine Zwischenfinanzierung gemäß § 3 Z 4 KIM-V] |
 | Kreditvolumen (in EUR) |
 | LZ bis 12 M | LZ 12 bis 24 M | LZ 24 bis 60 M | LZ 60 bis 120 M | LZ 120 bis 180 M | LZ 180 bis 240 M | LZ 240 bis 300 M | LZ 300 bis 360 M | LZ 360 bis 420 M | LZ 420 bis 480 M | LZ 480 M | LZ nicht zuordenbar | Hievon:anfänglich zins-/tilguungsfrei | Hievon an junge Kreditnehmer |
 | Einteilung nach Beleihungsquote |
@@ -533,7 +534,7 @@ _____________________________
 | 110 % bis 120 % |
 | 120 % |
 | nicht zuordenbar |
-| unbesichert |
+| unbesichert | xxx | xxx | xxx | xxx | xxx | xxx | xxx | xxx | xxx |
 | hievon: anfänglich zins-/tilgungsfrei | xxx | xxx |
 | hievon an junge Kreditnehmer | xxx | xxx |
 **D. Angaben zum Kreditbestand (Eigenbedarf und Vermietung)**
