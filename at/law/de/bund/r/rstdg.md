@@ -2936,7 +2936,7 @@ anzuwenden und
 Richter im Sinne dieses Bundesgesetzes sind die gemäß Artikel 86 Abs. 1 des Bundes-Verfassungsgesetzes zur Ausübung der Gerichtsbarkeit ernannten Organe.
 
 ## Art. 2a
-<!-- {"label":"Art. 2a","id":"NOR40251046","since":"2023-02-25","amended_by":"BGBl. I Nr. 6/2023"} -->
+<!-- {"label":"Art. 2a","id":"NOR40251047","since":"2023-04-01","amended_by":"BGBl. I Nr. 6/2023"} -->
 
 **Artikel IIa**
 **Staatsanwältinnen und Staatsanwälte**
@@ -2981,6 +2981,31 @@ Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind dies
 **Artikel VII**
 **Mitwirkung bei Ernennungen**
 Bei der Besetzung von Planstellen ist § 3 des Beamten-Dienstrechtsgesetzes 1979 (BDG 1979), BGBl. Nr. 333, sinngemäß anzuwenden.
+
+## Art. 8
+<!-- {"label":"Art. 8","id":"NOR40249666","since":"2023-04-01","amended_by":"BGBl. I Nr. 205/2022"} -->
+
+**Artikel VIII**
+**Informationen zum Dienstverhältnis**
+(1) Die oder der Bedienstete ist bei Begründung und bei Änderungen des öffentlich-rechtlichen Dienstverhältnisses über dessen wesentliche Aspekte zu unterrichten. Dies hat jedenfalls zu umfassen:
+- 1. Bezeichnung der zuständigen Dienstbehörde sowie Name und Geburtsdatum der oder des Bediensteten,
+- 2. Beginn des Dienstverhältnisses,
+- 3. Dauer und Bedingungen des provisorischen Dienstverhältnisses im Falle des richterlichen Vorbereitungsdienstes,
+- 4. Dienstort,
+- 5. welcher Beschäftigungsart die oder der Bedienstete zugeordnet wird und welchem Besoldungsschema und welcher Gehaltsgruppe sie oder er zugeordnet wird,
+- 6. Ausmaß der Auslastung,
+- 7. Ausmaß des jährlichen Erholungsurlaubes,
+- 8. das bei einer Kündigung des provisorischen Dienstverhältnisses einzuhaltende Verfahren einschließlich der formellen Anforderungen und einzuhaltenden Fristen,
+- 9. die Bezüge, gegebenenfalls Angaben zu Nebengebühren und sonstigen Zulagen, Vergütungen und Abgeltungen sowie die Modalitäten der Auszahlung,
+- 10. ob und welche Ausbildung nach dem II. Abschnitt des 1. Teils bis zur Ernennung zur Richterin oder zum Richter oder zur Staatsanwältin oder zum Staatsanwalt erfolgreich zu absolvieren ist,
+- 11. Identität des Sozialversicherungsträgers.
+(2) Die Informationen nach Abs. 1 Z 3, 7 bis 9 und 11 können durch Hinweis auf die Bestimmungen dieses Bundesgesetzes, des Gehaltsgesetzes 1956 – GehG, BGBl. Nr. 54/1956, und die zu deren Durchführung erlassenen Verordnungen sowie die entsprechenden sozialversicherungsrechtlichen Vorschriften in der jeweils geltenden Fassung erteilt werden; hinsichtlich der Z 9 ist jedenfalls der aufgrund der Zuordnung nach Z 5 gebührende Mindestmonatsbezug anzugeben.
+(3) Bei einer länger als vier Wochen andauernden Verwendung im Ausland sind der oder dem Bediensteten vor ihrer oder seiner Abreise ins Ausland zusätzlich zu den in Abs. 1 genannten Informationen zumindest folgende Informationen zur Verfügung zu stellen:
+- 1. Staat, in dem die oder der Bedienstete verwendet wird, und die voraussichtliche Dauer der Verwendung,
+- 2. Währung, in der die Bezüge, gegebenenfalls Nebengebühren und sonstigen Zulagen, Vergütungen und Abgeltungen ausgezahlt werden,
+- 3. gegebenenfalls mit der Verwendung im Ausland verbundene zusätzliche Besoldungsbestandteile,
+- 4. allfällige Bedingungen für die Rückführung nach Österreich.
+(4) Die Informationen nach Abs. 1 und 3 sind jedenfalls innerhalb von sieben Kalendertagen nach Beginn und spätestens mit dem Wirksamkeitsbeginn jeder Änderung des Dienstverhältnisses schriftlich in Form einer Mitteilung oder in elektronischer Form zur Verfügung zu stellen. Eine elektronische Zurverfügungstellung ist zulässig, wenn sichergestellt ist, dass die Informationen von der oder dem Bediensteten gespeichert und ausgedruckt werden können und der Dienstgeber einen Übermittlungs- oder Empfangsnachweis erhält.
 
 ## Art. 9
 <!-- {"label":"Art. 9","id":"NOR12161137","since":"1979-07-01"} -->
