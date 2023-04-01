@@ -493,7 +493,7 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ erse
 (5) Die Monopolverwaltung GmbH kann im Einvernehmen mit dem Landesgremium der Tabaktrafikanten Abweichungen von den Absätzen 1 bis 4 zulassen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40218569","since":"2020-04-01","amended_by":"BGBl. I Nr. 103/2019"} -->
+<!-- {"label":"§ 38","id":"NOR40248355","since":"2023-04-01","amended_by":"BGBl. I Nr. 185/2022"} -->
 
 **Handelsspanne**
 § 38. (1) Den Tabaktrafikanten steht eine Handelsspanne zu, deren Höhe sich nach Abs. 2 bis 5 bestimmt.
@@ -518,15 +518,22 @@ des Nettopreises.
 (6) Folgt aus der erstmaligen Ermittlung oder einer Änderung des gewichteten Durchschnittspreises nach § 4 Abs. 7 des Tabaksteuergesetzes 1995 eine Änderung der Mindesthandelsspanne, so gilt die neue Mindesthandelsspanne jeweils ab dem 1. April des laufenden Kalenderjahres.
 (7) Abweichend von Abs. 5 darf
 - 1. für Zigaretten die Handelsspanne je Stück
-  - a) ab dem 1. August 2017 nicht niedriger sein als 0,026 € für Inhaber von Tabakfachgeschäften und 0,014 € für Inhaber von Tabakverkaufsstellen;
-  - b) ab dem 1. April 2020 nicht niedriger sein als 0,0291 € für Inhaber von Tabakfachgeschäften und 0,0158 € für Inhaber von Tabakverkaufsstellen;
-  - c) ab dem 1. April 2021 nicht niedriger sein als 0,0303 € für Inhaber von Tabakfachgeschäften und 0,0164 € für Inhaber von Tabakverkaufsstellen;
-  - d) ab dem 1. April 2022 nicht niedriger sein als 0,0315 € für Inhaber von Tabakfachgeschäften und 0,0171 € für Inhaber von Tabakverkaufsstellen;
+  - a) ab dem 1. April 2022 nicht niedriger sein als 0,0315 € für Inhaber von Tabakfachgeschäften und 0,0171 € für Inhaber von Tabakverkaufsstellen;
+  - b) ab dem 1. April 2023 nicht niedriger sein als 0,0328 € für Inhaber von Tabakfachgeschäften und 0,0178 € für Inhaber von Tabakverkaufsstellen;
+  - c) ab dem 1. April 2024 nicht niedriger sein als 0,0341 € für Inhaber von Tabakfachgeschäften und 0,0185 € für Inhaber von Tabakverkaufsstellen;
+  - d) ab dem 1. April 2025 nicht niedriger sein als 0,0355 € für Inhaber von Tabakfachgeschäften und 0,0192 € für Inhaber von Tabakverkaufsstellen;
+  - e) ab dem 1. April 2026 nicht niedriger sein als 0,0369 € für Inhaber von Tabakfachgeschäften und 0,020 € für Inhaber von Tabakverkaufsstellen;
 - 2. für Feinschnitt die Handelsspanne je Gramm
-  - a) ab dem 1. August 2017 nicht niedriger sein als 0,01998 € für Inhaber von Tabakfachgeschäften und 0,012 € für Inhaber von Tabakverkaufsstellen;
-  - b) ab dem 1. April 2020 nicht niedriger sein als 0,02183 € für Inhaber von Tabakfachgeschäften und 0,01311 € für Inhaber von Tabakverkaufsstellen;
-  - c) ab dem 1. April 2021 nicht niedriger sein als 0,02249 € für Inhaber von Tabakfachgeschäften und 0,01351 € für Inhaber von Tabakverkaufsstellen;
-  - d) ab dem 1. April 2022 nicht niedriger sein als 0,02316 € für Inhaber von Tabakfachgeschäften und 0,01391 € für Inhaber von Tabakverkaufsstellen.
+  - a) ab dem 1. April 2022 nicht niedriger sein als 0,02316 € für Inhaber von Tabakfachgeschäften und 0,01391 € für Inhaber von Tabakverkaufsstellen;
+  - b) ab dem 1. April 2023 nicht niedriger sein als 0,02409 € für Inhaber von Tabakfachgeschäften und 0,01447 € für Inhaber von Tabakverkaufsstellen;
+  - c) ab dem 1. April 2024 nicht niedriger sein als 0,02505 € für Inhaber von Tabakfachgeschäften und 0,01505 € für Inhaber von Tabakverkaufsstellen;
+  - d) ab dem 1. April 2025 nicht niedriger sein als 0,02605 € für Inhaber von Tabakfachgeschäften und 0,01565 € für Inhaber von Tabakverkaufsstellen;
+  - e) ab dem 1. April 2026 nicht niedriger sein als 0,02709 € für Inhaber von Tabakfachgeschäften und 0,01628 € für Inhaber von Tabakverkaufsstellen;
+- 3. für Tabak zum Erhitzen die Handelsspanne je Gramm
+  - a) ab dem 1. April 2023 nicht niedriger sein als 0,1550 € für Inhaber von Tabakfachgeschäften und 0,083 € für Inhaber von Tabakverkaufsstellen;
+  - b) ab dem 1. April 2024 nicht niedriger sein als 0,1612 € für Inhaber von Tabakfachgeschäften und 0,0863 € für Inhaber von Tabakverkaufsstellen;
+  - c) ab dem 1. April 2025 nicht niedriger sein als 0,1676 € für Inhaber von Tabakfachgeschäften und 0,0898 € für Inhaber von Tabakverkaufsstellen;
+  - d) ab dem 1. April 2026 nicht niedriger sein als 0,1743 € für Inhaber von Tabakfachgeschäften und 0,0934 € für Inhaber von Tabakverkaufsstellen.
 
 ## § 38a
 <!-- {"label":"§ 38a","id":"NOR40166815","since":"2015-01-01"} -->
