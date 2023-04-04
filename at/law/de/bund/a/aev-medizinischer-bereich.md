@@ -13,7 +13,7 @@ language_status: "official"
 # Begrenzung von Abwasseremissionen aus Krankenanstalten, Pflegeanstalten, Kuranstalten und Heilbädern
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40237908","since":"2021-09-10","amended_by":"BGBl. II Nr. 389/2021"} -->
+<!-- {"label":"§ 1","id":"NOR40252017","since":"2023-04-04","amended_by":"BGBl. II Nr. 89/2023"} -->
 
 § 1. (1) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Einrichtungen gemäß Abs. 3 in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anhang A festgelegten Emissionsbegrenzungen vorzuschreiben. Nachstehend genannte Stoffe dürfen nicht eingeleitet werden:
 - 1. nicht zur Anwendung gelangte
@@ -54,7 +54,7 @@ unterliegen.
 - 6. Abwasser aus der Herstellung von Arzneimitteln (§ 4 Abs. 2 Z 6.3.4 AAEV);
 - 7. Abwasser aus fotografischen Prozessen (§ 4 Abs. 2 Z 7 AAEV);
 - 8. Abwasser aus Tankstellen, Fahrzeugreparatur- und waschbetrieben (§ 4 Abs. 2 Z 9 AAEV);
-- 9. Radionukliden im Abwasser aus Isotopenstationen und laboratorien (§ 90 Strahlenschutzverordnung, BGBl. Nr. 47/1972).
+- 9. Radionukliden im Abwasser aus Isotopenstationen und laboratorien (§ 77 der Allgemeinen Strahlenschutzverordnung 2020, BGBl. II Nr. 339/2020).
 (6) Wasser aus Heilquellen oder Heilmooren, das aus einer Einrichtung gemäß Abs. 3 abgeleitet wird, unterliegt nicht dem Geltungsbereich der AAEV und auch nicht dem Geltungsbereich dieser Verordnung.
 (7) Soweit diese Verordnung keine von der AAEV abweichende Regelung enthält, gilt die AAEV. Wird Abwasser gemäß Abs. 1 vermischt mit Abwasser gemäß Abs. 2 abgeleitet, so sind auf eine derartige Mischung die Festlegungen des § 4 Abs. 5 bis 7 AAEV anzuwenden. Bei nachstehend genannten Mischungen von Abwasser gemäß Abs. 1 oder 2 mit Abwässern anderer Herkunftsbereiche ist § 4 Abs. 7 AAEV anzuwenden wie folgt:
 - 1. Ist in das Abwassersystem einer Einrichtung gemäß Abs. 3 oder 4 ein Abwassersystem einer Einrichtung gemäß Abs. 5 Z 1 bis 8 derart eingebunden, dass
@@ -82,7 +82,7 @@ so gilt § 4 Abs. 7 AAEV für das Abwasser gemäß Abs. 1 oder 2 (Teilstrom aus 
     - – die – soweit auf Grund medizinischer Anforderungen möglich – keine ökotoxikologischen, insbesondere keine wassergefährdenden Eigenschaften aufweisen, teilweise oder zur Gänze wieder- oder weiterverwendbar sind und die eine Gesamtabbaubarkeit durch aerobe Mikroorganismen in einem wässrigen Milieu von größer als 80% nach einer Testdauer von 28 Tagen aufweisen (Methode betreffend „Abbaubarkeit – DOC-Verfahren“ gemäß Anlage A Abschnitt II der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung);
   - h) Führung einer vollständigen und zeitlich durchgehenden Bilanz der verwendeten Arznei-, Desinfektions-, Röntgenkontrast-, Reinigungs- und sonstigen Mitteln; Führung einer zeitlich durchgehenden Dokumentation betreffend den den Abwasseranfall verursachenden Wasserverbrauch;
   - i) vom Abwasser gesonderte Entsorgung von Rückständen aus dem medizinischen Bereich entsprechend den Festlegungen des Abfallwirtschaftsgesetzes 2002, BGBl. I Nr. 102, sowie der darauf aufbauenden Verordnungen (ausgenommen in den Fällen der lit. c);
-  - j) vom sonstigen Abwassersystem gesonderte Erfassung von Abwasser aus Isotopenstationen oder laboratorien und erforderlichenfalls gesonderte Behandlung nach den Anforderungen der Strahlenschutzverordnung, BGBl. Nr. 47/1972;
+  - j) vom sonstigen Abwassersystem gesonderte Erfassung von Abwasser aus Isotopenstationen oder laboratorien und erforderlichenfalls gesonderte Behandlung nach den Anforderungen der Allgemeinen Strahlenschutzverordnung 2020, BGBl. II Nr. 339/2020;
   - k) Entgasung von gashaltigem Abwasser aus der Physiotherapie vor der Einbringung in das Abwassersystem;
   - l) Einsatz von wassersparenden Installationen und Armaturen im Sanitär- und Küchenbereich; Einsatz von Fettabscheidern im Abwasserteilstrom von Küchen;
   - m) gedrosselte und zeitlich gestaffelte Entleerung von Großbehältern; in Abhängigkeit von der abgeleiteten Tagesabwassermenge (größer als 100 Kubikmeter pro Tag) Einsatz von Speicherbecken zwecks Tagesmengenausgleichs bei Direkt- und Indirekteinleitern;
@@ -138,12 +138,13 @@ Toxizität (Nr. 2), Kupfer (Nr. 5), Quecksilber (Nr. 6), Silber (Nr. 7), Zink (N
 (6) Probenahme und Analyse für einen Parameter der Anhänge A oder B sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der MVW durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40237909","since":"2021-09-10","amended_by":"BGBl. II Nr. 389/2021"} -->
+<!-- {"label":"§ 5","id":"NOR40252018","since":"2023-04-04","amended_by":"BGBl. II Nr. 89/2023"} -->
 
 § 5. (1) Eine bei In-Kraft-Treten dieser Verordnung rechtmäßig bestehende Einleitung gemäß § 1 Abs. 1 oder 2, die nach dem 23. Dezember 1993 erstmalig wasserrechtlich bewilligt wurde, hat innerhalb von fünf Jahren den Emissionsbegrenzungen des § 1 Abs. 1 oder 2 sowie des Anhangs A zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach Ablauf des Tages der Kundmachung in Kraft. Die Verordnung über die Begrenzung von Abwasseremissionen aus Krankenanstalten, Pflegeanstalten, Kuranstalten und Heilbädern, BGBl. Nr. 870/1993, tritt mit In-Kraft-Treten dieser Verordnung außer Kraft.
 (3) § 1 Abs. 8 Z 1 lit. g, § 4 Abs. 6, Anhang A Pkt. 2.4, Anhang A Fußnote b) und i ) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anhang C außer Kraft.
 (4) § 1 Abs. 5 Z 2 in der Fassung der Verordnung BGBl. II Nr. 389/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(5) § 1 Abs. 5 Z 9 und Abs. 8 Z 1 lit. j in der Fassung der Verordnung BGBl. II Nr. 89/2023 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40214942","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
