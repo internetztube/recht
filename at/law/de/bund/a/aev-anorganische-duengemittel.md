@@ -13,7 +13,7 @@ language_status: "official"
 # Begrenzung von Abwasseremissionen aus der Herstellung von anorganischen Düngemitteln sowie von Phosphorsäure und deren Salzen
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12140300","since":"1997-12-03"} -->
+<!-- {"label":"§ 1","id":"NOR40252011","since":"2023-04-04","amended_by":"BGBl. II Nr. 89/2023"} -->
 
 § 1. (1) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Betrieben oder Anlagen gemäß Abs. 4 in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage A festgelegten Emissionswerte vorzuschreiben.
 (2) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Betrieben oder Anlagen gemäß Abs. 5 in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage B festgelegten Emissionswerte vorzuschreiben.
@@ -42,7 +42,7 @@ language_status: "official"
 - 3. Abwasser aus der Herstellung von Ammoniak (§ 4 Abs. 2 Z 6.3.9 AAEV),
 - 4. Abwasser aus der Herstellung von Phosphorsäure aus Elementarphosphor,
 - 5. Abwasser aus der Herstellung von Kali-Einzeldüngern,
-- 6. Radionukliden im Abwasser gemäß Abs. 2 und 3 (§ 90 Strahlenschutzverordnung BGBl. Nr. 47/1972),
+- 6. Radionukliden im Abwasser gemäß Abs. 2 und 3 (§ 77 der Allgemeinen Strahlenschutzverordnung 2020, BGBl. II Nr. 339/2020),
 - 7. häuslichem Abwasser aus Betrieben gemäß Abs. 4 bis 6.
 (8) Soweit diese Verordnung keine von der AAEV abweichende Regelung enthält, gilt die AAEV ausgenommen § 4 Abs. 7 AAEV für Abwasser aus der Reinigung von Abluft und wäßrigen Kondensaten, die in Tätigkeiten gemäß Abs. 4 bis 6 anfallen. Werden Abwässer gemäß Abs. 1 bis 3 miteinander vermischt, so sind bei einer derartigen Abwassermischung die den Anlagen A bis C zuzuordnenden Abwässer als Teilströme im Sinne des § 4 Abs. 5 bis 7 AAEV zu behandeln.
 (9) Sofern es bei einer rechtmäßig bestehenden Abwassereinleitung gemäß Abs. 1 bis 3 für die Einhaltung der Emissionswerte der Anlagen A bis C erforderlich ist oder sofern bei einer beantragten Abwassereinleitung gemäß Abs. 1 bis 3 die Einhaltung der Emissionswerte der Anlagen A bis C nicht durch andere Maßnahmen gewährleistet ist, können ua. folgende die wasserwirtschaftlichen Verhältnisse von Betrieben oder Anlagen gemäß Abs. 4 bis 6 betreffende Maßnahmen entweder bei alleinigem oder bei kombiniertem Einsatz in Betracht gezogen werden (Stand der Vermeidungs-, Rückhalte- und Reinigungstechnik):
@@ -108,12 +108,13 @@ sodaß ein spezifischer Gesamtabwasseranfall von nicht größer als 2,5 m3 pro T
 (5) Probenahme und Analyse für einen Abwasserparameter der Anlagen A bis C sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40214715","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
+<!-- {"label":"§ 5","id":"NOR40252012","since":"2023-04-04","amended_by":"BGBl. II Nr. 89/2023"} -->
 
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 1 hat innerhalb von zehn Jahren den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 2 und 3 hat innerhalb von fünf Jahren den Emissionsbegrenzungen der Anlagen B oder C (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (3) Diese Verordnung tritt ein Jahr nach ihrer Kundmachung in Kraft.
 (4) § 4 Abs. 5, Anlage A Pkt. 2, Anlage B Pkt. 2, Anlage B Fußnote i) und Anlage C Pkt. 2 in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage D außer Kraft.
+(5) § 1 Abs. 7 Z 6 in der Fassung der Verordnung BGBl. II Nr. 89/2023 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40214716","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
