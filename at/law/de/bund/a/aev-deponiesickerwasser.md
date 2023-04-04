@@ -13,7 +13,7 @@ language_status: "official"
 # Begrenzung von Sickerwasseremissionen aus Abfalldeponien
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40041282","since":"2004-05-28"} -->
+<!-- {"label":"§ 1","id":"NOR40252013","since":"2023-04-04","amended_by":"BGBl. II Nr. 89/2023"} -->
 
 § 1. (1) Im Sinne dieser Verordnung ist:
 - 1. Abfall: Bewegliche Sache gemäß § 2 Abs. 1 und 2 Abfallwirtschaftsgesetz 2002, BGBl. I Nr. 102.
@@ -40,7 +40,7 @@ gebildet wird.
 - 3. Abwasser aus Tankstellen, Fahrzeugreparatur- und -waschbetrieben (§ 4 Abs. 2 Z 9 AAEV);
 - 4. Abwasser aus der physikalisch-chemischen oder biologischen Abfallbehandlung (§ 4 Abs. 2 Z 12.2 AAEV);
 - 5. Grund- und Oberflächenwasser aus der Sicherung oder Sanierung von Altlasten (§ 1 Abs. 2 AAEV);
-- 6. Sickerwasser aus Abfällen, deren Entsorgung den §§ 89 bis 92 Strahlenschutzverordnung, BGBl. Nr. 47/1972, unterliegt.
+- 6. Sickerwasser aus Abfällen(§ 77 der Allgemeinen Strahlenschutzverordnung 2020, BGBl. II Nr. 339/2020).
 (5) Soweit diese Verordnung keine von der AAEV abweichende Regelung enthält, gilt die AAEV. Für die Sickerwassererfassung und – reinigung bei Ablagerung von verschiedenartigen Abfällen auf gesonderten Flächen an einem Deponiestandort gilt Folgendes:
 - 1. Werden an einem Deponiestandort Abfälle gemäß Abs. 2 und Abfälle gemäß Abs. 3 auf gesonderten Flächen abgelagert und die Sickerwässer aus diesen gesonderten Ablagerungen gemeinsam abgeleitet und gereinigt, so sind auf diese Mischung von Sickerwässern die Festlegungen des § 4 Abs. 5 bis 7 AAEV anzuwenden.
 - 2. Werden an einem Deponiestandort auf gesonderten Flächen Abfälle abgelagert, die verschiedenen Deponietypen gemäß § 4 Deponieverordnung, BGBl. Nr. 164/1996, zuzuordnen sind, so gelten für die gemeinsame Ableitung und Reinigung der Sickerwässer aus den verschiedenen Deponietypen gleichfalls die Festlegungen des § 4 Abs. 5 bis 7 AAEV.
@@ -77,11 +77,12 @@ Toxizität (Nr. 1), Abfiltrierbare Stoffe (Nr. 2), Arsen (Nr. 4), Blei (Nr. 5), 
 (5) Für eine Einleitung gemäß § 1 Abs. 3 gilt bezüglich Eigen- und Fremdüberwachung § 7 AAEV.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40214800","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
+<!-- {"label":"§ 5","id":"NOR40252014","since":"2023-04-04","amended_by":"BGBl. II Nr. 89/2023"} -->
 
 § 5. (1) Eine bei In-Kraft-Treten dieser Verordnung rechtmäßig bestehende Einleitung gemäß § 1 Abs. 2 oder 3 hat innerhalb von fünf Jahren den Emissionsbegrenzungen des Anhangs A zu entsprechen.
 (2) Diese Verordnung tritt ein Jahr nach Ablauf des Tages der Kundmachung in Kraft. Die Verordnung über die Begrenzung von Sickerwasseremissionen aus Abfalldeponien, BGBl. Nr. 613/1992, sowie Abschnitt X der Verordnung BGBl. Nr. 537/1993 treten mit In-Kraft-Treten dieser Verordnung außer Kraft.
 (3) § 2 Abs. 1, § 4 Abs. 4, Anhang A Pkt. 1.4, Pkt. 22, Anhang A Fußnoten b), e) und i) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anhang B außer Kraft.
+(4) § 1 Abs. 4 Z 6 in der Fassung der Verordnung BGBl. II Nr. 89/2023 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40214801","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
