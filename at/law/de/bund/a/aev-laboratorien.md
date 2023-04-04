@@ -13,7 +13,7 @@ language_status: "official"
 # Begrenzung von Abwasseremissionen aus Laboratorien
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12139086","since":"1996-12-29"} -->
+<!-- {"label":"§ 1","id":"NOR40252015","since":"2023-04-04","amended_by":"BGBl. II Nr. 89/2023"} -->
 
 § 1. (1) Bei der wasserrechtlichen Bewilligung einer Einleitung von Abwasser aus Laboratorien gemäß Abs. 2 in ein Fließgewässer oder in eine öffentliche Kanalisation sind die in Anlage A der AAEV sowie die in Anlage A dieser Verordnung festgelegten Emissionswerte vorzuschreiben. Die Wasserrechtsbehörde hat auf Grund der maßgeblichen Inhaltsstoffe und Eigenschaften des Abwassers jene Parameter festzulegen, welche zur Überwachung der Abwasserbeschaffenheit eingesetzt werden (§ 4 Abs. 1 erster Satz AAEV).
 (2) Abs. 1 gilt für Abwasser aus Laboratorien für:
@@ -29,8 +29,7 @@ Ein Laboratorium im Sinne dieser Verordnung ist ein zweckentsprechend eingericht
 - 1. Abwasser aus Kühlsystemen und Dampferzeugern (§ 4 Abs. 2 Z 4.1 AAEV),
 - 2. Abwasser aus grafischen oder fotografischen Prozessen (§ 4 Abs. 2 Z 7 AAEV),
 - 3. Abwasser aus gentechnische Prozesse anwendenden Laboratorien (§ 4 Abs. 2 Z 11 AAEV),
-- 4. Radionukliden im Abwasser von Laboratorien
-(§ 90 Strahlenschutzverordnung BGBl. Nr. 47/1972),
+- 4. Radionukliden im Abwasser von Laboratorien (§ 77 der Allgemeinen Strahlenschutzverordnung 2020, BGBl. II Nr. 339/2020),
 - 5. häuslichem Abwasser.
 (4) Soweit diese Verordnung keine von der AAEV abweichende Regelung enthält, gilt die AAEV. Fallen bei einer Abwassereinleitung Abwässer anderer Herkunftsbereiche vermischt mit Abwasser gemäß Abs. 2 derart an, daß
 - a) die Abwassermischung nicht dem Geltungsbereich dieser Verordnung zugeordnet werden kann und
@@ -52,7 +51,7 @@ oder
   - b) mit gefährlichen (§ 33a WRG) organischen Stoffen wie zB Mykotoxinen, Zytostatika behaftet sind,
 der Ableitung vorhergehende Desinfektion bzw. Inaktivierung des belasteten Teilstromes bzw. der Abfälle mit bevorzugt thermischen Verfahren.
 - 7. Gesonderte Erfassung von edelmetallhaltigen Konzentraten und Einsatz von Wiedergewinnungstechniken für Edelmetalle zB bei Abwasser aus Laboratorien gemäß Abs. 2 Z 3 oder 5.
-- 8. Gesonderte Erfassung von radioaktive Stoffe enthaltenden Abwässern und gesonderte Weiterbehandlung gemäß Strahlenschutzverordnung (BGBl. Nr. 47/1972).
+- 8. Gesonderte Erfassung von radioaktive Stoffe enthaltenden Abwässern und gesonderte Weiterbehandlung gemäß der Allgemeinen Strahlenschutzverordnung 2020, BGBl. II Nr. 339/2020.
 - 9. Einsatz von Pufferbecken zum Ausgleich von hydraulischen oder Konzentrationsspitzen.
 - 10. Bei einem Laboratorium gemäß Abs. 2, welches in eine Produktions-, Bearbeitungs-, Verarbeitungs- oder Behandlungsanlage integriert ist, Mitreinigung des Laborabwassers bei jenem Produktionsabwasser, das die gleiche oder eine ähnliche Zusammensetzung aufweist.
 - 11. Einsatz physikalischer, physikalisch-chemischer oder chemischer, bei Direkteinleitern in Abhängigkeit von der Abwasserbeschaffenheit auch biologischer Abwasserreinigungsverfahren.
@@ -86,12 +85,13 @@ der Ableitung vorhergehende Desinfektion bzw. Inaktivierung des belasteten Teils
 (6) Probenahme und Analyse für einen Abwasserparameter der Anlage A sind bei der Eigenüberwachung und bei der Fremdüberwachung gemäß den Methodenvorschriften der Anlage A der Methodenverordnung Wasser (MVW), BGBl. II Nr. 129/2019 in der jeweils geltenden Fassung, durchzuführen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40215007","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
+<!-- {"label":"§ 5","id":"NOR40252016","since":"2023-04-04","amended_by":"BGBl. II Nr. 89/2023"} -->
 
 § 5. (1) Eine bei Inkrafttreten dieser Verordnung rechtmäßig bestehende Abwassereinleitung gemäß § 1 Abs. 1 hat innerhalb von sechs Jahren den Emissionsbegrenzungen der Anlage A (für einen sonstigen Abwasserparameter gemäß § 4 Abs. 3 AAEV der entsprechenden Emissionsbegrenzung der Anlage A der AAEV) zu entsprechen.
 (2) Für eine Abwassereinleitung gemäß § 4 Abs. 4 oder 5 gilt der erstmalige Nachweis gemäß § 4 Abs. 4 als Anpassung im Sinne des § 33c Abs. 1 und 2 WRG.
 (3) Diese Verordnung tritt ein Jahr nach ihrer Kundmachung in Kraft.
 (4) § 2, § 4 Abs. 6, Anlage A Pkt. 11 und Anlage A Fußnote b) in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage B außer Kraft.
+(5) § 1 Abs. 3 Z 4 und Abs. 5 Z 8 in der Fassung der Verordnung BGBl. II Nr. 89/2023 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40215008","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
