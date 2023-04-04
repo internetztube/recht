@@ -248,7 +248,7 @@ bezieht sich auf die Beschaffenheit des Abwassers im Ablauf der Teilstromreinigu
 (2) Sofern in einer Verordnung nach § 4 Abs. 3 nichts anderes bestimmt ist, gilt auch für die Anwendung der Emissionsbegrenzungen einer derartigen Verordnung bei der Festlegung des Maßes der Wasserbenutzung Abs. 1.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40214692","since":"2019-05-24","amended_by":"BGBl. II Nr. 128/2019"} -->
+<!-- {"label":"§ 7","id":"NOR40251968","since":"2023-04-04","amended_by":"BGBl. II Nr. 87/2023"} -->
 
 **Überwachung der Begrenzungen für Abwasseremissionen**
 § 7. (1) Ein(e) Emissionswert(begrenzung) für einen gemäß § 4 Abs. 1 maßgeblichen Abwasserparameter der Anlage A ist im Rahmen der Eigenüberwachung und im Rahmen der Fremdüberwachung einzuhalten.
@@ -256,7 +256,7 @@ bezieht sich auf die Beschaffenheit des Abwassers im Ablauf der Teilstromreinigu
 - 1. Ein Emissionswert für einen Abwasserparameter Nr. 2.1 bis 2.4, 3, 4 oder Nr. 6 bis 42 der Anlage A gilt als eingehalten, wenn bei fünf aufeinanderfolgenden Messungen vier Meßwerte nicht größer sind als der Emissionswert und lediglich ein Meßwert den Emissionswert um nicht mehr als 50% überschreitet („4 von 5“-Regel).
 - 2. Beim Parameter „Temperatur“ ist die „4 von 5“-Regel auf die Stichproben eines Tages anzuwenden; der höchste Meßwert darf das 1,2fache des Emissionswertes nicht überschreiten.
 - 3. Beim Parameter „pH-Wert“ ist die „4 von 5“-Regel auf die Stichproben eines Tages anzuwenden; der Emissionsbereich darf um nicht mehr als max. 0,3 pH-Einheiten über- oder unterschritten werden.
-- 4. Bei kontinuierlicher Messung der Parameter „Temperatur“ oder „pH-Wert“ ist die „4 von 5“-Regel durch die 80%-Unterschreitung über die Abwasserablaufzeit eines Tages zu ersetzen.
+- 4. Bei kontinuierlicher Messung des Parameters pH-Wert ist die „4 von 5“-Regel durch die 80%-Über- oder Unterschreitung über die Abwasserablaufzeit eines Tages zu ersetzen. Während der übrigen 20% darf der Emissionsbereich um maximal 0,3 pH-Einheiten über- oder unterschritten werden. Bei kontinuierlicher Messung von anderen Abwasserparametern der Z 1 und 2 ist die „4 von 5“-Regel durch die 80%-Unterschreitung über die Abwasserablaufzeit eines Tages zu ersetzen. Während der übrigen 20% darf der höchste Messwert des Parameters Temperatur das 1,2fache und aller übrigen Abwasserparameter das 1,5fache der Emissionsbegrenzung nicht überschreiten.
 - 5. Ein Meßwert eines Abwasserparameters Nr. 1, 3, 4 oder 6 bis 42 der Anlage A ist größer als der Emissionswert, wenn er den Emissionswert um mehr als die Verfahrensstandardabweichung der angewandten Analysenmethode überschreitet. Beim Parameter Nr. 5 (pH-Wert) überschreitet ein Meßwert die Emissionsbegrenzung, wenn er um mehr als die Verfahrensstandardabweichung der angewandten Analysenmethode außerhalb des Emissionsbereiches liegt.
 (3) Für die Fremdüberwachung gilt:
 - 1. Wird bei bis zu viermal im Jahr durchgeführter Fremdüberwachung einer Einleitung ein Meßwert eines Abwasserparameters Nr. 2.1 bis 2.4, 3, 4 oder Nr. 6 bis 42 der Anlage A ermittelt, der größer ist als der Emissionswert jedoch nicht größer als dessen 1,5faches, ist die Messung zu wiederholen. Ist bei der Wiederholungsmessung der Meßwert nicht größer als der Emissionswert, gilt der Emissionswert als eingehalten. Bei häufigerer Fremdüberwachung im Jahr gilt die „4 von 5“-Regel gemäß Abs. 2.
@@ -286,7 +286,7 @@ bezieht sich auf die Beschaffenheit des Abwassers im Ablauf der Teilstromreinigu
 (4) Für eine rechtmäßig bestehende Einleitung einer Abwassermischung, die gemäß § 4 Abs. 5 Z 1 (Zuordnung) beurteilt werden kann, gilt je nach Zuordnung entweder Anlage C oder die in der maßgeblichen Verordnung nach § 4 Abs. 3 vorgesehene Anpassungsregelung. Muß die Abwassermischung gemäß § 4 Abs. 5 Z 2 oder 3 (Mischungsrechnung oder individuelle Festlegung) beurteilt werden, so beginnt die Anpassung mit der kürzesten in den maßgeblichen Verordnungen nach § 4 Abs. 3 festgelegten Frist oder der in Anlage C festgelegten Frist, wenn alle für die Abwassermischung maßgeblichen Verordnungen nach § 4 Abs. 3 in Kraft getreten sind. Wird bei einem Teilstrom einer Abwassermischung die Emissionsbegrenzung für einen maßgeblichen gefährlichen Abwasserinhaltsstoff nach § 4 Abs. 7 Z 1 festgelegt, so ist auch die Anpassungsregelung der für den Teilstrom geltenden Verordnung nach § 4 Abs. 3 anzuwenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40237915","since":"2021-09-10","amended_by":"BGBl. II Nr. 389/2021"} -->
+<!-- {"label":"§ 9","id":"NOR40251969","since":"2023-04-04","amended_by":"BGBl. II Nr. 87/2023"} -->
 
 **Inkrafttreten**
 § 9. (1) Die Verordnung über die Allgemeine Begrenzung von Abwasseremissionen in Fließgewässer und öffentliche Kanalisationen, BGBl. Nr. 179/1991, sowie der Abschnitt I des BGBl. Nr. 537/1993 treten mit Inkrafttreten dieser Verordnung außer Kraft.
@@ -294,6 +294,7 @@ bezieht sich auf die Beschaffenheit des Abwassers im Ablauf der Teilstromreinigu
 (3) § 1 Abs. 2 Z 3, § 1 Abs. 3 Z 25, § 7 Abs. 4, Anlage A Pkt. 2.4, Pkt. 30 und Pkt. 38, Anlage A Fußnoten aa), c Z 1 und Z 2, d und Anlage B Pkt. 38 in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage C außer Kraft.
 (4) § 1 Abs. 2 Z 6, § 8, Anlage A und Anlage C in der Fassung der Verordnung BGBl. II Nr. 332/2019 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 (5) § 4 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 389/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(6) § 7 Abs. 2 Z 4 in der Fassung der Verordnung BGBl. II Nr. 87/2023 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40219198","since":"2019-11-19","amended_by":"BGBl. II Nr. 332/2019"} -->
