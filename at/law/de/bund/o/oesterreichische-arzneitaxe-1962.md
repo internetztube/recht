@@ -140,7 +140,7 @@ Beträgt der Apothekeneinstandspreis der Arzneispezialitäten
 § 10c. Für die Umsätze der hausapothekenführenden Ärztinnen/Ärzte mit den begünstigten Beziehern ab dem Jahr 2016 gelten die §§ 3a Abs. 3 und 10 Abs. 4 mit der Maßgabe, dass der Sondernachlass 3,85 vH beträgt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40248983","since":"2022-12-14","amended_by":"BGBl. II Nr. 456/2022"} -->
+<!-- {"label":"§ 11","id":"NOR40252230","since":"2023-04-15","amended_by":"BGBl. II Nr. 95/2023"} -->
 
 § 11. (1) Die Anlage B in der Fassung der Verordnung BGBl. Nr. 34/1993 tritt mit 1. Februar 1993 in Kraft.
 (2) Die Anlage B in der Fassung der Verordnung BGBl. Nr. 399/1993 tritt mit 1. Juli 1993 in Kraft.
@@ -206,6 +206,7 @@ Beträgt der Apothekeneinstandspreis der Arzneispezialitäten
 (62) Die Anlage B in der Fassung der Verordnung BGBl. II Nr. 232/2022 tritt mit 1. Juli 2022 in Kraft.
 (63) Die Anlage B in der Fassung der Verordnung BGBl. II Nr. 331/2022 tritt mit 1. September 2022 in Kraft.
 (64) Die Anlage B in der Fassung der Verordnung BGBl. II Nr. 456/2022 tritt mit 1. Jänner 2023 in Kraft.
+(65) Die Anlage B in der Fassung der Verordnung BGBl. II Nr. 95/2023 tritt mit 15. April 2023 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40135293","since":"2012-01-01","amended_by":"BGBl. II Nr. 464/2011"} -->
@@ -359,7 +360,7 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 - 23. Die Zusatzvergütung für die Abgabe psychotroper Substanzen in Teilmengen nach Z 16 lit h für PatientInnen, die an einem Substitutionsprogramm teilnehmen, darf von Apotheken den in Überschrift zu Abschnitt III angeführten Beziehern nur dann in Rechnung gestellt werden, wenn auf dem Rezept ein Sichtvermerk angebracht ist, womit dokumentiert ist, dass eine Bewilligung gemäß Heilmittel-BuK-VO BGBl. II Nr. 473/2004 idgF für die Kostenübernahme der jeweiligen psychotropen Substanz und deren Auseinzeln eingeholt wurde.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40248984","since":"2023-01-01","amended_by":"BGBl. II Nr. 456/2022"} -->
+<!-- {"label":"Anl. 2","id":"NOR40252231","since":"2023-04-15","amended_by":"BGBl. II Nr. 95/2023"} -->
 
 | Anlage B |
 | Arzneimittel | Gramm | Cent |
@@ -396,6 +397,7 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Ammoniumcarbonat | 10 | 150 |
 | Ammoniumchlorid | 10 | 77 |
 | Ammoniumsulfat | 10 | 117 |
+| Amoxicillin-Trihydrat | 1 | 73 |
 | Andornkraut | 10 | 55 |
 | Angelikaöl *) | 1 |
 | Angelikatinktur | 10 | 46 |
@@ -547,6 +549,7 @@ Anderenfalls ist sie von der das Rezept überbringenden Person einzuheben. Wird 
 | Cayennepfefferdickextr./Eingest. Aceton | 1 | 197 |
 | Cayennepfeffertinktur / Eingestellte | 10 | 163 |
 | Cedernholzöl *) | 10 | 318 |
+| Cefaclor-Monohydrat | 1 |
 | Celluloseacetatphthalat | 1 |
 | Cetrimid | 1 |
 | Cetylalkohol | 10 | 136 |
