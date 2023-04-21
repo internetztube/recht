@@ -13,7 +13,7 @@ language_status: "official"
 # Ausländerbeschäftigungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40231569","since":"2021-05-01","amended_by":"BGBl. I Nr. 54/2021"} -->
+<!-- {"label":"§ 1","id":"NOR40252041","since":"2023-04-21","amended_by":"BGBl. I Nr. 43/2023"} -->
 
 **Abschnitt I**
 **Allgemeine Bestimmungen**
@@ -30,7 +30,7 @@ language_status: "official"
 - (h) Ausländer hinsichtlich ihrer Tätigkeit als Forscher gemäß § 2 Abs. 17 sowie deren Ehegatten und Kinder;
 - i) Ausländer in öffentlichen und privaten Einrichtungen und Unternehmen hinsichtlich ihrer wissenschaftlichen Tätigkeit in der Forschung und Lehre, in der Entwicklung und der Erschließung der Künste sowie in der Lehre der Kunst und deren Ehegatten und Kinder;
 - j) Ausländer hinsichtlich ihrer Tätigkeit im Rahmen von Aus- und Weiterbildungs- oder Forschungsprogrammen der Europäischen Union;
-(Anm.: lit. k aufgehoben durch BGBl. I Nr. 78/1997)
+- k) Vertriebene gemäß § 62 AsylG 2005, die über einen Ausweis für Vertriebene verfügen;
 - l) Ausländer, die aufgrund eines Rechtsaktes der Europäischen Union Arbeitnehmerfreizügigkeit genießen;
 - m) Ehegatten und minderjährige ledige Kinder (einschließlich Adoptiv- und Stiefkinder) österreichischer Staatsbürger, die zur Niederlassung nach dem Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005, berechtigt sind.
 (3) Zwischenstaatliche Vereinbarungen über die Beschäftigung von Ausländern werden durch die Bestimmungen dieses Bundesgesetzes nicht berührt.
@@ -290,12 +290,12 @@ und sinngemäß die Voraussetzungen des § 4 Abs. 1 mit Ausnahme der Z 1 erfüll
 (5) Handelt es sich beim Antragsteller um einen Inhaber einer „Rot-Weiß-Rot – Karte“ als besonders Hochqualifizierter (§ 12), als sonstige Schlüsselkraft oder als Studienabsolvent (§ 12b) entfällt die Arbeitsmarktprüfung gemäß § 4b, wenn die Beschäftigung beim selben Arbeitgeber fortgesetzt wird.
 
 ## § 12d
-<!-- {"label":"§ 12d","id":"NOR40245617","since":"2022-10-01","amended_by":"BGBl. I Nr. 106/2022"} -->
+<!-- {"label":"§ 12d","id":"NOR40252042","since":"2023-04-21","amended_by":"BGBl. I Nr. 43/2023"} -->
 
 **Stammmitarbeiter**
 § 12d. Ausländer werden zu einer Beschäftigung als Stammmitarbeiter zugelassen, wenn
 - 1. sie in den vorangegangenen zwei Kalenderjahren jeweils mindestens sieben Monate als registrierte Stammsaisoniers gemäß § 5 Abs. 6a oder 7 im selben Wirtschaftszweig beschäftigt waren,
-- 2. sie Deutschkenntnisse zur selbständigen Sprachverwendung auf dem Sprachniveau A2 gemäß dem Gemeinsamen Europäischen Referenzrahmen für Sprachen nachweisen,
+- 2. sie Deutschkenntnisse zur elementaren Sprachverwendung auf dem Sprachniveau A1 gemäß dem Gemeinsamen Europäischen Referenzrahmen für Sprachen nachweisen,
 - 3. der Arbeitgeber ein unbefristetes Arbeitsverhältnis in Aussicht stellt und
 - 4. sinngemäß die Voraussetzungen des § 4 Abs. 1 mit Ausnahme der Z 1 erfüllt sind, wobei die Arbeitsmarktprüfung im Einzelfall entfällt.
 
@@ -739,7 +739,7 @@ beschäftigt.
 § 33b. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40247488","since":"2022-11-01","amended_by":"BGBl. I Nr. 168/2022"} -->
+<!-- {"label":"§ 34","id":"NOR40252043","since":"2023-04-21","amended_by":"BGBl. I Nr. 43/2023"} -->
 
 **Wirksamkeitsbeginn**
 § 34. (1) § 32 Abs. 1 tritt mit 1. August 1990, die übrigen Bestimmungen (Anm.: in der Fassung des Bundesgesetzes BGBl. Nr. 450/1990) treten mit 1. Oktober 1990 in Kraft.
@@ -798,6 +798,7 @@ beschäftigt.
 (54) § 27 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2022 tritt mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 73/2022 außer Kraft.
 (55) § 3 Abs. 4, § 4a samt Überschrift, § 5 Abs. 6a und 7, § 12b Z 1 und 2, § 12c Abs. 1 bis 6, § 12d samt Überschrift, § 20d Abs. 1, 2a, 3, 6, 7 und 8, § 20h samt Überschrift, § 24 Abs. 2 Z 5, § 28a Abs. 4 und § 28c Abs. 5 und 6 sowie die Überschriften zu Abschnitt III, Abschnitt IIIa, Abschnitt IV und § 20d und die Anlagen A, B, C und D in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2022 treten mit 1. Oktober 2022 in Kraft. § 28c Abs. 5 und 6 ist auch auf strafbare Handlungen anwendbar, die vor dessen Inkrafttreten begangen wurden.
 (56) § 4 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 168/2022 tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(57) § 1 Abs. 2 lit. k, § 12d und die Anlagen A, B, C und D in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2023 treten mit Ablauf des Tages der Kundmachung in Kraft.
 ________________________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
@@ -846,14 +847,14 @@ Erfolgt der Austritt des Vereinigten Königreichs Großbritannien und Nordirland
 (2) Die durch dieses Bundesgesetz geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem Inkrafttreten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1 und 61 StGB vorzugehen.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40245612","since":"2022-10-01","amended_by":"BGBl. I Nr. 106/2022"} -->
+<!-- {"label":"Anl. 1","id":"NOR40252044","since":"2023-04-21","amended_by":"BGBl. I Nr. 43/2023"} -->
 
 **Anlage A**
 **Zulassungskriterien für besonders Hochqualifizierte gemäß § 12**
 | Kriterien | Punkte |
 | Besondere Qualifikationen bzw. Fähigkeiten | maximal anrechenbare Punkte: 40 |
 | Abschluss eines Studiums an einer tertiären Bildungseinrichtung mit vierjähriger Mindestdauer | 20 |
-| – im Fachgebiet Mathematik, Informatik, Naturwissenschaften oder Technik (MINT-Fächer). | 30 |
+| – im Fachgebiet Mathematik, Informatik, Naturwissenschaften oder Technik (MINTFächer). | 30 |
 | – mit Habilitation oder gleichwertiger Qualifikation (z. B. PhD) | 40 |
 | Letztjähriges Bruttojahresgehalt in einer Führungsposition eines börsennotierten Unternehmens oder eines Unternehmens, für dessen Aktivitäten bzw. Geschäftsfeld eine positive Stellungnahme der zuständigen Außenhandelsstelle vorliegt: |
 | 50 000 bis 60 000 Euro 60 000 bis 70 000 Euro über 70 000 Euro | 20 25 30 |
@@ -862,17 +863,20 @@ Erfolgt der Austritt des Vereinigten Königreichs Großbritannien und Nordirland
 | Berufserfahrung (ausbildungsadäquat oder in Führungsposition) | maximal anrechenbare Punkte: 20 |
 | Berufserfahrung (pro Halbjahr) sechsmonatige Berufserfahrung in Österreich | 1 10 |
 | Sprachkenntnisse | maximal anrechenbare Punkte: 10 |
-| Deutsch- oder Englischkenntnisse zur elementaren Sprachverwendung auf einfachstem Niveau (A 1) oder zur vertieften elementaren Sprachverwendung (A 2) | 5 10 |
+| Deutsch- oder Englischkenntnisse zur elementaren Sprachverwendung auf einfachstem Niveau (A1) oder zur vertieften elementaren Sprachverwendung (A2) | 5 10 |
+| Französischkenntnisse zur selbständigen Sprachverwendung (B1) | 5 |
+| Spanischkenntnisse zur selbständigen Sprachverwendung (B1) | 5 |
+| Bosnisch-, Kroatisch- oder Serbischkenntnisse zur selbständigen Sprachverwendung (B1) | 5 |
 | Alter | maximal anrechenbare Punkte: 20 |
 | bis 35 Jahre bis 40 Jahre bis 45 Jahre | 20 15 10 |
 | Studium in Österreich | maximal anrechenbare Punkte: 10 |
-| zweiter Studienabschnitt bzw. Hälfte der vorgeschriebenen ECTS-Anrechnungspunkte | 5 |
+| zweiter Studienabschnitt bzw. Hälfte der vorgeschriebenen ECTSAnrechnungspunkte | 5 |
 | gesamtes Diplom- oder Bachelor- und Masterstudium | 10 |
 | Summe der maximal anrechenbaren Punkte | 100 |
 | erforderliche Mindestpunkteanzahl | 70 |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40245613","since":"2022-10-01","amended_by":"BGBl. I Nr. 106/2022"} -->
+<!-- {"label":"Anl. 2","id":"NOR40252045","since":"2023-04-21","amended_by":"BGBl. I Nr. 43/2023"} -->
 
 **Anlage B**
 **Zulassungskriterien für Fachkräfte in Mangelberufen gemäß § 12a**
@@ -881,17 +885,19 @@ Erfolgt der Austritt des Vereinigten Königreichs Großbritannien und Nordirland
 | abgeschlossene Berufsausbildung im Mangelberuf | 30 |
 | ausbildungsadäquate Berufserfahrung | maximal anrechenbare Punkte: 20 |
 | Berufserfahrung (pro Halbjahr) Berufserfahrung in Österreich (pro Halbjahr) | 1 2 |
-| Sprachkenntnisse Deutsch | maximal anrechenbare Punkte: 15 |
-| Deutschkenntnisse zur elementaren Sprachverwendung auf einfachstem Niveau (A 1) Deutschkenntnisse zur vertieften elementaren Sprachverwendung (A 2) Deutschkenntnisse zur selbständigen Sprachverwendung (B 1) | 5 10 15 |
-| Sprachkenntnisse Englisch | maximal anrechenbare Punkte: 10 |
-| Englischkenntnisse zur vertieften elementaren Sprachverwendung (A 2) Englischkenntnisse zur selbständigen Sprachverwendung (B 1) | 5 10 |
+| Sprachkenntnisse | maximal anrechenbare Punkte: 25 |
+| Deutschkenntnisse zur elementaren Sprachverwendung auf einfachstem Niveau (A1) Deutschkenntnisse zur vertieften elementaren Sprachverwendung (A2) Deutschkenntnisse zur selbständigen Sprachverwendung (B1) | 5 10 15 |
+| Englischkenntnisse zur vertieften elementaren Sprachverwendung (A2) Englischkenntnisse zur selbständigen Sprachverwendung (B1) | 5 10 |
+| Französischkenntnisse zur selbständigen Sprachverwendung (B1) | 5 |
+| Spanischkenntnisse zur selbständigen Sprachverwendung (B1) | 5 |
+| Bosnisch-, Kroatisch- oder Serbischkenntnisse zur selbständigen Sprachverwendung (B1) | 5 |
 | Alter | maximal anrechenbare Punkte: 15 |
 | bis 30 Jahre bis 40 Jahre bis 50 Jahre | 15 10 5 |
 | Summe der maximal anrechenbaren Punkte Zusatzpunkte für Englischkenntnisse, sofern die vorherrschende Unternehmenssprache Englisch ist | 90 5 |
 | erforderliche Mindestpunkteanzahl | 55 |
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40245614","since":"2022-10-01","amended_by":"BGBl. I Nr. 106/2022"} -->
+<!-- {"label":"Anl. 3","id":"NOR40252046","since":"2023-04-21","amended_by":"BGBl. I Nr. 43/2023"} -->
 
 **Anlage C**
 **Zulassungskriterien für sonstige Schlüsselkräfte gemäß § 12b Z 1**
@@ -902,20 +908,22 @@ Erfolgt der Austritt des Vereinigten Königreichs Großbritannien und Nordirland
 | Abschluss eines Studiums an einer tertiären Bildungseinrichtung mit dreijähriger Mindestdauer | 30 |
 | Berufserfahrung | maximal anrechenbare Punkte: 20 |
 | Berufserfahrung (pro Halbjahr) Berufserfahrung in Österreich (pro Halbjahr) | 1 2 |
-| Sprachkenntnisse Deutsch | maximal anrechenbare Punkte: 15 |
-| Deutschkenntnisse zur elementaren Sprachverwendung auf einfachstem Niveau (A 1) Deutschkenntnisse zur vertieften elementaren Sprachverwendung (A 2) Deutschkenntnisse zur selbständigen Sprachverwendung (B 1) | 5 10 15 |
-| Sprachkenntnisse Englisch | maximal anrechenbare Punkte: 10 |
-| Englischkenntnisse zur vertieften elementaren Sprachverwendung (A 2) Englischkenntnisse zur selbständigen Sprachverwendung (B 1) | 5 10 |
+| Sprachkenntnisse | maximal anrechenbare Punkte: 25 |
+| Deutschkenntnisse zur elementaren Sprachverwendung auf einfachstem Niveau (A1) Deutschkenntnisse zur vertieften elementaren Sprachverwendung (A2) Deutschkenntnisse zur selbständigen Sprachverwendung (B1) | 5 10 15 |
+| Englischkenntnisse zur vertieften elementaren Sprachverwendung (A2) Englischkenntnisse zur selbständigen Sprachverwendung (B1) | 5 10 |
+| Französischkenntnisse zur selbständigen Sprachverwendung (B1) | 5 |
+| Spanischkenntnisse zur selbständigen Sprachverwendung (B1) | 5 |
+| Bosnisch-, Kroatisch- oder Serbischkenntnisse zur selbständigen Sprachverwendung (B1) | 5 |
 | Alter | maximal anrechenbare Punkte: 15 |
 | bis 30 Jahre bis 40 Jahre | 15 10 |
 | Summe der maximal anrechenbaren Punkte Zusatzpunkte für Profisportler/innen und Profisporttrainer/innen Zusatzpunkte für Englischkenntnisse, sofern die vorherrschende Unternehmenssprache Englisch ist | 90 20 5 |
 | erforderliche Mindestpunkteanzahl | 55 |
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40245615","since":"2022-10-01","amended_by":"BGBl. I Nr. 106/2022"} -->
+<!-- {"label":"Anl. 4","id":"NOR40252047","since":"2023-04-21","amended_by":"BGBl. I Nr. 43/2023"} -->
 
 **Anlage D**
-**Zulassungskriterien für Start-up-GründerInnen gemäß § 24 Abs. 2**
+**Zulassungskriterien für Startup-GründerInnen gemäß § 24 Abs. 2**
 | Kriterien | Punkte |
 | Qualifikation | maximal anrechenbare Punkte: 30 |
 | Abgeschlossene Berufsausbildung oder spezielle Kenntnisse oder Fertigkeiten in beabsichtigter Tätigkeit | 20 |
@@ -924,13 +932,16 @@ Erfolgt der Austritt des Vereinigten Königreichs Großbritannien und Nordirland
 | Berufserfahrung | maximal anrechenbare Punkte: 10 |
 | Berufserfahrung (pro Halbjahr) | 1 |
 | Sprachkenntnisse | maximal anrechenbare Punkte: 15 |
-| Deutschkenntnisse zur vertieften elementaren Sprachverwendung (A 2) | 5 |
-| Deutschkenntnisse zur selbständigen oder zur vertieften selbständigen Sprachverwendung (B 1 oder B 2) | 10 |
-| Englischkenntnisse zur vertieften selbständigen Sprachverwendung (B 2) | 10 |
-| Deutschkenntnisse zur kompetenten Sprachverwendung (C 1) | 15 |
+| Deutschkenntnisse zur vertieften elementaren Sprachverwendung (A2) | 5 |
+| Deutschkenntnisse zur selbständigen oder zur vertieften selbständigen Sprachverwendung (B1 oder B2) | 10 |
+| Englischkenntnisse zur vertieften selbständigen Sprachverwendung (B2) | 10 |
+| Deutschkenntnisse zur kompetenten Sprachverwendung (C1) | 15 |
+| Französischkenntnisse zur selbständigen Sprachverwendung (B1) | 5 |
+| Spanischkenntnisse zur selbständigen Sprachverwendung (B1) | 5 |
+| Bosnisch-, Kroatisch- oder Serbischkenntnisse zur selbständigen Sprachverwendung (B1) | 5 |
 | Zusatzpunkte | maximal anrechenbare Punkte: 30 |
 | Zusätzliches nachgewiesenes Kapital in der Höhe von mindestens € 50.000 | 10 |
-| Aufnahme in einem Gründerzentrum oder Förderung durch eine Start-up-Förderstelle in Österreich | 10 |
+| Aufnahme in einem Gründerzentrum oder Förderung durch eine Startup-Förderstelle in Österreich | 10 |
 | Alter bis 35 Jahre | 10 |
-| Summe der maximal anrechenbaren Punkte: | 85 |
-| erforderliche Mindestpunkteanzahl: | 50 |
+| Summe der maximal anrechenbaren Punkte | 85 |
+| erforderliche Mindestpunkteanzahl | 50 |
