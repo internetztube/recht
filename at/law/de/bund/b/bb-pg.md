@@ -1003,7 +1003,7 @@ zugrunde zu legen, sofern die Person, die die selbständige Erwerbstätigkeit au
 § 59. Die im § 56 Abs. 2 Z 3 angeführten Eurobeträge sind erstmals mit Wirkung ab 1. Jänner 2002 mit dem jeweiligen Anpassungsfaktor nach § 108f ASVG zu vervielfachen.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR40247744","since":"2022-11-01","amended_by":"BGBl. I Nr. 175/2022"} -->
+<!-- {"label":"§ 60","id":"NOR40252099","since":"2023-04-21","amended_by":"BGBl. I Nr. 36/2023"} -->
 
 **Übergangsbestimmungen**
 § 60. (1) Die §§ 55 bis 59 und die Abs. 2 und 3 sind nur auf Pensionen anzuwenden, die nach dem 31. Dezember 2000 erstmals gebühren.
@@ -1038,6 +1038,8 @@ der Vollpension nicht überschreiten.
 (20) § 776 ASVG ist sinngemäß mit der Maßgabe anzuwenden, dass
 - 1. die Direktzahlung zusammen mit der für März 2023 gebührenden (höchsten) laufenden Pensionszahlung auszuzahlen ist;
 - 2. der Anspruch auf Direktzahlung nach diesem Bundesgesetz ausgeschlossen ist, wenn die Direktzahlung nach § 776 ASVG, § 402 GSVG oder § 396 BSVG gebührt.
+Nachzahlungen, die auf Grund der rückwirkenden Änderung des § 776 Abs. 2 ASVG in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2023 gebühren, haben zusammen mit der für Juli 2023 gebührenden Pensionszahlung von jener pensionsauszahlenden Stelle zu erfolgen, die die Direktzahlung mit der für März 2023 gebührenden Pensionszahlung ausgezahlt hat.
+(21) § 37 Abs. 2 ist – mit Ausnahme des ersten Satzes – bei den Pensionsanpassungen für die Kalenderjahre 2024 und 2025 nicht anzuwenden.
 
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40020664","since":"2000-10-01"} -->
