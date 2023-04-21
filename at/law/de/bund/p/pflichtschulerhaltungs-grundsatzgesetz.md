@@ -42,11 +42,12 @@ Für die Gesetzgebung der Länder auf dem Gebiete der Errichtung, Erhaltung, Auf
 § 4a. Öffentliche Polytechnische Schulen haben unter Bedachtnahme auf eine für die Schulführung erforderliche Mindestschülerzahl in solcher Zahl und an solchen Orten zu bestehen, daß alle schulpflichtigen Kinder im neunten Jahr ihrer allgemeinen Schulpflicht, soweit sie diese nicht anderweitig erfüllen, bei einem ihnen zumutbaren Schulweg die Polytechnische Schule besuchen können. Öffentliche Polytechnische Schulen können sowohl als selbständige Schulen als auch im organisatorischen Zusammenhang mit öffentlichen Volks- oder Sonderschulen oder Mittelschulen bestehen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12118176","since":"1975-06-12","amended_by":"BGBl. Nr. 325/1975"} -->
+<!-- {"label":"§ 5","id":"NOR40252111","since":"2023-04-21","amended_by":"BGBl. I Nr. 37/2023"} -->
 
 § 5. (1) Öffentliche Berufsschulen haben unter Bedachtnahme auf eine für die Schulführung erforderliche Mindestschülerzahl in solcher Zahl und an solchen Orten zu bestehen, daß alle der Berufsschulpflicht unterliegenden Personen eine ihrem Lehrberuf entsprechende Berufsschule bei einem ihnen zumutbaren Schulweg besuchen können.
 (2) Nach Maßgabe des Bedarfes haben öffentliche Berufsschulen (Abs. 1) entweder als ganzjährige Berufsschulen oder, erforderlichenfalls unter Angliederung eines Schülerheimes (§ 6), als lehrgangsmäßige Berufsschulen oder als saisonmäßige Berufsschulen zu bestehen.
 (3) Wenn die Voraussetzungen für das Bestehen einer öffentlichen Berufsschule für einen Lehrberuf (eine Lehrberufsgruppe) nicht gegeben sind, können unter Bedachtnahme auf eine für die Schulführung erforderliche Mindestschülerzahl Berufsschulklassen für bestimmte Lehrberufe oder Lehrberufsgruppen einer anderen öffentlichen Berufsschule angeschlossen werden.
+(4) In Berufsschulen, an welchen der Unterricht für Pflegeassistenzberufe erfolgt, ist vorzusehen, dass für den Unterricht in fachtheoretischen und fachpraktischen Unterrichtsgegenständen auch Räume und Einrichtungen von Schulen nach dem Gesundheits- und Krankenpflegegesetz – GuKG, BGBl. I Nr. 108/1997, genutzt werden können. § 12 ist nicht anzuwenden. Dazu kann die Ausführungsgesetzgebung Kooperationen und Regelungen für solche Kooperationen zwischen Berufsschulen und Schulen nach dem Gesundheits- und Krankenpflegegesetz vorsehen.
 
 ## § 5a
 <!-- {"label":"§ 5a","id":"NOR40196865","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -182,7 +183,7 @@ Für die Gesetzgebung des Landes Salzburg wird abweichend von den Bestimmungen d
 § 18. Das Wirksamwerden der Aufhebung der auf dem Gesetz vom 24. November 1863, Landes-Gesetz- und Verordnungsblatt für das Herzogtum Salzburg Nr. 18/1864, beruhenden Patronatspflicht des Bundes gegenüber Gemeinden des Landes Salzburg bleibt einem gesonderten Bundesgesetz und einem Ausführungsgesetz des Landes Salzburg vorbehalten.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40247623","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
+<!-- {"label":"§ 19","id":"NOR40252112","since":"2023-04-21","amended_by":"BGBl. I Nr. 37/2023"} -->
 
 **Abschnitt IV.**
 **Gemeinsame Bestimmungen.**
@@ -208,6 +209,7 @@ mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt. Die Ausführungsgeset
 (15) § 1 Abs. 1 und 2, § 3, § 4, § 4a, § 7 Abs. 3, § 13 Abs. 2, 3 und 3b sowie § 16a letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018 treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind innerhalb eines Jahres zu erlassen und mit 1. September 2020 in Kraft zu setzen; abweichend davon sind die Regelungen zum Entfall der Hauptschule spätestens mit 1. September 2019 in Kraft zu setzen.
 (16) § 14 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 232/2021 tritt mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (17) § 13 Abs. 3b in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2022 tritt gegenüber den Ländern mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft. Die Ausführungsgesetze sind binnen sechs Monaten zu erlassen und mit 1. September 2023 in Kraft zu setzen.
+(17) § 5 Abs. 4 und § 21 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2023 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR12118191","since":"1955-08-06"} -->
@@ -232,10 +234,10 @@ mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt. Die Ausführungsgeset
 § 20a. Sofern in Bestimmungen gemäß dem Bildungsreformgesetz 2017, BGBl. I Nr. 138/2017, auf die Schulbehörde Bildungsdirektion abgestellt wird, tritt bis zum Ablauf des 31. Dezember 2018 in § 5a die durch die Landesausführungsgesetzgebung bestimmte Behörde und in den übrigen Fällen der Landesschulrat bzw. der Stadtschulrat für Wien an die Stelle der Bildungsdirektion.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40163030","since":"2014-07-10","amended_by":"BGBl. I Nr. 48/2014"} -->
+<!-- {"label":"§ 21","id":"NOR40252113","since":"2023-04-21","amended_by":"BGBl. I Nr. 37/2023"} -->
 
-§ 21. (1) Mit der Wahrnehmung der dem Bund gemäß Artikel 14 Abs. 8 des Bundes-Verfassungsgesetzes zustehenden Rechte auf dem durch dieses Bundesgesetz geregelten Gebiet ist der Bundesminister für Bildung und Frauen betraut.
-(2) Mit der Vollziehung des § 17 Abs. 1 dieses Bundesgesetzes ist der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Bildung und Frauen, mit der Vollziehung des § 17 Abs. 2 dieses Bundesgesetzes der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen betraut.
+§ 21. (1) Mit der Wahrnehmung der dem Bund gemäß Artikel 14 Abs. 8 des Bundes-Verfassungsgesetzes zustehenden Rechte auf dem durch dieses Bundesgesetz geregelten Gebiet ist der Bundesminister für Bildung, Wissenschaft und Forschung betraut.
+(2) Mit der Vollziehung des § 17 Abs. 1 dieses Bundesgesetzes ist der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Forschung, mit der Vollziehung des § 17 Abs. 2 dieses Bundesgesetzes der Bundesminister für Justiz im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12161634","since":"1963-04-26","amended_by":"BGBl. Nr. 325/1975"} -->
