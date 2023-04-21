@@ -65,6 +65,15 @@ language_status: "official"
 (3) Wohn- und Heizkostenzuschüsse des Landes gemäß § 1 Abs. 2 dürfen weder gepfändet noch verpfändet werden.
 (4) Wohnkostenzuschüsse des Landes gemäß § 1 Abs. 2, die aus diesem Zweckzuschuss finanziert werden, gelten sinngemäß als Leistung nach § 7 Abs. 5a Sozialhilfe-Grundsatzgesetz, BGBl. I Nr. 41/2019, zuletzt geändert durch BGBl. I Nr. 78/2022.
 
+## § 4a
+<!-- {"label":"§ 4a","id":"NOR40252023","since":"2023-04-21","amended_by":"BGBl. I Nr. 32/2023"} -->
+
+**Weiterer Wohnkostenzuschuss**
+§ 4a. (1) Der Bund gewährt den Ländern im Jahr 2023 einen weiteren einmaligen Zweckzuschuss in Höhe von 225 Millionen Euro.
+(2) Der Zweckzuschuss ist von den Ländern zusätzlich zu bereits für diesen Zweck vorgesehenen Landesmitteln ab April 2023 für Beihilfen an natürliche Personen zur Bestreitung gestiegener Wohnkosten (Wohnkostenzuschüsse) zu verwenden.
+(3) Der Zuschuss wird vom Bund an die Länder im Juni 2023 überwiesen.
+(4) Die Bestimmungen des § 1 Abs. 3, § 2, § 3 Abs. 2 und 3, § 3a und § 4 sind anzuwenden.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40251232","since":"2023-02-25"} -->
 
@@ -72,7 +81,8 @@ language_status: "official"
 § 5. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40251233","since":"2023-02-25"} -->
+<!-- {"label":"§ 6","id":"NOR40252022","since":"2023-04-21","amended_by":"BGBl. I Nr. 32/2023"} -->
 
 **Inkrafttreten**
-§ 6. Dieses Bundesgesetz tritt mit Ablauf des Tages der Kundmachung in Kraft.
+§ 6. (1) Dieses Bundesgesetz tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(2) § 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2023 tritt mit Ablauf des Tages der Kundmachung in Kraft.
