@@ -59,7 +59,7 @@ gewährt,
 werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40248488","since":"2023-01-01","amended_by":"BGBl. I Nr. 185/2022"} -->
+<!-- {"label":"§ 6","id":"NOR40252078","since":"2023-04-21","amended_by":"BGBl. I Nr. 34/2023"} -->
 
 **Nationale Mittel**
 § 6. (1) Für den Einsatz nationaler Mittel gelten die in den folgenden Absätzen getroffenen Regelungen.
@@ -101,7 +101,7 @@ entspricht. Bis zu 25 vH des jährlichen Höchstbetrages können als Vorgriff au
 - 1b. für Zwecke der thermisch-energetischen Sanierung und für den Umstieg auf klimafreundliche Heizungen weitere Förderungen zusagen und Aufträge erteilen, die in den Jahren 2021 und 2022 insgesamt einem Barwert von maximal 800 Millionen Euro sowie in den Jahren 2023 bis 2026 insgesamt einem Barwert von maximal 1 935 Millionen Euro entsprechen; der maximale Barwert für die Jahre 2023 bis 2030 erhöht sich um jenen Betrag, der – unter Einrechnung der zusätzlichen Förderungen und Aufträge gemäß Z 1a lit. a – zur Erfüllung insbesondere der Energieeffizienzziele und Energieeinsparverpflichtungen gemäß der Energieeffizienz-Richtlinie sowie allfälliger nationaler Vorgaben für zusätzliche Förderungen und Aufträge zur Verbesserung der Energieeffizienz erforderlich ist;
 - 1c. für die Unterstützung von einkommensschwachen Haushalte zur Abdeckung erhöhter Kosten infolge von thermisch-energetischen Sanierungsmaßnahmen und für den Umstieg auf klimafreundliche Heizungen den Ländern in den Jahren 2021 und 2022 insgesamt einen Barwert von maximal 140 Millionen Euro sowie in den Jahren 2023 bis 2026 insgesamt einen Barwert von maximal 570 Millionen Euro zur Verfügung stellen, wobei die Mittelbereitstellung an die Gewährung einer Förderung von Maßnahmen, die im Rahmen der Förderungen gemäß Z 1b gesetzt wurden, und von einschlägigen Förderungen durch die Länder gebunden sind; die Länder haben zudem den Nachweis zu erbringen, dass durch die Bundesmittel keine Landesmittel ersetzt werden; die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat die näheren Bedingungen für die Bereitstellung dieser Mittel festzulegen;
 Zugesagte oder durch Auftragserteilungen gebundene, jedoch nicht in Anspruch genommene Förderungsmittel können neuerlich zugesagt oder vergeben werden. Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann im Einvernehmen mit dem Bundesminister für Finanzen eine Erhöhung der Zusagevolumina gemäß Z 1 bis 1b sowie des Unterstützungsvolumens gemäß Z 1c sowie diese Zusage- und Unterstützungsvolumina für die Folgejahre festlegen, wenn dies zur Erreichung der nationalen und europäischen Klimaschutzziele erforderlich ist.
-- 2. für Zwecke der Ausweitung und Dekarbonisierung von Fernwärme- und Fernkältesystemen gemäß § 24 Abs. 1 Z 1a Förderungen zusagen und Aufträge erteilen, die in den Jahren 2021 bis 2030 jährlich einem Barwert von jeweils maximal 30 Millionen Euro zuzüglich eines Barwertes in Höhe von insgesamt 251,9 Millionen Euro für den Zeitraum 2023 bis 2026 entsprechen, wobei in den Jahren 2022 bis 2024 der jährliche Barwert jedenfalls 15 Millionen Euro beträgt; nicht ausgeschöpfte Zusagerahmen eines Jahres können auch in die Folgejahre übertragen werden.
+- 2. für Zwecke der Ausweitung und Dekarbonisierung von Fernwärme- und Fernkältesystemen gemäß § 24 Abs. 1 Z 1a Förderungen zusagen und Aufträge erteilen, die in den Jahren 2021 bis 2030 jährlich einem Barwert von jeweils maximal 30 Millionen Euro zuzüglich eines Barwertes in Höhe von insgesamt 251,9 Millionen Euro für den Zeitraum 2023 bis 2026 entsprechen, wobei in den Jahren 2022 bis 2024 der jährliche Barwert jedenfalls 15 Millionen Euro beträgt; nicht ausgeschöpfte Zusagerahmen eines Jahres können auch in die Folgejahre übertragen werden;
 - 3. für Zwecke der Transformation der Industrie (§ 23 Abs. 4) Förderungen zusagen und Aufträge erteilen, die in den Jahren 2023 bis 2030 insgesamt einem Barwert von insgesamt maximal 2 975 Millionen Euro entsprechen.
 (2g) Die Bundesministerin für Landwirtschaft, Regionen und Tourismus kann auf Grund von Hochwasserschäden im Mai und Juni des Jahres 2013 in den Jahren 2013 bis 2015 zusätzlich zu Abs. 2, 2a und 2b im Rahmen einer Sondertranche für Zwecke der Siedlungswasserwirtschaft (§§16 ff) zusätzliche Förderungen zusagen und Aufträge gemäß Abs. 1 erteilen, deren Ausmaß insgesamt einem Barwert von maximal 20 Millionen Euro entspricht.
 (3) Der Aufwand für folgende Aufträge gemäß § 12 Abs. 8 ist ganz oder teilweise aus Mitteln gemäß Abs. 1 zu tragen:
@@ -118,13 +118,14 @@ Zugesagte oder durch Auftragserteilungen gebundene, jedoch nicht in Anspruch gen
 übernehmen. Abweichend von § 12 Abs. 2 erfolgt die Befassung der Kommission in Angelegenheiten der Umweltförderung im Inland bezüglich der vertraglichen Übernahme von Haftungen in sinngemäßer Anwendung des § 11 Abs. 3 Z 5. Im Übrigen gelten die Verfahrensregeln gemäß § 12, soweit in diesem Gesetz nicht anderes bestimmt ist, sinngemäß. Die Befassung der Kommission in Angelegenheiten der Umweltförderung im Inland bezüglich der vertraglichen Übernahme von Haftungen erfolgt in sinngemäßer Anwendung des § 11 Abs. 3 Z 5. Der Bundesminister für Finanzen hat nach Anhörung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie zur Wahrung der Rechte und Interessen des Bundes eine Beauftragte oder einen Beauftragten und eine Stellvertreterin oder einen Stellvertreter der Beauftragten bzw. des Beauftragten zu bestellen. § 76 Abs. 9 des Bankwesengesetzes (BWG), BGBl. Nr. 532/1993, ist auf die Beauftragten bzw. deren Stellvertretung sinngemäß anzuwenden. § 3 sowie § 7 Abs. 6 bis 9 des Bundesgesetzes über besondere Förderungen von kleinen und mittleren Unternehmen (KMU-Förderungsgesetz), BGBl. Nr. 432/1996 gelten sinngemäß. Die AWS hat zum Zwecke der Risikovorsorge für Zahlungen aus den gemäß diesem Absatz übernommenen Haftungen eine eigene Rücklage zu bilden. Diese Rücklage darf nur für Zahlungen aufgrund von gemäß diesem Absatz übernommenen Haftungen verwendet werden. Diese Rücklage ist getrennt von den Rücklagen gemäß §§ 1, 11 und 14 Garantiegesetz 1977 und § 7 Abs. 1 KMUFörderungsgesetz zu führen und im Jahresabschluss der AWS auszuweisen. Die AWS hat insbesondere Haftungsentgelte, Rückflüsse aus Haftungszahlungen, Rückflüsse aus der Betreibung von auf die AWS übergegangenen Forderungen und Rückflüsse aus der Verwertung von Sicherheiten in diese Rücklage einzustellen.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40242589","since":"2022-03-19","amended_by":"BGBl. I Nr. 26/2022"} -->
+<!-- {"label":"§ 6a","id":"NOR40252079","since":"2023-04-21","amended_by":"BGBl. I Nr. 34/2023"} -->
 
 **Europäische Mittel**
 § 6a. Für Förderungen nach diesem Bundesgesetz kann die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, in Angelegenheiten der Wasserwirtschaft jedoch die Bundesministerin für Landwirtschaft, Regionen und Tourismus, ungeachtet des Einsatzes nationaler Mittel auch Europäische Mittel heranziehen. Dabei gilt Folgendes:
-- 1. Für die im Österreichischen Aufbau- und Resilienzplan 2020 – 2026 (ÖARP) festgelegten Investitionen der Kreislaufwirtschaft (§ 24 Abs. 1 Z 3 und § 24 Abs. 1 Z 8) sowie Investitionen des Flächenrecylings (§ 30a) hat die Bedeckung der Förderungen und Aufträge, einschließlich deren Abwicklung, ausschließlich aus den für diese Zwecke vorgesehenen Mittel des Europäischen Wiederaufbaufonds zu erfolgen; soweit diese Förderungen und Aufträge im Rahmen der Umweltförderung im Inland abgewickelt werden, werden diese nicht in die Zusagerahmen gemäß (§ 6 Abs. 2f Z 1a) eingerechnet.
+- 1. Für die im Österreichischen Aufbau- und Resilienzplan 2020 – 2026 (ÖARP) festgelegten Investitionen der Kreislaufwirtschaft (§ 24 Abs. 1 Z 3 und § 24 Abs. 1 Z 8) sowie Investitionen des Flächenrecylings (§ 30a) hat die Bedeckung der Förderungen und Aufträge ausschließlich aus den für diese Zwecke vorgesehenen Mittel des Europäischen Wiederaufbaufonds zu erfolgen; soweit diese Förderungen und Aufträge im Rahmen der Umweltförderung im Inland abgewickelt werden, werden diese nicht in die Zusagerahmen gemäß (§ 6 Abs. 2f Z 1a) eingerechnet.
 - 2. Die im ÖARP festgelegten Förderungen und Aufträge von Investitionen betreffend den Umstieg auf klimafreundliche Heizungen werden in den gemäß § 6 Abs. 2f Z 1b festgelegten Zusagerahmen eingerechnet.
-- 3. Für die sonstigen im ÖARP oder in Programmen anderer Europäischer Finanzierungsmechanismen festgelegten Investitionen gemäß dem 3. und 5b. Abschnitt hat die Bedeckung der Förderungen und Aufträge, einschließlich deren Abwicklung, aus den für diese Zwecke vorgesehenen Mittel des Europäischen Wiederaufbaufonds oder der sonstigen Europäischen Finanzierungsmechanismen zu erfolgen, wobei keine Einrechnung in die Zusagerahmen und Unterstützungsvolumina gemäß § 6 Abs. 2f erfolgt und die Mittel gemäß § 6 Abs. 1a Z 2 und § 6 Abs. 1b Z 2 nicht reduziert werden.
+- 3. Für die sonstigen im ÖARP oder in Programmen anderer Europäischer Finanzierungsmechanismen festgelegten Investitionen gemäß dem 3. und 5b. Abschnitt hat die Bedeckung der Förderungen und Aufträge aus den für diese Zwecke vorgesehenen Mittel des Europäischen Wiederaufbaufonds oder der sonstigen Europäischen Finanzierungsmechanismen zu erfolgen, wobei keine Einrechnung in die Zusagerahmen und Unterstützungsvolumina gemäß § 6 Abs. 2f erfolgt und die Mittel gemäß § 6 Abs. 1a Z 2 nicht reduziert werden.
+Die Kosten der Abwicklung der Förderungen und Aufträge gemäß Z 1 und Z 3 werden aus den Mitteln gemäß § 6 Abs. 1b Z 2, Z 3 und Z 6 bedeckt.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40242574","since":"2022-03-19","amended_by":"BGBl. I Nr. 26/2022"} -->
@@ -414,7 +415,7 @@ und
 (2) Für die Zwecke der Transformation der Industrie können Kosten von Maßnahmen bei stationären Anlagen zur größtmöglichen Reduktion von Treibhausgasemissionen aus der direkten Verbrennung von fossilen Energieträgern oder unmittelbar aus industriellen Produktionsprozessen gemäß Abs. 1 Z 1 und Abs. 1 Z 8 lit. a gefördert werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40248494","since":"2023-01-01","amended_by":"BGBl. I Nr. 185/2022"} -->
+<!-- {"label":"§ 25","id":"NOR40252080","since":"2023-04-21","amended_by":"BGBl. I Nr. 34/2023"} -->
 
 **Besondere Förderungsvoraussetzungen**
 § 25. (1) Die Förderung im Bereich der Umweltförderung im Inland setzt jedenfalls voraus, dass
@@ -433,6 +434,7 @@ und
   - b) die formalen und inhaltlichen Voraussetzungen im Sinne der Vorgaben dieses Bundesgesetzes, der Förderungsrichtlinien, der beihilfenrechtlichen Vorgaben und der Ausschreibungskriterien von der Abwicklungsstelle (Förderungsfähigkeit) geprüft wurden,
   - c) die Maßnahmen einer Bewertung durch eine Jury von Fachexpertinnen und Fachexperten („Jury“) im Hinblick auf die Zielsetzung dieser Förderung unterzogen wurden, wobei die Jury aus zwei unabhängigen und wissenschaftlichen Vertreterinnen und Vertretern der Klimatologie und Energiewirtschaft, zwei unabhängigen Vertreterinnen und Vertretern der Wirtschaftswissenschaft sowie zwei unabhängigen Vertreterinnen und Vertretern der technischen Wissenschaften zu bestehen hat, und die Auswahl der Mitglieder der Jury auf der Grundlage von Auswahlkriterien erfolgt, die die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen und dem Bundesminister für Arbeit und Wirtschaft festzulegen hat, sowie
   - d) die Maßnahmen zur Reduktion von Treibhausgasemissionen gemäß § 24 Abs. 2 bei industriellen Anlagen für Tätigkeiten der im Anhang genannten Sektoren oder Teilsektoren führen.
+Sollen ausschließlich Investitionen gemäß § 24 Abs. 1 Z 1 gefördert werden, kann die Förderung unter Einhaltung der übrigen Bestimmungen gemäß lit. a bis lit. d gewährt werden, ohne dass eine Ausschreibung erfolgt, soweit dem beihilfenrechtliche Vorgaben nicht entgegenstehen.
 (2) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann zusätzliche Voraussetzungen, wie insbesondere die Prüfung der Wirtschaftlichkeit der Investition, für die Gewährung einer Förderung festlegen.
 (3) Die erforderlichen Nachweise für das Vorliegen der Voraussetzungen obliegen dem Förderungswerber. Die zur Prüfung erforderlichen Unterlagen sind vom Förderungswerber beizubringen.
 (Anm. : Abs. 4 aufgehoben durch BGBl. I Nr. 98/2013)
@@ -849,7 +851,7 @@ zu überweisen, die den Mitteln gemäß § 6 Abs. 1 Z 1 zuzuschlagen sind.
 (2) Die in diesem Bundesgesetz verwendeten Funktionsbezeichnungen sind geschlechtsneutral zu verstehen.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40248498","since":"2022-12-07","amended_by":"BGBl. I Nr. 185/2022"} -->
+<!-- {"label":"§ 53","id":"NOR40252081","since":"2023-04-21","amended_by":"BGBl. I Nr. 34/2023"} -->
 
 **Inkrafttreten**
 § 53. (1) Dieses Bundesgesetz tritt mit 1. April 1993 in Kraft.
@@ -882,39 +884,71 @@ zu überweisen, die den Mitteln gemäß § 6 Abs. 1 Z 1 zuzuschlagen sind.
 (25) § 6 Abs. 2f Z 1a bis 1c in der Fassung des Bundesgesetzes BGBl. I Nr. 202/2021 tritt mit 1. Jänner 2022 in Kraft.
 (26) Der Titel, § 1 Z 1 bis 5, § 2 Abs. 2, § 3 Abs. 2 und 3, § 5, § 6 Abs. 1 samt Überschrift, § 6 Abs. 1a Z 3, 5 und 6, Abs. 1b Z 3, 5 und 6, Abs. 3 Z 2, 3, 5 und 6, Abs. 4, § 6a samt Überschrift, § 7 Z 3 bis 5, § 9 Abs. 2 und 4, § 10 Abs. 4, § 11 Abs. 1, § 11a samt Überschrift, § 12 Abs. 2 und Abs. 8 Z 2, § 13 Abs. 5 Z 1 bis 3, § 23 Abs. 1, § 24 Abs. 1, § 27 Abs. 1 und 2, die Überschrift des 4. Abschnittes, die Überschrift des § 29, § 29a samt Überschrift, § 30 samt Überschrift, § 30a samt Überschrift, § 31, § 34 Abs. 2 der 5b. Abschnitt sowie § 49 Z 1, 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2022 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 (27) § 2 Abs. 1, § 6 Abs. 2a, § 6 Abs. 2f Z 1a bis 3 und Abs. 4, § 12 Abs. 2, § 13 Abs. 5 Z 2, § 17 Abs. 1 Z 3, § 23 Abs. 1, 2 und 4, § 24 Abs. 2, § 25 Abs. 1 Z 1, 1a, 2, 3 und 4, § 26 Abs. 1 und 2, § 49 Z 1 lit. a und b, § 51 Abs. 5a sowie der Anhang in der Fassung des Budgetbegleitgesetzes 2023, BGBl. I Nr. 185/2022, treten mit 1. Jänner 2023 in Kraft.
+(28) § 6 Abs. 2f Z 2, § 6a, § 25 Abs. 1 Z 4 sowie der Anhang in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(29) Der Schlusssatz des § 25 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2023 außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40248499","since":"2023-01-01","amended_by":"BGBl. I Nr. 185/2022"} -->
+<!-- {"label":"Anl. 1","id":"NOR40252082","since":"2023-04-21","amended_by":"BGBl. I Nr. 34/2023"} -->
 
 **Anhang**
-**Anlagen zur Herstellung folgender Produkte aus Sektoren und Teilsektoren, für die eine Förderung im Rahmen der Transformation der Industrie gewährt werden kann**
+**Anlagen zur Herstellung folgender Produkte aus Sektoren, für die eine Förderung im Rahmen der Transformation der Industrie gewährt werden kann**
 | Nr. | NACE-Code | Beschreibung |
-| 1. | 14.11 | Herstellung von Lederbekleidung |
-| 2. | 24.42 | Erzeugung und erste Bearbeitung von Aluminium |
-| 3. | 20.13 | Herstellung von sonstigen anorganischen Grundstoffen und Chemikalien |
-| 4. | 24.43 | Erzeugung und erste Bearbeitung von Blei, Zink und Zinn |
-| 5. | 17.11 | Herstellung von Holz- und Zellstoff |
-| 6. | 07.29 | Sonstiger NE-Metallerzbergbau |
-| 7. | 17.12 | Herstellung von Papier, Karton und Pappe |
-| 8. | 24.10 | Erzeugung von Roheisen, Stahl und Ferrolegierungen |
-| 9. | 20.17 | Herstellung von synthetischem Kautschuk in Primärforme |
-| 10. | 24.51 | Alle Produktkategorien im Sektor Eisengießereien |
-| 11. | 20.60 | Herstellung von Chemiefasern |
-| 12. | 24.44 | Erzeugung und erste Bearbeitung von Kupfer |
-| 13. | 20.16 | Herstellung von Kunststoffen in Primärformen |
-| 14. | 13.10 | Spinnstoffaufbereitung und Spinnerei |
-| 15. | 24.45 | Erzeugung und erste Bearbeitung von sonstigen NE-Metallen |
-| 16. | 23.31 | Herstellung von keramischen Wand- und Bodenfliesen und -platten |
-| 17. | 13.95 | Herstellung von Vliesstoff und Erzeugnissen daraus (ohne Bekleidung |
-| 18. | 23.14 | Herstellung von Glasfasern und Waren daraus |
-| 19. | 20.15 | Herstellung von Düngemitteln und Stickstoffverbindungen |
-| 20. | 16.21 | Herstellung von Furnier-, Sperrholz-, Holzfaser- und Holzspanplatte |
-| 21. | 23.11 | Herstellung von Flachglas |
-| 22. | 23.13 | Herstellung von Hohlglas |
-| 23. | Folgende Teilsektoren innerhalb des Industriegassektors (20.11): |
-| 20.11.11.50 | Wasserstoff |
-| 20.11.12.90 | Anorganische Sauerstoffverbindungen der Nichtmetallen |
-| 24. | Folgende Teilsektoren innerhalb des Sektors der Herstellung von sonstigen organischen Grundstoffen und Chemikalien (20.14): |
-| 20.14.12.13 20.14.12.23 20.14.12.25 20.14.12.43 20.14.12.45 20.14.12.47 20.14.12.50 20.14.12.60 20.14.12.70 20.14.12.90 20.14.23.10 20.14.63.33 20.14.63.73 20.14.73.20 20.14.73.40 | Cyclohexan Benzol Toluol o-Xylol p-Xylol m-Xylol und Xylol-Isomerengemische Styrol Ethylbenzol Cumol Andere cyclische Kohlenwasserstoffe Ethylenglykol (Ethandiol) 2,2’-Oxydiethanol (Diethylenglykol, Digol) Oxiran (Ethylenoxid) Benzol, Toluol und Xylol Naphthalin und andere Mischungen aromatischer Kohlenwasserstoffe (ohne Benzol, Toluol und Xylol) |
-| 25. | Folgender Teilsektor innerhalb des Sektors der Herstellung von sonstigen Erzeugnissen aus nichtmetallischen Mineralien a. n. g. (23.99): |
-| 23.99.19.10 | Hüttenwolle, Steinwolle und ähnliche mineralische Wollen, auch miteinander gemischt, lose, in Platten oder in Rollen“ |
+| 1. | 0710 | Eisenerzbergbau |
+| 2. | 0729 | Sonstiger NE-Metallerzbergbau |
+| 3. | 0891 | Bergbau auf chemische und Düngemittelminerale |
+| 4. | 0893 | Gewinnung von Salz |
+| 5. | 0899 | Gewinnung von Steinen und Erden a. n. g. |
+| 6. | 1041 | Herstellung von Ölen und Fetten (ohne Margarine u. ä. Nahrungsfette) |
+| 7. | 1062 | Herstellung von Stärke und Stärkeerzeugnissen |
+| 8. | 1081 | Herstellung von Zucker |
+| 9. | 1106 | Herstellung von Malz |
+| 10. | 1310 | Spinnstoffaufbereitung und Spinnerei |
+| 11. | 1330 | Veredlung von Textilien und Bekleidung |
+| 12. | 1395 | Herstellung von Vliesstoff und Erzeugnissen daraus (ohne Bekleidung) |
+| 13. | 1411 | Herstellung von Lederbekleidung |
+| 14. | 1621 | Herstellung von Furnier-, Sperrholz-, Holzfaser- und Holzspanplatten |
+| 15. | 1711 | Herstellung von Holz- und Zellstoff |
+| 16. | 1712 | Herstellung von Papier, Karton und Pappe |
+| 17. | 2011 | Herstellung von Industriegasen |
+| 18. | 2012 | Herstellung von Farbstoffen und Pigmenten |
+| 19. | 2013 | Herstellung von sonstigen anorganischen Grundstoffen und Chemikalien |
+| 20. | 2014 | Herstellung von sonstigen organischen Grundstoffen und Chemikalien |
+| 21. | 2015 | Herstellung von Düngemitteln und Stickstoffverbindungen |
+| 22. | 2016 | Herstellung von Kunststoffen in Primärformen |
+| 23. | 2017 | Herstellung von synthetischem Kautschuk in Primärformen |
+| 24. | 2060 | Herstellung von Chemiefasern |
+| 25. | 2110 | Herstellung von pharmazeutischen Grundstoffen |
+| 26. | 2311 | Herstellung von Flachglas |
+| 27. | 2313 | Herstellung von Hohlglas |
+| 28. | 2314 | Herstellung von Glasfasern und Waren daraus |
+| 29. | 2319 | Herstellung, Veredlung und Bearbeitung von sonstigem Glas einschließlich technischen Glaswaren |
+| 30. | 2320 | Herstellung von feuerfesten keramischen Werkstoffen und Waren |
+| 31. | 2331 | Herstellung von keramischen Wand- und Bodenfliesen und -platten |
+| 32. | 2332 | Herstellung von Ziegeln und sonstiger Baukeramik |
+| 33. | 2341 | Herstellung von keramischen Haushaltswaren und Ziergegenständen |
+| 34. | 2342 | Herstellung von Sanitärkeramik |
+| 35. | 2351 | Herstellung von Zement |
+| 36. | 2352 | Herstellung von Kalk und gebranntem Gips |
+| 37. | 2399 | Herstellung von sonstigen Erzeugnissen aus nichtmetallischen Mineralien a. n. g. |
+| 38. | 2410 | Erzeugung von Roheisen, Stahl und Ferrolegierungen |
+| 39. | 2420 | Herstellung von Stahlrohren, Rohrform-, Rohrverschluss- und Rohrverbindungsstücken aus Stahl |
+| 40. | 2431 | Herstellung von Blankstahl |
+| 41. | 2442 | Erzeugung und erste Bearbeitung von Aluminium |
+| 42. | 2443 | Erzeugung und erste Bearbeitung von Blei, Zink und Zinn |
+| 43. | 2444 | Erzeugung und erste Bearbeitung von Kupfer |
+| 44. | 2445 | Erzeugung und erste Bearbeitung von sonstigen NE-Metallen |
+| 45. | 2451 | Eisengießereien |
+| Prodcom-Code | Beschreibung |
+| 46. | 81221 | Kaolin und anderer kaolinhaltiger Ton und Lehm, roh oder gebrannt |
+| 47. | 10311130 | Verarbeitete Kartoffeln, ohne Essig oder Essigsäure zubereitet oder haltbar gemacht, gefroren (auch ganz oder teilweise in Öl gegart und dann gefroren) |
+| 48. | 10311300 | Mehl, Grieß, Flocken, Granulat und Pellets aus getrockneten Kartoffeln |
+| 49. | 10391725 | Tomatenmark, konzentriert |
+| 50. | 105122 | Vollmilch- und Rahmpulver |
+| 51. | 105121 | Magermilch- und Rahmpulver |
+| 52. | 105153 | Casein |
+| 53. | 105154 | Lactose und Lactosesirup |
+| 54. | 10515530 | Molke, auch modifiziert, in Form von Pulver und Granulat oder in anderer fester Form; auch konzentriert oder gesüßt |
+| 55. | 10891334 | Backhefen |
+| 56. | 20302150 | Schmelzglasuren und andere verglasbare Massen, Engoben und ähnliche Zubereitungen für die Keramik-, Emaillier- oder Glasindustrie |
+| 57. | 20302170 | Flüssige Glanzmittel und ähnliche Zubereitungen; Glasfritte und anderes Glas in Form von Pulver, Granalien, Schuppen oder Flocken |
+| 58. | 25501134 | Eisenhaltige Freiformschmiedestücke für Maschinenwellen, Kurbelwellen, Nockenwellen und Kurbeln |
