@@ -13,7 +13,7 @@ language_status: "official"
 # Lebenshaltungs- und Wohnkosten-Ausgleichs-Gesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40250801","since":"2023-02-25","amended_by":"BGBl. I Nr. 14/2023"} -->
+<!-- {"label":"§ 1","id":"NOR40252024","since":"2023-04-21","amended_by":"BGBl. I Nr. 32/2023"} -->
 
 **Zweck**
 § 1. (1) Mit diesem Bundesgesetz soll ein finanzieller Beitrag des Bundes zur leichteren Bewältigung von teuerungsbedingten Mehraufwendungen des täglichen Lebens von akut unterstützungsbedürftigen Personen und Haushalten geleistet werden. Zu den Maßnahmen des Bundes zählen:
@@ -21,6 +21,7 @@ language_status: "official"
 - 2. Einmalzahlungen an Haushalte mit Bezug einer Sozialhilfe oder einer Mindestsicherung (§ 3).
 (2) Dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz werden Mittel für Unterstützungsmaßnahmen gemäß Abs. 1 Z 1 in Höhe von 60 Millionen Euro für die Jahre 2022 bis 2026 zur Verfügung gestellt. Davon entfallen auf das Jahr 2022 5 Millionen Euro, auf die Jahre 2023 bis 2025 jeweils 15 Millionen Euro und auf das Jahr 2026 10 Millionen Euro.
 (2a) Dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz werden für die Jahre 2023 und 2024 weitere 55 Millionen Euro für Unterstützungsmaßnahmen gemäß Abs. 1 Z 1 zusätzlich zur Verfügung gestellt. Davon entfallen auf das Jahr 2023 30 Millionen Euro, auf das Jahr 2024 25 Millionen Euro.
+(2b) Dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz werden für das Jahr 2024 weitere 25 Millionen Euro für Unterstützungsmaßnahmen gemäß Abs. 1 Z 1 zusätzlich zur Verfügung gestellt.
 (3) Für die Einmalzahlungen gemäß Abs. 1 Z 2 werden 38 Millionen Euro in der UG 21 bereitgestellt.
 
 ## § 2
@@ -83,8 +84,9 @@ language_status: "official"
 § 7. Mit der Vollziehung dieses Gesetzes ist der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz betraut.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40250802","since":"2023-02-25","amended_by":"BGBl. I Nr. 14/2023"} -->
+<!-- {"label":"§ 8","id":"NOR40252026","since":"2023-04-21","amended_by":"BGBl. I Nr. 32/2023"} -->
 
 **Inkrafttreten**
 § 8. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft und mit 31. Dezember 2026 außer Kraft.
 (2) § 1 Abs. 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit 6. Juni 2025 außer Kraft.
+(3) § 1 Abs. 2b in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft.
