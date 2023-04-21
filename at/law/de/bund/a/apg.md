@@ -49,7 +49,7 @@ versicherten Personen.
 (2) Als Zeiten einer Pflichtversicherung nach Abs. 1 Z 1 gelten auch Zeiten einer Pflichtversicherung nach § 225 Abs. 1 Z 4 bis 7 ASVG, für die ein Überweisungs- oder Anrechnungsbetrag geleistet wurde, sowie Zeiten einer Anhaltung nach § 506a ASVG.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40190576","since":"2017-01-01","amended_by":"BGBl. I Nr. 29/2017"} -->
+<!-- {"label":"§ 4","id":"NOR40252096","since":"2023-04-21","amended_by":"BGBl. I Nr. 36/2023"} -->
 
 **ABSCHNITT 2**
 **Leistungen**
@@ -61,7 +61,7 @@ versicherten Personen.
 (3) Abweichend von Abs. 1 kann bei Vorliegen von Schwerarbeitszeiten die Alterspension bereits nach Vollendung des 60. Lebensjahres beansprucht werden (Schwerarbeitspension), wenn die versicherte Person
 - 1. mindestens 540 Versicherungsmonate nach diesem oder einem anderen Bundesgesetz erworben hat, von denen mindestens 120 Schwerarbeitsmonate (Abs. 4) sind, die innerhalb der letzten 240 Kalendermonate vor dem Stichtag (§ 223 Abs. 2 ASVG) liegen, und
 - 2. am Stichtag (§ 223 Abs. 2 ASVG) weder einer Pflichtversicherung in der Pensionsversicherung auf Grund einer Erwerbstätigkeit unterliegt noch ein Erwerbseinkommen bezieht, welches das nach § 5 Abs. 2 ASVG jeweils in Betracht kommende Monatseinkommen übersteigt.
-(4) Der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz hat mit Verordnung festzulegen, unter welchen psychisch oder physisch besonders belastenden Arbeitsbedingungen Schwerarbeit in einem Kalendermonat im Sinne dieses Bundesgesetzes vorliegt. Er hat dabei auf einen gemeinsamen Vorschlag der gesetzlichen beruflichen Interessenvertretungen der nach dem ASVG, GSVG, FSVG und BSVG pensionsversicherten Erwerbstätigen Bedacht zu nehmen. Die Verordnung hat auch Bestimmungen über die Meldung der Schwerarbeitszeiten zu enthalten. Sie bedarf der Zustimmung der Bundesregierung.
+(4) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat mit Verordnung festzulegen, unter welchen psychisch oder physisch besonders belastenden Arbeitsbedingungen Schwerarbeit in einem Kalendermonat im Sinne dieses Bundesgesetzes vorliegt. Er hat dabei auf einen gemeinsamen Vorschlag der gesetzlichen beruflichen Interessenvertretungen der nach dem ASVG, GSVG, FSVG und BSVG pensionsversicherten Erwerbstätigen Bedacht zu nehmen. Die Verordnung hat auch Bestimmungen über die Meldung der Schwerarbeitszeiten zu enthalten. Sie bedarf der Zustimmung der Bundesregierung.
 (5) Für die Erfüllung der Mindestversicherungszeit nach Abs. 1 gelten als Versicherungsmonate, die auf Grund einer Erwerbstätigkeit erworben wurden, auch folgende Zeiten:
 - 1. Zeiten einer Selbstversicherung nach den §§ 18a und 18b ASVG;
 - 2. Zeiten einer Weiterversicherung nach § 17 ASVG für den in § 77 Abs. 6 ASVG genannten Personenkreis, Zeiten einer Weiterversicherung nach § 12 GSVG für den in § 33 Abs. 9 GSVG genannten Personenkreis und Zeiten einer Weiterversicherung nach § 9 BSVG für den in § 28 Abs. 6 BSVG genannten Personenkreis;
