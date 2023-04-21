@@ -720,12 +720,13 @@ Bundeswerkschulheim (unter Anführung der handwerklichen Fachrichtung).
 (4) Im Falle einer Unterbrechung des Lehrganges an einer lehrgangsmäßigen Berufsschule aus Anlass von Ferien oder aus sonstigen organisatorischen Gründen ist die volle Gesamtdauer des lehrplanmäßig vorgesehenen Unterrichtes anzustreben; keinesfalls darf die im Lehrplan vorgesehene Zahl der Unterrichtsstunden für die jeweilige Schulstufe um mehr als ein Zehntel unterschritten werden.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40197650","since":"2017-09-16","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 50","id":"NOR40252102","since":"2023-04-21","amended_by":"BGBl. I Nr. 37/2023"} -->
 
 **§ 50. (Grundsatzbestimmung) Lehrer.**
 (1) Der Unterricht in den Berufsschulklassen ist durch Fachlehrer zu erteilen.
 (2) Für jede Berufsschule sind ein Leiter, nach Maßgabe der dienstrechtlichen Vorschriften auch ein Stellvertreter des Leiters, sowie die erforderlichen weiteren Lehrer zu bestellen.
 (3) Die Bestimmung des § 13 Abs. 3 findet Anwendung.
+(4) An Berufsschulen, an welchen der Unterricht für Pflegeassistenzberufe erfolgt, hat der Unterricht in fachtheoretischen und fachpraktischen Unterrichtsgegenständen durch Fachlehrer, die zur Unterrichtserteilung nach den Regelungen der Pflegeassistenzberufe-Ausbildungsverordnung – PA-PFA-AV, BGBl. II Nr. 301/2016, befähigt sind, zu erfolgen.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR40197673","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -1287,7 +1288,7 @@ Private Bildungsanstalten können vom Höchstmaß der Schulveranstaltungen, die 
 § 130d. Sofern in Bestimmungen gemäß dem Bundesgesetz BGBl. I Nr. 101/2018 auf die Mittelschule abgestellt wird, tritt bis zum Ablauf des 31. August 2020 die Neue Mittelschule an die Stelle der Mittelschule.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40247641","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
+<!-- {"label":"§ 131","id":"NOR40252103","since":"2023-04-21","amended_by":"BGBl. I Nr. 37/2023"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 131. (1) Dieses Bundesgesetz tritt nach Maßgabe der folgenden Bestimmungen in Kraft:
@@ -1482,6 +1483,9 @@ Teil C des II. Hauptstückes (§§ 94 bis 109) tritt mit Ablauf des 31. August 2
 - 1. § 7 Abs. 9, § 10 Abs. 2 Z 3, § 21b Abs. 1 Z 1 in der Fassung der Z 3, § 21c Abs. 2, § 37 Abs. 1 und 5, § 39 Abs. 1, § 40 Abs. 6, § 54 Abs. 1 lit d, § 63 samt Überschrift, § 63a samt Überschrift, § 65, § 67 lit. f und g, § 82 Abs. 2, § 83 samt Überschrift, § 84 samt Überschrift und § 85 samt Überschrift treten mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
 - 2. § 21b Abs. 1 in der Fassung der Z 4 tritt mit 1. September 2023 in Kraft;
 - 3. (Grundsatzbestimmung) § 21f tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft. Die Ausführungsgesetze sind binnen sechs Monaten zu erlassen und mit 1. September 2023 in Kraft zu setzen.
+(50) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2023 treten wie folgt in Kraft:
+- 1. § 10 Abs. 1 und Abs. 2 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2023 tritt mit 1. September 2023 in Kraft.
+- 2. (Grundsatzbestimmung) § 50 Abs. 4 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind binnen sechs Monaten zu erlassen und in Kraft zu setzen.
 
 ## § 131a
 <!-- {"label":"§ 131a","id":"NOR40212199","since":"2020-09-01","amended_by":"BGBl. I Nr. 101/2018"} -->
