@@ -3719,12 +3719,11 @@ C. Die durch lit. A dieses Artikels geänderten Strafbestimmungen sind in Strafs
 (2) Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes neue Bestimmungen wirksam werden, so sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR40239805","since":"2021-12-11"} -->
+<!-- {"label":"Art. 3","id":"NOR40252087","since":"2023-04-21"} -->
 
 **Artikel 3**
-**Umsetzung von Richtlinien der Europäischen Union**
-**(Anm.: aus BGBl. I Nr. 201/2021 zu den §§ 74, 126c, 147, 148a, 241c, 241f und 241h, BGBl. Nr. 60/1974)**
-Dieses Bundesgesetz dient der Umsetzung der Richtlinie (EU) 2019/713 zur Bekämpfung von Betrug und Fälschung im Zusammenhang mit unbaren Zahlungsmitteln und zur Ersetzung des Rahmenbeschlusses 2001/413/JI des Rates, ABl. Nr. L 123 vom 10.05.2019 S. 18.
+**Umsetzung von Richtlinien der Europäischen Union (Anm.: aus BGBl. I Nr. 40/2023 zu § 278c, BGBl. Nr. 60/1974)**
+Dieses Bundesgesetz dient der Umsetzung der Richtlinie (EU) 2017/541 zur Terrorismusbekämpfung, ABl. Nr. L 88 vom 31.3.2017, S. 6.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR40208387","since":"2018-10-26"} -->
