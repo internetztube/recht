@@ -764,11 +764,11 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 24,49 €)
 (4) Die Bestimmungen über Eintreibung und Sicherung, Haftung, Verjährung und Rückforderung von Beiträgen gelten entsprechend für Beitragszuschläge und Verwaltungskostenersätze.
 
 ## § 33a
-<!-- {"label":"§ 33a","id":"NOR40211467","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 33a","id":"NOR40252092","since":"2023-04-21","amended_by":"BGBl. I Nr. 36/2023"} -->
 
 **Fälligkeit und Einzahlung der Beiträge zur Pensionsversicherung bei Ausübung mehrerer versicherungspflichtiger Erwerbstätigkeiten**
-§ 33a. (1) Übt eine in der Pensionsversicherung nach diesem Bundesgesetz pflichtversicherte Person auch eine Erwerbstätigkeit aus, die die Pflichtversicherung in der Pensionsversicherung nach dem ASVG und/oder GSVG begründet, so ist die Beitragsgrundlage in der Pensionsversicherung nach diesem Bundesgesetz für die Monate der gleichzeitigen Pflichtversicherung in der Pensionsversicherung nach dem ASVG und/oder GSVG und nach diesem Bundesgesetz so festzusetzen, dass die Summe aus
-- 1. den Beitragsgrundlagen in der Pensionsversicherung nach dem ASVG (einschließlich der Sonderzahlungen) und/oder den Beitragsgrundlagen in der Pensionsversicherung nach dem GSVG und
+§ 33a. (1) Übt eine in der Pensionsversicherung nach diesem Bundesgesetz pflichtversicherte Person auch eine Erwerbstätigkeit aus, die die Pflichtversicherung in der Pensionsversicherung nach dem ASVG und/oder GSVG/FSVG begründet, so ist die Beitragsgrundlage in der Pensionsversicherung nach diesem Bundesgesetz für die Monate der gleichzeitigen Pflichtversicherung in der Pensionsversicherung nach dem ASVG und/oder GSVG/FSVG und nach diesem Bundesgesetz so festzusetzen, dass die Summe aus
+- 1. den Beitragsgrundlagen in der Pensionsversicherung nach dem ASVG (einschließlich der Sonderzahlungen) und/oder den Beitragsgrundlagen in der Pensionsversicherung nach dem GSVG/FSVG und
 - 2. den Beitragsgrundlagen in der Pensionsversicherung nach diesem Bundesgesetz
 die Summe der monatlichen Höchstbeitragsgrundlagen nach § 23 Abs. 9 lit. a für die im Kalenderjahr liegenden Beitragsmonate der Pflichtversicherung voraussichtlich nicht überschreitet; sich deckende Beitragsmonate sind dabei nur einmal zu zählen.
 (2) Ergibt sich in den Fällen des Abs. 1 nach Feststellung der endgültigen Beitragsgrundlage, daß noch Beiträge zur Pensionsversicherung nach diesem Bundesgesetz zu entrichten sind, so sind diese Beiträge mit dem Ablauf des auf die Vorschreibung folgenden Monates fällig.
@@ -1977,13 +1977,13 @@ Die Tagesbeitragsgrundlage gemäß § 242 Abs. 2 ASVG ist mit der Zahl der inner
 (10) Wenn innerhalb eines Beitragsjahres die Höchstbeitragsgrundlage mit einem anderen Wirksamkeitsbeginn als dem 1. Jänner bzw. dem Beginn des Beitragszeitraumes Jänner geändert wurde, gilt die jeweils höhere Höchstbeitragsgrundlage für das ganze Jahr.
 
 ## § 118b
-<!-- {"label":"§ 118b","id":"NOR40211477","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 118b","id":"NOR40252093","since":"2023-04-21","amended_by":"BGBl. I Nr. 36/2023"} -->
 
 **Erstattung von Beiträgen in der Pensionsversicherung**
 § 118b. (1) Überschreitet in einem Kalenderjahr
 - 1. bei einer oder mehreren die Pflichtversicherung nach diesem Bundesgesetz begründenden Erwerbstätigkeiten oder
 - 2. bei einer oder mehreren die Pflichtversicherung nach dem ASVG begründenden Beschäftigungen und einer oder mehreren die Pflichtversicherung nach diesem Bundesgesetz begründenden Erwerbstätigkeiten oder
-- 3. bei einer oder mehreren die Pflichtversicherung nach dem GSVG und nach diesem Bundesgesetz begründenden Erwerbstätigkeiten
+- 3. bei einer oder mehreren die Pflichtversicherung nach dem GSVG/FSVG und nach diesem Bundesgesetz begründenden Erwerbstätigkeiten
 die Summe aller Beitragsgrundlagen der Pflichtversicherung – einschließlich der Sonderzahlungen – die Summe der monatlichen Höchstbeitragsgrundlagen nach § 48 GSVG für die im Kalenderjahr liegenden Beitragsmonate der Pflichtversicherung auf Grund einer Erwerbstätigkeit, wobei sich deckende Beitragsmonate nur ein Mal zu zählen sind, so hat die versicherte Person Anspruch auf Beitragserstattung nach Abs. 2. Dies gilt nicht, wenn ausschließlich Beiträge nach dem ASVG und/oder GSVG entrichtet wurden; in diesen Fällen erfolgt die Beitragserstattung nach § 70 ASVG oder nach § 127b GSVG.
 (2) Der versicherten Person sind zu erstatten:–
 - 1. 45% der auf den Überschreitungsbetrag entfallenden Beiträge nach dem ASVG,
@@ -5914,6 +5914,14 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 **Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 11/2023**
 § 401. (1) § 295 Abs. 9 und 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2023 tritt mit 1. Juli 2023 in Kraft.
 (2) § 295 Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2023 ist auch auf Pensionen aus eigener Pensionsversicherung mit einem Stichtag vor dem 1. Juli 2023 anzuwenden, wenn bei dieser Leistung eine Verminderung nach § 130 Abs. 4 dieses Bundesgesetzes bzw. nach den §§ 5 Abs. 2 und 25 Abs. 5 APG festgestellt wurde. Gleiches gilt für Hinterbliebenenpensionen, die sich aus dieser Leistung ableiten. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
+
+## § 402
+<!-- {"label":"§ 402","id":"NOR40252095","since":"2023-04-21","amended_by":"BGBl. I Nr. 36/2023"} -->
+
+**Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 36/2023**
+§ 402. (1) § 396 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2023 tritt rückwirkend mit 1. Jänner 2023 in Kraft.
+(2) Nachzahlungen, die auf Grund des § 396 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2023 gebühren, haben zum 30. Juni 2023 von jenem Entscheidungsträger zu erfolgen, der die Direktzahlung zum 1. März 2023 ausgezahlt hat.
+(3) § 46 Abs. 1a ist bei den Pensionsanpassungen für die Kalenderjahre 2024 und 2025 nicht anzuwenden.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
