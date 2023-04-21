@@ -543,17 +543,17 @@ Die Maßnahmen sind auch auf jene Personen anzuwenden, die der Verpflichtung zur
 (5) Die zuständige Behörde des Herkunftsmitgliedstaates eines Zahlungsinstitutes gemäß Art. 4 Nr. 4 der Richtlinie (EU) 2015/2366 kann nach vorheriger Unterrichtung der FMA selbst in Wahrnehmung ihrer Pflichten bei der Zweigstelle vor Ort Ermittlungen in dieser Zweigstelle vornehmen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40201171","since":"2018-06-01"} -->
+<!-- {"label":"§ 28","id":"NOR40252034","since":"2023-04-21","amended_by":"BGBl. I Nr. 33/2023"} -->
 
 **Österreichische Zahlungsinstitute in Mitgliedstaaten**
 § 28. (1) Jedes Zahlungsinstitut gemäß § 4 Z 4, das im Hoheitsgebiet eines anderen Mitgliedstaates in Ausübung der Niederlassungsfreiheit oder des Rechts auf freien Dienstleistungsverkehr Zahlungsdienste erbringen möchte, hat dies zuvor der FMA schriftlich anzuzeigen und dabei die folgenden Angaben zu übermitteln:
 - 1. die Firma, die Firmenbuchnummer und die Anschrift des Zahlungsinstituts;
-- 2. den Mitgliedstaat, in dessen Hoheitsgebiet die Errichtung einer Zweigstelle geplant ist;
+- 2. den Mitgliedstaat, in dessen Hoheitsgebiet es seine Tätigkeit auszuüben beabsichtigt;
 - 3. die Arten von Zahlungsdiensten, die das Zahlungsinstitut dort erbringen möchte;
 - 4. die Angaben gemäß § 22, wenn das Zahlungsinstitut beabsichtigt, einen Agenten in Anspruch zu nehmen;
 - 5. die Angaben zum Geschäftsplan (§ 9 Abs. 1 Z 2) und zum internen Kontrollsystem (§ 9 Abs. 1 Z 5) über das Zahlungsdienstgeschäft im Aufnahmemitgliedstaat;
 - 6. eine Darstellung des organisatorischen Aufbaus der Zweigstelle;
-- 7. die Namen der Geschäftsleiter der Zweigstelle und den Nachweis, dass sie zuverlässig (§ 10 Abs. 1 Z 9 und 10) und fachlich geeignet (§ 10 Abs. 1 Z 11) sind.
+- 7. die Namen der Geschäftsleiter der Zweigniederlassung.
 (2) Beabsichtigt das Zahlungsinstitut, betriebliche Aufgaben von Zahlungsdiensten an andere Stellen im Aufnahmemitgliedstaat auszulagern, so hat es die FMA darüber zu informieren.
 (3) Die FMA hat innerhalb von einem Monat nach Erhalt der in Abs. 1 genannten Angaben diese an die gemäß Art. 22 Abs. 1 der Richtlinie (EU) 2015/2366 benannte zuständige Behörde des Aufnahmemitgliedstaates weiterzuleiten.
 (4) Stimmt die FMA der Bewertung gemäß Art. 28 Abs. 2 Richtlinie (EU) 2015/2366 durch die gemäß Art. 22 Abs. 1 der Richtlinie (EU) 2015/2366 benannte zuständige Behörde des Aufnahmemitgliedstaates nicht zu, hat sie dieser die Gründe für ihre Entscheidung mitzuteilen.
@@ -1243,7 +1243,7 @@ Diese Verpflichtung gilt auch für Zahlungen innerhalb eines Zahlungsdienstleist
 (5) Der kontoführende Zahlungsdienstleister hat einem Zahlungsauslösedienstleister und einem Kontoinformationsdienstleister zu gestatten, sich auf die Authentifizierungsverfahren zu stützen, die er dem Zahlungsdienstnutzer gemäß den Abs. 1 und 3 bereitstellt – in Fällen, in denen ein Zahlungsauslösedienstleister beteiligt ist auch jene Authentifizierungsverfahren gemäß Abs. 2.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR40243448","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
+<!-- {"label":"§ 88","id":"NOR40252035","since":"2023-04-21","amended_by":"BGBl. I Nr. 33/2023"} -->
 
 **5. Hauptstück**
 **Aufsicht, Strafbestimmungen und sonstige Maßnahmen**
@@ -1253,7 +1253,7 @@ Diese Verpflichtung gilt auch für Zahlungen innerhalb eines Zahlungsdienstleist
 § 88. (1) Die FMA hat die Einhaltung der §§ 5 und 6 sowie des 2. Hauptstücks dieses Bundesgesetzes zu überwachen und dabei auf das volkswirtschaftliche Interesse an einem funktionsfähigen Finanzmarkt und die Finanzmarktstabilität Bedacht zu nehmen. Gleiches gilt in Bezug auf die Einhaltung des § 36 BWG durch Zahlungsinstitute aus Mitgliedstaaten gemäß § 4 Z 4 lit. b dieses Bundesgesetzes in Österreich im Rahmen der Niederlassungs- und Dienstleistungsfreiheit und in Bezug auf die Einhaltung des § 36 BWG durch Zahlungsinstitute mit Sitz in Österreich gemäß § 4 Z 4 lit. a dieses Bundesgesetzes.
 (2) Weiters ist die FMA zuständig für die Verhängung von Verwaltungsstrafen bei Verstößen gegen
 - 1. das 2., 3. und 4. Hauptstück dieses Bundesgesetzes, welche gemäß den §§ 99 bis 102 zu ahnden sind
-- 2. die Verordnung (EG) Nr. 924/2009 und
+- 2. die Verordnung (EU) 2021/1230 und
 - 3. die Verordnung (EU) Nr. 260/2012,
 die durch Zahlungsdienstleister gemäß § 1 Abs. 3 Z 1 bis 6 sowie durch Zweigstellen gemäß § 27 begangen werden.
 (3) Die FMA und die Oesterreichische Nationalbank haben zur wirksamen Erfüllung ihrer jeweiligen Aufgaben nach Maßgabe dieses Bundesgesetzes eng zusammenzuarbeiten. § 79 BWG ist mit der Maßgabe anzuwenden, dass die dort für den Bereich der Bankenaufsicht geregelten Aufgaben der Oesterreichischen Nationalbank für die Zwecke dieses Bundesgesetzes für den Bereich der Zahlungsinstitutsaufsicht gelten:
@@ -1384,13 +1384,13 @@ Stellt der Abschlussprüfer sonstige Mängel, nicht besorgniserregende Veränder
 (5) Erstattet der Abschlussprüfer in gutem Glauben einen Bericht gemäß Abs. 1 bis 4, so gilt dies nicht als Verletzung einer vertraglich oder durch Rechts- oder Verwaltungsvorschriften geregelten Bekanntmachungsbeschränkung und zieht für ihn keine Haftung nach sich.
 
 ## § 96
-<!-- {"label":"§ 96","id":"NOR40201239","since":"2018-06-01"} -->
+<!-- {"label":"§ 96","id":"NOR40252036","since":"2023-04-21","amended_by":"BGBl. I Nr. 33/2023"} -->
 
 **2. Abschnitt**
 **Alternative Streitbeilegungsverfahren**
 **Beschwerden**
 § 96. (1) Die Zahlungsdienstnutzer und andere interessierte Parteien einschließlich Verbraucherschutzeinrichtungen können bei der FMA Beschwerde wegen mutmaßlicher Verstöße gegen die Bestimmungen dieses Bundesgesetzes einlegen.
-(2) Die FMA hat Zahlungsdienstnutzer, die einen Verstoß eines Zahlungsdienstinstitutes gegen § 18 (Sicherung der Kundengelder) oder eines Zahlungsdienstleisters gegen eine Bestimmung des 3. und 4. Hauptstücks, gegen eine Bestimmung der Verordnung (EG) Nr. 924/2009 oder der Verordnung (EU) Nr. 260/2012 zur Anzeige bringen, auf die Möglichkeit einer Beschwerde bei der Schlichtungsstelle gemäß § 98 zu verweisen.
+(2) Die FMA hat Zahlungsdienstnutzer, die einen Verstoß eines Zahlungsdienstinstitutes gegen § 18 (Sicherung der Kundengelder) oder eines Zahlungsdienstleisters gegen eine Bestimmung des 3. und 4. Hauptstücks, gegen eine Bestimmung der Verordnung (EU) 2021/1230 oder der Verordnung (EU) Nr. 260/2012 zur Anzeige bringen, auf die Möglichkeit einer Beschwerde bei der Schlichtungsstelle gemäß § 98 zu verweisen.
 
 ## § 97
 <!-- {"label":"§ 97","id":"NOR40201240","since":"2018-06-01"} -->
@@ -1402,7 +1402,7 @@ Stellt der Abschlussprüfer sonstige Mängel, nicht besorgniserregende Veränder
 (4) Der Zahlungsdienstleister hat den Zahlungsdienstnutzer über die Schlichtungsstelle gemäß § 98, die für die Beilegung von Streitigkeiten gemäß § 98 Abs. 2 zuständig ist, zu informieren. Die Informationen müssen klar, umfassend und leicht zugänglich auf der Internetseite des Zahlungsdienstleisters, sofern vorhanden, in der Zweigstelle sowie in den Allgemeinen Bedingungen des Vertrags zwischen dem Zahlungsdienstleister und Zahlungsdienstnutzer genannt werden. Dabei ist auch anzugeben, wo weitere Informationen über die betreffende Stelle zur alternativen Streitbeilegung und über die Bedingungen für deren Anrufung erhältlich sind.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40201241","since":"2018-06-01"} -->
+<!-- {"label":"§ 98","id":"NOR40252037","since":"2023-04-21","amended_by":"BGBl. I Nr. 33/2023"} -->
 
 **Alternative Streitbeilegung – Schlichtungsstelle**
 § 98. (1) Die Schlichtungsstelle ist in Österreich die Gemeinsame Schlichtungsstelle der Österreichischen Kreditwirtschaft. Gemäß dem Alternative-Streitbeilegung-Gesetz – AStG, BGBl. I Nr. 105/2015, hat sie angemessene, unabhängige, unparteiische, transparente und wirksame alternative Streitbeilegungsverfahren zu gewährleisten.
@@ -1410,8 +1410,9 @@ Stellt der Abschlussprüfer sonstige Mängel, nicht besorgniserregende Veränder
 - 1. gemäß Art. 102 der Richtlinie (EU) 2015/2366;
 - 2. gemäß Art. 100 der Richtlinie 2009/65/EG;
 - 3. gemäß Art. 13 der Richtlinie 2009/110/EG;
-- 4. gemäß Art. 11 der Verordnung (EG) Nr. 924/2009 sowie
+- 4. gemäß Art. 10 der Verordnung (EU) 2021/1230 sowie
 - 5. gemäß Art. 12 der Verordnung (EU) Nr. 260/2012.
+(3) Sie ist weiters zuständig für Verfahren zur Beilegung von Streitigkeiten zwischen Zahlungsempfängern und ihren Zahlungsdienstleistern gemäß Art. 15 der Verordnung (EU) 2015/751 über Interbankenentgelte für kartengebundene Zahlungsvorgänge, ABl. Nr. L 123 vom 19.05.2015 S. 1.
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR40239810","since":"2021-12-11","amended_by":"BGBl. I Nr. 201/2021"} -->
@@ -1459,19 +1460,19 @@ begeht eine Verwaltungsübertretung und ist von der FMA in den Fällen nach Z 1 
 (9) Bei Verletzung einer Verpflichtung gemäß § 13 Abs. 4, § 14 Abs. 1 Z 1 hinsichtlich Satzungsänderungen, Z 4, Z 7 und Z 10 sowie § 14 Abs. 2 hinsichtlich § 20 Abs. 3 BWG hat die FMA von der Einleitung und Durchführung eines Verwaltungsstrafverfahrens abzusehen, wenn die nicht ordnungsgemäß erstattete Anzeige nachgeholt wurde, bevor die FMA oder die Oesterreichische Nationalbank Kenntnis von dieser Übertretung erlangt hat.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR40223073","since":"2020-05-06","amended_by":"BGBl. I Nr. 39/2020"} -->
+<!-- {"label":"§ 101","id":"NOR40252038","since":"2023-04-21","amended_by":"BGBl. I Nr. 33/2023"} -->
 
 **Strafbestimmungen für Zahlungsdienstleister im Zusammenhang mit grenzüberschreitenden Zahlungen**
-§ 101. (1) Wer als Zahlungsdienstleister entgegen Art. 3 oder Art. 4 Abs. 1 der Verordnung (EG) Nr. 924/2009
+§ 101. (1) Wer als Zahlungsdienstleister entgegen Art. 3 oder Art. 6 Abs. 1 der Verordnung (EU) 2021/1230
 - 1. für grenzüberschreitende Zahlungen innerhalb des Europäischen Wirtschaftsraumes in Euro Zahlungsdienstnutzern höhere Entgelte verrechnet als für entsprechende Inlandszahlungen in gleicher Höhe in Euro oder
 - 2. einem Zahlungsdienstnutzer für die Bereitstellung von Informationen über seinen IBAN und des BIC ein Entgelt verrechnet,
 begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 60 000 Euro zu bestrafen.
-(1a) Wer gegen die Bestimmungen der Verordnung (EG) Nr. 924/2009 verstößt, indem er
-- 1. als Zahlungsdienstleister oder Partei, die Währungsumrechnungen an einem Geldautomaten oder an der Verkaufsstelle erbringt, die Informationspflichten und Anforderungen im Zusammenhang mit kartengebundenen Zahlungsvorgängen gemäß Art. 3a nicht einhält,
-- 2. als Zahlungsdienstleister die Informationspflichten betreffend Entgelte für Zahlungsvorgänge und Währungsumrechnungen im Zusammenhang mit Überweisungen gemäß Art. 3b nicht einhält,
+(1a) Wer gegen die Bestimmungen der Verordnung (EU) 2021/1230 verstößt, indem er
+- 1. als Zahlungsdienstleister oder Partei, die Währungsumrechnungen an einem Geldautomaten oder an der Verkaufsstelle erbringt, die Informationspflichten und Anforderungen im Zusammenhang mit kartengebundenen Zahlungsvorgängen gemäß Art. 4 nicht einhält,
+- 2. als Zahlungsdienstleister die Informationspflichten betreffend Entgelte für Zahlungsvorgänge und Währungsumrechnungen im Zusammenhang mit Überweisungen gemäß Art. 5 nicht einhält,
 begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 10 000 Euro zu bestrafen.
-(2) Wer es als Lieferant von Waren oder als Dienstleister, der Zahlungen innerhalb des Europäischen Wirtschaftsraumes akzeptiert, bei der Rechnungsstellung für Waren oder Dienstleistungen im Europäischen Wirtschaftsraum entgegen Art. 4 Abs. 4 der Verordnung (EG) Nr. 924/2009 unterlässt, seinen Kunden seine IBAN und den BIC seines Zahlungsdienstleisters mitzuteilen, begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 10 000 Euro zu bestrafen.
-(3) Wer es entgegen Art. 4 Abs. 1 oder Abs. 3 der Verordnung (EG) Nr. 924/2009 unterlässt,
+(2) Wer es als Lieferant von Waren oder als Dienstleister, der Zahlungen innerhalb des Europäischen Wirtschaftsraumes akzeptiert, bei der Rechnungsstellung für Waren oder Dienstleistungen im Europäischen Wirtschaftsraum entgegen Art. 6 Abs. 3 der Verordnung (EU) 2021/1230 unterlässt, seinen Kunden seine IBAN und den BIC seines Zahlungsdienstleisters mitzuteilen, begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 10 000 Euro zu bestrafen.
+(3) Wer es entgegen Art. 6 Abs. 1 oder 3 der Verordnung (EU) 2021/1230 unterlässt,
 - 1. auf den Kontoauszügen seines Zahlungsdienstnutzers oder auf einer Anlage dazu den IBAN und den BIC bekannt zu geben,
 - 2. einem Zahlungsdienstnutzer auf Anfrage dessen IBAN sowie den BIC mitzuteilen,
 - 3. einen Zahlungsdienstnutzer rechtzeitig vor rechtswirksamer Vereinbarung über zusätzliche Entgelte und über deren Höhe zu informieren, die verrechnet werden, weil der Zahlungsdienstnutzer dem Zahlungsdienstleister den Auftrag zur Ausführung einer grenzüberschreitenden Zahlung
@@ -1479,12 +1480,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 10
   - b) ohne Angaben des BIC, sofern gemäß der Verordnung (EU) Nr. 260/2012 vorgesehen, für das Zahlungskonto in dem anderen Mitgliedstaat erteilt oder
 - 4. die nach Z 3 erhobenen Entgelte angemessen und an den anfallenden Kosten ausgerichtet zu gestalten,
 begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 10 000 Euro zu bestrafen.
-(4) Wer entgegen Art. 6 oder 7 der Verordnung (EG) Nr. 924/2009
-- 1. für eine grenzüberschreitende Lastschrift innerhalb des Europäischen Wirtschaftsraumes in Euro, die vor dem 1. Februar 2017 ausgeführt wurde, bei Fehlen einer bilateralen Vereinbarung zwischen dem Zahlungsdienstleister des Zahlungsempfängers und dem Zahlungsdienstleister des Zahlers dem Zahlungsdienstleister des Zahlungsempfängers ein höheres multilaterales Interbankenentgelt als 0,088 verrechnet oder
-- 2. für eine Inlandslastschrift, die vor dem 1. Februar 2017 ausgeführt wird und für die keine bilaterale Vereinbarung zwischen dem Zahlungsdienstleister des Zahlungsempfängers und dem Zahlungsdienstleister des Zahlers besteht,
-  - a) ein höheres als das zwischen dem Zahlungsdienstleister des Zahlungsempfängers und dem Zahlungsdienstleister des Zahlers für vor dem 1. November 2009 ausgeführte Inlandslastschriften angewandte multilaterale Interbankenentgelt oder sonst vereinbarte Entgelt verrechnet oder eine Kürzung desselben nicht weitergibt oder
-  - b) trotz der Abschaffung eines multilateralen Interbankenentgeltes oder sonst vereinbarten Entgeltes eines solches verrechnet,
-begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 60 000 Euro zu bestrafen.
+(Anm.: Abs. 4 aufgehoben durch Art. 4 Z 13, BGBl. I Nr. 33/2023)
 
 ## § 102
 <!-- {"label":"§ 102","id":"NOR40201245","since":"2018-06-01"} -->
@@ -1634,7 +1630,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 10
 § 116. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40223074","since":"2020-05-06","amended_by":"BGBl. I Nr. 39/2020"} -->
+<!-- {"label":"§ 117","id":"NOR40252039","since":"2023-04-21","amended_by":"BGBl. I Nr. 33/2023"} -->
 
 **Verweise**
 § 117. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden, außer es ist ausdrücklich anderes angeordnet.
@@ -1651,7 +1647,7 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 10
 - 9. Richtlinie (EU) 2015/2366 über Zahlungsdienste im Binnenmarkt, zur Änderung der Richtlinien 2002/65/EG, 2009/110/EG und 2013/36/EU und der Verordnung (EU) Nr. 1093/2010 sowie zur Aufhebung der Richtlinie 2007/64/EG, ABl. Nr. L 337 vom 23.12.2015 S. 35, in der Fassung der Berichtigung, ABl. Nr. L 169 vom 28.06.2016 S. 18;
 (4) Soweit in diesem Bundesgesetz auf Verordnungen der Europäischen Union Bezug genommen wird, sind diese, sofern nichts Anderes angeordnet ist, in der nachfolgend genannten Fassung maßgeblich:
 - 1. Verordnung (EU) Nr. 45/2001 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten durch die Organe und Einrichtungen der Gemeinschaft und zum freien Datenverkehr, ABl. Nr. L 8 vom 12.01.2001 S. 1;
-- 2. Verordnung (EG) Nr. 924/2009 über grenzüberschreitende Zahlungen in der Gemeinschaft, ABl. Nr. L 266 vom 09.10.2009, zuletzt geändert durch die Verordnung (EU) 2019/518, ABl. Nr. L 91 vom 29.03.2019 S. 36;
+- 2. Verordnung (EU) 2021/1230 über grenzüberschreitende Zahlungen in der Union, ABl. Nr. L 274 vom 30.07.2021 S. 20;
 - 3. Verordnung (EU) Nr. 1092/2010 über die Finanzaufsicht der Europäischen Union auf Makroebene und zur Errichtung eines Europäischen Ausschusses für Systemrisiken, ABl. Nr. L 331 vom 15.12.2010 S 1;
 - 4. Verordnung (EU) Nr. 1093/2010 zur Errichtung einer Europäischen Aufsichtsbehörde (Europäische Bankenaufsichtsbehörde), zur Änderung des Beschlusses Nr. 716/2009/EG und zur Aufhebung des Beschlusses 2009/78/EG der Kommission, ABl. Nr. L 331 vom 15.12.2010 S. 12;
 - 5. Verordnung (EU) Nr. 260/2012 zur Festlegung der technischen Vorschriften und der Geschäftsanforderungen für Überweisungen und Lastschriften in Euro und zur Änderung der Verordnung (EG) Nr. 924/2009, ABl. Nr. L 94 vom 30.03.2012 S. 22;
@@ -1664,12 +1660,13 @@ begeht eine Verwaltungsübertretung und ist von der FMA mit Geldstrafe bis zu 10
 (5) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
 
 ## § 117a
-<!-- {"label":"§ 117a","id":"NOR40243450","since":"2022-04-09","amended_by":"BGBl. I Nr. 36/2022"} -->
+<!-- {"label":"§ 117a","id":"NOR40252040","since":"2023-04-21","amended_by":"BGBl. I Nr. 33/2023"} -->
 
 **Umsetzungshinweis**
 § 117a. (1) Mit dem Bundesgesetz BGBl. I Nr. 17/2018 wird die Richtlinie (EU) 2015/2366 über Zahlungsdienste im Binnenmarkt, zur Änderung der Richtlinien 2002/65/EG, 2009/110/EG und 2013/36/EU und der Verordnung (EU) Nr. 1093/2010 sowie zur Aufhebung der Richtlinie 2007/64/EG, ABl. Nr. L 337 vom 23.12.2015 S. 35, umgesetzt.
 (2) Das Bundesgesetz BGBl. I Nr. 39/2020 dient dem Wirksamwerden der Verordnung (EU) 2019/518 zur Änderung der Verordnung (EG) Nr. 924/2009 in Bezug auf Entgelte für grenzüberschreitende Zahlungen in der Union und Entgelte für Währungsumrechnungen, ABl. Nr. L 91 vom 29.03.2019 S. 36.
 (3) Das Bundesgesetz BGBl. I Nr. 201/2021 dient der Umsetzung der Richtlinie (EU) 2019/713 zur Bekämpfung von Betrug und Fälschung im Zusammenhang mit unbaren Zahlungsmitteln und zur Ersetzung des Rahmenbeschlusses 2001/413/JI des Rates, ABl. Nr. L 123 vom 10.05.2019 S. 18.
+(4) Das Bundesgesetz BGBl. I Nr. 33/2023 dient dem Wirksamwerden der Verordnung (EU) Nr. 2021/1230 über grenzüberschreitende Zahlungen in der Union, ABl. Nr. L 274 vom 30.07.2021 S. 20.
 
 ## § 118
 <!-- {"label":"§ 118","id":"NOR40201261","since":"2018-06-01"} -->
