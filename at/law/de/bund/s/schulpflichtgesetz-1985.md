@@ -123,17 +123,34 @@ zu erfolgen. Die Aufnahme schulpflichtiger, jedoch auch gemäß Abs. 2b Z 2 nich
 (6) Im übrigen kann die Erlaubnis zum Fernbleiben aus begründetem Anlaß für einzelne Stunden bis zu einem Tag der Klassenlehrer (Klassenvorstand) und für mehrere Tage bis zu einer Woche der Schulleiter erteilen. Die Entscheidung des Klassenlehrers (Klassenvorstandes) bzw. des Schulleiters ist durch Widerspruch nicht anfechtbar. Für die Erlaubnis zu längerem Fernbleiben ist die zuständige Schulbehörde, für die allgemeinbildenden Praxisschulen gemäß § 33a Abs. 1 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, in der jeweils geltenden Fassung, jedoch die Bildungsdirektion zuständig.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40240139","since":"2022-05-01","amended_by":"BGBl. I Nr. 232/2021"} -->
+<!-- {"label":"§ 11","id":"NOR40252108","since":"2023-04-21","amended_by":"BGBl. I Nr. 37/2023"} -->
 
 **C. Erfüllung der allgemeinen Schulpflicht durch Teilnahme an einem gleichwertigen Unterricht**
 **Besuch von Privatschulen ohne Öffentlichkeitsrecht und häuslicher Unterricht**
 § 11. (1) Die allgemeine Schulpflicht kann – unbeschadet des § 12 – auch durch die Teilnahme am Unterricht an einer Privatschule ohne Öffentlichkeitsrecht erfüllt werden, sofern der Unterricht jenem an einer im § 5 genannten Schule mindestens gleichwertig ist.
 (2) Die allgemeine Schulpflicht kann ferner durch die Teilnahme an häuslichem Unterricht erfüllt werden, sofern der Unterricht jenem an einer im § 5 genannten Schule – ausgenommen die Polytechnische Schule – mindestens gleichwertig ist.
 (2a) Die Abs. 1 und 2 gelten nicht für Schülerinnen und Schüler, die eine Deutschförderklasse gemäß § 8h Abs. 2 oder einen Deutschförderkurs gemäß § 8h Abs. 3 des Schulorganisationsgesetzes zu besuchen haben. Diese Schülerinnen und Schüler haben ihre allgemeine Schulpflicht jedenfalls für die Dauer des Bedarfes einer dieser besonderen Sprachförderungen in öffentlichen Schulen oder in mit dem Öffentlichkeitsrecht ausgestatteten Schulen mit gesetzlich geregelter Schulartbezeichnung zu erfüllen.
-(3) Die Eltern oder sonstigen Erziehungsberechtigten haben die Teilnahme ihres Kindes an einem im Abs. 1 oder 2 genannten Unterricht der Bildungsdirektion jeweils bis zum Ende des vorhergehenden Unterrichtsjahres anzuzeigen. Bei der Anzeige der Teilnahme am häuslichen Unterricht gemäß Abs. 2 sind Vor- und Familienname, Geburtsdatum und Anschrift jener Person bekannt zu geben, welche das Kind voraussichtlich führend unterrichten wird. Die Bildungsdirektion kann die Teilnahme an einem solchen Unterricht untersagen, wenn mit überwiegender Wahrscheinlichkeit anzunehmen ist, daß die im Abs. 1 oder 2 geforderte Gleichwertigkeit des Unterrichtes nicht gegeben ist oder wenn gemäß Abs. 2a eine öffentliche Schule oder eine mit dem Öffentlichkeitsrecht ausgestattete Schule mit gesetzlich geregelter Schulartbezeichnung zu besuchen ist.(
-(4) Der zureichende Erfolg eines im Abs. 1 oder 2 genannten Unterrichtes ist jährlich zwischen dem 1. Juni und dem Ende des Unterrichtsjahres durch eine Prüfung an einer in § 5 genannten entsprechenden Schule nachzuweisen, soweit auch die Schülerinnen und Schüler dieser Schulen am Ende des Schuljahres beurteilt werden. Ergänzend dazu hat bei Teilnahme am häuslichen Unterricht gemäß Abs. 2, ein Reflexionsgespräch über den Leistungsstand bis spätestens zwei Wochen nach Ende der Semesterferien an jener Schule, die bei Untersagung des häuslichen Unterrichts zu besuchen wäre, stattzufinden. Wenn das Kind vor dieser Frist aus dem Sprengel dieser Schule verzogen ist, so hat das Reflexionsgespräch mit der Prüfungskommission gemäß Abs. 5 zu erfolgen.
+(3) Die Eltern oder sonstigen Erziehungsberechtigten haben die Teilnahme ihres Kindes an einem im Abs. 1 oder 2 genannten Unterricht der Bildungsdirektion anzuzeigen. Die Anzeige hat
+- 1. jeweils bis eine Woche nach dem Ende des vorhergehenden Unterrichtsjahres zu erfolgen und
+- 2. jedenfalls die folgenden Angaben und Urkunden zu enthalten:
+  - a) Vor- und Familiennamen, Geburtsdatum und Anschrift jener Person, welche das Kind führend unterrichten wird,
+  - b) den Ort, an dem der Unterricht erfolgen soll,
+  - c) das Jahreszeugnis über das vorangehende Schuljahr oder ein Zeugnis über die Externistenprüfung über die vorangehende Schulstufe,
+  - d) den Lehrplan, nach welchem, und die Schulstufe, auf der der Unterricht erfolgen soll, sowie
+  - e) eine Zusammenfassung des pädagogischen Konzepts für den Unterricht.
+(4) Der zureichende Erfolg eines im Abs. 1 oder 2 genannten Unterrichtes ist jährlich zwischen dem 1. Juni und dem Ende des Unterrichtsjahres durch eine Prüfung an einer in § 5 genannten entsprechenden Schule nachzuweisen, wenn die Schülerinnen und Schüler dieser Schulen am Ende des Schuljahres beurteilt werden. Bei Teilnahme am häuslichen Unterricht gemäß Abs. 2 hat ein Reflexionsgespräch über den Leistungsstand bis spätestens zwei Wochen nach Ende der Semesterferien stattzufinden, wobei ein Rechtfertigungsgrund gemäß § 9 Abs. 3 diese Frist hemmt. Das Reflexionsgespräch ist
+- 1. mit Kindern oder Jugendlichen, die am häuslichen Unterricht auf der Vorschulstufe oder der 1. bis 8. Schulstufe teilnehmen, an jener Schule, die bei Untersagung des häuslichen Unterrichts zu besuchen wäre, oder, wenn gemäß Abs. 3 Z 2 lit. d der Lehrplan einer allgemeinbildenden höheren Schule angegeben wurde, an einer Schule dieser Schulart, und
+- 2. mit Kindern oder Jugendlichen, die am häuslichen Unterricht auf der 9. Schulstufe teilnehmen an einer Schule, an welcher der gemäß Abs. 3 Z 2 lit. d angegebene Lehrplan geführt wird,
+durchzuführen.
+Wenn das Kind gemäß Z 1 vor Ablauf dieser Frist aus dem Sprengel dieser Schule verzogen ist und bei Reflexionsgesprächen gemäß Z 2, hat das Reflexionsgespräch mit zumindest einem Mitglied der Prüfungskommission gemäß Abs. 5 zu erfolgen.
 (5) Die Prüfung des zureichenden Erfolges gemäß Abs. 4 erster Satz muss an einer Schule im örtlichen Zuständigkeitsbereich jener Schulbehörde abgelegt werden, die für die Einhaltung der Schulpflicht zuständig ist. Die Schulbehörden haben mit Verordnung gemäß § 42 Abs. 4 des Schulunterrichtsgesetzes zumindest zwei Prüfungskommissionen einzurichten.
-(6) Findet das Reflexionsgespräch gemäß Abs. 4 zweiter Satz nicht statt, wird der Nachweis des zureichenden Erfolges nicht erbracht oder treten Umstände hervor, wodurch mit überwiegender Wahrscheinlichkeit anzunehmen ist, dass die Teilnahme am häuslichen Unterricht gemäß Abs. 2 dem Besuch einer öffentlichen Schule nicht mindestens gleichwertig ist, so hat die zuständige Behörde anzuordnen, dass das Kind seine Schulpflicht im Sinne des § 5 zu erfüllen hat. Treten Umstände hervor, die eine Gefährdung des Kindeswohls befürchten lassen, so sind, wenn nicht gemäß § 78 der Strafprozessordnung 1975, BGBl. Nr. 631/1975 vorzugehen ist, die Behörden der allgemeinen staatlichen Verwaltung oder die Kinder- und Jugendhilfe zu informieren.
+(6) Die Bildungsdirektion hat die Teilnahme an einem solchen Unterricht zu untersagen und anzuordnen, dass das Kind seine Schulpflicht im Sinne des § 5 zu erfüllen hat, wenn
+- 1. mit überwiegender Wahrscheinlichkeit anzunehmen ist, dass die im Abs. 1 oder 2 geforderte Gleichwertigkeit des Unterrichtes nicht gegeben ist, oder
+- 2. gemäß Abs. 2a eine öffentliche Schule oder eine mit dem Öffentlichkeitsrecht ausgestattete Schule mit gesetzlich geregelter Schulartbezeichnung zu besuchen ist, oder
+- 3. das Reflexionsgespräch gemäß Abs. 4 nicht durchgeführt wurde, oder
+- 4. eine Prüfung aufgrund der Bestimmung gemäß § 42 Abs. 6 letzter Satz des Schulunterrichtsgesetzes vor dem Ende des Unterrichtsjahres, für welche der häusliche Unterricht angezeigt wurde, nicht möglich ist, oder
+- 5. Umstände hervortreten, aufgrund welcher mit überwiegender Wahrscheinlichkeit anzunehmen ist, dass die Teilnahme am häuslichen Unterricht gemäß Abs. 2 dem Besuch einer öffentlichen Schule nicht mindestens gleichwertig ist, oder
+- 6. der Nachweis des zureichenden Erfolges vor dem Ende des Unterrichtsjahres nicht erbracht wurde. Treten Umstände hervor, die eine Gefährdung des Kindeswohls befürchten lassen, so sind, wenn nicht gemäß § 78 der Strafprozessordnung 1975, BGBl. Nr. 631/1975 vorzugehen ist, die Behörden der allgemeinen staatlichen Verwaltung oder die Kinder- und Jugendhilfe zu informieren.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40136176","since":"2012-02-15","amended_by":"BGBl. I Nr. 9/2012"} -->
@@ -270,11 +287,11 @@ besteht nach Maßgabe der Festlegungen des § 8b Abs. 8 und des § 8c Abs. 8 in 
 § 26. Ansuchen, Bestätigungen und Bescheide auf Grund dieses Bundesgesetzes oder der auf Grund dieses Bundesgesetzes erlassenen Verordnungen sind von allen Stempelgebühren und Verwaltungsabgaben des Bundes befreit.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40203804","since":"2018-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
+<!-- {"label":"§ 27","id":"NOR40252109","since":"2023-04-21","amended_by":"BGBl. I Nr. 37/2023"} -->
 
 **Verfahren**
 § 27. (1) Soweit zur Durchführung von Verfahren andere Organe (zB Schulleiter) als die Schulbehörden berufen sind, finden die allgemeinen Verfahrensbestimmungen des AVG keine Anwendung. Auf diese Verfahren ist § 70 Abs. 2 bis 4 des Schulunterrichtsgesetzes anzuwenden. Gegen Entscheidungen in diesen Angelegenheiten ist Widerspruch an die zuständige Schulbehörde zulässig. § 71 Abs. 1, 2a und 3 des Schulunterrichtsgesetzes finden sinngemäß Anwendung.
-(2) In den Fällen des § 11 Abs. 3 beträgt die Frist für die Erhebung der Beschwerde beim Verwaltungsgericht fünf Tage. Das Bundesverwaltungsgericht hat ab Vorlage solcher Beschwerden binnen vier Wochen zu entscheiden.
+(2) In den Fällen des § 11 Abs. 6 beträgt die Frist für die Erhebung der Beschwerde beim Verwaltungsgericht fünf Tage. Das Bundesverwaltungsgericht hat ab Vorlage solcher Beschwerden binnen vier Wochen zu entscheiden.
 
 ## § 27a
 <!-- {"label":"§ 27a","id":"NOR40197119","since":"2018-09-01","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -324,7 +341,7 @@ Diese Verordnung muss unter Angabe der Geltungsdauer und einer neuen Regelung je
 (3) Nicht berührt durch dieses Bundesgesetz werden Vorschriften über die Berufs(Fortbildungs)schulpflicht von Personen, die in der Land- oder Forstwirtschaft tätig sind oder in einem land- oder forstwirtschaftlichen Lehr- oder Ausbildungsverhältnis stehen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40244988","since":"2022-07-01","amended_by":"BGBl. I Nr. 96/2022"} -->
+<!-- {"label":"§ 30","id":"NOR40252110","since":"2023-04-21","amended_by":"BGBl. I Nr. 37/2023"} -->
 
 § 30. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 3 mit 1. Jänner 1963 in Kraft.
 (2) § 3 tritt mit 1. September 1966 in Kraft.
@@ -405,6 +422,7 @@ Diese Verordnung muss unter Angabe der Geltungsdauer und einer neuen Regelung je
 - 2. § 28b samt Überschrift tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (29) § 11 Abs. 3, 4, 5 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 232/2021 tritt mit 1. Mai 2022 in Kraft.
 (30) § 28b samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2022 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(31) § 11 Abs. 3, 4 und 6 sowie § 27 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2023 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40203806","since":"2019-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
