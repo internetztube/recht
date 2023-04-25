@@ -13,7 +13,7 @@ language_status: "official"
 # Einzelhandel-Ausbildungsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40193254","since":"2017-06-01","amended_by":"BGBl. II Nr. 130/2017"} -->
+<!-- {"label":"§ 1","id":"NOR40252417","since":"2023-04-25","amended_by":"BGBl. II Nr. 115/2023"} -->
 
 **Lehrberuf Einzelhandel**
 § 1. (1) Der Lehrberuf Einzelhandel ist mit einer Lehrzeit von drei Jahren und folgenden Schwerpunkten eingerichtet:
@@ -35,7 +35,7 @@ language_status: "official"
 - 16. Digitaler Verkauf.
 (2) Aufbauend auf die Inhalte des Schwerpunktes Allgemeiner Einzelhandel ist unbeschadet Abs. 2a maximal die Ausbildung in einem der Schwerpunkte gemäß Abs. 1 Z 2 bis Z 15 möglich.
 (2a) Nur der Schwerpunkt gemäß Abs. 1 Z 16 kann ergänzend zu den Schwerpunkten gemäß Abs. 1 Z 1 bis Z 15 gewählt werden.
-(2b) Der Schwerpunkt „Digitaler Verkauf“ ist als Ausbildungsversuch eingerichtet. In die Ausbildung in diesem Schwerpunkt kann bis zum Ablauf des 30. Juni 2022 eingetreten werden.
+(Anm.: Abs. 2b aufgehoben durch BGBl. II Nr. 115/2023)
 (3) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Einzelhandelskaufmann oder Einzelhandelskauffrau) zu bezeichnen.
 (4) Die Schwerpunktausbildung ist jedenfalls im Lehrvertrag durch einen entsprechenden Hinweis neben der Bezeichnung des Lehrberufs zu vermerken.
 
@@ -858,16 +858,10 @@ Die Verhältniszahl gemäß Abs. 2 darf jedoch nicht überschritten werden.
 (8) Ein/eine Ausbilder/in, der/die mit Ausbildungsaufgaben in mehr als einem Lehrberuf betraut ist, darf – unter Beachtung der für die einzelnen Lehrberufe jeweils festgelegten Verhältniszahlen gemäß § 8 Abs. 3 lit. b BAG – insgesamt höchstens so viele Lehrlinge ausbilden, wie es der höchsten Verhältniszahl gemäß § 8 Abs. 3 lit. b BAG der in Betracht kommenden Lehrberufe entspricht.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40193260","since":"2017-06-01","amended_by":"BGBl. II Nr. 130/2017"} -->
-
-**Evaluierung**
-§ 12. Die Zweckmäßigkeit der Ausbildung im Schwerpunkt Digitaler Verkauf ist unter Heranziehung eines Berufsforschungsinstitutes zu evaluieren. Der Bundes-Berufsausbildungsbeirat hat bis zum 30. Juni 2021 ein Gutachten (Befund, Motivenbericht und Schlussfolgerungen) über die Überführung des Schwerpunktes Digitaler Verkauf in die Regelausbildung an den Bundesminister für Wissenschaft, Forschung und Wirtschaft zu erstatten. Sofern bei der Erarbeitung eines Gutachtens keine Stimmeneinhelligkeit zustande kommt, ist gemäß § 31 Abs. 7 des Berufsausbildungsgesetzes vorzugehen.
-
-## § 13
-<!-- {"label":"§ 13","id":"NOR40193259","since":"2017-05-17","amended_by":"BGBl. II Nr. 130/2017"} -->
+<!-- {"label":"§ 12","id":"NOR40252419","since":"2023-04-25","amended_by":"BGBl. II Nr. 115/2023"} -->
 
 **Inkrafttreten und Schlussbestimmungen**
-§ 13. (1) Diese Verordnung tritt mit 1. Juni 2015 in Kraft.
+§ 12. (1) Diese Verordnung tritt mit 1. Juni 2015 in Kraft.
 (2) Die Verordnung über die Berufsausbildung im Lehrberuf Einzelhandel, BGBl. II Nr. 429/2001, in der Fassung der Verordnung BGBl. II Nr. 140/2011, tritt unbeschadet des Abs. 4 mit Ablauf des 31. Mai 2015 außer Kraft.
 (3) Lehrlinge, die am 31. Mai 2015 im Lehrberuf Einzelhandel ausgebildet werden, können gemäß der in Abs. 2 angeführten Verordnung bis zum Ende der vereinbarten Lehrzeit weiter ausgebildet werden und können bis ein Jahr nach Ablauf der vereinbarten Lehrzeit zur Lehrabschlussprüfung auf Grund der in der Verordnung gemäß Abs. 2 enthaltenen Prüfungsvorschriften antreten.
 (4) Die Lehrzeit, die im Lehrberuf Einzelhandel gemäß der in Abs. 2 angeführten Verordnung zurückgelegt wurde, ist auf die Lehrzeit im Lehrberuf Einzelhandel gemäß dieser Verordnung voll anzurechnen.
