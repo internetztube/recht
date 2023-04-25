@@ -13,12 +13,11 @@ language_status: "official"
 # Bautechnische Assistenz-Ausbildungsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40204479","since":"2018-06-01"} -->
+<!-- {"label":"§ 1","id":"NOR40252420","since":"2023-04-25","amended_by":"BGBl. II Nr. 114/2023"} -->
 
 **Lehrberuf Bautechnische Assistenz**
-§ 1. (1) Der Lehrberuf Bautechnische Assistenz ist mit einer Lehrzeit von drei Jahren als Ausbildungsversuch eingerichtet.
-(2) In die Ausbildung im Lehrberuf Bautechnische Assistenz kann bis zum Ablauf des 31. Mai 2023 eingetreten werden.
-(3) Im Lehrvertrag, Lehrzeugnis, Lehrbrief und im Lehrabschlussprüfungszeugnis ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Bautechnischer Assistent oder Bautechnische Assistentin) zu bezeichnen.
+§ 1. (1) Der Lehrberuf Bautechnische Assistenz ist mit einer Lehrzeit von drei Jahren eingerichtet.
+(2) Im Lehrvertrag, Lehrzeugnis, Lehrbrief und im Lehrabschlussprüfungszeugnis ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Bautechnischer Assistent oder Bautechnische Assistentin) zu bezeichnen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40204480","since":"2018-06-01"} -->
@@ -176,15 +175,9 @@ Die einzelnen Schritte bei der Ausführung der Aufgabe sind händisch oder rechn
 (2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungsgegenstände zu prüfen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40204489","since":"2018-06-01"} -->
-
-**Evaluierung**
-§ 11. Die Zweckmäßigkeit der Ausbildung im Lehrberuf Bautechnische Assistenz ist mit wissenschaftlicher Begleitung zu evaluieren. Der Bundes-Berufsausbildungsbeirat hat bis zum 31. Dezember 2022 ein Gutachten (Befund, Motivenbericht und Schlussfolgerungen) über die Überführung des Lehrberufes Bautechnische Assistenz in die Regelausbildung an die Bundesministerin für Digitalisierung und Wirtschaftsstandort zu erstatten. Sofern bei der Erarbeitung eines Gutachtens keine Stimmeneinhelligkeit zustande kommt, ist gemäß § 31 Abs. 7 BAG vorzugehen.
-
-## § 12
-<!-- {"label":"§ 12","id":"NOR40204490","since":"2018-07-06"} -->
+<!-- {"label":"§ 11","id":"NOR40252422","since":"2023-04-25","amended_by":"BGBl. II Nr. 114/2023"} -->
 
 **Schlussbestimmungen und Inkrafttreten**
-§ 12. (1) Die Bestimmungen der §§ 1 bis 3 und 11 betreffend die Ausbildungsordnung für den Lehrberuf Bautechnische Assistenz treten mit 1. Juni 2018 in Kraft.
+§ 11. (1) Die Bestimmungen der §§ 1 bis 3 und 11 betreffend die Ausbildungsordnung für den Lehrberuf Bautechnische Assistenz treten mit 1. Juni 2018 in Kraft.
 (2) Die Bestimmungen de6r7 §§ 4 bis 10 betreffend die Lehrabschlussprüfung für den Lehrberuf Bautechnische Assistenz treten mit 1. Januar 2019 in Kraft.
 (3) Die Ausbildungsordnung für den Lehrberuf Bautechnische Assistenz ist für Lehrverhältnisse ab dem 1. Juni 2018 mit der Maßgabe anzuwenden, dass in solche Lehrverhältnisse nur aufsteigend nach Lehrjahren eingetreten werden kann. Lehrlinge, deren erstes Lehrjahr vor dem 31. Mai 2019, deren zweites Lehrjahr vor dem 31. Mai 2020 oder deren drittes Lehrjahr vor dem 31. Mai 2021 endet, können nicht in diesen Lehrberuf eintreten, auch wenn dies auf der Anrechnung von Lehr- oder Ausbildungszeiten beruht.
