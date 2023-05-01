@@ -41,11 +41,16 @@ language_status: "official"
 (9) Die Anlagen 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 112/2023 treten mit 1. Mai 2023 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40246792","since":"2023-01-01","amended_by":"BGBl. II Nr. 311/2022"} -->
+<!-- {"label":"Anl. 1","id":"NOR40252381","since":"2023-05-01","amended_by":"BGBl. II Nr. 112/2023"} -->
 
 **Anlage 1 (Lehrberufsliste zu § 1)**
 | Lehrberuf | Lehrzeit in Jahren | Verwandter Lehrberuf | Anrechnung der Lehrzeit auf den verwandten Lehrberuf |
 | Lehrjahr | Ausmaß |
+| Abwassertechnik | 3 | Chemieverfahrenstechnik | 1. | voll |
+| Gerberei | 1. | voll |
+| Labortechnik | 1. | voll |
+| Prozesstechnik | 1. | voll |
+| Schädlingsbekämpfer/Schädlingsbekämpferin | 1. | voll |
 | Applikationsentwicklung – Coding | 4 | Informationstechnologie – Schwerpunkt Systemtechnik – Schwerpunkt Betriebstechnik | 1. 1. | voll voll |
 | Archiv-, Bibliotheks- und Informationsassistent/ Archiv-, Bibliotheks- und Informationsassistentin | 3 | Assistent in der Sicherheitsverwaltung/Assistentin in der Sicherheitsverwaltung | 1. | voll |
 | Bahnreise- und Mobilitätsservice | 1. | voll |
@@ -193,7 +198,7 @@ language_status: "official"
 | Versicherungskaufmann/ Versicherungskauffrau | 1. 2. | voll voll |
 | Verwaltungsassistent/Verwaltungsassistentin | 1. 2. | voll voll |
 | Waffen- und Munitionshändler/Waffen- und Munitionshändlerin | 1. | voll |
-| Bautechnische Assistenz (Ausbildungsversuch) | 3 | Bautechnischer Zeichner/ Bautechnische Zeichnerin | 1. 2. | voll voll |
+| Bautechnische Assistenz | 3 | Bautechnischer Zeichner/ Bautechnische Zeichnerin | 1. 2. | voll voll |
 | Betonbau | 1. | voll |
 | Betonbauspezialist/Betonbauspezialistin | 1. | voll |
 | Bürokaufmann/Bürokauffrau | 1. | voll |
@@ -345,7 +350,7 @@ language_status: "official"
 | Bodenleger/ Bodenlegerin | 3 | Hochbau | 1. | voll |
 | Tapezierer und Dekorateur/ Tapeziererin und Dekorateurin | 1. | voll |
 | Bootbauer/Bootbauerin | 3 | Kunststoffverfahrenstechnik | 1. | voll |
-| Kunststofftechnik | 1. | voll |
+| Kunststofftechnologie | 1. | voll |
 | Skibautechnik | 1. | voll |
 | Tischlerei | 1. | voll |
 | Tischlereitechnik – Schwerpunkte Planung und Produktion | 1. | voll |
@@ -518,7 +523,7 @@ language_status: "official"
 | Waffen- und Munitionshändler/Waffen- und Munitionshändlerin | 1. | voll |
 | Zahnärztliche Fachassistenz | 1. | voll |
 | Chemieverfahrenstechnik | 3,5 | Entsorgungs- und Recyclingfachkraft | 1. | voll |
-| Entsorgungs- und Recyclingfachmann – Abwasser/ Entsorgungs- und Recyclingfachfrau – Abwasser | 1. | voll |
+| Abwassertechnik | 1. | voll |
 | Gerberei | 1. | voll |
 | Labortechnik | 1. 2. | voll voll |
 | Papiertechnik | 1. | voll |
@@ -739,24 +744,11 @@ language_status: "official"
 | Sonnenschutztechnik | 1. | voll |
 | Veranstaltungstechnik | 1. | voll |
 | Entsorgungs- und Recyclingfachkraft | 3 | Chemieverfahrenstechnik, | 1. | voll |
-| Entsorgungs- und Recyclingfachmann – Abwasser | 1. 2. | voll voll |
 | Konstrukteur/Konstrukteurin –Schwerpunkt Maschinenbautechnik | 1. | voll |
 | Konstrukteur/Konstrukteurin –Schwerpunkt Metallbautechnik | 1. | voll |
 | Konstrukteur/Konstrukteurin –Stahlbaubautechnik | 1. | voll |
 | Konstrukteur/Konstrukteurin –Schwerpunkt Werkzeugbautechnik | 1. | voll |
 | Labortechnik | 1. | voll |
-| Entsorgungs- und Recyclingfachmann – Abwasser/ Entsorgungs- und Recyclingfachfrau – Abwasser | 3 | Chemieverfahrenstechnik | 1. | voll |
-| Entsorgungs- und Recyclingfachkraft | 1. 2. | voll voll |
-| Gerberei | 1. | voll |
-| Installations- und Gebäudetechnik | 1. | voll |
-| Konstrukteur/Konstrukteurin – Schwerpunkt Installations- und Gebäudetechnik | 1. | voll |
-| Konstrukteur/Konstrukteurin – Schwerpunkt Maschinenbautechnik | 1. | voll |
-| Konstrukteur/Konstrukteurin – Schwerpunkt Metallbautechnik | 1. | voll |
-| Konstrukteur/Konstrukteurin – Schwerpunkt Stahlbautechnik | 1. | voll |
-| Konstrukteur/Konstrukteurin – Schwerpunkt Werkzeugbautechnik | 1. | voll |
-| Labortechnik | 1. | voll |
-| Mechatronik | 1. | voll |
-| Schädlingsbekämpfer | 1. | voll |
 | Eventkaufmann/ Eventkauffrau (Ausbildungsversuch) | 3 | Archiv-, Bibliotheks- und Informationsassistent/Archiv-, Bibliotheks- und Informationsassistentin | 1. 2. | voll voll |
 | Assistent in der Sicherheitsverwaltung/ Assistentin in der Sicherheitsverwaltung | 1. 2. | voll voll |
 | Bahnreise- und Mobilitätsservice | 1. | voll |
@@ -957,7 +949,7 @@ language_status: "official"
 | Technischer Zeichner/Technische Zeichnerin | 1. | voll |
 | Vermessungstechniker/ Vermessungstechnikerin | 1. | voll |
 | Gerberei | 3 | Chemieverfahrenstechnik | 1. | voll |
-| Entsorgungs- und Recyclingfachmann – Abwasser/ Entsorgungs- und Recycling-fachfrau – Abwasser | 1. | voll |
+| Abwassertechnik | 1. | voll |
 | Präparator/Präparatorin | 1. | voll |
 | Gießereitechnik – Eisen- und Stahlguss – Nichteisenmetallguss | 4 | Metalltechnik | 1. | voll |
 | Konstrukteur/Konstrukteurin – Maschinenbautechnik – Metallbautechnik – Stahlbautechnik – Werkzeugbautechnik | 1. 1. 1. 1. | voll voll voll voll |
@@ -1304,7 +1296,6 @@ language_status: "official"
 | Metallbearbeitung | 1. | voll |
 | Metalltechnik | 1. | voll |
 | Spengler/Spenglerin | 1. | voll |
-| Entsorgungs- und Recyclingfachmann – Abwasser/Entsorgungs- und Recyclingfachfrau – Abwassers | 1. | voll |
 | Kälteanlagentechniker/ Kälteanlagentechnikerin | 3,5 | Elektronik | 1. | voll |
 | Elektrotechnik | 1. | voll |
 | Installations- und Gebäudetechnik | 1. | voll |
@@ -1390,7 +1381,6 @@ language_status: "official"
 | Mechatronik | 1. | voll |
 | Technischer Zeichner/ Technische Zeichnerin | 1. 2. 3. 4. | voll voll voll voll |
 | Konstrukteur – Schwerpunkt Installations- und Gebäudetechnik/ Konstrukteurin – Schwerpunkt Installations- und Gebäudetechnik | 4 | Bautechnischer Zeichner/ Bautechnische Zeichnerin | 1. | voll |
-| Entsorgungs- und Recyclingfachmann – Abwasser/ Entsorgungs- und Recyclingfachfrau – Abwassers | 1. | voll |
 | Installations- und Gebäudetechnik | 1. 2. | voll voll |
 | Kälteanlagentechnik, | 1. | voll |
 | Metalltechnik | 1. | voll |
@@ -1402,7 +1392,6 @@ language_status: "official"
 | Elektronik | 1. | voll |
 | Elektrotechnik | 1. | voll |
 | Entsorgungs- und Recyclingfachkraft | 1. | voll |
-| Entsorgungs- und Recyclingfachmann – Abwasser/Entsorgungs- und Recyclingfachfrau – Abwasser | 1. | voll |
 | Gießereitechnik | 1. | voll |
 | Hufschmied/Hufschmiedin | 1. | voll |
 | Installations- und Gebäudetechnik | 1. | voll |
@@ -1428,7 +1417,6 @@ language_status: "official"
 | Konstrukteur – Schwerpunkt Metallbautechnik/ Konstrukteurin – Schwerpunkt Metallbautechnik | 4 | Bautechnischer Zeichner/Bautechnische Zeichnerin | 1. | voll |
 | Elektrotechnik | 1. | voll |
 | Entsorgungs- und Recyclingfachkraft | 1. | voll |
-| Entsorgungs- und Recyclingfachmann – Abwasser/Entsorgungs- und Recyclingfachfrau – Abwasser | 1. | voll |
 | Gießereitechnik | 1. | voll |
 | Hufschmied/Hufschmiedin | 1. | voll |
 | Installations- und Gebäudetechnik | 1. | voll |
@@ -1452,7 +1440,6 @@ language_status: "official"
 | Werkstofftechnik | 1. | voll |
 | Konstrukteur – Schwerpunkt Stahlbautechnik/ Konstrukteurin – Schwerpunkt Stahlbautechnik | 4 | Bautechnischer Zeichner/ Bautechnische Zeichnerin | 1. | voll |
 | Entsorgungs- und Recyclingfachkraft | 1. | voll |
-| Entsorgungs- und Recyclingfachmann – Abwasser/ Entsorgungs- und Recyclingfachfrau – Abwasser | 1. | voll |
 | Gießereitechnik | 1. | voll |
 | Hufschmied/ Hufschmiedin | 1. | voll |
 | Installations- und Gebäudetechnik | 1. | voll |
@@ -1476,7 +1463,6 @@ language_status: "official"
 | Chirurgieinstrumentenerzeuger /Chirurgieinstrumentenerzeugerin | 1. | voll |
 | Elektronik | 1. | voll |
 | Entsorgungs- und Recyclingfachkraft | 1. | voll |
-| Entsorgungs- und Recyclingfachmann – Abwasser/ Entsorgungs- und Recyclingfachfrau – Abwasser | 1. | voll |
 | Gießereitechnik | 1. | voll |
 | Kälteanlagentechniker/ Kälteanlagentechnikerin | 1. | voll |
 | Kraftfahrzeugtechnik | 1. | voll |
@@ -1507,17 +1493,18 @@ language_status: "official"
 | Metalltechnik | 1. | voll |
 | Kupferschmied | 3 | Spengler/Spenglerin | 1. 2. | voll voll |
 | Kunststoffverfahrenstechnik | 3 | Bootbauer/Bootbauerin | 1. | voll |
-| Kunststofftechnik | 1. 2. 3. | voll voll voll |
+| Kunststofftechnologie | 1. 2. 3. | voll voll voll |
 | Tischlereitechnik – Schwerpunkt Modell- und Formenbau | 1. | voll |
 | Prozesstechnik | 1. | voll |
 | Skibautechnik | 1. | voll |
-| Kunststofftechnik | 4 | Bootbauer/Bootbauerin | 1. | voll |
+| Kunststofftechnologie | 4 | Bootbauer/Bootbauerin | 1. | voll |
 | Kunststoffverfahrenstechnik | 1. 2. 3. | voll voll voll |
 | Tischlereitechnik – Schwerpunkt Modell- und Formenbau | 1. | voll |
 | Prozesstechnik | 1. | voll |
 | Skibautechnik | 1. | voll |
 | Labortechnik | 3,5 bzw. 4 | Chemieverfahrenstechnik | 1. 2. | voll voll |
-| Entsorgungs- und Recyclingfachkraft – Abwasser | 1. 1. | voll voll |
+| Entsorgungs- und Recyclingfachkraft | 1. | voll |
+| Abwassertechnik | 1. | voll |
 | Lebensmitteltechnik | 1. | voll |
 | Papiertechnik | 1. | voll |
 | Pharmatechnologie | 1. | voll |
@@ -1573,7 +1560,6 @@ language_status: "official"
 | Kosmetiker/Kosmetikerin | 1. | voll |
 | Mechatronik | 3,5 bzw. 4 | Elektronik | 1. | voll |
 | Elektrotechnik | 1. 2. | voll voll |
-| Entsorgungs- und Recyclingfachmann/ Entsorgungs- und Recyclingfachfrau – Abwasser | 1. | voll |
 | Fahrradmechatronik | 1. | voll |
 | Informationstechnologie – Schwerpunkt Systemtechnik – Schwerpunkt Betriebstechnik | 1. 1. | voll voll |
 | Kälteanlagentechnik | 1. 2. | voll voll |
@@ -1586,7 +1572,7 @@ language_status: "official"
 | Seilbahntechnik | 1. | voll |
 | Sonnenschutztechnik | 1. | voll |
 | Textiltechnologie | 1. | voll |
-| Medienfachmann/ Medienfachfrau (Ausbildungsversuch) – SP Webdevelopment und audiovisuelle Medien (Audio, Video und Animation) – SP Grafik, Print, Publishing und Audiovisuelle Medien (Audio, Video und Animation) – SP Online-Marketing – SP Agenturdienst-leistungen | 3 | Berufsfotografie | 1. | voll |
+| Medienfachmann/ Medienfachfrau – SP Webdevelopment und audiovisuelle Medien (Audio, Video und Animation) – SP Grafik, Print, Publishing und Audiovisuelle Medien (Audio, Video und Animation) – SP Online-Marketing – SP Agenturdienst-leistungen | 3 | Berufsfotografie | 1. | voll |
 | Druckvorstufentechnik | 1. | voll |
 | E-Commerce-Kaufmann/E-Commerce-Kauffrau | 1. | voll |
 | Reprografie | 1. | voll |
@@ -1853,7 +1839,8 @@ language_status: "official"
 | Polsterer/Polsterin | 3 | Tapezierer und Dekorateur/Tapeziererin und Dekorateurin | 1. 2. | voll voll |
 | Präparator | 3 | Gerberei | 1. | voll |
 | Schädlingsbekämpfer | 1. | voll |
-| Prozesstechnik | 3,5 | Brau- und Getränketechnik | 1. | voll |
+| Prozesstechnik | Abwassertechnik | 1. | voll |
+| 3,5 | Brau- und Getränketechnik | 1 | voll |
 | Chemieverfahrenstechnik | 1. 2. | voll voll |
 | Elektronik | 1. | voll |
 | Elektrotechnik | 1. | voll |
@@ -1862,7 +1849,7 @@ language_status: "official"
 | Holztechnik | 1. | voll |
 | Konstrukteur/ Konstrukteurin – Schwerpunkt Maschinenbautechnik – Schwerpunkt Metallbautechnik | 1. 1. | voll voll |
 | Kunststoffverfahrenstechnik | 1. | voll |
-| Kunststofftechnik | 1. | voll |
+| Kunststofftechnologie | 1. | voll |
 | Lebensmitteltechnik | 1. | voll |
 | Luftfahrzeugtechnik | 1. | voll |
 | Mechatronik | 1. | voll |
@@ -1938,7 +1925,7 @@ language_status: "official"
 | – Taschnerei | Tapezierer und Dekorateur/Tapeziererin und Dekorateurin | 1. | voll |
 | – Fahrzeugsattlerei | Tapezierer und Dekorateur/ Tapeziererin und Dekorateurin | 1. 2. | voll voll |
 | Schädlingsbekämpfer | 3 | Chemieverfahrenstechnik | 1. | voll |
-| Entsorgungs- und Recyclingfachmann – Abwasser/ Entsorgungs- und Recyclingfachfrau – Abwasser | 1. | voll |
+| Abwassertechnik | 1. | voll |
 | Labortechnik | 1. | voll |
 | Präparator | 1. | voll |
 | Schuhfertigung | 3 | Oberteilherrichter/Oberteilherrichterin | 1. 2. | voll voll |
@@ -1955,7 +1942,7 @@ language_status: "official"
 | Skibautechnik | 3 | Bootbauer/Bootbauerin | 1. | voll |
 | Holztechnik | 1. | voll |
 | Kunststoffverfahrenstechnik | 1. | voll |
-| Kunststofftechnik | 1. | voll |
+| Kunststofftechnologie | 1. | voll |
 | Prozesstechnik | 1. | voll |
 | Wagner/Wagnerin | 1. | voll |
 | Sonnenschutztechnik | 3,5 | Konstrukteur/Konstrukteurin – Schwerpunkt Metallbautechnik – Schwerpunkt Stahlbautechnik | 1. 1. | voll voll |
@@ -2227,7 +2214,7 @@ language_status: "official"
 | Tischlereitechnik – Schwerpunkt Modell- und Formenbau | 4 | Gießereitechnik | 1. | voll |
 | Konstrukteur/ Konstrukteurin – Schwerpunkte Maschinenbautechnik, Metallbautechnik, Stahlbautechnik und Werkzeugbautechnik | 1. | voll |
 | Kunststoffverfahrenstechnik | 1. | voll |
-| Kunststofftechnik | 1. | voll |
+| Kunststofftechnologie | 1. | voll |
 | Metallgießer/ Metallgießerin | 1. | voll |
 | Metalltechnik | 1. | voll |
 | Tischlerei | 1. 2. | voll voll |
@@ -2420,7 +2407,7 @@ language_status: "official"
 | Zimmerei | 1. 2. 3. | voll voll voll |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40246793","since":"2023-01-01","amended_by":"BGBl. II Nr. 311/2022"} -->
+<!-- {"label":"Anl. 2","id":"NOR40252382","since":"2023-05-01","amended_by":"BGBl. II Nr. 112/2023"} -->
 
 **Anlage 2 (zu § 2)**
 **Ersatz von Lehrabschlussprüfungen**
@@ -2490,7 +2477,7 @@ language_status: "official"
 | Karosseriebautechnik | Lackiertechnik |
 | Karosseriebautechnik | Spengler/Spenglerin |
 | Konstrukteur/Konstrukteurin | Technischer Zeichner/Technische Zeichnerin |
-| Kunststofftechnik | Kunststoffformgebung |
+| Kunststofftechnologie | Kunststoffverfahrenstechnik |
 | Medizinproduktekaufmann/Medizinproduktekauffrau | Einzelhandel – alle Schwerpunkte |
 | Metalltechnik | Metallbearbeitung |
 | Mobilitätsservice | Bürokaufmann/Bürokauffrau |
