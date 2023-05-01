@@ -2157,9 +2157,9 @@ können diese Angelegenheiten nicht durch einen anderen Vertreter wahrgenommen w
 - 3. die vergessene Sache auch sonst ohne deren Gefährdung wiedererlangt worden wäre.
 
 ## § 395
-<!-- {"label":"§ 395","id":"NOR40032801","since":"2003-02-01","amended_by":"BGBl. I Nr. 104/2002"} -->
+<!-- {"label":"§ 395","id":"NOR40252007","since":"2023-05-01","amended_by":"BGBl. I Nr. 38/2023"} -->
 
-§ 395. Wird die Sache innerhalb eines Jahres von keinem Verlustträger angesprochen, so erwirbt der Finder das Eigentum an der in seiner Gewahrsame befindlichen Sache mit Ablauf der Frist, an der abgegebenen Sache mit ihrer Ausfolgung an ihn. Die Frist beginnt im Fall des § 391 Z 2 mit dem Zeitpunkt des Findens, sonst mit der Erstattung der Anzeige (§ 390).
+§ 395. Wird die Sache innerhalb eines Jahres oder, wenn der gemeine Wert der Sache im Zeitpunkt des Fundes 100 Euro nicht übersteigt, innerhalb eines halben Jahres von keinem Verlustträger angesprochen, so erwirbt der Finder das Eigentum an der in seiner Gewahrsame befindlichen Sache mit Ablauf der Frist, an der abgegebenen Sache mit ihrer Ausfolgung an ihn. Die Frist beginnt im Fall des § 391 Z 2 mit dem Zeitpunkt des Findens, sonst mit der Erstattung der Anzeige (§ 390).
 
 ## § 396
 <!-- {"label":"§ 396","id":"NOR40032802","since":"2003-02-01","amended_by":"BGBl. I Nr. 104/2002"} -->
