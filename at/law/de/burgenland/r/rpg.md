@@ -265,7 +265,7 @@ Diese Erklärung ist in geeigneter Form öffentlich zugänglich zu machen.
 Die Landesregierung hat zu überwachen, ob die Durchführung des Landesraumordnungsplanes oder des Entwicklungsprogrammes erhebliche Auswirkungen auf die Umwelt hat. Erforderlichenfalls ist der Landesraumordnungsplan oder das Entwicklungsprogramm zu ändern.
 
 ## § 23
-<!-- {"label":"§ 23","id":"LBG40021132","since":"2019-08-01"} -->
+<!-- {"label":"§ 23","id":"LBG40025544","since":"2023-05-03","amended_by":"LGBl. Nr. 34/2023"} -->
 
 **II. Abschnitt**
 **Örtliche Raumplanung**
@@ -273,15 +273,16 @@ Die Landesregierung hat zu überwachen, ob die Durchführung des Landesraumordnu
 **Zuständigkeit, Beitragsleistung des Landes**
 (1) Die örtliche Raumplanung obliegt den Gemeinden im eigenen Wirkungsbereich und erfolgt durch Aufstellung von Örtlichen Entwicklungskonzepten, Flächenwidmungsplänen, Bebauungsplänen (Teilbebauungsplänen) oder Bebauungsrichtlinien.
 (2) Die Landesregierung kann zu den Kosten der örtlichen Raumplanung den Gemeinden mit Rücksicht auf die Bedeutung der raumordnenden Maßnahmen und im Verhältnis zur Finanzkraft der Gemeinden Zweckzuschüsse gewähren.
+(3) Gemeinden können die Landesregierung um operative Unterstützung bei der Erarbeitung von Maßnahmen der örtlichen Raumplanung - insbesondere bei der Erarbeitung von Örtlichen Entwicklungskonzepten - ersuchen (Amtshilfe). Der Umfang der Unterstützung ist vorab in einer gemeinsamen Niederschrift festzuhalten. Die Landesregierung kann die Kosten dieser operativen Unterstützung von den der betroffenen Gemeinde zustehenden Ertragsanteilen an den gemeinschaftlichen Bundesabgaben einbehalten. Details zu den einzubehaltenden Beträgen sind in der gemeinsamen Niederschrift festzuhalten.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40023583","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
+<!-- {"label":"§ 24","id":"LBG40025545","since":"2023-05-03","amended_by":"LGBl. Nr. 34/2023"} -->
 
 **§ 24**
 **Sparsamer Umgang mit Bauland und Maßnahmen zur Baulandmobilisierung**
 (1) Die Örtliche Raumplanung hat den sparsamen Umgang mit Bauland als besonders wichtiges Planungsziel zu berücksichtigen. Ein Baulandbestand, dessen Ausmaß den voraussichtlichen Bedarf in der Gemeinde in einem Zeitraum von fünf bis zehn Jahren übersteigt, ist zu vermeiden.
 (2) Bereits gewidmetes Bauland ist zu nutzen. Die Gemeinden haben im Rahmen der Örtlichen Raumplanung unter Berücksichtigung der vorhandenen Baulandreserven und des abschätzbaren Baulandbedarfes von fünf bis zehn Jahren Maßnahmen zur Mobilisierung des Baulandes, dies tunlichst zu leistbaren Preisen im Sinne des § 24b, zu treffen. Die Neuwidmung von Bauland ist nur zulässig, wenn geeignete Maßnahmen zur Mobilisierung, wie eine Befristung gemäß Abs. 3 oder privatwirtschaftliche Maßnahmen gemäß Abs. 4, getroffen werden.
-(3) Bei der Widmung von Bauland hat die Gemeinde eine Befristung von fünf bis zehn Jahren festzulegen, soweit nicht besondere raumplanerische Interessen für eine längere Frist oder für eine unbefristete Widmung sprechen. Diese Befristung ist im Flächenwidmungsplan ersichtlich zu machen. Die Gemeinde hat für Grundstücke, die bei Ablauf der Frist keine in Art und Umfang dem Zweck der Widmung entsprechende Bebauung aufweisen, innerhalb eines Jahres die Widmung zu ändern, wobei ein allfälliger Entschädigungsanspruch gemäß § 53 nicht entsteht.
+(3) Bei der Widmung von Bauland hat die Gemeinde eine Befristung von fünf bis zehn Jahren festzulegen, soweit nicht besondere raumplanerische Interessen für eine längere Frist oder für eine unbefristete Widmung sprechen. Diese Befristung ist im Flächenwidmungsplan ersichtlich zu machen. Sofern damit nicht den Zielsetzungen dieses Gesetzes widersprochen wird, hat die Gemeinde für Grundstücke, die bei Ablauf der Frist keine in Art und Umfang dem Zweck der Widmung entsprechende Bebauung oder eine mit einer Bebauung in funktionellem Zusammenhang stehenden Nutzung aufweisen, innerhalb eines Jahres die Widmung zu ändern, wobei ein allfälliger Entschädigungsanspruch gemäß § 53 nicht entsteht. Die Löschung von Befristungen ist erst zulässig, wenn eine in Art und Umfang dem Zweck der Widmung entsprechende Bebauung gegeben ist.
 (4) Die Gemeinden können im Sinne des Abs. 2 auch privatwirtschaftliche Maßnahmen setzen. Dazu zählen insbesondere
 - 1. Vereinbarungen zwischen Gemeinde und Grundstückseigentümerinnen oder Grundstückseigentümern über den Erwerb von Grundstücken zur Deckung des örtlichen Baubedarfes durch die Gemeinde oder von ihr namhaft gemachte Interessenten,
 - 2. Vereinbarungen zwischen Gemeinde und Grundstückseigentümerinnen oder Grundstückseigentümern, in denen sich die Grundstückseigentümerinnen oder Grundstückseigentümer verpflichten, ihre Grundstücke innerhalb einer bestimmten Frist zu bebauen und welche Rechtsfolgen bei Nichteinhaltung eintreten,
@@ -295,7 +296,7 @@ In den Vereinbarungen kann festgelegt werden, dass die übernommenen Verpflichtu
 (6) Maßnahmen zur Baulandmobilisierung gemäß Abs. 4 können nicht nur im Zeitpunkt der Widmung von Bauland, sondern auch zu einem späteren Zeitpunkt getroffen werden.
 
 ## § 24a
-<!-- {"label":"§ 24a","id":"LBG40024715","since":"2022-06-11","amended_by":"LGBl. Nr. 42/2022"} -->
+<!-- {"label":"§ 24a","id":"LBG40025546","since":"2023-05-03","amended_by":"LGBl. Nr. 34/2023"} -->
 
 **§ 24a**
 **Baulandmobilisierungsabgabe**
@@ -334,7 +335,7 @@ In den Vereinbarungen kann festgelegt werden, dass die übernommenen Verpflichtu
 - 4. die errechnete Höhe der Abgabenschuld.
 (9) Erfolgt im Fall des Abs. 2 Z 7 innerhalb von zwei Jahren ab Einlangen des Ansuchens auf Umwidmung in eine geeignete Grünfläche keine rechtswirksame Änderung des Flächenwidmungsplanes, hat die Behörde nachträglich die Abgabe in jener Höhe festzusetzen, in der sie ohne Anwendung der Ausnahme festzusetzen gewesen wäre. Dasselbe gilt, wenn eine Bauführung, die gemäß Abs. 2 Z 8 die Vorschreibung der Baulandmobilisierungsabgabe ausschließt, nicht innerhalb der Frist gemäß § 19 Z 2 des Burgenländischen Baugesetzes 1997 - Bgld. BauG, LGBl. Nr. 10/1998, abgeschlossen wird.
 (10) Die Abgabenbehörde ist berechtigt, die in Abs. 8 angeführten Daten zu verarbeiten und zu speichern, soweit dies zur Berechnung der Abgabenhöhe und zur Beurteilung des Vorliegens von Ausnahmen erforderlich ist.
-(11) Der Abgabenertrag ist für Zwecke der aktiven Bodenpolitik, zur Abfederung der erhöhten Energiekostensowie zur Erhaltung, Erweiterung und Verbesserung von Infrastruktureinrichtungen zu verwenden.
+(11) Der Abgabenertrag ist für Zwecke der aktiven Bodenpolitik, zur Abfederung der erhöhten Energiekosten sowie zur Erhaltung, Erweiterung und Verbesserung von Infrastruktureinrichtungen zu verwenden.
 (12) Grundstücke sind jene Teile einer Katastralgemeinde, die im Grundsteuerkataster oder im Grenzkataster mit einer eigenen Nummer bezeichnet sind. Baulandgrundstücke sind Grundstücke oder Teile davon (Widmungsflächen), die im Flächenwidmungsplan als Bauland ausgewiesen sind und folgende Kriterien aufweisen:
 - 1. Mindestbreite des Grundstücks und der Widmungsfläche von 9 m, es sei denn die offene Bebauungsweise gemäß § 5 Abs. 1 Bgld. BauG ist die einzig zulässige Bebauungsweise, so gilt eine Mindestbreite des Grundstücks und der Widmungsfläche von 15 m;
 - 2. Mindesttiefe des Grundstücks und der Widmungsfläche von 12 m;
@@ -343,9 +344,10 @@ In den Vereinbarungen kann festgelegt werden, dass die übernommenen Verpflichtu
 (13) Unbebaute Baulandgrundstücke, die unmittelbar an bebaute Grundstücke angrenzen, mit diesem gemeinsam genutzt werden und dieselben Eigentumsverhältnisse aufweisen, bilden in Bezug auf die Baulandmobilisierungsabgabe eine Einheit und gelten daher als ein Baulandgrundstück im Sinne des Gesetzes. Eine gemeinsame Nutzung liegt vor:
 - 1. bei land- und forstwirtschaftlichen Betrieben oder anderen Betriebsstätten und unbebauten Lagerflächen sowie sonstigen betriebsnotwendigen Flächen, die für die Führung des Betriebs erforderlich sind und
 - 2. bei Wohnhäusern und Flächen, die als Garten für das zugehörige Wohngebäude genutzt werden und gemeinsam gepflegt werden, wenn keine Trennung durch Zäune oder Einfriedungen gegeben ist.
+(14) Ebenso bilden unmittelbar angrenzende unbebaute Grundstücke oder Teile von Grundstücken (Widmungsflächen), die im Flächenwidmungsplan als Bauland ausgewiesen sind, und dieselben Eigentumsverhältnisse aufweisen eine Einheit und gelten daher als ein Baulandgrundstück im Sinne des Gesetzes, sofern für diese Einheit die Kriterien des Abs. 12 Z 1 bis 4 erfüllt sind.
 
 ## § 24b
-<!-- {"label":"§ 24b","id":"LBG40023599","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
+<!-- {"label":"§ 24b","id":"LBG40025547","since":"2023-05-03","amended_by":"LGBl. Nr. 34/2023"} -->
 
 **§ 24b**
 **Maßnahmen zur Sicherstellung von leistbaren Baulandpreisen**
@@ -353,7 +355,7 @@ In den Vereinbarungen kann festgelegt werden, dass die übernommenen Verpflichtu
 (2) Die Gemeinden haben ein laufendes Monitoring durchzuführen, das die Interessensbekundungen von Gemeindebürgerinnen und Gemeindebürgern, die zum Kauf angebotenen und die tatsächlich verkauften Baulandgrundstücke sowie die erzielten Preise dokumentiert. Dessen Ergebnis ist für jedes Kalenderjahr bis zum 31. März des Folgejahres der Landesregierung vorzulegen. Gemeinden, in denen ein Mangel an leistbarem Bauland vorliegt, kann die Landesregierung zur Ergreifung geeigneter Maßnahmen auffordern. Die Umsetzung dieser Maßnahmen hat gegebenenfalls Vorrang vor allen anderen Planungszielen. Die Verpflichtung zur Vorlage der Ergebnisse des Monitorings entfällt, wenn und solange im Gebiet einer Gemeinde nachweislich kein Mangel an leistbarem Bauland besteht. Widerspricht eine forcierte Nutzung von Baulandreserven den für eine Gemeinde geltenden Planungen, insbesondere ihrem Örtlichen Entwicklungskonzept, entfällt auch die Verpflichtung zur Durchführung des Monitorings.
 (3) Erwirbt die Gemeinde Grundstücke zum Zweck der Erfüllung ihrer Verpflichtungen nach Abs. 1, darf der Kaufpreis grundsätzlich den von der Landesregierung in einer Verordnung gemäß Abs. 5 festgelegten leistbaren Kaufpreis nicht übersteigen. Überschreitungen sind nur in begründeten Ausnahmefällen zulässig, soweit dies für die Gemeinde wirtschaftlich vertretbar ist.
 (4) Die Gemeinde hat Gemeindebürgerinnen oder Gemeindebürgern nach Maßgabe der Verfügbarkeit Baulandgrundstücke zu einem leistbaren Kaufpreis, der dem gemäß Abs. 5 festgesetzten Quadratmeterpreis entspricht, zu verkaufen.
-(5) Die Landesregierung hat mit Verordnung einen maximalen Quadratmeterpreis für jede Gemeinde festzulegen. Die Landesregierung hat dabei von einem durchschnittlichen Kaufpreis für Grünflächen auszugehen, die aus raumplanungsfachlicher Sicht Umwidmungspotential aufweisen. Dieser Kaufpreis ist jedenfalls im Rahmen der erstmaligen Festlegung durch Gutachten von Sachverständigen für Immobilienbewertung zu ermitteln. Der Bewertungsstichtag darf nicht mehr als sechs Monate vor dem Inkrafttreten der Verordnung liegen. Zum ermittelten Kaufpreis ist ein Aufschlag für durchschnittliche Aufschließungskosten zu berücksichtigen. Im Fall erheblicher Unterschiede innerhalb des Gemeindegebietes können für Teilbereiche unterschiedliche Werte festgelegt werden. Anpassungen können anhand von fachlich geeigneten Indexwerten erfolgen.
+(5) Die Landesregierung hat mit Verordnung einen maximalen Quadratmeterpreis für jede Gemeinde festzulegen. Die Landesregierung hat dabei von einem durchschnittlichen Kaufpreis für Grünflächen auszugehen, die aus raumplanungsfachlicher Sicht Umwidmungspotential aufweisen. Dieser Kaufpreis ist jedenfalls im Rahmen der erstmaligen Festlegung durch Gutachten von Sachverständigen für Immobilienbewertung zu ermitteln. Der Bewertungsstichtag darf nicht mehr als sechs Monate vor dem Inkrafttreten der Verordnung liegen. Zum ermittelten Kaufpreis ist ein Aufschlag für durchschnittliche Aufschließungskosten zu berücksichtigen. Im Fall erheblicher Unterschiede innerhalb des Gemeindegebietes können für Teilbereiche unterschiedliche Werte festgelegt werden. Anpassungen können anhand von fachlich geeigneten Indexwerten erfolgen. Die entsprechende Verordnung kann auch rückwirkend in Kraft gesetzt werden.
 
 ## § 24c
 <!-- {"label":"§ 24c","id":"LBG40024324","since":"2021-12-29","amended_by":"LGBl. Nr. 95/2021"} -->
@@ -486,7 +488,7 @@ ein angemessener Schutzabstand gewahrt bleibt.
 (6) Auf das Ziel der Wahrung eines angemessenen Schutzabstandes im Sinne des Abs. 5 ist auch nach der Ansiedlung von Betrieben Bedacht zu nehmen. Es sind entsprechende Planungsmaßnahmen zu setzen, wenn dies aufgrund von Änderungen von Betrieben erforderlich wird. Dasselbe gilt im Fall von neuen Entwicklungen in der Nachbarschaft von Betrieben, einschließlich Verkehrswegen, öffentlich genutzten Örtlichkeiten und Wohngebieten, wenn diese Ansiedlungen oder Entwicklungen Ursache von schweren Unfällen sind oder das Risiko eines schweren Unfalls vergrößern oder die Folgen eines solchen Unfalls verschlimmern können.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40023588","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
+<!-- {"label":"§ 33","id":"LBG40025548","since":"2023-05-03","amended_by":"LGBl. Nr. 34/2023"} -->
 
 **§ 33**
 **Bauland**
@@ -497,7 +499,7 @@ ein angemessener Schutzabstand gewahrt bleibt.
   - a) Einrichtungen und Betriebe, die der täglichen Versorgung und den wesentlichen sozialen und kulturellen Bedürfnissen der Bevölkerung des Wohngebietes dienen (wie zB Bauten des Einzelhandels und Dienstleistungsgewerbes, Kindergärten, Kirchen, Schulen) und
   - b) Räumlichkeiten für Büros ohne angeschlossene Betriebsanlage und Räumlichkeiten für personenbezogene Dienstleistungen, solange der überwiegende Verwendungszweck der im funktionellen Zusammenhang stehenden Bauwerke in der Wohnnutzung liegt,
 zulässig, sofern diese keine das örtlich zumutbare Maß übersteigende Gefährdung oder Belästigung der Nachbarinnen und Nachbarn oder übermäßige Belastung des Straßenverkehrs verursachen.
-- 2. Als Dorfgebiete sind solche Flächen vorzusehen, die vornehmlich für Gebäude land- und forstwirtschaftlicher Betriebe und der sonstigen Tierhaltung, die über die übliche Haltung von Haustieren und Nutztieren zur Deckung des Eigenbedarfes hinausgeht, im Übrigen aber für Gebäude bestimmt sind, die den wirtschaftlichen, sozialen oder kulturellen Bedürfnissen der Bevölkerung des Dorfgebietes dienen (Wohngebäude samt den dazugehörigen Nebenanlagen, Gebäude für gewerbliche Kleinbetriebe, Gebäude für den Tourismus, öffentliche Gebäude usw.) und sich dem Charakter eines Dorfes anpassen.
+- 2. Als Dorfgebiete sind solche Flächen vorzusehen, die vornehmlich für Gebäude land- und forstwirtschaftlicher Betriebe und der sonstigen Tierhaltung, die über die übliche Haltung von Haustieren und Nutztieren zur Deckung des Eigenbedarfes hinausgeht sowie die für Gebäude, die der sozialen Infrastruktur dienen, bestimmt sind. Weiters sind Gebäude zulässig, die den wirtschaftlichen, sozialen oder kulturellen Bedürfnissen der Bevölkerung dienen (Wohngebäude samt den dazugehörigen Nebenanlagen, Gebäude für gewerbliche Kleinbetriebe, Gebäude für den Tourismus, öffentliche Gebäude usw.) und sich dem Charakter eines Dorfes anpassen.
 - 3. Als Geschäftsgebiete sind solche Flächen vorzusehen, die vorwiegend für öffentliche Bauten, Verwaltungsgebäude, Handels- und Dienstleistungsbetriebe, für Gebäude und Einrichtungen des Tourismus, für Versammlungs- und Vergnügungsstätten, im Übrigen aber für Wohngebäude samt den dazugehörigen Nebenanlagen bestimmt sind.
 - 4. Als Industriegebiete sind solche Flächen vorzusehen, die für Betriebsgebäude und betriebliche Anlagen, im Übrigen aber für die dazugehörigen Geschäfts- und Verwaltungsgebäude sowie für den Betrieb notwendige Wohngebäude und Einrichtungen bestimmt sind. In Industriegebieten können Zonen ausgewiesen werden, die ausschließlich für Betriebe oder einzelne Arten von Betrieben bestimmt sind, die in den Anwendungsbereich der Richtlinie 2012/18/EU zur Beherrschung der Gefahren schwerer Unfälle mit gefährlichen Stoffen, zur Änderung und anschließenden Aufhebung der Richtlinie 96/82/EG, ABl. Nr. L 197 vom 24.07.2012 S. 1, fallen. Inhaberinnen oder Inhaber von Betrieben, die in den Anwendungsbereich der Richtlinie 2012/18/EU fallen, sind verpflichtet, den Dienststellen des Landes und der Gemeinden auf Verlangen ausreichende Informationen zu den vom Betrieb ausgehenden Risiken als Grundlage für Entscheidungen über die Ansiedlung neuer Seveso-Betriebe, die Änderung bestehender Seveso-Betriebe oder neue Entwicklungen in der Nachbarschaft bestehender Seveso-Betriebe zu übermitteln.
 - 5. Als Betriebsgebiete sind solche Flächen vorzusehen, in denen nur gewerbliche Betriebsanlagen sowie die betriebsnotwendigen Verwaltungs- und Wohngebäude und Lagerplätze errichtet werden dürfen, die keine das örtlich zumutbare Maß übersteigende Beeinträchtigung oder Belästigung der Nachbarinnen und Nachbarn verursachen.
@@ -512,31 +514,31 @@ errichtet werden dürfen. Im Falle der Erweiterung bestehender Gebäude und Betr
 Bei der Festlegung von Baugebieten für Erholungs- oder Tourismuseinrichtungen ist die jeweilige Nutzungsart gemäß lit. a bis c auszuweisen. Die Landesregierung kann mittels Verordnung Gebiete festlegen, in denen insbesondere unter Berücksichtigung der überörtlichen und örtlichen Funktion dieser Gebiete, einzelne Nutzungsarten gemäß lit. a bis c ausgeschlossen werden. Die Landesregierung kann weiters mittels Verordnung für Gebiete im Sinne des lit. c, insbesondere unter Berücksichtigung überörtlicher Interessen, Einzelheiten der Bebauung gemäß § 47 Abs. 1 Z 3 bis 7 und Abs. 2 Z 1 und 2, regeln.
 - 8. Als Sondergebiete sind solche Flächen vorzusehen, die für Bauten bestimmt sind, die sich nach der Art oder den Umständen des jeweiligen Bauvorhabens oder im Hinblick auf die gewachsene Bebauungsstruktur nicht unter Z 1 bis 7 und 9 einordnen lassen oder die einer besonderen Standortsicherung bedürfen, wie Erstaufnahmestellen im Sinne von § 4 BFA-Einrichtungsgesetz, BGBl. I Nr. 87/2012, in der Fassung des Bundesgesetzes BGBl. I Nr. 56/2018, Kasernen, allgemeine Krankenanstalten, Klöster, Burgen und Schlösser. Bei der Festlegung von Sondergebieten ist der jeweilige Verwendungszweck auszuweisen.
 - 9. Als Baugebiete für förderbaren Wohnbau sind solche Flächen vorzusehen, auf denen nur förderbare Wohnbauten gemäß § 3 Z 2 und 3 Burgenländisches Wohnbauförderungsgesetz 2018 - Bgld. WFG 2018, LGBl. Nr. 69/2018, von gemeinnützigen Einrichtungen gemäß § 13 Abs. 1 Z 3 Bgld. WFG 2018 errichtet werden dürfen. Darüber hinaus sind
-  - a) Einrichtungen, die dazu dienen, den täglichen Bedarf der Bevölkerung des Baugebietes für förderbaren Wohnbau, zu decken und
+  - a) Einrichtungen, die dazu dienen, den täglichen Bedarf der Bevölkerung, zu decken und
   - b) Räumlichkeiten für Büros ohne angeschlossene Betriebsanlage und Räumlichkeiten für personenbezogene Dienstleistungen, solange der überwiegende Verwendungszweck der im funktionellen Zusammenhang stehenden Bauwerke in der Wohnnutzung liegt,
 zulässig, sofern diese keine das örtlich zumutbare Maß übersteigende Gefährdung oder Belästigung der Nachbarinnen und Nachbarn oder übermäßige Belastung des Straßenverkehrs verursachen.
-(4) Einzelhandelsbetriebe, die Lebensmittel und andere Waren des täglichen Bedarfes auf einer Verkaufsfläche unter 800 m² vertreiben, sind, unbeschadet der sonstigen Voraussetzungen des Abs. 3, im Wohngebiet, Dorfgebiet, Geschäftsgebiet, Betriebsgebiet, gemischten Baugebiet, Baugebiet für Erholungs- und Tourismuseinrichtungen und Baugebiet für förderbaren Wohnbau nur widmungskonform, sofern sie im örtlichen oder funktionellen Zusammenhang mit einem Ortsgebiet mit zusammenhängender Bebauung situiert sind.
+(4) (Anm.: entfallen mit LGBl. Nr. 34/2023)
 (5) Unbebaute Flächen, die gemäß § 33 Abs. 3 Z 1 bis 9 als Bauland gewidmet sind, sich jedoch innerhalb der 30-jährlichen Hochwasseranschlagslinie befinden, sind von der Gemeinde in eine geeignete Grünfläche umzuwidmen.
 (6) Sofern bereits Projekte zur Herstellung der Hochwasserfreiheit eingeleitet wurden, kann alternativ zur Vorgangsweise gemäß Abs. 5 für den Zeitraum von maximal fünf Jahren eine befristete Bausperre in sinngemäßer Anwendung von § 52 erlassen werden.
 (7) Sofern eine dem Abs. 5 entsprechende Umwidmung nicht binnen drei Jahren nach Inkrafttreten der Novelle des Burgenländischen Raumplanungsgesetzes 2019, LGBl. Nr. 27/2021, erfolgt, kann die Landesregierung anstelle und im Namen sowie auf Kosten der Gemeinde den Flächenwidmungsplan durch Verordnung ändern. Dasselbe gilt, wenn die Umwidmung nicht nach Ablauf der Bausperre gemäß Abs. 6 erfolgt ist.
 
 ## § 33a
-<!-- {"label":"§ 33a","id":"LBG40023600","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
+<!-- {"label":"§ 33a","id":"LBG40025549","since":"2023-05-03","amended_by":"LGBl. Nr. 34/2023"} -->
 
 **§ 33a**
 **Gesondert zu kennzeichnendes Aufschließungsgebiet**
-(1) Flächen, die eine Baulandeignung nicht aufweisen, können als gesondert zu kennzeichnendes Aufschließungsgebiet gewidmet werden, wenn durch Ergreifung bestimmter Maßnahmen die uneingeschränkte Baulandeignung hergestellt werden kann. Die Baulandeignung liegt insbesondere nicht vor:
-- 1. bei einer Gefährdung durch Hangwasser (pluviales Hochwasser),
-- 2. bei einer Gefährdung durch Hangrutschung,
-- 3. bei einer Gefährdung des Landschafts- und Ortsbildes, die durch Festlegung von Bebauungsbestimmungen ausgeräumt werden kann und
-- 4. bei nicht dem Stand der Technik entsprechenden siedlungswasserwirtschaftlichen Anlagen (Wasserversorgung und Abwasserentsorgung).
+(1) Innerhalb des Baulandes können Flächen, die sich beispielsweise auf Grund von natürlichen Voraussetzungen oder öffentlichen Interessen nicht unmittelbar für eine Bebauung eignen, als gesondert zu kennzeichnendes Aufschließungsgebiet gewidmet werden, wenn durch Ergreifung und Umsetzung bestimmter Maßnahmen die uneingeschränkte Baulandeignung sichergestellt werden kann. Der uneingeschränkten Baulandeignung können insbesondere entgegenstehen:
+- 1. eine potentielle Gefährdung durch Hangwasser (pluviales Hochwasser),
+- 2. eine potentielle Gefährdung durch Hangrutschung,
+- 3. eine potentielle Gefährdung des Landschafts- und Ortsbildes, die durch Festlegung von Bebauungsbestimmungen ausgeräumt werden kann und
+- 4. nicht dem Stand der Technik entsprechenden siedlungswasserwirtschaftlichen Anlagen (Wasserversorgung und Abwasserentsorgung).
 (2) Als Maßnahmen kommen insbesondere in Betracht:
-- 1. die Erstellung eines Hangwasserkonzeptes für durch Hangwasser gefährdete Gebiete,
-- 2. die Erstellung eines Hangsicherungskonzeptes für durch Hangrutschung gefährdete Gebiete,
+- 1. die Hangwasserfreimachung,
+- 2. die Hangsicherung,
 - 3. die Erlassung von Bebauungsbestimmungen für Gebiete, bei denen eine Gefährdung des Landschafts- und Ortsbildes besteht sowie
 - 4. die Erstellung eines Maßnahmenkonzeptes für die relevanten Bereiche der Siedlungswasserwirtschaft.
-(3) Die Maßnahmen zur Herstellung der uneingeschränkten Baulandeignung gemäß Abs. 2 sind in der Verordnung gemäß § 31 Abs. 3 rechtsverbindlich als Voraussetzung für die Baulandfreigabe gemäß § 45 Abs. 2 festzulegen.
-(4) Die Baulandfreigabe gemäß § 45 Abs. 2 kann erst erfolgen, wenn die Maßnahmen, die eine uneingeschränkte Baulandeignung herbeiführen, vollständig umgesetzt worden sind.
+(3) Die Umsetzung der in Abs. 2 angeführten Maßnahmen zur Sicherstellung der uneingeschränkten Baulandeignung ist in der Verordnung gemäß § 31 Abs. 3 rechtsverbindlich als Voraussetzung für die Baulandfreigabe gemäß § 45 Abs. 2 festzulegen.
+(4) Die Baulandfreigabe gemäß § 45 Abs. 2 kann erst erfolgen, wenn die Maßnahmen, die eine uneingeschränkte Baulandeignung sicherstellen, vollständig umgesetzt worden sind.
 
 ## § 34
 <!-- {"label":"§ 34","id":"LBG40021143","since":"2019-08-01"} -->
@@ -572,54 +574,84 @@ Als Baugebiete für Ferienwohnhäuser, Feriensiedlungen (Feriendörfer) und Feri
 - 3. deren widmungsgemäße Verwendung keine übermäßige Belastung des Naturhaushaltes sowie keine grobe Störung des Landschafts- und Ortsbildes nach sich zieht.
 
 ## § 37
-<!-- {"label":"§ 37","id":"LBG40021146","since":"2019-08-01"} -->
+<!-- {"label":"§ 37","id":"LBG40025550","since":"2023-05-03","amended_by":"LGBl. Nr. 34/2023"} -->
 
 **§ 37**
-**Einkaufszentren**
-(1) Einkaufszentren im Sinne dieses Gesetzes sind für den überörtlichen Bedarf bestimmte Handelsbetriebe samt den damit im Zusammenhang stehenden Dienstleistungseinrichtungen, in denen auf einer wirtschaftlich, baulich oder funktionell zusammenhängenden Verkaufsfläche
-- 1. ab 800 m² Güter verschiedener Warengruppen oder
-- 2. ab 800 m² Lebensmittel und andere Waren des täglichen Bedarfes
-angeboten werden. Zur Verkaufsfläche gehören die Flächen aller Räume, die für die Kunden bestimmt und zugänglich sind, ausgenommen Stiegenhäuser, Gänge, Hausflure, Sanitär-, Sozial- und Lagerräume und Technikräume.
-(2) Die Errichtung von Einkaufszentren gemäß Abs. 1 Z 1 ist nach Maßgabe der folgenden Absätze nur zulässig
+**Einkaufszentren und Supermärkte**
+(1) Bei der Errichtung, wesentlichen Erweiterung oder wesentlichen Änderung von Einkaufszentren und Supermärkten sind folgende Ziele zu beachten:
+- 1. eine flächendeckende Nahversorgung der Bevölkerung ist sicherzustellen. Die Verteilung der Standorte für Einkaufszentren und Supermärkte soll für die Bevölkerung eine möglichst einfache und rasche Erreichbarkeit der Versorgungseinrichtungen, insbesondere auch mit öffentlichen Verkehrsmitteln, zu Fuß und/oder mit dem Fahrrad gewährleisten;
+- 2. gewachsene Ortskerne sollen in ihrer Zentrumsfunktion gestärkt werden, insbesondere in ihrer Funktion als Standorte für den Einzelhandel mit Waren des täglichen Bedarfs. Lokale und regionale Arbeitsplätze sollen gesichert werden;
+- 3. bei der Errichtung, wesentlichen Erweiterung oder wesentlichen Änderung von Einkaufszentren und Supermärkten ist die Flächeninanspruchnahme so gering wie möglich zu halten;
+- 4. Einkaufszentren und Supermärkte sind so zu gestalten, dass sie den Erfordernissen des Klimaschutzes und der Klimawandelanpassung entsprechen.
+(2) Supermärkte sind Handelsbetriebe für Lebensmittel und andere Waren des täglichen Bedarfs mit einer Verkaufsfläche von 80 m² bis zu 500 m². Einkaufszentren im Sinne dieses Gesetzes sind für den überörtlichen Bedarf bestimmte Handelsbetriebe samt den damit im Zusammenhang stehenden Dienstleistungseinrichtungen, in denen auf einer wirtschaftlich, baulich oder funktionell zusammenhängenden Verkaufsfläche,
+- 1. ab 500 m², Güter verschiedener Warengruppen oder
+- 2. ab 500 m², Lebensmittel und andere Waren des täglichen Bedarfes
+angeboten werden.
+(3) Zur Verkaufsfläche gehören alle Flächen, die für die Kunden bestimmt und zugänglich sind und der Präsentation von Waren dienen, ausgenommen sind beispielsweise Stiegenhäuser, Gänge, Hausflure, Sanitär-, Sozial- und Lagerräume und Technikräume. Mehrere Gebäude oder Gebäudeteile, einschließlich damit im Zusammenhang stehender sonstiger Anlagen, gelten als ein Einkaufszentrum nach Abs. 2, wenn sie in einem räumlichen Naheverhältnis stehen und
+- 1. eine bauliche, funktionale oder organisatorische Einheit bilden oder
+- 2. in wirtschaftlicher oder organisatorischer Hinsicht die Wirkung eines nach einem Gesamtkonzept betriebenen Einkaufszentrums haben.
+(4) Die Errichtung, wesentliche Erweiterung oder wesentliche Änderung von Einkaufszentren gemäß Abs. 2 Z 1 ist nach Maßgabe der folgenden Absätze nur zulässig
 - 1. in Orten, die Zentren mit einem Schwerpunktangebot an öffentlichen und privaten Dienst- und Versorgungsleistungen sowie Bildungs- und Kulturangeboten mit überörtlicher Reichweite bilden, wobei zwischen überregionalen, regionalen und kleinregionalen Zentren zu unterscheiden ist,
-- 2. in Orten, die über überdurchschnittlich gute Standortvoraussetzungen und -potentiale für zukunftsorientierte und qualifizierte Betriebsansiedlungen, Betriebserweiterungen und Betriebsverlagerungen mit überregionaler Bedeutung verfügen und
+- 2. in Orten, die über überdurchschnittlich gute Standortvoraussetzungen und -potentiale für zukunftsorientierte und qualifizierte Betriebsansiedlungen, Betriebserweiterungen und Betriebsverlagerungen mit überregionaler Bedeutung verfügen oder
 - 3. in Orten, die insbesondere unter Berücksichtigung der besonderen Wirtschafts-, Versorgungs- und Tourismusfunktion durch Verordnung der Landesregierung als Einkaufsorte festgelegt werden.
-Orte im Sinne der Z 1 und 2 sind mit Verordnung der Landesregierung gemäß § 12 festzulegen.
-(3) Die Errichtung von Einkaufszentren gemäß Abs. 1 Z 2 ist nach Maßgabe der folgenden Absätze nur zulässig
-- 1. in Orten, die Zentren mit einem Schwerpunktangebot an öffentlichen und privaten Dienst- und Versorgungsleistungen sowie Bildungs- und Kulturangeboten mit überörtlicher Reichweite bilden, wobei zwischen überregionalen, regionalen und kleinregionalen Zentren zu unterscheiden ist,
-- 2. in Orten, die insbesondere unter Berücksichtigung der besonderen Wirtschafts-, Versorgungs- und Tourismusfunktion durch Verordnung der Landesregierung als Einkaufsorte festgelegt werden.
-Orte im Sinne der Z 1 sind mit Verordnung der Landesregierung gemäß § 12 festzulegen.
-(4) Die Errichtung, wesentliche Erweiterung oder wesentliche Änderung von Einkaufszentren sowie die Verwendung eines bestehenden Gebäudes als Einkaufszentrum im Sinne des Abs. 1 bedarf - unbeschadet der nach anderen gesetzlichen Vorschriften erforderlichen Bewilligungen - einer Bewilligung der Bezirksverwaltungsbehörde. Dem Ansuchen sind Einreichpläne (Lageplan mit Parkplatzgestaltung, Grundriss, Ansichten), Projektbeschreibung samt Branchenmix und ein Gestaltungskonzept betreffend der Außenanlagen in dreifacher Ausfertigung anzuschließen. Bei Einkaufszentren über 4 000 m² Verkaufsfläche ist überdies eine Untersuchung auf fachlicher Grundlage über die abschätzbaren Auswirkungen auf die Raumstruktur vorzulegen (Raumverträglichkeitsprüfung).
-(5) Die Bewilligung ist - erforderlichenfalls unter Vorschreibung von Auflagen oder Bedingungen - mit Bescheid zu erteilen, wenn
-- 1. die für die Errichtung vorgesehenen Flächen für Einkaufszentren gemäß Abs. 1 Z 1 als Bauland-Geschäftsgebiet oder Bauland-Betriebsgebiet ausgewiesen sind und es sich um einen Standort im Sinne des Abs. 2 handelt,
-- 2. die für die Errichtung vorgesehenen Flächen für Einkaufszentren gemäß Abs. 1 Z 2 als Bauland-Geschäftsgebiet, Bauland-Betriebsgebiet oder Bauland-gemischtes Baugebiet ausgewiesen sind und es sich um einen Standort im Sinne des Abs. 3 handelt,
-- 3. es sich um einen im Örtlichen Entwicklungskonzept der Standortgemeinde ausgewiesenen Standort für Einkaufszentren handelt,
-- 4. eine geeignete Verkehrserschließung vorhanden ist und eine Überlastung der Verkehrsinfrastruktur vermieden wird,
-- 5. im Hinblick auf das vorgelegte Gestaltungskonzept eine grobe Störung des Orts- und Landschaftsbildes, sowie im Hinblick auf die Eingliederung in die Umgebung generell eine grobe Störung des Orts- und Landschaftsbildes nicht zu befürchten ist,
-- 6. überörtliche Interessen der Energieversorgung nicht beeinträchtigt werden,
-- 7. sonstige Interessen der überörtlichen Raumplanung nicht beeinträchtigt werden,
-- 8. die Verkaufsfläche für Lebensmittel und andere Waren des täglichen Bedarfes für das beantragte Einkaufszentrum
-  - a) in Orten, die überregionale Zentren mit einem Schwerpunktangebot an öffentlichen und privaten Dienst- und Versorgungsleistungen sowie Bildungs- und Kulturangeboten mit überörtlicher Reichweite bilden, nicht mehr als 1 300 m²,
-  - b) in Orten, die regionale Zentren mit einem Schwerpunktangebot an öffentlichen und privaten Dienst- und Versorgungsleistungen sowie Bildungs- und Kulturangeboten mit überörtlicher Reichweite bilden und in Orten, die über überdurchschnittlich gute Standortvoraussetzungen und -potentiale für zukunftsorientierte und qualifizierte Betriebsansiedlungen, Betriebserweiterungen und Betriebsverlagerungen mit überregionaler Bedeutung verfügen, nicht mehr als 1 100 m²,
-  - c) in Orten, die kleinregionale Zentren mit einem Schwerpunktangebot an öffentlichen und privaten Dienst- und Versorgungsleistungen sowie Bildungs- und Kulturangeboten mit überörtlicher Reichweite bilden und Orten gemäß Abs. 2 Z 3 und Abs. 3 Z 2, nicht mehr als 800 m² beträgt.
-Darüber hinaus ist in Orten gemäß Abs. 2 und 3 innerhalb oder im unmittelbaren Anschluss an ein Ortsgebiet mit zusammenhängender Bebauung eine Verkaufsfläche von bis zu 1 300 m² zulässig, sofern ein entsprechendes Einzugsgebiet des beantragten Einkaufszentrums nachgewiesen wird. Bei der Beurteilung des Vorliegens eines Ortsgebietes mit zusammenhängender Bebauung sind isoliert liegende Flächen gemäß § 33 Abs. 3 Z 7 nicht zu berücksichtigen.
-- 9. für je 100 m² Verkaufsfläche mindestens sechs Stellplätze für Kraftfahrzeuge und mindestens zwei Stellplätze für Fahrräder in einem räumlichen und funktionellen Naheverhältnis zum Einkaufszentrum vorgesehen sind.
-(6) In geschlossenen Siedlungsgebieten (zB im Flächenwidmungsplan ausgewiesener Stadt- oder Ortskern), Fußgängerzonen und ähnlichen berücksichtigungswürdigen Baugebieten kann vom Widmungserfordernis gemäß Abs. 5 Z 2, von der Verkaufsflächenobergrenze gemäß Abs. 5 Z 8 und vom Stellplatzerfordernis gemäß Abs. 5 Z 9 abgegangen werden.
-(7) Parteistellung im Bewilligungsverfahren haben die Burgenländische Landesumweltanwaltschaft gemäß § 3 des Gesetzes über die Burgenländische Landesumweltanwaltschaft - Bgld. L-UAG, LGBl. Nr. 78/2002, und die Landesregierung. Die Landesregierung ist berechtigt, die Interessen der überörtlichen Raumordnung als subjektives Recht im Verfahren geltend zu machen, Rechtsmittel zu ergreifen und Revision an den Verwaltungsgerichtshof zu erheben. Davon wird eine allfällige Parteistellung der Landesregierung als Träger von Privatrechten nicht beeinträchtigt.
-(8) Im Bewilligungsverfahren ist der Standortgemeinde durch Übermittlung der Einreichunterlagen gemäß Abs. 3 Gelegenheit zu geben, binnen sechs Wochen Stellung zu nehmen. Die Wirtschaftskammer Burgenland und die Kammer für Arbeiter und Angestellte für das Burgenland sind gleichzeitig von der jeweiligen Einleitung eines Bewilligungsverfahrens in Kenntnis zu setzen.
-(9) Die Bewilligung erlischt, wenn
+Orte im Sinne der Z 1 und 2 sind mit Verordnung der Landesregierung gemäß § 13 festzulegen.
+(5) Die Errichtung, wesentliche Erweiterung oder wesentliche Änderung von Supermärkten und Einkaufszentren gemäß Abs. 2 Z 2 ist nur zulässig, wenn sich diese in Ortskernlage einer Gemeinde befinden. Eine Ortskernlage besteht, wenn in einem verordneten Örtlichen Entwicklungskonzept gemäß § 26 ein Ortskern nach dem Stand der Technik abgegrenzt worden ist. Verfügt eine Gemeinde nicht über eine Ortskernabgrenzung in ihrem örtlichen Entwicklungskonzept gemäß § 26, so ist eine Ortskernlage gegeben, wenn der Standort alle folgenden Kriterien erfüllt:
+- 1. der Standort ist an vier Seiten von ortskernrelevanten Baulandwidmungen (BW, BD, BG, BM, BfW) umgeben,
+- 2. an mindestens drei Seiten der umgebenden ortskernrelevanten Baulandwidmungen besteht ein Hauptgebäude,
+- 3. in max. 500 m Entfernung (Abstand von Grundgrenze zu Grundgrenze) befinden sich mindestens drei der folgenden zentrumsbildenden Einrichtungen: Gemeindeamt, Kirche, Schule, Kindergarten, Gastronomiebetrieb, Arzt,
+- 4. die bestehenden Raumstrukturen im Nahbereich des Standortes bilden hinsichtlich Bebauungsform, Dichte und Nutzungsmischung ein charakteristisches Ortszentrum aus.
+Der Nachweis, dass die Kriterien erfüllt sind, ist vom Projektwerber im Zuge des Bewilligungsverfahrens vorzulegen.
+(6) Eine wesentliche Erweiterung oder wesentliche Änderung eines bestehenden Supermarkts außerhalb der Ortskernlage gemäß Abs. 5 ist ausnahmsweise zulässig, wenn gleichzeitig ein Supermarkt in Ortskernlage in derselben oder einer anderen Gemeinde errichtet oder ein bestehendes Gebäude der Verwendung als Supermarkt zugeführt wird. Die Verkaufsfläche des bestehenden Supermarkts kann um die Fläche des zusätzlich betriebenen Supermarkts, jedoch maximal um 300 m², erweitert werden. Der Betrieb des zusätzlich betriebenen Supermarktes ist langfristig sicherzustellen.
+(7) Die Errichtung, wesentliche Erweiterung oder wesentliche Änderung von Einkaufszentren und Supermärkten ist nur unter Einhaltung der folgenden Kriterien zulässig:
+- 1. Bei Neubauten oder Umbauten mit einer Vergrößerung der Verkaufsfläche, sind mindestens zwei oberirdische Geschoße zu errichten.
+- 2. Bei der Verkehrsorganisation und der Parkplatzgestaltung ist auf Klimaschutz und Klimawandelanpassung Rücksicht zu nehmen. Dies umfasst:
+  - a) die Oberflächengestaltung (insbesondere der Parkplätze) ist mit einer maximal möglichen Versickerungsleistung auszuführen. Nicht befahr- oder begehbare Flächen sind zu begrünen;
+  - b) je fünf Parkplätze ist mindestens ein Baum zu pflanzen und dauerhaft zu erhalten;
+  - c) die Zahl der oberirdischen Stellplätze ist mit maximal einem Stellplatz je 30 m² Verkaufsfläche zu begrenzen;
+  - d) zehn Prozent der Stellplätze für PKW und Fahrräder, jedoch jeweils mindestens zwei, sind als E-Ladestellen auszuführen;
+  - e) Parkplätze sind so auszugestalten, dass Fußgeher und Radfahrer gegenüber dem Pkw-Verkehr Vorrang haben;
+  - f) der Standort ist an das bestehende Fuß- und Radwegenetz anzubinden;
+  - g) in Eingangsnähe sind für je 50 m² Verkaufsfläche mindestens zwei überdachte diebstahlsichere Stellplätze für Fahrräder zu errichten.
+- 3. Dachflächen sind mit PV-Anlagen auszustatten. Dachflächen sowie Teile von Dachflächen, auf denen dies nicht möglich ist, sind zu begrünen. Ausgenommen sind jene Flächen, bei denen dies technisch bedingt nicht möglich ist.
+- 4. Die Gebäude und Parkplatzflächen sind so auszugestalten, dass sie sich in das bestehende Ortsbild einfügen.
+- 5. Im Sinne einer Mehrfachnutzung sind in Abstimmung mit der Standortgemeinde Parkplätze auch außerhalb der Geschäftszeiten nutzbar zu machen.
+- 6. Neu errichtete Gebäude sind zumindest als Niedrigstenergiegebäude auszuführen.
+(8) Für neu errichtete Einkaufszentren ist im Falle der Aufgabe der Nutzung als Einkaufszentrum sicherzustellen, dass eine widmungsgemäße Nachnutzung erfolgt und im Falle fehlender Nachnutzung sämtliche Gebäude und versiegelte Freiflächen rückgebaut werden. Dazu ist bei der Bewilligung gemäß Abs. 10 ein Nachnutzungskonzept vorzulegen. Zur Sicherung des Rückbaus ist eine Bankgarantie zu hinterlegen. Der Standortgemeinde ist die Option eines Ankaufs zu marktüblichen Preisen der dann ungenutzten Grundstücke anzubieten.
+(9) Für Supermärkte gemäß Abs. 2 mit einer Verkaufsfläche von 80 bis 300 m2 kann von den Erfordernissen des Abs. 5 Z 3 hinsichtlich des Abstands von max. 500 m und des Vorliegens der drei Einrichtungen in berücksichtigungswürdigen Einzelfällen abgesehen werden und sind die Regelungen des Abs. 7 Z 1 bis 4 nicht anzuwenden.
+(10) Die Errichtung, wesentliche Erweiterung oder wesentliche Änderung von Supermärkten und Einkaufszentren sowie die Verwendung eines bestehenden Gebäudes als Supermarkt oder Einkaufszentrum im Sinne des Abs. 2 bedarf - unbeschadet der nach anderen gesetzlichen Vorschriften erforderlichen Bewilligungen - einer Bewilligung der Bezirksverwaltungsbehörde. Dem Ansuchen sind folgende Unterlagen in dreifacher Ausfertigung anzuschließen:
+- 1. Einreichpläne (Lageplan mit Parkplatzgestaltung, Grundriss, Ansichten),
+- 2. eine Projektbeschreibung samt Branchenmix,
+- 3. ein Gestaltungskonzept betreffend die Außenanlagen,
+- 4. eine Darstellung, wie die Gestaltungskriterien für Supermärkte und Einkaufszentren erfüllt werden und
+- 5. der Nachweis der Ortskernlage gemäß Abs. 5.
+Für Einkaufszentren ist zudem ein Nachnutzungskonzept gemäß Abs. 8 vorzulegen.
+(11) Die Bewilligung gemäß Abs. 10 ist - erforderlichenfalls unter Vorschreibung von Auflagen oder Bedingungen - mit Bescheid zu erteilen, wenn
+- 1. die für die Errichtung vorgesehenen Flächen für Einkaufszentren gemäß Abs. 2 Z 1 als Bauland-Geschäftsgebiet oder Bauland-Betriebsgebiet ausgewiesen sind und es sich um einen Standort im Sinne des Abs. 4 handelt,
+- 2. die für die Errichtung vorgesehenen Flächen für Einkaufszentren gemäß Abs. 2 Z 2 als Bauland-Geschäftsgebiet, Bauland-Betriebsgebiet, Bauland-Dorfgebiet oder Bauland-gemischtes Baugebiet ausgewiesen sind und es sich um einen Standort in Ortskernlage im Sinne des Abs. 5 handelt,
+- 3. eine geeignete Verkehrserschließung vorhanden ist und eine Überlastung der Verkehrsinfrastruktur vermieden wird,
+- 4. im Hinblick auf das vorgelegte Gestaltungskonzept eine grobe Störung des Orts- und Landschaftsbildes, sowie im Hinblick auf die Eingliederung in die Umgebung generell eine grobe Störung des Orts- und Landschaftsbildes nicht zu befürchten ist und die Kriterien gemäß Abs. 7 erfüllt werden,
+- 5. überörtliche Interessen der Energieversorgung nicht beeinträchtigt werden,
+- 6. sonstige Interessen der überörtlichen Raumplanung nicht beeinträchtigt werden,
+- 7. das beantragte Einkaufszentrum gemäß Abs. 2 Z 2
+  - a) in einem Ort liegt, der ein überregionales Zentrum mit einem Schwerpunktangebot an öffentlichen und privaten Dienst- und Versorgungsleistungen sowie Bildungs- und Kulturangeboten mit überörtlicher Reichweite bildet und die Verkaufsfläche für Lebensmittel und andere Waren des täglichen Bedarfes nicht mehr als 1 300 m² beträgt,
+  - b) in einem Ort liegt, der ein regionales Zentrum mit einem Schwerpunktangebot an öffentlichen und privaten Dienst- und Versorgungsleistungen sowie Bildungs- und Kulturangeboten mit überörtlicher Reichweite bildet oder, der über überdurchschnittlich gute Standortvoraussetzungen und -potentiale für zukunftsorientierte und qualifizierte Betriebsansiedlungen, Betriebserweiterungen und Betriebsverlagerungen mit überregionaler Bedeutung verfügt und die Verkaufsfläche für Lebensmittel und andere Waren des täglichen Bedarfes nicht mehr als 1 100 m² beträgt,
+  - c) in einem Ort liegt, der ein kleinregionales Zentrum mit einem Schwerpunktangebot an öffentlichen und privaten Dienst- und Versorgungsleistungen sowie Bildungs- und Kulturangeboten mit überörtlicher Reichweite bildet oder Orten gemäß Abs. 4 Z 3 und die Verkaufsfläche für Lebensmittel und andere Waren des täglichen Bedarfes nicht mehr als 800 m² beträgt.
+- 8. beim beantragten Einkaufszentrum die Nachnutzung gemäß Abs. 8 sichergestellt ist.
+(12) Parteistellung im Bewilligungsverfahren haben die Burgenländische Landesumweltanwaltschaft gemäß § 3 des Gesetzes über die Burgenländische Landesumweltanwaltschaft - Bgld. L-UAG, LGBl. Nr. 78/2002, in der jeweils geltenden Fassung, und die Landesregierung. Die Landesregierung ist berechtigt, die Interessen der überörtlichen Raumordnung als subjektives Recht im Verfahren geltend zu machen, Rechtsmittel zu ergreifen und Revision an den Verwaltungsgerichtshof zu erheben. Davon wird eine allfällige Parteistellung der Landesregierung als Träger von Privatrechten nicht beeinträchtigt.
+(13) Im Bewilligungsverfahren ist der Standortgemeinde durch Übermittlung der Einreichunterlagen gemäß Abs. 9 Gelegenheit zu geben, binnen sechs Wochen Stellung zu nehmen. Die Wirtschaftskammer Burgenland und die Kammer für Arbeiter und Angestellte für das Burgenland sind gleichzeitig von der jeweiligen Einleitung eines Bewilligungsverfahrens in Kenntnis zu setzen.
+(14) Die Bewilligung erlischt, wenn
 - 1. das Bauvorhaben nicht binnen zwei Jahren nach Rechtskraft der Bewilligung begonnen wird oder
 - 2. das Vorhaben nicht innerhalb von fünf Jahren nach Beginn der Durchführung fertiggestellt wird.
 Eine Fristverlängerung kann in begründeten Fällen gewährt werden. Wird gegen die Bewilligung Beschwerde an den Verwaltungsgerichtshof oder den Verfassungsgerichtshof erhoben, ist der Fristenlauf bis zur Entscheidung darüber unterbrochen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"LBG40023589","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
+<!-- {"label":"§ 38","id":"LBG40025551","since":"2023-05-03","amended_by":"LGBl. Nr. 34/2023"} -->
 
 **§ 38**
 **Strafbestimmung**
 Eine Verwaltungsübertretung begeht und ist mit Geldstrafe bis zu 7 300 Euro zu bestrafen, wer
-- 1. entgegen § 37 Abs. 4 ein Einkaufszentrum ohne Bewilligung errichtet, wesentlich erweitert, wesentlich ändert oder ein bestehendes Gebäude als Einkaufszentrum verwendet und diesen rechtswidrigen Zustand aufrecht erhält,
-- 2. die in der Bewilligung gemäß § 37 Abs. 5 vorgeschriebenen Auflagen nicht erfüllt oder sonst von der Bewilligung abweicht und diesen rechtswidrigen Zustand aufrecht erhält;
+- 1. entgegen § 37 Abs. 10 ein Einkaufszentrum ohne Bewilligung errichtet, wesentlich erweitert, wesentlich ändert oder ein bestehendes Gebäude als Einkaufszentrum verwendet und diesen rechtswidrigen Zustand aufrecht erhält,
+- 2. die in der Bewilligung gemäß § 37 Abs. 11 vorgeschriebenen Auflagen nicht erfüllt oder sonst von der Bewilligung abweicht und diesen rechtswidrigen Zustand aufrecht erhält;
 - 3. als Inhaberin oder Inhaber eines Betriebes, der in den Anwendungsbereich der Richtlinie 2012/18/EU zur Beherrschung der Gefahren schwerer Unfälle mit gefährlichen Stoffen, zur Änderung und anschließenden Aufhebung der Richtlinie 96/82/EG, ABl. Nr. L 197 vom 24.07.2012 S. 1, fällt, der zuständigen Behörde Informationen zu den vom Betrieb ausgehenden Risiken, die die Behörde gemäß § 33 Abs. 3 Z 4 verlangt, nicht innerhalb der gesetzten Frist vorlegt.
 
 ## § 39
@@ -644,22 +676,22 @@ Von dieser gesonderten Ausweispflicht sind geringfügige Bauvorhaben ausgenommen
 (4) Im Fall der gesonderten Ausweisung von Grünflächen gemäß Abs. 2 und 3 kann die Gemeinde eine Befristung für einen Zeitraum von fünf bis zehn Jahren festlegen. Die Befristung ist im Flächenwidmungsplan ersichtlich zu machen. Die Gemeinde kann für den Fall, dass nach Ablauf der Frist eine der gesonderten Ausweisung entsprechende Nutzung nicht oder nicht mehr vorliegt, die gesonderte Ausweisung aufheben, wobei ein allfälliger Entschädigungsanspruch gemäß § 53 nicht besteht.
 
 ## § 40a
-<!-- {"label":"§ 40a","id":"LBG40023601","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
+<!-- {"label":"§ 40a","id":"LBG40025552","since":"2023-05-03","amended_by":"LGBl. Nr. 34/2023"} -->
 
 **§ 40a**
 **Gesondert zu kennzeichnendes Aufschließungsgebiet für Grünland**
-(1) Grünflächen gemäß § 40 Abs. 2 und 3, deren uneingeschränkter widmungsgemäßer Verwendung zur Zeit der Planerstellung öffentliche Interessen entgegenstehen, können als gesondert zu kennzeichnendes Aufschließungsgebiet gewidmet werden, wenn durch Ergreifung bestimmter Maßnahmen die uneingeschränkte Eignung für die widmungsgemäße Nutzung hergestellt werden kann. Diese Eignung liegt insbesondere nicht vor:
-- 1. bei einer Gefährdung durch Hangwasser (pluviales Hochwasser),
-- 2. bei einer Gefährdung durch Hangrutschung,
-- 3. bei einer Gefährdung des Landschafts- und Ortsbildes, die durch Festlegung von Bebauungsbestimmungen ausgeräumt werden kann sowie
-- 4. bei nicht dem Stand der Technik entsprechenden siedlungswasserwirtschaftlichen Anlagen (Wasserversorgung und Abwasserentsorgung).
+(1) Grünflächen gemäß § 40 Abs. 2 und 3, deren uneingeschränkter widmungsgemäßer Nutzung zur Zeit der Planerstellung öffentliche Interessen entgegenstehen, können als gesondert zu kennzeichnendes Aufschließungsgebiet gewidmet werden, wenn durch Ergreifung und Umsetzung bestimmter Maßnahmen die uneingeschränkte widmungsgemäße Nutzung sichergestellt werden kann. Der widmungsgemäßen Nutzung können insbesondere entgegenstehen:
+- 1. eine Gefährdung durch Hangwasser (pluviales Hochwasser),
+- 2. eine Gefährdung durch Hangrutschung,
+- 3. eine Gefährdung des Landschafts- und Ortsbildes, die durch Festlegung von Bebauungsbestimmungen ausgeräumt werden kann und
+- 4. nicht dem Stand der Technik entsprechenden siedlungswasserwirtschaftlichen Anlagen (Wasserversorgung und Abwasserentsorgung).
 (2) Als Maßnahmen kommen insbesondere in Betracht:
-- 1. die Erstellung eines Hangwasserkonzeptes für durch Hangwasser gefährdete Gebiete,
-- 2. die Erstellung eines Hangsicherungskonzeptes für durch Hangrutschung gefährdete Gebiete,
+- 1. die Hangwasserfreimachung,
+- 2. die Hangsicherung,
 - 3. die Erlassung von Bebauungsbestimmungen für Gebiete, bei denen eine Gefährdung des Landschafts- und Ortsbildes besteht sowie
 - 4. die Erstellung eines Maßnahmenkonzeptes für die relevanten Bereiche der Siedlungswasserwirtschaft.
-(3) Die Maßnahmen zur Herstellung einer uneingeschränkten Eignung für die widmungsgemäße Nutzung gemäß Abs. 2 sind in der Verordnung gemäß § 31 Abs. 3 rechtsverbindlich als Voraussetzung für eine Freigabe des Grünlandes unter sinngemäßer Anwendung von § 45 Abs. 2 festzulegen.
-(4) Der Gemeinderat hat unter sinngemäßer Anwendung von § 45 Abs. 2 durch Verordnung festzustellen, dass die Maßnahmen, welche eine uneingeschränkte Eignung für die widmungsgemäße Nutzung herbeiführen, vollständig umgesetzt worden sind.
+(3) Die Umsetzung der in Abs. 2 angeführten Maßnahmen zur Sicherstellung der uneingeschränkten widmungsgemäßen Nutzung ist in der Verordnung gemäß § 31 Abs. 3 rechtsverbindlich als Voraussetzung für die Freigabe der Grünflächen unter sinngemäßer Anwendung von § 45 Abs. 2 festzulegen.
+(4) Der Gemeinderat hat unter sinngemäßer Anwendung von § 45 Abs. 2 durch Verordnung festzustellen, dass die Maßnahmen, die eine uneingeschränkte widmungsgemäße Nutzung sicherstellen, vollständig umgesetzt worden sind.
 
 ## § 41
 <!-- {"label":"§ 41","id":"LBG40021150","since":"2019-08-01"} -->
@@ -676,11 +708,11 @@ Vorbehaltsflächen ausgewiesen werden.
 (4) Für das weitere Verfahren ist § 4 Abs. 4 bis 9 anzuwenden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"LBG40023591","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
+<!-- {"label":"§ 42","id":"LBG40025553","since":"2023-05-03","amended_by":"LGBl. Nr. 34/2023"} -->
 
 **§ 42**
 **Auflageverfahren**
-(1) Die Bürgermeisterin oder der Bürgermeister hat die Absicht der Aufstellung eines Flächenwidmungsplanes in der Gemeinde ortsüblich kundzumachen und gleichzeitig die Aufforderung ergehen zu lassen, geplante Grundteilungen und Bauvorhaben binnen Monatsfrist bekannt zu geben, damit diese nach Möglichkeit bei der Planerstellung berücksichtigt werden können. Sofern die Gemeinde über eine solche verfügt, ist die Absicht der Aufstellung eines Flächenwidmungsplanes auch auf der Homepage der Gemeinde bekannt zu geben. Gleichzeitig ist das Amt der Burgenländischen Landesregierung von der beabsichtigten Aufstellung eines Flächenwidmungsplanes in Kenntnis zu setzen.
+(1) Die Bürgermeisterin oder der Bürgermeister hat die Absicht der Aufstellung eines Flächenwidmungsplanes in der Gemeinde ortsüblich kundzumachen und gleichzeitig die Aufforderung ergehen zu lassen, geplante Bauvorhaben binnen Monatsfrist bekannt zu geben, damit diese nach Möglichkeit bei der Planerstellung berücksichtigt werden können. Sofern die Gemeinde über eine solche verfügt, ist die Absicht der Aufstellung eines Flächenwidmungsplanes auch auf der Homepage der Gemeinde bekannt zu geben. Gleichzeitig ist das Amt der Burgenländischen Landesregierung von der beabsichtigten Aufstellung eines Flächenwidmungsplanes in Kenntnis zu setzen.
 (2) Der Flächenwidmungsplan ist vom Gemeinderat zu beschließen. Nach erfolgtem Gemeinderatsbeschluss ist der Flächenwidmungsplan zur allgemeinen Einsicht im Gemeindeamt durch sechs Wochen öffentlich aufzulegen. Die öffentliche Auflage ist durch ortsübliche Kundmachung und, sofern die Gemeinde über eine solche verfügt, auch auf der Homepage der Gemeinde bekannt zu geben. Dem Amt der Burgenländischen Landesregierung ist die öffentliche Auflage, unter Anschluss des Flächenwidmungsplanes samt den erforderlichen Erläuterungen, der Kundmachung und der Unterlagen betreffend den Gemeinderatsbeschluss unverzüglich mitzuteilen. Auch die angrenzenden Gemeinden sind von der Auflage zu informieren.
 (3) Die im Rahmen des Verfahrens befassten Amtssachverständigen haben ihre Stellungnahmen oder Gutachten binnen sechs Wochen abzugeben. Sie haben ihre Stellungnahmen oder Gutachten jedoch spätestens bis zum Ende der Auflagefrist abzugeben, wenn
 - 1. die Kundmachung samt der in Abs. 2 genannten Unterlagen spätestens am ersten Tag der Auflage dem Amt der Burgenländischen Landesregierung übermittelt werden und
@@ -746,12 +778,12 @@ Vorbehaltsflächen ausgewiesen werden.
 (10) Das Vereinfachte Verfahren nach den Abs. 1 bis 5 ist nicht bei Änderungen des Flächenwidmungsplanes anzuwenden, die dem Verfahren einer Umweltprüfung unterliegen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"LBG40024717","since":"2022-06-11","amended_by":"LGBl. Nr. 42/2022"} -->
+<!-- {"label":"§ 45","id":"LBG40025554","since":"2023-05-03","amended_by":"LGBl. Nr. 34/2023"} -->
 
 **§ 45**
 **Wirkung des Flächenwidmungsplanes**
 (1) Der genehmigte Flächenwidmungsplan hat neben der Wirkung auf den Bebauungsplan (Teilbebauungsplan) auch die Folge, dass Baubewilligungen nach dem Bgld. BauG sowie Bewilligungen von sonstigen sich auf das Gemeindegebiet auswirkenden Maßnahmen auf Grund landesgesetzlicher Vorschriften nur zulässig sind, wenn sie der nach § 32 Abs. 2 zu verordnenden Widmung oder der nach § 32 Abs. 3 zu verordnenden Kenntlichmachung nicht widersprechen. Das Fehlen von Kenntlichmachungen gemäß § 32 Abs. 3 steht Bewilligungen nicht entgegen.
-(2) In Aufschließungsgebieten (§ 33 Abs. 2 §§ 33a und 40a) sind Bewilligungen nach Abs. 1 erst zulässig, wenn der Gemeinderat durch Verordnung feststellt, dass die Erschließung durch Straßen und Versorgungsleitungen gesichert ist.
+(2) In Aufschließungsgebieten (§ 33 Abs. 2 §§ 33a und 40a) sind Bewilligungen nach Abs. 1 erst zulässig, wenn der Gemeinderat durch Verordnung feststellt, dass die Erschließung durch Straßen und Versorgungsleitungen gesichert ist oder Mängel in der Grundstücksstruktur beseitigt wurden.
 (3) In Vorbehaltsflächen (§ 41) dürfen nur Maßnahmen bewilligt werden, die dem Zweck des Vorbehaltes entsprechen.
 (4) Baumaßnahmen in Verkehrsflächen, Grünflächen gemäß § 40 Abs. 3 und sonstigen Grünflächen sind zulässig, wenn sie für die der Flächenwidmung entsprechende Nutzung notwendig sind. Weiters ist in Grünflächen und in Verkehrsflächen die Errichtung von flächenmäßig nicht ins Gewicht fallenden im Zusammenhang mit der Wasser- und Energieversorgung, der Abwasserentsorgung, dem Fernmelde- und Sendewesen oder dem Sicherheitswesen erforderlichen Anlagen sowie von zeitlich befristet errichteten Bauten zulässig. Ebenso sind Maßnahmen zur Erhaltung oder Verbesserung des Naturhaushaltes (zB Biotope) zulässig.
 (5) Die Notwendigkeit im Sinne des Abs. 4 ist dann anzunehmen, wenn nachgewiesen ist, dass
@@ -763,46 +795,68 @@ Vorbehaltsflächen ausgewiesen werden.
 (7) Genehmigungen zur Wiedererrichtung von Bauwerken, die sich nicht auf einer dafür erforderlichen Flächenwidmung befunden haben, aber ursprünglich rechtmäßig errichtet und durch Einwirkung von höherer Gewalt untergegangen sind, können in unveränderter Größe, Form, Ausgestaltung sowie mit demselben Verwendungszweck unabhängig von der aktuellen Flächenwidmung erteilt werden.
 
 ## § 46
-<!-- {"label":"§ 46","id":"LBG40021155","since":"2019-08-01"} -->
+<!-- {"label":"§ 46","id":"LBG40025555","since":"2023-05-03","amended_by":"LGBl. Nr. 34/2023"} -->
 
 **§ 46**
 **Bebauungsplan und Teilbebauungsplan**
 (1) Die Aufstellung eines Bebauungsplanes (Teilbebauungsplanes) ist nur auf der Grundlage eines rechtswirksamen Flächenwidmungsplanes zulässig.
 (2) Der Gemeinderat kann die Einzelheiten der Bebauung der durch den Flächenwidmungsplan als Bauland, Grünflächen gemäß § 40 Abs. 2 und 3 oder Vorbehaltsflächen gewidmeten Teile des Gemeindegebietes durch den Bebauungsplan oder hinsichtlich einzelner Gebiete des Baulandes, der Grünflächen gemäß § 40 Abs. 2 und 3 oder der Vorbehaltsflächen durch einen Teilbebauungsplan festlegen.
 (3) Der Bebauungsplan (Teilbebauungsplan) darf dem Flächenwidmungsplan nicht widersprechen und hat die Bebauung derart festzulegen, dass sie der jeweiligen Widmung des Flächenwidmungsplanes entspricht und den Bedürfnissen des Verkehrs Rechnung trägt. Ein Teilbebauungsplan muss mit den Teilbebauungsplänen der angrenzenden Gebiete in Einklang stehen.
-(4) Bei der Aufstellung der Bebauungspläne (Teilbebauungspläne) ist die räumliche Verteilung der Gebäude und Einrichtungen nach Möglichkeit so festzulegen, dass eine gegenseitige Beeinträchtigung vermieden wird. Auf die Erfordernisse der Feuersicherheit, des Zivilschutzes, der Hygiene und auf ein ausreichendes Maß an Licht, Luft und Sonne ist Rücksicht zu nehmen.
-(5) Der Bebauungsplan (Teilbebauungsplan) besteht aus dem Wortlaut der Verordnung und aus der graphischen Darstellung.
+(4) Bei der Aufstellung der Bebauungspläne (Teilbebauungspläne) ist die räumliche Verteilung der Gebäude und Einrichtungen nach Möglichkeit so festzulegen, dass eine gegenseitige Beeinträchtigung vermieden wird. Auf ein ausreichendes Maß an Licht, Luft und Sonne ist Rücksicht zu nehmen. Gleichzeitig sind den Gedanken der Stärkung der Stadt- und Ortskerne, der Ressourcenschonung und dem Landschaftsschutz Rechnung zu tragen.
+(5) Der Bebauungsplan (Teilbebauungsplan) besteht aus dem Wortlaut der Verordnung und aus der graphischen Darstellung. Dem Bebauungsplan sind schriftliche Erläuterungen, denen jedoch keine rechtliche Verbindlichkeit zukommt, anzufügen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"LBG40021156","since":"2019-08-01"} -->
+<!-- {"label":"§ 47","id":"LBG40025556","since":"2023-05-03","amended_by":"LGBl. Nr. 34/2023"} -->
 
 **§ 47**
 **Inhalt des Bebauungsplanes (Teilbebauungsplanes)**
 (1) Durch den Bebauungsplan (Teilbebauungsplan) sind folgende Einzelheiten festzulegen:
-- 1. der Verlauf und die Breite (Regelprofile) der Verkehrsflächen;
-- 2. Straßenfluchtlinien, das sind die Grenzlinien zwischen öffentlichen Verkehrsflächen und den übrigen Grundstücken;
-- 3. die Baulinien, das sind die für jeden Bauplatz festzulegenden Grenzlinien, innerhalb derer Gebäude errichtet werden dürfen;
-- 4. die Bebauungsweisen, das heißt die Anordnung der Gebäude zu den Grenzen des Bauplatzes;
-- 5. die maximalen Gebäudehöhen (Geschoßanzahl);
-- 6. allgemeine Bestimmungen über die äußere Gestaltung der Gebäude;
-- 7. die bauliche Ausnutzung der Bauplätze.
+- 1. die Straßenfluchtlinien, das sind die Grenzlinien zwischen öffentlichen Verkehrsflächen oder sonstigen Erschließungsstraßen und -wegen und den übrigen Grundstücken,
+- 2. die Baulinien, das sind die für jeden Bauplatz festzulegenden Grenzlinien, innerhalb derer Gebäude errichtet werden dürfen,
+- 3. die Bebauungsweisen, das heißt die Anordnung der Gebäude zu den Grenzen des Bauplatzes,
+- 4. die maximalen Gebäudehöhen (Geschoßanzahl),
+- 5. die allgemeinen Bestimmungen über die äußere Gestaltung der Gebäude,
+- 6. die bauliche Ausnutzung der Bauplätze,
+- 7. die Lage oder das prozentuelle Ausmaß der innerhalb des Baulandes gelegenen Grünflächen und unversiegelten Freiflächen für Erholungs- und Spielzwecke sowie deren Ausgestaltung.
 (2) Im Bebauungsplan (Teilbebauungsplan) können weiters festgelegt werden:
-- 1. Baulinien, an die bei Bebauung des Bauplatzes angebaut werden muss (zwingende Baulinien);
-- 2. die Darstellung der innerhalb des Baulandes gelegenen Grünflächen, zB für Kleinkinder- und Kinderspielplätze, Sitzplätze und dgl.;
-- 3. die Lage der Versorgungsleitungen und der Kanalisationsanlagen;
-- 4. die Zahl, Lage und Ausgestaltung der Grundstückseinfahrten;
-- 5. die Zahl, Lage, Art und Gestaltung von privaten Abstellanlagen;
-- 6. die Ausmaße der Bauplätze einschließlich Zahl der darauf zulässigen Wohneinheiten;
-- 7. die Errichtung und Gestaltung von Einfriedungen, Werbemaßnahmen und sonstigen, nicht mit einem Haupt- oder Nebengebäude in Verbindung stehenden Maßnahmen und Bauwerken;
-- 8. besondere Bestimmungen über Firstrichtung, Dachneigung und dgl.
+- 1. der Verlauf und die Breite (Regelprofile) der Verkehrsflächen,
+- 2. die Baulinien, an die bei Bebauung des Bauplatzes angebaut werden muss (zwingende Baulinien),
+- 3. die minimalen Gebäudehöhen (Geschoßanzahl),
+- 4. die Ausmaße der Bauplätze einschließlich der Zahl der darauf zulässigen Wohneinheiten,
+- 5. die unterirdische bauliche Ausnutzung der Bauplätze,
+- 6. die Zahl, Lage und Ausgestaltung der Grundstückseinfahrten,
+- 7. die Zahl, Lage, Art und Gestaltung von Abstellanlagen,
+- 8. die Errichtung und Gestaltung von Einfriedungen, Werbemaßnahmen und sonstigen, nicht mit einem Haupt- oder Nebengebäude in Verbindung stehenden Maßnahmen und Bauwerken,
+- 9. die Bestimmungen hinsichtlich Geländeveränderungen, Steinschlichtungen sowie Stützmauern,
+- 10. besondere Bestimmungen über Firstrichtung, Dachneigung und dgl.,
+- 11. die Lage der Versorgungsleitungen und der Kanalisationsanlagen.
+(3) Bei der Festsetzung der Baulinien ist darauf zu achten, dass bei Straßenkreuzungen und Straßeneinmündungen die Sichtverhältnisse für Verkehrsteilnehmer durch Bauwerke möglichst wenig beeinträchtigt werden.
+
+## § 47a
+<!-- {"label":"§ 47a","id":"LBG40025563","since":"2023-05-03","amended_by":"LGBl. Nr. 34/2023"} -->
+
+**§ 47a**
+**Inhalt des Bebauungsplanes (Teilbebauungsplanes) für Grünflächen**
+(1) Durch den Bebauungsplan (Teilbebauungsplan) sind folgende Inhalte festzulegen:
+- 1. die Baulinien, das sind jene festzulegenden Grenzlinien, innerhalb derer Gebäude errichtet werden dürfen,
+- 2. die Bebauungsweisen,
+- 3. die maximalen Gebäudehöhen (Geschoßanzahl),
+- 4. allgemeine Bestimmungen über die äußere Gestaltung der Gebäude,
+- 5. die maximale verbaute Fläche.
+(2) Im Bebauungsplan (Teilbebauungsplan) können weiters festgelegt werden:
+- 1. die Baulinien, an die bei Bebauung angebaut werden muss (zwingende Baulinien),
+- 2. die Zahl, Lage und Ausgestaltung der Grundstückseinfahrten,
+- 3. die Zahl, Lage, Art und Gestaltung von Abstellanlagen,
+- 4. die Bestimmungen hinsichtlich Geländeveränderungen, Steinschlichtungen sowie Stützmauern,
+- 5. besondere Bestimmungen über Firstrichtung, Dachneigung und dgl.
 (3) Bei der Festsetzung der Baulinien ist darauf zu achten, dass bei Straßenkreuzungen und Straßeneinmündungen die Sichtverhältnisse für Verkehrsteilnehmer durch Bauwerke möglichst wenig beeinträchtigt werden.
 
 ## § 48
-<!-- {"label":"§ 48","id":"LBG40021157","since":"2019-08-01"} -->
+<!-- {"label":"§ 48","id":"LBG40025557","since":"2023-05-03","amended_by":"LGBl. Nr. 34/2023"} -->
 
 **§ 48**
 **Verfahren**
-(1) Die Bürgermeisterin oder der Bürgermeister hat die Absicht der Aufstellung eines Bebauungsplanes (Teilbebauungsplanes) in der Gemeinde ortsüblich kundzumachen und gleichzeitig die Aufforderung ergehen zu lassen, geplante Grundteilungen und Bauvorhaben binnen Monatsfrist bekannt zu geben, damit diese nach Möglichkeit bei der Planerstellung berücksichtigt werden können. Sofern die Gemeinde über eine solche verfügt, ist die Absicht der Aufstellung eines Bebauungsplanes (Teilbebauungsplanes) auch auf der Homepage der Gemeinde bekannt zu geben. Gleichzeitig ist das Amt der Burgenländischen Landesregierung von der beabsichtigten Aufstellung eines Bebauungsplanes (Teilbebauungsplanes) in Kenntnis zu setzen.
+(1) Die Bürgermeisterin oder der Bürgermeister hat die Absicht der Aufstellung eines Bebauungsplanes (Teilbebauungsplanes) in der Gemeinde ortsüblich kundzumachen und gleichzeitig die Aufforderung ergehen zu lassen, geplante Bauvorhaben binnen Monatsfrist bekannt zu geben, damit diese nach Möglichkeit bei der Planerstellung berücksichtigt werden können. Sofern die Gemeinde über eine solche verfügt, ist die Absicht der Aufstellung eines Bebauungsplanes (Teilbebauungsplanes) auch auf der Homepage der Gemeinde bekannt zu geben. Gleichzeitig ist das Amt der Burgenländischen Landesregierung von der beabsichtigten Aufstellung eines Bebauungsplanes (Teilbebauungsplanes) in Kenntnis zu setzen.
 (2) Der Entwurf des Bebauungsplanes (Teilbebauungsplanes) ist vor Beschlussfassung durch sechs Wochen im Gemeindeamt (Magistrat) zur allgemeinen Einsicht aufzulegen. Die Auflage ist durch ortsübliche Kundmachung bekannt zu geben und dem Amt der Burgenländischen Landesregierung unter Anschluss einer Plandarstellung samt den erforderlichen Erläuterungen unverzüglich mitzuteilen.
 (3) Jedermann ist berechtigt, innerhalb der Auflagefrist begründete schriftliche Erinnerungen vorzubringen. Auf die Bestimmungen dieses Absatzes ist in der Kundmachung (Abs. 2) ausdrücklich hinzuweisen.
 (4) Der Bebauungsplan (Teilbebauungsplan) ist vom Gemeinderat zu beschließen, wobei die rechtzeitig vorgebrachten Erinnerungen in die Beratungen einzubeziehen sind.
@@ -829,15 +883,15 @@ Vorbehaltsflächen ausgewiesen werden.
 (5) Der Gemeinderat kann den Bebauungsplan (Teilbebauungsplan) in begründeten Fällen (zB Widerspruch zum Baurecht, nicht mehr zeitgemäß, nicht bedarfsgerecht) mit Verordnung aufheben. Eine solche Verordnung ist der Landesregierung unverzüglich mitzuteilen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"LBG40023593","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
+<!-- {"label":"§ 50","id":"LBG40025558","since":"2023-05-03","amended_by":"LGBl. Nr. 34/2023"} -->
 
 **§ 50**
 **Bebauungsrichtlinien**
-(1) Sofern kein Bebauungsplan oder Teilbebauungsplan vorliegt, hat der Gemeinderat die Grundsätze der Bebauung mit Verordnung durch Bebauungsrichtlinien festzulegen.
+(1) Sofern kein Bebauungsplan oder Teilbebauungsplan vorliegt, hat der Gemeinderat für die durch den Flächenwidmungsplan als Bauland gewidmeten Teile des Gemeindegebietes oder hinsichtlich einzelner Gebiete des Baulandes die Grundsätze der Bebauung mit Verordnung durch Bebauungsrichtlinien festzulegen. Weiters kann der Gemeinderat die Grundsätze der Bebauung für Grünflächen gemäß § 40 Abs. 2 und 3 festlegen.
 (2) Die Bebauungsrichtlinien dürfen dem Flächenwidmungsplan nicht widersprechen und haben überdies dem Charakter der jeweiligen Widmung zu entsprechen. Bei der Erlassung der Bebauungsrichtlinien ist darauf zu achten, dass Beeinträchtigungen der Nachbarinnen und Nachbarn vermieden werden.
 (3) Die Bebauungsrichtlinien haben zu beinhalten:
-- 1. die Bebauungsweise,
-- 2. die Baulinie,
+- 1. die Bebauungsweisen, das heißt die Anordnung der Gebäude zu den Grenzen des Bauplatzes,
+- 2. die Baulinien, das sind die für jeden Bauplatz festzulegenden Grenzlinien, innerhalb derer Gebäude errichtet werden dürfen,
 - 3. die maximalen Gebäudehöhen (Geschoßanzahl),
 - 4. allgemeine Bestimmungen über die äußere Gestaltung der Gebäude und
 - 5. die bauliche Ausnutzung der Bauplätze.
@@ -854,13 +908,13 @@ Vorbehaltsflächen ausgewiesen werden.
 (2) Bescheide, die gegen Abs. 1 oder gegen § 35 verstoßen, leiden an einem mit Nichtigkeit bedrohten Fehler. Eine Nichtigerklärung ist nur innerhalb von zwei Jahren nach Rechtskraft der Baubewilligung möglich.
 
 ## § 52
-<!-- {"label":"§ 52","id":"LBG40023594","since":"2021-05-06","amended_by":"LGBl. Nr. 27/2021"} -->
+<!-- {"label":"§ 52","id":"LBG40025559","since":"2023-05-03","amended_by":"LGBl. Nr. 34/2023"} -->
 
 **§ 52**
 **Befristete Bausperre**
 (1) Wurde die Absicht der Aufstellung eines Flächenwidmungsplanes, eines Bebauungsplanes (Teilbebauungsplanes) oder einer Bebauungsrichtlinie ortsüblich kundgemacht oder die beabsichtigte Änderung eines Flächenwidmungsplanes, eines Bebauungsplanes (Teilbebauungsplanes) oder einer Bebauungsrichtlinie dem Amt der Burgenländischen Landesregierung zur Kenntnis gebracht, so hat der Gemeinderat, wenn dies zur Sicherung der späteren Durchführung des aufzustellenden Planes notwendig ist, für das Gemeindegebiet oder für Teile desselben durch Verordnung eine Bausperre zu erlassen. Diese Verordnung ist von der Bürgermeisterin oder vom Bürgermeister nach den Bestimmungen des § 82 der Bgld. GemO 2003 bzw. des § 80 des EisStR 2003 bzw. des § 79 des Ruster StR 2003 kundzumachen und tritt nach Ablauf des Tages ihrer Kundmachung in Kraft.
 (2) Die Bausperre verliert mit dem Inkrafttreten des Planes, spätestens aber zwei Jahre nach ihrer Erlassung die Wirksamkeit. Sie kann vor ihrem Ablauf zur Sicherung der Planungsvorhaben noch einmal um ein Jahr verlängert werden. Sie ist früher außer Kraft zu setzen, wenn die Voraussetzungen für ihre Erlassung weggefallen sind.
-(3) Während der Bausperre dürfen in dem betreffenden Gebiet Baubewilligungen grundsätzlich nicht erteilt werden. Ausnahmen von diesem Verbot sind nur zulässig, wenn der Gemeinderat nach Anhörung wenigstens einer oder eines Sachverständigen feststellt, dass die beantragte Grundteilung oder das Bauvorhaben die beabsichtigte Gesamtgestaltung innerhalb der Gemeinde nicht beeinträchtigt und einem allenfalls bestehenden Flächenwidmungsplan nicht widerspricht.
+(3) Während der Bausperre dürfen in dem betreffenden Gebiet Baubewilligungen grundsätzlich nicht erteilt werden. Ausnahmen von diesem Verbot sind nur zulässig, wenn der Gemeinderat nach Anhörung wenigstens einer oder eines Sachverständigen feststellt, dass das Bauvorhaben die beabsichtigte Gesamtgestaltung innerhalb der Gemeinde nicht beeinträchtigt und einem allenfalls bestehenden Flächenwidmungsplan nicht widerspricht.
 
 ## § 53
 <!-- {"label":"§ 53","id":"LBG40021162","since":"2019-08-01"} -->
@@ -906,7 +960,7 @@ Die Verordnung besteht aus dem Wortlaut und der planlichen Darstellung. Ist vor 
 (6) Die Landesregierung hat den Betrag gemäß Abs. 5 entsprechend den Änderungen des von der Statistik Austria verlautbarten Verbraucherpreisindex 2020 oder eines an dessen Stelle tretenden Index neu festzusetzen, wenn die Änderung des Index seit der letzten Festsetzung mindestens 5% beträgt. Dabei sind Beträge ab einschließlich 0,5 Cent auf den nächsten vollen Centbetrag aufzurunden und Beträge unter 0,5 Cent abzurunden.
 
 ## § 53c
-<!-- {"label":"§ 53c","id":"LBG40024723","since":"2022-09-01","amended_by":"LGBl. Nr. 42/2022"} -->
+<!-- {"label":"§ 53c","id":"LBG40025560","since":"2023-05-03","amended_by":"LGBl. Nr. 34/2023"} -->
 
 **§ 53c**
 **Windkraftanlagen**
@@ -918,6 +972,7 @@ Die Verordnung besteht aus dem Wortlaut und der planlichen Darstellung. Ist vor 
 - 1. Mindestabstände zu geschlossenen Siedlungsgebieten, wobei zum geschlossenen Wohnbauland (§ 33 Abs. 3) ein Mindestabstand von 1 200 m einzuhalten ist;
 - 2. maximal zulässige Gesamthöhen.
 (6) Die Errichtung und der Betrieb von Windkraftanlagen in Vorrangzonen stellen ein vorrangiges öffentliches Interesse dar.
+(7) Die Errichtung und der Betrieb von Klein- und Kleinstwindkraftanlagen ist nur auf Flächen außerhalb des Ortsgebietes zulässig, die als Bauland-Betriebsgebiet oder Bauland-Industriegebiet gewidmet sind.
 
 ## § 54
 <!-- {"label":"§ 54","id":"LBG40021163","since":"2019-08-01"} -->
@@ -938,7 +993,7 @@ Die Verordnung besteht aus dem Wortlaut und der planlichen Darstellung. Ist vor 
 (2) Soweit Maßnahmen, die in die Zuständigkeit der Bezirksverwaltungsbehörden fallen, sich auf Sprengel mehrerer Bezirksverwaltungsbehörden beziehen, geht die Zuständigkeit auf die Landesregierung über.
 
 ## § 56
-<!-- {"label":"§ 56","id":"LBG40024720","since":"2022-06-11","amended_by":"LGBl. Nr. 42/2022"} -->
+<!-- {"label":"§ 56","id":"LBG40025561","since":"2023-05-03","amended_by":"LGBl. Nr. 34/2023"} -->
 
 **§ 56**
 **Übergangsbestimmungen**
@@ -955,6 +1010,7 @@ Die Verordnung besteht aus dem Wortlaut und der planlichen Darstellung. Ist vor 
 (11) Flächenidente Änderungen von Photovoltaikanlagen im Sinne des § 53a Abs. 4 sind auch dann zulässig, wenn sie sich nicht in einer verordneten Eignungszone befinden.
 (12) Auf zum Zeitpunkt des Inkrafttretens von überörtlichen Entwicklungsprogrammen oder Eignungszonen bereits gewidmeten Flächen dürfen der Widmung entsprechende Anlagen auch dann errichtet, betrieben und abgeändert werden, wenn sie nicht vom räumlichen Geltungsbereich des überörtlichen Entwicklungsprogrammes oder der Eignungszone umfasst sind.
 (13) Abweichend von § 53b Abs. 4 entsteht der Abgabeanspruch für bereits errichtete Windkraftanlagen (§ 53b Abs. 5 Satz 3) mit dem Inkrafttreten der Novelle LGBl. Nr. 42/2022 und wird erstmals drei Monate nach Ablauf des Monates von dessen Inkrafttreten fällig. Die Höhe dieser Abgabe ist für das Jahr 2022 anteilsmäßig in Bezug zum Jahresbetrag gemäß § 53b Abs. 5 nur für den nach dem Inkrafttreten des Gesetzes verbleibenden Zeitraum festzusetzen.
+(14) Für Verfahren über Einkaufszentren im Sinne des § 37 Abs. 2 des Burgenländischen Raumplanungsgesetzes 2019 - Bgld. RPG 2019, die bis 30. Juni 2023 anhängig gemacht werden und für die bereits erhebliche Investitionen für die Errichtung der Infrastruktur getätigt wurden, sind die Bestimmungen des § 37 Burgenländischen Raumplanungsgesetz 2019, in der Fassung des Gesetzes LGBl. Nr. 90/2022, anzuwenden.
 
 ## § 57
 <!-- {"label":"§ 57","id":"LBG40024323","since":"2021-12-29","amended_by":"LGBl. Nr. 95/2021"} -->
@@ -975,7 +1031,7 @@ Durch das vorliegende Gesetz werden folgende Richtlinien der Europäischen Gemei
 Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/EU über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, der Kommission und der Bestimmungen der Richtlinie 2006/123/EG über Dienstleistungen im Binnenmarkt, ABl. Nr. L 376 vom 27.12.2006 S. 36 des Europäischen Parlaments und des Rates notifiziert (Notifikationsnummer 2019/116/A).
 
 ## § 59
-<!-- {"label":"§ 59","id":"LBG40025157","since":"2022-11-24","amended_by":"LGBl. Nr. 90/2022"} -->
+<!-- {"label":"§ 59","id":"LBG40025562","since":"2023-05-03","amended_by":"LGBl. Nr. 34/2023"} -->
 
 **§ 59**
 **Inkrafttreten, Außerkrafttreten**
@@ -986,3 +1042,5 @@ Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/E
 (5) Das Inhaltsverzeichnis, § 1 Abs. 2, § 13 Abs. 1, § 20 Abs. 2, §§ 21a, 24a Abs. 2 und 5, §§ 36, 45 Abs. 1, § 53a Abs. 2, 4 und 5, § 53b Abs. 1, 2, 5 und 6, § 56 Abs. 9, 11 und 12 in der Fassung des Gesetzes LGBl. Nr. 42/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (6) § 53c in der Fassung des Gesetzes LGBl. Nr. 42/2022 tritt mit 1. September 2022 in Kraft.
 (7) § 53a Abs. 4 in der Fassung des Gesetzes LGBl. Nr. 90/2022 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(8) Das Inhaltsverzeichnis, § 23 Abs. 3, § 24 Abs. 3, § 24a Abs. 14, § 24b Abs. 5, § 33 Abs. 3, §§ 33a, 37, 38, 40a, 42 Abs. 1, § 45 Abs. 2, § 46 Abs. 4 und 5, §§ 47, 47a, 48 Abs. 1, § 50 Abs. 1 und 3, § 52 Abs. 3, § 53c Abs. 7 und § 56 Abs. 14 in der Fassung des Gesetzes LGBl. Nr. 34/2023 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfällt § 33 Abs. 4.
+(9) § 24a Abs. 2 Z 9 lit. a und lit. b, Abs. 3, 4, 11 bis 13 in der Fassung des Gesetzes LGBl. Nr. 34/2023 treten mit 1. Jänner 2022 in Kraft.
