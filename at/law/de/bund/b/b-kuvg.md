@@ -3172,10 +3172,10 @@ Anm. 2: Art. 4 Z 3 BGBl. I Nr. 28/2021 lautet: „In den §§ 258 Abs. 2a und 3 
 (4) § 258 Abs. 2a in der Fassung der Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2020 tritt mit 1. Juni 2020 in Kraft und ist auf COVID-19-Risiko-Atteste anzuwenden, die ab diesem Zeitpunkt ausgestellt werden.
 
 ## § 261
-<!-- {"label":"§ 261","id":"NOR40231475","since":"2021-02-08","amended_by":"BGBl. I Nr. 36/2021"} -->
+<!-- {"label":"§ 261","id":"NOR40253533","since":"2023-05-05","amended_by":"BGBl. I Nr. 69/2023"} -->
 
 **COVID19-Test im niedergelassenen Bereich**
-§ 261. (1) Die im niedergelassenen Bereich tätigen Vertragsärztinnen und Vertragsärzte bzw. Vertragsgruppenpraxen sowie die selbständigen Vertragsambulatorien für Labormedizin sind für die Dauer der durch die WHO ausgerufenen COVID-19-Pandemie unter den in der Verordnung nach Abs. 3 genannten Voraussetzungen berechtigt, Tests für den Nachweis des Vorliegens einer Infektion mit SARS-CoV-2 (COVID-19-Test) durchzuführen.
+§ 261. (1) Die im niedergelassenen Bereich tätigen Vertragsärztinnen und Vertragsärzte bzw. Vertragsgruppenpraxen sowie die selbständigen Vertragsambulatorien für Labormedizin sind unter den in der Verordnung nach Abs. 3 genannten Voraussetzungen berechtigt, Tests für den Nachweis des Vorliegens einer Infektion mit SARS-CoV-2 (COVID-19-Test) durchzuführen.
 (2) Die Versicherungsanstalt hat für die Durchführung eines COVID-19-Tests nach Abs. 1 für die Probenentnahme samt Material bzw. für die Auswertung der Probe sowie für die jeweilige Dokumentation jeweils ein pauschales Honorar zu bezahlen. Zuzahlungen der Patientinnen und Patienten sind unzulässig. Der Bund hat der Versicherungsanstalt die ausgewiesenen tatsächlichen Kosten für diese Honorare aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
 (3) Nähere Bestimmungen über die Durchführung von COVID-19-Tests im genannten Bereich, insbesondere über die konkreten Voraussetzungen, die Art der Tests, sowie die Höhe der Honorare für die erbrachten Leistungen nach Abs. 2 sind durch Verordnung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz festzulegen.
 
