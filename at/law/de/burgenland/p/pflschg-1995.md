@@ -120,12 +120,12 @@ entgegenzunehmen und darüber zu verfügen. Im Rahmen dieser Teilrechtsfähigkei
 (5) Mit Genehmigung der Bildungsdirektion kann eine Tagesbetreuung auch ab einer niedrigeren Eröffnungszahl als im Abs. 4 festgelegt eingerichtet werden. Die Genehmigung darf nur erteilt werden, wenn dadurch die vom Bund zur Verfügung gestellten Lehrerinnen- und Lehrerstunden für die schulische Tagesbetreuung nicht überschritten werden.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"LBG40024843","since":"2022-07-09","amended_by":"LGBl. Nr. 51/2022"} -->
+<!-- {"label":"§ 7a","id":"LBG40025573","since":"2023-05-05","amended_by":"LGBl. Nr. 36/2023"} -->
 
 **§ 7a**
 **Sommerschule**
 (1) Die Sommerschule ist als Förderunterricht in der unterrichtsfreien Zeit zu verstehen. Es handelt sich um eine nicht zu beurteilende Unterrichtsveranstaltung, die zur Wiederholung und Vertiefung von Lehrinhalten eines oder mehrerer vergangener Unterrichtsjahre, zur Vorbereitung auf ein kommendes Schuljahr, zur Vorbereitung der Aufnahme in eine andere Schulart, zur Vorbereitung oder Durchführung eines nationalen oder internationalen Wettbewerbs sowie zur Vorbereitung auf eine abschließende Prüfung dient.
-(2) Die Durchführung von Förderunterricht in der unterrichtsfreien Zeit gemäß Abs. 1 (Sommerschule), die klassen-, schulstufen- und schulstandortübergreifend erfolgen kann, bedarf der Zustimmung der Bildungsdirektion und des Schulerhalters. Die Bildungsdirektion darf die Zustimmung nur erteilen, wenn zumindest sechs Schülerinnen oder Schüler bis zum Ende des Unterrichtsjahres angemeldet sind. Die Anzahl der Schülerinnen und Schüler einer Gruppe oder eines Kurses hat mindestens sechs und bis einschließlich der 8. Schulstufe höchstens 15 zu betragen. Der Unterricht kann entweder von Lehrpersonen oder von Lehramtsstudierenden unter Betreuung durch die Schulleitung oder die mit der Leitung der Sommerschule betrauten Lehrperson erteilt werden.
+(2) Die Durchführung von Förderunterricht in der unterrichtsfreien Zeit gemäß Abs. 1 (Sommerschule), die klassen-, schulstufen-, schulstandort- und schulartenübergreifend erfolgen kann, bedarf der Zustimmung der Bildungsdirektion und des Schulerhalters. Die Bildungsdirektion darf die Zustimmung nur erteilen, wenn zumindest sechs Schülerinnen oder Schüler bis zum Ende des Unterrichtsjahres angemeldet sind. Die Anzahl der Schülerinnen und Schüler einer Gruppe oder eines Kurses hat mindestens sechs und bis einschließlich der 8. Schulstufe höchstens 15 zu betragen. Der Unterricht kann entweder von Lehrpersonen oder von Lehramtsstudierenden unter Betreuung durch die Schulleitung oder die mit der Leitung der Sommerschule betrauten Lehrperson erteilt werden.
 (3) Die Sommerschule kann in den letzten beiden Wochen des Schuljahres durchgeführt werden.
 
 ## § 8
@@ -798,7 +798,7 @@ Die Bildungsdirektion kann zur Erprobung von Schulzeitregelungen Schulversuche d
 Die bestehenden Hauptschulen werden beginnend mit dem Schuljahr 2012/2013 nach Maßgabe des § 130a Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Gesetzes BGBl. I Nr. 129/2017, zu Neuen Mittelschulen weiterentwickelt. Dabei ist vom Fortbestand der bestehenden Schulen (Schulstandorte) auszugehen; jeweils bestehende Bewilligungen erstrecken sich fortan auf die Neue Mittelschule. Gleiches gilt für die Überleitung einer Neuen Mittelschule in eine Mittelschule mit 1. September 2020.
 
 ## § 58
-<!-- {"label":"§ 58","id":"LBG40025293","since":"2023-01-26","amended_by":"LGBl. Nr. 4/2023"} -->
+<!-- {"label":"§ 58","id":"LBG40025576","since":"2023-05-05","amended_by":"LGBl. Nr. 36/2023"} -->
 
 **§ 58**
 **Wirksamkeitsbeginn, Außerkrafttreten früherer Rechtsvorschriften**
@@ -839,19 +839,22 @@ hinsichtlich der 4. und 8. Schulstufe mit 1. September 1997,
 - 2. § 3a, § 19 Abs. 5, § 36 Abs. 1, 2 und 3, § 59 mit dem der Kundmachung folgenden Tag.
 (17) Die Änderungen des § 7a, § 48 Abs. 7, § 51 Abs. 5 sowie § 59 in der Fassung der Novelle LGBl. Nr. 51/2022 treten mit dem der Kundmachung folgenden Tag in Kraft. Im Schuljahr 2021/22 ist § 7a bereits anzuwenden. Festlegungen, die zur Vorbereitung der Sommerschule dienen, können bereits mit Ablauf des 30. Dezember 2021 getroffen werden.
 (18) § 2 Abs. 1 und 3, die Überschrift des Abschnitts III, § 37 Abs. 2, §§ 37a, 38 Abs. 12, § 39 Abs. 3, § 40 Abs. 1 sowie § 59 in der Fassung des Gesetzes LGBl. Nr. 4/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(19) In der Fassung des Gesetzes LGBl. Nr. 36/2023 treten in Kraft:
+- 1. § 7a Abs. 2 und § 59 mit dem der Kundmachung folgenden Tag;
+- 2. § 17b Abs. 2 und § 38 Abs. 3a mit 1. September 2023.
 
 ## § 59
-<!-- {"label":"§ 59","id":"LBG40025294","since":"2023-01-26","amended_by":"LGBl. Nr. 4/2023"} -->
+<!-- {"label":"§ 59","id":"LBG40025577","since":"2023-05-05","amended_by":"LGBl. Nr. 36/2023"} -->
 
 **§ 59**
 **Verweisungen**
 Soweit in diesem Landesgesetz auf Bundesgesetze verwiesen wird, sind diese, wenn nicht eine bestimmte Fassung angeführt ist, in folgender Fassung anzuwenden:
-- 1. Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2022;
-- 2. Pflichtschulerhaltungs-Grundsatzgesetz, BGBl. Nr. 163/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 232/2021;
-- 3. Landeslehrer-Dienstrechtsgesetz - LDG 1984, BGBl. Nr. 302/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2022;
+- 1. Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2022;
+- 2. Pflichtschulerhaltungs-Grundsatzgesetz, BGBl. Nr. 163/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2022;
+- 3. Landeslehrer-Dienstrechtsgesetz - LDG 1984, BGBl. Nr. 302/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 205/2022;
 - 4. Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2022;
 - 5. Schulzeitgesetz 1985, BGBl. Nr. 77/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2022;
-- 6. Schulunterrichtsgesetz - SchUG, BGBl. Nr. 472/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2022;
+- 6. Schulunterrichtsgesetz - SchUG, BGBl. Nr. 472/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 227/2022;
 - 7. Minderheiten-Schulgesetz für das Burgenland, BGBl. Nr. 641/1994, in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018.
 
 ## Art. 2
