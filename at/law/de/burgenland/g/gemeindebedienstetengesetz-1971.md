@@ -486,8 +486,17 @@ Disziplinarbehörden sind
 (3) § 154 Bgld. GemBG 2014 ist auf die dienstliche Ausbildung der Gemeindebeamtinnen und Gemeindebeamten mit der Maßgabe anzuwenden, dass an die Stelle der in § 15 Abs. 3 Bgld. GemBG 2014 vorgesehenen Verordnung die in § 11 Abs. 3 dieses Gesetzes vorgesehene Verordnung und an die Stelle der Entlohnungsgruppe gv2 (§ 154 Abs. 3 Bgld. GemBG 2014) die Verwendungsgruppe B tritt.
 (4) Auf Gemeindebeamtinnen und Gemeindebeamte der Dienstklasse VII, deren Beförderung in die Dienstklasse VII vor dem 1. Jänner 2015 wirksam geworden ist, ist § 22 in der bis zum Ablauf des 31. Dezember 2014 geltenden Fassung weiterhin anzuwenden.
 
+## § 46b
+<!-- {"label":"§ 46b","id":"LBG40025670","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
+
+**§ 46b**
+**Umsetzungshinweise**
+Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
+- 1. Richtlinie 2019/1152/EU über transparente und vorhersehbare Arbeitsbedingungen in der Europäischen Union, ABl. Nr. L 186 vom 11.07.2019 S. 105,
+- 2. Richtlinie 2019/1158/EU zur Vereinbarkeit von Beruf und Privatleben für Eltern und pflegende Angehörige und zur Aufhebung der Richtlinie 2010/18/EU, ABl. Nr. L 188 vom 12.07.2019 S. 79.
+
 ## § 47
-<!-- {"label":"§ 47","id":"LBG40025126","since":"2022-10-28","amended_by":"LGBl. Nr. 83/2022"} -->
+<!-- {"label":"§ 47","id":"LBG40025669","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
 
 **§ 47**
 **Inkrafttreten, Außerkrafttreten**
@@ -513,6 +522,7 @@ Disziplinarbehörden sind
 (9) In der Fassung des Gesetzes LGBl. Nr. 83/2022 treten in Kraft:
 - 1. § 3 Abs. 6 und § 38 Abs. 3b mit 1. November 2021,
 - 2. § 3 Abs. 7 und § 38 Abs. 3c mit dem auf die Kundmachung folgenden Kalenderquartalsbeginn.
+(10) § 46b in der Fassung des Gesetzes LGBl. Nr. 35/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG12007431","since":"1996-05-21","amended_by":"LGBl. Nr. 54/1996"} -->

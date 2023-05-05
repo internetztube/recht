@@ -270,15 +270,15 @@ Im gerichtlichen Verfahren nach den §§ 16, 21 und 28 sowie im Verwaltungsverfa
 (5) Der Kündigungs- und Entlassungsschutz gemäß den §§ 13 und 16 endet vier Wochen nach dem Ende des jeweiligen Karenzteiles.
 
 ## § 21
-<!-- {"label":"§ 21","id":"LBG40004969","since":"2005-01-01"} -->
+<!-- {"label":"§ 21","id":"LBG40025650","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
 
 **§ 21**
 **Aufgeschobene Karenz**
-(1) Die Dienstnehmerin kann mit dem Dienstgeber vereinbaren, dass sie drei Monate ihrer Karenz aufschiebt und bis zur Vollendung des siebenten Lebensjahres des Kindes verbraucht, sofern im Folgenden nicht anderes bestimmt ist. Dabei sind die dienstlichen Interessen und die Erfordernisse des Anlasses der Inanspruchnahme zu berücksichtigen. Aufgeschobene Karenz kann jedoch nur dann genommen werden, wenn die Karenz nach den §§ 19 oder 20 spätestens
+(1) Die Dienstnehmerin kann mit dem Dienstgeber vereinbaren, dass sie drei Monate ihrer Karenz aufschiebt und bis zur Vollendung des achten Lebensjahres des Kindes verbraucht, sofern im Folgenden nicht anderes bestimmt ist. Dabei sind die dienstlichen Interessen und die Erfordernisse des Anlasses der Inanspruchnahme zu berücksichtigen. Aufgeschobene Karenz kann jedoch nur dann genommen werden, wenn die Karenz nach den §§ 19 oder 20 spätestens
 - 1. mit der Vollendung des 21. Lebensmonates des Kindes,
 - 2. wenn auch der Vater aufgeschobene Karenz in Anspruch nimmt, mit der Vollendung des 18. Lebensmonates des Kindes
 geendet hat.
-(2) Ist die noch nicht verbrauchte aufgeschobene Karenz länger als der Zeitraum zwischen dem Schuleintritt und der Vollendung des siebenten Lebensjahres des Kindes oder erfolgt der Schuleintritt erst nach der Vollendung des siebenten Lebensjahres des Kindes, kann aus Anlass des Schuleintritts der Verbrauch der aufgeschobenen Karenz vereinbart werden. Die Geburt eines weiteren Kindes hindert nicht die Vereinbarung über den Verbrauch der aufgeschobenen Karenz.
+(2) Die Geburt eines weiteren Kindes hindert nicht die Vereinbarung über den Verbrauch der aufgeschobenen Karenz.
 (3) Die Absicht, aufgeschobene Karenz in Anspruch zu nehmen, ist dem Dienstgeber spätestens bis zur Vollendung des 18. Lebensmonates des Kindes bekannt zu geben. Kommt innerhalb von zwei Wochen ab Bekanntgabe keine Einigung zu Stande, kann der Dienstgeber binnen weiterer zwei Wochen wegen der Inanspruchnahme der aufgeschobenen Karenz Klage beim zuständigen Gericht einbringen, widrigenfalls die Zustimmung als erteilt gilt. Die Dienstnehmerin kann bei Nichteinigung oder im Fall der Klage bekannt geben, dass sie anstelle der aufgeschobenen Karenz Karenz bis zum zweiten Lebensjahr des Kindes in Anspruch nimmt. Gleiches gilt, wenn der Klage des Dienstgebers stattgegeben wird.
 (4) Der Beginn des aufgeschobenen Teiles der Karenz ist dem Dienstgeber spätestens drei Monate vor dem gewünschten Zeitpunkt bekannt zu geben. Kommt innerhalb von zwei Wochen ab Bekanntgabe keine Einigung zu Stande, kann die Dienstnehmerin die aufgeschobene Karenz zum gewünschten Zeitpunkt antreten, es sei denn, der Dienstgeber hat binnen weiterer zwei Wochen wegen des Zeitpunktes des Antritts der aufgeschobenen Karenz die Klage beim zuständigen Gericht eingebracht.
 (5) Unbeschadet des Ablaufs der in Abs. 3 und Abs. 4 jeweils erster Satz genannten Fristen kann aufgeschobene Karenz gewährt werden, sofern nicht zwingende dienstliche Gründe entgegenstehen.
@@ -286,7 +286,7 @@ geendet hat.
 (7) Für Dienstnehmerinnen in einem öffentlich-rechtlichen Dienstverhältnis sind Abs. 3 zweiter bis letzter Satz und Abs. 4 zweiter Satz nicht anzuwenden. Dienstnehmerinnen in einem öffentlich-rechtlichen Dienstverhältnis können die aufgeschobene Karenz zu dem von ihnen gewünschten Zeitpunkt in Anspruch nehmen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG40018211","since":"2016-10-01","amended_by":"LGBl. Nr. 65/2016"} -->
+<!-- {"label":"§ 22","id":"LBG40025651","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
 
 **§ 22**
 **Karenz der Adoptiv- oder Pflegemutter**
@@ -297,7 +297,7 @@ geendet hat.
 - 1. die Karenz nach den §§ 19 und 20 beginnt mit dem Tag der Annahme an Kindes statt oder die Übernahme in unentgeltliche Pflege oder im Anschluss an eine Karenz des Vaters, Adoptiv- oder Pflegevaters, im Falle des § 19 Abs. 3 dritter Satz auch zu einem späteren Zeitpunkt;
 - 2. beabsichtigt die Dienstnehmerin, ihre Karenz nach den §§ 19 und 20 unmittelbar ab dem Tag der Annahme an Kindes statt oder der Übernahme in unentgeltliche Pflege in Anspruch zu nehmen, hat sie Beginn und Dauer der Karenz dem Dienstgeber unverzüglich bekannt zu geben;
 - 3. ist der Zeitraum zwischen dem Tag der Annahme an Kindes statt oder der Übernahme in unentgeltliche Pflege und der Vollendung des 18. Lebensmonates des Kindes kürzer als drei Monate, so ist die Absicht, aufgeschobene Karenz in Anspruch zu nehmen, dem Dienstgeber innerhalb von drei Monaten nach dem Tag der Annahme an Kindes statt oder der Übernahme in unentgeltliche Pflege zu melden.
-(3) Nimmt die Dienstnehmerin ein Kind nach Vollendung des 18. Lebensmonates, jedoch vor Vollendung des siebenten Lebensjahres des Kindes an Kindes statt an oder nimmt sie es in der Absicht, es an Kindes statt anzunehmen, in unentgeltliche Pflege, hat die Dienstnehmerin Anspruch auf Karenz in der Dauer von sechs Monaten. Diese Karenz kann entweder einmal mit dem Vater, Adoptiv- oder Pflegevater geteilt (§ 20) oder es können drei Monate dieser Karenz aufgeschoben werden (§ 21). Im Übrigen ist Abs. 2 anzuwenden.
+(3) Nimmt die Dienstnehmerin ein Kind nach Vollendung des 18. Lebensmonates, jedoch vor Vollendung des achten Lebensjahres des Kindes an Kindes statt an oder nimmt sie es in der Absicht, es an Kindes statt anzunehmen, in unentgeltliche Pflege, hat die Dienstnehmerin Anspruch auf Karenz in der Dauer von sechs Monaten. Diese Karenz kann entweder einmal mit dem Vater, Adoptiv- oder Pflegevater geteilt (§ 20) oder es können drei Monate dieser Karenz aufgeschoben werden (§ 21). Im Übrigen ist Abs. 2 anzuwenden.
 (4) Die §§ 13 und 16 Abs. 1, 2 und 4 sind auf die Karenz nach Abs. 1 und 3 mit der Maßgabe anzuwenden, dass anstelle der Bekanntgabe der Schwangerschaft (§ 13 Abs. 2) die Mitteilung von der Annahme an Kindes statt oder von der Übernahme in unentgeltliche Pflege tritt. In beiden Fällen muss mit der Mitteilung das Verlangen auf Gewährung einer Karenz verbunden sein.
 
 ## § 23
@@ -346,13 +346,13 @@ geendet hat.
 Während einer Karenz hat der Dienstgeber die Dienstnehmerin über wichtige Geschehnisse im Landesdienst, die die Interessen der karenzierten Dienstnehmerin berühren, insbesondere organisatorische Umstrukturierungen und Weiterbildungsmaßnahmen, zu informieren.
 
 ## § 27
-<!-- {"label":"§ 27","id":"LBG40018206","since":"2016-10-01","amended_by":"LGBl. Nr. 65/2016"} -->
+<!-- {"label":"§ 27","id":"LBG40025652","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
 
 **6. Abschnitt**
 **Teilzeitbeschäftigung und Änderung der Lage der Arbeitszeit für Dienstnehmerinnen**
 **§ 27**
 **Anspruch auf Teilzeitbeschäftigung**
-(1) Die Dienstnehmerin hat einen Anspruch auf Teilzeitbeschäftigung längstens bis zur Vollendung des siebenten Lebensjahres oder einem späteren Schuleintritt des Kindes.
+(1) Die Dienstnehmerin hat einen Anspruch auf Teilzeitbeschäftigung längstens bis zur Vollendung des achten Lebensjahres.
 (2) Beginn, Dauer, Ausmaß und Lage der Teilzeitbeschäftigung sind mit dem Dienstgeber zu vereinbaren, wobei die dienstlichen Interessen und die Interessen der Dienstnehmerin zu berücksichtigen sind.
 (3) Eine Teilzeitbeschäftigung ist nicht zulässig, wenn die Dienstnehmerin infolge der Teilzeitbeschäftigung aus wichtigen dienstlichen Gründen weder im Rahmen ihres bisherigen Arbeitsplatzes noch auf einem anderen ihrer dienstrechtlichen Stellung zumindest entsprechenden Arbeitsplatz verwendet werden könnte.
 (4) Voraussetzung für die Inanspruchnahme einer Teilzeitbeschäftigung nach § 27 ist, dass die Dienstnehmerin mit dem Kind im gemeinsamen Haushalt lebt oder eine Obsorge nach den §§ 167 Abs. 2, 177 oder 177b des Allgemeinen bürgerlichen Gesetzbuchs, JGS Nr. 946/1811, gegeben ist und sich der Vater nicht gleichzeitig in Karenz befindet.
@@ -542,14 +542,17 @@ Dieses Gesetz ist in jeder Dienststelle des Landes, einer Gemeinde und eines Gem
 - 7. Zivilprozessordnung - ZPO, RGBl. Nr. 113/1895, in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2015.
 
 ## § 44
-<!-- {"label":"§ 44","id":"LBG40006113","since":"2006-02-16","amended_by":"LGBl. Nr. 9/2006"} -->
+<!-- {"label":"§ 44","id":"LBG40025653","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
 
 **§ 44**
 **Richtlinienumsetzung**
-Durch dieses Gesetz wird die Richtlinie 96/34/EG zu der von UNICE, CEEP und EGB geschlossenen Rahmenvereinbarung über Elternurlaub, ABl. Nr. L 145 vom 19.06.1996 S. 4, umgesetzt.
+Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
+- 1. Richtlinie 96/34/EG zu der von UNICE, CEEP und EGB geschlossenen Rahmenvereinbarung über Elternurlaub, ABl. Nr. L 145 vom 19.06.1996 S. 4,
+- 2. Richtlinie 2019/1152/EU über transparente und vorhersehbare Arbeitsbedingungen in der Europäischen Union, ABl. Nr. L 186 vom 11.07.2019 S. 105,
+- 3. Richtlinie 2019/1158/EU zur Vereinbarkeit von Beruf und Privatleben für Eltern und pflegende Angehörige und zur Aufhebung der Richtlinie 2010/18/EU, ABl. Nr. L 188 vom 12.07.2019 S. 79.
 
 ## § 45
-<!-- {"label":"§ 45","id":"LBG40024846","since":"2022-07-09","amended_by":"LGBl. Nr. 53/2022"} -->
+<!-- {"label":"§ 45","id":"LBG40025654","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
 
 **§ 45**
 **In-Kraft-Treten, Außer-Kraft-Treten**
@@ -563,3 +566,4 @@ Durch dieses Gesetz wird die Richtlinie 96/34/EG zu der von UNICE, CEEP und EGB 
 (8) In der Fassung des Gesetzes LGBl. Nr. 53/2022 treten in Kraft:
 - 1. das Inhaltsverzeichnis mit 10. März 2021,
 - 2. § 4a Abs. 1 und 4 mit dem der Kundmachung folgenden Tag.
+(9) § 21 Abs. 1 und 2, § 22 Abs. 3, § 27 Abs. 1 und § 44 in der Fassung des Gesetzes LGBl. Nr. 35/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.

@@ -126,7 +126,7 @@ beinhalten.
 (2) Der Gemeinderat kann Ausnahmen von den Verwendungsbeschränkungen des Abs. 1 genehmigen, wenn aus besonderen Gründen eine Beeinträchtigung dienstlicher Interessen nicht zu befürchten ist.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG40020490","since":"2019-01-01","amended_by":"LGBl. Nr. 74/2018"} -->
+<!-- {"label":"§ 11","id":"LBG40025631","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
 
 **3. Abschnitt**
 **Beginn des Dienstverhältnisses**
@@ -135,28 +135,35 @@ beinhalten.
 (1) Das Dienstverhältnis der Gemeindebediensteten wird durch Vertrag (Dienstvertrag) begründet und kann auf bestimmte Zeit oder auf unbestimmte Zeit eingegangen werden.
 (2) Das Dienstverhältnis gilt für eine bestimmte Zeit abgeschlossen, wenn es von vornherein auf die Besorgung einer bestimmten zeitlich begrenzten Arbeit, auf eine kalendermäßig bestimmte Zeit oder auf einen sonst objektiv bestimmbaren Zeitraum abgestellt ist.
 (3) Ein für eine bestimmte Zeit abgeschlossenes Dienstverhältnis kann einmal auf die Dauer von höchstens einem Jahr verlängert werden; in gleicher Weise kann auch ein der gesetzlich vorgeschriebenen Ausbildung zum Erwerb einer Berufsberechtigung dienendes Dienstverhältnis verlängert werden. Wird das Dienstverhältnis darüber hinaus fortgesetzt, so wird es von da ab so angesehen, wie wenn es von Anfang an auf unbestimmte Zeit eingegangen worden wäre. Ein zur Vertretung begründetes Dienstverhältnis kann aber für die Dauer der weiteren Vertretung jeweils verlängert werden.
-(4) Ein Dienstverhältnis auf Probe kann nur für die Höchstdauer eines Monats eingegangen werden.
+(4) Ein Dienstverhältnis auf Probe kann nur für die Höchstdauer eines Monats eingegangen werden. Im Falle der Verlängerung des Dienstverhältnisses für dieselbe Verwendung ist die Vereinbarung einer weiteren Probezeit unzulässig.
 (5) Übersteigt die gesamte Dienstzeit eines oder mehrerer mit Gemeindebediensteten zu Vertretungszwecken eingegangenen befristeten Dienstverhältnisse fünf Jahre, gilt das zuletzt eingegangene Dienstverhältnis ab diesem Zeitpunkt als unbefristetes Dienstverhältnis.
 (6) In den Fällen der Abs. 1 und 2 sind, soweit § 71 Abs. 10 nicht anderes bestimmt, Zeiten früherer befristeter und allfälliger unbefristeter Dienstverhältnisse zu einer inländischen Gebietskörperschaft oder zu einem inländischen Gemeindeverband für Ansprüche zu berücksichtigen, die sich nach der Dauer des Dienstverhältnisses richten, wenn
 - 1. zwischen der Beendigung eines solchen Dienstverhältnisses und der Aufnahme jeweils nicht mehr als drei Monate verstrichen sind und
 - 2. das jeweilige Dienstverhältnis durch Zeitablauf oder durch Kündigung seitens der Gemeinde geendet hat.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40025059","since":"2022-10-28","amended_by":"LGBl. Nr. 82/2022"} -->
+<!-- {"label":"§ 12","id":"LBG40025632","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
 
 **§ 12**
 **Dienstvertrag**
-(1) Den Gemeindebediensteten ist eine schriftliche Ausfertigung des Dienstvertrags unverzüglich nach Beginn des Dienstverhältnisses, dessen Änderungen (Nachtrag zum Dienstvertrag) spätestens einen Monat nach deren Wirksamkeitsbeginn, auszufolgen. Die Ausfertigungen sind jeweils von beiden Vertragsteilen zu unterschreiben.
-(2) Der Dienstvertrag hat jedenfalls festzusetzen:
-- 1. den Beginn des Dienstverhältnisses,
-- 1a. die Personalien der oder des Gemeindebediensteten (Vor- und Familienname, Geburtsdatum),
-- 2. die Festlegung des gesamten Gemeindegebietes als Dienstort (§ 29),
-- 3. die Benennung der Person, für die die Gemeindebediensteten zur Vertretung aufgenommen werden,
-- 4. die Art, Dauer und das Ende des Dienstverhältnisses (§ 11 Abs. 2 bis 4)
-- 5. die Beschäftigungsart, die Zuweisung des Entlohnungsschemas und der Entlohnungsgruppe,
-- 6. das Ausmaß der Beschäftigung (Vollbeschäftigung oder Teilbeschäftigung),
-- 7. die dienstliche Ausbildung, die erfolgreich zu absolvieren ist,
-- 8. dieses Gesetz und die zu seiner Durchführung erlassenen Verordnungen in der jeweils geltenden Fassung als die auf das Dienstverhältnis anzuwendenden Bestimmungen.
+(1) Den Gemeindebediensteten ist spätestens innerhalb von sieben Kalendertagen nach dem Beginn des Dienstverhältnisses und spätestens mit dem Wirksamkeitsbeginn jeder Änderung des Dienstvertrages eine schriftliche Ausfertigung des Dienstvertrages und allfälliger Nachträge zum Dienstvertrag auszufolgen oder in elektronischer Form zur Verfügung zu stellen. Eine elektronische Zurverfügungstellung ist zulässig, wenn sichergestellt ist, dass die Informationen von der oder dem Gemeindebediensteten gespeichert und ausgedruckt werden können und der Dienstgeber einen Übermittlungs- oder Empfangsnachweis erhält. Die Ausfertigung hat die Informationen gemäß Abs. 2 zu enthalten und ist von beiden Vertragsteilen zu unterschreiben.
+(2) Der Dienstgeber hat die Gemeindebediensteten jedenfalls über folgende Informationen zu unterrichten:
+- 1. Bezeichnung der Gemeinde, die den Vertrag abschließt, sowie Name und Geburtsdatum der oder des Gemeindebediensteten,
+- 2. Beginn des Dienstverhältnisses,
+- 3. ob das Dienstverhältnis auf Probe, auf bestimmte Zeit oder auf unbestimmte Zeit eingegangen wird und bei Dienstverhältnissen auf Probe die Dauer sowie bei Dienstverhältnissen auf bestimmte Zeit das Ende des Dienstverhältnisses,
+- 4. bei Dienstverhältnissen auf Probe die Bedingungen der Probezeit,
+- 5. Festlegung des gesamten Gemeindegebietes als Dienstort,
+- 6. ob und für welche Person die oder der Gemeindebedienstete zur Vertretung aufgenommen wird,
+- 7. für welche Beschäftigungsart die oder der Gemeindebedienstete aufgenommen wird und welchem Entlohnungsschema sowie welcher Entlohnungsgruppe die oder der Gemeindebedienstete zugewiesen ist,
+- 8. Ausmaß der Wochendienstzeit (Vollbeschäftigung oder Teilbeschäftigung),
+- 9. Ausmaß des jährlichen Erholungsurlaubes,
+- 10. das bei einer Kündigung des Dienstverhältnisses einzuhaltende Verfahren einschließlich der formellen Anforderungen und einzuhaltenden Fristen,
+- 11. die Bezüge, gegebenenfalls Angaben zu Nebengebühren sowie die Modalitäten der Auszahlung,
+- 12. ob und welche Grundausbildung nach § 15 bis zum Ablauf der Frist gemäß § 127 Abs. 2 Z 4 lit. a erfolgreich zu absolvieren ist,
+- 13. Identität des Sozialversicherungsträgers,
+- 14. dieses Gesetz und die zu seiner Durchführung erlassenen Verordnungen in der jeweils geltenden Fassung als auch die auf das Dienstverhältnis anzuwendenden Bestimmungen.
+(3) Die Informationen nach Abs. 2 Z 4, 9 bis 11 und 13 können durch Hinweis auf landesgesetzliche Bestimmungen und die zu deren Durchführung erlassenen Verordnungen sowie die entsprechenden sozialversicherungsrechtlichen Vorschriften in der jeweils geltenden Fassung erteilt werden; hinsichtlich der Z 11 ist jedenfalls der aufgrund der Zuordnung nach Z 7 gebührende Mindestmonatsbezug anzugeben.
+(4) Ist der Dienstgeber seiner Informationspflicht nach den vorhergehenden Bestimmungen nicht nachgekommen, ist ein Verfahren vor Gericht nur zulässig, wenn die oder der Gemeindebedienstete den Dienstgeber nachweislich aufgefordert hat, die fehlenden Informationen zur Verfügung zu stellen und dieser der Aufforderung nicht rechtzeitig nachgekommen ist. In einem Verfahren vor Gericht hat die oder der Gemeindebedienstete die Verletzung der Informationspflicht durch den Dienstgeber lediglich glaubhaft zu machen. Der Dienstgeber hat zu beweisen, dass er der Informationspflicht nachgekommen ist.
 
 ## § 13
 <!-- {"label":"§ 13","id":"LBG40016372","since":"2015-01-01"} -->
@@ -175,7 +182,7 @@ beinhalten.
 (2) Sonderverträge, die unter Nichteinhaltung der Formvorschriften des Abs. 1 oder der Zuständigkeitsvorschrift des § 134 Z 2 lit. e zustande kommen, sind gemäß § 879 Abs. 1 ABGB absolut nichtig. Forderungen der Gemeinden auf Rückzahlung von Leistungen, die auf Grund des nichtigen Sondervertrags erbracht wurden, kann die Einrede des gutgläubigen Verbrauchs (§ 72 Abs. 1) nicht entgegengehalten werden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"LBG40018057","since":"2016-09-01","amended_by":"LGBl. Nr. 52/2016"} -->
+<!-- {"label":"§ 15","id":"LBG40025633","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
 
 **4. Abschnitt**
 **Ausbildung der Gemeindebediensteten**
@@ -193,7 +200,7 @@ beinhalten.
 - 2. höchstens zwei Jahre
   - a) um Zeiten der Leistung des Präsenz- oder Ausbildungs- oder Zivildienstes,
   - b) um Zeiten eines Karenzurlaubs nach § 106 der zur Ausbildung der Gemeindebediensteten für ihre dienstliche Verwendung gewährt worden ist.
-(6) (Anm.: entfallen mit LGBl. Nr. 52/2016)
+(6) Die verpflichtende Teilnahme im Rahmen der dienstlichen Aus- und Weiterbildung ist Dienstzeit.
 
 ## § 16
 <!-- {"label":"§ 16","id":"LBG40016375","since":"2015-01-01"} -->
@@ -355,7 +362,7 @@ Bei Gefahr im Verzug haben, wenn die Vertretung durch ein anderes Organ nicht so
 (2) Auf die Versetzung und Dienstzuteilung von Bediensteten der Gemeindeverbände und Verwaltungsgemeinschaften sind die §§ 15 und 16 des Burgenländischen Landesvertragsbedienstetengesetzes 2013 - Bgld. LVBG 2013, LGBl. Nr. 57/2013, anzuwenden.
 
 ## § 29a
-<!-- {"label":"§ 29a","id":"LBG40023252","since":"2021-10-01","amended_by":"LGBl. Nr. 83/2020"} -->
+<!-- {"label":"§ 29a","id":"LBG40025634","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
 
 **§ 29a**
 **Telearbeit**
@@ -369,6 +376,7 @@ Bei Gefahr im Verzug haben, wenn die Vertretung durch ein anderes Organ nicht so
 - 3. die Zeiten der dienstlichen Erreichbarkeit während der Telearbeit und
 - 4. die Anlassfälle und Zeiten der Anwesenheitspflicht an der Dienststelle.
 (3) Telearbeit kann höchstens für die Dauer eines Jahres vereinbart werden. Verlängerungen um jeweils höchstens ein Jahr sind zulässig.
+(3a) Wird trotz Anregung der oder des Gemeindebediensteten keine entsprechende Vereinbarung nach Abs. 1 geschlossen, ist dies schriftlich zu begründen.
 (4) Die Vereinbarung von Telearbeit endet
 - 1. durch Erklärung des Dienstgebers, wenn
   - a) eine der Voraussetzungen nach Abs. 1 entfällt oder
@@ -508,7 +516,7 @@ insoweit nicht anzuwenden, als die Besonderheiten dieser Tätigkeiten einer Anwe
 (4) Abweichend von Abs. 2 Z 2 gilt für Gemeindebedienstete, zu deren Aufgabenbereich das Lenken von Dienstkraftwagen zählt, die Reisezeit im Ausmaß von 100% stets als Dienstzeit.
 
 ## § 41
-<!-- {"label":"§ 41","id":"LBG40016400","since":"2015-01-01"} -->
+<!-- {"label":"§ 41","id":"LBG40025635","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
 
 **§ 41**
 **Mehrdienstleistung**
@@ -523,11 +531,7 @@ insoweit nicht anzuwenden, als die Besonderheiten dieser Tätigkeiten einer Anwe
 - 1. im Verhältnis 1 : 1,5 in Freizeit auszugleichen oder
 - 2. nach besoldungsrechtlichen Vorschriften abzugelten oder
 - 3. im Verhältnis 1 : 1 in Freizeit auszugleichen und zusätzlich nach besoldungsrechtlichen Vorschriften abzugelten.
-(5) Auf Zeiten einer zusätzlichen Dienstleistung nach § 27 Abs. 9a Bgld. MVKG oder nach gleichartigen bundesrechtlichen Vorschriften und nach § 45 Abs. 3 dieses Gesetzes ist, soweit sie die regelmäßige Wochendienstzeit nach § 33 Abs. 2 oder 7 nicht überschreiten, Abs. 4 nicht anzuwenden. Solche Werktagsüberstunden sind je nach Anordnung
-- 1. im Verhältnis 1 : 1,25 in Freizeit auszugleichen oder
-- 2. nach besoldungsrechtlichen Vorschriften abzugelten oder
-- 3. im Verhältnis 1 : 1 in Freizeit auszugleichen und zusätzlich nach besoldungsrechtlichen Vorschriften abzugelten.
-Soweit jedoch Zeiten einer solchen Dienstleistung die regelmäßige Wochendienstzeit nach § 33 Abs. 2 oder 7 überschreiten, ist Abs. 4 anzuwenden.
+(5) (Anm.: entfallen mit LGBl. Nr. 35/2023)
 (6) Den Gemeindebediensteten ist bis zum Ende des auf den Kalendermonat der Dienstleistung folgenden Kalendermonats mitzuteilen, auf welche Werktagsüberstunden welche Abgeltungsart des Abs. 4 angewendet wird. Diese Frist kann mit Zustimmung der Gemeindebediensteten erstreckt werden.
 (7) Werktagsüberstunden außerhalb der Nachtzeit sind vor Werktagsüberstunden in der Nachtzeit (22.00 bis 6.00 Uhr) auszugleichen.
 (8) Ein Freizeitausgleich für Werktagsüberstunden ist bis zum Ende des sechsten auf den Kalendermonat der Dienstleistung folgenden Monats zulässig. Soweit nicht dienstliche Interessen entgegenstehen, kann die Frist für den Freizeitausgleich auf Antrag der Gemeindebediensteten oder mit deren Zustimmung erstreckt werden.
@@ -559,7 +563,7 @@ Diese Zeiten sind, soweit dies nicht bereits erfolgt ist, ausschließlich im Ver
 (7) Durch die Abs. 1 bis 6 und durch § 44 wird die Möglichkeit nicht beschränkt, außerhalb des Anwendungsbereiches dieser Bestimmungen dienstvertraglich eine befristete oder unbefristete Teilbeschäftigung zu vereinbaren.
 
 ## § 44
-<!-- {"label":"§ 44","id":"LBG40016403","since":"2015-01-01"} -->
+<!-- {"label":"§ 44","id":"LBG40025636","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
 
 **§ 44**
 **Herabsetzung der regelmäßigen Wochendienstzeit zur Betreuung eines Kindes**
@@ -568,13 +572,13 @@ Diese Zeiten sind, soweit dies nicht bereits erfolgt ist, ausschließlich im Ver
 - 2. eines Wahl- oder Pflegekindes oder
 - 3. eines sonstigen Kindes, für dessen Unterhalt die Gemeindebediensteten und (oder) deren Ehegattin oder Ehegatte überwiegend aufkommen,
 bis auf die Hälfte des für eine Vollbeschäftigung vorgesehenen Ausmaßes zu vereinbaren. § 43 Abs. 2 und 4 bis 7 ist anzuwenden.
-(2) Die Herabsetzung kann für die Dauer eines Jahres oder eines Vielfachen eines Jahres oder bis zum Schuleintritt des Kindes vereinbart werden. Sie endet spätestens mit dem Schuleintritt des Kindes.
+(2) Die Herabsetzung kann für die Dauer eines Jahres oder eines Vielfachen eines Jahres oder bis zur Vollendung des achten Lebensjahres des Kindes vereinbart werden. Sie endet spätestens mit der Vollendung des achten Lebensjahres des Kindes.
 (3) Eine solche Herabsetzung ist nur zulässig, wenn
-- 1. das Kind dem Haushalt der Gemeindebediensteten angehört und noch nicht schulpflichtig ist und
+- 1. das Kind dem Haushalt der Gemeindebediensteten angehört und
 - 2. die Gemeindebediensteten das Kind überwiegend selbst betreuen wollen.
 (4) Die Gemeindebediensteten haben den Antrag auf Herabsetzung der regelmäßigen Wochendienstzeit spätestens zwei Monate vor dem gewollten Wirksamkeitsbeginn zu stellen.
 (5) Abweichend von Abs. 1 und 2 ist den Gemeindebediensteten für die von Ihnen beantragte Dauer, während der sie Anspruch auf Kinderbetreuungsgeld haben, eine Herabsetzung der regelmäßigen Wochendienstzeit auch unter die Hälfte des für eine Vollbeschäftigung vorgesehenen Ausmaßes zu vereinbaren, wenn sie dies verlangen.
-(6) Abweichend von Abs. 2 und 3 ist eine Herabsetzung der regelmäßigen Wochendienstzeit zur Pflege oder Betreuung eines im gemeinsamen Haushalt lebenden behinderten Kindes, für das erhöhte Familienbeihilfe im Sinne des § 8 Abs. 4 des Familienlastenausgleichsgesetzes 1967 bezogen wird, auch nach dem Schuleintritt des Kindes oder über den Schuleintritt des Kindes hinaus zu vereinbaren, wenn sie dies verlangen. Der gemeinsame Haushalt nach Abs. 3 Z 1 besteht weiter, wenn sich das behinderte Kind nur zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält.
+(6) Abweichend von Abs. 2 und 3 ist eine Herabsetzung der regelmäßigen Wochendienstzeit zur Pflege oder Betreuung eines im gemeinsamen Haushalt lebenden behinderten Kindes, für das erhöhte Familienbeihilfe im Sinne des § 8 Abs. 4 des Familienlastenausgleichsgesetzes 1967 bezogen wird, auch nach der Vollendung des achten Lebensjahres des Kindes oder über die Vollendung des achten Lebensjahres des Kindes hinaus zu vereinbaren, wenn sie dies verlangen. Der gemeinsame Haushalt nach Abs. 3 Z 1 besteht weiter, wenn sich das behinderte Kind nur zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält.
 
 ## § 45
 <!-- {"label":"§ 45","id":"LBG40016404","since":"2015-01-01"} -->
@@ -595,11 +599,11 @@ bis auf die Hälfte des für eine Vollbeschäftigung vorgesehenen Ausmaßes zu v
 (3) Zeiten, um die sich dadurch ein ursprünglich vorgesehener Zeitraum der Herabsetzung der regelmäßigen Wochendienstzeit nach § 43 verkürzt, bleiben für eine neuerliche Herabsetzung der regelmäßigen Wochendienstzeit gewahrt. Bruchteile eines Jahres können bei einer neuerlichen Herabsetzung der regelmäßigen Wochendienstzeit nach § 43 nur ungeteilt in Anspruch genommen werden.
 
 ## § 47
-<!-- {"label":"§ 47","id":"LBG40016406","since":"2015-01-01"} -->
+<!-- {"label":"§ 47","id":"LBG40025637","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
 
 **§ 47**
 **Pflegeteilzeit**
-(1) Bei Vorliegen der Voraussetzungen nach § 108 Abs. 1 Z 2 oder 3 ist die regelmäßige Wochendienstzeit der Gemeindebediensteten auf ihren Antrag für mindestens einen Monat und höchstens drei Monate bis auf ein Viertel des für eine Vollbeschäftigung vorgesehenen Ausmaßes herabzusetzen (Pflegeteilzeit), wenn keine wichtigen dienstlichen Interessen entgegenstehen. § 45 ist anzuwenden.
+(1) Bei Vorliegen der Voraussetzungen nach § 108 Abs. 1 Z 2 oder 3 ist die regelmäßige Wochendienstzeit der Gemeindebediensteten auf ihren Antrag für mindestens einen Monat und höchstens drei Monate bis auf ein Viertel des für eine Vollbeschäftigung vorgesehenen Ausmaßes herabzusetzen (Pflegeteilzeit), wenn keine wichtigen dienstlichen Interessen entgegenstehen. Wird Pflegeteilzeit nicht gewährt, ist dies schriftlich zu begründen. § 45 ist anzuwenden.
 (2) Eine Pflegeteilzeit ist für jede zu betreuende Angehörige oder jeden zu betreuenden Angehörigen grundsätzlich nur einmal zulässig. Bei einer Erhöhung des Pflegebedarfs um zumindest eine Pflegegeldstufe (§ 9 Abs. 4 Bundespflegegeldgesetz) ist jedoch einmalig eine neuerliche Gewährung einer Pflegeteilzeit auf Antrag zulässig.
 (3) Die Gemeinde hat auf Antrag der Gemeindebediensteten die vorzeitige Rückkehr zur ursprünglichen regelmäßigen Wochendienstzeit zu vereinbaren bei
 - 1. Aufnahme in stationäre Pflege oder Betreuung in Pflegeheimen und ähnlichen Einrichtungen,
@@ -1058,7 +1062,7 @@ gebühren den Gemeindebediensteten abweichend vom § 74 Abs. 2 bis 5 keine pausc
 (2) Sonstige pauschalierte Nebengebühren gebühren in dem Ausmaß, das sich bei Anwendung des § 74 Abs. 2 bis 5 durch die auf Grund der Herabsetzung der Wochendienstzeit oder der Teilzeitbeschäftigung geänderten Verhältnisse ergibt. Die sich daraus ergebende Verringerung solcher pauschalierter Nebengebühren wird abweichend vom § 74 Abs. 7 für den Zeitraum wirksam, für den die Maßnahme nach Abs. 1 Z 1 oder 2 gilt.
 
 ## § 76
-<!-- {"label":"§ 76","id":"LBG40017424","since":"2015-01-01","amended_by":"LGBl. Nr. 48/2015"} -->
+<!-- {"label":"§ 76","id":"LBG40025638","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
 
 **§ 76**
 **Überstundenvergütung**
@@ -1071,15 +1075,13 @@ ausgeglichen werden, eine Überstundenvergütung.
 - 2. im Falle des § 41 Abs. 4 Z 3 oder Abs. 5 Z 3 den Überstundenzuschlag.
 (3) Die Grundvergütung für die Überstunde ist durch die Teilung des die Bemessungsgrundlage bildenden Betrags durch die 4,33 fache Anzahl der für die Gemeindebediensteten gemäß § 33 Abs. 2 geltenden Wochenstundenzahl zu ermitteln. Die Bemessungsgrundlage besteht aus dem Monatsentgelt der Gemeindebediensteten.
 (4) Der Überstundenzuschlag beträgt
-- 1. für Überstunden gemäß § 41 Abs. 4
-  - a) außerhalb der Nachtzeit 50%,
-  - b) während der Nachtzeit (22 Uhr bis 6 Uhr) 100% und
-- 2. für Überstunden gemäß § 41 Abs. 5 25%
+- 1. außerhalb der Nachtzeit 50%,
+- 2. während der Nachtzeit (22 Uhr bis 6 Uhr) 100%
 der Grundvergütung.
 (5) Die Überstundenvergütung gebührt bereits vor Ablauf der im § 41 Abs. 8 angeführten Frist, wenn feststeht, dass ein Freizeitausgleich bis zum Ablauf dieser Frist nicht möglich sein wird und eine Fristerstreckung mangels Zustimmung der Gemeindebediensteten nicht in Betracht kommt.
 (6) Abrechnungszeitraum für die Überstundenvergütung ist der Kalendermonat. Die im Kalendermonat geleisteten Überstunden sind zusammenzuzählen. Für Bruchteile von Überstunden, die sich dabei ergeben, gebührt den Gemeindebediensteten der verhältnismäßige Teil der Überstundenvergütung.
 (7) Die Teilnahme an Empfängen und gesellschaftlichen Veranstaltungen begründet, auch wenn sie dienstlich notwendig ist, weder einen Anspruch auf Freizeitausgleich noch einen Anspruch auf Überstundenvergütung.
-(8) Wären zusätzliche Dienstleistungen von teilzeitbeschäftigten Gemeindebediensteten oder zusätzliche Dienstleistungen nach § 45 Abs. 3, mit denen die regelmäßige Wochendienstzeit nach § 33 Abs. 2 oder 7 überschritten wird, mit verschieden hohen Überstundenzuschlägen abzugelten, so sind zunächst jene Dienstleistungen abzugelten, für die die höheren Überstundenzuschläge gebühren.
+(8) (Anm.: entfallen mit LGBl. Nr. 35/2023)
 (9) Der Zuschlag nach Abs. 4 Z 2 gebührt nicht, wenn bei gleitender Dienstzeit die Wochendienstzeit innerhalb des Kalendermonats im Durchschnitt nicht überschritten wird.
 
 ## § 77
@@ -1092,13 +1094,13 @@ der Grundvergütung.
 (3) Auf die Pauschalvergütung ist § 74 Abs. 2 letzter Satz und Abs. 3 bis 7 anzuwenden.
 
 ## § 78
-<!-- {"label":"§ 78","id":"LBG40017447","since":"2015-11-01","amended_by":"LGBl. Nr. 48/2015"} -->
+<!-- {"label":"§ 78","id":"LBG40025639","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
 
 **§ 78**
 **Sonn- und Feiertagsvergütung (Sonn- und Feiertagszulage)**
 (1) Soweit im Abs. 4 nichts anderes bestimmt ist, gebührt den Gemeindebediensteten für jede Stunde der Dienstleistung an einem Sonntag oder gesetzlichen Feiertag an Stelle der Überstundenvergütung nach § 76 eine Sonn- und Feiertagsvergütung.
 (2) Die Sonn- und Feiertagsvergütung besteht aus der Grundvergütung nach § 76 Abs. 3 und einem Zuschlag. Der Zuschlag beträgt für Dienstleistungen bis einschließlich der achten Stunde 100% und ab der neunten Stunde 200% der Grundvergütung.
-(3) Für Zeiten zusätzlicher Dienstleistungen teilzeitbeschäftigter Gemeindebediensteter und Zeiten zusätzlicher Dienstleistungen nach § 45 Abs. 3 beträgt der Zuschlag abweichend von Abs. 2 für Dienstleistungen bis einschließlich der achten Stunde 25% und ab der neunten Stunde 50%.
+(3) (Anm.: entfallen mit LGBl. Nr. 35/2023)
 (4) Ist bei Schicht- oder Wechseldienst regelmäßig an Sonn- und Feiertagen Dienst zu leisten und werden die Gemeindebediensteten turnusweise zu solchen Sonn- und Feiertagsdiensten unter Gewährung einer entsprechenden Ersatzruhezeit eingeteilt, so gilt der Dienst an dem Sonn- und Feiertag als Werktagsdienst; werden die Gemeindebediensteten während der Ersatzruhezeit zur Dienstleistung herangezogen, so gilt dieser Dienst als Sonntagsdienst.
 (5) Den unter Abs. 4 fallenden Gemeindebediensteten, die an einem Sonntag oder gesetzlichen Feiertag Dienst leisten, gebühren für jede Stunde einer solchen Dienstleistung eine Sonn- und Feiertagszulage im Ausmaß von 1,5‰ des Referenzbetrags gemäß § 4 Abs. 4 LBBG 2001.
 (6) § 76 Abs. 7 bis 9 ist anzuwenden.
@@ -1531,12 +1533,12 @@ betraut zu werden. Bei der Zuweisung eines Arbeitsplatzes einer anderen Dienstst
   - b) zur ehrenamtlichen Mitarbeit in kulturellen und sportlichen Organisationen.
 
 ## § 113
-<!-- {"label":"§ 113","id":"LBG40023846","since":"2021-07-10","amended_by":"LGBl. Nr. 55/2021"} -->
+<!-- {"label":"§ 113","id":"LBG40025640","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
 
 **§ 113**
 **Pflegefreistellung**
 (1) Die Gemeindebediensteten haben - unbeschadet des § 112 - Anspruch auf Pflegefreistellung, wenn sie aus einem der folgenden Gründe nachweislich an der Dienstleistung verhindert sind:
-- 1. wegen der notwendigen Pflege eines im gemeinsamen Haushalt lebenden erkrankten oder verunglückten nahen Angehörigen oder Kindes der Person, mit der die Gemeindebediensteten in Lebensgemeinschaft oder eingetragener Partnerschaft leben oder
+- 1. wegen der notwendigen Pflege oder Unterstützung eines erkrankten oder verunglückten nahen Angehörigen (Abs. 2) oder einer im gemeinsamen Haushalt lebenden erkrankten oder verunglückten Person oder
 - 2. wegen der notwendigen Betreuung ihres Kindes, Wahl- oder Pflegekindes, Stiefkindes oder des Kindes der Person, mit der die Gemeindebediensteten in Lebensgemeinschaft oder eingetragenen Partnerschaft leben, wenn die Person, die das Kind ständig betreut hat, aus den Gründen des § 23 Abs. 2 Z 1 bis 4 Bgld. MVKG für diese Pflege ausfällt, oder
 - 3. wegen der Begleitung ihres erkrankten Kindes, Wahl- oder Pflegekindes, Stiefkindes oder des Kindes der Person, mit denen sie in Lebensgemeinschaft oder eingetragener Partnerschaft leben, bei einem stationären Aufenthalt in einer Heil- und Pflegeanstalt, sofern das Kind das zehnte Lebensjahr noch nicht vollendet hat.
 (2) Als nahe Angehörige sind die Ehegattin, der Ehegatte und Personen anzusehen, die mit den Gemeindebediensteten in gerader Linie verwandt sind, ferner Geschwister, Stief-, Wahl- und Pflegekinder sowie die Person, mit denen die Gemeindebediensteten in Lebensgemeinschaft leben.
@@ -1548,7 +1550,15 @@ betraut zu werden. Bei der Zuweisung eines Arbeitsplatzes einer anderen Dienstst
 (6) Ändert sich das Beschäftigungsausmaß der Gemeindebediensteten während des Kalenderjahres, so ist die in diesem Kalenderjahr bereits verbrauchte Zeit der Pflegefreistellung in dem Ausmaß umzurechnen, das der Änderung des Beschäftigungsausmaßes entspricht. Bruchteile von Stunden sind hiebei auf volle Stunden aufzurunden.
 (7) Ist der Anspruch auf Pflegefreistellung erschöpft, kann zu einem in Abs. 4 genannten Zweck noch nicht verbrauchter Erholungsurlaub ohne vorherige Vereinbarung mit der Gemeinde angetreten werden.
 (8) Die Dauer einer Urlaubsunterbrechung gemäß § 97 Abs. 5 ist auf das Ausmaß nach den Abs. 3 und 4 anzurechnen.
-(9) Im Fall der notwendigen Pflege ihres erkrankten Kindes (Wahl- oder Pflegekindes) haben auch jene Gemeindebediensteten Anspruch auf Pflegefreistellung nach Abs. 1 Z 1, Abs. 4 und 7, die nicht mit ihrem erkrankten Kind (Wahl- oder Pflegekind) im gemeinsamen Haushalt leben.
+(9) Im Fall der notwendigen Pflege ihres erkrankten Kindes (Wahl- oder Pflegekindes) haben auch jene Gemeindebediensteten Anspruch auf Pflegefreistellung nach Abs. 4 und 7, die nicht mit ihrem erkrankten Kind (Wahl- oder Pflegekind) im gemeinsamen Haushalt leben.
+
+## § 113a
+<!-- {"label":"§ 113a","id":"LBG40025647","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
+
+§ 113a
+**Sonstige Rechte**
+(1) Gemeindebedienstete, die eine zulässige Nebenbeschäftigung gemäß § 51 ausüben oder eine Telearbeit nach § 29a, eine Herabsetzung der regelmäßigen Wochendienstzeit zur Betreuung eines Kindes nach § 44, eine Pflegeteilzeit nach § 47, einen Frühkarenzurlaub nach § 107 oder eine Pflegefreistellung nach § 113 beantragen oder in Anspruch nehmen, dürfen deswegen durch die Vertreterin oder den Vertreter des Dienstgebers nicht benachteiligt werden.
+(2) Gemeindebedienstete, die die in Abs. 1 aufgezählten Rechte geltend machen, dürfen als Reaktion darauf nicht benachteiligt werden. Dasselbe gilt für das Recht auf Zurverfügungstellung von Informationen zum Dienstverhältnis nach § 12 Abs. 2.
 
 ## § 114
 <!-- {"label":"§ 114","id":"LBG40020497","since":"2018-12-20","amended_by":"LGBl. Nr. 74/2018"} -->
@@ -1641,6 +1651,33 @@ Sicherheitsvertrauenspersonen und Gemeindebedienstete, die als Präventivfachkr�
 **Kontrollmaßnahmen**
 Die Einführung und Verwendung von Kontrollmaßnahmen und technischen Systemen, welche die Menschenwürde berühren, ist unzulässig.
 
+## § 121a
+<!-- {"label":"§ 121a","id":"LBG40025648","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
+
+**8a. Abschnitt**
+**Schutz von Eltern und pflegenden Angehörigen**
+**§ 121a**
+**Rechtsfolgen der Verletzung des Diskriminierungsverbotes**
+(1) Hinsichtlich
+- 1. der Rechtsfolgen einer Verletzung des Diskriminierungsverbotes nach § 113a und
+- 2. der Bemessung des Schadenersatzes
+gelten die §§ 11 bis 14, 16, 17 und § 18b des Burgenländischen Landes-Gleichbehandlungsgesetzes - Bgld. L-GBG sinngemäß.
+(2) Bei der Geltendmachung von Ansprüchen nach Abs. 1 gelten hinsichtlich
+- 1. der Fristen und
+- 2. der Beweislastumkehr
+die §§ 19 und 19a des Bgld. L-GBG sinngemäß.
+
+## § 121b
+<!-- {"label":"§ 121b","id":"LBG40025649","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
+
+**§ 121b**
+**Benachteiligungsverbot**
+(1) Gemeindebedienstete dürfen als Reaktion auf eine Beschwerde oder die Einleitung eines Verfahrens zur Durchsetzung des Diskriminierungsverbotes nach § 113a nicht entlassen, gekündigt oder anders benachteiligt werden.
+(2) Folgende Bestimmungen des Bgld. L-GBG sind sinngemäß anzuwenden:
+- 1. hinsichtlich der Rechtsfolgen einer Verletzung des Benachteiligungsverbotes nach Abs. 1 die §§ 11 bis 14, 16, 17 und § 18b,
+- 2. hinsichtlich der Fristen für die Geltendmachung von Ansprüchen § 19 und
+- 3. hinsichtlich der Beweislastumkehr § 19a Abs. 1.
+
 ## § 122
 <!-- {"label":"§ 122","id":"LBG40016481","since":"2015-01-01"} -->
 
@@ -1696,7 +1733,7 @@ nicht zu berücksichtigen.
 (7) Bei der Reduktion der Ausbildungskosten nach Abs. 5 zweiter Satz sind Zeiten eines Karenzurlaubs, mit Ausnahme einer Karenz nach dem Bgld. MVKG, nicht zu berücksichtigen.
 
 ## § 126
-<!-- {"label":"§ 126","id":"LBG40023848","since":"2021-07-10","amended_by":"LGBl. Nr. 55/2021"} -->
+<!-- {"label":"§ 126","id":"LBG40025641","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
 
 **§ 126**
 **Vorzeitige Auflösung des Dienstverhältnisses (Entlassung)**
@@ -1708,6 +1745,7 @@ nicht zu berücksichtigen.
 - 4. wenn sich die Gemeindebediensteten weigern, ihre Dienstverrichtungen ordnungsgemäß zu versehen oder sich dienstlichen Anordnungen ihrer Vorgesetzten zu fügen;
 - 5. wenn die Gemeindebediensteten eine Nebenbeschäftigung betreiben, die dem Anstand widerstreitet oder die sie an der vollständigen oder genauen Erfüllung ihrer Dienstpflichten hindert und sie diese Beschäftigung trotz Aufforderung nicht aufgeben;
 - 6. wenn sich die Gemeindebediensteten eine im § 97 Abs. 2 angeführte Bescheinigung arglistig beschaffen oder missbräuchlich verwenden.
+(2a) Gemeindebedienstete dürfen nicht aufgrund der in § 127 Abs. 7 aufgezählten Gründe entlassen werden. Sind Gemeindebedienstete der Ansicht, dass sie aus einem dieser Gründe entlassen wurden, können sie eine schriftliche Begründung der Entlassung verlangen. Die Beweislastregel des § 127 Abs. 9 ist auch auf die Entlassung anwendbar.
 (3) Ist ein strafgerichtliches Urteil gegen Gemeindebedienstete ergangen, das bei einer Beamtin oder einem Beamten
 - 1. den Amtsverlust gemäß § 27 StGB zur Folge hätte oder
 - 2. gemäß § 21 Abs. 1 Z 3 LBDG 1997 zur Auflösung des Beamtendienstverhältnisses führen würde,
@@ -1719,7 +1757,7 @@ so gilt das Dienstverhältnis mit dem Zeitpunkt des Eintritts der Rechtskraft de
 (6) Eine vorzeitige Auflösung kann nur binnen eines Monats nach Beendigung des Dienstverhältnisses bei Gericht angefochten werden.
 
 ## § 127
-<!-- {"label":"§ 127","id":"LBG40023849","since":"2021-07-10","amended_by":"LGBl. Nr. 55/2021"} -->
+<!-- {"label":"§ 127","id":"LBG40025642","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
 
 **§ 127**
 **Kündigung**
@@ -1736,10 +1774,21 @@ so gilt das Dienstverhältnis mit dem Zeitpunkt des Eintritts der Rechtskraft de
 - 6. ein Verhalten setzen oder gesetzt haben, das nicht geeignet ist, das Vertrauen der Allgemeinheit in die sachliche Wahrnehmung ihrer dienstlichen Aufgaben aufrechtzuerhalten, sofern nicht die Entlassung in Frage kommt,
 - 7. vor dem Zeitpunkt der Beendigung des Dienstverhältnisses das für Leistungen aus dem Versicherungsfall des Alters in der gesetzlichen Pensionsversicherung für männliche Versicherte vorgeschriebene Anfallsalter erreicht haben,
 - 8. das 65. Lebensjahr vollendet haben, und einen Anspruch auf einen Ruhegenuss aus einem öffentlichen Dienstverhältnis haben oder mit Erfolg geltend machen können.
+(2a) Gemeindebedienstete dürfen nicht aufgrund der in § 127 Abs. 7 aufgezählten Gründe gekündigt werden. Sind Gemeindebedienstete der Ansicht, dass sie oder er aus einem dieser Gründe gekündigt wurden, können sie oder er eine schriftliche Begründung der Kündigung verlangen. Die Beweislastregel des § 127 Abs. 9 ist auch auf die Kündigung anwendbar.
 (3) Die Gemeinde kann das Dienstverhältnis der Gemeindebediensteten auch wegen einer Änderung des Arbeitsumfangs, der Organisation des Dienstes oder der Arbeitsbedingungen kündigen, wenn eine Weiterbeschäftigung in einer ihrer Einstufung entsprechenden Verwendung nicht möglich ist, es sei denn, die Kündigungsfrist würde in einem Zeitpunkt enden, in dem sie das 45. Lebensjahr vollendet und bereits fünfzehn Jahre in diesem Dienstverhältnis zugebracht haben.
 (4) Gemeindebedienstete dürfen nicht wegen Bedarfsmangels (Abs. 3) gekündigt werden, wenn sie im Rahmen ihrer Dienstverhältnisse mit einer zeitlich begrenzten Funktion betraut sind oder betraut waren.
 (5) Hinsichtlich der Kündigungsbeschränkungen bei weiblichen Gemeindebediensteten vor und nach ihrer Niederkunft gelten die allgemeinen gesetzlichen Vorschriften.
 (6) Eine Kündigung nach Abs. 1 kann nur binnen eines Monats nach Beendigung des Dienstverhältnisses bei Gericht angefochten werden.
+(7) Gemeindebedienstete dürfen nicht aufgrund der Beantragung, Inanspruchnahme oder Ausübung
+- 1. einer Telearbeit nach § 29a,
+- 2. einer Herabsetzung der regelmäßigen Wochendienstzeit zur Betreuung eines Kindes nach § 44,
+- 3. einer Pflegeteilzeit nach § 47,
+- 4. einer zulässigen Nebenbeschäftigung nach § 51,
+- 5. eines Frühkarenzurlaubes nach § 107 oder
+- 6. einer Pflegefreistellung nach § 113
+gekündigt werden. Gleiches gilt für das Verlangen nach Zurverfügungstellung von Informationen zum Dienstverhältnis nach § 12 Abs. 2.
+(8) Werden Gemeindebedienstete im ersten Jahr des Dienstverhältnisses gekündigt und sind sie der Ansicht aufgrund eines in Abs. 7 genannten Umstandes gekündigt worden zu sein, können sie eine schriftliche Begründung der Kündigung verlangen.
+(9) Sind Gemeindebedienstete der Ansicht aufgrund eines in Abs. 7 Z 4 bis 6 genannten Umstandes oder des Verlangens nach Zurverfügungstellung von Informationen zum Dienstverhältnis nach § 12 Abs. 2 gekündigt worden zu sein, trägt der Dienstgeber die Beweislast dafür, dass die Kündigung aus anderen Gründen erfolgt ist.
 
 ## § 128
 <!-- {"label":"§ 128","id":"LBG40016487","since":"2015-01-01"} -->
@@ -1905,7 +1954,7 @@ Bestehen berechtigte Zweifel an der für die Erfüllung der dienstlichen Aufgabe
 (2) § 33 Abs. 4 Z 2 ist mit der Maßgabe anzuwenden, dass an Stelle des Folgemonats das Folgekalendervierteljahr tritt.
 
 ## § 133e
-<!-- {"label":"§ 133e","id":"LBG40025065","since":"2021-01-01","amended_by":"LGBl. Nr. 82/2022"} -->
+<!-- {"label":"§ 133e","id":"LBG40025643","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
 
 **§ 133e**
 **Zeitliche Mehrdienstleistung**
@@ -1920,10 +1969,7 @@ Bestehen berechtigte Zweifel an der für die Erfüllung der dienstlichen Aufgabe
 - 1. im Verhältnis 1 : 1,5 in Freizeit auszugleichen oder
 - 2. nach besoldungsrechtlichen Vorschriften abzugelten oder
 - 3. im Verhältnis 1 : 1 in Freizeit auszugleichen und zusätzlich nach besoldungsrechtlichen Vorschriften abzugelten.
-(5) Auf Werktagsüberstunden einer oder eines, aus welchem Rechtsgrund auch immer (zB vereinbarte Teilbeschäftigung, teilweise Außerdienststellung, teilweise Dienstfreistellung, Herabsetzung der Wochenarbeitszeit), nicht im vollen Beschäftigungsausmaß beschäftigten Gemeindebediensteten ist Abs. 4 bis zur Überschreitung der regelmäßigen Wochenarbeitszeit nach § 33 Abs. 2 oder 7 im Kalenderquartalsdurchschnitt nicht anzuwenden. Solche zeitlichen Mehrdienstleistungen sind je nach Anordnung
-- 1. im Verhältnis 1 : 1,25 in Freizeit auszugleichen,
-- 2. nach besoldungsrechtlichen Vorschriften abzugelten oder
-- 3. im Verhältnis 1 : 1 in Freizeit auszugleichen und zusätzlich nach besoldungsrechtlichen Vorschriften abzugelten.
+(5) (Anm.: entfallen mit LGBl. Nr. 35/2023)
 (6) Folgende Zeiten gelten jedenfalls nicht als Überstunden:
 - 1. Zeiten der von Gemeindebediensteten angestrebten Einarbeitung von Arbeitszeiten (zB im Fall eines Diensttausches oder einer sonstigen angestrebten Verlegung der Zeit der Dienstleistung) und
 - 2. Zeitguthaben aus der gleitenden Arbeitszeit, soweit sie die im Gleitzeitdienstplan festgelegte Obergrenze für jeweils in das folgende Kalendervierteljahr übertragbare Zeitguthaben nicht übersteigen. Diese Zeiten sind, soweit dies nicht bereits erfolgt ist, ausschließlich im Verhältnis 1 : 1 in Freizeit abzugelten.
@@ -2055,7 +2101,7 @@ In den Entlohnungsgruppen bv1 und bv2 gebührt das jeweilige Monatsentgelt (§ 5
 Die Bereitschaftsentschädigung (§ 80) darf nur unter jenen Voraussetzungen und höchstens in jenem Ausmaß gewährt werden wie sie für Landesbedienstete, die in den Anwendungsbereich des LVBG 2013 fallen, mit vergleichbaren Aufgaben bzw Tätigkeiten, vorgesehen ist.
 
 ## § 133n
-<!-- {"label":"§ 133n","id":"LBG40023312","since":"2021-01-01","amended_by":"LGBl. Nr. 92/2020"} -->
+<!-- {"label":"§ 133n","id":"LBG40025644","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
 
 **§ 133n**
 **Überstundenvergütung**
@@ -2063,9 +2109,7 @@ Die Bereitschaftsentschädigung (§ 80) darf nur unter jenen Voraussetzungen und
 - 1. im Fall der Abgeltung gemäß § 133e Abs. 4 Z 2 (besoldungsmäßige Abgeltung) die Grundvergütung und den Überstundenzuschlag sowie
 - 2. im Fall der Abgeltung gemäß § 133e Abs. 4 Z 3 (Ausgleich in Freizeit und besoldungsmäßige Abgeltung) den Überstundenzuschlag.
 (2) Die Grundvergütung für die Überstunde beträgt 1/173,2 des Monatsentgelts abzüglich der Kinderzulage der Gemeindebediensteten.
-(3) Der Überstundenzuschlag beträgt:
-- 1. 25% der Grundvergütung für Überstunden von nicht im vollen Beschäftigungsausmaß beschäftigten Gemeindebediensteten (zB vereinbarte Teilbeschäftigung, teilweise Außerdienststellung, teilweise Dienstfreistellung, Herabsetzung der Wochendienstzeit) bis zur Überschreitung der regelmäßigen Wochenarbeitszeit nach § 33 Abs. 2 oder 7 im Durchschnitt des Kalenderquartals,
-- 2. im Übrigen 50% der Grundvergütung.
+(3) Der Überstundenzuschlag beträgt 50% der Grundvergütung.
 (4) Abrechnungszeitraum für die Überstundenvergütung ist das Kalenderquartal. Die im Kalenderquartal geleisteten Überstunden sind zusammenzuzählen. Für Bruchteile von Überstunden, die sich dabei ergeben, gebührt den Gemeindebediensteten der verhältnismäßige Teil der Überstundenvergütung.
 
 ## § 133o
@@ -2863,7 +2907,7 @@ Abweichend von § 98 tritt der Verfall von Erholungsurlaub, dessen Verbrauch aus
 Soweit in Landesgesetzen auf Bestimmungen des Gemeindebedienstetengesetzes 1971 Bezug genommen oder verwiesen oder dieses Gesetz für anwendbar erklärt wird, treten an die Stelle der oder zusätzlich zu den bezogenen oder verwiesenen Bestimmungen die Bestimmungen dieses Gesetzes.
 
 ## § 160
-<!-- {"label":"§ 160","id":"LBG40025077","since":"2022-10-28","amended_by":"LGBl. Nr. 82/2022"} -->
+<!-- {"label":"§ 160","id":"LBG40025645","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
 
 **§ 160**
 **Umsetzungshinweise**
@@ -2886,7 +2930,8 @@ Soweit in Landesgesetzen auf Bestimmungen des Gemeindebedienstetengesetzes 1971 
 - 16. Richtlinie 2011/98/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaats aufzuhalten und zu arbeiten, sowie ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. Nr. L 343 vom 23.12.2011 S. 1,
 - 17. Richtlinie 2011/93/EU zur Bekämpfung des sexuellen Missbrauchs und der sexuellen Ausbeutung von Kindern sowie der Kinderpornographie sowie zur Ersetzung des Rahmenbeschlusses 2004/68/JI des Rates, ABl. Nr. L 335 vom 17.12.2011 S. 1,
 - 18. Richtlinie 2019/1937/EU zum Schutz von Personen, die Verstöße gegen das Unionsrecht melden, ABl. Nr. L 305 vom 26.11.2019 S. 17,
-- 19. Richtlinie 2019/1152/EU über transparente und vorhersehbare Arbeitsbedingungen in der Europäischen Union, ABl. Nr. L 186 vom 11.07.2019 S. 105.
+- 19. Richtlinie 2019/1152/EU über transparente und vorhersehbare Arbeitsbedingungen in der Europäischen Union, ABl. Nr. L 186 vom 11.07.2019 S. 105,
+- 20. Richtlinie 2019/1158/EU zur Vereinbarkeit von Beruf und Privatleben für Eltern und pflegende Angehörige und zur Aufhebung der Richtlinie 2010/18/EU, ABl. Nr. L 188 vom 12.07.2019 S. 79.
 (2) Durch § 162 Abs. 7 zweiter und dritter Halbsatz und Abs. 7a wird Art. 16 lit. a der Richtlinie 2000/78/EG zur Festlegung eines allgemeinen Rahmens für die Verwirklichung der Gleichbehandlung in Beschäftigung und Beruf, ABl. Nr. L 303 vom 02.12.2000 S. 16, für den Bereich des Dienstrechts des Landesbediensteten im österreichischen Recht umgesetzt.
 
 ## § 161
@@ -2897,7 +2942,7 @@ Soweit in Landesgesetzen auf Bestimmungen des Gemeindebedienstetengesetzes 1971 
 Die in diesem Gesetz geregelten Aufgaben der Gemeinden sind solche des eigenen Wirkungsbereiches.
 
 ## § 162
-<!-- {"label":"§ 162","id":"LBG40025448","since":"2023-01-01","amended_by":"LGBl. Nr. 17/2023"} -->
+<!-- {"label":"§ 162","id":"LBG40025646","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
 
 **§ 162**
 **Inkrafttreten, Außerkrafttreten**
@@ -2969,6 +3014,7 @@ zum Gegenstand haben.
 - 2. Das Inhaltsverzeichnis, §§ 57, 58 Abs. 1, § 62 Abs. 1, § 88 Abs. 2, §§ 133g, 133i Abs. 1, § 133j Abs. 1, § 150c Abs. 1, §§ 151, 151c Abs. 1a, § 151e Abs. 1, 3 und 6 sowie § 157k mit 1. Jänner 2022,
 - 3. § 12 Abs. 2 Z 1a, § 134 Z 1, § 158 Abs. 2 und § 160 Abs. 1 mit dem der Kundmachung folgenden Tag.
 (24) §§ 57, 58 Abs. 1, §§ 133g, 133i Abs. 1, § 133j Abs. 1, § 150c Abs. 1, §§ 151 und 151c Abs. 1a in der Fassung des Gesetzes LGBl. Nr. 17/2023 treten mit 1. Jänner 2023 in Kraft.
+(25) Das Inhaltsverzeichnis, § 11 Abs. 4, §§ 12 und 15 Abs. 6, § 29a Abs. 3a, § 44 Abs. 2, 3 und 6, § 47 Abs. 1, § 76 Abs. 4, § 113 Abs. 1 und 9, § 113a, 8a. Abschnitt samt Überschrift, § 126 Abs. 2a, § 127 Abs. 2a und 7 bis 9, § 133n Abs. 3 und § 160 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 35/2023 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfallen § 41 Abs. 5, § 76 Abs. 8, § 78 Abs. 3 und § 133e Abs. 5.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40018083","since":"2015-11-01"} -->

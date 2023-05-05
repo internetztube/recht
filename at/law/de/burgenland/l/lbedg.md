@@ -70,26 +70,37 @@ Ziel dieses Gesetzes ist es, das Dienst- und Besoldungsrecht für die vertraglic
 Wird eine Bedienstete oder ein Bediensteter aus einem Dienstverhältnis zum Land Burgenland, auf das die Bestimmungen dieses Gesetzes, des Bgld. LVBG 2013 und des Landesbeamten-Dienstrechtsgesetzes 1997 - LBDG 1997, LGBl. Nr. 17/1998, nicht anzuwenden waren, in ein Dienstverhältnis übernommen, das in den Anwendungsbereich dieses Gesetzes fällt, so ist sie oder er vom Zeitpunkt der Übernahme an so zu behandeln, als ob sie oder er schon während der Zeit des früheren Dienstverhältnisses Bedienstete oder Bediensteter nach diesem Gesetz gewesen wäre.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40021753","since":"2020-01-01"} -->
+<!-- {"label":"§ 6","id":"LBG40025591","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
 
 **§ 6**
 **Dienstvertrag**
-(1) Der oder dem Bediensteten ist unverzüglich nach dem Beginn des Dienstverhältnisses und spätestens einen Monat nach dem Wirksamkeitsbeginn jeder Änderung des Dienstvertrags eine schriftliche Ausfertigung des Dienstvertrags und allfälliger Nachträge zum Dienstvertrag auszufolgen. Die Ausfertigung ist von beiden Vertragsteilen zu unterschreiben.
-(2) Der Dienstvertrag hat jedenfalls zu enthalten:
-- 1. die Personalien der oder des Bediensteten (Vor- und Familienname, Geburtsdatum),
-- 2. die Bezeichnung und den Sitz des Dienstgebers,
-- 3. den Tag des Beginns des Dienstverhältnisses,
-- 4. den Dienstort, die Dienststelle oder den örtlichen Verwaltungsbereich, für die die oder der Bedienstete aufgenommen wurde,
-- 5. bei Aufnahme als Vertreterin oder Vertreter, für welche Person die oder der Bedienstete aufgenommen wurde,
-- 6. die Angabe, ob das Dienstverhältnis auf Probe, auf bestimmte Zeit oder auf unbestimmte Zeit eingegangen wird, und bei Dienstverhältnissen auf bestimmte Zeit, wann das Dienstverhältnis endet,
-- 7. welchem Schema, welcher Berufsfamilie, Modellfunktion und Modellstelle der Arbeitsplatz der oder dem Bediensteten zugewiesen ist oder in den §§ 114 bis 120 genannten Fällen die Verwendung,
-- 8. das Beschäftigungsausmaß der oder des Bediensteten (Vollbeschäftigung oder Teilbeschäftigung),
-- 9. die Frist, innerhalb der die Grundausbildung zu absolvieren ist,
-- 10. der Hinweis, dass dieses Gesetz und die zu seiner Durchführung erlassenen Verordnungen in der jeweils geltenden Fassung auf das Dienstverhältnis anzuwenden sind.
-(3) Das Dienstverhältnis gilt als auf bestimmte Zeit eingegangen, wenn es von vornherein auf die Besorgung einer bestimmten, zeitlich begrenzten Verwendung, als Vertretung für eine Person auf die Dauer deren Verhinderung oder auf eine kalendermäßig bestimmte Zeit abgestellt ist. Ein Dienstverhältnis auf Probe kann für die Höchstdauer eines Monats (Probezeit) eingegangen werden.
+(1) Der oder dem Bediensteten ist unverzüglich nach dem Beginn des Dienstverhältnisses und spätestens einen Monat nach dem Wirksamkeitsbeginn jeder Änderung des Dienstvertrages eine schriftliche Ausfertigung des Dienstvertrages und allfälliger Nachträge zum Dienstvertrag auszufolgen. Die Ausfertigung hat die Informationen gemäß Abs. 2 zu enthalten und ist von beiden Vertragsteilen zu unterschreiben.
+(2) Der Dienstgeber hat die Bedienstete oder den Bediensteten jedenfalls über folgende Informationen zu unterrichten:
+- 1. Bezeichnung der Dienststelle, die für das Land den Vertrag abschließt, sowie Name und Geburtsdatum der oder des Bediensteten,
+- 2. Beginn des Dienstverhältnisses,
+- 3. ob das Dienstverhältnis auf Probe, auf bestimmte Zeit oder auf unbestimmte Zeit eingegangen wird und bei Dienstverhältnissen auf Probe die Dauer sowie bei Dienstverhältnissen auf bestimmte Zeit das Ende des Dienstverhältnisses,
+- 4. bei Dienstverhältnissen auf Probe die Bedingungen der Probezeit,
+- 5. Dienstort oder örtlicher Verwaltungsbereich,
+- 6. ob und für welche Person die oder der Bedienstete zur Vertretung aufgenommen wird,
+- 7. für welche Beschäftigungsart die oder der Bedienstete aufgenommen wird und welchem Schema, welcher Berufsfamilie, Modellfunktion und Modellstelle der Arbeitsplatz der oder des Bediensteten zugewiesen ist oder in den §§ 114 bis 120 genannten Fällen die Verwendung,
+- 8. Ausmaß der Wochendienstzeit (Vollbeschäftigung oder Teilbeschäftigung),
+- 9. Ausmaß des jährlichen Erholungsurlaubes,
+- 10. das bei einer Kündigung des Dienstverhältnisses einzuhaltende Verfahren einschließlich der formellen Anforderungen und einzuhaltenden Fristen,
+- 11. die Bezüge, gegebenenfalls Angaben zu sonstigen Vergütungen sowie die Modalitäten der Auszahlung,
+- 12. ob und welche Grundausbildung nach § 9 bis zum Ablauf der Frist gemäß § 107 Abs. 2 Z 4 lit. a erfolgreich zu absolvieren ist,
+- 13. Identität des Sozialversicherungsträgers.
+(2a) Die Informationen nach Abs. 2 Z 4, 9 bis 11 und 13 können durch Hinweis auf landesgesetzliche Bestimmungen und die zu deren Durchführung erlassenen Verordnungen sowie die entsprechenden sozialversicherungsrechtlichen Vorschriften in der jeweils geltenden Fassung erteilt werden; hinsichtlich der Z 11 ist jedenfalls der aufgrund der Zuordnung nach Z 7 gebührende Mindestmonatsbezug anzugeben.
+(3) Das Dienstverhältnis gilt als auf bestimmte Zeit eingegangen, wenn es von vornherein auf die Besorgung einer bestimmten, zeitlich begrenzten Verwendung, als Vertretung für eine Person auf die Dauer deren Verhinderung oder auf eine kalendermäßig bestimmte Zeit abgestellt ist. Ein Dienstverhältnis auf Probe kann für die Höchstdauer eines Monats (Probezeit) eingegangen werden. Im Falle der Verlängerung des Dienstverhältnisses für dieselbe Verwendung ist die Vereinbarung einer weiteren Probezeit unzulässig.
 (4) Ein Dienstverhältnis, das auf bestimmte Zeit eingegangen worden ist, kann auf bestimmte Zeit einmal verlängert werden; diese Verlängerung darf ein Jahr nicht überschreiten. Wird das Dienstverhältnis darüber hinaus fortgesetzt, gilt es von Anfang an auf unbestimmte Zeit eingegangen.
 (5) Bedienstete mit einem auf bestimmte Zeit eingegangenen Dienstverhältnis dürfen gegenüber Bediensteten mit einem auf unbestimmte Zeit eingegangenen Dienstverhältnis nicht benachteiligt werden, es sei denn, sachliche Gründe rechtfertigen eine unterschiedliche Behandlung.
 (6) Der Dienstgeber hat Bedienstete mit einem auf bestimmte Zeit eingegangenen Dienstverhältnis über im Bereich der Dienststelle freiwerdende Stellen, für die Dienstverhältnisse auf unbestimmte Zeit geschlossen werden, zu informieren. Die Information kann durch allgemeine Bekanntgabe an einer geeigneten, für die Bediensteten leicht zugänglichen Stelle im Bereich der Dienststelle erfolgen.
+(7) Bei einer länger als vier Wochen andauernden Verwendung im Ausland, sind der oder dem Bediensteten vor ihrer oder seiner Abreise ins Ausland zusätzlich zu den in Abs. 2 genannten Informationen zumindest folgende Informationen zur Verfügung zu stellen:
+- 1. Staat, in dem die oder der Bedienstete verwendet wird, und die voraussichtliche Dauer der Verwendung,
+- 2. Währung, in der die Bezüge und sonstigen Vergütungen ausgezahlt werden,
+- 3. gegebenenfalls mit der Verwendung im Ausland verbundene zusätzliche Besoldungsbestandteile,
+- 4. allfällige Bedingungen für die Rückführung nach Österreich.
+(8) Die Informationen nach Abs. 2 und 7 sind jedenfalls innerhalb von sieben Kalendertagen nach dem Beginn und spätestens mit dem Wirksamkeitsbeginn jeder Änderung des Dienstverhältnisses in Form des Dienstvertrages oder eines Nachtrages zum Dienstvertrag oder in elektronischer Form zur Verfügung zu stellen. Eine elektronische Zurverfügungstellung ist zulässig, wenn sichergestellt ist, dass die Informationen von der oder dem Bediensteten gespeichert und ausgedruckt werden können und der Dienstgeber einen Übermittlungs- oder Empfangsnachweis erhält.
+(9) Ist der Dienstgeber seiner Informationspflicht nach den vorhergehenden Bestimmungen nicht nachgekommen, ist ein Verfahren vor Gericht nur zulässig, wenn die oder der Bedienstete den Dienstgeber nachweislich aufgefordert hat, die fehlenden Informationen zur Verfügung zu stellen und dieser der Aufforderung nicht rechtzeitig nachgekommen ist. In einem Verfahren vor Gericht hat die oder der Bedienstete die Verletzung der Informationspflicht durch den Dienstgeber lediglich glaubhaft zu machen. Der Dienstgeber hat zu beweisen, dass er der Informationspflicht nachgekommen ist.
 
 ## § 7
 <!-- {"label":"§ 7","id":"LBG40021754","since":"2020-01-01"} -->
@@ -305,11 +316,12 @@ darf eine erwerbsmäßige Nebenbeschäftigung nur ausüben, wenn und insoweit de
 Bestehen berechtigte Zweifel an der für die Erfüllung der dienstlichen Aufgaben erforderlichen gesundheitlichen Eignung der oder des Bediensteten, so hat sich diese oder dieser auf Anordnung des Dienstgebers einer ärztlichen Untersuchung bei der oder dem vom Dienstgeber bestimmten Ärztin oder Arzt zu unterziehen und an dieser, sofern es ihr oder ihm zumutbar ist, mitzuwirken. Die Kosten der Untersuchung trägt der Dienstgeber.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40021772","since":"2020-01-01"} -->
+<!-- {"label":"§ 25","id":"LBG40025592","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
 
 **§ 25**
 **Pflicht zur Ausbildung und Fortbildung**
-Die oder der Bedienstete hat, wenn es die dienstlichen Interessen erfordern, an Lehrveranstaltungen teilzunehmen, in denen die für die Wahrnehmung ihrer oder seiner dienstlichen Aufgaben erforderlichen Kenntnisse und Fähigkeiten vermittelt, ergänzt und erweitert werden beziehungsweise in denen sie oder er die für ihre oder seine Tätigkeit notwendige praktische Unterweisung erhält.
+(1) Die oder der Bedienstete hat, wenn es die dienstlichen Interessen erfordern, an Lehrveranstaltungen teilzunehmen, in denen die für die Wahrnehmung ihrer oder seiner dienstlichen Aufgaben erforderlichen Kenntnisse und Fähigkeiten vermittelt, ergänzt und erweitert werden beziehungsweise in denen sie oder er die für ihre oder seine Tätigkeit notwendige praktische Unterweisung erhält.
+(2) Die verpflichtende Teilnahme im Rahmen der dienstlichen Aus- und Weiterbildung ist Arbeitszeit.
 
 ## § 26
 <!-- {"label":"§ 26","id":"LBG40021773","since":"2020-01-01"} -->
@@ -412,7 +424,7 @@ Diese Verwendungsbeschränkungen gelten auch im Verhältnis zwischen Bedienstete
 (3) Abs. 1 und 2 sind auf befristete Betrauungen mit einem Arbeitsplatz gemäß § 28 Abs. 4 und auf Verwendungen gemäß § 8 Abs. 1 und Abs. 2 Z 1 und 4 nicht anzuwenden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40022452","since":"2021-10-01","amended_by":"LGBl. Nr. 83/2020"} -->
+<!-- {"label":"§ 33","id":"LBG40025593","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
 
 **§ 33**
 **Telearbeit**
@@ -426,6 +438,7 @@ Diese Verwendungsbeschränkungen gelten auch im Verhältnis zwischen Bedienstete
 - 3. die Zeiten der dienstlichen Erreichbarkeit während der Telearbeit und
 - 4. die Anlassfälle und Zeiten der Anwesenheitspflicht an der Dienststelle.
 (3) Telearbeit kann höchstens für die Dauer eines Jahres vereinbart werden. Verlängerungen um jeweils höchstens ein Jahr sind zulässig.
+(3a) Wird trotz Anregung und Zustimmung der oder des Bediensteten keine entsprechende Vereinbarung nach Abs. 1 getroffen, so ist dies schriftlich zu begründen.
 (4) Die Vereinbarung von Telearbeit endet
 - 1. durch Erklärung des Dienstgebers, wenn
   - a) eine der Voraussetzungen nach Abs. 1 entfällt oder
@@ -585,7 +598,7 @@ als die Besonderheiten der Tätigkeiten einer Anwendung dieser Bestimmungen zwin
 (2) Abweichend von Abs. 1 und Abs. 1a gilt für Bedienstete, deren Aufgabenbereich im Lenken von Dienstkraftwagen besteht, die Reisezeit im Ausmaß von 100% als Arbeitszeit.
 
 ## § 46
-<!-- {"label":"§ 46","id":"LBG40025112","since":"2020-01-01","amended_by":"LGBl. Nr. 80/2022"} -->
+<!-- {"label":"§ 46","id":"LBG40025594","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
 
 **§ 46**
 **Zeitliche Mehrdienstleistungen**
@@ -600,10 +613,7 @@ als die Besonderheiten der Tätigkeiten einer Anwendung dieser Bestimmungen zwin
 - 1. im Verhältnis 1 : 1,5 in Freizeit auszugleichen oder
 - 2. nach besoldungsrechtlichen Vorschriften abzugelten oder
 - 3. im Verhältnis 1 : 1 in Freizeit auszugleichen und zusätzlich nach besoldungsrechtlichen Vorschriften abzugelten.
-(5) Auf Werktagsüberstunden einer oder eines, aus welchem Rechtsgrund auch immer (zB vereinbarte Teilbeschäftigung, teilweise Außerdienststellung, teilweise Dienstfreistellung, Herabsetzung der Wochenarbeitszeit), nicht im vollen Beschäftigungsausmaß beschäftigten Bediensteten ist Abs. 4 bis zur Überschreitung der regelmäßigen Wochenarbeitszeit nach § 38 Abs. 2 oder 7 im Kalenderquartalsdurchschnitt nicht anzuwenden. Solche zeitlichen Mehrdienstleistungen sind je nach Anordnung
-- 1. im Verhältnis 1 : 1,25 in Freizeit auszugleichen,
-- 2. nach besoldungsrechtlichen Vorschriften abzugelten oder
-- 3. im Verhältnis 1 : 1 in Freizeit auszugleichen und zusätzlich nach besoldungsrechtlichen Vorschriften abzugelten.
+(5) (Anm.: entfallen mit LGBl. Nr. 35/2023)
 (6) Folgende Zeiten gelten jedenfalls nicht als Überstunden:
 - 1. Zeiten der von Bediensteten angestrebten Einarbeitung von Arbeitszeiten (zB im Fall eines Diensttausches oder einer sonstigen angestrebten Verlegung der Zeit der Dienstleistung) und
 - 2. Zeitguthaben aus der gleitenden Arbeitszeit, soweit sie die im Gleitzeitdienstplan festgelegte Obergrenze für jeweils in das Folgekalenderquartal übertragbare Zeitguthaben nicht übersteigen. Diese Zeiten sind, soweit dies nicht bereits erfolgt ist, ausschließlich im Verhältnis 1 : 1 in Freizeit abzugelten.
@@ -630,7 +640,7 @@ als die Besonderheiten der Tätigkeiten einer Anwendung dieser Bestimmungen zwin
 - 2. in den übrigen Fällen, wenn die oder der Bedienstete infolge der Herabsetzung der regelmäßigen Wochenarbeitszeit aus wichtigen dienstlichen Gründen weder im Rahmen ihres oder seines bisherigen Arbeitsplatzes noch auf einem anderen ihrer oder seiner dienstrechtlichen Stellung zumindest entsprechenden Arbeitsplatz verwendet werden könnte.
 
 ## § 49
-<!-- {"label":"§ 49","id":"LBG40021796","since":"2020-01-01"} -->
+<!-- {"label":"§ 49","id":"LBG40025595","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
 
 **§ 49**
 **Herabsetzung der regelmäßigen Wochenarbeitszeit zur Betreuung eines Kindes**
@@ -639,13 +649,13 @@ als die Besonderheiten der Tätigkeiten einer Anwendung dieser Bestimmungen zwin
 - 2. eines Wahl- oder Pflegekindes oder
 - 3. eines sonstigen Kindes, für dessen Unterhalt die oder der Bedienstete und (oder) ihr oder sein Ehegatte überwiegend aufkommen,
 zu vereinbaren. § 48 Abs. 2 und 4 ist anzuwenden. Bei teilbeschäftigten Bediensteten darf dadurch das bestehende oder für die Zukunft vereinbarte Beschäftigungsausmaß nicht überschritten werden.
-(2) Die Herabsetzung ist für die Dauer eines Jahres oder eines Vielfachen eines Jahres oder bis zum Schuleintritt des Kindes zu vereinbaren. Sie endet spätestens mit dem Schuleintritt des Kindes.
+(2) Die Herabsetzung ist für die Dauer eines Jahres oder eines Vielfachen eines Jahres oder bis zur Vollendung des achten Lebensjahres des Kindes zu vereinbaren. Sie endet spätestens mit der Vollendung des achten Lebensjahres des Kindes.
 (3) Eine solche Herabsetzung ist nur zulässig, wenn
-- 1. das Kind dem Haushalt der oder des Bediensteten angehört und noch nicht schulpflichtig ist und
+- 1. das Kind dem Haushalt der oder des Bediensteten angehört und
 - 2. die oder der Bedienstete das Kind überwiegend selbst betreuen will.
 (4) Die oder der Bedienstete hat den Antrag auf Herabsetzung der regelmäßigen Wochenarbeitszeit spätestens zwei Monate vor dem gewollten Wirksamkeitsbeginn zu stellen.
 (5) Abweichend von Abs. 1 und 2 ist mit der oder dem Bediensteten für die von ihr oder ihm beantragte Dauer, während der sie oder er Anspruch auf Kinderbetreuungsgeld hat, eine Herabsetzung der regelmäßigen Wochenarbeitszeit auch unter die Hälfte des für eine Vollbeschäftigung vorgesehenen Ausmaßes zu vereinbaren.
-(6) Abweichend von Abs. 2 und 3 ist eine Herabsetzung der regelmäßigen Wochenarbeitszeit zur Pflege oder Betreuung eines im gemeinsamen Haushalt lebenden Kindes mit erheblicher Behinderung, für das erhöhte Familienbeihilfe im Sinne des § 8 Abs. 4 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376/1967, bezogen wird, auch nach dem Schuleintritt des Kindes oder über den Schuleintritt des Kindes hinaus zu vereinbaren. Der gemeinsame Haushalt nach Abs. 3 Z 1 besteht weiter, wenn sich das Kind mit erheblicher Behinderung nur zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält.
+(6) Abweichend von Abs. 2 und 3 ist eine Herabsetzung der regelmäßigen Wochenarbeitszeit zur Pflege oder Betreuung eines im gemeinsamen Haushalt lebenden Kindes mit erheblicher Behinderung, für das erhöhte Familienbeihilfe im Sinne des § 8 Abs. 4 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376/1967, bezogen wird, auch nach der Vollendung des achten Lebensjahres des Kindes oder über die Vollendung des achten Lebensjahres des Kindes hinaus zu vereinbaren. Der gemeinsame Haushalt nach Abs. 3 Z 1 besteht weiter, wenn sich das Kind mit erheblicher Behinderung nur zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält.
 
 ## § 50
 <!-- {"label":"§ 50","id":"LBG40021797","since":"2020-01-01"} -->
@@ -666,11 +676,11 @@ zu vereinbaren. § 48 Abs. 2 und 4 ist anzuwenden. Bei teilbeschäftigten Bedien
 (3) Zeiten, um die sich dadurch ein ursprünglich vorgesehener Zeitraum der Herabsetzung der regelmäßigen Wochenarbeitszeit nach § 48 verkürzt, bleiben für eine neuerliche Herabsetzung der regelmäßigen Wochenarbeitszeit gewahrt. Bruchteile eines Jahres können bei einer neuerlichen Herabsetzung der regelmäßigen Wochenarbeitszeit nach § 48 nur ungeteilt in Anspruch genommen werden.
 
 ## § 52
-<!-- {"label":"§ 52","id":"LBG40021799","since":"2020-01-01"} -->
+<!-- {"label":"§ 52","id":"LBG40025596","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
 
 **§ 52**
 **Pflegeteilzeit**
-(1) Bei Vorliegen der Voraussetzungen nach § 76 Abs. 1 Z 2 oder 3 ist mit der oder dem Bediensteten auf ihren oder seinen Antrag die Herabsetzung der regelmäßigen Wochenarbeitszeit für mindestens einen Monat und höchstens drei Monate bis auf ein Viertel des für eine Vollbeschäftigung vorgesehenen Ausmaßes zu vereinbaren (Pflegeteilzeit), wenn keine wichtigen dienstlichen Interessen entgegenstehen. Bei teilbeschäftigten Bediensteten darf dadurch das bestehende oder für die Zukunft vereinbarte Beschäftigungsausmaß nicht überschritten werden. § 50 ist anzuwenden.
+(1) Bei Vorliegen der Voraussetzungen nach § 76 Abs. 1 Z 2 oder 3 ist mit der oder dem Bediensteten auf ihren oder seinen Antrag die Herabsetzung der regelmäßigen Wochenarbeitszeit für mindestens einen Monat und höchstens drei Monate bis auf ein Viertel des für eine Vollbeschäftigung vorgesehenen Ausmaßes zu vereinbaren (Pflegeteilzeit), wenn keine wichtigen dienstlichen Interessen entgegenstehen. Bei teilbeschäftigten Bediensteten darf dadurch das bestehende oder für die Zukunft vereinbarte Beschäftigungsausmaß nicht überschritten werden. Wird Pflegeteilzeit nicht gewährt, ist dies schriftlich zu begründen. § 50 ist anzuwenden.
 (2) Eine Pflegeteilzeit ist für jede zu betreuende Angehörige oder jeden zu betreuenden Angehörigen grundsätzlich nur einmal zulässig. Bei einer Erhöhung des Pflegebedarfs um zumindest eine Pflegegeldstufe (§ 9 Abs. 4 Bundespflegegeldgesetz - BPGG, BGBl. Nr. 110/1993) ist einmalig die Vereinbarung einer neuerlichen Pflegeteilzeit auf Antrag zulässig.
 (3) Der Dienstgeber hat auf Antrag der oder des Bediensteten die vorzeitige Rückkehr zur ursprünglichen regelmäßigen Wochenarbeitszeit bei
 - 1. Aufnahme in stationäre Pflege oder Betreuung in Pflegeheimen und ähnlichen Einrichtungen,
@@ -848,12 +858,12 @@ Die oder der Bedienstete, die oder der
 ist, ist für die Dauer dieser Funktion außer Dienst zu stellen.
 
 ## § 69
-<!-- {"label":"§ 69","id":"LBG40023807","since":"2021-07-10","amended_by":"LGBl. Nr. 53/2021"} -->
+<!-- {"label":"§ 69","id":"LBG40025597","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
 
 **§ 69**
 **Pflegefreistellung**
 (1) Die oder der Bedienstete hat - unbeschadet des § 73 - Anspruch auf Pflegefreistellung, wenn sie oder er aus einem der folgenden Gründe nachweislich an der Dienstleistung verhindert ist:
-- 1. wegen der notwendigen Pflege einer oder eines im gemeinsamen Haushalt lebenden erkrankten oder verunglückten nahen Angehörigen (Abs. 2) oder Kindes der Person, mit der die oder der Bedienstete in Lebensgemeinschaft oder eingetragener Partnerschaft lebt, oder
+- 1. wegen der notwendigen Pflege oder Unterstützung einer oder eines erkrankten oder verunglückten nahen Angehörigen (Abs. 2) oder einer im gemeinsamen Haushalt lebenden erkrankten oder verunglückten Person, oder
 - 2. wegen der notwendigen Betreuung ihres oder seines Kindes, Wahl- oder Pflegekindes, Stiefkindes oder des Kindes der Person, mit der die oder der Bedienstete in Lebensgemeinschaft oder eingetragener Partnerschaft lebt, wenn die Person, die das Kind ständig betreut hat, aus den Gründen des § 23 Abs. 2 Z 1 bis 4 Bgld. MVKG für diese Pflege ausfällt, oder
 - 3. wegen der Begleitung ihres oder seines erkrankten Kindes, Wahl- oder Pflegekindes, Stiefkindes oder des Kindes der Person, mit der sie oder er in Lebensgemeinschaft oder eingetragener Partnerschaft lebt, bei einem stationären Aufenthalt in einer Heil- und Pflegeanstalt, sofern das Kind das zehnte Lebensjahr noch nicht vollendet hat.
 (2) Als nahe Angehörige sind die Ehegattin, der Ehegatte und Personen anzusehen, die mit der oder dem Bediensteten in gerader Linie verwandt sind, ferner Geschwister, Stief-, Wahl- und Pflegekinder sowie die Person, mit der die oder der Bedienstete in Lebensgemeinschaft oder eingetragener Partnerschaft lebt.
@@ -865,7 +875,7 @@ ist, ist für die Dauer dieser Funktion außer Dienst zu stellen.
 (6) Ändert sich das Beschäftigungsausmaß der oder des Bediensteten während des Kalenderjahres, so ist die in diesem Kalenderjahr bereits verbrauchte Zeit der Pflegefreistellung in dem Ausmaß umzurechnen, das der Änderung des Beschäftigungsausmaßes entspricht. Bruchteile von Stunden sind hierbei auf volle Stunden aufzurunden.
 (7) Ist der Anspruch auf Pflegefreistellung erschöpft, kann zu einem in Abs. 4 genannten Zweck noch nicht verbrauchter Erholungsurlaub ohne vorherige Vereinbarung mit dem Dienstgeber angetreten werden.
 (8) Die Dauer einer Urlaubsunterbrechung gemäß § 63 Abs. 5 ist auf das Ausmaß nach den Abs. 3 und 4 anzurechnen.
-(9) Im Fall der notwendigen Pflege ihres oder seines erkrankten Kindes (Wahl- oder Pflegekindes) hat auch jene Bedienstete oder jener Bediensteter Anspruch auf Pflegefreistellung nach Abs. 1 Z 1, Abs. 4 und 7, die oder der nicht mit ihrem oder seinem erkrankten Kind (Wahl- oder Pflegekind) im gemeinsamen Haushalt lebt.
+(9) Im Fall der notwendigen Pflege ihres oder seines erkrankten Kindes (Wahl- oder Pflegekindes) hat auch jene Bedienstete oder jener Bediensteter Anspruch auf Pflegefreistellung nach Abs. 4 und 7, die oder der nicht mit ihrem oder seinem erkrankten Kind (Wahl- oder Pflegekind) im gemeinsamen Haushalt lebt.
 
 ## § 70
 <!-- {"label":"§ 70","id":"LBG40021817","since":"2020-01-01"} -->
@@ -997,6 +1007,14 @@ Der gemeinsame Haushalt nach Z 1 besteht weiter, wenn sich das Kind mit erheblic
 - 2. wenn dieser Arbeitsplatz nicht mehr existiert, mit einem anderen gleichwertigen Arbeitsplatz ihrer oder seiner Dienststelle oder
 - 3. wenn ein solcher Arbeitsplatz nicht zur Verfügung steht, mit einem gleichwertigen Arbeitsplatz einer anderen Dienststelle
 betraut zu werden. Bei der Zuweisung eines Arbeitsplatzes einer anderen Dienststelle ist nach Möglichkeit auf Wünsche der oder des Bediensteten Bedacht zu nehmen, die sich auf die örtliche Lage des Arbeitsplatzes beziehen.
+
+## § 78a
+<!-- {"label":"§ 78a","id":"LBG40025607","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
+
+**§ 78a**
+**Sonstige Rechte**
+(1) Die oder der Bedienstete, die oder der eine zulässige Nebenbeschäftigung gemäß § 22 ausübt oder eine Telearbeit nach § 33, eine Herabsetzung der regelmäßigen Wochendienstzeit zur Betreuung eines Kindes nach § 49, eine Pflegeteilzeit nach § 52, einen Frühkarenzurlaub nach § 75 oder eine Pflegefreistellung nach § 69 beantragt oder in Anspruch nimmt, darf deswegen durch die Vertreterin oder den Vertreter des Dienstgebers nicht benachteiligt werden.
+(2) Die oder der Bedienstete, die oder der eines der in Abs. 1 aufgezählten Rechte geltend macht, darf als Reaktion darauf nicht benachteiligt werden. Dasselbe gilt für das Recht auf Zurverfügungstellung von Informationen zum Dienstverhältnis nach § 6 Abs. 2, 7 und 8.
 
 ## § 79
 <!-- {"label":"§ 79","id":"LBG40021826","since":"2020-01-01"} -->
@@ -1210,7 +1228,7 @@ festzusetzen.
 (11) Abweichend von Abs. 9 gelten zeitliche Mehrleistungen, die nachweislich im Rahmen von vom Dienstgeber angeordneter Tätigkeit in einem Krisenstab erbracht werden, nicht als abgegolten. Von der in diesem Fall gebührenden Grundvergütung gemäß § 92 Abs. 2 ist jener Anteil in Abzug zu bringen, mit dem die zeitlichen Mehrleistungen abgegolten werden.
 
 ## § 92
-<!-- {"label":"§ 92","id":"LBG40021839","since":"2020-01-01"} -->
+<!-- {"label":"§ 92","id":"LBG40025598","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
 
 **§ 92**
 **Überstundenvergütung**
@@ -1218,9 +1236,7 @@ festzusetzen.
 - 1. im Fall der Abgeltung gemäß § 46 Abs. 4 Z 2 (besoldungsmäßige Abgeltung) die Grundvergütung und den Überstundenzuschlag sowie
 - 2. im Fall der Abgeltung gemäß § 46 Abs. 4 Z 3 (Ausgleich in Freizeit und besoldungsmäßige Abgeltung) den Überstundenzuschlag.
 (2) Die Grundvergütung für die Überstunde beträgt 1/173,2 des Monatsbezuges abzüglich der Kinderzulage der oder des Bediensteten.
-(3) Der Überstundenzuschlag beträgt:
-- 1. 25% der Grundvergütung für Überstunden von nicht im vollen Beschäftigungsausmaß beschäftigten Bediensteten (zB vereinbarte Teilbeschäftigung, teilweise Außerdienststellung, teilweise Dienstfreistellung, Herabsetzung der Wochenarbeitszeit) bis zur Überschreitung der regelmäßigen Wochenarbeitszeit nach § 38 Abs. 2 oder 7 im Durchschnitt des Kalenderquartals,
-- 2. im Übrigen 50% der Grundvergütung.
+(3) Der Überstundenzuschlag beträgt 50% der Grundvergütung.
 (4) Abrechnungszeitraum für die Überstundenvergütung ist das Kalenderquartal. Die im Kalenderquartal geleisteten Überstunden sind zusammenzuzählen. Für Bruchteile von Überstunden, die sich dabei ergeben, gebührt der oder dem Bediensteten der verhältnismäßige Teil der Überstundenvergütung.
 
 ## § 93
@@ -1387,6 +1403,33 @@ worden ist.
 **Übergangsbestimmung betreffend die Gewährung von Vergütungen für Pflege- und Betreuungspersonal**
 Die Landesregierung hat den Bediensteten im Pflege- und Betreuungsbereich gemäß Entgelterhöhungs-Zweckzuschussgesetz - EEZG, BGBl. I Nr. 104/2022, für den Zeitraum 1. Jänner 2022 bis 31. Dezember 2023 durch Verordnung Vergütungen zu gewähren. In dieser Verordnung sind insbesondere nähere Bestimmungen über den Kreis der Anspruchsberechtigten, die Anspruchsvoraussetzungen sowie über die Höhe der Vergütungen und deren Auszahlungsmodalitäten festzulegen. Eine solche Verordnung kann rückwirkend, frühestens jedoch mit 1. Jänner 2022 in Kraft gesetzt werden.
 
+## § 105b
+<!-- {"label":"§ 105b","id":"LBG40025608","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
+
+**10a. Abschnitt**
+**Schutz von Eltern und pflegenden Angehörigen**
+**§ 105b**
+**Rechtsfolgen der Verletzung des Diskriminierungsverbotes**
+(1) Hinsichtlich
+- 1. der Rechtsfolgen einer Verletzung des Diskriminierungsverbotes nach § 78a und
+- 2. der Bemessung des Schadenersatzes
+gelten die §§ 11 bis 14, 16, 17 und § 18b des Burgenländischen Landes-Gleichbehandlungsgesetzes - Bgld. L-GBG sinngemäß.
+(2) Bei der Geltendmachung von Ansprüchen nach Abs. 1 gelten hinsichtlich
+- 1. der Fristen und
+- 2. der Beweislastumkehr
+die §§ 19 und 19a des Bgld. L-GBG sinngemäß.
+
+## § 105c
+<!-- {"label":"§ 105c","id":"LBG40025609","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
+
+**§ 105c**
+**Benachteiligungsverbot**
+(1) Die oder der Bedienstete darf als Reaktion auf eine Beschwerde oder die Einleitung eines Verfahrens zur Durchsetzung des Diskriminierungsverbotes nach § 78a nicht entlassen, gekündigt oder anders benachteiligt werden.
+(2) Folgende Bestimmungen des Bgld. L-GBG sind sinngemäß anzuwenden:
+- 1. hinsichtlich der Rechtsfolgen einer Verletzung des Benachteiligungsverbotes nach Abs. 1 die §§ 11 bis 14, 16, 17 und § 18b,
+- 2. hinsichtlich der Fristen für die Geltendmachung von Ansprüchen § 19 und
+- 3. hinsichtlich der Beweislastumkehr § 19a Abs. 1.
+
 ## § 106
 <!-- {"label":"§ 106","id":"LBG40021853","since":"2020-01-01"} -->
 
@@ -1408,7 +1451,7 @@ Die Landesregierung hat den Bediensteten im Pflege- und Betreuungsbereich gemä�
 (3) Haben Dienstverhinderungen wegen Unfall oder Krankheit oder aus den Gründen des § 88 Abs. 7 ein Jahr gedauert, so endet das Dienstverhältnis mit Ablauf dieser Frist, es sei denn, dass vorher seine Fortsetzung vereinbart wurde. Bei der Berechnung der einjährigen Frist gilt eine Dienstverhinderung, die innerhalb von sechs Monaten nach Wiederantritt des Dienstes eintritt, als Fortsetzung der früheren Dienstverhinderung. Der Dienstgeber hat die Bedienstete oder den Bediensteten spätestens drei Monate vor Ablauf der Frist nachweislich vom bevorstehenden Ende des Dienstverhältnisses zu verständigen. Erfolgt die nachweisliche Verständigung später, endet das Dienstverhältnis drei Monate nach dieser Verständigung, sofern die oder der Bedienstete bis dahin den Dienst nicht wieder angetreten hat und vor Ablauf dieser Frist auch keine Verlängerung des Dienstverhältnisses vereinbart worden ist. Die Verständigung gilt auch dann als nachweislich erfolgt, wenn sie auf eine Weise zugestellt oder hinterlegt wurde, die den Vorschriften des Zustellgesetzes über die Zustellung zu eigenen Handen oder über eine nachfolgende Hinterlegung entspricht. Abgabestelle ist jedenfalls auch eine von der oder dem Bediensteten dem Dienstgeber bekanntgegebene Wohnadresse.
 
 ## § 107
-<!-- {"label":"§ 107","id":"LBG40021854","since":"2020-01-01"} -->
+<!-- {"label":"§ 107","id":"LBG40025623","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
 
 **§ 107**
 **Kündigung**
@@ -1430,6 +1473,16 @@ Die Landesregierung hat den Bediensteten im Pflege- und Betreuungsbereich gemä�
 (5) Hinsichtlich der Kündigungsbeschränkungen bei weiblichen Bediensteten vor und nach ihrer Niederkunft gelten die allgemeinen gesetzlichen Vorschriften.
 (6) Eine entgegen die Bestimmungen gemäß Abs. 1 bis 5 ausgesprochene Kündigung ist rechtsunwirksam.
 (7) Eine Kündigung nach Abs. 1 kann nur binnen eines Monats nach Beendigung des Dienstverhältnisses bei Gericht angefochten werden.
+(8) Eine Bedienstete oder ein Bediensteter darf nicht aufgrund der Beantragung, Inanspruchnahme oder Ausübung
+- 1. einer Telearbeit nach § 33,
+- 2. einer Herabsetzung der regelmäßigen Wochendienstzeit zur Betreuung eines Kindes nach § 49,
+- 3. einer Pflegeteilzeit nach § 52,
+- 4. einer zulässigen Nebenbeschäftigung nach § 22,
+- 5. eines Frühkarenzurlaubes nach § 75 oder
+- 6. einer Pflegefreistellung nach § 69
+gekündigt werden. Gleiches gilt für das Verlangen nach Zurverfügungstellung von Informationen zum Dienstverhältnis nach § 6 Abs. 2, 7 und 8.
+(9) Wird die oder der Bedienstete im ersten Jahr des Dienstverhältnisses gekündigt und ist sie oder er der Ansicht aufgrund eines in Abs. 8 genannten Umstandes gekündigt worden zu sein, kann sie oder er eine schriftliche Begründung der Kündigung verlangen.
+(10) Ist die oder der Bedienstete der Ansicht aufgrund eines in Abs. 8 Z 4 bis 6 genannten Umstandes oder des Verlangens nach Zurverfügungstellung von Informationen zum Dienstverhältnis nach § 6 Abs. 2 oder 8 gekündigt worden zu sein, trägt der Dienstgeber die Beweislast dafür, dass die Kündigung aus anderen Gründen erfolgt ist.
 
 ## § 108
 <!-- {"label":"§ 108","id":"LBG40021855","since":"2020-01-01"} -->
@@ -1447,7 +1500,7 @@ weniger als 6 Monaten 1 Woche,
 Die Kündigungsfrist endet, wenn sie nach Wochen bemessen ist, mit dem Ablauf einer Woche, wenn sie nach Monaten bemessen ist, mit dem Ablauf eines Kalendermonats.
 
 ## § 109
-<!-- {"label":"§ 109","id":"LBG40021856","since":"2020-01-01"} -->
+<!-- {"label":"§ 109","id":"LBG40025599","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
 
 **§ 109**
 **Vorzeitige Auflösung des Dienstverhältnisses**
@@ -1459,6 +1512,7 @@ Die Kündigungsfrist endet, wenn sie nach Wochen bemessen ist, mit dem Ablauf ei
 - 4. sich weigert, die Dienstverrichtungen ordnungsgemäß zu versehen oder sich dienstlichen Anordnungen ihrer oder seiner Vorgesetzten zu fügen,
 - 5. eine Nebenbeschäftigung ausübt, die dem Anstand widerstreitet oder die sie oder ihn an der vollständigen oder genauen Erfüllung ihrer oder seiner Dienstpflichten hindert und sie oder er diese Beschäftigung trotz Aufforderung nicht aufgibt,
 - 6. sich eine im § 63 Abs. 2 angeführte Bescheinigung arglistig beschafft oder missbräuchlich verwendet.
+(2a) Eine Bedienstete oder ein Bediensteter darf nicht aufgrund der in § 107 Abs. 8 aufgezählten Gründe entlassen werden. Ist die oder der Bedienstete der Ansicht, dass sie oder er aus einem dieser Gründe entlassen wurde, kann sie oder er eine schriftliche Begründung der Entlassung verlangen. Die Beweislastregel des § 107 Abs. 10 ist auch auf die Entlassung anwendbar.
 (3) Ist ein strafgerichtliches Urteil gegen die oder den Bediensteten gemäß den §§ 92, 201 bis 217, 312 und 312a StGB ergangen oder hat eine strafgerichtliche Verurteilung den Amtsverlust gemäß § 27 StGB zur Folge, so gilt das Dienstverhältnis mit dem Zeitpunkt des Eintritts der Rechtskraft des strafgerichtlichen Urteils als aufgelöst, sofern es nicht bereits nach Abs. 2 vorzeitig aufgelöst wurde. Dies ist für aus der Auflösung des Dienstverhältnisses resultierende Ansprüche einer Entlassung gemäß Abs. 2 gleichzuhalten.
 (4) Das gleiche gilt bei Bediensteten
 - 1. in einer gemäß § 29 Inländern vorbehaltenen Verwendung für den Fall des Verlustes der österreichischen Staatsbürgerschaft;
@@ -1704,7 +1758,7 @@ In die im § 124 Abs. 3 und im § 131 angeführte Gesamtverwendungsdauer sind bi
 (4) Die Erteilung von Privatunterricht an Schülerinnen oder Schüler oder an Studierende des Joseph Haydn-Konservatoriums stellt eine unzulässige Nebenbeschäftigung im Sinne des § 22 Abs. 4 dar.
 
 ## § 127
-<!-- {"label":"§ 127","id":"LBG40025116","since":"2022-01-01","amended_by":"LGBl. Nr. 80/2022"} -->
+<!-- {"label":"§ 127","id":"LBG40025600","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
 
 **§ 127**
 **Besondere Vergütung für zeitliche Mehrdienstleistungen**
@@ -1724,9 +1778,7 @@ abwesend ist, zur Gänze unterbleibt.
 (5) Die Vergütung gemäß Abs. 2 ist abweichend von Abs. 4 Z 1 am Allerseelentag, am Festtag des Landespatrons und am Dienstag nach Pfingsten sowie in Ferialzeiten einzustellen, die mindestens eine Woche dauern.
 (6) In Fällen der Abs. 4 und 5 ist pro Tag ein Fünftel der Vergütung gemäß Abs. 2 einzustellen. Unterbleibt der Unterricht während einer gesamten Woche, ist die Vergütung gemäß Abs. 2 (mit Ausnahme des Abs. 4 Z 4) zur Gänze einzustellen.
 (7) Einer Vertragslehrerin oder einem Vertragslehrer, die oder der außerhalb ihrer oder seiner laut Diensteinteilung zu haltenden Unterrichtsstunden zur Vertretung einer vorübergehend an der Erfüllung ihrer lehramtlichen Pflichten gehinderten Vertragslehrerin oder eines solchen Vertragslehrers herangezogen wird, gebührt für jede Vertretungsstunde eine Vergütung. Diese Vergütung beträgt 40,50 Euro (Wert 2022). Dieser Betrag erhöht sich im selben Prozentsatz wie sich der Referenzbetrag gemäß § 4 Abs. 4 LBBG 2001 erhöht.
-(8) Auf eine Vertragslehrerin oder einen Vertragslehrer, deren oder dessen Lehrverpflichtung nach § 122 in Verbindung mit §§ 48 bis 53 herabgesetzt worden ist oder der eine Teilzeitbeschäftigung nach dem Bgld. MVKG in Anspruch nimmt, sind die Abs. 1 bis 7 mit folgenden Abweichungen anzuwenden:
-- 1. Die herabgesetzte Lehrverpflichtung der Vertragslehrerin oder des Vertragslehrers gilt als wöchentliche Lehrverpflichtung im Sinne des Abs. 1.
-- 2. Für Zeiten, mit denen die Vertragslehrerin oder der Vertragslehrer lediglich das Ausmaß der herabgesetzten - und nicht einer vollen - Lehrverpflichtung überschreitet, tritt an Stelle der im Abs. 2 angeführten Vergütung eine Vergütung von 1,2% des Monatsgehalts der Vertragslehrerin oder des Vertragslehrers.
+(8) Auf eine Vertragslehrerin oder einen Vertragslehrer, deren oder dessen Lehrverpflichtung nach § 122 in Verbindung mit §§ 48 bis 53 herabgesetzt worden ist oder die oder der eine Teilzeitbeschäftigung nach dem Bgld. MVKG in Anspruch nimmt, sind die Abs. 1 bis 7 mit der Abweichung anzuwenden, dass die herabgesetzte Lehrverpflichtung der Vertragslehrerin oder des Vertragslehrers als wöchentliche Lehrverpflichtung im Sinne des Abs. 1 gilt.
 (9) Teilbeschäftigte Vertragslehrerinnen und Vertragslehrer können, wenn der Unterricht sonst nicht sichergestellt ist, in einem ihre vertraglich bestimmte Lehrverpflichtung überschreitenden Ausmaß zur Vertretung einer oder eines vorübergehend an der Erfüllung ihrer oder seiner lehramtlichen Pflichten gehinderten Lehrerin oder Lehrers herangezogen werden.
 
 ## § 128
@@ -2002,7 +2054,7 @@ Abweichend von § 64 tritt der Verfall von Erholungsurlaub, dessen Verbrauch aus
 Auf Bedienstete gemäß § 2 Abs. 1, die zum Ausbildungs- oder Präsenzdienst einberufen oder zum Zivildienst zugewiesen werden, ist das Arbeitsplatz-Sicherungsgesetz 1991 sinngemäß anzuwenden.
 
 ## § 143
-<!-- {"label":"§ 143","id":"LBG40024645","since":"2022-04-21","amended_by":"LGBl. Nr. 27/2022"} -->
+<!-- {"label":"§ 143","id":"LBG40025601","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
 
 **§ 143**
 **Umsetzungshinweise**
@@ -2020,10 +2072,12 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 11. Richtlinie 2011/95/EU über Normen für die Anerkennung von Drittstaatsangehörigen oder Staatenlosen als Personen mit Anspruch auf internationalen Schutz, für einen einheitlichen Status für Flüchtlinge oder für Personen mit Anrecht auf subsidiären Schutz und für den Inhalt des zu gewährenden Schutzes, ABl. Nr. L 337 vom 20.12.2011 S. 9,
 - 12. Richtlinie 2011/98/EU über ein einheitliches Verfahren zur Beantragung einer kombinierten Erlaubnis für Drittstaatsangehörige, sich im Hoheitsgebiet eines Mitgliedstaats aufzuhalten und zu arbeiten, sowie ein gemeinsames Bündel von Rechten für Drittstaatsarbeitnehmer, die sich rechtmäßig in einem Mitgliedstaat aufhalten, ABl. Nr. L 343 vom 23.12.2011 S. 1,
 - 13. Richtlinie 2011/93/EU zur Bekämpfung des sexuellen Missbrauchs und der sexuellen Ausbeutung von Kindern sowie der Kinderpornografie sowie zur Ersetzung des Rahmenbeschlusses 2004/68/JI des Rates, ABl. Nr. L 335 vom 17.12.2011 S. 1, in der Fassung der Berichtigung, ABl. Nr. L 018 vom 21.01.2012 S. 7,
-- 14. Richtlinie 2019/1937/EU zum Schutz von Personen, die Verstöße gegen das Unionsrecht melden, ABl. Nr. L 305 vom 26.11.2019 S. 17.
+- 14. Richtlinie 2019/1937/EU zum Schutz von Personen, die Verstöße gegen das Unionsrecht melden, ABl. Nr. L 305 vom 26.11.2019 S. 17,
+- 15. Richtlinie 2019/1152/EU über transparente und vorhersehbare Arbeitsbedingungen in der Europäischen Union, ABl. Nr. L 186 vom 11.07.2019 S. 105,
+- 16. Richtlinie 2019/1158/EU zur Vereinbarkeit von Beruf und Privatleben für Eltern und pflegende Angehörige und zur Aufhebung der Richtlinie 2010/18/EU, ABl. Nr. L 188 vom 12.07.2019 S. 79.
 
 ## § 144
-<!-- {"label":"§ 144","id":"LBG40025422","since":"2023-03-10","amended_by":"LGBl. Nr. 19/2023"} -->
+<!-- {"label":"§ 144","id":"LBG40025602","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
 
 **§ 144**
 **Inkrafttreten, Außerkrafttreten**
@@ -2046,6 +2100,7 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 (9) § 116 Abs. 1 und die Anlage 2 in der Fassung des Gesetzes LGBl. Nr. 17/2023 treten mit 1. Jänner 2023 in Kraft.
 (10) Das Inhaltsverzeichnis, § 135 Abs. 7 und 8 und § 136a in der Fassung des Gesetzes LGBl. Nr. 18/2023 treten rückwirkend mit 1. Jänner 2023 in Kraft.
 (11) Das Inhaltsverzeichnis, § 28 Abs. 4, die Überschrift des § 30 und § 30 Abs. 1a in der Fassung des Gesetzes LGBl. Nr. 19/2023 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+(12) Das Inhaltsverzeichnis, § 6 Abs. 1 bis 3, 7 bis 9, §§ 25, 33 Abs. 3a, § 49 Abs. 2, 3 und 6, § 52 Abs. 1, § 69 Abs. 1 und 9, §§ 78a, 92 Abs. 3, der 10a. Abschnitt samt Überschrift, § 107 Abs. 8 bis 10, § 109 Abs. 2a, § 127 Abs. 8 und § 143 in der Fassung des Gesetzes LGBl. Nr. 35/2023 treten mit der Kundmachung folgenden Tag in Kraft; gleichzeitig entfällt § 46 Abs. 5.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40022018","since":"2020-01-01"} -->
