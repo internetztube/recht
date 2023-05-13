@@ -116,12 +116,6 @@ an ein gemäß dieser Ziffer meldendes Kreditinstitut richtet.
 (2) Bedeutende Kreditinstitute gemäß Art. 6 Abs. 4 der Verordnung (EU) Nr. 1024/2013, die übergeordnete Kreditinstitute gemäß § 30 Abs. 5 BWG sind, haben Plandaten zu Eigenmittelpositionen entsprechend der Anlage I2a zu gliedern.
 (3) Die Meldung gemäß Abs. 1 Z 1 und 2 ist unverzüglich nach Ablauf eines jeden Geschäftsjahres, spätestens aber bis zum 15. des drittfolgenden Monats zu übermitteln. Die Meldung gemäß Abs. 1 Z 3 ist unverzüglich nach Ablauf eines jeden Geschäftsjahres, spätestens aber bis zum 11. des zweitfolgenden Monats zu übermitteln. Die Meldung gemäß Abs. 2 ist unverzüglich nach Ablauf eines jeden Kalenderhalbjahres, spätestens aber bis zum 11. des zweitfolgenden Kalendermonats zu übermitteln.
 
-## § 6c
-<!-- {"label":"§ 6c","id":"NOR40224939","since":"2020-07-22"} -->
-
-**Meldungen von COVID-19-bezogenen Informationen auf unkonsolidierter Ebene**
-§ 6c. Weniger bedeutende Kreditinstitute gemäß Art. 6 Abs. 4 der Verordnung (EU) Nr. 1024/2013, die nicht Teil einer Kreditinstitutsgruppe gemäß § 30 BWG sind, haben Meldungen gemäß der Anlage J2 unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber für das erste Kalendervierteljahr bis zum 12. Mai, für das zweite Kalendervierteljahr bis zum 11. August, für das dritte Kalendervierteljahr bis zum 11. November und für das vierte Kalendervierteljahr bis zum 11. Februar des Folgejahres zu übermitteln.
-
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40238247","since":"2021-10-15","amended_by":"BGBl. II Nr. 432/2021"} -->
 
@@ -174,14 +168,6 @@ an ein gemäß dieser Ziffer meldendes Kreditinstitut richtet.
 - 1. Anlage I2a zu Eigenmittelpositionen;
 - 2. Anlage I3 zum sonstigen Ergebnis, sofern das verantwortliche Unternehmen gemäß § 30 Abs. 6 BWG der Meldung gemäß § 10b unterliegt.
 (3) Die Meldung gemäß den Anlagen I1a, I1b und I3 ist unverzüglich nach Ablauf eines jeden Geschäftsjahres, spätestens aber bis zum 15. des drittfolgenden Monats zu übermitteln. Die Meldung gemäß der Anlage I2b ist unverzüglich nach Ablauf eines jeden Geschäftsjahres, spätestens aber bis zum 11. des zweitfolgenden Monats zu übermitteln. Die Meldung gemäß der Anlage I2a ist unverzüglich nach Ablauf eines jeden Kalenderhalbjahres, spätestens aber bis zum 11. des zweitfolgenden Kalendermonats zu übermitteln.
-
-## § 10d
-<!-- {"label":"§ 10d","id":"NOR40238253","since":"2021-10-15"} -->
-
-**Meldungen von COVID-19-bezogenen Informationen auf konsolidierter Ebene**
-§ 10d. (1) Verantwortliche Unternehmen gemäß § 30 Abs. 6 BWG, die innerhalb weniger bedeutender Kreditinstitutsgruppen gemäß Art. 6 Abs. 4 der Verordnung (EU) Nr. 1024/2013 übergeordnet sind, haben unverzüglich nach Ablauf eines jeden Kalendervierteljahres, spätestens aber für das erste Kalendervierteljahr bis zum 12. Mai, für das zweite Kalendervierteljahr bis zum 11. August, für das dritte Kalendervierteljahr bis zum 11. November und für das vierte Kalendervierteljahr bis zum 11. Februar des Folgejahres auf konsolidierter Ebene folgende COVID-19-bezogene Informationen zu übermitteln:
-- 1. sofern die konsolidierte Bilanzsumme der Kreditinstitutsgruppe zum 31. Dezember 2019 fünf Milliarden Euro überstieg, Meldungen gemäß der Anlage J1;
-- 2. sofern die konsolidierte Bilanzsumme der Kreditinstitutsgruppe zum 31. Dezember 2019 fünf Milliarden Euro nicht überstieg, Meldungen gemäß der Anlage J2.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40251612","since":"2023-03-17","amended_by":"BGBl. II Nr. 67/2023"} -->
@@ -605,24 +591,6 @@ Anm. 1: richtig wäre „§ 14a Abs. 2 vorletzter und letzter Satz“)
 **zur Gesamtergebnisrechnung**
 **gemäß § 10c Abs. 2 Z 2 VERA-V**
 (Anm.: Anlage I3 als PDF dokumentiert)
-
-## Anl. 10/1
-<!-- {"label":"Anl. 10/1","id":"NOR40224955","since":"2020-07-22"} -->
-
-**Anlage J1**
-**zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
-**Ausweis COVID-19-bezogener Informationen**
-**gemäß § 10d Z 1 VERA-V**
-(Anm.: Anlage J1 als PDF dokumentiert)
-
-## Anl. 10/2
-<!-- {"label":"Anl. 10/2","id":"NOR40224956","since":"2020-07-22"} -->
-
-**Anlage J2**
-**zur Verordnung der Finanzmarktaufsichtsbehörde (FMA) zum Vermögens-, Erfolgs- und Risikoausweis (Vermögens-, Erfolgs- und Risikoausweis-Verordnung – VERA-V)**
-**Ausweis COVID-19-bezogener Informationen**
-**gemäß § 6c sowie § 10d Z 2 VERA-V**
-(Anm.: Anlage J2 als PDF dokumentiert)
 
 ## Anl. 11
 <!-- {"label":"Anl. 11","id":"NOR40251613","since":"2023-03-17","amended_by":"BGBl. II Nr. 67/2023"} -->
