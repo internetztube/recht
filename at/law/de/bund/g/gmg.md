@@ -139,7 +139,7 @@ in der ursprünglich eingereichten Fassung, deren Inhalt erst am Prioritätstag 
 (3) Die Anmeldung darf nur eine einzige Erfindung oder eine Gruppe von Erfindungen enthalten, die untereinander in der Weise verbunden sind, daß sie eine einzige allgemeine erfinderische Idee verwirklichen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40059623","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 14","id":"NOR40252839","since":"2023-05-20","amended_by":"BGBl. I Nr. 51/2023"} -->
 
 § 14. (1) Die Anmeldung muß enthalten:
 - 1. den Namen und den Sitz bzw. den Wohnsitz des Anmelders sowie gegebenenfalls seines Vertreters;
@@ -151,7 +151,7 @@ in der ursprünglich eingereichten Fassung, deren Inhalt erst am Prioritätstag 
 - 7. eine Zusammenfassung (Abs. 3).
 (2) Die Ansprüche müssen genau und in unterscheidender Weise angeben, wofür Schutz begehrt wird. Sie müssen von der Beschreibung gestützt sein.
 (3) Die Zusammenfassung muß eine Kurzfassung der in der Anmeldung enthaltenen Offenbarung enthalten. Sie dient ausschließlich der technischen Information und kann nicht für andere Zwecke herangezogen werden, insbesondere nicht zur Bestimmung des Schutzbereiches.
-(4) Die im Abs. 1 Z 4 bis 7 genannten Teile der Anmeldung sind in zwei Ausfertigungen vorzulegen. Sie können auch in englischer oder in französischer Sprache abgefasst sein. Werden Teile der Anmeldung in englischer oder französischer Sprache abgefasst, so ist der Anmelder im Rahmen der Gesetzmäßigkeitsprüfung aufzufordern, innerhalb der im § 18 Abs. 2 vorgesehenen Frist eine Übersetzung ins Deutsche vorzulegen. Diese Übersetzung ist dem Anmeldeverfahren zugrunde zu legen; ihre Richtigkeit wird im Anmeldeverfahren nicht geprüft.
+(4) Die im Abs. 1 Z 4 bis 7 genannten Teile der Anmeldung können auch in englischer oder in französischer Sprache abgefasst sein. Werden Teile der Anmeldung in englischer oder französischer Sprache abgefasst, so ist der Anmelder im Rahmen der Gesetzmäßigkeitsprüfung aufzufordern, innerhalb der im § 18 Abs. 2 vorgesehenen Frist eine Übersetzung ins Deutsche vorzulegen. Diese Übersetzung ist dem Anmeldeverfahren zugrunde zu legen; ihre Richtigkeit wird im Anmeldeverfahren nicht geprüft.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40194887","since":"2017-08-02","amended_by":"BGBl. I Nr. 124/2017"} -->
@@ -199,23 +199,23 @@ eine Gebrauchsmusteranmeldung einreichen und als Anmeldetag der Gebrauchsmustera
 (4) Wird die Prioritätserklärung nicht rechtzeitig abgegeben, werden die Prioritätsbelege nicht rechtzeitig vorgelegt oder wird das Aktenzeichen der Anmeldung, deren Priorität in Anspruch genommen wird, auf amtliche Aufforderung nicht fristgerecht bekanntgegeben, so bestimmt sich die Priorität nach dem Tag der Anmeldung im Inland.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40059627","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 18","id":"NOR40252840","since":"2023-05-20","amended_by":"BGBl. I Nr. 51/2023"} -->
 
 **Gesetzmäßigkeitsprüfung**
 § 18. (1) Jede Anmeldung ist vom Patentamt auf Gesetzmäßigkeit zu prüfen. Eine Prüfung auf Neuheit, erfinderischen Schritt, gewerbliche Anwendbarkeit sowie darauf, ob der Anmelder Anspruch auf Gebrauchsmusterschutz hat, erfolgt im Anmeldeverfahren jedoch nicht. Bestehen gegen die Veröffentlichung und Registrierung des Gebrauchsmusters keine Bedenken, ist gemäß § 19 ein Recherchenbericht zu erstellen.
 (2) Ergibt die Gesetzmäßigkeitsprüfung, dass gegen die Veröffentlichung und Registrierung des Gebrauchsmusters Bedenken bestehen, so ist der Anmelder aufzufordern, sich binnen einer zweimonatigen, aus rücksichtswürdigen Gründen verlängerbaren Frist zu äußern. Wird nach Ablauf der Frist die Unzulässigkeit der Veröffentlichung und Registrierung festgestellt, so ist die Anmeldung zurückzuweisen.
-(3) Bestehen die Bedenken gemäß Abs. 2 darin, daß die Ansprüche uneinheitlich sind, ist dem Anmelder aufzutragen, innerhalb der im Abs. 2 genannten Frist die Einheitlichkeit (§ 13 Abs. 3) herzustellen und eine neue einheitliche Fassung aller aufrechterhaltenen Ansprüche in zwei Ausfertigungen vorzulegen. Wird diesen Aufträgen nicht entsprochen, ist die Anmeldung zur Gänze zurückzuweisen.
+(3) Bestehen die Bedenken gemäß Abs. 2 darin, dass die Ansprüche uneinheitlich sind, ist dem Anmelder aufzutragen, innerhalb der im Abs. 2 genannten Frist die Einheitlichkeit (§ 13 Abs. 3) herzustellen und eine neue einheitliche Fassung aller aufrechterhaltenen Ansprüche vorzulegen. Wird diesen Aufträgen nicht entsprochen, ist die Anmeldung zur Gänze zurückzuweisen.
 (4) Erfolgt innerhalb der im § 20 genannten Frist eine gesonderte Anmeldung des in der ursprünglichen Anmeldung nicht mehr weiterverfolgten Teiles (Abs. 3) und wird hiebei der Tag als Anmeldetag beansprucht, an dem die ursprüngliche Anmeldung beim Patentamt eingereicht worden ist, so kommt der gesonderten Anmeldung dieser Tag als Anmeldetag zu.
 (5) Werden geänderte Anmeldeunterlagen vorgelegt, so wird im Anmeldeverfahren nicht geprüft, ob dadurch über den Inhalt der Anmeldung in ihrer ursprünglichen Fassung hinausgegangen wird.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40113517","since":"2009-12-17","amended_by":"BGBl. I Nr. 126/2009"} -->
+<!-- {"label":"§ 19","id":"NOR40252841","since":"2023-05-20","amended_by":"BGBl. I Nr. 51/2023"} -->
 
 **Recherchenbericht**
 § 19. (1) Bestehen gegen die Veröffentlichung und Registrierung des Gebrauchsmusters keine Bedenken, erstellt das Patentamt den Recherchenbericht, in dem die vom Patentamt zum Zeitpunkt der Erstellung des Berichtes ermittelten Schriftstücke genannt werden, die zur Beurteilung der Neuheit und des erfinderischen Schritts in Betracht gezogen werden können.
 (2) Dem Recherchenbericht sind die Ansprüche zugrunde zu legen. § 4 Abs. 2 Satz 2 und 3 ist sinngemäß anzuwenden. Der Recherchenbericht ist möglichst binnen sechs Monaten ab dem Anmeldetag zu erstellen.
 (3) Stellt der Anmelder keinen Antrag auf beschleunigte Veröffentlichung und Registrierung (§ 27), so ist der Recherchenbericht dem Anmelder mit der Aufforderung zuzustellen, innerhalb einer Frist von zwei Monaten ab Zustellung des Berichtes die Veröffentlichungsgebühr zu zahlen und die Zahlung ordnungsgemäß nachzuweisen. Die Frist ist auf begründeten Antrag zu verlängern.
-(4) Der Anmelder kann innerhalb der im Abs. 3 vorgesehenen Frist die Ansprüche ändern, wobei er eine neue Fassung aller aufrechterhaltenen Ansprüche in zwei Ausfertigungen vorzulegen hat. Eine Ergänzung oder Änderung des Recherchenberichtes erfolgt in einem solchen Fall nicht. § 18 Abs. 3 und 5 ist sinngemäß anzuwenden.
+(4) Der Anmelder kann innerhalb der im Abs. 3 vorgesehenen Frist die Ansprüche ändern, wobei er eine neue Fassung aller aufrechterhaltenen Ansprüche vorzulegen hat. Eine Ergänzung oder Änderung des Recherchenberichtes erfolgt in einem solchen Fall nicht. § 18 Abs. 3 und 5 ist sinngemäß anzuwenden.
 (5) Ist die Zahlung der Veröffentlichungsgebühr nicht ordnungsgemäß nachgewiesen worden (Abs. 3) oder sind die geänderten Ansprüche (Abs. 4) mangelhaft, ist dem Anmelder zur Behebung der Mängel eine einmonatige Frist zu setzen. Werden die Mängel nicht innerhalb dieser Frist behoben, ist die Anmeldung zurückzuweisen.
 
 ## § 20
@@ -353,11 +353,11 @@ Im Patentamt sind zuständig:
 (2) Die Beschlüsse der nach Abs. 1 ermächtigten Bediensteten können wie die des zuständigen Mitgliedes angefochten werden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40152652","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+<!-- {"label":"§ 36","id":"NOR40252842","since":"2023-05-20","amended_by":"BGBl. I Nr. 51/2023"} -->
 
 **Verfahren vor der Nichtigkeitsabteilung**
 § 36. (1) Die Nichtigkeitsabteilung verhandelt über die im § 33 Abs. 1 Z 4 genannten Anträge und Ansprüche vorbehaltlich Abs. 3 in sinngemäßer Anwendung der §§ 112 bis 125 des Patentgesetzes 1970, BGBl. Nr. 259, in Senaten, die jeweils aus zwei rechtskundigen und drei fachtechnischen Mitgliedern bestehen.
-(2) Für Zwischenentscheidungen in der Nichtigkeitsabteilung genügt die Anwesenheit von drei Mitgliedern. Verfahrenseinstellende Entscheidungen ohne Erfordernis einer Entscheidung in der Sache selbst, Entscheidungen gemäß Abs. 3 sowie Beschlüsse über Ansprüche nach dem Gebührenanspruchsgesetz erfolgen durch den Vorsitzenden.
+(2) Für Zwischenentscheidungen in der Nichtigkeitsabteilung genügt die Anwesenheit von drei Mitgliedern. Verfahrenseinstellende Entscheidungen ohne Erfordernis einer Entscheidung in der Sache selbst, Entscheidungen gemäß Abs. 3 sowie Beschlüsse über Ansprüche nach dem Gebührenanspruchsgesetz und Zurückweisungsbeschlüsse wegen Nichtzahlung von Antragsgebühren erfolgen durch den Vorsitzenden.
 (3) Bringt der Gebrauchsmusterinhaber bei einem Antrag auf Nichtigerklärung des Gebrauchsmusters (§ 28) innerhalb der ihm gemäß Abs. 1 in Verbindung mit § 115 Abs. 2 des Patentgesetzes 1970, BGBl. Nr. 259, eingeräumten Frist keine Gegenschrift ein, hat die Nichtigkeitsabteilung das Gebrauchsmuster im beantragten Umfang nichtig zu erklären.
 
 ## § 38
@@ -576,7 +576,7 @@ für die das Gebrauchsmuster betreffenden Angelegenheiten als Wohnsitz oder Nied
 (8) § 42 Abs. 3 in der Fassung des Bundesgesetzes BGBl. Nr. 151/2005 tritt mit 1. Jänner 2006 in Kraft.
 
 ## § 53a
-<!-- {"label":"§ 53a","id":"NOR40203785","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 53a","id":"NOR40252843","since":"2023-05-20","amended_by":"BGBl. I Nr. 51/2023"} -->
 
 § 53a. (1) § 4 Abs. 1 und § 33 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2005 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
 (2) Die §§ 15 und 17 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2005 treten mit 1. Jänner 2006 in Kraft.
@@ -586,6 +586,7 @@ für die das Gebrauchsmuster betreffenden Angelegenheiten als Wohnsitz oder Nied
 (6) § 33 Abs. 1 Z 2 und 3, § 36 Abs. 2, § 39 Abs. 1, 4 und 6, § 44 Abs. 1, die Überschrift des VII. Hauptstücks, §§ 46 bis 50d samt Überschriften, §§ 51b und 54 Z 4 in der Fassung der Patent- und Markenrechts-Novelle 2014, BGBl. I Nr. 126/2013, treten mit 1. Jänner 2014 in Kraft. Zugleich treten § 33 Abs. 1 Z 4, §§ 35, 37 und 37a samt Überschriften in der bisher geltenden Fassung außer Kraft.
 (7) §§ 15, 17 Abs. 3, §§ 22 und 32 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2017 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
 (8) Die Überschrift des § 38 und § 38 Abs. 7 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
+(9) § 14 Abs. 4, § 18 Abs. 3, § 19 Abs. 4 und § 36 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2023 treten am Tag nach der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 53b
 <!-- {"label":"§ 53b","id":"NOR40185331","since":"2016-08-02","amended_by":"BGBl. I Nr. 71/2016"} -->
