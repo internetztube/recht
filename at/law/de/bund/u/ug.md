@@ -2632,7 +2632,7 @@ und damit die quantitativen Entwicklungen dieser Aspekte zu dokumentieren und na
 (3) Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem In-Kraft-Treten dieses Bundesgesetzes neue Bestimmungen wirksam werden, sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
 
 ## § 143
-<!-- {"label":"§ 143","id":"NOR40237386","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
+<!-- {"label":"§ 143","id":"NOR40252838","since":"2023-05-20","amended_by":"BGBl. I Nr. 52/2023"} -->
 
 **Inkrafttreten und Außerkrafttreten von Rechtsvorschriften**
 § 143. (1) Die Bestimmungen dieses Bundesgesetzes treten mit 1. Oktober 2002 in Kraft, soweit im Folgenden nicht anderes bestimmt ist.
@@ -2741,6 +2741,7 @@ und damit die quantitativen Entwicklungen dieser Aspekte zu dokumentieren und na
 | Universität für Bodenkultur Wien | Natürliche Lebensräume und Wildtierschutz | 280 |
 | Universität Linz | Ausbildung von Lehrkräften in berufsbildenden Fächern | 170 |
 Vor der Festlegung des Aufnahme- oder Auswahlverfahrens durch das Rektorat ist dem Senat die Möglichkeit zur Stellungnahme innerhalb von sechs Wochen zu geben. Die Festlegung durch das Rektorat hat bis spätestens 30. April zu erfolgen, um ab dem darauffolgenden Studienjahr wirksam zu werden. Diese Bestimmung tritt mit Ablauf des 31. Dezember 2027 außer Kraft.
+(93) § 12b Abs. 3 in der Fassung des Bundesgesetzes über den Forschungs-, Wissenschafts-, Innovations- und Technologieentwicklungsrat, BGBl. I Nr. 52/2023, tritt mit 1. Juli 2023 in Kraft. Die Einträge im Inhaltsverzeichnis zum VII. Teil und zu § 119, der VII. Teil samt Überschrift sowie § 119 treten mit Ablauf des 30. Juni 2023 außer Kraft.
 
 ## § 144
 <!-- {"label":"§ 144","id":"NOR40202293","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
