@@ -21,6 +21,7 @@ language_status: "official"
 (4) Näheres, insbesondere über die Art der nach Abs. 1 zu veröffentlichenden Medienkooperationen, Werbeaufträge und Förderungen, die Art des periodischen Mediums, zu Ausnahmen von der Veröffentlichungspflicht, über die Art und Weise der Veröffentlichung sowie über das Verfahren zur Kontrolle der Bekanntgabepflicht, wird durch Bundesgesetz bestimmt. Ein derartiges Bundesgesetz kann auch Bestimmungen über Richtlinien zu Inhalt und Ausgestaltung entgeltlicher Veröffentlichungen der in Abs. 1 bezeichneten Rechtsträger sowie das bei Erlassung der Richtlinien einzuhaltende Verfahren enthalten. Für die Bundesverwaltung hat die Bundesregierung, für die Landes- und Gemeindeverwaltung die jeweilige Landesregierung nähere Richtlinien hinsichtlich Inhalt und Gestaltung zu erlassen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40134520","since":"2012-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40252807","since":"2023-05-20","amended_by":"BGBl. I Nr. 50/2023"} -->
 
 § 2. Dieses Bundesverfassungsgesetz tritt am 1. Jänner 2012 in Kraft. Mit der Vollziehung dieses Bundesverfassungsgesetzes ist die Bundesregierung betraut.
+(2) Der Kurztitel und § 1 Abs. 1 bis 4 sowie die Absatzbezeichnung des § 2 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2023 treten mit 1. Jänner 2024 in Kraft.
