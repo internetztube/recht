@@ -259,10 +259,10 @@ language_status: "official"
 (2) Die §§ 52 bis 56, 57 Abs. 2, §§ 57b, 58, 60, 61, 64, 66 bis 69, 76, 79, 82 bis 86 und 126 bis 137 des Patentgesetzes 1970 sind sinngemäß anzuwenden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40152760","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+<!-- {"label":"§ 27","id":"NOR40252868","since":"2023-05-20","amended_by":"BGBl. I Nr. 51/2023"} -->
 
 **Ermächtigte Bedienstete**
-§ 27. (1) Durch Verordnung des Präsidenten können Bedienstete, die nicht Mitglieder des Patentamtes sind, zur Besorgung von der Art nach bestimmt zu bezeichnenden Angelegenheiten der Rechtsabteilung ermächtigt werden, sofern dies wegen der Einfachheit der Erledigungen zweckmäßig ist und die Ausbildung der ermächtigten Bediensteten Gewähr für ordnungsgemäße Erledigungen bietet. Sie sind an die Weisungen des zuständigen Mitgliedes der Rechtsabteilung gebunden. Dieses kann Erledigungen jederzeit sich vorbehalten oder an sich ziehen.
+§ 27. (1) Durch Verordnung der Präsidentin oder des Präsidenten können Bedienstete, die nicht Mitglieder des Patentamtes sind, zur Besorgung von der Art nach bestimmt zu bezeichnenden Angelegenheiten betreffend Anmeldungen und registrierte Muster ermächtigt werden, sofern dies wegen der Einfachheit der Erledigungen zweckmäßig ist und die Ausbildung der ermächtigten Bediensteten Gewähr für ordnungsgemäße Erledigungen bietet. Sie sind an die Weisungen des nach der Geschäftsverteilung zuständigen Mitgliedes gebunden. Dieses kann Erledigungen jederzeit sich vorbehalten oder an sich ziehen.
 (2) § 76 des Patentgesetzes 1970 ist auf die ermächtigten Bediensteten sinngemäß anzuwenden.
 (3) Die Beschlüsse der nach Abs. 1 ermächtigten Bediensteten können wie die des zuständigen Mitgliedes angefochten werden.
 
@@ -275,7 +275,7 @@ language_status: "official"
 (3) Bringt der Musterinhaber bei einem Antrag auf vollständige Nichtigerklärung des Musters (§ 23) innerhalb der ihm gemäß Abs. 2 in Verbindung mit § 115 Abs. 2 des Patentgesetzes 1970 eingeräumten Frist keine Gegenschrift ein, hat die Nichtigkeitsabteilung das Muster nichtig zu erklären.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40203809","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 31","id":"NOR40252869","since":"2023-05-20","amended_by":"BGBl. I Nr. 51/2023"} -->
 
 **Akteneinsicht und Datenschutz**
 § 31. (1) Die an einem Verfahren Beteiligten sind zur Einsicht in die das Verfahren betreffenden Akten berechtigt.
@@ -283,7 +283,7 @@ language_status: "official"
 (3) Dritten ist in Akten, die nicht registrierte Muster betreffen, nur mit Zustimmung des Anmelders Einsicht zu gewähren. Der Zustimmung bedarf derjenige nicht, demgegenüber sich der Anmelder auf seine Musteranmeldung berufen hat.
 (4) Das Recht auf Akteneinsicht umfaßt auch das Recht, Kopien anzufertigen. Diese sind auf Antrag vom Patentamt zu beglaubigen.
 (5) Auskünfte und amtliche Bestätigungen darüber, wann, von wem und gegebenenfalls durch welchen Vertreter ein Muster angemeldet wurde, ob es sich um die Anmeldung eines Geheimmusters handelt, welches Aktenzeichen die Anmeldung trägt, welche Priorität beansprucht wird, welches Aktenzeichen die prioritätsbegründende Anmeldung trägt, für welche Erzeugnisse das Muster bestimmt ist (Warenverzeichnis), gegebenenfalls wer als Schöpfer genannt ist, ob die Anmeldung noch in Behandlung steht sowie ob und an wen das Recht aus ihr übertragen wurde, sind jedermann zu erteilen.
-(6) Von der Einsichtnahme sind Beratungsprotokolle und nur den inneren Geschäftsgang betreffende Aktenteile ausgenommen.
+(6) Von der Einsichtnahme sind Beratungsprotokolle und nur den inneren Geschäftsgang betreffende Aktenteile ausgenommen. Auf Antrag können bei Vorliegen eines Geschäfts- oder Betriebsgeheimnisses oder eines sonstigen berücksichtigungswürdigen Grundes auch Aktenteile von der Einsicht ausgenommen werden, deren Offenlegung nicht zur Information der Öffentlichkeit erforderlich ist.
 (7) Soweit personenbezogene Daten im Musterregister oder in öffentlich zugänglichen elektronischen Informationsdiensten des Patentamts verarbeitet werden, bestehen nicht
 - 1. das Recht auf Auskunft gemäß Art. 15 Abs. 1 lit. c der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 314 vom 22.11.2016 S. 72, (im Folgenden: DSGVO),
 - 2. die Mitteilungspflicht gemäß Art. 19 zweiter Satz DSGVO sowie
@@ -291,13 +291,13 @@ language_status: "official"
 Das Recht auf Erhalt einer Kopie dieser Daten gemäß Art. 15 Abs. 3 DSGVO wird dadurch erfüllt, dass die betroffene Person Einsicht in das Musterregister oder in öffentlich zugängliche elektronische Informationsdienste des Patentamts nehmen kann.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40152762","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+<!-- {"label":"§ 32","id":"NOR40252870","since":"2023-05-20","amended_by":"BGBl. I Nr. 51/2023"} -->
 
 **Vertreter**
 § 32. (1) Wer in Angelegenheiten des Musterschutzes vor dem Patentamt als Vertreter einschreitet, muss seinen Wohnsitz im Inland haben; für Rechtsanwälte, Patentanwälte und Notare gelten allerdings die berufsrechtlichen Vorschriften. Der Vertreter hat seine Bevollmächtigung durch eine schriftliche Vollmacht darzutun, die in Urschrift oder in ordnungsgemäß beglaubigter Abschrift vorzulegen ist. Sind mehrere Personen bevollmächtigt, so ist auch jeder einzelne allein zur Vertretung befugt.
 (2) Schreitet ein Rechtsanwalt, Patentanwalt oder Notar ein, so ersetzt die Berufung auf die ihm erteilte Bevollmächtigung deren urkundlichen Nachweis.
 (3) Schreitet ein Vertreter ohne Vollmacht ein oder, im Fall des Abs. 2, ohne sich auf die ihm erteilte Bevollmächtigung zu berufen, so ist die von ihm vorgenommene Verfahrenshandlung nur unter der Bedingung wirksam, daß er innerhalb der ihm gesetzten angemessenen Frist eine ordnungsgemäße Vollmacht vorlegt oder sich auf die ihm erteilte Bevollmächtigung beruft.
-(4) Wer im Inland weder Wohnsitz noch Niederlassung hat, kann Rechte aus diesem Bundesgesetz vor dem Patentamt nur geltend machen, wenn er einen Vertreter hat, der die Erfordernisse des Abs. 1 erfüllt. Vor der Nichtigkeitsabteilung des Patentamtes kann er diese Rechte nur geltend machen, wenn er durch einen Rechtsanwalt, Patentanwalt oder Notar vertreten ist. Sofern sich Wohnsitz oder Niederlassung im Europäischen Wirtschaftsraum befinden, genügt jedoch für die Geltendmachung von Rechten aus diesem Bundesgesetz die Bestellung eines im Inland wohnhaften Zustellungsbevollmächtigten. Das Erfordernis des Hauptwohnsitzes im Inland gilt nicht für Staatsangehörige von EWR-Vertragsstaaten, falls Zustellungen durch Staatsverträge mit dem Vertragsstaat des Wohnsitzes des Zustellungsbevollmächtigten oder auf andere Weise sichergestellt sind.
+(4) Wer im Inland weder Wohnsitz noch Niederlassung hat, kann Rechte aus diesem Bundesgesetz vor dem Patentamt nur geltend machen, wenn er einen Vertreter hat, der die Erfordernisse des Abs. 1 erfüllt. Vor der Nichtigkeitsabteilung des Patentamtes kann er diese Rechte nur geltend machen, wenn er durch einen Rechtsanwalt, Patentanwalt oder Notar vertreten ist. Sofern sich Wohnsitz oder Niederlassung im EWR oder in der Schweizerischen Eidgenossenschaft befinden, genügt jedoch für die Geltendmachung von Rechten aus diesem Bundesgesetz die Bestellung eines im Inland wohnhaften Zustellungsbevollmächtigten. Das Erfordernis des Hauptwohnsitzes im Inland gilt nicht für Staatsangehörige von EWRVertragsstaaten, falls Zustellungen durch Staatsverträge mit dem Vertragsstaat des Wohnsitzes des Zustellungsbevollmächtigten oder auf andere Weise sichergestellt sind. Für die Inanspruchnahme von Service- und Informationsdienstleistungen des Patentamtes ist keine Bestellung eines Vertreters erforderlich.
 (5) Die einem Rechtsanwalt, Patentanwalt oder Notar zur Vertretung vor dem Patentamt erteilte Bevollmächtigung ermächtigt ihn kraft Gesetzes, alle Rechte aus diesem Bundesgesetz vor dem Patentamt und – soweit er gesetzlich dazu befugt ist – vor den Rechtsmittelinstanzen geltend zu machen, insbesondere Muster anzumelden, Anmeldungen zurückzuziehen, auf registrierte Muster zu verzichten, von der Nichtigkeitsabteilung zu behandelnde Anträge sowie Rechtsmittel einzubringen und zurückzuziehen, ferner Vergleiche zu schließen, Zustellungen aller Art sowie amtliche Gebühren und die vom Gegner zu erstattenden Verfahrens- und Vertretungskosten anzunehmen sowie einen Stellvertreter zu bestellen.
 (6) Die Bevollmächtigung gemäß Abs. 5 kann auf ein bestimmtes Schutzrecht und auf die Vertretung in einem bestimmten Verfahren beschränkt werden. Sie wird jedoch weder durch den Tod des Vollmachtgebers noch durch eine Veränderung in seiner Handlungsfähigkeit aufgehoben.
 (7) Soll ein Vertreter, der nicht Rechtsanwalt, Patentanwalt oder Notar ist, auch ermächtigt sein, auf ein registriertes Muster ganz oder zum Teil zu verzichten, so muss er hiezu ausdrücklich bevollmächtigt sein.
@@ -441,10 +441,10 @@ Das Recht auf Erhalt einer Kopie dieser Daten gemäß Art. 15 Abs. 3 DSGVO wird 
 § 43e. Für die Senatszusammensetzung beim Oberlandesgericht Wien ist § 146 Abs. 1 und 4 des Patentgesetzes 1970 sinngemäß anzuwenden.
 
 ## § 44a
-<!-- {"label":"§ 44a","id":"NOR40044470","since":"2003-08-27","amended_by":"BGBl. I Nr. 81/2003"} -->
+<!-- {"label":"§ 44a","id":"NOR40252871","since":"2023-05-20","amended_by":"BGBl. I Nr. 51/2023"} -->
 
 **VII. GEMEINSCHAFTSGESCHMACKSMUSTER**
-§ 44a. Anmeldungen für Gemeinschaftsgeschmacksmuster können gemäß Art. 35 Abs. 1 lit. b der Verordnung (EG) Nr. 6/2002 beim Patentamt eingereicht werden. Das Patentamt vermerkt auf der Anmeldung den Tag des Einlangens und leitet die Unterlagen ungeprüft innerhalb der im Art. 35 Abs. 2 dieser Verordnung vorgesehenen Frist von zwei Wochen an das Harmonisierungsamt für den Binnenmarkt (Marken, Muster und Modelle) in Alicante weiter.
+§ 44a. Anmeldungen für Gemeinschaftsgeschmacksmuster können gemäß Art. 35 Abs. 1 lit. b der Verordnung (EG) Nr. 6/2002 beim Patentamt eingereicht werden. Das Patentamt vermerkt auf der Anmeldung den Tag des Einlangens und leitet die Unterlagen ungeprüft innerhalb der in Art. 35 Abs. 2 dieser Verordnung vorgesehenen Frist von zwei Wochen an das Amt der Europäischen Union für geistiges Eigentum in Alicante weiter.
 
 ## § 44b
 <!-- {"label":"§ 44b","id":"NOR40044471","since":"2003-08-27","amended_by":"BGBl. I Nr. 81/2003"} -->
@@ -482,7 +482,7 @@ Das Recht auf Erhalt einer Kopie dieser Daten gemäß Art. 15 Abs. 3 DSGVO wird 
 § 45a. Bei allen in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40203810","since":"2018-06-15","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 46","id":"NOR40252872","since":"2023-05-20","amended_by":"BGBl. I Nr. 51/2023"} -->
 
 § 46. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1991 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung dürfen bereits von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt; sie dürfen jedoch nicht vor den durchzuführenden Gesetzesbestimmungen in Kraft treten.
@@ -499,6 +499,7 @@ Das Recht auf Erhalt einer Kopie dieser Daten gemäß Art. 15 Abs. 3 DSGVO wird 
 (10) §§ 26, 27 Abs. 2, die Überschrift des § 29, § 29 Abs. 2, § 32 Abs. 1, 4 und 5, die Überschrift des VI. Hauptstücks, §§ 40 bis 43e samt Überschriften, § 44d Abs. 5 und § 47 Z 2 in der Fassung der Patent- und Markenrechts-Novelle 2014, BGBl. I Nr. 126/2013, treten mit 1. Jänner 2014 in Kraft. Zugleich treten § 28 samt Überschrift und § 30 in der bisher geltenden Fassung außer Kraft.
 (11) § 20 Abs. 3 und § 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2017 treten mit Beginn des auf die Kundmachung des genannten Bundesgesetzes folgenden Tages in Kraft.
 (12) Die Überschrift des § 31 und § 31 Abs. 7 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
+(13) § 27 Abs. 1, § 31 Abs. 6, § 32 Abs. 4 und § 44a in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2023 treten am Tag nach der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 46a
 <!-- {"label":"§ 46a","id":"NOR40070572","since":"2005-11-19","amended_by":"BGBl. I Nr. 131/2005"} -->
