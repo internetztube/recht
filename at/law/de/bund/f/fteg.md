@@ -90,7 +90,7 @@ zu dotieren.
 (2) Sämtliche Mitglieder des Stiftungsvorstands sind nur gemeinschaftlich zur Abgabe von Willenserklärungen und zur Zeichnung für die Stiftung befugt. Ist eine Willenserklärung der Stiftung gegenüber abzugeben, so genügt die Abgabe gegenüber einem Mitglied des Stiftungsvorstands. Die Geschäftsordnung hat zu regeln, wer im Falle der Abwesenheit eines Stiftungsvorstands diesen vertritt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40239000","since":"2021-12-14","amended_by":"BGBl. I Nr. 202/2021"} -->
+<!-- {"label":"§ 9","id":"NOR40252831","since":"2023-05-20","amended_by":"BGBl. I Nr. 52/2023"} -->
 
 **Stiftungsrat**
 § 9. (1) Der Stiftungsrat besteht aus sieben Mitgliedern, wobei nach Möglichkeit auf eine gendergerechte ausgeglichene Repräsentanz zu achten ist. Je ein Mitglied ist
@@ -99,7 +99,7 @@ zu dotieren.
 - 3. von der Bundesministerin oder dem Bundesminister für Verkehr, Innovation und Technologie,
 - 4. von der Bundesministerin oder dem Bundesminister für Digitalisierung und Wirtschaftsstandort und
 - 5. von der Oesterreichischen Nationalbank
-jeweils auf die Dauer von fünf Jahren zu bestellen. Eine einmalige Wiederbestellung ist zulässig. Weiters gehören dem Stiftungsrat mit beratender Stimme der Vorsitzende und der stellvertretende Vorsitzende des Rates für Forschung und Technologieentwicklung an.
+jeweils auf die Dauer von fünf Jahren zu bestellen. Eine einmalige Wiederbestellung ist zulässig. Weiters gehören dem Stiftungsrat mit beratender Stimme der Vorsitzende und der stellvertretende Vorsitzende des Forschungs-, Wissenschafts- Innovations- und Technologieentwicklungsrates (§ 1 des FWITRat-Gesetzes, BGBl. I Nr. 52/2023) an.
 (2) Zu Mitgliedern des Stiftungsrats dürfen nur geeignete und zuverlässige Personen bestellt werden. Mitglieder der Geschäftsführung von Fördereinrichtungen, die aus Mitteln der Stiftung begünstigt werden, können nicht Mitglieder des Stiftungsrats sein. Dem Stiftungsrat dürfen Mitglieder der Bundesregierung, Staatssekretärinnen und Staatssekretäre, Mitglieder einer Landesregierung, Mitglieder des Nationalrats, des Bundesrats oder eines sonstigen allgemeinen Vertretungskörpers und Funktionäre einer politischen Partei auf Bundes- oder Landesebene sowie Personen nicht angehören, die eine dieser Funktionen in den letzten vier Jahren ausgeübt haben.
 (3) Die Funktion eines Mitglieds des Stiftungsrats endet:
 - 1. mit Ablauf der Funktionsperiode,
@@ -114,23 +114,23 @@ Im Fall der Z 2 und 3 ist vom jeweiligen Bestellungsberechtigten unverzüglich e
 (5) Den Mitgliedern des Stiftungsrats gebührt eine angemessene Vergütung, deren Höhe von der Bundesministerin oder dem Bundesminister für Finanzen im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Digitalisierung und Wirtschaftsstandort festzusetzen ist.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40201791","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 10","id":"NOR40252832","since":"2023-05-20","amended_by":"BGBl. I Nr. 52/2023"} -->
 
 **Organisation des Stiftungsrats**
 § 10. (1) Den Vorsitz im Stiftungsrat führen jährlich wechselnd die von der Bundesministerin oder dem Bundesminister für Finanzen und von der Bundesministerin oder dem Bundesminister für Digitalisierung und Wirtschaftsstandort bestellten Mitglieder des Stiftungsrats. Der Vorsitzende des Stiftungsrats, im Fall von dessen Verhinderung sein Stellvertreter, hat unter Angabe der Tagesordnung mindestens einmal in jedem Kalendervierteljahr sowie bei wichtigem Anlass unverzüglich eine Sitzung des Stiftungsrats einzuberufen. Die Sitzung muss binnen zwei Wochen nach der Einberufung stattfinden.
 (2) Jedes Mitglied des Stiftungsrats, der Stiftungsvorstand sowie die Bundesministerin oder der Bundesminister für Finanzen und die Bundesministerin oder der Bundesminister für Digitalisierung und Wirtschaftsstandort können aus wichtigem Anlass die unverzügliche Einberufung einer Sitzung des Stiftungsrats verlangen.
-(3) Der Vorsitzende hat die Entscheidungen des Stiftungsrats gemäß § 11 Abs. 1 Z 1 und 2 unter Einbindung der anderen Mitglieder des Stiftungsrats vorzubereiten. Er kann sich dabei der Geschäftsstelle des Rates für Forschung und Technologieentwicklung bedienen. Die erste Sitzung des Stiftungsrates ist von den von der Bundesministerin oder dem Bundesminister für Finanzen und von der Bundesministerin oder dem Bundesminister für Digitalisierung und Wirtschaftsstandort bestellten Mitgliedern des Stiftungsrats gemeinsam einzuberufen.
+(3) Der Vorsitzende hat die Entscheidungen des Stiftungsrats gemäß § 11 Abs. 1 Z 1 und 2 unter Einbindung der anderen Mitglieder des Stiftungsrats vorzubereiten. Er kann sich dabei der Geschäftsstelle des Forschungs-, Wissenschafts- Innovations- und Technologieentwicklungsrates bedienen. Die erste Sitzung des Stiftungsrates ist von den von der Bundesministerin oder dem Bundesminister für Finanzen und von der Bundesministerin oder dem Bundesminister für Digitalisierung und Wirtschaftsstandort bestellten Mitgliedern des Stiftungsrats gemeinsam einzuberufen.
 (4) Der Stiftungsrat ist beschlussfähig, wenn mindestens drei stimmberechtigte Mitglieder, darunter der Vorsitzende oder dessen Stellvertreter, anwesend sind. Ein Mitglied des Stiftungsrats kann sich durch ein anderes Mitglied vertreten lassen. Beschlüsse des Stiftungsrats bedürfen der Einstimmigkeit. Eine Stimmenthaltung ist nicht zulässig.
 (5) Umlaufbeschlüsse sind nur in begründeten Ausnahmefällen und wenn kein Mitglied des Stiftungsrats widerspricht, zulässig. Abs. 4 gilt sinngemäß. Umlaufbeschlüsse sind vom Vorsitzenden (Stellvertreter) schriftlich fest zu halten, über das Ergebnis der Beschlussfassung ist in der nächstfolgenden Sitzung des Stiftungsrats Bericht zu erstatten.
 (6) Über die Sitzungen des Stiftungsrats ist ein Protokoll zu führen, welches den Mitgliedern des Stiftungsrats sowie den in § 9 Abs. 1 Z 1 bis 4 genannten Bundesministerinnen oder Bundesministern zu übermitteln ist. Das Protokoll ist vom Vorsitzführenden zu unterzeichnen.
 (7) Der Stiftungsrat hat sich eine Geschäftsordnung zu geben.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40239001","since":"2021-12-14","amended_by":"BGBl. I Nr. 202/2021"} -->
+<!-- {"label":"§ 11","id":"NOR40252833","since":"2023-05-20","amended_by":"BGBl. I Nr. 52/2023"} -->
 
 **Aufgaben des Stiftungsrats**
 § 11. (1) Der Stiftungsrat hat
-- 1. unter Berücksichtigung der Empfehlung des Rates für Forschungs- und Technologieentwicklung betreffend die Förderwürdigkeit, die Verwendung der Fördermittel der Stiftung zu beschließen,
+- 1. die Verwendung der Fördermittel der Stiftung zu beschließen; dabei hat der Stiftungsrat den Forschungs-, Wissenschafts- Innovations- und Technologieentwicklungsrat zur Beratung heranzuziehen,
 - 2. die Umsetzung der Beschlüsse zu forschungs- und technologiepolitischen Initiativen und Maßnahmen zu überprüfen und
 - 3. die Tätigkeiten des Stiftungsvorstands zu überwachen. § 95 Abs. 2 und 3 Aktiengesetz 1965 – AktG, BGBl. Nr. 98/1965, ist sinngemäß anzuwenden.
 (2) Der Genehmigung des Stiftungsrats bedürfen:
@@ -203,7 +203,7 @@ Im Fall der Z 2 und 3 ist vom jeweiligen Bestellungsberechtigten unverzüglich e
 § 19. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher oder weiblicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40239002","since":"2021-12-14","amended_by":"BGBl. I Nr. 202/2021"} -->
+<!-- {"label":"§ 20","id":"NOR40252834","since":"2023-05-20","amended_by":"BGBl. I Nr. 52/2023"} -->
 
 **In-Kraft-Treten**
 § 20. (1) § 4 Abs. 5 tritt mit 1. Dezember 2003 in Kraft. Die übrigen Bestimmungen dieses Bundesgesetzes treten mit 31. Dezember 2003 in Kraft.
@@ -211,6 +211,7 @@ Im Fall der Z 2 und 3 ist vom jeweiligen Bestellungsberechtigten unverzüglich e
 (3) Überwiesene Beträge gemäß § 4 Abs. 5 Z 3 mindern die gemäß § 72 Abs. 1 des Nationalbankgesetzes 1984 – NBG in der Fassung BGBl I Nr. 159/2015 berechnete Körperschaftsteuerbemessungsgrundlage der Oesterreichische Nationalbank für die Veranlagungszeiträume 2018 bis 2020.
 (4) § 12 sowie die §§ 18 und 19 in der Fassung des Datenschutz-Anpassungsgesetzes 2018 – Wissenschaft und Forschung, BGBl. I Nr. 31/2018, treten mit 25. Mai 2018 in Kraft.
 (5) §§ 2, 3, 4 Abs. 5 Z 3, Abs. 6 und 7 und § 11 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 202/2021 treten mit dem der Kundmachung folgenden Tag in Kraft. Bestehende Förderverträge bleiben hievon unberührt.
+(6) § 9 Abs. 1, § 10 Abs. 3 und § 11 Abs. 1 Z 1 in der Fassung des FWITRat-Errichtungsgesetzes, BGBl. I Nr. 52/2023, treten mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes im Bundesgesetzblatt in Kraft.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40201797","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
