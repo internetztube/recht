@@ -13,11 +13,11 @@ language_status: "official"
 # Parlamentsmitarbeiterinnen- und Parlamentsmitarbeitergesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40211270","since":"2019-01-10","amended_by":"BGBl. I Nr. 1/2019"} -->
+<!-- {"label":"§ 1","id":"NOR40252801","since":"2023-05-20","amended_by":"BGBl. I Nr. 49/2023"} -->
 
 **Vergütungsanspruch für parlamentarische Mitarbeiterinnen und Mitarbeiter**
 § 1. (1) Jedem Mitglied des Nationalrates, das zur Unterstützung seiner parlamentarischen Tätigkeit einen Dienstvertrag unter Berücksichtigung der Erfordernisse des § 5 oder einen Werkvertrag mit einer physischen Person (Parlamentarischer Mitarbeiter) abgeschlossen hat, gebührt nach den folgenden Bestimmungen eine Vergütung der aus dem Vertrag oder dessen Beendigung erwachsenden Aufwendungen.
-(1a) Jedem Vorsitzenden einer Fraktion im Sinne von § 14 der Geschäftsordnung des Bundesrates, BGBl. Nr. 361/1988 in der geltenden Fassung, der zur Unterstützung seiner parlamentarischen Tätigkeit einen Dienstvertrag unter Berücksichtigung der Erfordernisse des § 5 oder einen Werkvertrag mit einer physischen Person (Parlamentarischer Mitarbeiter) abgeschlossen hat, gebührt nach der sinngemäßen Anwendung der folgenden Bestimmungen eine Vergütung der aus dem Vertrag oder dessen Beendigung erwachsenden Aufwendungen.
+(1a) Jedem Vorsitzenden einer Fraktion im Sinne von § 14 der Geschäftsordnung des Bundesrates, BGBl. Nr. 361/1988, der zur Unterstützung seiner parlamentarischen Tätigkeit einen Dienstvertrag oder einen Werkvertrag mit einer physischen Person (Parlamentarischer Mitarbeiter) abgeschlossen hat, gebührt ebenfalls eine Vergütung der aus dem Vertrag oder dessen Beendigung erwachsenden Aufwendungen. Die Bestimmungen dieses Gesetzes sind sinngemäß mit der Maßgabe anzuwenden, dass dem Ausscheiden eines Mitgliedes des Nationalrates vor Ende der Gesetzgebungsperiode das Ende der Funktion als Fraktionsvorsitzender im Bundesrat gleichzuhalten ist.
 (2) Als parlamentarische Unterstützung im Sinne des Abs. 1 gelten insbesondere die Hilfestellungen im Zusammenhang mit
 - 1. der Vorbereitung aller Aufgaben in den Ausschuß- und Plenarsitzungen des Nationalrates einschließlich der damit zusammenhängenden Aktivitäten,
 - 2. der Wahrnehmung aller sich sonst aus dem Geschäftsordnungsgesetz 1975, BGBl. Nr. 410, oder aus anderen Bundesgesetzen ergebenden Rechte und Pflichten,
@@ -41,12 +41,15 @@ language_status: "official"
 (5) Seitens des parlamentarischen Mitarbeiters bestehen gegenüber dem Bund keine wie immer gearteten Rechtsansprüche aus seinem Vertrag mit dem Mitglied des Nationalrates. Durch die ausbezahlte Vergütung wird die Republik Österreich auch nicht Dienstgeber.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40172071","since":"2015-02-12","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 3","id":"NOR40252802","since":"2023-05-20","amended_by":"BGBl. I Nr. 49/2023"} -->
 
 **Vergütungsfähige Aufwendungen**
 § 3. (1) Der monatliche Vergütungsanspruch für die Aufwendungen nach Abs. 2 ist der Höhe nach begrenzt mit 98,96 vH des monatlichen Gehalts eines Bundesbeamten des Allgemeinen Verwaltungsdienstes, Verwendungsgruppe A1, Gehaltsstufe 13 zuzüglich der anteiligen Sonderzahlungen und allfälliger Einmalzahlungen im öffentlichen Dienst.
 (2) Bis zum Höchstbetrag im Sinne des Abs. 1 werden vergütet:
-Das laufende Entgelt für die Dienstverträge einschließlich aller Abgaben und sonstigen Kosten, die dem Mitglied des Nationalrates im Zusammenhang mit dem Dienstverhältnis kraft Gesetzes erwachsen sowie Honorare aus Werkverträgen einschließlich der Umsatzsteuer und anderer, dem Mitglied aus dem Vertrag erwachsenden Steuern und Abgaben. Die Vergütung gebührt längstens bis zum Ende des Monats, in dem das Mitglied aus dem Nationalrat ausscheidet; beim Ausscheiden des Mitgliedes des Nationalrates gebührt die monatliche Vergütung insoweit und so lange weiter, als Ansprüche aus einer gesetzlich einzuhaltenden Kündigungsfrist eines Dienstvertrages (§ 5) bzw. für Leistungen aus einem Werkvertrag bis zum dreifachen Höchstbetrag gemäß Abs. 1 bestehen.
+- 1. das laufende Entgelt für die Dienstverträge einschließlich aller Abgaben und sonstigen Kosten, die dem Mitglied des Nationalrates im Zusammenhang mit dem Dienstverhältnis kraft Gesetzes erwachsen, sowie
+- 2. Honorare aus Werkverträgen einschließlich der Umsatzsteuer und anderer, dem Mitglied aus dem Vertrag erwachsenden Steuern und Abgaben.
+(2a) Die Vergütung gebührt längstens bis zum Ende des Monats, in dem das Mitglied aus dem Nationalrat ausscheidet.
+(2b) Abweichend von Abs. 2a gebührt beim Ausscheiden des Mitgliedes des Nationalrates vor Ende der Gesetzgebungsperiode die monatliche Vergütung insoweit und so lange weiter, als Ansprüche aus einer gesetzlich einzuhaltenden Kündigungsfrist eines Dienstvertrages (§ 5) oder auf Grund eines gesetzlichen Kündigungsschutzes bestehen bzw. für Leistungen aus einem Werkvertrag bis zum dreifachen Höchstbetrag gemäß Abs. 1. Schließt ein anderes Mitglied des Nationalrates mit dem betreffenden parlamentarischen Mitarbeiter während laufender Kündigungsfrist einen Dienstvertrag ab und wird dadurch die Wochenarbeitszeit gemäß § 2 Abs. 1 Z 3 überschritten, so gebührt die Vergütung in Bezug auf den neuen Dienstvertrag insoweit erst nach Ablauf der Kündigungsfrist.
 (3) Zusätzlich und soweit das laufende Entgelt einschließlich der Nebenkosten im Sinne des Abs. 2 innerhalb der Höchstgrenze gemäß Abs. 2 seine Deckung gefunden hat, werden vergütet:
 - 1. Die Kündigungsentschädigung, wenn das Dienstverhältnis vor dem Ausscheiden des Mitgliedes aus dem Nationalrat durch begründeten vorzeitigen Austritt des Dienstnehmers endet und das Mitglied an der vorzeitigen Auflösung des Vertrages kein Verschulden trifft;
 - 2. die Abfertigung, die dem Dienstnehmer nach dem Angestelltengesetz für jenen Zeitraum gebührt, den er nach den Bestimmungen dieses Bundesgesetzes in den Diensten des Mitgliedes verbracht hat;
@@ -74,11 +77,15 @@ Das laufende Entgelt für die Dienstverträge einschließlich aller Abgaben und 
 - 2. beiderseitige Kündbarkeit des befristeten Vertrages während seiner Laufzeit mit den im Angestelltengesetz, BGBl. Nr. 292/1921, vorgesehenen Kündigungsfristen und Kündigungsterminen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12013830","since":"1992-06-15"} -->
+<!-- {"label":"§ 6","id":"NOR40252803","since":"2023-05-20","amended_by":"BGBl. I Nr. 49/2023"} -->
 
 **Arbeitsrechtliche Bestimmungen**
 § 6. (1) Auf die Dienstverhältnisse mit parlamentarischen Mitarbeitern im Sinne dieses Bundesgesetzes findet das Angestelltengesetz Anwendung.
 (2) Die Befristung eines Dienstvertrages mit einem parlamentarischen Mitarbeiter mit dem Ende der Gesetzgebungsperiode ist ebenso zulässig wie der mehrmalige Abschluß solcherart befristeter Dienstverträge, wenn sie unmittelbar aufeinanderfolgen.
+(3) Scheidet das Mitglied des Nationalrates vor Ende der Gesetzgebungsperiode aus dem Nationalrat aus, so endet das Dienstverhältnis, sofern es nicht bereits zu einem früheren Termin gekündigt oder einvernehmlich aufgelöst wurde, mit Ablauf der Kündigungsfrist zum nächstmöglichen Kündigungstermin (§ 5 Z 2), ohne dass es einer gesonderten Kündigung bedarf.
+(4) Abs. 3 kommt nicht zur Anwendung,
+- 1. wenn bzw. solange ein gesetzlicher Kündigungsschutz besteht, wobei nach den jeweiligen arbeitsrechtlichen Regelungen vorzugehen ist, oder
+- 2. wenn bzw. soweit das Mitglied des Nationalrates den Vergütungsanspruch gemäß § 4 einem anderen Mitglied des Nationalrates übertragen hat.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12013831","since":"1992-06-15"} -->
@@ -150,7 +157,7 @@ Das laufende Entgelt für die Dienstverträge einschließlich aller Abgaben und 
 (2) Mit der Vollziehung des § 6 und des § 8 Abs. 4 ist der Bundesminister für Arbeit, Soziales und Konsumentenschutz betraut. Hinsichtlich der Vollziehung der der Buchhaltungsagentur des Bundes zukommenden Aufgaben gemäß § 8 Abs. 1 und § 9 sowie mit der Vollziehung des § 11 ist der Bundesminister für Finanzen betraut.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40172072","since":"2015-06-18","amended_by":"BGBl. I Nr. 65/2015"} -->
+<!-- {"label":"§ 15","id":"NOR40252804","since":"2023-05-20","amended_by":"BGBl. I Nr. 49/2023"} -->
 
 **Inkrafttreten**
 § 15. (1) Dieses Bundesgesetz tritt mit 15. Juni 1992 in Kraft. § 9a in der Fassung des Bundesgesetzes BGBl. Nr. 392/1996 tritt mit 1. April 1997 in Kraft. § 3 Abs. 3a in der Fassung des BGBl. I Nr. 64/1997 und der Entfall des § 9a treten mit 1. August 1997 in Kraft. § 3 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/1997 tritt mit 1. Jänner 1998 in Kraft. § 3 Abs. 3b tritt mit 1. Juli 2003 in Kraft. § 3 Abs. 6 in der Fassung BGBl. I Nr. 48/2008 tritt mit 1. März 2008 in Kraft. Der Titel, die Überschrift zu § 1, § 2 Abs. 4, § 3 Abs. 2, § 3 Abs. 7, § 4 Abs. 1, § 8 Abs. 1, § 9, die Überschrift zu § 12, § 12a und § 14 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2010 treten mit 1. Jänner 2011 in Kraft. Der Titel sowie § 3 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2011 treten mit 1. Jänner 2012 in Kraft.
@@ -158,3 +165,4 @@ Das laufende Entgelt für die Dienstverträge einschließlich aller Abgaben und 
 (3) Anträge auf Vergütung für Aufwendungen gemäß § 3, die im Kalenderjahr 2010 entstanden sind, sind bis zum 31. März 2012 geltend zu machen.
 (4) § 3 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2014 tritt mit 1. August 2014 in Kraft.
 (5) § 3 Abs. 1 in der Fassung des Bundesgesetzblattes BGBl. I Nr. 65/2015 tritt mit 12. Februar 2015 in Kraft.
+(6) § 1 Abs. 1a, § 3 Abs. 2, 2a und 2b sowie § 6 Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/2023 treten mit Ablauf des Tages der Kundmachung in Kraft.
