@@ -80,10 +80,17 @@ language_status: "official"
 § 5. Ein Zeugnis über den erfolgreichen Abschluss des Lehrganges über elektrotechnische Sicherheitsvorschriften, ein Zeugnis über eine fachliche Tätigkeit und ein Zeugnis über die erfolgreich abgelegte Befähigungsprüfung sind nicht mehr zu berücksichtigen, wenn der Inhaber des Zeugnisses seit dem Abschluss des Lehrganges oder seit der Beendigung der fachlichen Tätigkeit oder seit der Ablegung der Prüfung zehn Jahre lang nicht mehr die den Gegenstand des Gewerbes der Elektrotechnik bildenden Tätigkeiten ausgeübt hat.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40038619","since":"2003-01-29"} -->
+<!-- {"label":"§ 6","id":"NOR40253001","since":"2023-05-20","amended_by":"BGBl. II Nr. 149/2023"} -->
 
 **Übergangsbestimmung**
-§ 6. Zeugnisse über die erfolgreich abgelegte Befähigungsprüfung gemäß § 4 Z 4 der Verordnung BGBl. Nr. 436/1982 sowie gemäß § 5 der Verordnung BGBl. Nr. 972/1994 gelten nach Maßgabe des § 4 als Zeugnis über die erfolgreich abgelegte Prüfung gemäß § 1 Abs. 1 Z 1.
+§ 6. (1) Zeugnisse über die erfolgreich abgelegte Befähigungsprüfung gemäß § 4 Z 4 der Verordnung BGBl. Nr. 436/1982 sowie gemäß § 5 der Verordnung BGBl. Nr. 972/1994 gelten nach Maßgabe des § 4 als Zeugnis über die erfolgreich abgelegte Prüfung gemäß § 1 Abs. 1 Z 1.
+(2) Das Zeugnis über den erfolgreichen Abschluss des Lehrganges gemäß Anlage 2 in der Fassung der Verordnung BGBl. II Nr. 41/2003 gilt als Zeugnis über den erfolgreichen Abschluss des Lehrganges gemäß Anlage 2 in der Fassung der Verordnung BGBl. II Nr. 149/2023.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40253002","since":"2023-05-20","amended_by":"BGBl. II Nr. 149/2023"} -->
+
+**Inkrafttreten**
+§ 7. § 6 und Anlage 2 in der Fassung der Verordnung BGBl. II Nr. 149/2023 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40038620","since":"2003-01-29"} -->
@@ -108,26 +115,18 @@ language_status: "official"
 - 3. Die Gesamtzahl der Lehrstunden des Lehrganges hat mindestens 34 zu betragen.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40038621","since":"2003-01-29"} -->
+<!-- {"label":"Anl. 2","id":"NOR40253003","since":"2023-05-20","amended_by":"BGBl. II Nr. 149/2023"} -->
 
 **Anlage 2**
-**Lehrgang über sicherheitstechnisches Fachwissen für die Errichtung**
-von Alarmanlagen
-- 1. Der Lehrgang ist am Wirtschaftsförderungsinstitut einer Kammer der gewerblichen Wirtschaft, am Berufsförderungsinstitut oder an einer vergleichbaren sonstigen berufsbildenden Einrichtung zu absolvieren.
-- 2. Der Lehrgang hat sich jedenfalls auf folgende Gegenstände mit der für den jeweiligen Gegenstand angegebenen Mindestzahl der Lehrstunden zu erstrecken:
-| Gegenstand | Mindestzahl der Lehrstunden |
-| Physik | 24 |
-| Anlagenkonzeption | 60 |
-| Begriffs- und Richtlinienkunde | 4 |
-| Benutzerschulung | 4 |
-| Alarmorganisation und Einsatztechnik | 20 |
-| Übertragungstechnik und Endgeräte | 12 |
-| Recht | 4 |
-| Brandmeldetechnik | 24 |
-| Zutrittskontrollanlagen | 8 |
-| Mechanik | 8 |
-| Videotechnik | 8 |
-| Praxistests | 16 |
-| Projektierung von Alarmanlagen | 8 |
-| Versicherungstechnisches Fachwissen | 24 |
-- 3. Die Gesamtzahl der Lehrstunden des Lehrganges hat mindestens 224 zu betragen.
+**Lehrgang über sicherheitstechnisches Fachwissen für die Errichtung von Alarmanlagen**
+- 1. Der Lehrgang ist am Wirtschaftsförderungsinstitut einer Wirtschaftskammer, am Berufsförderungsinstitut oder an einer vergleichbaren qualitätsgesicherten und zertifizierten berufsbildenden Einrichtung zu absolvieren.
+- 2. Der Lehrgang hat sich jedenfalls auf folgende Gegenstände mit der für den jeweiligen Gegenstand angegebenen Mindestanzahl der Lehrstunden zu erstrecken.
+| Gegenstand | Mindestanzahl der Lehrstunden |
+| Einbruchmeldetechnik Einbruch- und Überfallmeldeanlagen; Planung, Einbau, Betrieb und Instandhaltung von Einbruch- und Überfallmeldeanlagen; Stand der Technik für Alarmanlagen; Erstellung von Installationsattest | 28 |
+| Brandmeldetechnik Erstellung von Brandschutzplänen für den Feuerwehreinsatz (vorbeugender Brandschutz); Planung, Einbau, Betrieb, Instandhaltung und Überprüfung von Rauchwarnmeldern; Planung, Einbau, Betrieb, Instandhaltung und Überprüfung von Brandmeldeanlagen (Anforderungen von Brandmeldern, Wärmemeldern, Flammenmeldern, Rauchmeldern) | 28 |
+| Videoüberwachung Planung, Einbau, Betrieb und Instandhaltung von CCTV-Überwachungsanlagen für Sicherungsanwendungen, die aus Kameras, Monitoren, Bildaufzeichnungsgeräten, Übertragungs-, Schalt-, Steuer- und Hilfseinrichtungen bestehen | 28 |
+| Zutrittskontrolle Planung, Einbau, Betrieb und Instandhaltung von Alarmanlagen – Zutrittskontrollanlagen (Klassen: Privat/Standard, Gewerbestandard-Nieder oder Gewerbestandard-Hoch, Werteschutz und Hochsicherheit) | 28 |
+| Alarmübertragung in den Bereichen Einbruchmeldetechnik, Brandmeldetechnik, Videoüberwachung und Zutrittskontrolle; Festlegung von Anforderungen an Leistungsmerkmale, Zuverlässigkeit und Sicherheitsmerkmale von Alarmübertragungsanlagen; Übertragung aller Arten von Alarmen (Brand, Einbruch, Zutrittskontrolle, Personenhilferuf und (Alarm-) Meldungen, Störungsmeldungen und Zustandsmeldungen) | 4 |
+| Grundlagen der Funkübertragung in den Bereichen Einbruchmeldetechnik, Brandmeldetechnik, Videoüberwachung und Zutrittskontrolle | 4 |
+- 3. Die Gesamtanzahl der Lehrstunden des Lehrganges hat mindestens 120 zu betragen.
+- 4. Das Lehrgangszeugnis hat eine Bestätigung zu enthalten, dass der Besuch des Lehrganges auf Grund einer Leistungsbeurteilung als erfolgreich bewertet wurde.
