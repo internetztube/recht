@@ -221,6 +221,11 @@ language_status: "official"
 
 § 25b. § 16 Abs. 2 und § 23 Abs. 3 in der Fassung der Patent- und Markenrechts-Novelle 2014, BGBl. I Nr. 126/2013, treten mit 1. Jänner 2014 in Kraft.
 
+## § 25c
+<!-- {"label":"§ 25c","id":"NOR40252895","since":"2023-05-20","amended_by":"BGBl. I Nr. 51/2023"} -->
+
+§ 25c. § 1 Z 5a, §§ 14 bis 14f samt Überschriften und § 24 in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2023 treten mit dem Inkrafttreten des Übereinkommens über ein einheitliches Patentgericht in Kraft. § 14b in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2023 tritt mit dem Inkrafttreten des Übereinkommens über die Anwendung des Artikels 65 des Übereinkommens über die Erteilung europäischer Patente außer Kraft; zugleich tritt § 26 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 51/2023 in Kraft.
+
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40059592","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
 
