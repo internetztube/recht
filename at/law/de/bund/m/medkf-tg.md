@@ -45,7 +45,7 @@ den Namen des jeweiligen periodischen Mediums, in dem mit Ausnahme der Fälle de
 (6) Die veröffentlichten personenbezogenen und nicht personenbezogenen Daten eines Kalenderjahres sind von der KommAustria jeweils zwei Jahre nach deren erstmaliger Veröffentlichung von der Website zu löschen. Stellt ein Rechtsträger fest, dass die ihn betreffenden Angaben unrichtig sind, so hat er dies der KommAustria unverzüglich in elektronischer Form mitzuteilen. Die KommAustria hat gegebenenfalls die Richtigstellung zu veranlassen.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40134525","since":"2012-07-01"} -->
+<!-- {"label":"§ 3a","id":"NOR40252824","since":"2023-05-20","amended_by":"BGBl. I Nr. 50/2023"} -->
 
 **Inhaltliche Anforderungen**
 § 3a. (1) Audiovisuelle Kommunikation und entgeltliche Veröffentlichungen von in Art. 126b Abs. 1 und 3, Art. 126c, Art. 127 Abs. 1 und 4 und Art. 127a Abs. 1 und 4 des Bundes-Verfassungsgesetzes – B-VG, BGBl. Nr. 1/1930, angeführten Rechtsträgern haben ausschließlich der Deckung eines konkreten Informationsbedürfnisses der Allgemeinheit zu dienen, das in einem inhaltlichen Zusammenhang mit dem Wirkungsbereich des jeweiligen Rechtsträgers steht. Darunter fallen insbesondere Informationen zur Rechtslage sowie Handlungs- oder Verhaltensempfehlungen und Sachinformationen. Audiovisuelle Kommunikation oder entgeltliche Veröffentlichungen, die keinen konkreten Bezug zur Deckung eines Informationsbedürfnisses aufweisen und ausschließlich oder teilweise lediglich der Vermarktung der Tätigkeit des Rechtsträgers dienen, sind unzulässig.
@@ -55,6 +55,10 @@ den Namen des jeweiligen periodischen Mediums, in dem mit Ausnahme der Fälle de
 - 3. positive und negative Abgrenzungskriterien zur Beurteilung, inwieweit es sich bei der vermittelten Information um einen Beitrag zur Deckung des Informationsbedürfnisses handelt, indem Sachinformationen bereitgestellt werden, aus denen die Allgemeinheit oder auch nur eine anhand genereller Kriterien bestimmbare Personengruppe einen gewissen Vorteil ziehen kann, indem insbesondere auf ein gemeinnütziges Angebot hingewiesen wird oder Verhaltensweisen nahegelegt werden, deren Einhaltung der Allgemeinheit oder den beschriebenen Personengruppen in irgendeiner Weise mittelbar oder unmittelbar zum Vorteil gereichen soll.
 (3) Abs. 1 und 2 finden auf die in Art. 126b Abs. 2, Art. 127 Abs. 3 und Art. 127a Abs. 3 B-VG angeführten sowie sonstige durch Gesetz der Rechnungshofkontrolle unterworfenen Rechtsträger Anwendung, die weit überwiegend Leistungen für die Verwaltung des Bundes, der Länder, der Gemeinden oder Gemeindeverbände erbringen.
 (4) Einrichtungen gemäß Art. 126b Abs. 1 und 2, Art. 126c, Art. 127 Abs. 1 und 3 und Art. 127a Abs. 1 und 3 B-VG ist es untersagt, in audiovisueller kommerzieller Kommunikation oder entgeltlichen Veröffentlichungen auf oberste Organe im Sinne von Art. 19 B-VG hinzuweisen.
+(5) Den in den Art. 126b Abs. 1 und 3, Art. 126c, Art. 127 Abs. 1 und 4 sowie Art. 127a Abs. 1, 4 und 9 B-VG angeführten Rechtsträgern ist die Erteilung von Aufträgen über Werbeleistungen gemäß § 2 Abs. 1 an Medieninhaber, deren Förderungsansuchen entweder
+- 1. von der KommAustria aus dem in § 5 Abs. 4 Qualitäts-Journalismus-Förderungs-Gesetz, BGBl. I Nr. xxx/2023 (Anm.: BGBl. I Nr. 163/2023) oder in § 7 Abs. 5 Publizistikförderungsgesetz 1984, BGBl. Nr. 369/1984, oder in § 2 Abs. 8b Presseförderungsgesetz 2004 angeführten Ausschlussgrund oder
+- 2. von der RTR-GmbH aus dem in § 33a Abs. 6 KommAustria-Gesetz, BGBl. I Nr. 32/2001, angeführten Ausschlussgrund
+abgelehnt wurde, in dem auf die Veröffentlichung der Ablehnung folgenden Zeitraum von einem Jahr untersagt.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40134526","since":"2012-07-01"} -->
@@ -89,13 +93,14 @@ den Namen des Förderungsempfängers und die Gesamtsumme der jeweils innerhalb e
 § 6. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40202001","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 7","id":"NOR40252827","since":"2023-05-20","amended_by":"BGBl. I Nr. 50/2023"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 7. (1) Dieses Bundesgesetz tritt am 1. Juli 2012 in Kraft und findet auf Sachverhalte Anwendung, die sich nach seinem Inkrafttreten ereignet haben.
 (2) Für Aufträge gemäß § 2 Abs. 1, die bereits vor dem Inkrafttreten dieses Bundesgesetzes erteilt wurden, aber auch eine nach dem Inkrafttreten dieses Bundesgesetzes zu veranlassende entgeltliche Veröffentlichung oder (audiovisuelle) kommerzielle Kommunikation beinhalten, besteht die in § 2 nähere geregelte Bekanntgabepflicht für jenes Quartal, in dem die Veröffentlichung, Ausstrahlung oder Verbreitung stattfindet.
 (3) § 2 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I. Nr. 6/2015 (Anm.: richtig BGBl. I Nr. 6/2015) tritt am 1. Jänner 2015 in Kraft.
 (4) § 2 Abs. 3 sowie § 3 Abs. 3 und 6 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
+(5) § 1, § 2 Abs. 1 bis 3, § 3 Abs. 1 bis 5, 6 und 7, § 3a Abs. 1 und 4, § 4 Abs. 1 bis 3, § 5 sowie § 6a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2023 treten mit 1. Jänner 2024 in Kraft; gleichzeitig tritt § 2 Abs. 4 außer Kraft. § 2 Abs. 3a in der Fassung des Art. 2 Z 6 des genannten Bundesgesetzes tritt mit 1. September 2023, in der Fassung des Art. 2 Z 8 des genannten Bundesgesetzes mit 1. Jänner 2024 in Kraft. Auf das Verfahren, den Umfang und die Fristen der Bekanntgabe der das vierte Quartal des Jahres 2023 betreffenden Daten finden die Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2018 Anwendung. Die erstmalige Bekanntgabe auf der Grundlage von § 2 Abs. 1a in Verbindung mit § 2 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2023 hat für das 1. Halbjahr des Jahres 2024 bis zum 31. Juli 2024 zu erfolgen. Bis zum Ablauf des 30. September 2023 hat die KommAustria die Verordnung gemäß § 2 Abs. 3a zu erlassen und bis zum Ablauf des 31. Dezember 2023 die erforderlichen Vorkehrungen zur Erfüllung der Anforderungen nach § 3 Abs. 4 zu treffen. Die Bereitstellungsdauer gemäß § 3 Abs. 6 in der Fassung des genannten Bundesgesetzes gilt für alle seit 1. Jänner 2020 veröffentlichten Daten.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40134531","since":"2012-07-01"} -->
