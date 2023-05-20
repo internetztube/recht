@@ -39,7 +39,7 @@ language_status: "official"
 (4) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40245929","since":"2023-01-01","amended_by":"BGBl. I Nr. 116/2022"} -->
+<!-- {"label":"§ 2a","id":"NOR40252810","since":"2023-05-20","amended_by":"BGBl. I Nr. 52/2023"} -->
 
 **2. Abschnitt**
 **Durchführung der Datenschutz-Grundverordnung und ergänzende Regelungen**
@@ -58,6 +58,7 @@ language_status: "official"
 - 11. des Forschungs- und Technologieförderungsgesetzes (FTFG), BGBl. Nr. 434/1982,
 - 12. des Forschungsförderungsgesellschaftsgesetzes (FFGG), BGBl. I Nr. 73/2004,
 - 13. des FTE-Nationalstiftungsgesetzes (FTEG), BGBl. I Nr. 133/2003,
+- 13a. des Bundesgesetzes über den Forschungs-, Wissenschafts-, Innovations- und Technologieentwicklungsrat (FWITRat-Gesetz – FWITRG), BGBl. I Nr. 52/2023,
 - 14. des Gentechnikgesetzes, BGBl. Nr. 510/1994,
 - 14a. des GeoSphere Austria-Gesetzes (GSAG), BGBl. I Nr. 60/2022,
 - 15. des Gesundheitstelematikgesetzes 2012, BGBl. I Nr. 111/2012,
@@ -749,7 +750,7 @@ Förderungsbeiträge gemäß Abs. 2 gewährt werden.
 (9) Zivilrechtliche Vertragsverhältnisse zwischen der Universität Wien und dem Institut für Österreichische Geschichtsforschung gemäß § 26 erlöschen mit Ablauf des 31. Dezember 2015. Dies gilt auch für die Vereinbarung zwischen der Universität Wien, dem Institut für Österreichische Geschichtsforschung und dem Bundesminister für Wissenschaft und Forschung vom 24. Februar 2011 über die Sicherung der bestehenden Zusammenarbeit zwischen der Universität Wien und dem Institut für Österreichische Geschichtsforschung.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40245928","since":"2022-07-28","amended_by":"BGBl. I Nr. 116/2022"} -->
+<!-- {"label":"§ 38","id":"NOR40252811","since":"2023-05-20","amended_by":"BGBl. I Nr. 52/2023"} -->
 
 **Inkraft- und Außerkrafttreten**
 § 38. (1) § 30a und § 37 in der Fassung des Bundesgesetzes BGBl. I Nr. 49/1997 treten mit 1. Februar 1997 in Kraft.
@@ -772,6 +773,7 @@ außer Kraft.
 (10) § 2c Abs. 1 Z 14 bis 18 § 2d Abs. 1 Z 1, Z 5 lit. b, k und l, Z 6 und 6a, Abs. 2 Z 1 lit. a und lit. c, Z 3 und § 38b in der Fassung des Bundesgesetzes BGBl. I Nr. 205/2021, treten mit 1. Jänner 2022 in Kraft.
 (10a) § 2a Z 21 und § 2b Z 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2022 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (11) Das Inhaltsverzeichnis, § 2a Z 14a, § 2b Z 2 lit. a, § 31a Abs. 1 Z 2, Abs. 1a, 1b und Abs. 8 bis 11 sowie die Absatzbezeichnung des § 38 Abs. 4a in der Fassung des GeoSphere Austria-Errichtungsgesetzes, BGBl. I Nr. 60/2022, treten mit 1. Jänner 2023 in Kraft. Gleichzeitig treten die Einträge zu den §§ 18 bis 23 im Inhaltsverzeichnis, § 2c Abs. 1 Z 15 sowie die §§ 18 bis 23 samt Überschriften mit Ablauf des 31. Dezember 2022 außer Kraft.
+(12) § 2a Z 13a in der Fassung des FWITRat-Errichtungsgesetzes, BGBl. I Nr. 52/2023, tritt mit Ablauf des Tages der Kundmachung dieses Bundesgesetzes im Bundesgesetzblatt in Kraft.
 
 ## § 38a
 <!-- {"label":"§ 38a","id":"NOR40201783","since":"2018-05-25","amended_by":"BGBl. I Nr. 31/2018"} -->
