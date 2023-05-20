@@ -425,7 +425,7 @@ aufgelöst werden.
 § 20. Verweisungen in diesem Bundesgesetz auf andere Bundesgesetze sind als Verweisungen auf die jeweils geltende Fassung zu verstehen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40222306","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 21","id":"NOR40252817","since":"2023-05-20","amended_by":"BGBl. I Nr. 52/2023"} -->
 
 **Inkraft- und Außerkrafttreten**
 § 21. (1) Die Bestimmungen dieses Bundesgesetzes treten mit 1. Jänner 2017 in Kraft.
@@ -436,6 +436,7 @@ aufgelöst werden.
 (4) § 1 Abs. 4, § 9 Abs. 3 Z 4 lit. f und § 14 Abs. 1a und 2 in der Fassung des Datenschutz-Anpassungsgesetzes 2018 – Wissenschaft und Forschung, BGBl. I Nr. 31/2018, treten mit 25. Mai 2018 in Kraft.
 (5) § 18a in der Fassung des 3. COVID-19-Gesetzes, BGBl. I Nr. 23/2020, tritt mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (6) § 18a tritt mit Ablauf des 30. September 2020 außer Kraft.
+(7) § 10 Abs. 4 Z 1 lit. b in der Fassung des FWITRat-Errichtungsgesetzes, BGBl. I Nr. 52/2023, tritt mit 1. Juli 2023 in Kraft. § 10 Abs. 4 Z 1 lit. c tritt mit Ablauf des 30. Juni 2023 außer Kraft.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40202260","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
