@@ -59,7 +59,7 @@ language_status: "official"
 § 3. Soweit an einer Schule die erforderlichen schulautonomen Lehrplanbestimmungen nicht getroffen werden, sind diese durch die zuständige Schulbehörde zu erlassen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40235019","since":"2021-06-08","amended_by":"BGBl. II Nr. 250/2021"} -->
+<!-- {"label":"§ 4","id":"NOR40253029","since":"2023-05-23","amended_by":"BGBl. II Nr. 150/2023"} -->
 
 § 4. (1) Diese Verordnung tritt (mit Ausnahme der Lehrpläne für den Religionsunterricht), und zwar hinsichtlich des § 1 und der Anlagen A1, A2, A6, A12, A13, C3 bis C7 und F1 in der Fassung der Verordnung BGBl. II Nr. 239/2016, wie folgt in Kraft:
 - 1. § 1, § 2 und § 3 sowie die Anlage A1 treten mit 1. September 2016 in Kraft.
@@ -74,6 +74,9 @@ language_status: "official"
 - 1. Die Abschnitte I und VI der Anlage A5, die Abschnitte I und VI der Anlage A6, die Abschnitte I und VI der Anlage A7, die Abschnitte I und VI der Anlage A8, die Abschnitte I und VI Anlage A9, die Abschnitte I und VI Anlage A10, die Abschnitte I und VI Anlage der A11, die Abschnitte I und VI der Anlage B3, die Abschnitte I und VI der Anlage B4, die Abschnitte I und VI der Anlage C2,, die Abschnitte I und VI der Anlage C3, die Abschnitte I und VI der Anlage C4, die Abschnitte I und VI der Anlage D1 und die Abschnitte I und VI der Anlage F1 treten hinsichtlich des I. Jahrganges mit 1. September 2021 und hinsichtlich der weiteren Jahrgänge jeweils mit 1. September der Folgejahre jahrgangsweise aufsteigend in Kraft,
 - 2. die Abschnitte I und VI der Anlage A1, die Abschnitte I und VI der Anlage A2, die Abschnitte I und VI der Anlage A3, die Abschnitte I und VI der Anlage A4, die Abschnitte I und VI der Anlage B1, die Abschnitte I und VI der Anlage B2, die Abschnitte I und VI der Anlage C1 und die Abschnitte I und VI der Anlage E1 treten jeweils hinsichtlich der 1. Klassen mit 1. September 2021 sowie hinsichtlich der weiteren Klassen jeweils mit 1. September der Folgejahre klassenweise aufsteigend in Kraft,
 - 3. die Abschnitte I und VI Anlage A12, die Abschnitte I und VI Anlage A13, die Abschnitte I und VI der Anlage B5, die Abschnitte I und VI der Anlage C5, die Abschnitte I und VI der Anlage C6, die Abschnitte I und VI der Anlage C7 und die Abschnitte I und VI der Anlage D2 treten hinsichtlich der 1. Semester mit 1. September 2021, hinsichtlich der 2. Semester mit 1. Februar 2022 und hinsichtlich der weiteren Semester jeweils mit 1. September bzw. 1. Februar der Folgejahre semesterweise aufsteigend in Kraft.
+(5) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 150/2023 treten wie folgt in Kraft:
+- 1. § 1 Z 28 bis 31 tritt mit 1. September 2023 in Kraft.
+- 2. Die Anlagen E2 und E3 treten hinsichtlich der 1. Klasse bzw. des I. Jahrgangs mit 1. September 2023 und hinsichtlich der weiteren Klassen bzw. Jahrgänge jeweils mit 1. September der Folgejahre klassen- bzw. jahrgangsweise aufsteigend in Kraft.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR40176315","since":"2015-11-18"} -->
