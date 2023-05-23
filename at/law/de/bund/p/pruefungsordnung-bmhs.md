@@ -29,7 +29,7 @@ und regelt die Durchführung der abschließenden Prüfung.
 (2) Diese Verordnung gilt nicht für Kollegs und die als Sonderform für Berufstätige geführten Schulen, Aufbaulehrgänge, Kollegs und Lehrgänge.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40190852","since":"2016-09-01","amended_by":"BGBl. II Nr. 30/2017"} -->
+<!-- {"label":"§ 2","id":"NOR40253005","since":"2023-05-23","amended_by":"BGBl. II Nr. 150/2023"} -->
 
 **Formen und Umfang der abschließenden Prüfung**
 § 2. (1) Die abschließende Prüfung erfolgt
@@ -37,14 +37,14 @@ und regelt die Durchführung der abschließenden Prüfung.
 - 2. an den Lehrgängen berufsbildender höherer Schulen (§ 1 Abs. 1 Z 6) in Form einer Diplomprüfung und
 - 3. an den berufsbildenden mittleren Schulen (§ 1 Abs. 1 Z 2) in Form einer Abschlussprüfung.
 (2) Die abschließende Prüfung besteht nach Maßgabe des 4. Abschnittes aus einer Vorprüfung und einer Hauptprüfung oder aus einer Hauptprüfung.
-(3) Die Vorprüfung besteht aus praktischen Teilprüfungen.
+(3) Die Vorprüfung besteht aus mündlichen und bzw. oder praktischen Teilprüfungen.
 (4) Die Hauptprüfung besteht aus
 - 1. einer abschließenden Arbeit (einschließlich deren Präsentation und Diskussion) in Form
   - a) einer Diplomarbeit an den in § 1 Abs. 1 Z 1 und 4 bis 6 genannten höheren Schulen oder
   - b) einer Abschlussarbeit an den in § 1 Abs. 1 Z 2 genannten mittleren Schulen,
 - 2. einer Klausurprüfung bestehend aus Klausurarbeiten sowie allenfalls mündlichen Kompensationsprüfungen und
 - 3. einer mündlichen Prüfung bestehend aus mündlichen Teilprüfungen.
-An höheren Schulen (§ 1 Abs. 1 Z 1 und 4 bis 6) sind nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten drei Klausurarbeiten und drei mündliche Teilprüfungen oder vier Klausurarbeiten und zwei mündliche Teilprüfungen abzulegen.
+An höheren Schulen (§ 1 Abs. 1 Z 1 und 4 bis 6) sind nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten drei Klausurarbeiten und drei mündliche Teilprüfungen oder vier Klausurarbeiten und zwei mündliche Teilprüfungen abzulegen. An Höheren Lehranstalten für Pflege und Sozialbetreuung (14a. Unterabschnitt) sind drei Klausurarbeiten und drei mündliche Teilprüfungen abzulegen.
 (5) Auf Zusatzprüfungen zur Reifeprüfung gemäß § 41 des Schulunterrichtsgesetzes sind die Bestimmungen der Unterabschnitte 2 und 3 des 3. Abschnittes der Prüfungsordnung AHS, BGBl. II Nr. 174/2012 in der jeweils geltenden Fassung, anzuwenden.
 
 ## § 3
@@ -1243,6 +1243,99 @@ wobei die zur Klausurarbeit gemäß § 57 Abs. 1 Z 2 lit. a oder zur mündlichen
 - 5. eine Kombination der Pflichtgegenstände gemäß Z 1, 2, 3 oder 4 mit einem dritten Pflichtgegenstand.
 (3) Für die Kombination von Pflichtgegenständen gemäß Abs. 2 Z 5 hat die Schulleiterin oder der Schulleiter innerhalb der ersten drei Wochen der letzten Schulstufe alle geeigneten Gegenstandskombinationen durch Anschlag in der Schule bekannt zu machen.
 
+## § 67a
+<!-- {"label":"§ 67a","id":"NOR40253007","since":"2023-05-23","amended_by":"BGBl. II Nr. 150/2023"} -->
+
+**14a. Unterabschnitt**
+**Reife- und Diplomprüfung an der Höheren Lehranstalt für Pflege und Sozialbetreuung**
+**Vorprüfung**
+§ 67a. (1) Die Vorprüfung umfasst in den Ausbildungsschwerpunkten Altenarbeit, Behindertenarbeit und Familienarbeit die Prüfungsgebiete
+- 1. „Grundzüge und Prinzipien der Akut- und Langzeitpflege einschließlich Pflegetechnik (Teil 2)“ (30 Minuten einschließlich Vorbereitungszeit, mündlich) und
+- 2. „Grundzüge medizinischer Diagnostik und Therapie in der Akut- und Langzeitversorgung einschließlich medizinische Pflegetechnik (Teil 2)“ (30 Minuten einschließlich Vorbereitungszeit, mündlich).
+(2) Das Prüfungsgebiet „Grundzüge und Prinzipien der Akut- und Langzeitpflege einschließlich Pflegetechnik (Teil 2)“ gemäß Abs. 1 Z 1 umfasst die Pflichtgegenstände „Pflegerische Basisbildung“, „Berufsspezifische Bildung I Gesundheitswissenschaften Niveau Pflegeassistenz“ und „Fachpraktisches Seminar“. Der Kompetenzerwerb ist auch anhand mindestens eines Fallbeispiels umfassend und integrierend sowie praxisbezogen zu überprüfen.
+(3) Das Prüfungsgebiet „Grundzüge medizinischer Diagnostik und Therapie in der Akut- und Langzeitversorgung einschließlich medizinische Pflegetechnik (Teil 2)“ gemäß Abs. 1 Z 2 umfasst die Pflichtgegenstände „Natur- und gesundheitswissenschaftliche Bildung“, „Berufsspezifische Bildung I Gesundheitswissenschaften Niveau Pflegeassistenz“ und „Fachpraktisches Seminar“. Der Kompetenzerwerb ist auch anhand mindestens eines Fallbeispiels umfassend und integrierend sowie praxisbezogen zu überprüfen.
+(4) Im Ausbildungsschwerpunkt Pflegefachassistenz ist die Ablegung der Vorprüfung fakultativ. Bei Ablegung der Vorprüfung ist Abs. 1 Z 1 und 2 anzuwenden.
+
+## § 67b
+<!-- {"label":"§ 67b","id":"NOR40253008","since":"2023-05-23","amended_by":"BGBl. II Nr. 150/2023"} -->
+
+**Diplomarbeit**
+§ 67b. Das Prüfungsgebiet „Diplomarbeit“ umfasst
+- 1. in der Fachrichtung Pflege die Pflichtgegenstände „Berufskunde und Ethik“, „Beruf und Wissenschaft“ und „Berufsspezifische Bildung II“ des Ausbildungsschwerpunktes Pflegefachassistenz und
+- 2. in der Fachrichtung Sozialbetreuung die Pflichtgegenstände „Berufskunde und Ethik“, „Beruf und Wissenschaft“ und „Berufsspezifische Bildung II“ des vom Prüfungskandidaten oder von der Prüfungskandidatin gewählten Ausbildungsschwerpunktes.
+
+## § 67c
+<!-- {"label":"§ 67c","id":"NOR40253009","since":"2023-05-23","amended_by":"BGBl. II Nr. 150/2023"} -->
+
+**Klausurprüfung**
+§ 67c. (1) Die Klausurprüfung umfasst
+- 1. eine Klausurarbeit im Prüfungsgebiet „Deutsch“ gemäß § 12 Abs. 1 Z 1,
+- 2. eine Klausurarbeit im Prüfungsgebiet „Lebende Fremdsprache“ gemäß § 12 Abs. 1 Z 2 und
+- 3. eine Klausurarbeit im Prüfungsgebiet „Angewandte Mathematik“ gemäß § 12 Abs. 1 Z 3.
+(2) Das Prüfungsgebiet „Lebende Fremdsprache“ gemäß Abs. 1 Z 2 umfasst den Pflichtgegenstand „Englisch“
+
+## § 67d
+<!-- {"label":"§ 67d","id":"NOR40253010","since":"2023-05-23","amended_by":"BGBl. II Nr. 150/2023"} -->
+
+**Mündliche Prüfung**
+§ 67d. (1) Die mündliche Prüfung umfasst
+- 1. in der Fachrichtung Pflege
+  - a) eine mündliche Teilprüfung im Prüfungsgebiet „Schwerpunktfach Fachkolloquium Zielgruppen- und settingorientierte Pflege einschließlich Pflegetechnik (Teil 2)“,
+  - b) eine mündliche Teilprüfung im Prüfungsgebiet „Schwerpunktfach Fachkolloquium Zielgruppen- und settingorientierte medizinische Diagnostik und Therapie einschließlich medizinische Pflegetechnik (Teil 2)“ und
+  - c) eine mündliche Teilprüfung im Prüfungsgebiet „Wahlfach…“ (mit Bezeichnung des Pflichtgegenstandes gemäß Abs. 5 Z 1 oder mit der Bezeichnung gemäß Abs. 5 Z 2 bis 4) sowie
+- 2. in der Fachrichtung Sozialbetreuung
+  - a) eine mündliche Teilprüfung im Prüfungsgebiet „Humanwissenschaftliche Bildung“,
+  - b) eine mündliche Teilprüfung im Prüfungsgebiet „Schwerpunktfach Fachkolloquium Berufsspezifische Bildung II“ und
+  - c) eine mündliche Teilprüfung im Prüfungsgebiet „Wahlfach…“ (mit Bezeichnung des Pflichtgegenstandes gemäß Abs. 5 Z 1 oder mit der Bezeichnung gemäß Abs. 5 Z 2 bis 4).
+(2) Die Prüfungsgebiete „Schwerpunktfach Fachkolloquium Zielgruppen- und settingorientierte Pflege einschließlich Pflegetechnik (Teil 2)“ und „Schwerpunktfach Fachkolloquium Zielgruppen- und settingorientierte medizinische Diagnostik und Therapie einschließlich medizinische Pflegetechnik (Teil 2)“ gemäß Abs. 1 Z 1 lit. a und b umfassen die Pflichtgegenstände „Berufsspezifische Bildung II“ des Ausbildungsschwerpunktes Pflegefachassistenz und „Fachpraktisches Seminar“ des Ausbildungsschwerpunktes Pflegefachassistenz. Der Kompetenzerwerb ist auch anhand mindestens eines Fallbeispiels pro Prüfungsgebiet umfassend und integrierend sowie praxisbezogen zu überprüfen.
+(3) Das Prüfungsgebiet „Humanwissenschaftliche Bildung“ gemäß Abs. 1 Z 2 lit. a umfasst den Pflichtgegenstand „Humanwissenschaftliche Bildung (Pädagogik, Psychologie, Soziologie, Gerontologie und Geragogik)“.
+(4) Das Prüfungsgebiet „Schwerpunktfach Fachkolloquium Berufsspezifische Bildung II“ gemäß Abs. 1 Z 2 lit. b umfasst den Pflichtgegenstand „Berufsspezifische Bildung II“ des vom Prüfungskandidaten oder von der Prüfungskandidatin gewählten Ausbildungsschwerpunktes.
+(5) Das Prüfungsgebiet „Wahlfach…“ gemäß Abs. 1 Z 1 lit. c und Abs. 1 Z 2 lit. c umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. einen im Ausmaß von mindestens vier Wochenstunden unterrichteten Pflichtgegenstand, ausgenommen die bereits gemäß § 67c zur Klausurprüfung oder gemäß Abs. 1 zur mündlichen Prüfung gewählten Pflichtgegenstände sowie der Pflichtgegenstand „Bewegung und Sport“,
+- 2. „Kultur und gesellschaftliche Reflexion“,
+- 3. „Politische Bildung und Recht“ oder
+- 4. „Berufs- und Rechtskunde“.
+(6) Das Prüfungsgebiet „Wahlfach Kultur und gesellschaftliche Reflexion“ gemäß Abs. 5 Z 2 umfasst die Bereiche „Zuhören und Sprechen“ und „Reflexion“ des Pflichtgegenstandes „Deutsch“ sowie die Bereiche Kulturelle Identität und Interkulturelle Kommunikation des Pflichtgegenstandes „Allgemeine und Interkulturelle Kommunikation“.
+(7) Das Prüfungsgebiet „Wahlfach Politische Bildung und Recht“ gemäß Abs. 5 Z 3 umfasst den Bereich „Politische Bildung“ des Pflichtgegenstandes „Geografie, Geschichte und Politische Bildung“ und den Pflichtgegenstand „Berufsbezogene Rechtskunde“.
+(8) Das Prüfungsgebiet „Wahlfach Berufs- und Rechtskunde“ gemäß Abs. 5 Z 4 umfasst die Pflichtgegenstände „Berufskunde und Ethik“ und „Berufsbezogene Rechtskunde“.
+
+## § 67e
+<!-- {"label":"§ 67e","id":"NOR40253011","since":"2023-05-23"} -->
+
+**14b. Unterabschnitt**
+**Abschlussprüfung an der Fachschule für Sozialberufe mit Pflegevorbereitung**
+**Abschlussarbeit**
+§ 67e. Das Prüfungsgebiet „Abschlussarbeit“ umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten den Pflichtgegenstand
+- 1. „Psychologie und Pädagogik“,
+- 2. „Soziale Handlungsfelder“,
+- 3. „Somatologie und Pathologie“,
+- 4. „Einführung in Pflege, Hygiene und Erste Hilfe“ oder
+- 5. „Fachpraxis während des Unterrichtsjahres“, sofern eine Fachpraxis im sozialen Berufsfeld im Ausmaß von mindestens vier Wochenstunden absolviert wurde.
+
+## § 67f
+<!-- {"label":"§ 67f","id":"NOR40253012","since":"2023-05-23","amended_by":"BGBl. II Nr. 150/2023"} -->
+
+**Klausurprüfung**
+§ 67f. Die Klausurprüfung umfasst
+- 1. eine Klausurarbeit im Prüfungsgebiet „Deutsch“ (180 Minuten, schriftlich) und
+- 2. eine Klausurarbeit im Prüfungsgebiet „Betriebswirtschaft und Rechnungswesen“ (180 Minuten, schriftlich).
+
+## § 67g
+<!-- {"label":"§ 67g","id":"NOR40253013","since":"2023-05-23","amended_by":"BGBl. II Nr. 150/2023"} -->
+
+**Mündliche Prüfung**
+§ 67g. (1) Die mündliche Prüfung umfasst
+- 1. eine mündliche Teilprüfung im Prüfungsgebiet „Englisch“ und
+- 2. eine mündliche Teilprüfung im Prüfungsgebiet „Fachkolloquium…“ (mit Bezeichnung der Pflichtgegenstände gemäß Abs. 2).
+(2) Das Prüfungsgebiet „Fachkolloquium…“ gemäß Abs. 1 Z 2 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. den Pflichtgegenstand „Psychologie und Pädagogik“,
+- 2. den Pflichtgegenstand „Soziale Handlungsfelder“,
+- 3. den Pflichtgegenstand „Somatologie und Pathologie“,
+- 4. den Pflichtgegenstand „Einführung in Pflege, Hygiene und Erste Hilfe“,
+- 5. eine Kombination der Pflichtgegenstände gemäß Z 1, 2, 3 oder 4 mit dem Pflichtgegenstand „Fachpraxis während des Unterrichtsjahres“, sofern eine Fachpraxis im sozialen Berufsfeld im Ausmaß von mindestens vier Wochenstunden absolviert wurde, oder
+- 6. eine Kombination der Pflichtgegenstände gemäß Z 1, 2, 3 oder 4 mit einem zweiten Pflichtgegenstand.
+(3) Für die Kombination von Pflichtgegenständen gemäß Abs. 2 Z 6 hat die Schulleiterin oder der Schulleiter innerhalb der ersten drei Wochen der letzten Schulstufe alle geeigneten Gegenstandskombinationen durch Anschlag in der Schule bekannt zu machen.
+
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40227196","since":"2020-11-05","amended_by":"BGBl. II Nr. 465/2020"} -->
 
@@ -1988,7 +2081,7 @@ in der Fassung vor der Novelle BGBl. II Nr. 231/2018 sind bis zum Wirksamwerden 
 § 94. Auf Abschlussprüfungen an der Handelsschule sind bis zum Wirksamwerden der Bestimmungen des 4. Abschnittes Unterabschnitt 16 (§§ 71 bis 73) gemäß § 95 Abs. 2 Z 5 auf abschließende Prüfungen ab dem Haupttermin 2017 die Übergangsbestimmungen gemäß Anlage 2 auf abschließende Prüfungen im Haupttermin 2016 (sowie auf Wiederholungen dieser Prüfungen auch nach diesem Zeitpunkt) anzuwenden.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40250511","since":"2023-01-03","amended_by":"BGBl. II Nr. 2/2023"} -->
+<!-- {"label":"§ 95","id":"NOR40253006","since":"2023-05-23","amended_by":"BGBl. II Nr. 150/2023"} -->
 
 **Inkrafttreten**
 § 95. (1) Diese Verordnung, die §§ 10, 25 Abs. 1 Z 1 und 2, § 28 Abs. 1, § 31 Abs. 1, § 35 Abs. 1, § 39 Abs. 1, § 42 Abs. 1, § 45 Abs. 1, § 48 Abs. 1 Z 1 und 2, § 51 Abs. 1, § 57 Abs. 1 sowie § 66 Abs. 1 Z 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 265/2012, tritt mit 1. September 2012 in Kraft und findet abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit Haupttermin ab 2016 Anwendung.
@@ -2024,6 +2117,10 @@ in der Fassung vor der Novelle BGBl. II Nr. 231/2018 sind bis zum Wirksamwerden 
 - 3. § 20 Abs. 3, § 21 Abs. 3 und § 23 Abs. 4a treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf Reife- und Diplomprüfungen mit Haupttermin ab dem Schuljahr 2022/23 Anwendung;
 - 4. § 91 Abs. 5 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und findet abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit Haupttermin ab 2024 Anwendung.
 (9) § 30 sowie § 31 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 2/2023 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf Abschlussprüfungen mit Haupttermin ab dem Schuljahr 2022/23 Anwendung.
+(10) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 150/2023 treten wie folgt in Kraft:
+- 1. Das Inhaltsverzeichnis betreffend den 14a. und 14b. Unterabschnitt des 4. Abschnitts, § 2 Abs. 3 sowie § 2 Abs. 4 letzter Satz treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+- 2. Der 14a. Unterabschnitt des 4. Abschnitts tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und findet auf abschließende Prüfungen mit Haupttermin ab 2028 Anwendung.
+- 3. Der 14b. Unterabschnitt des 4. Abschnitts tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und findet auf abschließende Prüfungen mit Haupttermin ab 2026 Anwendung.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40190868","since":"2016-09-01","amended_by":"BGBl. II Nr. 30/2017"} -->
