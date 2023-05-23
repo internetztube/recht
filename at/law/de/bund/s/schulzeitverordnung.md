@@ -58,10 +58,11 @@ language_status: "official"
 (3) Die Zahl der Unterrichtsstunden an einem Schultag ist so zu bestimmen, dass die im Lehrplan vorgesehene Zahl der Unterrichtsstunden für eine Schulstufe durch Tage, die gemäß § 2 Abs. 4 oder 5 des Schulzeitgesetzes 1985 schulfrei sind, um nicht mehr als ein Zehntel unterschritten wird.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12123447","since":"1991-04-12"} -->
+<!-- {"label":"§ 5","id":"NOR40253014","since":"2023-05-23","amended_by":"BGBl. II Nr. 150/2023"} -->
 
-**Sonderbestimmungen für die Fachschulen für Sozialberufe**
-§ 5. Bei der Durchführung von Pflichtpraktika tritt an die Stelle der Unterrichtsstunde die Arbeitsstunde in der Dauer von 60 Minuten. Wenn an einem Tag Unterrichtsstunden und im Rahmen der Pflichtpraktika Arbeitsstunden vorgesehen sind, darf die Gesamtzeit von neun vollen Stunden nicht überschritten werden. Wenn es die Art des Pflichtpraktikums erfordert, kann es auch an einem der nach § 2 Abs. 4 des Schulzeitgesetzes 1985 schulfreien Tage stattfinden.
+**Sonderbestimmungen für die Fachschulen für Sozialberufe, die Fachschulen für Sozialberufe mit Pflegevorbereitung sowie die Höheren Lehranstalten für Pflege und Sozialbetreuung**
+§ 5. (1) Bei der Durchführung von Pflichtpraktika tritt an die Stelle der Unterrichtsstunde die Arbeitsstunde in der Dauer von 60 Minuten. Wenn an einem Tag Unterrichtsstunden und im Rahmen der Pflichtpraktika Arbeitsstunden vorgesehen sind, darf die Gesamtzeit von neun vollen Stunden nicht überschritten werden. Wenn es die Art des Pflichtpraktikums erfordert, kann es auch an einem der nach § 2 Abs. 4 des Schulzeitgesetzes 1985 schulfreien Tage stattfinden.
+(2) An den Höheren Lehranstalten für Pflege und Sozialbetreuung beginnen die Hauptferien für Schülerinnen und Schüler des III. Jahrgangs am letzten Samstag im Mai. Das Schuljahr des IV. Jahrganges beginnt am zweiten Montag im Oktober.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40247410","since":"2022-10-05","amended_by":"BGBl. II Nr. 368/2022"} -->
@@ -151,7 +152,7 @@ vor dem im Schulzeitgesetz 1985 geregelten Beginn der Hauptferien.
 § 11. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40250507","since":"2023-01-03","amended_by":"BGBl. II Nr. 2/2023"} -->
+<!-- {"label":"§ 12","id":"NOR40253015","since":"2023-05-23","amended_by":"BGBl. II Nr. 150/2023"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 12. (1) Diese Verordnung tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
@@ -185,3 +186,4 @@ vor dem im Schulzeitgesetz 1985 geregelten Beginn der Hauptferien.
 (12) § 10 Abs. 1 Z 3 lit. a und Z 4 lit. a treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (13) Die Überschriften der §§ 6 und 7 sowie § 7 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 368/2022 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (14) § 1 Abs. 1 Z 11 und 12 sowie § 9b samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 2/2023 treten mit dem Schuljahr 2022/23 in Kraft.
+(15) § 5 samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 150/2023 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
