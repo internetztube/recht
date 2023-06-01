@@ -642,7 +642,7 @@ erlauben, dezentral durchzuführen. Die Leistungen des Arbeitsmarktservice sind,
 (3) Die Richtlinien bedürfen der Zustimmung des Bundesministers für Arbeit, Gesundheit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## § 37b
-<!-- {"label":"§ 37b","id":"NOR40248363","since":"2023-01-01","amended_by":"BGBl. I Nr. 188/2022"} -->
+<!-- {"label":"§ 37b","id":"NOR40248389","since":"2023-06-01","amended_by":"BGBl. I Nr. 188/2022"} -->
 
 **Beihilfen bei Kurzarbeit**
 § 37b. (1) Kurzarbeitsbeihilfen können Arbeitgebern gewährt werden, die zur Vermeidung von Arbeitslosigkeit Kurzarbeit für Arbeitnehmer durchführen, wenn
@@ -655,8 +655,8 @@ erlauben, dezentral durchzuführen. Die Leistungen des Arbeitsmarktservice sind,
 (5) Die Kurzarbeitsunterstützung gilt für die Lohnsteuer als steuerpflichtiger Lohn und für sonstige Abgaben und Beihilfen auf Grund bundesgesetzlicher Vorschriften als Entgelt. Während der Dauer der Kurzarbeit richten sich die Beiträge und die Leistungen der Sozialversicherung nach der letzten Beitragsgrundlage vor Eintritt der Kurzarbeit, wenn diese höher ist als die aktuelle Beitragsgrundlage. Die auf den Arbeitnehmer entfallenden Sozialversicherungsbeiträge sowie sonstige auf den Arbeitnehmer entfallende Beiträge auf Grund bundes- oder landesgesetzlicher Vorschriften zwischen dieser erhöhten Beitragsgrundlage und der aktuellen Beitragsgrundlage trägt der Arbeitgeber allein. Der Arbeitnehmerbeitragsanteil zur Arbeitslosenversicherung richtet sich nach § 2a Abs. 7 des Arbeitsmarktpolitik-Finanzierungsgesetzes (AMPFG), BGBl. Nr. 315/1994. § 12 Abs. 2 des Bauarbeiter-Schlechtwetterentschädigungsgesetzes (BSchEG), BGBl. Nr. 129/1957, bleibt davon unberührt. Eine Kommunalsteuer hat der Arbeitgeber für die Kurzarbeitsunterstützung nicht zu entrichten.
 (6) Soweit in der Vereinbarung gemäß Abs. 1 Z 3 ein Mindestnettoentgelt entsprechend einer in der Richtlinie gemäß Abs. 4 gewährleisteten Nettoersatzrate zugesagt wird, erfüllt der Arbeitgeber Vereinbarung und Richtlinie jedenfalls dann, wenn den betroffenen Arbeitnehmern während der Kurzarbeit das verminderte Bruttoentgelt geleistet wird, das für das jeweils vor Kurzarbeit gebührende Bruttoentgelt analog zu den Pauschalsätzen des AMS – auch oberhalb der Höchstbeitragsgrundlage – zu ermitteln ist. Die zu gewährleistende Mindestentgeltgarantie kann sich entweder auf das Gesamtentgelt oder auf die durch die Kurzarbeitsbeihilfe unterstützten Ausfallsstunden beziehen. Sie kann sich auf einzelne Monate oder eine Durchschnittsbetrachtung während des Kurzarbeitszeitraums beziehen. Monatlich ist jedenfalls jenes Mindestbruttoentgelt zu leisten, das sich aus der Kurzarbeits-Mindestbruttoentgelt-Tabelle ergibt. Die Kurzarbeits-Mindestbruttoentgelt-Tabelle hat eine Abstufung der Beträge in Schritten von jeweils fünf Euro zu enthalten. Die Kurzarbeits-Mindestbruttoentgelt-Tabelle ist vom Bundesminister für Arbeit auf der Homepage des Bundesministeriums für Arbeit kundzumachen.
 (7) Die Richtlinie gemäß Abs. 4 kann für von nicht saisonbedingten wirtschaftlichen Schwierigkeiten betroffene Betriebe bis Ende Juni 2023 eine von Abs. 3 abweichende Beihilfenhöhe vorsehen, wobei die Beihilfensumme gegenüber der bis 30. Juni 2021 geltenden Beihilfenhöhe pauschal um 15 Prozent zu vermindern ist.
-(8) Die Nichterfüllung der Voraussetzung eines vollentlohnten Kalendermonats vor Beginn der Kurzarbeit ist kein Rückforderungstatbestand, soweit die Kurzarbeit im Zeitraum vom 1. März bis 31. Mai 2020 begonnen hat.
-(Anm.: Abs. 9 mit Ablauf des 31.3.2022 außer Kraft getreten)
+(Anm. : Abs. 8 mit Ablauf des 31.5.2023 außer Kraft getreten)
+(Anm. : Abs. 9 mit Ablauf des 31.3.2022 außer Kraft getreten)
 
 ## § 37c
 <!-- {"label":"§ 37c","id":"NOR40235357","since":"2021-07-01","amended_by":"BGBl. I Nr. 117/2021"} -->
