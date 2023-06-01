@@ -64,60 +64,29 @@ Die Abgabenbehörde und jene Behörde, die zur Ahndung einer Verwaltungsübertre
 (2) Die Gemeinden werden ermächtigt durch Verordnung weitere Ausnahmen von der Verpflichtung zur Entrichtung der Kurzparkzonengebühr zu bestimmen, sofern diese nicht den Rechtsvorschriften oder allgemeinen Rechtsgrundsätzen widersprechen. In dieser Verordnung ist auch festzulegen, wie die von der Ausnahme betroffenen Fahrzeuge zu kennzeichnen sind.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG12004317","since":"1992-07-01"} -->
+<!-- {"label":"§ 7","id":"LBG40025714","since":"2023-06-01","amended_by":"LGBl. Nr. 42/2023"} -->
 
 **§ 7**
 **Aufsichtsorgane**
-(1) Zur Unterstützung bei der Einleitung oder Durchführung von Verwaltungsstrafverfahren können von der Bezirksverwaltungsbehörde auf Antrag der Gemeinde Aufsichtsorgane bestellt werden. Die Bestellung hat mit schriftlichem Bescheid zu erfolgen.
-(2) Zu Aufsichtsorganen dürfen nur Personen bestellt werden, die
-- 1. die österreichische Staatsbürgerschaft besitzen,
-- 2. eigenberechtigt, verläßlich, körperlich und geistig geeignet sind,
-- 3. über die zur Ausübung des Amtes erforderlichen Kenntnisse verfügen und
-- 4. der Bestellung zustimmen.
-(3) Als nicht verläßlich sind Personen anzusehen, die wegen einer vorsätzlichen, mit mehr als einjähriger Freiheitsstrafe bedrohten Handlung oder wegen einer strafbaren Handlung gegen fremdes Vermögen oder gegen die Sittlichkeit von einem Gericht rechtskräftig verurteilt worden sind, solange die Verurteilung nicht getilgt ist oder nicht der beschränkten Auskunft aus dem Strafregister unterliegt.
-(4) Die körperliche und geistige Eignung ist durch ein Zeugnis des Amtsarztes der Bezirksverwaltungsbehörde nachzuweisen, die die Bestellung vornehmen soll.
-(5) Die Kenntnisse nach Abs. 2 Z 3 sind von der Bezirksverwaltungsbehörde durch eine mündliche Befragung festzustellen. Bei der Befragung sind nachzuweisen:
-- 1. eingehende Kenntnisse dieses Gesetzes und der in seiner Durchführung erlassenen Verordnungen der Gemeinde, in der das Amt ausgeübt werden soll, und
-- 2. Kenntnisse der StVO 1960 und der in ihrer Durchführung erlassenen Verordnungen sowie des Verwaltungsstrafgesetzes 1991, soweit die Kenntnis dieser Rechtsvorschriften zur ordnungsgemäßen Erfüllung der Aufgaben eines Aufsichtsorgans erforderlich ist.
+Zur Unterstützung bei der Einleitung oder Durchführung von Verwaltungsstrafverfahren können von der Bezirksverwaltungsbehörde auf Antrag der Gemeinde Aufsichtsorgane im Sinne des Burgenländischen Aufsichtsorgangesetzes - Bgld. AOG, LGBl. Nr. 38/2023, in der geltenden Fassung, bestellt werden. Die Bestellung hat mit schriftlichem Bescheid zu erfolgen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG12004318","since":"1992-07-01"} -->
+<!-- {"label":"§ 8","id":"LBG40025715","since":"2023-06-01","amended_by":"LGBl. Nr. 42/2023"} -->
 
 **§ 8**
-**Angelobung, Dienstabzeichen, Dienstausweise**
-(1) Das Aufsichtsorgan hat vor der Bezirksverwaltungsbehörde die gewissenhafte Erfüllung seiner Aufgaben zu geloben.
-(2) Die Bezirksverwaltungsbehörde hat dem Aufsichtsorgan unmittelbar nach der Angelobung das Dienstabzeichen und den Dienstausweis auszufolgen.
-(3) Die Landesregierung hat durch Verordnung nähere Vorschriften über die Art, die Form und das Tragen des Dienstabzeichens und über den Inhalt und die Form des Dienstausweises zu erlassen. Das Dienstabzeichen hat jedenfalls die Inschrift „Aufsichtsorgan nach dem Bgld. Kurzparkzonengebührengesetz“ zu enthalten. Der Dienstausweis hat jedenfalls zu enthalten:
-- 1. den Namen, das Geburtsdatum, die Adresse und ein Lichtbild des Aufsichtsorganes,
-- 2. die Geschäftszahl und das Datum des Bestellungsbescheides und die Bezeichnung der Behörde, die den Bescheid erlassen hat, und
-- 3. die Gemeinde, auf deren Gebiet sich die Tätigkeit des Aufsichtsorganes erstreckt.
-(4) Das Aufsichtsorgan hat bei der Ausübung seines Dienstes das Dienstabzeichen sichtbar zu tragen und den Dienstausweis mitzuführen. Der Dienstausweis ist dem Betretenen auf dessen Verlangen vorzuweisen.
-(5) Das Dienstabzeichen und der Dienstausweis sind der Bezirksverwaltungsbehörde zurückzugeben, wenn die Bestellung zum Aufsichtsorgan erloschen ist.
+(Anm.: entfallen mit LGBl. Nr. 42/2023)
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG12004319","since":"1992-07-01"} -->
+<!-- {"label":"§ 9","id":"LBG40025716","since":"2023-06-01","amended_by":"LGBl. Nr. 42/2023"} -->
 
 **§ 9**
-**Erlöschen der Bewilligung**
-(1) Die Bestellung zum Aufsichtsorgan erlischt mit
-- 1. dem Tod,
-- 2. dem Widerruf der Bestellung oder
-- 3. dem Verzicht auf das Amt.
-(2) Die Bezirksverwaltungsbehörde hat die Bestellung zum Aufsichtsorgan zu widerrufen, wenn
-- 1. die Unterstützung der Bezirksverwaltungsbehörde durch das Aufsichtsorgan nicht mehr erforderlich ist,
-- 2. eine der im § 7 Abs. 2 Z 1 und 2 genannten Voraussetzungen nachträglich weggefallen ist,
-- 3. das Aufsichtsorgan seine Befugnisse wiederholt überschritten oder Dienstaufträge wiederholt nicht oder nicht ordnungsgemäß ausgeführt hat,
-- 4. das Aufsichtsorgan ein mit der Stellung als Organ der öffentlichen Aufsicht unvereinbares Verhalten gezeigt hat oder
-- 5. die Gemeinde den Widerruf aus sonstigen wichtigen Gründen beantragt.
-(3) Ein Aufsichtsorgan kann auf sein Amt verzichten. Der Verzicht ist gegenüber der Bezirksverwaltungsbehörde schriftlich zu erklären. Er wird mit dem Einlangen der Verzichtserklärung unwiderruflich und, sofern in der Verzichtserklärung nicht ein späterer Zeitpunkt angegeben ist, wirksam.
+(Anm.: entfallen mit LGBl. Nr. 42/2023)
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG12004320","since":"1992-07-01"} -->
+<!-- {"label":"§ 10","id":"LBG40025717","since":"2023-06-01","amended_by":"LGBl. Nr. 42/2023"} -->
 
 **§ 10**
-**Befugnisse**
-(1) Aufsichtsorgane dürfen in Ausübung ihres Amtes Personen, die bei der Begehung einer Verwaltungsübertretung nach § 13 betreten werden, zum Nachweis ihrer Identität auffordern.
-(2) Die Bezirksverwaltungsbehörde kann Aufsichtsorgane zur Vornahme von Amtshandlungen nach § 50 Abs. 1, 2 und 8 des Verwaltungsstrafgesetzes 1991 ermächtigen.
+(Anm.: entfallen mit LGBl. Nr. 42/2023)
 
 ## § 11
 <!-- {"label":"§ 11","id":"LBG40007192","since":"2006-09-07","amended_by":"LGBl. Nr. 46/2006"} -->
@@ -151,10 +120,11 @@ begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde m
 die Organe der Straßenaufsicht technische Sperren an das Fahrzeug anlegen, um den Lenker am Wegfahren zu hindern. Der Lenker ist mit einer an jeder Tür, die zum Lenkersitz Zugang gewährt - wenn dies nicht möglich ist, sonst auf geeignete Weise -, anzubringenden Verständigung auf die Unmöglichkeit, das Fahrzeug ohne Beschädigung in Betrieb zu nehmen, hinzuweisen. Diese Verständigung hat in deutscher Sprache sowie in jener Sprache zu erfolgen, die der Lenker vermutlich versteht, und einen Hinweis auf die zur Durchführung des Strafverfahrens zuständige Behörde zu enthalten. Eine solche Sperre ist unverzüglich aufzuheben, sobald das gegen den Lenker des Fahrzeuges einzuleitende Verfahren abgeschlossen und die verhängte Strafe vollzogen ist oder eine Sicherheit gemäß §§ 37, 37a VStG, BGBl. Nr. 52/1991, in der Fassung BGBl. I Nr. 120/2016 geleistet wurde.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG40012805","since":"2011-12-22","amended_by":"LGBl. Nr. 73/2011"} -->
+<!-- {"label":"§ 14","id":"LBG40025718","since":"2023-06-01","amended_by":"LGBl. Nr. 42/2023"} -->
 
 **§ 14**
 **Inkrafttreten**
 (1) Dieses Gesetz tritt mit 1. Juli 1992 in Kraft.
 (2) Verordnungen gemäß § 8 dieses Gesetzes dürfen bereits ab dem seiner Kundmachung folgenden Tag an erlassen werden; sie dürfen jedoch frühestens zugleich mit diesem Gesetz in Kraft gesetzt werden.
 (3) Die §§ 5 und 6 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 73/2011 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
+(4) § 7 in der Fassung des Gesetzes LGBl. Nr. 42/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfallen §§ 8 bis 10.

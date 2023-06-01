@@ -13,13 +13,13 @@ language_status: "official"
 # Burgenländisches Landessicherheitsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40020792","since":"2019-05-01"} -->
+<!-- {"label":"§ 1","id":"LBG40025712","since":"2023-06-01","amended_by":"LGBl. Nr. 42/2023"} -->
 
 **1. Abschnitt**
 **Aufrechterhaltung der öffentlichen Sicherheit und Ordnung**
 **§ 1**
 **Begriffsbestimmung**
-Unter Einsatzorganisationen im Sinne dieses Abschnittes sind Einheiten der Feuerwehr, der gesetzlich anerkannten Rettungsorganisationen, des Bundesheeres und Notfalldienste von Energie- und Wasserversorgern, Gemeinde- und Kreisärzte sowie Organe der Straßenaufsicht zu verstehen.
+Unter Einsatzorganisationen im Sinne dieses Abschnittes sind Einheiten der Feuerwehr, der gesetzlich anerkannten Rettungsorganisationen, des Bundesheeres und Notfalldienste von Energie- und Wasserversorgern, Gemeinde- und Kreisärzte sowie Organe der Straßenaufsicht gemäß §§ 10 ff Burgenländisches Aufsichtsorgangesetz - Bgld. AOG, LGBl. Nr. 38/2023, in der geltenden Fassung, zu verstehen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"LBG40020793","since":"2019-05-01"} -->
@@ -418,7 +418,7 @@ im Falle der Uneinbringlichkeit mit einer Freiheitsstrafe bis zu vier Wochen, im
 (3) Die Strafgelder fließen der Gemeinde zu, in der die Verwaltungsübertretung begangen wurde.
 
 ## § 33
-<!-- {"label":"§ 33","id":"LBG40020824","since":"2019-05-01"} -->
+<!-- {"label":"§ 33","id":"LBG40025713","since":"2023-06-01","amended_by":"LGBl. Nr. 42/2023"} -->
 
 **§ 33**
 **Schluss- und Übergangsbestimmungen**
@@ -427,6 +427,7 @@ im Falle der Uneinbringlichkeit mit einer Freiheitsstrafe bis zu vier Wochen, im
 (3) Personen, die bei in Kraft treten dieses Gesetzes entgegen §§ 15 oder 16 Tiere halten, haben dies der Gemeinde innerhalb von vier Wochen zu melden. In der Meldung sind Haltungsort, Anzahl und Art sowie Alter der Tiere anzugeben. Diese Tiere dürfen entgegen der Bestimmungen der §§ 15 oder 16 bis zu ihrem natürlichen Tod gehalten werden. Eine Vermehrung solcher Tiere ist nicht zulässig. Das Ende der Haltung ist der Gemeinde binnen vier Wochen anzuzeigen.
 (4) Verordnungen auf Grundlage dieses Gesetzes dürfen schon vor in Kraft treten des Gesetzes erlassen werden. Derartige Verordnungen treten aber frühestens gleichzeitig mit diesem Gesetz in Kraft.
 (5) Bestehende Verordnungen oder behördliche Anordnungen, die gemäß der §§ 3, 6 und 7 des Bgld. Landes-Polizeistrafgesetzes erlassen wurden, gelten als Verordnungen oder behördliche Anordnungen gemäß des § 6 Abs. 1 sowie der §§ 14, 18 und 20 dieses Gesetzes weiter.
+(4) § 1 in der Fassung des Gesetzes LGBl. Nr. 42/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 34
 <!-- {"label":"§ 34","id":"LBG40020825","since":"2019-05-01"} -->
