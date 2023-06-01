@@ -188,16 +188,10 @@ gegen eine Bestimmung des Lizenzvertrages verstößt.
 (2) Ergibt diese Prüfung, dass gegen die Zulässigkeit der Registrierung der Marke Bedenken bestehen, so ist der Anmelder aufzufordern, sich binnen einer bestimmten Frist zu äußern. Wird nach rechtzeitiger Äußerung oder nach Ablauf der Frist die Unzulässigkeit der Registrierung festgestellt, so ist die Markenanmeldung mit Beschluss abzuweisen.
 (3) Bestehen Bedenken gegen die Zulässigkeit der Registrierung gemäß § 4 Abs. 1 Z 3, 4 oder 5, so ist auf Antrag des Anmelders vor der Abweisung mit Beschluss festzustellen, dass das angemeldete Zeichen nur unter den Voraussetzungen des § 4 Abs. 2 registrierbar ist; ein solcher Beschluss kann mit Rekurs (§ 37 Abs. 1) angefochten werden.
 
-## § 21
-<!-- {"label":"§ 21","id":"NOR40194826","since":"2017-09-01"} -->
-
-§ 21. (1) Wenn mit der Markenanmeldung eine Ähnlichkeitsrecherche beantragt wird, hat das Patentamt schriftlich Auskunft darüber zu geben, ob das angemeldete Zeichen prioritätsälteren Marken, die für Waren oder Dienstleistungen derselben Klasse registriert sind, gleich oder möglicherweise ähnlich ist. Sofern die hierfür erforderlichen technischen und organisatorischen Voraussetzungen gegeben sind, umfasst diese Ähnlichkeitsrecherche auch angemeldete Zeichen, Unionsmarken und angemeldete Unionsmarken. Gleiche oder möglicherweise ähnliche Marken sind dem Anmelder mit dem Hinweis mitzuteilen, dass das angemeldete Zeichen im Fall der Zulässigkeit (§ 20 Abs. 2) registriert werden wird, sofern die Anmeldung nicht innerhalb der vom Patentamt gesetzten Frist zurückgenommen wird.
-(2) Die Mitteilung gemäß Abs. 1 ist für die Beurteilung des Schutzbereiches der betroffenen Zeichen ohne Belang. Sie bedarf weder einer Unterschrift noch einer Beglaubigung der Behörde.
-
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40208701","since":"2017-09-01","amended_by":"BGBl. I Nr. 124/2017"} -->
+<!-- {"label":"§ 22","id":"NOR40252857","since":"2023-06-01","amended_by":"BGBl. I Nr. 51/2023"} -->
 
-§ 22. Auf Antrag hat das Patentamt jedermann schriftlich Auskunft darüber zu geben, ob ein bestimmtes Zeichen Marken, deren Waren und Dienstleistungen in die im Antrag bezeichneten Klassen fallen, gleich oder möglicherweise ähnlich ist. Für solche Auskünfte gilt § 21 Abs. 2. Wenn das Zeichen eine eingetragene Marke ist, genügt die Angabe der Registernummer. Sofern die hierfür erforderlichen technischen und organisatorischen Voraussetzungen gegeben sind, umfasst diese Ähnlichkeitsrecherche auch angemeldete Zeichen, Unionsmarken und angemeldete Unionsmarken.
+§ 22. Auf Antrag hat das Patentamt jedermann schriftlich Auskunft darüber zu geben, ob ein bestimmtes Zeichen Marken, deren Waren und Dienstleistungen in die im Antrag bezeichneten Klassen fallen, gleich oder möglicherweise ähnlich ist. Wenn das Zeichen eine eingetragene Marke ist, genügt die Angabe der Registernummer. Sofern die hiefür erforderlichen technischen und organisatorischen Voraussetzungen gegeben sind, umfasst diese Ähnlichkeitsrecherche auch angemeldete Zeichen, Unionsmarken und angemeldete Unionsmarken. Für die Beurteilung des Schutzbereichs der betroffenen Zeichen ist diese Auskunft ohne Belang. Sie bedarf weder einer Unterschrift noch einer Beglaubigung der Behörde.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40194827","since":"2017-09-01","amended_by":"BGBl. I Nr. 124/2017"} -->
@@ -408,11 +402,11 @@ gegen eine Bestimmung des Lizenzvertrages verstößt.
 (6) Die im § 17 Abs. 5, im § 28 Abs. 5 und im § 29 Abs. 2 vorgesehenen Veröffentlichungen erfolgen im Österreichischen Markenanzeiger. Die Bewilligung der Wiedereinsetzung ist im Österreichischen Markenanzeiger zu verlautbaren, wenn dadurch das Markenrecht wiederhergestellt wird.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40152726","since":"2014-01-01","amended_by":"BGBl. I Nr. 126/2013"} -->
+<!-- {"label":"§ 36","id":"NOR40252860","since":"2023-06-01","amended_by":"BGBl. I Nr. 51/2023"} -->
 
 § 36. (1) Mitglieder des Patentamtes sind unter den Voraussetzungen des § 76 Abs. 1 des Patentgesetzes 1970 von der Mitwirkung ausgeschlossen.
 (2) Mitglieder des Patentamtes sind von der Mitwirkung in der Nichtigkeitsabteilung ausgeschlossen
-- 1. im Verfahren über Anträge auf Löschung einer Marke gemäß § 30 oder auf nachträgliche Feststellung der Ungültigkeit einer Marke gemäß § 69a in Verbindung mit § 30, an deren Prüfung auf Ähnlichkeit (§§ 21 und 22) oder an deren Prüfung in einem Widerspruchsverfahren, sofern es sich um dieselben betroffenen Marken handelt (§§ 29a bis 29c), sie mitgewirkt haben;
+- 1. im Verfahren über Anträge auf Löschung einer Marke gemäß § 30 oder auf nachträgliche Feststellung der Ungültigkeit einer Marke gemäß § 69a in Verbindung mit § 30, an deren Prüfung auf Ähnlichkeit oder an deren Prüfung in einem Widerspruchsverfahren, sofern es sich um dieselben betroffenen Marken handelt (§§ 29a bis 29c), sie mitgewirkt haben;
 - 2. im Verfahren über Anträge auf Löschung einer Marke gemäß § 33 oder auf nachträgliche Feststellung der Ungültigkeit einer Marke gemäß § 69a in Verbindung mit § 33, bei der sie an der Beschlussfassung über die Zulässigkeit der Registrierung mitgewirkt haben.
 (3) Die Bestimmungen des § 76 Abs. 2 und 3 des Patentgesetzes 1970 gelten sinngemäß.
 
@@ -946,6 +940,11 @@ macht sich der Winkelschreiberei schuldig und ist von der Bezirksverwaltungsbeh�
 (2) Wird nach dem Inkrafttreten des im Abs. 1 genannten Bundesgesetzes ein Antrag auf Löschung einer vorher registrierten Marke gemäß § 33 eingereicht, so kann dieser Antrag nur auf § 33 in Verbindung mit §§ 1 oder 4 in der nach dem Inkrafttreten des in Abs. 1 genannten Bundesgesetzes geltenden Fassung gestützt werden.
 (3) Bei vor dem 1. Juli 2010 veröffentlichten Markenregistrierungen im Sinne des § 77b Abs. 1 ist der Beginn der Frist nach § 33a Abs. 1a und 1b ungeachtet des Umstandes, dass kein Widerspruch möglich war, drei Monate nach der Veröffentlichung der Markenregistrierung.
 (4) Auf vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 91/2018 eingebrachte Klagen und Anträge sind die Bestimmungen des III. Abschnittes in der vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 91/2018 geltenden Fassung weiter anzuwenden.
+
+## § 77g
+<!-- {"label":"§ 77g","id":"NOR40252867","since":"2023-06-01","amended_by":"BGBl. I Nr. 51/2023"} -->
+
+§ 77g. Auf vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 51/2023 mit Markenanmeldungen eingebrachte Anträge auf Erstellung einer Ähnlichkeitsrecherche ist § 21 in der vor dem Inkrafttreten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden.
 
 ## § 78
 <!-- {"label":"§ 78","id":"NOR12041131","since":"1999-07-23","amended_by":"BGBl. I Nr. 111/1999"} -->
