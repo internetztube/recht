@@ -32,25 +32,31 @@ language_status: "official"
 - 5. die Veräußerung von Strom, der in inländischen Pumpspeicherkraftwerken erzeugt wird.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40250098","since":"2022-12-01"} -->
+<!-- {"label":"§ 3","id":"NOR40253100","since":"2023-06-01","amended_by":"BGBl. I Nr. 64/2023"} -->
 
 **Höhe des Beitrags**
 § 3. (1) Bemessungsgrundlage für den EKBS ist die Summe der monatlichen Überschusserlöse aus der Veräußerung von Strom gemäß § 1 Abs. 3, die zwischen dem 1. Dezember 2022 und dem 31. Dezember 2023 erzielt wurde. Die Bemessungsgrundlage beinhaltet auch das Ergebnis von derivativen Kontrakten, die in einem engen wirtschaftlichen Zusammenhang mit den Markterlösen stehen. Aufwendungen können nicht berücksichtigt werden.
 (2) Im Sinne dieses Bundesgesetzes bedeuten
-- 1. Überschusserlöse: eine positive Differenz zwischen den Markterlösen des Beitragsschuldners je MWh Strom und der Obergrenze für Markterlöse von 140 Euro je MWh Strom.
+- 1. Überschusserlöse: eine positive Differenz zwischen den Markterlösen des Beitragsschuldners je MWh Strom und der jeweiligen Obergrenze für Markterlöse gemäß Z 3.
 - 2. Markterlöse: die realisierten Erträge, die ein Beitragsschuldner für den Verkauf und die Lieferung von Strom in der Union erhält, unabhängig von der Vertragsform, in der dieser Austausch stattfindet, einschließlich Strombezugsverträgen und anderer Absicherungen gegen Schwankungen auf dem Stromgroßhandelsmarkt und unter Ausschluss jeglicher von Mitgliedstaaten gewährter Unterstützung.
+- 3. Obergrenze für Markterlöse:
+  - a) für Überschusserlöse, die von 1. Dezember 2022 bis 31. Mai 2023 erzielt wurden, beträgt die Obergrenze 140 Euro je MWh Strom;
+  - b) für Überschusserlöse, die nach dem 31. Mai 2023 erzielt wurden, beträgt die Obergrenze 120 Euro je MWh Strom.
 (3) Liegen die notwendigen direkten Investitions- und Betriebskosten der Energieerzeugung über der Obergrenze für Markterlöse, können diese Kosten zuzüglich eines Aufschlags von 20 % der notwendigen, direkten Investitions- und Betriebskosten als Obergrenze für Markterlöse angesetzt werden, sofern der Beitragspflichtige die Voraussetzungen nachweist.
 (4) Veräußert der Beitragsschuldner Strom im Sinne des § 1 Abs. 3 an verbundene Unternehmen, sind als Markterlöse für den Verkauf und die Lieferung von Strom jene Beträge anzusetzen, die marktüblichen Konditionen mit fremden Dritten auf derselben Stufe der Lieferkette entsprechen.
 (5) Der EKBS beträgt 90 % der Überschusserlöse.
 (6) Der EKBS stellt eine abzugsfähige Betriebsausgabe dar (§ 4 Abs. 4 Einkommensteuergesetz 1988 – EStG 1988, BGBl. Nr. 400/1988).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40250099","since":"2022-12-01"} -->
+<!-- {"label":"§ 4","id":"NOR40253101","since":"2023-06-01","amended_by":"BGBl. I Nr. 64/2023"} -->
 
 **Absetzbetrag für begünstigte Investitionen**
 § 4. (1) Vom gemäß § 3 ermittelten EKB-S kann ein Absetzbetrag für begünstigte Investitionen in erneuerbare Energien und Energieeffizienz abgezogen werden. Voraussetzung dafür ist, dass Anschaffungs- oder Herstellungskosten von begünstigten Investitionsgütern nach dem 31. Dezember 2021 und vor dem 1. Jänner 2024 anfallen. Erstreckt sich die Anschaffung oder Herstellung von begünstigten Investitionsgütern über diesen Zeitraum hinaus, kann der Absetzbetrag auch für nach dem 31. Dezember 2021 und vor dem 1. Jänner 2024 anfallende Teilbeträge der Anschaffungs- oder Herstellungskosten geltend gemacht werden.
 Begünstigte Investitionen eines verbundenen Unternehmens, das selbst nicht Beitragsschuldner (§ 5 Abs. 1) ist, können dem Beitragsschuldner zugerechnet werden. Sofern eine Zurechnung zu mehreren Beitragsschuldnern in Betracht kommt, ist eine sachgerechte Aufteilung der begünstigten Investitionen unter den Beitragsschuldnern vorzunehmen. Dabei ist nach einem einheitlichen Aufteilungsschlüssel vorzugehen und sicherzustellen, dass es nicht zu einer mehrfachen Berücksichtigung derselben begünstigten Investitionen kommt. Jedenfalls ausgeschlossen von der Zurechnung zum Beitragsschuldner sind von der Regulierungsbehörde anerkannte Investitionen oder Energieeffizienzmaßnahmen eines verbundenen Netzbetreibers.
-(2) Begünstigte Investitionen sind im Ausmaß von 50 % der tatsächlichen Anschaffungs- und Herstellungskosten als Absetzbetrag zu berücksichtigen. Der Absetzbetrag für begünstigte Investitionen beträgt höchstens 36 Euro je MWh Strom bezogen auf die den Markterlösen gemäß § 3 Abs. 2 Z 2 zugrundeliegende gelieferte Menge. In Fällen des § 3 Abs. 3 kann der Absetzbetrag ebenfalls berücksichtigt werden, wobei durch die Geltendmachung des Absetzbetrages bei Erzeugungskosten zwischen 140 Euro und 180 Euro je MWh Strom die Obergrenze von 180 Euro nicht überschritten werden darf.
+(2) Begünstigte Investitionen sind im Ausmaß von 50 % der tatsächlichen Anschaffungs- und Herstellungskosten als Absetzbetrag zu berücksichtigen. Der Absetzbetrag für begünstigte Investitionen beträgt höchstens 36 Euro je MWh Strom bezogen auf die den Markterlösen gemäß § 3 Abs. 2 Z 2 zugrundeliegende gelieferte Menge. In Fällen des § 3 Abs. 3 kann der Absetzbetrag ebenfalls berücksichtigt werden, wobei für
+- – den Zeitraum von 1. Dezember 2022 bis 31. Mai 2023 bei Erzeugungskosten zwischen 140 Euro und 180 Euro je MWh Strom und
+- – den Zeitraum nach dem 31. Mai 2023 bei Erzeugungskosten zwischen 120 Euro und 180 Euro je MWh Strom
+die Obergrenze von 180 Euro nicht überschritten werden darf.
 (3) Der Absetzbetrag kann im Rahmen der Selbstberechnung vom fälligen Betrag (§ 5 Abs. 2) abgezogen werden.
 
 ## § 5
