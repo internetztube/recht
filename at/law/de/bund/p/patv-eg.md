@@ -13,7 +13,7 @@ language_status: "official"
 # Patentverträge-Einführungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40059576","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+<!-- {"label":"§ 1","id":"NOR40252881","since":"2023-06-01","amended_by":"BGBl. I Nr. 51/2023"} -->
 
 **Begriffsbestimmungen**
 § 1. In diesem Bundesgesetz bedeuten
@@ -22,6 +22,7 @@ language_status: "official"
 - 3. „PCT“ den am 19. Juni 1970 in Washington abgeschlossenen Vertrag über die internationale Zusammenarbeit auf dem Gebiet des Patentwesens;
 - 4. „europäische Patentanmeldung“ eine auf Grund des EPÜ eingereichte Anmeldung, in der die Republik Österreich als Vertragsstaat benannt und demgemäß in diesem Staat für die Erfindung Schutz begehrt wird;
 - 5. „europäisches Patent“ ein Patent, das auf Grund des EPÜ für die Republik Österreich als benannten Vertragsstaat erteilt wurde;
+- 5a. „europäisches Patent mit einheitlicher Wirkung“ ein europäisches Patent, das aufgrund der Verordnung (EU) Nr. 1257/2012 über die Umsetzung der Verstärkten Zusammenarbeit im Bereich der Schaffung eines einheitlichen Patentschutzes, ABl. Nr. L 361 vom 31.12.2012, S.1, einheitliche Wirkung in den teilnehmenden Mitgliedstaaten hat;
 - 6. „internationale Anmeldung“ eine auf Grund des PCT getätigte Anmeldung, in der die Republik Österreich als Vertragsstaat bestimmt und demgemäß in diesem Staat Schutz für die Erfindung auf Grundlage der internationalen Anmeldung begehrt wird;
 - 7. „PatG“ das Patentgesetz 1970, BGBl. Nr. 259/1970,
 - 8. „GMG“das Gebrauchsmustergesetz, BGBl. Nr. 211/1994.
@@ -115,12 +116,52 @@ language_status: "official"
 (2) Im Patentregister ist die Durchführung einer ergänzenden Recherche anzumerken. Jedermann kann in den Recherchenbericht Einsicht nehmen.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 149/2004)
 
-## § 14a
-<!-- {"label":"§ 14a","id":"NOR40059585","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
+## § 14
+<!-- {"label":"§ 14","id":"NOR40252882","since":"2023-06-01","amended_by":"BGBl. I Nr. 51/2023"} -->
 
 **Rechtshilfeersuchen**
-§ 14a. (1) Das Österreichische Patentamt hat die Rechtshilfeersuchen des Europäischen Patentamtes (Art. 131 Abs. 2 EPÜ) entgegenzunehmen. Die Rechtshilfeersuchen sind von dem nach der Geschäftsverteilung zuständigen Mitglied der Rechtsabteilung unter Beiziehung des für das betreffende technische Gebiet zuständigen fachtechnischen Mitgliedes zu erledigen.
+§ 14. (1) Das Österreichische Patentamt hat die Rechtshilfeersuchen des Europäischen Patentamtes (Art. 131 Abs. 2 EPÜ) entgegenzunehmen. Die Rechtshilfeersuchen sind von dem nach der Geschäftsverteilung zuständigen Mitglied der Rechtsabteilung unter Beiziehung des für das betreffende technische Gebiet zuständigen fachtechnischen Mitgliedes zu erledigen.
 (2) Das Gebührenanspruchsgesetz 1975, BGBl. Nr. 136, ist anzuwenden.
+
+## § 14a
+<!-- {"label":"§ 14a","id":"NOR40252883","since":"2023-06-01","amended_by":"BGBl. I Nr. 51/2023"} -->
+
+**EUROPÄISCHE PATENTE MIT EINHEITLICHER WIRKUNG**
+**Einheitliche Wirkung**
+§ 14a. Wird die einheitliche Wirkung eines europäischen Patentes in das beim Europäischen Patentamt geführte Register für den einheitlichen Patentschutz nach Art. 2 lit. e der Verordnung (EU) Nr. 1257/2012 eingetragen, so gelten die Wirkungen des europäischen Patentes für die Republik Österreich als von Anfang an nicht eingetreten.
+
+## § 14b
+<!-- {"label":"§ 14b","id":"NOR40252884","since":"2023-06-01","amended_by":"BGBl. I Nr. 51/2023"} -->
+
+**Übersetzung der europäischen Patentschrift**
+§ 14b. Wird der Antrag des Inhabers eines europäischen Patentes auf einheitliche Wirkung zurückgewiesen, beginnt die im § 5 vorgesehene dreimonatige Frist zur Vorlage der Übersetzung mit dem Tag zu laufen,
+- 1. an dem die Entscheidung des Europäischen Patentamtes oder
+- 2. bei einer Klage nach Art. 32 Abs. 1 lit. i des Übereinkommens über ein Einheitliches Patentgericht, BGBl. III Nr. 13/2022, an dem die Entscheidung des Einheitlichen Patentgerichtes
+Rechtskraft erlangt.
+
+## § 14c
+<!-- {"label":"§ 14c","id":"NOR40252915","since":"2023-06-01","amended_by":"BGBl. I Nr. 51/2023"} -->
+
+**Ergänzende Schutzzertifikate**
+§ 14c. Ein europäisches Patent mit einheitlicher Wirkung ist in Bezug auf ergänzende Schutzzertifikate als ein in Österreich geltendes Patent im Sinne des § 1 des Schutzzertifikatsgesetzes 1996, BGBl. I Nr. 11/1997, zu behandeln.
+
+## § 14d
+<!-- {"label":"§ 14d","id":"NOR40252886","since":"2023-06-01","amended_by":"BGBl. I Nr. 51/2023"} -->
+
+**Zwangslizenzen**
+§ 14d. Ein europäisches Patent mit einheitlicher Wirkung ist in Bezug auf die §§ 36 bis 38 PatG wie ein in Österreich geltendes Patent zu behandeln.
+
+## § 14e
+<!-- {"label":"§ 14e","id":"NOR40252887","since":"2023-06-01","amended_by":"BGBl. I Nr. 51/2023"} -->
+
+**Verzicht auf ein europäisches Patent mit einheitlicher Wirkung**
+§ 14e. § 46 Abs. 1 Z 3 PatG findet auf europäische Patente mit einheitlicher Wirkung keine Anwendung.
+
+## § 14f
+<!-- {"label":"§ 14f","id":"NOR40252889","since":"2023-06-01","amended_by":"BGBl. I Nr. 51/2023"} -->
+
+**Zwangsvollstreckung aus Entscheidungen und Anordnungen des Einheitlichen Patentgerichtes**
+§ 14f. Den in § 2 Abs. 2 der Exekutionsordnung (EO), RGBl. Nr. 79/1896, genannten Akten und Urkunden stehen die Entscheidungen und Anordnungen des Einheitlichen Patentgerichts gemäß Art. 82 des Übereinkommens über ein Einheitliches Patentgericht gleich. Die Vollstreckung erfolgt ohne gesonderte Vollstreckbarerklärung unter den gleichen Bedingungen wie bei einem im Geltungsgebiet dieses Gesetzes errichteten Exekutionstitel.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40059586","since":"2005-07-01","amended_by":"BGBl. I Nr. 149/2004"} -->
@@ -180,10 +221,10 @@ language_status: "official"
 (4) Die Beschlüsse der Formalprüfer können wie die des zuständigen Mitgliedes angefochten werden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR12031427","since":"1979-02-15"} -->
+<!-- {"label":"§ 24","id":"NOR40252894","since":"2023-06-01","amended_by":"BGBl. I Nr. 51/2023"} -->
 
 **Ergänzende Anwendung des PatG**
-§ 24. Auf europäische und internationale Patentanmeldungen sowie auf europäische Patente und auf Verfahren, die diese Schutzrechte betreffen, sind ergänzend zu den Bestimmungen des EPÜ, des PCT und dieses Bundesgesetzes die Vorschriften des PatG sinngemäß anzuwenden.
+§ 24. Auf europäische und internationale Patentanmeldungen, auf europäische Patente sowie auf europäische Patente mit einheitlicher Wirkung und auf Verfahren, die diese Schutzrechte betreffen, sind ergänzend zu den Bestimmungen des EPÜ, des PCT, des Übereinkommens über ein einheitliches Patentgericht und dieses Bundesgesetzes die Vorschriften des PatG sinngemäß anzuwenden.
 
 ## § 24a
 <!-- {"label":"§ 24a","id":"NOR12040292","since":"1999-02-01","amended_by":"BGBl. I Nr. 175/1998"} -->
