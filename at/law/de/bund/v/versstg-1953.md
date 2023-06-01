@@ -41,7 +41,7 @@ language_status: "official"
 (2) Wird auf die Prämie ein Gewinnanteil verrechnet und nur der Unterschied zwischen Prämie und Gewinnanteil an den Versicherer gezahlt, so ist dieser Unterschiedsbetrag Versicherungsentgelt. Als Gewinnanteil gilt auch die Rückvergütung eines Teiles der Prämie für schadenfreien Verlauf (Bonus).
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40218883","since":"2020-10-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 4","id":"NOR40246248","since":"2023-06-01","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Ausnahmen von der Besteuerung**
 § 4. (1) Von der Besteuerung ausgenommen ist die Zahlung des Versicherungsentgeltes
@@ -65,7 +65,7 @@ language_status: "official"
 - 3. Kraftfahrzeuge, die mit Probefahrtkennzeichen oder mit Überstellungskennzeichen benützt werden;
 - 4. Kraftfahrzeuge der Klassen M2 und M3 (Omnibusse) sowie Kraftfahrzeuge, die ausschließlich oder vorwiegend im Mietwagen- oder Taxigewerbe verwendet werden;
 - 5. Invalidenkraftfahrzeuge;
-- 6. Kraftfahrzeuge, die ausschließlich elektrisch angetrieben werden;
+- 6. Kraftfahrzeuge, die auf Grund ihres Antriebes (insbesondere Elektro oder Wasserstoff) einen CO2Emissionswert von 0 g/km aufweisen;
 - 7. Kraftfahrzeuge der Klassen L1e, L2e, L3e, L4e und L5e (Krafträder), deren Hubraum 100 Kubikzentimeter nicht übersteigt;
 - 8. Kraftfahrzeuge, für die die Zulassungsbescheinigung und die Kennzeichentafeln bei der zuständigen Behörde für einen Zeitraum von mindestens 45 Tagen hinterlegt werden; der Tag, an dem die Hinterlegung erfolgt, und der Tag der Wiederausfolgung werden nicht in die Frist einbezogen;
 - 9. Kraftfahrzeuge, die von Menschen mit Behinderungen zur persönlichen Fortbewegung verwendet werden müssen, ab Stellung eines Befreiungsansuchens gemäß lit. f in einer für die Zulassung des Kraftfahrzeuges örtlich zuständigen Zulassungsstelle. Folgende Voraussetzungen müssen erfüllt sein:
@@ -95,7 +95,7 @@ jene Daten, die für den Vollzug der Befreiung gemäß Z 9 und der Bestimmungen 
 (4) Bei Wegfall der Voraussetzungen für die Ausnahme von der Besteuerung gemäß Abs. 3 tritt Steuerpflicht ein; hievon hat der Versicherungsnehmer den Versicherer unverzüglich in Kenntnis zu setzen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40218877","since":"2020-10-01","amended_by":"BGBl. I Nr. 103/2019"} -->
+<!-- {"label":"§ 5","id":"NOR40246249","since":"2023-06-01","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Steuerberechnung**
 § 5. (1) Die Steuer wird für jede einzelne Versicherung berechnet. Die Bemessungsgrundlage ist
@@ -105,7 +105,7 @@ jene Daten, die für den Vollzug der Befreiung gemäß Z 9 und der Bestimmungen 
   - a) bei Kraftfahrzeugen der Klassen L1e, L2e, L3e, L4e und L5e,
     - aa) die vor dem 1. Oktober 2020 erstmalig zugelassen wurden, der Hubraum in Kubikzentimetern,
     - bb) die nach dem 30. September 2020 erstmalig zugelassen werden, der Hubraum in Kubikzentimetern und die kombinierten CO2-Emissionen in Gramm pro Kilometer, die nach dem World Motorcycle Test Cycle (WMTC) gemäß der Verordnung (EU) Nr. 168/2013 über die Genehmigung und Marktüberwachung von zwei- oder dreirädrigen und vierrädrigen Fahrzeugen, ABl. Nr. L 60 vom 2. März 2013, Seite 52 zuletzt geändert durch Verordnung (EU) Nr. 129/2019 zur Änderung der Verordnung (EU) Nr. 168/2013 hinsichtlich der Anwendung der Stufe Euro 5 auf die Typgenehmigung von zwei- oder dreirädrigen und vierrädrigen Fahrzeugen, ABl. Nr. L 30 vom 16. Januar 2019, Seite 106, ermittelt wurden;
-  - b) bei Kraftfahrzeugen der Klasse M1 mit einem höchsten zulässigen Gesamtgewicht bis 3,5 Tonnen,
+  - b) bei Kraftfahrzeugen der Klasse M1 mit einem höchsten zulässigen Gesamtgewicht bis 3,5 Tonnen, ausgenommen Wohnmobile der Aufbauart „SA“, bei denen das Basisfahrzeug ein Kraftfahrzeug der Klasse N ist,
     - aa) die vor dem 1. Oktober 2020 erstmalig zugelassen wurden, die Leistung des Verbrennungsmotors in Kilowatt,
     - bb) die nach dem 30. September 2020 erstmalig zugelassen werden und für welche die CO2-Emissionen gemäß der Verordnung (EU) 2017/1151 zur Ergänzung der Verordnung (EG) Nr. 715/2007 über die Typgenehmigung von Kraftfahrzeugen hinsichtlich der Emissionen von leichten Personenkraftwagen und Nutzfahrzeugen (Euro 5 und Euro 6) und über den Zugang zu Fahrzeugreparatur- und -wartungsinformationen, zur Änderung der Richtlinie 2007/46/EG, der Verordnung (EG) Nr. 692/2008 sowie der Verordnung (EU) Nr. 1230/2012 und zur Aufhebung der Verordnung (EG) Nr. 692/2008 (im Folgenden: Verordnung (EU) 2017/1151), ABl. Nr. L 175 vom 7. Juli 2017, Seite 1, nach dem weltweit harmonisierten Prüfverfahren für leichte Nutzfahrzeuge (WLTP) ermittelt wurden, die Leistung des Verbrennungsmotors in Kilowatt und der kombinierte WLTP-Wert der CO2-Emissionen in Gramm pro Kilometer, bei extern aufladbaren Hybridelektrofahrzeugen jedoch der gewichtet kombinierte WLTP-Wert der CO2-Emissionen in Gramm pro Kilometer,
     - cc) die nach dem 30. September 2020 erstmalig zugelassen werden und für welche die CO2-Emissionen nicht gemäß der Verordnung (EU) 2017/1151 ermittelt wurden, die Leistung des Verbrennungsmotors in Kilowatt;
@@ -122,7 +122,7 @@ jene Daten, die für den Vollzug der Befreiung gemäß Z 9 und der Bestimmungen 
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 59/2001)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40218885","since":"2020-10-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 6","id":"NOR40246250","since":"2023-06-01","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 **Steuersatz**
 § 6. (1) Die Steuer beträgt:
@@ -157,7 +157,7 @@ Im Übrigen gilt jede Erhöhung einer Versicherungssumme im Rahmen eines bestehe
   - a) Kraftfahrzeugen der Klassen L1e, L2e, L3e, L4e und L5e
     - aa) gemäß § 5 Abs. 1 Z 3 lit. a sublit. aa um 0,025 Euro je Kubikzentimeter Hubraum
     - bb) gemäß § 5 Abs. 1 Z 3 lit. a sublit. bb um 0,014 Euro je Kubikzentimeter des um 52 Kubikzentimeter verringerten Hubraums sowie 0,20 Euro je Gramm des um 52 verringerten Wertes der CO2-Emissionen in Gramm pro Kilometer, mindestens aber 10 Gramm pro Kilometer;
-  - b) Kraftfahrzeugen der Klasse M1 mit einem höchsten zulässigen Gesamtgewicht bis 3,5 Tonnen,
+  - b) Kraftfahrzeugen der Klasse M1 mit einem höchsten zulässigen Gesamtgewicht bis 3,5 Tonnen, ausgenommen Wohnmobile der Aufbauart „SA“, bei denen das Basisfahrzeug ein Kraftfahrzeug der Klasse N ist,
     - aa) gemäß § 5 Abs. 1 Z 3 lit. b sublit. aa je Kilowatt der um 24 Kilowatt verringerten Leistung des Verbrennungsmotors
       - – für die ersten 66 Kilowatt um 0,62 Euro,
       - – für die weiteren 20 Kilowatt um 0,66 Euro
