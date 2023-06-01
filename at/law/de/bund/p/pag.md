@@ -105,7 +105,7 @@ language_status: "official"
 § 8a. Sequenzprotokolle, die einen gesonderten Teil der Beschreibung der Übersetzung darstellen, sind mit nicht mehr als 400 Seiten zu berechnen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40113641","since":"2010-01-01","amended_by":"BGBl. I Nr. 126/2009"} -->
+<!-- {"label":"§ 9","id":"NOR40252873","since":"2023-06-01","amended_by":"BGBl. I Nr. 51/2023"} -->
 
 **An das Patentamt zu zahlende Jahresgebühren**
 § 9. (1) Für europäische Patente sind für die an das im Art. 86 Abs. 2 EPÜ genannte Jahr anschließenden Jahre Jahresgebühren an das Patentamt zu zahlen.
@@ -113,6 +113,7 @@ language_status: "official"
 (3) Die Jahresgebühren werden jeweils für das kommende Jahr am letzten Tag des Monats fällig, der durch seine Benennung dem Monat entspricht, in den der Anmeldetag fällt.
 (4) Die Jahresgebühren können frühestens drei Monate vor ihrer Fälligkeit entrichtet werden. Die erste an das Patentamt zu zahlende Jahresgebühr ist innerhalb eines Jahres, die weiteren Jahresgebühren sind innerhalb von sechs Monaten nach Fälligkeit zu entrichten.
 (5) Bei Zahlung nach Fälligkeit ist neben der Jahresgebühr ein Zuschlag von 20 vH zu zahlen. Dieser Zuschlag entfällt bei der ersten an das Patentamt zu zahlenden Jahresgebühr, wenn sie innerhalb von drei Monaten nach Fälligkeit eingezahlt wird.
+(6) Wird der Antrag des Inhabers eines europäischen Patentes auf einheitliche Wirkung gemäß § 14b des Patentverträge-Einführungsgesetzes zurückgewiesen, so sind inzwischen fällig gewordene Jahresgebühren innerhalb von drei Monaten nach Rechtskraft der Entscheidung ohne Zuschlag zu zahlen.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40113642","since":"2010-01-01","amended_by":"BGBl. I Nr. 126/2009"} -->
@@ -253,7 +254,7 @@ der zu zahlenden Anmeldegebühr;
 (2) Die Erneuerungsgebühr kann frühestens ein Jahr vor dem Ende der Schutzdauer und spätestens sechs Monate nach deren Ende gezahlt werden. Bei jeder Zahlung nach dem Ende der Schutzdauer ist ein Zuschlag von 20 vH zur Erneuerungsgebühr zu zahlen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40194910","since":"2017-09-01","amended_by":"BGBl. I Nr. 124/2017"} -->
+<!-- {"label":"§ 22","id":"NOR40252875","since":"2023-06-01","amended_by":"BGBl. I Nr. 51/2023"} -->
 
 **9. Abschnitt**
 **Nationale Markenanmeldungen und Marken**
@@ -262,8 +263,8 @@ der zu zahlenden Anmeldegebühr;
 - 1. Anmeldegebühr
   - a) für eine Marke........................... ............................. 270 Euro,
   - b) für eine Verbands- oder Gewährleistungsmarke.. ........................................ 450 Euro,
-- 2. Klassengebühr für jede Klasse ab der 4. Klasse 75 Euro,
-- 3. Recherchengebühr (§ 21 Markenschutzgesetz 1970) 40 Euro.
+- 2. Klassengebühr für jede Klasse ab der 4. Klasse 75 Euro.
+(Anm.: Z 3 aufgehoben durch Art. 6 Z 3, BGBl. I Nr. 51/2023)
 (2) Bei elektronischer Anmeldung reduziert sich die Anmeldegebühr (Abs. 1 Z 1) um 20 Euro.
 (3) Wenn die Anmeldung nicht zur Registrierung führt, ist folgender Betrag zurückzuzahlen:
 - 1. für eine Marke 70 Euro,
@@ -425,7 +426,7 @@ der zu zahlenden Anmeldegebühr;
 (3) Für Erneuerungsgebühren, deren Fälligkeitstag zwar nach dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 124/2017 liegt, die jedoch vor diesem Inkrafttretensdatum rechtswirksam bewirkt werden, sind die Gebührensätze des § 24 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2017 anzuwenden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40252998","since":"2023-05-20","amended_by":"BGBl. I Nr. 51/2023"} -->
+<!-- {"label":"§ 37","id":"NOR40252999","since":"2023-06-01","amended_by":"BGBl. I Nr. 51/2023"} -->
 
 § 37. (1) Für Anträge, Beschwerden und Berufungen, die vor dem Inkrafttreten der Patent- und Markenrechts-Novelle 2014, BGBl. I Nr. 126/2013 eingereicht werden, ist § 28 Abs. 1 und 2 in der vor dem Inkrafttreten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden.
 (2) Für Anträge, die vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 89/2018 eingereicht werden, ist § 28 Abs. 1 Z 2 in der vor dem Inkrafttreten des genannten Bundesgesetzes geltenden Fassung weiter anzuwenden.
