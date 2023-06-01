@@ -21,26 +21,25 @@ language_status: "official"
 § 1. Aufnahmewerber und Aufnahmewerberinnen in den Exekutivdienst (in Folge Aufnahmewerbende) sind im Zuge des Auswahlverfahrens auf ihre körperliche und geistige Eignung, Bewerber und Bewerberinnen für bestimmte Verwendungen (Sonderverwendungen) auf ihre verwendungsspezifische, insbesondere geistige oder körperliche Eignung, zu prüfen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40242742","since":"2022-03-02","amended_by":"BGBl. II Nr. 84/2022"} -->
+<!-- {"label":"§ 2","id":"NOR40253129","since":"2023-06-01","amended_by":"BGBl. II Nr. 157/2023"} -->
 
 **2. Abschnitt**
 **Allgemeines und Aufnahmeverfahren**
 **Begriffsbestimmungen**
 § 2. (1) Aufnahmewerbende: Personen, die sich für eine Verwendung als Beamter oder Beamtin der Verwendungsgruppe E2c oder als Vertragsbediensteter oder Vertragsbedienstete für die exekutivdienstliche Ausbildung (VB/S) bewerben.
-(2) Testverfahren: Anwendung verschiedener Methoden, um einen Test im Sinne des § 3 durchzuführen. Als Testverfahren im Sinne dieser Verordnung kommen insbesondere in Betracht: Testverfahren im Zuge der psychologischen Eignungsdiagnostik gemäß § 10, klinisch-ärztliche Untersuchungen gemäß § 14 Abs. 1, klinisch-psychiatrische Testverfahren gemäß § 14 Abs. 2 sowie die im Zuge des sportmotorischen Tests (§ 16 Abs. 1) oder eines verwendungsspezifischen Leistungstests (§ 21 Abs. 2) durchzuführenden Testverfahren.
+(2) Testverfahren: Anwendung verschiedener Methoden, um einen Test im Sinne des § 3 durchzuführen. Als Testverfahren im Sinne dieser Verordnung kommen insbesondere in Betracht: Testverfahren im Zuge der psychologischen Eignungsdiagnostik gemäß § 10, klinisch-ärztliche Untersuchungen gemäß § 14 Abs. 1, klinisch-psychiatrische Testverfahren gemäß § 14 Abs. 2 sowie die im Zuge eines verwendungsspezifischen Leistungstests (§ 21 Abs. 2) durchzuführenden Testverfahren.
 (3) Testbatterie: Zusammenstellung von Einzeltests (z. B. die Kombination eines Intelligenztests, Persönlichkeitstests, Motivationstests und Konzentrationstests) zwecks gemeinsamer Bearbeitung (§ 11 Abs. 2).
 (4) Testgruppe: Alle Auswahlverfahren, für die dieselben Testverfahren vorgesehen sind.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40242743","since":"2022-03-02","amended_by":"BGBl. II Nr. 84/2022"} -->
+<!-- {"label":"§ 3","id":"NOR40253130","since":"2023-06-01","amended_by":"BGBl. II Nr. 157/2023"} -->
 
 **Arten der Tests**
 § 3. (1) Als objektive Tests zur Feststellung der körperlichen und geistigen Eignung kommen in Betracht:
 - 1. psychologische Eignungsdiagnostik (§ 10 ff),
-- 2. ärztliche Untersuchung und klinisch-psychiatrische Testverfahren (§ 14 f),
-- 3. sportmotorische Tests (§ 16) oder
-- 4. Kombinationen der angeführten Untersuchungen, Diagnostik oder Tests.
-(2) Die Aufnahme in den Exekutivdienst setzt jedenfalls die erfolgreiche Absolvierung der in Abs. 1 Z 1 bis 3 angeführten Tests sowie eine positive Beurteilung im Zuge des Aufnahmegesprächs gemäß § 18 voraus.
+- 2. ärztliche Untersuchung und klinisch-psychiatrische Testverfahren (§ 14 f) oder
+- 3. Kombinationen der angeführten Untersuchungen, Diagnostik oder Tests.
+(2) Die Aufnahme in den Exekutivdienst setzt jedenfalls die erfolgreiche Absolvierung der in Abs. 1 Z 1 und 2 angeführten Tests sowie eine positive Beurteilung im Zuge des Aufnahmegesprächs gemäß § 18 voraus.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40242744","since":"2022-03-02","amended_by":"BGBl. II Nr. 84/2022"} -->
@@ -56,20 +55,20 @@ language_status: "official"
 § 5. Die Auswertung von Tests hat nach wissenschaftlich abgesicherten Methoden zu erfolgen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40242745","since":"2022-03-02","amended_by":"BGBl. II Nr. 84/2022"} -->
+<!-- {"label":"§ 6","id":"NOR40253131","since":"2023-06-01","amended_by":"BGBl. II Nr. 157/2023"} -->
 
 **Punktesystem und Gesamtergebnis**
 § 6. (1) Das Punktesystem für die Auswertung des Tests gemäß § 3 Abs. 1 Z 1 muss den Erfordernissen der angestrebten Verwendung entsprechen. Es ist so zu gestalten, dass jedem und jeder Aufnahmewerbenden ein der erbrachten Leistung entsprechender Punktewert zugeordnet wird.
-(2) Das Gesamtergebnis setzt sich aus den Ergebnissen der durchgeführten Tests und Beurteilungen gemäß § 12 Abs. 2, § 15 Abs. 2, § 16 Abs. 4 und § 18 Abs. 2 zusammen. Sofern dem Bundesministerium für Inneres nicht selbst die Durchführung sämtlicher für das Testverfahren vorgesehener Tests obliegt, kann dieses um die Auswertung des Gesamtergebnisses ersucht werden. Diesfalls sind dem Bundesministerium für Inneres die dazu erforderlichen Ergebnisse zum Zweck der Gesamtauswertung zu übermitteln.
+(2) Das Gesamtergebnis setzt sich aus den Ergebnissen der durchgeführten Tests und Beurteilungen gemäß § 12 Abs. 2, § 15 Abs. 2, und § 18 Abs. 2 zusammen. Sofern dem Bundesministerium für Inneres nicht selbst die Durchführung sämtlicher für das Testverfahren vorgesehener Tests obliegt, kann dieses um die Auswertung des Gesamtergebnisses ersucht werden. Diesfalls sind dem Bundesministerium für Inneres die dazu erforderlichen Ergebnisse zum Zweck der Gesamtauswertung zu übermitteln.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40242746","since":"2022-03-02","amended_by":"BGBl. II Nr. 84/2022"} -->
+<!-- {"label":"§ 7","id":"NOR40253132","since":"2023-06-01","amended_by":"BGBl. II Nr. 157/2023"} -->
 
 **Geltungsbereich des Prüfungsergebnisses**
 § 7. (1) Das Ergebnis der Eignungsprüfung von Aufnahmewerbenden bleibt für alle Bewerbungen um eine Verwendung derselben Testgruppe gültig, die innerhalb eines Jahres erfolgen.
 (2) Diese Frist beginnt mit dem Tag zu laufen, an dem die Eignungsprüfung stattgefunden hat. Sofern die Eignungsprüfung über mehrere Tage hinweg absolviert wurde, beginnt die Frist mit dem Tag zu laufen, an dem der letzte Test im Rahmen der Eignungsprüfung abgelegt wurde.
 (3) Sofern kein Fall des Abs. 4 gegeben ist, bleiben medizinische Ausschließungsgründe solange aufrecht, bis vom oder von der Aufnahmewerbenden befundmäßig belegte neue Tatsachen vorgebracht wurden, die geeignet sind, den medizinischen Ausschließungsgrund zu widerlegen. Die Beurteilung der Geeignetheit, den medizinischen Ausschließungsgrund zu widerlegen, obliegt dem Polizeiarzt oder der Polizeiärztin.
-(4) Eine Auffälligkeit im klinisch-psychiatrischen Testverfahren bleibt solange als medizinischer Ausschließungsgrund aufrecht, bis der oder die Aufnahmewerbende ein Gutachten eines Facharztes für Psychiatrie und Neurologie oder eines klinischen Psychologen vorgebracht hat, welches die Auffälligkeit widerlegt. Eine neuerliche Zulassung zu einem Auswahlverfahren ist erst nach Vorlage eines solchen Gutachtens zulässig.
+(4) Wird eine Auffälligkeit im klinisch-psychiatrischen Testverfahren festgestellt, hat der oder die Aufnahmewerbende die Möglichkeit, im Zuge der Eignungsprüfung eine Begutachtung durch einen seitens der Behörde gemäß § 4 zur Verfügung gestellten Facharzt für Psychiatrie und Neurologie oder klinischen Psychologen vornehmen zu lassen. Widerlegt dieses Gutachten die Auffälligkeit, erfolgt die Zulassung zum nachfolgenden Testteil. Bestätigt dieses Gutachten die Auffälligkeit, bleibt diese als medizinischer Ausschließungsgrund dauerhaft aufrecht.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40242747","since":"2022-03-02","amended_by":"BGBl. II Nr. 84/2022"} -->
@@ -120,14 +119,14 @@ language_status: "official"
 - 9. spezifische, für die Verwendung bedeutsame Personenmerkmale, wie etwa emotionale Stabilität, Art der Aufnahme und der geistigen Verarbeitung von Information, persönliche Bewertung der für das Arbeitsergebnis ausschlaggebenden Umstände (Attribution), Partizipation.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40242750","since":"2022-03-02","amended_by":"BGBl. II Nr. 84/2022"} -->
+<!-- {"label":"§ 11","id":"NOR40253133","since":"2023-06-01","amended_by":"BGBl. II Nr. 157/2023"} -->
 
 **Durchführung der psychologischen Eignungsdiagnostik**
 § 11. (1) Die Testverfahren sind nicht öffentlich unter Aufsicht von dazu ermächtigten Bediensteten des Bundesministeriums für Inneres oder der Landespolizeidirektionen durchzuführen.
 (2) Zur psychologischen Eignungsdiagnostik von Aufnahmewerbenden sind entsprechend dem § 10 unterschiedliche Testverfahren in Form jeweils unterschiedlicher Testbatterien vorzusehen.
 (3) Aufnahmewerbende haben im Zuge der Eignungsprüfung den in der Anlage der Verordnung der Bundesregierung über die Durchführung der Eignungsprüfungen bei der Besetzung von Planstellen (Eignungsprüfungsverordnung 1991 – EPV), BGBl. Nr. 468/1991, in der Fassung BGBl. Nr. 485/1993, angeführten Fragebogen zu ihren biographischen Daten in elektronischer Form auszufüllen. Nach Abschluss der psychologischen Eignungsdiagnostik ist eine entsprechende Dokumentation über etwaige Vorfälle während der Testdurchführung anzulegen.
 (4) Leistet ein Aufnahmewerbender oder eine Aufnahmewerbende nach Aufforderung den Anweisungen im Zuge der Eignungsprüfung nicht Folge und erscheint das Verhalten geeignet, das Testergebnis zu beeinflussen, so rechtfertigt dies den Ausschluss aus dem weiteren Auswahlverfahren.
-(5) Sofern es die angestrebte Verwendung erfordert, hat das Bundesministerium für Inneres den geforderten Mindestausprägungsgrad in den zu untersuchenden Bereichen (§ 10 Abs. 2) festzulegen. Das Erreichen des jeweils festgelegten Mindestausprägungsgrads ist Voraussetzung für die Zulassung zum nachfolgenden Testteil des Auswahlverfahrens.
+(5) Sofern es die angestrebte Verwendung erfordert, hat das Bundesministerium für Inneres den geforderten Mindestausprägungsgrad in den zu untersuchenden Bereichen (§ 10 Abs. 2) festzulegen. Erreicht der oder die Aufnahmewerbende den festgelegten Mindestausprägungsgrad in einem oder mehreren Testteilen nicht, ist eine einmalige Wiederholung des jeweiligen Testteils nach frühestens sechs Monaten zulässig.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40242751","since":"2022-03-02","amended_by":"BGBl. II Nr. 84/2022"} -->
@@ -147,13 +146,13 @@ language_status: "official"
 § 13. Die Neuanschaffung und Neuerstellung von Testverfahren zur Feststellung der fachlichen und persönlichen Eignung von Aufnahmewerbenden obliegt dem Bundesministerium für Inneres. Bei der Neuanschaffung und Neuerstellung von Testverfahren im Rahmen der psychologischen Eignungsdiagnostik ist nach Kriterien aktueller wissenschaftlicher Standards einer modernen Personalauswahl vorzugehen, wobei insbesondere auf die in § 10 Abs. 2 genannten Bereiche Bedacht zu nehmen ist.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40242753","since":"2022-03-02","amended_by":"BGBl. II Nr. 84/2022"} -->
+<!-- {"label":"§ 14","id":"NOR40253134","since":"2023-06-01","amended_by":"BGBl. II Nr. 157/2023"} -->
 
 **Ärztliche Untersuchung**
-§ 14. (1) Im Auftrag des Bundesministers oder der Bundesministerin für Inneres oder der Landespolizeidirektion haben Polizeiärzte in ihrer Funktion als medizinische Sachverständige unter Einhaltung der einschlägigen Berufs- und Standespflichten an der Feststellung der geistigen und körperlichen Eignung von Aufnahmewerbenden mitzuwirken. Sie haben dabei zur Feststellung von Gründen, die auf eine fehlende körperliche Eignung oder mangelnde geistige Gesundheit schließen lassen, die gesundheitliche Vorgeschichte zu erheben, klinisch-ärztliche Untersuchungen durchzuführen und eine zusammenfassende Beurteilung des körperlichen und geistigen Eignungszustands (§ 15 Abs. 2) zu erstellen. Allfällige Kosten für die Beibringung medizinischer Befunde sind von den Aufnahmewerbenden selbst zu tragen.
+§ 14. (1) Im Auftrag des Bundesministers oder der Bundesministerin für Inneres oder der Landespolizeidirektion haben Polizeiärzte in ihrer Funktion als medizinische Sachverständige unter Einhaltung der einschlägigen Berufs- und Standespflichten an der Feststellung der geistigen und körperlichen Eignung, worunter auch die körperliche Eignung zur Sportausübung fällt, von Aufnahmewerbenden mitzuwirken. Sie haben dabei zur Feststellung von Gründen, die auf eine fehlende körperliche Eignung oder mangelnde geistige Gesundheit schließen lassen, die gesundheitliche Vorgeschichte zu erheben, klinisch-ärztliche Untersuchungen durchzuführen und eine zusammenfassende Beurteilung des körperlichen und geistigen Eignungszustands (§ 15 Abs. 2) zu erstellen. Allfällige Kosten für die Beibringung medizinischer Befunde sind von den Aufnahmewerbenden selbst zu tragen.
 (Anm.: Abs. 1a aufgehoben durch Z 19, BGBl. II Nr. 48/2019)
 (2) Das medizinische Gutachten über die geistige Gesundheit ist unter Einbindung des Ergebnisses einer automationsunterstützten klinisch-psychiatrischen Testbatterie zu erstellen. Die Testverfahren haben den standardisierten und wissenschaftlich geforderten Gütekriterien zu entsprechen.
-(3) Die Testbatterie enthält unterschiedliche Testverfahren in Form eines Screenings, die zur Feststellung eines möglichen psychiatrischen Krankheitsbildes beitragen. Die Testverfahren sind unter Aufsicht einer durch das Bundesministerium für Inneres geschulten Person durchzuführen.
+(3) Die Testbatterie enthält unterschiedliche Testverfahren, die zur Feststellung eines möglichen psychiatrischen Krankheitsbildes beitragen. Die Testverfahren sind unter Aufsicht einer durch das Bundesministerium für Inneres geschulten Person durchzuführen.
 (4) Die Verarbeitung und Auswertung der Testbatterie erfolgt automationsunterstützt durch das Bundesministerium für Inneres. Das Ergebnis wird für die weitere klinische Untersuchung an den oder die mit der Untersuchung betrauten Polizeiarzt oder Polizeiärztin übermittelt. Nach erfolgter Auswertung ist die weitere Verwendung der Testergebnisse nur im Hinblick auf Informationen im Sinne des Abs. 5 und zum Zwecke der zusammenfassenden Beurteilung des geistigen und körperlichen Eignungszustandes (§ 15 Abs. 2) sowie zur Dokumentation (§ 15) zulässig.
 (5) Im klinisch-psychiatrischen Testverfahren ist kein Punktewert zu ermitteln, sondern eine der beiden folgenden Feststellungen zu treffen:
 - 1. „Unauffälliger Test“ oder
@@ -170,23 +169,11 @@ language_status: "official"
 - 3. die zugeordnete Feststellung im Sinne des § 14 Abs. 5.
 (2) Das Ergebnis der ärztlichen Eignungsuntersuchung ist in Form einer zusammenfassenden Beurteilung des körperlichen und geistigen Eignungszustands zu dokumentieren und an die gemäß § 4 Abs. 1 zur Eignungsfeststellung berufene Stelle zu übermitteln.
 
-## § 16
-<!-- {"label":"§ 16","id":"NOR40242755","since":"2022-03-02"} -->
-
-**Sportmotorischer Test**
-§ 16. (1) Aufnahmewerbende haben sich zum Zweck der Überprüfung ihres konditionellen Zustands einem sportmotorischen Test zu unterziehen.
-(2) Im Zuge des sportmotorischen Tests für Aufnahmewerbende sind spezifische, auf dem letzten Stand der Wissenschaft basierende Testverfahren durchzuführen Das Erreichen festgelegter Mindesterfordernisse ist Voraussetzung für die Zulassung zum nachfolgenden Testteil des Auswahlverfahrens. Erreicht der oder die Aufnahmewerbende die festgelegten Mindesterfordernisse nicht, ist eine einmalige Wiederholung des sportmotorischen Tests innerhalb eines Jahres im Rahmen eines nachfolgenden Auswahlverfahrens zulässig.
-(3) Der oder die Aufnahmewerbende hat bereits mit der Bewerbung den Nachweis des Österreichischen Schwimmerabzeichens der Qualifikationsstufe „Fahrtenschwimmer“ oder höher oder eines Österreichischen Rettungsschwimmerabzeichens sowie ein aktuelles ärztliches Attest samt medizinischer Freigabe für den Aufnahmewerbenden oder die Aufnahmewerbende, den sportmotorischen Test durchführen zu können, vorzulegen. Sämtliche Tests sind im Beisein eines Sanitäters oder einer Sanitäterin und zumindest eines Sportcoaches zu absolvieren.
-(3a) Im sportmotorischen Testverfahren ist kein Punktewert zu ermitteln, sondern aufgrund der gemäß Abs. 2 festgelegten Mindesterfordernisse eine der beiden folgenden Feststellungen zu treffen:
-- 1. „Bestanden“ oder
-- 2. „Nicht bestanden“.
-(4) Die mit dem Namen und Geburtsdatum versehenen Sportergebnisse der Aufnahmewerbenden sind zu dokumentieren und an die gemäß § 4 Abs. 1 zur Eignungsfeststellung berufene Stelle zu übermitteln.
-
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40242756","since":"2022-03-02","amended_by":"BGBl. II Nr. 84/2022"} -->
+<!-- {"label":"§ 17","id":"NOR40253135","since":"2023-06-01","amended_by":"BGBl. II Nr. 157/2023"} -->
 
 **Äußeres Erscheinungsbild**
-§ 17. Eine Tätowierung steht der Eignung zum Exekutivdienst nur dann entgegen, wenn sie auf die Zugehörigkeit zu einer verfassungsgefährdenden Gruppe schließen lässt oder sie geeignet ist, das Vertrauen der Allgemeinheit in die sachliche Wahrnehmung der angestrebten dienstlichen Aufgaben zu erschüttern. Zur Erschütterung des Vertrauens der Allgemeinheit in die sachliche Wahrnehmung der angestrebten dienstlichen Aufgaben sind insbesondere sichtbare, nicht durch die Uniform eines Organs des öffentlichen Sicherheitsdienstes abgedeckte Tätowierungen, ausgenommen Permanent Make Up, geeignet.
+§ 17. Eine Tätowierung steht der Eignung zum Exekutivdienst nur dann entgegen, wenn sie auf die Zugehörigkeit zu einer verfassungsgefährdenden Gruppe schließen lässt oder sie geeignet ist, das Vertrauen der Allgemeinheit in die sachliche Wahrnehmung der angestrebten dienstlichen Aufgaben zu erschüttern.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40242760","since":"2022-03-02","amended_by":"BGBl. II Nr. 84/2022"} -->
@@ -227,15 +214,16 @@ language_status: "official"
 (6) Das Ergebnis gemäß Abs. 5 ist zu dokumentieren und an die gemäß § 20 Abs. 1 oder 2 zur Eignungsfeststellung berufene Stelle zu übermitteln.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40242764","since":"2022-03-02","amended_by":"BGBl. II Nr. 84/2022"} -->
+<!-- {"label":"§ 22","id":"NOR40253136","since":"2023-06-01","amended_by":"BGBl. II Nr. 157/2023"} -->
 
 **Gesamtergebnis**
-§ 22. Das Gesamtergebnis setzt sich aus den Ergebnissen der durchgeführten Tests und Beurteilungen gemäß § 15 Abs. 2, § 16 Abs. 4 und § 21 Abs. 2 und 6 zusammen. Sofern dem Bundesministerium für Inneres nicht selbst die Durchführung sämtlicher für das Testverfahren vorgesehener Tests obliegt, kann dieses um die Auswertung des Gesamtergebnisses ersucht werden. Diesfalls sind dem Bundesministerium für Inneres die dazu erforderlichen Ergebnisse zum Zweck der Gesamtauswertung zu übermitteln.
+§ 22. Das Gesamtergebnis setzt sich aus den Ergebnissen der durchgeführten Tests und Beurteilungen gemäß § 15 Abs. 2, und § 21 Abs. 2 und 6 zusammen. Sofern dem Bundesministerium für Inneres nicht selbst die Durchführung sämtlicher für das Testverfahren vorgesehener Tests obliegt, kann dieses um die Auswertung des Gesamtergebnisses ersucht werden. Diesfalls sind dem Bundesministerium für Inneres die dazu erforderlichen Ergebnisse zum Zweck der Gesamtauswertung zu übermitteln.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40242765","since":"2022-03-02","amended_by":"BGBl. II Nr. 84/2022"} -->
+<!-- {"label":"§ 23","id":"NOR40253137","since":"2023-06-01","amended_by":"BGBl. II Nr. 157/2023"} -->
 
-§ 23. Die Bestimmungen der §§ 2 Abs. 2 bis 4, 5, 7 bis 10, 11 Abs. 1, 2, 4 und 5, 12 Abs. 1 und 3, 13 bis 16 gelten sinngemäß.
+**Anwendbare Bestimmungen**
+§ 23. Die Bestimmungen der §§ 2 Abs. 2 bis 4, 5, 8 bis 10, 11 Abs. 1, 2 und 4, 12 Abs. 1 und 3, 13 bis 15 gelten sinngemäß. § 7 gilt sinngemäß mit der Maßgabe, dass die Frist gemäß § 7 Abs. 2 mit dem ersten Tag des Auswahlverfahrens für die betroffene Sonderverwendung zu laufen beginnt. § 11 Abs. 5 gilt sinngemäß mit der Maßgabe, dass das Erreichen des jeweils festgelegten Mindestausprägungsgrads Voraussetzung für die Zulassung zum nachfolgenden Testteil des Auswahlverfahrens ist.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40242757","since":"2022-03-02","amended_by":"BGBl. II Nr. 84/2022"} -->
@@ -248,7 +236,7 @@ language_status: "official"
 (3) Das Recht auf Auskunft gemäß Art. 15 iVm Art. 23 DSGVO über gespeicherte Daten von Aufnahmewerbenden sowie Bewerber und Bewerberinnen für Sonderverwendungen umfasst die Daten gemäß § 8.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40242758","since":"2022-03-02","amended_by":"BGBl. II Nr. 84/2022"} -->
+<!-- {"label":"§ 25","id":"NOR40253138","since":"2023-06-01","amended_by":"BGBl. II Nr. 157/2023"} -->
 
 **Inkrafttreten**
 § 25. (1) Diese Verordnung tritt mit 1. Jänner 2013 in Kraft.
@@ -256,10 +244,12 @@ language_status: "official"
 (3) Die § 2 Abs. 3 bis 5, 3 Abs. 1, 4 Abs. 3, 5, 6 Abs. 1 und 2, 7 Abs. 2 bis 4, 8, 9, die Überschrift des 2. Abschnitts, die §§ 10 samt Überschrift, 11 samt Überschrift, 12 samt Überschrift, 13 samt Überschrift, 14, 15 Abs. 1 und 3, 16 Abs. 2 bis 5, 18 Abs. 3 sowie § 20 in der Fassung der Verordnung BGBl. II Nr. 259/2018 treten mit 1. Oktober 2018 in Kraft. Gleichzeitig treten die Anlagen 1 und 2 außer Kraft.
 (4) Die Promulgationsklausel, § 3 Abs. 1 Z 1, § 4 Abs. 2 und 3, § 5, § 7 Abs. 2 und 4, § 9 Abs. 4, die Überschrift des § 10, § 10 Abs. 1, § 10a samt Überschrift, § 11 Abs. 1, 3, 6 und 7, § 12 Abs. 1 und 2, § 16 Abs. 3 und § 20 in der Fassung der Verordnung BGBl. II Nr. 48/2019 treten mit Ablauf des Tages der Kundmachung in Kraft. Gleichzeitig treten § 8 Abs. 3, § 12 Abs. 4, § 14 Abs. 1a, § 15 Abs. 3 und § 16 Abs. 5 außer Kraft.
 (5) Die Überschrift des 1. Abschnitts, der 2. Abschnitt samt Überschrift, § 2 Abs. 2 bis 4, § 3, § 4, § 6 samt Überschrift, § 7 Abs. 1, 3 und 4, § 8, § 9 Abs. 2 bis 4, § 10 Abs. 1 samt Überschrift, § 11 Abs. 2 sowie Abs. 4 bis 5, § 12, § 13, § 14 Abs. 1 und 3 bis 6, § 15, § 16, § 17 samt Überschrift, § 18 samt Überschrift, der 3. Abschnitt samt Überschrift, §§ 19 bis 22 samt Überschriften, § 23, die Bezeichnung des 4. Abschnitts sowie §§ 24 bis 26 in der Fassung der Verordnung BGBl. II Nr. 84/2022 treten mit Ablauf des Tages der Kundmachung in Kraft. Gleichzeitig tritt § 10a außer Kraft.
+(6) Die §§ 2 Abs. 2, 3, 6 Abs. 2, 7 Abs. 4, 11 Abs. 5, 14 Abs. 1 und 3, 17, 22, 23 samt Überschrift und 26 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 157/2023 treten mit Ablauf des Tages der Kundmachung in Kraft. Gleichzeitig tritt § 16 samt Überschrift außer Kraft.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40242759","since":"2022-03-02","amended_by":"BGBl. II Nr. 84/2022"} -->
+<!-- {"label":"§ 26","id":"NOR40253139","since":"2023-06-01","amended_by":"BGBl. II Nr. 157/2023"} -->
 
 **Übergangsbestimmung**
 § 26. (1) Alle bei Inkrafttreten der Verordnung BGBl. II Nr. 48/2019 anhängigen Verfahren aufgrund dieser Verordnung sind nach den Bestimmungen in der Fassung BGBl. II Nr. 87/2017 mit der Maßgabe durchzuführen, dass eine Tätowierung nach § 10a in der Fassung der Verordnung BGBl. II Nr. 48/2019 zu beurteilen ist.
 (2) Alle bei Inkrafttreten der Verordnung BGBl. II Nr. 84/2022 anhängigen Verfahren sind nach den Bestimmungen in der Fassung BGBl. II Nr. 48/2019 durchzuführen.
+(3) Alle bei Inkrafttreten der Verordnung BGBl. II Nr. 157/2023 anhängigen Verfahren sind nach den Bestimmungen in der Fassung BGBl. II Nr. 157/2023 mit der Maßgabe durchzuführen, dass die §§ 7 Abs. 4 und 11 Abs. 5 in der Fassung der Verordnung BGBl. II Nr. 84/2022 anzuwenden sind.
