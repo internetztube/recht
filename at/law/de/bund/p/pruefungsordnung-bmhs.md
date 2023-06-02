@@ -203,11 +203,11 @@ An höheren Schulen (§ 1 Abs. 1 Z 1 und 4 bis 6) sind nach Wahl der Prüfungska
 § 19a. Die mündliche Prüfung findet an den in § 36 des Schulunterrichtsgesetzes genannten Prüfungsterminen statt. Abweichend davon findet die mündliche Prüfung an dreieinhalbjährigen Fachschulen mit Betriebspraxis im Haupttermin innerhalb der ersten neun Wochen des zweiten Semesters der letzten Schulstufe und in den übrigen Terminen an den in § 36 Abs. 2 Z 3 des Schulunterrichtsgesetzes genannten Terminen statt.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40243981","since":"2022-05-03","amended_by":"BGBl. II Nr. 175/2022"} -->
+<!-- {"label":"§ 20","id":"NOR40253170","since":"2023-06-02","amended_by":"BGBl. II Nr. 160/2023"} -->
 
 **Prüfungsgebiete der mündlichen Prüfung**
 § 20. (1) Die mündliche Prüfung umfasst mündliche Teilprüfungen gemäß dem 4. Abschnitt. Wenn im Rahmen der Klausurprüfung an höheren Schulen in einem der Prüfungsgebiete gemäß § 12 Abs. 1 keine Klausurarbeit abgelegt wurde, umfasst die mündliche Prüfung jedenfalls eine mündliche Teilprüfung in diesem Prüfungsgebiet.
-(2) Das Prüfungsgebiet „Religion“ oder ein einem Freigegenstand entsprechendes Prüfungsgebiet darf nur dann gewählt werden, wenn der dem Prüfungsgebiet entsprechende Unterrichtsgegenstand zumindest in der letzten lehrplanmäßig vorgesehenen Schulstufe besucht wurde und über allenfalls nicht besuchte Schulstufen die erfolgreiche Ablegung einer Externistenprüfung nachgewiesen wird.
+(2) Das Prüfungsgebiet „Religion“ oder „Ethik“ oder ein einem Freigegenstand entsprechendes Prüfungsgebiet darf nur dann gewählt werden, wenn der dem Prüfungsgebiet entsprechende Unterrichtsgegenstand zumindest in der letzten lehrplanmäßig vorgesehenen Schulstufe besucht wurde und über allenfalls nicht besuchte Schulstufen die erfolgreiche Ablegung einer Externistenprüfung nachgewiesen wird.
 (3) Die Festlegung einer alternativen Prüfungsform der mündlichen Prüfung für einzelne Klassen oder Sprachgruppen bei abschließenden Prüfungen gemäß § 2 Abs. 1 Z 1 in den Prüfungsgebieten „Englisch“, „Lebende Fremdsprache“, „Zweite lebende Fremdsprache“, „Dritte lebende Fremdsprache“, „Berufsbezogene Kommunikation in der lebenden Fremdsprache“ und „Berufsbezogene Kommunikation in der Fremdsprache“ erfolgt auf Antrag einer Lehrperson durch die Schulleitung nach Anhörung des Schulgemeinschaftsausschusses. Die Verordnung ist von der Schulleitung spätestens in der ersten Woche des 2. Semesters der vorletzten Schulstufe zu erlassen und gemäß § 79 SchUG kundzumachen. Bei einer ungeraden Anzahl der Prüfungskandidatinnen und Prüfungskandidaten kann eine Prüfungskandidatin oder ein Prüfungskandidat freiwillig ein weiteres Mal als Gesprächspartnerin oder Gesprächspartner am dialogischen Prüfungsteil teilnehmen. Die Leistungen dieser freiwilligen Gesprächsteilnahme sind nicht zu beurteilen. Andernfalls tritt im dialogischen Prüfungsteil eine von der Schulleitung zu bestimmende fachkundige Lehrperson an die Stelle der Gesprächspartnerin bzw. des Gesprächspartners.
 
 ## § 21
@@ -260,7 +260,7 @@ An höheren Schulen (§ 1 Abs. 1 Z 1 und 4 bis 6) sind nach Wahl der Prüfungska
 (2) Das Prüfungsgebiet „Fachtheorie“ gemäß Abs. 1 Z 3 umfasst einen oder zwei fachtheoretische Pflichtgegenstände (Zuteilungsgegenstände) im Gesamtausmaß von mindestens vier Wochenstunden in der vorletzten und letzten Schulstufe, die von der Schulleiterin oder vom Schulleiter innerhalb der ersten drei Wochen der letzten Schulstufe durch Anschlag in der Schule bekannt zu machen sind.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40140019","since":"2012-09-01"} -->
+<!-- {"label":"§ 26","id":"NOR40253171","since":"2023-06-02","amended_by":"BGBl. II Nr. 160/2023"} -->
 
 **Mündliche Prüfung**
 § 26. (1) Die mündliche Prüfung umfasst:
@@ -270,6 +270,7 @@ An höheren Schulen (§ 1 Abs. 1 Z 1 und 4 bis 6) sind nach Wahl der Prüfungska
 (2) Das Prüfungsgebiet „Schwerpunktfach“ gemäß Abs. 1 Z 2 umfasst einen oder zwei fachtheoretische Pflichtgegenstände (Zuteilungsgegenstände) im Gesamtausmaß von mindestens vier Wochenstunden in der vorletzten und letzten Schulstufe, die von der Schulleiterin oder vom Schulleiter innerhalb der ersten drei Wochen der letzten Schulstufe durch Anschlag in der Schule bekannt zu machen sind.
 (3) Das Prüfungsgebiet „Wahlfach“ gemäß Abs. 1 Z 3 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten einen der nachstehend genannten lehrplanmäßig vorgesehenen Unterrichtsgegenstände:
 - 1. „Religion“ oder
+- 1a. „Ethik“,
 - 2. „Geschichte und politische Bildung“ oder
 - 3. „Geografie, Geschichte und politische Bildung“ oder
 - 4. „Naturwissenschaften“ oder
@@ -431,7 +432,7 @@ An höheren Schulen (§ 1 Abs. 1 Z 1 und 4 bis 6) sind nach Wahl der Prüfungska
 (3) Das Prüfungsgebiet „Angewandte Betriebswirtschaft und Rechnungswesen“ gemäß Abs. 1 Z 2 lit. c umfasst den Pflichtgegenstand „Rechnungswesen“ und die betriebswirtschaftlichen Lehrstoffbereiche (einschließlich „Modemarketing“) des Pflichtgegenstandes „Betriebs- und Volkswirtschaft, Modemarketing
 
 ## § 35c
-<!-- {"label":"§ 35c","id":"NOR40207388","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
+<!-- {"label":"§ 35c","id":"NOR40253172","since":"2023-06-02","amended_by":"BGBl. II Nr. 160/2023"} -->
 
 **Mündliche Prüfung**
 § 35c. (1) Die mündliche Prüfung umfasst
@@ -442,7 +443,7 @@ An höheren Schulen (§ 1 Abs. 1 Z 1 und 4 bis 6) sind nach Wahl der Prüfungska
 - 1. „Modeentwurf“ oder
 - 2. „Modegrafik und Mediendesign“.
 (3) Das Prüfungsgebiet „Wahlfach…“ gemäß Abs. 1 Z 3 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
-- 1. den Pflichtgegenstand „Religion“ oder
+- 1. den Pflichtgegenstand „Religion“ oder „Ethik“ oder
 - 2. den Pflichtgegenstand „Zweite lebende Fremdsprache (mit Bezeichnung der Fremdsprache)“ oder
 - 3. den Pflichtgegenstand „Textiltechnologie“ oder
 - 4. den Pflichtgegenstand „Kulturgeschichte und Modetheorie“ oder
@@ -983,7 +984,7 @@ Die Wahl des Pflichtgegenstandes gemäß Z 1 bis 3 obliegt der Prüfungskandidat
 (8) Für die Kombination von Pflichtgegenständen gemäß Abs. 2 Z 4 und Abs. 4 Z 2 hat die Schulleiterin oder der Schulleiter innerhalb der ersten drei Wochen der letzten Schulstufe alle geeigneten Gegenstandskombinationen durch Anschlag in der Schule bekannt zu machen.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40207361","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
+<!-- {"label":"§ 56","id":"NOR40253173","since":"2023-06-02","amended_by":"BGBl. II Nr. 160/2023"} -->
 
 **11. Unterabschnitt**
 **Reife- und Diplomprüfung an der Höheren Lehranstalt für wirtschaftliche Berufe (Fachrichtung „Kultur- und Kongressmanagement“)**
@@ -994,7 +995,7 @@ Die Wahl des Pflichtgegenstandes gemäß Z 1 bis 3 obliegt der Prüfungskandidat
 - 3. den Pflichtgegenstand „Globalwirtschaft, Wirtschaftsgeografie und Volkswirtschaft“ oder
 - 4. einen schulautonom eingeführten, im Ausmaß von vier Wochenstunden unterrichteten Pflichtgegenstand oder
 - 5. den Pflichtgegenstand gemäß Z 1 oder 2 und
-  - a) den Pflichtgegenstand „Religion“ oder
+  - a) den Pflichtgegenstand „Religion“ oder „Ethik“ oder
   - b) den Pflichtgegenstand „Deutsch“ oder
   - c) den Pflichtgegenstand „Globalwirtschaft, Wirtschaftsgeografie und Volkswirtschaft“ oder
   - d) den Pflichtgegenstand „Betriebswirtschaft“ oder
@@ -1367,14 +1368,14 @@ An der Zweisprachigen Bundeshandelsakademie umfasst die Klausurprüfung abweiche
 - 3. die Teilbereiche „Übungsfirma“ und „Case Studies“ des Pflichtgegenstandes „Business Training, Projektmanagement, Übungsfirma und Case Studies“.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40239768","since":"2021-12-04","amended_by":"BGBl. II Nr. 527/2021"} -->
+<!-- {"label":"§ 70","id":"NOR40253174","since":"2023-06-02","amended_by":"BGBl. II Nr. 160/2023"} -->
 
 **Mündliche Prüfung**
 § 70. (1) Die mündliche Prüfung umfasst
 - 1. wenn gemäß § 69 Abs. 1 Z 2 nur eine Klausurarbeit gewählt wurde, eine mündliche Teilprüfung in demjenigen Prüfungsgebiet, in welchem gemäß § 69 Abs. 1 Z 2 im Rahmen der Klausurprüfung keine Klausurarbeit abgelegt wurde, und
 - 2. eine mündliche Teilprüfung im Prüfungsgebiet „Schwerpunktfach: Betriebswirtschaftliches Kolloquium vertiefend aus …“ (mit Bezeichnung des Ausbildungsschwerpunktes, des gewählten Seminars, der gewählten Seminare, der Verbindlichen Übung, der Verbindlichen Übungen oder, falls weder ein Ausbildungsschwerpunkt noch ein Seminar noch eine Verbindliche Übung als Ergänzung oder Vertiefung der Pflichtgegenstände des Clusters „Entrepreneurship – Wirtschaft und Management“ gewählt wurde, mit der Bezeichnung „Allgemeiner Betriebswirtschaft“) und
 - 3. eine mündliche Teilprüfung nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten im Prüfungsgebiet
-  - a) „Religion“ oder
+  - a) „Religion“ oder „Ethik“ oder
   - b) „Kultur“ oder
   - c) „Slowenisch“ (an der Zweisprachigen Bundeshandelsakademie) oder
   - d) „Geschichte und Internationale Wirtschafts- und Kulturräume“ oder
@@ -1430,14 +1431,14 @@ An der Zweisprachigen Bundeshandelsakademie umfasst die Klausurprüfung abweiche
 - 3. die Teilbereiche „E-Business-Center (Übungsfirma)“ und „Case Studies“ des Pflichtgegenstandes „E-Business und E-Business-Center (Übungsfirma), Case Studies“.
 
 ## § 70c
-<!-- {"label":"§ 70c","id":"NOR40207400","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
+<!-- {"label":"§ 70c","id":"NOR40253175","since":"2023-06-02","amended_by":"BGBl. II Nr. 160/2023"} -->
 
 **Mündliche Prüfung**
 § 70c. (1) Die mündliche Prüfung umfasst
 - 1. wenn gemäß § 70b Abs. 1 Z 2 nur eine Klausurarbeit gewählt wurde, eine mündliche Teilprüfung in demjenigen Prüfungsgebiet, in welchem gemäß § 70b Abs. 1 Z 2 im Rahmen der Klausurprüfung keine Klausurarbeit abgelegt wurde,
 - 2. eine mündliche Teilprüfung im Prüfungsgebiet „Schwerpunktfach: Informationstechnisches Kolloquium vertiefend aus …“ (mit Bezeichnung des Pflichtgegenstandes oder der Pflichtgegenstände des Erweiterungsbereiches – Digital Business, ausgenommen der Pflichtgegenstand „E-Business und E-Business-Center (Übungsfirma), Case Studies“) und
 - 3. eine mündliche Teilprüfung nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten im Prüfungsgebiet
-  - a) „Religion“ oder
+  - a) „Religion“ oder „Ethik“ oder
   - b) „Kultur“ oder
   - c) „Geschichte und Internationale Wirtschafts- und Kulturräume“ oder
   - d) „Geografie und Internationale Wirtschafs- und Kulturräume“ oder
@@ -1486,14 +1487,14 @@ An der Zweisprachigen Bundeshandelsakademie umfasst die Klausurprüfung abweiche
 - 3. die Teilbereiche „Business Center (Übungsfirma)“ und „Case Studies“ des Pflichtgegenstandes „Business Training, Projektmanagement, Business Center (Übungsfirma) und Case Studies“.
 
 ## § 70f
-<!-- {"label":"§ 70f","id":"NOR40227204","since":"2020-11-05","amended_by":"BGBl. II Nr. 465/2020"} -->
+<!-- {"label":"§ 70f","id":"NOR40253176","since":"2023-06-02","amended_by":"BGBl. II Nr. 160/2023"} -->
 
 **Mündliche Prüfung**
 § 70f. (1) Die mündliche Prüfung umfasst:
 - 1. wenn gemäß § 70e Abs. 1 Z 2 nur eine Klausurarbeit gewählt wurde, eine mündliche Teilprüfung in demjenigen Prüfungsgebiet, in welchem gemäß § 70e Abs. 1 Z 2 im Rahmen der Klausurprüfung keine Klausurarbeit abgelegt wurde, und
 - 2. eine mündliche Teilprüfung im Prüfungsgebiet „Schwerpunktfach: Betriebswirtschaftliches Kolloquium vertiefend aus European and International Business“ und
 - 3. eine mündliche Teilprüfung nach Wahl der Prüfungskandidatin bzw. des Prüfungskandidaten im Prüfungsgebiet
-  - a) „Religion“ oder
+  - a) „Religion“ oder „Ethik“ oder
   - b) „Kultur“ oder
   - c) „Geschichte und Internationale Wirtschafts- und Kulturräume“ oder
   - d) „Geografie und Internationale Wirtschafts- und Kulturräume“ oder
@@ -1547,14 +1548,14 @@ An der Zweisprachigen Bundeshandelsakademie umfasst die Klausurprüfung abweiche
 - 3. die Teilbereiche „Übungsfirma“ und „Case Studies“ des Pflichtgegenstandes „Business Training, Projektmanagement, Übungsfirma und Case Studies“.
 
 ## § 70i
-<!-- {"label":"§ 70i","id":"NOR40227208","since":"2020-11-05","amended_by":"BGBl. II Nr. 465/2020"} -->
+<!-- {"label":"§ 70i","id":"NOR40253177","since":"2023-06-02","amended_by":"BGBl. II Nr. 160/2023"} -->
 
 **Mündliche Prüfung**
 § 70i. (1) Die mündliche Prüfung umfasst:
 - 1. wenn gemäß § 70h Abs. 1 Z 2 nur eine Klausurarbeit gewählt wurde, eine mündliche Teilprüfung in demjenigen Prüfungsgebiet, in welchem gemäß § 70h Abs. 1 Z 2 im Rahmen der Klausurprüfung keine Klausurarbeit abgelegt wurde, und
 - 2. eine mündliche Teilprüfung im Prüfungsgebiet „Schwerpunktfach: Betriebswirtschaftliches Kolloquium vertiefend aus Kommunikation und Medieninformatik“ und
 - 3. eine mündliche Teilprüfung nach Wahl der Prüfungskandidatin bzw. des Prüfungskandidaten im Prüfungsgebiet
-  - a) „Religion“ oder
+  - a) „Religion“ oder „Ethik“ oder
   - b) „Kultur“ oder
   - c) „Geschichte und Internationale Wirtschafts- und Kulturräume“ oder
   - d) „Geografie und Internationale Wirtschafts- und Kulturräume“ oder
@@ -1600,14 +1601,14 @@ An der Zweisprachigen Bundeshandelsakademie umfasst die Klausurprüfung abweiche
 - 3. die Teilbereiche „E-Business Center (Übungsfirma)“ und „Case Studies“ des entsprechenden Pflichtgegenstandes.
 
 ## § 70l
-<!-- {"label":"§ 70l","id":"NOR40227211","since":"2020-11-05","amended_by":"BGBl. II Nr. 465/2020"} -->
+<!-- {"label":"§ 70l","id":"NOR40253178","since":"2023-06-02","amended_by":"BGBl. II Nr. 160/2023"} -->
 
 **Mündliche Prüfung**
 § 70l. (1) Die mündliche Prüfung umfasst
 - 1. wenn gemäß § 70k Abs. 1 Z 2 nur eine Klausurarbeit gewählt wurde, eine mündliche Teilprüfung in demjenigen Prüfungsgebiet, in welchem gemäß § 70k Abs. 1 Z 2 im Rahmen der Klausurprüfung keine Klausurarbeit abgelegt wurde, und
 - 2. eine mündliche Teilprüfung im Prüfungsgebiet „Schwerpunktfach: Industrietechnisches Kolloquium vertiefend aus …“ (mit Bezeichnung des Pflichtgegenstandes bzw. der Pflichtgegenstände oder des Seminares des Erweiterungsbereiches, ausgenommen die Pflichtgegenstände oder Seminare „Industrial Business Training, Project Management, E-Business-Center (Übungsfirma) und Case Studies“, „Lebende Fremdsprache“, „Angewandte Mathematik – Industrie“, „Wirtschaftsethik“, „Industrial-Processing, „Industrial English, E-Business-Center (Übungsfirma) und Case Studies“, „Industrial Law“, „Industrial English“) und
 - 3. eine mündliche Teilprüfung nach Wahl der Prüfungskandidatin bzw. des Prüfungskandidaten im Prüfungsgebiet
-  - a) „Religion“ oder
+  - a) „Religion“ oder „Ethik“ oder
   - b) „Kultur“ oder
   - c) „Geschichte und Internationale Wirtschafts- und Kulturräume“ oder
   - d) „Geografie und Internationale Wirtschafts- und Kulturräume“ oder
@@ -1657,14 +1658,14 @@ An der Zweisprachigen Bundeshandelsakademie umfasst die Klausurprüfung abweiche
 - 3. die Teilbereiche „Übungsfirma“ und „Case Studies“ des Pflichtgegenstandes „Business Training, Projektmanagement, Übungsfirma und Case Studies“.
 
 ## § 70o
-<!-- {"label":"§ 70o","id":"NOR40227214","since":"2020-11-05","amended_by":"BGBl. II Nr. 465/2020"} -->
+<!-- {"label":"§ 70o","id":"NOR40253179","since":"2023-06-02","amended_by":"BGBl. II Nr. 160/2023"} -->
 
 **Mündliche Prüfung**
 § 70o. (1) Die mündliche Prüfung umfasst:
 - 1. wenn gemäß § 70n Abs. 1 Z 2 nur eine Klausurarbeit gewählt wurde, eine mündliche Teilprüfung in demjenigen Prüfungsgebiet, in welchem gemäß § 70n Abs. 1 Z 2 im Rahmen der Klausurprüfung keine Klausurarbeit abgelegt wurde, und
 - 2. eine mündliche Teilprüfung im Prüfungsgebiet „Schwerpunktfach: Betriebswirtschaftliches Kolloquium vertiefend aus Wirtschaft und Recht“ und
 - 3. eine mündliche Teilprüfung nach Wahl der Prüfungskandidatin bzw. des Prüfungskandidaten im Prüfungsgebiet
-  - a) „Religion“ oder
+  - a) „Religion“ oder „Ethik“ oder
   - b) „Kultur“ oder
   - c) „Geschichte und Internationale Wirtschafts- und Kulturräume“ oder
   - d) „Geografie und Internationale Wirtschafts- und Kulturräume“ oder
@@ -2003,7 +2004,7 @@ An der Zweisprachigen Bundeshandelsakademie umfasst die Klausurprüfung abweiche
 (2) Das Prüfungsgebiet „Lebende Fremdsprache“ gemäß Abs. 1 Z 2 lit. a umfasst den Pflichtgegenstand „Englisch“.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40243984","since":"2022-05-03","amended_by":"BGBl. II Nr. 175/2022"} -->
+<!-- {"label":"§ 91","id":"NOR40253180","since":"2023-06-02","amended_by":"BGBl. II Nr. 160/2023"} -->
 
 **Mündliche Prüfung**
 § 91. (1) Die mündliche Prüfung umfasst
@@ -2011,7 +2012,7 @@ An der Zweisprachigen Bundeshandelsakademie umfasst die Klausurprüfung abweiche
 - 2. eine mündliche Teilprüfung im Prüfungsgebiet „Fachkolloquium…“ (mit Bezeichnung der Pflichtgegenstände) und
 - 3. eine mündliche Teilprüfung nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten im Prüfungsgebiet
   - a) „Komplementärfach…“ (mit Bezeichnung des Pflichtgegenstandes) oder
-  - b) „Religion“ oder
+  - b) „Religion“ oder „Ethik“ oder
   - c) „Kultur und gesellschaftliche Reflexion“ oder
   - d) „Zweite lebende Fremdsprache (mit Bezeichnung der Fremdsprache)“, sofern der entsprechende Unterrichtsgegenstand im Ausmaß von mindestens sechs Wochenstunden unterrichtet wurde, oder
   - e) „Geschichte und Politische Bildung, Recht“ oder
@@ -2081,7 +2082,7 @@ in der Fassung vor der Novelle BGBl. II Nr. 231/2018 sind bis zum Wirksamwerden 
 § 94. Auf Abschlussprüfungen an der Handelsschule sind bis zum Wirksamwerden der Bestimmungen des 4. Abschnittes Unterabschnitt 16 (§§ 71 bis 73) gemäß § 95 Abs. 2 Z 5 auf abschließende Prüfungen ab dem Haupttermin 2017 die Übergangsbestimmungen gemäß Anlage 2 auf abschließende Prüfungen im Haupttermin 2016 (sowie auf Wiederholungen dieser Prüfungen auch nach diesem Zeitpunkt) anzuwenden.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40253006","since":"2023-05-23","amended_by":"BGBl. II Nr. 150/2023"} -->
+<!-- {"label":"§ 95","id":"NOR40253181","since":"2023-06-02","amended_by":"BGBl. II Nr. 160/2023"} -->
 
 **Inkrafttreten**
 § 95. (1) Diese Verordnung, die §§ 10, 25 Abs. 1 Z 1 und 2, § 28 Abs. 1, § 31 Abs. 1, § 35 Abs. 1, § 39 Abs. 1, § 42 Abs. 1, § 45 Abs. 1, § 48 Abs. 1 Z 1 und 2, § 51 Abs. 1, § 57 Abs. 1 sowie § 66 Abs. 1 Z 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 265/2012, tritt mit 1. September 2012 in Kraft und findet abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit Haupttermin ab 2016 Anwendung.
@@ -2121,6 +2122,7 @@ in der Fassung vor der Novelle BGBl. II Nr. 231/2018 sind bis zum Wirksamwerden 
 - 1. Das Inhaltsverzeichnis betreffend den 14a. und 14b. Unterabschnitt des 4. Abschnitts, § 2 Abs. 3 sowie § 2 Abs. 4 letzter Satz treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 - 2. Der 14a. Unterabschnitt des 4. Abschnitts tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und findet auf abschließende Prüfungen mit Haupttermin ab 2028 Anwendung.
 - 3. Der 14b. Unterabschnitt des 4. Abschnitts tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und findet auf abschließende Prüfungen mit Haupttermin ab 2026 Anwendung.
+(11) § 20 Abs. 2, § 26 Abs. 3 Z 1a, § 35c Abs. 3 Z 1, § 56 Z 5 lit. a, § 70 Abs. 1 Z 3 lit. a, § 70c Abs. 1 Z 3 lit. a, § 70f Abs. 1 Z 3 lit. a, § 70i Abs. 1 Z 3 lit. a, § 70l Abs. 1 Z 3 lit. a, § 70o Abs. 1 Z 3 lit. a und § 91 Abs. 1 Z 3 lit. b in der Fassung der Verordnung BGBl. II Nr. 160/2023 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40190868","since":"2016-09-01","amended_by":"BGBl. II Nr. 30/2017"} -->
