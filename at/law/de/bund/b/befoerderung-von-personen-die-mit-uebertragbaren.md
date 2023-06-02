@@ -116,8 +116,9 @@ language_status: "official"
 § 16. Der Ersatz der den Behörden durch die auf Grund der Bestimmungen dieser Verordnung angeordneten Desinfektionen und Entwesungen entstandenen Kosten richtet sich nach den Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40240005","since":"2021-12-15","amended_by":"BGBl. II Nr. 549/2021"} -->
+<!-- {"label":"§ 17","id":"NOR40253164","since":"2023-06-02","amended_by":"BGBl. II Nr. 159/2023"} -->
 
 **F. Schlußbestimmungen.**
 § 17. (1) Die Verordnung vom 1. Oktober 1928, BGBl. Nr. 250, über die Eisenbahnbeförderung von Personen, die an einer übertragbaren Krankheit leiden, tritt außer Kraft.
 (2) § 1 in der Fassung der Verordnung BGBl. II Nr. 549/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(3) § 15 in der Fassung der Verordnung BGBl. II Nr. 159/2023 tritt mit 1. Juli 2023 in Kraft.
