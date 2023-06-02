@@ -47,7 +47,7 @@ language_status: "official"
 (5) Die Weitergabe des Zertifikats ist unzulässig. Der Verlust des Zertifikats ist unverzüglich dem Bundesministerium für Gesundheit bekannt zu geben.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40237782","since":"2021-09-04","amended_by":"BGBl. II Nr. 384/2021"} -->
+<!-- {"label":"§ 4","id":"NOR40253160","since":"2023-06-02","amended_by":"BGBl. II Nr. 159/2023"} -->
 
 § 4. (1) Die Verpflichtung zur elektronischen Meldung tritt mit 1. Jänner 2014 in Kraft.
 (2) Labors, die ihre Tätigkeit nach dem 1. Jänner 2014 aufnehmen, haben sicherzustellen, dass sie mit Aufnahme ihrer Tätigkeit der Verpflichtung zur elektronischen Meldung entsprechen können.
@@ -55,3 +55,4 @@ language_status: "official"
 (4) Die Änderungen in § 1 Abs. 3 und § 2 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 323/2020 treten mit Ablauf des Tages der Kundmachung in Kraft. Labors haben sicherzustellen, dass sie spätestens innerhalb eines Monats nach dem Inkrafttreten den Vorgaben entsprechen können.
 (5) § 1 Abs. 3 Z 1 und § 4 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 626/2020 treten mit 1. Jänner 2021 in Kraft.
 (6) Die Änderungen in § 1 Abs. 3 Z 5 in der Fassung der Verordnung BGBl. II Nr. 384/2021 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(7) § 1 Abs. 3 Z 5 in der Fassung der Verordnung BGBl. II Nr. 159/2023 tritt mit 1. Juli 2023 in Kraft.
