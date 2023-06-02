@@ -175,13 +175,14 @@ Nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten sind drei Klausur
 (3) Für die Durchführung gilt § 22 Abs. 2 bis 4 mit der Maßgabe, dass zur Vorbereitung eine angemessene, mindestens 30 Minuten umfassende Frist einzuräumen ist und die Prüfungsdauer 25 Minuten nicht überschreiten darf.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40243975","since":"2022-05-03","amended_by":"BGBl. II Nr. 175/2022"} -->
+<!-- {"label":"§ 19","id":"NOR40253168","since":"2023-06-02","amended_by":"BGBl. II Nr. 160/2023"} -->
 
 **3. Unterabschnitt**
 **Mündliche Prüfung**
 **Prüfungsgebiete der mündlichen Prüfung**
 § 19. (1) Im Rahmen der mündlichen Prüfung können nach Maßgabe der Abs. 2 und 3 mündliche Teilprüfungen aus folgenden Prüfungsgebieten gewählt werden:
 - 1. „Religion“,
+- 1a. „Ethik“,
 - 2. „Deutsch“,
 - 3. „Erste lebende Fremdsprache“,
 - 4. „Zweite lebende Fremdsprache“,
@@ -197,7 +198,7 @@ Nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten sind drei Klausur
 - 14. „Ökonomie“ (nur am Wirtschaftskundlichen Realgymnasium für Berufstätige),
 - 15. Prüfungsgebiet entsprechend einem (schulautonomen) Pflicht-, Frei- oder Wahlpflichtgegenstand, welcher im Ausmaß von mindestens fünf Wochenstunden besucht wurde.
 (2) Die mündliche Prüfung hat je nach gewählter Prüfungsform gemäß § 2 Abs. 2 letzter Satz nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten drei oder zwei mündliche Teilprüfungen aus inhaltlich und fachlich unterschiedlichen Prüfungsgebieten gemäß Abs. 1 Z 1 bis 15 zu umfassen. Es können nur solche Prüfungsgebiete gewählt werden, deren entsprechende Unterrichtsgegenstände bei drei mündlichen Teilprüfungen im Ausmaß von insgesamt mindestens 16 Wochenstunden und bei zwei mündlichen Teilprüfungen im Ausmaß von insgesamt mindestens elf Wochenstunden besucht wurden.
-(3) Das Prüfungsgebiet „Religion“ oder ein einem Freigegenstand entsprechendes Prüfungsgebiet darf nur dann gewählt werden, wenn der dem Prüfungsgebiet entsprechende Unterrichtsgegenstand zumindest im letzten lehrplanmäßig vorgesehenen Semester besucht oder mittels Modulprüfungen (§ 23a SchUG-BKV) nachgewiesen wurde und über allenfalls nicht besuchte bzw. nicht mittels Modulprüfungen nachgewiesene Semester die erfolgreiche Ablegung einer Externistenprüfung nachgewiesen wird.
+(3) Das Prüfungsgebiet „Religion“ oder „Ethik“ oder ein einem Freigegenstand entsprechendes Prüfungsgebiet darf nur dann gewählt werden, wenn der dem Prüfungsgebiet entsprechende Unterrichtsgegenstand zumindest im letzten lehrplanmäßig vorgesehenen Semester besucht oder mittels Modulprüfungen (§ 23a SchUG-BKV) nachgewiesen wurde und über allenfalls nicht besuchte bzw. nicht mittels Modulprüfungen nachgewiesene Semester die erfolgreiche Ablegung einer Externistenprüfung nachgewiesen wird.
 (4) Die Wahl der Prüfungsgebiete gemäß Abs. 1 bis 3 sowie deren Bekanntgabe durch die Prüfungskandidatin oder den Prüfungskandidat hat bis spätestens sechs Wochen vor Beginn der Klausurprüfung zu erfolgen.
 (5) Die Festlegung einer alternativen Prüfungsform der mündlichen Prüfung für einzelne Klassen oder Sprachgruppen in einem Prüfungsgebiet gemäß Abs. 1 Z 3, 4 und 15 erfolgt auf Antrag einer Lehrperson durch die Schulleitung nach Anhörung des Schulgemeinschaftsausschusses. Die Verordnung ist von der Schulleitung innerhalb der ersten acht Wochen der letzten Schulstufe zu erlassen und gemäß § 66 SchUG-BKV kundzumachen. Bei einer ungeraden Anzahl der Prüfungskandidatinnen und Prüfungskandidaten kann eine Prüfungskandidatin oder ein Prüfungskandidat freiwillig ein weiteres Mal als Gesprächspartnerin oder Gesprächspartner am dialogischen Prüfungsteil teilnehmen. Die Leistungen dieser freiwilligen Gesprächsteilnahme sind nicht zu beurteilen. Andernfalls tritt im dialogischen Prüfungsteil eine von der Schulleitung zu bestimmende fachkundige Lehrperson an die Stelle der Gesprächspartnerin bzw. des Gesprächspartners.
 
@@ -240,7 +241,7 @@ Nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten sind drei Klausur
 (3) § 15 Abs. 3 zweiter Satz ist bis einschließlich zum Haupttermin 2017 sowie bei allfälligen Wiederholungen der Klausurarbeit im Prüfungsgebiet „Mathematik“ über diesen Termin hinaus nicht anzuwenden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40243978","since":"2022-05-03","amended_by":"BGBl. II Nr. 175/2022"} -->
+<!-- {"label":"§ 24","id":"NOR40253169","since":"2023-06-02","amended_by":"BGBl. II Nr. 160/2023"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 24. (1) Diese Verordnung tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und ist abweichend von diesem Zeitpunkt auf Reifeprüfungen mit Haupttermin ab 2017 anzuwenden.
@@ -254,3 +255,4 @@ Nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten sind drei Klausur
 - 1. § 5 Abs. 2 erster Satz tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
 - 2. § 9 Abs. 1 Z 2 und § 15 Abs. 3 erster Satz treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf Reifeprüfungen mit Haupttermin ab 2022 Anwendung;
 - 3. § 19 Abs. 5, § 20 Abs. 3 und § 22 Abs. 4a treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf Reifeprüfungen mit Haupttermin ab dem Schuljahr 2022/23 Anwendung.
+(6) § 19 Abs. 1 Z 1a und Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 160/2023 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
