@@ -279,13 +279,14 @@ stattzufinden. Wiederholungen haben innerhalb der letzten acht Wochen des Winter
 (3) Für die Durchführung gilt § 30 Abs. 2 bis 4 mit der Maßgabe, dass zur Vorbereitung eine angemessene, mindestens 30 Minuten umfassende Frist einzuräumen ist und die Prüfungsdauer 25 Minuten nicht überschreiten darf.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40243968","since":"2022-05-03","amended_by":"BGBl. II Nr. 175/2022"} -->
+<!-- {"label":"§ 27","id":"NOR40253165","since":"2023-06-02","amended_by":"BGBl. II Nr. 160/2023"} -->
 
 **3. Unterabschnitt**
 **Mündliche Prüfung**
 **Prüfungsgebiete der mündlichen Prüfung**
 § 27. (1) Im Rahmen der mündlichen Prüfung können nach Maßgabe der Abs. 2 und 3 mündliche Teilprüfungen aus folgenden Prüfungsgebieten gewählt werden:
 - 1. „Religion“,
+- 1a. „Ethik“,
 - 2. „Deutsch“,
 - 3. „Slowenisch“,
 - 4. „Kroatisch“,
@@ -314,12 +315,12 @@ stattzufinden. Wiederholungen haben innerhalb der letzten acht Wochen des Winter
 - 26. „Instrumentalmusik und Gesang“,
 - 27. „Bildnerisches Gestalten und Werkerziehung“.
 (2) Die mündliche Prüfung hat je nach gewählter Prüfungsform gemäß § 2 Abs. 3 letzter Satz nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten drei oder zwei mündliche Teilprüfungen aus inhaltlich und fachlich unterschiedlichen Prüfungsgebieten gemäß Abs. 1 Z 1 bis 27 zu umfassen. Es können nur solche Prüfungsgebiete gewählt werden, deren entsprechende Unterrichtsgegenstände bei drei mündlichen Teilprüfungen in der Oberstufe im Ausmaß von insgesamt mindestens 15 Wochenstunden und bei zwei mündlichen Teilprüfungen in der Oberstufe im Ausmaß von insgesamt mindestens zehn Wochenstunden besucht wurden. Dabei kann der einem Prüfungsgebiet entsprechende Unterrichtsgegenstand um einen von der Prüfungskandidatin oder vom Prüfungskandidaten besuchten „Wahlpflichtgegenstand zur Vertiefung und Erweiterung vom Schüler besuchter Pflichtgegenstände“ ergänzt werden.
-(3) Das Prüfungsgebiet „Religion“ oder ein einem Freigegenstand entsprechendes Prüfungsgebiet darf nur dann gewählt werden, wenn der dem Prüfungsgebiet entsprechende Unterrichtsgegenstand zumindest in der letzten lehrplanmäßig vorgesehenen Schulstufe besucht wurde und über allenfalls nicht besuchte Schulstufen die erfolgreiche Ablegung einer Externistenprüfung nachgewiesen wird.
+(3) Das Prüfungsgebiet „Religion“ oder „Ethik“ oder ein einem Freigegenstand entsprechendes Prüfungsgebiet darf nur dann gewählt werden, wenn der dem Prüfungsgebiet entsprechende Unterrichtsgegenstand zumindest in der letzten lehrplanmäßig vorgesehenen Schulstufe besucht wurde und über allenfalls nicht besuchte Schulstufen die erfolgreiche Ablegung einer Externistenprüfung nachgewiesen wird.
 (4) Die Wahl der Prüfungsgebiete gemäß Abs. 1 bis 3 sowie deren Bekanntgabe durch die Prüfungskandidatin oder den Prüfungskandidat hat bis 15. Jänner der letzten Schulstufe zu erfolgen.
 (5) Die Festlegung einer alternativen Prüfungsform der mündlichen Prüfung für einzelne Klassen oder Sprachgruppen in einem Prüfungsgebiet gemäß Abs. 1 Z 6 bis 10 und 24 erfolgt auf Antrag einer Lehrperson durch die Schulleitung nach Anhörung des Schulgemeinschaftsausschusses. Die Verordnung ist von der Schulleitung innerhalb der ersten acht Wochen der letzten Schulstufe zu erlassen und gemäß § 79 SchUG kundzumachen. Bei einer ungeraden Anzahl der Prüfungskandidatinnen und Prüfungskandidaten kann eine Prüfungskandidatin oder ein Prüfungskandidat freiwillig ein weiteres Mal als Gesprächspartnerin oder Gesprächspartner am dialogischen Prüfungsteil teilnehmen. Die Leistungen dieser freiwilligen Gesprächsteilnahme sind nicht zu beurteilen. Andernfalls tritt im dialogischen Prüfungsteil eine von der Schulleitung zu bestimmende fachkundige Lehrperson an die Stelle der Gesprächspartnerin bzw. des Gesprächspartners.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40243969","since":"2022-05-03","amended_by":"BGBl. II Nr. 175/2022"} -->
+<!-- {"label":"§ 28","id":"NOR40253166","since":"2023-06-02","amended_by":"BGBl. II Nr. 160/2023"} -->
 
 **Themenbereiche der mündlichen Teilprüfungen**
 § 28. (1) Die Schulleiterin oder der Schulleiter hat für jedes Prüfungsgebiet der mündlichen Prüfung die jeweiligen Fachlehrerinnen und -lehrer und erforderlichenfalls weitere fachkundige Lehrerinnen und Lehrer zu einer Konferenz einzuberufen. Diese Lehrerinnen- und Lehrerkonferenz hat für jede Abschlussklasse oder -gruppe für jedes Prüfungsgebiet gemäß § 27 Abs. 1 pro Wochenstunde in der Oberstufe mindestens zwei und höchstens drei, jedoch insgesamt höchstens 18 Themenbereiche festzulegen und bis spätestens Ende November der letzten Schulstufe gemäß § 79 des Schulunterrichtsgesetzes kundzumachen..
@@ -327,7 +328,7 @@ stattzufinden. Wiederholungen haben innerhalb der letzten acht Wochen des Winter
 - 1. für „Instrumentalmusik und Gesang“ (Pflicht-, (schulautonomen) Frei- oder Wahlpflichtgegenstand) sowie „Bildnerisches Gestalten und Werkerziehung“ sechs Themenbereiche,
 (Anm.: Z 2 aufgehoben durch Art. I Z 4, BGBl. I Nr. 264/2017)
 - 3. für „Lebende Fremdsprache (dreijährig)“ und den (schulautonomen) Pflicht-, Frei- oder Wahlpflichtgegenstand Lebende Fremdsprache im Ausmaß von sechs bis neun Wochenstunden je acht bis zwölf Themenbereiche,
-- 3a. für „Religion“ je nach Lehrplan acht bis 18 Themenbereiche und
+- 3a. für „Religion“ oder „Ethik“ je nach Lehrplan acht bis 18 Themenbereiche und
 - 4. für „Lebende Fremdsprache (vierjährig)“, „Latein (vierjährig)“ sowie „Griechisch“ je 14 Themenbereiche.
 (Anm.: Z 5 aufgehoben durch Art. I Z 4, BGBl. I Nr. 264/2017)
 Wird ein einem Prüfungsgebiet entsprechender Unterrichtsgegenstand um einen von der Prüfungskandidatin oder vom Prüfungskandidaten besuchten „Wahlpflichtgegenstand zur Vertiefung und Erweiterung vom Schüler besuchter Pflichtgegenstände“ ergänzt, so ist die Anzahl der Themenbereiche aliquot zu den Stunden des Unterrichtsgegenstandes und des Wahlpflichtgegenstandes festzulegen.
@@ -425,7 +426,7 @@ zu erfolgen.
 (4) § 27 Abs. 1 Z 26, § 28 Abs. 2 Z 1 und § 29 Abs. 5 in der Fassung vor der Verordnung BGBl. II Nr. 264/2017 sind auf Reifeprüfungen bis zum Wirksamwerden des § 35 Abs. 5 Z 2 sowie auf die Wiederholung von solchen Prüfungen auch über den Zeitpunkt dieses Wirksamwerdens hinaus weiterhin anzuwenden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40243971","since":"2022-05-03","amended_by":"BGBl. II Nr. 175/2022"} -->
+<!-- {"label":"§ 35","id":"NOR40253167","since":"2023-06-02","amended_by":"BGBl. II Nr. 160/2023"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 35. (1) Diese Verordnung, die §§ 17 Abs. 1, 27 Abs. 1 Z 11, 28 Abs. 2 Z 3 und 4 sowie 34 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 264/2012, tritt mit 1. September 2012 in Kraft und ist abweichend von diesem Zeitpunkt
@@ -452,3 +453,4 @@ anzuwenden.
 - 1. § 2 Abs. 1 und 5, § 4 Abs. 2, § 5 Abs. 2 sowie § 6 Abs. 3 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
 - 2. § 18 Abs. 3 erster Satz und § 28 Abs. 2 Z 1 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf Reifeprüfungen mit Haupttermin ab 2022 Anwendung;
 - 3. § 27 Abs. 5, § 28 Abs. 4 und § 30 Abs. 4a treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf Reifeprüfungen mit Haupttermin ab dem Schuljahr 2022/23 Anwendung.
+(11) § 27 Abs. 1 Z 1a und Abs. 3 sowie § 28 Abs. 2 lit. 3a in der Fassung der Verordnung BGBl. II Nr. 160/2023 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
