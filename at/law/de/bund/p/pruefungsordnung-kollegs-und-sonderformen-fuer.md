@@ -181,11 +181,11 @@ An den höheren Schulen gemäß § 1 Z 2 und 5 sind nach Wahl der Prüfungskandi
 § 17. Die mündliche Prüfung findet an den in § 35 SchUG-BKV genannten Prüfungsterminen statt. Abweichend davon kann die mündliche Prüfung an Werkmeister- und Bauhandwerkerschulen für Berufstätige innerhalb der ersten sechs Wochen des der erstmaligen Zulassung folgenden Halbjahres und in den übrigen Terminen jeweils innerhalb der ersten sechs Wochen eines Halbjahres stattfinden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40243992","since":"2022-05-03","amended_by":"BGBl. II Nr. 175/2022"} -->
+<!-- {"label":"§ 18","id":"NOR40253182","since":"2023-06-02","amended_by":"BGBl. II Nr. 160/2023"} -->
 
 **Prüfungsgebiete der mündlichen Prüfung**
 § 18. (1) Die mündliche Prüfung umfasst mündliche Teilprüfungen gemäß dem 3. Abschnitt. Wenn im Rahmen der Klausurprüfung an höheren Schulen in einem der Prüfungsgebiete gemäß § 9 Abs. 1 keine Klausurarbeit abgelegt wurde, umfasst die mündliche Prüfung jedenfalls eine mündliche Teilprüfung in diesem Prüfungsgebiet.
-(2) Das Prüfungsgebiet „Religion“ oder ein einem Freigegenstand entsprechendes Prüfungsgebiet darf nur dann gewählt werden, wenn der dem Prüfungsgebiet entsprechende Unterrichtsgegenstand zumindest im letzten lehrplanmäßig vorgesehenen Semester besucht oder mittels Modulprüfungen (§ 23a SchUG-BKV) nachgewiesen wurde und über allenfalls nicht besuchte bzw. nicht mittels Modulprüfungen nachgewiesene Semester die erfolgreiche Ablegung einer Externistenprüfung nachgewiesen wird.
+(2) Das Prüfungsgebiet „Religion“ oder „Ethik“ oder ein einem Freigegenstand entsprechendes Prüfungsgebiet darf nur dann gewählt werden, wenn der dem Prüfungsgebiet entsprechende Unterrichtsgegenstand zumindest im letzten lehrplanmäßig vorgesehenen Semester besucht oder mittels Modulprüfungen (§ 23a SchUG-BKV) nachgewiesen wurde und über allenfalls nicht besuchte bzw. nicht mittels Modulprüfungen nachgewiesene Semester die erfolgreiche Ablegung einer Externistenprüfung nachgewiesen wird.
 (3) Die Festlegung einer alternativen Prüfungsform der mündlichen Prüfung für einzelne Klassen oder Sprachgruppen bei abschließenden Prüfungen gemäß § 2 Abs. 1 Z 1 und 2 in den Prüfungsgebieten „Englisch“, „Lebende Fremdsprache“, „Berufsbezogene Kommunikation in der lebenden Fremdsprache“ und „Berufsbezogene Kommunikation in der Fremdsprache“ erfolgt auf Antrag einer Lehrperson durch die Schulleitung nach Anhörung des Schulgemeinschaftsausschusses. Die Verordnung ist von der Schulleitung spätestens im den letzten beiden Semestern vorangehenden Semester zu erlassen und gemäß § 66 SchUG-BKV kundzumachen. Bei einer ungeraden Anzahl der Prüfungskandidatinnen und Prüfungskandidaten kann eine Prüfungskandidatin oder ein Prüfungskandidat freiwillig ein weiteres Mal als Gesprächspartnerin oder Gesprächspartner am dialogischen Prüfungsteil teilnehmen. Die Leistungen dieser freiwilligen Gesprächsteilnahme sind nicht zu beurteilen. Andernfalls tritt im dialogischen Prüfungsteil eine von der Schulleitung zu bestimmende fachkundige Lehrperson an die Stelle der Gesprächspartnerin bzw. des Gesprächspartners.
 
 ## § 19
@@ -238,7 +238,7 @@ An den höheren Schulen gemäß § 1 Z 2 und 5 sind nach Wahl der Prüfungskandi
 (2) Das Prüfungsgebiet „Fachtheorie“ gemäß Abs. 1 Z 3 umfasst einen oder zwei fachtheoretische Pflichtgegenstände (Zuteilungsgegenstände) im Gesamtausmaß von mindestens acht Semesterwochenstunden in den letzten vier Semestern, die von der Schulleiterin oder vom Schulleiter innerhalb der ersten drei Wochen nach Beginn jedes Halbjahres für die Prüfungen im folgenden Halbjahr durch Anschlag in der Schule bekannt zu machen sind.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40191036","since":"2016-09-01"} -->
+<!-- {"label":"§ 24","id":"NOR40253183","since":"2023-06-02","amended_by":"BGBl. II Nr. 160/2023"} -->
 
 **Mündliche Prüfung**
 § 24. (1) Die mündliche Prüfung umfasst:
@@ -247,7 +247,7 @@ An den höheren Schulen gemäß § 1 Z 2 und 5 sind nach Wahl der Prüfungskandi
 - 3. eine mündliche Teilprüfung im Prüfungsgebiet „Wahlfach“ (mit einem auf den Unterrichtsgegenstand gemäß Abs. 3 hinweisenden Zusatz).
 (2) Das Prüfungsgebiet „Schwerpunktfach“ gemäß Abs. 1 Z 2 umfasst einen oder zwei fachtheoretische Pflichtgegenstände (Zuteilungsgegenstände) im Gesamtausmaß von mindestens acht Semesterwochenstunden in den letzten vier Semestern, die von der Schulleiterin oder vom Schulleiter innerhalb der ersten drei Wochen nach Beginn jedes Halbjahres für die Prüfungen im folgenden Halbjahr durch Anschlag in der Schule bekannt zu machen sind.
 (3) Das Prüfungsgebiet „Wahlfach“ gemäß Abs. 1 Z 3 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten einen der nachstehend genannten lehrplanmäßig vorgesehenen Unterrichtsgegenstände:
-- 1. „Religion“ oder
+- 1. „Religion“ oder „Ethik“ oder
 - 2. „Wirtschaft und Recht“ oder
 - 3. „Unternehmensführung und Wirtschaftsrecht“ oder
 - 4. „Betriebswirtschaft und Projektmanagement“ oder
@@ -526,14 +526,14 @@ Wurde schulautonom kein Ausbildungsschwerpunkt gewählt, umfasst die Diplomarbei
 - 3. die Teilbereiche „Übungsfirma“ und „Case Studies“ des Pflichtgegenstandes „Business Training, Projektmanagement, Übungsfirma und Case Studies“.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40239782","since":"2021-12-04","amended_by":"BGBl. II Nr. 527/2021"} -->
+<!-- {"label":"§ 42","id":"NOR40253184","since":"2023-06-02","amended_by":"BGBl. II Nr. 160/2023"} -->
 
 **Mündliche Prüfung**
 § 42. (1) Die mündliche Prüfung umfasst
 - 1. wenn gemäß § 41 Abs. 1 Z 2 nur eine Klausurarbeit gewählt wurde, eine mündliche Teilprüfung in demjenigen Prüfungsgebiet, in welchem gemäß § 41 Abs. 1 Z 2 im Rahmen der Klausurprüfung keine Klausurarbeit abgelegt wurde, und
 - 2. eine mündliche Teilprüfung im Prüfungsgebiet „Schwerpunktfach: Betriebswirtschaftliches Kolloquium vertiefend aus …“ (mit Bezeichnung des Ausbildungsschwerpunktes, des gewählten Seminars, der gewählten Seminare, der Verbindlichen Übung, der Verbindlichen Übungen oder, falls weder ein Ausbildungsschwerpunkt noch ein Seminar noch eine Verbindliche Übung als Ergänzung oder Vertiefung der Pflichtgegenstände des Clusters „Entrepreneurship – Wirtschaft und Management“ gewählt wurde, mit der Bezeichnung „Allgemeiner Betriebswirtschaft“) und
 - 3. eine mündliche Teilprüfung nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten im Prüfungsgebiet
-  - a) „Religion“ oder
+  - a) „Religion“ oder „Ethik“ oder
   - b) „Kultur“ oder
   - c) „Geschichte und Internationale Wirtschafts- und Kulturräume“ oder
   - d) „Geografie und Internationale Wirtschafts- und Kulturräume“ (ausgenommen Aufbaulehrgang für Berufstätige) oder
@@ -586,14 +586,14 @@ Wurde schulautonom kein Ausbildungsschwerpunkt gewählt, umfasst die Diplomarbei
 - 3. die Teilbereiche „Übungsfirma“ und „Case Studies“ des Pflichtgegenstandes „Business Training, Projektmanagement, Übungsfirma und Case Studies“.
 
 ## § 42c
-<!-- {"label":"§ 42c","id":"NOR40239786","since":"2021-12-04","amended_by":"BGBl. II Nr. 527/2021"} -->
+<!-- {"label":"§ 42c","id":"NOR40253185","since":"2023-06-02","amended_by":"BGBl. II Nr. 160/2023"} -->
 
 **Mündliche Prüfung**
 § 42c. (1) Die mündliche Prüfung umfasst
 - 1. wenn gemäß § 42b Abs. 1 Z 2 nur eine Klausurarbeit gewählt wurde, eine mündliche Teilprüfung in demjenigen Prüfungsgebiet, in welchem gemäß § 42b Abs. 1 Z 2 im Rahmen der Klausurprüfung keine Klausurarbeit abgelegt wurde, und
 - 2. eine mündliche Teilprüfung im Prüfungsgebiet „Schwerpunktfach: Betriebswirtschaftliches Kolloquium vertiefend aus …“ (mit Bezeichnung des Pflichtgegenstandes oder der Pflichtgegenstände des Erweiterungsbereiches „Kommunikation und Medieninformatik“) und
 - 3. eine mündliche Teilprüfung nach Wahl der Prüfungskandidatin bzw. des Prüfungskandidaten im Prüfungsgebiet
-  - a) „Religion“ oder
+  - a) „Religion“ oder „Ethik“ oder
   - b) „Kultur“ oder
   - c) „Geschichte und Internationale Wirtschafts- und Kulturräume“ oder
   - d) „Geografie und Internationale Wirtschafts- und Kulturräume“ oder
@@ -1065,7 +1065,7 @@ finden auf abschließende Prüfungen bis zum Wirksamwerden dieser Verordnung gem
 (2) Wenn gemäß § 69 Abs. 9 Z 2 lit. b SchUG-BKV durch Verordnung des Bundesministers oder der Bundesministerin für Bildung das Wirksamwerden der §§ 33 bis 41 SchUG-BKV für einzelne Schulen für abschließende Prüfungen mit späterem Haupttermin als 2017 festgelegt wurde, ist die in Abs. 1 genannte Verordnung an den betreffenden Standorten bis zum festgelegten Zeitpunkt des Wirksamwerdens weiterhin anzuwenden.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40250519","since":"2023-01-03","amended_by":"BGBl. II Nr. 2/2023"} -->
+<!-- {"label":"§ 65","id":"NOR40253186","since":"2023-06-02","amended_by":"BGBl. II Nr. 160/2023"} -->
 
 **Inkrafttreten**
 § 65. (1) Diese Verordnung tritt
@@ -1085,6 +1085,7 @@ finden auf abschließende Prüfungen bis zum Wirksamwerden dieser Verordnung gem
 - 2. § 14 Abs. 3 erster Satz tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und findet abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit Haupttermin ab 2022 Anwendung;
 - 3. § 18 Abs. 3, § 19 Abs. 3 und § 21 Abs. 4a treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf Reife- und Diplomprüfungen sowie Diplomprüfungen mit Haupttermin ab dem Schuljahr 2022/23 Anwendung.
 (7) Das Inhaltsverzeichnis, § 7 Abs. 2, § 8 Abs. 1, § 17, der 1b. Unterabschnitt des 3. Abschnittes, die Überschrift des 2. Unterabschnittes des 3. Abschnittes, § 25 sowie § 26 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 2/2023 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf Abschlussprüfungen der Bauhandwerkerschulen für Berufstätige mit Haupttermin ab dem Schuljahr 2023/24 und im übrigen auf abschließende Prüfungen mit Haupttermin ab dem Schuljahr 2022/23 Anwendung.
+(8) § 18 Abs. 2, § 24 Abs. 3 Z 1, § 42 Abs. 1 Z 3 lit. a und § 42c Abs. 1 Z 3 lit. a in der Fassung der Verordnung BGBl. II Nr. 160/2023 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40191078","since":"2016-09-01"} -->
