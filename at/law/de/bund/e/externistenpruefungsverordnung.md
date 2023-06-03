@@ -13,12 +13,13 @@ language_status: "official"
 # Externistenprüfungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40202916","since":"2018-06-05","amended_by":"BGBl. II Nr. 112/2018"} -->
+<!-- {"label":"§ 1","id":"NOR40253235","since":"2023-06-03","amended_by":"BGBl. II Nr. 166/2023"} -->
 
 **Anwendungsbereich**
 § 1. (1) Diese Verordnung gilt für
 - 1. Externistenprüfungen über den Lehrstoff einzelner Unterrichtsgegenstände einer oder mehrerer Stufen einer Schulart (Form, Fachrichtung),
 - 2. Externistenprüfungen über einzelne Schulstufen einer Schulart (Form, Fachrichtung),
+- 2a. Externistenprüfungen über einzelne Schulstufen einer Schulart (Form, Fachrichtung) in Verbindung mit den § 11 Abs. 4 und 13 Abs. 3 des Schulpflichtgesetzes 1985, BGBl. Nr. 76/1985,
 - 3. Externistenprüfungen über eine Schulart (Form, Fachrichtung), sofern nicht Z 4 in Betracht kommt,
 - 4. Externistenprüfungen, die einer Reifeprüfung, einer Reife- und Diplomprüfung, einer Diplomprüfung oder einer Abschlußprüfung entsprechen (im folgenden Externistenreifeprüfung, Externistenreife- und Diplomprüfung, Externistendiplomprüfung oder Externistenabschlußprüfung genannt)
 im Bereich der vom Regelungsbereich des Schulunterrichtsgesetzes erfassten Schulen.
@@ -257,21 +258,22 @@ festzusetzen. Der oder die Vorsitzende der Prüfungskommission hat weiters die k
 (Anm.: Abs. 7 aufgehoben durch BGBl. II Nr. 230/2016)
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40102353","since":"2008-11-01","amended_by":"BGBl. II Nr. 385/2008"} -->
+<!-- {"label":"§ 16","id":"NOR40253240","since":"2023-06-03","amended_by":"BGBl. II Nr. 166/2023"} -->
 
 **Wiederholung einer Externistenprüfung**
 § 16. (1) Wenn ein Prüfungskandidat eine Externistenprüfung nicht besteht, so ist er von der Prüfungskommission zu einer Wiederholung dieser Prüfung zu einem frühesten Termin zuzulassen, der nicht weniger als zwei Monate und nicht mehr als vier Monate später liegt. Bei der Festlegung des Termines sind auf die bei der Prüfung festgestellten Mängel und die für die Beseitigung dieser Mängel erforderliche Zeit Bedacht zu nehmen. Sofern der neue Termin in die Hauptferien fiele, ist er so festzusetzen, daß er am Beginn des folgenden Schuljahres liegt.
-(2) Wenn der Prüfungskandidat auch die Wiederholung nicht besteht, ist er zu höchstens zwei weiteren Wiederholungen zuzulassen. Hinsichtlich der Termine sind die Bestimmungen des Abs. 1 anzuwenden.
+(1a) Wenn eine Prüfungskandidatin oder ein Prüfungskandidat eine Externistenprüfung gemäß § 1 Abs. 1 Z 2a nicht besteht, können die Prüfungskandidatin oder der Prüfungskandidat innerhalb von drei Tagen ab Zustellung der Entscheidung, dass die Externistenprüfung nicht bestanden worden ist, um Zulassung zur Wiederholung einer Externistenprüfung bei der Schule, an der die Prüfungskommission ihren Sitz hat, ansuchen. In diesem Fall ist die Prüfungskandidatin oder der Prüfungskandidat zu einer Wiederholung jener Prüfungsgebiete, welche negativ beurteilt wurden, von der Schulleitung oder einer von dieser zu bestimmenden Lehrperson als Vorsitzendem der Prüfungskommission zuzulassen. Abweichend von Abs. 1 ist der neue Termin jedenfalls innerhalb der ersten beiden Wochen des folgenden Schuljahres festzusetzen. Wird zudem ein Widerspruch gegen die Entscheidung, dass die Externistenprüfung nicht bestanden wurde, eingebracht, so gilt das Ansuchen als zurückgezogen, wenn dem Widerspruch stattgegeben wird.
+(2) Wenn der Prüfungskandidat auch die Wiederholung nicht besteht, ist er zu höchstens zwei weiteren Wiederholungen zuzulassen. Hinsichtlich der Termine sind die Bestimmungen des Abs. 1 anzuwenden. Diese Bestimmung gilt nicht für Prüfungskandidatinnen und -kandidaten, welche eine Externistenprüfung gemäß § 1 Abs. 1 Z 2a ablegen.
 (3) Bei der Wiederholung einer Externistenprüfung ist eine positiv beurteilte schriftliche Klausurarbeit nicht zu wiederholen.
 (4) Bei Externistenprüfungen gemäß § 1 Abs. 1 Z 4 sind auf die Hauptprüfung gemäß § 9 Abs. 2 und auf die Vorprüfung gemäß § 9 Abs. 4 anstelle der vorstehenden Absätze die diesbezüglichen Bestimmungen der Verordnung über jene Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung, Abschlußprüfung und Vorprüfung anzuwenden, der die Externistenprüfung entspricht.
 (Anm.: Abs. 5 aufgehoben durch BGBl. II Nr. 385/2008)
 (6) Wiederholungen von Externistenprüfungen können nur über den Lehrstoff eines geltenden Lehrplanes oder eines Lehrplanes abgelegt werden, der nicht länger als vier Jahre vor der Ablegung der Wiederholung außer Kraft getreten ist. Bei der Wiederholung von Externistenprüfungen über mehrere Schulstufen gilt die Frist von vier Jahren nur für die letzte Schulstufe und verlängert sich diese Frist für die vorhergehenden Schulstufen um den entsprechenden Zeitraum.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR12120568","since":"1979-09-01"} -->
+<!-- {"label":"§ 17","id":"NOR40253241","since":"2023-06-03","amended_by":"BGBl. II Nr. 166/2023"} -->
 
 **Verhinderung und Rücktritt des Prüfungskandidaten**
-§ 17. (1) Ist ein Prüfungskandidat an der Ablegung einer Externistenprüfung oder aus Teilen derselben verhindert, hat er – nach Möglichkeit vor dem festgesetzten Prüfungstermin – die Verhinderung bekanntzugeben und um einen neuen Termin bei der Prüfungskommission anzusuchen. Auf die Festsetzung des Termines ist § 10 anzuwenden.
+§ 17. (1) Ist ein Prüfungskandidat an der Ablegung einer Externistenprüfung oder aus Teilen derselben verhindert, hat er – nach Möglichkeit vor dem festgesetzten Prüfungstermin – die Verhinderung bekanntzugeben und um einen neuen Termin bei der Prüfungskommission anzusuchen. Auf die Festsetzung des Termines ist § 10 anzuwenden. Ist die Prüfungskandidatin oder der Prüfungskandidat an einer Wiederholung einer Externistenprüfung gemäß § 1 Abs. 1 Z 2a gerechtfertigt verhindert, so ist hinsichtlich der Festsetzung eines Termins ergänzend ein neuer Termin bis spätestens 30. November des Jahres der Ablegung der Externistenprüfung festzusetzen.
 (2) Bei einem Rücktritt von einer Externistenprüfung oder eines Teiles derselben ist Abs. 1 anzuwenden. Nach Entgegennahme der Aufgabenstellung ist ein Rücktritt nicht mehr zulässig. Die betreffende Prüfung ist zu beurteilen.
 
 ## § 18
@@ -360,7 +362,7 @@ Zusatzprüfung(en): ................. Beurteilung: ...........”
 § 25. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40227229","since":"2020-11-05","amended_by":"BGBl. II Nr. 465/2020"} -->
+<!-- {"label":"§ 26","id":"NOR40253242","since":"2023-06-03","amended_by":"BGBl. II Nr. 166/2023"} -->
 
 § 26. (1) § 1 Abs. 2 Z 8, § 2 Abs. 1 Z 5, § 3 Abs. 1 bis 10, § 6 Abs. 3 lit. b und c, § 9 Abs. 2, 3 und 4, § 20 Abs. 1 Z 3 und Abs. 14 sowie § 24 dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 643/1992 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (2) § 1 Abs. 2 und 5a, § 2 Abs. 1a und 2, § 2a, § 3 Abs. 6, 7, 9 und 9a, § 4 Abs. 1a, § 6 Abs. 1, 3, 4 und 6, § 7 Abs. 1, § 8 Abs. 1, § 9 Abs. 3, § 12 Abs. 1, § 16 Abs. 2, 5 und 6, § 20 Abs. 1, 3, 5, 9, 12, 18 und 19, § 23a sowie die Anlagen 1, 3, 4, 8, 11 und 12 dieser Verordnung jeweils in der Fassung der Verordnung BGBl. Nr. 671/1993 treten mit 1. September 1993 in Kraft.
@@ -380,6 +382,10 @@ Zusatzprüfung(en): ................. Beurteilung: ...........”
 - 1. § 2 Abs. 1 Z 4 lit. b sowie die Anlagen 2, 3 und 4 treten mit 1. September 2020 in Kraft;
 - 2. § 5 Abs. 3 Z 1 lit. a tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (8) § 19 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 465/2020 tritt mit Ablauf des Tages der Kundmachung dieser Verordnung im Bundesgesetzblatt in Kraft.
+(9) In der Fassung der Verordnung BGBl. II Nr. 166/2023 treten in Kraft:
+- 1. § 1 Abs. 1 Z 2a, § 16 Abs. 1a und 2 sowie § 17 Abs. 1 mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt;
+- 2. § 2 Abs. 1 Z 4 lit. a, Abs. 3 und 4, § 7 Abs. 2 sowie § 9 Abs. 3 Z 1 mit 1. September 2023;
+- 3. § 5 Abs. 2a mit 1. Jänner 2024.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR12120578","since":"1993-09-01","amended_by":"BGBl. Nr. 671/1993"} -->
