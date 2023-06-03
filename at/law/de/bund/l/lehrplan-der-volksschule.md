@@ -60,7 +60,7 @@ language_status: "official"
 (Anm.: Abs. 5 aufgehoben durch BGBl. II Nr. 135/2000)
 
 ## Art. 1 § 5
-<!-- {"label":"Art. 1 § 5","id":"NOR40250492","since":"2023-01-03","amended_by":"BGBl. II Nr. 1/2023"} -->
+<!-- {"label":"Art. 1 § 5","id":"NOR40253199","since":"2023-06-03","amended_by":"BGBl. II Nr. 163/2023"} -->
 
 § 5. (1) Artikel I § 4 Abs. 1 lit. f sowie die Änderungen der Anlagen A, B und C 1 dieser Verordnung durch die Verordnung BGBl. Nr. 528/1992 treten mit 1. September 1992 in Kraft.
 (2) Artikel I § 3, Artikel I § 4 sowie die Änderungen der Anlagen dieser Verordnung durch die Verordnung BGBl. Nr. 546/1993 treten mit 1. September 1993 in Kraft.
@@ -110,6 +110,7 @@ language_status: "official"
 (28) Die nachstehenden Bestimmungen dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 1/2023 treten wie folgt in Kraft:
 - 1. § 1, § 4 Abs. 1 lit. a und e sowie die Anlage A treten hinsichtlich der Vorschulstufe sowie der 1. Schulstufe mit 1. September 2023, hinsichtlich der 2. Schulstufe mit 1. September 2024, hinsichtlich der 3. Schulstufe mit 1. September 2025 und hinsichtlich der 4. Schulstufe mit 1. September 2026 in Kraft;
 - 2. Anlage A Erster Teil Z 4 tritt hinsichtlich der 5. Schulstufe mit 1. September 2023, hinsichtlich der 6. Schulstufe mit 1. September 2024 und hinsichtlich der weiteren Schulstufen jeweils mit 1. September der Folgejahre schulstufenweise aufsteigend in Kraft.
+(29) Der 5. und 8. Teil der Anlage C 1 sowie der 6. und 9. Teil der Anlagen C 2 und C 3 in der Fassung der Verordnung BGBl. II Nr. 163/2023 treten mit 1. September 2023 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40226167","since":"1963-06-29"} -->
