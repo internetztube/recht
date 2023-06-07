@@ -261,7 +261,7 @@ betraut.
 Mit Artikel 1, 2 und 3 dieses Bundesgesetzes wird die Richtlinie (EU) 2019/2161 zur Änderung der Richtlinien 93/13/EWG, 98/6/EG, 2005/29/EG und 2011/83/EU zur besseren Durchsetzung und Modernisierung der Verbraucherschutzvorschriften der Union, ABl. Nr. L 328 vom 18.12.2019 S. 7, umgesetzt.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40245517","since":"2022-07-20","amended_by":"BGBl. I Nr. 109/2022"} -->
+<!-- {"label":"Anl. 1","id":"NOR40245518","since":"2023-06-07","amended_by":"BGBl. I Nr. 109/2022"} -->
 
 **Anhang**
 **1. Richtlinien und Verordnungen gemäß § 3 Abs. 1 Z 1:**
@@ -282,7 +282,7 @@ Mit Artikel 1, 2 und 3 dieses Bundesgesetzes wird die Richtlinie (EU) 2019/2161 
 **2. Verordnungen gemäß § 3 Abs. 1 Z 2:**
 - a) Verordnung (EG) Nr. 261/2004 über eine gemeinsame Regelung für Ausgleichs- und Unterstützungsleistungen für Fluggäste im Falle der Nichtbeförderung und bei Annullierung oder großer Verspätung von Flügen und zur Aufhebung der Verordnung (EWG) Nr. 295/91, ABl. Nr. L 46 vom 17.02.2004 S. 1, in der Fassung der Berichtigung ABl. Nr. L 119 vom 07.05.2019 S. 202;
 - b) Verordnung (EG) Nr. 1107/2006 über die Rechte von behinderten Flugreisenden und Flugreisenden mit eingeschränkter Mobilität, ABl. Nr. L 204 vom 26.07.2006 S. 1, in der Fassung der Berichtigung ABl. Nr. L 26 vom 26.01.2013 S. 34;
-- c) Verordnung (EG) Nr. 1371/2007 über die Rechte und Pflichten der Fahrgäste im Eisenbahnverkehr, ABl. Nr. L 315 vom 03.12.2007 S. 14;
+- c) Verordnung (EU) 2021/782 über die Rechte und Pflichten der Fahrgäste im Eisenbahnverkehr, ABl. L 172 vom 17.05.2021 S. 1;
 - d) Verordnung (EU) Nr. 1177/2010 über die Fahrgastrechte im See- und Binnenschiffsverkehr und zur Änderung der Verordnung (EG) Nr. 2006/2004, ABl. Nr. L 334 vom 17.12.2010 S. 1;
 - e) Verordnung (EU) Nr. 181/2011 über die Fahrgastrechte im Kraftomnibusverkehr und zur Änderung der Verordnung (EG) Nr. 2006/2004, ABl. Nr. L 55 vom 28.02.2011 S. 1;
 **3. Richtlinien und Verordnungen gemäß § 3 Abs. 1 Z 3:**
