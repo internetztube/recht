@@ -334,7 +334,7 @@ Alle Bauteile, insbesondere Außen- und Trennbauteile sowie begehbare Flächen i
 Haustechnische Anlagen, ortsfeste Maschinen und technische Einrichtungen, bei deren Betrieb Schall übertragen wird oder Erschütterungen auftreten können, sind so einzubauen und aufzustellen, dass die Erfüllung der Anforderungen des § 31 Abs. 1 gewährleistet ist.
 
 ## § 34
-<!-- {"label":"§ 34","id":"LBG40025152","since":"2022-11-24","amended_by":"LGBl. Nr. 89/2022"} -->
+<!-- {"label":"§ 34","id":"LBG40025722","since":"2023-06-08","amended_by":"LGBl. Nr. 44/2023"} -->
 
 **6. Abschnitt**
 **Energieeinsparung und Wärmeschutz**
@@ -357,9 +357,12 @@ Für alle Nicht-Wohngebäude der Gebäudekategorien 1 bis 12 gemäß der OIB-Ric
 (6) Niedrigstenergiegebäude sind Gebäude, die eine sehr hohe, nach Anhang I der Richtlinie 2010/31/EU zu bestimmende Gesamtenergieeffizienz aufweisen. Der fast bei null liegende oder sehr geringe Energiebedarf wird nach Möglichkeit zu einem ganz wesentlichen Teil durch erneuerbare Energien gedeckt. Im Übrigen ist der in den Anlagen angeschlossene nationale Plan zu berücksichtigen.
 (7) Neubauten von konditionierten Gebäuden sind ab dem 1. Jänner 2021 (Datum der Bewilligung) als Niedrigstenergiegebäude auszuführen. Davon ausgenommen sind die von der Energieausweispflicht ausgenommenen Neubauten gemäß § 17 Abs. 2 und § 18 Abs. 2 des Burgenländischen Baugesetzes 1997, LGBl. Nr. 10/1998, in der Fassung des Gesetzes LGBl. Nr. 79/2013, und solche, bei denen die Kosten-Nutzen-Analyse über die wirtschaftliche Lebensdauer des Gebäudes negativ ausfällt.
 (8) Neubauten von konditionierten Gebäuden, die von Behörden als Eigentümer benutzt werden, sind ab dem 1. Jänner 2019 (Datum der Bewilligung) als Niedrigstenergiegebäude auszuführen. Davon ausgenommen sind die von der Energieausweispflicht ausgenommenen Neubauten gemäß § 17 Abs. 2 und § 18 Abs. 2 des Burgenländischen Baugesetzes 1997, LGBl. Nr. 10/1998, in der Fassung des Gesetzes LGBl. Nr. 79/2013, und solche, bei denen die Kosten-Nutzen-Analyse über die wirtschaftliche Lebensdauer des Gebäudes negativ ausfällt.
+(9) Bei Neubauten und größeren Renovierungen von Einfamilien-, Zweifamilien-, Mehrfamilien- und Reihenhäuser, sind bauliche sowie elektrotechnische Maßnahmen für das nachträgliche Anbringen von Sonnenkollektoren oder Photovoltaikanlagen vorzusehen.
+(10) Neubauten von Wohnhausanlagen im Sinne des § 40 Abs. 2 sind unter Einsatz von Photovoltaikanlagen auf Gebäudeoberflächen mit einer Nennleistung von mindestens 2 kWp je 100 m2 konditionierter Brutto-Grundfläche zu errichten.
+Die Verpflichtung zum Einsatz des oben genannten technischen Systems entfällt, wenn dadurch das Ortsbild beeinträchtigt wird oder der geplanten Ausführung andere Bauvorschriften bzw. sonstige Vorschriften des Bundes- oder Landesrechtes entgegenstehen. Auf Antrag hat die Behörde für einzelne Bauvorhaben von der Verpflichtung zum Einsatz der oben genannten technischen Systeme abzusehen, wenn ein solcher Einsatz aus technischen oder wirtschaftlichen Gründen nicht zweckmäßig ist. Diese Gründe sind im Antrag nachvollziehbar darzulegen.
 
 ## § 34a
-<!-- {"label":"§ 34a","id":"LBG40025153","since":"2022-11-24","amended_by":"LGBl. Nr. 89/2022"} -->
+<!-- {"label":"§ 34a","id":"LBG40025723","since":"2023-06-08","amended_by":"LGBl. Nr. 44/2023"} -->
 
 **§ 34a**
 **Energieausweisdatenbank**
@@ -370,6 +373,7 @@ Für alle Nicht-Wohngebäude der Gebäudekategorien 1 bis 12 gemäß der OIB-Ric
 (5) Die Landesregierung hat unter Berücksichtigung der Vorgaben nach Anhang II der Richtlinie 2010/31/EU, in der Fassung der Richtlinie 2018/844/EU, stichprobenartig die Energieausweise, die in der Energieausweisdatenbank registriert wurden, zu überprüfen. Die Aussteller von Energieausweisen und die Eigentümer der Gebäude oder Nutzungseinheiten, auf die sich der Energieausweis bezieht, haben den von der Landesregierung beauftragten Organen sowie den zugezogenen Sachverständigen auf Verlangen die zur Überprüfung der Energieausweise und den zugrunde liegenden Berichten erforderlichen Auskünfte zu erteilen.
 (6) Die Landesregierung kann mit der Überprüfung nach Abs. 5 geeignete und befugte Dritte als Dienstleister heranziehen.
 (7) Die in der Anlage 9 angeführten Indikatoren sind in der Energieausweisdatenbank zu registrieren.
+(8) Jeder Aussteller von Energieausweisen ist verpflichtet, zusätzlich zu den in der Anlage 9 angeführten Indikatoren, Berechnungen des Ökoindex OI3 basierend auf der IBO Richtwerte-Tabelle für Baumaterialien mit der Bezugsgrenze BG1 in die Energieausweisdatenbank einzugeben und zu registrieren.
 
 ## § 34b
 <!-- {"label":"§ 34b","id":"LBG40018835","since":"2017-04-07","amended_by":"LGBl. Nr. 17/2017"} -->
@@ -468,7 +472,7 @@ Für öffentliche Gebäude sowie Gaststätten udgl. ist eine dem Verwendungszwec
 (Anm.: entfallen mit LGBl. Nr. 72/2016)
 
 ## § 40
-<!-- {"label":"§ 40","id":"LBG40018246","since":"2016-10-25","amended_by":"LGBl. Nr. 72/2016"} -->
+<!-- {"label":"§ 40","id":"LBG40025724","since":"2023-06-08","amended_by":"LGBl. Nr. 44/2023"} -->
 
 **§ 40**
 **Wohngebäude und Wohnhausanlagen**
@@ -476,17 +480,28 @@ Für öffentliche Gebäude sowie Gaststätten udgl. ist eine dem Verwendungszwec
 (2) Für Wohnhausanlagen, die aus mindestens vier Wohnungen bestehen und sich auf ein oder mehrere Gebäude erstrecken, gelten folgende Mindestanforderungen:
 - 1. bei Wohnhausanlagen ist pro Wohnung mindestens eine Garage oder ein PKW-Abstellplatz vorzusehen;
 ab zehn PKW-Abstellplätzen ist für je 50 angefangene PKW-Abstellplätze (unter Einrechnung der Garagen) mindestens ein PKW-Abstellplatz für Personen mit Behinderungen vorzusehen;
-- 2. bei Wohnhausanlagen ab neun Wohnungen sind entsprechende Freiflächen für Erholungs- und Spielzwecke vorzusehen.
+- 2. bei Wohnhausanlagen ab neun Wohnungen sind entsprechende Freiflächen für Erholungs- und Spielzwecke vorzusehen;
+- 3. bei Wohnhausanlagen sind abschließbare, stufenlos oder mittels Rollhilfe zugängliche Abstellanlagen für Fahrräder in ausreichender Zahl je Wohneinheit herzustellen.
 
 ## § 40a
-<!-- {"label":"§ 40a","id":"LBG40023527","since":"2021-04-10","amended_by":"LGBl. Nr. 22/2021"} -->
+<!-- {"label":"§ 40a","id":"LBG40025725","since":"2023-06-08","amended_by":"LGBl. Nr. 44/2023"} -->
 
 **§ 40a**
 **Ladestationen für Elektrofahrzeuge**
-(1) Beim Neubau von Nicht-Wohngebäuden, die über mehr als zehn Stellplätze verfügen, sind für jeden zehnten Stellplatz mindestens ein Ladepunkt sowie für mindestens jeden fünften Stellplatz, Vorkehrungen für eine nachträgliche Installation von Ladestationen für Elektrofahrzeuge (zB Leerverrohrungen) vorzusehen. Dies gilt auch bei größeren Renovierungen von solchen Nicht-Wohngebäuden, sofern
+(1) Beim Neubau von Nicht-Wohngebäuden, die über mehr als zehn Stellplätze verfügen, sind für mindestens jeden fünften Stellplatz, Vorkehrungen für eine nachträgliche Installation von Ladestationen für Elektrofahrzeuge, bestehend aus Leerverrohrung in ausreichender Dimensionierung, Platzreserven für Stromzähler und Stromverteiler sowie gegebenenfalls ein Lastmanagement vorzusehen. Darüber hinaus sind folgende Vorkehrungen zu treffen:
+| Anzahl bewilligter Parkplätze | Mindestanzahl Ladepunkte | min. Gesamtleistung aller Ladepunkte | min. Leistung* erster Ladepunkt |
+| 10 bis 20 | 1 | 22 kW | 22 kW |
+| ab 20 bis 50 | 2 | 47 kW | 22 kW |
+| ab 50 bis 100 | 3 | 58 kW | 22 kW |
+| ab 100 bis 200 | 4 | 69 kW | 22 kW |
+| 200 bis 400 | 8 | 138 kW | 50 kW |
+| 400 | 12 | 182 kW | 50 kW |
+| *Es muss mindestens ein Ladepunkt mit der angegebenen Leistung ausgeführt werden. |
+Dies gilt auch bei größeren Renovierungen von solchen Nicht-Wohngebäuden, sofern
 - 1. sich die Stellplätze innerhalb des Gebäudes befinden oder an das Gebäude angrenzen und
 - 2. die Renovierungsmaßnahmen einen dieser Stellplätze oder die elektrische Infrastruktur des Gebäudes umfassen.
-(2) Beim Neubau von Wohngebäuden, die über Stellplätze verfügen, sind für jeden dieser Stellplätze, soweit dort nicht ohnehin entsprechende Elektroinstallationen errichtet werden, Vorkehrungen für eine nachträgliche Installation von Ladestationen für Elektrofahrzeuge (zB Leerverrohrungen) vorzusehen. Dies gilt auch bei größeren Renovierungen von solchen Wohngebäuden, sofern
+(2) Beim Neubau von Wohngebäuden, die über Stellplätze verfügen, sind für einen Stellplatz pro Wohneinheit, unabhängig von anders lautenden Stellplatzbestimmungen der Gemeinden, Vorkehrungen für eine nachträgliche Installation von Ladestationen für Elektrofahrzeuge, bestehend aus Leerverrohrung in ausreichender Dimensionierung, Platzreserven für Stromzähler und Stromverteiler sowie gegebenenfalls ein Lastmanagement vorzusehen.
+Dies gilt auch bei größeren Renovierungen von solchen Wohngebäuden, sofern
 - 1. sich die Stellplätze innerhalb des Gebäudes befinden oder an das Gebäude angrenzen und
 - 2. die Renovierungsmaßnahmen einen dieser Stellplätze oder die elektrische Infrastruktur des Gebäudes umfassen.
 
@@ -522,7 +537,7 @@ ab zehn PKW-Abstellplätzen ist für je 50 angefangene PKW-Abstellplätze (unter
 (5) Diese Novelle, LGBl. Nr. 22/2021, wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/EU über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, der Kommission notifiziert (Notifikationsnummer 2020/843/A).
 
 ## § 43
-<!-- {"label":"§ 43","id":"LBG40025154","since":"2022-11-24","amended_by":"LGBl. Nr. 89/2022"} -->
+<!-- {"label":"§ 43","id":"LBG40025726","since":"2023-06-08","amended_by":"LGBl. Nr. 44/2023"} -->
 
 **§ 43**
 **Inkrafttreten und Übergangsbestimmungen**
@@ -533,3 +548,4 @@ ab zehn PKW-Abstellplätzen ist für je 50 angefangene PKW-Abstellplätze (unter
 (5) §§ 34a, 34b, 40a und 42 Abs. 1 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 (6) § 24 Abs. 3, § 36 Abs. 1 und 4, § 40a sowie § 42 Abs. 1 und 5 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (7) § 34 Abs. 3, § 34a Abs. 5 und § 34c treten mit dem der Kundmachung folgenden Tag in Kraft.
+(8) § 34 Abs. 9 und 10, § 34a Abs. 8, § 40 Abs. 2 und § 40a treten mit dem der Kundmachung folgenden Tag in Kraft.
