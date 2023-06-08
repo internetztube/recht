@@ -1524,7 +1524,7 @@ Dieses Bundesgesetz kann nur auf Grund von Selbständigen Anträgen von Abgeordn
 § 108a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40245784","since":"2022-07-29","amended_by":"BGBl. I Nr. 141/2022"} -->
+<!-- {"label":"§ 109","id":"NOR40253335","since":"2023-06-08","amended_by":"BGBl. I Nr. 54/2023"} -->
 
 **§ 109**
 (1) Dieses Bundesgesetz tritt — mit Ausnahme des § 86 — mit 1. Oktober 1975 in Kraft; § 86 tritt mit 1. Juli 1976 in Kraft.
@@ -1540,6 +1540,8 @@ Dieses Bundesgesetz kann nur auf Grund von Selbständigen Anträgen von Abgeordn
 (11) § 32 Abs. 5, § 42 Abs. 1a zweiter Satz, § 49 Abs. 2a und § 74b Abs. 6 erster Satz sowie § 56 Abs. 1 und 2 der Anlage 1 zum Geschäftsordnungsgesetz 1975 in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2021 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 23b in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2021 tritt mit 1. August 2021 in Kraft.
 (12) § 29 Abs. 2, § 32b Abs. 2 bis 4, § 32c Abs. 2, § 32d Abs. 2 und 4 bis 11 sowie § 87 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 178/2021 treten mit 1. Dezember 2021 in Kraft.
 (13) § 8 Abs. 3 Z 5 und 6, § 29 Abs. 2 lit. i, § 31g, § 37a Abs. 1 (Anm.: offensichtlich gemeint § 37a Abs. 1a), § 87 Abs. 4, 4a und 4b sowie § 99 Abs. 2 und 3 in der Fassung des Art. 2 des Bundesgesetzes BGBl. I Nr. 141/2022 treten mit 1. Jänner 2023 in Kraft.
+(14) § 8 Abs. 3 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2023 tritt mit 15. Juni 2023 in Kraft. Gleichzeitig tritt § 8 Abs. 3 Z 6 außer Kraft.
+(15) § 8 Abs. 4 Z 2 und § 41a in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2023 treten mit 15. Juni 2023 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40232233","since":"2021-04-01","amended_by":"BGBl. I Nr. 63/2021"} -->
