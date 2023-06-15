@@ -93,11 +93,11 @@ language_status: "official"
 - 2. die Anwendung des Shapley’schen Verfahrens (§ 32 Abs. 2),
 - 3. die Erstellung einer Liste von Personen zur Wahl des Verfahrensrichters, des Verfahrensanwalts bzw. deren Stellvertreter gemäß § 7 Abs. 1 der Anlage 1: „Verfahrensordnung für parlamentarische Untersuchungsausschüsse“ (VO-UA),
 - 4. die Vorschläge an den Geschäftsordnungsausschuss zur Wahl des Verfahrensrichters, des Verfahrensanwalts bzw. deren Stellvertreter gemäß § 7 Abs. 2 VO-UA.
-- 5. die Erstellung einer Liste von Personen gemäß § 31g Abs. 1,
-- 6. die Ermächtigung des Präsidenten, ein öffentlich einsehbares Verzeichnis (Klubregister) zu führen, welches das Ergebnis der Konstituierung gemäß § 7 Abs. 4, den Namen des Klubs und die für die Klubs vertretungsbefugten Personen zu enthalten hat. Das Klubregister ist vom Präsidenten in geeigneter Weise im Internet zu veröffentlichen.
+- 5. die Erstellung einer Liste von Personen gemäß § 31g Abs. 1.
+(Anm.: Z 6 aufgehoben durch Z 1, BGBl. I Nr. 54/2023)
 (4) Ebenso bedürfen die Verfügungen des Präsidenten hinsichtlich
 - 1. der Liste der Abgeordneten (§ 14 Abs. 7),
-- 2. der Anzahl der Verlangen gemäß § 28b Abs. 4 und § 31c Abs. 13,
+- 2. der Anzahl der Verlangen gemäß § 28b Abs. 4, § 31c Abs. 13 und § 41a Abs. 1,
 - 3. der Redezeitbeschränkung (§ 57 Abs. 2 Z 2 und Abs. 3),
 - 4. der Redeordnung (§ 60 Abs. 8),
 - 5. des Zeitpunktes der Debatte gemäß § 81 Abs. 2,
