@@ -498,7 +498,7 @@ Ab 1. Jänner 2010 ermächtigte Stellen dürfen Geräte gemäß Anlage 2a Z 5 ni
 (16) Vorhandene Prüfnachweise gemäß Anlage 7 in der Fassung BGBl. II Nr. 65/2018 können für analoge und digitale Kontrollgeräte gemäß Verordnung (EWG) Nr. 3821/85 weiterhin bis 31. Dezember 2022 verwendet werden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40245315","since":"2022-07-01","amended_by":"BGBl. II Nr. 258/2022"} -->
+<!-- {"label":"§ 17","id":"NOR40253406","since":"2023-06-15","amended_by":"BGBl. II Nr. 181/2023"} -->
 
 **Inkrafttreten**
 § 17. (1) Diese Verordnung tritt mit Ablauf des Tages der Kundmachung, frühestens jedoch mit 1. März 1998 in Kraft.
@@ -524,6 +524,7 @@ Ab 1. Jänner 2010 ermächtigte Stellen dürfen Geräte gemäß Anlage 2a Z 5 ni
 - 1. § 1 Abs. 2, § 3 Abs. 3 und 4, § 5 Abs. 1 hinsichtlich des zweiten und des letzten Satzes, 2 und 2a, § 6 Abs. 4, § 7Abs. 2 Z 5, § 10 Abs. 4, § 11 Abs. 1, 2, 2a, 2b, 3, 3a, 3b, 5, 6 und 7, § 12 Abs. 2, § 15 Abs. 2, § 16 Abs. 16, Anlage 2a, Anlage 5, Anlage 6a und Anlage 7 jeweils in der Fassung der Verordnung BGBl. II Nr. 258/2022 mit Ablauf des Tages der Kundmachung der genannten Verordnung;
 - 2. § 5 Abs. 1 hinsichtlich des dritten und des vierten Satzes und Anlage 6 jeweils in der Fassung der Verordnung BGBl. II Nr. 258/2022 am 2. Februar 2023;
 - 3. § 8 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 258/2022 am 1. Jänner 2023.
+(11) Anlage 6a in der Fassung der Verordnung BGBl. II Nr. 181/2023 tritt mit Ablauf des Tages der Kundmachung der genannten Verordnung in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40100088","since":"2008-10-01","amended_by":"BGBl. II Nr. 240/2008"} -->
@@ -1805,11 +1806,28 @@ Dieser Katalog enthält die häufigsten Mängel und ihre Zuordnung in eine der M
 | nicht vorgelegt | VM |
 
 ## Anl. 6a
-<!-- {"label":"Anl. 6a","id":"NOR40148740","since":"2013-03-08","amended_by":"BGBl. II Nr. 70/2013"} -->
+<!-- {"label":"Anl. 6a","id":"NOR40253407","since":"2023-06-15","amended_by":"BGBl. II Nr. 181/2023"} -->
 
 **Anlage 6a**
 **MUSTER FÜR EINEN BERICHT ÜBER EINE TECHNISCHE UNTERWEGSKONTROLLE MIT EINER CHECKLISTE DER PRÜFPUNKTE**
-(Anm.: Anlage 6a ist als PDF dokumentiert.)
+(Anm.: Anlage 6a ist als PDF dokumentiert
+Die Novelle BGBl. II Nr. 181/2023 konnte nicht eingearbeitet werden und lautet:
+„1. In der Anlage 6a, Punkt 6. lautet lit. (g):
+- „(g) □ T1b(a) ( 40 km/h)“
+2. Der Anlage 6a, Punkt 6. werden folgende lit. (h) bis (m) angefügt:
+- „(h) □ T2b(a) ( 40 km/h)
+- (i) □ T3b(a) ( 40 km/h)
+- (j) □ T4.1b(a) ( 40 km/h)
+- (k) □ T4.2b(a) ( 40 km/h)
+- (l) □ T4.3b(a) ( 40 km/h)
+- (m) Andere Fahrzeugklassen (Bitte angeben)“
+3. In der Anlage 6a, Anmerkung lauten lit. (a) bis (f):
+- „(a) Fahrzeugklasse gemäß Artikel 2 der Richtlinie 2014/47/EU.
+- (b) Anzahl der Sitze einschließlich Fahrersitz (Punkt S. 1 im Fahrzeugschein).
+- (c) Soweit diese Daten vorliegen.
+- (d) „Kontrolliert“ bedeutet, dass mindestens einer der in Anhang II oder III der Richtlinie 2014/47/EU aufgeführten Positionen dieser Gruppe Gegenstand einer Überprüfung war und keine oder nur geringe Mängel festgestellt wurden.
+- (e) Nicht vorschriftsmäßige Positionen mit erheblichen oder gefährlichen Mängeln.
+- (f) Prüfverfahren und Mängelbewertung gemäß Anhang II oder III der Richtlinie 2014/47/EU.“.“)
 
 ## Anl. 7
 <!-- {"label":"Anl. 7","id":"NOR40245318","since":"2022-07-01","amended_by":"BGBl. II Nr. 258/2022"} -->
