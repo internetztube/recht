@@ -39,11 +39,12 @@ language_status: "official"
 (2) Zur Sicherstellung der Einhaltung dieser Grundsätze ist vor der Erlassung neuer oder geänderter Rechtsvorschriften gemäß § 2 Abs. 1 eine Verhältnismäßigkeitsprüfung nach den Bestimmungen dieses Bundesgesetzes durchzuführen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40232562","since":"2021-04-14"} -->
+<!-- {"label":"§ 4","id":"NOR40253078","since":"2023-06-15","amended_by":"BGBl. I Nr. 56/2023"} -->
 
 **Verpflichtete Organe**
 § 4. (1) Die Verhältnismäßigkeitsprüfung ist von dem jeweils zuständigen Bundesminister, der jeweils zuständigen Bundesministerin bzw. der gegebenenfalls zuständigen Bundesregierung vor Erlassung einer Verordnung oder der Einbringung eines Gesetzesantrags in den Nationalrat durchzuführen. Wenn Gesetzesvorschläge von der Bundesregierung gemäß Art. 41 Abs. 1 BVG als Regierungsvorlagen dem Nationalrat zur parlamentarischen Behandlung vorgelegt werden, hat das zuständige Organ die Verhältnismäßigkeitsprüfung bereits vor Einbringung in den Ministerrat durchzuführen.
-(2) Sind andere Organe als der Nationalrat, eine Bundesministerin, ein Bundesminister oder die Bundesregierung ermächtigt, Rechtsvorschriften gemäß § 2 Abs. 1 zu erlassen, so obliegt ihnen die Durchführung der Verhältnismäßigkeitsprüfung.
+(2) (Verfassungsbestimmung) Bei Gesetzesvorschlägen gemäß Art. 41 Abs. 1 und 2 BVG mit Ausnahme von Regierungsvorlagen, hinsichtlich derer bereits eine Verhältnismäßigkeitsprüfung gemäß Abs. 1 durchgeführt wurde und die im Nationalrat nicht geändert werden, obliegt die Durchführung der Verhältnismäßigkeitsprüfung dem Präsidenten bzw. der Präsidentin des Nationalrates nach Maßgabe des Bundesgesetzes über die Geschäftsordnung des Nationalrates. Der Präsident bzw. die Präsidentin des Nationalrates kann dabei das jeweils sachlich zuständige Bundesministerium beiziehen. Nähere Bestimmungen trifft das Bundesgesetz über die Geschäftsordnung des Nationalrates.
+(3) Sind andere Organe als der Nationalrat, eine Bundesministerin, ein Bundesminister oder die Bundesregierung ermächtigt, Rechtsvorschriften gemäß § 2 Abs. 1 zu erlassen, so obliegt ihnen die Durchführung der Verhältnismäßigkeitsprüfung.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40232563","since":"2021-04-14"} -->
@@ -70,29 +71,33 @@ language_status: "official"
 (2) Die Verhältnismäßigkeitsprüfung ist unter Berücksichtigung der in § 5 festgelegten Anforderungen nach dem in der Anlage angeführten Prüfschema durchzuführen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40232565","since":"2021-04-14"} -->
+<!-- {"label":"§ 7","id":"NOR40253079","since":"2023-06-15","amended_by":"BGBl. I Nr. 56/2023"} -->
 
 **Begutachtungsverfahren**
-§ 7. Die verpflichteten Organe im Sinne des § 4 haben den Entwurf der Rechtsvorschriften gemäß § 2 Abs. 1 einschließlich der Erläuterungen und der Verhältnismäßigkeitsprüfung gemäß § 6 vor der Erlassung einem allgemeinen Begutachtungsverfahren zu unterziehen. Der Entwurf samt Erläuterungen und Verhältnismäßigkeitsprüfung ist im Rahmen des Begutachtungsverfahrens für jedermann zugänglich zu veröffentlichen und es ist eine allgemeine Möglichkeit zur Stellungnahme zu geben.
+§ 7. Die verpflichteten Organe im Sinne des § 4 Abs. 1 und 3 haben den Entwurf der Rechtsvorschriften gemäß § 2 Abs. 1 einschließlich der Erläuterungen und der Verhältnismäßigkeitsprüfung gemäß § 6 vor der Erlassung einem allgemeinen Begutachtungsverfahren zu unterziehen. Der Entwurf samt Erläuterungen und Verhältnismäßigkeitsprüfung ist im Rahmen des Begutachtungsverfahrens für jedermann zugänglich zu veröffentlichen und es ist eine allgemeine Möglichkeit zur Stellungnahme zu geben.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40232566","since":"2021-04-14"} -->
+<!-- {"label":"§ 8","id":"NOR40253080","since":"2023-06-15","amended_by":"BGBl. I Nr. 56/2023"} -->
 
 **Überwachung**
-§ 8. (1) Nach der Erlassung von Vorschriften gemäß § 2 Abs. 1 haben die verpflichteten Organe im Sinne des § 4 deren Übereinstimmung mit dem Grundsatz der Verhältnismäßigkeit im Sinne des § 3 Abs. 1 Z 1 zu überwachen sowie Entwicklungen, die nach der Erlassung der betreffenden Vorschriften eingetreten sind, Rechnung zu tragen.
+§ 8. (1) Nach der Erlassung von Vorschriften gemäß § 2 Abs. 1 haben die verpflichteten Organe im Sinne des § 4 Abs. 1 und 3 deren Übereinstimmung mit dem Grundsatz der Verhältnismäßigkeit im Sinne des § 3 Abs. 1 Z 1 zu überwachen sowie Entwicklungen, die nach der Erlassung der betreffenden Vorschriften eingetreten sind, Rechnung zu tragen. Im Falle des § 4 Abs. 2 obliegt dies dem Bundesminister bzw. der Bundesministerin, in dessen bzw. deren Wirkungsbereich die jeweilige Angelegenheit nach dem Bundesministeriengesetz 1986, BGBl. Nr. 76/1986, in der jeweils geltenden Fassung, oder nach besonderen Vollziehungsvorschriften in den Materiengesetzen fällt.
 (2) Bei der Überwachung gemäß Abs. 1 ist auf Relevanz, auf inhaltliche Konsistenz, auf Verständlichkeit, auf Nachvollziehbarkeit, auf Vergleichbarkeit und auf Überprüfbarkeit zu achten.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40232567","since":"2021-04-14"} -->
+<!-- {"label":"§ 9","id":"NOR40253081","since":"2023-06-15","amended_by":"BGBl. I Nr. 56/2023"} -->
 
 **Vollziehung**
-§ 9. Mit der Vollziehung dieses Bundesgesetzes ist der oder die nach dem Bundesministeriengesetz 1986, BGBl. Nr. 76/1986, in der jeweils geltenden Fassung, bzw. der oder die nach besonderen Vollziehungsvorschriften in den Materiengesetzen jeweils zuständige Bundesminister oder jeweils zuständige Bundesministerin oder gegebenenfalls die Bundesregierung betraut.
+§ 9. (1) Mit der Vollziehung dieses Bundesgesetzes ist der oder die nach dem Bundesministeriengesetz 1986, BGBl. Nr. 76/1986, in der jeweils geltenden Fassung, bzw. der oder die nach besonderen Vollziehungsvorschriften in den Materiengesetzen jeweils zuständige Bundesminister oder jeweils zuständige Bundesministerin oder gegebenenfalls die Bundesregierung betraut.
+(2) (Verfassungsbestimmung) Mit der Vollziehung des § 4 Abs. 2 ist der Präsident bzw. die Präsidentin des Nationalrates betraut.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40232568","since":"2021-04-14"} -->
+<!-- {"label":"§ 10","id":"NOR40253082","since":"2023-06-15","amended_by":"BGBl. I Nr. 56/2023"} -->
 
 **Inkrafttreten**
-§ 10. Dieses Bundesgesetz tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+§ 10. (1) Dieses Bundesgesetz tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(2) In der Fassung des Bundesgesetzes BGBl. I Nr. 56/2023 treten in Kraft:
+- 1. § 4 Abs. 3, § 7, § 8 Abs. 1 und § 9 Abs. 1 mit 15. Juni 2023;
+- 2. (Verfassungsbestimmung) § 4 Abs. 2 und § 9 Abs. 2 mit 15. Juni 2023.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40232569","since":"2021-04-14"} -->
