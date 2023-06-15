@@ -83,7 +83,7 @@ language_status: "official"
 (4) Die Ergebnisse der Konstituierung eines Klubs sowie Veränderungen derselben sind dem Präsidenten unverzüglich schriftlich mitzuteilen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40245779","since":"2023-01-01","amended_by":"BGBl. I Nr. 141/2022"} -->
+<!-- {"label":"§ 8","id":"NOR40253334","since":"2023-06-15","amended_by":"BGBl. I Nr. 54/2023"} -->
 
 **§ 8**
 (1) Die Präsidenten und die Obmänner der Klubs bilden die Präsidialkonferenz. Die Obmänner der Klubs können sich vertreten lassen.
@@ -740,6 +740,17 @@ in Österreich gewählte Mitglieder des Europäischen Parlaments mit beratender 
 (10) Auf die in den Ausschüssen vorzunehmenden Wahlen sind die Bestimmungen des Abs. 9 sinngemäß anzuwenden. Bei Stimmengleichheit ist zunächst eine zweite Wahl vorzunehmen. Ergibt sich auch nach einem zweiten Wahlgang keine Mehrheit, so entscheidet das Los.
 (11) Eine namentliche Abstimmung wird auf Anordnung des Obmannes oder auf Verlangen von einem Fünftel der vom Nationalrat festgesetzten Anzahl der Ausschußmitglieder vorgenommen. Vor Beginn der Abstimmung hat der Obmann die Namen der Stimmberechtigten festzustellen und bekanntzugeben. Das Ergebnis einer namentlichen Abstimmung ist sowohl im Amtlichen Protokoll über die Ausschußsitzung als auch im schriftlichen Bericht des Ausschusses an den Nationalrat festzuhalten.
 (12) Auf die Vertagung der Verhandlung, tatsächliche Berichtigungen, die Debatte und Abstimmung über Anträge zur Geschäftsbehandlung, die Reihenfolge der Abstimmungen sowie den Ruf zur Sache und zur Ordnung finden die für die Sitzungen des Nationalrates geltenden Bestimmungen sinngemäß Anwendung.
+
+## § 41a
+<!-- {"label":"§ 41a","id":"NOR40253333","since":"2023-06-15","amended_by":"BGBl. I Nr. 53/2023"} -->
+
+§ 41a. (1) Beantragt der Ausschuss als Ergebnis seiner Verhandlungen, der Nationalrat wolle einem Gesetzesvorschlag gemäß § 69 Abs. 1 oder 2 die verfassungsmäßige Zustimmung erteilen, so hat der Präsident des Nationalrates eine Verhältnismäßigkeitsprüfung nach dem Verhältnismäßigkeitsprüfungs-Gesetz, BGBl. I Nr. 67/2021, durchzuführen, wenn
+- 1. der Ausschuss dies auf Vorschlag des Obmannes oder auf schriftlichen Antrag eines Ausschussmitgliedes beschließt, oder
+- 2. ein Klub dies verlangt.
+Wie viele Verlangen von einem Klub gemäß Z 2 eingebracht werden können, verfügt der Präsident nach Beratung in der Präsidialkonferenz, wobei jedem Klub in einem Jahr mindestens ein solches Verlangen zusteht.
+(2) Die Frist für die Durchführung einer Verhältnismäßigkeitsprüfung gemäß Abs. 1 beträgt längstens acht Tage – Samstage, Sonn- und Feiertage nicht eingerechnet –, sofern der Ausschuss nicht eine andere Frist beschließt.
+(3) Der Präsident hat das Ergebnis einer Verhältnismäßigkeitsprüfung auf der Website des Parlaments zu veröffentlichen.
+(4) Abs. 1 bis 3 gelten nicht für Gesetzesvorschläge, die als Vorlagen der Bundesregierung an den Nationalrat gelangen, sofern bereits eine Verhältnismäßigkeitsprüfung nach § 4 Abs. 1 Verhältnismäßigkeitsprüfungs-Gesetz durchgeführt wurde und nicht ein Abänderungs- oder Zusatzantrag gemäß § 41 Abs. 8 beschlossen wird.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40232229","since":"2021-04-01","amended_by":"BGBl. I Nr. 63/2021"} -->
