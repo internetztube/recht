@@ -66,13 +66,19 @@ language_status: "official"
 - 8. Kooperationen mit Bildungseinrichtungen und anderen Rechtsträgern nach diesem Bundesgesetz und Rechtsträgern gemäß entsprechender Landesgesetze.
 (4) Spenden sind spätestens vier Monate nach Erhalt dem Spender rückzuerstatten. Wenn das nicht möglich ist, sind Spenden unverzüglich an Einrichtungen weiterzuleiten, die mildtätigen oder wissenschaftlichen Zwecken dienen.
 
+## § 5b
+<!-- {"label":"§ 5b","id":"NOR40253084","since":"2023-06-15","amended_by":"BGBl. I Nr. 57/2023"} -->
+
+§ 5b. Der Präsident des Nationalrates hat ein öffentlich einsehbares Verzeichnis (Klubregister) zu führen, das die Namen der parlamentarischen Klubs und die für diese vertretungsbefugten Personen enthält. Die parlamentarischen Klubs haben dem Präsidenten des Nationalrates die hiezu erforderlichen Informationen zur Verfügung zu stellen. Das Klubregister ist in geeigneter Weise im Internet zu veröffentlichen.
+
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40245721","since":"2022-07-29","amended_by":"BGBl. I Nr. 142/2022"} -->
+<!-- {"label":"§ 6","id":"NOR40253083","since":"2023-06-15","amended_by":"BGBl. I Nr. 57/2023"} -->
 
 § 6. (1) Die §§ 1 bis 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2008 treten mit 28. Oktober 2008 in Kraft. Die §§ 2a, 4a, 5a und 5b treten mit 28. Oktober 2008 außer Kraft.
 (2) § 2 Abs. 1, § 3 und § 4 in der Fassung des Bundesgesetzblattes BGBl. I Nr. 65/2015 treten mit 12. Februar 2015 in Kraft.
 (3) § 4a in der Fassung des Bundesgesetzblattes BGBl. I Nr. 56/2019 tritt mit 1. November 2019 in Kraft.
 (4) § 5a idF BGBl. I Nr. 142/2022 tritt mit 1. Jänner 2023 in Kraft.
+(5) § 5b in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2023 tritt mit 15. Juni 2023 in Kraft.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40102466","since":"2008-10-28","amended_by":"BGBl. I Nr. 139/2008"} -->
