@@ -144,6 +144,12 @@ nachzuweisen.
 (4) Abs. 2 und 3 gelten nicht, soweit gemäß § 8 Abs. 5 Passgesetz 1992 für Minderjährige etwas anderes vorgesehen ist.
 (5) Der Zeitpunkt gemäß § 25 Abs. 11 in Verbindung mit § 3 Abs. 8 Passgesetz 1992, BGBl. Nr. 839, in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2009, wird mit 30. März 2009 festgelegt.
 
+## § 14a
+<!-- {"label":"§ 14a","id":"NOR40253452","since":"2023-06-16","amended_by":"BGBl. II Nr. 184/2023"} -->
+
+**Reisepässe mit sechsstelliger Zugangsnummer**
+§ 14a. Der in § 25 Abs. 21 erster Satz des Passgesetzes 1992 festgelegte Zeitpunkt wird auf 1. Dezember 2023 verschoben.
+
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40236416","since":"2021-08-02","amended_by":"BGBl. II Nr. 325/2021"} -->
 
@@ -157,7 +163,7 @@ nachzuweisen.
 § 16. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf alle Geschlechter in gleicher Weise.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40236418","since":"2021-07-21","amended_by":"BGBl. II Nr. 325/2021"} -->
+<!-- {"label":"§ 17","id":"NOR40253451","since":"2023-06-16","amended_by":"BGBl. II Nr. 184/2023"} -->
 
 **In-Kraft-Treten**
 § 17. (1) Diese Verordnung tritt mit 16. Juni 2006 in Kraft.
@@ -165,3 +171,4 @@ nachzuweisen.
 (3) Die §§ 1 Abs. 1a und 2 Abs. 1, die Überschrift des § 3 sowie die §§ 3 Abs. 1 und 4 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 480/2010 treten mit 1. Jänner 2011 in Kraft.
 (4) § 5 Abs. 2 Z 4 in der Fassung der Verordnung BGBl. II Nr. 209/2018 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (5) § 3 Abs. 1, § 4 Abs. 2 und 6, § 5 Abs. 1, § 6 samt Überschrift, § 15 sowie § 16 in der Fassung der Verordnung BGBl. II Nr. 325/2021 treten mit 2. August 2021 in Kraft.
+(6) Der Titel, die Promulgationsklausel sowie § 14a samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 184/2023treten mit Ablauf des Tages der Kundmachung in Kraft.
