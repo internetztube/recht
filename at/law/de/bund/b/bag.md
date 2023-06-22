@@ -1042,8 +1042,28 @@ sind Geld- und Ersatzfreiheitsstrafen gegen diese Personen zu verhängen. Der Ge
 - 3. Voraussetzung für die Zulassung zur Lehrabschlussprüfung gemäß § 23 Abs. 5 ist der Nachweis der für die Ausübung der Zahnärztlichen Assistenz erforderlichen Qualifikation; § 23 Abs. 7 und 9 ist nicht anzuwenden.
 - 4. Dem Bundes-Berufsausbildungsbeirat gemäß § 31 gehören zwei vom Bundesminister für Gesundheit zu bestellende Mitglieder mit beratender Stimme an.
 
+## § 35b
+<!-- {"label":"§ 35b","id":"NOR40253104","since":"2023-06-22","amended_by":"BGBl. I Nr. 62/2023"} -->
+
+**Lehrberufe in den Pflegeassistenzberufen**
+§ 35b. (1) Für Lehrberufe, mit deren Abschluss die Berufsberechtigung zur Pflegeassistenz oder zur Pflegefachassistenz verbunden sind, gelten besondere Bestimmungen gemäß den nachstehenden Absätzen.
+(2) § 2 Abs. 8 und 9, § 8c, § 23 Abs. 5, 6, 7, 9 und 10, § 27, § 27a, § 29, § 29h Abs. 2, § 30 und § 30b sind nicht anzuwenden.
+(3) In Verfahren gemäß § 3a ist ein vom Landeshauptmann zu nominierender Sachverständiger für die Pflegeausbildung, der über einen Qualifikationsnachweis in der allgemeinen Gesundheits- und Krankenpflege mit Spezialisierung Lehraufgaben gemäß § 17 Abs. 1 Z 2 des Gesundheits- und Krankenpflegegesetzes – GuKG, BGBl I Nr. 108/1997, in der jeweils geltenden Fassung, verfügt, ergänzend beizuziehen. Bescheide gemäß § 3a sind dem Landeshauptmann zur Kenntnis zu bringen. Der Landeshauptmann hat zur Sicherung der Ausbildungsqualität eine Prüfung gemäß § 2 Abs. 6a bei Vorliegen begründeter Hinweise anzuordnen.
+(4) Verordnungen gemäß § 6 Abs. 6 und §§ 7, 8, 8a, 24, 27b und 29h Abs. 1 sind hinsichtlich jener Bestimmungen, die sich auf Lehrberufe in den Pflegeassistenzberufen beziehen, im Einvernehmen mit dem für das Gesundheitswesen zuständigen Bundesminister zu erlassen.
+(5) In Verordnungen gemäß den §§ 8, 8a und 24 sind insbesondere Bestimmungen
+- 1. zum Schutz der auszubildenden Personen betreffend praktischer Ausbildungsmaßnahmen vor Vollendung des 17. Lebensjahres,
+- 2. über die Qualifikationsanforderungen an Ausbilderinnen und Ausbilder sowie an weitere mit der Ausbildung der Lehrlinge betraute Personen gemäß § 8 Abs. 5 unter Berücksichtigung des Verhältnisses der Zahl der Lehrlinge zur Zahl der im Betrieb beschäftigten und mit ihrer Ausbildung betrauten Ausbilderinnen und Ausbilder gemäß § 8 Abs. 12,
+- 3. über die einzuhaltenden Ausbildungsgrundsätze,
+- 4. über die zu vermittelnden Fachbereiche und
+- 5. über den für die Ausübung des jeweiligen Pflegeassistenzberufs notwendigen Kompetenzerwerb und die zu erwerbenden Qualifikationen
+festzulegen.
+(6) Die Lehrlingsstelle hat die Eintragung des Lehrvertrags gemäß § 20 Abs. 3 zu verweigern, wenn der Lehrling nicht die Voraussetzungen der für die Berufsausübung erforderlichen gesundheitlichen Eignung und Vertrauenswürdigkeit erfüllt. Zur Prüfung ist § 85 Abs. 1 Z 2 des Gesundheits- und Krankenpflegegesetzes – GuKG, BGBl I Nr. 108/1997, in der jeweils geltenden Fassung, heranzuziehen.
+(7) Der oder die Vorsitzende der Prüfungskommission gemäß § 22 hat dem gehobenen Dienst für Gesundheits- und Krankenpflege anzugehören und über die Spezialisierung Lehraufgaben (§ 17 Abs. 1 Z 2 GuKG) sowie über eine mindestens zweijährige der Qualifikation entsprechende Berufserfahrung zu verfügen. Der oder die Vorsitzende wird vom Landeshauptmann benannt und vom Leiter oder von der Leiterin der Lehrlingsstelle bestellt. Ein weiteres Mitglied der Prüfungskommission muss dem gehobenen Dienst für Gesundheits- und Krankenpflege angehören und über eine mindestens zweijährige der Qualifikation entsprechende Berufserfahrung verfügen.
+(8) Die Lehrlingsstelle hat der zur Lehrabschlussprüfung antretenden Person nach Ablegung der Lehrabschlussprüfung ein Prüfungszeugnis auszustellen, das den in § 86 des Gesundheits- und Krankenpflegegesetzes – GuKG, BGBl I Nr. 108/1997, in der jeweils geltenden Fassung, festgelegten Anforderungen an Qualifikationsnachweise in den Pflegeassistenzberufen entspricht.
+(9) Dem Bundes-Berufsausbildungsbeirat gemäß § 31 gehören zwei vom für das Gesundheitswesen zuständigen Bundesminister zu bestellende Mitglieder mit beratender Stimme an, sofern die Behandlung von Verordnungen oder die Fassung von Beschlüssen betreffend Pflegeassistenzberufe auf der Tagesordnung stehen. Beschlüsse betreffend die Pflegeassistenzberufe, die ohne Einladung dieser beiden Mitglieder zu den entsprechenden Sitzungen des Bundes-Berufsausbildungsbeirates gefasst werden, sind wegen Nichtigkeit aufzuheben.
+
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40248383","since":"2022-12-07","amended_by":"BGBl. I Nr. 185/2022"} -->
+<!-- {"label":"§ 36","id":"NOR40253103","since":"2023-06-22","amended_by":"BGBl. I Nr. 62/2023"} -->
 
 **Inkrafttreten**
 § 36. (1) Dieses Bundesgesetz tritt hinsichtlich seiner Stammfassung, BGBl. Nr. 142/1969, und der Fassungen durch die Novellen durch die Bundesgesetze BGBl. Nr. 22/1974 (§ 162 Abs. 1 Z 5), 399/1974 (Art. IV), 475/1974, 232/1978, 381/1986, 536/1986 (Art. VII), 617/1987 (Art. I), 23/1993, 256/1993 (Art. 17), BGBl. I Nr. 67/1997 und BGBl. I Nr. 100/1998 zu den sich aus diesen Bundesgesetzen ergebenden Zeitpunkten in Kraft. § 8b, § 13 Abs. 2 lit. j und Abs. 6, § 15 Abs. 1 und 2, § 18 Abs. 1, § 27 Abs. 4 und § 35 in der Fassung des Bundesgesetzes BGBl. I Nr. 83/2000 treten mit 1. September 2000 in Kraft. § 32 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2001 tritt mit 1. Jänner 2002 in Kraft. § 2 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2002 tritt mit dem auf die Kundmachung dieses Gesetzes folgenden Monatsersten in Kraft.
@@ -1065,6 +1085,7 @@ sind Geld- und Ersatzfreiheitsstrafen gegen diese Personen zu verhängen. Der Ge
 (15) § 13 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2021 tritt mit 1. Juli 2021 in Kraft.
 (16) § 13 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2022 tritt mit 1. Juli 2022 in Kraft.
 (17) § 19c Abs. 2 und 8, § 19e, § 31c samt Überschrift sowie § 35 in der Fassung des Budgetbegleitgesetzes 2023, BGBl. I Nr. 185/2022, treten mit 1. Jänner 2023 in Kraft. Gleichzeitig treten § 19d Abs. 4 und § 19g Abs. 4 außer Kraft.
+(18) § 35b in der Fassung des BGBl. I Nr. 62/2023 tritt mit dem der Kundmachung folgendem Tag in Kraft.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"NOR12160797","since":"1978-08-01"} -->
