@@ -971,7 +971,7 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ erse
 § 97. (Anm.: Änderung des IESG)
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40243582","since":"2022-04-15","amended_by":"BGBl. I Nr. 61/2022"} -->
+<!-- {"label":"§ 98","id":"NOR40253143","since":"2023-06-22","amended_by":"BGBl. I Nr. 60/2023"} -->
 
 **FÜNFTES HAUPTSTÜCK**
 **Schluß- und Übergangsbestimmungen**
@@ -1010,6 +1010,7 @@ in Kraft. Der IV. Abschnitt des Zweiten Hauptstücks tritt mit Ablauf des 30. Se
 (29) § 67 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 86/2013 tritt mit 1. Jänner 2014 in Kraft.
 (30) § 50 Abs. 1 Z 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2016 tritt mit 1. Jänner 2017 in Kraft.
 (31) Die §§ 65 Abs. 1 Z 8, 83 und 89 Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2022 treten mit 1. Mai 2022 in Kraft. § 89 Abs. 4 und 5 sind auf Verfahren anzuwenden, in denen die Klage nach dem 30. April 2022 eingebracht wird. § 13 Abs. 3 tritt mit 30. April 2022 außer Kraft.
+(32) § 5e in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2023 tritt mit 1. August 2023 in Kraft und ist auf Verfahren anzuwenden, in denen die Klage nach dem 31. Juli 2023 eingebracht wird.
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR12011354","since":"1987-01-01"} -->
@@ -1081,6 +1082,14 @@ Sprengel des jeweiligen Schiedsgerichts der Sozialversicherung haben.
 - 7. hinsichtlich des § 99 Z 2 lit. e der Bundesminister für Gesundheit und Umweltschutz im Einvernehmen mit dem Bundesminister für Justiz;
 - 8. hinsichtlich des § 99 Z 2 lit. f der Bundesminister für Handel, Gewerbe und Industrie im Einvernehmen mit dem Bundesminister für Justiz;
 - 9. hinsichtlich aller übrigen Bestimmungen der Bundesminister für Justiz.
+
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR40253144","since":"2023-06-22"} -->
+
+**Artikel 3**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 60/2023 zu § 5e, BGBl. Nr. 104/1985)**
+Mit diesem Bundesgesetz wird die Richtlinie (EU) 2019/2121 zur Änderung der Richtlinie (EU) 2017/1132 in Bezug auf grenzüberschreitende Umwandlungen, Verschmelzungen und Spaltungen, ABl. Nr. L 321 vom 12.12.2019 S. 1, umgesetzt.
 
 ## Art. 3 § 2
 <!-- {"label":"Art. 3 § 2","id":"NOR12160081","since":"1993-01-15"} -->
