@@ -2843,7 +2843,7 @@ zu erfolgen hat.
 § 263. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 264
-<!-- {"label":"§ 264","id":"NOR40245728","since":"2022-07-28","amended_by":"BGBl. I Nr. 115/2022"} -->
+<!-- {"label":"§ 264","id":"NOR40253141","since":"2023-06-22","amended_by":"BGBl. I Nr. 60/2023"} -->
 
 **IX. Teil**
 **Wirksamkeitsbeginn und Vollziehung**
@@ -2897,6 +2897,7 @@ zu erfolgen hat.
 (35) §§ 26 Abs. 1 bis 3, 27 Abs. 1 bis 3, 28 Abs. 1 bis 3, 49 Abs. 1, § 52 Abs. 1, 149, 158 Abs. 1 Z 4 und 5 sowie 164 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 170/2020 treten mit 1. Jänner 2021 in Kraft.
 (36) § 97 Abs. 1 Z 27 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2021 tritt mit 1. April 2021 in Kraft.
 (37) § 92a Abs. 3 und § 105 Abs. 3 Z 1 lit. g) in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2022 treten mit 1. Juli 2022 in Kraft.
+(38) § 113 Abs. 2 Z 13 und 14, Abs. 4 Z 12 und 13, Abs. 5 Z 12 und 13, § 218 Abs. 3a, die Überschrift des VIII. Teiles, die Bezeichnung und Überschrift des 1. Hauptstückes des VIII. Teiles, § 258 Abs. 1 Einleitungsteil, Abs. 1 Z 1 und Abs. 3, § 259 Abs. 1 und 2, § 261 Abs. 1 und 3, § 262 samt Überschrift, die Bestimmungen des 2. und 3. Hauptstückes des VIII. Teiles sowie die Paragraphenbezeichnungen der §§ 271 und 272 in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2023 treten mit 1. August 2023 in Kraft.
 _________________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen
 
@@ -2914,6 +2915,14 @@ Durch dieses Bundesgesetz wird die Richtlinie 2003/41/EG des Europäischen Parla
 **Ersetzung eines Begriffs**
 **(Anm.: aus BGBl. Nr. 394/1986, zu BGBl. Nr. 22/1974)**
 In den §§ 46, 66, 67, 68, 71, 74, 76, 77, 78, 128, 131a und 131e des Arbeitsverfassungsgesetzes wird der Begriff „Obmann“„ durch den Begriff „Vorsitzender“ ersetzt. Wird eine Frau in diese Funktion gewählt, so trägt sie die Bezeichnung „Vorsitzende“.
+
+## Art. 3
+<!-- {"label":"Art. 3","id":"NOR40253140","since":"2023-06-22"} -->
+
+**Artikel 3**
+**Umsetzungshinweis**
+(Anm.: aus BGBl. I Nr. 60/2023 zu den §§ 113, 218, 258, 259 und 261 – 271, BGBl. Nr. 22/1974)
+Mit diesem Bundesgesetz wird die Richtlinie (EU) 2019/2121 zur Änderung der Richtlinie (EU) 2017/1132 in Bezug auf grenzüberschreitende Umwandlungen, Verschmelzungen und Spaltungen, ABl. Nr. L 321 vom 12.12.2019 S. 1, umgesetzt.
 
 ## Art. 79
 <!-- {"label":"Art. 79","id":"NOR40113050","since":"2009-12-31"} -->
