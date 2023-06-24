@@ -13,17 +13,17 @@ language_status: "official"
 # Rebsortenverordnung 2018
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40205536","since":"2018-07-24"} -->
+<!-- {"label":"§ 1","id":"NOR40253644","since":"2023-06-24","amended_by":"BGBl. II Nr. 191/2023"} -->
 
 § 1. Für die Erzeugung von Qualitätswein oder Qualitätswein besonderer Reife und Leseart (Prädikatswein) sowie von Landwein dürfen folgende Rebsorten verwendet werden:
-- 1. Weißweinrebsorten: Blütenmuskateller, Bouvier, Chardonnay (Morillon), Frühroter Veltliner (Malvasier), Furmint, Goldburger, Goldmuskateller, Grauer Burgunder (Grauburgunder, Pinot Gris, Ruländer), Grüner Veltliner (Weißgipfler), Jubiläumsrebe, Müller-Thurgau (Rivaner), Muscaris, Muskateller (in der „Spielart“ Gelber Muskateller oder Roter Muskateller), Muskat-Ottonel, Neuburger, Roter Veltliner, Rotgipfler, Sauvignon Blanc, Scheurebe (Sämling 88), Souvignier gris, Sylvaner (Grüner Sylvaner), Traminer (in der „Spielart“ Gewürztraminer oder Roter Traminer und in der „Spielart“ Gelber Traminer), Weißer Burgunder (Weißburgunder, Pinot Blanc, Klevner), Riesling (in der „Spielart“ Weißer Riesling oder Rheinriesling und in der „Spielart“ Roter Riesling), Welschriesling, Zierfandler (Spätrot);
+- 1. Weißweinrebsorten: Blütenmuskateller, Bouvier, Chardonnay (Morillon), Frühroter Veltliner (Malvasier), Furmint, Goldburger, Goldmuskateller, Grauer Burgunder (Grauburgunder, Pinot Gris, Ruländer), Grüner Veltliner (Weißgipfler), Jubiläumsrebe, Müller-Thurgau (Rivaner), Muscaris, Muskateller (in der „Spielart“ Gelber Muskateller oder Roter Muskateller), Muskat-Ottonel (Muscato), Neuburger, Roter Veltliner, Rotgipfler, Sauvignon Blanc, Scheurebe (Sämling 88), Souvignier gris, Sylvaner (Grüner Sylvaner), Traminer (in der „Spielart“ Gewürztraminer oder Roter Traminer und in der „Spielart“ Gelber Traminer), Weißer Burgunder (Weißburgunder, Pinot Blanc, Klevner), Riesling (in der „Spielart“ Weißer Riesling oder Rheinriesling und in der „Spielart“ Roter Riesling), Welschriesling, Zierfandler (Spätrot);
 - 2. Rotweinrebsorten: Blauburger, Blauer Burgunder (Blauer Spätburgunder, Blauburgunder, Pinot Noir), Blauer Portugieser, Blauer Wildbacher, Blaufränkisch (Frankovka), Cabernet Franc, Cabernet Sauvignon, Merlot, Rathay, Roesler, Rosenmuskateller, St. Laurent, Syrah (Shiraz), Zweigelt (Blauer Zweigelt, Rotburger).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40241631","since":"2022-01-27","amended_by":"BGBl. II Nr. 30/2022"} -->
+<!-- {"label":"§ 2","id":"NOR40253645","since":"2023-06-24","amended_by":"BGBl. II Nr. 191/2023"} -->
 
 § 2. Für die Erzeugung von Wein ohne geschützte Ursprungsbezeichnung oder geografische Angabe mit Rebsorten- oder Jahrgangsbezeichnung dürfen zusätzlich zu den in § 8 Abs. 2 des Weingesetzes 2009, BGBl. I Nr. 111/2009 genannten Rebsorten folgende Rebsorten verwendet werden:
-- 1. Weißweinrebsorten: Bronner, Cabernet blanc, Donauriesling, Donauveltliner und Johanniter; Solaris jedoch ausschließlich für Weine, die aus im Weinbaugebiet Bergland geernteten Trauben hergestellt werden;
+- 1. Weißweinrebsorten: Bronner, Cabernet blanc, Donauriesling, Donauveltliner, Johanniter und Orangetraube; Solaris jedoch ausschließlich für Weine, die aus in der Weinbauregion Bergland geernteten Trauben hergestellt werden;
 - 2. Rotweinrebsorten: Cabernet Jura, Pinot Nova, Regent.
 
 ## § 3
