@@ -18,7 +18,7 @@ language_status: "official"
 § 1. Das Weinbaugebiet Vulkanland Steiermark entspricht den politischen Bezirken Südoststeiermark, Hartberg/Fürstenfeld, Weiz, sowie den Gemeinden des Bezirkes Leibnitz links der Mur.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40209752","since":"2018-11-30"} -->
+<!-- {"label":"§ 2","id":"NOR40253633","since":"2023-06-24","amended_by":"BGBl. II Nr. 191/2023"} -->
 
 § 2. Wein darf unter der Bezeichnung „DAC“ in Verbindung mit der Angabe des Weinbaugebietes Vulkanland Steiermark („Gebietswein“) in Verkehr gebracht werden, wenn er den Anforderungen für Qualitätswein sowie folgenden Anforderungen entspricht:
 - 1. Der Wein muss ausschließlich aus handgelesenen Trauben bereitet worden sein, die im Weinbaugebiet Vulkanland Steiermark geerntet wurden.
@@ -27,7 +27,7 @@ language_status: "official"
 - 4. Die Bezeichnung „Vulkanland Steiermark DAC“ ist auf dem Hauptetikett (Etikett mit sämtlichen verpflichtend anzuführenden Angaben) und dem Vorderetikett verpflichtend anzugeben.
 - 5. Die Angabe des Weinbaugebietes „Steiermark“ ist nicht zulässig.
 - 6. Die Angabe des Erntejahres ist verpflichtend.
-- 7. Es dürfen nur folgende Rebsorten verwendet werden: Welschriesling, Weißburgunder, Morillon, Grauburgunder, Riesling, Gelber Muskateller, Sauvignon blanc, Traminer und Verschnitte daraus.
+- 7. Es dürfen nur folgende Rebsorten verwendet werden: Welschriesling, Weißburgunder, Morillon, Grauburgunder, Riesling, Muskateller, Sauvignon blanc, Traminer und Verschnitte daraus.
 - 8. Der Antrag zur Erlangung der staatlichen Prüfnummer darf nicht vor dem 15. Jänner des auf die Ernte folgenden Jahres, bei Welschriesling nicht vor dem 1. Dezember des Erntejahres, erfolgen.
 - 9. Der Wein darf nicht vor dem 1. März des auf die Ernte folgenden Jahres verkauft werden; ausgenommen davon sind Weine der Rebsorte Welschriesling.
 - 10. Der Gehalt an unvergorenem Zucker hat höchstens 4,0 g/l zu betragen, sowie für Weine der Rebsorten Riesling und Traminer der Bezeichnung „trocken“ zu entsprechen.

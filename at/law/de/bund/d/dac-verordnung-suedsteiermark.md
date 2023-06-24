@@ -18,7 +18,7 @@ language_status: "official"
 § 1. Das Weinbaugebiet Südsteiermark DAC entspricht dem politischen Bezirk Leibnitz ohne die Gemeindegebiete links der Mur.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40209740","since":"2018-11-30"} -->
+<!-- {"label":"§ 2","id":"NOR40253631","since":"2023-06-24","amended_by":"BGBl. II Nr. 191/2023"} -->
 
 § 2. Wein darf unter der Bezeichnung „DAC“ in Verbindung mit der Angabe des Weinbaugebietes Südsteiermark („Gebietswein“) in Verkehr gebracht werden, wenn er den Anforderungen für Qualitätswein sowie folgenden Anforderungen entspricht:
 - 1. Der Wein muss ausschließlich aus handgelesenen Trauben bereitet worden sein, die im Weinbaugebiet Südsteiermark geerntet wurden.
@@ -27,7 +27,7 @@ language_status: "official"
 - 4. Die Bezeichnung „Südsteiermark DAC“ ist auf dem Hauptetikett (Etikett mit sämtlichen verpflichtend anzuführenden Angaben) und dem Vorderetikett verpflichtend anzugeben, wobei „DAC“ in kleineren Schriftzeichen anzugeben ist als „Südsteiermark“.
 - 5. Die Angabe des Weinbaugebietes „Steiermark“ ist nicht zulässig.
 - 6. Die Angabe des Erntejahres ist verpflichtend.
-- 7. Es dürfen nur folgende Rebsorten verwendet werden: Welschriesling, Weißburgunder, Morillon, Grauburgunder, Riesling, Gelber Muskateller, Sauvignon blanc, Traminer sowie Verschnitte daraus.
+- 7. Es dürfen nur folgende Rebsorten verwendet werden: Welschriesling, Weißburgunder, Morillon, Grauburgunder, Riesling, Muskateller, Sauvignon blanc, Traminer sowie Verschnitte daraus.
 - 8. Der Antrag zur Erlangung der staatlichen Prüfnummer darf nicht vor dem 15. Jänner des auf die Ernte folgenden Jahres, bei Welschriesling nicht vor dem 1. Dezember des Erntejahres, erfolgen.
 - 9. Der Wein darf nicht vor dem 1. März des auf die Ernte folgenden Jahres verkauft werden; ausgenommen davon sind Weine der Rebsorte Welschriesling.
 - 10. Der Gehalt an unvergorenem Zucker hat höchstens 4,0 g/l zu betragen, sowie für Weine der Rebsorten Riesling und Traminer der Bezeichnung „trocken“ zu entsprechen.
@@ -96,7 +96,7 @@ language_status: "official"
 (3) Mit Inkrafttreten dieser Verordnung tritt § 1 Z 3 der Großlagenverordnung 2018, BGBl. II Nr. 184/2018, außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40241672","since":"2022-01-27","amended_by":"BGBl. II Nr. 30/2022"} -->
+<!-- {"label":"Anl. 1","id":"NOR40253632","since":"2023-06-24","amended_by":"BGBl. II Nr. 191/2023"} -->
 
 **Anhang**
 **Ortsübergreifende Gemeinden im Weinbaugebiet Südsteiermark DAC**
@@ -105,13 +105,13 @@ Im politischen Bezirk Leibnitz die Gemeinden St. Andrä-Höch, St. Nikolai im Sa
 Leitsorten: Sauvignon blanc, Riesling
 **Eichberg:**
 Im politischen Bezirk Leibnitz die Gemeinden: Arnfels mit den Katastralgemeinden Arnfels und Maltschach, Leutschach an der Weinstraße mit den Katastralgemeinden Eichberg-Trautenburg und Kranach, von der Gemeinde St. Johann/Saggautal die Katastralgemeinden Eichberg-Arnfels und St. Johann/Saggautal, von der Gemeinde Großklein die Katastralgemeinden Oberfahrenbach, Nestelberg b. Großklein, Mattelsberg und Nestelbach und von der Gemeinde Heimschuh die Weinbauflächen rechts der Sulm
-Leitsorten: Sauvignon blanc, Gelber Muskateller
+Leitsorten: Sauvignon blanc, Muskateller
 **Leutschach:**
 Im politischen Bezirk Leibnitz die Gemeinde Leutschach an der Weinstraße mit Ausnahme der Katastralgemeinden Kranach und Eichberg-Trautenburg
-Leitsorten: Sauvignon blanc, Gelber Muskateller
+Leitsorten: Sauvignon blanc, Muskateller
 **Gamlitz:**
 Im politischen Bezirk Leibnitz die Gemeinde Gamlitz mit Ausnahme der Katastralgemeinde Sulz, von der Gemeinde Ehrenhausen an der Weinstraße die Katastralgemeinde Unterlupitscheni und von den Gemeinden Leibnitz und Wagna die Weinbauflächen rechts der Sulm
-Leitsorten: Sauvignon blanc, Gelber Muskateller
+Leitsorten: Sauvignon blanc, Muskateller
 **Ehrenhausen:**
 Im politischen Bezirk Leibnitz die Gemeinde Ehrenhausen an der Weinstraße mit Ausnahme der Katastralgemeinde Unterlupitscheni, von der Gemeinde Gamlitz die Katastralgemeinde Sulz und von der Gemeinde Straß in der Steiermark die Weinbauflächen rechts der Mur
 Leitsorten: Sauvignon blanc, Morillon

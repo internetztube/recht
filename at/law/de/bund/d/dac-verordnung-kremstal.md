@@ -13,7 +13,7 @@ language_status: "official"
 # DAC-Verordnung „Kremstal“
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40241630","since":"2022-01-27","amended_by":"BGBl. II Nr. 30/2022"} -->
+<!-- {"label":"§ 1","id":"NOR40253627","since":"2023-06-24","amended_by":"BGBl. II Nr. 191/2023"} -->
 
 § 1. Wein kann unter der Bezeichnung „DAC“ oder „Districtus Austriae Controllatus“ in Verbindung mit der Angabe des Weinbaugebietes Kremstal in Verkehr gebracht werden, wenn er den Anforderungen für Qualitätswein sowie folgenden Anforderungen entspricht:
 - 1. Der Wein muss aus Trauben bereitet worden sein, die im Weinbaugebiet Kremstal geerntet wurden.
@@ -30,7 +30,7 @@ language_status: "official"
 - 12. Die Angabe einer weiteren Verkehrsbezeichnung, außer „Qualitätswein“, ist unzulässig (insbesondere Verkehrsbezeichnungen wie „Kabinett“ oder „Spätlese“). Die Bezeichnungen „DAC“ oder „Districtus Austriae Controllatus“ sind auf dem Etikett in unmittelbarem Zusammenhang mit dem Weinbaugebiet Kremstal und in Schriftzeichen anzugeben, die höchstens halb so groß sind wie die für die Angabe „Kremstal“ verwendeten. Die Bezeichnung „Kremstal“ ist auf demEtikett, das nicht sämtliche verpflichtenden Angaben enthalten muss (Vorderetikett, sofern ein Rückenetikett vorhanden ist) anzuführen, allenfalls auch ohne den Zusatz „DAC“.
 - 13. Die Angabe der Weinbauregion und des Weinbaugebietes „Niederösterreich“ sind unzulässig.
 - 14. Die Angabe des Erntejahres ist verpflichtend.
-- 15. Der vorhandene Alkoholgehalt ist am Etikett bei Kremstal DAC und Kremstal DAC mit Ortsangabe gem. Anhang mit mindestens 12,0 % vol., bei Kremstal DAC mit Ortsangabe gem. Anhang und Riedenbezeichnung mit mindestens 12,5 % vol. und bei Kremstal DAC Reserve mit mindestens 13,0 % vol. anzugeben.
+- 15. Der vorhandene Alkoholgehalt ist am Etikett bei Kremstal DAC und Kremstal DAC mit Ortsangabe gem. Anhang mit mindestens 12,0 % vol., bei Kremstal DAC mit Ortsangabe gem. Anhang und Riedenbezeichnung mit mindestens 12,5 % vol. und bei Kremstal DAC Reserve mit mindestens 13,0 % vol. anzugeben. Ab dem Jahrgang 2023 ist der vorhandene Alkoholgehalt am Etikett bei Kremstal DAC mit mindestens 11,5 % vol., bei Kremstal DAC mit Ortsangabe mit mindestens 12,0 % vol., bei Kremstal DAC mit Ortsangabe und Riedenbezeichnung mit mindestens 12,5 % vol. und bei Kremstal DAC Reserve mit mindestens 13,0 % vol. anzugeben.
 - 16. Die Verwendung der Zusatzbezeichnung „Reserve“ ist unter folgenden Bedingungen möglich: die Bezeichnung „Reserve“ ist auf dem Etikett in unmittelbarem Zusammenhang mit „Kremstal“ und in Schriftzeichen anzugeben, die gleich groß oder kleiner sind als die für die Angabe „Kremstal“ verwendeten; die Bezeichnung „Kremstal Reserve“ ist auf dem Vorderetikett anzuführen; allenfalls auch ohne den Zusatz „DAC“.
 
 ## § 2
