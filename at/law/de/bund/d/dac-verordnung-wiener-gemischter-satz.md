@@ -26,10 +26,26 @@ language_status: "official"
 (Anm.: Z 8 aufgehoben durch BGBl. II Nr. 30/2022)
 - 9. Er darf nicht vor dem 1. Dezember des Erntejahres an den Endverbraucher abgegeben werden.
 
-## § 2
-<!-- {"label":"§ 2","id":"NOR40154418","since":"2013-08-13"} -->
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR40253624","since":"2023-06-24","amended_by":"BGBl. II Nr. 191/2023"} -->
 
-§ 2. Wein darf unter der Bezeichnung „Wiener Gemischter Satz DAC“ oder „Wiener Gemischter Satz Districtus Austriae Controllatus“ mit einer kleineren geographischen Angabe als „Wien“ in Verkehr gebracht werden, wenn er den Bedingungen des § 1 entspricht. Abweichend davon ist der vorhandene Alkoholgehalt mit mindestens 12,5 % vol. am Etikett anzugeben und muss der Wein nicht der Geschmacksangabe „trocken“ entsprechen. Er darf nicht vor dem ersten März des auf die Ernte folgenden Jahres an den Endverbraucher abgegeben werden.
+§ 1a. Im Sinne dieser Verordnung bezeichnet der Begriff
+- 1. „Schauetikett“ ein Etikett, das nicht sämtliche verpflichtende Angaben gemäß Art. 119 der Verordnung (EU) Nr. 1308/2013 über eine gemeinsame Marktorganisation für landwirtschaftliche Erzeugnisse und zur Aufhebung der Verordnungen (EWG) Nr. 922/72, (EWG) Nr. 234/79, (EG) Nr. 1037/2001 und (EG) Nr. 1234/2007, ABl. Nr. L 347 vom 20.12.2013 S. 671, enthält, und
+- 2. „Hauptetikett“ das Etikett, das sämtliche verpflichtende Angaben gemäß Art. 119 der Verordnung (EU) Nr. 1308/2013 enthält.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40253622","since":"2023-06-24","amended_by":"BGBl. II Nr. 191/2023"} -->
+
+§ 2.
+„(2) Die Namen der Gemeindeteile lauten:
+- 1. Nußberg: Für Weine, welche aus Trauben von Weingärten, die in den Katastralgemeinden Nußdorf und Heiligenstadt gelegen sind, gewonnen wurden.
+- 2. Grinzing: Für Weine, welche aus Trauben von Weingärten, die in der Katastralgemeinde Grinzing gelegen sind, gewonnen wurden.
+- 3. Sievering: Für Weine, welche aus Trauben von Weingärten, die in den Katastralgemeinden Obersievering und Untersievering gelegen sind, gewonnen wurden.
+- 4. Neustift: Für Weine, welche aus Trauben von Weingärten, die in den Katastralgemeinden Neustift und Salmannsdorf gelegen sind, gewonnen wurden.
+- 5. Maurerberg: Für Weine, welche aus Trauben von Weingärten, die in den Katastralgemeinden Mauer, Kalksburg, Rodaun und Liesing gelegen sind, gewonnen wurden. Wahlweise ist auch die Angabe „Mauer“ möglich.
+- 6. Oberlaa: Für Weine, welche aus Trauben von Weingärten, die in der Katastralgemeinde Oberlaa Stadt gelegen sind, gewonnen wurden.
+- 7. Bisamberg: Für Weine, welche aus Trauben von Weingärten, die in den Katastralgemeinden Strebersdorf, Stammersdorf und Groß-Jedlersdorf gelegen sind, gewonnen wurden. Wahlweise ist auch die Angabe „Bisamberg-Stammersdorf“ möglich, wenn die Trauben von Weingärten stammen, die in der Katastralgemeinde Stammersdorf gelegen sind.
+„(3) Abweichend von § 1 Z 5 ist der vorhandene Alkoholgehalt bei diesen Weinen mit mindestens 12,5 % vol. am Etikett anzugeben und muss der Wein bei Verwendung einer Riedbezeichnung der Geschmacksangabe „trocken“ oder der Geschmacksangabe „halbtrocken“ entsprechen. Abweichend von § 1 Z 9 darf der Wein bei der Verwendung des Namens eines Gemeindeteils gemäß Abs. 2 nicht vor dem 1. März des auf die Ernte folgenden Jahres und bei der Verwendung einer Riedbezeichnung nicht vor dem 1. Mai des auf die Ernte folgenden Jahres an den Endverbraucher abgegeben werden.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40198116","since":"2017-10-12","amended_by":"BGBl. II Nr. 273/2017"} -->
@@ -37,9 +53,11 @@ language_status: "official"
 § 3. Bei einem „Wiener Gemischtem Satz DAC“ dürfen keine Marken oder Phantasiebezeichnungen und keine traditionellen Angaben gemäß § 1 der Weinbezeichnungsverordnung, BGBl. II Nr. 111/2011, sowie keine weiteren Verkehrsbezeichnungen außer „Qualitätswein“ verwendet werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40154420","since":"2013-08-13"} -->
+<!-- {"label":"§ 4","id":"NOR40253623","since":"2023-06-24","amended_by":"BGBl. II Nr. 191/2023"} -->
 
-§ 4. Die Bezeichnungen „DAC“ ist auf dem Etikett in unmittelbarem Zusammenhang mit „Wiener Gemischter Satz“ und in Schriftzeichen anzugeben, die höchstens halb so groß sind wie die für die Angabe „Wiener Gemischter Satz“ verwendeten. Die Angabe „Wiener Gemischter Satz DAC“ sowie die Angabe der kleineren geographischen Angabe als „Wien“ sind verpflichtend auf dem Vorderetikett anzugeben, wobei die kleinere geographische Angabe als „Wien“ in Schriftzeichen anzugeben ist, die höchstens so groß sind wie die für „Wiener Gemischter Satz“ verwendeten und mindestens so groß wie die für „DAC“ verwendeten.
+§ 4. (1) Die Bezeichnungen „DAC“ oder „Districtus Austriae Controllatus“ sind in unmittelbarem Zusammenhang mit „Wiener Gemischter Satz“ und in Schriftzeichen anzugeben, die höchstens halb so groß sind wie die für die Angabe „Wiener Gemischter Satz“ verwendeten.
+(2) Für Weine bis einschließlich des Jahrgangs 2023 sind die Bezeichnungen „Wiener Gemischter Satz DAC“ oder „Wiener Gemischter Satz Districtus Austriae Controllatus“ sowie die Bezeichnung einer kleineren geographischen Angabe gemäß § 2 verpflichtend auf dem Schauetikett anzugeben, wobei die kleinere geographische Angabe in Schriftzeichen anzugeben ist, die mindestens so groß sind wie die für „DAC“ oder „Districtus Austriae Controllatus“ verwendeten.
+(3) Für Weine ab dem Jahrgang 2024 sind die Bezeichnungen „Wiener Gemischter Satz DAC“ oder „Wiener Gemischter Satz Districtus Austriae Controllatus“ sowie die Bezeichnung einer kleineren geographischen Angabe gemäß § 2 verpflichtend auf dem Schauetikett und dem Hauptetikett anzugeben, wobei die kleineren geographischen Angaben am Schauetikett in Schriftzeichen anzugeben sind, die mindestens gleich groß sind wie die für die Angabe „Wiener Gemischter Satz“ verwendeten.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40154421","since":"2013-08-13"} -->

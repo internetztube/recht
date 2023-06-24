@@ -13,7 +13,7 @@ language_status: "official"
 # Weinbezeichnungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40205525","since":"2018-11-30","amended_by":"BGBl. II Nr. 184/2018"} -->
+<!-- {"label":"§ 1","id":"NOR40253694","since":"2023-06-24","amended_by":"BGBl. II Nr. 191/2023"} -->
 
 **Bezeichnungen für Qualitätswein und Landwein**
 § 1. (1) Folgend Bezeichnungen dürfen auf den Etiketten von Qualitätswein angegeben werden:
@@ -30,7 +30,7 @@ language_status: "official"
   - e. bei Weißwein hat die Einreichung zur Erlangung der staatlichen Prüfnummer nicht vor dem 15. März des auf die Ernte folgenden Jahres zu erfolgen (diese Bedingung gilt lediglich für die Verwendung des Begriffes Reserve);
   - f. bei der Einreichung zur Erlangung der staatlichen Prüfnummer sind die Bezeichnungen „Reserve“ oder „Premium“ sowie „Große Reserve“ oder „Grande Reserve“ auf dem Antragsformular im Feld „Sonstiges“ (Bezeichnung des Weines) anzugeben;
   - g. „Große Reserve“ und „Grande Réserve“ („Grande Sélection“): zusätzlich zur Erfüllung der Bedingungen für „Reserve“ und abweichend von lit. d und e hat bei Rotwein die Einreichung zur Erlangung der staatlichen Prüfnummer nicht vor dem 1. Mai des zweiten auf die Ernte folgenden Jahres zu erfolgen; bei Weißwein hat die Einreichung zur Erlangung der staatlichen Prüfnummer nicht vor dem 1. November des auf die Ernte folgenden Jahres zu erfolgen;
-- 7. Begriffe wie „Erste Lage“ oder „Große Lage“: Bezeichnungen für Qualitätswein aus Rieden, die den von den regionalen Weinkomitees zu erstellenden und vom Nationalen Weinkomitee zu beschließenden Bedingungen entsprechen: Diese Bedingungen sind von den regionalen Weinkomitees an Hand von objektiv und sachlich gerechtfertigten Kriterien, die vom Nationalen Weinkomitee vorgegeben werden, zu erstellen. .
+(Anm.: Z 7 aufgehoben durch Art. 15 Z 1, BGBl. II Nr. 191/2023)
 - 8. „Messwein“: nicht angereicherter österreichischer Qualitätswein;
 (Anm.: Z 9 und 10 aufgehoben durch Art. 1 Z 5 und 6, BGBl. II Nr. 184/2018)
 (2) Folgend Bezeichnungen dürfen auf den Etiketten von Landwein oder Qualitätswein angegeben werden:
@@ -44,7 +44,7 @@ language_status: "official"
 - 8. die Bezeichnung „Bergwein“ darf für Landwein oder Qualitätswein verwendet werden, der ausschließlich aus Trauben von Weingärten in Terrassenlagen oder Steillagen mit einer Hangneigung von über 26% bereitet und in Österreich hergestellt wurde.
 - 9. „Barrique“ („im Barrique gereift“) sowie sämtliche übrige Angaben gemäß Artikel 66 Abs. 2 der Verordnung (EG) Nr. 607/2009 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 479/2008 des Rates hinsichtlich der geschützten Ursprungsbezeichnungen und geografischen Angaben, der traditionellen Begriffe sowie der Kennzeichnung und Aufmachung bestimmter Weinbauerzeugnisse, ABl. Nr. L 193 vom 24.07.2009; S. 60, zuletzt geändert durch die delegierte Verordnung (EU) 2018/273, ABl. Nr. L 58 vom 28.02.2018 S. 1 : für Qualitätswein, der durch Lagerung im kleinen Holzfass erkennbare und harmonische Geschmacksstoffe erhalten hat.
 (3) Sturm (§ 7 Abs. 3 des Weingesetzes 2009, BGBl. I Nr. 111) darf einen Gesamtalkoholgehalt von höchstens 13,5% vol. (weiß) bzw. 14,5% vol. (rot) aufweisen und hat ein Mindestmostgewicht von 6,5% vol. aufzuweisen. Der für Landwein geltende Grenzwert von 15 g unvergorenem Zucker je Liter ist für Sturm nicht anwendbar. Nicht angereicherter Wein und nicht angereicherter Landwein dürfen einen Gesamtalkoholgehalt von höchstens 15% vol. aufweisen. Landwein hat einen vorhandenen Alkoholgehalt von mindestens 8,5% vol. aufzuweisen.
-(4) Ein Verschnitt von Rot- und Weißwein kann keinen Qualitäts- oder Landwein ergeben; die Angabe der Farbe, der Sorte oder des Jahrganges ist unzulässig.
+(4) Die Bezeichnungen „Qualitätswein“ oder „Landwein“ dürfen nicht für einen Verschnitt von Rot- und Weißwein verwendet werden. Bei einem Erzeugnis, für dessen Herstellung rote und weiße Trauben verwendet wurden, ist die Angabe der Farbe, der Sorte oder des Jahrganges unzulässig.
 (5) Die zuständige Behörde zur Stellung eines Antrages auf den Schutz traditioneller Begriffe im Sinn von Artikel 29 Abs. 1 der Verordnung (EG) Nr. 607/2009 ist das Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft.
 (6) Bei der Angabe von Rieden gemäß 21 Abs. 1 Z 5 des Weingesetzes 2009 ist Folgendes zu beachten:
 - 1. Der Angabe einer Riedbezeichnung ist jeweils das Wort „Ried“ sowohl am Hauptetikett (Etikett, das zwingend sämtliche verpflichtenden Angaben enthält) als auch am Vorderetikett (Etikett, das nicht zwingend sämtliche verpflichtenden Angaben enthält) voranzustellen. Dies gilt auch dann, wenn der Name einer Ried mehrmals auf einem Etikett angegeben wird. Zu verwenden ist das Wort „Ried“; nicht „Riede“ oder „Lage“.
@@ -60,8 +60,30 @@ language_status: "official"
 (12) Namen von Gemeinden oder Gemeindeteilen, die in der Steiermark bis 31. Dezember 2014 zulässig waren, dürfen weiterhin als derartige geographische Angaben am Etikett verwendet werden.
 (13) Werden Trauben, die aus slowenischen Weingärten von Doppelbesitzern gemäß dem Abkommen zwischen der Republik Österreich und der Sozialistischen Föderativen Republik Jugoslawien über den Kleinen Grenzverkehr, BGBl. Nr. 379 vom 30. Oktober 1968, stammen, in Österreich zu Wein verarbeitet, so darf auf diesem Wein ein Hinweis auf den historisch steirisch-slowenischen Doppelbesitz angebracht werden. Dieser Hinweis kann, auch in Form eines Logos, auf dem Etikett oder auf der Kapsel angebracht werden. Zur Berechtigung der Verwendung des Hinweises auf den historisch steirisch-slowenischen Doppelbesitz kann der Weinbauverein der historischen steirischen Doppelbesitzer gehört werden.
 
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR40253656","since":"2023-06-24"} -->
+
+**Erste Lage, Große Lage**
+§ 1a. (1) Die Begriffe „Erste Lage“ und „Große Lage“ dürfen nur für regionaltypische Qualitätsweine mit Herkunftsprofil (DAC-Weine) und nur gemeinsam mit der Bezeichnung einer gemäß Landesweinbaugesetz bestimmten Riede verwendet werden.
+(2) Für die Verwendung der Begriffe „Erste Lage“ und „Große Lage“ gemäß Abs. 1 gelten zudem folgende Anforderungen:
+- 1. die Riede liegt in einem Weinbaugebiet, für das gemäß § 10 Abs. 7 des Weingesetzes 2009 Bedingungen für regionaltypische Qualitätsweine mit Herkunftsprofilen festgesetzt wurden, die die Kategorien Gebietswein, Ortswein und Riedenwein beinhalten,
+- 2. die Riede für dieses Weinbaugebiet ist gemäß Abs. 3 klassifiziert und in einer Verordnung des Bundesministers für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft festgelegt,
+- 3. die Hektarhöchstmenge ist geringer als die in § 23 des Weingesetzes 2009 festgelegte Hektarhöchstmenge,
+- 4. die Trauben wurden in Handlese geerntet und
+- 5. die Einreichung zur Erlangung der staatlichen Prüfnummer ist nicht vor dem 1. Juli des auf die Ernte folgenden Jahres erfolgt.
+(3) Das Nationale Weinkomitee kann Rieden klassifizieren. Dazu ist vom Regionalen Weinkomitee unter Beiziehung externer Expertise für jede einzelne Riede ein Dokument über die Klassifizierung (Klassifizierungsdokument) mit folgendem Inhalt zu erstellen und dem Nationalen Weinkomitee zur Beschlussfassung zu übermitteln:
+- 1. Darstellung der historischen Bedeutung der Riede;
+- 2. Nachweis der Homogenität der Riede hinsichtlich Boden, Geologie, Klima und Exposition;
+- 3. Darstellung über die Vermarktung (national, international) in Bezug auf Wert und Menge des Weines, der auf dieser Riede gewonnen wird;
+- 4. Darstellung der auf dieser Riede gewonnenen Weinmenge, welche mit der Bezeichnung der Riede vermarktet wird;
+- 5. Weitere Angaben über Faktoren, die dazu beitragen, dass die Riede Weine mit besonderer Qualität und Typizität hervorbringt, insbesondere hinsichtlich nationaler und internationaler Weinbewertungen.
+(4) Das Nationale Weinkomitee kann auf Vorschlag des Regionalen Weinkomitees weitere Verwendungsbedingungen für DAC-Weine, die unter der Bezeichnung einer Riede in Verbindung mit dem Begriff „Erste Lage“ oder „Große Lage“ in Verkehr gebracht werden, beschließen.
+(5) Das Nationale Weinkomitee kann das höchstmögliche Ausmaß der Gesamtfläche der klassifizierten Rieden in einem Weinbaugebiet festlegen und hat sich dabei insbesondere an dem Verhältnis zwischen den bisher mit Riedbezeichnungen in dem Weinbaugebiet vermarkteten Weinen und der Gesamtmenge der in diesem Weinbaugebiet vermarkteten Weine zu orientieren. Eine klassifizierte Riede darf ein Flächenausmaß von 35 ha nicht überschreiten.
+(6) Der Begriff „Große Lage“ darf nur verwendet werden, wenn die Riede mindestens seit fünf Jahren als „Erste Lage“ klassifiziert ist und zusätzlich zu den Bedingungen für die Bezeichnung „Erste Lage“ in der Verordnung gemäß Abs. 2 Z 2 Bedingungen für die Bezeichnung „Große Lage“ festgelegt wurden.
+(7) Die Bezeichnung einer gemäß Abs. 3 klassifizierten Riede darf nur in Verbindung mit dem Begriff „Erste Lage“ oder „Große Lage“ verwendet werden. Dabei ist die Bezeichnung der Riede am Etikett im unmittelbaren Zusammenhang mit dem Begriff „Erste Lage“ oder „Große Lage“ anzuführen. Marken oder Phantasiebezeichnungen im unmittelbaren Sichtbereich der Bezeichnung der Riede sind nicht zulässig. Für die Dauer von fünf Jahren ab der Verlautbarung der Verordnung gemäß Abs. 2 Z 2 kann die Bezeichnung der Riede weiterhin unter Einhaltung der bis zur Verlautbarung geltenden Bestimmungen verwendet werden.
+
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40205516","since":"2018-07-24","amended_by":"BGBl. II Nr. 184/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40253655","since":"2023-06-24","amended_by":"BGBl. II Nr. 191/2023"} -->
 
 **Winzer, Weingut; Erzeugerabfüllung**
 § 2. (1) Auf einen landwirtschaftlichen Betrieb hinweisende Bezeichnungen auf dem Etikett dürfen im Sinn von Artikel 57 Abs. 1 der Verordnung (EG) Nr. 607/2009 ausschließlich bei Weinen mit einer geschützten Ursprungsbezeichnung oder geographischen Angabe (mit Ausnahme der Angabe des Abfüllers, Herstellers, Einführers oder Verkäufers) und nur dann verwendet werden, wenn der Wein in einer betriebseigenen Kellerei aus Trauben von selbst bewirtschafteten Betriebsflächen (eigene Flächen einschließlich Pachtflächen,wobei der Pachtvertrag spätestens am 15. März des Erntejahres abgeschlossen worden sein muss; Gesamtheit der vom Betriebsinhaber verwalteten Produktionseinheiten, die sich auf dem Hoheitsgebiet eines Mitgliedstaates befinden) erzeugt wurde, wobei Behandlungen im Lohnverfahren wie Lohnerzeugung, Lohnpressung oder Lohnfiltration einer auf einen landwirtschaftlichen Betrieb hinweisenden Bezeichnung nicht entgegenstehen.
@@ -86,6 +108,7 @@ language_status: "official"
 (10) Die Angaben „Erzeugerabfüllung“ und „Hauerabfüllung“ können im Sinn von Artikel 56 Abs. 2 b der Verordnung (EG) Nr. 607/2009 bei Weinen mit einer geschützten Ursprungsbezeichnung oder geographischen Angabe die Angabe „Abfüller“ ersetzen, wenn der Wein in einer betriebseigenen Kellerei oder im Lohnverfahren ausschließlich aus Trauben von selbst bewirtschafteten Betriebsflächen erzeugt wurde, und die Abfüllung im eigenen Weinbaubetrieberfolgt ist. Bei Wein aus untergeordnetem Trauben- und Weinzukauf im Rahmen der Gewerbeordnungsbefreiung im Sinn von Abs. 4 ist diese Angabe zulässig; nicht jedoch im Fall von Bewirtschaftungsverträgen im Sinn von Abs. 5 und in den Fällen im Sinn von Abs. 6. Unter Abfüllung im eigenen Weinbaubetrieb ist auch die Abfüllung mittels einer gemeinschaftlich erworbenen Abfüllanlage oder einer gemieteten beweglichen Anlage im eigenen Betrieb zu verstehen, ebenso eine Lohnabfüllung außerhalb des Betriebes.
 (11) Die Angabe „Gutsabfüllung“ kann im Sinn von Artikel 56 Abs. 2 b der Verordnung (EG) Nr. 607/2009 bei Weinen mit einer geschützten Ursprungsbezeichnung oder geographischen Angabe die Angabe „Abfüller“ ersetzen, wenn die Voraussetzungen für die Angabe „Erzeugerabfüllung“ erfüllt werden und die für die Weinbereitung zuständige Person über eine önologische Berufsausbildung (oder fünf Jahre Praxis als Betriebsführer) verfügt. Der Begriff darf nur verwendet werden, wenn die Rebflächen, auf denen die zur Bereitung des betreffenden Weines verwendeten Trauben geerntet worden sind, mindestens seit erstem Jänner des Erntejahres von dem betreffenden Weinbaubetrieb bewirtschaftet werden.
 (12) Die Angaben „Erzeugerabfüllung“, „Gutsabfüllung“ und „Abfüller“ sind am Etikett in unmittelbarem Zusammenhang mit dem Namen und der Anschrift des Abfüllers anzubringen.
+(13) Die Angaben „Nachhaltig Austria“ und „Sustainable Austria“ einschließlich des zugehörigen Zeichens sind Abfüllern vorbehalten, welche Weine von Erzeugern abfüllen, die gemäß dem Online-Tool „nachhaltigaustria.at“ geprüft und anerkannt sind.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40127839","since":"2011-04-02"} -->
@@ -141,6 +164,17 @@ language_status: "official"
 - 3. Sortenbezeichnung.
 (3) Bei Schaumweinen, Qualitätsschaumweinen, Perlweinen, Perlweinen mit zugesetzter Kohlensäure und Likörweinen darf das Etikett keine kleinere geographische Einheit als die Herkunft Österreich (Weinbauregion, Weinbaugebiet, Großlage, Gemeinde(teil), Ried oder Weinbauflur) enthalten.
 (4) Die Angabe der Herkunft im Sinn von Artikel 55 der Verordnung (EG) 607/2009 (Österreich) kann mit der Verkehrsbezeichnung verbunden werden. Zulässig sind Angaben wie „österreichischer Wein“, „österreichischer Landwein“, „österreichischer Qualitätswein“, „österreichischer Schaumwein“ oder „österreichischer Sekt“ (auch z. B. „Wein aus Österreich“). Beinhaltet die Verkehrsbezeichnung nicht die Wortbestandteile „Wein“ oder „Sekt“, so ist diese Verbindung nicht zulässig.
+
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR40253657","since":"2023-06-24","amended_by":"BGBl. II Nr. 191/2023"} -->
+
+**Angabe der Rebsorten am Etikett**
+§ 6a. (1) Bei der Angabe von Rebsorten (Keltertraubensorten) gemäß Art. 120 Abs. 1 lit. b der Verordnung (EU) Nr. 1308/2013 über eine gemeinsame Marktorganisation für landwirtschaftliche Erzeugnisse und zur Aufhebung der Verordnungen (EWG) Nr. 922/72, (EWG) Nr. 234/79, (EG) Nr. 1037/2001 und (EG) Nr. 1234/2007, ABl. Nr. L 347 vom 20.12.2013 S. 671, in Verbindung mit Art. 50 der Delegierten Verordnung (EU) 2019/33 zur Ergänzung der Verordnung (EU) Nr. 1308/2013 in Bezug auf Anträge auf Schutz von Ursprungsbezeichnungen, geografischen Angaben und traditionellen Begriffen im Weinsektor, das Einspruchsverfahren, Einschränkung der Verwendung, Änderungen der Produktspezifikationen, die Löschung des Schutzes sowie die Kennzeichnung und Aufmachung, ABl. Nr. L 9 vom 11.1.2019 S. 2, am Etikett muss der Name der Rebsorte oder dessen Synonym den Vorgaben der Rebsortenverordnung 2018, BGBl. II Nr.184/2018 in der jeweils geltenden Fassung, entsprechen.
+(2) Die Angabe der Rebsorte hat in einheitlicher Schriftart und Schriftgröße zu erfolgen, insbesondere wenn der Name der Rebsorte aus mehr als einem Wort besteht. Dies gilt auch für die Angabe mehrerer Rebsorten am Etikett. Das Hervorheben einzelner Rebsorten oder Wortbestandteile ist nicht zulässig.
+(3) Marken oder Phantasiebezeichnungen, welche geeignet sind, die unzulässige Angabe einer Rebsorte vorzutäuschen oder den Verbraucher hinsichtlich der für die Weinherstellung verwendeten Sorten irrezuführen, dürfen nicht verwendet werden. Bei allen anderen Marken oder Phantasiebezeichnungen, welche den Namen einer Rebsorte oder Wortbestandteile des Namens einer Rebsorte enthalten, muss im unmittelbaren Sichtbereich die tatsächliche Rebsorte in Schriftzeichen, welche mindestens halb so groß sind wie die der Marke oder Phantasiebezeichnung, angeführt sein.
+(4) Eine Kombination von Rebsortennamen mit denselben Wortbestandteilen zur verkürzten Angabe auf dem Etikett (zB „Weißer und Grauer Burgunder“, „Burgundercuvée“, etc.) ist nur zulässig, wenn im unmittelbaren Sichtbereich der verkürzten Angabe die tatsächliche(n) Rebsorte(n) in Schriftzeichen, welche mindestens halb so groß sind wie die in der verkürzten Angabe verwendeten, angeführt sind.
+(5) Die alleinige Angabe von Sortenkürzeln ohne Angabe des vollständigen Namens der Rebsorte im unmittelbaren Sichtbereich der Sortenkürzel ist nicht zulässig.
+(6) Die Bestimmungen der Abs. 1 bis 5 gelten für Weine ab dem Jahrgang 2023. Vor Inkrafttreten dieser Bestimmungen mit BGBl. II Nr. 191/2023 gedruckte Etiketten, die den bis dahin geltenden Bestimmungen entsprechen, dürfen bis zur Erschöpfung der Bestände verwendet werden.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40205519","since":"2018-07-24","amended_by":"BGBl. II Nr. 184/2018"} -->
