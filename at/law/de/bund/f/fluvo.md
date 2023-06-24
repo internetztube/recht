@@ -32,10 +32,10 @@ language_status: "official"
 (3) Der Verfügungsberechtigte hat bei der Durchführung der Untersuchungen und allfälliger Probenahmen unentgeltlich die nötige Hilfe zu leisten oder auf seine Kosten zu veranlassen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40220004","since":"2020-01-14","amended_by":"BGBl. II Nr. 410/2019"} -->
+<!-- {"label":"§ 3","id":"NOR40253600","since":"2023-06-24","amended_by":"BGBl. II Nr. 190/2023"} -->
 
 **Verbot der Erteilung einer Erlaubnis zur Schlachtung**
-§ 3. (1) Werden an lebenden Tieren Symptome, Krankheiten oder Zustände im Sinne des Art. 43 Z 3 und 4 und Art. 45 der Durchführungsverordnung (EU) 2019/627, festgestellt, welche sicher zur Genussuntauglichkeit des Tieres führen, so darf keine Schlachterlaubnis erteilt werden. Kann der Verdacht nur nach der Schlachtung abgeklärt werden, so ist das Tier gesondert unter Aufsicht des amtlichen Tierarztes zu schlachten. Im Falle des Verdachtes einer anzeigepflichtigen Tierseuche ist gemäß den Bestimmungen des Tierseuchengesetzes vorzugehen.
+§ 3. (1) Werden an lebenden Tieren Symptome, Krankheiten oder Zustände im Sinne des Art. 43 Z 3 und 4 und Art. 45 der Durchführungsverordnung (EU) 2019/627, festgestellt, welche sicher zur Genussuntauglichkeit des Tieres führen, so darf keine Schlachterlaubnis erteilt werden. Kann der Verdacht nur nach der Schlachtung abgeklärt werden, so ist das Tier gesondert unter Aufsicht des amtlichen Tierarztes zu schlachten. Im Falle des Verdachtes einer anzeigepflichtigen Tierseuche ist gemäß den Bestimmungen des Tierseuchengesetzes, RGBl. Nr. 177/1909, und der Veterinärrechtsnovelle 2021, BGBl. I Nr. 73/2021 vorzugehen.
 (2) Bei Feststellung einer von der Bundesministerin für Gesundheit und Frauen für meldepflichtig erklärten Zoonose ist umgehend eine Meldung an die Bezirksverwaltungsbehörde zu erstatten.
 
 ## § 4
@@ -65,12 +65,12 @@ language_status: "official"
 (5) Abweichend von Abs. 4 dürfen genussuntaugliche Teile außer in Schlachtbetrieben auch in anderen Betrieben in dem Umfang und zu den Bedingungen entfernt werden, wie dies in der Verordnung (EG) Nr. 999/2001 vom 21. Mai 2001 mit Vorschriften zur Verhütung, Kontrolle und Tilgung bestimmter transmissibler spongiformer Enzephalopathien (ABl. Nr. L 147 vom 31. Mai 2001) vorgesehen ist.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40220008","since":"2019-12-14","amended_by":"BGBl. II Nr. 410/2019"} -->
+<!-- {"label":"§ 7","id":"NOR40253601","since":"2023-06-24","amended_by":"BGBl. II Nr. 190/2023"} -->
 
 **Zeitaufwand zur Fleischuntersuchung**
 § 7. (1) Der Zeitaufwand, welcher für die Untersuchung der einzelnen Tierkörper, Nebenprodukte der Schlachtung und Eingeweide zumindest aufzuwenden ist, ergibt sich aus den Tabellen des Anhanges I zu dieser Verordnung.
 (2) Werden bei der Fleischuntersuchung amtliche Fachassistenten eingesetzt, so darf deren Verhältnis zu den amtlichen Tierärzten 3:1 nicht überschreiten. Werden auch Tierärzte im Rahmen ihrer Ausbildung zu amtlichen Tierärzten eingesetzt, so darf pro Untersuchungsteam nur ein amtlicher Fachassistent durch maximal zwei Auszubildende ersetzt werden. Davon unberührt ist der Einsatz von betriebseigenen Hilfskräften gemäß Art. 18 Abs. 3 der Verordnung (EU) 2017/625.
-(3) Die maximale Arbeitszeit einer Person darf für Untersuchungen acht Stunden pro Tag nicht überschreiten.
+(3) Amtliche Fachassistenten, die im Rahmen der praktischen Ausbildung für die Schlachttier- und Fleischuntersuchung eingesetzt werden, haben diese Tätigkeit unter der Aufsicht eines amtlichen Tierarztes zu verrichten, wobei ein amtlicher Tierarzt nicht mehr als einen auszubildenden Fachassistenten beaufsichtigen darf.
 (4) Der Landeshauptmann hat unter Beachtung von Abs. 1 bis 3 unter Berücksichtigung der gegebenen Örtlichkeiten, Anlagen und Einrichtungen in Schlachthöfen, in denen mehr als 1000 Großvieheinheiten Säugetiere oder 150.000 Stück Geflügel jährlich geschlachtet werden, einen Untersuchungsplan festzulegen. Der Betriebsinhaber hat dem hauptverantwortlichen Tierarzt gemäß Abs. 6 alle beabsichtigten Änderungen in der Betriebsanlage oder im Ablauf, welche Einfluss auf die Schlachttier- und Fleischuntersuchung haben, so rechtzeitig bekannt zu geben, dass eine Änderung des Untersuchungsplanes zeitgerecht erfolgen kann.
 (5) Für die Berechnung der Großvieheinheiten im Sinne des Abs. 4 sind die Werte von Anhang Ia heranzuziehen.
 (6) In Betrieben, wo mehrere Untersuchungsorgane gleichzeitig tätig sind, sind im Rahmen der Diensteinteilung Untersuchungsteams unter Leitung eines dienstführenden amtlichen Tierarztes zu bilden. Weiters ist vom Landeshauptmann ein für den Betrieb hauptverantwortlicher amtlicher Tierarzt, der für die Organisation des ordnungsgemäßen Ablaufes der Schlachttier- und Fleischuntersuchung und der vorgeschriebenen Kontrollen im Betrieb verantwortlich ist, und ein Stellvertreter zu bestellen.
@@ -100,14 +100,14 @@ Diese Aufzeichnungs- und Meldepflichten gelten für Wild aus freier Wildbahn sin
 (6) Meldungen an ausländische Behörden sind entsprechend der Durchführungsverordnung (EU) 2019/627 über das Bundesministerium für Arbeit, Soziales, Gesundheit und Konsumentenschutz vorzunehmen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40220010","since":"2019-12-14","amended_by":"BGBl. II Nr. 410/2019"} -->
+<!-- {"label":"§ 9","id":"NOR40253602","since":"2023-06-24","amended_by":"BGBl. II Nr. 190/2023"} -->
 
 **Zusätzliche Untersuchungen**
 § 9. (1) Ergibt die Untersuchung einen Verdacht auf krankhafte Veränderungen, so sind vom amtlichen Tierarzt weitere geeignete Untersuchungen, wie zum Beispiel mikrobiologische Untersuchungen, durchzuführen oder zu veranlassen.
 (2) Liegt ein Verdacht auf Fleischmängel vor, so sind die erforderlichen Untersuchungen, zum Beispiel Koch- oder Bratprobe, pH-Messung sowie die Untersuchung auf Ausblutung, Tiefenfäulnis, Farbstoffe und dergleichen, vorzunehmen.
 (3) Besteht der Verdacht, dass im Fleisch Stoffe im Sinne der Rückstandskontrollvorschriften vorhanden sind, die nach Art und Menge geeignet sind, die menschliche Gesundheit zu schädigen oder zu gefährden, so sind weitere Untersuchungen zu veranlassen und Proben an eine hierfür zugelassene Untersuchungsanstalt einzusenden. Die Bestimmungen des § 10 Abs. 2 und 3 sind anzuwenden.
 (4) Für die Übermittlung der Begleitdokumente von den gemäß § 55 LMSVG und den Rückstandskontrollvorschriften einzusendenden Proben an die Untersuchungsstellen gemäß LMSVG und die Rückübermittlung der Ergebnisse sind, soweit als möglich und gemäß den Erlässen des Bundesministers für Gesundheit, die in § 8 Abs. 1 genannten Datensysteme zu verwenden.
-(5) Sind von Schlachtkörpern Proben zur Untersuchung auf Trichinen gemäß § 55 Abs. 1 Z 1 LMSVG zu entnehmen und erfolgt die Untersuchung nicht direkt in einem im Schlacht- oder Wildbearbeitungsbetrieb befindlichen Labor, so sind die Proben nach der Entnahme gemäß Art. 34 Abs. 5 der Verordnung (EU) 2017/625 über amtliche Kontrollen zur Überprüfung der Einhaltung des Lebensmittel- und Futtermittelrechts sowie der Bestimmungen über Tiergesundheit und Tierschutz, ABl. Nr. L 165 vom 30. April 2004, zuletzt geändert durch die Verordnung (EU) Nr. 880/2011, ABl. Nr. L 228 vom 3. September 2011, zu kennzeichnen und zur Untersuchung einzusenden. Die Einsendung oder der Transport der Proben kann auch durch den Schlacht- oder Wildbearbeitungsbetrieb durchgeführt werden. Die Einsendung hat an ein Labor gemäß Art. 37 bis 42 der Verordnung (EU) 2017/625, das vom Landeshauptmann zu benennen ist, zu erfolgen, wobei der Betrieb entsprechende Labors vorschlagen kann.
+(5) Sind von Schlachtkörpern Proben zur Untersuchung auf Trichinen gemäß § 55 Abs. 1 Z 1 LMSVG zu entnehmen und erfolgt die Untersuchung nicht direkt in einem im Schlacht- oder Wildbearbeitungsbetrieb befindlichen Labor, so sind die Proben nach der Entnahme gemäß Art. 34 Abs. 5 der Verordnung (EU) 2017/625 zu kennzeichnen und zur Untersuchung einzusenden. Die Einsendung oder der Transport der Proben kann auch durch den Schlacht- oder Wildbearbeitungsbetrieb durchgeführt werden. Die Einsendung hat an ein Labor gemäß Art. 37 bis 42 der Verordnung (EU) 2017/625, das vom Landeshauptmann zu benennen ist, zu erfolgen, wobei der Betrieb entsprechende Labors vorschlagen kann.
 (6) Erfolgt die Einsendung der Proben durch den amtlichen Tierarzt, hat das Labor das Untersuchungsergebnis diesem zu übermitteln. Erfolgt die Einsendung durch den Schlacht- oder Wildbearbeitungsbetrieb, hat dieser das vom Labor erhaltene Untersuchungsergebnis unverzüglich dem amtlichen Tierarzt zu übermitteln oder dessen unverzügliche Übermittlung durch das untersuchende Labor unter Nennung des Unternehmens zu veranlassen. Der amtliche Tierarzt hat das Untersuchungsergebnis bei der Beurteilung der Tiere zu berücksichtigen.
 
 ## § 10
@@ -132,33 +132,32 @@ Diese Aufzeichnungs- und Meldepflichten gelten für Wild aus freier Wildbahn sin
 (5) Im Falle einer Genussuntauglichkeitserklärung von Fleisch gemäß § 54 Abs. 2 LMSVG kann der Verfügungsberechtigte eine Überprüfung der Beurteilung im Sinne des Abs. 4 verlangen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40076382","since":"2006-03-14"} -->
+<!-- {"label":"§ 12","id":"NOR40253603","since":"2023-06-24","amended_by":"BGBl. II Nr. 190/2023"} -->
 
 **Beurteilung nach Brauchbarmachung**
 § 12. Tauglich nach Brauchbarmachung ist
 - 1. Fleisch – mit Ausnahme der veränderten Teile – bei Befall mit lebenden und abgestorbenen Finnen, und zwar bei Rindern mit Cysticercus inermis, bei Schweinen mit Cysticercus cellulosae und bei Schafen und Ziegen mit Cysticercus ovis, wenn die Voraussetzungen der Starkfinnigkeit nicht zutreffen und daher Schwachfinnigkeit vorliegt. Leber, Milz, Nieren, Magen, Darm, Gehirn, Rückenmark und Euter, sowie das Fett dieser Tiere sind – falls diese Teile frei von Finnen befunden wurden und keine anderen veterinärpolizeilichen Verbote oder Bestimmungen der Verordnung (EG) Nr. 999/2001 dem entgegenstehen – ohne Einschränkungen tauglich. Als starkfinnig gelten Tierkörper, sofern auf mehr als zwei der Schnittflächen an der Muskulatur jeweils zumindest eine Finne festgestellt wurde.
-- 2. Fleisch von Tieren aus Gebieten, die gemäß
-Richtlinie 2002/99/EG vom 16. Dezember 2002 zur Festlegung von tierseuchenrechtlichen Vorschriften für das Herstellen, die Verarbeitung, den Vertrieb und die Einfuhr von Lebensmitteln tierischen Ursprungs (ABl. Nr. L 18 vom 23. Jänner 2003) tierseuchenrechtlichen Beschränkungen unterliegen, für die aber kein Schlachtverbot besteht, sofern keine sonstigen Beanstandungsgründe vorliegen und durch die Bundesministerin für Gesundheit und Frauen keine diesbezüglichen Ausnahmen oder abweichenden Bestimmungen erlassen wurden.
+- 2. Fleisch von Tieren aus Gebieten, die gemäß der Delegierten Verordnung (EU) 2020/687 vom 17. Dezember 2019 zur Ergänzung der Verordnung (EU) 2016/429 hinsichtlich Vorschriften für die Prävention und Bekämpfung bestimmter gelisteter Seuchen (ABl. Nr. L 174 vom 3.6.2020 S. 64) tierseuchenrechtlichen Beschränkungen unterliegen, für die aber kein Schlachtverbot besteht, sofern keine sonstigen Beanstandungsgründe vorliegen und durch den Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz keine diesbezüglichen Ausnahmen oder abweichenden Bestimmungen erlassen wurden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40220012","since":"2019-12-14","amended_by":"BGBl. II Nr. 410/2019"} -->
+<!-- {"label":"§ 13","id":"NOR40253604","since":"2023-06-24","amended_by":"BGBl. II Nr. 190/2023"} -->
 
 **Beurteilung nach mikrobiologischen Kriterien**
 § 13. (1) Nach den Ergebnissen der mikrobiologischen Fleischuntersuchung ist das Fleisch in folgender Weise zu beurteilen:
-- 1. Sind Erreger einer anzeigepflichtigen Tierseuche nachgewiesen worden und ist gemäß Durchführungsverordnung (EU) 2019/627 nichts anderes festgelegt, so ist gemäß dem Tierseuchengesetz vorzugehen.
+- 1. Sind Erreger einer anzeigepflichtigen Tierseuche nachgewiesen worden und ist gemäß Durchführungsverordnung (EU) 2019/627 nichts anderes festgelegt, so ist gemäß dem Tierseuchengesetz und der Veterinärrechtsnovelle 2021 vorzugehen.
 - 2. Werden humanpathogene Mikroorganismen oder humanpathogene Stoffwechselprodukte in einer der Muskelproben oder in einem der Muskellymphknoten nachgewiesen, so ist das Fleisch im Sinne des Art. 45 lit. f der Durchführungsverordnung (EU) 2019/627 genussuntauglich. Erfolgt der Nachweis nur in den Organen, so sind nur diese genussuntauglich.
 - 3. Sind in Muskelproben andere als die unter Z 2 genannten Mikroorganismen hochgradig vorhanden, so liegen fortgeschrittene Fäulnis oder Zersetzungsvorgänge vor, und das Fleisch ist genussuntauglich.
-(2) Wenn bei Geflügel einer Herde nach einer Untersuchung gemäß § 37 Abs. 1 oder 2 der Geflügelhygieneverordnung 2007, BGBl. II Nr. 100/2007, oder bei nicht aus Österreich stammendem Geflügel nach einer dieser gleichwertigen Untersuchung kein negativer Salmonellenbefund vorliegt, so sind diese Herden gesondert zu schlachten, die Schlachtkörper dieser Herden zu den Stichproben gemäß der Verordnung (EG) Nr. 2073/2005 über mikrobiologische Kriterien für Lebensmittel, ABl. Nr. L 338 vom 22. Dezember 2005, zuletzt geändert durch die Verordnung (EU) Nr. 1086/2011, ABl. Nr. L 281 vom 28. Oktober 2011, heranzuziehen und entsprechend den Ergebnissen die erforderlichen Maßnahmen zu setzen. Für anderes Geflügel als Hühner und Puten sind nur die Maßnahmen der Prozesshygienekriterien gemäß der Verordnung (EG) Nr. 2073/2005 anzuwenden.
+(2) Wenn bei Geflügel einer Herde nach einer Untersuchung gemäß § 37 Abs. 1 oder 2 der Geflügelhygieneverordnung 2007, BGBl. II Nr. 100/2007, oder bei nicht aus Österreich stammendem Geflügel nach einer dieser gleichwertigen Untersuchung kein negativer Salmonellenbefund vorliegt, so sind diese Herden gesondert zu schlachten, die Schlachtkörper dieser Herden zu den Stichproben gemäß der Verordnung (EG) Nr. 2073/2005 über mikrobiologische Kriterien für Lebensmittel, ABl. Nr. L 338 vom 22. Dezember 2005 heranzuziehen und entsprechend den Ergebnissen die erforderlichen Maßnahmen zu setzen. Für anderes Geflügel als Hühner und Puten sind nur die Maßnahmen der Prozesshygienekriterien gemäß der Verordnung (EG) Nr. 2073/2005 anzuwenden.
 (3) Bei Hühnern und Puten ist Anhang II lit. E der Verordnung (EG) Nr. 2160/2003 zur Bekämpfung von Salmonellen und bestimmten anderen durch Lebensmittel übertragbaren Zoonoseerregern, ABl. Nr. L 325 vom 12. Dezember 2003, anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40220013","since":"2019-12-14","amended_by":"BGBl. II Nr. 410/2019"} -->
+<!-- {"label":"§ 14","id":"NOR40253605","since":"2023-06-24","amended_by":"BGBl. II Nr. 190/2023"} -->
 
 **Kennzeichnung**
 § 14. (1) Die Kennzeichnung hat gemäß Art. 48 und Anhang II der Durchführungsverordnung (EU) 2019/627 zu erfolgen.
-(2) Das gemäß Abs. 1 angebrachte Genusstauglichkeitskennzeichen hat eine Zahl zur Identifizierung des begutachtenden amtlichen Tierarztes oder des Untersuchungsteams oder im Falle des § 19 Abs. 3 des amtlichen Fachassistenten zu enthalten. Über die zugeordneten, auf den Genusstauglichkeitskennzeichen aufscheinenden Zahlen hat der Landeshauptmann Aufzeichnungen zu führen.
-(3) Fleisch von Tieren, welches im Falle von Tierseuchen nach § 12 als tauglich nach Brauchbarmachung beurteilt wurde, ist mit einem Genusstauglichkeitskennzeichen gemäß Abs. 1 zu kennzeichnen, wobei der Stempelaufdruck entsprechend der Richtlinie 2002/99/EG mit einem schräg liegenden Kreuz, bestehend aus zwei senkrecht zueinander laufenden Strichen, so durchgestrichen sein muss, dass der Schnittpunkt des Kreuzes im Mittelpunkt des Genusstauglichkeitskennzeichens liegt und dessen Angaben lesbar bleiben.
-(4) Genussuntaugliche Schlachtkörper sind mit liegenden Kreuzen mit einer Balkenlänge von mindestens 6 cm und einer Balkenstärke von ca. 1 cm zu kennzeichnen. Die liegenden Kreuze sollen einen Abstand von ca. 1 cm aufweisen.
+(2) Das gemäß Abs. 1 angebrachte Genusstauglichkeitskennzeichen hat eine Zahl zur Identifizierung des begutachtenden amtlichen Tierarztes oder des Untersuchungsteams zu enthalten. Über die zugeordneten, auf den Genusstauglichkeitskennzeichen aufscheinenden Zahlen hat der Landeshauptmann Aufzeichnungen zu führen.
+(3) Fleisch von Tieren, welches im Falle von Tierseuchen nach § 12 als tauglich nach Brauchbarmachung beurteilt wurde, ist mit einem Genusstauglichkeitskennzeichen gemäß Abs. 1 zu kennzeichnen, wobei der Stempelaufdruck entsprechend dem Anhang IX der Delegierten Verordnung (EU) 2020/687 mit einem schräg liegenden Kreuz, bestehend aus zwei senkrecht zueinander laufenden Strichen, so durchgestrichen sein muss, dass der Schnittpunkt des Kreuzes im Mittelpunkt des Genusstauglichkeitskennzeichens liegt und dessen Angaben lesbar bleiben.
+(4) Genussuntaugliche Schlachtkörper sind mit liegenden Kreuzen mit einer Balkenlänge von mindestens 6 cm und einer Balkenstärke von ca. 1 cm zu kennzeichnen. Die liegenden Kreuze auf den genussuntauglichen Schlachtkörpern haben einen Abstand von ca. 1 cm zueinander aufzuweisen.
 (5) Wird Faschiertes gemäß § 7 der Lebensmittelhygiene-Anpassungsverordnung, BGBl. II Nr. 91/2006, mit einem Identitätskennzeichen versehen, so ist ein kreisrundes Kennzeichen zu verwenden, das die Zulassungsnummer des Betriebes mit einem vorangestellten „AT“ enthält, wobei der Ausdruck „EG“ nicht anzuführen ist.
 
 ## § 15
@@ -168,10 +167,10 @@ Richtlinie 2002/99/EG vom 16. Dezember 2002 zur Festlegung von tierseuchenrechtl
 § 15. Für die Kennzeichnung sind ausschließlich die Farben E 155 Braun HT, E 133 Brillantblau FCF oder E 129 Allurarot AC oder eine entsprechende Mischung von E 133 Brillantblau FCF und E 129 Allurarot AC zu verwenden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40087005","since":"2007-05-01","amended_by":"BGBl. II Nr. 82/2007"} -->
+<!-- {"label":"§ 16","id":"NOR40253606","since":"2023-06-24","amended_by":"BGBl. II Nr. 190/2023"} -->
 
 **Brauchbarmachung des Fleisches**
-§ 16. (1) Die Brauchbarmachung gemäß § 12 Z 2 hat gemäß Anhang III der Richtlinie 2002/99/EG unter amtlicher Kontrolle zu erfolgen.
+§ 16. (1) Die Brauchbarmachung gemäß § 12 Z 2 hat gemäß Anhang VII der Delegierten Verordnung (EU) 2020/687 unter amtlicher Kontrolle zu erfolgen.
 (2) Fleisch von schwachfinnigen Rindern, Schweinen, Schafen oder Ziegen ist unter Kontrolle des amtlichen Tierarztes durch Tiefgefrieren brauchbar zu machen. Hierbei sind folgende Bestimmungen einzuhalten:
 - 1. Das Verfahren der Brauchbarmachung darf nur in Gefrieranlagen durchgeführt werden, die über die hiefür notwendigen Einrichtungen verfügen und unter Kontrolle eines amtlichen Tierarztes stehen.
 - 2. Das Aufbewahren des Fleisches hat gesondert und unter amtlichem Verschluss zu erfolgen. Schwachfinniges Fleisch darf nicht gemeinsam mit anderem Fleisch eingefroren und gelagert werden.
@@ -202,13 +201,13 @@ Richtlinie 2002/99/EG vom 16. Dezember 2002 zur Festlegung von tierseuchenrechtl
 (2) Werden bei den in Abs. 1 genannten Überwachungen von Schlachthöfen, Zerlegungsbetrieben und Wildbearbeitungsbetrieben nach dieser Verordnung amtliche Fachassistenten eingesetzt, gilt ebenfalls das in § 7 Abs. 2 angeführte Verhältnis von 3:1.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40220015","since":"2019-12-14","amended_by":"BGBl. II Nr. 410/2019"} -->
+<!-- {"label":"§ 19","id":"NOR40253607","since":"2023-06-24","amended_by":"BGBl. II Nr. 190/2023"} -->
 
 **5. Abschnitt**
 **Anwesenheit des amtlichen Tierarztes oder amtlichen Fachassistenten in Kleinbetrieben**
 § 19. (1) In Betrieben mit stationärer Schlachtung ist die dauernde Anwesenheit eines amtlichen Tierarztes oder eines amtlichen Fachassistenten während der Schlachtung nicht erforderlich, wenn bei der Schlachttieruntersuchung keine Auffälligkeiten festgestellt wurden und wenn sichergestellt ist, dass alle für die Untersuchung erforderlichen Teile bei der Fleischuntersuchung zur Verfügung gestellt und den entsprechenden Tierkörpern zugeordnet werden können.
 (2) Die Fleischuntersuchung ist aber in jedem Fall innerhalb von sechs Stunden nach Schlachtung des ersten Tieres und innerhalb von drei Stunden nach Schlachtung des letzten Tieres durchzuführen.
-(3) Amtliche Fachassistenten, welche vor dem 1.1.2006 in derartigen Betrieben zur Schlachttier- und Fleischuntersuchung herangezogen wurden, sind weiterhin berechtigt, die Endbeurteilung durchzuführen, soweit bei den Tieren und den Tierkörpern keine Abweichungen feststellbar waren, die zu einer Beeinträchtigung der Verwendbarkeit des Fleisches zu Genusszwecken führen könnten. Wurde eine Abweichung festgestellt, so ist die Endbeurteilung durch einen amtlichen Tierarzt durchzuführen.
+(Anm.: Abs. 3 aufgehoben durch Z 11, BGBl. II Nr. 190/2023)
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40220016","since":"2019-12-14","amended_by":"BGBl. II Nr. 410/2019"} -->
@@ -271,24 +270,19 @@ Richtlinie 2002/99/EG vom 16. Dezember 2002 zur Festlegung von tierseuchenrechtl
 § 26. (1) Bei den in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 (2) Soweit in dieser Verordnung auf andere Bundesgesetze oder Verordnungen der Bundesministerin für Gesundheit und Frauen oder unmittelbar anwendbare Rechtsvorschriften der Europäischen Gemeinschaft verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
-## § 27
-<!-- {"label":"§ 27","id":"NOR40076397","since":"2006-03-14"} -->
-
-**Umsetzungshinweis**
-§ 27. Diese Verordnung dient der Umsetzung der Richtlinie 2002/99/EG vom 16. Dezember 2002 zur Festlegung von tierseuchenrechtlichen Vorschriften für das Herstellen, die Verarbeitung, den Vertrieb und die Einfuhr von Lebensmitteln tierischen Ursprungs (ABl. Nr. L 18 vom 23. Jänner 2003).
-
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40220018","since":"2019-12-19","amended_by":"BGBl. II Nr. 410/2019"} -->
+<!-- {"label":"§ 28","id":"NOR40253608","since":"2023-06-24","amended_by":"BGBl. II Nr. 190/2023"} -->
 
-**In-Kraft-Treten**
+**Inkrafttreten und Außerkrafttreten**
 § 28. (1) Diese Verordnung tritt mit 1. Februar 2006, nicht jedoch vor Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt in Kraft.
 (2) § 13 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 250/2008 tritt mit 1. Jänner 2011 in Kraft.
 (3) Der 5. Abschnitt im Inhaltsverzeichnis und die §§ 1 Abs. 1, 2 Abs. 2, 3 Abs. 1, 4 Abs. 3, 6 Abs. 1, 7 Abs. 2, 8 Abs. 1, Abs. 1 1c, Abs. 2 Z 2 und Abs. 6, 9 Abs. 3, 4 und 5, 11 Abs. 1, 13 Abs. 1 Z 1 und 2, 14 Abs. 1, 18 Abs. 1, der Entfall der Überschrift im Abschnitt 5, die Überschrift zu § 20, die §§ 20 Abs. 1 und 2, sowie 23 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 410/2019 treten mit 14. Dezember 2019 in Kraft.
+(4) § 3 Abs. 1 letzter Satz, § 7 Abs. 3, § 9 Abs. 5, § 12 Z 2, § 13 Abs. 1 Z 1, § 13 Abs. 2, § 14 Abs. 2 bis Abs. 4, § 16 Abs. 1, die Überschrift zu § 28, § 28 Abs. 4 und 5 sowie Anhang I Z VI in der Fassung der Verordnung BGBl. II Nr. 190/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(5) § 19 Abs. 3, § 27 samt Überschrift sowie die Überschrift zu § 29 in der Fassung der Verordnung BGBl. II Nr. 109/2006, zuletzt geändert durch die Verordnung BGBl. II Nr. 410/2019, treten mit dem der Kundmachung folgenden Tag außer Kraft.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40076399","since":"2006-03-14"} -->
+<!-- {"label":"§ 29","id":"NOR40253609","since":"2023-06-24","amended_by":"BGBl. II Nr. 190/2023"} -->
 
-**Außer-Kraft-Treten**
 § 29. Folgende Verordnungen treten – vorbehaltlich der Bestimmung des § 30 – mit In-Kraft-Treten dieser Verordnung außer Kraft:
 - 1. Fleischuntersuchungsverordnung, BGBl. Nr. 395/1994;
 - 2. Geflügel-Fleischuntersuchungsverordnung, BGBl. Nr. 404/1994;
@@ -315,7 +309,7 @@ Richtlinie 2002/99/EG vom 16. Dezember 2002 zur Festlegung von tierseuchenrechtl
 (4) § 9 Abs. 5 und 6 in der Fassung der Verordnung BGBl. II Nr. 156/2012 ist spätestens ab 1. Jänner 2014 anzuwenden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40115810","since":"2010-01-22","amended_by":"BGBl. II Nr. 29/2010"} -->
+<!-- {"label":"Anl. 1","id":"NOR40253610","since":"2023-06-24","amended_by":"BGBl. II Nr. 190/2023"} -->
 
 **Anhang I**
 **Zeitaufwand bei der Fleischuntersuchung**
@@ -363,7 +357,7 @@ Für die routinemäßige Untersuchung der Schlachtkörper, der Nebenprodukte der
 | Insgesamt | 3 |
 **VI. Anmerkungen zu den Tabellen**
 Die in den Tabellen angegebenen Zeiten inkludieren auch geringfügig wechselnde Bandgeschwindigkeiten und geringfügige zusätzliche Zuputzarbeiten bei einzelnen Tieren (ausgenommen Geflügel) im Ausmaß von maximal 5 Sekunden an bis zu 10 % der Tiere einer Schlachtpartie.
-Als zusätzlicher Zeitaufwand sind die Schlachttieruntersuchung, ein mehr als geringfügiges Zurichten des Schlachtkörpers, eine Probenahme zur BSE-Testung, eine Probenahme für die mikrobiologische Untersuchung (MFU), eine Probenahme für die Untersuchung auf Rückstände oder für sonstige Untersuchungen, die Endbeurteilung von ausgeschleusten Tierkörpern, die Zusammenfassung und die Eingabe der Befunde in das Register der Schlachttier- und Fleischuntersuchung, soweit die Eingabe nicht direkt am Untersuchungsplatz erfolgte, sowie die Organisation der Schlachttier-und Fleischuntersuchung gemäß § 7 Abs. 6 entsprechend der tatsächlich durch den amtlichen Tierarzt oder amtlichen Fachassistenten aufgewendeten Zeit zu verrechnen, sofern nicht vom Landeshauptmann im Untersuchungsplan gemäß § 7 Abs. 4 hierfür Fixzeiten festgelegt sind.
+Als zusätzlicher Zeitaufwand sind die Schlachttieruntersuchung, ein mehr als geringfügiges Zurichten des Schlachtkörpers, eine Probenahme zur BSE-Testung, eine Probenahme für die mikrobiologische Untersuchung (MFU), eine Probenahme für die Untersuchung auf Rückstände oder für sonstige Untersuchungen, die Endbeurteilung von ausgeschleusten Tierkörpern, die Zusammenfassung und die Eingabe der Befunde in das Register der Schlachttier- und Fleischuntersuchung, soweit die Eingabe nicht direkt am Untersuchungsplatz erfolgte, sowie die Organisation der Schlachttier-und Fleischuntersuchung gemäß § 7 Abs. 6 entsprechend der tatsächlich durch den amtlichen Tierarzt oder amtlichen Fachassistenten aufgewendeten Zeit zu verrechnen, sofern nicht vom Landeshauptmann im Untersuchungsplan gemäß § 7 Abs. 4 hierfür Fixzeiten festgelegt sind. In begründeten Einzelfällen darf zeitlich befristet von den Untersuchungszeiten abgewichen werden. Die Befristung hat sich auf das unbedingt erforderliche Ausmaß zu beschränken.
 
 ## Anl. 1a
 <!-- {"label":"Anl. 1a","id":"NOR40139222","since":"2012-05-10","amended_by":"BGBl. II Nr. 156/2012"} -->
