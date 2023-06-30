@@ -35,7 +35,7 @@ language_status: "official"
 - 2. Fahrzeuge im Auftrag der Bundeswasserstraßenverwaltung sind, soweit es zur Durchführung von Arbeiten für den Bau, die Regulierung oder Instandhaltung der Wasserstraßen erforderlich ist, nicht an die Bestimmungen der §§ 30.01 Z 4 sowie 20.05 Z 3 lit. a, b und e sowie an die ausdrücklich nur in Österreich gültigen Bestimmungen der §§ 7.01, 7.03 und 7.04 gebunden.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR40212718","since":"2019-02-01"} -->
+<!-- {"label":"§ 101","id":"NOR40253823","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 **2. Teil**
 **Grundsätzliche Bestimmungen für die Schifffahrt auf der Donau**
@@ -95,8 +95,8 @@ In dieser Verordnung gelten als:
   - 21. „Verflüssigtes Erdgas (LNG)“: Erdgas, das durch Abkühlung auf eine Temperatur von – 161 °C verflüssigt wurde;
   - 22. „Bunkerstelle“: eine Einrichtung zur Abgabe von flüssigen Schiffsbetriebsstoffen;
   - 23. „Betreiber des Fahrzeugs“: das Unternehmen, das für wirtschaftliche Entscheidungen in Bezug auf die Nutzung des Schiffes verantwortlich ist und daher entscheidet, wie und wo dieser Vermögensgegenstand genutzt wird; als direkter Empfänger des Gewinns aus dem Betrieb des Schiffs kann dieses Unternehmen auch für Kaufentscheidungen in Bezug auf Bunkerungen und Hafendienstleistungen verantwortlich sein. Bei mittel- und langfristigen Charterverträgen oder Leerschiffcharterverträgen gilt der Charterer als Betreiber des Schiffs; bei Betreiberkonsortien ist das leitende Unternehmen der Betreiber der Schiffe des Konsortiums.“;
-  - 24. „CEVNI“: die „Europäische Binnenschifffahrtsstraßen-Ordnung“ der Wirtschaftskommission für Europa der Vereinten Nationen (UNECE) in der fünften revidierten Ausgabe, ECE/TRANS/SC.3/115/Rev.5 (http://live.unece.org/trans/main/sc3/sc3res.html); soweit nicht anders angegeben beruhen die Bestimmungen des 2. Teils dieser Verordnung und der Anlagen 1 bis 10 auf der CEVNI;
-  - 25. „DFND“: die „Grundsätzlichen Bestimmungen für die Schifffahrt auf der Donau“ der Donaukommission (http://www.danubecommission.org/index.php/de_DE/publication). Bestimmungen der DFND, die von den Bestimmungen der CEVNI abweichen, sind nur auf dem schiffbaren Teil der Donau sowie auf den Wasserflächen der Häfen, Schutzhäfen, Lade- und Entladestellen (im Folgenden als „Donauraum“ bezeichnet) unbeschadet der besonderen Bestimmungen der zuständigen Behörden, die für diese Häfen, Schutzhäfen, Lade- und Entladestellen im Hinblick auf die örtlichen Umstände und die Lade- und Entladevorgänge erlassen wurden, anwendbar; die Schiffsführer der Fahrzeuge auf der Donau und andere betroffene Personen müssen die Grundsätzlichen Bestimmungen für die Schifffahrt auf der Donau und die lokalen Vorschriften der Donauländer und der Stromsonderverwaltungen für die entsprechenden Abschnitte der Donau beachten. In Österreich schließt der Begriff „Donauraum“ alle Wasserstraßen gemäß § 0.01 Z 1 ein.
+  - 24. „CEVNI“: die „Europäische Binnenschifffahrtsstraßen-Ordnung“ der Wirtschaftskommission für Europa der Vereinten Nationen (UNECE) in der fünften revidierten Ausgabe, ECE/TRANS/SC.3/115/Rev.5; soweit nicht anders angegeben beruhen die Bestimmungen des 2. Teils dieser Verordnung und der Anlagen 1 bis 10 auf der CEVNI;
+  - 25. „DFND“: die „Grundsätzlichen Bestimmungen für die Schifffahrt auf der Donau“ der Donaukommission. Bestimmungen der DFND, die von den Bestimmungen der CEVNI abweichen, sind nur auf dem schiffbaren Teil der Donau sowie auf den Wasserflächen der Häfen, Schutzhäfen, Lade- und Entladestellen (im Folgenden als „Donauraum“ bezeichnet) unbeschadet der besonderen Bestimmungen der zuständigen Behörden, die für diese Häfen, Schutzhäfen, Lade- und Entladestellen im Hinblick auf die örtlichen Umstände und die Lade- und Entladevorgänge erlassen wurden, anwendbar; die Schiffsführer der Fahrzeuge auf der Donau und andere betroffene Personen müssen die Grundsätzlichen Bestimmungen für die Schifffahrt auf der Donau und die lokalen Vorschriften der Donauländer und der Stromsonderverwaltungen für die entsprechenden Abschnitte der Donau beachten. In Österreich schließt der Begriff „Donauraum“ alle Wasserstraßen gemäß § 0.01 Z 1 ein.
 
 ## § 102
 <!-- {"label":"§ 102","id":"NOR40212719","since":"2019-02-01"} -->
@@ -148,10 +148,10 @@ zu vermeiden.
 Zur Abwehr einer unmittelbar drohenden Gefahr müssen die Schiffsführer alle den Umständen nach gebotenen Maßnahmen treffen, auch wenn sie dadurch gezwungen sind, von dieser Verordnung abzuweichen.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR40212723","since":"2019-02-01"} -->
+<!-- {"label":"§ 106","id":"NOR40253824","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 § 1.06 Benutzung der Wasserstraße
-Länge, Breite, Höhe, Tiefgang und Geschwindigkeit der Fahrzeuge, Verbände und Schwimmkörper müssen den Gegebenheiten der Wasserstraße und ihrer Anlagen angepasst sein. In Österreich haben Fahrzeuge, die auf Grund ihres Tiefgangs nicht die gesamte gekennzeichnete Fahrwasserbreite nutzen können, die durch Binnenschifffahrtsinformationsdienste auf www.doris.bmvit.gv.at bekannt gegebenen Fahrwassertiefen im Rahmen der allgemeinen Sorgfaltspflicht und insbesondere bei der Planung und Kommunikation des Begegnens und Überholens zu berücksichtigen.
+Länge, Breite, Höhe, Tiefgang und Geschwindigkeit der Fahrzeuge, Verbände und Schwimmkörper müssen den Gegebenheiten der Wasserstraße und ihrer Anlagen angepasst sein. In Österreich haben Fahrzeuge, die auf Grund ihres Tiefgangs nicht die gesamte gekennzeichnete Fahrwasserbreite nutzen können, die durch Binnenschifffahrtsinformationsdienste auf www.doris.bmk.gv.at bekannt gegebenen Fahrwassertiefen im Rahmen der allgemeinen Sorgfaltspflicht und insbesondere bei der Planung und Kommunikation des Begegnens und Überholens zu berücksichtigen.
 
 ## § 107
 <!-- {"label":"§ 107","id":"NOR40212724","since":"2019-02-01"} -->
@@ -168,12 +168,12 @@ Länge, Breite, Höhe, Tiefgang und Geschwindigkeit der Fahrzeuge, Verbände und
 - 5. Fahrzeuge, die zur Beförderung von Fahrgästen bestimmt sind, dürfen nicht mehr Fahrgäste an Bord haben als von der zuständigen Behörde zugelassen sind. An Bord von schnellen Schiffen dürfen sich nicht mehr Personen befinden als Sitzplätze vorhanden sind.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR40212725","since":"2019-02-01"} -->
+<!-- {"label":"§ 108","id":"NOR40253825","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 § 1.08 Bau, Ausrüstung und Besatzung der Fahrzeuge
 - 1. Fahrzeuge und Schwimmkörper müssen so gebaut und ausgerüstet sein, dass die Sicherheit der an Bord befindlichen Personen und der Schifffahrt gewährleistet ist und die Verpflichtungen aus dieser Verordnung erfüllt werden können.
 - 2. Alle Fahrzeuge, ausgenommen die geschobenen Fahrzeuge eines Schubverbandes, müssen eine Besatzung haben, die nach Zahl und Eignung ausreicht, um die Sicherheit der an Bord befindlichen Personen und der Schifffahrt zu gewährleisten. Fahrzeuge ohne Maschinenantrieb in einem Koppelverband und bestimmte Fahrzeuge, die in einer Gruppe starr verbundener Fahrzeuge geschleppt werden, müssen keine Besatzung haben, wenn die Besatzung des Fahrzeugs, das für die Fortbewegung oder das sichere Stillliegen eines Koppelverbandes oder einer Gruppe starr verbundener Fahrzeuge sorgt, nach Zahl und Eignung ausreicht, um die Sicherheit der an Bord befindlichen Personen und der Schifffahrt zu gewährleisten.
-- 3. Die Voraussetzungen nach Z 1 und 2 gelten als erfüllt, wenn das Fahrzeug mit einem Schiffszeugnis gemäß den geltenden „Empfehlungen der Donaukommission über die technischen Vorschriften für Binnenschiffe“ (http://www.danubecommission.org/index.php/de_DE/publication) oder der geltenden UNECE-Resolution über die technischen Vorschriften für Binnenschiffe (Resolution 61, http://live.unece.org/trans/main/sc3/sc3res.html) oder der geltenden Richtlinie (EU) 2016/1629 zur Festlegung technischer Vorschriften für Binnenschiffe, zur Änderung der Richtlinie 2009/100/EG und zur Aufhebung der Richtlinie 2006/87/EG, ABl. Nr. L 252 vom 16.9.2016 S. 118, umgesetzt durch die Schiffstechnikverordnung, BGBl. II Nr. 263/2018 in der jeweils geltenden Fassung) versehen ist und Bau und Ausrüstung des Fahrzeugs sowie dessen Besatzung den Angaben im Schiffszeugnis entsprechen.
+- 3. Die Voraussetzungen nach Z 1 und 2 gelten als erfüllt, wenn das Fahrzeug mit einem Schiffszeugnis gemäß den geltenden „Empfehlungen der Donaukommission über die technischen Vorschriften für Binnenschiffe“ oder der geltenden UNECE-Resolution über die technischen Vorschriften für Binnenschiffe (Resolution 61) oder der geltenden Richtlinie (EU) 2016/1629 zur Festlegung technischer Vorschriften für Binnenschiffe, zur Änderung der Richtlinie 2009/100/EG und zur Aufhebung der Richtlinie 2006/87/EG, ABl. Nr. L 252 vom 16.9.2016 S. 118, umgesetzt durch die Schiffstechnikverordnung, BGBl. II Nr. 263/2018 in der jeweils geltenden Fassung) versehen ist und Bau und Ausrüstung des Fahrzeugs sowie dessen Besatzung den Angaben im Schiffszeugnis entsprechen.
 In Österreich dürfen Fahrzeuge mit einer Rumpflänge von 2,5 m bis 24 m, die für Sport- und Freizeitzwecke eingesetzt werden, nur in Betrieb genommen werden, wenn sie den Bestimmungen der Sportbooteverordnung 2015 – SpBV 2015, BGBl. II Nr. 41/2016 in der jeweils geltenden Fassung, entsprechen. Dies gilt nicht für
   - a) ausschließlich für Rennen bestimmte und vom Hersteller entsprechend gekennzeichnete Wasserfahrzeuge, einschließlich Rennruderboote und Trainingsruderboote;
   - b) Kanus und Kajaks, die für den Vortrieb ausschließlich durch Muskelkraft ausgelegt sind, sowie Gondeln und Tretboote;
@@ -189,19 +189,19 @@ In Österreich dürfen Fahrzeuge mit einer Rumpflänge von 2,5 m bis 24 m, die f
 - 6. Die Mitglieder der Besatzung und die sonstigen Personen an Bord müssen beim Aufenthalt und bei Arbeiten an Deck und am Gangbord, bei Arbeiten außenbords sowie bei Benutzen des Beibootes oder Schwenkbaumes Rettungswesten tragen. Abweichend davon brauchen beim Aufenthalt und bei Arbeiten an Deck und am Gangbord Rettungswesten nicht getragen werden, wenn Schanzkleider von mindestens 0,9 m Höhe oder Geländer gemäß § 47 Abs. 1 der Arbeitsmittelverordnung, BGBl. II Nr. 164/2000 in der jeweils geltenden Fassung, durchgehend gesetzt sind. Diese Bestimmung gilt nicht für Sportfahrzeuge.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40212726","since":"2019-02-01"} -->
+<!-- {"label":"§ 109","id":"NOR40253826","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 § 1.09 Besetzung des Ruders
 - 1. Auf jedem in Fahrt befindlichen Fahrzeug muss das Ruder mit einer hiefür qualifizierten Person im Alter von mindestens 16 Jahren besetzt sein.
-- 2. Die Altersvorschrift gemäß Z 1 gilt nicht für Kleinfahrzeuge ohne Maschinenantrieb.
+- 2. Die Altersvorschrift gemäß Z 1 gilt nicht für Kleinfahrzeuge ohne Maschinenantrieb. In Österreich gilt sie auch nicht für Motorfahrzeuge mit einer Antriebsleistung von weniger als 4,4 kW sowie für Beiboote von Fahrzeugen.
 - 3. Zur sicheren Steuerung des Fahrzeugs muss der Rudergänger in der Lage sein, alle im Steuerhaus ankommenden oder von dort ausgehenden Informationen und Weisungen zu empfangen und zu geben. Insbesondere muss er die Schallzeichen wahrnehmen können und nach allen Seiten ausreichend freie Sicht haben.
 - 4. Bei außergewöhnlichen Umständen muss zur Unterrichtung des Rudergängers ein Ausguck oder ein Horchposten aufgestellt werden.
 - 5. Auf jedem in Fahrt befindlichen schnellen Schiff muss das Ruder von einer Person im Alter von mindestens 21 Jahren besetzt sein, welche die erforderliche Qualifikation nach § 1.02 Z 1 sowie ein Zeugnis gemäß § 4.06 Z 1 lit. b besitzt. Eine zweite Person, die ebenfalls über diese Urkunden verfügt, muss sich ständig im Steuerhaus aufhalten, ausgenommen beim An- und Ablegen sowie in den Schleusenvorhäfen und in den Schleusen.
 - 6. In Österreich dürfen abweichend von Z 5 schnelle Schiffe nur mit mehr als 40 km/h gegenüber stehendem Wasser fahren, wenn das Ruder von einer Person im Alter von mindestens 21 Jahren besetzt ist, die ein Zeugnis zum Nachweis der erforderlichen Qualifikation gemäß § 1.10 Z 1 lit. e sowie ein Zeugnis gemäß § 1.10 Z 1 lit. j besitzt.
-- 7. In Österreich ist die Verwendung von Systemen, die den Kurs bzw. die Geschwindigkeit eines Fahrzeugs oder Verbandes auf Basis von georeferenzierten Daten ohne Eingriff des Schiffsführers in den laufenden Betrieb bestimmen (automatische Bahnführungssysteme), verboten.
+- 7. In Österreich bleibt die volle Verantwortung für Kurs und Geschwindigkeit des Fahrzeugs auch bei der Verwendung von Systemen, die den Kurs bzw. die Geschwindigkeit eines Fahrzeugs oder Verbandes auf Basis von georeferenzierten Daten ohne Eingriff der Schiffsführerin bzw. des Schiffsführers in den laufenden Betrieb bestimmen (Spurführungsassistenten), bei der Schiffsführerin bzw. beim Schiffsführer. Es muss jederzeit möglich sein, diesen Spurführungsassistenten bei jeder Ruderlage und auch bei fehlerhaft arbeitendem Spurführungsassistenten durch Betätigung des Steuerhebels einfach und sicher zu deaktivieren.
 
 ## § 110
-<!-- {"label":"§ 110","id":"NOR40212727","since":"2019-02-01"} -->
+<!-- {"label":"§ 110","id":"NOR40253827","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 § 1.10 Schiffsurkunden und andere Dokumente
 - 1. Folgende ordnungsgemäß ausgefüllte Dokumente müssen an Bord der Fahrzeuge mitgeführt werden:
@@ -209,11 +209,11 @@ In Österreich dürfen Fahrzeuge mit einer Rumpflänge von 2,5 m bis 24 m, die f
   - b) gegebenenfalls ein Eichschein,
   - c) an Bord von Fahrzeugen mit Besatzung eine Besatzungsliste (in Österreich ist ein ordnungsgemäß geführtes Bordbuch ausreichend),
   - d) ein Schiffstagebuch (nur Fahrzeuge mit Maschinenantrieb), ausgenommen Fahrzeuge, die in Staaten registriert sind, in denen kein Schiffstagebuch vorgeschrieben ist (in Österreich ist kein Schiffstagebuch vorgeschrieben),
-  - e) an Bord von Fahrzeugen mit Besatzung das Schiffsführerzeugnis oder die Schiffsführerzeugnisse des Schiffsführers oder der Schiffsführer und für die anderen Mitglieder der Besatzung das Schifferdienstbuch,
+  - e) an Bord von Fahrzeugen mit Besatzung das Befähigungszeugnis der Schiffsführerin bzw. des Schiffsführers oder die Befähigungszeugnisse der Schiffsführerinnen bzw. der Schiffsführer und für die anderen Mitglieder der Besatzung das Schifferdienstbuch mit darin enthaltenem Befähigungsnachweis,
   - f) an Bord von Fahrzeugen mit Besatzung ein Bordbuch mit Aufzeichnungen der Arbeits- und Ruhezeiten,
 sowie sonstige Schifffahrtsdokumente, die nach internationalen Verträgen, Regelungen oder Abkommen erforderlich sind. Im Donauraum sind das insbesondere:
   - g) an Bord von Fahrzeugen mit Besatzung die Bescheinigung über die Ausgabe des Bordbuchs,
-  - h) an Bord von Fahrzeugen in der Radarfahrt das Radarzeugnis oder ein gleichwertiges Zeugnis (in Österreich: Kapitänspatent – Schifferpatent für die Binnenschifffahrt B, Schiffsführerpatent – 20 m, entsprechendes Zeugnis nach den Dienstvorschriften des Bundesheeres),
+  - h) an Bord von Fahrzeugen in der Radarfahrt das Radarzeugnis oder eine gleichwertige Berechtigung,
   - i) die Bescheinigung über Einbau und Funktion von Radaranlage und Wendegeschwindigkeitsanzeiger,
   - j) ein Sprechfunkzeugnis nach den relevanten internationalen und regionalen Übereinkommen,
   - k) die Urkunde „Frequenzzuteilung“, wenn vorgeschrieben,
@@ -237,7 +237,7 @@ sowie sonstige Schifffahrtsdokumente, die nach internationalen Verträgen, Regel
   - h) die Prüfbescheinigungen über tragbare Feuerlöscher und fest installierte Feuerlöschanlagen,
   - i) ein Haftpflichtversicherungsnachweis, wenn vorgeschrieben,
 sowie sonstige Schifffahrtsdokumente, die auf Grund internationaler Verträge, Regelungen oder Abkommen erforderlich sind. Für Kleinfahrzeuge, die Vergnügungszwecken dienen, sind ferner die Dokumente nach lit. b und d nicht erforderlich, und die Urkunde nach lit. a kann durch eine nationale Fahrterlaubnis ersetzt werden. Im Donauraum können Ausnahmen für Ruder- und Segelboote sowie Boote mit Elektroantrieb zugelassen werden.
-In Österreich sind die Ausnahmen gemäß § 101 und § 118 des Schifffahrtsgesetzes anwendbar.
+In Österreich sind die Ausnahmen gemäß § 101 und § 119 des Schifffahrtsgesetzes anwendbar.
 - 3. Wenn erforderlich, muss sich an Bord von Schwimmkörpern eine nationale Fahrterlaubnis befinden.
 In Österreich ist gemäß § 16.02 eine Fahrterlaubnis für Sondertransporte (§ 11.09) oder eine Veranstaltungsbewilligung (§ 11.08) erforderlich.
 - 4. Urkunden, die sich auf Grund der Bestimmungen dieser Verordnung oder anderer anwendbarer Vorschriften an Bord befinden müssen, sind auf Verlangen den Bediensteten der zuständigen Behörden vorzulegen.
@@ -397,10 +397,10 @@ In Österreich gilt die Verpflichtung zum Führen einer Nationalflagge nur auf d
 Jedes Binnenschiff, das zur Güterbeförderung bestimmt ist, ausgenommen Kleinfahrzeuge, muss geeicht sein.
 
 ## § 204
-<!-- {"label":"§ 204","id":"NOR40212745","since":"2019-02-01"} -->
+<!-- {"label":"§ 204","id":"NOR40253828","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 § 2.04 Einsenkungsmarken und Tiefgangsanzeiger
-- 1. An allen Fahrzeugen, ausgenommen Kleinfahrzeuge, müssen Marken angebracht sein, welche die Ebene der größten Einsenkung anzeigen. Für Binnenschiffe sind die Methoden zur Bestimmung der größten Einsenkung und die Bedingungen für die Anbringung der Einsenkungsmarken in den geltenden „Empfehlungen der Donaukommission über die technischen Vorschriften für Binnenschiffe“, der geltenden UNECE-Resolution über die technischen Vorschriften für Binnenschiffe (Resolution 61, http://www.unece.org/trans/main/sc3/sc3res.html) und der geltenden Richtlinie 2016/1629/EU festgelegt. Bei Seeschiffen ersetzt die „Sommer-Frischwassermarke“ die Einsenkungsmarken.
+- 1. An allen Fahrzeugen, ausgenommen Kleinfahrzeuge, müssen Marken angebracht sein, welche die Ebene der größten Einsenkung anzeigen. Für Binnenschiffe sind die Methoden zur Bestimmung der größten Einsenkung und die Bedingungen für die Anbringung der Einsenkungsmarken in der geltenden Richtlinie 2016/1629/EU festgelegt. Bei Seeschiffen ersetzt die „Sommer-Frischwassermarke“ die Einsenkungsmarken.
 - 2. An allen Fahrzeugen, deren Tiefgang 1 m erreichen kann, ausgenommen Kleinfahrzeuge, müssen Tiefgangsanzeiger angebracht sein. Für Binnenschiffe sind die Bedingungen für die Anbringung der Tiefgangsanzeiger in Anlage 2 festgelegt.
 
 ## § 205
@@ -1014,12 +1014,12 @@ Die für den Binnenschifffahrtsfunk genutzte Funkstelle an Bord kann entweder au
 - 7. In Österreich gilt für Kleinfahrzeuge im Fall der Inbetriebnahme von freiwillig an Bord mitgeführten Sprechfunkanlagen Z 3 sinngemäß.
 
 ## § 406
-<!-- {"label":"§ 406","id":"NOR40212790","since":"2019-02-01"} -->
+<!-- {"label":"§ 406","id":"NOR40253829","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 § 4.06 Radar
 - 1. Fahrzeuge dürfen nur dann Radar oder Inland ECDIS (Electronic Chart Display and Information System) Geräte, die für das Steuern des Fahrzeugs mit überlagertem Radarbild eingesetzt werden können (Navigationsmodus), benutzen, wenn
-  - a) das Fahrzeug mit einem für die Binnenschifffahrt geeigneten Radargerät oder gegebenenfalls einem Inland ECDIS Gerät sowie einem Wendegeschwindigkeitsanzeiger ausgerüstet ist. Diese Ausrüstung muss in gutem Betriebszustand und auf der Grundlage der Vorschriften der entsprechenden zuständigen Behörden unter Berücksichtigung der Bedürfnisse der Binnenschifffahrt sowie unter Berücksichtigung der in den geltenden Empfehlungen der Donaukommission über die technischen Vorschriften für Binnenschiffe oder in der geltenden UNECE-Resolution über die technischen Vorschriften für Binnenschiffe oder in der geltenden Richtlinie 2016/1629/EU aufgeführten allgemeinen technischen Anforderungen an Radargeräte zugelassen sein. Nicht frei fahrende Fähren müssen jedoch nicht mit einem Wendegeschwindigkeitsanzeiger ausgerüstet sein;
-  - b) sich an Bord eine Person befindet, die ein Radarpatent, das den Vorschriften der zuständigen Behörden (im Donauraum Donaukommission) entspricht, oder ein gleichwertiges Zeugnis (in Österreich: Kapitänspatent – Schifferpatent für die Binnenschifffahrt B, Schiffsführerpatent – 20 m, entsprechendes Zeugnis nach den Dienstvorschriften des Bundesheeres) besitzt. Unbeschadet der Bestimmungen des § 1.09 Z 3 darf Radar für Übungszwecke bei klarer Sicht bei Tag und Nacht verwendet werden, auch wenn sich eine solche Person nicht an Bord befindet;
+  - a) das Fahrzeug mit einem für die Binnenschifffahrt geeigneten Radargerät oder gegebenenfalls einem Inland ECDIS Gerät sowie einem Wendegeschwindigkeitsanzeiger ausgerüstet ist. Diese Ausrüstung muss in gutem Betriebszustand und auf der Grundlage der Vorschriften der entsprechenden zuständigen Behörden unter Berücksichtigung der Bedürfnisse der Binnenschifffahrt sowie unter Berücksichtigung der in der geltenden Richtlinie 2016/1629/EU aufgeführten allgemeinen technischen Anforderungen an Radargeräte zugelassen sein. Nicht frei fahrende Fähren müssen jedoch nicht mit einem Wendegeschwindigkeitsanzeiger ausgerüstet sein;
+  - b) sich an Bord eine Person befindet, die ein Radarpatent, das den Vorschriften der zuständigen Behörden entspricht, oder eine gleichwertige Berechtigung besitzt. Unbeschadet der Bestimmungen des § 1.09 Z 3 darf Radar für Übungszwecke bei klarer Sicht bei Tag und Nacht verwendet werden, auch wenn sich eine solche Person nicht an Bord befindet;
   - c) das Fahrzeug mit einem Schallgerät ausgerüstet ist, das geeignet ist, das Dreitonzeichen abzugeben. Dies gilt nicht für Kleinfahrzeuge und Fähren. Die zuständigen Behörden können jedoch diese Verpflichtung aufheben.
 Abweichend von § 4.05 müssen Kleinfahrzeuge außerdem mit einer in gutem Betriebszustand befindlichen Sprechfunkanlage für den Verkehrskreis Schiff-Schiff ausgerüstet sein.
 Im Donauraum gelten diese Bestimmungen nicht für die Benutzung der Geräte, sondern nur für die Radarfahrt bei beschränkten Sichtverhältnissen.
@@ -1027,9 +1027,9 @@ Im Donauraum gelten diese Bestimmungen nicht für die Benutzung der Geräte, son
 - 3. Schnelle Schiffe in Fahrt müssen ein Radargerät benutzen.
 
 ## § 407
-<!-- {"label":"§ 407","id":"NOR40212791","since":"2019-02-01"} -->
+<!-- {"label":"§ 407","id":"NOR40253830","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
-§ 4.07 Automatisches Identifikationssystem für die Binnenschifffahrt (Inland-AIS)
+§ 4.07 Automatisches Identifikationssystem für die Binnenschifffahrt (Inland-AIS) und System zur elektronischen Darstellung von Binnenschifffahrtskarten und von damit verbundenen Informationen (Inland ECDIS)
 - 1. Fahrzeuge müssen mit einem Inland-AIS-Gerät ausgerüstet sein, das den Vorschriften des Internationalen Standards für Schiffsverfolgung und Aufspürung in der Binnenschifffahrt (VTT) (Resolution Nr. 63) bzw. in der Europäischen Union der Durchführungsverordnung (EU) Nr. 415/2007 zu den technischen Spezifikationen für Schiffsverfolgungs- und aufspürungssysteme nach Artikel 5 der Richtlinie 2005/44/EG, ABl. L 105 vom 23.4.2007, S. 35, geändert durch die Durchführungsverordnung (EU) Nr. 689/2012, ABl. L 202 vom 28.7.2012, S. 5, und der Vollzugsordnung für den Funkdienst der ITU entspricht. Diese Geräte müssen gemäß den Vorschriften der zuständigen Behörde zertifiziert und installiert und in gutem Betriebszustand sein. Die zuständige Behörde kann die Seeschiffe von diesen Vorschriften befreien. In Österreich müssen die Geräte auch den diesbezüglichen Vorschriften der geltenden UNECE-Resolution über die technischen Vorschriften für Binnenschiffe (Resolution 61) bzw. der geltenden Richtlinie 2016/1629/EU entsprechen. Die Bestimmungen dieser Z 1 gelten in Österreich auch für Seeschiffe.
 Diese Vorschriften gelten nicht für folgende Fahrzeuge:
   - a) Fahrzeuge in Verbänden, ausgenommen das Fahrzeug, das die Hauptantriebskraft stellt,
@@ -1463,7 +1463,7 @@ Verbot der Durchfahrt, ausgenommen Fahrzeuge mit geringer Höhe; die Durchfahrt,
 - 3. Abweichend von Z 2 kann das Durchfahren der Wehröffnung bei Wehren mit einer darüber liegenden Brücke auch durch ein auf der Brücke über der Durchfahrt angebrachtes Tafelzeichen D.1 a) oder D.1 b) (Anlage 7) erlaubt sein.
 
 ## § 628
-<!-- {"label":"§ 628","id":"NOR40212825","since":"2019-02-01"} -->
+<!-- {"label":"§ 628","id":"NOR40253831","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 § 6.28 Durchfahren der Schleusen
 - 1. Bei der Annäherung an die Schleusenvorhäfen müssen die Fahrzeuge ihre Fahrt vermindern. Können oder wollen sie nicht sogleich in die Schleuse einfahren, müssen sie, wenn am Ufer das Tafelzeichen B.5 (Anlage 7) aufgestellt ist, vor diesem anhalten.
@@ -1484,7 +1484,7 @@ In Österreich wird abweichend davon in der Reihenfolge der Einfahrt in den Schl
   - d) ist es verboten, von Fahrzeugen oder Schwimmkörpern Wasser auf Schleusenplattformen oder andere Fahrzeuge oder Schwimmkörper zu schütten oder ausfließen zu lassen;
   - e) ist es verboten nach dem Festmachen des Fahrzeugs bis zur Erlaubnis zur Ausfahrt den Maschinenantrieb zu benutzen. In Österreich dürfen die Propulsionsorgane nur ausnahmsweise benutzt werden, um die Sicherheit bei der Schleusung zu gewährleisten;
   - f) müssen Kleinfahrzeuge Abstand zu den anderen Fahrzeugen halten;
-  - g) in Österreich haben alle Personen an Deck von Sportfahrzeugen mit einer Länge von weniger als 20 m während des Schleusungsvorgangs Rettungswesten zu tragen.
+  - g) in Österreich haben alle Personen an Deck von Kleinfahrzeugen mit einer Länge von weniger als 20 m während des Schleusungsvorgangs Rettungswesten zu tragen.
 - 8. In den Schleusenvorhäfen und in den Schleusen muss zu Fahrzeugen und Verbänden, die ein blaues Licht oder einen blauen Kegel nach § 3.14 Z 1 führen, ein seitlicher Abstand von mindestens 10 m eingehalten werden. Dies gilt jedoch nicht für Fahrzeuge und Verbände, die die gleiche Bezeichnung führen und für die in § 3.14 Z 7 genannten Fahrzeuge.
 - 9. Fahrzeuge und Verbände, die zwei oder drei blaue Lichter oder zwei oder drei blaue Kegel nach § 3.14 Z 2 oder 3 führen, werden allein geschleust. Davon ausgenommen sind Trockengüterschiffe nach ADN, die ausschließlich Container, Großpackmittel (IBC), Großverpackungen, Gascontainer mit mehreren Elementen (MEGC), Tankcontainer und ortsbewegliche Tanks nach ADN Unterabschnitt 7.1.1.18 befördern und die Bezeichnung nach § 3.14 Z 2 führen. Diese können zusammen oder mit Trockengüterschiffen, die ausschließlich Container, Großpackmittel (IBC), Großverpackungen, Gascontainer mit mehreren Elementen (MEGC), Tankcontainer und ortsbewegliche Tanks nach ADN Unterabschnitt 7.1.1.18 befördern und die Bezeichnung nach § 3.14 Z 1 führen, oder mit den in § 3.14 Z 7 genannten Fahrzeugen geschleust werden. Zwischen Bug und Heck der gemeinsam geschleusten Fahrzeuge muss ein Mindestabstand von 10 m eingehalten werden.
 - 10. Fahrzeuge und Verbände, die ein blaues Licht oder einen blauen Kegel nach § 3.14 Z 1 führen, werden nicht zusammen mit Fahrgastschiffen geschleust.
@@ -1504,10 +1504,10 @@ In Österreich wird abweichend davon in der Reihenfolge der Einfahrt in den Schl
   - g) ist der Schleusenaufsicht über Sprechfunk oder Schleusentelefon, durch Glockenschläge oder Zuruf anzuzeigen, dass das Fahrzeug oder der Verband zur Schleusung bereit ist;
   - h) ist in Schleusen die Versorgung von Fahrzeugen mit Treib- oder Betriebsstoffen und die Übernahme von wassergefährdenden Stoffen (§ 31a des Wasserrechtsgesetzes 1959, BGBl. Nr. 215) von Fahrzeug zu Fahrzeug verboten;
   - i) haben Kleinfahrzeuge die im Schleusenbereich aufgestellten besonderen Hinweiszeichen für Kleinfahrzeuge zu beachten. Sportfahrzeuge, die von der Besatzung über Land getragen werden können, haben die Umsetzanlage zu benützen. Werden am oberen Landungsplatz der Umsetzanlage ein rotes Licht oder zwei rote Lichter übereinander angezeigt, ist die Umsetzanlage nicht benutzbar. In diesem Fall dürfen diese Fahrzeuge die Schleuse benützen;
-  - j) dürfen Sportfahrzeuge die Schleuse nicht gemeinsam mit Fahrzeugen, die ein blaues Licht oder einen blauen Kegel gemäß § 3.14 Z 1 führen, benutzen.
+  - j) dürfen Kleinfahrzeuge die Schleuse nicht gemeinsam mit Fahrzeugen, die ein blaues Licht oder einen blauen Kegel gemäß § 3.14 Z 1 führen, benutzen.
 
 ## § 628a
-<!-- {"label":"§ 628a","id":"NOR40212826","since":"2019-02-01"} -->
+<!-- {"label":"§ 628a","id":"NOR40253832","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 § 6.28a Einfahren in und Ausfahren aus Schleusen
 - 1. Die Einfahrt in die Schleuse wird bei Tag und bei Nacht durch Signallichter geregelt, die auf einer Seite oder auf beiden Seiten der Schleuse gezeigt werden. Diese Signallichter bedeuten:
@@ -1529,7 +1529,7 @@ Ausfahrt erlaubt.
 - 5. Die Bestimmungen dieses Paragraphen gelten auch für alle anderen Typen von Vorrichtungen zur Höhenüberwindung wie Schiffshebewerke und Schrägaufzüge.
 - 6. In Österreich haben sich Kleinfahrzeuge, die geschleust werden wollen, über Sprechfunk am Schleusenkanal, über die Außensprechstelle der Schleuse oder, wenn sie sich im Sichtbereich der Schleusenaufsicht befinden, über Mobiltelefon für die Schleusung anzumelden. Sie haben an den für sie bestimmten Warteplätzen zu warten, bis sie von der Schleusenaufsicht zur Einfahrt in die Schleuse aufgefordert werden. Werden Kleinfahrzeuge mit anderen Fahrzeugen gemeinsam geschleust, dürfen sie erst nach diesen in die Schleusenkammer einfahren, müssen hinter diesen, wenn möglich an der gegenüberliegenden Schleusenmauer, festmachen und vorbehaltlich der Bestimmungen des § 6.28 Z 3 mit ausreichendem Abstand hinter den anderen Fahrzeugen aus der Schleusenkammer ausfahren.
 Abweichend davon dürfen Kleinfahrzeuge in allen Schleusen neben anderen Fahrzeugen festmachen, sobald diese schleusungsbereit verheftet sind, und in der gesamten Länge der Schleusenkammer mindestens ein Drittel der nutzbaren Breite der Schleuse für diese Kleinfahrzeuge zur Verfügung steht. In diesem Fall haben Kleinfahrzeuge vor den anderen Fahrzeugen aus der Schleuse auszufahren und ihren Kurs und ihre Geschwindigkeit nach der Ausfahrt aus der Schleuse so einzurichten, dass die Ausfahrt der anderen Fahrzeuge nicht behindert wird.
-Bei den Schleusen Ottensheim, Abwinden, Wallsee, Melk, Altenwörth, Greifenstein und Freudenau dürfen Sportfahrzeuge mit einer Länge von weniger als 20 m bei der Bergschleusung nur innerhalb der stromaufwärtigen zwei Drittel der Schleusenkammer festmachen.
+Bei den Schleusen Ottensheim, Abwinden, Wallsee, Melk, Altenwörth, Greifenstein und Freudenau dürfen Kleinfahrzeuge mit einer Länge von weniger als 20 m bei der Bergschleusung nur innerhalb der stromaufwärtigen zwei Drittel der Schleusenkammer festmachen.
 - 7. In Österreich dürfen Kleinfahrzeuge, die nicht geschleust werden wollen, nicht in den Vorhafen einfahren.
 
 ## § 629
@@ -1551,7 +1551,7 @@ Nach jeder Berg- oder Talschleusung von Fahrzeugen, die ihr Vorrecht geltend gem
 - 5. In Österreich kann für ein Fahrzeug auf Antrag des Verfügungsberechtigten ein Vorrecht bei der Schleusung erteilt werden, wenn dies im Interesse der Sicherheit der Schifffahrt oder von Personen, im öffentlichen Interesse oder im volkswirtschaftlichen Interesse liegt. Das Vorrecht wird durch eine Bescheinigung nach dem Muster des Anhangs 3 erteilt; diese gilt als Bescheid. Die Bescheinigung ist bei Inanspruchnahme des Vorrechtes an Bord mitzuführen.
 
 ## § 630
-<!-- {"label":"§ 630","id":"NOR40212828","since":"2019-02-01"} -->
+<!-- {"label":"§ 630","id":"NOR40253833","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 **6. Abschnitt**
 **Beschränkte Sichtverhältnisse; Radarfahrt**
@@ -1561,12 +1561,13 @@ Nach jeder Berg- oder Talschleusung von Fahrzeugen, die ihr Vorrecht geltend gem
 - 3. Beim Anhalten bei beschränkten Sichtverhältnissen ist das Fahrwasser soweit wie möglich frei zu machen.
 - 4. Fahrzeuge, die die Fahrt fortsetzen, müssen sich beim Begegnen so weit rechts halten, wie es für eine Vorbeifahrt an Backbord erforderlich ist. § 6.04 Z 4, 5 und 6 und § 6.05 gelten nicht bei beschränkten Sichtverhältnissen. Jedoch kann die zuständige Behörde das Begegnen Steuerbord zu Steuerbord gestatten, wenn es die nautischen Bedingungen von bestimmten Wasserstraßen verlangen.
 - 5. Schleppverbände müssen unverzüglich den nächsten sicheren Liege- oder Ankerplatz aufsuchen, wenn eine Verständigung durch Sichtzeichen zwischen den Anhängen und dem Fahrzeug mit Maschinenantrieb nicht mehr möglich ist. Schleppverbände in der Talfahrt dürfen die Fahrt mit Radar nur bis zum nächsten sicheren Liege- oder Ankerplatz fortsetzen. Für solche Schleppverbände gelten die Bestimmungen des § 6.33.
-- 6. In Österreich haben Sportfahrzeuge mit einer Länge von weniger als 20 m, die keine Radarfahrer sind, bei beschränkten Sichtverhältnissen das Fahrwasser unverzüglich freizumachen.
+- 6. In Österreich haben Kleinfahrzeuge mit einer Länge von weniger als 20 m, die keine Radarfahrer sind, bei beschränkten Sichtverhältnissen das Fahrwasser unverzüglich freizumachen.
+- 7. In Österreich ist das Begegnen Steuerbord zu Steuerbord in freien Fließstrecken sowie im Schleusenbereich gestattet, wenn eine eindeutige Absprache der Begegnung über Funk erfolgt ist.
 
 ## § 631
-<!-- {"label":"§ 631","id":"NOR40212829","since":"2019-02-01"} -->
+<!-- {"label":"§ 631","id":"NOR40253834","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
-§ 6.31 Kommunikation beim Stillliege
+§ 6.31 Kommunikation beim Stillliegen
 - 1. Fahrzeuge und Schwimmkörper, die im Fahrwasser oder in dessen Nähe außerhalb der Häfen oder der durch die zuständigen Behörden bestimmten Liegestellen stillliegen, müssen bei beschränkten Sichtverhältnissen ihre Sprechfunkanlage im Verkehrskreis Schiff-Schiff auf Empfang geschaltet haben. Sobald sie über Sprechfunk vernehmen, dass sich andere Fahrzeuge nähern oder sobald und solange sie das nach § 6.32 Z 4 oder nach § 6.33 Z 1 lit. b vorgeschriebene Schallzeichen eines herankommenden Fahrzeugs vernehmen, müssen sie über Sprechfunk ihre Position (Stromkilometer) bekanntgeben.
 - 2. Bei einem Schubverband gilt Z 1 nicht für andere Fahrzeuge des Verbandes als das schiebende Fahrzeug. Bei Koppelverbänden gelten sie nur für eines der Fahrzeuge des Verbandes. Bei einem Schleppverband gilt Z 1 für das Schleppboot und den letzten Anhang.
 - 3. Dieser Paragraph gilt auch für Fahrzeuge, die im Fahrwasser oder in dessen Nähe festgefahren sind und andere Fahrzeuge gefährden können.
@@ -1658,7 +1659,7 @@ müssen andere Fahrzeuge ausweichen.
 - 4. In Österreich sind, wenn das Eistreiben im Durchschnitt drei Zehntel der Strombreite erreicht oder in Stauräumen die Eisdecke zuzufrieren droht, stillliegende Fahrzeuge, Schwimmkörper und erforderlichenfalls schwimmende Anlagen aus dem Fahrwasser und an Land oder in einen Hafen zu bringen. Ist dies nicht möglich, sind sie in Buchten, Nebenarme oder an schützende Uferstellen zu bringen und dort so sicher festzumachen, dass sie sich nicht losreißen können.
 
 ## § 702
-<!-- {"label":"§ 702","id":"NOR40212837","since":"2019-02-01"} -->
+<!-- {"label":"§ 702","id":"NOR40253835","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 § 7.02 Stillliegen
 - 1. Fahrzeuge und Schwimmkörper sowie schwimmende Anlagen dürfen nicht stillliegen:
@@ -1676,6 +1677,12 @@ müssen andere Fahrzeuge ausweichen.
   - l) in den Schleusenvorhäfen, es sei denn, es wurde von den zuständigen Behörden genehmigt.
 - 2. Auf Abschnitten, auf denen das Stillliegen nach Z 1 lit. a bis d verboten ist, dürfen Fahrzeuge und Schwimmkörper sowie schwimmende Anlagen nur auf den Liegestellen, die durch eines der Tafelzeichen E.5 bis E.7 (Anlage 7) gekennzeichnet sind und nur unter den in den nachstehenden §§ 7.03 bis 7.06 festgelegten Voraussetzungen stillliegen.
 - 3. In Österreich dürfen abweichend von Z 1 und 2 Fahrzeuge, um zu laden oder zu löschen, Fahrgäste ein- oder auszuschiffen, sich mit Treibstoffen, Betriebsstoffen und Verpflegung zu versorgen und alle sonstigen für die Fortsetzung der Fahrt notwendigen Maßnahmen zu treffen, außerhalb von Häfen nur an öffentlichen Länden oder Privatländen unter Einhaltung der für die Länden erlassenen Benützungsvorschriften (Widmung, Liegeordnung) landen. Das Landen an anderen Stellen ist nur im Einzelfall mit Zustimmung der zuständigen Schifffahrtsaufsicht gestattet. Die Zustimmung ist zu versagen, wenn auf die Voraussetzungen des § 16 Abs. 1 Z 1 bis 10 des Schifffahrtsgesetzes nicht ausreichend Bedacht genommen wurde. Im Notfall hat der Schiffsführer die Landung umgehend dem nächsten erreichbaren Schifffahrtsaufsichtorgan zu melden.
+- 4. In Österreich dürfen Fahrzeuge an öffentlichen Länden maximal eine Woche stillliegen, sofern durch Schifffahrtszeichen nichts Anderes verordnet wurde. Ausgenommen davon sind
+  - a) Fahrzeuge, die während des Stillliegens keine Verbrennungskraftmaschinen verwenden,
+  - b) Fahrzeuge an öffentlichen Länden mit Landstromversorgung,
+  - c) Schiffe, die gefährliche Güter befördern, an dafür bestimmten Länden oder
+  - d) das Stillliegen unter besonderen Umständen, die eine längere Liegedauer erfordern (zB Schifffahrtssperre, technische Gebrechen, Krankheit). Das Vorliegen eines dieser Umstände ist der örtlich zuständigen Schifffahrtsaufsicht gemeinsam mit dem voraussichtlichen Ablegedatum zu melden.
+- 5. Wenn in Österreich an öffentlichen Länden funktionsfähige und geeignete Landstromversorgungsanlagen vorhanden sind, gilt beim Stillliegen von mehr als einer Stunde ein Verbot der Nutzung von bordeigenen Anlagen zur Stromerzeugung; dies gilt nicht, wenn die Nutzung der bordeigenen Anlagen zur Stromerzeugung zur Abwendung einer akuten Gefahr im Falle von Havarien und in Notfällen erforderlich ist. Nicht funktionsfähige Landversorgungsanlagen sind vom Schiffsführer bzw. der Schiffsführerin an die vor Ort bekannt gemachte Kontaktstelle zu melden.
 
 ## § 703
 <!-- {"label":"§ 703","id":"NOR40212838","since":"2019-02-01"} -->
@@ -1737,7 +1744,7 @@ Auf Liegestellen, die durch eines der Tafelzeichen E.5.4 bis E.5.15 (Anlage 7) g
 - 3. In besonderen Fällen kann die zuständige Behörde für das Stillliegen Ausnahmen zulassen.
 
 ## § 708
-<!-- {"label":"§ 708","id":"NOR40212843","since":"2019-02-01"} -->
+<!-- {"label":"§ 708","id":"NOR40253836","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 § 7.08 Wache und Aufsicht
 - 1. An Bord von Fahrzeugen, die im Fahrwasser – in Österreich außerhalb gekennzeichneter Liegeplätze – stillliegen, muss sich ständig eine einsatzfähige Wache aufhalten.
@@ -1745,14 +1752,14 @@ In Österreich gilt dies auch für Fahrzeuge, die leck sind, für Fahrzeuge, die
 - 2. An Bord stillliegender Fahrzeuge, die eine Bezeichnung nach § 2.06 oder § 3.14 führen, muss sich ständig eine einsatzfähige Wache aufhalten. Die zuständige Behörde kann jedoch die Fahrzeuge, die in einem Hafenbecken stillliegen, von dieser Verpflichtung befreien. Im Donauraum dürfen Fahrzeuge ohne Besatzung, die die Bezeichnung nach § 3.14 führen, in Hafenbecken und auf Liegeplätzen, wo eine ständige Aufsicht sichergestellt ist, ohne Wache an Bord stillliegen.
 In Österreich müssen abweichend davon Tankschiffe, die gefährliche Güter befördern, und alle Fahrzeuge, die eine Bezeichnung nach § 3.14 führen, keine einsatzfähige Wache an Bord haben, wenn sie an einem gekennzeichneten Liegeplatz stillliegen, an dem ein sicherer Zugang von Land und eine Beaufsichtigung durch einen Sachkundigen gemäß ADN sichergestellt ist.
 - 3. An Bord stillliegender Fahrgastschiffe, auf denen sich Fahrgäste befinden, muss sich ständig eine einsatzfähige Wache aufhalten.
-In Österreich gilt dies für alle Fahrzeuge, auf denen sich Fahrgäste aufhalten.
+In Österreich gilt dies für alle Fahrzeuge, auf denen sich Fahrgäste aufhalten. Die Wache hat die für die an Bord befindliche Anzahl von Fahrgästen gemäß Schiffsbetriebsverordnung – SchBV, BGBl. II Nr. 42/2022 in der jeweils geltenden Fassung, vorgeschriebenen Sachkundigen für die Fahrgastschifffahrt bzw. Fahrgastbetreuer und Atemschutzgeräteträger zu umfassen und muss bei nebeneinander stillliegenden Fahrgastschiffen sicherstellen, dass die Fahrzeuge bei Brand voneinander getrennt werden können.
 - 4. Alle anderen stillliegenden Fahrzeuge, Schwimmkörper und schwimmenden Anlagen müssen, sofern es die örtlichen Umstände erfordern oder die zuständigen Behörden dies vorschreiben, unter Aufsicht einer Person stehen, die in der Lage ist, im Bedarfsfall unverzüglich einzugreifen. In Österreich kann eine Person mehrere Fahrzeuge bzw. Schwimmkörper beaufsichtigen, wenn diese nahe beieinander liegen und ein sicherer Zugang zu jedem gewährleistet ist.
 - 5. Befindet sich kein Schiffsführer auf dem Fahrzeug, so ist für den Einsatz der Wache oder der Aufsicht der Betreiber oder, wenn dieser nicht ermittelt werden kann, der Eigentümer zuständig.
 - 6. An Bord stillliegender Fahrzeuge, die die Kennzeichnung gemäß § 2.06 tragen, ist eine einsatzfähige Wache nicht erforderlich, wenn
   - a) verflüssigtes Erdgas (LNG) an Bord der Fahrzeuge nicht als Brennstoff verbraucht wird,
   - b) die technischen Daten des LNG-Systems der Fahrzeuge aus der Ferne abgelesen werden und
   - c) die Fahrzeuge von einer Person beaufsichtigt werden, die in der Lage ist, im Bedarfsfall rasch einzugreifen.
-- 7. In Österreich kann die Wache gemäß Z 1 bis 3 mehrere Fahrzeuge bewachen, wenn diese so nebeneinander liegen, dass ein sicherer Übergang von Fahrzeug zu Fahrzeug möglich ist.
+- 7. In Österreich kann die Wache gemäß Z 1 und 2 mehrere Fahrzeuge bewachen, wenn diese so nebeneinander liegen, dass ein sicherer Übergang von Fahrzeug zu Fahrzeug möglich ist.
 
 ## § 801
 <!-- {"label":"§ 801","id":"NOR40212844","since":"2019-02-01"} -->
@@ -1780,7 +1787,7 @@ Ist das Fahrzeug zum Halten gebracht, sind alle noch in Betrieb befindlichen Mot
 - 8. Der Schiffsführer, der das Bleib-weg-Signal wahrnimmt, muss dies den nächsten erreichbaren Organen der zuständigen Behörde unter Nutzung aller Möglichkeiten unverzüglich melden.
 
 ## § 802
-<!-- {"label":"§ 802","id":"NOR40212845","since":"2019-02-01"} -->
+<!-- {"label":"§ 802","id":"NOR40253837","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 § 8.02 Meldepflicht
 - 1. Die Schiffsführer von folgenden Fahrzeugen und Verbänden müssen sich vor der Einfahrt in eine Strecke oder vor der Vorbeifahrt an einem Verkehrsposten, einer Verkehrszentrale oder vor der Durchfahrt einer Schleuse, die von den zuständigen Behörden gekennzeichnet sind, gegebenenfalls mit Hilfe des Zeichens B.11 (Anlage 7), melden:
@@ -1790,7 +1797,7 @@ Ist das Fahrzeug zum Halten gebracht, sind alle noch in Betrieb befindlichen Mot
   - d) Seeschiffe, ausgenommen Sportfahrzeuge;
   - e) Sondertransporte nach § 1.21;
   - f) andere Fahrzeuge und Verbände, wenn von der zuständigen Behörde vorgeschrieben.
-In Österreich hat die Meldung gemäß lit. a vor Antritt der Reise, wenn diese im Inland beginnt, andernfalls spätestens bei der Einreise des Fahrzeugs zu erfolgen. Die Meldung ist, soweit sie nicht im Wege eines Binnenschifffahrts-Informationsdienstes abgegeben wird, an eine Schleusenaufsicht gemäß Anhang 2 zu richten. In Österreich sind die Meldungen gemäß lit. b bis f nicht erforderlich und Bunkerboote sind von der Meldepflicht gemäß lit. a ausgenommen, wenn sie nur zum Bunkern oder Bilgenentölen eingesetzt werden.
+In Österreich hat die Meldung gemäß lit. a vor Antritt der Reise, wenn diese im Inland beginnt, andernfalls spätestens bei der Einreise des Fahrzeugs zu erfolgen. Die Meldung ist, soweit sie nicht im Wege eines Binnenschifffahrts-Informationsdienstes (www.ceeris.eu) abgegeben wird, per E-Mail an eine Schleusenaufsicht gemäß Anhang 2 zu richten. In Österreich sind die Meldungen gemäß lit. b bis f nicht erforderlich und Bunkerboote sind von der Meldepflicht gemäß lit. a ausgenommen, wenn sie nur zum Bunkern oder Bilgenentölen eingesetzt werden.
 - 2. Die Schiffsführer von Fahrzeugen nach Z 1 müssen folgende Angaben mitteilen:
   - a) Art des Fahrzeugs (Schiffsgattung);
   - b) Name des Fahrzeugs;
@@ -1807,7 +1814,7 @@ In Österreich hat die Meldung gemäß lit. a vor Antritt der Reise, wenn diese 
   - m) vorgeschriebene Bezeichnung für die Beförderung der gefährlichen Güter;
   - n) Anzahl der an Bord befindlichen Personen;
   - o) Anzahl der Container.
-- 3. Die unter Z 2 genannten Angaben mit Ausnahme von lit. c) und h) können auch von anderen Stellen oder Personen schriftlich, telefonisch oder, wenn es möglich ist, auf elektronischem Wege der zuständigen Behörde mitgeteilt werden. In jedem Fall muss der Schiffsführer melden, wann er mit seinem Fahrzeug oder Verband in den meldepflichtigen Bereich einfährt und diesen wieder verlässt.
+- 3. Die unter Z 2 genannten Angaben mit Ausnahme von lit. c) und h) können auch von anderen Stellen oder Personen per E-Mail oder Binnenschifffahrts-Informationsdienst (www.ceeris.eu) der zuständigen Behörde mitgeteilt werden. In jedem Fall muss der Schiffsführer melden, wann er mit seinem Fahrzeug oder Verband in den meldepflichtigen Bereich einfährt und diesen wieder verlässt.
 - 4. Unterbricht ein Fahrzeug oder ein Verband in einer meldepflichtigen Strecke die Fahrt für mehr als zwei Stunden, muss der Schiffsführer Beginn und Ende der Unterbrechung melden.
 - 5. Ändern sich die Angaben nach Z 2 während der Fahrt in der meldepflichtigen Strecke, ist dies der zuständigen Behörde unverzüglich mitzuteilen.
 - 6. Diese Angaben sind vertraulich und dürfen von der zuständigen Behörde nicht an Dritte mit Ausnahme der benachbarten zuständigen Behörden in Fahrtrichtung des Fahrzeugs übermittelt werden. Bei Havariefällen ist die zuständige Behörde jedoch ermächtigt, den Nothilfediensten die zur Organisierung der Hilfe erforderlichen Angaben zu geben.
@@ -1830,7 +1837,7 @@ Zugänge und Öffnungen dürfen nur soweit notwendig für kurze Zeit mit Genehmi
 - 4. Nach der Bebunkerung mit verflüssigtem Erdgas (LNG) ist eine Lüftung aller von Deck aus zugänglichen Räume erforderlich.
 
 ## § 1001
-<!-- {"label":"§ 1001","id":"NOR40212846","since":"2019-02-01"} -->
+<!-- {"label":"§ 1001","id":"NOR40253838","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 **9. Kapitel**
 **(ohne Inhalt)**
@@ -1845,8 +1852,8 @@ Im Sinne dieses Kapitels bedeuten:
   - d) „Altöl“: gebrauchtes und sonstiges nicht mehr verwendbares Motoren-, Getriebe- und Hydrauliköl;
   - e) „Bilgenwasser“: ölhaltiges Wasser aus Bilgen des Maschinenraumbereichs, Pieks, Kofferdämmen und Wallgängen;
   - f) „Altfett“: gebrauchtes Fett, das nach Austritt aus Buchsen, Lagern und Schmieranlagen anfällt und sonstiges nicht mehr verwendbares Fett;
-  - g) „anderer Schiffsbetriebsabfall”: häusliches Abwasser, Hausmüll, Klärschlamm, Slops und übrigen Sonderabfall im Sinne der Z 3;
-  - h) „Abfall aus dem Ladungsbereich“: Abfall und Abwasser, die im Zusammenhang mit der Ladung an Bord des Fahrzeugs entstehen; Restladung und Umschlagsrückstände im Sinne der Z 2 lit. b und d fallen nicht unter diese Begriffsbestimmung;
+  - g) „anderer Schiffsbetriebsabfall”: häusliches Abwasser, Hausmüll, Klärschlamm, Slops und sonstigen Sonderabfall im Sinne der Z 2;
+  - h) „Abfall aus dem Ladungsbereich“: Abfall und Abwasser, die im Zusammenhang mit der Ladung an Bord des Fahrzeugs entstehen; Restladung und Umschlagsrückstände im Sinne der lit. i und j fallen nicht unter diese Begriffsbestimmung;
   - i) „Restladung“: die flüssige Ladung, die nach dem Löschen ohne Einsatz eines Nachlenzsystems im Ladetank und im Leitungssystem verbleibt, sowie Trockenladung, die nach dem Löschen ohne den Einsatz von Besen, Kehrmaschinen oder Vakuumreinigern im Laderaum verbleibt;
   - j) „Umschlagsrückstände”: Ladung, die beim Umschlag außerhalb des Laderaums auf das Fahrzeug gelangt;
   - k) „Annahmestelle“: ein Fahrzeug oder eine Einrichtung an Land, die von den zuständigen Behörden zur Annahme von Schiffsabfällen zugelassen sind.
@@ -1856,25 +1863,25 @@ Im Sinne dieses Kapitels bedeuten:
   - c) „Slops”: ein pumpfähiges oder nicht pumpfähiges Gemisch aus Ladungsrückständen und Waschwasserresten, Rost oder Schlamm;
   - d) „sonstiger Sonderabfall”: Schiffsbetriebsabfall außer dem öl- und fetthaltigen Schiffsbetriebsabfall und den unter lit. a bis c genannten Abfällen.
 
-## § 1002
-<!-- {"label":"§ 1002","id":"NOR40212847","since":"2019-02-01"} -->
-
-§ 10.02 Pflicht zur Beachtung regionaler Vorschriften
-Bei der Anwendung der Bestimmungen dieses Kapitels sind auch die auf der betreffenden Wasserstraße geltenden Vorschriften über Gewässerschutz und Abfallentsorgung, wie zB die einschlägigen Empfehlungen der Donaukommission zu beachten. In Österreich sind das insbesondere die Bestimmungen der §§ 32 und 32a des Wasserrechtsgesetzes 1959 sowie das Abfallwirtschaftsgesetz 2002, BGBl. I Nr. 102/2002.
-
 ## § 1003
-<!-- {"label":"§ 1003","id":"NOR40212848","since":"2019-02-01"} -->
+<!-- {"label":"§ 1003","id":"NOR40253840","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 § 10.03 Allgemeine Sorgfaltspflicht – Gewässerschutz
-Der Schiffsführer, die übrige Besatzung und sonstige Personen an Bord müssen die nach den Umständen gebotene Sorgfalt anwenden, um eine Verschmutzung der Wasserstraße zu vermeiden und um die Menge des erzeugten Abfalls so gering wie möglich zu halten und eine Vermischung verschiedener Abfallarten soweit wie möglich zu vermeiden.
+Der Schiffsführer, die übrige Besatzung und sonstige Personen an Bord müssen die nach den Umständen gebotene Sorgfalt anwenden, um eine Verunreinigung der Wasserstraße zu vermeiden und um die Menge des erzeugten Abfalls so gering wie möglich zu halten und eine Vermischung verschiedener Abfallarten soweit wie möglich zu vermeiden.
 
 ## § 1004
-<!-- {"label":"§ 1004","id":"NOR40212849","since":"2019-02-01"} -->
+<!-- {"label":"§ 1004","id":"NOR40253841","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
-§ 10.04 Verbot der Einbringung und Einleitung
-- 1. Es ist verboten, öl- und fetthaltigen Schiffsbetriebsabfall, Slops, Hausmüll, Klärschlamm oder sonstigen Sonderabfall sowie Ladungsteile und Abfall aus dem Ladungsbereich in die Wasserstraße einzubringen oder einzuleiten.
-- 2. Ausnahmen von diesem Verbot sind nur gemäß den auf der betreffenden Wasserstraße geltenden Bestimmungen über Gewässerschutz und Entsorgung von Schiffsbetriebsabfällen zugelassen. In Österreich ist das Einleiten von separiertem Wasser ausschließlich von Fahrzeugen und schwimmenden Anlagen, die für die gewerbsmäßige Übernahme und Behandlung von ölhaltigen Abwässern (Bilgenwasser) zugelassen sind und über Einrichtungen verfügen, die eine Separation bis zu einem Restölgehalt von höchstens 5 ppm gewährleisten, zugelassen. Dies gilt nicht in Häfen und Schleusen.
-- 3. Unbeschadet der auf der betreffenden Wasserstraße geltenden Bestimmungen über Gewässerschutz und der „Empfehlungen der Donaukommission zur Organisierung der Sammlung von Schiffsabfällen in der Donauschifffahrt“ hat der Schiffsführer bei drohendem oder unbeabsichtigt erfolgtem Einleiten oder Einbringen von Abfällen nach Z 1 dies unverzüglich den nächsten zuständigen Behörden und nach Möglichkeit den Fahrzeugen, die sich in der Nähe des Ortes des Einleitens oder Einbringens befinden, unter möglichst genauer Angabe der Art und Menge sowie des Ortes des Einleitens oder Einbringens und der getroffenen Maßnahmen zu melden.
+§ 10.04 Beitrag zur Gewässerreinhaltung
+- 1. Der Schiffsführer, die übrige Besatzung und sonstige Personen an Bord haben sich
+  - a) bei der Schifffahrt,
+  - b) beim Betrieb des Fahrzeuges,
+  - c) bei der Instandhaltung des Fahrzeuges,
+  - d) beim Transport und Umschlag von Gütern und
+  - e) bei der Sammlung und Übergabe von Abfall und Abwasser
+mit der im Sinne der §§ 1297 und 1299 des Allgemeinen bürgerlichen Gesetzbuches (ABGB), JGS Nr. 946/1811, in der Fassung des Bundesgesetzes BGBl. I Nr. 175/2021, gebotenen Sorgfalt so zu verhalten, um zur Reinhaltung der Gewässer im Sinne des § 30 des Wasserrechtsgesetzes 1959 beizutragen.
+(Anm.: Z 2 aufgehoben durch Art. 1 Z 39, BGBl. II Nr. 204/2023)
+- 3. Unbeschadet der auf der betreffenden Wasserstraße geltenden Bestimmungen über Gewässerschutz hat der Schiffsführer bei drohendem oder unbeabsichtigt erfolgtem Einleiten oder Einbringen von Abfällen nach Z 1 dies unverzüglich den nächsten zuständigen Behörden und nach Möglichkeit den Fahrzeugen, die sich in der Nähe des Ortes des Einleitens oder Einbringens befinden, unter möglichst genauer Angabe der Art und Menge sowie des Ortes des Einleitens oder Einbringens und der getroffenen Maßnahmen zu melden.
 - 4. In Österreich muss die Meldung gemäß Z 3 enthalten:
   - a) Art, Name, Nationalität und amtliches Kennzeichen des Fahrzeugs, von dem gemeldet wird;
   - b) die Stelle der Verunreinigung;
@@ -1884,6 +1891,7 @@ Der Schiffsführer, die übrige Besatzung und sonstige Personen an Bord müssen 
   - f) die Verteilung der Verunreinigung an der Oberfläche des Gewässers;
   - g) das Ausmaß der Verunreinigung.
 - 5. In Österreich müssen Tankschiffe, die Güter befördern, die schwimmfähig und nicht mit Wasser mischbar sind, und die so leck geworden sind, dass sie Ladung verlieren, in den nächstgelegenen Hafen mit Ölsperre einlaufen, um den lecken Tank zu entleeren oder zu dichten. Dies gilt nicht, wenn vorher der lecke Tank bei einer außerhalb eines solchen Hafens gelegenen Umschlagsanlage entleert oder gedichtet werden kann.
+- 6. In Österreich kann die Schifffahrtsaufsicht im Rahmen von Kontrollen technische Vorrichtungen, die eine Einleitung von Abwässern oder Klärschlamm in das Gewässer ermöglichen, verplomben, wenn es zur Vermeidung illegaler Einleitungen erforderlich erscheint. Eine Liste der verplombten Fahrzeuge ist zentral durch die Bundesministerin bzw. den Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie zu führen. Eine Beschädigung oder Entfernung der Plombe ist der Schifffahrtsaufsicht unter Angabe der Gründe unverzüglich zu melden.
 
 ## § 1005
 <!-- {"label":"§ 1005","id":"NOR40212850","since":"2019-02-01"} -->
@@ -1947,7 +1955,7 @@ Wenn in den Vorschriften gemäß § 10.02 vorgesehen, muss jedes Fahrzeug über 
 Als Übergangsmaßnahme kann der Schiffskörper bis zur vollständigen Entfernung und Ersatz der die oben angeführten Stoffe enthaltenden Antifoulingfarben mit einer Beschichtung versehen werden, die verhindert, dass die oben angeführten Stoffe aus den unter der Beschichtung liegenden Antifoulingfarben in das Gewässer gelangen.
 
 ## § 1010
-<!-- {"label":"§ 1010","id":"NOR40212855","since":"2019-02-01"} -->
+<!-- {"label":"§ 1010","id":"NOR40253842","since":"2023-06-30"} -->
 
 § 10.10 Sorgfaltspflicht beim Bunkern von verflüssigtem Erdgas (LNG)
 - 1. Die in § 10.07 Z 2 lit. b und c und Z 3 lit. a und e genannten Vorschriften gelten nicht beim Bunkern von verflüssigtem Erdgas (LNG).
@@ -1970,6 +1978,7 @@ Als Übergangsmaßnahme kann der Schiffskörper bis zur vollständigen Entfernun
   - a) Vollständige Entleerung der Rohrleitungen für das Bunkern von verflüssigtem Erdgas (LNG) bis zum Brennstofftank;
   - b) Schließen der Ventile, Trennen der Schlauchleitungen und der Verbindung zwischen Fahrzeug und Bunkerstelle für verflüssigtes Erdgas (LNG);
   - c) Meldung an die zuständige Behörde, dass das Bunkern abgeschlossen ist.
+- 9. In Österreich müssen die auf schwimmenden LNG-Bunkerstellen direkt am Bunkervorgang beteiligten Personen LNG-Sachkunde gemäß § 130 Abs. 1 Z 2 SchFG nachweisen.
 
 ## § 1101
 <!-- {"label":"§ 1101","id":"NOR40212856","since":"2019-02-01"} -->
@@ -1989,10 +1998,10 @@ Als Übergangsmaßnahme kann der Schiffskörper bis zur vollständigen Entfernun
 - 2. Für die österreichische Donaustrecke sind für den Sonnenauf- und untergang gemäß § 1.01 lit. d Z 6 und 7 die im Anhang 4 angegebenen Zeitpunkte maßgebend. Während der auf Grund des Zeitzählungsgesetzes, BGBl. Nr. 78/1976, durch Verordnung der Bundesregierung festgesetzten Sommerzeit ist zu den in der Tabelle des Anhanges angegebenen Zeiten eine Stunde hinzuzuzählen.
 
 ## § 1102
-<!-- {"label":"§ 1102","id":"NOR40212857","since":"2019-02-01"} -->
+<!-- {"label":"§ 1102","id":"NOR40253843","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 § 11.02 Schifffahrtsaufsichtsorgane; Schleusenaufsichten; Hafenmeister; betraute Personen
-- 1. Schifffahrtsaufsichtsorgane sind Bedienstete des Bundesministeriums für Verkehr, Innovation und Technologie, die mit schifffahrtspolizeilichen Aufgaben gemäß § 38 Abs. 1 des Schifffahrtsgesetzes betraut sind. Die zur Wahrnehmung dieser Aufgaben eingerichteten Außenstellen der Schifffahrtsaufsicht sind im Anhang 5 festgelegt.
+- 1. Schifffahrtsaufsichtsorgane sind Bedienstete des Bundesministeriums für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, die mit schifffahrtspolizeilichen Aufgaben gemäß § 38 Abs. 1 des Schifffahrtsgesetzes betraut sind. Die zur Wahrnehmung dieser Aufgaben eingerichteten Außenstellen der Schifffahrtsaufsicht sind im Anhang 5 festgelegt.
 - 2. Den Schifffahrtsaufsichtsorganen ist ein Dienstausweis nach dem Muster des Anhangs 6 auszustellen. Sie haben den Dienstausweis bei sich zu tragen und sich bei Amtshandlungen auf Verlangen damit auszuweisen. Scheidet eine öffentlich-rechtliche Bedienstete bzw. ein öffentlich-rechtlicher Bediensteter aus dem Dienststand oder eine Bedienstete bzw. ein Bediensteter aus dem privatrechtlichen Dienstverhältnis aus, hat sie bzw. er den Ausweis unverzüglich der Dienstbehörde zu übermitteln. Schifffahrtsaufsichtsorgane in dunkelblauer Dienstbekleidung tragen auf dem linken Oberärmel ein Dienstabzeichen nach dem Muster des Anhangs 7. Beim Leiter einer Schifffahrtsaufsicht (Strommeister) wird das Dienstabzeichen durch den Schriftzug „STROMMEISTER“ ergänzt.
 - 3. Zur Wahrnehmung der gemäß § 10 Abs. 2 Z 1 des Wasserstraßengesetzes, BGBl. I Nr. 177/2004, der via donau – Österreichische Wasserstraßen-Gesellschaft übertragenen Aufgaben der schifffahrtspolizeilichen Verkehrsregelung bei den Schleusen der Staustufen auf der Wasserstraße Donau (Schleusenaufsicht) werden die im Anhang 2 angeführten Schleusenaufsichten festgelegt. Den Bediensteten der Schleusenaufsicht ist ein Dienstausweis nach dem Muster des Anhangs 8 auszustellen. Die Bediensteten tragen bei der Ausübung ihres Dienstes eine dunkelblaue Dienstbekleidung und ein Dienstabzeichen nach dem Muster des Anhangs 9 auf dem linken Oberärmel. Sie haben den Dienstausweis bei sich zu tragen und sich bei Amtshandlungen auf Verlangen damit auszuweisen. Dienstausweis und Dienstabzeichen sind im Falle eines Widerrufs der Bestellung zurückzustellen. Bedienstete der Schleusenaufsicht sind berechtigt Anordnungen gemäß § 38 Abs. 3 des Schifffahrtsgesetzes zu erteilen.
 - 4. Für die öffentlichen Häfen der Stadt Wien (Wien-Freudenau, Wien-Lobau und Wien-Albern) und der Stadt Linz (Stadthafen, Industrie- und Tankhafen) sowie für den Ennshafen sind geeignete Bedienstete der Hafenverwaltung auf deren Vorschlag zu Hafenmeistern zu bestellen, sofern diese Personen die im § 40 Abs. 3 des Schifffahrtsgesetzes genannten Voraussetzungen erfüllen. Die Kenntnisse der Verwaltungsvorschriften sind auf Grund einer mündlichen Prüfung zu beurteilen. Die Bestellung kann für einen oder mehrere Häfen ausgesprochen werden. Die Bestellung ist zu widerrufen, wenn Umstände eintreten, die der Ausübung des Dienstes abträglich sind; dies ist insbesondere der Fall, wenn der Hafenmeister nicht mehr Bediensteter der Hafenverwaltung ist oder Bestellungserfordernisse nicht mehr erfüllt. Dem Hafenmeister ist ein Dienstausweis nach dem Muster des Anhangs 10 auszustellen. Der Hafenmeister hat bei der Ausübung seines Dienstes den Dienstausweis bei sich zu tragen und sich bei Amtshandlungen auf Verlangen damit auszuweisen; darüber hinaus hat er ein Dienstabzeichen nach dem Muster des Anhangs 11 sichtbar auf der linken Brustseite zu tragen. Dienstausweis und Dienstabzeichen sind im Falle eines Widerrufs der Bestellung zurückzustellen. Hafenmeister sind berechtigt, im Bereich des Hafens, für den sie bestellt sind, Anordnungen gemäß § 38 Abs. 3 des Schifffahrtsgesetzes zu erteilen, und verpflichtet Meldungen an die zuständige Behörden entgegenzunehmen und an diese weiterzuleiten.
@@ -2006,7 +2015,7 @@ Als Übergangsmaßnahme kann der Schiffskörper bis zur vollständigen Entfernun
     - aa) die Vorlage der Zulassungsurkunde, des Befähigungsausweises, des Schiffstagebuches und sonstiger die Besatzung oder die Ladung des Fahrzeugs betreffender Dokumente zu verlangen,
     - bb) im Fall eines Verdachtes einer Verwaltungsübertretung gemäß §§ 42 Abs. 2 Z 1 bis 3, 10 und 24 sowie Abs. 3 Z 5 und 6 des Schifffahrtsgesetzes Maßnahmen, die für die Einleitung und Durchführung von Verwaltungsstrafverfahren erforderlich sind, zu treffen,
     - cc) Sicherungsmaßnahmen gemäß § 6 des Schifffahrtsgesetzes durchzuführen,
-    - dd) die vorläufige Abnahme des Befähigungsausweises gemäß § 130 des Schifffahrtsgesetzes vorzunehmen sowie
+    - dd) die Sicherstellung des Befähigungsausweises gemäß § 125 des Schifffahrtsgesetzes vorzunehmen sowie
     - ee) von der Schleusenaufsicht die Weisung an den Schiffsführer eines überprüften Fahrzeugs zu verlangen, für die Fortsetzung der Kontrolle die Fahrt zu unterbrechen und an einem von der Schleusenaufsicht zu bestimmenden Liegeplatz außerhalb der Schleuse festzumachen; die Schleusenaufsicht hat diesem Verlangen nachzukommen.
 - 7. Die Verpflichtungen des § 1.20 Z 1 gelten gegenüber Organen des öffentlichen Sicherheitsdienstes im Rahmen der Ermächtigung gemäß Z 6.
 - 8. Die Dienstausweise gemäß Z 2, 3 und 4 sind beidseitig bedruckte Kunststoffkarten in der Größe 5,4 cm x 8,5 cm ohne Funktion einer Bürgerkarte (§ 2 Z 10 EGovernment-Gesetz, BGBl. I Nr. 10/2004).
@@ -2092,12 +2101,12 @@ Als Übergangsmaßnahme kann der Schiffskörper bis zur vollständigen Entfernun
 - 14. Bei Eistreiben, das im Durchschnitt drei Zehntel der Strombreite erreicht, ist der Fährbetrieb einzustellen.
 
 ## § 1108
-<!-- {"label":"§ 1108","id":"NOR40212863","since":"2019-02-01"} -->
+<!-- {"label":"§ 1108","id":"NOR40253844","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 § 11.08 Veranstaltungen
 - 1. Der Antrag auf Bewilligung einer Veranstaltung gemäß § 1.23 ist nach dem Muster des Anhangs 13 mindestens sechs Wochen vor der geplanten Veranstaltung zu übermitteln.
 - 2. Die Bewilligung von Veranstaltungen gemäß § 1.23 ist zu erteilen, wenn durch geeignete Maßnahmen die Sicherheit der Schifffahrt und von Personen, die Flüssigkeit des Verkehrs der gewerbsmäßigen Schifffahrt, die Ordnung an Bord sowie die Ordnung beim Stillliegen der Fahrzeuge, der Schutz von Personen vor Lärmbelästigungen, der Schutz der Luft oder der Gewässer vor Verunreinigungen, der Schutz von Ufern und Anlagen sowie von Regulierungs- und Schutzbauten und die Durchführung von Regulierungsarbeiten oder von wasserrechtlich bewilligten oder wasserwirtschaftlich erforderlichen Arbeiten gewährleistet sind sowie für die Einrichtung eines Aufsichts- und Rettungsdienstes gesorgt ist.
-- 3. Der Bundesminister für Verkehr, Innovation und Technologie hat im Ermittlungsverfahren zumindest
+- 3. Die Bundesministerin bzw. der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat im Ermittlungsverfahren zumindest
   - a) den betroffenen Bezirksverwaltungsbehörden und Anrainergemeinden;
   - b) der Wirtschaftskammer Österreich, Fachverband Autobus-, Luftfahrt- und Schifffahrtsunternehmungen, Berufsgruppe Schifffahrt;
   - c) der via donau – Österreichische Wasserstraßengesellschaft m.b.H.;
@@ -2155,23 +2164,23 @@ von der Frist gemäß Z 1 sowie der Einholung von Stellungnahmen gemäß Z 3 abs
 Auf Fahrzeugen dürfen keine Schiffskraftstoffe verwendet werden, deren Schwefelgehalt 0,001 Massenhundertteile (10 mg/kg) überschreitet.
 
 ## § 1111
-<!-- {"label":"§ 1111","id":"NOR40212866","since":"2019-02-01"} -->
+<!-- {"label":"§ 1111","id":"NOR40253845","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
-§ 11.11 Ausrüstung von Sportfahrzeugen
-Unbeschadet der Bestimmungen des § 1.08 muss sich an Bord von Sportfahrzeugen, die Motorfahrzeuge sind, sofern in der Zulassungsurkunde nichts anderes angegeben ist, folgende Mindestausrüstung befinden:
+§ 11.11 Ausrüstung von Kleinfahrzeugen
+Unbeschadet der Bestimmungen des § 1.08 muss sich an Bord von Kleinfahrzeugen, die Motorfahrzeuge sind, sofern in der Zulassungsurkunde nichts anderes angegeben ist, folgende Mindestausrüstung befinden:
 - 1. Anker- und Verheftausrüstung:
   - a) ein oder zwei Anker mit einer Gesamtmasse MA [kg] von mindestens 1,5 mal der Länge über alles; auf Fahrzeugen, die mit zwei Ankern ausgerüstet sind, darf die Masse jedes Ankers nicht weniger als 45 vH der Gesamtankermasse betragen;
-  - b) bei Sportfahrzeugen mit einer Länge über alles bis zu 8 m entweder
+  - b) bei Kleinfahrzeugen mit einer Länge über alles bis zu 8 m entweder
 eine oder zwei Ankerketten mit einer Länge [m] von mindestens 0,5 mal der Länge über alles und einer Bruchlast [kN] von mindestens 0,35 der Ankermasse und eine oder zwei Ankerleinen mit einer Länge [m] von mindestens 4 mal der Länge über alles und einer Bruchlast [kN] von mindestens 0,35 der Ankermasse
 oder
 eine oder zwei Ankerleinen mit einer Länge [m] von mindestens 5 mal der Länge über alles und einer Bruchlast [kN] von mindestens 0,35 mal der Ankermasse;
-  - c) bei Sportfahrzeugen mit einer Länge über alles über 8 m entweder
+  - c) bei Kleinfahrzeugen mit einer Länge über alles über 8 m entweder
 eine oder zwei Ankerketten mit einer Länge [m] von mindestens 4 m und einer Bruchlast [kN] von mindestens 0,35 der Ankermasse in kg und eine oder zwei Ankerleinen mit einer Länge [m] von mindestens 32 m und einer Bruchlast [kN] von mindestens 0,35 der Ankermasse in kg
 oder
 eine oder zwei Ankerleinen mit einer Länge [m] von mindestens 40 m und einer Bruchlast [kN] von mindestens 0,35 der Ankermasse in kg;
   - d) zwei Festmacherleinen mit einer Länge [m] von mindestens 1,5 mal der Länge über alles und einer Bruchlast [kN] von mindestens 0,5 mal der Länge über alles;
   - e) ein Bootshaken;
-- 2. angemessene Feuerlöschausrüstung gemäß Anhang I Abs. 5.6.2 der Sportbooteverordnung 2015, mindestens jedoch ein, bei Innenbordmotoren zwei, von Deck leicht zugängliche(r) tragbare(r) Feuerlöscher gemäß Artikel 13.03 der Anlage 2 für die Brandklassen A, B und C mit einer Füllmasse von mindestens
+- 2. angemessene Feuerlöschausrüstung gemäß Anhang I Abs. 5.6.2 der Sportbooteverordnung 2015, mindestens jedoch ein, bei Innenbordmotoren zwei, von Deck leicht zugängliche(r) tragbare(r) Feuerlöscher gemäß Artikel 13.03 des Anhangs I zu Anlage 2 der Schiffstechnikverordnung für die Brandklassen A, B und C mit einer Füllmasse von mindestens
   - a) 2 kg bei Fahrzeugen mit einer LOA bis zu 10 m mit Verbrennungsmotor, Heiz-, Koch- oder Kühleinrichtungen;
   - b) 6 kg bei Fahrzeugen mit einer LOA von mehr als 10 m mit Verbrennungsmotor, Heiz-, Koch- oder Kühleinrichtungen;
 bei Innenbordmotoren muss die Einbringung des Löschmittels ohne Öffnen des Motorraums möglich sein, der Ersatz eines Feuerlöschers durch eine Löschanlage für den Motorraum ist zulässig;
@@ -2218,13 +2227,13 @@ Waterbike-Zonen sind mit einer ausreichenden Anzahl kugelförmiger gelber Bojen 
 - 2. Für Fahrzeuge gemäß Z 1, die mit einem Maschinenantrieb mit einer Leistung von nicht mehr als 4,4 kW ausgestattet sind, ist das Befahren von Schleusenbereichen (Anhang 2) verboten.
 
 ## § 1602
-<!-- {"label":"§ 1602","id":"NOR40212871","since":"2019-02-01"} -->
+<!-- {"label":"§ 1602","id":"NOR40253846","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 § 16.02 Schwimmkörper und Wasserflugzeuge
 - 1. Der Einsatz von Schwimmkörpern ist unbeschadet der §§ 11.08 und 11.09 verboten.
 - 2. Unbeschadet der §§ 11.08 und 11.09 ist die Verwendung von Wasserflugzeugen nur auf schifffahrtsanlagenrechtlich und luftfahrtrechtlich bewilligten Wasserflugplätzen (siehe auch § 15.02) gestattet.
 - 3. Abweichend von Z 1 ist bei Tag und guter Sicht der Einsatz von gemäß 6. Teil des Schifffahrtsgesetzes zugelassenen Waterbikes innerhalb von dafür bewilligten und gemäß § 15.03 bezeichneten Waterbike-Zonen gestattet, wenn
-  - a) der Führer des Waterbikes Inhaber eines Schiffsführerpatentes – 10 m, eines Schiffsführerpatentes – 20 m oder eines Kapitänspatentes – Schifferpatent für die Binnenschifffahrt B ist,
+  - a) der Führer des Waterbikes Inhaber eines Schiffsführerpatentes – 10 m, eines Schiffsführerpatentes – 20 m, eines Kapitänspatentes – Schifferpatent für die Binnenschifffahrt B, eines Unionsbefähigungszeugnisses für Schiffsführer oder eines als gleichwertig anerkannten Zeugnisses ist,
   - b) alle Personen, die ein Waterbike benutzen, eine Schwimmweste und einen Schutzhelm tragen,
   - c) der Bewilligungsinhaber der Waterbike-Zone während der gesamten Betriebszeit für die Bereitstellung eines für mindestens 5 Personen zugelassenen und mit 2 Personen besetzten Sportfahrzeugs sorgt, das ständig einsatzbereit gehalten wird, und
   - d) vom Bewilligungsinhaber Aufzeichnungen über die eingesetzten Waterbikes und deren Führer geführt werden, die auf Verlangen der zuständigen Behörde zugänglich zu machen sind.
@@ -2240,6 +2249,9 @@ Auf der Wasserstraße Donau ist die Verwendung von Amphibienfahrzeugen in den St
 - 5. Für Fahrten von Amphibienfahrzeugen gemäß Z 4 gelten sinngemäß die Bestimmungen dieser Verordnung für Kleinfahrzeuge, mit folgenden Ausnahmen:
   - a) statt der in § 1.10 Z 2 lit. b angeführten Schiffszulassung ist die kraftfahrrechtliche Zulassung mitzuführen;
   - b) § 2.02 ist nicht anzuwenden; das kraftfahrrechtliche Kennzeichen muss auch bei Betrieb im Wasser sichtbar sein.
+- 6. Abweichend von Z 1 ist bei Tag und guter Sicht der Einsatz von Segelbrettern innerhalb der mit entsprechenden Schifffahrtszeichen gekennzeichneten Bereiche gestattet, wenn
+  - a) bei der Führung des Segelbretts eine Schwimmweste getragen wird und
+  - b) Segelbretterführerinnen bzw. Segelbretterführer sich so verhalten, dass in Fahrt befindliche Fahrzeuge weder ihren Kurs ändern noch ihre Geschwindigkeit vermindern müssen.
 
 ## § 1603
 <!-- {"label":"§ 1603","id":"NOR40212872","since":"2019-02-01"} -->
@@ -2312,7 +2324,7 @@ Unbeschadet der allgemeinen Sorgfaltspflicht des Schiffsführers dürfen Fahrzeu
 - 2. Von der Meldepflicht gemäß Z 1 sind Fahrgastschiffe hinsichtlich der fahrplanmäßigen Fahrtunterbrechungen sowie Kleinfahrzeuge ausgenommen.
 
 ## § 2001
-<!-- {"label":"§ 2001","id":"NOR40212878","since":"2019-02-01"} -->
+<!-- {"label":"§ 2001","id":"NOR40253847","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 **4. Teil**
 **Örtliche und zeitliche Schifffahrtsbeschränkungen auf der Donau und anderen Wasserstraßen**
@@ -2323,10 +2335,10 @@ Unbeschadet der allgemeinen Sorgfaltspflicht des Schiffsführers dürfen Fahrzeu
 - 4. Ein Verbot gemäß Z 1 oder 3 gilt nicht für Fahrzeuge des Bundesheeres oder der Heeresverwaltung bei der unmittelbaren Vorbereitung eines Einsatzes sowie für Fahrzeuge der Bundeswasserstraßenverwaltung, der Feuerwehr und der Jagdschutzorgane.
 - 5. Für Sportfahrzeuge, zu Schulungszwecken eingesetzte Fahrzeuge von Schiffsführerschulen und Fahrzeuge, die für Sport- und Erholungszwecke vermietet werden, sowie Waterbikes und Amphibienfahrzeuge gilt bei Wasserständen über dem höchsten Schifffahrtswasserstand (HSW) ein generelles Fahrverbot.
 - 6. Die Aufhebung eines Verbots gemäß Z 1 oder 3 kann im Interesse der Sicherheit der Schifffahrt und von Personen und in Abhängigkeit von der Treibgutführung und dem erforderlichen Schutz von Bauten am Ufer auch erst bei niedrigeren Wasserständen als den in Z 1 und 3 angeführten erfolgen.
-- 7. Verbote gemäß Z 1 oder 3 sowie deren Aufhebung gemäß Z 6 werden im Internet auf der Website des Binnenschifffahrtsinformationsdienstes DoRIS, www.doris.bmvit.gv.at, kundgemacht.
+- 7. Verbote gemäß Z 1 oder 3 sowie deren Aufhebung gemäß Z 6 werden im Internet auf der Website des Binnenschifffahrtsinformationsdienstes DoRIS, www.doris.bmk.gv.at, kundgemacht.
 
 ## § 2002
-<!-- {"label":"§ 2002","id":"NOR40212879","since":"2019-02-01"} -->
+<!-- {"label":"§ 2002","id":"NOR40253848","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 § 20.02 Schifffahrtsbeschränkungen bei Struden
 - 1. Als Verbände im Sinne dieses Paragraphen gelten Einzelfahrer (einzeln fahrende Fahrzeuge), Schleppverbände, Schubverbände und Koppelverbände, wenn ihre Länge 110 m oder ihre Breite 17 m überschreitet.
@@ -2340,13 +2352,13 @@ Unbeschadet der allgemeinen Sorgfaltspflicht des Schiffsführers dürfen Fahrzeu
 - 9. Zeigt die Signalstelle St. Nikola ein grünes Licht, so haben die Bergfahrer umgehend die Fahrt durch den Strudenkanal fortzusetzen; der Hössgang darf von Bergfahrern nicht benützt werden. Bei der Einfahrt in die Strudenstrecke zu Berg haben Einzelfahrer den Vorrang vor Verbänden.
 - 10. Gilt die Strudenstrecke nicht als Fahrwasserenge, so wird in der Schleuse Wallsee das Schifffahrtszeichen gemäß Z 2 nicht gezeigt; es gelten die Bestimmungen der Z 4 sowie 11 bis 18.
 - 11. Talfahrer haben die Lichtsignale der Signalstelle Tiefenbach (Z 4) zu beachten.
-- 12. Talfahrende Kleinfahrzeuge haben in Tiefenbach das beim rechten Ufer liegende Brückenjoch zu durchfahren.
+(Anm.: Z 12 aufgehoben durch Art. 1 Z 51, BGBl. II Nr. 204/2023)
 - 13. Bergfahrer haben die Lichtsignale der Signalstellen St. Nikola und Föhre (Strom-km 2078,05, linkes Ufer) zu beachten.
 - 14. Zeigt die Signalstelle St. Nikola zwei grüne Lichter übereinander und ein weißes Festlicht, so befindet sich ein Talfahrer in der Strudenstrecke; bergfahrende Verbände müssen stromab der Signalstelle so lange anhalten, bis durch ein weißes Taktlicht angezeigt wird, dass sich kein Talfahrer in der Strudenstrecke befindet.
 - 15. Zeigt die Signalstelle Föhre ein weißes Festlicht, so befindet sich ein Talfahrer in der Strudenstrecke; bergfahrende Fahrzeuge, ausgenommen Kleinfahrzeuge, müssen stromab von Strom-km 2077,20 solange anhalten, bis durch ein weißes Taktlicht angezeigt wird, dass sich kein Talfahrer in der Strudenstrecke befindet.
 - 16. Durch die weißen Lichter gemäß Z 13 und 14 werden talfahrende Kleinfahrzeuge nicht angezeigt.
 - 17. Bergfahrer müssen den Strudenkanal benützen und so nahe wie möglich am linken Ufer fahren; sie müssen die Fahrt durch die Strudenstrecke so einteilen, dass sie Talfahrer, insbesondere im Bereich der Einfahrt in den Hössgang und der Ausfahrt aus dem Hössgang, nicht behindern.
-- 18. Die öffentlichen Länden beim „Sailer“ (Strom-km 2080,35 bis 2079,65, linkes Ufer) und in Grein (Strom-km 2079,27 bis 2078,93, linkes Ufer) dürfen nur von Bergfahrern benützt werden, die ihre Fahrt von dort zu Berg fortsetzen.
+- 18. Die öffentlichen Länden beim „Sailer“ (Strom-km 2080,235 bis 2079,735, linkes Ufer) und in Grein (Strom-km 2079,27 bis 2078,93, linkes Ufer) dürfen nur von Bergfahrern benützt werden, die ihre Fahrt von dort zu Berg fortsetzen.
 - 19. Auf der gesamten Strudenstrecke (Z 2) einschließlich der Insel Wörth
   - a) ist für Sportfahrzeuge das Stillliegen verboten, ausgenommen im Hafen Grein und an bezeichneten Länden entsprechend ihrer Widmung;
   - b) dürfen Sportfahrzeuge nicht auf den Rampen am Ufer gelagert werden, ausgenommen Rampen, die als Schifffahrtsanlagen bewilligt sind, entsprechend ihrer Widmung.
@@ -2401,15 +2413,15 @@ Unbeschadet der allgemeinen Sorgfaltspflicht des Schiffsführers dürfen Fahrzeu
 - 8. Das Badeverbot der Z 3 gilt nicht für ausdrücklich gewidmete Badebereiche.
 
 ## § 2004
-<!-- {"label":"§ 2004","id":"NOR40212881","since":"2019-02-01"} -->
+<!-- {"label":"§ 2004","id":"NOR40253849","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 § 20.04 Beschränkung der Verbandsgrößen
-- 1. Verbände, die Tankschiffe, die gefährliche Güter befördern oder nicht entgast sind, enthalten, dürfen eine Länge von 230 m und eine Breite von 23 m nicht überschreiten und nicht mehr als vier Güterschiffe enthalten. Für talfahrende Verbände gilt diese Einschränkung im Bereich zwischen der deutschen Staatsgrenze und Strom-km 1919,000.
-- 2. Im Bereich zwischen Strom-km 1915,000 und der slowakischen Staatsgrenze dürfen talfahrende Verbände, die Tankschiffe, die gefährliche Güter befördern oder nicht entgast sind, enthalten, eine Breite von 34,5 m nicht überschreiten und nicht mehr als drei für die Beförderung von Gütern bestimmte Schiffe enthalten; die Güterschiffe sind in einer Querreihe zu führen. Wenn alle Tankschiffe den Bauvorschriften des ADN für Doppelhüllenschiffe entsprechen (Eintragung „Ladetankwandung nicht Außenhaut“ im Zulassungszeugnis), kann wahlweise die Größenbeschränkung der Z 1 eingehalten werden.
-- 3. Stoffe und Gegenstände der Klasse 1 und Stoffe der Klasse 4.1 oder 5.2, für die in 3.2, Tabelle A, Spalte 12 des ADN eine Bezeichnung mit drei blauen Kegeln oder drei blauen Lichtern vorgeschrieben ist und Stoffe der Klasse 7 (UN-Nummern 2912, 2913, 2915, 2916, 2917, 2919, 2977, 2978 und 3321 bis 3333), dürfen nur dann mit Schubverbänden oder gekuppelten Fahrzeugen befördert werden, wenn deren Abmessungen 230 x 23 m nicht überschreiten. Im Bereich zwischen Strom-km 1915,000 und der slowakischen Staatsgrenze dürfen diese Verbände in der Talfahrt nicht mehr als zwei für die Beförderung von Gütern bestimmte Schiffe enthalten; die Güterschiffe sind in einer Querreihe zu führen.
+- 1. Verbände, die Tankschiffe, die gefährliche Güter befördern oder nicht entgast sind, enthalten, dürfen eine Länge von 230 m und eine Breite von 23 m nicht überschreiten und nicht mehr als vier Güterschiffe enthalten.
+- 2. Im Bereich zwischen Strom-km 1919,000 und der slowakischen Staatsgrenze dürfen talfahrende Verbände, die Tankschiffe enthalten, die gefährliche Güter befördern oder nicht entgast sind, abweichend von Z 1 eine Breite von 34,5 m nicht überschreiten, wenn sie nicht mehr als drei für die Güterbeförderung bestimmte Schiffe enthalten, die in einer Querreihe geführt werden.
+- 3. Stoffe und Gegenstände der Klasse 1 und Stoffe der Klasse 4.1 oder 5.2, für die in 3.2, Tabelle A, Spalte 12 des ADN eine Bezeichnung mit drei blauen Kegeln oder drei blauen Lichtern vorgeschrieben ist und Stoffe der Klasse 7 (UN-Nummern 2912, 2913, 2915, 2916, 2917, 2919, 2977, 2978 und 3321 bis 3333), dürfen nur dann mit Schubverbänden oder gekuppelten Fahrzeugen befördert werden, wenn deren Abmessungen 230 x 23 m nicht überschreiten. Im Bereich zwischen Strom-km 1921,000 und der slowakischen Staatsgrenze dürfen diese Verbände in der Talfahrt nicht mehr als zwei für die Beförderung von Gütern bestimmte Schiffe enthalten; die Güterschiffe sind in einer Querreihe zu führen.
 
 ## § 2005
-<!-- {"label":"§ 2005","id":"NOR40212882","since":"2019-02-01"} -->
+<!-- {"label":"§ 2005","id":"NOR40253850","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 § 20.05 Regelung der Schifffahrt im Wiener Donaukanal
 - 1. Auf dem Donaukanal sind
@@ -2429,7 +2441,7 @@ verboten.
 - 4. Unterhalb Kanalkilometer 11,709 ist der Verkehr von Einzelfahrern, Schubverbänden und Koppelverbänden, deren Länge insgesamt 120 m und deren Breite insgesamt 18 m überschreitet, verboten.
 - 5. Die Einfahrt in den und die Ausfahrt aus dem Donaukanal bei Nussdorf hat durch die Schleuse zu erfolgen;
 - 6. Unbeschadet der Bestimmungen der Z 3 lit. a und b dürfen zu schleusende Fahrzeuge oder Verbände höchstens 70 m lang, 13 m breit und 6,40 m hoch (gemessen vom Wasserspiegel) sein; Fahrzeuge und Verbände, die diese Maße überschreiten, dürfen nur nach vorheriger Anmeldung bei der Schleusenaufsicht und nur dann geschleust werden, wenn die Durchfahrt ohne Beschädigung der Schifffahrtsanlage möglich ist.
-- 7. Für die Durchfahrt durch die Schleuse gelten die Bestimmungen des § 6.28 Z 13 lit. b, c und f nicht.
+- 7. Für die Durchfahrt durch die Schleuse gelten die Bestimmungen des § 6.28 Z 15 lit. b, c und f nicht.
 - 8. Die Reihenfolge der Schleusung richtet sich nach dem Eintreffen der Fahrzeuge an den öffentlichen Warteländen. Bei Fahrzeugen, die mit Inland-AIS gemäß § 4.07 ausgerüstet sind, wird die über Sprechfunk oder mittels einer ETA-Meldung über Inland-AIS gemäß Z 6, 10 oder 12 gemeldete Ankunftszeit für die Einreihung herangezogen, wenn
   - a) das Fahrzeug zwischen der Abgabe der Meldung und der Einfahrt in den Schleusenbereich keine anderen Schleusen durchfahren muss,
   - b) das Fahrzeug zwischen der Abgabe der Meldung und der Ankunft an der Wartelände der Schleuse Nussdorf weder in Häfen noch an Anlegestellen stillliegt,
@@ -2443,16 +2455,17 @@ verboten.
 - 15. Oberhalb von Kanalkilometer 7,9 ist bei einem Wasserstand von mehr als 480 cm am Pegel Schwedenbrücke die gesamte Schifffahrt verboten.
 
 ## § 2006
-<!-- {"label":"§ 2006","id":"NOR40212883","since":"2019-02-01"} -->
+<!-- {"label":"§ 2006","id":"NOR40253851","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 § 20.06 Vorschriften für die March
 - 1. Auf der March ist die Schifffahrt mit Fahrzeugen mit Maschinenantrieb verboten.
 - 2. Das Verbot der Z 1 gilt nicht für
   - a) Fahrzeuge, die für Zwecke der Rettung und Hilfeleistung verwendet werden,
   - b) Fahrzeuge der Schifffahrtsaufsicht, des öffentlichen Sicherheitsdienstes und der Zollverwaltung,
-  - c) Fahrzeuge der Wasserbauverwaltung und
-  - d) Fahrzeuge, die der gewerbsmäßigen Schifffahrt oder sonstigen gewerblichen Zwecken dienen.
-- 3. Für die March gelten von den ausdrücklich nur in Österreich anwendbaren Bestimmungen des 2. Teils sowie den Bestimmungen des 3. Teils nur die folgenden Bestimmungen: §§ 1.08 Z 3, 1.10 Z 1 lit. s, 3.27 Z 1 und Z 3, 5.01 Z 3, 5.02 Z 2, 6.30 Z 6, 7.01 Z 4, 7.02 Z 3, 7.03 Z 3, 7.04 Z 4 und 5, 7.08, 10.03 Z 5 bis 7, 11.02 bis 11.04, 11.07 bis 11.09 und 15.01.
+  - c) Fahrzeuge der Wasserbauverwaltung und Fahrzeuge in deren Auftrag,
+  - d) Fahrzeuge, die der gewerbsmäßigen Schifffahrt oder sonstigen gewerblichen Zwecken dienen und
+  - e) Fahrzeuge in Ausübung der Fischereiaufsicht.
+- 3. Für die March gelten von den ausdrücklich nur in Österreich anwendbaren Bestimmungen des 2. Teils sowie den Bestimmungen des 3. Teils nur die folgenden Bestimmungen: §§ 1.08 Z 3, 1.10 Z 1 lit. s, 3.27 Z 1 und Z 3, 5.01 Z 3, 5.02 Z 2, 6.30 Z 6, 7.01 Z 4, 7.02 Z 3, 7.03 Z 3, 7.04 Z 4 und 5, 7.08, 10.04 Z 2 und 4, 11.02 bis 11.04, 11.07 bis 11.09 und 15.01.
 
 ## § 3001
 <!-- {"label":"§ 3001","id":"NOR40212884","since":"2019-02-01"} -->
@@ -2484,12 +2497,12 @@ verboten.
 - 4. Darüber hinaus gelten auf der österreichisch-slowakischen Grenzstrecke von den ausdrücklich nur in Österreich anwendbaren Bestimmungen des 2. Teils sowie den Bestimmungen des 3. Teils nur die folgenden Bestimmungen: §§ 3.27, 5.01, 5.02, 6.30, 7.01 bis 7.04, 7.08, 10.03, 11.02, 11.03 Z 1, 11.07, 11.08 und 15.01.
 
 ## § 3003
-<!-- {"label":"§ 3003","id":"NOR40212886","since":"2019-02-01"} -->
+<!-- {"label":"§ 3003","id":"NOR40253852","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 § 30.03 Kontrollen durch den öffentlichen Sicherheitsdienst und die Zollverwaltung
 Organe des öffentlichen Sicherheitsdienstes und der Zollverwaltung sind ermächtigt, in das Bundesgebiet einfahrenden und aus dem Bundesgebiet ausfahrenden Fahrzeugen über UKW-Schiffsfunk auf Kanal 10 die schifffahrtspolizeiliche Anordnung zum Festmachen an einer der Grenzkontroll- bzw. Zollländen zwischen
 - a) Strom-km 1878,870 und 1879,170, rechtes Ufer,
-- b) Strom-km 1889,320 und 1889,720, rechtes Ufer,
+- b) Strom-km 1889,330 und 1889,730, rechtes Ufer,
 - c) Strom-km 1916,800 und 1917,150, linkes Ufer, und
 - d) Strom-km 1931,170 und 1931,560, rechtes Ufer,
 zu erteilen. Diese Anordnung muss so rechtzeitig erfolgen, dass ein gefahrloses Festmachemanöver möglich ist, spätestens jedoch bis zum Einfahren des Fahrzeugs in den Ländenbereich.
@@ -2834,22 +2847,21 @@ in Anspruch genommen werden, durch schifffahrtspolizeiliche Anordnung vorüberge
   - d) im Bereich von Windbruch.
 
 ## § 5003
-<!-- {"label":"§ 5003","id":"NOR40212920","since":"2019-02-01"} -->
+<!-- {"label":"§ 5003","id":"NOR40253853","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 § 50.03 Bezeichnung der Treppelwege
 - 1. Treppelwege sind durch quadratische Tafelzeichen F.1 (Anlage 7) zu bezeichnen. Sofern es auf Grund der Verkehrssituation geboten und aus Gründen der Verkehrssicherheit erforderlich erscheint, ist das Ende von Treppelwegen durch das Tafelzeichen F.2 (Anlage 7) zu bezeichnen.
-- 2. Treppelwege, auf denen das Radfahren gemäß § 50.01 Z 3 lit. b vorbehaltlich des Eintrittes der Voraussetzungen gemäß § 50.02 Z 4 erlaubt ist, sind mit einem quadratischen Tafelzeichen F.3.1 (Anlage 7) zu bezeichnen.
-- 3. Treppelwege, auf denen das Rollschuhfahren bzw. Inline-Skaten und ähnliches verboten ist, sind mit einem quadratischen Tafelzeichen F.4.2 (Anlage 7) zu bezeichnen.
+- 2. Beginn und Ende von Treppelwegen, auf denen das Radfahren gemäß § 50.01 Z 3 lit. b vorbehaltlich des Eintrittes der Voraussetzungen gemäß § 50.02 Z 4 erlaubt ist, sind mit den quadratischen Tafelzeichen F.3.1 und F.3.2 (Anlage 7) zu bezeichnen.
+- 3. Beginn und Ende von Treppelwegen, auf denen das Rollschuhfahren, Inline-Skaten und ähnliches gemäß § 50.01 Z 3 lit. e vorbehaltlich des Eintrittes der Voraussetzungen gemäß § 50.02 Z 4 erlaubt ist, sind mit den quadratischen Tafelzeichen F.4.1 und F.4.2 (Anlage 7) zu bezeichnen.
 - 4. Die jeweils örtlich zuständigen Organe der Bundeswasserstraßenverwaltung sind ermächtigt
-  - a) die Anordnung gemäß § 50.02 Z 2 durch Anbringung von quadratischen Tafelzeichen F.3.2 (Anlage 7) und
-  - b) die Anordnung gemäß § 50.02 Z 3 durch Anbringung von quadratischen Tafelzeichen F.4.1 (Anlage 7)
+  - a) die Anordnung gemäß § 50.02 Z 2 durch Anbringung von quadratischen Tafelzeichen F.3.1 und F.3.2 (Anlage 7) und
+  - b) die Anordnung gemäß § 50.02 Z 3 durch Anbringung von quadratischen Tafelzeichen F.4.1 und F.4.2 (Anlage 7)
 zu geben.
-- 5. Treppelwege, auf denen das Radfahren gemäß § 50.02 Z 2 verboten ist, sind mit quadratischen Tafelzeichen F.3.2 (Anlage 7) zu bezeichnen.
-- 6. Treppelwege, auf denen das Rollschuhfahren bzw. Inline-Skaten und ähnliches gemäß § 50.02 Z 3 erlaubt ist, sind mit quadratischen Tafelzeichen F.4.1 (Anlage 7) zu bezeichnen.
+(Anm.: Z 5 und 6 aufgehoben durch Art. 1 Z 65 und 66, BGBl. II Nr. 204/2023)
 - 7. Organe der Schifffahrtsaufsicht sind ermächtigt, die Anordnung gemäß § 50.02 Z 1 lit. a durch Aufstellung von physischen Absperrungen und Anbringung von quadratischen Tafelzeichen F.5 (Anlage 7) zu geben. Auf einer Zusatztafel sind jeweils der Grund und die voraussichtliche Dauer der Sperre anzugeben. Der Zeitpunkt der Anbringung bzw. der Entfernung der Tafelzeichen ist in einem Aktenvermerk (§ 16 des Allgemeinen Verwaltungsverfahrensgesetzes 199 – AVG, BGBl. Nr. 51/1991 in der jeweils geltenden Fassung) festzuhalten.
 - 8. Die jeweils örtlich zuständigen Organe der Bundeswasserstraßenverwaltung sind ermächtigt, die Anordnung gemäß § 50.02 Z 1 lit. b durch Aufstellung von physischen Absperrungen und Anbringung von quadratischen Tafelzeichen F.5 (Anlage 7) zu geben. Auf einer Zusatztafel sind jeweils der Grund und die voraussichtliche Dauer der Sperre anzugeben.
 - 9. Die jeweils örtlich zuständigen Organe der Bundeswasserstraßenverwaltung sind ermächtigt, im Bereich von Anlegestellen der Fahrgastschifffahrt ein Tafelzeichen F.6 – Achtung Fußgänger – (Anlage 7) anzubringen, sofern dies auf Grund der Verkehrssituation geboten und aus Gründen der Verkehrssicherheit erforderlich erscheint.
-- 10. Die Tafelzeichen gemäß Z 2 bis 4 sind jeweils unterhalb eines Tafelzeichens gemäß Z 1 anzubringen; ihre Seitenlänge beträgt die Hälfte der Seitenlänge des Tafelzeichens gemäß Z 1.
+- 10. Die Tafelzeichen gemäß Z 2 bis 4 sind am Beginn und Ende eines Treppelwegs unterhalb eines Tafelzeichens gemäß Z 1 anzubringen; wenn sich die Benutzungsbefugnisse innerhalb eines Treppelweges ändern, können diese Tafelzeichen auch alleine aufgestellt werden. Ihre Seitenlänge beträgt die Hälfte der Seitenlänge des Tafelzeichens gemäß Z 1.
 - 11. Der Zeitpunkt der Anbringung bzw. der Entfernung der Tafelzeichen gemäß Z 1 bis 4 sowie Z 6 und 7 ist in einem Aktenvermerk (§ 16 AVG) festzuhalten, der der Schifffahrtsaufsicht zu übermitteln ist. Jeder Aktenvermerk hat eine Plandarstellung der Lage der angebrachten Tafelzeichen zu enthalten.
 
 ## § 5004
@@ -2859,19 +2871,20 @@ zu geben.
 Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, die Einhaltung der Vorschriften für die Benützung von Treppelwegen (§ 36 des Schifffahrtsgesetzes in Verbindung mit §§ 50.01 und 50.02 dieser Verordnung) zu überwachen und im Fall des Verdachtes einer Verwaltungsübertretung gemäß § 42 Abs. 2 Z 23 des Schifffahrtsgesetzes Maßnahmen, die für die Einleitung und Durchführung von Verwaltungsstrafverfahren erforderlich sind, zu treffen.
 
 ## § 6001
-<!-- {"label":"§ 6001","id":"NOR40212922","since":"2019-02-01"} -->
+<!-- {"label":"§ 6001","id":"NOR40253854","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 **8. Teil**
 **Strafbestimmungen und Schlussbestimmungen**
 § 60.01 Organstrafverfügungen
-Schifffahrtsaufsichtsorgane sind ermächtigt, wegen von ihnen dienstlich wahrgenommener oder vor ihnen eingestandener Verwaltungsübertretungen gemäß § 42, 72, 97, 114 und 133 SchFG oder der nach diesem Gesetz erlassenen Verordnungen mit Organstrafverfügung Geldstrafen bis zu einer Höhe von 90 € einzuheben oder dem Täter einen zur postalischen Einzahlung des Strafbetrages geeigneten Beleg zu übergeben.
+Schifffahrtsaufsichtsorgane sind ermächtigt, wegen von ihnen dienstlich wahrgenommener oder vor ihnen eingestandener Verwaltungsübertretungen gemäß § 42, 72, 97, 114 und 155 SchFG oder der nach diesem Gesetz erlassenen Verordnungen mit Organstrafverfügung Geldstrafen bis zu einer Höhe von 90 € einzuheben oder dem Täter einen zur postalischen Einzahlung des Strafbetrages geeigneten Beleg zu übergeben.
 
 ## § 6002
-<!-- {"label":"§ 6002","id":"NOR40212923","since":"2019-02-01"} -->
+<!-- {"label":"§ 6002","id":"NOR40253855","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 § 60.02 Übergangsbestimmungen
 (1) Die Verpflichtung gemäß § 4.05 Z 3 gilt für Fähren ohne Maschinenantrieb ab dem 1. Jänner 2020.
 (2) Dienstausweise gemäß § 11.02 Z 3 und 4, die vor dem Inkrafttreten dieser Verordnung ausgestellt wurden, behalten ihre Gültigkeit.
+(3) § 4.07 Z 11 in der Fassung des Bundesgesetzblattes BGBl. II Nr. 204/2023 tritt nach Ablauf von einem Jahr ab dem Tag der Kundmachung in Kraft.
 
 ## § 6003
 <!-- {"label":"§ 6003","id":"NOR40212924","since":"2019-02-01"} -->
@@ -2880,10 +2893,11 @@ Schifffahrtsaufsichtsorgane sind ermächtigt, wegen von ihnen dienstlich wahrgen
 Mit Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Verkehr, Innovation und Technologie betreffend eine Wasserstraßen-Verkehrsordnung (WVO), BGBl. II Nr. 289/2011, zuletzt geändert durch BGBl. II Nr. 171/2017, außer Kraft.
 
 ## § 6004
-<!-- {"label":"§ 6004","id":"NOR40212925","since":"2019-02-01"} -->
+<!-- {"label":"§ 6004","id":"NOR40253856","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 § 60.04 Inkrafttreten
-Diese Verordnung tritt mit 1. Februar 2019 in Kraft.
+(1) Diese Verordnung tritt mit 1. Februar 2019 in Kraft.
+(2) Das Inhaltsverzeichnis, § 1.01 lit. d Z 24 und 25, § 1.06, § 1.08 Z 3, § 1.09 Z 2 und 7, § 1.10 Z 1 lit. e und h sowie Z 2, § 2.04, § 4.06 Z 1 lit. a und b, § 4.07 Z 1 bis Z 10, §6.28 Z 7 lit. g und Z 15 lit. j, § 6.28a Z 6, § 6.30 Z 6 und 7, § 6.31, § 7.02 Z 4 und 5, § 7.08 Z 3 und 7, § 8.02 Z 1 und 3, § 10.01 Z 1 lit. g und h, § 10.03, § 10.04, § 10.10 Z 9, § 11.02 Z 1 und Z 6 lit. b sublit. dd, § 11.08 Z 3, § 11.11, § 16.02 Z 3 lit. a und Z 6, § 20.01 Z 7, § 20.02 Z 18, § 20.04 Z 1, 2 und 3, § 20.05 Z 7, § 20.06 Z 2 lit. c, d und e sowie Z 3, § 30.03 lit. b, § 50.03 Z 2, 3, 4 und 10, § 60.01, § 60.02 Abs. 3, § 60.04, die Anlagen 3, 4, 5, 7, und 8 sowie die Anhänge 2, 3, 6, 8, 10, 11, 13, 14 und 15 in der Fassung des Bundesgesetzblattes BGBl. II Nr. 204/2023 treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40212926","since":"2019-02-01"} -->
@@ -2929,25 +2943,30 @@ Die Teilung muss durch Zahlen gekennzeichnet sein, die neben den Streifen in Abs
 - 2. Trägt das Fahrzeug Eichskalen, die den Bestimmungen der Z 1 entsprechen, können diese Eichskalen die Tiefgangsanzeiger ersetzen.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40212928","since":"2019-02-01"} -->
+<!-- {"label":"Anl. 3","id":"NOR40253857","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 **Anlage 3**
 **Bezeichnung der Fahrzeuge**
-(Anm.: Anlage 3 als PDF dokumentiert)
+(Anm.: Anlage 3 als PDF dokumentiert
+Die Novellierungsanweisung der Novelle BGBl. II Nr. 204/2023 konnte nicht eingearbeitet werden und lautet:
+71. In Anlage 3 wird das Bild unter Nummer 22 durch folgendes Bild ersetzt:
+„
+/Dokumente/Bundesnormen/NOR40253857/hauptdokument.img1is.jpg
+“)
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40212929","since":"2019-02-01"} -->
+<!-- {"label":"Anl. 4","id":"NOR40253858","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 **Anlage 4**
 **Lichter und Farbe von Signallichtern auf Fahrzeugen**
-Die Lichter und die Farben von Signallichtern auf Fahrzeugen müssen den Bestimmungen der geltenden Empfehlungen der Donaukommission über die technischen Vorschriften für Binnenschiffe oder der geltenden UNECE-Resolution über die technischen Vorschriften für Binnenschiffe oder der geltenden Richtlinie 2016/1629/EU entsprechen
+Die Lichter und die Farben von Signallichtern auf Fahrzeugen müssen den Bestimmungen der Tabelle 2 der ÖNORM EN 14744:2005 11 01 entsprechen
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40212930","since":"2019-02-01"} -->
+<!-- {"label":"Anl. 5","id":"NOR40253859","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 **Anlage 5**
 **Stärke und Tragweite der Signallichter auf Fahrzeugen**
-Die Stärke und Tragweite der Signallichter auf Fahrzeugen müssen den Bestimmungen der geltenden Empfehlungen der Donaukommission über die technischen Vorschriften für Binnenschiffe oder der geltenden UNECE-Resolution über die technischen Vorschriften für Binnenschiffe oder der geltenden EU-Richtlinie über die technischen Vorschriften für Binnenschiffe entsprechen.
+Die Stärke und Tragweite der Signallichter auf Fahrzeugen müssen den Bestimmungen der Tabelle 1 der ÖNORM EN 14744:2005 11 01 entsprechen.
 
 ## Anl. 6
 <!-- {"label":"Anl. 6","id":"NOR40212931","since":"2019-02-01"} -->
@@ -2957,18 +2976,28 @@ Die Stärke und Tragweite der Signallichter auf Fahrzeugen müssen den Bestimmun
 (Anm.: Anlage 6 als PDF dokumentiert)
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR40212932","since":"2019-02-01"} -->
+<!-- {"label":"Anl. 7","id":"NOR40253860","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 **Anlage 7**
 **Schifffahrtszeichen**
-(Anm.: Anlage 7 als PDF dokumentiert)
+(Anm.: Anlage 7 als PDF dokumentiert
+Die Novellierungsanweisung der Novelle BGBl. II Nr. 204/2023 konnte nicht eingearbeitet werden und lautet:
+74. In Anlage 7 wird nach B.11 folgendes Gebotszeichen eingefügt:
+„B.12 Gebot zur Nutzung von Landstrom
+/Dokumente/Bundesnormen/NOR40253860/hauptdokument.img1is.jpg
+“)
 
 ## Anl. 8
-<!-- {"label":"Anl. 8","id":"NOR40212933","since":"2019-02-01"} -->
+<!-- {"label":"Anl. 8","id":"NOR40253861","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 **Anlage 8**
 **Bezeichnung der Wasserstraße**
-(Anm.: Anlage 8 als PDF dokumentiert)
+(Anm.: Anlage 8 als PDF dokumentiert
+Die Novellierungsanweisung der Novelle BGBl. II Nr. 204/2023 konnte nicht eingearbeitet werden und lautet:
+75. In Anlage 8 wird das Bild unter Abbildung 8 durch folgendes Bild ersetzt:
+„
+/Dokumente/Bundesnormen/NOR40253861/hauptdokument.img1is.jpg
+“)
 
 ## Anl. 9
 <!-- {"label":"Anl. 9","id":"NOR40212934","since":"2019-02-01"} -->
@@ -3006,30 +3035,30 @@ Die Stärke und Tragweite der Signallichter auf Fahrzeugen müssen den Bestimmun
 - 8. die March ab Fluss-km 6,0.
 
 ## Anl. 13
-<!-- {"label":"Anl. 13","id":"NOR40212938","since":"2019-02-01"} -->
+<!-- {"label":"Anl. 13","id":"NOR40253862","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 **Anhang 2 zu § 4.05 Z 3 und 11.02 Z 3**
 **Schleusenaufsichten**
-| Lfd . Nr. | Bezeichnung der Schleusenaufsicht | Sitz der Schleusenaufsicht | Schleusenbereich |
-| 1 | Schleusenaufsicht FREUDENAU | Wien | 1919,520 – 1923,750 |
-| 2 | Schleusenaufsicht NUSSDORF | Wien | Schleusenkanal Nussdorf und Wartelände Nussdorf |
-| 3 | Schleusenaufsicht GREIFENSTEIN | Greifenstein (NÖ) | 1948,715 – 1952,200 |
-| 4 | Schleusenaufsicht ALTENWÖRTH | Zwentendorf (NÖ) | 1979,100 – 1983,310 |
-| 5 | Schleusenaufsicht MELK | Melk (NÖ) | 2037,210 – 2041,540 |
-| 6 | Schleusenaufsicht PERSENBEUG | Persenbeug (NÖ) | 2059,170 – 2063,400 |
-| 7 | Schleusenaufsicht WALLSEE | Wallsee (NÖ) | 2093,140 – 2098,620 |
-| 8 | Schleusenaufsicht ABWINDEN | St. Georgen/Gusen (OÖ) | 2119,000 – 2122,200 |
-| 9 | Schleusenaufsicht OTTENSHEIM | Wilhering (OÖ) | 2145,745 – 2149,550 |
-| 10 | Schleusenaufsicht ASCHACH | Aschach (OÖ) | 2159,890 – 2166,100 |
+| Lfd . Nr. | Bezeichnung der Schleusenaufsicht | Sitz der Schleusen-aufsicht | Schleusenbereich | E-Mail Adresse |
+| 1 | Schleusenaufsicht FREUDENAU | Wien | 1919,520 – 1923,750 | schleusenaufsicht.freudenau@viadonau.org |
+| 2 | Schleusenaufsicht NUSSDORF | Wien | Schleusenkanal Nussdorf und Wartelände Nussdorf | schleusenaufsicht.nussdorf@viadonau.org |
+| 3 | Schleusenaufsicht GREIFENSTEIN | Greifenstein (NÖ) | 1948,715 – 1952,200 | schleusenaufsicht.greifenstein@viadonau.org |
+| 4 | Schleusenaufsicht ALTENWÖRTH | Zwentendorf (NÖ) | 1979,100 – 1983,310 | schleusenaufsicht.altenwoerth@viadonau.org |
+| 5 | Schleusenaufsicht MELK | Melk (NÖ) | 2037,210 – 2041,540 | schleusenaufsicht.melk@viadonau.org |
+| 6 | Schleusenaufsicht PERSENBEUG | Persenbeug (NÖ) | 2059,170 – 2063,400 | schleusenaufsicht.persenbeug@viadonau.org |
+| 7 | Schleusenaufsicht WALLSEE | Wallsee (NÖ) | 2093,140 – 2098,620 | schleusenaufsicht.wallsee@viadonau.org |
+| 8 | Schleusenaufsicht ABWINDEN | St. Georgen/Gusen (OÖ) | 2119,000 – 2122,200 | schleusenaufsicht.abwinden@viadonau.org |
+| 9 | Schleusenaufsicht OTTENSHEIM | Wilhering (OÖ) | 2145,745 – 2149,550 | schleusenaufsicht.ottensheim@viadonau.org |
+| 10 | Schleusenaufsicht ASCHACH | Aschach (OÖ) | 2159,890 – 2166,100 | schleusenaufsicht.aschach@viadonau.org |
 
 ## Anl. 14
-<!-- {"label":"Anl. 14","id":"NOR40212939","since":"2019-02-01"} -->
+<!-- {"label":"Anl. 14","id":"NOR40253863","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 **Anhang 3 zu § 6.29 Z 3**
-**Bundesministerium für Verkehr, Innovation und Technologie Schifffahrtsaufsicht**
+**Bundesministerium für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie Schifffahrtsaufsicht**
 **BESCHEINIGUNG ÜBER DIE ZUERKENNUNG DES VORRECHTS BEI DER SCHLEUSUNG**
 **gemäß § 6.29 Z 3 der Wasserstraßen-Verkehrsordnung**
-/Dokumente/Bundesnormen/NOR40212939/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40253863/hauptdokument.img1is.png
 
 ## Anl. 15
 <!-- {"label":"Anl. 15","id":"NOR40212940","since":"2019-02-01"} -->
@@ -3054,7 +3083,7 @@ Die Stärke und Tragweite der Signallichter auf Fahrzeugen müssen den Bestimmun
 | 6 | Schifffahrtsaufsicht ASCHACH | Aschach (OÖ) | Donau von Stromkilometer 2158,000 bis 2201,770 am linken Ufer und 2223,150 am rechten Ufer |
 
 ## Anl. 17
-<!-- {"label":"Anl. 17","id":"NOR40212942","since":"2019-02-01"} -->
+<!-- {"label":"Anl. 17","id":"NOR40253864","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 **Anhang 6 zu § 11.02 Z 2**
 **Dienstausweis für Schifffahrtsaufsichtsorgane**
@@ -3068,6 +3097,8 @@ Der Ausweis hat mindestens folgende Daten zu enthalten:
   - f) Schriftzug „Geburtsdatum:“ und das betreffende Datum;
   - g) Schriftzug „Seriennummer:“ und die Seriennummer des Ausweises;
   - h) aufgedruckte Unterschrift der bzw. des Bediensteten;
+  - i) Schriftzug „Ausstellungsdatum:“ und das betreffende Datum;
+  - j) Schriftzug „Ausstellende Behörde:“ und die betreffende Behörde;
 - 2. Rückseite
   - a) Schriftzug „Schifffahrtsaufsicht“;
   - b) Gemäß § 6, § 30 Abs. 3 sowie § 38 Abs. 1 Z 2 und 3, Abs. 3 und 6 des Schifffahrtsgesetzes die wesentlichen Berechtigungen wie folgt:
@@ -3089,7 +3120,7 @@ Der Ausweis hat mindestens folgende Daten zu enthalten:
 /Dokumente/Bundesnormen/NOR40212943/image001.png
 
 ## Anl. 19
-<!-- {"label":"Anl. 19","id":"NOR40212944","since":"2019-02-01"} -->
+<!-- {"label":"Anl. 19","id":"NOR40253865","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 **Anhang 8 zu § 11.02 Z 3**
 **Dienstausweis für die Schleusenaufsicht**
@@ -3103,6 +3134,8 @@ Der Ausweis hat mindestens folgende Daten zu enthalten:
   - f) Schriftzug „Geburtsdatum:“ und das betreffende Datum;
   - g) Schriftzug „Seriennummer:“ und die Seriennummer des Ausweises;
   - h) aufgedruckte Unterschrift der bzw. des Bediensteten;
+  - i) Schriftzug „Ausstellungsdatum:“ und das betreffende Datum;
+  - j) Schriftzug „Ausstellende Behörde:“ und die betreffende Behörde;
 - 2. Rückseite
   - a) Schriftzug „Schleusenaufsicht“;
   - b) Gemäß § 38 Abs. 1 Z 2 und 3, Abs. 3, 9 und 10 des Schifffahrtsgesetzes die wesentlichen Berechtigungen wie folgt:
@@ -3120,20 +3153,23 @@ Der Ausweis hat mindestens folgende Daten zu enthalten:
 /Dokumente/Bundesnormen/NOR40212945/image001.png
 
 ## Anl. 21
-<!-- {"label":"Anl. 21","id":"NOR40212946","since":"2019-02-01"} -->
+<!-- {"label":"Anl. 21","id":"NOR40253866","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 **Anhang 10 zu § 11.02 Z 4**
-**Dienstausweis für Hafenmeister**
+**Dienstausweis für Hafenmeister bzw. Hafenmeisterin**
 Der Ausweis hat mindestens folgende Daten zu enthalten:
 - 1. Vorderseite
   - a) Schriftzug „Republik Österreich – Dienstausweis“;
-  - b) Schriftzug „Hafenmeister“;
+  - b) Schriftzug „Hafenmeister“ bzw. „Hafenmeisterin“;
   - c) Bundeswappen;
   - d) Lichtbild;
   - e) Vor- und Nachname;
   - g) Schriftzug „Geburtsdatum:“ und das betreffende Datum;
   - h) Schriftzug „Seriennummer:“ und die Seriennummer des Ausweises;
   - i) aufgedruckte Unterschrift der bzw. des Bediensteten;
+  - i) aufgedruckte Unterschrift der bzw. des Bediensteten;
+  - j) Schriftzug „Ausstellungsdatum:“ und das betreffende Datum;
+  - k) Schriftzug „Ausstellende Behörde:“ und die betreffende Behörde;
 - 2. Rückseite
   - a) Schriftzug „Hafenmeister“;
   - b) Gemäß § 40 des Schifffahrtsgesetzes die wesentlichen Berechtigungen wie folgt:
@@ -3143,11 +3179,12 @@ Der Ausweis hat mindestens folgende Daten zu enthalten:
   - – Betreten von Fahrzeugen, Schwimmkörpern, Schifffahrtsanlagen und schwimmenden Anlagen“
 
 ## Anl. 22
-<!-- {"label":"Anl. 22","id":"NOR40212947","since":"2019-02-01"} -->
+<!-- {"label":"Anl. 22","id":"NOR40253867","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 **Anhang 11 zu § 11.02 Z 4**
-**Dienstabzeichen für Hafenmeister**
-/Dokumente/Bundesnormen/NOR40212947/hauptdokument.img1is.png
+**Dienstabzeichen für Hafenmeister bzw. Hafenmeisterin**
+/Dokumente/Bundesnormen/NOR40253867/hauptdokument.img1is.jpg
+/Dokumente/Bundesnormen/NOR40253867/hauptdokument.img2is.jpg
 
 ## Anl. 23
 <!-- {"label":"Anl. 23","id":"NOR40212948","since":"2019-02-01"} -->
@@ -3160,36 +3197,36 @@ Der Ausweis hat mindestens folgende Daten zu enthalten:
 /Dokumente/Bundesnormen/NOR40212948/image005.png
 
 ## Anl. 24
-<!-- {"label":"Anl. 24","id":"NOR40212949","since":"2019-02-01"} -->
+<!-- {"label":"Anl. 24","id":"NOR40253868","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 **Anhang 13 zu § 11.08 Z 1**
 An das
-Bundesministerium für Verkehr, Innovation und Technologie
+Bundesministerium für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie
 Abteilung IV/W2 – Schifffahrt – Technik und Nautik
 Radetzkystraße 2
 A-1030 Wien
 Fax: +43 (0)1 71162-656 5999
-E-Mail: w2@bmvit.gv.at
+E-Mail: w2@bmk.gv.at
 **Antrag auf Bewilligung einer Veranstaltung auf Wasserstraßen**
 (Anm.: Anhang 13 als PDF dokumentiert)
 
 ## Anl. 25
-<!-- {"label":"Anl. 25","id":"NOR40212950","since":"2019-02-01"} -->
+<!-- {"label":"Anl. 25","id":"NOR40253869","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 **Anhang 14 zu § 11.09 Z 1**
-**An das Bundesministerium für Verkehr, Innovation und Technologie**
+**An das Bundesministerium für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie**
 **Schifffahrtsaufsicht ........................................**
 **ANTRAG auf eine Fahrterlaubnis für Sondertransporte**
 gemäß § 11.09 der Wasserstraßen-Verkehrsordnung
-/Dokumente/Bundesnormen/NOR40212950/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40253869/hauptdokument.img1is.png
 
 ## Anl. 26
-<!-- {"label":"Anl. 26","id":"NOR40212951","since":"2019-02-01"} -->
+<!-- {"label":"Anl. 26","id":"NOR40253870","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 **Anhang 15 zu § 11.09 Z 3**
-**Bundesministerium für Verkehr, Innovation und Technologie**
+**Bundesministerium für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie**
 **Schifffahrtsaufsicht**
 **FAHRTERLAUBNIS FÜR SONDERTRANSPORTE**
 **gemäß § 11.09 Z 3 der Wasserstraßen-Verkehrsordnung**
-/Dokumente/Bundesnormen/NOR40212951/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40253870/hauptdokument.img1is.png
 **Der Fahrterlaubnisschein ist beim Transport an Bord mitzuführen**
