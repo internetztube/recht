@@ -104,13 +104,14 @@ zu messen.
 § 7. Für registerpflichtige Personen, die in den Jahren 2015 oder 2016 Jahresfrachten prioritärer Stoffe nach der EmRegV-OW durch Einzelmessungen ermittelt und ins EMREG-OW gemeldet haben, sind bis zum Berichtsjahr 2022 die Frachten jener Stoffe zu berechnen und zu melden, die zuletzt als Stoffe der Kategorie B nach der EmRegV-OW zu messen waren.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40237916","since":"2021-09-10","amended_by":"BGBl. II Nr. 389/2021"} -->
+<!-- {"label":"§ 8","id":"NOR40253816","since":"2023-06-30","amended_by":"BGBl. II Nr. 205/2023"} -->
 
 **Inkrafttreten; Außerkrafttreten**
 § 8. (1) Diese Verordnung tritt mit 1. Jänner 2018 in Kraft. Gleichzeitig tritt die EmRegV-OW, BGBl. II Nr. 29/2009, außer Kraft.
 (2) Anlage C in der Fassung der Verordnung BGBl. II Nr. 63/2018 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (3) § 5 Abs. 5, § 6 Abs. 4 bis 6, Anlage B in der Fassung der Verordnung BGBl. II Nr. 128/2019 treten mit dem der Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt Anlage F außer Kraft.
 (4) Anlage C in der Fassung der Verordnung BGBl. II Nr. 389/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(5) Anlage C in der Fassung der Verordnung BGBl. II Nr. 205/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40196196","since":"2018-01-01"} -->
@@ -385,12 +386,12 @@ Wasserwirtschaftliche Bewegungsdaten:
 - 2) Summe aus Acenaphthen, Acenaphthylen, Anthracen, Benzo[a]anthracen, Benzo[a]pyren, Benzo[b]fluoranthen, Benzo[g,h,i]perylen, Benzo[k]fluoranthen, Chrysen, Dibenzo[a,h]anthracen, Fluoranthen, Fluoren, Indeno[1,2,3-cd]pyren, Naphthalin, Phenanthren, Pyren; nicht alle Einzelsubstanzen sind als PS eingestuft
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40237917","since":"2021-09-10","amended_by":"BGBl. II Nr. 389/2021"} -->
+<!-- {"label":"Anl. 3","id":"NOR40253817","since":"2023-06-30","amended_by":"BGBl. II Nr. 205/2023"} -->
 
 **Anlage C**
 **Zuordnung der prioritären Stoffe zu (Ab)Wasserherkunftsbereichen gemäß AAEV in Kombination mit Kategorien von Tätigkeiten entsprechend Anhang 1 der IE-RL 2010/75/EU**
 | AAEV-Code | Herkunftsbereich des Abwassers (§ 4 Abs. 2 AAEV) | IE-RL Code | Kategorien von Tätigkeiten (Anhang I IE-RL) | relevante prioritäre Stoffe |
-| 1.1 | Abwasser aus Abwasserreinigungsan-lagen für Siedlungsge-biete sowie für Einzel-objekte mit einem Bemessungswert größer 10 000 EW60 | -- | Nickel, Nonylphenole, Quecksilber |
+| 1.1 | Abwasser aus Abwasserreinigungsan-lagen für Siedlungsge-biete sowie für Einzel-objekte mit einem Bemessungswert größer 10 000 EW60 | -- | Nickel, Nonylphenol, Perfluoroctansulfonsäure (PFOS), Quecksilber |
 | 2.1 | Abwasser aus der Herstellung von Zellstoff und Papier | 6.1.a) | Herstellung von folgenden Produkten in Industrieanlagen: a) Zellstoff aus Holz oder anderen Faserstoffen | Blei, Cadmium, Dioxine und dioxinähnliche Verbindungen, Nickel, Nonylphenole, Quecksilber |
 | 6.1.b) | b) Papier oder Pappe mit einer Produktionskapazität von über 20 t pro Tag; | Blei, Cadmium, C10-C13-Chloralkane, DEHP, Nickel, Nonylphenole, Octylphenole, Pentachlorphenol, Quecksilber, Tributylzinnverbindungen, Trichlormethan |
 | 3.1 | Abwasser aus Gerbereien, Lederfabriken und Pelzzurichtereien | 6.3 | Gerben von Häuten oder Fellen mit einer Verarbeitungskapazität von mehr als 12 t Fertigerzeugnissen pro Tag | Blei, Cypermethrin, Naphthalin, Nickel, Quecksilber, Tributylzinnverbindungen |
