@@ -39,7 +39,7 @@ im Einsatz nicht an die Bestimmungen der §§ 26 (Sturmwarnung), 90 Abs. 2 Z 1 (
 (4) Die Bestimmungen der §§ 10 Abs. 6 und 7 (Betriebsgeräusch, Abgas), 74 (Fahrgeschwindigkeit) und 102 (Uferzonen) gelten nicht für die Durchführung der Fahrtauglichkeitsüberprüfung (§ 110 des Schifffahrtsgesetzes).
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40212988","since":"2019-02-01","amended_by":"BGBl. II Nr. 32/2019"} -->
+<!-- {"label":"§ 3","id":"NOR40253774","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 **2. Teil**
 **Grundsätzliche Bestimmungen für die Schifffahrt auf Seen und Flüssen**
@@ -66,8 +66,8 @@ im Einsatz nicht an die Bestimmungen der §§ 26 (Sturmwarnung), 90 Abs. 2 Z 1 (
 - 3. „Schubverband“: eine starre Verbindung von Fahrzeugen, von denen sich mindestens eines vor dem Fahrzeug mit Maschinenantrieb befindet, das den Verband fortbewegt und als „Schiebendes Fahrzeug“ oder „Schubschiff“ bezeichnet wird; hierzu zählt auch ein Verband aus einem schiebenden und einem geschobenen Fahrzeug, dessen Kupplungen ein gesteuertes Knicken ermöglichen;
 - 4. „Koppelverband“ (gekuppelte Schiffe): eine Verbindung von längsseits gekuppelten Fahrzeugen, von denen sich keines vor dem Fahrzeug mit Maschinenantrieb befindet, das den Verband fortbewegt;
 (3) Licht- und Schallzeichen
-- 1. „weißes Licht“, „rotes Licht“, „grünes Licht“, „gelbes Licht“, „blaues Licht“: Lichter, deren Farbe den Bestimmungen der UNECE-Resolution Nr. 61 über die technischen Vorschriften für Binnenschiffe (www.unece.org) oder der Richtlinie über die technischen Vorschriften für Binnenschiffe und zur Aufhebung der Richtlinie 82/714/EG des Rates, ABl. Nr. L 389/1, S. 1-260, vom 30. Dezember 2006, in der jeweils geltenden Fassung, (Richtlinie 2006/87/EG) entspricht;
-- 2. „starkes Licht“, „helles Licht“, „gewöhnliches Licht“: Lichter, deren Stärke den Bestimmungen der UNECE-Resolution Nr. 61 über die technischen Vorschriften für Binnenschiffe (www.unece.org) oder der Richtlinie 2006/87/EG entspricht;
+- 1. „weißes Licht“, „rotes Licht“, „grünes Licht“, „gelbes Licht“, „blaues Licht“: Lichter, deren Farbe den Bestimmungen der ÖNORM EN 14744:2005 11 01 entsprechen;
+- 2. „starkes Licht“, „helles Licht“, „gewöhnliches Licht“: Lichter, deren Stärke den Bestimmungen der ÖNORM EN 14744:2005 11 01 entspricht;
 - 3. „Funkellicht“ und „schnelles Funkellicht“: Lichter mit einer Taktkennung von 40 bis 60 und von 100 bis 120 Lichterscheinungen je Minute;
 - 4. „Folge sehr kurzer Töne“: eine Folge von mindestens sechs Tönen je von etwa einer viertel Sekunde Dauer, getrennt durch Pausen von etwa eine viertel Sekunde;
 - 5. „Gruppe von Glockenschlägen“: zwei Glockenschläge;
@@ -190,7 +190,7 @@ zu vermeiden.
 (2) Zur sicheren Steuerung des Fahrzeugs muss der Rudergänger bzw. die Rudergängerin in der Lage sein, alle im Steuerhaus ankommenden oder von dort ausgehenden Informationen und Weisungen zu empfangen und zu geben. Insbesondere muss er bzw. sie die Schallzeichen wahrnehmen können und nach allen Seiten ausreichend freie Sicht haben.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40212990","since":"2019-02-01","amended_by":"BGBl. II Nr. 32/2019"} -->
+<!-- {"label":"§ 12","id":"NOR40253775","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 **Schiffsurkunden und andere Dokumente**
 § 12. (1) Folgende ordnungsgemäß ausgefüllte Dokumente müssen an Bord der Fahrzeuge mitgeführt werden:
@@ -215,7 +215,7 @@ sowie, falls zutreffend:
 - 2. an Bord von Fahrzeugen mit Besatzung das Schiffsführerzeugnis oder die Schiffsführerzeugnisse des Schiffsführers oder der Schiffsführer,
 - 3. bei Fahrzeugen mit Maschinenantrieb ein Schiffstagebuch,
 - 4. gegebenenfalls ein Sprechfunkzeugnis,
-Für Sportfahrzeuge, die Kleinfahrzeuge sind, ist das Schiffstagebuch nicht erforderlich. Darüber hinaus gelten die Ausnahmen gemäß § 101 und § 118 des Schifffahrtsgesetzes.
+Für Sportfahrzeuge, die Kleinfahrzeuge sind, ist das Schiffstagebuch nicht erforderlich. Darüber hinaus gelten die Ausnahmen gemäß § 101 und § 119 des Schifffahrtsgesetzes.
 (4) Urkunden, die sich auf Grund der Bestimmungen dieser Verordnung oder anderer anwendbarer Vorschriften an Bord befinden müssen, sind auf Verlangen den Bediensteten der zuständigen Behörden vorzulegen.
 (5) Zulassungsurkunde und Eichschein brauchen an Bord eines Schubleichters, an dem ein Metall- oder Kunststoffschild nach folgendem Muster angebracht ist, nicht mitgeführt zu werden:
 | Amtliche Identifikationsnummer: Nummer der Zulassungsurkunde: Zuständige Behörde: Gültig bis: |
@@ -395,23 +395,23 @@ Ausnahmen gestatten.
 § 29. Auf Fahrzeugen dürfen keine Schiffskraftstoffe verwendet werden, deren Schwefelgehalt 0,001 Massenhundertteile (10 mg/kg) überschreitet.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40212993","since":"2019-02-01","amended_by":"BGBl. II Nr. 32/2019"} -->
+<!-- {"label":"§ 30","id":"NOR40253776","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
-**Ausrüstung von Sportfahrzeugen**
-§ 30. An Bord von Sportfahrzeugen, die Motorfahrzeuge sind, muss sich, sofern in der Zulassungsurkunde nichts anderes angegeben ist, folgende Mindestausrüstung befinden:
+**Ausrüstung von Kleinfahrzeugen**
+§ 30. An Bord von Kleinfahrzeugen, die Motorfahrzeuge sind, muss sich, sofern in der Zulassungsurkunde nichts anderes angegeben ist, folgende Mindestausrüstung befinden:
 - 1. Anker- und Verheftausrüstung:
   - a) ein oder zwei Anker mit einer Gesamtmasse MA [kg] von mindestens 1,5 mal der Länge über alles; auf Fahrzeugen, die mit zwei Ankern ausgerüstet sind, darf die Masse jedes Ankers nicht weniger als 45 vH der Gesamtankermasse betragen;
-  - b) bei Sportfahrzeugen mit einer Länge über alles bis zu 8 m entweder
+  - b) bei Kleinfahrzeugen mit einer Länge über alles bis zu 8 m entweder
 eine oder zwei Ankerketten mit einer Länge [m] von mindestens 0,5 mal der Länge über alles und einer Bruchlast [kN] von mindestens 0,35 der Ankermasse und eine oder zwei Ankerleinen mit einer Länge [m] von mindestens 4 mal der Länge über alles und einer Bruchlast [kN] von mindestens 0,35 der Ankermasse
 oder
 eine oder zwei Ankerleinen mit einer Länge [m] von mindestens 5 mal der Länge über alles und einer Bruchlast [kN] von mindestens 0,35 mal der Ankermasse;
-  - c) bei Sportfahrzeugen mit einer Länge über alles über 8 m entweder
+  - c) bei Kleinfahrzeugen mit einer Länge über alles über 8 m entweder
 eine oder zwei Ankerketten mit einer Länge [m] von mindestens 4 m und einer Bruchlast [kN] von mindestens 0,35 der Ankermasse in kg und eine oder zwei Ankerleinen mit einer Länge [m] von mindestens 32 m und einer Bruchlast [kN] von mindestens 0,35 der Ankermasse in kg
 oder
 eine oder zwei Ankerleinen mit einer Länge [m] von mindestens 40 m und einer Bruchlast [kN] von mindestens 0,35 der Ankermasse in kg;
   - d) zwei Festmacherleinen mit einer Länge [m] von mindestens 1,5 mal der Länge über alles und einer Bruchlast [kN] von mindestens 0,5 mal der Länge über alles;
   - e) ein Bootshaken;
-- 2. angemessene Feuerlöschausrüstung gemäß Anhang I Abs. 5.6.2 der Sportbooteverordnung 2015 – SpBV 2015, BGBl. II Nr. 41/2016, mindestens jedoch ein, bei Innenbordmotoren zwei, von Deck leicht zugängliche(r) tragbare(r) Feuerlöscher gemäß Art. 13.03 der Anlage 2 der Schiffstechnikverordnung für die Brandklassen A, B und C mit einer Füllmasse von mindestens
+- 2. angemessene Feuerlöschausrüstung gemäß Anhang I Teil A Abs. 5.6.2 der Sportbooteverordnung 2015 – SpBV 2015, BGBl. II Nr. 41/2016, mindestens jedoch ein, bei Innenbordmotoren zwei, von Deck leicht zugängliche(r) tragbare(r) Feuerlöscher gemäß Art. 13.03 des Anhangs I zu Anlage 2 der Schiffstechnikverordnung für die Brandklassen A, B und C mit einer Füllmasse von mindestens
   - a) 2 kg bei Fahrzeugen mit einer LOA bis zu 10 m mit Verbrennungsmotor, Heiz-, Koch- oder Kühleinrichtungen;
   - b) 6 kg bei Fahrzeugen mit einer LOA von mehr als 10 m mit Verbrennungsmotor, Heiz-, Koch- oder Kühleinrichtungen;
 bei Innenbordmotoren muss die Einbringung des Löschmittels ohne Öffnen des Motorraums möglich sein, der Ersatz eines Feuerlöschers durch eine Löschanlage für den Motorraum ist zulässig;
@@ -420,6 +420,7 @@ bei Innenbordmotoren muss die Einbringung des Löschmittels ohne Öffnen des Mot
   - b) eine Rettungsweste für jede Person an Bord;
   - c) eine Erste-Hilfe-Ausrüstung;
   - d) eine Einstiegshilfe.
+Abweichend von Z 1 und 3 kann auf elektrobetriebenen Motorfahrzeugen mit einer Leistung unter 4,4 kW auf stehenden Gewässern die Ankerausrüstung durch ein Handruder ersetzt werden und eine Erste-Hilfe-Ausrüstung entfallen.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40149524","since":"2013-04-16"} -->
@@ -590,7 +591,7 @@ Bilden mehr als zwei längsseits gekoppelte Fahrzeuge den Schluss des Verbandes,
 (5) Die Bestimmungen dieses Paragraphen gelten nicht für Kleinfahrzeuge, die ausschließlich Kleinfahrzeuge schleppen, und nicht für geschleppte Kleinfahrzeuge.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40212999","since":"2019-02-01","amended_by":"BGBl. II Nr. 32/2019"} -->
+<!-- {"label":"§ 46","id":"NOR40253777","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 **Bezeichnung der Kleinfahrzeuge in Fahrt**
 § 46. (1) Einzeln fahrende Kleinfahrzeuge mit Maschinenantrieb müssen bei Nacht führen:
@@ -599,9 +600,9 @@ entweder:
   - 2. Seitenlichter, die gewöhnliche Lichter sein können. Sie müssen in gleicher Höhe und in einer Ebene senkrecht zur Längsachse des Fahrzeugs gesetzt sein und innenbords derart abgeblendet sein, dass das grüne Licht nicht von Backbord, das rote Licht nicht von Steuerbord gesehen werden kann;
   - 3. ein Hecklicht;
 oder
-  - 4. das Topplicht nach lit. a; dieses Licht muss jedoch mindestens 1 m höher als die Seitenlichter gesetzt sein;
-  - 5. die Seitenlichter nach lit b; diese Lichter können jedoch unmittelbar nebeneinander oder in einer einzigen Laterne am oder nahe am Bug in der Schiffsachse gesetzt sein;
-  - 6. ein Hecklicht; dieses Licht kann jedoch entfallen, wenn anstelle des Topplichtes nach lit. d ein von allen Seiten sichtbares weißes helles Licht geführt wird.
+  - 4. das Topplicht nach Z 1; dieses Licht muss jedoch mindestens 1 m höher als die Seitenlichter gesetzt sein;
+  - 5. die Seitenlichter nach Z 2; diese Lichter können jedoch unmittelbar nebeneinander oder in einer einzigen Laterne am oder nahe am Bug in der Schiffsachse gesetzt sein;
+  - 6. ein Hecklicht; dieses Licht kann jedoch entfallen, wenn anstelle des Topplichtes nach Z 4 ein von allen Seiten sichtbares weißes helles Licht geführt wird.
 (2) Einzeln fahrende Kleinfahrzeuge mit Maschinenantrieb mit einer Länge von weniger als 7 m dürfen statt der Lichter nach Abs. 1 an geeigneter Stelle und in ausreichender Höhe ein weißes gewöhnliches, von allen Seiten sichtbares Licht führen.
 (3) Schleppt ein Kleinfahrzeug ausschließlich Kleinfahrzeuge oder führt es nur solche längsseits gekuppelt mit, muss es die Lichter nach Abs. 1 führen.
 (4) Geschleppte oder längsseits gekuppelt mitgeführte Kleinfahrzeuge müssen bei Nacht ein weißes gewöhnliches von allen Seiten sichtbares Licht führen. Diese Bestimmung gilt nicht für Beiboote.
@@ -646,7 +647,7 @@ Bei Nacht:
 - – weiße helle, von allen Seiten sichtbare Lichter, in ausreichender Anzahl, um ihre Umrisse kenntlich zu machen.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40213000","since":"2019-02-01","amended_by":"BGBl. II Nr. 32/2019"} -->
+<!-- {"label":"§ 50","id":"NOR40253778","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 **2.B Bezeichnung beim Stillliegen**
 **Bezeichnung der Fahrzeuge beim Stillliegen**
@@ -657,9 +658,9 @@ Anstelle dieses Lichtes können auch zwei von allen Seiten sichtbare weiße gew�
 (2) Ein Kleinfahrzeug darf beim Stillliegen statt der bei Nacht vorgeschriebenen Lichter nach Abs. 1 ein weißes gewöhnliches Licht an einer geeigneten Stelle und so hoch führen, dass es von allen Seiten sichtbar ist.
 (3) Die Bezeichnung nach diesem Paragraphen ist nicht erforderlich, wenn
 - 1. das Fahrzeug in einem Gewässerteil stillliegt, dessen Befahren vorübergehend nicht möglich oder verboten ist,
-- 2. das Fahrzeug am Ufer stillliegt,
+- 2. das Fahrzeug am Ufer oder an einer schwimmenden Anlage stillliegt,
 - 3. das Fahrzeug völlig zwischen nicht überfluteten Buhnen oder hinter einem nicht überfluteten Längswerk (Leitwerk) stillliegt,
-- 4. das Fahrzeug am Ufer oder an einer schwimmenden Anlage festgemacht und vom Ufer oder der schwimmenden Anlage aus hinreichend beleuchtet ist,
+(Anm.: Z 4 aufgehoben durch Art. 2 Z 10, BGBl. II 204/2023)
 - 5. ein Kleinfahrzeug in einer Breite an einer schwimmenden Anlage festgemacht ist oder
 - 6. Kleinfahrzeuge in Bojenfeldern oder Bojenzonen stillliegen.
 
@@ -963,16 +964,15 @@ Jedoch muss ein Kleinfahrzeug, das den Gewässerrand an seiner Steuerbordseite h
 Jedoch muss ein Fahrzeug, das den Gewässerrand an seiner Steuerbordseite hat und diesem folgt, seinen Kurs beibehalten.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40190085","since":"2017-01-03","amended_by":"BGBl. II Nr. 6/2017"} -->
+<!-- {"label":"§ 78","id":"NOR40253779","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 **Begegnen**
-§ 78. (1) Begegnen zwei Fahrzeuge einander so, dass die Gefahr eines Zusammenstosses besteht, muss jedes Fahrzeug nach Steuerbord ausweichen, damit sie einander an der Backbordseite passieren.
+§ 78. (1) Begegnen zwei Fahrzeuge einander so, dass die Gefahr eines Zusammenstosses besteht, muss jedes Fahrzeug nach Steuerbord ausweichen, damit sie einander an der Backbordseite passieren. Dies gilt nicht für Segelfahrzeuge untereinander; für diese gilt für das Begegnen § 77 Abs. 4.
 (2) Auf fließenden Gewässern müssen die Bergfahrer beim Begegnen unter Berücksichtigung der örtlichen Umstände und des übrigen Verkehrs den Talfahrern einen geeigneten Weg frei lassen.
 (3) Abweichend von Abs. 1 kann der Schiffsführer in Ausnahmefällen verlangen, dass die Vorbeifahrt Steuerbord an Steuerbord erfolgt, wenn er sich vergewissert hat, dass dies ohne Gefahr möglich ist. In diesem Fall sind zwei kurze Töne zu geben. Das entgegenkommende Fahrzeug hat gleichfalls zwei kurze Töne zu geben und an Steuerbord den erforderlichen Raum zu lassen.
-(4) Die Z 1 bis 3 gelten nicht für Kleinfahrzeuge gegenüber Fahrzeugen, die nicht Kleinfahrzeuge sind, und nicht für das Begegnen von Kleinfahrzeugen untereinander.
-(5) Wenn zwei Kleinfahrzeuge einander begegnen und die Gefahr einer Kollision bestehen könnte, muss jedes Fahrzeug nach Steuerbord ausweichen, um an der Backbordseite des anderen vorbeizufahren.
-(6) Begegnen sich die Kurse zweier Kleinfahrzeuge unterschiedlicher Antriebsarten so, dass die Gefahr eines Zusammenstoßes besteht, müssen abweichend von Abs. 5 Kleinfahrzeuge mit Maschinenantrieb allen anderen Kleinfahrzeugen und Kleinfahrzeuge ohne Maschinenantrieb, die nicht unter Segel fahren, den unter Segel fahrenden Kleinfahrzeugen ausweichen.
-Jedoch muss das Fahrzeug, das nahe am Rand des Gewässers fährt und diesen Rand an seiner Steuerbordseite hat, den Kurs beibehalten; das andere Fahrzeug muss ausweichen.
+(4) Die Abs. 1 bis 3 gelten nicht für Kleinfahrzeuge gegenüber Fahrzeugen, die nicht Kleinfahrzeuge sind, und nicht für das Begegnen von Kleinfahrzeugen untereinander.
+(Anm.: Abs 5 aufgehoben durch Art. 2 Z 14, BGBl. II 204/2023)
+(6) Begegnen sich die Kurse zweier Kleinfahrzeuge unterschiedlicher Antriebsarten so, dass die Gefahr eines Zusammenstoßes besteht, müssen abweichend von Abs. 1 Kleinfahrzeuge mit Maschinenantrieb allen anderen Kleinfahrzeugen und Kleinfahrzeuge ohne Maschinenantrieb, die nicht unter Segel fahren, den unter Segel fahrenden Kleinfahrzeugen ausweichen. Jedoch muss das Fahrzeug, das nahe am Rand des Gewässers fährt, diesen Rand an seiner Steuerbordseite hat und aufgrund dessen keinen ausreichenden Raum zum Ausweichen hat, den Kurs beibehalten; das andere Fahrzeug muss ausweichen.
 
 ## § 79
 <!-- {"label":"§ 79","id":"NOR40149572","since":"2013-04-16"} -->
@@ -1231,7 +1231,7 @@ Dies gilt nicht für das Baden und Schwimmen an öffentlichen Badeplätzen mit g
 (4) Bestände von Wasserpflanzen, wie Schilf, Binsen oder Seerosen, dürfen nicht befahren werden.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR40149596","since":"2013-04-16"} -->
+<!-- {"label":"§ 103","id":"NOR40253780","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 **7. Kapitel**
 **Regeln für das Stillliegen**
@@ -1254,6 +1254,7 @@ Dies gilt nicht für das Baden und Schwimmen an öffentlichen Badeplätzen mit g
 - 9. auf Wendestellen, die durch das Tafelzeichen E.8 (Anlage 3) gekennzeichnet sind.
 (8) Auf Bereichen, auf denen das Stillliegen nach Abs. 7 Z 1 bis 4 verboten ist, dürfen Fahrzeuge und Schwimmkörper sowie schwimmende Anlagen nur auf den Liegestellen, die durch eines der Tafelzeichen E.5 bis E.7 (Anlage 3) gekennzeichnet sind und nur unter den in den nachstehenden §§ 104 und 105 festgelegten Voraussetzungen stillliegen.
 (9) Abweichend von Abs. 7 und 8 dürfen Fahrzeuge, um zu laden oder zu löschen, Fahrgäste ein- oder auszuschiffen, sich mit Treibstoffen, Betriebsstoffen und Verpflegung zu versorgen und alle sonstigen für die Fortsetzung der Fahrt notwendigen Maßnahmen zu treffen, außerhalb von Häfen nur an öffentlichen Länden oder Privatländen unter Einhaltung der für die Länden erlassenen Benützungsvorschriften (Widmung, Liegeordnung) landen. Das Landen an anderen Stellen ist nur im Einzelfall mit Zustimmung der zuständigen Behörde gestattet. Die Zustimmung ist zu versagen, wenn auf die Voraussetzungen des § 16 Abs. 1 Z 1 bis 10 des Schifffahrtsgesetzes nicht ausreichend Bedacht genommen wurde. Im Notfall hat der Schiffsführer die Landung umgehend der nächsten erreichbaren Sicherheitsdienststelle zu melden.
+(10) Wenn in Österreich an öffentlichen Länden funktionsfähige und geeignete Landstromversorgungsanlagen vorhanden sind, gilt beim Stillliegen von mehr als einer Stunde ein Verbot der Nutzung von bordeigenen Anlagen zur Stromerzeugung; dies gilt nicht, wenn die Nutzung der bordeigenen Anlagen zur Stromerzeugung zur Abwendung einer akuten Gefahr im Falle von Havarien und in Notfällen erforderlich ist. Nicht funktionsfähige Landstromversorgungsanlagen sind vom Schiffsführer an die vor Ort bekannt gemachte Kontaktstelle zu melden.
 
 ## § 104
 <!-- {"label":"§ 104","id":"NOR40149597","since":"2013-04-16"} -->
@@ -1292,18 +1293,24 @@ Dies gilt nicht für das Baden und Schwimmen an öffentlichen Badeplätzen mit g
 (5) Die Wache gemäß Abs. 1 und 2 kann mehrere Fahrzeuge bewachen, wenn diese so nebeneinander liegen, dass ein sicherer Übergang von Fahrzeug zu Fahrzeug möglich ist.
 
 ## § 108
-<!-- {"label":"§ 108","id":"NOR40213010","since":"2019-02-01","amended_by":"BGBl. II Nr. 32/2019"} -->
+<!-- {"label":"§ 108","id":"NOR40253781","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 **8. Kapitel**
 **Gewässerschutz und Entsorgung von an Bord anfallenden Abfällen**
 **Allgemeine Sorgfaltspflicht – Gewässerreinhaltung**
-§ 108. Der Schiffsführer, die übrige Besatzung und sonstige Personen an Bord müssen die nach den Umständen gebotene Sorgfalt anwenden, um eine Verschmutzung des Gewässers zu vermeiden und um die Menge des entstehenden Schiffsabfalls so gering wie möglich zu halten und eine Vermischung verschiedener Abfallarten soweit wie möglich zu vermeiden.
+§ 108. Der Schiffsführer, die übrige Besatzung und sonstige Personen an Bord müssen die nach den Umständen gebotene Sorgfalt anwenden, um eine Verunreinigung des Gewässers zu vermeiden und um die Menge des entstehenden Schiffsabfalls so gering wie möglich zu halten und eine Vermischung verschiedener Abfallarten soweit wie möglich zu vermeiden.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40149602","since":"2013-04-16"} -->
+<!-- {"label":"§ 109","id":"NOR40253782","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
-**Reinhaltung der Gewässer**
-§ 109. (1) Es ist verboten, von Fahrzeugen oder Schwimmkörpern aus feste Gegenstände oder andere Stoffe, die geeignet sind, das Gewässer zu verunreinigen (zB Öl, Benzin, Lacke, Abfälle, Abwässer, Fäkalien, Waschmittel, Holzbehandlungsmittel) in das Gewässer zu werfen, zu gießen oder auf andere Weise einzubringen oder einzuleiten; Verunreinigungen durch Öle oder Treibstoffe von Motoren sind auf das nach dem Stand der Technik unvermeidliche Mindestmaß zu beschränken.
+**Beitrag zur Gewässerreinhaltung**
+§ 109. (1) Der Schiffsführer, die übrige Besatzung und sonstige Personen an Bord haben sich
+- 1. bei der Schifffahrt,
+- 2. beim Betrieb des Fahrzeuges,
+- 3. bei der Instandhaltung des Fahrzeuges,
+- 4. beim Transport und Umschlag von Gütern und
+- 5. bei der Sammlung und Übergabe von Abfall und Abwasser
+mit der im Sinne der §§ 1297 und 1299 des Allgemeinen bürgerlichen Gesetzbuches (ABGB), StF JGS Nr. 946/1811, in der Fassung des Bundesgesetzes BGBl. I Nr. 175/2021, gebotenen Sorgfalt so zu verhalten, um zur Reinhaltung der Gewässer im Sinne des § 30 des Wasserrechtsgesetzes 1959 beizutragen.
 (2) Sind Stoffe gemäß Abs. 1 in das Gewässer gelangt oder drohen sie in das Gewässer zu gelangen, so hat der Schiffsführer unverzüglich alle Maßnahmen zur Beseitigung der Gefahr oder der Verunreinigung zu treffen; ist eine rasche Beseitigung nicht möglich, so hat er umgehend die nächste erreichbare Sicherheitsdienststelle zu benachrichtigen.
 (3) Das Einsetzen und die Verwendung von Fahrzeugen, die für die Ableitung von Stoffen gemäß Abs. 1 geeignete Außenhautöffnungen aufweisen, ist verboten. Dieses Verbot gilt nicht, wenn derartige Öffnungen, die nicht mit wirtschaftlich zumutbarem Aufwand beseitigt werden können, dauerhaft verschlossen sind.
 (4) Das Einsetzen und die Verwendung von Fahrzeugen mit Aufbauten und Wohneinrichtungen, auf denen Brauchwässer anfallen können und die nicht mit einer Sammeleinrichtung für Brauchwässer mit einem Anschluß für die Entleerung ausgestattet sind, ist verboten.
@@ -1455,150 +1462,151 @@ Als Übergangsmaßnahme kann der Schiffskörper bis zur vollständigen Entfernun
 § 126. Mit Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für öffentliche Wirtschaft und Verkehr über eine Schiffahrts-Verkehrsordnung für Seen und Flüsse (Seen- und Fluß-Verkehrsordnung), BGBl. Nr. 42/1990, zuletzt geändert durch BGBl. II Nr. 81/2012, außer Kraft.
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR40190089","since":"2017-01-03","amended_by":"BGBl. II Nr. 6/2017"} -->
+<!-- {"label":"§ 127","id":"NOR40253783","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 **Inkrafttreten**
 § 127. (1) § 34 Abs. 5 und 6, § 101 Abs. 3 und § 125 Abs. 2 treten mit dem auf die Kundmachung der Verordnung BGBl. II Nr. 46/2015 folgenden Tag in Kraft.
 (2) § 32 Abs. 1, § 77 Abs. 1 und 2, § 78 Abs. 6, § 87 Abs. 3, § 96 Abs. 6 und § 107 Abs. 1 in der Fassung des Bundesgesetzblattes BGBl. II Nr. 6/2017 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(3) Das Inhaltsverzeichnis, § 3 Abs. 3 Z 1 und 2, § 12 Abs. 3, § 30, § 46 Abs. 1 Z 4 bis 6, § 50 Abs. 3 Z 2, § 78 Abs. 1, 4 und 6, § 103 Abs. 10, § 108, die Überschrift zu § 109, § 109 Abs. 1 sowie die Anlagen 1, 2 und 3 in der Fassung des Bundesgesetzblattes BGBl. II Nr. 204/2023 treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40213011","since":"2019-02-01","amended_by":"BGBl. II Nr. 32/2019"} -->
+<!-- {"label":"Anl. 1","id":"NOR40253784","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 **Anlage 1**
 **Bezeichnung der Fahrzeuge**
 | 1. ALLGEMEINES |
 | 1.1 | Die nachstehenden Bilder beziehen sich auf die im 2. Teil 3. Kapitel dieser Verordnung vorgesehenen Bezeichnungen. Sie beziehen sich nicht auf die in Einzelfällen von den zuständigen Behörden vorgeschriebenen oder zugelassenen Bezeichnungen. |
 | 1.2 | Die Bilder dienen nur zur Erläuterung; es ist stets vom Wortlaut der Verordnung auszugehen, der allein Geltung hat. Hinsichtlich der zusätzlichen Bezeichnungen, die vorgeschrieben werden können, sind in den Bildern dargestellt: - ausschließlich die zusätzliche Bezeichnung oder - sofern es für das Verständnis erforderlich ist, zugleich die Grundbezeichnung (oder eine der möglichen Grundbezeichnungen) und die zusätzliche Bezeichnung. Unter dem Bild ist nur die zusätzliche Bezeichnung beschrieben. |
-| /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img1is.png Lichter gemäß § 3.01 Z 3 |
+| /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img1is.png Lichter gemäß § 3.01 Z 3 |
 | 1.3 | Erklärung der Symbole: |
-| ein Licht, das dem Blick des Betrachters tatsächlich entzogen ist, ist mit einem Punkt in der Mitte versehen | a | /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img2is.png |
-| von allen Seiten sichtbares Licht | b | /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img3is.jpg |
-| nur über einen eingeschränkten Horizontbogen sichtbares Licht | c | /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img4is.jpg |
-| Funkellicht | d | /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img5is.png |
-| nur zeitweise oder wahlweise geführtes Licht | e | /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img6is.png |
-| Tafel oder Flagge | f | /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img7is.jpg |
-| Wimpel | g | /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img8is.jpg |
-| Ball | h | /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img9is.jpg |
-| Zylinder | i | /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img10is.jpg |
-| Kegel | j | /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img11is.jpg |
-| Doppelkegel | k | /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img12is.jpg |
+| ein Licht, das dem Blick des Betrachters tatsächlich entzogen ist, ist mit einem Punkt in der Mitte versehen | a | /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img2is.png |
+| von allen Seiten sichtbares Licht | b | /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img3is.jpg |
+| nur über einen eingeschränkten Horizontbogen sichtbares Licht | c | /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img4is.jpg |
+| Funkellicht | d | /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img5is.png |
+| nur zeitweise oder wahlweise geführtes Licht | e | /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img6is.png |
+| Tafel oder Flagge | f | /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img7is.jpg |
+| Wimpel | g | /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img8is.jpg |
+| Ball | h | /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img9is.jpg |
+| Zylinder | i | /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img10is.jpg |
+| Kegel | j | /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img11is.jpg |
+| Doppelkegel | k | /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img12is.jpg |
 **2. BEZEICHNUNG WÄHREND DER FAHRT**
 | Bei Nacht | Bild | Bei Tag |
-| /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img13is.png | 1 | Keine zusätzliche Bezeichnung |
+| /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img13is.png | 1 | Keine zusätzliche Bezeichnung |
 | § 44 Abs. 1, Einzeln fahrende Fahrzeuge mit Maschinenantrieb, Schub- oder Koppelverbände: |
 | ein Topplicht, Seitenlichter, ein Hecklicht |
-| /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img14is.png | 2 |
+| /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img14is.png | 2 |
 | § 44 Abs. 2, Fahrzeug mit Maschinenantrieb, dem vorübergehend ein Vorspann vorausfährt: |
 | ein Topplicht, Seitenlichter, ein Hecklicht und erforderlichenfalls ein zweites Topplicht auf dem Hinterschiff |
-| /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img15is.jpg | 3 | /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img16is.jpg |
+| /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img15is.jpg | 3 | /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img16is.jpg |
 | § 45 Abs. 1, Fahrzeug mit Maschinenantrieb an der Spitze eines Schleppverbandes: |
 | zwei Topplichter übereinander, Seitenlichter, ein gelbes statt eines weißen Hecklichts | ein gelber Zylinder, der oben und unten mit je einem schwarzen und je einem weißen Streifen eingefasst ist; die weißen Streifen an den Enden des Zylinders |
-| /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img17is.png | 4 | /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img18is.png |
+| /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img17is.png | 4 | /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img18is.png |
 | § 45 Abs. 2, geschleppte Fahrzeuge: |
 | ein weißes helles von allen Seiten sichtbares Licht, das in einer Höhe von mindestens 5 m angebracht ist | ein gelber Ball an geeigneter Stelle und so hoch, dass er von allen Seiten sichtbar ist |
-| /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img19is.png | 5 | /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img20is.png |
+| /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img19is.png | 5 | /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img20is.png |
 | § 45 Abs. 2, Anhanglänge des Verbandes mit mehr als 2 längsseits gekoppelten Fahrzeugen: die Lichter oder die Bälle sind nur von den beiden äußeren Fahrzeugen zu führen |
-| /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img21is.jpg | 6 | /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img22is.png |
+| /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img21is.jpg | 6 | /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img22is.png |
 | § 45 Abs. 3, geschleppte Fahrzeuge, die den letzten Anhang bilden: |
 | zusätzlich ein weißes Hecklicht | ein gelber Ball an geeigneter Stelle und so hoch, dass er von allen Seiten sichtbar |
-| /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img23is.jpg | 7 | /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img24is.png |
+| /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img23is.jpg | 7 | /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img24is.png |
 | § 45 Abs. 3, mehrere Fahrzeuge als letzte Anhanglänge des Schleppverbandes: |
 | zusätzlich zwei weiße Hecklichter, auf den äußersten Fahrzeugen des Verbandes | zwei gelbe Bälle auf den äußeren Fahrzeugen des Verbandes |
 | Bei Nacht | Bild | Bei Tag |
-| /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img25is.jpg | 8 | Keine zusätzliche Bezeichnung |
+| /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img25is.jpg | 8 | Keine zusätzliche Bezeichnung |
 | § 46 Abs. 1, Kleinfahrzeuge mit Maschinenantrieb: |
 | ein helles statt eines starken Topplichts, Seitenlichter, die gewöhnlich statt hell sein können, ein Hecklicht; oder: |
-| /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img26is.jpg | 9 | Keine zusätzliche Bezeichnung |
+| /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img26is.jpg | 9 | Keine zusätzliche Bezeichnung |
 | ein helles statt eines starken Topplichts, Seitenlichter, die gewöhnlich statt hell sein können, unmittelbar nebeneinander oder in einer einzigen Leuchte am oder nahe dem Bug, ein Hecklicht; oder: |
-| /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img27is.jpg | 10 | Keine zusätzliche Bezeichnung |
+| /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img27is.jpg | 10 | Keine zusätzliche Bezeichnung |
 | ein weißes helles von allen Seiten sichtbares Licht, Seitenlichter, die auf eine der vorgenannten Arten gesetzt werden |
-| /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img28is.jpg | 11 | Keine zusätzliche Bezeichnung |
+| /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img28is.jpg | 11 | Keine zusätzliche Bezeichnung |
 | § 46 Abs. 2, Kleinfahrzeuge mit Maschinenantrieb mit einer Länge von weniger als 7 m: |
 | ein weißes gewöhnliches von allen Seiten sichtbares Licht |
-| /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img29is.jpg | 12 | Keine zusätzliche Bezeichnung |
+| /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img29is.jpg | 12 | Keine zusätzliche Bezeichnung |
 | § 46 Abs. 4, Kleinfahrzeuge, die geschleppt oder längsseits gekoppelt mitgeführt werden: |
 | ein weißes gewöhnliches von allen Seiten sichtbares Licht |
-| /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img30is.jpg | 13 | Keine zusätzliche Bezeichnung |
+| /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img30is.jpg | 13 | Keine zusätzliche Bezeichnung |
 | § 46 Abs. 5, Kleinfahrzeuge unter Segel: |
 | Seitenlichter, die gewöhnlich statt hell sein können, nebeneinander oder in einer einzigen Leuchte am oder nahe dem Bug, ein Hecklicht; oder: |
-| /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img31is.jpg | 14 | Keine zusätzliche Bezeichnung |
+| /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img31is.jpg | 14 | Keine zusätzliche Bezeichnung |
 | Seitenlichter, die gewöhnlich statt hell sein können, und ein Hecklicht in einer einzigen Leuchte im Topp oder am oberen Teil des Mastes; |
-| /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img32is.jpg | 15 | Keine zusätzliche Bezeichnung |
+| /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img32is.jpg | 15 | Keine zusätzliche Bezeichnung |
 | § 46 Abs. 5, Kleinfahrzeuge unter Segel mit einer Länge von weniger als 7 m: |
 | ein weißes gewöhnliches von allen Seiten sichtbares Licht und bei der Annäherung anderer Fahrzeuge ein zweites weißes gewöhnliches Licht |
-| /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img33is.jpg | 16 | Keine zusätzliche Bezeichnung |
+| /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img33is.jpg | 16 | Keine zusätzliche Bezeichnung |
 | § 46 Abs. 6, einzeln, weder mit Maschinenantrieb noch unter Segel fahrende Kleinfahrzeuge: |
 | ein weißes gewöhnliches, von allen Seiten sichtbares Licht |
-| /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img34is.jpg | 17a | /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img35is.jpg |
-| 17b | /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img36is.png |
+| /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img34is.jpg | 17a | /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img35is.jpg |
+| 17b | /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img36is.png |
 | § 47, zusätzliche Bezeichnung für Fahrzeuge, die für die Versorgung von Fahrzeugen oder Schwimmkörpern mit Treibstoffen und Betriebsstoffen bestimmt sind: |
 | ein von allen Seiten sichtbares gewöhnliches blaues Licht | ein blauer Kegel mit der Spitze nach unten oder ein blauer Kegel mit der Spitze nach unten jeweils auf dem Vor- und Hinterschiff |
-| /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img37is.jpg | 18 | /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img38is.jpg |
+| /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img37is.jpg | 18 | /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img38is.jpg |
 | § 48, Fahrgastschiffe: |
 | ein grünes helles von allen Seiten sichtbares Licht etwa 1 m über dem Topplicht | ein grüner Ball |
-| /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img39is.jpg | 19 | Keine zusätzliche Bezeichnung |
+| /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img39is.jpg | 19 | Keine zusätzliche Bezeichnung |
 | § 49, Schwimmkörper und schwimmende Anlagen in Fahrt: |
 | eine ausreichende Anzahl weißer heller, von allen Seiten sichtbarer, Lichter |
 **3. Bezeichnung beim Stillliegen**
 | Bei Nacht | Bild | Bei Tag |
-| /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img40is.png | 20 | Keine zusätzliche Bezeichnung |
+| /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img40is.png | 20 | Keine zusätzliche Bezeichnung |
 | § 50 Abs. 1, Fahrzeuge, die am Ufer stillliegen, ausgenommen Fahrzeuge gemäß § 53: |
 | ein weißes gewöhnliches, von allen Seiten sichtbares Licht auf der Fahrwasserseite |
-| /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img41is.jpg | 21 | Keine zusätzliche Bezeichnung |
+| /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img41is.jpg | 21 | Keine zusätzliche Bezeichnung |
 | § 51, stillliegende Schwimmkörper und schwimmende Anlage, ausgenommen schwimmende Anlagen, die nicht mehr als 5 m in das Gewässer hineinragen: |
 | eine ausreichende Anzahl weißer gewöhnlicher von allen Seiten sichtbarer Lichter |
-| 22 | /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img42is.jpg |
+| 22 | /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img42is.jpg |
 | § 52, Netze und Ausleger von stillliegenden Fahrzeugen sowie Fischnetze, Reusen und andere Fischereigeräte, welche die Schifffahrt behindern können: |
 | eine ausreichende Anzahl gelber Bojen oder gelber Flaggen |
-| /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img43is.png | 23a | /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img44is.png |
-| 23b | /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img45is.jpg |
+| /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img43is.png | 23a | /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img44is.png |
+| 23b | /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img45is.jpg |
 | § 53 Abs. 1 Z 1 und Abs. 2 Z 1, Schwimmende Geräte in Betrieb und stillliegende Fahrzeuge, die Arbeiten, Peilungen oder Messungen ausführen, Durchfahrt frei an beiden Seiten: |
 | auf beiden Seiten zwei grüne gewöhnliche Lichter oder zwei grüne helle Lichter, etwa 1 m übereinander | auf beiden Seiten zwei grüne Doppelkegel, etwa 1 m übereinander oder: auf beiden Seiten das Hinweiszeichen E.1 „Erlaubnis zur Durchfahrt“ (Anlage 3) |
-| /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img46is.jpg | 24a | /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img47is.jpg |
-| 24b | /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img48is.jpg |
+| /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img46is.jpg | 24a | /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img47is.jpg |
+| 24b | /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img48is.jpg |
 | § 53 Abs. 1 Z 1 und 2 sowie Abs. 2 Z 1 und 2, Schwimmende Geräte in Betrieb und stillliegende Fahrzeuge, die Arbeiten, Peilungen oder Messungen ausführen, Durchfahrt frei an einer Seite: |
 | auf der Seite, an der die Vorbeifahrt frei ist, zwei grüne gewöhnliche Lichter oder zwei grüne helle Lichter übereinander und auf der Seite, an der die Vorbeifahrt nicht frei ist, ein von allen Seiten sichtbares rotes gewöhnliches Licht oder ein rotes helles Licht | auf der Seite, an der die Vorbeifahrt frei ist, zwei grüne Doppelkegel übereinander und auf der Seite, an der die Vorbeifahrt nicht frei ist, ein roter Ball oder: auf der Seite, an der die Vorbeifahrt frei ist, das Hinweiszeichen E.1 „Erlaubnis zur Durchfahrt“ (Anlage 3) und auf der Seite, an der die Vorbeifahrt nicht frei ist, das Verbotszeichen A.1 „Verbot der Durchfahrt“ (Anlage 3) |
-| /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img49is.png | 25 | /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img50is.png |
-| /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img51is.png | 26 | /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img52is.jpg |
+| /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img49is.png | 25 | /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img50is.png |
+| /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img51is.png | 26 | /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img52is.jpg |
 | § 53 Abs. 1 Z 3 und 4 sowie Abs. 4, Schwimmende Geräte in Betrieb und stillliegende Fahrzeuge, die Arbeiten, Peilungen oder Messungen ausführen, und die gegen Wellenschlag zu schützen sind, sowie festgefahrene oder gesunkene Fahrzeuge: |
 | Auf der Seite, an der die Vorbeifahrt frei ist, ein rotes gewöhnliches oder helles Licht über einem weißen gewöhnlichen oder hellen Licht und erforderlichenfalls auf der Seite, an der die Vorbeifahrt nicht frei ist, ein rotes gewöhnliches oder helles Licht, alle Lichter von allen Seiten sichtbar | auf der Seite, an der die Vorbeifahrt frei ist, eine Flagge oder eine Tafel, obere Hälfte rot, untere Hälfte weiß, und erforderlichenfalls auf der Seite, an der die Vorbeifahrt nicht frei ist, eine rote Flagge oder Tafel |
-| /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img53is.jpg | 27 | /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img54is.jpg |
+| /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img53is.jpg | 27 | /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img54is.jpg |
 | § 54, Fahrzeuge, deren Anker die Schifffahrt gefährden können: |
 | zwei weiße gewöhnliche von allen Seiten sichtbare Lichter, einen Döpper mit einem weißen gewöhnlichen, von allen Seiten sichtbaren Licht | einen gelben Döpper |
-| /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img55is.jpg | 28 | /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img56is.jpg |
+| /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img55is.jpg | 28 | /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img56is.jpg |
 | § 54, Schwimmkörper und schwimmende Anlagen, deren Anker die Schifffahrt gefährden können: |
 | zwei weiße gewöhnliche, von allen Seiten sichtbare Lichter und einen Döpper mit einem weißen gewöhnlichen, von allen Seiten sichtbaren, Licht | einen gelben Döpper |
-| /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img57is.jpg | 29 | /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img58is.jpg |
+| /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img57is.jpg | 29 | /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img58is.jpg |
 | § 54 Abs. 3, Beispiel für die Bezeichnung von schwimmenden Geräten, deren Kabel, Ankerketten oder Anker die Schifffahrt gefährden können: |
 | ein Döpper mit einem weißen gewöhnlichen, von allen Seiten sichtbaren Licht | ein gelber Döpper |
 **4. Besondere Zeichen**
 | Bei Nacht | Bild | Bei Tag |
-| /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img59is.jpg | 30 | /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img60is.jpg |
+| /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img59is.jpg | 30 | /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img60is.jpg |
 | § 55 Abs. 1, zusätzliche Bezeichnung der Fahrzeuge des öffentlichen Sicherheitsdienstes, wenn es die Ausübung des Dienstes erfordert, sowie der Fahrzeuge der Feuerwehr und der Wasserrettung, jeweils im Einsatz: ein blaues gewöhnliches von allen Seiten sichtbares Funkellicht. |
 | entfällt |
-| /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img61is.png | 32 | /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img62is.png |
+| /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img61is.png | 32 | /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img62is.png |
 | § 56, zusätzliche Bezeichnung der Fahrzeuge, die im Gewässer Arbeiten, Peilungen oder Messungen ausführen: ein gelbes helles oder gewöhnliches von allen Seiten sichtbares Funkellicht |
-| /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img63is.png | 33 | /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img64is.png |
+| /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img63is.png | 33 | /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img64is.png |
 | § 57, Zusätzliche Bezeichnung zum Schutz gegen Wellenschlag: |
 | ein rotes gewöhnliches Licht über einem weißen gewöhnlichen Licht oder ein rotes helles Licht über einem weißen hellen Licht, alle Lichter von allen Seiten sichtbar | eine rot-weiße Flagge oder Tafel oder zwei Flaggen oder Tafeln übereinander, die obere rot, die untere weiß |
-| /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img65is.jpg | 34 | /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img66is.png |
+| /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img65is.jpg | 34 | /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img66is.png |
 | § 58, Notzeichen: eine Flagge oder ein sonstiger geeigneter Gegenstand, die im Kreis geschwenkt werden; oder: ein licht, das im Kreis geschwenkt wird; oder: eine Flagge über oder unter einem Ball oder ballähnlichen Gegenstand; oder: Raketen oder Leuchtkugeln mit roten Sternen in kurzen Zwischenräumen; oder: ein Lichtzeichen, zusammengesetzt aus den Morsezeichen ... -- ... (SOS); oder: ein Flammensignal durch Abbrennen von Teer, Öl oder ähnlichem; oder: rote Fallschirm-Leuchtraketen oder rote Handfackeln; oder: langsames und wiederholtes Heben und Senken der seitlich ausgestreckten Arme |
-| /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img67is.png | 35 | /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img68is.png |
+| /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img67is.png | 35 | /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img68is.png |
 | § 59, Verbot, das Fahrzeug zu betreten |
-| /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img69is.png | 36 | /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img70is.png |
+| /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img69is.png | 36 | /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img70is.png |
 | § 60, Verbot, an Bord zu rauchen und offenes Licht oder Feuer zu verwenden |
-| /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img71is.jpg | 37 | /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img72is.jpg |
+| /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img71is.jpg | 37 | /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img72is.jpg |
 | § 61 Abs. 1, zusätzliche Bezeichnung der Fahrzeuge, die für die gewerbsmäßige Ausübung eines Fischereirechtes zugelassen sind, beim Fang: |
 | ein weißes gewöhnliches, von allen Seiten sichtbares Licht über dem Topplicht | ein weißer Ball mindestens 1 m über dem Schiffskörper |
-| 38 | /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img73is.jpg |
+| 38 | /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img73is.jpg |
 | § 61 Abs. 2, Fahrzeuge, von denen aus mit der Schleppangel gefischt wird: |
 | eine weiße Flagge |
-| /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img74is.png | 39 | /Dokumente/Bundesnormen/NOR40213011/hauptdokument.img75is.png |
+| /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img74is.png | 39 | /Dokumente/Bundesnormen/NOR40253784/hauptdokument.img75is.png |
 | § 62, zusätzliche Bezeichnung von Fahrzeugen beim Einsatz von Tauchern: |
 | eine feste, mindestens 1 m große Abbildung der Flagge „A“ des Internationalen Signalbuches an einer geeigneten, Tag und Nacht von allen Seiten sichtbaren Stelle |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40149621","since":"2013-04-16"} -->
+<!-- {"label":"Anl. 2","id":"NOR40253785","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 **Anlage 2**
 **Schallzeichen**
@@ -1614,7 +1622,7 @@ Die nachstehend angegebenen Schalldruckpegel werden 1 m vor der Mitte der Tricht
 **II. Kontrolle des Schalldruckpegels**
 Die Kontrolle des Schalldruckpegels wird von den zuständigen Behörden mit Hilfe des von der Internationalen Elektrotechnischen Kommission genormten Schallpegelmessgeräts (IEC 179) oder mit Hilfe des von der IEC genormten gebräuchlichen Schallpegelmessgeräts (IEC 123) vorgenommen.
 **III. Schallzeichen der Fahrzeuge**
-Die Schallzeichen, ausgenommen die Glockenschläge und das Dreitonzeichen, müssen aus einem Ton oder mehreren Tönen hintereinander bestehen, die folgende Eigenschaften aufweisen:
+Die Schallzeichen, ausgenommen die Glockenschläge, müssen aus einem Ton oder mehreren Tönen hintereinander bestehen, die folgende Eigenschaften aufweisen:
 | - kurzer Ton: | ein Ton von etwa einer Sekunde Dauer; |
 | - langer Ton: | ein Ton von etwa vier Sekunden Dauer. |
 Die Pause zwischen zwei aufeinander folgenden Tönen muss etwa eine Sekunde betragen, ausgenommen beim Zeichen „Folge sehr kurzer Töne", das aus mindestens sechs Tönen von je etwa einer viertel Sekunde Dauer bestehen muss, wobei die Pause zwischen den Tönen ebenso lang ist.
@@ -1626,7 +1634,7 @@ Die Pause zwischen zwei aufeinander folgenden Tönen muss etwa eine Sekunde betr
 | ▀ ▀ ▀ ▀ | Vier kurze Töne | „Ich bin manövrierunfähig“ |
 | ■ ■ ■ ■ ■ ■ ■ .... | Folge sehr kurzer Töne | „Akute Gefahr eines Zusammenstoßes“ | § 76 Abs. 3 |
 | ▀▀▀ ▀▀▀ ....... | Wiederholte lange Töne | } „Notsignal“ | § 67 |
-| /Dokumente/Bundesnormen/NOR40149621/hauptdokument.img1is.png | Gruppen von Glockenschlägen |
+| /Dokumente/Bundesnormen/NOR40253785/hauptdokument.img1is.png | Gruppen von Glockenschlägen |
 | B. Begegnungszeichen |
 | ▀ ▀ | Zwei kurze Töne des Bergfahrers | „Ich will an Steuerbord vorbeifahren“ | § 78 Abs. 3 |
 | ▀ ▀ | Zwei kurze Töne des Talfahrers | „Einverstanden, fahren Sie an Steuerbord vorbei“ | § 78 Abs. 3 |
@@ -1636,10 +1644,10 @@ Die Pause zwischen zwei aufeinander folgenden Tönen muss etwa eine Sekunde betr
 | D. Nebelzeichen |
 | ▀▀▀ | Ein langer Ton | Nebelzeichen | § 93 Abs. 1 |
 | ▀▀▀ ▀▀▀ | Zwei lange Töne | Nebelzeichen der Fahrgastschiffe | § 93 Abs. 2 |
-| ▀ ▀ ▀ ▀ ▀ ▀ /Dokumente/Bundesnormen/NOR40149621/hauptdokument.img2is.png | Zwei kurze Töne, dreimal in der Minute oder anhaltendes Läuten mit einer Glocke | Nebelzeichen der Häfen und Landungsplätze | § 65 |
+| ▀ ▀ ▀ ▀ ▀ ▀ /Dokumente/Bundesnormen/NOR40253785/hauptdokument.img2is.png | Zwei kurze Töne, dreimal in der Minute oder anhaltendes Läuten mit einer Glocke | Nebelzeichen der Häfen und Landungsplätze | § 65 |
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40213012","since":"2019-02-01","amended_by":"BGBl. II Nr. 32/2019"} -->
+<!-- {"label":"Anl. 3","id":"NOR40253786","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 **Anlage 3**
 **Schifffahrtszeichen**
@@ -1650,156 +1658,158 @@ Die Pause zwischen zwei aufeinander folgenden Tönen muss etwa eine Sekunde betr
 | Abschnitt I – Hauptzeichen |
 | A | Verbotszeichen |
 | A.1 | Verbot der Durchfahrt (allgemeines Zeichen) (§§ 53, 71, 80, 88 und 91) |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img1is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img1is.png |
 | A.1a, Tafelzeichen oder |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img2is.jpg |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img2is.jpg |
 | A.1b, A.1c und A.1d, rote Lichter oder |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img3is.jpg /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img4is.jpg |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img3is.jpg /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img4is.jpg |
 | A.1e und A.1f, rote Flaggen |
 | Werden zwei Tafelzeichen, zwei Lichter oder zwei Flaggen übereinander gezeigt, bedeutet dies ein länger dauerndes Verbot |
 | A.2 | Überholverbot |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img5is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img5is.png |
 | A.4 | Begegnungs- und Überholverbot (§ 80) |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img6is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img6is.png |
 | A.5 | Stillliegeverbot (Ankerverbot und Verbot des Festmachens am Ufer) (§ 103) |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img7is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img7is.png |
 | A.6 | Ankerverbot und Verbot des Schleifenlassens von Ankern, Trossen oder Ketten (§§ 85 und 104) |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img8is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img8is.png |
 | A.7 | Verbot, am Ufer festzumachen (§ 105) |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img9is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img9is.png |
 | A.8 | Wendeverbot (§ 82) |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img10is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img10is.png |
 | A.9 | Verbot, Wellenschlag zu verursachen (§ 86) |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img11is.png | oder | /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img12is.jpg |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img11is.png | oder | /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img12is.jpg |
 | A.9a | A.9b |
 | A.10 | Verbot, außerhalb der angezeigten Begrenzung durchzufahren (in Brückenöffnungen) (§ 90) |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img13is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img13is.png |
 | A.12 | Verbot für Fahrzeuge mit Maschinenantrieb |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img14is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img14is.png |
 | A.13 | Verbot für Sport- und Vergnügungsfahrzeuge |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img15is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img15is.png |
 | Die zuständigen Behörden können mit diesem Zeichen auch die Schifffahrt mit Kleinfahrzeugen verbieten. |
 | A.14 | Verbot des Wasserschifahrens |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img16is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img16is.png |
 | A.15 | Verbot für Fahrzeuge unter Segel |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img17is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img17is.png |
 | A.16 | Verbot für Fahrzeuge, die weder mit Maschinenantrieb noch unter Segel fahren |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img18is.jpg |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img18is.jpg |
 | A.17 | Verbot für Segelbretter |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img19is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img19is.png |
 | A.19 | Verbot, Fahrzeuge ins Wasser zu lassen oder herauszuheben |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img20is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img20is.png |
 | A.20 | Verbot für Wassermotorräder |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img21is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img21is.png |
 | B | Gebotszeichen |
 | B.1 | Gebot, in die durch den Pfeil angezeigte Richtung zu fahren |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img22is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img22is.png |
 | B.5 | Gebot, unter bestimmten Umständen anzuhalten |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img23is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img23is.png |
 | B.6 | Gebot, die angegebene Geschwindigkeit (in km/h) nicht zu überschreiten |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img24is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img24is.png |
 | B.7 | Gebot, Schallzeichen zu geben |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img25is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img25is.png |
 | B.8 | Gebot zu besonderer Vorsicht |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img26is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img26is.png |
+| B.9 | Gebot zur Nutzung von Landstrom |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img27is.jpg |
 | C | Zeichen für Einschränkungen |
 | C.1 | Begrenzte Fahrwassertiefe |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img27is.png | /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img28is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img28is.png | /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img29is.png |
 | C.1a | C.1b |
 | C.2 | Begrenzte lichte Höhe über dem Wasserspiegel |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img29is.png | /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img30is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img30is.png | /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img31is.png |
 | C.2a | C.2b |
 | C.3 | Begrenzte Breite der Durchfahrtsöffnung oder des Fahrwassers |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img31is.png | /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img32is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img32is.png | /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img33is.png |
 | C.3a | C.3b |
 | Anmerkung: Auf den Tafeln C.1, C.2 und C.3 können auch Ziffern zur Angabe der Fahrwassertiefe, der lichten Höhe über dem Wasserspiegel bzw. der Breite der Durchfahrtsöffnung oder des Fahrwassers in Metern angebracht sein. |
-| C.5 | Das Fahrwasser verläuft vom rechten (linken) Ufer entfernt; die Zahl auf dem Tafelzeichen gibt den Abstand in Metern an, den die Fahrzeuge zu dem Tafelzeichen einhalten müssen. /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img33is.png |
+| C.5 | Das Fahrwasser verläuft vom rechten (linken) Ufer entfernt; die Zahl auf dem Tafelzeichen gibt den Abstand in Metern an, den die Fahrzeuge zu dem Tafelzeichen einhalten müssen. /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img34is.png |
 | D | Empfehlende Zeichen |
 | D.1 | Empfohlene Durchfahrt a) für Verkehr in beiden Richtungen (§ 91) |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img34is.png | oder | /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img35is.jpg |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img35is.png | oder | /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img36is.jpg |
 | D.1a | D.1b |
 | b) für Verkehr nur in der angezeigten Richtung, (Verkehr in der Gegenrichtung verboten) (§ 91) |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img36is.png | oder | /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img37is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img37is.png | oder | /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img38is.png |
 | D.1c | D.1d |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img38is.jpg | oder | /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img39is.jpg |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img39is.jpg | oder | /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img40is.jpg |
 | D.1e | D.1f |
-| D.2 | Empfehlung, sich in dem durch die Tafeln begrenzten Raum zu halten (in einer Brückenöffnung) (§ 90) /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img40is.png |
+| D.2 | Empfehlung, sich in dem durch die Tafeln begrenzten Raum zu halten (in einer Brückenöffnung) (§ 90) /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img41is.png |
 | D.2a oder |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img41is.jpg | /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img42is.jpg |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img42is.jpg | /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img43is.jpg |
 | D.2b |
 | E | Hinweiszeichen |
 | E.1 | Erlaubnis zur Durchfahrt (allgemeines Zeichen) (§ 53 und, 80) |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img43is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img44is.png |
 | E.1a, Tafelzeichen oder |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img44is.jpg |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img45is.jpg | /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img46is.jpg /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img47is.jpg | /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img48is.jpg |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img45is.jpg |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img46is.jpg | /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img47is.jpg /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img48is.jpg | /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img49is.jpg |
 | E.1b, E.1c, E.1d, grüne Lichter oder |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img49is.jpg | /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img50is.jpg |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img50is.jpg | /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img51is.jpg |
 | E.1e, E.1f, grüne Flaggen (im Donauraum) |
 | E.2 | Kreuzende Hochspannungsleitung |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img51is.png |
-| E.3 | Wehr /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img52is.png |
-| E.4 | a) Nicht frei fahrende Fähre /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img53is.png |
-| b) Frei fahrende Fähre /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img54is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img52is.png |
+| E.3 | Wehr /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img53is.png |
+| E.4 | a) Nicht frei fahrende Fähre /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img54is.png |
+| b) Frei fahrende Fähre /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img55is.png |
 | E.5 | Erlaubnis zum Stillliegen (Ankern oder Festmachen am Ufer) (§§ 103) |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img55is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img56is.png |
 | E 5.9 | Liegestelle für andere Fahrzeuge als Fahrzeuge der Schubschifffahrt, die ein blaues Licht oder einen blauen Kegel nach § 47 führen müssen (§ 106) |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img56is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img57is.png |
 | E 5.13 | Liegestelle für alle Fahrzeuge, die ein blaues Licht oder einen blauen Kegel nach § 47 führen müssen (§ 106) |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img57is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img58is.png |
 | E.6 | Erlaubnis, zu Ankern (§ 104) und Anker, Trossen und Ketten schleifen zu lassen (§ 85) |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img58is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img59is.png |
 | E.7 | Erlaubnis zum Festmachen am Ufer (§§ 103 und 105) |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img59is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img60is.png |
 | E.8 | Wendestelle (§§ 82 und 105) |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img60is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img61is.png |
 | E.11 | Ende eines Verbots oder eines Gebots, das nur in einer Fahrtrichtung gilt, oder Ende einer Einschränkung |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img61is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img62is.png |
 | E.13 | Trinkwasserzapfstelle |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img62is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img63is.png |
 | E.15 | Erlaubnis für Fahrzeuge mit Maschinenantrieb |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img63is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img64is.png |
 | E.16 | Erlaubnis für Sport- und Vergnügungsfahrzeuge |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img64is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img65is.png |
 | Die zuständigen Behörden können mit diesem Zeichen auch die Schifffahrt mit Kleinfahrzeugen erlauben. |
 | E.17 | Erlaubnis zum Wasserschifahren |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img65is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img66is.png |
 | E.18 | Erlaubnis für Fahrzeuge unter Segel |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img66is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img67is.png |
 | E.19 | Erlaubnis für Fahrzeuge, die weder mit Maschinenantrieb noch unter Segel fahren |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img67is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img68is.png |
 | E.20 | Erlaubnis für Segelbretter |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img68is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img69is.png |
 | E.22 | Genehmigung, Kleinfahrzeuge ins Wasser zu lassen oder herauszuheben |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img69is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img70is.png |
 | E.24 | Erlaubnis für Wassermotorräder |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img70is.jpg |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img71is.jpg |
 | E.25 | Landstrom |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img71is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img72is.png |
 | Abschnitt II – Zusatzzeichen |
 | Die Hauptzeichen (Abschnitt I) können durch folgende Zusatzzeichen ergänzt werden: |
 | 1. | Rechteckige Tafeln, die die Entfernung bis zu dem Ort angeben, an dem die Bestimmung gilt oder sich die Besonderheit befindet, die durch das Hauptzeichen angegeben ist |
 | Hinweis: Die Tafeln werden über dem Hauptzeichen angebracht. |
 | Beispiele: |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img72is.jpg |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img73is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img73is.jpg |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img74is.png |
 | Nach 1000 m anhalten |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img74is.jpg |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img75is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img75is.jpg |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img76is.png |
 | In 1500 m nicht frei fahrende Fähre |
 | 2. | Dreieckige Tafeln, die angeben, in welcher Richtung und auf welcher Strecke das Hauptzeichen gilt |
 | Hinweis: | Die dreieckigen Tafeln müssen nicht unbedingt weiß sein und können neben oder unter dem Hauptzeichen angebracht sein. |
 | Beispiele: |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img76is.png /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img77is.jpg | /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img78is.jpg /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img79is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img77is.png /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img78is.jpg | /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img79is.jpg /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img80is.png |
 | Erlaubnis zum Stillliegen |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img80is.png /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img81is.jpg | /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img82is.jpg /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img83is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img81is.png /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img82is.jpg | /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img83is.jpg /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img84is.png |
 | Liegeverbot |
 | (auf 1000 m) |
 | 3. | Rechteckige Tafeln, die erklärende oder ergänzende Hinweise geben |
 | Hinweis: Die Tafeln sind unter dem Hauptzeichen angebracht. |
 | Beispiele: |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img84is.png |
-| /Dokumente/Bundesnormen/NOR40213012/hauptdokument.img85is.jpg |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img85is.png |
+| /Dokumente/Bundesnormen/NOR40253786/hauptdokument.img86is.jpg |
 | Einen langen Ton geben |
 
 ## Anl. 4
