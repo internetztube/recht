@@ -841,7 +841,7 @@ Arzneispezialitäten und Stoffe für magistrale Zubereitungen können nur dann a
 § 31. Der Dachverband hat für die Krankenversicherungsträger nach diesem Bundesgesetz jährlich eine Verordnung zu erlassen, in der festgestellt wird, ob und in welcher Höhe ein Kostenbeitrag bei Inanspruchnahme ärztlicher Hilfe (§ 135), bei Inanspruchnahme chirurgischer oder konservierender Zahnbehandlung (§ 153) und bei Behandlung in einer Spitalsambulanz (§ 26 KAKuG) im nächstfolgenden Kalenderjahr zu entrichten ist. Er hat hiebei insbesondere auf die wirtschaftlichen Verhältnisse der Versicherten Bedacht zu nehmen. Der Kostenbeitrag ist für die genannten Versicherungsträger einheitlich unter Zugrundelegung der von ihnen im Durchschnitt des vorangegangenen Kalenderjahres erbrachten tariflichen Leistungen festzusetzen. Diese Verordnung bedarf zu ihrer Wirksamkeit der Genehmigung der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz.
 
 ## § 31a
-<!-- {"label":"§ 31a","id":"NOR40250326","since":"2022-12-30","amended_by":"BGBl. I Nr. 212/2022"} -->
+<!-- {"label":"§ 31a","id":"NOR40254576","since":"2023-06-30","amended_by":"BGBl. I Nr. 82/2023"} -->
 
 **4. Unterabschnitt**
 **Elektronisches Verwaltungssystem und Elektronische Gesundheitsakte**
@@ -861,7 +861,8 @@ Es ist Vorsorge zu treffen, dass der Zugang zu elektronisch gespeicherten person
 - 3. Auslesen der auf der ecard nach § 31a Abs. 3 Z 1 lit. a gespeicherten Daten;
 - 4. Dokumentation eines Anspruches auf eine Pension aus einer gesetzlichen Pensionsversicherung oder einen Ruhe- und Versorgungsgenuss;
 - 5. technische Unterstützung von Sicherheitsmaßnahmen (zB durch kryptografische Schlüssel) im Zusammenhang mit der Verarbeitung von Gesundheitsdaten im Sinne des Art. 4 Z 15 DSGVO;
-- 6. ärztliche Verschreibung von Heilmitteln, die nicht auf Rechnung des Krankenversicherungsträgers bezogen werden.
+- 6. ärztliche Verschreibung von Heilmitteln, die nicht auf Rechnung des Krankenversicherungsträgers bezogen werden;
+- 7. die Umsetzung und laufende Bereitstellung der elektronischen Eltern-Kind-Pass-Anwendung nach dem eEltern-Kind-Pass-Gesetz (EKPG), BGBl. I Nr. 82/2023.
 Der durch die Verarbeitung von Bestandteilen des ELSY für diese Zwecke entstehende Aufwand ist dem Dachverband jeweils nach Maßgabe einer vertraglichen Regelung zu vergüten.
 (4a) Die Verarbeitung von Bestandteilen des ELSY durch Speichern und Auslesen von personenbezogenen Daten der ecard zu Zwecken nach Abs. 4 Z 3 und 4 darf jeweils nur auf ausdrückliches Verlangen des Karteninhabers/der Karteninhaberin erfolgen. Es ist verboten, einen Anspruch des Karteninhabers/der Karteninhaberin von der Verarbeitung von Bestandteilen des ELSY zu Zwecken nach Abs. 4 Z 3 und 4 abhängig zu machen oder inhaltlich zu beeinflussen; Abs. 6 zweiter Satz ist anzuwenden.
 (5) Für Zwecke der medizinischen Versorgung des Karteninhabers (der Karteninhaberin) können auf ausdrückliches Verlangen des (der) Betroffenen jene medizinischen Daten auf den innerhalb des ELSY zu verwendenden Chipkarten gespeichert werden, die für den (die) Betroffene(n) im medizinischen Notfall von entscheidender Bedeutung sind (Notfallsdaten). Zur Eintragung, Änderung und Löschung von Notfallsdaten auf den Chipkarten sind nur entsprechend geschulte Personen auf der Grundlage gesicherter medizinischer Daten berechtigt; das Auslesen der auf den Chipkarten gespeicherten Notfallsdaten ist nur unter denselben Sicherheitsbedingungen möglich, die für ELSY-Anwendungen vorgesehen sind. Das Nähere ist durch Verordnung des/der Bundesministers/Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz zu regeln.
