@@ -254,6 +254,35 @@ ermöglicht.
 **Grundlagen der grenzüberschreitenden Gesundheitsversorgung**
 § 12. Der für das Gesundheitswesen zuständige Bundesminister hat die Kontinuität der Behandlung und der Patient/inn/en/sicherheit grenzüberschreitend zu unterstützen und die dafür erforderlichen, insbesondere technischen Grundlagen, zu schaffen.
 
+## § 12a
+<!-- {"label":"§ 12a","id":"NOR40254075","since":"2023-06-30","amended_by":"BGBl. I Nr. 82/2023"} -->
+
+**Öffentliches Gesundheitsportal Österreichs**
+§ 12a. (1) Der für das Gesundheitswesen zuständige Bundesminister darf zur Bereitstellung qualitätsgesicherter gesundheitsbezogener Informationen für die Bevölkerung ein öffentlich zugängliches Gesundheitsportal betreiben.
+(2) Dieses Gesundheitsportal hat den Zugang (§ 23) zu
+- 1. ELGA,
+- 2. dem Elektronischen Impfpass (eImpfpass),
+- 3. dem eHVDWebservice gemäß § 10 Abs. 7 sowie
+- 4. den Zertifikaten gemäß § 4b Abs. 1 in Verbindung mit Abs. 7 Z 3 des Epidemiegesetz 1950 (EpiG), BGBl. Nr. 186/1950,
+- 5. dem eEltern-Kind-Pass-Portal gemäß § 8 Abs. 1 Z 1 des eEltern-Kind-Pass-Gesetzes (EKPG), BGBl. I Nr. 82/2023,
+anzubieten und die Überprüfung der Identität der betroffenen Personen gemäß § 4 Abs. 3 in Verbindung mit § 18 Abs. 4 Z 2 zu gewährleisten.
+
+## § 12b
+<!-- {"label":"§ 12b","id":"NOR40254076","since":"2023-06-30","amended_by":"BGBl. I Nr. 82/2023"} -->
+
+**Plattform für Gesundheitsdiensteanbieter**
+§ 12b. (1) Der für das Gesundheitswesen zuständige Bundesminister hat eine Plattform zur Verfügung zu stellen, die es Gesundheitsdiensteanbietern ermöglicht, im Rahmen ihrer gesetzlichen Verpflichtungen personenbezogene Daten
+- 1. im zentralen Impfregister (§ 24c),
+- 2. im Sterbeverfügungsregister (§ 9 des Sterbeverfügungsgesetzes [StVfG], BGBl. I Nr. 242/2021),
+- 3. bei der Gesundheitsvorsorge für die schulbesuchende Jugend (§ 66a des Schulunterrichtsgesetzes [SchUG], BGBl. Nr. 472/1986) sowie
+- 4. im Elektronischen Eltern-Kind-Pass (§ 4 Abs. 2 und 3 EKPG)
+zu erfassen.
+(2) Der für das Gesundheitswesen zuständige Bundesminister hat sicherzustellen, dass Nachweis und Prüfung
+- 1. der eindeutigen Identität der Gesundheitsdiensteanbieter gemäß § 4 Abs. 4 Z 1 und
+- 2. der Rolle gemäß § 5 Abs. 1 in Verbindung mit § 4 Abs. 4 Z 2
+erfolgt.
+(3) Der für das Gesundheitswesen zuständige Bundesminister kann mittels Verordnung gemäß § 28 Abs. 1 Z 4 weitere Anwendungen vorsehen, die die Datenerfassung gemäß Abs. 1 ermöglichen.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40203927","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
 
@@ -515,16 +544,16 @@ zugreifen.
 (7) Die ELGA-Systempartner haben ELGA so zu gestalten, dass Änderungen von ELGA-Gesundheitsdaten, die eine maßgebliche Änderung des Behandlungs- oder Betreuungsverlaufs bedingen können (§ 20 Abs. 1 dritter Satz), jenen ELGA-Gesundheitsdiensteanbietern, die auf die ELGA-Gesundheitsdaten in der nicht aktualisierten Fassung zugegriffen haben, in Übereinstimmung mit § 21 Abs. 3 in ELGA zur Verfügung stehen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40226803","since":"2020-10-15","amended_by":"BGBl. I Nr. 115/2020"} -->
+<!-- {"label":"§ 23","id":"NOR40254072","since":"2023-06-30","amended_by":"BGBl. I Nr. 82/2023"} -->
 
 **Zugangsportal**
-§ 23. (1) Der für das Gesundheitswesen zuständige Bundesminister hat zur Bereitstellung qualitätsgesicherter gesundheitsbezogener Informationen für die Bevölkerung ein öffentlich zugängliches Gesundheitsportal zu betreiben.
-(2) Dieses Gesundheitsportal ist das Zugangsportal von ELGA, das
-- 1. die Überprüfung der eindeutigen Identität der ELGA-Teilnehmer/innen gemäß § 18 Abs. 4 Z 2 gewährleisten und
-- 2. Funktionen zur Wahrung der Teilnehmer/innen/rechte gemäß §§ 15 und 16 anbieten
-muss.
-(3) ELGA-Gesundheitsdiensteanbieter dürfen über das Zugangsportal auf ELGA-Gesundheitsdaten von ELGA-Teilnehmer/inne/n nur unter Einhaltung der Bestimmungen dieses Bundesgesetzes zugreifen.
-(4) Das Gesundheitsportal kann den Zugang zu anderen gesundheitsbezogenen elektronischen Diensten anbieten.
+§ 23. (1) Der Dachverband hat im übertragenen Wirkungsbereich ein Zugangsportal zu
+- 1. ELGA und
+- 2. eHealth-Anwendungen nach Maßgabe des 5. Abschnitts
+zu betreiben. Dieses Zugangsportal bietet Funktionen zur Wahrung der Teilnehmer/innen/rechte gemäß §§ 15 und 16 an.
+(2) Der Zugriff auf das Zugangsportal darf ausschließlich über Portale erfolgen,
+- 1. die von einer Gebietskörperschaft oder einer öffentlich-rechtlichen Körperschaft betrieben werden und
+- 2. die die Überprüfung der eindeutigen Identität gemäß § 18 Abs. 4 Z 2 gewährleisten.
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40203938","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
