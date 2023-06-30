@@ -40,3 +40,13 @@ und hat die Überprüfung der eindeutigen Identität der betroffenen Personen mi
 § 11. (1) Der Dachverband hat im übertragenen Wirkungsbereich die eEKPAnwendung umzusetzen und laufend bereitzustellen.
 (2) Bei der Vollziehung des Abs. 1 ist der Dachverband an die Weisungen des für das Gesundheitswesen zuständigen Bundesministers/ der für das Gesundheitswesen zuständigen Bundesministerin gebunden.
 (3) Der für das Gesundheitswesen zuständige Bundesminister/ Die für das Gesundheitswesen zuständige Bundesministerin hat eine Möglichkeit der eindeutigen Identifizierung und Authentifizierung (§ 4 und § 5 GTelG 2012) für Gesundheitsdiensteanbieter, die nicht an das ecard-System angeschlossen sind, zur Verfügung zu stellen.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40280235","since":"2023-06-30","amended_by":"BGBl. I Nr. 62/2026"} -->
+
+**Inkrafttreten**
+§ 12. In der Fassung dieses Bundesgesetzes, BGBl. I Nr. 82/2023, des Bundesgesetzes BGBl. I Nr. 115/2025 und des Budgetbegleitgesetzes 2027-2028, BGBl. I Nr. 62/2026, treten in Kraft:
+- 1. § 6 Abs. 1 mit 1. Jänner 2028,
+- 2. § 4 Abs. 1, § 8 Abs. 1 und § 11 samt Überschrift mit 30. Juni 2023,
+- 3. § 4 Abs. 4a mit 1. März 2029,
+- 4. alle übrigen Bestimmungen mit 1. Oktober 2026.
