@@ -31,13 +31,14 @@ language_status: "official"
 - 6. Fahrverbot in den Monaten Jänner bis Mai.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12155713","since":"1994-12-30"} -->
+<!-- {"label":"§ 3","id":"NOR40253804","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 **Ausnahmen**
 § 3. (1) Die Verkehrsbeschränkungen des § 2 gelten nicht für
-- 1. Fahrzeuge für Rettung und Hilfeleistung,
-- 2. Fahrzeuge der Schiffahrtspolizei, des öffentlichen Sicherheitsdienstes und der Zollwache,
-- 3. Fahrzeuge der Wasserbauverwaltung und Fahrzeuge in deren Auftrag.
+- 1. Fahrzeuge, die für Zwecke der Rettung und Hilfeleistung verwendet werden,
+- 2. Fahrzeuge der Schifffahrtsaufsicht, des öffentlichen Sicherheitsdienstes und der Zollverwaltung,
+- 3. Fahrzeuge der Wasserbauverwaltung und Fahrzeuge in deren Auftrag und
+- 4. Fahrzeuge in Ausübung der Fischereiaufsicht.
 (2) Das Fahrverbot gemäß § 2 Z 1 gilt nicht für Fahrzeuge, die der gewerbsmäßigen Fahrgastschiffahrt im Gelegenheitsverkehr oder dem Fährverkehr dienen.
 
 ## § 4
@@ -80,7 +81,8 @@ language_status: "official"
 (15) Bei Eistreiben, das im Durchschnitt drei Zehntel der Flußbreite erreicht, ist der Fährbetrieb einzustellen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12155775","since":"1995-07-15","amended_by":"BGBl. Nr. 457/1995"} -->
+<!-- {"label":"§ 6","id":"NOR40253805","since":"2023-06-30","amended_by":"BGBl. II Nr. 204/2023"} -->
 
 **Inkrafttreten**
-§ 6. Diese Verordnung tritt mit dem auf ihre Kundmachung folgenden Tag in Kraft.
+§ 6. (1) Diese Verordnung tritt mit dem auf ihre Kundmachung folgenden Tag in Kraft.
+(2) § 3 Abs. 1 Z 1 bis 4 in der Fassung der Verordnung BGBl. II Nr. 204/2023 tritt mit dem auf seine Kundmachung folgenden Tag in Kraft.
