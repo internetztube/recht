@@ -947,12 +947,12 @@ Artikel 68. (1) Der Bundespräsident ist für die Ausübung seiner Funktionen de
 (4) Auf das Verfahren gemäß Art. 141 Abs. 1 lit. d sind die Abs. 2 und 3 sinngemäß anzuwenden.
 
 ## Art. 69
-<!-- {"label":"Art. 69","id":"NOR40221572","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"Art. 69","id":"NOR40221573","since":"2023-07-01","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 **2. Bundesregierung**
 Artikel 69. (1) Mit den obersten Verwaltungsgeschäften des Bundes sind, soweit diese nicht dem Bundespräsidenten übertragen sind, der Bundeskanzler, der Vizekanzler und die übrigen Bundesminister betraut. Sie bilden in ihrer Gesamtheit die Bundesregierung unter dem Vorsitz des Bundeskanzlers.
 (2) Der Vizekanzler ist zur Vertretung des Bundeskanzlers in dessen gesamtem Wirkungsbereich berufen. Sind der Bundeskanzler und der Vizekanzler gleichzeitig verhindert, so wird der Bundeskanzler durch das dienstälteste, bei gleichem Dienstalter durch das an Jahren älteste, nicht verhinderte Mitglied der Bundesregierung vertreten.
-(3) Die Bundesregierung fasst ihre Beschlüsse einstimmig. Eine Beschlussfassung im Umlaufweg oder in einer Videokonferenz ist zulässig. Tritt die Bundesregierung in persönlicher Anwesenheit ihrer Mitglieder zusammen, ist sie beschlussfähig, wenn mehr als die Hälfte ihrer Mitglieder anwesend ist.
+(3) Die Bundesregierung fasst ihre Beschlüsse einstimmig. Eine Beschlussfassung im Umlaufweg ist zulässig. Tritt die Bundesregierung in persönlicher Anwesenheit ihrer Mitglieder zusammen, ist sie beschlussfähig, wenn mehr als die Hälfte ihrer Mitglieder anwesend ist.
 
 ## Art. 70
 <!-- {"label":"Art. 70","id":"NOR40180896","since":"2017-01-01","amended_by":"BGBl. I Nr. 41/2016"} -->
@@ -1328,14 +1328,14 @@ Artikel 116a. (1) Zur Besorgung ihrer Angelegenheiten können sich Gemeinden dur
 Artikel 116b. Gemeinden eines Landes können untereinander Vereinbarungen über ihren jeweiligen Wirkungsbereich abschließen, wenn die Landesgesetzgebung dies vorsieht. Die Landesgesetzgebung hat dabei auch Regelungen über die Kundmachung derartiger Vereinbarungen sowie über die Entscheidung von Meinungsverschiedenheiten zu treffen. Für Vereinbarungen von Gemeinden verschiedener Länder gilt Art. 116a Abs. 6 sinngemäß.
 
 ## Art. 117
-<!-- {"label":"Art. 117","id":"NOR40222498","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
+<!-- {"label":"Art. 117","id":"NOR40222500","since":"2023-07-01","amended_by":"BGBl. I Nr. 24/2020"} -->
 
 Artikel 117. (1) Als Organe der Gemeinde sind jedenfalls vorzusehen:
 - a) der Gemeinderat, das ist ein von den Wahlberechtigten der Gemeinde zu wählender allgemeiner Vertretungskörper;
 - b) der Gemeindevorstand (Stadtrat), bei Städten mit eigenem Statut der Stadtsenat;
 - c) der Bürgermeister.
 (2) Der Gemeinderat wird auf Grund des gleichen, unmittelbaren, persönlichen, freien und geheimen Wahlrechtes der männlichen und weiblichen Staatsbürger, die in der Gemeinde ihren Hauptwohnsitz haben, nach den Grundsätzen der Verhältniswahl gewählt. Die Wahlordnung kann jedoch vorsehen, dass auch Staatsbürger, die in der Gemeinde einen Wohnsitz, nicht aber den Hauptwohnsitz haben, wahlberechtigt sind. Die Wahlordnung darf die Bedingungen des Wahlrechtes und der Wählbarkeit nicht enger ziehen als die Landtagswahlordnung; es kann jedoch bestimmt werden, dass Personen, die sich noch nicht ein Jahr in der Gemeinde aufhalten, dann nicht wahlberechtigt und wählbar sind, wenn ihr Aufenthalt in der Gemeinde offensichtlich nur vorübergehend ist. Unter den in der Wahlordnung festzulegenden Bedingungen sind auch Staatsangehörige anderer Mitgliedstaaten der Europäischen Union wahlberechtigt und wählbar. Die Wahlordnung kann bestimmen, dass die Wähler ihr Wahlrecht in Wahlkreisen ausüben, von denen jeder ein geschlossenes Gebiet umfassen muss. Eine Gliederung der Wählerschaft in andere Wahlkörper ist nicht zulässig. Art. 26 Abs. 6 ist sinngemäß anzuwenden. Für den Fall, dass keine Wahlvorschläge eingebracht werden, kann in der Wahlordnung bestimmt werden, dass Personen als gewählt gelten, deren Namen auf den Stimmzetteln am häufigsten genannt werden.
-(3) Zu einem Beschluss des Gemeinderates ist die einfache Mehrheit der in beschlussfähiger Anzahl anwesenden Mitglieder desselben erforderlich; es können jedoch für bestimmte Angelegenheiten andere Beschlusserfordernisse vorgesehen werden. Im Fall außergewöhnlicher Verhältnisse ist eine Beschlussfassung im Umlaufweg oder in einer Videokonferenz zulässig; zu einem solchen Beschluss ist die einfache Mehrheit der Mitglieder des Gemeinderates erforderlich, wenn jedoch für die betreffende Angelegenheit strengere Mehrheitserfordernisse vorgesehen sind, deren Einhaltung.
+(3) Zu einem Beschluss des Gemeinderates ist die einfache Mehrheit der in beschlussfähiger Anzahl anwesenden Mitglieder desselben erforderlich; es können jedoch für bestimmte Angelegenheiten andere Beschlusserfordernisse vorgesehen werden.
 (4) Die Sitzungen des Gemeinderates sind öffentlich, es können jedoch Ausnahmen vorgesehen werden. Wenn der Gemeindevoranschlag oder der Gemeinderechnungsabschluss behandelt wird, darf die Öffentlichkeit nicht ausgeschlossen werden.
 (5) Im Gemeinderat vertretene Wahlparteien haben nach Maßgabe ihrer Stärke Anspruch auf Vertretung im Gemeindevorstand.
 (6) Der Bürgermeister wird vom Gemeinderat gewählt. In der Landesverfassung kann vorgesehen werden, dass die zur Wahl des Gemeinderates Berechtigten den Bürgermeister wählen. In diesem Fall ist Art. 26 Abs. 6 sinngemäß anzuwenden.
