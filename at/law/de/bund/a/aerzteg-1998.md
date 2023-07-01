@@ -938,8 +938,8 @@ ab Einlangen der vollständigen erforderlichen Dokumente beim einheitlichen Ansp
 ## § 36b
 <!-- {"label":"§ 36b","id":"NOR40253679","since":"2023-07-01","amended_by":"BGBl. II Nr. 69/2023"} -->
 
-**Ärztliche Tätigkeit im Rahmen einer Pandemie**
-§ 36b. (1) Ärztinnen/Ärzte dürfen, ungeachtet eines allfälligen Mangels der im § 4 angegebenen Erfordernisse, den ärztlichen Beruf im Inland im Rahmen einer Pandemie nur in Zusammenarbeit mit im Inland zur selbständigen Berufsausübung berechtigten Ärztinnen/Ärzten für Allgemeinmedizin oder Fachärztinnen/Fachärzten ausüben.
+**Ärztliche Tätigkeit im Rahmen einer epidemiologischen oder sonstigen Krisensituation**
+§ 36b. (1) Im Falle einer epidemiologischen Situation, insbesondere bei einer Pandemie oder einer sonstigen Krisensituation hat der für das Gesundheitswesen zuständige Bundesminister zum Zweck der Sicherstellung der ärztlichen Versorgung der österreichischen Bevölkerung durch Verordnung zeitlich beschränkt Ausnahmen von in § 4 angegebenen Erfordernissen, mit Ausnahme der Erfordernisse gemäß § 4 Abs. 2 Z 1 bis 3, insoweit zu treffen, als Ärztinnen/Ärzte den ärztlichen Beruf in Zusammenarbeit mit im Inland zur selbständigen Berufsausübung berechtigten Ärztinnen/Ärzten für Allgemeinmedizin oder Fachärztinnen/Fachärzten ausüben dürfen, soweit und solange dies auf Grund der Situation erforderlich ist. Die Verordnung darf auch rückwirkend erlassen werden.
 (2) Tätigkeiten gemäß Abs. 1 sind vor Aufnahme der Tätigkeit der Österreichischen Ärztekammer zu melden.
 (3) Ärztinnen/Ärzte gemäß Abs. 1 unterliegen bei ihrer Tätigkeit im Inland den im Geltungsbereich dieses Bundesgesetzes geltenden Berufspflichten und Disziplinarvorschriften. Verstößt eine ausländische Ärztin/ein ausländischer Arzt gemäß Abs. 1 gegen diese Pflichten, so hat die Österreichische Ärztekammer unverzüglich auch die zuständige Behörde ihres/seines Herkunftsstaates zu unterrichten.
 (Anm.: Abs. 4 aufgehoben durch Z 47, BGBl. I Nr. 17/2023)
