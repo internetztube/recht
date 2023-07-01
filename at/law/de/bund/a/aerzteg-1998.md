@@ -25,12 +25,12 @@ language_status: "official"
 - 2. die Bezeichnung „Turnusarzt“ auf alle Turnusärzte in Ausbildung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40221505","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 2","id":"NOR40253527","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
 
 **Der Beruf des Arztes**
 § 2. (1) Der Arzt ist zur Ausübung der Medizin berufen.
 (2) Die Ausübung des ärztlichen Berufes umfaßt jede auf medizinisch-wissenschaftlichen Erkenntnissen begründete Tätigkeit, die unmittelbar am Menschen oder mittelbar für den Menschen ausgeführt wird, insbesondere
-- 1. die Untersuchung auf das Vorliegen oder Nichtvorliegen von körperlichen und psychischen Krankheiten oder Störungen, von Behinderungen oder Mißbildungen und Anomalien, die krankhafter Natur sind, ausgenommen Untersuchungen, die im Rahmen einer Pandemie durch naturwissenschaftliche, insbesondere veterinärmedizinische Einrichtungen, durchgeführt werden;
+- 1. die Untersuchung auf das Vorliegen oder Nichtvorliegen von körperlichen und psychischen Krankheiten oder Störungen, von Behinderungen oder Mißbildungen und Anomalien, die krankhafter Natur sind;
 - 2. die Beurteilung von in Z 1 angeführten Zuständen bei Verwendung medizinisch-diagnostischer Hilfsmittel;
 - 3. die Behandlung solcher Zustände (Z 1);
 - 4. die Vornahme operativer Eingriffe einschließlich der Entnahme oder Infusion von Blut;
@@ -657,12 +657,12 @@ auf die jeweils für die Ausbildung zum Arzt für Allgemeinmedizin oder zum Fach
 (3) Die Österreichische Ärztekammer hat mit Bescheid innerhalb einer Frist von vier Monaten ab dem Zeitpunkt, zu dem der Antragsteller den Antrag einschließlich der vollständigen Unterlagen einreicht, zu entscheiden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40211898","since":"2019-03-19","amended_by":"BGBl. I Nr. 20/2019"} -->
+<!-- {"label":"§ 15","id":"NOR40253528","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
 
 **Diplome und Bescheinigungen**
 § 15. (1) Die Österreichische Ärztekammer hat Personen, die die Ausbildungserfordernisse gemäß § 7 Abs. 1 oder § 8 Abs. 1 oder die Qualifikationserfordernisse gemäß § 40 Abs. 6 oder § 40a Abs. 2 erfüllen, auf Antrag ein
 - 1. Diplom über die erfolgreiche Absolvierung einer Ausbildung zur Ärztin/zum Arzt für Allgemeinmedizin (Diplom über die besondere Ausbildung in der Allgemeinmedizin) oder
-- 2. Diplom über die erfolgreiche Absolvierung einer Ausbildung zur Fachärztin/zum Facharzt (Fachärtzindiplom/Facharztdiplom) oder
+- 2. Diplom über die erfolgreiche Absolvierung einer Ausbildung zur Fachärztin/zum Facharzt (Fachärztindiplom/Facharztdiplom) oder
 - 3. Diplom über die erfolgreiche Ausbildung in einem Additivfach (Additivfachdiplom) oder
 - 4. Diplom über den erfolgreichen Erwerb der Qualifikation Notärztin/Notarzt oder
 - 5. Diplom über den erfolgreichen Erwerb der Qualifikation Leitende Notärztin/Leitender Notarzt
@@ -936,7 +936,7 @@ ab Einlangen der vollständigen erforderlichen Dokumente beim einheitlichen Ansp
 (2) Ärzte gemäß Abs. 1 sind ab dem Tag der Aufnahme der Ausübung des ärztlichen Berufes ordentliche Kammermitglieder jener Ärztekammer, in deren Bereich sie den ärztlichen Beruf ausüben. Sie sind unbeschadet der Nichtanwendung des § 69 verpflichtet, die von der Ärztekammer im Rahmen ihres gesetzlichen Wirkungskreises gefassten Beschlüsse, die das Ansehen der in Österreich tätigen Ärzteschaft oder die Berufspflichten betreffen, zu befolgen.
 
 ## § 36b
-<!-- {"label":"§ 36b","id":"NOR40250632","since":"2023-02-28","amended_by":"BGBl. I Nr. 17/2023"} -->
+<!-- {"label":"§ 36b","id":"NOR40253679","since":"2023-07-01","amended_by":"BGBl. II Nr. 69/2023"} -->
 
 **Ärztliche Tätigkeit im Rahmen einer Pandemie**
 § 36b. (1) Ärztinnen/Ärzte dürfen, ungeachtet eines allfälligen Mangels der im § 4 angegebenen Erfordernisse, den ärztlichen Beruf im Inland im Rahmen einer Pandemie nur in Zusammenarbeit mit im Inland zur selbständigen Berufsausübung berechtigten Ärztinnen/Ärzten für Allgemeinmedizin oder Fachärztinnen/Fachärzten ausüben.
@@ -2773,7 +2773,7 @@ _____________
 Da es keinen Absatz 5 gibt, konnte diese Anweisung nicht eingearbeitet werden.)
 
 ## § 128a
-<!-- {"label":"§ 128a","id":"NOR40250644","since":"2023-01-01","amended_by":"BGBl. I Nr. 17/2023"} -->
+<!-- {"label":"§ 128a","id":"NOR40253529","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
 
 **Ausbildungskommission**
 § 128a. (1) Die Ausbildungskommission besteht aus elf vom Vorstand der Österreichischen Ärztekammer bestellten Mitgliedern, wobei zwei Mitglieder dem Vorstand der Österreichischen Ärztekammer und je ein Mitglied der in den Bundesländern eingerichteten Ärztekammern angehören müssen. Den Ärztekammern in den Bundesländern steht jeweils ein Vorschlagsrecht für die Bestellung eines Mitgliedes zu. Die Ausbildungskommission hat für die Dauer der Funktionsperiode der Vollversammlung in getrennten Wahlgängen mit einfacher Mehrheit der abgegebenen gültigen Stimmen aus ihrer Mitte den Vorsitzenden und seinen Stellvertreter zu wählen. Näheres hat die Österreichische Ärztekammer in der Geschäftsordnung gemäß Abs. 7 festzulegen.
@@ -2782,17 +2782,12 @@ Da es keinen Absatz 5 gibt, konnte diese Anweisung nicht eingearbeitet werden.)
 (4) Die Ausbildungskommission ist beschlussfähig, wenn zumindest sieben Mitglieder anwesend sind. Jedes Mitglied hat eine Stimme. Für die Beschlüsse der Ausbildungskommission ist die Zweidrittelmehrheit der abgegebenen gültigen Stimmen erforderlich. Über jeden Antrag ist gesondert abzustimmen.
 (5) Der Ausbildungskommission obliegt
 - 1. die Entscheidung in Verfahren gemäß §§ 14 und 39 Abs. 2 als erste Instanz,
-- 2. die Wahrnehmung des Rechts zur fachlichen Stellungnahme der Österreichischen Ärztekammer in Verfahren gemäß §§ 6a, 9, 10, 11a, 12, 12a,13, 13a, 35 und 38 Abs. 2,(Anm. 1)
-- 3. die Teilnahme an Visitationen im Rahmen von Verfahren gemäß Abs. 2, gegebenenfalls durch beauftragte fachkundige ärztliche Standesangehörige,(Anm. 1)
+- 2. die Wahrnehmung des Rechts zur fachlichen Stellungnahme der Österreichischen Ärztekammer in Verfahren gemäß § 6a, § 9, § 10, § 11a Abs. 2, § 12, § 12a, § 13, § 38 und § 235 Abs. 4,
+- 3. die Teilnahme an Visitationen gemäß § 13e, gegebenenfalls durch beauftragte fachkundige ärztliche Standesangehörige,(Anm. 1)
 - 4. die Beantwortung von individuellen an die Ausbildungskommission herangetragenen Anfragen, sofern sie eine über den Einzelfall hinausgehende Bedeutung haben, sowie
 - 5. die Erstattung von Berichten und Vorschlägen an andere Organe der Österreichischen Ärztekammer sowie der Ärztekammern in den Bundesländern.
 (Anm.: Abs. 6 aufgehoben durch Z 68, BGBl. I Nr. 17/2023)
 (7) Die Österreichische Ärztekammer hat nähere Vorschriften über die Struktur und Aufgaben der Ausbildungskommission in der Geschäftsordnung festzulegen.
-_____________
-(Anm. 1: Z 67 der Novelle BGBl. I Nr. 17/2023 lautet: „§ 128 Abs. 5 Z 2 und 3 lautet:
-„2. die Wahrnehmung des Rechts zur fachlichen Stellungnahme der Österreichischen Ärztekammer in Verfahren gemäß §§ 6a, 9, 10, 11a Abs. 2, §§ 12, 12a, 13, 38 und § 235 Abs. 4,
-3. die Teilnahme an Visitationen gemäß § 13e, gegebenenfalls durch beauftragte fachkundige ärztliche Standesangehörige,“
-Möglicherweise war § 128a Abs. 5 Z 2 und 3 gemeint.)
 
 ## § 129
 <!-- {"label":"§ 129","id":"NOR40072049","since":"2006-01-01","amended_by":"BGBl. I Nr. 156/2005"} -->
@@ -3388,7 +3383,7 @@ und die Österreichische Ärztekammer im Rahmen der gesetzlichen Möglichkeiten 
 § 203. Soweit dieses Bundesgesetz auf andere Bundesgesetze oder Rechtsakte der Europäischen Gemeinschaft verweist, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 204
-<!-- {"label":"§ 204","id":"NOR40179654","since":"2016-01-27","amended_by":"BGBl. I Nr. 9/2016"} -->
+<!-- {"label":"§ 204","id":"NOR40253530","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
 
 § 204. Durch dieses Bundesgesetz werden
 - 1. das Zahnärztegesetz – ZÄG, BGBl. I Nr. 126/2005,
@@ -3399,6 +3394,7 @@ und die Österreichische Ärztekammer im Rahmen der gesetzlichen Möglichkeiten 
 - 6. das Medizinische Assistenzberufe-Gesetz, BGBl. I Nr. 89/2012,
 - 7. das Sanitätergesetz, BGBl. I Nr. 30/2002,
 - 8. das Medizinischer Masseur- und Heilmasseurgesetz, BGBl. I Nr. 169/2002,
+- 9. das Apothekengesetz, RGBl. Nr. 5/1907,
 sowie die den gewerberechtlichen Vorschriften unterliegenden Tätigkeiten nicht berührt.
 
 ## § 205
@@ -3754,6 +3750,20 @@ mit 1. Jänner 2023 fortzuführen.
 (3) In der Fassung der Ärztegesetz-Novelle 2022, BGBl. I Nr. 17/2023, treten mit dem auf die Kundmachung folgenden Tag in Kraft: § 31 Abs. 3 Z 5 und 6, der Entfall des § 36b Abs. 4, § 49 Abs. 1 und 2c, § 62 Abs. 1, 3, 4 und 4a sowie § 109 Abs. 1a.
 (4) In der jeweils geltenden Fassung des Ärztegesetzes 1998 treten mit Ablauf des 31. Dezember 2022 rückwirkend außer Kraft: § 9 Abs. 4, § 10 Abs. 7, § 11 Abs. 7, § 12 Abs. 3 und 8, § 12a Abs. 3 und 9, § 13 Abs. 3 und 9, § 13a samt Überschrift, § 27a samt Überschrift, § 117c Abs. 2 Z 9, § 128a Abs. 6 sowie § 235 Abs. 15.
 (5) In der jeweils geltenden Fassung des Ärztegesetzes 1998 treten mit dem auf die Kundmachung folgenden Tag außer Kraft: § 31 Abs. 3 Z 5 und § 36b Abs. 4.
+
+## § 250
+<!-- {"label":"§ 250","id":"NOR40253531","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
+
+**Schlussbestimmungen des Bundesgesetzes BGBl. I Nr. 69/2023**
+§ 250. Ärztinnen/Ärzte mit einer Berechtigung gemäß § 36b Abs. 1 ÄrzteG 1998 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 sind berechtigt, ihre Tätigkeit bis zum 31. Dezember 2023 auszuüben.
+
+## § 251
+<!-- {"label":"§ 251","id":"NOR40253532","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
+
+**Inkrafttretens- und Außerkrafttretensbestimmungen des Bundesgesetzes BGBl. I Nr. 69/2023**
+§ 251. (1) § 2 Abs. 2 Z 1, § 15 Abs. 1, die Überschrift zu § 36b, § 36b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 (Anm.: offensichtlich gemeint BGBl. I Nr. 69/2023), § 128a Abs. 5 Z 2 und 3, § 204 Z 9 sowie § 250 treten mit 1. Juli 2023 in Kraft.
+(2) § 242 samt Überschrift tritt mit Ablauf des 31. Dezember 2023 außer Kraft.
+(3) § 36b Abs. 1 ÄrzteG 1998 idF BGBl. I Nr. 16/2020 tritt mit Ablauf des 30. Juni 2023 außer Kraft.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR40094009","since":"2007-12-29"} -->
