@@ -104,10 +104,10 @@ language_status: "official"
 (3) Die Bestimmungen der Abs. 1 und 2 gelten nur insolange, als nicht eine den internationalen Vorschriften entsprechende Sonderregelung erlassen wurde.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40221218","since":"2020-02-29","amended_by":"BGBl. II Nr. 74/2020"} -->
+<!-- {"label":"§ 15","id":"NOR40253163","since":"2023-07-01","amended_by":"BGBl. II Nr. 159/2023"} -->
 
 **D. Gemeinsame Bestimmungen.**
-§ 15. Für den Fall des epidemischen Auftretens von Pest, Cholera, Pocken (Blattern), Gelbfieber, Fleckfieber (Flecktyphus), Rückfallfieber,Ruhr oder SARS-CoV-2 („2019 neuartiges Coronavirus“) im Ausland kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz Grenzübertrittsstellen bestimmen, die von Reisenden, die aus einem mit einer solchen Krankheit befallenen Land nach Österreich einreisen, ausschließlich benützt werden dürfen. Diese Reisenden können den im Epidemiegesetz 1950, BGBl. Nr. 186, vorgesehenen Maßnahmen (Absonderung usw.), die zur Verhütung des Einschleppens der im Abs. 1 genannten Krankheiten erforderlich sind, unterworfen werden.
+§ 15. Für den Fall des epidemischen Auftretens von Pest, Cholera, Pocken (Blattern), Gelbfieber, Fleckfieber (Flecktyphus), Rückfallfieber oder Ruhr im Ausland kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz Grenzübertrittsstellen bestimmen, die von Reisenden, die aus einem mit einer solchen Krankheit befallenen Land nach Österreich einreisen, ausschließlich benützt werden dürfen. Diese Reisenden können den im Epidemiegesetz 1950, BGBl. Nr. 186, vorgesehenen Maßnahmen (Absonderung usw.), die zur Verhütung des Einschleppens der im Abs. 1 genannten Krankheiten erforderlich sind, unterworfen werden.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR12130481","since":"1957-09-04"} -->
