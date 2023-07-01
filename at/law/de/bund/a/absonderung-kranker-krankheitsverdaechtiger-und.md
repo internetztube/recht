@@ -49,11 +49,6 @@ Es kann angeordnet werden, daß den für die Wartung und Pflege notwendigen Pers
 **§ 4.**
 Bei Diphtherie, Abdominaltyphus, Paratyphus, Ruhr (Dysenterie), epidemischer Genickstarre, Flecktyphus, Blattern, asiatischer Cholera, Pest, Rückfalltyphus, gelbem Fieber, Rotz der Poliomyelitis anterior acuta, SARS (Severe Acute Respiratory Syndrome),viralem hämorrhagischem Fieber oder MERS-CoV (Middle East Respiratory Syndrome Coronavirus/“neues Corona-Virus“) sind die Kranken oder Krankheitsverdächtigen abzusondern und Influenzainfektion mit dem Virus A/H5N1 oder einem anderen Vogelgrippevirus. Bei Wochenbettfieber, Aussatz (Lepra) oder Wutkrankheit und wenn eine besondere Gefahr der Übertragung besteht, auch bei ägyptischer Augenentzündung (Trachom) oder Milzbrand, sind die Kranken abzusondern oder nach den Umständen des Falles lediglich bestimmten Verkehrsbeschränkungen zu unterwerfen. Bei Masern oder Mpox sind die Kranken und Krankheitsverdächtigen abzusondern oder nach den Umständen des Falles lediglich bestimmten Verkehrsbeschränkungen zu unterwerfen.
 
-## § 4a
-<!-- {"label":"§ 4a","id":"NOR40246477","since":"2022-08-01"} -->
-
-§ 4a. Bei SARS-CoV-2 können Kranke, Krankheitsverdächtige und Ansteckungsverdächtige Verkehrsbeschränkungen unterworfen werden.
-
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12129139","since":"1915-02-23"} -->
 
