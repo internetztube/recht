@@ -10381,7 +10381,7 @@ Diese Forderungen der Krankenversicherungsträger unterliegen einer Verzinsung. 
 (11) Die Überweisungen nach den Abs. 4 bis 9 an die Krankenversicherungsträger haben jeweils gleichzeitig und der Höhe nach im Verhältnis der Teilbeträge zueinander zu erfolgen.
 
 ## § 617
-<!-- {"label":"§ 617","id":"NOR40196121","since":"2017-07-01","amended_by":"BGBl. I Nr. 125/2017"} -->
+<!-- {"label":"§ 617","id":"NOR40251092","since":"2023-07-01","amended_by":"BGBl. I Nr. 11/2023"} -->
 
 **Schlussbestimmungen zu Art. 2 des Bundesgesetzes BGBl. I Nr. 142/2004 (62. Novelle)**
 § 617. (1) Es treten in Kraft:
@@ -10400,7 +10400,17 @@ Diese Forderungen der Krankenversicherungsträger unterliegen einer Verzinsung. 
 - 1. nur jene Pensionen, die das Fünfzehnfache der Höchstbeitragsgrundlage nach § 45 nicht überschreiten, mit dem Anpassungsfaktor zu vervielfachen sind;
 - 2. alle übrigen Pensionen mit einem Fixbetrag zu erhöhen sind, der der Erhöhung des Fünfzehnfachen der Höchstbeitragsgrundlage nach § 45 mit dem Anpassungsfaktor entspricht.
 (10) Abweichend von § 227 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2004 sind nach dem 31. Dezember 2004 gelegene Monate des Besuches einer Bildungseinrichtung nach Z 1 dieser Bestimmung weiterhin als Versicherungsmonate für die Erfüllung der Wartezeit für Leistungen aus dem Versicherungsfall des Todes zu berücksichtigen.
-(11) Abweichend von § 253 Abs. 1 in der am 31. Dezember 2004 geltenden Fassung bestimmt sich das Anfallsalter für weibliche Versicherte, die das 60. Lebensjahr am oder nach dem 1. Jänner 2024 vollenden, nach § 3 des Bundesverfassungsgesetzes über unterschiedliche Altersgrenzen von männlichen und weiblichen Sozialversicherten, BGBl. Nr. 832/1992.
+(11) Abweichend von § 253 Abs. 1 in der am 31. Dezember 2004 geltenden Fassung bestimmt sich das Anfallsalter für weibliche Versicherte, die das 60. Lebensjahr am oder nach dem 1. Jänner 2024 vollenden, nach § 3 des Bundesverfassungsgesetzes über unterschiedliche Altersgrenzen von männlichen und weiblichen Sozialversicherten, BGBl. Nr. 832/1992. Es ist das in der rechten Spalte genannte vollendete Lebensjahr, wenn die Versicherte in dem in der linken Spalte genannten Zeitraum geboren ist:
+| 1. Jänner 1964 bis 30. Juni 1964 | 60,5. Lebensjahr |
+| 1. Juli 1964 bis 31. Dezember 1964 | 61. Lebensjahr |
+| 1. Jänner 1965 bis 30. Juni 1965 | 61,5. Lebensjahr |
+| 1. Juli 1965 bis 31. Dezember 1965 | 62. Lebensjahr |
+| 1. Jänner 1966 bis 30. Juni 1966 | 62,5. Lebensjahr |
+| 1. Juli 1966 bis 31. Dezember 1966 | 63. Lebensjahr |
+| 1. Jänner 1967 bis 30. Juni 1967 | 63,5. Lebensjahr |
+| 1. Juli 1967 bis 31. Dezember 1967 | 64. Lebensjahr |
+| 1. Jänner 1968 bis 30. Juni 1968 | 64,5. Lebensjahr |
+| nach dem 30. Juni 1968 | 65. Lebensjahr |
 (12) Das am 31. Dezember 2004 im Ausgleichsfonds der Pensionsversicherungsträger befindliche Vermögen ist nach dem für das Geschäftsjahr 2004 geltenden Schlüssel auf die Träger der Pensionsversicherung nach diesem Bundesgesetz, dem GSVG, dem FSVG und dem BSVG aufzuteilen, und zwar bis längstens 1. März 2005. Ab 1. Jänner 2005 dürfen dem Ausgleichsfonds der Pensionsversicherungsträger keine Einnahmen mehr zufließen.
 (13) § 607 Abs. 12 erster Satz ist auch auf männliche Versicherte, die nach dem 31. Dezember 1953 geboren sind, und auf weibliche Versicherte, die nach dem 31. Dezember 1958 geboren sind, so anzuwenden, dass
 - 1. bei männlichen Versicherten an die Stelle des 738. Lebensmonates nicht das 60. Lebensjahr, sondern das 62. Lebensjahr tritt;
@@ -10408,11 +10418,11 @@ Diese Forderungen der Krankenversicherungsträger unterliegen einer Verzinsung. 
   - a) 1. Jänner 1959 bis 31. Dezember 1959 57. Lebensjahr;
   - b) 1. Jänner 1960 bis 31. Dezember 1960 58. Lebensjahr;
   - c) 1. Jänner 1961 bis 31. Dezember 1961 59. Lebensjahr;
-  - d) 1. Jänner 1962 bis 1. Dezember 1963 60. Lebensjahr;
-  - e) 2. Dezember 1963 bis 1. Juni 1964 60,5. Lebensjahr;
-  - f) 2. Juni 1964 bis 1. Dezember 1964 61. Lebensjahr;
-  - g) 2. Dezember 1964 bis 1. Juni 1965 61,5. Lebensjahr;
-  - h) ab 2. Juni 1965 62. Lebensjahr;
+  - d) 1. Jänner 1962 bis 31. Dezember 1963 60. Lebensjahr;
+  - e) 1. Jänner 1964 bis 30. Juni 1964 60,5. Lebensjahr;
+  - f) 1. Juli 1964 bis 31. Dezember 1964 61. Lebensjahr;
+  - g) 1. Jänner 1965 bis 30. Juni 1965 61,5. Lebensjahr;
+  - h) ab 1. Juli 1965 62. Lebensjahr;
 - 3. bei weiblichen Versicherten statt 480 Beitragsmonaten
   - – bei Personen nach Z 2 lit. a 504 Beitragsmonate,
   - – bei Personen nach Z 2 lit. b 516 Beitragsmonate,
@@ -11703,7 +11713,7 @@ Anm. 2: Art. 1 Z 7 des Sozialversicherungs-Änderungsgesetzes 2020, BGBl. I Nr. 
 § 734. § 175 Abs. 1a und 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt rückwirkend mit 11. März 2020 in Kraft und mit Ablauf des 31. März 2021 außer Kraft. Die Regelung ist auf jene Versicherungsfälle anzuwenden, die ab dem 11. März 2020 eingetreten sind.
 
 ## § 735
-<!-- {"label":"§ 735","id":"NOR40250321","since":"2022-12-30"} -->
+<!-- {"label":"§ 735","id":"NOR40222434","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **COVID-19-Risiko-Attest**
 § 735. (1) Der Dachverband hat einen Dienstnehmer, eine geringfügig beschäftigte Person oder einen Lehrling (im Folgenden: betroffene Person) über seine Zuordnung zur COVID-19-Risikogruppe zu informieren. Die Definition dieser allgemeinen Risikogruppe, die insbesondere schwere Erkrankungen zu berücksichtigen hat und sich aus medizinischen Erkenntnissen und wenn möglich aus der Einnahme von Arzneimitteln herleitet, ist durch Verordnung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz im Einvernehmen mit der Bundesministerin für Arbeit, Familie und Jugend auf Grundlage der Empfehlung einer Expertengruppe, die das Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz und das Bundesministerium für Arbeit, Familie und Jugend einrichten, festzulegen. Der Expertengruppe gehören jeweils drei Experten des Bundesministeriums für Soziales, Gesundheit, Pflege und Konsumentenschutz, des Dachverbandes und der Österreichischen Ärztekammer sowie ein Experte des Bundesministeriums für Arbeit, Familie und Jugend an. Die Verordnung kann rückwirkend mit dem Tag der Kundmachung dieses Bundesgesetzes in Kraft treten.
@@ -11743,7 +11753,7 @@ gemäß BGBl. II Nr. 506/2022 bis zum Ablauf des 30.4.2023
 Anm. 2: Art. 1 Z 9 der Novelle BGBl. I Nr. 28/2021 lautet: „In den §§ 735 Abs. 2a und 3 sowie 736 Abs. 2 und 5 bis 8 wird der Ausdruck „31. Dezember 2020“ jeweils durch den Ausdruck „30. Juni 2021“ ersetzt.“. Die Anweisung konnte nicht durchgeführt werden.)
 
 ## § 736
-<!-- {"label":"§ 736","id":"NOR40241550","since":"2022-01-01","amended_by":"BGBl. I Nr. 238/2021"} -->
+<!-- {"label":"§ 736","id":"NOR40253582","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
 
 **Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 31/2020**
 § 736. (1) § 733 Abs. 5 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2020 tritt rückwirkend mit Ablauf des 22. März 2020 außer Kraft.
@@ -11828,7 +11838,7 @@ Anm. 2: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 (7) Die Österreichische Gesundheitskasse ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
 
 ## § 742
-<!-- {"label":"§ 742","id":"NOR40253551","since":"2023-05-05","amended_by":"BGBl. I Nr. 69/2023"} -->
+<!-- {"label":"§ 742","id":"NOR40253552","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
 
 **COVID-19-Test im niedergelassenen Bereich**
 § 742. (1) Die im niedergelassenen Bereich tätigen Vertragsärztinnen und Vertragsärzte bzw. Vertragsgruppenpraxen sowie die selbständigen Vertragsambulatorien für Labormedizin sind unter den in der Verordnung nach Abs. 3 genannten Voraussetzungen berechtigt, Tests für den Nachweis des Vorliegens einer Infektion mit SARS-CoV-2 (COVID-19-Test) durchzuführen.
@@ -11836,7 +11846,7 @@ Anm. 2: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 (3) Nähere Bestimmungen über die Durchführung von COVID-19-Tests im genannten Bereich, insbesondere über die konkreten Voraussetzungen, die Art der Tests, sowie die Höhe der Honorare für die erbrachten Leistungen nach Abs. 2 sind durch Verordnung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz festzulegen.
 
 ## § 742a
-<!-- {"label":"§ 742a","id":"NOR40248144","since":"2022-09-01","amended_by":"BGBl. I Nr. 177/2022"} -->
+<!-- {"label":"§ 742a","id":"NOR40231466","since":"2021-02-08","amended_by":"BGBl. I Nr. 35/2021"} -->
 
 **COVID-19-Tests von asymptomatischen Personen**
 § 742a. (1) Die im niedergelassenen Bereich tätigen Vertragsärztinnen und Vertragsärzte, Vertragsgruppenpraxen bzw. Primärversorgungseinheiten und Vertragsambulatorien sind berechtigt, Tests für den Nachweis des Vorliegens einer Infektion mit SARS-CoV2 (COVID-19-Test) an folgenden nach diesem Bundesgesetz krankenversicherten Personen und anspruchsberechtigten Angehörigen durchzuführen, wenn diese keine Symptome aufweisen, die eine Infektion mit SARS-CoV-2 vermuten lassen:
@@ -11849,7 +11859,7 @@ Anm. 2: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 (4) Der Krankenversicherungsträger ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
 
 ## § 742b
-<!-- {"label":"§ 742b","id":"NOR40243310","since":"2022-04-09","amended_by":"BGBl. I Nr. 42/2022"} -->
+<!-- {"label":"§ 742b","id":"NOR40231467","since":"2021-02-27","amended_by":"BGBl. I Nr. 35/2021"} -->
 
 **SARS-CoV-2-Antigentests zur Eigenanwendung**
 § 742b. (1) Die öffentlichen Apotheken sind für die Dauer der durch die WHO ausgerufenen COVID-19-Pandemie berechtigt, auf Rechnung des Krankenversicherungsträgers SARS-CoV-2-Antigentests zur Eigenanwendung an bezugsberechtigte Personen abzugeben.
@@ -11858,7 +11868,7 @@ Anm. 2: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 (4) Der Krankenversicherungsträger ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
 
 ## § 742c
-<!-- {"label":"§ 742c","id":"NOR40248145","since":"2022-09-01","amended_by":"BGBl. I Nr. 177/2022"} -->
+<!-- {"label":"§ 742c","id":"NOR40253553","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
 
 **Honorar für die Abgabe von COVID-19-Heilmitteln**
 § 742c. (1) Der Krankenversicherungsträger hat den öffentlichen Apotheken und ärztlichen Hausapotheken für die Abgabe eines vom Bund zur Verfügung gestellten und finanzierten Heilmittels zur Behandlung von COVID-19 ein pauschales Honorar in Höhe von 15 Euro zu bezahlen. Abweichend von § 30b Abs. 1 Z 4 drittletzter Satz bedarf die Verschreibung eines solchen Heilmittels nicht der ärztlichen Bewilligung des chef- und kontrollärztlichen Dienstes.
@@ -11905,7 +11915,7 @@ Anm. 2: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 (5) Die §§ 262a und 286a in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2021 sind auf Pensionen anzuwenden, deren Stichtag nach dem 31. Dezember 2021 liegt.
 
 ## § 746
-<!-- {"label":"§ 746","id":"NOR40231464","since":"2021-04-01","amended_by":"BGBl. I Nr. 35/2021"} -->
+<!-- {"label":"§ 746","id":"NOR40253583","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
 
 **Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 158/2020**
 § 746. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 158/2020 in Kraft:
@@ -11922,7 +11932,7 @@ Anm. 2: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 (7) Für Vertragspartnerinnen und Vertragspartner im Sinne des Abs. 6, die 2019 noch in keinem Vertragsverhältnis gestanden sind, gilt Abs. 6 mit der Maßgabe, dass anstelle des Honorars im individuellen Vergleichszeitraums des Vorjahres ein Durchschnittswert des Fachgebietes im jeweiligen Bundesland des Vergleichszeitraumes des Vorjahres zur Bemessung der allfälligen Differenz heranzuziehen ist.
 
 ## § 747
-<!-- {"label":"§ 747","id":"NOR40250322","since":"2022-12-30","amended_by":"BGBl. I Nr. 206/2022"} -->
+<!-- {"label":"§ 747","id":"NOR40253554","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
 
 **Impfung gegen SARS-CoV-2 im niedergelassenen Bereich**
 § 747. (1) Die im niedergelassenen Bereich tätigen Ärztinnen und Ärzte, Gruppenpraxen bzw. Primärversorgungseinheiten sowie die selbständigen Ambulatorien sind bis 30. Juni 2023 berechtigt, Impfungen gegen SARS-CoV-2 mit dem vom Bund zur Verfügung gestellten und finanzierten Impfstoff auf Rechnung der Österreichischen Gesundheitskasse durchzuführen.
@@ -11932,7 +11942,7 @@ Anm. 2: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 (3) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat durch Verordnung für die Durchführung der Impfung nach Abs. 1 die Priorisierung der Zielgruppen sowie die Höhe des Honorars festzulegen. Diese Verordnung darf rückwirkend in Kraft treten.
 
 ## § 748
-<!-- {"label":"§ 748","id":"NOR40235431","since":"2021-07-01"} -->
+<!-- {"label":"§ 748","id":"NOR40231465","since":"2021-01-01","amended_by":"BGBl. I Nr. 35/2021"} -->
 
 **Übernahme der Kosten für die Softwareimplementierung des Elektronischen Impfpasses**
 § 748. (1) Jene Ärztinnen und Ärzte, Gruppenpraxen, selbstständigen Ambulatorien, die in einem Vertragsverhältnis zu einem Krankenversicherungsträger nach diesem oder einem anderen Bundesgesetz stehen, sowie Primärversorgungseinheiten und öffentliche Apotheken erhalten die ausgewiesenen tatsächlichen Kosten, die für die Implementierung der für den Elektronischen Impfpass notwendigen Software sowie die Anschaffung eines Scanners angefallen sind, gegen entsprechenden Nachweis durch die Österreichische Gesundheitskasse ersetzt. Dies gilt auch für jene Wahlärztinnen und Wahlärzte bzw. Wahl-Gruppenpraxen, die am 31. Dezember 2020 an das e-card-System angebunden waren. Die ersetzbaren Kosten sind mit maximal 1 300 Euro begrenzt.
@@ -11946,7 +11956,7 @@ Anm. 2: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 § 749. § 748 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2021 tritt mit 1. Jänner 2021 in Kraft.
 
 ## § 750
-<!-- {"label":"§ 750","id":"NOR40239413","since":"2021-12-04"} -->
+<!-- {"label":"§ 750","id":"NOR40231468","since":"2021-04-01","amended_by":"BGBl. I Nr. 35/2021"} -->
 
 **Informationsschreiben Impfung gegen SARS-CoV-2**
 § 750. (1) Der Dachverband hat die nach den Bundesgesetzen krankenversicherten Personen und deren anspruchsberechtigte Angehörige, welche am 1. März 2021 der COVID19Risikogruppe nach der COVID19RisikogruppeVerordnung, BGBl. II Nr. 203/2020, zugeordnet waren, und bis 1. April 2021 noch keine Impfung gegen SARSCoV2 erhalten haben, über ihr erhöhtes Risiko, schwer an COVID-19 zu erkranken, und die Möglichkeiten zur Inanspruchnahme der kostenlosen Impfung gegen SARSCoV2 zu informieren. Dies gilt nicht für Personen, die am 1. März 2021 das 16. Lebensjahr noch nicht vollendet hatten. Der Bund hat dem Dachverband die daraus resultierenden Aufwendungen aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
@@ -12077,7 +12087,7 @@ Diese Zuständigkeit wird durch eine später erworbene zusätzliche Anspruchsber
 (2) Eine Verordnung nach § 735 Abs. 3b kann bereits ab dem 3. Dezember 2021 erlassen werden, sie darf jedoch frühestens mit 15. Dezember 2021 in Kraft treten.
 
 ## § 761
-<!-- {"label":"§ 761","id":"NOR40241555","since":"2021-12-31","amended_by":"BGBl. I Nr. 238/2021"} -->
+<!-- {"label":"§ 761","id":"NOR40253584","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
 
 **Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 238/2021**
 § 761. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 238/2021 in Kraft:
