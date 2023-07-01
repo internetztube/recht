@@ -41,7 +41,11 @@ zur Verfügung gestellt.
 - 1. in Mietwohnungen oder Wohnungen leben, die durch gemeinnützige Bauvereinigungen gemäß dem Bundesgesetz vom 8. März 1979 über die Gemeinnützigkeit im Wohnungswesen (Wohnungsgemeinnützigkeitsgesetz – WGG), BGBl. Nr. 139/1979, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 104/2019, vermietet werden,
 - 2. aufgrund eines teuerungsbedingt entstandenen Rückstands bei der Entrichtung des Mietzinses bzw. Nutzungsentgeltes von Wohnungsverlust bedroht sind und
 - 3. nicht in der Lage sind, den Wohnungsverlust selbstständig mit eigenen Mitteln zu verhindern.
-(2) Zuwendungen für die Zielgruppe gemäß Abs. 1 können in Form einer Unterstützungsleistung zur Wohnungssicherung oder einer pauschalen Unterstützungsleistung zum Wohnungswechsel geleistet werden.
+(1a) Zielgruppe von Unterstützungsleistungen zur Beendigung von Wohnungslosigkeit sind Personen, die über einen Hauptwohnsitz in Österreich verfügen und nicht in der Lage sind, die Wohnungslosigkeit selbständig mit eigenen Mitteln zu beenden oder abzuwenden.
+(2) Zuwendungen können
+- 1. für die Zielgruppe gemäß Abs. 1 in Form einer Unterstützungsleistung zur Wohnungssicherung oder einer pauschalen Unterstützungsleistung zum Wohnungswechsel und
+- 2. für die Zielgruppe gemäß Abs. 1a in Form einer Unterstützungsleistung zur Wohnraumbeschaffung
+geleistet werden.
 (3) Zielgruppe von Unterstützungsleistungen zur Energiesicherung sind Personen mit Hauptwohnsitz in Österreich, die
 - 1. aus einem Energielieferungsvertrag für den Haushalt zahlungsverpflichtet sind,
 - 2. von einem teuerungsbedingten Energiekostenrückstand betroffen oder bedroht sind und
@@ -59,7 +63,7 @@ zur Verfügung gestellt.
 
 **Sonderzuwendungen für Sozialhilfe- und Mindestsicherungshaushalte**
 § 3a. (1) Der Bund leistet für jede volljährige Person, die im Bezug einer Sozialhilfe oder Mindestsicherung steht, eine Zuwendung in Höhe von 60 Euro pro Person und Monat. Mündige Minderjährige, die in einem eigenen Haushalt leben, sind erwachsenen Personen gleichzustellen.
-(2) Der Bund leistet für Eltern, die im Bezug einer Sozialhilfe oder Mindestsicherung stehen, eine Zuwendung für ihre Kinder in Höhe von 60 Euro pro Kind und Monat, soweit kein Fall des Abs. 1 2. Satz vorliegt. Als Eltern im Sinne dieses Gesetzes gelten leibliche Eltern einschließlich Stief-, Adoptiv- und Pflegeeltern sowie etwa Großeltern.
+(2) Der Bund leistet für Eltern, die im Bezug einer Sozialhilfe oder Mindestsicherung stehen, eine Zuwendung für ihre Kinder in Höhe von 60 Euro pro Kind und Monat, soweit kein Fall des Abs. 1 2. Satz oder des § 3d vorliegt. Als Eltern im Sinne dieses Gesetzes gelten leibliche Eltern einschließlich Stief-, Adoptiv- und Pflegeeltern sowie etwa Großeltern.
 (3) Die Zuwendung gemäß Abs. 1 wird von Juli bis Dezember 2023 und die Zuwendung gemäß Abs. 2 von Juli 2023 bis Dezember 2024 gewährt, soweit im jeweiligen Monat ein Anspruch auf Leistungen der Sozialhilfe oder Mindestsicherung besteht.
 (4) Die Unterstützungen gemäß Abs. 1 und 2 können rückwirkend gewährt werden und sind nicht rückzahlbar.
 
@@ -98,6 +102,41 @@ zur Verfügung gestellt.
 - 2. Treffen die Voraussetzungen des Abs. 1, des Abs. 2 oder des Abs. 3 auf mehrere Personen zu, gebührt die Sonderzuwendung der jüngeren Person.
 (5) Die Unterstützungen können rückwirkend gewährt werden und sind nicht rückzahlbar.
 (6) Die Sonderzuwendung gilt nicht als Nettoeinkommen im Sinne des § 292 Abs. 3 ASVG (§ 149 Abs. 3 GSVG, § 140 Abs. 3 BSVG). Von der Sonderzuwendung sind keine Beiträge zur gesetzlichen Krankenversicherung zu entrichten. Die Einmalzahlung ist von der Einkommensteuer befreit und unpfändbar.
+
+## § 3e
+<!-- {"label":"§ 3e","id":"NOR40253504","since":"2023-07-01"} -->
+
+**Bestimmungen für IKT-Verfahren zu § 3d**
+§ 3e. (1) Die Beauftragung des zur Vollziehung notwendigen IKT-Verfahrens erfolgt durch den Bundesminister für Finanzen, den Bundesminister für Arbeit und Wirtschaft und den Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz. Die Bundesrechenzentrum GmbH (BRZ GmbH) ist als IT-Dienstleisterin des Bundes mit der Vorbereitung und Abwicklung der technischen Umsetzung für das IKT-Verfahren gemäß § 3d und damit verbundenen Aufgaben zu beauftragen.
+(2) Die Buchhaltungsagentur des Bundes hat die Abwicklung und Auszahlung der Sonderzuwendungen gemäß § 3d mittels IKT-Verfahren durchzuführen. Dazu ist sie berechtigt, auf Grundlage der übermittelten Daten (Abs. 4) unter Beachtung der Bestimmungen zur Vermeidung einer Doppelförderung die notwendigen personenbezogenen Daten und besonderen Kategorien personenbezogener Daten zu verarbeiten.
+(3) Die BRZ GmbH ist IT-Dienstleister und Auftragsverarbeiter (Art. 4 Z 8 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (DSGVO), ABl. Nr. L 119 vom 04.05.2016 S. 1, zuletzt berichtigt durch ABl. Nr. L 74 vom 04.03.2021 S. 35)). Der Auftragsverarbeiter ist verpflichtet, die Datenschutzpflichten gemäß Art. 28 Abs. 3 lit. a bis h DSGVO wahrzunehmen.
+(4) Zum Zweck der Abwicklung und Auszahlung der Sonderzuwendungen sind der Buchhaltungsagentur des Bundes als Auftragsverarbeiter die notwendigen Daten von der BRZ GmbH bereitzustellen. Die notwendigen Daten betreffen vor allem:
+- 1. Vom Bundesminister für Finanzen
+  - a. das verschlüsselte bereichsspezifischen Personenkennzeichen Sozialversicherung (vbPK-SV) einer Person, die die Voraussetzungen des § 3d Abs. 1 Z 1 lit. a und/oder des § 3d Abs. 1 Z 2 lit. a erfüllt,
+  - b. Vor- und Zuname, Adresse und das Geburtsdatum einer Person gemäß lit. a und
+  - c. Vor- und Zuname und das Geburtsdatum von Kindern einer Person gemäß lit. a und
+  - d. die internationalen Kontonummern (IBAN) einer Person gemäß lit. a, gemeinsam mit dem Datum der letzten Aktualisierung sowie Kennzeichnungen über deren Verwendung im Bundesministerium für Finanzen und das Datum der letzten Verwendung im Bundesministerium für Finanzen.
+- 2. Vom Bundesminister für Arbeit und Wirtschaft
+  - a. das verschlüsselte bereichsspezifischen Personenkennzeichen Sozialversicherung (vbPK-SV), Vor- und Zuname, Geburtsdatum, Adresse und – soweit beim AMS vorgemerkt – die dazu gehörige internationale Kontonummer (IBAN) der Person, die die Voraussetzungen des § 3d Abs. 2 erfüllt (ergänzt um Vor- und Zuname, Adresse und soweit vorgemerkt die IBAN einer bestehenden Erwachsenenvertretung) sowie
+  - b. die Anzahl der Kinder, einschließlich deren Vorname, Zuname und Geburtsdatum, für die eine Sonderzuwendung nach § 3d Abs. 2 gebührt.
+- 3. Von den Trägern der gesetzlichen Pensionsversicherung und jenen pensionsauszahlenden Stellen, die eine vergleichbare Leistung auszahlen, in Bezug auf Ausgleichszulagenbezieherinnen und Ausgleichzulagenbezieher, denen ein erhöhter Richtsatz nach § 293 Abs. 1 letzter Satz ASVG (§ 150 Abs. 1 letzter Satz GSVG, § 141 Abs. 1 letzter Satz BSVG) gebührt:
+  - a. Vor- und Zuname sowie Geburtsdatum, Adresse,
+  - b. das verschlüsselte bereichsspezifische Personenkennzeichen Sozialversicherung (vbPK-SV),
+  - c. gegebenenfalls Vor- und Zuname des Erwachsenenvertreters/der Erwachsenenvertreterin,
+  - d. die internationale Kontonummer (IBAN), gegebenenfalls jene des Erwachsenenvertreters/der Erwachsenenvertreterin,
+  - e. in Ermangelung einer IBAN die Adresse, gegebenenfalls jene des Erwachsenenvertreters/der Erwachsenenvertreterin, und
+  - f. Vor- und Zuname sowie Geburtsdatum des Kindes bzw. der Kinder, für das bzw. die der Richtsatz zu erhöhen ist.
+(4a) Die Buchhaltungsagentur des Bundes hat die Sonderzuwendungen gemäß § 3d Abs. 1 an die unter Z 1 lit. a bereitgestellte Kontonummer oder subsidiär über Baranweisung an die in Z 1 lit. a bekanntgegebene Adresse auszubezahlen
+(4b) Die BRZ GmbH übermittelt der Buchhaltungsagentur des Bundes zum Zweck der Einmeldung der Bezieher der Sonderzuwendungen nach § 3d Abs. 1, Abs. 2 und Abs. 3 in die Transparenzdatenbank gemäß § 25 Transparenzdatenbankgesetz 2012 – TDBG 2012, BGBl. I Nr. 99/2012, das verschlüsselte bereichsspezifischen Personenkennzeichen für die Verarbeitung in der Transparenzdatenbank (vbPK-ZP-TD) sowie das verschlüsselte bereichsspezifische Personenkennzeichen Amtliche Statistik (vbPK-AS) jener Personen, die die Voraussetzungen
+- 1. des § 3d Abs. 1 Z 1 lit. a und/oder des § 3d Abs. 1 Z 2 lit. a,
+- 2. des § 3d Abs. 2 oder
+- 3. des § 3d Abs. 3
+erfüllen.
+(5) Die in Abs. 1 erster Satz genannten Bundesminister übernehmen die Rolle als datenschutzrechtlich gemeinsame Verantwortliche (Art. 26 DSGVO). Die Buchhaltungsagentur des Bundes als Auftragsverarbeiter (Art. 4 Z 8 DSGVO) wird durch die in Abs. 1 genannten datenschutzrechtlich gemeinsame Verantwortliche damit beauftragt (§ 3e Abs. 1), die Abwicklung und Auszahlung der Sonderzuwendungen durchzuführen. Der Auftragsverarbeiter ist verpflichtet, die Datenschutzpflichten gemäß Art. 28 Abs. 3 lit. a bis h DSGVO wahrzunehmen.
+(6) Die Erfüllung von Informations-, Auskunfts-, Berichtigungs-, Löschungs- und sonstigen Pflichten nach den Bestimmungen der DSGVO gegenüber der betroffenen Person obliegt jedem Verantwortlichen hinsichtlich jener personenbezogenen Daten, die im Zusammenhang mit den von ihm geführten Verfahren oder den von ihm gesetzten Maßnahmen verarbeitet werden. Nimmt eine betroffene Person ein ihr zustehendes Recht nach der DSGVO gegenüber einem Verantwortlichen wahr, der hierfür nicht zuständig ist, so hat dieser ein schriftliches Anbringen ohne unnötigen Aufschub auf Gefahr der betroffenen Person an den zuständigen Verantwortlichen weiterzuleiten oder im Fall eines mündlichen Anbringens die betroffene Person an diesen zu verweisen. Die betroffene Person ist über die Weiterleitung zu informieren.
+(7) Alle personenbezogenen Daten sind sieben Jahre nach Ablauf des Kalenderjahres, in welchem sie zum letzten Mal verwendet wurden, zu löschen. Daten über lesende Zugriffe sind drei Jahre nach ihrem Entstehen zu löschen.
+(8) Dem Bundeskanzler obliegt im Sinne eines einheitlichen technischen Vollzugs das ressortübergreifende Projektmanagement, die Koordination und die Sicherstellung der Einheitlichkeit der notwendigen Beauftragungen auf Basis der fachlichen Anforderungen und Daten der in Abs. 1 erster Satz genannten Bundesminister.
+(9) Die Aufteilung der Verwaltungskosten wird in einem Verwaltungsübereinkommen festgelegt.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40255753","since":"2023-07-01","amended_by":"BGBl. I Nr. 119/2023"} -->
