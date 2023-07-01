@@ -39,12 +39,6 @@ language_status: "official"
 **Überbrückungskredite**
 § 10. Die Gewährung eines Überbrückungskredits in der Höhe einer vom Kreditnehmer beantragten COVID19-Kurzarbeitsbeihilfe gemäß § 37b AMSG während des Zeitraums, in dem die Verpflichtung des Schuldners, bei Überschuldung einen Antrag auf Eröffnung des Insolvenzverfahrens zu stellen, nach § 9 dieses Bundesgesetzes ausgesetzt ist, und dessen sofort nach Erhalt der Kurzarbeitsbeihilfe erfolgte Rückzahlung an den Kreditgeber unterliegen nicht der Anfechtung nach § 31 IO, wenn für den Kredit weder ein Pfand noch eine vergleichbare Sicherheit aus dem Vermögen des Kreditnehmers bestellt wurde und dem Kreditgeber bei Kreditgewährung die Zahlungsunfähigkeit des Kreditnehmers nicht bekannt war.
 
-## § 15
-<!-- {"label":"§ 15","id":"NOR40222519","since":"2020-04-05"} -->
-
-**Gebührenfreiheit für bestimmte Unterhaltsvorschussentscheidungen**
-§ 15. Abweichend von § 24 Unterhaltsvorschussgesetz 1985 (UVG), BGBl. Nr. 451/1985, ist für Entscheidungen über die Gewährung von Vorschüssen nach § 7 1. COVID-19-JuBG, BGBl. I Nr. 16/2020, keine Pauschalgebühr zu entrichten. Soweit vor dem Inkrafttreten dieses Bundesgesetzes in einem Beschluss über die Bewilligung solcher Vorschüsse nach § 13 Abs. 1 Z 6 UVG bereits die Zahlungspflicht für eine Pauschalgebühr ausgesprochen wurde, tritt diese von Gesetzes wegen außer Kraft; bereits bezahlte Beträge sind insoweit zurückzuzahlen.
-
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40249083","since":"2022-12-31","amended_by":"BGBl. I Nr. 224/2022"} -->
 
