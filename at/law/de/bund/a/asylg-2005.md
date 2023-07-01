@@ -717,7 +717,7 @@ Gegen den Entzug ist ein Rechtsmittel nicht zulässig.
 (4) Ein Antrag gemäß Abs. 1 Z 3 ist als unzulässig zurückzuweisen, wenn eine einstweilige Verfügung nach §§ 382b oder 382c EO nicht vorliegt oder nicht erlassen hätte werden können.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40231601","since":"2021-05-01","amended_by":"BGBl. I Nr. 54/2021"} -->
+<!-- {"label":"§ 58","id":"NOR40231600","since":"2023-07-01","amended_by":"BGBl. I Nr. 54/2021"} -->
 
 **2. Abschnitt:**
 **Verfahren zur Erteilung von Aufenthaltstiteln**
@@ -732,7 +732,7 @@ Gegen den Entzug ist ein Rechtsmittel nicht zulässig.
 (3) Das Bundesamt hat über das Ergebnis der von Amts wegen erfolgten Prüfung der Erteilung eines Aufenthaltstitels gemäß §§ 55 und 57 im verfahrensabschließenden Bescheid abzusprechen.
 (4) Das Bundesamt hat den von Amts wegen erteilten Aufenthaltstitel gemäß §§ 55 oder 57 auszufolgen, wenn der Spruchpunkt (Abs. 3) im verfahrensabschließenden Bescheid in Rechtskraft erwachsen ist. Abs. 11 gilt.
 (5) Anträge auf Erteilung eines Aufenthaltstitels gemäß §§ 55 bis 57 sowie auf Verlängerung eines Aufenthaltstitels gemäß § 57 sind persönlich beim Bundesamt zu stellen. Soweit der Antragsteller nicht selbst handlungsfähig ist, hat den Antrag sein gesetzlicher Vertreter einzubringen.
-(5a) Solange aufgrund von Maßnahmen, die zur Verhinderung der Verbreitung von COVID-19 getroffen werden, die Bewegungsfreiheit oder der zwischenmenschliche Kontakt eingeschränkt ist, sind Anträge auf Verlängerung eines Aufenthaltstitels gemäß § 57 abweichend von Abs. 5 nicht persönlich, sondern postalisch oder auf elektronischem Wege beim Bundesamt einzubringen. Bei Stattgebung des Antrags kann der Aufenthaltstitel abweichend von Abs. 12 auch zu eigenen Handen zugestellt werden.
+(Anm.: Abs. 5a mit Ablauf des 30.06.2023 außer Kraft getreten)
 (6) Im Antrag ist der angestrebte Aufenthaltstitel gemäß §§ 55 bis 57 genau zu bezeichnen. Ergibt sich auf Grund des Antrages oder im Ermittlungsverfahren, dass der Drittstaatsangehörige für seinen beabsichtigten Aufenthaltszweck einen anderen Aufenthaltstitel benötigt, so ist er über diesen Umstand zu belehren; § 13 Abs. 3 AVG gilt.
 (7) Wird einem Antrag auf Erteilung eines Aufenthaltstitels gemäß §§ 55, 56 oder 57 stattgegeben, so ist dem Fremden der Aufenthaltstitel auszufolgen. Abs. 11 gilt.
 (8) Wird ein Antrag auf Erteilung eines Aufenthaltstitels gemäß §§ 55, 56 oder 57 zurück- oder abgewiesen, so hat das Bundesamt darüber im verfahrensabschließenden Bescheid abzusprechen.
