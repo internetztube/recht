@@ -11712,63 +11712,17 @@ Anm. 2: Art. 1 Z 7 des Sozialversicherungs-Änderungsgesetzes 2020, BGBl. I Nr. 
 **Schlussbestimmungen zu Art. 45 des Bundesgesetzes BGBl. I Nr. 23/2020**
 § 734. § 175 Abs. 1a und 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 tritt rückwirkend mit 11. März 2020 in Kraft und mit Ablauf des 31. März 2021 außer Kraft. Die Regelung ist auf jene Versicherungsfälle anzuwenden, die ab dem 11. März 2020 eingetreten sind.
 
-## § 735
-<!-- {"label":"§ 735","id":"NOR40222434","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
-
-**COVID-19-Risiko-Attest**
-§ 735. (1) Der Dachverband hat einen Dienstnehmer, eine geringfügig beschäftigte Person oder einen Lehrling (im Folgenden: betroffene Person) über seine Zuordnung zur COVID-19-Risikogruppe zu informieren. Die Definition dieser allgemeinen Risikogruppe, die insbesondere schwere Erkrankungen zu berücksichtigen hat und sich aus medizinischen Erkenntnissen und wenn möglich aus der Einnahme von Arzneimitteln herleitet, ist durch Verordnung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz im Einvernehmen mit der Bundesministerin für Arbeit, Familie und Jugend auf Grundlage der Empfehlung einer Expertengruppe, die das Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz und das Bundesministerium für Arbeit, Familie und Jugend einrichten, festzulegen. Der Expertengruppe gehören jeweils drei Experten des Bundesministeriums für Soziales, Gesundheit, Pflege und Konsumentenschutz, des Dachverbandes und der Österreichischen Ärztekammer sowie ein Experte des Bundesministeriums für Arbeit, Familie und Jugend an. Die Verordnung kann rückwirkend mit dem Tag der Kundmachung dieses Bundesgesetzes in Kraft treten.
-(2) Der die betroffene Person behandelnde Arzt hat auf der Grundlage der Definition der COVID-19-Risikogruppe nach Abs. 1 die individuelle Risikosituation der betroffenen Person zu beurteilen und ein Attest ohne Angabe von Diagnosen über die Zugehörigkeit oder Nichtzugehörigkeit zur Risikogruppe auszustellen (positives oder negatives COVID-19-Risiko-Attest). Die Ausstellung eines positiven COVID-19-Risiko-Attests über die Zugehörigkeit zur Risikogruppe ist nur zulässig, sofern
-- 1. bei der betroffenen Person trotz drei Impfungen gemäß Impfschema für immunsupprimierte Personen mit einem zentral zugelassenen Impfstoff gegen COVID-19 medizinische Gründe vorliegen, die einen schweren Krankheitsverlauf von COVID-19 annehmen lassen oder
-- 2. die betroffene Person aus medizinischen Gründen nicht gegen COVID-19 geimpft und mittels Antikörperpräparaten nicht ausreichend geschützt werden kann.
-(2a) Der Krankenversicherungsträger hat jedem behandelnden Arzt für die erstmalige Ausstellung des COVID-19-Risiko-Attests nach Abs. 2 ein pauschales Honorar in Höhe von 50 Euro zu bezahlen. Für ein nach dem 30. Juni 2021 ausgestelltes Folgeattest hat dieser ein pauschales Honorar in Höhe von 20 Euro zu bezahlen. Zuzahlungen der betroffenen Person sind unzulässig. Hat die betroffene Person allerdings mehr als einen Arzt aufgesucht, so ist der Krankenversicherungsträger berechtigt, den 50 Euro bzw. den 20 Euro übersteigenden Betrag des ausbezahlten Honorars von der betroffenen Person zurückzufordern. Der Bund hat dem Krankenversicherungsträger die ausgewiesenen tatsächlichen Kosten für das Honorar aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen. Eine Kostentragung des Bundes über den 30. Juni 2023 hinaus ist ausgeschlossen.
-(3) Legt eine betroffene Person ihrem Dienstgeber dieses COVID-19-Risiko-Attest vor, so hat sie Anspruch auf Freistellung von der Arbeitsleistung und Fortzahlung des Entgelts, außer
-- 1. die betroffene Person kann ihre Arbeitsleistung in der Wohnung erbringen (Homeoffice) oder
-- 2. die Bedingungen für die Erbringung ihrer Arbeitsleistung in der Arbeitsstätte können durch geeignete Maßnahmen so gestaltet werden, dass eine Ansteckung mit COVID-19 mit größtmöglicher Sicherheit ausgeschlossen ist; dabei sind auch Maßnahmen für den Arbeitsweg mit einzubeziehen.
-Die Freistellung kann bis längstens 31. Mai 2020 dauern. Dauert die COVID-19-Krisensituation über den 31. Mai 2020 hinaus an, so hat die Bundesministerin für Arbeit, Familie und Jugend im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung den Zeitraum, in dem eine Freistellung möglich ist, zu verlängern, längstens jedoch bis zum 30. Juni 2021(Anm. 2). Eine Kündigung, die wegen der Inanspruchnahme der Dienstfreistellung ausgesprochen wird, kann bei Gericht angefochten werden. (Anm. 1)
-(3a) Ab dem 1. Juli 2021 kann der Bundesminister für Arbeit im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung Zeiträume bis längstens 14. Dezember 2021 festlegen, in denen eine Freistellung nach Abs. 3 möglich ist, wenn dies aufgrund der epidemiologischen Gesamtsituation erforderlich ist.
-(3b) Ab dem 15. Dezember 2021 kann der Bundesminister für Arbeit im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung Zeiträume bis längstens 30. Juni 2023 festlegen, in denen eine Freistellung nach Abs. 3 möglich ist, wenn dies aufgrund der epidemiologischen Gesamtsituation erforderlich ist. Ab diesem Zeitpunkt dürfen nur mehr Personen nach Abs. 2 Z 1 und 2 freigestellt werden.
-(3c) Auf Verlangen des Dienstgebers hat die betroffene Person das durch den behandelnden Arzt ausgestellte COVID-19-Risiko-Attest durch ein amtsärztliches Zeugnis oder den chef- und kontrollärztlichen Dienst des Krankenversicherungsträgers bestätigen zu lassen. Wird diesem Verlangen nicht innerhalb von zwei Wochen nachgekommen, so endet der Anspruch auf Freistellung nach Abs. 3.
-(3d) COVID-19-Risikoatteste, die vor dem 3. Dezember 2021 ausgestellt wurden, verlieren mit Ablauf des 14. Dezember 2021 ihre Gültigkeit. Wird eine Verordnung nach Abs. 3b erlassen, so besteht in den darin festgelegten Zeiträumen Anspruch auf Freistellung von der Arbeitsleistung und Fortzahlung des Entgelts nach Abs. 3, sofern die betroffene Person ihrem Dienstgeber ein nach dem 2. Dezember 2021 ausgestelltes COVID-19-Risikoattest vorlegt und die Maßnahmen nach Abs. 3 Z 1 und 2 nicht möglich sind.
-(Anm.: Abs. 3e aufgehoben durch Art. 7 Z 5, BGBl. I Nr. 108/2022)
-(4) Der Dienstgeber hat Anspruch auf Erstattung des an den Dienstnehmer, die geringfügig beschäftigte Person bzw. den Lehrling zu leistenden Entgelts, der für diesen Zeitraum abzuführenden Steuern und Abgaben sowie der zu entrichtenden Sozialversicherungsbeiträge, Arbeitslosenversicherungsbeiträge und sonstigen Beiträge durch den Krankenversicherungsträger, unabhängig davon, von welcher Stelle diese einzuheben bzw. an welche Stelle diese abzuführen sind. Von diesem Erstattungsanspruch sind politische Parteien und sonstige juristische Personen öffentlichen Rechts, ausgenommen jene, die wesentliche Teile ihrer Kosten über Leistungsentgelte finanzieren und am Wirtschaftsleben teilnehmen, ausgeschlossen. Der Antrag auf Ersatz ist spätestens sechs Wochen nach dem Ende der Freistellung unter Vorlage der entsprechenden Nachweise beim Krankenversicherungsträger einzubringen. Der Bund hat dem Krankenversicherungsträger die daraus resultierenden Aufwendungen aus dem COVID-19 Krisenbewältigungsfonds zu ersetzen.
-(4a) Für Dienstnehmer, die den Landarbeitsordnungen der Bundesländer und in Vorarlberg dem Land- und Forstarbeitsgesetz unterliegen, die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes in Kraft sind, bzw. die ab 1. Juli 2021 dem Landarbeitsgesetz 2021, BGBl. I Nr. 78/2021, unterliegen, ist Abs. 4 so anzuwenden, dass an die Stelle des Krankenversicherungsträgers das Land tritt.
-(5) Die Abs. 2 bis 4 finden keine Anwendung auf Bedienstete der Länder, Gemeindeverbände und Gemeinden sowie auf Bedienstete, auf deren Dienstverhältnis § 29p VBG anzuwenden ist.
-(6) Mit der Vollziehung dieser Bestimmung ist in Bezug auf Abs. 3 bis 3c der Bundesminister für Arbeit im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz, im Übrigen der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz alleine betraut. Der Dachverband und der Krankenversicherungsträger sind im übertragenen Wirkungsbereich unter Bindung an die Weisungen dieser obersten Organe tätig. Soweit für Arbeitnehmer nach Art. 11 B-VG die Vollziehung dem Land zukommt, ist die Landesregierung betraut.
-(_________________
-Anm. 1: Freistellung verlängert
-gemäß BGBl. II Nr. 230/2020 bis zum Ablauf des 30.6.2020
-gemäß BGBl. II Nr. 284/2020 bis zum Ablauf des 31.7.2020
-gemäß BGBl. II Nr. 345/2020 bis zum Ablauf des 31.8.2020
-gemäß BGBl. II Nr. 375/2020 bis zum Ablauf des 31.12.2020
-gemäß BGBl. II Nr. 609/2020 bis zum Ablauf des 31.3.2021
-gemäß BGBl. II Nr. 127/2021 bis zum Ablauf des 31.5.2021
-gemäß BGBl. II Nr. 225/2021 bis zum Ablauf des 30.6.2021
-gemäß BGBl. II Nr. 474/2021 bis zum Ablauf des 14.12.2021
-gemäß BGBl. II Nr. 538/2021 bis zum Ablauf des 31.3.2022
-gemäß BGBl. II Nr. 126/2022 bis zum Ablauf des 31.5.2022
-gemäß BGBl. II Nr. 200/2022 bis zum Ablauf des 30.6.2022
-gemäß BGBl. II Nr. 293/2022 bis zum Ablauf des 31.10.2022
-gemäß BGBl. II Nr. 396/2022 bis zum Ablauf des 31.12.2022
-gemäß BGBl. II Nr. 506/2022 bis zum Ablauf des 30.4.2023
-Anm. 2: Art. 1 Z 9 der Novelle BGBl. I Nr. 28/2021 lautet: „In den §§ 735 Abs. 2a und 3 sowie 736 Abs. 2 und 5 bis 8 wird der Ausdruck „31. Dezember 2020“ jeweils durch den Ausdruck „30. Juni 2021“ ersetzt.“. Die Anweisung konnte nicht durchgeführt werden.)
-
 ## § 736
 <!-- {"label":"§ 736","id":"NOR40253582","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
 
 **Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 31/2020**
 § 736. (1) § 733 Abs. 5 letzter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 31/2020 tritt rückwirkend mit Ablauf des 22. März 2020 außer Kraft.
-(2) Können Einsatztage im Sinne des § 49 Abs. 3 Z 28 aufgrund der COVID-19-Krise nicht stattfinden und werden pauschale Reiseaufwandsentschädigungen weiter gewährt, können diese bis längstens 30. Juni 2021(Anm. 1) gemäß § 49 Abs. 3 Z 28 nicht als Entgelt behandelt werden, sofern für diese Steuerfreiheit nach § 124b Z 352 EStG 1988 zusteht.
-(3) Kann ein Antrag auf Leistungen aus dem Versicherungsfall der geminderten Arbeitsfähigkeit mangels Begutachtung auf Grund bestehender Einschränkungen im Zusammenhang mit der COVID-19-Pandemie seitens der Pensionsversicherungsträger bzw. ein entsprechendes Verfahren vor den Arbeits- und Sozialgerichten derzeit nicht entschieden werden, ist dem Leistungsbezieher/der Leistungsbezieherin die zuletzt bezogene, zeitlich befristete Leistung aus der Kranken- oder Pensionsversicherung weiter zu gewähren. Dasselbe gilt für die Weitergewährung von Rehabilitationsgeld. Der Weiterbezug der bisherigen Leistung kann für die Dauer der COVID-19-Pandemie bis längstens 31. Mai 2020 erfolgen. Dauert die COVID-19-Krisensituation über den 31. Mai 2020 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung den Zeitraum des Weiterbezuges bis längstens 31. Dezember 2020 verlängern.(Anm. 2)
-(4) Die ausgewiesenen tatsächlichen Kosten für das Krankengeld nach Abs. 3, das nach der bis zur Kundmachung dieses Bundesgesetzes geltenden Rechtslage vom Krankenversicherungsträger nicht zu gewähren wäre, sind dem Krankenversicherungsträger vom Bund aus dem COVID-19 Krisenbewältigungsfonds zu ersetzen. Eine Kostentragung des Bundes über den 31. Dezember 2020 hinaus ist ausgeschlossen.
-(5) Über die Bestimmung des § 122 hinaus sind Leistungen aus dem Versicherungsfall der Krankheit sowie Leistungen der chirurgischen und konservierenden Zahnbehandlung auch zu gewähren, wenn die Erkrankung bis längstens 31. Mai 2020 eintritt. Dauert die COVID-19-Krisensituation über den 31. Mai 2020 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung den Zeitraum bis längstens 30. Juni 2021(Anm. 1) verlängern.(Anm.2)
-(6) Die auf Grund des Abs. 5 ausgewiesenen tatsächlichen Kosten sind dem Krankenversicherungsträger vom Bund aus dem COVID-19 Krisenbewältigungsfonds zu ersetzen. Eine Kostentragung des Bundes über den 30. Juni 2021(Anm. 1) hinaus ist ausgeschlossen.
-(7) Abweichend von § 16 Abs. 6 Z 2 schadet rückwirkend ab dem 11. März 2020 die Nichtentrichtung von Beiträgen zur Selbstversicherung in der Krankenversicherung durch Personen nach § 16 Abs. 2 für die Dauer der COVID-19-Pandemie, längstens jedoch bis zum 30. September 2021, dem Bestand dieser Selbstversicherung nicht. Abweichend von § 76 Abs. 1 Z 2 lit. b bleibt für denselben Zeitraum eine Überschreitung der Anspruchsdauer auf Studienbeihilfe für die Studienrichtung um das Sommersemester 2021 außer Betracht.
-(8) Abweichend von den §§ 123 Abs. 4 Z 1 und 252 Abs. 2 Z 1 besteht rückwirkend ab dem 11. März 2020 für die Dauer der COVID-19-Pandemie, längstens jedoch bis zum 30. September 2021, die Anspruchsberechtigung für Kinder und Enkel längstens bis zum 27. Lebensjahr und sechs Monaten.
+(2) Können Einsatztage im Sinne des § 49 Abs. 3 Z 28 aufgrund der COVID-19-Krise nicht stattfinden und werden pauschale Reiseaufwandsentschädigungen weiter gewährt, können diese bis längstens 30. Juni 2021(Anm.) gemäß § 49 Abs. 3 Z 28 nicht als Entgelt behandelt werden, sofern für diese Steuerfreiheit nach § 124b Z 352 EStG 1988 zusteht.
+(Anm.: Abs. 3 bis 8 aufgehoben durch Art. 4 Z 1, BGBl. I Nr. 69/2023)
 (9) § 32 APG gilt auch für Zeiträume im Jahr 2022.
 (10) Die Rahmenfrist von 240 Kalendermonaten nach § 607 Abs. 14 dieses Bundesgesetzes und nach § 4 Abs. 3 Z 1 APG verlängert sich um die Monate der Kurzarbeit wegen der COVID19Pandemie, wenn diese Monate keine Schwerarbeitsmonate sind.
 (___________
-Anm. 1: Art. 1 Z 9 der Novelle BGBl. I Nr. 28/2021 lautet: „In den §§ 735 Abs. 2a und 3 sowie 736 Abs. 2 und 5 bis 8 wird der Ausdruck „31. Dezember 2020“ jeweils durch den Ausdruck „30. Juni 2021“ ersetzt.“. Die Anweisung konnte nicht durchgeführt werden.
-Anm. 2: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
+Anm.: Art. 1 Z 9 der Novelle BGBl. I Nr. 28/2021 lautet: „In den §§ 735 Abs. 2a und 3 sowie 736 Abs. 2 und 5 bis 8 wird der Ausdruck „31. Dezember 2020“ jeweils durch den Ausdruck „30. Juni 2021“ ersetzt.“. Die Anweisung konnte nicht durchgeführt werden.
 
 ## § 737
 <!-- {"label":"§ 737","id":"NOR40223705","since":"2020-06-18","amended_by":"BGBl. I Nr. 54/2020"} -->
@@ -11801,41 +11755,6 @@ Anm. 2: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 § 740. (1) § 733 Abs. 12 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2020 tritt rückwirkend mit 1. Juni 2020 in Kraft.
 (2) § 351c Abs. 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2020 tritt mit 1. September 2020 in Kraft.
 (3) Sofern die Preise für die vom § 351c Abs. 14 erfassten Arzneispezialitäten bis 1. Oktober 2021 innerhalb des Preisbandes gesenkt werden, sind Streichungen für diese Arzneispezialitäten nach § 351f Abs. 1 aus gesundheitsökonomischen Gründen bis 1. April 2022 ausgeschlossen.
-
-## § 741
-<!-- {"label":"§ 741","id":"NOR40228020","since":"2020-10-01"} -->
-
-**Beschaffung von Schutzausrüstung während der COVID-19-Pandemie**
-§ 741. (1) Die Österreichische Gesundheitskasse ist für die Dauer der durch die WHO ausgerufenen COVID-19-Pandemie verpflichtet, für die Leistungserbringung durch die Berufsgruppen im Sinne des Abs. 4 die zur Aufrechterhaltung der medizinischen Versorgung notwendigen Produkte zu beschaffen und diese den jeweiligen gesetzlichen bzw. beruflichen Interessenvertretungen zur Verteilung zur Verfügung zu stellen. Dies gilt nur, sofern nicht eine Gebietskörperschaft die Beschaffung übernimmt. Die Österreichische Gesundheitskasse kann sich hierfür der Bundesbeschaffung GmbH bedienen.
-(2) Notwendige Produkte im Sinne des Abs. 1 sind:
-- 1. Atemschutzmasken (FFP2 und FFP3 jeweils mit oder ohne Ventil);
-- 2. Einmalschürzen, Schutzmäntel (Schutzkittel) und Schutzoveralls;
-- 3. Gesamt-Gesichtsschutz (Face Shield) und Schutzbrillen;
-- 4. OP-Handschuhe, OP-Überschuhe, OP-Gesichtsmasken (Mundschutzmasken gemäß Norm EN 14683) und OP-Hauben;
-- 5. Untersuchungshandschuhe (steril und unsteril);
-- 6. Desinfektionsmittel (Fläche, Hände, Instrumente);
-- 7. Hygiene-Schutzsets.
-(3) Die Österreichische Gesundheitskasse hat bei der Beschaffung die Bedarfe der Leistungserbringer/innen zu berücksichtigen. Diese objektiven Bedarfe sind ihr von den jeweiligen gesetzlichen bzw. beruflichen Interessenvertretungen bekannt zu geben. Die Verteilung der Schutzausrüstung an die einzelnen Leistungserbringer/innen hat durch die gesetzlichen bzw. beruflichen Interessenvertretungen zu erfolgen. Für den Fall, dass die gemeldeten Bedarfe nicht zur Gänze gedeckt werden können, darf die Österreichische Gesundheitskasse eine anteilige Aufteilung der Produkte an die gesetzlichen bzw. beruflichen Interessenvertretungen vornehmen.
-(4) Die Leistungserbringer/innen sind freiberuflich oder selbständig tätige
-- 1. (Zahn-)Ärztinnen und (Zahn-)Ärzte;
-- 2. Apothekerinnen und Apotheker;
-- 3. klinische Psychologinnen und Psychologen und Gesundheitspsychologinnen und -psychologen;
-- 4. Psychotherapeutinnen und Psychotherapeuten;
-- 5. Musiktherapeutinnen und Musiktherapeuten;
-- 6. Hebammen;
-- 7. Angehörige der medizinisch-technischen Dienste nach dem MTD-Gesetz;
-- 8. Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege nach dem GuKG;
-- 9. Heilmasseurinnen und Heilmasseure;
-- 10. Hörgeräteakustiker/innen;
-- 11. Optiker/innen;
-- 12. Bandagistinnen und Bandagisten sowie Schuhmacher/innen für orthopädische Schuheinlagen;
-- 13. Personenbetreuer/innen nach dem Hausbetreuungsgesetz, BGBl. I Nr. 33/2007;
-- 14. Sozialarbeiter/innen;
-- 15. Personen nach § 3c GuKG (Persönliche Assistenz);
-- 16. Zahntechnikerinnen und Zahntechniker.
-(5) Der Bund hat der Österreichischen Gesundheitskasse die ausgewiesenen tatsächlichen Kosten für die beschafften Produkte nach Abs. 2 sowie die Kosten für die notwendige Logistik und Lagerhaltung aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen. Die Österreichischen Gesundheitskasse ist verpflichtet, dem Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz monatlich über die Beschaffungen zu berichten.
-(6) Zuzahlungen der Patientinnen und Patienten an die Leistungserbringer/innen für die Verwendung der Schutzausrüstung sind unzulässig.
-(7) Die Österreichische Gesundheitskasse ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
 
 ## § 742
 <!-- {"label":"§ 742","id":"NOR40253552","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
@@ -11871,8 +11790,7 @@ Anm. 2: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 <!-- {"label":"§ 742c","id":"NOR40253553","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
 
 **Honorar für die Abgabe von COVID-19-Heilmitteln**
-§ 742c. (1) Der Krankenversicherungsträger hat den öffentlichen Apotheken und ärztlichen Hausapotheken für die Abgabe eines vom Bund zur Verfügung gestellten und finanzierten Heilmittels zur Behandlung von COVID-19 ein pauschales Honorar in Höhe von 15 Euro zu bezahlen. Abweichend von § 30b Abs. 1 Z 4 drittletzter Satz bedarf die Verschreibung eines solchen Heilmittels nicht der ärztlichen Bewilligung des chef- und kontrollärztlichen Dienstes.
-(2) Der Krankenversicherungsträger hat den im niedergelassenen Bereich tätigen Vertragsärztinnen und Vertragsärzten, Vertragsgruppenpraxen sowie Primärversorgungseinheiten für jede Beratung einer nach diesem Bundesgesetz in der Krankenversicherung anspruchsberechtigten Person im Zusammenhang mit einem Heilmittel zur Behandlung von COVID-19 ein pauschales Honorar in Höhe von zwölf Euro zu bezahlen. Das Honorar gebührt zusätzlich zu dem aufgrund der Krankenbehandlung im Rahmen der Krankenversicherung abzurechnenden Honoraranspruch. Die Honorierung ist auf eine Beratung pro anspruchsberechtigter Person und Kalendervierteljahr begrenzt. Der Bund hat dem Krankenversicherungsträger die daraus resultierenden Aufwendungen aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen. Der Krankenversicherungsträger ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
+§ 742c. Der Krankenversicherungsträger hat den öffentlichen Apotheken und ärztlichen Hausapotheken für die Abgabe eines vom Bund zur Verfügung gestellten und finanzierten Heilmittels zur Behandlung von COVID-19 ein pauschales Honorar in Höhe von 15 Euro zu bezahlen. Abweichend von § 30b Abs. 1 Z 4 drittletzter Satz bedarf die Verschreibung eines solchen Heilmittels nicht der ärztlichen Bewilligung des chef- und kontrollärztlichen Dienstes.
 
 ## § 743
 <!-- {"label":"§ 743","id":"NOR40226703","since":"2020-10-01","amended_by":"BGBl. I Nr. 105/2020"} -->
@@ -11928,41 +11846,21 @@ Anm. 2: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert)
 (3) Wird der vom Entgelt ausgenommene Betrag für die Teilnahme an Betriebsveranstaltungen nach § 49 Abs. 3 Z 17 im Kalenderjahr 2020 nicht oder nicht zur Gänze ausgeschöpft, so ist für Dienstnehmer/innen von 1. November 2020 bis 31. Jänner 2021 der Empfang von Gutscheinen im Wert von bis zu 365 € beitragsfrei.
 (4) Abweichend von § 59 Abs. 1 dritter Satz berechnet sich der Hundertsatz der rückständigen Beiträge im Zeitraum vom 1. Juli 2021 bis zum 30. September 2022 aus dem Basiszinssatz zuzüglich zwei Prozentpunkten.
 (5) Für Versicherungsfälle der Mutterschaft, die ab dem 11. März 2020 eingetreten sind, bleiben für die Dauer der durch die WHO ausgerufenen COVID-19-Pandemie abweichend von § 162 Abs. 3 in den Fällen der Kurzarbeit nach lit. b diese Zeiten dann nicht außer Betracht, sofern dies für die Versicherte günstiger ist und dem zuständigen Krankenversicherungsträger die entsprechenden Unterlagen nach § 361 Abs. 3 vorgelegt werden. Der zum Vergleich heranzuziehende Arbeitsverdienst umfasst das Arbeitsentgelt, das während der Kurzarbeit gebührte, einschließlich der Kurzarbeitsunterstützung.
-(6) Vertragsärztinnen und Vertragsärzte, Vertragsgruppenpraxen bzw. Primärversorgungseinheiten, die im ersten, zweiten und vierten Quartal 2020 Leistungen erbracht und die vertraglich vereinbarten Ordinationstage weitgehend eingehalten haben, erhalten eine allfällige Differenz zwischen den im jeweiligen Quartal 2020 tatsächlich gebührenden Honoraren und 80% der Honorare des Vergleichszeitraumes des Vorjahres abzüglich allenfalls COVID-19-bedingten Zuschüsse, Entschädigungen und Beihilfen ausgezahlt. Der ausgezahlte Differenzbetrag ist der Österreichischen Gesundheitskasse vom Bund aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
-(7) Für Vertragspartnerinnen und Vertragspartner im Sinne des Abs. 6, die 2019 noch in keinem Vertragsverhältnis gestanden sind, gilt Abs. 6 mit der Maßgabe, dass anstelle des Honorars im individuellen Vergleichszeitraums des Vorjahres ein Durchschnittswert des Fachgebietes im jeweiligen Bundesland des Vergleichszeitraumes des Vorjahres zur Bemessung der allfälligen Differenz heranzuziehen ist.
+(Anm.: Abs. 6 und 7 aufgehoben durch Art. 4 Z 1, BGBl. I Nr. 69/2023)
 
 ## § 747
 <!-- {"label":"§ 747","id":"NOR40253554","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
 
 **Impfung gegen SARS-CoV-2 im niedergelassenen Bereich**
-§ 747. (1) Die im niedergelassenen Bereich tätigen Ärztinnen und Ärzte, Gruppenpraxen bzw. Primärversorgungseinheiten sowie die selbständigen Ambulatorien sind bis 30. Juni 2023 berechtigt, Impfungen gegen SARS-CoV-2 mit dem vom Bund zur Verfügung gestellten und finanzierten Impfstoff auf Rechnung der Österreichischen Gesundheitskasse durchzuführen.
-(2) Die Österreichische Gesundheitskasse hat für die Durchführung der Impfung sowie für die Dokumentation ein pauschales Honorar zu bezahlen. Zuzahlungen der Patientinnen und Patienten sind unzulässig. Der Bund hat der Österreichischen Gesundheitskasse die ausgewiesenen tatsächlichen Kosten für das Honorar aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
-(2a) Für den Fall, dass der nach Abs. 1 oder nach § 384 Abs. 1 GSVG, § 378 Abs. 1 BSVG beziehungsweise § 263 Abs. 1 BKUVG vom Bund zur Verfügung gestellte Impfstoff im Wege der öffentlichen Apotheken bezogen wird, hat die Österreichische Gesundheitskasse diesen für ihre Leistung ein Honorar in Höhe von fünf Euro pro Vial (Impffläschchen) zu bezahlen. Abs. 2 letzter Satz ist anzuwenden.
-(2b) Die Österreichische Gesundheitskasse hat den Leistungserbringerinnen und Leistungserbringern nach Abs. 1 sowie den öffentlichen Apotheken für einen Ausdruck aus dem Elektronischen Impfpass bzw. Ausstellung eines Impfzertifikats nach § 4e Abs. 4 Epidemiegesetz 1950 ein Honorar in Höhe von drei Euro zu bezahlen. Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat durch Verordnung nähere Bestimmungen über die Voraussetzungen für die Abrechenbarkeit der Leistung sowie die Anzahl der maximal zu honorierenden Ausdrucke je Quartal festzulegen. Diese darf rückwirkend in Kraft treten. Abs. 2 letzter Satz ist anzuwenden.
-(3) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat durch Verordnung für die Durchführung der Impfung nach Abs. 1 die Priorisierung der Zielgruppen sowie die Höhe des Honorars festzulegen. Diese Verordnung darf rückwirkend in Kraft treten.
-
-## § 748
-<!-- {"label":"§ 748","id":"NOR40231465","since":"2021-01-01","amended_by":"BGBl. I Nr. 35/2021"} -->
-
-**Übernahme der Kosten für die Softwareimplementierung des Elektronischen Impfpasses**
-§ 748. (1) Jene Ärztinnen und Ärzte, Gruppenpraxen, selbstständigen Ambulatorien, die in einem Vertragsverhältnis zu einem Krankenversicherungsträger nach diesem oder einem anderen Bundesgesetz stehen, sowie Primärversorgungseinheiten und öffentliche Apotheken erhalten die ausgewiesenen tatsächlichen Kosten, die für die Implementierung der für den Elektronischen Impfpass notwendigen Software sowie die Anschaffung eines Scanners angefallen sind, gegen entsprechenden Nachweis durch die Österreichische Gesundheitskasse ersetzt. Dies gilt auch für jene Wahlärztinnen und Wahlärzte bzw. Wahl-Gruppenpraxen, die am 31. Dezember 2020 an das e-card-System angebunden waren. Die ersetzbaren Kosten sind mit maximal 1 300 Euro begrenzt.
-(2) Der Bund hat der Österreichischen Gesundheitskasse die ausgewiesenen tatsächlichen Kosten zu ersetzen, wobei ein Betrag in Höhe von 7,1 Mio. Euro aus dem COVID19-Krisenbewältigungsfonds zu bedecken ist.
-(3) Die Österreichische Gesundheitskasse ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
+§ 747. (1) Die im niedergelassenen Bereich tätigen Ärztinnen und Ärzte, Gruppenpraxen bzw. Primärversorgungseinheiten sowie die selbständigen Ambulatorien sind berechtigt, Impfungen gegen SARS-CoV-2 mit dem vom Bund zur Verfügung gestellten und finanzierten Impfstoff auf Rechnung der Österreichischen Gesundheitskasse durchzuführen.
+(2) Die Österreichische Gesundheitskasse hat für die Durchführung der Impfung samt Aufklärung und Dokumentation ein pauschales Honorar in Höhe von 15 Euro zu bezahlen. Zuzahlungen der Patientinnen und Patienten sind unzulässig. Der Bund hat der Österreichischen Gesundheitskasse die ausgewiesenen tatsächlichen Kosten für das Honorar aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
+(3) Für den Fall, dass der nach Abs. 1 oder nach § 384 Abs. 1 GSVG, § 378 Abs. 1 BSVG beziehungsweise § 263 Abs. 1 BKUVG vom Bund zur Verfügung gestellte Impfstoff im Wege der öffentlichen Apotheken bezogen wird, hat die Österreichische Gesundheitskasse diesen für ihre Leistung ein Honorar in Höhe von fünf Euro pro Vial (Impffläschchen) zu bezahlen. Abs. 2 letzter Satz ist anzuwenden.
 
 ## § 749
 <!-- {"label":"§ 749","id":"NOR40230585","since":"2021-01-21","amended_by":"BGBl. I Nr. 22/2021"} -->
 
 **Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 22/2021**
 § 749. § 748 in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2021 tritt mit 1. Jänner 2021 in Kraft.
-
-## § 750
-<!-- {"label":"§ 750","id":"NOR40231468","since":"2021-04-01","amended_by":"BGBl. I Nr. 35/2021"} -->
-
-**Informationsschreiben Impfung gegen SARS-CoV-2**
-§ 750. (1) Der Dachverband hat die nach den Bundesgesetzen krankenversicherten Personen und deren anspruchsberechtigte Angehörige, welche am 1. März 2021 der COVID19Risikogruppe nach der COVID19RisikogruppeVerordnung, BGBl. II Nr. 203/2020, zugeordnet waren, und bis 1. April 2021 noch keine Impfung gegen SARSCoV2 erhalten haben, über ihr erhöhtes Risiko, schwer an COVID-19 zu erkranken, und die Möglichkeiten zur Inanspruchnahme der kostenlosen Impfung gegen SARSCoV2 zu informieren. Dies gilt nicht für Personen, die am 1. März 2021 das 16. Lebensjahr noch nicht vollendet hatten. Der Bund hat dem Dachverband die daraus resultierenden Aufwendungen aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
-(1a) Der Dachverband hat über Auftrag des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz die nach den Bundesgesetzen krankenversicherten Personen und deren anspruchsberechtigte Angehörige, die bis 22. November 2021 noch keine Impfung gegen SARS-CoV-2 erhalten haben, über das Risiko, schwer an COVID-19 zu erkranken, und die Möglichkeiten zur Inanspruchnahme der kostenlosen Impfung gegen SARS-CoV-2 zu informieren. Abs. 1 letzter Satz ist anzuwenden.
-(2) Zum Zweck der Ermittlung der gemäß Abs. 1 und Abs. 1a in Betracht kommenden Personen ist der Dachverband berechtigt, die im zentralen Impfregister (§ 24c GTelG 2012) gespeicherten Daten zu den COVID-19-Impfungen einmalig mit eigenen Daten zu verknüpfen (abzugleichen). Für die Verknüpfung ist das bPK-SV zu verwenden. Eine Verarbeitung dieser Daten für andere Zwecke ist unzulässig. Nach der Verarbeitung sind diese Daten umgehend zu löschen. Die ELGA GmbH als für das Impfregister Verantwortliche (§ 27 Abs. 17 GTelG 2012 iVm § 4b eHealth-Verordnung, BGBl. II Nr. 449/2020) ist verpflichtet, dem Dachverband die notwendigen Daten bereitzustellen. Bei der Protokollierung nach § 24f Abs. 5 GTelG ist ein Hinweis darauf aufzunehmen, dass die Datenverarbeitung zum Zweck der Ermittlung der gemäß Abs. 1 und Abs. 1a in Betracht kommenden Personen erfolgt ist.
-(3) Der Dachverband ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
 
 ## § 751
 <!-- {"label":"§ 751","id":"NOR40241552","since":"2021-12-31","amended_by":"BGBl. I Nr. 238/2021"} -->
@@ -12092,7 +11990,7 @@ Diese Zuständigkeit wird durch eine später erworbene zusätzliche Anspruchsber
 **Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 238/2021**
 § 761. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 238/2021 in Kraft:
 - 1. mit 1. Jänner 2022 die §§ 49 Abs. 3 Z 12 und 736 Abs. 9;
-- 2. mit dem durch Verordnung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz festgestellten Zeitpunkt § 742a samt Überschrift.
+(Anm.: Z 2 aufgehoben durch Art. 4 Z 1, BGBl. I Nr. 69/2023)
 (2) Können Einsatztage im Sinne des § 49 Abs. 3 Z 28 auf Grund der COVID-19-Krise in den Kalendermonaten November und Dezember 2021 nicht stattfinden und werden pauschale Reiseaufwandsentschädigungen weiter gewährt, so gelten diese nach § 49 Abs. 3 Z 28 nicht als Entgelt, wenn sie nach § 124b Z 381 EStG 1988 steuerfrei sind.
 (3) Wird der vom Entgelt ausgenommene Betrag für die Teilnahme an Betriebsveranstaltungen nach § 49 Abs. 3 Z 17 im Kalenderjahr 2021 nicht oder nicht zur Gänze ausgeschöpft, so ist für Dienstnehmer/innen von 1. November 2021 bis 31. Jänner 2022 der Empfang von Gutscheinen im Wert von bis zu 365 € beitragsfrei.
 
@@ -12283,6 +12181,28 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 § 783. (1) § 776 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2023 tritt rückwirkend mit 1. Jänner 2023 in Kraft.
 (2) Nachzahlungen, die auf Grund des § 776 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2023 gebühren, haben zum 30. Juni 2023 von jenem Entscheidungsträger zu erfolgen, der die Direktzahlung zum 1. März 2023 ausgezahlt hat.
 (3) § 108h Abs. 1a ist bei den Pensionsanpassungen für die Kalenderjahre 2024 und 2025 nicht anzuwenden.
+
+## § 785
+<!-- {"label":"§ 785","id":"NOR40253555","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
+
+**Übergangsbestimmung zur Beschaffung von Schutzausrüstung**
+§ 785. (1) § 741 samt Überschrift tritt mit Ablauf des 30. Juni 2023 außer Kraft.
+(2) Der Bund hat der Österreichischen Gesundheitskasse die ausgewiesenen tatsächlichen Kosten für die bis 30. Juni 2023 beschafften Produkte und für die bis 31. Dezember 2023 notwendige Logistik und Lagerhaltung aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
+(3) Die beruflichen und gesetzlichen Interessenvertretungen der Leistungserbringer/innen nach § 741 Abs. 4 in der am 30. Juni 2023 geltenden Fassung sind ab 1. Juli 2023 berechtigt, über Produkte, welche den Bedarf der Leistungserbringer/innen übersteigen, zugunsten der Bundesländer, der Bundesministerien und sonstiger Bundeseinrichtungen, der Sozialversicherungsträger oder anderer Einrichtungen unentgeltlich zu verfügen. Die Interessenvertretungen haben die Österreichische Gesundheitskasse über die getroffenen Verfügungen zu informieren.
+
+## § 786
+<!-- {"label":"§ 786","id":"NOR40253556","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
+
+**Schlussbestimmungen zu Art. 4 des Bundesgesetzes BGBl. I Nr. 69/2023**
+§ 786. (1) § 742 Abs. 1 in der Fassung der Z 2 des Bundesgesetzes BGBl. I Nr. 69/2023 tritt rückwirkend mit 5. Mai 2023 in Kraft und mit Ablauf des 30. Juni 2023 außer Kraft.
+(2) Die §§ 742 und 742c samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2023 treten mit 1. Juli 2023 in Kraft und mit Ablauf des 31. Dezember 2023 außer Kraft.
+(3) § 747 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2023 tritt mit 1. Juli 2023 in Kraft und mit Ablauf des 31. März 2024 außer Kraft.
+(4) § 735 samt Überschrift, § 742a in der Fassung des Bundesgesetzes BGBl. I Nr. 238/2021 samt Überschrift, die §§ 748 und 750 samt Überschriften sowie die §§ 736 Abs. 3 bis 8, 746 Abs. 6 und 7 und 761 Abs. 1 Z 2 treten mit Ablauf des 30. Juni 2023 außer Kraft.
+(5) Die für die Abrechnung des Kostenersatzes durch den Bund aus dem COVID-19-Krisenbewältigungsfonds nach den §§ 735, 736, 742, 742a, 742b, 742c, 746 Abs. 6 und 7, 747, 748 und 750 erforderlichen Unterlagen und Nachweise sind vom Krankenversicherungsträger dem/der Bundesminister/in für Soziales, Gesundheit, Pflege und Konsumentenschutz für die gesetzmäßigen Aufwendungen
+    - – aus den Jahren 2020 bis 2022 bis längstens 31. Dezember 2023,
+    - – aus dem Jahr 2023 bis längstens 31. Dezember 2024,
+    - – aus dem Jahr 2024 bis längstens 31. März 2025
+bei sonstigem Anspruchsverlust vorzulegen. In begründeten Fällen, insbesondere wenn die erforderlichen Unterlagen und Nachweise aus sachlichen Gründen nicht rechtzeitig beigebracht werden können, kann diese Frist auf Antrag durch den/die Bundesminister/in für Soziales, Gesundheit, Pflege und Konsumentenschutz unter Angabe einer neuen Frist verlängert werden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
