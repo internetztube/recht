@@ -243,18 +243,18 @@ ausgefolgt werden. Die Ausfolgung ist von der Behörde bzw. von der Dienststelle
 zu erlassen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40211383","since":"2019-12-01","amended_by":"BGBl. I Nr. 104/2018"} -->
+<!-- {"label":"§ 28","id":"NOR40249211","since":"2023-07-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **3. Abschnitt**
 **Elektronische Zustellung**
 **Anwendungsbereich**
 § 28. (1) Soweit die für das Verfahren geltenden Vorschriften nicht anderes bestimmen, ist eine elektronische Zustellung nach den Bestimmungen dieses Abschnitts vorzunehmen.
-(2) Die elektronische Zustellung der ordentlichen Gerichte richtet sich nach den §§ 89a ff des Gerichtsorganisationsgesetzes – GOG, RGBl. Nr. 217/1896. Im Anwendungsbereich der Bundesabgabenordnung – BAO, BGBl. Nr. 194/1961, und des Zollrechts (§ 1 Abs. 2 und im erweiterten Sinn gemäß § 2 Abs. 1 des ZollrechtsDurchführungsgesetzes – ZollRDG, BGBl. Nr. 659/1994) richtet sich die elektronische Zustellung nach der BAO und den einschlägigen zollrechtlichen Vorschriften.
+(2) Die elektronische Zustellung der ordentlichen Gerichte richtet sich nach den §§ 89a ff des Gerichtsorganisationsgesetzes – GOG, RGBl. Nr. 217/1896. Im Anwendungsbereich der Bundesabgabenordnung – BAO, BGBl. Nr. 194/1961, und des Zollrechts (§ 1 Abs. 2 und im erweiterten Sinn gemäß § 2 Abs. 1 des ZollrechtsDurchführungsgesetzes – ZollRDG, BGBl. Nr. 659/1994) richtet sich die elektronische Zustellung nach der BAO und den einschlägigen zollrechtlichen Vorschriften. Die elektronische Zustellung der Dienstbehörden und Personalstellen des Bundes erfolgt mit den Maßgaben des 2a. Abschnittes des Schlussteils des Beamten-Dienstrechtsgesetzes 1979 – BDG 1979, BGBl. Nr. 333/1979.
 (3) Die elektronische Zustellung hat über eine elektronische Zustelladresse gemäß § 37 Abs. 1 iVm. § 2 Z 5, durch unmittelbare elektronische Ausfolgung gemäß § 37a oder durch eines der folgenden Zustellsysteme zu erfolgen:
 - 1. zugelassener Zustelldienst gemäß § 30,
 - 2. Kommunikationssystem der Behörde gemäß § 37,
-- 3. elektronischer Rechtsverkehr gemäß den §§ 89a ff GOG,
-- 4. vom Bundeskanzler zur Verfügung gestellte IKT-Lösungen und IT-Verfahren für das Personalmanagement.
+- 3. elektronischer Rechtsverkehr gemäß den §§ 89a ff GOG.
+(Anm.: Z 4 aufgehoben durch Art. 24 Z 3, BGBl. I Nr. 205/2022)
 Die Auswahl des Zustellsystems obliegt dem Absender.
 (4) Elektronische Zustellungen mit Zustellnachweis sind ausschließlich durch Zustellsysteme gemäß Abs. 3 Z 1 und 3 sowie im Fall des § 37a zweiter Satz zulässig.
 
@@ -334,10 +334,10 @@ Die Behörde hat für die Erbringung der Leistungen gemäß Z 1 bis 6 ein Entgel
 (2) Der Bundesminister für Digitalisierung und Wirtschaftsstandort hat die Aufsicht über die Zustelldienste dahin auszuüben, dass diese die Gesetze und Verordnungen nicht verletzen, insbesondere ihren Aufgabenbereich nicht überschreiten und die ihnen gesetzlich obliegenden Aufgaben erfüllen. Zu diesem Zweck ist der Bundesminister für Digitalisierung und Wirtschaftsstandort berechtigt, Auskünfte einzuholen und gegebenenfalls Auflagen vorzuschreiben, wenn die ordnungsgemäße Erbringung der Leistungen sonst nicht gewährleistet ist. Die Zustelldienste haben dem Bundesminister für Digitalisierung und Wirtschaftsstandort die geforderten Auskünfte unverzüglich, spätestens jedoch binnen zwei Wochen zu erteilen.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40211387","since":"2019-12-01","amended_by":"BGBl. I Nr. 104/2018"} -->
+<!-- {"label":"§ 34","id":"NOR40249212","since":"2023-07-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Abfrage des Teilnehmerverzeichnisses und Übermittlung des zuzustellenden Dokuments**
-§ 34. (1) Die zustellende Behörde oder in ihrem Auftrag ein Zustellsystem gemäß § 28 Abs. 3 Z 1 bis 4 hat durch elektronische Abfrage des Teilnehmerverzeichnisses zu ermitteln, ob der Empfänger
+§ 34. (1) Die zustellende Behörde oder in ihrem Auftrag ein Zustellsystem gemäß § 28 Abs. 3 Z 1 bis 3 hat durch elektronische Abfrage des Teilnehmerverzeichnisses zu ermitteln, ob der Empfänger
 - 1. beim Teilnehmerverzeichnis angemeldet ist und
 - 2. die Zustellung nicht gemäß § 28b Abs. 2 zweiter Satz ausgeschlossen hat.
 Liegen diese Voraussetzungen der Z 1 und 2 vor, so sind die Informationen gemäß § 28b Abs. 1 Z 3 und 6 bis 8 der Behörde oder dem in ihrem Auftrag tätigen Zustellsystem zu übermitteln; andernfalls ist dieser oder diesem mitzuteilen, dass diese Voraussetzungen nicht vorliegen. Steht der Behörde ein vom Empfänger akzeptiertes Format zur Verfügung, so hat sie das zuzustellende Dokument in diesem Format dem in ihrem Auftrag tätigen Zustellsystem zu übermitteln.
@@ -410,11 +410,11 @@ Soweit dies erforderlich ist, hat der Bundesminister für Digitalisierung und Wi
 § 37a. Versandbereite Dokumente können dem Empfänger unmittelbar elektronisch ausgefolgt werden, wenn dieser bei der Antragstellung seine Identität und die Authentizität der Kommunikation nachgewiesen hat und die Ausfolgung in einem so engen zeitlichen Zusammenhang mit der Antragstellung steht, dass sie von diesem Nachweis umfasst ist. Wenn mit Zustellnachweis zuzustellen ist, sind die Identität und die Authentizität der Kommunikation mit der Bürgerkarte (§ 2 Z 10 E-GovG) nachzuweisen.
 
 ## § 37b
-<!-- {"label":"§ 37b","id":"NOR40211414","since":"2019-12-01","amended_by":"BGBl. I Nr. 104/2018"} -->
+<!-- {"label":"§ 37b","id":"NOR40249213","since":"2023-07-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Anzeigemodul**
 § 37b. (1) Das Anzeigemodul ermöglicht Empfängern online die Anzeige der das Dokument beschreibenden Daten von zur Abholung für sie bereitgehaltenen Dokumenten, die Verständigung darüber sowie die Abholung dieser Dokumente.
-(2) Der Betreiber des Anzeigemoduls ist gesetzlicher Auftragsverarbeiter für Zustellsysteme gemäß § 28 Abs. 3 Z 1, 2 und 4 zum Zweck der Identifikation und Authentifikation von zur Abholung berechtigten Personen. Diesen Personen darf die Anzahl ihrer gelesenen und ungelesenen Dokumente schon vor der Abholung angezeigt werden.
+(2) Der Betreiber des Anzeigemoduls ist gesetzlicher Auftragsverarbeiter für Zustellsysteme gemäß § 28 Abs. 3 Z 1 und 2 zum Zweck der Identifikation und Authentifikation von zur Abholung berechtigten Personen. Diesen Personen darf die Anzahl ihrer gelesenen und ungelesenen Dokumente schon vor der Abholung angezeigt werden.
 (3) Das Anzeigemodul hat sämtliche Daten über die Abholung durch den Empfänger zu protokollieren und an das jeweilige Zustellsystem gemäß Abs. 2 elektronisch zu übermitteln.
 (4) Der Bundesminister für Digitalisierung und Wirtschaftsstandort stellt ein Anzeigemodul mit hoher Zuverlässigkeit zur Verfügung. Dieses kann auf Internetportalen von Verantwortlichen des öffentlichen Bereichs unter der Maßgabe der Einhaltung der technischen Schnittstellen und Spezifikationen angebunden werden. Der Bundesminister für Digitalisierung und Wirtschaftsstandort hat diese Schnittstellen und Spezifikationen im Internet auf seiner Website bekannt zu geben. Das Unternehmensserviceportal und das Bürgerserviceportal gemäß § 3 des Unternehmensserviceportalgesetzes – USPG, BGBl. I Nr. 52/2009, haben das Anzeigemodul einzubinden. Der Bundesminister für Digitalisierung und Wirtschaftsstandort kann durch Verordnung Kriterien zur Einbindung oder Anbindung des Anzeigemoduls bei weiteren Portalen festlegen.
 (5) Die Leistungen des Anzeigemoduls (Abs. 1) sind so zu erbringen, dass für Menschen mit Behinderung ein barrierefreier Zugang zu dieser Leistung nach dem jeweiligen Stand der Technik gewährleistet ist.
