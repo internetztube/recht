@@ -139,15 +139,15 @@ alle Auskünfte über die von ihnen gesetzten Maßnahmen zu erteilen.
 einschließlich diagnostischer und therapeutischer Verrichtungen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40241461","since":"2022-01-01","amended_by":"BGBl. I Nr. 136/2020"} -->
+<!-- {"label":"§ 9","id":"NOR40253490","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
 
 **Rettungssanitäter**
 § 9. (1) Der Tätigkeitsbereich des Rettungssanitäters umfasst:
 - 1. die selbständige und eigenverantwortliche Versorgung und Betreuung kranker, verletzter und sonstiger hilfsbedürftiger Personen, die medizinisch indizierter Betreuung bedürfen, vor und während des Transports, einschließlich der fachgerechten Aufrechterhaltung und Beendigung liegender Infusionen nach ärztlicher Anordnung sowie der Blutentnahme aus der Kapillare zur Notfalldiagnostik,
 - 2. die Übernahme sowie die Übergabe des Patienten oder der betreuten Person im Zusammenhang mit einem Transport,
 - 3. Hilfestellung bei auftretenden Akutsituationen einschließlich der Verabreichung von Sauerstoff,
-- 3a. Durchführung von Abstrichen aus Nase und Rachen einschließlich Durchführung von Point-of-Care-Covid-19-Antigen-Tests zu diagnostischen Zwecken im Kontext insbesondere einer Pandemie,
-- 3b. Blutentnahme aus der Kapillare zur Bestimmung von Antikörpern im Kontext einer Pandemie,
+- 3a. Durchführung von Abstrichen aus Nase und Rachen einschließlich Durchführung von Point-of-Care-Tests zu diagnostischen Zwecken,
+- 3b. Blutentnahme aus der Kapillare zur Bestimmung von Antikörpern,
 - 4. eine qualifizierte Durchführung von lebensrettenden Sofortmaßnahmen sowie
 - 5. die sanitätsdienstliche Durchführung von Sondertransporten.
 (2) Lebensrettende Sofortmaßnahmen im Sinne des Abs. 1 Z 4 sind insbesondere
@@ -155,9 +155,7 @@ einschließlich diagnostischer und therapeutischer Verrichtungen.
 - 2. die Defibrillation mit halbautomatischen Geräten,
 - 3. die Herstellung der Transportfähigkeit sowie die sanitätsdienstliche Durchführung des Transports,
 solange und soweit ein zur selbständigen Berufsausübung berechtigter Arzt nicht zur Verfügung steht. Eine unverzügliche Anforderung des Notarztes ist zu veranlassen.
-(3) Rettungssanitäter sind im Rahmen der Bekämpfung der Ausbreitung des Erregers SARS-CoV-2 (COVID-19) berechtigt, in strukturierten Einrichtungen Impfungen gegen den Erreger SARS-CoV-2 (COVID-19) an Erwachsenen unter folgenden Voraussetzungen durchzuführen:
-- 1. Vor der Aufnahme dieser Tätigkeit hat eine theoretische und praktische Schulung durch den verantwortlichen Arzt der jeweiligen Einrichtung gemäß § 23 Abs. 1 zu erfolgen, der eine Bestätigung über das Vorliegen der erforderlichen Kenntnisse und Fertigkeiten auszustellen hat.
-- 2. Die Durchführung erfolgt auf ärztliche Anordnung und unter ärztlicher Aufsicht.
+(Anm.: Abs. 3 aufgehoben durch Art. 12 Z 3, BGBl. I Nr. 69/2023)
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40027451","since":"2002-07-01"} -->
@@ -891,7 +889,7 @@ vor In-Kraft-Treten dieses Bundesgesetzes erfolgreich absolviert wurden, sind au
 § 63. Von Einrichtungen gemäß § 23 Abs. 1 an Sanitäter im Sinne dieses Bundesgesetzes ausgestellte Ausweise gelten als Berufs- bzw. Tätigkeitsausweis im Sinne des § 24 bis zum Ablauf des 31. Dezember 2010.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40244602","since":"2022-06-11","amended_by":"BGBl. I Nr. 82/2022"} -->
+<!-- {"label":"§ 64","id":"NOR40253491","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
 
 **5. Hauptstück**
 **In-Kraft-Treten und Vollziehung**
@@ -907,6 +905,7 @@ vor In-Kraft-Treten dieses Bundesgesetzes erfolgreich absolviert wurden, sind au
 (9) § 26 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 gilt nur im Rahmen der Bekämpfung der Ausbreitung des Erregers SARS-CoV-2 (COVID-19). Berechtigungen auf Grund dieser Bestimmung bestehen noch weiter, längstens bis zum Ablauf des 31. März 2021. In die Fristen zur Aufrechterhaltung der Berufs- und Tätigkeitsberechtigungen wird der Zeitraum von 22. März 2020 bis 21. März 2021 nicht eingerechnet.
 (10) § 14 Abs. 4 und § 43 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020, § 9 Abs. 1 Z 3b in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2020 und § 9 Abs. 1 Z 3a und Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2020 gelten nur im Rahmen der Bekämpfung der Ausbreitung des Erregers SARS-CoV-2 (COVID-19); Berechtigungen auf Grund dieser Bestimmungen bestehen noch weiter, längstens bis zum Ablauf des 31. Dezember 2021.
 (11) § 9 Abs. 1 Z 3b in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2020 und § 9 Abs. 1 Z 3a und Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2020 gelten nur im Rahmen der Bekämpfung der Ausbreitung des Erregers SARS-CoV-2 (COVID-19) und treten mit 1. Jänner 2022 in Kraft und mit Ablauf des 31. Dezember 2023 außer Kraft.
+(12) § 9 Abs. 1 Z 3a und 3b in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2023 tritt mit 1. Juli 2023 in Kraft. Gleichzeitig tritt § 9 Abs. 3 außer Kraft.
 
 ## § 65
 <!-- {"label":"§ 65","id":"NOR40027506","since":"2002-07-01"} -->
