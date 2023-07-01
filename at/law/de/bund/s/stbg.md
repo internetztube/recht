@@ -314,9 +314,9 @@ die Staatsbürgerschaft verliehen wird.
 „Ich gelobe, dass ich der Republik Österreich als getreuer Staatsbürger angehören, ihre Gesetze stets gewissenhaft beachten und alles unterlassen werde, was den Interessen und dem Ansehen der Republik abträglich sein könnte und bekenne mich zu den Grundwerten eines europäischen demokratischen Staates und seiner Gesellschaft.“
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40222656","since":"2020-04-05","amended_by":"BGBl. I Nr. 24/2020"} -->
+<!-- {"label":"§ 22","id":"NOR40222658","since":"2023-07-01","amended_by":"BGBl. I Nr. 24/2020"} -->
 
-§ 22. (1) Hat der Fremde seinen Hauptwohnsitz im Gebiet der Republik, so ist das Gelöbnis mündlich vor der nach § 39 zuständigen Behörde abzulegen. Diese kann jedoch die Bezirksverwaltungsbehörde, in deren Bereich der Fremde seinen Hauptwohnsitz hat, zur Entgegennahme des Gelöbnisses ermächtigen. Solange aufgrund von Maßnahmen, die zur Verhinderung der Verbreitung von COVID-19 getroffen werden, die Bewegungsfreiheit oder der zwischenmenschliche Kontakt eingeschränkt ist, hat der Fremde das Gelöbnis nach Aufforderung durch die nach § 39 zuständige Behörde schriftlich an diese zu übermitteln.
+§ 22. (1) Hat der Fremde seinen Hauptwohnsitz im Gebiet der Republik, so ist das Gelöbnis mündlich vor der nach § 39 zuständigen Behörde abzulegen. Diese kann jedoch die Bezirksverwaltungsbehörde, in deren Bereich der Fremde seinen Hauptwohnsitz hat, zur Entgegennahme des Gelöbnisses ermächtigen.
 (2) Hat der Fremde seinen Hauptwohnsitz im Ausland, so ist das Gelöbnis mündlich vor der österreichischen Vertretungsbehörde abzulegen, die von der nach § 39 zuständigen Behörde um die Entgegennahme des Gelöbnisses ersucht worden ist. Dies gilt nicht, wenn es dem Fremden wegen der Entfernung seines Wohnsitzes oder aus anderen wichtigen Gründen nicht zugemutet werden kann, sich zur Ablegung des Gelöbnisses bei der österreichischen Vertretungsbehörde einzufinden.
 (3) Hat der Fremde überhaupt keinen Hauptwohnsitz oder ist auf ihn Abs. 2 zweiter Satz anzuwenden, so ist das Gelöbnis schriftlich der nach § 39 zuständigen Behörde zu übermitteln, sofern sich der Fremde nicht selbst zur mündlichen Ablegung des Gelöbnisses bei dieser Behörde einfindet.
 (4) Wird das Gelöbnis mündlich abgelegt, so ist hierüber eine Niederschrift aufzunehmen.
