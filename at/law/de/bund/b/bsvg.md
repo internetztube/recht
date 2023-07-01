@@ -4808,7 +4808,7 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 (4) Personen, die nach den §§ 262 Abs. 3 und 277 Abs. 5 am 30. September 2004 von der Krankenversicherung ausgenommen sind, bleiben ab 1. Oktober 2004 nur dann weiterhin ausgenommen, sofern die für den Betrieb maßgebliche Beitragsgrundlage den Betrag von 1 015 € nicht übersteigt. Hiebei ist für die Beurteilung der die Pflichtversicherung auslösenden Bewirtschaftungsverhältnisse jener Sachverhalt maßgeblich, der am 30. Mai 2004 bestanden hat.
 
 ## § 295
-<!-- {"label":"§ 295","id":"NOR40196074","since":"2017-07-01","amended_by":"BGBl. I Nr. 125/2017"} -->
+<!-- {"label":"§ 295","id":"NOR40251095","since":"2023-07-01","amended_by":"BGBl. I Nr. 11/2023"} -->
 
 **Schlussbestimmungen zu Art. 5 des Bundesgesetzes BGBl. I Nr. 142/2004 (28. Novelle)**
 § 295. (1) Es treten in Kraft:
@@ -4825,7 +4825,17 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
 (6a) § 31 Abs. 2 in der bis zum Ablauf des 31. Dezember 2004 geltenden Fassung bleibt für Geschäftsjahre, die vor dem 1. Jänner 2005 liegen, weiterhin anwendbar.
 (7) Abweichend von § 107 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2004 sind nach dem 31. Dezember 2004 gelegene Monate des Besuches einer Bildungseinrichtung nach dieser Bestimmung weiterhin als Versicherungsmonate für die Erfüllung der Wartezeit für Leistungen aus dem Versicherungsfall des Todes zu berücksichtigen.
 (8) § 118b Abs. 1 und 2 in der am 31. Dezember 2004 geltenden Fassung ist weiterhin auf Beiträge anzuwenden, die für Beitragszeiträume vor dem 1. Jänner 2005 entrichtet wurden.
-(9) Abweichend von § 121 Abs. 1 in der am 31. Dezember 2004 geltenden Fassung bestimmt sich das Anfallsalter für weibliche Versicherte, die das 60. Lebensjahr am oder nach dem 1. Jänner 2024 vollenden, nach § 3 des Bundesverfassungsgesetzes über unterschiedliche Altersgrenzen von männlichen und weiblichen Sozialversicherten, BGBl. Nr. 832/1992.
+(9) Abweichend von § 121 Abs. 1 in der am 31. Dezember 2004 geltenden Fassung bestimmt sich das Anfallsalter für weibliche Versicherte, die das 60. Lebensjahr am oder nach dem 1. Jänner 2024 vollenden, nach § 3 des Bundesverfassungsgesetzes über unterschiedliche Altersgrenzen von männlichen und weiblichen Sozialversicherten, BGBl. Nr. 832/1992. Es ist das in der rechten Spalte genannte vollendete Lebensjahr, wenn die Versicherte in dem in der linken Spalte genannten Zeitraum geboren ist:
+| 1. Jänner 1964 bis 30. Juni 1964 | 60,5. Lebensjahr |
+| 1. Juli 1964 bis 31. Dezember 1964 | 61. Lebensjahr |
+| 1. Jänner 1965 bis 30. Juni 1965 | 61,5. Lebensjahr |
+| 1. Juli 1965 bis 31. Dezember 1965 | 62. Lebensjahr |
+| 1. Jänner 1966 bis 30. Juni 1966 | 62,5. Lebensjahr |
+| 1. Juli 1966 bis 31. Dezember 1966 | 63. Lebensjahr |
+| 1. Jänner 1967 bis 30. Juni 1967 | 63,5. Lebensjahr |
+| 1. Juli 1967 bis 31. Dezember 1967 | 64. Lebensjahr |
+| 1. Jänner 1968 bis 30. Juni 1968 | 64,5. Lebensjahr |
+| nach dem 30. Juni 1968 | 65. Lebensjahr |
 (Anm.: Abs. 10 aufgehoben durch VfGH, BGBl. I Nr. 110/2006)
 (11) § 287 Abs. 12 erster Satz ist auch auf männliche Versicherte, die nach dem 31. Dezember 1953 geboren sind, und auf weibliche Versicherte, die nach dem 31. Dezember 1958 geboren sind, so anzuwenden, dass
 - 1. bei männlichen Versicherten an die Stelle des 738. Lebensmonates nicht das 60. Lebensjahr, sondern das 62. Lebensjahr tritt;
@@ -4833,11 +4843,11 @@ Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen. Pers
   - a) 1. Jänner 1959 bis 31. Dezember 1959 57. Lebensjahr;
   - b) 1. Jänner 1960 bis 31. Dezember 1960 58. Lebensjahr;
   - c) 1. Jänner 1961 bis 31. Dezember 1961 59. Lebensjahr;
-  - d) 1. Jänner 1962 bis 1. Dezember 1963 60. Lebensjahr;
-  - e) 2. Dezember 1963 bis 1. Juni 1964 60,5. Lebensjahr;
-  - f) 2. Juni 1964 bis 1. Dezember 1964 61. Lebensjahr;
-  - g) 2. Dezember 1964 bis 1. Juni 1965 61,5. Lebensjahr;
-  - h) ab 2. Juni 1965 62. Lebensjahr;
+  - d) 1. Jänner 1962 bis 31. Dezember 1963 60. Lebensjahr;
+  - e) 1. Jänner 1964 bis 30. Juni 1964 60,5. Lebensjahr;
+  - f) 1. Juli 1964 bis 31. Dezember 1964 61. Lebensjahr;
+  - g) 1.Jänner 1965 bis 30. Juni 1965 61,5. Lebensjahr;
+  - h) ab 1. Juli 1965 62. Lebensjahr;
 - 3. bei weiblichen Versicherten statt 480 Beitragsmonaten
   - – bei Personen nach Z 2 lit. a 504 Beitragsmonate,
   - – bei Personen nach Z 2 lit. b 516 Beitragsmonate,
@@ -5554,7 +5564,7 @@ Beträgt das Gesamtpensionseinkommen mehr als 4 980 € monatlich, so findet kei
 § 371. Die §§ 2 Abs. 2, 3 Abs. 2, 20 Abs. 1 und 3, 23 Abs. 5, 30 Abs. 4, 33 Abs. 1, 108 und 182 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 treten mit 1. Juli 2020 in Kraft.
 
 ## § 372
-<!-- {"label":"§ 372","id":"NOR40235418","since":"2021-07-01","amended_by":"BGBl. I Nr. 114/2021"} -->
+<!-- {"label":"§ 372","id":"NOR40253557","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
 
 **Schlussbestimmungen zu Art. 3 des Bundesgesetzes BGBl. I Nr. 31/2020**
 § 372. (1) Kann ein Antrag auf Leistungen aus dem Versicherungsfall der Erwerbsunfähigkeit mangels Begutachtung auf Grund bestehender Einschränkungen im Zusammenhang mit der COVID-19-Pandemie seitens des Pensionsversicherungsträgers bzw. ein entsprechendes Verfahren vor den Arbeits- und Sozialgerichten derzeit nicht entschieden werden, ist dem Leistungsbezieher/der Leistungsbezieherin die zuletzt bezogene, zeitlich befristete Leistung aus der Kranken- oder Pensionsversicherung weiter zu gewähren. Der Weiterbezug der bisherigen Leistung kann für die Dauer der COVID-19-Pandemie bis längstens 31. Mai 2020 erfolgen. Dauert die COVID-19-Krisensituation über den 31. Mai 2020 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung den Zeitraum längstens bis zum 31. Dezember 2020 verlängern. (Anm. 1)
@@ -5576,7 +5586,7 @@ Anm. 2: Art. 3 Z 5 der Novelle BGBl. I Nr. 28/2021 lautet: „Im § 372 Abs. 2 b
 (4) In Fällen, in denen durch die Absenkung des Prozentsatzes nach § 140 Abs. 7 von 13% auf 10% durch das Bundesgesetz BGBl. I Nr. 73/2020 ein Anspruch auf Ausgleichszulage entsteht, gebührt diese abweichend von § 144 Abs. 2 mit Erfüllung der Voraussetzungen, frühestens ab 1. Jänner 2020, wenn der Antrag auf Ausgleichszulage im Jahr 2020 gestellt wird.
 
 ## § 374
-<!-- {"label":"§ 374","id":"NOR40253558","since":"2023-05-05","amended_by":"BGBl. I Nr. 69/2023"} -->
+<!-- {"label":"§ 374","id":"NOR40253563","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
 
 **COVID19-Test im niedergelassenen Bereich**
 § 374. (1) Die im niedergelassenen Bereich tätigen Vertragsärztinnen und Vertragsärzte bzw. Vertragsgruppenpraxen sowie die selbständigen Vertragsambulatorien für Labormedizin sind unter den in der Verordnung nach Abs. 3 genannten Voraussetzungen berechtigt, Tests für den Nachweis des Vorliegens einer Infektion mit SARS-CoV-2 (COVID-19-Test) durchzuführen.
@@ -5584,7 +5594,7 @@ Anm. 2: Art. 3 Z 5 der Novelle BGBl. I Nr. 28/2021 lautet: „Im § 372 Abs. 2 b
 (3) Nähere Bestimmungen über die Durchführung von COVID-19-Tests im genannten Bereich, insbesondere über die konkreten Voraussetzungen, die Art der Tests, sowie die Höhe der Honorare für die erbrachten Leistungen nach Abs. 2 sind durch Verordnung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz festzulegen.
 
 ## § 374a
-<!-- {"label":"§ 374a","id":"NOR40247802","since":"2022-09-01","amended_by":"BGBl. I Nr. 178/2022"} -->
+<!-- {"label":"§ 374a","id":"NOR40231472","since":"2021-02-08","amended_by":"BGBl. I Nr. 36/2021"} -->
 
 **COVID-19-Tests von asymptomatischen Personen**
 § 374a. (1) Die im niedergelassenen Bereich tätigen Vertragsärztinnen und Vertragsärzte, Vertragsgruppenpraxen bzw. Primärversorgungseinheiten und Vertragsambulatorien sind berechtigt, Tests für den Nachweis des Vorliegens einer Infektion mit SARS-CoV2 (COVID-19-Test) an folgenden nach diesem Bundesgesetz krankenversicherten Personen und anspruchsberechtigten Angehörigen durchzuführen, wenn diese keine Symptome aufweisen, die eine Infektion mit SARS-CoV-2 vermuten lassen:
@@ -5597,7 +5607,7 @@ Anm. 2: Art. 3 Z 5 der Novelle BGBl. I Nr. 28/2021 lautet: „Im § 372 Abs. 2 b
 (4) Die Sozialversicherungsanstalt ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
 
 ## § 374b
-<!-- {"label":"§ 374b","id":"NOR40243327","since":"2022-04-09","amended_by":"BGBl. I Nr. 41/2022"} -->
+<!-- {"label":"§ 374b","id":"NOR40231473","since":"2021-02-27","amended_by":"BGBl. I Nr. 36/2021"} -->
 
 **SARS-CoV-2-Antigentests zur Eigenanwendung**
 § 374b. (1) Die öffentlichen Apotheken sind für die Dauer der durch die WHO ausgerufenen COVID-19-Pandemie berechtigt, auf Rechnung der Sozialversicherungsanstalt SARS-CoV-2-Antigentests zur Eigenanwendung an bezugsberechtigte Personen abzugeben.
@@ -5606,7 +5616,7 @@ Anm. 2: Art. 3 Z 5 der Novelle BGBl. I Nr. 28/2021 lautet: „Im § 372 Abs. 2 b
 (4) Die Sozialversicherungsanstalt ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
 
 ## § 374c
-<!-- {"label":"§ 374c","id":"NOR40247801","since":"2022-09-01","amended_by":"BGBl. I Nr. 178/2022"} -->
+<!-- {"label":"§ 374c","id":"NOR40253560","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
 
 **Honorar für die Abgabe von COVID-19-Heilmitteln**
 § 374c. (1) Die Sozialversicherungsanstalt hat den öffentlichen Apotheken und ärztlichen Hausapotheken für die Abgabe eines vom Bund zur Verfügung gestellten und finanzierten Heilmittels zur Behandlung von COVID-19 ein pauschales Honorar in Höhe von 15 Euro zu bezahlen. Abweichend von § 30b Abs. 1 Z 4 drittletzter Satz ASVG bedarf die Verschreibung eines solchen Heilmittels nicht der ärztlichen Bewilligung des chef- und kontrollärztlichen Dienstes.
@@ -5650,7 +5660,7 @@ Anm. 2: Art. 3 Z 5 der Novelle BGBl. I Nr. 28/2021 lautet: „Im § 372 Abs. 2 b
 (5) § 135a in der Fassung des Bundesgesetzes BGBl. I Nr. 28/2021 ist auf Pensionen anzuwenden, deren Stichtag nach dem 31. Dezember 2021 liegt.
 
 ## § 378
-<!-- {"label":"§ 378","id":"NOR40250314","since":"2022-12-30","amended_by":"BGBl. I Nr. 206/2022"} -->
+<!-- {"label":"§ 378","id":"NOR40253561","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
 
 **Impfung gegen SARS-CoV-2 im niedergelassenen Bereich**
 § 378. (1) Die im niedergelassenen Bereich tätigen Ärztinnen und Ärzte, Gruppenpraxen bzw. Primärversorgungseinheiten sowie die selbständigen Ambulatorien sind bis 30. Juni 2023 berechtigt, Impfungen gegen SARS-CoV-2 mit dem vom Bund zur Verfügung gestellten und finanzierten Impfstoff auf Rechnung der Sozialversicherungsanstalt durchzuführen.
