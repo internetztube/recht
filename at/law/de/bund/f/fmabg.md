@@ -21,7 +21,7 @@ language_status: "official"
 (3) Die Bestimmungen der Gewerbeordnung 1994 – GewO 1994, BGBl. Nr. 194/1994, sind auf die FMA nicht anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40249863","since":"2023-02-01","amended_by":"BGBl. I Nr. 237/2022"} -->
+<!-- {"label":"§ 2","id":"NOR40253107","since":"2023-07-01","amended_by":"BGBl. I Nr. 63/2023"} -->
 
 § 2. (1) Zur Bankenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
 - 1. im Bankwesengesetz – BWG, BGBl. Nr. 532/1993 Art. I,
@@ -78,6 +78,7 @@ geregelt und der FMA zugewiesen sind.
 - 17. im STS-VVG,
 - 18. im Schwarmfinanzierung-Vollzugsgesetz, BGBl. I Nr. 225/2021,
 - 19. im PEPP-Vollzugsgesetz,
+- 20. im DLTVerordnung-Vollzugsgesetz – DLTVVG, BGBl. I Nr. 63/2023,
 - 23. im Wertpapierfirmengesetz – WPFG, BGBl. I Nr. 237/2022,
 geregelt und der FMA zugewiesen sind.
 (4) Zur Pensionskassenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
