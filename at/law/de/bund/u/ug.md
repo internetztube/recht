@@ -206,12 +206,12 @@ Der Teilbetrag umfasst die Beträge für die von den Universitäten genutzten Ge
 (4) Zur Sicherstellung der Umsetzung der Maßnahmen zur sozialen Dimension in der Lehre sowie zur Einbeziehung von unterrepräsentierten Gruppen in die Hochschulbildung gemäß § 13 Abs. 2 Z 1 lit. g kann die Bundesministerin oder der Bundesminister bis zu 0,5 vH des Globalbudgets einbehalten. Der einbehaltene Betrag wird bei Nachweis der Umsetzung der in der Leistungsvereinbarung vereinbarten Maßnahmen ausbezahlt.
 
 ## § 12b
-<!-- {"label":"§ 12b","id":"NOR40200470","since":"2018-02-01","amended_by":"BGBl. I Nr. 8/2018"} -->
+<!-- {"label":"§ 12b","id":"NOR40252836","since":"2023-07-01","amended_by":"BGBl. I Nr. 52/2023"} -->
 
 **Gesamtösterreichischer Universitätsentwicklungsplan**
 § 12b. (1) Die Entwicklungsplanung für das öffentliche Universitätswesen ist eine Aufgabe, die von der Bundesministerin oder dem Bundesminister und von den Universitäten in der Gesamtverantwortung des Bundes gemeinsam wahrgenommen wird. Hierbei dient der gesamtösterreichische Universitätsentwicklungsplan als Planungsinstrument für die Entwicklung eines überregional abgestimmten und regional ausgewogenen Leistungsangebots, einer für das österreichische Wissenschaftssystem adäquaten und ausgewogenen Fächervielfalt, der Lenkung von Studienangebot bzw. Studiennachfrage, der Auslastung der Kapazitäten sowie der Forschung. Dabei werden auf allen Stufen des Entwicklungsprozesses die Belange der Universitäten, insbesondere die universitätseigenen Entwicklungspläne, berücksichtigt („Gegenstromprinzip“).
 (2) Die Entwicklungspläne der Universitäten gemäß § 13b haben sich inhaltlich an den Zielsetzungen des gesamtösterreichischen Universitätsentwicklungsplans zu orientieren.
-(3) Der gesamtösterreichische Universitätsentwicklungsplan wird nach vorheriger Anhörung des Wissenschaftsrats bis spätestens Ende des ersten Jahres jeder Leistungsvereinbarungsperiode für die zwei kommenden Leistungsvereinbarungsperioden erstellt und bis spätestens 31. Oktober des zweiten Jahres jeder Leistungsvereinbarungsperiode, insbesondere hinsichtlich der Statistiken zu Entwicklungen und Prognosen in der Lehre, Forschung bzw. Entwicklung und Erschließung der Künste sowie zum Universitätspersonal, aktualisiert.
+(3) Der gesamtösterreichische Universitätsentwicklungsplan wird bis spätestens Ende des ersten Jahres jeder Leistungsvereinbarungsperiode für die zwei kommenden Leistungsvereinbarungsperioden erstellt und bis spätestens 31. Oktober des zweiten Jahres jeder Leistungsvereinbarungsperiode, insbesondere hinsichtlich der Statistiken zu Entwicklungen und Prognosen in der Lehre, Forschung bzw. Entwicklung und Erschließung der Künste sowie zum Universitätspersonal, aktualisiert.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40232309","since":"2021-10-01","amended_by":"BGBl. I Nr. 93/2021"} -->
@@ -2209,38 +2209,6 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 (7) Ebenfalls in den gesamtösterreichischen Bauleitplan aufzunehmen sind gemäß Abs. 1 vereinbarte Immobilienprojekte, die von der Universität zur Gänze eigenfinanziert werden.
 (8) Nicht in den gesamtösterreichischen Bauleitplan aufzunehmen sind Projekte, die in Hinblick auf die wirtschaftliche Leistungsfähigkeit der jeweiligen Universität von geringer wirtschaftlicher Bedeutung sind. Für diese Projekte ist zwischen der Bundesministerin oder dem Bundesminister und der betreffenden Universität eine pauschale Obergrenze im Rahmen der Leistungsvereinbarung festzulegen. Diese Projekte sind jedenfalls von der Universität aus dem laufenden Globalbudget einschließlich der Drittmittel zu bedecken.
 (9) Die Bundesministerin oder der Bundesminister kann das Verfahren für universitäre Immobilienprojekte im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen durch Verordnung regeln, wobei insbesondere Regelungen über die einzelnen Verfahrensschritte, die in der Projektbeschreibung anzuwendenden Berechnungsgrundlagen, die Aufnahme in die regionalen Bauleitpläne, die Erstellung eines Raum- und Funktionsprogrammes, die Planungsfreigabe, die Baufreigabe, die Berichtspflichten der betreffenden Universität sowie Maßnahmen bei Nichteinhaltung getroffen werden können. Die Bundesministerin oder der Bundesminister kann für Immobilienprojekte, deren Kosten zur Gänze von Dritten bedeckt werden, Ausnahmen von dieser Vorgehensweise genehmigen.
-
-## § 119
-<!-- {"label":"§ 119","id":"NOR40202297","since":"2018-05-25"} -->
-
-**VII. Teil**
-**Wissenschaftsrat**
-§ 119. (1) Der Wissenschaftsrat ist eine Einrichtung des Bundes. Er unterliegt der Aufsicht durch die Bundesministerin oder den Bundesminister gemäß § 45.
-(2) Die Aufgaben des Wissenschaftsrats sind:
-- 1. Beratung der Bundesministerin oder des Bundesministers, der gesetzgebenden Körperschaften und der Universitäten in den Angelegenheiten der Universitäten und in Fragen der Wissenschaftspolitik und der Kunst;
-- 2. Beobachtung und Analyse des österreichischen Universitäts- und Wissenschaftssystems unter Bedachtnahme auf europäische und internationale Entwicklungen sowie Erarbeitung von Vorschlägen zu dessen Weiterentwicklung.
-(3) Die Beschlüsse, Stellungnahmen und Empfehlungen des Wissenschaftsrats sind zu veröffentlichen, wobei personenbezogene Daten (Art. 4 Nr. 1 DSGVO) nur veröffentlicht werden dürfen, wenn:
-- 1. die betroffenen Personen eingewilligt haben oder
-- 2. die betroffenen Personen eine öffentliche Funktion ausüben.
-(4) Der Wissenschaftsrat hat dem Nationalrat ab 2004 zumindest alle drei Jahre im Wege der Bundesministerin oder des Bundesministers einen Tätigkeitsbericht vorzulegen. Dieser Bericht hat auch Empfehlungen über die Grundausrichtung der Leistungsvereinbarungen mit den Universitäten unter Bedachtnahme auf die Standortentwicklung zu enthalten.
-(5) Der Wissenschaftsrat besteht aus zwölf Mitgliedern aus unterschiedlichen Bereichen der Gesellschaft, insbesondere der Wissenschaft und der Kunst, die von der Bundesregierung auf Vorschlag der Bundesministerin oder des Bundesministers bestellt werden. Der Wissenschaftsrat erstattet der Bundesministerin oder dem Bundesminister Vorschläge für die Nominierung der Mitglieder. Dabei sind Frauen in entsprechender Anzahl zu berücksichtigen.
-(6) Von der Mitgliedschaft im Wissenschaftsrat ausgeschlossen sind:
-- 1. akademische Funktionärinnen und Funktionäre der Universitäten gemäß § 6 Abs. 1, der Pädagogischen Hochschulen gemäß § 1 Abs. 1 und 2 HG sowie der in Österreich gemäß §§ 23 und 24 HS-QSG akkreditierten Fachhochschul-Einrichtungen, Fachhochschul-Studiengängen und Privatuniversitäten;
-- 2. Mitarbeiterinnen und Mitarbeiter der für die Universitäten und Pädagogischen Hochschulen zuständigen Bundesministerien sowie
-- 3. Mitglieder der Bundesregierung oder einer Landesregierung, Mitglieder des Nationalrats, des Bundesrats oder sonst eines allgemeinen Vertretungskörpers, Funktionäre einer politischen Partei sowie Personen, die eine dieser Funktionen in den letzten vier Jahren ausgeübt haben.
-(Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 81/2009)
-(8) Die Funktionsperiode der Mitglieder des Wissenschaftsrats ist von der Bundesregierung anlässlich der Bestellung mit drei oder sechs Jahren festzusetzen und beginnt mit der Bestellung. Eine einmalige Wiederbestellung ist zulässig. Bei vorzeitigem Ausscheiden eines Mitglieds des Wissenschaftsrats ist für den Rest der Funktionsperiode des ausgeschiedenen Mitglieds ein neues Mitglied zu bestellen.
-(9) Die Mitgliedschaft im Wissenschaftsrat endet
-- 1. durch Ablauf der Funktionsperiode,
-- 2. durch Verzicht,
-- 3. durch Abberufung,
-- 4. durch Tod.
-(10) Die Bundesministerin oder der Bundesminister beruft die konstituierende Sitzung des Wissenschaftsrats ein. Die oder der Vorsitzende wird aus dem Kreis der Mitglieder mit Stimmenmehrheit gewählt. Der Wissenschaftsrat gibt sich eine Geschäftsordnung.
-(11) Die Bundesregierung kann ein Mitglied des Wissenschaftsrats auf Antrag der Bundesministerin oder des Bundesministers oder auf Antrag der Mehrheit der Mitglieder des Wissenschaftsrats wegen einer schweren Pflichtverletzung, einer strafgerichtlichen Verurteilung oder wegen mangelnder gesundheitlicher Eignung mit Bescheid von seiner Funktion abberufen.
-(12) Der Wissenschaftsrat ist beschlussfähig, wenn wenigstens die Hälfte der Mitglieder persönlich anwesend ist. Stimmübertragungen sind unzulässig.
-(13) Der Wissenschaftsrat ist berechtigt, in- und ausländische Expertinnen und Experten zu den Sitzungen einzuladen und Arbeitsgruppen einzurichten.
-(14) Die Mitglieder des Wissenschaftsrats erhalten für ihre Tätigkeit eine Vergütung, die von der Bundesministerin oder vom Bundesminister festzusetzen ist.
-(15) Die Bundesministerin oder der Bundesminister hat dem Wissenschaftsrat die zur Erfüllung seiner Aufgaben erforderliche räumliche, technische und personelle Ausstattung zur Verfügung zu stellen.
 
 ## § 120
 <!-- {"label":"§ 120","id":"NOR40034014","since":"2002-08-10"} -->
