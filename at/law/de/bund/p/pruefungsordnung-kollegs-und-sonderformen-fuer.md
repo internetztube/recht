@@ -30,14 +30,15 @@ language_status: "official"
 und regelt die Durchführung der abschließenden Prüfung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40191014","since":"2016-09-01"} -->
+<!-- {"label":"§ 2","id":"NOR40253888","since":"2023-07-01","amended_by":"BGBl. II Nr. 207/2023"} -->
 
 **Formen und Umfang der abschließenden Prüfung**
 § 2. (1) Die abschließende Prüfung erfolgt
 - 1. an den als Sonderform für Berufstätige geführten berufsbildenden höheren Schulen (§ 1 Z 2) und den Aufbaulehrgängen für Berufstätige an berufsbildenden höheren Schulen (§ 1 Z 5) in Form einer Reife- und Diplomprüfung,
 - 2. an den Kollegs an berufsbildenden höheren Schulen (§ 1 Z 3), den Kollegs für Berufstätige an berufsbildenden höheren Schulen (§ 1 Z 4) sowie den Lehrgängen für Berufstätige an Bildungsanstalten für Elementarpädagogik und an Bildungsanstalten für Sozialpädagogik (§ 1 Z 6) in Form einer Diplomprüfung und
 - 3. an den als Sonderform für Berufstätige geführten zumindest viersemestrigen berufsbildenden mittleren Schulen (einschließlich der Werkmeister- und Bauhandwerkerschulen) (§ 1 Z 1 lit. a) sowie gewerblichen und kunstgewerblichen Meisterschulen (§ 1 Z 1 lit. b) in Form einer Abschlussprüfung.
-(2) Die abschließende Prüfung besteht aus einer Hauptprüfung.
+(2) Die abschließende Prüfung besteht nach Maßgabe des 3. Abschnittes aus einer Vorprüfung und einer Hauptprüfung oder aus einer Hauptprüfung.
+(2a) Die Vorprüfung besteht aus praktischen Teilprüfungen.
 (3) Die Hauptprüfung besteht aus
 - 1. einer abschließenden Arbeit (einschließlich deren Präsentation und Diskussion) in Form
   - a) einer Diplomarbeit an den in § 1 Z 2 bis 6 genannten höheren Schulen oder
@@ -55,6 +56,27 @@ An den höheren Schulen gemäß § 1 Z 2 und 5 sind nach Wahl der Prüfungskandi
 (2) Wenn in allen Semestern eine andere als die deutsche Sprache statt oder neben dieser als Unterrichtssprache vorgesehen war, so ist die abschließende Prüfung – ausgenommen in den sprachlichen Prüfungsgebieten und im Prüfungsgebiet „Angewandte Mathematik“ (standardisiert) – in dieser Sprache statt der deutschen Sprache bzw. in beiden Unterrichtssprachen im annähernd gleichen Umfang abzuhalten. In diesen Fällen sind die Aufgabenstellungen in beiden Sprachen abzufassen.
 (3) Auf Antrag der Prüfungskandidatin oder des Prüfungskandidaten entfällt die Ablegung der abschließenden Prüfung in einzelnen Prüfungsgebieten, wenn diese im Rahmen einer abschließenden Prüfung an einer anderen Schulart (Form, Fachrichtung) oder im Rahmen der Berufsreifeprüfung erfolgreich absolviert worden sind und die Schulleiterin oder der Schulleiter die Gleichwertigkeit der Prüfung feststellt.
 (4) Im Falle einer Beeinträchtigung durch eine Körper- oder Sinnesbehinderung, die geeignet ist, das Prüfungsergebnis zu beeinflussen, sind durch die Vorsitzende oder den Vorsitzenden Vorkehrungen im organisatorischen Ablauf und in der Durchführung der abschließenden Prüfung festzulegen, die ohne Änderung des Anforderungsniveaus eine nach Möglichkeit barrierefreie Ablegung der Prüfung durch die betreffende Prüfungskandidatin oder den betreffenden Prüfungskandidaten ermöglichen. Die Schulleiterin oder der Schulleiter hat die erforderlichen Veranlassungen zu treffen.
+
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR40253890","since":"2023-07-01","amended_by":"BGBl. II Nr. 207/2023"} -->
+
+**1a. Abschnitt**
+**Vorprüfung**
+**Prüfungstermine der Vorprüfung**
+§ 3a. (1) Die Vorprüfung hat beim erstmaligen Antreten am Ende des dritten Semesters vor der erstmaligen Zulassung zur Klausurprüfung stattzufinden. Wiederholungen haben innerhalb der ersten sechs Wochen des dem Wintersemester entsprechenden Halbjahres, innerhalb der ersten drei Wochen des dem Sommersemester entsprechenden Halbjahres und am Ende des dem Sommersemester entsprechenden Halbjahres stattzufinden. Die konkreten Prüfungstermine sind durch die zuständige Schulbehörde festzulegen und vier Wochen vor der Prüfung kundzumachen. Im Falle der Zulassung auf Antrag ist dieser bis spätestens zwei Wochen vor dem Prüfungstermin bei der Schulleiterin oder beim Schulleiter einzubringen.
+(2) Im Falle der Verhinderung an der Ablegung einer Teilprüfung darf die betreffende Teilprüfung nach Möglichkeit im selben Prüfungstermin, sonst in dem auf den Wegfall des Verhinderungsgrundes nächstfolgenden Prüfungstermin mit neuer Aufgabenstellung abgelegt werden.
+
+## § 3b
+<!-- {"label":"§ 3b","id":"NOR40253891","since":"2023-07-01","amended_by":"BGBl. II Nr. 207/2023"} -->
+
+**Prüfungsgebiete der Vorprüfung**
+§ 3b. Die Vorprüfung umfasst die im 3. Abschnitt für die jeweilige Schulart (Form, Fachrichtung) genannten Prüfungsgebiete.
+
+## § 3c
+<!-- {"label":"§ 3c","id":"NOR40253892","since":"2023-07-01","amended_by":"BGBl. II Nr. 207/2023"} -->
+
+**Durchführung der Vorprüfung**
+§ 3c. Die Schulleiterin oder der Schulleiter hat die für die ordnungsgemäße Durchführung der Vorprüfung notwendigen Vorkehrungen zu treffen. Über den Verlauf der Vorprüfung ist ein Prüfungsprotokoll zu führen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40191016","since":"2016-09-01"} -->
@@ -460,6 +482,82 @@ und einen weiteren Pflichtgegenstand oder
 - 6. gegebenenfalls einen im Cluster „Tourismus, Wirtschaft und Recht“ schulautonom eingeführten Pflichtgegenstand und einen weiteren, nicht bereits gemäß § 35 zur Klausurprüfung gewählten Pflichtgegenstand.
 (3) Das Prüfungsgebiet „Berufsbezogene Kommunikation in der Fremdsprache (mit Bezeichnung der Fremdsprache)“ gemäß Abs. 1 Z 2 umfasst den Teilbereich „Berufsbezogene Kommunikation“ einer der im Pflichtgegenstand „Lebende Fremdsprachen“ unterrichteten Fremdsprachen nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten, wobei die gemäß § 35 Abs. 1 Z 1 zur Klausurarbeit gewählte Fremdsprache ausgenommen ist. Falls in diesem Pflichtgegenstand nur eine Fremdsprache unterrichtet wurde, umfasst das Prüfungsgebiet den Teilbereich „Berufsbezogene Kommunikation“ dieser Fremdsprache.
 (4) Für die Kombination von Pflichtgegenständen gemäß Abs. 2 Z 4 bis 6 hat die Schulleiterin oder der Schulleiter innerhalb der ersten drei Wochen nach Beginn jedes Halbjahres für die Prüfungen im folgenden Halbjahr alle geeigneten Gegenstandskombinationen durch Anschlag in der Schule bekannt zu machen.
+
+## § 36a
+<!-- {"label":"§ 36a","id":"NOR40253893","since":"2023-07-01","amended_by":"BGBl. II Nr. 207/2023"} -->
+
+**5a. Unterabschnitt**
+**Reife- und Diplomprüfung am Aufbaulehrgang für Berufstätige an der Höheren Lehranstalt für Tourismus**
+**Vorprüfung**
+§ 36a. (1) Die Vorprüfung umfasst die Prüfungsgebiete
+- 1. „Küche“ (300 Minuten einschließlich Vorarbeiten, praktisch) und
+- 2. „Restaurant“ (300 Minuten einschließlich Vorarbeiten, praktisch).
+(2) Das Prüfungsgebiet „Küche“ gemäß Abs. 1 Z 1 umfasst die Lehrstoffbereiche „Küchenorganisation“ und „Kochen“ des Pflichtgegenstandes „Küchenorganisation, Kochen und Ernährung“.
+(3) Das Prüfungsgebiet „Restaurant“ gemäß Abs. 1 Z 2 umfasst den Pflichtgegenstand „Serviceorganisation, Servieren und Getränke“.
+(4) Für Prüfungskandidatinnen und Prüfungskandidaten, die den Lehrberuf Koch/Köchin erfolgreich absolviert haben, entfällt die Teilprüfung im Prüfungsgebiet „Küche“ gemäß Abs. 1 Z 1 und für Prüfungskandidatinnen und Prüfungskandidaten, die den Lehrberuf Restaurantfachmann/Restaurantfachfrau erfolgreich absolviert haben, entfällt die Teilprüfung im Prüfungsgebiet „Restaurant“ gemäß Abs. 1 Z 2.
+(5) Die Vorprüfung entfällt für Prüfungskandidatinnen und Prüfungskandidaten, die eine Fachschule für wirtschaftliche Berufe, eine Hotelfachschule, eine Gastgewerbefachschule oder den Lehrberuf Gastronomiefachmann/Gastronomiefachfrau erfolgreich absolviert haben.
+
+## § 36b
+<!-- {"label":"§ 36b","id":"NOR40253894","since":"2023-07-01","amended_by":"BGBl. II Nr. 207/2023"} -->
+
+**Diplomarbeit**
+§ 36b. Das Prüfungsgebiet „Diplomarbeit“ umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. den Pflichtgegenstand „Tourismusgeografie und Reisebüro“ oder
+- 2. den Pflichtgegenstand „Tourismusmarketing und Kundenmanagement“ oder
+- 3. den Pflichtgegenstand „Betriebs- und Volkswirtschaft“ oder
+- 4. einen schulautonom eingeführten, im Ausmaß von mindestens vier Wochenstunden unterrichteten Pflichtgegenstand oder
+- 5. einen Pflichtgegenstand gemäß Z 1, 2, 3 oder 4 in Kombination mit einem zweiten Pflichtgegenstand.
+
+## § 36c
+<!-- {"label":"§ 36c","id":"NOR40253895","since":"2023-07-01","amended_by":"BGBl. II Nr. 207/2023"} -->
+
+**Klausurprüfung**
+§ 36c. (1) Die Klausurprüfung umfasst
+- 1. eine Klausurarbeit im Prüfungsgebiet „Deutsch“ gemäß § 9 Abs. 1 Z 1 und
+- 2. nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten zwei oder drei Klausurarbeiten in den Prüfungsgebieten
+  - a) „Lebende Fremdsprache“ gemäß § 9 Abs. 1 Z 2 oder
+  - b) „Angewandte Mathematik“ gemäß § 9 Abs. 1 Z 3 oder
+  - c) „Angewandte Betriebswirtschaft und Rechnungswesen“ (300 Minuten, schriftlich).
+(2) Das Prüfungsgebiet „Lebende Fremdsprache“ gemäß Abs. 1 Z 2 lit. a umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten den Pflichtgegenstand „Englisch“ oder „Zweite lebende Fremdsprache (mit Bezeichnung der Fremdsprache)“.
+(3) Das Prüfungsgebiet „Angewandte Betriebswirtschaft und Rechnungswesen“ gemäß Abs. 1 Z 2 lit. c umfasst den Pflichtgegenstand „Rechnungswesen und Controlling“ und die betriebswirtschaftlichen Lehrstoffbereiche des Pflichtgegenstandes „Betriebs- und Volkswirtschaft“.
+
+## § 36d
+<!-- {"label":"§ 36d","id":"NOR40253896","since":"2023-07-01","amended_by":"BGBl. II Nr. 207/2023"} -->
+
+**Mündliche Prüfung**
+§ 36d. (1) Die mündliche Prüfung umfasst
+- 1. wenn gemäß § 36c Abs. 1 Z 2 zwei Klausurarbeiten gewählt wurden, eine mündliche Teilprüfung in demjenigen Prüfungsgebiet, in welchem gemäß § 36c Abs. 1 Z 2 im Rahmen der Klausurprüfung keine Klausurarbeit abgelegt wurde,
+- 2. eine mündliche Teilprüfung nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten im Prüfungsgebiet
+  - a) „Schwerpunktfach Fachkolloquium…“ (mit Bezeichnung des Pflichtgegenstandes oder der Pflichtgegenstände gemäß Abs. 2) oder
+  - b) „Berufsbezogene Kommunikation in der Fremdsprache (mit Bezeichnung der Fremdsprache)“ und
+- 3. eine mündliche Teilprüfung im Prüfungsgebiet „Wahlfach…“ (mit Bezeichnung des Pflichtgegenstandes oder der Pflichtgegenstände gemäß Abs. 4 Z 1 oder 2 oder mit der Bezeichnung gemäß Abs. 4 Z 3 bis 5).
+(2) Das Prüfungsgebiet „Schwerpunktfach Fachkolloquium…“ gemäß Abs. 1 Z 2 lit. a umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. den Pflichtgegenstand „Tourismusgeografie und Reisebüro“ oder
+- 2. den Pflichtgegenstand „Tourismusmarketing und Kundenmanagement“ oder
+- 3. einen im Cluster „Tourismus und Wirtschaft“ schulautonom eingeführten, im Ausmaß von mindestens vier Wochenstunden unterrichteten Pflichtgegenstand oder
+- 4. eine schulautonom eingeführte, im Ausmaß von mindestens sechs Wochenstunden unterrichtete Fremdsprache oder
+- 5. einen Pflichtgegenstand, ausgenommen die bereits gemäß § 36c zur Klausurprüfung oder gemäß Abs. 1 Z 1 zur mündlichen Prüfung gewählten Pflichtgegenstände sowie die Pflichtgegenstände „Küchenorganisation, Kochen und Ernährung“, „Serviceorganisation, Servieren und Getränke“ und „Betriebspraktikum und angewandtes Projektmanagement“, und
+  - a) den Pflichtgegenstand „Tourismusgeografie und Reisebüro“ oder
+  - b) den Pflichtgegenstand „Tourismusmarketing und Kundenmanagement“ oder
+  - c) den Pflichtgegenstand „Betriebs- und Volkswirtschaft“ oder
+  - d) einen im Cluster „Tourismus und Wirtschaft“ schulautonom eingeführten Pflichtgegenstand.
+(3) Das Prüfungsgebiet „Berufsbezogene Kommunikation in der Fremdsprache (mit Bezeichnung der Fremdsprache)“ gemäß Abs. 1 Z 2 lit. b umfasst den Teilbereich „Berufsbezogene Kommunikation“
+- 1. des Pflichtgegenstandes „Englisch“ oder
+- 2. des Pflichtgegenstandes „Zweite lebende Fremdsprache“ oder
+- 3. einer schulautonom eingeführten, im Ausmaß von mindestens sechs Wochenstunden unterrichteten Fremdsprache.
+Die Wahl des Pflichtgegenstandes gemäß Z 1 bis 3 obliegt der Prüfungskandidatin oder dem Prüfungskandidaten, wobei die gemäß § 36c Abs. 1 Z 2 lit. a zur Klausurprüfung oder gemäß Abs. 1 Z 1 zur mündlichen Prüfung gewählte Fremdsprache ausgenommen ist.
+(4) Das Prüfungsgebiet „Wahlfach…“ gemäß Abs. 1 Z 3 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. einen im Ausmaß von mindestens vier Wochenstunden unterrichteten Pflichtgegenstand, ausgenommen die bereits gemäß § 36c zur Klausurprüfung oder gemäß Abs. 1 Z 1 und 2 zur mündlichen Prüfung gewählten Pflichtgegenstände sowie die Pflichtgegenstände „Betriebs- und Volkswirtschaft“, „Küchenorganisation, Kochen und Ernährung“, „Serviceorganisation, Servieren und Getränke“ und „Betriebspraktikum und angewandtes Projektmanagement“, oder
+- 2. zwei im Ausmaß von insgesamt mindestens vier Wochenstunden unterrichtete Pflichtgegenstände, ausgenommen die bereits gemäß § 36c zur Klausurprüfung oder gemäß Abs. 1 Z 1 und 2 zur mündlichen Prüfung gewählten Pflichtgegenstände sowie die Pflichtgegenstände „Betriebs- und Volkswirtschaft“, „Küchenorganisation, Kochen und Ernährung“, „Serviceorganisation, Servieren und Getränke“ und „Betriebspraktikum und angewandtes Projektmanagement“, oder
+- 3. „Mehrsprachigkeit (mit Bezeichnung der lebenden Fremdsprachen)“ oder
+- 4. „Kultur und gesellschaftliche Reflexion“ oder
+- 5. „Politische Bildung und Recht“.
+(5) Das Prüfungsgebiet „Wahlfach Mehrsprachigkeit (mit Bezeichnung der lebenden Fremdsprachen)“ gemäß Abs. 4 Z 3 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. die Pflichtgegenstände „Englisch“ und „Zweite lebende Fremdsprache“ oder
+- 2. den Pflichtgegenstand „Englisch“ und eine schulautonom eingeführte, im Ausmaß von mindestens sechs Wochenstunden unterrichtete Fremdsprache.
+(6) Das Prüfungsgebiet „Wahlfach Kultur und gesellschaftliche Reflexion“ gemäß Abs. 4 Z 4 umfasst die Bereiche „Zuhören und Sprechen“ und „Reflexion“ des Pflichtgegenstandes „Deutsch“.
+(7) Das Prüfungsgebiet „Wahlfach Politische Bildung und Recht“ gemäß Abs. 4 Z 5 umfasst die Bereiche „Internationale Organisationen“, „Grundlagen der österreichischen Verfassung“ und „Medien und ihre Bedeutung in Gesellschaft und Politik“ des Pflichtgegenstandes „Geschichte und Politische Bildung“ sowie den Pflichtgegenstand „Recht“.
+(8) Für die Kombination von Pflichtgegenständen gemäß Abs. 2 Z 5 und Abs. 4 Z 2 hat die Schulleiterin oder der Schulleiter innerhalb der ersten drei Wochen der letzten Schulstufe alle geeigneten Gegenstandskombinationen durch Anschlag in der Schule bekannt zu machen.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40191049","since":"2016-09-01"} -->
@@ -1065,7 +1163,7 @@ finden auf abschließende Prüfungen bis zum Wirksamwerden dieser Verordnung gem
 (2) Wenn gemäß § 69 Abs. 9 Z 2 lit. b SchUG-BKV durch Verordnung des Bundesministers oder der Bundesministerin für Bildung das Wirksamwerden der §§ 33 bis 41 SchUG-BKV für einzelne Schulen für abschließende Prüfungen mit späterem Haupttermin als 2017 festgelegt wurde, ist die in Abs. 1 genannte Verordnung an den betreffenden Standorten bis zum festgelegten Zeitpunkt des Wirksamwerdens weiterhin anzuwenden.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40253186","since":"2023-06-02","amended_by":"BGBl. II Nr. 160/2023"} -->
+<!-- {"label":"§ 65","id":"NOR40253889","since":"2023-07-01","amended_by":"BGBl. II Nr. 207/2023"} -->
 
 **Inkrafttreten**
 § 65. (1) Diese Verordnung tritt
@@ -1086,6 +1184,7 @@ finden auf abschließende Prüfungen bis zum Wirksamwerden dieser Verordnung gem
 - 3. § 18 Abs. 3, § 19 Abs. 3 und § 21 Abs. 4a treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf Reife- und Diplomprüfungen sowie Diplomprüfungen mit Haupttermin ab dem Schuljahr 2022/23 Anwendung.
 (7) Das Inhaltsverzeichnis, § 7 Abs. 2, § 8 Abs. 1, § 17, der 1b. Unterabschnitt des 3. Abschnittes, die Überschrift des 2. Unterabschnittes des 3. Abschnittes, § 25 sowie § 26 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 2/2023 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf Abschlussprüfungen der Bauhandwerkerschulen für Berufstätige mit Haupttermin ab dem Schuljahr 2023/24 und im übrigen auf abschließende Prüfungen mit Haupttermin ab dem Schuljahr 2022/23 Anwendung.
 (8) § 18 Abs. 2, § 24 Abs. 3 Z 1, § 42 Abs. 1 Z 3 lit. a und § 42c Abs. 1 Z 3 lit. a in der Fassung der Verordnung BGBl. II Nr. 160/2023 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(9) Das Inhaltsverzeichnis, § 2 Abs. 2 und 2a, der 1a. Abschnitt sowie der 5a. Unterabschnitt des 3. Abschnittes in der Fassung der Verordnung BGBl. II Nr. 207/2023 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit Haupttermin ab dem Schuljahr 2025/26 Anwendung.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40191078","since":"2016-09-01"} -->
