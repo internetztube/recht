@@ -480,7 +480,7 @@ Eine Ablehnung unter Verweis auf eine bestehende Verpflichtung zur Geheimhaltung
 (9) Sofern gesetzlich nichts anderes bestimmt ist, sind die aufgrund dieses Gesetzes ergehenden Bescheide mittels Beschwerde an das Verwaltungsgericht des Landes anfechtbar.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40244489","since":"2022-07-01","amended_by":"BGBl. I Nr. 71/2022"} -->
+<!-- {"label":"§ 24","id":"NOR40244490","since":"2023-07-01","amended_by":"BGBl. I Nr. 71/2022"} -->
 
 § 24. (1) In der Plenarversammlung der Kammermitglieder werden
 - 1. der Präsident, die Präsidenten-Stellvertreter, die dem Rechtsanwaltsstand angehörigen Prüfungskommissäre zur Rechtsanwaltsprüfung und die Rechnungsprüfer durch alle Kammermitglieder,
@@ -495,7 +495,7 @@ gewählt.
 (6) Für die Wahl zum Rechnungsprüfer und zum Prüfungskommissär zur Rechtsanwaltsprüfung sowie die Wahl in eine der in Abs. 1 Z 2 bis 4 angeführten Funktionen ist die einfache Mehrheit aller gültigen Stimmen der an der Wahl teilnehmenden Kammermitglieder erforderlich, die hinsichtlich der betreffenden Funktion abgegeben wurden.
 
 ## § 24a
-<!-- {"label":"§ 24a","id":"NOR40249115","since":"2022-12-31","amended_by":"BGBl. I Nr. 224/2022"} -->
+<!-- {"label":"§ 24a","id":"NOR40244492","since":"2023-07-01","amended_by":"BGBl. I Nr. 71/2022"} -->
 
 § 24a. (1) Die Geschäftsordnung der Rechtsanwaltskammer kann vorsehen, dass die Wahlen nach § 24 Abs. 1 auch im Weg der Übermittlung eines verschlossenen Kuverts an die Rechtsanwaltskammer erfolgen können (Briefwahl). Beabsichtigt ein Kammermitglied, sein Wahlrecht im Weg der Briefwahl auszuüben, so hat es davon die Rechtsanwaltskammer bis spätestens drei Wochen vor dem Tag der Plenarversammlung zu informieren. Diese hat an das Kammermitglied spätestens zehn Tage vor dem Wahltag den oder die Stimmzettel, ein verschließbares Wahlkuvert sowie ein mit der Anschrift der Rechtsanwaltskammer als Empfänger und dem Namen des betreffenden Kammermitglieds als Absender bedrucktes und verschließbares Rückkuvert zu übermitteln. Die Wahlkuverts für Rechtsanwälte und Rechtsanwaltsanwärter müssen verschiedenfarbig sein. Auf der Rückseite des Rückkuverts ist folgender Satz anzubringen: „Mit meiner Unterschrift erkläre ich eidesstattlich, dass ich den/die einliegenden Stimmzettel persönlich, unbeobachtet und unbeeinflusst ausgefüllt habe.“
 (2) Zur Ausübung seines Wahlrechts hat das Kammermitglied den oder die von ihm ausgefüllten Stimmzettel in das Wahlkuvert zu legen, dieses zu verschließen und in das Rückkuvert zu legen. Sodann hat es auf dem Rückkuvert durch Unterschrift eidesstattlich zu erklären, dass es den oder die Stimmzettel persönlich, unbeobachtet und unbeeinflusst ausgefüllt hat. Anschließend hat das Kammermitglied das Rückkuvert zu verschließen und dieses so rechtzeitig persönlich, durch einen Boten oder die Post an die Rechtsanwaltskammer zu übermitteln, dass es bei dieser spätestens einen Tag vor der Plenarversammlung, in deren Rahmen die Wahl stattfindet, einlangt.
@@ -504,12 +504,7 @@ gewählt.
 (5) Die Stimmenzähler haben im Anschluss aus den weiter zu behandelnden Rückkuverts die Wahlkuverts zu entnehmen und diese sodann in ungeöffnetem Zustand in eine gesonderte Wahlurne einzuwerfen, wobei für Rechtsanwälte und Rechtsanwaltsanwärter getrennte Wahlurnen vorzusehen sind. Die leeren Rückkuverts sind zum Wahlakt zu nehmen.
 (6) Wurde ein anderes als das von der Rechtsanwaltskammer ausgesandte Wahlkuvert verwendet oder finden sich auf diesem Vermerke, Zeichen oder ähnliches, so ist die Stimmabgabe im Weg der Briefwahl nichtig und das betreffende Wahlkuvert von jeder weiteren Behandlung ausgeschlossen. Dieses ist zum Wahlakt zu nehmen. Entsprechendes gilt, wenn sich der Stimmzettel nicht im Wahlkuvert, sondern direkt im Rückkuvert befindet.
 (7) Im Rahmen der Auszählung der Stimmen sind die in der Plenarversammlung und die im Weg der Briefwahl abgegebenen Stimmzettel gemeinsam auszuzählen. Im Übrigen gilt § 24.
-(8) Abweichend von Abs. 1 erster Satz können zur Verhinderung der Verbreitung von COVID19 über Beschluss des Ausschusses die in der Plenarversammlung vorzunehmenden Wahlen bis zum 30. Juni 2023 auch dann im Weg der Briefwahl erfolgen, wenn die Geschäftsordnung der Rechtsanwaltskammer diese Möglichkeit nicht oder nur eingeschränkt eröffnet. Unabhängig von einer dazu gegebenenfalls bestehenden Regelung in der Geschäftsordnung kann diesfalls auch die ausschließliche Durchführung einer Briefwahl vorgesehen werden, ohne dass es zur Einberufung einer Plenarversammlung kommt. Wird eine solche ausschließliche Briefwahl durchgeführt, so sind die Abs. 1 bis 7 und § 24b sinngemäß mit folgenden Besonderheiten anzuwenden:
-- 1. die Rechtsanwaltskammer hat den Kammermitgliedern spätestens drei Wochen vor dem gleichzeitig bekanntzugebenden Wahltag den oder die Stimmzettel, das Wahlkuvert sowie das Rückkuvert (Abs. 1 dritter bis fünfter Satz) zu übermitteln;
-- 2. die Stimmenzähler sind vom Ausschuss gleichzeitig mit der Beschlussfassung auf ausschließliche Durchführung einer Briefwahl zu bestimmen und den Kammermitgliedern gleichzeitig mit der Übersendung der Wahlunterlagen mitzuteilen;
-- 3. anstelle des Tages der Plenarversammlung ist auf den Wahltag abzustellen;
-- 4. die Aufgaben des Vorsitzenden der Plenarversammlung sind vom Präsidenten der Rechtsanwaltskammer wahrzunehmen;
-- 5. die für eine Beschlussfassung erforderlichen Teilnahme- und Mehrheitserfordernisse richten sich nach § 27 Abs. 4.
+(Anm.: Abs. 8 mit Ablauf des 31.12.2022 außer Kraft getreten)
 
 ## § 24b
 <!-- {"label":"§ 24b","id":"NOR40221710","since":"2020-04-01","amended_by":"BGBl. I Nr. 19/2020"} -->
@@ -543,7 +538,7 @@ in den Ausschuss zu wählen sind.
 (6) In dringenden Fällen können Beschlüsse des Ausschusses oder der Abteilung auch schriftlich, mittels Telefax oder auf elektronischem Weg unter Verwendung der elektronischen Anwaltssignatur gefasst werden, ohne dass der Ausschuss oder die Abteilung zu einer Sitzung zusammentritt (Umlaufverfahren), wenn alle stimmberechtigten Mitglieder des Ausschusses oder der Abteilung der Beschlussfassung in dieser Form vorab zugestimmt haben.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40249116","since":"2022-12-31","amended_by":"BGBl. I Nr. 224/2022"} -->
+<!-- {"label":"§ 27","id":"NOR40244717","since":"2023-07-01","amended_by":"BGBl. I Nr. 71/2022"} -->
 
 **§ 27.**
 (1) Der Plenarversammlung sind folgende Angelegenheiten zugewiesen:
@@ -559,7 +554,7 @@ in den Ausschuss zu wählen sind.
 (3) In der Plenarversammlung führen der Präsident und in seiner Verhinderung ein Präsidenten-Stellvertreter, bei deren Verhinderung das an Lebensjahren älteste anwesende Mitglied des Ausschusses den Vorsitz. Ist auch kein Mitglied des Ausschusses anwesend, führt das an Lebensjahren älteste anwesende Mitglied der Plenarversammlung den Vorsitz.
 (4) Die Plenarversammlung ist beschlußfähig, wenn mindestens ein Zehntel der Kammermitglieder an der Abstimmung teilnimmt; sie faßt ihre Beschlüsse mit einfacher Mehrheit. Zur Beschlußfassung über die Geschäftsordnungen der Rechtsanwaltskammer und des Ausschusses ist jedoch die Teilnahme von mindestens einem Fünftel der Kammermitglieder und eine Mehrheit von zwei Dritteln erforderlich. Der Vorsitzende hat nur bei Stimmengleichheit ein Stimmrecht.
 (5) Die Geschäftsordnung der Rechtsanwaltskammer kann vorsehen, dass Abstimmungen über die der Plenarversammlung zugewiesenen Angelegenheiten auch im Weg der Übermittlung eines verschlossenen Kuverts an die Rechtsanwaltskammer (Briefabstimmung) erfolgen können. Diesfalls ist § 24a sinngemäß anzuwenden.
-(5a) Abweichend von Abs. 5 können zur Verhinderung der Verbreitung von COVID19 über Beschluss des Ausschusses die von der Plenarversammlung vorzunehmenden Abstimmungen über die ihr zugewiesenen Angelegenheiten bis zum 30. Juni 2023 auch dann im Weg der Briefabstimmung erfolgen, wenn die Geschäftsordnung der Rechtsanwaltskammer diese Möglichkeit nicht oder nur eingeschränkt eröffnet. Unabhängig von einer dazu bestehenden Regelung in der Geschäftsordnung kann diesfalls auch vorgesehen werden, dass die Abstimmungen ausschließlich im Weg der Briefabstimmungen erfolgen, ohne dass es zur Abhaltung einer Plenarversammlung kommt.
+(Anm.: Abs. 5a mit Ablauf des 31.12.2022 außer Kraft getreten)
 (6) Die Geschäftsordnungen der Rechtsanwaltskammern und der Ausschüsse bedürfen zu ihrer Rechtswirksamkeit der Genehmigung durch den Bundesminister für Justiz. Sie sind diesem innerhalb eines Monats nach der Beschlußfassung vorzulegen. Die Genehmigung ist zu erteilen, wenn die Geschäftsordnungen dem Gesetz entsprechen. Wird die Genehmigung nicht innerhalb von drei Monaten versagt, so gilt sie als erteilt.
 
 ## § 27a
