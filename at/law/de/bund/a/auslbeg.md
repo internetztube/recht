@@ -104,7 +104,7 @@ ohne Beschäftigungsbewilligung beschäftigt werden. Die Beschäftigung ist vom 
 (10) Die Anzeigebestätigung gemäß Abs. 5 ist zu widerrufen, wenn der Antragsteller anläßlich der Anzeige des Volontariates oder des Ferial- oder Berufspraktikums über wesentliche Tatsachen wissentlich falsche Angaben gemacht oder solche Tatsachen verschwiegen hat oder wenn der Ausländer Tätigkeiten verrichtet, die nicht einem Volontariat gemäß Abs. 5 oder Abs. 9 oder dem von der Bildungseinrichtung vorgeschriebenen Ferial- oder Berufspraktikum entsprechen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40247486","since":"2022-11-01","amended_by":"BGBl. I Nr. 168/2022"} -->
+<!-- {"label":"§ 4","id":"NOR40247487","since":"2023-07-01","amended_by":"BGBl. I Nr. 168/2022"} -->
 
 **Abschnitt II**
 **Beschäftigungsbewilligung**
@@ -125,19 +125,7 @@ es sei denn, er macht glaubhaft, dass die Kündigung oder die Ablehnung der Eins
 - 10. der Arbeitgeber im Fall der Beschäftigung eines Ausländers gemäß § 5 während der letzten zwölf Monate vor der Antragseinbringung nicht wiederholt Ausländern eine nicht ortsübliche Unterkunft zur Verfügung gestellt hat und
 - 11. der Arbeitgeber im Fall der Beschäftigung eines Ausländers gemäß § 5 bestätigt, dass dem Ausländer für die beabsichtigte Dauer der Beschäftigung eine ortsübliche Unterkunft zur Verfügung stehen wird und, sofern die Unterkunft vom oder über den Arbeitgeber zur Verfügung gestellt wird, die Miete nicht automatisch vom Lohn abgezogen wird.
 (2) Einem Arbeitgeber ist auf Antrag eine Beschäftigungsbewilligung für den im Antrag angegebenen ausländischen Lehrling zu erteilen, wenn die Lage auf dem Lehrstellenmarkt dies zulässt (Arbeitsmarktprüfung), keine wichtigen Gründe hinsichtlich der Lage und Entwicklung des übrigen Arbeitsmarktes entgegenstehen und die Voraussetzungen des Abs. 1 Z 1 bis 9 vorliegen.
-(3) Die Beschäftigungsbewilligung darf dem Arbeitgeber bei Erfüllung der allgemeinen Voraussetzungen gemäß Abs. 1 und 2 nur erteilt werden, wenn
-- 1. der Regionalbeirat die Erteilung einhellig befürwortet oder
-(Anm.: Z 2 bis 4 aufgehoben durch BGBl. I Nr. 72/2013)
-- 5. der Ausländer gemäß § 5 befristet beschäftigt werden soll oder
-- 6. der Ausländer über eine Aufenthaltsbewilligung als Schüler (§ 63 NAG) oder Student (§ 64 Abs. 1 und 4 NAG) verfügt oder Inhaber eines gültigen Aufenthaltstitels „Student“ eines anderen Mitgliedstaates der Europäischen Union ist und im Rahmen eines Unions- oder multilateralen Programms mit Mobilitätsmaßnahmen oder einer Vereinbarung zwischen zwei oder mehreren Hochschuleinrichtungen einen Teil des Studiums in einer inländischen Hochschuleinrichtung absolviert oder
-- 7. der Ausländer Betriebsentsandter ist (§ 18) oder
-(Anm.: Z 8 aufgehoben durch Art. 1 Z 8, BGBl. I Nr. 66/2017)
-- 9. der Ausländer gemäß § 57 AsylG 2005 besonderen Schutz genießt oder
-- 10. für den Ausländer eine Bewilligung zur grenzüberschreitenden Überlassung gemäß § 16 Abs. 4 AÜG bzw. § 40a Abs. 2 des Landarbeitsgesetzes 1984 vorliegt oder, sofern eine solche Bewilligung gemäß § 16a AÜG bzw. § 40a Abs. 6 des Landarbeitsgesetzes 1984 nicht erforderlich ist, die Voraussetzungen des § 16 Abs. 4 Z 1 bis 3 AÜG bzw. § 40a Abs. 2 Z 1 bis 3 des Landarbeitsgesetzes 1984 sinngemäß vorliegen oder
-- 11. der Ausländer auf Grund allgemein anerkannter Regeln des Völkerrechts oder zwischenstaatlicher Vereinbarungen zu einer Beschäftigung zuzulassen ist oder
-- 12. der Ausländer Anspruch auf Leistungen nach dem Arbeitslosenversicherungsgesetz 1977 (AlVG), BGBl. Nr. 609, hat oder
-- 13. der Ausländer nicht länger als sechs Monate als Künstler (§14) beschäftigt werden soll oder
-- 14. der Ausländer einer Personengruppe gemäß einer Verordnung nach Abs. 4 angehört.
+(Anm.: Abs. 3 aufgehoben durch VfGH, BGBl. I Nr. 1/2022)
 (4) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz kann durch Verordnung festlegen, dass für weitere Personengruppen, an deren Beschäftigung öffentliche oder gesamtwirtschaftliche Interessen bestehen, Beschäftigungsbewilligungen erteilt werden dürfen. Die Verordnung kann eine bestimmte Geltungsdauer der Beschäftigungsbewilligungen, einen Höchstrahmen für einzelne Gruppen und – sofern es die Lage und Entwicklung des Arbeitsmarktes zulässt – den Entfall der Arbeitsmarktprüfung im Einzelfall vorsehen.
 (5) Bei Vorliegen einer Bewilligung zur grenzüberschreitenden Überlassung gemäß § 16 Abs. 4 des Arbeitskräfteüberlassungsgesetzes oder gemäß § 40a Abs. 2 des Landarbeitsgesetzes 1984 entfallen die Arbeitsmarktprüfung nach Abs. 1 und die Anhörung des Regionalbeirates.
 (6) Bei der Beschäftigung eines Gesellschafters gemäß § 2 Abs. 4 gilt Abs. 1 Z 2 nur dann als erfüllt, wenn die Beschäftigung die Lohn- und Arbeitsbedingungen inländischer Arbeitnehmer nicht gefährdet. Eine Gefährdung ist anzunehmen, wenn die Einkünfte des Gesellschafters, beginnend mit der Aufnahme seiner Tätigkeit, unter dem ortsüblichen Entgelt inländischer Arbeitnehmer liegen, die eine vergleichbare Tätigkeit ausüben.
