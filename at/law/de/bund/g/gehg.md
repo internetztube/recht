@@ -331,26 +331,6 @@ Spätere Vorrückungen sind sowohl beim Monatsbezug gemäß Z 1 als auch bei dem
 **Bezüge während einer Wiedereingliederungsteilzeit**
 § 12j. Einer Beamtin oder einem Beamten, der oder dem eine Herabsetzung der regelmäßigen Wochendienstzeit nach § 50f BDG 1979 (Wiedereingliederungsteilzeit) gewährt wurde, gebührt der Monatsbezug in jenem Ausmaß, das der Beamtin oder dem Beamten bei Anwendung des § 13c gebühren würde, mindestens jedoch im tatsächlichen Beschäftigungsausmaß.
 
-## § 12k
-<!-- {"label":"§ 12k","id":"NOR40250207","since":"2022-12-30"} -->
-
-**Dienstfreistellung wegen Zugehörigkeit zur COVID-19-Risikogruppe**
-§ 12k. (1) Auf die Beamtin oder den Beamten ist § 258 Abs. 1 bis 3 des Beamten-Kranken- und Unfallversicherungsgesetzes – B-KUVG, BGBl. Nr. 200/1967, sinngemäß anzuwenden.
-(2) Soweit ein Dritter, dem die Beamtin oder der Beamte zur Dienstleistung zugewiesen ist, gegenüber dem Dienstgeber zum Ersatz oder zur Übernahme des Personalaufwands verpflichtet ist, ruht diese Verpflichtung für die Dauer einer Dienstfreistellung nach Abs. 1.
-(3) Die Verpflichtung zur Bemessung, Berechnung und Zahlbarstellung der Bezüge und von sonstigen Geldleistungen bleibt von Abs. 2 unberührt.
-(4) Abweichend von § 1 ist Abs. 1 auch auf andere Personen in einem öffentlich-rechtlichen Dienst- oder Ausbildungsverhältnis zum Bund anzuwenden.
-(5) Ab dem 1. Jänner 2022 kann der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung Zeiträume bis längstens 30. Juni 2023 festlegen, in denen eine Freistellung nach § 258 Abs. 3 B-KUVG möglich ist, wenn dies aufgrund der epidemiologischen Gesamtsituation erforderlich ist. Ab diesem Zeitpunkt dürfen nur mehr Personen nach § 258 Abs. 2 Z 1 und 2 B-KUVG freigestellt werden. (Anm. 1)
-(6) Auf Verlangen des Dienstgebers hat die betroffene Beamtin oder der betroffene Beamte das durch die behandelnde Ärztin oder den behandelnden Arzt ausgestellte COVID-19-Risiko-Attest durch ein amtsärztliches Zeugnis oder den chef- und kontrollärztlichen Dienst der Versicherungsanstalt bestätigen zu lassen. Wird diesem Verlangen nicht innerhalb von zwei Wochen nachgekommen, so endet der Anspruch auf Freistellung nach § 258 Abs. 3 B-KUVG. Die Frist von zwei Wochen verlängert sich um die Dauer des Vorliegens eines von der Beamtin oder dem Beamten nicht verschuldeten Hinderungsgrundes.
-(7) COVID-19-Risikoatteste, die vor dem 3. Dezember 2021 ausgestellt wurden, verlieren mit Ablauf des 31. Dezember 2021 ihre Gültigkeit. Wird eine Verordnung nach Abs. 5 erlassen, so besteht in den darin festgelegten Zeiträumen Anspruch auf Freistellung von der Dienstleistung und Fortzahlung des Bezuges, sofern die betroffene Beamtin oder der betroffene Beamte ihrem oder seinem Dienstgeber ein nach dem 2. Dezember 2021 ausgestelltes COVID-19-Attest vorlegt und die Maßnahmen nach § 258 Abs. 3 Z 1 und 2 B-KUVG nicht möglich sind.
-(_________________
-Anm. 1: Freistellungen
-gemäß BGBl. II Nr. 592/2021 ab 1.1.2022 bis zum Ablauf des 31.3.2022
-gemäß BGBl. II Nr. 132/2022 ab 1.4.2022 bis zum Ablauf des 31.5.2022
-gemäß BGBl. II Nr. 205/2022 ab 1.6.2022 bis zum Ablauf des 30.6.2022
-gemäß BGBl. II Nr. 297/2022 ab 1.8.2022 bis zum Ablauf des 31.10.2022
-gemäß BGBl. II Nr. 409/2022 ab 1.11.2022 bis zum Ablauf des 31.12.2022
-gemäß BGBl. II Nr. 503/2022 ab 1.1.2023 bis zum Ablauf des 30.4.2023)
-
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40031043","since":"2013-09-01","amended_by":"BGBl. I Nr. 87/2002"} -->
 
@@ -5900,7 +5880,7 @@ mit 1. Jänner 2023 um 7,15 v.H., mindestens jedoch um 170,0 € und werden soda
 § 174a. Soweit dieses Bundesgesetz Mitwirkungsbefugnisse der Bundesregierung oder der Bundesministerin oder des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport bei Rechtsakten anderer Behörden vorsieht, beziehen sich diese nicht auf Rechtsakte der Bundespräsidentin oder des Bundespräsidenten, der Präsidentin oder des Präsidenten des Nationalrates, der Präsidentin oder des Präsidenten des Verfassungsgerichtshofes, der Präsidentin oder des Präsidenten des Verwaltungsgerichtshofes, der Präsidentin oder des Präsidenten des Rechnungshofes und der oder des Vorsitzenden der Volksanwaltschaft.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40250208","since":"2022-12-30","amended_by":"BGBl. I Nr. 206/2022"} -->
+<!-- {"label":"§ 175","id":"NOR40253488","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
 
 **Inkrafttreten**
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
@@ -6393,7 +6373,8 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 121 Abs. 8 tritt mi
 - 1. § 16 Abs. 4 mit 7. Juli 2022;
 - 2. § 16 Abs. 1 Z 2 und Abs. 2, § 26 Abs. 3 Z 4, § 35 Abs. 5, § 58 Abs. 5 Z 4, § 59a Abs. 4 Z 1 und 3 lit. b, § 59a Abs. 6, § 61 Abs. 12, § 61a Abs. 2, § 76 Abs. 6, § 93 Abs. 5, die Änderung der Absatzbezeichnung des § 175 Abs. 105 sowie der Entfall des § 16 Abs. 8 und 9 und § 17 Abs. 2a mit dem der Kundmachung folgenden Tag;
 - 3. § 20c Abs. 1 bis 3 und 5 Z 1, § 20e samt Überschrift, § 28 Abs. 1 und 3, § 29 Abs. 2, § 30 Abs. 1, § 31 Abs. 2, § 34 Abs. 1 und 1a, § 40a Abs. 1, § 40b Abs. 2, § 40c Abs. 1, § 48 Abs. 1, § 48a Abs. 1, § 49 Abs. 2 und 2a, § 50 Abs. 3 und 4, § 52 Abs. 1, § 53b Abs. 1, § 54c Abs. 1 und 3, § 54d Abs. 2, § 55 Abs. 1, § 56, § 57 Abs. 2, § 58 Abs. 4, 6 und 9, § 59 Abs. 2, § 59a Abs. 1 bis 3 und Abs. 5a Z 2, § 59b, § 60 Abs. 1a, 3 und 4, § 60a Abs. 2, § 61 Abs. 8, § 61a Abs. 1, § 61b Abs. 1, § 61c Abs. 1, § 61d Abs. 1, § 61e Abs. 1 und 2, § 62 Abs. 2, § 63 Abs. 2, § 63b Abs. 4 und 8, § 63d Abs. 1 und 2, § 65 Abs. 1, § 66 Abs. 1, § 72, § 73 Abs. 2, § 74 Abs. 1, § 74a Abs. 1, § 75 Abs. 1 und 1a, § 81 Abs. 2, § 83 Abs. 1, § 85 Abs. 1, § 86 Abs. 2, § 87 Abs. 2, § 89 Abs. 1, § 91 Abs. 1, § 92 Abs. 1 und 1a, § 98 Abs. 2, § 101 Abs. 2 Z 2 bis 6, § 101a Abs. 5, § 109, § 110, § 111 Abs. 2, § 112 Abs. 1, § 115 Abs. 1, § 117a Abs. 2, § 117b Abs. 2, § 117c Abs. 1 und 3, § 117e Abs. 1 und 1a, § 118 Abs. 3, 4 und 5, § 120 Abs. 1, § 123 Abs. 2, § 124 Abs. 2, § 130, § 131 Abs. 1 und 2, § 138 Z 3, § 140 Abs. 1 und 3, § 141, § 142 Abs. 1, § 143 Abs. 1, § 150, § 151 Abs. 1, § 152 Abs. 1, § 153 Abs. 2, § 164 Abs. 1, § 170a samt Überschrift sowie der Entfall des § 169e Abs. 1 mit 1. Jänner 2023.
-(106) § 12k Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 206/2022 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(108) § 12k Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 206/2022 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(109) § 12k samt Überschrift tritt mit Ablauf des 30. Juni 2023 außer Kraft.
 (________________
 Anm. 1: Endtermin verlängert:
 gemäß BGBl. II Nr. 136/2021 bis zum Ablauf des 31.5.2021);
