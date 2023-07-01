@@ -53,14 +53,6 @@ language_status: "official"
 (2) Der Ersatz nach Abs. 1 bezieht sich auf die kostenlosen COVID19Tests von Personen, die nach landesrechtlichen Bestimmung einen Anspruch auf Leistungen einer Krankenfürsorgeeinrichtung haben, einschließlich deren ebenfalls leistungsberechtigten Angehörigen, soweit für die genannten Personen nach bundesgesetzlichen Vorschriften kein Anspruch auf Leistungen einer gesetzlichen Krankenversicherung besteht.
 (3) Pro durchgeführtem COVID19Test wird vom Bund maximal ein Zweckzuschuss in der Höhe von 25 Euro geleistet.
 
-## § 1d
-<!-- {"label":"§ 1d","id":"NOR40243164","since":"2022-04-09","amended_by":"BGBl. I Nr. 40/2022"} -->
-
-**Aufwand für die Abgabe von SARSCoV2-Antigentests zur Eigenanwendung durch öffentliche Apotheken**
-§ 1d. (1) Der Bund leistet aus Mitteln des COVID19-Krisenbewältigungsfonds für die Dauer der durch die WHO ausgerufenen COVID-19-Pandemie einen Zweckzuschuss an die Länder und Gemeinden in dem Ausmaß, wie die Länder und Gemeinden den öffentlichen Apotheken direkt, im Wege der Krankenfürsorgeeinrichtungen oder auf andere Weise den Aufwand für die kostenlose Verteilung von SARSCoV2-Antigentests zur Eigenanwendung ersetzen.
-(2) Der Ersatz nach Abs. 1 bezieht sich auf die kostenlose Verteilung von SARSCoV2-Antigentests an Personen, die nach landesrechtlichen Bestimmung einen Anspruch auf Leistungen einer Krankenfürsorgeeinrichtung haben, und an deren ebenfalls leistungsberechtigten Angehörigen, soweit für die genannten Personen nach bundesgesetzlichen Vorschriften kein Anspruch auf Leistungen einer gesetzlichen Krankenversicherung besteht.
-(3) Für jede bezugsberechtigte Person darf bei der Ermittlung der Höhe des Zweckzuschusses pro Monat nur eine verteilte Packung zu fünf Stück SARSCoV2-Antigentests in Rechnung gestellt werden. Pro verteilter Packung SARSCoV2-Antigentests wird vom Bund maximal ein Zweckzuschuss in der Höhe von 10 Euro geleistet.
-
 ## § 1e
 <!-- {"label":"§ 1e","id":"NOR40242710","since":"2022-03-19","amended_by":"BGBl. I Nr. 24/2022"} -->
 
