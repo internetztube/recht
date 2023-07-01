@@ -334,11 +334,10 @@ betreffend einen Psychotherapeuten unverzüglich zu verständigen.
 (3) Die Geschäftsführung des Psychotherapiebeirates obliegt einer als „Büro des Psychotherapiebeirates“ zu bezeichnenden Organisationseinheit des Bundeskanzleramtes. Diese ist von einem rechtskundigen Beamten zu leiten und hat einen Schriftführer beizustellen.
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"NOR40222423","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 22a","id":"NOR40253506","since":"2023-07-01"} -->
 
-**Besondere Bestimmungen im Rahmen einer Pandemie**
-§ 22a. (1) Im Rahmen einer Pandemie darf der Bundesminister für Gesundheit, Soziales, Pflege und Konsumentenschutz die Vollsitzungen und Ausschusssitzungen des Psychotherapiebeirats aussetzen.
-(2) Die in den §§ 4, 5, 7, 8, 11, 12, 17 und 19 des Psychotherapiegesetzes vorgesehene verpflichtende Anhörung sowie die gemäß § 10 vorgesehene Begutachtung des Psychotherapiebeirats wird für die Dauer einer Pandemie ausgesetzt.
+**Umlaufbeschlüsse**
+§ 22a. Beschlüsse des Psychotherapiebeirates können bei entsprechend begründeter Notwendigkeit ersatzweise durch schriftliche Abstimmung gefasst werden (Umlaufbeschluss).
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40161796","since":"2014-04-25"} -->
@@ -404,3 +403,9 @@ betreffend einen Psychotherapeuten unverzüglich zu verständigen.
 (4) § 1a, § 11 Z 4, § 17 Abs. 3a und Abs. 6 sowie § 19 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2016 treten mit 18. Jänner 2016 in Kraft.
 (5) Das Inhaltsverzeichnis, § 1b samt Überschrift, § 16a Abs. 3 sowie § 17 Abs. 1 und 7 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
 (6) § 10 Abs. 1 Z 1 und Abs. 2 Z 1, § 11 Z 2, § 19 Abs. 5, 6 und 7 sowie § 26 Abs. 1 Z 4 und Abs. 2 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 treten mit 1. Juli 2018 in Kraft.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR40253507","since":"2023-07-01"} -->
+
+**Inkrafttretens- und Außerkrafttretensbestimmung des Bundesgesetzes BGBl. I Nr. 69/2023**
+§ 28. Der Eintrag im Inhaltsverzeichnis zu § 22a sowie § 22a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
