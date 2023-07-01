@@ -48,11 +48,11 @@ An höheren Schulen (§ 1 Abs. 1 Z 1 und 4 bis 6) sind nach Wahl der Prüfungska
 (5) Auf Zusatzprüfungen zur Reifeprüfung gemäß § 41 des Schulunterrichtsgesetzes sind die Bestimmungen der Unterabschnitte 2 und 3 des 3. Abschnittes der Prüfungsordnung AHS, BGBl. II Nr. 174/2012 in der jeweils geltenden Fassung, anzuwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40190853","since":"2016-09-01","amended_by":"BGBl. II Nr. 30/2017"} -->
+<!-- {"label":"§ 3","id":"NOR40253881","since":"2023-07-01","amended_by":"BGBl. II Nr. 207/2023"} -->
 
 **Prüfungsgebiete**
 § 3. (1) Die abschließende Arbeit umfasst die Bearbeitung eines Themas, das nach Maßgabe des 4. Abschnittes dem Bildungsziel der jeweiligen Schulart (Form, Fachrichtung) zu entsprechen hat. Im Übrigen umfasst ein Prüfungsgebiet den gesamten Lehrstoff des gleichnamigen (schulautonomen) Unterrichtsgegenstandes oder der gleichnamigen (schulautonomen) Unterrichtsgegenstände, soweit im 4. Abschnitt nicht anderes bestimmt wird.
-(2) Wenn in allen Schulstufen eine andere als die deutsche Sprache statt oder neben dieser als Unterrichtssprache vorgesehen war, so ist die abschließende Prüfung – ausgenommen in den sprachlichen Prüfungsgebieten und im Prüfungsgebiet „Angewandte Mathematik“ (standardisiert) – in dieser Sprache statt der deutschen Sprache bzw. in beiden Unterrichtssprachen im annähernd gleichen Umfang abzuhalten. In diesen Fällen sind die Aufgabenstellungen in beiden Sprachen abzufassen. An der Zweisprachigen Handelsakademie in Klagenfurt sind im Prüfungsgebiet „Angewandte Mathematik“ (standardisiert) die Aufgabenstellungen in slowenischer und in deutscher Sprache abzufassen.
+(2) Wenn in allen Schulstufen eine andere als die deutsche Sprache statt oder neben dieser als Unterrichtssprache vorgesehen war, so ist die abschließende Prüfung – ausgenommen in den sprachlichen Prüfungsgebieten und im Prüfungsgebiet „Angewandte Mathematik“ (standardisiert) – in dieser Sprache statt der deutschen Sprache bzw. in beiden Unterrichtssprachen im annähernd gleichen Umfang abzuhalten. In diesen Fällen sind die Aufgabenstellungen in beiden Sprachen abzufassen. An der Zweisprachigen Handelsakademie in Klagenfurt und an zweisprachigen Höheren Lehranstalten für wirtschaftliche Berufe in Kärnten sind im Prüfungsgebiet „Angewandte Mathematik“ (standardisiert) die Aufgabenstellungen in slowenischer und in deutscher Sprache abzufassen.
 (3) Auf Antrag der Prüfungskandidatin oder des Prüfungskandidaten entfällt die Ablegung der abschließenden Prüfung in einzelnen Prüfungsgebieten, wenn diese im Rahmen einer abschließenden Prüfung an einer anderen Schulart (Form, Fachrichtung) oder im Rahmen der Berufsreifeprüfung erfolgreich absolviert worden sind und die Schulleiterin oder der Schulleiter die Gleichwertigkeit der Prüfung feststellt.
 (4) Im Falle einer Beeinträchtigung durch eine Körper- oder Sinnesbehinderung, die geeignet ist, das Prüfungsergebnis zu beeinflussen, sind durch die Vorsitzende oder den Vorsitzenden Vorkehrungen im organisatorischen Ablauf und in der Durchführung der abschließenden Prüfung festzulegen, die ohne Änderung des Anforderungsniveaus eine nach Möglichkeit barrierefreie Ablegung der Prüfung durch die betreffende Prüfungskandidatin oder den betreffenden Prüfungskandidaten ermöglichen. Die Schulleiterin oder der Schulleiter hat die erforderlichen Veranlassungen zu treffen.
 
@@ -124,11 +124,11 @@ An höheren Schulen (§ 1 Abs. 1 Z 1 und 4 bis 6) sind nach Wahl der Prüfungska
 (2) Die Prüfungstermine für die standardisierten Prüfungsgebiete (Klausurarbeiten und mündliche Kompensationsprüfungen) werden gemäß § 36 Abs. 4 Z 2 und 3 des Schulunterrichtsgesetzes gesondert verordnet.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40190856","since":"2016-09-01","amended_by":"BGBl. II Nr. 30/2017"} -->
+<!-- {"label":"§ 12","id":"NOR40253882","since":"2023-07-01","amended_by":"BGBl. II Nr. 207/2023"} -->
 
 **Prüfungsgebiete der Klausurprüfung**
 § 12. (1) Die Klausurprüfung umfasst schriftliche, grafische und/oder praktische Klausurarbeiten nach Maßgabe des 4. Abschnittes. An höheren Schulen (§ 1 Abs. 1 Z 1 und 4 bis 6) umfasst die Klausurprüfung nach Maßgabe des 4. Abschnittes jedenfalls je eine schriftliche Klausurarbeit aus zumindest drei der folgenden Prüfungsgebiete:
-- 1. „Deutsch“ (standardisiert), an der zweisprachigen Handelsakademie in Klagenfurt alternativ „Slowenisch“ (standardisiert)
+- 1. „Deutsch“ (standardisiert), an der zweisprachigen Handelsakademie in Klagenfurt und an zweisprachigen Höheren Lehranstalten für wirtschaftliche Berufe in Kärnten alternativ „Slowenisch“ (standardisiert)
 - 2. „Lebende Fremdsprache“ (in den Sprachen Englisch, Französisch, Italienisch und Spanisch standardisiert),
 - 3. „Angewandte Mathematik“ (standardisiert) und
 - 4. eine weitere schriftliche, graphische und/oder praktische Klausurarbeit.
@@ -800,10 +800,10 @@ Die Wahl des Pflichtgegenstandes gemäß Z 1 und 2 obliegt der Prüfungskandidat
 (8) Für die Kombination von Pflichtgegenständen gemäß Abs. 4 Z 2 hat die Schulleiterin oder der Schulleiter innerhalb der ersten drei Wochen der letzten Schulstufe alle geeigneten Gegenstandskombinationen durch Anschlag in der Schule bekannt zu machen.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40207357","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
+<!-- {"label":"§ 52","id":"NOR40253883","since":"2023-07-01","amended_by":"BGBl. II Nr. 207/2023"} -->
 
-**10. Unterabschnitt Reife- und Diplomprüfung an der Höheren Lehranstalt für wirtschaftliche Berufe**
-**(einschließlich des Aufbaulehrganges und des Aufbaulehrganges für Hörbeeinträchtigte; ausgenommen die Fachrichtungen „Kommunikations- und Mediendesign“, „Sozialmanagement“, „Kultur- und Kongressmanagement“ sowie „Umwelt und Wirtschaft“)**
+**10. Unterabschnitt**
+**Reife- und Diplomprüfung an der Höheren Lehranstalt für wirtschaftliche Berufe (einschließlich des Aufbaulehrganges und des Aufbaulehrganges für Hörbeeinträchtigte; ausgenommen die Fachrichtungen „Kommunikations- und Mediendesign“, „Sozialmanagement“, „Kultur- und Kongressmanagement“, „Umwelt und Wirtschaft“ sowie „Wasser- und Kommunalwirtschaft“)**
 **Vorprüfung**
 § 52. (1) Die Vorprüfung umfasst die Prüfungsgebiete
 - 1. „Küchenmanagement“ (300 Minuten einschließlich Arbeitsplanung und Vorarbeiten, praktisch) und
@@ -830,7 +830,7 @@ Die Wahl des Pflichtgegenstandes gemäß Z 1 und 2 obliegt der Prüfungskandidat
 - 7. einen Pflichtgegenstand gemäß Z 1, 2, 3, 4, 5 oder 6 in Kombination mit einem zweiten Pflichtgegenstand.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40207359","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
+<!-- {"label":"§ 54","id":"NOR40253884","since":"2023-07-01","amended_by":"BGBl. II Nr. 207/2023"} -->
 
 **Klausurprüfung**
 § 54. (1) Die Klausurprüfung umfasst
@@ -839,6 +839,7 @@ Die Wahl des Pflichtgegenstandes gemäß Z 1 und 2 obliegt der Prüfungskandidat
   - a) „Lebende Fremdsprache“ gemäß § 12 Abs. 1 Z 2 oder
   - b) „Angewandte Mathematik“ gemäß § 12 Abs. 1 Z 3 oder
   - c) „Angewandte Betriebswirtschaft und Rechnungswesen“ (300 Minuten, schriftlich).
+An zweisprachigen Höheren Lehranstalten für wirtschaftliche Berufe in Kärnten umfasst die Klausurprüfung abweichend von Z 1 nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten eine Klausurarbeit im Prüfungsgebiet „Deutsch“ gemäß Z 1 oder im Prüfungsgebiet „Slowenisch“ (standardisiert, 300 Minuten, schriftlich).
 (2) Am Aufbaulehrgang umfasst die Klausurprüfung für Prüfungskandidatinnen und Prüfungskandidaten mit dem alternativen Pflichtgegenstandsbereich „Gastronomie und Hotellerie“ zusätzlich zu den Klausurarbeiten gemäß Abs. 1
 - 1. eine Klausurarbeit im Prüfungsgebiet „Küchenmanagement“ (300 Minuten einschließlich Arbeitsplanung und Vorarbeiten, praktisch) und
 - 2. eine Klausurarbeit im Prüfungsgebiet „Restaurantmanagement“ (210 Minuten einschließlich Vorarbeiten, praktisch),
@@ -850,7 +851,7 @@ wobei für Prüfungskandidatinnen und Prüfungskandidaten, die den Lehrberuf Koc
 (7) Das Prüfungsgebiet „Restaurantmanagement“ gemäß Abs. 2 Z 2 umfasst den Teilbereich „Restaurant“ des Pflichtgegenstandes „Küchen- und Restaurantmanagement“.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40207360","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
+<!-- {"label":"§ 55","id":"NOR40253885","since":"2023-07-01","amended_by":"BGBl. II Nr. 207/2023"} -->
 
 **Mündliche Prüfung**
 § 55. (1) Die mündliche Prüfung umfasst
@@ -890,6 +891,10 @@ Die Wahl des Pflichtgegenstandes gemäß Z 1 bis 3 obliegt der Prüfungskandidat
 (8) Am Aufbaulehrgang und am Aufbaulehrgang für Hörbeeinträchtigte sind die Prüfungsgebiete „Schwerpunktfach Fachkolloquium Globalwirtschaft, Wirtschaftsgeografie und Volkswirtschaft“ gemäß Abs. 2 Z 1 sowie „Wahlfach Politische Bildung und Recht“ gemäß Abs. 4 Z 5 nicht wählbar.
 (9) Am Aufbaulehrgang für Hörbeeinträchtigte sind die Prüfungsgebiete „Berufsbezogene Kommunikation in der Fremdsprache (mit Bezeichnung der Fremdsprache)“ gemäß Abs. 1 Z 2 lit. b und „Wahlfach Mehrsprachigkeit (mit Bezeichnung der beiden lebenden Fremdsprachen)“ gemäß Abs. 4 Z 3 nicht wählbar.
 (10) Für die Kombination von Pflichtgegenständen gemäß Abs. 2 Z 6 und Abs. 4 Z 2 hat die Schulleiterin oder der Schulleiter innerhalb der ersten drei Wochen der letzten Schulstufe alle geeigneten Gegenstandskombinationen durch Anschlag in der Schule bekannt zu machen.
+(11) An zweisprachigen Höheren Lehranstalten für wirtschaftliche Berufe in Kärnten ist abweichend von § 3 Abs. 2 eine mündliche Teilprüfung
+- 1) in der Unterrichtssprache Slowenisch, wenn zur Klausurprüfung gemäß § 54 Abs. 1 das Prüfungsgebiet „Deutsch“ gewählt wurde, oder
+- 2) in der Unterrichtssprache Deutsch, wenn zur Klausurprüfung gemäß § 54 Abs. 1 das Prüfungsgebiet „Slowenisch“ gewählt wurde,
+abzulegen.
 
 ## § 55a
 <!-- {"label":"§ 55a","id":"NOR40207392","since":"2018-09-01","amended_by":"BGBl. II Nr. 231/2018"} -->
@@ -2082,7 +2087,7 @@ in der Fassung vor der Novelle BGBl. II Nr. 231/2018 sind bis zum Wirksamwerden 
 § 94. Auf Abschlussprüfungen an der Handelsschule sind bis zum Wirksamwerden der Bestimmungen des 4. Abschnittes Unterabschnitt 16 (§§ 71 bis 73) gemäß § 95 Abs. 2 Z 5 auf abschließende Prüfungen ab dem Haupttermin 2017 die Übergangsbestimmungen gemäß Anlage 2 auf abschließende Prüfungen im Haupttermin 2016 (sowie auf Wiederholungen dieser Prüfungen auch nach diesem Zeitpunkt) anzuwenden.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40253181","since":"2023-06-02","amended_by":"BGBl. II Nr. 160/2023"} -->
+<!-- {"label":"§ 95","id":"NOR40253886","since":"2023-07-01","amended_by":"BGBl. II Nr. 207/2023"} -->
 
 **Inkrafttreten**
 § 95. (1) Diese Verordnung, die §§ 10, 25 Abs. 1 Z 1 und 2, § 28 Abs. 1, § 31 Abs. 1, § 35 Abs. 1, § 39 Abs. 1, § 42 Abs. 1, § 45 Abs. 1, § 48 Abs. 1 Z 1 und 2, § 51 Abs. 1, § 57 Abs. 1 sowie § 66 Abs. 1 Z 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 265/2012, tritt mit 1. September 2012 in Kraft und findet abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit Haupttermin ab 2016 Anwendung.
@@ -2123,6 +2128,9 @@ in der Fassung vor der Novelle BGBl. II Nr. 231/2018 sind bis zum Wirksamwerden 
 - 2. Der 14a. Unterabschnitt des 4. Abschnitts tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und findet auf abschließende Prüfungen mit Haupttermin ab 2028 Anwendung.
 - 3. Der 14b. Unterabschnitt des 4. Abschnitts tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und findet auf abschließende Prüfungen mit Haupttermin ab 2026 Anwendung.
 (11) § 20 Abs. 2, § 26 Abs. 3 Z 1a, § 35c Abs. 3 Z 1, § 56 Z 5 lit. a, § 70 Abs. 1 Z 3 lit. a, § 70c Abs. 1 Z 3 lit. a, § 70f Abs. 1 Z 3 lit. a, § 70i Abs. 1 Z 3 lit. a, § 70l Abs. 1 Z 3 lit. a, § 70o Abs. 1 Z 3 lit. a und § 91 Abs. 1 Z 3 lit. b in der Fassung der Verordnung BGBl. II Nr. 160/2023 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(12) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 207/2023 treten wie folgt in Kraft:
+- 1. Das Inhaltsverzeichnis sowie die Überschrift des 10. Unterabschnittes des 4. Abschnittes treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
+- 2. § 3 Abs. 2, § 12 Abs. 1 Z 1, § 54 Abs. 1 sowie § 55 Abs. 11 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf Reife- und Diplomprüfungen mit Haupttermin ab dem Schuljahr 2027/28 Anwendung.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40190868","since":"2016-09-01","amended_by":"BGBl. II Nr. 30/2017"} -->
