@@ -88,7 +88,7 @@ nicht berührt.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 57/2008)
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40222365","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 3a","id":"NOR40244592","since":"2023-07-01","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **Unterstützung bei der Basisversorgung**
 § 3a. (1) Angehörige von Sozialbetreuungsberufen nach der Vereinbarung gemäß Artikel 15a Bundes-Verfassungsgesetz (B-VG) zwischen dem Bund und den Ländern über Sozialbetreuungsberufe, BGBl. I Nr. 55/2005, die
@@ -106,7 +106,7 @@ sind zur Durchführung unterstützender Tätigkeiten bei der Basisversorgung gem
 (6) Personen gemäß Abs. 3 sind verpflichtet,
 - 1. die Durchführung der angeordneten Tätigkeiten ausreichend und regelmäßig zu dokumentieren und die Dokumentation den Angehörigen der Gesundheitsberufe, die die betreute Person pflegen und behandeln, zugänglich zu machen, sowie
 - 2. der anordnenden Person unverzüglich alle Informationen zu erteilen, die für die Anordnung von Bedeutung sein könnten, insbesondere Veränderung des Zustandsbilds der betreuten Person oder Unterbrechung oder Beendigung der Betreuungstätigkeit.
-(7) Für die Dauer einer Pandemie dürfen für unterstützende Tätigkeiten bei der Basisversorgung auch Personen herangezogen werden, die weder zur Ausübung eines Gesundheits- und Krankenpflegeberufs noch das Ausbildungsmodul gemäß Abs. 1 Z 2 absolviert haben. Abs. 6 ist auch für diese Fälle anzuwenden.
+(Anm.: Abs. 7 mit Ablauf des 30.6.2023 außer Kraft getreten)
 
 ## § 3b
 <!-- {"label":"§ 3b","id":"NOR40204885","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
@@ -373,7 +373,7 @@ einzelne ärztliche Tätigkeiten weiter zu übertragen, sofern und soweit diese 
 - 9. der Förderung der Gesundheitskompetenz.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40222366","since":"2020-04-05","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 17","id":"NOR40241368","since":"2023-07-01","amended_by":"BGBl. I Nr. 23/2020"} -->
 
 **Spezialisierungen**
 § 17. (1) Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege können
@@ -392,7 +392,7 @@ erwerben.
 - 9. Hospiz- und Palliativversorgung
 - 10. Psychogeriatrische Pflege.
 (3) Voraussetzung für die Ausübung von Spezialisierungen gemäß Abs. 2, die über die Kompetenzen gemäß §§ 14 bis 16 hinausgehen, ist die erfolgreiche Absolvierung der entsprechenden Sonderausbildung oder Spezialisierung, Niveau 2 (Befugniserweiterung), innerhalb von fünf Jahren ab Aufnahme der Tätigkeit.
-(3a) Für die Dauer einer Pandemie wird die Frist von fünf Jahren gemäß Abs. 3 gehemmt. Weiters sind Berufsangehörige, die bereits bis zu fünf Jahre Tätigkeiten einer Spezialisierung gemäß Abs. 2 ausgeübt und nicht die entsprechende Sonderausbildung bzw. Spezialisierung erfolgreich absolviert haben, für die Dauer einer Pandemie berechtigt, über die Kompetenzen gemäß §§ 14 bis 16 hinausgehende Tätigkeiten dieser Spezialisierung auszuüben.
+(Anm.: Abs. 3a mit Ablauf des 30.6.2023 außer Kraft getreten.)
 (4) Personen, die eine spezielle Grundausbildung in der Kinder- und Jugendlichenpflege bzw. in der psychiatrischen Gesundheits- und Krankenpflege nach den Bestimmungen des 6. Abschnitts in der Fassung vor der Novelle BGBl. I Nr. 75/2016 erfolgreich absolviert haben, sind
 - 1. zur Ausübung der Spezialisierungen gemäß § 18 bzw. § 19 und
 - 2. zur Ausübung der allgemeinen Gesundheits- und Krankenpflege, sofern und soweit sie über die erforderlichen Kenntnisse und Fertigkeiten verfügen,
