@@ -213,7 +213,7 @@ besonderer Wert zu legen ist.
 (4) Dem Stiftungsvorstand gebührt eine angemessene Aufwandsentschädigung, deren Höhe unter Berücksichtigung des regelmäßig zu erwartenden Arbeitsanfalls vom Aufsichtsorgan gemäß § 13 Abs. 4 Z 3 lit. e im Ausmaß von bis zu acht 630stel des Jahresbezuges pro Kalendermonat festzusetzen ist.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40243219","since":"2022-04-14","amended_by":"BGBl. I Nr. 53/2022"} -->
+<!-- {"label":"§ 10","id":"NOR40252816","since":"2023-07-01","amended_by":"BGBl. I Nr. 52/2023"} -->
 
 **Stiftungsrat**
 § 10. (1) Der Stiftungsrat besteht aus sechs Mitgliedern, die von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung jeweils für die Dauer von fünf Jahren zu bestellen sind, wobei
@@ -229,8 +229,8 @@ Im Fall der Z 2 und 3 ist von der zur Bestellung berechtigten Bundesministerin o
 (4) Folgende Personen dürfen dem Stiftungsrat nicht angehören:
 - 1. die Mitglieder
   - a) von anderen Organen der Stiftung,
-  - b) von Organen des Rates für Forschung und Technologieentwicklung,
-  - c) des Wissenschaftsrates,
+  - b) von Organen des Forschungs-, Wissenschafts-, Innovations- und Technologieentwicklungsrates,
+(Anm.: lit. c aufgehoben durch Art. 4 Z 2, BGBl. I Nr. 52/2023)
   - d) von Organen der Nationalstiftung für Forschung, Technologie und Entwicklung,
   - e) der Bundesregierung oder einer Landesregierung, des Nationalrates, des Bundesrates, oder eines sonstigen allgemeinen Vertretungskörpers,
 - 2. Funktionäre einer politischen Partei,
