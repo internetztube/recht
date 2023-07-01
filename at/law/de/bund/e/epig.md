@@ -60,13 +60,13 @@ language_status: "official"
 (5) § 30 Abs. 5 Datenschutzgesetz, BGBl. I Nr. 165/1999 zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 24/2018, ist im Rahmen dieser Bestimmung nicht anwendbar.
 
 ## § 3b
-<!-- {"label":"§ 3b","id":"NOR40245482","since":"2022-07-20","amended_by":"BGBl. I Nr. 103/2022"} -->
+<!-- {"label":"§ 3b","id":"NOR40230594","since":"2021-01-21","amended_by":"BGBl. I Nr. 23/2021"} -->
 
 **SARS-CoV-2-Antigentests zur Eigenanwendung**
 § 3b. Liegt nach Durchführung eines SARS-CoV-2-Antigentests zur Eigenanwendung ein positives Testergebnis vor, hat die betroffene Person unverzüglich die Gesundheitsbehörde beispielsweise über die Hotline 1450 zu informieren oder selbständig eine Nachtestung bei einer dafür befugten Stelle zu veranlassen. Eine Nachtestung soll innerhalb von 48 Stunden erfolgen. Sofern eine Absonderung gemäß §§ 7 oder 17 vorgesehen ist, ist bis zum Vorliegen des Testergebnisses der Nachtestung unverzüglich eine selbstüberwachte Heimquarantäne anzutreten; dabei gilt für die Entgeltfortzahlung und den Ersatz § 32 sinngemäß.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40248431","since":"2022-12-07","amended_by":"BGBl. I Nr. 195/2022"} -->
+<!-- {"label":"§ 4","id":"NOR40253514","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
 
 **Register der anzeigepflichtigen Krankheiten**
 § 4. (1) Der für das Gesundheitswesen zuständige Bundesminister hat ein elektronisches Register betreffend die Anzeigen nach § 1 Abs. 1 und 2, § 2 Abs. 2, § 28c und die Anzeigen nach §§ 5 und 11 des Tuberkulosegesetzes, BGBl. Nr. 127/1968, zu betreiben. Der für das Gesundheitswesen zuständige Bundesminister ist Verantwortlicher. Hinsichtlich der Verarbeitung personenbezogener Daten nach diesem Bundesgesetz besteht kein Widerspruchsrecht gemäß Art. 21 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1.
@@ -100,7 +100,7 @@ Der für das Gesundheitswesen zuständige Bundesminister ist berechtigt, die ihm
 (Anm.: Abs. 18 bis 24 aufgehoben durch Art. 1 Z 7, BGBl. I Nr. 100/2021)
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR40244870","since":"2022-07-01","amended_by":"BGBl. I Nr. 89/2022"} -->
+<!-- {"label":"§ 4a","id":"NOR40234491","since":"2023-07-01","amended_by":"BGBl. I Nr. 100/2021"} -->
 
 **Statistik-Register**
 § 4a. (1) Die Daten (§ 4 Abs. 3 und Abs. 3b und 14 bis 17) sind unmittelbar nach erfolgter Meldung auch in ein vom für das Gesundheitswesen zuständigen Bundesminister zu betreibendes Statistik-Register überzuführen. Dieses dient der Statistik und wissenschaftlichen Forschung.
@@ -111,7 +111,7 @@ Der für das Gesundheitswesen zuständige Bundesminister ist berechtigt, die ihm
 (6) Der für das Gesundheitswesen zuständige Bundesminister stattet die COVID-19-bezogenen Daten des Statistik-Registers mit dem verschlüsselten bereichsspezifischen Personenkennzeichen Amtliche Statistik (vbPK-AS) aus. Der Bundesanstalt „Statistik Österreich“ (Bundesanstalt) sind auf deren Anfrage binnen vier Wochen zum Zweck der statistischen Aufbereitung und wissenschaftliche Erforschung der COVID-19-Krisensituation die mit dem verschlüsselten bereichsspezifischen Personenkennzeichen Amtliche Statistik (vbPK-AS) versehenen COVID-19-bezogenen Daten des Statistik-Registers zu übermitteln. Der für das Gesundheitswesen zuständige Bundesminister ist berechtigt, die mit dem vbPKAS versehenen COVID19-bezogenen Daten des Statistik-Registers zum Zweck der Erstellung von Statistiken im Zusammenhang mit der epidemiologischen Überwachung sowie dem Monitoring der Wirksamkeit der Maßnahmen in Bezug auf die Bekämpfung von COVID19 mit einem konkreten, näher zu bezeichnenden Auftrag an die Bundesanstalt zu übermitteln und die Bundesanstalt erstellt aus den ihr übermittelten Daten die Statistik (§ 4 in Verbindung mit § 23 Abs. 1 Z 1 des Bundesstatistikgesetzes 2000, BGBl. I Nr. 163/1999).
 
 ## § 4b
-<!-- {"label":"§ 4b","id":"NOR40238371","since":"2021-10-23","amended_by":"BGBl. I Nr. 183/2021"} -->
+<!-- {"label":"§ 4b","id":"NOR40232020","since":"2021-05-28","amended_by":"BGBl. I Nr. 90/2021"} -->
 
 **Zertifikate im Zusammenhang mit SARSCoV2**
 § 4b. (1) Zum Nachweis der Durchführung eines Tests auf eine Infektion mit SARSCoV2, einer überstandenen Infektion mit SARSCoV2 und einer empfangenen Schutzimpfung gegen COVID19 können folgende Zertifikate herangezogen werden:
@@ -142,7 +142,7 @@ in gedruckter Form zur Verfügung zu stellen. Zertifikate dürfen in gedruckter 
 (10) Die für die Umsetzung der §§ 4b bis 4e erforderlichen Mittel sind den genannten Rechtsträgern aus dem COVID19-Krisenbewältigungsfonds zu ersetzen.
 
 ## § 4c
-<!-- {"label":"§ 4c","id":"NOR40234494","since":"2021-06-04","amended_by":"BGBl. I Nr. 100/2021"} -->
+<!-- {"label":"§ 4c","id":"NOR40232021","since":"2021-05-28","amended_by":"BGBl. I Nr. 90/2021"} -->
 
 **Testzertifikat**
 § 4c. (1) Das Testzertifikat hat folgende Daten zu enthalten:
@@ -202,7 +202,7 @@ in gedruckter Form zur Verfügung zu stellen. Zertifikate dürfen in gedruckter 
 (6) Sämtliche Daten im EPIService sind eine Woche nach Gültigkeitsende des Genesungszertifikats zu löschen.
 
 ## § 4e
-<!-- {"label":"§ 4e","id":"NOR40248432","since":"2022-12-07","amended_by":"BGBl. I Nr. 195/2022"} -->
+<!-- {"label":"§ 4e","id":"NOR40234503","since":"2021-06-04","amended_by":"BGBl. I Nr. 100/2021"} -->
 
 **Impfzertifikat**
 § 4e. (1) Das Impfzertifikat hat folgende Daten zu enthalten:
@@ -226,7 +226,7 @@ in gedruckter Form zur Verfügung zu stellen. Zertifikate dürfen in gedruckter 
 (7) Sämtliche Daten im EPIService sind bis zum 30. Juni 2023 zu löschen.
 
 ## § 4f
-<!-- {"label":"§ 4f","id":"NOR40238373","since":"2021-10-23","amended_by":"BGBl. I Nr. 183/2021"} -->
+<!-- {"label":"§ 4f","id":"NOR40234504","since":"2021-06-04","amended_by":"BGBl. I Nr. 100/2021"} -->
 
 **Verarbeitung der Nachweise durch Überprüfende**
 § 4f. (1) Überprüfende (§ 1 Abs. 5d Z 1 bis 3 des COVID19-Maßnahmengesetzes – COVID19MG, BGBl. I Nr. 12/2020) dürfen Zertifikate gemäß § 4b Abs. 1 zum Zweck ihrer Verifizierung verarbeiten. Die Authentifizierung der Überprüfenden hat zu unterbleiben.
@@ -243,7 +243,7 @@ in gedruckter Form zur Verfügung zu stellen. Zertifikate dürfen in gedruckter 
 (7) Jede über das für die Verifizierung von Zertifikaten unbedingt erforderliche Ausmaß hinausgehende Verarbeitung von Daten durch Überprüfende ist unzulässig.
 
 ## § 4g
-<!-- {"label":"§ 4g","id":"NOR40248433","since":"2022-12-07","amended_by":"BGBl. I Nr. 195/2022"} -->
+<!-- {"label":"§ 4g","id":"NOR40244872","since":"2022-07-01","amended_by":"BGBl. I Nr. 89/2022"} -->
 
 **Erinnerungen an Impfungen gegen COVID19**
 § 4g. (1) Der für das Gesundheitswesen zuständige Bundesminister ist als datenschutzrechtlich Verantwortlicher (Art. 4 Z 7 DSGVO) ermächtigt, Personen, für die gemäß den jeweils gültigen Impfempfehlungen des Nationalen Impfgremiums die Vervollständigung der Grundimmunisierung gegen COVID19 empfohlen wird, an diese Grundimmunisierung zu erinnern. Die Vervollständigung der Grundimmunisierung ist die Verabreichung einer weiteren Dosis nach Abschluss der ersten Impfserie zur Vervollständigung des Impfschutzes gegen COVID19.
@@ -275,7 +275,7 @@ Der für das Gesundheitswesen zuständige Bundesminister hat der ELGA GmbH jewei
 (5) Der für das Gesundheitswesen zuständige Bundesminister kann Mitarbeiter der Österreichischen Agentur für Gesundheit und Ernährungssicherheit als Sachverständige für die Abklärung von Ausbruchsclustern bestellen, wenn diese mehrere Bundesländer betreffen. Diese sind berechtigt, unter Wahrung der Amtsverschwiegenheit und aller Erfordernisse des Datenschutzes Einsicht in alle Unterlagen zu nehmen, davon Kopien anzufertigen sowie mit den betroffenen Personen einschließlich Kontaktpersonen direkt Kontakt aufzunehmen, soweit dies zur Abklärung des Ausbruchsclusters unbedingt erforderlich ist. Die nach diesem Bundesgesetz zuständigen Behörden der Länder sind verpflichtet, diesen Experten auf Verlangen die zur Besorgung ihrer Aufgaben unbedingt erforderlichen Auskünfte zu erteilen.
 
 ## § 5a
-<!-- {"label":"§ 5a","id":"NOR40242812","since":"2022-03-18","amended_by":"BGBl. I Nr. 21/2022"} -->
+<!-- {"label":"§ 5a","id":"NOR40253525","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
 
 **Durchführung von Screeningprogrammen im Rahmen der Bekämpfung von COVID-19**
 § 5a. (1) Der für das Gesundheitswesen zuständige Bundesminister kann, soweit dies zur Beurteilung der bereits gesetzten Bekämpfungsmaßnahmen, zur Planung der weiteren Bekämpfungsstrategie, zum Schutz bestimmter von der Pandemie besonders betroffener Personengruppen oder zur Sicherung der Funktionsfähigkeit des Gesundheitssystems notwendig ist, Screeningprogramme
@@ -331,7 +331,7 @@ Screeningprogramme gemäß Abs. 1 auf Kosten des Bundes nach § 36 Abs. 1 lit. a
 (7) § 4 Abs. 9, 10 und 12 bis 14 gilt sinngemäß.
 
 ## § 5c
-<!-- {"label":"§ 5c","id":"NOR40244227","since":"2022-06-11"} -->
+<!-- {"label":"§ 5c","id":"NOR40228854","since":"2020-12-19","amended_by":"BGBl. I Nr. 136/2020"} -->
 
 **Erhebung von Kontaktdaten**
 § 5c. (1) Zum Zweck der Ermittlung von Kontaktpersonen bei Umgebungsuntersuchungen kann, soweit und solange dies aufgrund der COVID-19-Pandemie unbedingt erforderlich und verhältnismäßig ist, längstens jedoch bis 30. Juni 2023, durch Verordnung bestimmt werden, dass
@@ -466,7 +466,7 @@ Die gemäß Abs. 1 zur Aufbewahrung Verpflichteten haben insbesondere sicherzust
 (BGBl. Nr. 151/1947, Artikel II Z 5 lit. e.)
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40234227","since":"2022-01-01","amended_by":"BGBl. I Nr. 90/2021"} -->
+<!-- {"label":"§ 15","id":"NOR40253516","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
 
 **Maßnahmen gegen das Zusammenströmen größerer Menschenmengen.**
 § 15. (1) Sofern und solange dies im Hinblick auf Art und Umfang des Auftretens einer meldepflichtigen Erkrankung zum Schutz vor deren Weiterverbreitung unbedingt erforderlich ist, sind Veranstaltungen, die ein Zusammenströmen größerer Menschenmengen mit sich bringen,
@@ -548,7 +548,7 @@ Erforderlichenfalls sind die Maßnahmen gemäß Z 1 bis 3 nebeneinander zu ergre
 § 23. Beim Auftreten von Scharlach, Diphtherie, Abdominaltyphus, Paratyphus, Ruhr, Flecktyphus, Blattern, Asiatischer Cholera, Pest, Ägyptischer Augenentzündung, Milzbrand oder Rotz kann der Verkehr mit Gegenständen, die als Träger von Krankheitskeimen in Betracht kommen und aus einem von der Krankheit befallenen Gebiete stammen, untersagt oder von bestimmten Vorsichten abhängig gemacht werden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40238382","since":"2021-10-23","amended_by":"BGBl. I Nr. 183/2021"} -->
+<!-- {"label":"§ 24","id":"NOR40253517","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
 
 **Verkehrsbeschränkungen in Bezug auf Epidemiegebiete**
 § 24. (1) Sofern dies im Hinblick auf Art und Umfang des Auftretens einer meldepflichtigen Erkrankung zum Schutz vor deren Weiterverbreitung unbedingt erforderlich ist, sind für die in Epidemiegebieten aufhältigen Personen Verkehrsbeschränkungen anzuordnen. Ebenso können Beschränkungen für das Betreten von Epidemiegebieten angeordnet werden.
@@ -568,7 +568,7 @@ Erforderlichenfalls sind die Maßnahmen gemäß Z 1 bis 3 nebeneinander zu ergre
 (5) Im Zusammenhang mit Maßnahmen zur Verhinderung der Verbreitung von COVID-19 gelten als Epidemiegebiete gemäß Abs. 1 bestimmte örtlich abgegrenzte oder abgrenzbare Teile des Bundesgebietes, in denen außergewöhnliche regionale Umstände im Hinblick auf die Verbreitung von SARS-CoV-2 vorliegen. Außergewöhnliche regionale Umstände liegen etwa vor, wenn aufgrund der Bewertung der epidemiologischen Situation gemäß § 1 Abs. 7 COVID-19-MG im bundesweiten Vergleich ein besonders hohes Risiko der Verbreitung von SARS-CoV-2 anzunehmen ist oder wenn aufgrund wesentlich veränderter Eigenschaften des Virus die bereits gesetzten Bekämpfungsmaßnahmen oder die weitere Bekämpfungsstrategie erheblich gefährdet sind.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40238383","since":"2021-10-23","amended_by":"BGBl. I Nr. 183/2021"} -->
+<!-- {"label":"§ 25","id":"NOR40253518","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
 
 **Verkehrsbeschränkungen gegenüber dem Ausland**
 § 25. (1) Sofern dies im Hinblick auf Art und Umfang des Auftretens einer meldepflichtigen Erkrankung zum Schutz vor deren Weiterverbreitung unbedingt erforderlich ist, sind für die Einreise oder die Beförderung von Menschen in das Bundesgebiet oder für die Ein- und Durchfuhr von Waren Verkehrsbeschränkungen anzuordnen.
@@ -589,7 +589,7 @@ Erforderlichenfalls sind die Maßnahmen gemäß Z 1 bis 3 nebeneinander zu ergre
 (5) Im Zusammenhang mit Maßnahmen zur Verhinderung der Verbreitung von COVID19 gelten für das Erfordernis eines Nachweises über eine lediglich geringe epidemiologische Gefahr § 1 Abs. 5 Z 5 und Abs. 5a bis 5d COVID19-MG sinngemäß.
 
 ## § 25a
-<!-- {"label":"§ 25a","id":"NOR40234497","since":"2021-05-29","amended_by":"BGBl. I Nr. 100/2021"} -->
+<!-- {"label":"§ 25a","id":"NOR40228850","since":"2020-12-19","amended_by":"BGBl. I Nr. 136/2020"} -->
 
 § 25a. (1) In einer Anordnung nach § 25 kann geregelt werden, dass Personen, die aus Staaten oder Gebieten mit Vorkommen von COVID-19 einreisen oder innerhalb eines bestimmten Zeitraums vor der Einreise dort aufhältig waren und dies die epidemiologische Situation erfordert, verpflichtet sind, der für den Wohnsitz oder Aufenthalt örtlich zuständigen Bezirksverwaltungsbehörde als Gesundheitsbehörde die in Abs. 2 genannten Daten bekannt zu geben.
 (2) Daten gemäß Abs. 1 sind:
@@ -660,7 +660,7 @@ Erforderlichenfalls sind die Maßnahmen gemäß Z 1 bis 3 nebeneinander zu ergre
 (2) Bei der Bestellung der Epidemieärzte werden ihre Bezüge durch Vertrag mit der Maßgabe geregelt, daß sie im Falle ihrer Erkrankung auch dann, wenn sie nicht die Berufsunfähigkeit begründet, ihren vollen Gehalt fortbeziehen.
 
 ## § 27a
-<!-- {"label":"§ 27a","id":"NOR40226524","since":"2020-09-17"} -->
+<!-- {"label":"§ 27a","id":"NOR40223148","since":"2020-05-15","amended_by":"BGBl. I Nr. 43/2020"} -->
 
 § 27a. Sofern es bei Maßnahmen nach diesem Bundesgesetz im Rahmen der Bekämpfung der Ausbreitung des Erregers SARS-CoV-2 erforderlich ist, kann der Landeshauptmann, wenn sich die Tätigkeit auf das gesamte Landesgebiet erstrecken können soll, oder der für das Gesundheitswesen zuständige Bundesminister, wenn sich die Tätigkeit auf das gesamte Bundesgebiet erstrecken können soll, – soweit es sich nicht um Ärzten vorbehaltene Tätigkeiten handelt – auch andere geeignete Personen zur Unterstützung bei Maßnahmen gemäß diesem Bundesgesetz unter Wahrung der Amtsverschwiegenheit und aller Erfordernisse des Datenschutzes bestellen. Deren Handeln ist der Bezirksverwaltungsbehörde zuzurechnen. Jedenfalls als geeignet gelten Personen, die ihren Beruf bzw. die Tätigkeiten des Sanitäters in Einrichtungen gemäß § 23 Sanitätergesetz, BGBl. I Nr. 30/2002, ausüben.
 
@@ -697,7 +697,7 @@ von kranken, krankheitsverdächtigen oder ansteckungsverdächtigen Personen als 
 (4) Soweit dies zur Erfüllung der Verpflichtungen aus den IGV erforderlich ist, sind Bezirksverwaltungsbehörden und Landeshauptmänner berechtigt, im Rahmen des Abs. 3 auch personenbezogene Informationen zu übermitteln und ist der für das Gesundheitswesen zuständige Bundesminister berechtigt, personenbezogene Informationen an Bezirksverwaltungsbehörden, Landeshauptmänner, die WHO und zuständige Behörden im Ausland zu übermitteln.
 
 ## § 28c
-<!-- {"label":"§ 28c","id":"NOR40231454","since":"2021-02-27"} -->
+<!-- {"label":"§ 28c","id":"NOR40221501","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
 
 **Naturwissenschaftliche, insbesondere veterinärmedizinische Einrichtungen nach § 2 Abs. 2 Z 1 Ärztegesetz 1998**
 § 28c. (1) Die Einrichtungen sind verpflichtet, vor Aufnahme ihrer Tätigkeit für den Menschen dies dem Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz unter Nachweis ihrer fachlichen Eignung zu melden. Diese Meldungen sind den Bezirksverwaltungsbehörden zur Kenntnis zu bringen.
@@ -707,7 +707,7 @@ von kranken, krankheitsverdächtigen oder ansteckungsverdächtigen Personen als 
 (5) Besteht der begründete Verdacht, dass durch eine Einrichtung gegen Abs. 4 verstoßen wird, hat der für das Gesundheitswesen zuständige Bundesminister einer Einrichtung die Tätigkeit für den Menschen zu untersagen, wenn gegen Abs. 4 verstoßen wird und dadurch eine Gefährdung von Menschen zu besorgen ist.
 
 ## § 28d
-<!-- {"label":"§ 28d","id":"NOR40234499","since":"2021-05-29"} -->
+<!-- {"label":"§ 28d","id":"NOR40228855","since":"2020-12-19","amended_by":"BGBl. I Nr. 136/2020"} -->
 
 **Abstrichnahme im Zusammenhang mit der COVID-19-Pandemie**
 § 28d. (1) Im Rahmen von Screenings zur Bekämpfung der Ausbreitung des Erregers SARS-CoV-2 (COVID-19) sind
@@ -753,7 +753,7 @@ soweit sie nicht ohnedies auf Grund ihres gesetzlich festgelegten Tätigkeitsber
 (2) Die Abschätzung entfällt, wenn der Eigentümer oder Besitzer des Gegenstandes einen Entschädigungsanspruch nicht geltend zu machen erklärt.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40244879","since":"2022-07-01","amended_by":"BGBl. I Nr. 89/2022"} -->
+<!-- {"label":"§ 32","id":"NOR40253519","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
 
 **Vergütung für den Verdienstentgang.**
 § 32. (1) Natürlichen und juristischen Personen sowie Personengesellschaften des Handelsrechtes ist wegen der durch die Behinderung ihres Erwerbes entstandenen Vermögensnachteile dann eine Vergütung zu leisten, wenn und soweit
@@ -807,7 +807,7 @@ und dadurch ein Verdienstentgang eingetreten ist.
 (5) Dieser Paragraph findet auch auf die beim Krankentransport und bei der Desinfektion nach § 8 beschäftigten Personen Anwendung.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40242718","since":"2022-03-18","amended_by":"BGBl. I Nr. 21/2022"} -->
+<!-- {"label":"§ 36","id":"NOR40253520","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
 
 **Kostenbestreitung aus dem Bundesschatz.**
 § 36. (1) Aus dem Bundesschatz sind zu bestreiten:
@@ -834,16 +834,16 @@ und dadurch ein Verdienstentgang eingetreten ist.
 § 37. Wird als nicht mehr geltend festgestellt. (Übergangsnovelle BGBl. Nr. 269/1925.)
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40241685","since":"2022-02-06","amended_by":"BGBl. I Nr. 6/2022"} -->
+<!-- {"label":"§ 39","id":"NOR40240448","since":"2023-07-01","amended_by":"BGBl. I Nr. 98/2001"} -->
 
 **IV. HAUPTSTÜCK.**
 **Strafbestimmungen.**
 **Verletzung einer Anzeige- oder Meldepflicht.**
-§ 39. (1) Wer den in diesem Bundesgesetz enthaltenen oder auf Grund desselben erlassenen Anordnungen über die Erstattung von Anzeigen und Meldungen zuwiderhandelt, macht sich einer Verwaltungsübertretung schuldig und ist mit Geldstrafe von 218 Euro bis zu 2 180 Euro, im Wiederholungsfall bis zu 4 360 Euro, im Nichteinbringungsfall mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen.
+§ 39. (1) Wer den in diesem Bundesgesetz enthaltenen oder auf Grund desselben erlassenen Anordnungen über die Erstattung von Anzeigen und Meldungen zuwiderhandelt, macht sich einer Verwaltungsübertretung schuldig und ist mit Geldstrafe bis zu 2 180 Euro, im Nichteinbringungsfall mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen.
 (2) Die Strafverfolgung tritt nicht ein, wenn die Anzeige zwar nicht von den zunächst Verpflichteten, jedoch rechtzeitig gemacht worden ist.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40241686","since":"2022-02-06","amended_by":"BGBl. I Nr. 6/2022"} -->
+<!-- {"label":"§ 40","id":"NOR40240449","since":"2023-07-01","amended_by":"BGBl. I Nr. 136/2020"} -->
 
 **Sonstige Übertretungen.**
 § 40. (1) Wer durch Handlungen oder Unterlassungen
@@ -909,7 +909,7 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 § 45. Die Durchführung der nach Maßgabe dieses Gesetzes im Bereiche des Bundesheeres und der Heeresverwaltung zu treffenden Vorkehrungen obliegt dem Bundesminister oder der Bundesministerin für Landesverteidigung sowie den zuständigen militärischen Dienststellen. Zu den gedachten Zwecken ist zwischen diesen Stellen und den jeweils zuständigen Gesundheitsbehörden das Einvernehmen zu pflegen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40224092","since":"2020-07-08","amended_by":"BGBl. I Nr. 62/2020"} -->
+<!-- {"label":"§ 46","id":"NOR12130031","since":"1947-08-22"} -->
 
 **Telefonischer Bescheid**
 § 46. (1) Bescheide gemäß § 7 oder § 17 dieses Bundesgesetzes können für die Dauer der Pandemie mit COVID-19 abweichend von § 62 Abs. 1 Allgemeines Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51/1991 in der geltenden Fassung, aufgrund eines Verdachts mit der Infektion von SARS-CoV-2 auch telefonisch erlassen werden.
@@ -925,7 +925,7 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 (BGBl. Nr. 151/1947, Artikel II Z 5 lit. i.)
 
 ## § 47a
-<!-- {"label":"§ 47a","id":"NOR40244880","since":"2022-07-01","amended_by":"BGBl. I Nr. 89/2022"} -->
+<!-- {"label":"§ 47a","id":"NOR40253522","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
 
 **Amtsrevision**
 § 47a. Der für das Gesundheitswesen zuständige Bundesminister kann gegen Entscheidungen der Verwaltungsgerichte in Verfahren nach diesem Bundesgesetz Revision wegen Rechtswidrigkeit beim Verwaltungsgerichtshof erheben. Die Verwaltungsgerichte haben Ausfertigungen solcher Entscheidungen unverzüglich dem Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz zu übermitteln.
@@ -940,7 +940,7 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 (4) Die Verordnungen vom 17. Dezember 1917, RGBl. Nr. 490, betreffend die Bekämpfung der Malaria (Wechselfieber), vom 16. Juni 1923, BGBl. Nr. 329, betreffend die Anzeigepflicht bei Varicellen (Windpocken) und vom 11. Jänner 1927, BGBl. Nr. 38, betreffend die Anzeigepflicht bei Poliomyelitis anterior acuta und Encephalitis lethargica epidemica, sind mit Wirksamkeitsbeginn des Bundesgesetzes vom 18. Juni 1947, BGBl. Nr. 151, aufgehoben worden. (BGBl. Nr. 151/1947, Artikel IV Abs. 4.)
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40245484","since":"2022-07-20"} -->
+<!-- {"label":"§ 49","id":"NOR12130034","since":"1947-08-22"} -->
 
 **Sonderbestimmung für die Dauer der Pandemie mit SARS-CoV-2**
 § 49. (1) Abweichend von § 33 ist der Anspruch auf Vergütung des Verdienstentganges, der aufgrund einer wegen des Auftretens von SARS-CoV-2 ergangenen behördlichen Maßnahme besteht, binnen drei Monaten vom Tag der Aufhebung der behördlichen Maßnahmen bei der Bezirksverwaltungsbehörde, in deren Bereich diese Maßnahmen getroffen wurden, geltend zu machen.
@@ -952,7 +952,7 @@ macht sich, sofern die Tat nicht mit gerichtlicher Strafe bedroht ist, einer Ver
 (6) Der Anspruch auf Vergütung von Sonderzahlungen (13. und 14. Monatsbezug) gemäß § 32 Abs. 3, der sich auf bis 30.09.2021 aufgehobene behördliche Maßnahmen bezieht, kann unbeschadet bereits eingetretener Rechtskraft bis 30.09.2022 geltend gemacht werden.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40248435","since":"2022-12-07","amended_by":"BGBl. I Nr. 195/2022"} -->
+<!-- {"label":"§ 50","id":"NOR40253526","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
 
 **Wirksamkeit des Gesetzes.**
 § 50. (1) Dieses Gesetz ist in der Fassung des Gesetzes vom 17. Februar 1920, StGBl. Nr. 83 (Epidemiegesetznovelle), und des Bundesgesetzes vom 3. Dezember 1925, BGBl. Nr. 449 (II. Epidemiegesetznovelle), sowie der Bestimmungen des Bundesgesetzes vom 18. Juni 1947, BGBl. Nr. 151, Artikel II Z 5 und Artikel III sowie IV Abs. 3 und 4 – nach Aufhebung der bezüglichen reichsrechtlichen Vorschriften durch das Bundesgesetz vom 18. Juni 1947, BGBl. Nr. 151, Artikel I Z 6 – am 22. August 1947 wieder in Kraft getreten.
@@ -1010,7 +1010,7 @@ Anm. 1: Die technischen Voraussetzungen für die Vollziehung des § 25a EpiG sin
 § 50c. Verordnungen, die erst einer neuen Fassung dieses Bundesgesetzes entsprechen, dürfen von der Kundmachung des die Änderung bewirkenden Bundesgesetzes an erlassen werden, dürfen jedoch nicht vor dem Inkrafttreten der neuen bundesgesetzlichen Bestimmungen in Kraft treten.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40226637","since":"2020-09-26","amended_by":"BGBl. I Nr. 104/2020"} -->
+<!-- {"label":"§ 51","id":"NOR40253658","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
 
 **Vollziehung**
 § 51. Mit der Vollziehung dieses Bundesgesetzes ist
