@@ -232,7 +232,7 @@ die §§ 25 Abs. 7 GSVG und 23 Abs. 12 BSVG sind in diesen Fällen nicht anzuwen
 (13) Die Kontoerstgutschrift hat zu entfallen, wenn ausschließlich Versicherungsmonate nach diesem Bundesgesetz vorliegen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40167871","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
+<!-- {"label":"§ 16","id":"NOR40251097","since":"2023-07-01","amended_by":"BGBl. I Nr. 11/2023"} -->
 
 **ABSCHNITT 5**
 **In-Kraft-Treten und Übergangsbestimmungen**
@@ -244,7 +244,17 @@ die §§ 25 Abs. 7 GSVG und 23 Abs. 12 BSVG sind in diesen Fällen nicht anzuwen
 (4) Für Personen, die vor dem 1. Jänner 1954 geboren sind und eine Korridorpension (§ 4 Abs. 2) beanspruchen, ist die Verminderung der Leistung nach § 15 Abs. 4 Z 1 und 2 in der am 31. Dezember 2010 geltenden Fassung durchzuführen, wenn sie eine vorzeitige Alterspension nach § 607 Abs. 10 ASVG (§ 298 Abs. 10 GSVG, § 287 Abs. 10 BSVG) erst nach Vollendung des 62. Lebensjahres in Anspruch nehmen könnten. Im Übrigen hat die Berechnung der Leistung nach den Bestimmungen für die Alterspension nach dem ASVG oder GSVG oder BSVG zu erfolgen; Abs. 5 letzter Satz ist anzuwenden.
 (4a) Für Personen, die nach dem 31. Dezember 1953 und vor dem 1. Jänner 1955 geboren sind und eine Korridorpension (§ 4 Abs. 2) beanspruchen, ist die Verminderung der Leistung nach § 15 Abs. 4 Z 1 und 2 in der am 31. Dezember 2013 geltenden Fassung durchzuführen; Abs. 4 letzter Satz und Abs. 5 letzter Satz sind anzuwenden.
 (5) Für Personen, die vor dem 1. Jänner 1955 geboren sind und eine Schwerarbeitspension (§ 4 Abs. 3) beanspruchen, hat die Berechnung der Leistung nach den Bestimmungen für die Invaliditäts- oder Berufsunfähigkeits- oder Erwerbsunfähigkeitspension nach dem ASVG oder GSVG oder BSVG zu erfolgen. Für den Wegfall der so ermittelten Leistung sowie für eine Erhöhung der Leistung nach Erreichung des Regelpensionsalters gilt § 9 dieses Bundesgesetzes.
-(6) Abweichend von § 4 Abs. 1 bestimmt sich das Anfallsalter für weibliche Versicherte, die das 60. Lebensjahr vor dem 1. Jänner 2024 vollenden, nach § 253 Abs. 1 ASVG (§ 130 Abs. 1 GSVG, § 121 Abs. 1 BSVG); für weibliche Versicherte, die das 60. Lebensjahr am oder nach dem 1. Jänner 2024 vollenden, bestimmt sich das Anfallsalter nach § 3 des Bundesverfassungsgesetzes über unterschiedliche Altersgrenzen von männlichen und weiblichen Sozialversicherten, BGBl. Nr. 832/1992.
+(6) Abweichend von § 4 Abs. 1 bestimmt sich das Anfallsalter für weibliche Versicherte, die das 60. Lebensjahr vor dem 1. Jänner 2024 vollenden, nach § 253 Abs. 1 ASVG (§ 130 Abs. 1 GSVG, § 121 Abs. 1 BSVG); für weibliche Versicherte, die das 60. Lebensjahr am oder nach dem 1. Jänner 2024 vollenden, bestimmt sich das Anfallsalter nach § 3 des Bundesverfassungsgesetzes über unterschiedliche Altersgrenzen von männlichen und weiblichen Sozialversicherten, BGBl. Nr. 832/1992. Es ist das in der rechten Spalte genannte vollendete Lebensjahr, wenn die Versicherte in dem in der linken Spalte genannten Zeitraum geboren ist:
+| 1. Jänner 1964 bis 30. Juni 1964 | 60,5. Lebensjahr |
+| 1. Juli 1964 bis 31. Dezember 1964 | 61. Lebensjahr |
+| 1. Jänner 1965 bis 30. Juni 1965 | 61,5. Lebensjahr |
+| 1. Juli 1965 bis 31. Dezember 1965 | 62. Lebensjahr |
+| 1. Jänner 1966 bis 30. Juni 1966 | 62,5. Lebensjahr |
+| 1. Juli 1966 bis 31. Dezember 1966 | 63. Lebensjahr |
+| 1. Jänner 1967 bis 30. Juni 1967 | 63,5. Lebensjahr |
+| 1. Juli 1967 bis 31. Dezember 1967 | 64. Lebensjahr |
+| 1. Jänner 1968 bis 30. Juni 1968 | 64,5. Lebensjahr |
+| nach dem 30. Juni 1968 | 65. Lebensjahr |
 (7) Der in § 6 Abs. 2 letzter Satz genannte Wert von 476 Monaten verringert sich laut Anlage 5 zu diesem Bundesgesetz, wenn die Verminderung der Leistung auf Grund des Pensionsantrittes vor dem Regelpensionsalter geringer als 15% ist, sodass der Wert im Fall einer Verminderung von 0% 404,49 Monate beträgt; der so ermittelte Wert ist ganzzahlig zu runden.
 (8) Die erstmalige Kontomitteilung nach § 13 an eine versicherte Person hat unter Berücksichtigung des § 10 Abs. 2 alle bis zum Zeitpunkt dieser Mitteilung erworbenen Teilgutschriften sowie die bis dahin erworbene Gesamtgutschrift zu enthalten.
 (9) Auf Personen, die nach dem 31. Dezember 1954 geboren und am Stichtag (§ 223 Abs. 2 ASVG) der knappschaftlichen Pensionsversicherung leistungszugehörig sind, sind, wenn dies nach Ermittlung des Pensionsausmaßes nach den §§ 5 bis 7 nach § 15 für die versicherte Person günstiger ist, bis zum Ablauf des 31. Dezember 2025 ausschließlich die Bestimmungen des Vierten und Zehnten Teiles des ASVG in der am 31. Dezember 2004 geltenden Fassung anzuwenden.
