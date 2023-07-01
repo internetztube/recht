@@ -233,14 +233,15 @@ erteilt werden.
 (2) Jede ärztliche, zahnärztliche oder tierärztliche Verschreibung von Suchtgift unterliegt den besonderen Formvorschriften der §§ 18 bis 22. Bei Verschreibung von Suchtgift für den Bedarf einer Krankensanstalt, der durch eine Anstaltsapotheke desselben Rechtsträgers gedeckt wird, sowie bei Verschreibung von Suchtgift für den Bedarf von Stationen innerhalb einer Krankenanstalt kann anstelle des Formblattes gemäß § 18 Abs. 1 auch ein anderes geeignetes Formblatt verwendet werden; von der Kennzeichnung als Suchtgiftverschreibung durch Aufkleben der Suchtgiftvignette kann abgesehen werden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40143103","since":"2012-10-31","amended_by":"BGBl. II Nr. 357/2012"} -->
+<!-- {"label":"§ 18","id":"NOR40250732","since":"2023-07-01","amended_by":"BGBl. II Nr. 23/2023"} -->
 
-§ 18. (1) Suchtgifte der Anhänge I, II und IV dieser Verordnung sind, soweit sie nicht im Rahmen der Substitutionsbehandlung verschrieben werden (§ 21) und soweit der Arzt oder Zahnarzt zur Verordnung von Arzneimitteln auf Kosten des Trägers einer sozialen Krankenversicherung oder einer Krankenfürsorgeanstalt berechtigt ist, auf dem Rezeptformular der sozialen Krankenversicherung oder Krankenfürsorgeanstalt zu verschreiben. Andere Ärzte oder Zahnärzte sowie Tierärzte haben die Verschreibung auf einem Privatrezept vorzunehmen. In jedem Fall hat der Arzt, Zahnarzt oder Tierarzt durch Aufkleben der Suchtgiftvignette auf der Vorderseite des Rezeptes dieses als Suchtgiftverschreibung zu kennzeichnen.
+§ 18. (1) Suchtgifte der Anhänge I, II und IV dieser Verordnung sind, soweit sie nicht im Rahmen der Substitutionsbehandlung verschrieben werden (§ 21) und soweit der Arzt oder Zahnarzt zur Verordnung von Arzneimitteln auf Kosten des Trägers einer sozialen Krankenversicherung oder einer Krankenfürsorgeanstalt berechtigt ist, auf dem Rezeptformular der sozialen Krankenversicherung oder Krankenfürsorgeanstalt zu verschreiben. Andere Ärzte oder Zahnärzte sowie Tierärzte haben die Verschreibung auf einem Privatrezept vorzunehmen. Die Ärztin/der Arzt, die Zahnärztin/der Zahnarzt oder die Tierärztin/der Tierarzt hat das Rezept, durch Aufkleben der Suchtgiftvignette auf der Vorderseite, als Suchtgiftverschreibung zu kennzeichnen.
+(1a) Bei Verschreibung von Suchtgift im Wege des „elektronischen Rezepts“ (e-Rezept) des elektronischen Verwaltungssystems gemäß § 31a ASVG hat die Kennzeichnung als Suchtgiftverschreibung über ein in e-Rezept bereitgestelltes Kennzeichnungsfeld zu erfolgen.
 (2) Nur im Notfall (bei Gefahr für das Leben des Patienten) ist die Verschreibung von Suchtgift ausnahmsweise auch ohne Aufkleben der Suchtgiftvignette oder, im Falle von Ärzten oder Zahnärzten mit Berechtigung zur Verordnung von Arzneimitteln auf Kosten des Trägers einer sozialen Krankenversicherung oder einer Krankenfürsorgeanstalt, auf anderen als den im Abs. 1 erster Satz genannten Rezeptformularen zulässig. Die Verschreibung ist in diesen Fällen durch den Vermerk „Notfall“ zu kennzeichnen. Die Abgabe in Notfällen darf nur in der kleinsten im Handel erhältlichen Packung erfolgen. Eine Ablichtung der Notfallverschreibung ist, sofern es sich um eine Substitutionsverschreibung handelt, von der abgebenden Apotheke unmittelbar nach Abgabe des Arzneimittels, längstens jedoch vor Ablauf des der Abgabe folgenden Werktages, dem nach dem Wohnsitz des Patienten zuständigen Amtsarzt zu übersenden; als Übersendung gilt auch die Übermittlung in elektronischer Form, wenn sichergestellt ist, dass die übermittelte Notfallverschreibung ausschließlich auf einem Empfangsgerät der betreffenden Behörde einlangt. Kann die Notfallverschreibung wegen Verwendung zu Verrechnungszwecken nicht in Form des Originals als Ausgangsbeleg im Sinne des § 9 dem Suchtgiftvormerkbuch angeschlossen werden, so ist stattdessen eine Abschrift oder Ablichtung als Ausgangsbeleg zu verwenden.
-(3) Die Verordnung des Suchtgiftes ist vom verschreibenden Arzt, Zahnarzt oder Tierarzt, die Abgabe des Suchtgiftes von der Apotheke zu dokumentieren. Die Dokumentation hat in geeigneter Form zu erfolgen und hat die fortlaufende Alphanummerierung der auf der Verordnung aufgebrachten Suchtgiftvignette sowie die im § 19 Abs. 1 Z 1 bis 6 angeführten Angaben zu enthalten. Die Dokumentation ist drei Jahre, nach dem Ausstellungsdatum des Rezeptes geordnet, aufzubewahren und auf Verlangen den Behörden zu übersenden oder vorzulegen.
+(3) Die Verordnung des Suchtgiftes ist von der/dem verschreibenden Ärztin/Arzt, Zahnärztin/Zahnarzt oder Tierärztin/Tierarzt, die Abgabe des Suchtgiftes von der Apotheke zu dokumentieren. Die Dokumentation hat in geeigneter Form zu erfolgen und die in § 19 Abs. 1 Z 1 bis 6 angeführten Angaben zu enthalten. Sofern bei der Verschreibung eine Suchtgiftvignette verwendet wurde, hat die Dokumentation auch die fortlaufende Alphanummerierung der auf der Verordnung aufgebrachten Suchtgiftvignette zu enthalten. Die Dokumentation ist drei Jahre, nach dem Ausstellungsdatum des Rezeptes geordnet, aufzubewahren und auf Verlangen den Behörden zu übersenden oder vorzulegen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40223368","since":"2020-05-19","amended_by":"BGBl. II Nr. 215/2020"} -->
+<!-- {"label":"§ 19","id":"NOR40250733","since":"2023-07-01","amended_by":"BGBl. II Nr. 23/2023"} -->
 
 § 19. (1) Die Suchtgiftverschreibung ist, sofern sie nicht automationsunterstützt ausgefertigt wird, mit Kugelschreiber auszufertigen, und hat folgende Angaben zu enthalten:
 - 1. den Namen und Berufssitz – bei Wohnsitzärzten den Wohnsitz – des Arztes, Zahnarztes oder Tierarztes (Stampiglie);
@@ -249,7 +250,7 @@ erteilt werden.
 - 4. die Darreichungsform, Menge und Stärke des verordneten Arzneimittels; die Menge des enthaltenen Suchtgiftes ist ziffernmäßig und wörtlich so anzugeben, dass die verschriebene Suchtgiftmenge eindeutig ersichtlich ist; bei Arzneispezialitäten ist deren Handelsbezeichnung, die Packungsgröße und die Anzahl der verschriebenen Packungen wörtlich anzugeben; in Verschreibungen von Zubereitungen des Anhanges III dieser Verordnung sowie bei automationsunterstützt ausgefertigten Suchtgiftverschreibungen sind die wörtlichen Angaben nicht erforderlich;
 - 5. bei Verschreibungen für eine Patientin/einen Patienten oder ein krankes Tier eine genaue Gebrauchsanweisung; im Falle der Verschreibung einer Depotformulierung gegebenenfalls den Vermerk „ad manus medici“;
 - 6. das Ausstellungsdatum;
-- 7. die eigenhändige Unterschrift (Vorname sowie Familien- oder Nachname) des Verschreibenden; bei Verschreibungen von Zubereitungen des Anhanges III ist die Angabe des Vornamens nicht erforderlich.
+- 7. die eigenhändige Unterschrift (Vorname sowie Familien- oder Nachname) oder elektronische Signatur im Sinne des § 3 Abs. 1 lit. h oder i Rezeptpflichtgesetz, BGBl. I Nr. 413/1972, der verschreibenden Person; bei Verschreibungen von Zubereitungen des Anhanges III ist die Angabe des Vornamens nicht erforderlich.
 (2) Die im Abs. 1 Z 1 bis 6 angeführten Angaben können auch mit Schreibmaschine oder automationsunterstützt erfolgen.
 (3) Fehlen
 - 1. die wörtlichen Angaben gemäß Abs. 1 Z 4 oder
@@ -274,7 +275,7 @@ so darf der Apotheker diese nach eingeholter Weisung des Arztes oder, in den Fä
 - 5. Zubereitungen von Tramadol.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40231021","since":"2021-01-01","amended_by":"BGBl. II Nr. 9/2021"} -->
+<!-- {"label":"§ 21","id":"NOR40253924","since":"2023-07-01","amended_by":"BGBl. II Nr. 209/2023"} -->
 
 § 21. (1) Für Suchtkranke, die wegen ihres Gesundheitszustandes im Rahmen einer Substitutionsbehandlung Suchtgift, ausgenommen die im § 14 genannten Stoffe oder Cocain, fortlaufend benötigen, sind, außer in begründeten Einzelfällen, Dauerverschreibungen mit einer maximalen Geltungsdauer von einem Monat auszustellen. Die Verschreibung hat auf dem dafür von der sozialen Krankenversicherung aufgelegten Formular für die Substitutionsverschreibung zu erfolgen, das durch
 - 1. Markierung der Rubrik „Substitutions-Dauerverschreibung“ sowie
@@ -346,7 +347,7 @@ als Substitutions-Einzelverschreibung zu kennzeichnen ist.
 (3) Dem Nachweis nach Abs. 1 ist die Kopie einer gültigen Substitutions-Dauerverschreibung (§ 21) gleichzuhalten. Soweit ein Substitutionsnachweis nicht ausgestellt wird, ist dem Patienten eine Kopie der Substitutions-Dauerverschreibung auszuhändigen.
 
 ## § 23e
-<!-- {"label":"§ 23e","id":"NOR40223375","since":"2020-05-19","amended_by":"BGBl. II Nr. 215/2020"} -->
+<!-- {"label":"§ 23e","id":"NOR40253925","since":"2023-07-01","amended_by":"BGBl. II Nr. 209/2023"} -->
 
 § 23e. (1) Bei Ausstellung der Substitutionsverschreibung hat der Arzt einen Abgabemodus anzuordnen, der die tägliche kontrollierte Einnahme des Substitutionsmittels unter Sicht in der Apotheke, Ordinationsstätte, Krankenanstalt oder in der den Patienten betreuenden Drogenhilfeeinrichtung sicherstellt. Ausnahmen von der täglichen kontrollierten Einnahme sind nur an Wochenenden und Feiertagen zulässig; dabei dürfen dem Patienten nicht mehr als eine Tagesdosis für den Sonntag bzw. eine Tagesdosis pro Feiertag ausgefolgt werden.
 (2) Zur Sicherstellung der Behandlungskontinuität sind weitere Ausnahmen von der täglich kontrollierten Einnahme bei oraler Applikation zulässig, wenn der Patientin/dem Patienten nachweislich die tägliche Einnahme an der Abgabestelle
@@ -603,7 +604,7 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 (2) Erzeuger und Arzneimittelgroßhändler, denen für das Jahr 1997 eine Bewilligung gemäß § 2 der Suchtgiftverordnung, BGBl. Nr. 390/1979, erteilt worden ist, haben dem Bundesministerium für Arbeit, Gesundheit und Soziales bis 31. Jänner 1998 in dreifacher Ausfertigung Nachweisungen über den Verkehr mit Suchtgift sowie die Erzeugung, Verarbeitung oder Umwandlung von Suchtgift im Jahr 1997 gemäß § 6 der Verordnung BGBl. Nr. 390/1979 vorzulegen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40250734","since":"2023-01-28","amended_by":"BGBl. II Nr. 23/2023"} -->
+<!-- {"label":"§ 35","id":"NOR40253926","since":"2023-07-01","amended_by":"BGBl. II Nr. 209/2023"} -->
 
 § 35. (1) Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung BGBl. Nr. 390/1979, zuletzt geändert durch die Verordnung BGBl. II Nr. 177/1997, außer Kraft.
