@@ -5567,14 +5567,8 @@ Beträgt das Gesamtpensionseinkommen mehr als 4 980 € monatlich, so findet kei
 <!-- {"label":"§ 372","id":"NOR40253557","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
 
 **Schlussbestimmungen zu Art. 3 des Bundesgesetzes BGBl. I Nr. 31/2020**
-§ 372. (1) Kann ein Antrag auf Leistungen aus dem Versicherungsfall der Erwerbsunfähigkeit mangels Begutachtung auf Grund bestehender Einschränkungen im Zusammenhang mit der COVID-19-Pandemie seitens des Pensionsversicherungsträgers bzw. ein entsprechendes Verfahren vor den Arbeits- und Sozialgerichten derzeit nicht entschieden werden, ist dem Leistungsbezieher/der Leistungsbezieherin die zuletzt bezogene, zeitlich befristete Leistung aus der Kranken- oder Pensionsversicherung weiter zu gewähren. Der Weiterbezug der bisherigen Leistung kann für die Dauer der COVID-19-Pandemie bis längstens 31. Mai 2020 erfolgen. Dauert die COVID-19-Krisensituation über den 31. Mai 2020 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung den Zeitraum längstens bis zum 31. Dezember 2020 verlängern. (Anm. 1)
-(2) Über die Bestimmung des § 77 hinaus sind Leistungen aus dem Versicherungsfall der Krankheit sowie Leistungen der chirurgischen und konservierenden Zahnbehandlung auch zu gewähren, wenn die Erkrankung bis längstens 31. Mai 2020 eintritt. Dauert die COVID-19-Krisensituation über den 31. Mai 2020 hinaus an, so kann der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz durch Verordnung den Zeitraum längstens bis zum 30. Juni 2021(Anm. 2) verlängern. (Anm. 1)
-(3) Die auf Grund des Abs. 2 ausgewiesenen tatsächlichen Kosten sind dem Krankenversicherungsträger vom Bund aus dem COVID-19 Krisenbewältigungsfonds zu ersetzen. Eine Kostentragung des Bundes über den 30. Juni 2021(Anm. 2) hinaus ist ausgeschlossen.
-(4) Abweichend von den §§ 78 Abs. 4 Z 1 und 119 Abs. 2 Z 1 besteht rückwirkend ab dem 11. März 2020 für die Dauer der COVID-19-Pandemie, längstens jedoch bis zum 30.September 2021, die Anspruchsberechtigung für Kinder und Enkel längstens bis zum 27. Lebensjahr und sechs Monaten.
+§ 372. (Anm.: Abs. 1 bis 4 aufgehoben durch Art. 6 Z 1, BGBl. I Nr. 69/2023)
 (5) Die Rahmenfrist von 240 Kalendermonaten nach § 287 Abs. 13a verlängert sich um die Monate der Kurzarbeit wegen der COVID19Pandemie, wenn diese Monate keine Schwerarbeitsmonate sind.
-(___________
-Anm. 1: gemäß BGBl. II Nr. 244/2020 Zeitraum bis 30.6.2020 verlängert
-Anm. 2: Art. 3 Z 5 der Novelle BGBl. I Nr. 28/2021 lautet: „Im § 372 Abs. 2 bis 4 wird der Ausdruck „31. Dezember 2020“ jeweils durch den Ausdruck „30. Juni 2021“ ersetzt.“. Die Anweisung konnte nicht durchgeführt werden.)
 
 ## § 373
 <!-- {"label":"§ 373","id":"NOR40225021","since":"2020-07-25","amended_by":"BGBl. I Nr. 73/2020"} -->
@@ -5619,8 +5613,7 @@ Anm. 2: Art. 3 Z 5 der Novelle BGBl. I Nr. 28/2021 lautet: „Im § 372 Abs. 2 b
 <!-- {"label":"§ 374c","id":"NOR40253560","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
 
 **Honorar für die Abgabe von COVID-19-Heilmitteln**
-§ 374c. (1) Die Sozialversicherungsanstalt hat den öffentlichen Apotheken und ärztlichen Hausapotheken für die Abgabe eines vom Bund zur Verfügung gestellten und finanzierten Heilmittels zur Behandlung von COVID-19 ein pauschales Honorar in Höhe von 15 Euro zu bezahlen. Abweichend von § 30b Abs. 1 Z 4 drittletzter Satz ASVG bedarf die Verschreibung eines solchen Heilmittels nicht der ärztlichen Bewilligung des chef- und kontrollärztlichen Dienstes.
-(2) Die Sozialversicherungsanstalt hat den im niedergelassenen Bereich tätigen Vertragsärztinnen und Vertragsärzten, Vertragsgruppenpraxen sowie Primärversorgungseinheiten für jede Beratung einer nach diesem Bundesgesetz in der Krankenversicherung anspruchsberechtigten Person im Zusammenhang mit einem Heilmittel zur Behandlung von COVID-19 ein pauschales Honorar in Höhe von zwölf Euro zu bezahlen. Das Honorar gebührt zusätzlich zu dem aufgrund der Krankenbehandlung im Rahmen der Krankenversicherung abzurechnenden Honoraranspruch. Die Honorierung ist auf eine Beratung pro anspruchsberechtigter Person und Kalendervierteljahr begrenzt. Der Bund hat der Sozialversicherungsanstalt die daraus resultierenden Aufwendungen aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen. Die Sozialversicherungsanstalt ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
+§ 374c. Die Sozialversicherungsanstalt hat den öffentlichen Apotheken und ärztlichen Hausapotheken für die Abgabe eines vom Bund zur Verfügung gestellten und finanzierten Heilmittels zur Behandlung von COVID-19 ein pauschales Honorar in Höhe von 15 Euro zu bezahlen. Abweichend von § 30b Abs. 1 Z 4 drittletzter Satz ASVG bedarf die Verschreibung eines solchen Heilmittels nicht der ärztlichen Bewilligung des chef- und kontrollärztlichen Dienstes.
 
 ## § 375
 <!-- {"label":"§ 375","id":"NOR40226694","since":"2020-10-01","amended_by":"BGBl. I Nr. 105/2020"} -->
@@ -5663,10 +5656,8 @@ Anm. 2: Art. 3 Z 5 der Novelle BGBl. I Nr. 28/2021 lautet: „Im § 372 Abs. 2 b
 <!-- {"label":"§ 378","id":"NOR40253561","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
 
 **Impfung gegen SARS-CoV-2 im niedergelassenen Bereich**
-§ 378. (1) Die im niedergelassenen Bereich tätigen Ärztinnen und Ärzte, Gruppenpraxen bzw. Primärversorgungseinheiten sowie die selbständigen Ambulatorien sind bis 30. Juni 2023 berechtigt, Impfungen gegen SARS-CoV-2 mit dem vom Bund zur Verfügung gestellten und finanzierten Impfstoff auf Rechnung der Sozialversicherungsanstalt durchzuführen.
-(2) Die Sozialversicherungsanstalt hat für die Durchführung der Impfung sowie für die Dokumentation ein pauschales Honorar zu bezahlen. Zuzahlungen der Patientinnen und Patienten sind unzulässig. Der Bund hat der Sozialversicherungsanstalt die ausgewiesenen tatsächlichen Kosten für das Honorar aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
-(2a) Die Sozialversicherungsanstalt hat den Leistungserbringerinnen und Leistungserbringern nach Abs. 1 sowie den öffentlichen Apotheken für einen Ausdruck aus dem Elektronischen Impfpass bzw. Ausstellung eines Impfzertifikats nach § 4e Abs. 4 Epidemiegesetz 1950 ein Honorar in Höhe von drei Euro zu bezahlen. Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat durch Verordnung nähere Bestimmungen über die Voraussetzungen für die Abrechenbarkeit der Leistungen sowie die Anzahl der maximal zu honorierenden Ausdrucke je Quartal festzulegen. Diese darf rückwirkend in Kraft treten. Abs. 2 letzter Satz ist anzuwenden.
-(3) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat durch Verordnung für die Durchführung der Impfung nach Abs. 1 die Priorisierung der Zielgruppen sowie die Höhe des Honorars festzulegen. Diese Verordnung darf rückwirkend in Kraft treten.
+§ 378. (1) Die im niedergelassenen Bereich tätigen Ärztinnen und Ärzte, Gruppenpraxen bzw. Primärversorgungseinheiten sowie die selbständigen Ambulatorien sind berechtigt, Impfungen gegen SARS-CoV-2 mit dem vom Bund zur Verfügung gestellten und finanzierten Impfstoff auf Rechnung der Sozialversicherungsanstalt durchzuführen.
+(2) Die Sozialversicherungsanstalt hat für die Durchführung der Impfung samt Aufklärung und Dokumentation ein pauschales Honorar in Höhe von 15 Euro zu bezahlen. Zuzahlungen der Patientinnen und Patienten sind unzulässig. Der Bund hat der Sozialversicherungsanstalt die ausgewiesenen tatsächlichen Kosten für das Honorar aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
 
 ## § 379
 <!-- {"label":"§ 379","id":"NOR40230081","since":"2020-12-24","amended_by":"BGBl. I Nr. 158/2021"} -->
@@ -5760,12 +5751,6 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 - 1. mit dem auf den Tag der Kundmachung folgenden Tag die §§ 76 Z 2, 97 Abs. 1 und 98 Abs. 1, 3, 5 und 6;
 - 2. mit 1. Jänner 2022 § 148j Abs. 2, 3 und 5 sowie die Überschrift zu § 148j.
 (2) Die Verordnung nach § 148j Abs. 3 darf bereits ab dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 237/2021 folgenden Tag erlassen werden, sie darf jedoch erst mit 1. Jänner 2022 in Kraft treten
-
-## § 387a
-<!-- {"label":"§ 387a","id":"NOR40242799","since":"2022-03-19"} -->
-
-**Schlussbestimmung zu Art. 3 des Bundesgesetzes BGBl. I Nr. 238/2021**
-§ 387a. § 374a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 238/2021 tritt mit dem durch Verordnung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz festgestellten Zeitpunkt in Kraft.
 
 ## § 388
 <!-- {"label":"§ 388","id":"NOR40241918","since":"2022-02-15","amended_by":"BGBl. I Nr. 12/2022"} -->
@@ -5932,6 +5917,20 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 § 402. (1) § 396 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2023 tritt rückwirkend mit 1. Jänner 2023 in Kraft.
 (2) Nachzahlungen, die auf Grund des § 396 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2023 gebühren, haben zum 30. Juni 2023 von jenem Entscheidungsträger zu erfolgen, der die Direktzahlung zum 1. März 2023 ausgezahlt hat.
 (3) § 46 Abs. 1a ist bei den Pensionsanpassungen für die Kalenderjahre 2024 und 2025 nicht anzuwenden.
+
+## § 403
+<!-- {"label":"§ 403","id":"NOR40253562","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
+
+**Schlussbestimmungen zu Art. 6 des Bundesgesetzes BGBl. I Nr. 69/2023**
+§ 403. (1) § 374 Abs. 1 in der Fassung der Z 2 des Bundesgesetzes BGBl. I Nr. 69/2023 tritt rückwirkend mit 5. Mai 2023 in Kraft und mit Ablauf des 30. Juni 2023 außer Kraft.
+(2) Die §§ 374 und 374c samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2023 treten mit 1. Juli 2023 in Kraft und mit Ablauf des 31. Dezember 2023 außer Kraft.
+(3) § 378 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2023 tritt mit 1. Juli 2023 in Kraft und mit Ablauf des 31. März 2024 außer Kraft.
+(4) § 374a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 238/2021, § 387a samt Überschrift und § 372 Abs. 1 bis 4 treten mit Ablauf des 30. Juni 2023 außer Kraft.
+(5) Die für die Abrechnung des Kostenersatzes durch den Bund aus dem COVID-19-Krisenbewältigungsfonds nach den §§ 372, 374, 374a, 374b, 374c und 378 erforderlichen Unterlagen und Nachweise sind von der Sozialversicherungsanstalt dem/der Bundesminister/in für Soziales, Gesundheit, Pflege und Konsumentenschutz für die gesetzmäßigen Aufwendungen
+- – aus den Jahren 2020 bis 2022 bis längstens 31. Dezember 2023,
+- – aus dem Jahr 2023 bis längstens 31. Dezember 2024,
+- – aus dem Jahr 2024 bis längstens 31. März 2025
+bei sonstigem Anspruchsverlust vorzulegen. In begründeten Fällen, insbesondere wenn die erforderlichen Unterlagen und Nachweise aus sachlichen Gründen nicht rechtzeitig beigebracht werden können, kann diese Frist auf Antrag durch den/die Bundesminister/in für Soziales, Gesundheit, Pflege und Konsumentenschutz unter Angabe einer neuen Frist verlängert werden.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
