@@ -182,10 +182,10 @@ language_status: "official"
 (4) Die finanzielle Sicherheit verfällt zugunsten des Bundes, wenn sich der Fremde dem Verfahren oder einer Maßnahme nach dem FPG entzieht. Der Fremde ist hierüber bei der Hinterlegung der finanziellen Sicherheit nachweislich zu informieren.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40172702","since":"2015-07-20","amended_by":"BGBl. II Nr. 201/2015"} -->
+<!-- {"label":"§ 14","id":"NOR40236611","since":"2023-07-01","amended_by":"BGBl. II Nr. 340/2021"} -->
 
 **Form und Inhalt von Fremdenpässen**
-§ 14. Fremdenpässe werden gemäß der Passverordnung (PassV), BGBl. Nr. 861/1995, zuletzt geändert durch die Verordnung BGBl. II Nr. 42/2014, gestaltet. Abweichend vom Reisepass führt der Fremdenpass den Titel ‚Fremdenpass’ und zusätzlich wird der Titel am Umschlag in englischer und französischer Sprache angeführt; die Farbe des Einbandes ist braun.
+§ 14. Fremdenpässe werden gemäß der Passverordnung (PassV), BGBl. Nr. 861/1995, in der Fassung der Verordnung BGBl. II Nr. 326/2021, gestaltet. Abweichend vom Reisepass führt der Fremdenpass den Titel ‚Fremdenpass’ und zusätzlich wird der Titel am Umschlag in englischer und französischer Sprache angeführt; die Farbe des Einbandes ist braun.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40129662","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
@@ -227,10 +227,10 @@ language_status: "official"
 (3) Für die Kosten einer Durchbeförderung ist das jeweils anzuwendende Durchbeförderungsabkommen maßgeblich.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40129667","since":"2011-07-01","amended_by":"BGBl. II Nr. 204/2011"} -->
+<!-- {"label":"§ 20","id":"NOR40236612","since":"2023-07-01","amended_by":"BGBl. II Nr. 340/2021"} -->
 
 **Sprachliche Gleichbehandlung**
-§ 20. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
+§ 20. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf alle Geschlechter in gleicher Weise.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40253453","since":"2023-06-16","amended_by":"BGBl. II Nr. 184/2023"} -->
