@@ -11764,28 +11764,6 @@ Anm.: Art. 1 Z 9 der Novelle BGBl. I Nr. 28/2021 lautet: „In den §§ 735 Abs.
 (2) Der Krankenversicherungsträger hat für die Durchführung eines COVID-19-Tests nach Abs. 1 für die Probenentnahme samt Material bzw. für die Auswertung der Probe sowie für die jeweilige Dokumentation jeweils ein pauschales Honorar zu bezahlen. Zuzahlungen der Patientinnen und Patienten sind unzulässig. Der Bund hat dem Krankenversicherungsträger die ausgewiesenen tatsächlichen Kosten für diese Honorare aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
 (3) Nähere Bestimmungen über die Durchführung von COVID-19-Tests im genannten Bereich, insbesondere über die konkreten Voraussetzungen, die Art der Tests, sowie die Höhe der Honorare für die erbrachten Leistungen nach Abs. 2 sind durch Verordnung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz festzulegen.
 
-## § 742a
-<!-- {"label":"§ 742a","id":"NOR40231466","since":"2021-02-08","amended_by":"BGBl. I Nr. 35/2021"} -->
-
-**COVID-19-Tests von asymptomatischen Personen**
-§ 742a. (1) Die im niedergelassenen Bereich tätigen Vertragsärztinnen und Vertragsärzte, Vertragsgruppenpraxen bzw. Primärversorgungseinheiten und Vertragsambulatorien sind berechtigt, Tests für den Nachweis des Vorliegens einer Infektion mit SARS-CoV2 (COVID-19-Test) an folgenden nach diesem Bundesgesetz krankenversicherten Personen und anspruchsberechtigten Angehörigen durchzuführen, wenn diese keine Symptome aufweisen, die eine Infektion mit SARS-CoV-2 vermuten lassen:
-- 1. Personen, die das 60. Lebensjahr vollendet haben,
-- 2. Personen, die einen BMI = 30 aufweisen,
-- 3. Personen, die an Diabetes mellitus erkrankt sind,
-- 4. Personen, die der COVID-19-Risikogruppe nach der COVID-19-Risikogruppe-Verordnung, BGBl. II Nr. 203/2020, zugehören.
-(2) Ein Test ist zulässig, sofern von der betreffenden Person am selben Tag bei der/beim jeweiligen Leistungserbringerin/Leistungserbringer eine Leistung aus der gesetzlichen Krankenversicherung in Anspruch genommen wurde. Es ist ein Antigentest durchzuführen. Bei Vorliegen eines positiven Antigentests ist die betreffende Person zur Durchführung einer Nachtestung an die Hotline 1450 zu verweisen.
-(3) Der Krankenversicherungsträger hat für die Durchführung von COVID-19-Tests nach Abs. 1, für die Probenentnahme samt Material, die Auswertung der Probe, die Dokumentation sowie die Ausstellung eines Ergebnisnachweises ein pauschales Honorar in Höhe von 25 Euro zu bezahlen. Zuzahlungen der zu testenden Personen sind unzulässig. Voraussetzung für die Abrechenbarkeit der COVID-19-Tests ist die Eingabe der notwendigen Daten in die Erfassungsplattform für Gesundheitsdiensteanbieter (Internetadresse: gda.gesundheit.gv.at). Der Bund hat dem Krankenversicherungsträger die daraus resultierenden Aufwendungen aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
-(4) Der Krankenversicherungsträger ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
-
-## § 742b
-<!-- {"label":"§ 742b","id":"NOR40231467","since":"2021-02-27","amended_by":"BGBl. I Nr. 35/2021"} -->
-
-**SARS-CoV-2-Antigentests zur Eigenanwendung**
-§ 742b. (1) Die öffentlichen Apotheken sind für die Dauer der durch die WHO ausgerufenen COVID-19-Pandemie berechtigt, auf Rechnung des Krankenversicherungsträgers SARS-CoV-2-Antigentests zur Eigenanwendung an bezugsberechtigte Personen abzugeben.
-(2) Bezugsberechtigt sind alle nach diesem Bundesgesetz krankenversicherten Personen und ihre anspruchsberechtigten Angehörigen. An jede bezugsberechtigte Person darf pro Monat eine Packung zu fünf Stück abgegeben werden.
-(3) Der Krankenversicherungsträger hat pro abgegebener Packung ein pauschales Honorar in Höhe von zehn Euro zu bezahlen. Zuzahlungen der bezugsberechtigten Personen sind unzulässig. Der Bund hat dem Krankenversicherungsträger die daraus resultierenden Aufwendungen aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
-(4) Der Krankenversicherungsträger ist im übertragenen Wirkungsbereich unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz tätig.
-
 ## § 742c
 <!-- {"label":"§ 742c","id":"NOR40253553","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
 
