@@ -243,10 +243,11 @@ aufgenommen werden.
 (6) Der Konzessionsinhaber, Pächter oder Leiter hat den Kunden oder den zu ihrer gesetzlichen Vertretung befugten Personen auf Nachfrage Auskunft über die abgeschlossene Berufshaftpflichtversicherung, insbesondere den Versicherer, zu erteilen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40098476","since":"2008-06-05","amended_by":"BGBl. I Nr. 75/2008"} -->
+<!-- {"label":"§ 5","id":"NOR40253475","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
 
 **Ausbildung, Prüfung und Tätigkeitsbereiche der Apotheker**
-§ 5. Der Bundesminister für Gesundheit, Familie und Jugend hat die Ausbildung, die Verwendung während der Ausbildung und die Prüfung für den Apothekerberuf (§ 3a Abs. 1), die den Apothekern vorbehaltenen Tätigkeiten in Apotheken sowie nähere Bestimmungen über die für den Erhalt der Berechtigung zum Betrieb einer öffentlichen Apotheke oder die für deren Wiedererlangung erforderliche Dienstzeit (§ 3 Abs. 6) nach Anhören der Österreichischen Apothekerkammer durch Verordnung zu regeln. Den Apothekern als pharmazeutischen Fachkräften vorbehaltene Tätigkeiten in Apotheken sind insbesondere die Entwicklung, Herstellung und Prüfung von Arzneimitteln, die Abgabe von den Apotheken vorbehaltenen Arzneimitteln, die Beratungs- und Informationstätigkeit über Arzneimittel sowie die Überprüfung von Arzneimittelvorräten in Krankenanstalten.
+§ 5. (1) Der Bundesminister für Gesundheit, Familie und Jugend hat die Ausbildung, die Verwendung während der Ausbildung und die Prüfung für den Apothekerberuf (§ 3a Abs. 1), die den Apothekern vorbehaltenen Tätigkeiten in Apotheken sowie nähere Bestimmungen über die für den Erhalt der Berechtigung zum Betrieb einer öffentlichen Apotheke oder die für deren Wiedererlangung erforderliche Dienstzeit (§ 3 Abs. 6) nach Anhören der Österreichischen Apothekerkammer durch Verordnung zu regeln. Den Apothekern als pharmazeutischen Fachkräften vorbehaltene Tätigkeiten in Apotheken sind insbesondere die Entwicklung, Herstellung und Prüfung von Arzneimitteln, die Abgabe von den Apotheken vorbehaltenen Arzneimitteln, die Beratungs- und Informationstätigkeit über Arzneimittel sowie die Überprüfung von Arzneimittelvorräten in Krankenanstalten.
+(2) Angehörige des pharmazeutischen Fachpersonals dürfen eigenverantwortlich SARS-CoV-2-Tests durchführen und auswerten. Im Fall der Auswertung der SARS-CoV-2-Tests gilt § 28c Abs. 1, 4 und 5 des Epidemiegesetzes 1950 (EpiG), BGBl. Nr. 186/1950, in der Fassung des Bundesgesetzes BGBl. I Nr. 195/2022.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12128913","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
@@ -863,7 +864,7 @@ in österreichisches Recht umgesetzt.
 Dieses Gesetz tritt mit dem Tage der Kundmachung in Wirksamkeit.
 
 ## § 68a
-<!-- {"label":"§ 68a","id":"NOR40243903","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
+<!-- {"label":"§ 68a","id":"NOR40253473","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
 
 § 68a. (1) § 2, § 3 Abs. 1 bis 6, § 3a Abs. 2 und 3, § 4, § 17b Abs. 2, § 20 Abs. 2, § 22 Abs. 2 und § 38 in der Fassung des Bundesgesetzes BGBl. Nr. 96/1993 treten mit Inkrafttreten des EWR-Abkommens *) für Österreich in Kraft. § 8 Abs. 2 und Abs. 5a sowie § 36 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2002 treten einen Monat nach dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 33/2002 folgenden Monatsersten in Kraft.
 § 36 Abs. 3 tritt zum gleichen Zeitpunkt außer Kraft.
@@ -879,6 +880,7 @@ Dieses Gesetz tritt mit dem Tage der Kundmachung in Wirksamkeit.
 (10) § 6a samt Überschrift und § 31 Abs. 4 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
 (11) § 3 Abs. 1 Z 4 dieses Bundesgesetzes in der Fassung BGBl. I Nr. 59/2018 tritt mit 1. Juli 2018 in Kraft.
 (12) § 3c Abs. 9 Z 2, § 3e Abs. 1 und 3, § 3f Abs. 1a, § 3g Abs. 1, Abs. 3 Z 3 und Abs. 8 sowie § 3i samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(13) § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2023 tritt mit 1. Juli 2023 in Kraft. Apotheken, die vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 69/2023 bereits gemäß § 28c Abs. 1 EpiG in der Fassung des Bundesgesetzes BGBl. I Nr. 195/2022 gemeldet sind, bedürfen keiner neuerlichen Meldung.
 ___________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
