@@ -297,7 +297,7 @@ Im Falle ihrer oder seiner Verhinderung wird sie oder er von einer wissenschaftl
 (6) Die Mitglieder des Präsidiums sind verpflichtet, die ihnen anvertrauten Geschäfte mit der Sorgfalt eines ordentlichen Unternehmers zu besorgen.
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40173556","since":"2015-10-01","amended_by":"BGBl. I Nr. 110/2015"} -->
+<!-- {"label":"§ 8a","id":"NOR40252812","since":"2023-07-01","amended_by":"BGBl. I Nr. 52/2023"} -->
 
 **Mitglieder des Präsidiums**
 § 8a. (1) Das Präsidium besteht aus
@@ -326,8 +326,8 @@ ohne Ausschreibung erfolgen, wenn die Delegiertenversammlung und der Aufsichtsra
 (8) Folgende Personen dürfen dem Präsidium nicht angehören:
 - 1. die Mitglieder
   - a) von anderen Organen des Wissenschaftsfonds, mit Ausnahme der Präsidentin oder des Präsidenten des Wissenschaftsfonds,
-  - b) von Organen des Rates für Forschung und Technologieentwicklung,
-  - c) des Wissenschaftsrates,
+  - b) von Organen des Forschungs-, Wissenschafts-, Innovations- und Technologieentwicklungsrates
+(Anm.: lit. c aufgehoben durch Art. 2 Z 4, BGBl. I Nr. 52/2023)
   - d) von Organen der Nationalstiftung für Forschung, Technologie und Entwicklung,
   - e) der Bundesregierung oder einer Landesregierung, des Nationalrates, des Bundesrates, oder eines sonstigen allgemeinen Vertretungskörpers,
 - 2. Funktionäre einer politischen Partei,
@@ -413,7 +413,7 @@ wobei die Aufsichtsbehörde mit Bescheid und der Aufsichtsrat mit Beschluss zu e
 (3) Die Bildung von Ausschüssen ist zulässig. Werden Angelegenheiten des § 9 Abs. 1 Z 8 von einem Ausschuss behandelt, so hat die oder der Vorsitzende des Aufsichtsrates auch den Vorsitz in diesem Ausschuss zu übernehmen.
 
 ## § 9b
-<!-- {"label":"§ 9b","id":"NOR40225078","since":"2021-01-01","amended_by":"BGBl. I Nr. 75/2020"} -->
+<!-- {"label":"§ 9b","id":"NOR40252813","since":"2023-07-01","amended_by":"BGBl. I Nr. 52/2023"} -->
 
 **Mitglieder des Aufsichtsrates**
 § 9b. (1) Der Aufsichtsrat besteht aus zehn Mitgliedern, wobei
@@ -433,8 +433,8 @@ hat die Aufsichtsbehörde eine angemessene Nachfrist zu setzen. Verstreicht dies
 (4) Folgende Personen dürfen dem Aufsichtsrat nicht angehören, wobei die Z 1 bis 3 nicht für das Mitglied gemäß Abs. 1 Z 5 gelten:
 - 1. die Mitglieder
   - a) von anderen Organen des Wissenschaftsfonds,
-  - b) von Organen des Rates für Forschung und Technologieentwicklung,
-  - c) des Wissenschaftsrates,
+  - b) von Organen des Forschungs-, Wissenschafts-, Innovations- und Technologieentwicklungsrates
+(Anm.: lit. c aufgehoben durch Art. 2 Z 6, BGBl. I Nr. 52/2023)
   - d) von Organen der Nationalstiftung für Forschung, Technologie und Entwicklung,
   - e) der Bundesregierung oder einer Landesregierung, des Nationalrates, des Bundesrates oder eines sonstigen allgemeinen Vertretungskörpers,
 - 2. Funktionäre einer politischen Partei,
@@ -528,91 +528,13 @@ hat die Aufsichtsbehörde eine angemessene Nachfrist zu setzen. Verstreicht dies
 (3) Zur Entscheidung gemäß Abs. 1 und 2 kann die jeweilige Bundesministerin oder der jeweilige Bundesminister im Rahmenvertrag gemäß § 12 die Abwicklungsstelle ermächtigen, sofern ausreichende Aufsichts- oder Weisungsbefugnisse gegenüber der Abwicklungsstelle vorhanden sind. In diesem Fall entscheidet die Abwicklungsstelle im Namen und auf Rechnung des Bundes.
 (4) Im Falle der Durchführung von Förderungen gemäß § 12a obliegt die Förderungsentscheidung der zentralen Forschungsförderungseinrichtung.
 
-## § 17
-<!-- {"label":"§ 17","id":"NOR40225082","since":"2021-01-01"} -->
+## § 26
+<!-- {"label":"§ 26","id":"NOR40252814","since":"2023-07-01","amended_by":"BGBl. I Nr. 52/2023"} -->
 
 **ABSCHNITT III**
 **Schlussbestimmungen**
-§ 17. (1) Zur strategischen Beratung der Bundesregierung im Bereich der Forschung und Technologieentwicklung wird der „Rat für Forschung und Technologieentwicklung“ (im Folgenden „FTE-Rat“ genannt) als juristische Person des öffentlichen Rechts eingerichtet. Organe des FTE-Rats sind die Ratsversammlung und die Geschäftsführung.
-(2) Der Sitz des FTE-Rats ist Wien. Sein Wirkungsbereich erstreckt sich auf das gesamte Bundesgebiet. Er ist berechtigt, das Bundeswappen zu führen. Der FTE-Rat ist nicht auf Gewinn ausgerichtet. Sein Geschäftsjahr ist das Kalenderjahr. Unverzüglich nach In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 73/2004 ist der FTE-Rat von seinem Geschäftsführer beim Handelsgericht Wien zur Eintragung ins Firmenbuch anzumelden.
-(3) Der FTE-Rat besteht als eigene Rechtsperson ab dem 1. September 2004. Das bisher im Eigentum des Bundes stehende und von der Geschäftsstelle des Rates für Forschung und Technologieentwicklung in der Fassung des BGBl. I Nr. 71/2003 genutzte bewegliche Vermögen, das zur Wahrnehmung der Aufgaben des Rates erforderlich ist, geht einschließlich aller zugehörenden Rechte, Rechtsverhältnisse, Pflichten, Forderungen und Schulden mit In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 73/2004 im Wege der Gesamtrechtsnachfolge in das Eigentum des FTE-Rates als Rechtsnachfolger über. Für Bestandverträge ist ein Erhöhungsrecht des Vermieters aus diesem Anlass ausgeschlossen.
-(4) Die bisherigen stimmberechtigten und beratenden Mitglieder des FTE-Rates verbleiben als Mitglieder der Ratsversammlung im Amt. Ihre Funktionsperiode endet mit 6. September 2005.
-(5) Die am 31. August 2004 zumindest überwiegend in der Geschäftsstelle des Rates für Forschung und Technologieentwicklung verwendeten Beamtinnen oder Beamten können bis zum 31. Dezember 2004 dem FTE-Rat zur dauernden Dienstleistung zugeteilt werden.
-(6) Die Dienstaufsicht einschließlich der Ausübung des diesbezüglichen Weisungsrechtes gegenüber den dienstzugeteilten Beamtinnen oder Beamten hat durch den Vorsitzenden oder die Vorsitzende der Ratsversammlung zu erfolgen, der oder die in dieser Funktion an die Weisungen des Bundesministers oder der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie gebunden ist.
-(7) Geht eine Beamtin oder Beamter ein befristetes Dienstverhältnis als Geschäftsführerin oder als Geschäftsführer mit dem FTE-Rat ein, so ist sie oder er für die Dauer ihres oder seines Dienstverhältnisses gegen Entfall der Bezüge beurlaubt. Die Beurlaubung einer Beamtin oder eines Beamten aus diesem Grund darf insgesamt zehn Jahre nicht übersteigen.
-
-## § 17a
-<!-- {"label":"§ 17a","id":"NOR40225083","since":"2021-01-01"} -->
-
-§ 17a. (1) Die Ratsversammlung besteht einschließlich der oder des Vorsitzenden aus acht stimmberechtigten Mitgliedern. Weiters gehören der Ratsversammlung ohne Stimmrecht die Bundesministerin oder der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung, die Bundesministerin oder der Bundesminister für Digitalisierung und Wirtschaftsstandort und die Bundesministerin oder der Bundesminister für Finanzen oder von diesen Bundesministerinnen oder Bundesministern entsandte Vertreterinnen oder Vertreter an.
-(2) Vier der stimmberechtigten Mitglieder werden von der Bundesministerin oder vom Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie und vier von der Bundesministerin oder vom Bundesminister für Bildung, Wissenschaft und Forschung für eine Funktionsperiode von fünf Jahren bestellt. Auf die Ausgewogenheit des Verhältnisses von Expertinnen und Experten aus dem Inland und dem Ausland sowie von Expertinnen und Experten aus dem Bereich der universitären und außeruniversitären Forschung bzw. der unternehmensbezogenen Forschung und Technologie ist zu achten. Eine einmalige Wiederbestellung ist zulässig. Bei Ausscheiden eines Mitglieds der Ratsversammlung ist von der gleichen Bundesministerin oder vom gleichen Bundesminister ein neues Mitglied ebenfalls für die Dauer von fünf Jahren zu bestellen.
-(3) Die konstituierende Sitzung der Ratsversammlung wird von der Bundesministerin oder vom Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie einberufen. Die Ratsversammlung wählt mit einfacher Stimmenmehrheit eine Vorsitzende oder einen Vorsitzenden und eine Stellvertreterin oder einen Stellvertreter der oder des Vorsitzenden aus der Mitte der acht stimmberechtigten Mitglieder.
-
-## § 17b
-<!-- {"label":"§ 17b","id":"NOR40053661","since":"2004-09-01"} -->
-
-§ 17b. (1) Der Ratsversammlung obliegen im Rahmen der strategischen Beratung insbesondere folgende Aufgaben:
-- 1. die Beratung der Bundesregierung und auf Wunsch auch einer Bundesministerin oder eines Bundesministers oder einer Landesregierung in allen Fragen betreffend Forschung, Technologie und Innovation,
-- 2. die Ausarbeitung von Vorschlägen für eine langfristige österreichische Strategie für den Bereich Forschung und Technologieentwicklung sowie eine Überprüfung der schrittweisen Umsetzung,
-- 3. die Ausarbeitung von Vorschlägen für Schwerpunkte für die nationalen Forschungs- und Technologieprogramme und für die Förderungspolitik aller forschungs-, innovations- und technologieorientierten Einrichtungen mit Beteiligung des Bundes,
-- 4. die Abgabe von Empfehlungen für eine Stärkung der Position Österreichs in internationalen Forschungs- und Technologiekooperationen,
-- 5. die autonome Erstattung von Vorschlägen für nationale Forschungs- und Technologieprogramme unter Berücksichtigung internationaler Forschungs- und Technologiekooperationsprogramme aller forschungs-, innovations- und technologieorientierten Einrichtungen mit Beteiligung des Bundes,
-- 6. die Erstellung von Vorschlägen zur Verbesserung der Kooperation von Wirtschaft und Wissenschaft, insbesondere durch Zusammenführung von universitärer Forschung und angewandter Forschung und Technologieentwicklung in den Unternehmen,
-- 7. die Ausarbeitung von Vorschlägen für ein Monitoring aller forschungs-, innovations- und technologieorientierten Einrichtungen mit Beteiligung des Bundes unter Berücksichtigung internationaler Standards.
-(2) Die Mitglieder der Ratsversammlung sind bei der Erfüllung der ihnen nach Abs. 1 obliegenden Aufgaben an keine Weisungen gebunden.
-(3) Die Vorschläge und Empfehlungen der Ratsversammlung sind mit den sachlich betroffenen Bundesministerinnen oder Bundesministern zu beraten. Der FTE-Rat hat die Vorschläge und Empfehlungen der Öffentlichkeit zugänglich zu machen. Mindestens einmal jährlich ist vom FTE-Rat ein Bericht an die Bundesregierung zu erstatten, den diese dem Nationalrat als Bericht zuleitet. Der Bericht hat neben den Vorschlägen und Empfehlungen auch einen Tätigkeitsbericht des FTE-Rates zu umfassen.
-
-## § 17c
-<!-- {"label":"§ 17c","id":"NOR40225084","since":"2021-01-01"} -->
-
-§ 17c. Im Rahmen der Verwaltung des FTE-Rates obliegen der Ratsversammlung insbesondere folgende Aufgaben:
-- 1. Bestellung und Abberufung der Geschäftsführerin oder des Geschäftsführers,
-- 2. Beschlussfassung über eine Geschäftsordnung für den FTE-Rat. Diese ist in geeigneter Form, jedenfalls aber im Amtsblatt zur Wiener Zeitung zu veröffentlichen.
-- 3. Genehmigung der Finanz- und Personalplanung (§ 17e Abs. 1 Z 3),
-- 4. Bestellung einer Abschlussprüferin oder eines Abschlussprüfers für den Jahresabschluss (beeidete Wirtschaftsprüferin und Steuerberaterin oder beeideter Wirtschaftsprüfer und Steuerberater oder eine Wirtschaftsprüfungs- und Steuerberatungsgesellschaft),
-- 5. Beschlussfassung über den geprüften Jahresabschluss. Dieser ist der Bundesministerin oder dem Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie spätestens bis zum 31. März eines jeden Jahres vorzulegen.
-
-## § 17d
-<!-- {"label":"§ 17d","id":"NOR40053663","since":"2004-09-01"} -->
-
-§ 17d. (1) Der FTE-Rat hat sich zur Besorgung aller Geschäfte einer Geschäftsstelle zu bedienen. Die Leitung der Geschäftsstelle obliegt der Geschäftsführung.
-(2) Die Geschäftsführerin oder der Geschäftsführer darf nicht der Ratsversammlung angehören. Die Funktionsdauer der Geschäftsführerin oder des Geschäftsführers beträgt höchstens fünf Jahre. Eine Wiederbestellung ist zulässig. Auf die Bestellung der Geschäftsführung findet das Bundesgesetz über die Transparenz bei der Stellenbesetzung im staatsnahen Unternehmensbereich (Stellenbesetzungsgesetz), BGBl. I Nr. 26/1998, Anwendung.
-
-## § 17e
-<!-- {"label":"§ 17e","id":"NOR40053664","since":"2004-09-01"} -->
-
-§ 17e. (1) Der Geschäftsführung obliegen insbesondere folgende Aufgaben:
-- 1. Leitung der Geschäftsstelle nach den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit,
-- 2. Einrichtung eines kaufmännischen Rechnungswesens,
-- 3. Erstellung einer Finanz- und Personalplanung für das nächste Jahr nach Maßgabe der im jeweiligen Bundesfinanzgesetz vorgesehenen Mittel bis längstens November eines jeden Kalenderjahres,
-- 4. Aufstellung des Jahresabschlusses unter sinngemäßer Anwendung der §§ 189 bis 243 des Handelsgesetzbuches, dRGBl. S 219/1897.
-(2) Die Geschäftsführung unterliegt den Weisungen der Ratsversammlung. In Angelegenheiten der ordentlichen Geschäftsführung wird das Weisungsrecht von der Vorsitzenden oder vom Vorsitzenden der Ratsversammlung, im Verhinderungsfall von ihrer oder seiner Stellvertreterin oder ihrem oder seinem Stellvertreter ausgeübt.
-(3) Die Geschäftsführung haftet in Ausübung ihrer Aufgaben für die Sorgfalt eines ordentlichen Geschäftsmannes.
-
-## § 17f
-<!-- {"label":"§ 17f","id":"NOR40053665","since":"2004-09-01"} -->
-
-§ 17f. Der FTE-Rat wird beim Abschluss von Rechtsgeschäften durch die Geschäftsführung vertreten. In Ausübung der Aufgaben nach § 17b sowie bei Verträgen mit der Geschäftsführung vertritt die Vorsitzende oder der Vorsitzende der Ratsversammlung, im Verhinderungsfall ihre oder seine Stellvertreterin oder ihr oder sein Stellvertreter.
-
-## § 17g
-<!-- {"label":"§ 17g","id":"NOR40225085","since":"2021-01-01"} -->
-
-§ 17g. (1) Die Bundesministerin oder der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat dem FTE-Rat nach Maßgabe der im jeweiligen Bundesfinanzgesetz vorgesehenen Mittel die zur Durchführung seiner Aufgaben notwendigen und angemessenen Mittel zur Verfügung zu stellen. Dafür hat der FTE-Rat bis längstens 31. Mai eines jeden Jahres der Bundesministerin oder dem Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie eine von der Ratsversammlung beschlossene Finanz- und Personalplanung für das nächste Jahr zur Genehmigung vorzulegen.
-(2) Wenn an Dritte (natürliche oder juristische Personen, die nicht dem Bund zuzuordnen sind) Leistungen erbracht werden, ist ein kostendeckendes Leistungsentgelt zu verrechnen.
-(3) Die Mitglieder der Ratsversammlung haben Anspruch auf eine angemessene Aufwandsentschädigung, die durch Verordnung der Bundesministerin oder des Bundesministers für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung und der Bundesministerin oder dem Bundesminister für Finanzen festzulegen ist.
-
-## § 17h
-<!-- {"label":"§ 17h","id":"NOR40225086","since":"2021-01-01"} -->
-
-§ 17h. (1) Der FTE-Rat unterliegt der Aufsicht der Bundesministerin oder des Bundesministers für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie. Die Aufsicht erstreckt sich auf die Einhaltung der Gesetze und Verordnungen sowie die Gebarung des FTE-Rates. Die Bundesministerin oder der Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie ist berechtigt, Überprüfungen vorzunehmen und die von ihr oder ihm angeforderten Unterlagen einzusehen. Die Organe des FTE-Rates sind verpflichtet, in diesem Zusammenhang alle zweckdienlichen Auskünfte zu erteilen und Geschäftsstücke vorzulegen. In Erfüllung des Aufsichtsrechts erforderliche Weisungen sind durch die Bundesministerin oder den Bundesminister für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie in schriftlicher Form zu erteilen und an die Geschäftsführung und in Angelegenheiten des § 17c an die Vorsitzende oder den Vorsitzenden der Ratsversammlung zu richten.
-(2) Der FTE-Rat hat bei der Vergabe von Aufträgen das Bundesgesetz über die Vergabe von Aufträgen (Bundesvergabegesetz 2002 BVergG), BGBl. I Nr. 99/2002, anzuwenden.
-(3) Die Gebarung des FTE-Rates unterliegt der Prüfung des Rechnungshofes. Für die im Namen des FTE-Rats begründeten Rechte und Pflichten trifft den Bund keine Haftung.
-
-## § 26
-<!-- {"label":"§ 26","id":"NOR40173539","since":"2015-10-01","amended_by":"BGBl. I Nr. 110/2015"} -->
-
 **Abgaben- und Gebührenbefreiung**
-§ 26. (1) Der Wissenschaftsfonds und der Rat für Forschung und Technologieentwicklung sind abgabenrechtlich wie Körperschaften öffentlichen Rechtes zu behandeln; unentgeltliche Zuwendungen an sie unterliegen nicht der Erbschafts- und Schenkungssteuer. Die durch dieses Bundesgesetz veranlassten Schriften und Amtshandlungen sind von den Stempelgebühren und von der Bundesverwaltungsabgabe befreit.
+§ 26. (1) Der Wissenschaftsfonds ist abgabenrechtlich wie eine Körperschaft öffentlichen Rechtes zu behandeln; unentgeltliche Zuwendungen an ihn unterliegen nicht der Erbschafts- und Schenkungssteuer. Die durch dieses Bundesgesetz veranlassten Schriften und Amtshandlungen sind von den Stempelgebühren und von den Bundesverwaltungsabgaben befreit.
 (2) Die vom Wissenschaftsfonds nach den Bestimmungen dieses Bundesgesetzes vergebenen Förderungsdarlehen sind von den Gebühren gemäß § 33 Tarifpost 8 des Gebührengesetzes 1957 befreit.
 
 ## § 28
