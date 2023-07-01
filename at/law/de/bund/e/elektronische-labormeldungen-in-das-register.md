@@ -13,7 +13,7 @@ language_status: "official"
 # Elektronische Labormeldungen in das Register anzeigepflichtiger Krankheiten
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40237781","since":"2021-09-04","amended_by":"BGBl. II Nr. 384/2021"} -->
+<!-- {"label":"§ 1","id":"NOR40253159","since":"2023-07-01","amended_by":"BGBl. II Nr. 159/2023"} -->
 
 § 1. (1) Labors im Sinne dieser Verordnung sind Einrichtungen, die Erreger anzeigepflichtiger Krankheiten beim Menschen direkt oder indirekt diagnostizieren.
 (2) Labors sind verpflichtet, ihrer Meldeverpflichtung nach § 3 Abs. 1 Z 1a des Epidemiegesetzes 1950, BGBl. Nr. 186/1950, in der jeweils geltenden Fassung, elektronisch in das Register anzeigepflichtiger Krankheiten nachzukommen.
@@ -22,7 +22,7 @@ language_status: "official"
 - 2. Art des Erregers,
 - 3. untersuchtes Material,
 - 4. Details zur Untersuchungsmethode,
-- 5. Details zum Analysenergebnis, jedenfalls im Falle einer Pandemie mit COVID-19 auch alle negativen und ungültigen Ergebnisse, ausgenommen negative und ungültige Ergebnisse im Rahmen von Screeningprogrammen gemäß § 5a EpiG, und
+- 5. Details zum Analysenergebnis und
 - 6. Kategorie der Probe.
 (4) Im Falle eines technischen Ausfalls des Registers hat die Meldung innerhalb von 24 Stunden auf andere geeignete Weise (z.B. telefonisch) zu erfolgen.
 
