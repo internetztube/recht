@@ -2433,7 +2433,7 @@ es sei denn, es wird vor Ablauf der entsprechenden Frist ein Antrag auf Zulassun
 (3) Eine Verordnung gemäß Abs. 1 oder Abs. 2 kann auch rückwirkend erlassen werden. In einer Verordnung gemäß Abs. 1 oder Abs. 2 ist vorzusehen, dass diese spätestens ein Jahr nach ihrem Inkrafttreten außer Kraft tritt.
 
 ## § 94e
-<!-- {"label":"§ 94e","id":"NOR40114388","since":"2009-12-31","amended_by":"BGBl. I Nr. 143/2009"} -->
+<!-- {"label":"§ 94e","id":"NOR40253478","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
 
 § 94e. (1) Solange die Weltgesundheitsorganisation (WHO) eine Influenzapandemie ausgerufen hat, darf
 - 1. ein den Bestimmungen dieses Bundesgesetzes entsprechender und für Österreich zugelassener Impfstoff zur Impfung gegen Neue Influenza A (H1N1) vom Hersteller oder Zulassungsinhaber direkt an
@@ -2443,6 +2443,10 @@ abgegeben werden und
 - 2. der Impfstoff im Wege der Gebietskörperschaften bzw. Verteilungszentren an von der öffentlichen Hand (Gebietskörperschaften, Krankenversicherungsträger und Krankenfürsorgeeinrichtungen) bestimmte Impfstellen abgegeben werden. Für die Verteilung des Impfstoffs können sich der Hersteller, Zulassungsinhaber, die Gebietskörperschaften und Verteilungszentren Dritter bedienen.
 (2) Arzneimittel, die für den Fall einer Katastrophe, terroristischen Bedrohung, kriegerischen Auseinandersetzung, Epidemie, Pandemie oder sonstigen Krisensituation an die in § 57 Abs. 1 Z 5 und 5a genannten Stellen zur Aufrechterhaltung der Arzneimittelversorgung abgegeben und von diesen zur Abwendung der von einer solchen Krisensituation ausgehenden Gefahr vorrätig gehalten werden, dürfen in ihrer vorgesehenen Handelspackung bzw. Originalverpackung an Hersteller, Depositeure, Arzneimittel-Großhändler, öffentliche Apotheken und Anstaltsapotheken abgegeben werden.
 (3) Arzneispezialitäten, die durch eine Gebietskörperschaft oder im Auftrag einer Gebietskörperschaft zur Abwendung einer von einer Katastrophe, terroristischen Bedrohung, kriegerischen Auseinandersetzung, Epidemie, Pandemie oder sonstigen Krisensituation ausgehenden Gefahrensituation vorrätig gehalten werden, dürfen auch nach Überschreiten des Verfalldatums weiterhin vorrätig gehalten und zur Vorratshaltung abgegeben sowie bei Eintritt der konkreten Gefahr abgegeben werden, wenn auf Basis fachlicher Untersuchungen durch das Bundesamt für Sicherheit im Gesundheitswesen festgestellt wurde, dass ihre Qualität und Wirkung weiterhin gewährleistet sind.
+(4) Der Arzneimittel-Großhändler ist im Fall der Abgabe von COVID-19-Impfstoffen an Gebietskörperschaften gemäß § 57 Abs. 1 Z 5 lit. a berechtigt, die Handelspackung
+- 1. des Impfstoffs und
+- 2. der zur Verimpfung notwendigen Arzneimittel
+zu öffnen, um die benötigten Dosen auszueinzeln bzw. zu stückeln.
 
 ## § 94f
 <!-- {"label":"§ 94f","id":"NOR40114387","since":"2009-12-31","amended_by":"BGBl. I Nr. 143/2009"} -->
@@ -2497,7 +2501,7 @@ abgegeben werden und
 Anm. 1: Veröffentlichung der Mitteilung erfolgte am 31.7.2021)
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40241788","since":"2022-02-15","amended_by":"BGBl. I Nr. 8/2022"} -->
+<!-- {"label":"§ 95","id":"NOR40253908","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
 
 § 95. (1) Dieses Bundesgesetz tritt ein Jahr nach dem seiner Kundmachung folgenden Monatsersten in Kraft.
 (2) § 1 Abs. 3 Z 7 bis 10, § 1 Abs. 11 bis 14, § 2 Abs. 2, § 2 Abs. 6 Z 1, § 2 Abs. 7, § 2 Abs. 8 bis 11, § 2 Abs. 20, § 4 Abs. 2 Z 1, § 5, der Einleitungssatz des § 7 Abs. 1, § 7 Abs. 1 Z 5, § 7 Abs. 2 Z 15, § 7 Abs. 3 bis 5, § 8 Abs. 1, § 8 Abs. 2 Z 8, § 8 Abs. 3 Z 8 und 9, § 9a, § 10, § 11 Abs. 1 und 2, § 11 Abs. 2a Z 1, § 11 Abs. 3 Z 1, § 11 Abs. 4, § 11 Abs. 8, § 11 Abs. 9 Z 1, § 11c, § 12 Abs. 1 Z 3, § 14 Z 1, § 15 Abs. 1 Z 2 und 3, § 15 Abs. 1 Z 6 bis 19, § 15 Abs. 3, § 15a Abs. 1, § 15a Abs. 3, § 15a Abs. 4, der Einleitungssatz des § 16a Abs. 1, der Einleitungssatz des § 17 Abs. 1, § 17a Abs. 3, § 18, § 19, § 19a, §§ 21 bis 21b, § 22 Abs. 1 Z 6, § 22 Abs. 1 Z 11, § 22 Abs. 1 Z 13, § 23, § 24 Abs. 8, § 25 Abs. 1, § 26, § 26a, § 32 Abs. 1 Z 11, § 40 Abs. 2 Z 1 und 2, § 47 Abs. 8, § 48, § 49 Abs. 2 Z 1, § 49 Abs. 3 Z 5a, § 49 Abs. 11, § 56, § 57 Abs. 1 Z 2 und 3, § 57 Abs. 8, § 57 Abs. 10, § 59 Abs. 3 und 4, § 59 Abs. 8, § 60 Abs. 2 Z 3, § 60 Abs. 2 Z 7, § 61 Abs. 1 Z 2 bis 4, § 61 Abs. 3, § 62 Abs. 3 Z 1a, § 72 Abs. 4 Z 2 lit. e, § 79, § 83 Z 1 bis 3, § 83 Z 10, § 84 Z 3, § 84 Z 5a und 5b, § 84 Z 6a, § 84 Z 7 und 7a, § 89 Abs. 4 und 5, § 92, § 94a Abs. 3 und 4 und § 94b in der Fassung des Bundesgesetzes BGBl. Nr. 379/1996 treten mit dem der Kundmachung des Bundesgesetzes BGBl. Nr. 379/1996 folgenden Monatsersten in Kraft.
@@ -2529,6 +2533,7 @@ Anm. 1: Veröffentlichung der Mitteilung erfolgte am 31.7.2021)
 (17) § 39 Abs. 4, der Einleitungssatz von § 43 Abs. 1, § 43 Abs. 1 Z 2 bis 4 und § 43 Abs. 2 und 3 dieses Bundesgesetzes in der Fassung BGBl. I Nr. 59/2018 treten mit 1. Juli 2018 in Kraft.
 (18) § 62 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt mit 1. Juli 2020 in Kraft.
 (19) § 1 Abs. 6, § 2 Abs. 10 und 17, § 16 Abs. 7, § 17 Abs. 10, § 21 Abs. 2, 3 und 4, § 57 Abs. 3, § 58 Abs. 1, § 62 Abs. 2 Z 3, 4 und 8, § 67 Abs. 1b, 5a und 7, § 68 Abs. 6, § 72 Abs. 4 Z 3, § 75f Abs. 1, § 75g Abs. 2, § 76 Abs. 7, § 80, § 83 Abs. 1 Z 1a, § 84 Abs. 1 Z 6, 18 und 32 bis 34, § 86 Abs. 4 Z 2, 5, 10, 13 und 19, § 94d Abs. 3 und § 94j samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2022treten mit dem der Kundmachung folgenden Tag in Kraft.
+(20) § 94e Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2023 tritt mit 1. Juli 2023 in Kraft.
 
 ## § 95a
 <!-- {"label":"§ 95a","id":"NOR40027594","since":"2002-03-01","amended_by":"BGBl. I Nr. 33/2002"} -->
