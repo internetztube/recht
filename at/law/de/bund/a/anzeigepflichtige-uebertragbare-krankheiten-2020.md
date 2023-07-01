@@ -13,9 +13,9 @@ language_status: "official"
 # Anzeigepflichtige übertragbare Krankheiten 2020
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40251241","since":"2023-02-28","amended_by":"BGBl. II Nr. 56/2023"} -->
+<!-- {"label":"§ 1","id":"NOR40253157","since":"2023-07-01","amended_by":"BGBl. II Nr. 159/2023"} -->
 
-§ 1. Der Anzeigepflicht nach dem Epidemiegesetz 1950 unterliegen Verdachts-, Erkrankungs- und Todesfälle an SARS-CoV-2 und Mpox.
+§ 1. Der Anzeigepflicht nach dem Epidemiegesetz 1950 unterliegen Verdachts-, Erkrankungs- und Todesfälle an Mpox.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40253158","since":"2023-06-02","amended_by":"BGBl. II Nr. 159/2023"} -->
