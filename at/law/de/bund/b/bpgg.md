@@ -600,6 +600,41 @@ beim Bundesamt für Soziales und Behindertenwesen einzubringen. Wird der Antrag 
 (8) § 9 Abs. 3 erster Satz und Abs. 5 erster Satz, § 10, § 11, § 17 Abs. 2, § 18 Abs. 4, § 21, § 23, § 24, § 26 und § 27 Abs. 5 sind sinngemäß anzuwenden.
 (9) Der in Abs. 1 genannte Betrag von 1.500 Euro ist mit Wirkung vom 1. Jänner 2025 und in der Folge mit Wirkung vom 1. Jänner jeden Jahres mit dem Anpassungsfaktor (§ 108f ASVG) zu vervielfachen und auf volle 10 Cent zu runden. Der Vervielfachung sind die für das jeweils vorangegangene Jahr ermittelten und gerundeten Beträge zugrunde zu legen. Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat den sich ergebenden Betrag für jedes Jahr durch Verordnung festzustellen. Diese Verordnung kann auch rückwirkend in Kraft gesetzt werden.
 
+## § 21h
+<!-- {"label":"§ 21h","id":"NOR40253092","since":"2023-07-01","amended_by":"BGBl. I Nr. 65/2023"} -->
+
+**Angehörigenbonus**
+§ 21h. (1) Personen, die einen nahen Angehörigen oder eine nahe Angehörige mit Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 nach § 5 dieses Gesetzes in häuslicher Umgebung seit mindestens einem Jahr pflegen und keinen Anspruch auf einen Angehörigenbonus nach § 21g dieses Gesetzes haben, gebührt der Angehörigenbonus im Jahr 2023 in Höhe von 750 Euro und in weiterer Folge jährlich in Höhe von 1.500 Euro. Der Angehörigenbonus kann aufgrund eines Pflegefalles nur einem pflegenden nahen Angehörigen zuerkannt werden. Einem pflegenden Angehörigen kann der Angehörigenbonus nur aufgrund eines Pflegefalls zuerkannt werden.
+(2) Der Anspruch nach Abs. 1 besteht nur, wenn
+- 1. der nahe Angehörige oder die nahe Angehörige die Person mit Anspruch auf Pflegegeld seit mindestens einem Jahr vor dem Beginn des Anspruchs auf den Angehörigenbonus überwiegend gepflegt hat und in diesem Zeitraum ein Anspruch auf Pflegegeld zumindest in Höhe der Stufe 4 bestanden hat und
+- 2. das monatliche Netto-Jahresdurchschnittseinkommen des nahen Angehörigen oder der nahen Angehörigen im Kalenderjahr, welches der Antragstellung vorangeht, einen Betrag von 1.500 Euro pro Monat nicht übersteigt. Für die Ermittlung der Höhe dieses Einkommens ist der § 264 Abs. 5 ASVG sinngemäß anzuwenden und vom Jahresbruttoeinkommen die einbehaltenen SV-Beiträge, Kammerumlage, Wohnbauförderung und die insgesamt einbehaltene Lohnsteuer oder die Einkommensteuer in Abzug zu bringen. Als monatliches Netto-Jahresdurchschnittseinkommen gilt ein Zwölftel des so ermittelten Betrages. Der Nachweis ist durch den letzten rechtskräftigen Einkommensteuerbescheid, durch Lohnzettel oder eine Einnahmen-Ausgaben-Rechnung zu erbringen.
+(3) Der Angehörigenbonus ist auf Antrag bei Vorliegen der Voraussetzungen gem. Abs. 1 und 2 frühestens ab 1. Juli 2023 an die anspruchsberechtigte Person durch den zuständigen Entscheidungsträger in monatlichen Teilbeträgen zur Auszahlung zu bringen. Liegen die Anspruchsvoraussetzungen des Abs. 1 und Abs. 2 deshalb erst nach dem 1. Juli 2023 vor, weil der Jahreszeitraum gem. Abs. 2 Z 2 erst nach diesem erfüllt ist, gebührt der Angehörigenbonus rückwirkend ab 1. Juli 2023. Wird der Jahreszeitraum des Abs. 2 Z 2 erst vollständig nach dem 1. Juli 2023 erfüllt, gebührt der Angehörigenbonus ein Jahr rückwirkend gerechnet ab dem auf die Antragstellung folgenden Monat.
+(4) Über die Gewährung, Entziehung oder Ablehnung des Angehörigenbonus entscheidet der jeweils für das Pflegegeld der gepflegten Person zuständige Entscheidungsträger mittels Bescheid.
+(5) Die zuständigen Entscheidungsträger sind ermächtigt, die für die Durchführung der nach Abs. 1 gewährten Zuwendung in Abs. 6 angeführten, personenbezogenen Daten zu verarbeiten.
+(6) Im Zuge der Vollziehung dürfen folgende Datenarten verarbeitet werden:
+- 1. personenbezogene Daten der pflegebedürftigen Person:
+  - a) Name,
+  - b) Sozialversicherungsnummer,
+  - c) Geburtsdatum,
+  - d) Geschlecht,
+  - e) Pflegegeldstufe,
+  - f) Adresse;
+- 2. personenbezogene Daten des pflegenden nahen Angehörigen oder der pflegenden nahen Angehörigen:
+  - a) Name,
+  - b) Sozialversicherungsnummer,
+  - c) Geburtsdatum,
+  - d) Geschlecht,
+  - e) Adresse,
+  - f) Verwandtschaftsverhältnis zur pflegebedürftigen Person,
+  - g) Netto-Jahresdurchschnittseinkommen und monatliche Nettoeinkommen; Bruttoeinkommen und einbehaltene SV-Beiträge, Kammerumlage, Wohnbauförderung sowie die insgesamt einbehaltene Lohnsteuer oder die Einkommensteuer,
+  - h) Kontodaten,
+  - i) Vorliegen eines Angehörigenbonus nach § 21g BPGG.
+(7) Die zuständigen Entscheidungsträger sind ermächtigt, die in Abs. 6 Z 1 lit a bis e angeführten Datenarten im Einzelfall aus der Anwendung Pflegegeldinformation – PFIF des Dachverbandes der Sozialversicherungsträger und für die in Abs. 6 Z 2 angeführten Datenarten im Einzelfall aus anderen Datenbanken des Dachverbandes der Sozialversicherungsträger, abzufragen.
+(8) Der Angehörigenbonus gilt nicht als Einkommen im Sinne von bundesgesetzlichen Vorschriften und ist unpfändbar und unverpfändbar.
+(9) Ein Wegfall der Voraussetzungen gemäß Abs. 1 und 2 ist dem zuständigen Entscheidungsträger binnen 4 Wochen zu melden und führt zu einer Entziehung des Angehörigenbonus durch den zuständigen Entscheidungsträger. Wird nach der Gewährung in weiterer Folge die Einkommensgrenze gemäß Abs. 2 Z 2 in einem vorangegangenen Kalenderjahr überschritten, ist der Angehörigenbonus, mit dem auf die Feststellung folgenden Monat zu entziehen.
+(10) § 9 Abs. 3 erster Satz und Abs. 5 erster Satz, § 10, § 11, § 17 Abs. 2, § 18 Abs. 4, § 21, § 23, § 24, § 25 Abs. 1, § 26 und § 27 Abs. 5 sind sinngemäß anzuwenden.
+(11) Der in Abs. 2 Z 2 genannte Betrag ist mit Wirkung vom 1. Jänner 2025 und in der Folge mit Wirkung vom 1. Jänner jeden Jahres mit der Aufwertungszahl (§ 108a ASVG), der in Abs. 1 genannte Betrag von 1.500 Euro ist mit Wirkung vom 1. Jänner 2025 und in der Folge mit Wirkung vom 1. Jänner jeden Jahres mit dem Anpassungsfaktor (§ 108f ASVG) zu vervielfachen und auf volle 10 Cent zu runden. Der Vervielfachung sind die für das jeweils vorangegangene Jahr ermittelten und gerundeten Beträge zugrunde zu legen. Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat die sich ergebenden Beträge für jedes Jahr durch Verordnung festzustellen. Diese Verordnung kann auch rückwirkend in Kraft gesetzt werden.
+
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40215215","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
@@ -662,8 +697,8 @@ Für Personen nach
 
 **Mitwirkungspflicht**
 § 26. (1) Die Leistung des Pflegegeldes kann abgelehnt, gemindert oder entzogen werden, wenn und solange der Anspruchsberechtigte oder Anspruchswerber ohne triftigen Grund
-- 1. einer schriftlichen Aufforderung zum Erscheinen zu einer ärztlichen Untersuchung nicht entspricht oder
-- 2. eine für die Entscheidungsfindung unerläßliche ärztliche Untersuchung verweigert oder
+- 1. einer schriftlichen Aufforderung zum Erscheinen zu einer Untersuchung nicht entspricht oder
+- 2. eine für die Entscheidungsfindung unerläßliche Untersuchung verweigert oder
 - 3. sich weigert, die zur Durchführung des Verfahrens unerläßlichen Angaben zu machen oder
 - 4. Ansprüche auf anrechenbare Geldleistungen nach ausländischen Vorschriften gemäß § 7 trotz schriftlicher Aufforderung nicht nachweislich geltend macht.
 (2) Voraussetzung für eine bescheidmäßige Verfügung nach Abs. 1 ist jedoch, daß der Anspruchsberechtigte oder Anspruchswerber auf die Folgen seines Verhaltens nachweislich aufmerksam gemacht worden ist. Eine Nachzahlung für die Zeit der Ablehnung, Minderung oder Entziehung des Pflegegeldes hat zu unterbleiben.
@@ -1003,6 +1038,43 @@ gemäß BGBl. II Nr. 263/2025 für 2026: 271,70 €)
 (4) Die Neubemessung des Pflegegeldes aufgrund der nunmehrigen Änderung des § 7 ist von Amts wegen vorzunehmen; § 9 Abs. 5 Z 3 ist sinngemäß anzuwenden.
 (5) § 21d Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2022 ist auf alle am 1. Jänner 2023 noch nicht abgeschlossenen Verfahren anzuwenden.
 (6) Die Bestimmungen der Abs. 1 und 3 bis 5 gelten auch für gerichtliche Verfahren
+(7) Der Anspruch gemäß § 21g und § 21h dieses Bundesgesetzes besteht frühestens ab dem 1. Juli 2023. Auszahlungen durch den zuständigen Entscheidungsträger sind rückwirkend bis zum 1. Juli 2023 erst möglich, wenn die notwendigen technischen Voraussetzungen vorliegen. Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat das Vorliegen dieser Voraussetzungen mit Verordnung festzustellen (Anm. 1). Die entsprechende Verordnung kann vor dem Inkrafttreten dieses Bundesgesetzes erlassen werden, darf jedoch nicht vor diesem in Kraft treten und ist bis spätestens 31. Dezember 2023 zu erlassen.
+(8) Organisatorische und personelle Maßnahmen sowie Durchführungsmaßnahmen, die für die Vollziehung dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 213/2022 erforderlich sind, können von dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 213/2022 folgenden Tag an gesetzt werden
+(9) Liegen die Voraussetzungen für einen Anspruch sowohl nach § 21g als auch nach § 21h für dieselbe pflegebedürftige Person vor, so geht der Anspruch nach § 21g vor.
+(10) Die zuständigen Entscheidungsträger nach § 21g und § 21h sind verpflichtet, dem Dachverband der Sozialversicherungsträger auf Verlangen folgende personenbezogene Daten zur automationsunterstützten Besorgung der Statistik des Angehörigenbonus im Einzelfall zu übermitteln:
+- 1. personenbezogene Daten der pflegebedürftigen Person:
+  - a) Name,
+  - b) Sozialversicherungsnummer,
+  - c) Geburtsdatum,
+  - d) Geschlecht,
+  - e) Pflegegeldstufe,
+  - f) Adresse;
+- 2. personenbezogene Daten des pflegenden nahen Angehörigen oder der pflegenden nahen Angehörigen:
+  - a) Name,
+  - b) Sozialversicherungsnummer,
+  - c) Geburtsdatum,
+  - d) Geschlecht,
+  - e) Adresse,
+  - f) Verwandtschaftsverhältnis zur pflegebedürftigen Person,
+  - g) Vorliegen eines Angehörigenbonus nach § 21g BPGG;
+- 3. Verfahrensdaten:
+  - a) Entscheidungsträger,
+  - b) Anlassdatum bzw. altes Anlassdatum bei Antragverschiebung,
+  - c) Einlangsdatum,
+  - d) Anlassart,
+  - e) Erledigungsart,
+  - f) Erledigungsdatum,
+  - g) Ablehnungsgrund,
+  - h) Leistungsbeginn,
+  - i) Bescheiddatum der Erledigung bzw. Wegfall,
+  - j) Leistungsart,
+  - k) Wegfallgrund,
+  - l) Leistungsende,
+  - m) Anweisungsbeginn,
+  - n) Anweisungsende,
+  - o) Anweisungsbetrag.
+(___________
+Anm. 1: vgl. BGBl. II Nr. 335/2023)
 
 ## § 48h
 <!-- {"label":"§ 48h","id":"NOR40249148","since":"2023-07-01","amended_by":"BGBl. I Nr. 213/2022"} -->
