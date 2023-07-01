@@ -486,18 +486,6 @@ verarbeitet werden.
 (2) Der Betrieb des eMedikationssystems darf nicht in die Erbringung von Leistungen der Behandlung oder Betreuung von ELGA-Teilnehmer/inne/n, insbesondere in die Therapiefreiheit der Ärztinnen und Ärzte, eingreifen.
 (3) Erfolgt die Identifikation des ELGA-Teilnehmers/der ELGA-Teilnehmerin gemäß § 18 Abs. 4 Z 4, ist die Verarbeitung auf die Speicherung der Medikationsdaten eingeschränkt.
 
-## § 20b
-<!-- {"label":"§ 20b","id":"NOR40243190","since":"2022-04-09","amended_by":"BGBl. I Nr. 39/2022"} -->
-
-**SARSCoV2-Antigentests zur Eigenanwendung**
-§ 20b. (1) Das erhebliche öffentliche Interesse an der Verwendung von ELGA ergibt sich über die in § 13 Abs. 1 genannten Gründen hinaus auch aus der Verwendung im Rahmen der Verhinderung der Ausbreitung des Erregers SarsCoV2 (COVID19), insbesondere aus der kostenlosen Abgabe von Medizinprodukten, wie etwa SARSCoV2-Antigentests zur Eigenanwendung. Für die Verwendung von ELGA zur Verhinderung der Ausbreitung des Erregers SarsCoV2 (COVID19) durch kostenlose Abgabe von SARSCoV2-Antigentests zur Eigenanwendung gelten § 2 Z 9 und Z 10 sowie die Bestimmungen des 4. Abschnitts mit Maßgabe der folgenden Absätze.
-(2) SARSCoV2-Antigentests zur Eigenanwendung gelten als ELGA-Gesundheitsdaten gemäß § 2 Z 9 lit. b.
-(3) Zum Zweck der kostenlosen Abgabe von SARSCoV2-Antigentests zur Eigenanwendung ist von dem ELGA-Gesundheitsdiensteanbieter gemäß Abs. 4 monatlich für die Dauer der Maßnahme eine Verordnung (Abs. 2 in Verbindung mit § 13 Abs. 3 Z 4) für alle bezugsberechtigten Personen (§ 742b Abs. 2 ASVG, § 380b des Gewerblichen Sozialversicherungsgesetz [GSVG], BGBl. Nr. 560/1978, § 374b des Bauern-Sozialversicherungsgesetzes [BSVG], BGBl. Nr. 559/1978, und § 261b des Beamten-Kranken- und Unfallversicherungsgesetzes [B-KUVG]) in ELGA zu speichern. Es besteht kein Behandlungs- oder Betreuungsverhältnis und die Verarbeitung ist auf die Speicherung der ELGA-Gesundheitsdaten gemäß Abs. 2 eingeschränkt. Eine über die Speicherung hinausgehende personenbezogene Verarbeitung der durch ELGA verfügbar gemachten ELGA-Gesundheitsdaten ist unzulässig und stellt einen Verstoß gegen die Grundsätze für die Verarbeitung gemäß dem Art. 9 DSGVO dar. § 16 Abs. 4, § 18 Abs. 4, § 22 sowie § 27 Abs. 14b und 14c finden keine Anwendung.
-(4) Zum Zweck des Abs. 3 gilt der für das Gesundheitswesen zuständige Bundesminister als ELGA-Gesundheitsdiensteanbieter gemäß § 2 Z 10 lit. d. Der Dachverband ist ungeachtet des § 14 Abs. 3 Z 7 zur Speicherung von Verordnungen gemäß Abs. 3 sowie zur Ermittlung der bezugsberechtigten Personen gemäß § 742b Abs. 2 ASVG, § 380b GSVG, § 374b BSVG und § 261b B-KUVG aus den bei ihm verarbeiteten Sozialversicherungsdaten berechtigt. Der Dachverband ist im übertragenen Wirkungsbereich zur Speicherung der Verordnungen gemäß Abs. 3 verpflichtet.
-(5) Die durch ELGA verfügbar gemachten ELGA-Gesundheitsdaten gemäß Abs. 2 dürfen personenbezogen von Apotheken gemäß § 2 Z 10 lit. c zum Zweck der kostenlosen Abgabe an ELGA-Teilnehmer/innen verarbeitet werden. Die Identifikation des ELGA-Teilnehmers/der ELGA-Teilnehmerin hat gemäß § 18 Abs. 4 Z 1 oder § 27 Abs. 14b zu erfolgen.
-(6) § 16 Abs. 3 in Verbindung mit § 25 ist im Rahmen dieser Bestimmung nicht anzuwenden.
-(7) Abweichend von § 20 Abs. 4 Z 2 sind Medikationsdaten gemäß Abs. 2 zwei Monate nach Verordnung automatisch zu löschen.
-
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40226801","since":"2020-10-15","amended_by":"BGBl. I Nr. 115/2020"} -->
 
@@ -768,7 +756,7 @@ nachzutragen.
 Anm. 1: gemäß BGBl. II Nr. 340/2023: 5.12.2023)
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40250140","since":"2023-01-01","amended_by":"BGBl. I Nr. 206/2022"} -->
+<!-- {"label":"§ 27","id":"NOR40250141","since":"2023-07-01","amended_by":"BGBl. I Nr. 206/2022"} -->
 
 **Übergangsbestimmungen**
 § 27. (1) Der für das Gesundheitswesen zuständige Bundesminister hat das Zugangsportal (§ 23), die Widerspruchstellen (§ 28 Abs. 2 Z 7) sowie die ELGA-Ombudsstelle (§ 17) nach Maßgabe der technischen Verfügbarkeit bis 31. Dezember 2013 so zu errichten und zur Verfügung zu stellen, dass die Wahrnehmung der Teilnehmer/innen/rechte gewährleistet ist und zeitgerecht erfolgen kann. Ab diesem Zeitpunkt kann ELGA verwendet werden.
