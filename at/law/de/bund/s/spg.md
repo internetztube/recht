@@ -614,11 +614,11 @@ In den Fällen der Z 1 und 2 ist dem Betroffenen eine Bestätigung über die Sic
 (3) In Anspruch genommene Sachen dürfen zur Abwehr des Angriffes oder zur Hilfeleistung (Abs. 1) gebraucht werden und sind danach einem Berechtigten zurückzustellen. Hiebei ist er über Schäden, die beim Gebrauch entstanden sind, zu informieren. Jedenfalls ist ihm über die Inanspruchnahme eine Bestätigung auszuhändigen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40154230","since":"2013-09-01","amended_by":"BGBl. I Nr. 152/2013"} -->
+<!-- {"label":"§ 45","id":"NOR40245809","since":"2023-07-01","amended_by":"BGBl. I Nr. 147/2022"} -->
 
 **Eingriffe in die persönliche Freiheit**
 § 45. (1) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt,
-- 1. Menschen, die wegen Geisteskrankheit, Schwachsinns oder einer tiefgreifenden Bewußtseinsstörung zurechnungsunfähig sind (§ 11 StGB), oder
+- 1. Menschen, die zurechnungsunfähig sind (§ 11 StGB), oder
 - 2. Unmündige
 zum Zwecke der sofortigen Feststellung des Sachverhaltes festzunehmen, wenn sie einer mit beträchtlicher Strafe bedrohten Handlung verdächtig sind und auf frischer Tat betreten werden oder der Verdacht sonst in engem zeitlichem Zusammenhang mit der Tat entsteht.
 (2) Unmündige, die
@@ -627,19 +627,11 @@ zum Zwecke der sofortigen Feststellung des Sachverhaltes festzunehmen, wenn sie 
 sind unverzüglich – in den Fällen der Z 1 nach Feststellung des Sachverhaltes – einem Menschen zu übergeben, dem ihre Pflege und Erziehung zukommt; dies gilt in den Fällen der Z 1 nicht, wenn das vom Sachverhalt in Kenntnis gesetzte Pflegschaftsgericht eine andere Verfügung trifft. Ist die Übergabe – aus welchem Grunde immer – nicht möglich, so ist eine Entscheidung des Kinder- und Jugendhilfeträgers einzuholen und der Unmündige allenfalls diesem zu übergeben.
 (3) Menschen, die gemäß Abs. 1 Z 1 festgenommen werden, sind, sofern weder gemäß § 9 des Unterbringungsgesetzes (UbG), BGBl. Nr. 155/1990, vorzugehen ist, noch ein richterlicher Beschluß gemäß § 429 StPO ergeht, nach Feststellung des Sachverhaltes zu entlassen. Andernfalls ist die Sicherheitsbehörde ermächtigt, einen Angehörigen, der mit dem Betroffenen wohnt, oder für ihn sorgt, sofern kein solcher bekannt ist, einen Angehörigen aus dem Kreis der Kinder, Ehegatten und Eltern von der Amtshandlung zu verständigen.
 
-## § 46
-<!-- {"label":"§ 46","id":"NOR12066021","since":"1997-07-01"} -->
-
-**Vorführung**
-§ 46. (1) Die Organe des öffentlichen Sicherheitsdienstes sind ermächtigt, Menschen, von denen sie aus besonderen Gründen annehmen, daß sie an einer psychischen Krankheit leiden und im Zusammenhang damit ihr Leben oder ihre Gesundheit oder das Leben oder die Gesundheit anderer ernstlich und erheblich gefährden, einem im öffentlichen Sanitätsdienst stehenden Arzt oder einem Polizeiarzt vorzuführen, sofern dies notwendig ist, um eine Untersuchung des Betroffenen durch diesen Arzt zu ermöglichen. Weiters sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, solche Menschen einer Krankenanstalt (Abteilung) für Psychiatrie vorzuführen, sofern der Arzt die Voraussetzungen für eine Unterbringung bescheinigt.
-(2) Bei Gefahr im Verzug sind die Organe des öffentlichen Sicherheitsdienstes ermächtigt, den Betroffenen auch ohne Untersuchung und Bescheinigung einer Krankenanstalt (Abteilung) für Psychiatrie vorzuführen.
-(3) Im übrigen ist in diesen Fällen gemäß § 9 UbG vorzugehen. Die Sicherheitsbehörde ist ermächtigt, von der Vorführung in die Krankenanstalt (Abteilung) für Psychiatrie einen Angehörigen, der mit dem Betroffenen wohnt oder für ihn sorgt, sofern kein solcher bekannt ist, einen Angehörigen aus dem Kreis der Kinder, Ehegatten und Eltern von der Amtshandlung zu verständigen.
-
 ## § 47
-<!-- {"label":"§ 47","id":"NOR12067204","since":"2000-01-01","amended_by":"BGBl. I Nr. 146/1999"} -->
+<!-- {"label":"§ 47","id":"NOR40245810","since":"2023-07-01","amended_by":"BGBl. I Nr. 147/2022"} -->
 
 **Durchführung einer Anhaltung**
-§ 47. (1) Jeder nach § 45 Festgenommene oder nach § 46 Vorgeführte hat das Recht, daß auf sein Verlangen ohne unnötigen Aufschub und nach seiner Wahl ein Angehöriger, in den Fällen des § 45 Abs. 1 Z 1 und des § 46 auch ein Rechtsbeistand, von der Festnahme (Vorführung) verständigt wird. Bei der Festnahme (Vorführung) und Anhaltung ist auf die Achtung der Menschenwürde des Betroffenen und auf die möglichste Schonung seiner Person Bedacht zu nehmen.
+§ 47. (1) Jeder nach § 45 Festgenommene hat das Recht, dass auf sein Verlangen ohne unnötigen Aufschub und nach seiner Wahl ein Angehöriger, in den Fällen des § 45 Abs. 1 Z 1 auch ein Rechtsbeistand, von der Festnahme verständigt wird. Bei der Festnahme und Anhaltung ist auf die Achtung der Menschenwürde des Betroffenen und auf die möglichste Schonung seiner Person Bedacht zu nehmen.
 (2) Für die Anhaltung von Menschen nach diesem Bundesgesetz oder nach der Strafprozeßordnung gilt § 53c Abs. 1 und 2 des Verwaltungsstrafgesetzes 1991 (VStG), BGBl. Nr. 52/1991.
 (3) Die Hausordnung für solche Anhaltungen in Hafträumen der Sicherheitsbehörden hat der Bundesminister für Inneres im Einvernehmen mit dem Bundesminister für Justiz mit Verordnung zu erlassen. In der Hausordnung sind die Rechte und Pflichten der Häftlinge unter Bedachtnahme auf die Gewährleistung der körperlichen Sicherheit der Angehaltenen, die Aufrechterhaltung der Ordnung in den Hafträumen sowie unter Berücksichtigung der in Hafträumen bestehenden räumlichen und personellen Gegebenheiten zu regeln.
 
