@@ -84,13 +84,13 @@ Abweichungen von diesen Zeitwerten sind nur dann zu berücksichtigen, wenn der t
 § 7. Zeitlich unkoordinierbare Betreuungsmaßnahmen liegen dann vor, wenn ein Pflegeplan wegen einer körperlichen, geistigen oder psychischen Behinderung oder einer Sinnesbehinderung des pflegebedürftigen Menschen nicht eingehalten werden kann und die Betreuungsmaßnahme unverzüglich erbracht werden muß.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40135041","since":"2012-01-01","amended_by":"BGBl. II Nr. 453/2011"} -->
+<!-- {"label":"§ 8","id":"NOR40253940","since":"2023-07-05","amended_by":"BGBl. II Nr. 211/2023"} -->
 
 **Sachverständigengutachten**
-§ 8. Die Grundlage der Entscheidung über die Zuerkennung von Pflegegeld bildet jedenfalls ein ärztliches Sachverständigengutachten. Der Entscheidung über die Neubemessung des Pflegegeldes kann auch ein Sachverständigengutachten von Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege zugrunde gelegt werden. Erforderlichenfalls sind zur ganzheitlichen Beurteilung der Pflegesituation Personen aus anderen Bereichen, beispielsweise der Heil- und Sonderpädagogik, der Sozialarbeit, der Psychologie sowie der Psychotherapie beizuziehen.
+§ 8. Die Grundlage der Entscheidung über die Zuerkennung oder die Neubemessung von Pflegegeld bildet ein ärztliches Sachverständigengutachten oder ein Sachverständigengutachten von Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege. Erforderlichenfalls sind zur ganzheitlichen Beurteilung der Pflegesituation Personen aus anderen Bereichen, beispielsweise der Heil- und Sonderpädagogik, der Sozialarbeit, der Psychologie sowie der Psychotherapie beizuziehen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40248559","since":"2022-12-01","amended_by":"BGBl. II Nr. 426/2022"} -->
+<!-- {"label":"§ 9","id":"NOR40253941","since":"2023-07-05","amended_by":"BGBl. II Nr. 211/2023"} -->
 
 **Inkrafttreten**
 § 9. (1) Diese Verordnung tritt mit 1. Februar 1999 in Kraft.
@@ -98,3 +98,4 @@ Abweichungen von diesen Zeitwerten sind nur dann zu berücksichtigen, wenn der t
 (3) § 1 Abs. 3, 4, 5 und 6, § 2 Abs. 4 und § 6 in der Fassung der Verordnung BGBl. II Nr. 469/2008 treten mit 1. Jänner 2009 in Kraft.
 (4) § 8 in der Fassung der Verordnung BGBl. II Nr. 453/2011 tritt mit 1. Jänner 2012 in Kraft.
 (5) § 1 Abs. 6 in der Fassung der Verordnung BGBl. II Nr. 426/2022 tritt mit 1. Jänner 2023 in Kraft.
+(6) § 8 in der Fassung der Verordnung BGBl. II Nr. 211/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft.
