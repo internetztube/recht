@@ -345,12 +345,12 @@ Diese Bestimmung gilt auch für Fälle des § 49 Abs. 2 NAG, sofern gemäß § 4
 (2) Urkunden und Nachweise sind auf Verlangen der Behörde nach den jeweils geltenden Vorschriften in beglaubigter Form vorzulegen.
 
 ## § 10c
-<!-- {"label":"§ 10c","id":"NOR40246952","since":"2022-08-30","amended_by":"BGBl. II Nr. 327/2022"} -->
+<!-- {"label":"§ 10c","id":"NOR40253943","since":"2023-07-05","amended_by":"BGBl. II Nr. 212/2023"} -->
 
 **4c. Abschnitt**
 **Zu §§ 43b und 62 NAG**
 **Weitere Tätigkeiten im Sinne der §§ 43b Abs. 1 Z 2 und 62 Abs. 1 Z 2**
-§ 10c. (1) Als weitere Tätigkeiten im Sinne des § 43b Abs. 1 Z 2 NAG gelten Tätigkeiten, die gemäß § 1 Z 1, 2, 4, 6, 7, 8, 9 oder 12 der Ausländerbeschäftigungsverordnung (AuslBVO), BGBl. Nr. 609/1990, in der Fassung der Verordnung BGBl. II Nr. 325/2022, vom sachlichen Geltungsbereich des Ausländerbeschäftigungsgesetzes ausgenommen sind.
+§ 10c. (1) Als weitere Tätigkeiten im Sinne des § 43b Abs. 1 Z 2 NAG gelten Tätigkeiten, die gemäß § 1 Z 1, 2, 4, 6, 7, 8, 9 oder 12 der Ausländerbeschäftigungsverordnung (AuslBVO), BGBl. Nr. 609/1990, in der Fassung der Verordnung BGBl. II Nr. 176/2023, vom sachlichen Geltungsbereich des Ausländerbeschäftigungsgesetzes ausgenommen sind.
 (2) Als weitere Tätigkeiten im Sinne des § 62 Abs. 1 Z 2 NAG gelten Tätigkeiten, die gemäß § 1 Z 3, 5, 10 oder 15 AuslBVO vom sachlichen Geltungsbereich des Ausländerbeschäftigungsgesetzes ausgenommen sind.
 
 ## § 11
@@ -463,7 +463,7 @@ gelten nach ihrem Aufenthaltszweck als entsprechende Aufenthalts- und Niederlass
 (11) Für die Ausfertigung von Dokumenten, die auf Sicherheitspapier nach dem Muster der Anlage H ausgestellt werden, können bis zum Ablauf des 1. August 2021 auch von der Österreichischen Staatsdruckerei hergestellte Vordrucke auf Sicherheitspapier nach dem Muster der Anlage H in der Fassung vor der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 66/2021, verwendet werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40246953","since":"2022-08-30","amended_by":"BGBl. II Nr. 327/2022"} -->
+<!-- {"label":"§ 13","id":"NOR40253944","since":"2023-07-05","amended_by":"BGBl. II Nr. 212/2023"} -->
 
 **Inkrafttreten**
 § 13. (1) Diese Verordnung tritt am 1. Jänner 2006 in Kraft.
@@ -481,6 +481,7 @@ gelten nach ihrem Aufenthaltszweck als entsprechende Aufenthalts- und Niederlass
 (13) §§ 2b Abs. 4a und 6 Abs. 2a in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 206/2020, treten mit Ablauf des 31. Dezember 2021 außer Kraft.
 (14) Die Promulgationsklausel, § 12 Abs. 10 und 11 sowie die Anlagen B, C, H und I in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 66/2021, treten mit 1. März 2021 in Kraft. Der 4c. Abschnitt in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 66/2021, tritt am 23. März 2021 in Kraft.
 (15) Die Promulgationsklausel, die §§ 6 Abs. 1, 7, 8 Z 7 lit. c, 9, die Überschriften zu Abschnitt 4a. und § 10a sowie die Anlage I in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 327/2022, treten mit Ablauf des Tages der Kundmachung, frühestens jedoch mit 1. Oktober 2022, in Kraft. Die §§ 9a Z 1 lit. a und 10c Abs. 1 in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 327/2022, treten mit Ablauf des Tages der Kundmachung in Kraft.
+(16) Die Promulgationsklausel und § 10c Abs. 1 in der Fassung der Verordnung des Bundesministers für Inneres, BGBl. II Nr. 212/2023, treten mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40221007","since":"2020-02-28","amended_by":"BGBl. II Nr. 40/2020"} -->
