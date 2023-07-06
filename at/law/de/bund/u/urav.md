@@ -195,7 +195,7 @@ C. RECHNUNGSABGRENZUNGSPOSTEN
 (2) Außerplanmäßige Abschreibungen sind gesondert auszuweisen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40236424","since":"2021-07-01","amended_by":"BGBl. II Nr. 324/2021"} -->
+<!-- {"label":"§ 11","id":"NOR40253949","since":"2023-07-06","amended_by":"BGBl. II Nr. 214/2023"} -->
 
 **Angaben und Erläuterungen zu Bilanz und Gewinn- und Verlustrechnung**
 § 11. (1) In den „Angaben und Erläuterungen“ sind die Bilanz und die Gewinn- und Verlustrechnung sowie die darauf angewandten Bilanzierungs- und Bewertungsmethoden so zu erläutern, dass ein möglichst getreues Bild der Vermögens-, Finanz- und Ertragslage der Universität vermittelt wird.
@@ -204,7 +204,11 @@ C. RECHNUNGSABGRENZUNGSPOSTEN
 - 2. die bei der Erstellung des Rechnungsabschlusses angewandten Bilanzierungs- und Bewertungsmethoden sowie wesentliche Abweichungen dieser Methoden gegenüber dem Vorjahr und deren Einfluss auf die Vermögens- und Finanzlage;
 - 3. zu den in der Bilanz ausgewiesenen Forderungen und Verbindlichkeiten sind die Gesamtbeträge der Forderungen und Verbindlichkeiten mit einer Restlaufzeit von bis zu einem Jahr, von einem bis zu fünf Jahren und von mehr als fünf Jahren anzugeben. Ferner ist der Gesamtbetrag der Verbindlichkeiten anzugeben, für die dingliche Sicherheiten bestellt sind, unter Angabe von Art und Form der Sicherheit;
 - 4. die in der Bilanz nicht gesondert ausgewiesenen Rückstellungen sowie den Gesamtbetrag der sonstigen finanziellen Verpflichtungen, der nicht in oder unter der Bilanz angegeben ist, sofern diese Angabe für die Beurteilung der Finanzlage von Bedeutung ist; zur Urlaubsrückstellung ist auch das Ausmaß der ausbezahlten Urlaubsersatzleistung anzugeben;
-- 5. bei Beteiligungen Name, Sitz und Rechtsform, die Höhe des Anteils am Kapital, das Eigenkapital und das Ergebnis des letzten Geschäftsjahres. Die Angaben sind sinngemäß auch für Stiftungen zu machen, denen die Universität als Stifter Vermögen zugewendet hat;
+- 5. bei Beteiligungen gemäß § 189a Z 2 UGB eine grafische Darstellung (in Form eines Firmen‐Organigramms) mit Angabe der Höhe des Anteils am Kapital; Bei direkten und indirekten Beteiligungen über 20 % Beteiligungsanteil sind nachfolgende Informationen gemäß lit. a bis d aus dem letzten abgeschlossenen Geschäftsjahr anzugeben. Darüber hinaus hat die Universität bei direkten und indirekten Beteiligungen über 50% Beteiligungsanteil dafür zu sorgen, dass die Jahresabschlüsse auf den Stichtag und den Zeitraum des Rechnungsabschlusses der Universität aufgestellt und einer Prüfung gemäß den §§ 268 bis 276 UGB unterzogen werden. Die Angaben sind sinngemäß auch für Stiftungen zu machen, denen die Universität als Stifter Vermögen zugewendet hat. Die §§ 278 und 279 UGB sind sinngemäß anzuwenden.
+  - a) Stammdaten: Name, Sitz, Rechtsform, Firmenbuchnummer, Bilanzstichtag, Zuordnung zur Systematik der Wirtschaftstätigkeiten von der Bundesanstalt „Statistik Österreich“ (Klassifizierung nach den ÖNACE 2008 ‐ Gruppen);
+  - b) Bilanz: Bilanzsumme, Anlagevermögen, Forderungen, Liquide Mittel (inkl. Wertpapiere), Eigenkapital, Verbindlichkeiten und davon gegenüber Kreditinstituten, Eventualverbindlichkeiten. Forderungen und Verbindlichkeiten gegenüber der Universität sind getrennt anzugeben;
+  - c) Gewinn‐ und Verlustrechnung: Umsatzerlöse, Personalaufwand, Zahl der Beschäftigten im Jahresdurchschnitt (Vollzeitäquivalente), Betriebsergebnis, Finanzergebnis, Jahresergebnis;
+  - d) wesentliche Ereignisse des abgelaufenen Geschäftsjahres; In‐Kind‐Leistungen (Nutzung von Personal‐ und Sachressourcen der Universität) und Ausschüttungsverbote sind getrennt anzugeben;
 - 6. Aufgliederung des Postens gemäß § 3 Z 8 lit. b (Kostenersätze an den Krankenanstaltenträger gemäß § 33 UG) in:
   - a) Restbetrag für nicht aktivierungsfähige Mehrkosten gemäß § 55 Z 1 KAKuG;
   - b) Restbetrag für Mehrkosten gemäß § 55 Z 2 KAKuG; dessen Ermittlung und Entwicklung untergliedert in Mehrkosten der Universitätskliniken und in die Leistungsverrechnung der Universitäten;
@@ -284,8 +288,9 @@ C. RECHNUNGSABGRENZUNGSPOSTEN
 - 5. Angabe, ob Zahlungsunfähigkeit droht (§ 12 Abs. 13 UG).
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40236426","since":"2021-07-01","amended_by":"BGBl. II Nr. 324/2021"} -->
+<!-- {"label":"§ 17","id":"NOR40253950","since":"2023-07-06","amended_by":"BGBl. II Nr. 214/2023"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 17. (1) Die Univ. RechnungsabschlussVO in der Fassung der Verordnung BGBl. II Nr. 32/2016 tritt mit 1. Jänner 2016 in Kraft und ist erstmals für den Rechnungsabschluss über das Rechnungsjahr 2016 anzuwenden. Die Übergangsbestimmungen gemäß § 906 UGB sind sinngemäß anzuwenden. Für den Rechnungsabschluss über das Rechnungsjahr 2015 ist die Univ. RechnungsabschlussVO in der Fassung der Verordnung BGBl. II Nr. 349/2010 anzuwenden.
 (2) § 3 Z 1 lit. c bis f, § 5 Abs. 5 bis 7, § 6 Abs. 1 Z 6, § 7 Abs. 2 erster Satz, § 9 Abs. 1, § 11 Abs. 2 Z 4, 7 lit. a, Z 8, 21, 22 und 23, § 12 Abs. 4 bis 6 sowie § 17 in der Fassung der Verordnung BGBl. II Nr. 324/2021 treten mit 1. Juli 2021 in Kraft. Der Rechnungsabschluss über das Rechnungsjahr 2021 ist gemäß dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 324/2021 zu erstellen und vorzulegen.
+(3) Der Titel sowie § 11 Abs. 2 Z 5 in der Fassung der Verordnung BGBl. II Nr. 214/2023 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 11 Abs. 2 Z 5 dritter Satz ist erstmals für den Rechnungsabschluss zum 31. Dezember 2025 anzuwenden.
