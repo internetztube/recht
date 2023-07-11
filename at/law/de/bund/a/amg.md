@@ -79,7 +79,7 @@ language_status: "official"
 - 2. die Aufzeichnungen und Dokumente in Zusammenhang mit den beteiligten Herstellern oder den genutzten Vertriebswegen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40241747","since":"2022-02-15","amended_by":"BGBl. I Nr. 8/2022"} -->
+<!-- {"label":"§ 2","id":"NOR40253476","since":"2023-07-11","amended_by":"BGBl. I Nr. 72/2023"} -->
 
 § 2. (1) „Anwender“ sind Ärzte, Zahnärzte, Tierärzte, Dentisten, Hebammen, Angehörige des Krankenpflegefachdienstes, der medizinisch-technischen Dienste und der Sanitätshilfsdienste und Rechtsträger der Krankenanstalten ohne eigene Anstaltsapotheke und sonstiger Sanitätseinrichtungen, soweit diese Arzneimittel zur Erfüllung ihrer Aufgabe benötigen.
 (2) „Arzneimittel-Großhändler“ ist ein Gewerbetreibender, der auf Grund der Gewerbeordnung 1994, BGBl. Nr. 194, zum Großhandel mit Arzneimitteln berechtigt ist und über eine entsprechende Bewilligung gemäß § 63 Abs. 1 verfügt, sowie ein pharmazeutischer Unternehmer einer anderen Vertragspartei des Abkommens über den Europäischen Wirtschaftsraum, der berechtigt ist, Großhandel mit Arzneimitteln zu treiben.
@@ -97,6 +97,7 @@ der ein im Ausland hergestelltes Arzneimittel in seinem Namen in den inländisch
 (7) „Verfahren der gegenseitigen Anerkennung“ und „dezentralisiertes Verfahren“ sind für die Vertragsparteien des Abkommens über den Europäischen Wirtschaftsraum durch Kapitel 4 die Richtlinie 2001/83/EG, in der Fassung der Richtlinien 2004/24/EG und 2004/27/EG, sowie in Kapitel 4 der Richtlinie 2001/82/EG, in der Fassung der Richtlinie 2004/28/EG, festgelegte Verfahren.
 (7a) „Fernabsatz“ bedeutet Abschluss eines Vertrages unter ausschließlicher Verwendung eines oder mehrerer Fernkommunikationsmittel.
 (7b) „Fernkommunikationsmittel“ sind Kommunikationsmittel, die zum Abschluss eines Vertrages ohne gleichzeitige körperliche Anwesenheit der Parteien verwendet werden können, insbesondere Drucksachen mit oder ohne Anschrift, Kataloge, Pressewerbungen mit Bestellschein, vorgefertigte Standardbriefe, Ferngespräche mit Personen oder Automaten als Gesprächspartner, Hörfunk, Bildtelefon, Telekopie, Teleshopping sowie öffentlich zugängliche elektronische Medien, die eine individuelle Kommunikation ermöglichen, wie etwa das Internet oder die elektronische Post.
+(7c) „Abgabe von Humanarzneispezialitäten durch Fernabsatz“ ist die Versendung an oder die Hinterlegung für den Letztverbraucher auf Grund eines Vertrages gemäß Abs. 7a.
 (8) „Haltbarkeit“ ist die Eigenschaft eines Arzneimittels, während eines bestimmten Zeitraumes bei ordnungsgemäßer Lagerung seine Beschaffenheit, insbesondere im Hinblick auf Qualität und Wirkung, nicht zu verändern.
 (9) „Handelspackung“ ist das Behältnis sowie alle Packungselemente samt Packungsbeilagen und allen Bestandteilen, mit denen das Arzneimittel in Verkehr gebracht wird, mit den jeweiligen Kennzeichnungen.
 (10) „Herstellen“ ist das Gewinnen, das Anfertigen, das Zubereiten, das Be- oder Verarbeiten, das Umfüllen einschließlich des Abfüllens und das Abpacken von Arzneimitteln oder Wirkstoffen sowie das Kennzeichnen von Arzneispezialitäten.
@@ -1526,7 +1527,7 @@ abgegeben werden.
 (11) Das Fernabsatzverbot gemäß Abs. 9 gilt nicht für Humanarzneispezialitäten, die den nationalen Rechtsvorschriften einer anderen EWR-Vertragspartei entsprechen, sofern diese dort nicht rezeptpflichtig sind, die im Wege des Fernabsatzes durch öffentliche Apotheken in das Gebiet dieser EWR-Vertragspartei abgegeben werden.
 
 ## § 59a
-<!-- {"label":"§ 59a","id":"NOR40170423","since":"2015-06-25","amended_by":"BGBl. I Nr. 48/2013"} -->
+<!-- {"label":"§ 59a","id":"NOR40253477","since":"2023-07-11","amended_by":"BGBl. I Nr. 72/2023"} -->
 
 **Fernabsatz**
 § 59a. (1) Die Abgabe von Humanarzneispezialitäten im Wege des Fernabsatzes gemäß § 59 Abs. 10 Z 1 und Abs. 11 darf nur durch öffentliche Apotheken erfolgen, die die Anforderungen gemäß Abs. 2 und 3 erfüllen.
@@ -1541,11 +1542,12 @@ abgegeben werden.
 - 3. eine Liste der öffentlichen Apotheken gemäß Abs. 1 sowie die Adressen ihrer Webseiten,
 - 4. Informationen über die Gefahren für die Gesundheit und das Leben von Menschen durch Humanarzneispezialitäten, die illegal im Wege des Fernabsatzes an die Öffentlichkeit abgegeben werden, und
 - 5. eine in regelmäßigen Abständen aktualisierte Übersicht über die EWR-Vertragsparteien, in denen für die Abgabe von Arzneimitteln durch Fernabsatz den österreichischen Vorschriften vergleichbare Sicherheitsstandards bestehen.
-(5) Humanarzneispezialitäten, die durch Fernabsatz abgegeben werden, dürfen nur in einer dem üblichen persönlichen Bedarf entsprechenden Menge versendet werden, und sind
-- 1. so zu verpacken, transportieren und auszuliefern, dass ihre Qualität und Wirksamkeit nicht beeinträchtigt wird, und
+(5) Humanarzneispezialitäten, die durch Fernabsatz abgegeben werden, dürfen nur in einer dem üblichen persönlichen Bedarf entsprechenden Menge versendet oder hinterlegt werden, und sind
+- 1. so zu verpacken, transportieren und auszuliefern oder zu hinterlegen, dass ihre Qualität und Wirksamkeit nicht beeinträchtigt wird, und
 - 2. nachweislich der Person auszufolgen, die vom Auftraggeber der Bestellung der jeweiligen öffentlichen Apotheke mitgeteilt wurde.
+(5a) Die Hinterlegung hat in unmittelbar an die abgebende Apotheke angeschlossenen Räumlichkeiten oder Behältnissen zu erfolgen.
 (6) Im Rahmen des Bestellvorgangs hat eine Beratung auch über allfällige Wechselwirkungen zu erfolgen, wobei nach Maßgabe der technischen Verfügbarkeit auch die e-Medikation gemäß § 16a Gesundheitstelematikgesetz 2012, BGBl. I Nr. 111/2012, zu nutzen ist. Der Bundesminister für Gesundheit hat durch Verordnung nähere Regelungen zu treffen, um ab der technischen Verfügbarkeit auch den Bezug von Arzneimitteln im Wege des Fernabsatzes in die e-Medikation gemäß § 16a Gesundheitstelematikgesetz 2012 einzubeziehen.
-(7) Der Bundesminister für Gesundheit hat unter Bedachtnahme auf die Arzneimittelsicherheit durch Verordnung nähere Bestimmungen hinsichtlich der Anforderungen an die Abgabe von Humanarzneispezialitäten durch Fernabsatz und an deren Versendung, insbesondere über den Bestellvorgang, die Verpackung, den Transport, die Lagerung, die Lieferung, die Abholung, die Sicherstellung der pharmazeutischen Beratung und das Erfordernis eines Qualitätssicherungssystems zu erlassen.
+(7) Der Bundesminister für Gesundheit hat unter Bedachtnahme auf die Arzneimittelsicherheit durch Verordnung nähere Bestimmungen hinsichtlich der Anforderungen an die Abgabe von Humanarzneispezialitäten durch Fernabsatz, insbesondere über den Bestellvorgang, die Verpackung, den Transport, die Lagerung, die Lieferung, die Abholung, die Sicherstellung der pharmazeutischen Beratung und das Erfordernis eines Qualitätssicherungssystems zu erlassen.
 
 ## § 60
 <!-- {"label":"§ 60","id":"NOR40215328","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
@@ -2501,7 +2503,7 @@ zu öffnen, um die benötigten Dosen auszueinzeln bzw. zu stückeln.
 Anm. 1: Veröffentlichung der Mitteilung erfolgte am 31.7.2021)
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40253908","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
+<!-- {"label":"§ 95","id":"NOR40254052","since":"2023-07-11","amended_by":"BGBl. I Nr. 72/2023"} -->
 
 § 95. (1) Dieses Bundesgesetz tritt ein Jahr nach dem seiner Kundmachung folgenden Monatsersten in Kraft.
 (2) § 1 Abs. 3 Z 7 bis 10, § 1 Abs. 11 bis 14, § 2 Abs. 2, § 2 Abs. 6 Z 1, § 2 Abs. 7, § 2 Abs. 8 bis 11, § 2 Abs. 20, § 4 Abs. 2 Z 1, § 5, der Einleitungssatz des § 7 Abs. 1, § 7 Abs. 1 Z 5, § 7 Abs. 2 Z 15, § 7 Abs. 3 bis 5, § 8 Abs. 1, § 8 Abs. 2 Z 8, § 8 Abs. 3 Z 8 und 9, § 9a, § 10, § 11 Abs. 1 und 2, § 11 Abs. 2a Z 1, § 11 Abs. 3 Z 1, § 11 Abs. 4, § 11 Abs. 8, § 11 Abs. 9 Z 1, § 11c, § 12 Abs. 1 Z 3, § 14 Z 1, § 15 Abs. 1 Z 2 und 3, § 15 Abs. 1 Z 6 bis 19, § 15 Abs. 3, § 15a Abs. 1, § 15a Abs. 3, § 15a Abs. 4, der Einleitungssatz des § 16a Abs. 1, der Einleitungssatz des § 17 Abs. 1, § 17a Abs. 3, § 18, § 19, § 19a, §§ 21 bis 21b, § 22 Abs. 1 Z 6, § 22 Abs. 1 Z 11, § 22 Abs. 1 Z 13, § 23, § 24 Abs. 8, § 25 Abs. 1, § 26, § 26a, § 32 Abs. 1 Z 11, § 40 Abs. 2 Z 1 und 2, § 47 Abs. 8, § 48, § 49 Abs. 2 Z 1, § 49 Abs. 3 Z 5a, § 49 Abs. 11, § 56, § 57 Abs. 1 Z 2 und 3, § 57 Abs. 8, § 57 Abs. 10, § 59 Abs. 3 und 4, § 59 Abs. 8, § 60 Abs. 2 Z 3, § 60 Abs. 2 Z 7, § 61 Abs. 1 Z 2 bis 4, § 61 Abs. 3, § 62 Abs. 3 Z 1a, § 72 Abs. 4 Z 2 lit. e, § 79, § 83 Z 1 bis 3, § 83 Z 10, § 84 Z 3, § 84 Z 5a und 5b, § 84 Z 6a, § 84 Z 7 und 7a, § 89 Abs. 4 und 5, § 92, § 94a Abs. 3 und 4 und § 94b in der Fassung des Bundesgesetzes BGBl. Nr. 379/1996 treten mit dem der Kundmachung des Bundesgesetzes BGBl. Nr. 379/1996 folgenden Monatsersten in Kraft.
@@ -2534,6 +2536,7 @@ Anm. 1: Veröffentlichung der Mitteilung erfolgte am 31.7.2021)
 (18) § 62 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt mit 1. Juli 2020 in Kraft.
 (19) § 1 Abs. 6, § 2 Abs. 10 und 17, § 16 Abs. 7, § 17 Abs. 10, § 21 Abs. 2, 3 und 4, § 57 Abs. 3, § 58 Abs. 1, § 62 Abs. 2 Z 3, 4 und 8, § 67 Abs. 1b, 5a und 7, § 68 Abs. 6, § 72 Abs. 4 Z 3, § 75f Abs. 1, § 75g Abs. 2, § 76 Abs. 7, § 80, § 83 Abs. 1 Z 1a, § 84 Abs. 1 Z 6, 18 und 32 bis 34, § 86 Abs. 4 Z 2, 5, 10, 13 und 19, § 94d Abs. 3 und § 94j samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2022treten mit dem der Kundmachung folgenden Tag in Kraft.
 (20) § 94e Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2023 tritt mit 1. Juli 2023 in Kraft.
+(20) § 2 Abs. 7c sowie § 59a Abs. 5, 5a und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 95a
 <!-- {"label":"§ 95a","id":"NOR40027594","since":"2002-03-01","amended_by":"BGBl. I Nr. 33/2002"} -->
