@@ -368,7 +368,7 @@ bis zum 30. Juni des Folgejahres zu übermitteln. Etwaige Fremdwährungsbeträge
 - 8. soweit auf Bestimmungen der Verordnung (EU) 2020/1503, in dieser Verordnung ECSPR genannt, verwiesen wird, so ist die Verordnung (EU) 2020/1503 über Europäische Schwarmfinanzierungsdienstleister für Unternehmen und zur Änderung der Verordnung (EU) 2017/1129 und der Richtlinie (EU) 2019/1937, ABl. Nr. L 347 vom 20.10.2020 S. 1, in ihrer Stammfassung anzuwenden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40247020","since":"2022-09-08","amended_by":"BGBl. II Nr. 339/2022"} -->
+<!-- {"label":"§ 23","id":"NOR40254027","since":"2023-07-11","amended_by":"BGBl. II Nr. 219/2023"} -->
 
 **Inkrafttreten, Außerkrafttreten und Übergangsbestimmungen**
 § 23. (1) Diese Verordnung tritt mit 1. Jänner 2016 in Kraft.
@@ -388,3 +388,4 @@ bis zum 30. Juni des Folgejahres zu übermitteln. Etwaige Fremdwährungsbeträge
 (11) (zu § 21a): Für das FMA-Geschäftsjahr 2020 haben Kostenpflichtige gemäß § 3 Abs. 1 Z 5 einheitlich einen pauschalen Kostenbeitrag in Höhe von 500 Euro und für das FMA-Geschäftsjahr 2021 eine pauschale Vorauszahlung in Höhe von 500 Euro zu leisten.
 (12) § 21a Abs. 3 und 5 und § 22 in der Fassung der Verordnung BGBl. II Nr. 408/2021 treten mit 30. September 2021 in Kraft.
 (13) § 1 Z 3, § 3 Abs. 1 Z 3 lit. h, § 3 Abs. 3, § 6 Abs. 1 Z 3 lit. e, § 7 Abs. 4, § 9 Abs. 1, § 13, § 14 Abs. 1, 3 und 4, § 14a samt Überschrift, § 15 Abs. 5, § 16 Abs. 1, § 17 Abs. 1, 2 und 3, § 19 Abs. 1, § 20 Abs. 1, 2 und 3, § 21 Abs. 1 und Abs. 2 zweiter Satz und § 22 in der Fassung der Verordnung BGBl. II Nr. 339/2022 treten mit 15. September 2022 in Kraft.
+(14) § 1 Z 3, § 3 Abs. 1 Z 1 lit. a sublit. aa Einleitungssatz sowie dritter und vierter Anstrich, lit. b, Z 3 lit. c und d sublit. aa und cc, lit. h und i, Abs. 3 und 4, § 6 Abs. 1 Z 1 lit. a und Z 3 lit. f, § 7 Abs. 4 Z 10 bis 12, Abs. 5 erster Satz, § 13 Abs. 1 Z 7 und 8, § 14 Abs. 3 Z 3, 3a, 7 und 8, § 17 Abs. 2 erster Satz, Abs. 3, 3a und 3b, § 17a samt Überschrift und § 22 in der Fassung der Verordnung BGBl. II Nr. 219/2023 treten mit 1. September 2023 in Kraft und sind auf FMA-Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2022 beginnen.
