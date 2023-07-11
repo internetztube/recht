@@ -249,6 +249,22 @@ aufgenommen werden.
 § 5. (1) Der Bundesminister für Gesundheit, Familie und Jugend hat die Ausbildung, die Verwendung während der Ausbildung und die Prüfung für den Apothekerberuf (§ 3a Abs. 1), die den Apothekern vorbehaltenen Tätigkeiten in Apotheken sowie nähere Bestimmungen über die für den Erhalt der Berechtigung zum Betrieb einer öffentlichen Apotheke oder die für deren Wiedererlangung erforderliche Dienstzeit (§ 3 Abs. 6) nach Anhören der Österreichischen Apothekerkammer durch Verordnung zu regeln. Den Apothekern als pharmazeutischen Fachkräften vorbehaltene Tätigkeiten in Apotheken sind insbesondere die Entwicklung, Herstellung und Prüfung von Arzneimitteln, die Abgabe von den Apotheken vorbehaltenen Arzneimitteln, die Beratungs- und Informationstätigkeit über Arzneimittel sowie die Überprüfung von Arzneimittelvorräten in Krankenanstalten.
 (2) Angehörige des pharmazeutischen Fachpersonals dürfen eigenverantwortlich SARS-CoV-2-Tests durchführen und auswerten. Im Fall der Auswertung der SARS-CoV-2-Tests gilt § 28c Abs. 1, 4 und 5 des Epidemiegesetzes 1950 (EpiG), BGBl. Nr. 186/1950, in der Fassung des Bundesgesetzes BGBl. I Nr. 195/2022.
 
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR40253474","since":"2023-07-11","amended_by":"BGBl. I Nr. 72/2023"} -->
+
+**Freie Apothekenwahl**
+§ 5a. (1) Es ist verboten,
+- 1. Vereinbarungen zu treffen oder sonstige Verhaltensweisen zu setzen, die die Zuweisung von Verschreibungen an bestimmte Apotheken zum Gegenstand haben, oder
+- 2. direkte oder indirekte Vorteile für die Zuweisung, Übermittlung oder Weiterleitung von Verschreibungen an Apotheken zu gewähren, anzubieten, zu versprechen oder anzunehmen, oder
+- 3. gewerbsmäßig Verschreibungen zu sammeln und an bestimmte Apotheken weiterzuleiten oder zu übermitteln,
+sowie dafür zu werben.
+(2) Abs. 1 gilt nicht für
+- 1. die Arzneimittelversorgung von Patienten oder Bewohnern im Rahmen institutioneller Betreuung wie etwa in Krankenanstalten oder Alten- und Pflegeheimen,
+- 2. die Träger der Sozialversicherung, den Dachverband der Sozialversicherungsträger und die Krankenfürsorgeanstalten im Rahmen der Erfüllung ihrer gesetzlichen Aufgaben, sofern das Recht der Anspruchsberechtigten gemäß § 350 Abs. 4 ASVG sichergestellt ist,
+- 3. Personen, die vom Patienten im Rahmen eines Pflege- oder Betreuungsverhältnisses mit der Einlösung von Verschreibungen beauftragt werden,
+- 4. Hilfeleistungen im Rahmen der Nachbarschafts-, Familien- und Freundschaftshilfe, und
+- 5. die Zuweisung an bestimmte Apotheken, wenn dies aus medizinischen Gründen im Einzelfall zur Versorgung des Patienten aufgrund eingeschränkter Verfügbarkeit unbedingt erforderlich ist.
+
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12128913","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
 
@@ -864,7 +880,7 @@ in österreichisches Recht umgesetzt.
 Dieses Gesetz tritt mit dem Tage der Kundmachung in Wirksamkeit.
 
 ## § 68a
-<!-- {"label":"§ 68a","id":"NOR40253473","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
+<!-- {"label":"§ 68a","id":"NOR40254051","since":"2023-07-11","amended_by":"BGBl. I Nr. 72/2023"} -->
 
 § 68a. (1) § 2, § 3 Abs. 1 bis 6, § 3a Abs. 2 und 3, § 4, § 17b Abs. 2, § 20 Abs. 2, § 22 Abs. 2 und § 38 in der Fassung des Bundesgesetzes BGBl. Nr. 96/1993 treten mit Inkrafttreten des EWR-Abkommens *) für Österreich in Kraft. § 8 Abs. 2 und Abs. 5a sowie § 36 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2002 treten einen Monat nach dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 33/2002 folgenden Monatsersten in Kraft.
 § 36 Abs. 3 tritt zum gleichen Zeitpunkt außer Kraft.
@@ -881,6 +897,7 @@ Dieses Gesetz tritt mit dem Tage der Kundmachung in Wirksamkeit.
 (11) § 3 Abs. 1 Z 4 dieses Bundesgesetzes in der Fassung BGBl. I Nr. 59/2018 tritt mit 1. Juli 2018 in Kraft.
 (12) § 3c Abs. 9 Z 2, § 3e Abs. 1 und 3, § 3f Abs. 1a, § 3g Abs. 1, Abs. 3 Z 3 und Abs. 8 sowie § 3i samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (13) § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2023 tritt mit 1. Juli 2023 in Kraft. Apotheken, die vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 69/2023 bereits gemäß § 28c Abs. 1 EpiG in der Fassung des Bundesgesetzes BGBl. I Nr. 195/2022 gemeldet sind, bedürfen keiner neuerlichen Meldung.
+(13) § 5a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 ___________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
