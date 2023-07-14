@@ -52,7 +52,7 @@ Die §§ 31 Abs. 1 und Abs. 2 letzter Satz, 32 Abs. 5 und 6, 32a Abs. 1 erster S
 (5) Die §§ 1 bis 14 und 15a bis 16 GOG gelten sinngemäß mit der Maßgabe, dass die darin vorgesehenen Befugnisse der Gerichtspräsidenten bzw. der Dienststellenleitung dem Präsidenten zukommen, und dass die Hausordnung durch Auflage zur öffentlichen Einsicht im Amtsgebäude und Bereitstellung im Internet kundzumachen ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40146339","since":"2014-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40254179","since":"2023-07-14","amended_by":"BGBl. I Nr. 77/2023"} -->
 
 **Vollversammlung**
 § 4. (1) Die Mitglieder des Bundesverwaltungsgerichtes (§ 2 Abs. 1) bilden zusammen die Vollversammlung.
@@ -67,7 +67,7 @@ Die §§ 31 Abs. 1 und Abs. 2 letzter Satz, 32 Abs. 5 und 6, 32a Abs. 1 erster S
 (3) Der Präsident beruft die Vollversammlung zu ihren Sitzungen ein und führt in diesen den Vorsitz. Die Beratungen und Abstimmungen der Vollversammlung sind nicht öffentlich.
 (4) Jedes Mitglied ist berechtigt, in der Vollversammlung Anträge zu stellen. Den anderen Mitgliedern steht es frei, zu diesen Anträgen Gegenanträge oder Abänderungsanträge zu stellen. Alle Anträge sind zu begründen.
 (5) Der Vorsitzende bestimmt die Reihenfolge, in der über die Anträge abgestimmt wird, und die Reihenfolge der Stimmabgabe.
-(6) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, ist zu einem Beschluss der Vollversammlung die Anwesenheit von mindestens der Hälfte der Mitglieder und die einfache Mehrheit der abgegebenen Stimmen erforderlich. Eine Stimmenthaltung ist unzulässig. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag. Im Fall des Abs. 2 Z 7 ist eine Beschlussfassung im Umlaufweg zulässig; nähere Regelungen sind in der Geschäftsordnung zu treffen.
+(6) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, ist zu einem Beschluss der Vollversammlung die Anwesenheit von mindestens der Hälfte der Mitglieder und die einfache Mehrheit der abgegebenen Stimmen erforderlich. Eine Stimmenthaltung ist unzulässig. Bei Stimmengleichheit gibt die Stimme des Vorsitzenden den Ausschlag. Im Fall des Abs. 2 Z 6 und 7 ist eine Beschlussfassung im Umlaufweg zulässig; nähere Regelungen sind in der Geschäftsordnung zu treffen.
 (7) Über die Beratung und Abstimmung der Vollversammlung ist ein Protokoll zu führen.
 
 ## § 5
@@ -94,7 +94,7 @@ Die §§ 31 Abs. 1 und Abs. 2 letzter Satz, 32 Abs. 5 und 6, 32a Abs. 1 erster S
 (4) Die Tätigkeit des Präsidenten und des Vizepräsidenten in einem Senat bedarf deren Zustimmung.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40146343","since":"2014-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40254180","since":"2023-07-14","amended_by":"BGBl. I Nr. 77/2023"} -->
 
 **Beratung und Abstimmung**
 § 8. (1) Ein Senat ist beschlussfähig, wenn der Vorsitzende und die Mitglieder des Senates anwesend sind. Verhinderte Mitglieder des Senates sind durch die Ersatzmitglieder (Stellvertreter, Ersatzbeisitzer) in der in der Geschäftsverteilung festgelegten Reihenfolge zu vertreten.
@@ -103,6 +103,7 @@ Die §§ 31 Abs. 1 und Abs. 2 letzter Satz, 32 Abs. 5 und 6, 32a Abs. 1 erster S
 (4) Der Vorsitzende bestimmt die Reihenfolge, in der über die Anträge abgestimmt wird, und die Reihenfolge der Stimmabgabe.
 (5) Zu einem Beschluss des Senates ist die Mehrheit der abgegebenen Stimmen erforderlich. Eine Stimmenthaltung ist unzulässig.
 (6) Über die Beratung und Abstimmung ist ein Protokoll zu führen.
+(7) Die oder der Vorsitzende kann verfügen, dass die Beratung und Abstimmung nach Maßgabe der technischen Möglichkeiten mit Mitteln der Telekommunikation durchgeführt oder durch Einholung der Zustimmung der anderen Senatsmitglieder im Umlaufweg ersetzt wird, wenn keines der anderen Senatsmitglieder widerspricht.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40146344","since":"2014-01-01"} -->
@@ -280,11 +281,11 @@ Die Geschäftsverteilungsübersicht ist durch Aushang an der Amtstafel zur öffe
 § 24. Das Bundesverwaltungsgericht hat für jedes Geschäftsverteilungsjahr einen Bericht über seine Tätigkeit und die dabei gesammelten Erfahrungen zu verfassen. Der Präsident hat den Entwurf eines Tätigkeitsberichts der Vollversammlung zur Beschlussfassung vorzulegen. Der von der Vollversammlung beschlossene Tätigkeitsbericht ist vom Präsidenten dem Bundeskanzler vorzulegen. Aus Anlass der Vorlage des Tätigkeitsberichtes hat der Präsident dem Bundeskanzler auch über den Bereich der Justizverwaltung zu berichten.
 
 ## § 24a
-<!-- {"label":"§ 24a","id":"NOR40201329","since":"2018-05-25","amended_by":"BGBl. I Nr. 22/2018"} -->
+<!-- {"label":"§ 24a","id":"NOR40254181","since":"2023-07-14","amended_by":"BGBl. I Nr. 77/2023"} -->
 
 **6. Abschnitt**
 **Datenschutz**
-§ 24a. Die §§ 84 und 85 GOG gelten sinngemäß mit der Maßgabe, dass über die Beschwerde wegen behauptete Verletzungen solcher Rechte (Art. 130 Abs. 2a B-VG) ein Senat des Bundesverwaltungsgerichts entscheidet.
+§ 24a. Die §§ 84, 85 und 85b GOG gelten sinngemäß mit der Maßgabe, dass über die Beschwerde wegen behauptete Verletzungen solcher Rechte (Art. 130 Abs. 2a B-VG) ein Senat des Bundesverwaltungsgerichts entscheidet.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40146360","since":"2014-01-01"} -->
