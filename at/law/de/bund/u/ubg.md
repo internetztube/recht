@@ -187,12 +187,13 @@ language_status: "official"
 § 18. Über die Zulässigkeit der Unterbringung des Patienten in den Fällen der §§ 10 und 11 hat das Gericht nach Prüfung der Voraussetzungen der Unterbringung zu entscheiden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40245856","since":"2023-07-01","amended_by":"BGBl. I Nr. 147/2022"} -->
+<!-- {"label":"§ 19","id":"NOR40254146","since":"2023-07-14","amended_by":"BGBl. I Nr. 77/2023"} -->
 
 **Anhörung des Patienten**
 § 19. (1) Das Gericht hat sich binnen vier Tagen ab Kenntnis von der Unterbringung einen persönlichen Eindruck vom Patienten in der psychiatrischen Abteilung zu verschaffen. Es hat ihn über Grund und Zweck des Verfahrens zu unterrichten und hiezu zu hören. Sofern dies im Rahmen der Behandlung vertretbar ist, hat der Abteilungsleiter dafür zu sorgen, dass der Patient nicht unter einer die Anhörung beeinträchtigenden medizinischen Behandlung steht.
 (2) Das Gericht hat Einsicht in die Krankengeschichte zu nehmen sowie den Abteilungsleiter, den Patientenanwalt und – sofern sie in der psychiatrischen Abteilung anwesend sind – den gewählten Vertreter, den gesetzlichen Vertreter, die Vertrauensperson und einen Angehörigen des Patienten zu hören.
 (3) Das Gericht kann der Anhörung des Patienten einen nicht der Krankenanstalt angehörenden Facharzt als Sachverständigen beiziehen. Dem Patienten, seinem Vertreter sowie dem Abteilungsleiter ist Gelegenheit zu geben, Fragen zu stellen.
+(4) Das Gericht kann die Anhörung unter Verwendung geeigneter technischer Kommunikationsmittel zur Wort- und Bildübertragung durchführen und auf diese Weise der Anhörung beizuziehende Personen teilnehmen lassen, wenn die Gesundheit einer am Verfahren beteiligten Person durch ihre persönliche Teilnahme aufgrund einer allgemein vorherrschenden Krisensituation ernstlich gefährdet wäre und die Gefährdung nicht anders abgewendet werden kann.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40245857","since":"2023-07-01","amended_by":"BGBl. I Nr. 147/2022"} -->
@@ -221,11 +222,11 @@ language_status: "official"
 § 24. Der Abteilungsleiter hat vor Beginn der mündlichen Verhandlung dem Gericht die Krankengeschichte zugänglich zu machen und dafür zu sorgen, dass der Patient an der mündlichen Verhandlung teilnehmen kann. Dabei ist auch darauf zu achten, dass andere Patienten die Verhandlung tunlichst nicht wahrnehmen können.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40245861","since":"2023-07-01","amended_by":"BGBl. I Nr. 147/2022"} -->
+<!-- {"label":"§ 25","id":"NOR40254147","since":"2023-07-14","amended_by":"BGBl. I Nr. 77/2023"} -->
 
 § 25. (1) Die mündliche Verhandlung ist nicht öffentlich. Auf Verlangen des Patienten oder seines Vertreters ist die Öffentlichkeit jedenfalls herzustellen. § 140 Abs. 2 und 3 AußStrG ist anzuwenden.
 (2) Das Gericht hat auch erschienene Auskunftspersonen zu vernehmen. Dem Patienten, seinem Vertreter sowie dem Abteilungsleiter ist Gelegenheit zu geben, zu den für die Entscheidung wesentlichen Umständen Stellung zu nehmen sowie Fragen an die Auskunftspersonen und an den Sachverständigen zu stellen.
-(Anm.: Abs. 3 aufgehoben durch Art. 1 Z 41, BGBl. I Nr. 147/2022)
+(3) Das Gericht kann die mündliche Verhandlung unter Verwendung geeigneter technischer Kommunikationsmittel zur Wort- und Bildübertragung durchführen, auf diese Weise Beweise in der mündlichen Verhandlung oder außerhalb dieser aufnehmen und sonst der Verhandlung beizuziehende Personen teilnehmen lassen, wenn die Gesundheit einer am Verfahren beteiligten Person durch ihre persönliche Teilnahme aufgrund einer allgemein vorherrschenden Krisensituation ernstlich gefährdet wäre und die Gefährdung nicht anders abgewendet werden kann. § 18 Abs. 2 AußStrG ist nicht anzuwenden.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40245862","since":"2023-07-01","amended_by":"BGBl. I Nr. 147/2022"} -->
@@ -250,10 +251,10 @@ language_status: "official"
 (3) Das Recht zur Rekursbeantwortung kommt nur dem Patienten und seinem Vertreter gegen Rechtsmittel des Leiters der Einrichtung zu. Die Rekursbeantwortung ist innerhalb von sieben Tagen ab Zustellung des Rechtsmittels einzubringen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40245865","since":"2023-07-01","amended_by":"BGBl. I Nr. 147/2022"} -->
+<!-- {"label":"§ 29","id":"NOR40254148","since":"2023-07-14","amended_by":"BGBl. I Nr. 77/2023"} -->
 
 § 29. (1) Das Gericht zweiter Instanz hat, sofern der Patient noch untergebracht ist, innerhalb von vierzehn Tagen ab Einlangen der Akten zu entscheiden.
-(2) Das Gericht hat das Verfahren selbst zu ergänzen oder neu durchzuführen, soweit es dies für erforderlich hält. Einen persönlichen Eindruck vom Patienten darf es sich auch durch ein Mitglied des Senates verschaffen.
+(2) Das Gericht hat das Verfahren selbst zu ergänzen oder neu durchzuführen, soweit es dies für erforderlich hält. Einen persönlichen Eindruck vom Patienten darf es sich auch durch ein Mitglied des Senates verschaffen. § 25 Abs. 3 ist sinngemäß anzuwenden.
 (3) Beschließt das Gericht zweiter Instanz, die Unterbringung für unzulässig zu erklären, so hat es, sofern die Unterbringung noch aufrecht ist, unverzüglich den Abteilungsleiter und den Patientenanwalt zu verständigen. Die Unterbringung ist in diesem Fall sogleich aufzuheben.
 
 ## § 29a
@@ -272,10 +273,9 @@ language_status: "official"
 (4) Die §§ 19 bis 29 sind sinngemäß anzuwenden.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40245867","since":"2023-07-01","amended_by":"BGBl. I Nr. 147/2022"} -->
+<!-- {"label":"§ 31","id":"NOR40254149","since":"2023-07-14","amended_by":"BGBl. I Nr. 77/2023"} -->
 
 **6. Abschnitt**
-**Aufhebung der Unterbringung**
 **Aufhebung der Unterbringung**
 § 31. (1) Vor Ablauf der festgesetzten Fristen ist über die Zulässigkeit der Unterbringung zu entscheiden, wenn der Patient oder sein Vertreter dies beantragt oder das Gericht begründete Bedenken gegen das weitere Vorliegen der Voraussetzungen der Unterbringung hegt.
 (2) Die §§ 22 bis 29 sind sinngemäß anzuwenden.
@@ -362,12 +362,12 @@ language_status: "official"
 § 37a. Muss eine medizinische Behandlung nicht psychiatrischer Art an einem untergebrachten Patienten außerhalb einer psychiatrischen Abteilung durchgeführt werden, so bleibt die Unterbringung bei Fortbestand der Voraussetzungen des § 3 Z 1 nach Maßgabe des § 32 Abs. 3 Z 2 und 3 für die Zeit der Behandlung aufrecht.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40245876","since":"2023-07-01","amended_by":"BGBl. I Nr. 147/2022"} -->
+<!-- {"label":"§ 38","id":"NOR40254150","since":"2023-07-14","amended_by":"BGBl. I Nr. 77/2023"} -->
 
 **Verfahren bei Beschränkungen und Behandlungen**
-§ 38. (1) Vor der Entscheidung über die Zulässigkeit einer Beschränkung der Bewegungsfreiheit, der Einschränkung der Kontakte zur Außenwelt, der Beschränkung eines sonstigen Rechts und über die Zulässigkeit einer medizinischen Behandlung hat sich das Gericht in einer Tagsatzung an Ort und Stelle einen persönlichen Eindruck vom Patienten und dessen Lage zu verschaffen. Zur Tagsatzung hat das Gericht den Vertreter des Patienten und den Abteilungsleiter zu laden; es kann auch einen Sachverständigen (§ 19 Abs. 3) beiziehen.
+§ 38. (1) Vor der Entscheidung über die Zulässigkeit einer Beschränkung der Bewegungsfreiheit, der Einschränkung der Kontakte zur Außenwelt, der Beschränkung eines sonstigen Rechts und über die Zulässigkeit einer medizinischen Behandlung hat sich das Gericht in einer Tagsatzung an Ort und Stelle einen persönlichen Eindruck vom Patienten und dessen Lage zu verschaffen. Zur Tagsatzung hat das Gericht den Vertreter des Patienten und den Abteilungsleiter zu laden; es kann auch einen Sachverständigen (§ 19 Abs. 3) beiziehen. § 25 Abs. 3 ist sinngemäß anzuwenden.
 (2) Die Entscheidung des Gerichtes ist in der Niederschrift über die Tagsatzung zu beurkunden; sie ist nur auf Verlangen des Patienten, seines Vertreters oder des Abteilungsleiters innerhalb von sieben Tagen auszufertigen und dem Patienten, seinem Vertreter und dem Abteilungsleiter zuzustellen. § 26 Abs. 1 und 3 sowie die §§ 28 und 29 sind anzuwenden.
-(3) Einem in der Tagsatzung angemeldeten Rekurs gegen den Beschluss, mit dem über die Zulässigkeit einer Behandlung nach § 36 Abs. 2 und 3 entschieden wird, kommt aufschiebende Wirkung zu, sofern das Gericht nichts anderes bestimmt.
+(3) Einem in der Tagsatzung angemeldeten Rekurs gegen den Beschluss, mit dem über die Zulässigkeit einer Behandlung nach § 36a entschieden wird, kommt aufschiebende Wirkung zu, sofern das Gericht nichts anderes bestimmt.
 
 ## § 38a
 <!-- {"label":"§ 38a","id":"NOR40245877","since":"2023-07-01","amended_by":"BGBl. I Nr. 147/2022"} -->
@@ -406,7 +406,7 @@ language_status: "official"
 (5) Die Mitteilungen dürfen von den nach Abs. 3 und 4 informierten Behörden nur zur Beurteilung der Eignung bzw. Verlässlichkeit verwendet werden.
 
 ## § 39c
-<!-- {"label":"§ 39c","id":"NOR40245889","since":"2023-07-01","amended_by":"BGBl. I Nr. 147/2022"} -->
+<!-- {"label":"§ 39c","id":"NOR40254151","since":"2023-07-14","amended_by":"BGBl. I Nr. 77/2023"} -->
 
 **Datenverarbeitung durch den Abteilungsleiter**
 § 39c. (1) Für die Datenverarbeitung durch den Abteilungsleiter im Rahmen der Abklärung bei der Aufnahmeuntersuchung, ob die betroffene Person in anderer Weise als durch Unterbringung ausreichend medizinisch behandelt oder betreut werden kann, ist § 39a anzuwenden.
@@ -416,7 +416,7 @@ language_status: "official"
 - 3. eine maschinschriftliche Ausfertigung des ärztlichen Zeugnisses (§ 10 Abs. 1) sowie allenfalls
 - 4. ein maschinschriftliche Ausfertigung des zweiten ärztlichen Zeugnisses (§ 10 Abs. 3)
 anzuschließen.
-(3) Im Rahmen seiner Bemühung um eine angemessene soziale und psychiatrische Betreuung des Patienten außerhalb der psychiatrischen Abteilung (§§ 10 Abs. 5 und 32b Abs. 1) kann der Abteilungsleiter mit Einwilligung des Patienten Angehörigen und Einrichtungen, die ihn betreuen können, die zur Beurteilung der Betreuungsübernahme erforderlichen Informationen zur Identität des Patienten sowie über dessen Krankheit und Betreuungsbedarf erteilen. Verfügt der Patient nicht über die erforderliche Entscheidungsfähigkeit, so ist die Zustimmung seines gewählten oder gesetzlichen Vertreters einzuholen. Die Einrichtungen dürfen diese Informationen nur zur Abklärung, ob die Betreuung übernommen werden kann, sowie zur Betreuung des Patienten verarbeiten und müssen diese, wenn sie die Betreuung nicht übernehmen, unverzüglich löschen.
+(3) Im Rahmen seiner Bemühung um eine angemessene soziale und psychiatrische Betreuung des Patienten außerhalb der psychiatrischen Abteilung (§§ 10 Abs. 5 und 32b Abs. 3) kann der Abteilungsleiter mit Einwilligung des Patienten Angehörigen und Einrichtungen, die ihn betreuen können, die zur Beurteilung der Betreuungsübernahme erforderlichen Informationen zur Identität des Patienten sowie über dessen Krankheit und Betreuungsbedarf erteilen. Verfügt der Patient nicht über die erforderliche Entscheidungsfähigkeit, so ist die Zustimmung seines gewählten oder gesetzlichen Vertreters einzuholen. Die Einrichtungen dürfen diese Informationen nur zur Abklärung, ob die Betreuung übernommen werden kann, sowie zur Betreuung des Patienten verarbeiten und müssen diese, wenn sie die Betreuung nicht übernehmen, unverzüglich löschen.
 (4) Wenn einem Abteilungsleiter nach § 9 Abs. 6 ein Betretungs- und Annäherungsverbot gemäß § 38a Abs. 1 SPG oder eine einstweilige Verfügung nach §§ 382b, 382c und 382d EO mitgeteilt wurde, hat er die vorführende oder die nächste Sicherheitsdienststelle von dem Umstand, dass die betroffene Person nicht untergebracht wird, unverzüglich zu verständigen.
 (5) Der Abteilungsleiter hat die vorführende oder die nächste Sicherheitsdienststelle von dem Umstand, dass die betroffene Person nicht untergebracht wird, überdies dann unverzüglich zu verständigen, wenn er annimmt, dass die betroffene Person das Leben oder die Gesundheit anderer gegenwärtig und erheblich gefährdet; dies hat er in der Verständigung darzulegen.
 (6) § 80 Abs. 1 StPO bleibt unberührt.
@@ -479,13 +479,13 @@ anzuschließen.
 (4) Auf Verlangen des Minderjährigen, dessen Vertreters oder des Abteilungsleiters hat das Gericht als zweiten Sachverständigen im Sinn des § 22 Abs. 1 tunlichst einen Facharzt für Kinder- und Jugendpsychiatrie zu bestellen.
 
 ## § 40d
-<!-- {"label":"§ 40d","id":"NOR40245897","since":"2023-07-01","amended_by":"BGBl. I Nr. 147/2022"} -->
+<!-- {"label":"§ 40d","id":"NOR40254152","since":"2023-07-14","amended_by":"BGBl. I Nr. 77/2023"} -->
 
 **Medizinische Behandlung**
 § 40d. (1) Soweit der Minderjährige entscheidungsfähig ist, darf er nur mit seiner Einwilligung behandelt werden; im Zweifel wird das Vorliegen dieser Entscheidungsfähigkeit bei mündigen Minderjährigen vermutet. Eine besondere Heilbehandlung darf nur mit seiner schriftlichen Einwilligung durchgeführt werden; zusätzlich ist die schriftliche Zustimmung des Erziehungsberechtigten erforderlich.
 (2) Soweit der Minderjährige nicht entscheidungsfähig ist, darf er nur mit Zustimmung seines Erziehungsberechtigten behandelt werden; eine besondere Heilbehandlung darf nur mit schriftlicher Zustimmung des Erziehungsberechtigten durchgeführt werden.
-(3) Auf Verlangen des Minderjährigen, seines Vertreters oder des Abteilungsleiters hat das Gericht unverzüglich vor der Behandlung über deren Zulässigkeit zu entscheiden.
-(4) Das Gericht hat vor der Behandlung über deren Zulässigkeit zu entscheiden, wenn der Erziehungsberechtigte der Behandlung des nicht entscheidungsfähigen Minderjährigen nicht zustimmt und dadurch dessen Wohl gefährdet.
+(3) Wenn der Minderjährige dies nach entsprechender Belehrung verlangt sowie auf Verlangen seines Vertreters oder des Abteilungsleiters hat das Gericht vor der Behandlung über deren Zulässigkeit zu entscheiden.
+(4) Das Gericht hat außerdem vor der Behandlung über deren Zulässigkeit zu entscheiden, wenn der Erziehungsberechtigte der Behandlung des nicht entscheidungsfähigen Minderjährigen nicht zustimmt und dadurch dessen Wohl gefährdet.
 
 ## § 40e
 <!-- {"label":"§ 40e","id":"NOR40245898","since":"2023-07-01","amended_by":"BGBl. I Nr. 147/2022"} -->
@@ -495,10 +495,10 @@ anzuschließen.
 (2) Beschränkungen im Sinn des Abs. 1 sind in der Krankengeschichte unter Angabe des Grundes zu dokumentieren und binnen 72 Stunden ab Durchführung der Beschränkung dem Erziehungsberechtigten des Minderjährigen mitzuteilen.
 
 ## § 40f
-<!-- {"label":"§ 40f","id":"NOR40245899","since":"2023-07-01","amended_by":"BGBl. I Nr. 147/2022"} -->
+<!-- {"label":"§ 40f","id":"NOR40254153","since":"2023-07-14","amended_by":"BGBl. I Nr. 77/2023"} -->
 
 **Datenverarbeitung**
-§ 40f. (1) Der Arzt (§ 8 Abs. 1), der Abteilungsleiter und das Gericht sind ermächtigt, dem Erziehungsberechtigten und dem Kinder- und Jugendhilfeträger für die Betreuung des Minderjährigen Informationen zur Identität der betroffenen Person sowie über die Krankheit des Minderjährigen und dessen Betreuungsbedarf zu erteilen. Für die Datenverarbeitung im Rahmen der Beiziehung des Kriseninterventionsteams durch den Arzt (§ 40a Abs. 1) gilt § 39a.
+§ 40f. (1) Der Arzt (§ 8 Abs. 1), der Abteilungsleiter und das Gericht sind ermächtigt, dem Erziehungsberechtigten und dem Kinder- und Jugendhilfeträger für die Betreuung des Minderjährigen erforderliche Informationen zur Identität der betroffenen Person sowie über die Krankheit des Minderjährigen und dessen Betreuungsbedarf zu erteilen.
 (2) Der Abteilungsleiter hat im Rahmen seiner Bemühung um eine angemessene soziale und psychiatrische Betreuung des Minderjährigen außerhalb der psychiatrischen Abteilung (§ 10 Abs. 5 und § 32b Abs. 1), soweit dies zweckmäßig und verhältnismäßig ist, den Kinder- und Jugendhilfeträger anzuhören.
 
 ## § 40g
