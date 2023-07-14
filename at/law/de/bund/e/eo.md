@@ -711,6 +711,12 @@ Die Angaben des Verpflichteten sind, soweit sie nicht unpfändbare oder wertlose
 (3) Dasselbe hat die Namen der bei der Tagsatzung anwesenden Parteien und sonstigen Beteiligten, ferner eine kurze Angabe über den Gang und Inhalt der Verhandlung, über die während der Tagsatzung gestellten, nicht vor Beschlussfassung wieder zurückgezogenen Anträge und endlich die vom Gericht verkündeten Entscheidungen und Verfügungen zu enthalten. Den Anwesenden steht es frei, zur Wahrung ihrer Rechte die protokollarische Feststellung einzelner Punkte oder einzelner bei der Tagsatzung von ihnen selbst oder von anderen abgegebenen Erklärungen zu verlangen.
 (4) Das Protokoll ist, sofern nichts anderes im gegenwärtigen Gesetz angeordnet ist, nur vom Richter und dem der Tagsatzung beigezogenen Schriftführer zu unterschreiben.
 
+## § 59a
+<!-- {"label":"§ 59a","id":"NOR40254173","since":"2023-07-14","amended_by":"BGBl. I Nr. 77/2023"} -->
+
+**Virtuelle Durchführung**
+§ 59a. Das Gericht kann mündliche Verhandlungen, Tagsatzungen und Einvernehmungen mit Ausnahme des Versteigerungstermins unter Verwendung geeigneter technischer Kommunikationsmittel zur Wort- und Bildübertragung durchführen, sofern die persönliche Anwesenheit der Parteien oder der zu vernehmenden Person für die Durchführung des Verfahrens und die Entscheidungsfindung nicht erforderlich ist, diese Vorgangsweise unter dem Gesichtspunkt der Verfahrensökonomie tunlich ist und die technischen Voraussetzungen vorhanden sind, um die Durchführung verfahrenskonform sicherzustellen. Die Parteien können eine solche Vorgangsweise bei Gericht lediglich anregen. Die Parteien und sonstige geladene Personen sind berechtigt, persönlich am Gericht anwesend zu sein, wenn sie dies mindestens drei Tage vor der mündlichen Verhandlung, Tagsatzung oder Einvernehmung schriftlich bekanntgeben
+
 ## § 60
 <!-- {"label":"§ 60","id":"NOR40237079","since":"2021-07-27","amended_by":"BGBl. I Nr. 147/2021"} -->
 
@@ -4237,11 +4243,12 @@ unverzüglich zu verständigen.
 (3) Der erste Satz des Abs. 2 gilt auch für das Rekursverfahren.
 
 ## § 389
-<!-- {"label":"§ 389","id":"NOR40234180","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 389","id":"NOR40254172","since":"2023-07-14","amended_by":"BGBl. I Nr. 77/2023"} -->
 
 **Antrag auf Erlassung einstweiliger Verfügungen**
 § 389. (1) Bei Stellung des Antrages auf Erlassung einstweiliger Verfügungen hat die gefährdete Partei die von ihr begehrte Verfügung, die Zeit, für welche diese in Antrag gebracht wird, sowie den von ihr behaupteten oder ihr bereits zuerkannten Anspruch genau zu bezeichnen und die den Antrag begründenden Tatsachen im einzelnen wahrheitsgemäß darzulegen. Falls nicht dem Antrag die nötigen Bescheinigungen in urkundlicher Form beiliegen, sind diese Tatsachen und, sofern nicht schon ein den Anspruch zuerkennendes Urteil vorliegt, auch der von der gefährdeten Partei behauptete Anspruch auf Verlangen des Gerichtes glaubhaft zu machen.
 (2) Bei Forderungen ist insbesondere der geschuldete Geldbetrag oder der Geldwert des sonst zu leistenden Gegenstandes und, falls die antragstellende Partei statt der beantragten einstweiligen Verfügung mit der Sicherstellung durch gerichtliche Hinterlegung einer bestimmten Geldsumme sich begnügen zu wollen erklärt, diese Geldsumme anzugeben.
+(3) Wird eine Einvernehmung innerhalb einer drei Tage unterschreitenden Frist angeordnet, so kann diese nicht unter Verwendung geeigneter technischer Kommunikationsmittel zur Wort- und Bildübertragung (§ 59a) durchgeführt werden, wenn sich die geladene Person dagegen ausspricht.
 
 ## § 389a
 <!-- {"label":"§ 389a","id":"NOR40187932","since":"2017-01-18","amended_by":"BGBl. I Nr. 100/2016"} -->

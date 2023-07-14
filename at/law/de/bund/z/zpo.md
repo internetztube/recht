@@ -925,6 +925,13 @@ Der Lauf einer richterlichen Frist beginnt, sofern nicht bei Festsetzung derselb
 (2) Tagsatzungen zur mündlichen Verhandlung können an einem Orte außerhalb des Gerichtshauses anberaumt werden, wenn die Verhandlung an diesem Orte leichter durchgeführt oder hiedurch ein größerer Kostenaufwand vermieden werden kann.
 (3) An Tagsatzungen dürfen nur unbewaffnete Personen teilnehmen. Personen, welche vermöge ihres öffentlichen Dienstes zum Tragen einer Waffe verpflichtet sind oder denen nach den §§ 2 und 8 des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896, die Mitnahme einer bestimmten Waffe in das Gerichtsgebäude oder bei einer außerhalb des Gerichtsgebäudes stattfindenden Dienstverrichtung des Gerichts gestattet worden ist, darf die Anwesenheit nicht verweigert werden.
 
+## § 132a
+<!-- {"label":"§ 132a","id":"NOR40254134","since":"2023-07-14","amended_by":"BGBl. I Nr. 77/2023"} -->
+
+§ 132a. (1) Das Gericht kann eine Tagsatzung zur mündlichen Verhandlung ohne persönliche Anwesenheit von Parteien, ihren Vertretern und sonst der Verhandlung beizuziehenden Personen unter Verwendung geeigneter technischer Kommunikationsmittel zur Wort- und Bildübertragung durchführen sowie auf diese Weise auch ohne Vorliegen der Voraussetzungen des § 277 Gutachten von gerichtlich bestellten Sachverständigen mündlich erstatten lassen oder erörtern und die Parteien und informierte Personen (§ 258 Abs. 2) in der vorbereitenden Tagsatzung vernehmen. Voraussetzung ist, dass diese Vorgangsweise unter dem Gesichtspunkt der Verfahrensökonomie tunlich ist, die technischen Voraussetzungen vorhanden sind, um die Tagsatzung verfahrenskonform abzuhalten, und nicht eine Partei innerhalb einer vom Gericht festgesetzten angemessenen Frist dem angekündigten Vorgehen widerspricht oder die ausdrückliche Zustimmung der Parteien dazu vorliegt. Die Parteien können eine solche Vorgangsweise bei Gericht lediglich anregen.
+(2) Wird eine Tagsatzung nach Abs. 1 durchgeführt und die mündliche Verhandlung in dieser geschlossen, so gilt das bis zum Schluss der mündlichen Verhandlung vorzulegende Kostenverzeichnis als rechtzeitig vorgelegt, wenn es spätestens bis zum Ablauf des auf die mündliche Verhandlung folgenden Tages dem Gericht übermittelt wird; eine unvertretene Partei kann es überdies in der Tagsatzung mündlich zu Protokoll anbringen. Die Frist des § 54 Abs. 1a beginnt diesfalls mit der Zustellung des Kostenverzeichnisses durch das Gericht an den Gegner.
+(3) Wollen die Parteien in einer Tagsatzung, die nach Abs. 1 durchgeführt wird, einen Vergleich schließen, so hat das Gericht entweder den Text des Vergleichs den Parteien auf dem Bildschirm sichtbar zu machen oder den Vergleichstext deutlich vorzulesen beziehungsweise den auf einem Tonträger aufgenommenen Vergleichstext für alle deutlich hörbar abzuspielen. Der Wille der nicht persönlich anwesenden Parteien, diesen gerichtlichen Vergleich abzuschließen, muss unter Bedachtnahme auf die technischen Gegebenheiten klar und deutlich zum Ausdruck kommen; § 209 Abs. 3 zweiter und dritter Satz ist nicht anzuwenden. Gleiches gilt für den Abschluss eines prätorischen Vergleichs.
+
 ## § 133
 <!-- {"label":"§ 133","id":"NOR12020266","since":"1919-03-01","amended_by":"StGBl. Nr. 95/1919"} -->
 
@@ -934,11 +941,11 @@ Der Lauf einer richterlichen Frist beginnt, sofern nicht bei Festsetzung derselb
 (3) Als versäumt gilt die Tagsatzung auch dann, wenn die Partei bei denjenigen Processhandlungen, für welche die Beiziehung eines Rechtsanwalts im Gesetze vorgeschrieben ist, ohne Rechtsanwalt erscheint.
 
 ## § 134
-<!-- {"label":"§ 134","id":"NOR12020267","since":"1898-01-01"} -->
+<!-- {"label":"§ 134","id":"NOR40254131","since":"2023-07-14","amended_by":"BGBl. I Nr. 77/2023"} -->
 
 **§. 134.**
 Tagsatzungen können nur durch richterliche Entscheidung verlegt werden (Erstreckung). Solche Erstreckung kann auf Antrag oder von amtswegen stattfinden:
-- 1. wenn sich dem rechtzeitigen Erscheinen einer oder beider Parteien oder der Aufnahme oder Fortsetzung der Verhandlung zwischen ihnen ein für sie unübersteigliches oder doch ein sehr erhebliches Hindernis entgegenstellt und insbesondere ohne die Erstreckung eine Partei einen nicht wieder gut zu machenden Schaden erleiden würde;
+- 1. wenn sich dem rechtzeitigen Erscheinen einer oder beider Parteien oder der Aufnahme oder Fortsetzung der Verhandlung zwischen ihnen ein für sie unübersteigliches oder doch ein sehr erhebliches Hindernis entgegenstellt und insbesondere ohne die Erstreckung eine Partei einen nicht wieder gut zu machenden Schaden oder, für den Fall einer technischen Störung der Wort- und Bildübertragung bei einer nach § 132a anberaumten Tagsatzung, prozessualen Nachteil erleiden würde;
 - 2. wenn das Gericht durch anderweitige unaufschiebbare amtliche Obliegenheiten oder aus sonstigen wichtigen Gründen an der Aufnahme oder Fortsetzung der Verhandlung behindert ist;
 - 3. wenn eine nicht sofort vor dem Processgerichte vollziehbare, für die Weiterführung der Verhandlung jedoch wesentliche Beweisaufnahme angeordnet wird oder sich behufs Fortsetzung und Durchführung der Verhandlung die Herbeischaffung von Urkunden, Auskunftssachen oder Augenscheinsgegenständen nothwendig erweist;
 - 4. wenn die Verhandlung bei der vom Gerichte hiezu anberaumten Tagsatzung auch ohne Dazwischenkunft der vorerwähnten Hindernisse nicht zum Abschlusse gebracht werden kann.
@@ -3279,11 +3286,12 @@ Der Richter kann während der Verhandlung die Anwendung einer oder mehrerer der 
 Die Entscheidung hat sogleich nach geschlossener Verhandlung mittels Beschlusses (Endbeschluss) zu erfolgen und sich darauf zu beschränken, eine einstweilige Norm für den thatsächlichen Besitzstand aufzustellen oder provisorisch nach dem Gesetze (§§. 340 bis 343a. b. G. B.) eine Untersagung oder Sicherstellung auszusprechen. Die spätere gerichtliche Geltendmachung des Rechtes zum Besitze und der davon abhängigen Ansprüche wird dadurch nicht gehindert. In der Begründung des Beschlusses ist auch eine gedrängte Darstellung des Sachverhaltes zu geben. Die Frist zur Erfüllung der dem Verurtheilten auferlegten Verbindlichkeit hat der Richter nach den Umständen des einzelnen Falles zu bestimmen. Der § 417 a gilt sinngemäß.
 
 ## § 460
-<!-- {"label":"§ 460","id":"NOR40243675","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
+<!-- {"label":"§ 460","id":"NOR40254132","since":"2023-07-14","amended_by":"BGBl. I Nr. 77/2023"} -->
 
 **Besondere Bestimmungen für das Verfahren in Ehesachen**
 § 460. In Ehesachen (§ 49 Abs. 2 Z 2a JN) und Verfahren in anderen nicht rein vermögensrechtlichen aus dem gegenseitigen Verhältnis zwischen Ehegatten entspringenden Streitigkeiten (§ 49 Abs. 2 Z 2b JN) gelten folgende besondere Bestimmungen:
 - 1. Das Gericht soll die Parteien zum persönlichen Erscheinen auffordern, wenn nicht wichtige Gründe dagegen sprechen. Das Erscheinen der Parteien ist erforderlichenfalls nach § 87 GOG durchzusetzen.
+- 1a. Parteien dürfen nur dann unter Verwendung geeigneter technischer Kommunikationsmittel zur Wort- und Bildübertragung an einer nach § 132a anberaumten Tagsatzung teilnehmen, wenn sie durch einen Rechtsanwalt vertreten sind.
 - 2. Zur vorbereitenden Tagsatzung ist die Partei, nicht aber eine informierte Person nach § 258 Abs. 2 stellig zu machen.
 - 3. Die Verhandlung ist nicht öffentlich.
 - 4. Im Verfahren über die Nichtigerklärung oder die Feststellung des Bestehens oder Nichtbestehens einer Ehe hat das Gericht von Amts wegen dafür zu sorgen, daß alle für die Entscheidung maßgeblichen tatsächlichen Umstände aufgeklärt werden; der § 183 Abs. 2 gilt nicht. Das Gericht kann nicht erwiesene Tatsachenvorbringen unberücksichtigt lassen und von der Aufnahme von Beweisen Abstand nehmen, wenn solche Tatsachen der Beweise von einer Partei verspätet vorgebracht beziehungsweise angeboten werden und bei sorgfältiger Berücksichtigung aller Umstände kein vernünftiger Zweifel besteht, dass damit das Verfahren verschleppt werden soll und die Zulassung des Vorbringens oder der Beweise die Erledigung des Verfahrens erheblich verzögern würde. § 179 gilt nicht.
