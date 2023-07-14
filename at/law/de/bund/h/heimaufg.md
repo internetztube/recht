@@ -113,11 +113,12 @@ language_status: "official"
 (4) Die Kosten des gerichtlichen Verfahrens trägt der Bund.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40116532","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
+<!-- {"label":"§ 12","id":"NOR40254165","since":"2023-07-14","amended_by":"BGBl. I Nr. 77/2023"} -->
 
 **Anhörung des Bewohners**
 § 12. (1) Das Gericht hat sich binnen sieben Tagen ab dem Einlangen des Antrags einen persönlichen Eindruck vom Bewohner in der Einrichtung zu verschaffen. Es hat ihn über Grund und Zweck des Verfahrens zu unterrichten und hiezu zu hören, die Krankengeschichte, die Pflegedokumentation und andere Aufzeichnungen über ihn einzusehen sowie seine Vertreter, seine Vertrauensperson, den Leiter der Einrichtung, die Person, die die Freiheitsbeschränkung angeordnet hat, sowie erforderlichenfalls auch den Arzt, der das Dokument im Sinn des § 5 Abs. 2 errichtet hat, und andere zur Verfügung stehende Auskunftspersonen zu hören. Auch kann das Gericht der Anhörung des Bewohners einen nicht der Einrichtung angehörenden und von dieser unabhängigen Sachverständigen beiziehen.
 (2) Das Gericht kann die Anhörung mit einer mündlichen Verhandlung (§ 14) verbinden.
+(3) Das Gericht kann die Anhörung unter Verwendung geeigneter technischer Kommunikationsmittel zur Wort- und Bildübertragung durchführen und auf diese Weise der Anhörung beizuziehende Personen teilnehmen lassen, wenn die Gesundheit einer am Verfahren beteiligten Person durch ihre persönliche Teilnahme aufgrund einer allgemein vorherrschenden Krisensituation ernstlich gefährdet wäre und die Gefährdung nicht anders abgewendet werden kann.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40116533","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
@@ -127,12 +128,13 @@ language_status: "official"
 (2) Gelangt das Gericht hingegen zum Ergebnis, dass die Voraussetzungen der Freiheitsbeschränkung nicht vorliegen, so hat es diese für unzulässig zu erklären. In diesem Fall ist die Freiheitsbeschränkung sofort aufzuheben, es sei denn, dass der Leiter der Einrichtung in der Anhörung gegen diesen Beschluss einen Rekurs anmeldet und dass das Gericht diesem Rekurs sogleich aufschiebende Wirkung zuerkennt. Die Verweigerung der aufschiebenden Wirkung lässt das Rekursrecht unberührt. Der Rekurs ist innerhalb von drei Tagen auszuführen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40116534","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
+<!-- {"label":"§ 14","id":"NOR40254166","since":"2023-07-14","amended_by":"BGBl. I Nr. 77/2023"} -->
 
 **Mündliche Verhandlung**
 § 14. (1) Das Gericht hat zur mündlichen Verhandlung in der Einrichtung den Bewohner, seine Vertreter, seine Vertrauensperson, den Leiter der Einrichtung, die Person, die die Freiheitsbeschränkung angeordnet hat, sowie erforderlichenfalls auch den Arzt, der das Dokument im Sinn des § 5 Abs. 2 ausgestellt hat, und andere zur Verfügung stehende Auskunftspersonen zu laden.
 (2) Der Leiter der Einrichtung hat dafür zu sorgen, dass der Bewohner an der Verhandlung teilnehmen kann. Das Gericht und alle in der Verhandlung anwesenden Personen haben darauf zu achten, dass die Verhandlung unter möglichster Schonung des Bewohners durchgeführt wird und von anderen Bewohnern tunlichst nicht wahrgenommen werden kann. Für die mündliche Verhandlung gilt § 19 AußStrG. Das Gericht kann die Öffentlichkeit auch ausschließen, wenn es das Interesse des Bewohners erfordert. Auf Verlangen des Bewohners oder seines Vertreters ist die Öffentlichkeit jedenfalls auszuschließen.
 (3) Das Gericht hat der mündlichen Verhandlung einen nicht der Einrichtung angehörenden und von dieser unabhängigen Sachverständigen beizuziehen. Den Parteien ist Gelegenheit zu geben, Fragen an den Sachverständigen zu stellen.
+(4) Das Gericht kann die mündliche Verhandlung unter Verwendung geeigneter technischer Kommunikationsmittel zur Wort- und Bildübertragung auch außerhalb der Einrichtung durchführen, auf diese Weise Beweise aufnehmen und sonst der Verhandlung beizuziehende Personen teilnehmen lassen, wenn die Gesundheit einer am Verfahren beteiligten Person durch ihre persönliche Teilnahme aufgrund einer allgemein vorherrschenden Krisensituation ernstlich gefährdet wäre und die Gefährdung nicht anders abgewendet werden kann. § 18 Abs. 2 AußStrG ist nicht anzuwenden.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40116535","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
@@ -152,11 +154,11 @@ language_status: "official"
 (3) Das Recht zur Rekursbeantwortung steht nur dem Bewohner, seinem Vertreter und seiner Vertrauensperson gegen Rechtsmittel des Leiters der Einrichtung zu. Die Rekursbeantwortung ist innerhalb von sieben Tagen ab Zustellung des Rechtsmittels einzubringen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40116537","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
+<!-- {"label":"§ 17","id":"NOR40254167","since":"2023-07-14","amended_by":"BGBl. I Nr. 77/2023"} -->
 
 **Rekursverfahren**
 § 17. (1) Das Rekursgericht hat, wenn die Freiheitsbeschränkung noch andauert, innerhalb von 14 Tagen ab dem Einlangen der Akten zu entscheiden.
-(2) Das Rekursgericht hat das Verfahren selbst zu ergänzen oder neu durchzuführen, soweit es dies für erforderlich hält. Es kann sich auch durch ein einzelnes Mitglied des Senats einen persönlichen Eindruck vom Bewohner verschaffen.
+(2) Das Rekursgericht hat das Verfahren selbst zu ergänzen oder neu durchzuführen, soweit es dies für erforderlich hält. Es kann sich auch durch ein einzelnes Mitglied des Senats einen persönlichen Eindruck vom Bewohner verschaffen. § 14 Abs. 4 gilt entsprechend.
 (3) Beschließt das Rekursgericht, die Freiheitsbeschränkung für unzulässig zu erklären, so hat es, sofern diese noch aufrecht ist, unverzüglich den Leiter der Einrichtung sowie den Bewohnervertreter (§ 8 Abs. 2) zu verständigen. Die Freiheitsbeschränkung ist in diesem Fall sogleich aufzuheben.
 
 ## § 17a
@@ -181,11 +183,11 @@ language_status: "official"
 (3) Im Beschluss, mit dem eine länger dauernde Freiheitsbeschränkung für zulässig erklärt wird, kann das Gericht eine Frist festsetzen, die ein Jahr nicht übersteigt.
 
 ## § 19a
-<!-- {"label":"§ 19a","id":"NOR40116541","since":"2010-07-01","amended_by":"BGBl. I Nr. 18/2010"} -->
+<!-- {"label":"§ 19a","id":"NOR40254168","since":"2023-07-14","amended_by":"BGBl. I Nr. 77/2023"} -->
 
 **Nachträgliche Überprüfung**
 § 19a. (1) Auf Antrag des Bewohners oder seines Vertreters hat das Gericht nachträglich über die Zulässigkeit der Freiheitsbeschränkung zu entscheiden, wenn diese bereits vor einer Antragstellung nach § 11 aufgehoben wurde.
-(2) Über Anträge nach Abs. 1 ist mündlich zu verhandeln. Zur Tagsatzung hat das Gericht den Bewohner, seine Vertreter, seine Vertrauensperson, den Leiter der Einrichtung und die Person, die die Freiheitsbeschränkung angeordnet hat, zu laden. Es kann auch einen Sachverständigen beiziehen (§ 14 Abs. 3). Der Leiter der Einrichtung hat dem Gericht das ärztliche Dokument im Sinn des § 5 Abs. 2, die Krankengeschichte, die Pflegedokumentation und sonstige Aufzeichnungen über den Bewohner vorzulegen. § 14 Abs. 2 gilt entsprechend.
+(2) Über Anträge nach Abs. 1 ist mündlich zu verhandeln. Zur Tagsatzung hat das Gericht den Bewohner, seine Vertreter, seine Vertrauensperson, den Leiter der Einrichtung und die Person, die die Freiheitsbeschränkung angeordnet hat, zu laden. Es kann auch einen Sachverständigen beiziehen (§ 14 Abs. 3). Der Leiter der Einrichtung hat dem Gericht das ärztliche Dokument im Sinn des § 5 Abs. 2, die Krankengeschichte, die Pflegedokumentation und sonstige Aufzeichnungen über den Bewohner vorzulegen. § 14 Abs. 2 und 4 gilt entsprechend.
 (3) Gegen den Beschluss, mit dem eine Freiheitsbeschränkung für zulässig erklärt wird, können der Bewohner und sein Vertreter, gegen den Beschluss, mit dem eine Freiheitsbeschränkung für unzulässig erklärt wird, kann der Leiter der Einrichtung innerhalb von 14 Tagen ab Zustellung Rekurs erheben.
 
 ## § 20
