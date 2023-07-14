@@ -2933,7 +2933,7 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 409 bis
 (4) Durch einen Bevollmächtigten seiner gesetzlichen Interessenvertretung oder seiner freiwilligen kollektivvertragsfähigen Berufsvereinigung kann sich ein Gläubiger im gleichen Umfang wie durch einen bevorrechteten Gläubigerschutzverband vertreten lassen, wenn ein Rechtsstreit über die Forderung eine Arbeitsrechtssache nach § 50 ASGG wäre.
 
 ## § 254
-<!-- {"label":"§ 254","id":"NOR40236997","since":"2021-07-17","amended_by":"BGBl. I Nr. 147/2021"} -->
+<!-- {"label":"§ 254","id":"NOR40254170","since":"2023-07-14","amended_by":"BGBl. I Nr. 77/2023"} -->
 
 § 254. (1) Nicht anzuwenden sind die Bestimmungen über
 - 1. die Prozesskosten,
@@ -2944,6 +2944,7 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 409 bis
 - 6. die Vertretung durch Rechtsanwälte, soweit § 253 Abs. 3 vierter Satz nichts anderes bestimmt.
 (2) Anträge können durch Schriftsatz angebracht oder mündlich zu Protokoll erklärt werden. §§ 432 und 435 ZPO sind anzuwenden.
 (3) Für mündliche Verhandlungen gilt § 59 EO.
+(3a) Das Gericht kann mündliche Verhandlungen und Einvernehmungen unter Verwendung geeigneter technischer Kommunikationsmittel zur Wort- und Bildübertragung durchführen, sofern die persönliche Anwesenheit des Schuldners oder der zu vernehmenden Person für die Durchführung des Verfahrens und die Entscheidungsfindung nicht erforderlich ist, diese Vorgangsweise unter dem Gesichtspunkt der Verfahrensökonomie tunlich ist und die technischen Voraussetzungen vorhanden sind, um die Durchführung verfahrenskonform sicherzustellen. Die Parteien können eine solche Vorgangsweise bei Gericht lediglich anregen. Die persönliche Anwesenheit des Schuldners ist jedenfalls erforderlich, wenn ein Sanierungs- oder Zahlungsplan zur Abstimmung kommen soll. Der Schuldner und sonstige geladene Personen sind berechtigt, persönlich am Gericht anwesend zu sein, wenn sie dies mindestens drei Tage vor der mündlichen Verhandlung oder Einvernehmung schriftlich bekanntgeben.
 (4) Die gerichtlichen Entscheidungen können, soweit dieses Bundesgesetz nichts anderes bestimmt, ohne vorhergehende mündliche Verhandlung ergehen. Das Gericht hat jede Entscheidung mit Blick auf eine zügige Bearbeitung der Angelegenheit auf effiziente Weise zu treffen.
 (5) Das Gericht hat alle für seine Beurteilung erheblichen Tatsachen von Amts wegen zu erheben und festzustellen; es hat hiezu alle geeigneten Erhebungen, insbesondere durch Vernehmung von Auskunftspersonen, zu pflegen und Beweise aufzunehmen. Auskunftsperson kann auch jedes im Unternehmen errichtete Organ der Belegschaft sein; die Bestimmungen über die Vertretung solcher Organe in gerichtlichen Verfahren sind anzuwenden.
 (6) Gerichtliche Verfügungen sind vollstreckbar.
