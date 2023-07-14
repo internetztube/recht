@@ -164,10 +164,12 @@ language_status: "official"
 § 17. Das Gericht kann eine Partei unter Setzung einer angemessenen Frist auffordern, sich zum Antrag einer anderen Partei oder zum Inhalt der Erhebungen zu äußern, oder die Partei zu diesem Zweck zu einer Vernehmung oder Tagsatzung laden. Lässt die Partei die Frist ungenützt verstreichen oder leistet sie der Ladung nicht Folge, so kann das Gericht annehmen, dass keine Einwendungen gegen die Angaben der anderen Partei oder gegen eine beabsichtigte Entscheidung auf der Grundlage des bekannt gegebenen Inhalts der Erhebungen bestehen. Die Aufforderung zur Äußerung sowie die Ladung haben einen Hinweis auf diese Rechtsfolge zu enthalten und sind wie eine Klage zuzustellen. Gegen eine solche Fristsetzung oder Ladung ist ein Rechtsmittel nicht zulässig.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40046646","since":"2005-01-01"} -->
+<!-- {"label":"§ 18","id":"NOR40254135","since":"2023-07-14","amended_by":"BGBl. I Nr. 77/2023"} -->
 
 **Mündliche Verhandlung**
 § 18. Sofern eine mündliche Verhandlung nicht zwingend vorgeschrieben ist, steht es dem Gericht frei, eine Tagsatzung zur mündlichen Verhandlung über die ganze Sache oder einzelne Punkte mit den vom Verhandlungsgegenstand betroffenen Parteien anzuordnen, wenn es dies zur Beschleunigung des Verfahrens, Erhebung des Sachverhalts oder Erörterung von Rechtsfragen für zweckmäßig erachtet. Auch wenn eine Tagsatzung zur mündlichen Verhandlung abgehalten wurde, ist das Gericht nicht gehalten, im weiteren Verfahren mündlich zu verhandeln.
+(2) Das Gericht kann eine Tagsatzung zur mündlichen Verhandlung ohne persönliche Anwesenheit von Parteien, ihren Vertretern und sonst der Verhandlung beizuziehenden Personen unter Verwendung geeigneter technischer Kommunikationsmittel zur Wort- und Bildübertragung durchführen. Voraussetzung ist, dass diese Vorgangsweise unter dem Gesichtspunkt der Verfahrensökonomie tunlich ist, die technischen Voraussetzungen vorhanden sind, um die Tagsatzung verfahrenskonform abzuhalten, und nicht eine Partei innerhalb einer vom Gericht festgesetzten angemessenen Frist dem angekündigten Vorgehen widerspricht oder die ausdrückliche Zustimmung der Parteien dazu vorliegt. Die Parteien können eine solche Vorgangsweise bei Gericht lediglich anregen.
+(3) In Verfahren in Ehe- und Kindschaftsangelegenheiten sowie in Verlassenschaftsverfahren dürfen Parteien nur dann unter Verwendung geeigneter technischer Kommunikationsmittel zur Wort- und Bildübertragung an einer nach Abs. 2 anberaumten Tagsatzung teilnehmen, wenn sie, unbeschadet des § 6 Abs. 3, durch einen Rechtsanwalt oder Notar vertreten sind.
 
 ## § 19
 <!-- {"label":"§ 19","id":"NOR40192605","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
@@ -265,15 +267,15 @@ language_status: "official"
 (4) Ein Beschluss auf Innehalten, der gegen Abs. 2 verstößt, ist selbständig anfechtbar.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40046658","since":"2005-01-01"} -->
+<!-- {"label":"§ 30","id":"NOR40254136","since":"2023-07-14","amended_by":"BGBl. I Nr. 77/2023"} -->
 
 **Vergleich**
 § 30. (1) Soweit die Parteien berechtigt sind, über Rechte zu verfügen, die Gegenstand eines gerichtlichen Verfahrens sein können, können sie darüber einen gerichtlichen Vergleich schließen.
-(2) Kommt ein Vergleich zustande, so ist dessen Inhalt zu protokollieren. Den Parteien sind auf ihr Verlangen Ausfertigungen des Vergleichs zu erteilen.
+(2) Kommt ein Vergleich zustande, so ist dessen Inhalt zu protokollieren. Den Parteien sind auf ihr Verlangen Ausfertigungen des Vergleichs zu erteilen. § 132a Abs. 3 ZPO gilt sinngemäß.
 (3) In Verfahren, die nur auf Antrag eingeleitet werden können, kann vor Antragstellung bei dem zuständigen Gericht die Ladung des Gegners zum Zweck eines Vergleichsversuchs beantragt werden.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40046659","since":"2005-01-01"} -->
+<!-- {"label":"§ 31","id":"NOR40254137","since":"2023-07-14","amended_by":"BGBl. I Nr. 77/2023"} -->
 
 **Beweisverfahren**
 § 31. (1) Zur Feststellung des Sachverhalts kann jedes dafür geeignete Beweismittel verwendet werden.
@@ -281,6 +283,7 @@ language_status: "official"
 (3) Das Gericht kann Sachverständige bestellen, auch ohne vorher die Parteien über deren Person zu vernehmen. Wenn der Richter über die nötige Fachkunde verfügt, kann er vom Sachverständigenbeweis absehen.
 (4) Selbst in Verfahren, für die eine mündliche Verhandlung vorgeschrieben ist, hat das Gericht auch außerhalb dieser Vorgebrachtes zu berücksichtigen. Es darf auch außerhalb der Verhandlung Beweise aufnehmen, den Parteien ergänzende Angaben auftragen und sonstige Verfahrenshandlungen setzen.
 (5) Erachtet es das Gericht für unverzichtbar, dass eine Partei zu einer Vernehmung kommt, eine Urkunde vorlegt oder die Besichtigung eines in ihrer Gewahrsame befindlichen Augenscheinsgegenstands ermöglicht, so kann es gegen die Partei Zwangsmittel (§ 79 Abs. 2) anwenden, wenn sie der Ladung oder Aufforderung ohne berücksichtigungswürdigen Grund nicht Folge leistet.
+(6) Das Gericht kann bei einer nach § 18 Abs. 2 anberaumten Tagsatzung auch ohne Vorliegen der Voraussetzungen des § 277 ZPO Gutachten von gerichtlich bestellten Sachverständigen mündlich erstatten lassen oder erörtern und in der ersten Tagsatzung auch Parteien vernehmen.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40046660","since":"2005-01-01"} -->
@@ -691,14 +694,14 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 (3) Die Abänderung rechtsgestaltender Beschlüsse wirkt dritten Personen gegenüber nicht zurück.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40046706","since":"2005-01-01"} -->
+<!-- {"label":"§ 78","id":"NOR40254138","since":"2023-07-14","amended_by":"BGBl. I Nr. 77/2023"} -->
 
 **7. Abschnitt**
 **Kostenersatz**
 § 78. (1) Soweit in diesem Bundesgesetz oder anderen gesetzlichen Vorschriften nicht ausdrücklich etwas anderes angeordnet ist, hat das Gericht ohne weitere Erhebungen und nach sorgfältiger Würdigung aller Umstände auszusprechen, inwieweit ein Kostenersatz auferlegt wird. Darüber ist in jedem die Sache erledigenden Beschluss zu entscheiden, sofern nicht das Erstgericht die Kostenentscheidung bis zur rechtskräftigen Erledigung der Sache vorbehält.
 (2) Die zur zweckentsprechenden Rechtsverfolgung oder Rechtsverteidigung notwendigen Kosten sind einer Partei zu ersetzen, soweit sie mit ihrer Rechtsverfolgung oder Rechtsverteidigung gegenüber anderen Parteien, die entgegengesetzte Interessen verfolgt haben, Erfolg hatte. Davon ist nur abzuweichen, soweit dies nach Billigkeit, insbesondere wegen der tatsächlichen oder rechtlichen Schwierigkeiten der Sache oder wegen eines dem Verhalten einzelner Parteien zuzurechnenden Aufwands, erforderlich ist.
 (3) Soweit sich daraus keine Ersatzansprüche ergeben, sind die in § 43 Abs. 1 dritter Satz ZPO genannten Barauslagen den Parteien im Verhältnis ihrer Anteile am Verfahrensgegenstand, mangels Bestimmbarkeit der Anteile zu gleichen Teilen unter Berücksichtigung eines dem Verhalten einzelner Parteien zuzurechnenden Aufwands aufzuerlegen. Im Übrigen haben die Parteien ihre Kosten selbst zu tragen.
-(4) Auf die Verzeichnung der Kosten und ihre Verzinsung sind die Bestimmungen der ZPO sinngemäß anzuwenden.
+(4) Auf die Verzeichnung der Kosten und ihre Verzinsung sind die Bestimmungen der ZPO sinngemäß anzuwenden. § 132a Abs. 2 ZPO gilt ebenso sinngemäß.
 
 ## § 79
 <!-- {"label":"§ 79","id":"NOR40046707","since":"2005-01-01"} -->
@@ -888,12 +891,12 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 (3) Den Antrag auf Scheidung im Einvernehmen kann jeder Ehegatte bis zum Eintritt der Rechtskraft des Scheidungsbeschlusses (§ 43) zurücknehmen. Die Zurücknahme des Antrags hat die Folge, dass ein schon ergangener Scheidungsbeschluss wirkungslos wird; dies hat das Gericht erster Instanz mit Beschluss festzustellen. Gleiches gilt, wenn ein Ehegatte vor Eintritt der Rechtskraft des Scheidungsbeschlusses stirbt.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40214646","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 95","id":"NOR40254139","since":"2023-07-14","amended_by":"BGBl. I Nr. 77/2023"} -->
 
 **Regelung der Scheidungsfolgen**
 § 95. (1) Ist eine Partei im Verfahren über die Scheidung im Einvernehmen nicht durch einen Rechtsanwalt vertreten und hat sie keine Beratung über die gesamten Scheidungsfolgen, einschließlich der sozialversicherungsrechtlichen Folgen und der Voraussetzungen eines Ausspruchs über die Haftung für Kredite, in Anspruch genommen, so hat das Gericht auf entsprechende Beratungsangebote und allgemein auf die Nachteile hinzuweisen, die durch ungenügende Kenntnisse über diese Folgen entstehen können. Der Partei ist Gelegenheit zur Einholung einer Beratung zu geben. Eine neuerliche Erstreckung aus diesem Grund ist unzulässig. Das Gericht hat die nächste Verhandlung für einen Termin tunlichst innerhalb von sechs Wochen anzuberaumen.
 (1a) Vor Abschluss oder Vorlage einer Regelung der Scheidungsfolgen bei Gericht haben die Parteien zu bescheinigen, dass sie sich über die spezifischen aus der Scheidung resultierenden Bedürfnisse ihrer minderjährigen Kinder bei einer geeigneten Person oder Einrichtung haben beraten lassen.
-(2) Legen die Ehegatten keine Vereinbarung vor, mit der sie die Scheidungsfolgen regeln, so hat sie das Gericht zur Schließung einer solchen anzuleiten. Solange die Vereinbarung über die Scheidungsfolgen nicht schriftlich vorliegt, ist ein Verzicht auf die Zurücknahme des Scheidungsantrags oder auf Rechtsmittel gegen den Beschluss auf Ehescheidung wirkungslos.
+(2) Legen die Ehegatten keine Vereinbarung vor, mit der sie die Scheidungsfolgen regeln, so hat sie das Gericht zur Schließung einer solchen anzuleiten; § 30 Abs. 2 ist anzuwenden. Solange die Vereinbarung über die Scheidungsfolgen nicht schriftlich vorliegt, ist ein Verzicht auf die Zurücknahme des Scheidungsantrags oder auf Rechtsmittel gegen den Beschluss auf Ehescheidung wirkungslos.
 (3) Verliert ein Ehegatte durch die Scheidung offenbar den Schutz der gesetzlichen Krankenversicherung, so hat das Gericht, sofern dieser Ehegatte zustimmt und seine Sozialversicherungsnummer mitteilt, nach Rechtskraft des Beschlusses auf Scheidung den zuständigen Krankenversicherungsträger im Weg des Dachverbandes der Sozialversicherungsträger automationsunterstützt zu verständigen. Die Verständigung hat Vor- und Familiennamen, Tag der Geburt, Anschrift sowie die Sozialversicherungsnummer des Ehegatten zu enthalten. Der Versicherungsträger hat dem Ehegatten Informationen über die sozialversicherungsrechtlichen Folgen der Eheauflösung und die Möglichkeit der Fortsetzung des Versicherungsschutzes zu übermitteln.
 
 ## § 96
@@ -1025,12 +1028,13 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 (3) Bei Wahrnehmung ihrer Aufgaben stehen die in der Familiengerichtshilfe tätigen Personen den Beamten im Sinne des § 74 Abs. 1 Z 4 StGB gleich. Sie sind mit einem Dienstausweis des Bundes auszustatten.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40147055","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 107","id":"NOR40254140","since":"2023-07-14","amended_by":"BGBl. I Nr. 77/2023"} -->
 
 **Besondere Verfahrensbestimmungen**
 § 107. (1) Im Verfahren über die Obsorge oder die persönlichen Kontakte
 - 1. können sich die Parteien nur durch einen Rechtsanwalt vertreten lassen;
 - 2. ist den Parteien auf Antrag eine Ausfertigung der Entscheidung ohne Begründung oder eine Urkunde, in der der Umfang der Betrauung mit der Obsorge umschrieben ist, auszustellen;
+- 2a. ist § 31 Abs. 6 auf die Anhörung des Kinder- und Jugendhilfeträgers und die Erstattung und Erörterung von Berichten der Familiengerichtshilfe sinngemäß anzuwenden.
 - 3. können angefochtene Beschlüsse auch zu Ungunsten der anfechtenden Partei abgeändert werden, wenn dies das Wohl des betroffenen Minderjährigen verlangt;
 - 4. findet ein Abänderungsverfahren nicht statt.
 (2) Das Gericht hat die Obsorge und die Ausübung des Rechts auf persönliche Kontakte nach Maßgabe des Kindeswohls, insbesondere zur Aufrechterhaltung der verlässlichen Kontakte und zur Schaffung von Rechtsklarheit, auch vorläufig einzuräumen oder zu entziehen. Dies kann besonders nach Auflösung der Ehe oder der häuslichen Gemeinschaft der Eltern erforderlich sein (§ 180 Abs. 1 Z 1 ABGB). Dieser Entscheidung kommt vorläufige Verbindlichkeit und Vollstreckbarkeit zu, sofern das Gericht diese nicht ausschließt. Im Übrigen gilt § 44 sinngemäß.
@@ -1198,12 +1202,13 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 (2) Die betroffene Person ist unverzüglich von der Befassung des Erwachsenenschutzvereins zu verständigen.
 
 ## § 118
-<!-- {"label":"§ 118","id":"NOR40192610","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 118","id":"NOR40254141","since":"2023-07-14","amended_by":"BGBl. I Nr. 77/2023"} -->
 
 **Erstanhörung**
 § 118. (1) Setzt das Gericht das Verfahren fort, so hat es sich einen persönlichen Eindruck von der vom Verfahren betroffenen Person zu verschaffen. Es hat sie über Grund und Zweck des Verfahrens, die Aufgaben eines Rechtsbeistands im Verfahren und die Möglichkeit, einen solchen selbst zu wählen, zu unterrichten und Gelegenheit zur Stellungnahme zu geben.
 (2) Ist das Erscheinen der betroffenen Person vor Gericht unmöglich, untunlich oder ihrem Wohl abträglich, so hat das Gericht sie aufzusuchen. Eine zwangsweise Vorführung der betroffenen Person ist nicht zulässig.
 (3) Kann sich das Gericht wegen aus dem Aufenthalt der betroffenen Person resultierender unverhältnismäßiger Schwierigkeiten oder Kosten keinen persönlichen Eindruck von der betroffenen Person verschaffen, so kann die Erstanhörung im Weg der Rechtshilfe erfolgen.
+(4) Das Gericht kann die Erstanhörung unter Verwendung geeigneter technischer Kommunikationsmittel zur Wort- und Bildübertragung durchführen und der Anhörung beizuziehende Personen teilnehmen lassen, wenn die Gesundheit einer am Verfahren beteiligten Person durch ihre persönliche Teilnahme aufgrund einer allgemein vorherrschenden Krisensituation ernstlich gefährdet wäre und die Gefährdung nicht anders abgewendet werden kann.
 
 ## § 119
 <!-- {"label":"§ 119","id":"NOR40192611","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
@@ -1220,13 +1225,13 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 (3) Ein einstweiliger Erwachsenenvertreter kann auch für denselben Wirkungsbereich wie ein bereits eingesetzter Vertreter bestellt werden. Ansonsten gelten für die einstweilige Erwachsenenvertretung die Regelungen über die gerichtliche Erwachsenenvertretung. Die einstweilige Erwachsenenvertretung ist im Österreichischen Zentralen Vertretungsverzeichnis einzutragen. § 123 – ausgenommen Abs. 1 Z 4 und 5 – und § 126 sind sinngemäß anzuwenden.
 
 ## § 120a
-<!-- {"label":"§ 120a","id":"NOR40192626","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 120a","id":"NOR40254142","since":"2023-07-14","amended_by":"BGBl. I Nr. 77/2023"} -->
 
 **Sachverständigengutachten**
-§ 120a. Das Gericht hat einen Sachverständigen zu bestellen, wenn es dies für erforderlich hält oder die betroffene Person dies beantragt. Der Sachverständige hat ein schriftliches Gutachten zu erstatten. Das Gericht hat das Gutachten der betroffenen Person und ihrem Rechtsbeistand (§ 119) zu übermitteln. Findet eine mündliche Verhandlung statt, so hat die Übermittlung rechtzeitig vor dieser zu erfolgen.
+§ 120a. Das Gericht hat einen Sachverständigen zu bestellen, wenn es dies für erforderlich hält oder die betroffene Person dies beantragt. Der Sachverständige hat ein schriftliches Gutachten zu erstatten. Das Gericht hat das Gutachten der betroffenen Person und ihrem Rechtsbeistand (§ 119) zu übermitteln. Findet eine mündliche Verhandlung statt, so hat die Übermittlung rechtzeitig vor dieser zu erfolgen. § 31 Abs. 6 ist unter der Voraussetzung anzuwenden, dass die betroffene Person die Erörterung des Gutachtens unter Verwendung technischer Kommunikationsmittel begreifen kann.
 
 ## § 121
-<!-- {"label":"§ 121","id":"NOR40192613","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 121","id":"NOR40254143","since":"2023-07-14","amended_by":"BGBl. I Nr. 77/2023"} -->
 
 **Mündliche Verhandlung**
 § 121. (1) Über die Bestellung eines gerichtlichen Erwachsenenvertreters hat das Gericht mündlich zu verhandeln, wenn dies das Gericht für erforderlich hält oder die betroffene Person dies beantragt.
@@ -1234,6 +1239,7 @@ den Beschluss nicht aufzuheben, sondern selbst in der Sache zu entscheiden.
 (3) Ist das Erscheinen der betroffenen Person vor Gericht unmöglich, untunlich oder ihrem Wohl abträglich, so hat das Gericht die mündliche Verhandlung an dem Ort durchzuführen, an dem sich die betroffene Person befindet. Gelingt dies nicht oder gefährdet die Teilnahme an der Verhandlung das Wohl der betroffenen Person, so kann das Gericht auch ohne sie verhandeln.
 (4) Bei der mündlichen Verhandlung sind die für die Feststellung des Sachverhalts erforderlichen Beweise aufzunehmen. Wenn dies die betroffene Person beantragt oder das Gericht für erforderlich hält, haben ein Mitarbeiter des Erwachsenenschutzvereins die Abklärung und der Sachverständige das Gutachten in der mündlichen Verhandlung vorzutragen. Bei entsprechenden Hinweisen kann auch ein informierter Mitarbeiter des Trägers der Sozial- oder Behindertenhilfe beigezogen werden.
 (5) Sofern eine rechtsunkundige Person zum gerichtlichen Erwachsenenvertreter bestellt werden soll, ist sie über die Grundzüge der Erwachsenenvertretung zu informieren.
+(6) Das Gericht kann die mündliche Verhandlung unter Verwendung geeigneter technischer Kommunikationsmittel zur Wort- und Bildübertragung durchführen, auf diese Weise Beweise in der mündlichen Verhandlung oder außerhalb dieser aufnehmen und sonst der Verhandlung beizuziehende Personen teilnehmen lassen, wenn die Gesundheit einer am Verfahren beteiligten Person durch ihre persönliche Teilnahme aufgrund einer allgemein vorherrschenden Krisensituation ernstlich gefährdet wäre und die Gefährdung nicht anders abgewendet werden kann. § 18 Abs. 2 ist nicht anzuwenden.
 
 ## § 122
 <!-- {"label":"§ 122","id":"NOR40192614","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
@@ -1315,7 +1321,7 @@ den Erwachsenenschutzverein mit der Abklärung zu beauftragen und sich einen per
 (3) Das Gericht hat jeder Person, die ein rechtliches Interesse glaubhaft macht, auf schriftliche Anfrage über die Person eines Vorsorgebevollmächtigten oder Erwachsenenvertreters und – soweit dies dem Gericht bekannt ist – über dessen Wirkungsbereich Auskunft zu erteilen.
 
 ## § 131
-<!-- {"label":"§ 131","id":"NOR40192623","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 131","id":"NOR40254145","since":"2023-07-14","amended_by":"BGBl. I Nr. 77/2023"} -->
 
 **VI. Gerichtliche Kontrolle von Rechtshandlungen in der Personensorge**
 § 131. (1) Im Verfahren über
@@ -1325,7 +1331,7 @@ den Erwachsenenschutzverein mit der Abklärung zu beauftragen und sich einen per
 hat das Gericht zur Vertretung der betroffenen Person den Erwachsenenschutzverein (§ 1 ErwSchVG), soweit er nicht bereits Erwachsenenvertreter der betroffenen Person ist, zum besonderen Rechtsbeistand im Verfahren zu bestellen. Das Gericht hat überdies einen Sachverständigen beizuziehen. Das Verfahren ist auch dann fortzusetzen, wenn die medizinische Behandlung zwischenzeitig beendet worden ist.
 (2) Im Verfahren über die Genehmigung der Entscheidung des Erwachsenenvertreters oder Vorsorgebevollmächtigten über eine dauerhafte Änderung des Wohnortes hat sich das Gericht einen persönlichen Eindruck von der betroffenen Person zu machen und, wenn die betroffene Person zu erkennen gibt, dass sie ihren Wohnort nicht ändern will, den Erwachsenenschutzverein (§ 1 ErwSchVG) mit der Abklärung (§ 4b ErwSchVG) zu beauftragen. Ergeben sich bereits im Rahmen der Abklärung nach §§ 117a bzw. 128 Abs. 3 Anhaltspunkte für die ablehnende Haltung der betroffenen Person, so ist das Gericht zu verständigen und mit dessen Einvernehmen sogleich die ergänzende Abklärung vorzunehmen. Den persönlichen Eindruck von der betroffenen Person kann das Gericht diesfalls im Rahmen der Erstanhörung nach § 118 gewinnen.
 (3) Im Verfahren über die Genehmigung der Zustimmung zu einer medizinischen Maßnahme, die eine dauernde Fortpflanzungsunfähigkeit der betroffenen Person zum Ziel hat, hat das Gericht den Erwachsenenschutzverein (§ 1 ErwSchVG), soweit er nicht bereits Erwachsenenvertreter der betroffenen Person ist, zum besonderen Rechtsbeistand im Verfahren zu bestellen. Das Gericht hat dem Verfahren außerdem zwei voneinander unabhängige Sachverständige beizuziehen.
-(4) Das Gericht hat die in den Abs. 1 bis 3 genannten Verfahren auf Antrag der vertretenen Person und des Vorsorgebevollmächtigten oder Erwachsenenvertreters sowie von Amts wegen, etwa auf Grund der Mitteilung einer behandelnden Person oder eines Trägers der Sozial- oder Behindertenhilfe, einzuleiten. Die dem Bund erwachsenen Kosten sind der betroffenen Person aufzuerlegen, soweit dadurch nicht ihr notwendiger Unterhalt oder der ihrer Familie, für die sie zu sorgen hat, gefährdet wird. Im Übrigen hat der Bund die Kosten endgültig zu tragen.
+(4) Das Gericht hat die in den Abs. 1 bis 3 genannten Verfahren auf Antrag der vertretenen Person und des Vorsorgebevollmächtigten oder Erwachsenenvertreters sowie von Amts wegen, etwa auf Grund der Mitteilung einer behandelnden Person oder eines Trägers der Sozial- oder Behindertenhilfe, einzuleiten. Die Zulässigkeit der Verwendung geeigneter technischer Kommunikationsmittel zur Wort- und Bildübertragung ist nach § 118 Abs. 4, § 120a und § 121 Abs. 6 zu beurteilen. Die dem Bund erwachsenen Kosten sind der betroffenen Person aufzuerlegen, soweit dadurch nicht ihr notwendiger Unterhalt oder der ihrer Familie, für die sie zu sorgen hat, gefährdet wird. Im Übrigen hat der Bund die Kosten endgültig zu tragen.
 
 ## § 131a
 <!-- {"label":"§ 131a","id":"NOR40192628","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
