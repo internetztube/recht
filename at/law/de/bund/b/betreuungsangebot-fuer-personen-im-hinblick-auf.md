@@ -13,7 +13,7 @@ language_status: "official"
 # Betreuungsangebot für Personen im Hinblick auf Suchtgiftmissbrauch
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40247483","since":"2022-10-14","amended_by":"BGBl. II Nr. 379/2022"} -->
+<!-- {"label":"Art. 1","id":"NOR40254305","since":"2023-07-19","amended_by":"BGBl. II Nr. 228/2023"} -->
 
 - 1. im Burgenland:
 | Ambulantes Betreuungsangebot |
@@ -431,16 +431,20 @@ language_status: "official"
 | P.A.S.S. – Hilfe bei Suchtproblemen |
 | Alserstraße 24/11A |
 | 1090 Wien |
+| SALIDA gemeinnützige GmbH |
+| Institut für Suchtbehandlung und Reintegration |
+| Degengasse 70/Stiege 6/Top B1A |
+| 1160 Wien |
 | Suchthilfe Wien gemeinnützige GmbH |
 | Ambulatorium Suchthilfe Wien |
 | Gumpendorfer Gürtel 8 |
 | 1060 Wien |
 | Suchthilfe Wien gemeinnützige GmbH |
-| change |
+| Change |
 | Nußdorfer Straße 41 |
 | 1090 Wien |
 | Suchthilfe Wien gemeinnützige GmbH |
-| jedmayer |
+| Jedmayer |
 | Gumpendorfer Gürtel 8 |
 | 1060 Wien |
 | Verein Dialog |
