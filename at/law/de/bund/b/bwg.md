@@ -3575,7 +3575,7 @@ haben dies binnen vier Wochen der FMA anzuzeigen. Die FMA hat in diesen Fällen 
 (3) § 99b, § 99d Abs. 5 und § 103 Z 9a in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit Ablauf des 2. Jänner 2018 außer Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40249831","since":"2022-12-31","amended_by":"BGBl. I Nr. 237/2022"} -->
+<!-- {"label":"§ 107","id":"NOR40254332","since":"2023-07-20","amended_by":"BGBl. I Nr. 78/2023"} -->
 
 **Inkrafttreten und Vollziehung**
 § 107. (1) Dieses Bundesgesetz tritt, soweit im folgenden nicht anderes bestimmt ist, mit dem 1. Jänner 1994 in Kraft.
@@ -3699,6 +3699,7 @@ haben dies binnen vier Wochen der FMA anzuzeigen. Die FMA hat in diesen Fällen 
 (106) § 1 Abs. 3, § 79 Abs. 2a, § 103z, § 109 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2022 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 (107) § 69a Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2022 ist auf Geschäftsjahre der FMA anzuwenden, die nach dem 31. Dezember 2021 beginnen.
 (108) § 1 Abs. 1, § 1a Abs. 1 Z 4, § 3 Abs. 7 lit. d, § 4 Abs. 1, § 5a Abs. 6, § 6 Abs. 2 Z 2, 5 und 6, § 21b Abs. 1, § 23a Abs. 2, § 30 Abs. 2 Z 3, Abs. 6 und Abs. 11 Z 1, § 69a Abs. 1 Z 3 und 4, § 69b Abs. 1 Z 5, § 77 Abs. 5 und 7, § 77b Abs. 3 Z 4, § 97 Abs. 1 Z 1 und 2, § 98 Abs. 1, § 103z1 und § 105 Abs. 5 bis 14 und 16 bis 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 237/2022 treten mit 1. Februar 2023 in Kraft. § 22 Abs. 2 und § 30 Abs. 2 Z 2, 4 und 5 treten mit Ablauf des 31. Januar 2023 außer Kraft.
+(109) § 10a Abs. 2 in der Fassung des Gesellschaftsrechtlichen Mobilitätsgesetzes, BGBl. I Nr. 78/2023, tritt mit 1. August 2023 in Kraft.
 ______________
 *1) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 *2) Die Kundmachung des Vertrages und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
@@ -3753,6 +3754,14 @@ Mit diesem Bundesgesetz wird Art. 1 Nummer 19 die Richtlinie (EU) 2018/843 zur �
 **Hinweis auf Umsetzung**
 **(Anm.: aus BGBl. I Nr. 161/2004, zu den §§ 43, 44, 59a, 65, 103 und Anlage 6, BGBl. Nr. 532/1993)**
 § 1. Durch dieses Bundesgesetz werden Art. 5 lit. b) und Art. 9 der Verordnung (EG) Nr. 1606/2002 betreffend die Anwendung internationaler Rechnungslegungsstandards („IAS-Verordnung“), Abl. Nr. L 243 vom 11.9.2002 S.1, die Richtlinie 2003/51/EG zur Änderung der Richtlinien 78/660/EWG, 83/349/EWG, 86/635/EWG und 91/674/EWG über den Jahresabschluss und den konsolidierten Abschluss von Gesellschaften bestimmter Rechtsformen, von Banken und anderen Finanzinstituten sowie von Versicherungsunternehmen („Modernisierungsrichtlinie“), ABl. Nr. L 178 S. 16 vom 17.7.2003, sowie die Richtlinie 2003/38/EG zur Änderung der Richtlinie 78/660/EWG über den Jahresabschluss von Gesellschaften bestimmter Rechtsformen hinsichtlich der in Euro ausgedrückten Beträge („Schwellenwertrichtlinie“), ABl. Nr. L 120 S. 22 vom 15.5.2003, umgesetzt.
+
+## Art. 9
+<!-- {"label":"Art. 9","id":"NOR40254329","since":"2023-07-20"} -->
+
+**Artikel 9**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 78/2023, zu § 10a, BGBl. Nr. 532/1993)**
+Mit diesem Bundesgesetz wird die Richtlinie (EU) 2019/2121 zur Änderung der Richtlinie (EU) 2017/1132 in Bezug auf grenzüberschreitende Umwandlungen, Verschmelzungen und Spaltungen, ABl. Nr. L 321 vom 12.12.2019 S. 1, umgesetzt.
 
 ## Art. 11 § 1
 <!-- {"label":"Art. 11 § 1","id":"NOR40098280","since":"2008-05-08"} -->
