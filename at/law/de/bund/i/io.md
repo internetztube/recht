@@ -3286,6 +3286,12 @@ setzt voraus, dass sie für Österreich in einem Verfahren nach den §§ 409 bis
 **Inkrafttretens- und Übergangsbestimmung zum BGBl. I Nr. 199/2021**
 § 284. 95a in der Fassung des Bundesgesetzes BGBl. I Nr. 199/2021 tritt mit 8. Juli 2022 in Kraft. Die Bestimmung ist auf Insolvenzverfahren anzuwenden, die nach dem 7. Juli 2022 eröffnet oder wieder aufgenommen (§ 158 Abs. 2) werden.
 
+## § 285
+<!-- {"label":"§ 285","id":"NOR40254171","since":"2023-07-20","amended_by":"BGBl. I Nr. 77/2023"} -->
+
+**Inkrafttretens- und Übergangsbestimmung zum BGBl. I Nr. 77/2023**
+§ 285. § 254 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2023 tritt mit 14. Juli 2023 in Kraft.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40194650","since":"2017-07-27"} -->
 
