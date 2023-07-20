@@ -5265,6 +5265,12 @@ Im Übrigen ist § 466 sinngemäß anzuwenden.
 **Inkrafttreten und Übergangsbestimmung zur Novelle BGBl. I Nr. 202/2021**
 § 503. § 382f in der Fassung des Bundesgesetzes BGBl. I Nr. 202/2021 tritt mit 1. Juli 2022 in Kraft. Ein Auftrag zur Kontaktierung einer Beratungsstelle für Gewaltprävention und zur Teilnahme an einer solchen Beratung kann auch in Verfahren über einstweilige Verfügungen erteilt werden, die vor dem Inkrafttreten eingeleitet worden sind.
 
+## § 504
+<!-- {"label":"§ 504","id":"NOR40254174","since":"2023-07-20","amended_by":"BGBl. I Nr. 77/2023"} -->
+
+**Inkrafttretens- und Übergangsbestimmung zum BGBl. I Nr. 77/2023**
+§ 504. § 59a und § 389 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2023 treten mit 14. Juli 2023 in Kraft.
+
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40009628","since":"2000-10-01"} -->
 

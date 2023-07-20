@@ -4668,7 +4668,7 @@ Gegen diese Entscheidung ist ein Rechtsmittel nicht zulässig.
 § 618. Für Schiedsverfahren in Arbeitsrechtssachen nach § 50 Abs. 1 ASGG gilt § 617 Abs. 2 bis Abs. 8 und Abs. 10 und 11 sinngemäß, wobei an die Stelle der die Gerichtsbarkeit in bürgerlichen Rechtssachen ausübenden Landesgerichte die Landesgerichte als Arbeits- und Sozialgerichte treten, an die Stelle des Handelsgerichts Wien das Arbeits- und Sozialgericht Wien; das Verfahren über die Klage auf Aufhebung eines Schiedsspruchs und die Klage auf Feststellung des Bestehens oder Nichtbestehens eines Schiedsspruchs richtet sich nach den Bestimmungen des Arbeits- und Sozialgerichtsgesetzes. Der Oberste Gerichtshof entscheidet durch einen nach den Grundsätzen der §§ 10 ff. ASGG zusammengesetzten Senat.
 
 ## § 619
-<!-- {"label":"§ 619","id":"NOR40243680","since":"2022-04-15","amended_by":"BGBl. I Nr. 61/2022"} -->
+<!-- {"label":"§ 619","id":"NOR40254133","since":"2023-07-20","amended_by":"BGBl. I Nr. 77/2023"} -->
 
 **Siebenter Teil**
 **Inkrafttreten, Schluss- und Übergangsbestimmungen**
@@ -4687,6 +4687,7 @@ Gegen diese Entscheidung ist ein Rechtsmittel nicht zulässig.
 - 11. § 357 in der Fassung der ZVN 2022 ist anzuwenden, wenn der Gutachtensauftrag nach dem 30. April 2022 erteilt wird.
 - 12. Die §§ 414, 417, 418 und 426 in der Fassung der ZVN 2022 sind auf Urteile anzuwenden, die nach dem 30. April 2022 gefällt werden.
 - 13. § 502 Abs. 5 Z 6 in der Fassung der ZVN 2022 ist auf Verfahren anzuwenden, in denen die Klage nach dem 30. April 2022 und vor dem 1. Mai 2032 eingebracht wird.
+(3) § 132a, § 134 Z 1 und § 460 Z 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2023 treten mit 14. Juli 2023 in Kraft.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40152970","since":"2013-07-12"} -->
