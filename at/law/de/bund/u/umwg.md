@@ -71,13 +71,22 @@ Kann die Erklärung gemäß Z 7 nicht vorgelegt werden, so hat das Gericht gemä
 (5) Die §§ 2 bis 4 sind sinngemäß anzuwenden. Die Personengesellschaft entsteht mit der Eintragung des Umwandlungsbeschlusses im Firmenbuch.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40109015","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
+<!-- {"label":"§ 6","id":"NOR40254321","since":"2023-07-20","amended_by":"BGBl. I Nr. 78/2023"} -->
 
 **In-Kraft-Treten**
 § 6. (1) § 1, § 2, § 4 und § 5 Abs. 1 in der Fassung des Handelsrechts-Änderungsgesetzes, BGBl. I Nr. 120/2005, treten mit 1. Jänner 2007 in Kraft. § 4 ist in dieser Fassung auf Umwandlungen anzuwenden, die nach dem 31. Dezember 2006 zur Eintragung in das Firmenbuch angemeldet werden.
 (2) § 2 Abs. 2 und 3, § 3 Abs. 1 sowie § 5 Abs. 1, 2 und 5 (Anm.: § 5 Abs. 5 von Novelle nicht betroffen) in der Fassung des Übernahmerechts-Änderungsgesetzes 2006, BGBl. I Nr. 75/2006, treten mit 20. Mai 2006 in Kraft und sind auf Umwandlungen anzuwenden, bei denen der Umwandlungsbeschluss nach diesem Zeitpunkt gefasst wurde. Auf Umwandlungen, bei denen der Umwandlungsbeschluss vor diesem Zeitpunkt gefasst wurde, ist das Umwandlungsgesetz in der vor In-Kraft-Treten des Übernahmerechts-Änderungsgesetzes 2006, BGBl. I Nr. 75/2006, geltenden Fassung weiter anzuwenden.
 (3) § 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2007 ist auf Umwandlungen anzuwenden, die nach dem 1. Dezember 2007 zum Firmenbuch angemeldet werden.
 (4) § 2 Abs. 3 und § 3 Abs. 1 in der Fassung des Aktienrechts-Änderungsgesetzes 2009, BGBl. I Nr. 71/2009, treten mit 1. August 2009 in Kraft. § 2 Abs. 3 ist auf Umwandlungen anzuwenden, bei denen die Gesellschafterversammlung nach dem 31. Juli 2009 einberufen wird. Auf Umwandlungen, bei denen die Gesellschafterversammlung vor diesem Zeitpunkt einberufen wurde, ist § 2 Abs. 3 in der bisher geltenden Fassung weiter anzuwenden. § 3 Abs. 1 ist auf Umwandlungen anzuwenden, bei denen der Umwandlungsbeschluss nach dem 31. Juli 2009 gefasst wird. Auf vor diesem Zeitpunkt beschlossene Umwandlungen ist § 3 Abs. 1 in der bisher geltenden Fassung weiter anzuwenden.
+(5) § 2 Abs. 1 in der Fassung des Gesellschaftsrechtlichen Mobilitätsgesetzes, BGBl. I Nr. 78/2023, tritt mit 1. August 2023 in Kraft.
+
+## Art. 9
+<!-- {"label":"Art. 9","id":"NOR40254323","since":"2023-07-20"} -->
+
+**Artikel 9**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 78/2023, zu § 2, BGBl. Nr. 304/1996)**
+Mit diesem Bundesgesetz wird die Richtlinie (EU) 2019/2121 zur Änderung der Richtlinie (EU) 2017/1132 in Bezug auf grenzüberschreitende Umwandlungen, Verschmelzungen und Spaltungen, ABl. Nr. L 321 vom 12.12.2019 S. 1, umgesetzt.
 
 ## Art. 11 § 2
 <!-- {"label":"Art. 11 § 2","id":"NOR40109016","since":"2009-08-01"} -->
