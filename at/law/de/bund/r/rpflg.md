@@ -469,7 +469,7 @@ language_status: "official"
 § 44. (Anm.: Änderung des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896)
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40249231","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 45","id":"NOR40254300","since":"2023-07-20","amended_by":"BGBl. I Nr. 78/2023"} -->
 
 **Inkrafttreten**
 § 45. (1) Dieses Bundesgesetz tritt am 1. Jänner 1986 in Kraft.
@@ -490,6 +490,7 @@ language_status: "official"
 (16) § 17 in der Fassung des Bundesgesetzes Gesamtreform des Exekutionsrechts – GREx, BGBl. I Nr. 86/2021, tritt mit 1. Juli 2021 in Kraft.
 (17) § 17 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2022 tritt mit 1. Mai 2022 in Kraft.
 (18) § 23 in der Fassung der 2. Dienstrechts-Novelle 2022, BGBl. I Nr. 205/2022, tritt mit 1. Jänner 2023 in Kraft.
+(19) § 22 Abs. 2 in der Fassung des Gesellschaftsrechtlichen Mobilitätsgesetzes, BGBl. I Nr. 78/2023, tritt mit 1. August 2023 in Kraft.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40192665","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
@@ -547,6 +548,14 @@ Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/138/EG betreffend di
 (1) Art. I Z 7, 8, 9, 22 bis 26, 77, 79 und 80 (§§ 31, 39, 42, 79 bis 86a, 370, 379 und 381 EO), Art. IV und VI treten mit 1. Oktober 1995 in Kraft. Sie sind auf Anträge anzuwenden, die nach dem 30. September 1995 bei Gericht angebracht werden.
 (Anm.: Abs. 2 bis 7 betreffen andere Rechtsvorschriften)
 (8) Art. IV lit. a (§ 17 Abs. 2 Z 6 RPflG) ist anzuwenden, wenn die Beschwerde nach dem 30. Juni 1996 bei Gericht angebracht wird.
+
+## Art. 9
+<!-- {"label":"Art. 9","id":"NOR40254301","since":"2023-07-20"} -->
+
+**Artikel 9**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 78/2023, zu § 22, BGBl. Nr. 560/1985)**
+Mit diesem Bundesgesetz wird die Richtlinie (EU) 2019/2121 zur Änderung der Richtlinie (EU) 2017/1132 in Bezug auf grenzüberschreitende Umwandlungen, Verschmelzungen und Spaltungen, ABl. Nr. L 321 vom 12.12.2019 S. 1, umgesetzt.
 
 ## Art. 12
 <!-- {"label":"Art. 12","id":"NOR12160337","since":"1997-09-13"} -->
