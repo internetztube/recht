@@ -522,7 +522,7 @@ anzuschließen.
 § 41. Der ärztliche Leiter einer Krankenanstalt, für die die Bestimmungen dieses Bundesgesetzes gelten (§ 2), hat dies dem Vorsteher des Bezirksgerichts, in dessen Sprengel die psychiatrische Abteilung liegt, unverzüglich bekanntzugeben.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40245882","since":"2023-07-01","amended_by":"BGBl. I Nr. 147/2022"} -->
+<!-- {"label":"§ 42","id":"NOR40254154","since":"2023-07-20","amended_by":"BGBl. I Nr. 77/2023"} -->
 
 **Übergangsbestimmungen**
 § 42. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1991 in Kraft.
@@ -538,6 +538,7 @@ anzuschließen.
 - 2. Die §§ 2, 4, 6, 8 bis 11, §§ 13 bis 16, §§ 32 bis 37a, §§ 40, 40a, 40c, 40d Abs. 1 bis 3 und 40e sind auf Unterbringungen, Beschränkungen und Behandlungen anzuwenden, die nach dem 30. Juni 2023 begonnen werden.
 - 3. Die §§ 12 bis 16a, §§ 18 bis 20, 22 bis 31, §§ 36a, 38, 38a und 40b, §§ 40d Abs. 4 sowie 40h sind auf Verfahren anzuwenden, die nach dem 30. Juni 2023 anhängig werden.
 - 4. Die §§ 39 bis 39f, §§ 40f und 40g sind auf Datenverarbeitungen nach dem 30. Juni 2023 anzuwenden.
+(6) § 19 Abs. 4, § 25 Abs. 3, § 29 Abs. 2, § 38 Abs. 1 und 3, § 39c Abs. 3, § 40d Abs. 3 und 4 und § 40f Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2023 treten mit 14. Juli 2023 in Kraft und die Paragrafenüberschrift vor § 31 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2023 tritt mit 14. Juli 2023 außer Kraft.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40245883","since":"2023-07-01","amended_by":"BGBl. I Nr. 147/2022"} -->
