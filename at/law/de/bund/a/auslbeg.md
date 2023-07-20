@@ -104,7 +104,7 @@ ohne Beschäftigungsbewilligung beschäftigt werden. Die Beschäftigung ist vom 
 (10) Die Anzeigebestätigung gemäß Abs. 5 ist zu widerrufen, wenn der Antragsteller anläßlich der Anzeige des Volontariates oder des Ferial- oder Berufspraktikums über wesentliche Tatsachen wissentlich falsche Angaben gemacht oder solche Tatsachen verschwiegen hat oder wenn der Ausländer Tätigkeiten verrichtet, die nicht einem Volontariat gemäß Abs. 5 oder Abs. 9 oder dem von der Bildungseinrichtung vorgeschriebenen Ferial- oder Berufspraktikum entsprechen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40247487","since":"2023-07-01","amended_by":"BGBl. I Nr. 168/2022"} -->
+<!-- {"label":"§ 4","id":"NOR40253983","since":"2023-07-20","amended_by":"BGBl. I Nr. 84/2023"} -->
 
 **Abschnitt II**
 **Beschäftigungsbewilligung**
@@ -125,16 +125,29 @@ es sei denn, er macht glaubhaft, dass die Kündigung oder die Ablehnung der Eins
 - 10. der Arbeitgeber im Fall der Beschäftigung eines Ausländers gemäß § 5 während der letzten zwölf Monate vor der Antragseinbringung nicht wiederholt Ausländern eine nicht ortsübliche Unterkunft zur Verfügung gestellt hat und
 - 11. der Arbeitgeber im Fall der Beschäftigung eines Ausländers gemäß § 5 bestätigt, dass dem Ausländer für die beabsichtigte Dauer der Beschäftigung eine ortsübliche Unterkunft zur Verfügung stehen wird und, sofern die Unterkunft vom oder über den Arbeitgeber zur Verfügung gestellt wird, die Miete nicht automatisch vom Lohn abgezogen wird.
 (2) Einem Arbeitgeber ist auf Antrag eine Beschäftigungsbewilligung für den im Antrag angegebenen ausländischen Lehrling zu erteilen, wenn die Lage auf dem Lehrstellenmarkt dies zulässt (Arbeitsmarktprüfung), keine wichtigen Gründe hinsichtlich der Lage und Entwicklung des übrigen Arbeitsmarktes entgegenstehen und die Voraussetzungen des Abs. 1 Z 1 bis 9 vorliegen.
-(Anm.: Abs. 3 aufgehoben durch VfGH, BGBl. I Nr. 1/2022)
+(3) Die Beschäftigungsbewilligung darf dem Arbeitgeber bei Erfüllung der allgemeinen Voraussetzungen gemäß Abs. 1 und 2 nur erteilt werden, wenn
+- 1. der Regionalbeirat die Erteilung einhellig befürwortet oder
+- 2. die Beschäftigung des Ausländers aus besonders wichtigen Gründen, insbesondere zur Erhaltung von Arbeitsplätzen inländischer Arbeitnehmer oder als nachweislich qualifizierte Arbeitskraft in einem Mangelberuf, notwendig ist oder
+- 3. öffentliche oder überbetriebliche gesamtwirtschaftliche Interessen die Beschäftigung des Ausländers erfordern oder
+- 4. der Ausländer gemäß § 5 befristet beschäftigt werden soll oder
+- 5. der Ausländer über eine Aufenthaltsbewilligung als Schüler (§ 63 NAG) oder Student (§ 64 Abs. 1 und 4 NAG) verfügt oder Inhaber eines gültigen Aufenthaltstitels „Student“ eines anderen Mitgliedstaates der Europäischen Union ist und im Rahmen eines Unions- oder multilateralen Programms mit Mobilitätsmaßnahmen oder einer Vereinbarung zwischen zwei oder mehreren Hochschuleinrichtungen einen Teil des Studiums in einer inländischen Hochschuleinrichtung absolviert oder
+- 6. der Ausländer Betriebsentsandter ist (§ 18) oder
+- 7. der Ausländer gemäß § 57 AsylG 2005 besonderen Schutz genießt oder
+- 8. für den Ausländer eine Bewilligung zur grenzüberschreitenden Überlassung gemäß § 16 Abs. 4 des Arbeitskräfteüberlassungsgesetzes oder § 71 Abs. 2 des Landarbeitsgesetzes 2021 vorliegt oder
+- 9. der Ausländer auf Grund allgemein anerkannter Regeln des Völkerrechts oder zwischenstaatlicher Vereinbarungen zu einer Beschäftigung zuzulassen ist oder
+- 10. der Ausländer Anspruch auf Leistungen nach dem Arbeitslosenversicherungsgesetz 1977 (AlVG), BGBl. Nr. 609, hat oder
+- 11. der Ausländer nicht länger als sechs Monate als Künstler (§14) beschäftigt werden soll oder
+- 12. der Ausländer einer Personengruppe gemäß einer Verordnung nach Abs. 4 angehört oder
+- 13. der Ausländer über eine Aufenthaltsbewilligung „Familiengemeinschaft“ gemäß § 69 NAG verfügt.
 (4) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz kann durch Verordnung festlegen, dass für weitere Personengruppen, an deren Beschäftigung öffentliche oder gesamtwirtschaftliche Interessen bestehen, Beschäftigungsbewilligungen erteilt werden dürfen. Die Verordnung kann eine bestimmte Geltungsdauer der Beschäftigungsbewilligungen, einen Höchstrahmen für einzelne Gruppen und – sofern es die Lage und Entwicklung des Arbeitsmarktes zulässt – den Entfall der Arbeitsmarktprüfung im Einzelfall vorsehen.
 (5) Bei Vorliegen einer Bewilligung zur grenzüberschreitenden Überlassung gemäß § 16 Abs. 4 des Arbeitskräfteüberlassungsgesetzes oder gemäß § 40a Abs. 2 des Landarbeitsgesetzes 1984 entfallen die Arbeitsmarktprüfung nach Abs. 1 und die Anhörung des Regionalbeirates.
 (6) Bei der Beschäftigung eines Gesellschafters gemäß § 2 Abs. 4 gilt Abs. 1 Z 2 nur dann als erfüllt, wenn die Beschäftigung die Lohn- und Arbeitsbedingungen inländischer Arbeitnehmer nicht gefährdet. Eine Gefährdung ist anzunehmen, wenn die Einkünfte des Gesellschafters, beginnend mit der Aufnahme seiner Tätigkeit, unter dem ortsüblichen Entgelt inländischer Arbeitnehmer liegen, die eine vergleichbare Tätigkeit ausüben.
 (7) Die Arbeitsmarktprüfung gemäß Abs. 1 und 2 entfällt bei
 (Anm.: Z 1 aufgehoben durch Art. 1 Z 9, BGBl. I Nr. 66/2017)
-- 2. Schülern und Studenten (Abs. 3 Z 6) für eine Beschäftigung, die 20 Wochenstunden nicht überschreitet,
+- 2. Schülern und Studenten (Abs. 3 Z 5) für eine Beschäftigung, die 20 Wochenstunden nicht überschreitet,
 - 3. Studienabsolventen (§ 12b Z 2),
 - 4. Fachkräften hinsichtlich einer Beschäftigung in einem in der Fachkräfteverordnung (§ 13) festgelegten Mangelberuf,
-- 5. Ausländern, die besonderen Schutz genießen (Abs. 3 Z 9) und
+- 5. Ausländern, die besonderen Schutz genießen (Abs. 3 Z 7) und
 - 6. registrierten befristet beschäftigten Ausländern im Sinne des § 5 Abs. 6a und Abs. 7.
 (8) Von Abs. 1 Z 3 und 5 kann nach Anhörung des Regionalbeirates abgesehen werden, wenn berücksichtigungswürdige Gründe, wie zB ein geringer Grad des Verschuldens oder eine kurze Dauer des Verstoßes vorliegen und der Arbeitgeber glaubhaft macht, dass er konkrete technische, organisatorische oder personelle Maßnahmen getroffen hat, um weitere Verstöße zu verhindern.
 
@@ -727,7 +740,7 @@ beschäftigt.
 § 33b. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40252043","since":"2023-04-21","amended_by":"BGBl. I Nr. 43/2023"} -->
+<!-- {"label":"§ 34","id":"NOR40253984","since":"2023-07-20","amended_by":"BGBl. I Nr. 84/2023"} -->
 
 **Wirksamkeitsbeginn**
 § 34. (1) § 32 Abs. 1 tritt mit 1. August 1990, die übrigen Bestimmungen (Anm.: in der Fassung des Bundesgesetzes BGBl. Nr. 450/1990) treten mit 1. Oktober 1990 in Kraft.
@@ -787,6 +800,7 @@ beschäftigt.
 (55) § 3 Abs. 4, § 4a samt Überschrift, § 5 Abs. 6a und 7, § 12b Z 1 und 2, § 12c Abs. 1 bis 6, § 12d samt Überschrift, § 20d Abs. 1, 2a, 3, 6, 7 und 8, § 20h samt Überschrift, § 24 Abs. 2 Z 5, § 28a Abs. 4 und § 28c Abs. 5 und 6 sowie die Überschriften zu Abschnitt III, Abschnitt IIIa, Abschnitt IV und § 20d und die Anlagen A, B, C und D in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2022 treten mit 1. Oktober 2022 in Kraft. § 28c Abs. 5 und 6 ist auch auf strafbare Handlungen anwendbar, die vor dessen Inkrafttreten begangen wurden.
 (56) § 4 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 168/2022 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (57) § 1 Abs. 2 lit. k, § 12d und die Anlagen A, B, C und D in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2023 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(58) § 4 Abs. 3 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2022 treten mit Ablauf des Tages der Kundmachung in Kraft.
 ________________________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
