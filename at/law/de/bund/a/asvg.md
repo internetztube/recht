@@ -12163,6 +12163,12 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 (2) Nachzahlungen, die auf Grund des § 776 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2023 gebühren, haben zum 30. Juni 2023 von jenem Entscheidungsträger zu erfolgen, der die Direktzahlung zum 1. März 2023 ausgezahlt hat.
 (3) § 108h Abs. 1a ist bei den Pensionsanpassungen für die Kalenderjahre 2024 und 2025 nicht anzuwenden.
 
+## § 784
+<!-- {"label":"§ 784","id":"NOR40254575","since":"2023-07-20","amended_by":"BGBl. I Nr. 81/2023"} -->
+
+**Schlussbestimmung zu Art. 2 des Bundesgesetzes BGBl. I Nr. 81/2023**
+§ 784. § 342 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2023 tritt mit 1. August 2023 in Kraft und ist auf Auswahlverfahren anzuwenden, die ab diesem Zeitpunkt eingeleitet wurden.
+
 ## § 785
 <!-- {"label":"§ 785","id":"NOR40253555","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
 
