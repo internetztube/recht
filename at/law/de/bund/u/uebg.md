@@ -572,7 +572,7 @@ Für diese Verfahren gelten die Bestimmungen der Abs. 2 bis 7.
 § 36. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40245651","since":"2022-07-28","amended_by":"BGBl. I Nr. 124/2022"} -->
+<!-- {"label":"§ 37","id":"NOR40254303","since":"2023-07-20","amended_by":"BGBl. I Nr. 78/2023"} -->
 
 **7. Teil**
 **In-Kraft-Treten, Schluss- und Übergangsbestimmungen**
@@ -586,6 +586,7 @@ Für diese Verfahren gelten die Bestimmungen der Abs. 2 bis 7.
 (7) § 33 Abs. 6 tritt mit Ablauf des 31. Juli 2019 außer Kraft.
 (8) § 25 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2022 tritt mit 12. August 2022 in Kraft.
 (9) § 22 Abs. 4, § 23 Abs. 3, § 25 Abs. 1 und 3, § 30a Abs. 1 bis 4 und § 33 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 124/2022 treten mit 1. Juli 2022 in Kraft. § 22 Abs. 4, § 23 Abs. 3 sowie § 25 Abs. 1 und 3 sind auf Sachverhalte anzuwenden, die sich nach dem 30. Juni 2022 ereignen. § 30a Abs. 1 bis 4 sind in Rechtsmittelverfahren betreffend Entscheidungen der Übernahmekommission anzuwenden, die nach dem 30. Juni 2022 erlassen werden. § 33 Abs. 2 ist auch in Verfahren der Übernahmekommission anzuwenden, die vor dem 1. Juli 2022 eingeleitet wurden.
+(10) § 27f Abs. 1 in der Fassung des Gesellschaftsrechtlichen Mobilitätsgesetzes, BGBl. I Nr. 78/2023, tritt mit 1. August 2023 in Kraft.
 
 ## § 38
 <!-- {"label":"§ 38","id":"NOR40078296","since":"2006-05-20","amended_by":"BGBl. I Nr. 75/2006"} -->
@@ -663,6 +664,14 @@ Weiters dient dieses Bundesgesetz dem wirksamen Vollzug folgender Rechtsakte der
 **Umsetzungshinweis**
 **(Anm.: aus BGBl. I Nr. 63/2019 zu § 33, BGBl. I Nr. 127/1998)**
 Mit diesem Bundesgesetz wird die Richtlinie (EU) 2017/828 zur Änderung der Richtlinie 2007/36/EG im Hinblick auf die Förderung der langfristigen Mitwirkung der Aktionäre, ABl. Nr. L 132 vom 20.5.2017 S. 1, umgesetzt.
+
+## Art. 9
+<!-- {"label":"Art. 9","id":"NOR40254304","since":"2023-07-20"} -->
+
+**Artikel 9**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 78/2023, zu § 27f, BGBl. I Nr. 127/1998)**
+Mit diesem Bundesgesetz wird die Richtlinie (EU) 2019/2121 zur Änderung der Richtlinie (EU) 2017/1132 in Bezug auf grenzüberschreitende Umwandlungen, Verschmelzungen und Spaltungen, ABl. Nr. L 321 vom 12.12.2019 S. 1, umgesetzt.
 
 ## Art. 11 § 2
 <!-- {"label":"Art. 11 § 2","id":"NOR40109056","since":"2009-08-01"} -->
