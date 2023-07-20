@@ -164,7 +164,7 @@ language_status: "official"
 § 17. Das Gericht kann eine Partei unter Setzung einer angemessenen Frist auffordern, sich zum Antrag einer anderen Partei oder zum Inhalt der Erhebungen zu äußern, oder die Partei zu diesem Zweck zu einer Vernehmung oder Tagsatzung laden. Lässt die Partei die Frist ungenützt verstreichen oder leistet sie der Ladung nicht Folge, so kann das Gericht annehmen, dass keine Einwendungen gegen die Angaben der anderen Partei oder gegen eine beabsichtigte Entscheidung auf der Grundlage des bekannt gegebenen Inhalts der Erhebungen bestehen. Die Aufforderung zur Äußerung sowie die Ladung haben einen Hinweis auf diese Rechtsfolge zu enthalten und sind wie eine Klage zuzustellen. Gegen eine solche Fristsetzung oder Ladung ist ein Rechtsmittel nicht zulässig.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40254135","since":"2023-07-14","amended_by":"BGBl. I Nr. 77/2023"} -->
+<!-- {"label":"§ 18","id":"NOR40254208","since":"2023-07-20","amended_by":"BGBl. I Nr. 77/2023"} -->
 
 **Mündliche Verhandlung**
 § 18. Sofern eine mündliche Verhandlung nicht zwingend vorgeschrieben ist, steht es dem Gericht frei, eine Tagsatzung zur mündlichen Verhandlung über die ganze Sache oder einzelne Punkte mit den vom Verhandlungsgegenstand betroffenen Parteien anzuordnen, wenn es dies zur Beschleunigung des Verfahrens, Erhebung des Sachverhalts oder Erörterung von Rechtsfragen für zweckmäßig erachtet. Auch wenn eine Tagsatzung zur mündlichen Verhandlung abgehalten wurde, ist das Gericht nicht gehalten, im weiteren Verfahren mündlich zu verhandeln.
@@ -2117,6 +2117,12 @@ Der Beglaubigungsvermerk ist entsprechend dem Antrag entweder auf der Papierurku
 
 **Inkrafttreten des Bundesgesetzes BGBl. I Nr. 147/2022**
 § 207p. § 131b in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2022 tritt mit 1. September 2022 in Kraft.
+
+## § 207q
+<!-- {"label":"§ 207q","id":"NOR40254144","since":"2023-07-20","amended_by":"BGBl. I Nr. 77/2023"} -->
+
+**Inkrafttreten des Bundesgesetzes BGBl. I Nr. 77/2023**
+§ 207q. § 18 Abs. 2 und 3, § 30 Abs. 2, § 31 Abs. 6, § 78 Abs. 4, § 95 Abs. 2, § 107 Abs. 1 Z 2a, § 118 Abs. 4, § 120a, § 121 Abs. 6 und § 131 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2023 treten mit 14. Juli 2023 in Kraft.
 
 ## § 208
 <!-- {"label":"§ 208","id":"NOR40046836","since":"2005-01-01"} -->
