@@ -302,7 +302,7 @@ Die Geschäftsverteilungsübersicht ist durch Aushang an der Amtstafel zur öffe
 § 26. Soweit sich die in diesem Bundesgesetz verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form für beide Geschlechter. Bei der Anwendung dieser Bezeichnungen auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40233240","since":"2021-05-15","amended_by":"BGBl. I Nr. 87/2021"} -->
+<!-- {"label":"§ 27","id":"NOR40254182","since":"2023-07-20","amended_by":"BGBl. I Nr. 77/2023"} -->
 
 **Inkrafttreten**
 § 27. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2014 in Kraft. Gleichzeitig tritt das Asylgerichtshofgesetz – AsylGHG, BGBl. I Nr. 4/2008, außer Kraft.
@@ -313,6 +313,7 @@ Die Geschäftsverteilungsübersicht ist durch Aushang an der Amtstafel zur öffe
 (6) Das Inhaltsverzeichnis und der 6. Abschnitt samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 22/2018 treten mit 25. Mai 2018 in Kraft.
 (7) § 19 und § 21 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2019 treten mit 1. Juli 2019 in Kraft.
 (8) § 3 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 87/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(9) § 4 Abs. 6, § 8 Abs. 7 und § 24a in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2023 treten mit 14. Juli 2023 in Kraft.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40146363","since":"2014-01-01"} -->
