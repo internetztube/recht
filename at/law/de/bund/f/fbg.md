@@ -426,7 +426,7 @@ bei eingetragenen Personengesellschaften außerdem:
 (3) Bei Privatstiftungen haben die Benachrichtigungen und Zustellungen nach § 41 statt an die Gesellschafter an die zuletzt im Firmenbuch eingetragen gewesenen oder noch aktuell eingetragenen Mitglieder des Vorstands und gegebenenfalls des Aufsichtsrats sowie an den derzeitigen oder letzten Stiftungsprüfer zu erfolgen. Soweit Stifter vorhanden sind, sind diese ebenfalls zu verständigen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40248520","since":"2022-12-07","amended_by":"BGBl. I Nr. 186/2022"} -->
+<!-- {"label":"§ 43","id":"NOR40254297","since":"2023-07-20","amended_by":"BGBl. I Nr. 78/2023"} -->
 
 **In-Kraft-Treten**
 § 43. (1) §§ 5a, 6 Z 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2006 treten am 18. August 2006 in Kraft.“
@@ -446,6 +446,7 @@ bei eingetragenen Personengesellschaften außerdem:
 (15) § 22 Abs. 1 sowie § 40 Abs. 1 bis 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
 (16) § 34 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2022 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (17) § 20a, § 21 Abs. 2, § 26 Abs. 2, § 33 Abs. 5, § 34 Abs. 1b, § 35b Abs. 3 sowie § 37 Abs. 1, 3 und 4 in der Fassung des Gesellschaftsrechtlichen Digitalisierungsgesetzes 2022, BGBl. I Nr. 186/2022, treten mit 1. Dezember 2022 in Kraft. Die Änderung der Verordnung nach § 37 Abs. 4 darf bereits vor dem 1. Dezember 2022 erlassen, jedoch frühestens mit diesem Zeitpunkt in Kraft gesetzt werden.
+(18) § 5 Z 4 und § 37 Abs. 3 in der Fassung des Gesellschaftsrechtlichen Mobilitätsgesetzes, BGBl. I Nr. 78/2023, treten mit 1. August 2023 in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40168754","since":"2015-02-21"} -->
@@ -495,6 +496,14 @@ Dieses Bundesgesetz dient der Umsetzung der Richtlinie (EU) 2019/1151 zur Änder
 **Hinweis auf Umsetzung**
 **(Anm.: aus BGBl. I Nr. 161/2004, zu den §§ 3, 10, 16, 18, 20, 21 und 41, BGBl. Nr. 10/1991)**
 § 1. Durch dieses Bundesgesetz werden Art. 5 lit. b) und Art. 9 der Verordnung (EG) Nr. 1606/2002 betreffend die Anwendung internationaler Rechnungslegungsstandards („IAS-Verordnung“), Abl. Nr. L 243 vom 11.9.2002 S.1, die Richtlinie 2003/51/EG zur Änderung der Richtlinien 78/660/EWG, 83/349/EWG, 86/635/EWG und 91/674/EWG über den Jahresabschluss und den konsolidierten Abschluss von Gesellschaften bestimmter Rechtsformen, von Banken und anderen Finanzinstituten sowie von Versicherungsunternehmen („Modernisierungsrichtlinie“), ABl. Nr. L 178 S. 16 vom 17.7.2003, sowie die Richtlinie 2003/38/EG zur Änderung der Richtlinie 78/660/EWG über den Jahresabschluss von Gesellschaften bestimmter Rechtsformen hinsichtlich der in Euro ausgedrückten Beträge („Schwellenwertrichtlinie“), ABl. Nr. L 120 S. 22 vom 15.5.2003, umgesetzt.
+
+## Art. 9
+<!-- {"label":"Art. 9","id":"NOR40254298","since":"2023-07-20"} -->
+
+**Artikel 9**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 78/2023, zu den §§ 5 und 37, BGBl. Nr. 10/1991)**
+Mit diesem Bundesgesetz wird die Richtlinie (EU) 2019/2121 zur Änderung der Richtlinie (EU) 2017/1132 in Bezug auf grenzüberschreitende Umwandlungen, Verschmelzungen und Spaltungen, ABl. Nr. L 321 vom 12.12.2019 S. 1, umgesetzt.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR40130206","since":"2011-07-28"} -->
