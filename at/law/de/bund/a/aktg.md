@@ -2541,7 +2541,7 @@ Die Prüfung der Angemessenheit der Barabfindung ist nicht erforderlich, wenn si
 § 260. Für Aktiengesellschaften, die auf Grund der hiefür geltenden gesetzlichen Bestimmungen als gemeinnützige Bauvereinigungen anerkannt sind, gelten die §§ 201 bis 211, 260, 274 und 275 UGB sinngemäß, die §§ 268 bis 273 und 276 UGB gelten nicht.
 
 ## § 262
-<!-- {"label":"§ 262","id":"NOR40248485","since":"2022-12-07","amended_by":"BGBl. I Nr. 186/2022"} -->
+<!-- {"label":"§ 262","id":"NOR40254307","since":"2023-07-20","amended_by":"BGBl. I Nr. 78/2023"} -->
 
 **FÜNFZEHNTER TEIL**
 **Übergangs- und Schlußbestimmungen**
@@ -2591,6 +2591,7 @@ Die Prüfung der Angemessenheit der Barabfindung ist nicht erforderlich, wenn si
 (42) § 225f Abs. 5, § 225g Abs. 1, 4 und 6, § 225h Abs. 1, § 225i Abs. 1 und 3, § 225k, § 225l Abs. 1 und 2 und § 225m Abs. 2 Z 2 und Abs. 6 in der Fassung des Aktienrechts-Änderungsgesetzes 2019, BGBl. I Nr. 63/2019, treten mit 1. August 2019 in Kraft und sind auf Verfahren anzuwenden, in denen das Gericht den Beschluss gemäß § 225g Abs. 1 in der Fassung dieses Bundesgesetzes nach dem 31. Juli 2019 fasst. Auf Verfahren, in denen das Gremium zur Überprüfung des Umtauschverhältnisses vor dem 1. August 2019 mit der Erstattung eines Gutachtens beauftragt wurde, sind die bisher geltenden Bestimmungen weiter anzuwenden.
 (43) § 45 Abs. 1 in der Fassung der Gesamtreform des Exekutionsrechts – GREx, BGBl. I Nr. 86/2021 tritt mit 1. Juli 2021 in Kraft. § 62 Abs. 4 in der Fassung vor der der Gesamtreform des Exekutionsrechts – GREx, BGBl. I Nr. 86/2021 tritt mit Ablauf des 30. Juni 2021 außer Kraft.
 (44) § 178 Abs. 1 und 2, § 225m Abs. 6, § 226 Abs. 1 sowie § 243 in der Fassung des Gesellschaftsrechtlichen Digitalisierungsgesetzes 2022, BGBl. I Nr. 186/2022, treten mit 1. Dezember 2022 in Kraft.
+(45) § 95a Abs. 7 in der Fassung des Gesellschaftsrechtlichen Mobilitätsgesetzes, BGBl. I Nr. 78/2023, tritt mit 1. August 2023 in Kraft.
 
 ## § 266
 <!-- {"label":"§ 266","id":"NOR40109421","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
@@ -2663,6 +2664,14 @@ Dieses Bundesgesetz dient der Umsetzung der Richtlinie (EU) 2019/1151 zur Änder
 **Hinweis auf Umsetzung**
 **(Anm.: aus BGBl. I Nr. 161/2004, zu § 76, BGBl. Nr. 98/1965)**
 § 1. Durch dieses Bundesgesetz werden Art. 5 lit. b) und Art. 9 der Verordnung (EG) Nr. 1606/2002 betreffend die Anwendung internationaler Rechnungslegungsstandards („IAS-Verordnung“), Abl. Nr. L 243 vom 11.9.2002 S.1, die Richtlinie 2003/51/EG zur Änderung der Richtlinien 78/660/EWG, 83/349/EWG, 86/635/EWG und 91/674/EWG über den Jahresabschluss und den konsolidierten Abschluss von Gesellschaften bestimmter Rechtsformen, von Banken und anderen Finanzinstituten sowie von Versicherungsunternehmen („Modernisierungsrichtlinie“), ABl. Nr. L 178 S. 16 vom 17.7.2003, sowie die Richtlinie 2003/38/EG zur Änderung der Richtlinie 78/660/EWG über den Jahresabschluss von Gesellschaften bestimmter Rechtsformen hinsichtlich der in Euro ausgedrückten Beträge („Schwellenwertrichtlinie“), ABl. Nr. L 120 S. 22 vom 15.5.2003, umgesetzt.
+
+## Art. 9
+<!-- {"label":"Art. 9","id":"NOR40254308","since":"2023-07-20"} -->
+
+**Artikel 9**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 78/2023, zu § 95a, BGBl. Nr. 98/1965)**
+Mit diesem Bundesgesetz wird die Richtlinie (EU) 2019/2121 zur Änderung der Richtlinie (EU) 2017/1132 in Bezug auf grenzüberschreitende Umwandlungen, Verschmelzungen und Spaltungen, ABl. Nr. L 321 vom 12.12.2019 S. 1, umgesetzt.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR40130165","since":"2011-07-28"} -->
