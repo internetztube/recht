@@ -87,21 +87,21 @@ language_status: "official"
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 111/2010)
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40035691","since":"2003-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40254056","since":"2023-07-20","amended_by":"BGBl. I Nr. 76/2023"} -->
 
-**Aufgaben des Amtsleiters/der Amtsleiterin**
-§ 4. (1) Der Amtsleiter/Die Amtsleiterin hat jene Angelegenheiten zu koordinieren, die über den Bereich eines Bundeslandes hinaus gehen oder hinsichtlich derer eine gesamtösterreichisch einheitliche Vorgangsweise erforderlich ist.
-(2) Der Amtsleiter/Die Amtsleiterin hat zu sorgen für
+**Aufgaben des Amtsleiters bzw. der Amtsleiterin**
+§ 4. (1) Der Amtsleiter bzw. die Amtsleiterin hat, soweit nicht ausdrücklich anderes bestimmt ist, nach Maßgabe der Geschäftsordnung und -einteilung gemäß § 6 jene Angelegenheiten zu koordinieren, die über den Bereich eines Bundeslandes hinausgehen oder hinsichtlich derer eine gesamtösterreichisch einheitliche Vorgangsweise erforderlich ist.
+(2) Der Amtsleiter bzw. die Amtsleiterin hat insbesondere zu sorgen für
 - 1. die einheitliche Umsetzung der Zielvorgaben des Bundesministers für soziale Sicherheit und Generationen,
 - 2. die Koordination und Sicherstellung eines einheitlichen Vorgehens der Landesstellen unter Berücksichtigung regionaler Besonderheiten,
 - 3. die Voraussetzungen zur Aufgabenerfüllung durch geeignete organisatorische und personelle Maßnahmen und die Erstattung von Vorschlägen hinsichtlich der personellen und finanziellen Ressourcen an den Bundesminister für soziale Sicherheit und Generationen,
 - 4. Maßnahmen der Qualitätssicherung.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40066941","since":"2006-01-01","amended_by":"BGBl. I Nr. 82/2005"} -->
+<!-- {"label":"§ 5","id":"NOR40254057","since":"2023-07-20","amended_by":"BGBl. I Nr. 76/2023"} -->
 
-**Aufgaben des Landesstellenleiters/der Landesstellenleiterin**
-§ 5. (1) Die Aufgaben gemäß § 2 obliegen dem Landesstellenleiter/der Landesstellenleiterin, soweit sie nicht gemäß § 4 dem Amtsleiter/der Amtsleiterin vorbehalten sind.
+**Aufgaben des Landesstellenleiters bzw. der Landesstellenleiterin**
+§ 5. (1) Die Aufgaben gemäß § 2 obliegen dem Landesstellenleiter bzw. der Landesstellenleiterin nach Maßgabe der Geschäftsordnung und -einteilung gemäß § 6, soweit nicht ausdrücklich anderes bestimmt ist.
 (2) Dem Landesstellenleiter/Der Landesstellenleiterin obliegen im jeweiligen Bundesland insbesondere die folgenden Aufgaben:
 - 1. Koordinierung der Maßnahmen der Landesstelle mit Tätigkeiten der Gebietskörperschaften, Interessenvertretungen und sonstiger Einrichtungen,
 - 2. eigenständige Planung, Erarbeitung und Umsetzung von regionalen arbeitsmarktpolitischen Programmen für behinderte Menschen einschließlich des eigenverantwortlichen Abschlusses entsprechender Verträge,
@@ -111,10 +111,10 @@ language_status: "official"
 - 6. Wahrnehmung der Aufgaben im Zusammenhang mit den Schlichtungsverfahren gemäß §§ 14 ff BGStG.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40035693","since":"2003-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40254058","since":"2023-07-20","amended_by":"BGBl. I Nr. 76/2023"} -->
 
-**Übertragung von Aufgaben**
-§ 6. Der Bundesminister für soziale Sicherheit und Generationen kann die Besorgung bestimmter Aufgaben an eine oder mehrere Landesstellen übertragen, sofern dies aus Gründen der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis geboten ist.
+**Geschäftsordnung und -einteilung zur internen Organisation des Sozialministeriumservice**
+§ 6. Der Amtsleiter bzw. die Amtsleiterin hat zur ordnungsgemäßen Wahrnehmung der Aufgaben des Sozialministeriumservice eine Geschäftsordnung und -einteilung zu erlassen. Sofern dies aus Gründen der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis geboten ist, kann die Besorgung bestimmter Aufgaben mit der Zustimmung des Bundesministers bzw. der Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz im Rahmen der Geschäftsordnung und einteilung an eine oder mehrere Landesstellen übertragen werden.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40035694","since":"2003-01-01"} -->
@@ -137,11 +137,11 @@ language_status: "official"
 § 9. (1) Soweit in anderen Rechtsvorschriften auf die Bundesämter für Soziales und Behindertenwesen oder auf ein bestimmtes Bundesamt für Soziales und Behindertenwesen Bezug genommen wird, gilt dies als Bezugnahme auf das Bundesamt für Soziales und Behindertenwesen im Sinne dieses Bundesgesetzes. Soweit in anderen Bundesgesetzen die Bezeichnung „Bundessozialamt“ in der jeweiligen Endungsform oder „BSB“ enthalten ist, tritt an deren Stelle die Bezeichnung „Sozialministeriumservice“.
 (2) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
-## § 10
-<!-- {"label":"§ 10","id":"NOR40205400","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+## § 11
+<!-- {"label":"§ 11","id":"NOR40254059","since":"2023-07-20","amended_by":"BGBl. I Nr. 76/2023"} -->
 
 **In-Kraft-Treten**
-§ 10. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2003 in Kraft.
+§ 11. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2003 in Kraft.
 (2) Das Bundesgesetz über die Bundesämter für Soziales und Behindertenwesen (Art. 33 des Arbeitsmarktservice-Begleitgesetzes, BGBl. Nr. 314/1994) wird mit In-Kraft-Treten dieses Bundesgesetzes aufgehoben. Die Bundesämter für Soziales und Behindertenwesen Kärnten, Oberösterreich, Salzburg, Steiermark, Tirol, Vorarlberg und Wien Niederösterreich Burgenland werden mit diesem Zeitpunkt aufgelöst.
 (3) § 3 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2004 sowie die Aufhebung des § 3 Abs. 2 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 (4) § 2, § 5 Abs. 2 und § 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2005 treten mit 1. Jänner 2006 in Kraft.
@@ -151,11 +151,9 @@ language_status: "official"
 (8) § 2a Abs. 3 in der Fassung des Bundesgesetzes, BGBl. I Nr. 18/2017 tritt mit 1. Jänner 2017 in Kraft.
 (9) § 2a Abs. 1 bis 5 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.
 (10) § 2a Abs. 4 in der Fassung des Bundesgesetzes, BGBl. I Nr. 62/2018 tritt mit Ablauf des Tages seiner Kundmachung in Kraft.
-
-## § 11
-<!-- {"label":"§ 11","id":"NOR40035698","since":"2003-01-01"} -->
-
-§ 11. (1) Organisatorische und personelle Maßnahmen im Zusammenhang mit der Errichtung des Bundesamtes für Soziales und Behindertenwesen und der Einrichtung der Landesstellen können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an durchgeführt werden. Insbesondere können die Funktionen der Amtsleitung sowie der Landesstellenleitungen für Burgenland, für Niederösterreich und für Wien ausgeschrieben werden.
+(11) Die Überschrift zu § 4, § 4 Abs. 1 und Abs. 2 Einleitungsteil, die Überschrift zu § 5, § 5 Abs. 1, § 6 samt Überschrift sowie § 11 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2023 treten mit Ablauf des Tages ihrer Kundmachung in Kraft.“
+„(12) § 10 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2023 tritt mit 1. Jänner 2024 in Kraft.“
+„(13) § 2 Abs. 3a und § 4 Abs. 2 Z 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 76/2023 treten mit 28. Juni 2025 in Kraft.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40035699","since":"2003-01-01"} -->
