@@ -1128,7 +1128,7 @@ Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtige
 (3) Maßnahmen nach Abs. 1 und 2 sind innerhalb von sechs Monaten ab dem Inkrafttreten dieser Bestimmung zulässig.
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40249236","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 98","id":"NOR40254177","since":"2023-07-20","amended_by":"BGBl. I Nr. 77/2023"} -->
 
 **§. 98.**
 (1) Die Bestimmungen des gegenwärtigen Gesetzes treten, soweit in demselben nichts anderes angeordnet ist, mit dem Beginne der Wirksamkeit der Civilprocessordnung in Kraft.
@@ -1174,6 +1174,7 @@ Auf die Geschäfte der Strafrechtspflege sind die Bestimmungen des gegenwärtige
 (30) § 32 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 159/2021 tritt mit 1. Jänner 2022 in Kraft.
 (31) Die §§ 17, 19, 31a, 49, 81a, 89, 89c und 89i in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2022 treten mit 1. Mai 2022 in Kraft. Die §§ 20 und 21 samt Überschrift treten mit 30. April 2022 außer Kraft. § 81a Abs. 4 in der Fassung dieses Bundesgesetzes ist auf Eingaben und Aktenbestandteile anzuwenden, die nach dem 30. April 2022 bei Gericht einlangen. § 81a Abs. 5 und § 89c in der Fassung dieses Bundesgesetzes sind auf gerichtliche Erledigungen anzuwenden, die nach dem 30. April 2022 gefasst werden. § 89i in der Fassung dieses Bundesgesetzes ist auf Akteneinsichten anzuwenden, die nach dem 30. April 2022 erfolgen. § 79 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2022 tritt mit 1. Juli 2023 in Kraft und ist in dieser Fassung auf gerichtliche Erledigungen in zivilgerichtlichen Verfahren anzuwenden, die nach dem 30. Juni 2023 ausgefertigt werden.
 (32) § 15b Abs. 3, § 16 Abs. 1 sowie Abs. 3 Z 1 und 2, § 50 Abs. 2 und § 73a Abs. 2 in der Fassung der 2. Dienstrechts-Novelle 2022, BGBl. I Nr. 205/2022, treten mit 1. Jänner 2023 in Kraft.
+(33) § 85b in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2023 tritt mit 14. Juli 2023 in Kraft.
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR40233235","since":"2021-05-15","amended_by":"BGBl. I Nr. 87/2021"} -->
