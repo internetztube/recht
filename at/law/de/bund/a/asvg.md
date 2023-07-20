@@ -12191,6 +12191,12 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
     - – aus dem Jahr 2024 bis längstens 31. März 2025
 bei sonstigem Anspruchsverlust vorzulegen. In begründeten Fällen, insbesondere wenn die erforderlichen Unterlagen und Nachweise aus sachlichen Gründen nicht rechtzeitig beigebracht werden können, kann diese Frist auf Antrag durch den/die Bundesminister/in für Soziales, Gesundheit, Pflege und Konsumentenschutz unter Angabe einer neuen Frist verlängert werden.
 
+## § 787
+<!-- {"label":"§ 787","id":"NOR40254577","since":"2023-07-20","amended_by":"BGBl. I Nr. 82/2023"} -->
+
+**Schlussbestimmung zu Art. 3 des Bundesgesetzes BGBl. I Nr. 82/2023**
+§ 787. § 31a Abs. 4 Z 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2023 tritt mit 30. Juni 2023 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
 
