@@ -396,11 +396,12 @@ Besondere Ermächtigungen in den Verwaltungsvorschriften bleiben unberührt. § 
 (2) Die Ladung kann auch die Androhung enthalten, daß das Strafverfahren, wenn der Beschuldigte der Ladung ungerechtfertigt keine Folge leistet, ohne seine Anhörung durchgeführt werden kann. Diese Rechtsfolge kann nur eintreten, wenn sie in der Ladung angedroht und wenn die Ladung dem Beschuldigten zu eigenen Handen zugestellt worden ist.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12063127","since":"1991-02-01"} -->
+<!-- {"label":"§ 42","id":"NOR40254638","since":"2023-07-21","amended_by":"BGBl. I Nr. 88/2023"} -->
 
 § 42. (1) Die Aufforderung nach § 40 Abs. 2 hat zu enthalten:
 - 1. die deutliche Bezeichnung der dem Beschuldigten zur Last gelegten Tat sowie die in Betracht kommende Verwaltungsvorschrift;
 - 2. die Aufforderung, sich entweder binnen der gesetzten Frist schriftlich oder zu dem zur Vernehmung bestimmten Zeitpunkt mündlich zu rechtfertigen und die der Verteidigung dienlichen Tatsachen und Beweismittel der Behörde bekanntzugeben, widrigenfalls die Behörde das Strafverfahren ohne seine Anhörung durchführen werde.
+In der Aufforderung (Z 2) kann es dem Beschuldigten auch freigestellt werden, nach seiner Wahl entweder persönlich zur Vernehmung zu erscheinen oder sich unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung vernehmen zu lassen.
 (2) Diese Aufforderung ist zu eigenen Handen zuzustellen.
 
 ## § 43
@@ -727,7 +728,7 @@ Anstatt die Einstellung zu verfügen, kann die Behörde dem Beschuldigten im Fal
 (4) § 34a in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2018 dient der Umsetzung der Richtlinie 2016/343/EU über die Stärkung bestimmter Aspekte der Unschuldsvermutung und des Rechts auf Anwesenheit in der Verhandlung in Strafverfahren, ABl. Nr. L 65 vom 11.3.2016 S. 1.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40206178","since":"2018-08-15","amended_by":"BGBl. I Nr. 58/2018"} -->
+<!-- {"label":"§ 69","id":"NOR40254639","since":"2023-07-21","amended_by":"BGBl. I Nr. 88/2023"} -->
 
 **Inkrafttreten**
 § 69. (1) § 50 Abs. 1 in der Fassung des Bundesgesetzes BGBl. Nr. 867/1992 tritt mit 1. Jänner 1993 in Kraft.
@@ -757,7 +758,8 @@ Anstatt die Einstellung zu verfügen, kann die Behörde dem Beschuldigten im Fal
 - 1. § 24, § 32a samt Überschrift, die Überschrift vor § 33, § 33 Abs. 2 und 3, die Überschrift vor § 34, § 34a samt Überschrift, § 36 Abs. 1, 3 und 4, § 36a samt Überschrift, § 40 Abs. 2, § 43 Abs. 4, § 44 Abs. 1, § 44b, § 46 Abs. 1a und 2, § 53c Abs. 5, § 64 Abs. 3, die Änderungen der Paragraphenbezeichnungen der §§ 66a, 66b und 67, der Entfall des § 68 sowie § 68 (neu) samt Überschrift treten mit Ablauf des Tages der Kundmachung in Kraft.
 - 2. § 5 Abs. 1a, § 14 Abs. 1, § 26 Abs. 3, § 27 Abs. 2a Z 1 und Abs. 3, § 30 Abs. 3 erster Satz, § 31 Abs. 3 Z 3, § 32 Abs. 2, § 33a samt Überschrift, die Überschrift zum 2. Abschnitt des II. Teiles, § 34b samt Überschrift, § 37a Abs. 1, Abs. 3 erster Satz und Abs. 4, § 39 Abs. 2 erster Satz, § 39a samt Überschrift, § 41 Abs. 2, § 44 Abs. 3 Z 1, § 45 Abs. 1 Z 6 und 7, die Überschrift vor den §§ 47 bis 49, § 47 Abs. 1 und Abs. 2, § 49 Abs. 2 und Abs. 3, § 49a Abs. 1, Abs. 2, Abs. 6 letzter Satz und Abs. 10, § 50 Abs. 1, Abs. 3, Abs. 6 letzter Satz, Abs. 7a und Abs. 9, § 52a Abs. 2 letzter Satz, § 53b Abs. 3, § 53c Abs. 6, § 53d Abs. 2, § 53e Abs. 2, § 54 Abs. 3, § 54a Abs. 3 und Abs. 4, § 54b Abs. 1b und Abs. 3 erster Satz, § 54d Abs. 2, § 55 Abs. 2 und § 64 Abs. 5 treten mit 1. Jänner 2019 in Kraft. Zugleich treten § 27 Abs. 4, § 36 Abs. 2 erster Satz, § 37a Abs. 3 letzter Satz und § 53b Abs. 2 dritter Satz außer Kraft.
 - 3. Verordnungen auf Grund der §§ 47 Abs. 2, 49a Abs. 1 und 50 Abs. 1 können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen jedoch frühestens mit dem 1. Jänner 2019 in Kraft gesetzt werden. Verordnungen, die auf Grund der §§ 47 Abs. 2 und 49a Abs. 1 in der bis zum Ablauf des 31. Dezember 2018 geltenden Fassung erlassen wurden, bleiben bis zur Erlassung von Verordnungen auf Grund der §§ 47 Abs. 2 und 49a Abs. 1 weiter in Kraft.
-(20) § 38 und § 59 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018, treten mit 1. August 2018 in Kraft.
+(21) § 38 und § 59 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018, treten mit 1. August 2018 in Kraft.
+(22) § 42 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2023 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft.
 
 ## § 70
 <!-- {"label":"§ 70","id":"NOR40206172","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->

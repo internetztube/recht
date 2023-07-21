@@ -231,7 +231,7 @@ Partei im Sinne des § 21 Abs. 1 Z 2 ist.
 (2) Soweit sie dies nicht bereits bei Vorlage von Akten an das Verwaltungsgericht getan haben, können die Behörden anlässlich der Vorlage von Akten durch das Verwaltungsgericht an den Verwaltungsgerichtshof verlangen, dass bestimmte Akten oder Aktenbestandteile im öffentlichen Interesse von der Akteneinsicht ausgenommen werden. Hält der Berichter das Verlangen für zu weitgehend, hat er die Behörde über seine Bedenken zu hören und allenfalls einen Beschluss des Senates einzuholen. In Aktenbestandteile, die im Verwaltungsverfahren von der Akteneinsicht ausgenommen waren, darf Akteneinsicht jedoch nicht gewährt werden. Die Behörde hat die in Betracht kommenden Aktenbestandteile anlässlich der Vorlage der Akten zu bezeichnen.
 
 ## § 25a
-<!-- {"label":"§ 25a","id":"NOR40189077","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
+<!-- {"label":"§ 25a","id":"NOR40254651","since":"2023-07-21","amended_by":"BGBl. I Nr. 88/2023"} -->
 
 **Revision**
 § 25a. (1) Das Verwaltungsgericht hat im Spruch seines Erkenntnisses oder Beschlusses auszusprechen, ob die Revision gemäß Art. 133 Abs. 4 B-VG zulässig ist. Der Ausspruch ist kurz zu begründen.
@@ -244,7 +244,7 @@ Partei im Sinne des § 21 Abs. 1 Z 2 ist.
 - 1. eine Geldstrafe von bis zu 750 Euro und keine Freiheitsstrafe verhängt werden durfte und
 - 2. im Erkenntnis eine Geldstrafe von bis zu 400 Euro verhängt wurde,
 ist eine Revision wegen Verletzung in Rechten (Art. 133 Abs. 6 Z 1 B-VG) nicht zulässig.
-(4a) Die Revision ist nicht mehr zulässig, wenn nach Verkündung oder Zustellung des Erkenntnisses oder Beschlusses ausdrücklich auf die Revision verzichtet wurde. Der Verzicht ist dem Verwaltungsgericht schriftlich bekanntzugeben oder zu Protokoll zu erklären. Wurde der Verzicht nicht von einem berufsmäßigen Parteienvertreter oder im Beisein eines solchen abgegeben, so kann er binnen drei Tagen schriftlich oder zur Niederschrift widerrufen werden. Ein Verzicht ist nur zulässig, wenn die Partei zuvor über die Folgen des Verzichts belehrt wurde. Wurde das Erkenntnis des Verwaltungsgerichts mündlich verkündet (§ 29 Abs. 2 VwGVG), ist eine Revision nur nach einem Antrag auf Ausfertigung des Erkenntnisses gemäß § 29 Abs. 4 VwGVG durch mindestens einen der hiezu Berechtigten zulässig.
+(4a) Die Revision ist nicht mehr zulässig, wenn nach Verkündung oder Zustellung des Erkenntnisses oder Beschlusses ausdrücklich auf die Revision verzichtet wurde. Der Verzicht ist dem Verwaltungsgericht schriftlich bekanntzugeben oder zu Protokoll zu erklären. Wurde der Verzicht nicht von einem berufsmäßigen Parteienvertreter oder im Beisein eines solchen abgegeben, so kann er binnen drei Tagen schriftlich oder zur Niederschrift widerrufen werden. Ein Verzicht ist nur zulässig, wenn die Partei zuvor über die Folgen des Verzichts belehrt wurde. Wurde das Erkenntnis des Verwaltungsgerichts mündlich verkündet (§ 29 Abs. 2 des Verwaltungsgerichtsverfahrensgesetzes – VwGVG, BGBl. I Nr. 33/2013), ist eine Revision nur nach einem Antrag auf Ausfertigung des Erkenntnisses gemäß § 29 Abs. 4 VwGVG durch mindestens einen der hiezu Berechtigten zulässig.
 (5) Die Revision ist beim Verwaltungsgericht einzubringen.
 
 ## § 26
@@ -295,7 +295,7 @@ ist eine Revision wegen Verletzung in Rechten (Art. 133 Abs. 6 Z 1 B-VG) nicht z
 (5) Auf die Beschlüsse der Verwaltungsgerichte sind die für ihre Erkenntnisse geltenden Bestimmungen dieses Paragraphen sinngemäß anzuwenden.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR40235323","since":"2021-07-01","amended_by":"BGBl. I Nr. 109/2021"} -->
+<!-- {"label":"§ 30a","id":"NOR40254652","since":"2023-07-21","amended_by":"BGBl. I Nr. 88/2023"} -->
 
 **Vorentscheidung durch das Verwaltungsgericht**
 § 30a. (1) Revisionen, die sich wegen Versäumung der Einbringungsfrist oder wegen Unzuständigkeit des Verwaltungsgerichtshofes nicht zur Behandlung eignen oder denen die Einwendung der entschiedenen Sache oder der Mangel der Berechtigung zu ihrer Erhebung entgegensteht, sind ohne weiteres Verfahren mit Beschluss zurückzuweisen.
@@ -305,23 +305,24 @@ ist eine Revision wegen Verletzung in Rechten (Art. 133 Abs. 6 Z 1 B-VG) nicht z
 (5) Im Fall des § 29 hat das Verwaltungsgericht eine Ausfertigung der Revision samt Beilagen auch dem zuständigen Bundesminister bzw. der Landesregierung mit der Mitteilung zuzustellen, dass es ihm bzw. ihr freisteht, binnen einer mit höchstens acht Wochen festzusetzenden Frist eine Revisionsbeantwortung einzubringen.
 (6) Nach Ablauf der Fristen gemäß Abs. 4 und 5 hat das Verwaltungsgericht den anderen Parteien Ausfertigungen der eingelangten Revisionsbeantwortungen samt Beilagen zuzustellen und dem Verwaltungsgerichtshof die Revision und die Revisionsbeantwortungen samt Beilagen unter Anschluss der Akten des Verfahrens vorzulegen. Gleichzeitig hat das Verwaltungsgericht den Parteien eine Mitteilung über die Vorlage der Revision an den Verwaltungsgerichtshof zuzustellen; diese Mitteilung hat den Hinweis zu enthalten, dass Schriftsätze ab Vorlage der Revision an den Verwaltungsgerichtshof unmittelbar bei diesem einzubringen sind.
 (7) Hat das Verwaltungsgericht in seinem Erkenntnis oder Beschluss ausgesprochen, dass die Revision nicht gemäß Art. 133 Abs. 4 B-VG zulässig ist, sind die Abs. 1 bis 6 nicht anzuwenden. Das Verwaltungsgericht hat den anderen Parteien sowie im Fall des § 29 dem zuständigen Bundesminister bzw. der Landesregierung eine Ausfertigung der außerordentlichen Revision samt Beilagen zuzustellen und dem Verwaltungsgerichtshof die außerordentliche Revision samt Beilagen unter Anschluss der Akten des Verfahrens vorzulegen. Gleichzeitig hat das Verwaltungsgericht den Parteien eine Mitteilung über die Vorlage der Revision an den Verwaltungsgerichtshof zuzustellen; diese Mitteilung hat den Hinweis zu enthalten, dass Schriftsätze ab Vorlage der außerordentlichen Revision an den Verwaltungsgerichtshof unmittelbar bei diesem einzubringen sind.
-(8) Auf Fristsetzungsanträge sind die Abs. 1 und 2 sinngemäß anzuwenden. Das Verwaltungsgericht hat dem Verwaltungsgerichtshof den Fristsetzungsantrag unter Anschluss der Akten des Verfahrens vorzulegen. Gleichzeitig hat das Verwaltungsgericht den Parteien eine Mitteilung über die Vorlage der Revision an den Verwaltungsgerichtshof zuzustellen; diese Mitteilung hat den Hinweis zu enthalten, dass Schriftsätze ab Vorlage des Fristsetzungsantrages an den Verwaltungsgerichtshof unmittelbar bei diesem einzubringen sind.
+(8) Auf Fristsetzungsanträge sind die Abs. 1 und 2 sinngemäß anzuwenden. Das Verwaltungsgericht hat dem Verwaltungsgerichtshof den Fristsetzungsantrag unter Anschluss der Akten des Verfahrens vorzulegen. Gleichzeitig hat das Verwaltungsgericht den Parteien eine Mitteilung über die Vorlage des Fristsetzungsantrages an den Verwaltungsgerichtshof zuzustellen; diese Mitteilung hat den Hinweis zu enthalten, dass Schriftsätze ab Vorlage des Fristsetzungsantrages an den Verwaltungsgerichtshof unmittelbar bei diesem einzubringen sind.
 (9) Auf Anträge auf Wiederaufnahme des Verfahrens und auf Wiedereinsetzung in den vorigen Stand sind die Abs. 1 und 2 sinngemäß anzuwenden.
 (10) Hat das Verwaltungsgericht Verfahrensschritte gemäß den Abs. 2 und 4 bis 7 nicht oder nicht vollständig vorgenommen, kann der Verwaltungsgerichtshof dem Verwaltungsgericht die Revision samt Beilagen unter Anschluss der Akten des Verfahrens mit dem Auftrag zurückstellen, diese Verfahrensschritte binnen einer ihm zu setzenden kurzen Frist nachzuholen. Der Verwaltungsgerichtshof kann diese Verfahrensschritte auch selbst vornehmen, wenn dies im Interesse der Zweckmäßigkeit, Raschheit, Einfachheit und Kostenersparnis gelegen ist.
 
 ## § 30b
-<!-- {"label":"§ 30b","id":"NOR40235324","since":"2021-07-01","amended_by":"BGBl. I Nr. 109/2021"} -->
+<!-- {"label":"§ 30b","id":"NOR40254653","since":"2023-07-21","amended_by":"BGBl. I Nr. 88/2023"} -->
 
 **Vorlageantrag**
 § 30b. (1) Soweit das Verwaltungsgericht die Revision bzw. den Fristsetzungsantrag als unzulässig zurückweist, kann jede Partei binnen zwei Wochen nach Zustellung des Beschlusses beim Verwaltungsgericht den Antrag stellen, dass die Revision bzw. der Fristsetzungsantrag dem Verwaltungsgerichtshof zur Entscheidung vorgelegt wird (Vorlageantrag).
-(2) Das Verwaltungsgericht hat dem Verwaltungsgerichtshof den Vorlageantrag und die Revision bzw. den Fristsetzungsantrag unter Anschluss der Akten des Verfahrens vorzulegen. Gleichzeitig hat das Verwaltungsgericht den Parteien eine Mitteilung über die Vorlage der Revision an den Verwaltungsgerichtshof zuzustellen; diese Mitteilung hat den Hinweis zu enthalten, dass Schriftsätze ab Vorlage der Revision bzw. des Fristsetzungsantrages an den Verwaltungsgerichtshof unmittelbar bei diesem einzubringen sind.
+(2) Das Verwaltungsgericht hat dem Verwaltungsgerichtshof den Vorlageantrag und die Revision bzw. den Fristsetzungsantrag unter Anschluss der Akten des Verfahrens vorzulegen. Gleichzeitig hat das Verwaltungsgericht den Parteien eine Mitteilung über die Vorlage der Revision bzw. des Fristsetzungsantrages an den Verwaltungsgerichtshof zuzustellen; diese Mitteilung hat den Hinweis zu enthalten, dass Schriftsätze ab Vorlage der Revision bzw. des Fristsetzungsantrages an den Verwaltungsgerichtshof unmittelbar bei diesem einzubringen sind.
 (3) Verspätete und unzulässige Vorlageanträge sind vom Verwaltungsgericht mit Beschluss zurückzuweisen.
 
 ## § 30c
-<!-- {"label":"§ 30c","id":"NOR40228880","since":"2021-07-01","amended_by":"BGBl. I Nr. 2/2021"} -->
+<!-- {"label":"§ 30c","id":"NOR40254654","since":"2023-07-21","amended_by":"BGBl. I Nr. 88/2023"} -->
 
-**Aktenvorlage**
-§ 30c. Das Verwaltungsgericht kann Vorlageanträge, Revisionen und Revisionsbeantwortungen samt Beilagen, Fristsetzungsanträge und Akten des Verfahrens im Original, als Ausdruck von elektronischen Dokumenten oder als Kopie vorlegen. Der Verwaltungsgerichtshof kann auch die Vorlage im Original oder eine Einsicht ins Original anordnen. Die Vorlage kann auch im elektronischen Weg erfolgen.
+**Aktenvorlage und -rückstellung**
+§ 30c. (1) Das Verwaltungsgericht kann Vorlageanträge, Revisionen und Revisionsbeantwortungen samt Beilagen, Fristsetzungsanträge und Akten des Verfahrens im Original, als Ausdruck von elektronischen Dokumenten oder als Kopie vorlegen. Der Verwaltungsgerichtshof kann auch die Vorlage im Original oder eine Einsicht ins Original anordnen. Die Vorlage kann auch im elektronischen Weg erfolgen.
+(2) Die vom Verwaltungsgericht vorgelegten Akten des Verfahrens sowie die vom Verwaltungsgerichtshof angeforderten Akten von Gerichten und Verwaltungsbehörden sind nach Abschluss des Verfahrens des Verwaltungsgerichtshofes zurückzustellen. Wurden diese Akten elektronisch übermittelt, sind die diesbezüglichen Daten vom Verwaltungsgerichtshof nach Abschluss seines Verfahrens zu löschen.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40205002","since":"2018-08-01","amended_by":"BGBl. I Nr. 58/2018"} -->
@@ -503,10 +504,10 @@ Es dürfen nur solche Handlungen vorgenommen oder Anordnungen und Entscheidungen
 (9) Die Abs. 2 bis 8 sind auf Beschlüsse sinngemäß anzuwenden.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40148080","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 44","id":"NOR40254655","since":"2023-07-21","amended_by":"BGBl. I Nr. 88/2023"} -->
 
 § 44. (1) Im Fall des § 29 ist eine schriftliche Ausfertigung des Erkenntnisses oder Beschlusses auch dem zuständigen Bundesminister bzw. der Landesregierung zuzustellen.
-(2) Hat ein Verwaltungsgericht dem Verwaltungsgerichtshof gemäß § 34 Abs. 3 des Verwaltungsgerichtsverfahrensgesetzes – VwGVG, BGBl. I Nr. 33/2013, die Aussetzung eines Verfahrens mitgeteilt, ist eine Ausfertigung des Erkenntnisses oder Beschlusses in der vom Verwaltungsgericht bezeichneten Rechtssache auch dem Verwaltungsgericht zuzustellen.
+(2) Hat ein Verwaltungsgericht dem Verwaltungsgerichtshof gemäß § 34 Abs. 3 VwGVG die Aussetzung eines Verfahrens mitgeteilt, ist eine Ausfertigung des Erkenntnisses oder Beschlusses in der vom Verwaltungsgericht bezeichneten Rechtssache auch dem Verwaltungsgericht zuzustellen.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40228876","since":"2021-07-01","amended_by":"BGBl. I Nr. 2/2021"} -->
@@ -539,7 +540,7 @@ beim Verwaltungsgericht zu stellen. Die versäumte Handlung ist gleichzeitig nac
 (6) Gegen die Versäumung der Frist zur Stellung des Wiedereinsetzungsantrages findet keine Wiedereinsetzung statt.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40148083","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 47","id":"NOR40254656","since":"2023-07-21","amended_by":"BGBl. I Nr. 88/2023"} -->
 
 **Aufwandersatz**
 § 47. (1) Die Parteien im Verfahren vor dem Verwaltungsgerichtshof haben einen Anspruch auf Aufwandersatz nach Maßgabe der §§ 47 bis 59.
@@ -547,7 +548,7 @@ beim Verwaltungsgericht zu stellen. Die versäumte Handlung ist gleichzeitig nac
 - 1. der Revisionswerber im Fall der Aufhebung des angefochtenen Erkenntnisses oder Beschlusses oder der Entscheidung in der Sache selbst;
 - 2. der Rechtsträger im Sinne des Abs. 5 im Fall der Abweisung der Revision.
 (3) Mitbeteiligte haben einen Anspruch auf Aufwandersatz im Fall der Abweisung der Revision.
-(4) In den Fällen des Art. 133 Abs. 6 Z 2 bis 4 und Abs. 8 B-VG haben der Revisionswerber und der Rechtsträger im Sinne des Abs. 5 keinen Anspruch auf Aufwandersatz.
+(4) In den Fällen des Art. 133 Abs. 6 Z 2 und 3 und Abs. 8 B-VG haben der Revisionswerber und der Rechtsträger im Sinne des Abs. 5 keinen Anspruch auf Aufwandersatz.
 (5) Der dem Revisionswerber zu leistende Aufwandersatz ist von jenem Rechtsträger zu tragen, in dessen Namen die Behörde in dem dem Verfahren vor dem Verwaltungsgericht vorangegangenen Verwaltungsverfahren gehandelt hat. Diesem Rechtsträger fließt auch der Aufwandersatz zu, der auf Grund dieses Bundesgesetzes vom Revisionswerber zu leisten ist.
 
 ## § 48
@@ -788,7 +789,7 @@ fassen.
 § 78. Mit der Vollziehung des § 24a ist, soweit darin nicht anderes bestimmt ist, der Bundesminister für Finanzen betraut, mit der Vollziehung der sonstigen Bestimmungen dieses Bundesgesetzes, soweit in den §§ 49 und 54 bis 56 nicht anderes bestimmt ist, die Bundesregierung.
 
 ## § 79
-<!-- {"label":"§ 79","id":"NOR40235327","since":"2021-07-01","amended_by":"BGBl. I Nr. 109/2021"} -->
+<!-- {"label":"§ 79","id":"NOR40254657","since":"2023-07-21","amended_by":"BGBl. I Nr. 88/2023"} -->
 
 **Inkrafttreten**
 § 79. (1) § 24 Abs. 1 und Abs. 2 bis 4, § 34 Abs. 2 und 4, § 36 Abs. 2 dritter Satz, § 39 Abs. 2 Z 6, § 43 Abs. 8 sowie die Absatzbezeichnung des Abs. 9, § 48 Abs. 1 Z 1, § 49 Abs. 1, die Änderung in § 55 Abs. 1, § 55 Abs. 4, die Absatzänderung in § 58 und § 58 Abs. 2 und § 72 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1997 treten mit 1. September 1997 in Kraft. § 33a samt Überschrift in der Fassung des genannten Bundesgesetzes tritt mit 1. Jänner 1998 in Kraft.
@@ -831,6 +832,7 @@ Soweit durch das Verwaltungsgerichtsbarkeits-Übergangsgesetz – VwGbk-ÜG, BGB
 - 1. § 79 Abs. 22 Z 1 und 2 mit 6. Jänner 2021;
 - 2. das Inhaltsverzeichnis und § 15 Abs. 4 bis 8 mit 1. Juli 2021 (§ 15 Abs. 4 bis 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2021 tritt nicht in Kraft);
 - 3. § 24 Abs. 1 zweiter Satz, § 30a Abs. 6 bis 8, § 30b Abs. 2 und § 46 Abs. 3 erster Satz mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 109/2021.
+(25) Der Eintrag im Inhaltsverzeichnis zu § 30c, § 25a Abs. 4a, § 30a Abs. 8, § 30b Abs. 2, § 30c samt Überschrift, § 44 Abs. 2 und § 47 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2023 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft.
 
 ## § 80
 <!-- {"label":"§ 80","id":"NOR40148113","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->

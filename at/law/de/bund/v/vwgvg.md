@@ -104,7 +104,7 @@ language_status: "official"
 (10) Der Aufwand ist von jenem Rechtsträger zu tragen, in dessen Namen das Verwaltungsgericht in der Angelegenheit handelt.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40196845","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 9","id":"NOR40254641","since":"2023-07-21","amended_by":"BGBl. I Nr. 88/2023"} -->
 
 **Inhalt der Beschwerde**
 § 9. (1) Die Beschwerde hat zu enthalten:
@@ -118,7 +118,7 @@ language_status: "official"
 - 2. in den Fällen des Art. 130 Abs. 1 Z 2 B-VG jene Behörde, der die Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt zuzurechnen ist,
 - 3. in den Fällen des Art. 130 Abs. 1 Z 3 B-VG jene Behörde, die den Bescheid nicht erlassen hat, und
 - 4. in den Fällen des Art. 130 Abs. 2 Z 1 B-VG jene Behörde, die das Verhalten gesetzt hat.
-(3) Soweit bei Beschwerden gegen Bescheide gemäß Art. 130 Abs. 1 Z 1 B-VG eine Verletzung des Beschwerdeführers in Rechten nicht in Betracht kommt, tritt an die Stelle der Gründe, auf die sich die Behauptung der Rechtswidrigkeit stützt, die Erklärung über den Umfang der Anfechtung.
+(Anm.: Abs. 3 aufgehoben durch Art. 3 Z 3, BGBl. I Nr. 88/2023)
 (4) Bei Beschwerden gegen die Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt gemäß Art. 130 Abs. 1 Z 2 B-VG tritt an die Stelle der Bezeichnung der belangten Behörde, soweit dies zumutbar ist, eine Angabe darüber, welches Organ die Maßnahme gesetzt hat.
 (5) Bei Beschwerden wegen Verletzung der Entscheidungspflicht gemäß Art. 130 Abs. 1 Z 3 B-VG entfallen die Angaben nach Abs. 1 Z 1 bis 3 und 5. Als belangte Behörde ist die Behörde zu bezeichnen, deren Entscheidung in der Rechtssache begehrt wurde. Ferner ist glaubhaft zu machen, dass die Frist zur Erhebung der Säumnisbeschwerde gemäß § 8 Abs. 1 abgelaufen ist.
 
@@ -241,7 +241,7 @@ belangte Behörde ist.
 (5) Das Verwaltungsgericht kann von der Durchführung (Fortsetzung) einer Verhandlung absehen, wenn die Parteien ausdrücklich darauf verzichten. Ein solcher Verzicht kann bis zum Beginn der (fortgesetzten) Verhandlung erklärt werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40205674","since":"2018-09-01","amended_by":"BGBl. I Nr. 57/2018"} -->
+<!-- {"label":"§ 25","id":"NOR40254642","since":"2023-07-21","amended_by":"BGBl. I Nr. 88/2023"} -->
 
 **Öffentlichkeit der Verhandlung und Beweisaufnahme**
 § 25. (1) Die Öffentlichkeit darf von der Verhandlung nur so weit ausgeschlossen werden, als dies aus Gründen der Sittlichkeit, der öffentlichen Ordnung oder der nationalen Sicherheit, der Wahrung von Geschäfts- und Betriebsgeheimnissen sowie im Interesse des Schutzes Jugendlicher oder des Privatlebens einer Partei, eines Opfers, eines Zeugen oder eines Dritten geboten ist.
@@ -251,10 +251,19 @@ belangte Behörde ist.
 (5) Der Verhandlungsleiter eröffnet und leitet die Verhandlung und handhabt die Sitzungspolizei. Der Verhandlungsleiter hat von Amts wegen für die vollständige Erörterung der Rechtssache zu sorgen. Ist durch Bundes- oder Landesgesetz bestimmt, dass das Verwaltungsgericht durch den Senat entscheidet, sind auch die sonstigen Mitglieder des Senates befugt, Fragen zu stellen. Über Einwendungen gegen Anordnungen, die das Verfahren betreffen, sowie über Anträge, die im Laufe des Verfahrens gestellt werden, entscheidet das Verwaltungsgericht durch verfahrensleitenden Beschluss.
 (6) In der Verhandlung sind die zur Entscheidung der Rechtssache erforderlichen Beweise aufzunehmen.
 (6a) Eine Verlesung von Aktenstücken kann unterbleiben, wenn diese Aktenstücke von der Partei, die die Verlesung verlangt, selbst stammen oder wenn es sich um Aktenstücke handelt, die der die Verlesung begehrenden Partei nachweislich zugestellt wurden.
-(6b) Das Verwaltungsgericht kann nach Maßgabe der technischen Möglichkeiten eine Vernehmung unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung durchführen, es sei denn, das persönliche Erscheinen vor dem Gericht ist unter Berücksichtigung der Verfahrensökonomie zweckmäßiger oder aus besonderen Gründen erforderlich.
+(Anm.: Abs. 6b aufgehoben durch Art. 3 Z 4, BGBl. I Nr. 88/2023)
 (6c) Niederschriften bedürfen nicht der Unterschrift der Zeugen.
 (7) Das Erkenntnis kann nur von denjenigen Mitgliedern des Verwaltungsgerichtes gefällt werden, die an der Verhandlung teilgenommen haben. Ändert sich die Zusammensetzung des Senates oder wurde die Rechtssache einem anderen Richter zugewiesen, ist die Verhandlung zu wiederholen. Bei Fällung des Erkenntnisses ist nur auf das Rücksicht zu nehmen, was in dieser Verhandlung vorgekommen ist.
 (8) Die Beratung und Abstimmung der Senate ist nicht öffentlich.
+
+## § 25a
+<!-- {"label":"§ 25a","id":"NOR40254648","since":"2023-07-21","amended_by":"BGBl. I Nr. 88/2023"} -->
+
+**Verhandlung unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung**
+§ 25a. (1) Soweit durch Bundes- oder Landesgesetz nicht anderes bestimmt ist und weder Art. 6 Abs. 1 der Konvention zum Schutze der Menschenrechte und Grundfreiheiten noch Art. 47 der Charta der Grundrechte der Europäischen Union dem entgegenstehen, kann das Verwaltungsgericht die Verhandlung, allenfalls auch nur teilweise, unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung durchführen, es sei denn, das persönliche Erscheinen aller beizuziehenden Personen vor dem Verwaltungsgericht ist unter Berücksichtigung der Verfahrensökonomie zweckmäßiger oder aus besonderen Gründen erforderlich.
+(2) Eine Vertretung gemäß § 10 AVG bei einer Teilnahme unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung ist nur zulässig, wenn nicht ausdrücklich die Teilnahme der Beteiligten oder ihrer gesetzlichen Vertreter selbst verlangt wird.
+(3) In der Ladung ist anzugeben, ob die beizuziehende Person persönlich zu erscheinen hat oder ob sie unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung teilzunehmen hat oder teilnehmen kann; es kann der beizuziehenden Person darin auch freigestellt werden, in welcher Form sie teilnimmt. Soll einem Beteiligten eine Teilnahme nur unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung möglich sein, so hat ihm das Verwaltungsgericht gleichzeitig eine angemessene Frist zu setzen, innerhalb derer der Beteiligte dagegen Widerspruch erheben kann; wird ein solcher Widerspruch rechtzeitig erhoben, kann der Beteiligte auch persönlich erscheinen. Die Ladung hat die erforderlichen Angaben zur Teilnahme an der Verhandlung unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung und die Angabe, ob die geladene Person selbst teilzunehmen hat oder ob die Entsendung eines Vertreters genügt und welche Folgen an ein Ausbleiben geknüpft sind, zu enthalten.
+(4) Niederschriften über Verhandlungen unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung bedürfen nur der Unterschrift des Verhandlungsleiters und der persönlich erschienenen Parteien.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40147939","since":"2014-01-01"} -->
@@ -270,10 +279,10 @@ belangte Behörde ist.
 (5) Die Abs. 1 bis 4 gelten auch für Beteiligte.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40196849","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 27","id":"NOR40254643","since":"2023-07-21","amended_by":"BGBl. I Nr. 88/2023"} -->
 
 **Prüfungsumfang**
-§ 27. Soweit das Verwaltungsgericht nicht Rechtswidrigkeit wegen Unzuständigkeit der Behörde gegeben findet, hat es den angefochtenen Bescheid und die angefochtene Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt auf Grund der Beschwerde (§ 9 Abs. 1 Z 3 und 4) oder auf Grund der Erklärung über den Umfang der Anfechtung (§ 9 Abs. 3) zu überprüfen.
+§ 27. Soweit das Verwaltungsgericht nicht Rechtswidrigkeit wegen Unzuständigkeit der Behörde gegeben findet, hat es den angefochtenen Bescheid und die angefochtene Ausübung unmittelbarer verwaltungsbehördlicher Befehls- und Zwangsgewalt auf Grund der Beschwerde (§ 9 Abs. 1 Z 3 und 4) zu überprüfen.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40196850","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
@@ -360,10 +369,10 @@ beim Verwaltungsgericht zu stellen. Die versäumte Handlung ist gleichzeitig nac
 (6) Gegen die Versäumung der Frist zur Stellung des Wiedereinsetzungsantrags findet keine Wiedereinsetzung statt.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40235312","since":"2021-07-01","amended_by":"BGBl. I Nr. 109/2021"} -->
+<!-- {"label":"§ 34","id":"NOR40254644","since":"2023-07-21","amended_by":"BGBl. I Nr. 88/2023"} -->
 
 **Entscheidungspflicht**
-§ 34. (1) Soweit durch Bundes- oder Landesgesetz nicht anderes bestimmt ist, ist das Verwaltungsgericht verpflichtet, über verfahrenseinleitende Anträge von Parteien und Beschwerden ohne unnötigen Aufschub, spätestens aber sechs Monate nach deren Einlangen zu entscheiden. Im Verfahren über Beschwerden gemäß Art. 130 Abs. 1 B-VG beginnt die Entscheidungsfrist mit dem Einlangen der vorgelegten Beschwerde und in den Fällen des § 28 Abs. 7 mit Ablauf der vom Verwaltungsgericht gesetzten Frist. Soweit sich in verbundenen Verfahren (§ 39 Abs. 2a AVG) aus den anzuwendenden Rechtsvorschriften unterschiedliche Entscheidungsfristen ergeben, ist die zuletzt ablaufende maßgeblich.
+§ 34. (1) Soweit durch Bundes- oder Landesgesetz nicht anderes bestimmt ist, ist das Verwaltungsgericht verpflichtet, über verfahrenseinleitende Anträge von Parteien und Beschwerden ohne unnötigen Aufschub, spätestens aber sechs Monate nach deren Einlangen zu entscheiden. Im Verfahren über Beschwerden gemäß Art. 130 Abs. 1 B-VG beginnt die Entscheidungsfrist mit dem Einlangen der vorgelegten Beschwerde und in den Fällen des § 28 Abs. 7 mit Ablauf der vom Verwaltungsgericht gesetzten Frist. Soweit sich in verbundenen Verfahren (§ 39 Abs. 2b AVG) aus den anzuwendenden Rechtsvorschriften unterschiedliche Entscheidungsfristen ergeben, ist die zuletzt ablaufende maßgeblich.
 (2) In die Frist werden nicht eingerechnet:
 - 1. die Zeit, während deren das Verfahren bis zur rechtskräftigen Entscheidung einer Vorfrage ausgesetzt ist;
 - 2. die Zeit eines Verfahrens vor dem Verwaltungsgerichtshof, vor dem Verfassungsgerichtshof oder vor dem Gerichtshof der Europäischen Union.
@@ -434,11 +443,11 @@ Gleichzeitig hat das Verwaltungsgericht dem Verwaltungsgerichtshof das Aussetzen
 § 39. Der Beschuldigte kann während einer Anhaltung einen Beschwerdeverzicht (§ 7 Abs. 2) nicht wirksam abgeben.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR40189046","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
+<!-- {"label":"§ 40","id":"NOR40254645","since":"2023-07-21","amended_by":"BGBl. I Nr. 88/2023"} -->
 
 **Verfahrenshilfeverteidiger**
 § 40. (1) Ist ein Beschuldigter außerstande, die Kosten der Verteidigung ohne Beeinträchtigung des notwendigen Unterhalts zu bestreiten, so hat das Verwaltungsgericht auf Antrag des Beschuldigten zu beschließen, dass diesem ein Verteidiger beigegeben wird, dessen Kosten der Beschuldigte nicht zu tragen hat, soweit dies im Interesse der Rechtspflege, vor allem im Interesse einer zweckentsprechenden Verteidigung, erforderlich und auf Grund des Art. 6 Abs. 1 und Abs. 3 lit. c der Konvention zum Schutze der Menschenrechte und Grundfreiheiten oder des Art. 47 der Charta der Grundrechte der Europäischen Union geboten ist.
-(2) § 8a Abs. 3 bis 10 ist sinngemäß anzuwenden, § 8 Abs. 3 mit der Maßgabe, dass der Antrag auch mündlich gestellt werden kann.
+(2) § 8a Abs. 3 bis 10 ist sinngemäß anzuwenden, § 8a Abs. 3 mit der Maßgabe, dass der Antrag auch mündlich gestellt werden kann.
 
 ## § 41
 <!-- {"label":"§ 41","id":"NOR40147954","since":"2014-01-01"} -->
@@ -484,13 +493,13 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Beschwer
 (3) Zu Beginn der Verhandlung ist der Gegenstand der Verhandlung zu bezeichnen und der bisherige Gang des Verfahrens zusammenzufassen. Sodann ist den Parteien Gelegenheit zu geben, sich zu äußern.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40189049","since":"2017-01-01","amended_by":"BGBl. I Nr. 24/2017"} -->
+<!-- {"label":"§ 46","id":"NOR40254646","since":"2023-07-21","amended_by":"BGBl. I Nr. 88/2023"} -->
 
 **Beweisaufnahme**
 § 46. (1) Das Verwaltungsgericht hat die zur Entscheidung der Rechtssache erforderlichen Beweise aufzunehmen.
 (2) Außer dem Verhandlungsleiter sind die Parteien und ihre Vertreter, insbesondere der Beschuldigte, im Verfahren vor dem Senat auch die sonstigen Mitglieder berechtigt, an jede Person, die vernommen wird, Fragen zu stellen. Der Verhandlungsleiter erteilt ihnen hiezu das Wort. Er kann Fragen, die nicht der Aufklärung des Sachverhaltes dienen, zurückweisen.
 (3) Niederschriften über die Vernehmung des Beschuldigten oder von Zeugen sowie die Gutachten der Sachverständigen dürfen nur verlesen werden, wenn
-- 1. die Vernommenen in der Zwischenzeit gestorben sind, ihr Aufenthalt unbekannt ist oder ihr persönliches Erscheinen wegen ihres Alters, wegen Krankheit oder Behinderung oder wegen entfernten Aufenthaltes oder aus anderen erheblichen Gründen nicht verlangt werden kann oder
+- 1. die Vernommenen in der Zwischenzeit gestorben sind, ihr Aufenthalt unbekannt ist oder ihr persönliches Erscheinen wegen ihres Alters, wegen Krankheit oder Behinderung oder wegen entfernten Aufenthaltes oder aus anderen erheblichen Gründen nicht verlangt werden kann und ihnen, sofern es sich um im Inland aufhältige Personen handelt, eine Teilnahme an der Verhandlung unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung nicht zumutbar ist oder
 - 2. die in der mündlichen Verhandlung Vernommenen in wesentlichen Punkten von ihren früheren Aussagen abweichen oder
 - 3. Zeugen, ohne dazu berechtigt zu sein, oder Beschuldigte die Aussage verweigern oder
 - 4. alle anwesenden Parteien zustimmen.
@@ -511,6 +520,15 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Beschwer
 **Unmittelbarkeit des Verfahrens**
 § 48. (1) Wenn eine Verhandlung durchgeführt wurde, dann ist bei der Fällung des Erkenntnisses nur auf das Rücksicht zu nehmen, was in dieser Verhandlung vorgekommen ist. Auf Aktenstücke ist nur insoweit Rücksicht zu nehmen, als sie bei der Verhandlung verlesen wurden, es sei denn, der Beschuldigte hätte darauf verzichtet, oder als es sich um Beweiserhebungen handelt, deren Erörterung infolge des Verzichts auf eine fortgesetzte Verhandlung gemäß § 44 Abs. 5 entfallen ist.
 (2) Eine Verlesung von Aktenstücken kann unterbleiben, wenn diese Aktenstücke von der Partei, die die Verlesung verlangt, selbst stammen oder wenn es sich um Aktenstücke handelt, die der die Verlesung begehrenden Partei nachweislich zugestellt wurden.
+
+## § 48a
+<!-- {"label":"§ 48a","id":"NOR40254649","since":"2023-07-21","amended_by":"BGBl. I Nr. 88/2023"} -->
+
+**Verhandlung unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung**
+§ 48a. (1) § 25a ist mit folgenden Maßgaben anzuwenden:
+- 1. In der Ladung darf nur dann angeordnet werden, dass der Beschuldigte unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung teilzunehmen hat, wenn er auf das persönliche Erscheinen verzichtet hat.
+- 2. Zeugen und Beteiligte, die vernommen werden sollen, sind möglichst persönlich vorzuladen, es sei denn, der Beschuldigte hätte darauf verzichtet.
+(2) Zeugen, die unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung an der Verhandlung teilnehmen, sind nach dem Aufruf der Rechtssache bis zu ihrer Vernehmung von der Teilnahme auszuschließen.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40147962","since":"2014-01-01"} -->
@@ -596,7 +614,7 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Beschwer
 § 58. Mit der Vollziehung dieses Bundesgesetzes ist, soweit darin nicht anderes bestimmt ist, die Bundesregierung betraut.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40235314","since":"2021-07-01","amended_by":"BGBl. I Nr. 109/2021"} -->
+<!-- {"label":"§ 59","id":"NOR40254647","since":"2023-07-21","amended_by":"BGBl. I Nr. 88/2023"} -->
 
 **Inkrafttreten**
 § 59. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2014 in Kraft.
@@ -606,3 +624,4 @@ und keine Partei die Durchführung einer Verhandlung beantragt hat. Der Beschwer
 (5) § 3 Abs. 2, § 7 Abs. 4, § 9 Abs. 1 bis 3, § 13, § 24 Abs. 2 Z 1, § 27 und § 54 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017 treten mit 1. Jänner 2019 in Kraft; gleichzeitig treten § 14 Abs. 3 und § 28 Abs. 8 außer Kraft. Die mit Ablauf des 31. Dezember 2018 anhängigen Verfahren über Beschwerden gemäß Art. 130 Abs. 1 Z 4 BVG (Weisungsbeschwerden) in der bis zum Ablauf des 31. Dezember 2018 geltenden Fassung gelten als eingestellt. § 7 Abs. 4 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2021 tritt mit 1. Jänner 2019 in Kraft.
 (6) Das Inhaltsverzeichnis, § 25 Abs. 6a bis 6c, § 31 Abs. 3, § 38a samt Überschrift, § 47 Abs. 1 und 3, § 48, § 50 Abs. 3, § 52 Abs. 3, § 57 (neu) samt Überschrift und die Paragraphenbezeichnungen der §§ 58 und 59 (neu) in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2018 treten mit Ablauf des Monats der Kundmachung in Kraft.
 (7) § 8a Abs. 3, § 13 Abs. 4, § 14 Abs. 2, § 15 Abs. 2 und 3, § 16 Abs. 2, § 33 Abs. 3, § 34 Abs. 1, § 35 Abs. 3a und § 59 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2021 treten mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 109/2021 in Kraft.
+(8) Die Einträge im Inhaltsverzeichnis zu § 25a und § 48a, § 25a samt Überschrift, § 27, § 34 Abs. 1, § 40 Abs. 2, § 46 Abs. 3 Z 1 und § 48a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2023 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft. Gleichzeitig treten § 9 Abs. 3 und § 25 Abs. 6b außer Kraft.

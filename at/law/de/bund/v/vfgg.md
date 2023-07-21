@@ -276,11 +276,11 @@ Wird eine der in den Z 1 und 2 genannten Tätigkeiten nach erfolgter Bestellung 
 (2) Ist die beantragte Vorabentscheidung noch nicht ergangen und hat der Verfassungsgerichtshof die Bestimmung, die Gegenstand seines Vorabentscheidungsantrages war, nicht mehr anzuwenden, so hat er diesen unverzüglich zurückzuziehen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40189028","since":"2017-02-01","amended_by":"BGBl. I Nr. 24/2017"} -->
+<!-- {"label":"§ 20","id":"NOR40254658","since":"2023-07-21","amended_by":"BGBl. I Nr. 88/2023"} -->
 
 § 20. (1) Verfahrensleitende Anordnungen im Vorverfahren und verfahrensleitende Anordnungen, die nur zur Vorbereitung der Entscheidung dienen, trifft der Referent ohne Gerichtsbeschluss.
 (2) Entscheidungen über die Gewährung von Verfahrenshilfe einschließlich jener über den Ersatz von Barauslagen trifft der Referent, solche über die Ab- oder die Zurückweisung eines Antrages auf Verfahrenshilfe im Falle, dass der Verfassungsgerichtshof nicht versammelt ist, der Präsident auf Antrag des Referenten.
-(3) Insbesondere kann der Referent zur Vorbereitung der Verhandlung die Vernehmung von Beteiligten, Zeugen, Sachverständigen und Auskunftspersonen, die Vornahme eines Augenscheines, die Herbeischaffung von Urkunden sowie Amts- und Gerichtsakten anordnen sowie Auskünfte von Verwaltungsbehörden und Gerichten einholen.
+(3) Insbesondere kann der Referent zur Vorbereitung der Entscheidung die Vernehmung von Beteiligten, Zeugen, Sachverständigen und Auskunftspersonen, die Vornahme eines Augenscheines, die Herbeischaffung von Urkunden sowie Amts- und Gerichtsakten anordnen sowie Auskünfte von Verwaltungsbehörden und Gerichten einholen.
 (4) Die Verwaltungsbehörden und Gerichte können anlässlich der Vorlage von Akten an den Verfassungsgerichtshof verlangen, dass bestimmte Akten oder Aktenbestandteile im öffentlichen Interesse von der Akteneinsicht ausgenommen werden. Hält der Referent das Verlangen für zu weitgehend, hat er die Verwaltungsbehörde bzw. das Gericht über seine Bedenken zu hören und allenfalls einen in nichtöffentlicher Sitzung zu fassenden Beschluss des Gerichtshofes einzuholen. In Aktenbestandteile, die im Verwaltungsverfahren oder im Verfahren vor dem Gericht von der Akteneinsicht ausgenommen waren, darf Akteneinsicht jedoch nicht gewährt werden. Die Verwaltungsbehörde bzw. das Gericht hat die in Betracht kommenden Aktenbestandteile anlässlich der Vorlage der Akten zu bezeichnen.
 (5) Der Referent kann die vorbereitenden Erhebungen selbst durchführen oder die zuständige Verwaltungsbehörde oder das zuständige Gericht darum ersuchen.
 (6) Die schriftlichen Ausfertigungen der Erkenntnisse, Beschlüsse und sonstigen Erledigungen des Verfassungsgerichtshofes werden unter Wiedergabe der auf der Urschrift beigesetzten Fertigungen von der Kanzlei mit dem Vermerk „Für die Richtigkeit der Ausfertigung“ beglaubigt.
@@ -430,10 +430,10 @@ Wird eine der in den Z 1 und 2 genannten Tätigkeiten nach erfolgter Bestellung 
 § 38. Die Klage kann auch auf Feststellung des Bestehens oder Nichtbestehens eines Rechtes oder Rechtsverhältnisses gerichtet werden, wenn die klagende Partei ein rechtliches Interesse daran hat, dass das Recht oder das Rechtsverhältnis alsbald festgestellt werde.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12004593","since":"1953-07-05"} -->
+<!-- {"label":"§ 39","id":"NOR40254659","since":"2023-07-21","amended_by":"BGBl. I Nr. 88/2023"} -->
 
 § 39. (1) Eine Ausfertigung der Klage samt deren Beilagen ist der beklagten Partei mit dem Auftrage zuzustellen, innerhalb einer bestimmten Frist eine Gegenschrift einzubringen. Die Frist ist mit mindestens zwei Wochen zu bemessen.
-(2) Zur Vorbereitung der Verhandlung kann den Parteien auch die Erstattung weiterer Äußerungen und Gegenäußerungen innerhalb zu bestimmender Fristen freigestellt werden.
+(2) Zur Vorbereitung der Entscheidung kann den Parteien auch die Erstattung weiterer Äußerungen und Gegenäußerungen innerhalb zu bestimmender Fristen freigestellt werden.
 (3) Eine Verlängerung dieser Fristen kann nur aus erheblichen Gründen bewilligt werden; die Zustimmung der Gegenpartei ist hiezu weder erforderlich noch ausreichend.
 
 ## § 40
@@ -709,19 +709,19 @@ beträgt sechs Wochen. Sie beginnt mit dem Zeitpunkt, in dem der Betroffene Kenn
 (4) Hat das Gericht (Art. 139 Abs. 1 Z 1 B-VG) die Verordnung, deren Aufhebung beantragt wurde, nicht mehr anzuwenden, so ist der Antrag unverzüglich zurückzuziehen.
 
 ## § 57a
-<!-- {"label":"§ 57a","id":"NOR40187183","since":"2016-10-21","amended_by":"BGBl. I Nr. 90/2016"} -->
+<!-- {"label":"§ 57a","id":"NOR40254660","since":"2023-07-21","amended_by":"BGBl. I Nr. 88/2023"} -->
 
 § 57a. (1) Eine Person, die als Partei einer von einem ordentlichen Gericht in erster Instanz entschiedenen Rechtssache wegen Anwendung einer gesetzwidrigen Verordnung in ihren Rechten verletzt zu sein behauptet, kann einen Antrag stellen, die Verordnung als gesetzwidrig aufzuheben (Art. 139 Abs. 1 Z 4 B-VG). Die Stellung eines solchen Antrages ist unzulässig:
 - 1. im Verfahren zur Anordnung oder Durchsetzung der Rückstellung widerrechtlich verbrachter oder zurückgehaltener Kinder (§ 111a AußStrG);
 - 2. im Besitzstörungsverfahren (§§ 454 bis 459 ZPO);
 - 3. im Beweissicherungsverfahren (§§ 384 bis 389 ZPO);
-- 4. im Verfahren gemäß § 52 Abs. 1 des Wohnungseigentumsgesetzes 2002 – WEG 2002, BGBl. I Nr. 70/2002, und § 22 Abs. 1 des Wohnungsgemeinnützigkeitsgesetzes – WGG, BGBl. Nr. 13/1979;
-- 5. im Verfahren über die Kündigung von Mietverträgen und über die Räumung von Mietgegenständen;
+(Anm.: Z 4 aufgehoben durch Art. 5 Z 2, BGBl. I Nr. 88/2023)
+(Anm.: Z 5 aufgehoben durch Art. 5 Z 2, BGBl. I Nr. 88/2023)
 - 6. im Verfahren betreffend mittlerweilige Vorkehrungen gemäß § 180 der Notariatsordnung – NO, RGBl. Nr. 75/1871;
 - 7. im Verfahren gemäß den Bestimmungen des Unterhaltsvorschußgesetzes 1985 – UVG, BGBl. Nr. 451/1985;
 - 8. im Insolvenzverfahren;
-- 9. im Exekutionsverfahren und im Verfahren betreffend einstweilige Verfügungen gemäß den Bestimmungen der Exekutionsordnung – EO, RGBl. Nr. 79/1896, einschließlich des Verfahrens über die Vollstreckbarerklärung;
-- 10. im Verfahren der justiziellen Zusammenarbeit in Strafsachen, insbesondere Auslieferung, Übergabe, Rechtshilfe, gegenseitige Anerkennung und Vollstreckung.
+- 9. im Exekutionsverfahren und im Verfahren betreffend einstweilige Verfügungen gemäß den Bestimmungen der Exekutionsordnung – EO, RGBl. Nr. 79/1896, einschließlich des Verfahrens über die Vollstreckbarerklärung.
+(Anm.: Z 10 aufgehoben durch Art. 5 Z 2, BGBl. I Nr. 88/2023)
 (2) Der gesetzliche Vertreter eines jugendlichen Beschuldigten (§ 38 des Jugendgerichtsgesetzes 1988 – JGG, BGBl. Nr. 599/1988) hat das Recht, auch gegen den Willen des Beschuldigten zu dessen Gunsten einen Antrag zu stellen, die Verordnung als gesetzwidrig aufzuheben.
 (3) Der Antrag hat über die Erfordernisse des § 57 hinaus zu enthalten:
 - 1. die Bezeichnung der Entscheidung und des ordentlichen Gerichtes, das sie erlassen hat;
@@ -775,7 +775,7 @@ beträgt sechs Wochen. Sie beginnt mit dem Zeitpunkt, in dem der Betroffene Kenn
 (4) Hat das Gericht (Art. 140 Abs. 1 Z 1 lit. a B-VG) das Gesetz, dessen Aufhebung beantragt wurde, nicht mehr anzuwenden, so ist der Antrag unverzüglich zurückzuziehen.
 
 ## § 62a
-<!-- {"label":"§ 62a","id":"NOR40188786","since":"2016-12-21","amended_by":"BGBl. I Nr. 107/2016"} -->
+<!-- {"label":"§ 62a","id":"NOR40254661","since":"2023-07-21","amended_by":"BGBl. I Nr. 88/2023"} -->
 
 § 62a. (1) Eine Person, die als Partei einer von einem ordentlichen Gericht in erster Instanz entschiedenen Rechtssache wegen Anwendung eines verfassungswidrigen Gesetzes in ihren Rechten verletzt zu sein behauptet, kann einen Antrag stellen, das Gesetz als verfassungswidrig aufzuheben (Art. 140 Abs. 1 Z 1 lit. d B-VG). Die Stellung eines solchen Antrages ist unzulässig:
 - 1. im Verfahren zur Anordnung oder Durchsetzung der Rückstellung widerrechtlich verbrachter oder zurückgehaltener Kinder (§ 111a AußStrG);
@@ -786,7 +786,7 @@ beträgt sechs Wochen. Sie beginnt mit dem Zeitpunkt, in dem der Betroffene Kenn
 - 6. im Verfahren betreffend mittlerweilige Vorkehrungen gemäß § 180 NO;
 - 7. im Verfahren gemäß den Bestimmungen des UVG;
 - 8. im Insolvenzverfahren;
-- 9. im Exekutionsverfahren und im Verfahren betreffend einstweilige Verfügungen gemäß den Bestimmungen der EO, einschließlich des Verfahrens über die Vollstreckbarerklärung;
+- 9. im Exekutionsverfahren und im Verfahren betreffend einstweilige Verfügungen gemäß den Bestimmungen der EO, einschließlich des Verfahrens über die Vollstreckbarerklärung.
 (Anm.: Z 10 aufgehoben durch VfGH, BGBl. I Nr. 58/2016)
 (2) Der gesetzliche Vertreter eines jugendlichen Beschuldigten (§ 38 JGG) hat das Recht, auch gegen den Willen des Beschuldigten zu dessen Gunsten einen Antrag zu stellen, das Gesetz als verfassungswidrig aufzuheben.
 (3) Der Antrag hat über die Erfordernisse des § 62 hinaus zu enthalten:
@@ -899,11 +899,11 @@ beträgt sechs Wochen. Sie beginnt mit dem Zeitpunkt, in dem der Betroffene Kenn
 § 73. Wird eine Anklage auch gemäß Art. 143 B-VG erhoben, so sind in der Anklageschrift die dem Beschuldigten zur Last gelegten strafbaren Handlungen nach allen ihren gesetzlichen, die Anwendung eines bestimmten Strafsatzes bedingenden Merkmalen, ihre gesetzliche Benennung und die Stellen des Strafgesetzes, deren Anwendung beantragt wird, anzuführen.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40095763","since":"2008-07-01","amended_by":"BGBl. I Nr. 4/2008"} -->
+<!-- {"label":"§ 74","id":"NOR40254662","since":"2023-07-21","amended_by":"BGBl. I Nr. 88/2023"} -->
 
 § 74. (1) Der Anordnung der öffentlichen mündlichen Verhandlung hat eine Voruntersuchung voranzugehen.
 (2) Diese Voruntersuchung führt ein vom Präsidenten aus den Mitgliedern des Verfassungsgerichtshofes bestellter Untersuchungsrichter.
-(3) Öffentlich Bedienstete sind bei ihrer Vernehmung durch den Untersuchungsrichter und in der öffentlichen mündlichen Verhandlung der Pflicht zur Amtsverschwiegenheit entbunden.
+(3) Öffentlich Bedienstete sind bei ihrer Vernehmung durch den Untersuchungsrichter und in der öffentlichen mündlichen Verhandlung von der Pflicht zur Amtsverschwiegenheit entbunden.
 (4) Die Untersuchung ist mit tunlichster Beschleunigung durchzuführen.
 (5) Die Voruntersuchung ist einzustellen, wenn der Vertretungskörper (die Vertretungskörper) oder die Bundesregierung ihre Anklage zurückziehen. Hierüber entscheidet der Verfassungsgerichtshof in nichtöffentlicher Sitzung.
 
@@ -1066,7 +1066,7 @@ Es dürfen nur solche Handlungen vorgenommen oder Anordnungen und Entscheidungen
 - 2. zwischen einem Landesvolksanwalt und der Landesregierung oder einem Mitglied der Landesregierung über die Auslegung der gesetzlichen Bestimmungen, die die Zuständigkeit des Landesvolksanwalts regeln (Art. 148i Abs. 2 B-VG).
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40245703","since":"2022-07-28","amended_by":"BGBl. I Nr. 125/2022"} -->
+<!-- {"label":"§ 94","id":"NOR40254663","since":"2023-07-21","amended_by":"BGBl. I Nr. 88/2023"} -->
 
 **3. Teil**
 **Schlussbestimmungen**
@@ -1121,6 +1121,7 @@ Art. 1 Z 1, Z 1e und Z 4a dieses Bundesgesetzes entfallen, § 7 Abs. 2, § 17 Ab
 (35) § 7 Abs. 3, § 60 und § 64a in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft.
 (36) Die §§ 60 und 64a in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft.
 (37) Die Überschrift zu Abschnitt A des 2. Hauptstückes und § 36g in der Fassung des Bundesgesetzes BGBl. I Nr. 125/2022 treten mit 1. Jänner 2023 in Kraft.
+(38) § 20 Abs. 3, § 39 Abs. 2, § 57a Abs. 1 Z 9, § 62a Abs. 1 Z 9 und § 74 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2023 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft. Gleichzeitig tritt § 57a Abs. 1 Z 4, 5 und 10 außer Kraft.
 
 ## § 94a
 <!-- {"label":"§ 94a","id":"NOR40139463","since":"2012-07-01","amended_by":"BGBl. I Nr. 51/2012"} -->

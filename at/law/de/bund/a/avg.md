@@ -186,10 +186,10 @@ language_status: "official"
 § 20. Steht die zu ladende Person in einem öffentlichen Amt oder Dienst oder im Dienst eines dem öffentlichen Verkehr dienenden Unternehmens und muß voraussichtlich zur Wahrung der Sicherheit oder anderer öffentlicher Interessen eine Stellvertretung während der Verhinderung dieser Person eintreten, so ist gleichzeitig deren vorgesetzte Stelle von der Ladung zu benachrichtigen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR12063008","since":"1991-02-01"} -->
+<!-- {"label":"§ 21","id":"NOR40254630","since":"2023-07-21","amended_by":"BGBl. I Nr. 88/2023"} -->
 
 **4. Abschnitt: Zustellungen**
-§ 21. Zustellungen sind nach dem Zustellgesetz vorzunehmen.
+§ 21. Zustellungen sind nach dem Zustellgesetz – ZustG, BGBl. Nr. 200/1982, vorzunehmen.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR12063009","since":"1991-02-01"} -->
@@ -249,11 +249,13 @@ language_status: "official"
 (2) Nach Wochen, Monaten oder Jahren bestimmte Fristen enden mit dem Ablauf desjenigen Tages der letzten Woche oder des letzten Monats, der durch seine Benennung oder Zahl dem Tag entspricht, an dem die Frist begonnen hat. Fehlt dieser Tag im letzten Monat, so endet die Frist mit Ablauf des letzten Tages dieses Monats.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40148217","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 33","id":"NOR40254631","since":"2023-07-21","amended_by":"BGBl. I Nr. 88/2023"} -->
 
 § 33. (1) Beginn und Lauf einer Frist werden durch Samstage, Sonntage oder gesetzliche Feiertage nicht behindert.
 (2) Fällt das Ende einer Frist auf einen Samstag, Sonntag, gesetzlichen Feiertag, Karfreitag oder 24. Dezember, so ist der nächste Tag, der nicht einer der vorgenannten Tage ist, als letzter Tag der Frist anzusehen.
-(3) Die Tage von der Übergabe an einen Zustelldienst im Sinne des § 2 Z 7 des Zustellgesetzes zur Übermittlung an die Behörde bis zum Einlangen bei dieser (Postlauf) werden in die Frist nicht eingerechnet.
+(3) In die Frist werden nicht eingerechnet:
+- 1. die Tage von der Übergabe an einen Zustelldienst im Sinne des § 2 Z 7 ZustG zur Übermittlung an die Behörde bis zum Einlangen bei dieser (Postlauf);
+- 2. die Zeit von der Versendung eines Anbringens im elektronischen Verkehr an die Behörde bis zum Einlangen bei dieser.
 (4) Durch Gesetz oder Verordnung festgesetzte Fristen können, wenn nicht ausdrücklich anderes bestimmt ist, nicht geändert werden.
 
 ## § 34
@@ -339,10 +341,10 @@ language_status: "official"
 (2) Die Behörde hat darüber zu wachen, daß die Vornahme eines Augenscheins nicht zur Verletzung eines Kunst-, Betriebs- oder Geschäftsgeheimnisses mißbraucht werde.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR40205608","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->
+<!-- {"label":"§ 41","id":"NOR40254632","since":"2023-07-21","amended_by":"BGBl. I Nr. 88/2023"} -->
 
 § 41. (1) Die Anberaumung einer mündlichen Verhandlung hat durch persönliche Verständigung der bekannten Beteiligten zu erfolgen. Wenn noch andere Personen als Beteiligte in Betracht kommen, ist die Verhandlung überdies an der Amtstafel der Gemeinde, durch Verlautbarung in der für amtliche Kundmachungen der Behörde bestimmten Zeitung oder durch Verlautbarung im elektronischen Amtsblatt der Behörde kundzumachen.
-(2) Die Verhandlung ist so anzuberaumen, dass die Teilnehmer rechtzeitig und vorbereitet erscheinen können. Die Verständigung (Kundmachung) über die Anberaumung der Verhandlung hat die für Ladungen vorgeschriebenen Angaben einschließlich des Hinweises auf die gemäß § 42 eintretenden Folgen zu enthalten. Sie kann unter Hinweis auf die gemäß § 39 Abs. 4 eintretenden Folgen die Aufforderung an die Parteien enthalten, binnen einer angemessenen, vier Wochen möglichst nicht übersteigenden Frist alle ihnen bekannten Tatsachen und Beweismittel geltend zu machen. Falls für Zwecke der Verhandlung Pläne oder sonstige Behelfe zur Einsicht der Beteiligten aufzulegen sind, ist dies bei der Anberaumung der Verhandlung unter Angabe von Zeit und Ort der Einsichtnahme bekanntzugeben.
+(2) Die Verhandlung ist so anzuberaumen, dass die Teilnehmer rechtzeitig und vorbereitet erscheinen können. Die Verständigung (Kundmachung) über die Anberaumung der Verhandlung hat die für Ladungen vorgeschriebenen Angaben einschließlich des Hinweises auf die gemäß § 42 eintretenden Folgen zu enthalten. Sie kann unter Hinweis auf die gemäß § 39 Abs. 3 eintretenden Folgen die Aufforderung an die Parteien enthalten, binnen einer angemessenen, vier Wochen möglichst nicht übersteigenden Frist alle ihnen bekannten Tatsachen und Beweismittel geltend zu machen. Falls für Zwecke der Verhandlung Pläne oder sonstige Behelfe zur Einsicht der Beteiligten aufzulegen sind, ist dies bei der Anberaumung der Verhandlung unter Angabe von Zeit und Ort der Einsichtnahme bekanntzugeben.
 
 ## § 42
 <!-- {"label":"§ 42","id":"NOR40148220","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
@@ -362,12 +364,20 @@ language_status: "official"
 (4) Jeder Partei muß insbesondere Gelegenheit geboten werden, alle zur Sache gehörenden Gesichtspunkte vorzubringen und unter Beweis zu stellen, Fragen an die anwesenden Zeugen und Sachverständigen zu stellen, sich über die von anderen Beteiligten, den Zeugen und Sachverständigen vorgebrachten oder die als offenkundig behandelten Tatsachen sowie über die von anderen gestellten Anträge und über das Ergebnis amtlicher Erhebungen zu äußern.
 (5) Stehen einander zwei oder mehrere Parteien mit einander widersprechenden Ansprüchen gegenüber, so hat der Verhandlungsleiter auf das Zustandekommen eines Ausgleichs dieser Ansprüche mit den öffentlichen und den von anderen Beteiligten geltend gemachten Interessen hinzuwirken.
 
-## § 44
-<!-- {"label":"§ 44","id":"NOR12066799","since":"1999-01-01","amended_by":"BGBl. I Nr. 158/1998"} -->
+## § 43a
+<!-- {"label":"§ 43a","id":"NOR40254633","since":"2023-07-21","amended_by":"BGBl. I Nr. 88/2023"} -->
 
-§ 44. (1) Über jede mündliche Verhandlung ist eine Verhandlungsschrift nach den §§ 14 und 15 aufzunehmen.
-(2) Schriftliche Äußerungen und Mitteilungen von Beteiligten, Niederschriften über Beweise, die bis zum Schluß der mündlichen Verhandlung, aber außerhalb dieser aufgenommen wurden, Berichte und schriftliche Sachverständigengutachten sind der Verhandlungsschrift anzuschließen. Dies ist in der Verhandlungsschrift zu vermerken. Teilnehmer an der mündlichen Verhandlung dürfen ihre Erklärungen jedoch nicht schriftlich abgeben.
+§ 43a. (1) Über jede mündliche Verhandlung ist eine Verhandlungsschrift nach den §§ 14 und 15 aufzunehmen.
+(2) Schriftliche Äußerungen und Mitteilungen von Beteiligten, Niederschriften über Beweise, die bis zum Schluss der mündlichen Verhandlung, aber außerhalb dieser aufgenommen wurden, Berichte und schriftliche Sachverständigengutachten sind der Verhandlungsschrift anzuschließen. Dies ist in der Verhandlungsschrift zu vermerken. Teilnehmer an der mündlichen Verhandlung dürfen ihre Erklärungen jedoch nicht schriftlich abgeben.
 (3) Sobald die zulässigen Vorbringen aller Beteiligten aufgenommen sind und die Beweisaufnahme beendet ist, hat der Verhandlungsleiter die Verhandlung, gegebenenfalls nach Wiedergabe der Verhandlungsschrift (§ 14 Abs. 3) und nach mündlicher Verkündung des Bescheides (§ 62 Abs. 2), für geschlossen zu erklären.
+
+## § 44
+<!-- {"label":"§ 44","id":"NOR40254637","since":"2023-07-21","amended_by":"BGBl. I Nr. 88/2023"} -->
+
+§ 44. (1) Die Behörde kann die Verhandlung, allenfalls auch nur teilweise, unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung durchführen, es sei denn, das persönliche Erscheinen aller beizuziehenden Personen vor der Behörde ist unter Berücksichtigung der Verfahrensökonomie zweckmäßiger oder aus besonderen Gründen erforderlich.
+(2) Eine Vertretung gemäß § 10 bei einer Teilnahme unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung ist nur zulässig, wenn nicht ausdrücklich die Teilnahme der Beteiligten oder ihrer gesetzlichen Vertreter selbst verlangt wird.
+(3) In der Verständigung ist anzugeben, ob der Beteiligte persönlich zu erscheinen hat oder ob er unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung teilzunehmen hat oder teilnehmen kann; es kann dem Beteiligten darin auch freigestellt werden, in welcher Form er teilnimmt. Soll dem Beteiligten eine Teilnahme nur unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung möglich sein, so hat ihm die Behörde gleichzeitig eine angemessene Frist zu setzen, innerhalb derer der Beteiligte dagegen Widerspruch erheben kann; wird ein solcher Widerspruch rechtzeitig erhoben, kann der Beteiligte auch persönlich erscheinen. In der Kundmachung ist als Form der Teilnahme jedenfalls das persönliche Erscheinen vorzusehen. Die Verständigung und die Kundmachung haben die erforderlichen Angaben zur Teilnahme an der Verhandlung unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung und die Angabe, ob der Beteiligte oder sein gesetzlicher Vertreter selbst teilzunehmen hat oder ob die Entsendung eines Vertreters genügt und welche Folgen an ein Ausbleiben geknüpft sind, zu enthalten. Diese Angaben sind auch in die Ladung zu einer Verhandlung unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung aufzunehmen und es ist anzugeben, in welcher Form die beizuziehende Person an der Verhandlung teilzunehmen hat. Zur Teilnahme unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung kann die Behörde auch Personen laden, die ihren Aufenthalt (Sitz) außerhalb des Amtsbereiches der Behörde haben.
+(4) Niederschriften über Verhandlungen unter Verwendung technischer Einrichtungen zur Wort- und Bildübertragung bedürfen nur der Unterschrift des Verhandlungsleiters und der persönlich erschienenen beigezogenen Personen.
 
 ## § 44a
 <!-- {"label":"§ 44a","id":"NOR40148221","since":"2013-03-01","amended_by":"BGBl. I Nr. 33/2013"} -->
@@ -656,13 +666,13 @@ language_status: "official"
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 33/2013)
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40148232","since":"2014-01-01","amended_by":"BGBl. I Nr. 33/2013"} -->
+<!-- {"label":"§ 71","id":"NOR40254634","since":"2023-07-21","amended_by":"BGBl. I Nr. 88/2023"} -->
 
 **Wiedereinsetzung in den vorigen Stand**
 § 71. (1) Gegen die Versäumung einer Frist oder einer mündlichen Verhandlung ist auf Antrag der Partei, die durch die Versäumung einen Rechtsnachteil erleidet, die Wiedereinsetzung in den vorigen Stand zu bewilligen, wenn:
-- 1. die Partei glaubhaft macht, daß sie durch ein unvorhergesehenes oder unabwendbares Ereignis verhindert war, die Frist einzuhalten oder zur Verhandlung zu erscheinen und sie kein Verschulden oder nur ein minderer Grad des Versehens trifft, oder
+- 1. die Partei glaubhaft macht, daß sie durch ein unvorhergesehenes oder unabwendbares Ereignis verhindert war, die Frist einzuhalten oder an der ganzen Verhandlung teilzunehmen und sie kein Verschulden oder nur ein minderer Grad des Versehens trifft, oder
 - 2. die Partei die Rechtsmittelfrist versäumt hat, weil der Bescheid keine Rechtsmittelbelehrung, keine Rechtsmittelfrist oder fälschlich die Angabe enthält, daß kein Rechtsmittel zulässig sei.
-(2) Der Antrag auf Wiedereinsetzung muß binnen zwei Wochen nach dem Wegfall des Hindernisses oder nach dem Zeitpunkt, in dem die Partei von der Zulässigkeit der Berufung Kenntnis erlangt hat, gestellt werden.
+(2) Der Antrag auf Wiedereinsetzung muß binnen zwei Wochen nach dem Wegfall des Hindernisses oder nach dem Zeitpunkt, in dem die Partei von der Zulässigkeit des Rechtsmittels Kenntnis erlangt hat, gestellt werden.
 (3) Im Fall der Versäumung einer Frist hat die Partei die versäumte Handlung gleichzeitig mit dem Wiedereinsetzungsantrag nachzuholen.
 (4) Zur Entscheidung über den Antrag auf Wiedereinsetzung ist die Behörde berufen, bei der die versäumte Handlung vorzunehmen war oder die die versäumte Verhandlung angeordnet oder die unrichtige Rechtsmittelbelehrung erteilt hat.
 (5) Gegen die Versäumung der Frist zur Stellung des Wiedereinsetzungsantrages findet keine Wiedereinsetzung in den vorigen Stand statt.
@@ -730,11 +740,11 @@ language_status: "official"
 (5) Die Art der Einhebung ist für die Bundesbehörden durch Verordnung der Bundesregierung, für die Behörden der Länder und Gemeinden durch Verordnung der Landesregierung zu regeln.
 
 ## § 78a
-<!-- {"label":"§ 78a","id":"NOR40095846","since":"2008-01-01","amended_by":"BGBl. I Nr. 5/2008"} -->
+<!-- {"label":"§ 78a","id":"NOR40254635","since":"2023-07-21","amended_by":"BGBl. I Nr. 88/2023"} -->
 
 § 78a. Von den Bundesverwaltungsabgaben befreit sind
 - 1. die Erteilung von Rechtsbelehrungen und die Erstellung von Kopien oder Ausdrucken von Akten oder Aktenteilen,
-- 2. die Bestimmung der Gebühren der Zeugen, Beteiligten, nichtamtlichen Sachverständigen und nichtamtlichen Dolmetscher und
+- 2. die Bestimmung der Gebühren der nichtamtlichen Sachverständigen und nichtamtlichen Dolmetscher und
 - 3. Amtshandlungen, die durch Katastrophenschäden (insbesondere Hochwasser-, Erdrutsch-, Vermurungs- und Lawinenschäden) veranlasst worden sind.
 
 ## § 79
@@ -762,7 +772,7 @@ language_status: "official"
 § 81. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40206167","since":"2018-08-15","amended_by":"BGBl. I Nr. 58/2018"} -->
+<!-- {"label":"§ 82","id":"NOR40254636","since":"2023-07-21","amended_by":"BGBl. I Nr. 88/2023"} -->
 
 **Inkrafttreten**
 § 82. (1) § 78 Abs. 2 in der Fassung des Bundesgesetzes BGBl. Nr. 866/1992 tritt mit 1. Jänner 1993 in Kraft.
@@ -799,6 +809,7 @@ language_status: "official"
 (21) § 53a Abs. 1 und § 53b in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013 treten mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes in Kraft.
 (22) § 13 Abs. 8, § 36a Abs. 2 und 3, § 39 Abs. 2a bis 5, § 40 Abs. 1, § 41 Abs. 2, § 51a samt Überschrift, § 58a und § 73 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2018 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (23) § 7 Abs. 1 Z 1, § 10 Abs. 1, § 11 und § 49 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018 treten mit 1. August 2018 in Kraft.
+(24) § 21, § 33 Abs. 3, § 41 Abs. 2, § 43a, § 44, § 71 Abs. 1 Z 1 und Abs. 2 und § 78a Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2023 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft.
 
 ## Art. 5
 <!-- {"label":"Art. 5","id":"NOR40095853","since":"2008-01-05"} -->
