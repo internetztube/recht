@@ -275,7 +275,7 @@ nicht geboten erscheint, um der Begehung von Straftaten, für die der Verband ve
 (3) Träfe die unverzügliche Zahlung der Verbandsgeldbuße den Verband unbillig hart, so kann der Vorsitzende auf Antrag mit Beschluss angemessenen Aufschub durch Raten gewähren, wobei die letzte Rate spätestens nach zwei Jahren zu zahlen ist und alle noch offenen Teilbeträge fällig werden, wenn der Verband mit zwei Raten im Verzug ist.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40180949","since":"2016-05-21","amended_by":"BGBl. I Nr. 26/2016"} -->
+<!-- {"label":"§ 28","id":"NOR40254277","since":"2023-07-21","amended_by":"BGBl. I Nr. 100/2023"} -->
 
 **4. Abschnitt**
 **Schlussbestimmungen**
@@ -283,6 +283,7 @@ nicht geboten erscheint, um der Begehung von Straftaten, für die der Verband ve
 § 28. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
 (2) Die Bestimmungen der §§ 1 Abs. 2, 13 Abs. 2, 14 Abs. 3, 15 Abs. 1 und 2, 16 Abs. 1, 17 Abs. 1, 19 Abs. 1 und 2, 20, 21 Abs. 2, 23, 25 und 26 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2007 treten mit 1. Jänner 2008 in Kraft.
 (3) § 27 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 26/2016 tritt mit 1. August 2016 in Kraft.
+(4) § 4 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2023 tritt mit 1. September 2023 in Kraft.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40071360","since":"2006-01-01"} -->
