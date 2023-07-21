@@ -1272,7 +1272,7 @@ zu lenken, dürfen diese Berechtigung auch nach dem 1. Oktober 2016 weiterhin au
 § 42. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, sofern nichts anderes ausdrücklich bestimmt wird, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40245596","since":"2022-07-28","amended_by":"BGBl. I Nr. 121/2022"} -->
+<!-- {"label":"§ 43","id":"NOR40253998","since":"2023-07-21","amended_by":"BGBl. I Nr. 90/2023"} -->
 
 **Inkrafttreten und Aufhebung**
 § 43. (1) Dieses Bundesgesetz tritt mit 1. November 1997 in Kraft, sofern in den folgenden Absätzen nichts anderes bestimmt ist.
@@ -1311,6 +1311,7 @@ zu lenken, dürfen diese Berechtigung auch nach dem 1. Oktober 2016 weiterhin au
 (31) § 7 Abs. 3 Z 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2021 tritt mit 1. August 2021 in Kraft.
 (32) § 7 Abs. 3, § 24 Abs. 3, § 26 Abs. 3 und § 41 Abs. 14 erster und zweiter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 154/2021 treten mit 1. September 2021 in Kraft. § 2 Abs. 1a und § 41 Abs. 14 dritter und vierter Satz in der Fassung des Bundesgesetzes BGBl. I Nr. 154/2021 treten mit 1. März 2022 in Kraft.
 (33) § 8 Abs. 2a und 3a, § 11a Abs. 6, § 15 Abs. 1, § 17 Abs. 2, § 23 Abs. 3b, § 41 Abs. 15 und § 44 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 121/2022 treten mit 1. August 2022 in Kraft. § 16 Abs. 2, § 16a Abs. 1 und § 16b Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 121/2022 treten mit 1. Oktober 2022 in Kraft.
+(34) § 16a Abs. 1 Z 5, § 16b Abs. 2 Z 4 und § 17 Abs. 2 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2023 treten am 1. März 2024 in Kraft. § 23 Abs. 1 und 5 und § 39 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2023 treten am 1. September 2023 in Kraft.
 (__________________
 Anm. 1: kundgemacht mit BGBl. II Nr. 383/2022)
 
