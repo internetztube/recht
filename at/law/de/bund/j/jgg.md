@@ -539,7 +539,7 @@ kann die Strafsache gegen den Erwachsenen abgesondert geführt werden.
 (8) Im Strafregister sind Verurteilungen nach den §§ 12 und 13 dieses Bundesgesetzes sowie alle sich auf solche Verurteilungen beziehenden Entschließungen, Entscheidungen und Mitteilungen bis zum 31. Dezember 1989 unter den Bezeichnungen der §§ 12 und 13 des Jugendgerichtsgesetzes 1961 ersichtlich zu machen. Mit 1. Jänner 1990 sind alle Verurteilungen nach den §§ 12 und 13 des Jugendgerichtsgesetzes 1961 und den §§ 12 und 13 dieses Bundesgesetzes sowie alle sich auf solche Verurteilungen beziehenden Entschließungen, Entscheidungen und Mitteilungen unter den neuen Bezeichnungen der §§ 12 und 13 dieses Bundesgesetzes ersichtlich zu machen.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40250216","since":"2022-12-31","amended_by":"BGBl. I Nr. 223/2022"} -->
+<!-- {"label":"§ 63","id":"NOR40254239","since":"2023-07-21","amended_by":"BGBl. I Nr. 98/2023"} -->
 
 **Inkrafttretens- und Übergangsbestimmungen zu Novellen ab dem Jahr 2004**
 § 63. (1) § 24 und seine Überschrift treten mit Ablauf des 31. Dezember 2004 außer Kraft.
@@ -554,8 +554,11 @@ kann die Strafsache gegen den Erwachsenen abgesondert geführt werden.
 (10) §§ 55 Abs. 5, 56 Abs. 1 und 57 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2015 treten mit 1. Juli 2015 in Kraft.
 (11) § 46 Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 154/2015 tritt mit 1. Juli 2012, die §§ 1 Z 5, 5 Z 6a und 11, § 7 Abs. 3, § 8 Abs. 1, 2 und 4, § 15 Abs. 1, die §§ 17a, 19, 27 Abs. 1, 28 Abs. 1, 33 Abs. 1, 2 und 3, § 35 Abs. 1a, 1b, 3a und 4, die §§ 35a, 37 Abs. 2, 42 Abs. 2, 43 Abs. 1, 44 Abs. 2, 46a Abs. 1 und 2, 47 Abs. 3 und 4, § 48 Z 1, 3 und 4, die §§ 49, 50 Abs. 1 und 2, § 52 und § 58 Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 154/2015 treten mit 1. Jänner 2016 in Kraft.
 (12) § 19 Abs. 4 in der Fassung des Gewaltschutzgesetzes 2019, BGBl. I Nr. 105/2019, tritt mit 01.01.2020 in Kraft.
-(12) § 1 Abs. 2, § 5 Z 12, §§ 30, 31a, 32a, die Überschrift zu § 36, § 36a samt Überschrift, § 37 Abs. 1, §§37a, 38 Abs. 1a, 2, 3 und 5 Z 1 und 2, Abs. 6, §§ 39, 43, 48 Z 1, 4 und 5, § 50 Abs. 3, §§ 54 und 55 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2020 treten mit 1. Juni 2020 in Kraft.
-(13) § 33 Abs. 6 und § 46a Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 223/2022, treten mit 1. Jänner 2023, § 5 Z 6b, § 17b, § 19 Abs. 2, § 32 Abs. 5, § 52, § 57 und § 57a in der Fassung des Bundesgesetzes BGBl. I Nr. 223/2022, treten mit 1. September 2023 in Kraft.
+(13) § 1 Abs. 2, § 5 Z 12, §§ 30, 31a, 32a, die Überschrift zu § 36, § 36a samt Überschrift, § 37 Abs. 1, §§37a, 38 Abs. 1a, 2, 3 und 5 Z 1 und 2, Abs. 6, §§ 39, 43, 48 Z 1, 4 und 5, § 50 Abs. 3, §§ 54 und 55 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2020 treten mit 1. Juni 2020 in Kraft.
+(14) § 33 Abs. 6 und § 46a Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 223/2022, treten mit 1. Jänner 2023, § 5 Z 6b, § 17b, § 19 Abs. 2, § 32 Abs. 5, § 52, § 57 und § 57a in der Fassung des Bundesgesetzes BGBl. I Nr. 223/2022, treten mit 1. September 2023 in Kraft.
+(15) § 17b, § 17c, § 19 Abs. 2, § 32 Abs. 5, § 35 Abs. 1b und § 46a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2023 treten mit 1. September 2023 in Kraft. § 17b und § 32 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 223/2022 treten nicht in Kraft.
+(16) Für im Zeitpunkt des Inkrafttretens des Bundesgesetzes BGBl. I Nr. 98/2023 strafrechtlich Untergebrachte, bei denen nach § 5 Z 6b keine Anlasstat vorliegen würde, hat der Anstaltsleiter, im Fall der Unterbringung in einer öffentlichen Krankenanstalt (§ 158 Abs. 4, § 167a Abs. 1 StVG) deren Leiter – sofern die bedingte Entlassung nicht ohnehin schon zuvor erfolgt – bis zum 31. Dezember 2023 eine Fallkonferenz einzuberufen, für die im Übrigen § 17c sinngemäß gilt. Sofern in der Folge die Voraussetzungen hierfür vorliegen, sind die betroffenen Untergebrachten bedingt zu entlassen.
+(17) Beschlüsse, die bis Ablauf des 31. August 2023 gefasst wurden und mit denen – gestützt auf § 5 Z 6b oder § 17b in der Fassung des Bundesgesetzes BGBl. I Nr. 223/2022 – eine Entlassung ausgesprochen wurde, sind ohne Wirkung.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR40177424","since":"2015-12-29","amended_by":"BGBl. I Nr. 154/2015"} -->
