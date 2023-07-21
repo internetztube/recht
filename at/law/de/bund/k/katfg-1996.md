@@ -26,7 +26,7 @@ language_status: "official"
 § 2. Die Mittel des Fonds werden durch Anteile am Aufkommen an Einkommensteuer und Körperschaftsteuer gemäß dem jeweils geltenden Finanzausgleichsgesetz aufgebracht. Sie sind dem Fonds jeweils monatlich zu überweisen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40245805","since":"2022-07-29","amended_by":"BGBl. I Nr. 133/2022"} -->
+<!-- {"label":"§ 3","id":"NOR40254209","since":"2023-07-21","amended_by":"BGBl. I Nr. 87/2023"} -->
 
 **Verwendung der Fondsmittel**
 § 3. Die Mittel des Fonds gemäß § 2, jedoch mit Ausnahme von 10 Millionen Euro jährlich in den Jahren 2008 bis 2021 und von 30 Millionen Euro jährlich ab dem Jahr 2022 sowie von allfälligen Aufstockungsbeträgen, sind wie folgt zu verwenden:
@@ -57,6 +57,7 @@ in der Höhe von bis zu 50 Millionen Euro als Hälfteanteil der Gesamtentschädi
   - n) zur Deckung außerordentlicher Erfordernisse, die dem Bund durch finanzielle Hilfe zur Abfederung von außerordentlichen Schäden bei landwirtschaftlichen Kulturen auf Grund von Frost im Jahr 2016 entstehen, in der Höhe von bis zu 50 Millionen Euro als Hälfteanteil der Gesamtentschädigung. Dabei ist ein gleich hoher Betrag der betroffenen Länder vorzusehen. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat im Einvernehmen mit dem Bundesminister für Finanzen und dem Bundeskanzler in einer Richtlinie die Höhe der Vergütung sowie die Abwicklung festzulegen.
   - o) zur Finanzierung von bis zu 3,2 Millionen Euro der Gemeindemittel der Gemeinde Gasen sowie von bis zu 2 Millionen Euro der Landesmittel des Landes Steiermark gemäß dem Wasserbautenförderungsgesetz 1985 für Hochwasserschutzmaßnahmen am Gasenbach und dessen Zubringern.
   - o. zur Deckung außerordentlicher Erfordernisse, die dem Bund entstehen durch finanzielle Hilfe für Entschädigungen zur Abfederung außerordentlicher Schäden gemäß Z 1 im Vermögen physischer und juristischer Personen mit Ausnahme der Gebietskörperschaften, auf Grund unwetterartiger Witterungsverhältnisse des Jahres 2018 in der Höhe von bis zu 10 Millionen Euro. Der Bundesminister für Finanzen hat im Einvernehmen mit den Ländern die Höhe der Vergütung sowie die Abwicklung festzulegen.
+  - p) zur Finanzierung von bis zu 1,25 Millionen Euro der Gemeindemittel der Gemeinde Arriach sowie von bis zu 1,75 Millionen Euro der Gemeindemittel der Gemeinde Treffen am Ossiacher See für Maßnahmen zum Hochwasserschutz und zur Wildbachverbauung gemäß dem Wasserbautenförderungsgesetz 1985 am Treffnerbach und dessen Zubringern Arriacherbach, Pöllingerbach, Hütterbach und Talkenbach.
 
 ## § 3a
 <!-- {"label":"§ 3a","id":"NOR40216918","since":"2019-09-01","amended_by":"BGBl. I Nr. 74/2019"} -->
