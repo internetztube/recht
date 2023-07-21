@@ -13,12 +13,12 @@ language_status: "official"
 # Elektrizitätswirtschafts- und -organisationsgesetz 2010
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40250782","since":"2023-02-23","amended_by":"BGBl. I Nr. 5/2023"} -->
+<!-- {"label":"§ 1","id":"NOR40254000","since":"2023-07-21","amended_by":"BGBl. I Nr. 94/2023"} -->
 
 **1. Teil**
 **Grundsätze**
 **Kompetenzgrundlage und Vollziehung**
-§ 1. (Verfassungsbestimmung) Die Erlassung, Aufhebung und Vollziehung von Vorschriften, wie sie in § 2, § 3, § 8, § 9, § 10a, § 11, § 16 Abs. 2, § 16a bis § 16e, § 17a, § 18a, § 19, § 19a, § 20, § 22 Abs. 1, § 22a, § 23a bis § 23d, § 24 bis § 36, § 37 Abs. 7, § 38, § 39, § 48 bis § 65, § 69, § 72, § 73 Abs. 2 und 3, § 76, § 77a bis § 79, § 81 bis § 84a, § 88 Abs. 2 bis 8, § 89, § 92 bis § 94, § 99 bis § 103, § 109 Abs. 2 bis 7, § 110 bis § 112, § 113 Abs. 1 und § 114 Abs. 1 und 3 enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich deren das B-VG etwas anderes bestimmt. Die in diesen Vorschriften geregelten Angelegenheiten können in unmittelbarer Bundesverwaltung besorgt werden.
+§ 1. (Verfassungsbestimmung) Die Erlassung, Aufhebung und Vollziehung von Vorschriften, wie sie in § 2, § 3, § 8, § 9, § 10a, § 11, § 16 Abs. 2, § 16a bis § 16e, § 17a, § 18a, § 19, § 19a, § 20, § 22 Abs. 1, § 22a, § 23a bis § 23d, § 24 bis § 36, § 37 Abs. 7, § 38, § 39, § 48 bis § 65, § 69, § 72, § 73 Abs. 2 und 3, § 76, § 76a, § 77a bis § 79, § 81 bis § 84a, § 88 Abs. 2 bis 8, § 89, § 92 bis § 94, § 99 bis § 103, § 109 Abs. 2 bis 7, § 110 bis § 112, § 113 Abs. 1 und § 114 Abs. 1 und 3 enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich deren das B-VG etwas anderes bestimmt. Die in diesen Vorschriften geregelten Angelegenheiten können in unmittelbarer Bundesverwaltung besorgt werden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40154970","since":"2013-09-01"} -->
@@ -1262,13 +1262,16 @@ Die Regulierungsbehörde hat spätestens binnen drei Monaten nach Einlangen eine
 Leitungsanlagen, deren Kostenabgeltung im Rahmen von Verträgen gemäß § 113 Abs. 2 geregelt ist, sind in keinen der Netzbereiche aufzunehmen. Für die Inanspruchnahme von Leitungsanlagen im Rahmen von Verträgen gemäß § 113 Abs. 2 bestimmt sich das Entgelt für die Netzbenutzung aus der in diesen Verträgen geregelten Kostenabgeltung. Sofern darüber hinaus solche Leitungsanlagen nicht im Rahmen von Verträgen gemäß § 113 Abs. 2 genutzt werden, kommen die jeweiligen Systemnutzungsentgelte des österreichischen Bereiches (Netzebene 1 und 2) bzw. des Bereiches Vorarlberg (ab Netzebene 3) zur Anwendung. Durch die Zuordnung zu einem Netzbereich wird nicht in das Versorgungsgebiet, in Eigentumsrechte, in Investitionsentscheidungen, in die Betriebsführung, in die Netzplanung oder in die Netzhoheit anderer Netzbetreiber eingegriffen.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40123973","since":"2011-03-03"} -->
+<!-- {"label":"§ 65","id":"NOR40254001","since":"2023-07-21"} -->
 
 **6. Teil**
 **Pflichten der Lieferanten und Stromhändler**
 **Datenaustausch**
 § 65. (1) Stromhändler und sonstige Lieferanten, die Endverbraucher beliefern, sind verpflichtet, Verträge über den Datenaustausch mit dem Verantwortlichen der Bilanzgruppe, deren Mitglieder sie beliefern, dem Netzbetreiber, an dessen Netz der Kunde angeschlossen ist, sowie mit dem zuständigen Bilanzgruppenkoordinator abzuschließen.
-(2) Stromhändler und sonstige Lieferanten, die Endverbraucher beliefern, sind verpflichtet, sämtliche preisrelevanten Daten für mit Standardprodukten versorgte Endverbraucher unverzüglich nach ihrer Verfügbarkeit der Regulierungsbehörde in einer von dieser vorgegebenen elektronischen Form für die Eingabe in den Tarifkalkulator zu übermitteln. Im Tarifkalkulator der Regulierungsbehörde sind alle Wettbewerber gleich zu behandeln und alle der Regulierungsbehörde zur Verfügung gestellten Konditionen transparent und nichtdiskriminierend zu veröffentlichen.
+(2) Stromhändler und sonstige Lieferanten, die Endverbraucher beliefern, sind verpflichtet,
+- 1. unverzüglich nach Verfügbarkeit die erforderlichen, aktuellen Informationen zu ihren Standardprodukten für die Lieferung von Strom unter Verwendung eindeutig nachvollziehbarer Produktbezeichnungen und Angabe des Angebotsbeginns sowie allfällige automatische Preisanpassungen und die hierfür relevanten Stichtage und
+- 2. jene Produkte für die Lieferung von Strom, die jeweils von mindestens 3 % der von ihnen versorgten Verbraucher im Sinne des § 1 Abs. 1 Z 2 KSchG sowie Kleinunternehmen in Anspruch genommen werden
+der Regulierungsbehörde zu melden und die dafür erforderlichen Daten in einer von dieser vorgegebenen elektronischen Form für die Eingabe in den Tarifkalkulator (§ 22 Z 3 E-ControlG) zu übermitteln. Stromhändler und sonstige Lieferanten, die Endverbraucher beliefern, sind verpflichtet, die Daten erforderlichenfalls umgehend zu aktualisieren. Im Tarifkalkulator der Regulierungsbehörde sind alle Wettbewerber gleich zu behandeln und alle der Regulierungsbehörde zur Verfügung gestellten Konditionen transparent und nichtdiskriminierend zu veröffentlichen.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40230562","since":"2021-01-08"} -->
@@ -1499,7 +1502,7 @@ Die Darstellung dieser Ausweisung wird einheitlich für alle Versorger aus der H
 (9) Die Regulierungsbehörde veröffentlicht jährlich einen Bericht zu den Ergebnissen der Prüfung der Stromkennzeichnungsdokumentationen.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40241923","since":"2022-02-15","amended_by":"BGBl. I Nr. 7/2022"} -->
+<!-- {"label":"§ 80","id":"NOR40254002","since":"2023-07-21","amended_by":"BGBl. I Nr. 94/2023"} -->
 
 **Allgemeine Geschäftsbedingungen für die Belieferung mit elektrischer Energie**
 § 80. (1) (Grundsatzbestimmung) Versorger haben Allgemeine Geschäftsbedingungen für die Belieferung mit elektrischer Energie für Kunden, deren Verbrauch nicht über einen Lastprofilzähler gemessen wird, zu erstellen. Die Allgemeinen Geschäftsbedingungen sowie ihre Änderungen sind der Regulierungsbehörde vor ihrem In-Kraft-Treten in elektronischer Form anzuzeigen und in geeigneter Form zu veröffentlichen.
@@ -1517,10 +1520,11 @@ Die Darstellung dieser Ausweisung wird einheitlich für alle Versorger aus der H
 - 8. Modalitäten, zu welchen der Kunde verpflichtet ist, Teilbetragszahlungen zu leisten, wobei eine Zahlung zumindest zehn Mal jährlich jedenfalls anzubieten ist;
 - 9. Modalitäten, zu welchen Verbrauchern im Sinne des § 1 Abs. 1 Z 2 KSchG und Kleinunternehmern für den Fall einer aus einer Jahresabrechnung resultierenden Nachzahlung die Möglichkeit einer Ratenzahlung gemäß § 82 Abs. 2a einzuräumen ist.
 (4) (Grundsatzbestimmung) Die Versorger haben ihre Kunden nachweislich vor Abschluss eines Vertrages über die wesentlichen Vertragsinhalte zu informieren. Zu diesem Zweck ist dem Kunden ein Informationsblatt auszuhändigen. Dies gilt auch, wenn der Vertragsabschluss durch einen Vermittler angebahnt wird.
+(4a) Bietet ein Versorger Lieferverträge an, welche die Preisschwankungen auf den Spotmärkten, einschließlich der Day-Ahead- und Intraday-Märkte, in Intervallen widerspiegeln, die mindestens den Abrechnungsintervallen des jeweiligen Marktes entsprechen (Floater-Tarif), muss er Verbraucher im Sinne des § 1 Abs. 1 Z 2 KSchG und Kleinunternehmer nachweislich vor Abschluss des Vertrags über Chancen sowie Kosten und Risiken von Floater-Tarifen informieren. Der Abschluss eines solchen Liefervertrags ist nur mit ausdrücklicher Zustimmung der Verbraucher und Kleinunternehmen zulässig. Während der Vertragslaufzeit hat der Lieferant über auftretende Risiken sowie für seine Kunden nachteilige Preisentwicklungen und -erwartungen rechtzeitig und auf verständliche Weise zu informieren. Verträge nach dieser Bestimmung dürfen jederzeit unter Einhaltung der Frist gemäß § 76 Abs. 1 gekündigt werden
 (5) Durch die Regelungen der Abs. 1 bis 4 bleiben die Bestimmungen des ABGB unberührt. Vorbehaltlich des Abs. 2a bleiben auch die Bestimmungen des KSchG unberührt.
 
 ## § 81
-<!-- {"label":"§ 81","id":"NOR40154986","since":"2013-08-07","amended_by":"BGBl. I Nr. 174/2013"} -->
+<!-- {"label":"§ 81","id":"NOR40254003","since":"2023-07-21","amended_by":"BGBl. I Nr. 94/2023"} -->
 
 **Mindestanforderungen an Rechnungen und Informations- und Werbematerial**
 § 81. (1) An Endverbraucher gerichtetes Informations- und Werbematerial sowie Rechnungen sind transparent und konsumentenfreundlich zu gestalten. Soweit über das Systemnutzungsentgelt und den Preis für die elektrische Energie gemeinsam informiert, diese gemeinsam beworben oder der Abschluss eines gemeinsamen Vertrages angeboten wird oder ein solcher abgerechnet werden soll, sind die Komponenten des Systemnutzungsentgelts, die Zuschläge für Steuern und Abgaben sowie der Preis für elektrische Energie in transparenter Weise getrennt auszuweisen. Die Angabe des Energiepreises hat jedenfalls in Cent/kWh sowie unter Anführung eines allfälligen Grundpreises zu erfolgen. Eine elektronische Übermittlung der Rechnungen ist über Kundenwunsch zulässig, das Recht des Kunden auf Rechnungslegung in Papierform darf jedoch vertraglich nicht ausgeschlossen werden. Für die Rechnungslegung in Papierform dürfen dem Kunden keinerlei Mehrkosten verrechnet werden.
@@ -1537,7 +1541,7 @@ Die Darstellung dieser Ausweisung wird einheitlich für alle Versorger aus der H
 - 9. Vorgehen zur Einleitung von Streitbeilegungsverfahren gemäß § 26 Energie-ControlG.
 (4) Netzbetreiber und Lieferanten haben Verbrauchs- und Abrechnungsdaten für eine Dauer von drei Jahren ab Verfügbarkeit für Zwecke der nachträglichen Kontrolle der Richtigkeit, Rechtmäßigkeit und für Auskünfte gegenüber berechtigten Endverbrauchern aufzubewahren und unentgeltlich an ihn und nur bei ausdrücklicher Anweisung durch den Endverbraucher an einen genannten Dritten zu übermitteln. Dies gilt unbeschadet der Befugnisse der Landesregierungen und der Regulierungsbehörde nach § 88, sofern diese Daten unmittelbar nach deren Auslesung mit Daten von anderen Endverbrauchern weitestmöglich aggregiert und anschließend anonymisiert werden und nur in dieser anonymisierten Form verwendet werden.
 (5) Teilbeträge sowohl für die Netznutzung als auch für die Energielieferung sind auf sachliche und angemessene Weise auf Basis des Letztjahresverbrauches zu berechnen. Liegt kein Jahresverbrauch vor, so sind die Teilbeträge auf Basis des zu erwartenden Stromverbrauchs, aufgrund der Schätzung des Verbrauchs vergleichbarer Kunden, zu berechnen. Die der Teilbetragsberechnung zugrundliegende Menge in kWh ist dem Kunden schriftlich oder auf dessen Wunsch elektronisch mitzuteilen.
-(6) Sind intelligente Messgeräte installiert, haben Endverbraucher zumindest das Wahlrecht zwischen einer monatlichen Rechnung und einer Jahresrechnung.
+(6) Sind intelligente Messgeräte installiert, haben Endverbraucher das Wahlrecht zwischen einer monatlichen Rechnung und einer Jahresrechnung. Auf dieses sind sie bei Vertragsabschluss samt einer Information über die damit verbundenen Auswirkungen auf die Verrechnung hinzuweisen.
 (7) Die Regulierungsbehörde kann bei begründetem Verdacht auf intransparentes Marktverhalten in Bezug auf Mehrfachtarifzeiten in Verbindung mit intelligenten Messgeräten mit Verordnung Vorgaben zur Transparenz dieser Tarife für Lieferanten vorschreiben. Außerdem kann die Regulierungsbehörde vorgeben, dass Lieferanten jedenfalls einen zeitunabhängigen Tarif anbieten müssen.
 (8) Lieferanten haben auf der Rechnung über die Möglichkeit eines Streitbeilegungsverfahrens gemäß § 26 Energie-ControlG zu informieren.
 
@@ -1816,7 +1820,7 @@ laufend zu beobachten.
 - 3. von allen übrigen Unternehmen gegen die Bestimmung des § 21 Abs. 1, § 23 Abs. 2 oder 5, § 37 Abs. 1, § 40, § 42 Abs. 1, 3, 5, 6 oder 7, § 45, § 66 Abs. 2, § 67 Abs. 2 § 77, § 80 Abs. 1, 3 oder 4, § 87 Abs. 1, 2 oder 3 oder § 88 Abs. 2 eine wirksame, verhältnismäßige und abschreckende Sanktion festzulegen ist.
 
 ## § 99
-<!-- {"label":"§ 99","id":"NOR40236273","since":"2021-07-28","amended_by":"BGBl. I Nr. 150/2021"} -->
+<!-- {"label":"§ 99","id":"NOR40254004","since":"2023-07-21","amended_by":"BGBl. I Nr. 94/2023"} -->
 
 **2. Hauptstück**
 **Verwaltungsübertretungen**
@@ -1829,6 +1833,7 @@ laufend zu beobachten.
 - 4. bewirkt, dass die in § 76 Abs. 2 vorgesehene Wechselfrist nicht eingehalten wird;
 - 5. entgegen § 76 Abs. 4 letzter Satz einen Prozess ohne Willenserklärung eines Endverbrauchers einleitet;
 - 6. seinen Verpflichtungen gemäß § 76 Abs. 5 bis Abs. 7 nicht entspricht;
+- 6a. seinen Verpflichtungen gemäß § 76a nicht nachkommt;
 - 7. entgegen Art. 4 Abs. 1 der Verordnung (EU) Nr. 1227/2011 eine Insider-Information nicht, nicht richtig, nicht vollständig, nicht effektiv oder nicht rechtzeitig bekannt gibt;
 - 8. entgegen Art. 4 Abs. 2 der Verordnung (EU) Nr. 1227/2011 eine Insider-Information nicht, nicht richtig, nicht vollständig oder nicht unverzüglich übermittelt;
 - 9. entgegen Art. 4 Abs. 3 der Verordnung (EU) Nr. 1227/2011 die zeitgleiche, vollständige und tatsächliche Bekanntgabe einer Information nicht sicherstellt;
@@ -1976,7 +1981,7 @@ sind vom Gericht mit einer Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (4) Die Zuständigkeit zur Durchführung des Hauptverfahrens wegen Missbrauchs einer Insider- Information obliegt dem Landesgericht für Strafsachen Wien. Dies gilt auch für das Verfahren wegen einer Tat, die zugleich den Tatbestand des Missbrauchs einer Insider-Information und den einer gerichtlich strafbaren Handlung anderer Art erfüllt.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40249055","since":"2022-12-31","amended_by":"BGBl. I Nr. 234/2022"} -->
+<!-- {"label":"§ 109","id":"NOR40254005","since":"2023-07-21","amended_by":"BGBl. I Nr. 94/2023"} -->
 
 **15. Teil**
 **Übergangs- und Schlussbestimmungen**
@@ -1989,6 +1994,8 @@ sind vom Gericht mit einer Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (6) § 92 Abs. 1 tritt am 1. Jänner 2018 in Kraft.
 (7) § 16b Abs. 6, § 80 Abs. 2 bis 2b, Abs. 3 Z 9 und Abs. 5, § 82 Abs. 1 Z 7, Abs. 2 Z 5, Abs. 2a und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 7/2022 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (8) § 77b tritt mit Ablauf des 31. Dezember 2024 außer Kraft.
+(9) § 65 Abs. 2, § 80 Abs. 4a, § 81 Abs. 6 und § 99 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2023 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(10) § 76a und § 81 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2023 treten mit 1. September 2023 in Kraft.
 
 ## § 110
 <!-- {"label":"§ 110","id":"NOR40194939","since":"2017-07-27","amended_by":"BGBl. I Nr. 108/2017"} -->
