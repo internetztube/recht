@@ -331,7 +331,7 @@ Vgl. BGBl. I Nr. 164/2023)
 (8) Abs. 1 bis 7 sind ist nicht auf Bewilligte für Glücksspielautomaten und Wettunternehmer, die aufgrund einer landesgesetzlichen Bewilligung eingerichtet sind, anzuwenden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40237247","since":"2021-12-01","amended_by":"BGBl. I Nr. 148/2021"} -->
+<!-- {"label":"§ 12","id":"NOR40254700","since":"2023-07-21","amended_by":"BGBl. I Nr. 97/2023"} -->
 
 **Behördliche Einsicht in das Register**
 § 12. (1) Die folgenden Behörden sind zu einer Einsicht in das Register berechtigt:
@@ -352,7 +352,7 @@ Vgl. BGBl. I Nr. 164/2023)
 - 7. die Abgabenbehörden des Bundes und das Bundesfinanzgericht für abgabenrechtliche Zwecke, wenn dies im Interesse der Abgabenerhebung zweckmäßig und angemessen ist;
 - 8. die Oesterreichische Nationalbank für die Zwecke der Wahrnehmung ihrer Aufgaben gemäß § 8 SanktG und § 5 des Devisengesetzes 2004;
 - 9. der Bundesminister für Inneres für die Zwecke der Wahrnehmung seiner Aufgaben gemäß § 8 SanktG;
-- 10. die Sicherheitsbehörden für Zwecke der Sicherheitspolizei.
+- 10. die Sicherheitsbehörden für Zwecke der Sicherheitspolizei;
 (2) Die Einsicht gemäß Abs. 1 hat im elektronischen Wege zu erfolgen. § 9 Abs. 2, 4, 5 und 8 sind sinngemäß anzuwenden. Eine Einsicht gemäß Abs. 1 ist für jeden Stichtag möglich, zu dem Daten im Register erfasst sind. Sofern dies beantragt wird, sind in einen einfachen oder erweiterten Auszug auch historische Daten gemäß § 9 Abs. 4 Z 1 bis 4, 5 lit. a bis d bis g, 6 lit. a bis d, f bis h, 7 und 8 sowie Abs. 5 Z 2 aufzunehmen. Zudem kann auch beantragt werden, dass auch alle Rechtsträger angezeigt werden, bei dem ein bestimmter Rechtsträger als oberster Rechtsträger gemeldet wurde. § 9 Abs. 4 Schlussteil ist nur auf Behörden gemäß Abs. 1 Z 3 lit. d bis g sinngemäß anzuwenden.
 (3) Die Registerbehörde, die Geldwäschemeldestelle und die Kriminalpolizei, die Staatsanwaltschaften und die Gerichte für strafrechtliche Zwecke können durch Eingabe eines oder mehrere Identifikatoren einer natürlichen Person alle Rechtsträger suchen, bei denen diese Person als wirtschaftlicher Eigentümer gemeldet wurde und einen Auszug anfordern, der sämtliche in dem Register über diese Person gespeicherten Daten enthält. Dieser Auszug wird mit einer Amtssignatur der Registerbehörde versehen.
 (4) Die Registerbehörde, die Geldwäschemeldestelle und die Kriminalpolizei, die Staatsanwaltschaften und die Gerichte für strafrechtliche Zwecke dürfen zu einem gemeldeten obersten Rechtsträger alle Rechtsträger suchen, bei denen dieser oberste Rechtsträger gemeldet wurde.
@@ -444,7 +444,7 @@ Der Bundesminister für Finanzen hat jährlich zu prüfen, ob die Summe der vere
 (Anm.: Abs. 3 und 4 mit Ablauf des 31.12.2020 außer Kraft getreten)
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40230907","since":"2021-01-23","amended_by":"BGBl. I Nr. 25/2021"} -->
+<!-- {"label":"§ 19","id":"NOR40254706","since":"2023-07-21","amended_by":"BGBl. I Nr. 97/2023"} -->
 
 **Inkrafttreten**
 § 19. (1) Dieses Bundesgesetz tritt mit Ausnahme der § 1 und § 2 am 15. Jänner 2018 in Kraft. § 1 und § 2 treten mit dem der Kundmachung folgenden Tag in Kraft.
@@ -455,6 +455,16 @@ Der Bundesminister für Finanzen hat jährlich zu prüfen, ob die Summe der vere
 (6) § 14 Abs. 6 und § 16 Abs. 1, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
 (7) § 18 Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 (8) § 1 Abs. 2 Einleitungssatz, § 1 Abs. 2 Z 17 bis 19, § 1 Abs. 2 Schlussteil, § 3 Abs. 6 bis 8, § 5a Abs. 1 Z 3, § 5a Abs. 5 und 8, § 7 Abs. 2, § 9 Abs. 1 Z 11, § 9 Abs. 2, § 9 Abs. 9, § 11 Abs. 1, § 15 Abs. 1 Z 3 und 6 und § 20 Abs. 1 Z 25 in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2021 treten am 1. April 2021 in Kraft. Dieses Bundesgesetz in der Fassung des Bundesgesetzes BGBl. I Nr. 25/2021 ist auf meldepflichtige ausländische Rechtsträger sowie Trusts und trustähnliche Vereinbarungen anzuwenden, deren Verwaltung sich nicht im Inland oder in einem anderen Mitgliedstaat befindet, die sich nach dem 1. April 2021 verpflichtet haben, Eigentum an einem im Inland gelegenen Grundstück zu erwerben.
+(9) In der Fassung des Bundesgesetzes BGBl. I Nr. 97/2023 treten in Kraft:
+- 1. § 1 Abs. 2 Z 9, Abs. 3 Z 2 und Abs. 4, § 2 Z 2 lit. d und Z 3 lit. a sublit. bb, § 3 Abs. 4 Z 1, § 3 Abs. 4 3. Satz, § 3 Abs. 6, § 5 Abs. 1 Z 1 lit. a, § 5 Abs. 1 Schlussteil, § 5a Abs. 3 Z 2, § 5a Abs. 4 und 7, § 6 Abs. 4, § 6 Abs. 6, § 7 Abs. 1 erster Satz, § 7 Abs. 2, § 9 Abs. 2b, § 9 Abs. 4 Z 5 lit. a und Z 6 lit. a, § 9 Abs. 7a, § 10a Abs. 1, § 12 Abs. 1 Z 6, 7, 11 und 12 sowie Abs. 2 und 11, § 13 Abs. 1 und 2, § 14 Abs. 3 Z 4, Abs. 4 und 7, § 14a, § 15 Abs. 1 Z 4, Abs. 4 und 6a, § 16 Abs. 3 und § 20 Abs. 1 Z 25 bis 28 und Abs. 1a sowie das Inhaltsverzeichnis zu Eintrag § 14a mit 1. August 2023,
+- 2. § 9 Abs. 2a, § 10, § 17 Abs. 1 Z 3b, Z 4 und Abs. 4 Z 3 sowie das Inhaltsverzeichnis zu Eintrag § 10 mit 1. September 2023,
+- 3. § 12 Abs. 3, 4, 7, 9 und 10 mit 12. Dezember 2023,
+- 4. § 17 Abs. 2a mit 1. Jänner 2024,
+- 5. § 12 Abs. 8 mit 16. April 2024,
+- 6. § 5 Abs. 1 Z 2 letzter Satz, Z 3 lit. c und d, Z 3 Schlussteil und Z 3a und § 9 Abs. 4 Z 7e mit 1. Juli 2024 und sind auf Meldungen anzuwenden, die nach dem 30. Juni 2024 an das Register übermittelt werden,
+- 7. § 5 Abs. 3, § 7 Abs. 1 zweiter und dritter Satz, Abs. 2a mit 17. September 2024 und
+- 8. § 2 Z 1 lit. b sublit. dd, § 6 Abs. 6a, § 9 Abs. 4 Z 7d, 7f und 7g, Abs. 9 Z 4 bis 8, § 10a Abs. 3 und 3a mit 10. Dezember 2024.
+Die Änderungen in § 5 Abs. 1 Z 2, Z 3 lit. c und d und Z 3a sind auf Meldungen anzuwenden, die nach dem 30. Juni 2024 übermittelt werden.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40230911","since":"2021-04-01","amended_by":"BGBl. I Nr. 25/2021"} -->
