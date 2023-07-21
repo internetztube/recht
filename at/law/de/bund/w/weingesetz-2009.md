@@ -118,7 +118,7 @@ so nachteilig verändert sind, dass sie von der normalen Beschaffenheit von Erze
 (6) Die zuständigen Behörden für die Kontrolle von Landwein gemäß Art. 93 Abs. 1 lit. b ii der Verordnung (EU) Nr. 1308/2013 sind die Bundeskellereiinspektion sowie das Bundesamt für Weinbau in Eisenstadt und die Höhere Bundeslehranstalt und Bundesamt für Wein- und Obstbau in Klosterneuburg. Die zuständigen Behörden haben bei der Kontrolle von Landwein den Kriterien von Art. 4 der Verordnung (EG) Nr. 882/2004 zu entsprechen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40214529","since":"2019-06-13","amended_by":"BGBl. I Nr. 48/2019"} -->
+<!-- {"label":"§ 10","id":"NOR40254625","since":"2023-07-21","amended_by":"BGBl. I Nr. 91/2023"} -->
 
 **Qualitätswein**
 § 10. (1) Wein darf unter der Bezeichnung „Qualitätswein“ in Verkehr gebracht werden, wenn
@@ -140,7 +140,7 @@ so nachteilig verändert sind, dass sie von der normalen Beschaffenheit von Erze
 - 4. der vorhandene Alkoholgehalt höchstens 12,9 vol. beträgt, und
 - 5. keine Süßung stattgefunden hat.
 (6) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat durch Verordnung jene Rebsorten festzulegen, die auf Grund des Klimas und der Bodenbeschaffenheit geeignet sind, hochwertige Keltertrauben hervorzubringen (Qualitätsweinrebsorten).
-(7) Wein darf unter der Bezeichnung „Districtus Austriae Controllatus“ oder „DAC“ in Verkehr gebracht werden, wenn er zusätzlich den gemäß § 34 Abs. 1 festgesetzten Bedingungen für regionaltypische Qualitätsweine mit Herkunftsprofilen entspricht. Die Bezeichnung „Districtus Austriae Controllatus“ oder „DAC“ ist in Verbindung mit dem jeweiligen durch Verordnung gemäß § 34 Abs. 1 festgelegten Gebiet anzugeben. Entspricht die Bezeichnung einer geografischen Angabe gemäß § 21, so darf diese nur in Verbindung mit der Angabe „Districtus Austriae Controllatus“ oder „DAC“ und unter den entsprechenden Voraussetzungen verwendet werden. Für Qualitätsweine aus Trauben von DAC-Gebieten, die nicht als DAC-Weine in Verkehr gebracht werden, dürfen keine kleineren geografischen Angaben als das Bundesland verwendet werden, wenn dies in den entsprechenden DAC-Verordnungen festgelegt ist. Abweichend von § 2 Absatz 6 der Branchenverband-Verordnung, BGBl II Nr. 164/2011 idgF, sind dahingehende Beschlüsse der Regionalen Weinkomitees einstimmig zu fassen. Der Begriff „Districtus Austriae Controllatus“ oder „DAC“ ist ein traditioneller Begriff im Sinne von Art. 112 der Verordnung (EU) Nr. 1308/2013 in Verbindung mit Anhang XII Teil A der VO (EG) Nr. 607/2009.
+(7) Wein darf unter der Bezeichnung „Districtus Austriae Controllatus“ oder „DAC“ in Verkehr gebracht werden, wenn er zusätzlich den gemäß § 34 Abs. 1 festgesetzten Bedingungen für regionaltypische Qualitätsweine mit Herkunftsprofilen entspricht. Die Bezeichnung „Districtus Austriae Controllatus“ oder „DAC“ ist in Verbindung mit dem jeweiligen durch Verordnung gemäß § 34 Abs. 1 festgelegten Gebiet anzugeben. Entspricht die Bezeichnung einer geografischen Angabe gemäß § 21, so darf diese nur in Verbindung mit der Angabe „Districtus Austriae Controllatus“ oder „DAC“ und unter den entsprechenden Voraussetzungen verwendet werden. Für Qualitätsweine aus Trauben von DACGebieten, die nicht als DACWeine in Verkehr gebracht werden, dürfen kleinere geografischen Angaben als das Bundesland nur verwendet werden, wenn dadurch der Schutz der geschützten Ursprungsbezeichnung gemäß Artikel 103 der Verordnung (EU) Nr. 1308/2013 nicht berührt wird. Abweichend von § 2 Absatz 6 der Branchenverband-Verordnung, BGBl II Nr. 164/2011 idgF, sind Beschlüsse der Regionalen Weinkomitees über den Vorbehalt kleinerer geografischer Einheiten gem. § 21 Abs. 1 Ziffer 3 bis 6 für DACWeine einstimmig zu fassen. Der Begriff „Districtus Austriae Controllatus“ oder „DAC“ ist ein traditioneller Begriff im Sinne von Art. 112 der Verordnung (EU) Nr. 1308/2013 in Verbindung mit Anhang XII Teil A der Verordnung (EG) Nr. 607/2009.
 (8) Die Bezeichnung mit dem Namen einer kleineren geografischen Einheit als das Weinbaugebiet ist auch dann zulässig, wenn
 - 1. der Wein mit einem Erzeugnis gesüßt worden ist, das im gleichen Weinbaugebiet gewonnen wurde, oder
 - 2. der Wein aus einer Mischung von Trauben, Traubenmosten oder Jungweinen, die aus einer geografischen Einheit stammen, deren Name für die Bezeichnung vorgesehen ist, mit einem Erzeugnis gewonnen wurde, das zwar im gleichen Weinbaugebiet, aber außerhalb der genannten geografischen Einheit gewonnen wurde, sofern der Qualitätswein zu mindestens 85 % aus Trauben gewonnen wurde, die in der geografischen Einheit geerntet wurden, deren Namen er trägt.
@@ -284,15 +284,17 @@ so nachteilig verändert sind, dass sie von der normalen Beschaffenheit von Erze
 (3) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft kann mit Verordnung Bestimmungen für die Verwendung der Begriffe „Heuriger“, „Schilcher“ und „Bergwein“ festlegen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40181270","since":"2016-06-14","amended_by":"BGBl. I Nr. 47/2016"} -->
+<!-- {"label":"§ 21","id":"NOR40254626","since":"2023-07-21","amended_by":"BGBl. I Nr. 91/2023"} -->
 
 **Geografische Angaben inländischer Weine**
 § 21. (1) Wein, der ausschließlich aus Trauben bereitet wurde, die im Inland geerntet wurden, und der im Inland hergestellt wurde, darf nur mit einer Bezeichnung in Verkehr gebracht werden, die auf die österreichische Herkunft hinweist, wie „Österreichischer Wein“, „Wein aus Österreich“ oder „Österreich“. Bei der Bezeichnung eines Weines mit dem Namen einer kleineren geografischen Einheit als „Österreich“ sind folgende Angaben zu verwenden:
 - 1. Weinbauregionen,
 - 2. Weinbaugebiete,
 - 3. Großlagen,
-- 4. Gemeinden (Gemeindeteil),
-- 5. Rieden in Verbindung mit dem Namen der Gemeinde (Gemeindeteil), in der die Riede liegt, sofern sich dieser Gemeindename (Gemeindeteil) nicht bereits aus der Abfüllerangabe ergibt. Der Angabe einer Riedbezeichnung ist das Worte „Ried“ voranzustellen. Die Angabe einer Katastralgemeinde (eines Gemeindeteiles) ist nicht zulässig, wenn der Name der Katastralgemeinde (des Gemeindeteiles) als Riedenbezeichnung verwendet wird. In Hinblick auf das Irreführungsverbot sind Marken und Phantasiebezeichnungen unzulässig, die durch Worte oder Wortteile den unzutreffenden Eindruck einer existierenden oder nicht existierenden Herkunftsangabe erwecken; insbesondere unter Verwendung geographischer Begriffe wie „Berg“, „Hügel“ oder „Tal“.
+- 4. Ortsübergreifende Weinbaugemeinden,
+- 5. Gemeinden (Gemeindeteil),
+- 6. Rieden in Verbindung mit dem Namen der Gemeinde (Gemeindeteil) oder in Verbindung mit dem Namen der ortsübergreifenden Weinbaugemeinde, in der die Riede liegt.
+Der Angabe einer Riedbezeichnung ist das Wort „Ried“ voranzustellen. Die Angabe einer Katastralgemeinde (eines Gemeindeteiles) ist nicht zulässig, wenn der Name der Katastralgemeinde (des Gemeindeteiles) als Riedenbezeichnung verwendet wird. In Hinblick auf das Irreführungsverbot sind Marken und Phantasiebezeichnungen unzulässig, die durch Worte oder Wortteile den unzutreffenden Eindruck einer existierenden oder nicht existierenden Herkunftsangabe erwecken; insbesondere unter Verwendung geographischer Begriffe wie „Berg“, „Hügel“ oder „Tal“.
 (2) Die Bundesländer Burgenland, Niederösterreich und Wien bilden die Weinbauregion Weinland. Die Bundesländer Kärnten, Oberösterreich, Salzburg, Tirol und Vorarlberg bilden die Weinbauregion Bergland. Das Bundesland Steiermark bildet die Weinbauregion Steirerland.
 (3) Weinbaugebiete sind:
 - 1. die Weinbaugebiete der Weinbauregion Weinland:
@@ -341,8 +343,9 @@ die politischen Bezirke Leibnitz, Graz Stadt, Graz Umgebung, Deutschlandsberg, V
 - 4. die Herkunftsgebiete für regionaltypische Qualitätsweine mit Herkunftsprofilen gemäß § 34 Abs. 1.
 (4) Eine Großlage im Sinne dieses Bundesgesetzes ist eine Weinbaufläche innerhalb eines Weinbaugebietes, die die Hervorbringung gleichartiger und gleichwertiger Weine erwarten lässt. Soweit es im Interesse der Anpassung an gegebene Marktstrukturen sowie zur Erreichung eines marktkonformen Angebotes erforderlich erscheint, hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft Großlagen durch Verordnung festzusetzen.
 (5) Eine Riede im Sinne dieses Bundesgesetzes ist ein Gebietsteil einer Gemeinde, der sich durch natürliche oder künstliche Grenzen oder infolge der weinbaulichen Nutzung als selbstständiger Gebietsteil darstellt und entweder schon bisher als Weinbauriede bezeichnet wurde oder infolge der Lage und Bodenbeschaffenheit die Hervorbringung gleichartiger und gleichwertiger Weine erwarten lässt.
-(6) Die Angabe einer Weinbauregion (Abs. 1 Z 1) und eines Weinbaugebietes (Abs. 1 Z 2) darf nur für Wein aus Trauben verwendet werden, die ausschließlich aus der angegebenen Region oder dem angegebenen Gebiet stammen. Die Angabe einer Großlage, einer Gemeinde oder einer Riede darf, in Hinblick auf § 10 Abs. 8, nur für Wein aus Trauben verwendet werden, die zumindest zu 85% aus der angegebenen Großlage, Gemeinde oder Riede stammen, und der Rest aus dem Weinbaugebiet.
+(6) Die Angabe einer Weinbauregion (Abs. 1 Z 1) und eines Weinbaugebietes (Abs. 1 Z 2) darf nur für Wein aus Trauben verwendet werden, die ausschließlich aus der angegebenen Region oder dem angegebenen Gebiet stammen. Die Angabe einer Großlage, einer ortsübergreifenden Weinbaugemeinde, einer Gemeinde oder einer Riede darf, in Hinblick auf § 10 Abs. 8, nur für Wein aus Trauben verwendet werden, die zumindest zu 85% aus der angegebenen Großlage, ortsübergreifenden Weinbaugemeinde, Gemeinde oder Riede stammen, und der Rest aus dem Weinbaugebiet.
 (7) Der Name einer Gemeinde, eines Weinbaugebietes und einer Weinbauregion kann jedoch auch dann angegeben werden, wenn höchstens 15% der Trauben aus einer an die namengebenden Gemeinde angrenzende Gemeinde in einem anderen Weinbaugebiet oder einer anderen Weinbauregion stammen, sofern die Weingärten von einem Betrieb der namengebenden Gemeinde aus bewirtschaftet werden und das Lesegut zur Verarbeitung dort hingebracht wurde.
+(8) Eine ortsübergreifende Weinbaugemeinde im Sinne dieses Bundesgesetzes ist eine Weinbaufläche innerhalb eines Weinbaugebietes, die sich über mehrere Weinbaugemeinden oder Gemeindeteile erstreckt und die die Hervorbringung gleichartiger und gleichwertiger Weine erwarten lässt. Die ortsübergreifende Weinbaugemeinde wird mit dem Namen einer der in dieser Weinbaufläche gelegenen Gemeinde oder mit dem Namen eines der in dieser Weinbaufläche gelegenen Gemeindeteils bezeichnet. Soweit es im Interesse der Anpassung an gegebene Marktstrukturen sowie zur Erreichung eines marktkonformen Angebotes erforderlich erscheint, hat der Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft ortsübergreifende Weinbaugemeinden durch Verordnung festzusetzen.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40111459","since":"2009-11-18"} -->
@@ -423,10 +426,11 @@ erlassen.
 (5) Protokolldaten über tatsächlich durchgeführte Verarbeitungsvorgänge, wie insbesondere Änderungen, Abfragen und Übermittlungen, sind drei Jahre lang aufzubewahren.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40111464","since":"2009-11-18"} -->
+<!-- {"label":"§ 27","id":"NOR40254627","since":"2023-07-21","amended_by":"BGBl. I Nr. 91/2023"} -->
 
-**Formblätter**
-§ 27. Sofern es zur Verbesserung der Kontrollmöglichkeiten erforderlich ist, kann der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft durch Verordnung vorschreiben, dass für Meldungen, Anträge, Aufzeichnungen oder Zeugnisse, insbesondere für Ernte- und Bestandsmeldung, Absichtsmeldung und Mostwäger-Bestätigung, bestimmte Formblätter und Datenträger zu verwenden sind.
+**Formblätter und Datenträger**
+§ 27. (1) Zur Verbesserung der Kontrollmöglichkeiten kann der Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft durch Verordnung vorsehen, dass für Meldungen, Anträge, Aufzeichnungen oder Zeugnisse, insbesondere für Ernte- und Bestandsmeldung, Absichtsmeldung und Mostwäger-Bestätigung, bestimmte Formblätter und Datenträger sowie bestimmte Formen der elektronischen Datenübertragung zu verwenden sind und den Inhalt der Formblätter und Datenträger festlegen.
+(2) Der Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft kann in einer Verordnung die Verwendung der Weindatenbank für die in Abs. 1 genannten Meldungen, Anträge, Aufzeichnungen oder Zeugnisse verpflichtend vorsehen.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40111465","since":"2009-11-18"} -->
@@ -922,7 +926,7 @@ begeht, sofern die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe
 § 73. Sofern in diesem Bundesgesetz nicht ausdrücklich anderes bestimmt ist, ist mit seiner Vollziehung der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft, in Angelegenheiten jedoch, die den Wirkungsbereich eines anderen Bundesministers betreffen, dieser Bundesminister betraut.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40203137","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 74","id":"NOR40254629","since":"2023-07-21","amended_by":"BGBl. I Nr. 91/2023"} -->
 
 **Inkrafttreten; Außerkrafttreten**
 § 74. (1) Mit Inkrafttreten dieses Bundesgesetzes tritt das Weingesetz 1999 über den Verkehr mit Wein und Obstwein (Weingesetz 1999), BGBl. I Nr. 141/1999, mit Ausnahme der Verfassungsbestimmung des § 29 (Mengenbeschränkung), außer Kraft.
@@ -932,3 +936,4 @@ begeht, sofern die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe
 (4) (Verfassungsbestimmung) Das Weingesetz 1999, BGBl. I Nr. 141/1999, tritt mit Ablauf des Tages der Kundmachung des Bundesgesetzes BGBl. I Nr. 177/2013 außer Kraft.
 (5) Die §§ 23 und 29 samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 177/2013 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (6) § 26a samt Überschrift in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.
+(7) Das Inhaltsverzeichnis, § 10 Abs. 7, § 21 Abs. 1, 6 und 8 sowie § 27 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2023 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 29 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2023 tritt gleichzeitig mit dem Inkrafttreten der vom Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft gemäß § 27 Abs. 2 erlassenen Verordnung in Kraft. Die mit BGBl. I Nr. 91/2023 in Kraft getretene Änderung der Bestimmungen des § 21 Abs. 1 Z 6 hinsichtlich der Angabe der Rieden in Verbindung mit dem Namen der Gemeinde (Gemeindeteil) gilt für Weine ab dem Jahrgang 2023. Vor Inkrafttreten der geänderten Bestimmung gedruckte Etiketten, die den bis dahin geltenden Bestimmungen entsprechen, dürfen bis zur Erschöpfung der Bestände verwendet werden.
