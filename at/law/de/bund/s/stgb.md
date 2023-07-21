@@ -3711,13 +3711,13 @@ B. Dieser Artikel tritt mit 1. Jänner 2005 in Kraft.
 C. Die durch lit. A dieses Artikels geänderten Strafbestimmungen sind in Strafsachen nicht anzuwenden, in denen vor ihrem In-Kraft-Treten das Urteil in erster Instanz gefällt worden ist. Nach Aufhebung eines Urteils infolge Nichtigkeitsbeschwerde, Berufung, Wiederaufnahme oder Erneuerung des Strafverfahrens oder infolge eines Einspruches ist jedoch im Sinne der §§ 1, 61 StGB vorzugehen.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR12160279","since":"1993-10-01"} -->
+<!-- {"label":"Art. 2","id":"NOR40254292","since":"2023-07-21"} -->
 
-**Artikel II**
-**Inkrafttreten und Schlußbestimmungen**
-**(Anm.: aus BGBl. Nr. 527/1993, zu den §§ 164, 165, 165a, 167, 278 und 278a, BGBl. Nr. 60/1974)**
-(1) Dieses Bundesgesetz tritt mit 1. Oktober 1993 in Kraft.
-(2) Wird in anderen Bundesgesetzen auf Bestimmungen verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes neue Bestimmungen wirksam werden, so sind diese Verweisungen auf die entsprechenden neuen Bestimmungen zu beziehen.
+**Artikel 2**
+**Inkrafttreten und Übergangsbestimmungen**
+**(Anm.: aus BGBl. I Nr. 100/2023 zu den §§ 74, 261, 265a, 304, 305, 306, 307, 307a, 307b und 308, BGBl. Nr. 60/1974)**
+(1) Art. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2023 tritt mit 1. September 2023 in Kraft.
+(2) Die Bundesministerin bzw. der Bundesminister für Justiz hat die Anwendung der §§ 265a, 304 Abs. 1a und 307 Abs. 1a StGB durch die Staatsanwaltschaften und Gerichte für den Zeitraum bis 31. Dezember 2027 zu evaluieren und dem Nationalrat spätestens bis zum 30. Juni 2028 einen Bericht über das Ergebnis der Evaluierung vorzulegen. Im Bericht ist auch die Anzahl der in Zusammenhang mit den genannten Bestimmungen geführten Verfahren (Anzeigen, anonyme Hinweise, Zurücklegungen von Anzeigen, Ermittlungsverfahren, Einstellungen von Ermittlungsverfahren, Anklagen, Urteile, Rechtsmittelentscheidungen) anzuführen
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40252087","since":"2023-04-21"} -->
