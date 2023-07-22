@@ -121,7 +121,7 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 § 15. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, soweit die Sozialversicherungsträger und ihr Verband betroffen sind, im Einvernehmen mit dem Bundesminister für Arbeit und Soziales betraut.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40217837","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 16","id":"NOR40254842","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 § 16. (1) § 2 Abs. 1 und § 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/1998 treten mit 1. Jänner 1998 in Kraft und sind auf Sachverhalte anzuwenden, die nach dem 31. Dezember 1997 verwirklicht wurden.
 (2) § 1 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2004 ist auf Zeiträume anzuwenden, die nach dem 31. Dezember 2003 liegen.
@@ -130,3 +130,4 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 (5) § 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2017 tritt mit 1. Jänner 2017 in Kraft.
 (6) § 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 tritt mit 1. Jänner 2020 in Kraft.
 (7) § 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt mit 1. Juli 2020 in Kraft.
+(8) § 1a, § 2 Abs. 1, § 3 Abs. 3, § 4, § 5, § 6 Abs. 1 und 2, § 7, § 8, § 10 und § 15, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2023, treten mit 1. Jänner 2024 in Kraft. § 6 Abs. 1 und § 10, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2023, sind erstmals auf Erklärungen anzuwenden, die den Jänner 2024 betreffen; auf Erklärungen die ein Kalendermonat vor dem Jänner 2024 betreffen, ist dieses Bundesgesetz in der Fassung BGBl. I Nr. 104/2019 anzuwenden. § 6 Abs. 2 und § 10, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2023, sind erstmals auf Erklärungen anzuwenden, die das Kalenderjahr 2024 betreffen; auf Erklärungen die ein Kalenderjahr vor dem Jahr 2024 betreffen, ist dieses Bundesgesetz in der Fassung BGBl. I Nr. 104/2019 anzuwenden.
