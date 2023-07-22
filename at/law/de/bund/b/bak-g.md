@@ -122,18 +122,6 @@ In den Fällen der Z 11 bis 13 kommt eine Zuständigkeit des Bundesamtes nur dan
 **Sprachliche Gleichbehandlung**
 § 12. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnungen auf bestimmte natürliche Personen ist die geschlechtsspezifische Form zu verwenden.
 
-## § 13
-<!-- {"label":"§ 13","id":"NOR40251029","since":"2023-02-25","amended_by":"BGBl. I Nr. 6/2023"} -->
-
-**Inkrafttreten**
-§ 13. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2010 in Kraft.
-(2) Die §§ 1, 4 und 6 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2012 treten mit 1. April 2012 in Kraft.
-(3) Der Titel, Kurztitel und die Abkürzung sowie § 4 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2013 treten mit Ablauf des Tages ihrer Kundmachung in Kraft.
-(4) § 4 Abs. 1 Z 8b tritt mit Ablauf des Tages seiner Kundmachung in Kraft.
-(5) § 4 sowie § 8 Abs. 4 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2017 treten mit Ablauf des Tages ihrer Kundmachung in Kraft.
-(6) § 4 Abs. 1 Z 9a und 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2019 treten mit 28. Dezember 2019 in Kraft.
-(7) §§ 1, 8 Abs. 1 und 9 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2023 treten mit Ablauf des Tages ihrer Kundmachung in Kraft.
-
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40108479","since":"2010-01-01"} -->
 
