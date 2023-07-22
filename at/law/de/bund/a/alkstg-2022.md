@@ -143,14 +143,16 @@ ist vom Inhaber eines Betriebes, der diese Erzeugnisse hergestellt hat, beim Zol
 (4) Wer für Aromen eine Steuervergütung oder Steuerbefreiung beanspruchen will, ist verpflichtet, bei ihrer Weitergabe die Handelspapiere mit folgender Aufschrift zu kennzeichnen: „Die Aromen dürfen ohne alkoholsteuerrechtliche Nachteile nur zur Herstellung von Lebensmitteln, ausgenommen alkoholhaltige Getränke, verwendet werden.``
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40240783","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
+<!-- {"label":"§ 8","id":"NOR40254605","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 **2. Entstehung, Anmeldung und Fälligkeit der Steuer**
 **Entstehen der Steuerschuld**
 § 8. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, entsteht die Steuerschuld durch Überführung des Alkohols in den steuerrechtlich freien Verkehr. Alkohol wird in den steuerrechtlich freien Verkehr übergeführt durch:
 - 1. die Wegbringung von Erzeugnissen aus einem Steuerlager, ohne dass sich ein weiteres Steueraussetzungsverfahren (§ 19) oder Austauschverfahren (§ 31 Abs. 4) anschließt, oder durch die Entnahme zum Verbrauch in einem Steuerlager,
 - 2. den Beginn mit der Herstellung von Alkohol unter Abfindung,
-- 3. die Wegbringung von Alkohol aus einem Verwendungsbetrieb,
+  - 3. a) die Wegbringung von Alkohol aus einem Verwendungsbetrieb,
+  - b) die Nichtaufnahme aufgrund eines Freischeins unversteuert bezogenen Alkohols in den Verwendungsbetrieb,
+  - c) die Überschreitung der in § 11 Abs. 5 genannten Menge,
 - 4. die Herstellung, einschließlich der Verarbeitung, von Alkohol in anderer Weise als nach Z 2 außerhalb eines Steuerlagers die als solche als gewerblich gilt,
 - 4a. die Gewinnung oder Erzeugung von Alkohol im Sinne des § 31 Abs. 1 Z 5 außerhalb eines Steuerlagers,
 - 5. den Entzug des Vergällungsmittels aus einem unversteuerten Erzeugnis außerhalb des Steuerlagers oder das Beifügen von Stoffen, die die Wirkung des Vergällungsmittels beeinträchtigen,
@@ -165,7 +167,7 @@ ist vom Inhaber eines Betriebes, der diese Erzeugnisse hergestellt hat, beim Zol
 (4) Die Steuerschuld entsteht
 - 1. in den Fällen des Abs. 1 Z 1 im Zeitpunkt der Wegbringung oder Entnahme zum Verbrauch;
 - 2. in den Fällen des Abs. 1 Z 2, 4, 4a und 7 im Zeitpunkt der Herstellung;
-- 3. in den Fällen des Abs. 1 Z 3 und 8 im Zeitpunkt der Wegbringung, der Verwendung oder der Feststellung von Fehlmengen;
+- 3. in den Fällen des Abs. 1 Z 3 und 8 im Zeitpunkt der Wegbringung, des Bezuges, der Verwendung oder der Feststellung von Fehlmengen;
 - 4. in den Fällen des Abs. 1 Z 5 im Zeitpunkt des Entzugs des Vergällungsmittels oder des Beifügens von Stoffen;
 - 5. in den Fällen des Abs. 1 Z 6 im Zeitpunkt des Verbrauchs oder der Verwendung;
 - 6. in den Fällen des Abs. 1 Z 9 im Zeitpunkt der Unregelmäßigkeit nach § 46;
@@ -201,7 +203,7 @@ ist vom Inhaber eines Betriebes, der diese Erzeugnisse hergestellt hat, beim Zol
 (6) Die Anmeldung hat grundsätzlich elektronisch zu erfolgen. Fehlen die technischen Voraussetzungen zur Übermittlung im elektronischen Weg, hat die Anmeldung papiermäßig zu erfolgen. Sind amtliche Vordrucke oder Muster dafür vorgesehen, so sind diese zu verwenden. Der Bundesminister für Finanzen wird ermächtigt, den Inhalt und das Verfahren der elektronischen Übermittlung der Steueranmeldung mit Verordnung festzulegen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40240786","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
+<!-- {"label":"§ 11","id":"NOR40254606","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 **3. Steuerfreie Verwendung**
 **Freischein, Verwendungsbetrieb**
@@ -209,8 +211,13 @@ ist vom Inhaber eines Betriebes, der diese Erzeugnisse hergestellt hat, beim Zol
 (2) Ein Freischein ist auf Antrag des Inhabers des Betriebes, in dem der Alkohol verwendet werden soll (Verwendungsbetrieb) auszustellen, wenn kein Ausschließungsgrund (Abs. 3) vorliegt.
 (3) Freischeine dürfen nicht ausgestellt werden, wenn die bestimmungsgemäße Verwendung des Alkohols durch Überwachungsmaßnahmen des Zollamtes Österreich nicht gesichert werden kann oder nur durch umfangreiche oder zeitraubende Maßnahmen gesichert werden könnte.
 (4) Der Antrag auf Ausstellung des Freischeins ist beim Zollamt Österreich schriftlich einzubringen. Der Antrag muss alle Angaben über die für die Ausstellung des Freischeins erforderlichen Voraussetzungen enthalten; beizufügen sind die Unterlagen für den Nachweis oder die Glaubhaftmachung der Angaben, eine Beschreibung des Verwendungsbetriebes und eine Beschreibung der Lagerung, der Verwendung und des Verbrauches von Alkohol im Betrieb. Das Zollamt Österreich hat das Ergebnis der Überprüfung der eingereichten Beschreibungen in einer mit dem Betriebsinhaber aufzunehmenden Niederschrift (Befundprotokoll) festzuhalten. Auf diese Beschreibungen kann in späteren Eingaben des Antragstellers Bezug genommen werden, soweit Änderungen der darin angegebenen Verhältnisse nicht eingetreten sind.
-(5) Abweichend von Abs. 1 bis 4 ist für die Inanspruchnahme der Begünstigung nach § 4 Abs. 1 Z 1 kein Freischein erforderlich, wenn die erstmalige Aufnahme der Herstellung von Arzneimitteln dem Zollamt Österreich vorweg angezeigt wird und solange innerhalb eines Kalenderjahres eine für diesen Zweck unversteuert bezogene Menge von 150 l A nicht überschritten wird.
-(6) Die Anzeige nach Abs. 5 muss Name (Firma) und Anschrift des Beziehers, die Bezeichnung und Anschrift des Betriebes, eine Beschreibung der beabsichtigten Verwendung des Alkohols für die Herstellung von Arzneimitteln und die voraussichtlich verwendete Menge enthalten. Der Bezieher ist verpflichtet, dem Zollamt Österreich jede Änderung der in der Anzeige angegebenen Verhältnisse ohne ungerechtfertigten Aufschub mitzuteilen. Der Alkohol ist unverzüglich in den Betrieb aufzunehmen. Betriebe, die diese Begünstigung in Anspruch nehmen, gelten für die Anwendung von § 38 Abs. 1 Z 2 und § 90 als Verwendungsbetriebe. Sie haben Aufzeichnungen nach §§ 71 Abs. 1 bis 4, 72 und 73 zu führen, wobei das Zollamt Österreich zur Vermeidung unnötigen Verwaltungsaufwands auf einzelne der dort vorgesehenen Angaben verzichten kann. In Fällen, in denen Alkohol zu anderen Zwecken als zur Herstellung von Arzneimitteln verwendet wird, gelten § 8 Abs. 1 Z 3 und § 14 Abs. 5 Z 3 und Z 4 sinngemäß.
+(5) Abweichend von Abs. 1 bis 4 ist für die Inanspruchnahme der Begünstigung nach § 4 Abs. 1 Z 1 kein Freischein erforderlich, wenn die erstmalige Aufnahme der Herstellung von Arzneimitteln dem Zollamt Österreich vorweg angezeigt wird und solange innerhalb eines Kalenderjahres eine für diesen Zweck unversteuert bezogene Menge von 150 l A nicht überschritten wird. § 25 gilt sinngemäß. Eine unversteuerte Abgabe von Alkohol durch den Lieferanten ist abweichend von § 14 Abs. 1 zulässig, solange die Voraussetzungen für die Ausnahme erfüllt werden.
+(6) Die Anzeige nach Abs. 5 muss Name (Firma) und Anschrift des Beziehers, die Bezeichnung und Anschrift des Betriebes, eine Beschreibung der beabsichtigten Verwendung des Alkohols für die Herstellung von Arzneimitteln und die voraussichtlich verwendete Menge enthalten. Der Bezieher ist verpflichtet, dem Zollamt Österreich jede Änderung der in der Anzeige angegebenen Verhältnisse ohne ungerechtfertigten Aufschub mitzuteilen. Der Alkohol ist unverzüglich in den Betrieb aufzunehmen. Betriebe, die diese Begünstigung in Anspruch nehmen, gelten für die Anwendung von § 38 Abs. 1 Z 2 und § 90 als Verwendungsbetriebe. Sie haben Aufzeichnungen nach §§ 71 Abs. 1 bis 4, 72 und 73 zu führen, wobei das Zollamt Österreich zur Vermeidung unnötigen Verwaltungsaufwands auf einzelne der dort vorgesehenen Angaben verzichten kann. In Fällen, in denen Alkohol
+- 1. nicht unverzüglich in den Betrieb aufgenommen wird,
+- 2. zu anderen Zwecken als zur Herstellung von Arzneimitteln verwendet wird,
+- 3. aus dem Betrieb weggebracht wird, ohne dass daraus ein Arzneimittel hergestellt wurde, oder
+- 4. der Verbleib von unversteuert bezogenem Alkohol nicht feststellt werden kann,
+gilt § 8 Abs. 1 Z 3 sinngemäß, wobei in den Fällen der Z 2 und 3 auch § 14 Abs. 5 Z 3 und Z 4 Anwendung finden kann.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40014284","since":"2001-01-01","amended_by":"BGBl. I Nr. 142/2000"} -->
@@ -234,14 +241,14 @@ ist vom Inhaber eines Betriebes, der diese Erzeugnisse hergestellt hat, beim Zol
 (3) Dem Antrag ist stattzugeben, soweit die beabsichtigte Verwendung des Alkohols nach § 4 Abs. 1 Z 1 bis 5 und 8 begünstigt ist und Umstände der im § 11 Abs. 3 bezeichneten Art nicht vorliegen. Wenn dem Antrag stattgegeben wird, sind das Befundprotokoll und der Freischein entsprechend zu ergänzen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40143673","since":"2012-12-15","amended_by":"BGBl. I Nr. 112/2012"} -->
+<!-- {"label":"§ 14","id":"NOR40254607","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 **Freischein, Verpflichtungen**
 § 14. (1) Der Lieferant darf Alkohol nur dann unversteuert abgeben, wenn im Zeitpunkt der Abgabe ein gültiger Freischein des Empfängers vorliegt.
 (2) Der Lieferant hat in seinen Aufzeichnungen die Menge des Alkohols, seinen Verwendungszweck unter Hinweis auf das eingesetzte Vergällungsmittel sowie den Tag der Abgabe, den Namen (Firma) und die Anschrift des Inhabers des Freischeins und die genaue Bezeichnung des Freischeins aufzunehmen.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 112/2012)
 (4) Der Inhaber des Freischeins hat den Alkohol unverzüglich in seinen Betrieb aufzunehmen. Er darf nur zu dem im Freischein genannten Zweck verwendet werden.
-(5) Wird auf Grund eines Freischeins bezogener Alkohol zu einem im Freischein nicht angegebenen Zweck verwendet, liegt ein Wegbringen aus dem Verwendungsbetrieb vor. Dies gilt nicht für Alkohol, der
+(5) Kann der Verbleib von aufgrund eines Freischeins unversteuert bezogenem Alkohol nicht festgestellt werden oder wird auf Grund eines Freischeins unversteuert bezogener Alkohol zu einem im Freischein nicht angegebenen Zweck verwendet, liegt ein Wegbringen aus dem Verwendungsbetrieb vor. Dies gilt nicht für Alkohol, der
 - 1. in einem Verwendungsbetrieb bei Untersuchungen verbraucht wird, die mit einem begünstigten Verwendungszweck zusammenhängen,
 - 2. als Probe in einer Menge bis zu 0,2 Liter im Einzelfall weggebracht wird,
 - 3. in Kleinmengen von Apotheken und Drogerien an Ärzte, Tierärzte, Dentisten und Hebammen für medizinische Zwecke abgegeben wird,
@@ -417,10 +424,10 @@ Das Zollamt Österreich hat einen die Betriebsbewilligung ändernden Bescheid zu
 (7) Der Bundesminister für Finanzen hat durch Verordnung die Formen des amtlichen Verschlusses und die für Raum- und Anlagensicherung maßgeblichen Erfordernisse zu bestimmen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40240793","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
+<!-- {"label":"§ 29","id":"NOR40254608","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 **Alkoholmengenmessgeräte, Probenmesshähne**
-(1) Alkoholmengenmessgeräte sind Messgeräte zur Bestimmung von Alkoholmengen. Sie sind so auszustatten, dass der Eintritt einer Störung angezeigt wird. Die Funktionalität und Manipulationssicherheit von Alkoholmengenmessgeräten ist mittels eines technischen Gutachtens nachzuweisen. Spirituskontrollmessapparate gelten auch ohne derartige Nachweise als geeignete Alkoholmengenmessgeräte.
+§ 29. (1) Alkoholmengenmessgeräte sind Messgeräte zur Bestimmung von Alkoholmengen. Sie sind so auszustatten, dass der Eintritt einer Störung angezeigt wird. Die Funktionalität und Manipulationssicherheit von Alkoholmengenmessgeräten ist mittels eines technischen Gutachtens nachzuweisen. Spirituskontrollmessapparate gelten auch ohne derartige Nachweise als geeignete Alkoholmengenmessgeräte.
 (2) Probenmesshähne sind Messgeräte, die die Anzahl der entnommenen Alkoholproben anzeigen.
 (3) Alkoholmengenmessgeräte und Probenmesshähne sind vom Bundesamt für Eich- und Vermessungswesen zur Eichung zuzulassen, wenn die Zweckmäßigkeit ihrer Einrichtung und die Tauglichkeit im Hinblick auf die Erfordernisse dieses Bundesgesetzes erfüllt werden. Bei Wiederholungsprüfungen ist die Messrichtigkeit von Spirituskontrollmessapparaten und Probenmesshähnen durch das Zollamt Österreich zu prüfen. Andere Alkoholmengenmessgeräte müssen für die Dauer ihrer Verwendung eine gültige Eichung aufweisen.
 
@@ -864,16 +871,16 @@ bestimmt.
 (3) Bei Verletzung der Verkehrsbeschränkungen gilt der gesamte in der zugehörigen Abfindungsanmeldung angemeldete Alkohol als gewerblich hergestellt.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40240816","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
+<!-- {"label":"§ 58","id":"NOR40254609","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 **Selbstgewonnene alkoholbildende Stoffe**
 § 58. (1) Selbstgewonnene Stoffe sind:
 - 1. Früchte heimischer Arten von Stein- und Kernobst, Beeren, Wurzeln, Getreide und Halmrüben, die derjenige, der über sie verfügt (Verfügungsberechtigter), als Eigentümer, Pächter oder Nutznießer einer Liegenschaft geerntet hat,
 - 2. wild wachsende Beeren und Wurzeln, die der Verfügungsberechtigte gesammelt hat oder in seinem Auftrag sammeln ließ,
 - 3. Produkte, die bei der Verarbeitung von in Z 1 bezeichneten Früchten durch den Verfügungsberechtigten ohne einem Zusatz von Waren, die die Alkoholausbeute erhöhen können, angefallen sind,
-- 4. Produkte, die bei der Verarbeitung von in Z 1 bezeichneten Früchten durch den Verfügungsberechtigten angefallen sind, soweit sie den Bestimmungen des Weingesetzes 1985, BGBl. Nr. 444, entsprechen,
-- 5. Wein im Sinne des Weingesetzes 1985, der bei der Verarbeitung von Weintrauben der Z 1 durch den Verfügungsberechtigten angefallen ist.
-(2) Die Herstellung von Alkohol unter Abfindung aus Getreide oder Halmrüben ist nur zulässig, wenn diese vom Verfügungsberechtigten, dessen Betriebssitz im Berggebiet gemäß Art. 32 Abs. 1 lit. a der Verordnung (EU) Nr. 1305/2013 über die Förderung der ländlichen Entwicklung durch den Europäischen Landwirtschaftsfonds für die Entwicklung des ländlichen Raums (ELER) und zur Aufhebung der Verordnung (EG) Nr. 1698/2005, ABl. Nr. L 347 vom 20.12.2013, S. 487, gelegen ist, geerntet worden sind und ihm nicht genügend andere alkoholbildende Stoffe zur Verfügung stehen.
+- 4. Produkte, die bei der Verarbeitung von in Z 1 bezeichneten Früchten durch den Verfügungsberechtigten angefallen sind, soweit sie den Bestimmungen des Weingesetzes 2009, BGBl. I Nr. 111/2009, entsprechen,
+- 5. Wein im Sinne des Weingesetzes 2009, der bei der Verarbeitung von Weintrauben der Z 1 durch den Verfügungsberechtigten angefallen ist.
+(2) Die Herstellung von Alkohol unter Abfindung aus Getreide oder Halmrüben ist nur zulässig, wenn diese vom Verfügungsberechtigten, dessen Betriebssitz im Berggebiet gemäß § 23 Abs. 2 Z 2 lit. a der GAPStrategieplan-Anwendungsverordnung, BGBl. II Nr. 403/2022, gelegen ist, geerntet worden sind und ihm nicht genügend andere alkoholbildende Stoffe zur Verfügung stehen.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR12053387","since":"1995-01-01"} -->
@@ -1284,16 +1291,17 @@ ersichtlich sind. § 71 Abs. 3 gilt sinngemäß.
 (3) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40240833","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
+<!-- {"label":"§ 93","id":"NOR40254610","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
 
-§ 93. (1) Wer am Tag vor Inkrafttreten dieses Bundesgesetzes berechtigt war, Branntwein unter Abfindung herzustellen und Eigentümer eines einfachen Brenngerätes gemäß § 110 ist, auf welchem er vor Inkrafttreten dieses Bundesgesetzes Branntwein unter Abfindung mit einer Erzeugungsgrenze von drei Hektoliter Weingeist hergestellt hat, kann, wenn er die Voraussetzungen für die Herstellung von Alkohol unter Abfindung erfüllt, mit Inkrafttreten dieses Bundesgesetzes, abweichend von der Regelung des § 65 Abs. 1, eine Erzeugungsmenge von 300 l A herstellen, wenn das einfache Brenngerät,
+§ 93. (1) Wer am Tag vor Inkrafttreten dieses Bundesgesetzes berechtigt war, Branntwein unter Abfindung herzustellen und Eigentümer eines einfachen Brenngerätes gemäß § 110 in der vor dem Bundesgesetz BGBl. I Nr. 227/2021 geltenden Fassung ist, auf welchem er vor Inkrafttreten dieses Bundesgesetzes Branntwein unter Abfindung mit einer Erzeugungsgrenze von drei Hektoliter Weingeist hergestellt hat, kann, wenn er die Voraussetzungen für die Herstellung von Alkohol unter Abfindung erfüllt, mit Inkrafttreten dieses Bundesgesetzes, abweichend von der Regelung des § 65 Abs. 1, eine Erzeugungsmenge von 300 l A herstellen, wenn das einfache Brenngerät,
 - 1. ausgenommen in den Fällen einer Reparatur, einer amtlichen Maßnahme oder der Herstellung von Alkohol durch einen Miteigentümer, nicht vom Aufbewahrungsort weggebracht und
 - 2. ausschließlich von dessen Eigentümer zur Herstellung von Alkohol unter Abfindung verwendet wird.
 (2) Soweit in Abs. 1 genannte Abfindungsberechtigte vor Inkrafttreten dieses Bundesgesetzes andere als selbstgewonnene Stoffe verarbeiten durften, bleibt das Recht, alkoholbildende Stoffe zuzukaufen, aufrecht.
 (3) Wer innerhalb von fünf Jahren vor Inkrafttreten dieses Bundesgesetzes Branntwein in anderen Brennereien als Verschlußbrennereien aus Getreide hergestellt hat, kann, abweichend von der Regelung des § 58 Abs. 2, Alkohol unter Abfindung aus Getreide herstellen, wenn er die Voraussetzungen für die Herstellung von Alkohol unter Abfindung erfüllt.
+(4) Wer nach dem Inkrafttreten dieses Bundesgesetzes und vor dem 1. Jänner 2022 nach § 58 Abs. 2 in der vor dem Bundesgesetz BGBl. I Nr. 227/2021 geltenden Fassung, zulässigerweise Alkohol unter Abfindung aus Getreide oder Halmrüben hergestellt hat oder dazu berechtigt war, gilt auch nach dem 1. Jänner 2022 weiterhin als zur Herstellung von Alkohol unter Abfindung aus Getreide oder Halmrüben berechtigt, solange er die Voraussetzungen nach § 58 Abs. 2 in der vor dem Bundesgesetz BGBl. I Nr. 227/2021 geltenden Fassung erfüllt.
 
 ## § 94
-<!-- {"label":"§ 94","id":"NOR40240852","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
+<!-- {"label":"§ 94","id":"NOR40254611","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 § 94. (1) Durch das Bundesgesetz BGBl. I Nr. 227/2021 werden die Richtlinie (EU) 2020/262 zur Festlegung des allgemeinen Verbrauchsteuersystems (Neufassung), ABl. Nr. L 58 vom 27.2.2020 S. 4, einschließlich der Richtlinie 2019/2235 zur Änderung der Richtlinie 2006/112/EG über das gemeinsame Mehrwertsteuersystem und der Richtlinie 2008/118/EG über das allgemeine Verbrauchsteuersystem in Bezug auf Verteidigungsanstrengungen im Rahmen der Union, ABl. Nr. L 336 vom 30.12.2019, S. 10, sowie die Richtlinie (EU) 2020/1151 zur Änderung der Richtlinie 92/83/EWG zur Harmonisierung der Struktur der Verbrauchsteuern auf Alkohol und alkoholische Getränke, ABl. Nr. L 256 vom 5.8.2020, S. 1, in österreichisches Recht umgesetzt. Bezugnahmen in anderen Rechtsvorschriften auf die Richtlinie 2008/118/EG gelten als Bezugnahmen auf die Richtlinie (EU) 2020/262.
 (2) Soweit in den Abs. 3 bis 8 nicht anderes bestimmt ist,
@@ -1306,9 +1314,15 @@ ersichtlich sind. § 71 Abs. 3 gilt sinngemäß.
 - 2. der zertifizierte Empfänger eine den Anforderungen des Art. 37 der Systemrichtlinie und der dazu ergangenen Durchführungsrechtsakte entsprechende Eingangsmeldung auf elektronischem Wege zu übermitteln.
 Diese Verpflichtungen gelten bis zum Ablauf des 31. Dezember 2023 nicht, wenn die technischen Voraussetzungen für die Übermittlung oder den Empfang dieser Nachrichten auf elektronischem Wege fehlen.
 (5) § 51 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 227/2021 ist auf Erzeugnisse anzuwenden, die eine natürliche Person nach dem 12. Februar 2023 in das Steuergebiet oder aus dem Steuergebiet verbringt oder verbringen lässt.
-(6) Der Titel, einschließlich der Abschnittsüberschrift vor § 1, § 1 Abs. 8 einschließlich der Überschrift, § 2 Abs. 4 und 5, § 4 Abs. 1 Z 1 und Abs. 2 Z 5, der Entfall von § 4 Abs. 4 Z 3, § 4 Abs. 4 Z 4, § 8 Abs. 1 Z 4 und Z 4a und Abs. 4 Z 1 bis 6 samt der Abschnittsüberschrift, § 9 Abs. 1 Z 2, § 10 Abs. 1 erster und zweiter Satz, § 11 Abs. 5 und 6 samt der Abschnittsüberschrift, § 17 Abs. 9, § 19 Abs. 2 samt der Abschnittsüberschrift, § 19 Abs. 3, § 20 Abs. 2, § 23 Abs. 3, § 25 Abs. 1 Z 6, § 25 Abs. 4, § 28 Abs. 1 und Abs. 2 Z 1, § 29, § 30 Abs. 2, § 31 Abs. 1 Z 4 und 5, Abs. 3 Z 4 und 5 und Abs. 5 erster Satz, § 32 Abs. 1 Z 5 und 6, § 33 Abs. 2 dritter Satz und Abs. 3 Z 6, § 34 Abs. 1 Z 4 und 5 und Abs. 2, § 35 Abs. 3, § 38 Abs. 4 erster Satz, § 39 Abs. 1 zweiter Satz, § 40 Abs. 3 letzter Satz, § 40 Abs. 4 zweiter Satz, § 45 Abs. 2 samt der Abschnittsüberschrift, § 46 Abs. 7 samt der Abschnittsüberschrift, § 51 Abs. 1, § 52 Abs. 1 erster Satz, Abs. 2, Abs. 7, Abs. 9 erster Satz und Abs. 10, § 54 Abs. 2 samt der Überschrift, die Überschrift vor § 55, § 58 Abs. 2, § 61 Abs. 1 zweiter und dritter Satz sowie Abs. 5 erster Satz, § 62 Abs. 1, § 69 Abs. 2, § 70 Abs. 1 Z 1, § 72 Z 1 lit. e, § 74 Abs. 1, § 77 Abs. 1 Z 3 und 4 und Abs. 2 lit. e, § 79 Abs. 2 Z 1, Abs. 3a und 6, § 83, die Überschrift vor § 86, § 92 samt Abschnittsüberschrift und die Neubezeichnung des § 111 als § 93 sowie § 116n Abs. 5, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 227/2021, sind ab 1. Jänner 2022 anzuwenden.
+(6) Der Titel, einschließlich der Abschnittsüberschrift vor § 1, § 1 Abs. 8 einschließlich der Überschrift, § 2 Abs. 4 und 5, § 4 Abs. 1 Z 1 und Abs. 2 Z 5, der Entfall von § 4 Abs. 4 Z 3, § 4 Abs. 4 Z 4, § 8 Abs. 1 Z 4 und Z 4a und Abs. 4 Z 1 bis 6 samt der Abschnittsüberschrift, § 9 Abs. 1 Z 2, § 10 Abs. 1 erster und zweiter Satz, § 11 Abs. 5 und 6 samt der Abschnittsüberschrift, § 17 Abs. 9, § 19 Abs. 2 samt der Abschnittsüberschrift, § 19 Abs. 3, § 20 Abs. 2, § 23 Abs. 3, § 25 Abs. 1 Z 6, § 25 Abs. 4, § 28 Abs. 1 und Abs. 2 Z 1, § 29, § 30 Abs. 2, § 31 Abs. 1 Z 4 und 5, Abs. 3 Z 4 und 5 und Abs. 5 erster Satz, § 32 Abs. 1 Z 5 und 6, § 33 Abs. 2 dritter Satz und Abs. 3 Z 6, § 34 Abs. 1 Z 4 und 5 und Abs. 2, § 35 Abs. 3, § 38 Abs. 4 erster Satz, § 39 Abs. 1 zweiter Satz, § 40 Abs. 3 letzter Satz, § 40 Abs. 4 zweiter Satz, § 45 Abs. 2 samt der Abschnittsüberschrift, § 46 Abs. 7 samt der Abschnittsüberschrift, § 51 Abs. 1, § 52 Abs. 1 erster Satz, Abs. 2, Abs. 7, Abs. 9 erster Satz und Abs. 10, § 54 Abs. 2 samt der Überschrift, die Überschrift vor § 55, § 58 Abs. 2, § 61 Abs. 1 zweiter und dritter Satz sowie Abs. 5 erster Satz, § 62 Abs. 1, § 69 Abs. 2, § 70 Abs. 1 Z 1, § 72 Z 1 lit. e, § 74 Abs. 1, § 77 Abs. 1 Z 2 lit. e, Z 3 und 4, § 79 Abs. 2 Z 1, Abs. 3a und 6, § 83, die Überschrift vor § 86, § 92 samt Abschnittsüberschrift und die Neubezeichnung des § 111 als § 93 sowie § 116n Abs. 5, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 227/2021, sind ab 1. Jänner 2022 anzuwenden.
 (7) § 4 Abs. 4 Z 3, § 23 Abs. 4 zweiter Satz und Abs. 5, die Abschnittsüberschrift „Teil II. Übergangs- und Schlußbestimmungen“, §§ 107 bis 110, §§ 114 bis 116k sowie §§ 116o und 117, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 227/2021, treten mit Ablauf des 31. Dezember 2021 außer Kraft.
 (8) §§ 1 bis 117 in der vor dem Bundesgesetz BGBl. I Nr. 227/2021 geltenden Fassung bleiben vorbehaltlich anderweitiger Regelungen in Abs. 6 weiterhin auf Erzeugnisse anwendbar, für die die Steuerschuld vor dem 13. Februar 2023 entstanden ist
+
+## § 95
+<!-- {"label":"§ 95","id":"NOR40254612","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+
+§ 95. (1) § 8 Abs. 1 Z 3, § 8 Abs. 4 Z 3, § 11 Abs. 5 und 6, § 14 Abs. 5, die Bezeichnung von § 29, § 58 Abs. 1 und 2, § 93 Abs. 1 und 4, sowie § 94 Abs. 6, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2023, treten mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
+(2) § 93 Abs. 1 und 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2023, sind auf Alkohol anwendbar, der ab dem 1. Jänner 2022 unter Abfindung hergestellt wurde.
 
 ## § 116n
 <!-- {"label":"§ 116n","id":"NOR40240848","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
