@@ -1132,10 +1132,10 @@ Die AIFM haben der FMA alle erforderlichen Auskünfte über die Grundlagen der K
 (2) Falls die Anforderungen dieses Bundesgesetzes weiterhin nicht eingehalten werden, hat die FMA anzuordnen, dass der AIFM die Bestellung für die Verwaltung des betroffenen AIF zurücklegt, sofern es sich um einen EU-AIFM oder einen EU-AIF handelt. In diesem Fall darf der AIF nicht mehr in der Union vertrieben werden. Im Falle eins Nicht-EU-AIFM, der einen Nicht-EU-AIF verwaltet, darf der AIF nicht weiter in der Union vertrieben werden. Die FMA hat unverzüglich die zuständigen Behörden der Aufnahmemitgliedstaaten des AIFM von der Anordnung in Kenntnis zu setzen. § 9 Abs. 3 ist sinngemäß anzuwenden.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40239617","since":"2021-12-11","amended_by":"BGBl. I Nr. 198/2021"} -->
+<!-- {"label":"§ 58","id":"NOR40254680","since":"2023-07-22","amended_by":"BGBl. I Nr. 111/2023"} -->
 
 **Form der Kommunikation mit der FMA – elektronische Übermittlung**
-§ 58. Die FMA kann durch Verordnung vorschreiben, dass die Anzeigen und Übermittlungen gemäß § 1 Abs. 5 Z 4, 5 und 5a, § 8 Abs. 1, § 18 Abs. 1 Z 1, § 20 Abs. 1, § 22 Abs. 1 bis 5 und 7, § 25 Abs. 1, § 28a Abs. 4, § 29 Abs. 2, § 30 Abs. 2 und 6, § 32 Abs. 2, 3 und 6, § 33a Abs. 3 und 5, § 35 Abs. 2 und 6, § 36 Abs. 2 und 7, § 38 Abs. 2, 6 und 7, § 39 Abs. 1 und 9, § 40 Abs. 2, 4 und 9, § 42 Abs. 3, 5 und 10, § 44 Abs. 2, 3 und 5, § 47 Abs. 3, 7 und 8, § 48 Abs. 6, 8, 8b, 8d und 8f, § 49 Abs. 2, 3, 9 und 11 ausschließlich in elektronischer Form zu erfolgen haben sowie bestimmten Gliederungen, technischen Mindestanforderungen und Übermittlungsmodalitäten zu entsprechen haben. Die FMA hat sich dabei an den Grundsätzen der Wirtschaftlichkeit und Zweckmäßigkeit zu orientieren und dafür zu sorgen, dass die jederzeitige elektronische Verfügbarkeit der Daten für die FMA gewährleistet bleibt und Aufsichtsinteressen nicht beeinträchtigt werden. Die FMA hat geeignete Vorkehrungen dafür zu treffen, dass sich die Meldepflichtigen oder gegebenenfalls ihre Einbringungsverantwortlichen während eines angemessenen Zeitraums im System über die Richtigkeit und Vollständigkeit der von ihnen oder ihren Einbringungsverantwortlichen erstatteten Meldedaten vergewissern können.
+§ 58. Die FMA kann durch Verordnung vorschreiben, dass die Anzeigen und Übermittlungen gemäß § 1 Abs. 5 Z 4, 5 und 5a, § 8 Abs. 1, § 18 Abs. 1 Z 1, § 20 Abs. 1, § 22 Abs. 1 bis 5 und 7, § 25 Abs. 1, § 28a Abs. 4, § 29 Abs. 2, § 30 Abs. 2 und 6, § 32 Abs. 2, 3 und 6, § 33a Abs. 3 und 5, § 35 Abs. 2 und 6, § 36 Abs. 2 und 7, § 38 Abs. 2, 6 und 7, § 39 Abs. 1 und 9, § 40 Abs. 2, 4 und 9, § 42 Abs. 3, 5 und 10, § 44 Abs. 2, 3 und 5, § 47 Abs. 3, 7 und 8, § 48 Abs. 6, 8, 8b, 8d und 8f, § 49 Abs. 2, 3, 9 und 11 dieses Bundesgesetzes sowie § 4 Abs. 2, § 12 Abs. 2, § 13, § 15 Abs. 4 bis 6, § 17 Abs. 5 und 7 und § 19 Abs. 2 des Wagniskapitalfondsgesetzes – WKFG, BGBl. I Nr. 111/2023, ausschließlich in elektronischer Form zu erfolgen haben sowie bestimmten Gliederungen, technischen Mindestanforderungen und Übermittlungsmodalitäten zu entsprechen haben. Die FMA hat sich dabei an den Grundsätzen der Wirtschaftlichkeit und Zweckmäßigkeit zu orientieren und dafür zu sorgen, dass die jederzeitige elektronische Verfügbarkeit der Daten für die FMA gewährleistet bleibt und Aufsichtsinteressen nicht beeinträchtigt werden. Die FMA hat geeignete Vorkehrungen dafür zu treffen, dass sich die Meldepflichtigen oder gegebenenfalls ihre Einbringungsverantwortlichen während eines angemessenen Zeitraums im System über die Richtigkeit und Vollständigkeit der von ihnen oder ihren Einbringungsverantwortlichen erstatteten Meldedaten vergewissern können.
 
 ## § 59
 <!-- {"label":"§ 59","id":"NOR40153904","since":"2013-07-22"} -->
@@ -1369,7 +1369,7 @@ geschaffen.
 § 73. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Finanzen betraut.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40249781","since":"2022-12-31","amended_by":"BGBl. I Nr. 237/2022"} -->
+<!-- {"label":"§ 74","id":"NOR40254681","since":"2023-07-22","amended_by":"BGBl. I Nr. 111/2023"} -->
 
 **Inkrafttreten**
 § 74. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 35 bis 37, §§ 39 bis 46, § 56 Abs. 5 und 6 und § 60 mit 22. Juli 2013 in Kraft. § 60 tritt mit dem der Kundmachung folgenden Tag in Kraft. §§ 35 bis 37 und §§ 39 bis 46 gelten gemäß dem von der Europäischen Kommission nach Artikel 67 Abs. 6 der Richtlinie 2011/61/EU erlassenen delegierten Rechtsakte und erst ab dem darin bestimmten Zeitpunkt.
@@ -1391,6 +1391,7 @@ geschaffen.
 (17) § 60 Abs. 2 Z 11b in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2022 tritt mit 30. Dezember 2022 in Kraft.
 (18) In § 48 treten die Abs. 5 Z 7, Abs. 7 Z 11, Abs. 8a Z 6, Abs. 8c Z 10 und Abs. 8e Z 5, in § 49 die Abs. 3 Z 5 und Abs. 4 und § 71a Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2022 mit 1. Jänner 2023 in Kraft.
 (19) § 4 Abs. 6, § 7 Abs. 5 und § 71 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 237/2022 treten mit 1. Februar 2023 in Kraft.
+(20) § 58 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2023 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40195157","since":"2017-07-27"} -->
