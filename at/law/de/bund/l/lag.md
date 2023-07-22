@@ -5026,7 +5026,7 @@ binnen sechs Wochen ab Kenntnis von der Übertretung und der Person der Täterin
 - 2. soweit sie dem Land zukommt, die Landesregierung.
 
 ## § 430
-<!-- {"label":"§ 430","id":"NOR40247603","since":"2022-11-01","amended_by":"BGBl. I Nr. 167/2022"} -->
+<!-- {"label":"§ 430","id":"NOR40254035","since":"2023-07-22","amended_by":"BGBl. I Nr. 109/2023"} -->
 
 **Inkrafttreten**
 § 430. (1) Dieses Bundesgesetz tritt mit 1. Juli 2021 in Kraft. Abweichend davon tritt § 107 mit 1. Oktober 2021 in Kraft und ist nur auf Kündigungen anzuwenden, die nach dem 30. September 2021 ausgesprochen werden.
@@ -5046,6 +5046,7 @@ binnen sechs Wochen ab Kenntnis von der Übertretung und der Person der Täterin
 (4) Verordnungen auf Grund dieses Bundesgesetzes in seiner jeweiligen Fassung können von dem Tag an erlassen werden, der der Kundmachung des durchzuführenden Bundesgesetzes folgt. Sie treten aber frühestens mit dem in Abs. 1 genannten Zeitpunkt in Kraft. Bis zur Erlassung neuer Verordnungen gelten die bisherigen, in Ausführung der in Abs. 3 genannten Rechtsvorschriften erlassenen Verordnungen.
 (5) Das Inhaltsverzeichnis zu § 250a, § 115 Abs. 1, § 194 Abs. 5, § 245 Abs. 2a, § 246 Abs. 5a, § 250a samt Überschrift, § 338 Abs. 3 und § 354 Abs. 3 Z 1 lit. i in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2022 treten mit 1. Juli 2022 in Kraft.
 (6) § 105 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 167/2022 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(7) § 66a samt Überschrift und § 67 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2023 treten mit 1. November 2023 in Kraft.
 
 ## § 431
 <!-- {"label":"§ 431","id":"NOR40233050","since":"2021-07-01"} -->
