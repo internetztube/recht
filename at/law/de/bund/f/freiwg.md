@@ -288,36 +288,6 @@ zu bestrafen ist, sofern die Tat nicht nach anderen Vorschriften einer strengere
 (3) Nach diesem Abschnitt zugelassene Träger haben die für Teilnehmer/innen an einem Auslandsfreiwilligendienst vorgesehenen Zuwendungen mit deren Verpflichtung zur schriftlichen Berichterstattung an den/die Bundesminister/in für Europa, Integration und Äußeres zu verbinden.
 (4) Die österreichischen Vertretungsbehörden im Ausland haben ihre Wahrnehmungen über den Dienst an Einsatzstellen im Ausland dem Bundesministerium für Arbeit, Soziales und Konsumentenschutz mitzuteilen.
 
-## § 27b
-<!-- {"label":"§ 27b","id":"NOR40176583","since":"2016-01-01"} -->
-
-**Abschnitt 4a**
-**Freiwilliges Integrationsjahr**
-**Regelungsgegenstand**
-§ 27b. Dieser Abschnitt regelt zivilrechtliche Aspekte des Freiwilligen Integrationsjahres für Asylberechtigte und subsidiär Schutzberechtigte und dessen sonstige Rahmenbedingungen, soweit dies in die Gesetzgebungs- und Vollziehungskompetenz des Bundes fällt.
-
-## § 27c
-<!-- {"label":"§ 27c","id":"NOR40176584","since":"2016-01-01"} -->
-
-**Freiwilliges Integrationsjahr**
-§ 27c. Das Freiwillige Integrationsjahr gehört zu den besonderen Formen des freiwilligen Engagements, ist im Interesse des Gemeinwohls und kann nicht im Rahmen eines Arbeitsverhältnisses absolviert werden. Ziele sind die Integration im Sinn einer Einbeziehung in das österreichische gesellschaftliche Leben und der Vermittlung der österreichischen Werteordnung und der deutschen Sprache, die Verbesserung der Chancengleichheit durch die Berufsorientierung von Asylberechtigten und subsidiär Schutzberechtigten, die Vertiefung von schulischer Vorbildung, das Kennenlernen der Arbeit in der Einsatzstelle, die Persönlichkeitsentwicklung, die Erweiterung und Anwendung von Kenntnissen zum Erwerb von Fertigkeiten für verschiedene Berufsfelder, die Stärkung sozialer und interkultureller Kompetenzen und die Förderung des sozialen Engagements der Teilnehmer/innen.
-
-## § 27d
-<!-- {"label":"§ 27d","id":"NOR40176585","since":"2016-01-01"} -->
-
-**Anzuwendende Regelungen**
-§ 27d. (1) Die Regelungen des Abschnittes 2 gelten sinngemäß mit folgenden Abweichungen:
-- 1. Teilnehmer/innen sind Asylberechtigte und subsidiär Schutzberechtigte, die innerhalb von zwei Jahren nach Zuerkennung dieses Status das Integrationsjahr beginnen.
-- 2. Als Träger des Freiwilligen Integrationsjahres im Sinn des § 8 gelten die nach den Abschnitten 2 und 3 sowie die vom jeweiligen Landeshauptmann/von der jeweiligen Landeshauptfrau gemäß § 4 des Zivildienstgesetzes 1986, BGBl. Nr. 679/1986, anerkannten Träger.
-- 3. Die Verpflichtung der Träger zur Auszahlung eines Taschengeldes nach § 8 Abs. 4 Z 6 entfällt.
-- 4. Geeignete Einsatzstellen des Freiwilligen Integrationsjahres sind gemeinwohlorientierte und nicht gewinnorientierte Einrichtungen nach den Abschnitten 2 und 3 dieses Gesetzes sowie die Einsatzstellen des Zivildienstes in den Gebieten des § 3 Abs. 2 des Zivildienstgesetzes 1986, BGBl. Nr. 679/1986.
-- 5. § 11 Abs. 3 ist nicht anzuwenden.
-- 6. Empfänger der Daten ist ergänzend zu § 19 Abs. 3 jene Stelle, mit der das Arbeitsmarktservice (AMS) eine Vereinbarung gemäß Abs. 3 geschlossen hat, sowie das Bundesministerium für Arbeit, Soziales und Konsumentenschutz.
-- 7. Ein Freiwilliges Integrationsjahr kann nach Maßgabe der im jeweiligen Bundesfinanzgesetz dafür verfügbaren Mittel vom/von der Bundesminister/in für Arbeit, Soziales und Konsumentenschutz gefördert werden, wenn die Voraussetzungen nach diesem Abschnitt erfüllt werden. Förderungen können auf Antrag des nach Z 2 anerkannten Trägers in Form von Zuschüssen gewährt werden, ein Anspruch darauf besteht nicht. Nähere Regelungen, insbesondere die Höhe einer Pauschale pro Teilnehmer/in, sind in den vom/von der Bundesminister/in für Arbeit, Soziales und Konsumentenschutz zu erlassenden Richtlinien festzulegen, wobei hinsichtlich der Festlegung einer Höchstgrenze der Förderung pro gemäß Zivildienstgesetz 1986 anerkanntem Träger das Einvernehmen mit dem/der Bundesminister/in für Inneres herzustellen ist.
-(2) Das Freiwillige Integrationsjahr wird vom AMS Personen, die der Zielgruppe der Asylberechtigten und subsidiär Schutzberechtigten angehören (§ 27c) und die bedarfsorientierte Mindestsicherung beziehen, angeboten. Es ist vom AMS wie ein Arbeitstraining abzuwickeln. Das Vorliegen der Voraussetzungen der möglichen Teilnehmer/innen ist vom AMS zu bestätigen; Vorrang hat die Vermittlung auf den ersten Arbeitsmarkt. Beihilfen nach dem Arbeitsmarktservicegesetz, BGBl. Nr. 313/1994, sind dafür nicht zu gewähren. Allfällige unmittelbar vor Beginn des Freiwilligen Integrationsjahres bestehende Ansprüche auf Bezug der Familienbeihilfe bleiben während dessen Dauer weiterhin gewahrt, sofern die erforderlichen Anspruchsvoraussetzungen vorliegen.
-(3) Zur Abwicklung des Freiwilligen Integrationsjahres hat das AMS mit einer geeigneten Stelle eine Vereinbarung zu schließen, wodurch diese diesbezüglich Dienstleister des Arbeitsmarktservice wird.
-(4) Das Bundesministerium für Arbeit, Soziales und Konsumentenschutz hat einmal jährlich eine Statistik zum Freiwilligen Integrationsjahr zu erstellen. Diese hat – gegliedert nach Bundesländern – Anzahl, Alter, Geschlecht und Herkunftsland der Teilnehmer/innen zu enthalten.
-
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40137459","since":"2012-06-01"} -->
 
