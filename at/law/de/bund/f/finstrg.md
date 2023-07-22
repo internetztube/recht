@@ -75,7 +75,7 @@ umgesetzt.
 § 6. Strafbar ist nur, wer schuldhaft handelt.
 
 ## Art. 1 § 7
-<!-- {"label":"Art. 1 § 7","id":"NOR40032066","since":"2002-06-26","amended_by":"BGBl. I Nr. 97/2002"} -->
+<!-- {"label":"Art. 1 § 7","id":"NOR40254858","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 **Zurechnungsunfähigkeit.**
 § 7. (1) Wer zur Zeit der Tat wegen einer Geisteskrankheit, wegen Schwachsinns, wegen einer tiefgreifenden Bewußtseinsstörung oder wegen einer anderen schweren, einem dieser Zustände gleichwertigen seelischen Störung unfähig ist, das Unrecht seiner Tat einzusehen oder nach dieser Einsicht zu handeln, handelt nicht schuldhaft.
@@ -319,7 +319,7 @@ erlitten hat, jedoch in beiden Fällen nur, soweit die Haft nicht bereits auf ei
 (9) Ungeachtet der Straffreiheit ist auf Verfall von Monopolgegenständen zu erkennen. Dies gilt auch für Behältnisse und Beförderungsmittel der im § 17 Abs. 2 lit. b bezeichneten Art, es sei denn, dass die besonderen Vorrichtungen entfernt werden können; die Kosten hat der Abgabepflichtige zu ersetzen. Ein Wertersatz ist nicht aufzuerlegen.
 
 ## Art. 1 § 31
-<!-- {"label":"Art. 1 § 31","id":"NOR40218693","since":"2019-10-23","amended_by":"BGBl. I Nr. 91/2019"} -->
+<!-- {"label":"Art. 1 § 31","id":"NOR40254859","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 **Verjährung der Strafbarkeit.**
 § 31. (1) Die Strafbarkeit eines Finanzvergehens erlischt durch Verjährung. Die Verjährungsfrist beginnt, sobald die mit Strafe bedrohte Tätigkeit abgeschlossen ist oder das mit Strafe bedrohte Verhalten aufhört. Gehört zum Tatbestand ein Erfolg, so beginnt die Verjährungsfrist erst mit dessen Eintritt zu laufen. Sie beginnt aber nie früher zu laufen als die Verjährungsfrist für die Festsetzung der Abgabe, gegen die sich die Straftat richtet.
@@ -613,7 +613,7 @@ Die Finanzordnungswidrigkeit wird mit einer Geldstrafe bis zu 50 000 Euro geahnd
 (2) Die selbstverschuldete Berauschung wird mit einer Geldstrafe bis zu 2 000 Euro geahndet; die Geldstrafe darf jedoch nicht höher bemessen werden, als sie das Gesetz für das im Rausch begangene Finanzvergehen androht. Daneben ist nach Maßgabe des § 17 auf Verfall zu erkennen; der Umfang des Verfalls richtet sich nach den Strafbestimmungen des Finanzvergehens, das dem Berauschten nicht zugerechnet werden kann.
 
 ## Art. 1 § 53
-<!-- {"label":"Art. 1 § 53","id":"NOR40224325","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
+<!-- {"label":"Art. 1 § 53","id":"NOR40254860","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 **ZWEITER ABSCHNITT.**
 **Finanzstrafverfahren.**
@@ -1143,7 +1143,7 @@ Die ersuchte Stelle ist verpflichtet, die Auskunft unverzüglich und kostenlos z
 Anm. 1: Art. 3 Z 25 des Betrugsbekämpfungsgesetzes 2025 Teil Steuern – BBKG 2025 Teil Steuern, BGBl. I Nr. 98/2025 lautet: „In den §§ 85 Abs. 2, 93 Abs. 1 und 99 Abs. 3a und Abs. 6 wird die Wendung „Vorsitzenden des Spruchsenates, dem gemäß § 58 Abs. 2 unter den dort vorgesehenen Voraussetzungen die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses obliegen würde“ jeweils durch die Wendung „Vorsitzenden eines Spruchsenates (§ 65 Abs. 1)“ ersetzt.“. Diese Anordnung konnte nicht eingearbeitet werden.)
 
 ## Art. 1 § 100
-<!-- {"label":"Art. 1 § 100","id":"NOR12043130","since":"1959-01-01"} -->
+<!-- {"label":"Art. 1 § 100","id":"NOR40254861","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 § 100. Den Organen der in den §§ 80 und 81 bezeichneten Dienststellen ist es untersagt, auf die Gewinnung von Verdachtsgründen gegen eine Person oder auf deren Überführung dadurch hinzuwirken, daß diese zur Begehung, Fortsetzung oder Vollendung eines Finanzvergehens verleitet oder durch insgeheim bestellte Personen zu Geständnissen verlockt wird, die sodann der Finanzstrafbehörde hinterbracht werden.
 
@@ -2472,7 +2472,7 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 - 6. § 34 Abs. 3 des Gebührengesetzes 1957, BGBl. Nr. 267.
 
 ## Art. 4 § 265
-<!-- {"label":"Art. 4 § 265","id":"NOR40224333","since":"2020-08-07","amended_by":"BGBl. I Nr. 99/2020"} -->
+<!-- {"label":"Art. 4 § 265","id":"NOR40254686","since":"2023-07-22","amended_by":"BGBl. I Nr. 106/2023"} -->
 
 § 265. (1) Dieses Bundesgesetz tritt am 1. Jänner 1959, die Regelung der Abs. 3 und 6 jedoch am 30. Juni 1958 in Kraft.
 (1a) § 176 Abs. 4 lit. a in der Fassung des Bundesgesetzes BGBl. I Nr. 30/1998 tritt mit 1. Jänner 1998 in Kraft.
@@ -2521,6 +2521,7 @@ Die Kosten für die Beiziehung eines Dolmetschers sind nicht zu berücksichtigen
 (2f) Hinsichtlich der örtlichen Zuständigkeit der Staatsanwaltschaft oder des Gerichts für zum 31. Dezember 2020 bei diesen anhängigen Finanzstrafverfahren tritt durch das Inkrafttreten der §§ 197 und 198 samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020 keine Änderung ein.
 (2g) In zum Ablauf des 31. Dezember 2020 bereits anhängigen Finanzstrafverfahren können Anbringen nach diesem Zeitpunkt auch noch unter Verwendung der Bezeichnung der bis zum 31. Dezember 2020 zuständig gewesenen Finanzstrafbehörde sowie unter Verwendung der bis zu diesem Zeitpunkt kundgemachten Anschrift dieser Finanzstrafbehörde wirksam eingebracht werden.
 (3) § 49c in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2019 tritt mit 1. Juli 2020 in Kraft. § 49d in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2019 tritt mit 1. Jänner 2020 in Kraft.
+(4) § 49e in der Fassung des Bundesgesetzes BGBI. I Nr. 106/2023 (Anm.: BGBl. I Nr. 106/2023) tritt mit 1. Jänner 2024 in Kraft.
 
 ## Art. 4 § 265a
 <!-- {"label":"Art. 4 § 265a","id":"NOR40246355","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
