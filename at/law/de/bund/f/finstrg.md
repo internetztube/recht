@@ -78,7 +78,7 @@ umgesetzt.
 <!-- {"label":"Art. 1 § 7","id":"NOR40254858","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 **Zurechnungsunfähigkeit.**
-§ 7. (1) Wer zur Zeit der Tat wegen einer Geisteskrankheit, wegen Schwachsinns, wegen einer tiefgreifenden Bewußtseinsstörung oder wegen einer anderen schweren, einem dieser Zustände gleichwertigen seelischen Störung unfähig ist, das Unrecht seiner Tat einzusehen oder nach dieser Einsicht zu handeln, handelt nicht schuldhaft.
+§ 7. (1) Wer zur Zeit der Tat wegen einer Geisteskrankheit, wegen einer geistigen Behinderung, wegen einer tiefgreifenden Bewußtseinsstörung oder wegen einer anderen schweren, einem dieser Zustände gleichwertigen seelischen Störung unfähig ist, das Unrecht seiner Tat einzusehen oder nach dieser Einsicht zu handeln, handelt nicht schuldhaft.
 (2) Nicht strafbar ist, wer zur Zeit der Tat das 14. Lebensjahr noch nicht vollendet hat.
 (3) Ist der Täter zur Zeit der Tat zwar 14, aber noch nicht 18 Jahre alt, so ist er nicht strafbar, wenn er aus bestimmten Gründen noch nicht reif genug ist, das Unrecht der Tat einzusehen oder nach dieser Einsicht zu handeln.
 
@@ -323,7 +323,7 @@ erlitten hat, jedoch in beiden Fällen nur, soweit die Haft nicht bereits auf ei
 
 **Verjährung der Strafbarkeit.**
 § 31. (1) Die Strafbarkeit eines Finanzvergehens erlischt durch Verjährung. Die Verjährungsfrist beginnt, sobald die mit Strafe bedrohte Tätigkeit abgeschlossen ist oder das mit Strafe bedrohte Verhalten aufhört. Gehört zum Tatbestand ein Erfolg, so beginnt die Verjährungsfrist erst mit dessen Eintritt zu laufen. Sie beginnt aber nie früher zu laufen als die Verjährungsfrist für die Festsetzung der Abgabe, gegen die sich die Straftat richtet.
-(2) Die Verjährungsfrist beträgt für Finanzordnungswidrigkeiten nach §§ 49 bis 49d drei Jahre, für andere Finanzordnungswidrigkeiten ein Jahr und für die übrigen Finanzvergehen fünf Jahre.
+(2) Die Verjährungsfrist beträgt für den Abgabenbetrug (§ 39) mit einem 500 000 Euro übersteigenden strafbestimmenden Wertbetrag und für den grenzüberschreitenden Umsatzsteuerbetrug (§ 40) zehn Jahre, für Finanzordnungswidrigkeiten nach §§ 49 bis 49e drei Jahre, für andere Finanzordnungswidrigkeiten ein Jahr und für die übrigen Finanzvergehen fünf Jahre.
 (3) Begeht der Täter während der Verjährungsfrist ein vorsätzliches Finanzvergehen, auf das § 25 oder § 191 StPO nicht anzuwenden ist, so tritt die Verjährung nicht ein, bevor auch für diese Tat die Verjährungsfrist abgelaufen ist.
 (4) In die Verjährungsfrist werden nicht eingerechnet:
 - a) die Zeit, während der nach einer gesetzlichen Vorschrift die Verfolgung nicht eingeleitet oder fortgesetzt werden kann;
@@ -620,9 +620,9 @@ Die Finanzordnungswidrigkeit wird mit einer Geldstrafe bis zu 50 000 Euro geahnd
 **ERSTER UNTERABSCHNITT.**
 **Gemeinsame Bestimmungen.**
 **Abgrenzung der gerichtlichen von der finanzstrafbehördlichen Zuständigkeit.**
-§ 53. (1) Das Gericht ist zur Ahndung von Finanzvergehen zuständig, wenn das Finanzvergehen vorsätzlich begangen wurde und der maßgebliche Wertbetrag, nach dem sich die Strafdrohung richtet (strafbestimmender Wertbetrag) 100 000 Euro übersteigt oder wenn die Summe der maßgeblichen strafbestimmenden Wertbeträge aus mehreren zusammentreffenden vorsätzlich begangenen Finanzvergehen 100 000 Euro übersteigt und alle diese Vergehen in die sachliche Zuständigkeit derselben Finanzstrafbehörde fielen. Zusammentreffen können nur Finanzvergehen, über die noch nicht rechtskräftig entschieden wurde.
+§ 53. (1) Das Gericht ist zur Ahndung von Finanzvergehen zuständig, wenn das Finanzvergehen vorsätzlich begangen wurde und der maßgebliche Wertbetrag, nach dem sich die Strafdrohung richtet (strafbestimmender Wertbetrag) 150 000 Euro übersteigt oder wenn die Summe der maßgeblichen strafbestimmenden Wertbeträge aus mehreren zusammentreffenden vorsätzlich begangenen Finanzvergehen 150 000 Euro übersteigt und alle diese Vergehen in die sachliche Zuständigkeit derselben Finanzstrafbehörde fielen. Zusammentreffen können nur Finanzvergehen, über die noch nicht rechtskräftig entschieden wurde.
 (1a) Zur Ahndung des grenzüberschreitenden Umsatzsteuerbetrugs (§ 40) ist stets das Gericht zuständig.
-(2) Im Abs. 1 tritt an die Stelle des Wertbetrages von 100 000 Euro der Wertbetrag von 50 000 Euro in den Fällen
+(2) Im Abs. 1 tritt an die Stelle des Wertbetrages von 150 000 Euro der Wertbetrag von 75 000 Euro in den Fällen
 - a) des Schmuggels und der Hinterziehung von Eingangs- oder Ausgangsabgaben (§ 35),
 - b) der Abgabenhehlerei nach § 37 Abs. 1 mit Sachen oder mit Erzeugnissen aus Sachen, hinsichtlich derer ein Schmuggel, eine Verzollungsumgehung oder eine Verkürzung von Eingangs- oder Ausgangsabgaben begangen wurde.
 (3) Ist das Gericht nach den Abs. 1, 1a oder 2 zur Ahndung von Finanzvergehen zuständig, so ist es auch zur Ahndung von mit diesen zusammentreffenden anderen Finanzvergehen zuständig, wenn alle diese Vergehen in die sachliche Zuständigkeit derselben Finanzstrafbehörde fielen.
@@ -1145,7 +1145,7 @@ Anm. 1: Art. 3 Z 25 des Betrugsbekämpfungsgesetzes 2025 Teil Steuern – BBKG 2
 ## Art. 1 § 100
 <!-- {"label":"Art. 1 § 100","id":"NOR40254861","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
 
-§ 100. Den Organen der in den §§ 80 und 81 bezeichneten Dienststellen ist es untersagt, auf die Gewinnung von Verdachtsgründen gegen eine Person oder auf deren Überführung dadurch hinzuwirken, daß diese zur Begehung, Fortsetzung oder Vollendung eines Finanzvergehens verleitet oder durch insgeheim bestellte Personen zu Geständnissen verlockt wird, die sodann der Finanzstrafbehörde hinterbracht werden.
+§ 100. Den Organen der in den §§ 80 und 81 bezeichneten Dienststellen ist es untersagt, auf die Gewinnung von Verdachtsgründen gegen eine Person oder auf deren Überführung dadurch hinzuwirken, daß diese zur Begehung, Fortsetzung oder Vollendung eines Finanzvergehens verleitet oder durch insgeheim bestellte Personen zu Geständnissen verlockt wird, die sodann der Finanzstrafbehörde hinterbracht werden. Von der Verfolgung einer Person wegen des Finanzvergehens, zu deren Begehung sie entgegen dieser Bestimmung verleitet wurde, hat die Finanzstrafbehörde abzusehen.
 
 ## Art. 1 § 101
 <!-- {"label":"Art. 1 § 101","id":"NOR12043131","since":"1959-01-01"} -->
