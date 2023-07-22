@@ -46,7 +46,7 @@ Treuhändig gehaltene Gesellschaftsanteile sind dem Treugeber zuzurechnen. Ein i
 (3) Bezieht sich ein Rechtsvorgang auf mehrere Grundstücke, die zu einer wirtschaftlichen Einheit gehören, so werden diese Grundstücke als ein Grundstück behandelt. Bezieht sich ein Rechtsvorgang auf einen oder mehrere Teile eines Grundstückes, so werden diese Teile als ein Grundstück behandelt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40218868","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 3","id":"NOR40254509","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 **Ausnahmen von der Besteuerung**
 § 3. (1) Von der Besteuerung sind ausgenommen:
@@ -77,7 +77,7 @@ Bei einem Erwerb durch mehrere Erwerber steht jedem Erwerber unter Berücksichti
     - – die der Mitunternehmerschaft von einem Mitunternehmer zur Nutzung überlassen sind (Sonderbetriebsvermögen), wenn diese gemeinsam mit Mitunternehmeranteilen zugewendet werden und der Übergeber im Zeitpunkt des Entstehens der Steuerschuld mindestens zu einem Viertel unmittelbar am Vermögen der Gesellschaft beteiligt ist.
   - b) Die Befreiung steht nur bis zu einem Wert von 365 000 Euro (Freibetrag) zu.
   - c) Z 2 lit. b und d bis g sind anzuwenden.
-- 3. der unentgeltliche Erwerb eines Grundstückes durch Körperschaften, Personenvereinigungen oder Vermögensmassen, die der Förderung gemeinnütziger, mildtätiger oder kirchlicher Zwecke nach Maßgabe der §§ 34 bis 47 BAO in der jeweils geltenden Fassung dienen.
+- 3. der unentgeltliche Erwerb eines Grundstückes durch Körperschaften, Körperschaften öffentlichen Rechtes, Personenvereinigungen oder Vermögensmassen, die der Förderung gemeinnütziger, mildtätiger oder kirchlicher Zwecke nach Maßgabe der §§ 34 bis 47 BAO in der jeweils geltenden Fassung dienen.
 - 4. Der Erwerb eines land- und forstwirtschaftlichen Grundstückes im Rahmen eines Zusammenlegungs- oder Flurbereinigungsverfahrens im Sinne der jeweiligen Landesgesetze, soweit sie den Vorschriften des Flurverfassungs-Grundsatzgesetzes 1951, BGBl. Nr. 103/1951 in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2013 entsprechen.
 - 5. bei behördlichen Maßnahmen zur besseren Gestaltung von Bauland der Erwerb eines Grundstückes nach den für die bessere Gestaltung von Bauland geltenden Vorschriften,
 - 6. der Erwerb eines Grundstückes durch einen fremden Staat für Zwecke seiner ausländischen Vertretungsbehörden, soweit Gegenseitigkeit gewährleistet ist.
@@ -144,7 +144,7 @@ die Entschädigung. Wird ein Grundstück enteignet, das zusammen mit anderen Gru
 (3) Haben sich die Verhältnisse zwischen dem unmittelbar vorausgegangenen Feststellungszeitpunkt und dem Zeitpunkt des Erwerbsvorganges (Stichtag) dergestalt geändert, dass nach den Vorschriften des Bewertungsgesetzes die Voraussetzungen für eine Wertfortschreibung oder eine Artfortschreibung oder spätestens durch den Erwerbsvorgang die Voraussetzungen für eine Nachfeststellung gegeben sind, so ist auf den Zeitpunkt des Erwerbsvorganges (Stichtag) ein besonderer Einheitswert unter sinngemäßer Anwendung der Grundsätze für Fortschreibungen oder Nachfeststellungen zu ermitteln; in den Fällen des Abs. 2 aber nur dann, wenn sich die Wertabweichung auch auf den Teil der wirtschaftlichen Einheit erstreckt.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40205218","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 7","id":"NOR40254510","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 **Tarif**
 § 7. (1) 1. a) Ein Erwerb gilt als
@@ -161,7 +161,7 @@ des Grundstückswertes beträgt.
     - – darüber hinaus 3,5%
 des Grundstückswertes.
 Dies gilt auch bei teilentgeltlichen Erwerben, insoweit keine Gegenleistung zu erbringen ist; insoweit eine Gegenleistung zu erbringen ist, gilt Z 3.
-Für die Ermittlung des anzuwendenden Steuersatzes sind von derselben Person an dieselbe Person anfallende Erwerbe innerhalb der letzten fünf Jahre, soweit die Steuer nach dieser Litera berechnet wurde, zusammenzurechnen; dabei sind frühere Erwerbe mit ihrem früheren Wert anzusetzen. Für die Berechnung der Fünfjahresfrist ist jeweils auf den Zeitpunkt des Entstehens der Steuerschuld abzustellen. Eine Zusammenrechnung hat auch dann zu erfolgen, wenn – durch zwei oder mehrere Erwerbsvorgänge – eine wirtschaftliche Einheit oder Teile einer wirtschaftlichen Einheit innerhalb der Fünfjahresfrist an dieselbe Person anfällt.
+Folgende Erwerbsvorgänge eines Erwerbers innerhalb der letzten fünf Jahre sind durch Zusammenrechnung als Vorerwerbe für die Ermittlung des Steuersatzes zu berücksichtigen. Erwerbe von derselben Person an den Erwerber (vertikale Zusammenrechnung) sowie Erwerbe einer wirtschaftlichen Einheit oder Teile einer wirtschaftlichen Einheit – durch zwei oder mehrere Erwerbsvorgänge – durch den Erwerber (horizontale Zusammenrechnung), jeweils soweit die Steuer nach dieser Litera berechnet wurde. Dabei sind frühere Erwerbe mit ihrem früheren Wert anzusetzen. Für die Berechnung der Fünfjahresfrist ist jeweils auf den Zeitpunkt des Entstehens der Steuerschuld abzustellen. Werden Erwerbsvorgänge gleichzeitig verwirklicht, hat der Steuerschuldner die Reihenfolge für die Erfassung als Vorerwerb im Rahmen der Abgabenerklärung oder Selbstberechnung bekannt zu geben.
   - b) Bei Erwerben, die unter § 3 Abs. 1 Z 2 fallen, ist die Steuer nach lit. a zu berechnen, beträgt aber höchstens 0,5% vom Grundstückswert. Dies gilt auch bei teilentgeltlichen Erwerben, insoweit keine Gegenleistung zu erbringen ist; insoweit eine Gegenleistung zu erbringen ist, gilt Z 3. Im Fall einer Nacherhebung gemäß § 3 Abs. 1 Z 2 lit. f ist die Steuer ohne Begrenzung zu berechnen.
   - c) Die Steuer beträgt bei Vorgängen gemäß § 1 Abs. 2a und 3 oder bei Vorgängen nach dem Umgründungssteuergesetz, wenn die Steuer nicht vom Einheitswert zu berechnen ist, 0,5%.
   - d) Die Steuer beträgt bei Erwerben, bei denen die Steuer gemäß § 4 Abs. 2 Z 1 und 2 vom Einheitswert zu berechnen ist, 2%.
@@ -204,10 +204,10 @@ die am Erwerbsvorgang beteiligten Personen.
 - 3. ein anderer als der Erwerber des Grundstückes dem Veräußerer nachträglich eine Leistung als Gegenleistung dafür gewährt, daß der Veräußerer dem Erwerber das Grundstück überläßt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40218870","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 11","id":"NOR40254513","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 **Befugnis zur Selbstberechnung**
-§ 11. (1) Rechtsanwälte und Notare (Parteienvertreter) sind nach Maßgabe der §§ 12, 13 und 15 befugt, die Steuer für Erwerbsvorgänge, die diesem Bundesgesetz unterliegen, als Bevollmächtigte eines Steuerschuldners selbst zu berechnen, wenn die Selbstberechnung innerhalb der Frist für die Vorlage der Abgabenerklärung (§ 10) erfolgt. Die Anwendung des § 17 ist von der Selbstberechnung ausgenommen.
+§ 11. (1) Rechtsanwälte und Notare (Parteienvertreter) sind nach Maßgabe der §§ 12, 13 und 15 befugt, die Steuer für Erwerbsvorgänge, die diesem Bundesgesetz unterliegen, als Bevollmächtigte eines Steuerschuldners selbst zu berechnen, wenn die Selbstberechnung innerhalb der Frist für die Vorlage der Abgabenerklärung (§ 10) erfolgt. Diese Frist ist nicht erstreckbar. Die Anwendung des § 17 ist von der Selbstberechnung ausgenommen.
 (2) Das Finanzamt Österreich kann die Befugnisse gemäß Abs. 1 mit Bescheid aberkennen, wenn der Parteienverteter vorsätzlich oder wiederholt grob fahrlässig die Bestimmungen der §§ 13 und 15 verletzt. Die Aberkennung kann für mindestens drei Jahre oder unbefristet erfolgen. Von der Aberkennung sowie von deren Aufhebung sind die vier Präsidenten der Oberlandesgerichte sowie die jeweils zuständige Rechtsanwaltskammer oder Notariatskammer zu verständigen. Bei unbefristeter Aberkennung kann frühestens fünf Jahre nach Aberkennung auf Antrag des Parteienvertreters der Aberkennungsbescheid aufgehoben werden, wenn glaubhaft ist, daß der Parteienvertreter in Hinkunft seinen abgabenrechtlichen Pflichten nachkommen wird.
 (3) Der Steuerschuldner hat dem selbstberechnenden Parteienvertreter die Grundlagen für die Selbstberechnung anzugeben und deren Richtigkeit und Vollständigkeit schriftlich zu bestätigen. Entsprechen die der Selbstberechnung zugrundeliegenden Angaben nicht den tatsächlichen Gegebenheiten, haben die in § 9 genannten Personen die Verpflichtungen des § 10 zu erfüllen; § 10 Abs. 1 letzter Satz ist nicht anzuwenden.
 
@@ -218,11 +218,11 @@ die am Erwerbsvorgang beteiligten Personen.
 § 12. Der Parteienvertreter ist befugt, gegenüber dem Grundbuchsgericht je Erwerbsvorgang elektronisch zu erklären, dass eine Selbstberechnung gemäß § 11 vorgenommen worden ist und die Grunderwerbsteuer sowie die Eintragungsgebühr nach dem Gerichtsgebührengesetz – GGG, BGBl. Nr. 501/1984 in der jeweils geltenden Fassung, soweit das GGG die gemeinsame Entrichtung mit der Grunderwerbsteuer vorsieht, gemäß § 13 abgeführt werden. Die nähere Regelung betreffend die Form, den Inhalt und den elektronischen Übermittlungsweg der Selbstberechnungserklärung wird einer Verordnung des Bundesministers für Finanzen im Einvernehmen mit dem Bundesminister für Justiz vorbehalten.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40218871","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 13","id":"NOR40254514","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 **Erhebung der Steuer bei Selbstberechnung**
 § 13. (1) Parteienvertreter haben für Erwerbsvorgänge, für die sie eine Selbstberechnung vornehmen, spätestens am 15. Tag (Fälligkeitstag) des auf den Kalendermonat (Anmeldungszeitraum), in dem die Selbstberechnung erfolgt, zweitfolgenden Kalendermonats eine Anmeldung über die selbst berechneten Erwerbsvorgänge beim Finanzamt Österreich vorzulegen; die Anmeldung hat die Sozialversicherungsnummer oder Steuernummer der am Erwerbsvorgang Beteiligten zu enthalten. Die Selbstberechnung und Anmeldung hat elektronisch zu erfolgen. Ist über einen der in der elektronischen Anmeldung enthaltenen Erwerbsvorgänge eine Urkunde errichtet worden, die in ein durch Bundesgesetz vorgesehenes Urkundenarchiv aufgenommen wurde, so ist der Abgabenbehörde der Zugriffscode zu dieser Urkunde bekannt zu geben. Die Abgabenbehörden sind berechtigt, auf diese Urkunde lesend zuzugreifen. Der Bundesminister für Finanzen wird ermächtigt, die elektronische Selbstberechnung und Anmeldung durch Verordnung näher zu regeln, soweit sich die Regelungen auf die gerichtlichen Eintragungsgebühren und die elektronische Übermittlung der Daten an die Justiz beziehen, im Einvernehmen mit dem Bundesminister für Justiz. Aus der Anmeldung muss sich ergeben, für welchen Steuerschuldner in welchem Ausmaß die Steuer und – nach Maßgabe der Bestimmungen im GGG – die Eintragungsgebühren nach dem GGG selbst berechnet und entrichtet wurden. Im Zweifel ist bei den betreffenden Steuerschuldnern eine verhältnismäßige Entrichtung anzunehmen. Die Anmeldung gilt als Abgabenerklärung.
-(2) Ist über den Erwerbsvorgang eine Schrift errichtet worden, so ist darauf der Umstand der Selbstberechnung und der im automationsunterstützten Verfahren vergebene Ordnungsbegriff (Erfassungsnummer) zu vermerken.
+(2) Ist über den Erwerbsvorgang eine Schrift errichtet worden, so ist darauf der Umstand der Selbstberechnung und der im automationsunterstützten Verfahren vergebene Ordnungsbegriff (Erfassungsnummer) zu vermerken. Ist die Anbringung des Vermerkes auf einer elektronischen Urkunde selbst nicht möglich, muss abweichend davon die erfolgte Selbstberechnung, die Steuernummer des Parteienvertreters, der im automationsunterstützten Verfahren vergebene Ordnungsbegriff (Erfassungsnummer) und die Höhe der selbst berechneten Steuer in einer Beilage zur elektronischen Urkunde dokumentiert sein.
 (3) Ein gemäß § 201 BAO festgesetzter Steuerbetrag hat den im Abs. 1 genannten Fälligkeitstag. Die selbstzuberechnende Steuer ist spätestens am Fälligkeitstag zu entrichten.
 (4) Die Parteienvertreter haften für die Entrichtung der selbstberechneten Steuer.
 
@@ -256,7 +256,7 @@ die am Erwerbsvorgang beteiligten Personen.
 (5) Anträge nach Abs. 1 bis 4 sind bis zum Ablauf des fünften Kalenderjahres zu stellen, das auf das Jahr folgt, in dem das den Anspruch auf Nichtfestsetzung oder Abänderung der Steuer begründende Ereignis eingetreten ist. Die Frist endet keinesfalls jedoch vor Ablauf eines Jahres nach Wirksamwerden der Festsetzung.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40218875","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 18","id":"NOR40254515","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 **Übergangsbestimmungen und Aufhebung bisheriger Rechtsvorschriften**
 § 18. (1) Die Bestimmungen dieses Bundesgesetzes sind auf alle Erwerbsvorgänge anzuwenden, die nach dem 30. Juni 1987 verwirklicht werden. Andere Rechtsvorschriften, die eine Grunderwerbsteuerbefreiung vorsehen, sind für Erwerbsvorgänge, die nach dem 30. Juni 1987 verwirklicht werden, nicht mehr anzuwenden. Die auf völkerrechtlichen Verträgen beruhenden sowie internationalen Organisationen eingeräumten grunderwerbsteuerlichen Begünstigungen bleiben unberührt. Die in den §§ 2 und 10 des Strukturverbesserungsgesetzes, BGBl. Nr. 69/1969, in der jeweils geltenden Fassung, enthaltenen Grunderwerbsteuerbefreiungen finden auf Erwerbsvorgänge Anwendung, bei welchen die der Verschmelzung oder Einbringung zugrunde zu legende Bilanz der übertragenden Gesellschaft oder des Einbringenden auf einen Zeitpunkt aufgestellt ist, der vor dem 1. Juli 1987 liegt.
@@ -288,6 +288,7 @@ Bei Schenkungsverträgen auf den Todesfall, die teils entgeltlich und teils unen
 (2t) In der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019 treten in Kraft,
 - 1. § 18 Abs. 2p vorletzter Satz mit 15. August 2018,
 - 2. § 3 Abs. 1 Z 4 mit 1. Jänner 2020.
+(2u) § 9 Z 2a, § 10 Abs. 1a sowie § 11 Abs. 2 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2023, treten mit 1. Jänner 2024 in Kraft und sind erstmals auf Erwerbsvorgänge anzuwenden, für die die Steuerschuld nach dem 31. Dezember 2023 entsteht oder entstehen würde. § 3 Abs. 1 Z 3, § 7 Abs. 1 Z 2 lit. a, § 11 Abs. 1 und § 13 Abs. 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2023 treten mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
 (3) Wird in anderen bundesgesetzlichen Vorschriften auf Bestimmungen des Grunderwerbsteuergesetzes 1955, BGBl. Nr. 140, zuletzt geändert durch die Kundmachung BGBl. Nr. 175/1987, verwiesen, bezieht sich diese Verweisung bei Erwerbsvorgängen, die nach dem 30. Juni 1987 verwirklicht werden, auf die entsprechenden Bestimmungen dieses Bundesgesetzes.
 (4) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
