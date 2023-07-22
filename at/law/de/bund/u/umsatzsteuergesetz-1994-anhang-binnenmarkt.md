@@ -13,7 +13,7 @@ language_status: "official"
 # Umsatzsteuergesetz 1994 – Anhang (Binnenmarkt)
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40246185","since":"2022-07-01","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"Art. 1","id":"NOR40254357","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 **Innergemeinschaftlicher Erwerb**
 Art. 1. (1) Der Umsatzsteuer unterliegt auch der innergemeinschaftliche Erwerb im Inland gegen Entgelt.
@@ -44,7 +44,7 @@ Bei Wegfall der unter lit. a bis g genannten Bedingungen gilt die Verbringung in
   - b) ein Unternehmer, der den Gegenstand zur Ausführung von Umsätzen verwendet, für die die Steuer nach den Durchschnittssätzen des § 22 festgesetzt ist, oder
   - c) eine juristische Person, die nicht Unternehmer ist oder die den Gegenstand nicht für ihr Unternehmen erwirbt, und
 - 2. der Gesamtbetrag der Entgelte für Erwerbe im Sinne des Abs. 2 Z 1 und des Abs. 3 hat den Betrag von 11 000 Euro im vorangegangenen Kalenderjahr nicht und im laufenden Kalenderjahr noch nicht überstiegen (Erwerbsschwelle); ab dem Entgelt für den Erwerb, mit dem im laufenden Jahr die Erwerbsschwelle überstiegen wird, unterliegt der Erwerb der Besteuerung. In die Erwerbsschwelle sind die Entgelte für den Erwerb neuer Fahrzeuge und verbrauchsteuerpflichtiger Waren nicht einzubeziehen.
-(5) Der Erwerber kann auf die Anwendung des Abs. 4 verzichten. Der Verzicht ist gegenüber dem Finanzamt innerhalb der Frist zur Abgabe der Voranmeldung für den Voranmeldungszeitraum eines Kalenderjahres, in dem erstmals ein Erwerb getätigt worden ist, schriftlich zu erklären. Als Verzicht gilt auch die Verwendung einer aufgrund eines Antrags gemäß Art. 28 Abs. 1 zweiter Satz erteilten Umsatzsteuer-Identifikationsnummer gegenüber dem Lieferer beim Erwerb von Gegenständen aus dem übrigen Unionsgebiet. Ein Verzicht bindet den Erwerber mindestens für zwei Kalenderjahre und kann nur mit Wirkung vom Beginn eines Kalenderjahres an widerrufen werden. Der Widerruf ist innerhalb der Frist zur Abgabe der Voranmeldung für den Voranmeldungszeitraum dieses Kalenderjahres, in dem erstmals ein Erwerb getätigt worden ist, gegenüber dem Finanzamt schriftlich zu erklären.
+(5) Der Erwerber kann auf die Anwendung des Abs. 4 verzichten. Der Verzicht ist gegenüber dem Finanzamt innerhalb der Frist zur Abgabe der Voranmeldung für den Voranmeldungszeitraum eines Kalenderjahres, in dem erstmals ein Erwerb getätigt worden ist, schriftlich zu erklären. Als Verzicht gilt auch die Verwendung einer aufgrund eines Antrags gemäß Art. 28 Abs. 1 dritter Satz erteilten Umsatzsteuer-Identifikationsnummer gegenüber dem Lieferer beim Erwerb von Gegenständen aus dem übrigen Unionsgebiet. Ein Verzicht bindet den Erwerber mindestens für zwei Kalenderjahre und kann nur mit Wirkung vom Beginn eines Kalenderjahres an widerrufen werden. Der Widerruf ist innerhalb der Frist zur Abgabe der Voranmeldung für den Voranmeldungszeitraum dieses Kalenderjahres, in dem erstmals ein Erwerb getätigt worden ist, gegenüber dem Finanzamt schriftlich zu erklären.
 (6) Abs. 4 gilt nicht für den Erwerb neuer Fahrzeuge und verbrauchsteuerpflichtiger Waren. Verbrauchsteuerpflichtige Waren im Sinne dieses Gesetzes sind Alkohol und alkoholische Getränke, Tabakwaren sowie Energieerzeugnisse, jeweils im Sinne der geltenden Gemeinschaftsvorschriften, nicht jedoch Gas, das über ein Erdgasnetz im Gebiet der Gemeinschaft oder jedes an ein solches Netz angeschlossenes Netz geliefert wird.
 Erwerb neuer Fahrzeuge
 (7) Der Erwerb eines neuen Fahrzeugs durch einen Erwerber, der nicht zu den in Abs. 2 Z 2 genannten Personen gehört, ist unter den Voraussetzungen des Abs. 2 Z 1 innergemeinschaftlicher Erwerb.
@@ -92,12 +92,12 @@ Art. 1a. (1) Das Verbringen eines Gegenstandes gemäß Art. 1 Abs. 3 gilt nicht 
 Art. 2. Wer im Inland ein neues Fahrzeug liefert, das bei der Lieferung in das übrige Gemeinschaftsgebiet gelangt, wird, wenn er nicht Unternehmer im Sinne des § 2 ist, für diese Lieferung wie ein Unternehmer behandelt. Dasselbe gilt, wenn der Lieferer eines neuen Fahrzeugs Unternehmer im Sinne des § 2 ist und die Lieferung nicht im Rahmen des Unternehmens ausführt.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"NOR40219091","since":"2021-07-01","amended_by":"BGBl. I Nr. 103/2019"} -->
+<!-- {"label":"Art. 3","id":"NOR40254358","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 **Lieferung**
 Art. 3. (1) Als Lieferung gegen Entgelt gilt:
 Das Verbringen eines Gegenstandes des Unternehmens aus dem Inland in das übrige Gemeinschaftsgebiet durch einen Unternehmer zu seiner Verfügung, ausgenommen einer nur vorübergehenden Verwendung, auch wenn der Unternehmer den Gegenstand in das Inland eingeführt hat. Der Unternehmer gilt als Lieferer. Eine vorübergehende Verwendung liegt vor, wenn der Unternehmer den Gegenstand verwendet:
-- a) zur Ausführung einer Werklieferung oder einer Lieferung, bei der sich der Lieferort nach Art. 3 Abs. 3 bestimmt;
+- a) zur Ausführung einer Werklieferung oder einer Lieferung, bei der sich der Lieferort nach Art. 3 Abs. 3 oder § 3 Abs. 8a bestimmt;
 - b) zur Ausführung einer Lieferung, deren Lieferort sich nach § 3 Abs. 11 bestimmt;
 - c) zur Ausführung einer steuerfreien Lieferung im Sinne des § 7 oder Art. 7;
 (Anm.: lit. d aufgehoben durch BGBl. Nr. 756/1996)
@@ -450,7 +450,7 @@ Fiskalvertreter
 (Anm.: Abs. 5 aufgehoben durch BGBl. Nr. 21/1995)
 
 ## Art. 28
-<!-- {"label":"Art. 28","id":"NOR40240457","since":"2022-01-01","amended_by":"BGBl. I Nr. 227/2021"} -->
+<!-- {"label":"Art. 28","id":"NOR40254359","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 **Umsatzsteuer-Identifikationsnummer**
 Art. 28. (1) Das Finanzamt hat Unternehmern im Sinne des § 2, die im Inland Lieferungen oder sonstige Leistungen erbringen, für die das Recht auf Vorsteuerabzug besteht, oder innergemeinschaftliche Erwerbe bewirken oder zur Inanspruchnahme der Sonderregelung gemäß § 25b oder Art. 25a eine Umsatzsteuer-Identifikationsnummer zu erteilen. Eine Umsatzsteuer-Identifikationsnummer ist nicht zu erteilen, wenn der Unternehmer nur Lieferungen oder sonstige Leistungen im Inland erbringt, die über eine Sonderregelung gemäß Art. 358 bis 369 der Richtlinie 2006/112/EG, gemäß Art. 369a bis 369k der Richtlinie 2006/112/EG oder gemäß Art. 369l bis 369x der Richtlinie 2006/112/EG in einem anderen Mitgliedstaat erklärt werden. Das Finanzamt hat Unternehmern, die ihre Umsätze ausschließlich gemäß § 22 versteuern oder die nur Umsätze ausführen, die zum Ausschluss vom Vorsteuerabzug führen, auf Antrag eine Umsatzsteuer-Identifikationsnummer zu erteilen, wenn sie diese benötigen für
@@ -458,7 +458,7 @@ Art. 28. (1) Das Finanzamt hat Unternehmern im Sinne des § 2, die im Inland Lie
   - – innergemeinschaftliche Erwerbe,
   - – im Inland ausgeführte steuerpflichtige sonstige Leistungen, für die sie als Leistungsempfänger die Steuer entsprechend Art. 196 der Richtlinie 2006/112/EG in der Fassung der Richtlinie 2008/8/EG schulden, oder für
   - – im übrigen Gemeinschaftsgebiet ausgeführte steuerpflichtige sonstige Leistungen, für die gemäß Artikel 196 der Richtlinie 2006/112/EG in der Fassung der Richtlinie 2008/8/EG der Leistungsempfänger die Steuer schuldet.
-Der zweite Satz gilt – soweit er sich auf innergemeinschaftliche Erwerbe bezieht – für juristische Personen, die nicht Unternehmer sind, entsprechend. Im Falle der Organschaft wird auf Antrag für jede juristische Person eine eigene Umsatzsteuer-Identifikationsnummer erteilt. Der Antrag auf Erteilung einer Umsatzsteuer-Identifikationsnummer ist schriftlich zu stellen. In dem Antrag sind Name, Anschrift und Steuernummer, unter der der Antragsteller umsatzsteuerlich geführt wird, anzugeben. Der Bescheid über die Erteilung der Umsatzsteuer-Identifikationsnummer ist zurückzunehmen, wenn sich die tatsächlichen oder rechtlichen Verhältnisse geändert haben, die für die Erteilung der Umsatzsteuer-Identifikationsnummer maßgebend gewesen sind oder wenn das Vorhandensein dieser Verhältnisse zu Unrecht angenommen worden ist. Der Unternehmer ist verpflichtet, jede Änderung der tatsächlichen oder rechtlichen Verhältnisse, die für die Erteilung der Umsatzsteuer-Identifikationsnummer maßgebend gewesen sind, insbesondere die Aufgabe seiner unternehmerischen Tätigkeit, dem Finanzamt binnen eines Kalendermonats anzuzeigen.
+Der dritte Satz gilt – soweit er sich auf innergemeinschaftliche Erwerbe bezieht – für juristische Personen, die nicht Unternehmer sind, entsprechend. Im Falle der Organschaft wird auf Antrag für jede juristische Person eine eigene Umsatzsteuer-Identifikationsnummer erteilt. Der Antrag auf Erteilung einer Umsatzsteuer-Identifikationsnummer ist schriftlich zu stellen. In dem Antrag sind Name, Anschrift und Steuernummer, unter der der Antragsteller umsatzsteuerlich geführt wird, anzugeben. Der Bescheid über die Erteilung der Umsatzsteuer-Identifikationsnummer ist zurückzunehmen, wenn sich die tatsächlichen oder rechtlichen Verhältnisse geändert haben, die für die Erteilung der Umsatzsteuer-Identifikationsnummer maßgebend gewesen sind oder wenn das Vorhandensein dieser Verhältnisse zu Unrecht angenommen worden ist. Der Unternehmer ist verpflichtet, jede Änderung der tatsächlichen oder rechtlichen Verhältnisse, die für die Erteilung der Umsatzsteuer-Identifikationsnummer maßgebend gewesen sind, insbesondere die Aufgabe seiner unternehmerischen Tätigkeit, dem Finanzamt binnen eines Kalendermonats anzuzeigen.
 Bestätigungsverfahren
 (2) Das Bundesministerium für Finanzen bestätigt dem Unternehmer im Sinne des § 2 auf Anfrage die Gültigkeit einer Umsatzsteuer-Identifikationsnummer sowie den Namen und die Anschrift der Person, der die Umsatzsteuer-Identifikationsnummer von einem anderen Mitgliedstaat erteilt wurde. Die Übermittlung der Anfrage hat, soweit dies nicht mangels technischer Voraussetzungen unzumutbar ist, elektronisch zu erfolgen. Der Bundesminister für Finanzen kann mit Verordnung das Bestätigungsverfahren regeln.
 (3) Anfragen und Bestätigungen über die Gültigkeit einer Umsatzsteuer-Identifikationsnummer sind von den Stempelgebühren befreit.
