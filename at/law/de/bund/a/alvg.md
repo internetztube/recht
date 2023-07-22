@@ -544,41 +544,42 @@ bereits in Bildungsteilzeit befinden und Bildungsteilzeitgeld beziehen, besteht 
 § 28. Leistet der Arbeitnehmer über die Altersteilzeitarbeit hinaus Mehrarbeit, die üblicherweise zu einem Einkommen führt, welches die Geringfügigkeitsgrenze für den Kalendermonat gemäß § 5 Abs. 2 ASVG überschreitet, so gebührt für diesen Zeitraum kein Altersteilzeitgeld.
 
 ## Art. 2 § 29
-<!-- {"label":"Art. 2 § 29","id":"NOR40210701","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"Art. 2 § 29","id":"NOR40254029","since":"2023-07-22","amended_by":"BGBl. I Nr. 109/2023"} -->
 
 **Abschnitt 2a**
 **Kranken- und Pensionsversicherung bei Sterbebegleitung, bei Begleitung von schwerst erkrankten Kindern, bei Pflegekarenz und bei Pflegeteilzeit**
 **Kranken- und Pensionsversicherung für Dienstnehmer**
-§ 29. (1) Personen, die in einem privatrechtlichen oder öffentlich-rechtlichen Dienstverhältnis stehen und gemäß § 14a, § 14b, § 14c oder § 14d AVRAG oder einer gleichartigen Regelung eine Herabsetzung, eine Änderung der Lage der Normalarbeitszeit oder eine Freistellung gegen Entfall des Arbeitsentgelts zum Zwecke der Sterbebegleitung eines nahen Verwandten, der Begleitung eines schwerst erkrankten Kindes oder der Pflege eines nahen Angehörigen (Pflegekarenz, Pflegeteilzeit) in Anspruch nehmen, bleiben jedenfalls nach den jeweils auf Grund dieses Dienstverhältnisses anzuwendenden Rechtsvorschriften kranken- und pensionsversichert.
+§ 29. (1) Personen, die in einem privatrechtlichen oder öffentlich-rechtlichen Dienstverhältnis stehen und gemäß § 14a bis § 14e AVRAG oder einer gleichartigen Regelung eine Herabsetzung, eine Änderung der Lage der Normalarbeitszeit oder eine Freistellung gegen Entfall des Arbeitsentgelts zum Zwecke der Sterbebegleitung eines nahen Verwandten, der Begleitung eines schwerst erkrankten Kindes oder der Pflege eines nahen Angehörigen (Pflegekarenz, Pflegeteilzeit) in Anspruch nehmen, bleiben jedenfalls nach den jeweils auf Grund dieses Dienstverhältnisses anzuwendenden Rechtsvorschriften kranken- und pensionsversichert.
 (2) Besteht die Pflichtversicherung nur auf Grund des Abs. 1 weiter, so ist als Beitragsgrundlage für die Krankenversicherung der Richtsatz gemäß § 293 Abs. 1 lit. a sublit. bb ASVG und als Beitragsgrundlage für die Pensionsversicherung der im § 44 Abs. 1 Z 18 ASVG genannte Betrag heranzuziehen. In der Krankenversicherung besteht nur Anspruch auf Sachleistungen, in der Pensionsversicherung werden Beitragszeiten der Pflichtversicherung erworben.
 (3) Zuständig für die Durchführung der Versicherung ist entsprechend der Meldung des Dienstgebers der auf Grund des Dienstverhältnisses jeweils zuständige Kranken- oder Pensionsversicherungsträger.
 (4) Die nach Abs. 2 zu berechnenden Beiträge zur Kranken- und Pensionsversicherung gemäß Abs. 1 sind vom Bund zu tragen und jährlich im Nachhinein abzurechnen.
 (5) Der Dachverband und die anderen betroffenen Rechtsträger sind berechtigt, geeignete Vereinbarungen zur Durchführung dieser Bestimmungen zu treffen.
 
 ## Art. 2 § 30
-<!-- {"label":"Art. 2 § 30","id":"NOR40163669","since":"2014-01-01","amended_by":"BGBl. I Nr. 68/2014"} -->
+<!-- {"label":"Art. 2 § 30","id":"NOR40254030","since":"2023-07-22","amended_by":"BGBl. I Nr. 109/2023"} -->
 
 **Sonderbestimmungen für Dienstnehmer ohne Pensionsversicherung**
-§ 30. (1) Abweichend von § 29 treten für Personen, die in einem privatrechtlichen oder öffentlich-rechtlichen Dienstverhältnis stehen und auf Grund des Dienstverhältnisses nicht der Pensionsversicherung unterliegen, an die Stelle der Beiträge zur Pensionsversicherung entsprechende Beitragsleistungen an jene Rechtsträger, die die Versorgungsleistungen tragen. Die Zeit einer Herabsetzung der Normalarbeitszeit oder einer Freistellung gegen Entfall des Arbeitsentgelts im Sinne der §§ 14a bis 14c AVRAG gilt als ruhegenussfähige Dienstzeit.
+§ 30. (1) Abweichend von § 29 treten für Personen, die in einem privatrechtlichen oder öffentlich-rechtlichen Dienstverhältnis stehen und auf Grund des Dienstverhältnisses nicht der Pensionsversicherung unterliegen, an die Stelle der Beiträge zur Pensionsversicherung entsprechende Beitragsleistungen an jene Rechtsträger, die die Versorgungsleistungen tragen. Die Zeit einer Herabsetzung der Normalarbeitszeit oder einer Freistellung gegen Entfall des Arbeitsentgelts im Sinne der §§ 14a bis 14c und 14e AVRAG gilt als ruhegenussfähige Dienstzeit.
 (2) Der Beitragssatz gemäß Abs. 1 entspricht dem Prozentsatz des jeweils gesetzlich vorgesehenen Beitrages zur Deckung des Pensionsaufwandes oder eines gleichartigen Beitrages.
 
 ## Art. 2 § 31
-<!-- {"label":"Art. 2 § 31","id":"NOR40210702","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"Art. 2 § 31","id":"NOR40254031","since":"2023-07-22","amended_by":"BGBl. I Nr. 109/2023"} -->
 
 **Sonderbestimmungen für Dienstnehmer ohne Krankenversicherung**
-§ 31. (1) Abweichend von § 29 treten für Personen, die in einem privatrechtlichen oder öffentlich-rechtlichen Dienstverhältnis stehen und auf Grund des Dienstverhältnisses nicht der Krankenversicherung unterliegen, unter der Voraussetzung eines vergleichbaren gesetzlichen Anspruches auf Leistungen der Krankenfürsorge an die Stelle der Beiträge zur Krankenversicherung entsprechende Beitragsleistungen an jene Rechtsträger, die die Leistungen der Krankenfürsorge tragen. Für die Zeit einer Herabsetzung der Normalarbeitszeit oder einer Freistellung gegen Entfall des Arbeitsentgelts im Sinne der §§ 14a bis 14c AVRAG besteht jedenfalls Anspruch auf Leistungen der Krankenfürsorge.
+§ 31. (1) Abweichend von § 29 treten für Personen, die in einem privatrechtlichen oder öffentlich-rechtlichen Dienstverhältnis stehen und auf Grund des Dienstverhältnisses nicht der Krankenversicherung unterliegen, unter der Voraussetzung eines vergleichbaren gesetzlichen Anspruches auf Leistungen der Krankenfürsorge an die Stelle der Beiträge zur Krankenversicherung entsprechende Beitragsleistungen an jene Rechtsträger, die die Leistungen der Krankenfürsorge tragen. Für die Zeit einer Herabsetzung der Normalarbeitszeit oder einer Freistellung gegen Entfall des Arbeitsentgelts im Sinne der §§ 14a bis 14c und 14e AVRAG besteht jedenfalls Anspruch auf Leistungen der Krankenfürsorge.
 (2) Der Beitragssatz gemäß Abs. 1 entspricht dem Prozentsatz des jeweils gesetzlich vorgesehenen Beitrages zur Deckung des Aufwandes für die Leistungen der Krankenfürsorge oder eines gleichartigen Beitrages.
 (3) Abs. 1 und 2 gelten entsprechend auch für Ansprüche auf Leistungen einer betrieblichen Gesundheitseinrichtung.
 
 ## Art. 2 § 32
-<!-- {"label":"Art. 2 § 32","id":"NOR40210703","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"Art. 2 § 32","id":"NOR40254032","since":"2023-07-22","amended_by":"BGBl. I Nr. 109/2023"} -->
 
 **Kranken- und Pensionsversicherung für Arbeitslose**
 § 32. (1) Arbeitslose, die der zuständigen regionalen Geschäftsstelle schriftlich bekannt geben, dass sie sich vom Bezug von Arbeitslosengeld oder Notstandshilfe abmelden, um sich
 - 1. der Sterbebegleitung eines nahen Verwandten im Sinne des § 14a Abs. 1 AVRAG,
-- 2. der Begleitung eines schwerst erkrankten Kindes im Sinne des § 14b AVRAG oder
-- 3. der Pflege eines nahen Angehörigen im Sinne des § 14c AVRAG (Pflegekarenz)
-zu widmen, sind im Fall der Z 1 für längstens sechs Monate, im Fall der Z 2 für längstens neun Monate und im Fall der Z 3 für längstens drei Monate kranken- und pensionsversichert, wenn und solange kein Leistungsbezug nach diesem Bundesgesetz erfolgt und keine anderweitige Pflichtversicherung in der Kranken- und Pensionsversicherung vorliegt. Der Beitrag zur Krankenversicherung beträgt 7,55 vH des Richtsatzes gemäß § 293 Abs. 1 lit. a sublit. bb ASVG, der Beitrag zur Pensionsversicherung 22,8 vH des im § 44 Abs. 1 Z 18 ASVG genannten Betrages. In der Krankenversicherung besteht nur Anspruch auf Sachleistungen, in der Pensionsversicherung werden Beitragszeiten der Pflichtversicherung erworben.
+- 2. der Begleitung eines schwerst erkrankten Kindes im Sinne des § 14b AVRAG,
+- 3. der Pflege eines nahen Angehörigen im Sinne des § 14c AVRAG (Pflegekarenz) oder
+- 4. der Begleitung von Kindern bei einem Rehabilitationsaufenthalt gemäß § 14e AVRAG
+zu widmen, sind im Fall der Z 1 für längstens sechs Monate, im Fall der Z 2 für längstens neun Monate, im Fall der Z 3 für längstens drei Monate und im Fall der Z 4 für höchstens vier Wochen kranken- und pensionsversichert, wenn und solange kein Leistungsbezug nach diesem Bundesgesetz erfolgt und keine anderweitige Pflichtversicherung in der Kranken- und Pensionsversicherung vorliegt. Der Beitrag zur Krankenversicherung beträgt 7,55 vH des Richtsatzes gemäß § 293 Abs. 1 lit. a sublit. bb ASVG, der Beitrag zur Pensionsversicherung 22,8 vH des im § 44 Abs. 1 Z 18 ASVG genannten Betrages. In der Krankenversicherung besteht nur Anspruch auf Sachleistungen, in der Pensionsversicherung werden Beitragszeiten der Pflichtversicherung erworben.
 (2) Die Arbeitslosen haben der zuständigen regionalen Geschäftsstelle den Grund für die Abmeldung gemäß Abs. 1 glaubhaft zu machen; auf Verlangen der regionalen Geschäftsstelle ist eine entsprechende Bescheinigung vorzulegen. Das Arbeitsmarktservice hat eine Bestätigung über den Abmeldegrund und bei Abmeldungen ab 1. Juli 2014 auch über die Höhe der zuletzt bezogenen Leistung aus der Arbeitslosenversicherung auszustellen. Erfolgt die Abmeldung mit Beginn des Leistungsanspruches, so ist die Höhe der Leistung, die gebührt hätte, zu bestätigen. Personen, die einen Anspruch auf Kranken- und Pensionsversicherung gemäß § 34 haben, sind wie Bezieher von Arbeitslosengeld oder Notstandshilfe zu behandeln.
 (3) Zuständig für die Durchführung der Versicherung ist entsprechend der Meldung des Arbeitsmarktservice der auf Grund des Leistungsbezuges zuständige Kranken- bzw. Pensionsversicherungsträger.
 (4) Die Beiträge zur Kranken- und Pensionsversicherung gemäß Abs. 1 sind vom Bund zu tragen und jährlich im Nachhinein abzurechnen.
