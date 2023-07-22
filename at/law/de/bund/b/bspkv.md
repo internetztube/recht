@@ -13,17 +13,17 @@ language_status: "official"
 # Bausparkassengesetzverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40242145","since":"2022-02-10","amended_by":"BGBl. II Nr. 53/2022"} -->
+<!-- {"label":"§ 1","id":"NOR40254936","since":"2023-07-22","amended_by":"BGBl. II Nr. 229/2023"} -->
 
 **Höchstbetrag der von einem Bausparer erlangbaren Bauspardarlehen**
-§ 1. (1) Die Summe der von einem Bausparer erlangbaren Bauspardarlehen darf einschließlich noch aushaftender Bauspardarlehen insgesamt 240 000 Euro nicht übersteigen.
+§ 1. (1) Die Summe der von einem Bausparer erlangbaren Bauspardarlehen darf einschließlich noch aushaftender Bauspardarlehen insgesamt 260 000 Euro nicht übersteigen.
 (2) Ausgenommen von der Beschränkung gemäß Abs. 1 sind Bauspardarlehen aus Großbausparverträgen, Bauspardarlehen bis zu deren Aufteilung auf Wohnungen im Wohnungseigentum sowie Bauspardarlehen für Großbauvorhaben, an denen kein Wohnungseigentum begründet wird.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40242146","since":"2022-02-10","amended_by":"BGBl. II Nr. 53/2022"} -->
+<!-- {"label":"§ 2","id":"NOR40254937","since":"2023-07-22","amended_by":"BGBl. II Nr. 229/2023"} -->
 
 **Großbausparverträge**
-§ 2. (1) Großbausparverträge sind Verträge, deren Darlehenssumme 480 000 Euro übersteigt; diese werden zur Finanzierung eines bestimmten Großbauvorhabens abgeschlossen. Eine teilweise oder gänzliche Umwidmung auf andere Großbauvorhaben ist aus berücksichtigungswürdigen Gründen zulässig.
+§ 2. (1) Großbausparverträge sind Verträge, deren Darlehenssumme 520 000 Euro übersteigt; diese werden zur Finanzierung eines bestimmten Großbauvorhabens abgeschlossen. Eine teilweise oder gänzliche Umwidmung auf andere Großbauvorhaben ist aus berücksichtigungswürdigen Gründen zulässig.
 (2) Der Anteil der nicht zugeteilten Großbausparverträge an der gesamten nicht zugeteilten Vertragssumme einer Bausparkasse darf 10 vH nicht übersteigen.
 (3) Der Anteil der innerhalb eines Kalenderjahres abgeschlossenen Großbausparverträge darf, gemessen an der gesamten Vertragssumme der in diesem Jahr von der Bausparkasse abgeschlossenen Bausparverträge, 5 vH nicht übersteigen.
 
@@ -50,10 +50,10 @@ language_status: "official"
 - 2. der auf den Wohnungseigentümer übertragene Teil des Bausparvertrages oder der auf die einzelne Wohnung (Miet- oder Genossenschaftswohnung) entfallende Teil der Gesamtvertragssumme darf den in § 2 Abs. 1 festgesetzten Betrag nicht übersteigen; der in § 1 Abs. 1 genannte Darlehenshöchstbetrag ist zu beachten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40242147","since":"2022-02-10","amended_by":"BGBl. II Nr. 53/2022"} -->
+<!-- {"label":"§ 5","id":"NOR40254938","since":"2023-07-22","amended_by":"BGBl. II Nr. 229/2023"} -->
 
 **Darlehen ohne Besicherung**
-§ 5. Darlehen, bei denen gemäß § 10 Abs. 4 Z 2 Bausparkassengesetz eine Besicherung nicht erforderlich erscheint, dürfen einem Bausparer bis insgesamt 35 000 Euro gewährt werden.
+§ 5. Darlehen, bei denen gemäß § 10 Abs. 4 Z 2 Bausparkassengesetz eine Besicherung nicht erforderlich erscheint, dürfen einem Bausparer bis insgesamt 40 000 Euro gewährt werden.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40111268","since":"2010-01-01"} -->
