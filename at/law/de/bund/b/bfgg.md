@@ -94,12 +94,12 @@ language_status: "official"
 (5) Die Präsidentin oder der Präsident und die Vizepräsidentin oder der Vizepräsident werden von der Bundespräsidentin oder vom Bundespräsidenten auf Vorschlag der Bundesregierung bestellt. Vor der Vorschlagserstattung durch die Bundesregierung sind die Bewerberinnen und Bewerber von einer Kommission bestehend aus einer Vertreterin oder einem Vertreter der Bundesministerin oder des Bundesministers für Finanzen, zwei Vertreterinnen oder Vertretern der Wissenschaft mit akademischer Lehrbefugnis eines rechtswissenschaftlichen Faches an einer Universität sowie den Präsidentinnen oder Präsidenten des Verfassungsgerichtshofes, des Verwaltungsgerichtshofes und des Obersten Gerichtshofes oder einer jeweils von diesen beauftragten Person, zu einem Hearing einzuladen. Die Kommission hat der Bundesregierung mindestens drei Bewerberinnen oder Bewerber zur Vorschlagserstattung zu empfehlen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40146302","since":"2013-01-12"} -->
+<!-- {"label":"§ 6","id":"NOR40254603","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 **Geschäftsführung, Geschäftsordnung**
 § 6. (1) Zur Unterstützung der ordnungsgemäßen Geschäftsführung des Bundesfinanzgerichtes sind von der Präsidentin oder vom Präsidenten unter deren oder dessen Verantwortung ein Präsidialbüro (§ 15), eine Controllingstelle (§ 16), eine Evidenzstelle (§ 17) und – für den Sitz und für jede Außenstelle – jeweils eine Geschäftsstelle (§ 18) einzurichten.
 (2) Die Geschäftsführung hat unter Bedachtnahme auf die Grundsätze der Einfachheit, Raschheit, Zweckmäßigkeit und Wirtschaftlichkeit zu erfolgen.
-(3) Die näheren Regelungen über die Geschäftsführung und den Geschäftsgang des Bundesfinanzgerichtes sowie den Ablauf der Sitzungen der Vollversammlung, des Geschäftsverteilungsausschusses, des Personalsenates und des Disziplinarsenates sind in der Geschäftsordnung vorzusehen. Die Geschäftsordnung ist von der Vollversammlung auf Vorschlag des Geschäftsverteilungsausschusses zu beschließen. Sie ist von der Präsidentin oder vom Präsidenten durch Anschlag an der Amtstafel zu veröffentlichen und auf geeignete Weise elektronisch bereitzustellen.
+(3) Die näheren Regelungen über die Geschäftsführung und den Geschäftsgang des Bundesfinanzgerichtes sowie den Ablauf der Sitzungen der Vollversammlung, des Geschäftsverteilungsausschusses, des Personalsenates und des Disziplinarsenates sind in der Geschäftsordnung vorzusehen. Die Geschäftsordnung ist von der Vollversammlung auf Vorschlag des Geschäftsverteilungsausschusses zu beschließen. Sie ist von der Präsidentin oder vom Präsidenten auf geeignete Weise elektronisch bereitzustellen.
 (4) Angelegenheiten des Bundesfinanzgerichtes fallen in den Wirkungsbereich (im Sinn des Bundesministeriengesetzes 1986 (BMG), BGBl. Nr. 76) des Bundesministeriums für Finanzen. Personal und Sachmittel sind von der Bundesministerin oder vom Bundesminister für Finanzen bereitzustellen. Dies umfasst auch die Bereitstellung von Dokumentations- und Informationssystemen insbesondere für das Controlling (§ 16), die Evidenzierung (§ 17) und das Kanzleiwesen (§ 18).
 
 ## § 7
@@ -297,7 +297,7 @@ language_status: "official"
 (6) Die Bundesministerin oder der Bundesminister für Finanzen ist ermächtigt, durch Verordnung nähere Bestimmungen im Hinblick auf technische Standards der Entscheidungsdokumentation festzulegen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40246275","since":"2023-01-01","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 24","id":"NOR40254604","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 **2. Teil**
 **Verfahren und Vollstreckung**
@@ -306,9 +306,9 @@ language_status: "official"
 (2) Die von den Richterinnen und Richtern im Verfahren zu verwendenden elektronischen Formulare sind in der Geschäftsordnung zu regeln.
 (3) Wer im Senatsverfahren die Ausfertigung der Entscheidung auszuarbeiten hat, ist in der Geschäftsordnung zu regeln.
 (4) Die Erkenntnisse sind im Namen der Republik zu verkünden und auszufertigen.
-(5) Nach Maßgabe der vorhandenen technischen und organisatorischen Voraussetzungen sind die Akten in elektronischer Form vorzulegen.
+(5) Nach Maßgabe der vorhandenen technischen und organisatorischen Voraussetzungen hat die Vorlage von Akten sowie die Einbringung von behördlichen Schriftsätzen samt Beilagen in elektronischer Form zu erfolgen. Ausfertigungen behördlicher Schriftsätze in elektronischer Form sind mit einer Amtssignatur gemäß § 19 des EGovernment-Gesetzes, BGBl. I Nr. 10/2004, zu versehen.
 (6) Die §§ 1 bis 14 und 15a bis 15c GOG sind sinngemäß anzuwenden.
-(7) Nach Maßgabe der vorhandenen technischen und organisatorischen Voraussetzungen können Zustellungen elektronisch vorgenommen werden. Für elektronische Zustellungen an den Bundesminister für Finanzen, die Finanzämter, das Zollamt Österreich und das Amt für Betrugsbekämpfung sind die Bestimmungen der BAO anzuwenden. Andere elektronische Zustellungen sind nach dem 3. Abschnitt des Zustellgesetzes (ZustG), BGBl. Nr. 200/1982, über ein Zustellsystem gemäß § 28 Abs. 3 ZustG vorzunehmen.
+(7) Nach Maßgabe der vorhandenen technischen und organisatorischen Voraussetzungen können Zustellungen elektronisch vorgenommen werden. Elektronische Zustellungen an den Bundesminister für Finanzen, die Finanzämter, das Zollamt Österreich und das Amt für Betrugsbekämpfung haben über das ITVerfahren „BFG-Schnittstelle Abgabenbehörde“ nach den Bestimmungen der BAO zu erfolgen. Andere elektronische Zustellungen sind nach dem 3. Abschnitt des Zustellgesetzes (ZustG), BGBl. Nr. 200/1982, über ein Zustellsystem gemäß § 28 Abs. 3 ZustG vorzunehmen.
 (8) § 25 Abs. 1 ZustG gilt mit der Maßgabe, dass an die Stelle der Kundmachung an der Amtstafel des Bundesfinanzgerichtes die elektronische Veröffentlichung auf der Website des Bundesfinanzgerichtes tritt.
 
 ## § 24a
