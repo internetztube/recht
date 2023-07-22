@@ -7991,6 +7991,67 @@ Zu diesem Sicherungsbeitrag ist ein Zusatzbeitrag nach § 30b Abs. 1 Z 1 zu leis
 - 5. sonstige auszahlungsrelevante Umstände.
 (3) Verarbeitungen nach Abs. 2 dürfen nur dann durchgeführt werden, wenn das anweisende Kreditinstitut einer Verschwiegenheitspflicht unterliegt.
 
+## § 460f
+<!-- {"label":"§ 460f","id":"NOR40254803","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+
+**Datenübermittlung an den Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz; Datenverarbeitung**
+§ 460f. (1) Die Versicherungsträger und der Dachverband haben dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz zur Erfüllung seiner gesetzlichen Aufgaben anlassbezogen personenbezogene Daten im Sinne des Abs. 2 pseudonymisiert zu übermitteln. Dabei ist die Sozialversicherungsnummer als Pseudonym zu verwenden.
+(2) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz ist zur Verarbeitung von personenbezogenen Daten im Sinne des Datenschutzgesetzes, BGBl. I Nr. 165/1999, insoweit ermächtigt, als diese zur Erfüllung der gesetzlichen Aufgaben eine wesentliche Voraussetzung sind. Die in Frage kommenden Datenarten sind:
+- 1. Stammdaten:
+  - a) Sozialversicherungsnummer und Geburtsdatum,
+  - b) Geschlecht,
+  - c) Wohnsitz (Bundesland oder Staat),
+  - d) Staatsbürgerschaft;
+- 2. Daten über Versicherungsverhältnisse:
+  - a) Qualifikation (mit Von und Bis Datum),
+  - b) Beitragsgrundlage,
+  - c) anspruchsberechtigte Angehörige (Angehörigentyp, Geschlecht, Geburtsdatum),
+  - d) Betriebsinformation (Ö-NACE, Versicherungsträger, Bundesland);
+- 3. Daten betreffend Rehabilitationsgeld:
+  - a) Versicherungsträger,
+  - b) medizinische Absprachen,
+  - c) Krankheitsgruppe,
+  - d) Weitergewährung nach befristeter Invaliditäts-/Berufsunfähigkeitspension,
+  - e) Höhe des Rehabilitationsgeldes,
+  - f) Qualifikation vor Rehabilitationsgeld;
+- 4. Daten über Pensionsanwartschaften der Aktiven:
+  - a) Versicherungsträger,
+  - b) Kontoerstgutschrift samt Berechnungsgrundlagen,
+  - c) Gesamtgutschrift;
+- 5. Daten über Anträge auf Pensionsversicherungsleistungen:
+  - a) Versicherungsträger,
+  - b) Pensionsart,
+  - c) Erledigungsart,
+  - d) Krankheitsgruppe (bei abgelehnten Pensionen der geminderten Arbeitsfähigkeit),
+  - e) Art des Antrags,
+  - f) Dauer der Erledigung (Datum von Antrag und Erledigung);
+- 6. Daten über Versicherungsverläufe für die Pensionsberechnung:
+  - a) Versicherungsträger,
+  - b) Art der Pensionsleistung,
+  - c) Qualifikation/Versicherungszeiten für die gesamte Versicherungskarriere (kalendermäßig),
+  - d) jährliche Beitragsgrundlagen,
+  - e) Pensionshöhe,
+  - f) Frühstarterbonus;
+- 7. Leistungsdaten Pensionen:
+  - a) Bestandskennzeichen (insbesondere Stand sowie Ab- und Zugänge),
+  - b) Versicherungsträger bzw. meldende Stelle,
+  - c) Stichtag und Pensionsbeginn,
+  - d) Daten zu weggefallenen Pensionsleistungen (insbesondere Abgangsursache und Sterbedatum),
+  - e) Daten zu zugegangenen Pensionsleistungen (insbesondere Zugangsursachen, Rechtslage und Berechnungsart),
+  - f) Pensionsart bzw. Leistungsart,
+  - g) Höhe der Pensionsleistung und dafür maßgebliche Parameter (insbesondere Abschläge, Bonifikation und Hinzurechnung) bzw. Gesamtpensionseinkommen,
+  - h) Zulagen und Zuschüsse (insbesondere Ausgleichszulage, Kinderzuschuss, Ausgleichszulagenbonus und Pensionsbonus) und Pflegegeld,
+  - i) Versicherungsmonate,
+  - j) Anwendung zwischenstaatlicher Abkommen (insbesondere Vertragsstaat),
+  - k) Krankheitsgruppe (bei Pensionen der geminderten Arbeitsfähigkeit),
+  - l) Lohnsteuer (insbesondere abgeführte Lohnsteuer und Absetzbeträge),
+  - m) Krankenversicherungsabzug für ausländische Rente,
+  - n) Anwendung der Begünstigungsbestimmung,
+  - o) Sozialversicherungsnummer von Verstorbenen (bei Hinterbliebenenleistungen),
+  - p) Sozialversicherungsnummer von Ehepartner/innen (bei Ausgleichszulagen),
+  - q) Leistungen, die vom Sonderpensionenbegrenzungsgesetz, BGBl. I Nr. 46/2014, erfasst sind.
+(3) Der Zweck der Datenverarbeitung ist die Vollziehung der Gesetze, in denen ausdrücklich eine Mitarbeit des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz vorgesehen ist. Die Datenverarbeitung erfolgt dabei insbesondere zu folgenden Zwecken: Erstellung ministerieller Berichte und Gutachten, Vorbereitung von Ministerialentwürfen und Regierungsvorlagen (inklusive Wirkungsorientierter Folgenabschätzung), Evaluierung von Gesetzesänderungen, Beantwortung parlamentarischer und nicht-parlamentarischer Anfragen, Durchführung ministerieller Öffentlichkeitsarbeit, Erstellung von Budgets, Forschung und Statistik (etwa im Hinblick auf die langfristige Sicherung des Pensionssystems) und Erfüllung EU-rechtlicher und internationaler (Berichts)Pflichten.
+
 ## § 471f
 <!-- {"label":"§ 471f","id":"NOR40172563","since":"2019-01-01","amended_by":"BGBl. I Nr. 79/2015"} -->
 
@@ -12202,6 +12263,12 @@ bei sonstigem Anspruchsverlust vorzulegen. In begründeten Fällen, insbesondere
 
 **Schlussbestimmungen zu Art. 3 des Bundesgesetzes BGBl. I Nr. 108/2023**
 § 788. (1) § 350 Abs. 1 Z 2 lit. b und c sowie Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2023 tritt mit 1. Jänner 2024 in Kraft.
+
+## § 789
+<!-- {"label":"§ 789","id":"NOR40254805","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+
+**Schlussbestimmung zu Art. 18 des Bundesgesetzes BGBl. I Nr. 110/2023**
+§ 789. § 49 Abs. 3 Z 26b in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2023 tritt mit 1. Jänner 2024 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->

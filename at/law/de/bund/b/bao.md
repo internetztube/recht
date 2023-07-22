@@ -757,7 +757,7 @@ Davon ausgenommen sind die Ernennung von Schiedsrichtern, die Einsetzung eines S
 (4) Der Vorstand des Zollamtes Österreich kann Zollstellen einrichten. Die Einrichtung oder Schließung einer Zollstelle sowie ihr örtlicher und sachlicher Wirkungsbereich sind kundzumachen.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40224288","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
+<!-- {"label":"§ 63","id":"NOR40254845","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 **Zuständigkeit**
 § 63. (1) Das Zollamt Österreich ist – unbeschadet der Zuständigkeit anderer Behörden und der dem Zollamt Österreich durch sonstige Rechtsvorschriften übertragenen Aufgaben – zuständig für:
@@ -769,7 +769,9 @@ Davon ausgenommen sind die Ernennung von Schiedsrichtern, die Einsetzung eines S
 - 6. die Erhebung der Kraftfahrzeugsteuer im grenzüberschreitenden Verkehr für ein in einem ausländischen Zulassungsverfahren zugelassenes Kraftfahrzeug (§ 1 Abs. 1 Z 2 des Kraftfahrzeugsteuergesetzes 1992 – KfzStG 1992, BGBl. Nr. 449/1992),
 - 7. die Vollziehung des § 2a und des § 7 des Tabak- und Nichtraucherinnen- bzw. Nichtraucherschutzgesetz – TNRSG, BGBl. Nr. 431/1995, soweit nicht der Bundesminister für Finanzen zuständig ist,
 - 8. die Vollziehung des Tabakmonopolgesetzes 1996 – TabMG 1996, BGBl. Nr. 830/1995, soweit nicht der Bundesminister für Finanzen zuständig ist,
-- 9. die Erhebung des Altlastenbeitrages im Sinn des Altlastensanierungsgesetzes, BGBl. Nr. 299/1989.
+- 9. die Erhebung des Altlastenbeitrages im Sinn des Altlastensanierungsgesetzes, BGBl. Nr. 299/1989,
+- 10. die Vollziehung des Nationalen Emissionszertifikatehandelsgesetzes 2022 – NEHG 2022, BGBl. I Nr. 10/2022, im Zeitraum der Fixpreisphase gemäß § 9 Z 1 NEHG 2022, durch das Amt für den nationalen Emissionszertifikatehandel (§ 28 NEHG 2022),
+- 11. die Vollziehung der Verordnung (EU) 2023/956 zur Schaffung eines CO2Grenzausgleichssystems, ABl. Nr. L 130 vom 16.05.2023 S. 52 und die Wahrnehmung der Aufgaben und Verantwortlichkeiten als zuständige Behörde gemäß Art. 11 der Verordnung (EU) 2023/956 durch das Amt für den nationalen Emissionszertifikatehandel (§ 28 NEHG 2022).
 (2) Die Ortsgemeinden Jungholz (Tirol) und Mittelberg (Vorarlberg) fallen nicht in den Zuständigkeitsbereich des Zollamtes Österreich. Das gilt nicht für die Erhebung des Altlastenbeitrages.
 
 ## § 64
@@ -888,13 +890,17 @@ Zur Entgegennahme mündlicher Anbringen ist die Abgabenbehörde nur während der
 § 86. Anbringen, die nicht unter § 85 Abs. 1 fallen, können mündlich vorgebracht werden, soweit nicht die Wichtigkeit oder der Umfang des Anbringens Schriftlichkeit erfordert, in welchem Fall § 85 Abs. 3 mit Ausnahme von lit. a und b sinngemäß anzuwenden ist.
 
 ## § 86a
-<!-- {"label":"§ 86a","id":"NOR40246285","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 86a","id":"NOR40254846","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 § 86a. (1) Anbringen können im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise eingereicht werden, soweit es durch Verordnung des Bundesministers für Finanzen zugelassen wird. Durch Verordnung des Bundesministers für Finanzen kann zugelassen werden, daß sich der Einschreiter einer bestimmten geeigneten öffentlich-rechtlichen oder privatrechtlichen Übermittlungsstelle bedienen darf. Die für schriftliche Anbringen geltenden Bestimmungen sind auch in diesen Fällen mit der Maßgabe anzuwenden, daß das Fehlen einer Unterschrift keinen Mangel darstellt. Die Abgabenbehörde und das Verwaltungsgericht können jedoch, wenn es die Wichtigkeit des Anbringens zweckmäßig erscheinen läßt, dem Einschreiter die unterschriebene Bestätigung des Anbringens mit dem Hinweis auftragen, daß dieses nach fruchtlosem Ablauf einer gleichzeitig zu bestimmenden angemessenen Frist als zurückgenommen gilt.
 (2) Der Bundesminister für Finanzen kann durch Verordnung im Sinn des Abs. 1 erster Satz bestimmen,
 - a) unter welchen Voraussetzungen welche Arten der Datenübertragung an Abgabenbehörden und an Verwaltungsgerichte zugelassen sind,
 - b) daß für bestimmte Arten von Anbringen bestimmte Arten der Datenübertragung ausgeschlossen sind und
 - c) welche Unterlagen wie lange vom Einschreiter im Zusammenhang mit bestimmten Arten der Datenübertragung aufzubewahren sind.
+(3) Der Bundesminister für Finanzen kann durch Verordnung im Sinn des Abs. 1 erster Satz bestimmen, dass zum Zweck der erstmaligen Aufnahme einer Person in den Datenbestand der Bundesfinanzverwaltung oder der Ausstellung von Zugangsdaten zu FinanzOnline oder deren Rücksetzung ein videogestütztes elektronisches Verfahren zur Feststellung der Identität einer betroffenen Person (Online-Identifikation) eingesetzt werden darf. Die Online-Identifikation darf nur auf Antrag der betroffenen Person erfolgen. Zum Zweck der Identitätsfeststellung dürfen folgende Daten verarbeitet werden:
+- 1. in Zusammenhang mit der Online-Identifikation übermittelte Dokumente und Unterlagen,
+- 2. im Rahmen der Online-Identifikation angefertigte Videoaufnahmen,
+- 3. im Rahmen der Online-Identifikation angefertigte Bildschirmkopien.
 
 ## § 86b
 <!-- {"label":"§ 86b","id":"NOR40104645","since":"2009-03-26","amended_by":"BGBl. I Nr. 20/2009"} -->
@@ -1042,12 +1048,12 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 (2) In den Fällen des Abs. 1 ist eine elektronische Zustellung nur über ein Zustellsystem gemäß § 28 Abs. 3 ZustG zulässig.
 
 ## § 101
-<!-- {"label":"§ 101","id":"NOR40189973","since":"2016-12-31","amended_by":"BGBl. I Nr. 117/2016"} -->
+<!-- {"label":"§ 101","id":"NOR40254847","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 § 101. (1) Ist eine schriftliche Ausfertigung an mehrere Personen gerichtet, die dieselbe abgabenrechtliche Leistung schulden oder die gemeinsam zu einer Abgabe heranzuziehen sind, und haben diese der Abgabenbehörde keinen gemeinsamen Zustellungsbevollmächtigten bekanntgegeben, so gilt mit der Zustellung einer einzigen Ausfertigung an eine dieser Personen die Zustellung an alle als vollzogen, wenn auf diese Rechtsfolge in der Ausfertigung hingewiesen wird.
 (Anm.: Abs. 2 aufgehoben durch Art. 8 Z 1,BGBl. I Nr. 117/2016)
-(3) Schriftliche Ausfertigungen, die in einem Feststellungsverfahren an eine Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit gerichtet sind (§ 191 Abs. 1 lit. a und c), sind einer nach § 81 vertretungsbefugten Person zuzustellen. Mit der Zustellung einer einzigen Ausfertigung an diese Person gilt die Zustellung an alle Mitglieder der Personenvereinigung oder Personengemeinschaft als vollzogen, wenn auf diese Rechtsfolge in der Ausfertigung hingewiesen wird.
-(4) Schriftliche Ausfertigungen, die nach Beendigung einer Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit in einem Feststellungsverfahren (§ 188) an diejenigen ergehen, denen gemeinschaftliche Einkünfte zugeflossen sind (§ 191 Abs. 1 lit. c), sind einer nach § 81 vertretungsbefugten Person zuzustellen. Mit der Zustellung einer einzigen Ausfertigung an diese Person gilt die Zustellung an alle, denen der Bescheid gemeinschaftliche Einkünfte zurechnet, als vollzogen, wenn auf diese Rechtsfolge in der Ausfertigung hingewiesen wird.
+(3) Schriftliche Ausfertigungen, die in einem Feststellungsverfahren an eine Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit gerichtet sind (§ 191 Abs. 1 lit. a und c), können einer nach § 81 vertretungsbefugten Person oder abweichend von § 81 Abs. 2 auch einem Zustellungsbevollmächtigten nach § 9 Abs. 1 ZustG zugestellt werden. Mit der Zustellung einer einzigen Ausfertigung an diese Person gilt die Zustellung an alle Mitglieder der Personenvereinigung oder Personengemeinschaft als vollzogen, wenn auf diese Rechtsfolge in der Ausfertigung hingewiesen wird.
+(4) Schriftliche Ausfertigungen, die nach Beendigung einer Personenvereinigung (Personengemeinschaft) ohne eigene Rechtspersönlichkeit in einem Feststellungsverfahren (§ 188) an diejenigen ergehen, denen gemeinschaftliche Einkünfte zugeflossen sind (§ 191 Abs. 1 lit. c), können einer nach § 81 vertretungsbefugten Person oder abweichend von § 81 Abs. 2 auch einem Zustellungsbevollmächtigten nach § 9 Abs. 1 ZustG zugestellt werden. Mit der Zustellung einer einzigen Ausfertigung an diese Person gilt die Zustellung an alle, denen der Bescheid gemeinschaftliche Einkünfte zurechnet, als vollzogen, wenn auf diese Rechtsfolge in der Ausfertigung hingewiesen wird.
 
 ## § 102
 <!-- {"label":"§ 102","id":"NOR40211774","since":"2019-12-01","amended_by":"BGBl. I Nr. 104/2018"} -->
@@ -1449,9 +1455,9 @@ Unternehmer haben jede Änderung der tatsächlichen Verhältnisse für die Erlas
 (2) Sind amtliche Vordrucke für Abgabenerklärungen aufgelegt, so sind die Abgabenerklärungen unter Verwendung dieser Vordrucke abzugeben. Soweit Abgabenerklärungen, für die die Einreichung im Wege automationsunterstützter Datenübertragung oder in jeder anderen technisch möglichen Weise zugelassen ist, in einer solchen Weise eingereicht werden, entfällt die Verpflichtung zur Verwendung der amtlichen Vordrucke. Die Versicherungsnummer (§ 30c Abs. 1 Z 1 ASVG), die Firmenbuchnummer (§ 30 Firmenbuchgesetz) und die Melderegisterzahl (§ 16 Meldegesetz 1991), sofern diese bekannt ist, sind anzugeben, wenn dies für die Abgabenerklärungen vorgesehen ist.
 
 ## § 134
-<!-- {"label":"§ 134","id":"NOR40104658","since":"2009-01-01","amended_by":"BGBl. I Nr. 20/2009"} -->
+<!-- {"label":"§ 134","id":"NOR40254849","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
 
-§ 134. (1) Die Abgabenerklärungen für die Einkommensteuer, die Körperschaftsteuer, die Umsatzsteuer sowie für die Feststellung der Einkünfte (§ 188) sind bis zum Ende des Monates April jeden Folgejahres einzureichen. Diese Abgabenerklärungen sind bis Ende des Monates Juni einzureichen, wenn die Übermittlung elektronisch erfolgt. Diese Fristen können vom Bundesminister für Finanzen allgemein erstreckt werden.
+§ 134. (1) Die Abgabenerklärungen für die Einkommensteuer, die Körperschaftsteuer, die Umsatzsteuer sowie für die Feststellung der Einkünfte (§ 188) sind bis zum Ende des Monates April jeden Folgejahres einzureichen. Diese Abgabenerklärungen sind bis Ende des Monates Juni einzureichen, wenn die Übermittlung elektronisch erfolgt. Der Bundesminister für Finanzen kann diese Fristen bei Vorliegen außergewöhnlicher Umstände, die eine längere Frist rechtfertigen, mit Verordnung erstrecken.
 (2) Die Abgabenbehörde kann im Einzelfall auf begründeten Antrag die in Abgabenvorschriften bestimmte Frist zur Einreichung einer Abgabenerklärung verlängern. Wird einem Antrag auf Verlängerung der Frist zur Einreichung der Abgabenerklärung nicht stattgegeben, so ist für die Einreichung der Abgabenerklärung eine Nachfrist von mindestens einer Woche zu setzen.
 
 ## § 135
@@ -1713,7 +1719,7 @@ geendet hat.
 § 157. In Abgabenvorschriften enthaltene Bestimmungen über besondere Überwachungsmaßnahmen bleiben unberührt.
 
 ## § 158
-<!-- {"label":"§ 158","id":"NOR40246298","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 158","id":"NOR40254850","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 **E. Beistandspflicht.**
 § 158. (1) Die Abgabenbehörden sind für Zwecke der Abgabenerhebung berechtigt, mit allen Dienststellen der Körperschaften des öffentlichen Rechtes (soweit sie nicht als gesetzliche Berufsvertretungen tätig sind) und mit der Oesterreichischen Nationalbank (in ihrer Eigenschaft als Überwachungsstelle für die Devisenbewirtschaftung) unmittelbares Einvernehmen durch Ersuchschreiben zu pflegen. Derartigen Ersuchschreiben ist mit möglichster Beschleunigung zu entsprechen oder es sind die entgegenstehenden Hindernisse sogleich bekanntzugeben; erforderlichenfalls ist Akteneinsicht zu gewähren.
@@ -1729,15 +1735,14 @@ geendet hat.
 - 7. in die automationsunterstützt geführten KFZ-Genehmigungs- und Informationsregister der Landesregierungen oder der von den Landesregierungen beauftragten Stellen für Fahrzeuge gemäß §§ 28, 28a, 28b, 29, 31 bis 35 KFG 1967. Die Einsichtnahme in die KFZ-Genehmigungs- und Informationsregister der Landesregierungen oder der von ihnen beauftragten Stellen umfasst auch eine automationsunterstützte Weitergabe der Bescheiddaten (Name, Adresse, KFZ-Marke, Type, Fahrgestellnummer und Fahrzeugidentifikationsnummer);
 - 8. in das automationsunterstützt geführte Unternehmensregister (§ 25 des Bundesstatistikgesetzes 2000);
 - 9. in die Transparenzdatenbank im Rahmen einer Transparenzportalabfrage gemäß § 32 Abs. 5 Transparenzdatenbankgesetz 2012, BGBl. I Nr. 99/2012.
-(4a) Der Bundesminister für Inneres ist verpflichtet, dem Bundesminister für Finanzen zum Zweck der Erhebung von Abgaben in geeigneter elektronischer Form aus dem Zentralen Melderegister einmal die Identitätsdaten sowie die personenbezogenen Daten zur Unterkunft aller im Bundesgebiet Angemeldeten und danach periodisch die Änderungen dieser personenbezogenen Daten zu übermitteln. Die Stammzahlenregisterbehörde ist verpflichtet, dem Bundesminister für Finanzen zum Zweck der Erhebung von Abgaben in geeigneter elektronischer Form
-  - a) unverzüglich die Löschung einer Person aus dem Ergänzungsregister für natürliche Personen gemäß § 1 der Ergänzungsregisterverordnung 2009 – ERegV 2009, BGBl. II Nr. 331/2009, oder die Übernahme einer Person in das Melderegister gemäß § 14 des Meldegesetzes 1991, BGBl. Nr. 9/1992, sowie
-  - b) vierteljährlich die geänderten personenbezogenen Daten gemäß § 3 der ERegV 2009, betreffend Personen, für die ein bereichsspezifisches Personenkennzeichen für Steuern und Abgaben (bPK SA) gespeichert ist,
-zu übermitteln.
-Personenbezogene Daten, die nicht mehr die aktuelle Wohnsitzsituation eines Menschen wiedergeben oder für die Vollziehung der Abgabengesetze nicht mehr benötigt werden, sind im Datenbestand des Bundesministers für Finanzen sofort zu löschen.
+(4a) Der Bundesminister für Inneres ist verpflichtet, dem Bundesminister für Finanzen zum Zweck der Erhebung von Abgaben in geeigneter elektronischer Form aus dem Zentralen Melderegister einmal die Identitätsdaten sowie die personenbezogenen Daten zur Unterkunft aller im Bundesgebiet Angemeldeten und danach periodisch die Änderungen dieser personenbezogenen Daten zu übermitteln. Personenbezogene Daten, die für die Vollziehung der Abgabengesetze nicht mehr benötigt werden, sind im Datenbestand des Bundesministers für Finanzen sofort zu löschen.
 (4b) Das Bundesministerium für Inneres ist verpflichtet, in geeigneter elektronischer Form die im Kraftfahrzeugzentralregister nach Kraftfahrgesetz 1967 gespeicherten Daten über die Zulassung von Kraftfahrzeugen im Bundesgebiet dem Bundesministerium für Finanzen vierteljährlich zum Zwecke der Erhebung von Abgaben zu übermitteln.
 (4c) Der Verband der Versicherungsunternehmen Österreichs ist verpflichtet, in geeigneter elektronischer Form die in der Genehmigungsdatenbank und der Zulassungsevidenzdatenbank nach Kraftfahrgesetz 1967 geführten Daten über die Zulassung von Kraftfahrzeugen im Bundesgebiet dem Bundesministerium für Finanzen zum Zwecke der Erhebung von Abgaben vierteljährlich zu übermitteln.
 (4d) Zum Zweck der Durchführung von Abgaben- oder Monopolverfahren sind die Kriminalpolizei, die Staatsanwaltschaften und die Gerichte ermächtigt, nach der Strafprozeßordnung 1975 – StPO ermittelte personenbezogene Daten, die für solche Verfahren bedeutsam sind, an die Abgabenbehörde zu übermitteln, wenn Grund zur Annahme besteht, dass Abgabenvorschriften oder Monopolvorschriften verletzt worden sind oder sein können.
-(4e) Der Bundesminister für Finanzen ist zur Eintragung, Abfrage und Speicherung von personenbezogenen Daten gemäß § 3 ERegV 2009 im Ergänzungsregister für natürliche Personen berechtigt.
+(4e) Die Stammzahlenregisterbehörde (§ 7 EGovernment-Gesetz) ist verpflichtet, dem Bundesminister für Finanzen zum Zweck der Erhebung von Abgaben über eine elektronische Schnittstelle
+- 1. auf dessen Anfrage zu bestimmten, nicht zuordenbaren, bereichsspezifischen Personenkennzeichen Steuern und Abgaben (bPKSA) die dazugehörigen im Ergänzungsregister gemäß Ergänzungsregisterverordnung 2022 – ERegV 2022, BGBl. I Nr. 241/2022, für natürliche Personen gespeicherten personenbezogenen Daten gemäß § 2 Z 1 lit. a und b ERegV 2022 sowie
+- 2. periodisch Änderungen der im Ergänzungsregister für natürliche Personen eingetragenen personenbezogenen Daten gemäß § 2 Z 1 lit. a und b ERegV 2022 (einschließlich der Neuanlage oder Löschung einer Person oder der Übernahme einer Person in das Melderegister gemäß § 16 des Meldegesetzes 1991, BGBl. Nr. 9/1992)
+zu übermitteln. Der Bundesminister für Finanzen ist zur Eintragung von personenbezogenen Daten gemäß § 2 ERegV 2022 im Ergänzungsregister für natürliche Personen berechtigt.
 (4f) Wird für die Erbringung einer Leistung als Dolmetscher, Übersetzer oder Sachverständiger gegenüber einer Körperschaft öffentlichen Rechts ein Entgelt bezahlt, ist die Buchhaltungsagentur des Bundes, soweit sie für die Zahlungsabwicklung zuständig ist, verpflichtet, dem Bundesminister für Finanzen für Zwecke der Abgabenerhebung folgende Informationen laufend auf elektronischem Weg zu übermitteln:
 - 1. Vor- und Familienname, Firma oder sonstige Bezeichnung des Zahlungsempfängers,
 - 2. bei einer natürlichen Person das Geburtsdatum des Zahlungsempfängers,
@@ -3351,7 +3356,7 @@ S. 489;
 § 322. (Anm.: Änderung des Bundesgesetzes betreffend das Finanzstrafrecht und das Finanzstrafverfahrensrecht, BGBl. Nr. 129/1958.)
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR40246329","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 323","id":"NOR40254853","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 § 323. (1) Dieses Bundesgesetz tritt am 1. Jänner 1962 in Kraft.
 (2) § 44 Abs. 2 und die Bezeichnung des früheren § 323 Abs. 2 als § 324 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
@@ -3437,6 +3442,9 @@ Die §§ 212 Abs. 2 und 212a Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr
 (73) § 48j, § 54a Abs. 1, § 91 Abs. 1 sowie § 276 Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022, treten mit 1. Juli 2022 in Kraft. § 183 Abs. 3 und § 270 sind erstmals auf Beschwerdevorlagen bzw. Beschwerdeeingänge nach dem 31. August 2022 anzuwenden. § 105, § 118 Abs. 10, § 148 Abs. 3 lit. e sowie § 212a Abs. 2b und 9, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022, treten mit 1. Jänner 2023 in Kraft. § 126 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022 tritt mit 1. Jänner 2023 in Kraft und ist auf Zuflüsse anzuwenden, die nach dem 1. Jänner 2023 erfolgen.
 (74) § 202 Abs. 2, § 205 Abs. 1 lit. c, § 240 Abs. 4 sowie § 240a Abs. 1, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022, treten mit 1. Jänner 2023 in Kraft und sind erstmals auf Vorausmeldungen bzw. Anträge anzuwenden, die nach dem 31. Dezember 2022 erfolgen bzw. gestellt werden.
 (75) § 205c in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022 tritt mit dem der Kundmachung folgenden Tag in Kraft und ist im Falle von Gutschriften gemäß § 205c Abs. 1 Z 1 lit. a und lit. b und Abs. 2 Z 1 lit. a auf alle zu diesem Zeitpunkt offenen Verfahren anzuwenden. Im Falle von Nachforderungen gemäß § 205c Abs. 1 Z 2 lit. a und b sowie § 205c Abs. 2 Z 2 lit. a ist § 205c in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022 erstmalig auf Fälle anzuwenden, in welchen der Fälligkeitstag (§ 21 Abs. 1 UStG 1994) nach dem Inkrafttreten dieser Norm liegt. Auf Nachforderungen auf Grund der Veranlagung gemäß § 205c Abs. 1 Z 2 lit. c sowie § 205c Abs. 2 Z 2 lit. b ist § 205c in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022 erstmalig auf Jahresumsatzsteuerbescheide betreffend das Jahr 2022 anzuwenden. § 205c Abs. 1 Z 1 lit. c und Abs. 2 Z 1 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022 sind auf alle Jahresumsatzsteuerbescheide anzuwenden, die am Tag nach der Kundmachung dieses Bundesgesetzes noch nicht in Rechtskraft erwachsen sind.
+(76) § 54a Abs. 3 und § 61 Abs. 4 Z 6 treten jeweils mit Ablauf des 31. Dezember 2023 außer Kraft. § 61 Abs. 4 Z 6 in der Fassung BGBl. I Nr. 3/2021 ist allerdings auf Anbringen und Erledigungen, die einen Zeitraum vor dem 1. Jänner 2024 betreffen, weiterhin anzuwenden. § 118 Abs. 4, in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2023, tritt mit 1. Jänner 2024 in Kraft. § 158 Abs. 4a und 4e, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2023, treten mit dem der Kundmachung folgenden Tag in Kraft und sind auf Abfragen gemäß § 158 Abs. 4e Z 1 erstmals acht Wochen nach Kundmachung anzuwenden. § 198a und § 203a, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2023, treten mit 1. Jänner 2024 in Kraft. § 212 Abs. 1, 2 und 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2023, treten mit 1. Jänner 2024 in Kraft und sind erstmals auf Anträge anzuwenden, die nach dem 31. Dezember 2023 gestellt werden. § 227a Z 1, in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2023, tritt mit 1. Jänner 2024 in Kraft und ist erstmals auf Mahnschreiben, die nach dem 31. Dezember 2023 bekannt gegeben werden, anzuwenden.
+(77) § 134a in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2023 tritt mit 1. Jänner 2024 in Kraft und ist erstmalig auf Abgabenerklärungen anzuwenden, die einen Veranlagungszeitraum betreffen, der nach dem 31. Dezember 2022 beginnt. Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem seiner Kundmachung folgenden Tag erlassen werden. Sie dürfen jedoch frühestens zum 1. Jänner 2024 in Kraft gesetzt werden. Das Finanzamt Österreich und das Finanzamt für Großbetriebe haben die Anwendung der Quotenregelung vor allem hinsichtlich der Einhaltung der Abgabetermine vor Ablauf der in § 134a Abs. 1 festgelegten Frist sowie hinsichtlich der Fristverlängerung gemäß § 134a Abs. 3 laufend zu evaluieren.
+(78) § 61 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2023 tritt mit 1. Jänner 2024 in Kraft.
 (______________
 Anm. 1: Die Verfügbarkeit des Teilnehmerverzeichnisses wurde am 28.5.2019 mit BGBl. II Nr. 140/2019 kundgemacht.)
 
@@ -3489,7 +3497,7 @@ zuständig gewesen ist.
 (12) Bis zum 31. Dezember 2020 können Anbringen, für deren Behandlung ein Zollamt zuständig ist, auch unter Verwendung der Bezeichnung „Zollamt Österreich“ wirksam eingebracht werden.
 
 ## § 323c
-<!-- {"label":"§ 323c","id":"NOR40246330","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 323c","id":"NOR40254854","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 **Sonderregelungen aufgrund der Maßnahmen zur Bekämpfung von COVID-19**
 § 323c. (1) In anhängigen behördlichen Verfahren der Abgabenbehörden werden alle im ordentlichen Rechtsmittelverfahren (7. Abschnitt Unterabschnitt A) vorgesehenen Fristen, deren fristauslösendes Ereignis in die Zeit nach dem 16. März 2020 fällt, sowie Fristen, die bis zum 16. März noch nicht abgelaufen sind, bis zum Ablauf des 30. April 2020 unterbrochen. Sie beginnen mit 1. Mai 2020 neu zu laufen.
@@ -3514,17 +3522,11 @@ zuständig gewesen ist.
 (14) Hinsichtlich
 - 1. vor dem 15. März 2020 bewilligter Zahlungserleichterungen, für die gemäß § 212 Abs. 2 nach dem 15. März 2020 bis zum 30. Juni 2021 Stundungszinsen festzusetzen wären sowie
 - 2. Anspruchszinsen betreffend Nachforderungen (§ 205), die für den Veranlagungszeitraum 2019 oder 2020 festzusetzen wären,
-ist von der Vorschreibung abzusehen.
+ist von der Vorschreibung abzusehen. Insoweit Nachforderungszinsen nach Z 2 nicht vorgeschrieben wurden, sind Anspruchszinsen betreffend Gutschriften (§ 205) nicht festzusetzen.
 (15) Für Abgaben mit Fälligkeit zwischen dem 15. März 2020 und 30. Juni 2021 sind abweichend von § 217 Abs. 2 und 3 keine Säumniszuschläge zu entrichten.
 (16) Die Abs. 11 bis 15 gelten nicht für Landes- und Gemeindeabgaben.
 (Anm.: Abs. 17 aufgehoben durch Art. 3 Z 1b, BGBl. I Nr. 52/2021)
 (Anm.: Abs. 18 mit Ablauf des 30. April 2021 außer Kraft getreten)
-
-## § 323d
-<!-- {"label":"§ 323d","id":"NOR40221538","since":"2020-03-22"} -->
-
-**Unterbrechung von Verfahren**
-§ 323d. Für Landes- und Gemeindeabgaben gilt Folgendes: Hört infolge des Auftretens und der Verbreitung von COVID-19 die Tätigkeit einer Behörde auf, hat die sachlich in Betracht kommende Oberbehörde auf Antrag eines Beteiligten eine andere sachlich zuständige Behörde desselben Landes zur Entscheidung der Sache zu bestimmen, wenn während der Unterbrechung gemäß § 323c Verfahrenshandlungen vorzunehmen sind, die zur Abwehr eines erheblichen und unwiederbringlichen Schadens eines Beteiligten dringend geboten sind.
 
 ## § 323e
 <!-- {"label":"§ 323e","id":"NOR40241328","since":"2021-12-31","amended_by":"BGBl. I Nr. 228/2021"} -->
