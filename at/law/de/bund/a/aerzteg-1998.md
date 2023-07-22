@@ -1194,12 +1194,12 @@ angestellt werden. Einem Vollzeitäquivalent entsprechen 40 Wochenstunden. Ein V
 (3) Bei der Übertragung einzelner ärztlicher Tätigkeiten gemäß Abs. 1 im Rahmen von Einrichtungen gemäß § 3a Abs. 3 GuKG ist § 50b Abs. 5 bis 7 anzuwenden.
 
 ## § 50b
-<!-- {"label":"§ 50b","id":"NOR40097464","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
+<!-- {"label":"§ 50b","id":"NOR40254183","since":"2023-07-22","amended_by":"BGBl. I Nr. 108/2023"} -->
 
 § 50b. (1) Der Arzt kann im Einzelfall einzelne ärztliche Tätigkeiten gemäß Abs. 2 an
 - 1. Betreuungskräfte im Anwendungsbereich des Hausbetreuungsgesetzes, BGBl. I Nr. 33/2007, oder
 - 2. Gewerbetreibende, die das Gewerbe der Personenbetreuung nach den Bestimmungen der Gewerbeordnung 1994 ausüben,
-im Rahmen deren Betreuungstätigkeit in einem Privathaushalt übertragen, sofern diese dauernd oder zumindest regelmäßig täglich oder zumindest mehrmals wöchentlich über längere Zeiträume im Privathaushalt der betreuten Person anwesend sind und in diesem Privathaushalt höchstens drei Menschen, die zueinander in einem Angehörigenverhältnis stehen, zu betreuen sind. In begründeten Ausnahmefällen ist eine Übertragung hinsichtlich dieser Menschen auch dann zulässig, wenn diese nicht im gemeinsamen Privathaushalt, jedoch in höchstens zwei verschiedenen Privathaushalten leben, sofern die Übertragung durch denselben Arzt erfolgt. Die Übertragung hat nach Maßgabe der Abs. 4 bis 7 zu erfolgen. Allfällige familien- und pflegschaftsrechtlich gebotene Maßnahmen sowie § 49 Abs. 3 bleiben unberührt.
+im Rahmen deren Betreuungstätigkeit in einem Privathaushalt übertragen, sofern diese dauernd oder zumindest regelmäßig täglich oder zumindest mehrmals wöchentlich über längere Zeiträume im Privathaushalt der betreuten Person anwesend sind und in diesem Privathaushalt höchstens drei Menschen zu betreuen sind. In begründeten Ausnahmefällen ist eine Übertragung hinsichtlich dieser Menschen auch dann zulässig, wenn diese nicht im gemeinsamen Privathaushalt, jedoch in höchstens zwei verschiedenen Privathaushalten leben, sofern die Übertragung durch denselben Arzt erfolgt. Die Übertragung hat nach Maßgabe der Abs. 4 bis 7 zu erfolgen. Allfällige familien- und pflegschaftsrechtlich gebotene Maßnahmen sowie § 49 Abs. 3 bleiben unberührt.
 (2) Tätigkeiten gemäß Abs. 1 sind
 - 1. die Verabreichung von Arzneimitteln,
 - 2. das Anlegen von Bandagen und Verbänden,
