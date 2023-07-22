@@ -1089,7 +1089,7 @@ Anm. 1: vgl. BGBl. II Nr. 335/2023)
 (5) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz nach Maßgabe der technischen und organisatorischen Möglichkeiten durch Verordnung zu bestimmen. Die entsprechende Verordnung ist bis spätestens 31. Dezember 2023 zu erlassen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40253095","since":"2023-06-22","amended_by":"BGBl. I Nr. 65/2023"} -->
+<!-- {"label":"§ 49","id":"NOR40254039","since":"2023-07-22","amended_by":"BGBl. I Nr. 109/2023"} -->
 
 **Inkrafttreten**
 § 49. (1) § 4 Abs. 1, § 5, § 9 Abs. 1 und Abs. 3 Z 2, § 12, § 13 Abs. 1, § 14a, § 17, § 25 Abs. 1, § 32 und § 47 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Mai 1996 in Kraft.
@@ -1137,6 +1137,7 @@ Anm. 1: vgl. BGBl. II Nr. 335/2023)
 (33) Das Inhaltsverzeichnis 1. Teil (Anm.: von der Novelle nicht betroffen), § 7 zweiter Satz, § 21a Abs. 1, § 21b Abs. 9a, § 21c Abs. 1, § 21d Abs. 2 Z 1, § 21d Abs. 3, § 21e Abs. 7, § 21f Abs. 1 zweiter Satz, § 21g (Anm.: von der Novelle nicht betroffen) , § 21f Abs. 2 sowie § 44 Abs. 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 129/2022 treten mit 1. Jänner 2023 in Kraft.
 (34) Das Inhaltsverzeichnis 1. Teil, § 21a Abs. 1 Z 2, die Bezeichnung des 3c. Abschnitt, § 21g samt Überschrift, § 21h samt Überschrift, § 48g Abs. 7 und 8 sowie § 48h samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 213/2022 treten mit 1. Juli 2023 in Kraft.
 (35) § 21h Abs. 2, § 21h Abs. 6 Z 2, § 21h Abs. 9, § 21h Abs. 11, § 26 Abs. 1 Z 1 und 2 sowie § 48g Abs. 9 und 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2023 treten mit 1. Juli 2023 in Kraft.
+(36) § 21c Abs. 3b sowie § 21d Abs. 2 Z 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2023 treten mit 1. November 2023 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161597","since":"1995-07-01"} -->
