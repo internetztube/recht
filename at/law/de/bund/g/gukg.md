@@ -88,7 +88,7 @@ nicht berührt.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 57/2008)
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40244592","since":"2023-07-01","amended_by":"BGBl. I Nr. 23/2020"} -->
+<!-- {"label":"§ 3a","id":"NOR40254185","since":"2023-07-22","amended_by":"BGBl. I Nr. 108/2023"} -->
 
 **Unterstützung bei der Basisversorgung**
 § 3a. (1) Angehörige von Sozialbetreuungsberufen nach der Vereinbarung gemäß Artikel 15a Bundes-Verfassungsgesetz (B-VG) zwischen dem Bund und den Ländern über Sozialbetreuungsberufe, BGBl. I Nr. 55/2005, die
@@ -102,14 +102,15 @@ sind zur Durchführung unterstützender Tätigkeiten bei der Basisversorgung gem
 - 2. diese Tätigkeiten nicht überwiegend durchführen,
 - 3. nicht im Rahmen der Personenbetreuung gemäß § 3b oder der Persönlichen Assistenz gemäß § 3c tätig sind und
 - 4. zur Ausübung dieser Tätigkeiten nicht ohnehin als Angehörige eines Gesundheits- und Krankenpflegeberufs oder eines Sozialbetreuungsberufs berechtigt sind.
-(5) Personen gemäß Abs. 3 dürfen die unterstützenden Tätigkeiten bei der Basisversorgung nur nach schriftlicher Anordnung eines Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege oder eines Arztes durchführen.
-(6) Personen gemäß Abs. 3 sind verpflichtet,
+(4a) Darüber hinaus sind Zivildienstleistende nach Maßgabe der Abs. 5 und 6 zur Durchführung unterstützender Tätigkeiten bei der Basisversorgung an den von ihnen betreuten Personen berechtigt, sofern sie das Ausbildungsmodul gemäß Abs. 1 Z 2 absolviert haben.
+(5) Personen gemäß Abs. 3 und 4a dürfen die unterstützenden Tätigkeiten bei der Basisversorgung nur nach schriftlicher Anordnung eines Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege oder eines Arztes durchführen.
+(6) Personen gemäß Abs. 3 und 4a sind verpflichtet,
 - 1. die Durchführung der angeordneten Tätigkeiten ausreichend und regelmäßig zu dokumentieren und die Dokumentation den Angehörigen der Gesundheitsberufe, die die betreute Person pflegen und behandeln, zugänglich zu machen, sowie
 - 2. der anordnenden Person unverzüglich alle Informationen zu erteilen, die für die Anordnung von Bedeutung sein könnten, insbesondere Veränderung des Zustandsbilds der betreuten Person oder Unterbrechung oder Beendigung der Betreuungstätigkeit.
 (Anm.: Abs. 7 mit Ablauf des 30.6.2023 außer Kraft getreten)
 
 ## § 3b
-<!-- {"label":"§ 3b","id":"NOR40204885","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2018"} -->
+<!-- {"label":"§ 3b","id":"NOR40254186","since":"2023-07-22","amended_by":"BGBl. I Nr. 108/2023"} -->
 
 **Personenbetreuung**
 § 3b. (1) Personen, die betreuungsbedürftige Menschen
@@ -128,7 +129,7 @@ sobald Umstände vorliegen, die aus medizinischer Sicht für die Durchführung d
 - 2. auf Grund einer nach den Regeln über die Entscheidungsfähigkeit gültigen Einwilligung durch die betreute Person selbst oder durch die gesetzliche Vertretung,
 - 3. nach Anleitung und Unterweisung im erforderlichen Ausmaß durch einen Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege,
 - 4. nach schriftlicher, und, sofern die Eindeutigkeit und Zweifelsfreiheit sichergestellt sind, in begründeten Fällen auch nach mündlicher Anordnung durch einen Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege, bei unverzüglicher, längstens innerhalb von 24 Stunden erfolgender nachträglicher schriftlicher Dokumentation, unter ausdrücklichem Hinweis auf die Möglichkeit der Ablehnung der Übernahme der Tätigkeit,
-im Einzelfall ausgeübt werden, sofern die Person gemäß Abs. 1 dauernd oder zumindest regelmäßig täglich oder zumindest mehrmals wöchentlich über längere Zeiträume im Privathaushalt der betreuten Person anwesend ist und in diesem Privathaushalt höchstens drei Menschen, die zueinander in einem Angehörigenverhältnis stehen, zu betreuen sind. In begründeten Ausnahmefällen ist eine Betreuung dieser Menschen auch in zwei Privathaushalten zulässig, sofern die Anordnung durch denselben Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege oder durch mehrere Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege, die vom selben Anbieter von Hauskrankenpflege entsandt worden sind, erfolgt.
+im Einzelfall ausgeübt werden, sofern die Person gemäß Abs. 1 dauernd oder zumindest regelmäßig täglich oder zumindest mehrmals wöchentlich über längere Zeiträume im Privathaushalt der betreuten Person anwesend ist und in diesem Privathaushalt höchstens drei Menschen zu betreuen sind. In begründeten Ausnahmefällen ist eine Betreuung dieser Menschen auch in zwei Privathaushalten zulässig, sofern die Anordnung durch denselben Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege oder durch mehrere Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege, die vom selben Anbieter von Hauskrankenpflege entsandt worden sind, erfolgt.
 (4) Der Angehörige des gehobenen Dienstes für Gesundheits- und Krankenpflege hat sich im erforderlichen Ausmaß zu vergewissern, dass die Person gemäß Abs. 1 über die erforderlichen Fähigkeiten verfügt. Dies ist ebenso wie die Anleitung und Unterweisung und die Anordnung gemäß § 5 zu dokumentieren.
 (5) Die Anordnung ist nach Maßgabe pflegerischer und qualitätssichernder Notwendigkeiten befristet, höchstens aber für die Dauer des Betreuungsverhältnisses, zu erteilen. Sie ist schriftlich zu widerrufen, wenn dies aus Gründen der Qualitätssicherung oder auf Grund der Änderung des Zustandsbildes der betreuten Person erforderlich ist; in begründeten Fällen und, sofern die Eindeutigkeit und Zweifelsfreiheit sichergestellt sind, kann der Widerruf mündlich erfolgen. In diesen Fällen ist dieser unverzüglich, längstens innerhalb von 24 Stunden, schriftlich zu dokumentieren.
 (6) Personen gemäß Abs. 1 sind verpflichtet,
@@ -591,7 +592,7 @@ umfaßt die Verantwortung für die Qualität der Pflege und für die Organisatio
 (3) Für die Dauer der COVID-19-Pandemie dürfen für Tätigkeiten des gehobenen Dienstes für Gesundheits- und Krankenpflege auch Personen, die nicht in das Gesundheitsberuferegister eingetragen sind, herangezogen werden, wenn diesen ihr im Ausland erworbener Qualifikationsnachweis gemäß §§ 28a ff anerkannt bzw. nostrifiziert wurde, auch wenn allfällig vorgeschriebene Ausgleichsmaßnahmen oder Ergänzungsausbildungen noch nicht absolviert worden sind.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40244595","since":"2022-06-11","amended_by":"BGBl. I Nr. 82/2022"} -->
+<!-- {"label":"§ 28","id":"NOR40254187","since":"2023-07-22","amended_by":"BGBl. I Nr. 108/2023"} -->
 
 **Qualifikationsnachweis – Inland**
 § 28. (1) Als Qualifikationsnachweis gilt ein Diplom über eine mit Erfolg abgeschlossene Ausbildung an
@@ -613,6 +614,7 @@ Der Bundesminister für Gesundheit ist berechtigt, die Agentur für Qualitätssi
 - 1. die Berufsbezeichnung „Diplomierte Gesundheits- und Krankenpflegerin“/“Diplomierter Gesundheits- und Krankenpfleger“ und
 - 2. den Hinweis „Diplom gemäß Anhang V Nr. 5.2.2. der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen
 zu enthalten.
+(6) Personen mit einem Qualifikationsnachweis in der allgemeinen Gesundheits- und Krankenpflege gemäß Abs. 1 Z 1 und 4, die in einen Fachhochschul-Bachelorstudiengang in der allgemeinen Gesundheits- und Krankenpflege oder in ein entsprechendes Upgrade-Programm aufgenommen werden, ist ihre bereits absolvierte Ausbildung und gegebenenfalls ihre Berufserfahrung durch die Fachhochschule im Ausmaß von mindestens 120 ECTS anzuerkennen.
 
 ## § 28a
 <!-- {"label":"§ 28a","id":"NOR40244596","since":"2022-06-11","amended_by":"BGBl. I Nr. 82/2022"} -->
@@ -879,15 +881,12 @@ durchzuführen, welche die zur praktischen Unterweisung notwendigen Voraussetzun
 (5) Die Ausbildungszeit darf die jeweils gültige gesetzliche Arbeitszeit (Tages- und Wochenarbeitszeit) nicht überschreiten.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40185032","since":"2016-09-01","amended_by":"BGBl. I Nr. 75/2016"} -->
+<!-- {"label":"§ 44","id":"NOR40254188","since":"2023-07-22"} -->
 
 **Verkürzte Ausbildung für Pflegeassistenten**
-§ 44. (1) Personen, die
-- 1. eine Berufsberechtigung in der Pflegeassistenz gemäß diesem Bundesgesetz besitzen und
-- 2. die Pflegeassistenz in einem Dienstverhältnis durch zwei Jahre vollbeschäftigt oder entsprechend länger bei Teilzeitbeschäftigung ausgeübt haben,
-sind berechtigt, eine verkürzte Ausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege zu absolvieren.
-(2) Die Ausbildung gemäß Abs. 1 dauert zwei Jahre und kann im Rahmen eines Dienstverhältnisses absolviert werden. Die Ausbildung kann auch berufsbegleitend erfolgen. In diesem Fall ist sie innerhalb von höchstens vier Jahren abzuschließen.
-(3) Die Ausbildung beinhaltet insbesondere die in § 42 angeführten Sachgebiete unter Berücksichtigung der in der Pflegehilfeausbildung erworbenen theoretischen und praktischen Kenntnisse.
+§ 44. (1) Personen, die einen Qualifikationsnachweis in der Pflegeassistenz oder Pflegefachassistenz gemäß diesem Bundesgesetz besitzen, sind berechtigt, eine verkürzte Ausbildung im gehobenen Dienst für Gesundheits- und Krankenpflege zu absolvieren.
+(2) Die Ausbildung gemäß Abs. 1 dauert für Angehörige der Pflegeassistenz zwei Jahre und für Angehörige der Pflegefachassistenz mindestens 15 Monate und kann im Rahmen eines Dienstverhältnisses absolviert werden.
+(3) Die Ausbildung beinhaltet insbesondere die in § 42 angeführten Sachgebiete unter Berücksichtigung der in der Pflegeassistenzausbildung bzw. Pflegefachassistenzausbildung erworbenen theoretischen und praktischen Kenntnisse.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40078443","since":"2006-06-24"} -->
@@ -1341,7 +1340,7 @@ Sie sind Gesundheits- und Krankenpflegeberufe zur Unterstützung von Angehörige
 (3) Im Rahmen der medizinischen Diagnostik und Therapie führen Pflegeassistenzberufe die ihnen von Ärzten übertragenen oder von Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege weiterübertragenen Maßnahmen durch.
 
 ## § 83
-<!-- {"label":"§ 83","id":"NOR40245771","since":"2022-07-29","amended_by":"BGBl. I Nr. 128/2022"} -->
+<!-- {"label":"§ 83","id":"NOR40254189","since":"2023-07-22","amended_by":"BGBl. I Nr. 108/2023"} -->
 
 **Tätigkeitsbereich der Pflegeassistenz**
 § 83. (1) Der Tätigkeitsbereich der Pflegeassistenz umfasst die Durchführung folgender Aufgaben:
@@ -1366,6 +1365,7 @@ die Verständigung eines Arztes ist unverzüglich zu veranlassen.
 - 1. Verabreichung von lokal, transdermal sowie über Gastrointestinal- und/oder Respirationstrakt zu verabreichenden Arzneimitteln,
 - 2. Verabreichung von subkutanen Insulininjektionen und subkutanen Injektionen von blutgerinnungshemmenden Arzneimitteln,
 - 2a. Ab- und Anschließen laufender Infusionen ausgenommen Zytostatika und Transfusionen mit Vollblut und/oder Blutbestandteilen, bei liegendem periphervenösen Gefäßzugang, die Aufrechterhaltung dessen Durchgängigkeit sowie gegebenenfalls die Entfernung desselben,
+- 2b. Entfernung von subkutanen und periphervenösen Verweilkanülen,
 - 3. standardisierte Blut-, Harn- und Stuhluntersuchungen sowie Blutentnahme aus der Kapillare im Rahmen der patientennahen Labordiagnostik und Durchführung von Schnelltestverfahren (Point-of-Care-Tests),
 - 4. Blutentnahme aus der Vene, ausgenommen bei Kindern,
 - 5. Durchführung von Mikro- und Einmalklistieren,
@@ -1381,7 +1381,7 @@ Im Rahmen der Mitwirkung bei Diagnostik und Therapie hat die Durchführung der T
 - 3. die Kontrollintervalle nach Maßgabe pflegerischer und ärztlicher einschließlich qualitätssichernder Notwendigkeiten durch den Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege bzw. durch den Arzt schriftlich festgelegt sind.
 
 ## § 83a
-<!-- {"label":"§ 83a","id":"NOR40245772","since":"2022-07-29","amended_by":"BGBl. I Nr. 128/2022"} -->
+<!-- {"label":"§ 83a","id":"NOR40254190","since":"2023-07-22","amended_by":"BGBl. I Nr. 108/2023"} -->
 
 **Tätigkeitsbereich der Pflegefachassistenz**
 § 83a. (1) Der Tätigkeitsbereich der Pflegefachassistenz umfasst
@@ -1392,7 +1392,7 @@ Im Rahmen der Mitwirkung bei Diagnostik und Therapie hat die Durchführung der T
 (2) Weitere Tätigkeiten im Rahmen der Mitwirkung bei Diagnostik und Therapie gemäß Abs. 1 Z 3 sind:
 - 1. Durchführung standardisierter diagnostischer Programme, wie EKG, EEG, BIA, Lungenfunktionstest,
 - 2. Legen und Entfernen von transnasalen und transoralen Magensonden,
-- 3. Setzen und Entfernen von transurethralen Kathetern bei der Frau, ausgenommen bei Kindern,
+- 3. Setzen und Entfernen von transurethralen Kathetern, ausgenommen bei Kindern,
 - 4. Legen, Wechsel und Entfernung von subkutanen und periphervenösen Verweilkanülen,
 - 4a. Verabreichung von subkutanen Injektionen und subkutanen Infusionen,
 - 5. Anlegen von Miedern, Orthesen und elektrisch betriebenen Bewegungsschienen nach vorgegebener Einstellung.
@@ -1455,7 +1455,7 @@ enthält. Diese Hinweise setzen den positiven Abschluss der Pflegefachassistenza
 enthält. Diese Hinweise setzen den positiven Abschluss der Lehrabschlussprüfung in der Pflegefachassistenz voraus.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40244598","since":"2022-06-11","amended_by":"BGBl. I Nr. 82/2022"} -->
+<!-- {"label":"§ 87","id":"NOR40254191","since":"2023-07-22","amended_by":"BGBl. I Nr. 108/2023"} -->
 
 **Qualifikationsnachweis – EWR**
 § 87. (1) Der Bundesminister für Gesundheit hat Personen, denen von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ein Qualifikationsnachweis in der Pflegeassistenz bzw. Pflegefachassistenz ausgestellt wurde, auf Antrag den Qualifikationsnachweis in der Pflegeassistenz bzw. Pflegefachassistenz anzuerkennen.
@@ -1479,6 +1479,7 @@ im Anerkennungsbescheid einzutragen.
 die zuständigen Behörden der anderen EWR-Vertragsstaaten im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger gerichtlicher Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der Berufsangehörige schriftlich zu unterrichten der eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
 (10) Der Bundesminister für Gesundheit bzw. der Landeshauptmann hat im Rahmen der Anwendung der Richtlinie 2005/36/EG mit den zuständigen Behörden der anderen EWR-Vertragsstaaten und der Schweizerischen Eidgenossenschaft zusammenzuarbeiten, Amtshilfe zu leisten und die erforderlichen Auskünfte unter Sicherstellung der Vertraulichkeit der ausgetauschten Informationen, insbesondere im Wege des Binnenmarktinformationssystems (IMI) im Sinne der IMI-Verordnung, einzuholen und zu erteilen.
 (11) Personen, denen die Anerkennung in der Pflegefachassistenz gemäß Abs. 3 an die Bedingung der Absolvierung einer Eignungsprüfung oder eines Anpassungslehrgangs geknüpft wurde, sind berechtigt, sich in der Pflegeassistenz in das Gesundheitsberuferegister eintragen zu lassen und innerhalb von zwei Jahren ab Erlassung des Anerkennungsbescheids die Pflegeassistenz auszuüben; diese Frist ist nicht verlängerbar.
+(12) Personen, denen die Anerkennung in der Pflegeassistenz gemäß Abs. 3 an die Bedingung der Absolvierung einer Eignungsprüfung oder eines Anpassungslehrgangs geknüpft wurde, sind berechtigt, sich befristet auf zwei Jahre ab Erlassung des Anerkennungsbescheids in der Pflegeassistenz in das Gesundheitsberuferegister eintragen zu lassen und innerhalb dieses Zeitraums die Pflegeassistenz unter Anleitung und Aufsicht von Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege auszuüben; diese Frist ist nicht verlängerbar.
 
 ## § 88
 <!-- {"label":"§ 88","id":"NOR40185047","since":"2016-09-01","amended_by":"BGBl. I Nr. 75/2016"} -->
@@ -1489,7 +1490,7 @@ die zuständigen Behörden der anderen EWR-Vertragsstaaten im Wege des EU-Binnen
 - 2. die im Nostrifikationsbescheid vorgeschriebenen Bedingungen erfüllt sind.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40244599","since":"2022-06-11","amended_by":"BGBl. I Nr. 82/2022"} -->
+<!-- {"label":"§ 89","id":"NOR40254192","since":"2023-07-22","amended_by":"BGBl. I Nr. 108/2023"} -->
 
 **Nostrifikation**
 § 89. (1) Personen, die eine im Ausland staatlich anerkannte Ausbildung in der Pflegeassistenz bzw. Pflegefachassistenz absolviert haben und beabsichtigen, in Österreich eine Tätigkeit in der Pflegeassistenz bzw. Pflegefachassistenz auszuüben, sind berechtigt, die Anerkennung ihrer außerhalb Österreichs erworbenen Urkunden über eine mit Erfolg abgeschlossene Ausbildung in der Pflegeassistenz bzw. Pflegefachassistenz beim Landeshauptmann jenes Landes, in dessen Bereich
@@ -1497,20 +1498,25 @@ die zuständigen Behörden der anderen EWR-Vertragsstaaten im Wege des EU-Binnen
 - 2. dann der in Aussicht genommene Wohnsitz und
 - 3. dann der in Aussicht genommene Dienstort
 gelegen ist, zu beantragen.
-(2) Hinsichtlich des Nostrifikationsverfahrens ist § 32 Abs. 2 bis 7 anzuwenden.
-(3) Sofern die Gleichwertigkeit nicht zur Gänze vorliegt, ist die Nostrifikation an eine oder beide der folgenden Bedingungen zu knüpfen:
-- 1. erfolgreiche Ablegung einer oder mehrerer kommissioneller Ergänzungsprüfungen,
-- 2. erfolgreiche Absolvierung eines Praktikums oder mehrerer Praktika im Rahmen einer Schule für Gesundheits- und Krankenpflege bzw. eines Lehrgangs für Pflegeassistenz.
-(4) Hinsichtlich
-- 1. der Zulassung von Nostrifikanten zur ergänzenden Ausbildung,
-- 2. des Ausschlusses von der Ausbildung,
-- 3. der Durchführung der Prüfungen,
-- 4. der Zusammensetzung der Prüfungskommission,
-- 5. der Wertung der Prüfungsergebnisse und
-- 6. der Voraussetzungen, unter denen Prüfungen wiederholt werden können,
-gelten die Regelungen über die Ausbildung in der Pflegeassistenz bzw. Pflegefachassistenz.
-(5) Die Erfüllung der auferlegten Bedingungen ist vom Landeshauptmann im Nostrifikationsbescheid einzutragen.
-(6) Personen, bei denen im Rahmen der Nostrifikation die grundsätzliche Gleichwertigkeit mit der Ausbildung in der Pflegefachassistenz festgestellt wurde und für die volle Gleichwertigkeit die Nostrifikation gemäß Abs. 3 an die Bedingung der Absolvierung von Ergänzungsprüfungen und/oder Praktika geknüpft wurde, sind berechtigt, sich in der Pflegeassistenz in das Gesundheitsberuferegister eintragen zu lassen und innerhalb von zwei Jahren ab Erlassung des Nostrifikationsbescheids die Pflegeassistenz auszuüben; diese Frist ist nicht verlängerbar.
+(2) Der Antragsteller hat folgende Nachweise vorzulegen:
+- 1. den Reisepass,
+- 2. den Nachweis eines Hauptwohnsitzes oder eines Zustellungsbevollmächtigten in Österreich,
+- 3. die Urkunde, die als Nachweis des ordnungsgemäßen Ausbildungsabschlusses ausgestellt wurde und die zur Berufsausübung in dem Staat, in dem sie erworben wurde, berechtigt, und
+- 4. den Nachweis über die an der ausländischen Ausbildungseinrichtung besuchten Lehrveranstaltungen, über die abgelegten Prüfungen und Praktika.
+(3) Die in Abs. 2 angeführten Unterlagen sind im Original oder in beglaubigter Abschrift samt Übersetzung durch einen gerichtlich beeidigten Übersetzer vorzulegen.
+(4) Von der Vorlage des Nachweises gemäß Abs. 2 Z 4 kann abgesehen werden, wenn innerhalb angemessener Frist vom Antragsteller glaubhaft gemacht wird, dass der Nachweis nicht beigebracht werden kann, und die vorgelegten Urkunden für eine Entscheidung ausreichen.
+(5) Für Flüchtlinge gemäß Artikel 1 der Konvention über die Rechtsstellung der Flüchtlinge, BGBl. Nr. 55/1955, die sich erlaubterweise auf dem Gebiet der Republik Österreich aufhalten oder um die österreichische Staatsbürgerschaft angesucht haben, entfällt die Verpflichtung zur Vorlage des Reisepasses gemäß Abs. 2 Z 1.
+(6) Der Landeshauptmann hat zu prüfen, ob die vom Antragsteller im Ausland absolvierte Ausbildung unter Berücksichtigung der einschlägigen Berufserfahrung hinsichtlich des Gesamtumfanges, der Ausbildungsinhalte und der erworbenen Kompetenzen der österreichischen Ausbildung gleichwertig ist.
+(7) Der Landeshauptmann hat die Gleichwertigkeit gemäß Abs. 6 bescheidmäßig festzustellen. Sofern die Prüfung gemäß Abs. 6 ergibt, dass für die Ausübung des Tätigkeitsbereichs der Pflegeassistenz bzw. der Pflegefachassistenz Ausbildungsinhalte bzw. Kompetenzen nicht ausreichend vermittelt wurden, ist die Nostrifikation an eine Ergänzungsausbildung an einer Schule für Gesundheits- und Krankenpflege bzw. einem Lehrgang für Pflegeassistenz zu knüpfen. Die Absolvierung der vorgeschriebenen Ergänzungsausbildung ist vom Landeshauptmann im Nostrifikationsbescheid einzutragen.
+(8) Nähere Vorschriften über die Zulassung zu und die Durchführung der Ergänzungsausbildung gemäß Abs. 7 hat der für das Gesundheitswesen zuständige Bundesminister festzulegen.
+(9) Personen, denen die Nostrifikation in der Pflegefachassistenz gemäß Abs. 7 an die Bedingung der Absolvierung einer Ergänzungsausbildung geknüpft wurde, sind berechtigt, sich befristet auf zwei Jahre ab Erlassung des Nostrifikationsbescheids in der Pflegeassistenz in das Gesundheitsberuferegister eintragen zu lassen und innerhalb dieses Zeitraums die Pflegeassistenz auszuüben; diese Frist ist nicht verlängerbar.
+(10) Personen, denen die Nostrifikation in der Pflegeassistenz gemäß Abs. 7 an die Bedingung der Absolvierung einer Ergänzungsausbildung geknüpft wurde, sind berechtigt, sich befristet auf zwei Jahre ab Erlassung des Nostrifikationsbescheids in der Pflegeassistenz in das Gesundheitsberuferegister eintragen zu lassen und innerhalb dieses Zeitraums die Pflegeassistenz unter Anleitung und Aufsicht von Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege auszuüben; diese Frist ist nicht verlängerbar.
+
+## § 89a
+<!-- {"label":"§ 89a","id":"NOR40254195","since":"2023-07-22","amended_by":"BGBl. I Nr. 108/2023"} -->
+
+§ 89a. (1) Personen, die eine außerhalb Österreichs erworbene Urkunde über eine mit Erfolg abgeschlossene Ausbildung besitzen, die einer Ausbildung in einem Pflegeassistenzberuf gleichwertig ist, dürfen eine Tätigkeit in der Pflegeassistenz unter Anleitung und Aufsicht eines Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege zu Fortbildungszwecken bis zur Dauer eines Jahres ausüben, sofern ihnen vom Landeshauptmann eine entsprechende Bewilligung erteilt wurde.
+(2) § 34 Abs. 2 bis 5 ist sinngemäß anzuwenden.
 
 ## § 90
 <!-- {"label":"§ 90","id":"NOR40196020","since":"2017-08-03","amended_by":"BGBl. I Nr. 131/2017"} -->
@@ -1840,7 +1846,7 @@ unterbrochen haben, sind unter der Voraussetzung der erfolgreichen Absolvierung 
 (2) Berufsausweise gemäß § 10, die Angehörigen der Gesundheits- und Krankenpflegeberufe vor dem 1. Juli 2018 ausgestellt wurden, verlieren mit Ausstellung eines Berufsausweises nach dem Gesundheitsberuferegister-Gesetz, spätestens aber mit Ablauf des 31. Dezember 2019, ihre Gültigkeit.
 
 ## § 117
-<!-- {"label":"§ 117","id":"NOR40253106","since":"2023-06-22","amended_by":"BGBl. I Nr. 62/2023"} -->
+<!-- {"label":"§ 117","id":"NOR40254193","since":"2023-07-22","amended_by":"BGBl. I Nr. 108/2023"} -->
 
 **Inkrafttreten**
 § 117. (1) Dieses Bundesgesetz tritt mit 1. September 1997 in Kraft.
@@ -1917,6 +1923,8 @@ Die zum Ablauf des 31. Dezember 2019 anhängigen Verfahren gemäß § 32 sind na
 (37) § 83 Abs. 4 Z 2a, § 83a Abs. 2 Z 4 und 4a, § 104b und § 117 Abs. 21 und 22 in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2022 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig tritt § 117 Abs. 23 außer Kraft.
 (38) § 86 Abs. 1a und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (39) § 86 Abs. 1a, 1b, 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 62/2023, treten mit dem der Kundmachung folgenden Tag in Kraft.
+(40) § 3a Abs. 4a bis 6, § 3b Abs. 3, § 28 Abs. 6, § 44, § 83 Abs. 4 Z 2b, § 83a Abs. 2 Z 3, § 87 Abs. 12, § 89 und § 89a in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(41) Das Inhaltsverzeichnis und § 15a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2023 treten mit 1. Jänner 2024 in Kraft.
 
 ## § 118
 <!-- {"label":"§ 118","id":"NOR12140689","since":"1997-09-01"} -->
