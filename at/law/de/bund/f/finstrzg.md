@@ -107,12 +107,12 @@ Der Begriff „Geldstrafen oder Geldbuße“ umfasst weder Anordnungen über die
 (2) Vor der Übermittlung von Informationen, die der Staatsanwaltschaft berichtet wurden (§ 100 Strafprozeßordnung 1975 – StPO, BGBl. Nr. 631/1975), ist diese um Genehmigung zu ersuchen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40202806","since":"2018-05-16","amended_by":"BGBl. I Nr. 28/2018"} -->
+<!-- {"label":"§ 5","id":"NOR40254602","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 **3. Abschnitt**
 **Informationsaustausch zwischen Strafverfolgungsbehörden in Umsetzung des Rahmenbeschlusses 2006/960/JI des Rates**
 **Übermittlung von Informationen und Ergebnissen einer Ermittlung**
-§ 5. (1) Die Finanzstrafbehörden sind berechtigt, auf Ersuchen einer zuständigen Strafverfolgungsbehörde eines anderen Mitgliedstaats der Europäischen Union vorhandene Informationen ohne Vorliegen eines Rechtshilfeersuchens zu übermitteln oder um diese zu ersuchen, wenn sich das Ersuchen auf vorsätzlich begangene Finanzvergehen, ausgenommen Finanzordnungswidrigkeiten, bezieht.
+§ 5. (1) Die Finanzstrafbehörden sind berechtigt, auf Ersuchen einer zuständigen Strafverfolgungsbehörde eines anderen Mitgliedstaats der Europäischen Union vorhandene Informationen ohne Vorliegen eines Rechtshilfeersuchens zu übermitteln oder um diese zu ersuchen, wenn sich das Ersuchen auf Finanzvergehen bezieht und dies erforderlich und verhältnismäßig ist.
 (1a) Bezieht sich das Ersuchen auf Informationen, die der Staatsanwaltschaft berichtet wurden (§ 100 StPO), so ist diese um Genehmigung zu ersuchen.
 (2) In die Erledigung des Auskunftsersuchens hat die Finanzstrafbehörde eine Erklärung über die Zustimmung zur Verwendung der übermittelten Informationen und Ergebnisse einer Ermittlung als Beweismittel in einem Strafverfahren im ersuchenden Mitgliedstaat aufzunehmen. Informationen oder sonstige Ergebnisse aus einem inländischen Finanzstrafverfahren, die durch Ermittlungshandlungen und Beweisaufnahmen erlangt wurden, die einen Bescheid oder eine Anordnung des Vorsitzenden des Spruchsenates, dem gemäß § 58 Abs. 2 die Durchführung der mündlichen Verhandlung und die Fällung des Erkenntnisses obliegen würde, erfordern, dürfen nur aufgrund eines Rechtshilfeersuchens übermittelt werden, wenn sie als Beweismittel in einem Strafverfahren verwendet werden sollen.
 (3) Die Abs. 1 und 2 sind auch auf die Übermittlung von Informationen und Ergebnissen einer Ermittlung an zuständige Strafverfolgungsbehörden jener Staaten anzuwenden, welche die Bestimmungen des Schengen-Besitzstandes auf Grund eines Assoziierungsübereinkommens mit der Europäischen Union über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstandes anwenden.
