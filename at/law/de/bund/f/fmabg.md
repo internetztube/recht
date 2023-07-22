@@ -21,7 +21,7 @@ language_status: "official"
 (3) Die Bestimmungen der Gewerbeordnung 1994 – GewO 1994, BGBl. Nr. 194/1994, sind auf die FMA nicht anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40253107","since":"2023-07-01","amended_by":"BGBl. I Nr. 63/2023"} -->
+<!-- {"label":"§ 2","id":"NOR40254675","since":"2023-07-22","amended_by":"BGBl. I Nr. 111/2023"} -->
 
 § 2. (1) Zur Bankenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
 - 1. im Bankwesengesetz – BWG, BGBl. Nr. 532/1993 Art. I,
@@ -80,6 +80,7 @@ geregelt und der FMA zugewiesen sind.
 - 19. im PEPP-Vollzugsgesetz,
 - 20. im DLTVerordnung-Vollzugsgesetz – DLTVVG, BGBl. I Nr. 63/2023,
 - 23. im Wertpapierfirmengesetz – WPFG, BGBl. I Nr. 237/2022,
+- 24. im Wagniskapitalfondsgesetz – WKFG, BGBl. I Nr. 111/2023,
 geregelt und der FMA zugewiesen sind.
 (4) Zur Pensionskassenaufsicht zählt die Wahrnehmung der behördlichen Aufgaben und Befugnisse, die
 - 1. im Pensionskassengesetz – PKG, BGBl. Nr. 281/1990,
@@ -476,16 +477,16 @@ berechtigt und verpflichtet.
 nicht rechtzeitig nach, so kann die FMA dem Unternehmen oder der sonstigen Person oder Einrichtung gleichzeitig mit der Aufforderung zur Nachholung für den Fall, dass sie erfolglos bleibt, oder nach vorangegangener erfolgloser Aufforderung die Zahlung einer Säumnisgebühr bis 7 000 Euro an den Bund vorschreiben. Hiebei ist auf das Ausmaß der Verspätung sowie auf die Behinderung der Überwachung der Geschäftsgebarung und die Mehrkosten Bedacht zu nehmen, die durch die verspätete Vorlage verursacht werden. Der Vorgang der Vorschreibung der Säumnisgebühr kann bis zum Wegfall der Säumnis mehrmals wiederholt werden.
 
 ## § 22b
-<!-- {"label":"§ 22b","id":"NOR40241051","since":"2021-12-31","amended_by":"BGBl. I Nr. 225/2021"} -->
+<!-- {"label":"§ 22b","id":"NOR40254676","since":"2023-07-22","amended_by":"BGBl. I Nr. 111/2023"} -->
 
 **Unerlaubter Geschäftsbetrieb und Verstöße im Zusammenhang mit der Bekämpfung von Geldwäscherei und Terrorismusfinanzierung**
-§ 22b. (1) Zur Verfolgung der in § 98 Abs. 1 und 1a BWG, § 99 Abs. 1 ZaDiG 2018, § 29 Abs. 1 E-Geldgesetz 2010, § 60 Abs. 1 Z 1 AIFMG, § 94 WAG 2018, § 105 Abs. 1 Z 1 und 2 und § 107 Abs. 8 BörseG 2018, § 4 Abs. 1 Z 1 ZvVG, § 47 PKG, § 4 Abs. 2 Schwarmfinanzierung-Vollzugsgesetz, § 4 Abs. 1 RW-VG und § 329 VAG 2016 genannten Übertretungen ist die FMA berechtigt, von natürlichen und juristischen Personen sowie von sonstigen Einrichtungen mit Rechtspersönlichkeit die erforderlichen Auskünfte einzuholen und die erforderlichen Daten zu verarbeiten; dieses Recht umfasst auch die Befugnis, in Bücher, Schriftstücke und EDV-Datenträger vor Ort Einsicht zu nehmen und sich Auszüge davon herstellen zu lassen.
+§ 22b. (1) Zur Verfolgung der in § 98 Abs. 1 und 1a BWG, § 99 Abs. 1 ZaDiG 2018, § 29 Abs. 1 E-Geldgesetz 2010, § 60 Abs. 1 Z 1 AIFMG, § 94 WAG 2018, § 105 Abs. 1 Z 1 und 2 und § 107 Abs. 8 BörseG 2018, § 4 Abs. 1 Z 1 ZvVG, § 47 PKG, § 23 Abs. 2 Z 1 WKFG, § 4 Abs. 2 Schwarmfinanzierung-Vollzugsgesetz, § 4 Abs. 1 RW-VG und § 329 VAG 2016 genannten Übertretungen ist die FMA berechtigt, von natürlichen und juristischen Personen sowie von sonstigen Einrichtungen mit Rechtspersönlichkeit die erforderlichen Auskünfte einzuholen und die erforderlichen Daten zu verarbeiten; dieses Recht umfasst auch die Befugnis, in Bücher, Schriftstücke und EDV-Datenträger vor Ort Einsicht zu nehmen und sich Auszüge davon herstellen zu lassen.
 (2) Nach anderen als in Abs. 1 genannten Bundesgesetzen bestehende Vorschriften über das Berufsgeheimnis bleiben von den Bestimmungen dieses Bundesgesetzes unberührt.
 
 ## § 22c
-<!-- {"label":"§ 22c","id":"NOR40241052","since":"2021-12-31","amended_by":"BGBl. I Nr. 225/2021"} -->
+<!-- {"label":"§ 22c","id":"NOR40254677","since":"2023-07-22","amended_by":"BGBl. I Nr. 111/2023"} -->
 
-§ 22c. (1) Die FMA kann Maßnahmen oder Sanktionen, die wegen Verstößen gemäß § 98 Abs. 1a BWG, § 99 Abs. 1 ZaDiG 2018, § 29 Abs. 1 E-Geldgesetz 2010, § 60 Abs. 1 Z 1 AIFMG, § 94 WAG 2018, § 105 Abs. 1 Z 1 und 2 und § 107 Abs. 8 BörseG 2018, § 47 PKG, § 4 Abs. 2 Schwarmfinanzierung-Vollzugsgesetz, § 329 VAG 2016 gesetzt wurden, nur nach Maßgabe der Z 1 bis 3 beauskunften oder öffentlich bekannt geben:
+§ 22c. (1) Die FMA kann Maßnahmen oder Sanktionen, die wegen Verstößen gemäß § 98 Abs. 1a BWG, § 99 Abs. 1 ZaDiG 2018, § 29 Abs. 1 E-Geldgesetz 2010, § 60 Abs. 1 Z 1 AIFMG, § 94 WAG 2018, § 105 Abs. 1 Z 1 und 2 und § 107 Abs. 8 BörseG 2018, § 47 PKG, § 23 Abs. 2 Z 1 WKFG, § 4 Abs. 2 Schwarmfinanzierung-Vollzugsgesetz, § 329 VAG 2016 gesetzt wurden, nur nach Maßgabe der Z 1 bis 3 beauskunften oder öffentlich bekannt geben:
 - 1. Im Falle einer Amtshandlung in einem laufenden Verfahren hat die FMA die Nennung der Namen der betroffenen Beteiligten zu unterlassen, es sei denn, diese sind bereits öffentlich bekannt oder es besteht ein überwiegendes Interesse der Öffentlichkeit an der Kenntnis dieser Namen.
 - 2. Im Falle der Verhängung einer Sanktion kann die FMA die Namen der Personen oder Unternehmen, gegen die die Sanktion verhängt wurde, die Namen der Unternehmen, für die Personen verantwortlich sind, gegen die eine Sanktion verhängt wurde, sowie die verhängte Sanktion beauskunften oder veröffentlichen. Als Sanktionen im Sinne dieser Bestimmung gelten alle von der FMA nach Abschluss eines Verfahrens mit Bescheid gesetzten Rechtsakte.
 - 3. Die FMA hat von der Erteilung einer Auskunft über Amtshandlungen oder einer diesbezüglichen Veröffentlichung abzusehen, wenn
@@ -495,9 +496,9 @@ nicht rechtzeitig nach, so kann die FMA dem Unternehmen oder der sonstigen Perso
 (2) Der von der Veröffentlichung oder Beauskunftung Betroffene kann eine Überprüfung der Rechtmäßigkeit der Veröffentlichung oder Beauskunftung gemäß Abs. 1 in einem bescheidmäßig zu erledigenden Verfahren bei der FMA beantragen. Die FMA hat diesfalls die Einleitung eines solchen Verfahrens in gleicher Weise bekannt zu machen. Wird im Rahmen der Überprüfung die Rechtswidrigkeit der Veröffentlichung oder Beauskunftung festgestellt, so hat die FMA die Veröffentlichung oder Beauskunftung richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen. Wird einer Beschwerde gegen einen Bescheid, der gemäß Abs. 1 bekannt gemacht worden ist, in einem Verfahren vor den Gerichtshöfen öffentlichen Rechts aufschiebende Wirkung zuerkannt, so hat die FMA dies in gleicher Weise bekannt zu machen. Die Veröffentlichung oder Beauskunftung ist richtig zu stellen oder auf Antrag des Betroffenen entweder zu widerrufen oder aus dem Internetauftritt zu entfernen, wenn der Bescheid aufgehoben wird.
 
 ## § 22d
-<!-- {"label":"§ 22d","id":"NOR40241053","since":"2021-12-31","amended_by":"BGBl. I Nr. 225/2021"} -->
+<!-- {"label":"§ 22d","id":"NOR40254678","since":"2023-07-22","amended_by":"BGBl. I Nr. 111/2023"} -->
 
-§ 22d. (1) Besteht der Verdacht einer Übertretung gemäß § 98 Abs. 1 und 1a BWG, § 99 Abs. 1 ZaDiG 2018, § 29 Abs. 1 E-Geldgesetz 2010, § 60 Abs. 1 Z 1 AIFMG, § 94 WAG 2018, § 105 Abs. 1 Z 1 und 2 BörseG 2018, § 4 Abs. 1 Z 1 ZvVG, § 47 PKG, § 4 Abs. 2 Schwarmfinanzierung-Vollzugsgesetz, § 4 Abs. 1 RW-VG oder § 329 VAG 2016, so hat die FMA unabhängig von der Einleitung eines Strafverfahrens die den verdächtigen Geschäftsbetrieb ausübenden Unternehmen mit Verfahrensanordnung zur Herstellung des der Rechtsordnung entsprechenden Zustandes innerhalb einer angemessenen, von der FMA zu bestimmenden Frist aufzufordern. Kommt ein aufgefordertes Unternehmen dieser Aufforderung innerhalb der gesetzten Frist nicht nach, so hat die FMA mit Bescheid die zur Herstellung des der Rechtsordnung entsprechenden Zustandes jeweils notwendigen Maßnahmen, wie die Schließung von Teilen des Betriebes oder die Schließung des gesamten Betriebes zu verfügen.
+§ 22d. (1) Besteht der Verdacht einer Übertretung gemäß § 98 Abs. 1 und 1a BWG, § 99 Abs. 1 ZaDiG 2018, § 29 Abs. 1 E-Geldgesetz 2010, § 60 Abs. 1 Z 1 AIFMG, § 94 WAG 2018, § 105 Abs. 1 Z 1 und 2 BörseG 2018, § 4 Abs. 1 Z 1 ZvVG, § 47 PKG, § 23 Abs. 2 Z 1 WKFG, § 4 Abs. 2 Schwarmfinanzierung-Vollzugsgesetz, § 4 Abs. 1 RW-VG oder § 329 VAG 2016, so hat die FMA unabhängig von der Einleitung eines Strafverfahrens die den verdächtigen Geschäftsbetrieb ausübenden Unternehmen mit Verfahrensanordnung zur Herstellung des der Rechtsordnung entsprechenden Zustandes innerhalb einer angemessenen, von der FMA zu bestimmenden Frist aufzufordern. Kommt ein aufgefordertes Unternehmen dieser Aufforderung innerhalb der gesetzten Frist nicht nach, so hat die FMA mit Bescheid die zur Herstellung des der Rechtsordnung entsprechenden Zustandes jeweils notwendigen Maßnahmen, wie die Schließung von Teilen des Betriebes oder die Schließung des gesamten Betriebes zu verfügen.
 (2) Liegen die Voraussetzungen für die Erlassung eines Bescheides gemäß Abs. 1 zweiter Satz nicht mehr vor und ist zu erwarten, dass in Hinkunft jene konzessionsrechtlichen Vorschriften, deren Nichteinhaltung für die Maßnahmen nach Abs. 1 zweiter Satz bestimmend waren, von dem Unternehmen eingehalten werden, das die Tätigkeit ausüben will, so hat die FMA auf Antrag dieses Unternehmens die mit Bescheid gemäß Abs. 1 zweiter Satz getroffenen Maßnahmen ehestens zu widerrufen.
 
 ## § 22e
@@ -670,7 +671,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 § 27. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40253108","since":"2023-06-22","amended_by":"BGBl. I Nr. 63/2023"} -->
+<!-- {"label":"§ 28","id":"NOR40254679","since":"2023-07-22","amended_by":"BGBl. I Nr. 111/2023"} -->
 
 **In-Kraft-Treten und Vollziehung**
 § 28. (1) Die Bestimmungen der § 2, § 12, § 13, § 15 Abs. 1 Z 1 und Abs. 2 bis 9, § 18, § 19, § 20, § 21, § 22 und § 23 dieses Bundesgesetzes samt Überschriften treten mit 1. April 2002 in Kraft.
@@ -721,6 +722,7 @@ Die so ermittelten Einzelbeträge sind gemäß Abs. 4 den Kostenpflichtigen zur 
 (47) § 2 Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2022 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (48) § 2 Abs. 3 Z 23, § 19 Abs. 1 und 5e sowie § 26b Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 237/2022 treten mit 1. Februar 2023 in Kraft.
 (49) § 2 Abs. 3 Z 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2023 tritt mit 1. Juli 2023 in Kraft.
+(49) § 2 Abs. 3 Z 24, § 22b Abs. 1, § 22c Abs. 1 und § 22d Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 111/2023 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40020515","since":"2001-08-08"} -->
