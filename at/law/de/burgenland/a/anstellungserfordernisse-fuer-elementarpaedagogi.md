@@ -13,7 +13,7 @@ language_status: "official"
 # Anstellungserfordernisse für Elementarpädagoginnen und Elementarpädagogen und Erzieherinnen und Erzieher
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40025080","since":"2022-10-29","amended_by":"LGBl. Nr. 85/2022"} -->
+<!-- {"label":"§ 1","id":"LBG40025775","since":"2023-07-25","amended_by":"LGBl. Nr. 55/2023"} -->
 
 **§ 1**
 **Anstellungserfordernisse**
@@ -22,7 +22,8 @@ language_status: "official"
   - a) Reife- und Diplomprüfung oder Diplomprüfung für Elementarpädagogik oder
   - b) Reife- und Diplomprüfung oder Diplomprüfung für Kindergärten oder
   - c) Befähigungsprüfung für Kindergärtnerinnen und Kindergärtner oder Reife- und Befähigungsprüfung für Kindergärten oder
-  - d) Absolvierung des Hochschullehrgangs „Elementarpädagogik“ im Ausmaß von 60 ECTS an einer Pädagogischen Hochschule;
+  - d) Absolvierung des Hochschullehrgangs „Elementarpädagogik“ im Ausmaß von 60 ECTS an einer Pädagogischen Hochschule oder
+  - e) Absolvierung des Hochschullehrgangs „Quereinstieg Elementarpädagogik“ im Ausmaß von 120 ECTS an einer Pädagogischen Hochschule;
 - 2. für Inklusive Elementarpädagoginnen und Elementarpädagogen die erfolgreiche Ablegung eines der folgenden Ausbildungsabschlüsse:
   - a) Diplomprüfung für Sonderkindergärten und Frühförderung oder
   - b) Befähigungsprüfung für Sonderkindergärtnerinnen oder Befähigungsprüfung für Sonderkindergärten und Frühförderung oder
@@ -131,7 +132,7 @@ Den in § 3a genannten Ausbildungsnachweisen sind Nachweise über Ausbildungen o
 Eine in einem anderen Bundesland ausgesprochene Anerkennung von Ausbildungsnachweisen im Sinne des § 3a entspricht der Anerkennung nach diesem Gesetz.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40025082","since":"2022-10-29","amended_by":"LGBl. Nr. 85/2022"} -->
+<!-- {"label":"§ 4","id":"LBG40025776","since":"2023-07-25","amended_by":"LGBl. Nr. 55/2023"} -->
 
 **§ 4**
 **Außerkrafttreten und Inkrafttreten**
@@ -140,6 +141,7 @@ Eine in einem anderen Bundesland ausgesprochene Anerkennung von Ausbildungsnachw
 (3) § 1 Abs. 1, § 3 Abs. 2, §§ 3a bis 3e und 5 in der Fassung des Gesetzes LGBl. Nr. 53/2016 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig tritt § 3 Abs. 3 bis 9 außer Kraft.
 (4) § 3b Abs. 5 in der Fassung des Gesetzes LGBl. Nr. 31/2021 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (5) Der Titel, § 1 Abs. 1 und 2 sowie § 3 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 85/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(6) § 1 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 55/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 5
 <!-- {"label":"§ 5","id":"LBG40018102","since":"2016-07-22","amended_by":"LGBl. Nr. 53/2016"} -->
