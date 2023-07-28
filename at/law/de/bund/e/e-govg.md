@@ -127,7 +127,7 @@ in der Datenverarbeitung gemäß § 22b des Passgesetzes 1992 zu verarbeiten. Da
 (4) Wird das Bestehen einer Einzelvertretungsbefugnis in die Personenbindung (§ 4 Abs. 2) eingefügt, dient die elektronische Signatur oder das elektronische Siegel der Stammzahlenregisterbehörde der Bestätigung der unversehrten Einfügung der Einzelvertretungsbefugnis aus den von der Stammzahlenregisterbehörde herangezogenen Quellen. § 4 Abs. 5, § 14 Abs. 3 und § 14a Abs. 2 gelten für vertretungsweises Handeln in Bezug auf vertretene natürliche Personen sinngemäß. Für vertretene nicht-natürliche Personen hat die Stammzahlenregisterbehörde die Stammzahl bereitzustellen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40245821","since":"2022-07-28","amended_by":"BGBl. I Nr. 119/2022"} -->
+<!-- {"label":"§ 6","id":"NOR40245822","since":"2023-07-28","amended_by":"BGBl. I Nr. 119/2022"} -->
 
 **Stammzahl**
 § 6. (1) Im E-ID erfolgt die eindeutige Identifikation von Betroffenen auf Basis ihrer Stammzahl.
@@ -145,6 +145,21 @@ in der Datenverarbeitung gemäß § 22b des Passgesetzes 1992 zu verarbeiten. Da
 § 6a. (1) Verantwortliche des öffentlichen Bereichs, deren Datenverarbeitung gemäß § 10 Abs. 2 mit bPK ausgestattet wurde, haben die ihnen zur Kenntnis gelangten Änderungen der Eintragungsdaten des Ergänzungsregisters für natürliche Personen (ERnP) sowie das Sterbedatum von betroffenen Personen dem Verantwortlichen im Wege des Auftragsverarbeiters, dessen sich die Stammzahlenregisterbehörde gemäß § 7 Abs. 2 bedient, nach Maßgabe der vorhandenen technischen Möglichkeiten zu melden. Der Auftragsverarbeiter hat die Änderung im Auftrag des Verantwortlichen vorzunehmen.
 (2) Zum Zwecke der Aktualisierung ist die Stammzahlenregisterbehörde auf Verlangen von Verantwortlichen des öffentlichen Bereichs ermächtigt, diesen laufend in geeigneter elektronischer Form die geänderten Eintragungsdaten des ERnP, in Bezug auf Personen, für die ein bPK aus dem Bereich gespeichert ist, in dem der jeweilige Verantwortliche zur Vollziehung berufen ist, zu übermitteln.
 (3) Der Auftragsverarbeiter im Sinne des Abs. 1 hat im Auftrag des Verantwortlichen mittels eines Abgleichs zwischen dem ZMR und ERnP datenqualitätssichernde Maßnahmen, insbesondere im Hinblick auf eine mögliche Identität ähnlicher Datensätze in diesem Ergänzungsregister, auf bereits vorhandene Eintragungen im ZMR oder auf die Schreibweisen von Namen und Adressen, zu setzen
+
+## § 6b
+<!-- {"label":"§ 6b","id":"NOR40245826","since":"2023-07-28","amended_by":"BGBl. I Nr. 119/2022"} -->
+
+**Ergänzungsregister für sonstige Betroffene**
+§ 6b. (1) Das Ergänzungsregister für sonstige Betroffene (ERsB) dient dem Nachweis der eindeutigen Identität Betroffener im Sinne des § 2 Z 7 und dokumentiert bereits bestehende Vollmachtsverhältnisse in elektronischer Form. Eintragungen ins ERsB haben keine konstitutive Wirkung.
+(2) Die Führung des ERsB ist Aufgabe der Stammzahlenregisterbehörde. Die Eintragung in das Register erfolgt durch die Stammzahlenregisterbehörde oder durch eine Institution, die unmittelbar durch Gesetz, Verordnung oder völkerrechtlichen Vertrag eingerichtet ist oder der dadurch Rechtspersönlichkeit zuerkannt wurde, für
+- 1. sich,
+- 2. ihre Teilorganisationen,
+- 3. die ihrer gesetzlichen Aufsicht unterliegenden Organisationen,
+- 4. Betroffene, soweit die Institution durch Gesetz oder Verordnung dazu ermächtigt wurde.
+Die Stammzahlenregisterbehörde und die in dieser Bestimmung genannten Institutionen sind als gemeinsam Verantwortliche gemäß Art. 4 Z 7 in Verbindung mit Art. 26 Abs. 1 DSGVO ermächtigt, die personenbezogenen Daten im ERsB gemeinsam in der Art zu verarbeiten, dass jeder Verantwortliche auch auf jene Daten Zugriff hat, die von den anderen Verantwortlichen zur Verfügung gestellt wurden. Die Erfüllung von Informations-, Auskunfts-, Berichtigungs-, Löschungs- und sonstigen Pflichten nach den Bestimmungen der DSGVO gegenüber dem Betroffenen obliegt der Stammzahlenregisterbehörde.
+(3) Das ERsB ist in Bezug auf Betroffene, die keine natürlichen Personen sind und ausschließlich in Bezug auf die Vor- und Nachnamen ihrer vertretungsbefugten natürlichen Personen hinsichtlich des aktuellen Datenbestands als öffentliches Register zu führen, das von der Stammzahlenregisterbehörde im Internet verfügbar gehalten wird.
+(4) Die Stammzahlenregisterbehörde hat Eintragungen, zu denen ihr Änderungen bekannt werden, richtig zu stellen oder inaktiv zu setzen. Ersetzte oder inaktive Eintragungen sind unverzüglich zu löschen, sobald diese für die in diesem Bundesgesetz angeführten Zwecke nicht mehr benötigt werden, spätestens jedoch nach Ablauf von dreißig Jahren.
+(5) Die Stammzahlenregisterbehörde hat auf Verlangen jeder Person einen mit einer Amtssignatur (§ 19 EGovG) versehenen Auszug der aktuellen Daten aus dem Register elektronisch auszustellen. Dazu hat die Stammzahlenregisterbehörde ein Webformular und soweit zweckmäßig eine Schnittstelle zur Verfügung zu stellen. Bei Registerabfragen und auf Auszügen aus dem Register ist die Eintragungsstelle klar ersichtlich zu machen und ein Hinweis aufzunehmen, dass der Eintrag im ERsB nicht konstitutiv ist.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40211848","since":"2018-12-28","amended_by":"BGBl. I Nr. 104/2018"} -->
@@ -352,12 +367,13 @@ Anm. 1: vgl. BGBl. I Nr. 33/2018 vom 30.5.2018
 Anm. 2: gemäß BGBl. II Nr. 340/2023: 5.12.2023)
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40229667","since":"2021-01-01","amended_by":"BGBl. I Nr. 169/2020"} -->
+<!-- {"label":"§ 25","id":"NOR40245824","since":"2023-07-28","amended_by":"BGBl. I Nr. 119/2022"} -->
 
 **Übergangsbestimmung**
 § 25. (1) Die Gerichte und Verwaltungsbehörden, deren Einrichtung in Gesetzgebung Bundessache ist, sind verpflichtet, bis spätestens 1. Jänner 2020 die technischen und organisatorischen Voraussetzungen für einen elektronischen Verkehr mit den Beteiligten gemäß § 1a zu schaffen.
 (2) Ab der Kundmachung des Bundesgesetzes, BGBl. I Nr. 121/2017, dürfen zur Gewährleistung eines sicheren Betriebes für die vollumfängliche Nutzung des E-ID unter Anwendung der dafür erforderlichen Bestimmungen dieses Bundesgesetzes zeitlich, örtlich oder auf bestimmte Personengruppen beschränkte Pilotbetriebe unter Verarbeitung personenbezogener Daten durchgeführt werden, sofern die Betroffenen daran freiwillig mitwirken. Die im Rahmen des Pilotbetriebs verarbeiteten Registrierungsdaten dürfen ab dem gemäß § 24 Abs. 6 festgelegten Zeitpunkt zum Zwecke der Verwaltung und Nutzung des EID gemäß § 4b Abs. 1 und § 18 Abs. 1 weiterverarbeitet werden. Die Verarbeitung dieser Daten zu anderen Zwecken ist nur auf Grund gesetzlicher Anordnung zulässig. Betroffene, die bereits vor dem gemäß § 24 Abs. 6 festgelegten Zeitpunkt im Rahmen eines Pilotbetriebs behördlich unter Anwendung des § 4a registriert wurden, dürfen ihren EID bis zum Ablauf der Gültigkeitsdauer weiterverwenden.
 (3) Sofern die technischen und organisatorischen Voraussetzungen zum Echtbetrieb des E-ID gemäß der Kundmachung nach § 24 Abs. 6 noch nicht vorliegen, ist für bis zum Zeitpunkt der Aufnahme des Echtbetriebes ausgestellte Bürgerkarten die Rechtslage vor Inkrafttreten dieses Bundesgesetzes, BGBl. I Nr. 121/2017, anzuwenden. Der Bundesminister für Inneres ist im Einvernehmen mit dem Bundesminister für Digitalisierung und Wirtschaftsstandort ermächtigt, mit Verordnung für Bürgerkarteninhaber einen vereinfachten Prozess für den Umstieg von der Bürgerkarte auf einen E-ID vorzusehen.
+(4) Die bis zum Inkrafttreten des BGBl. I Nr. 119/2022 für Betroffene im Sinne des § 6 Abs. 3 Z 3 bis 5 verwendete Ordnungsnummer des ERsB ist als GLN weiter zu verwenden. Die zu diesen Betroffenen im ERsB verarbeiteten Daten sind zu diesem Zeitpunkt im Auftrag des jeweiligen Verantwortlichen an die Bundesanstalt „Statistik Österreich“ für Zwecke der Eintragung in das Unternehmensregister gemäß § 6 Abs. 3 Z 3 bis 5 zu übermitteln und aus dem ERsB zu löschen.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40182138","since":"2016-07-01","amended_by":"BGBl. I Nr. 50/2016"} -->
