@@ -423,10 +423,10 @@ Die Ausnahmen von der Angebotspflicht gemäß Z 1 bis 6 gelten sinngemäß auch 
 (8) Sind dem Bieter im Rahmen des Angebots Annahmeerklärungen zugegangen, die mehr als 50 vom Hundert der Beteiligungspapiere umfassen, die Gegenstand des Angebots waren (Abs. 5), so kann ein Antrag auf Überprüfung der Gesetzmäßigkeit des angebotenen Preises (§ 26 Abs. 5) nicht auf eine angebliche Unangemessenheit des Preises gestützt werden.
 
 ## § 27f
-<!-- {"label":"§ 27f","id":"NOR40195755","since":"2018-01-03","amended_by":"BGBl. I Nr. 107/2017"} -->
+<!-- {"label":"§ 27f","id":"NOR40254302","since":"2023-08-01","amended_by":"BGBl. I Nr. 78/2023"} -->
 
 **Angebote bei bestimmten gesellschaftsrechtlichen Maßnahmen**
-§ 27f. (1) Auf Angebote im Sinn der §§ 148 Abs. 2a, 225 Abs. 2a und 240 Abs. 3 AktG, des § 14 Abs. 2a EU-VerschG sowie des § 12 Abs. 3 SpaltG ist § 27e nach Maßgabe der folgenden Absätze anzuwenden.
+§ 27f. (1) Auf Angebote im Sinn der §§ 148 Abs. 2a, 225 Abs. 2a und 240 Abs. 3 AktG, des § 21 Abs. 5 EUUmgrG sowie des § 12 Abs. 3 SpaltG ist § 27e nach Maßgabe der folgenden Absätze anzuwenden.
 (2) Die ihre Satzung ändernde, übertragende oder sich umwandelnde Gesellschaft gilt als Zielgesellschaft.
 (3) Als gemeinsam vorgehende Rechtsträger gelten natürliche oder juristische Personen, die mit dem Bieter auf der Grundlage einer Absprache zusammenarbeiten, um die betreffende gesellschaftsrechtliche Maßnahme (Satzungsänderung, Verschmelzung, Umwandlung oder Spaltung) zu bewirken. § 1 Z 6 zweiter Satz erster Halbsatz gilt sinngemäß.
 (4) Die Angebotsunterlage hat auch die Angabe zu enthalten, dass das Angebot aufgrund der betreffenden gesellschaftsrechtlichen Maßnahme gestellt wird und welche Auswirkungen diese Maßnahme auf die Handelszulassung der Zielgesellschaft haben wird.
