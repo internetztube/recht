@@ -95,12 +95,12 @@ language_status: "official"
 - 2. es sich um Angelegenheiten handelt, für die die Bestimmungen des VII. Teiles des ArbVG gemäß § 257 Abs. 1 in Verbindung mit § 209 ArbVG auch dann gelten, wenn der Sitz der Europäischen Gesellschaft nicht im Inland liegt oder liegen wird.
 
 ## § 5e
-<!-- {"label":"§ 5e","id":"NOR40091869","since":"2007-12-15","amended_by":"BGBl. I Nr. 77/2007"} -->
+<!-- {"label":"§ 5e","id":"NOR40253142","since":"2023-08-01","amended_by":"BGBl. I Nr. 60/2023"} -->
 
-§ 5e. (1) Für Rechtsstreitigkeiten, die sich auf das besondere Verhandlungsgremium oder das besondere Entsendungsgremium sowie auf die Mitbestimmung gemäß den Bestimmungen des VIII. Teiles des ArbVG oder auf gleichartige österreichische Rechtsvorschriften beziehen, ist nur das Gericht örtlich zuständig, in dessen Sprengel die aus der grenzüberschreitenden Verschmelzung hervorgehende Gesellschaft ihren Sitz hat oder haben soll. Für Rechtsstreitigkeiten, die sich auf § 260 Abs. 1 in Verbindung mit § 209 ArbVG beziehen, ist nur das Gericht örtlich zuständig, in dessen Sprengel die beteiligte Gesellschaft ihren Sitz hat oder hatte.
+§ 5e. (1) Für Rechtsstreitigkeiten, die sich auf das besondere Verhandlungsgremium oder das besondere Entsendungsgremium sowie auf die Mitbestimmung gemäß den Bestimmungen des VIII. Teiles des ArbVG in der jeweils geltenden Fassung oder auf gleichartige österreichische Rechtsvorschriften beziehen, ist nur das Gericht örtlich zuständig, in dessen Sprengel die aus der grenzüberschreitenden Verschmelzung, Umwandlung oder Spaltung hervorgehende Gesellschaft ihren Sitz hat oder haben soll. Für Rechtsstreitigkeiten, die sich auf §§ 260, 265 oder 269 in Verbindung mit § 209 ArbVG beziehen, ist nur das Gericht örtlich zuständig, in dessen Sprengel die an dieser Verschmelzung, Umwandlung oder Spaltung beteiligte Gesellschaft ihren Sitz hat oder hatte.
 (2) Die inländische Gerichtsbarkeit für die im Abs. 1 genannten Rechtsstreitigkeiten ist nur dann gegeben, wenn
-- 1. die aus der grenzüberschreitenden Verschmelzung hervorgehende Gesellschaft ihren Sitz im Inland hat oder haben soll oder
-- 2. es sich um Angelegenheiten handelt, für die die Bestimmungen des VIII. Teiles des ArbVG gemäß § 260 Abs. 1 in Verbindung mit § 209 ArbVG auch dann gelten, wenn der Sitz der aus der grenzüberschreitenden Verschmelzung hervorgehenden Gesellschaft nicht im Inland liegt oder liegen wird.
+- 1. die aus der grenzüberschreitenden Verschmelzung, Umwandlung oder Spaltung hervorgehende Gesellschaft ihren Sitz im Inland hat oder haben soll oder
+- 2. es sich um Angelegenheiten handelt, für die die Bestimmungen des VIII. Teiles des ArbVG in der jeweils geltenden Fassung gemäß §§ 260, 265 oder 269 in Verbindung mit § 209 ArbVG auch dann gelten, wenn der Sitz der an der grenzüberschreitenden Verschmelzung, Umwandlung oder Spaltung beteiligten Gesellschaft nicht im Inland liegt oder liegen wird.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR12011266","since":"1987-01-01"} -->
