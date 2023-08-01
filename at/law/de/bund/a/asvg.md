@@ -6250,7 +6250,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 (4) Für Verträge zwischen den Trägern der Unfall- und Pensionsversicherung und den freiberuflich tätigen Ärzten oder den Gruppenpraxen zum Zwecke der Leistungserbringung (§ 338 Abs. 2 erster Satz) gelten unbeschadet der Bestimmungen des § 343b die Abs. 1 und 3 entsprechend.
 
 ## § 342
-<!-- {"label":"§ 342","id":"NOR40211096","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 342","id":"NOR40254574","since":"2023-08-01","amended_by":"BGBl. I Nr. 81/2023"} -->
 
 **Inhalt der Gesamtverträge.**
 § 342. (1) Die Gesamtverträge haben nach Maßgabe der nachfolgenden Bestimmungen insbesondere folgende Gegenstände zu regeln:
@@ -6278,12 +6278,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 - 8. die im Rahmen der Planung der Gesundheitsversorgungsstruktur beschlossenen Qualitätsvorgaben.
 (2b) Hinsichtlich der Honorierung können die Beziehungen der Österreichischen Gesundheitskasse auf regionaler Ebene durch gesamtvertragliche Honorarvereinbarungen geregelt werden, wobei darin auch eine Regelung über den Stellenplan im jeweiligen Bundesland nach Maßgabe der Abs. 1 Z 1, Abs. 1a und 3 erfolgen kann. Die Honorarvereinbarungen sind zwischen der Österreichischen Gesundheitskasse und der örtlich zuständigen Ärztekammer innerhalb der Vorgaben nach Abs. 2 und 2a für das jeweilige Bundesland abzuschließen.
 (2c) Die Kündigung einer gesamtvertraglichen Honorarvereinbarung für ein Bundesland ist nur durch die Österreichische Gesundheitskasse bzw. die jeweilige Landesärztekammer möglich. Eine solche Kündigung bewirkt die Kündigung der gesamtvertraglichen Honorarvereinbarung lediglich für dieses Bundesland. Die Kündigung des bundeseinheitlichen Gesamtvertrags wird hierdurch nicht bewirkt, dieser ist jedoch für die Vertragspartner/innen in diesem Bundesland nicht anwendbar.
-(3) Die Planungsvorgaben des RSG betreffend Primärversorgungseinheiten nach dem Primärversorgungsgesetz sind im Stellenplan wie folgt zu berücksichtigen:
-- 1. Regelt der Stellenplan (Abs. 1 Z 1) die Umsetzung der Planungsvorgaben und wird die Primärversorgungseinheit nach einem Auswahlverfahren nach § 14 Abs. 2 des Primärversorgungsgesetzes dennoch als selbständiges Ambulatorium unter Vertrag genommen, so ist der Stellenplan um die im selbständigen Ambulatorium gebundenen ärztlichen Vollzeitäquivalente jeweils bei Freiwerden einer geeigneten Planstelle zu reduzieren.
-- 2. Regelt der Stellenplan (Abs. 1 Z 1) die Umsetzung der Planungsvorgaben vor Durchführung eines Auswahlverfahrens nach § 14 Abs. 3 des Primärversorgungsgesetzes nicht, so ist der Stellenplan
-  - a) im Falle des Vertragsabschlusses mit einem selbständigen Ambulatorium um die Hälfte der im selbständigen Ambulatorium gebundenen ärztlichen Vollzeitäquivalente
-  - b) im Falle des Vertragsabschlusses mit einem Vertragspartner nach dem Sechsten Teil Abschnitt II 1. Unterabschnitt in vollem Ausmaß der in der Primärversorgungseinheit gebundenen ärztlichen Vollzeitäquivalente
-jeweils bei Freiwerden einer geeigneten Planstelle zu reduzieren.
+(3) Unter Berücksichtigung der Planungsvorgaben des RSG betreffend Primärversorgungseinheiten sind die im Rahmen der Primärversorgungseinheiten gebundenen ärztlichen Vollzeitäquivalente auf den Stellenplan anzurechnen.
 
 ## § 342a
 <!-- {"label":"§ 342a","id":"NOR40211097","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
