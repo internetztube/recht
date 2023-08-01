@@ -20,16 +20,18 @@ language_status: "official"
 (2) Primärversorgungseinheiten nach diesem Bundesgesetz sind sektorenübergreifende Vorhaben im Sinne des Art. 31 der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40210505","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40254155","since":"2023-08-01","amended_by":"BGBl. I Nr. 81/2023"} -->
 
 **Primärversorgungseinheit**
 § 2. (1) Eine Primärversorgungseinheit nach diesem Bundesgesetz ist eine durch verbindliche und strukturierte Zusammenarbeit gemäß dem Versorgungskonzept (§ 6) nach außen, vor allem gegenüber der Bevölkerung im Einzugsgebiet, als Einheit auftretende Erstanlaufstelle im Gesundheitsversorgungssystem und hat als solche Angebote zur Förderung von Gesundheit und Prävention vor Krankheiten und für eine umfassende Behandlung von Akuterkrankungen und chronischen Erkrankungen zur Verfügung zu stellen sowie die für eine gesamtheitliche und kontinuierliche Gesundheitsvorsorge und Krankenversorgung erforderlichen Maßnahmen zu koordinieren.
-(2) Die Primärversorgungseinheit hat jedenfalls aus einem Kernteam, das sich aus Ärztinnen und Ärzten für Allgemeinmedizin und Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege zusammensetzt, zu bestehen. Orts- und bedarfsabhängig sollen Fachärztinnen und Fachärzte für Kinder- und Jugendheilkunde Teil des Kernteams sein.
-(3) Orts- und bedarfsabhängig sind weitere Angehörige von Gesundheits- und Sozialberufen und Einrichtungen, in denen solche Personen beschäftigt werden, von der Primärversorgungseinheit verbindlich und strukturiert einzubinden. Als solche kommen insbesondere Hebammen, Psychologinnen und Psychologen, Psychotherapeutinnen und Psychotherapeuten, Angehörige der Gesundheits- und Krankenpflege, die im Medizinische Assistenzberufe-Gesetz und im Medizinischer Masseur- und Heilmasseurgesetz geregelten Berufe und die gehobenen medizinisch-technischen Dienste in Betracht sowie gegebenenfalls die Kooperation mit öffentlichen Apotheken.
+(2) Die Primärversorgungseinheit hat jedenfalls aus einem Kernteam, das sich aus mindestens zwei Ärztinnen/Ärzten für Allgemeinmedizin und mindestens einem Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege zusammensetzt, zu bestehen. Orts- und bedarfsabhängig soll zusätzlich mindestens eine Fachärztin/ein Facharzt für Kinder- und Jugendheilkunde Teil des ärztlichen Kernteams sein. Abhängig von den Planungsvorgaben im Regionalen Strukturplan Gesundheit (RSG) darf das ärztliche Kernteam auch
+- 1. ausschließlich aus mindestens zwei Fachärztinnen/Fachärzten für Kinder- und Jugendheilkunde oder
+- 2. aus mindestens einer Fachärztin/einem Facharzt für Kinder- und Jugendheilkunde und einer Ärztin/einem Arzt für Allgemeinmedizin bestehen.
+(3) Orts- und bedarfsabhängig sind weitere Angehörige von Gesundheits- und Sozialberufen und Einrichtungen, in denen solche Personen beschäftigt werden, von der Primärversorgungseinheit verbindlich und strukturiert einzubinden. Als solche kommen insbesondere Fachärztinnen und Fachärzte für Frauenheilkunde und Geburtshilfe, Hebammen, Psychologinnen und Psychologen, Psychotherapeutinnen und Psychotherapeuten, Angehörige der Gesundheits- und Krankenpflege, die im Medizinische Assistenzberufe-Gesetz und im Medizinischer Masseur- und Heilmasseurgesetz geregelten Berufe und die gehobenen medizinisch-technischen Dienste in Betracht sowie gegebenenfalls die Kooperation mit öffentlichen Apotheken.
 (4) Eine Primärversorgungseinheit nach diesem Bundesgesetz hat mit eigener Rechtspersönlichkeit ausgestattet zu sein. Sie muss im jeweiligen Regionalen Strukturplan Gesundheit (RSG) abgebildet sein und über einen auf dem Sachleistungsprinzip beruhenden Primärversorgungsvertrag (§ 8) mit den in Betracht kommenden Krankenversicherungsträgern verfügen, wobei jedenfalls die Österreichische Gesundheitskasse Vertragspartner der Primärversorgungseinheit sein muss.
 (5) Eine Primärversorgungseinheit kann entsprechend den örtlichen Verhältnissen an einem Standort oder als Netzwerk an mehreren Standorten eingerichtet sein (Primärversorgungstypus). Sie kann nach Maßgabe der Z 1 und 2 in jeder zulässigen Organisationsform in der jeweils zulässigen Rechtsform geführt werden.
 - 1. Eine an einem Standort eingerichtete Primärversorgungseinheit kann nur in der Organisationsform
-  - a) einer Gruppenpraxis (§ 52a des Ärztegesetzes 1998 (ÄrzteG 1998), BGBl. I Nr. 169/1998) oder
+  - a) einer Gruppenpraxis (§ 52a des Ärztegesetzes 1998 (ÄrzteG 1998), BGBl. I Nr. 169/1998, allenfalls in Verbindung mit § 9 Abs. 1) oder
   - b) eines selbständigen Ambulatoriums (§ 2 Abs. 1 Z 5 des Bundesgesetzes über Krankenanstalten- und Kuranstalten (KAKuG), BGBl. Nr. 1/1957) geführt werden.
 - 2. Wird eine Primärversorgungseinheit als Netzwerk, zB in Form eines Vereins, geführt, so kann diese nur aus freiberuflich tätigen Ärztinnen und Ärzten, Gruppenpraxen sowie anderen nichtärztlichen Angehörigen von Gesundheits- und Sozialberufen oder deren Trägerorganisationen gebildet werden.
 
@@ -47,12 +49,12 @@ language_status: "official"
 (3) Das öffentliche Interesse ist weiters durch die Schaffung zusätzlicher Kooperationsmöglichkeiten begründet, die einen Beitrag zur Attraktiverung der beruflichen Rahmenbedingungen der beteiligten Berufsgruppen leisten.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40195971","since":"2017-08-03"} -->
+<!-- {"label":"§ 4","id":"NOR40254156","since":"2023-08-01","amended_by":"BGBl. I Nr. 81/2023"} -->
 
 **Anforderungen an die Primärversorgungseinheit**
 § 4. Die Primärversorgungseinheit hat mit dem Ziel eines für die Patientinnen und Patienten sowie die Gesundheitsdiensteanbieter/innen optimierten Diagnose- und Behandlungsprozesses jedenfalls folgenden Anforderungen zu entsprechen:
 - 1. wohnortnahe Versorgung, gute verkehrsmäßige Erreichbarkeit,
-- 2. bedarfsgerechte Öffnungszeiten mit ärztlicher Anwesenheit jedenfalls von Montag bis Freitag, einschließlich der Tagesrandzeiten,
+- 2. bedarfsgerechte Öffnungszeiten mit ärztlicher Anwesenheit jedenfalls von Montag bis Freitag, einschließlich der Tagesrandzeiten, abhängig von den regionalen Gegebenheiten ist auch die Akutversorgung an Wochenenden und Feiertagen anzustreben,
 - 3. Organisation der Erreichbarkeit für Akutfälle außerhalb der Öffnungszeiten in Absprache und Zusammenarbeit mit anderen Gesundheitseinrichtungen und gegebenenfalls unter Einbindung von Bereitschaftsdiensten,
 - 4. Einbindung von vorhandenen telemedizinischen, telefon- und internetbasierten Diensten in das Erreichbarkeitskonzept,
 - 5. Gewährleistung von Hausbesuchen,
@@ -66,7 +68,7 @@ insbesondere durch Zusammenarbeit mit anderen Versorgungsbereichen
 - 9. Teilnahme an nationalen Vorsorge- und Screeningprogrammen und an integrierten Versorgungsprogrammen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40195972","since":"2017-08-03"} -->
+<!-- {"label":"§ 5","id":"NOR40254157","since":"2023-08-01","amended_by":"BGBl. I Nr. 81/2023"} -->
 
 **Leistungsumfang der Primärversorgungseinheit**
 § 5. (1) Durch die Primärversorgungseinheit ist im Sinne des § 2 Abs. 1 bis 3 eine breite diagnostische, therapeutische und pflegerische Kompetenz mit (Zusatz-)Kompetenzen insbesondere für
@@ -77,15 +79,18 @@ insbesondere durch Zusammenarbeit mit anderen Versorgungsbereichen
 - 5. das Arzneimittelmanagement und
 - 6. die Gesundheitsförderung und Prävention
 abzudecken.
-(2) Eine Primärversorgungseinheit hat in ihrer Zusammensetzung jedenfalls folgenden Leistungsumfang zu gewährleisten:
+(2) Abs. 1 gilt für Primärversorgungseinheiten nach § 2 Abs. 2 Z 1 und 2 mit der Maßgabe, dass
+- 1. eine altersgerechte Information und Anleitung der Patientinnen und Patienten sowie eine begleitende Beratung der Personen, die mit der gesetzlichen Vertretung im Bereich der Pflege und Erziehung betraut sind, zu erfolgen hat, und
+- 2. Abs. 1 Z 2 nicht anwendbar ist.
+(3) Eine Primärversorgungseinheit hat in ihrer Zusammensetzung jedenfalls folgenden Leistungsumfang zu gewährleisten:
 - 1. abhängig vom Schweregrad der Erkrankung möglichst abschließende Akutbehandlung und
 - 2. Langzeittherapien bei chronischen Erkrankungen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40195973","since":"2017-08-03"} -->
+<!-- {"label":"§ 6","id":"NOR40254158","since":"2023-08-01","amended_by":"BGBl. I Nr. 81/2023"} -->
 
 **Versorgungskonzept**
-§ 6. (1) Zur Sicherstellung der in § 4 enthaltenen Anforderungen und des in § 5 enthaltenen Leistungsumfangs hat die Primärversorgungseinheit im Hinblick auf die Versorgung der Bevölkerung im Einzugsgebiet über ein Versorgungskonzept zu verfügen. Dieses hat hinsichtlich der Leistungen und der Organisation der Primärversorgungseinheit insbesondere Folgendes zu regeln:
+§ 6. (1) Zur Sicherstellung der in § 4 enthaltenen Anforderungen und des in § 5 enthaltenen Leistungsumfangs hat die Primärversorgungseinheit im Hinblick auf die Versorgung der Bevölkerung bzw. im Fall einer Primärversorgungseinheit für Kinder und Jugendliche im Hinblick auf die Versorgung der Kinder und Jugendlichen im Einzugsgebiet über ein Versorgungskonzept zu verfügen. Dieses hat hinsichtlich der Leistungen und der Organisation der Primärversorgungseinheit insbesondere Folgendes zu regeln:
 - 1. Betreffend Leistungen:
   - a) Versorgungsziele des Primärversorgungsteams,
   - b) Beschreibung des verbindlich zu erbringenden Leistungsspektrums,
@@ -108,7 +113,7 @@ abzudecken.
 - 4. „Primärversorgungs-Sondervertrag“ den Vertrag nach § 342c Abs. 13 ASVG, der für den Fall, dass ein Primärversorgungs-Gesamtvertrag nicht zustande kommt oder danach ein vertragsloser Zustand eintritt, die Beziehungen der Träger der Krankenversicherung zu Primärversorgungseinheiten, sofern diese nicht in der Organisationsform von selbständigen Ambulatorien (§ 2 Abs. 1 Z 5 KAKuG) betrieben werden, regelt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40195975","since":"2017-08-03"} -->
+<!-- {"label":"§ 8","id":"NOR40254159","since":"2023-08-01","amended_by":"BGBl. I Nr. 81/2023"} -->
 
 **Verträge mit der Primärversorgungseinheit**
 § 8. (1) Die Beziehungen der Träger der Sozialversicherung zu einer Primärversorgungseinheit werden durch einen Primärversorgungsvertrag geregelt. In diesem Primärversorgungsvertrag werden die Festlegungen des RSG (§ 21 des Gesundheits-Zielsteuerungsgesetzes) umgesetzt, wobei hiebei allenfalls die Aufgaben der Primärversorgungseinheit nach Abs. 7 zu berücksichtigen sind. Wird die Primärversorgungseinheit
@@ -123,7 +128,7 @@ abzudecken.
 - 2. weitere im Zusammenhang mit der Erbringung der ärztlichen Hilfe stehende geltende Gesamtverträge wie zB der ecard-Gesamtvertrag, der Mutter-Kind-Pass-Gesamtvertrag oder der Vorsorgeuntersuchungsgesamtvertrag und
 - 3. hinsichtlich der durch nichtärztliche Gesundheitsberufe zu erbringenden Leistungen die Spezifizierung dieser Leistungen samt deren Abgeltung; die Abgeltung aber nur insoweit, als diese nicht in einer Pauschale nach § 342b Abs. 3 und 4 ASVG enthalten oder von Z 1 umfasst ist. Die Abgeltung hat sich an zum Zeitpunkt des Vertragsabschlusses bestehenden Tarifen zu orientieren.
 Ist kein Gesamtvertrag nach § 342b ASVG anwendbar, so ist hinsichtlich der ärztlichen Hilfe (Z 1) ein nach § 342c Abs. 13 ASVG abgeschlossener Primärversorgungs-Sondervertrag Inhalt des Primärversorgungsvertrags.
-(4) Inhalt des Primärversorgungsvertrags für Primärversorgungseinheiten, die in der Betriebsform von selbständigen Ambulatorien (§ 2 Abs. 1 Z 5 KAKuG) geführt werden, sind das auf Kosten der Sozialversicherung zu erbringende Leistungsspektrum und die wechselseitigen Rechte und Pflichten einschließlich der Zusammenarbeit mit dem chef- und kontrollärztlichen Dienst der Sozialversicherungsträger unter Zugrundelegung des Erstattungskodex (§ 31 Abs. 3 Z 12 ASVG) und der Richtlinien nach § 31 Abs. 5 Z 10 und 13 ASVG.
+(4) Inhalt des Primärversorgungsvertrags für Primärversorgungseinheiten, die in der Betriebsform von selbständigen Ambulatorien (§ 2 Abs. 1 Z 5 KAKuG) geführt werden, sind das auf Kosten der Sozialversicherung zu erbringende Leistungsspektrum und die wechselseitigen Rechte und Pflichten einschließlich der Zusammenarbeit mit dem chef- und kontrollärztlichen Dienst der Sozialversicherungsträger unter Zugrundelegung des Erstattungskodex (§ 30b Abs. 1 Z 4 ASVG) und der Richtlinien nach § 30a Abs. 1 Z 9 und 12 ASVG.
 (5) Die Primärversorgungseinheit muss auch im Fall des § 2 Abs. 5 Z 2 über einen Primärversorgungsvertrag verfügen, der die Regelungen nach den Abs. 1 bis 3 beinhaltet. Soweit es sich nicht um eine Gruppenpraxis mit dislozierten Standorten handelt, können die an dieser Primärversorgungseinheit teilnehmenden freiberuflich tätigen Ärztinnen und Ärzte hinsichtlich der ärztlichen Leistungen mit den Krankenversicherungsträgern jeweils aufeinander abgestimmte Primärversorgungs-Einzelverträge entsprechend dem Inhalt des Primärversorgungs-Gesamtvertrags einschließlich der jeweiligen gesamtvertraglichen Honorarvereinbarung nach § 342b Abs. 4 ASVG abschließen. Die Primärversorgungs-Einzelverträge sind integrativer Bestandteil des Primärversorgungsvertrags und vom Bestehen des Primärversorgungsvertrags abhängig. Ist kein Gesamtvertrag nach § 342b ASVG anwendbar, so ist hinsichtlich der ärztlichen Hilfe (Abs. 3 Z 1) ein nach § 342c Abs. 13 ASVG abgeschlossener Primärversorgungs-Sondervertrag Inhalt des Primärversorgungsvertrags.
 (6) Der Abschluss, das Erlöschen, die Auflösung sowie die Kündigung des Primärversorgungsvertrags bzw. des Primärversorgungs-Einzelvertrags von Primärversorgungseinheiten, die in den Betriebsformen nach Abs. 1 Z 1 und Z 3 geführt werden, richtet sich nach § 342c ASVG.
 (7) Einer Primärversorgungseinheit können mit ihrer Zustimmung von dem für die Vollzugsbehörden zuständigen Rechtsträger auch
@@ -132,24 +137,42 @@ Ist kein Gesamtvertrag nach § 342b ASVG anwendbar, so ist hinsichtlich der ärz
 übertragen werden. Diesfalls hat die Kosten ausschließlich der für die Vollzugsbehörden organisatorisch zuständige Rechtsträger zu tragen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40215261","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 9","id":"NOR40254160","since":"2023-08-01","amended_by":"BGBl. I Nr. 81/2023"} -->
 
 **Primärversorgungseinheiten in Form von Gruppenpraxen**
-§ 9. (1) § 52a Abs. 4 ÄrzteG 1998 ist mit der Maßgabe anzuwenden, dass die Anzahl der Standorte die Anzahl der an der Gruppenpraxis beteiligten Gesellschafterinnen und Gesellschafter überschreiten darf, sofern eine wesentliche Verbesserung des Versorgungsangebots im Einzugsgebiet im Sinne der Kriterien des § 52c Abs. 2 ÄrzteG 1998 erreicht werden kann.
+§ 9. (1) § 52a Abs. 4 ÄrzteG 1998 ist mit der Maßgabe anzuwenden, dass die Anzahl der Standorte die Anzahl der an der Gruppenpraxis beteiligten ärztlichen Gesellschafterinnen und Gesellschafter überschreiten darf, sofern eine wesentliche Verbesserung des Versorgungsangebots im Einzugsgebiet im Sinne der Kriterien des § 52c Abs. 2 ÄrzteG 1998 erreicht werden kann.
+(1a) Gesellschafterinnen und Gesellschafter einer Primärversorgungseinheit in Form einer Gruppenpraxis können unter den Voraussetzungen des Abs. 1c auch Angehörige anderer gesetzlich geregelter Gesundheitsberufe sein (multiprofessionelle Gruppenpraxis). Die ärztegesetzlichen Bestimmungen über Gruppenpraxen sind unter Berücksichtigung der besonderen Regelungen gemäß Abs. 1c anzuwenden.
+(1b) (Grundsatzbestimmung) Multiprofessionelle Gruppenpraxen gelten nicht als Krankenanstalten in der Betriebsform eines selbständigen Ambulatoriums gemäß § 2 Abs. 1 Z 5 KAKuG, sofern hinsichtlich der Anstellung von Angehörigen anderer gesetzlich geregelter Gesundheitsberufe § 52a Abs. 3 Z 8 ÄrzteG 1998 eingehalten wird.
+(1c) Die Einrichtung und der Betrieb einer Primärversorgungseinheit als multiprofessionelle Gruppenpraxis ist unter folgenden Voraussetzungen zulässig:
+- 1. Abweichend von § 52a Abs. 1 Z 1 ÄrzteG 1998 darf eine multiprofessionelle Gruppenpraxis nur in der Rechtsform einer Gesellschaft mit beschränkter Haftung betrieben werden.
+- 2. § 52a Abs. 2 zweiter Satz ÄrzteG 1998 gilt nur für ärztliche Gesellschafterinnen und Gesellschafter.
+- 3. Abweichend von § 52a Abs. 3 Z 1 ÄrzteG 1998 dürfen Gesellschafterinnen und Gesellschafter einer multiprofessionellen Gruppenpraxis auch Angehörige anderer gesetzlich geregelter Gesundheitsberufe sein, sofern sie
+  - a) zur freiberuflichen Berufsausübung berechtigt sind und
+  - b) in der Primärversorgungseinheit im Kernteam (§ 2 Abs. 2) oder gemäß § 2 Abs. 3 hauptberuflich tätig sind.
+- 4. Den ärztlichen Gesellschafterinnen und Gesellschaftern muss die Mehrheit (mehr als 50 %) am Kapital der Gesellschaft und bei der Willensbildung ein bestimmender Einfluss zukommen.
+- 5. Abweichend von § 52a Abs. 3 Z 4 ÄrzteG 1998 ergibt sich die Berufsbefugnis der multiprofessionellen Gruppenpraxis aus den Berufsberechtigungen der an der multiprofessionellen Gruppenpraxis als Gesellschafterinnen und Gesellschafter beteiligten
+  - a) Ärztinnen und Ärzten sowie
+  - b) Angehörigen anderer gesetzlich geregelter Gesundheitsberufe.
+- 6. Abweichend von § 52a Abs. 3 Z 5 lit. a ÄrzteG 1998 muss die Tätigkeit der multiprofessionellen Gruppenpraxis auf die Ausübung von
+  - a) Tätigkeiten im Rahmen der Berufsbefugnis der multiprofessionellen Gruppenpraxis (Z 5) einschließlich Hilfstätigkeiten und
+  - b) mit der Berufsbefugnis der multiprofessionellen Gruppenpraxis im direkten Zusammenhang stehenden Tätigkeiten von angestellten Angehörigen anderer Gesundheitsberufe beschränkt sein.
+- 7. § 52a Abs. 5 dritter Satz ÄrzteG 1998 gilt sinngemäß auch für Gesellschafterinnen und Gesellschafter, die Angehörige anderer gesetzlich geregelter Gesundheitsberufe sind.
+- 8. § 52a Abs. 6 erster Satz ÄrzteG 1998 gilt nur für ärztliche Gesellschafterinnen und Gesellschafter.
+- 9. Die multiprofessionelle Gruppenpraxis muss über eine Berufshaftpflichtversicherung im Ausmaß des § 52d Abs. 2 ÄrzteG 1998 zur Deckung sämtlicher aus ihrer Tätigkeit entstehender Schadenersatzansprüche verfügen. § 52d Abs. 3 erster ÄrzteG 1998 gilt sinngemäß auch für Gesellschafterinnen und Gesellschafter, die Angehörige anderer gesetzlich geregelter Gesundheitsberufe sind.
 (2) Abweichend von § 52b ÄrzteG 1998 setzt die Gründung einer Primärversorgungseinheit in Form einer Gruppenpraxis voraus, dass
 - 1. die Primärversorgungseinheit im RSG abgebildet ist,
-- 2. – als Ergebnis eines Verfahrens nach § 14 – eine vorvertragliche Zusage der Österreichischen Gesundheitskasse zum Abschluss eines Primärversorgungsvertrags (§ 8) vorliegt und
+- 2. – als Ergebnis eines Verfahrens nach den §§ 14 oder 14a – eine vorvertragliche Zusage der Österreichischen Gesundheitskasse zum Abschluss eines Primärversorgungsvertrags (§ 8) vorliegt und
 - 3. die Eintragung ins Firmenbuch erfolgt ist.
 Außer in den Fällen des § 52b Abs. 1 Z 2 lit. a ÄrzteG 1998 darf die Gruppenpraxis ihre ärztliche Tätigkeit erst nach bescheidmäßiger Feststellung durch den Landeshauptmann, dass die Voraussetzungen der Z 1 bis 3 erfüllt sind und der anschließenden Eintragung in die Ärzteliste aufnehmen.
 (3) § 52c ÄrzteG 1998 ist nicht anzuwenden.
 (4) Wird eine Primärversorgungseinheit in der Form eines selbständigen Ambulatoriums geführt, so begründet dessen ärztliche Leitung einen Berufssitz gemäß § 45 ÄrzteG 1998.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40215262","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 10","id":"NOR40254161","since":"2023-08-01","amended_by":"BGBl. I Nr. 81/2023"} -->
 
 **Primärversorgungseinheiten in Form von selbständigen Ambulatorien**
 § 10. (Grundsatzbestimmung) Für Primärversorgungseinheiten in Form von selbständigen Ambulatorien gilt Folgendes:
-- 1. Abweichend von § 3a Abs. 2 Z 1 und Abs. 3, 5 und 7 KAKuG ist die Errichtungsbewilligung für eine Primärversorgungseinheit in Form eines selbständigen Ambulatoriums nur dann zu erteilen, wenn eine Primärversorgungseinheit im RSG abgebildet ist und – als Ergebnis eines Verfahrens nach § 14 – eine vorvertragliche Zusage der Österreichischen Gesundheitskasse zum Abschluss eines Primärversorgungsvertrags (§ 8) vorliegt.
+- 1. Abweichend von § 3a Abs. 2 Z 1 und Abs. 3, 5 und 7 KAKuG ist die Errichtungsbewilligung für eine Primärversorgungseinheit in Form eines selbständigen Ambulatoriums nur dann zu erteilen, wenn eine Primärversorgungseinheit im RSG abgebildet ist und – als Ergebnis eines Verfahrens nach §§ 14 oder 14a – eine vorvertragliche Zusage der Österreichischen Gesundheitskasse zum Abschluss eines Primärversorgungsvertrags (§ 8) vorliegt. Die Bedarfsprüfung nach § 3a Abs. 2 Z 1 in Verbindung mit Abs. 3 KAKuG entfällt.
 - 2. Eine Bewilligung zum Betrieb einer Primärversorgungseinheit in Form eines selbständigen Ambulatoriums ist zu erteilen, wenn die Voraussetzungen des § 3b Abs. 1 oder 2 KAKuG erfüllt sind. § 6 KAKuG ist nicht anzuwenden.
 - 3. Für eine Primärversorgungseinheit in Form eines selbständigen Ambulatoriums entfällt die Verpflichtung zur Einrichtung einer Arzneimittelkommission nach § 40 Abs. 1 lit. c in Verbindung mit § 19a KAKuG.
 - 4. In einer Primärversorgungseinheit ist die ärztliche Leiterin/der ärztliche Leiter nach § 7 KAKuG hauptberuflich zur persönlichen Berufsausübung verpflichtet. Gesellschafterinnen und Gesellschafter von Primärversorgungseinheiten in Form von selbständigen Ambulatorien dürfen nur gemeinnützige Anbieter gesundheitlicher oder sozialer Dienste, gesetzliche Krankenversicherungsträger, Gebietskörperschaften bzw. von Gebietskörperschaften eingerichtete Körperschaften und Fonds sein.
@@ -181,21 +204,38 @@ Außer in den Fällen des § 52b Abs. 1 Z 2 lit. a ÄrzteG 1998 darf die Gruppen
 (5) Der Ausschluss oder eine zeitliche Begrenzung der Nachhaftung des Versicherers ist unzulässig. Die/Der geschädigte Dritte kann den ihr/ihm zustehenden Schadenersatzanspruch im Rahmen des betreffenden Versicherungsvertrags auch gegen den Versicherer geltend machen. Der Versicherer und die/der ersatzpflichtige Versicherte haften als Gesamtschuldner/innen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40210506","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 14","id":"NOR40254162","since":"2023-08-01","amended_by":"BGBl. I Nr. 81/2023"} -->
 
 **Auswahlverfahren für Primärversorgungseinheiten**
 § 14. (1) Die Auswahl zur Invertragnahme der Primärversorgungseinheit hat unabhängig von deren Organisationsform nach § 2 Abs. 5 nach gleichen objektiven, nicht-diskriminierenden und nachvollziehbaren Kriterien zu erfolgen.
 (2) Die Planungsvorgaben des RSG (§ 21 Gesundheits-Zielsteuerungsgesetz) sollen durch die Gesamtvertragsparteien im Verhandlungsweg im Stellenplan nach § 342 Abs. 1 Z 1 in Verbindung mit § 342 Abs. 1a ASVG konkretisiert werden, wobei für die Wahrung der in Abs. 3 vorgesehenen Frist von sechs Monaten die Einigung zwischen der Österreichischen Gesundheitskasse und der jeweiligen Landesärztekammer maßgeblich ist. In diesem Fall ist wie folgt vorzugehen:
-- 1. Die Österreichische Gesundheitskasse hat in Abstimmung mit den anderen Krankenversicherungsträgern ihre Vertragsärztinnen und Vertragsärzte sowie ihre Vertrags-Gruppenpraxen für Allgemeinmedizin, deren Planstellen im Stellenplan (§ 342 Abs. 1a ASVG) für die konkrete Primärversorgungseinheit vorgesehen sind, einzuladen. Abhängig von den Planungsvorgaben sind im Zuge dieser Einladung erforderlichenfalls weitere berufsberechtigte Ärztinnen und Ärzte für Allgemeinmedizin und gegebenenfalls Fachärztinnen und Fachärzte für Kinder- und Jugendheilkunde zur Bewerbung um einen Primärversorgungsvertrag einzuladen.
-- 2. Liegen nach einem Zeitraum von sechs Monaten ab der Einladung keine geeigneten Bewerbungen vor, so hat diese Einladung zur Bewerbung für die Primärversorgungseinheit über diesen Personenkreis hinaus zu erfolgen.
+- 1. Die Österreichische Gesundheitskasse hat in Abstimmung mit den anderen Krankenversicherungsträgern zur Bewerbung einzuladen. Es sind zunächst die eingelangten Bewerbungen von Vertragsärztinnen und Vertragsärzten sowie Vertrags-Gruppenpraxen für Allgemeinmedizin bzw. für Kinder- und Jugendheilkunde, deren Planstellen im Stellenplan (§ 342 Abs. 1a ASVG) für die konkrete Primärversorgungseinheit vorgesehen sind, zu bewerten. Diese Bewerbungen können durch weitere berufsberechtigte Ärztinnen und Ärzte für Allgemeinmedizin und gegebenenfalls Fachärztinnen und Fachärzte für Kinder- und Jugendheilkunde ergänzt werden.
+- 2. Liegen keine geeigneten Bewerbungen im Sinne der Z 1 vor, mit denen die im RSG und in der Einladung festgelegten Planungsvorgaben und der damit verbundene Versorgungsauftrag im Hinblick auf die Versorgungssicherheit erfüllt werden können, so sind für die Bewertung die eingereichten Bewerbungen aller anderen Bewerbergruppen heranzuziehen.
 Die Einladung hat jedenfalls den Vorgaben des RSG, im Hinblick auf das erforderliche Leistungsangebot und den vorgesehenen Planungszeitraum sowie die Konkretisierung aus den Anforderungen nach den §§ 4 bis 6 und § 342c ASVG, zu folgen. Die Einladungen sind öffentlich – jedenfalls auf der Website der Österreichischen Gesundheitskasse – kundzumachen.
-(3) Soweit eine Einigung über die Umsetzung der Planungsvorgaben im Stellenplan nicht innerhalb von sechs Monaten nach Abbildung im RSG (§ 21 Abs. 8 Gesundheits-Zielsteuerungsgesetz) erfolgt, ist Abs. 2 Z 1 mit der Maßgabe anzuwenden, dass zunächst die Vertragsärztinnen und Vertragsärzte sowie Vertrags-Gruppenpraxen für Allgemeinmedizin in der im RSG ausgewiesenen Versorgungsregion einzuladen sind. Für den Fall, dass nach vier Monaten innerhalb der sechs-monatigen Frist keine Einigung abzusehen ist, so sind den Verhandlungen die Österreichische Ärztekammer und der Dachverband beizuziehen.
-(4) Die Bewertung der eingelangten Bewerbungen erfolgt durch die Österreichische Gesundheitskasse in Abstimmung mit den anderen Krankenversicherungsträgern, im Fall des Abs. 2 Z 1 im Einvernehmen mit der jeweils zuständigen Landesärztekammer. Bewerbungen, die zur Erreichung der Planungsvorgaben ein Übergangskonzept vorsehen, sind von der Auswahl nicht ausgeschlossen.
+(3) Soweit eine Einigung über die Umsetzung der Planungsvorgaben im Stellenplan nicht innerhalb von sechs Monaten nach Abbildung im RSG (§ 21 Abs. 8 Gesundheits-Zielsteuerungsgesetz) erfolgt, ist ebenfalls nach Abs. 2 vorzugehen. Abweichend davon ist Abs. 2 Z 1 erster Satz mit der Maßgabe anzuwenden, dass zunächst die Bewerbungen von Vertragsärztinnen und Vertragsärzten für Allgemeinmedizin und für Kinder- und Jugendheilkunde in der im RSG ausgewiesenen Versorgungsregion zu bewerten sind. Für den Fall, dass nach vier Monaten innerhalb der sechs-monatigen Frist keine Einigung abzusehen ist, so sind den Verhandlungen die Österreichische Ärztekammer und der Dachverband beizuziehen.
+(4) Die Bewertung der eingelangten Bewerbungen erfolgt durch die Österreichische Gesundheitskasse in Abstimmung mit den anderen Krankenversicherungsträgern, im Fall des Abs. 2 Z 1 im Einvernehmen mit der jeweils zuständigen Landesärztekammer. Bewerbungen, die zur Erreichung der Planungsvorgaben ein auf höchstens fünf Jahre befristetes Übergangskonzept vorsehen, sind von der Auswahl nicht ausgeschlossen.
 (5) Die Auswahl hat an Hand der auf Grundlage der Planungsfeststellungen des RSG erstellten Einladung zu erfolgen. Bei der Auswahl sind insbesondere
 - 1. das Versorgungskonzept nach § 6,
 - 2. die in der Reihungskriterien-Verordnung bzw. in den darauf beruhenden Reihungs-Richtlinien festgelegten Kriterien sowie
 - 3. im Fall des Abs. 2 Z 2 die verpflichtend einzuholende Stellungnahme der jeweiligen Landesärztekammer und der örtlich zuständigen gesetzlichen Vertretung der Privatkrankenanstalten
 heranzuziehen. Bei der Auswahl ist sicher zu stellen, dass durch den Vertragsabschluss die Vielfalt der Anbieter/innen gewahrt bleibt und in der Versorgungsregion keine die Versorgungssituation beherrschenden Eigentümerstrukturen entstehen. In der Einladung ist das für die Gesamtbeurteilung der Bewerbungen maßgebliche Bewertungsschema darzustellen.
+(6) Über das Ergebnis (die Reihung der Bewerbungen) sind alle Bewerberinnen und Bewerber nachweislich in Kenntnis zu setzen.
+
+## § 14a
+<!-- {"label":"§ 14a","id":"NOR40254164","since":"2023-08-01","amended_by":"BGBl. I Nr. 81/2023"} -->
+
+**Verkürztes Auswahlverfahren**
+§ 14a. (1) Sind zumindest zwei Planstellen für die in § 2 Abs. 2 vorgesehenen ärztlichen Fachgebiete innerhalb einer Versorgungsregion im Sinne des Österreichischen Strukturplans Gesundheit (ÖSG) zur gleichen Zeit mindestens ein halbes Jahr unbesetzt, so hat die Österreichische Gesundheitskasse die jeweilige Landes-Zielsteuerungskommission über diesen Umstand in Kenntnis zu setzen. Abweichend von § 14 ist das Auswahlverfahren einer Primärversorgungseinheit in einem solchen Fall nach den folgenden Absätzen durchzuführen.
+(2) Die Österreichische Gesundheitskasse hat in Abstimmung mit den anderen Krankenversicherungsträgern innerhalb von zwei Monaten nach Beschluss der Landes-Zielsteuerungskommission über die Errichtung einer Primärversorgungseinheit gemäß § 21 Abs. 8 GZG zur Bewerbung einzuladen. Die Einladung hat jedenfalls den Festlegungen im Beschluss der Landes-Zielsteuerungskommission, im Hinblick auf das erforderliche Leistungsangebot und den vorgesehenen Planungszeitraum sowie die Konkretisierung aus den Anforderungen nach den §§ 4 bis 6 und § 342c ASVG, zu folgen. Die Einladungen sind öffentlich – jedenfalls auf der Website der Österreichischen Gesundheitskasse – kundzumachen.
+(3) Die Bewertung der eingelangten Bewerbungen erfolgt durch die Österreichische Gesundheitskasse in Abstimmung mit den anderen Krankenversicherungsträgern. Bewerbungen, die zur Erreichung der Planungsvorgaben ein auf höchstens fünf Jahre befristetes Übergangskonzept vorsehen, sind von der Auswahl nicht ausgeschlossen.
+(4) Die Auswahl hat an Hand der auf Grundlage des Beschlusses der Landes-Zielsteuerungskommission erstellten Einladung zu erfolgen. Bei der Auswahl ist wie folgt vorzugehen:
+- 1. Es sind zunächst die Bewerbungen von Vertragspartnerinnen und Vertragspartnern für Allgemeinmedizin und für Kinder- und Jugendheilkunde sowie von Wahlärztinnen und Wahlärzten (Wahl-Gruppenpraxen) dieser Fachgebiete in der im RSG ausgewiesenen Versorgungsregion zu bewerten. Diese Bewerbungen können durch weitere berufsberechtigte Ärztinnen und Ärzte für Allgemeinmedizin und gegebenenfalls Fachärztinnen und Fachärzte für Kinder- und Jugendheilkunde ergänzt werden.
+- 2. Liegen keine geeignete Bewerbungen im Sinne der Z 1 vor, mit denen die im RSG und in der Einladung festgelegten Planungsvorgaben und der damit verbundene Versorgungsauftrag im Hinblick auf die Versorgungssicherheit erfüllt werden können, so sind für die Bewertung die eingereichten Bewerbungen aller anderen Bewerbergruppen heranzuziehen.
+(5) Bei der Auswahl sind insbesondere
+- 1. das Versorgungskonzept nach § 6,
+- 2. die in der Reihungskriterien-Verordnung bzw. in den darauf beruhenden Reihungs-Richtlinien festgelegten Kriterien sowie
+- 3. die spätestens vier Wochen vor der geplanten Auswahl verpflichtend einzuholenden Stellungnahmen der jeweiligen Landesärztekammer und der örtlich zuständigen gesetzlichen Vertretung der Privatkrankenanstalten heranzuziehen.
+Bei der Auswahl ist sicher zu stellen, dass durch den Vertragsabschluss die Vielfalt der Anbieterinnen und Anbieter gewahrt bleibt und in der Versorgungsregion keine die Versorgungssituation beherrschenden Eigentümerstrukturen entstehen. In der Einladung ist das für die Gesamtbeurteilung der Bewerbungen maßgebliche Bewertungsschema darzustellen.
 (6) Über das Ergebnis (die Reihung der Bewerbungen) sind alle Bewerberinnen und Bewerber nachweislich in Kenntnis zu setzen.
 
 ## § 15
