@@ -926,7 +926,7 @@ Zu den in den Z 1 und 2 genannten Geschäften kann die Satzung oder der Aufsicht
 (7) Die Aufsichtsratsmitglieder können ihre Obliegenheiten nicht durch andere ausüben lassen. Die Satzung kann aber zulassen, daß ein Aufsichtsratsmitglied ein anderes schriftlich mit seiner Vertretung bei einer einzelnen Sitzung betraut; ein so vertretenes Mitglied ist bei der Feststellung der Beschlußfähigkeit einer Sitzung (§ 92 Abs. 5) nicht mitzuzählen. Das Recht, den Vorsitz zu führen, kann nicht übertragen werden.
 
 ## § 95a
-<!-- {"label":"§ 95a","id":"NOR40216767","since":"2019-06-10","amended_by":"BGBl. I Nr. 63/2019"} -->
+<!-- {"label":"§ 95a","id":"NOR40254306","since":"2023-08-01","amended_by":"BGBl. I Nr. 78/2023"} -->
 
 **Geschäfte mit nahestehenden Unternehmen und Personen**
 § 95a. (1) In einer börsenotierten Gesellschaft bedarf ein wesentliches Geschäft mit nahestehenden Unternehmen oder Personen (nahestehenden Rechtsträgern) der Zustimmung des Aufsichtsrats (Abs. 4) sowie gegebenenfalls der öffentlichen Bekanntmachung (Abs. 5), sofern es sich nicht um einen der nach Abs. 6 oder 7 ausgenommenen Fälle handelt.
@@ -940,7 +940,7 @@ Zu den in den Z 1 und 2 genannten Geschäften kann die Satzung oder der Aufsicht
   - a) und einem inländischen Tochterunternehmen;
   - b) und einem ausländischen Tochterunternehmen, sofern es sich um ein hundertprozentiges Tochterunternehmen oder um ein Tochterunternehmen handelt, an dem kein anderer der Gesellschaft nahestehender Rechtsträger beteiligt ist;
   - c) und einem ausländischen Tochterunternehmen, an dem ein anderer der Gesellschaft nahestehender Rechtsträger beteiligt ist, sofern im ausländischen Recht Vorschriften zum angemessenen Schutz der Interessen der Gesellschaft, des Tochterunternehmens und ihrer Aktionäre, die keine nahestehenden Rechtsträger sind, bei derartigen Geschäften vorgesehen sind;
-- 2. Geschäfte, die einer Zustimmung oder Ermächtigung der Hauptversammlung bedürfen, insbesondere nach diesem Bundesgesetz, nach dem EU-Verschmelzungsgesetz, nach dem Gesellschafterausschlussgesetz, nach dem SE-Gesetz, nach dem Spaltungsgesetz, nach dem Übernahmegesetz oder nach dem Umwandlungsgesetz;
+- 2. Geschäfte, die einer Zustimmung oder Ermächtigung der Hauptversammlung bedürfen, insbesondere nach diesem Bundesgesetz, nach dem EUUmgründungsgesetz, nach dem Gesellschafterausschlussgesetz, nach dem SE-Gesetz, nach dem Spaltungsgesetz, nach dem Übernahmegesetz oder nach dem Umwandlungsgesetz;
 - 3. Geschäfte betreffend die Vergütung der Mitglieder des Vorstands oder des Aufsichtsrats, die entsprechend der Vergütungspolitik der Gesellschaft (§§ 78a, 78b und 98a) gewährt oder geschuldet werden;
 - 4. Geschäfte von CRR-Kreditinstituten gemäß § 1a Abs. 1 Z 1 BWG auf der Grundlage von Maßnahmen der zuständigen Aufsichts- oder Abwicklungsbehörde, welche dem Schutz der Stabilität des CRR-Kreditinstituts dienen;
 - 5. Geschäfte, die allen Aktionären unter den gleichen Bedingungen angeboten werden und bei denen die Gleichbehandlung aller Aktionäre und der Schutz der Interessen der Gesellschaft gewährleistet sind.
