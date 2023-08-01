@@ -81,14 +81,14 @@ bei eingetragenen Personengesellschaften außerdem:
 - 7. der Tag der Einreichung des Jahres- und Konzernabschlusses sowie deren Abschlußstichtag, falls die Einreichung des Jahresabschlusses oder des Konzernabschlusses vorgeschrieben ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40161269","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
+<!-- {"label":"§ 5","id":"NOR40254295","since":"2023-08-01","amended_by":"BGBl. I Nr. 78/2023"} -->
 
 § 5. Bei Aktiengesellschaften und Gesellschaften mit beschränkter Haftung sind ferner einzutragen:
 - 1. Name und Geburtsdatum des Vorsitzenden seiner Stellvertreter und der übrigen Mitglieder des Aufsichtsrats;
 - 2. die Höhe des Grund- oder Stammkapitals, dessen Erhöhung oder Herabsetzung und die darauf gerichteten Beschlüsse sowie bei Aktiengesellschaften die Art der Aktien (Nennbetragsaktien oder Stückaktien) und bei Stückaktien deren Zahl;
 - 2a. bei Gesellschaften mit beschränkter Haftung gegebenenfalls die Inanspruchnahme der Gründungsprivilegierung (§ 10b GmbHG);
 - 3. der Tag der Einreichung des Jahres- und Konzernabschlusses (§§ 277 bis 280 UGB) sowie deren Abschlußstichtag;
-- 4. die Verschmelzung in den Fällen der §§ 219 ff Aktiengesetz 1965, die Vermögensübertragung in den Fällen der §§ 235 ff Aktiengesetz 1965, die Umwandlung in den Fällen der §§ 239 ff Aktiengesetz 1965 und nach dem UmwG, die Verschmelzung nach §§ 96 ff GmbHG, die Spaltung nach dem SpaltG sowie die grenzüberschreitende Verschmelzung nach dem EU-VerschG;
+- 4. die Verschmelzung in den Fällen der §§ 219 ff Aktiengesetz 1965, die Vermögensübertragung in den Fällen der §§ 235 ff Aktiengesetz 1965, die Umwandlung in den Fällen der §§ 239 ff Aktiengesetz 1965 und nach dem UmwG, die Verschmelzung nach §§ 96 ff GmbHG, die Spaltung nach dem SpaltG sowie die grenzüberschreitende Umwandlung, Verschmelzung oder Spaltung nach dem EUUmgrG;
 - 4a. die beabsichtigte Verschmelzung durch Übertragung des Vermögens der Gesellschaft auf eine Kapitalgesellschaft oder eine Europäische Gesellschaft (SE) mit Sitz im Ausland und die Erfüllung der Gründungsbedingungen für die beabsichtigte Gründung einer Holding-SE;
 - 4b. bei börsenotierten Aktiengesellschaften (§ 3 AktG) der Umstand der Börsenotierung und die Adresse der Internetseite der Gesellschaft;
 - 5. Urteile, durch die eine Aktiengesellschaft, eine Gesellschaft mit beschränkter Haftung oder ein in das Firmenbuch eingetragener Beschluß der Hauptversammlung einer Aktiengesellschaft oder der Generalversammlung einer Gesellschaft mit beschränkter Haftung rechtskräftig für nichtig erklärt werden;
@@ -372,7 +372,7 @@ bei eingetragenen Personengesellschaften außerdem:
 § 36. Für die Abfrage aus dem Firmenbuch können zur Sicherung des ordnungsgemäßen Betriebs Auflagen erteilt werden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40248519","since":"2022-12-01","amended_by":"BGBl. I Nr. 186/2022"} -->
+<!-- {"label":"§ 37","id":"NOR40254296","since":"2023-08-01","amended_by":"BGBl. I Nr. 78/2023"} -->
 
 **Europäisches System der Registervernetzung**
 § 37. (1) Eintragungen im Hauptbuch und in die Urkundensammlung aufgenommene Urkunden werden nach Maßgabe des Abs. 4 erster Satz auch über das Europäische Justizportal zugänglich gemacht. Zu diesem Zweck wird der Inhalt der Datenbank des Firmenbuchs (§ 29) insoweit an die zentrale Europäische Plattform nach Art. 22 Abs. 1 der Richtlinie (EU) 2017/1132 über bestimmte Aspekte des Gesellschaftsrechts, ABl. Nr. L 169 vom 30.06.2017 S. 46, in der Fassung der Berichtigung ABl. Nr. L 20 vom 24.01.2020 S. 24,, übermittelt, als dies für die Eröffnung eines Zugangs zu den authentischen Firmenbuchdaten über den Suchdienst des Europäischen Justizportals erforderlich ist.
@@ -384,7 +384,7 @@ bei eingetragenen Personengesellschaften außerdem:
 - 4. die Eintragung der Eröffnung oder Aufhebung eines Insolvenzverfahrens über das Vermögen der Gesellschaft;
 - 5. die Eintragung der Auflösung der Gesellschaft und die Eintragung über den Schluss der Liquidation oder Abwicklung oder über die Fortsetzung der Gesellschaft;
 - 6. die Löschung der Gesellschaft;
-- 7. das Wirksamwerden einer grenzüberschreitenden Verschmelzung nach § 3 Abs. 2 EUVerschG in Verbindung mit § 225a Abs. 3 AktG;
+- 7. die Offenlegung von Unterlagen gemäß den §§ 15, 33 oder 55 EUUmgrG, die Ausstellung einer Vorabbescheinigung gemäß den §§ 21, 42 oder 62 EUUmgrG, das Wirksamwerden einer grenzüberschreitenden Spaltung gemäß § 63 und die Eintragung einer grenzüberschreitenden Umwandlung, Verschmelzung oder Spaltung gemäß den §§ 24, 45 oder 66 EUUmgrG;
 - 8. die Eintragung oder Löschung der Zweigniederlassung.
 (4) Der Bundesminister für Justiz hat durch Verordnung die Rechtsformen der Rechtsträger festzulegen, über die Firmenbuchdaten gemäß Abs. 1 zugänglich gemacht werden. Weiters kann der Bundesminister für Justiz durch Verordnung nähere Bestimmungen treffen über
 - 1. die Struktur, die Zuordnung und die Verwendung der Europäischen Kennung,
