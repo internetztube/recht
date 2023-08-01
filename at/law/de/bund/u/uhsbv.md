@@ -114,7 +114,7 @@ language_status: "official"
 zu verleihen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40246709","since":"2022-10-01"} -->
+<!-- {"label":"§ 12","id":"NOR40255039","since":"2023-08-01","amended_by":"BGBl. II Nr. 233/2023"} -->
 
 **5. Abschnitt**
 **Codierung**
@@ -143,6 +143,7 @@ zu verleihen.
   - a) sind beim Lehramtsstudium die beiden Unterrichtsfächer zu bezeichnen. Wird das zweite Unterrichtsfach an einer anderen Universität absolviert, sind deren Kennbuchstaben anzufügen.
   - b) ist beim Erweiterungsstudium zur Erweiterung von Lehramtsstudien das Unterrichtsfach zu bezeichnen und
   - c) ist beim Instrumentalstudium das gewählte Instrument zu bezeichnen.
+- 7. Bei kombinierten Master- und Doktoratsstudien ist mit der ersten Kennzahl die Art des Studiums und mit der zweiten Kennzahl die fachliche Ausrichtung (Curriculum) des kombinierten Master- und Doktoratsstudiums anzugeben. Mit der dritten Kennzahl erfolgt die Kennzeichnung der aktuellen Studienphase (Master- oder Doktoratsteil oder keine Unterscheidung, wenn eine Masterarbeit weder optional noch verpflichtend vorgesehen ist).
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40246710","since":"2022-10-01"} -->
@@ -173,7 +174,7 @@ wobei das jeweilige Geschlecht aus den vorgelegten in- oder ausländischen Perso
 (6) Privathochschulen haben die in den Anlagen angeführten Codierungen zu verwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40246711","since":"2022-10-01"} -->
+<!-- {"label":"§ 14","id":"NOR40255040","since":"2023-08-01","amended_by":"BGBl. II Nr. 233/2023"} -->
 
 **Übersicht zur Übermittlung von Daten bei Universitäten**
 § 14. Folgende Daten sind zu übermitteln:
@@ -181,13 +182,13 @@ wobei das jeweilige Geschlecht aus den vorgelegten in- oder ausländischen Perso
 - 2. Prüfungsdaten gemäß Anlage 4 an den Datenverbund der Universitäten und Hochschulen (§ 18 Abs. 2);
 - 3. Studienberechtigungsdaten gemäß Anlage 5 an den Datenverbund der Universitäten und Hochschulen sowie die Bundesanstalt „Statistik Österreich“ (§ 18 Abs. 4 und § 29 Abs. 1);
 - 4. Studierendendaten gemäß Anlage 6 für die Gesamtevidenz der Studierenden an Universitäten an die Bundesministerin oder den Bundesminister (§ 19 Abs. 2);
-- 5. Studierendendaten gemäß Anlage 6 mit Angabe der Sozialversicherungsnummer bzw. des Ersatzkennzeichens an die Bundesanstalt „Statistik Österreich“ (§ 29 Abs. 1);
+- 5. Studierendendaten gemäß Anlage 6 mit Angabe des vbPK-AS bzw. des Ersatzkennzeichens an die Bundesanstalt „Statistik Österreich“ (§ 29 Abs. 1);
 - 6. Personaldaten gemäß Anlage 9 an die Bundesministerin oder den Bundesminister sowie die Bundesanstalt „Statistik Österreich“ (§ 21 Abs. 1 und § 30 Abs. 1);
 - 7. Raumdaten gemäß Anlage 13 an die Bundesministerin oder den Bundesminister (§ 25);
 - 8. Daten gemäß der Erhebung bei Studienbeginn (UHStat 1) und über studienbezogene Auslandsaufenthalte (UHStat 2) gemäß Anlage 14 und 15 an die Bundesanstalt „Statistik Österreich“ (§§ 26 bis 28).
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40246712","since":"2022-10-01"} -->
+<!-- {"label":"§ 15","id":"NOR40255041","since":"2023-08-01","amended_by":"BGBl. II Nr. 233/2023"} -->
 
 **Übersicht zur Übermittlung von Daten bei Pädagogischen Hochschulen**
 § 15. Folgende Daten sind zu übermitteln:
@@ -195,12 +196,12 @@ wobei das jeweilige Geschlecht aus den vorgelegten in- oder ausländischen Perso
 - 2. Prüfungsdaten gemäß Anlage 4 an den Datenverbund der Universitäten und Hochschulen (§ 18 Abs. 2);
 - 3. Studienberechtigungsdaten gemäß Anlage 5 an den Datenverbund der Universitäten und Hochschulen sowie die Bundesanstalt „Statistik Österreich“ (§ 18 Abs. 4 und § 29 Abs. 1);
 - 4. Studierendendaten gemäß Anlage 6 für die Gesamtevidenz der Studierenden an Pädagogischen Hochschulen an die Bundesministerin oder den Bundesminister (§ 19 Abs. 2);
-- 5. Studierendendaten gemäß Anlage 6 mit Angabe der Sozialversicherungsnummer bzw. des Ersatzkennzeichens an die Bundesanstalt „Statistik Österreich“ (§ 29 Abs. 1);
+- 5. Studierendendaten gemäß Anlage 6 mit Angabe des vbPK-AS bzw. des Ersatzkennzeichens an die Bundesanstalt „Statistik Österreich“ (§ 29 Abs. 1);
 - 6. Daten gemäß der Erhebung bei Studienbeginn (UHStat 1) und über studienbezogene Auslandsaufenthalte (UHStat 2) gemäß Anlage 14 und 15 an die Bundesanstalt „Statistik Österreich“ (§§ 26 bis 28).
 - 7. Personal-, Betriebs- und Erhaltungsaufwandsdaten gemäß Anlage 16 an die Bundesanstalt „Statistik Österreich“ (§ 31).
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40246713","since":"2022-10-01"} -->
+<!-- {"label":"§ 16","id":"NOR40255042","since":"2023-08-01","amended_by":"BGBl. II Nr. 233/2023"} -->
 
 **Übersicht zur Übermittlung von Daten im Fachhochschulbereich**
 § 16. (1) Die Datenverwaltung im Fachhochschulbereich erfolgt in der Applikation „Bereitstellung von Informationen über den Studienbetrieb (BIS)“ sowie im Datenverbund der Universitäten und Hochschulen. Fachhochschulen haben zu den Meldezeiträumen 15. bis 30. April und 15. bis 30. November – unabhängig von Dateneingaben aufgrund anderer Normen – folgende Daten in der Applikation „BIS“ zu übermitteln:
@@ -219,7 +220,7 @@ wobei das jeweilige Geschlecht aus den vorgelegten in- oder ausländischen Perso
   - d) Daten zu vollständig positiv abgelegten Studienberechtigungsprüfungen gemäß Anlage 5.
 - 2. an die Bundesanstalt „Statistik Österreich“:
   - a) Daten zu vollständig positiv abgelegten Studienberechtigungsprüfungen gemäß Anlage 5,
-  - b) Studierendendaten gemäß Anlage 7 mit Angabe der Sozialversicherungsnummer bzw. des Ersatzkennzeichens,
+  - b) Studierendendaten gemäß Anlage 7 mit Angabe des vbPK-AS bzw. des Ersatzkennzeichens,
   - c) Personaldaten von Fachhochschulen gemäß Anlage 10,
   - d) Daten anlässlich der Aufnahme von Studierenden (UHStat 1) gemäß Anlage 14 sowie der zusätzlichen Merkmale gemäß § 27 Abs. 4, sowie
   - e) Daten über studienbezogene Auslandaufenthalte (UHStat 2) gemäß Anlage 15 (§ 29 Abs. 2);
@@ -227,19 +228,19 @@ wobei das jeweilige Geschlecht aus den vorgelegten in- oder ausländischen Perso
 (4) Die Übermittlung der Daten der Anlage 2 von den Fachhochschulen an die Applikation „BIS“ und an den Datenverbund erfolgt über eine gemeinsame Schnittstelle, wobei durch eine entsprechende technische Vorkehrung die in dieser Verordnung festgelegte Zuordnung der Daten an die Applikation „BIS“ und an den Datenverbund gewährleistet ist. Daten der Z 2 der Anlage 2 werden gemäß § 10 Abs. 5 Z 4 BilDokG 2020 für Zwecke der gegenseitigen Validierung und Qualitätssicherung genutzt. Zur Absicherung der förderrelevanten Abrechnung bleiben die bisherigen BIS-Schnittstellen bestehen. Termine der Datenübermittlung sind, soweit in dieser Verordnung nicht angeführt, von der zuständigen Bundesministerin oder vom zuständigen Bundesminister festzulegen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40246714","since":"2022-10-01"} -->
+<!-- {"label":"§ 17","id":"NOR40255043","since":"2023-08-01","amended_by":"BGBl. II Nr. 233/2023"} -->
 
 **Übersicht zur Übermittlung von Daten bei Privathochschulen**
 § 17. Folgende Daten sind zu übermitteln:
 - 1. Studierendendaten gemäß Z 2.2 der Anlage 3 an den Datenverbund der Universitäten und Hochschulen (§ 18 Abs. 1);
 - 2. Studierendendaten gemäß Anlage 8 an die Bundesministerin oder den Bundesminister sowie die Agentur für Qualitätssicherung und Akkreditierung Austria (§ 20);
-- 3. Studierendendaten gemäß Anlage 8 mit Angabe der Sozialversicherungsnummer bzw. des Ersatzkennzeichens an die Bundesanstalt „Statistik Österreich“ (§ 29 Abs. 3);
+- 3. Studierendendaten gemäß Anlage 8 mit Angabe des vbPK-AS bzw. des Ersatzkennzeichens an die Bundesanstalt „Statistik Österreich“ (§ 29 Abs. 3);
 - 4. Personaldaten gemäß Anlage 10 an die Bundesministerin oder den Bundesminister, die Agentur für Qualitätssicherung und Akkreditierung Austria sowie die Bundesanstalt „Statistik Österreich“ (§ 21 Abs. 3 und § 30 Abs. 3);
 - 5. Daten gemäß der Erhebung bei Studienbeginn (UHStat 1) und über studienbezogene Auslandsaufenthalte (UHStat 2) gemäß den Anlagen 14 und 15 an die Bundesanstalt „Statistik Österreich“ (§§ 26 bis 28);
 - 6. Daten zu Einnahmen und Ausgaben an die Bundesanstalt „Statistik Österreich“ (§ 32).
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40246715","since":"2022-10-01"} -->
+<!-- {"label":"§ 18","id":"NOR40255044","since":"2023-08-01","amended_by":"BGBl. II Nr. 233/2023"} -->
 
 **Übermittlung von Daten an den Datenverbund der Universitäten und Hochschulen**
 § 18. (1) Die Universitäten und die Pädagogischen Hochschulen haben alle Daten gemäß Anlage 3, die Fachhochschulen alle Daten gemäß Z 2 und 3 der Anlage 2 und die Privathochschulen die Daten gemäß Z 2.2 der Anlage 3 dem Datenverbund der Universitäten und Hochschulen gemäß § 10 BilDokG 2020 zu übermitteln, wobei
@@ -249,7 +250,7 @@ Eine Lieferung des gesamten Datenbestandes nach dem aktuellen Stand (Volllieferu
 (2) Jede Universität und Pädagogische Hochschule hat dem Datenverbund der Universitäten und Hochschulen ferner gemäß Anlage 4, Fachhochschulen gemäß Punkt 3.2. der Anlage 2 wöchentlich Prüfungsdaten nach Semestern zur Verfügung zu stellen, wobei Prüfungen in den Monaten Oktober bis Februar dem Wintersemester und Prüfungen in den Monaten März bis September dem Sommersemester zuzuordnen sind.
 (3) Eine Nachlieferung und eine Volllieferung sind jeweils für das aktuelle Semester und das unmittelbar vorausgehende Semester zulässig; Prüfungsdaten dürfen für das aktuelle Semester und die drei unmittelbar vorausgehenden Semester zur Verfügung gestellt werden.
 (4) Jede Universität und Pädagogische Hochschule hat dem Datenverbund der Universitäten und Hochschulen am 30. April und am 30. November jeden Jahres die vollständig positiv abgelegten Studienberechtigungsprüfungen des vorangegangenen Studienjahres nach Maßgabe der Anlage 5 zur Verfügung zu stellen.
-(5) Jede postsekundäre Bildungseinrichtung hat dafür zu sorgen, dass im Wintersemester spätestens am 21. Dezember und im Sommersemester spätestens am 21. Mai die Daten gemäß Abs. 1 im Datenverbund der Universitäten und Hochschulen vollständig sind und dem aktuellen Semester entsprechen. Davon ausgenommen sind Zulassungen, die im Wintersemester nach dem 30. November und im Sommersemester nach dem 30. April erfolgt sind, sofern Abweichungen von der allgemeinen Zulassungsfrist zulässig sind. Insbesondere das Erlöschen von Zulassungen wegen der Unterlassung der Fortsetzungsmeldung ist durch Angabe des Zulassungsstatus und des Beendigungsdatums zu vermerken.
+(5) Jede postsekundäre Bildungseinrichtung hat dafür zu sorgen, dass im Wintersemester spätestens am 21. Dezember und im Sommersemester spätestens am 21. Mai die Daten gemäß Abs. 1 im Datenverbund der Universitäten und Hochschulen vollständig sind und dem aktuellen Semester entsprechen. Davon ausgenommen sind Zulassungen, die nach dem Ende der Zulassungsfrist erfolgen, sofern Abweichungen von der allgemeinen Zulassungsfrist zulässig sind. Insbesondere das Erlöschen von Zulassungen wegen der Unterlassung der Fortsetzungsmeldung ist durch Angabe des Zulassungsstatus und des Beendigungsdatums zu vermerken.
 (6) Im Datenverkehr mit der Bundesrechenzentrum GmbH sind die von der Bundesrechenzentrum GmbH mit den postsekundären Bildungseinrichtungen vereinbarten Datenübergabeformate zu verwenden. Rückfragen und Fehlerhinweise der Bundesrechenzentrum GmbH sind von der betroffenen postsekundären Bildungseinrichtung unverzüglich zu bearbeiten.
 
 ## § 19
@@ -280,7 +281,7 @@ Eine Lieferung des gesamten Datenbestandes nach dem aktuellen Stand (Volllieferu
 (3) Die Leiterin oder der Leiter einer Privathochschule hat zum Stichtag 31. Dezember jeden Jahres im Wege der Bundesanstalt „Statistik Österreich“ der Bundesministerin oder dem Bundesminister sowie der Agentur für Qualitätssicherung und Akkreditierung Austria Daten über das Personal gemäß Anlage 10 bekannt zu geben.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40246719","since":"2022-10-01"} -->
+<!-- {"label":"§ 22","id":"NOR40255045","since":"2023-08-01","amended_by":"BGBl. II Nr. 233/2023"} -->
 
 **8. Abschnitt**
 **Statistische Auswertungen für die Bundesministerin oder den Bundesminister**
@@ -295,8 +296,9 @@ Eine Lieferung des gesamten Datenbestandes nach dem aktuellen Stand (Volllieferu
   - b) im Lehramtsstudium für das einzelne Unterrichtsfach bzw. die Spezialisierung,
   - c) in Bachelor- und Masterstudien mit Bezug auf die fachliche Ausrichtung, jedoch ohne Berücksichtigung einer eventuellen dritten Kennzahl; bei Bachelor- und Masterstudien aus Übersetzen und Dolmetschen hingegen ohne Berücksichtigung der zweiten und dritten Kennzahl,
   - d) im Doktoratsstudium ohne Berücksichtigung des Dissertationsgebiets,
-  - e) im individuellen Studium ohne Berücksichtigung der fachlichen Spezifikation sowie
-  - f) in Universitätslehrgängen mit Bezug auf die fachliche Ausrichtung, jedoch ohne Berücksichtigung einer eventuellen dritten Kennzahl.
+  - e) im individuellen Studium ohne Berücksichtigung der fachlichen Spezifikation,
+  - f) in Universitätslehrgängen mit Bezug auf die fachliche Ausrichtung, jedoch ohne Berücksichtigung einer eventuellen dritten Kennzahl sowie
+  - g) in kombinierten Master- und Doktoratsstudien mit Bezug auf die fachliche Ausrichtung, jedoch ohne Berücksichtigung einer eventuellen dritten Kennzahl.
 - 4. Jedes fortgesetzt gemeldete Semester ist für die Ermittlung der Studiendauer nur einmal zu zählen, auch wenn es in mehreren gleichzeitig vorhandenen Studienkonfigurationen vorkommt.
 - 5. Die Studiendauer ist in Tagen zu messen. Jedes vollständige Semester ist mit 182,5 Tagen anzusetzen. Als Ende des Wintersemesters ist der 28. oder 29. Februar, als Ende des Sommersemesters der 30. September anzunehmen.
 - 6. Soll die Dauer von Studienabschnitten ermittelt werden, sind über Z 1 hinaus auch die Tage zwischen der, den vorausgehenden Studienabschnitt abschließenden Prüfung und dem Beginn des nächstfolgenden Semesters (1. März oder 1. Oktober) zu berücksichtigen.
@@ -306,12 +308,12 @@ Eine Lieferung des gesamten Datenbestandes nach dem aktuellen Stand (Volllieferu
 - 3. Stehen für die Durchschnittsberechnung weniger als zehn Fälle zur Verfügung, sind weitere Abschlussjahrgänge einzubeziehen; auf Anforderung sind auch bei größeren Fallzahlen gleitende Durchschnitte über mehrere Jahre zu bilden.
 - 4. Die Durchschnittsdauer aller einbezogenen Abschlüsse ist im Regelfall als Median in Tagen zu ermitteln und sodann auf eine Dezimalstelle genau in Semester umzurechnen. Werden andere Perzentilwerte oder das arithmetische Mittel verwendet, ist dies auszuweisen.
 (5) Bei gemeinsam zwischen Universitäten eingerichteten Studien gilt Folgendes für die zähltechnische Abbildung:
-- 1. Die Zählung der Studienmengen gemäß Z 3 der Anlage 11 pro Studium hat auf Basis eines Verteilungsschlüssels zu erfolgen, der zwischen allen Universitäten, die am Studium beteiligt sind, vereinbart wird. Die Gewichtung hat so stattzufinden, dass ein Studium in Summe den Wert 1 ergibt. Solange kein Verteilungsschlüssel vorhanden ist, erfolgt die Zählung zu gleichen Teilen.
+- 1. Die Zählung der Studienmengen gemäß Z 3 der Anlage 11 pro Studium hat auf Basis eines Verteilungsschlüssels zu erfolgen, der zwischen allen Universitäten, die am Studium beteiligt sind, vereinbart wird. Die Gewichtung hat so stattzufinden, dass ein Studium in Summe den Wert 1 ergibt. Solange kein Verteilungsschlüssel vorhanden ist, erfolgt die Zählung zu gleichen Teilen, wobei zu berücksichtigen ist, dass ein Studium in Summe den Wert 1 ergibt.
 - 2. Der Verteilungsschlüssel und eine allfällige Änderung ist in Abstimmung mit allen am Studium beteiligten Universitäten mit Wirksamkeit für die darauffolgenden Studienjahre bis längstens 30. Juni an die Bundesministerin oder den Bundesminister zu übermitteln.
 - 3. Bei Auswertungen ist auf ganze Zahlen zu runden.
 (6) Bei einem Lehramtsstudium, dessen beide Unterrichtsfächer bzw. dessen Unterrichtsfach und die gewählte Spezialisierung an verschiedenen Universitäten absolviert werden, erfolgt für die zähltechnische Abbildung die Gewichtung pro Unterrichtsfach bzw. Spezialisierung mit dem Wert 0,5, sodass ein Studium in Summe den Wert 1 ergibt.
 (7) Bei gemeinsam mit Pädagogischen Hochschulen eingerichteten Studien gilt Folgendes für die zähltechnische Abbildung:
-- 1. Für kombinationspflichtige Lehramtsstudien für die Sekundarstufe (Allgemeinbildung) und Erweiterungsstudien für Absolventinnen und Absolventen sechssemestriger Lehramtsstudien: Die Zählung der Studienmengen gemäß Z 3 der Anlage 11 pro Lehrverbund und Unterrichtsfach bzw. Spezialisierung hat auf Basis eines Verteilungsschlüssels zu erfolgen, der zwischen allen postsekundären Bildungseinrichtungen, die am jeweiligen Unterrichtsfach bzw. der Spezialisierung beteiligt sind, vereinbart wird. Die Gewichtung hat so stattzufinden, dass pro Unterrichtsfach bzw. Spezialisierung der Wert 0,5 entsteht, sodass ein Studium in Summe den Wert 1 ergibt. Zähltechnisch werden derartige Belegungen in der Hochschulstatistik nur an jenen postsekundären Bildungseinrichtungen berücksichtigt, wo es der Verteilungsschlüssel vorsieht – alle anderen postsekundären Bildungseinrichtungen finden zähltechnisch keine Berücksichtigung („Null-Gewichtung“). Der Anteil der allgemeinen bildungswissenschaftlichen Grundlagen ist im jeweiligen Unterrichtsfach bzw. der Spezialisierung im gesetzlichen Ausmaß zu berücksichtigen. Solange kein Verteilungsschlüssel vorhanden ist, erfolgt die Zählung zu gleichen Teilen.
+- 1. Für kombinationspflichtige Lehramtsstudien für die Sekundarstufe (Allgemeinbildung) und Erweiterungsstudien für Absolventinnen und Absolventen sechssemestriger Lehramtsstudien: Die Zählung der Studienmengen gemäß Z 3 der Anlage 11 pro Lehrverbund und Unterrichtsfach bzw. Spezialisierung hat auf Basis eines Verteilungsschlüssels zu erfolgen, der zwischen allen postsekundären Bildungseinrichtungen, die am jeweiligen Unterrichtsfach bzw. der Spezialisierung beteiligt sind, vereinbart wird. Die Gewichtung hat so stattzufinden, dass pro Unterrichtsfach bzw. Spezialisierung der Wert 0,5 entsteht, sodass ein Studium in Summe den Wert 1 ergibt. Zähltechnisch werden derartige Belegungen in der Hochschulstatistik nur an jenen postsekundären Bildungseinrichtungen berücksichtigt, wo es der Verteilungsschlüssel vorsieht – alle anderen postsekundären Bildungseinrichtungen finden zähltechnisch keine Berücksichtigung („Null-Gewichtung“). Der Anteil der allgemeinen bildungswissenschaftlichen Grundlagen ist im jeweiligen Unterrichtsfach bzw. der Spezialisierung im gesetzlichen Ausmaß zu berücksichtigen. Solange kein Verteilungsschlüssel vorhanden ist, erfolgt die Zählung zu gleichen Teilen wobei zu berücksichtigen ist, dass ein Studium in Summe den Wert 1 ergibt.
 - 2. Für alle anderen mit Pädagogischen Hochschulen eingerichteten Studien erfolgt die Zählung gemäß Verteilungsschlüssel, die Gewichtung ergibt den Wert 1.
 - 3. Der Verteilungsschlüssel und eine allfällige Änderung ist in Abstimmung mit allen beteiligten postsekundären Bildungseinrichtungen mit Wirksamkeit für die darauffolgenden Studienjahre bis längstens 30. Juni an die Bundesministerin oder den Bundesminister zu übermitteln.
 - 4. Bei Lehramtsstudien hat die Bekanntgabe des Verteilungsschlüssels pro Unterrichtsfach bzw. Spezialisierung zu erfolgen.
@@ -390,23 +392,23 @@ auszufüllen.
 (5) Die Bundesministerin oder der Bundesminister leistet der Bundesanstalt „Statistik Österreich“ Kostenersatz gemäß § 32 Abs. 4 Z 1 des Bundesstatistikgesetzes 2000, BGBl. I Nr. 163/1999.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40246725","since":"2022-10-01"} -->
+<!-- {"label":"§ 28","id":"NOR40255046","since":"2023-08-01","amended_by":"BGBl. II Nr. 233/2023"} -->
 
 **Statistische Erhebung anlässlich des Abganges (Abschlusses)**
 § 28. Studierende an postsekundären Bildungseinrichtungen haben anlässlich des Abschlusses
-- 1. eines Bachelor-, Master-, Diplom-, oder Doktoratsstudiums oder
-- 2. eines Universitäts- oder Hochschullehrgangs, oder eines Lehrganges zur Weiterbildung, sofern bei Abschluss ein Mastergrad verliehen wird,
+- 1. eines Bachelor-, Master-, Diplom-, Doktorats-, oder kombinierten Master- und Doktoratsstudiums oder
+- 2. eines Universitäts- oder Hochschullehrgangs, oder eines Lehrganges zur Weiterbildung, sofern bei Abschluss ein Bachelor- oder Mastergrad verliehen wird,
 das Erhebungsformular UHStat 2 bei der Bundesanstalt „Statistik Österreich“ im Wege der Datenfernverarbeitung auszufüllen und der postsekundären Bildungseinrichtung eine private E-Mail-Adresse bekannt zu geben. Die Vorsorge für die verpflichtende Teilnahme aller Auskunftspflichtigen an der Erhebung anlässlich des Studienabschlusses und der Bekanntgabe der privaten E-Mail-Adresse obliegt jenem Organ der postsekundären Bildungseinrichtung, das für die Ausstellung des den Studienabschluss beurkundenden Zeugnisses zuständig ist.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40246726","since":"2022-10-01"} -->
+<!-- {"label":"§ 29","id":"NOR40255047","since":"2023-08-01","amended_by":"BGBl. II Nr. 233/2023"} -->
 
 **10. Abschnitt**
 **Studierenden-, Personal- und Betriebsaufwandsdaten für Zwecke der Bundesstatistik**
 **Übermittlung von Studierendendaten für Zwecke der Bundesstatistik**
-§ 29. (1) Die Universitäten und die Pädagogischen Hochschulen haben im Wege des Datenverbundes der Universitäten und Hochschulen über die Bundesrechenzentrum GmbH den von der Bundesministerin oder vom Bundesminister aus den Gesamtevidenzen der Studierenden für die Bundesstatistik überlassenen Datensätzen jeweils die Sozialversicherungsnummer bzw. das Ersatzkennzeichen beizufügen und sodann die Datensätze der Bundesanstalt „Statistik Österreich“ zu übermitteln. Die Universitäten und die Pädagogischen Hochschulen haben im Wege der Bundesrechenzentrum GmbH ferner die Datensätze über abgelegte Studienberechtigungsprüfungen an die Bundesanstalt „Statistik Österreich“ zu übermitteln.
-(2) Jede Fachhochschule hat zu den Meldezeiträumen gemäß § 16 Abs. 1 über die Applikation „BIS“ im Wege der Agentur für Qualitätssicherung und Akkreditierung Austria die Daten von Studierenden gemäß Anlage 7 inklusive Sozialversicherungsnummer bzw. Ersatzkennzeichen sowie die Datensätze über abgelegte Studienberechtigungsprüfungen gemäß Anlage 5 der Bundesanstalt „Statistik Österreich“ zu übermitteln.
-(3) Jede Leiterin oder jeder Leiter einer Privathochschule und jede Leiterin oder jeder Leiter einer Theologischen Lehranstalt hat zum Stichtag 15. November jeden Jahres binnen zwei Wochen der Bundesanstalt „Statistik Österreich“ die Daten von Studierenden gemäß Anlage 8 inklusive Sozialversicherungsnummer bzw. Ersatzkennzeichen zu übermitteln. Erweist sich der Stichtag 15. November im Hinblick auf die zeitliche Verteilung des Lehrbetriebes über das Studienjahr als nicht geeignet, kann mit der Bundesanstalt „Statistik Österreich“ ein anderer Stichtag in den Monaten Oktober und November vereinbart werden.
+§ 29. (1) Die Universitäten und die Pädagogischen Hochschulen haben im Wege des Datenverbundes der Universitäten und Hochschulen über die Bundesrechenzentrum GmbH den von der Bundesministerin oder vom Bundesminister aus den Gesamtevidenzen der Studierenden für die Bundesstatistik überlassenen Datensätzen jeweils das vbPK-AS bzw. das Ersatzkennzeichen beizufügen und sodann die Datensätze der Bundesanstalt „Statistik Österreich“ zu übermitteln. Die Universitäten und die Pädagogischen Hochschulen haben im Wege der Bundesrechenzentrum GmbH ferner die Datensätze über abgelegte Studienberechtigungsprüfungen an die Bundesanstalt „Statistik Österreich“ zu übermitteln.
+(2) Jede Fachhochschule hat zu den Meldezeiträumen gemäß § 16 Abs. 1 über die Applikation „BIS“ im Wege der Agentur für Qualitätssicherung und Akkreditierung Austria die Daten von Studierenden gemäß Anlage 7 inklusive vbPK-AS bzw. Ersatzkennzeichen sowie die Datensätze über abgelegte Studienberechtigungsprüfungen gemäß Anlage 5 der Bundesanstalt „Statistik Österreich“ zu übermitteln.
+(3) Jede Leiterin oder jeder Leiter einer Privathochschule und jede Leiterin oder jeder Leiter einer Theologischen Lehranstalt hat zum Stichtag 15. November jeden Jahres binnen zwei Wochen der Bundesanstalt „Statistik Österreich“ die Daten von Studierenden gemäß Anlage 8 inklusive vbPK-AS bzw. Ersatzkennzeichen zu übermitteln. Erweist sich der Stichtag 15. November im Hinblick auf die zeitliche Verteilung des Lehrbetriebes über das Studienjahr als nicht geeignet, kann mit der Bundesanstalt „Statistik Österreich“ ein anderer Stichtag in den Monaten Oktober und November vereinbart werden.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40246727","since":"2022-10-01"} -->
@@ -461,10 +463,11 @@ das Erhebungsformular UHStat 2 bei der Bundesanstalt „Statistik Österreich“
 § 34. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der geltenden Fassung anzuwenden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40246732","since":"2022-10-01"} -->
+<!-- {"label":"§ 35","id":"NOR40255048","since":"2023-08-01","amended_by":"BGBl. II Nr. 233/2023"} -->
 
 **Inkrafttreten**
-§ 35. Diese Verordnung tritt mit 1. Oktober 2022 in Kraft.
+§ 35. (1) Diese Verordnung tritt mit 1. Oktober 2022 in Kraft.
+(2) § 12 Abs. 6 Z 7, § 14 Z 5, § 15 Z 5, § 16 Abs. 2 Z 2 lit. b), § 17 Z 3, § 18 Abs. 5, § 22 Abs. 3 Z 3 lit. e bis g, § 22 Abs. 5 Z 1, § 22 Abs. 7 Z 1, § 28 Z 1 und 2, § 29 Abs. 1 bis 3, § 37 Abs. 3 sowie die Anlagen 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 und 16 in der Fassung der Verordnung BGBl. II Nr. 233/2023 treten mit Ablauf des Tages der Kundmachung in Kraft. Die adaptierten Schließungsgründe (Anlage 3, Unterpunkt 2.4 sowie Unterpunkt 3.14) müssen erstmals ab dem Wintersemester 2023/24 gemeldet werden. Das geänderte Formular der Anlagen 1 und 14 ist spätestens zwei Monate nach Inkrafttreten der Verordnung BGBl. II Nr. 233/2023 zu verwenden.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40246733","since":"2022-10-01"} -->
@@ -473,7 +476,7 @@ das Erhebungsformular UHStat 2 bei der Bundesanstalt „Statistik Österreich“
 § 36. Die Universitäts- und Hochschulstatistik- und Bildungsdokumentationsverordnung – UHSBV, BGBl. II Nr. 216/2019, zuletzt geändert durch BGBl. I Nr. 20/2021, tritt mit dem Inkrafttreten dieser Verordnung außer Kraft.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40246734","since":"2022-10-01"} -->
+<!-- {"label":"§ 37","id":"NOR40255049","since":"2023-08-01","amended_by":"BGBl. II Nr. 233/2023"} -->
 
 **Übergangsbestimmungen**
 § 37. (1) Die §§ 6, 8 Abs. 5, 13 Abs. 3, 26, 27 und 28 samt den dazugehörigen Anlagen sind bis 1. Oktober 2022 umzusetzen. Die Ausstellung des Anhangs zum Diplom (Diploma Supplement) in amtssignierter elektronischer Form gemäß § 6 Abs. 2 ist bis 1. Oktober 2023 umzusetzen. Die Daten der Studienwerberinnen und -werber mit den zusätzlichen Merkmalen gemäß § 27 Abs. 4 sind erstmalig für das Wintersemester 2023/24 zu übermitteln. Bis zur vollständigen Umsetzung der in dieser Verordnung vorgesehenen Änderungen sind die Bestimmungen der Verordnung gemäß § 36 weiterhin anzuwenden.
@@ -484,9 +487,10 @@ das Erhebungsformular UHStat 2 bei der Bundesanstalt „Statistik Österreich“
   - b) „Partnerinstitution der incoming- und outgoing-Studierenden“ (Z 4.1. lfd. Nr. 20).
   - c) Die Daten gemäß Anlage 10 sind erstmals am 15. April 2022 zu übermitteln.
 - 3. Die Datenübermittlungen gemäß § 16 Abs. 1 Z 5 und Abs. 2 Z 2 lit. d haben erstmalig für das Wintersemester 2023/24 zu erfolgen. Bis dahin sind hinsichtlich der Daten gemäß Anlage 14 die Bestimmungen der Verordnung gemäß § 36 weiterhin anzuwenden.
+(3) Die Umstellung von Sozialversicherungsnummern bzw. Ersatzkennzeichen auf bPK gemäß § 25 Abs. 3 BilDokG 2020 für Zwecke der Bundesstatistik zum Bildungswesen und des Bildungsstandregisters hat bis zum Beginn des Studienjahres 2025/26 zu erfolgen. Sind die technischen Voraussetzungen bereits zu früheren Zeitpunkten gegeben, ist für die Übermittlung an die Bundesanstalt „Statistik Österreich“ das vbPK-AS zu verwenden.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40246735","since":"2022-10-01"} -->
+<!-- {"label":"Anl. 1","id":"NOR40255050","since":"2023-08-01","amended_by":"BGBl. II Nr. 233/2023"} -->
 
 **Anlage 1 zu § 6 Anhang zum Diplom (Diploma Supplement)**
 - 1. Rahmenformular für die deutschsprachige Version (Anhang zum Diplom):
@@ -511,7 +515,7 @@ Dieser Anhang zum Diplom wurde nach dem von der Europäischen Kommission, dem Eu
 | 4.2 | Lernergebnisse des Studiums |
 | 4.3 | Details zum Studium, individuell erworbene ECTS-Anrechnungspunkte und Noten |
 | 4.4 | Notensystem und, wenn verfügbar, ECTS-Einstufungstabelle | Einzelnoten: – „sehr gut“ (1) – „gut“ (2) – „befriedigend“ (3) – „genügend“ (4) – „nicht genügend“ (5) Positive Leistung, wo keine genaue Differenzierung erfolgt: – „mit Erfolg teilgenommen“ Negative Leistung, wo keine genaue Differenzierung erfolgt: – „ohne Erfolg teilgenommen“ |
-| 4.5 | Gesamtbeurteilung der Qualifikation (in der Originalsprache) | „Mit Auszeichnung/gutem Erfolg bestanden“ bzw. „Bestanden“ auf der Basis der abschließenden, kommissionellen Prüfung bzw. „nicht zutreffend“ |
+| 4.5 | Gesamtbeurteilung der Qualifikation (in der Originalsprache) | „Mit Auszeichnung/gutem Erfolg bestanden“ bzw. „Bestanden“ auf der Basis der Gesamtnote bzw. „nicht zutreffend“ |
 | 5 | Angaben zur Berechtigung der Qualifikation |
 | 5.1 | Zugang zu weiterführenden Studien |
 | 5.2 | Zugang zu reglementierten Berufen (sofern zutreffend) | Zugang zu reglementierten Berufen nach Maßgabe der berufsrechtlichen Vorschriften; Diplom im Sinne des Art. 11 lit. c/d/e der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen |
@@ -545,7 +549,7 @@ This Diploma Supplement follows the model developed by the European Commission, 
 | 4.2 | Programme learning outcomes |
 | 4.3 | Programme details, individual ECTS credits gained and grades/marks obtained |
 | 4.4 | Grading system and, if available, grade distribution table | Single grades: – „excellent“ (1) – „good“ (2) – „satisfactory“ (3) – „sufficient“ (4) – „insufficient“ (5) Positive achievement when a strict differentiation does not take place: – „successfully completed“ Negative achievement when a strict differentiation does not take place: – „unsuccessfully completed“ |
-| 4.5 | Overall classification of the qualification (in original language) | „Mit Auszeichnung/gutem Erfolg bestanden“ or, respectively, „Bestanden“, based on the final exam, or, respectively, „not applicable“ |
+| 4.5 | Overall classification of the qualification (in original language) | „Mit Auszeichnung/gutem Erfolg bestanden“ or, respectively, „Bestanden“, based on the overall grade, or, respectively, „not applicable“ |
 | 5 | Information on the function of the qualification |
 | 5.1 | Access to further study |
 | 5.2 | Access to a regulated profession (if applicable) | Access to regulated professions according to professional regulations; diploma in the sense of Art. 11 lit. (c)/(d)/(e) of directive 2005/36/EG |
@@ -559,21 +563,21 @@ This Diploma Supplement follows the model developed by the European Commission, 
 | Amtssignatur |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40246736","since":"2022-10-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40255051","since":"2023-08-01","amended_by":"BGBl. II Nr. 233/2023"} -->
 
 **Anlage 2 zu § 16 Studierendendaten der Fachhochschulen Applikation BIS und Datenverbund der Universitäten und Hochschulen**
 - 1. Aufbau der Studierendendaten für die Applikation BIS und für den Datenverbund der Universitäten und Hochschulen (DVUH)
 Die Daten der Anlage 2 enthalten Studierendendaten der Fachhochschulen für die Applikation BIS sowie für den DVUH und gliedern sich in Daten, die von beiden Applikationen, oder nur von der Applikation BIS oder nur von der Applikation DVUH genutzt werden. Des Weiteren werden Studierenden-Personendaten, Studiendaten (jeweils für ordentliche und außerordentliche Studierende), Studienbeitragsdatensätze sowie Daten für den Vollzug studienförderungsrechtlicher Vorschriften unterschieden. Die Daten sind für alle meldepflichtigen FH-Studierenden, unabhängig davon, ob es sich um ordentliche oder außerordentliche Studierende handelt, zu übermitteln.
 - 2. Verarbeitung durch Applikation BIS und DVUH
 - 2.1. FH-Studierenden-Personendaten
-Die Datensätze beziehen sich auf ordentliche Studierende von ordentlichen Studien, auf außerordentliche Studierende von ordentlichen Studien (Besuch einzelner Lehrveranstaltungen) sowie auf außerordentliche Studierende von außerordentlichen Studien (Lehrgänge zur Weiterbildung). Die Datensätze umfassen auch jene Studierende, die ein im Ausland eingerichtetes Fachhochschul-Studium besuchen, welches mit einem österreichischen akademischen Grad abschließt (dislozierte Studierende).
+Die Datensätze beziehen sich auf ordentliche Studierende von ordentlichen Studien, auf außerordentliche Studierende von außerordentlichen Studien (Hochschullehrgänge) sowie auf außerordentliche Studierende, die einzelne Lehrveranstaltungen besuchen. Die Datensätze umfassen auch jene Studierende, die ein im Ausland eingerichtetes Fachhochschul-Studium besuchen, welches mit einem österreichischen akademischen Grad abschließt (dislozierte Studierende).
 | Lfd. Nr. | Feldinhalt | Anmerkungen |
 | 1 | Matrikelnummer des/der Studierenden | codiert gemäß § 4 |
 | 2 | Kennung der Bildungseinrichtung | codiert gemäß § 12 |
 | 3 | Semesterkennzeichen | Jahreszahl (vierstellig) + S oder W |
-| 4 | Sozialversicherungsnummer |
+| 4 | Sozialversicherungsnummer bzw. bereichsspezifisches Personenkennzeichen BF |
 | 5 | Ersatzkennzeichen |
-| 6 | Bereichsspezifisches Personenkennzeichen bPK |
+| 6 | vbPK-AS |
 | 7 | Familienname | codiert nach BIS-SST, DVUH |
 | 8 | Vorname | codiert nach BIS-SST, DVUH |
 | 9 | Geburtsdatum | codiert nach BIS-SST, DVUH |
@@ -592,45 +596,53 @@ Die Datensätze beziehen sich auf ordentliche Studierende von ordentlichen Studi
 | 22 | c/o |
 | 23 | E-Mail-Adresse (von BE vergeben) |
 | 24 | E-Mail-Adresse (privat) |
-Zu lfd. Nr. 4 und 5 (Sozialversicherungsnummer, Ersatzkennzeichen) sowie Nr. 7 und 8 (Familienname, Vorname): Die Erfassung dieser Daten erfolgt nur befristet, die Daten werden daher sechs Monate nach Erfassung in BIS gelöscht.
+Zu lfd. Nr. 4 und 5 (Sozialversicherungsnummer, Ersatzkennzeichen) sowie Nr. 7 und 8 (Familienname, Vorname): Die Erfassung dieser Daten erfolgt nur befristet, die Daten werden daher sieben Monate nach Erfassung in BIS gelöscht.
 Zu lfd. Nr. 15, 16 (Postleitzahl des Heimatortes, Bezeichnung des Heimatortes) sowie Nr. 19 und 20 (Postleitzahl der Zustelladresse, Ort der Zustelladresse): im Bereich der Applikation BIS ist bei österreichischen Adressen eine Eingabe gemäß Kodex Tabelle PLZ der Einrichtung Bundesanstalt „Statistik Österreich“ erforderlich; bei ausländischen Adressen sowie im Bereich des DVUH sind keine Vorgaben zu beachten (Freitext).
 - 2.2. FH-Studiendaten
-- 2.2.1. Studiendaten für ordentliche FH-Studierende und außerordentliche FH-Studierende (Besuch einzelner Lehrveranstaltungen) von ordentlichen Studien
-Die Datensätze beziehen sich auf ordentliche Studierende von ordentlichen Studien (FH-Studiengänge) und auf außerordentliche Studierende von ordentlichen Studien (Besuch einzelner Lehrveranstaltungen von FH-Studiengängen).
+- 2.2.1. Studiendaten für ordentliche FH-Studierende und außerordentliche FH-Studierende, die einzelne Lehrveranstaltungen besuchen
+Die Datensätze beziehen sich auf ordentliche Studierende von ordentlichen Studien (FH-Studiengänge) und auf außerordentliche Studierende, die einzelne Lehrveranstaltungen besuchen.
 | Lfd. Nr. | Feldinhalt | Anmerkungen |
 | 1 | Matrikelnummer des/der Studierenden | codiert gemäß § 4 |
 | 2 | Kennung der Bildungseinrichtung | codiert gemäß § 12 |
 | 3 | Semesterkennzeichen | Jahreszahl (vierstellig) + S oder W |
-| 4 | Zugangsvoraussetzung (Schulform) | codiert nach BIS-SST, DVUH |
-| 5 | Datum der Erlangung der Zugangsvoraussetzung (Schulform) | codiert nach BIS-SST, DVUH |
-| 6 | Ausstellungsstaat der Urkunde über die Zugangsvoraussetzung | codiert gemäß § 13 Abs. 4 |
+| 4 | Zugangsvoraussetzung (Schulform) | codiert nach BIS-SST |
+| 5 | Datum der Erlangung der Zugangsvoraussetzung (Schulform) | codiert nach BIS-SST |
+| 6 | Ausstellungsstaat der Urkunde über die Zugangsvoraussetzung (Schulform) | codiert gemäß § 13 Abs. 4 |
 | 7 | Beginndatum des Studiums | (JJJJMMTT) |
 | 8 | Beendigungsdatum des Studiums | (JJJJMMTT) |
-| 9 | Aufenthalt von | codiert nach BIS-SST, DVUH |
-| 10 | Aufenthalt bis | codiert nach BIS-SST, DVUH |
+| 9 | Aufenthalt von incomings/outgoings | codiert nach BIS-SST, DVUH |
+| 10 | Aufenthalt bis incomings/outgoings | codiert nach BIS-SST, DVUH |
 | 11 | Mobilitätsprogramm incomings/outgoings | codiert nach BIS-SST, DVUH |
-| 12 | Aufenthaltszweck | codiert nach BIS-SST, DVUH |
-| 13 | Gastland | codiert gemäß § 13 Abs. 4 |
-| 14 | erworbene ECTS-Anrechnungspunkte | codiert nach BIS-SST, DVUH |
-| 15 | angerechnete ECTS-Anrechnungspunkte | codiert nach BIS-SST, DVUH |
-| 16 | Studiengangskennzahl | codiert nach BIS-SST, DVUH |
-| 17 | BIS-Meldedatum | codiert nach BIS-SST, DVUH |
-Zu lfd. Nr. 4 (Zugangsvoraussetzung/Schulform): Ab dem Studienjahr 2023/24 kommt es aufgrund der Angleichung an die Codex-Tabelle der öffentlichen Universitäten zu einer Änderung der Codex-Tabelle der Fachhochschulen. 2.2.2. Studiendaten für außerordentliche FH-Studierende (Lehrgänge zur Weiterbildung) von außerordentlichen Studien
-Die Datensätze beziehen sich auf außerordentliche Studierende von außerordentlichen Studien (Lehrgänge zur Weiterbildung).
+| 12 | Aufenthaltszweck incomings/outgoings | codiert nach BIS-SST, DVUH |
+| 13 | Gastland incomings/outgoings | codiert gemäß § 13 Abs. 4 |
+| 14 | Herkunftsland incomings/outgoings | codiert gemäß § 13 Abs. 4 |
+| 15 | erworbene ECTS-Anrechnungspunkte incomings/outgoings | codiert nach BIS-SST, DVUH |
+| 16 | angerechnete ECTS-Anrechnungspunkte incomings/outgoings | codiert nach BIS-SST, DVUH |
+| 17 | Studiengangskennzahl | codiert nach BIS-SST, DVUH |
+| 18 | Meldedatum | codiert nach BIS-SST, DVUH |
+| 19 | Studienkennung der öffentlichen Universitäten bei gemeinsam eingerichteten Studien | codiert nach DVUH |
+| 20 | Meldestatus | codiert nach DVUH |
+| 21 | Unterbrechungsdatum des Studiums | codiert nach BIS-SST, DVUH |
+| 22 | Wiedereintrittsdatum ins Studium | codiert nach BIS-SST, DVUH |
+2.2.2. Studiendaten für außerordentliche FH-Studierende von außerordentlichen Studien (Hochschullehrgänge)
+Die Datensätze beziehen sich auf außerordentliche Studierende von außerordentlichen Studien (Hochschullehrgänge).
 | Lfd. Nr. | Feldinhalt | Anmerkungen |
 | 1 | Matrikelnummer | codiert gemäß § 4 |
 | 2 | Kennung der Bildungseinrichtung | codiert gemäß § 12 |
 | 3 | Semesterkennzeichen | Jahreszahl (vierstellig) + S oder W |
-| 4 | Zugangsvoraussetzung (Schulform) | codiert nach BIS-SST, DVUH |
-| 5 | Datum der Erlangung der Zugangsvoraussetzung (Schulform) | codiert nach BIS-SST, DVUH |
-| 6 | Ausstellungsstaat der Urkunde | codiert nach § 13 Abs. 4 |
-| 7 | Beginndatum des Lehrganges zur Weiterbildung | (JJJJMMTT) |
-| 8 | Beendigungsdatum des Lehrganges zur Weiterbildung | (JJJJMMTT) |
-| 9 | Studienkennzahl der öffentlichen Universitäten bei gemeinsam eingerichteten Studien | codiert nach DVUH |
+| 4 | Zugangsvoraussetzung (Schulform) | codiert nach BIS-SST |
+| 5 | Datum der Erlangung der Zugangsvoraussetzung (Schulform) | codiert nach BIS-SST |
+| 6 | Ausstellungsstaat der Urkunde über die Zugangsvoraussetzung (Schulform) | codiert nach § 13 Abs. 4 |
+| 7 | Beginndatum des Hochschullehrganges | (JJJJMMTT) |
+| 8 | Beendigungsdatum des Hochschullehrganges | (JJJJMMTT) |
+| 9 | Studienkennung der öffentlichen Universitäten bei gemeinsam eingerichteten Studien | codiert nach DVUH |
+| 10 | Meldedatum | codiert nach BIS-SST, DVUH |
+| 11 | Hochschullehrgangsnummer | codiert nach BIS-SST, DVUH |
+| 12 | Meldestatus | codiert nach DVUH |
 Zu lfd. Nr. 4 (Zugangsvoraussetzung/Schulform) und 5 (Datum der Erlangung der Zugangsvoraussetzung/Schulform): bis zum Studienjahr 2021/22 erfolgt die Eingabe gemäß BIS, ab dem Studienjahr 2022/23 gemäß DVUH.
 - 3. Verarbeitung durch den Datenverbund der Universitäten und Hochschulen
 - 3.1. Studienbeitragsdaten
-Die nachfolgenden Daten werden von Fachhochschulen an den Datenverbund zum Zweck der Sicherstellung der Einhebung von Studierendenbeiträgen gemeldet. Es erfolgt keine Weitergabe der Daten an die Applikation BIS. Die Daten sind für alle ordentliche und außerordentliche FH-Studierenden mit Beitragspflicht anzuführen. Eine Beitragspflicht besteht bereits bei der Abführung des Studierendenbeitrages.
+Die nachfolgenden Daten werden von Fachhochschulen an den Datenverbund zum Zweck der Sicherstellung der Einhebung von Studierendenbeiträgen gemeldet. Es erfolgt keine Weitergabe der Daten an die Applikation BIS. Die Daten sind für alle ordentlichen und außerordentlichen FH-Studierenden mit Beitragspflicht anzuführen. Eine Beitragspflicht besteht bereits bei der Abführung des Studierendenbeitrages.
 | Lfd. Nr. | Feldinhalt | Anmerkungen |
 | 1 | Matrikelnummer des/der Studierenden | codiert gemäß § 4 |
 | 2 | Kennung der Bildungseinrichtung | codiert gemäß § 12 |
@@ -660,49 +672,54 @@ Zum Zweck der Bereitstellung von Daten für den Vollzug studienförderungsrechtl
 | 6 | Studiengangskennzahl |
 - 4. Verarbeitung durch die Applikation BIS
 Die nachfolgenden Daten werden nur mittels Applikation BIS und nicht durch den Datenverbund der Universitäten und Hochschulen verarbeitet.
-- 4.1. Studiendaten für ordentliche FH-Studierende und außerordentliche FH-Studierende (Besuch einzelner Lehrveranstaltungen) von ordentlichen Studiengängen
-Die Datensätze beziehen sich auf ordentliche Studierende von ordentlichen Studien (FH-Studiengänge) und auf außerordentlich Studierende von ordentlichen Studien (Besuch einzelner Lehrveranstaltungen).
+- 4.1. Studiendaten für ordentliche FH-Studierende und außerordentliche FH-Studierende, die einzelne Lehrveranstaltungen besuchen
+Die Datensätze beziehen sich auf ordentliche Studierende von ordentlichen Studien (FH-Studiengänge) und auf außerordentlich Studierende, die einzelne Lehrveranstaltungen besuchen.
 | Lfd. Nr. | Feldinhalt | Anmerkungen |
 | 1 | Studiengangskennzahl | codiert nach BIS-SST |
 | 2 | Standort | codiert nach BIS-SST |
 | 3 | Organisationsform | codiert nach BIS-SST |
 | 4 | Personenkennzeichen | codiert nach BIS-SST |
-| 5 | Zugangsvoraussetzung Masterstudiengang | codiert nach BIS-SST, DVUH |
-| 6 | Datum der Erlangung der Zugangsvoraussetzung Masterstudiengang | codiert nach BIS-SST, DVUH |
-| 7 | Ausstellungsstaat der Urkunden/Zugangsvoraussetzung Master | codiert nach BIS-SST, DVUH |
+| 5 | Zugangsvoraussetzung Master | codiert nach BIS-SST |
+| 6 | Datum der Erlangung der Zugangsvoraussetzung Master | codiert nach BIS-SST |
+| 7 | Ausstellungsstaat der Urkunden über die Zugangsvoraussetzung Master | codiert nach BIS-SST, DVUH |
 | 8 | Ausbildungssemester | codiert nach BIS-SST |
 | 9 | Studierendenstatus | codiert nach BIS-SST |
 | 10 | Berufstätigkeit | codiert nach BIS-SST |
 | 11 | VonNachPersKZ | codiert nach BIS-SST |
 | 12 | Förderrelevanz für das Bundesministerium | codiert nach BIS-SST |
-| 13 | Förderung des Auslandsaufenthaltes | codiert nach BIS-SST |
+| 13 | Förderung des Auslandsaufenthaltes outgoings | codiert nach BIS-SST |
 | 14 | Mobilitätsprogramm des gemeinsamen (eingerichteten) Studiums | codiert nach BIS-SST |
 | 15 | Programmnummer des gemeinsamen (eingerichteten) Studiums | codiert nach BIS-SST |
-| 16 | Studierender Typ im gemeinsamen (eingerichteten) Studiums | codiert nach BIS-SST |
+| 16 | Studierendentyp im gemeinsamen (eingerichteten) Studiums | codiert nach BIS-SST |
 | 17 | Partnerinstitution des gemeinsamen (einrichteten) Studiums | codiert nach BIS-SST |
 | 18 | Studierendenstatus im gemeinsamen (eingerichteten) Studium | codiert nach BIS-SST |
 | 19 | Ausbildungssemester im gemeinsamen (eingerichteten) Studium | codiert nach BIS-SST |
-| 20 | Partnerinstitution der incoming- und outgoing-Studierenden | codiert nach BIS-SST |
-| 21 | BIS-Meldedatum | codiert nach BIS-SST |
+| 20 | Beendigungsdatum des gemeinsam (eingerichteten) Studiums | codiert nach BIS SST |
+| 21 | Meldedatum | codiert nach BIS-SST |
 | 22 | Erhalterkennzahl | codiert nach BIS-SST |
-| 23 | duales Studium | codiert nach BIS-SST |
-Zu lfd. Nr. 5 (Zugangsvoraussetzung Masterstudiengang): Ab dem Studienjahr 2023/24 kommt es aufgrund der Angleichung an die Codex-Tabelle der öffentlichen Universitäten zu einer Änderung der Codex-Tabelle der Fachhochschulen.
-- 4.2. Studiendaten für außerordentliche FH-Studierende (Lehrgänge zur Weiterbildung)
-Die Datensätze beziehen sich auf außerordentliche Studierende von außerordentlichen Studien (Lehrgänge zur Weiterbildung).
+| 23 | Duales Studium | codiert nach BIS-SST |
+- 4.2. Studiendaten für außerordentliche FH-Studierende von Hochschullehrgängen
+Die Datensätze beziehen sich auf außerordentliche Studierende von Hochschullehrgängen
 | Lfd. Nr. | Feldinhalt | Anmerkungen |
 | 1 | Meldedatum | 15.11.JJJJ und 15.04.JJJJ |
-| 2 | Erhalter-Kennzeichen (ErhKz) | codiert nach BIS-SST |
-| 3 | Lehrgangsnummer | codiert nach BIS-SST |
+| 2 | Erhalterkennzahl | codiert nach BIS-SST |
+| 3 | Hochschullehrgangsnummer | codiert nach BIS-SST |
 | 4 | Standort | codiert nach BIS-SST |
 | 5 | Personenkennzeichen | codiert nach BIS-SST |
-| 6 | Zugangsvoraussetzung Masterlehrgang | codiert nach BIS-SST, DVUH |
-| 7 | Datum der Erlangung der Zugangsvoraussetzung Masterlehrgang | codiert nach BIS-SST, DVUH |
-| 8 | Ausstellungsstaat der Urkunde/Zugangsvoraussetzung Master | codiert gemäß § 13 Abs. 4 |
+| 6 | Zugangsvoraussetzung Master | codiert nach BIS-SST |
+| 7 | Datum der Erlangung der Zugangsvoraussetzung Master | codiert nach BIS-SST |
+| 8 | Ausstellungsstaat der Urkunde über die Zugangsvoraussetzung Master | codiert gemäß § 13 Abs. 4 |
 | 9 | Studierendenstatus | codiert nach BIS-SST |
-Zu lfd. Nr. 6 (Zugangsvoraussetzung Masterlehrgang): Ab dem Studienjahr 2023/24 kommt es aufgrund der Angleichung an die Codex-Tabelle der öffentlichen Universitäten zu einer Änderung der Codex-Tabelle der Fachhochschulen.
+| 10 | Organisationsform | codiert nach BIS-SST |
+| 11 | Mobilitätsprogramm des gemeinsamen (eingerichteten) Studiums | codiert nach BIS-SST |
+| 12 | Programmnummer des gemeinsamen (eingerichteten) Studiums | codiert nach BIS-SST |
+| 13 | Studierendentyp im gemeinsamen eingerichteten Studium | codiert nach BIS-SST |
+| 14 | Partnerinstitution des gemeinsamen (eingerichteten) Studium | codiert nach BIS-SST |
+| 15 | Studierendenstatus im gemeinsamen (eingerichteten) Studium | codiert nach BIS-SST |
+| 16 | Beendigungsdatum des gemeinsamen (eingerichteten) Studiums | codiert nach BIS-SST |
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40246737","since":"2022-10-01"} -->
+<!-- {"label":"Anl. 3","id":"NOR40255052","since":"2023-08-01","amended_by":"BGBl. II Nr. 233/2023"} -->
 
 **Anlage 3 zu § 18 Abs. 1 Studierendendaten für den Datenverbund der Universitäten und Hochschulen**
 - 1. Aufbau der Datensätze der Studierendendaten für den Datenverbund der Universitäten und Hochschulen:
@@ -719,8 +736,8 @@ Zu lfd. Nr. 6 (Zugangsvoraussetzung Masterlehrgang): Ab dem Studienjahr 2023/24 
 - 2.2 Aufbau der Personendatensätze:
 | Lfd. Nr. | Feldinhalt | Anmerkungen |
 | 1 | Matrikelnummer |
-| 2 | Sozialversicherungsnummer/Ersatzkennzeichen |
-| 3 | bereichsspezifisches Personenkennzeichen BF |
+| 2 | Sozialversicherungsnummer bzw. bereichsspezifisches Personenkennzeichen BF bzw. Ersatzkennzeichen |
+| 3 | vbPK-AS |
 | 4 | Meldende Universität bzw. Pädagogische Hochschule bzw. Privathochschule | codiert (§ 12) |
 | 5 | Bezugssemester |
 | 6 | Familienname |
@@ -790,6 +807,7 @@ Zu lfd. Nr. 6 (Zugangsvoraussetzung Masterlehrgang): Ab dem Studienjahr 2023/24 
 | 22 | Curriculum Fach 1 | 3.13 |
 | 23 | Curriculum Fach 2 | 3.13 |
 | 24 | Datum der Fortsetzungsmeldung | (JJJJMMTT); 3.13 |
+| 25 | Schließungsgrund | 3.14 |
 - 3. Feldinhalt:
 - 3.1 Die Felder 1 bis 10, 13, 15, 17 bis 20 und 25 des Personendatensatzes dürfen nicht leer übergeben werden; bei einem Heimatort in Österreich darf auch Feld 14 nicht leer übergeben werden. Die Felder 1 bis 9 des Studienbeitragsdatensatzes und die Felder 1 bis 7 und 11 bis 15 des Studiendatensatzes dürfen nicht leer übergeben werden.
 - 3.2 Bei der Codierung der allgemeinen Universitätsreife mit „00“, „35“, „52“ und „98“ ist dieses Feld mit „000000“, bei der Codierung der allgemeinen Universitätsreife mit „99“ mit „999999“ zu besetzen. Die Angabe des Codes „00“ ist längstens bis zum Ende des jeweiligen Semesters durch eine gültige Codierung zu ersetzen.
@@ -807,29 +825,35 @@ Zu lfd. Nr. 6 (Zugangsvoraussetzung Masterlehrgang): Ab dem Studienjahr 2023/24 
   - – Für Universitäten: Außerordentliche Studien und ordentliche Studien aufgrund von Studienplänen gemäß UniStG und Curricula gemäß UG sind mit „U“, ordentliche Studien nach Studienvorschriften aus der Zeit vor Inkrafttreten des UniStG sind mit „A“ zu kennzeichnen.
   - – Für Pädagogische Hochschulen: Ordentliche Studien auf Grund von Curricula gemäß HG sind mit „H“, ordentliche Studien nach Studienvorschriften aus der Zeit vor Inkrafttreten des HG sind mit „A“ zu kennzeichnen.
   - – Für gemeinsam zwischen Universitäten und Pädagogischen Hochschulen eingerichtete Studien: Sind mit „L“ zu kennzeichnen, ebenso die im Lehrverbund angebotenen Erweiterungsstudien.
-- 3.8 In Verbindung mit Zulassungsstatus V ist das Datum des Zulassungsantrages, in Verbindung mit Zulassungsstatus B das Zulassungsdatum anzugeben. In Verbindung mit dem Zulassungsstatus F ist im Regelfall das Zulassungsdatum anzugeben. Handelt es sich um ein Diplomstudium mit Studienzweigen, kann beim Übertritt in den Studienzweig der Beginn dieser Studienphase mit dem neuen Beginndatum gemeldet werden.
+- 3.8 In Verbindung mit Zulassungsstatus V ist das Datum des Zulassungsantrages, in Verbindung mit Zulassungsstatus B das Zulassungsdatum anzugeben. In Verbindung mit dem Zulassungsstatus F ist im Regelfall das Zulassungsdatum anzugeben. Handelt es sich um ein Diplomstudium mit Studienzweigen, kann beim Übertritt in den Studienzweig der Beginn dieser Studienphase mit dem neuen Beginndatum gemeldet werden. Ebenso kann in einem kombinierten Master- und Doktoratsstudium der Übertritt in den Doktoratsteil mit neuem Beginndatum gemeldet werden.
 - 3.9 Zu verwenden sind die Codes:
 | V | Antrag auf Zulassung |
 | B | Zulassung zum Studium (neu oder nach Erlöschen der Zulassung) |
 | F | Zulassung zum Studium ist aufrecht (nicht erloschen) |
 | X | Zulassung zum Studium ist erloschen |
-Eine Studienänderung ohne Zulassungscharakter (zB Wechsel des Studienzweiges, Unterstellung unter die neu geltenden Studienvorschriften) an derselben Universität bzw. Pädagogischen Hochschule ist mit „F“ zu kennzeichnen. Bei Mitbelegungen ist der Zulassungsstatus mit „F“ anzugeben, sofern nicht im gleichen Semester die Schließung erfolgt. In diesem Fall ist der Zulassungsstatus „X“ zu melden. Bei amtswegigen Mitbelegungen kann als Zulassungsstatus „B“, „F“ oder „X“ gemeldet werden.
+Eine Studienänderung ohne Zulassungscharakter (zB Wechsel des Studienzweiges, Unterstellung unter die neu geltenden Studienvorschriften, Wechsel vom Masterteil in den Doktoratsteil in einem kombinierten Master- und Doktoratsstudium) an derselben Universität bzw. Pädagogischen Hochschule ist mit „F“ zu kennzeichnen. Bei Mitbelegungen ist der Zulassungsstatus mit „F“ anzugeben, sofern nicht im gleichen Semester die Schließung erfolgt. In diesem Fall ist der Zulassungsstatus „X“ zu melden. Bei amtswegigen Mitbelegungen kann als Zulassungsstatus „B“, „F“ oder „X“ gemeldet werden.
 - 3.10 Anfängerkennzeichen:
   - – „Anfängerkennzeichen SN für Fach-1“ entspricht allen Einfachstudien, dem ersten Unterrichtsfach des Lehramtsstudiums;
   - – „Anfängerkennzeichen SN für Fach-2“ entspricht dem zweiten Unterrichtsfach bzw. der gewählten Spezialisierung.
   - – Das Anfängerkennzeichen „A“ ist im Semester der Zulassung entsprechend der Anordnung der Studienkennzahlen bei jedem Fach zu setzen, zu dem es an dieser Universität bzw. Pädagogischen Hochschule kein Vorstudium gibt. In den folgenden Semestern des Studiums bleiben diese Felder leer.
-  - – Ein Vorstudium liegt vor, wenn an dieser Universität bzw. Pädagogischen Hochschule bereits in einem früheren Semester eine Zulassung zu einem Studium erfolgte, in dem dieses Fach enthalten war. Bei einem Lehramtsstudium sind die Voraussetzungen für ein allfälliges Anfängerkennzeichen für jedes Unterrichtsfach bzw. die Spezialisierung gesondert zu prüfen. In den Sprachen der Romanistik und Slawistik ist kein Anfängerkennzeichen zu setzen, wenn schon früher eine Zulassung zur gleichen Sprache erfolgte. In der Studienrichtung Instrumentalstudium unterbleibt das Anfängerkennzeichen bei neuerlicher Wahl desselben Instrumentes im Rahmen der aktuellen Studienzulassung. Die Zulassung zu einem Bachelorstudium ist bei Vorliegen einer früheren Zulassung zum Diplomstudium derselben Studienrichtung ebenfalls ohne Anfängerkennzeichen darzustellen. Bei Zulassung zu einem dreijährigen Doktoratsstudium unterbleibt das Anfängerkennzeichen im Fall früherer Zulassung zu einem fachgleichen Doktoratsstudium mit kürzerer gesetzlicher Studiendauer.
+  - – Ein Vorstudium liegt vor, wenn an dieser Universität bzw. Pädagogischen Hochschule bereits in einem früheren Semester eine Zulassung zu einem Studium erfolgte, in dem dieses Fach enthalten war. Bei einem Lehramtsstudium sind die Voraussetzungen für ein allfälliges Anfängerkennzeichen für jedes Unterrichtsfach bzw. die Spezialisierung gesondert zu prüfen. In den Sprachen der Romanistik und Slawistik ist kein Anfängerkennzeichen zu setzen, wenn schon früher eine Zulassung zur gleichen Sprache erfolgte. In der Studienrichtung Instrumentalstudium unterbleibt das Anfängerkennzeichen bei neuerlicher Wahl desselben Instrumentes im Rahmen der aktuellen Studienzulassung. Die Zulassung zu einem Bachelorstudium ist bei Vorliegen einer früheren Zulassung zum Diplomstudium derselben Studienrichtung ebenfalls ohne Anfängerkennzeichen darzustellen. Bei Zulassung zu einem dreijährigen Doktoratsstudium unterbleibt das Anfängerkennzeichen im Fall früherer Zulassung zu einem fachgleichen Doktoratsstudium mit kürzerer gesetzlicher Studiendauer. In einem kombinierten Master- und Doktoratsstudium mit verpflichtender oder optionaler Masterarbeit unterbleibt das Anfängerkennzeichen beim Übertritt in den Doktoratsabschnitt.
 - 3.11 Das Feld ist mit dem Buchstaben „I“ zu besetzen, wenn die oder der Studierende im aktuellen Semester zu diesem Studium zugelassen wurde oder die Fortsetzung des Studiums gemeldet hat. Das Feld ist mit „A“ zu besetzen, solange die oder der Studierende die Fortsetzung des Studiums bei gleichzeitigem Auslandsaufenthalt unter Anwendung von § 92 Abs. 1 Z 1 oder 2 UG bzw. § 71 Abs. 1 Z 1 HG gemeldet hat. In Semestern einer Beurlaubung ist das Feld mit „U“ zu besetzen.
 - 3.12 Das Feld ist mit dem Datum des Erlöschens der Zulassung des Studiums und bei Diplomstudien mit Studienzweigen mit dem Datum der Beendigung dieser Studienphase beim Übertritt in den Studienzweig zu besetzen.
 - 3.13 Nur im Falle von gemeinsam eingerichteten Studien zu melden; die Datenfelder dürfen in diesem Fall nicht leer übermittelt werden.
+- 3.14 Zu verwenden sind die Codes:
+| A | Mindeststudienleistung nicht erbracht – UG § 68 (1) Z 2a |
+| B | Fehlende Fortsetzungsmeldung – UG § 68 (1) Z 2 |
+| C | Letzte zulässige Wiederholung negativ – UG § 68 (1) Z 3 |
+| D | Positiver Studienabschluss – UG § 68 (1) Z 6 |
+Die Studienschließungen aufgrund der Codes „B“, „C“ und „D“ sind nur im Falle von gemeinsam eingerichteten Studien zu melden.
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40246738","since":"2022-10-01"} -->
+<!-- {"label":"Anl. 4","id":"NOR40255053","since":"2023-08-01","amended_by":"BGBl. II Nr. 233/2023"} -->
 
 **Anlage 4 zu § 18 Abs. 2 Prüfungsdaten für den Datenverbund der Universitäten und Hochschulen**
 - 1. Auswahl der Datensätze der Prüfungsdaten für den Datenverbund der Universitäten und Hochschulen:
 - 1.1 Datensätze über die Prüfungsaktivität, welche Stundenmengen abgelegter Prüfungen, Stundenmengen abgelegter Prüfungen mit positiver Beurteilung und Mengen von ECTS-Anrechnungspunkten enthalten, die den ordentlichen Studierenden auf Grund positiver Beurteilung von Prüfungen und von wissenschaftlichen oder künstlerischen Arbeiten zuerkannt wurden, Daten über die Prüfungsaktivität von ordentlichen Studierenden, welche keine Prüfungen abgelegt haben, und
-- 1.2 Datensätze über vollständig erfolgreich abgelegte Prüfungen, die ein ordentliches Studium, einen Studienabschnitt eines Diplomstudiums, einen Universitätslehrgang, einen Vorbereitungslehrgang oder einen Hochschullehrgang abschließen.
+- 1.2 Datensätze über vollständig erfolgreich abgelegte Prüfungen, die ein ordentliches Studium, einen Studienabschnitt eines Diplomstudiums, den Masterteil eines kombinierten Master- und Doktoratsstudiums, einen Universitätslehrgang, einen Vorbereitungslehrgang oder einen Hochschullehrgang abschließen.
 - 2. Aufbau der Datensätze:
 - 2.1 Aufbau des Datensatzes zur Prüfungsaktivität:
 | Lfd. Nr. | Feldinhalt | Anmerkungen |
@@ -882,25 +906,28 @@ Eine Studienänderung ohne Zulassungscharakter (zB Wechsel des Studienzweiges, U
 - 3.5 Die Besetzung der Felder 11 bis 17 steht in direktem Zusammenhang. Der Zusammenhang wird im so genannten Prüfungsvektor, einem Feld mit fünf Positionen aus der Datei der Studienkennzahlen abgebildet. Der Prüfungsvektor für ein bestimmtes Studium ist positionsgetreu aus den Werten des Felds „Abschluss-Codes“ der ersten Kennzahl der Studienkennung zu ermitteln.
 - 3.6 Für die Besetzung der Felder 11 und 12 sind nur jene Werte aus 3.9 zulässig, die im Prüfungsvektor ermittelt wurden. Feld 12 darf nur bei kombinationspflichtigen Studien besetzt sein.
 - 3.7 Bei kombinationspflichtigen Lehramtsstudien und kombinationspflichtigen Studien an Pädagogischen Hochschulen, die an zwei Universitäten bzw. zwei Pädagogischen Hochschulen betrieben werden, gilt für 3.5 und 3.6 die Einschränkung, dass für die Bildung des Prüfungsvektors und für die Besetzung der Felder 11 und 12 von jeder der beteiligten Universitäten bzw. Pädagogischen Hochschulen nur jenes Fach (und damit jene Position) heranzuziehen ist, das dem eigenen Studienangebot entspricht. Die Felder, die der anderen Universität bzw. Pädagogischen Hochschule zuzuordnen sind, bleiben grundsätzlich leer.
-- 3.8 Unter Berücksichtigung der Beziehung zwischen den Studienkennzahlen und den korrespondierenden Positionen im Prüfungsvektor ergibt sich für jeden Abschnittscode eindeutig die Position jenes Feldes, in welchem das Datum einer konkreten, das Studium oder einen Studienabschnitt abschließenden, Prüfung (Studienleistung) zu setzen ist. Die Datumsfelder der das Studium oder einen Studienabschnitt abschließenden Prüfungen (Studienleistungen) werden entsprechend dem Studienfortschritt besetzt, bis die Zulassung zu diesem Studium erloschen ist; Prüfungsdaten, die bereits in früheren Semestern zur Verfügung gestellt wurden, sind auch bei weiteren Meldungen in den Daten anzuführen. Für nicht kombinationspflichtige Studien gilt: ist die Position 5 im Prüfungsvektor besetzt, so ist das Datum in Feld 17 das Abschlussdatum des Studiums; ansonsten wird das Studium mit der Angabe des Datums in Feld 15 abgeschlossen.
+- 3.8 Unter Berücksichtigung der Beziehung zwischen den Studienkennzahlen und den korrespondierenden Positionen im Prüfungsvektor ergibt sich für jeden Abschnittscode eindeutig die Position jenes Feldes, in welchem das Datum einer konkreten, das Studium oder einen Studienabschnitt abschließenden, Prüfung (Studienleistung) zu setzen ist. Die Datumsfelder der das Studium oder einen Studienabschnitt abschließenden Prüfungen (Studienleistungen) werden entsprechend dem Studienfortschritt besetzt, bis die Zulassung zu diesem Studium erloschen ist; Datumsfelder im Falle von Diplomstudien mit mehr als einem Abschnitt, die bereits in früheren Semestern zur Verfügung gestellt wurden, sind auch bei weiteren Meldungen in den Daten anzuführen. Für nicht kombinationspflichtige Studien gilt: ist die Position 5 im Prüfungsvektor besetzt, so ist das Datum in Feld 17 das Abschlussdatum des Studiums; ansonsten wird das Studium mit der Angabe des Datums in Feld 15 abgeschlossen.
 - 3.9 Für die Felder 11 und 12 sind folgende Werte mit den angegebenen Bedeutungen vorgesehen, wobei bei den Codes R, W und S im Studienverlauf der jeweils höherwertige den niedriger wertigen überschreibt:
 | leer | noch keine das Studium oder einen Studienabschnitt abschließende Prüfung (Studienleistung) oder (bei Feld 12) für dieses Studium keine Angabe erlaubt |
 | R | den 1. Studienabschnitt abschließende Prüfung eines ordentlichen Studiums mit Abschnitten (z. B. 1. Diplomprüfung) |
-| W | den 2. Studienabschnitt abschließende Prüfung eines ordentlichen Studiums mit drei Abschnitten (z.B. 2. Diplomprüfung) |
+| W | den 2. Studienabschnitt abschließende Prüfung eines ordentlichen Studiums mit drei Abschnitten (z. B. 2. Diplomprüfung) |
+| M | Masterprüfung in einem kombinierten Master- und Doktoratsstudium mit verpflichtender Masterarbeit |
+| N | Masterprüfung in einem kombinierten Master- und Doktoratsstudium mit optionaler Masterarbeit |
 | S | abschließende Prüfung (Studienleistung) eines ordentlichen Studiums, unabhängig von der Zahl der Abschnitte (letzte Diplomprüfung, Bachelor- oder Masterprüfung, Approbation der wissenschaftlichen/künstlerischen Abschlussarbeit) und eines Erweiterungsstudiums gemäß § 54c. UG |
 | P | (abschließendes) Rigorosum eines Doktoratsstudiums |
+| Q | (abschließendes) Rigorosum eines kombinierten Master- und Doktoratsstudiums |
 | U | Abschlussprüfung eines Universitäts-, Hochschul- oder Vorbereitungslehrganges, Abschluss eines Studiums für die Gleichwertigkeit, Abschluss eines Erweiterungsstudiums (nicht aber jene gemäß § 54c. UG) und Abschluss eines Masterstudiums für das Lehramt Sekundarstufe (Allgemeinbildung) in nur einem Unterrichtsfach |
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40246739","since":"2022-10-01"} -->
+<!-- {"label":"Anl. 5","id":"NOR40255054","since":"2023-08-01","amended_by":"BGBl. II Nr. 233/2023"} -->
 
 **Anlage 5 zu § 18 Abs. 4 Studienberechtigungsprüfungsdaten**
 - 1. Aufbau der Datensätze der Studienberechtigungsprüfungsdaten:
 | Lfd. Nr. | Feldinhalt | Anmerkungen |
 | 1 | Laufende Nummer des Studienberechtigungsfalles an der Universität bzw. Pädagogischen Hochschule bzw. der Fachhochschule |
 | 2 | Matrikelnummer |
-| 3 | Sozialversicherungsnummer/Ersatzkennzeichnung |
-| 4 | bereichsspezifisches Personenkennzeichen BF |
+| 3 | Sozialversicherungsnummer bzw. bereichsspezifisches Personenkennzeichen BF bzw. Ersatzkennzeichen |
+| 4 | vbPK-AS |
 | 5 | meldende Universität bzw. Pädagogische Hochschule bzw. Fachhochschule | codiert (§ 12) |
 | 6 | Geburtsdatum | (JJJJMMTT) |
 | 7 | Geschlecht | M, W, X, O, I oder K |
@@ -915,7 +942,7 @@ Eine Studienänderung ohne Zulassungscharakter (zB Wechsel des Studienzweiges, U
 - 2.2 Besitzt die Bewerberin oder der Bewerber bzw. die Kandidatin oder der Kandidat keine Matrikelnummer, ist „00000000“ anzugeben.
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40246740","since":"2022-10-01"} -->
+<!-- {"label":"Anl. 6","id":"NOR40255055","since":"2023-08-01","amended_by":"BGBl. II Nr. 233/2023"} -->
 
 **Anlage 6 zu § 19 Abs. 1 Studierendendaten für die Gesamtevidenzen der Studierenden an Universitäten und Pädagogischen Hochschulen**
 | Lfd. Nr. | Feldinhalt | Anmerkungen |
@@ -966,9 +993,11 @@ Eine Studienänderung ohne Zulassungscharakter (zB Wechsel des Studienzweiges, U
 | 45 | Abschlussdatum Doktorat oder sonstiger Abschluss | (JJJJMMTT) |
 | 46 | Informationen zu Fehlermeldungen |
 | 47 | Mobilitätsbonus | 3.4.3 der Anlage 4 |
+| 48 | Schließungsgrund | 3.14 der Anlage 3 |
+Der Gesamtevidenz ist ausschließlich der Schließungsgrund „Mindeststudienleistung nicht erbracht (Code A)“ zu melden.
 
 ## Anl. 7
-<!-- {"label":"Anl. 7","id":"NOR40246741","since":"2022-10-01"} -->
+<!-- {"label":"Anl. 7","id":"NOR40255056","since":"2023-08-01","amended_by":"BGBl. II Nr. 233/2023"} -->
 
 **Anlage 7 zu § 19 Abs. 3 Studierendendaten für die Gesamtevidenz der Studierenden der Fachhochschulen**
 - 1. Merkmale ordentlicher Studien:
@@ -982,27 +1011,28 @@ Eine Studienänderung ohne Zulassungscharakter (zB Wechsel des Studienzweiges, U
 | 7 | Staat des Heimatortes | codiert gemäß § 13 Abs. 4 |
 | 8 | Postleitzahl des Heimatortes | codiert nach BIS-SST, DVUH |
 | 9 | Bezeichnung des Heimatortes | codiert nach BIS-SST, DVUH |
-| 10 | Zugangsvoraussetzung (Schulform) | codiert nach BIS-SST, DVUH |
-| 11 | Zugangsvoraussetzung (Master-Studiengang) | codiert nach BIS-SST, DVUH |
-| 12 | Datum der Erlangung der Zugangsvoraussetzung (Schulform) | codiert nach BIS-SST, DVUH |
-| 13 | Datum der Erlangung der Zugangsvoraussetzung (Master-Studiengang) | codiert nach BIS-SST, DVUH |
-| 14 | Ausstellungsstaat der Urkunde | codiert gemäß § 13 Abs. 4 |
-| 15 | Studiengang |
-| 16 | Studiengangs Art |
-| 17 | Standort | codiert nach BIS-SST |
-| 18 | Organisationsform | codiert nach BIS-SST |
-| 19 | Startsemester des Studiengangs |
-| 20 | Beginndatum des Studiums | (JJJJMMTT) |
-| 21 | Beendigungsdatum des Studiums | (JJJJMMTT) |
-| 22 | Ausbildungssemester | codiert nach BIS-SST |
-| 23 | Studierendenstatus | codiert nach BIS-SST |
-| 24 | Studienanfänger/in |
-| 25 | Berufstätigkeit | codiert nach BIS-SST |
-| 26 | VonNachPersKZ | codiert nach BIS-SST |
-- 2. Merkmale außerordentlicher Studien in Form von Lehrgängen zur Weiterbildung:
+| 10 | Zugangsvoraussetzung (Schulform) | codiert nach BIS-SST |
+| 11 | Zugangsvoraussetzung Master | codiert nach BIS-SST |
+| 12 | Datum der Erlangung der Zugangsvoraussetzung (Schulform) | codiert nach BIS-SST |
+| 13 | Datum der Erlangung der Zugangsvoraussetzung Master | codiert nach BIS-SST |
+| 14 | Ausstellungsstaat der Urkunde über die Zugangsvoraussetzung (Schulform) | codiert gemäß § 13 Abs. 4 |
+| 15 | Ausstellungsstaat der Urkunde über die Zugangsvoraussetzung Master | codiert nach BIS-SST, DVUH |
+| 16 | Studiengangskennzahl | codiert nach BIS-SST, DVUH |
+| 17 | Studiengangsart | codiert nach BIS-SST |
+| 18 | Standort | codiert nach BIS-SST |
+| 19 | Organisationsform | codiert nach BIS-SST |
+| 20 | Startsemester des Studiengangs |
+| 21 | Beginndatum des Studiums | (JJJJMMTT) |
+| 22 | Beendigungsdatum des Studiums | (JJJJMMTT) |
+| 23 | Ausbildungssemester | codiert nach BIS-SST |
+| 24 | Studierendenstatus | codiert nach BIS-SST |
+| 25 | Studienanfänger/in |
+| 26 | Berufstätigkeit | codiert nach BIS-SST |
+| 27 | VonNachPersKZ | codiert nach BIS-SST |
+- 2. Merkmale außerordentlicher Studien in Form von Hochschullehrgängen:
 | Lfd. Nr. | Feldinhalt | Anmerkungen |
 | 1 | Personenkennzeichen | codiert nach BIS-SST |
-| 2 | Matrikelnummer der/des Studierenden | Codiert gemäß § 4 |
+| 2 | Matrikelnummer der/des Studierenden | codiert gemäß § 4 |
 | 3 | Bereichsspezifisches Personenkennzeichen BF |
 | 4 | Geburtsdatum | codiert nach BIS-SST, DVUH |
 | 5 | Staatsangehörigkeit | codiert gemäß § 13 Abs. 4 |
@@ -1010,17 +1040,19 @@ Eine Studienänderung ohne Zulassungscharakter (zB Wechsel des Studienzweiges, U
 | 7 | Staat des Heimatortes | codiert gemäß § 13 Abs. 4 |
 | 8 | Postleitzahl des Heimatortes | codiert nach BIS-SST, DVUH |
 | 9 | Bezeichnung des Heimatort | codiert nach BIS-SST, DVUH |
-| 10 | Zugangsvoraussetzung (Schulform) | codiert gemäß BIS-VO, DVUH |
-| 11 | Zugangsvoraussetzung (Masterlehrgang) | codiert gemäß BIS-VO, DVUH |
-| 12 | Datum der Erlangung der Zugangsvoraussetzung (Schulform) | codiert gemäß BIS-VO, DVUH |
-| 13 | Datum der Erlangung der Zugangsvoraussetzung (Masterlehrgang) | codiert gemäß BIS-SST, DVUH |
-| 14 | Ausstellungsstaat der Urkunde | codiert gemäß § 13 Abs. 4 |
-| 15 | Beginndatum des Lehrganges zur Weiterbildung | (JJJJMMTT) |
-| 16 | Beendigungsdatum des Lehrganges zur Weiterbildung | (JJJJMMTT) |
-| 17 | Studierendenstatus | codiert nach BIS-SST |
-| 18 | Lehrgang |
-| 19 | Lehrgangs Art |
-- 3. Merkmale außerordentlicher Studien in Form des Besuches einzelner Lehrveranstaltungen ordentlicher Studien:
+| 10 | Zugangsvoraussetzung (Schulform) | codiert gemäß BIS-SST |
+| 11 | Zugangsvoraussetzung Master | codiert gemäß BIS-SST |
+| 12 | Datum der Erlangung der Zugangsvoraussetzung (Schulform) | codiert gemäß BIS-SST |
+| 13 | Datum der Erlangung der Zugangsvoraussetzung Master | codiert gemäß BIS-SST |
+| 14 | Ausstellungsstaat der Urkunde über die Zugangsvoraussetzung (Schulform) | codiert gemäß § 13 Abs. 4 |
+| 15 | Ausstellungsstaat der Urkunde über die Zugangsvoraussetzung Master | codiert nach BIS-SST, DVUH |
+| 16 | Beginndatum des Studiums | (JJJJMMTT) |
+| 17 | Beendigungsdatum des Studiums | (JJJJMMTT) |
+| 18 | Studierendenstatus | codiert nach BIS-SST |
+| 19 | Hochschullehrgangsnummer | codiert nach BIS-SST |
+| 20 | Hochschullehrgangsart | codiert nach BIS-SST |
+| 21 | Organisationsform | codiert nach BIS-SST |
+- 3. Merkmale außerordentlicher Studien in Form des Besuches einzelner Lehrveranstaltungen:
 | Lfd. Nr. | Feldinhalt | Anmerkungen |
 | 1 | Personenkennzeichen | codiert nach BIS-SST |
 | 2 | Matrikelnummer | codiert gemäß § 4 |
@@ -1031,13 +1063,14 @@ Eine Studienänderung ohne Zulassungscharakter (zB Wechsel des Studienzweiges, U
 | 7 | Staat des Heimatortes | codiert gemäß § 13 Abs. 4 |
 | 8 | Postleitzahl des Heimatortes | codiert nach BIS-SST, DVUH |
 | 9 | Bezeichnung des Heimatortes | codiert nach BIS-SST, DVUH |
-| 10 | Studiengang |
+| 10 | Studiengangskennzahl | codiert nach BIS-SST, DVUH |
 | 11 | Studierendenstatus | codiert nach BIS-SST |
 | 12 | Studienanfänger/in |
-| 13 | Mobilitätsprogramm incomings/outgoings | codiert nach BIS-SST, DVUH |
+| 13 | Beginndatum Besuch einzelner Lehrveranstaltungen | codiert nach BIS-SST |
+| 14 | Beendigungsdatum Besuch einzelner Lehrveranstaltungen | codiert nach BIS-SST |
 
 ## Anl. 8
-<!-- {"label":"Anl. 8","id":"NOR40246742","since":"2022-10-01"} -->
+<!-- {"label":"Anl. 8","id":"NOR40255057","since":"2023-08-01","amended_by":"BGBl. II Nr. 233/2023"} -->
 
 **Anlage 8 zu § 20 Studierendendaten der Privathochschulen für die Bundesministerin oder den Bundesminister**
 - 1. Aufbau der Datensätze der Studierendendaten der Privathochschulen
@@ -1062,33 +1095,47 @@ Eine Studienänderung ohne Zulassungscharakter (zB Wechsel des Studienzweiges, U
 | 14 | Gemeindekennziffer des Heimatortes |
 | 15 | Aufnahmedatum der/des Studierenden in den Studiengang | (JJJJMMTT) |
 | 16 | Aufnahme als Studienanfänger/in (1) oder Studienfortsetzer/in (2) |
-| 17 | Beendigungsdatum des Studiums | (JJJJMMTT) |
-| 18 | Beendigungsform | gemäß 4 |
-| 19 | Status im Studium | codiert |
-| 20 | Mobilitätsprogramm | codiert gemäß Z 2 der Anlage 2 |
-| 21 | Gastland | codiert gemäß § 13 Abs. 4 |
-Die Felder 1 bis 16 dürfen nicht leer übergeben werden. Bei den Datensätzen gemäß Z 1.2 dürfen auch die Felder 17 und 18 nicht leer übergeben werden.
+| 17 | Lehrgang mit Bachelorabschluss, Zugangsvoraussetzung | gemäß Pkt. 4 |
+| 18 | Lehrgang mit Masterabschluss, Zugangsvoraussetzung | gemäß Pkt. 4 |
+| 19 | Beendigungsdatum des Studiums | (JJJJMMTT) |
+| 20 | Beendigungsform | gemäß Pkt. 5 |
+| 21 | Status im Studium | codiert |
+| 22 | Mobilitätsprogramm | codiert gemäß Z 2 der Anlage 2 |
+| 23 | Gastland | codiert gemäß § 13 Abs. 4 |
+Die Felder 1 bis 16 dürfen nicht leer übergeben werden. Bei Universitäts- oder Hochschullehrgängen, die als Bachelor- oder Masterstudien eingerichtet sind, dürfen die Felder 17 und 18 nicht leer übergeben werden. Bei den Datensätzen gemäß Z 1.2 dürfen auch die Felder 19 und 20 nicht leer übergeben werden.
 - 3. Art des Studiums:
 | 1 | Bachelorstudium |
 | 2 | Diplomstudium |
 | 3 | Master- bzw. Lizentiatsstudium |
 | 4 | Doktoratsstudium |
-| 5 | Lehrgang mit Masterabschluss |
-| 6 | Lehrgang mit Abschluss „Akademische/r“ |
-| 7 | Vorbereitungslehrgang |
-| 8 | Sonstiger Lehrgang |
+| 5 | Lehrgang mit Masterabschluss gemäß PUG |
+| 6 | Lehrgang mit Bachelorabschluss |
+| 7 | Lehrgang mit Masterabschluss |
+| 8 | Lehrgang mit Abschluss „Akademische/r“ |
+| 9 | Vorbereitungslehrgang |
+| 10 | Sonstiger Lehrgang |
 Zu lfd. Nr. 1: unter dem Begriff „Bachelorstudium“ sind auch Bakkalaureatsstudien zu subsumieren.
 Zu lfd. Nr. 3: unter dem Begriff „Master- bzw. Lizentiatsstudienstudium“ sind auch Magisterstudien zu subsumieren.
-- 4 . Beendigungsform:
+Zu lfd. Nr. 5: unter dem Begriff „Lehrgang mit Masterabschluss (nach PUG)“ sind all jene Lehrgänge zu erfassen, die gemäß PUG als Universitätslehrgänge akkreditiert wurden.
+Zu lfd. Nr. 6 und 7: Universitäts- oder Hochschullehrgänge nach PrivHG, die als Bachelor- oder Masterstudien eingerichtet sind.
+- 4. Zugangsvoraussetzung für Universitäts – oder Hochschullehrgänge, die als Bachelor- oder Masterstudien eingerichtet sind:
+| 1 | Bachelor: allgemeine Universitätsreife (Inland) und mehrjährige einschlägige Berufserfahrung |
+| 2 | Bachelor: allgemeine Universitätsreife (Ausland) und mehrjährige einschlägige Berufserfahrung |
+| 3 | Bachelor Professional: einschlägige berufliche Qualifikation |
+| 4 | Bachelor Professional: mehrjährige einschlägige Berufserfahrung |
+| 5 | Master: Abschluss Studium (Inland) und mehrjährige einschlägige Berufserfahrung |
+| 6 | Master: Abschluss Studium (Ausland) und mehrjährige einschlägige Berufserfahrung |
+| 7 | Master (EMBA): Zulassung mit einschlägiger beruflicher Qualifikation |
+- 5. Beendigungsform:
 | 1 | Erfolgreicher Abschluss |
 | 2 | Beendigung ohne Abschluss |
 | 3 | Studienunterbrechung |
-- 5. Institutioneller Status
+- 6. Institutioneller Status:
 | 1 | Privathochschule |
 | 2 | Privatuniversität |
 
 ## Anl. 9
-<!-- {"label":"Anl. 9","id":"NOR40246743","since":"2022-10-01"} -->
+<!-- {"label":"Anl. 9","id":"NOR40255058","since":"2023-08-01","amended_by":"BGBl. II Nr. 233/2023"} -->
 
 **Anlage 9 zu § 21 Abs. 1 und § 30 Abs. 1 Personaldaten der Universitäten für die Bundesministerin oder den Bundesminister**
 - 1. Aufbau der Datensätze des Personals der Universitäten:
@@ -1173,6 +1220,7 @@ Zu lfd. Nr. 3: unter dem Begriff „Master- bzw. Lizentiatsstudienstudium“ sin
 | 86 | Universitätsprofessor/in (§ 99 Abs. 4 UG via Assoziierte/r Professor/in) |
 | 87 | Assoziierte/r Professor/in (§ 99 Abs. 6 UG/§ 27 KV) – Personengruppe der Universitätsprofessor/inn/en |
 | Die Angabe einer Verwendung mit dem Zusatz „(KV)“ ist nur bei solchen Personen zulässig, die in die entsprechenden Verwendungsgruppen gemäß Kollektivvertrag für die Arbeitnehmer/innen der Universitäten eingereiht wurden. |
+| 88 | Assistenzprofessor/in (KV) (Karrierepfad gemäß § 99 Abs. 5 und 6 UG) |
 - 3.7 Funktion:
 | 1 | Rektor/in |
 | 2 | Vizerektor/in |
@@ -1182,7 +1230,7 @@ Zu lfd. Nr. 3: unter dem Begriff „Master- bzw. Lizentiatsstudienstudium“ sin
 | 6 | Leiter/in einer Organisationseinheit mit anderen Aufgaben |
 
 ## Anl. 10
-<!-- {"label":"Anl. 10","id":"NOR40246744","since":"2022-10-01"} -->
+<!-- {"label":"Anl. 10","id":"NOR40255059","since":"2023-08-01","amended_by":"BGBl. II Nr. 233/2023"} -->
 
 **Anlage 10 zu § 21 Abs. 2 und 3 Personaldaten von Fachhochschulen und Privathochschulen für die Bundesministerin oder den Bundesminister**
 - 1. Aufbau der Datensätze des Personals von Fachhochschulen und Privathochschulen:
@@ -1203,12 +1251,12 @@ Zu lfd. Nr. 3: unter dem Begriff „Master- bzw. Lizentiatsstudienstudium“ sin
 - 2. Feldinhalt:
 - 2.1 Höchste abgeschlossene Ausbildung:
 | 1 | Universitätsabschluss mit Doktorats- oder PhD-Abschluss (als Zweit- oder Drittabschluss) |
-| 2 | Universitäts- oder Hochschulabschluss auf Diplom- oder Masterebene, Doktorat der Medizin (Human- und Zahnmedizin) sowie Doktorat aufgrund von Studienvorschriften aus der Zeit vor dem Inkrafttreten des Allgemeinen Hochschul-Studiengesetzes, BGBl. Nr. 177/1966, oder Abschluss eines Universitätslehrganges oder Lehrganges universitären Charakters mit Mastergrad (§ 51 Abs. 2 Z 23 UG oder §§ 26 Abs. 1 und 28 Abs. 1 des Bundesgesetzes über die Studien an den Universitäten (Universitäts-Studiengesetz – UniStG), BGBl. I Nr. 48/1997) oder eines Lehrganges zur Weiterbildung (§ 9 Abs. 2 FHStG) mit Mastergrad |
+| 2 | Universitäts- oder Hochschulabschluss auf Diplom- oder Masterebene, Doktorat der Medizin (Human- und Zahnmedizin) sowie Doktorat aufgrund von Studienvorschriften aus der Zeit vor dem Inkrafttreten des Allgemeinen Hochschul-Studiengesetzes, BGBl. Nr. 177/1966, oder Abschluss eines Universitätslehrganges oder Lehrganges universitären Charakters mit Mastergrad (§ 51 Abs. 2 Z 23 UG oder §§ 26 Abs. 1 und 28 Abs. 1 des Bundesgesetzes über die Studien an den Universitäten (Universitäts-Studiengesetz – UniStG), BGBl. I Nr. 48/1997) oder eines Hochschullehrganges (§ 9 FHG) mit Mastergrad |
 | 3 | Fachhochschulabschluss auf Diplom- oder Masterebene |
 | 4 | Universitäts- oder Hochschulabschluss auf Bachelorebene (einschließlich Kurzstudien) |
 | 5 | Fachhochschulabschluss auf Bachelorebene |
 | 6 | Diplom einer Akademie für Lehrerbildung, Akademie für Sozialarbeit, Medizinisch- technischen Akademie, Hebammenakademie, Militärakademie oder einer anderen anerkannten postsekundären Bildungseinrichtung |
-| 7 | anderer tertiärer Bildungsabschluss (Kolleg, Meisterprüfung, Universitätslehrgang oder Lehrgang gemäß § 14a Abs. 3 FHStG, mit dem kein akademischer Grad verbunden war) |
+| 7 | anderer tertiärer Bildungsabschluss (Kolleg, Meisterprüfung, Universitätslehrgang) oder Hochschullehrgang gemäß § 9 FHG, mit dem kein akademischer Grad verbunden war |
 | 8 | Reifeprüfung einer allgemein bildenden höheren Schule |
 | 9 | Reife- und Diplomprüfung einer berufsbildenden oder lehrer- und erzieherbildenden höheren Schule |
 | 10 | Lehrabschlussprüfung, berufsbildende mittlere Schule oder vergleichbare Berufsausbildung |
@@ -1240,7 +1288,7 @@ Zu lfd. Nr. 3: unter dem Begriff „Master- bzw. Lizentiatsstudienstudium“ sin
 | 4 | Mitglied des Kollegiums |
 | 5 | Studiengangsleiter/in |
 | 6 | Leiter/in einer Organisationseinheit der postsekundären Bildungseinrichtung |
-| 7 | Mitglied des Entwicklungsteams (gemäß § 8 Abs. 4 FHStG) |
+| 7 | Mitglied des Entwicklungsteams (gemäß § 8 Abs. 4 FHG) |
 - 2.6 Funktion (Privathochschule):
 | 1 | Leiter/in der postsekundären Bildungseinrichtung |
 | 2 | stv. Leiter/in der postsekundären Bildungseinrichtung |
@@ -1251,7 +1299,7 @@ Zu lfd. Nr. 3: unter dem Begriff „Master- bzw. Lizentiatsstudienstudium“ sin
 | 7 | Leiter/in einer Organisationseinheit der postsekundären Bildungseinrichtung |
 
 ## Anl. 11
-<!-- {"label":"Anl. 11","id":"NOR40246745","since":"2022-10-01"} -->
+<!-- {"label":"Anl. 11","id":"NOR40255060","since":"2023-08-01","amended_by":"BGBl. II Nr. 233/2023"} -->
 
 **Anlage 11 zu § 22 Abs. 2 Statistische Auswertungen von Studierendendaten der Universitäten**
 - 1. Allgemeine Zählbedingung:
@@ -1287,7 +1335,7 @@ Erweiterungsstudien gemäß den §§ 54a, 54b und 54c UG werden in den Studienme
 | Definition: | sind Studien, zu denen im betreffenden Semester an dieser Universität eine Fortsetzungsmeldung erfolgt, obwohl die Zulassung an einer anderen Universität oder Pädagogischen Hochschule besteht. |
 | Kriterium: | Ein Studium, dessen Kennzeichnung die Kennbuchstaben dieser Universität nicht enthält. |
 - 3.5 SA – abgeschlossene Studien:
-| Definition: | sind alle ordentlichen Studien oder Universitätslehrgänge, die im betreffenden Studienjahr an dieser Universität abgeschlossen wurden und bei gemeinsam eingerichteten Studien jene abgeschlossenen Studien, bei denen der Verteilungsschlüssel größer als Null war. |
+| Definition: | sind alle ordentlichen Studien oder Universitätslehrgänge, die im betreffenden Studienjahr an dieser Universität abgeschlossen wurden (inkl. Zwischenabschlüsse in kombinierten Master- und Doktoratsstudien) und bei gemeinsam eingerichteten Studien jene abgeschlossenen Studien, bei denen der Verteilungsschlüssel größer als Null war. |
 | Kriterien: | – Ein ordentliches Studium oder ein Universitätslehrgang mit den Kennbuchstaben dieser Universität in der Studienkennung wurde durch erfolgreiche Ablegung aller im Curriculum vorgesehenen Prüfungen und positive Beurteilung vorgesehener wissenschaftlicher oder künstlerischer Arbeiten abgeschlossen, oder – ein ordentliches Studium mit den Kennbuchstaben einer Pädagogischen Hochschule oder Universität, mit der das Studium gemeinsam eingerichtet ist, wurde – sofern der Verteilungsschlüssel des gemeinsam eingerichteten Studiums größer als Null ist – durch erfolgreiche Ablegung aller im Curriculum vorgesehenen Prüfungen und positive Beurteilung vorgesehener wissenschaftlicher oder künstlerischer Arbeiten abgeschlossen. |
 - 4. Ergänzende Statistikregeln:
 - 4.1 Bei Untergliederung der Studierenden in ordentliche und außerordentliche sind als außerordentliche Studierende nur jene zu zählen, die nicht gleichzeitig auch als ordentliche Studierende zugelassen sind. Die amtswegigen Mitbelegerinnen und Mitbeleger sind den ordentlichen Studierenden zuzuordnen, wenn der Verteilungsschlüssel größer als Null ist.
@@ -1418,7 +1466,7 @@ Erweiterungsstudien gemäß den §§ 38b, 38c und 38d HG werden in den Studienme
 (Anm.: Anlage 16 als PDF dokumentiert)
 
 ## Anl. 16
-<!-- {"label":"Anl. 16","id":"NOR40246750","since":"2022-10-01"} -->
+<!-- {"label":"Anl. 16","id":"NOR40255061","since":"2023-08-01","amended_by":"BGBl. II Nr. 233/2023"} -->
 
 **Anlage 16 zu § 31 Abs. 2 Personal-, Betriebs- und Erhaltungsaufwand der Pädagogischen Hochschulen für Zwecke der Bundesstatistik**
 - 1. Gesamtdatensatz des Personalaufwandes:
@@ -1451,7 +1499,7 @@ Erweiterungsstudien gemäß den §§ 38b, 38c und 38d HG werden in den Studienme
 - 3.2 Das Datum ist nach dem Muster „JJJJMMTT“ zu besetzen, z.B. „20031001“.
 - 3.3 Anzugeben sind Anschrift und Bezeichnung des Erhalters.
 - 3.4 Die Identifikationsnummer ist gemäß der vom Bundesminister für Bildung, Wissenschaft und Forschung zur Verfügung gestellten, österreichischen Schulendatei festzulegen.
-- 3.5 Wertevorrat: „M“ für männlich, „W“ für weiblich und „X“ für divers.
+- 3.5 Codierung nach § 13 Abs. 3.
 - 3.6 Das Geburtsjahr ist im Format „JJJJ“ anzugeben.
 - 3.7 Anzugeben ist die höchste erfolgreich abgeschlossene (schulische bzw. universitäre) Ausbildung, soweit sie Anstellungserfordernis war.
 - 3.8 Bei Personen, die in einem Dienstverhältnis zum Bund stehen, ist die Verwendungs- und Besoldungsgruppe nach den für den jeweiligen Bediensteten maßgeblichen dienst- und besoldungsrechtlichen Vorschriften anzugeben (z.B. PH1, PH2, PH3, ph1, ph2, ph3). Bei Personen, die in einem Dienstverhältnis zu einem anderen Rechtsträger stehen, ist die Verwendung nach den für den jeweiligen Bediensteten maßgeblichen (arbeitsvertraglichen) Vorschriften anzugeben.
