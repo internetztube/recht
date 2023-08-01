@@ -116,7 +116,7 @@ language_status: "official"
 | Datum der Prioritätenklassifizierung: | 1.12.2020 |
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40248794","since":"2022-12-15","amended_by":"BGBl. II Nr. 447/2022"} -->
+<!-- {"label":"Anl. 2","id":"NOR40254016","since":"2023-08-01","amended_by":"BGBl. II Nr. 221/2023"} -->
 
 **Anhang 2**
 | Kärnten |
@@ -359,11 +359,12 @@ language_status: "official"
 | Prioritätenklasse: | gesichert |
 | Datum der Prioritätenklassifizierung: | 15.10.2021 |
 | ALTLAST K29: BBU Miniumfabrik Saag |
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Klagenfurt Land Techelsberg am Wörther See Tibitsch (72185) 193, 196, 213/10, 216, 674/1, 1025/158, 1053 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Klagenfurt Land Techelsberg am Wörther See Tibitsch (72185) 193, 196/1, 196/2, 213/10, 216, 674/1, 675, 989/1, 1022/1, 1025/158, 1053 |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 1.11.2012 |
 | Prioritätenklasse: | 3 |
 | Datum der Prioritätenklassifizierung: | 1.11.2012 |
+| *) Mit der Verordnung BGBl. II Nr. 221/2023 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 196/1, 196/2, 675, 989/1, 1022/1 wurden ergänzt und die Grundstücksnummer 196 wurde gestrichen. |
 | ALTLAST K30: Deponie Kautscheleweg – Mageregger Straße |
 | Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Klagenfurt Klagenfurt Ehrenthal (72106) 389/2, 392/1, 392/3, 416/2 |
 | Art der Altlast: | Altablagerung |
@@ -394,9 +395,18 @@ language_status: "official"
 | Datum der Altlastausweisung: | 1. Juni 2022 |
 | Prioritätenklasse: | 3 |
 | Datum der Prioritätenklassifizierung: | 1. Juni 2022 |
+| ALTLAST K34: Deponie Asbestschieferwerk Wietersdorfer |
+| Bezirk: | Sankt Veit an der Glan |
+| Gemeinde: | Klein St. Paul |
+| Katastralgemeinde: | Ober St. Paul (74121) |
+| Grundstücksnummern: | 30/2, 163/3 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 1.8.2023 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 1.8.2023 |
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40248795","since":"2022-12-15","amended_by":"BGBl. II Nr. 447/2022"} -->
+<!-- {"label":"Anl. 3","id":"NOR40254017","since":"2023-08-01","amended_by":"BGBl. II Nr. 221/2023"} -->
 
 **Anhang 3**
 | Niederösterreich |
@@ -833,11 +843,12 @@ language_status: "official"
 | Prioritätenklasse: | saniert |
 | Datum der Prioritätenklassifizierung: | 15.4.2011 |
 | ALTLAST N53: Teerfabrik Rütgers – Angern |
-| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Gänserndorf Angern an der March Angern (6001) 616/2, 620/3, 621, 625, 626, 627, 711, 712/1, 712/2, 713, 714, 715, 716/1, 716/2, 716/3, 716/4, 716/5, 716/8, 716/9, 716/10, 716/11, 716/12, 716/13, 716/15, 716/16, 716/17, 716/18, 716/19, 716/20, 716/21, 716/22, 716/24, 716/26, 716/27, 716/28, 716/29, 716/30, 716/31, 716/32, 716/33, 716/34, 716/35, 716/36, 716/37, 716/38, 716/39, 716/40, 716/41, 716/42, 716/43, 716/45, 716/46, 716/47, 716/48, 716/49, 716/50, 716/51, 716/52, 716/53, 716/54, 716/55, 716/61, 716/62, 716/65, 716/69, 716/70, 716/73, 716/74, 716/78, 716/79, 716/80, 716/81, 716/82, 716/83, 716/84, 716/85, 716/86, 716/89, 716/90, 716/91, 716/92, 716/93, 716/94, 716/95, 716/96, 716/97, 716/98, 716/99, 716/100, 716/101, 716/102, 716/104, 716/105, 716/106, 716/107, 716/108, 716/109, 717, 718/1, 719/3, 721/2, 721/3, 721/4, 721/8, 723/1, 723/2, 723/3, 723/5, 723/7, 723/8, 723/9, 723/10, 723/12, 723/13, 723/14, 723/15, 723/16, 723/17, 724/4, 724/5, 724/6, 724/7, 755, 793/1, 793/2 |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern*): | Gänserndorf Angern an der March Angern (6001) 616/2, 620/3, 621, 626, 627, 710, 711, 712/1, 712/2, 713, 714, 715, 716/1, 716/2, 716/3, 716/4, 716/5, 716/8, 716/9, 716/10, 716/11, 716/12, 716/13, 716/15, 716/18, 716/19, 716/20, 716/21, 716/22, 716/24, 716/26, 716/27, 716/28, 716/29, 716/30, 716/31, 716/32, 716/33, 716/34, 716/35, 716/36, 716/37, 716/38, 716/39, 716/40, 716/41, 716/42, 716/43, 716/45, 716/46, 716/47, 716/48, 716/49, 716/50, 716/51, 716/52, 716/53, 716/54, 716/55, 716/61, 716/62, 716/65, 716/69, 716/70, 716/73, 716/74, 716/78, 716/79, 716/80, 716/81, 716/82, 716/83, 716/84, 716/85, 716/86, 716/89, 716/90, 716/91, 716/92, 716/93, 716/94, 716/95, 716/96, 716/97, 716/98, 716/99, 716/100, 716/101, 716/102, 716/104, 716/105, 716/106, 716/107, 716/108, 716/109, 717, 718/1, 719/3, 721/2, 721/3, 721/4, 721/8, 723/1, 723/2, 723/3, 723/5, 723/7, 723/8, 723/9, 723/10, 723/12, 723/13, 723/14, 723/15, 723/16, 723/17, 723/18, 723/19, 724/5, 724/6, 724/7, 755, 793/1, 793/2 |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 1.9.2003 |
 | Prioritätenklasse: | 1 |
 | Datum der Prioritätenklassifizierung: | 1.11.2012 |
+| *) Mit der Verordnung BGBl. II Nr. 221/2023 wurden die Grundstücksnummern aktualisiert. Die Grundstücksnummern 723/18, 723/19 wurden ergänzt, die Grundstücksnummer 710 erweitert und die Grundstücksnummern 625, 716/16, 716/17, 724/4 wurden gestrichen. |
 | ALTLAST N54: Beizschlammdeponie Ternitz |
 | Bezirk: | Neunkirchen |
 | Gemeinde: | Ternitz |
@@ -1197,6 +1208,12 @@ language_status: "official"
 | Datum der Altlastausweisung: | 15.12.2022 |
 | Prioritätenklasse: | 3 |
 | Datum der Prioritätenklassifizierung: | 15.12.2022 |
+| ALTLAST N99: Ziegelteichverfüllung Wienerberger |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Bruck an der Leitha Leopoldsdorf Leopoldsdorf (05210) 32/8, 32/9, 32/16, 32/17, 32/18, 32/24, 32/25, 32/28 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 1.8.2023 |
+| Prioritätenklasse: | 3 |
+| Datum der Prioritätenklassifizierung: | 1.8.2023 |
 
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"NOR40248796","since":"2022-12-15","amended_by":"BGBl. II Nr. 447/2022"} -->
@@ -2107,7 +2124,7 @@ language_status: "official"
 | Datum der Prioritätenklassifizierung: | 15.12.2022 |
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40238205","since":"2021-10-15","amended_by":"BGBl. II Nr. 428/2021"} -->
+<!-- {"label":"Anl. 6","id":"NOR40254018","since":"2023-08-01","amended_by":"BGBl. II Nr. 221/2023"} -->
 
 **Anhang 6**
 | Steiermark |
@@ -2238,8 +2255,8 @@ language_status: "official"
 | Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Mürzzuschlag Mürzzuschlag Mürzzuschlag (60517) 504/1, 653/1 |
 | Art der Altlast: | Altstandort |
 | Datum der Altlastausweisung: | 27.5.1996 |
-| Prioritätenklasse: | 3 |
-| Datum der Prioritätenklassifizierung: | 15.07.2016 |
+| Prioritätenklasse: | gesichert |
+| Datum der Prioritätenklassifizierung: | 1.8.2023 |
 | ALTLAST ST18: Putzerei Scherf |
 | Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Graz-Umgebung Frohnleiten Frohnleiten (63004) .46 |
 | Art der Altlast: | Altstandort |
@@ -2354,6 +2371,12 @@ language_status: "official"
 | Datum der Altlastausweisung: | 15.10.2021 |
 | Prioritätenklasse: | 3 |
 | Datum der Prioritätenklassifizierung: | 15.10.2021 |
+| ALTLAST ST34: Schlackenhalde Blei-Silber-Hütte Deutschfeistritz |
+| Bezirk: Gemeinde: Katastralgemeinde: Grundstücksnummern: | Graz-Umgebung Deutschfeistritz Deutschfeistritz (63002) .92/3, .92/5, .274, 741/6, 743/6, 743/8, 756/2, 757/1, 757/2, 794/1 |
+| Art der Altlast: | Altablagerung |
+| Datum der Altlastausweisung: | 1.8.2023 |
+| Prioritätenklasse: | 2 |
+| Datum der Prioritätenklassifizierung: | 1.8.2023 |
 
 ## Anl. 7
 <!-- {"label":"Anl. 7","id":"NOR40228001","since":"2020-12-01","amended_by":"BGBl. II Nr. 534/2020"} -->
