@@ -366,14 +366,14 @@ dies gilt jeweils auch für die Übertragung ideeller Anteile an diesen Grundst�
 § 27. Zahlungspflichtig sind der Antragsteller sowie jede Person, deren Unterschrift beglaubigt oder deren Erklärung beurkundet wird.
 
 ## Art. 1 § 28
-<!-- {"label":"Art. 1 § 28","id":"NOR40248543","since":"2022-12-01","amended_by":"BGBl. I Nr. 186/2022"} -->
+<!-- {"label":"Art. 1 § 28","id":"NOR40254324","since":"2023-08-01","amended_by":"BGBl. I Nr. 78/2023"} -->
 
 **VI. Pauschalgebühren für sonstige Geschäfte des außerstreitigen Verfahrens**
 § 28. Zahlungspflichtig sind:
 - 1. bei Verfahren über die Abgeltung der Mitwirkung eines Ehegatten im Erwerb des anderen (§ 98 ABGB) derjenige, dem die Zahlung eines Abgeltungsbetrages auferlegt wird, wird der Antrag aber zur Gänze abgewiesen, der Antragsteller;
 - 2. bei Verfahren über die Aufteilung ehelichen Gebrauchsvermögens und ehelicher Ersparnisse (§§ 81 bis 98 Ehegesetz) beide Ehegatten;
 - 3. bei Einspruch des Gläubigers gegen die Vornahme eines Tausches von Grundstücken der Gläubiger und die Eigentümer der Liegenschaften;
-- 4. im Verfahren zur Überprüfung des Umtauschverhältnisses nach § 225c AktG oder der Barabfindung nach § 234b Abs. 5 AktG die übernehmende Gesellschaft, im Verfahren zur Überprüfung der Barabfindung nach § 6 GesAusG der Hauptgesellschafter;
+- 4. im Verfahren zur Überprüfung des Umtauschverhältnisses oder der Barabfindung nach dem AktG oder dem EU-UmgrG die übernehmende Gesellschaft, im Verfahren zur Überprüfung der Barabfindung nach § 6 GesAusG der Hauptgesellschafter;
 - 5. bei Ermittlung der Entschädigung in Enteignungs- und enteignungsähnlichen Fällen derjenige, zu dessen Gunsten die Enteignung oder der enteignungsähnliche Vorgang stattfindet;
 - 6. bei den in § 117 Abs. 4 bis 6 WRG 1959 geregelten Verfahren über den Kostenersatz nach § 31 Abs. 3 und 4 oder § 138 Abs. 3 und 4 WRG 1959 der Bund;
 - 7. bei Verfahren nach dem Privatstiftungsgesetz der Antragsteller, bei amtswegig eingeleiteten Verfahren derjenige, der die Amtshandlung veranlasst hat oder in dessen Interesse sie stattfindet;
@@ -424,7 +424,7 @@ gemäß BGBl. II Nr. 227/2026 ab 1.8.2026: 30 Euro)
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 350 000 Euro sind bei der Neufestsetzung der Gebühren – zusätzlich zu den Änderungen nach Abs. 1 – jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40248544","since":"2022-12-01","amended_by":"BGBl. I Nr. 186/2022"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40254325","since":"2023-08-01","amended_by":"BGBl. I Nr. 78/2023"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes.
@@ -723,7 +723,8 @@ Für solche Eintragungen fallen auch keine Gebühren nach lit. b Z 5 an.
 | 8. Realteilung einer Personengesellschaft | 101 Euro |
 | 9. Ausschluss von Minderheitsgesellschaftern | 368 Euro |
 | 10. Sonstige Änderungen des Gesellschaftsvertrags (Erklärung über die Errichtung einer Gesellschaft mit beschränkter Haftung), des Genossenschaftsvertrags, des Gründungsvertrags einer Europäischen wirtschaftlichen Interessenvereinigung (EWIV), der Satzung oder der Stiftungs(zusatz)urkunde | 54 Euro |
-| 11. die beabsichtigte Verlegung des Sitzes in einen anderen Mitgliedstaat, die beabsichtigte Verschmelzung durch Übertragung des Vermögens einer Gesellschaft auf eine Kapitalgesellschaft mit Sitz im Ausland, die beabsichtigte Verschmelzung durch Übertragung des Vermögens einer Genossenschaft auf eine Europäische Genossenschaft (SCE) mit Sitz im Ausland und die Erfüllung der Gründungsbedingungen für die beabsichtigte Gründung einer Holding-SE | 171 Euro |
+| 11. grenzüberschreitende Hinaus-Umwandlung, Hinaus-Verschmelzung oder Hinaus-Spaltung einer Kapitalgesellschaft nach dem EU-UmgrG | 171 Euro |
+| 12. die beabsichtigte Verlegung des Sitzes einer Europäischen Gesellschaft (SE) oder einer Europäischen Genossenschaft (SCE) in einen anderen Mitgliedstaat, die beabsichtigte Verschmelzung durch Übertragung des Vermögens einer Gesellschaft auf eine Europäische Gesellschaft (SE) mit Sitz im Ausland, die beabsichtigte Verschmelzung durch Übertragung des Vermögens einer Genossenschaft auf eine Europäische Genossenschaft (SCE) mit Sitz im Ausland und die Erfüllung der Gründungsbedingungen für die beabsichtigte Gründung einer Holding-SE | 171 Euro |
 | II. Schiffsregister |
 | a) Pauschalgebühren für Eintragungen zum Erwerb einer Schiffshypothek | 1,2 vH vom Wert des Rechtes |
 | b) Pauschalgebühren für sonstige Eintragungen | 68 Euro |
@@ -830,7 +831,7 @@ Zu Z IV:
 | 5. Einspruch des Gläubigers gegen die Vornahme eines Tausches von Grundstücken (§ 11 LiegTeilG), | 87 Euro |
 | 6. Einräumung eines Notwegs, | 87 Euro |
 | 7. Gesuche zwecks Erlags bei der Verwahrungsabteilung; | 87 Euro |
-| d) | 1. Verfahren zur Überprüfung des Umtauschverhältnisses nach § 225c AktG oder der Barabfindung nach § 234b Abs. 5 AktG oder nach § 6 GesAusG | vom rechtskräftig ermittelten oder verglichenen Gesamtwert der Zuzahlungen oder der an Stelle der Zuzahlungen zu leistenden Aktien oder der höheren Barabfindung | 1,5 vH, mindestens jedoch 10 000 Euro und höchstens 450 000 Euro |
+| d) | 1. Verfahren zur Überprüfung des Umtauschverhältnisses oder der Barabfindung nach dem AktG, dem GesAusG oder dem EUUmgrG | vom rechtskräftig ermittelten oder verglichenen Gesamtwert der Zuzahlungen oder der an Stelle der Zuzahlungen zu leistenden Aktien oder der höheren Barabfindung | 1,5 vH, mindestens jedoch 10 000 Euro und höchstens 450 000 Euro |
 | 2. Ermittlung der Entschädigung in Enteignungs- und enteignungsähnlichen Fällen, | vom rechtskräftig ermittelten oder verglichenen Entschädigungsbetrag | 1,5 vH, höchstens jedoch 450 000 Euro |
 | 3. Verfahren über den Kostenersatz nach § 31 Abs. 3 und 4 oder § 138 Abs. 3 und 4 WRG 1959 (§ 117 Abs. 4 bis 6 WRG 1959), | vom rechtskräftig ermittelten oder verglichenen Ersatzbetrag | 1,5 vH, höchstens jedoch 450 000 Euro |
 | 4. Verfahren vor dem Handelsgericht Wien gemäß § 20 des Wertpapierbereinigungsgesetzes; | vom Nennbetrag des Wertpapiers | 1,5 vH, höchstens jedoch 450 000 Euro |
