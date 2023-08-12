@@ -54,7 +54,7 @@ Auf Grund des § 7 Abs. 1 des Bundeslehrer-Lehrverpflichtungsgesetzes, BGBl. Nr.
 (2) Soweit der Lehrstoff der im § 1 genannten Lehrpläne nicht auf bestimmte einzelne Klassen oder Kursjahre bezogen ist, sondern für die gesamte Dauer der Führung des betreffenden Unterrichtsgegenstandes gilt, treten die in diesen Lehrplänen enthaltenen Bestimmungen des betreffenden Unterrichtsgegenstandes für alle Klassen bzw. Kursjahre, für die dieser Unterrichtsgegenstand vorgesehen ist, mit 1. September 1985 in Kraft.
 
 ## Art. 3 § 2
-<!-- {"label":"Art. 3 § 2","id":"NOR40250504","since":"2023-01-03","amended_by":"BGBl. II Nr. 1/2023"} -->
+<!-- {"label":"Art. 3 § 2","id":"NOR40255193","since":"2023-08-12","amended_by":"BGBl. II Nr. 239/2023"} -->
 
 § 2. (1) Die Aufhebung des Artikel I § 2, Artikel II und die Änderungen der Anlagen dieser Verordnung durch die Verordnung BGBl. Nr. 555/1993 treten mit 1. September 1993 in Kraft.
 (2) Die Anlage A dieser Verordnung in der Fassung der Verordnung BGBl. Nr. 699/1994 tritt wie folgt in Kraft:
@@ -133,6 +133,13 @@ Schularbeiten treten mit Ablauf des 31. August 2004 außer Kraft;
 - 1. Die Anlagen B, B/m1, B/sp und C (mit Ausnahme gemäß Z 3) treten mit 1. September 2023 in Kraft;
 - 2. die Anlagen A, A/m1, A/m2, A/sp, A/lF und A/ThNA treten hinsichtlich der 1. Klasse mit 1. September 2023, hinsichtlich der 2. Klasse mit 1. September 2024, hinsichtlich der 3. Klasse mit 1. September 2025, hinsichtlich der 4. Klasse mit 1. September 2026 und hinsichtlich der 5., 6., 7. und 8. Klasse (mit Ausnahme gemäß Z 3) mit 1. September 2023 in Kraft;
 - 3. die den Pflichtgegenstand Ethik betreffenden Zeilen und Fußnoten in den Stundentafeln der Oberstufe der Anlagen A, A/m1, A/m2, A/sp, A/lF, A/ThNA, jeweils Sechster Teil, Z 2, lit. a, und der Anlagen B, B/m1, B/sp, C, jeweils Sechster Teil, Abschnitt a) und der Lehrstoff des Pflichtgegenstandes Ethik der Anlage A, Achter Teil, Abschnitt A, Z 2, lit. a treten hinsichtlich der 5., 6. und 7. Klasse mit 1. September 2023 und hinsichtlich der 8. Klasse mit 1. September 2024 in Kraft.
+(31) Die nachstehenden Bestimmungen dieser Verordnung in der Fassung der Verordnung BGBl. II Nr. 239/2023 treten wie folgt in bzw. außer Kraft:
+- 1. Art. I § 1 Z 2 und 8 sowie Art. III § 4 treten mit 1. September 2023 in Kraft und Art. III § 4 tritt mit 1. September 2027 außer Kraft;
+- 2. Anlage A tritt hinsichtlich der 1. Klasse mit 1. September 2023, hinsichtlich der 2. Klasse mit 1. September 2024, hinsichtlich der 3. Klasse mit 1. September 2025, hinsichtlich der 4. Klasse mit 1. September 2026 und hinsichtlich der 5., 6., 7. und 8. Klassen mit 1. September 2023 in Kraft;
+- 3. Anlage B und die geänderten Gegenstandsbezeichnungen in Anlage D treten mit 1. September 2023 in Kraft;
+- 4. Anlage A/zbrgo, A/m3 und Anlage A/sl treten hinsichtlich der 1. und 5. Klassen mit 1. September 2023, hinsichtlich der 2. und 6. Klassen mit 1. September 2024, hinsichtlich der 3. und 7. Klassen mit 1. September 2025 und hinsichtlich der 4. und 8. Klassen mit 1. September 2026 in Kraft;
+- 5. Anlage B/m2 tritt hinsichtlich der 5. Klasse mit 1. September 2023, hinsichtlich der 6. Klasse mit 1. September 2024 und hinsichtlich der weiteren Klassen jeweils mit 1. September der Folgejahre klassenweise aufsteigend in Kraft;
+- 6. Anlage A/w tritt hinsichtlich der 1. und 5. Klassen mit 1. September 2023, hinsichtlich der 2. und 6. Klassen mit 1. September 2024, hinsichtlich der 3. und 7. Klassen mit 1. September 2025, hinsichtlich der 4. und 8. Klassen mit 1. September 2026 und hinsichtlich der 9. Klasse mit 1. September 2027 in Kraft.
 
 ## Art. 3 § 3
 <!-- {"label":"Art. 3 § 3","id":"NOR40070508","since":"1993-02-27","amended_by":"BGBl. Nr. 146/1993"} -->
