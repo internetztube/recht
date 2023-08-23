@@ -28,7 +28,7 @@ language_status: "official"
 § 3. In der Anlage 3 werden die Lehrberufe festgelegt, die außerhalb des Berufsausbildungsgesetzes auf Grund anderer Rechtsvorschriften des Bundes oder der Länder eingerichtet sind und die mit auf Grund des Berufsausbildungsgesetzes eingerichteten Lehrberufen verwandt sind. Weiters wird festgelegt, in welchem Ausmaß die in jenen Lehrberufen zurückgelegte Lehrzeit auf die Dauer eines gemäß dem Berufsausbildungsgesetz eingerichteten Lehrberuf angerechnet wird.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40252380","since":"2023-04-25","amended_by":"BGBl. II Nr. 112/2023"} -->
+<!-- {"label":"§ 4","id":"NOR40255234","since":"2023-08-23","amended_by":"BGBl. II Nr. 243/2023"} -->
 
 § 4. (1) Diese Verordnung tritt mit 1. Mai 2020 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministers für Handel, Gewerbe und Industrie vom 14. Mai 1975, BGBl. Nr. 268/1975, mit der die Lehrberufsliste erlassen wird, zuletzt geändert durch die Verordnung BGBl. II Nr. 186/2019, außer Kraft. In bestehende Lehrverhältnisse wird dadurch nicht eingegriffen.
@@ -39,6 +39,7 @@ language_status: "official"
 (7) Die Anlagen 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 94/2022 treten mit 1. Mai 2022 in Kraft.
 (8) Die Anlagen 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 311/2022 treten mit 1. September 2022 in Kraft.
 (9) Die Anlagen 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 112/2023 treten mit 1. Mai 2023 in Kraft.
+(10) Die Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 243/2023 tritt mit 1. September 2023 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40252381","since":"2023-05-01","amended_by":"BGBl. II Nr. 112/2023"} -->
