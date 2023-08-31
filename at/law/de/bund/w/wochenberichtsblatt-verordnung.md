@@ -19,10 +19,10 @@ language_status: "official"
 § 1. Diese Verordnung gilt für Jugendliche, auf die das Bundesgesetz über die Beschäftigung von Kindern und Jugendlichen Anwendung findet und die auf Grund des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, zu Berufskraftfahrern ausgebildet werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12102685","since":"1987-09-01"} -->
+<!-- {"label":"§ 2","id":"NOR40255449","since":"2023-08-31","amended_by":"BGBl. II Nr. 254/2023"} -->
 
 **Führung des Wochenberichtsblattes**
-§ 2. Für jeden Jugendlichen ist vom Dienstgeber oder dessen Bevollmächtigten ein Wochenberichtsblatt über die Lenkzeiten nach dem Muster der Anlage in zweifacher Ausführung zu führen.
+§ 2. Für jeden Jugendlichen ist vom Dienstgeber oder dessen Bevollmächtigten ein Wochenberichtsblatt über die Lenkzeiten nach dem Muster der Anlage zu führen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12102686","since":"1987-09-01"} -->
