@@ -224,6 +224,7 @@ nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen. § 6 Dien
 - 4. Staatsangehörigkeit;
 - 5. Nachweis der abgeschlossenen zahnmedizinischen oder bei partiellem Berufszugang (§ 9 Abs. 1a) entsprechenden Hochschulausbildung;
 - 6. Hauptwohnsitz;
+- 5a. Nachweis der fachzahnärztlichen Qualifikation für Kieferorthopädie;
 - 7. Zustelladresse;
 - 8. Berufssitze, Dienstorte oder bei Wohnsitzzahnärzten Wohnsitz einschließlich der beabsichtigten Tätigkeit;
 - 9. Ordinationstelefonnummer und E-Mail-Adresse;
@@ -245,6 +246,7 @@ nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen. § 6 Dien
 in die Zahnärzteliste eintragen lassen. Diese Daten dürfen bei Auskünften aus der Zahnärzteliste bekannt gegeben sowie in Zahnärzteverzeichnissen veröffentlicht werden.
 (5) Die Zahnärzteliste ist nach
 - 1. Angehörigen des zahnärztlichen Berufs mit vollem Berufszugang,
+- 1a. Angehörige des zahnärztlichen Berufs gemäß Z 1 mit fachzahnärztlicher Qualifikation für Kieferorthopädie (§ 42a),
 - 2. Angehörigen des zahnärztlichen Berufs mit partiellem Berufszugang (§ 9 Abs. 1a),
 - 3. Angehörigen des Dentistenberufs und
 - 4. außerordentlichen Kammermitgliedern
