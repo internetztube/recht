@@ -13,7 +13,7 @@ language_status: "official"
 # FMA-Kostenverordnung 2016
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40247006","since":"2022-09-15","amended_by":"BGBl. II Nr. 339/2022"} -->
+<!-- {"label":"§ 1","id":"NOR40254019","since":"2023-09-01","amended_by":"BGBl. II Nr. 219/2023"} -->
 
 **1. Hauptstück**
 **Allgemeiner Teil**
@@ -23,7 +23,7 @@ language_status: "official"
 § 1. Diese Verordnung regelt
 - 1. die Durchführung der Vorauszahlungen und der Erstattung der Kosten der Finanzmarktaufsichtsbehörde (FMA),
 - 2. einzelne weitere Aspekte zur Ist-Kostenverrechnung und zur Verrechnung von Vorauszahlungen im Rechnungskreis 1 (Bankenaufsicht) und im Rechnungskreis 2 (Versicherungsaufsicht) und im Hinblick auf Dienstleister in Bezug auf virtuelle Währungen sowie
-- 3. die Aufteilung der Kosten des Rechnungskreises 3 (Wertpapieraufsicht) auf die Kostenpflichtigen gemäß § 94 Abs. 2 BörseG 2018, § 89 Abs. 1 WAG 2018, § 5 Abs. 2 und 3 ZGVG, § 11 Abs. 2 ZvVG, § 144 Abs. 1 InvFG 2011, § 56 Abs. 5 AIFMG, § 2 Abs. 12 ImmoInvFG, § 45a Abs. 1 BMSVG, § 12 Abs. 1 RW-VG und § 15 Abs. 1 des Schwarmfinanzierung-VG.
+- 3. die Aufteilung der Kosten des Rechnungskreises 3 (Wertpapieraufsicht) auf die Kostenpflichtigen gemäß § 94 Abs. 2 BörseG 2018, § 89 Abs. 1 WAG 2018, § 5 Abs. 2 und 3 ZGVG, § 11 Abs. 2 ZvVG, § 144 Abs. 1 InvFG 2011, § 56 Abs. 5 AIFMG, § 2 Abs. 12 ImmoInvFG, § 45a Abs. 1 BMSVG, § 12 Abs. 1 RW-VG, § 15 Abs. 1 des Schwarmfinanzierung-VG, § 3 Abs. 2, 3 und 4 DLT-VVG und § 160 Abs. 1a BaSAG.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40226099","since":"2020-08-21","amended_by":"BGBl. II Nr. 368/2020"} -->
@@ -36,17 +36,18 @@ language_status: "official"
 - 4. Vorauszahlungspflichtige: Jene natürlichen oder juristischen Personen, die die Voraussetzungen des § 9 Abs. 1 erfüllen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40247007","since":"2022-09-15","amended_by":"BGBl. II Nr. 339/2022"} -->
+<!-- {"label":"§ 3","id":"NOR40254020","since":"2023-09-01","amended_by":"BGBl. II Nr. 219/2023"} -->
 
 **2. Abschnitt**
 **Ist-Kostenverrechnung**
 **Kostenpflicht**
 § 3. (1) Zur Erstattung der Aufsichtskosten für ein FMA-Geschäftsjahr (Ist-Kosten) verpflichtet sind:
 - 1. Kostenpflichtige
-    - a) aa) gemäß § 69a Abs. 1 Z 1 bis 3 BWG, die
+    - a) aa) gemäß § 69a Abs. 1 Z 1 bis 4 BWG, die
       - – Kreditinstitute gemäß § 1 Abs. 1 BWG sind oder
       - – Kreditinstitute gemäß § 9 Abs. 1 BWG sind und Tätigkeiten in Österreich über eine Zweigstelle ausüben oder
-      - – Finanzholdinggesellschaften gemäß Art. 4 Abs. 1 Nummer 20 CRR oder gemischte Finanzholdinggesellschaften gemäß § 2 Z 15 des Finanzkonglomerategesetzes – FKG, BGBl. I Nr. 70/2004, sind, sofern sie Teil einer Kreditinstitutsgruppe gemäß § 30 BWG sind,
+      - – Finanzholdinggesellschaften gemäß Art. 4 Abs. 1 Nummer 20 CRR oder gemischte Finanzholdinggesellschaften gemäß § 2 Z 15 des Finanzkonglomerategesetzes – FKG, BGBl. I Nr. 70/2004, sind, sofern sie Teil einer Kreditinstitutsgruppe gemäß § 30 BWG sind oder
+      - – Wertpapierfirmen gemäß § 4 BWG oder gemäß Art. 1 Abs. 2 zweiter Unterabsatz IFR sind,
     - bb) gemäß § 69a Abs. 8 BWG, die Repräsentanzen gemäß § 2 Z 17 BWG sind,
     - cc) gemäß § 89 Abs. 1 ZaDiG 2018, die
       - – Zahlungsinstitute gemäß § 4 Z 4 lit. a ZaDiG 2018 sind oder
@@ -54,8 +55,10 @@ language_status: "official"
     - dd) gemäß § 22 Abs. 2 des E-Geldgesetzes 2010, die
       - – E-Geld-Institute gemäß § 3 Abs. 2 des E-Geldgesetzes 2010 sind oder
       - – Zweigstellen gemäß § 9 des E-Geldgesetzes 2010 sind;
-    - b) aa) gemäß § 160 Abs. 1 Z 1 BaSAG, die Institute gemäß § 2 Z 23 in Verbindung mit § 2 Z 2 oder 3 BaSAG sind und aufgrund § 4 BWG Bankgeschäfte betreiben,
-    - bb) gemäß § 160 Abs. 1 Z 2 BaSAG, die Finanzholdinggesellschaften gemäß § 2 Z 9 BaSAG oder gemischte Finanzholdinggesellschaften gemäß § 2 Z 10 BaSAG sind, sofern sie Teil einer Kreditinstitutsgruppe gemäß § 30 BWG sind;
+- b) gemäß § 160 Abs. 1 Z 1 bis 3 BaSAG, die
+    - aa) Institute gemäß § 2 Z 23 in Verbindung mit § 2 Z 2 BaSAG sind und aufgrund § 4 BWG Bankgeschäfte betreiben,
+    - bb) Finanzholdinggesellschaften gemäß § 2 Z 9 BaSAG oder gemischte Finanzholdinggesellschaften gemäß § 2 Z 10 BaSAG sind, sofern sie Teil einer Kreditinstitutsgruppe gemäß § 30 BWG sind,
+    - cc) EU-Zweigstellen gemäß § 2 Z 88 BaSAG sind, die nicht von abwicklungsrelevanten Wertpapierfirmen gemäß Z 3 lit. i eingerichtet sind;
   - c) gemäß § 56 ESAEG, die
     - – eine gemäß § 1 Abs. 2 ESAEG eingerichtete einheitliche Sicherungseinrichtung sind oder
     - – eine gemäß § 3 Abs. 1 Z 2 ESAEG betriebene Sicherungseinrichtung eines institutsbezogenen Sicherungssystems sind;
@@ -74,19 +77,21 @@ verfügen; ferner die
 - 3. Kostenpflichtige gemäß den in § 1 Z 3 genannten Bestimmungen,
   - a) die als Rechtsträger gemäß § 26 Abs. 1 WAG 2018 mit Sitz im Inland oder über eine Zweigstelle gemäß § 9 BWG oder § 19 WAG 2018 Geschäfte mit gegenüber der FMA meldepflichtigen Instrumenten gemäß Art. 26 Abs. 1 und 2 MiFIR getätigt haben (meldepflichtige Institute);
   - b) deren meldepflichtige Instrumente gemäß Art. 26 Abs. 2 MiFIR an einem geregelten Markt oder einer sonstigen Wertpapierbörse gemäß § 3 Abs. 2 BörseG 2018 zugelassen oder mit Zustimmung des Emittenten in den Handel an einem multilateralen Handelssystem (MTF) oder einem organisierten Handelssystem (OTF) einbezogen waren, jedoch mit Ausnahme des Bundes (Emittenten);
-  - c) die über eine Konzession als Wertpapierfirma gemäß § 3 Abs. 1 WAG 2018 oder als Wertpapierdienstleistungsunternehmen gemäß § 4 Abs. 1 WAG 2018 verfügen, oder über eine Zweigstelle gemäß § 19 WAG 2018 im Inland tätige Wertpapierfirmen oder über eine Zweigstelle gemäß § 21 WAG 2018 im Inland tätige Drittlandfirmen, ferner Unternehmen der Vertragsversicherung, die Vermittlungsgeschäfte im Sinne von § 6 Abs. 3 VAG 2016 und fallweise in Verbindung mit § 69 Abs. 2 oder § 83 Abs. 1 VAG 2016 durchgeführt haben, Verwaltungsgesellschaften gemäß § 5 Abs. 1 InvFG 2011, die Dienstleistungen gemäß § 5 Abs. 2 Z 3 oder 4 InvFG 2011 erbracht haben, AIFM gemäß § 4 AIFMG, die Dienstleistungen gemäß § 4 Abs. 4 Z 1 oder Z 2 lit. a oder c AIFMG erbracht haben, und Zentralverwahrer, die Dienstleistungen erlaubterweise gemäß Art. 17 Abs. 5 in Verbindung mit Art. 18 CSDR erbracht haben (Erbringer von Wertpapierdienstleistungen);
+  - c) die über eine Konzession als Wertpapierfirma gemäß § 3 Abs. 1 WAG 2018 oder als Wertpapierdienstleistungsunternehmen gemäß § 4 Abs. 1 WAG 2018 verfügen, oder über eine Zweigstelle gemäß § 19 WAG 2018 im Inland tätige Wertpapierfirmen oder über eine Zweigstelle gemäß § 21 WAG 2018 im Inland tätige Drittlandfirmen, ferner Unternehmen der Vertragsversicherung, die Vermittlungsgeschäfte im Sinne von § 6 Abs. 3 VAG 2016 und fallweise in Verbindung mit § 69 Abs. 2 oder § 83 Abs. 1 VAG 2016 durchgeführt haben, Verwaltungsgesellschaften gemäß § 5 Abs. 1 InvFG 2011, die Dienstleistungen gemäß § 5 Abs. 2 Z 3 oder 4 InvFG 2011 erbracht haben, AIFM gemäß § 4 AIFMG, die Dienstleistungen gemäß § 4 Abs. 4 Z 1 oder Z 2 lit. a oder c AIFMG erbracht haben, und Zentralverwahrer, die Dienstleistungen erlaubterweise gemäß Art. 17 Abs. 5 in Verbindung mit Art. 18 CSDR erbracht haben, einschließlich Wertpapierfirmen gemäß Art. 12 Abs. 1 DLT-Pilot-Verordnung (Erbringer von Wertpapierdienstleistungen);
   - d) die als Betreiber von Marktinfrastrukturen
-    - aa) eine von der FMA beaufsichtigte Wertpapierbörse gemäß § 1 Z 1 BörseG 2018 betreiben, insbesondere Börseunternehmen, die über eine Konzession zum Betrieb einer Wertpapierbörse gemäß § 3 Abs. 1 BörseG 2018 oder den Vorgängerbestimmungen verfügen (Wertpapierbörsen);
+    - aa) eine von der FMA beaufsichtigte Wertpapierbörse gemäß § 1 Z 1 BörseG 2018 betreiben, insbesondere Börseunternehmen, die über eine Konzession zum Betrieb einer Wertpapierbörse gemäß § 3 Abs. 1 BörseG 2018 oder den Vorgängerbestimmungen verfügen, einschließlich Marktbetreiber gemäß Art. 12 Abs. 2 DLT-Pilot-Verordnung (Wertpapierbörsen);
     - bb) als zentrale Gegenpartei gemäß Art. 2 Nr. 1 EMIR im Inland niedergelassen sind (zentrale Gegenpartei);
-    - cc) als Zentralverwahrer gemäß Art. 2 Abs. 1 Nr. 1 CSDR im Inland niedergelassen sind (Zentralverwahrer);
+    - cc) als Zentralverwahrer gemäß Art. 2 Abs. 1 Nr. 1 CSDR im Inland niedergelassen sind, einschließlich Zentralverwahrer gemäß Art. 12 Abs. 3 DLT-Pilot-Verordnung (Zentralverwahrer);
   - e) die als Clearingmitglied gemäß Art. 2 Nr. 14 EMIR an einer in lit. d genannten zentralen Gegenpartei teilnehmen (Clearingmitglieder);
   - f) die über eine Konzession als Betriebliche Vorsorgekasse gemäß § 18 Abs. 1 BMSVG, als Verwaltungsgesellschaft gemäß § 5 Abs. 1 InvFG 2011, als Kapitalanlagegesellschaft für Immobilien gemäß § 2 Abs. 1 ImmoInvFG oder als AIFM gemäß § 4 Abs. 1 AIFMG verfügen oder als AIFM gemäß § 1 Abs. 5 Z 1 AIFMG registriert sind, ferner gemäß § 36 Abs. 2 InvFG 2011 oder gemäß § 33 AIFMG errichtete Zweigstellen und Nicht-EU-AIFM gemäß § 39 Abs. 3 AIFMG (Verwalter kollektiver Portfolios);
   - g) die im Inland über eine Zulassung als Administrator gemäß Art. 34 der BMR verfügen oder als Administrator gemäß Art. 34 der BMR registriert sind (Administratoren);
   - h) die über eine Zulassung als Schwarmfinanzierungsdienstleister gemäß Art. 12 ECSPR verfügen (Schwarmfinanzierungsdienstleister);
+  - i) die Wertpapierfirmen gemäß § 2 Z 3 BaSAG sind oder über eine EU-Zweigstelle gemäß § 2 Z 88 BaSAG tätige Drittlandsinstitute, die im Inland Wertpapierdienstleistungen und wertpapierbezogene Nebendienstleistungen erbringen (abwicklungsrelevante Wertpapierfirmen);
 - 4. Kostenpflichtige gemäß § 35 PKG, die über eine Konzession zum Betrieb einer Pensionskasse gemäß § 8 PKG verfügen;
 - 5. Kostenpflichtige gemäß § 28 Abs. 6 FM-GwG, die als Dienstleister in Bezug auf virtuelle Währungen gemäß § 32a Abs. 1 FM-GwG registriert sind.
 (2) Die Erstattungspflicht besteht auch dann, wenn die Voraussetzungen nach Abs. 1 nicht während des ganzen FMA-Geschäftsjahres vorlagen.
-(3) Fehlbeträge und Forderungen aus der Ist-Kostenverrechnung vorangegangener FMA-Geschäftsjahre, die auf Grund teilweiser oder vollständiger Uneinbringlichkeit im Jahresabschluss der FMA abgeschrieben werden müssen, sind den Kosten des jeweiligen Rechnungskreises (§ 19 Abs. 1 Z 1 bis 4 FMABG) bzw. des jeweiligen Subrechnungskreises § 10 Z 1 bis 3, § 13 Abs. 1 Z 1 bis 7) für das Folgejahr hinzuzurechnen.
+(3) Fehlbeträge und Forderungen aus der Ist-Kostenverrechnung vorangegangener FMA-Geschäftsjahre, die auf Grund teilweiser oder vollständiger Uneinbringlichkeit im Jahresabschluss der FMA abgeschrieben werden müssen, sind den Kosten des jeweiligen Rechnungskreises (§ 19 Abs. 1 Z 1 bis 4 FMABG) bzw. des jeweiligen Subrechnungskreises (§ 10 Z 1 bis 3, § 13 Abs. 1 Z 1 bis 7) für das Folgejahr hinzuzurechnen.
+(4) Kosten in neu eingerichteten Rechnungskreisen und Subrechnungskreisen, die in Quartalen verbucht werden, in denen es zu Beginn des Quartals noch keine Kostenpflichtigen gibt, sind als Kosten zu behandeln, die nicht direkt zugeordnet werden können (§ 19 Abs. 1 dritter Satz FMABG).
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40226101","since":"2020-09-30","amended_by":"BGBl. II Nr. 368/2020"} -->
@@ -102,12 +107,12 @@ verfügen; ferner die
 § 5. Die vorzuschreibenden Kostenbeträge sind auf einen vollen Eurobetrag ab- oder aufzurunden. Hierbei werden Beträge bis einschließlich 49 Cent abgerundet und Beträge ab 50 Cent aufgerundet.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40247008","since":"2022-09-15","amended_by":"BGBl. II Nr. 339/2022"} -->
+<!-- {"label":"§ 6","id":"NOR40254021","since":"2023-09-01","amended_by":"BGBl. II Nr. 219/2023"} -->
 
 **Datenmeldungen**
 § 6. (1) Grundlage der Kostenberechnung sind die an die FMA nach den anzuwendenden Aufsichtsgesetzen zu erstattenden Datenmeldungen; das sind:
 - 1. für den Rechnungskreis 1:
-  - a) § 69a Abs. 2 BWG in Verbindung mit Art. 99 CRR sowie § 44 BWG,
+  - a) § 69a Abs. 2 BWG in Verbindung mit Art. 430 CRR sowie § 44 BWG,
   - b) § 89 Abs. 2 ZaDiG 2018 in Verbindung mit § 26 ZaDiG 2018,
   - c) § 22 Abs. 2 E-Geldgesetz 2010 in Verbindung mit § 89 Abs. 1 ZaDiG 2018,
   - d) § 160 Abs. 1 BaSAG in Verbindung mit § 69a Abs. 2 BWG und Art. 99 CRR,
@@ -121,6 +126,7 @@ verfügen; ferner die
   - c) § 56 Abs. 6 AIFMG, § 45a Abs. 2 BMSVG, § 144 Abs. 2 InvFG 2011 und § 2 Abs. 13 ImmoInvFG jeweils in Verbindung mit § 20 Abs. 1 und 2,
   - d) § 12 Abs. 2 RW-VG in Verbindung mit § 21 Abs. 2,
   - e) § 15 Abs. 3 Schwarmfinanzierung-VG in Verbindung mit § 14a Abs. 1,
+  - f) § 160 Abs. 1a BaSAG in Verbindung mit § 89 WAG 2018, § 17a und Art. 54 IFR,
 - 4. für den Rechnungskreis 4: § 35 Abs. 1 in Verbindung mit § 30a Abs. 1 PKG sowie
 - 5. für die in Bezug auf die Rechnungskreise 1 bis 4 relevante Kostenbemessung bei den Kostenpflichtigen gemäß § 3 Abs. 1 Z 5: § 28 Abs. 6 FM-GwG in Verbindung mit § 21a Abs. 1 und 2.
 (2) Die von den Kostenpflichtigen gemäß § 3 Abs. 1 Z 1 bis 5 zu erstattenden Datenmeldungen gemäß Abs. 1 oder den entsprechenden Vorgängerbestimmungen für das vorangegangene Geschäftsjahr zur Berechnung der Kosten gemäß § 4 und der Vorauszahlungsbeträge gemäß § 9 sind der FMA spätestens bis zum 30. Juni des Folgejahres zu übermitteln. Im Übrigen gelten die Fristen für die in Abs. 1 aufgeführten Meldungen.
@@ -128,7 +134,7 @@ verfügen; ferner die
 (4) Korrekturmeldungen von meldepflichtigen Instituten betreffend Daten des vorangegangenen Geschäftsjahres hat die FMA zu berücksichtigen, sofern sie bis längstens 10. Juni des Folgejahres bei der FMA einlangen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40247009","since":"2022-09-15","amended_by":"BGBl. II Nr. 339/2022"} -->
+<!-- {"label":"§ 7","id":"NOR40254022","since":"2023-09-01","amended_by":"BGBl. II Nr. 219/2023"} -->
 
 **Behördliche Festsetzung der Datenbasis**
 § 7. (1) Die FMA hat die Basis der Berechnung der Kosten festzusetzen, wenn die für die Kostenbemessung erforderlichen Datenmeldungen gemäß § 6
@@ -138,7 +144,7 @@ verfügen; ferner die
 - 1. eine Berechnung des Kostenanteils auf Basis der letztvorliegenden Datenmeldung gemäß § 6 oder den entsprechenden Vorgängerbestimmungen zuzüglich eines Zuschlages vorzunehmen oder
 - 2. hilfsweise den Kostenanteil in Höhe der Beträge gemäß Abs. 4 oder § 14 Abs. 3 Z 3 festzusetzen.
 (3) Der Zuschlag gemäß Abs. 2 Z 1 berechnet sich wie folgt:
-/Dokumente/Bundesnormen/NOR40247009/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40254022/hauptdokument.img1is.png
 wobei Folgendes gilt:
 - 1. n ist die Anzahl der lückenlos aufeinander folgenden Jahre, für die die FMA die Basis der Berechnung der Kosten auf Basis der letztvorliegenden Datenmeldung festzusetzen hat;
 - 2. b ist die für die letzte Vorperiode für den jeweiligen Kostenpflichtigen errechenbare Bemessungsgrundlage.
@@ -152,10 +158,11 @@ wobei Folgendes gilt:
 - 7. eines Emittenten mit der Mindestpauschale gemäß § 14 Abs. 3 Z 2,
 - 8. eines Clearingmitgliedes mit der Mindestpauschale gemäß § 14 Abs. 3 Z 4,
 - 9. eines der in § 3 Abs. 1 Z 3 lit. f genannten Kostenpflichtigen mit der Mindestpauschale gemäß § 14 Abs. 3 Z 5, soweit es sich aber um einen registrierten AIFM gemäß § 3 Abs. 1 Z 3 lit. f handelt, mit der Mindestpauschale gemäß § 14 Abs. 3 Z 6,
-- 10. eines Administrators mit der Mindestpauschale gemäß § 14 Abs. 3 Z 7 und
-- 11. eines registrierten Dienstleisters in Bezug auf virtuelle Währungen mit der Mindestpauschale gemäß § 21a Abs. 4
+- 10. eines Administrators mit der Mindestpauschale gemäß § 14 Abs. 3 Z 7,
+- 11. eines registrierten Dienstleisters in Bezug auf virtuelle Währungen mit der Mindestpauschale gemäß § 21a Abs. 4 und
+- 12. einer abwicklungsrelevanten Wertpapierfirma (§ 3 Abs. 1 Z 3 lit. i) mit der Mindestpauschale gemäß § 14 Abs. 3 Z 8
 festzusetzen.
-(5) Im Falle des Abs. 4 ist die FMA berechtigt, den Kostenanteil eines Kostenpflichtigen, dem eine Konzession zur Erbringung von Wertpapierdienstleistungen gemäß § 3 Abs. 2 WAG 2018 erteilt wurde, auf Grundlage der im Rahmen der Konzessionierung gemäß § 3 Abs. 8 WAG 2018 in Verbindung mit § 4 Abs. 3 Z 3 BWG vorzulegenden Budgetrechnung festzusetzen. § 17 bleibt hierbei unberührt.
+(5) Im Falle des Abs. 4 ist die FMA berechtigt, den Kostenanteil eines Kostenpflichtigen gemäß § 13 Abs. 1 Z 3, dem eine Konzession zur Erbringung von Wertpapierdienstleistungen gemäß § 3 Abs. 2 WAG 2018 erteilt wurde, auf Grundlage der im Rahmen der Konzessionierung gemäß § 3 Abs. 8 WAG 2018 in Verbindung mit § 4 Abs. 3 Z 3 BWG vorzulegenden Budgetrechnung festzusetzen. § 17 bleibt hierbei unberührt.
 (6) Liegen für ein Mitgliedinstitut einer Sicherungseinrichtung (§ 3 Abs. 1 Z 1 lit. c) keine Datenmeldungen vor, so wird dieses Mitgliedinstitut bei der gemäß § 56 Abs. 2 ESAEG vorgesehenen Bildung der Summe der nach § 69a Abs. 2 BWG festgestellten Kostenzahlen der dieser Sicherungseinrichtung zugehörigen Mitgliedsinstitute unter Anwendung der Bestimmungen über die behördliche Kostenfestsetzung gemäß Abs. 1 bis 3 berücksichtigt.
 
 ## § 8
@@ -205,7 +212,7 @@ festzusetzen.
 (3) Die Pauschale gemäß § 271 Abs. 4 in Verbindung mit Abs. 2 VAG 2016 beträgt für Kostenpflichtige gemäß § 3 Abs. 1 Z 2 lit. b 250 Euro.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40247011","since":"2022-09-15","amended_by":"BGBl. II Nr. 339/2022"} -->
+<!-- {"label":"§ 13","id":"NOR40254023","since":"2023-09-01","amended_by":"BGBl. II Nr. 219/2023"} -->
 
 **3. Abschnitt**
 **Rechnungskreis 3**
@@ -217,11 +224,12 @@ festzusetzen.
 - 4. Subrechnungskreis 4, dem die Betreiber von Marktinfrastrukturen gemäß § 3 Abs. 1 Z 3 lit. d zugeordnet sind;
 - 5. Subrechnungskreis 5, dem die Clearingmitglieder gemäß § 3 Abs. 1 Z 3 lit. e zugeordnet sind;
 - 6. Subrechnungskreis 6, dem die Verwalter kollektiver Portfolios gemäß § 3 Abs. 1 Z 3 lit. f zugeordnet sind;
-- 7. Subrechnungskreis 7, dem die Administratoren gemäß § 3 Abs. 1 Z 3 lit. g zugeordnet sind.
+- 7. Subrechnungskreis 7, dem die Administratoren gemäß § 3 Abs. 1 Z 3 lit. g zugeordnet sind;
+- 8. Subrechnungskreis 8, dem die abwicklungsrelevanten Wertpapierfirmen gemäß § 3 Abs. 1 Z 3 lit. i zugeordnet sind.
 (2) Schwarmfinanzierungsdienstleister gemäß § 3 Abs. 1 Z 3 lit. h bilden keinen eigenen Subrechnungskreis und sind direkt dem Rechnungskreis 3 zugeordnet.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40247012","since":"2022-09-15","amended_by":"BGBl. II Nr. 339/2022"} -->
+<!-- {"label":"§ 14","id":"NOR40254024","since":"2023-09-01","amended_by":"BGBl. II Nr. 219/2023"} -->
 
 **Mindestpauschale**
 § 14. (1) Ergibt sich auf Grund der nach den Bestimmungen dieser Verordnung erstellten Kostenbemessung ein vorzuschreibender Kostenanteil, der unter dem für den Kostenpflichtigen gemäß Abs. 3 und 4 festgelegten Mindestpauschalbetrag liegt, so ist dem Kostenpflichtigen der Mindestpauschalbetrag vorzuschreiben.
@@ -229,11 +237,13 @@ festzusetzen.
 (3) Die Mindestpauschale beträgt für kostenpflichtige
 - 1. meldepflichtige Institute gemäß § 13 Abs. 1 Z 1 500 Euro;
 - 2. Emittenten gemäß § 13 Abs. 1 Z 2 500 Euro;
-- 3. Erbringer von Wertpapierdienstleistungen gemäß § 13 Abs. 1 Z 3 500 Euro;
+- 3. Erbringer von Wertpapierdienstleistungen gemäß § 13 Abs. 1 Z 3, die Wertpapierfirmen sind 1 000 Euro;
+- 3a. Erbringer von Wertpapierdienstleistungen gemäß § 13 Abs. 1 Z 3, die keine Wertpapierfirmen sind 500 Euro;
 - 4. Clearingmitglieder gemäß § 13 Abs. 1 Z 5 500 Euro;
 - 5. Verwalter kollektiver Portfolios gemäß § 13 Abs. 1 Z 6, soweit diese nicht ausschließlich registrierte AIFM gemäß § 3 Abs. 1 Z 3 lit. f sind 1 000 Euro;
 - 6. registrierte AIFM gemäß § 3 Abs. 1 Z 3 lit. f 500 Euro;
-- 7. Administratoren gemäß § 13 Abs. 1 Z 7 500 Euro.
+- 7. Administratoren gemäß § 13 Abs. 1 Z 7 500 Euro;
+- 8. abwicklungsrelevante Wertpapierfirmen gemäß § 13 Abs. 1 Z 8 500 Euro;
 (4) Die Mindestpauschale für kostenpflichtige Schwarmfinanzierungsdienstleister gemäß § 13 Abs. 2 entspricht dem Parameter F gemäß § 14a Abs. 2.
 
 ## § 14a
@@ -272,7 +282,7 @@ Dabei gilt Folgendes:
 (2) Das Börseunternehmen hat der FMA im Hinblick sowohl auf den konzessionierten Betrieb eines geregelten Marktes oder einer sonstigen Wertpapierbörse gemäß § 3 Abs. 2 BörseG 2018 als auch den bewilligten Betrieb eines MTF oder OTF gemäß § 3 Abs. 3 BörseG 2018 die entsprechenden Referenzdaten bis zum 30. Juni des Folgejahres unter Berücksichtigung von neuen erstmaligen öffentlichen Zulassungen zum amtlichen Handel (Initial Public Offerings, IPOs) sowie allfälligen zwischenzeitlich eingetretenen Veränderungen, insbesondere Änderungen der ISI-Nummern, Delistings und Kapitalmaßnahmen (insbesondere Bezugsrechte), zur Verfügung zu stellen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40247015","since":"2022-09-15","amended_by":"BGBl. II Nr. 339/2022"} -->
+<!-- {"label":"§ 17","id":"NOR40254025","since":"2023-09-01","amended_by":"BGBl. II Nr. 219/2023"} -->
 
 **Subrechnungskreis 3 (Erbringer von Wertpapierdienstleistungen)**
 § 17. (1) Die Kostenpflichtigen gemäß § 13 Abs. 1 Z 3 haben der FMA die von Abschlussprüfern geprüften Referenzdaten des vorangegangenen Geschäftsjahres bis zum 30. Juni des Folgejahres zu übermitteln. Kostenpflichtige, die im Wege der Niederlassungsfreiheit gemäß § 19 WAG 2018 oder über eine Zweigstelle gemäß § 21 WAG 2018 in Österreich tätig werden, können die Erfüllung des Erfordernisses der Prüfung der übermittelten Referenzdaten auch durch Vorlage des Jahresabschlusses der Wertpapierfirma oder der Drittlandfirma nachweisen, wenn folgende, zusammen vorliegende Voraussetzungen erfüllt sind:
@@ -280,9 +290,22 @@ Dabei gilt Folgendes:
 - 2. der vorgelegte Jahresabschluss ist nach dem auf diesen anwendbaren Recht von einem Abschlussprüfer geprüft, soweit dies in dem auf diesen Jahresabschluss anwendbaren Recht vorgesehen ist, oder hilfsweise erfolgt die Meldung der Referenzdaten zumindest mit einer Bestätigung der Geschäftsleitung des Kostenpflichtigen, über die Referenzdaten wahrheitsgemäß Auskunft gegeben zu haben;
 - 3. dem vorgelegten Jahresabschluss liegt eine beglaubigte Übersetzung des Jahresabschlusses samt Prüfvermerk in deutscher Sprache hinsichtlich der Referenzdaten bei.
 Bei Wertpapierdienstleistungsunternehmen gemäß § 4 WAG 2018 entfällt das Erfordernis der Prüfung der Referenzdaten.
-(2) Als Referenzdaten gemäß Abs. 1 gelten Umsatzerlöse aus Wertpapierdienstleistungen für das betreffende FMA-Geschäftsjahr. Von diesen Umsatzerlösen sind jene Erlöse nicht umfasst, welche von einem Kostenpflichtigen gemäß § 13 Abs. 1 Z 3 an andere Kostenpflichtige gemäß § 13 Abs. 1 Z 3 weitergeleitet wurden und von letzteren als Referenzdaten gemäß Abs. 1 zu melden sind. Etwaige Fremdwährungsbeträge sind zum Wechselkurs, der im Zeitpunkt der Einhebung der Erlöse gültig gewesen ist, in Euro umzurechnen.
-(3) Der Kostenanteil einer Wertpapierfirma, eines Wertpapierdienstleistungsunternehmens oder eines sonstigen Kostenpflichtigen gemäß § 13 Abs. 1 Z 3 für ein FMA-Geschäftsjahr ergibt sich aus dem Verhältnis der Umsatzerlöse aus Wertpapierdienstleistungsgeschäften des jeweiligen Kostenpflichtigen zu den gesamten Umsatzerlösen aller Kostenpflichtiger gemäß § 13 Abs. 1 Z 3. Bei Unternehmen der Vertragsversicherung sind hierbei nur 67 vH der Erlöse aus Vermittlungsgeschäften gemäß § 6 Abs. 3 VAG 2016 zu berücksichtigen. Bei Verwaltungsgesellschaften sind hierbei nur 67 vH der Erlöse aus Dienstleistungen gemäß § 5 Abs. 2 Z 3 und 4 InvFG 2011 und bei AIFM nur 67 vH der Erlöse aus Dienstleistungen gemäß § 4 Abs. 4 Z 1 und 2 lit. a und c AIFMG zu berücksichtigen. Bei Zentralverwahrern sind die Erlöse aus Dienstleistungen zu berücksichtigen, die erlaubterweise gemäß Art. 17 Abs. 5 in Verbindung mit Art. 18 CSDR erbracht worden sind.
+(2) Als Referenzdaten gemäß Abs. 1 gelten Umsatzerlöse aus Wertpapierdienstleistungen und Wertpapiernebendienstleistungen für das betreffende FMA-Geschäftsjahr. Von diesen Umsatzerlösen sind jene Erlöse nicht umfasst, welche von einem Kostenpflichtigen gemäß § 13 Abs. 1 Z 3 an andere Kostenpflichtige gemäß § 13 Abs. 1 Z 3 weitergeleitet wurden und von letzteren als Referenzdaten gemäß Abs. 1 zu melden sind. Etwaige Fremdwährungsbeträge sind zum Wechselkurs, der im Zeitpunkt der Einhebung der Erlöse gültig gewesen ist, in Euro umzurechnen.
+(3) Der Kostenanteil einer Wertpapierfirma, eines Wertpapierdienstleistungsunternehmens oder eines sonstigen Kostenpflichtigen gemäß § 13 Abs. 1 Z 3 für ein FMA-Geschäftsjahr ergibt sich vorbehaltlich Abs. 3a und 3b aus dem Verhältnis der gewichteten Umsatzerlöse aus Wertpapierdienstleistungen und Wertpapiernebendienstleistungen des jeweiligen Kostenpflichtigen zu den gesamten Umsatzerlösen aller Kostenpflichtiger gemäß § 13 Abs. 1 Z 3 aus diesen Dienstleistungen. Das Gewicht ist
+- 1. 50 vH bei Wertpapierdienstleistungsunternehmen,
+- 2. 80 vH bei Wertpapierfirmen gemäß Art. 1 Abs. 2 zweiter Unterabsatz oder Art. 12 IFR,
+- 3. 100 vH bei Wertpapierfirmen, die zur Erbringung von Wertpapierdienstleistungen gemäß § 3 Abs. 2 Z 1 bis 3, 6 oder 9 WAG 2018 berechtigt sind, ohne unter Z 2 oder 4 zu fallen, sowie bei Zentralverwahrern,
+- 4. 125 vH bei Wertpapierfirmen, die zur Erbringung von Wertpapierdienstleistungen gemäß § 3 Abs. 2 Z 4, 5, 7 oder 8 WAG 2018 berechtigt sind, ohne unter Z 2 zu fallen, einschließlich Wertpapierfirmen gemäß Art. 12 Abs. 1 DLT-Pilot-Verordnung,
+- 5. 67 vH bei Unternehmen der Vertragsversicherung, Verwaltungsgesellschaften und AIFM.
+(3a) Bei Unternehmen der Vertragsversicherung sind im Rahmen der Gewichtung nur Erlöse aus Vermittlungsgeschäften gemäß § 6 Abs. 3 VAG 2016 zu berücksichtigen, bei Verwaltungsgesellschaften nur solche aus Dienstleistungen gemäß § 5 Abs. 2 Z 3 und 4 InvFG 2011 und bei AIFM nur solche aus Dienstleistungen gemäß § 4 Abs. 4 Z 1 und 2 lit. a und c AIFMG. Bei Zentralverwahrern sind die Erlöse aus Dienstleistungen zu berücksichtigen, die erlaubterweise gemäß Art. 17 Abs. 5 in Verbindung mit Art. 18 CSDR erbracht worden sind.
+(3b) Bei Wertpapierfirmen gemäß Art. 12 Abs. 1 DLT-Pilot-Verordnung sind neben Umsatzerlösen aus Wertpapierdienstleistungsgeschäften auch Umsatzerlöse aus Abwicklungsdienstleistungen aufgrund des Betriebs eines DLT-Handels- und Abwicklungssystems zu berücksichtigen.
 (4) Bei einem Kostenpflichtigen im Ausland, der über eine Zweigstelle im Inland tätig wird, treten an die Stelle seiner Umsatzerlöse die Umsatzerlöse, die seiner Zweigstelle zuzurechnen wären, wenn sie ein hundertprozentiges Tochterunternehmen des Kostenpflichtigen wäre. Unabhängig von einer bestehenden Zweigstelle gehören hierzu auch Umsatzerlöse, die im Wege der Niederlassungsfreiheit gemäß § 19 WAG 2018 in Österreich durch Heranziehung vertraglich gebundener Vermittler in Österreich erwirtschaftet werden.
+
+## § 17a
+<!-- {"label":"§ 17a","id":"NOR40254028","since":"2023-09-01","amended_by":"BGBl. II Nr. 219/2023"} -->
+
+**Subrechnungskreis 8 (abwicklungsrelevante Wertpapierfirmen)**
+§ 17a. Die FMA hat die auf die Kostenpflichtigen gemäß § 13 Abs. 1 Z 8 im Einzelnen entfallenden Beiträge gerechnet nach dem Anteil der auf den einzelnen Kostenpflichtigen entfallenden Summe aus gehaltenen Kundengeldern (CMH) und verwahrten und verwalteten Vermögenswerten (ASA), die als Referenzdaten herangezogen werden, im Verhältnis zur Gesamtsumme von CMH und ASA aller abwicklungsrelevanten Wertpapierfirmen zu ermitteln.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40196668","since":"2018-01-03","amended_by":"BGBl. II Nr. 223/2017"} -->
@@ -331,41 +354,44 @@ bis zum 30. Juni des Folgejahres zu übermitteln. Etwaige Fremdwährungsbeträge
 (5) Die FMA hat in Abweichung von § 4 Abs. 1 die Ist-Kostenbeiträge nebst den Vorauszahlungen den Kostenpflichtigen gemäß § 3 Abs. 1 Z 5 so rechtzeitig vorzuschreiben, dass sie bis zum 31. Dezember des betreffenden FMA-Geschäftsjahres die pauschalierten Ist-Kostenbeiträge einheben und verrechnen kann. Ist-Kostenbeiträge von Kostenpflichtigen gemäß § 3 Abs. 1 Z 5 einschließlich der hierauf gezahlten Vorauszahlungen sind von den Kosten gemäß § 19 Abs. 2 zweiter Satz FMABG abzuziehen, bevor diese Kosten auf die Rechnungskreise 1 bis 4 aufgeteilt werden. § 3 Abs. 2 ist auf Kostenpflichtige gemäß § 3 Abs. 1 Z 5 mit der Maßgabe anzuwenden, dass die Voraussetzung gemäß § 3 Abs. 1 Z 5 innerhalb eines FMA-Geschäftsjahres zumindest für einen Zeitraum vorliegen muss, der nicht erst nach dem in § 9 Abs. 1 genannten Stichtag beginnt.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40247019","since":"2022-09-15","amended_by":"BGBl. II Nr. 339/2022"} -->
+<!-- {"label":"§ 22","id":"NOR40254026","since":"2023-09-01","amended_by":"BGBl. II Nr. 219/2023"} -->
 
 **3. Hauptstück**
 **Schlussbestimmungen**
 **Verweise**
-§ 22. (1) Für Verweise auf Bundesgesetze in dieser Verordnung gilt Folgendes:
-- 1. Soweit auf Bestimmungen des Finanzmarktaufsichtsbehördengesetzes – FMABG, BGBl. I Nr. 97/2001, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2022 anzuwenden;
-- 2. soweit auf Bestimmungen des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2022 anzuwenden;
-- 3. soweit auf Bestimmungen des Zahlungsdienstegesetzes 2018 – ZaDiG 2018, BGBl. I Nr. 17/2018, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2022 anzuwenden;
-- 4. soweit auf Bestimmungen des EGeldgesetzes 2010, BGBl. I Nr. 107/2010, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018 anzuwenden;
-- 5. soweit auf Bestimmungen des Sanierungs- und Abwicklungsgesetzes – BaSAG, BGBl. I Nr. 98/2014, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2022 anzuwenden;
-- 6. soweit auf Bestimmungen des Einlagensicherungs- und Anlegerentschädigungsgesetzes – ESAEG, BGBl. I Nr. 117/2015, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 199/2021 anzuwenden;
-- 7. soweit auf Bestimmungen des Versicherungsaufsichtsgesetzes 2016 – VAG 2016, BGBl. I Nr. 34/2015, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2022 anzuwenden;
-- 8. soweit auf Bestimmungen des Wertpapieraufsichtsgesetzes 2018 – WAG 2018, BGBl. I Nr. 107/2017, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2022 anzuwenden;
+§ 22. (1) Für die Verweise auf Bundesgesetze in dieser Verordnung gilt Folgendes:
+- 1. Soweit auf Bestimmungen des Finanzmarktaufsichtsbehördengesetzes – FMABG, BGBl. I Nr. 97/2001, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2023 anzuwenden;
+- 2. soweit auf Bestimmungen des Bankwesengesetzes – BWG, BGBl. Nr. 532/1993, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 237/2022 anzuwenden;
+- 3. soweit auf Bestimmungen des Zahlungsdienstegesetzes 2018 – ZaDiG 2018, BGBl. I Nr. 17/2018, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2023 anzuwenden;
+- 4. soweit auf Bestimmungen des EGeldgesetzes 2010, BGBl. I Nr. 107/2010, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2023 anzuwenden;
+- 5. soweit auf Bestimmungen des Sanierungs- und Abwicklungsgesetzes – BaSAG, BGBl. I Nr. 98/2014, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 237/2022 anzuwenden;
+- 6. soweit auf Bestimmungen des Einlagensicherungs- und Anlegerentschädigungsgesetzes – ESAEG, BGBl. I Nr. 117/2015, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 237/2022 anzuwenden;
+- 7. soweit auf Bestimmungen des Versicherungsaufsichtsgesetzes 2016 – VAG 2016, BGBl. I Nr. 34/2015, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2022;
+- 8. soweit auf Bestimmungen des Wertpapieraufsichtsgesetzes 2018 – WAG 2018, BGBl. I Nr. 107/2017, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 63/2023 anzuwenden;
 - 9. soweit auf Bestimmungen des Börsegesetzes 2018 – BörseG 2018, BGBl. I Nr. 107/2017, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2022 anzuwenden;
 - 10. soweit auf Bestimmungen des Zentralen Gegenparteien-Vollzugsgesetzes – ZGVG, BGBl. I Nr. 97/2012, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2022 anzuwenden;
 - 11. soweit auf Bestimmungen des Zentralverwahrer-Vollzugsgesetzes – ZvVG, BGBl. I Nr. 69/2015, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 anzuwenden;
-- 12. soweit auf Bestimmungen des Investmentfondsgesetzes 2011 – InvFG 2011, BGBl. I Nr. 77/2011, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2022 anzuwenden;
-- 13. soweit auf Bestimmungen des Alternative Investmentfonds Manager-Gesetzes – AIFMG, BGBl. I Nr. 135/2013, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2022 anzuwenden;
+- 12. soweit auf Bestimmungen des Investmentfondsgesetzes 2011 – InvFG 2011, BGBl. I Nr. 77/2011, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 237/2022 anzuwenden;
+- 13. soweit auf Bestimmungen des Alternative Investmentfonds Manager-Gesetzes – AIFMG, BGBl. I Nr. 135/2013, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 237/2022 anzuwenden;
 - 14. soweit auf Bestimmungen des Immobilien-Investmentfondsgesetzes – ImmoInvFG, BGBl. I Nr. 80/2003, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2022 anzuwenden;
 - 15. soweit auf Bestimmungen des Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetzes – BMSVG, BGBl. I Nr. 100/2002, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 199/2021 anzuwenden;
 - 16. soweit auf Bestimmungen des Pensionskassengesetzes – PKG, BGBl. Nr. 281/1990, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2022 anzuwenden;
-- 17. soweit auf Bestimmungen des Finanzkonglomerategesetzes – FKG, BGBl. I Nr. 70/2004, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2018 anzuwenden;
+- 17. soweit auf Bestimmungen des Finanzkonglomerategesetzes – FKG, BGBl. I Nr. 70/2004, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 237/2022 anzuwenden;
 - 18. soweit auf Bestimmungen des FinanzmarktGeldwäschegesetzes – FMGwG, BGBl. I Nr. 118/2016, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2021 anzuwenden;
 - 19. soweit auf Bestimmungen des ReferenzwerteVollzugsgesetzes – RWVG, BGBl. I Nr. 93/2017, verwiesen wird, ist dieses in der Fassung des Bundesgesetzes BGBl. I Nr. 198/2021 anzuwenden;
-- 20. soweit auf Bestimmungen des Schwarmfinanzierung-Vollzugsgesetzes, BGBl. I Nr. 225/2021, verwiesen wird, in dieser Verordnung Schwarmfinanzierung-VG genannt, ist dieses in seiner Stammfassung anzuwenden.
+- 20. soweit auf Bestimmungen des Schwarmfinanzierung-Vollzugsgesetzes, BGBl. I Nr. 225/2021, verwiesen wird, in dieser Verordnung Schwarmfinanzierung-VG genannt, ist dieses in seiner Stammfassung anzuwenden;
+- 21. soweit auf Bestimmungen des DLT-Verordnung-Vollzugsgesetzes – DLT-VVG, BGBl. I Nr. 63/2023, verwiesen wird, ist dieses in seiner Stammfassung anzuwenden.
 (2) Für Verweise auf Unionsrecht in dieser Verordnung gilt Folgendes:
-- 1. Soweit auf Bestimmungen der Verordnung (EU) Nr. 575/2013, in dieser Verordnung CRR genannt, verwiesen wird, so ist die Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, in der Fassung der Verordnung (EU) 2021/558, ABl. Nr. L 116 vom 06.04.2021 S. 25, und der Berichtigung ABl. Nr. L 398 vom 11.11.2021 S. 32 anzuwenden;
+- 1. Soweit auf Bestimmungen der Verordnung (EU) Nr. 575/2013, in dieser Verordnung CRR genannt, verwiesen wird, so ist die Verordnung (EU) Nr. 575/2013 über Aufsichtsanforderungen an Kreditinstitute und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 176 vom 27.06.2013 S. 1, in der Fassung der Verordnung (EU) 2022/2036, ABl. Nr. L 275 vom 25.10.2022 S. 1, und der Berichtigung ABl. Nr. L 277 vom 27.10.2022 S. 316 anzuwenden;
 - 2. soweit auf Bestimmungen der Verordnung (EU) Nr. 909/2014, in dieser Verordnung CSDR genannt, verwiesen wird, so ist die Verordnung (EU) Nr. 909/2014 zur Verbesserung der Wertpapierlieferungen und -abrechnungen in der Europäischen Union und über Zentralverwahrer sowie zur Änderung der Richtlinien 98/26/EG und 2014/65/EU und der Verordnung (EU) Nr. 236/2012, ABl. Nr. L 257 vom 28.08.2014 S. 1, in der Fassung der Verordnung (EU) 2022/858, ABl. Nr. L 151 vom 02.06.2022 S. 1 anzuwenden;
 - 3. soweit auf Bestimmungen der Verordnung (EU) Nr. 648/2012, in dieser Verordnung EMIR genannt, verwiesen wird, so ist die Verordnung (EU) Nr. 648/2012 über OTC-Derivate, zentrale Gegenparteien und Transaktionsregister, ABl. Nr. L 201 vom 27.07.2012 S. 1, in der Fassung der Verordnung (EU) 2021/168, ABl. Nr. L 49 vom 12.02.2021 S. 6, anzuwenden;
 - 4. soweit auf Bestimmungen der Verordnung (EU) Nr. 600/2014, in dieser Verordnung MiFIR genannt, verwiesen wird, so ist die Verordnung (EU) Nr. 600/2014 über Märkte für Finanzinstrumente und zur Änderung der Verordnung (EU) Nr. 648/2012, ABl. Nr. L 173 vom 12.06.2014 S. 84, in der Fassung der Verordnung (EU) 2022/858, ABl. Nr. L 151 vom 02.06.2022 S. 1, anzuwenden;
 - 5. soweit auf Bestimmungen der Richtlinie 2014/65/EU, in dieser Verordnung MiFID II genannt, verwiesen wird, so ist die Richtlinie 2014/65/EU über Märkte für Finanzinstrumente sowie zur Änderung der Richtlinien 2002/92/EG und 2011/61/EU, ABl. Nr. L 173 vom 12.06.2014 S. 349, in der Fassung der Verordnung (EU) 2022/858, ABl. Nr. L 151 vom 02.06.2022 S. 1, anzuwenden;
 - 6. soweit auf Bestimmungen der Delegierten Verordnung (EU) 2017/590, in dieser Verordnung Melde-RTS genannt, verwiesen wird, so ist die Delegierte Verordnung (EU) 2017/590 zur Ergänzung der Verordnung (EU) Nr. 600/2014 durch technische Regulierungsstandards für die Meldung von Geschäften an die zuständigen Behörden, ABl. Nr. L 87 vom 31.03.2017 S. 449, in der Fassung der Berichtigung ABl. Nr. L 250 vom 28.09.2017 S. 76, anzuwenden;
 - 7. soweit auf Bestimmungen der Verordnung (EU) 2016/1011, in dieser Verordnung BMR genannt, verwiesen wird, so ist die Verordnung (EU) 2016/1011 über Indizes, die bei Finanzinstrumenten und Finanzkontrakten als Referenzwert oder zur Messung der Wertentwicklung eines Investmentfonds verwendet werden, und zur Änderung der Richtlinien 2008/48/EG und 2014/17/EU sowie der Verordnung (EU) Nr. 596/2014, ABl. Nr. L 171 vom 29.06.2016 S. 1, in der Fassung der Verordnung (EU) 2021/168, ABl. Nr. L 49 vom 12.02.2021 S. 6, anzuwenden;
-- 8. soweit auf Bestimmungen der Verordnung (EU) 2020/1503, in dieser Verordnung ECSPR genannt, verwiesen wird, so ist die Verordnung (EU) 2020/1503 über Europäische Schwarmfinanzierungsdienstleister für Unternehmen und zur Änderung der Verordnung (EU) 2017/1129 und der Richtlinie (EU) 2019/1937, ABl. Nr. L 347 vom 20.10.2020 S. 1, in ihrer Stammfassung anzuwenden.
+- 8. soweit auf Bestimmungen der Verordnung (EU) 2020/1503, in dieser Verordnung ECSPR genannt, verwiesen wird, so ist die Verordnung (EU) 2020/1503 über Europäische Schwarmfinanzierungsdienstleister für Unternehmen und zur Änderung der Verordnung (EU) 2017/1129 und der Richtlinie (EU) 2019/1937, ABl. Nr. L 347 vom 20.10.2020 S. 1, in ihrer Stammfassung anzuwenden;
+- 9. soweit auf die Bestimmungen der Verordnung (EU) 2019/2033, in dieser Verordnung IFR genannt, verwiesen wird, so ist die Verordnung (EU) 2019/2033 über Aufsichtsanforderungen an Wertpapierfirmen und zur Änderung der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 575/2013, (EU) Nr. 600/2014 und (EU) Nr. 806/2014, ABl. Nr. L 314 vom 05.12.2019 S. 1, in der Fassung der Berichtigung ABl. Nr. L 261 vom 22.07.2021 S. 60, anzuwenden;
+- 10. soweit auf Bestimmungen der Verordnung (EU) 2022/858, in dieser Verordnung DLT-Pilot-Verordnung genannt, verwiesen wird, so ist die Verordnung (EU) 2022/858 über eine Pilotregelung für auf Distributed-Ledger-Technologie basierende Marktinfrastrukturen und zur Änderung der Verordnungen (EU) Nr. 600/2014 und (EU) Nr. 909/2014 sowie der Richtlinie 2014/65/EU, ABl. Nr. L 151 vom 02.06.2022 S. 1, in ihrer Stammfassung anzuwenden.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40254027","since":"2023-07-11","amended_by":"BGBl. II Nr. 219/2023"} -->
