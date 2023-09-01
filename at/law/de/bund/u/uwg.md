@@ -162,19 +162,19 @@ und somit geeignet ist, einen Marktteilnehmer zu einer geschäftlichen Entscheid
 (4) Die Verfolgung findet nur auf Verlangen eines nach § 14 erster Satz zur Geltendmachung des Unterlassungsanspruches Berechtigten statt. (BGBl. Nr. 74/1971, Art. I Z 5)
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR12033584","since":"1984-11-23"} -->
+<!-- {"label":"§ 11","id":"NOR40254205","since":"2023-09-01","amended_by":"BGBl. I Nr. 99/2023"} -->
 
 **Verletzung von Geschäfts- oder Betriebsgeheimnissen. Mißbrauch anvertrauter Vorlagen**
-§ 11. (1) Wer als Bediensteter eines Unternehmens Geschäfts- oder Betriebsgeheimnisse, die ihm vermöge des Dienstverhältnisses anvertraut oder sonst zugänglich geworden sind, während der Geltungsdauer des Dienstverhältnisses unbefugt anderen zu Zwecken des Wettbewerbes mitteilt, ist vom Gericht mit Freiheitsstrafe bis zu drei Monaten oder mit Geldstrafe bis zu 180 Tagessätzen zu bestrafen. (BGBl. Nr. 120/1980, Art. I Z 6)
+§ 11. (1) Wer als Bediensteter eines Unternehmens Geschäfts- oder Betriebsgeheimnisse, die ihm vermöge des Dienstverhältnisses anvertraut oder sonst zugänglich geworden sind, während der Geltungsdauer des Dienstverhältnisses unbefugt anderen zu Zwecken des Wettbewerbes mitteilt, ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 720 Tagessätzen zu bestrafen.
 (2) Die gleiche Strafe trifft den, der Geschäfts- oder Betriebsgeheimnisse, deren Kenntnis er durch eine der im Abs. 1 bezeichneten Mitteilungen oder durch eine gegen das Gesetz oder die guten Sitten verstoßende eigene Handlung erlangt hat, zu Zwecken des Wettbewerbes unbefugt verwertet oder an andere mitteilt.
-(3) Die Verfolgung findet nur auf Verlangen des Verletzten statt.
+(3) Der Täter ist nur mit Ermächtigung des in seinen Rechten Verletzten zu verfolgen. Das Hauptverfahren obliegt dem Einzelrichter des Landesgerichts.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12033585","since":"1984-11-23"} -->
+<!-- {"label":"§ 12","id":"NOR40254206","since":"2023-09-01","amended_by":"BGBl. I Nr. 99/2023"} -->
 
-§ 12. (1) Wer die ihm im geschäftlichen Verkehr anvertrauten Vorlagen oder Vorschriften technischer Art zu Zwecken des Wettbewerbes unbefugt verwertet oder anderen mitteilt, ist vom Gericht mit Freiheitsstrafe bis zu drei Monaten oder mit Geldstrafe bis zu 180 Tagessätzen zu bestrafen. (BGBl. Nr. 120/1980, Art. I Z 7)
+§ 12. (1) Wer die ihm im geschäftlichen Verkehr anvertrauten Vorlagen oder Vorschriften technischer Art zu Zwecken des Wettbewerbes unbefugt verwertet oder anderen mitteilt, ist vom Gericht mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 720 Tagessätzen zu bestrafen.
 (2) Abs. 1 ist nicht anzuwenden, wenn die Vorlagen oder Vorschriften vom Inhaber eines Unternehmens seinem Bediensteten anvertraut worden sind.
-(3) Die Verfolgung findet nur auf Verlangen des Verletzten statt.
+(3) Der Täter ist nur mit Ermächtigung des in seinen Rechten Verletzten zu verfolgen. Das Hauptverfahren obliegt dem Einzelrichter des Landesgerichts.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40245452","since":"2022-07-20","amended_by":"BGBl. I Nr. 110/2022"} -->
