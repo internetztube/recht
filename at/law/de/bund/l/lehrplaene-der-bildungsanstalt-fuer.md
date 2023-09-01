@@ -50,7 +50,7 @@ Auf Grund des § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, 
 § 2. Der mit der Verordnung der Bundesministerin für Bildung, Wissenschaft und Kultur, mit der die Verordnung über den Lehrplan der Bildungsanstalt für Kindergartenpädagogik geändert wird, BGBl. II Nr. 327/2004, bekannt gemachte Lehrplan für den katholischen Religionsunterricht wird von der katholischen Kirche hinsichtlich der I. und II. Jahrgänge mit Wirksamkeit vom Ablauf des 31. August 2016 und hinsichtlich der weiteren Jahrgänge jeweils mit Wirksamkeit vom Ablauf des 31. August der Folgejahre jahrgangsweise auslaufend als nicht mehr geltend festgestellt.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40234932","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
+<!-- {"label":"Anl. 1","id":"NOR40252443","since":"2023-09-01","amended_by":"BGBl. II Nr. 121/2023"} -->
 
 **Anlage 1**
 **LEHRPLAN DER BILDUNGSANSTALT FÜR ELEMENTARPÄDAGOGIK**
@@ -60,7 +60,7 @@ Auf Grund des § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, 
 | A. | Pflichtgegenstände, Verbindliche Übung | Jahrgang |
 | I. | II. | III. | IV. | V. | Summe |
 | A.1 | Pflichtgegenstände |
-| 1. | Religion/Ethik5 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
+| 1. | Religion/Ethik3 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III |
 | 2. | Sprachen und Kommunikation | 27 |
 | 2.1 | Deutsch (einschließlich Sprecherziehung, Kinder- und Jugendliteratur) | 4 | 3 | 3 | 3 | 2 | 15 | I |
 | 2.2 | Englisch | 3 | 3 | 2 | 2 | 2 | 12 | I |
@@ -71,38 +71,39 @@ Auf Grund des § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, 
 | 3.4 | Physik | - | 2 | 1 | - | - | 3 | III |
 | 3.5 | Chemie | - | 1 | 2 | - | - | 3 | III |
 | 3.6 | Biologie und Ökologie (einschließlich Physiologische Grundlagen, Gesundheit und Ernährung) | 3 | 2 | 1 | - | - | 6 | III |
-| 3.7 | Angewandte Naturwissenschaften3 | - | - | - | 3 | - | 3 | III |
+| 3.7 | Angewandte Naturwissenschaften4 | - | - | - | 3 | - | 3 | III |
 | 3.8 | Ernährung mit praktischen Übungen | 1 | 1 | - | - | - | 2 | V |
 | 3.9 | Grundlagen der Informatik und Medien | 1 | 1 | - | - | - | 2 | II |
-| 4. | Elementarpädagogik (0 bis 6 Jahre) – Theorie und Praxis | 45 |
-| 4.1 | Pädagogik (einschließl. Psychologie, Philosophie)4 | 1 | 2 | 2 | 3 | 3 | 11 | II |
+| 4. | Elementarpädagogik (unter 1 bis 6 Jahre) – Theorie und Praxis | 47 |
+| 4.1 | Pädagogik (einschließl. Psychologie, Philosophie) | 1 | 2 | 2 | 3 | 3 | 11 | II |
 | 4.2 | Inklusive Pädagogik | - | - | - | 1 | 1 | 2 | II |
-| 4.3 | Didaktik4 | 1 | 2 | 3 | 3 | 3 | 12 | II |
-| 4.4 | Praxis4 | 2 | 3 | 4 | 4 | 4 | 17 | III |
-| 4.5 | Organisation, Management und Recht, wissenschaftliches Arbeiten | - | - | 1 | 1 | 1 | 3 | II |
-| 5. | Ausdruck, Gestaltung und Bewegung | 45 |
+| 4.3 | Frühe sprachliche Bildung und Förderung | 1 | 1 | 1 | 3 | II |
+| 4.4 | Didaktik | 1 | 2 | 3 | 2 | 3 | 11 | II |
+| 4.5 | Praxis | 2 | 3 | 4 | 4 | 4 | 17 | III |
+| 4.6 | Organisation, Management und Recht, wissenschaftliches Arbeiten | - | - | 1 | 1 | 1 | 3 | II |
+| 5. | Ausdruck, Gestaltung und Bewegung | 44 |
 | 5.1 | Künstlerisch-kreativer Bereich |
-| 5.1.1 | Bildnerische Erziehung5 | 2 | 2 | 2 | 1 | 2/0/0 | 9/7 | IVa |
-| 5.1.2 | Werkerziehung5 | 1 | 1 | 1 | 1 | 0/2/0 | 6/4 | IV |
-| 5.1.3 | Textiles Gestalten5 | 1 | 1 | 1 | 1 | 0/0/2 | 6/4 | IV |
+| 5.1.1 | Bildnerische Erziehung5 | 2 | 2 | 2 | 1 | 2/0/0 | 7 – 9 | IVa |
+| 5.1.2 | Werkerziehung5 | 1 | 1 | 1 | 1 | 0/2/0 | 4 – 6 | IV |
+| 5.1.3 | Textiles Gestalten5 | 1 | 1 | 1 | 1 | 0/0/2 | 4 – 6 | IV |
 | 5.2 | Musikalischer Bereich |
-| 5.2.1 | Musikerziehung, Stimmbildung und Sprechtechnik6 | 2 | 3 | 1 | 1 | 2 | 9 | IVa |
+| 5.2.1 | Musikerziehung, Stimmbildung und Sprechtechnik6 | 2 | 3 | 1 | 1 | 1 | 8 | IVa |
 | 5.2.2 | Instrumentalunterricht7 | 2 | 1 | 1 | 1 | - | 5 | IV |
 | 5.2.3 | Rhythmisch-musikalische Erziehung | - | 1 | 1 | - | 1 | 3 | IV |
 | 5.3 | Bewegungserziehung; Bewegung und Sport | 2 | 3 | 2 | 2 | 2 | 11 | IVa |
-| Wochenstundenzahl Pflichtgegenstände | 34 | 37 | 35 | 33 | 29 | 168 |
+| Wochenstundenzahl Pflichtgegenstände | 34 | 37 | 36 | 33 | 29 | 169 |
 | A.2 | Verbindliche Übung |
-| 2.1 | Kommunikationspraxis und Gruppendynamik | - | - | - | 1 | 1 | 2 | III |
-| Gesamtwochenstundenzahl | 34 | 37 | 35 | 34 | 30 | 170 |
+| 1. | Kommunikationspraxis und Gruppendynamik | - | - | - | 1 | - | 1 | III |
+| Gesamtwochenstundenzahl | 34 | 37 | 36 | 34 | 29 | 170 |
 | B. | Pflichtgegenstände der zusätzlichen Ausbildung zur Erzieherin und zum Erzieher an Horten (Zusatzausbildung Hortpädagogik) |
-| Pädagogik Hort | 1 | 1 | II |
-| Didaktik der Horterziehung | 1 | 1 | 2 | 4 | II |
-| Hortpraxis | 1 | 2 | 2 | 5 | III |
-| Deutsch (Lernhilfe) | 1 | 1 | I |
-| Englisch (Lernhilfe) | 1 | 1 | I |
-| Mathematik (Lernhilfe) | 1 | 1 | II |
+| 1. | Pädagogik Hort | 1 | 1 | II |
+| 2. | Didaktik der Horterziehung | 1 | 1 | 2 | 4 | II |
+| 3. | Hortpraxis | 1 | 2 | 2 | 5 | III |
+| 4. | Deutsch (Lernhilfe) | 1 | 1 | I |
+| 5. | Englisch (Lernhilfe) | 1 | 1 | I |
+| 6. | Mathematik (Lernhilfe) | 1 | 1 | II |
 | Summe | - | - | 3 | 4 | 6 | 13 |
-| Gesamtwochenstundenzahl | 34 | 37 | 38 | 38 | 36 | 183 |
+| Gesamtwochenstundenzahl | 34 | 37 | 39 | 38 | 35 | 183 |
 | C. | Pflichtpraktikum Zwei Wochen in den Ferien ab dem II. Jahrgang bis vor Beginn des V. Jahrgangs |
 | D. | Freigegenstände und Unverbindliche Übungen8 |
 | D.1 | Freigegenstände |
@@ -114,17 +115,24 @@ Stundentafel der Deutschförderklasse
 | Pflichtgegenstände, Verbindliche Übung | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
 | 1. Deutsch in der Deutschförderklasse | 20 | (I) |
 | 2. Religion | 2 | (III) |
-| 3. Weitere Pflichtgegenstände, Verbindliche Übung1 | x2 | Einstufung wie entsprechender Pflichtgegenstand, Verbindliche Übung |
-| Gesamtwochenstundenzahl | x3 |
-| Freigegenstände und Unverbindliche Übungen4 |
-______________________________
-1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übung gemäß der Stundentafel der Bildungsanstalt für Elementarpädagogik; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen erfolgt durch die Schulleitung.
-2 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände und die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände und der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
-3 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Bildungsanstalt für Elementarpädagogik.
-4 Wie Stundentafel der Bildungsanstalt für Elementarpädagogik.
-5 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+| 3. Weitere Pflichtgegenstände, Verbindliche Übung9 | x10 | Einstufung wie entsprechender Pflichtgegenstand, Verbindliche Übung |
+| Gesamtwochenstundenzahl | x11 |
+| Freigegenstände und Unverbindliche Übungen12 |
+________________________________
+1 Die Stundentafel kann nach den Bestimmungen des III. Abschnitts schulautonom geändert werden. Es kann schulautonom eine 2. Lebende Fremdsprache vorgesehen werden. Minderheitensprachen, die in den Anwendungsbereich des Minderheiten-Schulgesetzes für das Burgenland, BGBl. Nr. 641/1994 sowie des Minderheiten-Schulgesetzes für Kärnten, BGBl. Nr. 101/1959 fallen, können schulautonom anstelle einer 2. Lebenden Fremdsprache geführt werden. Die Bestimmungen betreffend eine 2. Lebende Fremdsprache gelten in diesem Fall sinngemäß.
+2 Die Pflichtgegenstände des Stammbereiches sind thematisch in Cluster gruppiert.
+3 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+4 Praktische Anwendungen im Ausmaß einer Wochenstunde.
+5 Alternative Pflichtgegenstände in der 5. Klasse.
+6 Mit Teilbereich Stimmbildung und Sprechtechnik im Ausmaß einer Wochenstunde in der 2. Klasse.
+7 Die Festlegung der angebotenen Instrumente erfolgt durch den Schulleiter oder die Schulleiterin. Ab der 3. Klasse werden Melodieinstrumente angeboten und der Schüler oder die Schülerin kann statt des bisher erlernten Instruments ein Melodieinstrument wählen.
+8 Festlegung durch schulautonome Lehrplanbestimmungen (vgl. Abschnitt III).
+9 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und verbindliche Übung gemäß der Stundentafel der Bildungsanstalt für Elementarpädagogik; die Festlegung der weiteren Pflichtgegenstände und der verbindlichen Übungen erfolgt durch die Schulleitung.
+10 Die Festlegung der Anzahl der Wochenstunden, die auf die einzelnen weiteren Pflichtgegenstände und die verbindliche Übung entfallen, erfolgt durch die Schulleitung; die Gesamtwochenstundenzahl der weiteren Pflichtgegenstände und der verbindlichen Übung ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
+11 Die Gesamtwochenstundenzahl entspricht jener des jeweiligen Jahrganges gemäß der Stundentafel der Bildungsanstalt für Elementarpädagogik.
+12 Wie Stundentafel der Bildungsanstalt für Elementarpädagogik.
 **II. ALLGEMEINES BILDUNGSZIEL**
-Die Bildungsanstalten für Elementarpädagogik haben gemäß § 78 Abs. 1 und unter Bedachtnahme auf § 2 des Schulorganisationsgesetzes (SchOG) die Aufgabe, den Schülerinnen und Schülern die für die Erfüllung der Erziehungs- und Bildungsaufgaben in den Kindergärten als elementarpädagogische Bildungseinrichtungen für Kinder vom ersten Lebensjahr bis zum Schuleintritt erforderliche Berufsgesinnung sowie das dafür notwendige Berufswissen und Berufskönnen zu vermitteln und sie zur Universitätsreife zu führen. Gemäß § 78 Abs. 2 können Schülerinnen und Schüler auch zu Erzieherinnen und Erziehern an Horten ausgebildet werden.
+Die Bildungsanstalten für Elementarpädagogik haben gemäß § 78 Abs. 1 und unter Bedachtnahme auf § 2 des Schulorganisationsgesetzes (SchOG), BGBl. Nr. 242/1962, die Aufgabe, den Schülerinnen und Schülern die für die Erfüllung der Erziehungs- und Bildungsaufgaben in den Kindergärten als elementarpädagogische Bildungseinrichtungen für Kinder vom ersten Lebensjahr bis zum Schuleintritt erforderliche Berufsgesinnung sowie das dafür notwendige Berufswissen und Berufskönnen zu vermitteln und sie zur Universitätsreife zu führen. Gemäß § 78 Abs. 2 können Schülerinnen und Schüler auch zu Erzieherinnen und Erziehern an Horten ausgebildet werden.
 Die Ausbildung an einer Bildungsanstalt für Elementarpädagogik vermittelt folgende allgemeine und berufsspezifische sowie soziale und personale Kompetenzen:
 Die Absolventinnen und Absolventen können
 - – sich mit der Sinnfrage, mit ethischen und sozialen Werten sowie mit der religiösen Dimension des Lebens auseinandersetzen,
@@ -132,13 +140,13 @@ Die Absolventinnen und Absolventen können
 - – sozial verantwortungsbewusst, respektvoll und wertschätzend handeln,
 - – sensibel mit kultur-, geschlechter- und diversitätsrelevanten Aspekten von Erziehung und Bildung umgehen,
 - – bereit für Innovationen, Flexibilität und Mobilität sein,
-- – ein breites Spektrum an Kommunikationsformen (verbal, non-verbal) einsetzen,
+- – ein breites Spektrum an Kommunikationsformen (verbal, nonverbal) einsetzen,
 - – Arbeits- und Lernkontexte leiten und beaufsichtigen, in denen auch nicht vorhersehbare Situationen auftreten,
 - – die eigene Leistung sowie jene anderer Personen und der betreuten Kinder (und Jugendlichen) überprüfen und weiterentwickeln,
-- – im Alltags- und Berufsleben in Wort und Schrift sprachlich korrekt in der Unterrichtssprache sowie einer Fremdsprache situationsadäquat kommunizieren,
+- – im Alltags- und Berufsleben in Wort und Schrift sprachlich korrekt in der Unterrichtssprache sowie einer Fremdsprache oder Minderheitensprache situationsadäquat kommunizieren,
 - – am Kulturschaffen und Kulturleben teilhaben,
 - – Sachverhalte des Alltags und des Berufslebens mit Hilfe mathematischer Schlussweisen analysieren und modellieren, Daten beschaffen und strukturiert darstellen sowie Ergebnisse unter Nutzung von zeitgemäßen rechen- und informationstechnischen Hilfsmitteln gewinnen, interpretieren und präsentieren,
-- – sich auf der Basis eines fundierten Wissens im Bereich der Naturwissenschaften, der Technik und der Entrepreneurship Education sowie eines erweiterten Wissens in den geistes- und sozialwissenschaftlichen Disziplinen kritisch mit aktuellen und relevanten Themen der Gesellschaft auseinander setzen,
+- – sich auf der Basis eines fundierten Wissens im Bereich der Naturwissenschaften, der Technik und der Entrepreneurship Education sowie eines erweiterten Wissens in den geistes- und sozialwissenschaftlichen Disziplinen kritisch mit aktuellen und relevanten Themen der Gesellschaft auseinandersetzen,
 - – die politischen Prozesse auf nationaler, europäischer und internationaler Ebene überblicken und sensibel sein für demokratische Prozesse, für das friedliche Zusammenleben unter Berücksichtigung von Interkulturalität und Diversität sowie für Umwelt und ökologisches Gleichgewicht,
 - – ihr umfassendes und vernetztes (pädagogisches) Wissen in Verbindung mit den praktischen Erfahrungen in ihrem beruflichen Handlungsfeld und ihrer persönlichen Lebenssituation reflektiert einsetzen,
 - – besondere Kenntnisse berufsrechtlicher Grundlagen vor allem in den Bereichen Sicherheit, Haftung, Hygiene, Ausstattung, Erste Hilfe, Verkehrserziehung und (sexuelle) Gewalt situationsgerecht umsetzen,
@@ -150,9 +158,9 @@ Die Absolventinnen und Absolventen können
 - – ihre Tätigkeit auf dem Fundament „wissenschaftliche Befunde“ und „reflexive, praktische Erfahrungen“ ausrichten,
 - – Bildungsprozesse auf Basis einer inklusiven Grundhaltung der individuellen Entwicklungslage des Kindes entsprechend gestalten,
 - – ein vielfältiges Methodenrepertoire, das unterschiedliche Arbeits-, Sozial- und Präsentationsformen umfasst, situationsadäquat einsetzen,
-- – situationsgerechte Bildungspartnerschaft in ihrer professionellen Arbeit initiieren und verantwortungsvoll wahrnehmen,
+- – situationsgerechte Bildungskooperation in ihrer professionellen Arbeit initiieren und verantwortungsvoll wahrnehmen,
 - – institutionelle Kinderbetreuungseinrichtungen unter Berücksichtigung von ökologischen und ökonomischen Zusammenhängen unter Einbeziehung moderner technischer Hilfsmittel sowie von Methoden des Qualitätsmanagements (Qualitätsentwicklung und Qualitätssicherung) bewerten und auswählen.
-Die Ausbildung führt zu einer verantwortungsvollen Haltung im Umgang mit Menschen, mit der eigenen und mit anderen Kulturen und mit multikulturellen Gesellschaften sowie zu Gender- und Diversity-Kompetenz (Umgang mit geschlechter- und diversitätsrelevanten Unterschieden und mit Vielfalt). Die Absolventinnen und Absolventen können den Einfluss von Geschlechterbilderstereotypen auf die eigene persönliche Entwicklung reflektieren und dadurch den eigenen Handlungsspielraum erweitern. Die Ausbildung befähigt zur mündigen Teilnahme an einer demokratischen Gesellschaft. Sie fördert die Fähigkeit, offen, flexibel und kreativ persönliche, berufliche und gesellschaftliche Herausforderungen anzunehmen und aktiv zu gestalten.
+Die Ausbildung führt zu einer verantwortungsvollen Haltung im Umgang mit Menschen, mit der eigenen und mit anderen Kulturen und mit multikulturellen Gesellschaften sowie zu Gender- und Diversity-Kompetenz (Umgang mit geschlechter- und diversitätsrelevanten Unterschieden und mit Vielfalt, einschließlich im Minderheitenkontext). Die Absolventinnen und Absolventen können den Einfluss von Geschlechterbilderstereotypen auf die eigene persönliche Entwicklung reflektieren und dadurch den eigenen Handlungsspielraum erweitern. Die Ausbildung befähigt zur mündigen Teilnahme an einer demokratischen Gesellschaft. Sie fördert die Fähigkeit, offen, flexibel und kreativ persönliche, berufliche und gesellschaftliche Herausforderungen anzunehmen und aktiv zu gestalten. Die Qualifizierung zur frühen sprachlichen Bildung und Förderung ist durch die Ausbildung gegeben.
 **III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN**
 **Allgemeine Bestimmungen:**
 Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 SchOG) eröffnen in dem vorgegebenen Rahmen Freiräume im Bereich der Stundentafel, der durch den Lehrplan geregelten Inhalte des Unterrichts (Lehrpläne der einzelnen Unterrichtsgegenstände, ausgenommen ist der Pflichtgegenstand „Religion“), der Lern- und Arbeitsformen sowie der Lernorganisation. Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfssituation in der Schule oder in der Klasse an einem bestimmten Schulstandort sowie an den daraus resultierenden Wunsch- und Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume bedarf eines an den Bedürfnissen der Schülerinnen und Schüler, der Schulpartner insgesamt sowie des schulischen Umfeldes orientierten Bildungsplanes.
@@ -160,21 +168,178 @@ Schulautonome Lehrplanbestimmungen haben auf das allgemeinbildende, das fachtheo
 Bei Anwendung der schulautonomen Lehrplanbestimmungen ist das Bildungsziel der Bildungsanstalten für Elementarpädagogik zu beachten. Die Erreichung der im Lehrplan definierten Kompetenzen muss gesichert bleiben.
 Die Dauer der Schularbeiten ist durch den Schulgemeinschaftsausschuss innerhalb des vorgegebenen Rahmens für den gesamten Ausbildungsgang fest zu legen. Erfolgt kein diesbezüglicher Beschluss, ist die im Lehrplan vorgegebene Mindestdauer maßgeblich.
 **Schulautonome Abweichungen von der Stundentafel:**
-Die Stundentafel ist im Stammbereich der Pflichtgegenstände in fünf Cluster gegliedert, in welchen Unterrichtsgegenstände zusammengefasst sind, die sich inhaltlich und thematisch ergänzen. Für Cluster 2 bis 5 ist ein Gesamtausmaß der Wochenstunden festgelegt, das schulautonom veränderbar ist, wobei jedoch folgende Bestimmungen zu beachten sind – ausgenommen von einer Reduzierung sind die Pflichtgegenstände „Religion“ sowie „Deutsch“, „Englisch“ und „Angewandte Mathematik“ (im Hinblick auf die standardisierte Form der abschließenden Prüfungen):
+Die Stundentafel ist im Stammbereich der Pflichtgegenstände in fünf Cluster gegliedert, in welchen Unterrichtsgegenstände zusammengefasst sind, die sich inhaltlich und thematisch ergänzen. Für Cluster 2 bis 5 ist ein Gesamtausmaß der Wochenstunden festgelegt, das schulautonom veränderbar ist, wobei jedoch folgende Bestimmungen zu beachten sind – ausgenommen von einer Reduzierung sind die Pflichtgegenstände „Religion“ sowie „Deutsch“, „Englisch“ und „Angewandte Mathematik“ (im Hinblick auf die standardisierte Form der abschließenden Prüfungen) sowie „Frühe sprachliche Bildung und Förderung“ (im Hinblick auf die bundesweit einheitliche Qualifizierung):
 - 1. Die schulautonome Stundentafel ist für einen gesamten Ausbildungsgang (I. bis V. Jahrgang) festzulegen und über den gesamten Ausbildungsgang beizubehalten.
-- 2. Das Wochenstundenausmaß der einzelnen lehrplanmäßig festgelegten Pflichtgegenstände kann im Verlauf eines Ausbildungsganges im Gesamtausmaß von höchstens 10 Wochenstunden um je eine Wochenstunde pro Pflichtgegenstand reduziert werden. Eine weitere Möglichkeit der Autonomie besteht darin, dass die Bildungs- und Lehraufgabe sowie der Lehrstoff im Ausmaß von einer Wochenstunde pro Pflichtgegenstand adaptiert werden kann, um auch für eine Schwerpunktsetzung – im Ausmaß der Reduktion – zusätzliche Pflichtgegenstände bzw. Verbindliche Übungen einzuführen oder das Stundenausmaß von vorgesehenen Pflichtgegenständen und der Verbindlichen Übung zu erhöhen. Es darf kein Pflichtgegenstand oder keine Verbindliche Übung gänzlich entfallen.
-- 3. Die gegebenenfalls frei werdenden 10 Wochenstunden sind zur Einführung von höchstens drei zusätzlichen Pflichtgegenständen bzw. Verbindlichen Übungen mit jeweils mindestens zwei Wochenstunden zu verwenden.
+- 2. Das Wochenstundenausmaß der einzelnen lehrplanmäßig festgelegten Pflichtgegenstände kann im Verlauf eines Ausbildungsganges im Gesamtausmaß von höchstens 10 Wochenstunden um je eine Wochenstunde pro Pflichtgegenstand reduziert werden. Eine weitere Möglichkeit der Autonomie besteht darin, dass die Bildungs- und Lehraufgabe sowie der Lehrstoff im Ausmaß von einer Wochenstunde pro Pflichtgegenstand adaptiert werden kann, um auch für eine Schwerpunktsetzung – im Ausmaß der Reduktion – zusätzliche Pflichtgegenstände bzw. Verbindliche Übungen einzuführen oder das Stundenausmaß von vorgesehenen Pflichtgegenständen und der Verbindlichen Übung zu erhöhen. Es darf kein Pflichtgegenstand oder keine Verbindliche Übung gänzlich entfallen. In dem Fall, dass die Einführung einer 2. Lebenden Fremdsprache vorgesehen ist, ist die Erhöhung auf 15 Wochenstunden möglich.
+- 3. Die gegebenenfalls freiwerdenden 10 Wochenstunden sind zur Einführung von höchstens drei zusätzlichen Pflichtgegenständen bzw. Verbindlichen Übungen mit jeweils mindestens zwei Wochenstunden zu verwenden.
 - 4. Werden Wochenstunden in einzelnen Pflichtgegenständen und der Verbindlichen Übung in einen anderen Jahrgang verschoben, sind die Bildungs- und Lehraufgaben sowie die Lehrstoffumschreibung zu adaptieren.
 - 5. Freigegenstände und Unverbindliche Übungen können angeboten werden.
 - 6. Soweit im Rahmen schulautonomer Lehrplanbestimmungen zusätzliche Pflichtgegenstände, Verbindliche Übungen, Freigegenstände und Unverbindliche Übungen eingeführt werden, haben die schulautonomen Lehrplanbestimmungen auch die Bildungs- und Lehraufgaben, die didaktischen Grundsätze und den Lehrstoff zu enthalten.
 - 7. Wird das Wochenstundenausmaß von Pflichtgegenständen und der Verbindlichen Übung abgeändert, sind adaptierte Bildungs- und Lehraufgaben, didaktische Grundsätze sowie der Lehrstoff schulautonom festzulegen.
-- 8. Eine schulautonome Schwerpunktsetzung darf im Verlauf der gesamten Ausbildung nicht weniger als sechs Wochenstunden betragen. Bestehen an einer Schule parallel geführte Jahrgänge, so können jeweils gesonderte schulautonome Schwerpunktsetzungen festgelegt werden, wobei auf die (voraussichtliche) Anzahl der Schülerinnen und Schüler sowie der Jahrgänge Bedacht zu nehmen ist. Für schulautonome Schwerpunktsetzungen sind eine nähere Bezeichnung sowie die Bildungs- und Lehraufgaben festzulegen.
+- 8. Eine schulautonome Schwerpunktsetzung darf im Verlauf der gesamten Ausbildung nicht weniger als sechs Wochenstunden betragen. Im Falle einer 2. Lebenden Fremdsprache sind acht Wochenstunden nicht zu unterschreiten. Bestehen an einer Schule parallel geführte Jahrgänge, so können jeweils gesonderte schulautonome Schwerpunktsetzungen festgelegt werden, wobei auf die (voraussichtliche) Anzahl der Schülerinnen und Schüler sowie der Jahrgänge Bedacht zu nehmen ist. Für schulautonome Schwerpunktsetzungen sind eine nähere Bezeichnung sowie die Bildungs- und Lehraufgaben festzulegen.
 - 9. Wenn zusätzlich eine weitere lebende Fremdsprache angeboten wird, ist eine entsprechende Anpassung an das zu erreichende Niveau gemäß GER vorzunehmen und dessen Beschreibung in die Bildungs- und Lehraufgabe einzubeziehen. Wird von der Möglichkeit der schulautonomen Einführung des Integrierten Fremdsprachenlernens (Content and Language Integrated Learning – CLIL) Gebrauch gemacht, hat diesbezüglich die Festlegung der Pflichtgegenstände (ausgenommen die Pflichtgegenstände „Deutsch“, „Englisch“ und eine allenfalls schulautonom eingeführte weitere lebende Fremdsprache) und des Stundenausmaßes in den einzelnen Pflichtgegenständen und Jahrgängen durch schulautonome Lehrplanbestimmungen zu erfolgen. Der Unterricht hat in Abstimmung mit dem Pflichtgegenstand „Englisch“ bzw. mit der schulautonom eingeführten lebenden Fremdsprache zu erfolgen. Unberührt bleibt die Möglichkeit der Anordnung der Verwendung einer lebenden Fremdsprache als Unterrichtssprache (Arbeitssprache) gemäß § 16 Abs. 3 Schulunterrichtsgesetz.
+Im Falle der schulautonomen Festlegung einer weiteren lebenden Fremdsprache sind folgende didaktischen Grundsätze, Bildungs- und Lehraufgaben sowie folgender Lehrstoff zugrunde zu legen:
+**Didaktische Grundsätze (I. bis V. Jahrgang):**
+Die im Umgang mit der ersten lebenden Fremdsprache gewonnenen Erfahrungen und erworbenen Lernstrategien sind für den Erwerb einer weiteren Fremdsprache im Rahmen des schulautonomen Angebotes zu nutzen.
+Schularbeiten sind möglich. Die Verwendung von Wörterbüchern bei Schularbeiten ist nach Maßgabe der Aufgabenstellungen zu ermöglichen.
+Wird die Fremdsprache als Mehrklassenkurs geführt, so ist im Hinblick auf die verschiedenen von den Schülerinnen und Schülern mitgebrachten Voraussetzungen der Lehrstoff entsprechend zu gliedern.
+**Bildungs- und Lehraufgabe, Lehrstoff:**
+Wie Lehrplan des Pflichtgegenstandes Lebende Fremdsprache.
+Fertigkeitsbereiche, Teilkompetenzen und Lernsemester
+Die kommunikativen Teilkompetenzen, die Schülerinnen und Schüler in der 2. Lebenden Fremdsprache im Rahmen des schulautonomen Angebotes erwerben sollen, folgen ebenfalls den international standardisierten Kompetenzniveaus des Gemeinsamen Europäischen Referenzrahmens für Sprachen (GER) des Europarates und orientieren sich an den Kann-Beschreibungen der zu den einzelnen Fertigkeitsbereichen Hören, Lesen, an Gesprächen teilnehmen, zusammenhängendes Sprechen und Schreiben gehörigen Skalen sowie den Kann-Beschreibungen zu den linguistischen, pragmatischen und soziolinguistischen Kompetenzen. Sie wurden geringfügig adaptiert, um sie an die Voraussetzungen der Schulrealität anzupassen.
+Die Schülerinnen und Schüler erreichen am Ende der 13. Schulstufe in allen Fertigkeitsbereichen das Niveau B1.
+Die Zuordnung von Teilkompetenzen und Lernsemestern gibt die Grundanforderungen an, die für alle Schülerinnen und Schüler einer bestimmten Lernstufe gelten; vorangehende Teilkompetenzen sind dabei stets vorauszusetzen.
+Bei mit * gekennzeichneten Teilkompetenzen ist die Bandbreite an im Unterricht behandelten Themen, kommunikativen Situationen und Sprachstrukturen größer und umfangreicher als im vorhergehenden Kompetenzmodul.
+I. Jahrgang (1. und 2. Semester)
+Hören
+- – vertraute Wörter und ganz einfache Sätze, die sich auf die eigene Person, die Familie oder auf konkrete Dinge beziehen, verstehen können, vorausgesetzt, es wird langsam und deutlich gesprochen
+Lesen
+- – kurze, einfache Texte mit einem sehr frequenten Wortschatz und einem gewissen Anteil international bekannter Wörter lesen und verstehen können
+- – Sätze und häufig gebrauchte Ausdrücke, die mit Bereichen von ganz unmittelbarer Bedeutung zusammenhängen, verstehen können (zB Informationen zur Person und zur Familie, Einkaufen, Arbeit, nähere Umgebung)
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – sich auf einfache Art verständigen können, wenn die Gesprächspartner bereit sind, etwas langsamer zu wiederholen oder anders zu sagen, und wenn sie gegebenenfalls beim Formulieren helfen
+- – einfache Fragen stellen und beantworten können, sofern es sich um unmittelbar notwendige Dinge und um sehr vertraute Themen handelt
+- – einfache Wendungen und Sätze gebrauchen können, um Leute, die man kennt, zu beschreiben und um zu beschreiben, wo man wohnt
+Schreiben
+- – eine Reihe einfacher memorierter Wendungen und Sätze über alltägliche Aspekte (zB über die eigene Familie, die Lebensumstände) schreiben und mit Konnektoren wie und, aber oder weil verbinden können
+- – ganz einfache persönliche Briefe, Notizen und elektronische Mitteilungen (zB E-Mails, Blogs), die sich auf unmittelbare Bedürfnisse beziehen, schreiben und sich darin auch für etwas bedanken oder entschuldigen können
+II. Jahrgang
+3. Semester – Kompetenzmodul 3
+Hören
+- – die wesentliche Information sowie zentrale Wendungen und Wörter verstehen können, wenn es um Dinge von ganz unmittelbarer Bedeutung geht (zB grundlegende Informationen zu Person, Familie, Einkaufen, Arbeit, nähere Umgebung), sofern deutlich und langsam gesprochen wird
+Lesen
+- – kurze, einfache Texte mit einem frequenten Wortschatz und einem gewissen Anteil international bekannter Wörter lesen und verstehen können
+- – Sätze und häufig gebrauchte Ausdrücke, die mit Bereichen von ganz unmittelbarer Bedeutung zusammenhängen, verstehen können (zB Informationen zur Person und zur Familie, Einkaufen, Arbeit, nähere Umgebung)*
+- – in einfachen kurzen Texten konkrete, vorhersehbare Informationen auffinden können
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – sich in einfachen, routinemäßigen Situationen verständigen können, in denen es um einen unkomplizierten und direkten Austausch von Informationen über vertraute Themen im Zusammenhang mit Fragen des Alltags, Schule und Freizeit geht
+- – einfache Beschreibungen von Menschen, Alltagsroutinen, Vorlieben oder Abneigungen usw. geben können, und zwar in kurzen, einfachen auch memorierten Wendungen und Sätzen
+- – über gegenwärtige und vergangene Aktivitäten erzählen können
+Schreiben
+- – eine Reihe einfacher memorierter Wendungen und Sätze über alltägliche Aspekte (zB über die eigene Familie, die Lebensumstände) schreiben und mit Konnektoren wie und, aber oder weil verbinden können*
+- – ganz einfache persönliche Briefe und elektronische Mitteilungen (zB E-Mails, Blogs), die sich auf unmittelbare Bedürfnisse beziehen, schreiben können; sich darin für etwas bedanken oder entschuldigen sowie auch über gegenwärtige und vergangene Aktivitäten schreiben können
+4. Semester – Kompetenzmodul 4
+Hören
+- – genug verstehen können, um Bedürfnisse konkreter Art befriedigen zu können, sofern deutlich und langsam gesprochen wird
+- – bei Gesprächen zwischen Muttersprachlern im Allgemeinen das Thema erkennen können, wenn langsam und deutlich gesprochen wird
+Lesen
+- – kurze, einfache Texte zu vertrauten, konkreten Themen verstehen können, in denen gängige Alltagssprache verwendet wird
+- – aus einfacheren schriftlichen Materialien, in denen Ereignisse beschrieben werden, spezifische Informationen herausfinden können
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – sich in einfachen, routinemäßigen Situationen verständigen können, in denen es um einen unkomplizierten und direkten Austausch von Informationen über vertraute Themen im Zusammenhang mit Fragen des Alltags, Schule und Freizeit geht*
+- – einfache Beschreibungen von Menschen, Alltagsroutinen, Vorlieben oder Abneigungen usw. geben können, und zwar in kurzen, einfachen auch memorierten Wendungen und Sätzen*
+- – gegenwärtige und vergangene Aktivitäten beschreiben können
+Schreiben
+- – kurze unkomplizierte zusammenhängende Texte über alltägliche Aspekte des eigenen Umfelds schreiben können
+- – eine kurze, einfache Beschreibung von Ereignissen, vergangenen Handlungen und persönlichen Erfahrungen verfassen können
+III. Jahrgang
+5. Semester – Kompetenzmodul 5
+Hören
+- – genug verstehen können, um Bedürfnisse konkreter Art befriedigen zu können, sofern deutlich und langsam gesprochen wird*
+- – bei Gesprächen zwischen Muttersprachlern im Allgemeinen das Thema erkennen können, wenn langsam und deutlich gesprochen wird*
+- – das Wesentliche von kurzen, klaren und einfachen Durchsagen und Mitteilungen verstehen können
+Lesen
+- – konkrete unkomplizierte Texte, auch Zeitungsartikel über vertraute Themen mit befriedigendem Verständnis lesen, die wesentlichen Punkte erfassen und wichtige Informationen auffinden können
+- – einfache Beschreibungen von Ereignissen, Gefühlen und Wünschen verstehen können
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – kurz und einfach über ein Ereignis, gegenwärtige oder vergangene Aktivitäten oder Tätigkeiten berichten und sich darüber austauschen können
+- – Pläne und Vereinbarungen sowie Gewohnheiten und Alltagsbeschäftigungen beschreiben und sich darüber austauschen können
+- – Vorschläge unterschiedlicher Art machen und entsprechend darauf reagieren können
+- – zu einem vertrauten Thema kurz Gründe und Erläuterungen zu Meinungen, Plänen und Handlungen geben können
+Schreiben
+- – kurze unkomplizierte, zusammenhängende Texte über alltägliche Aspekte des eigenen Umfelds schreiben können*
+- – eine kurze, einfache Beschreibung von Ereignissen, vergangenen Handlungen und persönlichen Erfahrungen verfassen können*
+6. Semester – Kompetenzmodul 6
+Hören
+- – die Hauptpunkte verstehen können, wenn in deutlich artikulierter Standardsprache über vertraute Dinge gesprochen wird, denen man normalerweise in der Ausbildung oder der Freizeit begegnet
+Lesen
+- – konkrete, unkomplizierte, klar gegliederte Texte, auch Zeitungsartikel und einfache literarische Texte über vertraute Themen mit befriedigendem Verständnis lesen, die wesentlichen Punkte erfassen und wichtige Informationen auffinden können
+- – Beschreibungen von Ereignissen, Gefühlen und Wünschen verstehen können
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – kurz und einfach über ein Ereignis, gegenwärtige oder vergangene Aktivitäten oder Tätigkeiten berichten und sich darüber austauschen können*
+- – Pläne und Vereinbarungen sowie Gewohnheiten und Alltagsbeschäftigungen beschreiben und sich darüber austauschen können*
+- – Vorschläge unterschiedlicher Art machen und entsprechend darauf reagieren können*
+- – zu einem vertrauten Thema kurz Gründe und Erläuterungen zu Meinungen, Plänen und Handlungen geben können*
+Schreiben
+- – unkomplizierte, zusammenhängende Texte, auch in Form von persönlichen Briefen und elektronischen Mitteilungen (zB E-Mails, Blogs), zu vertrauten Themen verfassen können, wobei einzelne kürzere Teile in linearer Abfolge verbunden werden; Sachinformationen weitergeben sowie Gründe für Handlungen angeben können
+- – eine Beschreibung eines Ereignisses oder einer kürzlich unternommenen Reise verfassen können
+- – über Erfahrungen, Gefühle und Ereignisse berichten können
+IV. Jahrgang
+7. Semester – Kompetenzmodul 7
+Hören
+- – Hauptpunkte und wesentliche Informationen verstehen können, auch in Radiosendungen und Filmen, wenn relativ langsam und in deutlich artikulierter Standardsprache über vertraute Themen gesprochen wird, denen man normalerweise in der Ausbildung oder der Freizeit begegnet
+- – kurze Erzählungen verstehen können
+Lesen
+- – konkrete, unkomplizierte Texte, auch Zeitungsartikel und einfache literarische Texte über vertraute Themen mit befriedigendem Verständnis lesen, die wesentlichen Punkte erfassen und wichtige Informationen auffinden können
+- – in klar geschriebenen argumentativen Texten die wesentlichen Schlussfolgerungen erkennen können
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – ohne Vorbereitung an Gesprächen über vertraute Themen (zB Alltag, aktuelle Ereignisse, Reisen) teilnehmen und Informationen austauschen können
+- – die eigene Meinung, Gefühle (zB Überraschung, Freude, Interesse), Träume, Hoffnungen und Ziele ausdrücken und darauf reagieren können
+- – relativ flüssig eine unkomplizierte zusammenhängende Beschreibung zu vertrauten Themen (auch Filme, literarische Texte) geben können, wobei einzelne Punkte linear aneinandergereiht werden
+- – Vergleiche anstellen können
+Schreiben
+- – unkomplizierte, zusammenhängende Texte zu vertrauten Themen verfassen können, wobei einzelne kürzere Teile in linearer Abfolge verbunden werden; Sachinformationen weitergeben sowie Gründe für Handlungen angeben können
+- – detailliert über Erfahrungen, Gefühle und Ereignisse berichten können
+8. Semester – Kompetenzmodul 8
+Hören
+- – Hauptpunkte und wesentliche Informationen verstehen können, wenn relativ langsam und in deutlich artikulierter Standardsprache über vertraute Themen gesprochen wird, denen man normalerweise in der Ausbildung oder der Freizeit begegnet*
+- – kurze Erzählungen verstehen können*
+Lesen
+- – konkrete, unkomplizierte Texte, auch Zeitungsartikel und einfache literarische Texte über vertraute Themen mit befriedigendem Verständnis lesen, die wesentlichen Punkte erfassen und wichtige Informationen auffinden können*
+- – in klar geschriebenen argumentativen Texten die wesentlichen Schlussfolgerungen erkennen können*
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – ohne Vorbereitung an Gesprächen über vertraute Themen teilnehmen und Informationen austauschen können*
+- – die eigene Meinung und Gefühle sowie Träume, Hoffnungen und Ziele ausdrücken und darauf reagieren können*
+- – relativ flüssig eine unkomplizierte zusammenhängende Beschreibung zu vertrauten Themen geben können, wobei einzelne Punkte linear aneinandergereiht werden*
+- – Vergleiche anstellen können*
+Schreiben
+- – unkomplizierte, zusammenhängende Texte zu vertrauten Themen verfassen können, wobei einzelne kürzere Teile in linearer Abfolge verbunden werden; Sachinformationen weitergeben sowie Gründe für Handlungen angeben können*
+- – detailliert über Erfahrungen, Gefühle und Ereignisse berichten können*
+V. Jahrgang – Kompetenzmodul 9
+9. Semester
+Hören
+- – Hauptpunkte und wesentliche Informationen verstehen können, auch in Radiosendungen und Filmen, wenn relativ langsam und in deutlich artikulierter Standardsprache über vertraute Themen gesprochen wird, denen man normalerweise in der Ausbildung oder der Freizeit begegnet
+- – kurze Erzählungen verstehen können
+Lesen
+- – konkrete, unkomplizierte Texte, auch Zeitungsartikel und einfache literarische Texte über vertraute Themen mit befriedigendem Verständnis lesen, die wesentlichen Punkte erfassen und wichtige Informationen auffinden können
+- – in klar geschriebenen argumentativen Texten die wesentlichen Schlussfolgerungen erkennen können
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – ohne Vorbereitung an Gesprächen über vertraute Themen (zB Alltag, aktuelle Ereignisse, Reisen) teilnehmen und Informationen austauschen können
+- – die eigene Meinung, Gefühle (zB Überraschung, Freude, Interesse), Träume, Hoffnungen und Ziele ausdrücken und darauf reagieren können
+- – relativ flüssig eine unkomplizierte zusammenhängende Beschreibung zu vertrauten Themen (auch Filme, literarische Texte) geben können, wobei einzelne Punkte linear aneinandergereiht werden
+- – Vergleiche anstellen können
+Schreiben
+- – unkomplizierte, zusammenhängende Texte zu vertrauten Themen verfassen können, wobei einzelne kürzere Teile in linearer Abfolge verbunden werden; Sachinformationen weitergeben sowie Gründe für Handlungen angeben können
+- – detailliert über Erfahrungen, Gefühle und Ereignisse berichten können
+10. Semester
+Hören
+- – Hauptpunkte und wesentliche Informationen verstehen können, wenn relativ langsam und in deutlich artikulierter Standardsprache über vertraute Themen gesprochen wird, denen man normalerweise in der Ausbildung oder der Freizeit begegnet*
+- – kurze Erzählungen verstehen können*
+Lesen
+- – konkrete, unkomplizierte Texte, auch Zeitungsartikel und einfache literarische Texte über vertraute Themen mit befriedigendem Verständnis lesen, die wesentlichen Punkte erfassen und wichtige Informationen auffinden können*
+- – in klar geschriebenen argumentativen Texten die wesentlichen Schlussfolgerungen erkennen können*
+Sprechen
+An Gesprächen teilnehmen und zusammenhängendes Sprechen
+- – ohne Vorbereitung an Gesprächen über vertraute Themen teilnehmen und Informationen austauschen können*
+- – die eigene Meinung und Gefühle sowie Träume, Hoffnungen und Ziele ausdrücken und darauf reagieren können*
+- – relativ flüssig eine unkomplizierte zusammenhängende Beschreibung zu vertrauten Themen geben können, wobei einzelne Punkte linear aneinandergereiht werden*
+- – Vergleiche anstellen können*
+Schreiben
+- – unkomplizierte, zusammenhängende Texte zu vertrauten Themen verfassen können, wobei einzelne kürzere Teile in linearer Abfolge verbunden werden; Sachinformationen weitergeben sowie Gründe für Handlungen angeben können*
+- – detailliert über Erfahrungen, Gefühle und Ereignisse berichten können*
 Die Summe der Wochenstunden der Pflichtgegenstände und der Verbindlichen Übung pro Jahrgang darf 39 Wochenstunden bzw. 40 Wochenstunden (bei zusätzlicher Ausbildung zur Erzieherin und zum Erzieher an Horten –Zusatzausbildung Hortpädagogik) nicht überschreiten; im V. Jahrgang ist die Summe geringer zu halten. Die Gesamtwochenstundenzahl aller Pflichtgegenstände und der Verbindlichen Übung von 170 und bei zusätzlicher Ausbildung zur Erzieherin und zum Erzieher an Horten (Zusatzausbildung Hortpädagogik) von 183 Wochenstunden darf nicht über- oder unterschritten werden.
 **IV. DIDAKTISCHE GRUNDSÄTZE**
 **Lehr- und Lernziele:**
 Die Bildungs- und Lehraufgaben sind die Lehr- und Lernziele, die in Beziehung zur aktuellen Bildungsstufe und zum Lehrstoff zu setzen sind. Der Lehrplan ist als Rahmen zu sehen, der es ermöglicht, Neuerungen und Veränderungen im Berufsfeld der Elementar- und Hortpädagogik zu berücksichtigen und die einzelnen Lehrplaninhalte den schulspezifischen Zielsetzungen gemäß zu gewichten sowie auf regionale Besonderheiten und auf aktuelle Gegebenheiten einzugehen.
-Dies verlangt auch, dass die Lehrenden ihre fachlichen sowie methodischen Kenntnisse und Fähigkeiten stets weiter entwickeln und ihren Aufgaben gerecht werden. Aktuelles im Fachgebiet sowie der Stand der Forschung im pädagogischen Bereich sind dabei zu berücksichtigen.
+Dies verlangt auch, dass die Lehrenden ihre fachlichen sowie methodischen Kenntnisse und Fähigkeiten stets weiterentwickeln und ihren Aufgaben gerecht werden. Aktuelles im Fachgebiet sowie der Stand der Forschung im pädagogischen Bereich sind dabei zu berücksichtigen.
 Der Lehrplan ist im Ansatz als Spirallehrplan gedacht, in dem zentrale Inhalte im Laufe der fünf Jahrgänge in zunehmendem Detaillierungsgrad und aufsteigendem Komplexitätsniveau wiederholt behandelt werden. Dies erfolgt sowohl innerhalb eines Unterrichtsgegenstandes als auch fächerübergreifend.
 Für die Vorbereitung auf die Diplomarbeit sind Methoden der wissenschaftlichen Informationsgewinnung, eine Einführung in die Grundzüge des wissenschaftlichen Arbeitens und eine korrekte Zitierweise von schriftlichen Quellen in allen betroffenen Unterrichtsgegenständen zu lehren.
 Umfassende Sprachförderung ist im Hinblick auf eine grundlegende bildungs- und gesellschaftspolitische Verantwortung in allen Unterrichtsgegenständen zu unterstützen.
@@ -187,7 +352,7 @@ Die Individualität der Lernenden ist nach Möglichkeit in allen Unterrichtsgege
 Die nach Lernjahren gegliederten Lernziele sind in der Fachgruppe festzulegen, wobei die Kenntnisse, Fertigkeiten und Kompetenzen über die Schulstufen systematisch, vernetzend und nachhaltig aufzubauen sind. Darüber hinaus obliegt es den Lehrkräften individuelle Teilfertigkeiten und Teilfähigkeiten für die jeweiligen Schülerinnen und Schüler der einzelnen Jahrgänge und Lerngruppen festzulegen und dafür geeignete Unterrichtskonzepte zu entwickeln.
 Die Sicherstellung eines optimalen Theorie-Praxis-Transfers ist zu gewährleisten. Die unmittelbare Verknüpfung mit der Lebenssituation der Lernenden fördert das Gelingen dieses Transfers.
 Es ist sicher zu stellen, dass Korrekturhilfen, Wörterbücher und andere digitale und gedruckte Nachschlagewerke, Gesetzestexte, Formelsammlungen sowie andere Arbeitsbehelfe, wie sie in der Realität der Arbeits- und Berufswelt Verwendung finden und im Unterricht eingesetzt werden, auch in Prüfungssituationen gleichartig zur Verfügung stehen.
-Neben der Vermittlung von Fachwissen, der Entwicklung und Förderung von Werthaltungen, wie sie in den allgemeinen Bildungszielen beschrieben sind, ist die Förderung von Schlüsselkompetenzen für lebenslanges Lernen (Empfehlung 2006/962/EG des Europäischen Parlaments und des Rates vom 18. Dezember 2006 zu Schlüsselkompetenzen für lebensbegleitendes Lernen, Amtsblatt L 394 vom 30.12.2006: Muttersprachliche Kompetenz, Fremdsprachliche Kompetenz, Mathematische Kompetenz und grundlegende naturwissenschaftlich-technische Kompetenz, Computerkompetenz, Lernkompetenz – „Lernen lernen“, soziale Kompetenz und Bürgerkompetenz, Eigeninitiative und unternehmerische Kompetenz, Kulturbewusstsein und kulturelle Ausdrucksfähigkeit) von besonderer Bedeutung. Die Vermittlung des Lehrstoffes und die Persönlichkeitsentwicklung sind untrennbare Komponenten des Unterrichts. Die Entwicklung personaler und sozialer Kompetenzen der Schülerinnen und Schüler ist in allen Unterrichtsgegenständen, vor allem bei gruppen- und projektorientierten Unterrichtsformen, zu unterstützen.
+Neben der Vermittlung von Fachwissen, der Entwicklung und Förderung von Werthaltungen, wie sie in den allgemeinen Bildungszielen beschrieben sind, ist die Förderung von Schlüsselkompetenzen für lebenslanges Lernen (Empfehlung 2006/962/EG des Europäischen Parlaments und des Rates vom 18. Dezember 2006 zu Schlüsselkompetenzen für lebensbegleitendes Lernen, Amtsblatt L 394 vom 30.12.2006: Muttersprachliche Kompetenz, Fremdsprachliche Kompetenz, Mathematische Kompetenz und grundlegende naturwissenschaftlich-technische Kompetenz, Computerkompetenz, Lernkompetenz – „Lernen“, soziale Kompetenz und Bürgerkompetenz, Eigeninitiative und unternehmerische Kompetenz, Kulturbewusstsein und kulturelle Ausdrucksfähigkeit) von besonderer Bedeutung. Die Vermittlung des Lehrstoffes und die Persönlichkeitsentwicklung sind untrennbare Komponenten des Unterrichts. Die Entwicklung personaler und sozialer Kompetenzen der Schülerinnen und Schüler ist in allen Unterrichtsgegenständen, vor allem bei gruppen- und projektorientierten Unterrichtsformen, zu unterstützen.
 Um alle Lernenden zu eigenverantwortlichem Lernen hinführen zu können, empfiehlt es sich, teambildende Maßnahmen zu treffen.
 Sprachkompetenz in der Unterrichtssprache ist die Basis für Lehr- und Lernprozesse in allen Unterrichtsgegenständen. Für den situationsadäquaten Einsatz von Sprache und deren Weiterentwicklung in Wort (gehobene Umgangssprache) und Schrift (Standardsprache) sind alle Lehrkräfte verantwortlich. Schülerinnen und Schüler mit Defiziten in der Beherrschung des sprachlichen Registers (Textkompetenz, fachliche Diskurskompetenz) sind in allen Unterrichtsgegenständen angemessen zu fördern. Für die Beurteilung der Leistungen der einzelnen Unterrichtsgegenstände sind ausschließlich die lehrplanmäßigen Anforderungen (Bildungs- und Lehraufgabe, Lehrstoff) maßgeblich.
 Um gesellschaftlichen und globalen Entwicklungen Rechnung zu tragen, ist die Verwendung der Fremdsprache als Arbeitssprache oder Integriertes Fremdsprachenlernen (Content and Language Integrated Learning – CLIL) anzustreben. Integriertes Fremdsprachenlernen und -lehren hat so zu erfolgen, dass die Lernenden einerseits bei der Herausbildung von Wissen und Fähigkeiten (fachlicher Bereich), als auch andererseits beim Erwerb von sprachlichen und kommunikativen Kompetenzen (sprachlicher Bereich) unterstützt werden.
@@ -198,6 +363,7 @@ Die Bereiche (Hören, Sprechen, Lesen, Schreiben, Reflexion, Sprachbewusstsein, 
 Der Unterricht ist so zu gestalten, dass die Schülerinnen und Schülern in allen Jahrgängen
 das Bewusstsein ihrer sprachlichen Vorbildfunktion im beruflichen Kontext erlangen können. Im Deutschunterricht ist auf mögliche Schwerpunkte der Schulstandorte einzugehen, insbesondere ist dem künstlerisch-kreativen Bereich der Sprache ausreichend Platz einzuräumen.
 durch grammatisches und orthographisches Wissen befähigt werden, bewusst mit Sprache umzugehen. Sprach- und Schreibnormen werden als bedeutende Faktoren der Sprachbeherrschung betrachtet.
+ihre sprachlichen Kompetenzen für die Qualifizierung zur frühen sprachlichen Bildung und Förderung aufbauen können.
 die Möglichkeit haben, die in literarischen Texten vorhandenen Frauen- und Männerbilder kritisch zu reflektieren und im jeweiligen gesellschaftshistorischen Kontext wahrzunehmen, sich mit gesellschaftlichen und (inter-)kulturellen Zusammenhängen, Wertvorstellungen und persönlichen Erfahrungen auseinanderzusetzen und analytisches und kritisches Denken zu üben. Das Lesen und Verstehen von Texten, die schriftlich oder durch andere Medien vermittelt werden, bilden einen Schwerpunkt des Deutschunterrichtes. Dabei ist die Lektüre von Ganztexten unerlässlich. Zum Verständnis literarischer Strömungen ist die Kenntnis eines literaturhistorischen Grundrasters unerlässlich. Schwerpunktsetzungen sind individuell möglich.
 **Didaktische Grundsätze des Pflichtgegenstandes Englisch:**
 Die Gewichtung der gleichwertigen Kompetenzen (Hören, Lesen, Schreiben, zusammenhängend Sprechen und an Gesprächen teilnehmen, Selbstkompetenz, Methodenkompetenz, Fachkompetenz, Interaktion und Kommunikation, Transfer in das pädagogische Berufsfeld) erfolgt durch die Lehrerinnen und Lehrer und soll den Bedürfnissen und Interessen der Schülerinnen und Schüler gerecht werden.
@@ -212,7 +378,7 @@ Die Vermittlung bzw. Verwendung von Fachsprache und unterschiedlichen Quellen un
 Bei historischen Längs-und Querschnitten sind lokale bis globale Dimensionen zu berücksichtigen.
 Die Alltagsgeschichte ist unter besonderer Berücksichtigung der Situation der Geschlechter, der Familie und anderer sozialer und ethnischer Gruppen zu vermitteln, wobei der Geschichte der Kindheit entsprechend Raum geboten wird.
 Die Schülerinnen und Schülern sind dabei zu unterstützen, Einsicht in politische Verhaltensweisen und Orientierungshilfe für persönliches politisches und soziales Engagement zu erlangen.
-**Didaktische Grundsätze des Pflichtgegenstandes Geografie und Wirtschaftskunde :**
+**Didaktische Grundsätze des Pflichtgegenstandes Geografie und Wirtschaftskunde:**
 Die Themenbereiche sind mit entsprechender topografischer Zuordnung zu behandeln.
 Die sozialgeografischen und ökonomischen Themen sind geschlechtergerecht zu behandeln.
 Der Bezug zum Naturraum ist nach Möglichkeit herzustellen.
@@ -245,8 +411,8 @@ Der Unterricht kann auch an außerschulischen Lernorten erfolgen.
 Die chemischen Basiskonzepte „Stoff-Teilchen-Konzept“, „Struktur-Eigenschaften-Konzept“, „Akzeptor-Donator-Konzept“ und „Energie-Konzept“ sind im Unterricht aufzugreifen.
 **Didaktische Grundsätze des Pflichtgegenstandes Biologie und Ökologie (einschließlich Physiologische Grundlagen, Gesundheit und Ernährung):**
 Der Unterricht ist so zu gestalten, dass die Schülerinnen und Schüler
-Sensibiliät für ethische Fragen, insbesondere im Bereich der Biotechnologie und Reproduktionsmedizin entwickeln.
-Eine persönlichen Haltung entwickeln können und in biologischen Fragestellungen durch Argumente vertreten können.
+Sensibilität für ethische Fragen, insbesondere im Bereich der Biotechnologie und Reproduktionsmedizin entwickeln.
+Eine persönliche Haltung entwickeln können und in biologischen Fragestellungen durch Argumente vertreten können.
 **Didaktische Grundsätze des Pflichtgegenstandes Ernährung mit praktischen Übungen:**
 Über eigenes Erleben sollen die Schülerinnen und Schüler im Schulalltag zum bewussten Ernährungs- und Umweltverhalten (Nachhaltigkeit) hingeführt werden.
 Die Zusammenarbeit mit den Lehrerinnen und Lehrern der Pflichtgegenstände Biologie und Ökologie ist im Sinne von fächerübergreifendem Denken und Verstehen zu forcieren.
@@ -267,20 +433,24 @@ Das Einbringen aktueller Fragestellungen, die Auseinandersetzung mit Fachliterat
 Persönlichkeitsbildung durch Transfer in Selbsterfahrung, Selbstwahrnehmung, (Selbst)Reflexion, Werteorientierung, Lebens- und Lernbiografie, Psychohygiene ist zu fördern.
 Die Unterrichtsprinzipien sind aktuell, vielfältig, kompetenzorientiert, situationsorientiert, prozessorientiert, projektorientiert, exemplarisch, ganzheitlich, individualisierend, berufsfeldbezogen, wissenschaftsorientiert, methodengerecht umzusetzen.
 Stundenblockungen und seminaristisches Arbeiten sind anzustreben.
+**Didaktische Grundsätze des Pflichtgegenstandes Frühe sprachliche Bildung und Förderung:**
+Der Gegenstand zeichnet sich durch Eigenständigkeit bei gleichzeitiger Vernetzung mit anderen Gegenständen aus.
+Praxisbezogenheit und Reflexionsfähigkeit sowie Feinfühligkeit für sprach- und kultursensibles Handeln, Bewusstsein für Erst-, Zweit- bzw. Mehrsprachenerwerb und Sensibilisierung hinsichtlich Kooperation und Beratung sind durch die unterschiedlichen fachlichen Anteile zu stärken.
+Die breite fachliche Auseinandersetzung soll zu einem ebenso breiten Repertoire an verschiedenen Methoden der individuellen Förderung führen.
 **Didaktische Grundsätze des Pflichtgegenstandes Praxis:**
 Unter Miteinbeziehung regionaler Gegebenheiten sind Blockungen anzustreben.
 Intensive und kontinuierliche Zusammenarbeit mit dem Fachpersonal in den Übungs- und Ausbildungseinrichtungen ist erforderlich.
 Im Hinblick auf Sprachdiversität und Interkulturalität soll durch vielfältige und reflektierte Erfahrungen ein sensibler Zugang aufgebaut werden.
-Praktizieren in unterschiedlichen Einrichtungen mit Kindern von 0-6 Jahren ist im Laufe der Ausbildung unter Miteinbeziehung regionaler Gegebenheiten vielfältig zu organisieren; eine Praxiswoche ist ganz speziell der Begleitung des 0 bis 3 jährigen Kindes zu widmen.
+Praktizieren in unterschiedlichen Einrichtungen mit Kindern von unter 1 bis 6 Jahren ist im Laufe der Ausbildung unter Miteinbeziehung regionaler Gegebenheiten vielfältig zu organisieren; eine Praxiswoche ist ganz speziell der Begleitung des unter 1 bis 3-jährigen Kindes zu widmen.
 Kontinuierliche Begleitung der Schülerinnen und Schüler in ihrer Sozialisation im Berufsfeld ist auch durch außerschulische Kontakte bzw. Schulveranstaltungen anzustreben.
 **Didaktische Grundsätze des Pflichtgegenstandes Organisation, Management und Recht, wissenschaftliches Arbeiten:**
 Erfahrungsorientiertes und forschendes Lernen sind die Grundlagen des Unterrichts, wobei außerschulische Expertinnen und Experten aus dem Kommunikations-, Organisations-, Management- und Rechtsbereich diesen Prozess unterstützen sollen.
 **Didaktische Grundsätze des Clusters „Ausdruck, Gestaltung und Bewegung“:**
 Der Transfer von Inhalten für die Arbeit im (elementar)pädagogischen Berufsfeld erfolgt in Abstimmung mit den Lehrerinnen und Lehrern der relevanten Unterrichtsgegenstände, insbesondere der Pflichtgegenstände „Didaktik“ und „Praxis“ (sowie allenfalls der Pflichtgegenstände der zusätzlichen Ausbildung zur Erzieherin und zum Erzieher an Horten (Zusatzausbildung Hortpädagogik) „Didaktik der Horterziehung“ und „Hortpraxis“.
 **Didaktische Grundsätze des künstlerisch-kreativen Bereichs:**
-Der Unterricht ist so zu gestalten dass
-durch Experimentieren und spielerisches Erproben die Freude am gestalterischen Tun geweckt wird.
-die Schülerinnen und Schüler die eigene Arbeit in angemessener Fachterminologie mündlich und in verschiedenen Formen der Präsentation darstellen können.
+Der Unterricht ist so zu gestalten, dass
+- – durch Experimentieren und spielerisches Erproben die Freude am gestalterischen Tun geweckt wird.
+- – die Schülerinnen und Schüler die eigene Arbeit in angemessener Fachterminologie mündlich und in verschiedenen Formen der Präsentation darstellen können.
 Die theoretische Auseinandersetzung mit ästhetischen, technischen, ökonomischen, ökologischen und kulturhistorischen Aspekten von Architektur, Design und Umwelt soll von praktischer Tätigkeit ausgehen und sie begleiten.
 Empfehlenswert ist dabei, wenn die Ergebnisse praktischer und theoretischer Auseinandersetzung jahrgangsgemäß und in repräsentativer Form zusammengestellt werden.
 Auf ressourcenschonenden und ökologisch nachhaltigen Einsatz von Mitteln, Materialien und Werkzeugen ist zu achten, ebenso auf sicherheitstechnische Vorkehrungen.
@@ -300,7 +470,7 @@ Durch Projekte und den Besuch musikalischer Veranstaltungen sollen motivierende 
 Bei der Unterrichtsgestaltung sind folgende Aspekte besonders zu berücksichtigen: Sing- und Sprechtechnik für Praxis und Präsentationen, Haltung, Bewegung und Atem, Artikulation, Einsatz von Instrumenten in Wechselwirkung mit der Stimme, Wechselwirkung mit der chorischen Stimmbildung, Improvisation, Reflexion, Medien, geschlechts- und entwicklungsspezifische Fördermaßnahmen.
 **Didaktische Grundsätze des Pflichtgegenstandes Rhythmisch-musikalische Erziehung:**
 Das Wahrnehmen, Verstehen und Ausdrücken der Wechselwirkung von Musik und Bewegung im künstlerisch-pädagogischen und kommunikativen Kontext stehen im Vordergrund. Ein wesentlicher Beitrag ist die Entwicklung und der Einsatz des individuellen künstlerischen Ausdrucks in Musik und Bewegung.
-In diesem Zusammenhang sind Eigenerfahrungen, gruppendynamische Prozesse und Reflexion unverzichtbar. Dabei werden motorische, sozial-affektive und kognitive Lernprozesse vernetzt und bewusst gemacht.
+In diesem Zusammenhang sind Eigenerfahrungen, gruppendynamische Prozesse und Reflexion unverzichtbar. Dabei werden motorische, sozial-affektive und kognitive Lernprozesse vernetzt und bewusstgemacht.
 Sowohl Projekte im musikalischen Bereich des Clusters „Ausdruck, Gestaltung und Bewegung“ (als auch fächerübergreifende Projekte jeder Form vernetzen die Lerninhalte einzelner Fächer und führen damit zu einer umfassenden humanistischen Gesamtbildung.
 **Didaktische Grundsätze des Pflichtgegenstandes Bewegungserziehung, Bewegung und Sport:**
 Der Unterrichtsgegenstand Bewegungserziehung; Bewegung und Sport an den Bildungsanstalten für Elementarpädagogik hat die Aufgabe,
@@ -314,7 +484,7 @@ Im Rahmen der schulorganisatorischen Gegebenheiten – etwa Schulveranstaltungen
 Nach Maßgabe der Möglichkeiten sollen vielfältige Bewegungsangebote im Freien (Park, Wasser, Wiese, Wald, Eis, Schnee) erfolgen.
 Im Unterricht ist zu jeder Zeit ein höchstmögliches Maß an Sicherheit der Schülerinnen und Schüler zu gewährleisten.
 **Didaktische Grundsätze der Pflichtgegenstände der Zusatzausbildung zur Hortpädagogin/zum Hortpädagogen (Zusatzausbildung Hortpädagogik):**
-Fächerübergreifende Unterrichtsplanung und Reflexion zwischen dem Cluster „Elementarpädagogik (0 bis 6 Jahre)“ und der „Zusatzausbildung Hortpädagogik“ sind, in Hinblick auf den Transfer in das Berufsfeld und die Diplomarbeit, unerlässlich.
+Fächerübergreifende Unterrichtsplanung und Reflexion zwischen dem Cluster „Elementarpädagogik (unter 1 bis 6 Jahre)“ und der „Zusatzausbildung Hortpädagogik“ sind, in Hinblick auf den Transfer in das Berufsfeld und die Diplomarbeit, unerlässlich.
 Stundenblockungen und seminaristisches Arbeiten sind anzustreben.
 Das Hinterfragen persönlicher Werthaltungen, Selbsterfahrung, (Selbst)Reflexion und Methoden der Psychohygiene sind für die Persönlichkeitsentwicklung unerlässlich. Die daraus gewonnenen Erkenntnisse der Schülerinnen und Schüler sollen im pädagogischen Handeln sichtbar werden.
 Die Schülerinnen und Schüler sollen die Erfahrung vermitteln, dass das Lösen von Aufgaben Freude und Selbstvertrauen bringen kann.
@@ -338,6 +508,7 @@ In Ergänzung zum lehrplanmäßigen Unterricht und zur Vertiefung bestimmter Leh
 **Unterrichtsorganisation:**
 Die Unterrichtsorganisation hat fächerübergreifenden Unterricht, pädagogisch sinnvollen Blockunterricht, Projektunterricht und offene Lernformen zu ermöglichen. Außerschulische Lernorte im beruflichen Umfeld und schulfremde Expertinnen und Experten erhöhen den Praxisbezug.
 Das in der Stundentafel vorgesehene Stundenausmaß kann – wenn dies pädagogisch sinnvoll ist – ganz oder teilweise in Form eines Blockunterrichts erfüllt werden. Außerdem können verschiedene Themenbereiche eines Unterrichtsgegenstandes durch verschiedene Lehrerinnen und Lehrer unterrichtet werden, wobei eine enge Kooperation im Hinblick auf eine gemeinsame Beurteilung der Leistungen der Schülerinnen und Schüler erforderlich ist.
+Der Pflichtgegenstand „Frühe sprachliche Bildung und Förderung“ setzt sich aus den Fachbereichen „Deutsch“, „Pädagogik“ „Inklusive Pädagogik“, „Didaktik“, „Praxis“, „Rhythmisch-musikalische Erziehung“, „Musikerziehung/Stimmbildung“ zusammen und soll von jenen Fachlehrpersonen anteilsmäßig unterrichtet werden.
 In den Pflichtgegenständen „Praxis“ und „Hortpraxis“ sind die regionalen Gegebenheiten und die zur Verfügung stehenden Praxis- und Ausbildungseinrichtungen zu berücksichtigen.
 **Unterrichtsqualität und Evaluation:**
 Die Schülerinnen und Schüler als Persönlichkeiten stehen im Mittelpunkt. Ein wertschätzender und fördernder Umgang unter besonderer Berücksichtigung ihrer Stärken ist Grundvoraussetzung für kompetenzorientierten und nachhaltigen Unterricht.
@@ -354,7 +525,7 @@ Die Schülerinnen und Schüler
 - – erlangen jene Professionalität der Berufsausübung, die den Anforderungen des jeweiligen Berufsfeldes an Absolventinnen und Absolventen der Schulart entspricht,
 - – können die in der Schule erworbenen Kompetenzen in der Berufsrealität umsetzen,
 - – gewinnen einen umfassenden Einblick in die Organisation der entsprechenden Einrichtungen,
-- – wissen über Pflichten und Rechte der im pädagogischen Berufsfeld Tätigen Bescheid und können die unmittelbare berufliche Situation daraufhin überprüfen,
+- – Wissen über Pflichten und Rechte der im pädagogischen Berufsfeld Tätigen Bescheid und können die unmittelbare berufliche Situation daraufhin überprüfen,
 - – verhalten sich gegenüber der Leitung und den in der Einrichtung Beschäftigten korrekt,
 - – gewinnen aus der Zusammenschau der Unterrichts- und Praxiserfahrung einen Zugang zum Arbeitsleben insgesamt und zum konkreten beruflichen Umfeld im Besonderen,
 - – erlangen Einsicht in soziale Beziehungen sowie in betrieblich-organisatorische Zusammenhänge.
@@ -368,11 +539,11 @@ Die sachkundige und vertrauensfördernde Beratung der Lernenden durch Direktorin
 **V. UNTERRICHTSPRINZIPIEN**
 Die Schule hat Bildungs- und Erziehungsaufgaben, die nicht einzelnen Unterrichtsgegenständen zugeordnet sind. Diese sind als Unterrichtsprinzip im Unterricht sämtlicher Unterrichtsgegenstände zu berücksichtigen. Die Unterrichtsprinzipien sind insbesondere:
 - – Politische Bildung: Erziehung zu einem demokratischen und gesamteuropäischen Denken,
-- – Erziehung zur Gleichstellung von Frauen und Männern (Gender Mainstreaming),sowie zur Weltoffenheit,
+- – Erziehung zur Gleichstellung von Frauen und Männern (Gender Mainstreaming), sowie zur Weltoffenheit,
 - – Europapolitische Bildungsarbeit: Thematisierung aktueller europäischer Entwicklungen und Initiativen im Bildungsbereich (Bildungsprogramme, Bildungsstandards, Qualifikationsrahmen, Anerkennungsrichtlinien, Qualitätssicherungsinstrumente, Transparenzinstrumente – insbesondere in Zusammenhang mit Mobilitätsaufenthalten),
 - – Gesundheitserziehung: Erziehung zu gesundheitsbewusstem eigenverantwortlichem Handeln,
 - – Interkulturelles Lernen zum gegenseitigen Verständnis, zum Erkennen von Unterschieden und Gemeinsamkeiten und zum Abbau von Vorurteilen,
-- – Leseerziehung: umfassende Förderung sprachlicher Kompetenzen, Textrezeption und Textproduktion
+- – Leseerziehung: umfassende Förderung sprachlicher Kompetenzen, Textrezeption und Textproduktion,
 - – Medienbildung: Umgang und kritische Auseinandersetzung mit Medien,
 - – Sexualerziehung, indem in Zusammenarbeit mit den Erziehungsberechtigten durch Vertiefung das Wissen und das Hinführen zu persönlichen Wertvorstellungen Schülerinnen und Schüler zu einer tief greifenden und lebenslang wirksamen Bewusstseinsbildung geführt werden, wodurch Sexualität als wichtiger, natürlicher und positiver Aspekt unseres Menschseins erfahrbar wird,
 - – Umweltbildung: Sensibilisierung für ökologische Anliegen und Erfordernisse unter Einbeziehung des Natur- und Umweltschutzes unter Berücksichtigung der Nachhaltigkeit,
@@ -458,7 +629,8 @@ Die Schülerinnen und Schüler können
 **Lehrstoff**
 Der Ethikunterricht soll Raum für aktuelle Themen bieten.
 In besonderer Weise ist auf die mit der jeweiligen Schulform verbundenen Schwerpunkte einzugehen.
-I. Jahrgang (1. und 2. Semester)
+I. Jahrgang:
+1. und 2. Semester:
 **Grundlagen: Philosophische Ethik und Menschenrechte**
 Ethik und Moral, Freiheit und Verantwortung;
 Grundrechte, Kinderrechte
@@ -474,14 +646,14 @@ Globale und lokale Umweltthemen, globale Gerechtigkeit, nachhaltige Entwicklung,
 Religionsgemeinschaften und säkulare Weltanschauungen in Österreich;
 Religion und Staat
 II. Jahrgang:
-3. Semester – Kompetenzmodul 3:
+3. Semester (Kompetenzmodul 3):
 **Prinzipien normativer Ethik**
 Zweck, Nutzen, guter Wille, Gerechtigkeit
 **Medien und Kommunikation**
 Pressefreiheit, digitale Welt, Wahrheit und Manipulation
 **Judentum, Christentum, Islam**
 Glaubensgrundlagen, moralische Richtlinien
-4. Semester – Kompetenzmodul 4:
+4. Semester (Kompetenzmodul 4):
 **Umgang mit Tieren**
 Moralischer Status von Tieren, Tierrechte, Tierschutz
 **Liebe, Sexualität, Beginn des Lebens**
@@ -490,7 +662,7 @@ Moralische Dimensionen von Liebe und Sexualität; Reproduktion
 **Konflikte und Konfliktbewältigung**
 Konfliktforschung, Konfliktlösung, gewaltfreie Kommunikation, Respekt und Toleranz
 III. Jahrgang:
-5. Semester – Kompetenzmodul 5:
+5. Semester (Kompetenzmodul 5):
 **Grundkonzepte der Ethik**
 Tugendethik, Pflichtethik, Nutzenethik
 **Menschenwürde, Menschenrechte, Menschenpflichten**
@@ -499,7 +671,7 @@ Entwicklung und aktuelle Situation;
 Integration und Inklusion; Umgang mit Behinderungen, Stereotypen, Fremdheit, interkulturellen Erfahrungen
 **Krankheit und Gesundheit, Ende des Lebens**
 Ärztliches und pflegerisches Berufsethos; gesundheitliche Aspekte des Sports; Umgang mit Alter, Sterben und Tod
-6. Semester – Kompetenzmodul 6:
+6. Semester (Kompetenzmodul 6):
 **Identitäten und Moralentwicklung**
 Konzepte von Identität, Theorien der Moralentwicklung
 **Wirtschaft und Konsum**
@@ -507,21 +679,21 @@ Markt und Moral, Unternehmensethik, Konsumverhalten
 **Fernöstliche Religionen und Weltanschauungen**
 Glaubensgrundlagen und moralische Richtlinien im Hinduismus, Buddhismus und Konfuzianismus
 IV. Jahrgang:
-7. Semester – Kompetenzmodul 7:
+7. Semester (Kompetenzmodul 7):
 **Positionen und Begriffe der Ethik**
 Diskursethik, ethischer Relativismus, Verantwortungs- und Gesinnungsethik
 **Moral und Recht**
 Naturrecht und Positives Recht, Strafrecht und Rechtsordnung, Recht auf Widerstand, Zivilcourage, Recht und Gerechtigkeitskonzepte
 **Sport**
 Erlebnisorientierte Dimension, ergebnisorientierte Verpflichtung, Doping, Fairness, Events und Mediatisierung
-8. Semester– Kompetenzmodul 8:
+8. Semester (Kompetenzmodul 8):
 **Religions- und Moralkritik**
 Atheismus, Agnostizismus, kritische Religiosität; Esoterik und neue religiöse Bewegungen; Spiritualität
 **Technik und Wissenschaft**
 Verantwortung der Wissenschaften, Technikfolgenabschätzung und -bewertung, Trans- und Posthumanismus
 **Schultypenspezifische Vertiefung**
 In besonderer Weise ist auf die mit der jeweiligen Schulform verbundenen Schwerpunkte einzugehen.
-V. Jahrgang– Kompetenzmodul 9:
+V. Jahrgang (Kompetenzmodul 9):
 9. Semester:
 **Positionen und Begriffe der Ethik**
 Fähigkeitenansatz – gutes Leben, feministische Ethik
@@ -555,7 +727,7 @@ im Bereich „Sprachbewusstsein“
 - – Wortarten und Wortbildungsmuster benennen und anwenden,
 - – grundlegende orthographische Regeln nennen und anwenden,
 - – grundlegende Regeln der Zeichensetzung nennen und anwenden,
-- – häufige Fehler benennen und richtig stellen,
+- – häufige Fehler benennen und richtigstellen,
 - – Wörterbücher und andere Nachschlagewerke verwenden.
 im Bereich „Schreiben“
 - – Zusammenfassungen und Inhaltsangaben erstellen,
@@ -676,7 +848,7 @@ III. Jahrgang:
 5. Semester (Kompetenzmodul 5):
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
-Im Bereich „Hören“
+im Bereich „Hören“
 - – Kerninformationen entnehmen und verstehen,
 - – Redeabsichten erkennen und einordnen,
 - – paraverbale und nonverbale Äußerungen wahrnehmen und reflektieren.
@@ -910,7 +1082,7 @@ I. Jahrgang:
 Die Schülerinnen und Schüler können
 im Bereich der rezeptiven Fertigkeiten „Hören“ und „Lesen“
 - – die Hauptpunkte verstehen, wenn es um Bereiche von ganz unmittelbarer Bedeutung geht und klare Standardsprache verwendet wird,
-- – aus einfachen Geschichten und Alltagstexten zu vertrauten Themen konkrete Informationen entnehmen
+- – aus einfachen Geschichten und Alltagstexten zu vertrauten Themen konkrete Informationen entnehmen.
 im Bereich der produktiven Fertigkeiten „Zusammenhängend Sprechen, an Gesprächen teilnehmen“ und „Schreiben“
 - – sich relativ leicht in Alltagssituationen und routinemäßigen Situationen verständigen, in denen es um einen einfachen, direkten Austausch von Informationen und um vertraute Themen und Tätigkeiten geht,
 - – einfache Texte zu vertrauten Themen verfassen,
@@ -1022,7 +1194,7 @@ im Bereich „Selbstkompetenz, Methodenkompetenz, Fachkompetenz, Interaktion und
 - – die erworbenen sprachlichen und fachlichen Kompetenzen vernetzt anwenden,
 - – ihre sprachlichen Fähigkeiten einschätzen und einige Strategien zum Spracherwerb anwenden,
 - – die Erst- bzw. Umgebungssprachen und ihre Erfahrungen mit anderen Sprachen zur Entwicklung ihrer Mehrsprachigkeit nutzen,
-- – sich mit der eigenen und mit anderen Kulturen auseinander setzen, Gemeinsamkeiten und Unterschiede erkennen und die Fähigkeit zur interkulturellen Kommunikation kontinuierlich entwickeln,
+- – sich mit der eigenen und mit anderen Kulturen auseinandersetzen, Gemeinsamkeiten und Unterschiede erkennen und die Fähigkeit zur interkulturellen Kommunikation kontinuierlich entwickeln,
 - – aktiv in einem Team mitarbeiten und ihren Beitrag zur Bewältigung der jeweiligen Aufgabenstellung leisten.
 im Bereich „Transfer in das pädagogische Berufsfeld“
 - – Aktivitäten setzen, die für die Förderung von Sprachen und das Kennenlernen von Kulturen in der Kinderbetreuung besonders geeignet sind,
@@ -1034,7 +1206,7 @@ Podcasts, Radionachrichten, Videos, Tonaufnahmen, Interviews
 Bereich „Lesen“:
 Vertiefung und Erweiterung: Alltagstexte, Sachtexte, Websites, Blogs, altersadäquate, den Interessen der Schülerinnen und Schüler entsprechende literarische Texte
 Bereich „Zusammenhängend Sprechen und an Gesprächen teilnehmen“:
-Vertiefung und Erweiterung: Präsentationen, Buch-, Filmbesprechung; Diskussionen, persönliche und berufliche Pläne, Hoffnungen, Ziele, Träume, Gefühle, Alltagsabläufe in (elementaren) Bildungseinrichtungen, Räume und Ausstattung im elementaren Bildunsgbereich, Spiel- und Bewegungsanleitungen
+Vertiefung und Erweiterung: Präsentationen, Buch-, Filmbesprechung; Diskussionen, persönliche und berufliche Pläne, Hoffnungen, Ziele, Träume, Gefühle, Alltagsabläufe in (elementaren) Bildungseinrichtungen, Räume und Ausstattung im elementaren Bildungsbereich, Spiel- und Bewegungsanleitungen
 Bereich „Schreiben“:
 Vertiefung und Erweiterung: Buch- und Filmbesprechungen, formelle und informelle E-Mails, Briefe, Artikel, Bericht, Abläufe im Alltag von elementaren Bildungseinrichtungen, Räume und Ausstattung in elementaren Bildungseinrichtungen
 Bereich „Selbstkompetenz, Methodenkompetenz, Fachkompetenz, Interaktion und Kommunikation“:
@@ -1112,19 +1284,19 @@ im Bereich „Transfer in das pädagogische Berufsfeld“
 - – pädagogische Konzepte beschreiben,
 - – Entwicklungs- und Lernprozesse in elementaren Bildungseinrichtungen beobachten und beschreiben.
 **Lehrstoff:**
-Themen aus dem Erfahrungsbereich der Schülerinnen und Schüler sowie gesellschaftliche, soziale und berufsbezogene Themen: Bildungspartnerschaft, Transitionen, politische und gesellschaftliche Strukturen, neue Technologien und Medien, Geschlechterbilder und Gender-Fragen, globale soziale und wirtschaftliche Entwicklungen, Umwelt, kulturelle und sprachliche Vielfalt sowie inter- und transkulturelle Beziehungen, Medien, Kunst und Kultur, Freizeitkultur
+Themen aus dem Erfahrungsbereich der Schülerinnen und Schüler sowie gesellschaftliche, soziale und berufsbezogene Themen: Bildungskooperation, Transitionen, politische und gesellschaftliche Strukturen, neue Technologien und Medien, Geschlechterbilder und Gender-Fragen, globale soziale und wirtschaftliche Entwicklungen, Umwelt, kulturelle und sprachliche Vielfalt sowie inter- und transkulturelle Beziehungen, Medien, Kunst und Kultur, Freizeitkultur
 Bereich „Hören“:
 Themen aus dem persönlichen, gesellschaftspolitischen, sozialen und beruflichen Bereich, Originalaufnahmen von Nachrichten, Interviews, Vorträgen, Berichten und Präsentationen
 Bereich „Lesen“:
 Texte zu einem breiten Spektrum an allgemeinen, gesellschaftspolitischen, sozialen und berufsspezifischen Themen, den Interessen der Schülerinnen und Schüler entsprechende literarische Texte
 Bereich „Zusammenhängend Sprechen und an Gesprächen teilnehmen“:
-Vertiefung und Erweiterung: Buch-, Filmbesprechung, Simulationen wie Bewerbungsgespräche und Diskussionen zu berufsbezogenen Themen, Bildungspartnerschaft, Projekte
+Vertiefung und Erweiterung: Buch-, Filmbesprechung, Simulationen wie Bewerbungsgespräche und Diskussionen zu berufsbezogenen Themen, Bildungskooperation, Projekte
 Bereich „Schreiben“:
-Formelle und informelle E-Mails und Briefe, Bewerbungsschreiben, Motivationsschreiben, Leserbriefe, Beschwerden und Antworten auf Beschwerden, Anfragen, Antworten auf Anfragen, Artikel, Berichte, Blogs, Antrag, Broschüre, Bildungspartnerschaft, Projekte, Vertiefung und Erweiterung: Graphs, Charts und Cartoons
+Formelle und informelle E-Mails und Briefe, Bewerbungsschreiben, Motivationsschreiben, Leserbriefe, Beschwerden und Antworten auf Beschwerden, Anfragen, Antworten auf Anfragen, Artikel, Berichte, Blogs, Antrag, Broschüre, Bildungskooperation, Projekte, Vertiefung und Erweiterung: Graphs, Charts und Cartoons
 Bereich „Selbstkompetenz, Methodenkompetenz, Fachkompetenz, Interaktion und Kommunikation“:
 Digitalen Medien bei Präsentationen, Internetrecherchen mit Zusammenfassung und Bewertung von unterschiedlichen Quellen, Graphs, Charts, Cartoons, Instrumente zur Selbsteinschätzung, Umgang mit unterschiedlichen Medien, Regeln der Partner- und Teamarbeit, Übungen zum Sprachbewusstsein und zur Sprachenvielfalt, interkulturelle Projekte
 Bereich „Transfer in das pädagogische Berufsfeld“:
-Übertragung der im Unterricht erarbeiteten Themen in das zukünftige Berufsfeld, die Rolle der Pädagogin und des Pädagogen, Bildungspartnerschaft, Entwicklungs- und Lernprozesse, Projekte
+Übertragung der im Unterricht erarbeiteten Themen in das zukünftige Berufsfeld, die Rolle der Pädagogin und des Pädagogen, Bildungskooperation, Entwicklungs- und Lernprozesse, Projekte
 8. Semester (Kompetenzmodul 8):
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
@@ -1166,7 +1338,7 @@ Formelle und informelle E-Mails und Briefe, Bewerbungsschreiben, Motivationsschr
 Bereich „Selbstkompetenz, Methodenkompetenz, Fachkompetenz, Interaktion und Kommunikation“:
 Instrumente zur Selbsteinschätzung, Umgang mit unterschiedlichen Medien, Regeln der Partner- und Teamarbeit, Übungen zum Sprachbewusstsein und zur Sprachenvielfalt, interkulturelle Projekte
 Bereich „Transfer in das pädagogische Berufsfeld“:
-Übertragung der im Unterricht erarbeiteten Themen in das zukünftige Berufsfeld, Beschreibung und Diskussion zur Sprachförderung und zum Umgang mit Mehrsprachigkeit, Rolle von elementaren Bildungseinrichtungen und Aufgaben der Pädagogin und des Pädagogen und Vergleich mit anderen Ländern, Bildungspartnerschaft, Entwicklungs- und Lernprozesse, Projekte
+Übertragung der im Unterricht erarbeiteten Themen in das zukünftige Berufsfeld, Beschreibung und Diskussion zur Sprachförderung und zum Umgang mit Mehrsprachigkeit, Rolle von elementaren Bildungseinrichtungen und Aufgaben der Pädagogin und des Pädagogen und Vergleich mit anderen Ländern, Bildungskooperation, Entwicklungs- und Lernprozesse, Projekte
 V. Jahrgang (Kompetenzmodul 9):
 9. Semester:
 **Bildungs- und Lehraufgabe:**
@@ -1206,11 +1378,11 @@ Texte zu einem breiten Spektrum an allgemeinen, gesellschaftspolitischen, sozial
 Bereich „Zusammenhängend Sprechen und an Gesprächen teilnehmen“:
 Vertiefung und Erweiterung, mündliche Präsentation von Ideen, Institutionen, Organisationen, Dienstleistungen und pädagogischen Konzepten, Diskussionen, Teamgespräche, Elterngespräche
 Bereich „Schreiben“:
-Formelle und informelle E-Mails und Briefe, Bewerbungsschreiben, Motivationsschreiben, Leserbriefe, Beschwerden und Antworten auf Beschwerden, Anfragen, Antworten auf Anfragen, Artikel, Berichte, Blogs, Antrag, Broschüre, Bildungspartnerschaft, Projekte, Bilder, Graphs und Charts
+Formelle und informelle E-Mails und Briefe, Bewerbungsschreiben, Motivationsschreiben, Leserbriefe, Beschwerden und Antworten auf Beschwerden, Anfragen, Antworten auf Anfragen, Artikel, Berichte, Blogs, Antrag, Broschüre, Bildungskooperation, Projekte, Bilder, Graphs und Charts
 Bereich „Selbstkompetenz, Methodenkompetenz, Fachkompetenz, Interaktion und Kommunikation“:
 Instrumente zur Selbsteinschätzung, Umgang mit unterschiedlichen Medien, Regeln der Partner- und Teamarbeit, Übungen zum Sprachbewusstsein und zur Sprachenvielfalt, interkulturelle Projekte
 Bereich „Transfer in das pädagogische Berufsfeld“:
-Übertragung der im Unterricht erarbeiteten Themen in das zukünftige Berufsfeld, Beschreibung und Diskussion zur Sprachförderung und zum Umgang mit Mehrsprachigkeit, Rolle elementarer Bildungseinrichtungen, und Erwartungen der Gesellschaft, Aufgaben der Pädagogin und des Pädagogen, Vergleich mit anderen Ländern, Bildungspartnerschaft, Entwicklungs- und Lernprozesse, Projekte, Präsentation von Ideen, Institutionen, Organisationen, pädagogische Konzepte, Familienstrukturen, Kindheit im Medien- und Konsumzeitalter, Inklusion, Simulationen, Teamwork
+Übertragung der im Unterricht erarbeiteten Themen in das zukünftige Berufsfeld, Beschreibung und Diskussion zur Sprachförderung und zum Umgang mit Mehrsprachigkeit, Rolle elementarer Bildungseinrichtungen, und Erwartungen der Gesellschaft, Aufgaben der Pädagogin und des Pädagogen, Vergleich mit anderen Ländern, Bildungskooperation, Entwicklungs- und Lernprozesse, Projekte, Präsentation von Ideen, Institutionen, Organisationen, pädagogische Konzepte, Familienstrukturen, Kindheit im Medien- und Konsumzeitalter, Inklusion, Simulationen, Teamwork
 10. Semester:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
@@ -1226,7 +1398,7 @@ im Bereich produktiver Fertigkeiten „Zusammenhängend Sprechen, an Gesprächen
 - – in schriftlicher und mündlicher Kommunikation im privaten und öffentlichen Bereich adressaten- und situationsadäquat reagieren,
 - – sich spontan und fließend verständigen, dass ein normales Gespräch mit einem Muttersprachler recht gut möglich ist,
 - – sich in vertrauten Situationen aktiv an einer Diskussion beteiligen und Ansichten begründen und verteidigen,
-- – klare, strukturierte Texte zu verschiedenen Themen aus dem eigenen Interessens- und Fachgebiet verfassen, dabei zentrale Punkte hervorheben, Argumente und Gegenargumente für oder gegen einen bestimmten Standpunkte darlegen und durch geeignete Beispiele stützen.
+- – klare, strukturierte Texte zu verschiedenen Themen aus dem eigenen Interessens- und Fachgebiet verfassen, dabei zentrale Punkte hervorheben, Argumente und Gegenargumente für oder gegen einen bestimmten Standpunkt darlegen und durch geeignete Beispiele stützen.
 im Bereich „Selbstkompetenz, Methodenkompetenz, Fachkompetenz, Interaktion und Kommunikation“
 - – die erworbenen sprachlichen und fachlichen Kompetenzen vernetzt anwenden und Synergien mit anderen Fachgebieten nutzen,
 - – ihre sprachlichen Fähigkeiten einschätzen und Strategien zum Spracherwerb anwenden,
@@ -1249,16 +1421,16 @@ Texte zu einem breiten Spektrum an allgemeinen, gesellschaftspolitischen, sozial
 Bereich „Zusammenhängend Sprechen und an Gesprächen teilnehmen“:
 Vertiefung und Erweiterung: mündliche Präsentation von Ideen, Institutionen, Organisationen, Dienstleistungen und pädagogischen Konzepten, Diskussionen, Simulationen wie Teamgespräche, Elterngespräche, Bilder, Graphs und Charts
 Bereich „Schreiben“:
-Formelle und informelle E-Mails und Briefe, Motivationsschreiben, Leserbriefe, Beschwerden und Antworten auf Beschwerden, Anfragen, Antworten auf Anfragen, Artikel, Berichte, Blogs, Anträge, Broschüren, Bildungspartnerschaft und Projekte, schriftliche Präsentation von Ideen, Institutionen, Organisationen, pädagogischen Konzepten, Bilder, Graphs und Charts
+Formelle und informelle E-Mails und Briefe, Motivationsschreiben, Leserbriefe, Beschwerden und Antworten auf Beschwerden, Anfragen, Antworten auf Anfragen, Artikel, Berichte, Blogs, Anträge, Broschüren, Bildungskooperation und Projekte, schriftliche Präsentation von Ideen, Institutionen, Organisationen, pädagogischen Konzepten, Bilder, Graphs und Charts
 Bereich „Selbstkompetenz, Methodenkompetenz, Fachkompetenz, Interaktion und Kommunikation“:
 Instrumente zur Selbsteinschätzung, Umgang mit unterschiedlichen Medien, Regeln der Partner- und Teamarbeit, Übungen zum Sprachbewusstsein und zur Sprachenvielfalt, interkulturelle Projekte
 Bereich „Transfer in das pädagogische Berufsfeld“:
-Übertragung der im Unterricht erarbeiteten Themen in das zukünftige Berufsfeld, Beschreibung und Diskussion zur Sprachförderung und zum Umgang mit Mehrsprachigkeit, Rolle elementarer Bildungseinrichtungen, und Erwartungen der Gesellschaft, Aufgaben der Pädagogin und des Pädagogen, Vergleich mit anderen Ländern, Bildungspartnerschaft, Entwicklungs- und Lernprozesse, Projekte, Präsentation von Ideen, Institutionen, Organisationen, pädagogische Konzepte, Familienstrukturen, Kindheit im Medien- und Konsumzeitalter, Inklusion, Simulationen, Teamwork, Erwartungen der Gesellschaft an elementare Bildungseinrichtungen.
+Übertragung der im Unterricht erarbeiteten Themen in das zukünftige Berufsfeld, Beschreibung und Diskussion zur Sprachförderung und zum Umgang mit Mehrsprachigkeit, Rolle elementarer Bildungseinrichtungen, und Erwartungen der Gesellschaft, Aufgaben der Pädagogin und des Pädagogen, Vergleich mit anderen Ländern, Bildungskooperation, Entwicklungs- und Lernprozesse, Projekte, Präsentation von Ideen, Institutionen, Organisationen, pädagogische Konzepte, Familienstrukturen, Kindheit im Medien- und Konsumzeitalter, Inklusion, Simulationen, Teamwork, Erwartungen der Gesellschaft an elementare Bildungseinrichtungen.
 **Schularbeiten:**
-I. Jahrgang : 2 einstündige Schularbeiten,
+I. Jahrgang: 2 einstündige Schularbeiten,
 II. Jahrgang: 1 einstündige Schularbeit im 3. Semester, 1 ein- oder zweistündige Schularbeit im 4. Semester,
 III. Jahrgang: 1 ein- oder zweistündige Schularbeit im 5. Semester, 1 ein- oder zweistündige Schularbeit im 6. Semester,
-IV. Jahrgang: 1 zweistündige Schularbeit im 7. Semester, 1 zweistündige Schularbeit im 8. Semester
+IV. Jahrgang: 1 zweistündige Schularbeit im 7. Semester, 1 zweistündige Schularbeit im 8. Semester,
 V. Jahrgang: 1 zwei- oder dreistündige Schularbeiten im 9. Semester, 1 zwei- oder dreistündige Schularbeiten im 10. Semester.
 **3. ALLGEMEINBILDUNG**
 **3.1 GESCHICHTE UND SOZIALKUNDE, POLITISCHE BILDUNG**
@@ -1377,7 +1549,7 @@ im Bereich „Transfer in das pädagogische Berufsfeld“
 Bereich „Politik/Gesellschaft und Wirtschaft“:
 Politische Bildung sowie aktuelle fachspezifische Entwicklungen, revolutionäre Prozesse am Ende des 18. Jahrhunderts, Napoleon, Restauration
 Bereich „Kultur/Wissenschaft“:
-Aufklärung,
+Aufklärung
 Bereich „Selbstkompetenz, Interaktion und Kommunikation“:
 Absolutismus, Aufklärung, politische Bildung sowie aktuelle fachspezifische Entwicklungen
 Bereich „Transfer in das pädagogische Berufsfeld“:
@@ -1486,7 +1658,7 @@ Räumliche, ökologische soziale und ökonomische Disparitäten
 Bereich „Naturräume“:
 Landschaftsökologische Zonen, wirtschaftliche Nutzung
 Bereich „Gesellschaft“:
-Demografische Prozesse, Bevölkerung(sentwicklung) im regionalen Vergleich, Migration und Diversität, Gender-Fragen
+Demografische Prozesse, Bevölkerung(-sentwicklung) im regionalen Vergleich, Migration und Diversität, Gender-Fragen
 Bereich „Ökonomie“:
 Entwicklungs-, Schwellenländer, Fairness im Handel
 Bereich „Transfer in das pädagogische Berufsfeld“:
@@ -1512,7 +1684,7 @@ Bereich „Orientierung“:
 Grafiken, Diagramme und Karten
 Bereich „Gesellschaft“:
 Umgang mit Ressourcen, ökologischer Fußabdruck, Bevölkerungsentwicklung, Arbeitsmarkt, Partizipation in der Zivilgesellschaft insbesondere am Beispiel Österreich
-im Bereich „Ökonomie“:
+Bereich „Ökonomie“:
 Wirtschaftliche Grundbegriffe, Magisches Vieleck der Volkswirtschaft
 Bereich „Transfer in das pädagogische Berufsfeld“:
 Gemeinde, Stadt, Region im beruflichen Umfeld, regionale Besonderheiten des Standortes, Migration, Diversität
@@ -1845,10 +2017,10 @@ Lernfeld „Häufigkeit und Zufall“, Zusammenschau der Lernfelder
 **Portfolio:**
 Portfolio zur frühen mathematischen Bildung
 Schularbeiten
-I. Jahrgang : 2 einstündige Schularbeiten,
+I. Jahrgang: 2 einstündige Schularbeiten,
 II. Jahrgang: 1 einstündige Schularbeit im 3. Semester, 1 ein- oder zweistündige Schularbeit im 4. Semester,
 III. Jahrgang: 1 ein- oder zweistündige Schularbeit, im 5. Semester, 1 ein- oder zweistündige Schularbeit im 6. Semester,
-IV. Jahrgang: 1 zweistündige Schularbeit, 7. Semester, 1 zweistündige Schularbeit im 8. Semester,
+IV. Jahrgang: 1 zweistündige Schularbeit im 7. Semester, 1 zweistündige Schularbeit im 8. Semester,
 V. Jahrgang: 1 zwei- oder dreistündige Schularbeit im 9. Semester, 1 zwei- oder dreistündige Schularbeit im 10. Semester.
 **3.4 PHYSIK**
 II. Jahrgang:
@@ -1874,7 +2046,7 @@ im Bereich „Selbstkompetenz, Interaktion und Kommunikation“
 - – einfache Diagramme erstellen und interpretieren.
 **Lehrstoff:**
 Bereich „Stoffe, Teilchen und Strukturen“:
-Arbeitsweisen der Physik, internationales Einheitensystem, Größenordnungen,
+Arbeitsweisen der Physik, internationales Einheitensystem, Größenordnungen
 Bereich „Wechselwirkungen“:
 Kräfte und ihre Wirkungen
 Bereich „Entwicklungen und Prozesse“:
@@ -2088,7 +2260,7 @@ im Bereich „Entwicklungen und Prozesse“
 im Bereich „Systeme“
 - – Bau und Funktion von Organsystemen insbesondere des Nervensystems erklären,
 - – Methoden der Gesunderhaltung und richtigen Pflege des Kindes beschreiben,
-- – Grundsätze einer ausgewogenen Ernährung beschreiben unter Bedachtnahme der Schwangerschaft und des 0 bis 3 jährigen Kindes,
+- – Grundsätze einer ausgewogenen Ernährung beschreiben unter Bedachtnahme der Schwangerschaft und des unter 1 bis 3-jährigen Kindes,
 - – gesetzliche Rahmenbedingungen kennen und beschreiben.
 im Bereich „Selbstkompetenz, Interaktion und Kommunikation“
 - – Fachbegriffe richtig aussprechen, schreiben und erklären,
@@ -2098,13 +2270,13 @@ im Bereich „Transfer in das pädagogische Berufsfeld“
 - – Wissen über Hygienemaßnahmen in Alltagssituationen benennen.
 **Lehrstoff:**
 Bereich „Stoffe, Teilchen und Strukturen“:
-Zelle als kleinste Einheit des Lebens, Gewebe, Organ, Organsystem, Organismus, Wirbellose Tiere, Wirbeltiere
+Zelle als kleinste Einheit des Lebens, Gewebe, Organ, Organsystem, Organismus, wirbellose Tiere, Wirbeltiere
 Bereich „Wechselwirkungen“:
 Einzeller, Pilze, Bakterien, Viren, Parasiten beim Menschen, Immunisierung
 Bereich „Entwicklungen und Prozesse“:
 Familienplanung, Verhütung, sexuell übertragbare Krankheiten, Schwangerschaft, Geburt, physiologische Entwicklung des Kindes in den ersten drei Lebensjahren
 Bereich „Systeme“:
-Menschliche Organsysteme, Infektionskrankheiten Ernährungsformen, Essstörungen, Ernährung des Säuglings, Nahrungsmittelunverträglichkeiten und –allergien, Rechtssituation zu Schwangerschaft, Geburt, Wohlbefinden des Kindes, Vernachlässigung und Missbrauch
+Menschliche Organsysteme, Infektionskrankheiten Ernährungsformen, Essstörungen, Ernährung des Säuglings, Nahrungsmittelunverträglichkeiten und -allergien, Rechtssituation zu Schwangerschaft, Geburt, Wohlbefinden des Kindes, Vernachlässigung und Missbrauch
 Bereich „Selbstkompetenz, Interaktion und Kommunikation“:
 Fachbegriffe, Erste Hilfe
 Bereich „Transfer in das pädagogische Berufsfeld“:
@@ -2329,7 +2501,7 @@ im Bereich „Grundlagen der EDV“
 - – wesentliche Komponenten der Hardware benennen und bedienen,
 - – Software grundlegend bedienen und verwenden.
 im Bereich „Präsentation“
-- – eine einfache Präsentationen mittels geeigneter Medien erstellen,
+- – eine einfache Präsentation mittels geeigneter Medien erstellen,
 - – wesentliche Qualitätskriterien für Präsentationen benennen und anwenden,
 - – Bilder für eine Präsentation bearbeiten.
 im Bereich „Netzwerke“ (Web, Internet, Netzwerke)
@@ -2408,13 +2580,13 @@ Layout und Formatierung von Präsentationen, Animationen und Steuerung des Ablau
 Bereich „Netzwerke“ (Web, Internet, Netzwerke):
 Soziale Netzwerke, Medienpädagogik
 Bereich „Medien“:
-Technische Voraussetzungen,, notwendige Schritte, Ziele, formale Ansprüche, Grundlagen der Erstellung eines Projektes
+Technische Voraussetzungen, notwendige Schritte, Ziele, formale Ansprüche, Grundlagen der Erstellung eines Projektes
 Bereich „Transfer in das pädagogische Berufsfeld“:
 Informationsmedien, Erstellen einer Webpage, (Fach-) Präsentation für den Elternabend, Videodokumentation, Info-Folder über eine Institution
-**4. ELEMENTARPÄDAGOGIK (0 – 6 JAHRE) – THEORIE UND PRAXIS**
-**4.1 PÄDAGOGIK (einschließlich Psychologie und Philosophie)**
+**4. ELEMENTARPÄDAGOGIK (unter 1 bis 6 JAHRE) – THEORIE UND PRAXIS**
+**4.1 PÄDAGOGIK (einschließlich Psychologie, Philosophie)**
 I. Jahrgang:
-1.und 2. Semester :
+1. und 2. Semester:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
 im Bereich „Selbstmanagement und berufliche Sozialisation“
@@ -2490,9 +2662,9 @@ III. Jahrgang:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
 im Bereich „Kommunikation und Sprache“
-- – spezielle Interaktions- und Kommunikationsstrategien des 0 bis 3 jährigen Kindes einordnen, darstellen und erläutern.
+- – spezielle Interaktions- und Kommunikationsstrategien des unter 1 bis 3-jährigen Kindes einordnen, darstellen und erläutern.
 im Bereich „Lernen“
-- – entwicklungspsychologische Grundlagen des 0-6 jährigen Kindes beschreiben,
+- – entwicklungspsychologische Grundlagen des unter 1 bis 6-jährigen Kindes beschreiben,
 - – die pränatale Entwicklung beschreiben,
 - – Faktoren für einen gelingenden Bindungs- und Beziehungsaufbau beschreiben.
 im Bereich „Basistechniken wissenschaftlichen Arbeitens“
@@ -2501,7 +2673,7 @@ im Bereich „Basistechniken wissenschaftlichen Arbeitens“
 Bereich „Kommunikation und Sprache“:
 Beziehungsaufbau, Modelle der sprachlichen Begleitung der frühkindlichen Interaktion
 Bereich „Lernen“:
-Entwicklungspsychologische Grundlagen des 0-6 jährigen Kindes, Beispiele, pränatale Entwicklung, Bindungstheorien, Resilienz, soziokulturelle Faktoren
+Entwicklungspsychologische Grundlagen des unter 1 bis 6-jährigen Kindes, Beispiele, pränatale Entwicklung, Bindungstheorien, Resilienz, soziokulturelle Faktoren
 Bereich „Basistechniken wissenschaftlichen Arbeitens“:
 Wissenschaftliche Arbeitsweisen, unterschiedliche Quellen, Recherche, Exzerpt, Literaturangabe, Zitieren
 6. Semester (Kompetenzmodul 6):
@@ -2553,7 +2725,7 @@ im Bereich „Orientierung an Werten und Normen“
 - – das Wesen der Philosophie erklären,
 - – Grundfragen der Philosophie beschreiben,
 - – gesellschaftliche Veränderungen im historischen Kontext und deren Auswirkungen auf das pädagogische Handeln reflektieren,
-- – den gesellschaftlichen Wandel als Bedingung für pädagogisches Handeln und die Auseinandersetzung mit dem 0 bis 3 jährigen Kind reflektieren.
+- – den gesellschaftlichen Wandel als Bedingung für pädagogisches Handeln und die Auseinandersetzung mit dem unter 1 bis 3-jährigen Kind reflektieren.
 im Bereich „Kommunikation und Sprache“
 - – Bedeutung von Sprache differenziert darstellen,
 - – ausgewählte Theorien der Kommunikationspsychologie und Prinzipien der Gesprächsführung reflektieren.
@@ -2577,7 +2749,7 @@ im Bereich „Basistechniken wissenschaftlichen Arbeitens“
 - – Fachliteratur analysieren.
 im Bereich „Diversity“
 - – interkulturelle Aspekte pädagogischen Handelns analysieren,
-- – geschlechter- und diversitätsrelevante Aspekte pädagogischen Handelns analysieren.
+- – geschlechter- und diversitätsrelevante Aspekte, pädagogischen Handelns analysieren
 **Lehrstoff:**
 Bereich „Lernen“:
 Aktuelle entwicklungspsychologische und bildungstheoretische Forschungsergebnisse, Beispiele
@@ -2704,7 +2876,110 @@ Bereich „Kooperation, Sozial- und Projektmanagement“:
 Unterschiedliche Wissenschafts- und Berufsdisziplinen, Unterstützungsmaßnahmen im Alltag
 Bereich „Intervention“:
 Beobachtung, Dokumentation, Gestaltung von Interaktion und Umfeld im Alltag der elementaren Einrichtung, Formen und Auswirkungen von Wahrnehmungsprozessen, Neurowissenschaften, Entwicklungsgespräche, Selbsthilfegruppen
-**4.3 DIDAKTIK**
+**4.3 FRÜHE SPRACHLICHE BILDUNG UND FÖRDERUNG**
+III. Jahrgang:
+5. Semester (Kompetenzmodul 5):
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können
+im Bereich „Sprachbewusstsein/Deutsch“
+- – die zentralen Funktionen der Sprache benennen und sie in Beziehung zu Gebrauchskontexten und Sprachregistern setzen,
+- – zentrale, spracherwerbsrelevante Merkmale und Inhalte der sprachlichen Ebenen benennen und zuordnen.
+im Bereich „Kommunikation und Sprache/Didaktik“
+- – die eigene sprachliche Sozialisation reflektieren,
+- – förderliche Bedingungen des Erst-, Zweit- und Mehrsprachenerwerbs beschreiben und Schlussfolgerungen für die pädagogische Arbeit in elementaren Bildungseinrichtungen ableiten,
+- – die Bedeutung früher sprachlicher Bildung und Förderung von mehrsprachigen Kindern erklären.
+**Lehrstoff:**
+Bereich „Sprachbewusstsein/Deutsch“ Funktionen der Sprache, Sprachregister: Alltags-/Bildungssprache; sprachliche Ebenen, zentrale Inhalte und Funktionen mit Relevanz für den Spracherwerb; Sprachsystem: Phonetik, Phonologie, Morphologie, Syntax, Lexikon/Semantik, Sprachhandlung: Pragmatik, Diskurs; ko-konstruktive Lernprozesse
+Bereich „Kommunikation und Sprache/Didaktik“
+Kulturelle, sprachliche und familiäre Wurzeln; Sprach(en)biografie; Qualitätskriterien, Bedeutung des Sprachvorbilds: Entwicklungsorientiertheit unter dem Blickwinkel der Ganzheitlichkeit; Sprache als Querschnittsdomäne, Bedingungen des Zweit- und Mehrsprachenerwerbs, sprachanregendes Umfeld: frühe Sprachenbildung als Basis der Bildungsbiografie
+6. Semester (Kompetenzmodul 6):
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können
+im Bereich „Kommunikation und Sprache/Deutsch als Zweitsprache“
+- – sprachliche Äußerungen von Kindern in Beziehung zu den Erwerbsphasen von Deutsch als Zweitsprache einschätzen,
+- – die Besonderheiten der deutschen Sprache hinsichtlich Grammatik und Wortschatz in Bezug auf den (Deutsch als Zweitsprache) DaZ-Erwerb reflektieren,
+- – individuelle Sprachkompetenzen zwei- und mehrsprachiger Kinder aufgrund der sprachlichen Biografie differenziert erfassen und Schlussfolgerungen für die pädagogische Arbeit ableiten,
+- – Mehrsprachigkeit als durchgehendes Prinzip für das pädagogische Bildungsgeschehen reflektieren,
+- – die bildungspolitische Diskussion in Bezug auf Mehrsprachigkeit, österreichische Minderheiten und Migration in der Gesellschaft reflektieren.
+**Lehrstoff:**
+Bereich „Kommunikation und Sprache/Deutsch als Zweitsprache“
+Deutsch als Zweitsprache, Spracherwerbsphasen der Zweitsprache Deutsch in der frühen Kindheit, Phasenmodell; Besonderheiten der deutschen Sprache, individuelle Sprachkompetenzen, Sprach(en)biografie; Mehrsprachigkeit als Entwicklungsaufgabe von Kindern, Konzepte zur Mehrsprachigkeit, mehrsprachige Projekte; Wertediskussion unterschiedlicher Sprachen, bildungspolitische Diskussion zur Mehrsprachigkeit, Minderheitensprachen in Österreich, Migration
+IV. Jahrgang:
+7. Semester (Kompetenzmodul 7):
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können
+im Bereich „Entwicklungs- und Bildungsprozesse/Pädagogik“
+- – sprachliche Äußerungen von Kindern in der Erstsprache Deutsch einschätzen,
+- – die Notwendigkeit realer, gegenständlicher Erfahrungen mit allen Sinnen in den ersten Lebensjahren für das Wortverständnis und die Wortbedeutung erklären,
+- – Aspekte der Migration reflektieren.
+Im Bereich „Kommunikation und Sprache/Praxis“
+- – kulturell bedingte Haltungen und Einstellungen von Familien zu (institutioneller) Bildung reflektieren,
+- – Beobachtungsbögen zur Erfassung der Sprachkompetenz entsprechend der Vorgaben adäquat anwenden,
+- – individuelle Sprachförderpläne entwickeln,
+- – Alltagssituationen und Bildungsmittel für Sprachförderung gezielt einsetzen.
+**Lehrstoff:**
+Bereich „Entwicklungs- und Bildungsprozesse/Pädagogik“
+Meilensteine und Spracherwerbsprozesse in der Erstsprache Deutsch; Begriffsbildung, Wortverständnis, sensomotorische Erfahrungen; Migration, kulturelle Vielfalt, Transkulturalität
+Bereich „Kommunikation und Sprache/Praxis“
+Frühe institutionelle Bildung, Haltung, kulturelle Wertesysteme; Instrumente zur Sprachstandserhebung, zB (Bogen zur Erfassung der Sprachkompetenz von Kindern mit Deutsch als Zweitsprache) BESK (DaZ) KOMPAKT; Sprachkonzepte, pädagogische Impulse, Beobachtung; Spielbereiche, Kinderliteratur: inhaltliche sowie sprachliche Aspekte, dialogische Bilderbuchbetrachtung, Lernspiele, Sprechanlässe
+8. Semester (Kompetenzmodul 8):
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können
+im Bereich „Kommunikation und Sprache/Didaktik“
+- – pädagogische Feinfühligkeit für sprach- und kultursensibles Handeln nützen,
+- – Aspekte der sprachlichen Vielfalt reflektieren,
+- – die Bedeutung der Bildungskooperation im Zusammenhang mit Sprachentwicklung und Sprachförderung argumentieren,
+- – die Ressource der Erstsprachen für den Erwerb einer weiteren Sprache argumentieren,
+- – Methoden zur Förderung von rezeptiven und produktiven Sprachkompetenzen diskutieren,
+- – verschiedene Disziplinen beschreiben und die eigene Zuständigkeit gegenüber anderen Fachbereichen abgrenzen.
+im Bereich „Kommunikation und Sprache/Praxis“
+- – Spiel- und Bildungsmittel zur Anregung der Sprache gezielt einsetzen,
+- – logische Denkprozesse im Freispiel und Alltagssituation durch Sprache aktivieren,
+- – Kinder im Alltag sprachsensibel begleiten und Sprachanlässe anregen,
+- – mehrsprachige Kinder in Orientierung auf einen gelingenden Schuleintritt in der Sprache des Bildungssystems unterstützen.
+**Lehrstoff:**
+Bereich „Kommunikation und Sprache/Didaktik“
+Sensitive Responsivität als förderliche Rahmenbedingung für den (Zweit-) Spracherwerb sprachliche Vielfalt als Chance, Kinder mit Fluchterfahrung, eigene Haltung; Kooperation mit mehrsprachigen Eltern bzw. Erziehungsberechtigten, Erstsprache als Basis für den Zweitspracherwerb; Methoden zur Sprachförderung, Codierungsformen von Bildungsmitteln (vom Gegenständlichen zum Abstrakten), rezeptive und produktive Sprachkompetenz; Expertinnen und Experten aus anderen Fachbereichen, Beratung
+Bereich „Kommunikation und Sprache/Praxis“
+Bildungs- und Spielmittel, mehrsprachige Lieder, rhythmische Sprachspiele; Denkprozesse, Freispiel, Alltagssituationen, logische Abfolge; sprachanregendes Klima, alltagsintegrierte sprachliche Bildung, Literacy; Sprachkompetenzen, Schuleingangsphase, pädagogische Impulse
+V. Jahrgang (Kompetenzmodul 9):
+9. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können
+im Bereich „Entwicklungs- und Bildungsprozesse/Inklusive Pädagogik“
+- – biologische, kognitive und soziale Ursachen sowie zentrale Indikatoren einer Sprachentwicklungsstörung nennen,
+- – Sprachfördermaßnahmen bei individuellen Auffälligkeiten bei Bedarf in Kooperation mit Expertinnen und Experten und Eltern bzw. Erziehungsberechtigten entwickeln und adäquate Maßnahmen ableiten,
+- – interkulturelle Sprachspiele im pädagogischen Alltag adäquat einsetzen bzw. selbst entwickeln,
+- – Auffälligkeiten in der Sprachentwicklung erkennen und adäquate Maßnahmen für das pädagogische Handlungsfeld ableiten.
+im Bereich „Kommunikation und Sprache/Praxis“
+- – Bildungsangebote insbesondere zur Entwicklung der Sprachkompetenz im Rahmen der Bildungskooperation mit der Schule auswählen,
+- – Ergebnisse der Spracheinschätzung auswerten, als Grundlage für die Planung auf Gruppen- und individueller Ebene heranziehen und auf dieser Grundlage entsprechende Maßnahmen ableiten,
+- – Hospitationen an Volksschulen hinsichtlich der sprachlichen Bildung reflektieren,
+- – Möglichkeiten der Kommunikation zu Ergebnissen der Sprachstandfeststellung im Rahmen der Bildungskooperation reflektieren.
+Lehrstoff:
+Bereich „Entwicklungs- und Bildungsprozesse/Inklusive Pädagogik“
+Merkmale und Ursachen von Sprachentwicklungsstörungen (Bereiche Grammatik und Wortschatz), Spracherwerbstheorien; Sprachfördermaßnahmen, Bildungskooperation; interkulturelle Materialien, Spiel- und Bildungsmittel; Auffälligkeiten in der Sprech- bzw. Sprachentwicklung, Meilensteine der Sprachentwicklung, interdisziplinäre Kooperation, Beobachtung
+Bereich „Kommunikation und Sprache/Praxis“
+Transition, Kooperation mit Schule, Angebote am Übergang, Literacy; Spracheinschätzung, Interpretation, Bildungsangebote für die individuelle Ebene und auf der Gruppenebene; Beratung, Entwicklungsgespräche, Bildungskooperation mit Eltern bzw. Erziehungsberechtigten und der Schule, Übergangsbrief bzw. Übergangsblatt, Übergangsportfolio
+10. Semester:
+**Bildungs- und Lehraufgabe:**
+Die Schülerinnen und Schüler können
+im Bereich „Kommunikation und Sprache/Didaktik“
+- – Sprachprojekte vergleichen,
+- – Modelle des begleitenden Übergangs von der elementaren Bildungseinrichtung in die Schule insbesondere zur sprachlichen Bildung beschreiben,
+- – Codierungsformen von gegenständlichen bis hin zu abstrakten Spiel- und Bildungsmitteln zur sprachlichen Bildung unterscheiden und deren Einsatz für Spiel- und Lernprozesse reflektieren,
+- – Software/Apps zur Unterstützung der sprachlichen Bildung und Förderung für den Einsatz im Bildungsgeschehen evaluieren.
+im Bereich „Hören und Erfassen/Rhythmisch-musikalische Erziehung, Musikerziehung/Stimmbildung“
+- – förderliche Faktoren für Sprache und Sprechen und ihr Zusammenwirken beschreiben,
+- – Rhythmikeinheiten zur Sprachbildung entwickeln,
+- – Lieder hinsichtlich Stereotypen und Diskriminierung bewerten,
+- – das Potential für die Förderung der phonologischen Entwicklung und Bewusstheit beschreiben und zielgerichtet einsetzen.
+**Lehrstoff:**
+Bereich „Kommunikation und Sprache/Didaktik“
+Sprachprojekte, Fachliteratur; Modelle am Übergang, Bildungskooperation, Transition; Codierungsformen: Gegenständliche, modellhafte, abbildhafte, symbolische Bildungsmittel; Software/Apps, digitale Bilderbücher, digitale Spiele
+Bereich „Hören und Erfassen/Rhythmisch-musikalische Erziehung, Musikerziehung/Stimmbildung“
+Unterschiedliche Entwicklungsbereiche, Ganzheitlichkeit, holistische Zugangsweise; Planung von Stundenbildern, prosodische Elemente; Beobachtung, Planung und Durchführung sprachfördernder rhythmischer Sequenzen und Rhythmikeinheiten; mehrsprachige Lieder, Musikrichtungen, Weltmusik, Instrumente; Sprüche, Reime, phonologische Bewusstheit
+**4.4 DIDAKTIK**
 I. Jahrgang:
 1. und 2. Semester:
 **Bildungs- und Lehraufgabe:**
@@ -2723,7 +2998,7 @@ im Bereich „Lernen“
 im Bereich „Basistechniken wissenschaftlichen Arbeitens“
 - – Fachinhalte verstehen und wiedergeben.
 im Bereich „Organisation von Entwicklungs- und Bildungsprozessen“
-- – Bedingungen einer dynamischen Umgebung für die Entwicklung von Kompetenzen für das 0 bis 3 jährige Kind erklären,
+- – Bedingungen einer dynamischen Umgebung für die Entwicklung von Kompetenzen für das unter 1 bis 3-jährige Kind erklären,
 - – die Organisation elementarer Bildungseinrichtungen in Österreich erklären.
 im Bereich „Intervention“
 - – Bedeutung von Beobachtung für Bildungsprozesse erkennen und erklären.
@@ -2739,11 +3014,11 @@ Frühkindliche Lernprozesse
 Bereich „Basistechniken wissenschaftlichen Arbeitens“:
 Fachliteratur
 Bereich „Organisation von Entwicklungs- und Bildungsprozessen“:
-Dynamische Umgebung unter besonderer Berücksichtigung des 0 bis 3 jährigen Kindes, Organisation elementarer Bildungseinrichtungen in Österreich
+Dynamische Umgebung unter besonderer Berücksichtigung des unter 1 bis 3-jährigen Kindes, Organisation elementarer Bildungseinrichtungen in Österreich
 Bereich „Intervention“:
 Methoden der Beobachtung, Bedeutung, systematische Beobachtung
 II. Jahrgang:
-3. Semester (Kompetenzmodul ):
+3. Semester (Kompetenzmodul 3):
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
 im Bereich „Orientierung an Werten und Normen“
@@ -2752,14 +3027,14 @@ im Bereich „Kommunikation und Sprache“
 - – das Kompetenzmodell erklären.
 im Bereich „Lernen“
 - – Lernformen der frühen Kindheit darstellen,
-- – das Spiel und seine Bedeutung als Lernform für das 0-6 jährige Kind erklären,
-- – Bedingungs- und Entscheidungsfelder für Bildungsprozesse für das 0-6 jährige Kind beschreiben,
+- – das Spiel und seine Bedeutung als Lernform für das unter 1 bis 6-jährige Kind erklären,
+- – Bedingungs- und Entscheidungsfelder für Bildungsprozesse für das unter 1 bis 6-jährige Kind beschreiben,
 - – Bildungsangebote didaktisch aufbauen.
 im Bereich „Basistechniken wissenschaftlichen Arbeitens“
 - – aktuelle Fachliteratur nennen.
 **Lehrstoff:**
 Bereich „Orientierung an Werten und Normen“:
-Prinzipien für Bildungsprozesse in elementaren Bildungseinrichtungen insbesondere für die Bedürfnislage des 0 bis 3 jährigen Kindes
+Prinzipien für Bildungsprozesse in elementaren Bildungseinrichtungen insbesondere für die Bedürfnislage des unter 1 bis 3-jährigen Kindes
 Bereich „Kommunikation und Sprache“:
 Kompetenz und Kompetenzmodell
 Bereich „Lernen“:
@@ -2773,7 +3048,7 @@ im Bereich „Orientierung an Werten und Normen“
 - – Förderung von kreativen Prozessen in unterschiedlichen Zusammenhängen beschreiben.
 im Bereich „Lernen“
 - – Bedeutung der Sozialform für unterschiedliche Bildungsangebote erklären,
-- – Sozialformen für die Gestaltung von Lernprozessen für das 0 bis 3 jährige Kind begründen.
+- – Sozialformen für die Gestaltung von Lernprozessen für das unter 1 bis 3-jährige Kind begründen.
 im Bereich „Organisation von Entwicklungs- und Bildungsprozessen“
 - – sich mit Konzepten für Bildungsprozesse auseinandersetzen,
 - – Entwicklungs- und Bildungsprozesse im Alltag argumentieren.
@@ -2793,27 +3068,25 @@ III. Jahrgang:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
 im Bereich „Lernen“
-- – die Bedeutung von kreativen Ausdrucksformen des Kindes für die Kompetenzentwicklung reflektieren,
-- – Mehrsprachigkeit unter besonderer Berücksichtigung des Zweitspracherwerbs argumentieren.
+- – die Bedeutung von kreativen Ausdrucksformen des Kindes für die Kompetenzentwicklung reflektieren.
 im Bereich „Basistechniken wissenschaftlichen Arbeitens“
 - – aktuelle Fachinhalte sinnerfassend wiedergeben.
 im Bereich „Organisation von Entwicklungs- und Bildungsprozessen“
-- – Bildungsbereiche für das 0 bis 6 jährige Kind erläutern,
+- – Bildungsbereiche für das unter 1 bis 6-jährige Kind erläutern,
 - – Modelle zur ganzheitlichen Förderung von Kompetenzen in unterschiedlichen Bildungsbereichen entwickeln.
 **Lehrstoff:**
 Bereich „Lernen“:
-Ausdrucksformen des Kindes in den Bereichen Bewegung, Musik, Grafik, Kommunikation, Erst- und Zweitspracherwerb, Mehrsprachigkeit
-Bereich „Basistechniken wissenschaftlichen Arbeitens“:
-Fachliteratur zum 0 bis 6 jährigen Kind
+Ausdrucksformen des Kindes in den Bereichen Bewegung, Musik, Grafik, Kommunikation Bereich „Basistechniken wissenschaftlichen Arbeitens“:
+Fachliteratur zum unter 1 bis 6-jährigen Kind
 Bereich „Organisation von Entwicklungs- und Bildungsprozessen“:
 Bildungsbereiche, Bildungsplan, Kompetenzen, Entwicklungsziele
 6. Semester (Kompetenzmodul 6):
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
 im Bereich „Orientierung an Werten und Normen“
-- – die geschichtliche Entwicklung des Kindergartens zu einer elementaren Bildungseinrichtung für das 0 bis 6 jährige Kind reflektieren.
+- – die geschichtliche Entwicklung des Kindergartens zu einer elementaren Bildungseinrichtung für das unter 1 bis 6-jährige Kind reflektieren.
 im Bereich „Lernen“
-- – Handlungskonzepte für das 0 bis 3 jährige Kind vergleichen.
+- – Handlungskonzepte für das unter 1 bis 3-jährige Kind vergleichen.
 im Bereich „Basistechniken wissenschaftlichen Arbeitens“
 - – Fachtexte exzerpieren.
 im Bereich „Organisation von Entwicklungs- und Bildungsprozessen“
@@ -2825,11 +3098,11 @@ im Bereich „Intervention“
 Bereich „Orientierung an Werten und Normen“:
 Geschichtliche Entwicklung, gesellschaftliche Einflüsse
 Bereich „Lernen“:
-Handlungskonzepte der Früherziehung, Bildungsprozesse, Pflege, Räume, Ausstattung, Rolle der Pädagogin und des Pädagogen bei der Begleitung des 0 bis 3 jährigen Kindes
+Handlungskonzepte der Früherziehung, Bildungsprozesse, Pflege, Räume, Ausstattung, Rolle der Pädagogin und des Pädagogen bei der Begleitung des unter 1 bis 3-jährigen Kindes
 Bereich „Basistechniken wissenschaftlichen Arbeitens“:
 Fachliteratur
 Bereich „Organisation von Entwicklungs- und Bildungsprozessen“:
-Emotionale Kompetenz, konstruktive Konfliktbewältigung, besondere Beachtung des 0 bis 3 jährigen Kindes
+Emotionale Kompetenz, konstruktive Konfliktbewältigung, besondere Beachtung des unter 1 bis 3-jährigen Kindes
 Bereich „Intervention“:
 Beobachtung, Dokumentationsformen für Entwicklungs- und Lernprozesse, Gruppendynamik, Portfolio, Lerngeschichte, Logbuch, Verfahren zur Entwicklungseinschätzung
 IV. Jahrgang:
@@ -2842,7 +3115,7 @@ im Bereich „Orientierung an Werten und Normen“
 im Bereich „Lernen“
 - – Kompetenzentwicklung der Kinder im letzten Jahr vor dem Schuleintritt in unterschiedlichen Bildungsbereichen unterstützen und analysieren.
 im Bereich „Basistechniken wissenschaftlichen Arbeitens“
-- – sich mit Fachliteratur kritisch auseinander setzen.
+- – sich mit Fachliteratur kritisch auseinandersetzen.
 im Bereich „Organisation von Entwicklungs- und Bildungsprozessen“
 - – Planungsformen entwickeln,
 - – Eingewöhnung in elementaren Bildungseinrichtungen reflektieren.
@@ -2858,7 +3131,7 @@ Vergleichende Analyse von Fachliteratur
 Bereich „Basistechniken wissenschaftlichen Arbeitens“:
 Fachliteratur
 Bereich „Organisation von Entwicklungs- und Bildungsprozessen“:
-Formen von Planung, Projekte, Eingewöhnung, Übergangsobjekt, Bildungspartnerschaft. hinsichtlich des 0 bis 3 jährigen Kindes
+Formen von Planung, Projekte, Eingewöhnung, Übergangsobjekt, Bildungskooperation. hinsichtlich des unter 1 bis 3-jährigen Kindes
 Bereich „Intervention“:
 Einschätzung von Entwicklung.
 8. Semester (Kompetenzmodul 8):
@@ -2866,29 +3139,26 @@ Einschätzung von Entwicklung.
 Die Schülerinnen und Schüler können
 im Bereich „Selbstmanagement und berufliche Sozialisation“
 - – das Rollenverständnis analysieren und weiterentwickeln,
-- – professionelles Handeln in der Begleitung speziell für das 0 bis 3 jährige Kind beschreiben.
+- – professionelles Handeln in der Begleitung speziell für das unter 1 bis 3-jährige Kind beschreiben.
 im Bereich „Kommunikation und Sprache“
 - – Fachbegriffe der elementaren Bildung anhand von Beispielen erklären.
 im Bereich „Lernen“
-- – die Entwicklung lernmethodischer Kompetenzen erklären,
-- – Instrumente zur Einschätzung der Sprachentwicklung vergleichen,
-- – Maßnahmen zur Sprachförderung auf Grundlage systematischer Einschätzung entwickeln.
-im Bereich „Diversity“
-- – Herausforderungen der Diversität im Kontext der elementaren Bildung reflektieren,
-- – interkulturelle Konzepte in der elementaren Bildung reflektieren.
+- – die Entwicklung lernmethodischer Kompetenzen erklären.
+– im Bereich „Diversity“
+- – Herausforderungen der Diversität im Kontext der elementaren Bildung reflektieren.
 im Bereich „Intervention“
-- – Bedeutung der Bildungspartnerschaft argumentieren.
+- – Bedeutung der Bildungskooperation argumentieren.
 **Lehrstoff:**
 Bereich „Selbstmanagement und berufliche Sozialisation“:
 Rolle und Kompetenzen der Pädagogin und des Pädagogen, Qualitätskriterien professionellen Handelns
 Bereich „Kommunikation und Sprache“:
 Begriffe der elementaren Bildung
 Bereich „Lernen“:
-Lernmethodischer Ansatz, Einschätzung und Förderung der Sprachentwicklung unter besonderer Berücksichtigung des Zweitspracherwerbs, Bildungsorte außerhalb elementarer Bildungseinrichtungen
+Lernmethodischer Ansatz, Bildungsorte außerhalb elementarer Bildungseinrichtungen
 Bereich „Diversity“:
-Gender und geschlechterrelevante Aspekte, interkulturelle Konzepte unter Einbeziehung von Bildungspartnerschaft
+Gender und geschlechterrelevante Aspekte
 Bereich „Intervention“:
-Bildungspartnerschaft in elementaren Bildungseinrichtungen
+Bildungskooperation in elementaren Bildungseinrichtungen
 V. Jahrgang (Kompetenzmodul 9):
 9. Semester:
 **Bildungs- und Lehraufgabe:**
@@ -2949,7 +3219,7 @@ II. Jahrgang: 1 einstündige Schularbeit im 3. Semester, 1 einstündige Schularb
 III. Jahrgang: 1 zweistündige Schularbeit im 5. Semester, 1 zweistündige Schularbeit im 6. Semester,
 IV. Jahrgang: 1 zweistündige Schularbeit im 7. Semester, 1 zweistündige Schularbeit im 8. Semester,
 V. Jahrgang: 1 zwei- oder dreistündige Schularbeit im 9. Semester (andere Dauer als im 10. Semester), 1 zwei- oder dreistündige Schularbeit im 10. Semester (andere Dauer als im 9. Semester).
-**4.4 PRAXIS**
+**4.5 PRAXIS**
 I. Jahrgang:
 1. und 2. Semester:
 **Bildungs- und Lehraufgabe:**
@@ -2962,7 +3232,7 @@ im Bereich „Kommunikation und Sprache“
 - – die Standardsprache gebrauchen,
 - – Gespräche mitgestalten.
 im Bereich „Organisation von Entwicklungs- und Bildungsprozessen“
-- – Spiel- und Lernprozesse hospitieren und kindorientiert begleiten,
+- – Spiel- und Lernprozesse hospitieren und Kind orientiert begleiten,
 - – Bildungsprozesse beobachten und beschreiben.
 **Lehrstoff:**
 Bereich „Orientierung an Werten und Normen“:
@@ -2970,7 +3240,7 @@ Persönlichkeit des Kindes, Individualität, wertschätzender Umgang
 Bereich „Selbstmanagement und berufliche Sozialisation“:
 Beziehungsaufbau zum Kind, bewusste Selbstwahrnehmung, Nähe und Distanz, Ko-Konstruktion
 Bereich „Kommunikation und Sprache“:
-Standardsprache, Rolle der Praktikantin und des Praktikanten,
+Standardsprache, Rolle der Praktikantin und des Praktikanten
 Bereich „Organisation von Entwicklungs- und Bildungsprozessen“:
 Spiel- und Lernprozesse, Mitwirken im pädagogischen Alltag, Freispiel
 II. Jahrgang:
@@ -2987,7 +3257,7 @@ im Bereich „Lernen“
 - – Situation der elementaren Bildungseinrichtung erheben.
 **Lehrstoff:**
 Bereich „Selbstmanagement und berufliche Sozialisation“:
-Vorbildwirkung, Reflexion von Kontakten und Beziehungen, Bedürfnisse des 0 bis 3 jährigen Kindes, Alltag, Selbst- und Fremdwahrnehmung
+Vorbildwirkung, Reflexion von Kontakten und Beziehungen, Bedürfnisse des unter 1 bis 3-jährigen Kindes, Alltag, Selbst- und Fremdwahrnehmung
 Bereich „Kommunikation und Sprache“:
 Reflexion des Sprachgebrauchs, Kommunikation mit Erwachsenen und Kindern
 Bereich „Lernen“:
@@ -3047,9 +3317,9 @@ Beobachtung und Dokumentation
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
 im Bereich „Selbstmanagement und berufliche Sozialisation“
-- – die speziellen Bedürfnisse des 0 bis 3 jährigen Kindes benennen können.
+- – die speziellen Bedürfnisse des unter 1 bis 3-jährigen Kindes benennen können.
 im Bereich „Kommunikation und Sprache“
-- – Sprachkompetenz des 0 bis 6 jährigen Kindes fördern.
+- – Sprachkompetenz des unter 1 bis 6-jährigen Kindes fördern.
 im Bereich „Lernen“
 - – Strategien im Umgang mit konstruktiver Konfliktbewältigung erproben.
 im Bereich „Organisation von Entwicklungs- und Bildungsprozessen“
@@ -3060,7 +3330,7 @@ im Bereich „Intervention“
 - – gruppendynamische Prozesse reflektieren.
 **Lehrstoff:**
 Bereich „Selbstmanagement und berufliche Sozialisation“
-Bedürfnisse des 0 bis 3 jährigen Kindes
+Bedürfnisse des unter 1 bis 3-jährigen Kindes
 Bereich „Kommunikation und Sprache“:
 Sprachförderung im Bildungsgeschehen einschließlich Alltag, Fachsprache
 Bereich „Lernen“:
@@ -3076,7 +3346,7 @@ Die Schülerinnen und Schüler können
 im Bereich „Selbstmanagement und berufliche Sozialisation“
 - – Sequenzen des Bildungsgeschehens gestalten,
 - – Spiel- und Lernprozesse im Freispiel reflektieren,
-- – die Bedeutung des Freispiels speziell für das 0 bis 3 jährige Kind beschreiben.
+- – die Bedeutung des Freispiels speziell für das unter 1 bis 3-jährige Kind beschreiben.
 im Bereich „Lernen“
 - – Bildungsprozesse zur Förderung von Kompetenzen in Orientierung auf den Schuleintritt unterstützen und gestalten.
 im Bereich „Organisation von Entwicklungs- und Bildungsprozessen“
@@ -3101,7 +3371,7 @@ im Bereich „Diversity“
 - – pädagogisches Verhalten hinsichtlich geschlechtergerechter Bildung reflektieren.
 im Bereich „Organisation von Entwicklungs- und Bildungsprozessen“
 - – Entscheidungs- und Handlungsfreiräume für Kinder benennen,
-- – Formen der Bildungspartnerschaft im Team planen und durchführen,
+- – Formen der Bildungskooperation im Team planen und durchführen,
 - – pädagogisches Handeln theoriegeleitet reflektieren.
 im Bereich „Intervention“
 - – Entwicklungsbereiche einschätzen und Interventionen ableiten.
@@ -3113,9 +3383,9 @@ Lernmethodische Kompetenzen, Metakompetenz
 Bereich „Diversity“:
 Pädagogische Haltung zu Interkulturalität, interkulturelle Medien und Materialien, kulturelle Vielfalt als Chance, geschlechtergerechtes Handeln, Raumgestaltung
 Bereich „Organisation von Entwicklungs- und Bildungsprozessen“:
-Pädagogische Handlungskonzepte, Bildungspartnerschaft, Partizipation, Begleitung von Konflikten
+Pädagogische Handlungskonzepte, Bildungskooperation, Partizipation, Begleitung von Konflikten
 Bereich „Intervention“:
-Einschätzung von Entwicklung, Entwicklungsbereiche, Ausdrucksformen des 0 bis 3 jährigen Kindes, pädagogisches Handeln
+Einschätzung von Entwicklung, Entwicklungsbereiche, Ausdrucksformen des unter 1 bis 3-jährigen Kindes, pädagogisches Handeln
 V. Jahrgang (Kompetenzmodul 9):
 9. Semester:
 **Bildungs- und Lehraufgabe:**
@@ -3131,7 +3401,7 @@ im Bereich „Diversity“
 - – Entwicklungsbereiche systematisch einschätzen und entsprechende Fördermaßnahmen reflektieren.
 im Bereich „Intervention“
 - – Entwicklungs- und Bildungsprozesse nach inklusiven Gesichtspunkten gestalten,
-- – Formen der Bildungspartnerschaft umsetzen.
+- – Formen der Bildungskooperation umsetzen.
 **Lehrstoff:**
 Bereich „Selbstmanagement und berufliche Sozialisation“:
 - – Gruppenleitung im Team, Bildungsgeschehen, Theorie-Praxis-Transfer
@@ -3142,7 +3412,7 @@ Modelle der Transitionsgestaltung in der Schuleingangsphase, Formen der institut
 Bereich „Diversity“:
 Kindliche Lebenswelten, Lernbereiche, Einschätzen des Entwicklungsstands, individuelle Förderung
 Bereich „Intervention“:
-Förderkonzepte einschließlich Begabungs- und Begabtenförderung, Bildungspartnerschaft
+Förderkonzepte einschließlich Begabungs- und Begabtenförderung, Bildungskooperation
 10. Semester:
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
@@ -3153,7 +3423,7 @@ im Bereich „Selbstmanagement und berufliche Sozialisation“
 im Bereich „Kooperation, Sozial- und Projektmanagement“
 - – Rolle der Gruppenleitung als Teil des Teams reflektieren.
 im Bereich „Organisation von Entwicklungs- und Bildungsprozessen“
-- – Maßnahmen zur Qualitätssicherung und –entwicklung benennen,
+- – Maßnahmen zur Qualitätssicherung und -entwicklung benennen,
 - – Öffentlichkeitsarbeit mitgestalten.
 **Lehrstoff:**
 Bereich „Orientierung an Werten und Normen“:
@@ -3161,12 +3431,12 @@ Werte, Wertepluralismus, Normen, Einstellungen und Haltungen
 Bereich „Selbstmanagement und berufliche Sozialisation“:
 Pädagogische Orientierung, Bild vom Kind, Rollenverständnis, Verständnis von Bildung, Prinzipien, Bildungsinhalte
 Bereich „Kooperation, Sozial- und Projektmanagement“:
-Gruppenleitung, verschiedene Funktionen und Rollen im Team.
+Gruppenleitung, verschiedene Funktionen und Rollen im Team
 Bereich „Organisation von Entwicklungs- und Bildungsprozessen“:
-Pädagogische Qualität, Qualitätskriterien für das 0 bis 3 jährige Kind, Qualitätssicherung, Qualitätsentwicklung, Öffentlichkeitsarbeit
+Pädagogische Qualität, Qualitätskriterien für das unter 1 bis 3-jährige Kind, Qualitätssicherung, Qualitätsentwicklung, Öffentlichkeitsarbeit
 **Praxiswochen:**
-II. Jahrgang: 1 Praxiswoche in einer elementaren Bildungseinrichtung im 3. oder 4. Semester
-III. Jahrgang: 2 Praxiswochen in einer elementaren Bildungseinrichtung im 5. oder 6. Semester
+II. Jahrgang: 1 Praxiswoche in einer elementaren Bildungseinrichtung im 3. oder 4. Semester.
+III. Jahrgang: 2 Praxiswochen in einer elementaren Bildungseinrichtung im 5. oder 6. Semester.
 IV. Jahrgang: 3 Praxiswochen in einer elementaren Bildungseinrichtung im 7. oder 8. Semester bei „zusätzlicher Ausbildung zur Erzieherin und zum Erzieher an Horten (Zusatzausbildung Hortpädagogik)“ davon 1 Woche in einschlägigen Einrichtungen.
 V. Jahrgang: 2 Praxiswochen in einer elementaren Bildungseinrichtung im 9. oder 10. Semester; bei „zusätzlicher Ausbildung zur Erzieherin und zum Erzieher an Horten (Zusatzausbildung Hortpädagogik)“ davon eine Woche in einschlägigen Einrichtungen.
 Von den insgesamt acht Wochen sind zwei Wochen als Pflichtpraktikum in der unterrichtsfreien Zeit ab dem II. Jahrgang bis vor Beginn des V. Jahrgangs zu absolvieren. Bei zusätzlicher Ausbildung zur Erzieherin und zum Erzieher an Horten (Zusatzausbildung Hortpädagogik) kann davon eine Woche in einschlägigen Einrichtungen verbracht werden. In jedem Fall ist mindestens eine Praxiswoche pro Unterrichtsjahr in einer elementaren Bildungseinrichtung zu absolvieren.
@@ -3175,7 +3445,7 @@ Für den Fall, dass dieses Ferialpraktikum nicht absolviert werden kann, ist unb
 - – den didaktischen Grundsätzen zum Pflichtgegenstand Praxis und
 - – „Praxis in elementaren Bildungseinrichtungen und Hortpraxis“ und „Pflichtpraktikum“,
 - – C. Pflichtpraktikum)
-**4.5 ORGANISATION, MANAGEMENT UND RECHT, WISSENSCHAFTLICHES ARBEITEN**
+**4.6 ORGANISATION, MANAGEMENT UND RECHT, WISSENSCHAFTLICHES ARBEITEN**
 III. Jahrgang:
 5. Semester (Kompetenzmodul 5):
 **Bildungs- und Lehraufgabe:**
@@ -3252,7 +3522,7 @@ im Bereich „Kommunikation und Sprache“
 - – die Kommunikationsaufgaben der Führung anhand eines Modelles veranschaulichen.
 **Lehrstoff:**
 Bereich „Kooperation, Sozial- und Projektmanagement“:
-Kompetenzmodelle, Basis- und Führungskompetenzen, Anforderungsprofil, administrative Abläufe, Aufgabengebiete: Personalplanung und –entwicklung, Informationsmanagement, Qualitätsmanagement, Öffentlichkeitsarbeit, Controlling, Beziehungsmanagement, Unternehmenskultur, Corporate Identity (CI), normative, strategische und operative Steuerungstätigkeiten im integrierten Management
+Kompetenzmodelle, Basis- und Führungskompetenzen, Anforderungsprofil, administrative Abläufe, Aufgabengebiete: Personalplanung und -entwicklung, Informationsmanagement, Qualitätsmanagement, Öffentlichkeitsarbeit, Controlling, Beziehungsmanagement, Unternehmenskultur, Corporate Identity (CI), normative, strategische und operative Steuerungstätigkeiten im integrierten Management
 Bereich „Kommunikation und Sprache“:
 Themenzentrierte Interaktion, Moderation, Informationskultur, -management, Kommunikationsstile, Werte
 10. Semester:
@@ -3326,7 +3596,7 @@ grundlegende grafische und malerische Techniken, Gebrauchsgrafik, elementare Dru
 Bereich „Bild/Produkt verwenden“:
 Bild-Text-Bezug, Bild im Kontext
 Bereich „Selbstkompetenz, Interaktion und Kommunikation“:
-Arbeitsprozess und –ergebnis, Dokumentation, Mappe, Portfolio
+Arbeitsprozess und -ergebnis, Dokumentation, Mappe, Portfolio
 Bereich „Transfer in das pädagogische Berufsfeld“:
 Vermittlung einfacher bildnerischer Techniken und Materialien
 4. Semester (Kompetenzmodul 4):
@@ -3482,7 +3752,7 @@ Die Schülerinnen und Schüler können
 im Bereich „Bild/Produkt erfassen“
 - – unterschiedliche Sichtweisen zur Relativierung eigener Positionen nutzen.
 im Bereich „Bild/Produkt konzipieren bzw. machen“
-- – eigene Arbeiten weiter entwickeln.
+- – eigene Arbeiten weiterentwickeln.
 im Bereich „Bild/Produkt verwenden“
 - – Präsentationsformen entwickeln.
 im Bereich „Selbstkompetenz, Interaktion und Kommunikation“
@@ -3565,7 +3835,7 @@ im Bereich „Transfer in das pädagogische Berufsfeld“
 Bereich „Produkt erfassen“:
 Materialrecherchen, Wahrnehmungsspiele, Produktanalysen, Grundprinzipien der Mechanik, Elektronik und Optik, Spiele, Spielobjekte
 Bereich „Produkt konzipieren bzw. machen“:
-Skizzen, Modelle, Entwürfe, Zeichnungen, keramisches Gebrauchsgut, Schmuck, Klangkörper, Herstellung und Verwendung von Spielzeug und didaktischem Material für das 0 bis 3 jährige Kind, Trödelspiel, Materialkunde, Werkzeugkunde, Verfahren der wesentlichen Werkstoffe wie Papier, Holz, Ton, Metall und Kunststoff
+Skizzen, Modelle, Entwürfe, Zeichnungen, keramisches Gebrauchsgut, Schmuck, Klangkörper, Herstellung und Verwendung von Spielzeug und didaktischem Material für das unter 1 bis 3-jährige Kind, Trödelspiel, Materialkunde, Werkzeugkunde, Verfahren der wesentlichen Werkstoffe wie Papier, Holz, Ton, Metall und Kunststoff
 Bereich „Produkt verwenden“:
 Zweckentfremden, Umfunktionieren, Wühlkiste, Experiment, spielerisches Arbeiten, Materialaufbewahrung, Aufbewahrungsstrukturen, Materialsammlungen, Werkzeugsammlungen, Logistik
 Bereich „Interaktion und Kommunikation“:
@@ -3593,7 +3863,7 @@ Skizzen, Entwürfe, Pläne, Risse, Modelle, Puppenhäuser, Schuhschachtelräume,
 Bereich „Selbstkompetenz, Interaktion und Kommunikation“:
 Präsentation von Arbeitsergebnissen
 Bereich „Transfer in das pädagogische Berufsfeld“:
-Gestaltung von Spielobjekten und Arbeitsräumen im pädagogischen Berufsfeld, Einrichtung, Raumstrukturierungen, Spielplatzgestaltung, Rauminterventionen für das 0 bis 6 jährige Kind
+Gestaltung von Spielobjekten und Arbeitsräumen im pädagogischen Berufsfeld, Einrichtung, Raumstrukturierungen, Spielplatzgestaltung, Rauminterventionen für das unter 1 bis 6-jährige Kind
 6. Semester (Kompetenzmodul 6):
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
@@ -3848,7 +4118,7 @@ Materialorganisation, Arbeitsplatzgestaltung, Zeitplan
 Bereich „Selbstkompetenz, Interaktion und Kommunikation“:
 Plakat, visuelle Medien
 Bereich „Transfer in das pädagogische Berufsfeld“:
-Ökologische und ökonomische Nachhaltigkeit, besondere Beachtung des 0 bis 3 jährigen Kindes
+Ökologische und ökonomische Nachhaltigkeit, besondere Beachtung des unter 1 bis 3-jährigen Kindes
 8. Semester (Kompetenzmodul 8):
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
@@ -3977,7 +4247,7 @@ im Bereich „Transfer in das pädagogische Berufsfeld“
 Bereich „Vokales und instrumentales Musizieren“:
 Vokales Musizieren mit gesteigerten Anforderungen, Stimmbildung und Atemtechnik, ein- und mehrstimmige Chorliteratur, Kinderliedrepertoire, Blattsingen im Oktavraum, Hauptstufenkadenz, Grundprinzipien der Improvisation
 „Stimmbildung und Sprechtechnik“:
-Praktische Übungen für das technisch richtiges Singen und Sprechen, Atemtechnik, Einregister, Registerwechsel, Resonanz, Intonation, Artikulation, Stimmeinsatz, Stimmumfangstraining, Indifferenzlage, Stimmphysiologie, Stimmimprovisationen, einfache Lieder und Melodien, Sprachspiele, Texte
+Praktische Übungen für das technisch richtige Singen und Sprechen, Atemtechnik, Einregister, Registerwechsel, Resonanz, Intonation, Artikulation, Stimmeinsatz, Stimmumfangstraining, Indifferenzlage, Stimmphysiologie, Stimmimprovisationen, einfache Lieder und Melodien, Sprachspiele, Texte
 Bereich „Bewegen und Darstellen“:
 Körperinstrumente, einfache Tanzformen
 „Stimmbildung und Sprechtechnik“:
@@ -4135,7 +4405,7 @@ im Bereich „Hören und Erfassen“
 - – die Bedeutung Österreichs im historischen und im aktuellen Musikleben erkennen.
 im Bereich „Transfer in das pädagogische Berufsfeld“
 - – Kriterien der Kinderstimmbildung anwenden,
-- – musikalische Angebote unter Berücksichtigung entwicklungspsychologischer und – physiologischer Gegebenheiten gestalten und reflektieren,
+- – musikalische Angebote unter Berücksichtigung entwicklungspsychologischer und physiologischer Gegebenheiten gestalten und reflektieren,
 - – musikalische Projekte selbstständig planen und durchführen.
 **Lehrstoff:**
 Bereich „Vokales und instrumentales Musizieren“:
@@ -4149,7 +4419,6 @@ V. Jahrgang (Kompetenzmodul 9):
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
 im Bereich „Vokales und instrumentales Musizieren“
-- – die Kriterien der Stimmbildung eigenständig anwenden und ihre Sing- und Sprechstimme gestaltend einsetzen,
 - – ein erweitertes Vokalrepertoire unterschiedlicher Musikrichtungen und Kulturen stilgerecht und textsicher singen, spielen und begleiten.
 im Bereich „Hören und Erfassen“
 - – Musik verschiedener Genres in einen stilkundlichen und musikgeschichtlichen Kontext setzen.
@@ -4157,7 +4426,7 @@ im Bereich „Selbstkompetenz, Interaktion und Kommunikation“
 - – Ideen miteinander entwickeln und auf die Ideen anderer eingehen,
 - – musikalische Inhalte angemessen präsentieren.
 im Bereich „Transfer in das pädagogische Berufsfeld“
-- – Kriterien der Kinderstimmbildung eigenständig umsetzen,
+- –
 - – Feste und Feiern planen und durchführen,
 - – gruppendynamische Abläufe mit musikalischen Mitteln steuern.
 **Lehrstoff:**
@@ -4586,7 +4855,7 @@ Gehörbildung, technische Hinweise zur Intonation
 Bereich „Selbstkompetenz, Interaktion und Kommunikation“:
 Zielführendes Üben, Anleitung zur Selbstwahrnehmung
 im Bereich „Transfer in das pädagogische Berufsfeld“
-Rhythmische und melodische Improvisationsübungen, vorgegebene und selbst gestaltete Liedvorspiele, Signale, Bewegungsbegleitungen im 3-5Tonraum
+Rhythmische und melodische Improvisationsübungen, vorgegebene und selbst gestaltete Liedvorspiele, Signale, Bewegungsbegleitungen im 3-5 Tonraum
 6. Semester (Kompetenzmodul 6):
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
@@ -4631,10 +4900,10 @@ im Bereich „Selbstkompetenz, Interaktion und Kommunikation“
 - – Einsätze geben und eine Gruppe leiten,
 - – Nutzung von unterschiedlichen Medien reflektieren.
 im Bereich „Transfer in das pädagogische Berufsfeld“
-- – Lieder und Stücke didaktisch für das Bildungseschehen aufbereiten.
+- – Lieder und Stücke didaktisch für das Bildungsgeschehen aufbereiten.
 **Lehrstoff:**
 Bereich „Vokales und instrumentales Musizieren“:
-Einsatz von C- und F-Blockflöten, ein- und mehrstimmiges Musizieren, Einsatz des Orff- Instrumentarium, Spielstücke, Gestaltung von Vor-, Zwischen- und Nachspielen, Blattspielübungen, Rhythmusübungen, rhythmische und melodische Improvisationsspiele auch unter Einbeziehung, moderner Spieltechniken
+Einsatz von C- und F-Blockflöten, ein- und mehrstimmiges Musizieren, Einsatz des OrffInstrumentarium, Spielstücke, Gestaltung von Vor-, Zwischen- und Nachspielen, Blattspielübungen, Rhythmusübungen, rhythmische und melodische Improvisationsspiele auch unter Einbeziehung, moderner Spieltechniken
 Bereich „Bewegen und Darstellen“:
 Bewegungsbegleitung in Verbindung zu Rhythmisch-musikalischer Erziehung, Notationsformen
 Bereich „Hören und Erfassen“:
@@ -4716,9 +4985,9 @@ Musik und Bewegung, Kindertänze und Kreisspiellieder
 Bereich „Hören und Erfassen“:
 Hör- und Spielbeispiele aus verschiedenen Epochen, Rondoform, Liedformen, Zusammenhang zwischen Haltung und Intonation, Intonationsübungen
 Bereich „Selbstkompetenz, Interaktion und Kommunikation“:
-Fehleranalyse und –bereinigung, respektvolles Zuhören und konstruktive Kritik
+Fehleranalyse und -bereinigung, respektvolles Zuhören und konstruktive Kritik
 Bereich „Transfer in das pädagogische Berufsfeld“:
-Lieder und Tänze aus unterschiedlichen Kulturen, Kinderlieder im Oktavraum unter Berücksichtigung des kindlichen Stimmapparats, Aufbau eines Lied- und Literaturrepertoires für das pädagogische Berufsfeld.
+Lieder und Tänze aus unterschiedlichen Kulturen, Kinderlieder im Oktavraum unter Berücksichtigung des kindlichen Stimmapparats, Aufbau eines Lied- und Literaturrepertoires für das pädagogische Berufsfeld
 IV. Jahrgang:
 7. Semester (Kompetenzmodul 7):
 **Bildungs- und Lehraufgabe:**
@@ -4738,13 +5007,13 @@ im Bereich „Transfer in das pädagogische Berufsfeld“
 Bereich „Vokales und instrumentales Musizieren“:
 Tonleitern und Akkordzerlegungen in ausgewählten Tonarten, Tonübungen mit unterschiedlicher Dynamik, Vor- und Nachspiele, Einsatz des Orff-Instrumentariums, unterschiedliche Artikulationsarten
 Bereich „Bewegen und Darstellen“:
-Bewegungsbegleitung in Verbindung zu Rhythmisch-musikalischer Erziehung, Notationsformen.
+Bewegungsbegleitung in Verbindung zu Rhythmisch-musikalischer Erziehung, Notationsformen
 Bereich „Hören und Erfassen“:
 Erwerb eines stilistisch vielfältigen Repertoires, Grundbegriffe der Ornamentik
 Bereich „Selbstkompetenz, Interaktion und Kommunikation“:
 Übungen zur Ensembleleitung, kritischer Umgang mit Informationen, Recherchearbeit, Aufnahmetechniken, Playbacks
 Bereich „Transfer in das pädagogische Berufsfeld“:
-Liedgestaltung und Liedeinführung, Auswahlkriterien für ein kind- und situationsgerechtes Lied- und Literaturrepertoire, Weiterführung einer Lied- und Literatursammlung.
+Liedgestaltung und Liedeinführung, Auswahlkriterien für ein kind- und situationsgerechtes Lied- und Literaturrepertoire, Weiterführung einer Lied- und Literatursammlung
 8. Semester (Kompetenzmodul 8):
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
@@ -4898,13 +5167,13 @@ im Bereich „Transfer in das pädagogische Berufsfeld“
 - – Vor-, Zwischen- und Nachspiele gestalten.
 **Lehrstoff:**
 Bereich „Vokales und instrumentales Musizieren“:
-Grundlegende Technik (Haltung, Lagenwechsel, Vibrato), Bogenführung (Stricharten) und Tongebung, berufsbezogenes Liedrepertoire in der 1. und 3. Lage, einfache Ensemble und Sololiteratur auch mit anderen Instrumenten, Wartung und Pflege des Instruments.
+Grundlegende Technik (Haltung, Lagenwechsel, Vibrato), Bogenführung (Stricharten) und Tongebung, berufsbezogenes Liedrepertoire in der 1. und 3. Lage, einfache Ensemble und Sololiteratur auch mit anderen Instrumenten, Wartung und Pflege des Instruments
 Bereich „Hören und Erfassen“:
 Einfache Melodien, Stimmen des Instruments nach Gehör, Funktionsbässe
 Bereich „Selbstkompetenz, Interaktion und Kommunikation“:
 Selbstwahrnehmung, aufmerksames Zuhören, zielführendes Üben
 Bereich „Transfer in das pädagogische Berufsfeld“
-Rhythmische und melodische Improvisationsübungen, vorgegebene und selbst gestaltete Liedvorspiele, Signale, Bewegungsbegleitungen im 3-5-Tonraum.
+Rhythmische und melodische Improvisationsübungen, vorgegebene und selbst gestaltete Liedvorspiele, Signale, Bewegungsbegleitungen im 3-5-Tonraum
 6. Semester (Kompetenzmodul 6):
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
@@ -4929,9 +5198,9 @@ Bewegung im Raum, musikalische Parameter, Melodieverläufe zeigen, graphisch not
 Bereich „Hören und Erfassen“:
 Gehörbildung, Werk- und Formanalyse
 Bereich „Selbstkompetenz, Interaktion und Kommunikation“:
-Stilkunde, Fehleranalyse und –bereinigung, respektvolles Zuhören und konstruktive Kritik
+Stilkunde, Fehleranalyse und -bereinigung, respektvolles Zuhören und konstruktive Kritik
 Bereich „Transfer in das pädagogische Berufsfeld“:
-Liedgestaltung und Liedeinführung, Lied- und Tanzrepertoire für das pädagogische Berufsfeld in der 1. bis 3. Lage, Aufbau eines Lied- und Literaturrepertoires für das pädagogische Berufsfeld.
+Liedgestaltung und Liedeinführung, Lied- und Tanzrepertoire für das pädagogische Berufsfeld in der 1. bis 3. Lage, Aufbau eines Lied- und Literaturrepertoires für das pädagogische Berufsfeld
 IV. Jahrgang:
 7. Semester (Kompetenzmodul 7):
 **Bildungs- und Lehraufgabe:**
@@ -4953,7 +5222,7 @@ im Bereich „Transfer in das pädagogische Berufsfeld“
 Bereich „Vokales und instrumentales Musizieren“:
 Kammermusik auch mit anderen Instrumenten, Einsatz von Orff-Instrumenten, Liedbegleitung, Vor-, Zwischen- und Nachspiele, Improvisation, Fortsetzung der technischen Übungen, Stricharten, rhythmische Übungen, Blattspielübungen
 Bereich „Bewegen und Darstellen“:
-Begleitung in Verbindung zu Rhythmisch-musikalischer Erziehung, Notationsformen.
+Begleitung in Verbindung zu Rhythmisch-musikalischer Erziehung, Notationsformen
 Bereich „Hören und Erfassen“:
 Werk- und Formanalyse
 Bereich „Selbstkompetenz, Interaktion und Kommunikation“:
@@ -5053,12 +5322,12 @@ Bereich „Vokales und instrumentales Musizieren“:
 Musikalisch und technisch abwechslungsreichere Solo- und Ensembleliteratur, Kammermusik auch mit anderen Instrumenten, harmonische und melodische Vor-, Nach- und Zwischenspiele, graphische Notation
 Bereich „Bewegen und Darstellen“:
 Begleitung der Grundbewegungsarten
-Bereich „Hören und Erfassen“ :
+Bereich „Hören und Erfassen“:
 Hörbeispiele unterschiedlicher Stilrichtungen, Kadenzen mit Haupt- und Nebenstufen
 Bereich „Selbstkompetenz, Interaktion und Kommunikation“:
 Vorspielen, gemeinsames Musizieren in der Gruppe, Ensembleleitung, Recherchearbeit, kritischer Umgang mit Informationen
 Bereich „Transfer in das pädagogische Berufsfeld“:
-Liedgestaltung, Liederarbeitung, Auswahlkriterien für ein kind- und situationsgerechtes Lied- und Literaturrepertoire, Weiterführung einer Lied- und Literatursammlung.
+Liedgestaltung, Liederarbeitung, Auswahlkriterien für ein kind- und situationsgerechtes Lied- und Literaturrepertoire, Weiterführung einer Lied- und Literatursammlung
 8. Semester (Kompetenzmodul 8):
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
@@ -5082,7 +5351,7 @@ Werk- und Stilkunde, mehrstimmiges Musizieren
 Bereich „Selbstkompetenz, Interaktion und Kommunikation“:
 Musizieren in der Gruppe, Improvisationsspiele, Übungen zur Ensembleleitung, Umgang mit Lampenfieber
 Bereich „Transfer in das pädagogische Berufsfeld“:
-Gestaltung von Reimen, Geschichten und Bilderbüchern, Versvertonungen, solistisches Spiel im Bildungsgeschehen, Methoden der Musikvermittlung, Erweiterung der Lied- und Literatursammlung.
+Gestaltung von Reimen, Geschichten und Bilderbüchern, Versvertonungen, solistisches Spiel im Bildungsgeschehen, Methoden der Musikvermittlung, Erweiterung der Lied- und Literatursammlung
 **5.2.3 RHYTHMISCH-MUSIKALISCHE ERZIEHUNG**
 II. Jahrgang:
 3. Semester (Kompetenzmodul 3):
@@ -5111,7 +5380,7 @@ Sprach- und Klangspiele mit Stimme, Instrumenten und Klangerzeugern, Alltagsgege
 Bereich „Hören und Erfassen“:
 Puls- und Rhythmusspiele, Notationsformen, Dirigentenspiele, Geräusche und Klänge, Höraufgaben, Stilleübungen
 Bereich „Bewegen und Darstellen“:
-Gruppendynamische Bewegungsspiele und wahrnehmungsfördernde Übungen, sensomotorische Übungen, Massagespiele und –geschichten, Spannung – Entspannung als rhythmisches Prinzip, Parameter von Musik und Bewegung, Materialien in der Rhythmik
+Gruppendynamische Bewegungsspiele und wahrnehmungsfördernde Übungen, sensomotorische Übungen, Massagespiele und -geschichten, Spannung – Entspannung als rhythmisches Prinzip, Parameter von Musik und Bewegung, Materialien in der Rhythmik
 Bereich „Selbstkompetenz, Interaktion und Kommunikation“:
 Soziales Lernen, Gesprächsführung
 4. Semester (Kompetenzmodul 4):
@@ -5152,7 +5421,7 @@ im Bereich „Vokales und instrumentales Musizieren“
 - – elementare Bewegungsbegleitung anleiten.
 im Bereich „Bewegen und Darstellen“
 - – Bewegungsformen zu unterschiedlicher Musik differenziert ausführen,
-- – Klangeschichten, Klangszenen und Improvisationen notieren.
+- – Klanggeschichten, Klangszenen und Improvisationen notieren.
 im Bereich „Selbstkompetenz, Interaktion und Kommunikation“
 - – elementare Musikinstrumente und Rhythmikmaterialien zur Förderung der Interaktion und nonverbalen Kommunikation einsetzen.
 im Bereich „Transfer in das pädagogische Berufsfeld“
@@ -5198,7 +5467,7 @@ Tänze aus unterschiedlichen Kulturen
 Bereich „Selbstkompetenz, Interaktion und Kommunikation“:
 Rhythmikeinheiten, Reflexionen, Fachliteratur
 Bereich „Transfer in das pädagogische Berufsfeld“:
-Fachliteratur, das 0 bis 3 jährige Kind, Methoden der Rhythmik, kritische Musik-, Text- und Liedauswahl
+Fachliteratur, das unter 1 bis 3-jährige Kind, Methoden der Rhythmik, kritische Musik-, Text- und Liedauswahl
 V. Jahrgang (Kompetenzmodul 9):
 9. Semester:
 **Bildungs- und Lehraufgabe:**
@@ -5363,7 +5632,7 @@ Wahrnehmung und Bewegung
 - – die Wechselwirkung von Wahrnehmung und Bewegung erklären.
 Bewegungsvielfalt und Kreativität
 - – die Bedeutung von vielfältigen Bewegungserfahrungen und Bewegungsmustern für die Entwicklung der Kinder beschreiben,
-- – Angebote zur Sensibilisierung und zur Förderung sensomotorischer Fähigkeiten des 0 bis 3 jährigen Kindes beschreiben,
+- – Angebote zur Sensibilisierung und zur Förderung sensomotorischer Fähigkeiten des unter 1 bis 3-jährigen Kindes beschreiben,
 - – elementare Bewegungsbedürfnisse beobachten, erkennen und adäquate Maßnahmen beschreiben,
 Konditionelle und koordinative Voraussetzungen
 - – ihre allgemeine sportliche Leistungsfähigkeit beurteilen und weiterentwickeln.
@@ -5393,7 +5662,7 @@ im Bereich „Transfer in das pädagogische Berufsfeld“
 - – die grundlegende Fachliteratur adäquat anwenden.
 **Lehrstoff:**
 Bereich „Bewegen: Grundlagen“:
-Psychomotorik, Motopädagogik, Kenntnisse über Verlauf der Bewegungsentwicklung des 0 bis 6 jährigen Kindes, vielseitige Bewegungsangebote, selbst- und fremdbestimmte Angebote, Förderorientierung, motorische Testverfahren
+Psychomotorik, Motopädagogik, Kenntnisse über Verlauf der Bewegungsentwicklung des unter 1 bis 6-jährigen Kindes, vielseitige Bewegungsangebote, selbst- und fremdbestimmte Angebote, Förderorientierung, motorische Testverfahren
 Bereich „Spielen“:
 Psychomotorik, Erlebnispädagogik, exekutive Funktionen, Sportspiele/Rückschlagspiele, Regelkunde, Wirkung
 Bereich „Leisten“
@@ -5569,72 +5838,47 @@ Feedback-Instrumente
 Bereich „Transfer in das pädagogische Berufsfeld“:
 Kenntnisse über den Verlauf der Bewegungsentwicklung bei Kindern, Gespräch mit Bildungspartnerinnen und -partnern, passende Bewegungsangebote
 **A.2 Verbindliche Übungen**
-**2.1. KOMMUNIKATIONSPRAXIS UND GRUPPENDYNAMIK**
+**1. KOMMUNIKATIONSPRAXIS UND GRUPPENDYNAMIK**
 IV. Jahrgang:
 7. Semester (Kompetenzmodul 7):
 **Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
-im Bereich „Orientierung an Werten und Normen“
-- – unterschiedliche Perspektiven erkennen.
 im Bereich „Selbstmanagement und berufliche Sozialisation“
 - – ihren eigenen Standpunkt vertreten,
 - – Kritik konstruktiv annehmen und geben,
 - – ihre eigenen Stärken bewusst einsetzen,
 - – Rahmenbedingungen für das eigene Handeln planen und umsetzen.
 im Bereich „Kommunikation und Sprache“
+- – Gesprächssituationen durchführen und reflektieren,
+- – unterschiedliche Perspektiven einnehmen,
 - – verbale und nonverbale Kommunikation gezielt einsetzen und an unterschiedlichen wissenschaftlichen Ansätzen reflektieren.
 im Bereich „Diversity“
 - – geschlechtergerechte Aspekte in Kommunikations- und Gruppenprozessen gegenüberstellen,
 - – interkulturelle Unterschiede in Kommunikations- und Gruppenprozessen gegenüberstellen.
 **Lehrstoff:**
-Bereich „Orientierung an Werten und Normen“:
-Werte, Normen, Haltungen, Einstellungen, unterschiedliche Wirklichkeiten, Perspektivenwechsel
 Bereich „Selbstmanagement und berufliche Sozialisation“:
 Stärken der eigenen Persönlichkeit, Selbst- und Fremdwahrnehmung, Feedback, Zeit- und Selbstmanagement
 Bereich „Kommunikation und Sprache“:
-Kommunikationsmodelle, Kommunikationstechniken
+Planung und Reflexion von Gesprächssituationen, Moderation, Kommunikationsmodelle, Kommunikationstechniken
 Bereich „Diversity“:
 Geschlechtergerechte Kommunikation, interkulturelle Spezifika, vorurteilsbewusste Kommunikation
 8. Semester (Kompetenzmodul 8):
 **Bildungs- und Lehraufgabe:**
-im Bereich „Selbstmanagement und berufliche Sozialisation“
-- – Strategien zur Stärkung der eigenen Gesundheit anwenden.
-im Bereich „Kommunikation und Sprache“
-- – eine freie Rede gestalten und halten.
+im Bereich „Kooperation, Sozial- und Projektmanagement“
+- – ein Gruppenphasenmodell reflektieren,
+- – Rollenpositionen im Team reflektieren.
+im Bereich „Intervention“
+- – Konflikte wahrnehmen, analysieren und eigenständige Konfliktlösungsstrategien entwickeln,
+- – professionelle Unterstützungsmaßnahmen zielgruppenorientiert und situationsadäquat auswählen.
 im Bereich „Basistechniken wissenschaftlichen Arbeitens“
 - – unterschiedliche Präsentationstechniken anwenden und bewerten.
 **Lehrstoff:**
-Bereich „Selbstmanagement und berufliche Sozialisation“:
-Psychohygiene, Burnout-Prophylaxe, Entspannungsverfahren, Achtsamkeitstraining
-Bereich „Kommunikation und Sprache“:
-Rhetorik, freie Rede
-Bereich „Basistechniken wissenschaftlichen Arbeitens“:
-Schriftliche und mündliche Präsentation unter Nutzung verschiedener Medien
-V. Jahrgang (Kompetenzmodul 9):
-9. Semester:
-**Bildungs- und Lehraufgabe:**
-Die Schülerinnen und Schüler können
-im Bereich „Kommunikation und Sprache“
-- – Gesprächssituationen durchführen und reflektieren.
-im Bereich „Kooperation, Sozial- und Projektmanagement“
-- – ein Gruppenphasenmodell reflektieren,
-- – Führungsaufgaben in der Gruppe übernehmen,
-- – Rollenpositionen im Team reflektieren.
-**Lehrstoff:**
-Bereich „Kommunikation und Sprache“:
-Planung und Reflexion von Gesprächssituationen, Moderation
 Bereich „Kooperation, Sozial- und Projektmanagement“:
 Gruppenphasenmodelle, Lenkung von Gruppenprozessen, Mechanismen in Gruppen
-10. Semester:
-**Bildungs- und Lehraufgabe:**
-Die Schülerinnen und Schüler können
-im Bereich „Intervention“
-- – grundlegende Aspekte zum Konfliktmanagement beschreiben,
-- – Konflikte wahrnehmen, analysieren und eigenständige Konfliktlösungsstrategien entwickeln,
-- – professionelle Unterstützungsmaßnahmen zielgruppenorientiert und situationsadäquat auswählen.
-**Lehrstoff:**
 Bereich „Intervention“:
 Konflikttheorien, Konfliktkultur, Konfliktmanagement, professionelle Unterstützungsmaßnahmen
+Bereich „Basistechniken wissenschaftlichen Arbeitens“:
+Schriftliche und mündliche Präsentation unter Nutzung verschiedener Medien
 **B. Pflichtgegenstände der zusätzlichen Ausbildung zur Erzieherin und zum Erzieher an Horten (Zusatzausbildung Hortpädagogik)**
 **1. PÄDAGOGIK HORT**
 IV. Jahrgang:
@@ -5693,7 +5937,7 @@ IV. Jahrgang: 1 einstündige Schularbeit im 7. Semester, 1 einstündige Schularb
 **2. DIDAKTIK DER HORTERZIEHUNG**
 III. Jahrgang:
 5. Semester (Kompetenzmodul 5):
-**Bildungs- und Lehraufgabe**
+**Bildungs- und Lehraufgabe:**
 Die Schülerinnen und Schüler können
 im Bereich „Orientierung an Werten und Normen“
 - – die Position des Hortes als sozialpädagogische Bildungseinrichtung in der Bildungslandschaft erklären.
@@ -5701,7 +5945,7 @@ im Bereich „Selbstkompetenz und Selbstmanagement“
 - – die Rolle der Hortpädagogin/des Hortpädagogen charakterisieren,
 - – die differenzierten Aufgabenbereiche der Hortpädagogik begründen.
 im Bereich „Basistechniken wissenschaftlichen Arbeitens“
-- aktuelle Fachliteratur auswerten.
+– aktuelle Fachliteratur auswerten.
 **Lehrstoff:**
 Bereich „Orientierung an Werten und Normen“:
 Geschichtlicher Überblick, das aktuelle Bild vom Kind und Jugendlichen, aktuelles Landesgesetz, Stellenwert im Vergleich zu anderen Betreuungseinrichtungen für schulpflichtige Kinder
@@ -5755,7 +5999,7 @@ im Bereich „Kommunikations- und Sprachkompetenz“
 im Bereich „Lernen“
 - – Aspekte der Medienkompetenz veranschaulichen.
 im Bereich „Intervention“
-- – Bildungspartnerschaft modellhaft darstellen,
+- – Bildungskooperation modellhaft darstellen,
 - – interdisziplinäre Zusammenarbeit beschreiben.
 **Lehrstoff:**
 Bereich „Kommunikations- und Sprachkompetenz“:
@@ -5763,7 +6007,7 @@ Gesprächsführung mit Kooperationspartnern (Eltern, Schule, Behörden, Träger,
 Bereich „Lernen“:
 Medien als Ressource sowie als mögliche Gefahrenquelle
 Bereich „Intervention“:
-Methoden der Bildungspartnerschaft, Kooperationsmodelle, Gestaltung von Transitionen, Interdisziplinäre Zusammenarbeit (Jugendwohlfahrt, Kinderschutzzentren)
+Methoden der Bildungskooperation, Kooperationsmodelle, Gestaltung von Transitionen, Interdisziplinäre Zusammenarbeit (Jugendwohlfahrt, Kinderschutzzentren)
 V. Jahrgang (Kompetenzmodul 9):
 9. Semester:
 **Bildungs- und Lehraufgabe:**
@@ -5822,7 +6066,7 @@ Die Schülerinnen und Schüler können
 im Bereich „Kommunikations- und Sprachkompetenz“
 - – situations- und zielgruppenadäquat kommunizieren.
 im Bereich „Lernen“
-- – Übungs- und Lernmaterialien planen, gestalten und einsetzen
+- – Übungs- und Lernmaterialien planen, gestalten und einsetzen.
 im Bereich „Diversity“
 - – Kindern und Erwachsenen aus verschiedenen Kulturen wertschätzend begegnen.
 im Bereich „Organisation von Bildungsprozessen“
@@ -5887,7 +6131,7 @@ im Bereich „Sozial- und Projektmanagement“
 - – die Vielfalt des pädagogischen Alltags planen und durchführen.
 **Lehrstoff:**
 Bereich „Kommunikations- und Sprachkompetenz“:
-Bildungspartnerschaft, Öffentlichkeitsarbeit
+Bildungskooperation, Öffentlichkeitsarbeit
 Bereich „Selbstkompetenz und Selbstmanagement“:
 Selbst- und Fremdwahrnehmung, Kritikfähigkeit, Rollen im Team, Ressourcenorientierung
 Bereich „Lernen“:
@@ -5925,7 +6169,7 @@ im Bereich „Textproduktion“
 - – Hilfestellungen und Schreibstrategien gezielt einsetzen.
 **Lehrstoff:**
 Bereich „Lesen und Leseförderung“
-Voraussetzungen zum Lesenlernen und Lesenlernprozess, Bedeutung des Lesens für das Kind, Lesererziehung und –förderung (Erstleser/innen), Lesemotivation
+Voraussetzungen zum Lesenlernen und Lesenlernprozess, Bedeutung des Lesens für das Kind, Lesererziehung und -förderung (Erstleserinnen und Erstleser), Lesemotivation
 Bereich „Sprachbewusstsein, Textkorrektur und Fehleranalyse“
 Fehlertypen und Fehlerursachen im Bereich der Rechtschreibung und Grammatik, Herstellung, Bewertung und Anwendung von Übungsmaterial, Online-Materialien, Korrekturübungen zu Wortschatz, Zeichensetzung, Grammatik und Ausdruck
 Bereich „Textproduktion“
@@ -6021,12 +6265,12 @@ Die Schülerinnen und Schüler
 - – erlangen jene Professionalität der Berufsausübung, die den Anforderungen des jeweiligen Berufsfeldes an Absolventinnen und Absolventen der Schulart entspricht,
 - – können die in der Schule erworbenen Kompetenzen in der Berufsrealität umsetzen,
 - – gewinnen einen umfassenden Einblick in die Organisation der entsprechenden Einrichtungen,
-- – wissen über Pflichten und Rechte der im pädagogischen Berufsfeld Tätigen Bescheid und können die unmittelbare berufliche Situation daraufhin überprüfen,
+- – Wissen über Pflichten und Rechte der im pädagogischen Berufsfeld Tätigen Bescheid und können die unmittelbare berufliche Situation daraufhin überprüfen,
 - – verhalten sich gegenüber der Leitung und den in der Einrichtung Beschäftigten korrekt und selbstsicher,
 - – gewinnen aus der Zusammenschau der Unterrichts- und Praxiserfahrung eine positive Grundhaltung zum Arbeitsleben insgesamt und zum konkreten beruflichen Umfeld im Besonderen,
 - – erlangen Einsicht in soziale Beziehungen sowie in betrieblich-organisatorische Zusammenhänge.
 **Zeitlicher und sachlicher Rahmen:**
-Ab dem II. Jahrgang bis vor Beginn des V. Jahrgangs im Ausmaß von mindestens 2 Wochen, im selben zeitlichen Umfang wie eine Praxiswoche, in einer elementaren Bildungseinrichtung. Bei „zusätzlicher Ausbildung zur Erzieherin und zum Erzieher an Horten (Zusatzausbildung Hortpädagogik)“ kann davon eine Woche auch in einer einschlägigen Einrichtungen absolviert werden.
+Ab dem II. Jahrgang bis vor Beginn des V. Jahrgangs im Ausmaß von mindestens 2 Wochen, im selben zeitlichen Umfang wie eine Praxiswoche, in einer elementaren Bildungseinrichtung. Bei „zusätzlicher Ausbildung zur Erzieherin und zum Erzieher an Horten (Zusatzausbildung Hortpädagogik)“ kann davon eine Woche auch in einer einschlägigen Einrichtung absolviert werden.
 Es sind auch Praktika in den Semesterferien oder in anderen Ferienzeiten zulässig.
 **D. Freigegenstände und Unverbindliche Übungen**
 **Bildungs- und Lehraufgabe, didaktische Grundsätze:**
@@ -6037,15 +6281,6 @@ Eine Blockung in bestimmten Teilen des Unterrichtsjahres ist möglich.
 Die von einem Leistungsabfall betroffenen Schülerinnen und Schüler sollen jene Kompetenzen entwickeln, die ihnen die Erfüllung der Bildungs- und Lehraufgabe des betreffenden Gegenstandes ermöglichen.
 **Lehrstoff:**
 Wie im jeweiligen Jahrgang/Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
-_____________________________
-1 Die Stundentafel kann nach den Bestimmungen des III. Abschnitts schulautonom geändert werden.
-2 Die Pflichtgegenstände des Stammbereiches sind thematisch in Cluster gruppiert.
-3 Praktische Anwendungen im Ausmaß einer Wochenstunde.
-4 Einschließlich Früherziehung.
-5 Alternative Pflichtgegenstände in der 5. Klasse.
-6 Mit Teilbereich Stimmbildung und Sprechtechnik im Ausmaß einer Wochenstunde in der 2. Klasse.
-7 Die Festlegung der angebotenen Instrumente erfolgt durch den Schulleiter oder die Schulleiterin. Ab der 3. Klasse werden Melodieinstrumente angeboten und der Schüler oder die Schülerin kann statt des bisher erlernten Instruments ein Melodieinstrument wählen.
-8 Festlegung durch schulautonome Lehrplanbestimmungen (vgl. Abschnitt III).
 **F. Unterrichtsgegenstände in der Deutschförderklasse**
 **Pflichtgegenstände**
 **1. Deutsch in der Deutschförderklasse**
@@ -6074,7 +6309,7 @@ Die Lehrperson ermutigt zum Gebrauch des Deutschen und stellt sprachliche Mittel
 Alphabetisierung und Zweitschrifterwerb
 Der Erwerb von Schrift und Rechtschreibung (Orthografie) geht den schriftlichen Fertigkeiten Lesen und Schreiben voraus und verlangt eine intensive Begleitung seitens der Lehrperson von Anfang an. Von großem Vorteil wäre hierbei die Möglichkeit einer zweisprachigen Alphabetisierung. Mit der Alphabetisierung bzw. dem Zweitschrifterwerb (Schreib und Druckschrift) geht der Aufbau phonologischer Bewusstheit (auch in den Erstsprachen) einher, ehe das Schreiben selbst, insbesondere das orthografisch korrekte Schreiben, in den Mittelpunkt rückt. Die Rechtschreibung hat im Verhältnis zu den anderen Kompetenzbereichen einen geringen Stellenwert.
 Umgang mit Heterogenität
-Unterschiedliche Altersgruppen, Vorkenntnisse/-erfahrungen, Lernbiografien, mitgebrachte Sprachen und Schrift sowie unterschiedlicher Sprachstand führen u. U. zu einer sehr heterogenen Lernergruppe, der die Lehrperson mit Binnendifferenzierung begegnet. Dabei müssen auch Unterschiede im Lernalter, im Lerntempo und im Unterstützungsbedarf berücksichtigt werden. Inhaltlich und methodisch differenzierte Lernangebote unterstützen alle Lernenden in ihrer Kompetenzentwicklung: Arbeitsaufträge werden unterschiedlich formuliert und streben verschiedene Lernziele an, zB beim Lernen an Stationen oder durch das Variieren von Fragestellungen im Gespräch. Kooperative Lernformen ermöglichen sprachliche Interaktion und Hilfestellung. Verfügbare Unterrichtsmaterialien können dabei nicht immer passgenau sein, sondern werden als Baukasten genutzt, aus denen Bilder, (Hör)Texte, Übungen und Aufgaben ausgewählt werden. Die Nutzung digitaler Medien ist zu begrüßen, da sie die Individualisierung von Lernangeboten und ein Mehr an Sprachlernanlässen (zB wiederholbare Hörtexte) ermöglichen.
+Unterschiedliche Altersgruppen, Vorkenntnisse und -erfahrungen, Lernbiografien, mitgebrachte Sprachen und Schrift sowie unterschiedlicher Sprachstand führen unter Umständen zu einer sehr heterogenen Lernergruppe, der die Lehrperson mit Binnendifferenzierung begegnet. Dabei müssen auch Unterschiede im Lernalter, im Lerntempo und im Unterstützungsbedarf berücksichtigt werden. Inhaltlich und methodisch differenzierte Lernangebote unterstützen alle Lernenden in ihrer Kompetenzentwicklung: Arbeitsaufträge werden unterschiedlich formuliert und streben verschiedene Lernziele an, zB beim Lernen an Stationen oder durch das Variieren von Fragestellungen im Gespräch. Kooperative Lernformen ermöglichen sprachliche Interaktion und Hilfestellung. Verfügbare Unterrichtsmaterialien können dabei nicht immer passgenau sein, sondern werden als Baukasten genutzt, aus denen Bilder, (Hör)Texte, Übungen und Aufgaben ausgewählt werden. Die Nutzung digitaler Medien ist zu begrüßen, da sie die Individualisierung von Lernangeboten und ein Mehr an Sprachlernanlässen (zB wiederholbare Hörtexte) ermöglichen.
 Einsatz von Diagnoseinstrumenten
 Um möglichst zielgerichtet fördern zu können, sind Sprachstandsbeobachtungen unerlässlich, sobald der Sprachstand Beobachtungen zulässt. Daran schließt die Erstellung individueller Förderpläne an.
 **Lehrstoff:**
