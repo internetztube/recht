@@ -237,14 +237,14 @@ zu führen.
 (4) Mittelschulen können als ganztägige Mittelschulen geführt werden.
 
 ## § 17b
-<!-- {"label":"§ 17b","id":"LBG40022919","since":"2020-09-01","amended_by":"LGBl. Nr. 60/2020"} -->
+<!-- {"label":"§ 17b","id":"LBG40025574","since":"2023-09-01","amended_by":"LGBl. Nr. 36/2023"} -->
 
 **§ 17b**
 **Organisationsformen**
 (1) Mittelschulen sind grundsätzlich als selbständige Mittelschulen zu führen. Je nach den örtlichen Erfordernissen können Klassen der Mittelschule auch als
 - 1. Klassen, die einer Volksschule, einer Sonderschule oder einer Polytechnischen Schule angeschlossen sind, oder
 - 2. Expositurklassen einer selbständigen Mittelschule geführt werden.
-(2) Mittelschulen oder einzelne ihrer Klassen können als Sonderformen unter besonderer Berücksichtigung vor allem der musischen oder der sportlichen Ausbildung geführt werden.
+(2) Mittelschulen oder einzelne ihrer Klassen können als Sonderformen unter besonderer Berücksichtigung der musischen, der sportlichen oder der englischsprachigen Ausbildung geführt werden, wobei die musische oder sportliche Ausbildung auch englischsprachig geführt werden kann.
 (3) Neben den allgemeinen Formen der Mittelschule mit deutscher Unterrichtssprache sind insbesondere für die kroatische Volksgruppe und die ungarische Volksgruppe folgende Formen von Mittelschulen oder Klassen an Mittelschulen zu führen:
 - 1. Mittelschulen mit kroatischer oder ungarischer Unterrichtssprache,
 - 2. Abteilungen für den Unterricht in kroatischer oder ungarischer Sprache, die in Mittelschulen mit deutscher Unterrichtssprache eingerichtet sind,
@@ -491,13 +491,14 @@ Es können Schülerinnen und Schüler mehrerer Klassen einer oder mehrerer Schul
 (3) Bei der Verlegung einer allgemeinbildenden öffentlichen Pflichtschule erlischt die Bewilligung der Bildungsdirektion gemäß § 31.
 
 ## § 38
-<!-- {"label":"§ 38","id":"LBG40025290","since":"2023-01-26","amended_by":"LGBl. Nr. 4/2023"} -->
+<!-- {"label":"§ 38","id":"LBG40025575","since":"2023-09-01","amended_by":"LGBl. Nr. 36/2023"} -->
 
 **§ 38**
 **Schulsprengel**
 (1) Für jede öffentliche Pflichtschule hat ein Schulsprengel zu bestehen. Für Vorschulklassen an Volksschulen können von den anderen Stufen der Volksschule abweichende Schulsprengel festgelegt werden.
 (2) Der Schulsprengel kann für Mittelschulen und Sonderschulen - unbeschadet der die Schulpflicht regelnden Vorschriften - in einen Pflichtsprengel und einen Berechtigungssprengel geteilt werden. Für die zweisprachigen Volksschulen (§ 32 Abs. 3) sind Pflichtsprengel festzusetzen, wobei für Schüler, die nicht im Pflichtsprengel wohnen und die zum zweisprachigen Unterricht angemeldet werden, ein über den Pflichtsprengel hinausgehender Berechtigungssprengel festgelegt werden kann. Ansonsten sind für die in § 32 Abs. 2 und 4 genannten Volksschulen oder Volksschulklassen Berechtigungssprengel so festzulegen, daß der gesamte Bereich des Burgenlandes erfaßt wird.
 (3) Die Schulsprengel der Volksschulen (soweit nicht Abs. 2 in Betracht kommt) und der Polytechnischen Schulen sowie zumindest die Berechtigungssprengel der Mittelschulen und der einzelnen Arten der Sonderschulen, ferner die Schulsprengel der für die einzelnen Lehrberufe in Betracht kommenden Berufsschulen haben lückenlos aneinanderzugrenzen. Für die Polytechnischen Schulen gemäß § 23 Abs. 2 sind Berechtigungssprengel so festzulegen, daß der gesamte Bereich des Burgenlandes erfaßt wird. Um Schülern der Polytechnischen Schulen die Wahlmöglichkeit für verschiedene Fachbereiche einzuräumen, können für Polytechnische Schulen eigene Schulsprengel (Berechtigungssprengel) vorgesehen werden, für die Abs. 3 erster Satz nicht gilt.
+(3a) Für Mittelschulen oder Klassen von Mittelschulen mit besonderer Berücksichtigung der musischen, sportlichen oder englischsprachigen Ausbildung sowie für Mittelschulen und Klassen von Mittelschulen und Volksschulen und Klassen von Volksschulen, an denen gemäß § 16 Abs. 3 des Schulunterrichtsgesetzes die Verwendung von Englisch als Unterrichtssprache angeordnet wurde, können eigene Schulsprengel (Berechtigungssprengel) festgesetzt werden, welche nicht lückenlos aneinanderzugrenzen haben.
 (4) Für Mittelschulen und Klassen der Mittelschule, können eigene Schulsprengel (Berechtigungssprengel) vorgesehen werden, für die Abs. 3 erster Satz nicht gilt. Für die Mittelschulen gemäß § 17b Abs. 3 sind Berechtigungssprengel so festzulegen, dass der gesamte Bereich des Burgenlandes erfasst wird.
 (5) Bestehen in einer Gemeinde oder im Gebiet eines Gemeindeverbandes mehrere Schulen derselben Schulart, so kann für mehrere oder alle Schulen derselben Schulart ein gemeinsamer Schulsprengel festgelegt werden. Die Entscheidung darüber, welche dieser Schulen die sprengelangehörigen Schüler zu besuchen haben, fällt in die Zuständigkeit der Gemeinde (des Gemeindeverbandes).
 (6) Sofern sich ein Schulsprengel über das Landesgebiet hinaus oder in das Landesgebiet hinein erstrecken soll, haben die Bildungsdirektionen der beteiligten Bundesländer das Einvernehmen herzustellen.
