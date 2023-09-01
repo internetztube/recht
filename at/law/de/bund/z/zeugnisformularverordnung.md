@@ -379,11 +379,10 @@ Der Vermerk ist unmittelbar vor dem Ausstellungsdatum einzufügen. Steht hiefür
 (Anm.: Jahreszeugnis als PDF dokumentiert)
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40217230","since":"2019-08-28","amended_by":"BGBl. II Nr. 260/2019"} -->
+<!-- {"label":"Anl. 3","id":"NOR40244762","since":"2023-09-01","amended_by":"BGBl. II Nr. 214/2022"} -->
 
 **Anlage 3**
-(Anm.: Jahreszeugnis und die Änderungen, BGBl. II Nr. 320/1999 und BGBl. II Nr. 439/2006, als PDF dokumentiert
-Z 7 der Novelle BGBl. II Nr. 260/2019 konnte nicht eingearbeitet werden und lautet: „In den Anlagen 3, 4 und 16 wird das das Unterschriftsfeld betreffende Wort „Schulleiter“ jeweils durch das Wort „Schul(cluster)leiter“ ersetzt.“.)
+(Anm.: Jahreszeugnis als PDF dokumentiert)
 
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"NOR40217231","since":"2019-08-28","amended_by":"BGBl. II Nr. 260/2019"} -->
