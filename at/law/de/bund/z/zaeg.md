@@ -103,14 +103,15 @@ für jene Personen, die von dem/der Angehörigen des zahnärztlichen Berufs beha
 (5) Für Berufsangehörige mit partiellem Berufszugang ist der Tätigkeitsbereich auf diejenigen zahnärztlichen Tätigkeiten beschränkt, zu denen sie im Rahmen ihrer Ausbildung im Herkunftsmitgliedstaat befähigt und im Rahmen der Anerkennung gemäß § 9 Abs. 1a berechtigt wurden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40243937","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
+<!-- {"label":"§ 5","id":"NOR40250654","since":"2023-09-01","amended_by":"BGBl. I Nr. 18/2023"} -->
 
 **Berufsbezeichnungen**
 § 5. (1) Personen, die zur Ausübung des zahnärztlichen Berufs berechtigt sind, haben vorbehaltlich des § 9 Abs. 1b Z 1 die Berufsbezeichnung „Zahnarzt“/„Zahnärztin“ zu führen.
+(1a) Personen, die zur Ausübung des zahnärztlichen Berufs berechtigt sind und eine fachzahnärztliche Qualifikation in der Kieferorthopädie gemäß § 42a erworben haben, sind berechtigt, zusätzlich zur Berufsbezeichnung gemäß Abs. 1 die Berufsbezeichnung „Fachzahnarzt für Kieferorthopädie“/„Fachzahnärztin für Kieferorthopädie“ zu führen.
 (2) Staatsangehörige eines Vertragsstaats des Abkommens über den Europäischen Wirtschaftsraum (EWR-Vertragsstaat) oder der Schweizerischen Eidgenossenschaft, die zur selbständigen Ausübung des zahnärztlichen Berufs oder zur Erbringung von zahnärztlichen Dienstleistungen im Bundesgebiet berechtigt sind, dürfen die im Heimat- oder Herkunftsstaat rechtmäßige Ausbildungsbezeichnung und gegebenenfalls deren Abkürzung in der jeweiligen Sprache dieses Staates führen, sofern
 - 1. neben dieser Name und Ort der Ausbildungsstätte oder des Prüfungsausschusses, die bzw. der diese Ausbildungsbezeichnung verliehen hat, angeführt ist und
 - 2. diese nicht mit einer Bezeichnung verwechselt werden kann, die in Österreich eine zusätzliche Ausbildung voraussetzt, die von der betreffenden Person nicht erworben wurde.
-(3) Der Berufsbezeichnung gemäß Abs. 1 und der Ausbildungsbezeichnung gemäß Abs. 2 dürfen nur folgende, den Tatsachen entsprechende Zusätze beigefügt werden:
+(3) Der Berufsbezeichnung gemäß Abs. 1 und 1a und der Ausbildungsbezeichnung gemäß Abs. 2 dürfen nur folgende, den Tatsachen entsprechende Zusätze beigefügt werden:
 - 1. im In- und Ausland erworbene oder verliehene Titel und Würden,
 - 2. Diplome über die erfolgreiche Absolvierung einer fachlichen Fort- oder Weiterbildung, die von der Österreichischen Zahnärztekammer verliehen oder anerkannt wurden,
 - 3. Zusätze, die auf die gegenwärtige Verwendung hinweisen.
@@ -167,7 +168,7 @@ erbracht werden.
 gelten als in Österreich nostrifizierte Doktorate der Zahnheilkunde.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40243938","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
+<!-- {"label":"§ 9","id":"NOR40250655","since":"2023-09-01","amended_by":"BGBl. I Nr. 18/2023"} -->
 
 **Qualifikationsnachweise – EWR**
 § 9. (1) Die Österreichische Zahnärztekammer hat folgende von einem EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft ausgestellte Qualifikationsnachweise auf Antrag als zahnärztliche Qualifikationsnachweise nach den Bestimmungen der Richtlinie 2005/36/EG anzuerkennen:
@@ -186,7 +187,13 @@ gelten als in Österreich nostrifizierte Doktorate der Zahnheilkunde.
 (1b) Personen, denen gemäß Abs. 1a ein partieller Berufszugang gewährt wurde, haben
 - 1. ihren Beruf unter der Berufsbezeichnung ihres Herkunftsmitgliedstaats sowie erforderlichenfalls zusätzlich unter der im Anerkennungsbescheid festgelegten deutschsprachigen Bezeichnung auszuüben und
 - 2. die betroffenen Patienten/Patientinnen, die Dienstgeber bzw. die Dienstleistungsempfänger/Dienstleistungsempfängerinnen eindeutig über den eingeschränkten Umfang ihrer beruflichen Tätigkeiten zu informieren.
-(2) Der/Die Bundesminister/Bundesministerin für Gesundheit hat durch Verordnung nähere Bestimmungen über die gemäß Abs. 1 und 1a anzuerkennenden Qualifikationsnachweise festzulegen.
+(1c) Die Österreichische Zahnärztekammer hat folgende von einem EWRVertragsstaat oder der Schweizerischen Eidgenossenschaft ausgestellte Qualifikationsnachweise auf Antrag als fachzahnärztliche Qualifikationsnachweise in der Kieferorthopädie nach den Bestimmungen der Richtlinie 2005/36/EG anzuerkennen:
+- 1. Ausbildungsnachweise des Fachzahnarztes/der Fachzahnärztin für Kieferorthopädie gemäß Anhang V Nummer 5.3.3 in Verbindung mit Artikel 21 Abs. 1 der Richtlinie 2005/36/EG;
+- 2. Ausbildungsnachweise des Fachzahnarztes/der Fachzahnärztin für Kieferorthopädie einschließlich einer Bescheinigung gemäß Artikel 23 Abs. 1, 2, 4, 5 oder 6 der Richtlinie 2005/36/EG;
+- 3. Ausbildungsnachweise des Fachzahnarztes/der Fachzahnärztin für Kieferorthopädie gemäß Artikel 10 lit. b der Richtlinie 2005/36/EG;
+- 4. Ausbildungsnachweise für die fachzahnärztliche Spezialisierung in der Kieferorthopädie gemäß Art. 10 lit. d der Richtlinie 2005/36/EG;
+- 5. Ausbildungsnachweise des Fachzahnarztes/der Fachzahnärztin für Kieferorthopädie gemäß Artikel 10 lit. g einschließlich einer Bescheinigung gemäß Artikel 3 Abs. 3 der Richtlinie 2005/36/EG.
+(2) Der/Die Bundesminister/Bundesministerin für Gesundheit hat durch Verordnung nähere Bestimmungen über die gemäß Abs. 1, 1a und 1c anzuerkennenden Qualifikationsnachweise festzulegen.
 (3) Der/Die Antragsteller/Antragstellerin hat
 - 1. einen Nachweis der Staatsangehörigkeit,
 - 2. den Qualifikationsnachweis, den Nachweis über die Berufsberechtigung im Herkunftsstaat und gegebenenfalls den Nachweis über erworbene Berufserfahrung,
@@ -196,13 +203,13 @@ gelten als in Österreich nostrifizierte Doktorate der Zahnheilkunde.
 - 6. einen Nachweis eines Wohnsitzes oder einer/eines Zustellungsbevollmächtigten in Österreich
 vorzulegen. Nachweise gemäß Z 3 und 4 dürfen bei ihrer Vorlage nicht älter als drei Monate sein. Über eine Änderung des Wohnsitzes oder des Zustellungsbevollmächtigten (Z 6) hat der/die Antragsteller/Antragstellerin die Behörde umgehend zu benachrichtigen.
 (4) Die Österreichische Zahnärztekammer hat innerhalb eines Monats den Empfang der Unterlagen zu bestätigen und mitzuteilen, welche Unterlagen fehlen. Die Entscheidung über die Anerkennung hat
-- 1. in Fällen, in denen auf Grund der Richtlinie 2005/36/EG eine automatische Anerkennung vorgesehen ist (Abs. 1 Z 1 bis 3) innerhalb von drei Monaten und
-- 2. in Fällen, in denen auf Grund der Richtlinie 2005/36/EG keine automatische Anerkennung vorgesehen ist (Abs. 1 Z 4 und 5 und Abs. 1a), innerhalb von vier Monaten
+- 1. in Fällen, in denen auf Grund der Richtlinie 2005/36/EG eine automatische Anerkennung vorgesehen ist (Abs. 1 Z 1 bis 3 und Abs. 1c Z 1 und 2) innerhalb von drei Monaten und
+- 2. in Fällen, in denen auf Grund der Richtlinie 2005/36/EG keine automatische Anerkennung vorgesehen ist (Abs. 1 Z 4 und 5, Abs. 1a und Abs. 1c Z 3 bis 5), innerhalb von vier Monaten
 nach vollständiger Vorlage der erforderlichen Unterlagen zu erfolgen. § 6 Dienstleistungsgesetz, BGBl. I Nr. 100/2011, ist anzuwenden.
 (5) Sofern im Rahmen des Verfahrens festgestellt wird, dass der/die Antragsteller/Antragstellerin gefälschte Berufsqualifikationsnachweise verwendet hat, hat die Österreichische Zahnärztekammer die zuständigen Behörden der anderen EWR-Vertragsstaaten im Wege des EU-Binnenmarktinformationssystems (IMI) binnen drei Tagen nach rechtskräftiger gerichtlicher Entscheidung nach den Bestimmungen des Artikel 56a der Richtlinie 2005/36/EG und der Durchführungsverordnung (EU) 2015/983 zu informieren. Über diese Meldung ist der/die Berufsangehörige schriftlich zu unterrichten, der/die eine Überprüfung der Rechtmäßigkeit der Meldung in einem bescheidmäßig zu erledigenden Verfahren beantragen kann; wird im Rahmen der Überprüfung die Rechtswidrigkeit der Meldung festgestellt, so ist die Meldung richtigzustellen oder zurückzuziehen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40250656","since":"2023-02-28","amended_by":"BGBl. I Nr. 18/2023"} -->
+<!-- {"label":"§ 11","id":"NOR40250665","since":"2023-09-01","amended_by":"BGBl. I Nr. 18/2023"} -->
 
 **4. Abschnitt**
 **Zahnärzteliste**
@@ -314,14 +321,14 @@ Die Meldungen gemäß Z 1 bis 3 haben binnen einer Woche, die übrigen Meldungen
 - 2. diese ohne Verzug dem örtlich zuständigen Landeshauptmann mitzuteilen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40248304","since":"2022-12-01","amended_by":"BGBl. I Nr. 201/2022"} -->
+<!-- {"label":"§ 15","id":"NOR40250657","since":"2023-09-01","amended_by":"BGBl. I Nr. 18/2023"} -->
 
 **Zahnärzteausweis**
 § 15. (1) Die Österreichische Zahnärztekammer hat Angehörigen des zahnärztlichen Berufs, die in die Zahnärzteliste eingetragen sind, einen mit ihrem Lichtbild versehenen Berufsausweis (Zahnärzteausweis) auszustellen.
 (2) Der Zahnärzteausweis hat insbesondere
 - 1. den bzw. die akademischen Grad bzw. Grade,
 - 2. den bzw. die Vor- und Familiennamen;
-- 3. die Berufsbezeichnung gemäß § 5 Abs. 1 oder § 9 Abs. 1b Z 1,
+- 3. die Berufsbezeichnung gemäß § 5 Abs. 1 und 1a oder § 9 Abs. 1b Z 1,
 - 4. das Geburtsdatum und den Geburtsort,
 - 5. die Staatsangehörigkeit,
 - 6. das Bild,
@@ -602,7 +609,7 @@ ausüben.
 (3) Personen gemäß Abs. 1 unterliegen bei ihrer Tätigkeit im Inland den für Angehörige des zahnärztlichen Berufs, die in die Zahnärzteliste eingetragen sind, geltenden Berufspflichten und Disziplinarvorschriften. Bei einem Verstoß gegen diese Pflichten hat die Österreichische Zahnärztekammer dies unverzüglich der zuständigen Behörde des Herkunftsstaats anzuzeigen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40243942","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
+<!-- {"label":"§ 31","id":"NOR40250658","since":"2023-09-01","amended_by":"BGBl. I Nr. 18/2023"} -->
 
 **Freier Dienstleistungsverkehr**
 § 31. (1) Staatsangehörige eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft, die den zahnärztlichen Beruf in einem der übrigen EWR-Vertragsstaaten oder der Schweizerischen Eidgenossenschaft rechtmäßig ausüben, dürfen von ihrem ausländischen Berufssitz oder Dienstort aus im Rahmen des Dienstleistungsverkehrs vorübergehend in Österreich ohne Eintragung in die Zahnärzteliste zahnärztlich tätig werden.
@@ -629,7 +636,7 @@ vor, hat die Österreichische Zahnärztekammer vor Aufnahme der vorübergehenden
 - 2. ansonsten nach vollständiger Meldung gemäß Abs. 2
 aufgenommen werden.
 (3) Personen gemäß Abs. 1
-- 1. haben die Dienstleistung unter der Berufsbezeichnung gemäß § 5 Abs. 1 bzw. § 9 Abs. 1b Z 1 zu erbringen und
+- 1. haben die Dienstleistung unter der Berufsbezeichnung gemäß § 5 Abs. 1 oder 1a bzw. § 9 Abs. 1b Z 1 zu erbringen und
 - 2. unterliegen bei Erbringung der Dienstleistung den für Angehörige des zahnärztlichen Berufs, die in die Zahnärzteliste eingetragen sind, geltenden Berufspflichten und Disziplinarvorschriften, für Berufsangehörige mit partiellem Berufszugang gilt darüber hinaus § 9 Abs. 1b Z 2.
 Verstößt der/die Dienstleistungserbringer/Dienstleistungserbringerin gegen diese Pflichten, so hat die Österreichische Zahnärztekammer dies unverzüglich bei der zuständigen Behörde seines Herkunftsstaats anzuzeigen.
 (4) Die Österreichische Zahnärztekammer hat Staatsangehörigen eines EWR-Vertragsstaats oder der Schweizerischen Eidgenossenschaft, die den zahnärztlichen Beruf in Österreich ausüben und in die Zahnärzteliste eingetragen sind, zum Zweck der Dienstleistungserbringung in einem anderen EWR-Vertragsstaat oder der Schweizerischen Eidgenossenschaft auf Antrag eine Bescheinigung darüber auszustellen, dass der/die Betreffende
@@ -732,6 +739,47 @@ schriftlich erklärt hat, dass die Vergleichsverhandlungen als gescheitert anges
 - 2. Weiterbildungen gemäß Abs. 2 durchführen und Weiterbildungsdiplome verleihen.
 (4) Die Österreichische Zahnärztekammer hat auf Antrag den Abschluss von im Inland oder Ausland absolvierten Weiterbildungen anzuerkennen, sofern diese nach Art. Inhalt und Umfang einer Weiterbildung gemäß Abs. 2 gleichwertig ist.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 80/2013)
+
+## § 42a
+<!-- {"label":"§ 42a","id":"NOR40250662","since":"2023-09-01","amended_by":"BGBl. I Nr. 18/2023"} -->
+
+**6a. Abschnitt**
+**Fachzahnärzte/Fachzahnärztinnen für Kieferorthopädie**
+**Fachzahnärztliche Qualifikation für Kieferorthopädie**
+§ 42a. Angehörige des zahnärztlichen Berufs, die gemäß §§ 6 bzw. 52 zur Ausübung des zahnärztlichen Berufs berechtigt sind, verfügen über eine anerkannte fachzahnärztliche Qualifikation für Kieferorthopädie, wenn sie
+- 1. einen Qualifikationsnachweis über eine postpromotionelle fachzahnärztliche Ausbildung in der Kieferorthopädie gemäß § 42b oder
+- 2. eine Qualifikation in der Kieferorthopädie im Rahmen der erworbenen Rechte gemäß § 42c oder
+- 3. eine Anerkennung als fachzahnärztlichen Qualifikationsnachweis in der Kieferorthopädie gemäß § 9 Abs. 1c
+erworben haben.
+
+## § 42b
+<!-- {"label":"§ 42b","id":"NOR40250663","since":"2023-09-01","amended_by":"BGBl. I Nr. 18/2023"} -->
+
+**Fachzahnärztliche Ausbildung in der Kieferorthopädie**
+§ 42b. (1) Als Qualifikationsnachweis gemäß § 42a Z 1 gilt der Abschluss einer postpromotionellen fachzahnärztlichen Ausbildung in der Kieferorthopädie, die ein theoretisches und praktisches Studium in Form eines Universitätslehrgangs auf Vollzeitbasis in der Dauer von mindestens drei Jahren oder entsprechend länger bei Teilzeitausbildung an einer österreichischen Universität umfasst.
+(2) Der/Die Bundesminister/Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz hat im Einvernehmen mit dem/der Bundesminister/Bundesministerin für Bildung, Wissenschaft und Forschung nähere Bestimmungen über die Inhalte, das Qualifikationsprofil, die Abschlussprüfung sowie den Abschluss der fachzahnärztlichen Ausbildung in der Kieferorthopädie gemäß Abs. 1 durch Verordnung festzulegen.
+(3) Einem Qualifikationsnachweis gemäß Abs. 1 gleichgestellt ist der Abschluss einer mindestens dreijährigen postpromotionellen fachzahnärztlichen Ausbildung in der Kieferorthopädie an einer österreichischen Universität auf Vollzeitbasis oder entsprechend länger bei Teilzeitausbildung, die vor dem 1. September 2023 begonnen wurde.
+(4) Die Österreichische Zahnärztekammer hat Angehörigen des zahnärztlichen Berufs, die eine Ausbildung gemäß Abs. 1 oder 3 erfolgreich abgeschlossen haben, auf Antrag eine Bescheinigung darüber auszustellen, dass die absolvierte Ausbildung
+- 1. die Mindestanforderungen für die fachzahnärztliche Ausbildung nach Artikel 35 der Richtlinie 2005/36/EG erfüllt und
+- 2. zur beruflichen Tätigkeit unter der Berufsbezeichnung „Fachzahnarzt für Kieferorthopädie“/„Fachzahnärztin für Kieferorthopädie“ in Österreich berechtigt.
+
+## § 42c
+<!-- {"label":"§ 42c","id":"NOR40250664","since":"2023-09-01","amended_by":"BGBl. I Nr. 18/2023"} -->
+
+**Kieferorthopädische Qualifikation – erworbene Rechte**
+§ 42c. (1) Als Qualifikation in der Kieferorthopädie gemäß § 42a Z 2 gilt
+- 1. der Abschluss einer Ausbildung in der Kieferorthopädie, die nicht die Anforderungen des § 42b Abs. 1 oder 3 erfüllt und vor dem 1. September 2023 begonnen wurde, und
+- 2. die Ausübung des zahnärztlichen Berufs in Österreich in der Dauer von mindestens fünf Jahren innerhalb der letzten zehn Jahre vor Zulassung zur Prüfung gemäß Z 4 und
+- 3. der Nachweis über die überwiegende Ausübung von Tätigkeiten der Kieferorthopädie in Österreich von mindestens drei Jahren innerhalb der letzten fünf Jahre vor Zulassung zur Prüfung gemäß Z 4 und
+- 4. eine Prüfung über die fachliche Qualifikation vor einer Prüfungskommission.
+(2) Der/Die Bundesminister/Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz hat nähere Bestimmungen über
+- 1. die Ausbildungen gemäß Abs. 1 Z 1,
+- 2. den Nachweis der kieferorthopädischen Tätigkeit gemäß Abs. 1 Z 3 sowie
+- 3. Zulassung, Inhalt und Durchführung der Prüfung gemäß Abs. 1 Z 4, einschließlich der Prüfungskommission,
+durch Verordnung festzulegen.
+(3) Die Österreichische Zahnärztekammer hat Angehörigen des zahnärztlichen Berufs, die eine Qualifikation gemäß Abs. 1 erworben haben, auf Antrag eine Bescheinigung darüber auszustellen, dass der/die Berufsangehörige
+- 1. während der letzten fünf Jahre vor Ausstellung der Bescheinigung mindestens drei Jahre lang tatsächlich und rechtmäßig Tätigkeiten der Kieferorthopädie ausgeübt hat und
+- 2. unter denselben Bedingungen wie Berufsangehörige, deren fachzahnärztliche Ausbildung in der Kieferorthopädie die Mindestanforderungen nach Artikel 35 der Richtlinie 2005/36/EG erfüllt, fachzahnärztliche Tätigkeiten der Kieferorthopädie auszuüben berechtigt ist.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40179801","since":"2016-02-27","amended_by":"BGBl. I Nr. 8/2016"} -->
@@ -862,7 +910,7 @@ sind verpflichtet, den Zahnärzteausweis sowie eine gemäß § 31 Abs. 4 ausgest
 sofern vor dem 1. Jänner 1994 das Studium der gesamten Heilkunde begonnen oder der Antrag auf Nostrifizierung eingebracht wurde.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40076117","since":"2006-03-29","amended_by":"BGBl. I Nr. 39/2006"} -->
+<!-- {"label":"§ 54","id":"NOR40250659","since":"2023-09-01","amended_by":"BGBl. I Nr. 18/2023"} -->
 
 **Berufsbezeichnung**
 § 54. (1) Fachärzte/Fachärztinnen für Zahn-, Mund- und Kieferheilkunde, die zur Ausübung des zahnärztlichen Berufs berechtigt sind, sind befugt,
@@ -870,9 +918,10 @@ sofern vor dem 1. Jänner 1994 das Studium der gesamten Heilkunde begonnen oder 
 - 2. oder die Berufsbezeichnung „Facharzt für Zahn-, Mund- und Kieferheilkunde“/„Fachärztin für Zahn-, Mund- und Kieferheilkunde“
 zu führen.
 (2) Fachärzte/Fachärztinnen für Zahn-, Mund- und Kieferheilkunde, die die Berufsbezeichnung gemäß § 5 Abs. 1 führen, sind berechtigt, nach dieser in Klammer die Ausbildungsbezeichnung „Facharztdiplom für Zahn-, Mund- und Kieferheilkunde“ anzufügen. Die Ausbildungsbezeichnung ist derart zu führen, dass die Berufsbezeichnung gemäß § 5 Abs. 1 nicht beeinträchtigt wird.
+(2a) Fachärzte/Fachärztinnen für Zahn-, Mund- und Kieferheilkunde gemäß Abs. 1, die eine fachzahnärztliche Qualifikation in der Kieferorthopädie gemäß § 42a erworben haben, sind berechtigt, zusätzlich zur Berufsbezeichnung gemäß Abs. 1 die Berufsbezeichnung „Fachzahnarzt für Kieferorthopädie“/„Fachzahnärztin für Kieferorthopädie“ zu führen.
 (3) Das Führen
 - 1. einer anderen als der gesetzlich zugelassenen Berufs- oder Ausbildungsbezeichnungen oder
-- 2. der Berufs- und Ausbildungsbezeichnungen gemäß Abs. 1 und 2 durch hiezu nicht berechtigte Personen
+- 2. der Berufs- und Ausbildungsbezeichnungen gemäß Abs. 1 bis 2a durch hiezu nicht berechtigte Personen
 ist verboten.
 
 ## § 55
@@ -1342,10 +1391,10 @@ außer Kraft.
 (17) Das Inhaltsverzeichnis, § 5 Abs. 1a und 3, § 9 Abs. 1c, 2 und 4, § 11 Abs. 2 Z 5a und Abs. 5 Z 1a, § 15 Abs. 2 Z 3, § 31 Abs. 3 Z 1, der 6a. Abschnitt des 1. Hauptstücks samt Überschrift, § 54 Abs. 2a und Abs. 3 Z 2 sowie § 91 in der Fassung des Bundesgesetzes 18/2023 treten mit 1. September 2023 in Kraft. Verordnungen gemäß § 9 Abs. 2, § 42b Abs. 2 und § 42c Abs. 2 in der Fassung des Bundesgesetzes 18/2023 können bereits ab dem der Kundmachung des BGBl. I Nr. 18/2023 folgenden Tag erlassen werden und treten frühestens mit 1. September 2023 in Kraft.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40135633","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+<!-- {"label":"§ 91","id":"NOR40250661","since":"2023-09-01","amended_by":"BGBl. I Nr. 18/2023"} -->
 
 **Vollziehung**
-§ 91. Mit der Vollziehung dieses Bundesgesetzes ist der/die Bundesminister/Bundesministerin für Gesundheit betraut.
+§ 91. Mit der Vollziehung dieses Bundesgesetzes ist der/die Bundesminister/Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz, hinsichtlich § 42b Abs. 2 im Einvernehmen mit dem/der Bundesminister/Bundesministerin für Bildung, Wissenschaft und Forschung, betraut.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR40095657","since":"2007-12-29"} -->
