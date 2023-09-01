@@ -46,7 +46,7 @@ Anwendung finden. Diese Festlegung kann wirksam nur schriftlich vorgenommen werd
 (14) § 20c VBG ist auf Landesvertragslehrpersonen mit der Maßgabe anzuwenden, dass während der Wiedereingliederungsteilzeit die regelmäßige Wochendienstzeit 30vH der Lehrverpflichtung nicht unterschreiten darf, wobei eine Werteinheit 1,2 Wochenstunden entspricht. Im Anwendungsbereich des § 8 Abs. 8 steht hinsichtlich der Heranziehung einer Landesvertragslehrperson zur anteiligen Supplierverpflichtung (gemäß § 24 Abs. 4) § 20c Abs. 3 VBG nicht entgegen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40249851","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 3","id":"NOR40249852","since":"2023-09-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Zuordnung**
 § 3. (1) Für Landesvertragslehrpersonen im Pädagogischen Dienst ist die Entlohnungsgruppe pd vorgesehen.
@@ -133,7 +133,7 @@ zu absolvieren.
 (6) Die Zeit der Freistellungen ist für Rechte, die von der Dauer des Dienstverhältnisses abhängen, zu berücksichtigen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40229598","since":"2021-01-01","amended_by":"BGBl. I Nr. 168/2020"} -->
+<!-- {"label":"§ 8","id":"NOR40249840","since":"2023-09-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Dienstpflichten**
 § 8. (1) Die Landesvertragslehrperson ist zur gewissenhaften und engagierten Wahrnehmung der pädagogischen Kernaufgaben und zur sorgfältigen Erfüllung der sonstigen sich aus der lehramtlichen Stellung ergebenden Aufgaben verpflichtet.
@@ -175,7 +175,7 @@ Ein volle Lehrverpflichtung (§ 8 Abs. 3; §§ 43, 53, 55 und 57 LLDG 1985) ents
 - 2. achtzehn Wochenstunden, wenn die Zahl der der Schule (den Schulen) zugewiesenen Lehrkräfte 40,000 bis 59,999 Vollbeschäftigungsäquivalente beträgt,
 - 3. zweiundzwanzig Wochenstunden (sowie zwei Wochenstunden im Sinne des Abs. 3 dritter Satz), wenn die Zahl der der Schule (den Schulen) zugewiesenen Lehrkräfte mindestens 60,000 Vollbeschäftigungsäquivalente beträgt.
 Eine Bestellung zur verwaltungsmäßigen Unterstützung und Vertretung der Schulleitung ist nur an einer selbständig geführten mittleren Schule zulässig, die mindestens acht Klassen aufweist und an der kein Abteilungsvorstand bestellt ist; eine Bestellung ist auch zulässig zur Unterstützung und Vertretung einer Schulleitung, wenn diese mehrere solcher Schulen umfasst und diese insgesamt mindestens acht Klassen aufweisen. Die Bestellung mehrerer Personen an einer Schule (zur Unterstützung und Vertretung einer Leitungsfunktion) ist unzulässig. Gruppen im Rahmen des Betreuungsteiles ganztägiger Schulformen und vergleichbarer Betreuungsteile sind bei der Ermittlung der Zahl der Klassen nicht zu berücksichtigen.
-(18) Landesvertragslehrpersonen, die die Zuordnungsvoraussetzungen durch den Erwerb des akademischen Grades Bachelor of Education (zur Erlangung eines der Verwendung entsprechenden Lehramtes) erfüllen, sind verpflichtet, binnen fünf Jahren ab dem Zeitpunkt der erstmaligen Anstellung das auf ihr Bachelorstudium aufbauenden Masterstudiums erfolgreich abzuschließen. Im Falle des § 3 Abs. 5 ist die Verpflichtung innerhalb von fünf Jahren ab Beendigung der Ausbildungsphase (§ 7 Abs. 3) zu erfüllen. Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG, einer Karenz nach dem MSchG oder dem VKG sind auf die Fristen nicht anzurechnen.
+(18) Landesvertragslehrpersonen, die die Zuordnungsvoraussetzungen durch den Erwerb des akademischen Grades Bachelor of Education (zur Erlangung eines der Verwendung entsprechenden Lehramtes) erfüllen, sind verpflichtet, binnen acht Jahren ab dem Zeitpunkt der erstmaligen Anstellung das auf ihr Bachelorstudium aufbauenden Masterstudiums erfolgreich abzuschließen. Im Falle des § 3 Abs. 5 ist die Verpflichtung innerhalb von acht Jahren ab Beendigung der Ausbildungsphase (§ 7 Abs. 3) zu erfüllen. Zeiten eines Beschäftigungsverbotes nach den §§ 3 bis 5 MSchG, einer Karenz nach dem MSchG oder dem VKG sind auf die Fristen nicht anzurechnen.
 (19) Bei Landesvertragslehrpersonen an Berufsschulen darf aus Gründen der Schulorganisation die Grenze des Abs. 5 überschritten werden. Das landesgesetzlich zuständige Organ kann für die Wahrnehmung von Tätigkeiten im Rahmen der Verbesserung der Eingliederung von benachteiligten Personen mit persönlichen Vermittlungshindernissen in das Berufsleben (§ 11a und § 11b des Land- und forstwirtschaftlichen Berufsausbildungsgesetzes, BGBl. Nr. 298/1990) und im Rahmen von Projekten der Qualitätssicherung die Unterrichtsverpflichtung um bis zu vier Wochenstunden vermindern; weiters können Beratungsstunden im Sinne des Abs. 4 für solche Tätigkeiten verwendet werden.
 (20) Landesvertragslehrpersonen dürfen für Erziehertätigkeiten bis zum halben Ausmaß ihrer Unterrichtsverpflichtung herangezogen werden. Soweit in den folgenden Ziffern nicht anderes bestimmt wird, ist die Erziehertätigkeit je Beschäftigungsstunde in der Woche mit 0,6 Wochenstunden (an Sonn- und Feiertagen mit 0,9 Wochenstunden) auf die Unterrichtsverpflichtung anzurechnen.
 - 1. Der neunstündige Zeitraum eines dem dienstplanmäßigen Wecken der von der Vertragslehrperson zu betreuenden Jugendlichen vorangehenden Nachtdienstes ist mit 2,7 Wochenstunden auf die Unterrichtsverpflichtung anzurechnen.
@@ -382,10 +382,11 @@ an Dienstleistung entfallen.
 - 2. wenn die Minderung der Unterrichtsverpflichtung mehr als sechs Wochenstunden beträgt, 1 093,1 €.
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"NOR40159404","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+<!-- {"label":"§ 22a","id":"NOR40249845","since":"2023-09-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Vertretungsabgeltung für Landesvertragslehrpersonen**
-§ 22a. Der mit Leitungsaufgaben teilbetrauten Landesvertragslehrperson (§ 18a Abs. 1) gebührt für die Dauer dieser Teilbetrauung eine Vergütung. Diese ist nach den Bestimmungen über die Dienstzulage nach § 20 Abs. 6 oder § 21 und dem Ausmaß der Teilbetrauung zu bemessen.
+§ 22a. (1) Der mit Leitungsaufgaben teilbetrauten Landesvertragslehrperson (§ 18a Abs. 1) gebührt für die Dauer dieser Teilbetrauung eine Vergütung. Diese ist nach den Bestimmungen über die Dienstzulage nach § 20 Abs. 6 oder § 21 und dem Ausmaß der Teilbetrauung zu bemessen.
+(2) Einer Landesvertragslehrperson, die die Schulleitung vertritt, ohne mit der Schulleitungsfunktion oder der Schulleitungs-Stellvertretung gemäß § 14 betraut worden zu sein, gebührt für jeden Tag der Vertretung eine Vergütung in Höhe des verhältnismäßigen Teils der gemäß § 21 Abs. 2 der Leitung der Schule während der ersten fünf Jahre für die Ausübung der Leitungsfunktion gebührenden Dienstzulage.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40249846","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
@@ -418,15 +419,18 @@ an Dienstleistung entfallen.
 (2) Der Vertragslehrperson gebührt für die Leitung einer mehrtägigen Schulveranstaltung mit einer mindestens viertägigen Dauer eine Abgeltung von 231,5 €.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40159408","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
+<!-- {"label":"§ 26","id":"NOR40249849","since":"2023-09-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Kündigung**
-§ 26. Ein Grund, der den Dienstgeber zur Kündigung berechtigt, liegt auch vor, wenn die Landesvertragslehrperson aus Gründen, die sie zu vertreten hat oder die in ihrer Person gelegen sind,
-- 1. das in § 3 Abs. 2 Z 2 vorgeschriebene Masterstudium nicht innerhalb von fünf Jahren ab dem Zeitpunkt der erstmaligen Anstellung erfolgreich absolviert hat,
-- 2. das in § 3 Abs. 2 Z 2 vorgeschriebene Masterstudium in den Fällen des § 7 Abs. 2 Z 2 lit. c nicht innerhalb von fünf Jahren ab der Beendigung der Ausbildungsphase erfolgreich absolviert hat,
-- 3. die ergänzende Lehramtsausbildung (§ 3 Abs. 3 Z 3) entgegen der gemäß § 3 Abs. 4 übernommenen Verpflichtung nicht innerhalb von fünf Jahren ab Beginn des Dienstverhältnisses erfolgreich absolviert hat oder
-- 4. das in § 7 Abs. 2 Z 2 lit. b oder c vorgeschriebene Studium nicht innerhalb von fünf Jahren ab Beginn des Dienstverhältnisses erfolgreich absolviert hat.
-Auf die Fünfjahresfrist ist § 32 Abs. 3 VBG sinngemäß anzuwenden.
+§ 26. (1) Ein Grund, der den Dienstgeber zur Kündigung berechtigt, liegt auch vor, wenn die Landesvertragslehrperson aus Gründen, die sie zu vertreten hat oder die in ihrer Person gelegen sind,
+- 1. das in § 3 Abs. 2 Z 2 vorgeschriebene Masterstudium nicht innerhalb von acht Jahren ab dem Zeitpunkt der erstmaligen Anstellung erfolgreich absolviert hat,
+- 2. das in § 3 Abs. 2 Z 2 vorgeschriebene Masterstudium in den Fällen des § 7 Abs. 2 Z 2 lit. c nicht innerhalb von acht Jahren ab der Beendigung der Ausbildungsphase erfolgreich absolviert hat,
+- 3. die ergänzende Lehramtsausbildung (§ 3 Abs. 3 Z 3) entgegen der gemäß § 3 Abs. 4 übernommenen Verpflichtung nicht innerhalb von acht Jahren ab Beginn des Dienstverhältnisses erfolgreich absolviert hat oder
+- 4. das in § 7 Abs. 2 Z 2 lit. b oder c vorgeschriebene Studium nicht innerhalb von acht Jahren ab Beginn des Dienstverhältnisses erfolgreich absolviert hat.
+Auf die Achtjahresfrist ist § 32 Abs. 3 VBG sinngemäß anzuwenden.
+(2) Der Dienstgeber kann ein befristetes Dienstverhältnis im ersten Dienstjahr schriftlich kündigen, wenn die Landesvertragslehrperson den im allgemeinen erzielbaren angemessenen Arbeitserfolg trotz Ermahnungen nicht erreicht, sofern nicht die Entlassung in Frage kommt.
+(3) Die Vertragslehrperson kann das befristete Dienstverhältnis ohne Angabe von Gründen schriftlich kündigen.
+(4) Die Kündigungsfrist beträgt für beide Teile einen Monat und hat mit dem Ablauf eines Kalendermonates zu enden.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40229604","since":"2021-01-01","amended_by":"BGBl. I Nr. 168/2020"} -->
@@ -492,7 +496,7 @@ sowie § 22 Abs. 4 bis 6 des Land- und forstwirtschaftlichen Landeslehrpersonen-
 § 30. Mit dem Inkrafttreten dieses Bundesgesetzes wird das Landesvertragslehrergesetz 1949, BGBl. Nr. 189, in der Fassung der 1. Landesvertragslehrergesetz-Novelle, BGBl. Nr. 58/1962, aufgehoben.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40251072","since":"2023-02-25","amended_by":"BGBl. I Nr. 6/2023"} -->
+<!-- {"label":"§ 31","id":"NOR40251073","since":"2023-09-01","amended_by":"BGBl. I Nr. 6/2023"} -->
 
 § 31. (1) Dieses Bundesgesetz tritt am 1. September 1969 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Sie treten jedoch frühestens gleichzeitig mit diesem Bundesgesetz in Kraft.
