@@ -23,7 +23,7 @@ language_status: "official"
 (3) Der KommAustria obliegt schließlich die Kontrolle der Bekanntgabepflicht von Medienkooperationen, Werbeaufträgen und Förderungen nach Maßgabe bundesgesetzlicher Vorschriften.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40241433","since":"2022-03-01","amended_by":"BGBl. I Nr. 244/2021"} -->
+<!-- {"label":"§ 2","id":"NOR40254063","since":"2023-09-01","amended_by":"BGBl. I Nr. 80/2023"} -->
 
 **Aufgaben und Ziele der KommAustria**
 § 2. (1) Die Verwaltungsführung und Besorgung der Regulierungsaufgaben im Sinne des § 1 Abs. 1 umfasst die der KommAustria durch gesonderte bundesgesetzliche Vorschriften zugewiesenen Aufgaben, insbesondere:
@@ -42,7 +42,8 @@ language_status: "official"
 - 13. Wahrnehmung der Aufgaben nach dem 9a. Abschnitt des AMDG,
 - 14. Wahrnehmung der Aufgaben nach dem 9b. Abschnitt des AMDG,
 - 15. Wahrnehmung der Aufgaben nach dem Kommunikationsplattformen-Gesetz (KoPl-G), BGBl. I Nr. 151/2020,
-- 16. Wahrnehmung der Aufsicht über Anbieter großer Online-Plattformen gemäß § 89c des Urheberrechtsgesetzes, BGBl. Nr. 111/1936.
+- 16. Wahrnehmung der Aufsicht über Anbieter großer Online-Plattformen gemäß § 89c des Urheberrechtsgesetzes, BGBl. Nr. 111/1936 und
+- 17. Wahrnehmung der Aufgaben nach dem Terrorinhalte-Bekämpfungs-Gesetz – TIB-G, BGBl. I Nr. 80/2023, in Durchführung von Art. 12 Abs. 1 der Verordnung (EU) Nr. 784/2021 zur Bekämpfung der Verbreitung terroristischer Online-Inhalte, ABl. Nr. L 172 vom 17.05.2021 S. 79.
 (2) Die Förderungsverwaltung im Bereich der Medien im Sinne des § 1 Abs. 2 umfasst die der KommAustria durch gesonderte gesetzliche Bestimmungen übertragenen Aufgaben, insbesondere:
 - 1. Verwaltung und Vergabe der Mittel nach dem PresseFG 2004, BGBl. I Nr. 136/2003,
 - 2. Verwaltung und Vergabe der Mittel nach Abschnitt II des PubFG, BGBl. Nr. 369/2004,
@@ -58,13 +59,14 @@ language_status: "official"
 - 8. die Förderung der Wirksamkeit der Instrumente der Selbstkontrolle;
 - 9. die Sicherstellung geeigneter Maßnahmen der Plattform-Anbieter (§ 2 Z 37a AMDG) zum Schutz der Allgemeinheit vor verbotenen und schädlichen Inhalten;
 - 10. Sicherstellung effektiver und transparenter Maßnahmen der Diensteanbieter von Kommunikationsplattformen;
-- 11. Sicherstellung des Schutzes der Anliegen von Nutzern großer Online-Plattformen mittels Aufsicht über die Bereitstellung von Informationen und die Einrichtung von Beschwerdeverfahren durch die Anbieter solcher Plattformen.
+- 11. Sicherstellung des Schutzes der Anliegen von Nutzern großer Online-Plattformen mittels Aufsicht über die Bereitstellung von Informationen und die Einrichtung von Beschwerdeverfahren durch die Anbieter solcher Plattformen und
+- 12. die Gewährleistung einer offenen und demokratischen Gesellschaft durch Bekämpfung des Missbrauchs von Hostingdiensten für die Verbreitung terroristischer Online-Inhalte.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40150507","since":"2014-01-01","amended_by":"BGBl. I Nr. 84/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40254503","since":"2023-09-01","amended_by":"BGBl. I Nr. 80/2023"} -->
 
 **Einrichtung und Mitglieder der KommAustria**
-§ 3. (1) Die KommAustria besteht aus fünf Mitgliedern, und zwar dem Vorsitzenden, einem Vorsitzenden-Stellvertreter sowie drei weiteren Mitgliedern. Alle Mitglieder üben ihre Tätigkeit hauptberuflich aus. Zum Mitglied kann nur bestellt werden, wer das Studium der Rechtswissenschaften oder die rechts- und staatswissenschaftlichen Studien abgeschlossen hat und über fünfjährige juristische Berufserfahrung verfügt.
+§ 3. (1) Die KommAustria besteht aus sieben Mitgliedern, und zwar dem Vorsitzenden, einem Vorsitzenden-Stellvertreter sowie fünf weiteren Mitgliedern. Alle Mitglieder üben ihre Tätigkeit hauptberuflich aus. Zum Mitglied kann nur bestellt werden, wer das Studium der Rechtswissenschaften oder die rechts- und staatswissenschaftlichen Studien abgeschlossen hat und über fünfjährige juristische Berufserfahrung verfügt.
 (2) Der Vorsitzende, der Vorsitzende-Stellvertreter und die weiteren Mitglieder werden vom Bundespräsidenten auf Vorschlag der Bundesregierung für die Dauer von sechs Jahren bestellt. Eine Weiterbestellung ist zulässig. Dem Vorschlag hat eine Ausschreibung zur allgemeinen Bewerbung voranzugehen. Die Ausschreibung ist vom Bundeskanzler zu veranlassen und im „Amtsblatt zur Wiener Zeitung“ kundzumachen.
 (3) (Verfassungsbestimmung) Der Vorschlag der Bundesregierung bedarf des Einvernehmens mit dem Hauptausschuss des Nationalrates.
 (4) Nach Ablauf der Funktionsperiode führen die bisherigen Mitglieder die Geschäfte bis zur konstituierenden Sitzung der neubestellten Mitglieder fort.
@@ -163,7 +165,7 @@ Anm. 1: Art. 2 Z 5 der Novelle BGBl. I Nr. 150/2020 lautet: „In § 9 Abs. 1 Z 
 (3) Die Geschäftsordnung und die Geschäftsverteilung sind in geeigneter Weise zu veröffentlichen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40241434","since":"2022-03-01","amended_by":"BGBl. I Nr. 244/2021"} -->
+<!-- {"label":"§ 13","id":"NOR40254064","since":"2023-09-01","amended_by":"BGBl. I Nr. 80/2023"} -->
 
 **Zuständigkeit**
 § 13. (1) Die KommAustria besorgt jene Aufgaben, die ihr in § 2 dieses Bundesgesetzes sowie auf Grund gesonderter bundesgesetzlicher Regelungen zugewiesen sind.
@@ -214,6 +216,7 @@ Anm. 1: Art. 2 Z 5 der Novelle BGBl. I Nr. 150/2020 lautet: „In § 9 Abs. 1 Z 
   - d) Publizistikförderung (Abschnitt II PubFG);
   - e) Förderungen aus dem Fonds nach § 33.
 - 3. Wahrnehmung der Aufgaben nach dem MedKF-TG.
+- 4. Aufgaben nach dem TIBG in Durchführung der Verordnung (EU) Nr. 784/2021 zur Bekämpfung der Verbreitung terroristischer Online-Inhalte.
 (5) Soweit Angelegenheiten aufgrund der vorstehenden Absätze nicht ausdrücklich der Zuständigkeit eines Einzelmitgliedes oder eines Senates zugeordnet werden, ist in der Geschäftsordnung die Zuständigkeit eines Senates vorzusehen. Ergibt sich in einem anhängigen Verfahren vor einem Einzelmitglied zu einem späteren Zeitpunkt die Zuständigkeit eines Senates, ist das Verfahren vor dem Senat fortzuführen.
 (6) Die Zuständigkeitsverteilung in Verwaltungsstrafverfahren und Abschöpfungsverfahren folgt der Zuständigkeitsverteilung in Abs. 3 und 4.
 
@@ -251,10 +254,10 @@ Anm. 1: Art. 2 Z 5 der Novelle BGBl. I Nr. 150/2020 lautet: „In § 9 Abs. 1 Z 
 (5) Dem Aufsichtsrat der RTR-GmbH haben je ein fachkundiger Vertreter des Bundeskanzleramtes und des Bundesministeriums für Verkehr, Innovation und Technologie sowie je ein vom Bundeskanzler und ein vom Bundesminister für Verkehr, Innovation und Technologie bestelltes weiteres Mitglied anzugehören. Ferner gehören jeweils ein von der Vollversammlung der KommAustria und ein von der Telekom-Control-Kommission bestimmtes Mitglied dem Aufsichtsrat an.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40243192","since":"2022-03-01","amended_by":"BGBl. I Nr. 51/2022"} -->
+<!-- {"label":"§ 17","id":"NOR40254065","since":"2023-09-01","amended_by":"BGBl. I Nr. 80/2023"} -->
 
 **Aufgaben der RTR-GmbH**
-§ 17. (1) Die RTR-GmbH bildet den Geschäftsapparat der KommAustria im Bereich der elektronischen Audiomedien und elektronischen audiovisuellen Medien und der Förderungsverwaltung für Medien. Dabei unterstützt sie die KommAustria unter deren fachlicher Leitung und Weisung bei der Erfüllung der der KommAustria gesetzlich übertragenen Aufgaben und Ziele (§ 2). Die Tätigkeit der RTR-GmbH umfasst insbesondere:
+§ 17. (1) Die RTR-GmbH bildet den Geschäftsapparat der KommAustria im Bereich der elektronischen Audiomedien und elektronischen audiovisuellen Medien und der Förderungsverwaltung für Medien. Dabei unterstützt sie die KommAustria unter deren fachlicher Leitung und Weisung bei der Erfüllung der der KommAustria gesetzlich übertragenen Aufgaben und Ziele (§ 2). Soweit die RTRGmbH, Fachbereich Medien, zur Unterstützung der KommAustria tätig wird und dabei personenbezogene Daten verarbeitet, wird sie als Auftragsverarbeiter der KommAustria gemäß Art. 4 Z 8 DSGVO tätig. Die Tätigkeit der RTR-GmbH umfasst insbesondere:
 - 1. die administrative Unterstützung in Verwaltungsverfahren sowie die Information der Öffentlichkeit über die Tätigkeiten der KommAustria und der RTR-GmbH;
 - 2. die fachliche Unterstützung in technischen, wirtschaftlichen und rechtlichen Angelegenheiten in den von dieser zu führenden Verfahren. Der RTR-GmbH obliegt in diesem Bereich insbesondere die Erstellung technischer und wirtschaftlicher Gutachten, die Durchführung von Berechnungen des Versorgungsvermögens und Störpotentials von Übertragungskapazitäten, die Durchführung von Qualitätsmessungen, die Betreuung internationaler Koordinierungsverfahren und die Vorbereitung und Auswertung der Ergebnisse internationaler Konferenzen;
 - 3. die Unterstützung bei der Digitalisierung des Rundfunks in Österreich gemäß dem 6. Abschnitt des AMD-G, insbesondere die organisatorische Betreuung der Digitalen Plattform Austria, die Vorbereitung der Erstellung und Veröffentlichung eines Digitalisierungskonzeptes sowie der Digitalisierungsberichte, die Erstellung technischer Gutachten und die Durchführung von Berechnungen für die frequenztechnische Planung, die Vorbereitung der Ausschreibung der Multiplex-Plattform und der Zulassungsverfahren;
@@ -305,13 +308,13 @@ Die Finanzierung des bei den Tätigkeiten nach Z 1 bis 5 entstehenden Sach- und 
 (8) Erlischt die Funktion des Geschäftsführers gemäß Abs. 6 Z 2 bis 10, ist der Geschäftsführer für den Fachbereich Medien der RTR-GmbH interimistisch mit der Geschäftsführung des Fachbereiches Telekommunikation und Post betraut, bis ein neuer Geschäftsführer in Anwendung von Abs. 1 bestellt worden ist.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40134539","since":"2011-12-28","amended_by":"BGBl. I Nr. 125/2011"} -->
+<!-- {"label":"§ 18","id":"NOR40254066","since":"2023-09-01","amended_by":"BGBl. I Nr. 80/2023"} -->
 
 **Aufträge und Aufsicht**
 § 18. (1) Im Rahmen ihrer Tätigkeit für die KommAustria ist die RTR-GmbH ausschließlich an die Aufträge und fachlichen Weisungen des Vorsitzenden und der Mitglieder gebunden.
 (2) Im Rahmen ihrer Tätigkeit für die Telekom-Control-Kommission sowie die Post-Control-Kommission ist die RTR-GmbH ausschließlich an die Aufträge und fachlichen Weisungen des Vorsitzenden oder des in der Geschäftsordnung der Telekom-Control-Kommission sowie der Post-Control-Kommission bezeichneten Mitglieds gebunden.
 (3) Unbeschadet der Rechte der Generalversammlung und des Aufsichtsrates gemäß dem GmbH-Gesetz, RGBl. Nr. 58/1906, obliegt die Aufsicht über die Tätigkeit der RTR-GmbH
-- 1. soweit es sich um fachliche und unmittelbar zusammenhängende organisatorische Angelegenheiten im Bereich der elektronischen Audiomedien und der elektronischen audiovisuellen Medien sowie der Förderungsverwaltung der KommAustria im Bereich der Medien und im Bereich der Wahrnehmung der Aufgaben nach dem MedKF-TG handelt, dem Vorsitzenden der KommAustria;
+- 1. soweit es sich um fachliche und unmittelbar zusammenhängende organisatorische Angelegenheiten im Bereich der elektronischen Audiomedien und der elektronischen audiovisuellen Medien sowie der Förderungsverwaltung der KommAustria im Bereich der Medien und im Bereich der Wahrnehmung der Aufgaben nach dem MedKF-TG oder dem TIB-G handelt, dem Vorsitzenden der KommAustria;
 - 2. soweit es sich um fachliche und unmittelbar zusammenhängende organisatorische Angelegenheiten im Bereich der von der RTR-GmbH im Fachbereich Medien eigenständig wahrzunehmenden Aufgaben handelt, dem Bundeskanzler;
 - 3. soweit es sich um fachliche und unmittelbar zusammenhängende organisatorische Angelegenheiten im Telekommunikations- und Postbereich handelt, dem Bundesminister für Verkehr, Innovation und Technologie.
 Das jeweilige Organ kann in Erfüllung seines Aufsichtsrechtes der RTR-GmbH begründete Weisungen erteilen; dies gilt jedoch nicht im Fall der Z 3, soweit die RTR-GmbH Aufgaben nach § 17 Abs. 2 und 3 wahrnimmt. Im Fall der Z 2 und 3 sind diese Weisungen schriftlich zu erteilen und zu veröffentlichen.
@@ -823,11 +826,13 @@ Förderungen gewährt werden.
 (3) § 34 Abs. 3 bis 15 gilt sinngemäß, wobei an die Stelle der Telekom-Control-Kommission die Post-Control-Kommission tritt.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40241437","since":"2022-03-01","amended_by":"BGBl. I Nr. 244/2021"} -->
+<!-- {"label":"§ 35","id":"NOR40254506","since":"2023-09-01","amended_by":"BGBl. I Nr. 80/2023"} -->
 
 **Finanzierung und Verwaltung der Finanzmittel für den Fachbereich Medien**
 § 35. (1) Zur Finanzierung des in Erfüllung der Aufgaben nach § 2 Abs. 1 Z 1 und 2, Z 4 bis 11, Z 13 und Abs. 2 und § 13 Abs. 4 Z 1 lit. d sowie des gemäß § 39a entstehenden Aufwandes der KommAustria (Abs. 14) sowie des in Erfüllung der Aufgaben nach § 17 Abs. 1 Z 1, 2, 4 und 5 sowie Abs. 6a Z 1 und 2 und Abs. 7 entstehenden Aufwandes der RTRGmbH im Fachbereich Medien dienen einerseits Finanzierungsbeiträge und andererseits Mittel aus dem Bundeshaushalt. Der Zuschuss aus dem Bundeshaushalt in Höhe von 2 250 000 Euro jährlich ist der RTRGmbH in zwei gleich hohen Teilbeträgen per 30. Jänner und 30. Juni zu überweisen und ist aus Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG aufzubringen. Über die Verwendung dieser Mittel ist von der KommAustria und der RTRGmbH jährlich bis 30. April des Folgejahres dem Bundeskanzler zu berichten und ein Rechnungsabschluss vorzulegen. Die Gesamtsumme des durch Finanzierungsbeiträge zu leistenden übrigen Aufwandes der RTRGmbH darf jährlich höchstens 3 500 000 Euro betragen. Die genannten Beträge vermindern oder erhöhen sich ab dem Jahr 2022 in jenem Maße, in dem sich der von der Bundesanstalt Statistik Österreich verlautbarte Verbraucherpreisindex 2020 oder der an seine Stelle tretende Index des Vorjahres verändert hat.
 (1a) Zur Finanzierung des in Erfüllung der Aufgaben nach § 2 Abs. 1 Z 16 entstehenden Aufwandes der KommAustria und des in Erfüllung der Aufgaben nach § 17 Abs. 6a Z 5 entstehenden Aufwandes der RTRGmbH sind die gemäß Abs. 1 aus dem Bundeshaushalt gewährten Mittel heranzuziehen. Abs. 1 dritter Satz über den Bericht zur Verwendung dieser Mittel ist anzuwenden. Auf der Grundlage dieses auf die Tätigkeit nach den §§ 89b und 89c des Urheberrechtsgesetzes bezogenen Berichts ist von der RTRGmbH und der KommAustria die Entwicklung des diesbezüglichen Aufwands in dem vom Bericht erfassten Kalenderjahr zu evaluieren.
+(Anm.: Abs. 1b tritt mit 1.1.2024 in Kraft)
+(1c) Zur Finanzierung des in Erfüllung der Aufgaben nach § 2 Abs. 1 Z 17 entstehenden Aufwandes der KommAustria und des in Erfüllung der Aufgaben als Geschäftsstelle nach § 2 TIBG entstehenden Aufwandes der RTRGmbH stellt der Bund im Jahr 2023 einmalig einen Betrag für die Einrichtung von ITSchnittstellen und eines Beschwerdeportals in Höhe von maximal 70 000 Euro sowie für den Aufwand der RTRGmbH einen Betrag von 296 000 Euro zur Verfügung. Für das Jahr 2024 stellt der Bund weiters für den Aufwand der RTRGmbH einen Betrag von 876 000 Euro zur Verfügung. Zur Ermittlung der ab dem Jahr 2025 gebührenden Beträge ist die Valorisierungsregel des Abs. 1 letzter Satz anzuwenden. Diese Mittel sind der RTRGmbH in zwei gleich hohen Teilbeträgen per 31. Jänner und 30. Juni zu überweisen. Abs. 1 dritter Satz ist anzuwenden.
 (2) Die Finanzierungsbeiträge sind von der Branche Medien zu leisten. Die Branche Medien umfasst den Österreichischen Rundfunk, die in Österreich niedergelassenen Rundfunkveranstalter und die nach dem AMD-G zur Anzeige verpflichteten Mediendiensteanbieter (Beitragspflichtige).
 (3) Die Finanzierungsbeiträge sind im Verhältnis des jeweiligen Umsatzes des Beitragspflichtigen zum branchenspezifischen Gesamtumsatz zu bemessen und einzuheben, wobei mit Ausnahme des Programmentgelts (§ 31 ORF-G) alle im Inland aus der Veranstaltung von Rundfunk und dem Anbieten eines Mediendienstes erzielten Umsätze für die Berechnung heranzuziehen sind.
 (4) Die Einnahmen gemäß Abs. 1 fließen der RTR-GmbH zu. Die Summe der Einnahmen aus den eingehobenen Finanzierungsbeiträgen hat möglichst der Höhe des Finanzierungsaufwandes für die Aufgaben der RTR-GmbH abzüglich der Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG zu entsprechen. Allfällige Überschüsse oder Fehlbeträge des Vorjahres sind bei der Festlegung der Finanzierungsbeiträge im darauf folgenden Jahr zu berücksichtigen. Bei der Verwendung der Einnahmen sind die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit einzuhalten. Die RTR-GmbH hat jeweils bis zum 10. Dezember ein Budget mit den Planwerten für das kommende Jahr zu erstellen und auf ihrer Website zu veröffentlichen. Den Beitragspflichtigen ist Gelegenheit einzuräumen, zu diesem Budget Stellung zu nehmen.
@@ -864,12 +869,12 @@ Förderungen gewährt werden.
 § 37. Soweit in Bundesgesetzen der KommAustria in erster Instanz Aufgaben und Befugnisse als Regulierungsbehörde zugewiesen sind, stehen diese auch dem Bundesverwaltungsgericht im Rahmen der Wahrnehmung seiner Aufgaben zu.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40238315","since":"2021-11-01","amended_by":"BGBl. I Nr. 190/2021"} -->
+<!-- {"label":"§ 39","id":"NOR40254067","since":"2023-09-01","amended_by":"BGBl. I Nr. 80/2023"} -->
 
 **6. Abschnitt**
 **Verfahrensvorschriften, Schluss- und Übergangsbestimmungen**
 **Verfahrensvorschriften**
-§ 39. (1) Rechtsmittel gegen Entscheidungen der KommAustria nach § 8 ORF-G, nach den § 6b Abs. 3, §§ 11, 12, 15, § 15b Abs. 4, § 28b Abs. 2 und 28d Abs. 4 PrR-G, nach den § 6 Abs. 3, §§ 12, 14, 20, 22, 25 Abs. 5 und 6, § 25a Abs. 9 und 10, §§ 26, 27, 27a und 27b AMD-G sowie nach dem TKG 2021 haben abweichend von § 13 VwGVG keine aufschiebende Wirkung. Dies gilt auch für Entscheidungen der KommAustria im Rahmen der Rechtsaufsicht. Das Bundesverwaltungsgericht kann die aufschiebende Wirkung im betreffenden Verfahren auf Antrag zuerkennen, wenn nach Abwägung aller berührten Interessen mit dem Vollzug des Bescheides oder mit der Ausübung der mit dem Bescheid eingeräumten Berechtigung für den Beschwerdeführer ein schwerer und nicht wieder gutzumachender Schaden verbunden wäre.
+§ 39. (1) Rechtsmittel gegen Entscheidungen der KommAustria nach § 8 ORF-G, nach den § 6b Abs. 3, §§ 11, 12, 15, § 15b Abs. 4, § 28b Abs. 2 und 28d Abs. 4 PrR-G, nach den § 6 Abs. 3, §§ 12, 14, 20, 22, 25 Abs. 5 und 6, § 25a Abs. 9 und 10, §§ 26, 27, 27a und 27b AMD-G, auf der Grundlage von Art. 3 Abs. 1, Art. 4 Abs. 4 sowie Art. 5 Abs. 4, 6 und 7 der Verordnung (EU) Nr. 784/2021 zur Bekämpfung der Verbreitung terroristischer Online-Inhalte, ABl. Nr. L 172 vom 17.05.2021, S. 79, sowie nach dem TKG 2021 haben abweichend von § 13 VwGVG keine aufschiebende Wirkung. Dies gilt auch für Entscheidungen der KommAustria im Rahmen der Rechtsaufsicht. Das Bundesverwaltungsgericht kann die aufschiebende Wirkung im betreffenden Verfahren auf Antrag zuerkennen, wenn nach Abwägung aller berührten Interessen mit dem Vollzug des Bescheides oder mit der Ausübung der mit dem Bescheid eingeräumten Berechtigung für den Beschwerdeführer ein schwerer und nicht wieder gutzumachender Schaden verbunden wäre.
 (2) Dem Generaldirektor des Österreichischen Rundfunks oder einem von ihm bestellten Vertreter kommt im Verfahren vor der KommAustria und vor dem Bundesverwaltungsgericht, soweit es sich um ein Verfahren auf Grund der Bestimmungen des ORF-Gesetzes handelt, jedenfalls Parteistellung zur Wahrung der Rechte des Österreichischen Rundfunks zu.
 (3) Bei Beschwerden an die KommAustria werden die Tage des Postenlaufs in die Frist nicht eingerechnet.
 (4) Bei der Beurteilung von behaupteten Verletzungen der werberechtlichen Bestimmungen der §§ 34, 37 bis 42 und 46 AMD-G sowie des 3. Abschnitts des ORF-Gesetzes ist auf die Spruchpraxis allgemein anerkannter unabhängiger Selbstregulierungseinrichtungen Bedacht zu nehmen. Als allgemein anerkannte Selbstregulierungseinrichtungen gelten insbesondere solche, die eine breite Repräsentanz der betroffenen Berufsgruppen und hinreichende Transparenz im Hinblick auf Entscheidungsgrundlage, Verfahren und Durchsetzung von Entscheidungen gewährleisten.
@@ -966,7 +971,7 @@ entfallen.
 (34) § 2 Abs. 1 Z 16 und 17 sowie Abs. 3 Z 11 und 12, § 3 Abs. 1, § 13 Abs. 4 Z 4, § 17 Abs. 1, § 18 Abs. 3 Z 1, § 35 Abs. 1c, § 39 Abs. 1 sowie § 45 Abs. 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2023 treten mit 1. September 2023 in Kraft. Die für die Aufnahme der Tätigkeit der KommAustria und der RTRGmbH in Angelegenheiten der Verordnung (EU) Nr. 784/2021 zur Bekämpfung der Verbreitung terroristischer Online-Inhalte, ABl. Nr. L 172 vom 17.05.2021, S. 79, notwendigen organisatorischen und personellen Maßnahmen können bereits vor dem Tag des Inkrafttretens getroffen werden. Abweichend von § 35 Abs. 1c vierter Satz sind im Jahr 2023 die Mittel für den Aufwand der RTRGmbH per 15. September 2023 zu überweisen.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40245624","since":"2021-12-01","amended_by":"BGBl. I Nr. 136/2022"} -->
+<!-- {"label":"§ 45","id":"NOR40254068","since":"2023-09-01","amended_by":"BGBl. I Nr. 80/2023"} -->
 
 **Übergangsbestimmung**
 § 45. (1) Für den Zeitraum vom 20. August 2003 bis zum 31. Dezember 2004 sind der durch die Erfüllung von in § 5a Abs. 1 Z 1 und 2 und in § 5a Abs. 6 in Verbindung mit § 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2005 genannten Aufgaben entstandene Aufwand der RTR-GmbH für den Fachbereich Rundfunk sowie der in diesem Zeitraum durch die Erfüllung von in § 2 Abs. 1 Z 1, 2 und Z 4 bis 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2005 genannten Aufgaben entstandene Aufwand der KommAustria (§ 10a Abs. 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 21/2005) einerseits durch Finanzierungsbeiträge von in Österreich niedergelassenen Rundfunkveranstaltern (Beitragspflichtige) und andererseits durch Mittel aus dem Bundeshaushalt im Verhältnis 75:25 mit der Maßgabe zu bestreiten, dass Unternehmen, deren Umsatz im Jahr 2004 den Betrag von 45000 Euro unterschritten hat, nicht zur Leistung des Finanzierungsbeitrages heranzuziehen und ihre Umsätze im Jahr 2004 nicht bei der Berechnung des branchenspezifischen Gesamtumsatzes zu berücksichtigen sind.
@@ -988,6 +993,8 @@ entfallen.
 (Anm.: Abs. 17 mit Ablauf des 31.12.2021 außer Kraft getreten)
 (17a) Abweichend von § 19 Abs. 4 können jene Teile des das Jahr 2021 betreffenden Berichts, die durch die Novelle BGBl. I Nr. 150/2020 neu hinzugetretene Aufgaben der KommAustria und der RTRGmbH im Fachbereich Medien betreffen, bis 30. September den in § 19 genannten Mitgliedern der Bundesregierung vorgelegt werden.
 (18) Als finanzielle Zuwendungen im Sinne des § 33a Abs. 1 und 2 stehen für den Zeitraum von 1. Dezember 2021 bis zum Ablauf des 31. Dezember 2022 insgesamt 54 Millionen Euro zur Verfügung. Dieser Betrag ist der RTR GmbH per 1. August 2022 zu überweisen.
+(Anm.: Abs. 19 wurde nicht vergeben)
+(20) § 3 Abs. 2 erster Satz ist für die im Hinblick auf § 3 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2023 zusätzlich zu bestellenden Mitglieder der KommAustria mit der Maßgabe anzuwenden, dass ihre Tätigkeit mit Ablauf des 30. September 2028 endet.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40119412","since":"2010-10-01","amended_by":"BGBl. I Nr. 50/2010"} -->
