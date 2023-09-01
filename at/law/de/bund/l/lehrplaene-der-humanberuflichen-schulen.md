@@ -17,10 +17,12 @@ language_status: "official"
 
 § 1. Für die nachstehend genannten Schulformen werden die in den jeweils angeführten Anlagen enthaltenen Lehrpläne (mit Ausnahme der Lehrpläne für den Religionsunterricht) erlassen:
 - 1. Einjährige Fachschule für wirtschaftliche Berufe (Anlage A1)
+- 1a. Zweisprachige einjährige Fachschule für wirtschaftliche Berufe (Anlage A1a)
 - 2. Zweijährige Fachschule für wirtschaftliche Berufe (Anlage A2)
 - 3. Dreijährige Fachschule für wirtschaftliche Berufe (Anlage A3)
 - 4. Dreijährige Fachschule für wirtschaftliche Berufe für Hörbeeinträchtigte (Anlage A4)
 - 5. Höhere Lehranstalt für wirtschaftliche Berufe (Anlage A5)
+- 5a. Zweisprachige Höhere Lehranstalt für wirtschaftliche Berufe (Anlage A5a)
 - 6. Höhere Lehranstalt für wirtschaftliche Berufe – Aufbaulehrgang (Anlage A6)
 - 7. Höhere Lehranstalt für wirtschaftliche Berufe – Aufbaulehrgang für Hörbeeinträchtigte (Anlage A7)
 - 8. Höhere Lehranstalt für wirtschaftliche Berufe – Fachrichtung Kommunikations- und Mediendesign (Anlage A8)
@@ -34,6 +36,7 @@ language_status: "official"
 - 15. Tourismusfachschule (Anlage B2)
 - 16. Höhere Lehranstalt für Tourismus (Anlage B3)
 - 17. Höhere Lehranstalt für Tourismus – Aufbaulehrgang (Anlage B4)
+- 17a. Höhere Lehranstalt für Tourismus – Aufbaulehrgang für Berufstätige (Anlage B4a)
 - 18. Kolleg für Tourismus (Anlage B5)
 - 19. Fachschule für Mode (Anlage C1)
 - 20. Höhere Lehranstalt für Mode (Anlage C2)
@@ -45,8 +48,10 @@ language_status: "official"
 - 25. Höhere Lehranstalt – Kolleg für Mode, Fachrichtung Mode – Design – Textil (Anlage C7)
 - 26. Höhere Lehranstalt für Kunst und Gestaltung (Anlage D1)
 - 27. Kolleg für Kunst und Gestaltung – Schwerpunkt Schmuck – Design (Anlage D2)
-- 28. Fachschule für Sozialberufe (Anlage E1)
-- 29. Höhere Lehranstalt für Produktmanagement und Präsentation (Anlage F1)
+- 28. Fachschule für Sozialberufe mit Pflegevorbereitung (Anlage E2)
+- 29. Höhere Lehranstalt für Pflege und Sozialbetreuung (Anlage E3)
+- 30. Fachschule für Sozialberufe (Anlage E1)
+- 31. Höhere Lehranstalt für Produktmanagement und Präsentation (Anlage F1)
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40176312","since":"2016-09-01"} -->
@@ -4762,7 +4767,142 @@ Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Le
 
 **Anlage A10a**
 **HÖHERE LEHRANSTALT FÜR WIRTSCHAFTLICHE BERUFE FACHRICHTUNG „WASSER- UND KOMMUNALWIRTSCHAFT“**
-(Anm.: Anlage A10a als PDF dokumentiert)
+(Anm.: Anlage A10a als PDF dokumentiert
+Die Novellierungsanweisungen der Novelle BGBl. II Nr. 207/2023 konnte nicht eingearbeitet werden und lauten:
+7. In Anlage A10a (Höhere Lehranstalt für wirtschaftliche Berufe – Fachrichtung Wasser- und Kommunalwirtschaft) Abschnitt I (Stundentafel) wird in Abschnitt A der Stundentafel (Pflichtgegenstände) die den Pflichtgegenstand Religion betreffende Zeile durch folgende Zeile ersetzt:
+| „1. | Religion/Ethik12 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III“ |
+8. In Anlage A10a wird nach der den Abschnitt I betreffenden Fußnote 11 folgende Fußnote 12 eingefügt:
+„12 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.“
+9. In Anlage A10a Abschnitt VI (Bildungs- und Lehraufgaben und Lehrstoffe der einzelnen Unterrichtsgegenstände) Unterabschnitt A (Pflichtgegenstände) wird nach der Überschrift dieses Unterabschnittes der folgende, den Unterrichtsgegenstand Ethik betreffende, Unterabschnitt eingefügt:
+**„1. ETHIK**
+**Bildungs- und Lehraufgabe**
+Der Ethikunterricht ist den grundlegenden Menschen- und Freiheitsrechten verpflichtet. Er zielt auf begründetes Argumentieren und Reflektieren im Hinblick auf Fragen der Ethik und Moral ab.
+Der Ethikunterricht soll Schülerinnen und Schüler zu selbstständiger Reflexion über gelingende Lebensgestaltung befähigen, ihnen Orientierungshilfen geben und sie zur fundierten Auseinandersetzung mit Grundfragen der eigenen Existenz und des Zusammenlebens anleiten.
+In der Auseinandersetzung mit unterschiedlichen philosophischen, weltanschaulichen, kulturellen und religiösen Traditionen und Menschenbildern leistet der Ethikunterricht einen Beitrag zur Persönlichkeitsentwicklung. Hierbei sollen die Fähigkeit und die Bereitschaft der Schülerinnen und Schüler gestärkt werden, die Würde des Menschen zu achten, Verantwortung für das eigene Leben und Handeln sowie das friedliche Zusammenleben zu übernehmen sowie eine Haltung von Toleranz und Offenheit zu praktizieren.
+Der Ethikunterricht unterstützt die Schülerinnen und Schüler in der Auseinandersetzung mit eigenen Erfahrungen und fördert autonomes und selbstreflektiertes Urteilen und Handeln. Er stärkt die Bereitschaft zu argumentativer Prüfung eigener Haltungen und moralischer (Vor-)Urteile.
+Grundlagenwissenschaft des Ethikunterrichts ist die Philosophie.
+Bezugswissenschaften sind alle Wissenschaften, die das menschliche Handeln erforschen, insbesondere Psychologie, Soziologie, Pädagogik, Anthropologie, Religionswissenschaft, Theologien verschiedener Religionsgemeinschaften, Geschichte, Politikwissenschaft, Rechtswissenschaft, Wirtschaftswissenschaften, Medienwissenschaft, Genderforschung, Informatik, Biologie, Chemie und Medizin. Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+Als Integrationswissenschaft vertieft die Ethik praktisch-philosophische Diskurse durch Erkenntnisse der einschlägigen Bezugswissenschaften und bindet die Ergebnisse an die Gegebenheiten der Lebenswelt zurück.
+**Zentrale fachliche Konzepte**
+Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+Aus den im Lehrstoff abgebildeten Anwendungsbereichen (Themen) entwickelte, für die Lebensgestaltung relevante Problemfragen werden aus drei Perspektiven betrachtet, die einander ergänzen und durchdringen. Dabei wird die Verbindung zu den Bezugswissenschaften hergestellt.
+Die Lebenswirklichkeit der Einzelnen – personale Perspektive:
+Hier wird die Frage nach der Bedeutung des jeweiligen Themas für ein gutes und gelingendes Leben der Einzelnen gestellt. Dafür wird an die Alltagserfahrungen und existenziellen Grunderfahrungen der Schülerinnen und Schüler angeknüpft.
+Das Zusammenleben in der Gesellschaft – gesellschaftliche Perspektive:
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das Zusammenleben in lokalen bis hin zu globalen Kontexten betrachtet. Dabei wird auf die verschiedenen kulturellen, sozialen, ökonomischen und religiösen Hintergründe und Erfahrungen der Schülerinnen und Schüler Rücksicht genommen.
+Wirkmächtige Leitvorstellungen und Ideen – ideengeschichtliche Perspektive:
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das moralisch Gute und Gerechte im Lichte maßgeblicher ethischer Positionen und Begriffe sowie unter Bezugnahme auf kulturelle und religiöse Traditionen betrachtet und reflektiert.
+**Didaktische Grundsätze**
+**Im Unterricht sind folgende Gestaltungsprinzipien anzuwenden:**
+Integration von Lebenswelt, Ethik und Bezugswissenschaften
+Bei der Gestaltung des Ethikunterrichts ist an den Lebenserfahrungen der Schülerinnen und Schüler anzuknüpfen. Diese sind durch relevante Erkenntnisse der Bezugswissenschaften unter Zuhilfenahme ethisch-philosophischer Theorien und Methoden problemorientiert zu diskutieren und zu vertiefen.
+Diskursorientierung
+Mögliche Lösungen moralischer oder lebensgestalterischer Probleme sind diskursiv zu erarbeiten bzw. vorgeschlagene Antworten kritisch zu untersuchen. Dazu sind mannigfaltige (interaktive) Methoden und Gesprächs- und Diskussionsformate einzusetzen.
+Diversitätsgebot
+Auf die Vielfalt unterschiedlicher Weltanschauungen und Menschenbilder ist Rücksicht zu nehmen. Die Auseinandersetzung mit den verschiedenen Positionen ist ergebnisoffen und respektvoll zu gestalten. Der Unterricht ist so zu strukturieren, dass mehrere wohlbegründete, voneinander abweichende Positionierungen möglich sind.
+Fachdidaktische Aufbereitung
+Zur Gestaltung fachspezifischer Lerngelegenheiten sind von den Lehrerinnen und Lehrern Kompetenzbeschreibungen, Anwendungsbereiche und zentrale fachliche Konzepte zu verknüpfen.
+Jedes Unterrichtsthema soll unter Berücksichtigung der drei Perspektiven des zentralen fachlichen Konzepts altersgerecht behandelt werden. Personale, gesellschaftliche und ideengeschichtliche Perspektive sind je nach Lerngruppe und Unterrichtsintention unterschiedlich zu gewichten, wobei eine im Vordergrund stehen kann.
+Es können Exkursionen zu außerschulischen Lernorten durchgeführt und Gespräche, Begegnungen und Workshops mit Expertinnen und Experten ermöglicht werden.
+**Kompetenzmodell, Kompetenzbereiche, Kompetenzbeschreibungen**
+Das Kompetenzmodell gliedert sich in fünf Kompetenzbereiche, die für alle Schulstufen gelten. Die beschriebenen Kompetenzen sind in allen Schulstufen zu entwickeln. Ihr Ausprägungsgrad soll mit aufsteigender Schulstufe komplexer und differenzierter werden.
+Wahrnehmen und Perspektiven einnehmen
+Die Schülerinnen und Schüler können
+- – Situationen und Probleme der individuellen, sozialen und ökologischen Lebenswelt wahrnehmen, beschreiben und deuten und
+- – sich mit Denkweisen, Wertvorstellungen und Lebenswelten anderer auseinandersetzen sowie die eigene Position einordnen.
+Analysieren und Reflektieren
+Die Schülerinnen und Schüler können
+- – ethisch-relevante Texte mit Hilfe fachspezifischer Terminologie und Methoden erschließen und verfassen und
+- – Wissen und Erfahrungen aus unterschiedlichen Fachgebieten und Lebensbereichen aufeinander beziehen und im Lichte ethischer Positionen reflektieren.
+Argumentieren und Urteilen
+Die Schülerinnen und Schüler können
+- – moralische und ethische Grundkonzepte darstellen, ihre historischen, sozioökonomischen und kulturellen Zusammenhänge verstehen und
+- – Argumente kritisch prüfen sowie eigenständige und begründete ethische Urteile fällen.
+Interagieren und Sich-Mitteilen
+Die Schülerinnen und Schüler können
+- – eigene Gedankengänge und die anderer sachgemäß und sprachlich sensibel darstellen und
+- – Auseinandersetzungen auf argumentativer Grundlage konsens- und dissensfähig führen und mit Meinungsverschiedenheiten und Konflikten gewaltfrei umgehen.
+Handlungsoptionen entwickeln
+Die Schülerinnen und Schüler können
+- – durch Handlungsentwürfe zu moralischen Problemen verantwortungsbewusst und ethisch reflektiert Stellung beziehen und
+- – die erworbenen Kompetenzen zu eigenen Lebensentwürfen in Beziehung setzen.
+**Lehrstoff**
+Der Ethikunterricht soll Raum für aktuelle Themen bieten.
+In besonderer Weise ist auf die mit der jeweiligen Schulform verbundenen Schwerpunkte einzugehen.
+I. Jahrgang (1. und 2. Semester)
+**Grundlagen: Philosophische Ethik und Menschenrechte**
+Ethik und Moral, Freiheit und Verantwortung;
+Grundrechte, Kinderrechte
+**Soziale Beziehungen**
+Formen von Familie, Partnerschaft und Freundschaft, Autoritäten, Vorbilder, Jugendkultur
+**Glück**
+Glücksvorstellungen, Glücksethiken, Glücksforschung
+**Sucht und Selbstverantwortung**
+Suchtprävention, Abhängigkeit, die Verantwortung des Einzelnen und der Gesellschaft
+**Natur und Wirtschaft**
+Globale und lokale Umweltthemen, globale Gerechtigkeit, nachhaltige Entwicklung, Nachhaltigkeit, Klima, lebensdienliche Wirtschaft, Konsumentinnen- und Konsumentenethik
+**Religion und Weltanschauung**
+Religionsgemeinschaften und säkulare Weltanschauungen in Österreich;
+Religion und Staat
+II. Jahrgang:
+3. Semester – Kompetenzmodul 3:
+**Prinzipien normativer Ethik**
+Zweck, Nutzen, guter Wille, Gerechtigkeit
+**Medien und Kommunikation**
+Pressefreiheit, digitale Welt, Wahrheit und Manipulation
+**Judentum, Christentum, Islam**
+Glaubensgrundlagen, moralische Richtlinien
+4. Semester – Kompetenzmodul 4:
+**Umgang mit Tieren**
+Moralischer Status von Tieren, Tierrechte, Tierschutz
+**Liebe, Sexualität, Beginn des Lebens**
+Sex und Gender;
+Moralische Dimensionen von Liebe und Sexualität; Reproduktion
+**Konflikte und Konfliktbewältigung**
+Konfliktforschung, Konfliktlösung, gewaltfreie Kommunikation, Respekt und Toleranz
+III. Jahrgang:
+5. Semester – Kompetenzmodul 5:
+**Grundkonzepte der Ethik**
+Tugendethik, Pflichtethik, Nutzenethik
+**Menschenwürde, Menschenrechte, Menschenpflichten**
+Entwicklung und aktuelle Situation;
+**Diversität und Diskriminierung:**
+Integration und Inklusion; Umgang mit Behinderungen, Stereotypen, Fremdheit, interkulturellen Erfahrungen
+**Krankheit und Gesundheit, Ende des Lebens**
+Ärztliches und pflegerisches Berufsethos; gesundheitliche Aspekte des Sports; Umgang mit Alter, Sterben und Tod
+6. Semester – Kompetenzmodul 6:
+**Identitäten und Moralentwicklung**
+Konzepte von Identität, Theorien der Moralentwicklung
+**Wirtschaft und Konsum**
+Markt und Moral, Unternehmensethik, Konsumverhalten
+**Fernöstliche Religionen und Weltanschauungen**
+Glaubensgrundlagen und moralische Richtlinien im Hinduismus, Buddhismus und Konfuzianismus
+IV. Jahrgang:
+7. Semester – Kompetenzmodul 7:
+**Positionen und Begriffe der Ethik**
+Diskursethik, ethischer Relativismus, Verantwortungs- und Gesinnungsethik
+**Moral und Recht**
+Naturrecht und Positives Recht, Strafrecht und Rechtsordnung, Recht auf Widerstand, Zivilcourage, Recht und Gerechtigkeitskonzepte
+**Sport**
+Erlebnisorientierte Dimension, ergebnisorientierte Verpflichtung, Doping, Fairness, Events und Mediatisierung
+8. Semester– Kompetenzmodul 8:
+**Religions- und Moralkritik**
+Atheismus, Agnostizismus, kritische Religiosität; Esoterik und neue religiöse Bewegungen; Spiritualität
+**Technik und Wissenschaft**
+Verantwortung der Wissenschaften, Technikfolgenabschätzung und -bewertung, Trans- und Posthumanismus
+**Schultypenspezifische Vertiefung**
+In besonderer Weise ist auf die mit der jeweiligen Schulform verbundenen Schwerpunkte einzugehen.
+V. Jahrgang– Kompetenzmodul 9:
+9. Semester:
+**Positionen und Begriffe der Ethik**
+Fähigkeitenansatz – gutes Leben, feministische Ethik
+**Krieg und Frieden**
+Ursachen von Krieg und Terrorismus, Theorien des gerechten Krieges, aktive Friedenssicherung, Völkerrecht, Frieden und Gerechtigkeit
+**Schultypenspezifische Vertiefung**
+In besonderer Weise ist auf die mit der jeweiligen Schulform verbundenen Schwerpunkte einzugehen.
+10. Semester:
+**Humanismus**
+Säkulare Gesellschaft, humanistische Lebensgestaltung“)
 
 ## Anl. 1/11
 <!-- {"label":"Anl. 1/11","id":"NOR40235030","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
@@ -11881,6 +12021,13 @@ Eine Blockung in bestimmten Teilen des Unterrichtsjahres ist möglich.
 Die von einem Leistungsabfall betroffenen Studierenden sollen jene Kompetenzen entwickeln, die ihnen die Erfüllung der Bildungs- und Lehraufgabe des betreffenden Gegenstandes ermöglichen.
 **Lehrstoff:**
 Wie im jeweiligen Jahrgang/Semester des entsprechenden Pflichtgegenstandes unter Beschränkung auf jene Lehrinhalte, bei denen Wiederholungen und Übungen erforderlich sind.
+
+## Anl. 1/1a
+<!-- {"label":"Anl. 1/1a","id":"NOR40253877","since":"2023-09-01","amended_by":"BGBl. II Nr. 207/2023"} -->
+
+**Anlage A1a**
+**ZWEISPRACHIGE EINJÄHRIGE FACHSCHULE FÜR WIRTSCHAFTLICHE BERUFE**
+(Anm.: Anlage A1a als PDF dokumentiert)
 
 ## Anl. 1/2
 <!-- {"label":"Anl. 1/2","id":"NOR40235021","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
@@ -20676,6 +20823,13 @@ Wie Abschnitt V
 Für die weiteren Pflichtgegenstände bzw. für die verbindliche Übung sind die jeweiligen Bildungs- und Lehraufgaben und Lehrstoffe gemäß Abschnitt VI Unterabschnitt A bzw. Unterabschnitt B anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 **Freigegenstände und Unverbindliche Übungen**
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
+
+## Anl. 1/5a
+<!-- {"label":"Anl. 1/5a","id":"NOR40253878","since":"2023-09-01","amended_by":"BGBl. II Nr. 207/2023"} -->
+
+**Anlage A5a**
+**ZWEISPRACHIGE HÖHERE LEHRANSTALT FÜR WIRTSCHAFTLICHE BERUFE**
+(Anm.: Anlage A5a als PDF dokumentiert)
 
 ## Anl. 1/6
 <!-- {"label":"Anl. 1/6","id":"NOR40235025","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
@@ -41838,6 +41992,13 @@ Für die weiteren Pflichtgegenstände sind die jeweiligen Bildungs- und Lehraufg
 **Freigegenstände und Unverbindliche Übungen**
 Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Lehraufgabe und die didaktischen Grundsätze gemäß Abschnitt VI Unterabschnitt C anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
+## Anl. 2/4a
+<!-- {"label":"Anl. 2/4a","id":"NOR40253879","since":"2023-09-01","amended_by":"BGBl. II Nr. 207/2023"} -->
+
+**Anlage B4a**
+**HÖHERE LEHRANSTALT FÜR TOURISMUS – AUFBAULEHRGANG FÜR BERUFSTÄTIGE**
+(Anm.: Anlage B4a als PDF dokumentiert)
+
 ## Anl. 2/5
 <!-- {"label":"Anl. 2/5","id":"NOR40235037","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
 
@@ -56517,7 +56678,142 @@ Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Le
 
 **Anlage C4a**
 **HÖHERE LEHRANSTALT FÜR HAIRSTYLING, VISAGISTIK UND MASKENBILDNEREI**
-(Anm.: Anlage C4a als PDF dokumentiert)
+(Anm.: Anlage C4a als PDF dokumentiert
+Die Novellierungsanweisungen der Novelle BGBl. II Nr. 207/2023 konnte nicht eingearbeitet werden und lauten:
+11. In Anlage C4a (Höhere Lehranstalt für Hairstyling, Visagistik und Maskenbildnerei) Abschnitt I (Stundentafel) wird in Abschnitt A.1 (Stammbereich) die den Pflichtgegenstand Religion betreffende Zeile durch folgende Zeile ersetzt:
+| „1. | Religion/Ethik12 | 2 | 2 | 2 | 2 | 2 | 10 | (III)/III“ |
+12. In Anlage C4a Abschnitt I wird nach der den Abschnitt I betreffenden Fußnote 11 folgende Fußnote 12 eingefügt:
+„12 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.“
+13. In Anlage C4a Abschnitt VI (Bildungs- und Lehraufgaben und Lehrstoffe der einzelnen Unterrichtsgegenstände) Unterabschnitt A.1 (Stammbereich) wird nach der Überschrift dieses Unterabschnittes der folgende, den Unterrichtsgegenstand Ethik betreffende, Unterabschnitt eingefügt:
+**„1. ETHIK**
+**Bildungs- und Lehraufgabe**
+Der Ethikunterricht ist den grundlegenden Menschen- und Freiheitsrechten verpflichtet. Er zielt auf begründetes Argumentieren und Reflektieren im Hinblick auf Fragen der Ethik und Moral ab.
+Der Ethikunterricht soll Schülerinnen und Schüler zu selbstständiger Reflexion über gelingende Lebensgestaltung befähigen, ihnen Orientierungshilfen geben und sie zur fundierten Auseinandersetzung mit Grundfragen der eigenen Existenz und des Zusammenlebens anleiten.
+In der Auseinandersetzung mit unterschiedlichen philosophischen, weltanschaulichen, kulturellen und religiösen Traditionen und Menschenbildern leistet der Ethikunterricht einen Beitrag zur Persönlichkeitsentwicklung. Hierbei sollen die Fähigkeit und die Bereitschaft der Schülerinnen und Schüler gestärkt werden, die Würde des Menschen zu achten, Verantwortung für das eigene Leben und Handeln sowie das friedliche Zusammenleben zu übernehmen sowie eine Haltung von Toleranz und Offenheit zu praktizieren.
+Der Ethikunterricht unterstützt die Schülerinnen und Schüler in der Auseinandersetzung mit eigenen Erfahrungen und fördert autonomes und selbstreflektiertes Urteilen und Handeln. Er stärkt die Bereitschaft zu argumentativer Prüfung eigener Haltungen und moralischer (Vor-)Urteile.
+Grundlagenwissenschaft des Ethikunterrichts ist die Philosophie.
+Bezugswissenschaften sind alle Wissenschaften, die das menschliche Handeln erforschen, insbesondere Psychologie, Soziologie, Pädagogik, Anthropologie, Religionswissenschaft, Theologien verschiedener Religionsgemeinschaften, Geschichte, Politikwissenschaft, Rechtswissenschaft, Wirtschaftswissenschaften, Medienwissenschaft, Genderforschung, Informatik, Biologie, Chemie und Medizin. Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+Als Integrationswissenschaft vertieft die Ethik praktisch-philosophische Diskurse durch Erkenntnisse der einschlägigen Bezugswissenschaften und bindet die Ergebnisse an die Gegebenheiten der Lebenswelt zurück.
+**Zentrale fachliche Konzepte**
+Die zentrale fachliche Grundlage des Unterrichtsgegenstandes Ethik ist die Praktische Philosophie.
+Aus den im Lehrstoff abgebildeten Anwendungsbereichen (Themen) entwickelte, für die Lebensgestaltung relevante Problemfragen werden aus drei Perspektiven betrachtet, die einander ergänzen und durchdringen. Dabei wird die Verbindung zu den Bezugswissenschaften hergestellt.
+Die Lebenswirklichkeit der Einzelnen – personale Perspektive:
+Hier wird die Frage nach der Bedeutung des jeweiligen Themas für ein gutes und gelingendes Leben der Einzelnen gestellt. Dafür wird an die Alltagserfahrungen und existenziellen Grunderfahrungen der Schülerinnen und Schüler angeknüpft.
+Das Zusammenleben in der Gesellschaft – gesellschaftliche Perspektive:
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das Zusammenleben in lokalen bis hin zu globalen Kontexten betrachtet. Dabei wird auf die verschiedenen kulturellen, sozialen, ökonomischen und religiösen Hintergründe und Erfahrungen der Schülerinnen und Schüler Rücksicht genommen.
+Wirkmächtige Leitvorstellungen und Ideen – ideengeschichtliche Perspektive:
+Aus dieser Perspektive wird das jeweilige Thema im Hinblick auf das moralisch Gute und Gerechte im Lichte maßgeblicher ethischer Positionen und Begriffe sowie unter Bezugnahme auf kulturelle und religiöse Traditionen betrachtet und reflektiert.
+**Didaktische Grundsätze**
+**Im Unterricht sind folgende Gestaltungsprinzipien anzuwenden:**
+Integration von Lebenswelt, Ethik und Bezugswissenschaften
+Bei der Gestaltung des Ethikunterrichts ist an den Lebenserfahrungen der Schülerinnen und Schüler anzuknüpfen. Diese sind durch relevante Erkenntnisse der Bezugswissenschaften unter Zuhilfenahme ethisch-philosophischer Theorien und Methoden problemorientiert zu diskutieren und zu vertiefen.
+Diskursorientierung
+Mögliche Lösungen moralischer oder lebensgestalterischer Probleme sind diskursiv zu erarbeiten bzw. vorgeschlagene Antworten kritisch zu untersuchen. Dazu sind mannigfaltige (interaktive) Methoden und Gesprächs- und Diskussionsformate einzusetzen.
+Diversitätsgebot
+Auf die Vielfalt unterschiedlicher Weltanschauungen und Menschenbilder ist Rücksicht zu nehmen. Die Auseinandersetzung mit den verschiedenen Positionen ist ergebnisoffen und respektvoll zu gestalten. Der Unterricht ist so zu strukturieren, dass mehrere wohlbegründete, voneinander abweichende Positionierungen möglich sind.
+Fachdidaktische Aufbereitung
+Zur Gestaltung fachspezifischer Lerngelegenheiten sind von den Lehrerinnen und Lehrern Kompetenzbeschreibungen, Anwendungsbereiche und zentrale fachliche Konzepte zu verknüpfen.
+Jedes Unterrichtsthema soll unter Berücksichtigung der drei Perspektiven des zentralen fachlichen Konzepts altersgerecht behandelt werden. Personale, gesellschaftliche und ideengeschichtliche Perspektive sind je nach Lerngruppe und Unterrichtsintention unterschiedlich zu gewichten, wobei eine im Vordergrund stehen kann.
+Es können Exkursionen zu außerschulischen Lernorten durchgeführt und Gespräche, Begegnungen und Workshops mit Expertinnen und Experten ermöglicht werden.
+**Kompetenzmodell, Kompetenzbereiche, Kompetenzbeschreibungen**
+Das Kompetenzmodell gliedert sich in fünf Kompetenzbereiche, die für alle Schulstufen gelten. Die beschriebenen Kompetenzen sind in allen Schulstufen zu entwickeln. Ihr Ausprägungsgrad soll mit aufsteigender Schulstufe komplexer und differenzierter werden.
+Wahrnehmen und Perspektiven einnehmen
+Die Schülerinnen und Schüler können
+- – Situationen und Probleme der individuellen, sozialen und ökologischen Lebenswelt wahrnehmen, beschreiben und deuten und
+- – sich mit Denkweisen, Wertvorstellungen und Lebenswelten anderer auseinandersetzen sowie die eigene Position einordnen.
+Analysieren und Reflektieren
+Die Schülerinnen und Schüler können
+- – ethisch-relevante Texte mit Hilfe fachspezifischer Terminologie und Methoden erschließen und verfassen und
+- – Wissen und Erfahrungen aus unterschiedlichen Fachgebieten und Lebensbereichen aufeinander beziehen und im Lichte ethischer Positionen reflektieren.
+Argumentieren und Urteilen
+Die Schülerinnen und Schüler können
+- – moralische und ethische Grundkonzepte darstellen, ihre historischen, sozioökonomischen und kulturellen Zusammenhänge verstehen und
+- – Argumente kritisch prüfen sowie eigenständige und begründete ethische Urteile fällen.
+Interagieren und Sich-Mitteilen
+Die Schülerinnen und Schüler können
+- – eigene Gedankengänge und die anderer sachgemäß und sprachlich sensibel darstellen und
+- – Auseinandersetzungen auf argumentativer Grundlage konsens- und dissensfähig führen und mit Meinungsverschiedenheiten und Konflikten gewaltfrei umgehen.
+Handlungsoptionen entwickeln
+Die Schülerinnen und Schüler können
+- – durch Handlungsentwürfe zu moralischen Problemen verantwortungsbewusst und ethisch reflektiert Stellung beziehen und
+- – die erworbenen Kompetenzen zu eigenen Lebensentwürfen in Beziehung setzen.
+**Lehrstoff**
+Der Ethikunterricht soll Raum für aktuelle Themen bieten.
+In besonderer Weise ist auf die mit der jeweiligen Schulform verbundenen Schwerpunkte einzugehen.
+I. Jahrgang (1. und 2. Semester)
+**Grundlagen: Philosophische Ethik und Menschenrechte**
+Ethik und Moral, Freiheit und Verantwortung;
+Grundrechte, Kinderrechte
+**Soziale Beziehungen**
+Formen von Familie, Partnerschaft und Freundschaft, Autoritäten, Vorbilder, Jugendkultur
+**Glück**
+Glücksvorstellungen, Glücksethiken, Glücksforschung
+**Sucht und Selbstverantwortung**
+Suchtprävention, Abhängigkeit, die Verantwortung des Einzelnen und der Gesellschaft
+**Natur und Wirtschaft**
+Globale und lokale Umweltthemen, globale Gerechtigkeit, nachhaltige Entwicklung, Nachhaltigkeit, Klima, lebensdienliche Wirtschaft, Konsumentinnen- und Konsumentenethik
+**Religion und Weltanschauung**
+Religionsgemeinschaften und säkulare Weltanschauungen in Österreich;
+Religion und Staat
+II. Jahrgang:
+3. Semester – Kompetenzmodul 3:
+**Prinzipien normativer Ethik**
+Zweck, Nutzen, guter Wille, Gerechtigkeit
+**Medien und Kommunikation**
+Pressefreiheit, digitale Welt, Wahrheit und Manipulation
+**Judentum, Christentum, Islam**
+Glaubensgrundlagen, moralische Richtlinien
+4. Semester – Kompetenzmodul 4:
+**Umgang mit Tieren**
+Moralischer Status von Tieren, Tierrechte, Tierschutz
+**Liebe, Sexualität, Beginn des Lebens**
+Sex und Gender;
+Moralische Dimensionen von Liebe und Sexualität; Reproduktion
+**Konflikte und Konfliktbewältigung**
+Konfliktforschung, Konfliktlösung, gewaltfreie Kommunikation, Respekt und Toleranz
+III. Jahrgang:
+5. Semester – Kompetenzmodul 5:
+**Grundkonzepte der Ethik**
+Tugendethik, Pflichtethik, Nutzenethik
+**Menschenwürde, Menschenrechte, Menschenpflichten**
+Entwicklung und aktuelle Situation;
+**Diversität und Diskriminierung:**
+Integration und Inklusion; Umgang mit Behinderungen, Stereotypen, Fremdheit, interkulturellen Erfahrungen
+**Krankheit und Gesundheit, Ende des Lebens**
+Ärztliches und pflegerisches Berufsethos; gesundheitliche Aspekte des Sports; Umgang mit Alter, Sterben und Tod
+6. Semester – Kompetenzmodul 6:
+**Identitäten und Moralentwicklung**
+Konzepte von Identität, Theorien der Moralentwicklung
+**Wirtschaft und Konsum**
+Markt und Moral, Unternehmensethik, Konsumverhalten
+**Fernöstliche Religionen und Weltanschauungen**
+Glaubensgrundlagen und moralische Richtlinien im Hinduismus, Buddhismus und Konfuzianismus
+IV. Jahrgang:
+7. Semester – Kompetenzmodul 7:
+**Positionen und Begriffe der Ethik**
+Diskursethik, ethischer Relativismus, Verantwortungs- und Gesinnungsethik
+**Moral und Recht**
+Naturrecht und Positives Recht, Strafrecht und Rechtsordnung, Recht auf Widerstand, Zivilcourage, Recht und Gerechtigkeitskonzepte
+**Sport**
+Erlebnisorientierte Dimension, ergebnisorientierte Verpflichtung, Doping, Fairness, Events und Mediatisierung
+8. Semester– Kompetenzmodul 8:
+**Religions- und Moralkritik**
+Atheismus, Agnostizismus, kritische Religiosität; Esoterik und neue religiöse Bewegungen; Spiritualität
+**Technik und Wissenschaft**
+Verantwortung der Wissenschaften, Technikfolgenabschätzung und -bewertung, Trans- und Posthumanismus
+**Schultypenspezifische Vertiefung**
+In besonderer Weise ist auf die mit der jeweiligen Schulform verbundenen Schwerpunkte einzugehen.
+V. Jahrgang– Kompetenzmodul 9:
+9. Semester:
+**Positionen und Begriffe der Ethik**
+Fähigkeitenansatz – gutes Leben, feministische Ethik
+**Krieg und Frieden**
+Ursachen von Krieg und Terrorismus, Theorien des gerechten Krieges, aktive Friedenssicherung, Völkerrecht, Frieden und Gerechtigkeit
+**Schultypenspezifische Vertiefung**
+In besonderer Weise ist auf die mit der jeweiligen Schulform verbundenen Schwerpunkte einzugehen.
+10. Semester:
+**Humanismus**
+Säkulare Gesellschaft, humanistische Lebensgestaltung“)
 
 ## Anl. 3/5
 <!-- {"label":"Anl. 3/5","id":"NOR40253876","since":"2023-09-01","amended_by":"BGBl. II Nr. 207/2023"} -->
@@ -56543,10 +56839,9 @@ Für die Freigegenstände und unverbindlichen Übungen sind die Bildungs- und Le
 | 4. | Design, Schnitt und Produktion |
 | 4.1 | Entwurf- und Modezeichnen2 | 4 | 3 | 2 | 0 | 9 | III |
 | 4.2 | Schnittkonstruktion und Modellgestaltung2 | 5 | 3 | 3 | 3 | 14 | II |
-| 4.3 | Fertigungsverfahren, Verarbeitungstechnik und Experimentelles Design | 17 | 15 | 18 | 19 | 69 | IV |
+| 4.3 | Fertigungsverfahren, Verarbeitungstechnik und Experimentelles Design | 17 | 17 | 18 | 19 | 71 | IV |
 | 5. | Kommunikation |
 | 5.1 | Fachsprache der Mode – Lebende Fremdsprache | 1 | 1 | 0 | 0 | 2 | I |
-| 5.2 | Officemanagement | 0 | 2 | 0 | 0 | 2 | III |
 | Gesamtwochenstundenanzahl | 38 | 38 | 38 | 37 | 151 |
 | B. Pflichtpraktikum3 4 Wochen Betriebspraxis zwischen 2. und 3. Semester |
 | C. Freigegenstände und Unverbindliche Übungen3 |
@@ -56600,10 +56895,7 @@ Die Studierenden
 **LERNERGEBNISSE DES CLUSTERS KOMMUNIKATION**
 Die Studierenden
 - – verfügen im Sinne der Beschäftigungsfähigkeit (Employability) über berufsspezifische Sprach- und Sachkompetenzen für die Bewältigung von Routinesituationen;
-- – können Informationen gliedern und wiedergeben;
-- – können theoretisches Fachwissen in die Praxis umsetzen, weiterentwickeln und ihre Kenntnisse und Fertigkeiten vernetzt einsetzen.
-- – können Informations- und Kommunikationsmedien kritisch bewerten, selbstständig nutzen und situationsgerecht einsetzen;
-- – können bewusst mit Medien umgehen;
+- – können Informationen gliedern und wiedergeben.
 **III. SCHULAUTONOME LEHRPLANBESTIMMUNGEN**
 **Allgemeine Bestimmungen:**
 Schulautonome Lehrplanbestimmungen (§ 6 Abs. 1 SchOG) eröffnen Freiräume durch die Gestaltung der Pflichtgegenstände (ausgenommen ist der Pflichtgegenstand „Religion“), der Freigegenstände und Unverbindlichen Übungen sowie des Förderunterrichts. Für eine sinnvolle Nutzung dieser Freiräume ist die Orientierung an der jeweiligen Bedarfs- und Problemsituation in der Schule oder im Jahrgang sowie an den daraus resultierenden Wunsch- bzw. Zielvorstellungen von wesentlicher Bedeutung. Die Nutzung der schulautonomen Freiräume bedarf eines an den Bedürfnissen der Schülerinnen und Schüler, der Schulpartner insgesamt sowie des schulischen, allgemein-kulturellen und wirtschaftlichen Umfeldes orientierten Konzeptes.
@@ -57470,28 +57762,6 @@ Mündliche und schriftliche berufsbezogene Kommunikation (medienunterstützt):
 zB einfache Handelskorrespondenz und Telefonate (Anfragen, Beantwortung von Anfragen/Angebot, Bestellung, Beschwerden, Reaktion auf Beschwerden), Memos.
 Mündliche und schriftliche Präsentation:
 zB Informationsgespräch, Stilberatungsgespräch, Kommunikationssituationen bei Veranstaltungen wie Modemessen, Moderation von Veranstaltungen wie Modeschauen, Kollektionspräsentation, Beschreibung von Arbeitsabläufen; Broschüre, Flugblatt, Presseaussendung, Bericht.
-**5.2 OFFICEMANAGEMENT**
-2. Semester:
-**Bildungs- und Lehraufgabe:**
-Die Studierenden können
-- – die Grundbestandteile der Computerhardware und des Betriebssystems beschreiben;
-- – Dateien lokal und online verwalten;
-- – freigegebene Netzwerkressourcen nutzen;
-- – Daten in einem vorgegeben Zeitrahmen erfassen und bearbeiten;
-- – Schriftstücke unter Berücksichtigung der ÖNORM erstellen, formatieren und korrigieren;
-- – Bilder in Dokumente einbinden und mit den vorhandenen Tools bearbeiten;
-- – Webseiten aufrufen und die Informationen filtern und nutzen;
-- – gezielt recherchieren, Inhalte drucken, herunterladen und speichern;
-- – Dateien komprimieren und hochladen;
-- – online kommunizieren;
-- – die Grundzüge des Urheberrechts erläutern;
-- – einfache Präsentationen erstellen.
-**Lehrstoff:**
-Hardware, Betriebssysteme und Arbeiten im Netzwerk.
-Textverarbeitung (Grundlagen der Textverarbeitung, Richtlinien und Normen, Schriftstücke, aktuelle Eingabesysteme).
-Einfache Präsentationen.
-Internet, Internetdienste und kollaborative Techniken.
-Gesetzliche Bestimmungen (Grundzüge des Urheberrechts).
 **B. Pflichtpraktikum**
 **Bildungs- und Lehraufgabe:**
 Die Studierenden können
