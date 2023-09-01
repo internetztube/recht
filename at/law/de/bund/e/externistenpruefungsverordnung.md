@@ -41,7 +41,7 @@ Die Zahl der Pflicht- und Wahlfächer gemäß Z 2 und 3 hat zusammen vier zu bet
 (6) Zusatzprüfungen zur Reifeprüfung, die in der Form einer Externistenprüfung abgelegt werden, sind als Externistenprüfungen über den Lehrstoff eines Unterrichtsgegenstandes (Abs. 1 Z 1) abzulegen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40214190","since":"2020-09-01","amended_by":"BGBl. II Nr. 107/2019"} -->
+<!-- {"label":"§ 2","id":"NOR40253236","since":"2023-09-01","amended_by":"BGBl. II Nr. 166/2023"} -->
 
 **Ansuchen um Zulassung zur Externistenprüfung**
 § 2. (1) Der Prüfungskandidat hat das Ansuchen um Zulassung zu einer Externistenprüfung schriftlich bei der Schule, an der die Prüfungskommission ihren Sitz hat, einzubringen. An der Schule müssen die für die gewählte Externistenprüfung erforderlichen Fachprüfer zur Verfügung stehen. Das Ansuchen hat zu enthalten:
@@ -49,7 +49,7 @@ Die Zahl der Pflicht- und Wahlfächer gemäß Z 2 und 3 hat zusammen vier zu bet
 - 2. die Angabe der Schulart (Form, Fachrichtung);
 - 3. den in Betracht kommenden Lehrplan und bei Externistenprüfungen gemäß § 1 Abs. 1 Z 4 die in Betracht kommende Prüfungsordnung;
 - 4. die gewählten Prüfungsgebiete
-  - a) bei Externistenprüfungen gemäß § 1 Abs. 1 Z 1 bis 4, sofern der Lehrplan alternative Pflichtgegenstände (einschließlich Wahlpflichtgegenstände) oder die Wahl zwischen mehreren Fremdsprachen vorsieht,
+  - a) bei Externistenprüfungen gemäß § 1 Abs. 1 Z 1 bis 4, sofern der Lehrplan alternative Pflichtgegenstände (einschließlich Wahlpflichtgegenstände), die Wahl zwischen mehreren Fremdsprachen oder die Unterrichtsgegenstände Religion und Ethik vorsieht,
   - b. bei Externistenprüfungen gemäß § 1 Abs. 1 Z 1 bis 3 bei Pflichtgegenständen mit Leistungsdifferenzierung unter Angabe des gewählten Leistungsniveaus, sofern dieses aus der Bezeichnung des Prüfungsgebietes nicht hervorgeht,
   - c) bei Vorprüfungen gemäß § 9 Abs. 4 im Rahmen von Externistenreifeprüfungen und Externistenreife- und Diplomprüfungen, sofern die entsprechende Vorprüfungsverordnung eine Wahlmöglichkeit vorsieht,
   - d) bei Hauptprüfungen im Rahmen von Externistenreifeprüfungen, Externistenreife- und Diplomprüfungen, Externistendiplomprüfungen und Externistenabschlußprüfungen, sofern die entsprechenden Reifeprüfungs-, Reife- und Diplomprüfungs-, Diplomprüfungs- und Abschlußprüfungsverordnungen eine Wahlmöglichkeit vorsehen;
@@ -68,8 +68,8 @@ Die Studienberechtigungsprüfung (§ 1 Abs. 5a) ist an der Schule abzulegen, die
 - 5. im Falle des § 3 Abs. 5 den Nachweis über den erfolgreichen Abschluß der achten Schulstufe (§ 28 Abs. 3 bis 5 des Schulunterrichtsgesetzes) oder einer höheren Schulstufe, sofern dieser Nachweis nicht bereits durch Z 4 erbracht wird,
 - 6. im Falle des § 3 Abs. 3 den Nachweis der Erfüllung der besonderen Zulassungsvoraussetzungen, sofern dieser Nachweis nicht bereits durch Z 4 erbracht wird und
 - 7. im Falle des § 1 Abs. 5a (Studienberechtigungsprüfung) den Nachweis der besonderen Zulassungsvoraussetzungen gemäß § 8c des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, welche spätestens zum Zeitpunkt des erstmaligen Antrittes zur Prüfung vorliegen müssen, sofern dieser Nachweis nicht bereits durch Z 4 erbracht wird.
-(3) Prüfungskandidaten, die einer gesetzlich anerkannten Kirche oder Religionsgesellschaft angehören, können auch um Zulassung zur Externistenprüfung aus dem Prüfungsgebiet „Religion” ansuchen, sofern zur Zeit des Ansuchens an der Schule, an der die Prüfungskommission ihren Sitz hat, Religionsunterricht dieser gesetzlich anerkannten Kirche oder Religionsgesellschaft abgehalten wird.
-(Anm.: Abs. 4 aufgehoben durch BGBl. II Nr. 230/2016)
+(3) Prüfungskandidaten, die einer gesetzlich anerkannten Kirche oder Religionsgesellschaft angehören, können, sofern der Lehrplan den Unterrichtsgegenstand Ethik nicht vorsieht, auch um Zulassung zur Externistenprüfung aus dem Prüfungsgebiet „Religion” ansuchen, sofern zur Zeit des Ansuchens an der Schule, an der die Prüfungskommission ihren Sitz hat, Religionsunterricht dieser gesetzlich anerkannten Kirche oder Religionsgesellschaft abgehalten wird.
+(4) Sieht der Lehrplan die Unterrichtsgegenstände Religion und Ethik vor, so haben Prüfungskandidatinnen und -kandidaten von Externistenprüfungen gemäß § 1 Abs. 1 um Zulassung zur Externistenprüfung aus einem der beiden Prüfungsgebiete anzusuchen.
 (5) Über das Ansuchen hat der Vorsitzende der Prüfungskommission zu entscheiden.
 
 ## § 2a
@@ -157,11 +157,16 @@ Eine Befreiung ist nur in dem Maß zulässig, als zumindest eine Teilprüfung de
 (6) Prüfungsanforderungen und -methoden von Studienberechtigungsprüfungen (§ 1 Abs. 5a) sind unter Abweichung von Abs. 1, 3 und 4 der Anlage 10 zu entnehmen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12120558","since":"1993-09-01","amended_by":"BGBl. Nr. 671/1993"} -->
+<!-- {"label":"§ 7","id":"NOR40253238","since":"2023-09-01","amended_by":"BGBl. II Nr. 166/2023"} -->
 
 **Prüfungsgebiete, Form und Dauer der Externistenprüfung über einzelne Schulstufen**
 § 7. (1) Die Externistenprüfung über einzelne Schulstufen (§ 1 Abs. 1 Z 2) hat den im Lehrplan vorgeschriebenen Lehrstoff aller Pflichtgegenstände der betreffenden Schulstufe(n) entsprechend der Zulassung (§ 3 Abs. 6) zu umfassen.
-(2) Die Externistenprüfung gemäß Abs. 1 umfaßt nicht die im § 1 Abs. 2 genannten Unterrichtsgegenstände, sowie den Unterrichtsgegenstand Religion, sofern dieser nicht gewählt wurde.
+(2) Die Externistenprüfung gemäß Abs. 1 umfasst
+- 1. nicht die in § 1 Abs. 2 genannten Unterrichtsgegenstände,
+- 2. den Unterrichtsgegenstand Religion dann, wenn er gemäß § 2 Abs. 3 oder 4 gewählt wurde,
+- 3. den Unterrichtsgegenstand Ethik dann, wenn
+  - a) er im Lehrplan vorgesehen ist und
+  - b) nicht gemäß § 2 Abs. 4 der Unterrichtsgegenstand Religion gewählt wurde.
 (3) Externistenprüfungen können nur über den Lehrstoff eines geltenden Lehrplanes oder eines Lehrplanes abgelegt werden, der nicht länger als drei Jahre vor der Ablegung der Externistenprüfung außer Kraft getreten ist. Hat ein Prüfungskandidat einen Teil der Externistenprüfung nach einem länger als drei Jahre nicht mehr geltenden Lehrplan abgelegt, so hat er eine Prüfung über den durch den neuen Lehrplan gegenüber dem außer Kraft getretenen Lehrplan vorgesehenen zusätzlichen Lehrstoff abzulegen; dies gilt auch bei Anrechnungen gemäß § 4. Legt der Prüfungskandidat eine Externistenprüfung über mehrere Schulstufen ab, so gilt die Frist von drei Jahren nur für die letzte Schulstufe und verlängert sich diese Frist für die vorhergehenden Schulstufen um den entsprechenden Zeitraum.
 (4) § 6 Abs. 3 bis 5 sind anzuwenden.
 
@@ -173,14 +178,14 @@ Eine Befreiung ist nur in dem Maß zulässig, als zumindest eine Teilprüfung de
 (2) § 6 Abs. 3 bis 5 sowie § 7 Abs. 2 und 3 sind anzuwenden.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40186480","since":"2017-04-01","amended_by":"BGBl. II Nr. 230/2016"} -->
+<!-- {"label":"§ 9","id":"NOR40253239","since":"2023-09-01","amended_by":"BGBl. II Nr. 166/2023"} -->
 
 **Prüfungsgebiete, Form und Dauer der Externistenreifeprüfung, der Externistenreife- und Diplomprüfung, der Externistendiplomprüfung und der Externistenabschlußprüfung**
 § 9. (1) Die Externistenreifeprüfungen, die Externistenreife- und Diplomprüfungen, die Externistendiplomprüfungen und die Externistenabschlußprüfungen (§ 1 Abs. 1 Z 4) bestehen aus Zulassungsprüfungen, allfälligen Vorprüfungen und der Hauptprüfung.
 (1a) Externistenreifeprüfungen, Externistenreife- und Diplomprüfungen, Externistendiplomprüfungen und Externistenabschlussprüfungen können nur über den Lehrstoff eines Lehrplanes und nach einer Prüfungsordnung abgelegt werden, die nicht länger als drei Jahre vor der Ablegung der Hauptprüfung nicht mehr anzuwenden sind. Hat ein Prüfungskandidat einen Teil der betreffenden Externistenprüfung nach einem länger als drei Jahre nicht mehr geltenden Lehrplan abgelegt, so hat er eine Prüfung über den durch den neuen Lehrplan gegenüber dem außer Kraft getretenen Lehrplan vorgesehenen zusätzlichen Lehrstoff abzulegen; dies gilt auch bei Anrechnungen gemäß § 4.
 (2) Auf die Hauptprüfung sind die Bestimmungen über die Prüfungsgebiete der Verordnung über jene Reifeprüfung, Reife- und Diplomprüfung, Diplomprüfung bzw. Abschlußprüfung anzuwenden, der die Externistenprüfung entspricht; hiebei ist jene Fassung der betreffenden Verordnung anzuwenden, die gleichzeitig mit jenem Lehrplan in Geltung steht oder gestanden ist, über den der Prüfungskandidat die betreffende Externistenprüfung ablegt. Kommen für einen Lehrplan mehrere Prüfungsordnungen in Betracht, so ist die jüngere Prüfungsordnung anzuwenden. Nicht anzuwenden sind jene Bestimmungen der Prüfungsordnungen, die mit dem Schulbesuch im Zusammenhang stehen. Die Festsetzung der nicht vom Prüfungskandidaten zu wählenden Prüfungsgebiete im Rahmen einer Hauptprüfung gemäß § 1 Abs. 1 Z 4 ist vom Vorsitzenden der Prüfungskommission vorzunehmen und dem Prüfungskandidaten zusammen mit der Zulassung zur ersten Zulassungsprüfung bekanntzugeben.
 (3) Zulassungsprüfungen sind abzulegen
-- 1. über den im Lehrplan vorgeschriebenen Lehrstoff aller Pflichtgegenstände, die nicht ein Prüfungsgebiet der mündlichen Vorprüfung im Sinne des Abs. 4 oder des mündlichen Teiles der Hauptprüfung bilden, im Umfang aller Stufen ab der 9. Schulstufe, wobei auf § 1 Abs. 2 und § 2 Abs. 3 Bedacht zu nehmen ist,
+- 1. über den im Lehrplan vorgeschriebenen Lehrstoff aller Pflichtgegenstände, die nicht ein Prüfungsgebiet der mündlichen Vorprüfung im Sinne des Abs. 4 oder des mündlichen Teiles der Hauptprüfung bilden, im Umfang aller Stufen ab der 9. Schulstufe, wobei auf § 1 Abs. 2 und § 2 Abs. 4 Bedacht zu nehmen ist,
 - 2. bei Prüfungsgebieten, die mehrere Pflichtgegenstände umfassen, über den Lehrstoff jener Pflichtgegenstände, die nicht Gegenstand der Hauptprüfung sein werden, im Umfang aller Stufen ab der 9. Schulstufe,
 - 2a. in nicht durch Z 1 und 2 erfassten, nicht oder mit „Nicht genügend“ beurteilten Pflichtgegenständen über jene im Lehrplan ab der 10. Schulstufe vorgeschriebenen Lehrstoffe, über die eine erfolgreiche Ablegung einer Semesterprüfung nicht nachgewiesen wird,
 - 3. in nicht durch Z 1 und 2 erfaßten Pflichtgegenständen, sofern sie lehrplanmäßig ab der neunten Schulstufe in mehr als zwei Schuljahren unterrichtet werden, über den im Lehrplan vorgesehenen Lehrstoff für die den letzten zwei Stufen des betreffenden Pflichtgegenstandes vorangehenden Stufen ab der 9. Schulstufe und
