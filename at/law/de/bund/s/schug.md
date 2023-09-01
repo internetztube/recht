@@ -153,7 +153,7 @@ geben.
 (3) Der Stundenplan ist derart zu erstellen, dass am Ende des Unterrichtsjahres die Erfüllung der lehrplanmäßig vorgesehenen Unterrichtszeiten durch jeden Schüler und jede Schülerin rechnerisch nachvollziehbar ist. Dies hat mit der Maßgabe zu erfolgen, dass sich in den einzelnen Unterrichtsgegenständen durch die Festlegung von Unterrichtsstunden als Unterrichtseinheiten mit weniger oder mehr als 50 Minuten gemäß den Bestimmungen des Schulzeitgesetzes 1985, BGBl. Nr. 77/1985, die Anzahl der Unterrichtseinheiten je Unterrichtswoche für Schülerinnen und Schüler sowie für Lehrpersonen nicht erhöht; über die Unterrichtswoche hinausgehende Blockungen bleiben davon unberührt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40247610","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
+<!-- {"label":"§ 11","id":"NOR40247609","since":"2023-09-01","amended_by":"BGBl. I Nr. 165/2022"} -->
 
 **Pflichtgegenstände und verbindliche Übungen**
 § 11. (1) Soweit alternative Pflichtgegenstände vorgesehen sind, haben die Schüler zwischen diesen zu wählen. Die Wahl hat anlässlich der Aufnahme in die Schule oder innerhalb einer vom Schulleiter zu Beginn des 2. Semesters der vorangehenden Schulstufe vorzusehenden Frist von mindestens drei Tagen und längstens einer Woche zu erfolgen. Erfolgt innerhalb dieser Fristen keine Wahl, so hat der Schulleiter dem Schüler nach dessen Anhörung einen der alternativen Pflichtgegenstände zuzuweisen. Die Wahl bzw. die Zuweisung gilt für alle Schulstufen, in welchen der Pflichtgegenstand lehrplanmäßig geführt wird. An der Polytechnischen Schule ist die Frist für die Wahl alternativer Pflichtgegenstände innerhalb der ersten zehn Wochen des Unterrichtsjahres festzulegen; dieser ist eine Orientierungsphase von mindestens vier und längstens acht Wochen vorzulagern. Daran anschließend kann eine Schwerpunktphase vorgesehen werden, die spätestens mit Ablauf des ersten Semesters endet.
@@ -451,7 +451,7 @@ geben.
 zu enthalten. Z 1 gilt nicht in den Fällen des § 4 Abs. 2 lit. a, wenn und insoweit die Schülerin oder der Schüler wegen mangelnder Kenntnis der Unterrichtssprache im Sinne des § 3 Abs. 1 lit. b die erforderlichen Leistungen nicht erbringt.
 
 ## § 22a
-<!-- {"label":"§ 22a","id":"NOR40244997","since":"2022-09-01","amended_by":"BGBl. I Nr. 96/2022"} -->
+<!-- {"label":"§ 22a","id":"NOR40245003","since":"2023-09-01","amended_by":"BGBl. I Nr. 96/2022"} -->
 
 **Semesterzeugnis**
 § 22a. (1) An zumindest dreijährigen mittleren und höheren Schulen kann die Schulleitung mit Zustimmung des Schulgemeinschaftsausschusses festlegen, dass ab der 10. Schulstufe für jede Schülerin und jeden Schüler einer Schulart, Schulform oder Fachrichtung am Ende jedes Semesters ein Semesterzeugnis auszustellen ist und die Bestimmungen über die semestrierte Oberstufe anzuwenden sind. Die Schulleitung kann diese Anordnung mit Zustimmung des Schulgemeinschaftsausschusses bis spätestens 1. Februar mit Wirkung frühestens ab dem folgenden Schuljahr erlassen oder aufheben. Die Anordnungen der Schulleitung können jeweils nur aufsteigend in Kraft treten.
@@ -481,6 +481,20 @@ zu enthalten. Z 1 gilt nicht in den Fällen des § 4 Abs. 2 lit. a, wenn und ins
 (7) Wenn ein Schüler aus einer Schule zu einem Zeitpunkt ausscheidet, in dem über das Ergebnis des Schulbesuches ein Semesterzeugnis noch nicht ausgestellt werden kann, ist auf sein Verlangen eine Schulbesuchsbestätigung auszustellen, wobei sich die Beurteilung auf die bis zu diesem Zeitpunkt vom Schüler erbrachten Leistungen zu beziehen hat.
 (Anm. Abs. 8 aufgehoben durch Art. 2 Z 3, BGBl. I Nr. 170/2021)
 
+## § 22b
+<!-- {"label":"§ 22b","id":"NOR40245001","since":"2023-09-01","amended_by":"BGBl. I Nr. 96/2022"} -->
+
+**Besuch von Unterrichtsgegenständen eines anderen Semesters oder einer anderen Schulstufe**
+§ 22b. (1) Über den Besuch des Unterrichtsgegenstandes oder der Unterrichtsgegenstände in einem höheren Semester oder einer höheren Schulstufe ist der Schülerin oder dem Schüler ein Zeugnis auszustellen, welches insbesondere zu enthalten hat:
+- 1. Die Bezeichnung der Schule,
+- 2. die Personalien der Schülerin oder des Schülers,
+- 3. den Namen der unterrichtenden Lehrperson,
+- 4. die Bezeichnung des Lehrplanes,
+- 5. die Bezeichnung des Unterrichtsgegenstandes sowie des Semesters oder der Schulstufe,
+- 6. die Beurteilung der Leistungen sowie
+- 7. Ort und Datum der Ausstellung, Unterschrift der Lehrperson und der Schulleitung oder (bei Abteilungsgliederung) des Abteilungsvorstandes sowie Rundsiegel der Schule.
+(2) Wird ein bereits besuchter Unterrichtsgegenstand, ausgenommen bei der Wiederholung einer Schulstufe, erneut besucht und werden die bei diesem Unterrichtsbesuch erbrachten Leistungen besser beurteilt, als beim vorangegangenen Besuch dieses Unterrichtsgegenstandes, verliert das betreffende Zeugnis oder Semesterzeugnis seine Gültigkeit; es ist einzuziehen und es ist ein neues Zeugnis oder Semesterzeugnis mit der besseren Beurteilung auszustellen.
+
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40244998","since":"2022-07-01","amended_by":"BGBl. I Nr. 96/2022"} -->
 
@@ -501,7 +515,7 @@ hiebei darf die Gesamtanzahl der Beurteilungen mit „Nicht genügend“ gemäß
 (6) Die Beurteilung der Leistungen des Schülers bei der Wiederholungsprüfung hat durch den Lehrer des betreffenden Unterrichtsgegenstandes in der betreffenden Klasse (Prüfer) gemeinsam mit einem zweiten vom Schulleiter zu bestimmenden Lehrer (Beisitzer) zu erfolgen. Im Fall der Verhinderung des als Prüfer in Betracht kommenden Lehrers sowie im Falle des Abs. 3 sind sowohl der Prüfer als auch der Beisitzer vom Schulleiter zu bestellen. Prüfer und Beisitzer sollen den betreffenden Unterrichtsgegenstand unterrichten oder für ihn lehrbefähigt sein. Über den Verlauf der Prüfung ist eine schriftliche Aufzeichnung zu führen. Wenn eine Einigung über die Beurteilung nicht zustande kommt, hat der Schulleiter zu entscheiden.
 
 ## § 23a
-<!-- {"label":"§ 23a","id":"NOR40230640","since":"2021-09-01","amended_by":"BGBl. I Nr. 19/2021"} -->
+<!-- {"label":"§ 23a","id":"NOR40244999","since":"2023-09-01","amended_by":"BGBl. I Nr. 96/2022"} -->
 
 **Semesterprüfung**
 § 23a. (1) Schülerinnen und Schüler der semestrierten Oberstufe, die ab der 10. Schulstufe in einem oder in mehreren Pflichtgegenständen oder Freigegenständen in einem Semester nicht oder mit „Nicht genügend“ beurteilt wurden, sind berechtigt, in diesen Unterrichtsgegenständen eine Semesterprüfung abzulegen. Eine einen Pflichtgegenstand betreffende Semesterprüfung, die nicht oder mit „Nicht genügend“ beurteilt wurde, darf ein Mal wiederholt werden. Eine einen Freigegenstand betreffende Semesterprüfung darf nicht wiederholt werden, es gilt § 12 Abs. 4 sinngemäß.
@@ -514,6 +528,11 @@ hiebei darf die Gesamtanzahl der Beurteilungen mit „Nicht genügend“ gemäß
 (8) Die Beurteilung der Leistungen der Schülerin oder des Schülers bei der Semesterprüfung erfolgt durch die Prüferin oder den Prüfer. Sie ist sodann unter Einbeziehung der im Semester in allen Kompetenzbereichen erbrachten Leistungen höchstens mit „Befriedigend“ als Leistungsbeurteilung für das betreffende Semester festzusetzen; diese Einschränkung gilt nicht für Semesterprüfungen nach unverschuldet nicht absolvierten Nachtragsprüfungen oder für Semesterprüfungen über praktische Unterrichtsgegenstände bei unverschuldetem Versäumen der Stundenzahl gemäß § 20 Abs. 4. § 18 Abs. 2 bis 8, 10 und 12 ist anzuwenden, und zwar Abs. 12 dritter Satz mit der Maßgabe, dass an die Stelle des Jahreszeugnisses das Semesterzeugnis tritt.. Bei positiver Beurteilung verliert das betreffende Semesterzeugnis seine Gültigkeit; es ist einzuziehen und ein neues Semesterzeugnis auszustellen.
 (9) Bei gerechtfertigter Verhinderung ist ein neuer Prüfungstermin möglichst zeitnah zum versäumten Termin anzuberaumen. Ungerechtfertigte Verhinderung führt zu Terminverlust.
 (10) Die Prüferin oder der Prüfer hat Aufzeichnungen über den Verlauf der Semesterprüfung, insbesondere über die gestellten Fragen und die Beurteilung einschließlich der zur Beurteilung führenden Erwägungen zu führen.
+(11) An Schulen, an denen eine Festlegung nach § 36a Abs. 1a getroffen wurde, gelten die Abs. 1 bis 10 mit der Maßgabe, dass
+- 1. abweichend von Abs. 3 Semesterprüfungen und deren Wiederholung jedenfalls auch in dem auf die Semesterbeurteilung folgenden Semester abgelegt werden können,
+- 2. Schülerinnen und Schüler gemäß Abs. 1 auf Ansuchen berechtigt sind, nach Maßgabe der organisatorischen Möglichkeiten innerhalb der darauffolgenden zwei Semester die betreffenden Unterrichtsgegenstände durch einen Unterrichtsbesuch gemäß § 11 Abs. 6b zu wiederholen, und ein damit erfolgreich abgeschlossener Unterrichtsgegenstand dieselbe Wirkung entfaltet wie eine positiv absolvierte Semesterprüfung und
+- 3. Schülerinnen und Schüler auf Ansuchen berechtigt sind, einen nicht oder mit „Nicht genügend“ beurteilten Wahlpflichtgegenstand im darauffolgenden Semester durch den Besuch eines denselben Pflichtgegenstand betreffenden Wahlpflichtgegenstandes auf der gleichen Schulstufe zu ersetzen, sofern dem nicht pädagogische, didaktische oder organisatorische Gründe entgegenstehen.
+Die Ansuchen gemäß Z 2 und Z 3 sind bis zu einem von der Schulleitung festzulegenden Zeitpunkt zu stellen. Wird ein nicht oder mit „Nicht genügend“ beurteilter Wahlpflichtgegenstand gemäß Z 3 durch einen anderen Wahlpflichtgegenstand ersetzt und wird dieser Wahlpflichtgegenstand erfolgreich abgeschlossen, ist der ersetzende Wahlpflichtgegenstand dem betreffenden Semester zuzurechnen und hat die Beurteilung im ersetzten Wahlpflichtgegenstand keinen Einfluss auf die Berechtigung zum Aufsteigen (§ 25 Abs. 11) oder zur Ablegung der Hauptprüfung gemäß § 36a Abs. 1a.
 
 ## § 23b
 <!-- {"label":"§ 23b","id":"NOR40230621","since":"2021-09-01","amended_by":"BGBl. I Nr. 19/2021"} -->
@@ -544,7 +563,7 @@ hiebei darf die Gesamtanzahl der Beurteilungen mit „Nicht genügend“ gemäß
 (2) Wenn nicht schulpflichtige außerordentliche Schülerinnen oder Schüler innerhalb der ersten beiden Monate beantragen, dass ihre Leistungen in den von ihnen besuchten Unterrichtsgegenständen beurteilt werden oder dass, falls eine entsprechende Festlegung gemäß § 18a Abs. 1 erster Satz getroffen wurde, eine Information über die Lern- und Entwicklungssituation zu erfolgen hat, sind die §§ 17 bis 21 und § 23 anzuwenden. In diesem Fall hat die Schulbesuchsbestätigung auch die Beurteilung der Leistungen in den Unterrichtsgegenständen bzw. die Information über die Lern- und Entwicklungssituation zu enthalten.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40247614","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
+<!-- {"label":"§ 25","id":"NOR40247613","since":"2023-09-01","amended_by":"BGBl. I Nr. 165/2022"} -->
 
 **6. ABSCHNITT**
 **AUFSTEIGEN, WIEDERHOLEN VON SCHULSTUFEN**
@@ -593,30 +612,6 @@ Im Zweifel ist der Schüler einer Einstufungsprüfung und allenfalls auch einer 
 - 3. eine Überforderung in körperlicher und geistiger Hinsicht nicht zu befürchten ist.
 Im Zweifel ist der Schüler einer Einstufungsprüfung und allenfalls auch einer schulpsychologischen und/oder schulärztlichen Untersuchung zu unterziehen.
 (3) Entscheidungen über Ansuchen auf Grund der Abs. 1 und 2 sind den Schülern unverzüglich unter Angabe der Gründe und, sofern dem Ansuchen nicht vollinhaltlich stattgegeben wurde, der Belehrung über die Widerspruchsmöglichkeit bekannt zu geben.
-
-## § 26b
-<!-- {"label":"§ 26b","id":"NOR40230622","since":"2021-09-01"} -->
-
-**Überspringen einzelner Unterrichtsgegenstände**
-§ 26b. (1) Schüler der 10. oder einer höheren Schulstufe an zumindest dreijährigen mittleren oder höheren Schulen, die über einen oder mehrere Unterrichtsgegenstände Semesterprüfungen gemäß § 23b erfolgreich abgelegt haben, sind nach Maßgabe der organisatorischen Möglichkeiten auf Ansuchen berechtigt, im folgenden Semester den oder die betreffenden Unterrichtsgegenstände im entsprechend höheren Semester zu besuchen (Begabungsförderung).
-(2) Das Ansuchen gemäß Abs. 1 ist bis zu einem vom Schulleiter festzulegenden Zeitpunkt zu stellen. Die Zuweisung zu einer bestimmten Klasse oder die Abweisung des Ansuchens hat durch den Schulleiter zu erfolgen.
-(3) Die im Rahmen des Unterrichtsbesuches erbrachten Leistungen sind vom unterrichtenden Lehrer zu beurteilen. Die Beurteilung gilt als Beurteilung für das betreffende Semester.
-(4) Dem Schüler ist ein Zeugnis über den Besuch des Unterrichtsgegenstandes oder der Unterrichtsgegenstände im betreffenden (höheren) Semester auszustellen, welches insbesondere zu enthalten hat:
-- 1. Die Bezeichnung der Schule,
-- 2. die Personalien des Schülers,
-- 3. den Namen des unterrichtenden Lehrers,
-- 4. die Bezeichnung des Lehrplanes,
-- 5. die Bezeichnung des Unterrichtsgegenstandes sowie des Semesters,
-- 7. die Beurteilung der Leistungen sowie
-- 8. Ort und Datum der Ausstellung, Unterschrift des Lehrers und des Schulleiters oder (bei Abteilungsgliederung) des Abteilungsvorstandes sowie Rundsiegel der Schule.
-
-## § 26c
-<!-- {"label":"§ 26c","id":"NOR40230623","since":"2021-09-01"} -->
-
-**Zeitweise Teilnahme am Unterricht einzelner Unterrichtsgegenstände in einem höheren Semester**
-§ 26c. (1) Nach Maßgabe der organisatorischen Möglichkeiten kann für Schüler der 10. oder einer höheren Schulstufe von zumindest dreijährigen mittleren oder höheren Schulen die zeitweise Teilnahme am Unterricht einzelner Unterrichtsgegenstände in einem höheren Semester auf Ansuchen ermöglicht werden (Begabungsförderung).
-(2) Das Ansuchen gemäß Abs. 1 ist bis zu einem vom Schulleiter festzulegenden Zeitpunkt zu stellen. Die Zuweisung zu einer bestimmten Klasse oder die Abweisung des Ansuchens hat durch den Schulleiter zu erfolgen.
-(3) Die zeitweise Teilnahme am Unterricht in einem höheren Semester dient der Vorbereitung auf die gemäß § 23b abzulegende Semesterprüfung. Die im Rahmen dieses Unterrichtsbesuches erbrachten Leistungen sind nicht zu beurteilen.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40245004","since":"2022-07-01","amended_by":"BGBl. I Nr. 96/2022"} -->
@@ -844,10 +839,15 @@ Die zuständige Schulbehörde hat bei der Festlegung von Prüfungsterminen gemä
 (5) Im Falle der gerechtfertigten Verhinderung ist der Prüfungskandidat berechtigt, die betreffende Prüfung oder die betreffenden Prüfungen nach Wegfall des Verhinderungsgrundes sowie nach Maßgabe der organisatorischen Möglichkeit im selben Prüfungstermin abzulegen.
 
 ## § 36a
-<!-- {"label":"§ 36a","id":"NOR40230642","since":"2021-01-08","amended_by":"BGBl. I Nr. 19/2021"} -->
+<!-- {"label":"§ 36a","id":"NOR40245007","since":"2023-09-01","amended_by":"BGBl. I Nr. 96/2022"} -->
 
 **Zulassung zur Prüfung**
 § 36a. (1) Zur Ablegung der Hauptprüfung sind vorbehaltlich der Bestimmungen des § 36 Abs. 2 Z 1 und 1a sowie Abs. 3 alle Prüfungskandidatinnen und Prüfungskandidaten berechtigt, die die letzte lehrplanmäßig vorgesehene Schulstufe im Sinne des § 25 Abs. 1 oder Abs. 10 erfolgreich abgeschlossen haben.
+(1a) An Schulen, an denen die semestrierte Oberstufe geführt wird, kann die Schulleitung nach Anhörung des Schulgemeinschaftsausschusses und mit Zustimmung der Schulbehörde festlegen, dass abweichend von Abs. 1 die Prüfungskandidatinnen und Prüfungskandidaten zur Ablegung der Hauptprüfung nur dann berechtigt sind, wenn
+- 1. deren Semesterzeugnisse ab der 10. Schulstufe in allen Pflichtgegenständen eine Beurteilung aufweisen und in keinem Pflichtgegenstand die Note „Nicht genügend“ enthalten,
+- 2. deren Semesterzeugnisse ab der 10. Schulstufe in allen verbindlichen Übungen einen Teilnahmevermerk aufweisen und
+- 3. diese sämtliche im Lehrplan vorgesehenen Pflichtpraktika und Praktika zurückgelegt haben. § 11 Abs. 10 findet Anwendung.
+Die Bestimmungen des § 36 Abs. 2 Z 1 und 1a sowie Abs. 3 bleiben unberührt. Diese Festlegung ist für alle Klassen und Jahrgänge einer Schule (Schulart, Schulform, Fachrichtung) auf der 10. Schulstufe zu treffen. Die Schulleitung kann diese Anordnung nach Anhörung des Schulgemeinschaftsausschusses und mit Zustimmung der Schulbehörde aufheben. Die Anordnung der Schulleitung kann jeweils nur aufsteigend in Kraft treten.
 (2) Die erstmalige Zulassung zum Antreten zur Vorprüfung, zur abschließenden Arbeit sowie zur Klausurprüfung (mit Ausnahme von allfälligen mündlichen Kompensationsprüfungen) und zur mündlichen Prüfung im Haupttermin erfolgt von Amts wegen. Auf Antrag des Prüfungskandidaten ist dieser zum erstmaligen Antreten zur abschließenden Prüfung zu einem späteren Termin zuzulassen, wenn wichtige Gründe dies rechtfertigen. Bei negativer Beurteilung von schriftlichen Klausurarbeiten ist der Prüfungskandidat auf Antrag im selben Prüfungstermin zu zusätzlichen mündlichen Kompensationsprüfungen zuzulassen. Jede Zulassung zu einer Wiederholung von Teilprüfungen der Vorprüfung oder von Prüfungsgebieten der Hauptprüfung erfolgt auf Antrag des Prüfungskandidaten.
 (3) Ein nicht gerechtfertigtes Fernbleiben von einer Vorprüfung, einem Prüfungsgebiet der Klausurprüfung oder einer oder mehrerer Teilprüfungen der mündlichen Prüfung oder der Wiederholung der Vorprüfung, einer Klausurprüfung oder einer Teilprüfung der mündlichen Prüfung (ohne eine innerhalb der Anmeldefrist zulässige Zurücknahme des Antrages) führt zum Verlust einer Wiederholungsmöglichkeit (§ 40 Abs. 1) für das betreffende Prüfungsgebiet oder die betreffende Teilprüfung bzw. der mündlichen Kompensationsmöglichkeit.
 
@@ -966,7 +966,7 @@ Die zuständige Schulbehörde hat bei der Festlegung von Prüfungsterminen gemä
 (2) Personen gemäß Abs. 1 (zB Erziehungsberechtigte, qualifizierte Personen aus den Bereichen Sport, Musik ua.) werden funktionell als Bundesorgane tätig. § 56 Abs. 2 findet Anwendung.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40203773","since":"2018-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
+<!-- {"label":"§ 45","id":"NOR40245011","since":"2023-09-01","amended_by":"BGBl. I Nr. 96/2022"} -->
 
 **Fernbleiben von der Schule**
 § 45. (1) Das Fernbleiben vom Unterricht ist nur zulässig:
@@ -975,7 +975,7 @@ Die zuständige Schulbehörde hat bei der Festlegung von Prüfungsterminen gemä
 - c) bei Befreiung von der Teilnahme an einzelnen Unterrichtsgegenständen (§ 11 Abs. 6).
 (2) Eine gerechtfertigte Verhinderung ist insbesondere: Krankheit des Schülers; mit der Gefahr der Übertragung verbundene Krankheit von Hausangehörigen des Schülers; Krankheit der Eltern oder anderer Angehöriger, wenn sie vorübergehend der Hilfe des Schülers unbedingt bedürfen; außergewöhnliche Ereignisse im Leben des Schülers oder in der Familie des Schülers; Ungangbarkeit des Schulweges oder schlechte Witterung, wenn die Gesundheit des Schülers dadurch gefährdet ist; Dauer der Beschäftigungsverbote im Sinne der Bestimmungen über den Mutterschutz.
 (3) Der Schüler hat den Klassenvorstand oder den Schulleiter von jeder Verhinderung ohne Aufschub mündlich oder schriftlich unter Angabe des Grundes zu benachrichtigen. Auf Verlangen des Klassenvorstandes oder des Schulleiters hat die Benachrichtigung jedenfalls schriftlich zu erfolgen. Bei einer länger als eine Woche dauernden Erkrankung oder Erholungsbedürftigkeit oder bei häufigerem krankheitsbedingtem kürzerem Fernbleiben kann der Klassenvorstand oder der Schulleiter die Vorlage eines ärztlichen Zeugnisses verlangen, sofern Zweifel darüber bestehen, ob eine Krankheit oder Erholungsbedürftigkeit gegeben war.
-(4) Auf Ansuchen des Schülers kann für einzelne Stunden bis zu einem Tag der Klassenvorstand, darüber hinaus der Schulleiter (der Abteilungsvorstand) die Erlaubnis zum Fernbleiben aus wichtigen Gründen erteilen. Wichtige Gründe können jedenfalls Tätigkeiten im Rahmen der Schülervertretung sowie die zeitweise Teilnahme am Unterricht in einem anderen als dem besuchten Semester gemäß § 26c sein.
+(4) Auf Ansuchen des Schülers kann für einzelne Stunden bis zu einem Tag der Klassenvorstand, darüber hinaus der Schulleiter (der Abteilungsvorstand) die Erlaubnis zum Fernbleiben aus wichtigen Gründen erteilen. Wichtige Gründe können jedenfalls Tätigkeiten im Rahmen der Schülervertretung sowie die zeitweise Teilnahme am Unterricht in einem anderen als dem besuchten Semester oder der besuchten Schulstufe gemäß § 11 Abs. 6b sein.
 (5) Wenn ein Schüler einer mittleren oder höheren Schule länger als eine Woche oder fünf nicht zusammenhängende Schultage oder 30 Unterrichtsstunden im Unterrichtsjahr dem Unterricht fernbleibt, ohne das Fernbleiben zu rechtfertigen (Abs. 3) und auch auf schriftliche Aufforderung hin eine Mitteilung binnen einer Woche nicht eintrifft, so gilt der Schüler als vom Schulbesuch abgemeldet (§ 33 Abs. 2 lit. c). Die Wiederaufnahme des Schülers ist nur mit Bewilligung des Schulleiters zulässig, die nur dann zu erteilen ist, wenn das Fernbleiben nachträglich gerechtfertigt wird und die Unterlassung der Mitteilung an die Schule aus rücksichtswürdigen Gründen unterblieben ist.
 (6) Für die der Schulpflicht unterliegenden Schüler sind anstelle der vorhergehenden Absätze § 9, § 22 Abs. 3 und § 23 des Schulpflichtgesetzes 1985 anzuwenden.
 (7) Das Fernbleiben vom Betreuungsteil an ganztägigen Schulformen ist nur zulässig:
@@ -1490,17 +1490,17 @@ Maßnahmen gemäß Z 1 und 3 bedürfen der Zustimmung der einsichts- und urteils
 § 69. Macht die minderjährige Schülerin oder der minderjährige Schüler von der ihr oder ihm eingeräumten Befugnis zum selbständigen Handeln in den im § 68 angeführten Angelegenheiten keinen Gebrauch, so sind die Erziehungsberechtigten zum Handeln befugt. In den Fällen des § 68, in denen Handlungen der minderjährigen Schülerin oder des minderjährigen Schülers an Fristen gebunden sind, erlischt die Befugnis der Erziehungsberechtigten zum Handeln nach Ablauf von drei Werktagen, gerechnet vom Zeitpunkt des Fristablaufes. Im Falle eines Tätigwerdens der Erziehungsberechtigten gemäß der ihnen im ersten Satz eingeräumten Befugnis sind deren Handlungen ausschlaggebend; dies gilt nicht für die Anmeldung zur Teilnahme am Freigegenstand Religion an Berufsschulen.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40196965","since":"2019-01-01","amended_by":"BGBl. I Nr. 138/2017"} -->
+<!-- {"label":"§ 70","id":"NOR40245012","since":"2023-09-01","amended_by":"BGBl. I Nr. 96/2022"} -->
 
 **Verfahren**
 § 70. (1) Soweit zur Durchführung von Verfahren andere Organe als die Schulbehörden berufen sind, finden die allgemeinen Verfahrensbestimmungen des AVG keine Anwendung und sind in den nachstehend angeführten Angelegenheiten die Absätze 2 bis 4 anzuwenden:
 - a) Aufnahme in die Schule und Übertritt in eine andere Schulart oder eine andere Form oder Fachrichtung einer Schulart (§§ 3 bis 5, 29 bis 31),
 - b) Zulassung zu Aufnahms- und Eignungsprüfungen (§ 6),
-- c) Besuch von Pflichtgegenständen, Freigegenständen, verbindlichen und unverbindlichen Übungen, des Förderunterrichtes, des Betreuungsteils an ganztägigen Schulen, das Überspringen einzelner Unterrichtsgegenstände sowie die zeitweise Teilnahme am Unterricht in einem höheren Semester (§§ 11, 12, 12a, 26b, 26c),
+- c) Besuch von Pflichtgegenständen, Freigegenständen, verbindlichen und unverbindlichen Übungen, des Förderunterrichtes, des Betreuungsteils an ganztägigen Schulen, das Überspringen einzelner Unterrichtsgegenstände sowie die Teilnahme am Unterricht in einem anderen als dem besuchten Semester oder in einer anderen als der besuchten Schulstufe (§§ 11, 12, 12a),
 - d) Festlegung besonderer Lehrplanmaßnahmen für Schüler mit sonderpädagogischem Förderbedarf (§ 17 Abs. 4 lit. b),
 - e) Bestimmung von Beurteilungsgrundlagen gemäß § 18 Abs. 12,
 - f) Stundung von Feststellungsprüfungen (§ 20 Abs. 3),
-- g) Maßnahmen der Begabungsförderung (§§ 26, 26a, 26b, 26c),
+- g) Maßnahmen der Begabungsförderung und sonstiger Teilnahme am Unterricht eines anderen Semesters oder einer anderen Schulstufe (§§ 11 Abs. 6b, 26, 26a),
 - h) Verlängerung der Höchstdauer des Schulbesuches (§ 32 Abs. 8),
 - i) Zulassung zu abschließenden Prüfungen einschließlich Vorprüfungen und Zusatzprüfungen in einer anderen als der beantragten Form und Nichtzulassung zu diesen Prüfungen sowie Zulassung zu Externistenprüfungen (§§ 36a, 40 bis 42),
 - j) Fernbleiben von der Schule (§ 45),
@@ -1890,7 +1890,7 @@ Anwendung.
 - „2. im Übrigen innerhalb der ersten sieben Wochen des Schuljahres, innerhalb von sieben Wochen nach den Weihnachtsferien und innerhalb der letzten neun Wochen des Unterrichtsjahres.“
 
 ## § 82c
-<!-- {"label":"§ 82c","id":"NOR40245014","since":"2022-09-01","amended_by":"BGBl. I Nr. 96/2022"} -->
+<!-- {"label":"§ 82c","id":"NOR40245015","since":"2023-09-01","amended_by":"BGBl. I Nr. 96/2022"} -->
 
 **Übergangsrecht betreffend die semestrierte Oberstufe**
 § 82c. (1) An zumindest dreijährigen mittleren und höheren Schulen, an denen ab der 10. Schulstufe aufgrund § 82e in der Fassung des Bundesgesetzes BGBl. I Nr. 232/2021 im Schuljahr 2022/23 oder 2023/24 die Bestimmungen der semestrierten Oberstufe
