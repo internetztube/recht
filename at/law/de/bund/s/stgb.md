@@ -823,7 +823,7 @@ in allen übrigen Fällen.
 § 73. Sofern das Gesetz nicht ausdrücklich auf die Verurteilung durch ein inländisches Gericht abstellt, stehen ausländische Verurteilungen inländischen gleich, wenn sie den Rechtsbrecher wegen einer Tat schuldig sprechen, die auch nach österreichischem Recht gerichtlich strafbar ist, und in einem den Grundsätzen des Art. 6 der europäischen Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, entsprechenden Verfahren ergangen sind.
 
 ## § 74
-<!-- {"label":"§ 74","id":"NOR40239797","since":"2021-12-11","amended_by":"BGBl. I Nr. 201/2021"} -->
+<!-- {"label":"§ 74","id":"NOR40254282","since":"2023-09-01","amended_by":"BGBl. I Nr. 100/2023"} -->
 
 **Andere Begriffsbestimmungen**
 § 74. (1) Im Sinn dieses Bundesgesetzes ist
@@ -1289,29 +1289,29 @@ ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 720 Tagess�
 (4) Der Täter ist nur auf Verlangen des Verletzten zu verfolgen. Wird die Tat jedoch von einem Beamten in Ausübung seines Amtes oder unter Ausnützung der ihm durch seine Amtstätigkeit gebotenen Gelegenheit begangen, so hat die Staatsanwaltschaft den Täter mit Ermächtigung des Verletzten zu verfolgen.
 
 ## § 118a
-<!-- {"label":"§ 118a","id":"NOR40173635","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
+<!-- {"label":"§ 118a","id":"NOR40254197","since":"2023-09-01","amended_by":"BGBl. I Nr. 99/2023"} -->
 
 **Widerrechtlicher Zugriff auf ein Computersystem**
 § 118a. (1) Wer sich zu einem Computersystem, über das er nicht oder nicht allein verfügen darf, oder zu einem Teil eines solchen durch Überwindung einer spezifischen Sicherheitsvorkehrung im Computersystem in der Absicht Zugang verschafft,
 - 1. sich oder einem anderen Unbefugten Kenntnis von personenbezogenen Daten zu verschaffen, deren Kenntnis schutzwürdige Geheimhaltungsinteressen des Betroffenen verletzt, oder
 - 2. einem anderen durch die Verwendung von im System gespeicherten und nicht für ihn bestimmten Daten, deren Kenntnis er sich verschafft, oder durch die Verwendung des Computersystems einen Nachteil zuzufügen,
-ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
-(2) Wer die Tat in Bezug auf ein Computersystem, das ein wesentlicher Bestandteil der kritischen Infrastruktur (§ 74 Abs. 1 Z 11) ist, begeht, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(2) Wer die Tat in Bezug auf ein Computersystem, das ein wesentlicher Bestandteil der kritischen Infrastruktur (§ 74 Abs. 1 Z 11) ist, begeht, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (3) Der Täter ist nur mit Ermächtigung des Verletzten zu verfolgen.
-(4) Wer die Tat nach Abs. 1 im Rahmen einer kriminellen Vereinigung begeht, ist mit Freiheitsstrafe bis zu zwei Jahren, wer die Tat nach Abs. 2 im Rahmen einer kriminellen Vereinigung begeht, mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(4) Wer die Tat nach Abs. 1 im Rahmen einer kriminellen Vereinigung begeht, ist mit Freiheitsstrafe bis zu drei Jahren, wer die Tat nach Abs. 2 im Rahmen einer kriminellen Vereinigung begeht, mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 
 ## § 119
-<!-- {"label":"§ 119","id":"NOR40077298","since":"2006-07-01","amended_by":"BGBl. I Nr. 56/2006"} -->
+<!-- {"label":"§ 119","id":"NOR40254198","since":"2023-09-01","amended_by":"BGBl. I Nr. 99/2023"} -->
 
 **Verletzung des Telekommunikationsgeheimnisses**
-§ 119. (1) Wer in der Absicht, sich oder einem anderen Unbefugten vom Inhalt einer im Wege einer Telekommunikation oder eines Computersystems übermittelten und nicht für ihn bestimmten Nachricht Kenntnis zu verschaffen, eine Vorrichtung, die an der Telekommunikationsanlage oder an dem Computersystem angebracht oder sonst empfangsbereit gemacht wurde, benützt, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+§ 119. (1) Wer in der Absicht, sich oder einem anderen Unbefugten vom Inhalt einer im Wege einer Telekommunikation oder eines Computersystems übermittelten und nicht für ihn bestimmten Nachricht Kenntnis zu verschaffen, eine Vorrichtung, die an der Telekommunikationsanlage oder an dem Computersystem angebracht oder sonst empfangsbereit gemacht wurde, benützt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 (2) Der Täter ist nur mit Ermächtigung des Verletzten zu verfolgen.
 
 ## § 119a
-<!-- {"label":"§ 119a","id":"NOR40033808","since":"2002-10-01","amended_by":"BGBl. I Nr. 134/2002"} -->
+<!-- {"label":"§ 119a","id":"NOR40254199","since":"2023-09-01","amended_by":"BGBl. I Nr. 99/2023"} -->
 
 **Missbräuchliches Abfangen von Daten**
-§ 119a. (1) Wer in der Absicht, sich oder einem anderen Unbefugten von im Wege eines Computersystems übermittelten und nicht für ihn bestimmten Daten Kenntnis zu verschaffen und dadurch, dass er die Daten selbst benützt, einem anderen, für den sie nicht bestimmt sind, zugänglich macht oder veröffentlicht, sich oder einem anderen einen Vermögensvorteil zuzuwenden oder einem anderen einen Nachteil zuzufügen, eine Vorrichtung, die an dem Computersystem angebracht oder sonst empfangsbereit gemacht wurde, benützt oder die elektromagnetische Abstrahlung eines Computersystems auffängt, ist, wenn die Tat nicht nach § 119 mit Strafe bedroht ist, mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+§ 119a. (1) Wer in der Absicht, sich oder einem anderen Unbefugten von im Wege eines Computersystems übermittelten und nicht für ihn bestimmten Daten Kenntnis zu verschaffen und dadurch, dass er die Daten selbst benützt, einem anderen, für den sie nicht bestimmt sind, zugänglich macht oder veröffentlicht, sich oder einem anderen einen Vermögensvorteil zuzuwenden oder einem anderen einen Nachteil zuzufügen, eine Vorrichtung, die an dem Computersystem angebracht oder sonst empfangsbereit gemacht wurde, benützt oder die elektromagnetische Abstrahlung eines Computersystems auffängt, ist, wenn die Tat nicht nach § 119 mit Strafe bedroht ist, mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 (2) Der Täter ist nur mit Ermächtigung des Verletzten zu verfolgen.
 
 ## § 120
@@ -1332,39 +1332,39 @@ ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tage
 (3) Der Täter ist nur mit Ermächtigung der verletzten Person zu verfolgen.
 
 ## § 121
-<!-- {"label":"§ 121","id":"NOR40173637","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
+<!-- {"label":"§ 121","id":"NOR40254200","since":"2023-09-01","amended_by":"BGBl. I Nr. 99/2023"} -->
 
 **Verletzung von Berufsgeheimnissen**
-§ 121. (1) Wer ein Geheimnis offenbart oder verwertet, das den Gesundheitszustand einer Person betrifft und das ihm bei berufsmäßiger Ausübung eines gesetzlich geregelten Gesundheitsberufes oder bei berufsmäßiger Beschäftigung mit Aufgaben der Verwaltung einer Krankenanstalt oder eines anderen Gesundheitsdiensteanbieters (§ 2 Z 2 des Gesundheitstelematikgesetzes 2012, BGBl. I Nr. 111/2012) oder mit Aufgaben der Kranken-, der Unfall-, der Lebens- oder der Sozialversicherung ausschließlich kraft seines Berufes anvertraut worden oder zugänglich geworden ist und dessen Offenbarung oder Verwertung geeignet ist, ein berechtigtes Interesse der Person zu verletzen, die seine Tätigkeit in Anspruch genommen hat oder für die sie in Anspruch genommen worden ist, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+§ 121. (1) Wer ein Geheimnis offenbart oder verwertet, das den Gesundheitszustand einer Person betrifft und das ihm bei berufsmäßiger Ausübung eines gesetzlich geregelten Gesundheitsberufes oder bei berufsmäßiger Beschäftigung mit Aufgaben der Verwaltung einer Krankenanstalt oder eines anderen Gesundheitsdiensteanbieters (§ 2 Z 2 des Gesundheitstelematikgesetzes 2012, BGBl. I Nr. 111/2012) oder mit Aufgaben der Kranken-, der Unfall-, der Lebens- oder der Sozialversicherung ausschließlich kraft seines Berufes anvertraut worden oder zugänglich geworden ist und dessen Offenbarung oder Verwertung geeignet ist, ein berechtigtes Interesse der Person zu verletzen, die seine Tätigkeit in Anspruch genommen hat oder für die sie in Anspruch genommen worden ist, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 (1a) Ebenso ist zu bestrafen, wer widerrechtlich von einer Person die Offenbarung (Einsichtnahme oder Verwertung) von Geheimnissen ihres Gesundheitszustandes in der Absicht verlangt, den Erwerb oder das berufliche Fortkommen dieser oder einer anderen Person für den Fall der Weigerung zu schädigen oder zu gefährden.
-(2) Wer die Tat begeht, um sich oder einem anderen einen Vermögensvorteil zuzuwenden oder einem anderen einen Nachteil zuzufügen, ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 720 Tagessätzen zu bestrafen.
+(2) Wer die Tat begeht, um sich oder einem anderen einen Vermögensvorteil zuzuwenden oder einem anderen einen Nachteil zuzufügen, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (3) Ebenso ist ein von einem Gericht oder einer anderen Behörde für ein bestimmtes Verfahren bestellter Sachverständiger zu bestrafen, der ein Geheimnis offenbart oder verwertet, das ihm ausschließlich kraft seiner Sachverständigentätigkeit anvertraut worden oder zugänglich geworden ist und dessen Offenbarung oder Verwertung geeignet ist, ein berechtigtes Interesse der Person zu verletzen, die seine Tätigkeit in Anspruch genommen hat oder für die sie in Anspruch genommen worden ist.
 (4) Den Personen, die eine der in den Abs. 1 und 3 bezeichneten Tätigkeiten ausüben, stehen ihre Hilfskräfte, auch wenn sie nicht berufsmäßig tätig sind, sowie die Personen gleich, die an der Tätigkeit zu Ausbildungszwecken teilnehmen.
 (5) Der Täter ist nicht zu bestrafen, wenn die Offenbarung oder Verwertung nach Inhalt und Form durch ein öffentliches oder ein berechtigtes privates Interesse gerechtfertigt ist.
-(6) Der Täter ist nur auf Verlangen des in seinem Interesse an der Geheimhaltung Verletzten (Abs. 1 und 3) zu verfolgen.
+(6) Der Täter ist nur mit Ermächtigung des in seinem Interesse an der Geheimhaltung Verletzten (Abs. 1 und 3) zu verfolgen.
 
 ## § 122
-<!-- {"label":"§ 122","id":"NOR40173638","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
+<!-- {"label":"§ 122","id":"NOR40254201","since":"2023-09-01","amended_by":"BGBl. I Nr. 99/2023"} -->
 
 **Verletzung eines Geschäfts- oder Betriebsgeheimnisses**
-§ 122. (1) Wer ein Geschäfts- oder Betriebsgeheimnis (Abs. 3) offenbart oder verwertet, das ihm bei seiner Tätigkeit in Durchführung einer durch Gesetz oder behördlichen Auftrag vorgeschriebenen Aufsicht, Überprüfung oder Erhebung anvertraut oder zugänglich geworden ist, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
-(2) Wer die Tat begeht, um sich oder einem anderen einen Vermögensvorteil zuzuwenden oder einem anderen einen Nachteil zuzufügen, ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 720 Tagessätzen zu bestrafen.
+§ 122. (1) Wer ein Geschäfts- oder Betriebsgeheimnis (Abs. 3) offenbart oder verwertet, das ihm bei seiner Tätigkeit in Durchführung einer durch Gesetz oder behördlichen Auftrag vorgeschriebenen Aufsicht, Überprüfung oder Erhebung anvertraut oder zugänglich geworden ist, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(2) Wer die Tat begeht, um sich oder einem anderen einen Vermögensvorteil zuzuwenden oder einem anderen einen Nachteil zuzufügen, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (3) Unter Abs. 1 fällt nur ein Geschäfts- oder Betriebsgeheimnis, das der Täter kraft Gesetzes zu wahren verpflichtet ist und dessen Offenbarung oder Verwertung geeignet ist, ein berechtigtes Interesse des von der Aufsicht, Überprüfung oder Erhebung Betroffenen zu verletzen.
 (4) Der Täter ist nicht zu bestrafen, wenn die Offenbarung oder Verwertung nach Inhalt und Form durch ein öffentliches oder ein berechtigtes privates Interesse gerechtfertigt ist.
-(5) Der Täter ist nur auf Verlangen des in seinem Interesse an der Geheimhaltung Verletzten (Abs. 3) zu verfolgen.
+(5) Der Täter ist nur mit Ermächtigung des in seinem Interesse an der Geheimhaltung Verletzten (Abs. 3) zu verfolgen.
 
 ## § 123
-<!-- {"label":"§ 123","id":"NOR40173639","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
+<!-- {"label":"§ 123","id":"NOR40254202","since":"2023-09-01","amended_by":"BGBl. I Nr. 99/2023"} -->
 
 **Auskundschaftung eines Geschäfts- oder Betriebsgeheimnisses**
-§ 123. (1) Wer ein Geschäfts- oder Betriebsgeheimnis mit dem Vorsatz auskundschaftet, es zu verwerten, einem anderen zur Verwertung zu überlassen oder der Öffentlichkeit preiszugeben, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
-(2) Der Täter ist nur auf Verlangen des Verletzten zu verfolgen.
+§ 123. (1) Wer ein Geschäfts- oder Betriebsgeheimnis mit dem Vorsatz auskundschaftet, es zu verwerten, einem anderen zur Verwertung zu überlassen oder der Öffentlichkeit preiszugeben, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+(2) Der Täter ist nur mit Ermächtigung des Verletzten zu verfolgen.
 
 ## § 124
-<!-- {"label":"§ 124","id":"NOR40173640","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
+<!-- {"label":"§ 124","id":"NOR40254203","since":"2023-09-01","amended_by":"BGBl. I Nr. 99/2023"} -->
 
 **Auskundschaftung eines Geschäfts- oder Betriebsgeheimnisses zugunsten des Auslands**
-§ 124. (1) Wer ein Geschäfts- oder Betriebsgeheimnis mit dem Vorsatz auskundschaftet, daß es im Ausland verwertet, verwendet oder sonst ausgewertet werde, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
+§ 124. (1) Wer ein Geschäfts- oder Betriebsgeheimnis mit dem Vorsatz auskundschaftet, daß es im Ausland verwertet, verwendet oder sonst ausgewertet werde, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 (2) Ebenso ist zu bestrafen, wer ein Geschäfts- oder Betriebsgeheimnis, zu dessen Wahrung er verpflichtet ist, der Verwertung, Verwendung oder sonstigen Auswertung im Ausland preisgibt.
 
 ## § 125
@@ -1414,15 +1414,16 @@ ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tage
 - 3. die Tat als Mitglied einer kriminellen Vereinigung begeht.
 
 ## § 126c
-<!-- {"label":"§ 126c","id":"NOR40239798","since":"2021-12-11","amended_by":"BGBl. I Nr. 201/2021"} -->
+<!-- {"label":"§ 126c","id":"NOR40254204","since":"2023-09-01","amended_by":"BGBl. I Nr. 99/2023"} -->
 
 **Missbrauch von Computerprogrammen oder Zugangsdaten**
 § 126c. (1) Wer
-- 1. ein Computerprogramm, das nach seiner besonderen Beschaffenheit ersichtlich zur Begehung eines widerrechtlichen Zugriffs auf ein Computersystem (§ 118a), einer Verletzung des Telekommunikationsgeheimnisses (§ 119), eines missbräuchlichen Abfangens von Daten (§ 119a), einer Datenbeschädigung (§ 126a) oder einer Störung der Funktionsfähigkeit eines Computersystems (§ 126b) geschaffen oder adaptiert worden ist, oder eine vergleichbare solche Vorrichtung oder
+- 1. ein Computerprogramm, das nach seiner besonderen Beschaffenheit ersichtlich zur Begehung einer Datenbeschädigung (§ 126a), einer Störung der Funktionsfähigkeit eines Computersystems (§ 126b) oder eines betrügerischen Datenverarbeitungsmissbrauchs (§ 148a) geschaffen oder adaptiert worden ist, oder eine vergleichbare solche Vorrichtung oder
 - 2. ein Computerpasswort, einen Zugangscode oder vergleichbare Daten, die den Zugriff auf ein Computersystem oder einen Teil davon ermöglichen,
 mit dem Vorsatz herstellt, einführt, vertreibt, veräußert, sonst zugänglich macht, sich verschafft oder besitzt, dass sie zur Begehung einer der in Z 1 genannten strafbaren Handlungen gebraucht werden, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
-(1a) Wer die Tat nach Abs. 1 in Bezug auf einen betrügerischen Datenverarbeitungsmissbrauch (§ 148a) begeht, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
+(1a) Wer die Tat nach Abs. 1 in Bezug auf einen widerrechtlichen Zugriff auf ein Computersystem (§ 118a), eine Verletzung des Telekommunikationsgeheimnisses (§ 119) oder ein missbräuchliches Abfangen von Daten (§ 119a) begeht, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen. Ebenso ist zu bestrafen, wer die Tat nach Abs. 1 in Bezug auf eine Datenbeschädigung nach § 126a Abs. 2 bis Abs. 4, die Störung der Funktionsfähigkeit eines Computersystems nach § 126b Abs. 2 bis Abs. 4 oder einen betrügerischen Datenverarbeitungsmissbrauch nach § 148a Abs. 2 bis Abs. 4 begeht.
 (2) Nach Abs. 1 oder Abs. 1a ist nicht zu bestrafen, wer freiwillig verhindert, dass das in Abs. 1 genannte Computerprogramm oder die damit vergleichbare Vorrichtung oder das Passwort, der Zugangscode oder die damit vergleichbaren Daten in der in den §§ 118a, 119, 119a, 126a, 126b oder 148a bezeichneten Weise gebraucht werden. Besteht die Gefahr eines solchen Gebrauches nicht oder ist sie ohne Zutun des Täters beseitigt worden, so ist er nicht zu bestrafen, wenn er sich in Unkenntnis dessen freiwillig und ernstlich bemüht, sie zu beseitigen.
+(3) Mit Freiheitsstrafe bis zu drei Jahren ist zu bestrafen, wer die Tat nach Abs. 1 oder Abs. 1a in Bezug auf ein Computerprogramm oder eine damit vergleichbare Vorrichtung oder ein Computerpasswort, einen Zugangscode oder damit vergleichbare Daten begeht, die geeignet sind, eine Beeinträchtigung wesentlicher Bestandteile der kritischen Infrastruktur (§ 74 Abs. 1 Z 11) zu verursachen.
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR12029671","since":"1988-03-01","amended_by":"BGBl. Nr. 605/1987"} -->
@@ -2926,7 +2927,7 @@ ein falsches Beweismittel herstellt oder ein echtes verfälscht, vernichtet, bes
 § 260. Wer ein Wehrmittel oder eine Einrichtung oder Anlage, die ausschließlich oder vorwiegend der Landesverteidigung oder dem Schutz der Zivilbevölkerung gegen Kriegsgefahren dient, oder einen dafür bestimmten Werkstoff entgegen einer übernommenen Verpflichtung nicht oder fehlerhaft herstellt oder liefert und dadurch wissentlich die Landesverteidigung, die Schlagkraft des Bundesheeres oder eines Teiles des Bundesheeres oder den Schutz der Zivilbevölkerung gefährdet, ist, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 
 ## § 261
-<!-- {"label":"§ 261","id":"NOR40136989","since":"2012-04-01","amended_by":"BGBl. I Nr. 12/2012"} -->
+<!-- {"label":"§ 261","id":"NOR40254283","since":"2023-09-01","amended_by":"BGBl. I Nr. 100/2023"} -->
 
 **Achtzehnter Abschnitt**
 **Strafbare Handlungen bei Wahlen und Volksabstimmungen**
@@ -3356,7 +3357,7 @@ ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 § 303. Ein Beamter, der grob fahrlässig (§ 6 Abs. 3) durch eine gesetzwidrige Beeinträchtigung oder Entziehung der persönlichen Freiheit oder durch eine gesetzwidrige Hausdurchsuchung einen anderen an seinen Rechten schädigt, ist mit Freiheitsstrafe bis zu drei Monaten oder mit Geldstrafe bis zu 180 Tagessätzen zu bestrafen.
 
 ## § 304
-<!-- {"label":"§ 304","id":"NOR40219965","since":"2019-12-28","amended_by":"BGBl. I Nr. 111/2019"} -->
+<!-- {"label":"§ 304","id":"NOR40254284","since":"2023-09-01","amended_by":"BGBl. I Nr. 100/2023"} -->
 
 **Bestechlichkeit**
 § 304. (1) Ein Amtsträger oder Schiedsrichter, der für die pflichtwidrige Vornahme oder Unterlassung eines Amtsgeschäfts einen Vorteil für sich oder einen Dritten fordert, annimmt oder sich versprechen lässt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen. Ebenso ist zu bestrafen, wer als von einem Gericht oder einer anderen Behörde für ein bestimmtes Verfahren bestellter Sachverständiger für die Erstattung eines unrichtigen Befundes oder Gutachtens einen Vorteil für sich oder einen Dritten fordert, annimmt oder sich versprechen lässt.
@@ -3364,7 +3365,7 @@ ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 (3) Wer ausschließlich nach § 74 Abs. 1 Z 4a lit. b letzte Alternative Amtsträger ist, ist nach dieser Bestimmung strafbar, wenn er mit dem Vorsatz handelt, dass durch die Vornahme oder Unterlassung des Amtsgeschäftes die finanziellen Interessen der Union geschädigt oder wahrscheinlich geschädigt werden.
 
 ## § 305
-<!-- {"label":"§ 305","id":"NOR40219966","since":"2019-12-28","amended_by":"BGBl. I Nr. 111/2019"} -->
+<!-- {"label":"§ 305","id":"NOR40254285","since":"2023-09-01","amended_by":"BGBl. I Nr. 100/2023"} -->
 
 **Vorteilsannahme**
 § 305. (1) Ein Amtsträger oder Schiedsrichter, der für die pflichtgemäße Vornahme oder Unterlassung eines Amtsgeschäfts für sich oder einen Dritten einen Vorteil fordert oder einen ungebührlichen Vorteil (Abs. 4) annimmt oder sich versprechen lässt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
@@ -3377,7 +3378,7 @@ ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 (5) § 304 Abs. 3 gilt sinngemäß.
 
 ## § 306
-<!-- {"label":"§ 306","id":"NOR40140766","since":"2013-01-01","amended_by":"BGBl. I Nr. 61/2012"} -->
+<!-- {"label":"§ 306","id":"NOR40254286","since":"2023-09-01","amended_by":"BGBl. I Nr. 100/2023"} -->
 
 **Vorteilsannahme zur Beeinflussung**
 § 306. (1) Ein Amtsträger oder Schiedsrichter, der außer in den Fällen der §§ 304 und 305 mit dem Vorsatz, sich dadurch in seiner Tätigkeit als Amtsträger beeinflussen zu lassen, für sich oder einen Dritten einen Vorteil fordert oder einen ungebührlichen Vorteil (§ 305 Abs. 4) annimmt oder sich versprechen lässt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
@@ -3385,7 +3386,7 @@ ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 (3) Wer lediglich einen geringfügigen Vorteil annimmt oder sich versprechen lässt, ist nach Abs. 1 nicht zu bestrafen, es sei denn, dass die Tat gewerbsmäßig begangen wird.
 
 ## § 307
-<!-- {"label":"§ 307","id":"NOR40219967","since":"2019-12-28","amended_by":"BGBl. I Nr. 111/2019"} -->
+<!-- {"label":"§ 307","id":"NOR40254287","since":"2023-09-01","amended_by":"BGBl. I Nr. 100/2023"} -->
 
 **Bestechung**
 § 307. (1) Wer einem Amtsträger oder Schiedsrichter für die pflichtwidrige Vornahme oder Unterlassung eines Amtsgeschäfts einen Vorteil für ihn oder einen Dritten anbietet, verspricht oder gewährt, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen. Ebenso ist zu bestrafen, wer einem Sachverständigen (§ 304 Abs. 1) für die Erstattung eines unrichtigen Befundes oder Gutachtens einen Vorteil für ihn oder einen Dritten anbietet, verspricht oder gewährt.
@@ -3393,7 +3394,7 @@ ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 (3) Wer die Tat in Bezug auf eine Person begeht, die ausschließlich nach § 74 Abs. 1 Z 4a lit. b letzte Alternative Amtsträger ist, ist nach dieser Bestimmung strafbar, wenn er mit dem Vorsatz handelt, dass durch die Vornahme oder Unterlassung des Amtsgeschäftes die finanziellen Interessen der Union geschädigt oder wahrscheinlich geschädigt werden.
 
 ## § 307a
-<!-- {"label":"§ 307a","id":"NOR40219968","since":"2019-12-28","amended_by":"BGBl. I Nr. 111/2019"} -->
+<!-- {"label":"§ 307a","id":"NOR40254288","since":"2023-09-01","amended_by":"BGBl. I Nr. 100/2023"} -->
 
 **Vorteilszuwendung**
 § 307a. (1) Wer einem Amtsträger oder Schiedsrichter für die pflichtgemäße Vornahme oder Unterlassung eines Amtsgeschäfts einen ungebührlichen Vorteil (§ 305 Abs. 4) für ihn oder einen Dritten anbietet, verspricht oder gewährt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
@@ -3401,14 +3402,14 @@ ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 (3) § 307 Abs. 3 gilt sinngemäß.
 
 ## § 307b
-<!-- {"label":"§ 307b","id":"NOR40140768","since":"2013-01-01","amended_by":"BGBl. I Nr. 61/2012"} -->
+<!-- {"label":"§ 307b","id":"NOR40254289","since":"2023-09-01","amended_by":"BGBl. I Nr. 100/2023"} -->
 
 **Vorteilszuwendung zur Beeinflussung**
 § 307b. (1) Wer außer in den Fällen der §§ 307 und 307a einem Amtsträger oder Schiedsrichter einen ungebührlichen Vorteil (§ 305 Abs. 4) für ihn oder einen Dritten mit dem Vorsatz anbietet, verspricht oder gewährt, ihn dadurch in seiner Tätigkeit als Amtsträger zu beeinflussen, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 (2) Wer die Tat in Bezug auf einen 3 000 Euro übersteigenden Wert des Vorteils begeht, ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen, wer jedoch die Tat in Bezug auf einen 50 000 Euro übersteigenden Wert des Vorteils begeht, ist mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren zu bestrafen.
 
 ## § 308
-<!-- {"label":"§ 308","id":"NOR40140769","since":"2013-01-01","amended_by":"BGBl. I Nr. 61/2012"} -->
+<!-- {"label":"§ 308","id":"NOR40254290","since":"2023-09-01","amended_by":"BGBl. I Nr. 100/2023"} -->
 
 **Verbotene Intervention**
 § 308. (1) Wer für sich oder einen Dritten dafür einen Vorteil fordert, annimmt oder sich versprechen lässt, dass er einen ungebührlichen Einfluss auf die Entscheidungsfindung eines Amtsträgers oder eines Schiedsrichters nehme, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
