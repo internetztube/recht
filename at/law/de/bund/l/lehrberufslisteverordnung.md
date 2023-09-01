@@ -42,7 +42,7 @@ language_status: "official"
 (10) Die Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 243/2023 tritt mit 1. September 2023 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40252381","since":"2023-05-01","amended_by":"BGBl. II Nr. 112/2023"} -->
+<!-- {"label":"Anl. 1","id":"NOR40255276","since":"2023-09-01","amended_by":"BGBl. II Nr. 243/2023"} -->
 
 **Anlage 1 (Lehrberufsliste zu § 1)**
 | Lehrberuf | Lehrzeit in Jahren | Verwandter Lehrberuf | Anrechnung der Lehrzeit auf den verwandten Lehrberuf |
@@ -1792,6 +1792,12 @@ language_status: "official"
 | Straßenerhaltungsfachmann/ Straßenerhaltungsfachfrau | 1. | voll |
 | Tiefbau | 1. | voll |
 | Tiefbauspezialist/Tiefbauspezialistin – Verkehrswegebau – Siedlungswasserbau | 1. | voll |
+| Pflegeassistenz (Ausbildungsversuch) | 3 | Pflegefachassistenz | 1. | voll |
+| 2. | voll |
+| 3. | voll |
+| Pflegefachassistenz (Ausbildungsversuch) | 4 | Pflegeassistenz | 1. | voll |
+| 2. | voll |
+| 3. | voll |
 | Pharmatechnologie | 3,5 | Chemieverfahrenstechnik | 1. 2. | voll voll |
 | Drogist/Drogistin | 1. | voll |
 | Labortechnik | 1. | voll |
