@@ -37,7 +37,7 @@ language_status: "official"
 - 2. er vor Vollendung des sechzehnten Lebensjahres ein Vergehen begeht, ihn kein schweres Verschulden trifft und nicht aus besonderen Gründen die Anwendung des Jugendstrafrechts geboten ist, um den Jugendlichen von strafbaren Handlungen abzuhalten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40221714","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
+<!-- {"label":"§ 5","id":"NOR40250209","since":"2023-09-01","amended_by":"BGBl. I Nr. 223/2022"} -->
 
 **Besonderheiten der Ahndung von Jugendstraftaten**
 § 5. Für die Ahndung von Jugendstraftaten gelten die allgemeinen Strafgesetze, soweit im folgenden nichts anderes bestimmt ist:
@@ -50,6 +50,7 @@ language_status: "official"
 - 5. Das nach Tagessätzen bestimmte Höchstmaß von Geldstrafen wird auf die Hälfte herabgesetzt.
 - 6. Geldstrafen, deren Bemessung sich nach der Höhe eines Wertes, Nutzens oder Schadens richtet, einschließlich Verfallsersatz- und Wertersatzstrafen, sind nur zu verhängen, soweit sie das Fortkommen des Beschuldigten nicht gefährden.
 - 6a. Von der Entscheidung, dass ein Geldbetrag gemäß § 20 Abs. 3 StGB für verfallen zu erklären ist, kann ganz oder zum Teil abgesehen werden, soweit dies den Täter unbillig hart träfe.
+- 6b. Anlass einer strafrechtlichen Unterbringung nach § 21 StGB kann nur eine Tat sein, für die nach den allgemeinen Strafgesetzen lebenslange Freiheitsstrafe oder eine Freiheitsstrafe im Höchstmaß von mindestens zehn Jahren angedroht ist.
 - 7. Für die Einteilung der strafbaren Handlungen nach § 17 StGB und die Anwendung des § 191 StPO ist nicht von den durch die Z 4 geänderten Strafdrohungen auszugehen.
 - 8. Die §§ 37 Abs. 2 und 41 Abs. 2 StGB gelten nicht für Jugendstraftaten.
 - 9. Die §§ 43 und 43a StGB können auch angewendet werden, wenn auf eine Freiheitsstrafe von mehr als zwei bzw. drei Jahren erkannt wird oder zu erkennen wäre.
@@ -145,7 +146,7 @@ nicht geboten erscheint, um den Beschuldigten von der Begehung strafbarer Handlu
 § 18. Das Gericht kann die Probezeit nach einem Schuldspruch unter Vorbehalt der Strafe, nach einer bedingten Strafnachsicht oder einer bedingten Entlassung aus einer wegen einer Jugendstraftat verhängten Freiheitsstrafe nach Ablauf von mindestens einem Jahr vorzeitig beenden und das Absehen vom Strafausspruch, die bedingte Strafnachsicht oder die bedingte Entlassung für endgültig erklären, wenn neue Tatsachen bekräftigen, daß der Verurteilte keine weiteren strafbaren Handlungen begehen werde. Vor der Beschlußfassung ist der Bewährungshelfer zu hören.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40217785","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
+<!-- {"label":"§ 19","id":"NOR40254235","since":"2023-09-01","amended_by":"BGBl. I Nr. 98/2023"} -->
 
 **Sonderbestimmungen für Straftaten junger Erwachsener**
 § 19. (1) Gegen eine Person, die zur Zeit der Tat das einundzwanzigste Lebensjahr noch nicht vollendet hat, darf auf keine strengere als eine Freiheitsstrafe von fünfzehn Jahren erkannt werden. Das Mindestmaß aller angedrohten zeitlichen Freiheitsstrafen richtet sich nach jenem bei Jugendlichen (§ 5 Z 2 lit. a, 3 und 4).
@@ -209,7 +210,7 @@ nicht geboten erscheint, um den Beschuldigten von der Begehung strafbarer Handlu
 § 31a. Jugendstrafsachen sind mit besonderer Beschleunigung zu führen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40164052","since":"2015-01-01","amended_by":"BGBl. I Nr. 71/2014"} -->
+<!-- {"label":"§ 32","id":"NOR40254236","since":"2023-09-01","amended_by":"BGBl. I Nr. 98/2023"} -->
 
 **Besondere Verfahrensbestimmungen**
 § 32. (1) Die Bestimmungen über das Abwesenheitsverfahren sind bei jugendlichen Angeklagten bei sonstiger Nichtigkeit nicht anzuwenden. Ist der Angeklagte zur Hauptverhandlung nicht erschienen, so ist diese zu vertagen und gegebenenfalls die Vorführung des Angeklagten anzuordnen. Ist der Angeklagte jedoch flüchtig oder unbekannten Aufenthalts, so ist gemäß § 197 Abs. 1 StPO vorzugehen.
@@ -260,7 +261,7 @@ nicht geboten erscheint, um den Beschuldigten von der Begehung strafbarer Handlu
 kann die Strafsache gegen den Erwachsenen abgesondert geführt werden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40177404","since":"2016-01-01","amended_by":"BGBl. I Nr. 154/2015"} -->
+<!-- {"label":"§ 35","id":"NOR40254237","since":"2023-09-01","amended_by":"BGBl. I Nr. 98/2023"} -->
 
 **Festnahme und Untersuchungshaft bei jugendlichen Beschuldigten**
 § 35. (1) Wenn und sobald der Zweck der Festnahme (§§ 170 bis 172 StPO) oder der Untersuchungshaft (§ 173 StPO) durch familienrechtliche Verfügungen, allenfalls in Verbindung mit einem gelinderen Mittel (§§ 172 Abs. 2 und 173 Abs. 5 StPO), erreicht werden kann oder bereits erreicht ist, ist der Jugendliche freizulassen. Überdies darf die Untersuchungshaft nur dann verhängt werden, wenn die mit ihr verbundenen Nachteile für die Persönlichkeitsentwicklung und für das Fortkommen des Jugendlichen nicht außer Verhältnis zur Bedeutung der Tat und zu der zu erwartenden Strafe stehen.
@@ -393,7 +394,7 @@ kann die Strafsache gegen den Erwachsenen abgesondert geführt werden.
 (2) Der Bundesminister für Justiz kann mit gemeinnützigen therapeutischen Einrichtungen oder Vereinigungen über die Höhe der nach Abs. 1 vom Bund zu übernehmenden Kosten Verträge nach bürgerlichem Recht abschließen. Die Vereinbarung von verbindlichen Pauschalbeträgen ist zulässig. Der Bundesminister für Justiz kann die Grundsätze der Pauschalierung mit Verordnung festlegen. Dabei ist insbesondere das Betreuungsangebot der Einrichtung oder Vereinigung zu berücksichtigen.
 
 ## § 46a
-<!-- {"label":"§ 46a","id":"NOR40250213","since":"2023-01-01","amended_by":"BGBl. I Nr. 223/2022"} -->
+<!-- {"label":"§ 46a","id":"NOR40254238","since":"2023-09-01","amended_by":"BGBl. I Nr. 98/2023"} -->
 
 **Verfahrensbestimmungen für Strafsachen junger Erwachsener**
 § 46a. (1) Das Strafverfahren wegen einer vor Vollendung des 21. Lebensjahres begangenen Tat obliegt dem die Gerichtsbarkeit in Jugendstrafsachen ausübenden Gericht. Die §§ 28 und 30 sind anzuwenden.
@@ -446,10 +447,10 @@ kann die Strafsache gegen den Erwachsenen abgesondert geführt werden.
 § 51. Soweit sich aus den Bestimmungen dieses Bundesgesetzes nichts anderes ergibt, gelten für den Vollzug von Freiheitsstrafen an Jugendlichen die allgemeinen Vorschriften für den Strafvollzug.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40177415","since":"2016-01-01","amended_by":"BGBl. I Nr. 154/2015"} -->
+<!-- {"label":"§ 52","id":"NOR40250214","since":"2023-09-01","amended_by":"BGBl. I Nr. 223/2022"} -->
 
 **Aufschub des Strafvollzuges, um den Abschluß einer Berufsausbildung zu ermöglichen**
-§ 52. Einem Jugendlichen oder einem Erwachsenen vor Vollendung des einundzwanzigsten Lebensjahres ist unter den allgemeinen Voraussetzungen des § 6 des Strafvollzugsgesetzes ein Aufschub des Vollzuges einer Freiheitsstrafe, deren Ausmaß drei Jahre nicht übersteigt, zur Förderung des späteren Fortkommens (§ 6 Abs. 1 Z 2 lit. a des Strafvollzugsgesetzes) auch für die Dauer von mehr als einem Jahr zu gestatten, wenn dies notwendig ist, um dem Verurteilten den Abschluss seiner Berufsausbildung zu ermöglichen. Für die Dauer des Aufschubes kann Bewährungshilfe angeordnet werden.
+§ 52. Einem Jugendlichen oder einem Erwachsenen vor Vollendung des einundzwanzigsten Lebensjahres ist unter den allgemeinen Voraussetzungen des § 6 des Strafvollzugsgesetzes- StVG, BGBl. Nr. 144/1969, ein Aufschub des Vollzuges einer Freiheitsstrafe, deren Ausmaß drei Jahre nicht übersteigt, zur Förderung des späteren Fortkommens (§ 6 Abs. 1 Z 2 lit. a StVG) auch für die Dauer von mehr als einem Jahr zu gestatten, wenn dies notwendig ist, um dem Verurteilten den Abschluss seiner Berufsausbildung zu ermöglichen. Für die Dauer des Aufschubes kann Bewährungshilfe angeordnet werden.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12034476","since":"1989-01-01"} -->
@@ -485,10 +486,19 @@ kann die Strafsache gegen den Erwachsenen abgesondert geführt werden.
 (3) Der Entlassungsvollzug an Jugendlichen und an erwachsenen Strafgefangenen, die dem Jugendstrafvollzug unterstellt sind, kann auch in gerichtlichen Gefangenenhäusern erfolgen (§ 10 Abs. 1 Z 2 des Strafvollzugsgesetzes).
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40168023","since":"2015-07-01","amended_by":"BGBl. I Nr. 13/2015"} -->
+<!-- {"label":"§ 57","id":"NOR40250215","since":"2023-09-01","amended_by":"BGBl. I Nr. 223/2022"} -->
 
-**Vollzug mit Freiheitsentziehung verbundener vorbeugender Maßnahmen**
-§ 57. Der Vollzug mit Freiheitsentziehung verbundener vorbeugender Maßnahmen an Jugendlichen hat in den nach den §§ 158 und 159 des Strafvollzugsgesetzes für den Vollzug dieser Maßnahmen an Erwachsenen bestimmten Anstalten oder in den für den Strafvollzug an Jugendlichen bestimmten Anstalten oder Abteilungen zu erfolgen. Die Bestimmung der Anstalt obliegt dem Bundesministerium für Justiz (§ 161 des Strafvollzugsgesetzes). § 55 Abs. 2 bis 6 gilt dem Sinne nach hinsichtlich der Trennung der im Vollzug einer vorbeugenden Maßnahme untergebrachten Jugendlichen von Erwachsenen und von jugendlichen Strafgefangenen.
+**Vollzug der Unterbringung in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher**
+§ 57. Der Vollzug der Unterbringung in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher an Jugendlichen hat in den nach § 159 StVG für den Vollzug dieser Maßnahme an Erwachsenen bestimmten Anstalten oder in den für den Strafvollzug an Jugendlichen bestimmten Anstalten oder Abteilungen zu erfolgen. Die Bestimmung der Anstalt obliegt der Bundesministerin für Justiz (§ 161 StVG). § 55 Abs. 2 bis 6 gilt sinngemäß hinsichtlich der Trennung der im Vollzug dieser vorbeugenden Maßnahme untergebrachten Jugendlichen von Erwachsenen und von jugendlichen Strafgefangenen.
+
+## § 57a
+<!-- {"label":"§ 57a","id":"NOR40250218","since":"2023-09-01","amended_by":"BGBl. I Nr. 223/2022"} -->
+
+**Vollzug der strafrechtlichen Unterbringung nach § 21 StGB**
+§ 57a. (1) Der Vollzug der strafrechtlichen Unterbringung nach § 21 StGB an Jugendlichen kann auch in gesonderten Bereichen der für den Strafvollzug an Jugendlichen bestimmten Anstalten oder Abteilungen erfolgen, wenn sie dort angemessen behandelt und betreut werden können. Die Bestimmung der Anstalt obliegt der Bundesministerin für Justiz (§ 161 StVG).
+(2) Bei der strafrechtlichen Unterbringung in den für den Strafvollzug an Jugendlichen bestimmten Anstalten oder Abteilungen darf vorgesehen werden, dass die Untergebrachten Einrichtungen des Strafvollzugs (insbesondere Werkstätten, Schul- und Ausbildungskurse, Freizeiteinrichtungen) gemeinsam mit Strafgefangenen benützen, wenn dadurch kein Nachteil für die Untergebrachten oder für die Strafgefangenen zu befürchten ist. Im Bereich der Haft- und Wohnräume sowie bei der Therapie sind die Untergebrachten jedoch stets von Strafgefangenen zu trennen.
+(3) Jugendliche sind ihrem Alter und ihrem Reifezustand entsprechend besonders und intensiv zu betreuen und zu behandeln. Ein Facharzt für Kinder- und Jugendpsychiatrie ist beizuziehen.
+(4) § 55 Abs. 2 bis 6 gilt sinngemäß hinsichtlich der Trennung der im Vollzug dieser vorbeugenden Maßnahme untergebrachten Jugendlichen von Erwachsenen.
 
 ## § 58
 <!-- {"label":"§ 58","id":"NOR40177416","since":"2016-01-01","amended_by":"BGBl. I Nr. 154/2015"} -->
