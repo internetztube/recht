@@ -303,7 +303,7 @@ Diese Schulcluster sind als „Schulcluster“ mit einem auf die Region, auf die
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 116/2008)
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40247658","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
+<!-- {"label":"§ 10","id":"NOR40252101","since":"2023-09-01","amended_by":"BGBl. I Nr. 37/2023"} -->
 
 **Lehrplan der Volksschule**
 § 10. (1) Im Lehrplan (§ 6) der Grundstufe I sind für Kinder, die die Vorschulstufe besuchen, als verbindliche Übungen vorzusehen: Religion, Sprache und Sprechen, Vorbereitung auf Lesen und Schreiben, mathematische Früherziehung, Sachbegegnung, Verkehrserziehung, Bildnerisches Gestalten, Singen und Musizieren, Rhythmisch-musikalische Erziehung, Spiel, Werkerziehung, Bewegung und Sport.
@@ -377,7 +377,7 @@ zu führen.
 (3) Unter Beachtung des Prinzips der inklusiven Pädagogik ist Schülerinnen und Schülern mit sonderpädagogischem Förderbedarf, die in eine Mittelschule aufgenommen wurden, eine der Aufgabe der Sonderschule (§ 22) entsprechende Bildung zu vermitteln, wobei entsprechend den Lernvoraussetzungen der Schülerin und des Schülers die Unterrichtsziele der Mittelschule anzustreben sind.
 
 ## § 21b
-<!-- {"label":"§ 21b","id":"NOR40247642","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
+<!-- {"label":"§ 21b","id":"NOR40247643","since":"2023-09-01","amended_by":"BGBl. I Nr. 165/2022"} -->
 
 **Lehrplan der Mittelschule**
 § 21b. (1) Im Lehrplan (§ 6) der Mittelschule sind vorzusehen:
@@ -499,11 +499,11 @@ Auf Sonderschulen, die nach dem Lehrplan der Volksschule geführt werden, findet
 § 27. Die Zahl der Schülerinnen und Schüler in einer Klasse einer Sonderschule ist vom Schulleiter oder von der Schulleiterin unter Bedachtnahme auf die Erfordernisse der Pädagogik und der Sicherheit, auf den Förderbedarf der Schülerinnen und Schüler, auf die räumlichen Möglichkeiten und auf die mögliche Belastung der Lehrpersonen sowie nach Maßgabe der der Schule gemäß § 8a Abs. 3 zugeteilten Lehrpersonalressourcen festzulegen. § 8a Abs. 2 ist anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40216781","since":"2020-09-01","amended_by":"BGBl. I Nr. 86/2019"} -->
+<!-- {"label":"§ 28","id":"NOR40235366","since":"2023-09-01","amended_by":"BGBl. I Nr. 170/2021"} -->
 
 **4. Polytechnische Schule.**
 **Aufgabe der Polytechnischen Schule**
-§ 28. (1) Die Polytechnische Schule schließt an die 8. Schulstufe an und umfaßt eine Schulstufe. Sie hat auf das weitere Leben insbesondere auf das Berufsleben dadurch vorzubereiten, als sie die Allgemeinbildung der Schüler in angemessener Weise zu erweitern und zu vertiefen, durch Berufsorientierung auf die Berufsentscheidung vorzubereiten und eine Berufsgrundbildung zu vermitteln hat. Die Schüler sind je nach Interesse, Neigung, Begabung und Fähigkeit für den Übertritt in Lehre und Berufsschule bestmöglich zu qualifizieren sowie für den Übertritt in weiterführende Schulen zu befähigen. Die Polytechnische Schule ist für Schüler, die die 8. Schulstufe erfolgreich abgeschlossen haben, die 9. Schulstufe.
+§ 28. (1) Die Polytechnische Schule schließt an die 8. Schulstufe an und umfaßt eine Schulstufe. Sie hat auf das weitere Leben insbesondere auf das Berufsleben dadurch vorzubereiten, als sie die Allgemeinbildung der Schüler in angemessener Weise zu erweitern und zu vertiefen, durch Bildungs- und Berufsorientierung auf die Berufsentscheidung vorzubereiten und eine Berufsgrundbildung zu vermitteln hat. Die Schüler sind je nach Interesse, Neigung, Begabung und Fähigkeit für den Übertritt in Lehre und Berufsschule bestmöglich zu qualifizieren sowie für den Übertritt in weiterführende Schulen zu befähigen. Die Polytechnische Schule ist für Schüler, die die 8. Schulstufe erfolgreich abgeschlossen haben, die 9. Schulstufe.
 (2) Zur Förderung der Schülerinnen und Schüler können in den Pflichtgegenständen Deutsch und Kommunikation, Angewandte Mathematik und Lebende Fremdsprache Differenzierungsmaßnahmen (zwei Leistungsniveaus oder Interessensgruppen) vorgesehen werden. Nach Wahl der Schülerin oder des Schülers kann ein erweiterter Unterricht im Cluster Technik, im Cluster Dienstleistungen oder in einem sonstigen, den Interessen, Begabungen und Fähigkeiten der Schülerinnen und Schüler oder der Wirtschaftsstruktur der Region entsprechenden Bereich vorgesehen werden.
 (3) Schüler ohne erfolgreichen Abschluß der 8. Schulstufe sind hinsichtlich ihrer Befähigung für das Arbeits- und Berufsleben besonders zu fördern und zu einem bestmöglichen Bildungsabschluß zu führen.
 (4) Unter Beachtung des Prinzips der sozialen Integration ist Schülern mit sonderpädagogischem Förderbedarf eine der Aufgabe der Sonderschule entsprechende Bildung zu vermitteln, wobei entsprechend den Lernvoraussetzungen des Schülers die Unterrichtsziele der Polytechnischen Schule anzustreben sind.
@@ -607,7 +607,7 @@ Hierüber hat die Bildungsdirektion nach Anhörung des Schulgemeinschaftsausschu
 (6) Das Werkschulheim umfasst eine fünfjährige Oberstufe, in der neben der höheren Allgemeinbildung eine Handwerksausbildung zu vermitteln ist.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40247644","since":"2022-11-01","amended_by":"BGBl. I Nr. 165/2022"} -->
+<!-- {"label":"§ 39","id":"NOR40247662","since":"2023-09-01","amended_by":"BGBl. I Nr. 165/2022"} -->
 
 **§ 39. Lehrplan der allgemeinbildenden höheren Schulen**
 (1) In den Lehrplänen (§ 6) der allgemein bildenden höheren Schulen und deren in § 36 genannten Formen sind als Pflichtgegenstände vorzusehen:
