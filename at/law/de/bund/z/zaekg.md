@@ -275,7 +275,7 @@ in die Zahnärzteliste eintragen lassen.
 - 5. Herausgabe eines offiziellen Publikationsorgans der Standesvertretung zur Kundmachung der von der Österreichischen Zahnärztekammer erlassenen Verordnungen und Richtlinien sowie zur Information der Kammermitglieder über die berufsrelevanten fachlichen, rechtlichen und standespolitischen Entwicklungen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40248309","since":"2022-12-01","amended_by":"BGBl. I Nr. 201/2022"} -->
+<!-- {"label":"§ 20","id":"NOR40250671","since":"2023-09-01","amended_by":"BGBl. I Nr. 18/2023"} -->
 
 **Übertragener Wirkungsbereich**
 § 20. (1) Im übertragenen Wirkungsbereich hat die Österreichische Zahnärztekammer folgende Aufgaben wahrzunehmen:
@@ -292,7 +292,8 @@ in die Zahnärzteliste eintragen lassen.
 - 9. Ausstellung von Bescheinigungen über die rechtmäßige Ausübung des zahnärztlichen Berufs in Österreich gemäß § 31 Abs. 4 ZÄG;
 - 10. Anerkennung von Berufsqualifikationen gemäß § 9 ZÄG;
 - 11. Durchführung von Verfahren betreffend die vorübergehende Dienstleistungserbringung gemäß § 31 ZÄG;
-- 12. Qualitätssicherung der zahnärztlichen Berufsausübung.
+- 12. Qualitätssicherung der zahnärztlichen Berufsausübung;
+- 13. Ausstellung von Bescheinigungen gemäß § 42b Abs. 4 und § 42c Abs. 3 ZÄG.
 (2) Für die in den Angelegenheiten gemäß Abs. 1 durchzuführenden Verfahren
 - 1. ist das Allgemeine Verwaltungsverfahrensgesetz 1991 – AVG, BGBl. Nr. 51, anzuwenden und
 - 2. kann die Österreichische Zahnärztekammer nach den Bestimmungen der Bearbeitungsgebührenverordnung (Abs. 4 Z 3) eine Bearbeitungsgebühr einheben.
