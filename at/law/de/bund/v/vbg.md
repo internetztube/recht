@@ -1316,7 +1316,7 @@ Wenn die Vertragslehrperson bis zum Tag der Wirksamkeit der Überstellung die Ü
 (2) Ist eine Planstelle unvorhergesehen frei geworden und ist sie so rasch zu besetzen, dass zuvor ein Ausschreibungs- und Bewerbungsverfahren nicht mehr durchführbar ist, kann sie bis zum Ende des laufenden Unterrichtsjahres auch ohne Durchführung eines solchen Verfahrens besetzt werden. Solche Vertragslehrpersonen dürfen jedoch über das Ende des laufenden Unterrichtsjahres hinaus nur aufgrund des Ergebnisses eines Ausschreibungs- und Bewerbungsverfahrens gemäß Abs. 1 verwendet werden.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40249761","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 38","id":"NOR40249762","since":"2023-09-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Zuordnung**
 § 38. (1) Für Vertragsbedienstete im Pädagogischen Dienst (Vertragslehrpersonen) ist die Entlohnungsgruppe pd vorgesehen.
@@ -1818,15 +1818,18 @@ Die Vergütung gebührt in voller Höhe bei zehntägiger Ausübung der Leitung d
 (5) Auf Studierende oder Absolventinnen und Absolventen gemäß Abs. 1 ist, soweit § 47d nicht anderes bestimmt, Abschnitt I anzuwenden, ausgenommen § 4 Abs. 4 und 7, § 5 Abs. 3, § 8a, § 15, § 19, § 22, § 26, § 28b, §§ 29g bis 29j sowie § 30a. Nicht anzuwenden sind jene Bestimmungen des Abschnittes I, die sich ausschließlich auf Vertragsbedienstete anderer Entlohnungsschemata beziehen und §§ 39 bis 40, § 46a und § 46e.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40246085","since":"2022-09-01","amended_by":"BGBl. I Nr. 137/2022"} -->
+<!-- {"label":"§ 48","id":"NOR40249725","since":"2023-09-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Kündigung**
-§ 48. Ein Grund, der den Dienstgeber zur Kündigung berechtigt, liegt auch vor, wenn die Vertragslehrperson aus Gründen, die sie zu vertreten hat oder die in ihrer Person gelegen sind,
-- 1. das in § 38 Abs. 2 Z 2 vorgeschriebene Masterstudium nicht innerhalb von fünf Jahren ab dem Zeitpunkt der erstmaligen Anstellung erfolgreich absolviert hat,
-- 2. das in § 38 Abs. 2b Z 1 lit. b vorgeschriebene Masterstudium in den Fällen des § 40 Abs. 2 Z 2 nicht innerhalb von fünf Jahren ab der Beendigung der Ausbildungsphase erfolgreich absolviert hat,
-- 3. das in § 38 Abs. 2b Z 1 lit. a vorgeschriebene Bachelorstudium nicht innerhalb von fünf Jahren ab dem Zeitpunkt der erstmaligen Anstellung erfolgreich absolviert hat oder
-- 4. die in § 38 Abs. 3 Z 3 oder Abs. 3a Z 3 oder Abs. 7 vorgeschriebene ergänzende pädagogisch-didaktische Ausbildung nicht innerhalb von fünf Jahren ab Beginn des Dienstverhältnisses erfolgreich absolviert hat.
-Auf die Fünfjahresfrist ist § 32 Abs. 3 sinngemäß anzuwenden.
+§ 48. (1) Ein Grund, der den Dienstgeber zur Kündigung berechtigt, liegt auch vor, wenn die Vertragslehrperson aus Gründen, die sie zu vertreten hat oder die in ihrer Person gelegen sind,
+- 1. das in § 38 Abs. 2 Z 2 vorgeschriebene Masterstudium nicht innerhalb von acht Jahren ab dem Zeitpunkt der erstmaligen Anstellung erfolgreich absolviert hat,
+- 2. das in § 38 Abs. 2b Z 1 lit. b vorgeschriebene Masterstudium in den Fällen des § 40 Abs. 2 Z 2 nicht innerhalb von acht Jahren ab der Beendigung der Ausbildungsphase erfolgreich absolviert hat,
+- 3. das in § 38 Abs. 2b Z 1 lit. a vorgeschriebene Bachelorstudium nicht innerhalb von acht Jahren ab dem Zeitpunkt der erstmaligen Anstellung erfolgreich absolviert hat oder
+- 4. die in § 38 Abs. 3 Z 3 oder Abs. 3a Z 3 oder Abs. 7 vorgeschriebene ergänzende pädagogisch-didaktische Ausbildung nicht innerhalb von acht Jahren ab Beginn des Dienstverhältnisses erfolgreich absolviert hat.
+Auf die Achtjahresfrist ist § 32 Abs. 3 sinngemäß anzuwenden.
+(2) Der Dienstgeber kann ein befristetes Dienstverhältnis im ersten Dienstjahr schriftlich kündigen, wenn die Vertragslehrperson den im allgemeinen erzielbaren angemessenen Arbeitserfolg trotz Ermahnungen nicht erreicht, sofern nicht die Entlassung in Frage kommt.
+(3) Die Vertragslehrperson kann das befristete Dienstverhältnis ohne Angabe von Gründen schriftlich kündigen.
+(4) Die Kündigungsfrist beträgt für beide Teile einen Monat und hat mit dem Ablauf eines Kalendermonates zu enden.
 
 ## § 48a
 <!-- {"label":"§ 48a","id":"NOR40230388","since":"2021-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
@@ -1998,7 +2001,7 @@ gewährt werden. Die Zeit der Freistellung nach Z 2 ist für Rechte, die von der
 (2) Jede Vertragshochschullehrperson hat das Recht, eigene wissenschaftlich-berufsfeldbezogene oder künstlerische Arbeiten selbstständig zu veröffentlichen. Bei der Veröffentlichung der Ergebnisse der Forschung sind Vertragshochschullehrpersonen, die einen eigenen wissenschaftlichen oder künstlerischen Beitrag zu dieser Arbeit geleistet haben, als Mitautorinnen oder Mitautoren zu nennen.
 
 ## § 48n
-<!-- {"label":"§ 48n","id":"NOR40251041","since":"2023-02-25","amended_by":"BGBl. I Nr. 6/2023"} -->
+<!-- {"label":"§ 48n","id":"NOR40251044","since":"2023-09-01","amended_by":"BGBl. I Nr. 6/2023"} -->
 
 **Sonderbestimmungen**
 § 48n. (1) Auf Vertragshochschullehrpersonen ist § 27a Abs. 4 nicht anzuwenden.
@@ -3590,7 +3593,7 @@ gebühren für die Dauer einer im Abs. 3 umschriebenen Verwendung eine Ergänzun
 (6) § 20c ist auf Vertragslehrpersonen mit der Maßgabe anzuwenden, dass während der Wiedereingliederungsteilzeit die regelmäßige Wochendienstzeit 30vH der Lehrverpflichtung nicht unterschreiten darf. Weiters steht im Rahmen des Anwendungsbereiches des § 213 Abs. 7 BDG 1979 hinsichtlich der Heranziehung der Lehrperson zu einer wöchentlichen Supplierstunde und der anteiligen Supplierverpflichtung (gemäß § 61 Abs. 8 GehG) § 20c Abs. 3 nicht entgegen.
 
 ## § 90a
-<!-- {"label":"§ 90a","id":"NOR40230527","since":"2021-07-01","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 90a","id":"NOR40249751","since":"2023-09-01","amended_by":"BGBl. I Nr. 205/2022"} -->
 
 **Ausschreibung und Besetzung freier Planstellen für Vertragslehrer**
 § 90a. (1) Der Besetzung einer freien Planstelle (einschließlich Leiterstellen) eines Vertragslehrers des Entlohnungsschemas I L oder II L hat ein Ausschreibungs- und Bewerbungsverfahren voranzugehen. Auf dieses Verfahren sind die §§ 203 bis 203f, 203h und die §§ 207 bis 207q BDG 1979 nach Maßgabe der folgenden Absätze sinngemäß anzuwenden.
@@ -3600,7 +3603,7 @@ gebühren für die Dauer einer im Abs. 3 umschriebenen Verwendung eine Ergänzun
 - 1. zunächst jene mit einer mindestens zweijährigen erfolgreichen Verwendung als Lehrer,
 - 2. sodann jene, die die höchst- und bestmögliche einschlägige Qualifikation für die vorgesehene Verwendung besitzen.
 (5) Abs. 1 bis 4 ist auf Vertragslehrer im Bereich der Justizanstalten nicht anzuwenden.
-(Anm.: Abs. 6 mit Ablauf des 30.6.2021 außer Kraft getreten)
+(6) Die Ernennungserfordernisse im Sinne des § 207e Abs. 2 Z 1 BDG 1979 bzw. § 26 Abs. 6 Z 1 LDG 1984 gelten als erfüllt, wenn eine Vertragslehrperson die Zuordnungserfordernisse gemäß § 38 Abs. 3 oder 3a oder gemäß § 3 Abs. 3 oder 3a LVG erfüllt, wobei eine zehnjährige erfolgreiche Lehrpraxis im Sinne von § 207e Abs. 2 Z 2 BDG 1979 bzw. § 26 Abs. 6 Z 2 LDG 1984 die Erfordernisse gemäß § 38 Abs. 3 Z 2 und Z 3 bzw. § 38 Abs. 3a Z 2 und Z 3 bzw. gemäß § 3 Abs. 3 Z 2 und Z 3 LVG bzw. § 3 Abs. 3a Z 2 und Z 3 LVG ersetzt.
 
 ## § 90b
 <!-- {"label":"§ 90b","id":"NOR40160551","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
@@ -4280,7 +4283,7 @@ ist mit Zustimmung der Bundesministerin oder des Bundesministers für Kunst, Kul
 (3) Verordnungen auf Grund dieses Bundesgesetzes und seiner Novellen können ab dem Tage der Kundmachung dieses Bundesgesetzes oder der betreffenden Novelle erlassen werden. Die Verordnungen treten frühestens mit dem Tag in Kraft, mit dem die betreffende Verordnungsermächtigung in Kraft tritt.
 
 ## § 100
-<!-- {"label":"§ 100","id":"NOR40253493","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
+<!-- {"label":"§ 100","id":"NOR40265696","since":"2023-09-01","amended_by":"BGBl. I Nr. 143/2024"} -->
 
 **Inkrafttreten von Änderungen dieses Bundesgesetzes**
 § 100. (1) Es treten in Kraft:
