@@ -2041,3 +2041,8 @@ Die Absolventinnen und Absolventen können Alltagsrituale, Stilleübungen und Ge
 - – Achtsamkeit und Spiritualität (Gespür für das Geheimnisvolle der Wirklichkeit, Gefühl für Wertvolles, …)
 - – Stilleübungen, Gebetsformen und -haltungen
 - – Philosophieren und Theologisieren mit Kindern
+
+## Anl. 11
+<!-- {"label":"Anl. 11","id":"NOR40253448","since":"2023-09-01","amended_by":"BGBl. II Nr. 183/2023"} -->
+
+**Anlage 11**
