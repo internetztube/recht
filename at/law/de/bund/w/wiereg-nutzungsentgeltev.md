@@ -13,27 +13,29 @@ language_status: "official"
 # Festlegung der Nutzungsentgelte für die Nutzung des Registers der wirtschaftlichen Eigentümer
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40220466","since":"2020-01-10","amended_by":"BGBl. II Nr. 437/2019"} -->
+<!-- {"label":"§ 1","id":"NOR40255513","since":"2023-09-01","amended_by":"BGBl. II Nr. 260/2023"} -->
 
 **Einzelverrechnung des Nutzungsentgeltes**
 § 1. (1) Das Nutzungsentgelt für die Einsicht in das Register der wirtschaftlichen Eigentümer beträgt für jeden Auszug bei der Einsicht
-- 1. der Verpflichteten mittels einfacher Auszüge gemäß § 9 Abs. 4 WiEReG 3,00 Euro;
-- 2. der Verpflichteten mittels erweiterter Auszüge gemäß § 9 Abs. 5 WiEReG 3,60 Euro;
-- 3. der Verpflichteten mittels erweiterter Auszüge gemäß § 9 Abs. 5 WiEReG unter gleichzeitiger Einsicht in ein Compliance-Package gemäß § 9 Abs. 5a 7,20 Euro;
-- 4. bei öffentlichen Auszügen gemäß § 10 WiEReG 3,00 Euro.
+- 1. der Verpflichteten mittels einfacher Auszüge gemäß § 9 Abs. 4 WiEReG 4,00 Euro;
+- 2. der Verpflichteten mittels erweiterter Auszüge gemäß § 9 Abs. 5 WiEReG 5,00 Euro;
+- 3. der Verpflichteten mittels erweiterter Auszüge gemäß § 9 Abs. 5 WiEReG unter gleichzeitiger Einsicht in ein Compliance-Package gemäß § 9 Abs. 5a 10,00 Euro;
+- 4. bei Auszügen gemäß § 10 WiEReG 4,00 Euro;
+- 5. bei Auszügen, die von Verpflichteten über das System zur Vernetzung der Register wirtschaftlicher Eigentümer (BORIS) abgerufen werden 5,00 Euro.
 (2) Das Nutzungsentgelt ist im Wege des elektronischen Zahlungsverkehrs im Voraus zu entrichten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40220467","since":"2020-01-10","amended_by":"BGBl. II Nr. 437/2019"} -->
+<!-- {"label":"§ 2","id":"NOR40255514","since":"2023-09-01","amended_by":"BGBl. II Nr. 260/2023"} -->
 
 **Pauschales Nutzungsentgelt**
 § 2. (1) Auf Antrag eines Verpflichteten ist die Einsicht in das Register unter Verrechnung eines im Voraus zu entrichtenden, jährlichen pauschalen Nutzungsentgeltes zu gewähren. Das jährliche pauschale Nutzungsentgelt berechtigt zu einfachen Auszügen gemäß § 9 Abs. 4 WiEReG, zu erweiterten Auszügen gemäß § 9 Abs. 5 WiEReG und zu erweiterten Auszügen unter gleichzeitiger Einsicht in ein Compliance-Package gemäß § 9 Abs. 5a WiEReG sowie zur Vornahme von Meldungen als Parteienvertreter für Rechtsträger.
 (2) Es beträgt für ein Kontingent von
-- 1. 50 Abfragen 130 Euro;
-- 2. 250 Abfragen 600 Euro;
-- 3. 750 Abfragen 1 650 Euro;
-- 4. 2 500 Abfragen 5 250 Euro;
-- 5. 7 500 Abfragen 15 000 Euro.
+- 1. 15 Abfragen 75 Euro;
+- 2. 50 Abfragen 220 Euro;
+- 3. 250 Abfragen 1050 Euro;
+- 4. 750 Abfragen 3 000 Euro;
+- 5. 2 500 Abfragen 9 500 Euro;
+- 6. 7 500 Abfragen 27 000 Euro.
 Eine Abfrage berechtigt zum Abruf eines einfachen oder erweiterten Auszuges. Für den Abruf eines erweiterten Auszuges unter gleichzeitiger Einsicht in ein Compliance-Package sind zwei Abfragen erforderlich.
 (3) Nach dem Ende des jährlichen Nutzungszeitraums kann ein nicht ausgenütztes Kontingent nicht mehr verwendet werden. Bei Beantragung eines beliebigen neuen Kontingentes gemäß Abs. 2 wird ein nicht ausgenütztes Kontingent auf dieses übertragen und kann weiter verwendet werden. Ein bereits entrichtetes jährliches pauschales Nutzungsentgelt kann nicht rückerstattet werden.
 (4) Wenn vor dem Ablauf des aktuellen Nutzungszeitraums ein neues Kontingent beantragt wird, dann beginnt der neue Nutzungszeitraum zu dem Zeitpunkt, in dem der aktuelle Nutzungszeitraum durch Zeitablauf endet. Ist das aktuelle Kontingent zu einem früheren Zeitpunkt vollständig verbraucht, beginnt der neue Nutzungszeitraum zu diesem Zeitpunkt.
@@ -41,9 +43,10 @@ Eine Abfrage berechtigt zum Abruf eines einfachen oder erweiterten Auszuges. Fü
 (6) Sollte eine bereits erfolgte Zahlung eines Nutzungsentgeltes auf welche Art auch immer widerrufen werden, so kann ein zu diesem Zeitpunkt noch nicht ausgenütztes Kontingent nicht mehr weiter verwendet werden. Erst nach vollständiger Entrichtung des Nutzungsentgeltes kann ein noch nicht ausgenütztes Kontingent bis zum Ende des ursprünglichen Nutzungszeitraumes verwendet werden. Sollte eine bereits erfolgte Zahlung eines Nutzungsentgeltes in Missbrauchsabsicht widerrufen werden, so kann der Bundesminister für Finanzen vom Verpflichteten für die bereits erfolgte Ausnutzung des Kontingents eine angemessene Entschädigung verlangen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40220468","since":"2019-12-28","amended_by":"BGBl. II Nr. 437/2019"} -->
+<!-- {"label":"§ 3","id":"NOR40255515","since":"2023-09-01","amended_by":"BGBl. II Nr. 260/2023"} -->
 
 **Inkrafttreten**
 § 3. (1) Diese Verordnung tritt mit 1. Mai 2018 in Kraft.
 (2) § 2 Abs. 3 in der Fassung der Verordnung, BGBl. II Nr. 108/2019, tritt mit 1. Mai 2019 in Kraft und § 2 Abs. 5 und 6 in der Fassung der Verordnung, BGBl. II Nr. 108/2019, tritt mit 1. Oktober 2019 in Kraft.
 (3) § 1 Abs. 1 und § 2 Abs. 1 und 2 in der Fassung der Verordnung, BGBl. II Nr. 437/2019 treten mit 10. Jänner 2020 in Kraft. § 2 Abs. 1 und 2 sind mit der Maßgabe anzuwenden, dass Nutzungsentgelte für Abrufe von erweiterten Auszügen unter gleichzeitiger Einsicht in ein Compliance-Package gemäß § 9 Abs. 5a WiEReG erst ab 10. November 2020 vorgeschrieben werden dürfen. § 2 Abs. 2 ist auf zum 10. Jänner 2020 bestehende Kontingente mit der Maßgabe anzuwenden, dass diese ab dem 10. Jänner 2020 zu Abfragen in der Höhe der noch vorhandenen einfachen oder erweiterten Auszügen berechtigen.
+(4) § 1 Abs. 1 und § 2 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 260/2023 treten mit 1. September 2023 in Kraft.
