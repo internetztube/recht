@@ -56,7 +56,7 @@ Arbeitsleistungen für den Verband erbringt.
 (4) Die Verantwortlichkeit eines Verbandes für eine Tat und die Strafbarkeit von Entscheidungsträgern oder Mitarbeitern wegen derselben Tat schließen einander nicht aus.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40071335","since":"2006-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40254276","since":"2023-09-01","amended_by":"BGBl. I Nr. 100/2023"} -->
 
 **Verbandsgeldbuße**
 § 4. (1) Ist ein Verband für eine Straftat verantwortlich, so ist über ihn eine Verbandsgeldbuße zu verhängen.
@@ -78,7 +78,7 @@ Arbeitsleistungen für den Verband erbringt.
   - – wenn die Tat mit Freiheitsstrafe bis zu einem Jahr bedroht ist,
 40
   - – in allen übrigen Fällen.
-(4) Der Tagessatz ist nach der Ertragslage des Verbandes unter Berücksichtigung von dessen sonstiger wirtschaftlicher Leistungsfähigkeit zu bemessen. Er ist mit einem Betrag festzusetzen, der dem 360. Teil des Jahresertrages entspricht oder diesen um höchstens ein Drittel über- oder unterschreitet, mindestens jedoch mit 50 und höchstens mit 10.000 Euro. Dient der Verband gemeinnützigen, humanitären oder kirchlichen Zwecken (§§ 34 bis 47 der Bundesabgabenordnung, BGBl. Nr. 194/1961) oder ist er sonst nicht auf Gewinn gerichtet, so ist der Tagessatz mit mindestens 2 und höchstens 500 Euro festzusetzen.
+(4) Der Tagessatz ist nach der Ertragslage des Verbandes unter Berücksichtigung von dessen sonstiger wirtschaftlicher Leistungsfähigkeit zu bemessen. Er ist mit einem Betrag festzusetzen, der dem 360. Teil des Jahresertrages entspricht oder diesen um höchstens ein Drittel über- oder unterschreitet, mindestens jedoch mit 50 und höchstens mit 30 000 Euro. Dient der Verband gemeinnützigen, humanitären oder kirchlichen Zwecken (§§ 34 bis 47 der Bundesabgabenordnung, BGBl. Nr. 194/1961) oder ist er sonst nicht auf Gewinn gerichtet, so ist der Tagessatz mit mindestens 2 und höchstens 1 500 Euro festzusetzen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40071336","since":"2006-01-01"} -->
