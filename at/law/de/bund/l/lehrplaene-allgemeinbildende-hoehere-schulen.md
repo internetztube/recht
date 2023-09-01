@@ -13,7 +13,7 @@ language_status: "official"
 # Lehrpläne – allgemeinbildende höhere Schulen
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR40238111","since":"2022-09-01","amended_by":"BGBl. II Nr. 411/2021"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR40255192","since":"2023-09-01","amended_by":"BGBl. II Nr. 239/2023"} -->
 
 § 1. Für die nachstehend genannten Formen und Sonderformen der allgemeinbildenden höheren Schulen werden die in den jeweils angeführten Anlagen enthaltenen Lehrpläne (mit Ausnahme der Lehrpläne für den Religionsunterricht) erlassen:
 - 1. Lehrplan der allgemeinbildenden höheren Schule (Anlage A)
@@ -158,7 +158,7 @@ Schularbeiten treten mit Ablauf des 31. August 2004 außer Kraft;
 Die in den Anlagen jeweils im fünften Teil wiedergegebenen Lehrpläne für den Religionsunterricht wurden von den betreffenden Kirchen und Religionsgesellschaften erlassen und werden hiermit gemäß § 2 Abs. 2 des Religionsunterrichtsgesetzes, BGBl. Nr. 190/1949, zuletzt geändert durch das Bundesgesetz BGBl. Nr. 256/1993, bekannt gemacht.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40245350","since":"2022-09-01","amended_by":"BGBl. II Nr. 267/2022"} -->
+<!-- {"label":"Anl. 1","id":"NOR40255195","since":"2023-09-01","amended_by":"BGBl. II Nr. 239/2023"} -->
 
 **Anlage A**
 **LEHRPLAN DER ALLGEMEINBILDENDEN HÖHEREN SCHULE**
@@ -7798,7 +7798,7 @@ Für die weiteren Pflichtgegenstände und Wahlpflichtgegenstände ist der jeweil
 Für die Freigegenstände und unverbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/ThNa
-<!-- {"label":"Anl. 1/ThNa","id":"NOR40245357","since":"2022-09-01","amended_by":"BGBl. II Nr. 267/2022"} -->
+<!-- {"label":"Anl. 1/ThNa","id":"NOR40250529","since":"2023-09-01","amended_by":"BGBl. II Nr. 1/2023"} -->
 
 **Anlage A/ThNa**
 **LEHRPLAN DES GYMNASIUMS MIT DIGITALEN, NATURWISSENSCHAFTLICHEN UND TECHNOLOGISCHEN KOMPETENZEN AM ÖFFENTLICHEN GYMNASIUM DER STIFTUNG THERESIANISCHE AKADEMIE IN WIEN**
@@ -7981,7 +7981,7 @@ Wie Anlage A, mit folgender Abweichung:
 Für die weiteren Pflichtgegenstände und Wahlpflichtgegenstände ist der jeweilige Lehrstoff wie in diesem Teil anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/lF
-<!-- {"label":"Anl. 1/lF","id":"NOR40245351","since":"2022-09-01","amended_by":"BGBl. II Nr. 267/2022"} -->
+<!-- {"label":"Anl. 1/lF","id":"NOR40250528","since":"2023-09-01","amended_by":"BGBl. II Nr. 1/2023"} -->
 
 **Anlage A/lF**
 **LEHRPLAN DES GYMNASIUMS MIT DRITTER LEBENDER FREMDSPRACHE AM ÖFFENTLICHEN GYMNASIUM DER STIFTUNG THERESIANISCHE AKADEMIE IN WIEN**
@@ -8276,7 +8276,7 @@ Wie Anlage A, mit folgender Abweichung:
 Für die weiteren Pflichtgegenstände und Wahlpflichtgegenstände ist der jeweilige Lehrstoff wie in diesem Teil anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/m1
-<!-- {"label":"Anl. 1/m1","id":"NOR40245352","since":"2022-09-01","amended_by":"BGBl. II Nr. 267/2022"} -->
+<!-- {"label":"Anl. 1/m1","id":"NOR40250513","since":"2023-09-01","amended_by":"BGBl. II Nr. 1/2023"} -->
 
 **Anlage A/m 1**
 **LEHRPLAN DES GYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER MUSISCHEN AUSBILDUNG**
@@ -9104,7 +9104,7 @@ Für die weiteren Pflichtgegenstände und Wahlpflichtgegenstände ist der jeweil
 Für die Freigegenstände und unverbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/m2
-<!-- {"label":"Anl. 1/m2","id":"NOR40245353","since":"2022-09-01","amended_by":"BGBl. II Nr. 267/2022"} -->
+<!-- {"label":"Anl. 1/m2","id":"NOR40250523","since":"2023-09-01","amended_by":"BGBl. II Nr. 1/2023"} -->
 
 **Anlage A/m2**
 **LEHRPLAN DES REALGYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER MUSISCHEN AUSBILDUNG**
@@ -9527,7 +9527,7 @@ Exemplarische Inhalte
 - – Coverversionen und Arrangements
 
 ## Anl. 1/m3
-<!-- {"label":"Anl. 1/m3","id":"NOR40245354","since":"2022-09-01","amended_by":"BGBl. II Nr. 267/2022"} -->
+<!-- {"label":"Anl. 1/m3","id":"NOR40255200","since":"2023-09-01","amended_by":"BGBl. II Nr. 239/2023"} -->
 
 **Anlage A/m3**
 **LEHRPLAN DES REALGYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER MUSISCHEN AUSBILDUNG FÜR STUDIERENDE DER MUSIK**
@@ -10032,7 +10032,7 @@ Für die weiteren Pflichtgegenstände ist der jeweilige Lehrstoff wie in den Abs
 Für die Freigegenstände und unverbindlichen Übungen ist der jeweilige Lehrstoff wie in den Abschnitten C und D anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/sl
-<!-- {"label":"Anl. 1/sl","id":"NOR40245355","since":"2022-09-01","amended_by":"BGBl. II Nr. 267/2022"} -->
+<!-- {"label":"Anl. 1/sl","id":"NOR40255224","since":"2023-09-01","amended_by":"BGBl. II Nr. 239/2023"} -->
 
 **Anlage A/sl**
 **LEHRPLAN DES BUNDESGYMNASIUMS FÜR SLOWENEN**
@@ -10581,7 +10581,7 @@ Darüber hinaus:
 - – kreative Bearbeitung verschiedener Bereiche des Slowenischunterrichts
 
 ## Anl. 1/sp
-<!-- {"label":"Anl. 1/sp","id":"NOR40245356","since":"2022-09-01","amended_by":"BGBl. II Nr. 267/2022"} -->
+<!-- {"label":"Anl. 1/sp","id":"NOR40250524","since":"2023-09-01","amended_by":"BGBl. II Nr. 1/2023"} -->
 
 **Anlage A/sp**
 **LEHRPLAN DES REALGYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER SPORTLICHEN AUSBILDUNG**
@@ -11044,7 +11044,7 @@ Wie Lehrplan des Realgymnasiums, Anlage A, mit folgender Abweichung:
 Für die weiteren Pflichtgegenstände, Wahlpflichtgegenstände und verbindlichen Übungen ist der jeweilige Lehrstoff wie in diesem Abschnitt anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 1/w
-<!-- {"label":"Anl. 1/w","id":"NOR40245358","since":"2022-09-01","amended_by":"BGBl. II Nr. 267/2022"} -->
+<!-- {"label":"Anl. 1/w","id":"NOR40255231","since":"2023-09-01","amended_by":"BGBl. II Nr. 239/2023"} -->
 
 **Anlage A/w**
 **LEHRPLAN DES WERKSCHULHEIMS**
@@ -12342,7 +12342,7 @@ Die Möbelbaugrundkonstruktionen wie Bretterbau, Rahmenbau, Stollenbau, Plattenb
 Siehe aa) Maschinenbautechnik
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40234982","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
+<!-- {"label":"Anl. 2","id":"NOR40255198","since":"2023-09-01","amended_by":"BGBl. II Nr. 239/2023"} -->
 
 **Anlage B**
 **LEHRPLAN DES OBERSTUFENREALGYMNASIUMS**
@@ -13076,7 +13076,7 @@ Wie Anlage B mit folgenden Abweichungen:
 Für die weiteren Pflichtgegenstände und Wahlpflichtgegenstände ist der jeweilige Lehrstoff wie in diesem Teil anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 2/m1
-<!-- {"label":"Anl. 2/m1","id":"NOR40234983","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
+<!-- {"label":"Anl. 2/m1","id":"NOR40250531","since":"2023-09-01","amended_by":"BGBl. II Nr. 1/2023"} -->
 
 **Anlage B/m1**
 **LEHRPLAN DES OBERSTUFENREALGYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER MUSISCHEN AUSBILDUNG**
@@ -13227,7 +13227,7 @@ Wie Anlage A, mit folgender Abweichung:
 Für die weiteren Pflichtgegenstände und Wahlpflichtgegenstände ist der jeweilige Lehrstoff wie in diesem Teil anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 2/m2
-<!-- {"label":"Anl. 2/m2","id":"NOR40234994","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
+<!-- {"label":"Anl. 2/m2","id":"NOR40255201","since":"2023-09-01","amended_by":"BGBl. II Nr. 239/2023"} -->
 
 **Anlage B/m2**
 **LEHRPLAN DES OBERSTUFENREALGYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER MUSISCHEN AUSBILDUNG FÜR STUDIERENDE DER MUSIK**
@@ -13594,7 +13594,7 @@ Wie Anlage A/m3 für das Realgymnasium unter besonderer Berücksichtigung der mu
 Für die weiteren Pflichtgegenstände und Wahlpflichtgegenstände ist der jeweilige Lehrstoff wie in diesem Teil anzuwenden unter Berücksichtigung der sprachlichen Kompetenzen und individuellen Voraussetzungen der Schülerin bzw. des Schülers.
 
 ## Anl. 2/sp
-<!-- {"label":"Anl. 2/sp","id":"NOR40234995","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
+<!-- {"label":"Anl. 2/sp","id":"NOR40250532","since":"2023-09-01","amended_by":"BGBl. I Nr. 1/2023"} -->
 
 **Anlage B/sp**
 **LEHRPLAN DES OBERSTUFENREALGYMNASIUMS UNTER BESONDERER BERÜCKSICHTIGUNG DER SPORTLICHEN AUSBILDUNG**
@@ -13603,76 +13603,102 @@ Für die weiteren Pflichtgegenstände und Wahlpflichtgegenstände ist der jeweil
 Wie Anlage A.
 Darüber hinaus führt das Oberstufenrealgymnasium unter besonderer Berücksichtigung der sportlichen Ausbildung zu besonderer Ausprägung motorischer Fähigkeiten, Fertigkeiten und Verhaltensweisen sowie zu vertieftem Verständnis der wesentlichen geistigen Grundlagen der Bewegungserziehung und der Phänomene des Sports.
 **ZWEITER TEIL**
-**ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE**
+**KOMPETENZORIENTIERUNG**
 Wie Anlage A.
 **DRITTER TEIL**
-**SCHUL- UND UNTERRICHTSPLANUNG**
+**ALLGEMEINE DIDAKTISCHE GRUNDSÄTZE**
 Wie Anlage A.
 **VIERTER TEIL**
-**STUNDENTAFEL**
+**ÜBERGREIFENDE THEMEN**
+Wie Anlage A.
+**FÜNFTER TEIL**
+**ORGANISATORISCHER RAHMEN**
+Wie Anlage A.
+**SECHSTER TEIL**
+**STUNDENTAFELN**
 **a) PFLICHTGEGENSTÄNDE**
-| aa) Pflichtgegenstände | Klassen und Wochenstunden | Summe | Lehrverpflichtungsgruppe |
-| 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. | Oberstufe |
-| Religion/Ethik2) | 2 | 2 | 2 | 2 | 8 | (III)/III |
+| aa) Pflichtgegenstände | Klassen und Wochenstunden | Summe | Lehrver-pflichtungs-gruppe |
+| 5. Kl. | 6. Kl. | 7. Kl. | 8. Kl. | Ober-stufe |
+| Religion/Ethik 1) | 2 | 2 | 2 | 2 | 8 | (III)/III |
 | Deutsch | 4 | 3 | 3 | 3 | 13 | (I) |
 | Erste lebende Fremdsprache | 3 | 3 | 3 | 3 | 12 | (I) |
 | Zweite lebende Fremdsprache/ Latein | 4 | 3 | 3 | 3 | 13 | (I) |
-| Geschichte und Sozialkunde/ Politische Bildung | 1 | 2 | 2 | 2 | 7 | III |
-| Geographie und Wirtschaftskunde | 2 | 1 | 2 | 2 | 7 | (III) |
+| Geschichte und Politische Bildung | 1 | 2 | 2 | 2 | 7 | III |
+| Geographie und wirtschaftliche Bildung | 2 | 1 | 2 | 2 | 7 | (III) |
 | Mathematik | 4 | 3 | 3 | 3 | 13 | (II) |
-| Biologie und Umweltkunde | 2 | 2 | – | 2 | 6 | III |
+| Biologie und Umweltbildung | 2 | 2 | – | 2 | 6 | III |
 | Chemie | – | – | 2 | 2 | 4 | (III) |
 | Physik | – | 2 | 2 | 2 | 6 | (III) |
 | Psychologie und Philosophie | – | – | 2 | 2 | 4 | III |
 | Informatik | 2 | – | – | – | 2 | II |
-| Musikerziehung *) | /Dokumente/Bundesnormen/NOR40234995/hauptdokument.img1is.jpg | 2 1) | 2 1) | – | – | 4 | (IVa) |
-| Bildnerische Erziehung *) |
+| Musik 2) | /Dokumente/Bundesnormen/NOR40250532/hauptdokument.img1is.jpg | 2 3) | 2 3) | – | – | 4 | (IVa) |
+| Kunst und Gestaltung 2 |
 | Bewegung und Sport | 7 | 7 | 7 | 5 | 26 | (IVa) |
-| Sportkunde *) | 1 | 1 | 2 | 2 | 6 | III |
+| Sportkunde 2) | 1 | 1 | 2 | 2 | 6 | III |
 | Summe der Pflichtgegenstände | 34 | 30 | 33 | 33 | 130 |
-| /Dokumente/Bundesnormen/NOR40234995/hauptdokument.img2is.jpg |
+| /Dokumente/Bundesnormen/NOR40250532/hauptdokument.img2is.jpg |
 | bb) Wahlpflichtgegenstände | 6 | 6 |
 | Gesamtwochenstundenzahl aa) + bb) | 136 |
-______________________
-*) Typenbildende Pflichtgegenstände.
-1) Alternative Pflichtgegenstände.
-2) Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
-Im übrigen wie Anlage B für das Oberstufenrealgymnasium.
-- bb) Wahlpflichtgegenstände
+____________________
+1 Pflichtgegenstand für Schülerinnen und Schüler, die am Religionsunterricht nicht teilnehmen. Das Stundenausmaß des Pflichtgegenstandes Ethik ist nicht veränderbar.
+2 Typenbildende Pflichtgegenstände.
+3 Alternative Pflichtgegenstände.
+Im Übrigen wie Anlage B für das Oberstufenrealgymnasium.
+bb) Wahlpflichtgegenstände
 Wie Anlage A, mit folgender Abweichung:
-Nach dem Wahlpflichtgegenstand gemäß sublit. bb) „Bildnerische Erziehung” ist einzufügen:
-„Sportkunde.... - (2) (2) (2) 4/2 6) III”
-**b) Deutschförderklassen**
+Nach dem Wahlpflichtgegenstand gemäß sublit. bb) Kunst und Gestaltung ist einzufügen:
+| Sportkunde | – | (2) | (2) | (2) | 4/2 6) | III |
+Freigegenstände, unverbindliche Übungen, Förderunterricht:
+Wie Anlage A.
+**b) FREIGEGENSTÄNDE**
+Wie Anlage A.
+**c) UNVERBINDLICHE ÜBUNGEN**
+Wie Anlage A.
+**d) FÖRDERUNTERRICHT**
+Wie Anlage A.
+**e) DEUTSCHFÖRDERKLASSE**
 | Pflichtgegenstände und Wahlpflichtgegenstände | Wochenstunden pro Semester | Lehrverpflichtungsgruppen |
-| Deutsch in der Deutschförderklasse………………………….. | 20 | (I) |
-| Religion………………………………………. | 2 | (III) |
-| Weitere Pflichtgegenstände und Wahlpflichtgegenstände1…………………….. | x2 | Einstufung wie entsprechender Pflichtgegenstand bzw. Wahlpflichtgegenstand |
-| Gesamtwochenstundenzahl………………….. | x3 |
-Freigegenstände und unverbindliche Übungen:
-Wie Anlage B für das Oberstufenrealgymnasium.
-______________________
+| Deutsch in der Deutschförderklasse | 20 | (I) |
+| Religion | 2 | (III) |
+| Weitere Pflichtgegenstände und Wahlpflichtgegenstände1) | x2) | Einstufung wie entsprechender Pflichtgegenstand bzw. Wahlpflichtgegenstand |
+| Gesamtwochenstundenzahl | x3) |
+_____________________
 1 Einzelne oder mehrere Pflichtgegenstände (ausgenommen den Pflichtgegenstand Religion) und Wahlpflichtgegenstände gemäß der Stundentafel des Oberstufenrealgymnasiums unter besonderer Berücksichtigung der sportlichen Ausbildung; die Festlegung der weiteren Pflichtgegenstände und der Wahlpflichtgegenstände sowie der Anzahl der Wochenstunden, die auf die einzelnen Pflichtgegenstände und Wahlpflichtgegenstände entfallen, erfolgt durch die Schulleitung.
 2 Die Anzahl der Wochenstunden ergibt sich aus der Differenz zur Gesamtwochenstundenzahl.
 3 Die Gesamtwochenstundenzahl entspricht jener der jeweiligen Schulstufe des jeweiligen Schwerpunktes gemäß der Stundentafel des Oberstufenrealgymnasiums unter besonderer Berücksichtigung der sportlichen Ausbildung.
-**FÜNFTER TEIL**
+Freigegenstände und unverbindliche Übungen:
+Wie Anlage B für das Oberstufenrealgymnasium.
+**SIEBENTER TEIL**
 **LEHRPLÄNE FÜR DEN RELIGIONSUNTERRICHT**
 Wie Anlage A.
-**SECHSTER TEIL**
+**ACHTER TEIL**
 **LEHRPLÄNE DER EINZELNEN UNTERRICHTSGEGENSTÄNDE**
-Wie Anlage B für das Oberstufenrealgymnasium mit Instrumentalunterricht, mit folgenden Abweichungen:
+**A) PFLICHTGEGENSTÄNDE**
+**a) Pflichtgegenstände**
+Wie Anlage B für das Oberstufenrealgymnasium mit Instrumentalmusik und Gesang, mit folgenden Abweichungen:
 **PHYSIK**
 Wie Anlage A für das Gymnasium.
-**MUSIKERZIEHUNG**
-Wie Anlage A
-**BILDNERISCHE ERZIEHUNG**
-Wie Anlage A
+**MUSIK**
+Wie Anlage A.
+**KUNST UND GESTALTUNG**
+Wie Anlage A.
 **BEWEGUNG UND SPORT**
 Wie Anlage A/sp.
 **SPORTKUNDE**
 Wie Anlage A/sp.
+**b) Wahlpflichtgegenstände**
+Wie Anlage B.
+**B) FREIGEGENSTÄNDE**
+Wie Anlage B.
+**C) UNVERBINDLICHE ÜBUNGEN**
+Wie Anlage B.
+**D) FÖRDERUNTERRICHT**
+Wie Anlage B.
+**E) UNTERRICHTSGEGENSTÄNDE DER DEUTSCHFÖRDERKLASSEN**
+Wie Anlage B.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40234996","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
+<!-- {"label":"Anl. 3","id":"NOR40250533","since":"2023-09-01","amended_by":"BGBl. II Nr. 1/2023"} -->
 
 **Anlage C**
 **LEHRPLAN DES AUFBAUGYMNASIUMS UND DES AUFBAUREALGYMNASIUMS**
@@ -14042,7 +14068,7 @@ Schreiben
 - – über Erfahrungen, Gefühle und Ereignisse berichten können*
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40234997","since":"2021-09-01","amended_by":"BGBl. II Nr. 250/2021"} -->
+<!-- {"label":"Anl. 4","id":"NOR40255199","since":"2023-09-01","amended_by":"BGBl. II Nr. 239/2023"} -->
 
 **Anlage D**
 **LEHRPLÄNE DES GYMNASIUMS, DES REALGYMNASIUMS UND DES WIRTSCHAFTSKUNDLICHEN REALGYMNASIUMS FÜR BERUFSTÄTIGE**
