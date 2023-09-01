@@ -13,16 +13,17 @@ language_status: "official"
 # Gesundheits- und Krankenpflege-Basisversorgungs-Ausbildungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40180669","since":"2018-01-01","amended_by":"BGBl. II Nr. 93/2016"} -->
+<!-- {"label":"§ 1","id":"NOR40255482","since":"2023-09-01","amended_by":"BGBl. II Nr. 256/2023"} -->
 
 **Zielgruppe**
 § 1. (1) Für
 - 1. Diplom-Sozialbetreuer/Diplom-Sozialbetreuerinnen mit dem Schwerpunkt Behindertenbegleitung,
 - 2. Fach-Sozialbetreuer/Fach-Sozialbetreuerinnen mit dem Schwerpunkt Behindertenbegleitung,
 - 3. Heimhelfer/Heimhelferinnen, soweit dieser Beruf in den landesrechtlichen Vorschriften vorgesehen ist,
-- 4. Personen, die im Rahmen eines Dienstverhältnisses zu Trägern von Einrichtungen der Behindertenbetreuung, die behördlich bewilligt sind oder der behördlichen Aufsicht unterliegen, behinderte Menschen in multiprofessionellen Teams, deren Aufgabe die ganzheitliche Begleitung und Betreuung der behinderten Menschen ist, betreuen,
-(Anm.: Z 5 tritt mit Ablauf des 31.12.2017 außer Kraft.)
+- 4. Personen, die im Rahmen eines Dienstverhältnisses zu Trägern von Einrichtungen der Behindertenbetreuung, die behördlich bewilligt sind oder der behördlichen Aufsicht unterliegen, behinderte Menschen in multiprofessionellen Teams, deren Aufgabe die ganzheitliche Begleitung und Betreuung der behinderten Menschen ist, betreuen oder eine solche Tätigkeit anstreben,,
+- 5. Zivildienstleistende,
 - 6. Studierende einer Ausbildung in einem Gesundheitsberuf, deren Studienvorschriften ein Pflegepraktikum vorsehen,
+- 7. Lehrlinge im Rahmen einer Lehrlingsausbildung in einem Pflegeassistenzberuf
 ist ein Ausbildungsmodul „Unterstützung bei der Basisversorgung“ einzurichten.
 (2) Zu einem Ausbildungsmodul „Unterstützung bei der Basisversorgung“ dürfen nur
 - 1. Personen gemäß Abs. 1 Z 1 bis 4 oder
@@ -139,24 +140,25 @@ wurde, hat der/die Ausbildungsteilnehmer/Ausbildungsteilnehmerin das Ausbildungs
 (3) Das Ausbildungsmodul „Unterstützung bei der Basisversorgung“ darf höchstens einmal, im Fall des Abs. 2 Z 3 höchstens zweimal wiederholt werden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40180671","since":"2018-01-01","amended_by":"BGBl. II Nr. 93/2016"} -->
+<!-- {"label":"§ 13","id":"NOR40255483","since":"2023-09-01","amended_by":"BGBl. II Nr. 256/2023"} -->
 
 **Zeugnis**
 § 13. (1) Personen, die das Ausbildungsmodul „Unterstützung bei der Basisversorgung“ positiv abgeschlossen haben, ist ein Zeugnis nach dem Muster der Anlage 2 auszustellen. Die nicht zutreffenden geschlechtsspezifischen Bezeichnungen sind zu streichen. Es ist zulässig, Zeugnisse nur mit den jeweils erforderlichen geschlechtsspezifischen Bezeichnungen auszustellen.
-(1a) Bei der Ausstellung des Zeugnisses für Personen gemäß § 1 Abs. 1 Z 4 hat der Verweis auf die Berufsbezeichnung zu entfallen.
-(Anm.: Abs. 1b tritt mit Ablauf des 31.12.2017 außer Kraft.)
+(1a) Bei der Ausstellung des Zeugnisses für Personen gemäß § 1 Abs. 1 Z 4, 5 und 7 hat der Verweis auf die Berufsbezeichnung zu entfallen.
+(Anm.: Abs. 1b mit Ablauf des 31.12.2017 außer Kraft getreten)
 (1c) Personen gemäß § 1 Abs. 1 Z 6, die die theoretische Ausbildung gemäß § 10 erfolgreich absolviert haben, ist darüber eine Bestätigung auszustellen.
 (2) Die Ausstellung des Zeugnisses gemäß Abs. 1 bzw. der Bestätigung gemäß Abs. 1c mittels automationsunterstützter Datenverarbeitung ist zulässig. Die Datenverarbeitungsregisternummer (DVR-Nummer) ist nur im Fall einer automationsunterstützten Datenverarbeitung anzuführen.
 (3) Das Zeugnis gemäß Abs. 1 bzw. die Bestätigung gemäß Abs. 1c ist von der Leitung des Ausbildungsmoduls zu unterzeichnen und mit dem Rundsiegel der Ausbildungseinrichtung zu versehen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40157485","since":"2013-10-26","amended_by":"BGBl. II Nr. 315/2013"} -->
+<!-- {"label":"§ 14","id":"NOR40255484","since":"2023-09-01","amended_by":"BGBl. II Nr. 256/2023"} -->
 
 **In- und Außerkrafttreten**
-§ 14. § 1 Abs. 1 Z 5 und Abs. 2 Z 1 sowie § 13 Abs. 1b in der Fassung der Verordnung BGBl. II Nr. 315/2013 treten mit 1. Oktober 2013 in Kraft und mit Ablauf des 31. Dezember 2017 außer Kraft.
+§ 14. (1) § 1 Abs. 1 Z 5 und Abs. 2 Z 1 sowie § 13 Abs. 1b in der Fassung der Verordnung BGBl. II Nr. 315/2013 treten mit 1. Oktober 2013 in Kraft und mit Ablauf des 31. Dezember 2017 außer Kraft.
+(2) Das Inhaltsverzeichnis, § 1 Abs. 1 Z 4, 5 und 7, § 13 Abs. 1a sowie die Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 256/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40080493","since":"2006-07-29"} -->
+<!-- {"label":"Anl. 1","id":"NOR40255487","since":"2023-09-01","amended_by":"BGBl. II Nr. 256/2023"} -->
 
 **Anlage 1**
 **Theoretische Ausbildung**
@@ -167,7 +169,7 @@ wurde, hat der/die Ausbildungsteilnehmer/Ausbildungsteilnehmerin das Ausbildungs
 | AEDL Ausscheiden: – Bedeutung – Beobachtung der Urinausscheidung – Beobachtung der Stuhlausscheidung – Obstipation – Erbrechen – Anwendung von Inkontinenzhilfsmitteln | 20 |
 | AEDL Sich kleiden: – Umgang mit der Kleidung – Hilfestellung bei der Auswahl der Kleidung – Hilfsmittel zum Ankleiden – Methoden und Techniken zum An- und Auskleiden | 5 |
 | AEDL Sich bewegen: – Bedeutung der Bewegung – Beobachtung – Körperhaltung etc. – Risikofaktoren – Prophylaxen: Dekubitus, Thrombose, Kontraktur – Unterstützung bei der Bewegung | 20 |
-| Einführung in die Arznei-mittellehre | – Begriffserklärung – Darreichungsformen – therapeutische Bandbreite – Aufnahme und Ausscheidung – unerwünschte Arzneimittelwirkungen – Arzneimittelgruppen – Verabreichung von Arzneimitteln | 20 | Arzt/Ärztin, Pharmazeut/ Pharmazeutin | Einzel-prüfung |
+| Einführung in die Arznei-mittellehre | – Begriffserklärung – Darreichungsformen – therapeutische Bandbreite – Aufnahme und Ausscheidung – unerwünschte Arzneimittelwirkungen – Arzneimittelgruppen – Verabreichung von Arzneimitteln | 20 | Arzt/Ärztin, Pharmazeut/Pharmazeutin, Lehrer/Lehrerin für Gesundheits- und Krankenpflege | Einzel-prüfung |
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40080494","since":"2006-07-29"} -->
