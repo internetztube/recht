@@ -463,11 +463,11 @@ das Erhebungsformular UHStat 2 bei der Bundesanstalt „Statistik Österreich“
 § 34. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der geltenden Fassung anzuwenden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40255048","since":"2023-08-01","amended_by":"BGBl. II Nr. 233/2023"} -->
+<!-- {"label":"§ 35","id":"NOR40255502","since":"2023-09-01","amended_by":"BGBl. II Nr. 255/2023"} -->
 
 **Inkrafttreten**
 § 35. (1) Diese Verordnung tritt mit 1. Oktober 2022 in Kraft.
-(2) § 12 Abs. 6 Z 7, § 14 Z 5, § 15 Z 5, § 16 Abs. 2 Z 2 lit. b), § 17 Z 3, § 18 Abs. 5, § 22 Abs. 3 Z 3 lit. e bis g, § 22 Abs. 5 Z 1, § 22 Abs. 7 Z 1, § 28 Z 1 und 2, § 29 Abs. 1 bis 3, § 37 Abs. 3 sowie die Anlagen 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 und 16 in der Fassung der Verordnung BGBl. II Nr. 233/2023 treten mit Ablauf des Tages der Kundmachung in Kraft. Die adaptierten Schließungsgründe (Anlage 3, Unterpunkt 2.4 sowie Unterpunkt 3.14) müssen erstmals ab dem Wintersemester 2023/24 gemeldet werden. Das geänderte Formular der Anlagen 1 und 14 ist spätestens zwei Monate nach Inkrafttreten der Verordnung BGBl. II Nr. 233/2023 zu verwenden.
+(2) § 12 Abs. 6 Z 7, § 14 Z 5, § 15 Z 5, § 16 Abs. 2 Z 2 lit. b), § 17 Z 3, § 18 Abs. 5, § 22 Abs. 3 Z 3 lit. e bis g, § 22 Abs. 5 Z 1, § 22 Abs. 7 Z 1, § 28 Z 1 und 2, § 29 Abs. 1 bis 3, § 37 Abs. 3 sowie die Anlagen 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 und 16 in der Fassung der Verordnung BGBl. II Nr. 255/2023 treten mit Ablauf des Tages der Kundmachung in Kraft. Die adaptierten Schließungsgründe (Anlage 3, Unterpunkt 2.4 sowie Unterpunkt 3.14) müssen erstmals ab dem Wintersemester 2023/24 gemeldet werden. Das geänderte Formular der Anlage 1 ist spätestens zwei Monate nach Inkrafttreten der Verordnung BGBl. II Nr. 233/2023 zu verwenden. Das geänderte Formular der Anlage 14 ist spätestens zwei Monate nach Inkrafttreten der Verordnung BGBl. II Nr. 255/2023 zu verwenden.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40246733","since":"2022-10-01"} -->
@@ -1452,10 +1452,9 @@ Erweiterungsstudien gemäß den §§ 38b, 38c und 38d HG werden in den Studienme
 | 4 | Vom Bund sowie von der Universität finanzierte Immobilienprojekte („Hybridprojekte“) |
 
 ## Anl. 14
-<!-- {"label":"Anl. 14","id":"NOR40246748","since":"2022-10-01"} -->
+<!-- {"label":"Anl. 14","id":"NOR40255503","since":"2023-09-01","amended_by":"BGBl. II Nr. 255/2023"} -->
 
-**Anlage 14 zu § 26 Abs. 1 und 2 UHStat 1**
-**Erhebung bei Studienbeginn**
+**UHStat 1 Erhebung bei der Anmeldung zu einem Studium oder bei Studienbeginn**
 (Anm.: Anlage 14 als PDF dokumentiert)
 
 ## Anl. 15
