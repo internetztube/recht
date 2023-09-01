@@ -139,6 +139,19 @@ nicht geboten erscheint, um den Beschuldigten von der Begehung strafbarer Handlu
 (2) Eine Entlassungskonferenz ist von den Stellen, die auch einen Antrag auf bedingte Entlassung stellen können (§ 152 Abs. 1 StVG), so rechtzeitig anzuregen, dass eine Entlassung nach Verbüßung der Hälfte der Freiheitsstrafe, spätestens aber nach zwei Dritteln, möglich wird.
 (3) Entlassungskonferenzen bedürfen der Zustimmung des Verurteilten.
 
+## § 17b
+<!-- {"label":"§ 17b","id":"NOR40254240","since":"2023-09-01","amended_by":"BGBl. I Nr. 98/2023"} -->
+
+**Prüfung der mit Freiheitsentziehung verbundenen vorbeugenden Maßnahmen**
+§ 17b. Der Prüfung, ob die strafrechtliche Unterbringung nach § 21 StGB aufrechtzuerhalten ist, muss jedenfalls ein Gutachten eines kinder- und jugendpsychiatrischen Sachverständigen, vorzugsweise eines solchen, der auch für das Fachgebiet psychiatrische Kriminalprognostik eingetragen ist, zugrunde liegen. Steht ein Sachverständiger der Kinder- und Jugendpsychiatrie nicht oder nicht rechtzeitig zur Verfügung, so kann ein Sachverständiger der klinischen Psychologie des Kindes- und Jugendalters bestellt werden.
+
+## § 17c
+<!-- {"label":"§ 17c","id":"NOR40254241","since":"2023-09-01","amended_by":"BGBl. I Nr. 98/2023"} -->
+
+**Fallkonferenz bei Langzeitunterbringung nach § 21 StGB**
+§ 17c. (1) Dauert die strafrechtliche Unterbringung nach § 21 StGB wegen einer Jugendstraftat bereits zehn Jahre, hat der Anstaltsleiter, im Fall der Unterbringung in einer öffentlichen Krankenanstalt (§ 158 Abs. 4, § 167a Abs. 1 StVG) deren Leiter, eine Fallkonferenz einzuberufen und zu dieser jedenfalls den behandelnden Psychiater oder betreuenden Psychologen, den Leiter oder einen von diesem namhaft gemachten Vertreter einer Geschäftsstelle für Bewährungshilfe sowie Vertreter einer oder mehrerer für die Nachbetreuung in Betracht kommender Einrichtungen beizuziehen. Mit Zustimmung des Untergebrachten können ferner Angehörige (§ 72 StGB) beigezogen werden. In der Fallkonferenz ist abzuklären, welche konkreten Maßnahmen festgelegt werden können, die jene Gefahr, der die strafrechtliche Unterbringung entgegenwirken soll (§ 21 StGB), soweit hintanhalten oder verringern, dass eine künftige bedingte Entlassung möglich wird. Die Teilnehmer einer Fallkonferenz sind ermächtigt, einander personenbezogene Daten zu übermitteln, soweit dies für die Zwecke der Fallkonferenz erforderlich ist. Die Teilnehmer sind – sofern sie nicht ohnehin der Amtsverschwiegenheit unterliegen – zur vertraulichen Behandlung der Daten verpflichtet; darüber sind sie zu informieren. Der Anstaltsleiter oder der Leiter der Krankenanstalt hat dem Vollzugsgericht über das Ergebnis der Fallkonferenz zu berichten.
+(2) So lange der Untergebrachte noch nicht entlassen wurde, ist eine solche Fallkonferenz in der Folge jedenfalls alle drei Jahre einzuberufen.
+
 ## § 18
 <!-- {"label":"§ 18","id":"NOR12034443","since":"1989-01-01"} -->
 
@@ -150,7 +163,7 @@ nicht geboten erscheint, um den Beschuldigten von der Begehung strafbarer Handlu
 
 **Sonderbestimmungen für Straftaten junger Erwachsener**
 § 19. (1) Gegen eine Person, die zur Zeit der Tat das einundzwanzigste Lebensjahr noch nicht vollendet hat, darf auf keine strengere als eine Freiheitsstrafe von fünfzehn Jahren erkannt werden. Das Mindestmaß aller angedrohten zeitlichen Freiheitsstrafen richtet sich nach jenem bei Jugendlichen (§ 5 Z 2 lit. a, 3 und 4).
-(2) § 5 Z 1, 6a und 9, die §§ 7, 8 Abs. 1, 3 und 4, die §§ 12, 13, 14 (soweit er auf §§ 12 und 13 verweist), 15, 16, 17, 17a und 18 gelten in allen Fällen, in denen die Tat vor Vollendung des einundzwanzigsten Lebensjahres begangen wurde, entsprechend.
+(2) § 5 Z 1, 6a, 6b und 9, die §§ 7, 8 Abs. 1, 3 und 4, die §§ 12, 13, 14 (soweit er auf §§ 12 und 13 verweist), 15, 16, 17, 17a, 17b, 17c und 18 gelten in allen Fällen, in denen die Tat vor Vollendung des einundzwanzigsten Lebensjahres begangen wurde, entsprechend.
 (3) Sind Werte oder Schadensbeträge einer Straftat, die vor Vollendung des einundzwanzigsten Lebensjahres begangen wurde, mit jenen einer Straftat, die nach diesem Zeitpunkt begangen wurde, zusammenzurechnen (§ 29 StGB), so richten sich die Strafdrohungen nach § 19 Abs. 1; begründet jedoch allein die Summe der Werte oder Schadensbeträge der nach dem genannten Zeitpunkt begangenen Straftaten eine höhere Strafdrohung, so ist diese maßgeblich.
 (4) Abweichend von Abs. 1 bleibt es bei den Strafandrohungen der allgemeinen Strafgesetze, wenn der Täter eine der folgenden Taten begangen hat und diese mit Freiheitsstrafe im Höchstmaß von mindestens fünf Jahren bedroht ist, wobei auf keine strengere Freiheitsstrafe als von zwanzig Jahren erkannt werden darf:
 - 1. eine strafbare Handlung gegen Leib und Leben,
@@ -217,6 +230,10 @@ nicht geboten erscheint, um den Beschuldigten von der Begehung strafbarer Handlu
 (2) Ein Protokollsvermerk (§§ 271 Abs. 1a, 271a Abs. 3 StPO) ist im Falle eines Schuldspruchs unter Vorbehalt der Strafe nicht zulässig.
 (3) Die Kriminalpolizei hat der Staatsanwaltschaft auch zu berichten (§ 100 StPO), wenn ein Unmündiger im Verdacht steht, eine strafbare Handlung begangen zu haben.
 (4) Die Bestimmungen über das Mandatsverfahren (§ 491 StPO) sind bei jugendlichen Angeklagten nicht anzuwenden.
+(5) Die §§ 429 bis 434g StPO gelten mit der Maßgabe, dass
+- 1. an Stelle eines psychiatrischen Gutachtens ein Gutachten eines kinder- und jugendpsychiatrischen Sachverständigen, vorzugsweise eines solchen, der auch für das Fachgebiet psychiatrische Kriminalprognostik eingetragen ist, einzuholen ist (§ 430 Abs. 1 Z 2 StPO);
+- 2. der Hauptverhandlung an Stelle eines Sachverständigen für Psychiatrie ein Sachverständiger für Kinder- und Jugendpsychiatrie, vorzugsweise ein solcher, der auch für das Fachgebiet psychiatrische Kriminalprognostik eingetragen ist, beizuziehen ist (§ 434d Abs. 2 StPO).
+Steht ein Sachverständiger der Kinder- und Jugendpsychiatrie nicht oder nicht rechtzeitig zur Verfügung, so kann ein Sachverständiger der klinischen Psychologie des Kindes- und Jugendalters bestellt werden.
 
 ## § 32a
 <!-- {"label":"§ 32a","id":"NOR40221683","since":"2020-06-01","amended_by":"BGBl. I Nr. 20/2020"} -->
@@ -266,7 +283,7 @@ kann die Strafsache gegen den Erwachsenen abgesondert geführt werden.
 **Festnahme und Untersuchungshaft bei jugendlichen Beschuldigten**
 § 35. (1) Wenn und sobald der Zweck der Festnahme (§§ 170 bis 172 StPO) oder der Untersuchungshaft (§ 173 StPO) durch familienrechtliche Verfügungen, allenfalls in Verbindung mit einem gelinderen Mittel (§§ 172 Abs. 2 und 173 Abs. 5 StPO), erreicht werden kann oder bereits erreicht ist, ist der Jugendliche freizulassen. Überdies darf die Untersuchungshaft nur dann verhängt werden, wenn die mit ihr verbundenen Nachteile für die Persönlichkeitsentwicklung und für das Fortkommen des Jugendlichen nicht außer Verhältnis zur Bedeutung der Tat und zu der zu erwartenden Strafe stehen.
 (1a) Sofern für das Hauptverfahren das Bezirksgericht zuständig wäre, ist die Verhängung der Untersuchungshaft über einen jugendlichen Beschuldigten unzulässig.
-(1b) Ist der Beschuldigte einer Jugendstraftat verdächtig, so sind die §§ 170 Abs. 2 und 173 Abs. 6 StPO nicht anzuwenden.
+(1b) Ist der Beschuldigte einer Jugendstraftat verdächtig, so ist § 170 Abs. 2 StPO nicht anzuwenden.
 (2) Die Ermittlung der für die Entscheidung über die Untersuchungshaft maßgeblichen Umstände kann insbesondere auch durch Organe der Jugendgerichtshilfe erfolgen; diese sind den Haftverhandlungen nach Möglichkeit beizuziehen.
 (3) Ein jugendlicher Beschuldigter ist jedenfalls zu enthaften, wenn er sich schon drei Monate, handelt es sich jedoch um ein Verbrechen, das in die Zuständigkeit des des Landesgerichts als Schöffen- oder Geschworenengericht fällt, schon ein Jahr in Untersuchungshaft befindet, ohne daß die Hauptverhandlung begonnen hat. Im zuletzt genannten Fall darf die Untersuchungshaft über sechs Monate hinaus nur dann aufrechterhalten oder fortgesetzt werden, wenn dies wegen besonderer Schwierigkeiten oder besonderen Umfangs der Untersuchung im Hinblick auf das Gewicht des Haftgrundes unvermeidbar ist.
 (3a) Bei jugendlichen Angeklagten sind die §§ 174 Abs. 4 und 175 Abs. 5 StPO nicht anzuwenden. Mit Einbringen der Anklage verlängert sich die jeweilige Haftfrist (§ 175 Abs. 2 StPO) um eine Woche. Die Rechtswirksamkeit der Anklageschrift (§§ 213 Abs. 4, 215 Abs. 6 StPO) oder die Anordnung der Hauptverhandlung nach § 485 Abs. 1 Z 4 StPO löst sodann eine Haftfrist von einem Monat aus; ab weiterer Fortsetzung der Untersuchungshaft beträgt die Haftfrist zwei Monate. Würde die Haftfrist vor Beginn der Hauptverhandlung ablaufen und kann der Angeklagte nicht enthaftet werden, so hat das Gericht eine Haftverhandlung durchzuführen. Gleiches gilt, wenn der Angeklagte seine Enthaftung beantragt und darüber nicht ohne Verzug in einer Hauptverhandlung entschieden werden kann. Nach Zustellung der Urteilsausfertigung ist die Wirksamkeit eines Beschlusses auf Verhängung oder Fortsetzung der Untersuchungshaft durch die Haftfrist nicht mehr begrenzt.
@@ -398,7 +415,7 @@ kann die Strafsache gegen den Erwachsenen abgesondert geführt werden.
 
 **Verfahrensbestimmungen für Strafsachen junger Erwachsener**
 § 46a. (1) Das Strafverfahren wegen einer vor Vollendung des 21. Lebensjahres begangenen Tat obliegt dem die Gerichtsbarkeit in Jugendstrafsachen ausübenden Gericht. Die §§ 28 und 30 sind anzuwenden.
-(2) Die §§ 31, 32, 35 Abs. 1 zweiter Satz und 1b, 35a, 36, 37 Abs. 2 und 3, 40, 42, 43 Abs. 1, 45, 46, § 48 Z 1 und 4, 49 sowie 50 gelten in allen Fällen, in denen die Tat vor Vollendung des einundzwanzigsten Lebensjahres begangen wurde beziehungsweise der Beschuldigte im Zeitpunkt der Verfahrenshandlung das einundzwanzigste Lebensjahr noch nicht vollendet hat, entsprechend.
+(2) Die §§ 31, 32 Abs. 1 bis 4, 35 Abs. 1 zweiter Satz und 1b, 35a, 36, 37 Abs. 2 und 3, 40, 42, 43 Abs. 1, 45, 46, § 48 Z 1 und 4, 49 sowie 50 gelten in allen Fällen, in denen die Tat vor Vollendung des einundzwanzigsten Lebensjahres begangen wurde beziehungsweise der Beschuldigte im Zeitpunkt der Verfahrenshandlung das einundzwanzigste Lebensjahr noch nicht vollendet hat, entsprechend.
 (3) Der Vernehmung eines jungen Erwachsenen (§§ 164 und 165 StPO) ist, soweit er nicht durch einen Verteidiger vertreten ist, auf sein Verlangen eine Person seines Vertrauens beizuziehen. Über dieses Recht ist der junge Erwachsene in der Rechtsbelehrung (§ 50 StPO) und in der Ladung (§ 153 Abs. 2 StPO), spätestens jedoch vor Beginn der Vernehmung (§ 164 Abs. 1 und 2 StPO) zu informieren. Erforderlichenfalls ist die Vernehmung bis zum Eintreffen des Verteidigers oder der Vertrauensperson aufzuschieben, so lange das mit dem Zweck der Vernehmung vereinbar ist, es sei denn, dass damit eine unangemessene Verlängerung einer Anhaltung verbunden wäre. § 164 Abs. 2 fünfter Satz StPO gilt nicht.
 
 ## § 47
