@@ -147,7 +147,7 @@ sofern das Haushalts-Nettoeinkommen gemäß § 2 Abs. 2 und § 2 Abs. 3 dieser P
 (2) Mit der Vollziehung des § 6 ist der Bundesminister für Verkehr, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40238359","since":"2021-10-29","amended_by":"BGBl. I Nr. 190/2021"} -->
+<!-- {"label":"§ 16","id":"NOR40254987","since":"2023-09-09","amended_by":"BGBl. I Nr. 112/2023"} -->
 
 **Inkrafttreten, Außerkrafttreten von Rechtsvorschriften**
 § 16. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2001 in Kraft.
@@ -157,3 +157,4 @@ sofern das Haushalts-Nettoeinkommen gemäß § 2 Abs. 2 und § 2 Abs. 3 dieser P
 (5) § 2 Abs. 2, § 2 Abs. 3 und § 6 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2016 treten am 1. September 2016 in Kraft. Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem auf seine Kundmachung folgenden Tag erlassen werden; sie dürfen jedoch frühestens mit 1. September 2016 in Kraft gesetzt werden.
 (6) § 4 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt mit 1. Juli 2020 in Kraft.
 (7) § 12 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 190/2021 tritt mit dem auf den Tag der Kundmachung folgenden Monatsersten in Kraft.
+(8) § 3 Abs. 2, § 4 Abs. 1, 4, 5 und 6, § 6 Abs. 1, 1a und 2, § 7 Abs. 1 und 2, § 9 Abs. 1, 2, 3 4, 5, 6 und 7, § 10 Abs. 2, § 11, § 12 Abs. 1, 2 und 3, sowie § 15 in der Fassung BGBl. I Nr. 112/2023 treten mit 1. Jänner 2024 in Kraft.
