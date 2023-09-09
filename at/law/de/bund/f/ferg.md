@@ -125,9 +125,10 @@ language_status: "official"
 §11. Mit diesem Bundesgesetz wird die Richtlinie 2010/13/EU zur Koordinierung bestimmter Rechts- und Verwaltungsvorschriften der Mitgliedstaaten über die Bereitstellung audiovisueller Mediendienste (Richtlinie über audiovisuelle Mediendienste), ABl. Nr. L95 vom 15.4.2010, S1 umgesetzt.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40150420","since":"2013-05-24","amended_by":"BGBl. I Nr. 84/2013"} -->
+<!-- {"label":"§ 12","id":"NOR40254989","since":"2023-09-09","amended_by":"BGBl. I Nr. 112/2023"} -->
 
 **In-Kraft-Treten**
 § 12. (1) Dieses Bundesgesetz tritt am 1. August 2001 in Kraft.
 (2) §§ 1, 3, 5, 6, 7, 8, 9, 10 und 11 samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2010 treten mit 1. Oktober 2010 in Kraft.
 (3) § 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2013 tritt mit 1. Jänner 2014 in Kraft.
+(4) § 3 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2023 tritt mit 1. Jänner 2024 in Kraft.
