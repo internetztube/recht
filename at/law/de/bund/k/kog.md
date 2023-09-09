@@ -924,7 +924,7 @@ Förderungen gewährt werden.
 § 43. Sämtliche in diesem Bundesgesetz verwendeten Funktionsbezeichnungen und personenbezogene Ausdrücke sind geschlechtsneutral zu verstehen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40254508","since":"2023-07-20","amended_by":"BGBl. I Nr. 80/2023"} -->
+<!-- {"label":"§ 44","id":"NOR40255604","since":"2023-09-09","amended_by":"BGBl. I Nr. 112/2023"} -->
 
 **In-Kraft-Treten**
 § 44. (1) Dieses Bundesgesetz tritt mit 1. April 2001 in Kraft.
@@ -969,6 +969,7 @@ entfallen.
 (32) § 27 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 219/2022 tritt mit 1. Jänner 2023 in Kraft.
 (33a) § 35 Abs. 1b und § 45 Abs. 19a treten mit 1. Jänner 2024 in Kraft. Die für die Aufnahme der Tätigkeit der KommAustria und der RTRGmbH in den durch das Bundesgesetz BGBl. I Nr 50/2023 hinzutretenden Aufgabenbereichen notwendigen organisatorischen und personellen Maßnahmen können bereits vor dem Tag des Inkrafttretens getroffen werden.
 (34) § 2 Abs. 1 Z 16 und 17 sowie Abs. 3 Z 11 und 12, § 3 Abs. 1, § 13 Abs. 4 Z 4, § 17 Abs. 1, § 18 Abs. 3 Z 1, § 35 Abs. 1c, § 39 Abs. 1 sowie § 45 Abs. 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2023 treten mit 1. September 2023 in Kraft. Die für die Aufnahme der Tätigkeit der KommAustria und der RTRGmbH in Angelegenheiten der Verordnung (EU) Nr. 784/2021 zur Bekämpfung der Verbreitung terroristischer Online-Inhalte, ABl. Nr. L 172 vom 17.05.2021, S. 79, notwendigen organisatorischen und personellen Maßnahmen können bereits vor dem Tag des Inkrafttretens getroffen werden. Abweichend von § 35 Abs. 1c vierter Satz sind im Jahr 2023 die Mittel für den Aufwand der RTRGmbH per 15. September 2023 zu überweisen.
+(33b) § 3 Abs. 2, § 17a Abs. 1 und 7, § 20a Abs. 2, § 21 Abs. 1, § 26 Abs. 1, § 29 Abs. 1, § 30 Abs. 1, § 32b Abs. 1, § 33 Abs. 1, § 35 Abs. 1, 2 (Anm.: offensichtlich gemeint Abs. 3) und 4 sowie § 46 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2023 treten mit 1. Jänner 2024 in Kraft.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40254068","since":"2023-09-01","amended_by":"BGBl. I Nr. 80/2023"} -->
