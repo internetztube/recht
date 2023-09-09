@@ -31,13 +31,14 @@ language_status: "official"
 § 2. Soweit in dieser Verordnung auf natürliche Personen bezogene Bezeichnungen angeführt sind, beziehen sich diese auf alle Geschlechtsformen in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40238019","since":"2021-09-01","amended_by":"BGBl. II Nr. 401/2021"} -->
+<!-- {"label":"§ 3","id":"NOR40255624","since":"2023-09-09","amended_by":"BGBl. II Nr. 262/2023"} -->
 
 **Begriffsbestimmungen**
 § 3. Im Sinne dieser Verordnung sind zu verstehen:
 - 1. unter dem Begriff „Schulleiterin“ oder „Schulleiter“: die Leiterin oder der Leiter einer Bildungseinrichtung gemäß § 2 Z 1 BilDokG 2020;
 - 2. unter dem Begriff „Gesamtevidenz“: die Gesamtevidenz der Schülerinnen und Schüler gemäß § 7 BilDokG 2020;
 - 3. unter dem Begriff „Kompetenzerhebungen“: Kompetenzerhebungen gemäß § 17 Abs. 1a des Schulunterrichtsgesetzes – SchUG, BGBl. Nr. 472/1986, in Verbindung mit § 4 Abs. 1 IQS-G;
+- 3a. unter den Begriffen „Basismodule“, „Zyklusmodule“, „Fokusmodul“ und „ergänzende Module“: Kompetenzerhebungen gemäß § 2 Z 7 bis 10 der Bildungsstandardsverordnung, BGBl. II Nr. 1/2009;
 - 4. unter dem Begriff „Testfenster“: der Zeitraum, der Schulen für die Durchführung der Kompetenzerhebungen zur Verfügung steht;
 - 5. unter dem Begriff „Datenverbund“: der Datenverbund der Schulen gemäß § 6 BilDokG 2020.
 
@@ -198,40 +199,40 @@ Sofern § 13 Abs. 3 zur Anwendung gelangt ist, kann die Bundesministerin oder de
 (3) Vor den Übermittlungen gemäß Abs. 1 und 2 sind alle erforderlichen Bearbeitungen im Datenbestand durchzuführen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40238022","since":"2021-09-01","amended_by":"BGBl. II Nr. 401/2021"} -->
+<!-- {"label":"§ 17","id":"NOR40255625","since":"2023-09-09","amended_by":"BGBl. II Nr. 262/2023"} -->
 
 **4. Abschnitt**
 **Datenverarbeitungen hinsichtlich des Bildungscontrollings**
 **1. Unterabschnitt**
 **Kompetenzerhebungen**
 **Datenübermittlungen durch die Schulleiterinnen und Schulleiter**
-§ 17. (1) Zum Zweck der Datenverarbeitungen hinsichtlich Kompetenzerhebungen gemäß § 16 BilDokG 2020 hat die Schulleiterin oder der Schulleiter einer Volksschule, einer Mittelschule oder einer allgemeinbildenden höheren Schule, unter Angabe der Schule, an der die Kompetenzerhebungen durchgeführt werden, dem Institut des Bundes für Qualitätssicherung im österreichischen Schulwesen (IQS) für die 3. und 4. bzw. 7. und 8. Schulstufe hinsichtlich der verpflichtend durchzuführenden Aufgabenstellungen die in Anlage 10 BilDokG 2020 genannten Daten in Form von Gesamtdatensätzen nach Maßgabe der Anlage 6 Teil I zu übermitteln. Falls die Datenübermittlung in technischer Hinsicht nicht nach Maßgabe dieser Anlage erfolgen kann, so sind für die Datenmeldung die vom IQS vorgegebenen Formate zu verwenden.
-(2) Die Übermittlung gemäß Abs. 1 ist zu folgenden Berichtsterminen vorzunehmen:
+§ 17. (1) Zum Zweck der Datenverarbeitungen hinsichtlich Kompetenzerhebungen hat die Schulleiterin bzw. der Schulleiter einer Schule, an der Kompetenzerhebungen durchgeführt werden, gemäß § 16 BilDokG 2020 hinsichtlich der Basis- und Zyklusmodule, des Fokusmoduls und allfälliger ergänzender Module dem Institut des Bundes für Qualitätssicherung im österreichischen Schulwesen (IQS) die in Anlage 10 BilDokG 2020 genannten Daten in Form von Gesamtdatensätzen nach Maßgabe der Anlage 6 Teil I zu übermitteln. Bei Zyklusmodulen, beim Fokusmodul sowie bei ergänzenden Modulen sind die Daten gemäß Anlage 10 Z 1 bis 7, 9 bis 14 und 19 BilDokG 2020 nur dann zu übermitteln, sofern sie noch nicht aus Übermittlungen aus Basismodulen vorhanden sind. Falls die Datenübermittlung in technischer Hinsicht nicht nach Maßgabe dieser Anlage erfolgen kann, so sind für die Datenmeldung die vom IQS vorgegebenen Formate zu verwenden.
+(2) Die Übermittlung zu Basis- und Zyklusmodulen ist zu folgenden Berichtsterminen vorzunehmen:
 - 1. hinsichtlich der Daten betreffend Schule, Schülerinnen und Schüler sowie Lehrerinnen und Lehrern gemäß Anlage 10 Z 1 bis 7, 9 bis 14 und 19 BilDokG 2020 spätestens in der 42. Kalenderwoche jedes Kalenderjahres, hinsichtlich jener Schulen der Sekundarstufe I, die durch das IQS für die Teilnahme im Rahmen einer Sonderstichprobe ausgewählt wurden, spätestens in der 40. Kalenderwoche jedes Kalenderjahres,
-- 2. hinsichtlich der Daten durch die Schulleiterin oder den Schulleiter zur Dokumentation über die erfolgte Durchführung der Kompetenzerhebungen gemäß Anlage 10 Z 15 bis 17 BilDokG 2020 spätestens vier Wochen nach Ende des Testfensters,
+- 2. hinsichtlich der Daten zur Dokumentation über die erfolgte Durchführung der Basis- und Zyklusmodule gemäß Anlage 10 Z 15 bis 17 BilDokG 2020 spätestens vier Wochen nach Ende des Testfensters;
 - 3. hinsichtlich der Daten durch die Schulleiterin oder den Schulleiter zur Dokumentation über die erfolgte Durchführung der durch die zuständigen Lehrerinnen und Lehrer nach schulrechtlichen Bestimmungen geführten Gespräche gemäß Anlage 10 Z 18 BilDokG 2020 binnen Wochenfrist nach Abschluss der Gespräche, für die Volksschule jedenfalls bis spätestens Ende des Sommersemesters, für die Schulen der Sekundarstufe I jedenfalls bis spätestens Ende des Wintersemesters.
-(3) Vor den Übermittlungen gemäß Abs. 2 Z 1 sind von der Schulleiterin bzw. dem Schulleiter alle erforderlichen Bearbeitungen und Qualitätsprüfungen im Datenbestand durchzuführen. Zwischen den in Abs. 2 Z 1 festgelegten Berichtsterminen und den Kompetenzerhebungen anfallende oder geänderte Daten sind unverzüglich zu übermitteln.
-(4) Nach Durchführung der Kompetenzerhebungen durch die Lehrerin bzw. den Lehrer gemäß § 7 Abs. 2 hat die Schulleiterin bzw. der Schulleiter die Vollständigkeit und Richtigkeit der Daten gemäß Abs. 2 Z 1 (Anlage 10 Z 1 bis 7, 9 bis 14 und 19 BilDokG 2020) und Abs. 2 Z 2 (Anlage 10 Z 15 bis 17 BilDokG 2020) binnen vier Wochen nach Ende des Testfensters zu bestätigen.
+(3) Vor den Übermittlungen gemäß Abs. 2 Z 1 sind von der Schulleiterin bzw. dem Schulleiter alle erforderlichen Bearbeitungen und Qualitätsprüfungen im Datenbestand durchzuführen. Zwischen den in Abs. 2 Z 1 festgelegten Berichtsterminen und den Basis- und Zyklusmodulen anfallende oder geänderte Daten sind unverzüglich zu übermitteln.
+(4) Nach Durchführung der Basis- und Zyklusmodule durch die Lehrerin bzw. den Lehrer gemäß § 18 Abs. 2 hat die Schulleiterin bzw. der Schulleiter die Vollständigkeit und Richtigkeit der Daten gemäß Abs. 2 Z 1 (Anlage 10 Z 1 bis 7, 9 bis 14 und 19 BilDokG 2020) und Abs. 2 Z 2 (Anlage 10 Z 15 bis 17 BilDokG 2020) binnen vier Wochen nach Ende des Testfensters zu bestätigen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40238023","since":"2021-09-01","amended_by":"BGBl. II Nr. 401/2021"} -->
+<!-- {"label":"§ 18","id":"NOR40255626","since":"2023-09-09","amended_by":"BGBl. II Nr. 262/2023"} -->
 
 **Verfahrensabläufe**
-§ 18. (1) Die Testungen haben für Schülerinnen und Schüler der Volksschule im jeweiligen Sommersemester, für Schülerinnen und Schüler der Sekundarstufe I im jeweiligen Wintersemester gemäß den Vorgaben der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung und des IQS stattzufinden. Die Bekanntgabe der Testfenster hat jeweils bis 31. März für das nächstfolgende Schuljahr zu erfolgen.
-(2) Die Lehrerin bzw. der Lehrer ist zuständig für die Vorbereitung (zB Zuweisung der Tests an die Schülerinnen und Schüler) und die Durchführung (inklusive Erfassung der Teilnahmedaten, der Antworten bzw. der Bewertungen der Antworten) der Testungen. Die Erfassung der Leistungs- und Kontextdaten gemäß Anlage 6 Teil I hat in elektronischer Form nach den Vorgaben des IQS zu erfolgen. Bei Datenverarbeitungen hinsichtlich der Kompetenzerhebungen werden Lehrerinnen und Lehrer nicht als Verantwortliche gemäß Art. 4 Z7 DSGVO tätig.
-(3) Die Schulleiterin oder der Schulleiter hat nach Abschluss der Testungen durch die Lehrerinnen bzw. Lehrer spätestens vier Wochen nach Ende des Testfensters eine Freigabe für die gesamte Schule durchzuführen.
+§ 18. (1) Die Testungen zu den Basis- und Zyklusmodulen sowie zum Fokusmodul haben für Schülerinnen und Schüler der Volksschule im jeweiligen Sommersemester, für Schülerinnen und Schüler der Sekundarstufe I im jeweiligen Wintersemester gemäß den Vorgaben der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung und des IQS stattzufinden. Die Bekanntgabe der Testfenster hat hinsichtlich der Basis- und Zyklusmodule und des Fokusmoduls jeweils bis 31. März für das nächstfolgende Schuljahr zu erfolgen, hinsichtlich der ergänzenden Module bis zum Ende des der Testung vorangehenden Unterrichtsjahres.
+(2) Die Lehrperson ist hinsichtlich der Basis- und Zyklusmodule, des Fokusmoduls und ergänzender Module zuständig für die Vorbereitung (zB Zuweisung der Tests an die Schülerinnen und Schüler) und die Durchführung (inklusive Erfassung der Teilnahmedaten, der Antworten bzw. der Bewertungen der Antworten) der Testungen. Die Erfassung der Daten gemäß Anlage 6 Teil I mit Ausnahme der Ergebnisse zu produktiven Fertigkeiten hat in elektronischer Form nach den Vorgaben des IQS zu erfolgen. Bei Datenverarbeitungen hinsichtlich der Kompetenzerhebungen werden Lehrerinnen und Lehrer nicht als Verantwortliche gemäß Art. 4 Z7 DSGVO tätig.
+(3) Die Schulleiterin oder der Schulleiter hat nach Abschluss der Testungen durch die Lehrerinnen bzw. Lehrer spätestens vier Wochen nach Ende des Testfensters eine Freigabe der nach Abs. 2 erfassten Leistungs- und Kontextdaten für die gesamte Schule durchzuführen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40238024","since":"2021-09-01","amended_by":"BGBl. II Nr. 401/2021"} -->
+<!-- {"label":"§ 19","id":"NOR40255627","since":"2023-09-09","amended_by":"BGBl. II Nr. 262/2023"} -->
 
-**Abfrageberechtigungen**
-§ 19. (1) Zu Zwecken der Vorbereitung und Durchführung der Kompetenzerhebungen gemäß § 16 Abs. 1 BilDokG 2020 iVm § 17 Abs. 1a SchUG sind folgende Personen vor und während der Durchführung zur Abfrage von Daten berechtigt:
+**Abfrageberechtigungen hinsichtlich der Basis- und Zyklusmodule**
+§ 19. (1) Zu Zwecken der Vorbereitung und Durchführung von Basis- und Zyklusmodulen sind folgende Personen vor und während der Durchführung zur Abfrage von Daten berechtigt:
 - 1. die Schulleiterin oder der Schulleiter hinsichtlich sämtlicher Daten zu den Kompetenzerhebungen, die ihre oder seine Schule betreffen, und
 - 2. die Lehrerinnen und Lehrer hinsichtlich der Daten gemäß Anlage 6 Teil I Z 4 Attribute „gebj“, „gebm“, „geschlecht“ und „matrikel“, Z 5 Attribut „klasse“ sowie Z 6 und Z 7 jener Schülerinnen und Schüler, die sie unterrichten bzw. bei denen sie die Testung vorbereiten, durchführen und abschließen.
-(2) Zu Zwecken der Schulentwicklung sowie der Unterrichts- und Förderplanung gemäß § 16 Abs. 1 BilDokG 2020 iVm § 17 Abs. 1a SchUG sind nach Abschluss der Kompetenzerhebungen folgende Personen zur Abfrage der Ergebnisse der Kompetenzerhebungen berechtigt:
+(2) Zu Zwecken der Schulentwicklung sowie der Unterrichts- und Förderplanung sind nach Abschluss der Basis- und Zyklusmodule folgende Personen zur Abfrage der Ergebnisse der Kompetenzerhebungen berechtigt:
 - 1. die Schulleiterin oder der Schulleiter hinsichtlich der zusammenfassenden Ergebnisse auf Ebene der Schule, der Klassen und gegebenenfalls der Unterrichtsgruppen sowie der individuellen Ergebnisse der Schülerinnen und Schüler,
 - 2. die Lehrerinnen und Lehrer hinsichtlich der Ergebnisse auf Ebene der einzelnen Schülerinnen und Schüler, der Klassen und gegebenenfalls der Unterrichtsgruppen, jeweils bezogen auf Klassen, Unterrichtsgruppen und Schülerinnen und Schüler, die die jeweilige Lehrerin bzw. der jeweilige Lehrer unterrichtet, und
-- 3. die Schülerinnen und Schüler bzw. deren Erziehungsberechtigte hinsichtlich der sie betreffenden Ergebnisse der Kompetenzerhebungen.
+- 3. die Schülerinnen und Schüler bzw. deren Erziehungsberechtigte hinsichtlich der sie betreffenden Ergebnisse der Kompetenzerhebungen mit Ausnahme jener zu produktiven Fertigkeiten.
 (3) Zum Zweck der Abfragen gemäß Abs. 1 und 2 hat
 - 1. das IQS der Schulleiterin oder dem Schulleiter eine dem Abs. 2 Z 1 entsprechende Abfrageberechtigung einzuräumen,
 - 2. die Schulleiterin oder der Schulleiter
@@ -242,11 +243,20 @@ eine Abfrageberechtigung im Wege eines sicher übermittelten Zugangscodes einzur
 Für die Einräumung von Abfrageberechtigungen gemäß Z 1 und 2 sind die vom Dienstgeber gemäß § 5 Abs. 6 BD-EG, bereitgestellten elektronischen Postfächer heranzuziehen. Sofern kein solches besteht, sind die Zugangscodes der Lehrerin oder dem Lehrer persönlich und gesichert zu übergeben. Keinesfalls dürfen für die Einräumung von Abfrageberechtigungen gemäß Z 1 bis 3 private E-Mail-Postfächer verwendet werden.
 „(4) Auf Abfragen gemäß Abs. 1 sowie Abs. 2 Z 1 und 2 sind die §§ 5 und 9 bis 11 der IKT-Schulverordnung, BGBl. II Nr. 382/2021, anzuwenden.
 
+## § 19a
+<!-- {"label":"§ 19a","id":"NOR40255634","since":"2023-09-09","amended_by":"BGBl. II Nr. 262/2023"} -->
+
+**Abfrageberechtigungen hinsichtlich des Fokusmoduls, der ergänzenden Module und der produktiven Fertigkeiten der Zyklusmodule**
+§ 19a. (1) Zu Zwecken der Vorbereitung und Durchführung des Fokusmoduls und ergänzender Module sind Lehrpersonen hinsichtlich der Daten gemäß Anlage 6 Teil I Z 4, Attribute „gebj“, „gebm“, „geschlecht“ und „matrikel“, Z 5 Attribut „klasse“ sowie Z 6 und Z 7 jener Schülerinnen und Schüler, die sie unterrichten bzw. bei denen sie die Testung vorbereiten, durchführen und abschließen, zur Abfrage berechtigt.
+(2) Zu Zwecken der Förderplanung sind nach Abschluss der Durchführung des Fokusmoduls, der ergänzenden Module und der produktiven Fertigkeiten der Zyklusmodule die Lehrpersonen hinsichtlich der Ergebnisse auf Ebene der einzelnen Schülerinnen und Schüler zur Abfrage berechtigt. Die Schülerinnen und Schüler und deren Erziehungsberechtigte sind durch die Lehrpersonen im Rahmen der durch das Schulunterrichtsgesetz vorgesehenen Gesprächsformate über die Ergebnisse zu informieren.
+(3) Hinsichtlich der Einräumung von Abfrageberechtigungen an Lehrpersonen ist § 19 Abs. 3 Z 2 und der Schlussteil des § 19 Abs. 3 anzuwenden.
+(4) Auf Abfragen gemäß Abs. 1 und 2 sind die §§ 5 und 9 bis 11 der IKT-Schulverordnung anzuwenden.
+
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40238040","since":"2021-09-01","amended_by":"BGBl. II Nr. 401/2021"} -->
+<!-- {"label":"§ 20","id":"NOR40255628","since":"2023-09-09","amended_by":"BGBl. II Nr. 262/2023"} -->
 
 **Datenübermittlungen durch die Leiterin oder den Leiter des IQS**
-§ 20. (1) Die Leiterin oder der Leiter des IQS hat der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung die Daten der individuellen Kompetenzerhebung gemäß § 16 Abs. 3 BilDokG 2020 und Anlage 6 Teil II zu den in § 16 Abs. 3 BilDokG 2020 genannten Zwecken zu übermitteln, und zwar jeweils für jene Schülerinnen und Schüler, die an den Kompetenzerhebungen für einen aggregierten Ergebnisbericht (Dreijahreszyklus) gemäß der Verordnung über Bildungsstandards im Schulwesen, BGBl. II Nr. 1/2009, teilgenommen haben.
+§ 20. (1) Die Leiterin oder der Leiter des IQS hat der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung die Daten der Basis- und Zyklusmodule gemäß § 16 Abs. 3 BilDokG 2020 und Anlage 6 Teil II zu den in § 16 Abs. 3 BilDokG 2020 genannten Zwecken zu übermitteln, und zwar jeweils für jene Schülerinnen und Schüler, die an den Kompetenzerhebungen für einen aggregierten Ergebnisbericht (Dreijahreszyklus) gemäß der Verordnung über Bildungsstandards im Schulwesen, BGBl. II Nr. 1/2009, teilgenommen haben.
 (2) Die Übermittlung der Daten hat jeweils im dritten Quartal des Folgejahres nach Abschluss der letzten Kompetenzerhebung des Dreijahreszyklus, jedoch spätestens am 15. Dezember des Folgejahres, beginnend mit dem Kalenderjahr 2026 zu erfolgen.
 
 ## § 21
@@ -300,22 +310,24 @@ Für die Einräumung von Abfrageberechtigungen gemäß Z 1 und 2 sind die vom Di
 (4) Vor den Datenübermittlungen sind alle erforderlichen Bearbeitungen im Datenbestand durchzuführen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40238026","since":"2021-09-01","amended_by":"BGBl. II Nr. 401/2021"} -->
+<!-- {"label":"§ 27","id":"NOR40255629","since":"2023-09-09","amended_by":"BGBl. II Nr. 262/2023"} -->
 
 **6. Abschnitt**
 **Schlussbestimmungen**
 **Verweisungen**
-§ 27. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
+§ 27. Soweit in dieser Verordnung auf Bundesgesetze und Verordnungen verwiesen wird, sind diese in der mit dem Inkrafttreten der jeweils letzten Novelle dieser Verordnung geltenden Fassung anzuwenden.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40238027","since":"2021-09-01","amended_by":"BGBl. II Nr. 401/2021"} -->
+<!-- {"label":"§ 28","id":"NOR40255630","since":"2023-09-09","amended_by":"BGBl. II Nr. 262/2023"} -->
 
 **Übergangsbestimmung**
 § 28. (1) Abweichend von § 18 Abs. 1 zweiter Satz zweiter Satz sind die Testfenster für das Schuljahr 2021/22 bis Ende des Schuljahres 2020/21 bekanntzugeben.
 (2) § 7 Abs. 1b, der 4. Abschnitt sowie Anlage 1b der Bildungsdokumentationsverordnung, BGBl. II Nr. 499/2003, sind auf den Datenverbund der Schulen gemäß § 7c des Bildungsdokumentationsgesetzes, BGBl. I Nr. 12/2002, nach Maßgabe des § 24 Abs. 2 BilDokG 2020, längstens jedoch bis Ende des Schuljahres 2021/22, anzuwenden.
+(3) Die Umstellung von Sozialversicherungsnummern bzw. Ersatzkennzeichen auf bPK gemäß § 24 Abs. 3 BilDokG 2020 hat bis zum Beginn des Schuljahres 2025/26 zu erfolgen. Sollte eine Verwendung des bPK zu einem früheren Zeitpunkt technisch möglich sein, so ist dieses zu diesem Zeitpunkt bereits zu verwenden.
+(4) Die Umstellung von Sozialversicherungsnummern bzw. Ersatzkennzeichen auf bPK gemäß § 25 Abs. 3 BilDokG 2020 für Zwecke der Bundesstatistik zum Bildungswesen und des Bildungsstandregisters hat bis zum Beginn des Schuljahres 2025/26 zu erfolgen. Sollte eine Verwendung des bPK zu einem früheren Zeitpunkt technisch möglich sein, so ist dieses zu diesem Zeitpunkt bereits zu verwenden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40246908","since":"2022-08-30","amended_by":"BGBl. II Nr. 324/2022"} -->
+<!-- {"label":"§ 29","id":"NOR40255631","since":"2023-09-09","amended_by":"BGBl. II Nr. 262/2023"} -->
 
 **Inkrafttreten; Außerkrafttreten**
 § 29. (1) Diese Verordnung in der Fassung der Verordnung BGBl. II Nr. 401/2021 tritt wie folgt in Kraft:
@@ -330,6 +342,14 @@ anzuwenden.
 - 1. Die Bestimmungen, die aufgrund § 4, § 5 Abs. 3, § 6 Abs. 2, § 7 Abs. 2, § 7a Abs. 11, § 7c Abs. 7 sowie § 8 Abs. 1 und 2 des Bildungsdokumentationsgesetzes, BGBl. I Nr. 12/2002, erlassen wurden und deren Weitergeltung als Bundesgesetz mit BGBl. I Nr. 20/2021 festgelegt wurde, gelten gemäß § 23 Abs. 3 BilDokG 2020 mit dem Inkrafttreten dieser Verordnung gemäß Abs. 1 Z 2 als außer Kraft getreten,
 - 2. die übrigen Bestimmungen treten mit dem Inkrafttreten dieser Verordnung gemäß Abs. 1 Z 2 außer Kraft, mit der Maßgabe, dass § 6, § 7 Abs. 3 und 4 sowie Anlage 2 hinsichtlich der Datenübermittlungen der Bildungsdirektionen an die Gesamtevidenz bis 31. August 2022 weiterhin anzuwenden sind.
 (4) Diese Verordnung in der Fassung der Verordnung BGBl. II Nr. 324/2022 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft, wobei Abs. 2 Z 1 und 2 hinsichtlich der Anwendung der Anlagen 3 und 4 unberührt bleibt.
+(4) Für das Inkrafttreten der durch die Verordnung BGBl. II Nr. 262/2023 geänderten oder eingefügten Bestimmungen gilt Folgendes:
+- 1. Die die §§ 19, 19a und Anlage 6 betreffenden Zeilen des Inhaltsverzeichnisses, § 3 Z 3a, § 17 Abs. 1, der Einleitungsteil des § 17 Abs. 2, § 17 Abs. 2 Z 2 sowie Abs. 3 und 4, § 18, die Überschrift des § 19, § 19 Abs. 1 und 2, § 19a samt Überschrift, § 20 Abs. 1, § 27, § 28 Abs. 3 und 4 sowie die Anlage 6 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt mit der Maßgabe in Kraft, dass
+  - a) unter „Kompetenzerhebungen“ gemäß Abs. 2 Z 3 Basismodule zu verstehen sind;
+  - b) Datenverarbeitungen anlässlich der Zyklusmodule für die 4. Schulstufe ab dem Schuljahr 2023/24 und für die 8. Schulstufe ab dem Schuljahr 2024/25;
+  - c) Datenverarbeitungen anlässlich des Fokusmoduls für die 3., 4., 7. und 8. Schulstufe ab dem Schuljahr 2023/24;
+  - d) Datenverarbeitungen anlässlich der ergänzenden Module ab dem Schuljahr 2023/24
+durchgeführt werden;
+- 2. § 17 Abs. 2 Z 3 tritt mit 1. September 2025 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40246913","since":"2022-09-01","amended_by":"BGBl. II Nr. 324/2022"} -->
@@ -1533,17 +1553,18 @@ anzugeben (mit der weiteren Angabe, ob es sich um eine Vollzeit- oder Teilzeitbe
 | Tilgungen | Planmäßige Abschreibungen auf immaterielle Gegenstände des Anlagevermögens und Sachanlagen |
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40238052","since":"2021-09-01","amended_by":"BGBl. II Nr. 401/2021"} -->
+<!-- {"label":"Anl. 6","id":"NOR40255632","since":"2023-09-09","amended_by":"BGBl. II Nr. 262/2023"} -->
 
 **Anlage 6**
-**zu § 17 Abs. 1, § 18 Abs. 1, § 19 Abs. 1 und § 20 Abs. 1**
+**zu § 17 Abs. 1, § 18 Abs. 2, § 19 Abs. 1, § 19a Abs. 1 und § 20 Abs. 1**
 **Teil I**
 **Daten der Schulen und der Testadministration für die individuellen Kompetenzerhebungen**
 1. Definitionen, Verweise, Begriffsbestimmungen:
 1.1 Definition der Schnittstellen zwischen den Evidenzen gemäß § 5 BilDokG 2020 (lokalen Schulverwaltungsprogrammen) und der Datenbasis der individuellen Kompetenzerhebungen: Als Schnittstelle für die Datenübermittlung fungiert eine XML-Datei im Zeichensatzformat UTF8, Datumsfelder sind im Format JJJJ-MM-TT abzuspeichern. Die Datei beginnt mit der Zeichenfolge ?xml version=„1.0“ encoding=„UTF-8“?.
 Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines der vom IQS vorgegebenen Formate zu verwenden.
 1.2 Verweise auf bundesgesetzliche Rechtsvorschriften sind wie folgt zu verstehen: „SchOG“ = Schulorganisationsgesetz, BGBl. Nr. 242/1962, „SchUG“ = Schulunterrichtsgesetz, BGBl. Nr. 472/1986, „SchPflG“ = Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, „E-GovG“ = EGovernment-Gesetz, BGBl. I Nr. 10/2004.
-1.3 Verweise auf Verordnungen sind wie folgt zu verstehen: „BIST-Verordnung“ = Verordnung über Bildungsstandards im Schulwesen, BGBl. II Nr. 1/2009.
+1.3 Verweise auf Verordnungen sind wie folgt zu verstehen: „BistV“ = Verordnung über Bildungsstandards im Schulwesen, BGBl. II Nr. 1/2009.
+1.4 Die Verarbeitung der Daten gemäß Z 2 bis 7 erfolgt nach Maßgabe der technischen Möglichkeiten.
 2. Das Wurzel-Element kompetenzerhebungen muss genau einmal pro Datenübermittlung vorhanden sein und weist folgende Attribute auf:
 | Attribut | Wert |
 | xmlns | mit dem Wert „kompetenzerhebungen_schueler“ |
@@ -1586,47 +1607,39 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist eines de
 | Attribut | Wert |
 | gruppe_deutsch | mit der schulinternen Bezeichnung der Gruppe, in der die Schülerin oder der Schüler im Unterrichtsgegenstand Deutsch unterrichtet wird. Gibt es keine Gruppenteilungen, so ist hier die Klassenbezeichnung analog Z 5 (Element „ausbildung“) einzugeben |
 | gruppe_mathematik | mit der schulinternen Bezeichnung der Gruppe, in der die Schülerin oder der Schüler im Unterrichtsgegenstand Mathematik unterrichtet wird. Gibt es keine Gruppenteilungen, so ist hier die Klassenbezeichnung analog Z 5 (Element „ausbildung“) einzugeben |
-| gruppe_englisch | mit der schulinternen Bezeichnung der Gruppe, in der die Schülerin oder der Schüler im Fach Englisch unterrichtet wird. Gibt es keine Gruppenteilungen, so ist hier die Klassenbezeichnung analog Z 5 (Element „ausbildung“) einzugeben; trifft nur auf Schülerinnen und Schüler der Schulstufen 7 und 8 zu. |
+| gruppe_englisch | mit der schulinternen Bezeichnung der Gruppe, in der die Schülerin oder der Schüler im Unterrichtsgegenstand Englisch unterrichtet wird. Gibt es keine Gruppenteilungen, so ist hier die Klassenbezeichnung analog Z 5 (Element „ausbildung“) einzugeben; trifft nur auf Schülerinnen und Schüler der Schulstufen 7 und 8 zu. |
 7. Daten aus der Testadministration, die im Laufe der Durchführung der Kompetenzerhebungen und der Reflexionsgespräche in der Datenbasis des IQS verarbeitet werden:
 | Attribut | Wert |
 | erhebungs-ID | dient der Zuordnung der Testmaterialien und wird in der Datenbasis pro Schülerin und Schüler generiert |
-| kedat-d | Datum der Durchführung der Kompetenzerhebung im Unterrichtsgegenstand Deutsch |
-| kedat-e | Datum der Durchführung der Kompetenzerhebung im Unterrichtsgegenstand Englisch; ist nur für Schülerinnen und Schüler der Schulstufen 7 und 8 anzugeben |
-| kedat-m | Datum der Durchführung der Kompetenzerhebung im Unterrichtsgegenstand Mathematik |
-| teilnahme-d | mit der Angabe der Teilnahme bzw. Nichtteilnahme im Unterrichtsgegenstand Deutsch in folgenden Ausprägungen: |
+| modul | mit der Angabe über das Modul der jeweiligen Kompetenzerhebung on folgenden Ausprägungen: |
+| bd | Basismodul Deutsch (Lesen) |
+| bm | Basismodul Mathematik |
+| be | Basismodul Englisch (Rezeptive Fertigkeiten) |
+| zdv | Zyklusmodul Deutsch (Verfassen von Texten, Textproduktion) |
+| zdh | Zyklusmodul Deutsch (Zuhören) |
+| zes | Zyklusmodul Englisch (Schreiben) |
+| fdl | Fokusmodul Deutsch (Lesen leicht) |
+| em | Ergänzende Module lt. Bezeichnung auf der Website des IQS (www.iqs.gv.at) |
+| datum | Datum der Durchführung des jeweiligen Moduls der Kompetenzerhebung |
+| teilnahme | mit der Angabe der Teilnahme bzw. Nichtteilnahme im jeweiligen Modul der Kompetenzerhebung in folgenden Ausprägungen: |
 | „t“ | verpflichtende Teilnahme |
-| „n_ga“ | Nichtteilnahme, gerechtfertigt abwesend gemäß § 9 Abs. 3 SchPflG |
-| „n_f“ | Nichtteilnahme, freigestellt gemäß § 9 Abs. 6 SchPflG |
-| „ | „n_ua“ | Nichtteilnahme, unentschuldigt abwesend |
-| „n_nsch“ | Nichtteilnahme, nicht mehr Schülerin oder Schüler dieser Schule |
-| „a_bist“ | Anwendung des § 1 Abs. 3 BIST-Verordnung |
-| teilnahme-e | mit der Angabe der Teilnahme bzw. Nichtteilnahme im Unterrichtsgegenstand Englisch in folgenden Ausprägungen: |
-| „t“ | verpflichtende Teilnahme |
-| „f_e“ | freiwillige Teilnahme, Englisch nicht als erste lebende Fremdsprache |
-| „n_ga“ | Nichtteilnahme, gerechtfertigt abwesend gemäß § 9 Abs. 3 SchPflG |
-| „n_f“ | Nichtteilnahme, freigestellt gemäß § 9 Abs. 6 SchPflG |
-| „n_ua“ | Nichtteilnahme, unentschuldigt abwesend |
-| „n_nsch“ | Nichtteilnahme, nicht mehr Schülerin oder Schüler dieser Schule |
-| „a_bist“ | Anwendung des § 1 Abs. 3 BIST-Verordnung |
-| „n_e“ | Nichtteilnahme, Englisch nicht als erste lebende Fremdsprache |
-| teilnahme-m | mit der Angabe der Teilnahme bzw. Nichtteilnahme im Unterrichtsgegenstand Mathematik in folgenden Ausprägungen: |
-| „t“ | verpflichtende Teilnahme |
+| „f“ | freiwillige Teilnahme |
 | „n_ga“ | Nichtteilnahme, gerechtfertigt abwesend gemäß § 9 Abs. 3 SchPflG |
 | „n_f“ | Nichtteilnahme, freigestellt gemäß § 9 Abs. 6 SchPflG |
 | „n_ua“ | Nichtteilnahme, unentschuldigt abwesend |
 | „n_nsch“ | Nichtteilnahme, nicht mehr Schülerin oder Schüler dieser Schule |
-| „a_bist“ | Anwendung des § 1 Abs. 3 BIST-Verordnung |
+| „n_bist“ | Nichtteilnahme, Anwendung des § 1 Abs. 3 und 5 BistV |
+| lehrperson | mit der Zuordnung einer Lehrerin oder eines Lehrers zur jeweiligen Gruppe/Klasse des jeweiligen Moduls der Kompetenzerhebung |
+| leistung | Leistungsdaten der Schüler/innen im jeweiligen Modul der Kompetenzerhebung (Schülerantworten und deren Bewertungen) |
 | gespraech | mit der Angabe „j“, wenn bis zum Stichtag das Gespräch durchgeführt wurde, „ke“, wenn das Gespräch aufgrund Nichtzustandekommen von Seiten der Erziehungsberechtigten nicht durchgeführt werden konnte und „ks“, wenn aus sonstigen Gründen das Gespräch nicht durchgeführt werden konnte |
-| lehrperson_deutsch | mit der Zuordnung einer Lehrerin oder eines Lehrers zur „gruppe_deutsch“ |
-| lehrperson_mathematik | mit der Zuordnung einer Lehrerin oder eines Lehrers zur „gruppe_mathematik“ |
-| lehrperson_englisch | mit der Zuordnung einer Lehrerin oder eines Lehrers zur „gruppe_englisch“; trifft nur auf Schülerinnen und Schüler der Schulstufen 7 und 8 zu. |
 **Teil II**
 **Daten der Übermittlungen durch die Leiterin oder den Leiter des IQS**
 1. Definitionen, Verweise, Begriffsbestimmungen:
 1.1 Definition der Schnittstellen zwischen der Datenbasis der individuellen Kompetenzerhebungen am IQS und dem Bildungsinformationssystem der Bundesministerin oder des Bundesministers für Bildung, Wissenschaft und Forschung: Als Schnittstelle für die Datenübermittlung fungiert eine XML-Datei im Zeichensatzformat UTF8, Datumsfelder sind im Format JJJJ-MM-TT abzuspeichern. Die Datei beginnt mit der Zeichenfolge ?xml version=„1.0“ encoding=„UTF-8“?.
 Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist das von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung vorgegebene Format zu verwenden.
 1.2 Verweise auf bundesgesetzliche Rechtsvorschriften sind wie folgt zu verstehen: „SchUG“ = Schulunterrichtsgesetz, BGBl. Nr. 472/1986, „SchPflG“ = Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, „E-GovG“ = EGovernment-Gesetz, BGBl. I Nr. 10/2004.
-1.3 Verweise auf Verordnungen sind wie folgt zu verstehen: „BIST-Verordnung“ = Verordnung über Bildungsstandards im Schulwesen, BGBl. II Nr. 1/2009.
+1.3 Verweise auf Verordnungen sind wie folgt zu verstehen: „BistV“ = Verordnung über Bildungsstandards im Schulwesen, BGBl. II Nr. 1/2009.
+1.4 Die Verarbeitung der Daten gemäß Z 2 bis 6 erfolgt nach Maßgabe der technischen Möglichkeiten.
 2. Das Wurzel-Element kompetenzerhebungen muss genau einmal pro Datenübermittlung vorhanden sein und weist folgende Attribute auf:
 | Attribut | Wert |
 | xmlns | mit dem Wert „kompetenzerhebungen_schueler“ |
@@ -1666,34 +1679,17 @@ Sollte eine Übermittlung mittels XML-Datei nicht möglich sein, so ist das von 
 | „d“ | für nicht der allgemeinen Schulpflicht unterliegende außerordentliche Schülerinnen und Schüler, deren Aufnahme als ordentliche Schülerinnen und Schüler aus anderen Gründen nicht zulässig ist |
 6. Das Element ergebnis ist ein Kind-Element von „schueler“, muss pro Schülerin oder pro Schüler und Datenmeldung einmal vorhanden sein und weist folgende Attribute auf:
 | Attribut | Wert |
-| kedat-d | Datum der Durchführung der Kompetenzerhebung im Unterrichtsgegenstand Deutsch, wenn zutreffend |
-| teilnahme-d | mit der Angabe der Teilnahme bzw. Nichtteilnahme im Unterrichtsgegenstand Deutsch in folgenden Ausprägungen: |
+| modul | mit der Angabe über das Modul der jeweiligen Kompetenzerhebung bd – Basismodul Deutsch (Lesen) bm – Basismodul Mathematik be – Basismodul Englisch (Rezeptive Fertigkeiten) zdv – Zyklusmodul Deutsch (Verfassen von Texten, Textproduktion) zdh – Zyklusmodul Deutsch (Zuhören) zes – Zyklusmodul Englisch (Schreiben) |
+| datum | Datum der Durchführung des jeweiligen Moduls der Kompetenzerhebung |
+| teilnahme | mit der Angabe der Teilnahme bzw. Nichtteilnahme im jeweiligen Modul der Kompetenzerhebung in folgenden Ausprägungen: |
 | „t“ | verpflichtende Teilnahme |
+| „f“ | freiwillige Teilnahme |
 | „n_ga“ | Nichtteilnahme, gerechtfertigt abwesend gemäß § 9 Abs. 3 SchPflG |
 | „n_f“ | Nichtteilnahme, freigestellt gemäß § 9 Abs. 6 SchPflG |
 | „n_ua“ | Nichtteilnahme, unentschuldigt abwesend |
 | „n_nsch“ | Nichtteilnahme, nicht mehr Schülerin oder Schüler dieser Schule |
-| „a_bist“ | Anwendung des § 1 Abs. 3 BIST-Verordnung |
-| ergebnis-d | Mit der Angabe der erreichten Skalenpunkte gemäß IQS-Zyklus-Berichterstattung im Unterrichtsgegenstand Deutsch |
-| kedat-e | Datum der Durchführung der Kompetenzerhebung im Unterrichtsgegenstand Englisch; ist nur für Schülerinnen und Schüler der Schulstufen 7 und 8 anzugeben, wenn zutreffend |
-| teilnahme-e | mit der Angabe der Teilnahme bzw. Nichtteilnahme im Unterrichtsgegenstand Englisch, ist nur für Schülerinnen und Schüler der Schulstufen 7 und 8 anzugeben, in folgenden Ausprägungen: |
-| „t“ | verpflichtende Teilnahme |
-| „n_ga“ | Nichtteilnahme, gerechtfertigt abwesend gemäß § 9 Abs. 3 SchPflG |
-| „n_f“ | Nichtteilnahme, freigestellt gemäß § 9 Abs. 6 SchPflG |
-| „n_ua“ | Nichtteilnahme, unentschuldigt abwesend |
-| „n_nsch“ | Nichtteilnahme, nicht mehr Schülerin oder Schüler dieser Schule |
-| „a_bist“ | Anwendung des § 1 Abs. 3 BIST-Verordnung |
-| „n_e“ | Nichtteilnahme, Englisch nicht als erste lebende Fremdsprache |
-| ergebnis-e | Mit der Angabe der erreichten Skalenpunkte gemäß IQS-Zyklus-Berichterstattung im Unterrichtsgegenstand Englisch |
-| kedat-m | Datum der Durchführung der Kompetenzerhebung im Unterrichtsgegenstand Mathematik, wenn zutreffend |
-| teilnahme-m | mit der Angabe der Teilnahme bzw. Nichtteilnahme im Unterrichtsgegenstand Mathematik in folgenden Ausprägungen: |
-| „t“ | verpflichtende Teilnahme |
-| „n_ga“ | Nichtteilnahme, gerechtfertigt abwesend gemäß § 9 Abs. 3 SchPflG |
-| „n_f“ | Nichtteilnahme, freigestellt gemäß § 9 Abs. 6 SchPflG |
-| „n_ua“ | Nichtteilnahme, unentschuldigt abwesend |
-| „n_nsch“ | Nichtteilnahme, nicht mehr Schülerin oder Schüler dieser Schule |
-| „a_bist“ | Anwendung des § 1 Abs. 3 BIST-Verordnung |
-| ergebnis-m | Mit der Angabe der erreichten Skalenpunkte gemäß IQS-Zyklus-Berichterstattung im Unterrichtsgegenstand Mathematik |
+| „n_bist“ | Nichtteilnahme, Anwendung des § 1 Abs. 3 und 5 BistV |
+| ergebnis | Mit der Angabe der erreichten Skalenpunkte gemäß IQS-Zyklus-Berichterstattung im jeweiligen Modul der Kompetenzerhebung |
 | gespraech | mit der Angabe „j“, wenn bis zum Stichtag das Gespräch durchgeführt wurde, „ke“, wenn das Gespräch aufgrund Nichtzustandekommen von Seiten der Erziehungsberechtigten nicht durchgeführt werden konnte und „ks“, wenn aus sonstigen Gründen das Gespräch nicht durchgeführt werden konnte |
 
 ## Anl. 7
