@@ -1,0 +1,124 @@
+---
+title: "ORF-Beitrags-Gesetz 2024"
+short: "ORF-Beitrags-Gesetz 2024"
+type: "bundesgesetze"
+first_published: "BGBl. I Nr. 112/2023"
+source_id: "20012352"
+country: "at"
+level: "bund"
+language: "de"
+language_status: "official"
+---
+
+# ORF-Beitrags-Gesetz 2024
+
+## § 1
+<!-- {"label":"§ 1","id":"NOR40255567","since":"2023-09-09"} -->
+
+**Gegenstand und Zweck**
+§ 1. Dieses Bundesgesetz regelt die Voraussetzungen und die Erhebung des ORFBeitrags.
+
+## § 2
+<!-- {"label":"§ 2","id":"NOR40255568","since":"2023-09-09"} -->
+
+**Begriffsbestimmungen**
+§ 2. Im Sinne dieses Gesetzes gilt als
+- 1. Hauptwohnsitz: jene Unterkunft, die gemäß § 1 Abs. 7 des Meldegesetzes 1991 – MeldeG, BGBl. Nr. 9/1992 im Zentralen Melderegister (ZMR) als Hauptwohnsitz eingetragen ist;
+- 2. Unternehmer: Unternehmer im Sinne des § 3 des Kommunalsteuergesetzes 1993 – KommStG 1993, BGBl. Nr. 819/1993;
+- 3. Betriebsstätte: Betriebsstätte im Sinne des § 4 KommStG 1993.
+
+## § 4a
+<!-- {"label":"§ 4a","id":"NOR40255571","since":"2023-09-09"} -->
+
+**Befreiung von der Beitragspflicht**
+§ 4a. Vom ORFBeitrag sind auf Antrag jene Beitragsschuldner zu befreien, bei denen die in §§ 47 bis 49 der Anlage zum Fernmeldegebührengesetz (Fernmeldegebührenordnung), BGBl. Nr. 170/1970, genannten Voraussetzungen für eine Befreiung vorliegen.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40255576","since":"2023-09-09"} -->
+
+**Meldepflicht**
+§ 9. (1) Der Beginn der Beitragspflicht (Anmeldung) und das Ende der Beitragspflicht (Abmeldung) sowie eine Änderung der persönlichen Daten nach Abs. 2 sind vom Beitragsschuldner dem mit der Einbringung der Beiträge betrauten Rechtsträger (§ 10 Abs. 1) in der von diesem festgelegten Form zu melden. Die Meldung durch einen Gesamtschuldner im Sinne des § 3 Abs. 2 befreit alle übrigen Beitragsschuldner von der Meldepflicht.
+(2) Die An- und Abmeldung nach Abs. 1 hat jedenfalls folgende Informationen zu umfassen:
+- 1. bei Beitragsschuldnern im privaten Bereich nach § 3:
+  - a) Namen, Geburtsdatum sowie – falls vorhanden – EMail-Adresse; bei Gesamtschuldnern sind die Daten jenes Beitragsschuldners anzugeben, der die Meldung erstattet,
+  - b) die Adresse des Hauptwohnsitzes sowie
+  - c) das Datum der Anmeldung bzw. der Abmeldung des Hauptwohnsitzes im Zentralen Melderegister;
+- 2. bei Beitragsschuldnern im betrieblichen Bereich nach § 4:
+  - a) die Firma oder sonstige Bezeichnung sowie die EMail-Adresse,
+  - b) die Firmenbuch- oder Vereinsregisterzahl (ZVRZahl) bzw. die GISAZahl oder eine entsprechende Kennzeichnung sowie
+  - c) die Steuernummer.
+(3) Ist zumindest eine volljährige Person mit Hauptwohnsitz im Zentralen Melderegister an einer Adresse erfasst, an der eine Betriebsstätte eingerichtet ist, für welche die Beiträge im betrieblichen Bereich zu entrichten sind oder für welche eine Befreiung im betrieblichen Bereich besteht, so hat der Unternehmer ergänzend zu den Daten nach Abs. 2 Z 2 die Adresse dieser Betriebsstätte bzw. dieser Betriebsstätten der Gesellschaft zu melden.
+(4) Jene Adresse bzw. jene Adressen, an der bzw. an denen eine Körperschaft öffentlichen Rechts eine Einrichtung, die kein Betrieb gewerblicher Art gemäß § 3 Abs. 3 KommStG 1993 ist, betreibt, sind von der Körperschaft öffentlichen Rechts der Gesellschaft zu melden, sofern an dieser Adresse bzw. an diesen Adressen zumindest eine volljährige Person mit Hauptwohnsitz im Zentralen Melderegister erfasst ist.
+(5) Die An- und Abmeldung bzw. eine Änderung der persönlichen Daten nach Abs. 2 hat im privaten Bereich unverzüglich zu erfolgen. Im betrieblichen Bereich hat die An- und Abmeldung bzw. eine Änderung der Daten bis spätestens 15. April des jeweils darauffolgenden Kalenderjahres, in dem erstmals Kommunalsteuer zu entrichten war bzw. in dem die letzte Betriebsstätte in einer Gemeinde aufgegeben wurde, zu erfolgen. Meldungen nach Abs. 3 und 4 haben unverzüglich zu erfolgen.
+(6) Die An- und Abmeldung nach Abs. 1 ist von dem mit der Einbringung betrauten Rechtsträger zu registrieren.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40255580","since":"2023-09-09"} -->
+
+**Datenübermittlung**
+§ 13. (1) Der Bundesminister für Inneres übermittelt als Auftragsverarbeiter (Art. 4 Z 8 DSGVO) für die Meldebehörden als gemeinsame Verantwortliche (Art. 4 Z 7 in Verbindung mit Art. 26 DSGVO) für das ZMR auf Verlangen der Gesellschaft gegen angemessenes Entgelt monatlich aus dem ZMR gemäß § 16 MeldeG zum Zwecke der Erhebung des ORFBeitrags und der Ermittlung der Beitragsschuldner sämtliche Adressen im Bundesgebiet, an denen zumindest eine volljährige Person mit Hauptwohnsitz angemeldet ist, sowie für die dort Gemeldeten volljährigen Personen Namen, das Geburtsdatum, wenn vorhanden den akademischen Grad, die Information, dass die dort Gemeldeten mit Hauptwohnsitz erfasst sind, sowie den vom Adressregister gemäß § 1 Abs. 1 Z 10 Adressregisterverordnung 2016 (AdrRegV 2016), BGBl. II Nr. 51/2016, vergebenen Adresscode an die Gesellschaft als Verantwortliche (Art. 4 Z 7 DSGVO) im Wege der BRZ GmbH als Auftragsverarbeiter (Art. 4 Z 8 DSGVO). Überdies hat der Bundesminister für Inneres das verschlüsselte bereichsspezifische Personenkennzeichen (vbPKZPTD) für die Verarbeitung in der Transparenzdatenbank und das verschlüsselte bereichsspezifische Personenkennzeichen Amtliche Statistik (vbPKAS) der mit Hauptwohnsitz gemeldeten volljährigen Personen zu übermitteln. Der Bundesminister für Inneres und die BRZ GmbH sind in ihrer Funktion als Auftragsverarbeiter verpflichtet, die Datenschutzpflichten gemäß Art. 28 Abs. 3 lit. a bis h DSGVO wahrzunehmen.
+(2) Zum Zweck der Erhebung des ORFBeitrags, der Prüfung, ob eine Befreiung vorliegt und der Erfassung aller Beitragsschuldner ist die Gesellschaft berechtigt, einzelfallbezogen auf automationsunterstütztem Weg Einsicht zu nehmen:
+- 1. in das Zentrale Melderegister im Umfang des Gesamtdatensatzes im Sinne des § 16a Abs. 2 und 4 MeldeG; dies umfasst auch Verknüpfungsanfragen im Sinne des § 16a Abs. 3 MeldeG,
+- 2. in das automationsunterstützt geführte Firmenbuch; dies umfasst jedenfalls auch die bundesweite Suche nach im Zusammenhang mit den Rechtsträgern gespeicherten Personen,
+- 3. in das Gewerbeinformationssystem Austria – GISA,
+- 4. in das Zentrale Vereinsregister,
+- 5. in das Unternehmensregister gemäß des § 25 Bundesstatistikgesetzes 2000, BGBl. I Nr. 163/1999 sowie
+- 6. in die Transparenzdatenbank gemäß § 32 Abs. 5 TDBG 2012.
+(3) Zum Zweck der Erhebung des ORFBeitrags, der Prüfung, ob eine Befreiung vorliegt und der Erfassung aller Beitragsschuldner sind an die Gesellschaft zu übermitteln
+- 1. bis jeweils 15. April eines jeden Kalenderjahres durch den Bundesminister für Finanzen, die Daten der gemäß § 11 Abs. 4 KommStG 1993 übermittelten Steuererklärungen sowie
+- 2. auf Verlangen der Gesellschaft durch den Prüfdienst für Lohnabgaben und Beiträge, die Österreichische Gesundheitskasse, die Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau oder eine Gemeinde der Inhalt des Prüfberichts betreffend die Kommunalsteuer.
+(4) Die Gemeinden haben der Gesellschaft auf Verlangen mitzuteilen, ob der Unternehmer von der Kommunalsteuer nach § 8 Z 2 KommStG 1993 befreit ist.
+(5) Die Gesellschaft ist Verantwortlicher (Art. 4 Z 7 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (DSGVO), ABl. Nr. L 119 vom 04.05.2016 S. 1, zuletzt berichtigt durch ABl. Nr. L 74 vom 04.03.2021 S. 35) für die nach Abs. 1 bis 4 verarbeiteten personenbezogenen Daten.
+(6) Die nach Abs. 1 bis 4 verarbeiteten Daten sind längstens 15 Jahre aufzubewahren und nach Ablauf dieser Frist zu löschen.
+
+## § 14a
+<!-- {"label":"§ 14a","id":"NOR40255582","since":"2023-09-09"} -->
+
+**Verfahren über Befreiungsanträge**
+§ 14a. Im Verfahren über Befreiungen nach § 4a sind die §§ 50, 51 und 53 der Anlage zum Fernmeldegebührengesetz (Fernmeldegebührenordnung), BGBl. Nr. 170/1970, anzuwenden.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40255586","since":"2023-09-09"} -->
+
+**Verwaltungsstrafbestimmung**
+§ 18. (1) Wer
+- 1. die Meldung gemäß § 9 Abs. 1 bis 4 nicht oder unrichtig vornimmt oder
+- 2. eine Mitteilung gemäß § 14 Abs. 1 bis 3 trotz Mahnung verweigert oder unrichtig abgibt,
+begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 2 180 Euro zu bestrafen.
+(2) Nicht zu bestrafen ist, wer die Meldung nach § 9 Abs. 1 bis 4 zwar unterlassen hat, die entsprechenden Angaben nach § 14 Abs. 1 bis 3 auf Verlangen der Gesellschaft jedoch innerhalb der von dieser gesetzten Frist wahrheitsgemäß macht.
+(3) Verwaltungsstrafen sind durch die Bezirksverwaltungsbehörden zu verhängen. Die eingehobenen Strafgelder fließen dem Bund zu.
+(4) Die Gesellschaft hat in Verwaltungsverfahren nach § 18 sowie in diesbezüglichen Beschwerdeverfahren gemäß Art. 130 Abs. 1 Z 2 BVG Parteistellung.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40255587","since":"2023-09-09"} -->
+
+**Verweisungen**
+§ 19. Verweisungen in diesem Bundesgesetz auf andere Bundesgesetze sind als Verweisungen auf die jeweils geltende Fassung zu verstehen, sofern nicht auf eine bestimmte Fassung verwiesen wird.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40255588","since":"2023-09-09"} -->
+
+**Vollziehung**
+§ 20. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 13 Abs. 1 der Bundesminister für Inneres betraut, hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR40255589","since":"2023-09-09"} -->
+
+**Übergangsbestimmungen**
+§ 21. (1) Die Firma der GIS Gebühren Info Service GmbH ist mit Wirkung zum 1. Jänner 2024 in ORFBeitrags Service GmbH zu ändern. Die Änderung der Firma ist in einer unverzüglich nach Kundmachung dieses Bundesgesetzes abzuhaltenden Generalversammlung zu beschließen.
+(1a) Wer bei Inkrafttreten dieses Bundesgesetzes als Rundfunkteilnehmer im Sinne des Rundfunkgebührengesetzes (RGG), BGBl. I Nr. 159/1999, mit seinem Hauptwohnsitz bei der Gesellschaft erfasst ist und nicht nach § 3 Abs. 5 RGG von den Rundfunkgebühren mit Bescheid befreit worden ist, gilt als Beitragsschuldner nach § 3 dieses Bundesgesetzes. In diesem Fall besteht keine Anmeldepflicht nach § 9 dieses Bundesgesetzes. Sind für eine Adresse zwei oder mehr Personen als Rundfunkteilnehmer nach dem RGG erfasst, besteht die Beitragspflicht nach § 3 dieses Bundesgesetzes nur einmal.
+(2) Beitragsschuldner nach Abs. 1a haben ab Inkrafttreten dieses Bundesgesetzes den ORFBeitrag nach den Bestimmungen dieses Bundesgesetzes zu entrichten. Für den Einzug der Rundfunkgebühren der Gesellschaft erteilte SEPALastschriftmandate gelten als für den Einzug des ORFBeitrags nach diesem Bundesgesetz erteilt. Für die Entrichtung der Rundfunkgebühren mit der Gesellschaft vereinbarte Zahlungsfristen gelten als für die Erhebung des ORFBeitrags nach diesem Bundesgesetz erteilt. Mit Ablauf des 31. Dezember 2025 gilt auch in diesen Fällen die Zahlungsfrist nach § 17 Abs. 4, sofern die Entrichtung der Beiträge nicht mittels SEPALastschriftmandat erfolgt.
+(3) Wer bei Inkrafttreten dieses Bundesgesetzes Beitragsschuldner nach § 3 ist und nicht als Rundfunkteilnehmer nach dem RGG bei der Gesellschaft erfasst ist, hat der Gesellschaft bis spätestens 30. November 2023 unter Verwendung des von der Gesellschaft dafür bereitgestellten Formulars die Meldung nach § 9 zu erstatten. Die Beiträge für das Jahr 2024 sind im privaten Bereich binnen 14 Tagen ab Zahlungsaufforderung durch die Gesellschaft zu entrichten, sofern die Gesellschaft nicht die Entrichtung der Beiträge alle zwei oder sechs Monate gewährt hat.
+(4) Beitragsschuldner nach § 4 haben der Gesellschaft bis spätestens 15. April 2024 unter Verwendung des von der Gesellschaft dafür bereitgestellten Formulars die Meldung nach § 9 Abs. 2 Z 2 zu erstatten. Wer bei Inkrafttreten dieses Bundesgesetzes einen Sachverhalt nach § 9 Abs. 3 oder Abs. 4 erfüllt, hat der Gesellschaft bis spätestens 30. November 2023 die entsprechende Meldung zu erstatten.
+(5) Bei Inkrafttreten dieses Bundesgesetzes erlassene Bescheide, mit denen Rundfunkteilnehmer nach § 3 Abs. 5 RGG von den Rundfunkgebühren befreit wurden, gelten als Bescheide über die Befreiung von der Beitragspflicht im Sinne dieses Bundesgesetzes.
+(Anm.: Abs. 6 bis 8 treten mit 1.1.2024 in Kraft)
+(9) Ab Kundmachung dieses Bundesgesetzes ist die Gesellschaft ermächtigt, für den Übergang von der Einhebung der Rundfunkgebühren und sonstiger damit verbundener Abgaben und Entgelte nach dem Rundfunkgebührengesetz auf die Erhebung des ORFBeitrags sowie damit verbundener Abgaben erforderliche Vorbereitungsarbeiten vorzunehmen.
+(Anm.: Abs. 10 bis 12 treten mit 1.1.2024 in Kraft)
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR40255591","since":"2023-09-09"} -->
+
+**Inkrafttreten**
+§ 22. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 1, 2, 4a, 5, 6, 9, 13, 14a, 15, 16, 18, 19, 20 sowie 21 Abs. 1 bis 5 und 9 mit 1. Jänner 2024 in Kraft.
+(2) Die §§ 1, 2, 4a, 9, 13, 14a, 18, 19, 20 sowie 21 Abs. 1 bis 5 und 9 in der Fassung BGBl. I Nr. 112/2023 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(3) Die §§ 4a und 14a treten mit Ablauf des 31. Dezember 2025 außer Kraft. Die §§ 5 und 6 sowie die §§ 15 und 16 treten mit 1. Jänner 2026 in Kraft.
