@@ -13,7 +13,7 @@ language_status: "official"
 # Betreuungsangebot für Personen im Hinblick auf Suchtgiftmissbrauch
 
 ## Art. 1
-<!-- {"label":"Art. 1","id":"NOR40254305","since":"2023-07-19","amended_by":"BGBl. II Nr. 228/2023"} -->
+<!-- {"label":"Art. 1","id":"NOR40255642","since":"2023-09-14","amended_by":"BGBl. II Nr. 267/2023"} -->
 
 - 1. im Burgenland:
 | Ambulantes Betreuungsangebot |
@@ -60,6 +60,10 @@ language_status: "official"
 | Herzog-Bernhard-Platz 6 |
 | 9100 Völkermarkt |
 | AVS – Arbeitsvereinigung der Sozialhilfe Kärntens |
+| Drogenberatungsstelle Wolfsberg |
+| Hermann-Fischer-Straße 1 |
+| 9400 Wolfsberg |
+| AVS – Arbeitsvereinigung der Sozialhilfe Kärntens |
 | Psychosozialer Dienst |
 | Personalstraße 2 |
 | 9300 St. Veit/Glan |
@@ -67,6 +71,10 @@ language_status: "official"
 | Psychosoziales Beratungszentrum |
 | Fischlstraße 40 |
 | 9024 Klagenfurt am Wörthersee |
+| AVS – Arbeitsvereinigung der Sozialhilfe Kärntens |
+| Roots Drogenberatungsstelle Feldkirchen |
+| 10.-Oktoberstraße 17/3/3, 4 |
+| 9560 Feldkirchen |
 | AVS – Arbeitsvereinigung der Sozialhilfe Kärntens |
 | Roots Drogenberatungsstelle Spittal |
 | Bahnhofstraße 6 |
@@ -247,6 +255,13 @@ language_status: "official"
 | 4020 Linz |
 - 5. in Salzburg:
 | Ambulantes Betreuungsangebot |
+| Psychosozialer Dienst des Landes Salzburg, Suchtberatung |
+| Fischer-von-Erlachstraße 47 |
+| 5020 Salzburg |
+| Suchthilfe Salzburg gGmbH |
+| Drogenberatung Salzburg |
+| St. Julien-Straße 9a |
+| 5020 Salzburg |
 | Uniklinikum Salzburg |
 | Christian-Doppler-Klinik |
 | Universitätsklinik für Psychiatrie, Psychotherapie und Psychosomatik der |
@@ -254,14 +269,6 @@ language_status: "official"
 | Bereich Suchtmedizin |
 | Substitutionsambulanz |
 | Ignaz-Harrer-Straße 79 |
-| 5020 Salzburg |
-| Suchthilfe Salzburg gGmbH |
-| Drogenberatung Salzburg |
-| St. Julien-Straße 9a |
-| 5020 Salzburg |
-| Psychosozialer Dienst – Suchtberatung des |
-| Amtes der Salzburger Landesregierung |
-| Fanny-von-Lehnert-Straße 1 |
 | 5020 Salzburg |
 - 6. in der Steiermark:
 | Ambulantes Betreuungsangebot |
@@ -395,11 +402,12 @@ language_status: "official"
 | Montfortstraße 3/3. OG |
 | 6900 Bregenz |
 | Clean Feldkirch |
-| Schießstätte 2/8 |
+| Schießstätte 12/8 |
 | 6800 Feldkirch |
 | Die Faehre |
 | Ihre kompetente Partnerin in Drogenfragen |
-| Frühlingstraße 11/1. OG |
+| Rhomberg’s Fabrik Haus K |
+| Färbergasse 17 |
 | 6850 Dornbirn |
 | Stationäres Betreuungsangebot |
 | Therapiestation Carina |
@@ -420,6 +428,22 @@ language_status: "official"
 | 1090 Wien |
 | Ambulatorium der Sucht- und Drogenkoordination Wien |
 | Modecenterstraße 14/Block A/3. OG |
+| 1030 Wien |
+| Dialog |
+| Individuelle Suchthilfe Gudrunstraße |
+| Gudrunstraße 184/3 |
+| 1100 Wien |
+| Dialog |
+| Individuelle Suchthilfe Modecenterstraße |
+| Modecenterstraße 14/Block A/4. Stock |
+| 1030 Wien |
+| Dialog |
+| Individuelle Suchthilfe Nord |
+| Puchgasse 1 |
+| 1220 Wien |
+| Dialog |
+| Sucht und Beschäftigung |
+| Modecenterstraße 14/Block A/4. Stock |
 | 1030 Wien |
 | Kolping – Sucht- und Drogenberatung |
 | für Jugendliche und Angehörige |
@@ -447,22 +471,6 @@ language_status: "official"
 | Jedmayer |
 | Gumpendorfer Gürtel 8 |
 | 1060 Wien |
-| Verein Dialog |
-| Integrative Suchtberatung Gudrunstraße |
-| Gudrunstraße 184/3 |
-| 1100 Wien |
-| Verein Dialog |
-| Integrative Suchtberatung Modecenterstraße |
-| Modecenterstraße 14/Block A/4. Stock |
-| 1030 Wien |
-| Verein Dialog |
-| Integrative Suchtberatung Nord |
-| Puchgasse 1 |
-| 1220 Wien |
-| Verein Dialog |
-| Sucht und Beschäftigung |
-| Modecenterstraße 14/Block A/4. Stock |
-| 1030 Wien |
 | Verein Grüner Kreis – Ambulantes Beratungs- und Betreuungszentrum Wien |
 | Simmeringer Hauptstraße 101 – 103 |
 | 1110 Wien |
