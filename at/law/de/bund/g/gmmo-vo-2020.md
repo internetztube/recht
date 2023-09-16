@@ -646,7 +646,7 @@ Diese Einrichtung ist im Zuge einer nachgelagerten Detaillierung der Information
 (8) Endverbraucher mit einer vertraglich vereinbarten Höchstleistung von mehr als 50.000 kWh/h haben sich ab dem 1. Oktober 2022, Endverbraucher mit einer vertraglich vereinbarten Höchstleistung von mehr als 10.000 kWh/h bis 50.000 kWh/h haben sich ab dem 1. November 2022 gemäß § 30 Abs. 2 zu registrieren.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40247198","since":"2022-10-01","amended_by":"BGBl. II Nr. 357/2022"} -->
+<!-- {"label":"§ 47","id":"NOR40255692","since":"2023-09-16","amended_by":"BGBl. II Nr. 270/2023"} -->
 
 **Inkrafttreten**
 § 47. (1) Diese Verordnung tritt, soweit Abs. 2 bis 5 nichts anderes bestimmt, mit Beginn des Gastages 1. Oktober 2022 in Kraft. Gleichzeitig tritt die GMMO-VO 2012 außer Kraft.
@@ -654,6 +654,7 @@ Diese Einrichtung ist im Zuge einer nachgelagerten Detaillierung der Information
 (3) § 14, § 26 Abs. 6 sowie § 46 treten mit Beginn des Gastages 1. Jänner 2020 in Kraft. Gleichzeitig treten § 16 und § 24 Abs. 2 GMMO-VO 2012 außer Kraft.
 (4) § 24 Abs. 6 tritt mit dem der Novelle BGBl. II Nr. 398/2021 folgenden Gastag in Kraft. Für den Bilanzgruppenkoordinator gilt diese Bestimmung sinngemäß bis zum Abschluss des letzten zweiten Clearings gemäß § 46 Abs. 1.
 (5) § 2 Abs. 1 Z 2 und § 32 Abs. 5 Z 7, in der Fassung der Verordnung BGBl. II Nr. 179/2022, treten zu dem in Abs. 1 bestimmten Zeitpunkt in Kraft. § 9 Abs. 3 und § 32 Abs. 3 Z 1a, in der Fassung der Verordnung BGBl. II Nr. 179/2022, sowie der Einleitungssatz zu § 32 Abs. 3 treten zu dem in § 21 Abs. 21 GSNE-VO 2013 bestimmten Zeitpunkt in Kraft.
+(6) § 19 Abs. 3a und 5, § 21 Abs. 4a, § 25 Abs. 2, 3, 5 und 6, § 31a Abs. 1 und § 32 Abs. 6 Z 3, in der Fassung der Verordnung BGBl. I Nr. 270/2023, treten mit Beginn des Gastages 1. Oktober 2023 in Kraft. § 32 Abs. 9, § 34 Abs. 1 Z 9, § 47 Abs. 2 und Anlage 2 Punkt IV, in der Fassung der Verordnung BGBl. II Nr. 270/2023, treten mit Beginn des Gastages 1. Jänner 2024 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40220367","since":"2022-10-01"} -->
