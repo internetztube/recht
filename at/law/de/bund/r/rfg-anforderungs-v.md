@@ -146,23 +146,25 @@ Abbildung 6: U-Q/Pmax-Profil von Stromerzeugungsanlagen des Typs B unterhalb der
 (3) Für Stromerzeugungsanlagen, die nur oberhalb einer Mindestwirkleistung zeitlich unbegrenzt stabil betrieben werden können, ist 0,2 Pmax in Abbildung 6 sinngemäß durch diese Mindestleistung für den stabilen Betrieb zu ersetzen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40213345","since":"2019-04-27"} -->
+<!-- {"label":"§ 15","id":"NOR40255663","since":"2023-09-16","amended_by":"BGBl. II Nr. 271/2023"} -->
 
 **Fähigkeit von Stromerzeugungsanlagen der Typen C und D zur Abgabe von Blindleistung**
 § 15. (1) Ergänzend zu Art. 18 Abs. 2 lit. b und Art. 21 Abs. 3 lit. b sublit. ii) der Verordnung (EU) 2016/631 wird für synchrone und nichtsynchrone Stromerzeugungsanlagen vom Typ C und D folgende Fähigkeit zur Abgabe von Blindleistung bei Maximalkapazität festgelegt (auf der x-Achse ist das Verhältnis der Blindleistung Q zur Maximalkapazität Pmax, auf der y-Achse das Verhältnis des tatsächlichen Werts der Spannung U zu ihrem Referenzwert 1 p.u. dargestellt):
-/Dokumente/Bundesnormen/NOR40213345/hauptdokument.img1is.jpg
+/Dokumente/Bundesnormen/NOR40255663/hauptdokument.img1is.jpg
 Abbildung 7: U-Q/Pmax-Profil von Stromerzeugungsanlagen der Typen C und D bei Maximalkapazität
 Es gilt grundsätzlich der Blindleistungsbereich II (entspricht bei 1 p.u. einem Leistungsfaktor von 0,95 untererregt bis 0,925 übererregt).
 (2) In lokal begrenzten Ausnahmefällen kann vom relevanten Netzbetreiber alternativ im Netzanschlussvertrag der Blindleistungsbereich I oder III gefordert werden. Dies ist gegenüber dem Eigentümer der Gesamteinrichtung zur Stromerzeugung nachvollziehbar und schlüssig zu begründen.
+(2a) Im übererregten Bereich ist eine Reduzierung der Wirkleistung zugunsten der Blindleistungsbereitstellung zulässig. In diesem Fall ist in Abstimmung mit dem relevanten Netzbetreiber unter Berücksichtigung der technischen Eigenschaften der Stromerzeugungsanlage und der Erfordernisse des Netzbetreibers die Reduktion der Wirkleistung zur vollständigen Erfüllung der Blindleistungsanforderungen so gering wie möglich zu halten und darf jedenfalls 10% der Maximalkapazität (Pmax) am Übergabepunkt nicht überschreiten.
 (3) In den Arbeitsbereichen Q/Pmax 0 und U/p.u. 0,875 (übererregter Betrieb und Unterspannung) sowie Q/Pmax 0 und U/p.u. 1,1 (untererregter Betrieb und Überspannung) soll die Stromerzeugungsanlage nach Können und Vermögen weiterhin spannungsstützend wirken und erforderlichenfalls ihre Betriebsweise gemäß den Vorgaben des nationalen Systemschutzplans auf Basis der Verordnung (EU) 2017/2196 zur Festlegung eines Netzkodex über den Notzustand und den Netzwiederaufbau des Übertragungsnetzes, ABl. L 312 vom 28.11.2017, S. 54–85, anpassen.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40213346","since":"2019-04-27"} -->
+<!-- {"label":"§ 16","id":"NOR40255664","since":"2023-09-16","amended_by":"BGBl. II Nr. 271/2023"} -->
 
 § 16. (1) Ergänzend zu Art. 21 Abs. 3 lit. c sublit. ii) der Verordnung (EU) 2016/631 und zu § 15 wird für nichtsynchrone Stromerzeugungsanlagen vom Typ C und D folgende Fähigkeit zur Abgabe von Blindleistung unterhalb der Maximalkapazität festgelegt (auf der x-Achse ist das Verhältnis der Blindleistung Q zur Maximalkapazität Pmax, auf der y-Achse das Verhältnis der Wirkleistung P zur Maximalkapazität Pmax dargestellt):
-/Dokumente/Bundesnormen/NOR40213346/hauptdokument.img1is.jpg
+/Dokumente/Bundesnormen/NOR40255664/hauptdokument.img1is.jpg
 Abbildung 8: P-Q/Pmax-Profil von nichtsynchronen Stromerzeugungsanlagen der Typen C und D unterhalb der Maximalkapazität
 (2) Im Arbeitsbereich P 0,2 Pmax darf sich das Blindleistungsverhalten der Stromerzeugungsanlage nicht sprunghaft ändern; eine exakte Einhaltung der Vorgabe wird in diesem Arbeitsbereich jedoch nicht gefordert (grauer Bereich in Abbildung 8).
+(3) Im übererregten Bereich ist eine Reduzierung der Wirkleistung zugunsten der Blindleistungsbereitstellung zulässig. In diesem Fall ist in Abstimmung mit dem relevanten Netzbetreiber unter Berücksichtigung der technischen Eigenschaften der Stromerzeugungsanlage und der Erfordernisse des Netzbetreibers die Reduktion der Wirkleistung zur vollständigen Erfüllung der Blindleistungsanforderungen so gering wie möglich zu halten und darf jedenfalls 10% der Maximalkapazität (Pmax) am Übergabepunkt nicht überschreiten.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40213347","since":"2019-04-27"} -->
@@ -227,8 +229,9 @@ Abbildung 8: P-Q/Pmax-Profil von nichtsynchronen Stromerzeugungsanlagen der Type
 § 24. Ergänzend zu Art. 15 Abs. 2 lit. a der Verordnung (EU) 2016/631 wird für die Typen C und D festgelegt, dass die Zeiträume zur Erreichung des Sollwerts der Wirkleistungsabgabe durch die festgelegten Gradienten gemäß § 23 bestimmt werden. Der Toleranzbereich für den neuen Sollwert beträgt ± 5 % der Maximalkapazität Pmax.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40213355","since":"2019-04-27"} -->
+<!-- {"label":"§ 25","id":"NOR40255665","since":"2023-09-16","amended_by":"BGBl. II Nr. 271/2023"} -->
 
 **Inkrafttreten und Befristung**
 § 25. (1) Diese Verordnung tritt mit 27.04.2019 in Kraft.
+(1a) § 15 Abs. 2a und § 16 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 271/2023 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (2) Diese Verordnung tritt mit dem Ablauf des 26.04.2024 außer Kraft.
