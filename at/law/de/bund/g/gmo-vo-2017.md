@@ -295,9 +295,10 @@ Jeweils unmittelbar nach erfolgtem Clearing sind vom Bilanzgruppenkoordinator f�
 (3) Alle anderen Daten sind von den Auskunftspflichtigen jeweils spätestens bis zum 20. Kalendertag des dem Berichtszeitraum beziehungsweise dem Erhebungszeitpunkt folgenden Monats an die E-Control zu übermitteln.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40188978","since":"2017-01-01"} -->
+<!-- {"label":"§ 20","id":"NOR40255683","since":"2023-09-16","amended_by":"BGBl. II Nr. 272/2023"} -->
 
 **4. Teil**
 **Schlussbestimmungen**
 § 20. (1) Diese Verordnung tritt mit 1. Jänner 2017 in Kraft.
 (2) Mit Inkrafttreten dieser Verordnung tritt die Gas Monitoring-Verordnung, GMO-VO, BGBl. II Nr. 63/2013, außer Kraft. Sie ist jedoch auf anhängige Meldepflichten für den Zeitraum vom 1. Jänner 2016 bis 31. Dezember 2016 weiterhin anzuwenden.
+(3) § 2 Abs. 1 Z 27a, § 7 Abs. 1 und 2, § 8, § 10 Abs. 1 und 2, § 12, § 13 Abs. 2 und 3, § 14a sowie § 16 Abs. 1 und 2, in der Fassung der Novelle BGBl. II Nr. 272/2023, treten mit Beginn des Gastages 1. Jänner 2024 in Kraft. § 13 Abs. 1 sowie § 19 Abs. 4, in der Fassung der Novelle BGBl. II Nr. 272/2023, treten mit Beginn des Gastages 1. Dezember 2023 in Kraft.
