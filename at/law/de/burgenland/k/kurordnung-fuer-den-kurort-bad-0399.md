@@ -13,46 +13,43 @@ language_status: "official"
 # Kurordnung für den Kurort Bad Tatzmannsdorf
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG12005480","since":"1995-11-01"} -->
+<!-- {"label":"§ 1","id":"LBG40025789","since":"2023-09-19","amended_by":"LGBl. Nr. 58/2023"} -->
 
 **1. Abschnitt**
 **Allgemeine Bestimmungen**
 **§ 1**
 **Kurort**
-(1) Bad Tatzmannsdorf ist ein Kurort im Sinne des 2. Abschnittes des Burgenländischen Heilvorkommen- und Kurortegesetzes 1963, LGBl. Nr. 15, zuletzt geändert durch das Gesetz LGBl. Nr. 7/1994.
+(1) Bad Tatzmannsdorf ist ein Kurort im Sinne des 2. Abschnittes des Burgenländischen Heilvorkommen- und Kurortegesetzes - Bgld. HeiKuG, LGBl. Nr. 15/1963, in der Fassung des Gesetzes LGBl. Nr. 21/2023.
 (2) Sein Name lautet “Bad Tatzmannsdorf”.
-(3) Weiters kann sich der Kurort im Sinne des § 14 Abs. 1 lit. a des im Abs. 1 zitierten Gesetzes als “Heilbad” bezeichnen.
+(3) Weiters kann sich der Kurort im Sinne des § 14 Abs. 1 lit. a Bgld. HeiKuG als “Heilbad” bezeichnen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG12005481","since":"1995-11-01"} -->
+<!-- {"label":"§ 2","id":"LBG40025790","since":"2023-09-19","amended_by":"LGBl. Nr. 58/2023"} -->
 
 **§ 2**
-**Kurbezirk**
-Der Kurbezirk umfaßt
-- 1. das Gebiet der Gemeinde Bad Tatzmannsdorf sowie
-- 2. die Grundstücke Nr. 4253/2, 4254/2, 4256/2, 4256/3, 4257/2, 4258/2, 4259/2, 4260/2, 4261/2, 4262/2, 4263/1, 4263/2, 4264 bis 4268, 4271 bis 4279, 4280/1, 4281/3, 4282, 4283, 4284/3, 4286 und 4287/1 der Katastralgemeinde Oberschützen.
+(Anm.: entfallen mit LGBl. Nr. 58/2023.)
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG12005482","since":"1995-11-01"} -->
+<!-- {"label":"§ 3","id":"LBG40025791","since":"2023-09-19","amended_by":"LGBl. Nr. 58/2023"} -->
 
 **§ 3**
 **Kurfonds**
 (1) Der Kurfonds führt die Bezeichnung “Kurfonds Bad Tatzmannsdorf”. Er hat seinen Sitz in der Gemeinde Bad Tatzmannsdorf.
-(2) Der Kurfonds Bad Tatzmannsdorf besitzt eigene Rechtspersönlichkeit und ist im Sinne des § 17 Abs. 1 des Burgenländischen Heilvorkommen- und Kurortegesetzes 1963 berechtigt, Vermögen aller Art zu besitzen, zu erwerben und darüber zu verfügen, Dienstverträge abzuschließen, den Haushalt selbständig zu führen und wirtschaftliche Unternehmungen zu betreiben, soweit diese zur Erfüllung seiner Aufgaben unerläßlich sind.
+(2) Der Kurfonds Bad Tatzmannsdorf besitzt eigene Rechtspersönlichkeit und ist im Sinne des § 17 Abs. 1 Bgld. HeiKuG berechtigt, Vermögen aller Art zu besitzen, zu erwerben und darüber zu verfügen, Dienstverträge abzuschließen, den Haushalt selbständig zu führen und wirtschaftliche Unternehmungen zu betreiben, soweit diese zur Erfüllung seiner Aufgaben unerläßlich sind.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG12005483","since":"1995-11-01"} -->
+<!-- {"label":"§ 4","id":"LBG40025792","since":"2023-09-19","amended_by":"LGBl. Nr. 58/2023"} -->
 
 **§ 4**
 **Mittel des Kurfonds**
-Die Mittel des Kurfonds werden gemäß den Bestimmungen des § 17 Abs. 3 des Burgenländischen Heilvorkommen- und Kurortegesetzes 1963 aufgebracht.
+Die Mittel des Kurfonds werden gemäß den Bestimmungen des § 17 Abs. 3 Bgld. HeiKuG aufgebracht.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG12005484","since":"1995-11-01"} -->
+<!-- {"label":"§ 5","id":"LBG40025793","since":"2023-09-19","amended_by":"LGBl. Nr. 58/2023"} -->
 
 **§ 5**
 **Aufgaben des Kurfonds**
-(1) Der Kurfonds hat - unbeschadet der Zuständigkeit der dem Kurbezirk angehörenden Gemeinden - alle Angelegenheiten des Kurwesens zu besorgen, wobei die öffentlichen Interessen an der Erhaltung, Weiterentwicklung und Ausgestaltung des Kurortes wahrzunehmen sind.
+(1) Der Kurfonds hat alle Angelegenheiten des Kurwesens zu besorgen, wobei die öffentlichen Interessen an der Erhaltung, Weiterentwicklung und Ausgestaltung des Kurortes wahrzunehmen sind.
 (2) Insbesondere hat der Kurfonds Bad Tatzmannsdorf im Rahmen seines Wirkungsbereiches nachstehende Aufgaben wahrzunehmen:
 - 1. die öffentlichen Kuranlagen und die der Gesundheit, dem Wohle (Vergnügen) und der Bequemlichkeit der Kurgäste dienenden Einrichtungen zu erhalten, zu vermehren und auszugestalten;
 - 2. wissenschaftliche Forschungsarbeiten über die Heilwerte der Kurmittel und der damit zusammenhängenden medizinischen, naturwissenschaftlichen und balneologischen Fragen anzuregen und zu fördern sowie die publizistische Auswertung der Forschungsergebnisse zu fördern;
@@ -64,28 +61,26 @@ Die Mittel des Kurfonds werden gemäß den Bestimmungen des § 17 Abs. 3 des Bur
 - 8. die Angelegenheiten im Sinne der Bestimmungen des § 17 Abs. 4 lit. e bis g des Burgenländischen Heilvorkommen- und Kurortegesetzes 1963 zu besorgen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG12005485","since":"1995-11-01"} -->
+<!-- {"label":"§ 6","id":"LBG40025794","since":"2023-09-19","amended_by":"LGBl. Nr. 58/2023"} -->
 
 **2. Abschnitt**
 **Organe**
 **§ 6**
 **Organe des Kurfonds**
-Die Aufgaben des Kurfonds werden durch seine Organe (Kurversammlung, Kurkommission und Vorsitzender der Kurkommission) wahrgenommen, wobei eine umfassende Zuständigkeit für alle Angelegenheiten des Kurwesens der Kurkommission zukommt, sofern nicht einzelne Angelegenheiten ausdrücklich anderen Organen zugewiesen sind.
+Die Aufgaben des Kurfonds werden durch seine Organe (Kurkommission und Vorsitzender der Kurkommission) wahrgenommen, wobei eine umfassende Zuständigkeit für alle Angelegenheiten des Kurwesens der Kurkommission zukommt, sofern nicht einzelne Angelegenheiten ausdrücklich anderen Organen zugewiesen sind.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG12005486","since":"1995-11-01"} -->
+<!-- {"label":"§ 7","id":"LBG40025795","since":"2023-09-19","amended_by":"LGBl. Nr. 58/2023"} -->
 
 **§ 7**
-**Kurversammlung**
-(1) Die Kurversammlung wird von sämtlichen Unternehmern, die im Kurbezirk eine Tätigkeit im Sinne des § 3 Abs. 6 des Burgenländischen Tourismusgesetzes 1992, LGBl. Nr. 36, in der Fassung des Gesetzes LGBl. Nr. 33/1994, ausüben, gebildet.
-(2) Die Kurversammlung ist zur Wahrnehmung der im § 17 a Abs. 1 lit. a bis e des Burgenländischen Heilvorkommen- und Kurortegesetzes 1963 festgelegten Aufgaben berufen. Hinsichtlich der Agenden Einberufung zu Sitzungen (konstituierend und periodisch), Durchführung der Sitzungen und Abstimmungen ist im Sinne der Bestimmungen des § 17a Abs. 3 bis 5 des vorzitierten Gesetzes vorzugehen.
+(Anm.: entfallen mit LGBl. Nr. 58/2023.)
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG12005487","since":"1995-11-01"} -->
+<!-- {"label":"§ 8","id":"LBG40025796","since":"2023-09-19","amended_by":"LGBl. Nr. 58/2023"} -->
 
 **§ 8**
 **Kurkommission**
-Hinsichtlich der die Kurkommission betreffenden Belange und Aufgaben wie beispielsweise Zusammensetzung, Delegierung von Mitgliedern und Ersatzmitgliedern, Einberufung zu Sitzungen, Abstimmungen und Funktionsperiode ist unter Beachtung der Bestimmungen des 3. Abschnittes gemäß § 18 des Burgenländischen Heilvorkommen- und Kurortegesetzes 1963 vorzugehen.
+Hinsichtlich der die Kurkommission betreffenden Belange und Aufgaben wie beispielsweise Zusammensetzung, Delegierung von Mitgliedern und Ersatzmitgliedern, Einberufung zu Sitzungen, Abstimmungen und Funktionsperiode ist unter Beachtung der Bestimmungen des 3. Abschnittes gemäß § 18 Bgld. HeiKuG vorzugehen.
 
 ## § 9
 <!-- {"label":"§ 9","id":"LBG12005488","since":"1995-11-01"} -->
@@ -112,20 +107,20 @@ Hinsichtlich der die Kurkommission betreffenden Belange und Aufgaben wie beispie
 Dieses Gelöbnis ist von den Mitgliedern (Ersatzmitgliedern) der Kurkommission durch die Worte “Ich gelobe” vor dem Vorsitzenden abzulegen. Über die Angelobung ist eine Niederschrift anzufertigen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"LBG12005490","since":"1995-11-01"} -->
+<!-- {"label":"§ 11","id":"LBG40025797","since":"2023-09-19","amended_by":"LGBl. Nr. 58/2023"} -->
 
 **§ 11**
 **Sitzungen der Kurkommission**
-(1) Die Kurkommission wird vom Vorsitzenden (Vorsitzenden-Stellvertreter) nach Maßgabe des Bedarfes zu Sitzungen einberufen. Sie muß mindestens einmal jährlich oder auf Verlangen von mehr als der Hälfte der Mitglieder unter Beachtung des § 17 a Abs. 3 des Burgenländischen Heilvorkommen- und Kurortegesetzes 1963 zu Sitzungen einberufen werden.
+(1) Die Kurkommission wird vom Vorsitzenden (Vorsitzenden-Stellvertreter) nach Maßgabe des Bedarfes zu Sitzungen einberufen. Sie muß mindestens einmal jährlich oder auf Verlangen von mehr als der Hälfte der Mitglieder unter Beachtung des § 18 Abs. 9 Bgld. HeiKuG zu Sitzungen einberufen werden.
 (2) Der Vorsitzende (Vorsitzende-Stellvertreter) eröffnet und schließt die Sitzung, nimmt die Sitzungspolizei wahr und kann bei Bedarf zu den Sitzungen Sachverständige mit beratender Stimme beiziehen.
-(3) Hiebei hat der Vorsitzende (Vorsitzende-Stellvertreter) - unbeschadet der Regelungen des 3. Abschnittes - im Sinne des § 17a Abs. 3 bis 5 des im Abs. 1 zitierten Gesetzes vorzugehen.
+(3) Die Kurkommission ist beschlussfähig, wenn sämtliche Mitglieder ordnungsgemäß eingeladen wurden, der Vorsitzende (Vorsitzende-Stellvertreter) und mindestens die Hälfte der Mitglieder der Kurkommission anwesend sind. Ist zu dem für den Beginn der Sitzung festgesetzten Zeitpunkt nicht mindestens die Hälfte aller Mitglieder anwesend, so ist die Kurkommission nach einer Wartezeit von einer halben Stunde ohne Rücksicht auf die Anzahl der anwesenden Mitglieder beschlussfähig, wenn in der Einladung ausdrücklich darauf hingewiesen wurde.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG12005491","since":"1995-11-01"} -->
+<!-- {"label":"§ 12","id":"LBG40025798","since":"2023-09-19","amended_by":"LGBl. Nr. 58/2023"} -->
 
 **§ 12**
 **Befangenheit**
-Mitglieder (Ersatzmitglieder) der Kurkommission dürfen bei der Beratung und Beschlußfassung
+Mitglieder (Ersatzmitglieder) der Kurkommission dürfen bei der Beratung und Beschlussfassung
 - 1. in Sachen, an denen sie selbst, der andere Eheteil, ein Verwandter oder Verschwägerter in auf- oder absteigender Linie, ein Geschwisterkind oder eine Person, die noch näher verwandt oder im gleichen Grade verschwägert ist, beteiligt sind;
 - 2. in Sachen ihrer Wahl- oder Pflegeeltern, Wahl- oder Pflegekinder, ihres Mündels oder Pflegebefohlenen;
 - 3. in Sachen, in denen sie als Bevollmächtigte einer Partei bestellt waren oder noch bestellt sind; oder
@@ -140,11 +135,11 @@ nicht anwesend sein.
 Die Sitzungen der Kurkommission sind öffentlich, doch kann ausnahmsweise die Ausschließung der Öffentlichkeit auf Antrag des Vorsitzenden oder dreier Mitglieder der Kurkommission beschlossen werden. Hiebei sind insbesondere die datenschutzrechtlichen Bestimmungen und bestehende Verschwiegenheitspflichten zu beachten.
 
 ## § 14
-<!-- {"label":"§ 14","id":"LBG12005493","since":"1995-11-01"} -->
+<!-- {"label":"§ 14","id":"LBG40025799","since":"2023-09-19","amended_by":"LGBl. Nr. 58/2023"} -->
 
 **§ 14**
 **Abstimmung**
-(1) Zu einem gültigen Beschluß der Kurkommission ist die absolute Stimmenmehrheit der anwesenden Mitglieder erforderlich. Der Vorsitzende hat mitzustimmen. Bei gleichgeteilten Stimmen gilt der Antrag als abgelehnt.
+(1) Zu einem gültigen Beschluss der Kurkommission ist die absolute Stimmenmehrheit der anwesenden Mitglieder erforderlich. Der Vorsitzende hat mitzustimmen. Bei gleichgeteilten Stimmen gilt der Antrag als abgelehnt.
 (2) Die Stimmenabgabe kann entweder durch Handzeichen oder durch Aufstehen von den Sitzen erfolgen. Es bleibt jedoch der Kurkommission überlassen, in einzelnen Fällen auch die geheime Abstimmung mit Stimmzetteln zu beschließen.
 
 ## § 15
@@ -165,12 +160,12 @@ Die Sitzungen der Kurkommission sind öffentlich, doch kann ausnahmsweise die Au
 (2) Die Geschäftsordnung sowie deren Änderung bedarf der Genehmigung der Landesregierung.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG12005496","since":"1995-11-01"} -->
+<!-- {"label":"§ 17","id":"LBG40025800","since":"2023-09-19","amended_by":"LGBl. Nr. 58/2023"} -->
 
 **§ 17**
 **Entschädigung**
 (1) Die Funktion eines Mitglieds der Kurkommission ist grundsätzlich unentgeltlich auszuüben.
-(2) Durch Beschluß der Kurkommission kann die Art und die Höhe der Entschädigung des Vorsitzenden und allenfalls seines Stellvertreters sowie weiterer Mitglieder für die mit der Ausübung ihrer Funktion verbundenen Auslagen und Aufwendungen festgelegt werden.
+(2) Durch Beschluss der Kurkommission kann die Art und die Höhe der Entschädigung des Vorsitzenden und allenfalls seines Stellvertreters sowie weiterer Mitglieder für die mit der Ausübung ihrer Funktion verbundenen Auslagen und Aufwendungen festgelegt werden.
 
 ## § 18
 <!-- {"label":"§ 18","id":"LBG12005497","since":"1995-11-01"} -->
@@ -181,21 +176,21 @@ Die Sitzungen der Kurkommission sind öffentlich, doch kann ausnahmsweise die Au
 (2) Betrifft die Urkunde ein Geschäft, zu dessen Eingehung die Zustimmung der Kurkommission oder eine Genehmigung der Aufsichtsbehörde erforderlich ist, so muß diese Zustimmung oder Genehmigung in der Urkunde unter Mitfertigung von zwei weiteren Mitgliedern der Kurkommission ersichtlich gemacht werden.
 
 ## § 19
-<!-- {"label":"§ 19","id":"LBG12005498","since":"1995-11-01"} -->
+<!-- {"label":"§ 19","id":"LBG40025801","since":"2023-09-19","amended_by":"LGBl. Nr. 58/2023"} -->
 
 **§ 19**
 **Vollzug der Beschlüsse**
 (1) Der Vorsitzende der Kurkommission hat die der Kurkommission vorbehaltenen Angelegenheiten zu deren Beratung vorzubereiten.
-(2) Ist der Vorsitzende der Kurkommission der Ansicht, daß ein gefaßter Beschluß den Wirkungsbereich der Kurkommission überschreitet oder ein Gesetz bzw. eine Verordnung verletzt, so ist er verpflichtet, den Vollzug eines solchen Beschlusses auszusetzen; solche Beschlüsse sind der Aufsichtsbehörde zur Entscheidung darüber vorzulegen, ob der Beschluß zu vollziehen ist.
+(2) Ist der Vorsitzende der Kurkommission der Ansicht, daß ein gefaßter Beschluss den Wirkungsbereich der Kurkommission überschreitet oder ein Gesetz bzw. eine Verordnung verletzt, so ist er verpflichtet, den Vollzug eines solchen Beschlusses auszusetzen; solche Beschlüsse sind der Aufsichtsbehörde zur Entscheidung darüber vorzulegen, ob der Beschluss zu vollziehen ist.
 
 ## § 20
-<!-- {"label":"§ 20","id":"LBG12005499","since":"1995-11-01"} -->
+<!-- {"label":"§ 20","id":"LBG40025802","since":"2023-09-19","amended_by":"LGBl. Nr. 58/2023"} -->
 
 **4. Abschnitt**
 **Wirtschaftsführung des Kurfonds**
 **§ 20**
 **Voranschlag und Rechnungsabschluß**
-(1) Dem Vorsitzenden der Kurkommission obliegt die rechtzeitige Verfassung eines Voranschlages für das nachfolgende Geschäftsjahr. Etwaige Vorschläge zum Voranschlag sind bis 31. Oktober jeden Jahres von der Kurversammlung dem Vorsitzenden der Kurkommission schriftlich zuzuleiten. Der Voranschlag ist spätestens in der ersten Dezemberwoche jeden Jahres der Kurkommission zur Beratung und Beschlußfassung zuzuleiten.
+(1) Dem Vorsitzenden der Kurkommission obliegt die rechtzeitige Verfassung eines Voranschlages für das nachfolgende Geschäftsjahr. Der Voranschlag ist spätestens in der ersten Dezemberwoche jeden Jahres der Kurkommission zur Beratung und Beschlussfassung zuzuleiten.
 (2) Der Vorsitzende der Kurkommission hat alljährlich bis 31. März einen Rechnungsabschluß über das vergangene Jahr zu erstellen und der Kurkommission zur Genehmigung vorzulegen.
 (3) Der Vorsitzende der Kurkommission hat über das gesamte bewegliche und unbewegliche Vermögen der Kurkommission ein genaues Inventar zu führen, das alljährlich zu überprüfen ist.
 (4) Das Geschäftsjahr deckt sich mit dem Kalenderjahr.
@@ -209,11 +204,11 @@ Die Sitzungen der Kurkommission sind öffentlich, doch kann ausnahmsweise die Au
 Die Kurkommission hat aus ihrer Mitte einen aus mindenstens drei Mitgliedern bestehenden Kontrollausschuß zu wählen, der verpflichtet ist, die laufende Gebarung zu überprüfen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"LBG12005501","since":"1995-11-01"} -->
+<!-- {"label":"§ 22","id":"LBG40025803","since":"2023-09-19","amended_by":"LGBl. Nr. 58/2023"} -->
 
 **§ 22**
 **Haushaltsführung des Kurfonds**
-Für die Führung des Haushaltes des Kurfonds gilt, soweit in dieser Verordnung keine ergänzenden Regelungen enthalten sind, § 19 des Burgenländischen Heilvorkommen- und Kurortegesetzes 1963.
+Für die Führung des Haushaltes des Kurfonds gilt, soweit in dieser Verordnung keine ergänzenden Regelungen enthalten sind, § 19 Bgld. HeiKuG.
 
 ## § 23
 <!-- {"label":"§ 23","id":"LBG12005502","since":"1995-11-01"} -->
@@ -225,21 +220,21 @@ Für die Führung des Haushaltes des Kurfonds gilt, soweit in dieser Verordnung 
 (3) Die Nachsaison beginnt am 16. Oktober und endet am 31. Dezember.
 
 ## § 24
-<!-- {"label":"§ 24","id":"LBG40017157","since":"2016-01-01","amended_by":"LGBl. Nr. 32/2015"} -->
+<!-- {"label":"§ 24","id":"LBG40025804","since":"2023-09-19","amended_by":"LGBl. Nr. 58/2023"} -->
 
 **§ 24**
 **Kurtaxe**
-(1) An Kurtaxe sind für jede Nächtigung 2,50 Euro zu entrichten.
-(2) Bei Vorliegen der Voraussetzungen gemäß §§ 23 und 24 lit. a bis c des Burgenländischen Heilvorkommen- und Kurortegesetzes 1963 ist eine Befreiung bzw. eine Ermäßigung der Kurtaxe im festgelegten Ausmaß vorzunehmen.
-(3) Bei der Berechnung der Kurtaxe wird bei einem mehr als dreitägigen Aufenthalt der Ankunfts- und Abreisetag zusammen als ein Tag gezählt. Die Kurtaxe darf nur für eine Aufenthaltsdauer bis zu drei Monaten berechnet werden.
+(1) Die Kurtaxe wird bei Inanspruchnahme von Kurmitteln oder Kuranwendungen pro Person und Aufenthaltstag mit 2,50 Euro festgesetzt.
+(2) Bei Vorliegen der Voraussetzungen gemäß § 23 Bgld. HeiKuG ist eine Befreiung von der Entrichtung der Kurtaxe vorzunehmen.
+(3) Die Kurtaxe darf nur für eine Aufenthaltsdauer bis zu zwei Monaten berechnet werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG12005503","since":"1995-11-01"} -->
+<!-- {"label":"§ 25","id":"LBG40025805","since":"2023-09-19","amended_by":"LGBl. Nr. 58/2023"} -->
 
 **§ 25**
 **Pflichten der Unterkunftsgeber**
-(1) Die Unterkunftsgeber sind bei entgelticher Gewährung von Unterkunft verpflichtet, die bezughabenden Bestimmungen des Meldegesetzes 1991, BGBl. Nr. 9/1992, in der Fassung der Kundmachung BGBl. Nr. 549/1994, einzuhalten.
-(2) Hinsichtlich der Einhebung und Abführung der Kurtaxe ist nach § 26 des Burgenländischen Heilvorkommen- und Kurortegesetzes 1963 vorzugehen.
+(1) Die Unterkunftsgeber sind bei entgelticher Gewährung von Unterkunft verpflichtet, die bezughabenden Bestimmungen des Meldegesetzes 1991, BGBl. Nr. 9/1992, in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2023, einzuhalten.
+(2) Hinsichtlich der Einhebung und Abführung der Kurtaxe ist nach § 26 Bgld. HeiKuG vorzugehen.
 
 ## § 26
 <!-- {"label":"§ 26","id":"LBG12005504","since":"1995-11-01"} -->
@@ -287,7 +282,7 @@ Als ortsgebundene Kurmittel gelten Heilquellen und Heilpeloide (Heilmoorschlamm 
 (4) Für die Ausübung des Aufsichtsrechts sind die Bestimmungen der jeweiligen Burgenländischen Gemeindeordnung mit der Maßgabe sinngemäß anzuwenden, daß an Stelle der Gemeinde der Kurfonds, an Stelle des Gemeinderates und des Gemeindevorstandes die Kurkommission und an Stelle des Bürgermeisters der Vorsitzende der Kurkommission zu treten haben.
 
 ## § 30
-<!-- {"label":"§ 30","id":"LBG40018237","since":"2016-10-12","amended_by":"LGBl. Nr. 70/2016"} -->
+<!-- {"label":"§ 30","id":"LBG40025806","since":"2023-09-19","amended_by":"LGBl. Nr. 58/2023"} -->
 
 **§ 30**
 **Inkraftreten; Außerkrafttreten**
@@ -296,3 +291,4 @@ Als ortsgebundene Kurmittel gelten Heilquellen und Heilpeloide (Heilmoorschlamm 
 (3) § 24 Abs. 1 in der Fassung der Novelle LGBl. Nr. 68/2007 tritt mit 1. Jänner 2008 in Kraft.
 (4) § 24 Abs. 1 in der Fassung der Verordnung LGBl. Nr. 32/2015 tritt mit 1. Jänner 2016 in Kraft.
 (5) § 27 Abs. 1 Z 2 und § 27 Abs. 3 in der Fassung der Verordnung LGBl. Nr. 70/2016 treten mit dem auf die Kundmachung folgenden Monatsersten in Kraft.
+(6) § 1 Abs. 1 und 3, § 3 Abs. 2, §§ 4, 5 Abs. 1, §§ 6, 8, 11 Abs. 1 und 3, §§ 12, 14 Abs. 1, § 17 Abs. 2, § 19 Abs. 2, § 20 Abs. 1, §§ 22, 24 sowie § 25 Abs. 1 und 2 in der Fassung der Verordnung LGBl. Nr. 58/2023 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfallen §§ 2 und 7.
