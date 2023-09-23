@@ -44,9 +44,15 @@ language_status: "official"
 - 2. hinsichtlich der bei Bildungseinrichtungen, die nicht unter Z 1 fallen, verarbeiteten Daten spätestens in der fünften Woche nach Beginn des Bildungsganges.
 (3) Vor der Übermittlung gemäß Abs. 1 sind alle erforderlichen Bearbeitungen im Datenbestand durchzuführen. Sofern Daten der Schüler und Schülerinnen erst nach den gemäß § 3 festgelegten Stichtagen anfallen, ist ein bereinigter Gesamtdatensatz spätestens zum Berichtstermin des nachfolgenden Stichtages mit einem entsprechenden Vermerk zu übermitteln.
 
+## § 4a
+<!-- {"label":"§ 4a","id":"NOR40255763","since":"2023-09-23","amended_by":"BGBl. II Nr. 281/2023"} -->
+
+§ 4a. Die Umstellung von Sozialversicherungsnummern bzw. Ersatzkennzeichen auf ein bereichsspezifisches Personenkennzeichen (bPK) gemäß § 25 Abs. 3 BilDokG 2020 hat bis zum Beginn des Schuljahres 2025/2026 zu erfolgen.
+
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40238822","since":"2021-11-12"} -->
+<!-- {"label":"§ 5","id":"NOR40255762","since":"2023-09-23","amended_by":"BGBl. II Nr. 281/2023"} -->
 
 **In- und Außerkrafttreten**
 § 5. (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) Gleichzeitig tritt die Verordnung der Bundesministerin für Gesundheit und Frauen über Stichtage und Berichtstermine nach dem Bildungsdokumentationsgesetz für Bildungseinrichtungen im Gesundheitsbereich, BGBl. II Nr. 492/2003, außer Kraft.
+(3) § 4a in der Fassung der Verordnung BGBl. II Nr. 281/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft.
