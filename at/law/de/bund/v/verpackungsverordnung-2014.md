@@ -25,11 +25,11 @@ language_status: "official"
 - 4. die Auswirkungen bestimmter Kunststoffprodukte auf die Umwelt, insbesondere die Meeresumwelt, und die menschliche Gesundheit zu vermeiden und zu vermindern und den Übergang zu einer Kreislaufwirtschaft mit innovativen und nachhaltigen Geschäftsmodellen, Artikeln und Werkstoffen zu fördern.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40240484","since":"2021-12-30","amended_by":"BGBl. II Nr. 597/2021"} -->
+<!-- {"label":"§ 2","id":"NOR40255802","since":"2023-09-26","amended_by":"BGBl. II Nr. 284/2023"} -->
 
 **Geltungsbereich**
 § 2. (1) Diese Verordnung gilt für in Österreich in Verkehr gesetzte Verpackungen und alle Verpackungsabfälle, unabhängig davon, ob sie in der Industrie, im Handel, in der Verwaltung, im Gewerbe, im Dienstleistungsbereich, in Haushalten oder anderswo anfallen und unabhängig von den Materialien, aus denen sie bestehen.
-(2) Im Falle des Fernabsatzes im Sinne des § 5a des Konsumentenschutzgesetzes (KSchG), BGBl. Nr. 140/1979, in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2013, durch einen Versandhändler, der keinen Sitz oder keine Niederlassung in Österreich hat, unterliegen auch die nach Österreich gelieferten Verpackungen und die in weiterer Folge anfallenden Verpackungsabfälle dem Geltungsbereich der Verordnung.
+(2) Im Falle des Fernabsatzes im Sinne des § 3 Z 2 des Fern- und Auswärtsgeschäfte-Gesetzes (FAGG), BGBl. I Nr. 33/2014, durch einen Versandhändler, der keinen Sitz oder keine Niederlassung in Österreich hat, unterliegen auch die nach Österreich gelieferten Verpackungen und die in weiterer Folge anfallenden Verpackungsabfälle dem Geltungsbereich der Verordnung.
 (3) Diese Verordnung gilt für folgende in Österreich in Verkehr gesetzte Produkte:
 - 1. Einweggeschirr und -besteck,
 - 2. Einweg-Kunststoffprodukte gemäß Anhang 6 und
@@ -138,7 +138,7 @@ Zur Berechnung der Höhe des jeweiligen angepassten Umfangs gemäß Z 1 und 2 d�
 - 2. die Ausfuhr entsprechend den unionsrechtlichen Abfallverbringungsvorschriften ordnungsgemäß erfolgt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40240488","since":"2021-12-30","amended_by":"BGBl. II Nr. 597/2021"} -->
+<!-- {"label":"§ 6","id":"NOR40255803","since":"2023-09-26","amended_by":"BGBl. II Nr. 284/2023"} -->
 
 **Wiederverwendbare Verpackungen**
 § 6. (1) Für
@@ -147,12 +147,16 @@ Zur Berechnung der Höhe des jeweiligen angepassten Umfangs gemäß Z 1 und 2 d�
 gelten die Verpflichtungen der §§ 8, 10 sowie 11 nicht.
 (2) Wiederwendbare Verpackungen können zur Unterscheidung von Einwegverpackungen mit Kennzeichen für Mehrweg versehen werden.
 (3) Primärverpflichtete gemäß § 13g AWG 2002, die ausschließlich wiederverwendbare Verpackungen gemäß Abs. 1 in Verkehr setzen, haben Aufzeichnungen über die Daten gemäß Anhang 3 Punkt 4 zu führen und der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie elektronisch, im Wege des Registers gemäß § 22 AWG 2002 spätestens drei Monate nach Ablauf jedes Kalenderjahres für das vorangegangene Kalenderjahr zu melden. Diese Meldung hat erstmals für das Kalenderjahr 2022 zu erfolgen.
+(4) Abs. 3 gilt auch für den Fall, dass ausschließlich
+1. wiederverwendbare Verpackungen gemäß Abs. 1 und
+2. bepfandete Einweggetränkeverpackungen gemäß einer Verordnung nach § 14c AWG 2002
+in Verkehr gesetzt werden.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40240506","since":"2021-12-30","amended_by":"BGBl. II Nr. 597/2021"} -->
+<!-- {"label":"§ 6a","id":"NOR40255804","since":"2023-09-26","amended_by":"BGBl. II Nr. 284/2023"} -->
 
 **Bepfandete Einweggetränkeverpackungen**
-§ 6a. Für bepfandete Einweggetränkeverpackungen aus Kunststoff oder Metall gemäß einer Verordnung nach § 14c AWG 2002 gelten die Verpflichtungen der §§ 8, 16b, 17, 20, 21, 21a und 22 nicht.
+§ 6a. Für bepfandete Einweggetränkeverpackungen aus Kunststoff oder Metall gemäß einer Verordnung nach § 14c AWG 2002 gelten die Verpflichtungen der §§ 6, 8 bis 16, 16c, 16d, 17 bis 18a, 20 bis 22 und 22b sowie die Anhänge 3 bis 5 nicht.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40240489","since":"2023-01-01","amended_by":"BGBl. II Nr. 597/2021"} -->
@@ -172,7 +176,7 @@ gelten die Verpflichtungen der §§ 8, 10 sowie 11 nicht.
 (4) Ein Wechsel zwischen verschiedenen Sammel- und Verwertungssystemen oder die Änderung der Kriterien der Aufteilung innerhalb einer Tarifkategorie gemäß Abs. 3 ist nur mit Ende eines Kalenderquartals zulässig.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40240508","since":"2023-01-01","amended_by":"BGBl. II Nr. 597/2021"} -->
+<!-- {"label":"§ 9","id":"NOR40255805","since":"2023-09-26","amended_by":"BGBl. II Nr. 284/2023"} -->
 
 **Sammel- und Verwertungssysteme für Haushaltsverpackungen**
 § 9. (1) Sammel- und Verwertungssysteme für Haushaltsverpackungen haben Haushaltsverpackungen in den jeweils genehmigten Sammelkategorien entsprechend den gemäß § 29b Abs. 4 AWG 2002 veröffentlichten Marktanteilen zu erfassen und unter Berücksichtigung des Abs. 5 und des Abs. 5a zu recyclieren. Sammel- und Verwertungssysteme für Haushaltsverpackungen haben auch Verpackungen, die im Rahmen von Reinigungsaktionen von Gemeinden und Gemeindeverbänden nach Sammelkategorien gemäß Anhang 5 Punkt 1 getrennt gesammelt werden, entsprechend ihrem Marktanteil zu übernehmen.
@@ -184,7 +188,7 @@ gelten die Verpflichtungen der §§ 8, 10 sowie 11 nicht.
   - 4. die Massen der erstmals in Verkehr gesetzten wiederverwendbaren Verkaufsverpackungen je Tarifkategorie gemäß Anhang 5 Punkt 1,
   - 5. die Massen der wiederverwendbaren Verpackungen je Tarifkategorie gemäß Anhang 5 Punkt 1 (Masse der im Kalenderjahr verwendeten wiederverwendbaren Verpackungen je Tarifkategorie mal Umläufe im Kalenderjahr),
   - 6. die Massen der wiederverwendbaren Verkaufsverpackungen je Tarifkategorie gemäß Anhang 5 Punkt 1 (Masse der im Kalenderjahr verwendeten wiederverwendbaren Verkaufsverpackungen je Tarifkategorie mal Umläufe im Kalenderjahr) und
-  - 7. die Massen der in ihrem Unternehmen als Abfall angefallenen nicht lizenzierten wiederverwendbaren Verpackungen (§ 6 Abs. 1) je Packstoff sowie Verbundverpackungen, die dem jeweiligen Verwerter übergebene Masse je Packstoff, die Bezeichnung und Anschrift der Verwertungsanlagen und die jeweilige Art der Verwertung (Recycling, thermische Verwertung oder sonstige Verwertung) und die jeweilige verwertete Masse an Verpackungsmaterial je Packstoff unter Berücksichtigung der Berechnungsmethode des § 5 Abs. 6.
+  - 7. die Massen der in ihrem Unternehmen als Abfall angefallenen nicht lizenzierten wiederverwendbaren Verpackungen (§ 6 Abs. 1) je Packstoff sowie Verbundverpackungen, die dem jeweiligen Verwerter übergebene Masse je Packstoff sowie Verbundverpackungen, die Bezeichnung und Anschrift der Verwertungsanlagen und die jeweilige Art der Verwertung (Recycling, thermische Verwertung oder sonstige Verwertung) und die jeweilige verwertete Masse an Verpackungsmaterial je Packstoff unter Berücksichtigung der Berechnungsmethode des § 5 Abs. 6.
 (2) Die Einhebung der Mittel hat nach folgenden Grundsätzen zu erfolgen:
 - 1. Sammel- und Verwertungssysteme für Haushaltsverpackungen haben allgemein gültige Tarife je Tarifkategorie vorzusehen und zu veröffentlichen; dabei sind alle Vertragspartner gleich zu behandeln; Rabatte sind nicht zulässig.
 - 2. Die Tarife sind aufgrund einer nachvollziehbaren Kostenkalkulation so zu gestalten, dass die zu erwartenden Kosten für die im Kalenderjahr getrennt gesammelten sowie für die gemeinsam mit Siedlungsabfällen erfassten Haushaltsverpackungen einer Tarifkategorie einschließlich der diesbezüglichen Kosten der Sortierung und der Verwertung auf die insgesamt in demselben Kalenderjahr in Verkehr gesetzte Masse der entsprechenden Tarifkategorie, hinsichtlich der eine Teilnahme an dem System erfolgt, umgelegt werden. Bei der Berechnung der Tarife sind die Altstofferlöse und Einnahmen aus der Vorbereitung der Wiederverwendung von Verpackungsabfällen und allfällige nicht ausbezahlte Pfandbeträge für Verpackungsabfälle zu berücksichtigen.
@@ -310,12 +314,12 @@ beizufügen.
 (2) Sammel- und Verwertungssysteme von gewerblichen Verpackungen haben ab dem Kalenderjahr 2022 sämtliche von den nicht mit Haushalten vergleichbaren Anfallstellen (sonstige gewerbliche Anfallstellen) übernommene Verpackungen, die recyclingfähig sind, einer Recyclinganlage zuzuführen und unter Berücksichtigung der Berechnungsmethode des § 5 Abs. 6 und ihres Marktanteils sicherzustellen, dass die jeweils zutreffenden Recyclingquoten des § 5, bezogen auf die im jeweiligen Kalenderjahr in Österreich in Verkehr gesetzte Masse an gewerblichen Verpackungen, für ganz Österreich erreicht werden.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR40240514","since":"2023-01-01","amended_by":"BGBl. II Nr. 597/2021"} -->
+<!-- {"label":"§ 14a","id":"NOR40255806","since":"2023-09-26","amended_by":"BGBl. II Nr. 284/2023"} -->
 
 **Sonstige gewerbliche Anfallstellen**
-§ 14a. (1) Inhaber von Anfallstellen, die hinsichtlich der anfallenden Verpackungen nicht mit Haushalten vergleichbar sind (§ 13h Abs. 1 AWG 2002), haben die bei ihnen anfallenden Verpackungen zumindest nach den jeweiligen Sammelkategorien gemäß Anhang 5 Punkt 2 sowie Glasverpackungen und Getränkeverbundkartons getrennt zu erfassen. Ist die getrennte Erfassung am Anfallsort technisch nicht möglich oder mit unverhältnismäßigen Kosten verbunden, so hat der Inhaber dieser sonstigen gewerblichen Anfallstelle die Verpackungen zumindest getrennt von anderen Abfällen zu erfassen und eine Trennung in die Sammelkategorien in einer dafür genehmigten Behandlungsanlage zu veranlassen. In diesem Fall hat der Betreiber der Anfallstelle die Kosten des Transports zur Behandlungsanlage und der Sortierung abweichend zu § 13 Abs. 2 Z 2 zu tragen.
-(2) Inhaber von sonstigen gewerblichen Anfallstellen haben die entpflichteten, getrennt gesammelten Verpackungen in die dafür vorgesehene Sammlung der Sammel- und Verwertungssysteme einzubringen. Die Inhaber von sonstigen gewerblichen Anfallstellen können sich für den Transport der Verpackungen der Sammelkategorien gemäß Anhang 5 Punkt 2 zur nächstgelegenen Übergabestelle eines frei wählbaren befugten Sammlers oder Transporteurs (vgl. § 24a AWG 2002) bedienen.
-(3) Die Sammel- und Verwertungssysteme für gewerbliche Verpackungen haben die gemäß Abs. 1 getrennt erfassten oder in einer Behandlungsanlage getrennten Verpackungen unentgeltlich zu übernehmen und insbesondere die angemessenen Kosten des Transports ab der Anfallstelle oder im Fall einer von der Anfallstelle beauftragten Trennung ab der Behandlungsanlage und die Kosten der weiteren Behandlung zu tragen.
+§ 14a. (1) Inhaber von Anfallstellen, die hinsichtlich der anfallenden Verpackungen nicht mit Haushalten vergleichbar sind (§ 13h Abs. 1 AWG 2002) und Anfallstellen der Systemgastronomie mit zehn oder mehr Restaurants in Österreich, haben die bei ihnen anfallenden Verpackungen zumindest nach den jeweiligen Sammelkategorien gemäß Anhang 5 Punkt 2 sowie Glasverpackungen und Getränkeverbundkartons getrennt zu erfassen. Ist die getrennte Erfassung am Anfallsort technisch nicht möglich oder mit unverhältnismäßigen Kosten verbunden, so hat der Inhaber dieser sonstigen gewerblichen Anfallstelle die Verpackungen zumindest getrennt von anderen Abfällen zu erfassen und eine Trennung in die Sammelkategorien in einer dafür genehmigten Behandlungsanlage zu veranlassen. In diesem Fall hat der Betreiber der Anfallstelle die Kosten des Transports zur Behandlungsanlage und der Sortierung abweichend zu § 13 Abs. 2 Z 2 zu tragen.
+(2) Inhaber von sonstigen gewerblichen Anfallstellen und Anfallstellen der Systemgastronomie mit zehn oder mehr Restaurants in Österreich haben die entpflichteten, getrennt gesammelten Verpackungen in die dafür vorgesehene Sammlung der Sammel- und Verwertungssysteme einzubringen. Die Inhaber von sonstigen gewerblichen Anfallstellen und Anfallstellen der Systemgastronomie mit zehn oder mehr Restaurants in Österreich können sich für den Transport der Verpackungen der Sammelkategorien gemäß Anhang 5 Punkt 2 zur nächstgelegenen Übergabestelle eines frei wählbaren befugten Sammlers oder Transporteurs (vgl. § 24a AWG 2002) bedienen.
+(3) Die Sammel- und Verwertungssysteme für gewerbliche Verpackungen haben die gemäß Abs. 1 getrennt erfassten oder in einer Behandlungsanlage getrennten Verpackungen unentgeltlich zu übernehmen und insbesondere die angemessenen Kosten des Transports ab der Anfallstelle zur nächstgelegenen Übergabestelle oder im Fall einer von der Anfallstelle beauftragten Trennung ab der Behandlungsanlage zur nächstgelegenen Übergabestelle und die Kosten der weiteren Behandlung zu tragen. Für Einzelabholungen erfolgt die Abgeltung der Transportkosten auf Basis eines von der Verpackungskoordinierungsstelle beauftragten Gutachtens pauschal. Kriterien für die Festlegung der Pauschalen sind insbesondere die Sammelkategorie gemäß einer Verordnung nach § 14 AWG 2002, die Entfernung der Anfallstelle zur nächstgelegenen Übergabestelle und die Transportleistung, abhängig von der Art der Sammlung bzw. des Sammelbehälters; weiters sind Mindestanforderungen an die Qualität der getrennt gesammelten Abfälle und Mindestmassen zu berücksichtigen. Im Gutachten sind regionale Besonderheiten sowie die Grundsätze der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit zu beachten.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40240495","since":"2022-01-01","amended_by":"BGBl. II Nr. 597/2021"} -->
@@ -551,7 +555,7 @@ Diesbezügliche inhaltliche Vorgaben der Bundesministerin für Klimaschutz, Umwe
 (10) Die näheren Bestimmungen über die Geschäftsführung sind in einer durch die Kommission zu beschließenden Geschäftsordnung zu regeln.
 
 ## § 21a
-<!-- {"label":"§ 21a","id":"NOR40240521","since":"2021-12-30","amended_by":"BGBl. II Nr. 597/2021"} -->
+<!-- {"label":"§ 21a","id":"NOR40255807","since":"2023-09-26","amended_by":"BGBl. II Nr. 284/2023"} -->
 
 **Meldepflichten für Einwegkunststoffprodukte**
 § 21a. (1) Sammel- und Verwertungssysteme für Haushaltsverpackungen haben ihre Systemteilnehmer zu verpflichten, je Kalenderjahr, spätestens bis zum 15. März des darauffolgenden Jahres, die Masse bestimmter von ihnen im vorangegangenen Kalenderjahr in Österreich in Verkehr gesetzten Einwegkunststoffprodukte an das Sammel- und Verwertungssystem zu melden. Einwegkunststoffprodukte im Sinne des ersten Satzes sind:
@@ -563,15 +567,17 @@ Diesbezügliche inhaltliche Vorgaben der Bundesministerin für Klimaschutz, Umwe
 - 6. Luftballons gemäß Anhang 6 Punkt 2.2.,
 - 7. Tabakprodukte gemäß Anhang 6 Punkt 2.3. und
 - 8. Fanggeräte gemäß § 3 Z 27.
-Diese Meldung hat erstmals für das Kalenderjahr 2022 zu erfolgen.
+Diese Meldung hat erstmals für das Kalenderjahr 2022 zu erfolgen. Für in Verkehr gesetzte Getränkebecher gemäß Z 1 und Lebensmittelverpackungen gemäß Z 2 sind zusätzlich zur Masse auch die jeweilige Anzahl, unterteilt in ganz oder teilweise aus Kunststoff, zu melden.
 (2) Sammel- und Verwertungssysteme für Haushaltsverpackungen haben ihre Systemteilnehmer zu verpflichten, je Kalenderjahr, spätestens bis zum 15. März des darauffolgenden Jahres, die Masse des eingesetzten Recyclats an das Sammel- und Verwertungssystem zu melden:
 - 1. die von ihnen im vorangegangenen Kalenderjahr in Verkehr gesetzten Getränkeflaschen gemäß Anhang 6 Punkt 3, die hauptsächlich aus Polyethylenterephthalat bestehen („PET-Flaschen“); diese Meldung hat erstmals für das Kalenderjahr 2023 zu erfolgen;
 - 2. die von ihnen in Verkehr gesetzten Einwegkunststoff-Getränkeflaschen gemäß Anhang 6 Punkt 3; diese Meldung hat erstmals für das Kalenderjahr 2028 zu erfolgen.
 (3) Sammel- und Verwertungssysteme haben die gemäß Abs. 1 und 2 gemeldeten Daten des vorangegangenen Kalenderjahres gegliedert nach Abs. 1 Z 1 bis 8 und Abs. 2 Z 1 und 2 zusammenzufassen und der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie bis 10. April des darauffolgenden Jahres zu melden.
 (4) Die Gemeinden (Gemeindeverbände) haben die Massen von Abfällen von Einwegkunststoffprodukten gemäß Anhang 6 Punkt 2., die bei Reinigungsaktionen, in der gemischten Abfallsammlung, in Behältern auf öffentlichen Flächen und in spezifischen Infrastrukturen gesammelt werden, alle fünf Jahre, erstmals spätestens für das Kalenderjahr 2022 zu erheben und der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie zu melden. Die Gemeinden (Gemeindeverbände) können auch gemeinde- bzw. verbandsübergreifend Daten erheben und sich bei der Erhebung der Daten eines Dritten bedienen.
-(5) Die Daten gemäß Abs. 1 Z 8 sind unter Berücksichtigung
+(5) Die Daten gemäß Abs. 1 sind unter Berücksichtigung
 - 1. des Durchführungsbeschusses (EU) 2021/958 zur Festlegung des Formats für die Übermittlung der Daten und Informationen über die in Verkehr gebrachten Fanggeräte und über den in den Mitgliedstaaten gesammelten Fanggeräte-Abfall sowie des Formats des Qualitätskontrollberichts gemäß Art. 13 Abs. 1 Buchstabe d und Art. 13 Abs. 2 der Richtlinie (EU) 2019/904, ABl. Nr. L 211 vom 15.06.2021 S. 51,
 - 2. des Durchführungsbeschusses (EU) 2021/1752 mit Vorschriften für die Anwendung der Richtlinie (EU) 2019/904 in Bezug auf die Berechnung, die Überprüfung und die Übermittlung von Daten über die getrennte Sammlung zu entsorgender Einweggetränkeflaschen aus Kunststoff, ABl. Nr. L 349 vom 04.10.2021 S. 19,
+- 3. des Durchführungsbeschlusses (EU) 2022/162 mit Vorschriften für die Anwendung der Richtlinie (EU) 2019/904 des Europäischen Parlaments und des Rates hinsichtlich der Berechnung und Überprüfung der Verminderung des Verbrauchs an bestimmten Einwegkunststoffartikeln und der von den Mitgliedstaaten zur Verbrauchsminderung ergriffenen Maßnahmen sowie der Berichterstattung darüber, ABl. Nr. L 26 vom 07.02.2022 S. 19,
+- 4. des Durchführungsbeschlusses (EU) 2021/2267 zur Festlegung des Formats für die Übermittlung von Daten und Informationen über die gesammelten nach dem Konsum anfallenden Abfälle von Tabakprodukten mit Filter sowie Filtern, die zur Verwendung in Kombination mit Tabakprodukten vertrieben werden, ABl. Nr. L 455 vom 20.12.2021 S. 32,
 zu erheben.
 
 ## § 22
@@ -626,11 +632,12 @@ Die Verpackungskoordinierungsstelle kann sich dabei eines Dritten bedienen. Die 
 umgesetzt.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40240501","since":"2021-12-30","amended_by":"BGBl. II Nr. 597/2021"} -->
+<!-- {"label":"§ 24","id":"NOR40255808","since":"2023-09-26","amended_by":"BGBl. II Nr. 284/2023"} -->
 
 **Notifikation**
 § 24. (1) Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998 S 37, in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 05.08.1998 S 18, notifiziert (Notifikationsnummer: 2013/567/A).
 (2) Die Verordnung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, mit der die Verpackungsverordnung 2014 geändert wird (Verpackungsverordnungs-Novelle 2021), BGBl. II Nr. 597/2021, wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998 S. 37, in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 05.08.1998 S. 18, notifiziert (Notifikationsnummer: 2021/337/A).
+(3) Die Verordnung der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, mit der die Verpackungsverordnung 2014 geändert wird (Verpackungsverordnung-Novelle 2023), BGBl. II Nr. 284/2023, wurde unter Einhaltung der Bestimmungen der Richtlinie Richtlinie 2015/1535 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, notifiziert (Notifikationsnummer: 2023/147/A).
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40163988","since":"2015-01-01"} -->
@@ -641,7 +648,7 @@ umgesetzt.
 (3) Sammel- und Verwertungssysteme haben die Nachweise und Berichte über das Kalenderjahr 2014 gemäß § 11 Abs. 8 und 9 VerpackVO 1996, BGBl. Nr. 648/1996, in der Fassung der Verordnung BGBl. II Nr. 364/2006, an den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zu übermitteln.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40240502","since":"2021-12-30","amended_by":"BGBl. II Nr. 597/2021"} -->
+<!-- {"label":"§ 26","id":"NOR40255809","since":"2023-09-26","amended_by":"BGBl. II Nr. 284/2023"} -->
 
 **Inkrafttreten und Außerkrafttreten**
 § 26. (1) Soweit Abs. 2 nicht anderes bestimmt, tritt
@@ -654,6 +661,7 @@ umgesetzt.
 (4) § 3 Z 4 bis 6, 8, 9, 13 und 25 bis 30, § 9 Abs. 1, 7 und 7a, § 10 Abs. 5, § 13 Abs. 5, 7 und 8, § 15 Abs. 2 bis 5, der 3a. Abschnitt, § 17 Abs. 1, 1a und 3, § 20 samt Überschrift, § 22 Abs. 2, 4 und 5 und der Anhang 3 in der Fassung der Verordnung BGBl. II Nr. 597/2021 treten mit 1. Jänner 2022 in Kraft. Zugleich treten § 9 Abs. 4 und 5, § 14 Abs. 1 und § 22 Abs. 1 außer Kraft.
 (5) § 7, § 9 Abs. 2, die Überschrift des § 10, § 10 Abs. 1 bis 4 und 8, § 11, § 13 Abs. 2, § 14a samt Überschrift und Anhang 5 in der Fassung der Verordnung BGBl. II Nr. 597/2021 treten mit 1. Jänner 2023 in Kraft. Zugleich treten § 10 Abs. 6 und § 12 samt Überschrift außer Kraft.
 (6) § 10 Abs. 7 tritt mit Ablauf des 31. März 2023 außer Kraft.
+(7) § 2 Abs. 2, § 6 Abs. 4, § 6a, § 9 Abs. 1b, § 14a Abs. 1 bis 3, § 21a Abs. 1 und 5 und § 24 Abs. 3 sowie der Anhang 4 in der Fassung der Verordnung BGBl. II Nr. 284/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40240503","since":"2021-12-30","amended_by":"BGBl. II Nr. 597/2021"} -->
@@ -823,13 +831,13 @@ Primärverpflichtete, die ausschließlich wiederverwendbare Verpackungen gemäß
 - 6. die dem jeweiligen Verwerter übergebene Masse je Packstoff sowie zusätzlich die übergebene Masse der Verbundverpackungen und die verwertete Masse an Verpackungsmaterial je Packstoff unter Berücksichtigung der Berechnungsmethode gemäß § 5 Abs. 6 und die Bezeichnung und Anschrift der jeweiligen Verwertungsanlagen und die jeweilige Art der Verwertung (Recycling, thermische Verwertung und sonstige Verwertung).
 
 ## Anl. 4
-<!-- {"label":"Anl. 4","id":"NOR40163993","since":"2015-01-01"} -->
+<!-- {"label":"Anl. 4","id":"NOR40255810","since":"2023-09-26","amended_by":"BGBl. II Nr. 284/2023"} -->
 
 **Anhang 4**
 **Berechnung der Marktanteile der Sammel- und Verwertungssysteme für Haushaltsverpackungen und für gewerbliche Verpackungen**
 **1. Marktanteil für Kalendermonat**
 Der Marktanteil ist getrennt für jedes Sammel- und Verwertungssystem je Kalendermonat zu ermitteln und jeweils bis spätestens eine Woche nach Ablauf der Meldefrist gemäß § 29b Abs. 3 und § 29d Abs. 2 und 3 AWG 2002 festzusetzen.
-Für die Berechnung des Monatsmarktanteils sind die von den Teilnehmern eines Sammel- und Verwertungssystems als in Österreich in Verkehr gesetzten oder zum Eigengebrauch importierten und von diesem Sammel- und Verwertungssystem gemeldeten Massen je Sammelkategorie heranzuziehen. Bei Sammel- und Verwertungssystem für gewerbliche Verpackungen sind die gemäß § 29d Abs. 3 AWG 2002 gemeldeten Massen von den gemeldeten Teilnahmemassen vor der Berechnung des monatlichen Marktanteils abzuziehen.
+Für die Berechnung des Monatsmarktanteils sind die von den Teilnehmern eines Sammel- und Verwertungssystems als in Österreich in Verkehr gesetzten oder zum Eigengebrauch importierten und von diesem Sammel- und Verwertungssystem gemeldeten Massen je Sammelkategorie heranzuziehen. Für die gemeinsame Sammlung von Leichtverpackungen und Metallen in der Haushaltssammlung kann ein gemeinsamer Marktanteil errechnet werden. Bei Sammel- und Verwertungssystem für gewerbliche Verpackungen sind die gemäß § 29d Abs. 3 AWG 2002 gemeldeten Massen von den gemeldeten Teilnahmemassen vor der Berechnung des monatlichen Marktanteils abzuziehen.
 Für die beiden Kalendermonate, die einer Aufnahme der Tätigkeit eines Sammel- und Verwertungssystems folgen, sind die jeweils gemeldeten geplanten Teilnahmemassen je Sammelkategorie heranzuziehen.
 Für den Fall, dass ein Sammel- und Verwertungssystem seinen Betrieb beendet, sind die von den Teilnehmern dieses Systems in Verkehr gesetzten Massen an Verpackungen der der Beendigung zwei vorangehenden Monate nicht mehr in die Berechnung der Marktanteile der verbleibenden Sammel- und Verwertungssysteme der der Beendigung folgenden Monate einzurechnen.
 Im Fall einer Insolvenz eines Sammel- und Verwertungssystems hat der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft unverzüglich eine Neuberechnung der Marktanteile der verbleibenden Sammel- und Verwertungssysteme vorzunehmen.
