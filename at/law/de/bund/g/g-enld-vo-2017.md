@@ -13,7 +13,7 @@ language_status: "official"
 # Erdgas-Energielenkungsdaten-Verordnung 2017
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40245392","since":"2022-08-01","amended_by":"BGBl. II Nr. 274/2022"} -->
+<!-- {"label":"§ 1","id":"NOR40256001","since":"2023-09-29","amended_by":"BGBl. II Nr. 291/2023"} -->
 
 **1. Teil**
 **Allgemeines**
@@ -37,6 +37,7 @@ language_status: "official"
 - 16. „Heizkraftwerk“ ein Wärmekraftwerk, in dem andere Energieformen in einem kombinierten Prozess sowohl in elektrische Energie als auch in nutzbare Wärme (Kraft-Wärme-Kopplung) umgesetzt und für einen Versorgungsbereich bereitgestellt werden;
 - 17. „Heizwerk“ eine Anlage, in der andere Energieformen ausschließlich in nutzbare Wärme umgesetzt und für einen Versorgungsbereich bereitgestellt werden;
 - 18. „Importe“ jene Mengen gasförmiger Energieträger, welche grenzüberschreitend nach Österreich eingebracht werden;
+- 18a. „konzerninterne Gasversorgung“ eine durch den Großabnehmer selbst erfolgende Versorgung mit Gas im eigenen Konzernbereich. Der Großabnehmer selbst wird dabei von einem konzernfremden Vorlieferanten versorgt und versorgt seinerseits konzerninterne Unternehmensbereich und andere Konzernunternehmen.
 - 19. „Kraft-Wärme-Kälte-Kopplung (KWKK)“ eine Erweiterung der Kraft-Wärme-Kopplung (KWK), die auch der Kälteerzeugung dient. Die Bestimmungen dieser Verordnung, die KWK-Anlagen betreffen, sind sinngemäß auch für KWKK-Anlagen anzuwenden;
 - 20. „Kraft-Wärme-Kopplung (KWK)“ die gleichzeitige Erzeugung thermischer Energie und elektrischer und/oder mechanischer Energie in einem Prozess;
 - 21. „Lastverlauf“ bzw. „Lastfluss“ die in einem konstanten Zeitraster durchgeführte Darstellung der in einem definierten Netz von den Endverbrauchern (Kunden) beanspruchte Leistung;
@@ -89,44 +90,46 @@ Korrekturen insbesondere aufgrund des 2. Clearings sind unverzüglich zu melden;
 (3) Daten gemäß Abs. 1 sind jeweils spätestens bis zum 20. Kalendertag nach jedem Monatsletzten des Berichtsmonats als vollständiger Datensatz für den gesamten Berichtsmonat zu übermitteln.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40247103","since":"2022-09-24","amended_by":"BGBl. II Nr. 347/2022"} -->
+<!-- {"label":"§ 3","id":"NOR40256002","since":"2023-09-29","amended_by":"BGBl. II Nr. 291/2023"} -->
 
 **Tageswerte**
-§ 3. (1) Jeweils täglich spätestens bis 14 Uhr ist von den Speicherunternehmen bzw. von den Betreibern von Speichern für den Erhebungszeitpunkt 6 Uhr des vorangegangen Gastags der Speicherinhalt zu melden.
-Änderungen des Speichervolumens sind jeweils getrennt nach Speichern unverzüglich bekannt zu geben.
+§ 3. (1) Jeweils täglich ist spätestens bis 14 Uhr für den Erhebungszeitpunkt 6 Uhr des vorangegangen Gastags zu melden:
+- 1. von den Speicherunternehmen der Speicherinhalt, Speichervolumen, die Ein- und Ausspeicherkapazität;
+- 2. von den Betreibern von Speichern der Speicherinhalt und das Polstergas je Speicher.
 (2) Jeweils an jedem Mittwoch spätestens bis 14 Uhr sind für den Erhebungszeitpunkt 6 Uhr des vorangegangen Gastags folgende Tageswerte der vorangegangenen sieben Tage zu melden:
 - 1. von den Produzenten bzw. von den Betreibern von Produktionsanlagen die in Speichern eingelagerten Produktionsmengen je Speicherunternehmen;
 - 2. von den Speicherunternehmen das vertraglich vereinbarte Arbeitsgasvolumen und Speicherinhalt jeweils je Speicherkunde und Übergabepunkt;
-- 3. von den Speicherkunden, unabhängig davon, ob es sich um Primär- oder Sekundärmarktkunden handelt, der verfügbare Speicherinhalt, je Speicherunternehmen und Übergabepunkt, jeweils getrennt nach den Mengen:
+- 3. von den Speicherkunden, unabhängig davon, ob es sich um Primär- oder Sekundärmarktkunden handelt, für sämtliche auf dem Bundesgebiet befindlichen Speicher sowie von Speichern, die sich im Ausland befinden, deren Anschlusspunkte an das öffentliche Netz sich jedoch in Österreich befinden, der verfügbare Speicherinhalt, je Speicherunternehmen und Übergabepunkt, jeweils getrennt nach den Mengen:
   - a) für die österreichische Endverbraucherversorgung
     - i. für die geschützten Kunden in Österreich;
-    - ii. gemäß § 26a EnLG (geschützte Gasmengen) für österreichische Endverbraucher;
-    - iii. für Gaskraftwerke, Heizkraftwerke gemäß § 1 Abs. 1 Z 16 und Heizwerke gemäß § 1 Abs. 1 Z 17;
-    - iv. sonstige Speichermengen für österreichische Endverbraucher, die keiner Gruppe gemäß lit. a sublit. i. und iii. zuordenbar sind.
+    - ii. gemäß § 26a EnLG (geschützte Gasmengen) für österreichische Endverbraucher, sofern sie nicht unter sublit. i fallen;
+    - iii. sonstige Speichermengen für österreichische Endverbraucher, die keiner Gruppe gemäß sublit. i. und ii. zuordenbar sind.
   - b) für nicht-österreichische Endverbraucherversorgung
     - i. für die Versorgung nicht-österreichischer solidaritätsgeschützter Kunden im Sinne des Art. 2 Z 6 der Verordnung (EU) 2017/1938 über Maßnahmen zur Gewährleistung der sicheren Gasversorgung und zur Aufhebung der Verordnung (EU) Nr. 994/2010, ABl. Nr. L 280 vom 28.10.2017 S. 1, in der Fassung der Verordnung (EU) 2022/1032, ABl. Nr. L 173 vom 30.06.2022 S. 17;
-    - ii. gemäß § 26a EnLG (geschützte Gasmengen) für nicht-österreichische Endverbraucher;
-    - iii. sonstige Speichermengen für nicht-österreichische Endverbraucher, die keiner Gruppe gemäß lit. b sublit. i. und ii. zuordenbar sind.
+    - ii. gemäß § 26a EnLG (geschützte Gasmengen) für nicht-österreichische Endverbraucher, sofern sie nicht unter sublit. i fallen;
+    - iii. sonstige Speichermengen für nicht-österreichische Endverbraucher, die keiner Gruppe gemäß sublit. i. und ii. zuordenbar sind.
   - c) sonstige Speichermengen, die keiner Gruppe gemäß lit. a und b zuordenbar sind;
-  - d) Speichermenge insgesamt.
+  - d) Speichermenge insgesamt;
+  - e) Mengen für österreichische Gaskraftwerke, Heizkraftwerke gemäß § 1 Abs. 1 Z 16 und Heizwerke gemäß § 1 Abs. 1 Z 17.
 - 4. von den Speicherkunden, unabhängig davon, ob es sich um Primär- oder Sekundärmarktkunden handelt, das vertraglich vereinbarte Arbeitsgasvolumen, je Übergabepunkt und Speicherunternehmen;
 - 5. von den Betreibern von Speichern den Speicherinhalt jeweils getrennt für sämtliche auf dem Bundesgebiet befindlichen Speicher.
+(3) Jeweils spätestens bis zum 20. Kalendertag nach dem Monatsletzten des Berichtsmonats sind für die Erhebungsperiode vom Monatsersten 6 Uhr bis zum Monatsersten des Folgemonats 6 Uhr sind von den Netzbetreibern die tägliche Abgabe an leistungsgemessene Kunden, unterschieden nach Größenklassen sowie nach ÖNACE-Haupttätigkeit nach dem Unternehmensregistereintrag, zu melden.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40245399","since":"2022-08-01","amended_by":"BGBl. II Nr. 274/2022"} -->
+<!-- {"label":"§ 3a","id":"NOR40256003","since":"2023-09-29","amended_by":"BGBl. II Nr. 291/2023"} -->
 
 **Monatswerte**
-§ 3a. Jeweils spätestens bis zum 20. Kalendertag des Folgemonats ist von den Netzbetreibern für die Erhebungsperiode des vorangegangenen Monates die Abgabe an geschützte Kunden gemäß § 7 Abs. 1 Z 20a Gaswirtschaftsgesetz 2011, getrennt nach Haushaltskunden und andere geschützte Kunden, zu melden.
+§ 3a. Jeweils spätestens bis zum 20. Kalendertag des Folgemonats ist von den Netzbetreibern für die Erhebungsperiode des vorangegangenen Monates die Abgabe an geschützte Kunden gemäß § 7 Abs. 1 Z 20a Gaswirtschaftsgesetz 2011, getrennt nach Haushaltskunden, geschützte grundlegende soziale Dienste und Fernwärmekunden, zu melden. Für Zwecke dieser Verordnung gelten als geschützte grundlegende soziale Dienste gemäß § 7 Abs. 1 Z 20a lit. b GWG 2011 jene Dienste, die unter die in der Anlage 1 festgelegten ÖNACE-Codes fallen. Hinsichtlich der Daten zur Abgabe an Fernwärmeanlagen im Sinne des § 7 Abs. 1 Z 20a lit. c GWG 2011 sind die Betreiber von Fernwärmenetzen und Betreiber von Fernwärmeanlagen verpflichtet, den Netzbetreibern die notwendigen Daten bereitzustellen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40245395","since":"2022-08-01","amended_by":"BGBl. II Nr. 274/2022"} -->
+<!-- {"label":"§ 4","id":"NOR40256004","since":"2023-09-29","amended_by":"BGBl. II Nr. 291/2023"} -->
 
 **Jahreswerte**
 § 4. Jeweils spätestens bis zum 15. Februar des der Erhebungsperiode folgenden Jahres sind für die Erhebungsperiode eines Kalenderjahres zu melden:
 - 1. von den Netzbetreibern:
   - a) die Abgabe an Endverbraucher getrennt nach Verbraucherkategorien und Größenklassen des Bezugs,
   - b) die Anzahl der Endverbraucher sowie der Zählpunkte jeweils getrennt nach Verbraucherkategorien und Größenklassen des Bezugs;
-- 2. von den Speicherunternehmen bzw. von den Betreibern von Speichern für sämtliche auf dem Bundesgebiet befindlichen Speicher das Speichervolumen, die Ein- und Ausspeicherkapazität sowie das vorhandene Polstergas und technische Speichergas jeweils getrennt je Speicher. Unterjährige Änderungen sind unmittelbar unter Angabe des Änderungsdatums bekannt zu geben;
+- 2. von den Speicherunternehmen bzw. von den Betreibern von Speichern für sämtliche auf dem Bundesgebiet befindlichen Speicher, das Speichervolumen, die Ein- und Ausspeicherkapazität jeweils getrennt je Speicher. Unterjährige Änderungen sind unmittelbar unter Angabe des Änderungsdatums bekannt zu geben;
 - 3. von den Produzenten bzw. von den Betreibern von Produktionsanlagen von Erdgas für sämtliche auf dem Bundesgebiet befindlichen Produktionsanlagen die Produktionskapazität. Unterjährige Änderungen sind unmittelbar unter Angabe des Änderungsdatums bekannt zu geben.
 
 ## § 5
@@ -145,6 +148,22 @@ Korrekturen insbesondere aufgrund des 2. Clearings sind unverzüglich zu melden;
 - 3. von den Speicherunternehmen die für das Marktgebiet zusätzlich aktivierbaren Stundenraten für die Speicherentnahme.
 (2) Daten gemäß Abs. 1 Z 1 können mit Zustimmung der E-Control von den Bilanzgruppenverantwortlichen für die jeweilige Bilanzgruppe zusammengefasst und als Aggregat unter Angabe der berücksichtigen Versorger übermittelt werden. In diesem Fall ist der Versorger von seiner Meldepflicht an die E Control entbunden.
 (3) Jeweils mittwochs spätestens bis 14 Uhr ist für den Berichtszeitraum beginnend mit dem Freitag 6 Uhr der aktuellen Woche bis zum Montag 6 Uhr der fünften Folgewoche vom Verteilergebietsmanager eine Prognose für den stündlichen Lastverlauf (Abgabe an Endverbraucher) im Marktgebiet zu melden. Eine Dokumentation der vom Verteilergebietsmanager verwendeten Methodik sowie der getroffenen Annahmen ist auf Anfrage der E-Control einmal jährlich zu übermitteln.
+
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR40256007","since":"2023-09-29","amended_by":"BGBl. II Nr. 291/2023"} -->
+
+**Langfrist-Vorschau**
+§ 5a. Jeweils für die Erhebungsperiode des aktuellen Kalenderjahres und der folgenden zwei Kalenderjahre ist für den Erhebungszeitpunkt 31. Jänner von den Versorgern zu melden:
+- 1. Die gesamten für die Erhebungsperiode beschafften Gasmengen für die Versorgung von Endverbraucher mit Stand 1. Jänner des Kalenderjahres.
+- 2. Die Gasmengen gemäß Z 1 die Nettomenge gegliedert je Kalenderjahr nach zumindest den Kategorien:
+  - a) Bilaterale Verträge mit Erdgashändlern und Erdgasproduzenten mit einer Laufzeit kleiner oder gleich einem Jahr;
+  - b) Bilaterale Verträge mit Erdgashändlern und Erdgasproduzenten mit einer Laufzeit von größer einem Jahr;
+  - c) Verträge mit Produzenten erneuerbarer Gase;
+  - d) Börsengeschäfte und börslich geclearte Over-the-Counter-Geschäfte.
+- 3. Die Gasherkunft für die gemäß Z 2 lit. a bis lit. c beschafften Gasmengen auf Jahresbasis je Kalenderjahr nach folgenden Kriterien:
+  - a) Für nach Z 2 lit. a bis lit. c beschaffte Gasmengen sind die Nettomengen je Herkunftsland anzugeben. Ist bei bilateralen Verträgen dem Versorger das Herkunftsland nicht bekannt, so sind zumindest die Nettomengen der Verträge mit nationalen und mit internationalen Erdgashändlern anzugeben.
+  - b) Für nach Z 2 lit. a und lit. b beschaffte Gasmengen ist zusätzlich jeweils der prozentuelle Anteil anzugeben, der auf Verträge über die Lieferung von Flüssiggas (LNG) entfällt. Bei Verträgen über die Lieferung von Flüssiggas (LNG), bei denen das Herkunftsland nicht bekannt ist, ist ersatzweise jenes Land als Herkunftsland heranzuziehen, in dem die Regasifizierung erfolgt ist.
+- 4. Die für die Beschaffung der Gasmengen je Kalenderjahr zugrunde gelegte erwartete Abgabe an Endverbraucher.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40188920","since":"2017-01-01"} -->
@@ -178,14 +197,17 @@ Korrekturen insbesondere aufgrund des 2. Clearings sind unverzüglich zu melden;
 (3) Der Marktgebietsmanager, der Verteilergebietsmanager, die Netzbetreiber, die Speicherunternehmen bzw. Betreiber von Speichern, die Produzenten bzw. Betreiber von Produktionsanlangen, die Bilanzgruppenkoordinatoren, die Bilanzgruppenverantwortlichen sowie die Fernwärmeunternehmen haben jeweils spätestens bis zum 15. Oktober Kontaktdaten einer im Krisenfall jederzeit erreichbaren Stelle, welche den Personenkreis gemäß Abs. 2 kontaktieren kann, zu melden. Änderungen bezüglich dieser jederzeit erreichbaren Stelle sind unverzüglich bekannt zu geben.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40188924","since":"2017-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40256005","since":"2023-09-29","amended_by":"BGBl. II Nr. 291/2023"} -->
 
-**Erhebungen zum 15. Oktober**
-§ 10. (1) Jeweils spätestens bis zum 15. Oktober jeden Jahres sind von den Netzbetreibern für Endverbraucher mit gleicher Rechnungsadresse, die zum 30. September in Summe über alle Zählpunkte eine vertraglich vereinbarte Höchstleistung von mehr als 50 000 kWh pro Stunde haben, Firma und Adresse (Rechnungsadresse) des Unternehmens, die Zählpunktsbezeichnung(en), die Anlagenadresse sowie der jeweilige Bezug in den letzten zwölf Monaten zu melden.
+**Erhebungen zu Großabnehmern**
+§ 10. (1) Jeweils spätestens bis zum 15. Oktober jeden Jahres sind von den Netzbetreibern für Endverbraucher mit gleicher Rechnungsadresse, die zum 30. September in Summe über alle Zählpunkte eine vertraglich vereinbarte Höchstleistung von mehr als 50 000 kWh pro Stunde haben, Firma und Adresse (Rechnungsadresse) des Unternehmens, die Stammzahl gemäß § 6 Abs. 3 des EGovernment-Gesetzes (E-GovG), BGBl. I Nr. 10/2004, die Zählpunktsbezeichnung(en), die Anlagenadresse sowie der jeweilige Bezug in den letzten zwölf Monaten zu melden.
 (2) Jeweils spätestens bis zum 15. Oktober jeden Jahres sind von den Großabnehmern zum Erhebungsstichtag 31. August jeweils getrennt je Standort zu melden:
 - 1. Name und Adresse sowie die zugehörige(n) Zählpunktsbezeichnung(en);
 - 2. die Wirtschaftstätigkeit(en) gemäß den Klassen der ÖNACE;
 - 3. Angaben zu vorhandenen technischen Einrichtungen zur automatischen oder manuellen Reduzierung bzw. Substitution des Erdgasbezugs.
+(3) Jeweils spätestens bis zum 15. Jänner jeden Jahres sind von den Großabnehmern zum Erhebungsstichtag 1. Jänner jeweils getrennt je Zählpunkt zu melden:
+- 1. Unternehmensname des Versorgers;
+- 2. Bei konzerninterner Gasversorgung: der größte Vorlieferant.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40188925","since":"2017-01-01"} -->
@@ -263,7 +285,7 @@ Korrekturen insbesondere aufgrund des 2. Clearings sind unverzüglich zu melden;
 (3) Aus Gründen der Einfachheit und Zweckmäßigkeit sind Daten gemäß § 2, die dem Marktgebietsmanager zur Verfügung stehen und die der E-Control übermittelt werden, gleichzeitig an den Verteilergebietsmanager zu übermitteln.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40247104","since":"2022-09-24","amended_by":"BGBl. II Nr. 347/2022"} -->
+<!-- {"label":"§ 20","id":"NOR40256006","since":"2023-09-29","amended_by":"BGBl. II Nr. 291/2023"} -->
 
 **10. Teil**
 **Inkrafttreten**
@@ -272,3 +294,40 @@ Korrekturen insbesondere aufgrund des 2. Clearings sind unverzüglich zu melden;
 (3) Mit dem Inkrafttreten dieser Verordnung tritt die Erdgas-Energielenkungsdaten-Verordnung 2014, G-EnlD-VO 2014, BGBl. II Nr. 151/2014, außer Kraft. Sie ist jedoch auf anhängige Meldepflichten für den Zeitraum vom 1. Jänner bis 31. Dezember 2016 weiterhin anzuwenden.
 (4) Die Bestimmungen der G-EnLD-VO 2017 – Novelle 2022 treten am 1. August 2022 in Kraft. Die durch die G-EnLD-VO 2017 – Novelle 2022 erweiterten Meldepflichten bestehen auch für jene Berichtszeiträume, die vor Inkrafttreten der G-EnLD-VO 2017 – Novelle 2022 liegen.
 (5) Die Bestimmungen der G-EnLD-VO 2017 – 2. Novelle 2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(6) § 1 Abs. 1 Z 18a, § 3 Abs. 1, § 3 Abs. 2 Z 3, § 3 Abs. 3, § 3a, § 4 Z 2, § 5a sowie § 10 Abs. 1 und 3, in der Fassung der G-EnLD-VO 2017 – Novelle 2023, BGBl. II Nr. 291/2023, treten mit dem der Kundmachung folgenden Tag in Kraft. Die durch die G-EnLD-VO 2017 – Novelle 2023 erweiterten Meldepflichten bestehen auch für jene Berichtszeiträume, die vor Inkrafttreten der Novelle liegen.
+
+## Anl. 1
+<!-- {"label":"Anl. 1","id":"NOR40256008","since":"2023-09-29","amended_by":"BGBl. II Nr. 291/2023"} -->
+
+**Anlage 1**
+**ÖNACE-Codes grundlegender sozialer Dienste gemäß § 3a**
+Die ÖNACE-Codes der gemäß § 3a genannten geschützten grundlegenden sozialen Dienste werden wie folgt festgelegt:
+| ÖNACE-Klasse | Bezeichnung | geschützte grundlegende soziale Dienste |
+| 84.11 | Allgemeine öffentliche Verwaltung |
+| 84.12 | Öffentliche Verwaltung auf den Gebieten Gesundheitswesen, Bildung, Kultur und Sozialwesen |
+| 84.13 | Wirtschaftsförderung, -ordnung und -aufsicht |
+| 84.22 | Verteidigung (Bundesheer) | Ja |
+| 84.24 | Öffentliche Sicherheit und Ordnung (Polizei) | Ja |
+| 84.25 | Feuerwehren | Ja |
+| 85.10 | Kindergarten und Vorschulen |
+| 85.20 | Volksschulen |
+| 85.31 | Allgemeinbildende weiterführende Schulen |
+| 85.32 | Berufsbildende weiterführende Schulen |
+| 85.41 | Post-sekundärer, nicht tertiärer Unterricht |
+| 85.42 | Tertiärer Unterricht |
+| 85.51 | Sport- und Freizeitunterricht |
+| 85.52 | Kulturunterricht |
+| 85.53 | Fahr- und Flugschulen |
+| 85.59 | Sonstiger Unterricht a.n.g. |
+| 86.10 | Krankenhäuser | Ja |
+| 86.21 | Arztpraxen für Allgemeinmedizin | Ja |
+| 86.22 | Facharztpraxen | Ja |
+| 86.23 | Zahnarztpraxen | Ja |
+| 86.90 | Gesundheitswesen a.n.g. | Ja |
+| 87.10 | Pflegeheime | Ja |
+| 87.20 | Stationäre Einrichtungen zur psychosozialen Betreuung, Suchtbekämpfung u.Ä. | Ja |
+| 87.30 | Altenheime; Alten- und Behindertenwohnheime | Ja |
+| 87.90 | Sonstige Heime (ohne Erholungs- und Ferienheime) | Ja |
+| 88.10 | Soziale Betreuung älterer Menschen und Behinderter | Ja |
+| 88.91 | Tagesbetreuung von Kindern | Ja |
+| 88.99 | Sonstiges Sozialwesen a.n.g. | Ja |
