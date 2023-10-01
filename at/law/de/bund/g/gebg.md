@@ -29,7 +29,7 @@ language_status: "official"
 - 4. die als Gesandte fremder Mächte bestellten Angehörigen auswärtiger Staaten rücksichtlich der von ihnen selbst oder ihren Bevollmächtigten oder Vertretern statt ihrer ausgestellten Schriften, sofern diese sich nicht auf Rechtsgeschäfte über unbewegliche, im Inlande gelegene Sachen oder auf den letzteren haftende Forderungen beziehen. (BGBl. Nr. 116/1957, Z 1 lit. a.)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40254879","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 3","id":"NOR40254885","since":"2023-10-01","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 § 3. (1) Die Gebühren sind entweder feste Gebühren oder Hundertsatzgebühren.
 - (2) 1. Die festen Gebühren sind durch Barzahlung, durch Einzahlung mit Erlagschein, mittels Bankomat- oder Kreditkarte oder durch andere bargeldlose elektronische Zahlungsformen zu entrichten. Die über die Barzahlung und Einzahlung mit Erlagschein hinausgehenden zulässigen Entrichtungsarten sind bei der Behörde, bei der die gebührenpflichtigen Schriften oder Amtshandlungen anfallen, nach Maßgabe der technisch-organisatorischen Voraussetzungen zu bestimmen und entsprechend bekannt zu machen. Die Behörde hat die Höhe der entrichteten oder zu entrichtenden Gebühr im bezughabenden Verwaltungsakt in nachprüfbarer Weise festzuhalten. Im Übrigen gelten § 203 BAO und § 241 Abs. 2 und 3 BAO sinngemäß.
@@ -113,7 +113,7 @@ language_status: "official"
 (4) Der Gebührenschuldner hat die Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 an die Urkundsperson (§ 3 Abs. 5), bei den übrigen Schriften und Amtshandlungen an die Behörde, bei der die gebührenpflichtige Schrift anfällt oder von der die gebührenpflichtige Amtshandlung vorgenommen wird, zu entrichten. Die Urkundsperson oder die Behörde haben auf der gebührenpflichtigen Schrift einen Vermerk über die Höhe der entrichteten oder zu entrichtenden Gebühr anzubringen. Ist die Anbringung des Vermerkes auf der Schrift selbst nicht möglich, muss die Gebührenentrichtung aus dem Verwaltungsakt nachvollziehbar sein. Verbleibt die gebührenpflichtige Schrift nicht im Verwaltungsakt, hat der Vermerk außerdem die Bezeichnung der Behörde oder der Urkundsperson sowie das Datum, an dem diese den Vermerk angebracht hat, zu enthalten. Für die Urkundsperson sind hinsichtlich der Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 die Vorschriften des § 34 Abs. 1 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40254881","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 14","id":"NOR40254886","since":"2023-10-01","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -622,9 +622,9 @@ Ist hingegen keine dieser Bedingungen (lit. a und b) gegeben, so ist der Geschä
 § 30. Für die Gebühr haften neben den Gebührenschuldnern die übrigen am Rechtsgeschäft beteiligten Personen sowie bei nicht ordnungsgemäßer Gebührenanzeige alle sonst gemäß § 31 Abs. 2 zur Gebührenanzeige verpflichteten Personen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40218851","since":"2021-01-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 31","id":"NOR40254882","since":"2023-10-01","amended_by":"BGBl. I Nr. 110/2023"} -->
 
-§ 31. (1) Rechtsgeschäfte, für die eine Hundertsatzgebühr mit Bescheid festzusetzen ist, sind, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, bis zum 15. Tag des auf den Kalendermonat, in dem die Gebührenschuld entstanden ist, zweitfolgenden Monats mit einer beglaubigten Abschrift oder mit einer Gleichschrift der die Gebührenpflicht begründenden Urkunde, bei nicht in der Amtssprache abgefaßten Urkunden mit einer beglaubigten Übersetzung, beim Finanzamt Österreich anzuzeigen. Ist diese Urkunde ein Annahmeschreiben, so ist ein bezügliches Anbotschreiben anzuschließen. Das Finanzamt Österreich, hat auf der die Gebührenpflicht begründenden Urkunde die erfolgte Anzeige zu bestätigen.
+§ 31. (1) Rechtsgeschäfte, für die eine Hundertsatzgebühr mit Bescheid festzusetzen ist, sind, soweit in diesem Bundesgesetz nichts anderes bestimmt ist, bis zum 15. Tag des auf den Kalendermonat, in dem die Gebührenschuld entstanden ist, zweitfolgenden Monats mit einer Abschrift oder mit einer Gleichschrift der die Gebührenpflicht begründenden Urkunde, bei nicht in der Amtssprache abgefaßten Urkunden mit einer Übersetzung durch einen allgemein beeideten und gerichtlich zertifizierten Dolmetscher, beim Finanzamt Österreich anzuzeigen. Ist diese Urkunde ein Annahmeschreiben, so ist ein bezügliches Anbotschreiben anzuschließen. Das Finanzamt Österreich hat auf der die Gebührenpflicht begründenden Urkunde die erfolgte Anzeige zu bestätigen.
 (2) Zur Gebührenanzeige sind die am Rechtsgeschäft beteiligten Personen verpflichtet sowie der Urkundenverfasser und jeder, der eine Urkunde als Bevollmächtigter oder ein Gedenkprotokoll als Zeuge unterzeichnet oder eine im Ausland errichtete Urkunde (deren beglaubigte Abschrift) im Zeitpunkt des Entstehens der Gebührenschuld in Händen hat. Sind zur Gebührenanzeige mehrere Personen verpflichtet und hat eine dieser Personen die Verpflichtung zur Selbstberechnung (§ 33 Tarifpost 5 Abs. 5) oder die Bewilligung zur Selbstberechnung (§ 3 Abs. 4) oder wird von der Befugnis zur Selbstberechnung (§ 3 Abs. 4a) Gebrauch gemacht, so entfällt für die übrigen die Anzeigepflicht.
 (Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 111/2010)
 
