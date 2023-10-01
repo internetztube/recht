@@ -214,7 +214,7 @@ Hat ein Netzbenutzer seine gebuchte Kapazität mehreren Bilanzgruppen bzw. Sub-B
 (5) Der Handel im Marktgebiet, einschließlich der Übertragung von Gasmengen zwischen Bilanzgruppen, ist nur am Virtuellen Handelspunkt möglich. Ein Handel nach Ende der Bilanzierungsperiode ist nicht zulässig.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40220338","since":"2022-10-01"} -->
+<!-- {"label":"§ 19","id":"NOR40255685","since":"2023-10-01","amended_by":"BGBl. II Nr. 270/2023"} -->
 
 **2. Abschnitt**
 **Bilanzgruppensystem**
@@ -226,10 +226,12 @@ Hat ein Netzbenutzer seine gebuchte Kapazität mehreren Bilanzgruppen bzw. Sub-B
 - 2. einem Fernleitungsnetzbetreiber oder dem MVGM gegenüber Lastflusszusagen zu treffen oder
 - 3. Energiegeschäfte über eine Energiebörse oder Abwicklungsstelle einer Energiebörse abzuwickeln,
 hat das Bilanzgruppenmitglied den Bilanzgruppenverantwortlichen zeitgerecht vom beabsichtigten Abschluss derartiger Verträge zu informieren. Bilanzgruppenmitglieder dürfen Angebote für den Abschluss derartiger Verträge nur mit Zustimmung des Bilanzgruppenverantwortlichen stellen oder annehmen. Der Bilanzgruppenverantwortliche darf die Zustimmung nur verweigern, wenn begründete Bedenken dahingehend bestehen, dass der Vertragsabschluss die Erfüllung der Aufgaben und Pflichten des Bilanzgruppenverantwortlichen oder des unmittelbaren Bilanzgruppenmitglieds gefährdet. Die Gründe hierfür sind schriftlich darzulegen.
+(3a) Beabsichtigt ein mittelbares Bilanzgruppenmitglied mit der Bilanzierungsstelle Verträge über die Lieferung oder den Bezug von physikalischer Ausgleichsenergie gemäß § 29 abzuschließen, gelten die Regelungen des Abs. 3 sinngemäß.
 (4) Unmittelbare Bilanzgruppenmitglieder haben den Bilanzgruppenverantwortlichen bei der Erfüllung seiner Aufgaben und Pflichten zu unterstützen. Diese Unterstützungspflicht besteht insbesondere
 - 1. in der Mitwirkung bei der Erstellung von Prognosewerten für die Entnahme und/oder die Einspeisung von Gas, sowie in der Übermittlung der notwendigen Nominierungen an den Bilanzgruppenverantwortlichen;
 - 2. nach Maßgabe des Datenschutzgesetzes, BGBl. I Nr. 165/1999, in der Übermittlung jener Daten, welche zur Wahrnehmung der jeweiligen, in § 91 GWG 2011 genannten Aufgaben und Pflichten eine wesentliche Voraussetzung darstellen, an den Bilanzgruppenverantwortlichen im hierfür erforderlichen Ausmaß;
 - 3. in der Lieferung der für die Erstellung der langfristigen Planung und die Erstellung des koordinierten Netzentwicklungsplans erforderlichen Daten.
+(5) Im Fall des Abrufs eines Angebots für physikalische Ausgleichsenergie gemäß § 29 Abs. 2 Z 2 ist das unmittelbare oder mittelbare Bilanzgruppenmitglied verpflichtet, den Bilanzgruppenverantwortlichen über den Abruf und die Abrufdauer zu informieren. Das Bilanzgruppenmitglied hat die Form der Informationsbereitstellung mit dem Bilanzgruppenverantwortlichen vorab festzulegen. Werden die Informationen über einen Fahrplan ausgetauscht, meldet das Bilanzgruppenmitglied dem Bilanzgruppenverantwortlichen einen Fahrplan für die Dauer des Abrufs und den auf den Abruf folgenden Tag.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40220339","since":"2022-10-01"} -->
@@ -242,7 +244,7 @@ hat das Bilanzgruppenmitglied den Bilanzgruppenverantwortlichen zeitgerecht vom 
 (5) Das Entgelt des Bilanzgruppenverantwortlichen für die Erbringung seiner Dienstleistungen ist zwischen dem Bilanzgruppenverantwortlichen und dem unmittelbaren Bilanzgruppenmitglied zu vereinbaren.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40238000","since":"2022-10-01","amended_by":"BGBl. II Nr. 398/2021"} -->
+<!-- {"label":"§ 21","id":"NOR40255686","since":"2023-10-01","amended_by":"BGBl. II Nr. 270/2023"} -->
 
 **3. Abschnitt**
 **Kommerzielle Bilanzierung**
@@ -257,6 +259,7 @@ hat das Bilanzgruppenmitglied den Bilanzgruppenverantwortlichen zeitgerecht vom 
 (2) Die Allokation gemäß Abs. 1 Z 1 bis 3 erfolgt auf Basis der Nominierungen der Bilanzgruppenverantwortlichen bezogen auf Stundenwerte, wobei Abweichungen zwischen nominierten und gemessenen Werten über Operational Balancing Agreements (OBA) gemäß § 27 auszugleichen sind. An Ein- und Ausspeisepunkten, an denen noch kein OBA zwischen den Netz- bzw. Systemoperatoren zustande gekommen ist, wird die Differenz zwischen Nominierung und Messung im Rahmen der Netzbilanzierung gemäß § 26 von den Netzbetreibern getragen. Für den Bilanzgruppenverantwortlichen gilt, dass bestätigte nominierte Mengen auch den allokierten Mengen entsprechen.
 (3) Die Allokation gemäß Abs. 1 Z 4 erfolgt auf Basis der vom Betreiber des Virtuellen Handelspunktes übermittelten, stündlichen und saldierten Handelsgeschäfte der Bilanzgruppe.
 (4) Die Allokation gemäß Abs. 1 Z 5 erfolgt auf Basis der vom jeweiligen Netzbetreiber übermittelten Messwerte der Einspeisung. Ein allenfalls stündliches Profil von Messwerten wird durch die Bilanzierungsstelle so angepasst, dass die bilanzierungsrelevante Allokation jedenfalls als ein über den relevanten Tag konstantes Tagesband vorliegt.
+(4a) Die Alloaktion gemäß Abs. 1 Z 5 kann, sofern an den relevanten Einspeisepunkten ein OBA zwischen den Netz- bzw. Systemoperatoren besteht, abweichend von Abs. 4 auf Verlangen des Betreibers einer Erzeugungsanlage für erneuerbare Gase auch analog zu Abs. 2 auf Basis der Nominierungen des Bilanzgruppenverantwortlichen bezogen auf Stundenwerte erfolgen, wobei Abweichungen zwischen nominierten und gemessenen Werten über das OBA gemäß § 27 auszugleichen sind. Für den Bilanzgruppenverantwortlichen gilt dann, dass bestätigte nominierte Mengen auch den allokierten Mengen entsprechen.
 (5) Die Allokation gemäß Abs. 1 Z 6 für Endverbraucher mit zugeordnetem, standardisiertem Lastprofil erfolgt als konstantes Tagesband anhand der von den Verteilernetzbetreibern auf Basis der tatsächlich gemessenen Temperatur ermittelten Tagesverbräuche.
 (6) Die Allokation gemäß Abs. 1 Z 6 für Endverbraucher mit Lastprofilzähler, die mit dem Netzbetreiber eine vertragliche Höchstleistung bis zu 300.000 kWh/h je Ausspeise- bzw. Zählpunkt vereinbart haben, erfolgt auf Basis der vom jeweiligen Netzbetreiber übermittelten Messwerte der Entnahme. Ein allenfalls stündliches Profil von Messwerten wird durch die Bilanzierungsstelle so angepasst, dass die bilanzierungsrelevante Allokation grundsätzlich als ein über den relevanten Tag konstantes Tagesband vorliegt. Der MVGM bietet Bilanzgruppenverantwortlichen für Endverbraucher mit Lastprofilzähler, die mit dem Netzbetreiber eine vertragliche Höchstleistung größer 25.000 kWh/h je Ausspeise- bzw. Zählpunkt vereinbart haben, die Möglichkeit über ein geordnetes, transparentes Verfahren zu beantragen, dass die gegenständliche, bilanzierungsrelevante Allokation anstelle eines Tagesbands als stündliches Profil erfolgt. Eine derartige Änderung der Allokationsmethode ist je Endverbraucher einmal jährlich möglich.
 (7) Die Allokation gemäß Abs. 1 Z 6 für Endverbraucher mit Lastprofilzähler, die mit dem Netzbetreiber eine vertragliche Höchstleistung von mehr als 300.000 kWh/h je Ausspeise- bzw. Zählpunkt vereinbart haben, erfolgt auf Basis der vom jeweiligen Netzbetreiber übermittelten Messwerte der Entnahme. Das stündliche Profil der Messwerte stellt die bilanzierungsrelevante Allokation dar.
@@ -302,13 +305,15 @@ hat das Bilanzgruppenmitglied den Bilanzgruppenverantwortlichen zeitgerecht vom 
 (7) Das Prozedere der Verrechnung, Zahlungsabwicklung sowie des Risikomanagements gemäß Abs. 5 ist durch die Bilanzierungsstelle auf Basis ihrer genehmigten Allgemeinen Bedingungen festzulegen. Im Rahmen der Erstellung sind die Marktteilnehmer umfassend zu konsultieren.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40247192","since":"2022-10-01","amended_by":"BGBl. II Nr. 357/2022"} -->
+<!-- {"label":"§ 25","id":"NOR40255687","since":"2023-10-01","amended_by":"BGBl. II Nr. 270/2023"} -->
 
 **Kosten- und Erlösneutralität der Bilanzierungsstelle**
 § 25. (1) Durch die Bilanzierungsumlage gemäß § 24 Abs. 2 Z 3 wird je Marktgebiet sichergestellt, dass der Bilanzierungsstelle durch die Abwicklung des Clearings gemäß § 24 Abs. 2, 3 und 6, die Netzbilanzierung gemäß § 26, sowie den Einsatz und die Vorhaltung von physikalischer Ausgleichsenergie gemäß § 28 keine Gewinne oder Verluste entstehen.
-(2) Alle Kosten und Erlöse aus den Transaktionen gemäß Abs. 1 werden dafür von der Bilanzierungsstelle auf einem Umlagekonto transparent und nachvollziehbar erfasst. Zielsetzung ist, dass der Kontostand des Umlagekontos unter Berücksichtigung einer allfälligen Liquiditätsreserve möglichst ausgeglichen gehalten wird.
-(3) Die Bilanzierungsstelle prüft quartalsweise ob die Festsetzung einer Umlage erforderlich ist und legt diese allenfalls jeweils für ein Quartal als Betrag in Cent/kWh fest. Die Veröffentlichung der Höhe der Umlage hat im Monat vor Beginn der Gültigkeit zu erfolgen. Eine Differenzierung der Höhe der Umlage für allokierte Ausspeisungen an Endverbraucher der Bilanzgruppe gemäß § 21 Abs. 1 Z 6 und für die Summe sämtlicher Allokationskomponenten der Bilanzgruppe gemäß § 21 Abs. 1 Z 1, soweit sie sich auf Ausspeisungen beziehen, ist zulässig.
+(2) Alle Kosten und Erlöse aus den Transaktionen gemäß Abs. 1 werden dafür von der Bilanzierungsstelle auf einem Umlagekonto transparent und nachvollziehbar erfasst. Zielsetzung ist, dass der Kontostand des Umlagekontos unter Berücksichtigung einer allfälligen Liquiditätsreserve möglichst ausgeglichen gehalten wird. Das Umlagekonto wird zumindest auf monatlicher Basis von der Bilanzierungsstelle veröffentlicht. Die Bilanzierungsstelle hat für eine transparente, nachvollziehbare und klare Darstellung der Entwicklung des Umlagekontos je Kalendermonat Sorge zu tragen. Im Fall von Nach- oder Rückverrechnungen muss sichergestellt werden, dass diese über die Entwicklung des Umlagekontos nachvollziehbar dargestellt werden.
+(3) Die Bilanzierungsstelle prüft quartalsweise ob die Festsetzung einer Umlage erforderlich ist und legt diese allenfalls jeweils für ein Quartal als Betrag in Cent/kWh fest. Die Veröffentlichung der Höhe der Umlage hat im Monat vor Beginn der Gültigkeit zu erfolgen. Eine Differenzierung der Höhe der Umlage für allokierte Ausspeisungen an Endverbraucher der Bilanzgruppe gemäß § 21 Abs. 1 Z 6 und für die Summe sämtlicher Allokationskomponenten der Bilanzgruppe gemäß § 21 Abs. 1 Z 1, soweit sie sich auf Ausspeisungen beziehen, ist zulässig. In besonderen Fällen kann die Bilanzierungsstelle die Umlage innerhalb eines Quartals auch vor Beginn des Monats für das Folgemonat bzw. die verbleibenden Monate des Quartals festlegen. Die Gründe für eine Anpassung der Umlage sind der Regulierungsbehörde schriftlich darzulegen.
 (4) Mengenmäßige Grundlage für die Abrechnung der Bilanzierungsumlage gemäß Abs. 1 im Rahmen des Clearings gemäß § 24 ist die Summe sämtlicher Allokationskomponenten der Bilanzgruppe für einen Gastag gemäß § 21 Abs. 1 Z 1, soweit sie sich auf Ausspeisungen beziehen, sowie gemäß § 21 Abs. 1 Z 6.
+(5) Die Bilanzierungsstelle hat der Festlegung der Umlage und der Ermittlung ihrer Höhe ein transparentes Berechnungsmodell zugrunde zu legen. Das Berechnungsmodell sowie dessen Änderungen sind vorab der Regulierungsbörde anzuzeigen. Das Berechnungsmodell und die der Berechnung der Umlage zugrunde gelegten Annahmen sind von der Bilanzierungsstelle zu veröffentlichen. Bei Änderungen der Umlage sind die Berechnung und die der Abschätzung der Umlagehöhe zugrunde liegenden Annahmen transparent darzustellen und vor Festsetzung der Umlage zu veröffentlichen.
+(6) Der Abbau des Umlagekontos erfolgt entweder mittels negativer Umlagen oder einem Verfahren, welches bestmöglich sicherstellt, dass Beträge vom Umlagekonto an die Bilanzgruppenverantwortlichen entsprechend deren aliquotem Beitrag zum Aufbau des Umlagekontos rückgeführt werden. Dieses Verfahren ist der Regulierungsbehörde vorab anzuzeigen. Auszahlungen vom Umlagekonto erfolgen an Bilanzgruppenverantwortliche mit aufrechtem Vertragsverhältnis mit der Bilanzierungsstelle.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40220373","since":"2022-10-01"} -->
@@ -398,17 +403,17 @@ Wenn in der jeweiligen Prioritätsstufe bezogen auf einen vom MVGM als relevant 
 die Netzstabilität gefährden.
 
 ## § 31a
-<!-- {"label":"§ 31a","id":"NOR40247200","since":"2022-10-01","amended_by":"BGBl. II Nr. 357/2022"} -->
+<!-- {"label":"§ 31a","id":"NOR40255688","since":"2023-10-01","amended_by":"BGBl. II Nr. 270/2023"} -->
 
 **Gesonderte Regelungen zur Versorgungssicherheit**
-§ 31a. (1) Sofern für ein Marktgebiet eine Krisenstufe im Sinne des Art. 11 Abs. 1 der Verordnung (EU) 2017/1938 über Maßnahmen zur Gewährleistung der sicheren Gasversorgung und zur Aufhebung der Verordnung (EU) Nr. 994/2010, ABl. Nr. L 280 vom 28.10.2017 S. 1, ausgerufen wurde, gilt
+§ 31a. (1) Sofern für ein Marktgebiet eine Krisenstufe im Sinne des Art. 11 Abs. 1 der Verordnung (EU) 2017/1938 über Maßnahmen zur Gewährleistung der sicheren Gasversorgung und zur Aufhebung der Verordnung (EU) Nr. 994/2010, ABl. Nr. L 280 vom 28.10.2017 S. 1, ausgerufen wurde und der Bedarf an physikalischer Ausgleichsenergie nicht mehr über das in § 28 Abs. 2 Z 1 festgelegte Bilanzierungsinstrument gedeckt werden kann, gilt
 - 1. bei einer positiven Tagesunausgeglichenheit einer Bilanzgruppe der mengendurchschnittsgewichtete Preis aller physikalischen Ausgleichsenergieverkäufe gemäß § 28 Abs. 2 für den jeweiligen Gastag abzüglich einer kleinen Anpassung idH von drei Prozent;
 - 2. bei einer negativen Tagesunausgeglichenheit einer der mengendurchschnittsgewichtete Preis aller physikalischen Ausgleichsenergiekäufe gemäß § 28 Abs. 2 für den jeweiligen Gastag zuzüglich einer kleinen Anpassung idH von drei Prozent.
 (2) Sofern für ein Marktgebiet die Notfallstufe im Sinne des Art. 11 Abs. 1 lit. c der Verordnung (EU) 2017/1938 ausgerufen wurde, hat der MVGM eine Änderung der Mengenanmeldung jener Bilanzgruppen zu erwirken, deren Bilanzgruppenstatus gemäß § 33 Abs. 2 und der mithilfe der Großabnehmerfahrpläne gemäß § 32 Abs. 3 Z 5 absehbaren Entwicklung eine Tagesunausgeglichenheit für den Gastag aufweisen.
 (3) Sofern für ein Marktgebiet die Notfallstufe im Sinne des Art. 11 Abs. 1 lit. c der Verordnung (EU) 2017/1938 ausgerufen wurde, hat der MVGM nach Ausnutzung des Netzpuffers freie Speicherkapazitäten, die für die Beschaffung der strategischen Gasreserve gemäß § 18a GWG 2011 zur Verfügung stehen, zur Netzpufferung heranzuziehen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40244103","since":"2022-10-01","amended_by":"BGBl. II Nr. 179/2022"} -->
+<!-- {"label":"§ 32","id":"NOR40255690","since":"2023-10-01","amended_by":"BGBl. II Nr. 270/2023"} -->
 
 **5. Abschnitt**
 **Informationsbereitstellung und Transparenz**
@@ -437,7 +442,7 @@ die Netzstabilität gefährden.
 (6) Die Datenbereitstellung der Speicherunternehmen beinhaltet insbesondere
 - 1. die Übermittlung der allokierten Ein- bzw. Ausspeichermengen je Bilanzgruppe in Form von Stundenzeitreihen an die Bilanzierungsstelle und den MVGM, soweit § 46 Abs. 5 nichts anderes bestimmt;
 - 2. die Übermittlung der allokierten Ein- bzw. Ausspeichermengen als Summen-Stundenzeitreihe pro Ein- und Ausspeisepunkt der Speicheranlagen, an den MVGM für Speicheranlagen im Verteilergebiet bzw. den Fernleitungsnetzbetreiber für Speicheranlagen im Fernleitungsnetz;
-- 3. die Übermittlung der Informationen über die ein- und ausgespeisten Mengen und die verfügbare Kapazität sowie über das Arbeitsgasvolumen auf täglicher Basis an den MVGM;
+- 3. die Übermittlung der Informationen über die ein- und ausgespeisten Mengen und die verfügbare Kapazität sowie über das Arbeitsgasvolumen je Speicheranlage auf täglicher Basis an den MVGM;
 - 4. die Übermittlung der für die laufende Simulation und Interpretation von Brennwerten gemäß Abs. 10 Z 6 erforderlichen Informationen zu Brennwertmessungen von Ein- und Ausspeisungen von bzw. zu Speicheranlagen in Kooperation mit Verteilernetzbetreibern in erforderlicher Granularität und Taktung an den MVGM.
 (7) Die Datenbereitstellung der Produzenten von Erdgas beinhaltet insbesondere
 - 1. die Übermittlung der allokierten Produktionsmengen je Bilanzgruppe in Form von Stundenzeitreihen an die Bilanzierungsstelle und den MVGM, soweit § 46 Abs. 5 nichts anderes bestimmt;
@@ -456,7 +461,7 @@ die Netzstabilität gefährden.
 - 9. für die Einspeisung erneuerbarer Gase in das Verteilernetz gelten die Vorgaben zur stündlichen Übermittlung von vorläufigen Allokationen gemäß Z 3, zur täglichen Übermittlung von aktualisierten Allokationen gemäß Z 5 und zur monatlichen Übermittlung von abrechnungsrelevanten Allokationen gemäß Z 6 und Z 8 sinngemäß je Einspeisepunkt an Bilanzgruppenverantwortliche, an den MVGM sowie an die Bilanzierungsstelle, soweit § 46 Abs. 5 nichts anderes bestimmt;
 - 10. die Übermittlung aller für die Netzbilanzierung gemäß § 26 relevanten Informationen in erforderlicher Granularität und Taktung an den MVGM die Bilanzierungsstelle und, soweit erforderlich, angrenzende Verteilernetzbetreiber, soweit § 46 Abs. 5 nichts anderes bestimmt;
 - 11. die Übermittlung aller für die laufende Simulation und Interpretation von Brennwerten gemäß Abs. 10 Z 6 erforderlichen Informationen wie insbesondere Brennwertmessungen im jeweiligen Netzbereich eines Verteilernetzbetreibers, Druck- und Durchflusswerten, der geometrischen bzw. hydraulischen Leitungsdaten sowie des Schaltzustandes in erforderlicher Granularität und Taktung an den MVGM;
-(Anm.: Z 12 tritt mit1.1.2024, 6 Uhr, in Kraft)
+(Anm.: Z 12 tritt nie in Kraft und wurde aufgehoben durch Z 9, BGBl. II Nr. 270/2023)
 (10) Die Datenbereitstellung des MVGMs beinhaltet insbesondere
 - 1. die zeitnahe Bekanntgabe von Abrufen physikalischer Ausgleichsenergie gemäß § 28 an die Bilanzierungsstelle;
 - 2. die Bereitstellung einer Liste der registrierten Versorger und Bilanzgruppen sowie deren zugehörigen Bilanzgruppen bzw. Bilanzgruppenverantwortlichen bei Änderungen in der Liste an die Bilanzierungsstelle;
