@@ -33,7 +33,7 @@ language_status: "official"
 
 § 3. (1) Die Gebühren sind entweder feste Gebühren oder Hundertsatzgebühren.
 - (2) 1. Die festen Gebühren sind durch Barzahlung, durch Einzahlung mit Erlagschein, mittels Bankomat- oder Kreditkarte oder durch andere bargeldlose elektronische Zahlungsformen zu entrichten. Die über die Barzahlung und Einzahlung mit Erlagschein hinausgehenden zulässigen Entrichtungsarten sind bei der Behörde, bei der die gebührenpflichtigen Schriften oder Amtshandlungen anfallen, nach Maßgabe der technisch-organisatorischen Voraussetzungen zu bestimmen und entsprechend bekannt zu machen. Die Behörde hat die Höhe der entrichteten oder zu entrichtenden Gebühr im bezughabenden Verwaltungsakt in nachprüfbarer Weise festzuhalten. Im Übrigen gelten § 203 BAO und § 241 Abs. 2 und 3 BAO sinngemäß.
-- 2. Der Rechtsträger der Behörde hat die in einem Kalendervierteljahr gemäß Z 1 entrichteten Gebühren bis zum 15. Tag des auf ein Kalendervierteljahr folgenden Monats an das Finanzamt Österreich abzüglich der im § 14 Tarifpost 6 Abs. 3 lit. a und lit. c, Tarifpost 8 Abs. 6, Tarifpost 9 Abs. 5, Tarifpost 16 Abs. 5, Tarifpost 20 Abs. 6, Tarifpost 21 Abs. 9 und Tarifpost 22 Abs. 7 angeführten Pauschalbeträge abzuführen. Auf dem Zahlungs- oder Überweisungsbeleg sind der Gesamtbetrag der entrichteten Gebühren, der Gesamtbetrag der Pauschalbeträge sowie der abzuführende Nettobetrag anzuführen.
+- 2. Der Rechtsträger der Behörde hat die in einem Kalendervierteljahr gemäß Z 1 entrichteten Gebühren bis zum 15. Tag des auf ein Kalendervierteljahr folgenden Monats an das Finanzamt Österreich abzüglich der im § 14 Tarifpost 6 Abs. 3 lit. a, c und d, Tarifpost 8 Abs. 6, Tarifpost 9 Abs. 5, Tarifpost 16 Abs. 5, Tarifpost 20 Abs. 6, Tarifpost 21 Abs. 9, Tarifpost 22 Abs. 7 und Tarifpost 24 Abs. 6 angeführten Pauschalbeträge abzuführen. Auf dem Zahlungs- oder Überweisungsbeleg sind der Gesamtbetrag der entrichteten Gebühren, der Gesamtbetrag der Pauschalbeträge sowie der abzuführende Nettobetrag anzuführen.
 (3) Die Hundertsatzgebühren sind, sofern in diesem Bundesgesetz nichts anderes bestimmt ist, mit Bescheid festzusetzen.
 (4) Sofern in diesem Bundesgesetz nichts anderes bestimmt ist, hat das Finanzamt Österreich einem Gebührenschuldner, der in seinem Betrieb laufend eine Vielzahl gleichartiger Rechtsgeschäfte abschließt und die Gewähr für die ordnungsgemäße Einhaltung der Gebührenvorschriften bietet, auf Antrag zu bewilligen, dass er die auf diese Rechtsgeschäfte entfallenden Hundertsatzgebühren anstelle der sonst in diesem Bundesgesetz angeordneten Entrichtungsformen selbst berechnet und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der Gebührenschuld zweitfolgenden Monats an das Finanzamt Österreich entrichtet. Personen, die auf Grund der erteilten Bewilligung verpflichtet sind, die Hundertsatzgebühren auf diese Art zu entrichten, haben über diese gebührenpflichtigen Rechtsgeschäfte fortlaufende Aufschreibungen zu führen, welche die für die Gebührenbemessung erforderlichen Angaben enthalten. Innerhalb der Zahlungsfrist ist dem Finanzamt Österreich für den jeweiligen Berechnungs- und Zahlungszeitraum eine Abschrift dieser Aufschreibungen zu übersenden. Die Übersendung der Abschrift gilt als Gebührenanzeige gemäß § 31. Auf den Urkunden ist ein Vermerk anzubringen, der die Bezeichnung des Bewilligungsbescheides und die fortlaufende Nummer der Aufschreibungen enthält. Abweichend davon muss bei elektronischen Urkunden die Bezeichnung des Bewilligungsbescheides und die fortlaufende Nummer der Aufschreibungen in einer Beilage zur elektronischen Urkunde dokumentiert sein. Das Finanzamt Österreich hat jeweils für den Zeitraum eines Kalenderjahres die Hundertsatzgebühren für jedes gebührenpflichtige Rechtsgeschäft, das in den Aufschreibungen abgerechnet wurde, mit Bescheid festzusetzen.
 (4a) Sofern in diesem Bundesgesetz nichts anderes bestimmt ist, sind Rechtsanwälte, Notare und Wirtschaftstreuhänder (Parteienvertreter) befugt, innerhalb der Anzeigefrist des § 31 Abs. 1 die Hundertsatzgebühr für Rechtsgeschäfte als Bevollmächtigte eines Gebührenschuldners oder eines für die Gebühr Haftenden selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des auf den Kalendermonat, in dem die Selbstberechnung erfolgt, zweitfolgenden Monats an das Finanzamt Österreich zu entrichten. Parteienvertreter, die von der Befugnis zur Selbstberechnung Gebrauch machen wollen, haben beim Finanzamt Österreich die Zuteilung einer Steuernummer zu beantragen. Sie haben über die gebührenpflichtigen Rechtsgeschäfte Aufschreibungen zu führen. Diese haben die für die Gebührenberechnung erforderlichen Angaben zu enthalten. Insbesondere sind Angaben zur Art des Rechtsgeschäftes, zu den Gebührenschuldnern oder zu den für die Gebühr Haftenden, zum Zeitpunkt des Entstehens der Gebührenschuld, zur Bemessungsgrundlage und zur Höhe der selbst berechneten Gebühr aufzunehmen. Eine Abschrift dieser Aufschreibungen für die in einem Kalendermonat selbst berechneten Rechtsgeschäfte ist dem Finanzamt Österreich bis zum Fälligkeitstag zu übermitteln; dies gilt als Gebührenanzeige gemäß § 31. Auf den Urkunden ist ein Vermerk über die erfolgte Selbstberechnung anzubringen, der die Steuernummer des Parteienvertreters, die Nummer der Aufschreibungen und die Höhe des berechneten Gebührenbetrages enthält. Abweichend davon muss bei elektronischen Urkunden die erfolgte Selbstberechnung, die Steuernummer des Parteienvertreters, die Nummer der Aufschreibungen und die Höhe des berechneten Gebührenbetrages in einer Beilage zur elektronischen Urkunde dokumentiert sein. Der Parteienvertreter hat die Aufschreibungen und je eine Abschrift (Durchschrift, Gleichschrift) der über die Rechtsgeschäfte ausgefertigten Urkunden sieben Jahre aufzubewahren. Im übrigen ist § 132 BAO anzuwenden. Die selbst berechnete Gebühr ist spätestens am Fälligkeitstag zu entrichten. Im Zweifel ist bei den betreffenden Gebührenschuldnern oder Haftenden eine verhältnismäßige Entrichtung anzunehmen. Ein gemäß § 201 BAO festgesetzter Gebührenbetrag hat den im ersten Satz genannten Fälligkeitstag. Die Parteienvertreter haften für die Entrichtung der selbst berechneten Gebühr. Die Abgabenbehörden sind befugt, Prüfungen hinsichtlich sämtlicher in die Aufschreibungen aufzunehmenden Angaben durchzuführen.
@@ -165,7 +165,8 @@ jedoch nicht mehr als 21,80 Euro je Beilage.
 (3) Von der Beilagengebühr sind befreit
 - 1. Armutszeugnisse;
 - 2. die in- und ausländischen öffentlichen Kreditpapiere, deren Kupons und Talons und die geldvertretenden Papiere;
-- 3. Schriften und Druckwerke, die einem Ansuchen um Verleihung oder Erstreckung der Verleihung der österreichischen Staatsbürgerschaft oder einem Ansuchen um Erteilung oder Neuausstellung eines Aufenthaltstitels beigelegt werden.
+- 3. Schriften und Druckwerke, die einem Ansuchen um Verleihung oder Erstreckung der Verleihung der österreichischen Staatsbürgerschaft oder einem Ansuchen um Erteilung oder Neuausstellung eines Aufenthaltstitels beigelegt werden;
+- 4. Schriften und Druckwerke, die einem Ansuchen um rückwirkende Anerkennung früherer Zeiträume als Teil des Umstellungszeitraumes gemäß der Verordnung (EU) 2018/848 über die ökologische/biologische Produktion und die Kennzeichnung von ökologischen/biologischen Erzeugnissen sowie zur Aufhebung der Verordnung (EG) 834/2007, ABl. Nr. L 150 vom 14.06.2018 S. 1, zuletzt geändert durch die Delegierte Verordnung (EU) 2022/474, ABl. Nr. L 98 S. 1, beigelegt werden.
 Tarifpost
 **6 Eingaben**
 (1) Eingaben von Privatpersonen (natürlichen und juristischen Personen) an Organe der Gebietskörperschaften in Angelegenheiten ihres öffentlich-rechtlichen Wirkungskreises, die die Privatinteressen der Einschreiter betreffen, feste Gebühr ........................................................... 14,30 Euro.
@@ -179,6 +180,7 @@ Tarifpost
 - a) von 120 Euro, bei Kindern unter 6 Jahren von 75 Euro, unterliegen Ansuchen um Erteilung oder Neuausstellung eines Aufenthaltstitels. Der im Inland tätig werdenden Gebietskörperschaft steht je Ansuchen ein Pauschalbetrag von 15 Euro zu;
 - b) von 125,60 Euro unterliegen Ansuchen um Verleihung oder Erstreckung der Verleihung der österreichischen Staatsbürgerschaft; bei Minderjährigen beträgt die Gebühr 68,50 Euro;
 - c) von 61,50 Euro, bei Personen, die bei der Antragstellung das 16. Lebensjahr noch nicht vollendet haben, von 26,30 Euro, unterliegen Ansuchen um Erteilung oder Neuausstellung eines Aufenthaltstitels „Artikel 50 EUV“. Erfolgt das Ansuchen um Erteilung oder Neuausstellung bei einer Behörde eines Landes oder einer Gemeinde, steht dieser Gebietskörperschaft je Ansuchen ein Pauschalbetrag in Höhe von 15 Euro zu. Die Erteilung oder Neuausstellung ist von den Verwaltungsabgaben des Bundes befreit.
+  - d) von 30 Euro je Feldstück unterliegen Ansuchen um rückwirkende Anerkennung früherer Zeiträume als Teil des Umstellungszeitraumes gemäß der Verordnung (EU) 2018/848. Die in dem Verfahren ausgestellten Schriften und vorgenommenen Amtshandlungen sind von den Verwaltungsabgaben des Bundes befreit. Erfolgt die rückwirkende Anerkennung durch eine Behörde eines Landes, steht dieser Gebietskörperschaft je bewilligtes Feldstück ein Pauschalbetrag in Höhe von 6,50 Euro zu.
 (4) Werden Eingaben in mehrfacher Ausfertigung überreicht, so unterliegen die zweite und jede weitere Gleichschrift nur der einfachen Eingabengebühr.
 (5) Der Eingabengebühr unterliegen nicht
 - 1. Eingaben an die Gerichte nach Maßgabe der folgenden Bestimmungen:
@@ -489,6 +491,56 @@ Tarifpost
 (5) Die Ausstellung eines Fahrerqualifizierungsnachweises und die in diesem Verfahren vorgenommenen Amtshandlungen sind von den Verwaltungsabgaben des Bundes befreit.
 (6) Die Behörde darf den Fahrerqualifizierungsnachweis nur nach erfolgter Entrichtung der Gebühr aushändigen.
 (7) Erfolgt die Ausstellung eines Fahrerqualifizierungsnachweises durch eine Behörde eines Landes, steht dieser Gebietskörperschaft je Nachweis ein Pauschalbetrag von 20 Euro zu.
+Tarifpost
+**23 Ausnahmebewilligung zum zeitlich unbeschränkten Parken in Kurzparkzonen**
+(1) Antrag auf Erteilung einer Ausnahmebewilligung zum zeitlich unbeschränkten Parken in Kurzparkzonen gemäß § 45 Abs. 2 oder 4 der Straßenverkehrsordnung 1960 (StVO. 1960), BGBl. Nr. 159/1960, 14,30 Euro.
+(2) Die Gebührenschuld für Anträge gemäß Abs. 1 entsteht mit der Einbringung des Antrages.
+(3) Gebührenschuldner ist derjenige, in dessen Interesse der Antrag gestellt wird.
+(4) Anträge gemäß Abs. 1 sind von der Gebührenpflicht des § 14 Tarifpost 6 befreit.
+(5) Wird der Antrag auf elektronischem Weg unter Inanspruchnahme der Funktion Elektronischer Identitätsnachweis (EID) gemäß den §§ 4 ff EGovernment-Gesetz (EGovG), BGBl. I Nr. 10/2004, gestellt, ermäßigt sich die Antragsgebühr gemäß Abs. 1 auf 8,60 Euro.
+(6) Liegt dem Verfahren kein schriftlicher Antrag zu Grunde, ist das Entrichten der für die Erteilung einer Ausnahmebewilligung anfallenden Gemeindeabgaben an die Behörde als Antrag zu werten.
+(7) Von der Gebührenpflicht befreit sind Anträge auf Erteilung einer Ausnahmebewilligung zum zeitlich unbeschränkten Parken in Kurzparkzonen
+- 1. gemäß § 45 Abs. 2 StVO. 1960, die binnen 3 Monaten ab Einbringung zurückgezogen werden, und
+- 2. gemäß § 45 Abs. 4 StVO. 1960, die binnen 4 Wochen ab Einbringung zurückgezogen werden.
+Tarifpost
+**24 Verfahren nach dem Sprengmittelgesetz 2010**
+(1) Erledigungsgebühr
+- 1. Allgemeine Herstellungsbefugnis gemäß den §§ 13 bis 15 des Sprengmittelgesetzes 2010 (SprG), BGBl. I Nr. 121/2009 245 Euro
+- 2. Bewilligung der Bestellung des Verantwortlichen für die Herstellung sowie des Stellvertreters gemäß § 16 Abs. 2 SprG 35 Euro
+- 3. Erzeugungsgenehmigung gemäß § 13 Abs. 3 in Verbindung mit § 17 SprG 45 Euro
+- 4. Handelsbefugnis gemäß den §§ 19 und 20 SprG 140 Euro
+- 5. Bewilligung der Bestellung des Verantwortlichen für den Handel gemäß § 21 Abs. 2 SprG 35 Euro
+- 6. Sprengmittelschein gemäß § 22 in Verbindung mit § 24 oder § 25 SprG 40 Euro
+- 7. Schießmittelschein gemäß § 23 in Verbindung mit § 24 oder § 25 SprG 40 Euro
+- 8. Bewilligung der Bestellung des Beauftragten für Schieß- und Sprengmittel gemäß § 26 Abs. 4 SprG 40 Euro
+- 9. Bewilligung der Verbringung, Ein- und Durchfuhr von Schieß- und Sprengmitteln gemäß den §§ 29 bis 32 SprG 35 Euro
+- 10. Genehmigung eines Lagers sowie Änderung eines bestehenden Lagers gemäß § 34 in Verbindung mit § 35 SprG 110 Euro
+- 11. Bewilligung der Herstellung von Sprengstoffen in Mischladegeräten gemäß § 36 SprG 260 Euro
+(2) Die Gebührenschuld für Erledigungen gemäß Abs. 1 entsteht mit deren Hinausgabe.
+(3) Gebührenschuldner ist derjenige, für den oder in dessen Interesse die Erledigung ausgestellt wird.
+(4) Die Anträge auf Ausstellung der in Abs. 1 aufgezählten Schriften sind von der Gebührenpflicht des § 14 Tarifpost 6 befreit. Schriften gemäß Abs. 1 sind von der Gebührenpflicht des § 14 Tarifposten 2 und 14 befreit. Protokolle (Niederschriften), die in den Verfahren zur Ausstellung der Schriften gemäß Abs. 1 errichtet werden, sind von der Gebührenpflicht des § 14 Tarifpost 7 befreit.
+(5) Die Ausstellung der in Abs. 1 angeführten Schriften und die in diesen Verfahren vorgenommenen Amtshandlungen sind von den Verwaltungsabgaben des Bundes befreit.
+(6) Erfolgt die Ausstellung einer Schrift gemäß Abs. 1 durch eine Behörde eines Landes oder einer Gemeinde, steht dieser Gebietskörperschaft ein Pauschalbetrag zu. Dieser beträgt in den Fällen
+- 1. des Abs. 1 Z 7 je Sprengmittelschein 20 Euro,
+- 2. des Abs. 1 Z 8 je Schießmittelschein 20 Euro,
+- 3. des Abs. 1 Z 9 je Bewilligung 20 Euro.
+Tarifpost
+**25 Verfahren zur Erteilung von Genehmigungen oder Bescheinigungen im Zusammenhang mit Exemplaren wildlebender Tier- und Pflanzenarten**
+(1) Antragsgebühr
+- 1. Antrag auf Erteilung von Genehmigungen oder Bescheinigungen nach der Verordnung (EG) Nr. 338/97, für
+  - a) lebende Tiere des Anhangs A (Säugetiere und Vögel) 45 Euro
+  - b) sonstige lebende Tiere und lebende Pflanzen des Anhangs A 15 Euro
+  - c) lebende Tiere und lebende Pflanzen des Anhangs B oder C 15 Euro
+  - d) tote Tiere und tote Pflanzen des Anhangs A, ihre Teile oder aus ihnen gewonnene Erzeugnisse, inklusive Jagdtrophäen und Antiquitäten 45 Euro
+  - e) Exemplare des Anhangs B für Jagdtrophäen und Antiquitäten 45 Euro
+  - f) tote Tiere und tote Pflanzen des Anhangs B oder C, ihre Teile oder aus ihnen gewonnene Erzeugnisse 10 Euro
+- 2. Antrag auf Erteilung von Wanderausstellungsbescheinigungen, Reisebescheinigungen, Musterkollektionsbescheinigungen oder Musikinstrumentenbescheinigungen für Tiere und Pflanzen des Anhangs A, B oder C, ihre Teile oder aus ihnen gewonnene Erzeugnisse nach der Verordnung (EG) Nr. 338/97 45 Euro
+(2) Wurde bereits eine Genehmigung oder Bescheinigung erteilt und wird wegen eines Verlustes oder Diebstahls deren erneute Ausstellung beantragt, erhöht sich die in der entsprechenden Ziffer des Abs. 1 festgelegte Gebühr um 10 vH.
+(3) Die Antragsgebühr für beantragte Genehmigungen oder Bescheinigungen nach Abs. 1 ist je beantragter Art zu entrichten.
+(4) Die im Bundesministerium für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie registrierten wissenschaftlichen Einrichtungen sind von der Verpflichtung zur Gebührenentrichtung befreit.
+(5) Die Gebührenschuld für Anträge gemäß Abs. 1 entsteht mit der Einbringung des Antrages.
+(6) Gebührenschuldner ist derjenige, in dessen Interesse die Eingabe eingebracht wird.
+(7) Die Ausstellung der in Abs. 1 beantragten Schriften und die in diesen Verfahren vorgenommenen Amtshandlungen sind von den Verwaltungsabgaben des Bundes befreit.
 
 ## § 14a
 <!-- {"label":"§ 14a","id":"NOR40178484","since":"2015-12-29","amended_by":"BGBl. I Nr. 163/2015"} -->
