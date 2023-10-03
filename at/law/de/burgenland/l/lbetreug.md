@@ -43,13 +43,13 @@ Schutzbedürftig sind:
 - 3. eine Grundversorgungsleistung im Burgenland beantragen, ohne dass die in der Grundversorgungsvereinbarung durch die zuständige Bundesstelle vorgesehene Zuweisung vorgenommen oder abgewartet wurde; ausgenommen davon sind Personen, die unter die VertriebenenVO fallen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40007094","since":"2006-09-01"} -->
+<!-- {"label":"§ 3","id":"LBG40025828","since":"2023-10-03","amended_by":"LGBl. Nr. 61/2023"} -->
 
 **§ 3**
 **Anspruch**
 (1) Die Antragsteller haben im Rahmen ihrer Mitwirkungspflicht die Hilfsbedürftigkeit der Behörde glaubhaft zu machen.
 Krankenhilfe ist zu gewähren, wenn keine Pflichtversicherung besteht und keine Mitversicherung möglich ist.
-Bestehendes verwertbares Vermögen, Nachzahlungen von Familienbeihilfeleistungen und Leistungen des Staates aus anderen Titeln, wie beispielsweise Arbeitslosenunterstützung, Karenzgeld, Pflegegeld und Mietzinszuschüsse sind auf die Leistungen der Grundversorgung anzurechnen.
+Bestehendes verwertbares Vermögen und Leistungen des Staates aus anderen Titeln, wie beispielsweise Arbeitslosenunterstützung, Kinderbetreuungsgeld, Pflegegeld und Mietzinszuschüsse sind auf die Leistungen der Grundversorgung anzurechnen.
 (2) Leistungen der Grundversorgung nach diesem Gesetz sind hilfs- und schutzbedürftigen Fremden zu gewähren, die ihren Hauptwohnsitz oder mangels eines solchen ihren Aufenthalt im Burgenland haben.
 (3) Die Grundversorgung ist nur Personen zu gewähren, deren regelmäßige Anwesenheit an der bekannten Aufenthaltsadresse glaubhaft gegeben ist oder welche die Änderung der Aufenthaltsadresse bekannt geben.
 (4) Bei der Versorgung der in die Betreuung nach diesem Gesetz aufgenommenen Fremden und der Schaffung und Erhaltung der nötigen Infrastruktur kann das Land Burgenland humanitäre, kirchliche oder private Einrichtungen oder Institutionen der freien Wohlfahrtspflege zur Mitarbeit heranziehen.
@@ -57,7 +57,7 @@ Diese werden für das Land tätig und haben diesem über Aufforderung oder bei N
 (5) Eine Haftungserklärung ist gemäß § 2 Abs.1 Z 15 NAG grundsätzlich nach ihrem Inhalt zu beurteilen und für die Begünstigten fünf Jahre durchsetzbar.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40017530","since":"2015-12-05","amended_by":"LGBl. Nr. 56/2015"} -->
+<!-- {"label":"§ 4","id":"LBG40025829","since":"2023-10-03","amended_by":"LGBl. Nr. 61/2023"} -->
 
 **§ 4**
 **Grundversorgung**
@@ -76,13 +76,13 @@ Diese werden für das Land tätig und haben diesem über Aufforderung oder bei N
 - 12. Gewährung von Sach- oder Geldleistungen zur Erlangung der notwendigen Bekleidung;
 - 13. Kostenübernahme eines ortsüblichen Begräbnisses oder eines Rückführungsbetrages in derselben Höhe;
 - 14. Gewährung von Rückkehrberatung, von Reisekosten sowie einer einmaligen Überbrückungshilfe bei freiwilliger Rückkehr in das Herkunftsland in besonderen Fällen;
-- 15. darüber hinaus können zur Vermeidung von sozialer Härte im Einzelfall weitere Unterstützungen gewährt werden, wenn diese der Integration dienen.
+- 15. darüber hinaus können zur Vermeidung von sozialer Härte im Einzelfall weitere Unterstützungen gewährt werden, wenn diese der Integration dienen;
 - 16. Gewährung von Leistungen für besonders schutzbedürftige Personen im Sinne des § 7 Abs. 4. Das sind die bei Aufnahme und Aufenthalt erforderlichen Leistungen der medizinischen und psychologischen Behandlung.
 (2) Die Grundversorgung kann, wenn damit die Bedürfnisse von Fremden ausreichend befriedigt werden, auch in Teilleistungen gewährt werden.
 (3) Fremde gemäß § 2 Abs. 1 haben ihre Einkommens- und Vermögensverhältnisse vor Gewährung von Leistungen gemäß Abs. 1 bekannt zu geben oder jede Änderung der Einkommens- und Vermögensverhältnisse, auf Grund welcher Art und Ausmaß der Hilfe neu zu bestimmen oder die Hilfe einzustellen wäre, unverzüglich anzuzeigen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40015673","since":"2014-01-01","amended_by":"LGBl. Nr. 79/2013"} -->
+<!-- {"label":"§ 5","id":"LBG40025830","since":"2023-10-03","amended_by":"LGBl. Nr. 61/2023"} -->
 
 **§ 5**
 **Kostenersatz, Mitwirkungspflicht**
@@ -95,11 +95,11 @@ Diese werden für das Land tätig und haben diesem über Aufforderung oder bei N
 - 4. einen weiteren Asylantrag innerhalb von sechs Monaten nach rechtskräftigem Abschluss ihres früheren Asylverfahrens eingebracht haben;
 - 5. mehr als drei Tage nicht in dem von der Grundversorgungsstelle zugewiesenen Quartier aufhältig sind oder sich dort nicht regelmäßig aufhalten.
 (4) Fremde, die das im Rahmen der Grundversorgung von der Grundversorgungsstelle zugewiesene Quartier ohne Angabe von Gründen verlassen und danach bei einer anderen Grundversorgung um Wiederaufnahme in die Grundversorgung ansuchen, sind an die ursprüngliche Grundversorgungsstelle zu verweisen. Diese hat die angegebenen Gründe für das Verlassen der Unterkunft und die angebliche neuerliche Hilfsbedürftigkeit zu prüfen. Ein Anspruch auf Wiederaufnahme in ein bestimmtes Quartier besteht nicht. Bei der Beurteilung der Hilfsbedürftigkeit ist die Dauer der Abwesenheit besonders zu berücksichtigen, wobei bei einer Abwesenheitsdauer von mehr als einer Woche grundsätzlich von nicht gegebener Hilfsbedürftigkeit auszugehen ist. Die Abmeldung aus der Grundversorgung erfolgt spätestens nach drei Tagen.
-Diese Regelung ist sinngemäß auch bei einem Ansuchen um Wiederaufnahme in die Grundversorgung bei der ursprünglich zuständigen Grundversorgungsstelle anzuwenden.
-Wird ein angebotenes Quartier trotz Belehrung über die Folgen und einmaliger Wiederholung des Anbotes dasselbe Quartier betreffend abgelehnt, ist grundsätzlich von keinem Quartierbedarf - auch nicht in einem anderen Bundesland - auszugehen. Ein diesbezüglicher Vermerk ist im Betreuungsinformationssystem anzubringen.
+(4a) Diese Regelung ist sinngemäß auch bei einem Ansuchen um Wiederaufnahme in die Grundversorgung bei der ursprünglich zuständigen Grundversorgungsstelle anzuwenden.
+(4b) Wird ein angebotenes Quartier trotz Belehrung über die Folgen und einmaliger Wiederholung des Anbotes dasselbe Quartier betreffend abgelehnt, ist grundsätzlich von keinem Quartierbedarf - auch nicht in einem anderen Bundesland - auszugehen. Ein diesbezüglicher Vermerk ist im Betreuungsinformationssystem anzubringen.
 (5) Durch die Einschränkung oder Einstellung der Leistungen darf die medizinische Notversorgung der Fremden nicht gefährdet werden.
-(6) Sämtliche Einkünfte, wie auch der Bezug von Familienbeihilfe und Kinderbetreuungsgeld sind entsprechend zu berücksichtigen.
-Fremden, die zu Einkünften oder Vermögen gelangen, können Kostenersätze vorgeschrieben werden.
+(6) Sämtliche Einkünfte, wie auch der Bezug von Kinderbetreuungsgeld sind entsprechend zu berücksichtigen; davon ausgenommen ist der Bezug von Familienbeihilfe.
+(7) Fremden, die zu Einkünften oder Vermögen gelangen, können Kostenersätze vorgeschrieben werden.
 
 ## § 6
 <!-- {"label":"§ 6","id":"LBG40007097","since":"2006-09-01"} -->
@@ -113,12 +113,12 @@ Fremden, die zu Einkünften oder Vermögen gelangen, können Kostenersätze vorg
 (3) Für solche Hilfstätigkeiten, mit Ausnahme des persönlichen Wohnbereiches, ist eine angemessene Entschädigung unter Berücksichtigung der Leistungen der Grundversorgung zu gewähren.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40017531","since":"2015-12-05","amended_by":"LGBl. Nr. 56/2015"} -->
+<!-- {"label":"§ 7","id":"LBG40025831","since":"2023-10-03","amended_by":"LGBl. Nr. 61/2023"} -->
 
 **§ 7**
 **Sonderbestimmungen für unbegleitete minderjährige Fremde**
 (1) Unbegleitete minderjährige Fremde werden zur Erstabklärung und Stabilisierung durch Maßnahmen, die der psychischen Festigung und dem Schaffen einer Vertrauensbasis dienen sollen, unterstützt. Im Bedarfsfall ist darüber hinaus sozialpädagogische und psychologische Unterstützung zu gewähren. Die Unterbringung hat in einer Wohngruppe, einem Wohnheim, in einer sonstigen geeigneten organisierten Unterkunft, in betreutem Wohnen oder in individueller Unterbringung zu erfolgen.
-(2) Für unbegleitete minderjährige Fremde mit besonders hohem Betreuungsbedarf sind erforderlichenfalls Wohngruppen, für nicht selbstversorgungsfähige unbegleitete minderjährige Fremde Wohnheime einzurichten. Betreutes Wohnen kann für Betreute, die in der Lage sind, sich unter Anleitung selbst zu versorgen, eingerichtet werden. Für die Errichtung und den Betrieb derartiger Einrichtungen gilt der 5. Abschnitt des Burgenländischen Kinder- und Jugendhilfegesetz 2013 sinngemäß.
+(2) Für unbegleitete minderjährige Fremde mit besonders hohem Betreuungsbedarf sind erforderlichenfalls Wohngruppen, für nicht selbstversorgungsfähige unbegleitete minderjährige Fremde Wohnheime einzurichten. Betreutes Wohnen kann für Betreute, die in der Lage sind, sich unter Anleitung selbst zu versorgen, eingerichtet werden. Für die Errichtung und den Betrieb derartiger Einrichtungen gilt der 5. Abschnitt des Burgenländischen Kinder- und Jugendhilfegesetz sinngemäß.
 (3) Darüber hinaus umfasst die Betreuung unbegleiteter minderjähriger Fremder
 - 1. eine an deren Bedürfnisse angepasste Tagesstrukturierung (Bildung, Freizeit, Sport, Gruppen- und Einzelaktivitäten, Arbeit im Haushalt);
 - 2. die Bearbeitung von Fragen zu Alter, Identität, Herkunft und Aufenthalt der Familienangehörigen;
@@ -136,12 +136,13 @@ Fremden, die zu Einkünften oder Vermögen gelangen, können Kostenersätze vorg
 (2) Im Falle einer Massenfluchtbewegung kann die nach § 4 vorgesehene Grundversorgung dieser Fremden beschränkt werden. Die Befriedigung der Grundbedürfnisse darf nicht gefährdet sein. Auf Artikel 8 EMRK ist Bedacht zu nehmen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40007100","since":"2006-09-01"} -->
+<!-- {"label":"§ 9","id":"LBG40025832","since":"2023-10-03","amended_by":"LGBl. Nr. 61/2023"} -->
 
 **§ 9**
 **Kostenhöchstsätze - Kostenaufteilung - Kostentragung bei Asylwerberinnen und Asylwerbern**
-Die Kostenhöchstsätze, die Kostenaufteilung und die Kostentragung für die Erfüllung der Aufgaben nach § 4 Abs. 1 Z 1-14 und § 5 Abs. 2, sowie §§ 7 und 8 richten sich nach der Grundversorgungsvereinbarung gemäß Art. 15a B-VG, wobei im Einzelfall die dort vorgesehenen Höchstsätze überschritten werden können.
-Die Kosten, welche über die Grundversorgungsvereinbarung gemäß Art. 15a B-VG hinausgehen, werden zur Gänze vom Land getragen.
+(1) Die Kostenhöchstsätze, die Kostenaufteilung und die Kostentragung für die Erfüllung der Aufgaben nach § 4 Abs. 1 Z 1 bis 14 und § 5 Abs. 2 sowie §§ 7 und 8 richten sich nach der Grundversorgungsvereinbarung gemäß Art. 15a B-VG, LGBl. Nr. 63/2004, in der Fassung LGBl. Nr. 94/2022, wobei im Einzelfall die dort vorgesehenen Höchstsätze überschritten werden können. Die Kosten, welche über die Grundversorgungsvereinbarung gemäß Art. 15a B-VG hinausgehen, werden zur Gänze vom Land getragen.
+(2) Die Landesregierung kann durch Verordnung Kostenhöchstsätze für Leistungen der Grundversorgung festlegen.
+(3) Hilfs- und schutzbedürftigen Fremden, die ein Einkommen aus einer Erwerbstätigkeit erzielen, ist für die damit verbundenen Aufwendungen ein Freibetrag einzuräumen, dessen Höhe durch Verordnung der Landesregierung festgelegt werden kann.
 
 ## § 10
 <!-- {"label":"§ 10","id":"LBG40020065","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
@@ -176,19 +177,19 @@ Die Kosten, welche über die Grundversorgungsvereinbarung gemäß Art. 15a B-VG 
 (2) Eine unentgeltliche Rechtsberatung und Rechtsvertretung kann, soweit sie gesetzlich vorgesehen ist, von Fremden bei Organisationen in Anspruch genommen werden, die einen Betreuungsvertrag mit dem Land Burgenland abgeschlossen haben.“
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40017533","since":"2015-12-05","amended_by":"LGBl. Nr. 56/2015"} -->
+<!-- {"label":"§ 12","id":"LBG40025833","since":"2023-10-03","amended_by":"LGBl. Nr. 61/2023"} -->
 
 **§ 12**
 **Verweise und Umsetzungshinweise**
-(1) Verweise in diesem Gesetz auf Bundesgesetze beziehen sich auf folgende Fassungen:
-- 1. Grundversorgungsgesetz - Bund 2005 (GVG-B 2005), BGBl. Nr. 405/1991, in der Fassung des Gesetzes BGBl. I Nr. 70/2015;
-- 2. Asylgesetz 2005 (AsylG 2005), BGBl. I Nr. 100/2005, in der Fassung des Gesetzes BGBl. I Nr. 70/2015;
-- 3. Fremdenpolizeigesetz 2005 (FPG), BGBl. I Nr. 100/2005, in der Fassung des Gesetzes BGBl. I Nr. 121/2015;
-- 4. Sicherheitspolizeigesetz (SPG), BGBl. Nr. 566/1991, zuletzt geändert durch BGBl. Nr. 97/2014;
-- 5. Niederlassungs- und Aufenthaltsgesetz (NAG), BGBl. I Nr. 100/2005, in der Fassung des Gesetzes BGBl. I Nr. 122/2015;
-- 6. Allgemeines Sozialversicherungsgesetz - (ASVG), BGBl. Nr. 189/1955, in der Fassung des Gesetzes BGBl. I Nr. 118/2015.
-(2) Verweise in diesem Gesetz auf internationales Recht sind als Verweise auf folgende Fassungen zu verstehen:
-- 1. Konvention zum Schutze der Menschenrechte und Grundfreiheiten (EMRK), BGBl. Nr. 210/1958, in der Fassung des Staatsvertrages BGBl. III Nr. 47/2010.
+(1) Verweise in diesem Gesetz auf bundesrechtliche Vorschriften beziehen sich auf folgende Fassungen:
+- 1. Grundversorgungsgesetz - Bund 2005 - GVG-B 2005, BGBl. Nr. 405/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2019;
+- 2. Asylgesetz 2005 - AsylG 2005, BGBl. I Nr. 100/2005, in der Fassung des Bundesgesetzes BGBl. I Nr. 221/2022;
+- 3. Fremdenpolizeigesetz 2005 - FPG, BGBl. I Nr. 100/2005, in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2022 und der Kundmachung BGBl. I Nr. 202/2022;
+- 4. Sicherheitspolizeigesetz - SPG, BGBl. Nr. 566/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 147/2022;
+- 5. Niederlassungs- und Aufenthaltsgesetz - NAG, BGBl. I Nr. 100/2005, in der Fassung des Bundesgesetzes BGBl. I Nr. 221/2022;
+- 6. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2023;
+- 7. Vertriebenen-Verordnung - VertriebenenVO, BGBl. II Nr. 92/2022, in der Fassung der Verordnung BGBl. II Nr. 27/2023.
+(2) Verweise in diesem Gesetz auf die Konvention zum Schutze der Menschenrechte und Grundfreiheiten, BGBl. Nr. 210/1958, sind als Verweis auf die Fassung des Staatsvertrages BGBl. III Nr. 68/2021 - EMRK zu verstehen.
 (3) Durch dieses Gesetz werden folgende Richtlinien der Europäischen Union umgesetzt:
 - 1. Richtlinie 2001/55/EG über die Mindestnormen für die Gewährung vorübergehenden Schutzes im Falle eines Massenzustroms von Vertriebenen und Maßnahmen zur Förderung einer ausgewogenen Verteilung der Belastungen, die mit der Aufnahme dieser Personen und den Folgen dieser Aufnahme verbunden sind, auf die Mitgliedstaaten, ABl. Nr. L 212 vom 07.08.2001 S. 12;
 - 2. Richtlinie 2003/109/EG betreffend die Rechtsstellung der langfristig aufenthaltsberechtigten Drittstaatsangehörigen, ABl. Nr. L 016 vom 23.01.2004 S. 44;
@@ -197,7 +198,7 @@ Die Kosten, welche über die Grundversorgungsvereinbarung gemäß Art. 15a B-VG 
 - 5. Richtlinie 2013/33/EU zur Festlegung von Normen für die Aufnahme von Personen, die internationalen Schutz beantragen, ABl. Nr. L 180 vom 29.06.2013, S. 96.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40020066","since":"2018-05-25","amended_by":"LGBl. Nr. 40/2018"} -->
+<!-- {"label":"§ 13","id":"LBG40025834","since":"2023-10-03","amended_by":"LGBl. Nr. 61/2023"} -->
 
 **§ 13**
 **Inkrafttreten**
@@ -207,3 +208,6 @@ Die Kosten, welche über die Grundversorgungsvereinbarung gemäß Art. 15a B-VG 
 - 2. § 5 Abs. 3, § 10 Abs. 4 und § 11 Abs. 1 mit 1. Jänner 2014; gleichzeitig entfällt § 11 Abs. 5.
 (3) § 2 Abs. 1 und 5, § 4 Abs. 1, § 7 Abs. 2 und 4, § 8 Abs. 1, § 11 Abs. 4, §§ 11a und 12 in der Fassung des Gesetzes LGBl. Nr. 56/2015 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 (4) Die Überschrift des § 10 und § 10 Abs. 1 bis 3 in der Fassung des Gesetzes LGBl. Nr. 40/2018 treten mit 25. Mai 2018 in Kraft.
+(5) In der Fassung des Gesetzes LGBl. Nr. 61/2023 treten in Kraft:
+- 1. § 2 Abs. 1 und 5 mit 1. März 2022;
+- 2. § 3 Abs. 1, § 4 Abs. 1, § 5 Abs. 4, 4a, 4b, 6 und 7, § 7 Abs. 2, § 9 sowie § 12 Abs. 1 und 2 mit dem der Kundmachung folgenden Tag.
