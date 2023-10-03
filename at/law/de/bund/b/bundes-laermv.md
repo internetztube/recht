@@ -41,15 +41,15 @@ language_status: "official"
 - 8. „Schwellenwertlinie“ die Darstellung des jeweiligen Schwellenwertes in Strategischen (Teil-) Umgebungslärmkarten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40076925","since":"2006-04-06"} -->
+<!-- {"label":"§ 3","id":"NOR40256019","since":"2023-10-03","amended_by":"BGBl. II Nr. 294/2023"} -->
 
 **Methoden zur Bestimmung der Lärmindizes**
-§ 3. (1) Der Lden (Tag-Abend-Nacht-Lärmindex) in Dezibel (dB) ist mit folgender Gleichung
-/Dokumente/Bundesnormen/NOR40076925/hauptdokument.img1is.png
+§ 3. (1) Der Lden (Tag-Abend-Nacht-Lärmindex) in Dezibel (dB) ist gemäß Anhang I der Richtlinie 2002/49/EG über die Bewertung und Bekämpfung von Umgebungslärm, ABl. Nr. L 189 vom 18.07.2002 S. 12, mit folgender Gleichung
+/Dokumente/Bundesnormen/NOR40256019/hauptdokument.img1is.png
 definiert, wobei gilt
-- 1. Lday (Taglärmindex) ist der A-bewertete äquivalente Dauerschallpegel gemäß ISO 1996-2: 1987, wobei der Beurteilungszeitraum ein Jahr beträgt und die Bestimmungen jeweils am Tag erfolgen;
-- 2. Levening (Abendlärmindex) ist der A-bewertete äquivalente Dauerschallpegel gemäß ISO 1996-2: 1987, wobei der Beurteilungszeitraum ein Jahr beträgt und die Bestimmungen jeweils am Abend erfolgen;
-- 3. Lnight (Nachtlärmindex) ist der A-bewertete äquivalente Dauerschallpegel gemäß ISO 1996-2: 1987, wobei der Beurteilungszeitraum ein Jahr beträgt und die Bestimmungen jeweils in der Nacht erfolgen.
+- 1. Lday (Taglärmindex) ist der A-bewertete äquivalente Dauerschallpegel, wobei der Beurteilungszeitraum ein Jahr beträgt und die Bestimmungen jeweils am Tag erfolgen;
+- 2. Levening (Abendlärmindex) ist der A-bewertete äquivalente Dauerschallpegel, wobei der Beurteilungszeitraum ein Jahr beträgt und die Bestimmungen jeweils am Abend erfolgen;
+- 3. Lnight (Nachtlärmindex) ist der A-bewertete äquivalente Dauerschallpegel, wobei der Beurteilungszeitraum ein Jahr beträgt und die Bestimmungen jeweils in der Nacht erfolgen.
 (2) Für die Berechnung der Lärmindizes gemäß Abs. 1 gelten folgende Zeiträume:
 - 1. Tag: 06:00 – 19:00 Uhr,
 - 2. Abend: 19:00 – 22:00 Uhr und
@@ -57,17 +57,17 @@ definiert, wobei gilt
 (3) Als ein Jahr ist das für die Umgebungslärmemission ausschlaggebende und die Schallausbreitung durchschnittliche Kalenderjahr anzusehen. Die zugrunde gelegten Daten sollen nicht älter als drei Jahre sein.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40215407","since":"2019-06-27","amended_by":"BGBl. II Nr. 169/2019"} -->
+<!-- {"label":"§ 4","id":"NOR40256020","since":"2023-10-03","amended_by":"BGBl. II Nr. 294/2023"} -->
 
 **2. Abschnitt**
 **Strategische (Teil-)Umgebungslärmkarten**
 **Bewertungsmethoden für Lärmindizes**
 § 4. (1) Die Lärmindizes für Lden und Lnight für die in den Geltungsbereich des § 2 Bundes-LärmG fallenden Lärmquellen sind getrennt zu ermitteln.
-(2) Die Werte für Lden sowie Lnight werden mit den in Anhang II der Richtlinie 2002/49/EG über die Bewertung und Bekämpfung von Umgebungslärm, ABl. Nr. L 189 vom 18. 07. 2002 S. 12, zuletzt geändert durch die Richtlinie (EU) 2015/996, ABl. Nr. L 168 vom 01.07.2015 S. 1, in der Fassung der Berichtigung ABl. Nr. L 5 vom 10.01.2018 S.35, beschriebenen Methoden bestimmt. Dabei sind folgende Regelwerke heranzuziehen:
-- 1. Schallemissionen durch Straßenverkehr: RVS 04.02.11, Berechnung von Schallemissionen und Lärmschutz, ausgegeben am 1. Februar 2019: Kapitel 2 (Begriffsbestimmungen), 3 (Allgemeines), 4 (Ermittlung des Schallleistungspegels), 5 (Schallpegelmessungen);
-- 2. Schallemissionen durch Eisenbahnverkehr: RVE 04.01.02, Berechnung von Schienenverkehrslärmemissionen, ausgegeben am 1. Februar 2019: Kapitel 2 (Begriffsbestimmungen), 3 (Ersatzschallquellen), 4 (Schallleistungspegel), 5 (Fahrzeugklassen), 7 (Sonstige eisenbahnbezogene Schallquellen), 9.1 Anhang 1 (Datenbank für Eisenbahnquellen), 9.2 Anhang 2 (Zusätzliche mögliche Terminologie zur Beschreibung von Fahrzeugen, Gleisen und Oberbau gemäß Richtlinie (EU) 2015/996 zur Festlegung gemeinsamer Lärmbewertungsmethoden gemäß der Richtlinie 2002/49/EG, ABl. Nr. L 168 vom 01.07.2015 S. 1, in der Fassung der Berichtigung ABl. Nr. L 5 vom 10.01.2018 S. 35);
-- 3. Umgebungslärm durch zivilen Flugverkehr: Lärmbewertungsmethoden für den Bereich Fluglärm entsprechend Kapitel 2.6 bis 2.8 der Richtlinie (EU) 2015/996, ausgegeben vom Bundesministerium für Verkehr, Innovation und Technologie am 1. Februar 2019;
-- 4. Schallemissionen durch Aktivitäten auf Geländen für industrielle Tätigkeiten: Die Modellierung der Schallquellen hat entsprechend Kapitel 2.4 der Richtlinie (EU) 2015/996 zu erfolgen. Dabei sind die realen Schallquellen mittels adäquater Schallquellen zu modellieren, die durch eine oder mehrere Punktquellen dargestellt werden, so dass die Gesamtschallleistung der realen Quelle der Summe der den einzelnen Punktquellen zugeordneten Schallleistungen entspricht. Dies hat nach den allgemeinen Regeln der Technik zu erfolgen. Dabei sind für Berechnungen der Schallausbreitung für einzelne oder für Gruppen von Quellen auf Geländen für industrielle Tätigkeiten folgende Eingangsdaten zu berücksichtigen:
+(2) Die Werte für Lden sowie Lnight werden mit den in Anhang II der Richtlinie 2002/49/EG über die Bewertung und Bekämpfung von Umgebungslärm, ABl. Nr. L 189 vom 18.07.2002 S. 12, zuletzt geändert durch die Richtlinie (EU) 2021/1226, ABl. Nr. L 269 vom 28.07.2021 S. 65, beschriebenen Methoden bestimmt. Dabei sind folgende Regelwerke heranzuziehen:
+- 1. Schallemissionen durch Straßenverkehr: RVS 04.02.11, Umweltschutz, Lärm und Luftschadstoffe, Berechnung von Schallemissionen und Lärmschutz, ausgegeben am 1. November 2021: Kapitel 2 (Begriffsbestimmungen), 3 (Allgemeines), 4 (Ermittlung des Schallleistungspegels), 5 (Schallpegelmessungen);
+- 2. Schallemissionen durch Eisenbahnverkehr: RVE 04.01.02, Umwelt, Lärmschutz, Berechnung von Schienenverkehrslärmemissionen, ausgegeben am 1. Februar 2022: Kapitel 2 (Begriffsbestimmungen), 3 (Ersatzschallquellen), 4 (Schallleistungspegel), 5 (Fahrzeugklassen), 7 (Sonstige eisenbahnbezogene Schallquellen), 9.1 Anhang 1 (Datenbank für Eisenbahnquellen), 9.2 Anhang 2 (Zusätzliche mögliche Terminologie zur Beschreibung von Fahrzeugen, Gleisen und Oberbau) gemäß Anhang II der Richtlinie 2002/49/EG;
+- 3. Umgebungslärm durch zivilen Flugverkehr: Lärmbewertungsmethoden für den Bereich Fluglärm entsprechend Kapitel 2.6 bis 2.8 gemäß Anhang II der Richtlinie 2002/49/EG, ausgegeben vom Bundesministerium für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie am 15. Oktober 2021;
+- 4. Schallemissionen durch Aktivitäten auf Geländen für industrielle Tätigkeiten: Die Modellierung der Schallquellen hat entsprechend Kapitel 2.4 gemäß Anhang II der Richtlinie 2002/49/EG zu erfolgen. Dabei sind die realen Schallquellen mittels adäquater Schallquellen zu modellieren, die durch eine oder mehrere Punktquellen dargestellt werden, so dass die Gesamtschallleistung der realen Quelle der Summe der den einzelnen Punktquellen zugeordneten Schallleistungen entspricht. Dies hat nach den allgemeinen Regeln der Technik zu erfolgen. Dabei sind für Berechnungen der Schallausbreitung für einzelne oder für Gruppen von Quellen auf Geländen für industrielle Tätigkeiten folgende Eingangsdaten zu berücksichtigen:
   - a) das Spektrum der abgestrahlten Schallleistungspegel in Oktavbändern,
   - b) die Betriebszeiten (Tag, Abend, Nacht, im Jahresdurchschnitt),
   - c) der Ort (Koordinaten x, y) und die Höhe (z) der Schallquelle,
@@ -75,19 +75,16 @@ definiert, wobei gilt
   - e) die Abmessungen und die Ausrichtung der Schallquelle,
   - f) die Betriebsbedingungen der Schallquelle,
   - g) Richtverhalten der Quelle. Die Richtwirkung ist in der Berechnung als ein Faktor ΔLW,dir,xyz (x, y, z) auszudrücken, der zur Schallleistung hinzuzurechnen ist. Die Summe der Richtwirkungen über den gesamten Raum ist dabei 0,
-  - h) Geeignete Schallemissionsdaten (Eingabedaten) sind mit einer der folgenden Messmethoden zu erfassen:
-    - ha) ÖNORM ISO 8297 – Akustik – Bestimmung der Schallleistungspegel von Mehr-Quellen-Industrieanlagen für die Abschätzung von Schalldruckpegeln in der Umgebung – Verfahren der Genauigkeitsklasse 2, ausgegeben am 1. Februar 2006,
-    - hb) ÖNORM EN ISO 3744 – Akustik – Bestimmung der Schallleistungspegel von Geräuschquellen aus Schalldruckmessungen – Hüllflächenverfahren der Genauigkeitsklasse 2 für ein im Wesentlichen freies Schallfeld über einer reflektierenden Ebene, ausgegeben am 1. März 2011 und
-    - hc) ÖNORM EN ISO 3746 – Akustik – Bestimmung der Schallleistungspegel von Geräuschquellen aus Schalldruckmessungen – Hüllflächenverfahren der Genauigkeitsklasse 3 über einer reflektierenden Ebene, ausgegeben am 1. März 2011.
-- 5. Berechnung der Schallausbreitung von Straßenverkehr, Eisenbahnverkehr und Schallemissionen durch Aktivitäten auf Geländen für industrielle Tätigkeiten und Zuweisung von Lärmpegeln und Bewohnern und Bewohnerinnen zu Gebäuden: ÖAL-Richtlinie Nr. 28, Berechnung der Schallausbreitung im Freien und Zuweisung von Lärmpegeln und Bewohnern zu Gebäuden, ausgegeben am 1. Jänner 2019.
+  - h) geeignete Schallemissionsdaten (Eingabedaten) sind entsprechend den Regeln der Schallmesstechnik mit einer Messmethode zu erfassen, die insbesondere aus internationalen oder europäischen Normen (§ 2 Z 2 und 3 NormG 2016) abzuleiten ist;
+- 5. Berechnung der Schallausbreitung von Straßenverkehr, Eisenbahnverkehr und Schallemissionen durch Aktivitäten auf Geländen für industrielle Tätigkeiten und Zuweisung von Lärmpegeln und Bewohnern und Bewohnerinnen zu Gebäuden: ÖAL-Richtlinie Nr. 28, Berechnung der Schallausbreitung im Freien und Zuweisung von Lärmpegeln und Bewohnern zu Gebäuden, ausgegeben am 1. Oktober 2021.
 (3) Für die Bewertung von Umgebungslärm durch Straßenverkehr, Umgebungslärm durch Eisenbahnverkehr oder Umgebungslärm durch Aktivitäten auf Geländen für industrielle Tätigkeiten nach den Berechnungsmethoden gemäß Abs. 2 ist im Rahmen der strategischen Lärmkartierung für alle Zeiträume gemäß § 3 Abs. 2 mit 100% günstigen Bedingungen in Richtung des Ausbreitungsweges zu rechnen.
 (4) Die Bewertung der Lärmindizes für strategische (Teil-)Umgebungslärmkarten hat für eine Höhe von 4 m über dem Boden zu erfolgen.
-(5) In Abs. 2 erwähnte Normen und Richtlinien können bei folgenden Stellen bezogen werden:
+(5) In Abs. 2 erwähnte Normen und Richtlinien können bei den folgenden Stellen bezogen werden:
 - 1. RVS: Österreichische Forschungsgesellschaft Straße-Schiene-Verkehr, Karlsgasse 5, 1040 Wien, kostenfreier Download der nach Abs. 2 rechtsverbindlichen Kapitel und Verkauf unter www.recht.fsv.at,
 - 2. RVE: Österreichische Forschungsgesellschaft Straße-Schiene-Verkehr, Karlsgasse 5, 1040 Wien, kostenfreier Download der nach Abs. 2 rechtsverbindlichen Kapitel und Verkauf unter www.recht.fsv.at,
-- 3. ÖAL-Richtlinie: Österreichischer Arbeitsring für Lärmbekämpfung, Spittelauer Lände 5, 1090 Wien. Kostenfreier Download unter www.oal.at,
+- 3. ÖAL-Richtlinie: Österreichischer Arbeitsring für Lärmbekämpfung, Spittelauer Lände 5, 1090 Wien, kostenfreier Download unter www.oal.at,
 - 4. ÖNORM EN ISO sowie ISO: Austrian Standards plus GmbH, Heinestraße 38, 1020 Wien,
-- 5. Umgebungslärm durch zivilen Flugverkehr: Lärmbewertungsmethoden für den Bereich Fluglärm entsprechend Kapitel 2.6 bis 2.8 der Richtlinie (EU) 2015/996 ausgegeben am 1. Februar 2019: Bundesministerium für Verkehr, Innovation und Technologie, Radetzkystraße 2, 1030 Wien. Kostenfreier Download unter www.bmvit.gv.at.
+- 5. Umgebungslärm durch zivilen Flugverkehr: Lärmbewertungsmethoden für den Bereich Fluglärm, ausgegeben am 15. Oktober 2021: Bundesministerium für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, Radetzkystraße 2, 1030 Wien, kostenfreier Download unter www.bmk.gv.at.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40215408","since":"2019-06-27","amended_by":"BGBl. II Nr. 169/2019"} -->
@@ -216,37 +213,25 @@ wohnen.
 (2) (Teil-)Aktionspläne und Berichte über die mit der Ausarbeitung der strategischen (Teil-) Umgebungslärmkarten gemäß § 4 bis § 8 in Zusammenhang stehenden Mindestinformationen sind dem Bundesministerium für Nachhaltigkeit und Tourismus elektronisch in einem bearbeitbaren Format zugänglich zu machen sowie zu übermitteln. Dabei sind, soweit vorhanden, vom Bundesministerium für Nachhaltigkeit und Tourismus elektronisch zur Verfügung gestellte Strukturvorlagen zu verwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40235815","since":"2021-07-08","amended_by":"BGBl. II Nr. 310/2021"} -->
+<!-- {"label":"§ 13","id":"NOR40256021","since":"2023-10-03","amended_by":"BGBl. II Nr. 294/2023"} -->
 
 **6. Abschnitt**
 **Schlussbestimmung**
 **Bezugnahme auf Rechtsakte der Europäischen Union**
-§ 13. Durch diese Verordnung werden die Anhänge I bis VI der Richtlinie 2002/49/EG über die Bewertung und Bekämpfung von Umgebungslärm, ABl. Nr. L 189 vom 18. 07. 2002 S. 12, geändert durch die Richtlinie (EU) 2015/996, ABl. Nr. L 168 vom 01.07.2015 S. 1 in der Fassung der Berichtigung, ABl. Nr. L 5 vom 10.01.2018 S. 35,, zuletzt geändert durch die Richtlinie (EU) 2020/367, ABl. Nr. L 67 vom 05.03.2020 S. 132, umgesetzt.
+§ 13. Durch diese Verordnung werden die Anhänge I bis VI der Richtlinie 2002/49/EG über die Bewertung und Bekämpfung von Umgebungslärm, ABl. Nr. L 189 vom 18.07.2002 S. 12, zuletzt geändert durch die Richtlinie (EU) 2021/1226, ABl. L 269 vom 28.07.2021 S. 65, umgesetzt.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40235817","since":"2021-07-08","amended_by":"BGBl. II Nr. 310/2021"} -->
+<!-- {"label":"§ 14","id":"NOR40256022","since":"2023-10-03","amended_by":"BGBl. II Nr. 294/2023"} -->
 
 **Inkrafttreten**
-§ 14. § 8a samt Überschrift, § 13 sowie die Anlage 4 in der Fassung der Verordnung BGBl. II Nr. 310/2021 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+§ 14. (1) § 8a samt Überschrift, § 13 sowie die Anlage 4 in der Fassung der Verordnung BGBl. II Nr. 310/2021 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(2) § 3 Abs. 1, § 4 Abs. 2 und 5, § 13 sowie die Anlagen 1 und 3 in der Fassung der Verordnung BGBl. II Nr. 294/2023 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40215416","since":"2019-06-27","amended_by":"BGBl. II Nr. 169/2019"} -->
+<!-- {"label":"Anl. 1","id":"NOR40256023","since":"2023-10-03","amended_by":"BGBl. II Nr. 294/2023"} -->
 
 **Anlage 1**
-**Farbdarstellung einzelner Pegelbereiche**
-| Lärmzone [dB] | Farbe |
-| RGB (Rot-Grün-Blau-Farbwert) | Pantone |
-| 35 | Hellgrün | 85 – 190 – 71 | 360 C |
-| 35 bis 40 | Grün | 0 – 114 – 41 | 356 C |
-| 40 bis 45 | Dunkelgrün | 15 – 77 – 42 | 357 C |
-| 45 bis 50 | Gelb | 228 – 228 – 0 | 395 C |
-| 50 bis 55 | Ocker | 171 – 162 – 0 | 398 C |
-| 55 bis 60 | Orange | 255 – 95 – 0 | 165 C |
-| 60 bis 65 | Zinnober | 219 – 12 – 65 | 199 C |
-| 65 bis 70 | Karminrot | 174 – 0 – 95 | 227 C |
-| 70 bis 75 | Violett | 146 – 73 – 158 | 258 C |
-| 75 bis 80 | Blau | 79 – 31 – 145 | 267 C |
-| ≥ 80 | Dunkelblau | 33 – 18 – 101 | 274 C |
+/Dokumente/Bundesnormen/NOR40256023/hauptdokument.img1is.png
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40076937","since":"2006-04-06"} -->
@@ -263,18 +248,10 @@ Der Abstand ist mit mindestens 500 m festzulegen, größere Abstände als 3 km s
 Abbildung 1: Bestimmung der zu berücksichtigenden Länge eines Hauptverkehrsträgers.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40215417","since":"2019-06-27","amended_by":"BGBl. II Nr. 169/2019"} -->
+<!-- {"label":"Anl. 3","id":"NOR40256024","since":"2023-10-03","amended_by":"BGBl. II Nr. 294/2023"} -->
 
 **Anlage 3**
-**Farbdarstellung des (Teil-)Konfliktzonenplans**
-| Farbe |
-| Pegeldifferenz [dB] | RGB (Rot-Grün-Blau-Farbwert) | Pantone |
-| -5 | Hellgrün | 85 – 190 – 71 | 360 C |
-| -5 bis 0 | Grün | 0 – 114 – 41 | 356 C |
-| 0 bis 5 | Ocker | 171 – 162 – 0 | 398 C |
-| 5 bis 10 | Orange | 255 – 95 – 0 | 165 C |
-| 10 bis 15 | Zinnober | 219 – 12 – 65 | 199 C |
-| ≥ 15 | Violett | 146 – 73 – 158 | 258 C |
+/Dokumente/Bundesnormen/NOR40256024/hauptdokument.img1is.png
 
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"NOR40235818","since":"2021-07-08","amended_by":"BGBl. II Nr. 310/2021"} -->
