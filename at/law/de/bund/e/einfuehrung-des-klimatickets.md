@@ -152,7 +152,7 @@ schriftlich (postalisch oder E-Mail) mit.
 (4) Das Verkehrsunternehmen kann nach gemäß Abs. 3 erfolgter Mitteilung des Bundes für den Fall, dass der Rückmeldung gemäß Abs. 2 nicht entsprochen wurde, innerhalb von 4 Wochen (einlangend) beim Bund (Bundesministerium für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie) bei sonstiger Präklusion einen schriftlichen Antrag (postalisch oder E-Mail) auf Erlassung eines Bescheides über die Berechnungsergebnisse stellen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40252795","since":"2023-04-29","amended_by":"BGBl. II Nr. 136/2023"} -->
+<!-- {"label":"§ 12","id":"NOR40256015","since":"2023-10-03","amended_by":"BGBl. II Nr. 293/2023"} -->
 
 **Inkrafttreten**
 § 12. (1) Diese Verordnung tritt mit dem ihrer Kundmachung folgenden Tag in Kraft.
@@ -160,7 +160,8 @@ schriftlich (postalisch oder E-Mail) mit.
 (3) § 2 Zi. 1 lit. c, § 4, § 5 Abs. 1, § 6 Abs. 3, § 6 Abs. 5, §7 Zi. 2, § 8 Abs. 6, § 11 Abs. 1 Zi. 5 sowie die Beilage 2 und die Beilage 4 in der Fassung der Verordnung BGBl. II Nr. 122/2022 treten mit Ablauf des Tages der Kundmachung der genannten Verordnung im Bundesgesetzblatt in Kraft.
 (4) § 2 Zi. 2, § 6 Abs. 4, § 8 Abs. 3, § 8 Abs. 5, § 8 Abs. 6, § 11 Abs. 2, § 11 Abs. 3 sowie die Beilage 1, die Beilage 2 und die Beilage 4 in der Fassung der Verordnung BGBl. II Nr. 323/2022 treten mit Ablauf des Tages der Kundmachung der genannten Verordnung im Bundesgesetzblatt in Kraft.
 (5) § 6 Abs. 4, § 8 Abs. 3 sowie die Beilage 1, die Beilage 2 und die Beilage 4 in der Fassung der Verordnung BGBl. II Nr. 425/2022 treten mit Ablauf des Tages der Kundmachung der genannten Verordnung im Bundesgesetzblatt in Kraft.
-(5) (Anm.: richtig (6)) Die Beilagen 1 und 4 in der Fassung der Verordnung BGBl. II Nr. 136/2023 treten mit Ablauf des Tages der Kundmachung der genannten Verordnung im Bundesgesetzblatt in Kraft.
+(6) Die Beilagen 1 und 4 in der Fassung der Verordnung BGBl. II Nr. 136/2023 treten mit Ablauf des Tages der Kundmachung der genannten Verordnung im Bundesgesetzblatt in Kraft.
+(7) Die Beilagen 1 und 4 in der Fassung der Verordnung BGBl. II Nr. 293/2023 treten mit 1. Oktober 2023 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40256016","since":"2023-10-01","amended_by":"BGBl. II Nr. 293/2023"} -->
