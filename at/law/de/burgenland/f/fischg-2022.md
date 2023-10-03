@@ -96,7 +96,7 @@ Ziele dieses Gesetzes sind:
 (2) Die Landesregierung hat die Reviereinteilung bescheidmäßig abzuändern, wenn die Voraussetzungen des § 5 Abs. 4 nicht mehr vorliegen. Die Neueinteilung hat dann unter Berücksichtigung des § 5 Abs. 4 und des § 1 zu erfolgen. Im Bescheid über die Neueinteilung sind auch die auf die Fischereiberechtigten entfallenden Anteile am Pachtrevier festzulegen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40024424","since":"2022-01-01"} -->
+<!-- {"label":"§ 8","id":"LBG40025835","since":"2023-10-03","amended_by":"LGBl. Nr. 62/2023"} -->
 
 **§ 8**
 **Verpachtung von Fischereirevieren**
@@ -106,7 +106,7 @@ Ziele dieses Gesetzes sind:
 (4) Fischereireviere dürfen nur ungeteilt auf zehn Jahre verpachtet werden. Pachtverträge bedürfen der Schriftform.
 (5) Verpachtet darf an natürliche Personen (Einzelpächterin oder Einzelpächter), Fischereigesellschaften und juristische Personen werden. Natürliche Personen und die Mitglieder der Fischereigesellschaften müssen pachtfähig sein. Personen sind pachtfähig, wenn sie volljährig und entscheidungsfähig sind und für sie keine aufrechte gesetzliche Vertretung nach § 1034 Allgemeines bürgerliches Gesetzbuch (ABGB), JGS Nr. 946/1811, in der Fassung des Bundesgesetzes BGBl. I Nr. 121/2021, vorliegt. Zudem müssen sie ganzjährig im Besitz einer gültigen Burgenländischen Jahresfischereikarte gemäß § 26 sein.
 (6) Wird ein Eigenrevier nicht verpachtet oder wird an eine juristische Person verpachtet, so ist von der oder dem Fischereiberechtigten des Eigenreviers oder der Fischereigesellschaft oder der juristischen Person eine verantwortliche Person, die die Voraussetzungen des Abs. 5 zu erfüllen hat, der Bezirksverwaltungsbehörde gegenüber bekannt zu geben.
-(7) Kann ein Fischereirevier trotz Versteigerung nicht verpachtet werden, ist bis zur neuerlichen Versteigerung, welche innerhalb eines Jahres ab dem Zeitpunkt der letzten Versteigerung zu erfolgen hat, eine Fischereibewirtschafterin oder ein Fischereibewirtschafter von der Bezirksverwaltungsbehörde auf Kosten der oder des Fischereiberechtigten zu bestellen. Die Fischereibewirtschafterin oder der Fischereibewirtschafter hat die Voraussetzungen des Abs. 5 zu erfüllen.
+(7) Kann ein Fischereirevier trotz Versteigerung nicht verpachtet werden, ist eine Fischereibewirtschafterin oder ein Fischereibewirtschafter von der Bezirksverwaltungsbehörde auf Kosten der oder des Fischereiberechtigten für die Dauer von zehn Jahren ab Ende der letzten Verpachtung zu bestellen. Wenn der Versteigerungsversuch erst nach dem Auslaufen der Verpachtung stattgefunden hat oder das Revier nicht verpachtet war, so beginnt die Zehnjahresfrist mit der Bestellung der Fischereibewirtschafterin oder des Fischereibewirtschafters. Die Fischereibewirtschafterin oder der Fischereibewirtschafter hat die Voraussetzungen des Abs. 5 zu erfüllen. § 10 Abs. 6 gilt sinngemäß. Auf Antrag von zwei Dritteln der Fischereiberechtigten ist eine neuerliche Versteigerung durchzuführen. Kann durch diese Versteigerung das Fischereirevier verpachtet werden, endet die Funktionsperiode der Fischereibewirtschafterin oder des Fischereibewirtschafters mit Beginn der Verpachtung.
 (8) Die Unter- oder Weiterverpachtung ist erlaubt, Abs. 5 ist anzuwenden.
 (9) Der Pachtbetrag für die Fischereireviere fällt den Fischereiberechtigten nach Maßgabe der Ausdehnung ihrer in das Revier einbezogenen Fischwasser zu, sofern es keine andere Vereinbarung gibt. Die Fischereiberechtigten haben der Bezirksverwaltungsbehörde eine Person, die den Pachtbetrag von der Pächterin oder dem Pächter zum Fälligkeitstermin entgegennimmt und auf die Fischereiberechtigten aufteilt sowie allfällige Vereinbarungen über die Aufteilung zur Kenntnis zu bringen.
 
@@ -123,7 +123,7 @@ Ziele dieses Gesetzes sind:
 (6) Die Verpächterin oder der Verpächter hat den Pachtvertrag binnen drei Wochen nach Versteigerung der Bezirksverwaltungsbehörde zur Kenntnis zu bringen. Der Pachtvertrag ist nicht zur Kenntnis zu nehmen, wenn er Bestimmungen enthält, die gegen Gesetze verstoßen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40024426","since":"2022-01-01"} -->
+<!-- {"label":"§ 10","id":"LBG40025836","since":"2023-10-03","amended_by":"LGBl. Nr. 62/2023"} -->
 
 **§ 10**
 **Freie Vergabe**
@@ -131,6 +131,9 @@ Ziele dieses Gesetzes sind:
 (2) Im letzten Halbjahr der Pachtperiode sind das Fischereikonzept, der Pachtvertrag und der Nachweis der Pachtfähigkeit vorzulegen.
 (3) Die Bezirksverwaltungsbehörde hat die Pachtfähigkeit gemäß § 8 Abs. 5, das Fischereikonzept und den Pachtvertrag zu prüfen und die Verpachtung zur Kenntnis zu nehmen.
 (4) Wird die Verpachtung im Rahmen der freien Vergabe von der Bezirksverwaltungsbehörde nicht zur Kenntnis genommen, weil die Pachtfähigkeit nicht gegeben ist oder das Fischereikonzept nicht den Zielen des § 1 entspricht, ist das Fischereirevier zu versteigern.
+(5) Kommt trotz Vorliegens einer Mitteilung der Fischereiberechtigten gemäß Abs. 1 ein Pachtvertag aus anderen als den in Abs. 4 angeführten Gründen nicht zu Stande, ist eine Fischereibewirtschafterin oder ein Fischereibewirtschafter gemäß § 8 Abs. 7 für die Dauer von zehn Jahren ab Ende der letzten Verpachtung zu bestellen. Wenn das Revier nicht verpachtet war, so beginnt die Zehnjahresfrist mit der Bestellung der Fischereibewirtschafterin oder des Fischereibewirtschafters.
+(6) Die Fischereibewirtschafterin oder der Fischereibewirtschafter hat für die ordnungsgemäße Bewirtschaftung zu sorgen. Sie oder er kann sich dabei auch Dritter bedienen. Die Fischereibewirtschafterin oder der Fischereibewirtschafter hat Aufzeichnungen über die Einnahmen und Ausgaben zu führen und sie oder er ist der Bezirksverwaltungsbehörde gegenüber verpflichtet, diese Aufzeichnungen jährlich offenzulegen. Die Bezirksverwaltungsbehörde hat die Aufzeichnungen zu prüfen und an der Amtstafel jährlich einen Monat durchgehend auszuhängen. Erträge aus der Bewirtschaftung hat die Fischereibewirtschafterin oder der Fischereibewirtschafter den Fischereiberechtigen jährlich so auszuhändigen, dass die Fischereiberechtigten ihre anteiligen Erträge binnen einer von der Fischereibewirtschafterin oder dem Fischereibewirtschafter kalendermäßig festzusetzenden Frist von drei Monaten abholen können. Diese Frist ist an der Amtstafel der Gemeinden, in denen das Fischereigebiet liegt, mindestens drei Wochen vorher durchgehend bis zum Beginn der Frist kundzumachen. Jene anteiligen Erträge, die von den Fischereiberechtigten innerhalb dieser Frist nicht abgeholt werden, sind für die weitere Bewirtschaftung des Fischereirevieres zu verwenden.
+(7) Kommt während der aufrechten Bestellung einer Fischereibewirtschafterin oder eines Fischereibewirtschafters der Pachtvertrag zu Stande, wird dieser der Bezirksverwaltungsbehörde vorgelegt und von dieser zur Kenntnis genommen, endet die Tätigkeit der Fischereibewirtschafterin oder des Fischereibewirtschafters mit Beginn der Verpachtung.
 
 ## § 11
 <!-- {"label":"§ 11","id":"LBG40024427","since":"2022-01-01"} -->
@@ -306,7 +309,7 @@ zu enthalten.
 Falls erforderlich hat die Landesregierung die Verordnung aufzuheben oder entsprechend abzuändern.
 
 ## § 25
-<!-- {"label":"§ 25","id":"LBG40024441","since":"2022-01-01"} -->
+<!-- {"label":"§ 25","id":"LBG40025837","since":"2023-10-03","amended_by":"LGBl. Nr. 62/2023"} -->
 
 **§ 25**
 **Fischereikarte**
@@ -316,6 +319,7 @@ Falls erforderlich hat die Landesregierung die Verordnung aufzuheben oder entspr
 (2) Zusätzlich ist eine gültige Lizenz der oder des Fischereiausübungsberechtigten des betreffenden Fischwassers erforderlich. Lizenzen dürfen nur an Personen ausgegeben werden, die die Voraussetzungen des Abs. 1 Z 1 oder 2 erfüllen.
 (3) Auf Verlangen sind die Lizenz und die Jahresfischereikarte oder die Fischereigastkarte den Organen des öffentlichen Sicherheitsdienstes oder den Fischereischutzorganen vorzuweisen.
 (4) Das Erfordernis der Lizenz entfällt, wenn die oder der Fischereiausübungsberechtigte des Fischwassers die Fischerei selbst ausübt oder die Fischerei im Beisein der oder des Fischereiausübungsberechtigten ausgeübt wird.
+(5) Minderjährige bis zum vollendeten 14. Lebensjahr und Personen ohne gültige Fischereikarte ab dem vollendeten 14. Lebensjahr dürfen die Fischerei ausüben, wenn sie in Begleitung und unter Aufsicht einer volljährigen Person mit einer gültigen Fischereikarte gemäß Abs. 1 sind. Die Aufsicht hat jeweils so zu erfolgen, dass jederzeit in die Ausübung der Fischerei eingegriffen werden kann. Von einer volljährigen Person mit einer Fischereikarte gemäß Abs. 1 dürfen maximal drei unmündige Minderjährige oder eine Person ab dem vollendeten 14. Lebensjahr beaufsichtigt werden. Die beaufsichtigende Person mit einer gültigen Fischereikarte gemäß Abs. 1 hat jeweils für die Einhaltung der §§ 32 und 33 durch die von ihr beaufsichtigte Person zu sorgen.
 
 ## § 26
 <!-- {"label":"§ 26","id":"LBG40024442","since":"2022-01-01"} -->
@@ -528,9 +532,10 @@ Die Organe des öffentlichen Sicherheitsdienstes der Bundespolizei haben den nac
 - 2. Richtlinie 2009/147/EG über die Erhaltung der wildlebenden Vogelarten, ABl. Nr. L 20 vom 26.01.2010 S. 7, in der Fassung der Richtlinie 2013/17/EU, ABl. Nr. L 158 vom 10.06.2013 S. 193.
 
 ## § 40
-<!-- {"label":"§ 40","id":"LBG40024456","since":"2022-01-01"} -->
+<!-- {"label":"§ 40","id":"LBG40025838","since":"2023-10-03","amended_by":"LGBl. Nr. 62/2023"} -->
 
 **§ 40**
 **Inkrafttreten, Außerkrafttreten**
 (1) Dieses Gesetz tritt am 1. Jänner 2022 in Kraft. § 26 Abs. 2 und § 29 treten am 1. Jänner 2023, § 31 Abs. 1 und 2 tritt am 1. Jänner 2025 und § 37 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (2) §§ 1 bis 13, 15 und 16 sowie die §§ 20 bis 75 des Fischereigesetzes 1949, LGBl. Nr. 1/1949, in der Fassung des Gesetzes LGBl. Nr. 89/2019, treten mit 31. Dezember 2021 und §§ 14 und 17 bis 19 des Fischereigesetzes 1949, LGBl. Nr. 1/1949, in der Fassung des Gesetzes LGBl. Nr. 89/2019, treten mit 31. Dezember 2022 außer Kraft.
+(3) § 8 Abs. 7, § 10 Abs. 5 bis 7 und § 25 Abs. 5 in der Fassung des Gesetzes LGBl. Nr. 62/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
