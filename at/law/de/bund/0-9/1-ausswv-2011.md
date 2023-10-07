@@ -33,66 +33,49 @@ language_status: "official"
 - 1. Name, Anschrift sowie, wenn vorhanden, Telefonnummer, Telefax-Nummer und E-Mail-Adresse aller bekannten weiteren Empfänger und Endverwender sowie deren Geschäftstätigkeit;
 - 2. Verpflichtungserklärung, dass sämtliche Bescheidauflagen hinsichtlich der Zulässigkeit der Weitergabe der gelieferten Güter eingehalten werden.
 
-## § 3
-<!-- {"label":"§ 3","id":"NOR40178180","since":"2015-12-18"} -->
+## § 3a
+<!-- {"label":"§ 3a","id":"NOR40256129","since":"2023-10-07","amended_by":"BGBl. II Nr. 298/2023"} -->
 
 **3. Abschnitt**
 **Beschränkungen im Verkehr mit Drittstaaten**
-**Nationale Allgemeingenehmigung für bestimmte Wiederausfuhren**
-§ 3. (1) Die Ausfuhr von Gütern mit doppeltem Verwendungszweck, die in Anhang I der Verordnung (EG) Nr. 428/2009 über eine Gemeinschaftsregelung für die Kontrolle der Ausfuhr, der Verbringung, der Vermittlung und der Durchfuhr von Gütern mit doppeltem Verwendungszweck, ABl. Nr. L 134 vom 29.05. 2009 S. 1, in der jeweils geltenden Fassung, angeführt sind, unterliegt einer nationalen Allgemeingenehmigung, wenn
-- 1. diese Güter in das Zollgebiet der Europäischen Union verbracht worden sind,
-- 2. nicht länger als drei Monate im Zollgebiet der Europäischen Union verblieben sind und
-- 3. danach entweder
-  - a) diese Güter unverändert in das Versendungsland wieder ausgeführt werden oder
-  - b) Güter der gleichen Anzahl und Beschaffenheit in das Versendungsland ausgeführt werden oder
-  - c) Technologie in das Versendungsland wieder ausgeführt wird, die mit Eintragungen ergänzt worden ist, die weder alleine noch in Verbindung mit der wiederauszuführenden Unterlage eine Nutzung erlauben, die über die vor der Ergänzung bestehenden Nutzungsmöglichkeit hinausgeht.
-(2) Die nationale Allgemeingenehmigung gemäß Abs. 1 gilt nicht für Ausfuhren, die
-- 1. bereits einer allgemeinen Ausfuhrgenehmigung der Union gemäß Art. 9 Abs. 1 der Verordnung (EG) Nr. 428/2009 über eine Gemeinschaftsregelung für die Kontrolle der Ausfuhr, der Verbringung, der Vermittlung und der Durchfuhr von Gütern mit doppeltem Verwendungszweck, ABl. Nr. L 134 vom 29.05.2009 S. 1, in der jeweils geltenden Fassung unterliegen, oder
-- 2. Güter mit doppeltem Verwendungszweck betreffen, die in Anhang IIg der Verordnung (EG) Nr. 428/2009 in der jeweils geltenden Fassung angeführt sind, oder
-- 3. ein Bestimmungsland haben, das in Anlage 1 zur Dritten Außenwirtschaftsverordnung 2014 (3. AußWV 2014), BGBl. II Nr. 6/2015, in der jeweils geltenden Fassung angeführt ist.
-(Anm.: Abs. 3 aufgehoben durch BGBl. II Nr. 430/2015)
-
-## § 3a
-<!-- {"label":"§ 3a","id":"NOR40178194","since":"2015-12-18","amended_by":"BGBl. II Nr. 430/2015"} -->
-
 **Nationale Allgemeingenehmigung für Bagatellsendungen**
-§ 3a. (1) Die Ausfuhr von Gütern mit doppeltem Verwendungszweck, die in Anhang I der Verordnung (EG) Nr. 428/2009 in der jeweils geltenden Fassung angeführt sind, unterliegt einer nationalen Allgemeingenehmigung, wenn nach dem der Ausfuhr zugrunde liegenden Vertrag Güter geliefert werden sollen, deren Warenwert nicht mehr als 5 000 Euro beträgt. Den Zollbehörden ist der der Ausfuhr zu Grunde liegende Vertrag auf Verlangen vorzulegen.
+§ 3a. (1) Die Ausfuhr von Gütern mit doppeltem Verwendungszweck, die in Anhang I der Verordnung (EU) 2021/821 über eine Unionsregelung für die Kontrolle der Ausfuhr, der Vermittlung, der technischen Unterstützung der Durchfuhr und der Verbringung betreffend Güter mit doppeltem Verwendungszweck, ABl. Nr. L 206 vom 11.06.2021 S. 1, in der jeweils geltenden Fassung angeführt sind, unterliegt einer nationalen Allgemeingenehmigung, wenn nach dem der Ausfuhr zugrundeliegenden Vertrag Güter geliefert werden sollen, deren Warenwert insgesamt nicht mehr als 5 000 Euro beträgt. Den Zollbehörden ist der der Ausfuhr zu Grunde liegende Vertrag auf Verlangen vorzulegen.
 (2) Die nationale Allgemeingenehmigung gemäß Abs. 1 gilt nicht für Ausfuhren,
-- 1. die bereits einer allgemeinen Ausfuhrgenehmigung der Union gemäß Art. 9 Abs. 1 der Verordnung (EG) Nr. 428/2009 in der jeweils geltenden Fassung unterliegen, oder
+- 1. die bereits einer allgemeinen Ausfuhrgenehmigung der Union gemäß Art. 12 Abs. 1 lit. d der Verordnung (EU) 2021/821 in der jeweils geltenden Fassung unterliegen oder
 - 2. die folgende Güter mit doppeltem Verwendungszweck betreffen:
-  - a) Güter, die in Anhang IIg der Verordnung (EG) Nr. 428/2009 in der jeweils geltenden Fassung angeführt sind,
-  - b) Güter, die in Anhang I der Verordnung (EG) Nr. 428/2009 in der jeweils geltenden Fassung in den Gattungen D und E oder in den Ausfuhrlistennummern 1A002a, 1C012a, 1C227, 1C228, 1C229, 1C230, 1C231, 1C236, 1C237, 1C240, 1C350, 1C351d11, 1C450, 5A001b5, 5A001h, 6A001a2a1, 6A001a2a5, 6A002a1c, 8A 001b, 8A001d, 9A011 angeführt sind, oder
-- 3. die ein Bestimmungsland haben, das in Anlage 1 zur 3. AußWV 2014, BGBl. II Nr. 6/2015, in der jeweils geltenden Fassung angeführt ist, oder
+  - a) Güter, die in Anhang II Abschnitt I der Verordnung (EU) 2021/821 in der jeweils geltenden Fassung angeführt sind,
+  - b) Güter, die in Anhang I der Verordnung (EU) 2021/821 in der jeweils geltenden Fassung in den Gattungen D und E oder in den Ausfuhrlistennummern 1A002a, 1C012a, 1C227, 1C228, 1C229, 1C230, 1C231, 1C236, 1C237, 1C240, 1C350, 1C351d11, 1C450, 4A005, 5A001b5, 5A001f, 5A001h, 5A001j, 5A004b, 6A001a2a1, 6A001a2a5, 6A002a1c, 8A001b, 8A001d, 9A011 angeführt sind, oder
+- 3. die ein Bestimmungsland haben, das in Anlage 1 zur Zweiten Außenwirtschaftsverordnung 2019 (2. AußWV 2019), BGBl. II Nr. 6/2015, in der jeweils geltenden Fassung angeführt ist oder
 - 4. bei denen dem Ausführer zum Zeitpunkt der Ausfuhr bekannt ist, dass die zu liefernden Güter für nukleare oder militärische Zwecke oder für Zwecke der Trägertechnologie verwendet werden sollen, oder
 - 5. bei denen die betreffenden Güter im Bestimmungsland in eine Freizone oder in ein Freilager ausgeführt werden.
-(3) Für Ausfuhren von Gütern der Ausfuhrlistennummer 1A004c des Anhangs I der Verordnung (EG) Nr. 428/2009 in der jeweils geltenden Fassung gilt die Allgemeingenehmigung gemäß Abs. 1 nur dann, wenn
+(3) Für Ausfuhren von Gütern der Ausfuhrlistennummer 1A004c des Anhangs I der Verordnung (EU) 2021/821 in der jeweils geltenden Fassung gilt die nationale Allgemeingenehmigung gemäß Abs. 1 nur dann, wenn
 - 1. keiner der in Abs. 2 Z 1, 3, 4 und 5 genannten Ausschlussgründe vorliegt und
 - 2. es sich um biologische Nachweisausrüstung handelt und
-- 3. dem Ausführer bekannt ist oder ihm vom Bundesminister für Wissenschaft, Forschung und Wirtschaft mitgeteilt wurde, dass diese Güter ausschließlich zum Zweck der Nahrungsmittelkontrolle oder ausschließlich zum Schutz der zivilen Bevölkerung vor Seuchen oder Epidemien verwendet werden und
+- 3. dem Ausführer bekannt ist oder ihm vom Bundesminister bzw. von der Bundesministerin für Arbeit und Wirtschaft mitgeteilt wurde, dass diese Güter ausschließlich zum Zweck der Nahrungsmittelkontrolle oder ausschließlich zum Schutz der zivilen Bevölkerung vor Seuchen oder Epidemien verwendet werden und
 - 4. es sich beim Empfänger oder Endverwender nicht um die Streitkräfte, paramilitärische Einrichtungen, die Polizei oder Nachrichtendienste handelt und
 - 5. die Güter nicht für zivile Verwaltungen der in Z 4 genannten Einrichtungen oder für sonstige Verwaltungen, die für die in Z 4 genannten Einrichtungen tätig werden, bestimmt sind.
 
 ## § 3b
-<!-- {"label":"§ 3b","id":"NOR40178195","since":"2015-12-18","amended_by":"BGBl. II Nr. 430/2015"} -->
+<!-- {"label":"§ 3b","id":"NOR40256130","since":"2023-10-07","amended_by":"BGBl. II Nr. 298/2023"} -->
 
 **Nationale Allgemeingenehmigung für Ventile und Pumpen**
-§ 3b. (1) Die Ausfuhr von Gütern der Ausfuhrlistennummern 2B350g und 2B350i des Anhangs I der Verordnung (EG) Nr. 428/2009 in der jeweils geltenden Fassung unterliegt einer Allgemeingenehmigung, wenn das Bestimmungsland Argentinien, Brasilien, China, Indien, Island, Kasachstan, Mexico, Serbien, Südafrika, Südkorea, Taiwan, Türkei oder Ukraine ist.
+§ 3b. (1) Die Ausfuhr von Gütern der Ausfuhrlistennummern 2B350g und 2B350i des Anhangs I der Verordnung (EU) 2021/821 in der jeweils geltenden Fassung unterliegt einer nationalen Allgemeingenehmigung, wenn das Bestimmungsland Argentinien, Brasilien, China, Indien, Kasachstan, Mexiko, Serbien, Südafrika, Südkorea, Taiwan, Türkei oder Ukraine ist.
 (2) Die nationale Allgemeingenehmigung gemäß Abs. 1 gilt nicht für Ausfuhren,
-- 1. die bereits einer allgemeinen Ausfuhrgenehmigung der Union gemäß Art. 9 Abs. 1 der Verordnung (EG) Nr. 428/2009 in der jeweils geltenden Fassung unterliegen, oder
+- 1. die bereits einer allgemeinen Ausfuhrgenehmigung der Union gemäß Art. 12 Abs. 1 lit. d der Verordnung (EU) 2021/821 in der jeweils geltenden Fassung unterliegen oder
 - 2. bei denen dem Ausführer zum Zeitpunkt der Ausfuhr bekannt ist, dass die zu liefernden Güter für militärische Zwecke oder für Zwecke der Trägertechnologie verwendet werden sollen, oder
 - 3. bei denen die betreffenden Güter im Bestimmungsland in eine Freizone oder in ein Freilager ausgeführt werden.
 
 ## § 3c
-<!-- {"label":"§ 3c","id":"NOR40178196","since":"2015-12-18","amended_by":"BGBl. II Nr. 430/2015"} -->
+<!-- {"label":"§ 3c","id":"NOR40256131","since":"2023-10-07","amended_by":"BGBl. II Nr. 298/2023"} -->
 
 **Nationale Allgemeingenehmigung für Frequenzumwandler**
-§ 3c. (1) Die Ausfuhr folgender Güter unterliegt einer Allgemeingenehmigung, wenn das Bestimmungsland nicht ein Drittstaat ist, der in Anlage 1 zur 3. AußWV 2014, BGBl. II Nr. 6/2015, in der jeweils geltenden Fassung, angeführt ist:
-- 1. Frequenzumwandler der Ausfuhrlistennummer 3A225 des Anhangs I der Verordnung (EG) Nr. 428/2009 in der jeweils geltenden Fassung,
-- 2. Software der Ausfuhrlistennummern 3D002 und 3D225 des Anhangs I der Verordnung (EG) Nr. 428/2009 in der jeweils geltenden Fassung, soweit sie sich auf Güter im Sinne der Z 1 bezieht, und
-- 3. Technologie der Ausfuhrlistennummern 3E201 und 3E225 des Anhangs I der Verordnung (EG) Nr. 428/2009 in der jeweils geltenden Fassung, soweit sie sich auf Güter im Sinne der Z 1 bezieht.
+§ 3c. (1) Die Ausfuhr folgender Güter unterliegt einer nationalen Allgemeingenehmigung, wenn das Bestimmungsland nicht Pakistan oder ein Drittstaat ist, der in Anlage 1 zur 2. AußWV 2019 in der jeweils geltenden Fassung angeführt ist:
+- 1. Frequenzumwandler der Ausfuhrlistennummer 3A225 des Anhangs I der Verordnung (EU) 2021/821 in der jeweils geltenden Fassung,
+- 2. Software der Ausfuhrlistennummern 3D002 und 3D225 des Anhangs I der Verordnung (EU) 2021/821 in der jeweils geltenden Fassung, soweit sie sich auf Güter im Sinne der Z 1 bezieht, und
+- 3. Technologie der Ausfuhrlistennummern 3E201 und 3E225 des Anhangs I der Verordnung (EU) 2021/821 in der jeweils geltenden Fassung, soweit sie sich auf Güter im Sinne der Z 1 bezieht.
 (2) Die nationale Allgemeingenehmigung gemäß Abs. 1 gilt nicht für Ausfuhren,
-- 1. die bereits einer allgemeinen Ausfuhrgenehmigung der Union gemäß Art. 9 Abs. 1 der Verordnung (EG) Nr. 428/2009 in der jeweils geltenden Fassung unterliegen, oder
-- 2. bei denen dem Ausführer zum Zeitpunkt der Ausfuhr bekannt ist oder ihm vom Bundesminister für Wissenschaft, Forschung und Wirtschaft mitgeteilt wurde, dass die zu liefernden Güter für kerntechnische Zwecke verwendet werden sollen, oder
+- 1. die bereits einer allgemeinen Ausfuhrgenehmigung der Union gemäß Art. 12 Abs. 1 lit. d der Verordnung (EU) 2021/821 in der jeweils geltenden Fassung unterliegen oder
+- 2. bei denen dem Ausführer zum Zeitpunkt der Ausfuhr bekannt ist oder ihm vom Bundesminister bzw. von der Bundesministerin für Arbeit und Wirtschaft mitgeteilt wurde, dass die zu liefernden Güter für kerntechnische Zwecke verwendet werden sollen, oder
 - 3. bei denen die betreffenden Güter im Bestimmungsland in eine Freizone oder in ein Freilager ausgeführt werden.
 
 ## § 3d
@@ -115,22 +98,22 @@ language_status: "official"
 (3) Sofern im Kalenderjahr, auf das sich die Meldung bezieht, keine Lieferungen getätigt wurden, ist an Stelle der Angaben gemäß Abs. 2 auf diesen Umstand hinzuweisen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40132426","since":"2011-10-29"} -->
+<!-- {"label":"§ 5","id":"NOR40256132","since":"2023-10-07","amended_by":"BGBl. II Nr. 298/2023"} -->
 
 **Meldepflichten im Zusammenhang mit der Ausfuhr und Vermittlung von bestimmten Gütern mit doppeltem Verwendungszweck**
-§ 5. (1) Personen oder Gesellschaften, die beabsichtigen, Güter mit doppeltem Verwendungszweck auszuführen, die nicht in Anhang I der Verordnung (EG) Nr. 428/2009, in der jeweils geltenden Fassung, angeführt sind, oder die der Allgemeinen Ausfuhrgenehmigung gemäß Art. 9 Abs. 1 der Verordnung (EG) Nr. 428/2009, in der jeweils geltenden Fassung, oder einer Allgemeingenehmigung gemäß § 3 Abs. 1 unterliegen, haben vor der Ausfuhr eine Meldung zu erstatten, wenn
-- 1. sie begründeten Verdacht haben, dass die Güter ganz oder teilweise für einen der in Art. 4 Abs. 1 der Verordnung (EG) Nr. 428/2009, in der jeweils geltenden Fassung, genannten Verwendungszwecke bestimmt sind oder bestimmt sein können, oder
-- 2. ihnen bekannt ist, dass die Güter ganz oder teilweise für einen der in Art. 4 Abs. 1, 2 oder 3 der Verordnung (EG) Nr. 428/2009, in der jeweils geltenden Fassung, genannten Verwendungszwecke bestimmt sind.
+§ 5. (1) Personen oder Gesellschaften, die beabsichtigen, Güter mit doppeltem Verwendungszweck auszuführen, die nicht in Anhang I der Verordnung (EU) 2021/821 in der jeweils geltenden Fassung angeführt sind, haben vor der Ausfuhr eine Meldung zu erstatten, wenn
+- 1. ihnen bekannt ist, dass die Güter ganz oder teilweise für einen der in Art. 4 Abs. 1 der Verordnung (EU) 2021/821 in der jeweils geltenden Fassung genannten Verwendungszwecke bestimmt sind, oder
+- 2. sie begründeten Verdacht haben, dass die Güter ganz oder teilweise für einen der in Art. 4 Abs. 1 der Verordnung (EU) 2021/821 in der jeweils geltenden Fassung genannten Verwendungszwecke bestimmt sind oder bestimmt sein könnten.
 (2) Eine Meldung gemäß Abs. 1 hat insbesondere zu enthalten:
 - 1. Beschreibung der Güter;
 - 2. Name und Anschrift des vorgesehenen Empfängers;
 - 3. Name und Anschrift des vorgesehenen Endverwenders, wenn dieser bekannt ist, und
 - 4. im Fall von Abs. 1 Z 1 die Angabe der Umstände, die zu dem begründeten Verdacht geführt haben, und im Fall von Abs. 1 Z 2 den bekannten Verwendungszweck.
-(3) Personen oder Gesellschaften, die beabsichtigen, Güter mit doppeltem Verwendungszweck zu vermitteln, haben, unabhängig davon, ob diese Güter in Anhang I der Verordnung (EG) Nr. 428/2009, in der jeweils geltenden Fassung, angeführt sind oder nicht, eine Meldung zu erstatten, wenn
-- 1. ihnen bekannt ist oder sie begründeten Verdacht haben, dass die Güter ganz oder teilweise für einen der in Art. 4 Abs. 1 der Verordnung (EG) Nr. 428/2009, in der jeweils geltenden Fassung, genannten Verwendungszwecke bestimmt sind oder bestimmt sein können, oder
-- 2. ihnen bekannt ist, dass die Güter ganz oder teilweise für einen der in Art. 4 Abs. 2 oder 3 der Verordnung (EG) Nr. 428/2009, in der jeweils geltenden Fassung, genannten Verwendungszwecke bestimmt sind.
+(3) Personen oder Gesellschaften, die beabsichtigen, Güter mit doppeltem Verwendungszweck zu vermitteln, haben, unabhängig davon, ob diese Güter in Anhang I der Verordnung (EU) 2021/821, in der jeweils geltenden Fassung, angeführt sind oder nicht, eine Meldung zu erstatten, wenn
+- 1. ihnen bekannt ist oder sie begründeten Verdacht haben, dass die Güter ganz oder teilweise für einen der in Art. 4 Abs. 1 der Verordnung (EU) 2021/821, in der jeweils geltenden Fassung, genannten Verwendungszwecke bestimmt sind oder bestimmt sein können, oder
+- 2. ihnen bekannt ist, dass die Güter ganz oder teilweise für einen der in Art. 4 Abs. 2 oder 3 der Verordnung (EU) 2021/821, in der jeweils geltenden Fassung, genannten Verwendungszwecke bestimmt sind.
 (4) Eine Meldung gemäß Abs. 3 hat insbesondere zu enthalten:
-- 1. Beschreibung der Güter einschließlich der Angabe der Position in der Liste in Anhang I der Verordnung (EG) Nr. 428/2009, in der jeweils geltenden Fassung, wenn es sich um darin angeführte Güter handelt;
+- 1. Beschreibung der Güter einschließlich der Angabe der Position in der Liste in Anhang I der Verordnung (EU) 2021/821, in der jeweils geltenden Fassung, wenn es sich um darin angeführte Güter handelt;
 - 2. Name und Anschrift des vorgesehenen Empfängers;
 - 3. Name und Anschrift des vorgesehenen Endverwenders, wenn dieser bekannt ist;
 - 4. Name und Anschrift des Lieferanten und
@@ -146,13 +129,13 @@ language_status: "official"
 § 7. Keiner Genehmigungspflicht unterliegt die Verbringung von Verteidigungsgütern in andere EU-Mitgliedstaaten, wenn diese Güter nach Reparatur, Instandhaltung, Ausstellung oder Verwendung zu Demonstrationszwecken wieder in das Bundesgebiet zurückgesendet werden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40178182","since":"2015-12-18","amended_by":"BGBl. II Nr. 430/2015"} -->
+<!-- {"label":"§ 8","id":"NOR40256133","since":"2023-10-07","amended_by":"BGBl. II Nr. 298/2023"} -->
 
 **Allgemeingenehmigungen**
 § 8. (1) Einer Allgemeingenehmigung unterliegen Verbringungsvorgänge gemäß § 28 Abs. 1 Z 1 bis 5 AußWG 2011 innerhalb der Europäischen Union.
-(2) Einer Allgemeingenehmigung unterliegen andere als im Abs. 1 genannte Verbringungsvorgänge innerhalb der Europäischen Union, für die ein Erlaubnisschein gemäß § 37 Abs. 1 oder eine Genehmigung gemäß § 37 Abs. 2 des Waffengesetzes 1996, BGBl. I Nr. 12/1997, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 52/2015, ausgestellt wurde.
+(2) Einer Allgemeingenehmigung unterliegen andere als im Abs. 1 genannte Verbringungsvorgänge innerhalb der Europäischen Union, für die ein Erlaubnisschein gemäß § 37 Abs. 1 oder eine Genehmigung gemäß § 37 Abs. 2 des Waffengesetzes 1996, BGBl. I Nr. 12/1997, in der jeweils geltenden Fassung ausgestellt wurde.
 (2a) Einer Allgemeingenehmigung unterliegen andere als im Abs. 1 genannte Verbringungsvorgänge innerhalb der Europäischen Union, bei denen Technologie in das Versendungsland zurück verbracht wird, die mit Eintragungen ergänzt worden ist, die weder alleine noch in Verbindung mit der wiederauszuführenden Unterlage eine Nutzung erlauben, die über die vor der Ergänzung bestehende Nutzungsmöglichkeit hinausgeht.
-(2b) Einer Allgemeingenehmigung unterliegen andere als im Abs. 1 genannte Verbringungsvorgänge innerhalb der Europäischen Union, bei denen Güter verbracht werden, die unter die Position ML 6 der in § 1 der 3. AußWV 2014 in der jeweils geltenden Fassung genannten Verteidigungsgüterliste fallen.
+(2b) Einer Allgemeingenehmigung unterliegen andere als im Abs. 1 genannte Verbringungsvorgänge innerhalb der Europäischen Union, bei denen Güter verbracht werden, die unter die Position ML 6 der in § 1 der 2. AußWV 2019 in der jeweils geltenden Fassung genannten Verteidigungsgüterliste fallen.
 (2c) Einer Allgemeingenehmigung unterliegen andere als im Abs. 1 genannte Verbringungsvorgänge innerhalb der Europäischen Union, bei denen
 - 1. Güter zum Zweck einer in Abs. 2d angeführten Maßnahme in einen anderen EU-Mitgliedstaat verbracht oder
 - 2. nach einer in Abs. 2d angeführten Maßnahme im Bundesgebiet in einen anderen EU-Mitgliedstaat zurückgesendet werden,
@@ -163,7 +146,7 @@ sofern die Güter an den ursprünglichen Versender zurückgeschickt werden.
 - 3. Tests oder Erprobung und
 - 4. Begutachtung,
 sofern es durch einen derartigen Vorgang nicht zu einer Steigerung der technischen Leistungsmerkmale des Gutes kommt.
-(3) Für Allgemeingenehmigungen gemäß den Abs. 1 bis 2c mit Ausnahme der Allgemeingenehmigungen gemäß § 28 Abs. 1 Z 5 AußWG 2011 gelten Ausfuhrbeschränkungen in die in Anlage 1 zur 3. AußWV 2014 in der jeweils geltenden Fassung genannten Drittstaaten.
+(3) Für Allgemeingenehmigungen gemäß den Abs. 1 bis 2c mit Ausnahme der Allgemeingenehmigungen gemäß § 28 Abs. 1 Z 5 AußWG 2011 gelten Ausfuhrbeschränkungen in die in Anlage 1 zur 2. AußWV 2019 in der jeweils geltenden Fassung genannten Drittstaaten.
 (4) Eine Allgemeingenehmigung gemäß § 28 Abs. 1 Z 5 AußWG 2011 darf verwendet werden, wenn entweder
 - 1. eine Erklärung des Empfängers vorliegt, mit der bescheinigt wird, dass die im Rahmen dieser Genehmigung verbrachten Bestandteile in seine eigenen Güter integriert sind oder integriert werden sollen und daher als solche zu einem späteren Zeitpunkt nicht wieder selbständig verbracht oder ausgeführt werden können, es sei denn zum Zweck der Wartung oder Reparatur, oder
 - 2. die in Abs. 3 genannten Ausfuhrbeschränkungen eingehalten werden.
@@ -266,23 +249,23 @@ sofern es durch einen derartigen Vorgang nicht zu einer Steigerung der technisch
 (7) Ändert sich nach Abgabe einer Meldung gemäß Abs. 4 Z 1 der in Abs. 4 Z 1 lit. b genannte Zeitraum, so ist spätestens zehn Tage vor Aufnahme der Tätigkeit eine zusätzliche Meldung zu erstatten.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40178188","since":"2015-12-18","amended_by":"BGBl. II Nr. 430/2015"} -->
+<!-- {"label":"§ 15","id":"NOR40256134","since":"2023-10-07","amended_by":"BGBl. II Nr. 298/2023"} -->
 
 **7. Abschnitt**
 **Auflagen**
 **Nachweis des Einlangens von Gütern beim Empfänger**
 § 15. (1) Personen oder Gesellschaften, die Güter ausführen, durchführen oder vermitteln, ist als Auflage im Sinne von § 54 Abs. 2 Z 3 AußWG 2011 der Nachweis aufzuerlegen, dass die Güter tatsächlich beim angegebenen Empfänger im Bestimmungsland eingelangt sind, wenn
-- 1. die betroffenen Güter unter die Position ML 1 der in § 1 der 3. AußWV 2014 in der jeweils geltenden Fassung genannten Verteidigungsgüterliste fallen, und
+- 1. die betroffenen Güter unter die Position ML 1 der in § 1 der 2. AußWV 2019 in der jeweils geltenden Fassung genannten Verteidigungsgüterliste fallen, und
 - 2. die betroffenen Vorgänge nicht der Verordnung (EU) Nr. 258/2012 zur Umsetzung des Artikels 10 des Protokolls der Vereinten Nationen gegen die unerlaubte Herstellung von Schusswaffen, dazugehörigen Teilen und Komponenten und Munition und gegen den unerlaubten Handel damit, in Ergänzung des Übereinkommens der Vereinten Nationen gegen die grenzüberschreitende organisierte Kriminalität (VN-Feuerwaffenprotokoll) und zur Einführung von Ausfuhrgenehmigungen für Feuerwaffen, deren Teile, Komponenten und Munition sowie von Maßnahmen betreffend deren Einfuhr und Durchfuhr, ABl. Nr. L 94 vom 30.03.2012 S. 1, unterliegen.
 (2) Der Nachweis gemäß Abs. 1 ist durch eine Erklärung zu erbringen, die vom Empfänger selbst oder von einer durch den Empfänger zur Entgegennahme der Sendung ermächtigten Person eigenhändig unterfertigt wurde.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40178189","since":"2015-12-18","amended_by":"BGBl. II Nr. 430/2015"} -->
+<!-- {"label":"§ 16","id":"NOR40256135","since":"2023-10-07","amended_by":"BGBl. II Nr. 298/2023"} -->
 
 **8. Abschnitt**
 **Meldepflichten bei der Verwendung von Allgemeingenehmigungen**
 **Meldepflichten**
-§ 16. (1) Zum Zweck der Registrierung ist dem Bundesminister für Wirtschaft, Familie und Jugend die Absicht zur Verwendung einer oder mehrerer Allgemeingenehmigungen im Sinne von § 1 Abs. 1 Z 26 AußWG 2011 vor Durchführung des ersten Vorgangs zu melden.
+§ 16. (1) Zum Zweck der Registrierung ist dem Bundesminister bzw. der Bundesministerin für Arbeit und Wirtschaft die Absicht zur Verwendung einer oder mehrerer Allgemeingenehmigungen im Sinne von § 1 Abs. 1 Z 26 AußWG 2011 vor Durchführung des ersten Vorgangs zu melden.
 (2) Diese Meldung hat für jede Art der Allgemeingenehmigung, die in Anspruch genommen werden soll, insbesondere folgende Daten zu enthalten:
 - 1. Angabe, ob es sich um eine Allgemeingenehmigung gemäß § 1 Abs. 1 Z 26 lit. a, b oder c AußWG 2011 handelt;
 - 2. Name und Anschrift der Person oder Gesellschaft, die diese Allgemeingenehmigung in Anspruch nehmen möchte;
@@ -302,12 +285,12 @@ sofern es durch einen derartigen Vorgang nicht zu einer Steigerung der technisch
 - 3. die Mitteilung, dass die Allgemeingenehmigung in diesem Kalenderjahr nicht in Anspruch genommen wurde.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40178190","since":"2015-12-18","amended_by":"BGBl. II Nr. 430/2015"} -->
+<!-- {"label":"§ 17","id":"NOR40256136","since":"2023-10-07","amended_by":"BGBl. II Nr. 298/2023"} -->
 
 **9. Abschnitt**
 **Aufzeichnungspflichten**
 **Aufzeichnungen bei Waffen**
-§ 17. Personen oder Gesellschaften, die nicht zur Führung eines Waffenbuches im Sinne von § 144 der Gewerbeordnung 1994, BGBl. Nr. 194/1994, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 81/2015, verpflichtet sind, haben bei der Bezeichnung der Güter im Sinne von § 65 Abs. 2 Z 1 AußWG 2011 auch die Erzeugungsnummer anzugeben, wenn es sich um Güter handelt, die unter die Position ML 1 der in § 1 der 3. AußWV 2014 in der jeweils geltenden Fassung genannten Verteidigungsgüterliste fallen.
+§ 17. Personen oder Gesellschaften, die nicht zur Führung eines Waffenbuches im Sinne von § 144 der Gewerbeordnung 1994, BGBl. Nr. 194/1994, in der jeweils geltenden Fassung verpflichtet sind, haben bei der Bezeichnung der Güter im Sinne von § 65 Abs. 2 Z 1 AußWG 2011 auch die Erzeugungsnummer anzugeben, wenn es sich um Güter handelt, die unter die Position ML 1 der in § 1 der 2. AußWV 2019 in der jeweils geltenden Fassung genannten Verteidigungsgüterliste fallen.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40147188","since":"2013-01-10","amended_by":"BGBl. II Nr. 23/2013"} -->
@@ -339,24 +322,73 @@ sofern es durch einen derartigen Vorgang nicht zu einer Steigerung der technisch
 - 5. für zur Absatzförderung, zu Prüfungs-, Analyse- oder Versuchszwecken bestimmte Waren sowie Sendungen an die für Urheberrechtsschutz oder gewerblichen Rechtsschutz zuständigen Stellen im Sinne der Artikel 86 bis 102 der Verordnung (EG) Nr. 1186/2009, in der jeweils geltenden Fassung.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40178191","since":"2015-12-18","amended_by":"BGBl. II Nr. 430/2015"} -->
+<!-- {"label":"§ 20","id":"NOR40256137","since":"2023-10-07","amended_by":"BGBl. II Nr. 298/2023"} -->
 
 **12. Abschnitt**
 **Schlussbestimmungen**
 **Hinweis auf Notifikation**
-§ 20. Die Verordnung BGBl. II Nr. 343/2011 (Notifikationsnummer 2011/318/A), die Verordnung BGBl. II Nr. 23/2013 (Notifikationsnummer 2012/363/A) und die Verordnung BGBl. II Nr. 430/2015 (Notifikationsnummer 2014/525/A) wurden unter Einhaltung der Bestimmungen der Richtlinie (EU) 2015/1535 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1 der Europäischen Kommission notifiziert.
+§ 20. Die Verordnung BGBl. II Nr. 343/2011 (Notifikationsnummer 2011/318/A), die Verordnung BGBl. II Nr. 23/2013 (Notifikationsnummer 2012/363/A), die Verordnung BGBl. II Nr. 430/2015 (Notifikationsnummer 2014/525/A) und die Verordnung BGBl. II Nr. 298/2023 (Notifikationsnummer 2023/236/A) wurden unter Einhaltung der Bestimmungen der Richtlinie (EU) 2015/1535 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, der Europäischen Kommission notifiziert.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40178192","since":"2015-12-18","amended_by":"BGBl. II Nr. 430/2015"} -->
+<!-- {"label":"§ 21","id":"NOR40256138","since":"2023-10-07","amended_by":"BGBl. II Nr. 298/2023"} -->
 
 **Inkrafttreten**
 § 21. (1) Die §§ 7 bis 10 dieser Verordnung sowie deren § 16, soweit er sich auf Allgemeingenehmigungen im Sinne von § 1 Abs. 1 Z 26 lit. c AußWG 2011 bezieht, treten am 1. Juli 2012, die übrigen Bestimmungen dieser Verordnung treten am Tag nach deren Kundmachung in Kraft.
 (2) Der Verordnungstitel, die §§ 1, 2, 3 Abs. 2, 4, 6, 8, 9, 10, 13, 14, 15, 16, 17, 18, 19, 20 und 21 Abs. 1 sowie die Anlagen 1 und 3 in der Fassung der Verordnung BGBl. II Nr. 23/2013 treten am Tag nach ihrer Kundmachung in Kraft.
 (3) Der Verordnungstitel, das Inhaltsverzeichnis, die §§ 3, 3a, 3b, 3c, 3d, 4, 8, 9, 11, 12, 13, 14, 15, 16, 17 und 20 sowie die Anlage in der Fassung der Verordnung BGBl. II Nr. 430/2015 treten mit Ablauf des Tages ihrer Kundmachung in Kraft.
+(4) Der Verordnungstitel, das Inhaltsverzeichnis, die §§ 3a, 3b, 3c, 5, 8, 15 Abs. 1 Z 1, 16 Abs. 1, 17 und 20 sowie die Anlage in der Fassung der Verordnung BGBl. II Nr. 298/2023, treten mit Ablauf des Tages der Kundmachung der genannten Verordnung in Kraft. Gleichzeitig tritt § 3 samt Überschrift außer Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40178193","since":"2015-12-18","amended_by":"BGBl. II Nr. 430/2015"} -->
+<!-- {"label":"Anl. 1","id":"NOR40256139","since":"2023-10-07","amended_by":"BGBl. II Nr. 298/2023"} -->
 
 **Anlage**
 **CHEMIKALISCHER ANNEX**
-(Anm.: die Anlage ist als PDF dargestellt)
+(Anm.: die Anlage ist als PDF dargestellt;
+die Novellierungsanweisung der Novelle BGBl. II Nr. 298/2023 konnte nicht eingearbeitet werden und lautet:
+„15. In der Anlage werden nach Zeile 41 Stoffnummer 27 Kat. 1 Hauptkategorie A Subkategorie 8. folgende Zeilen eingefügt:
+„Zeile 41a Stoffnummer 27a Kat. 1 Hauptkategorie A Subkategorie 13 P-Alkyl (H oder ≤ C10 einschließlich Cycloalkyl)-N-(1-(dialkyl(≤ C10 einschließlich
+Cycloalkyl)amino)) alkyliden(H oder ≤ C10 einschließlich Cycloalkyl)phosphonamidofluoride
+sowie entsprechende alkylierte und protonierte Salze
+Zeile 41b Stoffnummer 27b Kat. 1 Hauptkategorie A
+z. B. P-n-Decyl-N-(1-(di-n-decylamino)-n-decyliden)phosphonamidofluorid
+CAS-Nummer 2387495-99-8
+Zeile 41c Stoffnummer 27c Kat. 1 Hauptkategorie A
+z. B. P-Methyl-N-(1-(diethylamino)ethyliden)phosphonamidofluorid
+CAS-Nummer 2387496-12-8
+Zeile 41d Stoffnummer 27d Kat. 1 Hauptkategorie A Subkategorie 14 O-Alkyl (H oder ≤ C10 einschließlich Cycloalkyl)-N-(1-(dialkyl(≤ C10
+einschließlich Cycloalkyl)amino)) alkyliden(H oder ≤ C10 einschließlich
+Cycloalkyl)phosphoramidofluoride sowie entsprechende alkylierte und
+protonierte Salze
+Zeile 41e Stoffnummer 27e Kat. 1 Hauptkategorie A
+z. B. O-n-Decyl-N-(1-(di-n-decylamino)-n-decyliden)phosphoramidofluorid
+CAS-Nummer 2387496-00-4
+Zeile 41f Stoffnummer 27f Kat. 1 Hauptkategorie A
+z. B. O-Methyl-N-(1-(diethylamino)ethyliden)phosphoramidofluorid
+CAS-Nummer 2387496-04-8
+Zeile 41g Stoffnummer 27g Kat. 1 Hauptkategorie A
+z. B. O-Ethyl-N-(1-(diethylamino)ethyliden)phosphoramidofluorid
+CAS-Nummer 2387496-06-0
+Zeile 41h Stoffnummer 27h Kat. 1 Hauptkategorie A Subkategorie 15
+P-Methyl-N-(bis(diethylamino)methyliden)phosphonamidofluorid
+CAS-Nummer 2387496-14-0
+Zeile 41i Stoffnummer 27i Kat. 1 Hauptkategorie A Subkategorie 16 Carbamate (quaternäre und bisquaternäre Dimethylcarbamoyloxypyridine)
+Zeile 41j Stoffnummer 27j Kat. 1 Hauptkategorie A
+Quaternäre Dimethylcarbamoyloxypyridine
+Zeile 41k Stoffnummer 27k Kat. 1 Hauptkategorie A
+1-[N,N-Dialkyl(≤ C10)-N-(x-(hydroxy, cyano, acetoxy)alkyl(≤ C10)) ammonio]-1
+0-[N-(3-dimethylcarbamoyloxy-α-picolinyl)-N,N-dialkyl(≤ C10) ammonio]-n-
+decan-dibromide (n = 1-8)
+Zeile 41l Stoffnummer 27l Kat. 1 Hauptkategorie A
+z. B. 1-[N,N-Dimethyl-N-(2-hydroxy)ethylammonio]-10-[N-(3-
+dimethylcarbamoyloxy-α-picolinyl)-N,N-dimethylammonio]-n-decan-
+dibromid
+CAS-Nummer 77104-62-2
+Zeile 41m Stoffnummer 27m Kat. 1 Hauptkategorie A
+Bisquaternäre Dimethylcarbamoyloxypyridine
+Zeile 41n Stoffnummer 27n Kat. 1 Hauptkategorie A
+1,x-Bis[N-(3-dimethylcarbamoyloxy-α-picolinyl)-N,N-dialkyl(≤ C10) ammonio]-
+n-alkan-(2,(x-1)-dion)-dibromide (x = 2-12)
+Zeile 41o Stoffnummer 27o Kat. 1 Hauptkategorie A
+z. B. 1,10-Bis[N-(3-dimethylcarbamoyloxy-α-picolinyl)-N-ethyl-N-
+methylammonio]-n-decan-2,9-dion-dibromid
+CAS-Nummer 77104-00-8“)
