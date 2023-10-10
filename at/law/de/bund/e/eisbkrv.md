@@ -13,44 +13,47 @@ language_status: "official"
 # Eisenbahnkreuzungsverordnung 2012
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40140445","since":"2012-09-01"} -->
+<!-- {"label":"§ 1","id":"NOR40256193","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
 
 **1. Abschnitt**
 **Allgemeines**
 **Geltungsbereich**
-§ 1. (1) Diese Verordnung gilt für jeden im Verlauf einer Straße mit öffentlichem Verkehr angelegten schienengleichen Eisenbahnübergang mit einer Haupt- oder Nebenbahn, einer Straßenbahn, einer Anschlussbahn oder einer Materialbahn im Sinne des Eisenbahngesetzes 1957 (EisbG), BGBl. Nr. 60, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 25/2010, unabhängig davon, ob hierbei die Eisenbahn die Straße überschneidet oder in sie einmündet.
+§ 1. (1) Diese Verordnung gilt für jeden im Verlauf einer Straße mit öffentlichem Verkehr angelegten schienengleichen Eisenbahnübergang mit einer Haupt- oder Nebenbahn, einer Straßenbahn, einer Anschlussbahn oder einer Materialbahn im Sinne des Eisenbahngesetzes 1957 (EisbG), BGBl. Nr. 60/1957, in der Fassung des Bundesgesetzes BGBl. I Nr. 231/2021, unabhängig davon, ob hierbei die Eisenbahn die Straße überschneidet oder in sie einmündet.
 (2) Diese Verordnung gilt nicht für nicht-öffentliche Eisenbahnübergänge, für Eisenbahnübergänge, die nur dem innerdienstlichen Verkehr dienen, und für schienengleiche Bahnsteigzugänge.
+(3) Die Bestimmungen dieser Verordnung gelten, soweit nicht durch einschlägige anzuwendende technische Spezifikationen für die Interoperabilität (TSI) im Sinne des § 89 EisbG etwas anderes bestimmt ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40140446","since":"2012-09-01"} -->
+<!-- {"label":"§ 2","id":"NOR40256194","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
 
 **Begriffsbestimmungen**
 § 2. Im Sinne dieser Verordnung gilt als:
 - 1. Eisenbahnkreuzung: schienengleicher Eisenbahnübergang gemäß § 1 Abs. 1;
 - 2. Straße mit öffentlichem Verkehr: Straße gemäß § 1 Abs. 1 StVO 1960;
-- 3. Gefahrenzeichen „Bahnübergang mit Schranken“: das Straßenverkehrszeichen gemäß § 50 Z 6a Straßenverkehrsordnung 1960 (StVO), BGBl. Nr. 159 idF BGBl. I Nr. 93/2009;
-- 4. Gefahrenzeichen „Bahnübergang ohne Schranken“: das Straßenverkehrszeichen gemäß § 50 Z 6b StVO;
-- 5. Vorschriftszeichen „Geschwindigkeitsbeschränkung (Erlaubte Höchstgeschwindigkeit)“: das Straßenverkehrszeichen gemäß § 52 Z 10a StVO;
-- 6. Vorschriftszeichen „Ende der Geschwindigkeitsbeschränkung“: das Straßenverkehrszeichen gemäß § 52 Z 10b StVO;
-- 7. Vorschriftszeichen „Halt“: das Straßenverkehrszeichen gemäß § 52 Z 24 StVO;
-- 8. Straße: eine für den Fußgänger- oder Fahrzeugverkehr bestimmte Landfläche samt der in ihrem Zuge befindlichen und diesem Verkehr dienenden baulichen Anlagen gemäß § 2 Abs. 1 Z 1 StVO;
-- 9. Fahrbahn: der für den Fahrzeugverkehr bestimmte Teil der Straße gemäß § 2 Abs. 1 Z 2 StVO;
-- 10. Radweg: ein für den Verkehr mit Fahrrädern bestimmter und als solcher gekennzeichneter Weg gemäß § 2 Abs. 1 Z 8 StVO;
-- 11. Gehsteig: ein für den Fußgängerverkehr bestimmter, von der Fahrbahn durch Randsteine, Bodenmarkierungen oder dergleichen abgegrenzter Teil der Straße gemäß § 2 Abs. 1 Z 10 StVO;
-- 12. Gehweg: ein für den Fußgängerverkehr bestimmter und als solcher gekennzeichneter Weg gemäß § 2 Abs. 1 Z 11 StVO;
-- 13. Geh- und Radweg: ein für den Fußgänger- und Fahrradverkehr bestimmter und als solcher gekennzeichneter Weg gemäß § 2 Abs. 1 Z 11a StVO;
-- 14. Freilandstraße: Straße gemäß § 2 Abs. 1 Z 16 StVO;
-- 15. Ortsgebiet: Straßennetz gemäß § 2 Abs. 1 Z 15 StVO;
-- 16. Leitlinie: eine Längsmarkierung gemäß § 5 Bodenmarkierungsverordnung;
-- 17. Sperrlinie: eine Längsmarkierung gemäß § 6 Bodenmarkierungsverordnung;
-- 18. Sperrfläche: eine sonstige Markierung gemäß § 21 Bodenmarkierungsverordnung;
-- 19. Haltelinie: eine Quermarkierung gemäß § 14 Bodenmarkierungsverordnung;
-- 20. Ordnungslinie: eine Quermarkierung gemäß § 15 Bodenmarkierungsverordnung;
+- 3. Gefahrenzeichen „Bahnübergang mit Schranken“: das Straßenverkehrszeichen gemäß § 50 Z 6a StVO 1960;
+- 4. Gefahrenzeichen „Bahnübergang ohne Schranken“: das Straßenverkehrszeichen gemäß § 50 Z 6b StVO 1960;
+- 5. Vorschriftszeichen „Geschwindigkeitsbeschränkung (Erlaubte Höchstgeschwindigkeit)“: das Straßenverkehrszeichen gemäß § 52 Z 10a StVO 1960;
+- 6. Vorschriftszeichen „Ende der Geschwindigkeitsbeschränkung“: das Straßenverkehrszeichen gemäß § 52 Z 10b StVO 1960;
+- 7. Vorschriftszeichen „Halt“: das Straßenverkehrszeichen gemäß § 52 Z 24 StVO 1960;
+- 8. Straße: eine für den Fußgänger- oder Fahrzeugverkehr bestimmte Landfläche samt der in ihrem Zuge befindlichen und diesem Verkehr dienenden baulichen Anlagen gemäß § 2 Abs. 1 Z 1 StVO 1960;
+- 9. Fahrbahn: der für den Fahrzeugverkehr bestimmte Teil der Straße gemäß § 2 Abs. 1 Z 2 StVO 1960;
+- 10. Radweg: ein für den Verkehr mit Fahrrädern bestimmter und als solcher gekennzeichneter Weg gemäß § 2 Abs. 1 Z 8 StVO 1960;
+- 11. Gehsteig: ein für den Fußgängerverkehr bestimmter, von der Fahrbahn durch Randsteine, Bodenmarkierungen oder dergleichen abgegrenzter Teil der Straße gemäß § 2 Abs. 1 Z 10 StVO 1960;
+- 12. Gehweg: ein für den Fußgängerverkehr bestimmter und als solcher gekennzeichneter Weg gemäß § 2 Abs. 1 Z 11 StVO 1960;
+- 13. Geh- und Radweg: ein für den Fußgänger- und Fahrradverkehr bestimmter und als solcher gekennzeichneter Weg gemäß § 2 Abs. 1 Z 11a StVO 1960;
+- 14. Freilandstraße: Straße außerhalb von Ortsgebieten gemäß § 2 Abs. 1 Z 16 StVO 1960;
+- 15. Ortsgebiet: Straßennetz gemäß § 2 Abs. 1 Z 15 StVO 1960;
+- 16. Leitlinie: eine Längsmarkierung gemäß § 5 der Bodenmarkierungsverordnung;
+- 17. Sperrlinie: eine Längsmarkierung gemäß § 6 der Bodenmarkierungsverordnung;
+- 18. Sperrfläche: eine sonstige Markierung gemäß § 21 der Bodenmarkierungsverordnung;
+- 19. Haltelinie: eine Quermarkierung gemäß § 14 der Bodenmarkierungsverordnung;
+- 20. Ordnungslinie: eine Quermarkierung gemäß § 15 der Bodenmarkierungsverordnung;
 - 21. Rotierendes Warnsignal: dreiflügeliges Zeichen gemäß Anlage 4 mit einem Durchmesser von etwa 1 m, bestehend aus drei Stielen mit kreisförmigen Enden, die um 120° gegeneinander versetzt sind und sich gemeinsam um eine horizontale Achse drehen. Die Stiele sind weiß und die kreisförmigen Enden rot mit weißer Umrandung ausgebildet;
-- 22. StVO 1960: Straßenverkehrsordnung 1960 (StVO), BGBl. Nr. 159 idF BGBl. I Nr. 93/2009;
-- 23. StVZVO 1998: Verordnung des Bundesministers für Wissenschaft und Verkehr über Straßenverkehrszeichen (Straßenverkehrszeichenverordnung 1998-StVZVO 1998), BGBl II Nr. 238/1998;
-- 24. Bodenmarkierungsverordnung: Bodenmarkierungsverordnung, BGBl. Nr. 848/1995 idF BGBl. II Nr. 370/2002;
-- 25. Behörde: die gemäß § 12 EisbG zuständige Behörde.
+- 22. StVO 1960: Straßenverkehrsordnung 1960 – StVO 1960, BGBl. Nr. 159/1960, in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2022;
+- 23. StVZVO 1998: Straßenverkehrszeichenverordnung 1998 – StVZVO 1998, BGBl II Nr. 238/1998 in der Fassung der Verordnung BGBl. II Nr. 292/2013;
+- 24. Bodenmarkierungsverordnung: Bodenmarkierungsverordnung, BGBl. Nr. 848/1995, in der Fassung der Verordnung BGBl. II Nr. 370/2002;
+- 25. EisbBBV: Eisenbahnbau- und –betriebsverordnung – EisbBBV, BGBl. II Nr. 398/2008, in der Fassung der Verordnung BGBl. II Nr. 156/2014;
+- 26. Eisenbahn-Kreuzungsverordnung 1961: Eisenbahn-Kreuzungsverordnung 1961, BGBl. Nr. 2/1961, in der Fassung der Verordnung BGBl. Nr. 123/1988;
+- 27. Behörde: die gemäß § 12 EisbG zuständige Behörde.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40140447","since":"2012-09-01"} -->
@@ -61,7 +64,7 @@ language_status: "official"
 § 3. Das Eisenbahnunternehmen hat Eisenbahnkreuzungen nach Maßgabe dieser Verordnung unabhängig davon, in welchem Ausmaß das Eisenbahnunternehmen und der Träger der Straßenbaulast die hieraus erwachsenden Kosten zu tragen haben, zu sichern.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40140448","since":"2012-09-01"} -->
+<!-- {"label":"§ 4","id":"NOR40256195","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
 
 **Arten der Sicherung**
 § 4. (1) Die Sicherung einer Eisenbahnkreuzung kann vorgenommen werden durch
@@ -72,7 +75,7 @@ language_status: "official"
 - 5. Bewachung.
 (2) Lichtzeichen mit Schranken gemäß Abs. 1 Z 4 können als Lichtzeichen mit Halbschranken, als Lichtzeichen mit Vollschranken mit gleichzeitigem Schließen der Schrankenbäume oder als Lichtzeichen mit Vollschranken mit versetztem Schließen der Schrankenbäume ausgeführt werden.
 (3) Bei Lichtzeichen mit Halbschranken wird nach dem Anhaltegebot durch Lichtzeichen vor dem Schrankenschließen jeweils die rechte Fahrbahnhälfte beziehungsweise jeweils die rechte Straßenhälfte vor der Eisenbahnkreuzung durch Schrankenbäume gesperrt. Bei Lichtzeichen mit Vollschranken mit gleichzeitigem Schließen der Schrankenbäume wird nach dem Anhaltegebot durch Lichtzeichen vor dem Schrankenschließen jeweils die gesamte Fahrbahn oder die gesamte Straße vor der Eisenbahnkreuzung durch Schrankenbäume gesperrt. Bei Lichtzeichen mit Vollschranken mit versetztem Schließen der Schrankenbäume wird nach dem Anhaltegebot durch Lichtzeichen vor dem Schrankenschließen vorerst jeweils die rechte Fahrbahnhälfte beziehungsweise jeweils die rechte Straßenhälfte vor der Eisenbahnkreuzung durch Schrankenbäume gesperrt und werden nach Ablauf einer Zwischenzeit die übrigen Schrankenbäume geschlossen.
-(3) Die Behörde kann im Einzelfall zur Erprobung innerhalb eines zu bestimmenden Zeitraumes eine dem Stand der Technik entsprechende, andere als die in Abs. 1 genannten Arten der Sicherung zulassen, wenn damit keine Änderung der Verhaltensbestimmungen für die Straßenbenützer bei der Annäherung und beim Übersetzen von Eisenbahnkreuzungen verbunden ist.
+(4) Die Behörde kann im Einzelfall zur Erprobung innerhalb eines zu bestimmenden Zeitraumes eine dem Stand der Technik entsprechende, andere als die in Abs. 1 genannten Arten der Sicherung zulassen, wenn damit keine Änderung der Verhaltensbestimmungen für die Straßenbenützer bei der Annäherung und beim Übersetzen von Eisenbahnkreuzungen verbunden ist.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40140449","since":"2012-09-01"} -->
@@ -115,6 +118,12 @@ sind diese Eisenbahnkreuzungen wie eine Eisenbahnkreuzung zu behandeln.
 (3) Bei der Sicherung durch Abgabe akustischer Signale vom Schienenfahrzeug aus ist die Überprüfung quadrantenweise vorzunehmen. Das Vorhandensein des der Entscheidung der Behörde über die Festlegung der Sicherung im Einzelfall gemäß § 49 Abs. 2 EisbG zugrunde gelegten vorhandenen Sichtraumes ist festzustellen. Darüber hinaus ist zu prüfen, ob Veränderungen in den örtlichen Verhältnissen eingetreten sind, die die Hörbarkeit der akustischen Signale beeinträchtigen.
 (4) Unabhängig von der Überprüfung gemäß Abs. 1 ist vom Eisenbahnunternehmen für jede Eisenbahnkreuzung festzustellen, ob an dieser Eisenbahnkreuzung drei oder mehr Zusammenpralle innerhalb der letzten fünf Jahre oder ein oder mehrere Zusammenpralle mit Todesfolge innerhalb der letzten zwei Jahre erfolgt sind. Zutreffendenfalls ist dies vom Eisenbahnunternehmen der Behörde bekannt zu geben.
 (5) Bei der Überprüfung gemäß Abs. 1 beziehungsweise bei der Feststellung gemäß Abs. 4 hat sich das Eisenbahnunternehmen entsprechend fachlich qualifizierter Personen oder Einrichtungen zu bedienen.
+
+## § 9a
+<!-- {"label":"§ 9a","id":"NOR40256233","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
+
+**Ausgestaltung**
+§ 9a. Die Behörde kann auf Antrag des Eisenbahnunternehmens eine andere als in Abschnitt 5, § 6 Abs. 1, § 62 sowie § 89 Abs. 7 vorgeschriebene Ausgestaltung zulassen, wenn vom Eisenbahnunternehmen nachgewiesen wurde, dass die Sicherheit und Ordnung im Sinne der EisbBBV auf andere Weise gewährleistet werden kann.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40140454","since":"2012-09-01"} -->
@@ -166,19 +175,19 @@ sind diese Eisenbahnkreuzungen wie eine Eisenbahnkreuzung zu behandeln.
 § 14. Andreaskreuze zeigen Eisenbahnkreuzungen an.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40140459","since":"2012-09-01"} -->
+<!-- {"label":"§ 15","id":"NOR40256196","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
 
 **Beschaffenheit, Form und Abmessungen**
 § 15. (1) Andreaskreuze sind aus form- und witterungsbeständigem Material herzustellen. Auf diesen sind die Reflexstoffe (Folien) anzubringen. Die Rückseite muss blendfrei sein.
-(2) Andreaskreuze können als einfache oder als doppelte Andreaskreuze ausgeführt sein. Einfache Andreaskreuze sind nach den nachstehend angeführten Maßangaben herzustellen, wobei Abweichungen von bis zu ± 3 % zulässig sind:
+(2) Andreaskreuze können als einfache oder als doppelte Andreaskreuze ausgeführt sein. Einfache Andreaskreuze sind nach den nachstehend angeführten Maßangaben herzustellen, wobei Abweichungen von bis zu ± 3% zulässig sind:
 | Format I | Format II | Format III |
 | Länge der Balken (einschließlich der Spitzen) | 1100 mm | 970 mm | 1050 mm |
 | Breite der Balken | 140 mm | 120 mm | 150 mm |
-| Kreuzungswinkel der Balken | 600 | 600 | 600 |
-| Winkel der Spitzen der Balken | 900 | 900 | 900 |
+| Kreuzungswinkel der Balken | 60° | 60° | 60° |
+| Winkel der Spitzen der Balken | 90° | 90° | 90° |
 | Länge der weißen Balken | 880 mm | 770 mm | 880 mm |
 | Breite der weißen Balken | 60 mm | 50 mm | 60 mm |
-(3) Doppelte Andreaskreuze der Formate I und II sind durch zwei einfache Andreaskreuze der Formate I und II in jeweils liegender oder hochgestellter Form übereinander und in sich verschoben so darzustellen, dass der lichte Abstand der jeweils parallel liegenden Balken
+(3) Doppelte Andreaskreuze sind durch zwei einfache Andreaskreuze in jeweils liegender oder hochgestellter Form übereinander und in sich verschoben so darzustellen, dass der lichte Abstand der jeweils parallel liegenden Balken
 - 1. beim Format I 100 mm,
 - 2. beim Format II 90 mm und
 - 3. beim Format III 85 mm
@@ -188,7 +197,7 @@ beträgt. Die weißen Balken müssen durchgehend dargestellt sein.
 - 2. doppelten Andreaskreuzen in stehender Form weiße Tafeln mit den Abmessungen Breite x Höhe von 630 mm x 1400 mm und
 - 3. doppelten Andreaskreuzen in liegender Form weiße Tafeln mit den Abmessungen von 960 mm x 960 mm
 zu verwenden.
-(5) Die Reflexstoffe (Folien) der Andreaskreuze mit den Formaten I und II müssen der Bauart Typ 2 (hochreflektierend) gemäß § 4 StVZVO 1998 entsprechen. Die Reflexstoffe (Folien) der Andreaskreuze mit dem Format III und die Tafeln müssen eine höhere Retroreflexion als Bauart Typ 2 (sehr hochreflektierend) aufweisen. Die Farben Rot und Weiß haben den Anforderungen des § 3 StVZVO 1998 zu entsprechen.
+(5) Die Reflexstoffe (Folien) der Andreaskreuze und die Tafeln beim Format III müssen der Bauart Typ 2 (hochreflektierend) gemäß § 4 StVZVO 1998 entsprechen. Die Farben Rot und Weiß haben den Anforderungen des § 3 StVZVO 1998 zu entsprechen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40140460","since":"2012-09-01"} -->
@@ -239,12 +248,12 @@ zu verwenden.
 (3) Die Reflexstoffe (Folien) des Belages müssen der Bauart Typ 2 (hochreflektierend) gemäß § 4 StVZVO 1998 entsprechen. Die Farben Rot und Weiß haben den Anforderungen des § 3 StVZVO 1998 zu entsprechen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40140466","since":"2012-09-01"} -->
+<!-- {"label":"§ 22","id":"NOR40256197","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
 
 **5. Abschnitt**
 **Anbringung der Sicherungseinrichtungen**
 **Andreaskreuze allgemein**
-§ 22. (1) Andreaskreuze sind für die Straßenbenützer leicht und rechtzeitig erkennbar vor sämtlichen Eisenbahnkreuzungen auf Rohrstehern, Masten mit Auslegern, Auslegermasten, Abspannungen oder an anderer geeigneter Stelle anzubringen.
+§ 22. (1) Andreaskreuze sind für die Straßenbenützer leicht und rechtzeitig erkennbar vor sämtlichen Eisenbahnkreuzungen auf Rohrstehern, Masten, Masten mit Auslegern, Auslegermasten, Abspannungen oder an anderer geeigneter Stelle anzubringen.
 (2) Vor eingleisigen Eisenbahnkreuzungen sind einfache Andreaskreuz anzubringen. Vor mehrgleisigen Eisenbahnkreuzungen sind doppelte Andreaskreuze anzubringen. Eisenbahnkreuzungen innerhalb einer Weiche gelten als mehrgleisig.
 (3) Die Andreaskreuze sind in der Regel auf beiden Straßenseiten anzubringen. Ist die Anbringung der Andreaskreuze entweder auf der rechten Straßenseite oder auf der linken Straßenseite nicht möglich, sind die Andreaskreuze auf der linken Straßenseite und oberhalb der Fahrbahn beziehungsweise auf der rechten Straßenseite und oberhalb der Fahrbahn anzubringen. Ist die Anbringung der Andreaskreuze weder auf der rechten noch auf der linken Straßenseite möglich, ist ein Andreaskreuz oberhalb der Fahrbahn anzubringen. Weist die Fahrbahn in der Annäherungsrichtung zur Eisenbahnkreuzung mehr als einen Fahrstreifen auf, ist zusätzlich jedenfalls ein Andreaskreuz oberhalb der Fahrbahn anzubringen.
 (4) An Eisenbahnkreuzungen mit Straßen, bei denen im Bereich von jeweils 80 m beiderseits der Bahn ein ungehindertes aneinander Vorbeifahren mehrspuriger Straßenfahrzeuge nicht möglich ist, genügt die Anbringung eines Andreaskreuzes auf der rechten Straßenseite. Zusätzlich können Andreaskreuze auch an anderer geeigneter Stelle vor der Eisenbahnkreuzung angebracht werden.
@@ -263,20 +272,20 @@ zu verwenden.
 § 23. Bei der Sicherung durch Gewährleisten des erforderlichen Sichtraumes sind Andreaskreuze mit dem Format III in der Regel in liegender Form zu verwenden. Ist die Anbringung der Andreaskreuze mit dem Format III in liegender Form auf Grund der örtlichen Verhältnisse nicht möglich, sind die Andreaskreuze mit dem Format III in stehender Form anzubringen. Bei Eisenbahnkreuzungen mit Gehwegen, mit Radwegen oder mit Geh- und Radwegen ist das Format I in der Regel in liegender Form zu verwenden. Ist die Anbringung der Andreaskreuze mit dem Format I in liegender Form auf Grund der örtlichen Verhältnisse nicht möglich, sind die Andreaskreuze mit dem Format I in stehender Form anzubringen. Die Verwendung von Andreaskreuzen mit dem Format III bei Eisenbahnkreuzungen mit Gehwegen, mit Radwegen oder mit Geh- und Radwegen ist zulässig.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40140468","since":"2012-09-01"} -->
+<!-- {"label":"§ 24","id":"NOR40256198","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
 
 § 24. (1) Ist bei der Sicherung einer Eisenbahnkreuzung durch Gewährleisten des erforderlichen Sichtraumes der Ermittlung des erforderlichen Sichtraumes eine Annäherungsgeschwindigkeit
 - 1. auf der Straße von 40 km/h, von 30 km/h oder von 20 km/h;
 - 2. auf Radwegen oder auf Geh- und Radwegen von 20 km/h
 zugrunde zu legen, ist dies den Lenkern von Fahrzeugen mit dem entsprechenden Vorschriftszeichen „Geschwindigkeitsbeschränkung (Erlaubte Höchstgeschwindigkeit)“ mit der Zusatztafel „auf Züge achten“ leicht und rechtzeitig erkennbar in der Regel auf Höhe des hiefür maßgebenden Sehpunktes anzuzeigen. Ist die Anbringung des Vorschriftszeichens „Geschwindigkeitsbeschränkung (Erlaubte Höchstgeschwindigkeit)“ mit der Zusatztafel „auf Züge achten“ am rechten Fahrbahnrand auf Höhe des maßgebenden Sehpunktes nicht leicht und rechtzeitig erkennbar oder überhaupt nicht möglich, ist dieses Vorschriftszeichen mit der Zusatztafel am rechten Fahrbahnrand auf Höhe der vor dem maßgebenden Sehpunkt nächst möglich gelegenen Stelle leicht und rechtzeitig erkennbar anzubringen. Erforderlichenfalls ist das Vorschriftszeichen „Geschwindigkeitsbeschränkung (Erlaubte Höchstgeschwindigkeit)“ mit der Zusatztafel „auf Züge achten“ zusätzlich am linken Fahrbahnrand anzubringen.
-(2) Das Vorschriftszeichen „Ende der Geschwindigkeitsbeschränkung“ ist unterhalb des Andreaskreuzes in liegender Form, oberhalb des Andreaskreuzes in stehender Form und rechts vom Andreaskreuz oberhalb der Fahrbahn anzubringen.
-(3) Ist der Ermittlung des erforderlichen Sichtraumes das Anhalten der Lenker von Fahrzeugen vor der Eisenbahnkreuzung zugrunde zu legen, ist dies mittels des Vorschriftszeichens „Halt“ unterhalb des Andreaskreuzes in liegender Form, oberhalb des Andreaskreuzes in stehender Form und rechts vom Andreaskreuz oberhalb der Fahrbahn anzuzeigen.
+(2) Das Vorschriftszeichen „Ende der Geschwindigkeitsbeschränkung“ ist unterhalb des Andreaskreuzes in liegender Form, oberhalb des Andreaskreuzes in stehender Form und links vom Andreaskreuz oberhalb der Fahrbahn anzubringen.
+(3) Ist der Ermittlung des erforderlichen Sichtraumes das Anhalten der Lenker von Fahrzeugen vor der Eisenbahnkreuzung zugrunde zu legen, ist dies mittels des Vorschriftszeichens „Halt“ unterhalb des Andreaskreuzes in liegender Form, oberhalb des Andreaskreuzes in stehender Form und links vom Andreaskreuz oberhalb der Fahrbahn anzuzeigen.
 (4) Sind für eine Annäherungsrichtung der Straße aus Gründen der Sicht gegen den Anfangspunkt und gegen den Endpunkt der Strecke unterschiedliche Sehpunkte maßgebend, ist dem Straßenverkehr die geringere zu Grunde zu legende Annäherungsgeschwindigkeit mit dem Vorschriftszeichen „Geschwindigkeitsbeschränkung (erlaubte Höchstgeschwindigkeit)“ oder gegebenenfalls das Anhaltegebot mit dem Vorschriftszeichen „Halt“ anzuzeigen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40140469","since":"2012-09-01"} -->
+<!-- {"label":"§ 25","id":"NOR40256199","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
 
-§ 25. Ist im Straßenverlauf vor einer Eisenbahnkreuzung, die durch Gewährleisten des erforderlichen Sichtraumes in Verbindung mit einem Vorschriftszeichen „Geschwindigkeitsbeschränkung (Erlaubte Höchstgeschwindigkeit)“ gesichert wird, eine Einschränkung der Geschwindigkeit aus anderen Gründen als denen der Sicherung einer Eisenbahnkreuzung erforderlich, darf im Bereich des erforderlichen Sichtraumes kein Vorschriftszeichen „Geschwindigkeitsbeschränkung (Erlaubte Höchstgeschwindigkeit)“ mit einer höheren Geschwindigkeit als jener, die der Sicherung der Eisenbahnkreuzung zugrunde gelegt wurde, angebracht werden.
+§ 25. Ist im Straßenverlauf vor einer Eisenbahnkreuzung, die durch Gewährleisten des erforderlichen Sichtraumes in Verbindung mit einem Vorschriftszeichen „Geschwindigkeitsbeschränkung (Erlaubte Höchstgeschwindigkeit)“ gesichert wird, eine Einschränkung der Geschwindigkeit aus anderen Gründen als denen der Sicherung einer Eisenbahnkreuzung erforderlich, dürfen im Bereich des erforderlichen Sichtraumes kein Vorschriftszeichen „Geschwindigkeitsbeschränkung (Erlaubte Höchstgeschwindigkeit)“ mit einer höheren Geschwindigkeit als jener, die der Sicherung der Eisenbahnkreuzung zugrunde gelegt wurde, kein Vorschriftszeichen „Ende der Geschwindigkeitsbeschränkung“ und kein Vorschriftszeichen, das das Ende einer Geschwindigkeitsbegrenzung mit umfasst, angebracht werden.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40140470","since":"2012-09-01"} -->
@@ -285,22 +294,22 @@ zugrunde zu legen, ist dies den Lenkern von Fahrzeugen mit dem entsprechenden Vo
 § 26. Bei der Sicherung durch Abgabe akustischer Signale vom Schienenfahrzeug aus sind Andreaskreuze mit dem Format III in der Regel in liegender Form zu verwenden. Ist die Anbringung der Andreaskreuze mit dem Format III in liegender Form auf Grund der örtlichen Verhältnisse nicht möglich, sind Andreaskreuze mit dem Format III in stehender Form anzubringen. Bei Eisenbahnkreuzungen mit Gehwegen, mit Radwegen oder mit Geh- und Radwegen ist das Format I in der Regel in liegender Form zu verwenden. Ist die Anbringung der Andreaskreuze mit dem Format I in liegender Form auf Grund der örtlichen Verhältnisse nicht möglich, sind Andreaskreuze mit dem Format I in stehender Form anzubringen. Die Verwendung von Andreaskreuzen mit dem Format III bei Eisenbahnkreuzungen mit Gehwegen, mit Radwegen oder mit Geh- und Radwegen ist zulässig.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40140471","since":"2012-09-01"} -->
+<!-- {"label":"§ 27","id":"NOR40256200","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
 
-§ 27. (1) Für jene Fahrtrichtung der Straße, für die der erforderliche Sichtraum gegen eine oder beide Richtungen der Bahn nicht vorhanden ist, ist zum Andreaskreuz vor der Eisenbahnkreuzung das Vorschriftszeichen „Halt“ mit der Zusatztafel „auf Pfeifsignal achten“ anzubringen. Das Vorschriftszeichen „Halt“ mit der Zusatztafel „auf Pfeifsignal achten“ ist unterhalb des Andreaskreuzes in liegender Form, oberhalb des Andreaskreuzes in stehender Form und rechts vom Andreaskreuz oberhalb der Fahrbahn anzubringen.
+§ 27. (1) Für jene Fahrtrichtung der Straße, für die der erforderliche Sichtraum gegen eine oder beide Richtungen der Bahn nicht vorhanden ist, ist zum Andreaskreuz vor der Eisenbahnkreuzung das Vorschriftszeichen „Halt“ mit der Zusatztafel „auf Pfeifsignal achten“ anzubringen. Das Vorschriftszeichen „Halt“ mit der Zusatztafel „auf Pfeifsignal achten“ ist unterhalb des Andreaskreuzes in liegender Form, oberhalb des Andreaskreuzes in stehender Form und links vom Andreaskreuz oberhalb der Fahrbahn anzubringen.
 (2) Bei Eisenbahnkreuzungen für den Fußgängerverkehr allein ist kein Vorschriftszeichen „Halt“ zum Andreaskreuz anzubringen. Die Zusatztafel „auf Pfeifsignal achten“ ist unterhalb des Andreaskreuzes anzubringen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40140472","since":"2012-09-01"} -->
+<!-- {"label":"§ 28","id":"NOR40256201","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
 
 **Andreaskreuze und Lichtzeichen bei der Sicherung durch Lichtzeichen**
-§ 28. (1) Lichtzeichen sind für die Straßenbenützer leicht und rechtzeitig erkennbar vor der Eisenbahnkreuzung unterhalb der Andreaskreuze in liegender Form, oberhalb der Andreaskreuze in stehender Form und rechts der Andreaskreuze oberhalb der Fahrbahn anzubringen.
+§ 28. (1) Lichtzeichen sind für die Straßenbenützer leicht und rechtzeitig erkennbar vor der Eisenbahnkreuzung unterhalb der Andreaskreuze in liegender Form, oberhalb der Andreaskreuze in stehender Form und links der Andreaskreuze oberhalb der Fahrbahn anzubringen.
 (2) Münden vor der Eisenbahnkreuzung weitere Straßen in die zur Eisenbahnkreuzung führende Straße ein, muss von jeder einmündenden Straße aus zumindest ein Lichtzeichen leicht und rechtzeitig erkennbar sein. Erforderlichenfalls ist auf jenen einmündenden Straßen, von denen aus eine leichte und rechtzeitige Erkennbarkeit eines Lichtzeichens nicht gegeben ist, ein zusätzliches Lichtzeichen auf der rechten Straßenseite der zur Eisenbahnkreuzung führenden Straße anzubringen. Ist dies nicht möglich, ist das Lichtzeichen an anderer geeigneter Stelle anzubringen. Zusätzlich können Lichtzeichen auch an anderer geeigneter Stelle angebracht werden. Erforderlichenfalls ist eine auf die Lage der Eisenbahnkreuzung hinweisende Zusatztafel „Richtungspfeil“ anzubringen. Diese ist, sofern sich aus den folgenden Bestimmungen nichts anderes ergibt, unterhalb des Lichtzeichens anzubringen.
-(2) Im Fall des § 22 Abs. 4 ist ein Lichtzeichen auf der linken Straßenseite nach der letzten Schiene (Rücklicht) anzubringen. Erforderlichenfalls können Lichtzeichen zusätzlich auch an anderer geeigneter Stelle nach der letzten Schiene angebracht werden.
-(3) Sind bei Eisenbahnkreuzungen mit einem Gehweg, mit einem Radweg und mit einem für Fußgänger und Radfahrer gemeinsam zu benützenden Geh- und Radweg keine zusätzlichen akustischen Zeichen vorgesehen, ist an geeigneter Stelle ein Lichtzeichen nach der letzten Schiene (Rücklicht) anzubringen.
+(3) Im Fall des § 22 Abs. 4 ist ein Lichtzeichen auf der linken Straßenseite nach der letzten Schiene (Rücklicht) anzubringen. Erforderlichenfalls können Lichtzeichen zusätzlich auch an anderer geeigneter Stelle nach der letzten Schiene angebracht werden.
+(4) Sind bei Eisenbahnkreuzungen mit einem Gehweg, mit einem Radweg und mit einem für Fußgänger und Radfahrer gemeinsam zu benützenden Geh- und Radweg keine zusätzlichen akustischen Zeichen vorgesehen, ist an geeigneter Stelle ein Lichtzeichen nach der letzten Schiene (Rücklicht) anzubringen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40140473","since":"2012-09-01"} -->
+<!-- {"label":"§ 29","id":"NOR40256202","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
 
 § 29. (1) Die Lichtzeichen auf Masten sind so anzubringen, dass sich die optische Achse der Kammer für das rote Licht etwa 2,60 m über der Fahrbahn befindet und zwischen Fahrbahnrand und der weiß-roten Umrandung der Lichtzeichen
 - 1. im Ortsgebiet ein Abstand von 0,30 m nicht unterschritten und nur in Ausnahmefällen ein Abstand von 2 m überschritten und
@@ -311,16 +320,16 @@ wird.
 - 2. auf Freilandstraßen nur in Ausnahmefällen ein Abstand von 1 m unterschritten
 wird.
 (3) Bei Anbringung der Lichtzeichen auf Masten mit Auslegern über Gehwegen darf der Abstand zur Unterkante der weiß-roten Umrandung der Lichtzeichen nicht weniger als 2,20 m, bei Radwegen und Geh- und Radwegen nicht weniger als 2,50 m betragen. Erforderlichenfalls können Lichtzeichen auch an anderer geeigneter Stelle angebracht werden.
-(5) Bei Lichtzeichen auf Masten ist das Andreaskreuz mit dem Format II in stehender Ausführung anzubringen. Die Anbringung eines Andreaskreuzes mit dem Format III ist zulässig.
-(6) Bei Lichtzeichen auf Masten mit Auslegern ist das Andreaskreuz mit dem Format II in liegender Ausführung neben der vom Fahrbahnrand abgewandten Seite der weiß-roten Umrandung des Lichtzeichens anzubringen. Die Anbringung von Andreaskreuzen mit dem Format III ist zulässig.
-(7) Bei Lichtzeichen oberhalb der Fahrbahn ist das Andreaskreuze mit dem Format III in liegender Form rechts neben der weiß-roten Umrandung des Lichtzeichens anzubringen. Der Abstand zwischen der Unterkante der weiß-roten Umrandung des Lichtzeichens und der Fahrbahn darf nicht weniger als 4,50 m und nur in Ausnahmefällen mehr als 5,50 m betragen.
-(8) Vorrichtungen, auf denen Lichtzeichen nach der letzten Schiene (Rücklichter) angebracht werden, sind in der Regel in einem Abstand von 3 m vor der nächstgelegenen Schiene anzubringen. Dieser Abstand von der nächstgelegenen Schiene ist auf den der Schiene nächstgelegenen Teil des Rücklichtes zu beziehen. Wenn es die örtlichen Verhältnisse erfordern, darf dieser Abstand so weit verringert werden, als dem andere gesetzliche Bestimmungen nicht entgegenstehen.
+(4) Bei Lichtzeichen auf Masten ist das Andreaskreuz mit dem Format II in stehender Ausführung anzubringen. Die Anbringung eines Andreaskreuzes mit dem Format III ist zulässig.
+(5) Bei Lichtzeichen auf Masten mit Auslegern ist das Andreaskreuz mit dem Format II in liegender Ausführung neben der vom Fahrbahnrand abgewandten Seite der weiß-roten Umrandung des Lichtzeichens anzubringen. Die Anbringung von Andreaskreuzen mit dem Format III ist zulässig.
+(6) Bei Lichtzeichen oberhalb der Fahrbahn ist das Andreaskreuze mit dem Format III in liegender Form rechts neben der weiß-roten Umrandung des Lichtzeichens anzubringen. Der Abstand zwischen der Unterkante der weiß-roten Umrandung des Lichtzeichens und der Fahrbahn darf nicht weniger als 4,50 m und nur in Ausnahmefällen mehr als 5,50 m betragen.
+(7) Vorrichtungen, auf denen Lichtzeichen nach der letzten Schiene (Rücklichter) angebracht werden, sind in der Regel in einem Abstand von 3 m vor der nächstgelegenen Schiene anzubringen. Dieser Abstand von der nächstgelegenen Schiene ist auf den der Schiene nächstgelegenen Teil des Rücklichtes zu beziehen. Wenn es die örtlichen Verhältnisse erfordern, darf dieser Abstand so weit verringert werden, als dem andere gesetzliche Bestimmungen nicht entgegenstehen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40140474","since":"2012-09-01"} -->
+<!-- {"label":"§ 30","id":"NOR40256203","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
 
 **Andreaskreuze, Lichtzeichen und Schrankenantriebe mit Schrankenbäumen bei der Sicherung durch Lichtzeichen mit Schranken**
-§ 30. (1) Schrankenantriebe, an die der Schrankenbaum parallel zum Gleis angebracht wird, sind unter Berücksichtigung des erforderlichen Seitenabstandes zum Fahrbahnrand in der Regel in einem Abstand von 3 m vor der nächstgelegenen Schiene aufzustellen. Dieser Abstand von der nächstgelegenen Schiene ist auf den der Schiene nächstgelegenen Teil des Schrankenantriebes zu beziehen. Wenn es die örtlichen Verhältnisse erfordern, darf dieser Abstand so weit verringert werden, als dem andere gesetzliche Bestimmungen nicht entgegenstehen. Andernfalls sind die Schrankenantriebe unter Berücksichtigung des erforderlichen Seitenabstandes zum Fahrbahnrand so aufzustellen, dass die Schrankenantriebe oder die daran angebrachten Schrankenbäume nicht näher als 3 m an die nächstgelegenen Schiene heranragen. Dieser Abstand von der nächstgelegenen Schiene ist auf den der Schiene nächstgelegenen Teil des Schrankenantriebes beziehungsweise auf die Spitze des Schrankenbaumes zu beziehen. Wenn es die örtlichen Verhältnisse erfordern, darf dieser Abstand so weit verringert werden, als dem andere gesetzliche Bestimmungen nicht entgegenstehen.
+§ 30. (1) Schrankenantriebe, an die der Schrankenbaum parallel zum Gleis angebracht wird, sind unter Berücksichtigung des erforderlichen Seitenabstandes zum Fahrbahnrand in der Regel in einem Abstand von 3 m vor der nächstgelegenen Schiene aufzustellen. Dieser Abstand von der nächstgelegenen Schiene ist auf den der Schiene nächstgelegenen Teil des Schrankenantriebes zu beziehen. Wenn es die örtlichen Verhältnisse erfordern, darf dieser Abstand so weit verringert werden, als dem andere gesetzliche Bestimmungen nicht entgegenstehen. Andernfalls sind die Schrankenantriebe unter Berücksichtigung des erforderlichen Seitenabstandes zum Fahrbahnrand so aufzustellen, dass die Schrankenantriebe oder die daran angebrachten Schrankenbäume nicht näher als 3 m an die nächstgelegenen Schienen heranragen. Dieser Abstand von der nächstgelegenen Schiene ist auf den der Schiene nächstgelegenen Teil des Schrankenantriebes beziehungsweise auf die Spitze des Schrankenbaumes zu beziehen. Wenn es die örtlichen Verhältnisse erfordern, darf dieser Abstand so weit verringert werden, als dem andere gesetzliche Bestimmungen nicht entgegenstehen.
 (2) Die Schrankenantriebe sind so aufzustellen, dass zwischen Fahrbahnrand und Schrankenantrieb
 - 1. im Ortsgebiet ein Abstand von 0,30 m nicht unterschritten und
 - 2. auf Freilandstraßen ein Abstand von 1 m nur in Ausnahmefällen unterschritten
@@ -370,13 +379,13 @@ wird.
 (2) Legt das Eisenbahnunternehmen im Verfahren betreffend die Entscheidung über die Sicherung der Eisenbahnkreuzung glaubhaft dar, dass der Sichtraum im Einvernehmen mit allenfalls betroffenen Dritten oder im Einvernehmen mit dem Träger der Straßenbaulast, beispielsweise durch Veränderung des Kreuzungswinkels zwischen der Eisenbahn und der Straße oder durch die Beseitigung von Sichthindernissen, im erforderlichen Ausmaß gemäß Abs. 1 Z 2 mit wirtschaftlich vertretbaren Mitteln hergestellt werden kann und liegen die übrigen Voraussetzungen des Abs. 1 vor, kann die Behörde die Sicherung der Eisenbahnkreuzung durch Gewährleisten des erforderlichen Sichtraumes unter der Bedingung anordnen, dass der erforderliche Sichtraum innerhalb einer von der Behörde zu bestimmenden Frist herzustellen ist.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40140480","since":"2012-09-01"} -->
+<!-- {"label":"§ 36","id":"NOR40256204","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
 
 **Sicherung durch Abgabe akustischer Signale vom Schienenfahrzeug aus**
-§ 36. (1) Eine Eisenbahnkreuzung mit Fußgängerverkehr allein, Radfahrverkehr allein oder Fußgänger- und Radfahrverkehr kann durch Abgabe akustischer Signale vom Schienenfahrzeug aus gesichert werden, wenn
-- 1. die örtlich zulässige Geschwindigkeit auf der Bahn im Bereich der Eisenbahnkreuzung mit Radfahrverkehr allein oder Fußgänger- und Radfahrverkehr nicht mehr als 80 km/h beträgt oder, falls auf der Eisenbahnkreuzung Fußgängerverkehr allein stattfindet, die örtlich zulässige Geschwindigkeit auf der Bahn im Bereich der Eisenbahnkreuzung nicht mehr als 90 km/h beträgt und
+§ 36. (1) Eine Eisenbahnkreuzung mit Fußgängerverkehr allein, Radfahrverkehr allein oder Fußgänger- und Radfahrverkehr allein kann durch Abgabe akustischer Signale vom Schienenfahrzeug aus gesichert werden, wenn
+- 1. die örtlich zulässige Geschwindigkeit auf der Bahn im Bereich der Eisenbahnkreuzung mit Radfahrverkehr allein oder Fußgänger- und Radfahrverkehr allein nicht mehr als 80 km/h beträgt oder, falls auf der Eisenbahnkreuzung Fußgängerverkehr allein stattfindet, die örtlich zulässige Geschwindigkeit auf der Bahn im Bereich der Eisenbahnkreuzung nicht mehr als 90 km/h beträgt und
 - 2. der erforderliche Sichtpunkt höchstens 400 m vom Kreuzungspunkt entfernt ist und
-- 3. dem die örtlichen Verhältnisse nicht entgegen stehen.
+- 3. dem die örtlichen Verhältnisse nicht entgegenstehen.
 (2) Eine Eisenbahnkreuzung mit Fahrzeugverkehr kann durch Abgabe akustischer Signale vom Schienenfahrzeug aus gesichert werden, wenn
 - 1. der gemäß § 45 zu ermittelnde erforderliche Abstand des Sichtpunktes vom Kreuzungspunkt nicht mehr als 120 m beträgt und
 - 2. die durchschnittliche tägliche Verkehrsstärke auf der Straße nicht mehr als 3000 Kraftfahrzeuge innerhalb 24 Stunden beträgt und
@@ -402,16 +411,19 @@ wird.
 (3) In allen anderen Fällen sind die Schranken als zwei- oder mehrteilige Vollschranken auszuführen. Bei Lichtzeichen mit vier- oder mehrteiligen Schranken sind bei Vorliegen der in § 32 normierten Voraussetzungen hinsichtlich der Fahrbahnbreite die Schrankenbäume über die Fahrbahn versetzt zu schließen.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40140483","since":"2012-09-01"} -->
+<!-- {"label":"§ 39","id":"NOR40256205","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
 
 **Sicherung durch Bewachung**
 § 39. (1) Eine Eisenbahnkreuzung kann durch Bewachung gesichert werden, wenn
-- 1. über die Eisenbahnkreuzung im Regelfall innerhalb von 24 Stunden nicht mehr als 20 Zug- und Nebenfahrten stattfinden;
-- 2. über die Eisenbahnkreuzung Verschub erfolgt.
+- 1. die örtlich zulässige Geschwindigkeit auf der Bahn im Bereich der Eisenbahnkreuzung nicht mehr als 80 km/h beträgt,
+- 2. über die Eisenbahnkreuzung im Regelfall innerhalb von 24 Stunden nicht mehr als 20 Zug- und Nebenfahrten stattfinden und
+- 3. dem die Leichtigkeit, Flüssigkeit und Sicherheit des Verkehrs auf der Straße, die Beschaffenheit des sich kreuzenden Verkehrs oder die örtlichen Verhältnisse nicht entgegenstehen.
 (2) Die Bewachung kann durch Bewachungsorgane, Bewachungsorgane mit Hilfseinrichtungen oder durch Bewachungsorgane mit Lichtzeichen erfolgen.
 (3) Die vom Bewachungsorgan gegebenen Armzeichen oder die vom Bewachungsorgan durch Armzeichen und unter Zuhilfenahme von Hilfseinrichtungen gegebenen Zeichen müssen für die Straßenbenützer leicht und rechtzeitig erkennbar sein. Diese sind dann leicht und rechtzeitig erkennbar, wenn sie von den Straßenbenützern bei gehöriger Aufmerksamkeit aus einer solchen Entfernung wahrgenommen werden können, die den Straßenbenützern ein rechtzeitiges Anhalten vor der Eisenbahnkreuzung ermöglicht.
 (4) Die erforderliche Anzahl der Bewachungsorgane richtet sich nach den Anforderungen für eine leichte und rechtzeitige Erkennbarkeit der vom Bewachungsorgan gegebenen Armzeichen oder der vom Bewachungsorgan unter Zuhilfenahme von Hilfseinrichtungen gegebenen Armzeichen und sonstigen Zeichen für die Straßenbenützer. Wird eine Eisenbahnkreuzung durch Bewachungsorgane mit Lichtzeichen gesichert, genügt ein Bewachungsorgan.
-(5) Die Sicherung einer Eisenbahnkreuzung durch Bewachung ist unabhängig von den Anforderungen des Abs. 1 als Maßnahme im Störungsfall gemäß § 95 zulässig.
+(5) Die Sicherung einer Eisenbahnkreuzung durch Bewachung ist unabhängig von der durch der Behörde gemäß § 5 angeordneten Sicherung und den Anforderungen des Abs. 1 Z 2 zulässig
+- 1. als Maßnahme im Störungsfall gemäß § 95 und
+- 2. bei Sicherungen gemäß § 35 und § 36, wenn über die Eisenbahnkreuzung Verschub erfolgt.
 
 ## § 40
 <!-- {"label":"§ 40","id":"NOR40140484","since":"2012-09-01"} -->
@@ -446,18 +458,18 @@ wird.
 § 43. Der Kreuzungspunkt ist der 1 m über dem Schnittpunkt von Straßen- und Gleisachse gedachte Punkt.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40140488","since":"2012-09-01"} -->
+<!-- {"label":"§ 44","id":"NOR40256206","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
 
 **Ermittlung der Lage der Sehpunkte**
 § 44. (1) Die Lage der Sehpunkte ist, sofern kein Anhalten der Straßenfahrzeuge vor der Eisenbahnkreuzung zugrunde zu legen ist, so zu ermitteln, dass Straßenfahrzeuge aus einer Ausgangsgeschwindigkeit von 40 km/h, von 30 km/h, von 20 km/h, von 10 km/h, von 8 km/h und von 6 km/h mit einer Bremsverzögerung von 2,2 m/s² bei Straßenfahrzeugen mit einer Bauartgeschwindigkeit größer als 25 km/h und mit einer Bremsverzögerung von 2,0 m/s² bei Straßenfahrzeugen mit einer Bauartgeschwindigkeit bis 25 km/h und einer Erkennungs- und Reaktionszeit für den Straßenbenützer von 1,2 Sekunden und einer Ansprechzeit der Bremsen von 0,6 Sekunden vor der Eisenbahnkreuzung anhalten können (Anhalteweg). Dem so ermittelten Wert ist bei Straßenfahrzeugen ein Abstand zwischen vorderer Begrenzung des Fahrzeuges und Lenker des Straßenfahrzeuges von 2,0 m hinzuzurechnen.
 (2) Für Fahrräder auf Radwegen oder auf Geh- und Radwegen ist der Ermittlung der Lage des Sehpunktes gemäß Abs. 1 eine Ausgangsgeschwindigkeit von 20 km/h und eine Bremsverzögerung von 4 m/s² zugrunde zu legen. Dem so ermittelten Wert ist bei Fahrrädern ein Abstand zwischen vorderer Begrenzung des Fahrrades und Lenker des Fahrrades von 1,0 m hinzuzurechnen.
 (3) Für Fußgänger auf Gehwegen oder auf Geh- und Radwegen ist der Ermittlung der Lage des Sehpunktes gemäß Abs. 1 eine Geschwindigkeit von 0,8 m/s zugrunde zu legen.
-(4) Das gemäß Abs. 1 bis 3 ermittelte Ergebnis ist mathematisch auf ganze Zahlen zu runden.
+(4) Das gemäß Abs. 1 bis 3 ermittelte Ergebnis ist auf ganze Zahlen aufzurunden.
 (5) Ist ein Anhalten vor der Eisenbahnkreuzung zugrunde zu legen, ist die Lage des Sehpunktes 2 m vor dem Standort des Andreaskreuzes anzunehmen.
 (6) Links und rechts der Bahn können verschiedene Sehpunkte maßgebend sein.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40140489","since":"2012-09-01"} -->
+<!-- {"label":"§ 45","id":"NOR40256207","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
 
 **Ermittlung der erforderlichen Annäherungszeit und der Lage der erforderlichen Sichtpunkte**
 § 45. (1) Die erforderlichen Annäherungszeiten der Schienenfahrzeuge an die Eisenbahnkreuzung und damit die Abstände der erforderlichen, den gemäß § 44 zu bestimmenden Sehpunkten jeweils zugehörigen Sichtpunkte vom Kreuzungspunkt sind so zu ermitteln, dass Straßenbenützer die Annäherung des Schienenfahrzeuges rechtzeitig wahrnehmen und erforderlichenfalls vor der Eisenbahnkreuzung anhalten oder die Eisenbahnkreuzung ungefährdet verlassen können.
@@ -470,11 +482,11 @@ wird.
 - 6. die Fußgänger für das Zurücklegen einer Strecke, die 2 m vor dem Standort des Andreaskreuzes beginnt und 2 m nach der letzten Schiene endet, mit einer Mindestgeschwindigkeit von 0,8 m/s benötigen, zugrunde zu legen.
 Darüber hinaus ist eine Zeit ab dem Zeitpunkt des Verlassens der Eisenbahnkreuzung bis zum Eintreffen des Schienenfahrzeuges im Kreuzungspunkt von 1 Sekunde (Restzeit) hinzuzurechnen.
 (3) Ist der Ermittlung des Abstandes des erforderlichen Sichtpunktes vom Kreuzungspunkt ein Anhalten vor der Eisenbahnkreuzung zugrunde zu legen, ist für das Anfahren von Fahrzeugen gemäß Abs. 2 Z 3 und 4 bis zum Erreichen der Geschwindigkeit gemäß Abs. 2 Z 3 und 4 eine Anfahrbeschleunigung von 0,5 m/s2, von Fahrzeugen gemäß Abs. 2 Z 2 bis zum Erreichen der Geschwindigkeit gemäß Abs. 2 Z 2 eine Anfahrbeschleunigung von 1,0 m/s2 sowie für Radfahrer eine Anfahrbeschleunigung von 0,5 m/s2 bis zum Erreichen der Geschwindigkeit gemäß Abs. 2 Z 5 anzunehmen. Darüber hinaus ist eine Zeit ab dem Zeitpunkt des Verlassens der Eisenbahnkreuzung bis zum Eintreffen des Schienenfahrzeuges im Kreuzungspunkt von 3 Sekunden (Restzeit) hinzuzurechnen.
-(4) Das gemäß Abs. 1 bis 3 ermittelte Ergebnis ist mathematisch auf ganze Zahlen zu runden.
+(4) Das gemäß Abs. 1 bis 3 ermittelte Ergebnis ist auf ganze Zahlen aufzurunden.
 (5) Bei der Ermittlung des erforderlichen Abstandes des Sichtpunktes vom Kreuzungspunkt gemäß Abs. 2 Z 1 bis 4 und Abs. 3 bei Eisenbahnkreuzungen, die nicht in einem Kreuzungswinkel von 90°, von der Gleisachse ausgehend im Uhrzeigersinn zur Straßenachse hin bestimmt, angelegt sind, ist eine Fahrzeugbreite von 2,60 m zu berücksichtigen.
 (6) Bei Eisenbahnkreuzungen für den Fahrzeugverkehr und bei Eisenbahnkreuzungen mit Geh- und Radwegen ist in jedem Fall auch der Abstand des erforderlichen Sichtpunktes vom Kreuzungspunkt für den Fußgängerverkehr zu ermitteln.
 (7) Eisenbahnkreuzungen mit Geh- und Radwegen oder Radwegen können wie Eisenbahnkreuzungen mit Gehwegen behandelt werden, wenn Einrichtungen vorhanden sind, die eine Benützung der Eisenbahnkreuzung nur mit geschobenen Fahrrädern ermöglichen.
-(8) Die Ermittlung der Abstände der erforderlichen, den gemäß § 44 zu bestimmenden Sehpunkten jeweils zugehörigen Sichtpunkten vom Kreuzungspunkt hat mit dem Ergebnis aus den Ermittlungen gemäß Abs. 1 bis 6 und der örtlich zulässigen Geschwindigkeit auf der Bahn im Bereich der Eisenbahnkreuzung zu erfolgen.
+(8) Die Ermittlung der Abstände der erforderlichen, den gemäß § 44 zu bestimmenden Sehpunkten jeweils zugehörigen Sichtpunkten vom Kreuzungspunkt hat mit dem Ergebnis aus den Ermittlungen gemäß Abs. 1 bis 7 und der örtlich zulässigen Geschwindigkeit auf der Bahn im Bereich der Eisenbahnkreuzung zu erfolgen.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40140490","since":"2012-09-01"} -->
@@ -497,10 +509,10 @@ Bei der Bezeichnung „links der Bahn“ und „rechts der Bahn“ sowie „Anfa
 (4) Zur Herstellung des erforderlichen Sichtraumes dürfen Verkehrsspiegel nicht verwendet werden.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40140492","since":"2012-09-01"} -->
+<!-- {"label":"§ 48","id":"NOR40256208","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
 
 **Ermittlung des vorhandenen Sichtraumes**
-§ 48. (1) Der Ermittlung des vorhandenen Sichtraumes vom jeweiligen, gemäß § 44 zu ermittelnden Sehpunkt aus ist ein Sichtwinkel aus dem Straßenfahrzeug nach links von 1000 und nach rechts von 900 zugrunde zu legen.
+§ 48. (1) Der Ermittlung des vorhandenen Sichtraumes vom jeweiligen, gemäß § 44 zu ermittelnden Sehpunkt aus ist ein Sichtwinkel aus dem Straßenfahrzeug nach links von 100° und nach rechts von 90° zugrunde zu legen.
 (2) Der vorhandene Sichtraum ist nach Maßgabe des Abs. 1 und unter Zugrundelegung des gemäß § 46 Abs. 2 zu ermittelnden erforderlichen Sichtraumes vom jeweiligen Sehpunkt aus vor Ort zu ermitteln. Dabei ist festzustellen, ob vom jeweiligen Sehpunkt aus die Sicht auf ein sich im erforderlichen Sichtraum ab dem jeweils zugehörigen, erforderlichen Sichtpunkt der Eisenbahnkreuzung näherndes Schienenfahrzeug uneingeschränkt gegeben ist.
 (3) Ist die gemäß Abs. 2 festzustellende Sicht nicht uneingeschränkt gegeben, ist auf Grund der örtlichen Verhältnisse festzustellen, ob die Einschränkung der Sicht als wesentlich im Sinne des § 49 anzusehen ist.
 
@@ -524,11 +536,11 @@ Bei der Bezeichnung „links der Bahn“ und „rechts der Bahn“ sowie „Anfa
 (2) Liegen vor dem Befahren der Eisenbahnkreuzung ab dem erforderlichen Sichtpunkt sichtbehindernde Verhältnisse vor, ist die Geschwindigkeit so weit herabzusetzen, dass der gemäß § 45 mit dieser Geschwindigkeit zu ermittelnde erforderliche Abstand des Sichtpunktes vom Kreuzungspunkt nicht mehr als 120 m beträgt. Diese Geschwindigkeit ist ab dem für diese Geschwindigkeit auf der Bahn erforderlichen Sichtpunkt bis zum Erreichen der Eisenbahnkreuzung einzuhalten. Ab dem für diese Geschwindigkeit auf der Bahn erforderlichen Sichtpunkt sind gleichzeitig bis zum Erreichen der Eisenbahnkreuzung wiederholt akustische Signale vom Schienenfahrzeug aus abzugeben. Der für diese verminderte Geschwindigkeit auf der Bahn erforderliche Sichtpunkt ist anzuzeigen.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40140496","since":"2012-09-01"} -->
+<!-- {"label":"§ 52","id":"NOR40256209","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
 
 **Maßnahmen bei vorübergehender Einschränkung des erforderlichen Sichtraumes bei der Sicherung durch Gewährleisten des erforderlichen Sichtraumes**
 § 52. (1) Wird der bei der Sicherung durch Gewährleisten des erforderlichen Sichtraumes der Entscheidung der Behörde zugrunde gelegte erforderliche Sichtraum vorübergehend eingeschränkt, kann das Eisenbahnunternehmen für die Dauer der vorübergehenden Einschränkung, sofern die Sicherung durch Gewährleisten des erforderlichen Sichtraumes beibehalten werden kann, die den Verhältnissen entsprechenden, die Eisenbahnkreuzung sichernden Vorschriftszeichen „Geschwindigkeitsbeschränkung (Erlaubte Höchstgeschwindigkeit)“ oder Vorschriftszeichen „Halt“, erforderlichenfalls unter gleichzeitiger Herabsetzung der Geschwindigkeit auf der Bahn nach Maßgabe des vorhandenen Sichtraumes, anbringen.
-(2) Ist dies nicht möglich, kann das Eisenbahnunternehmen vor Eisenbahnkreuzungen mit Fahrzeugverkehr oder mit Radfahrverkehr allein oder mit Fußgänger- und Radfahrverkehr das Vorschriftszeichen „Halt“ mit der Zusatztafel „auf Pfeifsignal achten“ anbringen. Bei Fußgängerverkehr allein ist die Zusatztafel „auf Pfeifsignalachten“ anzubringen. Bei Fahrzeugverkehr ist zusätzlich die Geschwindigkeit auf der Bahn so weit herabzusetzen, dass der gemäß § 45 zu ermittelnde Abstand des erforderlichen Sichtpunktes vom Kreuzungspunkt 120 m nicht überschreitet. Der jeweils erforderliche Sichtpunkt ist anzuzeigen. Ab diesem Signal sind bis zum Erreichen der Eisenbahnkreuzung wiederholt akustische Signale vom Schienenfahrzeug aus abzugeben.
+(2) Ist dies nicht möglich, kann das Eisenbahnunternehmen vor Eisenbahnkreuzungen mit Fahrzeugverkehr oder mit Radfahrverkehr allein oder mit Fußgänger- und Radfahrverkehr allein das Vorschriftszeichen „Halt“ mit der Zusatztafel „auf Pfeifsignal achten“ anbringen. Bei Fußgängerverkehr allein ist die Zusatztafel „auf Pfeifsignal achten“ anzubringen. Bei Fahrzeugverkehr ist zusätzlich die Geschwindigkeit auf der Bahn so weit herabzusetzen, dass der gemäß § 45 zu ermittelnde Abstand des erforderlichen Sichtpunktes vom Kreuzungspunkt 120 m, bei Eisenbahnkreuzungen mit Fußgängerverkehr allein, mit Radfahrverkehr allein oder mit Fußgänger- und Radfahrverkehr allein 400 m nicht überschreitet. Der jeweils erforderliche Sichtpunkt ist anzuzeigen. Ab diesem Signal sind bis zum Erreichen der Eisenbahnkreuzung wiederholt akustische Signale vom Schienenfahrzeug aus abzugeben.
 (3) Die angebrachten Vorschriftszeichen haben die Wirkung, als ob sie von der Behörde angeordnet worden wären. Hievon ist unverzüglich die nächste Polizeidienststelle zu verständigen.
 (4) Die Beseitigung der vorübergehenden Einschränkung des erforderlichen Sichtraumes ist vom Eisenbahnunternehmen unverzüglich zu veranlassen.
 
@@ -590,12 +602,13 @@ Bei der Bezeichnung „links der Bahn“ und „rechts der Bahn“ sowie „Anfa
 § 60. Befindet sich zwischen dem Signal gemäß § 58 Abs. 1 und der zugehörigen Eisenbahnkreuzung eine Eisenbahnkreuzung, die durch Gewährleisten des erforderlichen Sichtraumes gesichert ist, ist statt dem Signal gemäß § 58 Abs. 1 ein Signal gemäß § 59 Abs. 1 zu verwenden. Das Ende dieser Gruppe von Eisenbahnkreuzungen ist durch ein Signal gemäß § 59 Abs. 2 zu kennzeichnen.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40140505","since":"2012-09-01"} -->
+<!-- {"label":"§ 61","id":"NOR40256210","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
 
 **Bestimmungen für geschobene Fahrten von Schienenfahrzeugen**
 § 61. (1) Geschobene Fahrten von Schienenfahrzeugen, deren erstes Fahrzeug zur Abgabe akustischer Signale vom Schienenfahrzeug aus nicht eingerichtet ist, dürfen sich mit ihrer Spitze Eisenbahnkreuzungen mit Fußgängerverkehr allein, Radfahrverkehr allein oder Fußgänger- und Radfahrverkehr nur mit jener Geschwindigkeit nähern, mit der ab mindestens 100 m vor der Eisenbahnkreuzung bis zur Eisenbahnkreuzung die erforderliche Annäherungszeit gemäß § 55 gewahrt wird.
 (2) Geschobene Fahrten von Schienenfahrzeugen, deren erstes Fahrzeug zur Abgabe akustischer Signale vom Schienenfahrzeug aus nicht eingerichtet ist, dürfen sich mit ihrer Spitze Eisenbahnkreuzungen mit Fahrzeugverkehr nur mit jener Geschwindigkeit nähern, mit der ab höchstens 120 m vor der Eisenbahnkreuzung bis zur Eisenbahnkreuzung die erforderliche Annäherungszeit gemäß § 55 gewahrt wird.
 (3) Die akustischen Signale sind ab dem Signal gemäß § 58 wiederholt (mindestens dreimal) zu geben.
+(4) Sofern die Abs. 1 bis 3 nicht eingehalten werden können, ist die Eisenbahnkreuzung im Sinne des § 39 zu bewachen.
 
 ## § 62
 <!-- {"label":"§ 62","id":"NOR40140506","since":"2012-09-01"} -->
@@ -620,19 +633,19 @@ Bei der Bezeichnung „links der Bahn“ und „rechts der Bahn“ sowie „Anfa
 (5) Erfolgt die Anschaltung der Lichtzeichen, die sich unter Deckung eines Signals, jedoch ohne Abhängigkeit zu diesem deckenden Signal befinden, nicht fahrtbewirkt und obliegt dem Bediener der Lichtzeichen auch die Bedienung des deckenden Signals, hat der Bediener bei der Freistellung des deckenden Signals sicherzustellen, dass die Freistellung des deckenden Signals erst dann erfolgt, nachdem die Lichtzeichen den Straßenbenützern entsprechend der erforderlichen Annäherungszeit Halt gebieten. Muss abweichend davon das deckende Signal ohne vorherige Anschaltung der Lichtzeichen vom Bediener in Freistellung gebracht werden, hat die Anschaltung der Lichtzeichen durch den Bediener unter Einhaltung der erforderlichen Annäherungszeit des Schienenfahrzeuges gemäß § 63 so spät wie möglich zu erfolgen.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40140509","since":"2012-09-01"} -->
+<!-- {"label":"§ 65","id":"NOR40256211","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
 
 **Erforderliche Annäherungszeit des Schienenfahrzeuges bei fahrtbewirkter Einschaltung der Lichtzeichen und Fernüberwachung**
-§ 65. Bei der Ermittlung der erforderlichen Annäherungszeit des Schienenfahrzeuges an die Eisenbahnkreuzung bei fahrtbewirkter Anschaltung der Lichtzeichen gemäß § 63 und Fernüberwachung ist davon auszugehen, dass Straßenfahrzeuge vor der Eisenbahnkreuzung anhalten. Für das Anfahren bis zum Erreichen der Mindestgeschwindigkeit gemäß § 45 innerhalb der gemäß Anlage 1 zu ermittelnden Sperrstrecke d von Fahrzeugen gemäß § 45 Abs. 2 Z. 2 ist eine Anfahrbeschleunigung von 1,0 m/s2, für das Anfahren von Fahrzeugen gemäß § 45 Abs. 2 Z. 3 und 4 ist eine Anfahrbeschleunigung von 0,5 m/s2 und für Radfahrer gemäß § 45 Abs. 2 Z 5 eine Anfahrbeschleunigung von 0,5 m/s2 anzunehmen. Für Fußgänger ist die gemäß Anlage 1 zu ermittelnde Sperrstrecke dF zugrunde zu legen. Zusätzlich sind ab dem Ende des Räumvorganges der Eisenbahnkreuzung durch die Straßenbenützer bis zum Eintreffen des Schienenfahrzeuges auf der Eisenbahnkreuzung eine Zeit von drei Sekunden (Restzeit) sowie die für die sicherungstechnischen Schaltfolgen und dazugehörigen Abfragen diesbezüglicher Daten aus elektronischen Systemen erforderlichen Zeiten (Technikzeiten) zu berücksichtigen. Das Ergebnis der so ermittelten erforderlichen Annäherungszeit des Schienenfahrzeuges ist mathematisch auf ganze Zahlen zu runden.
+§ 65. Bei der Ermittlung der erforderlichen Annäherungszeit des Schienenfahrzeuges an die Eisenbahnkreuzung bei fahrtbewirkter Anschaltung der Lichtzeichen gemäß § 63 und Fernüberwachung ist davon auszugehen, dass Straßenfahrzeuge vor der Eisenbahnkreuzung anhalten. Für das Anfahren bis zum Erreichen der Mindestgeschwindigkeit gemäß § 45 innerhalb der gemäß Anlage 1 zu ermittelnden Sperrstrecke d von Fahrzeugen gemäß § 45 Abs. 2 Z 2 ist eine Anfahrbeschleunigung von 1,0 m/s2, für das Anfahren von Fahrzeugen gemäß § 45 Abs. 2 Z 3 und 4 ist eine Anfahrbeschleunigung von 0,5 m/s2 und für Radfahrer gemäß § 45 Abs. 2 Z 5 eine Anfahrbeschleunigung von 0,5 m/s2 anzunehmen. Für Fußgänger ist die gemäß Anlage 1 zu ermittelnde Sperrstrecke dF zugrunde zu legen. Zusätzlich sind ab dem Ende des Räumvorganges der Eisenbahnkreuzung durch die Straßenbenützer bis zum Eintreffen des Schienenfahrzeuges auf der Eisenbahnkreuzung eine Zeit von drei Sekunden (Restzeit) sowie die für die sicherungstechnischen Schaltfolgen und dazugehörigen Abfragen diesbezüglicher Daten aus elektronischen Systemen erforderlichen Zeiten (Technikzeiten) zu berücksichtigen. Das Ergebnis der so ermittelten erforderlichen Annäherungszeit des Schienenfahrzeuges ist auf ganze Zahlen aufzurunden.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40140510","since":"2012-09-01"} -->
+<!-- {"label":"§ 66","id":"NOR40256212","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
 
 **Erforderliche Annäherungszeit des Schienenfahrzeuges bei fahrtbewirkter Einschaltung der Lichtzeichen und Triebfahrzeugführerüberwachung**
-§ 66. (1) Die erforderliche Annäherungszeit des Schienenfahrzeuges bei fahrtbewirkter Einschaltung der Lichtzeichen gemäß § 63 und Triebfahrzeugführerüberwachung, mit der die ordnungsgemäße Funktion der Lichtzeichen überwacht wird, setzt sich zusammen
-- 1. aus dem für die örtlich zulässige Geschwindigkeit auf der Bahn zwischen dem Überwachungssignal und der Eisenbahnkreuzung erforderlichen Bremsweg für das Schienenfahrzeug und
-- 2. aus der Wegstrecke, die vom Schienenfahrzeug innerhalb einer Zeit von 13 Sekunden mit der örtlich zulässigen Geschwindigkeit zwischen Einschaltstelle und dem Überwachungssignal durchfahren wird und
-- 3. aus den für die sicherungstechnischen Schaltfolgen und dazugehörigen Abfragen diesbezüglicher Daten aus elektronischen Systemen erforderlichen Zeiten (Technikzeiten).
+§ 66. (1) Die erforderliche Annäherungszeit des Schienenfahrzeuges bei fahrtbewirkter Einschaltung der Lichtzeichen gemäß § 63 und Triebfahrzeugführerüberwachung, mit der die ordnungsgemäße Funktion der Lichtzeichen überwacht wird, setzt sich zusammen aus
+- 1. der zum Zurücklegen der Strecke zwischen dem auf Bremsweglänge vor der Eisenbahnkreuzung stehenden Eisenbahnkreuzungsüberwachungssignal und der Eisenbahnkreuzung mit der örtlich zulässigen Geschwindigkeit auf der Bahn notwendigen Zeit,
+- 2. einer Zeit von 13 Sekunden (4 Sekunden gelbes nicht blinkendes Licht und 9 Sekunden Signalbeobachtungszeit) und
+- 3. den für die sicherungstechnischen Schaltfolgen und dazugehörigen Abfragen diesbezüglicher Daten aus elektronischen Systemen erforderlichen Zeiten (Technikzeiten).
 Darüber hinaus ist die erforderliche Annäherungszeit des Schienenfahrzeuges wie bei Lichtzeichen und Fernüberwachung gemäß § 65 zu ermitteln. Der größere der sich hierbei ergebenden Werte ist maßgebend.
 (2) Die erforderliche Annäherungszeit des Schienenfahrzeuges bei fahrtbewirkter Einschaltung der Lichtzeichen gemäß § 63 und Triebfahrzeugführerüberwachung, mit der der ordnungsgemäße Zustand der Lichtzeichen überwacht wird, ist wie für Lichtzeichen und Fernüberwachung zu ermitteln.
 
@@ -651,7 +664,7 @@ Darüber hinaus ist die erforderliche Annäherungszeit des Schienenfahrzeuges wi
 § 68. Erfolgt die Anschaltung der Lichtzeichen mit Schranken fahrtbewirkt, ist der Zeitpunkt des Einschaltens der Lichtzeichen bei Lichtzeichen mit Schranken so zu bemessen, dass Straßenbenützer, die sich zum Zeitpunkt der Anschaltung der Lichtzeichen auf der Eisenbahnkreuzung befinden, diese noch gefahrlos verlassen können und die Schrankenbäume beim Eintreffen des Schienenfahrzeuges auf der Eisenbahnkreuzung geschlossen sind (erforderliche Annäherungszeit des Schienenfahrzeuges).
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40140513","since":"2012-09-01"} -->
+<!-- {"label":"§ 69","id":"NOR40256213","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
 
 § 69. (1) Erfolgt die Anschaltung der Lichtzeichen mit Schranken nicht fahrtbewirkt und ergibt sich aus den nachfolgenden Bestimmungen nichts anderes, hat diese
 - 1. bei Lichtzeichen mit Halbschranken unter Einhaltung der jeweils erforderlichen Annäherungszeit des Schienenfahrzeuges gemäß § 68;
@@ -674,19 +687,19 @@ so spät wie möglich zu erfolgen.
 - 3. die Lichtzeichen mit vierteiligen Vollschranken mit versetztem Schließen der Schrankenbäume entsprechend der erforderlichen Annäherungszeit des Schienenfahrzeuges gemäß § 68
 den Straßenbenützern Halt gebieten.
 Für den Zeitpunkt der Freistellung des deckenden Signals darf die Fahrzeit vom deckenden Signal bis zur Eisenbahnkreuzung in die erforderliche Annäherungszeit des Schienenfahrzeuges eingerechnet werden, wenn zum Zeitpunkt der Freistellung des deckenden Signals das gelbe, nicht blinkende Licht beziehungsweise das rote, nicht blinkende Licht leuchtet und sichergestellt ist, dass die Schrankenbäume die offene Endlage verlassen haben und weiters die Fahrzeit zwischen dem deckenden Signal und der Eisenbahnkreuzung ausreicht, dass die Schrankenbäume beim Eintreffen des Schienenfahrzeuges auf der Eisenbahnkreuzung geschlossen sind. Reicht die Fahrzeit zwischen dem deckenden Signal und der Eisenbahnkreuzung nicht aus, dass die Schrankenbäume beim Eintreffen des Schienenfahrzeuges auf der Eisenbahnkreuzung geschlossen sind, ist der Zeitpunkt der Freistellung des deckenden Signales so festzulegen, dass die erforderliche Annäherungszeit des Schienenfahrzeuges gewahrt bleibt.
-(5) Erfolgt die Anschaltung der Lichtzeichen mit Schranken, die sich unter Deckung eines Signals, jedoch ohne Abhängigkeit zu diesem deckenden Signal befinden, nicht fahrtbewirkt und obliegt dem Bediener der Lichtzeichen mit Schranken auch die Bedienung des deckenden Signals, ist bei der Freistellung des deckenden Signals sicherzustellen, dass die Freistellung des deckenden Signals erst dann erfolgt, nachdem
-- 1. die Lichtzeichen mit Halbschranken entsprechend der erforderlichen Annäherungszeit des Schienenfahrzeuges gemäß § 68;
-- 2. die Lichtzeichen mit Vollschranken mit gleichzeitigem Schließen der Schrankenbäume entsprechend der erforderlichen Annäherungszeit des Schienenfahrzeuges gemäß § 68 oder
-- 3. die Lichtzeichen mit vierteiligen Vollschranken mit versetztem Schließen der Schrankenbäume entsprechend der erforderlichen Annäherungszeit des Schienenfahrzeuges gemäß § 68
+(5) Erfolgt die Anschaltung der Lichtzeichen mit Schranken, die sich unter Deckung eines Signals, jedoch ohne Abhängigkeit zu diesem deckenden Signal befinden, nicht fahrtbewirkt und obliegt dem Bediener der Lichtzeichen mit Schranken auch die Bedienung des deckenden Signals, ist bei der Freistellung des deckenden Signals sicherzustellen, dass diese Freistellung erst dann erfolgt, nachdem
+- 1. die Lichtzeichen mit Halbschranken mindestens entsprechend der erforderlichen Annäherungszeit des Schienenfahrzeuges gemäß § 68 oder
+- 2. die Lichtzeichen mit Vollschranken mit gleichzeitigem Schließen der Schrankenbäume mindestens entsprechend der erforderlichen Annäherungszeit des Schienenfahrzeuges gemäß § 68 oder
+- 3. die Lichtzeichen mit vierteiligen Vollschranken mit versetztem Schließen der Schrankenbäume mindestens entsprechend der erforderlichen Annäherungszeit des Schienenfahrzeuges gemäß § 68
 den Straßenbenützern Halt gebieten.
-Muss abweichend davon das deckende Signal ohne vorherige Anschaltung der Lichtzeichen mit Schranken vom Bediener in Freistellung gebracht werden, hat die Anschaltung so zeitgerecht zu erfolgen, dass
-- 1. bei Lichtzeichen mit Halbschranken die erforderliche Annäherungszeit des Schienenfahrzeuges gemäß § 68,
-- 2. bei Lichtzeichen mit Vollschranken mit gleichzeitigem Schließen der Schrankenbäume die erforderliche Annäherungszeit des Schienenfahrzeuges gemäß § 68 oder
-- 3. bei Lichtzeichen mit vierteiligen Vollschranken mit versetztem Schließen der Schrankenbäume die erforderliche Annäherungszeit des Schienenfahrzeuges gemäß § 68
+(6) Muss abweichend von Abs. 5 das deckende Signal ohne vorherige Anschaltung der Lichtzeichen mit Schranken vom Bediener freigestellt werden, hat die Anschaltung so zeitgerecht zu erfolgen, dass
+- 1. bei Lichtzeichen mit Halbschranken mindestens die erforderliche Annäherungszeit des Schienenfahrzeuges gemäß § 68 oder
+- 2. bei Lichtzeichen mit Vollschranken mit gleichzeitigem Schließen der Schrankenbäume mindestens die erforderliche Annäherungszeit des Schienenfahrzeuges gemäß § 68 oder
+- 3. bei Lichtzeichen mit vierteiligen Vollschranken mit versetztem Schließen der Schrankenbäume mindestens die erforderliche Annäherungszeit des Schienenfahrzeuges gemäß § 68
 gewahrt ist.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40140514","since":"2012-09-01"} -->
+<!-- {"label":"§ 70","id":"NOR40256214","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
 
 **Erforderliche Annäherungszeit des Schienenfahrzeuges bei fahrtbewirkter Anschaltung der Lichtzeichen mit Halbschranken und Fernüberwachung**
 § 70. (1) Die erforderliche Annäherungszeit des Schienenfahrzeuges bei fahrtbewirkter Anschaltung der Lichtzeichen mit Halbschranken und Fernüberwachung setzt sich zusammen aus:
@@ -700,10 +713,10 @@ gewahrt ist.
 - 3. der Schließzeit für die Schrankenbäume (diese hat in der Regel 10 Sekunden zu betragen und darf 12 Sekunden nicht überschreiten sowie 6 Sekunden nicht unterschreiten), sofern diese Zeit in Verbindung mit dem Anhaltegebot vor dem Schrankenschließen für das vollständige Verlassen der Eisenbahnkreuzung durch die Straßenbenützer ausreichend ist, oder der Schließzeit für die Schrankenbäume und der zur Schließzeit noch erforderlichen Zeit für das vollständige Verlassen der Eisenbahnkreuzung durch die Straßenbenützer,
 - 4. einer Restzeit ab der geschlossenen Endstellung der Schrankenbäume beziehungsweise ab dem vollständigen Verlassen der Eisenbahnkreuzung durch die Straßenbenützer bis zum Eintreffen des Schienenfahrzeuges auf der Eisenbahnkreuzung von 6 Sekunden und
 - 5. den für die sicherungstechnischen Schaltfolgen und dazugehörigen Abfragen diesbezüglicher Daten aus elektronischen Systemen erforderlichen Zeiten (Technikzeiten).
-(3) Bei der Ermittlung der Dauer des Anhaltegebotes vor dem Schrankenschließen ist davon auszugehen, dass Straßenfahrzeuge vor der Eisenbahnkreuzung anhalten. Für das Anfahren bis zum Erreichen der Mindestgeschwindigkeit gemäß § 46 innerhalb der gemäß Anlage 1 zu ermittelnden Sperrstrecke d1 von Fahrzeugen gemäß § 45 Abs. 1 Z. 2 ist eine Anfahrbeschleunigung von 1,0 m/s2, für das Anfahren von Fahrzeugen gemäß § 45 Abs. 1 Z 3 und 4 ist eine Anfahrbeschleunigung von 0,5 m/s2 und für Radfahrer gemäß § 45 Abs. 1 Z 5 eine Anfahrbeschleunigung von 0,5 m/s2 anzunehmen. Für Fußgänger ist die gemäß Anlage 1 zu ermittelnde Sperrstrecke dF zugrunde zu legen. Das Ergebnis der so ermittelten erforderlichen Dauer des Anhaltegebotes vor dem Schrankenschließen bei Lichtzeichen mit Halbschranken ist mathematisch auf ganze Zahlen zu runden.
+(3) Bei der Ermittlung der Dauer des Anhaltegebotes vor dem Schrankenschließen ist davon auszugehen, dass Straßenfahrzeuge vor der Eisenbahnkreuzung anhalten. Für das Anfahren bis zum Erreichen der Mindestgeschwindigkeit gemäß § 45 innerhalb der gemäß Anlage 1 zu ermittelnden Sperrstrecke d1 von Fahrzeugen gemäß § 45 Abs. 2 Z 2 ist eine Anfahrbeschleunigung von 1,0 m/s2, für das Anfahren von Fahrzeugen gemäß § 45 Abs. 2 Z 3 und 4 eine Anfahrbeschleunigung von 0,5 m/s2 und für Radfahrer gemäß § 45 Abs. 2 Z 5 eine Anfahrbeschleunigung von 0,5 m/s2 anzunehmen. Für Fußgänger ist die gemäß Anlage 1 zu ermittelnde Sperrstrecke dF zugrunde zu legen. Das Ergebnis der so ermittelten erforderlichen Dauer des Anhaltegebotes vor dem Schrankenschließen bei Lichtzeichen mit Halbschranken ist auf ganze Zahlen aufzurunden.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40140515","since":"2012-09-01"} -->
+<!-- {"label":"§ 71","id":"NOR40256215","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
 
 **Erforderliche Annäherungszeit des Schienenfahrzeuges bei fahrtbewirkter Anschaltung der Lichtzeichen mit Vollschranken mit gleichzeitigem Schließen der Schrankenbäume und bei Lichtzeichen mit vierteiligen Vollschranken mit versetztem Schließen der Schrankenbäume und Fernüberwachung**
 § 71. (1) Die erforderliche Annäherungszeit des Schienenfahrzeuges bei fahrtbewirkter Anschaltung der Lichtzeichen mit Vollschranken mit gleichzeitigem Schließen der Schrankenbäume setzt sich zusammen aus:
@@ -717,7 +730,7 @@ gewahrt ist.
 - 3. der Schließzeit für die Schrankenbäume (diese hat in der Regel 10 Sekunden zu betragen und darf 12 Sekunden nicht überschreiten sowie 8 Sekunden nicht unterschreiten),
 - 4. einer Restzeit von der geschlossenen Endstellung der Schrankenbäume bis zum Eintreffen des Schienenfahrzeuges auf der Eisenbahnkreuzung von 6 Sekunden und
 - 5. den für die sicherungstechnischen Schaltfolgen und dazugehörigen Abfragen diesbezüglicher Daten aus elektronischen Systemen erforderlichen Zeiten (Technikzeiten).
-(3) Bei der Ermittlung der Dauer des Anhaltegebotes vor dem Schrankenschließen bei Lichtzeichen mit Vollschranken und gleichzeitigem Schließen der Schrankenbäume ist davon auszugehen, dass Straßenfahrzeuge vor der Eisenbahnkreuzung anhalten. Für das Anfahren bis zum Erreichen der Mindestgeschwindigkeit gemäß § 45 innerhalb der gemäß Anlage 1 zu ermittelnden Sperrstrecke d von Fahrzeugen gemäß § 45 Abs. 1 Z. 2 eine Anfahrbeschleunigung von 1,0 m/s2 und für das Anfahren von Fahrzeugen gemäß § 45 Abs. 1 Z. 3 und 4 eine Anfahrbeschleunigung von 0,5 m/s2 sowie für Radfahrer gemäß § 45 Abs. 1 Z 5 eine Anfahrbeschleunigung von 0,5 m/s2 anzunehmen. Für Fußgänger ist die gemäß Anlage 1 zu ermittelnden Sperrstrecke dF zugrunde zu legen. Das Ergebnis der so ermittelten erforderlichen Dauer des Anhaltegebotes vor dem Schrankenschließen bei Lichtzeichen mit Vollschranken und gleichzeitigem Schließen der Schrankenbäume ist mathematisch auf ganze Zahlen zu runden.
+(3) Bei der Ermittlung der Dauer des Anhaltegebotes vor dem Schrankenschließen bei Lichtzeichen mit Vollschranken und gleichzeitigem Schließen der Schrankenbäume ist davon auszugehen, dass Straßenfahrzeuge vor der Eisenbahnkreuzung anhalten. Für das Anfahren bis zum Erreichen der Mindestgeschwindigkeit gemäß § 45 innerhalb der gemäß Anlage 1 zu ermittelnden Sperrstrecke d von Fahrzeugen gemäß § 45 Abs. 2 Z 2 ist eine Anfahrbeschleunigung von 1,0 m/s2, für das Anfahren von Fahrzeugen gemäß § 45 Abs. 2 Z 3 und 4 eine Anfahrbeschleunigung von 0,5 m/s2 sowie für Radfahrer gemäß § 45 Abs. 2 Z 5 eine Anfahrbeschleunigung von 0,5 m/s2 anzunehmen. Für Fußgänger ist die gemäß Anlage 1 zu ermittelnden Sperrstrecke dF zugrunde zu legen. Das Ergebnis der so ermittelten erforderlichen Dauer des Anhaltegebotes vor dem Schrankenschließen bei Lichtzeichen mit Vollschranken und gleichzeitigem Schließen der Schrankenbäume ist auf ganze Zahlen aufzurunden.
 
 ## § 72
 <!-- {"label":"§ 72","id":"NOR40140516","since":"2012-09-01"} -->
@@ -737,14 +750,19 @@ gewahrt ist.
 (4) Bei fahrtbewirkter Anschaltung der Lichtzeichen mit Vollschranken mit versetztem Schließen der Schrankenbäume ist die Zeit zwischen dem Beginn des Schließens der Schrankenbäume über der jeweils rechten Fahrbahnhälfte beziehungsweise über der jeweils rechten Straßenhälfte vor der Eisenbahnkreuzung und dem Beginn des Schließens der übrigen Schrankenbäume (Zwischenzeit tZ) aus der Differenz zwischen der Dauer des Anhaltegebotes vor dem Schrankenschließen bei Lichtzeichen mit Vollschranken mit gleichzeitigem Schließen der Schrankenbäume und der Dauer des Anhaltegebotes vor dem Schrankenschließen bei Lichtzeichen mit Halbschranken zu ermitteln.
 
 ## § 73
-<!-- {"label":"§ 73","id":"NOR40140517","since":"2012-09-01"} -->
+<!-- {"label":"§ 73","id":"NOR40256216","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
 
 **Erforderliche Annäherungszeit des Schienenfahrzeuges bei fahrtbewirkter Anschaltung der Lichtzeichen mit Schranken und Triebfahrzeugführerüberwachung**
 § 73. (1) Die erforderliche Annäherungszeit des Schienenfahrzeuges bei Lichtzeichen mit Schranken und Triebfahrzeugführerüberwachung, mit der die ordnungsgemäße Funktion der Lichtzeichen mit Schranken überwacht wird, ist aus
-- 1. dem für die örtlich zulässige Geschwindigkeit auf der Bahn zwischen dem Überwachungssignal und der Eisenbahnkreuzung erforderlichen Bremsweg für das Schienenfahrzeug und
-- 2. der Wegstrecke, die sich aus der Dauer des Anhaltegebotes vor dem Schrankenschließen gemäß § 70 Abs. 3 für Lichtzeichen mit Halbschranken, gemäß § 71 Abs. 3 für Lichtzeichen mit Vollschranken und gleichzeitigem Schließen der Schrankenbäume, gemäß § 72 Abs. 3 und 4 für Lichtzeichen mit vierteiligen Vollschranken mit versetztem Schließen der Schrankenbäume und der Wegstrecke, die vom Schienenfahrzeug innerhalb einer Signalbeobachtungszeit von 9 Sekunden durchfahren wird, zusammensetzt, und
-- 3. den für die sicherungstechnischen Schaltfolgen und dazugehörigen Abfragen diesbezüglicher Daten aus elektronischen Systemen erforderlichen Zeiten einschließlich der für das Verlassen der offenen Endlage der Schrankenbäume erforderlichen Zeiten (Technikzeiten)
-zu ermitteln. Dieses Ergebnis ist mathematisch auf ganze Zahlen zu runden.
+- 1. der zum Zurücklegen der Strecke zwischen dem auf Bremsweglänge vor der Eisenbahnkreuzung stehenden Eisenbahnkreuzungsüberwachungssignal und der Eisenbahnkreuzung mit der örtlich zulässigen Geschwindigkeit auf der Bahn notwendigen Zeit,
+- 2. der Dauer des Anhaltegebotes vor dem Schrankenschließen
+  - a) gemäß § 70 Abs. 3 für Lichtzeichen mit Halbschranken,
+  - b) gemäß § 71 Abs. 3 für Lichtzeichen mit Vollschranken und gleichzeitigem Schließen der Schrankenbäume oder
+  - c) gemäß § 72 Abs. 3 und 4 für Lichtzeichen mit Vollschranken mit versetztem Schließen der Schrankenbäume
+und einer Signalbeobachtungszeit von 9 Sekunden sowie
+- 3. der Öffnungszeit der Schrankenbäume (diese hat in der Regel 8 Sekunden zu betragen und darf 10 Sekunden nicht überschreiten und 6 Sekunden nicht unterschreiten), sofern noch ehe die Schrankenbäume die offene Endlage erreicht haben ein weiteres Schließen der Schrankenbäume erforderlich wird, und
+- 4. den für die sicherungstechnischen Schaltfolgen und dazugehörigen Abfragen diesbezüglicher Daten aus elektronischen Systemen erforderlichen Zeiten einschließlich der für das Verlassen der offenen Endlage der Schrankenbäume erforderlichen Zeiten (Technikzeiten)
+zu ermitteln. Dieses Ergebnis ist auf ganze Zahlen aufzurunden.
 (2) Weiters ist, abhängig davon, ob Lichtzeichen mit Halbschranken und Triebfahrzeugführerüberwachung oder Lichtzeichen mit Vollschranken und gleichzeitigem Schließen der Schrankenbäume und Triebfahrzeugführerüberwachung oder Lichtzeichen mit vierteiligen Vollschranken mit versetztem Schließen der Schrankenbäume und Triebfahrzeugführerüberwachung zur Ausführung gelangen sollen, die erforderliche Annäherungszeit des Schienenfahrzeuges wie bei Lichtzeichen mit Halbschranken und Fernüberwachung, wie bei Lichtzeichen mit Vollschranken und gleichzeitigem Schließen der Schrankenbäume und Fernüberwachung oder wie bei Lichtzeichen mit vierteiligen Vollschranken mit versetztem Schließen und Fernüberwachung gemäß §§ 70 bis 72 zu ermitteln.
 (3) Der größere der sich aus Abs. 1 und 2 ergebende Wert ist für die Ermittlung der erforderlichen Länge der Einschaltstrecke bei fahrtbewirkter Einschaltung der Lichtzeichen mit Schranken und Triebfahrzeugführerüberwachung heranzuziehen.
 (4) Die erforderliche Annäherungszeit des Schienenfahrzeuges bei Lichtzeichen mit Schranken und Triebfahrzeugführerüberwachung, mit der der ordnungsgemäße Zustand der Lichtzeichen mit Schranken überwacht wird, ist wie für Lichtzeichen mit Schranken und Fernüberwachung zu ermitteln.
@@ -757,29 +775,29 @@ zu ermitteln. Dieses Ergebnis ist mathematisch auf ganze Zahlen zu runden.
 § 74. Die im Einzelfall ab dem Zeitpunkt des Inkrafttretens dieser Verordnung neu zum Einsatz gelangenden eisenbahnsicherungstechnischen Einrichtungen der Lichtzeichen oder der Lichtzeichen mit Schranken haben dem Stand der Technik gemäß § 9b EisbG zu entsprechen. Dabei ist insbesondere auch die Verhältnismäßigkeit zwischen dem Aufwand für die nach der vorgesehenen Betriebsform auf der Bahn erforderlichen technischen Maßnahmen und dem dadurch bewirkten Nutzen für die zu schützenden Interessen des Eisenbahnbetriebs und –verkehrs einerseits und des Straßenverkehrs andererseits zu berücksichtigen.
 
 ## § 75
-<!-- {"label":"§ 75","id":"NOR40140519","since":"2012-09-01"} -->
+<!-- {"label":"§ 75","id":"NOR40256217","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
 
 **Erforderliche Länge der Einschaltstrecke bei fahrtbewirkter Anschaltung der Lichtzeichen und der Lichtzeichen mit Schranken**
-§ 75. (1) Die erforderliche Länge der Einschaltstrecke vor der Eisenbahnkreuzung ist bei fahrtbewirkter Anschaltung der Lichtzeichen und der Lichtzeichen mit Schranken aus der erforderlichen Annäherungszeit des Schienenfahrzeuges zu ermitteln. Das Ergebnis der so ermittelten erforderlichen Länge der Einschaltstrecke vor der Eisenbahnkreuzung ist mathematisch auf ganze Zahlen zu runden.
+§ 75. (1) Die erforderliche Länge der Einschaltstrecke vor der Eisenbahnkreuzung ist bei fahrtbewirkter Anschaltung der Lichtzeichen und der Lichtzeichen mit Schranken aus der erforderlichen Annäherungszeit des Schienenfahrzeuges zu ermitteln. Das Ergebnis der so ermittelten erforderlichen Länge der Einschaltstrecke vor der Eisenbahnkreuzung ist auf ganze Zahlen aufzurunden.
 (2) Der Ermittlung der erforderlichen Länge der Einschaltstrecke bei fahrtbewirkter Anschaltung der Lichtzeichen und der Lichtzeichen mit Schranken ist grundsätzlich die örtlich zulässige Geschwindigkeit im Bereich der Eisenbahnkreuzung zugrunde zu legen. Dauerhafte Einschränkungen der örtlich zulässigen Geschwindigkeit im Bereich der Eisenbahnkreuzung dürfen dabei berücksichtigt werden. Eine geplante örtlich zulässige Geschwindigkeit darf dann zugrunde gelegt werden, wenn diese gleichzeitig mit der Inbetriebnahme der Lichtzeichen oder der Lichtzeichen mit Schranken wirksam wird oder durch die Zugrundelegung der geplanten örtlichen Geschwindigkeit die erforderliche Annäherungszeit des Schienenfahrzeuges von 60 Sekunden bei Lichtzeichen und von 120 Sekunden bei Lichtzeichen mit Halbschranken bis zum Wirksamwerden der geplanten örtlich zulässigen Geschwindigkeit nicht überschritten wird.
 (3) Die Einschaltstrecke ist grundsätzlich in der erforderlichen Länge auszuführen. Sie darf nur in begründeten Fällen im unbedingt notwendigen Ausmaß verlängert werden.
-(4) Erfolgt über die Eisenbahnkreuzung nur Verschub, kann die erforderliche Länge der Einschaltstrecke nach Maßgabe der Bestimmungen für die erforderliche Annäherungszeit auf der Bahn bei fahrtbewirkter Einschaltung der Lichtzeichen mit Fernüberwachung, der Lichtzeichen mit Halbschranken mit Fernüberwachung, der Lichtzeichen mit Vollschranken mit Fernüberwachung oder der Lichtzeichen mit vierteiligen Vollschranken mit versetztem Schließen der Schrankenbäume mit Fernüberwachung gemäß §§ 70 bis 72 ermittelt werden, wobei sicherzustellen ist, dass das Schienenfahrzeug unter Wahrung der Signalbeobachtungszeit gemäß § 89 Abs. 4 und 5 für ein vor der Eisenbahnkreuzung aufzustellendes Überwachungssignal erforderlichenfalls vor der Eisenbahnkreuzung anhalten kann.
+(4) Erfolgt über die Eisenbahnkreuzung nur Verschub, kann die erforderliche Länge der Einschaltstrecke nach Maßgabe der Bestimmungen für die erforderliche Annäherungszeit auf der Bahn bei fahrtbewirkter Einschaltung der Lichtzeichen mit Fernüberwachung, der Lichtzeichen mit Halbschranken mit Fernüberwachung, der Lichtzeichen mit Vollschranken mit Fernüberwachung oder der Lichtzeichen mit vierteiligen Vollschranken mit versetztem Schließen der Schrankenbäume mit Fernüberwachung gemäß §§ 70 bis 72 ermittelt werden, wobei sicherzustellen ist, dass das Schienenfahrzeug unter Wahrung der Signalbeobachtungszeit gemäß § 89 Abs. 4 und 5 für ein vor der Eisenbahnkreuzung aufzustellendes Eisenbahnkreuzungsüberwachungssignal erforderlichenfalls vor der Eisenbahnkreuzung anhalten kann.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR40140520","since":"2012-09-01"} -->
+<!-- {"label":"§ 76","id":"NOR40256218","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
 
 **Abschaltung der Lichtzeichen und der Lichtzeichen mit Schranken**
 § 76. (1) Lichtzeichen oder Lichtzeichen mit Schranken sind dann abzuschalten und ist deren Grundstellung herzustellen, wenn sichergestellt ist, dass die Eisenbahnkreuzung frei von Schienenfahrzeugen ist und die für eine allfällige neuerliche Anschaltung der Lichtzeichen oder der Lichtzeichen mit Schranken erforderliche Annäherungszeit des Schienenfahrzeuges eingehalten werden kann.
-(2) Für den Fall des Versagens einer fahrtbewirkten Abschaltung der Lichtzeichen oder der Lichtzeichen mit Schranken und Fernüberwachung sind Vorkehrungen zu treffen, dass die Grundstellung der Lichtzeichen oder der Lichtzeichen mit Schranken durch die überwachende Stelle hergestellt werden kann. Bei Lichtzeichen oder Lichtzeichen mit Schranken und Triebfahrzeugführerüberwachung sind Vorkehrungen zu treffen, dass die Grundstellung der Lichtzeichen oder der Lichtzeichen mit Schranken selbsttätig erfolgt.
+(2) Für den Fall des Versagens einer fahrtbewirkten Abschaltung der Lichtzeichen oder der Lichtzeichen mit Schranken und Fernüberwachung sind Vorkehrungen zu treffen, dass die Grundstellung der Lichtzeichen oder der Lichtzeichen mit Schranken durch die besetzte Überwachungsstelle hergestellt werden kann. Bei Lichtzeichen oder Lichtzeichen mit Schranken und Triebfahrzeugführerüberwachung sind Vorkehrungen zu treffen, dass die Grundstellung der Lichtzeichen oder der Lichtzeichen mit Schranken selbsttätig erfolgt.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40140521","since":"2012-09-01"} -->
+<!-- {"label":"§ 77","id":"NOR40256219","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
 
 **Ortsschalterbetrieb**
-§ 77. (1) Lichtzeichen oder Lichtzeichen mit Schranken können bei Bedarf mit einer vom Bediener mit einer entsprechenden Berechtigung zu aktivierenden Ortsschaltereinrichtung bedient werden (Ortsschalterbetrieb). Der Bedarf kann beispielsweise bei Arbeiten im Bereich der Gleisschaltmittel, wenn dadurch eine Beeinflussung der Gleisschaltmittel erfolgen würde oder wenn über die Eisenbahnkreuzung oder über die Gleisschaltmittel der Einschaltstelle wiederholt Fahrten von Schienenfahrzeugen stattfinden und eine Bedienung der Lichtzeichen oder der Lichtzeichen mit Schranken von der Bedienungs- und Überwachungsstelle nicht möglich ist, oder wenn durch eine Störung eine ordnungsgemäße Bedienung von der Bedienungs- und Überwachungsstelle aus nicht möglich ist, oder bei Fahrten gemäß § 79 gegeben sein.
+§ 77. (1) Lichtzeichen oder Lichtzeichen mit Schranken können bei Bedarf mit einer vom Bediener mit einer entsprechenden Berechtigung zu aktivierenden Ortsschaltereinrichtung bedient werden (Ortsschalterbetrieb). Der Bedarf kann beispielsweise bei Arbeiten im Bereich der Gleisschaltmittel, wenn dadurch eine Beeinflussung der Gleisschaltmittel erfolgen würde oder wenn über die Eisenbahnkreuzung oder über die Gleisschaltmittel der Einschaltstelle wiederholt Fahrten von Schienenfahrzeugen stattfinden und eine Bedienung der Lichtzeichen oder der Lichtzeichen mit Schranken von der Bedienungs- und besetzten Überwachungsstelle nicht möglich ist, oder wenn durch eine Störung eine ordnungsgemäße Bedienung von der Bedienungs- und besetzten Überwachungsstelle aus nicht möglich ist, oder bei Fahrten gemäß § 79 gegeben sein.
 (2) Für Lichtzeichen oder Lichtzeichen mit Schranken mit fahrtbewirkter Anschaltung und Fernüberwachung ist ein Ortsschalterbetrieb zu ermöglichen. Für Lichtzeichen oder Lichtzeichen mit Schranken mit fahrtbewirkter Einschaltung und Triebfahrzeugführerüberwachung ist ein Ortsschalterbetrieb zulässig.
-(3) Die Aufnahme des Ortsschalterbetriebes für Lichtzeichen oder für Lichtzeichen mit Schranken mit fahrtbewirkter Einschaltung und Fernüberwachung ist in der überwachenden Stelle als Störung anzuzeigen. Der Ortsschalterbetrieb ist jedoch nicht als Störung gemäß § 91 zu behandeln. Zusätzlich kann auch die Betriebsart „Ortsschalterbetrieb“ angezeigt werden.
-(4) Bei Ortsschalterbetrieb von Lichtzeichen oder von Lichtzeichen mit Schranken und Fernüberwachung hat der Bediener darauf zu achten, ob eine Störung gemäß § 91 vorliegt. Gegebenenfalls hat dieser das Vorliegen einer Störung an die überwachende Stelle zu melden. Wird der überwachenden Stelle eine Störung gemeldet, hat diese gemäß den Bestimmungen des § 95 über die Maßnahmen im Störungsfall vorzugehen. Weiters hat die überwachende Stelle unverzüglich die Behebung der Störung zu veranlassen.
+(3) Die Aufnahme des Ortsschalterbetriebes für Lichtzeichen oder für Lichtzeichen mit Schranken mit fahrtbewirkter Einschaltung und Fernüberwachung ist in der besetzten Überwachungsstelle als Störung anzuzeigen. Der Ortsschalterbetrieb ist jedoch nicht als Störung gemäß § 91 zu behandeln. Zusätzlich kann auch die Betriebsart „Ortsschalterbetrieb“ angezeigt werden.
+(4) Bei Ortsschalterbetrieb von Lichtzeichen oder von Lichtzeichen mit Schranken und Fernüberwachung hat der Bediener darauf zu achten, ob eine Störung gemäß § 91 vorliegt. Gegebenenfalls hat dieser das Vorliegen einer Störung an die besetzte Überwachungsstelle zu melden. Wird der besetzten Überwachungsstelle eine Störung gemeldet, hat diese gemäß den Bestimmungen des § 95 über die Maßnahmen im Störungsfall vorzugehen. Weiters hat die besetzte Überwachungsstelle unverzüglich die Behebung der Störung zu veranlassen.
 (5) Bei Ortsschalterbetrieb von Lichtzeichen oder von Lichtzeichen mit Schranken und Triebfahrzeugführerüberwachung und Vorliegen einer Störung gemäß § 91 ist gemäß § 89 Abs. 3 vorzugehen.
 (6) Die Bedienung der Lichtzeichen oder der Lichtzeichen mit Schranken bei Ortsschalterbetrieb hat für Lichtzeichen, die nicht fahrtbewirkt eingeschaltet werden, gemäß § 64 oder für Lichtzeichen mit Schranken, die nicht fahrtbewirkt eingeschaltet werden, gemäß § 69 zu erfolgen.
 
@@ -813,22 +831,11 @@ ist vor Zulassung der Zug- oder Nebenfahrt dafür zu sorgen, dass Schienenfahrze
 (3) Ist eine Sicherung gemäß Abs. 2 nicht möglich, ist die Eisenbahnkreuzung unter sinngemäßer Anwendung der Bestimmungen der §§ 83 bis 86 zu bewachen, wobei die Bestimmungen des § 39 nicht anzuwenden sind, oder ist sicherzustellen, dass Straßenbenützer die Eisenbahnkreuzung weder befahren noch betreten können.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40140526","since":"2012-09-01"} -->
+<!-- {"label":"§ 82","id":"NOR40256220","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
 
-**Zusammenwirken von Lichtzeichen oder von Lichtzeichen mit Schranken mit Lichtsignalen an Straßenkreuzungen**
-§ 82. (1) Durch das Zusammenwirken von Lichtzeichen oder von Lichtzeichen mit Schranken mit Lichtzeichen an nahegelegenen Straßenkreuzungen (Verkehrslichtsignalanlagen) soll entweder das rechtzeitige Räumen der Eisenbahnkreuzung durch die Straßenbenützer gewährleistet oder zur Vermeidung von Staubildungen zwischen Eisenbahnkreuzungen und nahegelegenen Straßenkreuzungen mit Verkehrslichtsignalanlagen beigetragen werden. Ob und in welcher Form ein Zusammenwirken erforderlich ist, ist im Einzelfall unter Bedachtnahme auf die örtlichen Verhältnisse und Verkehrserfordernisse zu beurteilen.
-(2) Ist zur Gewährleistung der rechtzeitigen Räumung der Eisenbahnkreuzung durch Straßenbenützer das Zusammenwirken von Lichtzeichen oder von Lichtzeichen mit Schranken mit Verkehrslichtsignalanlagen erforderlich, müssen
-- 1. entweder alle zur Bahn führenden Fahrrelationen auf der Straßenkreuzung durch gesonderte Lichtzeichen für die Regelung des Straßenverkehrs an der Straßenkreuzung geregelt werden (Spurensignalisierung) oder muss
-- 2. nach einer Bahnanmeldung allen Fahrrelationen auf der Straßenkreuzung Halt geboten werden (Allrot).
-Sind die unter Z 1 oder 2 genannten Voraussetzungen nicht gegeben, ist die Eisenbahnkreuzung durch Lichtzeichen mit Schranken, die mit der Verkehrslichtsignalanlage an der nahegelegenen Straßenkreuzung zusammenwirken, zu sichern.
-(3) In den Fällen des Abs. 2 Z 1 und 2 sind zusätzlich zu den Lichtsignalen für die Regelung des Straßenverkehrs an der Straßenkreuzung an geeigneter Stelle für sämtliche zur Bahn führenden Fahrrelationen auf der Straßenkreuzung („bahnfeindliche“ Fahrrelationen) Lichtzeichen anzubringen.
-(4) Das Zusammenwirken der Lichtzeichen oder der Lichtzeichen mit Schranken und der Verkehrslichtsignalanlage an der nahegelegenen Straßenkreuzung gemäß Abs. 2 ist wie folgt zu gestalten:
-- 1. Nach einer Bahnanmeldung durch die Lichtzeichen oder die Lichtzeichen mit Schranken bei der Verkehrslichtsignalanlage an der nahegelegenen Straßenkreuzung ist den Straßenbenützern auf den „bahnfeindlichen“ Fahrrelationen gegebenenfalls das Räumen der Eisenbahnkreuzung zu ermöglichen und haben die Lichtzeichen oder die Lichtzeichen mit Schranken die Rückmeldung zu erhalten, dass den „bahnfeindlichen“ Fahrrelationen durch die Verkehrslichtsignalanlage Halt geboten wird. Die Zeitspanne zwischen Bahnanmeldung und Rückmeldung ist so kurz wie möglich zu halten, wobei die in den einschlägigen Regelwerken vorgegebenen Mindestzeiten für die einzelnen Phasen des Phasenablaufes der Verkehrslichtsignalanlage an der Straßenkreuzung nicht unterschritten werden dürfen.
-- 2. Nach der Rückmeldung an die Lichtzeichen oder an die Lichtzeichen mit Schranken, dass den „bahnfeindlichen“ Fahrrelationen durch die Verkehrslichtsignalanlage Halt geboten wird, ist an den Signalgebern der Lichtzeichen oder der Lichtzeichen mit Schranken das rote nicht blinkende Licht ohne das vorhergehende gelbe nicht blinkende Licht anzuschalten.
-- 3. Erfolgt keine Rückmeldung an die Lichtzeichen oder an die Lichtzeichen mit Schranken, dass den „bahnfeindlichen“ Fahrrelationen durch die Verkehrslichtsignalanlage Halt geboten wird, ist an den Signalgebern der Lichtzeichen oder der Lichtzeichen mit Schranken 4 Sekunden gelbes nicht blinkendes Licht und anschließend bis zum Ausschalten rotes nicht blinkendes Licht anzuschalten. Die Verkehrslichtsignalanlage an der nahegelegenen Straßenkreuzung ist in diesem Fall entweder zur Gänze abzuschalten oder haben deren Signalgeber, ausgenommen jene für die „bahnfeindlichen“ Fahrrelationen, gelbes blinkendes Licht zu zeigen. Die Signalgeber für die „bahnfeindlichen“ Relationen dürfen kein gelbes blinkendes Licht zeigen.
-- 4. Befindet sich die Verkehrslichtsignalanlage an der nahegelegenen Straßenkreuzung zum Zeitpunkt einer Bahnanmeldung durch die Lichtzeichen oder die Lichtzeichen mit Schranken bei der Verkehrslichtsignalanlage an der nahegelegenen Straßenkreuzung in Blinkbetrieb (gelbes blinkendes Licht), ist der unter Z 1 und 2 beschriebene Zustand über einen eigenen Phasenablauf (Startprogramm) herzustellen; ansonsten gilt Z 3.
-- 5. Die Lichtzeichen oder die Lichtzeichen mit Schranken sind in Abhängigkeit zu einem deckenden Signal zu bringen und darf die Eisenbahnkreuzung durch Schienenfahrzeuge erst dann befahren werden, wenn die unter Z 1 und 2 genannten Voraussetzungen erfüllt sind. Andernfalls sind die Voraussetzungen gemäß Z 3 herzustellen und ist gemäß § 95 betreffend die Bestimmungen über die Maßnahmen im Störungsfall vorzugehen. Von der Anwendung der Bestimmungen über die Maßnahmen im Störungsfall kann abgesehen werden, wenn sich die Schienenfahrzeuge in ihrer Betriebsweise der Eigenart des Straßenverkehrs anpassen.
-(5) Beim Zusammenwirken von Lichtzeichen oder von Lichtzeichen mit Schranken und Verkehrslichtsignalanlagen an nahegelegenen Straßenkreuzungen gemäß Abs. 4 setzt sich die erforderliche Annäherungszeit des Schienenfahrzeuges aus der Zeit, die für die auf Grund der Bahnanmeldung erforderlich werdenden Abläufe gemäß Abs. 4 Z 1 und 2 erforderlich ist, und der erforderlichen Annäherungszeit für Schienenfahrzeuge bei Lichtzeichen oder bei Lichtzeichen mit Schranken zusammen. In der Zeit, die für die auf Grund der Bahnanmeldung erforderlich werdenden Abläufe gemäß Abs. 4 Z 1 und 2 erforderlich ist, sind die für die Schaltfolgen und die dazugehörigen Abfragen diesbezüglicher Daten aus elektronischen Systemen erforderlichen Zeiten (Technikzeiten) zu berücksichtigen. Der so ermittelte Wert ist mathematisch auf ganze Zahlen zu runden.
+**Zusammenwirken von Lichtzeichen oder von Lichtzeichen mit Schranken mit Verkehrslichtsignalanlagen**
+§ 82. (1) Das rechtzeitige Räumen einer Eisenbahnkreuzung kann durch das Zusammenwirken von Lichtzeichen oder von Lichtzeichen mit Schranken mit Lichtsignalen an Straßenkreuzungen (Verkehrslichtsignalanlagen) im verkehrsmäßigen Ausstrahlungsbereich der Eisenbahnkreuzung gewährleistet werden sowie zur Vermeidung von Staubildungen zwischen Eisenbahnkreuzungen und nahegelegenen Straßenkreuzungen mit Verkehrslichtsignalanlagen beitragen. Ob und in welcher Form ein Zusammenwirken erforderlich ist, ist im Einzelfall unter Bedachtnahme auf die örtlichen Verhältnisse und Verkehrserfordernisse zu beurteilen. Die sich hieraus ergebenden erforderlichen zusätzlichen Zeiten sind bei der Berechnung der erforderlichen Annäherungszeit des Schienenfahrzeuges zu berücksichtigen.
+(2) Nach der Rückmeldung an die Lichtzeichen oder an die Lichtzeichen mit Schranken, dass den „bahnfeindlichen“ Fahrrelationen durch die Verkehrslichtsignalanlage Halt geboten wird, ist an den Signalgebern der Lichtzeichen oder der Lichtzeichen mit Schranken das rote, nicht blinkende Licht ohne das vorhergehende gelbe, nicht blinkende Licht anzuschalten.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40140527","since":"2012-09-01"} -->
@@ -859,57 +866,58 @@ zu verwenden.
 (2) Armzeichen im Sinne des § 37 der StVO 1960 sind so lange zu geben, bis das Schienenfahrzeug die Breite der Straße eingenommen hat. Lichtzeichen sind so lange zu geben, bis die Eisenbahnkreuzung frei von Schienenfahrzeugen ist.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40140530","since":"2012-09-01"} -->
+<!-- {"label":"§ 86","id":"NOR40256221","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
 
 **Ausrüstung der Bewachungsorgane**
-§ 86. (1) Das Bewachungsorgan muss ausgerüstet sein:
-- 1. mit einer Signalpfeife;
-- 2. bei Tag mit einer Signalfahne in roter Farbe oder einem Signalstab mit einem nach beiden Fahrtrichtungen der Straße rückstrahlenden, kreisrunden, roten Feld mit weißer Umrandung oder einem Signalstab mit kreisrunden, roten Leuchtfeldern mit weißer Umrandung nach beiden Fahrtrichtungen der Straße oder einem rot leuchtenden Signalstab;
-- 3. ab Beginn der Abenddämmerung bis zur vollen Tageshelle sowie bei unsichtigem Wetter mit einer Handlaterne, die rotes Licht in einem kreisrunden Leuchtfeld nach beiden Fahrtrichtungen der Straße zeigt oder einem Signalstab mit kreisrunden, roten Leuchtfeldern mit weißer Umrandung nach beiden Fahrtrichtungen der Straße oder mit einem rot leuchtenden Signalstab;
-- 4. bei Zug- und Nebenfahrten mit Unterlagen, aus denen die kürzest mögliche Annäherungszeit von der benachbarten Betriebsstelle hervorgeht und
-- 5. einer richtig zeigenden Uhr.
+§ 86. Das Bewachungsorgan muss ausgerüstet sein:
+- 1. mit einer Signalpfeife,
+- 2. bei Tag mit einer Signalfahne in roter Farbe oder einem Signalstab mit einem nach beiden Fahrtrichtungen der Straße rückstrahlenden, kreisrunden, roten Feld mit weißer Umrandung oder einem Signalstab mit kreisrunden, roten Leuchtfeldern mit weißer Umrandung nach beiden Fahrtrichtungen der Straße oder einem rot leuchtenden Signalstab,
+- 3. ab Beginn der Abenddämmerung bis zur vollen Tageshelle sowie bei unsichtigem Wetter mit einer Handlaterne, die rotes Licht in einem kreisrunden Leuchtfeld nach beiden Fahrtrichtungen der Straße zeigt oder einem Signalstab mit kreisrunden, roten Leuchtfeldern mit weißer Umrandung nach beiden Fahrtrichtungen der Straße oder mit einem rot leuchtenden Signalstab,
+- 4. bei Zug- und Nebenfahrten mit Unterlagen, aus denen die kürzest mögliche Annäherungszeit von der benachbarten Betriebsstelle hervorgeht,
+- 5. mit einer richtig zeigenden Uhr und
+- 6. gegebenenfalls mit einem Fahrplan.
 
 ## § 87
-<!-- {"label":"§ 87","id":"NOR40140531","since":"2012-09-01"} -->
+<!-- {"label":"§ 87","id":"NOR40256222","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
 
 **8. Abschnitt**
 **Überwachung von Lichtzeichen und Lichtzeichen mit Schranken**
 **Arten der Überwachung**
-§ 87. (1) Der ordnungsgemäße Zustand (Überwachung der Verfügbarkeit) der Lichtzeichen oder der Lichtzeichen mit Schranken oder die ordnungsgemäße Funktion (Überwachung der Funktion) der Lichtzeichen oder der Lichtzeichen mit Schranken ist in einer überwachenden Stelle oder in einem deckenden Signal anzuzeigen.
-(2) Die Überwachung der Anzeige des ordnungsgemäßen Zustandes und/oder der ordnungsgemäßen Funktion kann durch eine besetzte Betriebsstelle (Fernüberwachung) oder vom Schienenfahrzeug aus (Triebfahrzeugführerüberwachung) erfolgen.
-(3) Bei der Fernüberwachung ist der ordnungsgemäße Zustand (die Verfügbarkeit) der Lichtzeichen oder der Lichtzeichen mit Schranken in einer besetzten Betriebsstelle anzuzeigen. Die Prüfung des ordnungsgenmäßen Zustandes hat auch jeweils die Prüfung zu umfassen, ob bei der Fahrt eines Schienenfahrzeuges über die Eisenbahnkreuzung die Lichtzeichen oder die Lichtzeichen mit Schranken ordnungsgemäß funktioniert haben. In den Fällen des § 69 Abs. 2 bis 4 hat die Prüfung des ordnungsgemäßen Zustandes zusätzlich die Prüfung zu umfassen, ob die Schrankenbäume die offene Endstellung verlassen haben beziehungsweise, ob die Schrankenbäume die geschlossene Endstellung erreicht haben.
+§ 87. (1) Der ordnungsgemäße Zustand (Überwachung der Verfügbarkeit) der Lichtzeichen oder der Lichtzeichen mit Schranken oder die ordnungsgemäße Funktion (Überwachung der Funktion) der Lichtzeichen oder der Lichtzeichen mit Schranken ist in einer besetzten Überwachungsstelle oder in einem deckenden Signal anzuzeigen.
+(2) Die Überwachung der Anzeige des ordnungsgemäßen Zustandes und/oder der ordnungsgemäßen Funktion kann durch eine besetzte Überwachungsstelle (Fernüberwachung) oder vom Schienenfahrzeug aus (Triebfahrzeugführerüberwachung) erfolgen.
+(3) Bei der Fernüberwachung ist der ordnungsgemäße Zustand (die Verfügbarkeit) der Lichtzeichen oder der Lichtzeichen mit Schranken in einer besetzten Überwachungsstelle anzuzeigen. Die Prüfung des ordnungsgemäßen Zustandes hat auch jeweils die Prüfung zu umfassen, ob bei der Fahrt eines Schienenfahrzeuges über die Eisenbahnkreuzung die Lichtzeichen oder die Lichtzeichen mit Schranken ordnungsgemäß funktioniert haben. In den Fällen des § 69 Abs. 2 bis 4 hat die Prüfung des ordnungsgemäßen Zustandes zusätzlich die Prüfung zu umfassen, ob die Schrankenbäume die offene Endstellung verlassen haben beziehungsweise, ob die Schrankenbäume die geschlossene Endstellung erreicht haben.
 (4) Bei der Triebfahrzeugführerüberwachung ist entweder der ordnungsgemäße Zustand oder die ordnungsgemäße Funktion anzuzeigen.
-(5) Bei Triebfahrzeugführerüberwachung, mit der der ordnungsgemäße Zustand der Lichtzeichen oder der Lichtzeichen mit Schranken überwacht wird, ist der ordnungsgemäße Zustand (die Verfügbarkeit) am Überwachungssignal zu anzuzeigen. Bei Triebfahrzeugführerüberwachung, mit der die ordnungsgemäße Funktion der Lichtzeichen oder der Lichtzeichen mit Schranken überwacht wird, ist die ordnungsgemäße Funktion am Überwachungssignal anzuzeigen.
-(6) Bei Triebfahrzeugführerüberwachung, mit der die ordnungsgemäße Funktion der Lichtzeichen oder der Lichtzeichen mit Schranken überwacht wird, ist nach einer fahrtbewirkten Einschaltung oder einer nicht fahrtbewirkten Einschaltung am Überwachungssignal anzuzeigen, dass bei Lichtzeichen das gelbe, nicht blinkende Licht und das rote, nicht blinkende Licht leuchtet beziehungsweise, dass bei Lichtzeichen mit Schranken das gelbe, nicht blinkende Licht und das rote, nicht blinkende Licht leuchtet und die Schrankenbäume die offene Endlage verlassen haben. Reicht die Fahrzeit zwischen dem Überwachungssignal und der Eisenbahnkreuzung nicht dafür aus, dass die Schrankenbäume beim Eintreffen des Schienenfahrzeuges auf der Eisenbahnkreuzung die geschlossene Endlage erreicht haben oder ist nicht sichergestellt, dass die Schrankenbäume die offene Endlage verlassen haben und diese beim Eintreffen des Schienenfahrzeuges auf der Eisenbahnkreuzung die geschlossene Endlage erreicht haben, ist nach einer nicht fahrtbewirkten Einschaltung anzuzeigen, dass das gelbe, nicht blinkende Licht und das rote, nicht blinkende Licht leuchtet und die Schrankenbäume die geschlossene Endlage erreicht haben.
+(5) Bei Triebfahrzeugführerüberwachung, mit der der ordnungsgemäße Zustand der Lichtzeichen oder der Lichtzeichen mit Schranken überwacht wird, ist der ordnungsgemäße Zustand (die Verfügbarkeit) am Eisenbahnkreuzungsüberwachungssignal anzuzeigen. Bei Triebfahrzeugführerüberwachung, mit der die ordnungsgemäße Funktion der Lichtzeichen oder der Lichtzeichen mit Schranken überwacht wird, ist die ordnungsgemäße Funktion am Eisenbahnkreuzungsüberwachungssignal anzuzeigen.
+(6) Bei Triebfahrzeugführerüberwachung, mit der die ordnungsgemäße Funktion der Lichtzeichen oder der Lichtzeichen mit Schranken überwacht wird, ist nach einer fahrtbewirkten Einschaltung oder einer nicht fahrtbewirkten Einschaltung am Eisenbahnkreuzungsüberwachungssignal anzuzeigen, dass bei Lichtzeichen das gelbe, nicht blinkende Licht und das rote, nicht blinkende Licht leuchtet beziehungsweise, dass bei Lichtzeichen mit Schranken das gelbe, nicht blinkende Licht und das rote, nicht blinkende Licht leuchtet und die Schrankenbäume die offene Endlage verlassen haben. Reicht die Fahrzeit zwischen dem Eisenbahnkreuzungsüberwachungssignal und der Eisenbahnkreuzung nicht dafür aus, dass die Schrankenbäume beim Eintreffen des Schienenfahrzeuges auf der Eisenbahnkreuzung die geschlossene Endlage erreicht haben oder ist nicht sichergestellt, dass die Schrankenbäume die offene Endlage verlassen haben und diese beim Eintreffen des Schienenfahrzeuges auf der Eisenbahnkreuzung die geschlossene Endlage erreicht haben, ist nach einer nicht fahrtbewirkten Einschaltung anzuzeigen, dass das gelbe, nicht blinkende Licht und das rote, nicht blinkende Licht leuchtet und die Schrankenbäume die geschlossene Endlage erreicht haben.
 (7) Befinden sich Lichtzeichen oder Lichtzeichen mit Schranken unter Deckung eines Signals, ist der ordnungsgemäße Zustand gemäß Abs. 3 zu überwachen. Liegen die entsprechenden Voraussetzungen hiefür vor, ist auch die ordnungsgemäße Funktion im Sinne des Abs. 5 im deckenden Signal zu überwachen.
-(8) Der nicht ordnungsgemäße Zustand oder die nicht ordnungsgemäße Funktion von Lichtzeichen und Lichtzeichen mit Schranken gemäß Abs. 3 bis 5 sind der überwachenden Stelle als Störung anzuzeigen.
-(9) Der nicht ordnungsgemäße Zustand oder die nicht ordnungsgemäße Funktion, die nicht als Störung gemäß Abs. 7 zu behandeln sind, können zusätzlich der überwachenden Stelle als Fehler angezeigt werden.
+(8) Der nicht ordnungsgemäße Zustand oder die nicht ordnungsgemäße Funktion von Lichtzeichen und Lichtzeichen mit Schranken gemäß Abs. 3 bis 5 sind in der besetzten Überwachungsstelle oder am Eisenbahnkreuzungsüberwachungssignal als Störung anzuzeigen.
+(9) Der nicht ordnungsgemäße Zustand oder die nicht ordnungsgemäße Funktion, die nicht als Störung gemäß Abs. 7 zu behandeln sind, können zusätzlich der besetzten Überwachungsstelle oder am Eisenbahnkreuzungsüberwachungssignal als Fehler angezeigt werden.
 (10) Die Fernüberwachung und die Triebfahrzeugführerüberwachung können auch nebeneinander angeordnet werden.
 
 ## § 88
-<!-- {"label":"§ 88","id":"NOR40140532","since":"2012-09-01"} -->
+<!-- {"label":"§ 88","id":"NOR40256223","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
 
 **Fernüberwachung**
-§ 88. (1) Eine Eisenbahnkreuzung darf nur dann befahren werden, wenn der überwachenden Stelle keine Störung gemäß § 91 angezeigt wird oder keine Störung gemäß § 91, die in der überwachenden Stelle nicht angezeigt werden kann, gemeldet wurde.
-(2) Wird der überwachenden Stelle eine Störung gemäß § 91 angezeigt oder eine Störung gemäß § 91, die in der überwachenden Stelle nicht angezeigt werden kann, gemeldet, hat diese gemäß den Bestimmungen des § 95 über die Maßnahmen im Störungsfall vorzugehen. Weiters hat die überwachende Stelle unverzüglich die Behebung der Störung zu veranlassen. Werden der überwachenden Stelle wiederkehrend oder bleibend Fehler angezeigt, hat diese deren Behebung ehest möglich zu veranlassen.
-(3) Erkennt der Triebfahrzeugführer das Vorliegen einer Störung gemäß § 91, hat er dies unverzüglich der nächsten besetzten Betriebsstelle zu melden. Diese Betriebsstelle hat vor Zulassung weiterer Fahrten gemäß den Bestimmungen des § 95 über die Maßnahmen im Störungsfall vorzugehen und weiters unverzüglich die Behebung der Störung zu veranlassen.
-(4) Wird bei Lichtzeichen oder bei Lichtzeichen mit Schranken, die sich unter Deckung eines Signals und in Abhängigkeit zu diesem Signal befinden, eine Störung gemäß § 91 festgestellt und der überwachenden Stelle angezeigt, hat diese vor Zulassung der Fahrt gemäß den Bestimmungen des § 95 über die Maßnahmen im Störungsfall vorzugehen und weiters unverzüglich die Behebung der Störung zu veranlassen. Werden der überwachenden Stelle wiederkehrend oder bleibend Fehler angezeigt, hat diese deren Behebung ehest möglich zu veranlassen.
+§ 88. (1) Eine Eisenbahnkreuzung darf nur dann befahren werden, wenn der besetzten Überwachungsstelle keine Störung gemäß § 91 angezeigt wird und keine Störung gemäß § 91, die in der besetzten Überwachungsstelle nicht angezeigt werden kann, gemeldet wurde.
+(2) Wird der besetzten Überwachungsstelle eine Störung gemäß § 91 angezeigt oder eine Störung gemäß § 91, die in der besetzen Überwachungsstelle nicht angezeigt werden kann, gemeldet, hat diese gemäß den Bestimmungen des § 95 über die Maßnahmen im Störungsfall vorzugehen. Weiters hat die besetzte Überwachungsstelle unverzüglich die Behebung der Störung zu veranlassen. Werden der besetzten Überwachungsstelle wiederkehrend oder bleibend Fehler angezeigt, hat diese deren Behebung ehestmöglich zu veranlassen.
+(3) Erkennt der Triebfahrzeugführer das Vorliegen einer Störung gemäß § 91, hat er dies unverzüglich der nächsten besetzten Überwachungsstelle zu melden. Diese Überwachungsstelle hat vor Zulassung weiterer Fahrten gemäß den Bestimmungen des § 95 über die Maßnahmen im Störungsfall vorzugehen und weiters unverzüglich die Behebung der Störung zu veranlassen.
+(4) Wird bei Lichtzeichen oder bei Lichtzeichen mit Schranken, die sich unter Deckung eines Signals und in Abhängigkeit zu diesem Signal befinden, eine Störung gemäß § 91 festgestellt und der besetzten Überwachungsstelle angezeigt, hat diese vor Zulassung der Fahrt gemäß den Bestimmungen des § 95 über die Maßnahmen im Störungsfall vorzugehen und weiters unverzüglich die Behebung der Störung zu veranlassen. Werden der besetzten Überwachungsstelle wiederkehrend oder bleibend Fehler angezeigt, hat diese deren Behebung ehestmöglich zu veranlassen.
 
 ## § 89
-<!-- {"label":"§ 89","id":"NOR40140533","since":"2012-09-01"} -->
+<!-- {"label":"§ 89","id":"NOR40256224","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
 
 **Triebfahrzeugführerüberwachung**
-§ 89. (1) Die Triebfahrzeugführerüberwachung darf angewendet werden, wenn die örtlich zulässige Geschwindigkeit auf der Bahn zwischen der Einschaltstelle und der Eisenbahnkreuzung beziehungsweise zwischen dem Überwachungssignal und der Eisenbahnkreuzung 100 km/h nicht überschreitet.
-(2) Das Überwachungssignal hat anzuzeigen, ob die Eisenbahnkreuzung befahren werden darf. Die Eisenbahnkreuzung darf nur dann befahren werden, am Überwachungssignal keine Störung gemäß § 91 angezeigt wird.
-(3) Wird am Überwachungssignal angezeigt, dass die Eisenbahnkreuzung nicht befahren werden darf, hat das Schienenfahrzeug vor der Eisenbahnkreuzung anzuhalten und darf die Fahrt nach Abgabe von Achtungssignalen fortsetzen. Der Triebfahrzeugführer hat unverzüglich die nächste besetzte Betriebsstelle vom Vorliegen der Störung zu verständigen. Diese Betriebsstelle hat gemäß den Bestimmungen des § 95 über die Maßnahmen im Störungsfall vorzugehen und weiters unverzüglich die Behebung der Störung zu veranlassen.
-(4) Das Überwachungssignal, mit dem die Überwachung der ordnungsgemäßen Funktion erfolgt, ist in der Regel auf Bremsweglänge vor der Eisenbahnkreuzung oder aus Gründen der Sichtbarkeit des Überwachungssignals entsprechend weiter entfernt vor der Eisenbahnkreuzung aufzustellen. Für die Bremsweglänge ist die Geschwindigkeit auf der Bahn am Standort des Überwachungssignals maßgebend. Das Überwachungssignal muss in der Regel auf einer Wegstrecke, die einer Signalbeobachtungszeit von mindestens 9 Sekunden vor dem Überwachungssignal entspricht, sichtbar sein. Ist dies auf Grund der örtlichen Verhältnisse nicht möglich, muss das Überwachungssignal auf einer Wegstrecke, die einer Signalbeobachtungszeit von mindestens 7 Sekunden vor dem Überwachungssignal entspricht, sichtbar sein.
-(5) Soll das Überwachungssignal, mit dem die Überwachung der ordnungsgemäßen Funktion erfolgt, nicht auf Bremsweglänge, sondern entweder unmittelbar vor der Eisenbahnkreuzung oder aus Gründen der Sichtbarkeit des Überwachungssignals entsprechend weiter entfernt vor der Eisenbahnkreuzung aufgestellt werden und ist zwischen der Einschaltstelle und der Eisenbahnkreuzung ein planmäßiges Anhalten von Schienenfahrzeugen nicht vorgesehen, muss das Überwachungssignal aus einer Entfernung, die sich aus der Bremsweglänge und einer Wegstrecke, die einer Signalbeobachtungszeit von mindestens 9 Sekunden entspricht, zusammensetzt, sichtbar sein. Ist dies auf Grund der örtlichen Verhältnisse nicht möglich, muss das Überwachungssignal auf einer Wegstrecke, die einer Signalbeobachtungszeit von mindestens 7 Sekunden vor dem Überwachungssignal entspricht, sichtbar sein.
-(6) Das Überwachungssignal, mit dem die Überwachung der ordnungsgemäßen Funktion erfolgt, ist zu wiederholen, wenn ein Anhalten von Schienenfahrzeugen (beispielsweise in Haltestellen, vor Signalen) zu berücksichtigen ist und das auf Bremsweglänge vorgesehene Überwachungssignal vom Haltepunkt aus nicht erkennbar ist. Ist ein planmäßiges Anhalten aller Schienenfahrzeuge vor der Eisenbahnkreuzung vorgesehen, ist ein vom Haltepunkt aus erkennbares Überwachungssignal vor der Eisenbahnkreuzung aufzustellen.
-(7) Folgen auf eine Eisenbahnkreuzung weitere Eisenbahnkreuzungen, deren Abstand zueinander kürzer als die Bremsweglänge ist, kann für diese Gruppe von Eisenbahnkreuzungen ein Überwachungssignal, mit dem die Überwachung der ordnungsgemäßen Funktion erfolgt, auf Bremsweglänge vor der ersten Eisenbahnkreuzung aufgestellt werden. Das Überwachungssignal ist mit einer Tafel mit der Aufschrift der Anzahl der weiteren folgenden Eisenbahnkreuzungen, für die es gilt, zu versehen. Nach der letzten Eisenbahnkreuzung ist eine Tafel, die das Ende dieser Gruppe anzeigt, aufzustellen.
-(8) Folgen auf eine Eisenbahnkreuzung weitere Eisenbahnkreuzungen, deren Abstand zueinander kürzer als die Bremsweglänge ist, kann für diese Gruppe von Eisenbahnkreuzungen ein Überwachungssignal, mit dem die Überwachung der ordnungsgemäßen Funktion erfolgt, auf Bremsweglänge vor der ersten Eisenbahnkreuzung aufgestellt werden und vor jeder weiteren Eisenbahnkreuzung dieser Gruppe unmittelbar oder aus Gründen der Sichtbarkeit des Überwachungssignals entsprechend weiter entfernt ein Überwachungssignal aufgestellt werden. Diese weiteren Eisenbahnkreuzungen sind mit einer Tafel mit der Aufschrift der Anzahl der noch folgenden Eisenbahnkreuzungen zu versehen. Nach der letzten Eisenbahnkreuzung ist eine Tafel, die das Ende dieser Gruppe anzeigt, aufzustellen.
-(9) Bei Verschub darf das Überwachungssignal, mit dem die Überwachung der ordnungsgemäßen Funktion erfolgt, entweder unmittelbar vor der Eisenbahnkreuzung oder aus Gründen der Sichtbarkeit des Überwachungssignals entsprechend entfernt vor der Eisenbahnkreuzung aufgestellt werden. Hierbei ist sicherzustellen, dass das Schienenfahrzeug unter Wahrung der Signalbeobachtungszeit gemäß den Abs. 4 und 5 erforderlichenfalls vor der Eisenbahnkreuzung anhalten kann.
-(10) Das Überwachungssignal, mit dem die Überwachung des ordnungsgemäßen Zustandes (Überwachung der Verfügbarkeit) erfolgt, ist mindestens auf Bremsweglänge vor der Eisenbahnkreuzung, jedenfalls jedoch vor der Einschaltstelle oder, wenn dies aus Gründen der Sichtbarkeit des Überwachungssignals erforderlich ist, entsprechend weiter entfernt vor der Einschaltstelle, aufzustellen.
-(11) Das Überwachungssignal ist mit einer Mastkennzeichnung (schräg nach rechts steigende schwarze Streifen auf weißem rückstrahlendem Grund) zu versehen. Bei einer Geschwindigkeit auf der Bahn von über 60 km/h ist über der Mastkennzeichnung entweder ein dauernd gelb leuchtender Signalgeber oder eine Rückstrahlfläche mit Reflexstoff der Bauart Typ 2 (hochreflektierend) gemäß § 4 StVZVO 1998 in gelber Farbe anzubringen.
+§ 89. (1) Die Triebfahrzeugführerüberwachung darf angewendet werden, wenn die örtlich zulässige Geschwindigkeit auf der Bahn zwischen der Einschaltstelle und der Eisenbahnkreuzung beziehungsweise zwischen dem Eisenbahnkreuzungsüberwachungssignal und der Eisenbahnkreuzung 100 km/h nicht überschreitet.
+(2) Das Eisenbahnkreuzungsüberwachungssignal hat anzuzeigen, ob die Eisenbahnkreuzung befahren werden darf. Die Eisenbahnkreuzung darf nur dann befahren werden, wenn am Eisenbahnkreuzungsüberwachungssignal keine Störung gemäß § 91 angezeigt wird.
+(3) Wird am Eisenbahnkreuzungsüberwachungssignal angezeigt, dass die Eisenbahnkreuzung nicht befahren werden darf, hat das Schienenfahrzeug vor der Eisenbahnkreuzung anzuhalten und darf die Fahrt nach Abgabe von Achtungssignalen fortsetzen. Der Triebfahrzeugführer hat unverzüglich die nächste besetzte Überwachungsstelle vom Vorliegen der Störung zu verständigen. Diese Überwachungsstelle hat gemäß den Bestimmungen des § 95 über die Maßnahmen im Störungsfall vorzugehen und weiters unverzüglich die Behebung der Störung zu veranlassen.
+(4) Das Eisenbahnkreuzungsüberwachungssignal, mit dem die Überwachung der ordnungsgemäßen Funktion erfolgt, ist in der Regel auf Bremsweglänge vor der Eisenbahnkreuzung oder aus Gründen der Sichtbarkeit des Eisenbahnkreuzungsüberwachungssignals entsprechend weiter entfernt vor der Eisenbahnkreuzung aufzustellen. Für die Bremsweglänge ist die Geschwindigkeit auf der Bahn am Standort des Eisenbahnkreuzungsüberwachungssignals maßgebend. Das Eisenbahnkreuzungsüberwachungssignal muss in der Regel auf einer Wegstrecke, die einer Signalbeobachtungszeit von mindestens 9 Sekunden vor dem Eisenbahnkreuzungsüberwachungssignal entspricht, sichtbar sein. Ist dies auf Grund der örtlichen Verhältnisse nicht möglich, muss das Eisenbahnkreuzungsüberwachungssignal auf einer Wegstrecke, die einer Signalbeobachtungszeit von mindestens 7 Sekunden vor dem Eisenbahnkreuzungsüberwachungssignal entspricht, sichtbar sein.
+(5) Soll das Eisenbahnkreuzungsüberwachungssignal, mit dem die Überwachung der ordnungsgemäßen Funktion erfolgt, nicht auf Bremsweglänge, sondern entweder unmittelbar vor der Eisenbahnkreuzung oder aus Gründen der Sichtbarkeit des Eisenbahnkreuzungsüberwachungssignals entsprechend weiter entfernt vor der Eisenbahnkreuzung aufgestellt werden und ist zwischen der Einschaltstelle und der Eisenbahnkreuzung ein planmäßiges Anhalten von Schienenfahrzeugen nicht vorgesehen, muss das Eisenbahnkreuzungsüberwachungssignal aus einer Entfernung, die sich aus der Bremsweglänge und einer Wegstrecke, die einer Signalbeobachtungszeit von mindestens 9 Sekunden entspricht, zusammensetzt, sichtbar sein. Ist dies auf Grund der örtlichen Verhältnisse nicht möglich, muss das Eisenbahnkreuzungsüberwachungssignal auf einer Wegstrecke, die einer Signalbeobachtungszeit von mindestens 7 Sekunden vor dem Eisenbahnkreuzungsüberwachungssignal entspricht, sichtbar sein.
+(6) Das Eisenbahnkreuzungsüberwachungssignal, mit dem die Überwachung der ordnungsgemäßen Funktion erfolgt, ist zu wiederholen, wenn ein Anhalten von Schienenfahrzeugen (beispielsweise in Haltestellen, vor Signalen) zu berücksichtigen ist und das auf Bremsweglänge vorgesehene Eisenbahnkreuzungsüberwachungssignal vom Haltepunkt aus nicht erkennbar ist. Ist ein planmäßiges Anhalten aller Schienenfahrzeuge vor der Eisenbahnkreuzung vorgesehen, ist ein vom Haltepunkt aus erkennbares Eisenbahnkreuzungsüberwachungssignal vor der Eisenbahnkreuzung aufzustellen.
+(7) Folgen auf eine Eisenbahnkreuzung weitere Eisenbahnkreuzungen, deren Abstand zueinander kürzer als die Bremsweglänge ist, kann für diese Gruppe von Eisenbahnkreuzungen ein Eisenbahnkreuzungsüberwachungssignal, mit dem die Überwachung der ordnungsgemäßen Funktion erfolgt, auf Bremsweglänge vor der ersten Eisenbahnkreuzung aufgestellt werden. Das Eisenbahnkreuzungsüberwachungssignal ist mit einer Tafel mit der Aufschrift der Anzahl der weiteren folgenden Eisenbahnkreuzungen, für die es gilt, zu versehen. Nach der letzten Eisenbahnkreuzung ist eine Tafel, die das Ende dieser Gruppe anzeigt, aufzustellen.
+(8) Folgen auf eine Eisenbahnkreuzung weitere Eisenbahnkreuzungen, deren Abstand zueinander kürzer als die Bremsweglänge ist, kann für diese Gruppe von Eisenbahnkreuzungen ein Eisenbahnkreuzungsüberwachungssignal, mit dem die Überwachung der ordnungsgemäßen Funktion erfolgt, auf Bremsweglänge vor der ersten Eisenbahnkreuzung aufgestellt werden und vor jeder weiteren Eisenbahnkreuzung dieser Gruppe unmittelbar oder aus Gründen der Sichtbarkeit des Eisenbahnkreuzungsüberwachungssignals entsprechend weiter entfernt ein Eisenbahnkreuzungsüberwachungssignal aufgestellt werden. Diese weiteren Eisenbahnkreuzungen sind mit einer Tafel mit der Aufschrift der Anzahl der noch folgenden Eisenbahnkreuzungen zu versehen. Nach der letzten Eisenbahnkreuzung ist eine Tafel, die das Ende dieser Gruppe anzeigt, aufzustellen.
+(9) Bei Verschub darf das Eisenbahnkreuzungsüberwachungssignal, mit dem die Überwachung der ordnungsgemäßen Funktion erfolgt, entweder unmittelbar vor der Eisenbahnkreuzung oder aus Gründen der Sichtbarkeit des Eisenbahnkreuzungsüberwachungssignals entsprechend entfernt vor der Eisenbahnkreuzung aufgestellt werden. Hierbei ist sicherzustellen, dass das Schienenfahrzeug unter Wahrung der Signalbeobachtungszeit gemäß den Abs. 4 und 5 erforderlichenfalls vor der Eisenbahnkreuzung anhalten kann.
+(10) Das Eisenbahnkreuzungsüberwachungssignal, mit dem die Überwachung des ordnungsgemäßen Zustandes (Überwachung der Verfügbarkeit) erfolgt, ist mindestens auf Bremsweglänge vor der Eisenbahnkreuzung, jedenfalls jedoch vor der Einschaltstelle oder, wenn dies aus Gründen der Sichtbarkeit des Eisenbahnkreuzungsüberwachungssignals erforderlich ist, entsprechend weiter entfernt vor der Einschaltstelle, aufzustellen.
+(11) Das Eisenbahnkreuzungsüberwachungssignal ist mit einer Mastkennzeichnung (schräg nach rechts steigende schwarze Streifen auf weißem rückstrahlendem Grund) zu versehen. Bei einer Geschwindigkeit auf der Bahn von über 60 km/h ist über der Mastkennzeichnung entweder ein dauernd gelb leuchtender Signalgeber oder eine Rückstrahlfläche mit Reflexstoff der Bauart Typ 2 (hochreflektierend) gemäß § 4 StVZVO 1998 in gelber Farbe anzubringen.
 
 ## § 90
 <!-- {"label":"§ 90","id":"NOR40140534","since":"2012-09-01"} -->
@@ -918,7 +926,7 @@ zu verwenden.
 § 90. Die Funktion der Lichtzeichen und der Lichtzeichen mit Schranken kann mit einer Registriereinrichtung aufgezeichnet werden. Diese Aufzeichnungen sind mindestens zwei Wochen aufzubewahren.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40140535","since":"2012-09-01"} -->
+<!-- {"label":"§ 91","id":"NOR40256225","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
 
 **9. Abschnitt**
 **Störungen, Fehler und Maßnahmen im Störungsfall**
@@ -946,7 +954,7 @@ zu verwenden.
 (4) Eine Störung bei Eisenbahnkreuzungen, die durch Gewährleisten des erforderlichen Sichtraumes oder durch Abgabe akustischer Signale vom Schienenfahrzeug aus gesichert sind, liegt vor, wenn
 - 1. auch nur ein Andreaskreuz fehlt oder derart beschädigt ist, dass dessen leichte und rechtzeitige Erkennbarkeit nicht mehr gewährleistet ist oder
 - 2. auch nur ein Vorschriftszeichen „Halt“ oder auch nur ein Vorschriftszeichen „Geschwindigkeitsbeschränkung (Erlaubte Höchstgeschwindigkeit)“ fehlt oder derart beschädigt ist, dass dessen leichte und rechtzeitige Erkennbarkeit nicht mehr gewährleistet ist oder
-- 3. auch nur eine Umlaufsperre für den Radfahrverkehr fehlt oder derart beschädigt ist, dass deren leichte und rechtzeitige Erkennbarkeit nicht mehr gewährleistet ist oder fehlt.
+- 3. auch nur eine Umlaufsperre für den Radfahrverkehr fehlt oder derart beschädigt ist, dass deren leichte und rechtzeitige Erkennbarkeit nicht mehr gewährleistet ist.
 
 ## § 92
 <!-- {"label":"§ 92","id":"NOR40140536","since":"2012-09-01"} -->
@@ -954,7 +962,7 @@ zu verwenden.
 § 92. Nach Feststellung einer Störung gemäß § 91 oder nach Erhalt einer Meldung über das Vorliegen einer Störung gemäß § 91, ist vor Zulassung weiterer Fahrten gemäß den Bestimmungen des § 95 über die Maßnahmen im Störungsfall vorzugehen. Die Behebung der Störung ist unverzüglich zu veranlassen.
 
 ## § 93
-<!-- {"label":"§ 93","id":"NOR40140537","since":"2012-09-01"} -->
+<!-- {"label":"§ 93","id":"NOR40256235","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
 
 **Fehler**
 § 93. (1) Ein Fehler bei Lichtzeichen oder bei Lichtzeichen mit Schranken, bei denen den Straßenbenützern durch gelbes nicht blinkendes Licht und anschließend rotes nicht blinkendes Licht oder durch rotes blinkendes Licht Halt geboten wird, liegt vor, wenn
@@ -965,7 +973,7 @@ zu verwenden.
 - 5. ein Hängegitter auch nur an einem der Schrankenbäume beschädigt ist oder fehlt,
 - 6. auch nur ein Signal- oder Tragschild, ein Andreaskreuz oder eine Zusatztafel „Richtungspfeil“ beschädigt ist oder fehlt,
 - 7. Bodenmarkierungen nicht ausreichend erkennbar sind oder fehlen oder
-- 8. in der überwachenden Stelle ein Fehler angezeigt wird.
+- 8. in der besetzten Überwachungsstelle ein Fehler angezeigt wird.
 (2) Ein Fehler bei Schranken, bei denen den Straßenbenützern mit rotierenden Warnsignalen oder mit Läutewerk allein oder durch das Schließen der Schrankenbäume allein Halt geboten wird, liegt vor, wenn
 - 1. das Läutewerk versagt, sofern dieses als Zusatzeinrichtung vorhanden ist,
 - 2. die rot-weiße Kennzeichnung der Schrankenbäume beschädigt ist oder fehlt,
@@ -988,10 +996,10 @@ zu verwenden.
 § 94. Nach Feststellung eines Fehlers gemäß § 93 oder nach Erhalt einer Meldung über das Vorliegen eines solchen Fehlers hat das Eisenbahnunternehmen die Behebung des Fehlers unverzüglich zu veranlassen. Die Behebung des Fehlers ist unverzüglich durchzuführen.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40140539","since":"2012-09-01"} -->
+<!-- {"label":"§ 95","id":"NOR40256226","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
 
 **Maßnahmen im Störungsfall**
-§ 95. (1) Nach der Anzeige einer Störung gemäß § 91 oder nach Erhalt der Meldung einer Störung gemäß § 91 in der überwachenden Stelle oder in der nächsten besetzten Betriebsstelle hat diese unverzüglich dafür zu sorgen, dass Schienenfahrzeuge vor der Eisenbahnkreuzung anhalten und die Fahrt erst nach Abgabe akustischer Signale fortsetzen.
+§ 95. (1) Nach der Anzeige einer Störung gemäß § 91 oder nach Erhalt der Meldung einer Störung gemäß § 91 in der besetzten Überwachungsstelle oder in der nächsten besetzten Betriebsstelle hat diese unverzüglich dafür zu sorgen, dass Schienenfahrzeuge vor der Eisenbahnkreuzung anhalten und die Fahrt erst nach Abgabe akustischer Signale fortsetzen.
 (2) Spätestens nach zwei Stunden nach Anzeige der Störung oder nach Erhalt der Meldung der Störung ist die Eisenbahnkreuzung durch Bewachung zu sichern. Bei der Bewachung sind, soweit dies möglich ist, die tauglichen Einrichtungen der Lichtzeichen oder der Lichtzeichen mit Schranken zur Unterstützung der Bewachung zu verwenden.
 (3) Ist eine Bewachung der Eisenbahnkreuzung nicht möglich, kann, sofern das Verfahren gemäß § 49 Abs. 2 EisbG betreffend Entscheidung über die Art der Sicherung im Einzelfall nichts anderes ergeben hat, das Vorschriftszeichen „Halt“ vor der Eisenbahnkreuzung so lange angebracht werden, bis eine Bewachung möglich ist. Vor Eisenbahnkreuzungen für den Fußgängerverkehr allein ist das Vorschriftszeichens „Halt“ nicht anzubringen. Das Vorschriftszeichen „Halt“ ist zumindest auf der rechten Straßenseite und für die Straßenbenützer leicht und rechtzeitig erkennbar vor der Eisenbahnkreuzung anzubringen. Lichtzeichen, die nicht durch das Vorschriftszeichen „Halt“ verdeckt werden, sind in geeigneter Weise zu überdecken. Schrankenbäume sind zu verdecken.
 (4) Wird das Vorschriftszeichen „Halt“ vor der Eisenbahnkreuzung angebracht, haben Schienenfahrzeuge bis zu dem Zeitpunkt, an dem eine Bewachung möglich oder die Störung behoben ist, weiterhin vor der Eisenbahnkreuzung anzuhalten und dürfen die Fahrt erst nach Abgabe akustischer Signale fortsetzen.
@@ -1090,40 +1098,59 @@ Das Übersetzen der Eisenbahnkreuzung hat ohne Verzögerung und so rasch wie mö
 § 101. Bei Eisenbahnkreuzungen innerhalb von Ortsgebieten mit straßenabhängigen Straßenbahnen und anderen Eisenbahnen, die in einer Längsrichtung der Straße verkehren, gelten die Verhaltensbestimmungen der §§ 96 bis 100 nur bei jenen Eisenbahnkreuzungen, die gemäß dieser Verordnung gesichert sind.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR40140546","since":"2012-09-01"} -->
+<!-- {"label":"§ 102","id":"NOR40256227","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
 
 **11. Abschnitt**
 **Schlussbestimmungen**
 **Übergangsbestimmungen**
-§ 102. (1) Schrankenanlagen gemäß § 8 Eisenbahn-Kreuzungsverordnung 1961 und Lichtzeichenanlagen gemäß § 9 Eisenbahn-Kreuzungsverordnung 1961, die auf der Grundlage einer behördlichen Entscheidung gemäß § 49 Abs. 2 Eisenbahngesetzes 1957 errichtet und in Betrieb genommen wurden, sind innerhalb von 12 Jahren ab Inkrafttreten dieser Verordnung von der Behörde gemäß § 49 Abs. 2 Eisenbahngesetzes 1957 zu überprüfen. Diese hat über die erforderliche Art der Sicherung gemäß dieser Verordnung unter Festsetzung einer angemessenen Ausführungsfrist, die spätestens 17 Jahre ab Inkrafttreten dieser Verordnung endet, zu entscheiden beziehungsweise darüber zu entscheiden, ob die bestehende Art der Sicherung nach Maßgabe des Abs. 3 bis 5 beibehalten werden kann.
-(2) Eisenbahnkreuzungen mit Fußgängerverkehr allein, Radfahrverkehr allein oder Fußgänger- und Radfahrverkehr, die auf der Grundlage einer behördlichen Entscheidung gemäß § 49 Abs. 2 Eisenbahngesetzes 1957 in Verbindung mit den Bestimmungen des § 8 Eisenbahn-Kreuzungsverordnung 1961 durch Schrankenanlagen oder des § 9 Eisenbahn-Kreuzungsverordnung 1961 durch Lichtzeichenanlagen gesichert sind, sind innerhalb eines Jahres ab Inkrafttreten dieser Verordnung von der Behörde gemäß § 49 Abs. 2 Eisenbahngesetzes 1957 zu überprüfen. Diese hat über die erforderliche Art der Sicherung gemäß dieser Verordnung unter Festsetzung einer angemessenen Ausführungsfrist, die spätestens drei Jahre ab Inkrafttreten dieser Verordnung endet, zu entscheiden beziehungsweise darüber zu entscheiden, ob die bestehende Art der Sicherung nach Maßgabe des Abs. 3 bis 5 beibehalten werden kann.
-(3) Bestehende Schrankenanlagen gemäß § 8 Eisenbahn-Kreuzungsverordnung 1961 und bestehende Lichtzeichenanlagen gemäß § 9 Eisenbahn-Kreuzungsverordnung 1961 gemäß Abs. 1 können unter der Voraussetzung, dass sie unter Anwendung der Bestimmungen des § 36 Eisenbahngesetz 1957 innerhalb von 14 Jahren ab Inkrafttreten dieser Verordnung an die Bestimmungen der §§ 65, 66, 67, 70 bis 73 und 75 dieser Verordnung angepasst werden können, bis zum Ablauf der technischen Nutzungsdauer der bestehenden Schrankenanlage oder Lichtzeichenanlage beibehalten werden. Bestehende Schrankenanlagen gemäß § 8 Eisenbahn-Kreuzungsverordnung 1961 und bestehende Lichtzeichenanlagen gemäß § 9 Eisenbahn-Kreuzungsverordnung 1961, bei denen den Straßenbenützern durch rotes blinkendes Licht Halt geboten wird oder bei denen den Straßenbenützern mit rotierenden Warnsignalen oder mit Läutewerk allein oder durch das Schließen der Schrankenbäume allein Halt geboten wird, dürfen, sofern sie an die Bestimmungen der §§ 65, 66, 67, 70 bis 73 und 75 dieser Verordnung angepasst werden können, längstens 17 Jahre ab Inkrafttreten dieser Verordnung beibehalten werden. Die Bestimmungen des § 37 Z 2 und des § 38 Abs. 2 betreffend die Zeit zwischen dem Einschalten der Lichtzeichen und dem Eintreffen des Schienenfahrzeuges auf der Eisenbahnkreuzung sind in diesem Fall dann nicht anzuwenden, wenn sich durch diese Anpassung die Zeit zwischen dem Einschalten der Lichtzeichen und dem Eintreffen des Schienenfahrzeuges auf der Eisenbahnkreuzung nicht verlängert.
-(4) Für bestehende Schrankenanlagen gemäß § 8 Eisenbahn-Kreuzungsverordnung 1961 mit Triebfahrzeugführerüberwachung ist die Bestimmung des § 87 Abs. 6 betreffend Überwachung, dass die Schrankenbäume die offene Endlage verlassen haben, nicht anzuwenden.
-(5) Für bestehende Schrankenanlagen gemäß § 8 Eisenbahn-Kreuzungsverordnung 1961 und bestehende Lichtzeichenanlagen gemäß § 9 Eisenbahn-Kreuzungsverordnung 1961 sind die Bestimmungen des § 87 betreffend Überwachung der Lichtzeichen auf Lichtzeichen, die nach der letzten Schienen angebracht sind (Rücklichter) und die bisher nicht in die Überwachung einbezogen sind, nicht anzuwenden.
+§ 102. (1) Schrankenanlagen gemäß § 8 der Eisenbahn-Kreuzungsverordnung 1961 und Lichtzeichenanlagen gemäß § 9 der Eisenbahn-Kreuzungsverordnung 1961 sind bis spätestens 1. September 2029 von der Behörde gemäß § 49 Abs. 2 EisbG zu überprüfen. Diese hat über die erforderliche Art der Sicherung gemäß dieser Verordnung unter Festsetzung einer angemessenen Ausführungsfrist, die spätestens am 1. September 2034 endet, zu entscheiden.
+(2) Unbeschadet der Entscheidung gemäß Abs. 1 hat die Behörde auch darüber zu entscheiden, ob bestehende Schrankenanlagen gemäß § 8 der Eisenbahn-Kreuzungsverordnung 1961 und bestehende Lichtzeichenanlagen gemäß § 9 der Eisenbahn-Kreuzungsverordnung 1961, die nicht unter den Abs. 3 fallen, bis zum Ablauf ihrer technischen Nutzungsdauer beibehalten werden können, soweit dem die örtlichen Verhältnisse und Verkehrserfordernisse nicht entgegenstehen und
+- 1. entweder die erforderliche Annäherungszeit gemäß Eisenbahnkreuzungsverordnung 2012 kleiner oder gleich der in der bestehenden Anlage berücksichtigten Annäherungszeit ist
+- 2. oder die Annäherungszeit bis spätestens 1. September 2034 angepasst werden kann und die Bestimmungen des § 37 Z 2 und § 38 Abs. 2 der Eisenbahnkreuzungsverordnung 2012 eingehalten sind.
+(3) Unbeschadet der Entscheidung gemäß Abs. 1 hat die Behörde abweichend von Abs. 2 auch darüber zu entscheiden, dass bestehende Schrankenanlagen gemäß § 8 der Eisenbahn-Kreuzungsverordnung 1961 und bestehende Lichtzeichenanlagen gemäß § 9 der Eisenbahn-Kreuzungsverordnung 1961, bei denen den Straßenbenützern allein durch rotes blinkendes Licht Halt geboten wird oder bei denen den Straßenbenützern mit rotierenden Warnsignalen oder mit akustischen Zeichen allein oder durch das Schließen der Schrankenbäume allein Halt geboten wird, bis längstens 1. September 2034 beibehalten werden dürfen, sofern dem die örtlichen Verhältnisse und Verkehrserfordernisse nicht entgegenstehen.
+(4) Für bestehende Schrankenanlagen gemäß § 8 der Eisenbahn-Kreuzungsverordnung 1961 mit Triebfahrzeugführerüberwachung ist die Bestimmung des § 87 Abs. 6 betreffend Überwachung, dass die Schrankenbäume die offene Endlage verlassen haben, nicht anzuwenden.
+(5) Für bestehende Schrankenanlagen gemäß § 8 der Eisenbahn-Kreuzungsverordnung 1961 und bestehende Lichtzeichenanlagen gemäß § 9 der Eisenbahn-Kreuzungsverordnung 1961 sind die Bestimmungen des § 87 betreffend Überwachung der Lichtzeichen auf Lichtzeichen, die nach den letzten Schienen angebracht sind (Rücklichter) und die bisher nicht in die Überwachung einbezogen sind, nicht anzuwenden.
 
 ## § 103
-<!-- {"label":"§ 103","id":"NOR40140547","since":"2012-09-01"} -->
+<!-- {"label":"§ 103","id":"NOR40256228","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
 
-§ 103. (1) Eisenbahnkreuzungen, die auf der Grundlage einer behördlichen Entscheidung gemäß § 49 Abs. 2 Eisenbahngesetzes 1957 in Verbindung mit den Bestimmungen des § 4 Eisenbahn-Kreuzungsverordnung 1961 durch Andreaskreuze und Gewährleisten des erforderlichen Sichtraumes oder des § 6 Eisenbahn-Kreuzungsverordnung 1961 durch Andreaskreuze und Abgabe akustischer Signale vom Schienenfahrzeug aus gesichert sind, sind innerhalb von 12 Jahren ab Inkrafttreten dieser Verordnung von der Behörde gemäß § 49 Abs. 2 Eisenbahngesetzes 1957 zu überprüfen. Diese hat über die erforderliche Art der Sicherung gemäß dieser Verordnung unter Festsetzung einer angemessenen Ausführungsfrist, die spätestens 17 Jahre ab Inkrafttreten dieser Verordnung endet, zu entscheiden.
-(2) Eisenbahnkreuzungen mit Fußgängerverkehr allein, Radfahrverkehr allein oder Fußgänger- und Radfahrverkehr, die auf der Grundlage einer behördlichen Entscheidung gemäß § 49 Abs. 2 Eisenbahngesetzes 1957 in Verbindung mit den Bestimmungen des § 4 Eisenbahn-Kreuzungsverordnung 1961 durch Andreaskreuze und Gewährleisten des erforderlichen Sichtraumes oder des § 6 Eisenbahn-Kreuzungsverordnung 1961 durch Andreaskreuze und Abgabe akustischer Signale vom Schienenfahrzeug aus gesichert sind, sind innerhalb eines Jahres ab Inkrafttreten dieser Verordnung von der Behörde gemäß § 49 Abs. 2 Eisenbahngesetzes 1957 zu überprüfen. Diese hat über die erforderliche Art der Sicherung gemäß dieser Verordnung unter Festsetzung einer angemessenen Ausführungsfrist, die spätestens drei Jahre ab Inkrafttreten dieser Verordnung endet, zu entscheiden.
+§ 103. Eisenbahnkreuzungen, die gemäß § 4 der Eisenbahn-Kreuzungsverordnung 1961 durch Andreaskreuze und Gewährleisten des erforderlichen Sichtraumes oder des § 6 der Eisenbahn-Kreuzungsverordnung 1961 durch Andreaskreuze und Abgabe akustischer Signale vom Schienenfahrzeug aus gesichert sind, sind bis spätestens 1. September 2029 von der Behörde gemäß § 49 Abs. 2 EisbG zu überprüfen. Diese hat über die erforderliche Art der Sicherung gemäß dieser Verordnung unter Festsetzung einer angemessenen Ausführungsfrist bis spätestens 1. September 2034 zu entscheiden.
 
 ## § 104
-<!-- {"label":"§ 104","id":"NOR40140548","since":"2012-09-01"} -->
+<!-- {"label":"§ 104","id":"NOR40256229","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
 
-§ 104. Bei Eisenbahnkreuzungen, bei denen bisher keine Andreaskreuze anzubringen waren, sind Andreaskreuze, die dieser Verordnung entsprechen, innerhalb von drei Jahren ab Inkrafttreten dieser Verordnung anzubringen.
+§ 104. Bestehende Lichtzeichen und Lichtzeichen mit Schranken gemäß § 4 Abs. 1 Z 3 und 4 in der Fassung der Verordnung BGBl. II Nr. 216/2012, die auf Grundlage dieser Verordnung neu errichtet wurden bzw. bereits gemäß § 102 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 216/2012 angepasst wurden, können bis zum Ablauf der technischen Nutzungsdauer beibehalten werden, sofern dem die örtlichen Verhältnisse und Verkehrserfordernisse nicht entgegenstehen.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40140549","since":"2012-09-01"} -->
+<!-- {"label":"§ 105","id":"NOR40256230","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
 
-**Notifikationshinweis gemäß Artikel 12 der Richtlinie 98/34/EG**
-§ 105. Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften, welches das Verfahren nach der Richtlinie 83/189/EWG kodifiziert, unter der Notifikationsnummer 2012 0085 A notifiziert.
+§ 105. Bestehende Sicherungen gemäß § 4 Abs. 1 Z 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 216/2012, die auf Grundlage dieser Verordnung neu errichtet wurden, können beibehalten werden, sofern dem die örtlichen Verhältnisse und Verkehrserfordernisse nicht entgegenstehen.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR40140550","since":"2012-09-01"} -->
+<!-- {"label":"§ 106","id":"NOR40256231","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
+
+§ 106. (1) Andreaskreuze gemäß § 15 Abs. 5 in der Fassung der Verordnung BGBl. II Nr. 216/2012 dürfen längstens bis zum Ende ihrer technischen Lebensdauer beibehalten werden.
+(2) Das Anbringen von Andreaskreuzen, die nicht den Bestimmungen des § 15 Abs. 5 entsprechen, ist ab dem 1. Jänner 2026 nicht zulässig. Werden einzelne Andreaskreuze gemäß § 15 Abs. 5 in der Fassung der Verordnung BGBl. II Nr. 216/2012 an einer Eisenbahnkreuzung ersetzt, so sind alle Andreaskreuze dieser Eisenbahnkreuzung aus der gleichen Annäherungsrichtung zur Eisenbahnkreuzung durch Andreaskreuze gemäß § 15 Abs. 5 zu ersetzen.
+
+## § 107
+<!-- {"label":"§ 107","id":"NOR40256234","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
+
+**Geschlechtsneutrale Bezeichnung**
+§ 107. Alle in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen sind geschlechtsneutral zu verstehen.
+
+## § 108
+<!-- {"label":"§ 108","id":"NOR40256236","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
+
+**Notifikationshinweis gemäß Artikel 12 der Richtlinie 98/34/EG**
+§ 108. Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften, welches das Verfahren nach der Richtlinie 83/189/EWG kodifiziert, unter der Notifikationsnummer 2012 0085 A notifiziert.
+
+## § 109
+<!-- {"label":"§ 109","id":"NOR40256237","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
 
 **Inkrafttreten, Außerkrafttreten**
-§ 106. (1) Diese Verordnung tritt an dem der Kundmachung dieser Verordnung folgenden dritten Monatsersten in Kraft.
+§ 109. (1) Diese Verordnung tritt an dem der Kundmachung dieser Verordnung folgenden dritten Monatsersten in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Verordnung des Bundesministeriums für Verkehr und Elektrizitätswirtschaft vom 21. Dezember 1960 über die Sicherung und Benützung schienengleicher Eisenbahnübergänge (Eisenbahn-Kreuzungsverordnung 1961), BGBl. Nr. 2/1961, zuletzt geändert durch BGBl. Nr. 123/1988, außer Kraft.
+(3) Das Inhaltsverzeichnis, § 1 Abs. 1 und 3, § 2, die Bezeichnung des § 4 Abs. 4, § 9a samt Überschrift, § 15 Abs. 2, 3 und 5, § 22 Abs. 1, § 24 Abs. 2 und 3, § 25, § 27 Abs. 1, § 28 Abs. 1 sowie die Bezeichnungen der Abs. 3 und 4, die Bezeichnungen der Abs. 4, 5, 6 und 7 des § 29, § 30 Abs. 1, § 36 Abs. 1, § 39 Abs. 1 Z 1 bis 3 und Abs. 5, § 44 Abs. 4, § 45 Abs. 4 und 8, § 48 Abs. 1, § 52 Abs. 2, § 61 Abs. 4, § 65, § 66 Abs. 1, § 69 Abs. 5 und 6, § 70 Abs. 3, § 71 Abs. 3, § 73 Abs. 1, § 75 Abs. 1 und 4, § 76 Abs. 2, § 77 Abs. 1, 3 und 4, § 82 Abs. 1 und 2 samt Überschrift, § 86, § 87 Abs. 1, 2, 3, 5, 6, 8 und 9, § 88 Abs. 1 bis 4, § 89 Abs. 1 bis 11, § 91 Abs. 4 Z 3, § 93 Abs. 1 Z 8, § 95 Abs. 1, die §§ 102 bis 107 die Bezeichnungen der §§ 108 und 109 sowie die Anlage 2 in der Fassung der Verordnung BGBl. II Nr. 300/2023 treten mit dem auf die Kundmachung folgenden Tag in Kraft. § 6 Abs. 1 in der Fassung der genannten Verordnung tritt mit 1. Jänner 2026 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40140551","since":"2012-09-01"} -->
@@ -1182,12 +1209,11 @@ und endet nach dem nach der letzten Schiene angeordneten Schrankenbaum.
   - b) Die Sperrstrecke dF beginnt auf Höhe des Standortes des Andreaskreuzes, jedoch an einer mindestens 3,0 m von der nächstgelegenen Schiene entfernten Stelle, und endet 2 m nach der letzten Schiene jenes Gleises, das in die Berechnung der erforderlichen Annäherungszeit einbezogen ist. Eine Berechnung der Sperrstrecke dF ist nur zulässig, wenn der Verlauf der Straße oder des Weges einschließlich eines Straßen- oder Wegstückes beiderseits der Bahn mit einer Länge von jeweils etwa 3,0 m (gemessen jeweils von der nächstgelegenen Schiene) sowie der Verlauf der Bahn im Bereich der Eisenbahnkreuzung geradlinig ist. Erforderlichenfalls dürfen unterschiedliche Werte, die sich aus den Verkehrsrichtungen der Straße ergeben, berücksichtigt werden.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40140552","since":"2012-09-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40256232","since":"2023-10-10","amended_by":"BGBl. II Nr. 300/2023"} -->
 
 **Anlage 2**
 **Zusatztafel „auf Züge achten“**
-/Dokumente/Bundesnormen/NOR40140552/hauptdokument.img1is.jpg
-/Dokumente/Bundesnormen/NOR40140552/hauptdokument.img2is.jpg
+/Dokumente/Bundesnormen/NOR40256232/hauptdokument.img1is.jpg
 
 ## Anl. 3
 <!-- {"label":"Anl. 3","id":"NOR40140553","since":"2012-09-01"} -->
