@@ -107,7 +107,7 @@ für den 18. Aufsichtsbezirk in Vöcklabruck.
 - 4. von Betrieben von Gebietskörperschaften und Gemeindeverbänden, soweit auf sie mindestens eine der in Z 1 bis 3 genannten Voraussetzungen zutrifft.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40188829","since":"2016-12-20","amended_by":"BGBl. II Nr. 400/2016"} -->
+<!-- {"label":"§ 5","id":"NOR40256303","since":"2023-10-11","amended_by":"BGBl. II Nr. 305/2023"} -->
 
 **Inkrafttreten**
 § 5. (1) Diese Verordnung tritt mit 1. April 1993 in Kraft.
@@ -131,3 +131,4 @@ Gleichzeitig treten in § 1 die Ausführungen zum 17. Aufsichtsbezirk außer Kra
 - 1. am 1. Mai 2017 vom Arbeitsinspektorat für den 1. Aufsichtsbezirk auf das Arbeitsinspektorat für den 3. Aufsichtsbezirk, vom Arbeitsinspektorat für den 12. Aufsichtsbezirk auf das Arbeitsinspektorat für den 11. Aufsichtsbezirk und vom Arbeitsinspektorat für den 19. Aufsichtsbezirk auf das Arbeitsinspektorat für den 9. Aufsichtsbezirk;
 - 2. am 1. November 2019 vom Arbeitsinspektorat für den 4. Aufsichtsbezirk auf das Arbeitsinspektorat für den 2. Aufsichtsbezirk;
 - 3. am 1. Mai 2021 vom Arbeitsinspektorat für den 17. Aufsichtsbezirk auf das Arbeitsinspektorat für den 8. Aufsichtsbezirk.
+(11) § 2 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 305/2023 tritt mit 1. Jänner 2024 in Kraft.
