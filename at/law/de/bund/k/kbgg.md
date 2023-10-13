@@ -611,7 +611,7 @@ sind, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 (24) § 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2009 tritt mit 1. Jänner 2010 in Kraft und ist auf Geburten nach dem 30. September 2009 anzuwenden.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40254089","since":"2023-07-20","amended_by":"BGBl. I Nr. 82/2023"} -->
+<!-- {"label":"§ 50","id":"NOR40255892","since":"2023-10-13","amended_by":"BGBl. I Nr. 115/2023"} -->
 
 § 50. (1) §§ 24a Abs. 1, 25 Abs. 2 und 3, 31 Abs. 4, 32 Abs. 1 und 3, 36 Abs. 2, 37 Abs. 1, 38 Abs. 2 und 3, 42 und 43 samt Überschriften sowie 45 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2011 treten mit 1. Jänner 2012 in Kraft.
 (2) §§ 8 Abs. 1 Z 2, 8b Abs. 1 Z 1 und 2, 24 Abs 1 Z 2 und Abs. 2 sowie 24a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 139/2011 treten mit 1. Jänner 2012 in Kraft und sind für Geburten nach dem 31. Dezember 2011 anzuwenden.
@@ -651,3 +651,5 @@ sind, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 (36) § 9 Abs. 3, § 12 und § 24 Abs. 1 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 225/2022 treten mit 1. Jänner 2023 in Kraft.
 (37) § 3 Abs. 4, § 3a Abs. 2, die Überschrift zu § 7, § 7a samt Überschrift, § 24a Abs. 4, die Überschrift zu § 24c, die Überschrift zu § 35, § 35 Abs. 6, 7, 8 und 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2023 sowie § 7 Abs. 1 in der Fassung des Art. 4 Z 2 und § 24e in der Fassung des Art. 4 Z 8 des genannten Bundesgesetzes treten mit 1. Jänner 2024 in Kraft und sind auch auf alle Personen anzuwenden, die sich mit Stichtag 1. Jänner 2024 im Mutter-Kind-Pass-Untersuchungsprogramm befinden. Mutter-Kind-Pässe behalten ihre Gültigkeit und gelten als Eltern-Kind-Pässe weiter.
 (38) § 7 Abs. 4, § 24c Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2023 sowie § 7 Abs. 1 in der Fassung des Art. 4 Z 3 und § 24e in der Fassung des Art. 4 Z 9 des genannten Bundesgesetzes treten mit 1. Jänner 2026 in Kraft und sind auf die nach dem 31. Dezember 2025 ärztlich bestätigten Schwangerschaften anzuwenden. Gleichzeitig treten § 7a samt Überschrift und Abschnitt 9 außer Kraft.
+(39) § 2 Abs. 1 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023 tritt mit 1. Februar 2023 in Kraft.
+(40) § 2 Abs. 6 und 9, § 5b, § 24c Abs. 2, § 24d Abs. 3 sowie § 31 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023 treten mit 1. November 2023 in Kraft und sind auf Geburten nach dem 31. Oktober 2023 anzuwenden.
