@@ -713,7 +713,7 @@ Für die Regelung der Gleichbehandlung im Arbeitsleben in der Land- und Forstwir
 § 62a. Der Bundeskanzler/die Bundeskanzlerin führt mindestens ein Mal pro Jahr einen Dialog mit Nichtregierungsorganisationen, deren Zielsetzung es ist, Diskriminierungen im Sinne dieses Gesetzes zu bekämpfen und die Einhaltung des Gleichbehandlungsgrundsatzes zu fördern.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40221512","since":"2020-03-22","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 63","id":"NOR40255851","since":"2023-10-13","amended_by":"BGBl. I Nr. 115/2023"} -->
 
 **Inkrafttreten**
 § 63. (1) Dieses Bundesgesetz tritt mit 1. Juli 2004 in Kraft.
@@ -727,6 +727,7 @@ Für die Regelung der Gleichbehandlung im Arbeitsleben in der Land- und Forstwir
 (9) § 30 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 tritt mit 1. Jänner 2016 in Kraft.
 (10) Das Inhaltsverzeichnis in der Fassung des Deregulierungsgesetzes 2017, BGBl. I Nr. 40/2017, tritt mit 1. Juli 2017 in Kraft. § 60 samt Überschrift tritt mit Ablauf des 30. Juni 2017 außer Kraft.
 (11) § 60 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft. Dauert die COVID-19 Krisensituation über den 30. April 2020 hinaus an, so hat die Bundesministerin für Arbeit, Familie und Jugend durch Verordnung den in § 60 festgesetzten Endtermin 30. April 2020 zu verlängern, nicht jedoch über den 31. Dezember 2020 hinaus.
+(12) § 2 und § 5a, in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023 treten mit. 1. November 2023 in Kraft.
 
 ## § 64
 <!-- {"label":"§ 64","id":"NOR40151391","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
