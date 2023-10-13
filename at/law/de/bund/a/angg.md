@@ -420,7 +420,7 @@ Unberührt bleiben:
 - 2. Die Bestimmungen des Gesetzes vom 30. Juli 1919, St. G. Bl. Nr. 410, betreffend die Schaffung einer Gehaltskasse zur Sicherung von Dienstaltersbezügen der in den öffentlichen und Anstaltsapotheken angestellten Pharmazeuten.
 
 ## Art. 10
-<!-- {"label":"Art. 10","id":"NOR40216911","since":"2019-08-01","amended_by":"BGBl. I Nr. 74/2019"} -->
+<!-- {"label":"Art. 10","id":"NOR40255838","since":"2023-10-13","amended_by":"BGBl. I Nr. 115/2023"} -->
 
 **Artikel X.**
 (1) Dieses Gesetz tritt am 1. Juli 1921 in Wirksamkeit. Es findet auf die an diesem Tage bestehenden Dienstverhältnisse auch dann Anwendung, wenn die Kündigung nach Kundmachung des Gesetzes erfolgt ist.
@@ -443,6 +443,7 @@ Unberührt bleiben:
 - 17. Normen der kollektiven Rechtsgestaltung, die für Dienstnehmer günstigere Regelungen auf Entgeltfortzahlung als nach § 8 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2017 vorsehen, bleiben aufrecht.
 - 18. Sehen Normen der kollektiven Rechtsgestaltung für Dienstnehmer günstigere Regelungen zur Entgeltfortzahlung als nach § 8 Abs. 2 in der Fassung vor den Änderungen durch das BGBl. I Nr. 153/2017 vor, gilt für die erfassten Dienstnehmer § 8 Abs. 2 bis zu einer Neuregelung weiterhin in der Fassung vor den Änderungen durch das BGBl. I Nr. 153/2017.
 - 19. § 8 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 74/2019 tritt mit 1. September 2019 in Kraft.
+- 20. § 9a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023 tritt mit 1. November 2023 in Kraft und findet auf Dienstverhinderungen Anwendung, die ab diesem Inkrafttreten erfolgen.
 ______________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 

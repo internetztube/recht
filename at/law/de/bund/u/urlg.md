@@ -196,7 +196,7 @@ nachweislich verhindert, so hat er Anspruch auf Fortzahlung des Entgelts bis zum
 § 18. Gesetzliche Vorschriften, Kollektivverträge, Arbeits- (Dienst)ordnungen, Betriebsvereinbarungen oder Arbeitsverträge, die den Anspruch auf Pflegefreistellung im Sinne des § 16 günstiger regeln, bleiben insoweit unberührt.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40247601","since":"2022-11-01","amended_by":"BGBl. I Nr. 167/2022"} -->
+<!-- {"label":"§ 19","id":"NOR40255836","since":"2023-10-13","amended_by":"BGBl. I Nr. 115/2023"} -->
 
 **Inkrafttreten**
 § 19. (1) § 16 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 tritt mit 1. Jänner 1993 in Kraft.
@@ -212,6 +212,7 @@ nachweislich verhindert, so hat er Anspruch auf Fortzahlung des Entgelts bis zum
 (11) § 1 Abs. 2 Z 7 in der Fassung des Bundesgesetzes BGBl. I. Nr. 100/2010 tritt mit 1. Jänner 2011 in Kraft.
 (12) § 2 Abs. 4 erster Satz, § 10a Abs. 1 sowie § 16 Abs. 1, 2 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2013 treten mit 1. Jänner 2013 in Kraft.
 (13) § 10 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 167/2022 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(14) § 16 Abs. 1 Z 1, Abs. 4 und 5 sowie § 18a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023, treten mit 1. November 2023 in Kraft.
 
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR40123061","since":"2010-12-15","amended_by":"BGBl. I Nr. 100/2010"} -->

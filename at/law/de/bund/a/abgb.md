@@ -8323,7 +8323,7 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 § 1502. Der Verjährung kann weder im voraus entsagt, noch kann eine längere Verjährungsfrist, als durch die Gesetze bestimmt ist, bedungen werden.
 
 ## § 1503
-<!-- {"label":"§ 1503","id":"NOR40252008","since":"2023-04-21","amended_by":"BGBl. I Nr. 38/2023"} -->
+<!-- {"label":"§ 1503","id":"NOR40255841","since":"2023-10-13","amended_by":"BGBl. I Nr. 115/2023"} -->
 
 **Fünftes Hauptstück**
 **Inkrafttreten und Übergangsbestimmungen ab 1. Februar 2013**
@@ -8392,6 +8392,7 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 (19) Abweichend von Abs. 15 tritt § 1159 in der Fassung des Bundesgesetzes, BGBl. I Nr. 153/2017, mit 1. Oktober 2021 in Kraft und ist auf Beendigungen anzuwenden, die nach dem 30. September 2021 ausgesprochen werden. Mit diesem Zeitpunkt treten auch § 1158 Abs. 4 und § 1159a bis § 1159c dieses Bundesgesetzes sowie § 77 der Gewerbeordnung 1859, RGBl. Nr. 227/1859, außer Kraft. Sie sind jedoch weiterhin auf Beendigungen anzuwenden, die vor dem 1. Oktober 2021 ausgesprochen wurden.
 (20) Die §§ 932, 933 samt Überschrift, 933b samt Überschrift und 1503 in der Fassung des Bundesgesetzes BGBl. I Nr. 175/2021 treten mit 1. Jänner 2022 in Kraft und sind in dieser Fassung auf Verträge anzuwenden, die nach dem 31. Dezember 2021 geschlossen werden.
 (21) § 395 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2023 tritt mit 1. Mai 2023 in Kraft und ist auf alle Fundgegenstände anzuwenden, die ab diesem Zeitpunkt der Fundbehörde angezeigt werden.
+(22) § 1154b Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023, tritt mit 1. November 2023 in Kraft und findet auf Dienstverhinderungen Anwendung, die ab diesem Inkrafttreten erfolgen.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40065249","since":"2005-06-10"} -->
