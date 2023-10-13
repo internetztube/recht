@@ -335,7 +335,7 @@ liegen.
 - 4. im übrigen der Bundesminister für Arbeit und Soziales, hinsichtlich der Befreiung von Bundesverwaltungsabgaben im Einvernehmen mit dem Bundesminister für Finanzen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40229874","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 14","id":"NOR40255833","since":"2023-10-13","amended_by":"BGBl. I Nr. 115/2023"} -->
 
 **Inkrafttreten**
 § 14. (1) § 8 Abs. 2 bis 5, § 8 Abs. 6 zweiter Satz, § 9 Abs. 1, §§ 12 und 13 dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -366,6 +366,8 @@ liegen.
 (19) § 1a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 73/2019 tritt mit 1. September 2019 in Kraft und gilt für Geburten, deren errechneter Geburtstermin frühestens drei Monate nach dem Inkrafttreten liegt. § 1a gilt auch für Geburten, deren errechneter Geburtstermin zwischen dem Inkrafttreten dieses Bundesgesetzes und drei Monate nach dessen Inkrafttreten liegt, mit der Maßgabe, dass die drei Monatsfrist des § 1a Abs. 3 unterschritten werden darf.
 (20) § 10 Abs. 1a und 8 in der Fassung der 3. Dienstrechts-Novelle 2019, BGBl. I Nr. 112/2019, tritt mit dem der Kundmachung folgenden Tag in Kraft. Bei Verlangen nach Freistellungen nach Abschnitt 1a, die vor diesem Zeitpunkt gestellt wurden, ist Abschnitt 1a weiter anzuwenden.
 (21) § 10 Abs. 9a in der Fassung der Dienstrechts-Novelle 2020, BGBl. I Nr. 153/2020, tritt mit 1. August 2019 in Kraft und gilt für Väter (Adoptiv- oder Pflegeväter), deren Kinder ab diesem Zeitpunkt geboren (adoptiert oder in unentgeltliche Pflege genommen) werden.
+(22) § 2 Abs. 1, 1a und 5a, § 3 Abs. 1 und 2, § 4 Abs. 1, 3, 4 und 6a, § 7d samt Überschrift, § 8e Abs. 1 und 2, § 9 Abs. 1 und § 10 Abs. 6, 6a und 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023, treten mit 1. November 2023 in Kraft und sind auf Väter (Adoptiv- oder Pflegeväter) anzuwenden, deren Kinder ab diesem Zeitpunkt geboren (adoptiert oder in unentgeltliche Pflege genommen) werden.
+(23) § 8 Abs. 1, § 8a, § 8d Abs. 1, § 8f Abs. 2 und § 10 Abs. 10, 13, 14, 17 und 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023 treten mit 1. November 2023 in Kraft und sind auf Väter (Adoptiv- oder Pflegeväter) anzuwenden, die die Absicht der Elternteilzeit ab dem 1. November 2023 ihrem Arbeitgeber bekannt geben.
 
 ## Art. 18
 <!-- {"label":"Art. 18","id":"NOR12104239","since":"1990-01-01"} -->
