@@ -5026,7 +5026,7 @@ binnen sechs Wochen ab Kenntnis von der Übertretung und der Person der Täterin
 - 2. soweit sie dem Land zukommt, die Landesregierung.
 
 ## § 430
-<!-- {"label":"§ 430","id":"NOR40254035","since":"2023-07-22","amended_by":"BGBl. I Nr. 109/2023"} -->
+<!-- {"label":"§ 430","id":"NOR40255871","since":"2023-10-13","amended_by":"BGBl. I Nr. 115/2023"} -->
 
 **Inkrafttreten**
 § 430. (1) Dieses Bundesgesetz tritt mit 1. Juli 2021 in Kraft. Abweichend davon tritt § 107 mit 1. Oktober 2021 in Kraft und ist nur auf Kündigungen anzuwenden, die nach dem 30. September 2021 ausgesprochen werden.
@@ -5047,6 +5047,8 @@ binnen sechs Wochen ab Kenntnis von der Übertretung und der Person der Täterin
 (5) Das Inhaltsverzeichnis zu § 250a, § 115 Abs. 1, § 194 Abs. 5, § 245 Abs. 2a, § 246 Abs. 5a, § 250a samt Überschrift, § 338 Abs. 3 und § 354 Abs. 3 Z 1 lit. i in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2022 treten mit 1. Juli 2022 in Kraft.
 (6) § 105 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 167/2022 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (7) § 66a samt Überschrift und § 67 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2023 treten mit 1. November 2023 in Kraft.
+(8) Das Inhaltsverzeichnis, § 28 Abs. 3 und 5, § 35 Abs. 1, 1a und 8, § 36 Abs. 1 und 2, § 37 Abs. 1, 3, 4 und 7, § 43 Abs. 1 und 1a, § 44 Abs. 1, § 45, § 48 Abs. 1, § 49 Abs. 1 und 2, § 50 Abs. 2, § 53 Abs. 1, § 61 Abs. 1, § 62 Abs. 2, § 63 Abs. 2, § 64 Abs. 1, § 66, § 67a samt Überschrift, § 133 und § 135a in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023 treten mit 1. November 2023 in Kraft. § 35 Abs. 1, 1a und 8, § 36 Abs. 1 und 2, § 37 Abs. 1, 3, 4 und 7, § 43 Abs. 1 und 1a, § 49 Abs. 1 und 2, und § 53 Abs. 1 sind auf Eltern (Adoptiv- oder Pflegeeltern) anzuwenden, deren Kinder ab diesem Tag geboren (adoptiert oder in unentgeltliche Pflege genommen) werden. § 44 Abs. 1, § 45, § 48 Abs. 1 und § 50 Abs. 2 sind auf Eltern (Adoptiv- oder Pflegeeltern) anzuwenden, die die Absicht der Elternteilzeit ab dem 1. November 2023 ihrer Arbeitgeberin bzw. ihrem Arbeitgeber bekannt geben.
+(9) § 28 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023 tritt mit 1. November 2023 in Kraft und findet auf Arbeitsverhinderungen Anwendung, die ab diesem Inkrafttreten erfolgen.
 
 ## § 431
 <!-- {"label":"§ 431","id":"NOR40233050","since":"2021-07-01"} -->
