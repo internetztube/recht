@@ -385,7 +385,7 @@ Der Arbeitnehmer hat den Arbeitgeber unverzüglich über die Verkehrsbeschränku
 (3) Abweichend von § 11 Abs. 1 und Abs. 1a und § 11a Abs. 1 verlängern sich Rahmenfrist und höchstmögliche Dauer der Bildungskarenz oder Bildungsteilzeit um jenen Zeitraum, um den sich die Dauer einer zu einem konkreten Ausbildungsziel führenden Ausbildung auf Grund der durch die Corona-Krise bedingten Einschränkungen verlängert. Dies gilt auch für Arbeitnehmer, die den Landarbeitsordnungen der Bundesländer und in Vorarlberg dem Land- und Forstarbeitsgesetz unterliegen, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes in Kraft sind.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40254011","since":"2023-07-20","amended_by":"BGBl. I Nr. 85/2023"} -->
+<!-- {"label":"§ 19","id":"NOR40255847","since":"2023-10-13","amended_by":"BGBl. I Nr. 115/2023"} -->
 
 **Inkrafttreten und Vollziehung**
 § 19. (1) Dieses Bundesgesetz tritt mit Ausnahme des § 2 mit 1. Juli 1993 in Kraft. § 2 tritt gleichzeitig mit dem Abkommen über den Europäischen Wirtschaftsraum 1) in Kraft.
@@ -445,6 +445,7 @@ Der Arbeitnehmer hat den Arbeitgeber unverzüglich über die Verkehrsbeschränku
 - 53. § 18b Abs. 1, 1a, 1b, 1c und 1d in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2022 treten mit 5. September 2022 in Kraft und gelten bis 31. Dezember 2022, hinsichtlich des Vergütungsanspruchs des Arbeitgebers und dessen Abwicklung bis 31. Mai 2024.
 - 54. § 18b Abs. 1, 1a, 1b und 1c in der Fassung des Bundesgesetzes BGBl. I Nr. 230/2022 treten mit 1. Jänner 2023 in Kraft und gelten bis zum Ablauf des 7. Juli 2023, hinsichtlich des Vergütungsanspruchs des Arbeitgebers und dessen Abwicklung bis 30. November 2024. § 18b Abs. 2 tritt mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag außer Kraft.
 - 55. § 14e samt Überschrift und § 15a Abs. 1 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 85/2023 treten mit 1. November 2023 in Kraft. § 18b Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 85/2023 tritt rückwirkend mit 1. Jänner 2023 in Kraft.
+- 56. § 14 Abs. 1, § 14b, § 14c Abs. 2, § 14d Abs. 2 und 4a, § 15 Abs. 1 sowie § 16a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023 treten mit 1. November 2023 in Kraft.
 (2) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 2 Abs. 1 letzter Satz, § 7b Abs. 3 und 6, § 7f sowie des § 18b Abs. 1a letzter Satz der/die Bundesminister/in für Finanzen;
 - 2. hinsichtlich der übrigen Bestimmungen
