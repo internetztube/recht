@@ -858,7 +858,7 @@ tritt.
 § 46a. Der Fortlauf einer am 16. März 2020 laufenden oder nach diesem Tag zu laufen beginnenden 14-tägigen Frist nach § 20 Abs. 1 oder 4 wird bis 30. April 2020 gehemmt.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40249277","since":"2022-12-30","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 47","id":"NOR40255750","since":"2023-10-13"} -->
 
 **Inkrafttreten**
 § 47. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag, § 21 mit 1. März 1993 in Kraft.
@@ -910,6 +910,7 @@ tritt.
 - 2. § 47 Abs. 28 mit 16. März 2020,
 - 3. § 17 Abs. 2 mit dem der Kundmachung folgenden Tag.
 (30) § 22a Abs. 2 in der Fassung der 2. Dienstrechts-Novelle 2022, BGBl. I Nr. 205/2022, tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(31) § 3 und § 4a Z 3 (Anm.: gemeint ist wohl § 4a Abs. 2 Z 3) in der Fassung des Bundesgesetzes BGBl. I Nr. 117/2023 treten mit 1. November 2023 in Kraft.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR40052880","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
