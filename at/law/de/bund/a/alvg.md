@@ -1014,7 +1014,7 @@ Abs. 1 zweiter bis vierter Satz gelten auch für diese Einmalzahlung.
 § 78. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40251158","since":"2023-02-25","amended_by":"BGBl. I Nr. 11/2023"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40255759","since":"2023-10-13","amended_by":"BGBl. I Nr. 118/2023"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1197,9 +1197,10 @@ Abs. 1 zweiter bis vierter Satz gelten auch für diese Einmalzahlung.
 (178) § 66 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2022 tritt mit 1. September 2022 in Kraft.
 (179) § 39b Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2022 tritt mit 1. Oktober 2022 in Kraft. Die Erhöhung hat erstmalig mit 1. Jänner 2023 zu erfolgen.
 (180) § 20 Abs. 7 und § 82 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2023 treten mit 1. Jänner 2023 in Kraft. § 67 ist für die Nachverrechnung des Bildungsbonus (§ 20 Abs. 7) nicht anzuwenden.
+(181) § 20 Abs. 6, § 27 Abs. 2 bis 5 und § 82 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2023 treten mit 1. Jänner 2024 in Kraft.
 
 ## Art. 7 § 80
-<!-- {"label":"Art. 7 § 80","id":"NOR40240910","since":"2021-12-31","amended_by":"BGBl. I Nr. 216/2021"} -->
+<!-- {"label":"Art. 7 § 80","id":"NOR40255760","since":"2023-10-13","amended_by":"BGBl. I Nr. 118/2023"} -->
 
 **Außerkrafttreten**
 § 80. (1) § 18 Abs. 2 lit. c und Abs. 4 sowie die Verordnung des Bundesministers für Arbeit, Gesundheit und Soziales, mit der Regionen festgelegt werden, in denen ältere Arbeitnehmer einen längeren Arbeitslosengeldbezug haben, BGBl. Nr. 635/1991, treten mit Ablauf des 31. Juli 1993 außer Kraft. Vor dem Außerkrafttreten dieser Bestimmung geltend gemachte Ansprüche (§ 46) werden nicht berührt. Eine Geltendmachung liegt auch vor, wenn der Anspruch ruht.
@@ -1219,6 +1220,7 @@ Abs. 1 zweiter bis vierter Satz gelten auch für diese Einmalzahlung.
 (15) § 32 Abs. 6 und § 42 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2013 treten mit dem durch Verordnung der Bundesministerin oder des Bundesministers für Arbeit, Soziales, Gesundheit und Konsumentenschutz im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen gemäß § 675 Abs. 3 ASVG festgestellten Zeitpunkt außer Kraft.
 (16) § 34 samt Überschrift und § 42 Abs. 6 sowie die Notstandshilfeverordnung, BGBl. Nr. 352/1973, in der Fassung der Verordnung BGBl. II Nr. 490/2001, treten mit 1. Juli 2018 außer Kraft; sie gelten jedoch für Zeiträume vor dem 1. Juli 2018 weiter.
 (17) § 39a samt Überschrift tritt mit Ende Dezember 2021 außer Kraft.
+(18) § 20 Abs. 7, § 27 Abs. 2a und § 27a einschließlich Überschrift treten mit Ablauf des 31. Dezember 2023 außer Kraft. § 20 Abs. 7 ist für Maßnahmen, die bis Ende Dezember 2023 begonnen haben, weiterhin anzuwenden.
 
 ## Art. 7 § 81
 <!-- {"label":"Art. 7 § 81","id":"NOR40235330","since":"2021-10-01","amended_by":"BGBl. I Nr. 121/2021"} -->
