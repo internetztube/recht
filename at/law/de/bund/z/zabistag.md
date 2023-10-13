@@ -67,6 +67,11 @@ erfolgen.
 § 2e. (1) Der Bundesminister für Finanzen wird ermächtigt, in Abstimmung mit anderen Mitgliedstaaten der Europäischen Union namens des Bundes Haftungen in Form von Garantien bis zu einem Betrag von 102 Millionen Euro zu übernehmen, mit denen Darlehen der Europäischen Union für die Ukraine gestützt auf Art. 212 des Vertrags über die Arbeitsweise der Europäischen Union abgesichert werden.
 (2) In Vereinbarungen gemäß Abs. 1 sind von § 82 BHG 2013 abweichende Regelungen zulässig.
 
+## § 2f
+<!-- {"label":"§ 2f","id":"NOR40255756","since":"2023-10-13","amended_by":"BGBl. I Nr. 121/2023"} -->
+
+§ 2f. Der Bundesminister für Finanzen wird ermächtigt, in Abstimmung mit anderen Mitgliedstaaten der Europäischen Union namens des Bundes Beiträge in Form von Zuschüssen zugunsten der Ukraine zu gewähren. Die Gewährung dieser Beiträge darf nur im Zusammenhang mit Maßnahmen der Europäischen Union für die Ukraine gestützt auf Art. 212 des Vertrags über die Arbeitsweise der Europäischen Union sowie bis zu einem Gesamtbetrag von 100 Millionen Euro erfolgen.
+
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40250777","since":"2023-02-28","amended_by":"BGBl. I Nr. 16/2023"} -->
 
