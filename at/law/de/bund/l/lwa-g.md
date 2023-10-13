@@ -179,7 +179,7 @@ erfüllen.
 § 7. Mit der Vollziehung der §§ 3d und 3e sind die in § 3e Abs. 1 erster Satz genannten Bundesminister für ihren jeweiligen Verantwortungsbereich betraut. Mit der Vollziehung der anderen Bestimmungen dieses Bundesgesetzes ist der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz betraut.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40253502","since":"2023-07-01","amended_by":"BGBl. I Nr. 68/2023"} -->
+<!-- {"label":"§ 8","id":"NOR40255755","since":"2023-10-13","amended_by":"BGBl. I Nr. 119/2023"} -->
 
 **Inkrafttreten**
 § 8. (1) Dieses Bundesgesetz tritt mit dem der Kundmachung dieses Bundesgesetzes folgenden Tag in Kraft und mit 31. Dezember 2026 außer Kraft.
@@ -187,3 +187,4 @@ erfüllen.
 (3) § 1 Abs. 2b in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (4) § 1 Abs. 1 und 4, § 2 Abs. 1, § 3a, § 3b, § 3c sowie § 5 Abs. 2, 3 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 55/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (5) § 1 Abs. 1, § 2 Abs. 1a und 2, § 3d, § 3e, § 4 Abs. 1, § 5, § 6 Abs. 1 Z 3 sowie § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 68/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(6) § 3a Abs. 2 erster Satz, § 3d Abs. 2, § 4 Abs. 1 sowie § 5 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 119/2023 treten rückwirkend mit 1. Juli 2023 in Kraft.
