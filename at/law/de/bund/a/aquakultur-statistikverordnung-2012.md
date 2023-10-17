@@ -31,11 +31,11 @@ language_status: "official"
 § 3. Die statistischen Erhebungen sind jährlich über das vorangegangene Kalenderjahr (Berichtskalenderjahr) bei den statistischen Einheiten gemäß § 2 durchzuführen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40142811","since":"2012-10-16"} -->
+<!-- {"label":"§ 4","id":"NOR40256366","since":"2023-10-17","amended_by":"BGBl. II Nr. 307/2023"} -->
 
 **Erhebungsmerkmale**
 § 4. Folgende Merkmale sind zu erheben:
-- 1. die Erzeugung der Aquakultur ohne Aufzuchtanlagen und Brutanlangen gemäß Anhang II der Verordnung (EG) Nr. 762/2008,
+- 1. die Erzeugung der Aquakultur ohne Aufzuchtanlagen und Brutanlangen gemäß Anhang II der Verordnung (EG) Nr. 762/2008, aufgeschlüsselt nach konventioneller und biologischer Produktionsmenge im Sinne der Verordnung (EU) 2018/848 über die ökologische/biologische Produktion und die Kennzeichnung von ökologischen/biologischen Erzeugnissen, ABl. Nr. L 150 vom 14.6.2018 S. 1,
 - 2. die Erzeugung in Brutanlagen und Aufzuchtanlagen gemäß Anhang IV der Verordnung (EG) Nr. 762/2008 und
 - 3. die Struktur des Aquakultursektors gemäß Anhang V der Verordnung (EG) Nr. 762/2008.
 
@@ -78,16 +78,17 @@ language_status: "official"
 § 10. Die Bundesanstalt hat die Auskunftspflichtigen über die Rechtsfolgen gemäß § 66 des Bundesstatistikgesetzes 2000 bei Verweigerung der Auskunft und bei wissentlich unvollständigen oder nicht dem besten Wissen entsprechenden Angaben zu belehren.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40142818","since":"2012-10-16"} -->
+<!-- {"label":"§ 11","id":"NOR40256367","since":"2023-10-17","amended_by":"BGBl. II Nr. 307/2023"} -->
 
 **Übermittlung von Daten in das LFBIS**
-§ 11. Die Bundesanstalt hat die erhobenen Einzeldaten an den Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft zur Aufnahme in das land- und forstwirtschaftliche Betriebsinformationssystem (LFBIS) zu übermitteln.
+§ 11. Die Bundesanstalt hat die erhobenen Einzeldaten an den Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft zur Aufnahme in das land- und forstwirtschaftliche Betriebsinformationssystem (LFBIS) zu übermitteln.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40142819","since":"2012-10-16"} -->
+<!-- {"label":"§ 12","id":"NOR40256368","since":"2023-10-17","amended_by":"BGBl. II Nr. 307/2023"} -->
 
 **Kostenersatz**
-§ 12. Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat der Bundesanstalt einmalig im Jahr 2012 einen Kostenersatz in Höhe von 25 570,- Euro zu leisten.
+§ 12. (1) Der Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft hat der Bundesanstalt einmalig im Jahr 2012 einen Kostenersatz in Höhe von 25 570,- Euro zu leisten.
+(2) Der Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft leistet der Bundesanstalt für die Aufschlüsselung der Merkmale nach konventioneller und biologischer Produktionsmenge gemäß § 4 Z 1 im Jahr 2023 einen Kostenersatz von 10 527,17 Euro, im Jahr 2024 einen Betrag von 8 477,46 Euro und im Jahr 2025 einen Betrag von 8 731,78. Der Betrag aus dem Jahr 2025 unterliegt ab dem Jahr 2026 einer jährlichen Valorisierung von 3%.
 
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40142820","since":"2012-10-16"} -->
