@@ -97,7 +97,7 @@ Diese Maßnahmen gelten nicht für Anlagen, die gemäß § 6 Abs. 2 und 3 vom Ab
 (5) Abweichend von Abs. 1 Z 1 sind revitalisierte Wasserkraftanlagen mit einer Engpassleistung bis 1 MW (nach Revitalisierung) und einem Revitalisierungsgrad von bis zu 60% von der Teilnahme an gemeinsamen Ausschreibungen gemäß § 44a EAG ausgeschlossen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40247350","since":"2022-10-05"} -->
+<!-- {"label":"§ 4","id":"NOR40256380","since":"2023-10-20","amended_by":"BGBl. II Nr. 310/2023"} -->
 
 **2. Abschnitt**
 **Bestimmungen zum Ausschreibungsverfahren**
@@ -106,12 +106,12 @@ Diese Maßnahmen gelten nicht für Anlagen, die gemäß § 6 Abs. 2 und 3 vom Ab
 - 1. für neu errichtete und erweiterte Photovoltaikanlagen 9,33 Cent/kWh;
 - 2. für neu errichtete Anlagen auf Basis von Biomasse 18,22 Cent/kWh;
 - 3. für repowerte Anlagen auf Basis von Biomasse 17,47 Cent/kWh;
-- 4. für neu errichtete und erweiterte Windkraftanlagen (Normstandort) 8,22 Cent/kWh;
+- 4. für neu errichtete und erweiterte Windkraftanlagen (Normstandort) 9,28 Cent/kWh;
 - 5. für Wind- und Wasserkraftanlagen in gemeinsamen Ausschreibungen 8,50 Cent/kWh.
 (2) Das Gebot für Windkraftanlagen gemäß Abs. 1 Z 4 muss sich auf den Normstandort beziehen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40247351","since":"2022-10-05"} -->
+<!-- {"label":"§ 5","id":"NOR40256381","since":"2023-10-20","amended_by":"BGBl. II Nr. 310/2023"} -->
 
 **Gebotstermine und Ausschreibungsvolumen**
 § 5. (1) Für das Kalenderjahr 2022 werden die Kalendertage, an denen die Frist für die Abgabe von Geboten für eine Ausschreibung abläuft (Gebotstermine) sowie das bei einem Gebotstermin zur Verfügung stehende Ausschreibungsvolumen wie folgt festgelegt:
@@ -130,7 +130,7 @@ Diese Maßnahmen gelten nicht für Anlagen, die gemäß § 6 Abs. 2 und 3 vom Ab
 | Windkraftanlagen | 07.03.2023 | 100 000 kW |
 | 20.06.2023 | 100 000 kW |
 | 26.09.2023 | 100 000 kW |
-| 14.11.2023 | 100 000 kW |
+| 20.12.2023 | 200 000 kW |
 | Gemeinsame Ausschreibung (Wind- und Wasserkraftanlagen) | 14.02.2023 | 20 000 kW |
 
 ## § 6
@@ -183,57 +183,57 @@ Diese Maßnahmen gelten nicht für Anlagen, die gemäß § 6 Abs. 2 und 3 vom Ab
 (3) Für Windkraftanlagen, für die bereits ein Antrag auf Kontrahierung zu festgelegten Einspeisetarifen auf Grundlage des ÖSG 2012 gestellt wurde, der zum Zeitpunkt des Inkrafttretens des 1. Hauptstückes des 2. Teils des EAG bei der Ökostromabwicklungsstelle gereiht war, ist abweichend von Abs. 2 der gemäß Abs. 1 festgelegte Wert als anzulegender Wert heranzuziehen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40247355","since":"2022-10-05"} -->
+<!-- {"label":"§ 9","id":"NOR40256382","since":"2023-10-20","amended_by":"BGBl. II Nr. 310/2023"} -->
 
 **Anzulegende Werte für Wasserkraftanlagen**
 § 9. (1) Die Höhe der anzulegenden Werte in Cent pro kWh für die Berechnung der auf Antrag gewährten Marktprämie für neu errichtete, erweiterte und revitalisierte Wasserkraftanlagen wird für die Antragstellung in den Kalenderjahren 2022 und 2023 gemäß § 47 Abs. 1 und 2 EAG wie folgt festgelegt:
 - 1. für neu errichtete und erweiterte Anlagen
-  - a) für die ersten 500 000 kWh 13,10 Cent/kWh;
-  - b) für die nächsten 500 000 kWh 11,50 Cent/kWh;
-  - c) für die nächsten 1 500 000 kWh 9,90 Cent/kWh;
-  - d) für die nächsten 2 500 000 kWh 8,10 Cent/kWh;
-  - e) über 5 000 000 kWh hinaus 9,50 Cent/kWh;
+  - a) für die ersten 500 000 kWh 16,60 Cent/kWh;
+  - b) für die nächsten 500 000 kWh 14,60 Cent/kWh;
+  - c) für die nächsten 1 500 000 kWh 12,50 Cent/kWh;
+  - d) für die nächsten 2 500 000 kWh 10,40 Cent/kWh;
+  - e) über 5 000 000 kWh hinaus 12,10 Cent/kWh;
 - 2. für neu errichtete Anlagen unter Verwendung eines Querbauwerkes
-  - a) für die ersten 500 000 kWh 12,20 Cent/kWh;
-  - b) für die nächsten 500 000 kWh 10,70 Cent/kWh;
-  - c) für die nächsten 1 500 000 kWh 9,20 Cent/kWh;
-  - d) für die nächsten 2 500 000 kWh 7,60 Cent/kWh;
-  - e) über 5 000 000 kWh hinaus 8,80 Cent/kWh;
+  - a) für die ersten 500 000 kWh 15,40 Cent/kWh;
+  - b) für die nächsten 500 000 kWh 13,50 Cent/kWh;
+  - c) für die nächsten 1 500 000 kWh 11,60 Cent/kWh;
+  - d) für die nächsten 2 500 000 kWh 9,70 Cent/kWh;
+  - e) über 5 000 000 kWh hinaus 11,20 Cent/kWh;
 - 3. für revitalisierte Anlagen mit einer Engpassleistung bis 1 MW (nach Revitalisierung) und
   - a) einem Revitalisierungsgrad bis 60%
-    - aa) für die ersten 500 000 kWh 7,70 Cent/kWh;
+    - aa) für die ersten 500 000 kWh 7,80 Cent/kWh;
     - bb) für die nächsten 500 000 kWh 7,00 Cent/kWh;
     - cc) für die nächsten 1 500 000 kWh 6,10 Cent/kWh;
     - dd) über 2 500 000 kWh hinaus 5,00 Cent/kWh;
   - b) einem Revitalisierungsgrad von über 60% bis 200%
-    - aa) für die ersten 500 000 kWh 8,30 Cent/kWh;
-    - bb) für die nächsten 500 000 kWh 8,00 Cent/kWh;
-    - cc) für die nächsten 1 500 000 kWh 7,70 Cent/kWh;
-    - dd) über 2 500 000 kWh hinaus 6,50 Cent/kWh;
+    - aa) für die ersten 500 000 kWh 9,70 Cent/kWh;
+    - bb) für die nächsten 500 000 kWh 9,40 Cent/kWh;
+    - cc) für die nächsten 1 500 000 kWh 9,10 Cent/kWh;
+    - dd) über 2 500 000 kWh hinaus 7,80 Cent/kWh;
   - c) einem Revitalisierungsgrad von über 200%
-    - aa) für die ersten 500 000 kWh 11,10 Cent/kWh;
-    - bb) für die nächsten 500 000 kWh 9,90 Cent/kWh;
-    - cc) für die nächsten 1 500 000 kWh 8,50 Cent/kWh;
+    - aa) für die ersten 500 000 kWh 13,10 Cent/kWh;
+    - bb) für die nächsten 500 000 kWh 11,80 Cent/kWh;
+    - cc) für die nächsten 1 500 000 kWh 10,00 Cent/kWh;
     - dd) über 2 500 000 kWh hinaus 4,50 Cent/kWh;
 - 4. für revitalisierte Anlagen mit einer Engpassleistung über 1 MW (nach Revitalisierung)
-  - a) für die ersten 5 000 000 kWh 11,20 Cent/kWh;
-  - b) für die nächsten 20 000 000 kWh 10,40 Cent/kWh;
-  - c) über 25 000 000 kWh hinaus 8,00 Cent/kWh.
+  - a) für die ersten 5 000 000 kWh 13,40 Cent/kWh;
+  - b) für die nächsten 20 000 000 kWh 12,40 Cent/kWh;
+  - c) über 25 000 000 kWh hinaus 11,30 Cent/kWh.
 (2) Die anzulegenden Werte nach den Produktionsstufen gemäß Abs. 1 dienen der rückwirkenden Berechnung eines durchschnittlichen anzulegenden Wertes je Anlage und Kalenderjahr anhand der tatsächlichen Jahresstromproduktion. Für Anlagen nach Abs. 1 Z 1 bis 3 ist zur Berechnung des durchschnittlichen anzulegenden Wertes die Jahresstromproduktion heranzuziehen, bei Anlagen nach Abs. 1 Z 4 nur die aus der Revitalisierung resultierende Erzeugungsmenge. Bei angebrochenen Kalenderjahren ist die Jahresstromproduktion bzw. die aus der Revitalisierung resultierende Erzeugungsmenge zeitaliquot zu berechnen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40247356","since":"2022-10-05"} -->
+<!-- {"label":"§ 10","id":"NOR40256383","since":"2023-10-20","amended_by":"BGBl. II Nr. 310/2023"} -->
 
 **Anzulegende Werte für Anlagen auf Basis von Biomasse**
 § 10. (1) Die Höhe der anzulegenden Werte in Cent pro kWh für die Berechnung der auf Antrag gewährten Marktprämie für neu errichtete und repowerte Anlagen auf Basis von Biomasse sowie für die Berechnung der auf Antrag gewährten Nachfolgeprämie für bereits bestehende Anlagen auf Basis von Biomasse gemäß § 52 EAG wird für die Antragstellung in den Kalenderjahren 2022 und 2023 gemäß den §§ 47 Abs. 1 und 2 sowie 52 Abs. 3 EAG wie folgt festgelegt:
 - 1. für neu errichtete Anlagen
   - a) bei ausschließlicher Verwendung von Biomasse, mit Ausnahme von Einsatzstoffen gemäß lit. b,
-    - aa) für Anlagen mit einer Engpassleistung bis 50 kWel 24,41 Cent/kWh;
-    - bb) für Anlagen mit einer Engpassleistung über 50 kWel 22,91 Cent/kWh;
-  - b) bei ausschließlicher Verwendung von Biomasse aus Abfällen gemäß § 2 des Abfallwirtschaftsgesetzes 2002, BGBl. I Nr. 102/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 200/2021, Ersatzbrennstoffprodukten gemäß § 3 Z 19 der Abfallverbrennungsverordnung, BGBl. II Nr. 389/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 127/2013, sowie Rinde, Schwarten, Spreißel, Sägemehl und Sägespänen 19,75 Cent/kWh;
+    - aa) für Anlagen mit einer Engpassleistung bis 50 kWel 27,45 Cent/kWh;
+    - bb) für Anlagen mit einer Engpassleistung über 50 kWel 25,95 Cent/kWh;
+  - b) bei ausschließlicher Verwendung von Biomasse aus Abfällen gemäß § 2 des Abfallwirtschaftsgesetzes 2002, BGBl. I Nr. 102/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 200/2021, Ersatzbrennstoffprodukten gemäß § 3 Z 19 der Abfallverbrennungsverordnung, BGBl. II Nr. 389/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 127/2013, sowie Rinde, Schwarten, Spreißel, Sägemehl und Sägespänen 22,27 Cent/kWh;
 - 2. für repowerte Anlagen
-  - a) bei ausschließlicher Verwendung von Biomasse, mit Ausnahme von Einsatzstoffen gemäß lit. b, 21,40 Cent/kWh;
-  - b) bei ausschließlicher Verwendung von Biomasse aus Abfällen gemäß § 2 des Abfallwirtschaftsgesetzes 2002, BGBl. I Nr. 102/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 200/2021, Ersatzbrennstoffprodukten gemäß § 3 Z 19 der Abfallverbrennungsverordnung, BGBl. II Nr. 389/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 127/2013, sowie Rinde, Schwarten, Spreißel, Sägemehl und Sägespänen 18,40 Cent/kWh;
+  - a) bei ausschließlicher Verwendung von Biomasse, mit Ausnahme von Einsatzstoffen gemäß lit. b, 24,10 Cent/kWh;
+  - b) bei ausschließlicher Verwendung von Biomasse aus Abfällen gemäß § 2 des Abfallwirtschaftsgesetzes 2002, BGBl. I Nr. 102/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 200/2021, Ersatzbrennstoffprodukten gemäß § 3 Z 19 der Abfallverbrennungsverordnung, BGBl. II Nr. 389/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 127/2013, sowie Rinde, Schwarten, Spreißel, Sägemehl und Sägespänen 20,54 Cent/kWh;
 - 3. für bestehende Anlagen (Nachfolgeprämie)
   - a) bei ausschließlicher Verwendung von Biomasse, mit Ausnahme von Einsatzstoffen gemäß lit. b,
     - aa) für Anlagen mit einer Engpassleistung bis 500 kWel 15,37 Cent/kWh;
@@ -247,11 +247,11 @@ Diese Maßnahmen gelten nicht für Anlagen, die gemäß § 6 Abs. 2 und 3 vom Ab
 (3) Die anzulegenden Werte gemäß Abs. 1 gelten unabhängig davon, ob die verwendeten Rohstoffe in ihrer ursprünglichen Form eingesetzt werden oder durch vorheriges Hacken, Pressen oder andere Behandlungsschritte in ihrer Form und Dichte verändert werden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40247357","since":"2022-10-05"} -->
+<!-- {"label":"§ 11","id":"NOR40256384","since":"2023-10-20","amended_by":"BGBl. II Nr. 310/2023"} -->
 
 **Anzulegende Werte für Anlagen auf Basis von Biogas**
 § 11. Die Höhe der anzulegenden Werte in Cent pro kWh für die Berechnung der auf Antrag gewährten Marktprämie für neu errichtete Anlagen auf Basis von Biogas sowie für die Berechnung der auf Antrag gewährten Nachfolgeprämie für bereits bestehende Anlagen auf Basis von Biogas gemäß § 53 EAG wird für die Antragstellung in den Kalenderjahren 2022 und 2023 gemäß den §§ 47 Abs. 1 und 2 sowie 53 Abs. 3 EAG wie folgt festgelegt:
-- 1. für neu errichtete Anlagen 27,00 Cent/kWh;
+- 1. für neu errichtete Anlagen 30,64 Cent/kWh;
 - 2. für bestehende Anlagen (Nachfolgeprämie) 22,50 Cent/kWh.
 
 ## § 12
@@ -284,12 +284,13 @@ Diese Maßnahmen gelten nicht für Anlagen, die gemäß § 6 Abs. 2 und 3 vom Ab
 (8) Ergibt sich bei der Berechnung gemäß dem in Anlage 1 festgelegten Berechnungsschema oder bei der Ermittlung nach Abs. 7 für Anlagen auf Basis von Biogas ein anzulegender Wert unter dem für Nachfolgeprämien gemäß § 11 Z 2 festgesetzten Wert, so ist abweichend von Abs. 2, 3, 5 und 7 der Wert gemäß § 11 Z 2 als anzulegender Wert heranzuziehen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40247360","since":"2022-10-05"} -->
+<!-- {"label":"§ 14","id":"NOR40256385","since":"2023-10-20","amended_by":"BGBl. II Nr. 310/2023"} -->
 
 **4. Abschnitt**
 **Schlussbestimmungen**
 **Inkrafttreten**
-§ 14. Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
+§ 14. (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(2) § 4 Abs. 1 Z 4, § 5 Abs. 2 § 9 Abs. 1, § 10 Abs. 1 Z 1 und 2 und § 11 Z 1 in der Fassung der Verordnung BGBl. II Nr. 310/2023 treten mit dem der Kundmachung folgenden Tag in Kraft. Der in § 4 Abs. 1 Z 4 in der Fassung der Verordnung BGBl. II Nr. 310/2023 verordnete Höchstpreis gilt nur für jene Ausschreibungen, die nach dem Inkrafttreten dieser Bestimmung bekannt gemacht werden. Der in § 9 Abs. 1, § 10 Abs. 1 Z 1 und 2 sowie § 11 Z 1 jeweils in der Fassung der Verordnung BGBl. II Nr. 310/2023 verordnete anzulegende Wert gilt nur für jene Anträge, die nach dem Inkrafttreten dieser Bestimmungen eingebracht werden.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40247361","since":"2022-10-05"} -->
