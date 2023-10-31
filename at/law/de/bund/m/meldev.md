@@ -137,6 +137,12 @@ language_status: "official"
 (5) Handelt es sich bei abfrageberechtigten Stellen um Organe der Länder fällt die Verwaltungsabgabe gemäß Abs. 1 nicht an, wenn das jeweilige Land an den Bundesminister für Inneres einen Pauschalbetrag entrichtet. Der Betrag beträgt jährlich 0,04 € pro Einwohner des Landes. Die Einwohnerzahl bestimmt sich nach dem Ergebnis der letzten Volkszählung. Der Betrag ist jeweils im ersten Quartal für das laufende Kalenderjahr zu entrichten.
 (6) Handelt es sich bei sonstigen Abfrageberechtigten um gesetzlich anerkannte Kirchen oder Religionsgemeinschaften, fällt die Verwaltungsabgabe gemäß Abs. 2 nicht an, wenn die jeweilige Kirche oder Religionsgemeinschaft an den Bundesminister für Inneres einen Pauschalbetrag entrichtet. Dieser beträgt jährlich 0,04 € pro Mitglied der jeweiligen Kirche oder Religionsgemeinschaft. Die Anzahl ihrer Mitglieder ist dem Bundesminister für Inneres von der jeweiligen Kirche oder Religionsgemeinschaft anlässlich der Bekanntgabe der Nutzung dieser Option und nachfolgend jeweils bis zum 1. März glaubhaft zu machen. Der errechnete Betrag ist erstmalig drei Monate nach Aufnahme der Nutzung und danach jeweils im ersten Quartal für das laufende Kalenderjahr zu entrichten.
 
+## § 16
+<!-- {"label":"§ 16","id":"NOR40250752","since":"2023-10-31","amended_by":"BGBl. II Nr. 26/2023"} -->
+
+**Eintragung von Namen**
+§ 16. Sind die Namen der vorgelegten Identitätsdokumente für die An- oder Ummeldung bei der Meldebehörde aufgrund ausländischer Rechtsvorschriften nicht in Vor- und Familiennamen trennbar, sind Namen sowohl als Vor- als auch als Familiennamen einzutragen. Legt der Meldepflichtige eine Urkunde einer ausländischen Vertretungsbehörde vor, die seine Namen in Vor- und Familiennamen aufschlüsselt, ist die Eintragung laut dieser Urkunde vorzunehmen. Namenszusätze sind als sonstige Namen zu erfassen.
+
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40202361","since":"2018-05-25","amended_by":"BGBl. II Nr. 104/2018"} -->
 
@@ -174,7 +180,7 @@ language_status: "official"
 (4) Der gemäß § 3 Abs. 1a festzulegende Zeitpunkt, ab dem ein Meldevorgang gemäß § 18a Abs. 1 und 2 vorgenommen werden kann, ist der 1. März 2019.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40202363","since":"2018-05-25","amended_by":"BGBl. II Nr. 104/2018"} -->
+<!-- {"label":"§ 19","id":"NOR40250749","since":"2023-10-31","amended_by":"BGBl. II Nr. 26/2023"} -->
 
 **Führung der Gästeverzeichnisse**
 § 19. (1) Der Beherbergungsbetrieb hat Gästeverzeichnisse gemäß § 10 MeldeG mittels automationsunterstützter Datenverarbeitung (elektronisches Gästeverzeichnis) oder von der Meldebehörde signierter Gästeverzeichnisblattsammlung zu führen.
@@ -185,7 +191,7 @@ language_status: "official"
 (3) Eintragungen in elektronische Gästeverzeichnisse haben hinsichtlich des Inhalts dem Muster der Anlage A (Gästeverzeichnisblatt) zu entsprechen. Darüber hinaus haben Gästeverzeichnisblätter sowie Eintragungen in elektronische Gästeverzeichnisse nach Abs. 2 eine laufende, nicht veränderbare Nummerierung aufzuweisen; nach Maßgabe des lokalen Bedarfes kann der Text zusätzlich fremdsprachig abgefasst werden.
 (4) Wird ein Gästeverzeichnis automationsunterstützt geführt, hat der Inhaber des Beherbergungsbetriebes sicherzustellen, dass geeignete, dem jeweiligen Stand der Technik entsprechende Vorkehrungen getroffen werden, um einen Zugriff von unberechtigten Menschen oder Systemen auf die automationsunterstützte Datenverarbeitung und eine Einsicht in diese zu verhindern. Automationsunterstützt verarbeitete Daten sind sieben Jahre zu speichern und dürfen darüber hinaus solange aufbewahrt werden, als dies zur Erfüllung gesetzlicher Verpflichtungen notwendig ist. Danach sind sie zu löschen.
 (5) Wird ein Gästeverzeichnis als Gästeverzeichnisblattsammlung geführt, hat der Inhaber des Beherbergungsbetriebes Vorsorge zu treffen, dass den Meldepflichtigen kein anderes, für dritte Personen ausgefülltes Gästeverzeichnisblatt zugänglich gemacht wird. Gästeverzeichnisblattsammlungen sind sieben Jahre ab der letzten Eintragung aufzubewahren und dürfen darüber hinaus solange aufbewahrt werden, als dies zur Erfüllung gesetzlicher Verpflichtungen notwendig ist. Gästeverzeichnisblätter haben hinsichtlich des Inhalts und des Aufbaus dem Muster der Anlage A (Gästeverzeichnisblatt) zu entsprechen. Abweichungen im Aufbau sind zulässig, wenn Gästedaten in einem betrieblichen elektronischen System erfasst und aus diesem die Gästeverzeichnisblätter zwecks Führung einer Gästeverzeichnisblattsammlung ausgedruckt werden. Für Mitreisende im familiären Verbund kann auch eine dem Inhalt der Anlage A entsprechende Liste beigelegt werden.
-(6) Der gemäß § 23 Abs. 12 MeldeG festzulegende Zeitpunkt, ab dem Gästeverzeichnisse nach § 10 MeldeG zu führen sind, ist der 1. April 2016. Zu diesem Zeitpunkt im Beherbergungsbetrieb vorhandene Gästeblätter und elektronische Gästeblattsammlungen die der Anlage B des MeldeG in der Fassung des Bundesgesetzes BGBl I Nr. 50/2012 entsprechen, dürfen bis zum 31. Juli 2017 weiterverwendet werden.
+(6) Der gemäß § 23 Abs. 12 MeldeG festzulegende Zeitpunkt, ab dem Gästeverzeichnisse nach § 10 MeldeG zu führen sind, ist der 1. April 2016. Zu diesem Zeitpunkt im Beherbergungsbetrieb vorhandene Gästeblätter und elektronische Gästeblattsammlungen die der Anlage B des MeldeG in der Fassung des Bundesgesetzes BGBl I Nr. 50/2012 entsprechen, dürfen bis zum 31. Juli 2017 weiterverwendet werden. Die zum Zeitpunkt des Inkrafttretens der Verordnung BGBl. II Nr. 26/2023 im Beherbergungsbetrieb vorhandenen Gästeverzeichnisblätter und elektronischen Gästeblattsammlungen dürfen bis ein Jahr nach Inkrafttreten des Bundesgesetzes, mit dem das Meldegesetz 1991 geändert wird, BGBl. I Nr. 173/2022, weiterverwendet werden.
 
 ## § 19a
 <!-- {"label":"§ 19a","id":"NOR40213370","since":"2019-03-01","amended_by":"BGBl. II Nr. 59/2019"} -->
@@ -216,7 +222,7 @@ language_status: "official"
 Anm. 1: gemäß BGBl. II Nr. 340/2023 ist der Zeitpunkt der 5.12.2023)
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40191866","since":"2017-05-01","amended_by":"BGBl. II Nr. 88/2017"} -->
+<!-- {"label":"Anl. 1","id":"NOR40250751","since":"2023-10-31","amended_by":"BGBl. II Nr. 26/2023"} -->
 
 **Anlage A**
 **Gästeverzeichnisblatt**
