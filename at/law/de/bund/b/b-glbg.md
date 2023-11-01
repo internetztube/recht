@@ -40,12 +40,12 @@ language_status: "official"
 (5) Dienstnehmerin oder Dienstnehmer im Sinne dieses Bundesgesetzes sind die in § 1 Abs. 1 genannten Personen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40052814","since":"2004-07-01","amended_by":"BGBl. I Nr. 65/2004"} -->
+<!-- {"label":"§ 3","id":"NOR40255748","since":"2023-11-01","amended_by":"BGBl. I Nr. 117/2023"} -->
 
 **1. Hauptstück**
 **Gleichstellung und Gleichbehandlung von Frauen und Männern**
 **Gleichstellung**
-§ 3. Ziel dieses Hauptstückes ist die Gleichstellung von Frauen und Männern.
+§ 3. Ziel dieses Hauptstückes ist die Gleichstellung von Frauen und Männern und die Vereinbarkeit von Berufs- und Familienleben von Eltern, Adoptiv- und Pflegeeltern sowie pflegenden Angehörigen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40146089","since":"2013-01-01","amended_by":"BGBl. I Nr. 120/2012"} -->
@@ -63,13 +63,20 @@ language_status: "official"
 - 7. bei der Beendigung des Dienst- oder Ausbildungsverhältnisses.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR40126071","since":"2011-03-01","amended_by":"BGBl. I Nr. 6/2011"} -->
+<!-- {"label":"§ 4a","id":"NOR40255749","since":"2023-11-01","amended_by":"BGBl. I Nr. 117/2023"} -->
 
 **Begriffsbestimmungen**
 § 4a. (1) Eine unmittelbare Diskriminierung liegt vor, wenn eine Person auf Grund ihres Geschlechtes in einer vergleichbaren Situation eine weniger günstige Behandlung erfährt, als eine andere Person erfährt, erfahren hat oder erfahren würde.
 (2) Eine unmittelbare Diskriminierung aufgrund des Geschlechtes im Sinne des Abs. 1 liegt jedenfalls dann vor, wenn eine Person im Zusammenhang mit
 - 1. ihrer Schwangerschaft oder
 - 2. einem Beschäftigungsverbot nach § 3 Abs. 1 und 3 sowie § 5 Abs. 1 und 2 des Mutterschutzgesetzes 1979 (MSchG), BGBl. Nr. 221,
+- 3. der Beantragung oder Inanspruchnahme von
+  - a) Frühkarenzurlaub gemäß § 75d Beamten-Dienstrechtsgesetz 1979 – BDG 1979, BGBl. Nr 133/1979, § 29o VBG, § 2 Abs. 4 Landesvertragslehrpersonengesetz 1966 – LVG, BGBl. Nr. 172/1966 iVm § 29o VBG, § 2 Abs. 4 Land- und forstwirtschaftliches Landesvertragslehrpersonengesetz – LLVG iVm § 29o VBG, § 75f Richter- und Staatsanwaltschaftsdienstgesetz – RStDG, BGBl. Nr. 305/1961, § 58e Landeslehrer-Dienstrechtsgesetz – LDG 1984, BGBl. Nr. 302/1984, § 65e Land- und forstwirtschaftliches Landeslehrpersonen-Dienstrechtsgesetz – LLDG 1985, BGBl. Nr. 296/1985,
+  - b) Karenz gemäß Mutterschutzgesetz 1979 – MSchG, BGBl. Nr. 221/1979 oder Väter-Karenzgesetz – VKG, BGBl. Nr. 651/1989,
+  - c) Pflegefreistellung gemäß § 76 BDG, § 29f VBG, § 2 Abs. 4 LVG iVm § 29f VBG, § 2 Abs. 4 LLVG iVm § 29f VBG, § 75c RStDG, § 59 LDG 1984, § 66 LLDG 1985 sowie Familienhospizfreistellung gemäß § 75d BDG, § 29h VBG, § 75e RStDG, § 2 Abs. 4 LVG iVm § 29h VBG, § 2 Abs. 4 LLVG iVm § 29h VBG, § 59d LDG 1984, § 66d LLDG 1985
+  - d) Sonderurlaub aus wichtigen familiären Gründen gemäß § 74 BDG, § 29a VBG, § 74 RStDG, § 2 Abs. 4 LVG iVm § 29a VBG, § 2 Abs. 4 LLVG iVm § 29a VBG, § 57 LDG 1984, § 64 LLDG 1985, jeweils soweit dieser der Vereinbarkeit von Beruf und Familienleben für Eltern und pflegende Angehörige dient,
+  - e) flexiblen Arbeitsregelungen in Form von Elternteilzeit und Änderung der Lage der Arbeitszeit nach MSchG oder VKG; Herabsetzung der regelmäßigen Wochendienstzeit zur Betreuung eines Kindes gemäß § 50b BDG, § 20 VBG iVm § 50b BDG bzw. Herabsetzung der Jahresnorm bzw. Lehrverpflichtung zur Betreuung eines Kindes gemäß § 46 LDG 1984, § 46 LLDG 1985, § 2 Abs. 4 LVG iVm § 20 VBG iVm § 50b BDG, § 2 Abs. 4 LLVG iVm § 20 VBG iVm § 50b BDG; Karenzurlaub zur Pflege eines behinderten Kindes oder eines pflegebedürftigen Angehörigen gemäß § 75c BDG, § 29e VBG, § 75b RStDG, § 58c LDG 1984, § 65c LLDG 1985, § 2 Abs. 4 LVG iVm § 29e VBG, § 2Abs. 4 LLVG iVm § 29e VBG sowie Pflegeteilzeit gemäß § 50e BDG, § 20 VBG iVm § 50e BDG, § 76e RStDG, § 46a LDG 1984, § 46a LLDG 1985, § 2 Abs. 4 LVG iVm § 20 VBG iVm § 50e BDG, § 2 Abs. 4 LLVG iVm § 20 VBG iVm § 50e BDG
+  - f) Rechte betreffend die Rückkehr an den Arbeitsplatz nach einem Karenzurlaub gemäß § 75b Abs. 2 bis 4 BDG, § 29d Abs. 2 VBG, § 58 b Abs. 2 LDG 1984, § 65b Abs. 2 LLDG 1985,
 eine weniger günstige Behandlung erfährt.
 (3) Eine mittelbare Diskriminierung liegt vor, wenn dem Anschein nach neutrale Vorschriften, Kriterien oder Verfahren Personen, die einem Geschlecht angehören, in besonderer Weise gegenüber Personen des anderen Geschlechtes benachteiligen können, es sei denn, die betreffenden Vorschriften, Kriterien oder Verfahren sind durch ein rechtmäßiges Ziel sachlich gerechtfertigt und die Mittel sind zur Erreichung dieses Zieles angemessen und erforderlich.
 (4) Eine Diskriminierung liegt auch bei Anweisung einer Person zur Diskriminierung vor.
