@@ -372,10 +372,10 @@ Keine der unter Z 1 bis 8 angeführten öffentlichen Funktionen umfasst Funktion
 (4) Die zum Kostenersatz verpflichtete Partei kann die Kosten jederzeit an den pfandberechtigten Anwalt und, solange dieser die Bezahlung an ihn nicht gefordert hat, auch an die Partei wirksam bezahlen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40221703","since":"2020-04-01","amended_by":"BGBl. I Nr. 19/2020"} -->
+<!-- {"label":"§ 20","id":"NOR40247794","since":"2023-11-01","amended_by":"BGBl. I Nr. 164/2022"} -->
 
 § 20. Mit der Ausübung der Rechtsanwaltschaft ist unvereinbar:
-  - a) die Führung eines besoldeten Staatsamtes mit Ausnahme des Lehramtes; unter der Führung eines besoldeten Staatsamtes ist jede Tätigkeit als Mitglied der Bundesregierung, als Staatssekretär, als Mitglied einer Landesregierung, als Präsident des Nationalrates, als Obmann eines Klubs im Nationalrat, als Präsident des Rechnungshofes oder eines Landesrechnungshofes, als Mitglied der Volksanwaltschaft, als Mitglied des Verwaltungsgerichtshofs, als Staatsanwalt, als Richter der ordentlichen Gerichtsbarkeit oder eines Verwaltungsgerichts sowie jede entgeltliche Tätigkeit zu verstehen, die unter der Leitung der obersten Organe des Bundes oder der Länder, des Vorsitzenden der Volksanwaltschaft oder des Präsidenten des Rechnungshofes durch ernannte berufsmäßige Organe erfolgt; keine Unvereinbarkeit liegt im Fall der Bekleidung eines Mandats einer gesetzgebenden Körperschaft vor;
+  - a) die Führung eines besoldeten Staatsamtes mit Ausnahme des Lehramtes; unter der Führung eines besoldeten Staatsamtes ist jede Tätigkeit als Mitglied der Bundesregierung, als Staatssekretär, als Mitglied einer Landesregierung, als Präsident des Nationalrates, als Obmann eines Klubs im Nationalrat, als Präsident des Rechnungshofes oder eines Landesrechnungshofes, als Mitglied der Volksanwaltschaft, als Mitglied des Verwaltungsgerichtshofs, als Staatsanwalt, als Richter der ordentlichen Gerichtsbarkeit oder eines Verwaltungsgerichts sowie jede entgeltliche Tätigkeit zu verstehen, die unter der Leitung der obersten Organe des Bundes oder der Länder, des Vorsitzenden der Volksanwaltschaft oder des Präsidenten des Rechnungshofes erfolgt; keine Unvereinbarkeit liegt im Fall der Bekleidung eines Mandats einer gesetzgebenden Körperschaft vor;
   - b) die Ausübung des Notariates;
   - c) der Betrieb solcher Beschäftigungen, welche dem Ansehen des Rechtsanwaltsstandes zuwiderlaufen.
 
