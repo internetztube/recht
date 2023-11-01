@@ -292,7 +292,7 @@ sowie die Privatzimmervermietung gemäß Art. III der BVGNovelle 1974, BGBl. Nr.
 § 27. Kollektivverträge, Betriebsvereinbarungen und Arbeitsverträge, die den Anspruch auf Fortzahlung des Entgelts bei Arbeitsverhinderung durch Krankheit (Unglücksfall) sowie Arbeitsunfall oder Berufskrankheit hinsichtlich Verschuldensgrad (§ 23 Abs. 1 und 5) oder Anspruchsdauer (§ 23 Abs. 1, 4 und 5) günstiger regeln, bleiben insoweit unberührt. Jedoch gelten für die Anspruchsdauer nach § 23 dessen Bestimmungen anstelle anderer Regelungen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40232647","since":"2021-07-01"} -->
+<!-- {"label":"§ 28","id":"NOR40255854","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
 
 **Entgeltfortzahlung bei persönlicher Verhinderung**
 § 28. (1) Arbeitnehmerinnen und Arbeitnehmer behalten ferner den Anspruch auf das Entgelt für die tatsächliche Dauer der Arbeitsverhinderung, jedoch höchstens auf die Dauer von einer Woche, wenn sie durch andere wichtige, ihre Person betreffende Gründe ohne ihr Verschulden an der Dienstleistung verhindert sind.
@@ -401,7 +401,7 @@ Durch Kollektivvertrag können abweichende Regelungen getroffen werden.
 (7) Bei Wegfall des gemeinsamen Haushalts mit dem Kind ist § 43 Abs. 4 und 5 sinngemäß anzuwenden. Für das Recht auf Information gilt § 41 und für den Anspruch auf eine Dienstwohnung während der Dauer des Kündigungs- und Entlassungsschutzes § 55. Ferner sind für eine Freistellung gemäß Abs. 1 die Bestimmungen des § 43 Abs. 1 und 2 sinngemäß anzuwenden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40232654","since":"2021-07-01"} -->
+<!-- {"label":"§ 35","id":"NOR40255855","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
 
 **Anspruch auf Elternkarenz**
 § 35. (1) Der Arbeitnehmerin bzw. dem Arbeitnehmer ist auf Verlangen Karenz gegen Entfall des Arbeitsentgelts bis zum Ablauf des zweiten Lebensjahres ihres bzw. seines Kindes, soweit im Folgenden nicht anderes bestimmt ist, zu gewähren, wenn sie bzw. er mit dem Kind im gemeinsamen Haushalt lebt. Eine gleichzeitige Inanspruchnahme von Karenz durch beide Elternteile ist, ausgenommen im Falle des § 36 Abs. 2, nicht zulässig.
@@ -416,7 +416,7 @@ Durch Kollektivvertrag können abweichende Regelungen getroffen werden.
 (7) Hat ein Elternteil keinen Anspruch auf Karenz, kann der andere Elternteil Karenz auch zu einem späteren Zeitpunkt in Anspruch nehmen. In diesem Fall hat er seiner Arbeitgeberin bzw. seinem Arbeitgeber Beginn und Dauer der Karenz spätestens drei Monate vor dem Antritt der Karenz bekannt zu geben. Unbeschadet des Ablaufs dieser Fristen kann Karenz nach Abs. 1 vereinbart werden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40232655","since":"2021-07-01"} -->
+<!-- {"label":"§ 36","id":"NOR40255856","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
 
 **Teilung der Elternkarenz**
 § 36. (1) Die Karenz nach § 35 kann zweimal geteilt und abwechselnd von den Elternteilen in Anspruch genommen werden. Ein Karenzteil muss mindestens zwei Monate betragen und beginnt zu dem in § 35 Abs. 2 oder 3 vorgesehenen Zeitpunkt oder im unmittelbaren Anschluss an eine Karenz des anderen Elternteils.
@@ -424,7 +424,7 @@ Durch Kollektivvertrag können abweichende Regelungen getroffen werden.
 (3) Nimmt ein Elternteil Karenz im Anschluss an eine Karenz des anderen Elternteils in Anspruch, hat er spätestens drei Monate vor Ende der Karenz des anderen Elternteils seiner Arbeitgeberin bzw. seinem Arbeitgeber Beginn und Dauer seiner Karenz bekannt zu geben. Beträgt die Karenz des anderen Elternteils im Anschluss an das Beschäftigungsverbot gemäß § 172 Abs. 1, gleichartiger österreichischer Rechtsvorschriften oder gleichartiger Rechtvorschriften der Mitgliedstaaten des Europäischen Wirtschaftsraumes jedoch weniger als drei Monate, so hat der Elternteil Beginn und Dauer seiner Karenz spätestens zum Ende dieser Frist zu melden. Unbeschadet des Ablaufs dieser Fristen kann Karenz nach Abs. 1 vereinbart werden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40232656","since":"2021-07-01"} -->
+<!-- {"label":"§ 37","id":"NOR40255857","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
 
 **Aufgeschobene Karenz**
 § 37. (1) Jeder Elternteil kann mit der Arbeitgeberin bzw. dem Arbeitgeber vereinbaren, dass er drei Monate seiner Karenz aufschiebt und bis zum Ablauf des siebenten Lebensjahres des Kindes verbraucht, sofern im Folgenden nicht anderes bestimmt ist. Dabei sind die Erfordernisse des Betriebes und des Anlasses der Inanspruchnahme zu berücksichtigen. Aufgeschobene Karenz kann jedoch nur dann genommen werden, wenn die Karenz nach § 35 oder § 36 spätestens mit Ablauf des 21. Lebensmonates des Kindes, wenn auch der andere Elternteil aufgeschobene Karenz in Anspruch nimmt, spätestens mit Ablauf des 18. Lebensmonates des Kindes geendet hat. § 35 Abs. 1 ist anzuwenden.
@@ -487,7 +487,7 @@ Durch Kollektivvertrag können abweichende Regelungen getroffen werden.
 (3) Mit Zustimmung der Arbeitgeberin bzw. des Arbeitgebers kann eine Beschäftigung im Sinne des Abs. 2 auch mit anderen Arbeitgeberinnen bzw. Arbeitgebern vereinbart werden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40232662","since":"2021-07-01"} -->
+<!-- {"label":"§ 43","id":"NOR40255858","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
 
 **Sonstige gemeinsame Vorschriften zur Elternkarenz**
 § 43. (1) Die Arbeitnehmerin bzw. der Arbeitnehmer behält den Anspruch auf sonstige, insbesondere einmalige Bezüge im Sinne des § 67 Abs. 1 des Einkommensteuergesetzes – EstG 1988, BGBl. Nr. 400, in den Kalenderjahren, in welche Zeiten einer Karenz fallen, in dem Ausmaß, das dem Teil des Kalenderjahres entspricht, in den keine derartigen Zeiten fallen. Für die Arbeitnehmerin bzw. den Arbeitnehmer günstigere Regelungen werden dadurch nicht berührt. Zeiten der Karenz werden bei Rechtsansprüchen, die sich nach der Dauer der Dienstzeit richten, für jedes Kind im vollen in Anspruch genommenen Umfang bis zur maximalen Dauer gemäß § 35 Abs. 1 und § 38 Abs. 4 und 5 angerechnet. Die Zeit einer Karenz ist auf die Dauer der Lehrzeit nicht anzurechnen.
@@ -497,7 +497,7 @@ Durch Kollektivvertrag können abweichende Regelungen getroffen werden.
 (5) Die Arbeitnehmerin bzw. der Arbeitnehmer hat der Arbeitgeberin bzw. dem Arbeitgeber den Wegfall des gemeinsamen Haushaltes mit dem Kind unverzüglich bekannt zu geben und über Verlangen der Arbeitgeberin bzw. des Arbeitgebers seinen Dienst wieder anzutreten.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40232663","since":"2021-07-01"} -->
+<!-- {"label":"§ 44","id":"NOR40255859","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
 
 **Anspruch auf Elternteilzeit**
 § 44. (1) Die Arbeitnehmerin bzw. der Arbeitnehmer hat einen Anspruch auf Teilzeitbeschäftigung längstens bis zum Ablauf des siebenten Lebensjahres oder einem späteren Schuleintritt des Kindes, wenn
@@ -510,7 +510,7 @@ Beginn, Dauer, Ausmaß und Lage der Teilzeitbeschäftigung sind mit der Arbeitge
 (4) In Betrieben mit bis zu 20 Arbeitnehmerinnen und Arbeitnehmern kann in einer Betriebsvereinbarung im Sinne des § 345 Abs. 1 Z 26 insbesondere festgelegt werden, dass die Arbeitnehmerinnen und Arbeitnehmer einen Anspruch auf Teilzeitbeschäftigung nach Abs. 1 haben. Auf diese Teilzeitbeschäftigung sind sämtliche Bestimmungen anzuwenden, die für eine Teilzeitbeschäftigung nach Abs. 1 gelten. Die Kündigung einer solchen Betriebsvereinbarung ist nur hinsichtlich der Arbeitsverhältnisse jener Arbeitnehmerinnen und Arbeitnehmer wirksam, die zum Kündigungstermin keine Teilzeitbeschäftigung nach der Betriebsvereinbarung schriftlich bekannt gegeben oder angetreten haben.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40232664","since":"2021-07-01"} -->
+<!-- {"label":"§ 45","id":"NOR40255860","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
 
 **Vereinbarte Elternteilzeit**
 § 45. Arbeitnehmerinnen und Arbeitnehmer, die keinen Anspruch auf Teilzeitbeschäftigung nach § 44 Abs. 1 oder 4 haben, können mit der Arbeitgeberin bzw. dem Arbeitgeber eine Teilzeitbeschäftigung einschließlich Beginn, Dauer, Ausmaß und Lage längstens bis zum Ablauf des vierten Lebensjahres des Kindes vereinbaren, bei der die wöchentliche Normalarbeitszeit um mindestens 20% reduziert wird und zwölf Stunden nicht unterschreitet (Bandbreite).
@@ -548,7 +548,7 @@ angetreten werden. Bei Antritt zu den in Z 1 oder 2 genannten Zeitpunkten hat di
 (9) In Rechtsstreitigkeiten nach Abs. 3 bis 8 steht keiner Partei ein Kostenersatzanspruch an die andere zu. Gegen ein Urteil des Gerichtes erster Instanz ist eine Berufung nicht zulässig und sind – unabhängig vom Wert des Streitgegenstandes – Beschlüsse des Gerichtes erster Instanz nur aus den Gründen des § 517 Abs. 1 Z 1, 4 und 6 ZPO anfechtbar.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40232667","since":"2021-07-01"} -->
+<!-- {"label":"§ 48","id":"NOR40255861","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
 
 **Verfahren bei der vereinbarten Elternteilzeit**
 § 48. (1) In Betrieben, in denen ein für den Elternteil zuständiger Betriebsrat errichtet ist, ist dieser auf Verlangen des Elternteils den Verhandlungen über die Teilzeitbeschäftigung nach § 45, deren Beginn, Dauer, Lage und Ausmaß, beizuziehen.
@@ -561,7 +561,7 @@ angetreten werden. Bei Antritt zu den in Z 1 oder 2 genannten Zeitpunkten hat di
 (8) § 47 Abs. 9 ist anzuwenden.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40232668","since":"2021-07-01"} -->
+<!-- {"label":"§ 49","id":"NOR40255862","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
 
 **Karenz an Stelle von Elternteilzeit**
 § 49. (1) Kommt zwischen dem Elternteil und der Arbeitgeberin bzw. dem Arbeitgeber keine Einigung über die Teilzeitbeschäftigung nach den §§ 44 und 45 zu Stande, kann der Elternteil der Arbeitgeberin bzw. dem Arbeitgeber binnen einer Woche bekannt geben, dass er
@@ -570,7 +570,7 @@ angetreten werden. Bei Antritt zu den in Z 1 oder 2 genannten Zeitpunkten hat di
 (2) Gibt das Gericht der Klage der Arbeitgeberin bzw. des Arbeitgebers in einem Rechtsstreit nach § 47 Abs. 3 statt oder der Klage des Elternteils nach § 48 Abs. 2 nicht statt, kann der Elternteil binnen einer Woche nach Zugang des Urteils der Arbeitgeberin bzw. dem Arbeitgeber bekannt geben, dass er Karenz längstens bis zum Ablauf des zweiten Lebensjahres des Kindes in Anspruch nimmt.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40232669","since":"2021-07-01"} -->
+<!-- {"label":"§ 50","id":"NOR40255863","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
 
 **Kündigungs- und Entlassungsschutz bei Elternteilzeit**
 § 50. (1) Der Kündigungs- und Entlassungsschutz beginnt grundsätzlich mit der Bekanntgabe der Teilzeitbeschäftigung, frühestens jedoch vier Monate vor dem beabsichtigten Antritt der Teilzeitbeschäftigung, nicht jedoch vor der Geburt des Kindes. Er dauert bis vier Wochen nach dem Ende der Teilzeitbeschäftigung, längstens jedoch bis vier Wochen nach dem Ablauf des vierten Lebensjahres des Kindes. Eine Entlassung kann nur nach Zustimmung des Gerichts aus den in § 109 Abs. 2 ausdrücklich angeführten Gründen ausgesprochen werden. Die Bestimmungen über den Kündigungs- und Entlassungsschutz gelten auch während eines Verfahrens nach den §§ 47 und 48.
@@ -590,7 +590,7 @@ angetreten werden. Bei Antritt zu den in Z 1 oder 2 genannten Zeitpunkten hat di
 § 52. Die §§ 44 bis 51 sind auch für eine von einem Elternteil beabsichtigte Änderung der Lage der Arbeitszeit mit der Maßgabe anzuwenden, dass das Ausmaß der Arbeitszeit außer Betracht bleibt.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40232672","since":"2021-07-01"} -->
+<!-- {"label":"§ 53","id":"NOR40255864","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
 
 **Spätere Geltendmachung der Elternkarenz**
 § 53. (1) Lehnt die Arbeitgeberin bzw. der Arbeitgeber eines Elternteils eine Teilzeitbeschäftigung ab und nimmt dieser Elternteil keine Karenz für diese Zeit in Anspruch, so kann der andere Elternteil für diese Zeit, längstens bis zum Ablauf des zweiten Lebensjahres des Kindes, Karenz in Anspruch nehmen.
@@ -667,7 +667,7 @@ Der Wiedereingliederungsplan muss bei der Gestaltung der Wiedereingliederungstei
 (3) Im Übrigen bleibt § 30 unberührt.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40232680","since":"2021-07-01"} -->
+<!-- {"label":"§ 61","id":"NOR40255865","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
 
 **Herabsetzung der Normalarbeitszeit**
 § 61. (1) Zwischen der Arbeitgeberin bzw. dem Arbeitgeber und einer Arbeitnehmerin bzw. einem Arbeitnehmer,
@@ -678,7 +678,7 @@ kann die Herabsetzung der Normalarbeitszeit vereinbart werden. In Betrieben, in 
 (3) Hat die Herabsetzung der Normalarbeitszeit nach Abs. 1 zum Zeitpunkt der Beendigung des Arbeitsverhältnisses kürzer als zwei Jahre gedauert, so ist bei der Berechnung der Abfertigung die frühere Arbeitszeit vor dem Wirksamwerden der Vereinbarung nach Abs. 1 zugrunde zu legen. Hat die Herabsetzung der Normalarbeitszeit nach Abs. 1 zum Zeitpunkt der Beendigung des Arbeitsverhältnisses länger als zwei Jahre gedauert, so ist sofern keine andere Vereinbarung abgeschlossen wird bei der Berechnung der Abfertigung vom Durchschnitt der während der für die Abfertigung maßgeblichen Dienstjahre geleisteten Arbeitszeit auszugehen.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40232681","since":"2021-07-01"} -->
+<!-- {"label":"§ 62","id":"NOR40255866","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
 
 **Pflegekarenz**
 § 62. (1) Arbeitnehmerin bzw. Arbeitnehmer und Arbeitgeberin bzw. Arbeitgeber können, sofern das Arbeitsverhältnis ununterbrochen drei Monate gedauert hat, schriftlich eine Pflegekarenz gegen Entfall des Arbeitsentgeltes zum Zweck der Pflege oder Betreuung eines nahen Angehörigen im Sinne des § 65 Abs. 2, dem zum Zeitpunkt des Antritts der Pflegekarenz Pflegegeld ab der Stufe 3 nach § 5 des Bundespflegegeldgesetzes (BPGG), BGBl. Nr. 110/1993 gebührt, für die Dauer von mindestens einem Monat bis zu drei Monaten vereinbaren. Eine solche Vereinbarung darf grundsätzlich nur einmal pro zu betreuendem nahen Angehörigen geschlossen werden. Im Fall einer wesentlichen Erhöhung des Pflegebedarfs zumindest um eine Pflegegeldstufe (§ 9 Abs. 4 BPGG) ist jedoch einmalig eine neuerliche Vereinbarung der Pflegekarenz zulässig. Die Vereinbarung der Pflegekarenz ist auch für die Pflege und Betreuung von demenziell erkrankten oder minderjährigen nahen Angehörigen zulässig, sofern diesen zum Zeitpunkt des Antritts der Pflegekarenz Pflegegeld ab der Stufe 1 zusteht. Hat die Arbeitnehmerin bzw. der Arbeitnehmer eine Pflegekarenz bereits angetreten, ist die Vereinbarung einer Pflegeteilzeit für dieselbe zu betreuende Person unzulässig.
@@ -693,7 +693,7 @@ des nahen Angehörigen verlangen. Die Rückkehr darf frühestens zwei Wochen nac
 (6) Im Übrigen ist § 58 Abs. 3, 4 und 6 sinngemäß anzuwenden.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40232682","since":"2021-07-01"} -->
+<!-- {"label":"§ 63","id":"NOR40255867","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
 
 **Pflegeteilzeit**
 § 63. (1) Bei Vorliegen der Voraussetzungen nach § 62 können Arbeitnehmerin bzw. Arbeitnehmer und Arbeitgeberin bzw. Arbeitgeber schriftlich eine Herabsetzung der wöchentlichen Normalarbeitszeit der Arbeitnehmerin bzw. des Arbeitnehmers für die Dauer von mindestens einem Monat bis zu drei Monaten vereinbaren. Die in der Pflegeteilzeit vereinbarte wöchentliche Normalarbeitszeit darf zehn Stunden nicht unterschreiten. Eine solche Vereinbarung darf grundsätzlich nur einmal pro zu betreuenden nahen Angehörigen geschlossen werden. Im Fall einer wesentlichen Erhöhung des Pflegebedarfs zumindest um eine Pflegegeldstufe (§ 9 Abs. 4 BPGG) ist jedoch einmalig eine neuerliche Vereinbarung der Pflegeteilzeit zulässig. Hat die Arbeitnehmerin bzw. der Arbeitnehmer eine Pflegeteilzeit bereits angetreten, ist die Vereinbarung einer Pflegekarenz für dieselbe zu betreuende Person unzulässig.
@@ -708,7 +708,7 @@ des nahen Angehörigen verlangen. Die Rückkehr darf frühestens zwei Wochen nac
 (6) Im Übrigen sind § 58 Abs. 4 und 6 sowie § 62 Abs. 4 sinngemäß anzuwenden.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40232683","since":"2021-07-01"} -->
+<!-- {"label":"§ 64","id":"NOR40255868","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
 
 **Kündigung**
 § 64. (1) Eine Kündigung, die wegen einer beabsichtigten oder tatsächlich in Anspruch genommenen Maßnahme nach den §§ 57 bis 63 ausgesprochen wird, kann bei Gericht angefochten werden. § 354 Abs. 8 gilt sinngemäß.
@@ -729,16 +729,24 @@ des nahen Angehörigen verlangen. Die Rückkehr darf frühestens zwei Wochen nac
 (9) Wird das Arbeitsverhältnis während der Inanspruchnahme der Maßnahme oder der Verlängerung beendet, ist bei der Berechnung einer gesetzlich zustehenden Abfertigung die frühere Arbeitszeit vor dem Wirksamwerden der Maßnahme zugrunde zu legen. Erfolgt die Beendigung des Arbeitsverhältnisses während einer Freistellung von der Arbeitsleistung, ist bei der Berechnung der Ersatzleistung gemäß § 105 das für den letzten Monat vor Antritt der Freistellung von der Arbeitsleistung gebührende Entgelt zugrunde zu legen.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40232685","since":"2021-07-01"} -->
+<!-- {"label":"§ 66","id":"NOR40255869","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
 
 **Begleitung von schwersterkrankten Kindern**
 § 66. § 65 ist auch bei der Begleitung von im gemeinsamen Haushalt lebenden, schwersterkrankten Kindern (Wahl-, Pflegekindern oder leiblichen Kindern der Ehegattin bzw. des Ehegatten, der eingetragenen Partnerin bzw. des eingetragenen Partners oder der Lebensgefährtin bzw. des Lebensgefährten) der Arbeitnehmerin bzw. des Arbeitnehmers anzuwenden. Abweichend von § 65 Abs. 1 kann die Maßnahme zunächst für einen bestimmten fünf Monate nicht übersteigenden Zeitraum verlangt werden; bei einer Verlängerung der Maßnahme darf die Gesamtdauer der Maßnahme neun Monate nicht überschreiten. Wurde die Maßnahme bereits voll ausgeschöpft, kann diese höchstens zweimal in der Dauer von jeweils höchstens neun Monaten verlangt werden, wenn die Maßnahme anlässlich einer weiteren medizinisch notwendigen Therapie für das schwersterkrankte Kind erfolgen soll.
 
-## § 67
-<!-- {"label":"§ 67","id":"NOR40232686","since":"2021-07-01"} -->
+## § 66a
+<!-- {"label":"§ 66a","id":"NOR40254036","since":"2023-11-01","amended_by":"BGBl. I Nr. 109/2023"} -->
 
-**Kündigungs- und Entlassungsschutz bei Sterbebegleitung und der Begleitung schwersterkrankter Kinder**
-§ 67. (1) Die Arbeitnehmerin bzw. der Arbeitnehmer kann ab Bekanntgabe einer in § 65 oder § 66 vorgesehenen Maßnahme und bis zum Ablauf von vier Wochen nach deren Ende rechtswirksam weder gekündigt noch entlassen werden. Abweichend vom ersten Satz kann eine Kündigung oder Entlassung rechtswirksam ausgesprochen werden, wenn vorher die Zustimmung des zuständigen Arbeits- und Sozialgerichts eingeholt wurde.
+**Begleitung von Kindern bei Rehabilitationsaufenthalt**
+§ 66a. (1) Arbeitnehmerinnen und Arbeitnehmer, deren Kind, Wahl oder Pflegekind oder leibliches Kind der Ehegattin bzw. des Ehegatten, der eingetragenen Partnerin bzw. des eingetragenen Partners oder der Lebensgefährtin bzw. des Lebensgefährten, welches das 14. Lebensjahr noch nicht vollendet hat und dem vom zuständigen Träger der Sozialversicherung ein stationärer Aufenthalt im Rahmen einer Rehabilitationseinrichtung bewilligt wurde, haben für höchstens vier Wochen pro Kalenderjahr zum Zweck der notwendigen Begleitung des Kindes Anspruch auf Freistellung von der Arbeitsleistung gegen Entfall des Entgelts.
+(2) Eine gleichzeitige Inanspruchnahme der Freistellung durch beide Elternteile ist nicht zulässig, es sei denn, dass die Teilnahme beider Elternteile therapeutisch notwendig ist. Im Fall der gleichzeitigen Inanspruchnahme der Freistellung darf deren Dauer insgesamt höchstens vier Wochen betragen. Die Freistellung kann zwischen den Betreuungspersonen geteilt werden, wobei ein Teil mindestens eine Woche zu betragen hat. Die Inanspruchnahme einer Freistellung nach § 28 im Zusammenhang mit einer Freistellung nach Abs. 1 ist für diesen Anlassfall nicht zulässig.
+(3) Arbeitnehmerinnen und Arbeitnehmer, die eine Freistellung gemäß Abs. 1 in Anspruch nehmen wollen, haben die Bewilligung der Rehabilitation durch den Träger der Sozialversicherung spätestens eine Woche nach deren Zugang der Arbeitgeberin bzw. dem Arbeitgeber unter Bekanntgabe des Beginns und der Dauer der Rehabilitation vorzulegen.
+
+## § 67
+<!-- {"label":"§ 67","id":"NOR40254034","since":"2023-11-01","amended_by":"BGBl. I Nr. 109/2023"} -->
+
+**Kündigungs- und Entlassungsschutz**
+§ 67. (1) Die Arbeitnehmerin bzw. der Arbeitnehmer kann ab Bekanntgabe einer in § 65, § 66 oder § 66a vorgesehenen Maßnahme und bis zum Ablauf von vier Wochen nach deren Ende rechtswirksam weder gekündigt noch entlassen werden. Abweichend vom ersten Satz kann eine Kündigung oder Entlassung rechtswirksam ausgesprochen werden, wenn vorher die Zustimmung des zuständigen Arbeits- und Sozialgerichts eingeholt wurde.
 (2) Das Gericht hat über eine Kündigung unter Berücksichtigung der betrieblichen Erfordernisse und der Interessen der Arbeitnehmerin bzw. des Arbeitnehmers zu entscheiden.
 
 ## § 68
@@ -1479,7 +1487,7 @@ das Arbeitsverhältnis auflösen.
 (4) Die Beendigung der Betriebsvereinbarung ist entsprechend § 130 Abs. 1 im Betrieb kundzumachen. Die Betriebsinhaberin bzw. der Betriebsinhaber hat die in § 130 Abs. 3 genannten Stellen vom Erlöschen der Betriebsvereinbarung zu verständigen.
 
 ## § 133
-<!-- {"label":"§ 133","id":"NOR40232752","since":"2021-07-01"} -->
+<!-- {"label":"§ 133","id":"NOR40255870","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
 
 **Abschnitt 15**
 **Gleichbehandlung**
