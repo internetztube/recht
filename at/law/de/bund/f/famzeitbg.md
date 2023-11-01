@@ -19,7 +19,7 @@ language_status: "official"
 § 1. Als Leistung wird nach Maßgabe dieses Bundesgesetzes ein Bonus für Väter während der Familienzeit gewährt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40213400","since":"2019-01-01","amended_by":"BGBl. I Nr. 24/2019"} -->
+<!-- {"label":"§ 2","id":"NOR40255878","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
 
 **Anspruchsberechtigung**
 § 2. (1) Anspruch auf den Familienzeitbonus hat ein Vater (Adoptivvater, Dauerpflegevater) für sein Kind (Adoptivkind, Dauerpflegekind), sofern
@@ -31,14 +31,15 @@ language_status: "official"
 - 6. er, das Kind und der andere Elternteil sich nach §§ 8 und 9 des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, oder nach § 54 des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100/2005 idF BGBl. I Nr. 87/2012, rechtmäßig in Österreich aufhalten, es sei denn, es handelt sich um österreichische Staatsbürger oder Personen, denen Asyl nach dem AsylG 2005 gewährt wurde, oder Personen, denen der Status des subsidiär Schutzberechtigten nach dem AsylG 2005 zuerkannt wurde und für die kein Anspruch auf Leistungen aus der Grundversorgung oder Mindestsicherung besteht. § 2 Abs. 1 letzter Absatz Kinderbetreuungsgeldgesetz (KBGG), BGBl. I Nr. 103/2001, ist sinngemäß anzuwenden.
 (2) Der Familienzeitbonus kann pro Geburt nur einmal bezogen werden. Ein gleichzeitiger Bezug von Familienzeitbonus und Kinderbetreuungsgeld durch dieselbe Person ist ausgeschlossen.
 (3) Ein gemeinsamer Haushalt im Sinne dieses Gesetzes liegt nur dann vor, wenn der Vater, das Kind und der andere Elternteil in einer dauerhaften Wohn- und Wirtschaftsgemeinschaft an derselben Wohnadresse leben und alle drei an dieser Adresse auch hauptwohnsitzlich gemeldet sind. Eine höchstens bis zu zehn Tagen verspätet erfolgte Hauptwohnsitzmeldung des Kindes an dieser Wohnadresse schadet nicht.
-(3a) Bei einem medizinisch indizierten Krankenhausaufenthalt des Kindes wird bei persönlicher Pflege und Betreuung des Kindes durch den Vater und den anderen Elternteil im Mindestausmaß von jeweils durchschnittlich vier Stunden täglich ausnahmsweise der gemeinsame Haushalt im Sinne des Abs. 3 angenommen. Ein solcher Krankenhausaufenthalt des Kindes steht dem Vorliegen einer Familienzeit nach Abs. 4 nicht entgegen.
+(3a) Bei einem medizinisch indizierten Krankenhausaufenthalt des Kindes wird bei persönlicher Pflege und Betreuung des Kindes durch den Vater und den anderen Elternteil im Mindestausmaß von jeweils durchschnittlich zwei Stunden täglich ausnahmsweise der gemeinsame Haushalt im Sinne des Abs. 3 angenommen. Ein solcher Krankenhausaufenthalt des Kindes steht dem Vorliegen einer Familienzeit nach Abs. 4 nicht entgegen.
+(3b) Bei einem medizinisch indizierten Krankenhausaufenthalt des anderen Elternteils wird bei persönlicher Pflege und Betreuung des anderen Elternteils durch den Vater im Beisein des Kindes im Mindestausmaß von durchschnittlich zwei Stunden täglich ausnahmsweise der gemeinsame Haushalt im Sinne des Abs. 3 angenommen. Ein solcher Krankenhausaufenthalt des anderen Elternteils steht dem Vorliegen einer Familienzeit nach Abs. 4 nicht entgegen.
 (4) Als Familienzeit im Sinne dieses Gesetzes versteht man den Zeitraum zwischen 28 und 31 Tagen (§ 3 Abs. 2), in dem sich ein Vater aufgrund der kürzlich erfolgten Geburt seines Kindes ausschließlich seiner Familie widmet und dazu die Erwerbstätigkeit (Abs. 1 Z 5) unterbricht, keine andere Erwerbstätigkeit ausübt, keine Leistungen aus der Arbeitslosenversicherung sowie keine Entgeltfortzahlung aufgrund von oder Leistungen bei Krankheit erhält.
 (5) Eine Frau, die gemäß § 144 des Allgemeinen Bürgerlichen Gesetzbuches, JGS Nr. 946/1811, Elternteil ist, gilt als Vater im Sinne dieses Gesetzes. In Zweifelsfällen hat das Vorrecht auf den Familienzeitbonus derjenige Elternteil, der den Antrag zuerst gestellt hat, sonst derjenige Elternteil, der das Kind im Anspruchszeitraum nicht überwiegend betreut.
 (6) Unter dem Begriff Dauerpflege versteht man eine auf Dauer angelegte Pflege eines Kindes von zumindest mehr als 182 Tagen.
 (7) Als der Ausübung einer kranken- und pensionsversicherungspflichtigen Erwerbstätigkeit gleichgestellt gelten Zeiten der vorübergehenden Unterbrechung dieser zuvor mindestens 182 Kalendertage andauernden Erwerbstätigkeit zum Zwecke der Kindererziehung während Inanspruchnahme einer Karenz nach dem Väter-Karenzgesetz (VKG), BGBl. Nr. 651/1989, bis maximal zum Ablauf des zweiten Lebensjahres eines Kindes.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40255879","since":"2023-10-13","amended_by":"BGBl. I Nr. 115/2023"} -->
+<!-- {"label":"§ 3","id":"NOR40255880","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
 
 **Höhe, Anspruchsdauer und Antragstellung**
 § 3. (1) Der Familienzeitbonus beträgt 47,82 Euro täglich. Der Anspruch auf den Bonus reduziert sich um den Anspruch auf vergleichbare Leistungen nach anderen in- oder ausländischen Rechtsvorschriften.
@@ -120,7 +121,7 @@ language_status: "official"
 § 11. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Familien und Jugend betraut.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40255881","since":"2023-10-13","amended_by":"BGBl. I Nr. 115/2023"} -->
+<!-- {"label":"§ 12","id":"NOR40255883","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
 
 **Inkrafttreten**
 § 12. (1) Dieses Bundesgesetz tritt am 1. März 2017 in Kraft und ist auf Geburten nach dem 28. Februar 2017 anzuwenden.
