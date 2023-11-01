@@ -25,7 +25,7 @@ language_status: "official"
 Der Bezug von pauschalem Kinderbetreuungsgeld als Konto schließt einen Bezug von Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens aus und umgekehrt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40255882","since":"2023-02-01","amended_by":"BGBl. I Nr. 115/2023"} -->
+<!-- {"label":"§ 2","id":"NOR40255884","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
 
 **Abschnitt 2**
 **Pauschales Kinderbetreuungsgeld als Konto**
@@ -106,10 +106,10 @@ Anm. 1: gemäß BGBl. II Nr. 413/2022 für 2023: 35,85 €)
 (2) Eine spätere Änderung der festgelegten Anspruchsdauer ist nur einmal pro Kind auf Antrag und nur bis spätestens 91 Tage vor Ablauf der ursprünglich beantragten Anspruchsdauer möglich. Die Änderung kann nur auf Antrag des beziehenden Elternteiles erfolgen. Die Änderung bindet auch den anderen Elternteil. Die Änderung der Anspruchsdauer ist nur unter Einhaltung der Reziprozität und aller gesetzlichen Bedingungen möglich und sie ist ausgeschlossen, sofern dadurch vergangene Bezugszeiträume nachträglich geändert werden sollen. Die Änderung bewirkt, dass die Eltern so zu stellen sind, wie sie stünden, wenn von Anfang an die nun geänderte Anspruchsdauer festgelegt worden wäre, weshalb die durch die Änderung ausgelöste Neubemessung des Tagesbetrages einen Nachzahlungsanspruch oder eine Rückzahlungsverpflichtung für vergangene Zeiträume auslöst. Im Falle einer Rückzahlungsverpflichtung ist die Änderung nur dann wirksam, sofern binnen 61 Tagen ab Antragstellung der gesamte Rückzahlungsbetrag beim Krankenversicherungsträger einlangt. Hat der andere Elternteil bereits Kinderbetreuungsgeld bezogen, so ist eine Änderung nur bei ausdrücklicher Zustimmung dieses Elternteiles möglich; weiters ist im Falle einer Rückzahlungsverpflichtung die Änderung nur dann wirksam, sofern binnen 61 Tagen ab Beantragung der Änderung die gesamten Rückzahlungsbeträge beider Elternteile beim Krankenversicherungsträger einlangen. Eine unwirksame Änderung eröffnet keine weitere Änderungsmöglichkeit.
 
 ## § 5b
-<!-- {"label":"§ 5b","id":"NOR40182279","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
+<!-- {"label":"§ 5b","id":"NOR40255886","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
 
 **Partnerschaftsbonus**
-§ 5b. Haben die Eltern das Kinderbetreuungsgeld für dasselbe Kind zu annähernd gleichen Teilen, mindestens jedoch im Ausmaß von je 124 Tagen, beansprucht, so gebührt jedem Elternteil nach Ende des Anspruchszeitraumes auf Antrag ein Partnerschaftsbonus in Höhe von 500 Euro als Einmalzahlung. Zu annähernd gleichen Teilen im Sinne dieses Bundesgesetzes beziehen Eltern nur dann, wenn der eine Elternteil mindestens 40 % und der andere Elternteil maximal 60 % bezieht. Nach Auszahlung des Partnerschaftsbonus besteht kein Anspruch mehr auf Kinderbetreuungsgeld für dieses Kind, weder für künftige, noch für vergangene Zeiträume. Der Anspruch besteht pro Kind nur einmal, wobei den Vorrang jene Eltern haben, die zuerst bezogen haben. Der Antrag ist spätestens binnen 124 Tagen ab Ende des letzten Bezugsteiles beim Krankenversicherungsträger zu stellen. In Angelegenheiten des Partnerschaftsbonus ist jener Krankenversicherungsträger zuständig, bei dem zuletzt Kinderbetreuungsgeld für dieses Kind bezogen worden ist. Eine Rückforderung von zu Unrecht bezogenem Kinderbetreuungsgeld für dieses Kind bei einem Elternteil löst zugleich eine Rückforderung der beiden Partnerschaftsboni aus, sofern dadurch die geforderte Anspruchsdauer eines Elternteiles oder die vorgeschriebene Aufteilungsquote nicht mehr vorliegt.
+§ 5b. Haben die Eltern das Kinderbetreuungsgeld für dasselbe Kind zu annähernd gleichen Teilen, mindestens jedoch im Ausmaß von je 124 Tagen, beansprucht, so gebührt jedem Elternteil nach Ende des Anspruchszeitraumes auf Antrag ein Partnerschaftsbonus in Höhe von 500 Euro als Einmalzahlung. Zu annähernd gleichen Teilen im Sinne dieses Bundesgesetzes beziehen Eltern nur dann, wenn der eine Elternteil mindestens 40 % und der andere Elternteil maximal 60 % bezieht. Nach Auszahlung des Partnerschaftsbonus besteht kein Anspruch mehr auf Kinderbetreuungsgeld für dieses Kind, weder für künftige, noch für vergangene Zeiträume. Der Anspruch besteht pro Kind nur einmal, wobei den Vorrang jene Eltern haben, die zuerst bezogen haben. Der Antrag ist spätestens binnen 124 Tagen ab dem letzten Tag der höchstmöglichen Anspruchsdauer für beide Elternteile beim Krankenversicherungsträger zu stellen. In Angelegenheiten des Partnerschaftsbonus ist jener Krankenversicherungsträger zuständig, bei dem zuletzt Kinderbetreuungsgeld für dieses Kind bezogen worden ist. Eine Rückforderung von zu Unrecht bezogenem Kinderbetreuungsgeld für dieses Kind bei einem Elternteil löst zugleich eine Rückforderung der beiden Partnerschaftsboni aus, sofern dadurch die geforderte Anspruchsdauer eines Elternteiles oder die vorgeschriebene Aufteilungsquote nicht mehr vorliegt.
 
 ## § 5c
 <!-- {"label":"§ 5c","id":"NOR40182280","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
@@ -289,24 +289,27 @@ Anm. 1: gemäß BGBl. II Nr. 413/2022 für 2023: 69,83 €)
 (8) Der Anspruch auf Kinderbetreuungsgeld endet spätestens mit Ablauf jenes Tages, welcher der Geburt eines weiteren Kindes bzw. der Adoption (In-Pflege-Nahme) eines jüngeren Kindes vorangeht. Endet der Anspruch für das weitere Kind vorzeitig, lebt der Anspruch für jenes Kind, für welches davor Kinderbetreuungsgeld bezogen wurde, wieder auf.
 
 ## § 24c
-<!-- {"label":"§ 24c","id":"NOR40182290","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
+<!-- {"label":"§ 24c","id":"NOR40255887","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
 
 **Mutter-Kind-Pass-Untersuchungen**
 § 24c. (1) Anspruch auf Kinderbetreuungsgeld in voller Höhe besteht nur, sofern
 - 1. die fünf Untersuchungen während der Schwangerschaft sowie die erste Untersuchung des Kindes nach der in § 7 Abs. 1 genannten Verordnung vorgenommen und bei der Beantragung des Kinderbetreuungsgeldes durch Vorlage der entsprechenden Untersuchungsbestätigungen nachgewiesen werden und
 - 2. die zweite bis fünfte Untersuchung des Kindes bis zur Vollendung des 14. Lebensmonates nach der in § 7 Abs. 1 genannten Verordnung vorgenommen und spätestens bis zur Vollendung des 15. Lebensmonates des Kindes durch Vorlage der entsprechenden Untersuchungsbestätigungen nachgewiesen werden.
-(2) Ungeachtet des Abs. 2 besteht Anspruch auf Kinderbetreuungsgeld in voller Höhe, wenn
+(2) Ungeachtet des Abs. 1 besteht Anspruch auf Kinderbetreuungsgeld in voller Höhe, wenn
 - 1. die Vornahme oder der Nachweis der Untersuchungen nur aus Gründen, die nicht von den Eltern zu vertreten sind, unterbleibt oder
 - 2. die jeweiligen Nachweise bis spätestens zur Vollendung des 18. Lebensmonates des Kindes nachgebracht werden.
 
 ## § 24d
-<!-- {"label":"§ 24d","id":"NOR40247574","since":"2022-11-01","amended_by":"BGBl. I Nr. 174/2022"} -->
+<!-- {"label":"§ 24d","id":"NOR40255890","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
 
 **Sonderleistungen**
 § 24d. (1) Liegt der nach § 24a Abs. 1 ermittelte Tagesbetrag unter 33,88 Euro (Anm. 1) oder erfüllt der Elternteil die Anspruchsvoraussetzungen nach § 24 Abs. 1 Z 2 nicht, so gebührt bei Erfüllung sämtlicher anderer Anspruchsvoraussetzungen auf Antrag des Elternteiles ein Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens in Höhe von 33,88 Euro (Anm. 1) täglich. Mit Wirksamkeit ab 1. Jänner eines jeden Jahres, erstmals mit 1. Jänner 2023, ist diese Sonderleistung mit dem Anpassungsfaktor des § 108f ASVG zu vervielfachen, dasselbe gilt für den Grenzbetrag nach Abs. 1 erster Halbsatz. Der Vervielfachung ist der Betrag zugrunde zu legen, der am 31. Dezember des vorangegangenen Jahres in Geltung steht. Der vervielfachte Betrag ist kaufmännisch auf zwei Dezimalstellen zu runden.
 (2) Wurde gegen die Ablehnung des Kinderbetreuungsgeldes als Ersatz des Erwerbseinkommens mangels Erfüllung des Erfordernisses der tatsächlichen Ausübung einer sozialversicherungspflichtigen Erwerbstätigkeit Klage erhoben, so hat der Krankenversicherungsträger bei Erfüllung sämtlicher anderer Anspruchsvoraussetzungen auf Antrag des klagenden Elternteiles ein Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens in Höhe von 33 Euro täglich zu gewähren. Diese Leistung ist auf das nach rechtskräftiger Beendigung des Gerichtsverfahrens allfällig zu gewährende Kinderbetreuungsgeld anzurechnen.
+(3) Ist ein Elternteil aufgrund eines unabwendbaren und unvorhersehbaren Ereignisses, dessen Dauer den Wegfall des gemeinsamen Haushaltes mit dem Kind bewirkt, am Bezug des Kinderbetreuungsgeldes als Ersatz des Erwerbseinkommens für dieses Kind verhindert, so verlängert sich die Bezugsdauer des anderen Elternteiles im Zeitraum der Verhinderung auf Antrag um die Anzahl der Verhinderungstage, maximal aber um 61 Tage. Das Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens entspricht im Verlängerungszeitraum der Höhe der Sonderleistung gemäß Abs. 1. § 5c Abs. 1 ist sinngemäß anzuwenden.
 (__________________
-Anm. 1: gemäß BGBl. II Nr. 413/2022 für 2023: 35,85 €)
+Anm. 1: gemäß BGBl. II Nr. 413/2022 für 2023: 35,85 €
+gemäß BGBl. II Nr. 328/2023 für 2024: 39,33 €
+gemäß BGBl. II Nr. 314/2024 für 2025: 41,14 €)
 
 ## § 24e
 <!-- {"label":"§ 24e","id":"NOR40247575","since":"2023-01-01","amended_by":"BGBl. I Nr. 174/2022"} -->
@@ -386,13 +389,13 @@ Als versichert im Sinne der Z 2 gelten auch Angehörige, für die Anspruch auf L
 (2) Wenn sich die Zuerkennung oder die Bemessung einer Leistung nach diesem Bundesgesetz nachträglich als gesetzlich nicht begründet herausstellt, ist die Zuerkennung zu widerrufen oder die Bemessung rückwirkend zu berichtigen.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40243566","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
+<!-- {"label":"§ 31","id":"NOR40255891","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
 
 **Rückforderung**
 § 31. (1) Bei Einstellung, Herabsetzung, Widerruf oder Berichtigung einer Leistung ist der Leistungsbezieher zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn er den Bezug durch unrichtige Angaben oder durch Verschweigung von Tatsachen herbeigeführt hat oder wenn er erkennen musste, dass die Leistung nicht oder nicht in dieser Höhe gebührte.
-(2) Die Verpflichtung zum Ersatz der empfangenen Leistung besteht auch dann, wenn hervorkommt, dass eine oder mehrere Anspruchsvoraussetzungen bereits zum Zeitpunkt der Antragstellung nicht vorgelegen oder nachträglich weggefallen sind, oder die Auszahlung von Leistungen irrtümlich erfolgte, oder die zur Ermittlung des Gesamtbetrages der maßgeblichen Einkünfte (§§ 8, 8b) erforderliche Mitwirkung trotz Aufforderung innerhalb angemessener Frist verweigert wird. Der Empfänger einer Leistung nach diesem Bundesgesetz ist auch dann zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn sich ohne dessen Verschulden auf Grund des von der Abgabenbehörde an die Österreichische Gesundheitskasse übermittelten Gesamtbetrages der maßgeblichen Einkünfte ergibt, dass die Leistung nicht oder nicht in diesem Umfang gebührt hat.
+(2) Die Verpflichtung zum Ersatz der empfangenen Leistung besteht auch dann, wenn hervorkommt, dass eine oder mehrere Anspruchsvoraussetzungen bereits zum Zeitpunkt der Antragstellung nicht vorgelegen oder nachträglich weggefallen sind, oder die zur Ermittlung des Gesamtbetrages der maßgeblichen Einkünfte (§§ 8, 8b) erforderliche Mitwirkung trotz Aufforderung innerhalb angemessener Frist verweigert wird. Der Empfänger einer Leistung nach diesem Bundesgesetz ist auch dann zum Ersatz des unberechtigt Empfangenen zu verpflichten, wenn sich ohne dessen Verschulden auf Grund des von der Abgabenbehörde an die Österreichische Gesundheitskasse übermittelten Gesamtbetrages der maßgeblichen Einkünfte ergibt, dass die Leistung nicht oder nicht in diesem Umfang gebührt hat.
 (3) Wenn eine dritte Person eine Anzeige unterlassen oder falsche Angaben gemacht und hiedurch einen unberechtigten Bezug verursacht oder ermöglicht hat, kann sie zum Ersatz verpflichtet werden.
-(3a) Wird der Tod des Kindes nicht rechtzeitig gemeldet und ist daraus ein unrechtmäßiger Bezug einer Leistung nach diesem Bundesgesetz entstanden, so ist von Amts wegen von der Rückforderung abzusehen, sofern die Meldung binnen 31 Tagen ab dem Tod des Kindes erfolgt.
+(3a) Wird der Tod des Kindes nicht rechtzeitig gemeldet und ist daraus ein unrechtmäßiger Bezug einer Leistung nach diesem Bundesgesetz entstanden, so ist von Amts wegen von der Rückforderung abzusehen, sofern die Meldung binnen 31 Tagen ab dem Tod des Kindes erfolgt. Wird durch den Tod des beziehenden Elternteiles oder des Kindes die Mindestbezugsdauer nicht erfüllt, ist von Amts wegen von der Rückforderung abzusehen.
 (3b) Der Partner kann bis zur Hälfte zum Ersatz unberechtigt bezogener Leistungen nach diesem Bundesgesetz verpflichtet werden, soweit der unberechtigte Bezug während aufrechter Wirtschaftsgemeinschaft mit dem beziehenden Elternteil erfolgte. Hat der Partner den unberechtigten Bezug jedoch ermöglicht oder sogar verursacht, kann er zum vollen Ersatz der unberechtigt bezogenen Leistungen verpflichtet werden. Hat der Partner den unberechtigten Bezug der Beihilfe zum pauschalen Kinderbetreuungsgeld verursacht, kann er zum Ersatz der Leistung verpflichtet werden. § 31 Abs. 2 gilt sinngemäß auch für den Partner.
 (3c) Rückforderungen nach dem FamZeitbG werden auf die diesem Elternteil nach diesem Bundesgesetz zu erbringenden Leistungen voll, dem anderen Elternteil bis zur Hälfte aufgerechnet, sie vermindern den Leistungsanspruch nach diesem Bundesgesetz entsprechend.
 (4) Rückforderungen, die gemäß den Abs. 1 bis 3 vorgeschrieben wurden, können auf die zu erbringenden Leistungen bis zur Hälfte derselben aufgerechnet werden; sie vermindern den Leistungsanspruch entsprechend. Zum Zwecke der Forderungssicherung kann eine vorläufige Aufrechnung bis zur Hälfte der zu erbringenden Leistungen erfolgen. Der Krankenversicherungsträger kann unter Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse des Empfängers
