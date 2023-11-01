@@ -38,10 +38,10 @@ Für den Anwendungsbereich dieses Gesetzes gelten die Beschäftigungsverhältnis
 nach Österreich entsandt werden, für die Dauer der Entsendung.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40052882","since":"2004-07-01"} -->
+<!-- {"label":"§ 2","id":"NOR40255850","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
 
 **Gleichstellung**
-§ 2. Ziel dieses Abschnittes ist die Gleichstellung von Frauen und Männern.
+§ 2. Ziel dieses Abschnittes ist die Gleichstellung von Frauen und Männern in der Arbeitswelt und die Ermöglichung der Vereinbarkeit von Berufs- und Familienleben von Eltern, Adoptiv- und Pflegeeltern sowie pflegenden Angehörigen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40151372","since":"2013-08-01","amended_by":"BGBl. I Nr. 107/2013"} -->
@@ -73,6 +73,16 @@ nach Österreich entsandt werden, für die Dauer der Entsendung.
 (2) Eine mittelbare Diskriminierung liegt vor, wenn dem Anschein nach neutrale Vorschriften, Kriterien oder Verfahren Personen, die einem Geschlecht angehören, in besonderer Weise gegenüber Personen des anderen Geschlechtes benachteiligen können, es sei denn, die betreffenden Vorschriften, Kriterien oder Verfahren sind durch ein rechtmäßiges Ziel sachlich gerechtfertigt und die Mittel sind zur Erreichung dieses Zieles angemessen und erforderlich.
 (3) Eine Diskriminierung liegt auch bei Anweisung einer Person zur Diskriminierung vor.
 (4) Eine Diskriminierung liegt auch vor, wenn eine Person auf Grund ihres Naheverhältnisses zu einer Person wegen deren Geschlechts diskriminiert wird.
+
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR40255852","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
+
+§ 5a. Wenn eine Person im Zusammenhang mit
+- 1. Elternkarenz, Elternteilzeit sowie Änderung der Lage der Arbeitszeit nach dem Mutterschutzgesetz 1979, BGBl. Nr. 221/1979 oder dem Väter-Karenzgesetz (VKG), BGBl. Nr. 651/1989 sowie Vaterschaftsurlaub nach § 1a VKG;
+- 2. Freistellung nach § 8 Abs. 3 des Angestelltengesetzes, BGBl. Nr. 292/1921 oder nach § 1154b Abs. 5 ABGB, JGS Nr. 946/1811 bei dringenden familiären Dienstverhinderungsgründen, wenn eine Erkrankung oder ein Unfall die unmittelbare Anwesenheit erfordern;
+- 3. Pflegefreistellung im Sinne des § 16 Abs. 1 bis 4 des Urlaubsgesetzes, BGBl. Nr. 390/1976;
+- 4. den sich aus §§ 14 Abs. 1 Z 2 bis 14d des Arbeitsvertragsrechts-Anpassungsgesetzes, BGBl. Nr. 459/1993, ergebenden Rechten
+diskriminiert wird, kommt der I. Teil dieses Bundesgesetzes zur Anwendung, auch wenn der Diskriminierungsgrund Geschlecht nicht vorliegt.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40126081","since":"2011-03-01","amended_by":"BGBl. I Nr. 7/2011"} -->
