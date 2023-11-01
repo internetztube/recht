@@ -2823,7 +2823,7 @@ Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage nach �
 Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage nach § 157a Abs. 6 oder 8 erhöhen sich bei übergeleiteten Gemeindebediensteten mit 1. Jänner 2019 um 2,33% und danach um einen Fixbetrag in der Höhe von 19,50 Euro und werden sodann kaufmännisch auf ganze Cent gerundet. Die bereits erfolgte Überleitung bleibt davon unberührt.
 
 ## § 157p
-<!-- {"label":"§ 157p","id":"LBG40023857","since":"2021-01-01","amended_by":"LGBl. Nr. 55/2021"} -->
+<!-- {"label":"§ 157p","id":"LBG40025897","since":"2023-11-01","amended_by":"LGBl. Nr. 73/2023"} -->
 
 **§ 157p**
 **Besoldungsreform 2021 - Option durch Erklärung**
@@ -2832,8 +2832,7 @@ Die Überleitungsbeträge als Bemessungsgrundlage für die Wahrungszulage nach �
 - 2. der II. Teil des Gemeindebedienstetengesetzes 1971 oder
 - 3. § 39 des Gemeindebedienstetengesetzes 1971,
 anzuwenden ist, sowie Betreuungspersonen und pädagogische Fachkräfte, die in den Anwendungsbereich des § 133a Abs. 4 fallen, können, sobald der Dienstgeber einen Beschluss gemäß § 133a Abs. 3 gefasst hat, gegenüber diesem schriftlich erklären, dass auf ihr Dienstverhältnis das IVa. Hauptstück des Bgld. Gemeindebedienstetengesetzes 2014 Anwendung finden soll.
-(2) Die Erklärung kann bis sechs Monate ab Beschlussfassung gemäß § 133a Abs. 3 abgegeben werden; sie kann nicht widerrufen werden und ist nur einmal zulässig. Die Beifügung einer Bedingung führt zur Unwirksamkeit der Erklärung. Die Erklärung wird - je nach Entscheidung der Gemeindebediensteten - entweder mit dem auf die Abgabe der Erklärung folgenden Monatsersten, frühestens jedoch mit der Wirksamkeit des Beschlusses, oder rückwirkend mit der Wirksamkeit des Beschlusses gemäß § 133a Abs. 3 wirksam.
-(2a) Abweichend von Abs. 2 erster Satz können Gemeindebedienstete, deren Dienstverhältnis nach Beschlussfassung gemäß § 133a Abs. 3, aber vor Wirksamkeitsbeginn des Beschlusses gemäß § 133a Abs. 3 begründet wurde, binnen einer Frist von sechs Monaten ab Beginn des Dienstverhältnisses zur Gemeinde eine Erklärung gemäß § 157p abgeben.
+(2) Die Erklärung kann ab dem Zeitpunkt der Beschlussfassung gemäß § 133a Abs. 3 abgegeben werden; sie kann nicht widerrufen werden und ist nur einmal zulässig. Die Beifügung einer Bedingung führt zur Unwirksamkeit der Erklärung. Wird die Erklärung im Jahr der Beschlussfassung gemäß § 133a Abs. 3 abgegeben, wird diese nach entsprechender Entscheidung der Gemeindebediensteten entweder (rückwirkend) mit dem Zeitpunkt der Wirksamkeit des Beschlusses gemäß § 133a Abs. 3 oder mit dem Ersten des auf ihre Abgabe folgenden Monats wirksam, frühestens jedoch mit dem Zeitpunkt der Wirksamkeit des Beschlusses; wird die Erklärung nach dem Kalenderjahr der Beschlussfassung gemäß § 133a Abs. 3 abgegeben, wird sie mit dem Ersten des auf ihre Abgabe folgenden Monats wirksam, frühestens jedoch mit dem Zeitpunkt der Wirksamkeit des Beschlusses.
 (3) Mit der Wirksamkeit der Erklärung ist das IVa. Hauptstück anzuwenden. Die Ausübung des Optionsrechts bewirkt keine Beendigung des bisherigen und keine Begründung eines neuen Dienstverhältnisses, sondern lediglich eine inhaltliche Änderung des bestehenden Dienstverhältnisses. Den optierenden Gemeindebediensteten ist ein schriftlicher Nachtrag zum geltenden Dienstvertrag auszufolgen.
 (4) Ergibt sich aufgrund der Bestimmungen des IVa. Hauptstückes eine Änderung der dienst- und besoldungsrechtlichen Stellung der optierenden Gemeindebediensteten, dann ist diese von Amts wegen durchzuführen.
 (5) Im Fall einer Option richtet sich die Einstufung und die nächste Vorrückung nach dem Besoldungsdienstalter. Sofern die Überleitung aufgrund der Besoldungsreform 2015 noch nicht abgeschlossen ist, sind die §§ 157a, 157b und 157g Abs. 4 dieses Gesetzes sowie §§ 121a und 121b LVBG 2013 mit der Maßgabe anzuwenden, dass
@@ -2942,7 +2941,7 @@ Soweit in Landesgesetzen auf Bestimmungen des Gemeindebedienstetengesetzes 1971 
 Die in diesem Gesetz geregelten Aufgaben der Gemeinden sind solche des eigenen Wirkungsbereiches.
 
 ## § 162
-<!-- {"label":"§ 162","id":"LBG40025646","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
+<!-- {"label":"§ 162","id":"LBG40025898","since":"2023-11-01","amended_by":"LGBl. Nr. 73/2023"} -->
 
 **§ 162**
 **Inkrafttreten, Außerkrafttreten**
@@ -3015,6 +3014,7 @@ zum Gegenstand haben.
 - 3. § 12 Abs. 2 Z 1a, § 134 Z 1, § 158 Abs. 2 und § 160 Abs. 1 mit dem der Kundmachung folgenden Tag.
 (24) §§ 57, 58 Abs. 1, §§ 133g, 133i Abs. 1, § 133j Abs. 1, § 150c Abs. 1, §§ 151 und 151c Abs. 1a in der Fassung des Gesetzes LGBl. Nr. 17/2023 treten mit 1. Jänner 2023 in Kraft.
 (25) Das Inhaltsverzeichnis, § 11 Abs. 4, §§ 12 und 15 Abs. 6, § 29a Abs. 3a, § 44 Abs. 2, 3 und 6, § 47 Abs. 1, § 76 Abs. 4, § 113 Abs. 1 und 9, § 113a, 8a. Abschnitt samt Überschrift, § 126 Abs. 2a, § 127 Abs. 2a und 7 bis 9, § 133n Abs. 3 und § 160 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 35/2023 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfallen § 41 Abs. 5, § 76 Abs. 8, § 78 Abs. 3 und § 133e Abs. 5.
+(26) § 157p Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 73/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfällt § 157p Abs. 2a.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40018083","since":"2015-11-01"} -->
