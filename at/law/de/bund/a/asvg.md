@@ -3558,7 +3558,7 @@ für 2026: 26,87 €)
 (Anm.: Abs. 3 aufgehoben durch BGBl. Nr. 13/1962)
 
 ## § 162
-<!-- {"label":"§ 162","id":"NOR40262583","since":"2022-09-01","amended_by":"BGBl. I Nr. 64/2024"} -->
+<!-- {"label":"§ 162","id":"NOR40262585","since":"2023-11-01","amended_by":"BGBl. I Nr. 64/2024"} -->
 
 **Wochengeld.**
 § 162. (1) Weiblichen Versicherten gebührt für die letzten acht Wochen vor der voraussichtlichen Entbindung, für den Tag der Entbindung und für die ersten acht Wochen nach der Entbindung ein tägliches Wochengeld. Weibliche Versicherte nach Frühgeburten, Mehrlingsgeburten oder Kaiserschnittentbindungen erhalten das Wochengeld nach der Entbindung durch zwölf Wochen. Über die vorstehenden Fristen vor und nach der Entbindung hinaus gebührt das Wochengeld ferner für jenen Zeitraum, während dessen Dienstnehmerinnen und Bezieherinnen einer Leistung nach dem AlVG oder KBGG im Einzelfall bei Dienstnehmerinnen nach § 4 Abs. 2 auf Grund eines fachärztlichen, arbeitsinspektionsärztlichen oder amtsärztlichen, bei Dienstnehmerinnen nach § 4 Abs. 4 auf Grund eines fachärztlichen oder amtsärztlichen Zeugnisses nachgewiesen wird, dass das Leben oder die Gesundheit von Mutter oder Kind bei Fortdauer der Beschäftigung oder Aufnahme einer Beschäftigung gefährdet wäre. Dienstnehmerinnen nach § 4 Abs. 2 und 4 haben weiters für den Zeitraum eines Beschäftigungsverbotes für werdende Mütter nach § 13a Abs. 5 Tabakgesetz Anspruch auf Wochengeld.
@@ -3566,7 +3566,7 @@ für 2026: 26,87 €)
 (3) Das Wochengeld gebührt in der Höhe des auf den Kalendertag entfallenden Teiles des durchschnittlichen in den letzten 13 Wochen (bei Versicherten, deren Arbeitsverdienst nach Kalendermonaten bemessen oder abgerechnet wird, in den letzten drei Kalendermonaten) vor dem Eintritt des Versicherungsfalles der Mutterschaft gebührenden Arbeitsverdienstes, vermindert um die gesetzlichen Abzüge; die auf diesen Zeitraum entfallenden Sonderzahlungen sind nach Maßgabe des Abs. 4 zu berücksichtigen. Für Dienstnehmerinnen nach § 4 Abs. 4 ist das tägliche Nettoeinkommen unter Zugrundelegung des im ersten Satz genannten Arbeitsverdienstes nach § 21 Abs. 3 zweiter Satz AlVG zu berechnen. Wurde von Versicherten, deren Arbeitsverdienst nach Kalendermonaten bemessen oder abgerechnet wird, lediglich im Kalendermonat des Eintrittes des Versicherungsfalles der Mutterschaft ein Arbeitsverdienst erzielt, so gilt dieser für die Ermittlung des durchschnittlichen in den letzten drei Kalendermonaten gebührenden Arbeitsverdienstes als im letzten vollen Kalendermonat vor dem Eintritt des Versicherungsfalles erzielt. Fallen in den für die Ermittlung des durchschnittlichen Arbeitsverdienstes maßgebenden Zeitraum auch Zeiten des Bezuges einer Leistung nach dem KBGG oder nach dem Arbeitslosenversicherungsgesetz 1977, so gilt für diese Zeiten als Arbeitsverdienst jenes Wochengeld, das auf Grund des Abs. 3a Z 2 in Verbindung mit Abs. 5 Z 3 oder auf Grund des Arbeitslosenversicherungsgesetzes 1977 beim Eintritt des Versicherungsfalles der Mutterschaft während des Leistungsbezuges gebührt hätte. Bei Versicherten, deren Lehrverhältnis während des genannten Zeitraumes geendet hat, ist, wenn es für die Versicherte günstiger ist, für die Ermittlung der Höhe des Wochengeldes der Arbeitsverdienst im letzten Beitragszeitraum, vermindert um die gesetzlichen Abzüge, heranzuziehen. Fallen in den für die Ermittlung des durchschnittlichen Arbeitsverdienstes maßgebenden Zeitraum
 - a) Zeiten der im § 11 Abs. 3 bezeichneten Art,
 - b) Zeiten, während derer die Versicherte infolge Krankheit, eines mutterschutzrechtlichen Beschäftigungsverbotes oder Kurzarbeit nicht das volle Entgelt bezogen hat,
-- c) Zeiten, während deren die Versicherte nach den §§ 14a, 14b, 14c, oder 14d AVRAG oder einer gleichartigen Regelung zum Zwecke der Sterbebegleitung eines (einer) nahen Verwandten, der Begleitung eines schwersterkrankten Kindes oder der Pflege eines/einer nahen Angehörigen (Pflegekarenz) nicht das volle oder kein Arbeitsentgelt bezogen hat oder
+- c) Zeiten, während deren die versicherte Person nach §§ 14a bis 14e AVRAG oder einer gleichartigen Regelung nicht das volle oder kein Arbeitsentgelt bezogen hat oder
 - d) Zeiten, in denen Wiedereingliederungsgeld bezogen wurde,
 so bleiben diese Zeiten bei der Ermittlung des durchschnittlichen Arbeitsverdienstes außer Betracht. Liegen in dem maßgebenden Zeitraum nur Zeiten der in lit. a, b, c oder d bezeichneten Art vor, so verlängert sich der maßgebende Zeitraum um diese Zeiten; diese Zeiten bleiben bei der Berechnung des durchschnittlichen Arbeitsverdienstes außer Betracht. In den Fällen des § 122 Abs. 3 erster Satz sind, wenn dies für die Versicherte günstiger ist, für die Ermittlung der Höhe des Wochengeldes nicht die letzten 13 Wochen bzw. drei Kalendermonate vor dem Eintritt des Versicherungsfalles der Mutterschaft heranzuziehen, sondern die letzten 13 Wochen bzw. drei Kalendermonate vor dem Ende der Pflichtversicherung oder vor dem Ende des Dienstverhältnisses.
 (3a) Wochengeld in Höhe des Sonderwochengeldes gebührt, sofern dies für die versicherte Person günstiger ist, wenn
@@ -3589,7 +3589,9 @@ gemäß BGBl. II Nr. 348/2019 für 2020: 9,47 €
 gemäß BGBl. II Nr. 576/2020 für 2021: 9,61 €
 gemäß BGBl. II Nr. 590/2021 für 2022: 9,78 €
 gemäß BGBl. II Nr. 459/2022 für 2023: 10,35 €
-gemäß BGBl. II Nr. 407/2023 für 2024: 11,35 €)
+gemäß BGBl. II Nr. 407/2023 für 2024: 11,35 €
+gemäß BGBl. II Nr. 417/2024 für 2025: 11,87 €
+gemäß BGBl. II Nr. 263/2025 für 2026: 12,19 €)
 
 ## § 163
 <!-- {"label":"§ 163","id":"NOR40262586","since":"2022-09-01","amended_by":"BGBl. I Nr. 64/2024"} -->
