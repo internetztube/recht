@@ -6281,7 +6281,7 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 § 1154a. Der nach Stück oder Einzelleistungen entlohnte Dienstnehmer kann einen den geleisteten Diensten und seinen Auslagen entsprechenden Vorschuß vor Fälligkeit des Entgelts verlangen.
 
 ## § 1154b
-<!-- {"label":"§ 1154b","id":"NOR40216914","since":"2019-09-01","amended_by":"BGBl. I Nr. 74/2019"} -->
+<!-- {"label":"§ 1154b","id":"NOR40255840","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
 
 § 1154b. (1) Der Dienstnehmer behält seinen Anspruch auf das Entgelt, wenn er nach Antritt des Dienstes durch Krankheit oder Unglücksfall an der Dienstleistung verhindert ist, ohne dies vorsätzlich oder durch grobe Fahrlässigkeit verschuldet zu haben, bis zur Dauer von sechs Wochen. Der Anspruch auf das Entgelt erhöht sich auf die Dauer von acht Wochen, wenn das Dienstverhältnis fünf Jahre, von zehn Wochen, wenn es 15 Jahre und von zwölf Wochen, wenn es 25 Jahre ununterbrochen gedauert hat. Durch jeweils weitere vier Wochen behält der Dienstnehmer den Anspruch auf das halbe Entgelt.
 (2) Bei wiederholter Dienstverhinderung durch Krankheit (Unglücksfall) innerhalb eines Arbeitsjahres besteht ein Anspruch auf Fortzahlung des Entgelts nur insoweit, als die Dauer des Anspruchs gemäß Abs. 1 noch nicht erschöpft ist.
@@ -6289,6 +6289,7 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 (4) Kur- und Erholungsaufenthalte, Aufenthalte in Heil- und Pflegeanstalten, Rehabilitationszentren und Rekonvaleszentenheimen, die wegen eines Arbeitsunfalles oder einer Berufskrankheit von einem Träger der Sozialversicherung, dem Bundesministerium für soziale Sicherheit und Generationen gemäß § 12 Abs. 4 Opferfürsorgegesetz, einem Bundesamt für Soziales und Behindertenwesen oder einer Landesregierung auf Grund eines Behindertengesetzes auf deren Rechnung bewilligt oder angeordnet werden, sind einer Dienstverhinderung gemäß Abs. 3 gleichzuhalten.
 (5) Der Dienstnehmer behält ferner den Anspruch auf das Entgelt, wenn er durch andere wichtige, seine Person betreffende Gründe ohne sein Verschulden während einer verhältnismäßig kurzen Zeit an der Dienstleistung verhindert wird.
 (6) Ist der Dienstnehmer nach Antritt des Dienstverhältnisses wegen eines Einsatzes als freiwilliges Mitglied einer Katastrophenhilfsorganisation, eines Rettungsdienstes oder einer freiwilligen Feuerwehr bei einem Großschadensereignis nach § 3 Z 2 lit. b des Katastrophenfondsgesetzes, BGBl. Nr. 201/1996 oder als Mitglied eines Bergrettungsdienstes an der Dienstleistung verhindert, so hat er unbeschadet seiner Ansprüche nach Abs. 5 einen Anspruch auf Fortzahlung des Entgelts, wenn das Ausmaß und die Lage der Dienstfreistellung mit dem Dienstgeber vereinbart wird.
+(7) Der Ablauf von laufenden gesetzlichen, kollektivvertraglichen und vertraglichen Verjährungs- und Verfallsfristen betreffend Ansprüche aus dem Dienstverhältnis, die der Dienstnehmer zu Beginn einer Dienstverhinderung nach Abs. 5 wegen Krankheit oder Unfall eines nahen Angehörigen bereits erworben hat, bleibt bis zum Ablauf von zwei Wochen nach Ende dieser Dienstverhinderung gehemmt.
 
 ## § 1155
 <!-- {"label":"§ 1155","id":"NOR40221526","since":"2021-01-01","amended_by":"BGBl. I Nr. 16/2020"} -->

@@ -104,6 +104,12 @@ Die Bestimmungen dieses Gesetzes finden keine Anwendung auf Lehrlinge im Sinne d
 (2) Weibliche Angestellte dürfen wegen der durch ihre Schwangerschaft (§ 8, Absatz 5) oder ihre Niederkunft verursachten Dienstverhinderung nicht entlassen werden. Wird das Dienstverhältnis vom Dienstgeber innerhalb sechs Wochen vor oder innerhalb sechs Wochen nach der Niederkunft gekündigt, so endigt es in keinem Falle vor Ablauf von acht Wochen nach der Niederkunft.
 (3) Die Ansprüche des Angestellten auf Fortbezug des Entgeltes (§ 8) erlöschen mit der Beendigung des Dienstverhältnisses, wenn dieses infolge Ablaufes der Zeit, für die es eingegangen wurde, oder infolge einer früheren Kündigung aufgelöst wird. Das gleiche gilt, wenn der Angestellte aus einem anderen Grunde als wegen der durch Erkrankung oder Unglücksfall verursachten Dienstverhinderung entlassen wird.
 
+## Art. 1 § 9a
+<!-- {"label":"Art. 1 § 9a","id":"NOR40255839","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
+
+**Ablaufhemmung von Verjährungs- und Verfallsfristen bei Dienstverhinderung**
+§ 9a. Der Ablauf von laufenden gesetzlichen, kollektivvertraglichen und vertraglichen Verjährungs- und Verfallsfristen betreffend Ansprüche aus dem Dienstverhältnis, die der Angestellte zu Beginn einer Dienstverhinderung nach § 8 Abs. 3 wegen Krankheit oder Unfall eines nahen Angehörigen bereits erworben hat, bleibt bis zum Ablauf von zwei Wochen nach Ende dieser Dienstverhinderung gehemmt.
+
 ## Art. 1 § 10
 <!-- {"label":"Art. 1 § 10","id":"NOR12092379","since":"1921-07-01"} -->
 
