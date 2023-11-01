@@ -257,7 +257,7 @@ Der Wiedereingliederungsplan muss bei der Gestaltung der Wiedereingliederungstei
 (9) Die Regelungen über die Wiedereingliederungsteilzeit in Bundesgesetzen sind nach Ablauf von zwei Jahren nach Inkrafttreten dieses Bundesgesetzes zu evaluieren.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40237249","since":"2021-09-10","amended_by":"BGBl. I Nr. 174/2021"} -->
+<!-- {"label":"§ 14","id":"NOR40255842","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
 
 **Herabsetzung der Normalarbeitszeit**
 § 14. (1) Zwischen dem Arbeitgeber und dem Arbeitnehmer,
@@ -281,13 +281,13 @@ kann die Herabsetzung der Normalarbeitszeit vereinbart werden. In Betrieben, in 
 (Anm.: Abs. 8 aufgehoben durch BGBl. I Nr. 107/2013)
 
 ## § 14b
-<!-- {"label":"§ 14b","id":"NOR40190481","since":"2017-07-01","amended_by":"BGBl. I Nr. 30/2017"} -->
+<!-- {"label":"§ 14b","id":"NOR40255843","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
 
 **Begleitung von schwersterkrankten Kindern**
 § 14b. § 14a ist auch bei der Begleitung von im gemeinsamen Haushalt lebenden, schwersterkrankten Kindern (Wahl-, Pflegekindern oder leiblichen Kindern des anderen Ehegatten, des eingetragenen Partners oder Lebensgefährten) des Arbeitnehmers anzuwenden. Abweichend von § 14a Abs. 1 kann die Maßnahme zunächst für einen bestimmten, fünf Monate nicht übersteigenden Zeitraum verlangt werden; bei einer Verlängerung der Maßnahme darf die Gesamtdauer der Maßnahme neun Monate nicht überschreiten. Wurde die Maßnahme bereits voll ausgeschöpft, kann diese höchstens zweimal in der Dauer von jeweils höchstens neun Monaten verlangt werden, wenn die Maßnahme anlässlich einer weiteren medizinisch notwendigen Therapie für das schwersterkrankte Kind erfolgen soll.
 
 ## § 14c
-<!-- {"label":"§ 14c","id":"NOR40218354","since":"2020-01-01","amended_by":"BGBl. I Nr. 93/2019"} -->
+<!-- {"label":"§ 14c","id":"NOR40255844","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
 
 **Pflegekarenz**
 § 14c. (1) Arbeitnehmer/innen und Arbeitgeber/innen können, sofern das Arbeitsverhältnis ununterbrochen drei Monate gedauert hat, schriftlich eine Pflegekarenz gegen Entfall des Arbeitsentgeltes zum Zwecke der Pflege oder Betreuung eines/einer nahen Angehörigen im Sinne des § 14a, dem/der zum Zeitpunkt des Antritts der Pflegekarenz Pflegegeld ab der Stufe 3 nach § 5 des Bundespflegegeldgesetzes (BPGG), BGBl. Nr. 110/1993, gebührt, für die Dauer von mindestens einem Monat bis zu drei Monaten vereinbaren. Eine solche Vereinbarung darf grundsätzlich nur einmal pro zu betreuendem/betreuender nahen Angehörigen geschlossen werden. Im Fall einer wesentlichen Erhöhung des Pflegebedarfs zumindest um eine Pflegegeldstufe (§ 9 Abs. 4 BPGG) ist jedoch einmalig eine neuerliche Vereinbarung der Pflegekarenz zulässig. Die Vereinbarung der Pflegekarenz ist auch für die Pflege und Betreuung von demenziell erkrankten oder minderjährigen nahen Angehörigen zulässig, sofern diesen zum Zeitpunkt des Antritts der Pflegekarenz Pflegegeld ab der Stufe 1 zusteht. Hat der/die Arbeitnehmer/in eine Pflegekarenz bereits angetreten, ist die Vereinbarung einer Pflegeteilzeit für dieselbe zu betreuende Person unzulässig.
@@ -302,7 +302,7 @@ des/der nahen Angehörigen verlangen. Die Rückkehr darf frühestens zwei Wochen
 (5) Im Übrigen ist § 11 Abs. 2, 3 und 4 sinngemäß anzuwenden.
 
 ## § 14d
-<!-- {"label":"§ 14d","id":"NOR40218355","since":"2020-01-01","amended_by":"BGBl. I Nr. 93/2019"} -->
+<!-- {"label":"§ 14d","id":"NOR40255845","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
 
 **Pflegeteilzeit**
 § 14d. (1) Bei Vorliegen der Voraussetzungen nach § 14c Abs. 1 können Arbeitnehmer/innen und Arbeitgeber/innen, schriftlich eine Herabsetzung der wöchentlichen Normalarbeitszeit des/der Arbeitnehmers/Arbeitnehmerin für die Dauer von mindestens einem Monat bis zu drei Monaten vereinbaren. Die in der Pflegeteilzeit vereinbarte wöchentliche Normalarbeitszeit darf zehn Stunden nicht unterschreiten. Eine solche Vereinbarung darf grundsätzlich nur einmal pro zu betreuendem/betreuender nahen Angehörigen geschlossen werden. Im Fall einer wesentlichen Erhöhung des Pflegebedarfs zumindest um eine Pflegegeldstufe (§ 9 Abs. 4 BPGG) ist jedoch einmalig eine neuerliche Vereinbarung der Pflegeteilzeit zulässig. Hat der/die Arbeitnehmer/in eine Pflegeteilzeit bereits angetreten, ist die Vereinbarung einer Pflegekarenz für dieselbe zu betreuende Person unzulässig.
@@ -316,8 +316,16 @@ des/der nahen Angehörigen verlangen. Die Rückkehr darf frühestens zwei Wochen
 (4a) Unbeschadet der Bestimmungen des Abs. 1 hat der/die Arbeitnehmer/in einen Anspruch auf Pflegeteilzeit von bis zu zwei Wochen, wenn er/sie zum Zeitpunkt des Antritts der Pflegekarenz in einem Betrieb (§ 34 Arbeitsverfassungsgesetz – ArbVG, BGBl. Nr. 22/1974) mit mehr als fünf Arbeitnehmer/innen beschäftigt ist. Für die Ermittlung der Arbeitnehmer/innenzahl ist § 15h Abs. 3 MSchG sinngemäß anzuwenden. Sobald dem/der Arbeitnehmer/in der Zeitpunkt des Beginns der beabsichtigten Pflegeteilzeit bekannt ist, hat er/sie dies dem/der Arbeitgeber/in mitzuteilen. Auf Verlangen sind dem/der Arbeitgeber/in binnen einer Woche die Pflegebedürftigkeit der zu pflegenden Person nach Abs. 1 zu bescheinigen und das Angehörigenverhältnis glaubhaft zu machen. Kommt während dieser Pflegeteilzeit keine Vereinbarung zwischen dem/der Arbeitnehmer/in und dem/der Arbeitgeber/in über eine Pflegeteilzeit nach Abs. 1 zustande, so hat der/die Arbeitnehmer/in Anspruch auf Pflegeteilzeit für bis zu weitere zwei Wochen. Die auf Grund des Rechtsanspruchs verbrachten Zeiten der Pflegeteilzeit sind auf die gesetzlich mögliche Dauer der vereinbarten Pflegeteilzeit anzurechnen. Im Übrigen sind die Bestimmungen der Abs. 1 bis 4 sinngemäß anzuwenden.
 (5) Im Übrigen sind die §§ 11 Abs. 3 und Abs. 4 sowie 14c Abs. 4 sinngemäß anzuwenden.
 
+## § 14e
+<!-- {"label":"§ 14e","id":"NOR40254012","since":"2023-11-01","amended_by":"BGBl. I Nr. 85/2023"} -->
+
+**Begleitung von Kindern bei Rehabilitationsaufenthalt**
+§ 14e. (1) Arbeitnehmer/innen, deren Kind, Wahl oder Pflegekind oder leibliches Kind des anderen Ehegatten oder eingetragenen Partners oder Lebensgefährten, welches das 14. Lebensjahr noch nicht vollendet hat und dem vom zuständigen Träger der Sozialversicherung ein stationärer Aufenthalt im Rahmen einer Rehabilitationseinrichtung bewilligt wurde, haben für höchstens vier Wochen pro Kalenderjahr zum Zweck der notwendigen Begleitung des Kindes Anspruch auf Freistellung von der Arbeitsleistung gegen Entfall des Entgelts.
+(2) Eine gleichzeitige Inanspruchnahme der Freistellung durch beide Elternteile ist nicht zulässig, es sei denn, dass die Teilnahme beider Elternteile therapeutisch notwendig ist. Im Fall der gleichzeitigen Inanspruchnahme der Freistellung darf deren Dauer insgesamt höchstens vier Wochen betragen. Die Freistellung kann zwischen den Betreuungspersonen geteilt werden, wobei ein Teil mindestens eine Woche zu betragen hat. Die Inanspruchnahme einer Freistellung nach § 8 Abs. 3 AngG, § 1154b Abs. 5 ABGB und § 16 UrlG im Zusammenhang mit einer Freistellung nach Abs. 1 ist für diesen Anlassfall nicht zulässig.
+(3) Arbeitnehmer/innen, die eine Freistellung gemäß Abs. 1 in Anspruch nehmen wollen, haben die Bewilligung der Rehabilitation durch den Träger der Sozialversicherung spätestens eine Woche nach deren Zugang der/dem Arbeitgeber/in unter Bekanntgabe des Beginns und der Dauer der Rehabilitation vorzulegen.
+
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40190482","since":"2017-07-01","amended_by":"BGBl. I Nr. 30/2017"} -->
+<!-- {"label":"§ 15","id":"NOR40255846","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
 
 **Kündigung**
 § 15. (1) Eine Kündigung, die wegen der Ablehnung einer Vereinbarung nach § 13a oder wegen einer beabsichtigten oder tatsächlich in Anspruch genommenen Maßnahme nach den §§ 11 bis 14, 14c und 14d ausgesprochen wird, kann bei Gericht angefochten werden. § 105 Abs. 5 ArbVG gilt sinngemäß.
@@ -331,10 +339,10 @@ begründet ist.
 (6) In Rechtsstreitigkeiten nach Abs. 3 steht keiner Partei ein Kostenersatzanspruch an die andere Partei zu.
 
 ## § 15a
-<!-- {"label":"§ 15a","id":"NOR40031563","since":"2002-07-01","amended_by":"BGBl. I Nr. 89/2002"} -->
+<!-- {"label":"§ 15a","id":"NOR40254008","since":"2023-11-01","amended_by":"BGBl. I Nr. 85/2023"} -->
 
-**Kündigungs- und Entlassungsschutz bei Sterbebegleitung und der Begleitung schwersterkrankter Kinder**
-§ 15a. Der Arbeitnehmer kann ab Bekanntgabe einer in § 14a Abs. 1 vorgesehenen Maßnahme und bis zum Ablauf von vier Wochen nach deren Ende rechtswirksam weder gekündigt noch entlassen werden. Abweichend vom ersten Satz kann eine Kündigung oder Entlassung rechtswirksam ausgesprochen werden, wenn vorher die Zustimmung des zuständigen Arbeits- und Sozialgerichts eingeholt wurde. Das Gericht hat über eine Kündigung unter Berücksichtigung der betrieblichen Erfordernisse und der Interessen des Arbeitnehmers zu entscheiden. Dasselbe gilt bei der Begleitung von schwersterkrankten Kindern.
+**Kündigungs- und Entlassungsschutz**
+§ 15a. Der Arbeitnehmer kann ab Bekanntgabe einer in § 14a Abs. 1 oder 14e vorgesehenen Maßnahme und bis zum Ablauf von vier Wochen nach deren Ende rechtswirksam weder gekündigt noch entlassen werden. Abweichend vom ersten Satz kann eine Kündigung oder Entlassung rechtswirksam ausgesprochen werden, wenn vorher die Zustimmung des zuständigen Arbeits- und Sozialgerichts eingeholt wurde. Das Gericht hat über eine Kündigung unter Berücksichtigung der betrieblichen Erfordernisse und der Interessen des Arbeitnehmers zu entscheiden. Dasselbe gilt bei der Begleitung von schwersterkrankten Kindern.
 
 ## § 15b
 <!-- {"label":"§ 15b","id":"NOR40177166","since":"2016-01-01","amended_by":"BGBl. I Nr. 152/2015"} -->
