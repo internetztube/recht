@@ -182,7 +182,7 @@ In die Zulassungsakten sind jedenfalls folgende Unterlagen aufzunehmen:
 (4) Die Formblätter gemäß Abs. 1 und 3 sind auch bei den den Behörden vorbehaltenen Verfahren zu verwenden.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40255765","since":"2023-09-25","amended_by":"BGBl. II Nr. 282/2023"} -->
+<!-- {"label":"§ 13","id":"NOR40255767","since":"2023-11-06","amended_by":"BGBl. II Nr. 282/2023"} -->
 
 **Zulassungsbescheinigung**
 § 13. (1) Die von den Zulassungsstellen ausgestellte Zulassungsbescheinigung entspricht funktionell dem bisherigen Zulassungsschein. Die Zulassungsbescheinigung hat nach Form und Inhalt dem Muster der Anlage 6 zu entsprechen; ihre Farbe ist gelb, wobei auf der Außenseite jeweils der untere Bereich bei Teil I rot und bei Teil II blau gefärbt ist; ihre Gesamtabmessungen haben zu betragen:
@@ -248,11 +248,11 @@ Im Falle der Beantragung einer Zulassungsbescheinigung Teil I im Chipkartenforma
 /Dokumente/Bundesnormen/NOR12159187/image001.png
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40221231","since":"2020-03-30","amended_by":"BGBl. II Nr. 77/2020"} -->
+<!-- {"label":"Anl. 3","id":"NOR40255768","since":"2023-11-06","amended_by":"BGBl. II Nr. 282/2023"} -->
 
 **Anlage 3 (§ 12 Abs. 1)**
 **Antrag auf Zulassung/Bewilligung**
-(Anm.: Anlage 3 als PDF dokumentiert)
+(Anm.: Anlage 3 und die Änderungen, BGBl. II Nr. 282/2023, als PDF dokumentiert)
 
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"NOR40221232","since":"2021-01-01","amended_by":"BGBl. II Nr. 77/2020"} -->
@@ -294,18 +294,18 @@ Im Falle der Beantragung einer Zulassungsbescheinigung Teil I im Chipkartenforma
 | 81 | zur Verwendung für Staatsfunktionäre bestimmt |
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40221233","since":"2020-03-03","amended_by":"BGBl. II Nr. 77/2020"} -->
+<!-- {"label":"Anl. 5","id":"NOR40255769","since":"2023-11-06","amended_by":"BGBl. II Nr. 282/2023"} -->
 
 **Anlage 5 (§ 12 Abs. 3)**
 **Antrag auf Abmeldung/Hinterlegung**
-(Anm.: Anlage 5 als PDF dokumentiert)
+(Anm.: Anlage 5 und die Änderung, BGBl. II Nr. 282/2023, als PDF dokumentiert)
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40221234","since":"2020-03-30","amended_by":"BGBl. II Nr. 77/2020"} -->
+<!-- {"label":"Anl. 6","id":"NOR40255770","since":"2023-11-06","amended_by":"BGBl. II Nr. 282/2023"} -->
 
 **Anlage 6 (§ 13)**
 **Zulassungsbescheinigung**
-(Anm.: Anlage 6 als PDF dokumentiert)
+(Anm.: Anlage 6 und die Änderungen, BGBl. II Nr. 282/2023, als PDF dokumentiert)
 
 ## Anl. 7
 <!-- {"label":"Anl. 7","id":"NOR40255771","since":"2023-09-25","amended_by":"BGBl. II Nr. 282/2023"} -->
@@ -316,7 +316,7 @@ Im Falle der Beantragung einer Zulassungsbescheinigung Teil I im Chipkartenforma
 /Dokumente/Bundesnormen/NOR40255771/hauptdokument.img2is.png
 
 ## Anl. 7a
-<!-- {"label":"Anl. 7a","id":"NOR40221235","since":"2020-03-30","amended_by":"BGBl. II Nr. 77/2020"} -->
+<!-- {"label":"Anl. 7a","id":"NOR40255772","since":"2023-11-06","amended_by":"BGBl. II Nr. 282/2023"} -->
 
 **Anlage 7a (§ 13 Abs. 1a)**
 **Felddefinitionen für die Zulassungsbescheinigung Teil I im Chipkartenformat**
