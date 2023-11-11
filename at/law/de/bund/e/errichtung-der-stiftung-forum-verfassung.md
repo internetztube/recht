@@ -13,9 +13,8 @@ language_status: "official"
 # Errichtung der Stiftung Forum Verfassung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40252961","since":"2023-07-01"} -->
+<!-- {"label":"§ 1","id":"NOR40256610","since":"2023-11-11","amended_by":"BGBl. I Nr. 128/2023"} -->
 
-**Bundesgesetz über die „Stiftung Forum Verfassung“**
 **Errichtung der Stiftung**
 § 1. (1) Zur Vermittlung von Wissen und zur Bewusstseinsbildung in Angelegenheiten der österreichischen Bundesverfassung und der Verfassungsgerichtsbarkeit wird eine Stiftung mit dem Namen „Stiftung Forum Verfassung“ (im Folgenden: Stiftung) mit Sitz in Wien errichtet.
 (2) Die Stiftung hat eigene Rechtspersönlichkeit und ist berechtigt, alle Geschäfte zu schließen und alle Maßnahmen zu setzen, die der Erfüllung des Stiftungszwecks dienen.
@@ -97,7 +96,7 @@ ausgeschüttet werden.
 (2) Mit Ausnahme der Tätigkeit des Stiftungsprüfers bzw. der Stiftungsprüferin üben die Mitglieder der Organe ihre Funktion ehrenamtlich aus. Reisekosten sind unter sinngemäßer Anwendung der Reisegebührenvorschrift 1955, BGBl. Nr. 133/1955, zu ersetzen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40252968","since":"2023-07-01"} -->
+<!-- {"label":"§ 8","id":"NOR40256611","since":"2023-11-11","amended_by":"BGBl. I Nr. 128/2023"} -->
 
 **Stiftungsvorstand**
 § 8. (1) Der Stiftungsvorstand besteht aus fünf Personen. Drei Mitglieder des Stiftungsvorstandes sind Mitglieder des Verfassungsgerichtshofes. Diese werden auf Vorschlag von zwei Drittel aller Mitglieder des Verfassungsgerichtshofes und nach Anhörung des Kuratoriums von dem für Verfassungsangelegenheiten zuständigen Bundesminister bzw. von der für Verfassungsangelegenheiten zuständigen Bundesministerin bestellt. Zwei Mitglieder des Stiftungsvorstandes sind Mitglieder der öffentlichen österreichischen Universitäten, die auf Vorschlag der uniko – Österreichische Universitätenkonferenz – und nach Anhörung des Kuratoriums von dem für Verfassungsangelegenheiten zuständigen Bundesminister bzw. von der für Verfassungsangelegenheiten zuständigen Bundesministerin bestellt werden.
@@ -111,7 +110,7 @@ ausgeschüttet werden.
 - 1. die dauernde Unfähigkeit zur ordnungsgemäßen Ausübung der Funktion;
 - 2. eine grobe Pflichtverletzung.
 (5) Der Stiftungsvorstand verwaltet und vertritt die Stiftung und sorgt für die Erfüllung des Stiftungszwecks. Ihm obliegt die Auswahl der Projekte zur Erreichung des Stiftungszwecks gemäß § 3.
-(6) Der Stiftungsvorstand beschließt mit der Mehrheit seiner Mitglieder.
+(6) Der Stiftungsvorstand ist bei Anwesenheit von mindestens drei Mitgliedern beschlussfähig. Der Stiftungsvorstand fasst seine Beschlüsse mit einfacher Mehrheit. Bei Stimmengleichheit entscheidet die Stimme des bzw. der Vorsitzführenden. Die Sitzungen des Stiftungsvorstandes können als Telefon- oder Videokonferenz (auch in hybrider Form) stattfinden. Mitglieder, die durch Telefon- oder Videokonferenz zugeschaltet sind, gelten als anwesend. Eine Beschlussfassung auf schriftlichem oder elektronischem Weg im Umlaufverfahren ist zulässig. Näheres bestimmt die Geschäftsordnung des Stiftungsvorstandes (Abs. 10).
 (7) Die Mitglieder des Stiftungsvorstands haben ihre Aufgaben mit der Sorgfalt ordentlicher Unternehmerinnen und Unternehmer sparsam, wirtschaftlich und zweckmäßig zu erfüllen.
 (8) Jedes Mitglied des Stiftungsvorstands ist nur gemeinsam mit einem anderen Mitglied des Stiftungsvorstands vertretungsbefugt. Zur passiven Vertretung der Stiftung ist jedes Mitglied des Stiftungsvorstands allein befugt.
 (9) Die Einladung zu den Sitzungen des Stiftungsvorstandes sind von dem bzw. der Vorsitzenden schriftlich postalisch oder elektronisch spätestens drei Wochen vor dem Sitzungstermin, Unterlagen für Beschlüsse spätestens eine Woche vor dem Sitzungstermin zu übermitteln. Zur ersten Sitzung des Stiftungsvorstandes lädt das an Jahren älteste Mitglied des Stiftungsvorstandes ein. Er bzw. sie leitet die Sitzung bis zur Wahl des Vorsitzenden bzw. der Vorsitzenden des Stiftungsvorstandes.
@@ -122,7 +121,7 @@ ausgeschüttet werden.
 (14) Jedes Mitglied des Kuratoriums kann in einer Sitzung des Kuratoriums dem Stiftungsvorstand begründete Vorschläge betreffend Maßnahmen zur Erreichung des Stiftungszwecks schriftlich unterbreiten. Der Stiftungsvorstand hat zu so einem Vorschlag begründet binnen Monatsfrist Stellung zu nehmen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40252969","since":"2023-07-01"} -->
+<!-- {"label":"§ 9","id":"NOR40256612","since":"2023-11-11","amended_by":"BGBl. I Nr. 128/2023"} -->
 
 **Kuratorium**
 § 9. (1) Dem Kuratorium gehören an:
@@ -139,11 +138,13 @@ ausgeschüttet werden.
 - 11. ein leitender Bediensteter bzw. eine leitende Bedienstete des Amtes der Landesregierung jenes Bundeslandes, das im Bundesrat den Vorsitz führt, der bzw. die sich vertreten lassen kann;
 - 12. ein Mitglied, das von der Wirtschaftskammer Österreich entsendet wird, und ein Mitglied, das von der Bundeskammer für Arbeiter und Angestellte entsendet wird.
 (2) Die Mitgliedschaft im Kuratorium gemäß Abs. 1 Z 1 bis 7 endet mit Ausscheiden aus dem Amt oder Beendigung der Tätigkeit. Die Mitgliedschaft im Kuratorium gemäß Abs. 1 Z 8 bis 12 ist – sofern sie nicht vorher widerrufen wird – auf fünf Jahre befristet, wobei eine einmalige Wiederbestellung zulässig ist.
-(3) Mitglieder des Stiftungsvorstandes können dem Kuratorium nicht angehören. Sie sind zu den Sitzungen des Kuratoriums zu laden und haben an diesen teilzunehmen.
+(3) Mitglieder des Stiftungsvorstandes können dem Kuratorium nicht angehören. Sie sind zu den Sitzungen des Kuratoriums zu laden und können an diesen teilnehmen. Näheres bestimmt die Geschäftsordnung des Kuratoriums (Abs. 6).
 (4) Das Kuratorium wählt aus seiner Mitte einen Vorsitzenden bzw. eine Vorsitzende und zwei Stellvertreter bzw. Stellvertreterinnen, wobei eine ausgeglichene Repräsentanz der Geschlechter sicherzustellen ist.
 (5) Die Einladung zu den Sitzungen des Kuratoriums sind von dem bzw. der Vorsitzenden schriftlich postalisch oder elektronisch spätestens drei Wochen vor dem Sitzungstermin, Unterlagen für Beschlüsse spätestens eine Woche vor dem Sitzungstermin zu übermitteln. Zur ersten Sitzung des Kuratoriums lädt das an Jahren älteste Mitglied des Kuratoriums ein. Er bzw. sie leitet die Sitzung bis zur Wahl des Vorsitzenden bzw. der Vorsitzenden des Kuratoriums.
 (6) Das Kuratorium gibt sich durch Beschluss eine Geschäftsordnung.
-(7) Abgesehen von den Aufgaben gemäß § 4 sowie § 8 Abs. 1, 4, 12 und 13 berät das Kuratorium den Stiftungsvorstand bei der Verfolgung der Stiftungszwecke gemäß § 3. Es fasst seine Beschlüsse mit Zweidrittelmehrheit.
+(7) Abgesehen von den Aufgaben gemäß § 4 sowie § 8 Abs. 1, 4, 12 und 13 berät das Kuratorium den Stiftungsvorstand bei der Verfolgung der Stiftungszwecke gemäß § 3.
+(8) Das Kuratorium ist beschlussfähig, wenn mehr als Zweidrittel der Mitglieder anwesend ist. Das Kuratorium fasst seine Beschlüsse mit Zweidrittelmehrheit der anwesenden Mitglieder. Die Sitzungen des Kuratoriums können als Telefon- oder Videokonferenz (auch in hybrider Form) stattfinden. Mitglieder, die durch Telefon- oder Videokonferenz zugeschaltet sind, gelten als anwesend. Ein Mitglied des Kuratoriums kann im Verhinderungsfall sein Stimmrecht einem anderen Mitglied übertragen; das Stimmrecht kann nur einem Mitglied des Kuratoriums übertragen werden, dem nicht bereits ein Stimmrecht übertragen worden ist. Die Übertragung ist rechtzeitig vor einer Sitzung durch das verhinderte Mitglied schriftlich dem bzw. der Vorsitzenden zur Kenntnis zu bringen. Ein auf diese Art vertretenes Stimmrecht ist nicht in das Anwesenheitsquorum einzurechnen. Näheres bestimmt die Geschäftsordnung des Kuratoriums (Abs. 6).
+(9) Eine Beschlussfassung auf schriftlichem oder elektronischem Weg im Umlaufverfahren ist zulässig. Umlaufbeschlüsse können ausschließlich mit Dreiviertel aller stimmberechtigten Mitglieder des Kuratoriums gefasst werden. Sie sind von dem bzw. der Vorsitzenden schriftlich festzuhalten; über das Ergebnis der Beschlussfassung hat der bzw. die Vorsitzende Bericht in der nächstfolgenden Sitzung des Kuratoriums zu erstatten. Näheres bestimmt die Geschäftsordnung des Kuratoriums (Abs. 6).
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40252970","since":"2023-07-01"} -->
@@ -178,10 +179,11 @@ ausgeschüttet werden.
 § 14. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40252975","since":"2023-07-01"} -->
+<!-- {"label":"§ 15","id":"NOR40256613","since":"2023-11-11","amended_by":"BGBl. I Nr. 128/2023"} -->
 
 **Inkrafttreten**
-§ 15. Die Bestimmungen dieses Bundesgesetzes treten mit 1. Juli 2023 in Kraft. Für das Jahr 2023 reduziert sich der in § 5 Abs. 1 genannte jährliche Betrag um die Hälfte.
+§ 15. (1) Die Bestimmungen dieses Bundesgesetzes treten mit 1. Juli 2023 in Kraft. Für das Jahr 2023 reduziert sich der in § 5 Abs. 1 genannte jährliche Betrag um die Hälfte.
+(2) Der Titel, § 8 Abs. 6 und § 9 Abs. 3 sowie Abs. 7 bis 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2023 treten mit dem auf die Kundmachung folgenden Tag in Kraft. Gleichzeitig tritt die Überschrift vor der Paragraphenüberschrift zu § 1 außer Kraft.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40252976","since":"2023-07-01"} -->
