@@ -13,11 +13,11 @@ language_status: "official"
 # Burgenländische SeniorInnentageszentrenverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40023042","since":"2020-11-11"} -->
+<!-- {"label":"§ 1","id":"LBG40025956","since":"2023-11-16","amended_by":"LGBl. Nr. 79/2023"} -->
 
 **§ 1**
 **Anwendungsbereich**
-Die Bestimmungen dieser Verordnung gelten für SeniorInnentageszentren.
+Die Bestimmungen dieser Verordnung gelten für SeniorInnentageszentren für die am 13. März 2023 eine rechtskräftige bescheidmäßige Betriebsbewilligung der Burgenländischen Landesregierung vorlag und für solche, deren Bewilligungsverfahren im Zeitpunkt des Inkrafttretens des Burgenländischen Sozialeinrichtungsgesetz 2023 - Bgld. SEG 2023, LGBl. Nr. 26/2023, anhängig waren.
 
 ## § 2
 <!-- {"label":"§ 2","id":"LBG40023043","since":"2020-11-11"} -->
@@ -53,11 +53,11 @@ Mit Rücksicht auf die Wirtschaftlichkeit des aus fachlichen Gesichtspunkten erf
 (5) Die von den Tagesgästen regelmäßig benutzten Räume haben eine - dem jeweiligen Stand der Technik - entsprechende Sicherheitsbeleuchtung, Notrufanlage sowie eine Anlage für Telefonie, TV und Internet aufzuweisen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40023046","since":"2020-11-11"} -->
+<!-- {"label":"§ 5","id":"LBG40025957","since":"2023-11-16","amended_by":"LGBl. Nr. 79/2023"} -->
 
 **§ 5**
 **Personal**
-(1) Die fachliche Leitung muss durch Personal des gehobenen Dienstes für Gesundheits- und Krankenpflege erfolgen und während der Öffnungszeiten durchgehend erreichbar sein. Diese hat die in § 26 Abs. 2 Gesundheits- und Krankenpflegegesetz - GuKG, BGBl. I Nr. 108/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 23/2020, normierten Aufgaben wahrzunehmen.
+(1) Die fachliche Leitung muss durch Personal des gehobenen Dienstes für Gesundheits- und Krankenpflege, welches über eine Spezialisierung gemäß § 17 Abs. 1 Z 2 Gesundheits- und Krankenpflegegesetz - GuKG, BGBl. I Nr. 108/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2023, verfügt, erfolgen und während der Öffnungszeiten durchgehend erreichbar sein. Diese hat die in § 26 Abs. 2 GuKG normierten Aufgaben wahrzunehmen
 (2) Das eingesetzte Personal hat über Kenntnisse und Fähigkeiten in den Bereichen Gedächtnis-, Kontinenz-, Wahrnehmungs-, Kommunikations-, Selbstsicherheits-, Selbstständigkeits- und Bewegungstraining zu verfügen und eine besondere Eignung für die Arbeit mit Gruppen zu besitzen.
 (3) Die tägliche Anwesenheit von Personal des gehobenen Dienstes für Gesundheits- und Krankenpflege im Ausmaß von mindestens drei Stunden ist zu gewährleisten.
 (4) Die Anwesenheit von mindestens zwei Betreuungspersonen pro Gruppe, wovon eine Betreuungsperson zumindest eine Pflegeassistenzausbildung nachweisen muss, ist während der Betreuungszeiten durchgehend erforderlich.
@@ -89,12 +89,12 @@ verschiedene Bastelarbeiten, Fingergymnastik, Sitztänze, Bewegungs- und Gymnast
 Eine kontinuierliche Kommunikation zwischen Angehörigen der Tagesgäste und dem Betreuungspersonal ist sicherzustellen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40023048","since":"2020-11-11"} -->
+<!-- {"label":"§ 7","id":"LBG40025958","since":"2023-11-16","amended_by":"LGBl. Nr. 79/2023"} -->
 
 **§ 7**
 **Dokumentation und Evaluation**
 (1) Über jeden Tagesgast ist durch die fachliche Leitung ein Pflege- und Betreuungsplan zu erstellen. Im Sinne einer sachgerechten Pflege und Betreuung sind die für die Einrichtung definierten Hygienerichtlinien im Pflege- und Betreuungsplan zu berücksichtigen. Zusätzlich ist ein Hygienehandbuch von der fachlichen Leitung zu führen.
-(2) Der Pflege- und Betreuungsplan ist vierteljährlich von der fachlichen Leitung zu evaluieren und gegebenenfalls an die aktuelle Pflege- und Betreuungssituation anzupassen.
+(2) Der Pflege- und Betreuungsplan ist von der fachlichen Leitung oder deren Vertretung interdisziplinär zu dokumentieren und vierteljährlich zu evaluieren und gegebenenfalls an die aktuelle Pflege- und Betreuungssituation anzupassen.
 (3) Die Dokumentation hat in Anlehnung an etablierte Dokumentationssysteme der Langzeitpflegeeinrichtungen zu erfolgen.
 
 ## § 8
@@ -112,11 +112,13 @@ Ein Speiseplan ist in allgemein zugänglichen Bereichen an gut sichtbarer Stelle
 Abweichungen von den vorangeführten Bestimmungen in §§ 4 und 5 können seitens der Behörde auf Basis entsprechend begründeter Sachverständigengutachten - allenfalls unter Setzung ergänzender Auflagenpunkte - bewilligt werden, wobei gesetzlich geregelte Schutzziele zu beachten sind.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40023051","since":"2020-11-11"} -->
+<!-- {"label":"§ 10","id":"LBG40025959","since":"2023-11-16","amended_by":"LGBl. Nr. 79/2023"} -->
 
 **§ 10**
 **Inkrafttreten, Übergangsbestimmungen**
 (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft.
-(2) Die Bestimmungen des § 4 Abs. 2 dieser Verordnung gelten nur für Neuerrichtungen von SeniorInnentageszentren sowie für Zu- und Umbauten bestehender SeniorInnentageszentren ab Inkrafttreten dieser Verordnung.
+(2) Die Bestimmungen des § 4 Abs. 2 der Verordnung in der Fassung LGBl. Nr. 72/2020 gelten nur für Neuerrichtungen von SeniorInnentageszentren sowie für Zu- und Umbauten bestehender SeniorInnentageszentren ab Inkrafttreten dieser Verordnung.
 (3) Die im Zeitpunkt des Inkrafttretens dieser Verordnung bestehenden SeniorInnentageszentren können auf Grund der bis dahin erteilten rechtskräftigen Betriebsbewilligungen weitergeführt werden.
-(4) Die im § 5 Abs. 1 und 2 geforderten personellen Voraussetzungen müssen in SeniorInnentageszentren, für die im Zeitpunkt des Inkrafttretens dieser Verordnung eine rechtskräftige Betriebsbewilligung besteht, ab 1. Jänner 2021 gegeben sein.
+(4) Die im § 5 Abs. 1 und 2 geforderten personellen Voraussetzungen müssen in SeniorInnentageszentren, für die im Zeitpunkt des Inkrafttretens der Verordnung in der Fassung LGBl. Nr. 72/2020 eine rechtskräftige Betriebsbewilligung besteht, ab 1. Jänner 2021 gegeben sein.
+(5) Die im § 5 Abs. 1 und Abs. 2 in der Fassung der Verordnung LGBl. Nr. 79/2023 normierten Anforderungen müssen ab dem 1. Jänner 2025 erfüllt sein.
+(6) §§ 1, 5 Abs. 1, § 7 Abs. 2 sowie § 10 Abs. 2, 4 und 5 in der Fassung der Verordnung LGBl. Nr. 79/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
