@@ -240,10 +240,10 @@ Zuständig für die Annahme der Anmeldung und für die Untersagung ist der Schul
 (3) Schüler, die zur Teilnahme an der schulbezogenen Veranstaltung angemeldet sind und deren Teilnahme nicht untersagt worden ist, sind zur Teilnahme verpflichtet, sofern kein Grund für das Fernbleiben im Sinne der Vorschriften über das Fernbleiben von der Schule (§ 45) gegeben ist. Sofern die Anmeldung für eine Reihe von Veranstaltungen erfolgt ist, darf sich der Schüler frühestens nach der ersten Veranstaltung, spätestens jedoch vier Wochen vor einer weiteren abmelden.
 
 ## § 13b
-<!-- {"label":"§ 13b","id":"NOR40185122","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
+<!-- {"label":"§ 13b","id":"NOR40256597","since":"2023-11-16","amended_by":"BGBl. I Nr. 140/2023"} -->
 
 **Individuelle Berufs(bildungs)orientierung**
-§ 13b. (1) Schülern ab der 8. Schulstufe allgemein bildender sowie berufsbildender mittlerer und höherer Schulen kann auf ihr Ansuchen die Erlaubnis erteilt werden, zum Zweck der individuellen Berufs(bildungs)orientierung an bis zu fünf Tagen pro Unterrichtsjahr dem Unterricht fern zu bleiben. Die Erlaubnis zum Fernbleiben ist vom Klassenvorstand nach einer Interessenabwägung von schulischem Fortkommen und beruflicher bzw. berufsbildender Orientierung zu erteilen.
+§ 13b. (1) Schülern allgemein bildender sowie berufsbildender mittlerer und höherer Schulen, die sich zumindest im achten Jahr der allgemeinen Schulpflicht befinden, kann auf ihr Ansuchen die Erlaubnis erteilt werden, zum Zweck der individuellen Berufs(bildungs)orientierung an bis zu fünf Tagen pro Unterrichtsjahr dem Unterricht fern zu bleiben. Die Erlaubnis zum Fernbleiben ist vom Klassenvorstand nach einer Interessenabwägung von schulischem Fortkommen und beruflicher bzw. berufsbildender Orientierung zu erteilen.
 (2) Die individuelle Berufs(bildungs)orientierung hat auf dem lehrplanmäßigen Unterricht aufzubauen. Sie hat der lebens- und berufsnahen Information über die Berufswelt, der Information über schulische und außerschulische Angebote der Berufsbildung sowie der Förderung der Berufswahlreife zu dienen und soll darüber hinaus konkrete sozial- und wirtschaftskundliche Einblicke in die Arbeitswelt ermöglichen.
 (3) Sofern die Durchführung der individuellen Berufs(bildungs) orientierung in einem Betrieb erfolgt, ist eine Eingliederung in den Arbeitsprozess nicht zulässig. Der Schüler ist auf relevante Rechtsvorschriften, wie zB jugendschutzrechtliche Bestimmungen, Bestimmungen des Arbeitnehmerschutzes und arbeitshygienische Vorschriften, hinzuweisen.
 (4) Während der individuellen Berufs(bildungs)orientierung sind die Schüler in einem ihrem Alter, ihrer geistigen und körperlichen Reife sowie den sonstigen Umständen entsprechenden Ausmaß zu beaufsichtigen. Die Festlegung geeigneter Aufsichtspersonen hat unter Anwendung des § 44a auf Vorschlag der Erziehungsberechtigten bzw. derjenigen Einrichtung zu erfolgen, die der Schüler zum Zweck der individuellen Berufs(bildungs)orientierung zu besuchen beabsichtigt.
@@ -1719,7 +1719,7 @@ Protokolle und Aufzeichnungen sind unter Beachtung der Zugriffsbeschränkungen u
 (BGBl. Nr. 231/1977, Art. I Z 33)
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40252107","since":"2023-04-21","amended_by":"BGBl. I Nr. 37/2023"} -->
+<!-- {"label":"§ 82","id":"NOR40256600","since":"2023-11-16","amended_by":"BGBl. I Nr. 140/2023"} -->
 
 **Inkrafttreten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. September 1974 in Kraft.
@@ -1878,6 +1878,11 @@ Anwendung.
 - 1. § 17 Abs. 1a in der Fassung der Z 1 und § 77b treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 - 2. § 17 Abs. 1a Z 3 2. Satz in der Fassung der Z 4 tritt mit 1. September 2025 in Kraft.
 (24) § 18 Abs. 14, § 42 Abs. 14 und § 73 Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2023 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(25) Die nachstehend genannten Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2023 treten wie folgt in bzw. außer Kraft:
+- 1. § 13b Abs. 1 tritt mit Ablauf des Tages der Kundmachung in Kraft,
+- 2. die Überschrift des § 44 und § 44 Abs. 1, 3 und 4 treten mit 1. September 2024 in Kraft wobei die Verordnung auf Grund der in § 44 Abs. 1 genannten Bestimmung bereits von dem der Kundmachung des Bundesgesetzesblattes BGBl. I Nr. 140/2023 folgenden Tag an erlassen werden kann,
+- 3. § 71 Abs. 2 lit. c tritt mit 1. Dezember 2023 in Kraft,
+- 4. die §§ 82i bis 82m samt Überschriften treten mit 1. Dezember 2023 außer Kraft.
 
 ## § 82a
 <!-- {"label":"§ 82a","id":"NOR40185164","since":"2016-09-01","amended_by":"BGBl. I Nr. 56/2016"} -->
