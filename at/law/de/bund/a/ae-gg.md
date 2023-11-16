@@ -13,7 +13,7 @@ language_status: "official"
 # Anstellungserfordernisse-Grundsatzgesetz
 
 ## Art. 1 § 1
-<!-- {"label":"Art. 1 § 1","id":"NOR40250448","since":"2022-12-31","amended_by":"BGBl. I Nr. 227/2022"} -->
+<!-- {"label":"Art. 1 § 1","id":"NOR40256414","since":"2023-11-16","amended_by":"BGBl. I Nr. 139/2023"} -->
 
 **Artikel I**
 Für die Gesetzgebung der Länder auf dem Gebiete der fachlichen Anstellungserfordernisse für die von den Ländern, Gemeinden oder von Gemeindeverbänden anzustellenden Elementarpädagoginnen und Elementarpädagogen, Erzieherinnen und Erzieher an Horten und Erzieherinnen und Erzieher an Schülerheimen, die ausschließlich oder vorwiegend für Schülerinnen und Schüler von Pflichtschulen bestimmt sind, werden folgende Grundsätze aufgestellt:
@@ -24,6 +24,8 @@ Für die Gesetzgebung der Länder auf dem Gebiete der fachlichen Anstellungserfo
   - c) Befähigungsprüfung für Kindergärtnerinnen bzw. Kindergärtner oder Reife- und Befähigungsprüfung für Kindergärten;
   - d) Absolvierung des Hochschullehrgangs „Elementarpädagogik“ im Ausmaß von 60 ECTS an einer Pädagogischen Hochschule;
   - e) Absolvierung des Hochschullehrgangs „Quereinstieg Elementarpädagogik“ im Ausmaß von 120 ECTS an einer Pädagogischen Hochschule;
+  - f) Absolvierung eines Masterstudiums „Elementarpädagogik“ im Ausmaß von 120 ECTS an einer Universität oder Hochschule;
+  - g) Absolvierung eines Universitätslehrgangs „Elementarpädagogik“ im Ausmaß von 120 ECTS;
 - 2. für Inklusive Elementarpädagoginnen und Elementarpädagogen die erfolgreiche Ablegung eines der folgenden Ausbildungsabschlüsse:
   - a) Diplomprüfung für Sonderkindergärten und Frühförderung;
   - b) Befähigungsprüfung für Sonderkindergärtnerinnen oder Befähigungsprüfung für Sonderkindergärten und Frühförderung;
@@ -66,7 +68,7 @@ die erfolgreiche Ablegung einer anderen als der im § 1 Z 4 lit. b genannten Leh
 (3) Die Landesausführungsgesetze können festlegen, daß von anderen Staaten als von Staaten, deren Angehörigen Österreich auf Grund von Staatsverträgen im Rahmen der europäischen Integration dieselben Rechte zu gewähren hat wie Inländern, ausgestellte Zeugnisse als inländischen Zeugnissen gleichwertig gelten, wenn mit diesen Zeugnissen im jeweiligen Ausstellungsland die Voraussetzungen zur Ausübung des entsprechenden Berufes (§ 1) ohne zusätzliche Voraussetzungen verbunden ist.
 
 ## Art. 2
-<!-- {"label":"Art. 2","id":"NOR40250449","since":"2022-12-31","amended_by":"BGBl. I Nr. 227/2022"} -->
+<!-- {"label":"Art. 2","id":"NOR40256415","since":"2023-11-16","amended_by":"BGBl. I Nr. 139/2023"} -->
 
 **Artikel II**
 (1) Die Ausführungsgesetze der Länder sind innerhalb eines Jahres vom Tage der Kundmachung dieses Bundesgesetzes an gerechnet zu erlassen.
@@ -74,3 +76,4 @@ die erfolgreiche Ablegung einer anderen als der im § 1 Z 4 lit. b genannten Leh
 (3) Art. I § 1, § 3, § 4, § 5 sowie Art. II Abs. 2 dieses Bundesgrundsatzgesetzes in der Fassung des Bundesgrundsatzgesetzes BGBl. Nr. 639/1994 treten mit Ablauf des Tages der Kundmachung dieses Bundesgrundsatzgesetzes im Bundesgesetzblatt in Kraft.
 (4) Der Titel, der Einleitungssatz des Art. I, § 1 Z 1 bis 4, § 3 Z 4 und 5, § 5 und Art. II Abs. 2 treten gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze sind mit 1. September 2022 in Kraft zu setzen.
 (5) § 1 Z 1 lit. e und f in der Fassung des Bundesgesetzes BGBl. I Nr. 227/2022 tritt gegenüber den Ländern mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft; die Ausführungsgesetze der Länder sind binnen sechs Monaten zu erlassen.
+(6) § 1 Z 1 lit. f und g tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft. Die Ausführungsgesetze der Länder sind innerhalb eines Jahres vom Tage der Kundmachung dieses Bundesgesetzes an gerechnet zu erlassen.
