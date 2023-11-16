@@ -4663,7 +4663,7 @@ Anm. 1: Art. 1 Z 75 der Novelle BGBl. I Nr. 157/2024 lautet: „In § 471 wird d
 § 513. Bei den Erhebungen im Gnadenverfahren sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 sinngemäß anzuwenden. Dem Verurteilten ist auf Verlangen Einsicht in die Ergebnisse der Erhebungen zu gewähren.
 
 ## § 514
-<!-- {"label":"§ 514","id":"NOR40250164","since":"2022-12-31","amended_by":"BGBl. I Nr. 223/2022"} -->
+<!-- {"label":"§ 514","id":"NOR40256409","since":"2023-11-16","amended_by":"BGBl. I Nr. 135/2023"} -->
 
 **6. TEIL**
 **Schlussbestimmungen**
@@ -4734,6 +4734,7 @@ Anm. 1: Art. 1 Z 75 der Novelle BGBl. I Nr. 157/2024 lautet: „In § 471 wird d
 (49) § 76a, 134 Z 2, 2a, 2b, 3 und 5 und § 138 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 190/2021 treten mit dem auf den Tag der Kundmachung folgenden Monatsersten in Kraft.
 (50) § 209a Abs. 1 und § 209b in der Fassung des Bundesgesetzes BGBl. I Nr. 243/2021 treten mit 1. Jänner 2022 in Kraft. § 209b in der Fassung des genannten Bundesgesetzes ist auf Verfahren anzuwenden, in denen die Verständigung des Bundeskartellanwalts gemäß § 209b Abs. 1 nach dem 31. Dezember 2021 bei der Staatsanwaltschaft eingelangt ist; für andere Verfahren gilt weiterhin § 209b in der Fassung des Bundesgesetzes BGBl. I Nr. 27/2018. § 209a und § 209b in der Fassung des Bundesgesetzes BGBl. I Nr. 243/2021 treten mit Ablauf des 31. Dezember 2028 außer Kraft.
 (51) Die Einträge im Inhaltsverzeichnis zum 21. Hauptstück, § 48 Abs. 2, § 61 Abs. 1 Z 2, § 66a Abs. 2 Z 5, § 281 Abs. 1 Z 3 und 5 (Anm.: offensichtlich gemeint Z 3 und Z 8), § 345 Abs. 1 Z 4, die Abschnittsbezeichnung und Abschnittsüberschrift zum 1. Abschnitt des 21. Hauptstücks, §§ 429 bis 434g, die Abschnittsbezeichnung und Abschnittsüberschrift zum 2. Abschnitt des 21. Hauptstücks, § 435 Abs. 1, § 437, § 438, § 439 Abs. 1 und 2, § 440, § 441, § 442, die Abschnittsbezeichnung und Abschnittsüberschrift zum 3. und 4. Abschnitt des 21. Hauptstücks, § 492 Abs. 1, § 494a Abs. 2, § 495 Abs. 1 und § 497 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 223/2022, treten mit 1. März 2023 in Kraft; gleichzeitig tritt § 436 außer Kraft.
+(52) § 30 Abs. 1 Z 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2023, tritt mit Ablauf des 30. November 2023 außer Kraft.
 
 ## § 515
 <!-- {"label":"§ 515","id":"NOR40050676","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->
