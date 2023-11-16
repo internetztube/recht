@@ -320,9 +320,9 @@ die §§ 25 Abs. 7 GSVG und 23 Abs. 12 BSVG sind in diesen Fällen nicht anzuwen
 § 24. § 16 Abs. 7 und die Anlage 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2011 treten rückwirkend mit 1. Jänner 2011 in Kraft.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40167872","since":"2014-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
+<!-- {"label":"§ 25","id":"NOR40256497","since":"2023-11-16","amended_by":"BGBl. I Nr. 133/2023"} -->
 
-**Schlussbestimmungen zu Art. 51 des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35 (9. Novelle)**
+**Schlussbestimmungen zu Art. 51 des 2. Stabilitätsgesetzes 2012, BGBl. I Nr. 35/2012 (9. Novelle)**
 § 25. (1) Es treten in der Fassung des Bundesgesetzes BGBl. I Nr. 35/2012 in Kraft:
 - 1. mit 1. Jänner 2013 die §§ 4 Abs. 2 Z 1 sowie 5 Abs. 2 und 3;
 - 2. mit 1. Jänner 2014 die §§ 15 samt Überschrift und 16 Abs. 9 sowie die Anlage 7.
@@ -394,6 +394,19 @@ die §§ 25 Abs. 7 GSVG und 23 Abs. 12 BSVG sind in diesen Fällen nicht anzuwen
 **Schlussbestimmungen zum Bundesgesetz BGBl. I Nr. 11/2023**
 § 33. (1) § 16 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2023 tritt mit 1. Juli 2023 in Kraft.
 (2) § 16 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2023 ist auch auf Pensionen aus eigener Pensionsversicherung mit einem Stichtag vor dem 1. Juli 2023 anzuwenden, wenn bei dieser Leistung eine Verminderung nach den §§ 5 Abs. 2 und 25 Abs. 5 festgestellt wurde. Gleiches gilt für Hinterbliebenenpensionen, die sich aus dieser Leistung ableiten. Die Rechtskraft bereits ergangener Entscheidungen steht dem nicht entgegen.
+
+## § 34
+<!-- {"label":"§ 34","id":"NOR40256498","since":"2023-11-16","amended_by":"BGBl. I Nr. 133/2023"} -->
+
+**Erhöhung von Pensionen mit Stichtag im Jahr 2024**
+§ 34. (1) Das Ausmaß folgender Pensionsleistungen ist – im Anschluss an ihre Feststellung nach den §§ 5 und 6 – zu erhöhen (Abs. 2), wenn ihr Stichtag nach § 223 Abs. 2 ASVG (§ 113 Abs. 2 GSVG, § 104 Abs. 2 BSVG) in das Kalenderjahr 2024 fällt:
+- 1. Alterspensionen nach § 4 Abs. 1 oder § 253 ASVG (§ 130 GSVG, § 121 BSVG), Schwerarbeitspensionen nach § 4 Abs. 3 und vorzeitige Alterspensionen nach § 25 Abs. 4 und 5;
+- 2. Korridorpensionen nach § 4 Abs. 2, für die am 31. Dezember 2023 bereits die Anspruchsvoraussetzungen – mit Ausnahme der Voraussetzung des Fehlens einer die Pflichtversicherung begründenden Erwerbstätigkeit oder eines die Geringfügigkeitsgrenze nach § 5 Abs. 2 ASVG übersteigenden Erwerbseinkommens am Stichtag – vorgelegen sind;
+- 3. Korridorpensionen nach § 4 Abs. 2, die infolge der Beendigung des Arbeitslosengeld- oder des Notstandshilfeanspruchs nach §§ 22 und 38 AlVG im Kalenderjahr 2024 angetreten werden;
+- 4. Pensionen aus dem Versicherungsfall der geminderten Arbeitsfähigkeit (Erwerbsunfähigkeit).
+(2) Der Erhöhungsbetrag nach Abs. 1 beläuft sich auf 6,2% der Gesamtgutschrift 2022, geteilt durch 14 und vermindert oder erhöht im gleichen prozentuellen Ausmaß wie die Leistung nach § 5 Abs. 1 in Verbindung mit § 5 Abs. 2 oder 4 und § 6 Abs. 1 und 2 bzw. nach § 25 Abs. 4 und 5.
+(3) Der Erhöhungsbetrag ist ab Zuerkennung der Pension Bestandteil der Pensionsleistung.
+(4) Der Erhöhungsbetrag gebührt auch zu Pensionsleistungen nach Abs. 1, die für die Ermittlung von Hinterbliebenenpensionen (§ 7 Z 1) zu berechnen sind.
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40110395","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
