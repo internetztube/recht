@@ -301,7 +301,7 @@ des sich nach § 5a Abs. 2 ergebenden Betrages für je 5,7 Tage der gemäß § 7
 § 10a. Die Bestimmungen über den Beitrag gemäß § 13a und § 91 Abs. 5 und 6 des Pensionsgesetzes 1965, BGBl. Nr. 340, sind auf die nach diesem Bundesgesetz gebührenden monatlich wiederkehrenden Leistungen anzuwenden.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40247725","since":"2022-11-01","amended_by":"BGBl. I Nr. 175/2022"} -->
+<!-- {"label":"§ 11","id":"NOR40256645","since":"2023-11-16","amended_by":"BGBl. I Nr. 134/2023"} -->
 
 **Anpassung der Ruhe(Versorgungs)genüsse**
 § 11. (1) Die nach diesem Bundesgesetz gebührenden Ruhe- und Versorgungsbezüge sind zum selben Zeitpunkt und im selben Ausmaß wie die Pensionen in der gesetzlichen Pensionsversicherung anzupassen, wenn auf sie bereits
@@ -319,7 +319,7 @@ Ruhebezüge, die ab dem in der linken Spalte genannten Monatsersten des vorangeg
 | 1. August | 30% |
 | 1. September | 20% |
 | 1. Oktober | 10% |
-Bei Ruhebezügen, die ab 1. November oder ab 1. Dezember des vorangegangenen Kalenderjahres gebühren, erfolgt die erstmalige Anpassung ab 1. Jänner des dem Beginn des Anspruchs auf den Ruhebezug zweitfolgenden Kalenderjahres. Diese Prozentsätze gelten auch bei der erstmaligen Anpassung für von diesen - noch nicht erstmalig angepassten - Ruhebezügen abgeleitete Versorgungsbezüge. Bei der erstmaligen Anpassung von Versorgungsbezügen nach im Dienststand verstorbenen Beamtinnen und Beamten gilt der Prozentsatz, der im Falle der Ruhestandsversetzung der Beamtin oder des Beamten am Monatsersten nach ihrem oder seinem Todestag gegolten hätte.
+Bei Ruhebezügen, die ab 1. November oder ab 1. Dezember des vorangegangenen Kalenderjahres gebühren, erfolgt die erstmalige Anpassung ab 1. Jänner des dem Beginn des Anspruchs auf den Ruhebezug zweitfolgenden Kalenderjahres. Diese Prozentsätze gelten auch bei der erstmaligen Anpassung für von diesen – noch nicht erstmalig angepassten – Ruhebezügen abgeleitete Versorgungsbezüge. Bei der erstmaligen Anpassung von Versorgungsbezügen nach im Dienststand verstorbenen Beamtinnen und Beamten gilt der Prozentsatz, der im Falle der Ruhestandsversetzung der Beamtin oder des Beamten am Monatsersten nach ihrem oder seinem Todestag gegolten hätte.
 (2) Die in § 634 Abs. 12 ASVG für das Kalenderjahr 2010 festgelegte Vorgangsweise bei der Pensionsanpassung ist bei vor dem 1. Jänner 1955 geborenen Bundestheaterbediensteten, die sich am 31. Dezember 2006 im Dienststand befunden haben, bei den ersten drei Anpassungen ihres Ruhebezuges oder der von diesem abgeleiteten Versorgungsbezüge anzuwenden, sofern für das jeweilige Kalenderjahr keine von § 108h Abs. 1 ASVG abweichende Regelung gilt.
 (3) § 667 ASVG ist sinngemäß anzuwenden.
 (4) § 700a ASVG ist sinngemäß mit der Maßgabe anzuwenden, dass die Einmalzahlung zum 30. Dezember 2016 zur höchsten monatlich wiederkehrenden Geldleistung nach diesem Bundesgesetz, auf die im Dezember 2016 Anspruch bestand, nachzuzahlen ist, sofern im Dezember 2016 kein Anspruch auf eine Pension aus der gesetzlichen Pensionsversicherung, aufgrund des Pensionsgesetzes 1965, BGBl. Nr. 340/1965, oder des Bundesbahn-Pensionsgesetzes, BGBl. I Nr. 86/2001, besteht.
@@ -339,6 +339,7 @@ gebührenden und der Pensionsanpassung zum 1. Jänner 2019 unterliegenden Ruhe- 
 gebührenden und der Pensionsanpassung zum 1. Jänner 2021 unterliegenden Ruhe- und Versorgungsbezüge umfasst. Bei einer Erhöhung nach § 744 Abs. 1 Z 4 ASVG ist der gesamte Erhöhungsbetrag dem Ruhe- oder Versorgungsgenuss zuzurechnen. Bezieht eine Person zwei oder mehrere Ruhe- oder Versorgungsbezüge, so ist § 744 Abs. 3 ASVG entsprechend anzuwenden.
 (9) § 775 ASVG ist sinngemäß anzuwenden.
 (10) § 775 Abs. 6 ASVG ist bei der Pensionsanpassung für das Jahr 2023 bei der erstmaligen Anpassung nach Abs. 1 sinngemäß anzuwenden.
+(11) § 790 ASVG ist sinngemäß anzuwenden.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR12094449","since":"1977-01-01","amended_by":"BGBl. Nr. 688/1976"} -->
@@ -599,8 +600,66 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 (4) Bundestheaterbedienstete des Dienststandes können eine Feststellung ihrer beitragsgedeckten Gesamtdienstzeit zu dem dem Einlangen des Antrags folgenden Monatsletzten beantragen. Dieses Antragsrecht wird mit Rechtskraft der Feststellung konsumiert.
 (5) Von Bundestheaterbediensteten des Geburtsjahrganges 1954 für den Nachkauf von Schul- und Studienzeiten gemäß § 18g Abs. 3 bis 5a in der vor der Kundmachung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, geltenden Fassung entrichtete besondere Pensionsbeiträge sind der oder dem Bundestheaterbediensteten rückzuerstatten. Die zu erstattenden besonderen Pensionsbeiträge sind jeweils mit dem dem Zeitpunkt ihrer tatsächlichen Zahlung entsprechenden Aufwertungsfaktor nach den §§ 108 Abs. 4 und 108c ASVG aufzuwerten.
 
+## § 18o
+<!-- {"label":"§ 18o","id":"NOR40256647","since":"2023-11-16","amended_by":"BGBl. I Nr. 134/2023"} -->
+
+**Erhöhung der Aufwertungsfaktoren 2024**
+§ 18o. Bei der Bemessung von Ruhebezügen, die erstmals im Kalenderjahr 2024 gebühren - ausgenommen nach Versetzungen in den Ruhestand gemäß § 2f, bei denen die jeweiligen Anspruchsvoraussetzungen erst ab Jänner 2024 vorgelegen sind - sind die Beitragsgrundlagen anstelle der in § 5a Abs. 1 Z 2 genannten ASVG-Aufwertungsfaktoren mit folgenden Aufwertungsfaktoren aufzuwerten:
+| Jahr | Faktor |
+| 1973 | 4,185 |
+| 1974 | 3,771 |
+| 1975 | 3,544 |
+| 1976 | 3,333 |
+| 1977 | 3,142 |
+| 1978 | 2,988 |
+| 1979 | 2,858 |
+| 1980 | 2,732 |
+| 1981 | 2,601 |
+| 1982 | 2,514 |
+| 1983 | 2,445 |
+| 1984 | 2,364 |
+| 1985 | 2,274 |
+| 1986 | 2,226 |
+| 1987 | 2,175 |
+| 1988 | 2,134 |
+| 1989 | 2,088 |
+| 1990 | 1,998 |
+| 1991 | 1,910 |
+| 1992 | 1,834 |
+| 1993 | 1,761 |
+| 1994 | 1,723 |
+| 1995 | 1,673 |
+| 1996 | 1,633 |
+| 1997 | 1,633 |
+| 1998 | 1,613 |
+| 1999 | 1,591 |
+| 2000 | 1,584 |
+| 2001 | 1,567 |
+| 2002 | 1,550 |
+| 2003 | 1,543 |
+| 2004 | 1,529 |
+| 2005 | 1,504 |
+| 2006 | 1,470 |
+| 2007 | 1,447 |
+| 2008 | 1,421 |
+| 2009 | 1,377 |
+| 2010 | 1,357 |
+| 2011 | 1,342 |
+| 2012 | 1,305 |
+| 2013 | 1,269 |
+| 2014 | 1,240 |
+| 2015 | 1,220 |
+| 2016 | 1,205 |
+| 2017 | 1,196 |
+| 2018 | 1,177 |
+| 2019 | 1,154 |
+| 2020 | 1,133 |
+| 2021 | 1,117 |
+| 2022 | 1,097 |
+| 2023 | 1,000 |
+
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40239095","since":"2022-01-01","amended_by":"BGBl. I Nr. 210/2021"} -->
+<!-- {"label":"§ 19","id":"NOR40256646","since":"2023-11-16","amended_by":"BGBl. I Nr. 134/2023"} -->
 
 **ABSCHNITT III**
 **Sonderbestimmungen für nach dem 31. Dezember 1954 geborene Bundestheaterbedienstete**
@@ -611,6 +670,7 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 (4) Zugerechnete Zeiten (§ 7 Abs. 1 Z 4) sind bei der Anwendung der Abs. 2 und 3 nicht zu berücksichtigen. Bei angerechneten Zeiträumen ist jeweils die tatsächliche zeitliche Lagerung des angerechneten Zeitraums maßgebend.
 (5) Die Gesamtpension der oder des unter diesen Abschnitt fallenden Bundestheaterbediensteten setzt sich aus dem anteiligen Ruhebezug nach Abs. 2, der anteiligen Pension nach Abs. 3 und dem Frühstarterbonus nach Abs. 6 zusammen.
 (6) Ein Frühstarterbonus in der Höhe von einem Euro gebührt der oder dem Bundestheaterbediensteten für jeden im Pensionskonto enthaltenen Beitragsmonat auf Grund einer Erwerbstätigkeit, der vor dem Monatsersten nach der Vollendung des 20. Lebensjahres erworben wurde. Der Frühstarterbonus gebührt nur dann, wenn mindestens 300 Beitragsmonate auf Grund einer Erwerbstätigkeit im Pensionskonto vorliegen, von denen mindestens zwölf vor dem Monatsersten nach der Vollendung des 20. Lebensjahres erworben wurden, und ist mit dem Höchstausmaß von 60 Euro begrenzt. An die Stelle der in den ersten beiden Sätzen genannten Beträge treten bei Bemessungen ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2023, die unter Bedachtnahme auf § 108 Abs. 6 ASVG mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1 ASVG) vervielfachten Beträge.
+(7) § 34 APG ist sinngemäß auf den nach dem APG bemessenen Teil der Pension anzuwenden.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40115939","since":"2005-12-31","amended_by":"BGBl. I Nr. 153/2009"} -->
@@ -667,6 +727,11 @@ Eine doppelte Zählung ein und desselben Zeitraumes ist unzulässig.
 (6) Das 14fache des Ausgangsbetrages bildet die Kontoerstgutschrift. Ist jedoch der Ausgangsbetrag mehr als 3,5% niedriger oder höher als der Vergleichsbetrag, bildet das 14fache des um 3,5% verminderten oder erhöhten Vergleichsbetrages die Kontoerstgutschrift.
 (7) Die Kontoerstgutschrift ist als Gesamtgutschrift für das Jahr 2013 bis 31. Dezember 2014 in das Pensionskonto aufzunehmen. Frühere Teil- und Gesamtgutschriften verlieren damit ihre Gültigkeit und werden durch die Gesamtgutschrift 2013 ersetzt.
 (8) Die Kontoerstgutschrift bzw. die Gesamtgutschrift für das Jahr 2013 ist bei nachträglichen Änderungen der für die Bemessung maßgebenden Werte neu zu berechnen.
+
+## § 21e
+<!-- {"label":"§ 21e","id":"NOR40256648","since":"2023-11-16","amended_by":"BGBl. I Nr. 134/2023"} -->
+
+§ 21e. § 34 APG ist sinngemäß anzuwenden.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40252098","since":"2023-04-21","amended_by":"BGBl. I Nr. 36/2023"} -->
