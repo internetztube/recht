@@ -560,7 +560,7 @@ nicht übersteigen.
 (4) Aus berücksichtigungswürdigen Gründen kann die Rückzahlung gestundet werden. Von der Hereinbringung rückforderbarer Leistungen kann Abstand genommen werden, wenn die Hereinbringung eine besondere Härte bedeuten würde oder mit Kosten und Weiterungen verbunden wäre, die in keinem Verhältnis zum Rückforderungsbetrag stehen würden.
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40247743","since":"2022-11-01","amended_by":"BGBl. I Nr. 175/2022"} -->
+<!-- {"label":"§ 37","id":"NOR40256649","since":"2023-11-16","amended_by":"BGBl. I Nr. 134/2023"} -->
 
 **Auswirkung künftiger Änderungen pensionsrechtlicher Bestimmungen, des Gehaltes und der ruhegenussfähigen Zulagen**
 § 37. (1) Änderungen dieses Bundesgesetzes, durch die weder die Höhe der Leistungen nach diesem Bundesgesetz geändert wird noch die Anspruchsvoraussetzungen auf diese Leistungen geändert werden, gelten auch für Personen, die zum Zeitpunkt ihres In-Kraft-Tretens Anspruch auf monatlich wiederkehrende Geldleistungen nach diesem Bundesgesetz haben. Änderungen von Bemessungsvorschriften oder von Anspruchsvoraussetzungen auf Leistungen gelten für Personen, die zum Zeitpunkt ihres In-Kraft-Tretens Anspruch auf Leistungen nach diesem Bundesgesetz haben, nur dann, wenn dies ausdrücklich bestimmt ist.
@@ -587,6 +587,7 @@ Bei Ruhebezügen, die ab 1. November oder ab 1. Dezember des vorangegangenen Kal
 (7) Die in § 744 Abs. 1 und 2 ASVG für das Kalenderjahr 2021 festgelegte Vorgangsweise bei der Pensionsanpassung ist sinngemäß mit der Maßgabe anzuwenden, dass kein Gesamtpensionseinkommen zu bilden ist. Bei einer Erhöhung nach § 744 Abs. 1 Z 4 ASVG ist der gesamte Erhöhungsbetrag dem Ruhe- oder Versorgungsgenuss zuzurechnen.
 (8) § 775 ASVG ist sinngemäß anzuwenden.
 (9) § 775 Abs. 6 ASVG ist bei der Pensionsanpassung für das Jahr 2023 bei der erstmaligen Anpassung nach Abs. 2 sinngemäß anzuwenden.
+(10) § 790 ASVG ist sinngemäß anzuwenden.
 
 ## § 37a
 <!-- {"label":"§ 37a","id":"NOR40089202","since":"2007-08-01","amended_by":"BGBl. I Nr. 53/2007"} -->
@@ -1041,6 +1042,64 @@ der Vollpension nicht überschreiten.
 Nachzahlungen, die auf Grund der rückwirkenden Änderung des § 776 Abs. 2 ASVG in der Fassung des Bundesgesetzes BGBl. I Nr. 36/2023 gebühren, haben zusammen mit der für Juli 2023 gebührenden Pensionszahlung von jener pensionsauszahlenden Stelle zu erfolgen, die die Direktzahlung mit der für März 2023 gebührenden Pensionszahlung ausgezahlt hat.
 (21) § 37 Abs. 2 ist – mit Ausnahme des ersten Satzes – bei den Pensionsanpassungen für die Kalenderjahre 2024 und 2025 nicht anzuwenden.
 
+## § 60a
+<!-- {"label":"§ 60a","id":"NOR40256651","since":"2023-11-16","amended_by":"BGBl. I Nr. 134/2023"} -->
+
+**Erhöhung der Aufwertungsfaktoren 2024**
+§ 60a. Bei der Bemessung von Ruhebezügen, die erstmals im Kalenderjahr 2024 gebühren – ausgenommen nach Versetzungen in den Ruhestand gemäß § 2b, bei denen die Anspruchsvoraussetzungen erst ab Jänner 2024 vorgelegen sind – sind die Beitragsgrundlagen anstelle der in § 4 Abs. 1 Z 2 genannten ASVG-Aufwertungsfaktoren mit folgenden Aufwertungsfaktoren aufzuwerten:
+| Jahr | Faktor |
+| 1973 | 4,185 |
+| 1974 | 3,771 |
+| 1975 | 3,544 |
+| 1976 | 3,333 |
+| 1977 | 3,142 |
+| 1978 | 2,988 |
+| 1979 | 2,858 |
+| 1980 | 2,732 |
+| 1981 | 2,601 |
+| 1982 | 2,514 |
+| 1983 | 2,445 |
+| 1984 | 2,364 |
+| 1985 | 2,274 |
+| 1986 | 2,226 |
+| 1987 | 2,175 |
+| 1988 | 2,134 |
+| 1989 | 2,088 |
+| 1990 | 1,998 |
+| 1991 | 1,910 |
+| 1992 | 1,834 |
+| 1993 | 1,761 |
+| 1994 | 1,723 |
+| 1995 | 1,673 |
+| 1996 | 1,633 |
+| 1997 | 1,633 |
+| 1998 | 1,613 |
+| 1999 | 1,591 |
+| 2000 | 1,584 |
+| 2001 | 1,567 |
+| 2002 | 1,550 |
+| 2003 | 1,543 |
+| 2004 | 1,529 |
+| 2005 | 1,504 |
+| 2006 | 1,470 |
+| 2007 | 1,447 |
+| 2008 | 1,421 |
+| 2009 | 1,377 |
+| 2010 | 1,357 |
+| 2011 | 1,342 |
+| 2012 | 1,305 |
+| 2013 | 1,269 |
+| 2014 | 1,240 |
+| 2015 | 1,220 |
+| 2016 | 1,205 |
+| 2017 | 1,196 |
+| 2018 | 1,177 |
+| 2019 | 1,154 |
+| 2020 | 1,133 |
+| 2021 | 1,117 |
+| 2022 | 1,097 |
+| 2023 | 1,000 |
+
 ## § 61
 <!-- {"label":"§ 61","id":"NOR40020664","since":"2000-10-01"} -->
 
@@ -1214,7 +1273,7 @@ Die Österreichischen Bundesbahnen haben bei der Bemessung und Auszahlung der na
 (6) Ein Frühstarterbonus in der Höhe von einem Euro gebührt der Beamtin oder dem Beamten für jeden im Pensionskonto enthaltenen Beitragsmonat auf Grund einer Erwerbstätigkeit, der vor dem Monatsersten nach der Vollendung des 20. Lebensjahres erworben wurde. Der Frühstarterbonus gebührt nur dann, wenn mindestens 300 Beitragsmonate auf Grund einer Erwerbstätigkeit im Pensionskonto vorliegen, von denen mindestens zwölf vor dem Monatsersten nach der Vollendung des 20. Lebensjahres erworben wurden, und ist mit dem Höchstausmaß von 60 Euro begrenzt. An die Stelle der in den ersten beiden Sätzen genannten Beträge treten bei Bemessungen ab 1. Jänner eines jeden Jahres, erstmals ab 1. Jänner 2023, die unter Bedachtnahme auf § 108 Abs. 6 ASVG mit der jeweiligen Aufwertungszahl (§ 108a Abs. 1 ASVG) vervielfachten Beträge.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40146272","since":"2012-12-29","amended_by":"BGBl. I Nr. 120/2012"} -->
+<!-- {"label":"§ 67","id":"NOR40256650","since":"2023-11-16","amended_by":"BGBl. I Nr. 134/2023"} -->
 
 **Anwendung des APG**
 § 67. (1) Zum Zweck der Bemessung der Pension nach dem APG wird für den Beamten ein Pensionskonto unter Anwendung des APG eingerichtet und geführt.
@@ -1227,6 +1286,7 @@ Die Österreichischen Bundesbahnen haben bei der Bemessung und Auszahlung der na
 - 1. eine Versetzung in den Ruhestand wegen Dienstunfähigkeit einer Berufsunfähigkeitspension nach den §§ 271, 273 und 274 ASVG,
 - 2. eine Versetzung in den Ruhestand bei Vorliegen von Schwerarbeitszeiten nach § 2a einer Schwerarbeitspension nach § 4 Abs. 3 APG bzw. § 607 Abs. 14 ASVG und
 - 3. eine vorzeitige Versetzung in den Ruhestand auf Antrag nach § 2b einer Korridorpension nach § 4 Abs. 2 APG.
+(5) § 34 APG ist sinngemäß auf den nach dem APG bemessenen Teil der Pension anzuwenden.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40202335","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
