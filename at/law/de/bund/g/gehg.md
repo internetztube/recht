@@ -23,7 +23,7 @@ language_status: "official"
 (3) Der Abschnitt I dieses Bundesgesetzes findet auf alle Beamten Anwendung, soweit nicht in den folgenden Abschnitten etwas anderes bestimmt ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40230195","since":"2020-01-01","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 2","id":"NOR40256454","since":"2023-11-16","amended_by":"BGBl. I Nr. 137/2023"} -->
 
 **Besoldungsrechtliche Einteilung der Beamten**
 § 2. Die Bezüge der Beamten richten sich nach der Zugehörigkeit zu einer der folgenden Besoldungsgruppen:
@@ -34,7 +34,7 @@ language_status: "official"
 - 3a. Hochschullehrpersonen,
 - 4. Lehrer,
   - 5. a) Beamtinnen und Beamte des Schulqualitätsmanagements und
-  - b) Schul- und Fachinspektoren gemäß § 273 Abs. 1 BDG 1979
+  - b) Schul- und Fachinspektoren gemäß § 273 Abs. 1 des Beamten-Dienstrechtsgesetzes 1979 – BDG 1979, BGBl. Nr. 333/1979
   - 6. a) Exekutivdienst,
   - b) Wachebeamte,
   - 7. a) Militärischer Dienst,
@@ -5759,7 +5759,7 @@ Ab der Vorrückung in die Überleitungsstufe wird eine solche Zulage für die Da
 - 3. für die Dauer des Verbleibs in der Überleitungsstufe der Vorrückungsbetrag jener Betrag ist, um den das Gehalt (einschließlich Wahrungszulage) den Überleitungsbetrag übersteigt.
 
 ## § 169f
-<!-- {"label":"§ 169f","id":"NOR40246062","since":"2020-12-24","amended_by":"BGBl. I Nr. 137/2022"} -->
+<!-- {"label":"§ 169f","id":"NOR40256455","since":"2023-11-16","amended_by":"BGBl. I Nr. 137/2023"} -->
 
 **Umsetzung der Richtlinie 2000/78/EG**
 § 169f. (1) Bei Beamtinnen und Beamten,
@@ -5771,6 +5771,8 @@ ist die besoldungsrechtliche Stellung von Amts wegen bescheidmäßig neu festzus
 (2) Bei Beamtinnen und Beamten nach Abs. 1 Z 2 und 3, auf welche nur Abs. 1 Z 1 nicht zutrifft, erfolgt eine Neufestsetzung auf Antrag. Zuständig ist jene Dienstbehörde, die im Zeitpunkt des Ausscheidens aus dem Dienststand oder aus dem Dienstverhältnis zuständig war. Wurde die Dienstbehörde nach dem Ausscheiden aufgelassen, so ist jene Dienstbehörde zuständig, auf welche die Zuständigkeit für die Beamtin oder den Beamten bei Verbleib im Dienststand übergegangen wäre. Antragsberechtigt sind auch Empfängerinnen und Empfänger von wiederkehrenden Leistungen nach dem Pensionsgesetz 1965, wenn allfällige Ansprüche auf Bezüge für Zeiten des Dienststands noch nicht verjährt sind. Für die Dauer des Verfahrens ist die Verjährungsfrist nach § 40 Abs. 1 Pensionsgesetz 1965 gehemmt.
 (3) Bei den am Tag der Kundmachung der 2. Dienstrechts-Novelle 2019, BGBl. I Nr. 58/2019, anhängigen Verfahren, welche die Frage der Anrechnung zusätzlicher Vordienstzeiten, der Neufestsetzung des Vorrückungsstichtags, insbesondere nach § 113 Abs. 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2010, der Neufestsetzung des Besoldungsdienstalters oder der Festsetzung der besoldungsrechtlichen Stellung für eine Beamtin oder einen Beamten nach Abs. 1 Z 3 als Hauptfrage zum Gegenstand haben, erfolgt eine Neufestsetzung im Rahmen dieser Verfahren. Bei den am Tag der Kundmachung der 2. Dienstrechts-Novelle 2019, BGBl. I Nr. 58/2019, anhängigen Verfahren, in denen eine solche Frage als Vorfrage zu beurteilen ist, erfolgt die Beurteilung unbeschadet des § 38 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 – AVG, BGBl. Nr. 51/1991, nach Maßgabe des Abs. 6.
 (4) Die Neufestsetzung nach den Abs. 1 bis 3 erfolgt nach Ermittlung des Vergleichsstichtags (§ 169g) durch Feststellung des Besoldungsdienstalters zum Ablauf des 28. Februar 2015. Das Besoldungsdienstalter nach § 169c erhöht sich um den zwischen dem Vergleichsstichtag und dem Vorrückungsstichtag liegenden Zeitraum, wenn der Vergleichsstichtag vor dem Vorrückungsstichtag liegt, andernfalls vermindert es sich um diesen Zeitraum. Für den Vergleich ist der letzte Vorrückungsstichtag maßgebend, der unter Ausschluss der vor Vollendung des 18. Lebensjahres zurückgelegten Zeiten festgesetzt wurde.
+(4a) Auf die Beamtin oder den Beamten, deren oder dessen besoldungsrechtliche Stellung durch unmittelbare Anwendung des Unionsrechts neu festgesetzt wurde, ist Abs. 4 mit der Maßgabe anzuwenden, dass als Besoldungsdienstalter nach § 169c jenes Besoldungsdienstalter gilt, dass sich bei einer Überleitung gemäß § 169c nach Maßgabe des letzten Vorrückungsstichtags ergeben hätte, der unter Ausschluss der vor Vollendung des 18. Lebensjahres zurückgelegten Zeiten festgesetzt wurde.
+(4b) Gebührte der Beamtin oder dem Beamten gemäß Abs. 4a, die oder der vor der Überleitung gemäß § 169c zur Richterin oder zum Richter der Gehaltsgruppe R 3 oder zur Staatsanwältin oder zum Staatsanwalt der Gehaltsgruppe St 3 ernannt und in dieser Gehaltsgruppe übergeleitet wurde, durch die Anwendung des § 66 Abs. 11 zweiter Satz oder des § 190 Abs. 6 zweiter Satz RStDG in der bis zum Ablauf des 11. Februar 2015 geltenden Fassung eine höhere Einstufung als nach Maßgabe des letzten Vorrückungsstichtags, der unter Ausschluss der vor Vollendung des 18. Lebensjahres zurückgelegten Zeiten festgesetzt wurde, so tritt an die Stelle des Besoldungsdienstalters gemäß Abs. 4a das Besoldungsdienstalter, dass sich bei einer Überleitung gemäß § 169c nach Maßgabe dieser höheren Einstufung ergeben hätte.
 (5) Die Neufestsetzung in bereits anhängigen Verfahren nach Abs. 3 erfolgt bei Beamtinnen und Beamten, die nicht nach § 169c Abs. 1 (allenfalls in Verbindung mit § 169d Abs. 3, 4 oder 6) übergeleitet wurden, abweichend von Abs. 4 durch Feststellung
 - 1. der Einstufung zum Tag der Antragseinbringung oder, wenn die Beamtin oder der Beamte vor diesem Tag aus dem Dienststand oder dem Dienstverhältnis ausgeschieden ist, zum Ablauf des letzten Tages des Dienststands oder Dienstverhältnisses und
 - 2. des Vorrückungstermins, mit dem die Einstufung nach Z 1 erreicht wurde.
@@ -5786,12 +5788,17 @@ Abweichend von § 13b hat für Beamtinnen und Beamte nach Abs. 1, auf die Abs. 3
 - 1. deren oder dessen besoldungsrechtliche Stellung nach den Abs. 1, 2 oder 3 rechtskräftig neu festgesetzt wurde, und
 - 2. die oder der Zeiten nach § 169g Abs. 3 Z 3 zurückgelegt hat, die bei der Neufestsetzung nach Z 1 nicht zur Gänze bei der Ermittlung des Vergleichsstichtags berücksichtigt wurden,
 hat die Dienstbehörde auf spätestens bis zum Ablauf des 31. Dezember 2021 einzubringenden Antrag die Neufestsetzung unter Berücksichtigung der in Z 2 angeführten Zeiten bescheidmäßig abzuändern, wobei Abs. 7 nicht zur Anwendung gelangt. Wenn die Beamtin oder der Beamte Zeiten nach § 169g Abs. 3 Z 3 noch vor der Neufestsetzung nach Z 1 geltend macht, sind diese von der Dienstbehörde ungeachtet eines allfälligen Ablaufs der Frist nach Abs. 7 bei der Neufestsetzung zu berücksichtigen.
+(9) Bei der Beamtin oder dem Beamten, deren oder dessen besoldungsrechtliche Stellung bis zum Tag der Kundmachung des Bundesgesetzes BGBl. I Nr. 137/2023 bereits gemäß Abs. 1, 2 oder 3 neu festgesetzt wurde, ist die besoldungsrechtliche Stellung gemäß Abs. 4 und 5 von Amts wegen mit der Maßgabe bescheidmäßig neu festzusetzen, dass an Stelle des bereits ermittelten Vergleichsstichtags der Vergleichsstichtag gemäß § 169g in der geltenden Fassung tritt. Abs. 7 ist nicht anzuwenden. Die Dienstbehörde kann gänzlich von der Durchführung eines neuen Ermittlungsverfahrens absehen, wenn die Sache zur Entscheidung reif ist. Abs. 6 und 6a sind mit der Maßgabe anzuwenden, dass allfällige Nachzahlungen für denselben Zeitraum erfolgen wie bei der vorangegangenen Neufestsetzung.
+(10) Der Beamtin oder dem Beamten, deren oder dessen neu festgesetztes Besoldungsdienstalter gemäß Abs. 4 hinter jenem Besoldungsdienstalter zurückbleibt, das sie oder er mit dem Monat der Kundmachung des Bundesgesetzes BGBl. I Nr. 137/2023 nach den bis dahin geltenden Vorschriften erreicht hatte, gebührt ab diesem Monat eine ruhegenussfähige Ergänzungszulage auf den für das höhere Besoldungsdienstalter gebührenden Monatsbezug. Als bereits erreichtes Besoldungsdienstalter gilt
+- 1. bei der Beamtin oder dem Beamten gemäß Abs. 9 das Besoldungsdienstalter, das nach Maßgabe des Vergleichsstichtags erreicht wurde, bei dessen Ermittlung sonstige Zeiten nur insoweit zur Hälfte vorangestellt wurden, als sie insgesamt das Ausmaß von vier Jahren übersteigen, und
+- 2. bei der Beamtin oder dem Beamten, auf die oder den Z 1 nicht zutrifft, das unverbesserte bzw. unverminderte Besoldungsdienstalter zum Ablauf des 28. Februar 2015 gemäß Abs. 4 zweiter Satz (Abs. 4a) unter Berücksichtigung der bis zum Monat der Kundmachung des Bundesgesetzes BGBl. I Nr. 137/2023 zurückgelegten Dienstzeit einschließlich einer allfälligen Zurechnung gemäß § 169c Abs. 7.
+Die ab dem Monat der Kundmachung des Bundesgesetzes BGBl. I Nr. 137/2023 zurückgelegte Dienstzeit ist in das Besoldungsdienstalter gemäß Z 1 oder 2 nicht einzurechnen.
 
 ## § 169g
-<!-- {"label":"§ 169g","id":"NOR40230313","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
+<!-- {"label":"§ 169g","id":"NOR40256456","since":"2023-11-16","amended_by":"BGBl. I Nr. 137/2023"} -->
 
 **Vergleichsstichtag**
-§ 169g. (1) Der Vergleichsstichtag wird dadurch ermittelt, dass die nach Erreichen des Mindestalters für eine Beschäftigung im Rahmen eines Systems der dualen Ausbildung nach Art. 4 Abs. 2 lit. b der Richtlinie 94/33/EG des Rates vom 22. Juni 1994 über den Jugendarbeitsschutz, in der Fassung ABl. Nr. L 216 vom 20.08.1994 S. 12, zurückgelegten Zeiten, die bei der Ermittlung des Vorrückungsstichtags voranzustellen waren oder bei Außerachtlassung der Altersgrenze von 18 Jahren voranzustellen gewesen wären, nach Maßgabe der Abs. 2 bis 6 dem Tag der Anstellung vorangestellt werden.
+§ 169g. (1) Der Vergleichsstichtag wird dadurch ermittelt, dass die Zeiten, die bei der Ermittlung des Vorrückungsstichtags voranzustellen waren oder bei Außerachtlassung der Altersgrenze von 18 Jahren voranzustellen gewesen wären, nach Maßgabe der Abs. 2 bis 6 dem Tag der Anstellung vorangestellt werden.
 (2) Für die Ermittlung des Vergleichsstichtags sind folgende Bestimmungen über den Vorrückungsstichtag nach Maßgabe der Abs. 3 bis 6 anzuwenden:
 - 1. § 12 in der Fassung der 2. Dienstrechts-Novelle 2007, BGBl. I Nr. 96/2007,
 - 2. § 12a in der Fassung der Dienstrechts-Novelle 2011, BGBl. I Nr. 140/2011,
@@ -5800,7 +5807,7 @@ hat die Dienstbehörde auf spätestens bis zum Ablauf des 31. Dezember 2021 einz
 - 5. die Anlage 1 in der Fassung der Dienstrechts-Novelle 2004, BGBl. I Nr. 176/2004.
 Maßgebend sind die Bestimmungen für jene Verwendungsgruppe, welcher die Beamtin oder der Beamte im Zeitpunkt der Festsetzung des Vorrückungsstichtags nach § 169f Abs. 4 letzter Satz angehört hat.
 (3) Abweichend von den Bestimmungen nach Abs. 2 Z 1 bis 5
-- 1. treten an Stelle der vor Vollendung des 18. Lebensjahres liegenden Zeiten die vor Erreichen des Mindestalters für eine Beschäftigung im Rahmen eines Systems der dualen Ausbildung nach Art. 4 Abs. 2 lit. b der Richtlinie 94/33/EG des Rates vom 22. Juni 1994 über den Jugendarbeitsschutz, in der Fassung ABl. Nr. L 216 vom 20.08.1994 S. 12, liegenden Zeiten;
+- 1. sind Zeiten nicht von einer Voransetzung vor den Tag der Anstellung ausgeschlossen. wenn sie vor Vollendung des 18. Lebensjahres zurückgelegt wurden;
 - 2. sind bei Beamtinnen und Beamten, für deren Verwendungsgruppen die Bestimmungen über den Vorrückungsstichtag eine Voranstellung von Zeiten des erfolgreichen Studiums an einer höheren Schule vorsehen, ausschließlich jene Zeiten als Zeiten des erfolgreichen Studiums an einer höheren Schule voranzustellen, die
   - a) zwischen dem Ablauf des 31. August jenes Kalenderjahres, in dem die Beamtin oder der Beamte die Aufnahme in die zwölfte Schulstufe erreicht hat, und
   - b) dem Ablauf des 30. Juni des nachfolgenden Kalenderjahres
@@ -5809,12 +5816,11 @@ zurückgelegt wurden. Wenn die für die Beamtin oder den Beamten geltenden schul
   - a) vor Vollendung des 18. Lebensjahres zurückgelegt wurden oder
   - b) nach Vollendung des 18. Lebensjahres zurückgelegt wurden, wenn für die Voranstellung von sonstigen Zeiten im öffentlichen Interesse nach § 12 Abs. 3 in der damals geltenden Fassung eine Höchstgrenze gesetzlich vorgesehen war.
 Bei der Bemessung eines allfälligen Überstellungsverlusts gelten diese Zeiten als Zeiten in einem Dienstverhältnis zu einer inländischen Gebietskörperschaft;
-- 4. sind sonstige Zeiten, die bis zum Höchstausmaß von drei Jahren zur Hälfte zu berücksichtigen sind, bis zum Höchstausmaß von sieben Jahren zur Hälfte zu berücksichtigen;
+- 4. sind jene sonstige Zeiten, die nicht zur Gänze dem Tag der Anstellung voranzustellen sind, ausschließlich insoweit zu berücksichtigen, als diese nach dem 30. Juni jenes Kalenderjahres zurückgelegt wurden, in dem die allgemeine Schulpflicht von neun Schuljahren absolviert wurde, und das ausschließlich im Umfang von 42,86% des Gesamtausmaß dieser sonstigen Zeiten in Tagen; hat die Beamtin oder der Beamte weniger als neun Schuljahre absolviert, so ist der 30. Juni jenes Kalenderjahres maßgebend, in dem sie oder er nach den inländischen Vorschriften über die allgemeine Schulpflicht neun Schuljahre absolviert hätte;
 - 5. sind Zeiten in einem Ausbildungsverhältnis zu einer inländischen Gebietskörperschaft als Lehrling nur dann voranzustellen, wenn die Beamtin oder der Beamte nach dem 31. März 2000 ins Dienstverhältnis eingetreten ist;
 - 6. sind Zeiten einer Tätigkeit als Wissenschaftlicher (Künstlerischer) Mitarbeiter (in Ausbildung) gemäß § 6 des Bundesgesetzes über die Abgeltung von wissenschaftlichen und künstlerischen Tätigkeiten an Universitäten und Universitäten der Künste, BGBl. Nr. 463/1974, nur dann voranzustellen, wenn die Beamtin oder der Beamte nach dem 30. September 2001 ins Dienstverhältnis eingetreten ist.
-(4) Die zur Hälfte zu berücksichtigenden sonstigen Zeiten sind bei der Ermittlung des Vergleichsstichtags nur insoweit voranzustellen, als sie das Ausmaß von vier zur Hälfte zu berücksichtigenden Jahren übersteigen.
-(5) Wenn für die Voranstellung von Zeiten nach Vollendung des 18. Lebensjahres ein Höchstausmaß oder ein Verlust wie im Fall einer Überstellung gesetzlich vorgesehen war, sind diese Bestimmungen gleichermaßen auf alle zu berücksichtigenden Zeiten anzuwenden.
-(6) Soweit die Abs. 3 bis 5 keine abweichenden Regelungen vorsehen, ist bei der Voranstellung von Zeiten von entschiedener Sache hinsichtlich der nach Vollendung des 18. Lebensjahres zurückgelegten Zeiten auszugehen, wenn diese bereits bei der Festsetzung des Vorrückungsstichtags (§ 169f Abs. 4 letzter Satz) nach den Bestimmungen gemäß Abs. 2 Z 1 bis 5 oder nach früher geltenden Fassungen dieser Bestimmungen zur Gänze vorangestellt oder nicht vorangestellt wurden.
+(4) Waren nach den für den Vorrückungsstichtag gemäß § 169f Abs. 4 letzter Satz geltenden Vorschriften die sonstigen Zeiten, die nicht zur Gänze voranzustellen waren, nur bis zum Höchstausmaß von insgesamt drei Jahren zur Hälfte zu berücksichtigen, so sind die sonstigen Zeiten gemäß Abs. 3 Z 4 für den Vergleichsstichtag nur bis zum Höchstausmaß von insgesamt drei Jahren und sechs Monaten zu 42,86% zu berücksichtigen.
+(Anm.: Abs. 5 und 6 aufgehoben durch Art. 1 Z 1g, BGBl. I Nr. 137/2023)
 
 ## § 169h
 <!-- {"label":"§ 169h","id":"NOR40230314","since":"2020-12-24","amended_by":"BGBl. I Nr. 153/2020"} -->
@@ -5880,7 +5886,7 @@ mit 1. Jänner 2023 um 7,15 v.H., mindestens jedoch um 170,0 € und werden soda
 § 174a. Soweit dieses Bundesgesetz Mitwirkungsbefugnisse der Bundesregierung oder der Bundesministerin oder des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport bei Rechtsakten anderer Behörden vorsieht, beziehen sich diese nicht auf Rechtsakte der Bundespräsidentin oder des Bundespräsidenten, der Präsidentin oder des Präsidenten des Nationalrates, der Präsidentin oder des Präsidenten des Verfassungsgerichtshofes, der Präsidentin oder des Präsidenten des Verwaltungsgerichtshofes, der Präsidentin oder des Präsidenten des Rechnungshofes und der oder des Vorsitzenden der Volksanwaltschaft.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40253488","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
+<!-- {"label":"§ 175","id":"NOR40256457","since":"2023-11-16","amended_by":"BGBl. I Nr. 137/2023"} -->
 
 **Inkrafttreten**
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
@@ -6375,6 +6381,7 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 121 Abs. 8 tritt mi
 - 3. § 20c Abs. 1 bis 3 und 5 Z 1, § 20e samt Überschrift, § 28 Abs. 1 und 3, § 29 Abs. 2, § 30 Abs. 1, § 31 Abs. 2, § 34 Abs. 1 und 1a, § 40a Abs. 1, § 40b Abs. 2, § 40c Abs. 1, § 48 Abs. 1, § 48a Abs. 1, § 49 Abs. 2 und 2a, § 50 Abs. 3 und 4, § 52 Abs. 1, § 53b Abs. 1, § 54c Abs. 1 und 3, § 54d Abs. 2, § 55 Abs. 1, § 56, § 57 Abs. 2, § 58 Abs. 4, 6 und 9, § 59 Abs. 2, § 59a Abs. 1 bis 3 und Abs. 5a Z 2, § 59b, § 60 Abs. 1a, 3 und 4, § 60a Abs. 2, § 61 Abs. 8, § 61a Abs. 1, § 61b Abs. 1, § 61c Abs. 1, § 61d Abs. 1, § 61e Abs. 1 und 2, § 62 Abs. 2, § 63 Abs. 2, § 63b Abs. 4 und 8, § 63d Abs. 1 und 2, § 65 Abs. 1, § 66 Abs. 1, § 72, § 73 Abs. 2, § 74 Abs. 1, § 74a Abs. 1, § 75 Abs. 1 und 1a, § 81 Abs. 2, § 83 Abs. 1, § 85 Abs. 1, § 86 Abs. 2, § 87 Abs. 2, § 89 Abs. 1, § 91 Abs. 1, § 92 Abs. 1 und 1a, § 98 Abs. 2, § 101 Abs. 2 Z 2 bis 6, § 101a Abs. 5, § 109, § 110, § 111 Abs. 2, § 112 Abs. 1, § 115 Abs. 1, § 117a Abs. 2, § 117b Abs. 2, § 117c Abs. 1 und 3, § 117e Abs. 1 und 1a, § 118 Abs. 3, 4 und 5, § 120 Abs. 1, § 123 Abs. 2, § 124 Abs. 2, § 130, § 131 Abs. 1 und 2, § 138 Z 3, § 140 Abs. 1 und 3, § 141, § 142 Abs. 1, § 143 Abs. 1, § 150, § 151 Abs. 1, § 152 Abs. 1, § 153 Abs. 2, § 164 Abs. 1, § 170a samt Überschrift sowie der Entfall des § 169e Abs. 1 mit 1. Jänner 2023.
 (108) § 12k Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 206/2022 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (109) § 12k samt Überschrift tritt mit Ablauf des 30. Juni 2023 außer Kraft.
+(110) § 2 Z 5 lit. b, § 169f Abs. 4a, 4b, 9 und 10, § 169g Abs. 1, Abs. 3 Z 1, Z 4 und Abs. 4 sowie der Entfall des § 169g Abs. 5 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2023 treten mit dem der Kundmachung folgenden Tag in Kraft. Die sich aus diesen Änderungen des GehG ergebende Erhöhung der nach § 17 Abs. 6, 6a und 7 Poststrukturgesetz – PTSG, BGBl. Nr. 201/1996, zuletzt geändert durch BGBl. I Nr. 153/2020, dem Bund zu ersetzenden Beträge bleibt bei der Anwendung der vorgenannten Bestimmungen des PTSG unberücksichtigt.
 (________________
 Anm. 1: Endtermin verlängert:
 gemäß BGBl. II Nr. 136/2021 bis zum Ablauf des 31.5.2021);
