@@ -173,7 +173,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 0,86 Euro)
 § 20. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres, hinsichtlich des § 5 im Einvernehmen mit dem Bundesminister für europäische und internationale Angelegenheiten und dem Bundesminister für Landesverteidigung und Sport und hinsichtlich des § 19 Abs. 1 im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40250982","since":"2023-02-25","amended_by":"BGBl. I Nr. 7/2023"} -->
+<!-- {"label":"§ 21","id":"NOR40256592","since":"2023-11-16","amended_by":"BGBl. I Nr. 130/2023"} -->
 
 § 21. (1) § 9 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
 (2) § 5 Abs. 1 und § 6 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 90/2003 treten mit 1. Jänner 2004 in Kraft.
@@ -186,6 +186,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 0,86 Euro)
 (9) § 6 Abs. 3 und § 19 Abs. 3 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 (10) § 5 Abs. 1, § 19 Abs. 4 sowie die Anlage 1 in der Fassung des Wahlrechtsänderungsgesetzes 2022, BGBl. I Nr. 101/2022, treten mit Ablauf des Tages der Kundmachung in Kraft.
 (11) § 12 Abs. 1, § 18 Abs. 1 und 2 sowie die Anlagen 1 bis 4 in der Fassung des Wahlrechtsänderungsgesetzes 2023, BGBl. I Nr. 7/2023, treten mit 1. Jänner 2024 in Kraft.
+(12) § 8 und § 11 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2023 treten mit 1. Jänner 2024 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40245557","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->

@@ -169,7 +169,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 0,86 Euro)
 (5) Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf alle Geschlechter in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40250996","since":"2023-02-25","amended_by":"BGBl. I Nr. 7/2023"} -->
+<!-- {"label":"§ 21","id":"NOR40256595","since":"2023-11-16","amended_by":"BGBl. I Nr. 130/2023"} -->
 
 § 21. (1) Mit der Vollziehung des § 2 Abs. 2 ist die Bundesregierung, mit der Vollziehung der übrigen Bestimmungen ist der Bundesminister für Inneres betraut; die Vollziehung des § 20 fällt bezüglich der Bundesverwaltungsabgaben in die Zuständigkeit des Bundesministers für Finanzen.
 (2) § 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 tritt mit 1. Jänner 2002 in Kraft.
@@ -183,6 +183,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 0,86 Euro)
 (10) § 6 Abs. 3 und § 20 Abs. 4 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, treten mit 25. Mai 2018 in Kraft.
 (11) § 5, § 20 Abs. 5 sowie die Anlage 1 in der Fassung des Wahlrechtsänderungsgesetzes 2022, BGBl. I Nr. 101/2022, treten mit Ablauf des Tages der Kundmachung in Kraft.
 (12) § 13 Abs. 1, § 19 Abs. 1 und 2 sowie die Anlagen 1 bis 3 in der Fassung des Wahlrechtsänderungsgesetzes 2023, BGBl. I Nr. 7/2023, treten mit 1. Jänner 2024 in Kraft.
+(13) § 8 und § 12 Abs. 3 (Anm.: offensichtlich gemeint § 12 Abs. 2) in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2023 treten mit 1. Jänner 2024 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40245553","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
