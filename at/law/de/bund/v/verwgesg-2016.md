@@ -350,10 +350,10 @@ Die Genehmigung ist zu widerrufen, wenn die Voraussetzungen wegfallen oder die V
 (6) Die Aufsichtsbehörde veröffentlicht auf ihrer Website jährlich einen Bericht über das Ausmaß und die Verwendung der Einnahmen, die nach Abs. 2 im Vorjahr sozialen und kulturellen Zwecken dienenden Einrichtungen zugeführt wurden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40181162","since":"2016-06-01"} -->
+<!-- {"label":"§ 34","id":"NOR40256416","since":"2023-11-16","amended_by":"BGBl. I Nr. 138/2023"} -->
 
 **Verteilung**
-§ 34. (1) Verwertungsgesellschaften haben für die Verteilung auf der Grundlage der von ihren Mitgliederhauptversammlungen beschlossenen allgemeinen Grundsätze feste Regeln aufzustellen, die ein willkürliches Vorgehen ausschließen (Verteilungsregeln). In den Verteilungsregeln können kulturell hochwertige Werke oder Schutzgegenstände höher als andere und Originalwerke höher als Bearbeitungen bewertet werden. Verwertungsgesellschaften, denen Urheber und Inhaber abgeleiteter Rechte angehören, können bei der Verteilung Angehörige beider Gruppen unabhängig davon berücksichtigen, wer die Rechte in die Verwertungsgesellschaft eingebracht hat.
+§ 34. (1) Verwertungsgesellschaften haben für die Verteilung auf der Grundlage der von ihren Mitgliederhauptversammlungen beschlossenen allgemeinen Grundsätze feste Regeln aufzustellen, die ein willkürliches Vorgehen ausschließen (Verteilungsregeln). In den Verteilungsregeln können kulturell hochwertige Werke oder Schutzgegenstände höher als andere und Originalwerke höher als Bearbeitungen bewertet werden. Verwertungsgesellschaften, denen Urheber und Inhaber abgeleiteter Rechte angehören, können bei der Verteilung Angehörige beider Gruppen unabhängig davon berücksichtigen, wer die Rechte in die Verwertungsgesellschaft eingebracht hat. Ferner können Verwertungsgesellschaften, die das Recht der Weitersendung nach § 59a Abs. 1 UrhG wahrnehmen, bei der Verteilung des daraus eingenommenen Entgelts auch die gleichzeitige, vollständige und unveränderte Übermittlung von Rundfunksendungen des Österreichischen Rundfunks mitberücksichtigen.
 (2) Die Verteilung und die Ausschüttung an die Rechteinhaber und an andere Verwertungsgesellschaften sind regelmäßig, sorgfältig, korrekt und so schnell wie möglich durchzuführen. Sie sind möglichst genau und nachvollziehbar vorzunehmen, soweit dies mit vertretbarem Aufwand möglich ist.
 (3) Die Verteilung und die Ausschüttung sind spätestens neun Monate nach Ablauf des Geschäftsjahrs vorzunehmen, in dem die Einnahmen aus den Rechten und Ansprüchen eingezogen wurden. Bei Beträgen, die von anderen Verwertungsgesellschaften eingezogen wurden, hat dies spätestens sechs Monate nach Erhalt zu erfolgen.
 (4) Die Fristen nach Abs. 3 verlängern sich um die Zeit, die jeweils erforderlich ist, um der Verteilung und Ausschüttung entgegenstehende Hindernisse wie fehlende Nutzermeldungen oder mangelhafte Angaben über Werke und Rechteinhaber zu überwinden.
@@ -944,11 +944,12 @@ In den Fällen der Z 1 bis 3 erlischt das Amt erst mit der Feststellung durch de
 § 89. Verwertungsgesellschaften haben ihre Bezugsberechtigen bis zum 10. Oktober 2016 über ihre Rechte nach §§ 23, 24, 26 und 27 und die Bedingungen für die Ausübung des Rechts nach § 26 zu informieren; hiefür reicht es aus, dass die geänderten Bedingungen für Wahrnehmungsverträge auf ihren Websites zur Verfügung gestellt werden.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40181218","since":"2016-06-01"} -->
+<!-- {"label":"§ 90","id":"NOR40256417","since":"2023-11-16","amended_by":"BGBl. I Nr. 138/2023"} -->
 
 **Übergangsbestimmungen für Transparenz- und Berichtspflichten, Verteilung**
 § 90. (1) Die §§ 41, 42, 45 und 46 sind erstmals auf Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2015 beginnen.
 (2) §§ 30 bis 32, 34 und 35 gelten erstmals für Einnahmen, die in dem nach dem 31. Dezember 2016 beginnenden Geschäftsjahr erzielt wurden.
+(3) Die Nutzung der Möglichkeit des § 34 Abs. 1 letzter Satz idF BGBl I Nr. 138/2023 rechtfertigt keine Erhöhung der Vergütungen für die Weitersendung im Sinn des § 59a UrhG.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR40181219","since":"2016-06-01"} -->
