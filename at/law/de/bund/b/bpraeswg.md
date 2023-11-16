@@ -357,7 +357,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,28 Euro)
 (2) (Verfassungsbestimmung) Mit der Vollziehung des § 24a Abs. 9 bis 15 ist die Bundesregierung betraut.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40250971","since":"2023-02-25","amended_by":"BGBl. I Nr. 7/2023"} -->
+<!-- {"label":"§ 28","id":"NOR40256589","since":"2023-11-16","amended_by":"BGBl. I Nr. 130/2023"} -->
 
 § 28. (1) Die §§ 3 Abs. 1 und 3, 5 Abs. 2, 5a, 7, 8 Abs. 3 bis 5, 9 Abs. 1 (Anm.: fehlt Abs. 3), 10, 10a, 11 Abs. 1 (Anm.: richtig Abs. 2) und 3 bis 8, 12 Abs. 3 bis 5, 13 Abs. 1 und 3, 14, 15, 16 Abs. 1, 5 und 6, 17 bis 19, 24 Abs. 1 und 27 sowie die Anlagen 1, 4, 5 und 6 (Anm.: fehlt Anlage 7) in der Fassung des Bundesgesetzes BGBl. I Nr. 159/1998 treten am 1. Jänner 1999 in Kraft.
 (2) Die §§ 7 Abs. 9, 11 Abs. 7 und 23 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 98/2001 treten mit 1. Jänner 2002 in Kraft.
@@ -375,6 +375,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,28 Euro)
 (14) § 25a in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.
 (15) § 4, § 27 Abs. 1 sowie die Anlagen 1 und 7 in der Fassung des Wahlrechtsänderungsgesetzes 2022, BGBl. I Nr. 101/2022, treten mit Ablauf des Tages der Kundmachung in Kraft.
 (16) § 3 Abs. 2, § 5 Abs. 2, § 5a Abs. 2, 4, 6 bis 8, 13 und 16 bis 18, § 7 Abs. 2 und 7, § 9 Abs. 1, § 10 Abs. 1, 3 und 5 bis 8, § 10a Abs. 2 und 7, § 10b, § 11 Abs. 2, 3 und 5, § 12 Abs. 3, § 13 Abs. 1, § 14 Abs. 3, § 14a Abs. 1, 2 und 4, § 19 Abs. 1, § 24a Abs. 3 bis 5 und 7, § 25 Abs. 1 und 2 sowie die Anlagen 1 bis 7 in der Fassung des Wahlrechtsänderungsgesetzes 2023, BGBl. I Nr. 7/2023, treten mit 1. Jänner 2024 in Kraft. Zugleich tritt § 10a Abs. 3 außer Kraft.
+(17) § 13 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2023 tritt mit 1. Jänner 2024 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40245548","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
