@@ -5271,6 +5271,15 @@ Im Übrigen ist § 466 sinngemäß anzuwenden.
 **Inkrafttretens- und Übergangsbestimmung zum BGBl. I Nr. 77/2023**
 § 504. § 59a und § 389 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2023 treten mit 14. Juli 2023 in Kraft.
 
+## § 505
+<!-- {"label":"§ 505","id":"NOR40256434","since":"2023-11-16","amended_by":"BGBl. I Nr. 136/2023"} -->
+
+**Inkrafttreten und Übergangsbestimmungen zur Gerichtsvollzieher-Vergütungs-Novelle 2023**
+§ 505. (1) § 474 Abs. 1 Z 1 bis 4b in der Fassung der Gerichtsvollzieher-Vergütungs-Novelle 2023, BGBl. I Nr. 136/2023, treten mit 1. Jänner 2024 in Kraft und sind anzuwenden, wenn der Vollzugsauftrag nach dem 31. Dezember 2023 erteilt wird.
+(2) § 25a Abs. 3 und § 459 Abs. 2 Z 2, 3 und 4 in der Fassung der Gerichtsvollzieher-Vergütungs-Novelle 2023, BGBl. I Nr. 136/2023, treten mit 1. Jänner 2024 in Kraft.
+(3) § 461, § 462 samt Überschrift, § 464, § 465 Z 1 bis 3, § 466 samt Überschrift, § 467 Z 1 und 2, § 468, § 469 samt Überschrift, § 470 Z 1 und 2, § 471, § 472 samt Überschrift und § 473 in der Fassung der Gerichtsvollzieher-Vergütungs-Novelle 2023, BGBl. I Nr. 136/2023, treten mit 1. Jänner 2024 in Kraft und sind anzuwenden, wenn der vergütungsauslösende Sachverhalt nach dem 31. Dezember 2023 eintritt. Bei der Berechnung der Vergütung nach § 462 in bereits anhängigen Exekutionsverfahren ist so vorzugehen, als wären die an den Gerichtsvollzieher bisher insgesamt gezahlten oder von ihm weggenommenen Beträge bereits nach § 462 in der Fassung der Gerichtsvollzieher-Vergütungs-Novelle 2023, BGBl. I Nr. 136/2023, vergütet worden. Für bereits erreichte Vergütungsstufen steht keine neuerliche Vergütung zu.
+(4) § 457 Abs. 3 letzter Satz tritt mit Ablauf des 31. Dezember 2023 außer Kraft.
+
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR40009628","since":"2000-10-01"} -->
 
