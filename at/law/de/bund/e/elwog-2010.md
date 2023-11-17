@@ -13,12 +13,12 @@ language_status: "official"
 # Elektrizitätswirtschafts- und -organisationsgesetz 2010
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40254000","since":"2023-07-21","amended_by":"BGBl. I Nr. 94/2023"} -->
+<!-- {"label":"§ 1","id":"NOR40256764","since":"2023-11-17"} -->
 
 **1. Teil**
 **Grundsätze**
 **Kompetenzgrundlage und Vollziehung**
-§ 1. (Verfassungsbestimmung) Die Erlassung, Aufhebung und Vollziehung von Vorschriften, wie sie in § 2, § 3, § 8, § 9, § 10a, § 11, § 16 Abs. 2, § 16a bis § 16e, § 17a, § 18a, § 19, § 19a, § 20, § 22 Abs. 1, § 22a, § 23a bis § 23d, § 24 bis § 36, § 37 Abs. 7, § 38, § 39, § 48 bis § 65, § 69, § 72, § 73 Abs. 2 und 3, § 76, § 76a, § 77a bis § 79, § 81 bis § 84a, § 88 Abs. 2 bis 8, § 89, § 92 bis § 94, § 99 bis § 103, § 109 Abs. 2 bis 7, § 110 bis § 112, § 113 Abs. 1 und § 114 Abs. 1 und 3 enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich deren das B-VG etwas anderes bestimmt. Die in diesen Vorschriften geregelten Angelegenheiten können in unmittelbarer Bundesverwaltung besorgt werden.
+§ 1. (Verfassungsbestimmung) Die Erlassung, Aufhebung und Vollziehung von Vorschriften, wie sie in § 2, § 3, § 8, § 9, § 10a, § 11, § 16 Abs. 2, § 16a bis § 16e, § 17a, § 18a, § 19, § 19a, § 20, § 22 Abs. 1, § 22a, § 23a bis § 23d, § 24 bis § 36, § 37 Abs. 7, § 38, § 39, § 48 bis § 65, § 69, § 70a, § 72, § 73 Abs. 2 und 3, § 76, § 76a, § 77a bis § 79, § 81 bis § 84a, § 88 Abs. 2 bis 8, § 89, § 92 bis § 94, § 99 bis § 103, § 109 Abs. 2 bis 7, § 110 bis § 112, § 113 Abs. 1 und § 114 Abs. 1 und 3 enthalten sind, sind auch in den Belangen Bundessache, hinsichtlich deren das BVG etwas anderes bestimmt. Die in diesen Vorschriften geregelten Angelegenheiten können in unmittelbarer Bundesverwaltung besorgt werden.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40154970","since":"2013-09-01"} -->
@@ -1432,12 +1432,12 @@ Die Angaben sind durch den abgeschlossenen Netzzugangsvertrag sowie weitere geei
 (7) Die Regulierungsbehörde ist ermächtigt, sämtliche für den Lieferantenwechsel sowie die für die Neuanmeldung und die Abmeldung von Endverbrauchern maßgeblichen Verfahren durch Verordnung näher zu regeln. Die Regulierungsbehörde ist weiters ermächtigt, die Art und den Umfang der in Abs. 4 genannten Daten und die zur Erfüllung der genannten Zielsetzungen darüber hinausgehend erforderlichen weiteren Datenarten durch Verordnung zu regeln. Ebenso ist die Regulierungsbehörde ermächtigt, Mindestsicherheitsstandards für die Form der Datenübermittlung (Abs. 4 und 5) von Netzbetreibern und Lieferanten über die durch die Verrechnungsstelle betriebene Plattform sowie Einzelheiten der erforderlichen Datensicherheitsmaßnahmen, insbesondere der Protokollierung, durch Verordnung näher zu regeln. Die Regulierungsbehörde ist weiters ermächtigt, bestimmte Prozesse von der gemäß Abs. 4 erster und zweiter Satz vorgesehenen verpflichtenden, im Wege der von der Verrechnungsstelle zu betreibenden Plattform erfolgenden elektronischen Durchführung auszunehmen, wenn ihr die für eine einfachere und kosteneffizientere Abwicklung erforderlich scheint.
 
 ## § 76a
-<!-- {"label":"§ 76a","id":"NOR40254006","since":"2023-09-01","amended_by":"BGBl. I Nr. 94/2023"} -->
+<!-- {"label":"§ 76a","id":"NOR40256766","since":"2023-11-17"} -->
 
 **Information der Kunden über Wechselmöglichkeiten**
 § 76a. (1) Lieferanten haben ihre Kunden einmal jährlich in einem persönlich an sie gerichteten, gesonderten Informationsschreiben oder auf ihren Wunsch elektronisch auf die Möglichkeit eines Wechsels gemäß § 76 sowie den Tarifkalkulator der Regulierungsbehörde (§ 22 Z 3 E-ControlG) hinzuweisen.
 (2) Sind Bindungsfristen gemäß § 76 Abs. 1 3. Satz vertraglich vereinbart, haben Lieferanten ihre Kunden in einem persönlich an sie gerichteten, gesonderten Informationsschreiben oder auf ihren Wunsch elektronisch über das bevorstehende Ende der vertraglichen Bindung zu informieren. Die Information hat auf die Möglichkeit eines Wechsels gemäß § 76 sowie den Tarifkalkulator der Regulierungsbehörde (§ 22 Z 3 E-ControlG) hinzuweisen und zumindest vier Wochen vor Ende der Bindungsfrist zu erfolgen.
-(3) Sofern Lieferanten zum Zeitpunkt einer Information nach Abs. 1 oder 2 über ein Standardprodukt verfügen, welches im Hinblick auf den Energieverbrauch des jeweiligen Kunden während des letzten Vertragsjahres im Tarifkalkulator der Regulierungsbehörde als günstiger als das aktuell vereinbarte Produkt ausgewiesen ist, haben sie dem jeweiligen Kunden in der Information nach Abs. 1 oder 2 einen Umstieg auf dieses Standardprodukt anzubieten.
+(3) Sofern Lieferanten zum Zeitpunkt einer Information nach Abs. 1 oder 2 über ein Standardprodukt in der gleichen Produktkategorie verfügen, welches im Hinblick auf den Energieverbrauch des jeweiligen Kunden während des letzten Vertragsjahres aktuell im Tarifkalkulator der Regulierungsbehörde günstiger als das aktuell vereinbarte Produkt ausgewiesen ist, haben sie dem jeweiligen Kunden in der Information nach Abs. 1 oder 2 einen Umstieg auf dieses Standardprodukt anzubieten.
 (4) Abweichend von Abs. 1 und 2 können Informationen nach diesen Absätzen auch ohne ausdrücklichen Kundenwunsch elektronisch übermittelt werden, sofern die adressierten Kunden ihrem Lieferanten bereits den ausdrücklichen Wunsch mitgeteilt haben, dass sie Informationen gemäß § 80 Abs. 2 oder 2a oder § 81 Abs. 5 und Rechnungen gemäß § 81 Abs. 1 elektronisch übermittelt erhalten wollen.
 
 ## § 77
@@ -1511,7 +1511,7 @@ Die Darstellung dieser Ausweisung wird einheitlich für alle Versorger aus der H
 (9) Die Regulierungsbehörde veröffentlicht jährlich einen Bericht zu den Ergebnissen der Prüfung der Stromkennzeichnungsdokumentationen.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40254002","since":"2023-07-21","amended_by":"BGBl. I Nr. 94/2023"} -->
+<!-- {"label":"§ 80","id":"NOR40256767","since":"2023-11-17","amended_by":"BGBl. I Nr. 145/2023"} -->
 
 **Allgemeine Geschäftsbedingungen für die Belieferung mit elektrischer Energie**
 § 80. (1) (Grundsatzbestimmung) Versorger haben Allgemeine Geschäftsbedingungen für die Belieferung mit elektrischer Energie für Kunden, deren Verbrauch nicht über einen Lastprofilzähler gemessen wird, zu erstellen. Die Allgemeinen Geschäftsbedingungen sowie ihre Änderungen sind der Regulierungsbehörde vor ihrem In-Kraft-Treten in elektronischer Form anzuzeigen und in geeigneter Form zu veröffentlichen.
@@ -1529,7 +1529,7 @@ Die Darstellung dieser Ausweisung wird einheitlich für alle Versorger aus der H
 - 8. Modalitäten, zu welchen der Kunde verpflichtet ist, Teilbetragszahlungen zu leisten, wobei eine Zahlung zumindest zehn Mal jährlich jedenfalls anzubieten ist;
 - 9. Modalitäten, zu welchen Verbrauchern im Sinne des § 1 Abs. 1 Z 2 KSchG und Kleinunternehmern für den Fall einer aus einer Jahresabrechnung resultierenden Nachzahlung die Möglichkeit einer Ratenzahlung gemäß § 82 Abs. 2a einzuräumen ist.
 (4) (Grundsatzbestimmung) Die Versorger haben ihre Kunden nachweislich vor Abschluss eines Vertrages über die wesentlichen Vertragsinhalte zu informieren. Zu diesem Zweck ist dem Kunden ein Informationsblatt auszuhändigen. Dies gilt auch, wenn der Vertragsabschluss durch einen Vermittler angebahnt wird.
-(4a) Bietet ein Versorger Lieferverträge an, welche die Preisschwankungen auf den Spotmärkten, einschließlich der Day-Ahead- und Intraday-Märkte, in Intervallen widerspiegeln, die mindestens den Abrechnungsintervallen des jeweiligen Marktes entsprechen (Floater-Tarif), muss er Verbraucher im Sinne des § 1 Abs. 1 Z 2 KSchG und Kleinunternehmer nachweislich vor Abschluss des Vertrags über Chancen sowie Kosten und Risiken von Floater-Tarifen informieren. Der Abschluss eines solchen Liefervertrags ist nur mit ausdrücklicher Zustimmung der Verbraucher und Kleinunternehmen zulässig. Während der Vertragslaufzeit hat der Lieferant über auftretende Risiken sowie für seine Kunden nachteilige Preisentwicklungen und -erwartungen rechtzeitig und auf verständliche Weise zu informieren. Verträge nach dieser Bestimmung dürfen jederzeit unter Einhaltung der Frist gemäß § 76 Abs. 1 gekündigt werden
+(4a) Bietet ein Lieferant Lieferverträge an, welche die Preisschwankungen der Großhandelspreise widerspiegeln (Spotmarkt-Produkt oder andere Produkte mit automatischer Preisänderung), muss er Verbraucher im Sinne des § 1 Abs. 1 Z 2 KSchG und Kleinunternehmer nachweislich vor Abschluss des Vertrags über Chancen sowie Kosten und Risiken von diesen Produkten informieren. Der Abschluss eines solchen Liefervertrags ist nur mit ausdrücklicher Zustimmung der Verbraucher und Kleinunternehmen zulässig. Während der Vertragslaufzeit hat der Lieferant den Kunden laufend in geeigneter Weise über die Preisentwicklungen und über auftretende Risiken rechtzeitig und auf verständliche Weise zu informieren. Verträge nach dieser Bestimmung dürfen jederzeit unter Einhaltung der Frist gemäß § 76 Abs. 1 erster und zweiter Satz gekündigt werden.
 (5) Durch die Regelungen der Abs. 1 bis 4 bleiben die Bestimmungen des ABGB unberührt. Vorbehaltlich des Abs. 2a bleiben auch die Bestimmungen des KSchG unberührt.
 
 ## § 81
@@ -1990,7 +1990,7 @@ sind vom Gericht mit einer Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (4) Die Zuständigkeit zur Durchführung des Hauptverfahrens wegen Missbrauchs einer Insider- Information obliegt dem Landesgericht für Strafsachen Wien. Dies gilt auch für das Verfahren wegen einer Tat, die zugleich den Tatbestand des Missbrauchs einer Insider-Information und den einer gerichtlich strafbaren Handlung anderer Art erfüllt.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40254005","since":"2023-07-21","amended_by":"BGBl. I Nr. 94/2023"} -->
+<!-- {"label":"§ 109","id":"NOR40256769","since":"2023-11-17"} -->
 
 **15. Teil**
 **Übergangs- und Schlussbestimmungen**
@@ -2005,6 +2005,7 @@ sind vom Gericht mit einer Freiheitsstrafe bis zu drei Jahren zu bestrafen.
 (8) § 77b tritt mit Ablauf des 31. Dezember 2024 außer Kraft.
 (9) § 65 Abs. 2, § 80 Abs. 4a, § 81 Abs. 6 und § 99 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2023 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (10) § 76a und § 81 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 94/2023 treten mit 1. September 2023 in Kraft.
+(11) § 70a und § 99 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 145/2023 treten am 1. Oktober 2024 in Kraft und treten mit Ablauf des 30. September 2026 außer Kraft.
 
 ## § 110
 <!-- {"label":"§ 110","id":"NOR40194939","since":"2017-07-27","amended_by":"BGBl. I Nr. 108/2017"} -->
