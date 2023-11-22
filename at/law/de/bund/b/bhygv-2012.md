@@ -429,10 +429,15 @@ QA = Förderstrom, berechnet aufgrund der Beckenart und -abmessungen und dem jew
 (2) Der Nachweis des Färbetests ist aufzubewahren und auf Verlangen der Bezirksverwaltungsbehörde oder der/dem Sachverständigen für Hygiene vorzulegen.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40142589","since":"2012-10-01"} -->
+<!-- {"label":"§ 35","id":"NOR40257058","since":"2023-11-22","amended_by":"BGBl. II Nr. 333/2023"} -->
 
-§ 35. (1) Bei Becken mit Attraktionen darf ungeachtet § 34 der Förderstrom außerhalb der Öffnungszeiten auf QA reduziert werden.
-(2) Die Absenkung des Wasserspiegels außerhalb der Öffnungszeit ist nur dann zulässig, wenn sichergestellt ist, dass der zusätzliche Wasserkreislauf ausreichend gespült wird und vor Beginn der Öffnungszeit mindestens eine Umwälzperiode im Normalbetrieb gefahren wird.
+§ 35. (1) Bei Becken mit Attraktionen darf der Förderstrom ungeachtet § 34 wie folgt reduziert werden:
+- 1. außerhalb der Öffnungszeiten auf QA sowie
+- 2. während der Öffnungszeiten
+  - a) wenn ∑QZ ≤ QA x 0,5 auf QA und
+  - b) wenn ∑QZ QA x 0,5 auf QA + ∑QZ x 0,5.
+Für die Auslegung der Wasseraufbereitung ist jedenfalls QG gemäß § 15 Abs. 1 heranzuziehen. Die Gleichmäßigkeit der Beckendurchströmung ist durch einen Färbetest gemäß § 44 Abs. 1 Z 2 nachzuweisen.
+(2) Die Absenkung des Wasserspiegels außerhalb der Öffnungszeiten ist nur dann zulässig, wenn dafür ein gesonderter Färbetest mit einer Färbezeit von maximal 20 Minuten durchgeführt wurde und sichergestellt ist, dass der dafür erforderliche Wasserkreislauf ausreichend gespült und vor Beginn der Öffnungszeiten mindestens eine Umwälzperiode im Normalbetrieb über die Überlaufrinne gefahren wird. Das Ausgleichsbecken muss während des Betriebes mit abgesenktem Wasserspiegel in den Umwälzkreislauf eingebunden sein.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40142590","since":"2012-10-01"} -->
@@ -1142,16 +1147,18 @@ die Badewasserproben nach Z 1 lit. b und Z 2 sind an einer repräsentativen Stel
 (4) Ab 1. Jänner 2020 dürfen Warmsprudelwannen (Whirlwannen) ohne automatische Dosieranlage gemäß § 53 nicht mehr betrieben werden.
 
 ## § 106
-<!-- {"label":"§ 106","id":"NOR40142660","since":"2012-10-01"} -->
+<!-- {"label":"§ 106","id":"NOR40257059","since":"2023-11-22","amended_by":"BGBl. II Nr. 333/2023"} -->
 
 **Inkrafttreten**
 § 106. (1) Die Bäderhygieneverordnung 2012, BGBl. II Nr. 321/2012, tritt mit 1. Oktober 2012 in Kraft.
 (2) Die Bäderhygieneverordnung BGBl. II Nr. 420/1998 tritt mit Ablauf des 30. September 2012 außer Kraft, soweit sich aus den §§ 98 bis 105 nichts anderes ergibt.
+(3) § 35 und § 107 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 333/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 107
-<!-- {"label":"§ 107","id":"NOR40142661","since":"2012-10-01"} -->
+<!-- {"label":"§ 107","id":"NOR40257060","since":"2023-11-22","amended_by":"BGBl. II Nr. 333/2023"} -->
 
-§ 107. Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998 S. 37, zuletzt geändert durch die Richtlinie 2006/96/EG, ABl. Nr. L 363 vom 20.12.2006 S. 81, der Europäischen Kommission unter Notifikationsnummer 2012/371/A, notifiziert.
+§ 107. (1) Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998 S. 37, zuletzt geändert durch die Richtlinie 2006/96/EG, ABl. Nr. L 363 vom 20.12.2006 S. 81, der Europäischen Kommission unter Notifikationsnummer 2012/371/A, notifiziert.
+(2) Die Verordnung BGBl. II Nr. 333/2023 wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, der Europäischen Kommission unter Notifikationsnummer 2023/0231/A, notifiziert.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40142663","since":"2012-10-01"} -->
