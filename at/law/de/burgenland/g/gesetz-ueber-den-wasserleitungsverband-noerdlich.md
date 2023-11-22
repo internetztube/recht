@@ -317,6 +317,16 @@ Die Finanzgebarung hat nach den Grundsätzen der kaufmännischen Betriebsaufzeic
 (3) Der bei der Ablesung ermittelte Wasserzählerstand ist die Grundlage für die Berechnung des Wasserverbrauches. Musste der Verbrauch geschätzt werden, so ist nach Wegfall der Behinderung der tatsächlich festgestellte Verbrauch der Abrechnung zugrunde zu legen. Die Höhe der vierteljährlichen Akontierungen richtet sich nach dem Wasserverbrauch der letzten Ableseperiode und der monatlich anfallenden Grundgebühr.
 (4) Der oder die Gebührenpflichtige hat keinen Anspruch auf eine Ermäßigung der Grundgebühr und der Wasserbezugsgebühr, wenn der Wasserbezug eingeschränkt wird, bei Druckabfall und bei einer nicht gesundheitsschädlichen Änderung der Wasserbeschaffenheit.
 
+## § 28a
+<!-- {"label":"§ 28a","id":"LBG40025966","since":"2023-11-22","amended_by":"LGBl. Nr. 80/2023"} -->
+
+**§ 28a**
+**Information über den Wasserpreis**
+(1) Der Verband, der Gebühren für den Bezug von Wasser für den menschlichen Gebrauch im Sinne der finanzausgleichsrechtlichen Vorschriften vorschreibt, hat die Abgabepflichtigen in Bezug auf die laufenden Gebühren regelmäßig, jedoch mindestens einmal jährlich, über den Wasserpreis pro Liter und Kubikmeter zu informieren.
+(2) Stellt der Verband mindestens 10 000 m³ Wasser pro Tag bereit oder versorgt er mindestens 50 000 Personen mit Wasser, hat er weiters mindestens einmal jährlich über die Struktur der Benützungsgebühren pro Kubikmeter Wasser zu informieren. Dabei sind die fixen und die variablen Kosten sowie, sofern der Verband Maßnahmen zur Verbesserung oder Aufrechterhaltung des Zugangs zu Wasser für den menschlichen Gebrauch im Sinne des Art. 16 der Richtlinie (EU) 2020/2184 getroffen hat, auch die hierfür anfallenden Kosten zu berücksichtigen.
+(3) Die Informationen können auf jede geeignete und leicht zugängliche Weise, insbesondere im Rahmen der Gebührenvorschreibung erfolgen. Die Informationen können in digitaler Form erfolgen, der die Abgabenpflichtigen dem Verband gegenüber zugestimmt haben.
+(4) Zum Zweck der Information über den Wasserpreis gemäß Abs. 1 und 2 dürfen Identifikationsdaten (Name, Geburtsdatum und Adresse) und Erreichbarkeitsdaten (Telefonnummer und E-Mail-Adresse) der Abgabenpflichtigen verarbeitet werden, sofern diese Daten hierzu erforderlich sind.
+
 ## § 29
 <!-- {"label":"§ 29","id":"LBG40019221","since":"2017-07-01","amended_by":"LGBl. Nr. 33/2017"} -->
 
@@ -382,12 +392,12 @@ Aufsichtsbehörde ist die Landesregierung. Eine Genehmigung der Landesregierung 
 Wer durch den Bescheid des Vorstandes in seinen Rechten verletzt zu sein behauptet, kann innerhalb von vier Wochen nach Zustellung des Bescheides Beschwerde an das Landesverwaltungsgericht erheben.
 
 ## § 37
-<!-- {"label":"§ 37","id":"LBG40019226","since":"2017-07-01","amended_by":"LGBl. Nr. 33/2017"} -->
+<!-- {"label":"§ 37","id":"LBG40025969","since":"2023-11-22","amended_by":"LGBl. Nr. 80/2023"} -->
 
 **5. ABSCHNITT**
 **§ 37**
 **Strafbestimmungen**
-Eine Verwaltungsübertretung begeht, wer
+(1) Eine Verwaltungsübertretung begeht, wer
 - 1. aus der Verbandswasserleitung ohne Bewilligung des Verbandes oder unter Umgehung des Wasserzählers Wasser entnimmt,
 - 2. den Einbau eines Wasserzählers behindert, den Zugang zu einem Wasserzähler oder dessen Austausch erschwert oder verhindert, einen eingebauten Wasserzähler beschädigt, in seiner Funktionsweise beeinträchtigt oder entfernt,
 - 3. den Zugang zur oder die Sanierung der Anschlussleitung erschwert oder verhindert,
@@ -399,6 +409,7 @@ Eine Verwaltungsübertretung begeht, wer
 - 9. vom Verband gemäß Wasserleitungsordnung festgestellte Mängel an der Versorgungsanlage trotz Auftrag nicht beheben lässt,
 - 10. durch Handlung, Duldung oder Unterlassung oder dauerhaften Nichtbezug von Wasser die Qualität des Wassers im Leitungsnetz beeinträchtigt oder gefährdet,
 oder diesen rechtswidrigen Zustand aufrecht hält. Diese Übertretungen sind von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis 720 Euro zu bestrafen.
+(2) Kommt der Verband seiner Informationspflicht gemäß § 28a nicht ordnungsgemäß nach, so ist er wegen dieser Verwaltungsübertretung von der Bezirksverwaltungsbehörde mit einer Geldstrafe bis zu 3 600 Euro zu bestrafen.
 
 ## § 38
 <!-- {"label":"§ 38","id":"LBG40008034","since":"2007-12-01"} -->
@@ -415,7 +426,7 @@ Die in diesem Gesetz geregelten Aufgaben der Gemeinden und des Verbandes sind so
 Der „Wasserleitungsverband Nördliches Burgenland“ im Sinne dieses Gesetzes ist Gesamtrechtsnachfolger des mit Landesgesetz vom 12. 7. 1956, LGBl. 10/1956, gebildeten Verbandes.
 
 ## § 40
-<!-- {"label":"§ 40","id":"LBG40019227","since":"2017-07-01","amended_by":"LGBl. Nr. 33/2017"} -->
+<!-- {"label":"§ 40","id":"LBG40025968","since":"2023-11-22","amended_by":"LGBl. Nr. 80/2023"} -->
 
 **§ 40**
 **Inkrafttreten, Außerkrafttreten**
@@ -425,3 +436,11 @@ Der „Wasserleitungsverband Nördliches Burgenland“ im Sinne dieses Gesetzes 
 (4) §§ 36 und 37 in der Fassung des Gesetzes LGBl. Nr. 79/2013 treten mit 1. Jänner 2014 in Kraft.
 (5) § 1 Abs. 3 und § 40 in der Fassung des Gesetzes LGBl. Nr. 59/2014 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (6) §§ 1a, 3 Abs. 2, § 4 Abs. 1 bis 3, § 5 Abs. 2, 3 bis 6, § 6 Abs. 1, § 7 Abs. 1 und 2, § 8 Abs. 2, 2a, 4 und 5, § 9 Abs. 2, § 10 Abs. 2, §§ 11, 12 Abs. 2, § 15 Abs. 1 und 4, § 18 Abs. 2, § 19 Abs. 1, § 20 Abs. 2, § 21 Abs. 1 und 2, § 22 Abs. 1, § 23 Abs. 3 bis 5, § 24 Abs. 2 und 3, § 25 Abs. 1, §§ 26, 27 Abs. 1, 3, 4, 6 und 7, § 28 Abs. 1 und 3, §§ 29, 31 Abs. 1, die Überschrift zu § 32, § 32 Abs. 1, 2 und 4, § 33 Abs. 3, §§ 34 und 37 in der Fassung des Gesetzes LGBl. Nr. 33/2017 treten mit 1. Juli 2017 in Kraft; gleichzeitig entfallen die §§ 14 und 33 Abs. 4 und 5.
+(7) §§ 28a, 37 und 41 in der Fassung des Gesetzes LGBl. Nr. 80/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
+
+## § 41
+<!-- {"label":"§ 41","id":"LBG40025967","since":"2023-11-22","amended_by":"LGBl. Nr. 80/2023"} -->
+
+**§ 41**
+**Umsetzungshinweis**
+Mit dem Gesetz LGBl. Nr. 80/2023 wird die Richtlinie (EU) 2020/2184 über die Qualität von Wasser für den menschlichen Gebrauch, ABl. Nr. L 435 vom 23.12.2020 S. 1, umgesetzt.
