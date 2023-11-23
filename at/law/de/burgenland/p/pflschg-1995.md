@@ -383,13 +383,14 @@ Die Zahl der Schülerinnen und Schüler in einer Klasse einer Polytechnischen Sc
 (4) Über die Organisationsform gemäß Abs. 1 und 2 entscheidet die Bildungsdirektion nach Anhörung des Schulerhalters.
 
 ## § 28
-<!-- {"label":"§ 28","id":"LBG40020165","since":"2018-09-01","amended_by":"LGBl. Nr. 44/2018"} -->
+<!-- {"label":"§ 28","id":"LBG40025970","since":"2023-11-23","amended_by":"LGBl. Nr. 81/2023"} -->
 
 **§ 28**
 **Lehrer**
 (1) Der Unterricht in den Berufsschulklassen ist durch Fachlehrer zu erteilen.
 (2) Für jede Berufsschule sind ein Leiter, nach Maßgabe der dienstrechtlichen Vorschriften auch ein Stellvertreter des Leiters, sowie die erforderlichen weiteren Lehrer zu bestellen.
 (2a) Wenn Schulen im organisatorischen Verbund mit anderen Schulen als Schulcluster geführt werden, ist unter Leiter im Sinne des Abs. 1 die Leiterin oder der Leiter des Schulclusters zu verstehen, die oder der bestimmte Angelegenheiten im Einzelfall allenfalls bestellten Bereichsleiterinnen oder Bereichsleitern der am Schulcluster beteiligten Schulen übertragen kann.
+(2b) An Berufsschulen, an welchen der Unterricht für Pflegeassistenzberufe erfolgt, hat der Unterricht in fachtheoretischen und fachpraktischen Unterrichtsgegenständen durch Fachlehrer, die zur Unterrichtserteilung nach den Regelungen der Pflegeassistenzberufe-Ausbildungsverordnung - PA-PFA-AV, BGBl. II Nr. 301/2016, befähigt sind, zu erfolgen.
 (3) Die Bestimmungen des § 12 Abs. 3 sind anzuwenden.
 
 ## § 29
@@ -566,11 +567,11 @@ würde.
 (3) Die Schulen, insbesondere die Volksschulen, Mittelschulen und Sonderschulen, die Polytechnischen Schulen sowie die Berufsschulen, haben nach Tunlichkeit mit einem Turn- und Spielplatz und - vor allem die Mittelschulen - mit einem Turnsaal, ferner nach Bedarf mit einer Schulküche, einer Schulwerkstätte und einem Schulgarten, die Polytechnischen Schulen sowie die Berufsschulen mit den für die praktischen Unterrichtsgegenstände erforderlichen Lehrwerkstätten und Unterrichtsräumen ausgestattet zu sein. Die Bildungsdirektion hat nähere Vorschriften über den Bau und die Einrichtung der öffentlichen Pflichtschulen durch Verordnung zu regeln; diese Vorschriften haben Bestimmungen über Lage, Ausmaß und Anlage der Gebäude und sonstigen Schulliegenschaften sowie über Art, Größe, Belichtung, Beleuchtung, Belüftung, Beheizung und Einrichtung der Räume sowie über die Wasserversorgung und barrierefreie Gestaltung zu enthalten.
 
 ## § 40
-<!-- {"label":"§ 40","id":"LBG40025292","since":"2023-01-26","amended_by":"LGBl. Nr. 4/2023"} -->
+<!-- {"label":"§ 40","id":"LBG40025971","since":"2023-11-23","amended_by":"LGBl. Nr. 81/2023"} -->
 
 **§ 40**
 **Bauplatz-, Bauplan- und Verwendungsbewilligung; Widmung, widmungsgemäße Verwendung und Entwidmung**
-(1) Plätze, Gebäude, einzelne Räume oder sonstige Liegenschaften oder Liegenschaftsteile dürfen für Schulzwecke nur in Verwendung genommen werden, wenn die Bildungsdirektion die Bewilligung hiefür erteilt hat. Im Bewilligungsverfahren hat eine durch Augenschein vorzunehmende Überprüfung durch eine Kommission stattzufinden, der jedenfalls eine Bedienstete oder ein Bediensteter des Schulqualitätsmanagements, eine Amtsärztin oder ein Amtsarzt und eine bautechnische Sachverständige oder ein bautechnischer Sachverständiger angehören.
+(1) Plätze, Gebäude, einzelne Räume oder sonstige Liegenschaften oder Liegenschaftsteile dürfen für Schulzwecke nur in Verwendung genommen werden, wenn die Bildungsdirektion die Bewilligung hiefür erteilt hat. Im Bewilligungsverfahren hat eine durch Augenschein vorzunehmende Überprüfung durch eine Kommission stattzufinden, der jedenfalls eine Bedienstete oder ein Bediensteter des Schulqualitätsmanagements, eine Amtsärztin oder ein Amtsarzt oder eine Angehörige oder ein Angehöriger des sonstigen medizinischen Fachpersonals und eine bautechnische Sachverständige oder ein bautechnischer Sachverständiger angehören.
 (2) Einer Bewilligung der Bildungsdirektion bedarf - unbeschadet der baurechtlichen Vorschriften - überdies der Bauplan der Herstellung sowie jeder baulichen Umgestaltung eines Schulgebäudes oder sonstiger Schulliegenschaften.
 (3) Nach erteilter Bewilligung gemäß Abs. 1 dürfen die in Betracht kommenden Baulichkeiten und Liegenschaften - soweit sich aus Abs. 4 und 5 nicht anderes ergibt - nur mehr für Schulzwecke verwendet werden.
 (4) Baulichkeiten und Liegenschaften, die gemäß Abs. 3 Schulzwecken gewidmet sind, darf der Schulerhalter - von Katastrophenfällen abgesehen - einer wenn auch nur vorübergehenden Mitverwendung für andere Zwecke nur mit vorheriger Bewilligung der Bildungsdirektion zuführen. Die Bewilligung ist zu versagen, wenn dadurch die Verwendung für Schulzwecke beeinträchtigt wird. Die Bildungsdirektion kann die Mitverwendung von Schulliegenschaften, insbesondere für Zwecke der Volksbildung oder der körperlichen Ertüchtigung generell durch Verordnung bewilligen, soweit dadurch die Verwendung für Schulzwecke nicht beeinträchtigt wird. Das ist jedenfalls dann nicht der Fall, wenn Betreuungsangebote in den Ferienzeiten erfolgen.
@@ -799,7 +800,7 @@ Die Bildungsdirektion kann zur Erprobung von Schulzeitregelungen Schulversuche d
 Die bestehenden Hauptschulen werden beginnend mit dem Schuljahr 2012/2013 nach Maßgabe des § 130a Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Gesetzes BGBl. I Nr. 129/2017, zu Neuen Mittelschulen weiterentwickelt. Dabei ist vom Fortbestand der bestehenden Schulen (Schulstandorte) auszugehen; jeweils bestehende Bewilligungen erstrecken sich fortan auf die Neue Mittelschule. Gleiches gilt für die Überleitung einer Neuen Mittelschule in eine Mittelschule mit 1. September 2020.
 
 ## § 58
-<!-- {"label":"§ 58","id":"LBG40025576","since":"2023-05-05","amended_by":"LGBl. Nr. 36/2023"} -->
+<!-- {"label":"§ 58","id":"LBG40025972","since":"2023-11-23","amended_by":"LGBl. Nr. 81/2023"} -->
 
 **§ 58**
 **Wirksamkeitsbeginn, Außerkrafttreten früherer Rechtsvorschriften**
@@ -843,19 +844,20 @@ hinsichtlich der 4. und 8. Schulstufe mit 1. September 1997,
 (19) In der Fassung des Gesetzes LGBl. Nr. 36/2023 treten in Kraft:
 - 1. § 7a Abs. 2 und § 59 mit dem der Kundmachung folgenden Tag;
 - 2. § 17b Abs. 2 und § 38 Abs. 3a mit 1. September 2023.
+(20) § 28 Abs. 2b, § 40 Abs. 1 und § 59 in der Fassung des Gesetzes LGBl. Nr. 81/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 59
-<!-- {"label":"§ 59","id":"LBG40025577","since":"2023-05-05","amended_by":"LGBl. Nr. 36/2023"} -->
+<!-- {"label":"§ 59","id":"LBG40025973","since":"2023-11-23","amended_by":"LGBl. Nr. 81/2023"} -->
 
 **§ 59**
 **Verweisungen**
 Soweit in diesem Landesgesetz auf Bundesgesetze verwiesen wird, sind diese, wenn nicht eine bestimmte Fassung angeführt ist, in folgender Fassung anzuwenden:
-- 1. Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2022;
-- 2. Pflichtschulerhaltungs-Grundsatzgesetz, BGBl. Nr. 163/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 165/2022;
-- 3. Landeslehrer-Dienstrechtsgesetz - LDG 1984, BGBl. Nr. 302/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 205/2022;
-- 4. Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2022;
+- 1. Schulorganisationsgesetz, BGBl. Nr. 242/1962, in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2023;
+- 2. Pflichtschulerhaltungs-Grundsatzgesetz, BGBl. Nr. 163/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2023;
+- 3. Landeslehrer-Dienstrechtsgesetz - LDG 1984, BGBl. Nr. 302/1984, in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2023;
+- 4. Schulpflichtgesetz 1985, BGBl. Nr. 76/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2023;
 - 5. Schulzeitgesetz 1985, BGBl. Nr. 77/1985, in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2022;
-- 6. Schulunterrichtsgesetz - SchUG, BGBl. Nr. 472/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 227/2022;
+- 6. Schulunterrichtsgesetz - SchUG, BGBl. Nr. 472/1986, in der Fassung des Bundesgesetzes BGBl. I Nr. 37/2023;
 - 7. Minderheiten-Schulgesetz für das Burgenland, BGBl. Nr. 641/1994, in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018.
 
 ## Art. 2
