@@ -81,12 +81,12 @@ sicherstellen, wobei die Identität der betroffenen Person mit rechtlich zuläss
 - 7. „Kardinalität“: Anzahl der Elemente eines bestimmten Typs, die angegeben werden können oder müssen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40199712","since":"2017-12-16","amended_by":"BGBl. II Nr. 380/2017"} -->
+<!-- {"label":"§ 3","id":"NOR40257107","since":"2023-11-29","amended_by":"BGBl. II Nr. 339/2023"} -->
 
 **2. Abschnitt**
 **Widerspruchstelle und Serviceline**
 **Widerspruchstelle und ihre Aufgaben**
-§ 3. (1) Gemäß § 28 Abs. 2 Z 7 GTelG 2012 wird festgelegt, dass der Hauptverband der österreichischen Sozialversicherungsträger zur Sicherstellung der Wahrnehmung der Teilnehmer/innen/rechte gemäß den §§ 15 und 16 in Verbindung mit § 23 Abs. 2 Z 2 GTelG 2012 die Funktion der Widerspruchstelle im Wege des § 31d ASVG übernimmt.
+§ 3. (1) Gemäß § 28 Abs. 2 Z 7 GTelG 2012 wird festgelegt, dass der Dachverband der Sozialversicherungsträger zur Sicherstellung der Wahrnehmung der Teilnehmer/innen/rechte gemäß den §§ 15 und 16 in Verbindung mit § 23 Abs. 2 Z 2 GTelG 2012 die Funktion der Widerspruchstelle im Wege des § 31d ASVG übernimmt.
 (2) Die Aufgaben der Widerspruchstelle sind:
 - 1. Entgegennahme und Bearbeitung von schriftlichen Widersprüchen („Opt-Out“),
 - 2. Entgegennahme und Bearbeitung von schriftlichen Widerrufen gemäß § 15 Abs. 4 GTelG 2012 („Widerruf des Opt-Out“),
@@ -125,12 +125,12 @@ sicherstellen, wobei die Identität der betroffenen Person mit rechtlich zuläss
 (8) Widersprüche gemäß § 15 Abs. 2 GTelG 2012 und Widerrufe gemäß § 15 Abs. 4 GTelG 2012 können nur ausdrücklich erklärt werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40213311","since":"2019-02-27","amended_by":"BGBl. II Nr. 54/2019"} -->
+<!-- {"label":"§ 5","id":"NOR40257108","since":"2023-11-29","amended_by":"BGBl. II Nr. 339/2023"} -->
 
 **Identifikation von Mitarbeiter/inne/n der Widerspruchstelle**
 § 5. (1) Mitarbeiter/innen der Widerspruchstelle dürfen nur tätig werden, wenn ihre eindeutige Identität (§ 2 Z 2 E-GovG) festgestellt wurde.
 (2) Mitarbeiter/innen der Widerspruchstelle dürfen gemäß § 14 Abs. 3 Z 1 GTelG 2012 durch ELGA verfügbar gemachte ELGA-Gesundheitsdaten weder verlangen, noch auf sie zugreifen noch diese verarbeiten.
-(3) Der Hauptverband der österreichischen Sozialversicherungsträger hat organisatorisch sicherzustellen, dass der Zugriff der Mitarbeiter/innen der Widerspruchstelle auf ELGA-Gesundheitsdaten ausgeschlossen ist.
+(3) Der Dachverband der Sozialversicherungsträger hat organisatorisch sicherzustellen, dass der Zugriff der Mitarbeiter/innen der Widerspruchstelle auf ELGA-Gesundheitsdaten ausgeschlossen ist.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40213312","since":"2019-02-27","amended_by":"BGBl. II Nr. 54/2019"} -->
@@ -141,7 +141,7 @@ sicherstellen, wobei die Identität der betroffenen Person mit rechtlich zuläss
 (3) Die Mitarbeiter/innen der Widerspruchstelle haben vor Aufnahme ihrer Tätigkeit ein Dokument zu unterschreiben, in dem sie bestätigen, die Pflicht gemäß Abs. 1 zu erfüllen und die Belehrung gemäß Abs. 2 erhalten zu haben.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40170386","since":"2015-05-15"} -->
+<!-- {"label":"§ 7","id":"NOR40257109","since":"2023-11-29","amended_by":"BGBl. II Nr. 339/2023"} -->
 
 **Art und Bearbeitung von Willenserklärungen**
 § 7. (1) Bei der Entgegennahme von Widersprüchen bzw. Widerrufen („Willenserklärungen“) hat die Widerspruchstelle insbesondere darauf zu achten, dass die eindeutige Identität (§ 2 Z 2 E-GovG) der Erklärenden sichergestellt ist, andernfalls hat die Widerspruchstelle gemäß § 3 Abs. 2 Z 4 bei der erklärenden Person eine entsprechende Nachfrage durchzuführen.
@@ -150,13 +150,13 @@ sicherstellen, wobei die Identität der betroffenen Person mit rechtlich zuläss
 - 2. bei der Widerspruchstelle schriftlich eingebrachten Willenserklärungen.
 (3) Vollständige im Zugangsportal eingebrachte Widersprüche bzw. Widerrufe gemäß Abs. 2 Z 1 werden sofort mit ihrer Eintragung rechtswirksam. Die/Der Erklärende erhält unmittelbar nach Eingabe ihrer/seiner Willenserklärung eine entsprechende Bestätigung im Zugangsportal. Bei der Widerspruchstelle schriftlich eingebrachte Widersprüche bzw. Widerrufe gemäß Abs. 2 Z 2 werden mit Eintragung durch die Widerspruchstelle rechtswirksam. Die Widerspruchstelle hat in diesem Fall die Eintragung gegenüber den Erklärenden schriftlich gemäß § 3 Abs. 2 Z 3 zu bestätigen.
 (4) Nicht vollständige Widersprüche bzw. Widerrufe, die schriftlich abgegeben wurden, werden erst nach Einlangen der erforderlichen Ergänzungen sowie daraufhin erfolgter elektronischer Eintragung rechtswirksam.
-(5) Über Eingaben, denen nicht entsprochen wird, hat der Hauptverband der österreichischen Sozialversicherungsträger mittels Bescheid zu entscheiden.
+(5) Über Eingaben, denen nicht entsprochen wird, hat der Dachverband der Sozialversicherungsträger mittels Bescheid zu entscheiden.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40213313","since":"2019-02-27","amended_by":"BGBl. II Nr. 54/2019"} -->
+<!-- {"label":"§ 8","id":"NOR40257110","since":"2023-11-29","amended_by":"BGBl. II Nr. 339/2023"} -->
 
 **Serviceline**
-§ 8. (1) Gemäß § 28 Abs. 2 Z 9 GTelG 2012 wird festgelegt, dass der Hauptverband der österreichischen Sozialversicherungsträger zur Sicherstellung der Wahrnehmung der Teilnehmer/innen/rechte gemäß den §§ 15 und 16 in Verbindung mit § 23 Abs. 2 Z 2 GTelG 2012 die Funktion der Serviceline („Service-Center“) im Wege des § 31d ASVG übernimmt.
+§ 8. (1) Gemäß § 28 Abs. 2 Z 9 GTelG 2012 wird festgelegt, dass der Dachverband der Sozialversicherungsträger zur Sicherstellung der Wahrnehmung der Teilnehmer/innen/rechte gemäß den §§ 15 und 16 in Verbindung mit § 23 Abs. 2 Z 2 GTelG 2012 die Funktion der Serviceline („Service-Center“) im Wege des § 31d ASVG übernimmt.
 (2) Die Aufgaben der Serviceline sind:
 - 1. Entgegennahme und Beantwortung allgemeiner Fragen zu ELGA, sowohl telefonisch, als auch schriftlich, insbesondere zu den Teilnehmer/innen/rechten (§ 16 GTelG 2012),
 - 2. Entgegennahme und Beantwortung allgemeiner Fragen zu ELGA, sowohl telefonisch, als auch schriftlich für Gesundheitsdiensteanbieter,
@@ -168,7 +168,7 @@ sicherstellen, wobei die Identität der betroffenen Person mit rechtlich zuläss
 - 8. Auskunftserteilung über den Bearbeitungsstatus der Willenserklärung sowie
 - 9. Anfragen, die nicht in den Aufgabenbereich der Serviceline fallen, an die richtige Stelle im Sinne des § 6 Abs. 1 AVG zu verweisen.
 (3) Mitarbeiter/innen der Serviceline dürfen gemäß § 14 Abs. 3 Z 1 GTelG 2012 durch ELGA verfügbar gemachte ELGA-Gesundheitsdaten weder verlangen noch auf sie zugreifen noch diese verarbeiten.
-(4) Der Hauptverband der österreichischen Sozialversicherungsträger hat sicherzustellen, dass der Zugriff der Mitarbeiter/innen der Serviceline auf ELGA-Gesundheitsdaten ausgeschlossen ist.
+(4) Der Dachverband der Sozialversicherungsträger hat sicherzustellen, dass der Zugriff der Mitarbeiter/innen der Serviceline auf ELGA-Gesundheitsdaten ausgeschlossen ist.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40213314","since":"2019-02-27","amended_by":"BGBl. II Nr. 54/2019"} -->
@@ -246,7 +246,7 @@ sicherstellen, wobei die Identität der betroffenen Person mit rechtlich zuläss
 (3) Auskünfte über ELGA-Gesundheitsdaten sowie Protokolldaten gemäß § 22 GTelG 2012, die gemäß Abs. 1 Z 3 und 4 angefragt werden, dürfen nur erteilt werden, wenn sich die ELGA-Ombudsstelle – soweit organisatorisch möglich – unter Wahrung eines Vier-Augen-Prinzips von der eindeutigen Identität der anfragenden ELGA-Teilnehmerin/des anfragenden ELGA-Teilnehmers überzeugt hat. Sind in der ELGA-Ombudsstelle regelmäßig weniger als zwei Personen tätig, so hat die ELGA-Ombudsstelle mittels eines adäquaten innerorganisatorischen und schriftlich festgelegten Kontrollmechanismus die Durchführung der Identitätsfeststellungen gemäß Abs. 1 zu kontrollieren und sicherzustellen. Über die Identitätsfeststellungen sowie über die Durchführung eines innerorganisatorischen Kontrollmechanismus hat die ELGA-Ombudsstelle schriftliche Aufzeichnungen zu führen. Die Bundesministerin für Gesundheit hat dafür zu sorgen, dass regelmäßig risikobasierte Kontrollen durchgeführt werden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40213317","since":"2019-02-27","amended_by":"BGBl. II Nr. 54/2019"} -->
+<!-- {"label":"§ 14","id":"NOR40257111","since":"2023-11-29","amended_by":"BGBl. II Nr. 339/2023"} -->
 
 **4. Abschnitt**
 **Struktur, Format und Standards für ELGA-Gesundheitsdaten**
@@ -261,7 +261,7 @@ sicherstellen, wobei die Identität der betroffenen Person mit rechtlich zuläss
 - 1. bei Arzneispezialitäten mit deren ATC-Code (anatomisch-therapeutisch-chemisches Klassifikationssystem der Weltgesundheitsorganisation) und
 - 2. bei magistralen Zubereitungen mit deren Bezeichnung
 zu erfassen.
-(3) Anstelle der Erfassung von Handelsnamen bzw. Wirkstoff gemäß Abs. 1 Z 3 ist auch die Erfassung des Arzneimittels anhand eines eindeutigen Ordnungsbegriffs zulässig, wenn dieser eine eindeutige und unverwechselbare Bezeichnung des Arzneimittels, seiner Wirkungsweise und seiner Packungsgröße zulässt, wie etwa der Pharmazentralnummer oder anderer, nicht-proprietärer Nomenklaturen. Dabei sind im Sinne der Interoperabilität nach Möglichkeit auch in anderen Mitgliedstaaten der Europäischen Union verwendbare Identifikatoren heranzuziehen. Der Hauptverband der österreichischen Sozialversicherungsträger hat die entsprechende Erfassungsmöglichkeit anzubieten.
+(3) Anstelle der Erfassung von Handelsnamen bzw. Wirkstoff gemäß Abs. 1 Z 3 ist auch die Erfassung des Arzneimittels anhand eines eindeutigen Ordnungsbegriffs zulässig, wenn dieser eine eindeutige und unverwechselbare Bezeichnung des Arzneimittels, seiner Wirkungsweise und seiner Packungsgröße zulässt, wie etwa der Pharmazentralnummer oder anderer, nicht-proprietärer Nomenklaturen. Dabei sind im Sinne der Interoperabilität nach Möglichkeit auch in anderen Mitgliedstaaten der Europäischen Union verwendbare Identifikatoren heranzuziehen. Der Dachverband der Sozialversicherungsträger hat die entsprechende Erfassungsmöglichkeit anzubieten.
 (4) Datensätze zur Verordnung von Arzneimitteln gemäß § 2 Z 9 lit. b GTelG 2012 dürfen über Abs. 1 hinaus enthalten:
 - 1. Angaben zur Dauer der Gültigkeit und Abgabewiederholung der Verordnung,
 - 2. die Einnahmeregeln zum Zeitpunkt der Verordnung,
@@ -282,26 +282,27 @@ zu erfassen.
 (4) Aktualisierungen der Liste nicht verschreibungspflichtiger Arzneimittel sind von der Bundesministerin für Gesundheit unter www.gesundheit.gv.at zu veröffentlichen. Aktualisierte Listen dürfen ab dem Tag ihrer Veröffentlichung verwendet werden, spätestens sechs Monate nach ihrer Veröffentlichung müssen sie verwendet werden.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40241808","since":"2022-02-01","amended_by":"BGBl. II Nr. 35/2022"} -->
+<!-- {"label":"§ 16","id":"NOR40257112","since":"2023-11-29","amended_by":"BGBl. II Nr. 339/2023"} -->
 
 **Implementierungsleitfäden**
 § 16. (1) Inhalt, Struktur, Format und Codierung von ELGA-Gesundheitsdaten (§ 2 Z 9 lit. a und b GTelG 2012) sind in den folgenden Implementierungsleitfäden festgelegt:
 - 1. Allgemeiner CDA-Implementierungsleitfaden (Version 3),
 - 2. Implementierungsleitfaden Entlassungsbrief Ärztlich (Version 2.06),
 - 3. Implementierungsleitfaden Entlassungsbrief Pflege (Version 2.06),
-- 4. Implementierungsleitfaden Laborbefund (Version 2.06),
+- 4. Implementierungsleitfaden Labor- und Mikrobiologiebefund (Version 3),
 - 5. Implementierungsleitfaden Befund bildgebender Diagnostik (Version 2.06),
 - 6. Implementierungsleitfaden XDS Metadaten (Version 3),
 - 7. Implementierungsleitfaden E-Medikation (Version 2.06),
 - 8. Implementierungsleitfaden Pflegesituationsbericht (Version 2.06),
-- 9. Implementierungsleitfaden Ambulanzbefund (Version 1) sowie
-- 10. Implementierungsleitfaden Telemonitoring-Episodenbericht (Version 1).
+- 9. Implementierungsleitfaden Ambulanzbefund (Version 1),
+- 10. Implementierungsleitfaden Telemonitoring-Episodenbericht (Version 1) sowie
+- 11. Implementierungsleitfaden KOS (Version 1).
 (2) Medizinische Dokumente und Medikationsdaten haben alle Felder zu enthalten, die in den Implementierungsleitfäden mit den Konformitätskriterien „Mandatory“ [M], „Required“ [R] oder „Fixed“ [F] bezeichnet sind und für die eine minimale Kardinalität von 1 angegeben ist. Die eingehaltene ELGA-Interoperabilitätsstufe ergibt sich aus der tatsächlichen Verwendung von Feldern, die in den Implementierungsleitfäden mit den Konformitätskriterien „Mandatory“ [M], „Required“ [R] oder „Fixed“ [F] bezeichnet sind.
 (3) Die Implementierungsleitfäden gemäß Abs. 1, deren Prüfsummen sowie ihre eindeutigen Kennungen (OID gemäß § 10 Abs. 5 GTelG 2012) sind von der Bundesministerin für Gesundheit unter www.gesundheit.gv.at zu veröffentlichen.
 (4) Aktualisierungen, welche die Konformitätskriterien „Mandatory“ [M], „Required“ [R] oder „Fixed“ [F] betreffen und für die eine minimale Kardinalität von 1 angegeben ist („Hauptversionen“), sind im Rahmen dieser Verordnung kundzumachen. Andere Aktualisierungen („Nebenversionen“) dürfen auch ohne Änderung dieser Verordnung unter www.gesundheit.gv.at veröffentlicht und verwendet werden.
-(5) Implementierungsleitfäden gemäß Abs. 1 Z 1 bis 8 und die diese betreffenden Hauptversionen dürfen mit Inkrafttreten der Verordnung, mit welcher sie erstmals verordnet werden, verwendet werden. Spätestens nach einer Übergangsfrist von 18 Monaten müssen sie verwendet werden. Implementierungsleitfäden gemäß Abs. 1 Z 9 und 10 und die diese betreffenden Hauptversionen dürfen mit Inkrafttreten der Verordnung, mit welcher sie erstmals verordnet werden, verwendet werden.
+(5) Implementierungsleitfäden gemäß Abs. 1 Z 1 bis 8 und die diese betreffenden Hauptversionen dürfen mit Inkrafttreten der Verordnung, mit welcher sie erstmals verordnet werden, verwendet werden. Spätestens nach einer Übergangsfrist von 18 Monaten müssen sie verwendet werden. Implementierungsleitfäden gemäß Abs. 1 Z 9 bis 11 und die diese betreffenden Hauptversionen dürfen mit Inkrafttreten der Verordnung, mit welcher sie erstmals verordnet werden, verwendet werden.
 (6) Nach der Veröffentlichung einer Hauptversion darf die dieser Hauptversion vorangegangene Hauptversion während der Übergangsfrist gemäß Abs. 5 weiterverwendet werden.
-(7) Die Verwendung der Implementierungsleitfäden gemäß Abs. 1 Z 9 und 10 ist innerhalb eines Jahres ab Inkrafttreten dieser Verordnung von der ELGA GmbH zu evaluieren.
+(7) Die Verwendung der Implementierungsleitfäden gemäß Abs. 1 Z 9 bis 11 ist innerhalb eines Jahres ab Inkrafttreten dieser Verordnung von der ELGA GmbH zu evaluieren.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR40213318","since":"2019-02-27","amended_by":"BGBl. II Nr. 54/2019"} -->
@@ -556,7 +557,7 @@ gültig sein.
 Für Vertragsärztinnen und Vertragsärzte, die entgegen der schriftlichen Verpflichtungserklärung gemäß Z 2 nach Ablauf der einjährigen Frist in einem aufrechten Vertragsverhältnis zu einem Träger der Krankenversicherung stehen, gilt die Speicherpflicht nach Abs. 1 ab Ende der einjährigen Frist.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40241809","since":"2022-02-01","amended_by":"BGBl. II Nr. 35/2022"} -->
+<!-- {"label":"§ 22","id":"NOR40257113","since":"2023-11-29","amended_by":"BGBl. II Nr. 339/2023"} -->
 
 **6. Abschnitt**
 **Schlussbestimmungen**
@@ -566,14 +567,16 @@ Für Vertragsärztinnen und Vertragsärzte, die entgegen der schriftlichen Verpf
 (1b) § 3 Abs. 1, § 8 Abs. 1 und 3, § 18 Abs. 5, § 21 Abs. 8, die Überschrift des § 21, § 21a sowie die Anlagen, in der Fassung der ELGA-Verordnungsnovelle 2017, BGBl. II Nr. 380/2017, treten mit dem auf den Tag der Kundmachung folgenden Tag in Kraft.
 (1c) § 1 Z 2 lit. d bis f, § 2 Z 1, 3a und 4, § 5 Abs. 2, § 6 Abs. 1, § 8 Abs. 2 Z 4 und Abs. 3, § 9 Abs. 1, § 10 Abs. 1, § 12 Abs. 2, § 14 Abs. 1 Z 1, 2, 4 und 5, § 17 Abs. 3, § 17c Abs. 3, § 17f Abs. 2 und 3, § 17g Abs. 1, § 17j Abs. 1 Z 2, Abs. 2 und 4, § 20, § 21 Abs. 1 und 2 sowie § 21a Abs. 2, in der Fassung der ELGA-Verordnungsnovelle 2018, BGBl. II Nr. 54/2019, treten mit dem auf den Tag der Kundmachung folgenden Tag in Kraft.
 (1d) § 2 Z 3 lit. f und g sowie Z 7, § 16 Abs. 1 Z 1 und 6 bis 10, Abs. 2 und 4 bis 7 sowie § 23 in der Fassung der Verordnung BGBl. II Nr. 35/2022 treten mit Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt in Kraft.
+(1e) § 3 Abs. 1, § 5 Abs. 3, § 7 Abs. 5, § 8 Abs. 1 und 4, § 14 Abs. 3, § 16 Abs. 1 Z 4 und 9 bis 11, Abs. 5 und 7 sowie § 23 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 339/2023 treten mit Ablauf des Tages ihrer Kundmachung im Bundesgesetzblatt in Kraft.
 (2) Die ELGA-Verordnung (ELGA-VO), BGBl. II Nr. 505/2013, tritt mit Ablauf des 14. Mai 2015 außer Kraft.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40241810","since":"2022-02-01","amended_by":"BGBl. II Nr. 35/2022"} -->
+<!-- {"label":"§ 23","id":"NOR40257114","since":"2023-11-29","amended_by":"BGBl. II Nr. 339/2023"} -->
 
 **Hinweis zur Notifikation**
 § 23. (1) Diese Verordnung wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG über ein Informationsverfahren auf dem Gebiet der Normen und technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 204 vom 21.07.1998 S. 37, zuletzt geändert durch die Richtlinie 2006/96/EG, ABl. Nr. L 363 vom 20.12.2006 S. 81, der Europäischen Kommission unter den Notifikationsnummern 2014/629/A und 2015/414/A, notifiziert.
 (2) Die Verordnung BGBl. II Nr. 35/2022 wurde unter Einhaltung der Bestimmungen der Richtlinie (EU) 2015/1535 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, notifiziert (Notifikationsnummer: 2021/0678/A).
+(3) Die Verordnung BGBl. II Nr. 339/2023 wurde unter Einhaltung der Bestimmungen der Richtlinie (EU) 2015/1535 über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, notifiziert (Notifikationsnummer: 2023/0439/AT).
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40199717","since":"2017-12-16","amended_by":"BGBl. II Nr. 380/2017"} -->
