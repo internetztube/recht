@@ -73,18 +73,18 @@ language_status: "official"
 (22) Der 2. Teil 1. Hauptstück TP 1 und TP 5 sowie 2. Hauptstück 1. Abschnitt TP I.A.41., TP I.A.45. und TP I.A.46. sowie 3. Abschnitt TP III.D.6. und TP III.E.25. bis TP III.E.29. in der Fassung der Verordnung BGBl. II Nr. 337/2023 tritt mit 1. Dezember 2023 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40251554","since":"2023-03-23","amended_by":"BGBl. II Nr. 66/2023"} -->
+<!-- {"label":"Anl. 1","id":"NOR40257106","since":"2023-12-01","amended_by":"BGBl. II Nr. 337/2023"} -->
 
 **2. Teil**
 **Gebühren**
 **1. Hauptstück**
 **Allgemeine Gebühren**
 | Tarifpost | Gegenstand | Euro |
-| 1. | Bescheide, durch die auf Parteiansuchen eine Berechtigung verliehen oder geändert, eine Bewilligung erteilt oder geändert oder eine Berechtigung oder Bewilligung verlängert wird, sofern die Amtshandlung nicht unter eine andere Tarifpost des 2. Abschnitts dieses Teils fällt | 100 |
+| 1. | Bescheide, durch die auf Parteiansuchen eine Berechtigung verliehen oder geändert, eine Bewilligung erteilt oder geändert oder eine Berechtigung oder Bewilligung verlängert wird, sofern die Amtshandlung nicht unter eine andere Tarifpost des 2. Hauptstücks dieses Teils fällt | 100 |
 | 2. | Sonstige Bescheide oder Amtshandlungen, die wesentlich im Privatinteresse der Partei liegen, soweit nicht eine andere Tarifpost Anwendung findet | 100 |
 | 3. | Ausstellung von Bescheinigungen, Legitimationen, Zeugnissen und sonstigen Bestätigungen (jedoch nicht auch von einfachen kanzleimäßigen Übernahmebestätigungen, wie Präsentationsrubriken oder dergleichen), sofern die Amtshandlung wesentlich im Privatinteresse der Partei gelegen ist und nicht unter eine andere Tarifpost fällt | 100 |
 | 4. | Aufnahme von Niederschriften von mündlichen, wesentlich im Privatinteresse der Partei liegenden Anbringen, für jeden Bogen der Niederschrift | 2,10 |
-| 5. | Herstellung von Abschriften und Duplikaten, wenn sie von der Behörde ausgestellt werden, sofern die Amtshandlung wesentlich im Privatinteresse der Partei gelegen ist und nicht unter eine andere Tarifpost des 2. Abschnitts dieses Teils fällt, für jeden Bogen der Abschrift (des Duplikates) | 2,10 |
+| 5. | Herstellung von Abschriften und Duplikaten, wenn sie von der Behörde ausgestellt werden, sofern die Amtshandlung wesentlich im Privatinteresse der Partei gelegen ist und nicht unter eine andere Tarifpost des 2. Hauptstücks dieses Teils fällt, für jeden Bogen der Abschrift (des Duplikates) | 2,10 |
 | 6. | Abfrage aus dem Firmenbuch, nachdem ein Antragsteller auf eine Registerfundstelle verwiesen hat, um |
 | a) | seine Pflicht zur Vorlage eines Auszuges aus dem Firmenbuch zu erfüllen, je Abfrage | 12,50 |
 | b) | seine Pflicht zur Vorlage amtlich beglaubigter Kopien von Urkunden zu erfüllen, die Teil der Urkundensammlung des Firmenbuches gemäß § 1 Abs. 1 FBG sind, je Abfrage | 6,00 |
@@ -134,12 +134,14 @@ language_status: "official"
 | I.A.38. | Bewilligung für die Ausnahme vom Abzugserfordernis im Falle von institutsbezogenen Sicherungssystemen gemäß Art. 49 Abs. 3 der Verordnung (EU) Nr. 575/2013 [vormals TP I.B.30.] | 2 000 |
 | I.A.39. | Bewilligung für die Einstufung von Kapitalinstrumenten und Verbindlichkeiten als Instrumente des harten Kernkapitals, des zusätzlichen Kernkapitals oder des Ergänzungskapitals gemäß Art. 73 Abs. 1 der Verordnung (EU) Nr. 575/2013 [vormals TP I.B.31.] | 2 000 |
 | I.A.40. | Bewilligung für die konservative Schätzung der Risikoposition aus in Indizes enthaltenen Kapitalinstrumenten und Verbindlichkeiten gemäß Art. 76 Abs. 2 der Verordnung (EU) Nr. 575/2013 [vormals TP I.B.32.] | 2 000 |
-| I.A.41. | Bewilligung für Handlungen gemäß Art. 77 Abs. 2 in Verbindung mit Art. 78 oder Art. 78a Abs. 1 der Verordnung (EU) Nr. 575/2013 | 2 000 |
+| I.A.41. | Bewilligung jeweils der Verringerung von Eigenkapitalinstrumenten gemäß Art. 77 Abs. 1 in Verbindung mit Art. 78 der Verordnung (EU) Nr. 575/2013 oder der Verringerung von Instrumenten berücksichtigungsfähiger Verbindlichkeiten gemäß Art. 77 Abs. 2 in Verbindung mit Art. 78a Abs. 1 der Verordnung (EU) Nr. 575/2013 | 2 000 |
 | I.A.42. | Bewilligung für die befristete Ausnahme vom Abzug von Eigenmitteln und berücksichtigungsfähigen Verbindlichkeiten im Falle einer finanziellen Stützungsaktion für die Sanierung und Rettung eines Unternehmens gemäß Art. 79 Abs. 1 der Verordnung (EU) Nr. 575/2013 [vormals TP I.B.34.] | 2 000 |
 | I.A.43. | Bewilligung für die Einstufung eines qualifizierten Instruments einer Zweckgesellschaft als Eigenmittelinstrument gemäß Art. 83 Abs. 1 der Verordnung (EU) Nr. 575/2013 [vormals TP I.B.35.] | 2 000 |
 | I.A.44. | Bewilligung für die Ausnahme einer Mutterfinanzholdinggesellschaft von der Anwendung der Regelungen zu Minderheitsbeteiligungen gemäß Art. 84 Abs. 5 der Verordnung (EU) Nr. 575/2013 [vormals TP I.B.36.] | 2 000 |
-| I.A. 45. | Bewilligung für die Nullgewichtung von Risikopositionen im Kreditrisiko-Standardansatz innerhalb einer Kreditinstitutsgruppe gemäß Art. 113 Abs. 6 der Verordnung (EU) Nr. 575/2013 [vormals TP I.B.37.] | 2 000 |
-| I.A.46. | Bewilligung für die Nullgewichtung von Risikopositionen im Kreditrisiko-Standardansatz innerhalb eines institutsbezogenen Sicherungssystems gemäß Art. 113 Abs. 7 der Verordnung (EU) Nr. 575/2013 [vormals TP I.B.38.] | 3 000 |
+| I.A.45. | Bewilligung für die Nullgewichtung von Risikopositionen im Kreditrisiko-Standardansatz innerhalb einer Kreditinstitutsgruppe gemäß Art. 113 Abs. 6 der Verordnung (EU) Nr. 575/2013 [vormals TP I.B.37.] | 2 000 |
+| I.A.46. | Bewilligung für die Nullgewichtung von Risikopositionen im Kreditrisiko-Standardansatz innerhalb eines institutsbezogenen Sicherungssystems gemäß Art. 113 Abs. 7 der Verordnung (EU) Nr. 575/2013, |
+| a) | wenn dem Bewilligungswerber bereits vorher eine Bewilligung gemäß Art. 113 Abs. 7 der Verordnung (EU) Nr. 575/2013 für die Nullgewichtung von Risikopositionen im Kreditrisiko-Standardansatz innerhalb desselben institutsbezogenen Sicherungssystems erteilt worden ist und wenn diese vorhergehende Bewilligung den Aufwand der aufsichtsbehördlichen Bewertung im gegenständlichen Bewilligungsverfahren signifikant reduziert | 200 |
+| b) | in allen von lit. a nicht umfassten Fällen | 3 000 |
 | I.A.47. | Bewilligung der Verwendung interner Modelle für die Berechnung des vollständig angepassten Risikopositionswerts (Art. 221 Abs. 1 der Verordnung (EU) Nr. 575/2013) sowie für Lombardgeschäfte (Art. 221 Abs. 2 der Verordnung (EU) Nr. 575/2013) [vormals TP I.B.39.] | 5 500 |
 | I.A.48. | Bewilligung der Verwendung eigener Volatilitätsschätzungen für Sicherheiten und Forderungen (Art. 225 Abs. 1 der Verordnung (EU) Nr. 575/2013) [vormals TP I.B.40.] | 5 500 |
 | I.A.49. | Bewilligung der Berechnung der risikogewichteten Positionsbeträge anhand des auf internen Beurteilungen basierenden Ansatzes (IRB-Ansatz) gemäß Art. 143 Abs. 1 der Verordnung (EU) Nr. 575/2013 [vormals TP I.B.41.] | 6 000 |
@@ -388,7 +390,7 @@ language_status: "official"
 | III.D.3. | Bewilligung der Übertragung der Verwaltung eines Immobilienfonds auf eine andere Kapitalanlagegesellschaft (§ 16 Abs. 2 ImmoInvFG) | 250 |
 | III.D.4. | Bewilligung der Fondsbestimmungen (§ 34 Abs. 1 ImmoInvFG) | 330 |
 | III.D.5. | Bewilligung der Änderung der Fondsbestimmungen (§ 34 Abs. 3 ImmoInvFG) | 250 |
-| III.D.6. | Bewilligung der Bestellung und des Wechsels der Depotbank (§ 35 Abs. 1 ImmoInvFG) | 300 |
+| III.D.6. | Bewilligung der Bestellung und des Wechsels der Depotbank (§ 35 Abs. 1 ImmoInvFG) | 330 |
 **Alternatives Investmentfonds Manager-Gesetz**
 | Tarifpost | Gegenstand | Euro |
 | III.E.1. | Bearbeitung der Registrierung eines Alternative Investmentfonds Managers (AIFM) gemäß § 1 Abs. 5 Z 1 des Alternative Investmentfonds Manager-Gesetzes – AIFMG, BGBl. I Nr. 135/2013 | 3 000 |
@@ -415,6 +417,11 @@ language_status: "official"
 | III.E.22. | Genehmigung eines gemäß der Richtlinie 2011/61/EU konzessionierten (internen) AIFM zur Verwaltung eines europäischen langfristigen Investmentfonds (ELTIF), der Vertragsbedingungen oder Satzung des Fonds und der Wahl der Verwahrstelle gemeinsam mit der Zulassung des ELTIF (Art. 6 Abs. 1 Buchstabe b in Verbindung mit Art. 5 Abs. 1 oder 5 der Verordnung (EU) 2015/760 über europäische langfristige Investmentfonds, ABl. Nr. L 123 vom 19.05.2015 S. 98) | 960 |
 | III.E.23. | Zulassung eines AIF als Geldmarktfonds und Genehmigung eines AIFM, der bereits im Einklang mit der Richtlinie 2011/61/EU zugelassen wurde, auf Verwaltung dieses AIF-Geldmarktfonds, der Vertragsbedingungen dieses Fonds und der Wahl der Verwahrstelle gemäß Art. 5 Abs. 1 der Verordnung (EU) 2017/1131 | 960 |
 | III.E.24. | Bearbeitung der Anzeige des Widerrufs der getroffenen Vorkehrungen für den Vertrieb von Anteilen einiger oder aller EU-AIF durch einen in Österreich konzessionierten AIFM (§ 33a Abs. 4 AIFMG) | 200 |
+| III.E.25. | Erteilung einer Konzession als AIFM gemäß § 6 Abs. 1 in Verbindung mit § 4 Abs. 1 AIFMG und § 4 Abs. 1 Z 1 des Wagniskapitalfondsgesetzes – WKFG, BGBl. I Nr. 111/2023 | 10 000 |
+| III.E.26. | Ausstellung eines Bescheides über die Beschränkung oder Änderungen der Konzession gemäß § 8 Abs. 2 AIFMG in Verbindung mit § 4 Abs. 1 Z 1 WKFG | 2 000 |
+| III.E.27. | Bearbeitung der Anzeige über die Errichtung eines Wagniskapitalfonds (WKF) im Sinne des § 4 Abs. 2 WKFG | 800 |
+| III.E.28. | Bearbeitung der Anzeige über die Bildung eines Teilgesellschaftsvermögens im Sinne des § 17 Abs. 5 WKFG | 500 |
+| III.E.29. | Bearbeitung der Registrierung eines AIFM gemäß § 1 Abs. 5 Z 1 AIFMG in Verbindung mit § 4 Abs. 1 Z 1 WKFG | 500 |
 **Betriebliches Mitarbeiter- und Selbständigenvorsorgegesetz**
 | Tarifpost | Gegenstand | Euro |
 | III.F.1. | Bewilligung der Veranlagungsbestimmungen (§ 29 Abs. 1 des Betrieblichen Mitarbeiter- und Selbständigenvorsorgegesetzes – BMSVG, BGBl. I Nr. 100/2002) | 350 |
