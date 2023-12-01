@@ -1530,14 +1530,19 @@ Maßnahmen gemäß Z 1 und 3 bedürfen der Zustimmung der einsichts- und urteils
 (4) Zu Zwecken der Kommunikation und Beratung, der Unterrichtsgestaltung, einschließlich der individuellen Lernbegleitung, der Leistungsfeststellung und Leistungsbeurteilung, für Beratungen schulpartnerschaftlicher Gremien und zur Information von Schülerinnen und Schülern, Studierenden und Erziehungsberechtigten dürfen Schulverwaltung, Schulleitungen und Lehrpersonen private Kontaktdaten von Schülerinnen und Schülern und Erziehungsberechtigten verarbeiten.
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR40230631","since":"2021-09-01","amended_by":"BGBl. I Nr. 19/2021"} -->
+<!-- {"label":"§ 71","id":"NOR40256599","since":"2023-12-01","amended_by":"BGBl. I Nr. 140/2023"} -->
 
 **Provisorialverfahren (Widerspruch)**
 § 71. (1) Gegen Entscheidungen in den Angelegenheiten des § 70 Abs. 1 ist Widerspruch an die zuständige Schulbehörde zulässig. Der Widerspruch ist schriftlich (in jeder technisch möglichen Form, nicht jedoch mit E-Mail) innerhalb von fünf Tagen bei der Schule, im Falle der Externistenprüfungen bei der Prüfungskommission, einzubringen.
 (2) Gegen die Entscheidung,
 - a) daß die Einstufungs-, Aufnahms- oder Eignungsprüfung nicht bestanden worden ist (§§ 3, 8, 28 bis 31),
 - b) betreffend den Wechsel von Schulstufen (§ 17 Abs. 5),
-- c) dass der Schüler zum Aufsteigen nicht berechtigt ist oder die letzte Stufe der besuchten Schulart nicht erfolgreich abgeschlossen hat (Entscheidung gemäß § 20 Abs. 6, 8 und 10, Entscheidung nach Ablegung von einer oder zwei Wiederholungsprüfungen, jeweils in Verbindung mit § 25),
+- c) dass der Schüler aufgrund einer Entscheidung
+  - aa) gemäß § 20 Abs. 6, 8 und 10,
+  - bb) nach Ablegung von einer oder zwei Wiederholungsprüfungen,
+  - cc) nach Ablegung der Wiederholung der Semesterprüfung über einen Pflichtgegenstand, oder
+  - dd) nach Ablegung einer Ausgleichsprüfung über einen Pflichtgegenstand gemäß § 30 Abs. 1 bis 5 oder deren Wiederholung,
+jeweils in Verbindung mit § 25, zum Aufsteigen nicht berechtigt ist oder die letzte Stufe der besuchten Schulart nicht erfolgreich abgeschlossen hat,
 - d) daß die Aufnahmsprüfung gemäß § 31b Abs. 3 nicht bestanden worden ist,
 - e) dass der Schüler auf der nächsten Schulstufe gemäß einem anderen Leistungsniveau unterrichtet wird (§ 31b Abs. 7),
 - f) daß eine Reifeprüfung, eine Reife- und Diplomprüfung, eine Diplomprüfung, eine Abschlußprüfung, eine Zusatzprüfung oder eine Externistenprüfung nicht bestanden worden ist (§§ 38, 41, 42),
@@ -1938,38 +1943,6 @@ Anwendung.
 **Übergangsrecht betreffend die Neue Mittelschule**
 § 82h. (1) Sofern in Bestimmungen gemäß dem Bundesgesetz BGBl. I Nr. 101/2018 auf die Mittelschule abgestellt wird, tritt bis zum Ablauf des 31. August 2020 die Neue Mittelschule an die Stelle der Mittelschule.
 (2) Für Aufnahmsbewerberinnen und Aufnahmsbewerber an allgemeinbildenden höheren und berufsbildenden mittleren und höheren Schulen, die die Hauptschule bis Ablauf des Schuljahres 2018/19 oder die Neue Mittelschule bis Ablauf des Schuljahres 2019/20 oder die Pflichtschulabschluss-Prüfung nach dem Pflichtschulabschluss-Prüfungs-Gesetz, BGBl. I Nr. 72/2012, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017 oder einer früheren Fassung, bis Ablauf des Schuljahres 2022/23 abgeschlossen haben, gelten die Bestimmungen über die Aufnahme in diese Schulen in der Fassung vor dem Bundesgesetz BGBl. I Nr. 101/2018.
-
-## § 82i
-<!-- {"label":"§ 82i","id":"NOR40212122","since":"2018-12-23"} -->
-
-**Stufenweise Umsetzung Mittelschule**
-§ 82i. An Neuen Mitteschulen können die die Mitteschule betreffenden Bestimmungen dieses Bundesgesetzes in der Fassung des Bundesgesetzes BGBl. I Nr. 101/2018 bereits im Schuljahr 2019/20 angewendet werden. Dabei sind § 78 erster Satz dieses Bundesgesetzes sowie § 7 Abs. 1 erster Satz, 2, 3 erster Satz, 5 und 6 des Schulorganisationsgesetzes, BGBl. Nr. 242/1962, anzuwenden. Darüber hinaus darf eine Durchführung an einer Schule nur erfolgen, wenn die Erziehungsberechtigten von mindestens der Hälfte der Schülerinnen und Schüler und mindestens die Hälfte der Lehrerinnen und Lehrer der betreffenden Schule zustimmen. Die zuständige Schulbehörde hat die Durchführung zu betreuen und zu beaufsichtigen.
-
-## § 82j
-<!-- {"label":"§ 82j","id":"NOR40213814","since":"2019-04-25"} -->
-
-**Übergangsrecht betreffend Deutschförderklassen im Schuljahr 2018/19**
-§ 82j. Für Schülerinnen und Schüler, die im Sommersemester des Schuljahres 2018/19 eine Deutschförderklasse gemäß § 8h Abs. 2 des Schulorganisationsgesetzes besucht haben, gilt § 25 Abs. 5c zweiter Satz auch im Falle des § 18 Abs. 14 Z 2 sinngemäß.
-
-## § 82l
-<!-- {"label":"§ 82l","id":"NOR40245017","since":"2022-07-01"} -->
-
-**Abschließende Prüfungen einschließlich Reife- und Diplomprüfungen für die Schuljahre 2019/20 bis 2022/23**
-§ 82l. In Ausnahme zu den Bestimmungen des 5. bis 8. Abschnittes dieses Bundesgesetzes über abschließende Prüfungen einschließlich Reife- und Diplomprüfungen kann der Bundesminister für Bildung, Wissenschaft und Forschung für die genannten Prüfungen für die Schuljahre 2019/20 bis 2022/23 mit Verordnung Regelungen treffen. Diese Verordnung muss zumindest Regelungen über Form und Umfang der Prüfungen, die Zusammensetzung der Prüfungskommissionen, die Prüfungstermine, die Zulassung zur Prüfung, die Prüfungsgebiete, die Aufgabenstellungen und den Prüfungsvorgang enthalten.
-
-## § 82m
-<!-- {"label":"§ 82m","id":"NOR40245018","since":"2022-07-01"} -->
-
-**Festlegung von Fristen und schuljahresübergreifenden Regelungen für die Schuljahre 2019/20 bis 2022/23 aufgrund von Maßnahmen zur Bekämpfung von COVID-19**
-§ 82m. (1) In Ausnahme zu den Bestimmungen dieses Bundesgesetzes kann der Bundesminister für Bildung, Wissenschaft und Forschung für die Schuljahre 2019/20 bis 2022/23 mit Verordnung
-- 1. bestehende Stichtage abweichend festsetzen und gesetzliche Fristen verkürzen, verlängern oder verlegen,
-- 2. die Schulleitung ermächtigen oder verpflichten, in Abstimmung mit den die einzelnen Unterrichtsgegenstände unterrichtenden Lehrerinnen und Lehrern von der Aufteilung der Bildungs- und Lehraufgaben und des Lehrstoffes in den Lehrplänen auf die einzelnen Schulstufen oder Semester abzuweichen, Förderunterricht verpflichtend anzuordnen, den Besuch der gegenstandsbezogenen Lernzeit verpflichtend anzuordnen oder Ergänzungsunterricht vorzusehen,
-- 3. den Einsatz von elektronischer Kommunikation für die Abhaltung von Konferenzen, für Unterricht und Leistungsfeststellung und beurteilung regeln,
-- 4. für Schularten, Schulformen, Schulen, Schulstandorte, einzelne Klassen oder Gruppen oder Teile von diesen bei ortsungebundenem Unterricht Leistungsfeststellung und -beurteilung regeln und
-- 5. die Schulleitung ermächtigen oder verpflichten, die Unterrichtszeit in bestimmten Unterrichtsgegenständen teilweise oder zur Gänze auf Teile des Unterrichtsjahres zusammenzuziehen.
-Diese Verordnung muss unter Angabe der Geltungsdauer und einer neuen Regelung jene gesetzlichen Bestimmungen benennen, von welchen abgewichen werden soll und kann rückwirkend mit 16. März 2020 in Kraft gesetzt werden.
-(2) Unter Ergänzungsunterricht sind Unterrichtseinheiten zu verstehen, die zusätzlich zur lehrplanmäßig verordneten Stundentafel abgehalten werden, um im stundenplanmäßigen Unterricht nicht behandelten oder im ortsungebundenen Unterricht angeleitet erarbeiteten Lehrstoff zu behandeln. Ergänzungsunterricht und Förderunterricht können während des gesamten Schuljahres von Lehrkräften oder Lehramtsstudierenden durchgeführt werden. Die Teilnahme an diesem Unterricht kann als freiwillig oder für einzelne Schülerinnen oder Schüler verpflichtend geregelt werden.
-(3) Ortsungebundener Unterricht umfasst die Vermittlung von Lehrstoff und die Unterstützung von Schülerinnen und Schülern unter Einsatz elektronischer Kommunikationsmittel, deren Bereitstellung vom Bundesministerium für Bildung, Wissenschaft und Forschung unterstützt wird, (angeleitetes Erarbeiten) ohne physische Anwesenheit einer Mehrzahl von Schülerinnen und Schülern am gleichen Ort.
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40203780","since":"2018-09-01","amended_by":"BGBl. I Nr. 35/2018"} -->
