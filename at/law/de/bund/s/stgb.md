@@ -704,7 +704,7 @@ in allen übrigen Fällen.
 § 63. Die österreichischen Strafgesetze gelten auch für Taten, die auf einem österreichischen Schiff oder Luftfahrzeug begangen worden sind, unabhängig davon, wo sich dieses befindet.
 
 ## § 64
-<!-- {"label":"§ 64","id":"NOR40234379","since":"2021-05-29","amended_by":"BGBl. I Nr. 94/2021"} -->
+<!-- {"label":"§ 64","id":"NOR40256404","since":"2023-12-01","amended_by":"BGBl. I Nr. 135/2023"} -->
 
 **Strafbare Handlungen im Ausland, die ohne Rücksicht auf die Gesetze des Tatorts bestraft werden**
 § 64. (1) Die österreichischen Strafgesetze gelten unabhängig von den Strafgesetzen des Tatorts für folgende im Ausland begangene Taten:
@@ -715,7 +715,7 @@ in allen übrigen Fällen.
   - b) die Tat zugunsten eines österreichischen Amtsträgers oder österreichischen Schiedsrichters begangen wurde;
 - 3. falsche Beweisaussage (§ 288) und unter Eid abgelegte oder mit einem Eid bekräftigte falsche Beweisaussage vor einer Verwaltungsbehörde (§ 289) in einem Ermittlungsverfahren nach der Strafprozessordnung oder nach der Verordnung (EU) 2017/1939 zur Durchführung einer Verstärkten Zusammenarbeit zur Errichtung der Europäischen Staatsanwaltschaft (EUStA), ABl. Nr. L 283 vom 31.10.2017 S. 1, sowie in einem Verfahren, das bei einem österreichischen Gericht oder einer österreichischen Verwaltungsbehörde anhängig ist;
 - 4. Geldfälschung (§ 232), Weitergabe und Besitz nachgemachten oder verfälschten Geldes (§ 233), die nach § 232 strafbare Fälschung besonders geschützter Wertpapiere (§ 237), kriminelle Organisation (§ 278a) und die nach den §§ 28a, 31a sowie 32 Abs. 3 des Suchtmittelgesetzes strafbaren Handlungen, wenn durch die Tat österreichische Interessen verletzt worden sind oder der Täter nicht ausgeliefert werden kann;
-- 4a. Genitalverstümmelung (§ 85 Abs. 1 Z 2a), erpresserische Entführung (§ 102), Überlieferung an eine ausländische Macht (§ 103), Sklavenhandel (§ 104), Menschenhandel (§ 104a), schwere Nötigung nach § 106 Abs. 1 Z 3, Zwangsheirat (§ 106a), verbotene Adoptionsvermittlung (§ 194), Vergewaltigung (§ 201), geschlechtliche Nötigung (§ 202), sexueller Missbrauch einer wehrlosen oder psychisch beeinträchtigten Person (§ 205), schwerer sexueller Missbrauch von Unmündigen (§ 206), sexueller Missbrauch von Unmündigen (§ 207), pornographische Darstellungen Minderjähriger nach § 207a Abs. 1 und 2, sexueller Missbrauch von Jugendlichen (§ 207b), Missbrauch eines Autoritätsverhältnisses nach § 212 Abs. 1, Förderung der Prostitution und pornographischer Darbietungen Minderjähriger (§ 215a), grenzüberschreitender Prostitutionshandel (§ 217), wenn
+- 4a. Genitalverstümmelung (§ 85 Abs. 1 Z 2a), erpresserische Entführung (§ 102), Überlieferung an eine ausländische Macht (§ 103), Sklavenhandel (§ 104), Menschenhandel (§ 104a), schwere Nötigung nach § 106 Abs. 1 Z 3, Zwangsheirat (§ 106a), verbotene Adoptionsvermittlung (§ 194), Vergewaltigung (§ 201), geschlechtliche Nötigung (§ 202), sexueller Missbrauch einer wehrlosen oder psychisch beeinträchtigten Person (§ 205), schwerer sexueller Missbrauch von Unmündigen (§ 206), sexueller Missbrauch von Unmündigen (§ 207), bildliches sexualbezogenes Kindesmissbrauchsmaterial und bildliche sexualbezogene Darstellungen minderjähriger Personen nach § 207a Abs. 1, 1a, 2 und 2a, sexueller Missbrauch von Jugendlichen (§ 207b), Missbrauch eines Autoritätsverhältnisses nach § 212 Abs. 1, Förderung der Prostitution und pornographischer Darbietungen Minderjähriger (§ 215a), grenzüberschreitender Prostitutionshandel (§ 217), wenn
   - a) der Täter oder das Opfer Österreicher ist oder seinen gewöhnlichen Aufenthalt im Inland hat,
   - b) durch die Tat sonstige österreichische Interessen verletzt worden sind oder
   - c) der Täter zur Zeit der Tat Ausländer war, sich in Österreich aufhält und nicht ausgeliefert werden kann;
@@ -2381,17 +2381,20 @@ ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
 (4) Übersteigt das Alter des Täters das Alter der unmündigen Person nicht um mehr als vier Jahre, wird die unmündige Person durch die Tat weder längere Zeit hindurch in einen qualvollen Zustand versetzt noch in besonderer Weise erniedrigt und ist keine der Folgen des Abs. 3 eingetreten, so ist der Täter nach Abs. 1 und 2 nicht zu bestrafen, es sei denn, die unmündige Person hätte das zwölfte Lebensjahr noch nicht vollendet.
 
 ## § 207a
-<!-- {"label":"§ 207a","id":"NOR40194048","since":"2017-09-01","amended_by":"BGBl. I Nr. 117/2017"} -->
+<!-- {"label":"§ 207a","id":"NOR40256405","since":"2023-12-01","amended_by":"BGBl. I Nr. 135/2023"} -->
 
-**Pornographische Darstellungen Minderjähriger**
-§ 207a. (1) Wer eine pornographische Darstellung einer minderjährigen Person (Abs. 4)
+**Bildliches sexualbezogenes Kindesmissbrauchsmaterial und bildliche sexualbezogene Darstellungen minderjähriger Personen**
+§ 207a. (1) Wer eine Abbildung oder Darstellung nach Abs. 4
 - 1. herstellt oder
 - 2. einem anderen anbietet, verschafft, überlässt, vorführt oder sonst zugänglich macht,
-ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
-(2) Mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren ist zu bestrafen, wer eine pornographische Darstellung einer minderjährigen Person (Abs. 4) zum Zweck der Verbreitung herstellt, einführt, befördert oder ausführt oder eine Tat nach Abs. 1 gewerbsmäßig begeht. Mit Freiheitsstrafe von einem bis zu zehn Jahren ist zu bestrafen, wer die Tat als Mitglied einer kriminellen Vereinigung oder so begeht, dass sie einen besonders schweren Nachteil der minderjährigen Person zur Folge hat; ebenso ist zu bestrafen, wer eine pornographische Darstellung einer minderjährigen Person (Abs. 4) unter Anwendung schwerer Gewalt herstellt oder bei der Herstellung das Leben der dargestellten minderjährigen Person vorsätzlich oder grob fahrlässig (§ 6 Abs. 3) gefährdet.
-(3) Wer sich eine pornographische Darstellung einer mündigen minderjährigen Person (Abs. 4 Z 3 und 4) verschafft oder eine solche besitzt, ist mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bis zu 720 Tagessätzen zu bestrafen. Mit Freiheitsstrafe bis zu zwei Jahren ist zu bestrafen, wer sich eine pornographische Darstellung einer unmündigen Person (Abs. 4) verschafft oder eine solche besitzt.
-(3a) Nach Abs. 3 wird auch bestraft, wer im Internet wissentlich auf eine pornographische Darstellung Minderjähriger zugreift.
-(4) Pornographische Darstellungen Minderjähriger sind
+ist mit Freiheitsstrafe von sechs Monaten bis zu drei Jahren zu bestrafen.
+(1a) Mit Freiheitsstrafe von einem bis zu fünf Jahren ist zu bestrafen, wer die Tat nach Abs. 1 in Bezug auf viele Abbildungen oder Darstellungen nach Abs. 4 begeht.
+(2) Mit Freiheitsstrafe von einem bis zu fünf Jahren ist zu bestrafen, wer eine Abbildung oder Darstellung nach Abs. 4 zum Zweck der Verbreitung herstellt, einführt, befördert oder ausführt oder eine Tat nach Abs. 1 gewerbsmäßig begeht. Mit Freiheitsstrafe von einem bis zu zehn Jahren ist zu bestrafen, wer die Tat als Mitglied einer kriminellen Vereinigung oder so begeht, dass sie einen besonders schweren Nachteil der minderjährigen Person zur Folge hat; ebenso ist zu bestrafen, wer eine Abbildung oder Darstellung nach Abs. 4 unter Anwendung schwerer Gewalt herstellt oder bei der Herstellung das Leben der dargestellten minderjährigen Person vorsätzlich oder grob fahrlässig (§ 6 Abs. 3) gefährdet.
+(2a) Mit Freiheitsstrafe von einem bis zu zehn Jahren ist zu bestrafen, wer die Tat nach Abs. 2 erster Satz in Bezug auf viele Abbildungen oder Darstellungen nach Abs. 4 begeht.
+(3) Wer sich eine Abbildung oder Darstellung einer mündigen minderjährigen Person nach Abs. 4 Z 3 und 4 verschafft oder eine solche besitzt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen. Mit Freiheitsstrafe bis zu drei Jahren ist zu bestrafen, wer sich eine Abbildung oder Darstellung einer unmündigen Person nach Abs. 4 verschafft oder eine solche besitzt.
+(3a) Nach Abs. 3 wird auch bestraft, wer im Internet wissentlich auf eine Abbildung oder Darstellung nach Abs. 4 zugreift.
+(3b) Wer die Tat nach Abs. 3 oder Abs. 3a in Bezug auf viele Abbildungen oder Darstellungen einer mündigen minderjährigen Person nach Abs. 4 begeht, ist mit Freiheitsstrafe von sechs Monaten bis zu drei Jahren zu bestrafen, jedoch mit Freiheitsstrafe von sechs Monaten bis zu fünf Jahren, wenn es sich dabei auch oder ausschließlich um viele Abbildungen oder Darstellungen einer unmündigen Person nach Abs. 4 handelt.
+(4) Bildliches sexualbezogenes Kindesmissbrauchsmaterial und bildliche sexualbezogene Darstellungen minderjähriger Personen sind eine oder mehrere
 - 1. wirklichkeitsnahe Abbildungen einer geschlechtlichen Handlung an einer unmündigen Person oder einer unmündigen Person an sich selbst, an einer anderen Person oder mit einem Tier,
 - 2. wirklichkeitsnahe Abbildungen eines Geschehens mit einer unmündigen Person, dessen Betrachtung nach den Umständen den Eindruck vermittelt, dass es sich dabei um eine geschlechtliche Handlung an der unmündigen Person oder der unmündigen Person an sich selbst, an einer anderen Person oder mit einem Tier handelt,
 - 3. wirklichkeitsnahe Abbildungen
@@ -2399,13 +2402,12 @@ ist mit Freiheitsstrafe bis zu drei Jahren zu bestrafen.
   - b) der Genitalien oder der Schamgegend Minderjähriger,
 soweit es sich um reißerisch verzerrte, auf sich selbst reduzierte und von anderen Lebensäußerungen losgelöste Abbildungen handelt, die der sexuellen Erregung des Betrachters dienen;
 - 4. bildliche Darstellungen, deren Betrachtung – zufolge Veränderung einer Abbildung oder ohne Verwendung einer solchen – nach den Umständen den Eindruck vermittelt, es handle sich um eine Abbildung nach den Z 1 bis 3.
-(5) Nach Abs. 1 und Abs. 3 ist nicht zu bestrafen, wer
-- 1. eine pornographische Darstellung einer mündigen minderjährigen Person mit deren Einwilligung und zu deren oder seinem eigenen Gebrauch herstellt oder besitzt oder
-(Anm.: Z 1a aufgehoben durch Art. , BGBl. I Nr. 117/2017)
-- 2. eine pornographische Darstellung einer mündigen minderjährigen Person nach Abs. 4 Z 4 zu seinem eigenen Gebrauch herstellt oder besitzt, sofern mit der Tat keine Gefahr der Verbreitung der Darstellung verbunden ist.
+(5) Nach Abs. 1, Abs. 1a, Abs. 3, Abs. 3a und Abs. 3b ist nicht zu bestrafen, wer
+- 1. eine Abbildung einer mündigen minderjährigen Person nach Abs. 4 Z 3 mit deren Einwilligung und zu deren oder seinem eigenen Gebrauch herstellt oder besitzt oder
+- 2. eine Darstellung einer mündigen minderjährigen Person nach Abs. 4 Z 4 zu seinem eigenen Gebrauch herstellt oder besitzt, sofern mit der Tat keine Gefahr der Verbreitung der Darstellung verbunden ist.
 (6) Nicht zu bestrafen ist ferner, wer
-- 1. in den Fällen des Abs. 1, Abs. 2 erster Fall und Abs. 3 eine pornographische Darstellung einer mündigen minderjährigen Person von sich selbst herstellt, besitzt, oder anderen zu deren eigenem Gebrauch anbietet, verschafft, überlässt, vorführt oder sonst zugänglich macht oder
-- 2. eine pornographische Darstellung einer unmündigen minderjährigen Person von sich selbst besitzt.
+- 1. in den Fällen des Abs. 1, Abs. 1a, Abs. 2 erster Fall, Abs. 2a in Verbindung mit Abs. 2 erster Fall, Abs. 3 und Abs. 3b eine Abbildung oder Darstellung einer mündigen minderjährigen Person nach Abs. 4 Z 3 oder 4 von sich selbst herstellt, besitzt, oder anderen zu deren eigenem Gebrauch anbietet, verschafft, überlässt, vorführt oder sonst zugänglich macht oder
+- 2. eine Abbildung oder Darstellung einer unmündigen minderjährigen Person nach Abs. 4 von sich selbst besitzt.
 
 ## § 207b
 <!-- {"label":"§ 207b","id":"NOR40173698","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
@@ -2425,14 +2427,14 @@ soweit es sich um reißerisch verzerrte, auf sich selbst reduzierte und von ande
 (4) Übersteigt das Alter des Täters im ersten Fall des Abs. 1 und im Abs. 2 das Alter der unmündigen Person nicht um mehr als vier Jahre, so ist der Täter nach Abs. 1 und 2 nicht zu bestrafen, es sei denn, die unmündige Person hätte das zwölfte Lebensjahr noch nicht vollendet.
 
 ## § 208a
-<!-- {"label":"§ 208a","id":"NOR40173700","since":"2016-01-01","amended_by":"BGBl. I Nr. 112/2015"} -->
+<!-- {"label":"§ 208a","id":"NOR40256406","since":"2023-12-01","amended_by":"BGBl. I Nr. 135/2023"} -->
 
 **Anbahnung von Sexualkontakten zu Unmündigen**
 § 208a. (1) Wer einer unmündigen Person in der Absicht, an ihr eine strafbare Handlung nach den §§ 201 bis 207a Abs. 1 Z 1 zu begehen,
 - 1. im Wege einer Telekommunikation, unter Verwendung eines Computersystems oder
 - 2. auf sonstige Art unter Täuschung über seine Absicht
 ein persönliches Treffen vorschlägt oder ein solches mit ihr vereinbart und eine konkrete Vorbereitungshandlung zur Durchführung des persönlichen Treffens mit dieser Person setzt, ist mit Freiheitsstrafe bis zu zwei Jahren zu bestrafen.
-(1a) Wer zu einer unmündigen Person in der Absicht, eine strafbare Handlung nach § 207a Abs. 3 oder 3a in Bezug auf eine pornographische Darstellung (§ 207a Abs. 4) dieser Person zu begehen, im Wege einer Telekommunikation oder unter Verwendung eines Computersystems Kontakt herstellt, ist mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bis zu 720 Tagessätzen zu bestrafen.
+(1a) Wer zu einer unmündigen Person in der Absicht, eine strafbare Handlung nach § 207a Abs. 3, 3a oder 3b in Bezug auf eine Abbildung oder Darstellung nach § 207a Abs. 4 dieser Person zu begehen, im Wege einer Telekommunikation oder unter Verwendung eines Computersystems Kontakt herstellt, ist mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bis zu 720 Tagessätzen zu bestrafen.
 (2) Nach Abs. 1 und 1a ist nicht zu bestrafen, wer freiwillig und bevor die Behörde (§ 151 Abs. 3) von seinem Verschulden erfahren hat, sein Vorhaben aufgibt und der Behörde sein Verschulden offenbart.
 
 ## § 211
@@ -2525,11 +2527,11 @@ belästigt, ist, wenn die Tat nicht nach einer anderen Bestimmung mit strengerer
 § 219. Wer öffentlich eine Ankündigung erläßt, die bestimmt ist, unzüchtigen Verkehr herbeizuführen, und die nach ihrem Inhalt geeignet ist, berechtigtes Ärgernis zu erregen, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 
 ## § 220b
-<!-- {"label":"§ 220b","id":"NOR40217856","since":"2020-01-01","amended_by":"BGBl. I Nr. 105/2019"} -->
+<!-- {"label":"§ 220b","id":"NOR40256407","since":"2023-12-01","amended_by":"BGBl. I Nr. 135/2023"} -->
 
 **Tätigkeitsverbot**
-§ 220b. (1) Hat der Täter eine vorsätzlich begangene, mit mehr als einjähriger Freiheitsstrafe bedrohte strafbare Handlung gegen Leib und Leben oder die Freiheit oder eine strafbare Handlung gegen die sexuelle Integrität und Selbstbestimmung einer minderjährigen Person begangen und im Tatzeitpunkt eine Erwerbstätigkeit oder sonstige Tätigkeit in einem Verein oder einer anderen Einrichtung ausgeübt oder auszuüben beabsichtigt, welche die Erziehung, Ausbildung oder Beaufsichtigung Minderjähriger oder sonst intensive Kontakte mit Minderjährigen einschließt, so ist ihm für unbestimmte Zeit die Ausübung dieser und vergleichbarer Tätigkeiten zu untersagen, sofern die Gefahr besteht, dass er sonst unter Ausnützung einer ihm durch eine solche Tätigkeit gebotenen Gelegenheit eine weitere derartige strafbare Handlung mit nicht bloß leichten Folgen begehen werde.
-(2) Hat der Täter eine strafbare Handlung nach Abs. 1 zum Nachteil einer wegen Gebrechlichkeit, Krankheit oder einer geistigen Behinderung wehrlosen Person begangen und im Tatzeitpunkt eine Erwerbstätigkeit oder sonstige Tätigkeit in einem Verein oder einer anderen Einrichtung ausgeübt oder auszuüben beabsichtigt, welche die Betreuung solcher wehrlosen Personen oder sonst intensive Kontakte mit solchen wehrlosen Personen einschließt, so ist ihm für unbestimmte Zeit die Ausübung dieser und vergleichbarer Tätigkeiten zu untersagen, sofern die Gefahr besteht, dass er sonst unter Ausnützung einer ihm durch eine solche Tätigkeit gebotenen Gelegenheit eine weitere derartige strafbare Handlung mit nicht bloß leichten Folgen begehen werde.
+§ 220b. (1) Hat der Täter zum Nachteil einer minderjährigen Person eine vorsätzlich begangene, mit mehr als einjähriger Freiheitsstrafe bedrohte strafbare Handlung gegen Leib und Leben oder die Freiheit oder eine strafbare Handlung gegen die sexuelle Integrität und Selbstbestimmung begangen, so ist ihm für unbestimmte Zeit die Ausübung einer Erwerbstätigkeit oder sonstigen Tätigkeit in einem Verein oder einer anderen Einrichtung, welche die Erziehung, Ausbildung oder Beaufsichtigung Minderjähriger oder sonst intensive Kontakte mit Minderjährigen einschließt, und vergleichbarer Tätigkeiten zu untersagen, sofern die Gefahr besteht, dass er sonst unter Ausnützung einer ihm durch eine solche Tätigkeit gebotenen Gelegenheit eine weitere derartige strafbare Handlung begehen werde.
+(2) Hat der Täter eine strafbare Handlung nach Abs. 1 zum Nachteil einer wegen Gebrechlichkeit, Krankheit oder einer geistigen Behinderung wehrlosen Person begangen, so ist ihm für unbestimmte Zeit die Ausübung einer Erwerbstätigkeit oder sonstigen Tätigkeit in einem Verein oder einer anderen Einrichtung, welche die Betreuung solcher wehrlosen Personen oder sonst intensive Kontakte mit solchen wehrlosen Personen einschließt, und vergleichbarer Tätigkeiten zu untersagen, sofern die Gefahr besteht, dass er sonst unter Ausnützung einer ihm durch eine solche Tätigkeit gebotenen Gelegenheit eine weitere derartige strafbare Handlung begehen werde.
 (3) Das Tätigkeitsverbot beginnt mit Rechtskraft der Entscheidung, mit der das Verbot ausgesprochen wird. Das Gericht hat mindestens alle fünf Jahre zu überprüfen, ob die Gefahr, wegen der das Tätigkeitsverbot verhängt wurde, noch besteht. Wenn nachträglich Umstände eintreten oder bekannt werden, bei deren Vorliegen im Zeitpunkt des Urteils kein Tätigkeitsverbot ausgesprochen worden wäre, hat das Gericht das Tätigkeitsverbot aufzuheben.
 (4) Wer einer Tätigkeit nachgeht, obwohl ihm deren Ausübung nach den vorstehenden Bestimmungen untersagt wurde, ist mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 

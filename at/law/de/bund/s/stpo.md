@@ -287,7 +287,7 @@ aufzuheben.
 (2) Soweit sich die Zuständigkeit der Gerichte nach der Höhe der angedrohten Freiheitsstrafe richtet, sind die Beschränkung der Strafbemessung durch § 287 Abs. 1 letzter Satz StGB und die Möglichkeit einer Überschreitung des Höchstmaßes der Strafe nach § 313 StGB bei der Bestimmung der sachlichen Zuständigkeit zu berücksichtigen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40235962","since":"2021-09-01","amended_by":"BGBl. I Nr. 159/2021"} -->
+<!-- {"label":"§ 30","id":"NOR40256408","since":"2023-12-01","amended_by":"BGBl. I Nr. 135/2023"} -->
 
 **Bezirksgericht**
 § 30. (1) Dem Bezirksgericht obliegt das Hauptverfahren wegen Straftaten, die nur mit einer Geldstrafe oder mit einer Geldstrafe und einer ein Jahr nicht übersteigenden Freiheitsstrafe oder nur mit einer solchen Freiheitsstrafe bedroht sind, mit Ausnahme
@@ -307,7 +307,7 @@ aufzuheben.
 - 8. des Vergehens des grob fahrlässigen umweltgefährdenden Betreibens von Anlagen (§ 181e StGB),
 - 8a. des Vergehens der grob fahrlässigen Schädigung des Tier- oder Pflanzenbestandes (§ 181g StGB),
 - 8b. des Vergehens der grob fahrlässigen Schädigung von Lebensräumen in geschützten Gebieten (§ 181i StGB)
-- 9. des Vergehens der pornographischen Darstellung Minderjähriger (§ 207a Abs. 3 1. Fall und 3a StGB),
+(Anm.: Z 9 aufgehoben durch Art. 3 Z 1, BGBl. I Nr. 135/2023)
 - 9a. des Vergehens der staatsfeindlichen Bewegung (§ 247a Abs. 2 StGB),
 - 9b. des Vergehens der Verhetzung (§ 283 Abs. 4),
 - 9c. des Vergehens der religiös motivierten extremistischen Verbindung (§ 247b Abs. 2 StGB) und
