@@ -216,10 +216,11 @@ Jeweils unmittelbar nach erfolgtem Clearing sind vom Bilanzgruppenkoordinator f�
 - 4. das kontrahierte Arbeitsgasvolumen gemäß Speicherverträgen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40188971","since":"2017-01-01"} -->
+<!-- {"label":"§ 13","id":"NOR40255684","since":"2023-12-01","amended_by":"BGBl. II Nr. 272/2023"} -->
 
-**Jahreswerte**
-§ 13. Jeweils für den Erhebungszeitpunkt 1. Jänner des Folgejahres 6 Uhr sind von den Speicherunternehmen das maximal angebotene Arbeitsgasvolumen sowie die maximal angebotene Ein- und Ausspeicherkapazität zu melden. Unterjährige Änderungen sind unverzüglich unter Angabe des Änderungsdatums bekannt zu geben.
+**Monatswerte**
+§ 13. (1) Von Speicherunternehmen sind für sämtliche auf dem Bundesgebiet befindlichen Speicher, im Monatsraster, beginnend mit dem jeweiligen Folgemonat bis einschließlich 31. Dezember 2031, jedenfalls aber bis zum letzten Kalendermonat des dem aktuellen Jahr folgenden fünften Kalenderjahrs, das frei verfügbare und gebuchte Arbeitsgasvolumen sowie die frei verfügbare und gebuchte Ein- und Ausspeicherkapazität zu melden.
+(Anm.: Abs. 2 und 3 treten mit 1.1.2024, 6:00 Uhr, in Kraft)
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40188972","since":"2017-01-01"} -->
@@ -287,12 +288,13 @@ Jeweils unmittelbar nach erfolgtem Clearing sind vom Bilanzgruppenkoordinator f�
 (4) Die den Gegenstand der Meldepflicht bildenden Daten sind in elektronischer Form unter Verwendung der von der E-Control vorgegebenen Formate auf elektronischem Wege (E-Mail oder andere von der E-Control definierte Schnittstellen) der E-Control zu übermitteln.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40188977","since":"2017-01-01"} -->
+<!-- {"label":"§ 19","id":"NOR40255682","since":"2023-12-01","amended_by":"BGBl. II Nr. 272/2023"} -->
 
 **Meldetermine**
 § 19. (1) Die Daten gemäß § 3 Abs. 1, § 6 Abs. 1 und § 12 sind von den Auskunftspflichtigen jeweils spätestens bis 14 Uhr des dem Berichtszeitraum beziehungsweise dem Erhebungszeitpunkt folgenden Werktags an die E-Control zu übermitteln.
 (2) Die Daten gemäß § 10, § 13 und § 16 sind von den Auskunftspflichtigen jeweils spätestens bis zum 15. Februar des dem Berichtszeitraum bzw. Erhebungsstichtag folgenden Jahres an die E-Control zu übermitteln.
 (3) Alle anderen Daten sind von den Auskunftspflichtigen jeweils spätestens bis zum 20. Kalendertag des dem Berichtszeitraum beziehungsweise dem Erhebungszeitpunkt folgenden Monats an die E-Control zu übermitteln.
+(4) Die Meldung durch die Speicherunternehmen gemäß § 13 Abs. 1 und 3 hat bis zum 10. jedes Monats zu erfolgen bzw. gemäß § 13 Abs. 2 spätestens am zweiten Arbeitstag nach der jeweiligen Auktion.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40255683","since":"2023-09-16","amended_by":"BGBl. II Nr. 272/2023"} -->
