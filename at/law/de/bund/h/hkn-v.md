@@ -13,10 +13,11 @@ language_status: "official"
 # Herkunftsnachweispreis-Verordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40249243","since":"2023-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40257374","since":"2023-12-06","amended_by":"BGBl. II Nr. 356/2023"} -->
 
 § 1. Als Preis für die von der Ökostromabwicklungsstelle gemäß § 37 Abs. 1 Z 3 ÖSG 2012, BGBl. I Nr. 75/2011, zuzuweisenden Herkunftsnachweise wird festgelegt:
-- Für das Kalenderjahr 2023 1,17 Euro/MWh.
+- 1. Für das Kalenderjahr 2023 1,17 Euro/MWh;
+- 2. für das Kalenderjahr 2024 1,89 Euro/MWh.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40249244","since":"2023-01-01"} -->
