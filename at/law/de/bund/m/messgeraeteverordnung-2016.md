@@ -34,7 +34,7 @@ language_status: "official"
 § 2. Die Messgeräte gemäß § 1 Abs. 1 unterliegen den Anforderungen an die elektromagnetische Störfestigkeit im Sinne des Art. 2 Abs. 3 der Richtlinie 2014/30/EU zur Harmonisierung der Rechtsvorschriften der Mitgliedstaaten über die elektromagnetische Verträglichkeit (Neufassung), ABl. Nr. L 96 vom 29.03.2014 S. 79.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40179512","since":"2016-04-20"} -->
+<!-- {"label":"§ 3","id":"NOR40257351","since":"2023-12-06","amended_by":"BGBl. II Nr. 355/2023"} -->
 
 **Begriffsbestimmungen**
 § 3. Im Sinne dieser Verordnung bezeichnet der Ausdruck:
@@ -55,7 +55,7 @@ ein Messgerät darstellt;
 - 12. „Wirtschaftsakteure“: der Hersteller, der Bevollmächtigte, der Einführer und der Händler;
 - 13. „technische Spezifikation“: ein Dokument, in dem die technischen Anforderungen vorgeschrieben sind, denen ein Messgerät genügen muss;
 - 14. „harmonisierte Norm“: eine harmonisierte Norm im Sinne von Art. 2 Abs. 1 lit. c der Verordnung (EU) Nr. 1025/2012 zur europäischen Normung, zur Änderung der Richtlinien 89/686/EWG und 93/15/EWG des Rates sowie der Richtlinien 94/9/EG, 94/25/EG, 95/16/EG, 97/23/EG, 98/34/EG, 2004/22/EG, 2007/23/EG, 2009/23/EG und 2009/105/EG des Europäischen Parlaments und des Rates und zur Aufhebung des Beschlusses 87/95/EWG des Rates und des Beschlusses Nr. 1673/2006/EG des Europäischen Parlaments und des Rates, ABl. Nr. L 316 vom 14.11.2012 S. 12;
-- 15. „Akkreditierung“: eine Akkreditierung im Sinne von Art. 2 Z 10 der Verordnung (EG) Nr. 765/2008 über die Vorschriften für die Akkreditierung und Marktüberwachung im Zusammenhang mit der Vermarktung von Produkten und zur Aufhebung der Verordnung (EWG) Nr. 339/93 des Rates, ABl. Nr. L 218 vom 13.08.2008 S. 30;
+- 15. „Akkreditierung“: eine Akkreditierung im Sinne von Art. 2 Z 10 der Verordnung (EG) Nr. 765/2008 über die Vorschriften für die Akkreditierung und zur Aufhebung der Verordnung (EWG) Nr. 339/93 des Rates, ABl. Nr. L 218 vom 13.08.2008 S. 30 in der Fassung der Verordnung (EU) 2019/1020 über Marktüberwachung und die Konformität von Produkten sowie zur Änderung der Richtlinie 2004/42/EG und der Verordnungen (EG) Nr. 765/2008 und (EU) Nr. 305/2011, ABL. Nr. L 169 vom 25.06.2019 S. 1;
 - 16. „nationale Akkreditierungsstelle“: eine nationale Akkreditierungsstelle im Sinne von Art. 2 Z 11 der Verordnung (EG) Nr. 765/2008;
 - 17. „Konformitätsbewertung“: das Verfahren zur Bewertung, ob die wesentlichen Anforderungen dieser Verordnung an ein Messgerät erfüllt worden sind;
 - 18. „Konformitätsbewertungsstelle“: eine Stelle, die Konformitätsbewertungstätigkeiten einschließlich Kalibrierungen, Prüfungen, Zertifizierungen und Inspektionen durchführt;
@@ -79,7 +79,7 @@ ein Messgerät darstellt;
 (3) Die Konformität eines Messgeräts mit den wesentlichen Anforderungen ist gemäß § 13 zu bewerten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40179515","since":"2016-04-20"} -->
+<!-- {"label":"§ 6","id":"NOR40257352","since":"2023-12-06","amended_by":"BGBl. II Nr. 355/2023"} -->
 
 **Pflichten der Hersteller**
 § 6. (1) Die Hersteller gewährleisten, dass Messgeräte, die sie in Verkehr bringen und/oder in Betrieb nehmen und im Rahmen der Bestimmungen des MEG verwendet werden sollen, gemäß den wesentlichen Anforderungen von Anhang 1 und der entsprechenden Eichvorschriften entworfen und hergestellt wurden.
@@ -90,8 +90,8 @@ ein Messgerät darstellt;
 (6) Die Hersteller stellen sicher, dass Messgeräte, die sie in Verkehr gebracht haben, eine Typen-, Chargen- oder Seriennummer oder ein anderes Kennzeichen zu ihrer Identifikation tragen, oder, falls dies aufgrund der Größe oder Art des Messgeräts nicht möglich ist, dass die erforderlichen Informationen in den dem Messgerät beigefügten Unterlagen und gegebenenfalls auf der Verpackung gemäß Anhang 1 Z 9.2 angegeben werden.
 (7) Die Hersteller geben ihren Namen, ihren eingetragenen Handelsnamen oder ihre eingetragene Handelsmarke und die Postanschrift, unter der sie erreicht werden können, auf dem Messgerät an oder, wenn dies nicht möglich ist, in den dem Messgerät beigefügten Unterlagen und gegebenenfalls auf der Verpackung gemäß Anhang 1 Z 9.2. Die Anschrift bezieht sich auf eine zentrale Anlaufstelle, an der der Hersteller erreicht werden kann. Die Kontaktdaten sind in deutscher Sprache anzugeben.
 (8) Die Hersteller gewährleisten, dass dem von ihnen in Verkehr gebrachten Messgerät eine Kopie der EU-Konformitätserklärung, die Betriebsanleitung und die in Anhang 1 Z 9.3 genannten Informationen beigefügt sind, die in deutscher Sprache verfasst sind. Diese Betriebsanleitungen und Informationen sowie alle Kennzeichnungen müssen klar, verständlich und deutlich sein.
-(9) Hersteller, die der Auffassung sind oder Grund zu der Annahme haben, dass ein von ihnen in Verkehr gebrachtes Messgerät nicht den Anforderungen dieser Verordnung oder den Eichvorschriften entspricht, ergreifen unverzüglich die Korrekturmaßnahmen, die erforderlich sind, um die Konformität dieses Messgeräts herzustellen oder es gegebenenfalls zurückzunehmen oder zurückzurufen. Außerdem unterrichten die Hersteller, wenn mit dem Messgerät Risiken verbunden sind, unverzüglich die zuständigen nationalen Behörden der Mitgliedstaaten der Europäischen Union, in denen sie das Messgerät auf dem Markt bereitgestellt haben, darüber und machen dabei ausführliche Angaben, insbesondere über die Nichtkonformität und die ergriffenen Korrekturmaßnahmen. Als zuständige Behörden in Österreich sind das Bundesministerium für Wissenschaft, Forschung und Wirtschaft und die Eichbehörden zu informieren.
-(10) Die Hersteller stellen dem Bundesminister für Wissenschaft, Forschung und Wirtschaft und den Eichbehörden auf deren begründetes Verlangen alle Informationen und Unterlagen, die für den Nachweis der Konformität des Messgeräts mit dieser Verordnung erforderlich sind, in Papierform oder auf elektronischem Wege in deutscher Sprache zur Verfügung. Sie kooperieren mit diesen Behörden auf deren Verlangen bei allen Maßnahmen zur Abwendung von Risiken, die mit Messgeräten verbunden sind, die sie in Verkehr gebracht haben.
+(9) Hersteller, die der Auffassung sind oder Grund zu der Annahme haben, dass ein von ihnen in Verkehr gebrachtes Messgerät nicht den Anforderungen dieser Verordnung oder den Eichvorschriften entspricht, ergreifen unverzüglich die Korrekturmaßnahmen, die erforderlich sind, um die Konformität dieses Messgeräts herzustellen oder es gegebenenfalls zurückzunehmen oder zurückzurufen. Außerdem unterrichten die Hersteller, wenn mit dem Messgerät Risiken verbunden sind, unverzüglich die zuständigen nationalen Behörden der Mitgliedstaaten der Europäischen Union, in denen sie das Messgerät auf dem Markt bereitgestellt haben, darüber und machen dabei ausführliche Angaben, insbesondere über die Nichtkonformität und die ergriffenen Korrekturmaßnahmen. Als zuständige Behörde in Österreich ist das Bundesamt für Eich- und Vermessungswesen zu informieren.
+(10) Die Hersteller stellen entweder der Bundesministerin bzw. dem Bundesminister für Arbeit und Wirtschaft oder dem Bundesamt für Eich- und Vermessungswesen auf deren jeweils begründetes Verlangen alle Informationen und Unterlagen, die für den Nachweis der Konformität des Messgeräts mit dieser Verordnung erforderlich sind, in Papierform oder auf elektronischem Wege in deutscher Sprache zur Verfügung. Sie kooperieren mit diesen Behörden auf deren Verlangen bei allen Maßnahmen zur Abwendung von Risiken, die mit Messgeräten verbunden sind, die sie in Verkehr gebracht haben.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40179516","since":"2016-04-20"} -->
@@ -104,30 +104,30 @@ ein Messgerät darstellt;
 - c) auf Verlangen der zuständigen nationalen Behörden Kooperation bei allen Maßnahmen zur Abwendung der Risiken, die mit Messgeräten verbunden sind, die zu ihrem Aufgabenbereich gehören.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40179517","since":"2016-04-20"} -->
+<!-- {"label":"§ 8","id":"NOR40257353","since":"2023-12-06","amended_by":"BGBl. II Nr. 355/2023"} -->
 
 **Pflichten der Einführer**
 § 8. (1) Die Einführer haben nur konforme Messgeräte in Verkehr zu bringen.
 (2) Bevor sie ein Messgerät in Verkehr bringen und/oder in Betrieb nehmen, gewährleisten die Einführer, dass das betreffende, in § 13 genannte Konformitätsbewertungsverfahren vom Hersteller durchgeführt wurde. Sie gewährleisten, dass der Hersteller die technischen Unterlagen erstellt hat, dass das Messgerät mit der CE-Kennzeichnung und der zusätzlichen Metrologie-Kennzeichnung versehen ist, dass ihm die EU-Konformitätserklärung und die erforderlichen Unterlagen beigefügt sind und dass der Hersteller die Anforderungen von § 6 Abs. 6 und 7 erfüllt hat.
-(3) Ist ein Einführer der Auffassung oder hat er Grund zu der Annahme, dass ein Messgerät nicht die wesentlichen Anforderungen von Anhang 1 und den Eichvorschriften erfüllt, darf er dieses Messgerät erst in Verkehr bringen oder in Betrieb nehmen, wenn die Konformität des Messgeräts hergestellt ist. Wenn mit dem Messgerät ein Risiko verbunden ist, unterrichtet der Einführer den Hersteller und das Bundesministerium für Wissenschaft, Forschung und Wirtschaft sowie die Eichbehörden hiervon.
+(3) Ist ein Einführer der Auffassung oder hat er Grund zu der Annahme, dass ein Messgerät nicht die wesentlichen Anforderungen von Anhang 1 und den Eichvorschriften erfüllt, darf er dieses Messgerät erst in Verkehr bringen oder in Betrieb nehmen, wenn die Konformität des Messgeräts hergestellt ist. Wenn mit dem Messgerät ein Risiko verbunden ist, unterrichtet der Einführer den Hersteller und das Bundesamt für Eich- und Vermessungswesen hiervon.
 (4) Die Einführer geben auf dem Messgerät ihren Namen, ihren eingetragenen Handelsnamen oder ihre eingetragene Handelsmarke und die Postanschrift, an der sie kontaktiert werden können, an oder, wenn dies nicht möglich ist, in den dem Messgerät beigefügten Unterlagen und gegebenenfalls auf der Verpackung gemäß Anhang 1 Z 9.2. Die Kontaktangaben sind in deutscher Sprache anzubringen.
 (5) Die Einführer gewährleisten, dass dem Messgerät die Betriebsanleitung und die in Anhang 1 Z 9.3 genannten Informationen in deutscher Sprache beigefügt sind.
 (6) Solange sich ein Messgerät in ihrer Verantwortung befindet, gewährleisten die Einführer, dass die Bedingungen seiner Lagerung oder seines Transports die Übereinstimmung mit den wesentlichen Anforderungen von Anhang 1 und der Eichvorschriften nicht beeinträchtigen.
 (7) Die Einführer nehmen, falls dies hinsichtlich der Leistung eines Messgeräts als zweckmäßig betrachtet wird, Stichproben von auf dem Markt bereitgestellten Messgeräten, nehmen Prüfungen vor und führen erforderlichenfalls ein Verzeichnis der Beschwerden, der nichtkonformen Messgeräte und der Rückrufe von Messgeräten und halten die Händler über diese Überwachung auf dem Laufenden.
-(8) Einführer, die der Auffassung sind oder Grund zu der Annahme haben, dass ein von ihnen in Verkehr gebrachtes Messgerät nicht den Anforderungen dieser Verordnung entspricht, ergreifen unverzüglich die erforderlichen Korrekturmaßnahmen, um die Konformität dieses Messgeräts herzustellen oder es gegebenenfalls zurückzunehmen oder zurückzurufen. Außerdem unterrichten die Einführer, wenn mit dem Messgerät Risiken verbunden sind, unverzüglich die zuständigen nationalen Behörden der Mitgliedstaaten der Europäischen Union, in denen sie das Messgerät auf dem Markt bereitgestellt haben, darüber und machen dabei ausführliche Angaben, insbesondere über die Nichtkonformität und die ergriffenen Korrekturmaßnahmen. Als zuständige Behörden in Österreich sind das Bundesministerium für Wissenschaft, Forschung und Wirtschaft und die Eichbehörden zu informieren.
+(8) Einführer, die der Auffassung sind oder Grund zu der Annahme haben, dass ein von ihnen in Verkehr gebrachtes Messgerät nicht den Anforderungen dieser Verordnung entspricht, ergreifen unverzüglich die erforderlichen Korrekturmaßnahmen, um die Konformität dieses Messgeräts herzustellen oder es gegebenenfalls zurückzunehmen oder zurückzurufen. Außerdem unterrichten die Einführer, wenn mit dem Messgerät Risiken verbunden sind, unverzüglich die zuständigen nationalen Behörden der Mitgliedstaaten der Europäischen Union, in denen sie das Messgerät auf dem Markt bereitgestellt haben, darüber und machen dabei ausführliche Angaben, insbesondere über die Nichtkonformität und die ergriffenen Korrekturmaßnahmen. Als zuständige Behörde in Österreich ist das Bundesamt für Eich- und Vermessungswesen zu informieren.
 (9) Die Einführer halten nach dem Inverkehrbringen des Messgeräts zehn Jahre lang eine Abschrift der EU-Konformitätserklärung für die Marktüberwachungsbehörden bereit und sorgen dafür, dass sie ihnen die technischen Unterlagen auf Verlangen vorlegen können.
-(10) Die Einführer stellen dem Bundesminister für Wissenschaft, Forschung und Wirtschaft und den Eichbehörden auf deren begründetes Verlangen alle Informationen und Unterlagen, die für den Nachweis der Konformität des Messgeräts mit dieser Verordnung erforderlich sind, in Papierform oder auf elektronischem Wege in deutscher Sprache zur Verfügung. Sie kooperieren mit diesen Behörden auf deren Verlangen bei allen Maßnahmen zur Abwendung von Risiken, die mit Messgeräten verbunden sind, die sie in Verkehr gebracht haben.
+(10) Die Einführer stellen entweder der Bundesministerin bzw. dem Bundesminister für Arbeit und Wirtschaft oder dem Bundesamt für Eich- und Vermessungswesen auf deren jeweils begründetes Verlangen alle Informationen und Unterlagen, die für den Nachweis der Konformität des Messgeräts mit dieser Verordnung erforderlich sind, in Papierform oder auf elektronischem Wege in deutscher Sprache zur Verfügung. Sie kooperieren mit diesen Behörden auf deren Verlangen bei allen Maßnahmen zur Abwendung von Risiken, die mit Messgeräten verbunden sind, die sie in Verkehr gebracht haben.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40179518","since":"2016-04-20"} -->
+<!-- {"label":"§ 9","id":"NOR40257354","since":"2023-12-06","amended_by":"BGBl. II Nr. 355/2023"} -->
 
 **Pflichten der Händler**
 § 9. (1) Die Händler berücksichtigen die Anforderungen dieser Verordnung und der Eichvorschriften mit der gebührenden Sorgfalt, wenn sie ein Messgerät auf dem Markt bereitstellen und/oder in Betrieb nehmen.
 (2) Bevor sie ein Messgerät auf dem Markt bereitstellen und/oder in Betrieb nehmen, überprüfen die Händler, ob das Messgerät mit der CE-Kennzeichnung und der zusätzlichen Metrologie-Kennzeichnung versehen ist, ob ihm die EU-Konformitätserklärung, die erforderlichen Unterlagen sowie Betriebsanleitung und die in Anhang 1 Z 9.3 genannten sonstigen Informationen in deutscher Sprache beigefügt sind, und ob der Hersteller und der Einführer die Anforderungen von § 6 Abs. 6 und 7 und von § 8 Abs. 4 erfüllt haben.
-(3) Ist ein Händler der Auffassung oder hat er Grund zu der Annahme, dass ein Messgerät nicht mit den wesentlichen Anforderungen von Anhang 1 und der entsprechenden Eichvorschriften übereinstimmt, stellt er dieses Messgerät erst auf dem Markt bereit oder nimmt es erst in Betrieb, wenn seine Konformität hergestellt ist. Wenn mit dem Messgerät ein Risiko verbunden ist, unterrichtet der Händler außerdem den Hersteller oder den Einführer sowie das Bundesministerium für Wissenschaft, Forschung und Wirtschaft sowie die Eichbehörden darüber.
+(3) Ist ein Händler der Auffassung oder hat er Grund zu der Annahme, dass ein Messgerät nicht mit den wesentlichen Anforderungen von Anhang 1 und der entsprechenden Eichvorschriften übereinstimmt, stellt er dieses Messgerät erst auf dem Markt bereit oder nimmt es erst in Betrieb, wenn seine Konformität hergestellt ist. Wenn mit dem Messgerät ein Risiko verbunden ist, unterrichtet der Händler außerdem den Hersteller oder den Einführer sowie das Bundesamt für Eich- und Vermessungswesen darüber.
 (4) Solange sich ein Messgerät in ihrer Verantwortung befindet, gewährleisten die Händler, dass die Bedingungen seiner Lagerung oder seines Transports die Übereinstimmung mit den wesentlichen Anforderungen von Anhang 1 und der Eichvorschriften nicht beeinträchtigen.
-(5) Händler, die der Auffassung sind oder Grund zu der Annahme haben, dass ein von ihnen auf dem Markt bereitgestelltes oder in Betrieb genommenes Messgerät nicht dieser Verordnung oder den Eichvorschriften entspricht, stellen sicher, dass die erforderlichen Korrekturmaßnahmen getroffen werden, um die Konformität dieses Messgeräts herzustellen, es gegebenenfalls zurückzunehmen oder zurückzurufen. Außerdem unterrichten die Händler wenn mit dem Messgerät Risiken verbunden sind, unverzüglich die zuständigen nationalen Behörden der Mitgliedstaaten der Europäischen Union, in denen sie das Messgerät auf dem Markt bereitgestellt haben, darüber und machen dabei ausführliche Angaben, insbesondere über die Nichtkonformität und die ergriffenen Korrekturmaßnahmen. Als zuständige Behörden in Österreich sind das Bundesministerium für Wissenschaft, Forschung und Wirtschaft und die Eichbehörden zu informieren.
-(6) Die Händler stellen dem Bundesminister für Wissenschaft, Forschung und Wirtschaft und den Eichbehörden auf deren begründetes Verlangen alle Informationen und Unterlagen, die für den Nachweis der Konformität eines Messgeräts erforderlich sind, in Papierform oder auf elektronischem Wege zur Verfügung. Sie kooperieren mit diesen Behörden auf deren Verlangen bei allen Maßnahmen zur Abwendung von Risiken, die mit Produkten verbunden sind, die sie auf dem Markt bereitgestellt haben.
+(5) Händler, die der Auffassung sind oder Grund zu der Annahme haben, dass ein von ihnen auf dem Markt bereitgestelltes oder in Betrieb genommenes Messgerät nicht dieser Verordnung oder den Eichvorschriften entspricht, stellen sicher, dass die erforderlichen Korrekturmaßnahmen getroffen werden, um die Konformität dieses Messgeräts herzustellen, es gegebenenfalls zurückzunehmen oder zurückzurufen. Außerdem unterrichten die Händler wenn mit dem Messgerät Risiken verbunden sind, unverzüglich die zuständigen nationalen Behörden der Mitgliedstaaten der Europäischen Union, in denen sie das Messgerät auf dem Markt bereitgestellt haben, darüber und machen dabei ausführliche Angaben, insbesondere über die Nichtkonformität und die ergriffenen Korrekturmaßnahmen. Als zuständige Behörde in Österreich ist das Bundesamt für Eich- und Vermessungswesen zu informieren.
+(6) Die Händler stellen entweder der Bundesministerin bzw. dem Bundesminister für Arbeit und Wirtschaft oder dem Bundesamt für Eich- und Vermessungswesen auf deren jeweils begründetes Verlangen alle Informationen und Unterlagen, die für den Nachweis der Konformität eines Messgeräts erforderlich sind, in Papierform oder auf elektronischem Wege zur Verfügung. Sie kooperieren mit diesen Behörden auf deren Verlangen bei allen Maßnahmen zur Abwendung von Risiken, die mit Produkten verbunden sind, die sie auf dem Markt bereitgestellt haben.
 
 ## § 10
 <!-- {"label":"§ 10","id":"NOR40179519","since":"2016-04-20"} -->
@@ -136,10 +136,10 @@ ein Messgerät darstellt;
 § 10. Ein Einführer oder Händler gilt als Hersteller für die Zwecke dieser Verordnung und unterliegt den Pflichten eines Herstellers nach § 6, wenn er ein Messgerät unter seinem eigenen Namen oder seiner eigenen Handelsmarke in Verkehr bringt oder ein bereits auf dem Markt befindliches Messgerät so verändert, dass die Konformität mit dieser Verordnung oder den Eichvorschriften beeinträchtigt werden kann.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40179520","since":"2016-04-20"} -->
+<!-- {"label":"§ 11","id":"NOR40257356","since":"2023-12-06","amended_by":"BGBl. II Nr. 355/2023"} -->
 
 **Identifizierung der Wirtschaftsakteure**
-§ 11. (1) Die Wirtschaftsakteure nennen dem Bundesministerium für Wissenschaft, Forschung und Wirtschaft sowie den Eichbehörden auf Verlangen die Wirtschaftsakteure,
+§ 11. (1) Die Wirtschaftsakteure nennen entweder der Bundesministerin bzw. dem Bundesminister für Arbeit und Wirtschaft oder dem Bundesamt für Eich- und Vermessungswesen auf Verlangen die Wirtschaftsakteure,
 - a) von denen sie ein Messgerät bezogen haben;
 - b) an die sie ein Messgerät abgegeben haben.
 (2) Die Wirtschaftsakteure müssen die Informationen nach Abs. 1 zehn Jahre ab dem Bezug des Messgeräts sowie zehn Jahre ab der Abgabe des Messgeräts vorlegen können.
@@ -307,35 +307,35 @@ Die Möglichkeit eines Austauschs technischer Informationen zwischen dem Herstel
 (5) Werden keine Korrekturmaßnahmen ergriffen oder zeigen sie nicht die nötige Wirkung, beschränkt die notifizierte Stelle gegebenenfalls alle Bescheinigungen, setzt sie aus oder zieht sie zurück.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40179536","since":"2016-04-20"} -->
+<!-- {"label":"§ 27","id":"NOR40257357","since":"2023-12-06","amended_by":"BGBl. II Nr. 355/2023"} -->
 
 **Verfahren zur Behandlung von Messgeräten, mit denen ein Risiko verbunden ist, auf nationaler Ebene**
-§ 27. (1) Haben die Eichbehörden hinreichenden Grund zu der Annahme, dass ein unter diese Verordnung fallendes Messgerät die Aspekte des Schutzes der öffentlichen Interessen, die unter diese Verordnung fallen, gefährdet, beurteilen sie, ob das betreffende Messgerät alle in dieser Verordnung festgelegten einschlägigen Anforderungen erfüllt. Die betreffenden Wirtschaftsakteure haben zu diesem Zweck im erforderlichen Umfang mit den Eichbehörden zusammenzuarbeiten.
-(2) Gelangen die Eichbehörden im Verlauf der Beurteilung nach Abs. 1 zu dem Ergebnis, dass das Messgerät nicht die Anforderungen dieser Verordnung erfüllt, fordern sie unverzüglich den betreffenden Wirtschaftsakteur dazu auf, innerhalb einer von der Behörde vorgeschriebenen, der Art des Risikos angemessenen Frist alle geeigneten Korrekturmaßnahmen zu ergreifen, um die Übereinstimmung des Messgerätes mit diesen Anforderungen herzustellen, es vom Markt zu nehmen oder zurückzurufen.
-(3) Die Eichbehörden unterrichten die entsprechende notifizierte Stelle.
-(4) Art. 21 der Verordnung (EG) Nr. 765/2008 gilt für die in Abs. 2 genannten Maßnahmen.
-(5) Sind die Eichbehörden der Auffassung, dass sich die Nichtkonformität nicht auf Österreich beschränkt, unterrichten sie das Bundesministerium für Wissenschaft, Forschung und Wirtschaft darüber. Dieses informiert die Europäische Kommission und die übrigen Mitgliedstaaten der Europäischen Union über die Ergebnisse der Beurteilung und die Maßnahmen, zu denen sie den Wirtschaftsakteur aufgefordert haben.
+§ 27. (1) Hat das Bundesamt für Eich- und Vermessungswesen hinreichenden Grund zu der Annahme, dass ein unter diese Verordnung fallendes Messgerät die Aspekte des Schutzes der öffentlichen Interessen, die unter diese Verordnung fallen, gefährdet, beurteilt es, ob das betreffende Messgerät alle in dieser Verordnung festgelegten einschlägigen Anforderungen erfüllt. Die betreffenden Wirtschaftsakteure haben zu diesem Zweck im erforderlichen Umfang mit dem Bundesamt für Eich- und Vermessungswesen zusammenzuarbeiten.
+(2) Gelangt das Bundesamt für Eich- und Vermessungswesen im Verlauf der Beurteilung nach Abs. 1 zu dem Ergebnis, dass das Messgerät nicht die Anforderungen dieser Verordnung erfüllt, fordert es unverzüglich den betreffenden Wirtschaftsakteur dazu auf, innerhalb einer von der Behörde vorgeschriebenen, der Art des Risikos angemessenen Frist alle geeigneten Korrekturmaßnahmen zu ergreifen, um die Übereinstimmung des Messgerätes mit diesen Anforderungen herzustellen, es vom Markt zu nehmen oder zurückzurufen.
+(3) Das Bundesamt für Eich- und Vermessungswesen unterrichtet die entsprechende notifizierte Stelle.
+(4) Art. 18 der Verordnung (EU) 2019/1020 gilt für die in Abs. 2 genannten Maßnahmen.
+(5) Ist das Bundesamt für Eich- und Vermessungswesen der Auffassung, dass sich die Nichtkonformität nicht auf Österreich beschränkt, unterrichtet es die Bundesministerin bzw. den Bundesminister für Arbeit und Wirtschaft darüber und informiert die Europäische Kommission und die Mitgliedstaaten der Europäischen Union über die Ergebnisse der Beurteilung und die Maßnahmen, zu denen es den Wirtschaftsakteur aufgefordert hat.
 (6) Der Wirtschaftsakteur stellt sicher, dass alle geeigneten Korrekturmaßnahmen, die er ergreift, sich auf sämtliche betroffenen Messgeräte erstrecken, die er in der Europäischen Union auf dem Markt bereitgestellt hat.
-(7) Ergreift der betreffende Wirtschaftsakteur innerhalb der in Abs. 2 genannten Frist keine angemessenen Korrekturmaßnahmen, treffen die Eichbehörden alle geeigneten vorläufigen Maßnahmen, um die Bereitstellung des Messgerätes auf dem inländischen Markt zu untersagen oder einzuschränken, das Messgerät vom Markt zu nehmen oder zurückzurufen.
-(8) Das Bundesministerium für Wissenschaft, Forschung und Wirtschaft informiert unverzüglich die Europäische Kommission und die übrigen Mitgliedstaaten der Europäischen Union über die Maßnahmen.
+(7) Ergreift der betreffende Wirtschaftsakteur innerhalb der in Abs. 2 genannten Frist keine angemessenen Korrekturmaßnahmen, trifft das Bundesamt für Eich- und Vermessungswesen alle geeigneten vorläufigen Maßnahmen, um die Bereitstellung des Messgerätes auf dem inländischen Markt zu untersagen oder einzuschränken, das Messgerät vom Markt zu nehmen oder zurückzurufen.
+(8) Das Bundesamt für Eich- und Vermessungswesen unterrichtet die Bundesministerin bzw. den Bundesminister für Arbeit und Wirtschaft und informiert unverzüglich die Europäische Kommission und die Mitgliedstaaten der Europäischen Union über die Maßnahmen.
 (9) Aus den in Abs. 8 genannten Informationen haben alle verfügbaren Angaben hervorzugehen, insbesondere die Daten für die Identifizierung des nichtkonformen Messgerätes, die Herkunft des Messgerätes, die Art der behaupteten Nichtkonformität und des Risikos sowie die Art und Dauer der ergriffenen nationalen Maßnahmen und die Argumente des betreffenden Wirtschaftsakteurs. Insbesondere ist anzugeben, ob die Nichtkonformität auf eine der folgenden Ursachen zurückzuführen ist:
 - 1. das Messgerät erfüllt die in dieser Verordnung festgelegten Anforderungen hinsichtlich der Aspekte des Schutzes der öffentlichen Interessen nicht, oder
 - 2. die harmonisierten Normen oder normativen Dokumente, bei deren Einhaltung laut § 12 eine Konformitätsvermutung gilt, sind mangelhaft.
 (10) Ergibt die Überprüfung durch die Europäische Kommission, dass die Maßnahme nicht gerechtfertigt ist, ist diese Maßnahme unverzüglich zurückzunehmen.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40179537","since":"2016-04-20"} -->
+<!-- {"label":"§ 28","id":"NOR40257358","since":"2023-12-06","amended_by":"BGBl. II Nr. 355/2023"} -->
 
 **Risiko durch konforme Geräte**
-§ 28. (1) Stellt das Bundesministerium für Wissenschaft, Forschung und Wirtschaft oder die Eichbehörden fest, dass ein Messgerät ein Risiko für Aspekte des Schutzes der öffentlichen Interessen darstellt, obwohl es mit dieser Verordnung übereinstimmt, ist der betreffende Wirtschaftsakteur dazu aufzufordern, alle geeigneten Maßnahmen zu ergreifen, um dafür zu sorgen, dass das betreffende Messgerät bei seinem Inverkehrbringen dieses Risiko nicht mehr aufweist oder dass es innerhalb einer der Art des Risikos angemessenen, vertretbaren Frist vom Markt genommen oder zurückgerufen wird.
+§ 28. (1) Stellt das Bundesamt für Eich- und Vermessungswesen fest, dass ein Messgerät ein Risiko für Aspekte des Schutzes der öffentlichen Interessen darstellt, obwohl es mit dieser Verordnung übereinstimmt, ist der betreffende Wirtschaftsakteur dazu aufzufordern, alle geeigneten Maßnahmen zu ergreifen, um dafür zu sorgen, dass das betreffende Messgerät bei seinem Inverkehrbringen dieses Risiko nicht mehr aufweist oder dass es innerhalb einer der Art des Risikos angemessenen, vertretbaren Frist vom Markt genommen oder zurückgerufen wird.
 (2) Der Wirtschaftsakteur gewährleistet, dass alle Korrekturmaßnahmen, die ergriffen werden, sich auf sämtliche betroffenen Geräte erstrecken, die er in der Europäischen Union auf dem Markt bereitgestellt hat.
-(3) Das Bundesministerium für Wissenschaft, Forschung und Wirtschaft unterrichtet die Europäische Kommission und die übrigen Mitgliedstaaten der Europäischen Union unverzüglich davon. Aus diesen Informationen gehen alle verfügbaren Angaben hervor, insbesondere die Daten für die Identifizierung des betreffenden Messgerätes, die Herkunft und Lieferkette des Messgerätes, die Art des Risikos sowie die Art und Dauer der ergriffenen nationalen Maßnahmen.
+(3) Das Bundesamt für Eich- und Vermessungswesen unterrichtet die Bundesministerin bzw. den Bundesminister für Arbeit und Wirtschaft, die Europäische Kommission und die Mitgliedstaaten der Europäischen Union unverzüglich davon. Aus diesen Informationen gehen alle verfügbaren Angaben hervor, insbesondere die Daten für die Identifizierung des betreffenden Messgerätes, die Herkunft und Lieferkette des Messgerätes, die Art des Risikos sowie die Art und Dauer der ergriffenen nationalen Maßnahmen.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40179538","since":"2016-04-20"} -->
+<!-- {"label":"§ 29","id":"NOR40257359","since":"2023-12-06","amended_by":"BGBl. II Nr. 355/2023"} -->
 
 **Formale Nichtkonformität**
-§ 29. (1) Unbeschadet des § 27 ist der betreffende Wirtschaftsakteur von den Eichbehörden dazu aufzufordern, die betreffende Nichtkonformität zu korrigieren, falls sie einen der folgenden Fälle feststellen:
+§ 29. (1) Unbeschadet des § 27 ist der betreffende Wirtschaftsakteur vom Bundesamt für Eich- und Vermessungswesen dazu aufzufordern, die betreffende Nichtkonformität zu korrigieren, falls es einen der folgenden Fälle feststellt:
 - 1. die CE-Kennzeichnung oder die zusätzliche Metrologie-Kennzeichnung wurde unter Nichteinhaltung von Art. 30 der Verordnung (EG) Nr. 765/2008 oder von § 17 dieser Verordnung angebracht;
 - 2. die CE-Kennzeichnung oder die zusätzliche Metrologie-Kennzeichnung wurde nicht angebracht;
 - 3. die Kennnummer der notifizierten Stelle — falls diese Stelle in der Phase der Fertigungskontrolle tätig war — wurde unter Nichteinhaltung von § 17 angebracht oder wurde nicht angebracht;
@@ -344,7 +344,7 @@ Die Möglichkeit eines Austauschs technischer Informationen zwischen dem Herstel
 - 6. die technischen Unterlagen sind entweder nicht verfügbar oder nicht vollständig;
 - 7. die in § 6 Abs. 7 oder § 8 Abs. 4 genannten Angaben fehlen, sind falsch oder unvollständig;
 - 8. eine andere Verwaltungsanforderung nach § 6 oder § 8 ist nicht erfüllt.
-(2) Besteht die Nichtkonformität gemäß Abs. 1 weiter, haben die Eichbehörden alle geeigneten Maßnahmen zu treffen, um die Bereitstellung des Messgerätes auf dem Markt zu beschränken oder zu untersagen oder um dafür zu sorgen, dass es zurückgerufen oder vom Markt genommen wird.
+(2) Besteht die Nichtkonformität gemäß Abs. 1 weiter, hat das Bundesamt für Eich- und Vermessungswesen alle geeigneten Maßnahmen zu treffen, um die Bereitstellung des Messgerätes auf dem Markt zu beschränken oder zu untersagen oder um dafür zu sorgen, dass es zurückgerufen oder vom Markt genommen wird.
 
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40179539","since":"2016-04-20"} -->
@@ -367,13 +367,14 @@ Die Möglichkeit eines Austauschs technischer Informationen zwischen dem Herstel
 (3) Abweichend von Abs. 1 dürfen Messgeräte, die den Bestimmungen des § 23 Abs. 1 der Messgeräteverordnung, BGBl. II Nr. 274/2006 entsprechen, nur bis 30. Oktober 2016 erstmalig in Verkehr gebracht werden oder erstmalig in Betrieb genommen werden.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40179542","since":"2016-04-20"} -->
+<!-- {"label":"§ 33","id":"NOR40257360","since":"2023-12-06","amended_by":"BGBl. II Nr. 355/2023"} -->
 
 **Inkrafttreten**
 § 33. (1) Diese Verordnung tritt mit 20. April 2016 in Kraft. Gleichzeitig tritt die Messgeräteverordnung, BGBl. II Nr. 274/2006 außer Kraft.
 (2) Ab dem Zeitpunkt der Kundmachung dieser Verordnung können Stellen gemäß § 18 benannt werden.
 (3) Benannte Stellen dürfen keine Bescheinigungen für die CE-Kennzeichnung im Rahmen dieser Verordnung vor dem 20. April 2016 ausstellen.
 (4) Ein Inverkehrbringen oder eine Inbetriebnahme von Messgeräten, die nach dieser Verordnung gekennzeichnet sind, vor dem 20. April 2016 ist unzulässig.
+(5) § 3 Z 15, § 6 Abs. 9 und 10, § 8 Abs. 3, 8 und 10, § 9 Abs. 3, 5 und 6, § 11 Abs. 1, § 27 Abs. 1 bis 5, 7 und 8, § 28 Abs. 1 und 3 und § 29 Abs. 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 355/2023 treten an dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40179543","since":"2016-04-20"} -->
