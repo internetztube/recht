@@ -1084,6 +1084,78 @@ Wurde schulautonom kein Ausbildungsschwerpunkt gewählt, umfasst die Diplomarbei
   - b) „Didaktik der Früherziehung“ und
   - c) „Physiologische Grundlagen“.
 
+## § 57d
+<!-- {"label":"§ 57d","id":"NOR40257450","since":"2023-12-07","amended_by":"BGBl. II Nr. 362/2023"} -->
+
+**12b. Unterabschnitt**
+**Diplomprüfung für den Aufbaulehrgang an der Bildungsanstalt für Elementarpädagogik**
+**Diplomarbeit**
+§ 57d. Das Prüfungsgebiet „Diplomarbeit“ umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten einen oder zwei Pflichtgegenstände oder den Freigegenstand „Volksgruppensprache“.
+
+## § 57e
+<!-- {"label":"§ 57e","id":"NOR40257451","since":"2023-12-07","amended_by":"BGBl. II Nr. 362/2023"} -->
+
+**Klausurprüfung**
+§ 57e. (1) Die Klausurprüfung umfasst
+- 1. eine Klausurarbeit im Prüfungsgebiet „Deutsch“ gemäß § 12 Abs. 1,
+- 2. eine Klausurarbeit im Prüfungsgebiet „Fachtheorie…“ (mit Bezeichnung des Pflichtgegenstandes gemäß Abs. 3) (300 Minuten, schriftlich) und
+- 3. nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten eine oder zwei Klausurarbeiten in den Prüfungsgebieten
+  - a) „Lebende Fremdsprache“ gemäß § 12 Abs. 2 oder
+  - b) „Angewandte Mathematik“ gemäß § 12 Abs. 3.
+(2) Das Prüfungsgebiet „Deutsch“ gemäß Abs. 1 Z 1 umfasst den Pflichtgegenstand „Deutsch (einschließlich Sprecherziehung, Kinder- und Jugendliteratur)“, ausgenommen Sprecherziehung, Kinder- und Jugendliteratur.
+(3) Das Prüfungsgebiet „Fachtheorie…“ gemäß Abs. 1 Z 2 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten den Pflichtgegenstand „Pädagogik (einschließlich Psychologie, Soziologie)“ oder „Didaktik“.
+(4) Das Prüfungsgebiet „Lebende Fremdsprache“ gemäß Abs. 1 Z 3 lit. a umfasst den Pflichtgegenstand „Englisch“.
+
+## § 57f
+<!-- {"label":"§ 57f","id":"NOR40257452","since":"2023-12-07","amended_by":"BGBl. II Nr. 362/2023"} -->
+
+**Mündliche Prüfung**
+§ 57f. (1) Die mündliche Prüfung umfasst
+- 1. wenn gemäß § 57e Abs. 1 Z 3 nur eine Klausurarbeit gewählt wurde, eine mündliche Teilprüfung in demjenigen Prüfungsgebiet, in welchem gemäß § 57e Abs. 1 Z 3 im Rahmen der Klausurprüfung keine Klausurarbeit abgelegt wurde,
+- 2. eine mündliche Teilprüfung im Prüfungsgebiet „Schwerpunktfach Fachkolloquium…“ (mit Bezeichnung des Pflichtgegenstandes oder der Pflichtgegenstände gemäß Abs. 2 oder 3) und
+- 3. eine mündliche Teilprüfung im Prüfungsgebiet „Wahlfach…“ (mit Bezeichnung des Unterrichtsgegenstandes oder der Unterrichtsgegenstände gemäß Abs. 4).
+(2) Das Prüfungsgebiet „Schwerpunktfach Fachkolloquium…“ gemäß Abs. 1 Z 2 umfasst für Prüfungskandidatinnen und Prüfungskandidaten, die gemäß § 57e Abs. 3 den Pflichtgegenstand „Pädagogik (einschließlich Psychologie, Soziologie)“ gewählt haben, nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. den Pflichtgegenstand „Didaktik“ oder
+- 2. die Pflichtgegenstände „Didaktik“ und „Inklusive Pädagogik“ oder
+- 3. die Pflichtgegenstände „Didaktik“ und „Organisation, Management und Recht, wissenschaftliches Arbeiten“.
+(3) Das Prüfungsgebiet „Schwerpunktfach Fachkolloquium…“ gemäß Abs. 1 Z 2 umfasst für Prüfungskandidatinnen und Prüfungskandidaten, die gemäß § 57e Abs. 3 den Pflichtgegenstand „Didaktik“ gewählt haben, nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. den Pflichtgegenstand „Pädagogik (einschließlich Psychologie, Soziologie)“ oder
+- 2. die Pflichtgegenstände „Pädagogik (einschließlich Psychologie, Soziologie)“ und „Inklusive Pädagogik“.
+(4) Das Prüfungsgebiet „Wahlfach…“ gemäß Abs. 1 Z 3 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. den Pflichtgegenstand „Deutsch (einschließlich Sprecherziehung, Kinder- und Jugendliteratur)“ oder
+- 2. einen im Ausmaß von mindestens vier Wochenstunden unterrichteten Pflichtgegenstand oder den Freigegenstand „Minderheitensprache“, ausgenommen die bereits gemäß § 57e zur Klausurprüfung oder gemäß Abs. 1 Z 1 und Z 2 zur mündlichen Prüfung gewählten Pflichtgegenstände sowie die Pflichtgegenstände „Praxis“ und „Instrumentalunterricht Gitarre“, oder
+- 3. den Pflichtgegenstand „Deutsch (einschließlich Sprecherziehung, Kinder- und Jugendliteratur)“ in Kombination mit einem weiteren Pflichtgegenstand oder dem Freigegenstand „Minderheitensprache“, ausgenommen die bereits gemäß § 57e zur Klausurprüfung oder gemäß Abs. 1 Z 1 und Z 2 zur mündlichen Prüfung gewählten Pflichtgegenstände sowie der Pflichtgegenstand „Praxis“, oder
+- 4. zwei im Ausmaß von insgesamt mindestens vier Wochenstunden unterrichtete Pflichtgegenstände einschließlich des Freigegenstandes „Minderheitensprache“, ausgenommen die bereits gemäß § 57e zur Klausurprüfung oder gemäß Abs. 1 Z 1 und Z 2 zur mündlichen Prüfung gewählten Pflichtgegenstände sowie die Pflichtgegenstände „Praxis“ und „Deutsch (einschließlich Sprecherziehung, Kinder- und Jugendliteratur)“.
+(5) Wird zum Wahlfach gemäß Abs. 4 der Pflichtgegenstand „Bewegungserziehung; Bewegung und Sport“ gewählt, so ist der Bereich „Bewegung und Sport“ dieses Pflichtgegenstandes vom Prüfungsgebiet nicht umfasst.
+(6) Für die Kombination von Unterrichtsgegenständen gemäß Abs. 4 Z 3 und Z 4 hat die Schulleiterin oder der Schulleiter innerhalb der ersten drei Wochen der letzten Schulstufe alle geeigneten Gegenstandskombinationen durch Anschlag in der Schule bekannt zu machen.
+
+## § 57g
+<!-- {"label":"§ 57g","id":"NOR40257453","since":"2023-12-07","amended_by":"BGBl. II Nr. 362/2023"} -->
+
+**12c. Unterabschnitt**
+**Diplomprüfung für den Lehrgang der Bildungsanstalt für Elementarpädagogik für Absolventinnen und Absolventen einer Bildungsanstalt für Sozialpädagogik**
+**Diplomarbeit**
+§ 57g. Das Prüfungsgebiet „Diplomarbeit“ umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten einen oder zwei Pflichtgegenstände.
+
+## § 57h
+<!-- {"label":"§ 57h","id":"NOR40257454","since":"2023-12-07","amended_by":"BGBl. II Nr. 362/2023"} -->
+
+**Klausurprüfung**
+§ 57h. (1) Die Klausurprüfung umfasst eine Klausurarbeit im Prüfungsgebiet „Fachklausur“ (180 Minuten, schriftlich).
+(2) Das Prüfungsgebiet „Fachklausur“ umfasst den Lehrstoff des Pflichtgegenstandes
+  - 1. „Pädagogik (einschließlich Psychologie, Soziologie), Didaktik, Inklusive Pädagogik“ oder der beiden Pflichtgegenstände
+  - 2. „Pädagogik (einschließlich Psychologie, Soziologie), Didaktik, Inklusive Pädagogik“ und „Frühe sprachliche Bildung und Förderung“.
+
+## § 57i
+<!-- {"label":"§ 57i","id":"NOR40257455","since":"2023-12-07","amended_by":"BGBl. II Nr. 362/2023"} -->
+
+**Mündliche Prüfung**
+§ 57i. (1) Die mündliche Prüfung umfasst eine mündliche Teilprüfung im Prüfungsgebiet „Schwerpunktfach Fachkolloquium…“ gemäß Abs. 2 oder eine mündliche Teilprüfung im Prüfungsgebiet „Wahlfach“ gemäß Abs. 3 (jeweils mit Bezeichnung des Pflichtgegenstandes oder der Pflichtgegenstände gemäß Abs. 2).
+(2) Das Prüfungsgebiet „Schwerpunktfach Fachkolloquium…“ gemäß Abs. 1 umfasst für Prüfungskandidatinnen oder des Prüfungskandidaten, die gemäß § 57h Abs. 2 den Pflichtgegenstand „Pädagogik (einschließlich Psychologie, Soziologie), Didaktik, Inklusive Pädagogik“ gewählt haben eine Kombination der Pflichtgegenstände „Frühe sprachliche Bildung und Förderung“ und „Deutsch (einschließlich Kinder- und Jugendliteratur)“ und „Deutsch als Zweitsprache“.
+(3) Das Prüfungsgebiet „Wahlfach…“ gemäß Abs. 1 umfasst nach Wahl der Prüfungskandidatinnen oder des Prüfungskandidaten im Ausmaß von insgesamt mindestens 4 Wochenstunden
+- 1. die Pflichtgegenstände „Bildnerische Erziehung“ und „Werkerziehung“ und „Textiles Gestalten“ oder
+- 2. den Pflichtgegenstand „Bewegungserziehung; Bewegung und Sport und Rhythmisch-musikalische Erziehung“.
+
 ## § 58
 <!-- {"label":"§ 58","id":"NOR40213783","since":"2019-04-03","amended_by":"BGBl. II Nr. 86/2019"} -->
 
@@ -1163,7 +1235,7 @@ finden auf abschließende Prüfungen bis zum Wirksamwerden dieser Verordnung gem
 (2) Wenn gemäß § 69 Abs. 9 Z 2 lit. b SchUG-BKV durch Verordnung des Bundesministers oder der Bundesministerin für Bildung das Wirksamwerden der §§ 33 bis 41 SchUG-BKV für einzelne Schulen für abschließende Prüfungen mit späterem Haupttermin als 2017 festgelegt wurde, ist die in Abs. 1 genannte Verordnung an den betreffenden Standorten bis zum festgelegten Zeitpunkt des Wirksamwerdens weiterhin anzuwenden.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40253889","since":"2023-07-01","amended_by":"BGBl. II Nr. 207/2023"} -->
+<!-- {"label":"§ 65","id":"NOR40257449","since":"2023-12-07","amended_by":"BGBl. II Nr. 362/2023"} -->
 
 **Inkrafttreten**
 § 65. (1) Diese Verordnung tritt
@@ -1185,6 +1257,7 @@ finden auf abschließende Prüfungen bis zum Wirksamwerden dieser Verordnung gem
 (7) Das Inhaltsverzeichnis, § 7 Abs. 2, § 8 Abs. 1, § 17, der 1b. Unterabschnitt des 3. Abschnittes, die Überschrift des 2. Unterabschnittes des 3. Abschnittes, § 25 sowie § 26 Abs. 1 in der Fassung der Verordnung BGBl. II Nr. 2/2023 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf Abschlussprüfungen der Bauhandwerkerschulen für Berufstätige mit Haupttermin ab dem Schuljahr 2023/24 und im übrigen auf abschließende Prüfungen mit Haupttermin ab dem Schuljahr 2022/23 Anwendung.
 (8) § 18 Abs. 2, § 24 Abs. 3 Z 1, § 42 Abs. 1 Z 3 lit. a und § 42c Abs. 1 Z 3 lit. a in der Fassung der Verordnung BGBl. II Nr. 160/2023 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 (9) Das Inhaltsverzeichnis, § 2 Abs. 2 und 2a, der 1a. Abschnitt sowie der 5a. Unterabschnitt des 3. Abschnittes in der Fassung der Verordnung BGBl. II Nr. 207/2023 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit Haupttermin ab dem Schuljahr 2025/26 Anwendung.
+(10) Das Inhaltsverzeichnis sowie der 12b. Unterabschnitt und der 12c. Unterabschnitt des 3. Abschnitts in der Fassung der Verordnung BGBl. II Nr. 362/2023 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 66
 <!-- {"label":"§ 66","id":"NOR40191078","since":"2016-09-01"} -->
