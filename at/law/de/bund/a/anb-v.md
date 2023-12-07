@@ -149,7 +149,7 @@ um Gewährung der Befreiung von der motorbezogenen Versicherungssteuer gemäß �
 (5) Wenn für mindestens eine Person einer Zulassungsbesitzgemeinschaft der Nachweis der Behinderung durch die Eintragung der Unzumutbarkeit der Benützung öffentlicher Verkehrsmittel oder der Blindheit im Behindertenpass erbracht wird, steht die Befreiung von der motorbezogenen Versicherungssteuer zu und es wird eine kostenlose digitale Vignette zur Verfügung gestellt. Wird der Nachweis der Behinderung ausschließlich durch ein sonstiges Nachweisdokument erbracht, steht lediglich die Befreiung von der motorbezogenen Versicherungssteuer zu.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40238859","since":"2021-11-13","amended_by":"BGBl. II Nr. 463/2021"} -->
+<!-- {"label":"§ 9","id":"NOR40257422","since":"2023-12-07","amended_by":"BGBl. II Nr. 365/2023"} -->
 
 **Inkrafttreten**
 § 9. (1) Diese Verordnung tritt mit 1. September 2018 in Kraft.
@@ -157,3 +157,4 @@ um Gewährung der Befreiung von der motorbezogenen Versicherungssteuer gemäß �
 - 1. § 2 Abs. 5 bis 8 mit 1. September 2019,
 - 2. der Titel, § 1 sowie §§ 3 bis 8 samt Überschriften mit 1. Dezember 2019.
 (3) § 4 Abs. 2 und 3, § 5 Abs. 3 bis 7, § 7 Abs. 3 und § 8, jeweils in der Fassung der Verordnung BGBl. II Nr. 463/2021, treten mit 29. November 2021 in Kraft. Zur Sicherstellung der Implementierung der Änderungen kann die Gemeinschaftseinrichtung den Versicherern und der ASFINAG bereits vor dem 29. November 2021 die notwendigen Daten elektronisch zur Verfügung stellen.
+(4) § 1 Abs. 1 und Abs. 3, § 4 Abs. 1 Z 1 und Abs. 3, § 5 Abs. 2 und 3, jeweils in der Fassung der Verordnung BGBl. II Nr. 365/2023, treten mit 1. Dezember 2023 in Kraft. Die in § 33 Abs. 18 Z 8 Bundesstraßen-Mautgesetz 2002, BGBl. I Nr. 109/2002 in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2023 vorgesehene Übergangsregelung ist sinngemäß anzuwenden.
