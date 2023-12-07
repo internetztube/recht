@@ -175,7 +175,7 @@ Nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten sind drei Klausur
 (3) Für die Durchführung gilt § 22 Abs. 2 bis 4 mit der Maßgabe, dass zur Vorbereitung eine angemessene, mindestens 30 Minuten umfassende Frist einzuräumen ist und die Prüfungsdauer 25 Minuten nicht überschreiten darf.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40253168","since":"2023-06-02","amended_by":"BGBl. II Nr. 160/2023"} -->
+<!-- {"label":"§ 19","id":"NOR40257438","since":"2023-12-07","amended_by":"BGBl. II Nr. 362/2023"} -->
 
 **3. Unterabschnitt**
 **Mündliche Prüfung**
@@ -187,11 +187,11 @@ Nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten sind drei Klausur
 - 3. „Erste lebende Fremdsprache“,
 - 4. „Zweite lebende Fremdsprache“,
 - 5. „Latein“,
-- 6. „Geschichte und Sozialkunde/Politische Bildung“,
-- 7. „Geographie und Wirtschaftskunde“,
+- 6. „Geschichte und Politische Bildung“,
+- 7. „Geographie und wirtschaftliche Bildung“,
 - 8. „Mathematik“,
 - 9. „Darstellende Geometrie“ (nur am Realgymnasium für Berufstätige),
-- 10. „Biologie und Umweltkunde“,
+- 10. „Biologie und Umweltbildung“,
 - 11. „Chemie“,
 - 12. „Physik“,
 - 13. „Psychologie und Philosophie“,
@@ -241,7 +241,7 @@ Nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten sind drei Klausur
 (3) § 15 Abs. 3 zweiter Satz ist bis einschließlich zum Haupttermin 2017 sowie bei allfälligen Wiederholungen der Klausurarbeit im Prüfungsgebiet „Mathematik“ über diesen Termin hinaus nicht anzuwenden.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40253169","since":"2023-06-02","amended_by":"BGBl. II Nr. 160/2023"} -->
+<!-- {"label":"§ 24","id":"NOR40257439","since":"2023-12-07","amended_by":"BGBl. II Nr. 362/2023"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 24. (1) Diese Verordnung tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und ist abweichend von diesem Zeitpunkt auf Reifeprüfungen mit Haupttermin ab 2017 anzuwenden.
@@ -256,3 +256,4 @@ Nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten sind drei Klausur
 - 2. § 9 Abs. 1 Z 2 und § 15 Abs. 3 erster Satz treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf Reifeprüfungen mit Haupttermin ab 2022 Anwendung;
 - 3. § 19 Abs. 5, § 20 Abs. 3 und § 22 Abs. 4a treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf Reifeprüfungen mit Haupttermin ab dem Schuljahr 2022/23 Anwendung.
 (6) § 19 Abs. 1 Z 1a und Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 160/2023 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(7) § 19 Abs. 1 Z 6, 7 und 10 in der Fassung der Verordnung BGBl. II Nr. 362/2023 tritt mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
