@@ -1921,6 +1921,78 @@ An der Zweisprachigen Bundeshandelsakademie umfasst die Klausurprüfung abweiche
   - b) „Didaktik der Früherziehung“ und
   - c) „Physiologische Grundlagen“.
 
+## § 85d
+<!-- {"label":"§ 85d","id":"NOR40257442","since":"2023-12-07","amended_by":"BGBl. II Nr. 362/2023"} -->
+
+**20b. Unterabschnitt**
+**Diplomprüfung für den Aufbaulehrgang an der Bildungsanstalt für Elementarpädagogik**
+**Diplomarbeit**
+§ 85d. Das Prüfungsgebiet „Diplomarbeit“ umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten einen oder zwei Pflichtgegenstände oder den Freigegenstand „Volksgruppensprache“.
+
+## § 85e
+<!-- {"label":"§ 85e","id":"NOR40257443","since":"2023-12-07","amended_by":"BGBl. II Nr. 362/2023"} -->
+
+**Klausurprüfung**
+§ 85e. (1) Die Klausurprüfung umfasst
+- 1. eine Klausurarbeit im Prüfungsgebiet „Deutsch“ gemäß § 12 Abs. 1 Z 1,
+- 2. eine Klausurarbeit im Prüfungsgebiet „Fachtheorie…“ (mit Bezeichnung des Pflichtgegenstandes gemäß Abs. 3) (300 Minuten, schriftlich) und
+- 3. nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten eine oder zwei Klausurarbeiten in den Prüfungsgebieten
+  - a) „Lebende Fremdsprache“ gemäß § 12 Abs. 1 Z 2 oder
+  - b) „Angewandte Mathematik“ gemäß § 12 Abs. 1 Z 3.
+(2) Das Prüfungsgebiet „Deutsch“ gemäß Abs. 1 Z 1 umfasst den Pflichtgegenstand „Deutsch (einschließlich Sprecherziehung, Kinder- und Jugendliteratur)“, ausgenommen Sprecherziehung, Kinder- und Jugendliteratur.
+(3) Das Prüfungsgebiet „Fachtheorie…“ gemäß Abs. 1 Z 2 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten den Pflichtgegenstand „Pädagogik (einschließlich Psychologie, Soziologie)“ oder „Didaktik“.
+(4) Das Prüfungsgebiet „Lebende Fremdsprache“ gemäß Abs. 1 Z 3 lit. a umfasst den Pflichtgegenstand „Englisch“.
+
+## § 85f
+<!-- {"label":"§ 85f","id":"NOR40257444","since":"2023-12-07","amended_by":"BGBl. II Nr. 362/2023"} -->
+
+**Mündliche Prüfung**
+§ 85f. (1) Die mündliche Prüfung umfasst
+- 1. wenn gemäß § 85e Abs. 1 Z 3 nur eine Klausurarbeit gewählt wurde, eine mündliche Teilprüfung in demjenigen Prüfungsgebiet, in welchem keine Klausurarbeit abgelegt wurde, und
+- 2. eine mündliche Teilprüfung im Prüfungsgebiet „Schwerpunktfach Fachkolloquium…“ (mit Bezeichnung des Pflichtgegenstandes oder der Pflichtgegenstände gemäß Abs. 2 oder 3) und
+- 3. eine mündliche Teilprüfung im Prüfungsgebiet „Wahlfach…“ (mit Bezeichnung des Unterrichtsgegenstandes oder der Unterrichtsgegenstände gemäß Abs. 4).
+(2) Das Prüfungsgebiet „Schwerpunktfach Fachkolloquium…“ gemäß Abs. 1 Z 2 umfasst für Prüfungskandidatinnen und Prüfungskandidaten, die gemäß § 85e Abs. 3 den Pflichtgegenstand „Pädagogik (einschließlich Psychologie, Soziologie)“ gewählt haben, nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. den Pflichtgegenstand „Didaktik“ oder
+- 2. die Pflichtgegenstände „Didaktik“ und „Inklusive Pädagogik“ oder
+- 3. die Pflichtgegenstände „Didaktik“ und „Organisation, Management und Recht, wissenschaftliches Arbeiten“.
+(3) Das Prüfungsgebiet „Schwerpunktfach Fachkolloquium…“ gemäß Abs. 1 Z 2 umfasst für Prüfungskandidatinnen und Prüfungskandidaten, die gemäß § 85e Abs. 3 den Pflichtgegenstand „Didaktik“ gewählt haben, nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. den Pflichtgegenstand „Pädagogik (einschließlich Psychologie, Soziologie)“ oder
+- 2. die Pflichtgegenstände „Pädagogik (einschließlich Psychologie, Soziologie)“ und „Inklusive Pädagogik“.
+(4) Das Prüfungsgebiet „Wahlfach…“ gemäß Abs. 1 Z 3 umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten
+- 1. den Pflichtgegenstand „Deutsch (einschließlich Sprecherziehung, Kinder- und Jugendliteratur)“ oder
+- 2. einen im Ausmaß von mindestens vier Wochenstunden unterrichteten Pflichtgegenstand oder den Freigegenstand „Minderheitensprache“, ausgenommen die bereits gemäß § 85e zur Klausurprüfung oder gemäß Abs. 1 Z 1 und Z 2 zur mündlichen Prüfung gewählten Pflichtgegenstände sowie die Pflichtgegenstände „Praxis“ und „Instrumentalunterricht Gitarre“, oder
+- 3. den Pflichtgegenstand „Deutsch (einschließlich Sprecherziehung, Kinder- und Jugendliteratur)“ in Kombination mit einem weiteren Pflichtgegenstand oder dem Freigegenstand „Minderheitensprache“, ausgenommen die bereits gemäß § 85e zur Klausurprüfung oder gemäß Abs. 1 Z 1 und Z 2 zur mündlichen Prüfung gewählten Pflichtgegenstände sowie der Pflichtgegenstand „Praxis“, oder
+- 4. zwei im Ausmaß von insgesamt mindestens vier Wochenstunden unterrichtete Pflichtgegenstände einschließlich des Freigegenstandes „Minderheitensprache“, ausgenommen die bereits gemäß § 85e zur Klausurprüfung oder gemäß Abs. 1 Z 1 und Z 2 zur mündlichen Prüfung gewählten Pflichtgegenstände sowie die Pflichtgegenstände „Praxis“ und „Deutsch (einschließlich Sprecherziehung, Kinder- und Jugendliteratur)“.
+(5) Wird zum Wahlfach gemäß Abs. 4 der Pflichtgegenstand „Bewegungserziehung; Bewegung und Sport“ gewählt, so ist der Bereich „Bewegung und Sport“ dieses Pflichtgegenstandes vom Prüfungsgebiet nicht umfasst.
+(6) Für die Kombination von Unterrichtsgegenständen gemäß Abs. 4 Z 3 und Z 4 hat die Schulleiterin oder der Schulleiter innerhalb der ersten drei Wochen der letzten Schulstufe alle geeigneten Gegenstandskombinationen durch Anschlag in der Schule bekannt zu machen.
+
+## § 85g
+<!-- {"label":"§ 85g","id":"NOR40257445","since":"2023-12-07","amended_by":"BGBl. II Nr. 362/2023"} -->
+
+**20c. Unterabschnitt**
+**Diplomprüfung für den Lehrgang der Bildungsanstalt für Elementarpädagogik für Absolventinnen und Absolventen einer Bildungsanstalt für Sozialpädagogik**
+**Diplomarbeit**
+§ 85g. Das Prüfungsgebiet „Diplomarbeit“ umfasst nach Wahl der Prüfungskandidatin oder des Prüfungskandidaten einen oder zwei Pflichtgegenstände.
+
+## § 85h
+<!-- {"label":"§ 85h","id":"NOR40257446","since":"2023-12-07","amended_by":"BGBl. II Nr. 362/2023"} -->
+
+**Klausurprüfung**
+§ 85h. (1) Die Klausurprüfung umfasst eine Klausurarbeit im Prüfungsgebiet „Fachklausur“ (180 Minuten, schriftlich).
+(2) Das Prüfungsgebiet „Fachklausur“ umfasst den Lehrstoff des Pflichtgegenstandes
+- 1. „Pädagogik (einschließlich Psychologie, Soziologie), Didaktik, Inklusive Pädagogik“ oder der beiden Pflichtgegenstände
+- 2. „Pädagogik (einschließlich Psychologie, Soziologie), Didaktik, Inklusive Pädagogik“ und „Frühe sprachliche Bildung und Förderung“.
+
+## § 85i
+<!-- {"label":"§ 85i","id":"NOR40257447","since":"2023-12-07","amended_by":"BGBl. II Nr. 362/2023"} -->
+
+**Mündliche Prüfung**
+§ 85i. (1) Die mündliche Prüfung umfasst eine mündliche Teilprüfung im Prüfungsgebiet „Schwerpunktfach Fachkolloquium…“ gemäß Abs. 2 oder eine mündliche Teilprüfung im Prüfungsgebiet „Wahlfach“ gemäß Abs. 3 (jeweils mit Bezeichnung des Pflichtgegenstandes oder der Pflichtgegenstände gemäß Abs. 2).
+(2) Das Prüfungsgebiet „Schwerpunktfach Fachkolloquium…“ gemäß Abs. 1 umfasst für Prüfungskandidatinnen oder des Prüfungskandidaten, die gemäß § 85h Abs. 2 den Pflichtgegenstand „Pädagogik (einschließlich Psychologie, Soziologie), Didaktik, Inklusive Pädagogik“ gewählt haben eine Kombination der Pflichtgegenstände „Frühe sprachliche Bildung und Förderung“ und „Deutsch (einschließlich Kinder- und Jugendliteratur)“ und „Deutsch als Zweitsprache“.
+(3) Das Prüfungsgebiet „Wahlfach…“ gemäß Abs. 1 umfasst nach Wahl der Prüfungskandidatinnen oder des Prüfungskandidaten im Ausmaß von insgesamt mindestens 4 Wochenstunden
+- 1. die Pflichtgegenstände „Bildnerische Erziehung“ und „Werkerziehung“ und „Textiles Gestalten“ oder
+- 2. den Pflichtgegenstand „Bewegungserziehung; Bewegung und Sport und Rhythmisch-musikalische Erziehung“.
+
 ## § 86
 <!-- {"label":"§ 86","id":"NOR40190864","since":"2016-09-01","amended_by":"BGBl. II Nr. 30/2017"} -->
 
@@ -2087,7 +2159,7 @@ in der Fassung vor der Novelle BGBl. II Nr. 231/2018 sind bis zum Wirksamwerden 
 § 94. Auf Abschlussprüfungen an der Handelsschule sind bis zum Wirksamwerden der Bestimmungen des 4. Abschnittes Unterabschnitt 16 (§§ 71 bis 73) gemäß § 95 Abs. 2 Z 5 auf abschließende Prüfungen ab dem Haupttermin 2017 die Übergangsbestimmungen gemäß Anlage 2 auf abschließende Prüfungen im Haupttermin 2016 (sowie auf Wiederholungen dieser Prüfungen auch nach diesem Zeitpunkt) anzuwenden.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40253886","since":"2023-07-01","amended_by":"BGBl. II Nr. 207/2023"} -->
+<!-- {"label":"§ 95","id":"NOR40257441","since":"2023-12-07","amended_by":"BGBl. II Nr. 362/2023"} -->
 
 **Inkrafttreten**
 § 95. (1) Diese Verordnung, die §§ 10, 25 Abs. 1 Z 1 und 2, § 28 Abs. 1, § 31 Abs. 1, § 35 Abs. 1, § 39 Abs. 1, § 42 Abs. 1, § 45 Abs. 1, § 48 Abs. 1 Z 1 und 2, § 51 Abs. 1, § 57 Abs. 1 sowie § 66 Abs. 1 Z 1 und 2 in der Fassung der Verordnung BGBl. II Nr. 265/2012, tritt mit 1. September 2012 in Kraft und findet abweichend von diesem Zeitpunkt auf abschließende Prüfungen mit Haupttermin ab 2016 Anwendung.
@@ -2131,6 +2203,7 @@ in der Fassung vor der Novelle BGBl. II Nr. 231/2018 sind bis zum Wirksamwerden 
 (12) Die nachstehend genannten Bestimmungen in der Fassung der Verordnung BGBl. II Nr. 207/2023 treten wie folgt in Kraft:
 - 1. Das Inhaltsverzeichnis sowie die Überschrift des 10. Unterabschnittes des 4. Abschnittes treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft;
 - 2. § 3 Abs. 2, § 12 Abs. 1 Z 1, § 54 Abs. 1 sowie § 55 Abs. 11 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf Reife- und Diplomprüfungen mit Haupttermin ab dem Schuljahr 2027/28 Anwendung.
+(13) Das Inhaltsverzeichnis sowie der 20b. Unterabschnitt und der 20c. Unterabschnitt des 4. Abschnitts in der Fassung der Verordnung BGBl. II Nr. 362/2023 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40190868","since":"2016-09-01","amended_by":"BGBl. II Nr. 30/2017"} -->
