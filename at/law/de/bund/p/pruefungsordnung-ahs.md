@@ -141,7 +141,7 @@ stattzufinden. Wiederholungen haben innerhalb der letzten acht Wochen des Winter
 § 11. Die Prüfungstermine für die standardisierten Prüfungsgebiete (Klausurarbeiten und mündliche Kompensationsprüfungen) werden gemäß § 36 Abs. 4 Z 2 und 3 des Schulunterrichtsgesetzes gesondert verordnet.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40180984","since":"2016-09-01","amended_by":"BGBl. II Nr. 107/2016"} -->
+<!-- {"label":"§ 12","id":"NOR40257431","since":"2023-12-07","amended_by":"BGBl. II Nr. 362/2023"} -->
 
 **Prüfungsgebiete der Klausurprüfung**
 § 12. (1) Die Klausurprüfung umfasst, vorbehaltlich der Sonderbestimmungen des 4. Abschnittes, bei drei Klausurarbeiten je eine schriftliche Klausurarbeit aus folgenden Prüfungsgebieten:
@@ -159,10 +159,10 @@ stattzufinden. Wiederholungen haben innerhalb der letzten acht Wochen des Winter
 - 3. „Griechisch“, sofern in der Oberstufe mit insgesamt mindestens zehn Wochenstunden besucht,
 - 4. „Darstellende Geometrie“,
 - 5. „Physik“ (am Realgymnasium und am Oberstufenrealgymnasium, wenn lehrplanmäßig Schularbeiten vorgesehen sind),
-- 6. „Biologie und Umweltkunde“ (am Realgymnasium und am Oberstufenrealgymnasium, wenn lehrplanmäßig Schularbeiten vorgesehen sind),
+- 6. „Biologie und Umweltbildung“ (am Realgymnasium und am Oberstufenrealgymnasium, wenn lehrplanmäßig Schularbeiten vorgesehen sind),
 - 7. „Musikkunde“, nur wählbar am Realgymnasium und Oberstufenrealgymnasium unter besonderer Berücksichtigung der musischen Ausbildung für Studierende der Musik,
-- 8. „Musikerziehung“, nur wählbar am Gymnasium, Realgymnasium und Oberstufenrealgymnasium unter besonderer Berücksichtigung der musischen Ausbildung,
-- 9. „Bildnerische Erziehung“, nur wählbar am Gymnasium, Realgymnasium und Oberstufenrealgymnasium unter besonderer Berücksichtigung der musischen Ausbildung,
+- 8. „Musik“, nur wählbar am Gymnasium, Realgymnasium und Oberstufenrealgymnasium unter besonderer Berücksichtigung der musischen Ausbildung,
+- 9. „Kunst und Gestaltung“, nur wählbar am Gymnasium, Realgymnasium und Oberstufenrealgymnasium unter besonderer Berücksichtigung der musischen Ausbildung,
 - 10. „Sportkunde“, nur wählbar am Realgymnasium unter besonderer Berücksichtigung der sportlichen Ausbildung und am Oberstufenrealgymnasium unter besonderer Berücksichtigung der sportlichen Ausbildung,
 - 11. Prüfungsgebiet gemäß einem besuchten (schulautonomen) Unterrichtsgegenstand (in den in Abs. 1 Z 2 genannten Fremdsprachen standardisiert), sofern dieser in der Oberstufe mit zumindest zehn Gesamtwochenstunden geführt wurde und im Lehrplan zumindest in den letzten beiden Schulstufen Schularbeiten vorgesehen sind.
 (3) Die Wahl der Prüfungsgebiete gemäß Abs. 1 Z 2 und Abs. 2 sowie deren Bekanntgabe durch die Prüfungskandidatin oder den Prüfungskandidat hat bis 15. Jänner der letzten Schulstufe zu erfolgen.
@@ -233,24 +233,24 @@ stattzufinden. Wiederholungen haben innerhalb der letzten acht Wochen des Winter
 (2) Die Arbeitszeit hat 270 Minuten zu betragen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40139977","since":"2012-09-01"} -->
+<!-- {"label":"§ 21","id":"NOR40257432","since":"2023-12-07","amended_by":"BGBl. II Nr. 362/2023"} -->
 
-**Inhalt und Umfang der Klausurarbeit im Prüfungsgebiet „Biologie und Umweltkunde“**
-§ 21. (1) Im Rahmen der Klausurarbeit im Prüfungsgebiet „Biologie und Umweltkunde“ ist den Prüfungskandidatinnen und Prüfungskandidaten eine Aufgabenstellung mit drei oder vier voneinander unabhängigen Aufgaben, die in Teilaufgaben gegliedert sein können, aus unterschiedlichen Themenbereichen und Handlungsdimensionen schriftlich vorzulegen. Aufgaben mit praxisorientierten oder experimentellen Komponenten haben fiktive Messergebnisse zu beinhalten, die eine Lösung des theoretischen Teils der betreffenden Aufgabe auch bei fehlerhafter oder ungelöster praktischer oder experimenteller Teilaufgabe ermöglichen.
+**Inhalt und Umfang der Klausurarbeit im Prüfungsgebiet „Biologie und Umweltbildung“**
+§ 21. (1) Im Rahmen der Klausurarbeit im Prüfungsgebiet „Biologie und Umweltbildung“ ist den Prüfungskandidatinnen und Prüfungskandidaten eine Aufgabenstellung mit drei oder vier voneinander unabhängigen Aufgaben, die in Teilaufgaben gegliedert sein können, aus unterschiedlichen Themenbereichen und Handlungsdimensionen schriftlich vorzulegen. Aufgaben mit praxisorientierten oder experimentellen Komponenten haben fiktive Messergebnisse zu beinhalten, die eine Lösung des theoretischen Teils der betreffenden Aufgabe auch bei fehlerhafter oder ungelöster praktischer oder experimenteller Teilaufgabe ermöglichen.
 (2) Die Arbeitszeit hat 270 Minuten zu betragen.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40139978","since":"2012-09-01"} -->
+<!-- {"label":"§ 22","id":"NOR40257433","since":"2023-12-07","amended_by":"BGBl. II Nr. 362/2023"} -->
 
-**Inhalt und Umfang der Klausurarbeit in den Prüfungsgebieten „Musikerziehung“ und „Musikkunde“**
-§ 22. (1) Im Rahmen der Klausurarbeit in den Prüfungsgebieten „Musikerziehung“ und „Musikkunde“ ist den Prüfungskandidatinnen und Prüfungskandidaten eine Aufgabenstellung mit vier Aufgaben aus Kompetenzbereichen „Tonsatz“, „Formenlehre“, „Musikgeschichte“ und „Gehörbildung“ schriftlich vorzulegen. Sofern es zur Bearbeitung der Aufgaben notwendig ist, können ein Keyboard/Klavier mit Kopfhörern, ein Tonträger mit Wiedergabegerät und Kopfhörern oder Computer mit Notations- und Klangverarbeitungsprogrammen eingesetzt werden.
+**Inhalt und Umfang der Klausurarbeit in den Prüfungsgebieten „Musik“ und „Musikkunde“**
+§ 22. (1) Im Rahmen der Klausurarbeit in den Prüfungsgebieten „Musik“ und „Musikkunde“ ist den Prüfungskandidatinnen und Prüfungskandidaten eine Aufgabenstellung mit vier Aufgaben aus Kompetenzbereichen „Tonsatz“, „Formenlehre“, „Musikgeschichte“ und „Gehörbildung“ schriftlich vorzulegen. Sofern es zur Bearbeitung der Aufgaben notwendig ist, können ein Keyboard/Klavier mit Kopfhörern, ein Tonträger mit Wiedergabegerät und Kopfhörern oder Computer mit Notations- und Klangverarbeitungsprogrammen eingesetzt werden.
 (2) Die Arbeitszeit hat 300 Minuten zu betragen.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40139979","since":"2012-09-01"} -->
+<!-- {"label":"§ 23","id":"NOR40257434","since":"2023-12-07","amended_by":"BGBl. II Nr. 362/2023"} -->
 
-**Inhalt und Umfang der Klausurarbeit im Prüfungsgebiet „Bildnerische Erziehung“**
-§ 23. (1) Im Rahmen der Klausurarbeit im Prüfungsgebiet „Bildnerische Erziehung“ ist den Prüfungskandidatinnen und Prüfungskandidaten eine Aufgabenstellung mit einer praktischen und einer theoretischen Aufgabe schriftlich vorzulegen.
+**Inhalt und Umfang der Klausurarbeit im Prüfungsgebiet „Kunst und Gestaltung“**
+§ 23. (1) Im Rahmen der Klausurarbeit im Prüfungsgebiet „Kunst und Gestaltung“ ist den Prüfungskandidatinnen und Prüfungskandidaten eine Aufgabenstellung mit einer praktischen und einer theoretischen Aufgabe schriftlich vorzulegen.
 (2) Die Arbeitszeit hat 420 Minuten zu betragen. Sie ist für eine Pause in angemessener Dauer zu unterbrechen.
 
 ## § 24
@@ -279,7 +279,7 @@ stattzufinden. Wiederholungen haben innerhalb der letzten acht Wochen des Winter
 (3) Für die Durchführung gilt § 30 Abs. 2 bis 4 mit der Maßgabe, dass zur Vorbereitung eine angemessene, mindestens 30 Minuten umfassende Frist einzuräumen ist und die Prüfungsdauer 25 Minuten nicht überschreiten darf.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40253165","since":"2023-06-02","amended_by":"BGBl. II Nr. 160/2023"} -->
+<!-- {"label":"§ 27","id":"NOR40257435","since":"2023-12-07","amended_by":"BGBl. II Nr. 362/2023"} -->
 
 **3. Unterabschnitt**
 **Mündliche Prüfung**
@@ -299,16 +299,16 @@ stattzufinden. Wiederholungen haben innerhalb der letzten acht Wochen des Winter
 - 11. „Latein (sechsjährig)“,
 - 11a. „Latein (vierjährig)“,
 - 12. „Griechisch“,
-- 13. „Geschichte und Sozialkunde/Politische Bildung“,
-- 14. „Geographie und Wirtschaftskunde“,
+- 13. „Geschichte und Politische Bildung“,
+- 14. „Geographie und wirtschaftliche Bildung“,
 - 15. „Mathematik“,
 - 16. „Darstellende Geometrie“,
-- 17. „Biologie und Umweltkunde“,
+- 17. „Biologie und Umweltbildung“,
 - 18. „Chemie“,
 - 19. „Physik“,
 - 20. „Psychologie und Philosophie“,
-- 21. „Musikerziehung“ (vierjährig in der Oberstufe, auch in Verbindung mit dem eigenständigen Wahlpflichtgegenstand),
-- 22. „Bildnerische Erziehung“ (vierjährig in der Oberstufe, auch in Verbindung mit dem eigenständigen Wahlpflichtgegenstand),
+- 21. „Musik“ (vierjährig in der Oberstufe, auch in Verbindung mit dem eigenständigen Wahlpflichtgegenstand),
+- 22. „Kunst und Gestaltung“ (vierjährig in der Oberstufe, auch in Verbindung mit dem eigenständigen Wahlpflichtgegenstand),
 - 23. „Sportkunde“,
 - 24. Prüfungsgebiet entsprechend einem (schulautonomen) Pflicht-, Frei- oder Wahlpflichtgegenstand, welcher in der Oberstufe im Ausmaß von mindestens vier Stunden bis mindestens zur vorletzten Schulstufe besucht wurde,
 - 25. „Musikkunde“,
@@ -357,7 +357,7 @@ Wird ein einem Prüfungsgebiet entsprechender Unterrichtsgegenstand um einen von
 (5) Mündliche Teilprüfungen in den Prüfungsgebieten gemäß § 27 Abs. 1 Z 3 bis 10 sind in der betreffenden Fremdsprache abzulegen. Darüber hinaus können im Einvernehmen zwischen der Prüferin oder dem Prüfer sowie der Prüfungskandidatin oder dem Prüfungskandidaten mündliche Teilprüfungen in den Prüfungsgebieten gemäß § 27 Abs. 1 Z 13 bis 27 zur Gänze oder in wesentlichen Teilen in einer besuchten lebenden Fremdsprache abgelegt werden; in diesem Fall haben mangelnde Kenntnisse in der lebenden Fremdsprache bei der Beurteilung der Leistungen außer Betracht zu bleiben und ist die Verwendung der lebenden Fremdsprache (ohne Beurteilungsrelevanz) im Zeugnis über die Reifeprüfung beim betreffenden Prüfungsgebiet zu vermerken.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40180979","since":"2016-05-12","amended_by":"BGBl. II Nr. 107/2016"} -->
+<!-- {"label":"§ 31","id":"NOR40257436","since":"2023-12-07","amended_by":"BGBl. II Nr. 362/2023"} -->
 
 **4. Abschnitt**
 **Sonderbestimmungen**
@@ -375,7 +375,7 @@ Wird ein einem Prüfungsgebiet entsprechender Unterrichtsgegenstand um einen von
     - aa) „Lebende Fremdsprache (achtjährig)“ (in den Sprachen Englisch, Französisch, Italienisch, Spanisch standardisiert) oder
     - bb) „Latein (vierjährig)“ (am Gymnasium, standardisiert) oder
     - cc) „Darstellende Geometrie“ (am Realgymnasium) oder
-    - dd) „Biologie und Umweltkunde“ (am Realgymnasium, wenn lehrplanmäßig Schularbeiten vorgesehen sind) oder
+    - dd) „Biologie und Umweltbildung“ (am Realgymnasium, wenn lehrplanmäßig Schularbeiten vorgesehen sind) oder
     - ee) „Physik“ (am Realgymnasium, wenn lehrplanmäßig Schularbeiten vorgesehen sind).
 (2) Als zuständige Landesschulinspektorin oder zuständiger Landesschulinspektor gilt die oder der für das Bundesgymnasium und Bundesrealgymnasium für Slowenen zuständige Fachinspektorin oder zuständige Fachinspektor. Wird eine andere Expertin oder ein anderer Experte mit der Vorsitzführung betraut, so muss diese oder dieser die slowenische Sprache beherrschen.
 
@@ -426,7 +426,7 @@ zu erfolgen.
 (4) § 27 Abs. 1 Z 26, § 28 Abs. 2 Z 1 und § 29 Abs. 5 in der Fassung vor der Verordnung BGBl. II Nr. 264/2017 sind auf Reifeprüfungen bis zum Wirksamwerden des § 35 Abs. 5 Z 2 sowie auf die Wiederholung von solchen Prüfungen auch über den Zeitpunkt dieses Wirksamwerdens hinaus weiterhin anzuwenden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40253167","since":"2023-06-02","amended_by":"BGBl. II Nr. 160/2023"} -->
+<!-- {"label":"§ 35","id":"NOR40257437","since":"2023-12-07","amended_by":"BGBl. II Nr. 362/2023"} -->
 
 **Inkrafttreten, Außerkrafttreten**
 § 35. (1) Diese Verordnung, die §§ 17 Abs. 1, 27 Abs. 1 Z 11, 28 Abs. 2 Z 3 und 4 sowie 34 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 264/2012, tritt mit 1. September 2012 in Kraft und ist abweichend von diesem Zeitpunkt
@@ -454,3 +454,4 @@ anzuwenden.
 - 2. § 18 Abs. 3 erster Satz und § 28 Abs. 2 Z 1 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf Reifeprüfungen mit Haupttermin ab 2022 Anwendung;
 - 3. § 27 Abs. 5, § 28 Abs. 4 und § 30 Abs. 4a treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft und finden abweichend von diesem Zeitpunkt auf Reifeprüfungen mit Haupttermin ab dem Schuljahr 2022/23 Anwendung.
 (11) § 27 Abs. 1 Z 1a und Abs. 3 sowie § 28 Abs. 2 lit. 3a in der Fassung der Verordnung BGBl. II Nr. 160/2023 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(12) Das Inhaltsverzeichnis, § 12 Abs. 2 Z 6, 8 und 9, die Überschriften der §§ 21 bis 23, § 21 Abs. 1, § 22 Abs. 1, § 23 Abs. 1, § 27 Abs. 1 Z 13, 14, 17, 21 und 22 sowie § 31 Abs. 1 Z 2 lit. d sublit. dd in der Fassung der Verordnung BGBl. II Nr. 362/2023 treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
