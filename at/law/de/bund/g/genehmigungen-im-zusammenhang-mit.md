@@ -62,7 +62,8 @@ language_status: "official"
 unter Verweis auf die Bekanntgabe und den gemäß § 2 Abs. 3 in Anspruch genommenen Tatbestand schriftlich anzuzeigen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40247459","since":"2022-10-09"} -->
+<!-- {"label":"§ 5","id":"NOR40257415","since":"2023-12-07","amended_by":"BGBl. II Nr. 363/2023"} -->
 
 **In- und Außerkrafttreten**
-§ 5. Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2023 außer Kraft.
+§ 5. (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2023 außer Kraft.
+(2) § 2 Abs. 3 Z 3 tritt mit dem der Kundmachung folgenden Monatsersten außer Kraft; gleichzeitig treten die Ziffernbezeichnungen in § 2 Abs. 3 in Kraft. Für Aufträge und Konzessionsverträge, die vor diesem Zeitpunkt abgeschlossen wurden und sich auf § 2 Abs. 3 Z 3 gestützt haben, bleibt die Genehmigung aufrecht.
