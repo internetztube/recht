@@ -199,8 +199,9 @@ gelten für die in der Verordnung angeführten Betriebe und Tätigkeiten, soweit
 § 16. Zur Abwicklung des Flugbetriebes sind anstelle der Bestimmungen des Anhangs 3 (Handzeichen) KennV die Einwinkzeichen gemäß Durchführungsverordnung (EU) Nr. 923/2012 zur Festlegung gemeinsamer Luftverkehrsregeln und Betriebsvorschriften für Dienste und Verfahren der Flugsicherung und zur Änderung der Durchführungsverordnung (EG) Nr. 1035/2011 sowie der Verordnungen (EG) Nr. 1265/2007, (EG) Nr. 1794/2006, (EG) Nr. 730/2006, (EG) Nr. 1033/2006 und (EU) Nr. 255/2010, ABl. Nr. L 281 vom 13.10.2012 S. 1, anzuwenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40215586","since":"2019-07-03"} -->
+<!-- {"label":"§ 17","id":"NOR40257581","since":"2023-12-13","amended_by":"BGBl. II Nr. 368/2023"} -->
 
 **5. Abschnitt**
 **Übergangs- und Schlussbestimmungen**
-§ 17. Diese Verordnung tritt mit 3. Juli 2019 in Kraft.
+§ 17. (1) Diese Verordnung tritt mit 3. Juli 2019 in Kraft.
+(2) § 4 Abs. 4 und § 6 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 368/2023 treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
