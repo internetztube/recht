@@ -403,7 +403,7 @@ Drittes Signal: Dreimaliger kurzer Ton – Sprengen beendet
 (2) Wer im Zeitpunkt der Erlassung dieser Verordnung als Schießbefugte/r im Sinne des § 52 der Bergpolizeiverordnung über verantwortliche Personen – BPV-Personen, BGBl. II Nr. 108/1997, zuletzt geändert durch BGBl. II Nr. 9/2003, tätig ist, darf weiterhin für die Tätigkeit als Sprengbefugte/r herangezogen werden, ohne die Voraussetzungen des § 3 Abs. 1 zu erfüllen.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40086283","since":"2007-01-11","amended_by":"BGBl. II Nr. 13/2007"} -->
+<!-- {"label":"§ 30","id":"NOR40257578","since":"2023-12-13","amended_by":"BGBl. II Nr. 368/2023"} -->
 
 **Schlussbestimmungen**
 § 30. (1) Gemäß § 125 Abs. 8 des ArbeitnehmerInnenschutzgesetzes – ASchG, BGBl. Nr. 450/1994, zuletzt geändert durch BGBl. I Nr. 159/2001, wird festgestellt, dass gleichzeitig mit In-Kraft-Treten dieser Verordnung außer Kraft treten:
@@ -419,3 +419,4 @@ Drittes Signal: Dreimaliger kurzer Ton – Sprengen beendet
 (6) Durch diese Verordnung wird die Richtlinie 92/104/EWG ABl. Nr. L 404 vom 31.12.1992 zu ihrer Bestimmung über Sprengstoffe und Zündmittel umgesetzt.
 (7) Diese Verordnung tritt mit dem der Kundmachung folgenden Monatsersten in Kraft.
 (8) § 3 Abs. 1 und § 24 Abs. 2 in der Fassung BGBl. II Nr. 13/2007, treten mit dem der Kundmachung folgenden Monatsersten in Kraft.
+(9) § 2 Abs. 2, § 3 Abs. 4 Z 2 lit. e, § 5 Abs. 3, § 6 Z 1, § 7 Abs. 2 bis 4, § 8 Abs. 1 und Abs. 2 Z 1 und 6, § 9 Abs. 1 Z 4 und Abs. 2, § 10 Abs. 1, § 12 Abs. 1 Z 1, § 14 Z 2 und 5, § 20 Z 1, § 25 Abs. 1 bis 3 und 5, § 26 Abs. 1 Z 1 sowie § 28 Z 1 lit. a und Z 2 in der Fassung der Verordnung BGBl. II Nr. 368/2023 treten mit dem der Kundmachung folgenden Monatsersten in Kraft. § 25 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 13/2007 tritt mit dem der Kundmachung der Verordnung BGBl. II Nr. 368/2023 folgenden Monatsersten außer Kraft.
