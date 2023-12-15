@@ -120,7 +120,7 @@ an der Teilnahme gehindert, so sind sie zu dem der Beendigung der in Z 1 bis 5 a
 (3) Personen, die zum Mitglied der Prüfungskommission bestellt werden, haben unabhängig von der Bedienstetengruppe, der sie angehören, neben den in § 29 Abs. 1 BDG 1979 angeführten Qualifikationen über besondere Praxis- und Vortragserfahrung und über besondere, das durchschnittliche Maß übersteigende theoretische und praktische Kenntnisse und Fähigkeiten zu verfügen. Sie müssen überdies bereit sein, als Vortragende in den Modulen der Grundausbildung aufzutreten.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40209091","since":"2019-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40257702","since":"2023-12-15","amended_by":"BGBl. II Nr. 381/2023"} -->
 
 **3. Abschnitt**
 **Modulare Grundausbildung für Kanzleibedienstete**
@@ -132,13 +132,13 @@ an der Teilnahme gehindert, so sind sie zu dem der Beendigung der in Z 1 bis 5 a
 - 5. Verhandlungsbesuchen.
 (2) Die Abfolge der in Abs. 1 Z 1 bis 3 genannten Module ist nach Maßgabe der dienstlichen Interessen und der praktischen Erfordernisse festzulegen, wobei die Absolvierung der Grundlagenmodule Voraussetzung für die Teilnahme an den Pflicht- und Wahlmodulen und das Prüfungsmodul jedenfalls als letztes der Pflichtmodule zu absolvieren ist.
 (3) Bei der Festlegung der Modulabfolge ist auf die jeweils zu absolvierende praktische Verwendung (Abs. 4) Bedacht zu nehmen. Sie ist zwischen dem Abschluss der Grundlagenmodule und dem Beginn des Prüfungsmoduls zu absolvieren. Bei der Einteilung ist nach Maßgabe der dienstlichen Erfordernisse ein möglichst enger zeitlicher Zusammenhang zwischen der praktischen Verwendung in einer Sparte und der Teilnahme an dem damit korrespondierenden Pflichtmodul (Strafrecht, Zivilrecht, Außerstreitrecht oder Exekutions- und Insolvenzrecht) herzustellen.
-(4) Die praktische Verwendung (Schulung am Arbeitsplatz) ist in Zivil-, Exekutions-, Außerstreit- und Strafabteilungen zurückzulegen und hat grundsätzlich 180 Arbeitstage, in jeder dieser vier Sparten aber zumindest 25 Arbeitstage zu dauern, wobei
-- 1. der Verwendung in einer Strafabteilung die Verwendung bei einer Staatsanwaltschaft und der Verwendung in einer Zivilabteilung die Verwendung in einer Grundbuchsabteilung gleichzuhalten ist;
-- 2. nicht länger als drei Jahre vor Prüfungsantritt bei einem Gericht oder einer Staatsanwaltschaft zurückgelegte
+(4) Die praktische Verwendung hat über einen Zeitraum von grundsätzlich 180 Arbeitstagen auf dem Stammarbeitsplatz primär in jener Sparte oder in jenen Sparten zu erfolgen, in der oder denen die oder der Bedienstete zukünftig Verwendung finden soll. Die Ausbildungsdauer hat in jeder dieser Sparten zumindest 25 Tage zu umfassen. Überdies ist der oder dem Bediensteten Einblick in die anderen Sparten zu gewähren, wobei die Verwendung zumindest 15 Arbeitstage pro Sparte zu dauern hat und dabei sicherzustellen ist, dass das für die erfolgreiche Absolvierung der theoretischen Grundausbildung erforderliche Basiswissen (in Zivil-, Exekutions- Außerstreit- und Strafabteilungen) nicht bloß vermittelt, sondern darüber hinaus auch verfestigt wird. Dabei gilt:
+- 1. Der Verwendung in einer Strafabteilung ist die Verwendung bei einer Staatsanwaltschaft und der Verwendung in einer Zivilabteilung die Verwendung in einer Grundbuchsabteilung gleichzuhalten.
+- 2. Nicht länger als drei Jahre vor Prüfungsantritt bei einem Gericht oder einer Staatsanwaltschaft zurückgelegte
   - a) Dienstzeiten und
   - b) Ausbildungszeiten als Verwaltungsassistentin oder Verwaltungsassistent sowie als Verwaltungspraktikantin oder Verwaltungspraktikant
-in einer Kanzlei oder Teamassistenz von der nachgeordneten Dienstbehörde bis zum Höchstausmaß von 120 Arbeitstagen in die praktische Verwendung eingerechnet werden können, wobei dadurch die Gesamtdauer der praktischen Verwendung 60 Arbeitstage nicht unterschreiten darf;
-- 3. sie unabhängig von allfälligen Abwesenheitszeiten (§ 5) in jeder Sparte zumindest 20 Arbeitstage zu umfassen hat, sofern nicht Einrechnungen gemäß Z 2 erfolgt sind.
+in einer Kanzlei oder Teamassistenz können von der nachgeordneten Dienstbehörde bis zum Höchstausmaß von 120 Arbeitstagen in die praktische Verwendung eingerechnet werden, wobei dadurch die Gesamtdauer der praktischen Verwendung 60 Arbeitstage nicht unterschreiten darf.
+- 3. Bei einem Wechsel in eine andere Sparte ist sicherzustellen, dass die oder der Bedienstete mit Beginn der neuen Verwendung die erforderliche praktische Einschulung im Ausmaß von zumindest 25 Arbeitstagen erhält, wenn sie oder er in dieser Sparte in den letzten drei Jahren nicht tätig war.
 (5) Zur Förderung eines besseren Verständnisses der inhaltlichen Zusammenhänge sind im Rahmen der modularen Grundausbildung Verhandlungsbesuche in Zivil- und Strafsachen im Ausmaß von zumindest jeweils einem Halbtag vorzusehen. Die Auswahl der Verhandlungen und die Festlegung des Zeitpunkts innerhalb der Ausbildung haben nach didaktischen und praktischen Gesichtspunkten zu erfolgen, wobei insbesondere auch auf eine begleitende Betreuung durch Modulvortragende Wert zu legen ist.
 
 ## § 11
@@ -264,7 +264,7 @@ in einer Kanzlei oder Teamassistenz von der nachgeordneten Dienstbehörde bis zu
 Die Anrechnungsbestimmungen (§ 18) bleiben unberührt.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40247855","since":"2022-10-29","amended_by":"BGBl. II Nr. 402/2022"} -->
+<!-- {"label":"§ 21","id":"NOR40257703","since":"2023-12-15","amended_by":"BGBl. II Nr. 381/2023"} -->
 
 **6. Abschnitt**
 **Schluss- und Übergangsbestimmungen**
@@ -293,6 +293,7 @@ Die Anrechnungsbestimmungen (§ 18) bleiben unberührt.
 (4) Vor dem Inkrafttreten dieser Verordnung begonnene, zum Teil oder zur Gänze absolvierte Praxiszeiten sowie Ausbildungskurse, Kursteile und Ausbildungsmodule sind in Abstimmung mit dem Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz auf die nach der vorliegenden Verordnung vorgesehenen Zeiten praktischer Verwendung und Module anzurechnen (§ 30 BDG 1979). An gesetzlichen Überstellungsvoraussetzungen (wie beispielsweise den Bestimmungen der Z 3.20 der Anlage 1 zum BDG 1979) tritt dadurch keine Änderung ein. Bereits vor dem Inkrafttreten der vorliegenden Verordnung begonnene Grundausbildungslehrgänge können in Abstimmung mit dem Bundesministerium für Verfassung, Reformen, Deregulierung und Justiz nach den bisher geltenden Bestimmungen abgeschlossen werden.
 (5) Soweit nach den im Abs. 2 genannten Regelungen Prüfungskommissionen eingerichtet wurden, gelten diese bis zum Ablauf der vorgesehenen Funktionsperiode als Prüfungskommissionen nach der vorliegenden Verordnung bestellt.
 (6) § 20a samt Überschrift in der Fassung der Verordnung BGBl. I Nr. 402/2022 tritt mit dem der Kundmachung folgenden Tag in Kraft. Bedienstete, die die Voraussetzungen für eine verkürzte Grundausbildung nach § 20a erfüllen und bereits vor Inkrafttreten des § 20a mit der Grundausbildung nach dem dritten Abschnitt dieser Verordnung begonnen haben, können die begonnene Grundausbildung fortsetzen oder unter Anrechnug der in den letzten sechs Monaten absolvierten Praxiszeiten und Fachinhalte in die verkürzte Grundausbildung nach § 20a wechseln.
+(Anm.: (7)) § 10 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 381/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft. Bedienstete, die bereits zum Zeitpunkt des Inkrafttretens der Bestimmung mit der Grundausbildung nach dem dritten Abschnitt dieser Verordnung begonnen haben, können die begonnene Grundausbildung fortsetzen oder unter Anrechnung der bislang absolvierten Praxiszeiten und Fachinhalte in die verkürzte Rotation nach § 10 Abs. 4 wechseln.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40209103","since":"2019-01-01"} -->
