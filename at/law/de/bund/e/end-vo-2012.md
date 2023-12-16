@@ -181,13 +181,14 @@ language_status: "official"
 (4) Sämtliche Daten, die zur Berechnung der in den Absätzen 1 bis 3 aufgelisteten Kennzahlen notwendig sind, hat der Verteilernetzbetreiber für einen Zeitraum von sieben Jahren aufzubewahren und der Regulierungsbehörde auf Nachfrage zu übermitteln.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40152831","since":"2013-06-29","amended_by":"BGBl. II Nr. 192/2013"} -->
+<!-- {"label":"§ 15","id":"NOR40258065","since":"2023-12-16","amended_by":"BGBl. II Nr. 394/2023"} -->
 
 **4. Abschnitt**
 **Inkrafttreten und Übergangsbestimmungen**
 **Inkrafttreten**
 § 15. (1) Diese Verordnung tritt mit 1. Juli 2013 in Kraft, soweit § 16 nichts anderes bestimmt.
 (2) § 2 Abs. 1 Z 7, § 2 Abs. 4, § 3 Abs. 6, § 11, § 12 Abs. 2, § 14 Abs. 3 Z 1 und 2, § 16 Abs. 1 und § 16 Abs. 3 in der Fassung der Verordnung BGBl. II Nr. 192/2013 treten mit 1. Juli 2013 in Kraft.
+(Anm.: (3)) § 2 Abs. 1 Z 2a, 4a, 4b, 4c und 5a, § 3, § 4, § 10 Abs. 1, § 14 Abs. 1 Z 1, 2 und 3 sowie § 14 Abs. 3 Z 1 in der Fassung der Verordnung BGBl. II Nr. 394/2023 treten mit 1. Jänner 2024 in Kraft.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40152832","since":"2013-07-01","amended_by":"BGBl. II Nr. 192/2013"} -->
