@@ -13,18 +13,18 @@ language_status: "official"
 # Zahnärztliche Fachassistenz-Ausbildungsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40224254","since":"2020-07-02","amended_by":"BGBl. II Nr. 294/2020"} -->
+<!-- {"label":"§ 1","id":"NOR40257722","since":"2023-12-16","amended_by":"BGBl. II Nr. 385/2023"} -->
 
 **Lehrberuf Zahnärztliche Fachassistenz**
-§ 1. (1) Der Lehrberuf Zahnärztliche Fachassistenz ist mit einer Lehrzeit von drei Jahren als Ausbildungsversuch eingerichtet.
+§ 1. (1) Der Lehrberuf Zahnärztliche Fachassistenz ist mit einer Lehrzeit von drei Jahren eingerichtet.
 (2) Lehrbetrieb im Sinne dieser Verordnung ist
 - 1. ein freiberuflich tätiger Angehöriger des zahnärztlichen Berufs oder Dentistenberufs,
 - 2. eine zahnärztliche Gruppenpraxis,
 - 3. eine Universitätsklinik für Zahn-, Mund- und Kieferheilkunde oder
 - 4. ein Zahnambulatorium oder eine sonstige Krankenanstalt im Rahmen der Abteilung oder sonstigen Organisationseinheit für Zahnheilkunde.
 (3) Lehrberechtigter im Sinne dieser Verordnung ist ein Angehöriger des zahnärztlichen Berufs oder Dentistenberufs.“
-(4) In die Ausbildung im Lehrberuf Zahnärztliche Fachassistenz kann bis zum Ablauf des 31. August 2026 eingetreten werden.
-(5) Die in dieser Verordnung gewählten Begriffe schließen jeweils die männliche und weibliche Form ein. In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Zahnärztlicher Fachassistent oder Zahnärztliche Fachassistentin) zu bezeichnen.
+(4) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf gemäß der in Abs. 1 genannten Bezeichnung anzuführen.
+(Anm.: Abs. 5 aufgehoben durch BGBl. II Nr. 385/2023)
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40107118","since":"2009-07-01"} -->
@@ -245,14 +245,9 @@ language_status: "official"
 Als fachlich einschlägig ausgebildete Personen gelten neben dem Lehrberechtigten jene, die eine fachlich einschlägige Ausbildung im Lehrberuf Zahnärztliche Assistenz oder eine sonstige Berufsausbildung in der zahnärztlichen Assistenz absolviert haben.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40224255","since":"2020-07-02","amended_by":"BGBl. II Nr. 294/2020"} -->
-
-**Evaluierung**
-§ 15. Die Zweckmäßigkeit der Ausbildung im Lehrberuf Zahnärztliche Fachassistenz ist bis zum 31. Dezember 2025 mit vom Bundes-Berufsausbildungsbeirat namhaft gemachten Experten begleitend zu evaluieren. Jeweils ein Experte ist dabei von der Österreichischen Zahnärztekammer bzw. der Gewerkschaft der Privatangestellten, Druck, Journalismus, Papier zu nominieren.
-
-## § 16
-<!-- {"label":"§ 16","id":"NOR40107132","since":"2009-07-01"} -->
+<!-- {"label":"§ 15","id":"NOR40257726","since":"2023-12-16","amended_by":"BGBl. II Nr. 385/2023"} -->
 
 **Schlussbestimmungen**
-§ 16. (1) Die Bestimmungen der §§ 1 bis 4, 14 und 15 betreffend die Ausbildungsordnung für den Lehrberuf Zahnärztliche Fachassistenz treten mit 1. Juli 2009 in Kraft.
+§ 15. (1) Die Bestimmungen der §§ 1 bis 4, 14 und 15 betreffend die Ausbildungsordnung für den Lehrberuf Zahnärztliche Fachassistenz treten mit 1. Juli 2009 in Kraft.
 (2) Die Bestimmungen der §§ 5 bis 13 betreffend die Lehrabschlussprüfung für den Lehrberuf Zahnärztliche Fachassistenz treten mit 1. Juli 2010 in Kraft.
+(3) Die §§ 1 und 15 in der Fassung der Verordnung BGBl. II Nr. 385/2023 treten mit dem der Kundmachung folgendem Tag in Kraft.
