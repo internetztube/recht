@@ -35,7 +35,7 @@ Der örtliche Geltungsbereich dieser Verordnung bezieht sich auf die Gebiete der
 Es werden die in der Anlage 1 dargestellten Zonen als Eignungszonen gemäß § 53a Abs. 2 Burgenländisches Raumplanungsgesetz 2019 festgelegt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"LBG40025852","since":"2023-10-18","amended_by":"LGBl. Nr. 67/2023"} -->
+<!-- {"label":"§ 4","id":"LBG40026053","since":"2023-12-16","amended_by":"LGBl. Nr. 90/2023"} -->
 
 **§ 4**
 **Inkrafttreten**
@@ -43,8 +43,9 @@ Es werden die in der Anlage 1 dargestellten Zonen als Eignungszonen gemäß § 5
 (2) § 1 sowie die Anlage 1 in der Fassung der Verordnung LGBl. Nr. 6/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (3) § 1 sowie die Anlage 1 in der Fassung LGBl. Nr. 39/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (4) § 1 sowie die Anlage 1 in der Fassung LGBl. Nr. 67/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(5) Die Anlage 1 in der Fassung der Verordnung LGBl. Nr. 90/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40025853","since":"2023-10-18","amended_by":"LGBl. Nr. 67/2023"} -->
+<!-- {"label":"Anl. 1","id":"LBG40026054","since":"2023-12-16","amended_by":"LGBl. Nr. 90/2023"} -->
 
 **Anlage 1**
