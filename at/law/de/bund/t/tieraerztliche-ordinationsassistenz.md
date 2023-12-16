@@ -13,16 +13,15 @@ language_status: "official"
 # Tierärztliche Ordinationsassistenz-Ausbildungsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40204564","since":"2018-06-01"} -->
+<!-- {"label":"§ 1","id":"NOR40257723","since":"2023-12-16","amended_by":"BGBl. II Nr. 384/2023"} -->
 
 **Lehrberuf Tierärztliche Ordinationsassistenz**
-§ 1. (1) Der Lehrberuf Tierärztliche Ordinationsassistenz ist mit einer Lehrzeit von drei Jahren als Ausbildungsversuch eingerichtet.
+§ 1. (1) Der Lehrberuf Tierärztliche Ordinationsassistenz ist mit einer Lehrzeit von drei Jahren eingerichtet.
 (2) Lehrberechtigter/Lehrberechtigte im Sinne dieser Verordnung ist
 - 1. der Betreiber/die Betreiberin einer tierärztlichen Ordination oder eines privaten Tierspitals gemäß Tierärztegesetz sowie,
 - 2. die Veterinärmedizinische Universität Wien.
 (3) Ausbilder/Ausbilderin im Sinne dieser Verordnung ist ein Angehöriger/eine Angehörige des tierärztlichen Berufs gemäß § 3 Abs. 1 und § 6 Abs. 1 iVm § 15 Tierärztegesetz BGBl. Nr. 16/1975 idgF.
-(4) In die Ausbildung im Lehrberuf Tierärztliche Ordinationsassistenz kann bis zum Ablauf des 31. Dezember 2023 eingetreten werden.
-(5) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Tierärztlicher Ordinationsassistent oder Tierärztliche Ordinationsassistentin) zu bezeichnen.
+(4) In den Lehrverträgen, Lehrzeugnissen, Lehrabschlussprüfungszeugnissen und Lehrbriefen ist der Lehrberuf in der dem Geschlecht des Lehrlings entsprechenden Form (Tierärztlicher Ordinationsassistent oder Tierärztliche Ordinationsassistentin) zu bezeichnen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40204565","since":"2018-06-01"} -->
@@ -250,13 +249,13 @@ Reinigung und Desinfektion.
 (2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungsgegenstände zu prüfen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40204577","since":"2019-06-01"} -->
+<!-- {"label":"§ 14","id":"NOR40257724","since":"2023-12-16","amended_by":"BGBl. II Nr. 384/2023"} -->
 
 **Eingeschränkte außerordentliche Lehrabschlussprüfung gemäß § 23 Abs. 10 BAG**
 § 14. (1) Personen, die eine
 - 1. fachlich einschlägige Ausbildung absolviert haben oder
 - 2. zumindest dreijährige fachlich einschlägige Praxis nachweisen können,
-können bis zu fünf Jahre nach Inkrafttreten dieser Verordnung eine eingeschränkte außerordentliche Lehrabschlussprüfung ablegen.
+können eine eingeschränkte außerordentliche Lehrabschlussprüfung ablegen.
 (2) Der Umfang dieser eingeschränkten außerordentlichen Lehrabschlussprüfung gemäß Abs. 1 besteht aus den Gegenständen der Praktischen Prüfung gemäß §§ 10 bis 12.
 
 ## § 15
@@ -269,14 +268,9 @@ können bis zu fünf Jahre nach Inkrafttreten dieser Verordnung eine eingeschrä
 Als fachlich einschlägig ausgebildete Personen gelten neben dem Lehrberechtigten alle berufsberechtigten Tierärzte/Tierärztinnen am selben Standort, sowie all jene, die eine fachlich einschlägige Ausbildung im Lehrberuf Tierärztliche Ordinationsassistenz bzw. in einem verwandten Lehrberuf nachweisen können, sowie Personen, die eine fachlich einschlägige Ausbildung oder zumindest eine dreijährige fachlich einschlägige Praxis nachweisen können.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40204579","since":"2018-06-01"} -->
-
-**Evaluierung**
-§ 16. Die Zweckmäßigkeit der Ausbildung im Lehrberuf Tierärztliche Ordinationsassistenz ist mit wissenschaftlicher Begleitung zu evaluieren. Der Bundes-Berufsausbildungsbeirat hat bis zum 31. Dezember 2022 unter Einbeziehung des Bundesministeriums für Arbeit, Soziales, Gesundheit und Konsumentenschutz, der Österreichischen Tierärztekammer und der Gewerkschaft der Privatangestellten ein Gutachten (Befund, Motivenbericht und Schlussfolgerungen) über die Überführung des Lehrberufes Tierärztliche Ordinationsassistenz in die Regelausbildung an die Bundesministerin für Digitalisierung und Wirtschaftsstandort zu erstatten. Sofern bei der Erarbeitung eines Gutachtens keine Stimmeneinhelligkeit zustande kommt, ist gemäß § 31 Abs. 7 des Berufsausbildungsgesetzes vorzugehen.
-
-## § 17
-<!-- {"label":"§ 17","id":"NOR40204580","since":"2018-07-06"} -->
+<!-- {"label":"§ 16","id":"NOR40257727","since":"2023-12-16","amended_by":"BGBl. II Nr. 384/2023"} -->
 
 **Inkrafttreten und Schlussbestimmungen**
-§ 17. (1) Die Bestimmungen der §§ 1 bis 3 sowie §§ 15 bis 16 betreffend die Ausbildungsordnung für den Lehrberuf Tierärztliche Ordinationsassistenz treten mit 1. Juni 2018 in Kraft.
+§ 16. (1) Die Bestimmungen der §§ 1 bis 3 sowie §§ 15 bis 16 betreffend die Ausbildungsordnung für den Lehrberuf Tierärztliche Ordinationsassistenz treten mit 1. Juni 2018 in Kraft.
 (2) Die Bestimmungen der §§ 4 bis 14 betreffend die Lehrabschlussprüfung für den Lehrberuf Tierärztliche Ordinationsassistenz treten mit 1. Juni 2019 in Kraft.
+(3) Die §§ 1 und 16 in der Fassung der Verordnung BGBl. II Nr. 384/2023 treten mit dem der Kundmachung folgendem Tag in Kraft.
