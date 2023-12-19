@@ -268,3 +268,9 @@ und örtlich für ganz Wien zuständig.
 <!-- {"label":"§ 24","id":"NOR40248982","since":"2022-12-15","amended_by":"BGBl. II Nr. 458/2022"} -->
 
 § 24. § 3 Z 2 bis 4 und § 4 Abs. 2 bis 4 in der Fassung der Verordnung BGBl. II Nr. 458/2022 treten mit 1. Jänner 2023 in Kraft.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR40258235","since":"2023-12-19","amended_by":"BGBl. II Nr. 398/2023"} -->
+
+§ 25. (1) § 3 Z 1 in der Fassung der Verordnung BGBl. II Nr. 398/2023 tritt mit 1. Jänner 2024 in Kraft.
+(2) § 4 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 398/2023 tritt mit 26. Februar 2024 in Kraft.
