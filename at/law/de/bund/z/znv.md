@@ -254,13 +254,14 @@ language_status: "official"
 § 24. Zum Zeitpunkt des Inkrafttretens dieser Verordnung bestehende Bescheide gemäß der Zivilluftfahrt- Such- und Rettungsdienstverordnung 1999 (ZSRV 1999), BGBl. II Nr. 376, gelten als auf Grund dieser Verordnung erlassen.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40228221","since":"2020-12-05","amended_by":"BGBl. II Nr. 545/2020"} -->
+<!-- {"label":"§ 25","id":"NOR40258202","since":"2023-12-19","amended_by":"BGBl. II Nr. 397/2023"} -->
 
 **In- und Außerkrafttreten**
 § 25. (1) Diese Verordnung tritt mit 1. Dezember 2007 in Kraft.
 (2) Mit Inkrafttreten dieser Verordnung tritt die Zivilluftfahrt-Such- und Rettungsdienstverordnung 1999 (ZSRV 1999), BGBl. II Nr. 376, mit Ausnahme des § 27 Abs. 2, außer Kraft.
 (3) § 6 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 209/2019 tritt mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
 (4) § 1 Abs. 3, § 2 Z 1, 2, 4, 9, 12 und 13, § 7, § 10 Abs. 2 Z 1, 2, 4 und 7, § 11 und § 24 in der Fassung der Verordnung BGBl. II Nr. 545/2020 treten mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft, zugleich tritt § 2 Z 14 und 15 außer Kraft.
+(5) § 6 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 397/2023 tritt mit 1. Juli 2025 in Kraft. § 6 Abs. 3 bis 5 und § 6a samt Überschrift in der Fassung der Verordnung BGBl. II Nr. 397/2023 treten mit 1. Jänner 2024 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40092159","since":"2007-12-01"} -->
