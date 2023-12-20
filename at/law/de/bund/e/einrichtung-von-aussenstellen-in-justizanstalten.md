@@ -23,12 +23,12 @@ language_status: "official"
 § 2. In der Justizanstalt Schwarzau ist eine Außenstelle der Justizanstalt Wien-Josefstadt eingerichtet.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40230164","since":"2021-01-01","amended_by":"BGBl. II Nr. 607/2020"} -->
+<!-- {"label":"§ 3","id":"NOR40230166","since":"2023-12-20","amended_by":"BGBl. II Nr. 399/2023"} -->
 
-§ 3. In der Justizanstalt Wien-Josefstadt ist eine Außenstelle der Justizanstalt Göllersdorf eingerichtet.
+§ 3. In der Justizanstalt Wien-Josefstadt ist eine Außenstelle des forensisch-therapeutischen Zentrums Göllersdorf eingerichtet.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40230165","since":"2020-12-24","amended_by":"BGBl. II Nr. 607/2020"} -->
+<!-- {"label":"§ 4","id":"NOR40258271","since":"2023-12-20","amended_by":"BGBl. II Nr. 399/2023"} -->
 
 § 4. (1) Diese Verordnung tritt mit 1. Jänner 2020 in Kraft.
-(2) § 3 in der Fassung der Verordnung BGBl. II Nr. 607/2020 tritt mit 1. Jänner 2021 in Kraft und mit Ablauf des 31. Dezember 2023 außer Kraft.
+(2) § 3 in der Fassung der Verordnung BGBl. II Nr. 607/2020 tritt mit 1. Jänner 2021 in Kraft und mit Ablauf des 31. Dezember 2027 außer Kraft.
