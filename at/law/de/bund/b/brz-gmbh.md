@@ -206,10 +206,10 @@ können durch Dienstgebererklärung bis längstens 31. Dezember 1997 der Gesells
 § 16. Die Gesellschaft hat bis 30. Juni 1997 die nach der Gewerbeordnung, BGBl. Nr. 194/1994, erforderlichen Berechtigungen zu beantragen.
 
 ## Art. 1 § 17
-<!-- {"label":"Art. 1 § 17","id":"NOR12016053","since":"1997-01-01"} -->
+<!-- {"label":"Art. 1 § 17","id":"NOR40257088","since":"2023-12-23","amended_by":"BGBl. I Nr. 156/2023"} -->
 
 **Verschwiegenheitspflicht**
-§ 17. (1) Die Organe und die Arbeitnehmer der Gesellschaft sind zur Verschwiegenheit über alle ihnen aus ihrer Tätigkeit bekanntgewordenen Tatsachen verpflichtet. Die Bestimmungen des § 46 Abs. 1 bis 4 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, sowie des § 48a der Bundesabgabenordnung, BGBl. Nr. 194/1961, sind anzuwenden. Hinsichtlich der abgabenrechtlichen Geheimhaltungspflicht des § 48a der Bundesabgabenordnung gelten die Organe und Arbeitnehmer der Gesellschaft als Beamte im Sinne des § 74 Z 4 des Strafgesetzbuches, BGBl. Nr. 60/1974.
+§ 17. (1) Die Organe der Gesellschaft, ihre Mitarbeiterinnen und Mitarbeiter sowie Personen, die von der Gesellschaft zur Leistungserbringung herangezogen werden, sind zur Verschwiegenheit über alle ihnen aus ihrer Tätigkeit bekanntgewordenen Tatsachen verpflichtet. Die Bestimmungen des § 46 Abs. 1 bis 4 des Beamten-Dienstrechtsgesetzes 1979, BGBl. Nr. 333, sowie des § 48a der Bundesabgabenordnung, BGBl. Nr. 194/1961, sind anzuwenden. Hinsichtlich der abgabenrechtlichen Geheimhaltungspflicht des § 48a der Bundesabgabenordnung gelten die Organe der Gesellschaft, ihre Mitarbeiterinnen und Mitarbeiter sowie natürliche Personen, die von der Gesellschaft zur Leistungserbringung herangezogen werden, als Beamtinnen oder als Beamte im Sinne des § 74 Z 4 des Strafgesetzbuches, BGBl. Nr. 60/1974.
 (2) Eine Entbindung von der Verpflichtung zur Verschwiegenheit gemäß Abs. 1 kann nur durch den jeweiligen Auftraggeber im Sinne des § 2 Abs. 9 erfolgen.
 
 ## Art. 2 § 18
