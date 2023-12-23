@@ -5928,6 +5928,12 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 (4) Bei Hinterbliebenenpensionen, für die sich am 31. Dezember 2023 durch die Anwendung des § 136 Abs. 2 oder 6a kein Auszahlungsbetrag ergibt, ist abweichend von den Abs. 1 und 2 die mit dem Hundertsatz von 60 bemessene Pension mit dem Anpassungsfaktor für das Kalenderjahr 2024 zu vervielfachen.
 (5) Rechtsträger, die Leistungen nach Abs. 2 dritter und letzter Satz auszahlen, haben die Höhe dieser Leistungen dem zuständigen Pensionsversicherungsträger bis zum 31. Dezember 2023 im Wege der zu diesem Zweck beim Dachverband eingerichteten Meldeschiene mitzuteilen. Auf dieselbe Weise hat der Pensionsversicherungsträger sodann diesen Rechtsträgern das Gesamtpensionseinkommen nach Abs. 2 mitzuteilen.
 
+## § 405
+<!-- {"label":"§ 405","id":"NOR40257479","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
+
+**Schlussbestimmung zu Art. 30 des Bundesgesetzes BGBl. I Nr. 152/2023**
+§ 405. § 85 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2023 tritt mit 1. Jänner 2024 in Kraft.
+
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
 
