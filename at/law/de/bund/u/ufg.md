@@ -59,7 +59,7 @@ gewährt,
 werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40252078","since":"2023-04-21","amended_by":"BGBl. I Nr. 34/2023"} -->
+<!-- {"label":"§ 6","id":"NOR40257505","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **Nationale Mittel**
 § 6. (1) Für den Einsatz nationaler Mittel gelten die in den folgenden Absätzen getroffenen Regelungen.
@@ -101,7 +101,7 @@ entspricht. Bis zu 25 vH des jährlichen Höchstbetrages können als Vorgriff au
 - 1b. für Zwecke der thermisch-energetischen Sanierung und für den Umstieg auf klimafreundliche Heizungen weitere Förderungen zusagen und Aufträge erteilen, die in den Jahren 2021 und 2022 insgesamt einem Barwert von maximal 800 Millionen Euro sowie in den Jahren 2023 bis 2026 insgesamt einem Barwert von maximal 1 935 Millionen Euro entsprechen; der maximale Barwert für die Jahre 2023 bis 2030 erhöht sich um jenen Betrag, der – unter Einrechnung der zusätzlichen Förderungen und Aufträge gemäß Z 1a lit. a – zur Erfüllung insbesondere der Energieeffizienzziele und Energieeinsparverpflichtungen gemäß der Energieeffizienz-Richtlinie sowie allfälliger nationaler Vorgaben für zusätzliche Förderungen und Aufträge zur Verbesserung der Energieeffizienz erforderlich ist;
 - 1c. für die Unterstützung von einkommensschwachen Haushalte zur Abdeckung erhöhter Kosten infolge von thermisch-energetischen Sanierungsmaßnahmen und für den Umstieg auf klimafreundliche Heizungen den Ländern in den Jahren 2021 und 2022 insgesamt einen Barwert von maximal 140 Millionen Euro sowie in den Jahren 2023 bis 2026 insgesamt einen Barwert von maximal 570 Millionen Euro zur Verfügung stellen, wobei die Mittelbereitstellung an die Gewährung einer Förderung von Maßnahmen, die im Rahmen der Förderungen gemäß Z 1b gesetzt wurden, und von einschlägigen Förderungen durch die Länder gebunden sind; die Länder haben zudem den Nachweis zu erbringen, dass durch die Bundesmittel keine Landesmittel ersetzt werden; die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat die näheren Bedingungen für die Bereitstellung dieser Mittel festzulegen;
 Zugesagte oder durch Auftragserteilungen gebundene, jedoch nicht in Anspruch genommene Förderungsmittel können neuerlich zugesagt oder vergeben werden. Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann im Einvernehmen mit dem Bundesminister für Finanzen eine Erhöhung der Zusagevolumina gemäß Z 1 bis 1b sowie des Unterstützungsvolumens gemäß Z 1c sowie diese Zusage- und Unterstützungsvolumina für die Folgejahre festlegen, wenn dies zur Erreichung der nationalen und europäischen Klimaschutzziele erforderlich ist.
-- 2. für Zwecke der Ausweitung und Dekarbonisierung von Fernwärme- und Fernkältesystemen gemäß § 24 Abs. 1 Z 1a Förderungen zusagen und Aufträge erteilen, die in den Jahren 2021 bis 2030 jährlich einem Barwert von jeweils maximal 30 Millionen Euro zuzüglich eines Barwertes in Höhe von insgesamt 251,9 Millionen Euro für den Zeitraum 2023 bis 2026 entsprechen, wobei in den Jahren 2022 bis 2024 der jährliche Barwert jedenfalls 15 Millionen Euro beträgt; nicht ausgeschöpfte Zusagerahmen eines Jahres können auch in die Folgejahre übertragen werden;
+- 2. für Zwecke der Ausweitung und Dekarbonisierung von Fernwärme- und Fernkältesystemen gemäß § 24 Abs. 1 Z 1a Förderungen zusagen und Aufträge erteilen, die in den Jahren 2021 bis 2030 jährlich einem Barwert von jeweils maximal 30 Millionen Euro zuzüglich eines Barwertes in Höhe von insgesamt 316,9 Millionen Euro für den Zeitraum 2023 bis 2027 entsprechen, wobei in den Jahren 2022 bis 2024 der jährliche Barwert jedenfalls 15 Millionen Euro beträgt; nicht ausgeschöpfte Zusagerahmen eines Jahres können auch in die Folgejahre übertragen werden;
 - 3. für Zwecke der Transformation der Industrie (§ 23 Abs. 4) Förderungen zusagen und Aufträge erteilen, die in den Jahren 2023 bis 2030 insgesamt einem Barwert von insgesamt maximal 2 975 Millionen Euro entsprechen.
 (2g) Die Bundesministerin für Landwirtschaft, Regionen und Tourismus kann auf Grund von Hochwasserschäden im Mai und Juni des Jahres 2013 in den Jahren 2013 bis 2015 zusätzlich zu Abs. 2, 2a und 2b im Rahmen einer Sondertranche für Zwecke der Siedlungswasserwirtschaft (§§16 ff) zusätzliche Förderungen zusagen und Aufträge gemäß Abs. 1 erteilen, deren Ausmaß insgesamt einem Barwert von maximal 20 Millionen Euro entspricht.
 (3) Der Aufwand für folgende Aufträge gemäß § 12 Abs. 8 ist ganz oder teilweise aus Mitteln gemäß Abs. 1 zu tragen:
@@ -851,7 +851,7 @@ zu überweisen, die den Mitteln gemäß § 6 Abs. 1 Z 1 zuzuschlagen sind.
 (2) Die in diesem Bundesgesetz verwendeten Funktionsbezeichnungen sind geschlechtsneutral zu verstehen.
 
 ## § 53
-<!-- {"label":"§ 53","id":"NOR40252081","since":"2023-04-21","amended_by":"BGBl. I Nr. 34/2023"} -->
+<!-- {"label":"§ 53","id":"NOR40257514","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **Inkrafttreten**
 § 53. (1) Dieses Bundesgesetz tritt mit 1. April 1993 in Kraft.
@@ -886,6 +886,7 @@ zu überweisen, die den Mitteln gemäß § 6 Abs. 1 Z 1 zuzuschlagen sind.
 (27) § 2 Abs. 1, § 6 Abs. 2a, § 6 Abs. 2f Z 1a bis 3 und Abs. 4, § 12 Abs. 2, § 13 Abs. 5 Z 2, § 17 Abs. 1 Z 3, § 23 Abs. 1, 2 und 4, § 24 Abs. 2, § 25 Abs. 1 Z 1, 1a, 2, 3 und 4, § 26 Abs. 1 und 2, § 49 Z 1 lit. a und b, § 51 Abs. 5a sowie der Anhang in der Fassung des Budgetbegleitgesetzes 2023, BGBl. I Nr. 185/2022, treten mit 1. Jänner 2023 in Kraft.
 (28) § 6 Abs. 2f Z 2, § 6a, § 25 Abs. 1 Z 4 sowie der Anhang in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (29) Der Schlusssatz des § 25 Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2023 außer Kraft.
+(30) Der Titel, § 1 Z 2, 4, 5 und 6, § 5 Z 1 lit. b, § 6 Abs. 1a Z 6 und 7, Abs. 1b Z 6 und 7, Abs. 2f Z 1a bis 1c sowie Abs. 2h und 2i, § 6a Z 1 und der letzte Satz, § 7 Z 3, 5 und 6, § 23 Abs. 1 Z 1 und 2 und der letzte Satz sowie Abs. 4, § 24 Abs. 1 Z 3, 5 und 7 lit. b, § 27, die Überschrift des 4. Abschnitts, § 34 Abs. 2, der 5c. Abschnitt sowie § 49 Z 1 in der Fassung des Budgetbegleitgesetzes 2024, BGBl. I Nr. 152/2023, treten mit 1. Jänner 2024 in Kraft. Gleichzeitig treten § 24 Abs. 1 Z 4 sowie die §§ 29a und 30a samt Überschriften außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40252082","since":"2023-04-21","amended_by":"BGBl. I Nr. 34/2023"} -->
