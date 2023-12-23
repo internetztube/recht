@@ -1485,11 +1485,12 @@ direkt an diese sowie an Zahnambulatorien abgegeben werden.
 (10) Rettungs- und Krankenbeförderungsdienste einer Gebietskörperschaft dürfen Arzneimittel, die sie zur Erfüllung ihrer Aufgaben im Rahmen der Rettung und Krankenbeförderung benötigen, aus jenen Anstaltsapotheken beziehen, die von Krankenanstalten betrieben werden, deren Träger diese Gebietskörperschaft ist.
 
 ## § 57a
-<!-- {"label":"§ 57a","id":"NOR40071263","since":"2006-01-02","amended_by":"BGBl. I Nr. 153/2005"} -->
+<!-- {"label":"§ 57a","id":"NOR40257546","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **Sicherstellung der Versorgung**
 § 57a. (1) Der Zulassungsinhaber oder der Inhaber einer Registrierung einer Arzneispezialität und die Arzneimittel-Großhändler und Arzneimittel-Vollgroßhändler, die diese tatsächlich in Verkehr gebrachte Arzneispezialität vertreiben, haben im Rahmen ihrer jeweiligen Verantwortung eine angemessene und kontinuierliche Bereitstellung der Arzneispezialität für die Abgabe durch Apotheken oder für sonst zur Abgabe gemäß § 59 Berechtigte sicherzustellen, damit der Bedarf der Patienten im Inland gedeckt ist.
 (2) Der Bundesminister für Gesundheit und Frauen kann durch Verordnung nähere Bestimmungen hinsichtlich des Umfangs der in Abs. 1 genannten Verpflichtungen und der Maßnahmen bei deren Nichterfüllung erlassen, sofern dies erforderlich ist, um die Sicherstellung der Versorgung der Patienten im Inland zu gewährleisten.
+(3) Ferner kann der für das Gesundheitswesen zuständige Bundesminister durch Verordnung nähere Bestimmungen hinsichtlich der angemessenen und kontinuierlichen Bereitstellung von Wirk- und Hilfsstoffen von Arzneispezialitäten festlegen, sofern dies erforderlich ist, um die Sicherstellung der Versorgung der Patienten im Inland zu gewährleisten.
 
 ## § 57b
 <!-- {"label":"§ 57b","id":"NOR40096653","since":"2008-03-20","amended_by":"BGBl. I Nr. 49/2008"} -->
@@ -2203,7 +2204,7 @@ macht sich, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Ge
 (2) Der Versuch ist strafbar.
 
 ## § 84
-<!-- {"label":"§ 84","id":"NOR40241784","since":"2022-02-15","amended_by":"BGBl. I Nr. 8/2022"} -->
+<!-- {"label":"§ 84","id":"NOR40258141","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 § 84. (1) Wer
 - 1. Arzneimittel in Verkehr bringt, die im Sinne des § 3 schädliche Wirkungen haben,
@@ -2231,7 +2232,7 @@ macht sich, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Ge
 - 20a. entgegen § 55b Naturalrabatte fordert, sich versprechen lässt oder annimmt,
 - 21. als Zulassungsinhaber oder Inhaber einer Registrierung den Verpflichtungen nach § 56 Abs. 1 nicht entspricht,
 - 22. den in § 56a genannten Personen das Betreten, Besichtigen, die Überprüfung oder die Einsicht in Unterlagen verwehrt oder den Anordnungen nach § 56a Abs. 2 nicht nachkommt,
-- 23. Maßnahmen nicht befolgt, die in einer Verordnung gemäß § 57a Abs. 2 vorgesehen sind,
+- 23. Maßnahmen nicht befolgt, die in einer Verordnung gemäß § 57a Abs. 2und 3 vorgesehen sind,
 - 24. einen Betrieb im Sinne der §§ 62 Abs. 1 oder 63a Abs. 1 entgegen einer gemäß § 62 Abs. 1 erlassenen Betriebsordnung führt oder eine gemäß § 64 Abs. 3, § 66 oder § 69 Abs. 1 Z 2 vorgeschriebene Auflage nicht erfüllt,
 - 25. einen Betrieb im Sinne des § 62 Abs. 1 oder § 63a Abs. 1 ohne Bewilligung im Sinne des § 63 Abs. 1, § 63a Abs. 2 oder § 65 Abs. 1 führt oder eine Bewilligung im Sinne des § 64 Abs. 4 überschreitet,
 - 25a. als mit dem Transport von Arzneimitteln oder Wirkstoffen Beauftragter den ihm auf Grund einer Verordnung gemäß § 62 Abs. 1 obliegenden Verpflichtungen zuwiderhandelt,
@@ -2503,7 +2504,7 @@ zu öffnen, um die benötigten Dosen auszueinzeln bzw. zu stückeln.
 Anm. 1: Veröffentlichung der Mitteilung erfolgte am 31.7.2021)
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40254052","since":"2023-07-11","amended_by":"BGBl. I Nr. 72/2023"} -->
+<!-- {"label":"§ 95","id":"NOR40258142","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 § 95. (1) Dieses Bundesgesetz tritt ein Jahr nach dem seiner Kundmachung folgenden Monatsersten in Kraft.
 (2) § 1 Abs. 3 Z 7 bis 10, § 1 Abs. 11 bis 14, § 2 Abs. 2, § 2 Abs. 6 Z 1, § 2 Abs. 7, § 2 Abs. 8 bis 11, § 2 Abs. 20, § 4 Abs. 2 Z 1, § 5, der Einleitungssatz des § 7 Abs. 1, § 7 Abs. 1 Z 5, § 7 Abs. 2 Z 15, § 7 Abs. 3 bis 5, § 8 Abs. 1, § 8 Abs. 2 Z 8, § 8 Abs. 3 Z 8 und 9, § 9a, § 10, § 11 Abs. 1 und 2, § 11 Abs. 2a Z 1, § 11 Abs. 3 Z 1, § 11 Abs. 4, § 11 Abs. 8, § 11 Abs. 9 Z 1, § 11c, § 12 Abs. 1 Z 3, § 14 Z 1, § 15 Abs. 1 Z 2 und 3, § 15 Abs. 1 Z 6 bis 19, § 15 Abs. 3, § 15a Abs. 1, § 15a Abs. 3, § 15a Abs. 4, der Einleitungssatz des § 16a Abs. 1, der Einleitungssatz des § 17 Abs. 1, § 17a Abs. 3, § 18, § 19, § 19a, §§ 21 bis 21b, § 22 Abs. 1 Z 6, § 22 Abs. 1 Z 11, § 22 Abs. 1 Z 13, § 23, § 24 Abs. 8, § 25 Abs. 1, § 26, § 26a, § 32 Abs. 1 Z 11, § 40 Abs. 2 Z 1 und 2, § 47 Abs. 8, § 48, § 49 Abs. 2 Z 1, § 49 Abs. 3 Z 5a, § 49 Abs. 11, § 56, § 57 Abs. 1 Z 2 und 3, § 57 Abs. 8, § 57 Abs. 10, § 59 Abs. 3 und 4, § 59 Abs. 8, § 60 Abs. 2 Z 3, § 60 Abs. 2 Z 7, § 61 Abs. 1 Z 2 bis 4, § 61 Abs. 3, § 62 Abs. 3 Z 1a, § 72 Abs. 4 Z 2 lit. e, § 79, § 83 Z 1 bis 3, § 83 Z 10, § 84 Z 3, § 84 Z 5a und 5b, § 84 Z 6a, § 84 Z 7 und 7a, § 89 Abs. 4 und 5, § 92, § 94a Abs. 3 und 4 und § 94b in der Fassung des Bundesgesetzes BGBl. Nr. 379/1996 treten mit dem der Kundmachung des Bundesgesetzes BGBl. Nr. 379/1996 folgenden Monatsersten in Kraft.
@@ -2536,7 +2537,8 @@ Anm. 1: Veröffentlichung der Mitteilung erfolgte am 31.7.2021)
 (18) § 62 Abs. 3a in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt mit 1. Juli 2020 in Kraft.
 (19) § 1 Abs. 6, § 2 Abs. 10 und 17, § 16 Abs. 7, § 17 Abs. 10, § 21 Abs. 2, 3 und 4, § 57 Abs. 3, § 58 Abs. 1, § 62 Abs. 2 Z 3, 4 und 8, § 67 Abs. 1b, 5a und 7, § 68 Abs. 6, § 72 Abs. 4 Z 3, § 75f Abs. 1, § 75g Abs. 2, § 76 Abs. 7, § 80, § 83 Abs. 1 Z 1a, § 84 Abs. 1 Z 6, 18 und 32 bis 34, § 86 Abs. 4 Z 2, 5, 10, 13 und 19, § 94d Abs. 3 und § 94j samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 8/2022treten mit dem der Kundmachung folgenden Tag in Kraft.
 (20) § 94e Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2023 tritt mit 1. Juli 2023 in Kraft.
-(20) § 2 Abs. 7c sowie § 59a Abs. 5, 5a und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(21) § 2 Abs. 7c sowie § 59a Abs. 5, 5a und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(22) § 57a Abs. 3 und § 84 Abs. 1 Z 23 sowie die Bezeichnung des § 95 Abs. 21 in der Fassung des Budgetbegleitgesetzes 2024, BGBl. I Nr. 152/2023, treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 95a
 <!-- {"label":"§ 95a","id":"NOR40027594","since":"2002-03-01","amended_by":"BGBl. I Nr. 33/2002"} -->
