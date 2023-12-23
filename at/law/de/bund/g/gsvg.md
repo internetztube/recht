@@ -5488,6 +5488,12 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 (4) Bei Hinterbliebenenpensionen, für die sich am 31. Dezember 2023 durch die Anwendung des § 145 Abs. 2 oder 6a kein Auszahlungsbetrag ergibt, ist abweichend von den Abs. 1 und 2 die mit dem Hundertsatz von 60 bemessene Pension mit dem Anpassungsfaktor für das Kalenderjahr 2024 zu vervielfachen.
 (5) Rechtsträger, die Leistungen nach Abs. 2 dritter und letzter Satz auszahlen, haben die Höhe dieser Leistungen dem zuständigen Pensionsversicherungsträger bis zum 31. Dezember 2023 im Wege der zu diesem Zweck beim Dachverband eingerichteten Meldeschiene mitzuteilen. Auf dieselbe Weise hat der Pensionsversicherungsträger sodann diesen Rechtsträgern das Gesamtpensionseinkommen nach Abs. 2 mitzuteilen.
 
+## § 410
+<!-- {"label":"§ 410","id":"NOR40257491","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
+
+**Schlussbestimmung zu Art. 29 des Bundesgesetzes BGBl. I Nr. 152/2023**
+§ 410. § 91 Abs. 1 Z 2 und § 92 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2023 treten mit 1. Jänner 2024 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
 
