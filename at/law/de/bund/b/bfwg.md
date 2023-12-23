@@ -124,7 +124,7 @@ Erfassung, Kartierung und Evidenthaltung von Daten über die Bodenverhältnisse 
 § 7. Das Forschungszentrum ist ermächtigt, durch Vertrag geeignete Personen und Einrichtungen zur Aufgabenwahrnehmung zu beauftragen, wenn dies aus Gründen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit geboten ist und dem weder schutzwürdige Interessen der Betroffenen noch öffentliche Interessen entgegenstehen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40248329","since":"2023-01-01","amended_by":"BGBl. I Nr. 189/2022"} -->
+<!-- {"label":"§ 8","id":"NOR40257486","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **Entgeltlichkeit der Leistungen und Bundesmittel**
 § 8. (1) Das Forschungszentrum erbringt seine Leistungen gegen Entgelt oder Kostenersatz, sofern in diesem Gesetz nicht anderes bestimmt ist.
@@ -134,10 +134,11 @@ Erfassung, Kartierung und Evidenthaltung von Daten über die Bodenverhältnisse 
 - 3. der Beherbergungsbeiträge und
 - 4. der Exkursions- und Lehrmittelbeiträge
 sind auf Grundlage einer transparenten internen Kostenrechnung unter Zugrundelegung der Prinzipien der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit nach dem Grundsatz der Kostendeckung festzulegen.
-(3) Der Bund hat dem Forschungszentrum für die Aufwendungen, die ihm im Zusammenhang mit der Erfüllung seiner Aufgaben entstehen, eine Basiszuwendung in der Höhe von 17,5 Millionen Euro jährlich zu leisten.
+(3) Der Bund hat dem Forschungszentrum für die Aufwendungen, die ihm im Zusammenhang mit der Erfüllung seiner Aufgaben entstehen, eine Basiszuwendung in der Höhe von 17,5 Millionen Euro jährlich zu leisten. In den Jahren 2024 und 2025 beträgt die Basiszuwendung jedoch 22,5 Millionen Euro jährlich.
 (4) Der Bund hat dem Forschungszentrum jeweils ein Zwölftel der Basiszuwendung zum ersten Tag jeden Monats im Voraus zu überweisen.
 (5) Zusätzlich zu den Zuwendungen gemäß Abs. 3 kann der Bund nach Maßgabe der im jährlichen Bundesfinanzgesetz für diese Zwecke vorgesehenen Mittel, insbesondere aufgrund der Übertragung weiterer Aufgaben gemäß § 25 Abs. 15, erhöhte Aufwendungen unter der Voraussetzung vergüten, dass dies trotz wirtschaftlicher, sparsamer und zweckmäßiger Gebarung des Forschungszentrums und unter Bedachtnahme auf Rationalisierungsmaßnahmen erforderlich ist.
 (6) Einnahmen, wie insbesondere Gebühreneinnahmen, sind Einnahmen des Forschungszentrums.
+(7) Der Bund hat dem Forschungszentrum im Jahr 2024 einen Betrag von bis zu 6,66 Millionen Euro für die Rückzahlung von Verbindlichkeiten aus Finanzierungsleasing zu leisten.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40053944","since":"2004-07-16"} -->
@@ -383,9 +384,10 @@ sind auf Grundlage einer transparenten internen Kostenrechnung unter Zugrundeleg
 (3) Mit der Vollziehung der §§ 8 Abs. 3 bis 5, 21 Abs. 2 zweiter Satz und Abs. 3, 22 Abs. 6 sowie 23 ist der Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft betraut.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40248330","since":"2022-12-07","amended_by":"BGBl. I Nr. 189/2022"} -->
+<!-- {"label":"§ 27","id":"NOR40257487","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **Inkrafttreten von Novellenvorschriften**
 § 27. (1) § 3 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2013 tritt am 1. Jänner 2014 in Kraft.
 (2) § 18 Abs. 8 und § 26 Abs. 1 in der Fassung des Verwaltungsreformgesetzes BMLFUW, BGBl. I Nr. 58/2017, treten mit Ablauf des Tages der Kundmachung in Kraft. Gleichzeitig tritt § 20 Abs. 5 außer Kraft.
 (3) Der Titel und § 8 Abs. 3 in der Fassung des Bundesgesetzes, BGBl. I Nr. 189/2022, tritt mit 1. Jänner 2023 in Kraft.
+(4) Der Titel sowie § 8 Abs. 3 und 7 in der Fassung des Budgetbegleitgesetzes 2024, BGBl. I Nr. 152/2023, treten mit dem der Kundmachung folgenden Tag in Kraft.
