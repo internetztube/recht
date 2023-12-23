@@ -52,7 +52,7 @@ language_status: "official"
 - 5. die Behörde, die den Bescheid erlassen hat, den Tag und die Geschäftszahl sowie den Tag der Wirksamkeit der Entscheidung.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40206273","since":"2018-08-17","amended_by":"BGBl. II Nr. 209/2018"} -->
+<!-- {"label":"§ 4","id":"NOR40258478","since":"2023-12-23","amended_by":"BGBl. II Nr. 417/2023"} -->
 
 **Inkrafttreten**
 § 4. (1) Diese Verordnung tritt am 1. Jänner 1998 in Kraft.
@@ -61,3 +61,4 @@ language_status: "official"
 (4) Die §§ 2 und 3 in der Fassung der Verordnung BGBl. II Nr. 322/2013 treten mit 1. November 2013 in Kraft; die Anlage in der bis zu diesem Zeitpunkt geltenden Fassung tritt mit 31. Oktober 2014 außer Kraft. Solange die Personenstandsbücher gemäß § 61 Abs. 4 des Personenstandsgesetzes 2013 (PStG 2013), BGBl. I Nr. 16/2013, weiterzuführen sind, erfolgt das Zur-Verfügung-Stellen im Wege des ZPR durch schriftliche Mitteilungen.
 (5) § 1 sowie § 3 Abs. 3 und 4 in der Fassung der Verordnung BGBl. II Nr. 87/2017 treten mit 1. April 2017 in Kraft.
 (6) § 1 Abs. 1 Z 4 in der Fassung der Verordnung BGBl. II Nr. 209/2018 tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(7) § 2 Abs. 1 Z 3 in der Fassung der Verordnung BGBl. II Nr. 417/2023 tritt gleichzeitig mit dem Inkrafttreten der Änderung des Namensänderungsgesetzes durch das Bundesgesetz, mit dem das Meldegesetz 1991, das Personenstandsgesetz 2013 und das Namensänderungsgesetz geändert werden, BGBl. I Nr. 160/2023, in Kraft.
