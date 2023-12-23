@@ -13,11 +13,11 @@ language_status: "official"
 # Garantiegesetz 1977
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40241322","since":"2021-12-31","amended_by":"BGBl. I Nr. 228/2021"} -->
+<!-- {"label":"§ 1","id":"NOR40257426","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **Abschnitt I**
 § 1. (1) Der Bundesminister für Finanzen ist ermächtigt, sich namens des Bundes zu verpflichten, die Austria Wirtschaftsservice Gesellschaft mit beschränkter Haftung (im folgenden Gesellschaft genannt) nach Maßgabe dieses Bundesgesetzes schadlos zu halten, falls diese aus der Erfüllung ihrer Verbindlichkeiten im Zusammenhang mit der Finanzierung von Unternehmen mit Sitz oder Betriebsstätte im Inland auf Grund dieses Bundesgesetzes Zahlungen zu leisten hat, die nicht aus hiefür gewidmeten Mitteln der Gesellschaft gedeckt werden können. Finanzierungen von Unternehmen im Sinne dieses Bundesgesetzes können in Form von Eigenkapital oder von Fremdkapital erfolgen.
-(2) Der Bundesminister für Finanzen darf vorbehaltlich des § 4 Verpflichtungen gemäß Abs. 1 nur bis zu einem jeweils ausstehenden Gesamtbetrag von 1 Milliarde Euro an Kapital zuzüglich Zinsen und Kosten und nur dann übernehmen, wenn
+(2) Der Bundesminister für Finanzen darf vorbehaltlich des § 4 Verpflichtungen gemäß Abs. 1 nur bis zu einem jeweils ausstehenden Gesamtbetrag von 1,5 Milliarden Euro an Kapital zuzüglich Zinsen und Kosten und nur dann übernehmen, wenn
 - 1. die von der Gesellschaft zu übernehmenden Garantien, Ausfallsbürgschaften oder sonstigen Sicherungsgeschäfte (im folgenden Garantien genannt) der Aufbringung von Eigenkapital oder zur langfristigen Finanzierung von
   - a) Investitionen einschließlich nicht aktivierungsfähiger Projektaufwendungen und des damit verbundenen Betriebsmittelbedarfes oder
   - b) Forschungs- und Entwicklungsprojekten oder Umweltschutz- oder Energieeinsparungsinvestitionen oder
@@ -48,9 +48,9 @@ dienen,
 § 3. Die Gesellschaft hat für ihre Garantieübernahme ein Entgelt festzusetzen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40124175","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 4","id":"NOR40257427","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
 
-§ 4. Der Bundesminister für Finanzen darf Verpflichtungen gemäß § 1 Abs. 1, § 11 Abs. 1 und § 14 Abs. 1 insgesamt nur bis zu einem jeweils ausstehenden Gesamtbetrag von 2 175 000 000 Euro an Kapital zuzüglich Zinsen und Kosten übernehmen.
+§ 4. Der Bundesminister für Finanzen darf Verpflichtungen gemäß § 1 Abs. 1, § 11 Abs. 1 und § 14 Abs. 1 insgesamt nur bis zu einem jeweils ausstehenden Gesamtbetrag von 2 Milliarden Euro an Kapital zuzüglich Zinsen und Kosten übernehmen.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40034492","since":"2002-10-01","amended_by":"BGBl. I Nr. 130/2002"} -->
@@ -95,10 +95,10 @@ dienen,
 § 10. Unter der Bezeichnung „Ost-West-Fonds“ wird für die Gesellschaft nach Maßgabe dieses Abschnittes ein weiterer Garantierahmen geschaffen. Die Gesellschaft hat die entsprechenden Garantien im Jahresabschluß gesondert auszuweisen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40124177","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 11","id":"NOR40257428","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 § 11. (1) Der Bundesminister für Finanzen ist ermächtigt, sich namens des Bundes zu verpflichten, die Gesellschaft nach Maßgabe dieses Bundesgesetzes schadlos zu halten, falls diese aus der Erfüllung ihrer Verbindlichkeiten aus Garantien, Ausfallsbürgschaften oder sonstigen Sicherungsgeschäften (im folgenden Garantien genannt) auf Grund von Abschnitt II dieses Bundesgesetzes Zahlungen zu leisten hat, die nicht aus hiefür gewidmeten Mitteln der Gesellschaft gedeckt werden können.
-(2) Der Bundesminister für Finanzen darf vorbehaltlich des § 4 Verpflichtungen gemäß Abs. 1 nur bis zu einem jeweils ausstehenden Gesamtbetrag von 1 Milliarde Euro an Kapital zuzüglich Zinsen und Kosten und nur dann übernehmen, wenn
+(2) Der Bundesminister für Finanzen darf vorbehaltlich des § 4 Verpflichtungen gemäß Abs. 1 nur bis zu einem jeweils ausstehenden Gesamtbetrag von 500 Millionen Euro an Kapital zuzüglich Zinsen und Kosten und nur dann übernehmen, wenn
 - 1. die Gesellschaft gegenüber Unternehmen mit Sitz oder Betriebsstätte im Inland Garantien zur Deckung von wirtschaftlichen Risken im Zusammenhang mit Beteiligungen oder sonstigen Investitionen im Ausland übernimmt oder
 - 2. die Gesellschaft Garantien zur Förderung der langfristigen Finanzierung von Beteiligungen oder sonstigen Investitionen im Ausland von Unternehmen mit Sitz oder Betriebsstätte im Inland übernimmt.
 (3) Garantien gemäß Abs. 2 dürfen nur dann übernommen werden, wenn auf Grund der von der Gesellschaft zu beurteilenden wirtschaftlichen Verhältnisse des Unternehmens, zu dessen Gunsten die Garantie übernommen wird, erwartet werden kann, daß die Beteiligung oder sonstige Investition im Ausland einen positiven Beitrag zur wirtschaftlichen Entwicklung des Unternehmens leistet und bei Garantieübernahme gemäß Abs. 2 Z 2 die Verbindlichkeiten aus den garantierten Finanzierungen vereinbarungsgemäß zurückgezahlt werden können.
@@ -140,12 +140,13 @@ dienen,
 § 15. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, betraut.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40124178","since":"2010-12-31","amended_by":"BGBl. I Nr. 111/2010"} -->
+<!-- {"label":"§ 16","id":"NOR40257429","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 § 16. (1) § 9, Abschnitt III und § 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 89/1998 treten mit 1. Juli 1998 in Kraft. Die Änderungen im Gesetzestitel und in § 1 Abs. 1, § 1 Abs. 2, § 1b Abs. 2, § 2, § 3, § 5, § 6 Abs. 1 und Abs. 3 lit. a und lit. b, § 7, § 7a, § 10, § 11 Abs. 1 und 2, § 12, § 14 Abs. 1 und 2 und § 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2002 treten mit 1. Oktober 2002 in Kraft.
 (2) § 1 Abs. 3, § 1b, § 7, § 11 Abs. 4, § 14 Abs. 3 und § 14a in der Fassung des Bundesgesetzes, BGBl. I Nr. 36/2007, treten mit 1. Juni 2007 in Kraft.
 (3) § 1 Abs. 2, § 4 und § 11 Abs. 2 in der Fassung des Bundesgesetzes, BGBl. I Nr. 137/2008 treten mit 31. Oktober 2008 in Kraft.
 (4) § 1 Abs. 2, § 4, § 7 sowie § 11 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2011, BGBl. I Nr. 111/2010, treten mit 1. Jänner 2011 in Kraft.
+(5) § 1 Abs. 2, § 4 und § 11 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2024, BGBl. I Nr. 152/2023, treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Art. 3
 <!-- {"label":"Art. 3","id":"NOR12160529","since":"1981-08-01"} -->
