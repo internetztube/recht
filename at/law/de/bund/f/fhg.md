@@ -35,14 +35,14 @@ language_status: "official"
 (7) Fachhochschulen gelten hinsichtlich der steuerlichen Behandlung von Zuwendungen an sie als Universitäten im Sinne des § 4a Abs. 3 Z 1 des Einkommensteuergesetzes 1988, BGBl. Nr. 400/1988.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40225398","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
+<!-- {"label":"§ 2a","id":"NOR40257253","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **Fachhochschul-Entwicklungs- und Finanzierungsplan**
 § 2a. (1) Der Fachhochschul-Entwicklungs- und Finanzierungsplan (FH-EF-Plan) ist das strategische Planungsinstrument des Bundes für die Entwicklung des Fachhochschulsektors und die Finanzierung von Fachhochschul-Studiengängen. Er hat insbesondere zu umfassen:
 - 1. die von den Fachhochschulen entsprechend den Zielen und leitenden Grundsätzen gemäß § 3 zu erbringenden Leistungen;
 - 2. die Grundsätze für neue Fachhochschul-Studiengänge und Änderung bestehender Fachhochschul-Studiengänge zur Weiterentwicklung des hochschulischen Portfolios und der Hochschulstruktur;
 - 3. die vorgesehenen finanziellen Mittel des Bundes.
-(2) Der Fachhochschul-Entwicklungs- und Finanzierungsplan hat einen Planungszeitraum von zumindest drei Jahren zu umfassen.
+(2) Der Fachhochschul-Entwicklungs- und Finanzierungsplan hat einen Planungszeitraum von zumindest drei Jahren zu umfassen. Er ist von der Bundesministerin oder dem Bundesminister für Bildung, Wissenschaft und Forschung im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen zu erstellen.
 (3) Mit jenen Erhaltern von Fachhochschul-Studiengängen, die Bundesmittel gemäß Abs. 1 Z 3 erhalten, sind Finanzierungsvereinbarungen abzuschließen.
 
 ## § 3
@@ -426,14 +426,16 @@ Mit ausgezeichnetem Erfolg bestanden: für eine herausragende Prüfungsleistung.
 unberechtigt verleiht, vermittelt oder führt, begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet oder nach anderen Verwaltungsstrafbestimmungen mit strengerer Strafe bedroht ist, eine Verwaltungsübertretung, die von der örtlich zuständigen Bezirksverwaltungsbehörde mit einer Geldstrafe von bis zu 15 000 € zu bestrafen ist.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40201690","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
+<!-- {"label":"§ 25","id":"NOR40257254","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **Vollziehung**
-§ 25. (1) Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung betraut.
+§ 25. (1) Mit der Vollziehung dieses Bundesgesetzes sind betraut:
+- 1. hinsichtlich des § 2a Abs. 2 letzter Satz (Erstellung des Fachhochschul-Entwicklungs- und Finanzierungsplans) die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung im Einvernehmen mit der Bundesministerin oder dem Bundesminister für Finanzen;
+- 2. im Übrigen die Bundesministerin oder der Bundesminister für Bildung, Wissenschaft und Forschung.
 (2) Die in diesem Bundesgesetz enthaltenen Verweisungen auf andere Bundesgesetze sind Verweisungen auf die jeweils geltende Fassung.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40237280","since":"2021-09-10","amended_by":"BGBl. I Nr. 177/2021"} -->
+<!-- {"label":"§ 26","id":"NOR40257255","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **Inkrafttreten**
 § 26. (1) Dieses Bundesgesetz tritt, soweit in Abs. 2 nichts anderes bestimmt ist, mit 1. Oktober 1993 in Kraft.
@@ -449,6 +451,7 @@ unberechtigt verleiht, vermittelt oder führt, begeht, wenn die Tat nicht den Ta
 (11) Der Titel, das Inhaltsverzeichnis, § 1 Abs. 1, § 2 Abs. 1, § 2 Abs. 2a, § 2 Abs. 5 bis 7, § 2a samt Überschrift, § 3 samt Überschrift, § 3b Abs. 3 und 4, § 4, § 6, § 7, § 8, § 8a samt Überschrift, § 9 Abs. 1 und 5, § 10, § 11, § 12, § 13 Abs. 4 und 6, § 16 samt Überschrift, § 17 Abs. 2, § 18 Abs. 2 bis 4, § 19 samt Überschrift, § 22, § 23 Abs. 1 bis 3, § 26 Abs. 11 sowie § 27 Abs. 16 und 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 77/2020 treten mit 1. Jänner 2021 in Kraft.
 (12) § 3 Abs. 2 Z 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2021, tritt mit 1. Oktober 2021 in Kraft.
 (13) Das Inhaltsverzeichnis, § 1 Abs. 1, § 3 Abs. 2 Z 2, 10 und 11, § 3a, § 4 Abs. 3 und Abs. 5 Z 4, § 9 samt Überschrift, § 10 Abs. 3 Z 4 und 10, § 12 Abs. 3 und 4, § 13a samt Überschrift sowie § 23a in der Fassung des Bundesgesetzes BGBl. I Nr. 177/2021 treten mit 1. Oktober 2021 in Kraft.
+(14) § 2a Abs. 2 und § 25 Abs. 1 in der Fassung des Budgetbegleitgesetzes 2024, BGBl. I Nr. 152/2023, treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40237281","since":"2021-09-10","amended_by":"BGBl. I Nr. 177/2021"} -->
