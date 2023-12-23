@@ -21,7 +21,7 @@ language_status: "official"
 § 1. Die Stellung einer Person innerhalb der Rechtsordnung im Sinn des § 1 Abs. 1 des Personenstandsgesetzes 2013 – PStG 2013, BGBl. I Nr. 16/2013, ergibt sich insbesondere aus der Abstammung, der Eheschließung der Eltern, der Wahlkind(eltern)schaft, dem Bestehen oder Nichtbestehen einer Ehe und dem Bestehen oder Nichtbestehen einer eingetragenen Partnerschaft.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40202376","since":"2018-05-25","amended_by":"BGBl. II Nr. 104/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40258479","since":"2023-12-23","amended_by":"BGBl. II Nr. 417/2023"} -->
 
 **2. Abschnitt**
 **Geburt**
@@ -37,12 +37,13 @@ language_status: "official"
 (4) Können die für die Eintragung der Geburt (§ 11 PStG 2013) erforderlichen Daten durch die in Abs. 2 und 3 genannten Urkunden nicht ausreichend nachgewiesen werden, hat die Behörde weitere Nachweise einzufordern.
 (5) Können Urkunden nicht oder nur mit erheblichen Schwierigkeiten beschafft werden, sind erforderliche Nachweise amtswegig zu erheben. Jedermann, der über notwendige Unterlagen oder Informationen verfügt, ist verpflichtet, die Behörde dabei zu unterstützen.
 (6) Sofern das Religionsbekenntnis nicht bereits bei der Anzeige der Geburt von den Betroffenen von sich aus bekanntgegeben wurde, hat die Personenstandsbehörde auf die Möglichkeit der freiwilligen Bekanntgabe des Religionsbekenntnisses hinzuweisen.
+(7) Abs. 1 ist für die Anzeige der Geburt im Wege des Datenfernverkehrs unter Verwendung der Funktion E-ID gemäß den §§ 4 ff des EGovernment-Gesetzes (E-GovG), BGBl. I Nr. 10/2004, mit der Maßgabe anzuwenden, dass die personenbezogenen Daten elektronisch anzugeben sind.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40213373","since":"2019-03-01","amended_by":"BGBl. II Nr. 59/2019"} -->
+<!-- {"label":"§ 3","id":"NOR40258480","since":"2023-12-23","amended_by":"BGBl. II Nr. 417/2023"} -->
 
 **Belehrung**
-§ 3. (1) Die Eltern sind auf die Rechtsvorschriften über die Namensführung ihrer Kinder hinzuweisen. Diese Belehrung entfällt bei der Abgabe von kindesnamensrechtlichen Erklärungen unter Verwendung der Funktion Bürgerkarte (§§ 4 ff E-GovG) gemäß § 13 Abs. 4 und § 38 Abs. 5 PStG 2013. Kindesnamensrechtliche Erklärungen sind zu beurkunden und einzutragen.
+§ 3. (1) Die Eltern sind auf die Rechtsvorschriften über die Namensführung ihrer Kinder hinzuweisen. Diese Belehrung entfällt bei der Abgabe von kindesnamensrechtlichen Erklärungen unter Verwendung der Funktion E-ID (§§ 4 ff E-GovG) gemäß § 13 Abs. 4 und § 38 Abs. 5 PStG 2013. Kindesnamensrechtliche Erklärungen sind zu beurkunden und einzutragen.
 (2) Die Eintragung hat den Personenstand zum Zeitpunkt der Geburt darzustellen.
 
 ## § 4
@@ -67,7 +68,7 @@ language_status: "official"
 - 2. die für die Ermittlung der Ehefähigkeit oder der Fähigkeit eine eingetragene Partnerschaft zu begründen benötigten Daten der verfahrensführenden Behörde zur Verfügung stehen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40206276","since":"2018-08-17","amended_by":"BGBl. II Nr. 209/2018"} -->
+<!-- {"label":"§ 6","id":"NOR40258481","since":"2023-12-23","amended_by":"BGBl. II Nr. 417/2023"} -->
 
 **Urkundenvorlage**
 § 6. (1) Verlobte oder Partnerschaftswerber mit österreichischem Personalstatut haben zur Beurteilung ihrer Ehefähigkeit oder ihrer Fähigkeit, eine eingetragene Partnerschaft begründen zu können, vorzulegen:
@@ -78,7 +79,7 @@ language_status: "official"
   - a) Verlobte zwischen dem 16. und 18. Lebensjahr den Gerichtsbeschluss über die Ehefähigkeitserklärung,
   - b) minderjährige Verlobte die Zustimmung des gesetzlichen Vertreters oder den Gerichtsbeschluss, mit dem die Zustimmung ersetzt wird,
 (Anm.: lit. c aufgehoben durch Art. 3 Z 5, BGBl. II Nr. 209/2018)
-- 5. wenn sie bereits verheiratet waren oder in einer eingetragenen Partnerschaft lebten weiters die Heiratsurkunde der letzten Ehe oder die Partnerschaftsurkunde der letzten eingetragenen Partnerschaft sowie den Nachweis über deren Auflösung oder Nichtigerklärung; im Falle einer ausländischen Entscheidung über deren Auflösung oder Nichtigerklärung die mit der Rechtskraftbestätigung versehene gerichtliche Entscheidung über die Anerkennung, sofern nicht die Brüssel IIa-Verordnung anwendbar ist oder die ausländische Eheentscheidung inzident anerkannt werden kann;
+- 5. wenn sie bereits verheiratet waren oder in einer eingetragenen Partnerschaft lebten weiters die Heiratsurkunde der letzten Ehe oder die Partnerschaftsurkunde der letzten eingetragenen Partnerschaft sowie den Nachweis über deren Auflösung oder Nichtigerklärung; im Falle einer ausländischen Entscheidung über deren Auflösung oder Nichtigerklärung die mit der Rechtskraftbestätigung versehene gerichtliche Entscheidung über die Anerkennung, sofern nicht die Brüssel IIb-Verordnung anwendbar ist oder die ausländische Eheentscheidung inzident anerkannt werden kann;
 - 6. auf Verlangen weitere Urkunden oder Nachweise, wenn dies zur Beurteilung der Ehefähigkeit oder der Fähigkeit, eine eingetragene Partnerschaft begründen zu können, oder für Eintragungen in das ZPR im Zusammenhang mit der Eheschließung oder der Begründung einer eingetragenen Partnerschaft erforderlich ist.
 (2) Verlobte oder Partnerschaftswerber, deren Personalstatut nicht das österreichische Recht ist, haben außer den in Abs. 1 Z 1 bis 3 und 5 angeführten Urkunden vorzulegen:
 - 1. eine Bestätigung ihrer Ehefähigkeit oder ihrer Fähigkeit, eine eingetragene Partnerschaft begründen zu können;
@@ -108,7 +109,7 @@ language_status: "official"
 § 9. Zeugen müssen mindestens 18 Jahre alt sein, die Sprache, in der die Trauung oder Begründung der eingetragenen Partnerschaft stattfindet, verstehen und offenkundig fähig sein, in Bezug auf die Trauung oder Begründung der eingetragenen Partnerschaft ein Zeugnis abzulegen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40157691","since":"2013-11-01"} -->
+<!-- {"label":"§ 10","id":"NOR40258482","since":"2023-12-23","amended_by":"BGBl. II Nr. 417/2023"} -->
 
 **4. Abschnitt**
 **Tod**
@@ -125,7 +126,7 @@ language_status: "official"
 - 2. der Nachweis des Hauptwohnsitzes der Eltern (der Mutter) bei Wohnsitz im Ausland;
 - 3. die Geburtsbestätigung und die Todesbestätigung, wenn die Totgeburt nicht vom Leiter einer Krankenanstalt angezeigt worden ist.
 (4) Eine Pflicht zur Vorlage von Urkunden nach Abs. 2 und 3 besteht nicht, wenn die zu beweisenden Tatsachen und Rechtsverhältnisse durch Einsicht in das ZPR, in die bei der ermittelnden Behörde befindlichen Personenstandsbücher oder in andere den Behörden zur Verfügung stehende Register festgestellt werden können.
-(5) § 2 Abs. 4 und 5 gelten sinngemäß.
+(5) § 2 Abs. 4, 5 und 7 gilt sinngemäß.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40191895","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
@@ -259,10 +260,10 @@ language_status: "official"
 - 3. das Auftreten von Programmstörungen, die den Datenbestand gefährden können.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40202389","since":"2018-05-25","amended_by":"BGBl. II Nr. 104/2018"} -->
+<!-- {"label":"§ 26","id":"NOR40258483","since":"2023-12-23","amended_by":"BGBl. II Nr. 417/2023"} -->
 
 **Kontrolle durch den Bundesminister für Inneres**
-§ 26. Der Bundesminister für Inneres kann im Zusammenwirken mit der Personenstandsbehörde durch Stichproben überprüfen, ob die Verarbeitung der Daten des ZPR den einschlägigen Bestimmungen entsprechend erfolgt und die erforderlichen Datensicherheitsmaßnahmen ergriffen worden sind.
+§ 26. Der Bundesminister für Inneres kann im Zusammenwirken mit der Personenstandsbehörde durch Stichproben – insbesondere durch die Anforderung von Unterlagen, die einer Eintragung im ZPR zugrunde lagen, oder durch Vor-Ort-Kontrollen – überprüfen, ob die Verarbeitung der Daten des ZPR den einschlägigen Bestimmungen entsprechend erfolgt und die erforderlichen Datensicherheitsmaßnahmen ergriffen worden sind.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40202390","since":"2018-05-25","amended_by":"BGBl. II Nr. 104/2018"} -->
@@ -304,27 +305,27 @@ language_status: "official"
 (3) Eine Auskunft ist jedoch vollumfänglich zu erteilen, wenn die dem Personenkreis des § 52 Abs. 1 PStG 2013 angehörende Person nachweist, dass ein schutzwürdiges Interesse nicht oder nicht mehr vorliegt. Diesfalls hat die Personenstandsbehörde vor Erteilung der Auskunft die Person, die ein schutzwürdiges Interesse glaubhaft gemacht hat, zu verständigen und ihr Gelegenheit zur Äußerung zu geben.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40157713","since":"2013-11-01"} -->
+<!-- {"label":"§ 32","id":"NOR40258484","since":"2023-12-23","amended_by":"BGBl. II Nr. 417/2023"} -->
 
 **Nacherfassung bei Ausstellung von Urkunden und auf Verlangen des Betroffenen**
 § 32. (1) Wird die Ausstellung einer Urkunde (§ 53 PStG 2013) oder eines Teilauszuges (§ 58 Abs. 1 Z 1 PStG 2013) begehrt und ist noch kein Datensatz im ZPR vorhanden, hat die befasste Personenstandsbehörde jene Personenstandsbehörde im Wege des ZPR zu verständigen, bei welcher das für die Ausstellung der Urkunde notwendige Personenstandsbuch aufliegt. Diese hat sobald als möglich, spätestens jedoch innerhalb von 14 Tagen ab Benachrichtigung, die Daten aus dem Buch nachzuerfassen.
-(2) Wird die Ausstellung eines Gesamtauszuges (§ 58 Abs. 1 Z 2 PStG 2013) begehrt und ist noch kein Datensatz im ZPR vorhanden, hat die befasste Personenstandsbehörde im Wege des ZPR jene Personenstandsbehörde zu verständigen, bei welcher das Geburtenbuch aufliegt. Diese hat sobald als möglich, spätestens jedoch innerhalb von 14 Tagen ab Benachrichtigung, sämtliche Daten zu dem Betroffenen aus dem Geburtenbuch nachzuerfassen. Bei Bestehen von Vorehen oder früheren eingetragenen Partnerschaften hat die Personenstandsbehörde, bei der das Geburtenbuch aufliegt, jene Behörde im Wege des ZPR zu verständigen, in deren Büchern die letzte Eheschließung oder eingetragene Partnerschaft eingetragen ist; diese hat sobald als möglich, spätestens jedoch innerhalb von 14 Tagen ab Benachrichtigung, sämtliche Daten der letzten Eheschließung oder eingetragenen Partnerschaft nachzuerfassen.
+(2) Wird die Ausstellung eines Gesamtauszuges (§ 58 Abs. 1 Z 2 PStG 2013) oder die Ausstellung einer Lebensbestätigung (§ 58 Abs. 1 Z 3 PStG 2013) begehrt und ist noch kein Datensatz im ZPR vorhanden, hat die befasste Personenstandsbehörde im Wege des ZPR jene Personenstandsbehörde zu verständigen, bei welcher das Geburtenbuch aufliegt. Diese hat sobald als möglich, spätestens jedoch innerhalb von 14 Tagen ab Benachrichtigung, sämtliche Daten zu dem Betroffenen aus dem Geburtenbuch nachzuerfassen. Bei Bestehen von Vorehen oder früheren eingetragenen Partnerschaften hat die Personenstandsbehörde, bei der das Geburtenbuch aufliegt, jene Behörde im Wege des ZPR zu verständigen, in deren Büchern die letzte Eheschließung oder eingetragene Partnerschaft eingetragen ist; diese hat sobald als möglich, spätestens jedoch innerhalb von 14 Tagen ab Benachrichtigung, sämtliche Daten der letzten Eheschließung oder eingetragenen Partnerschaft nachzuerfassen.
 (3) Sofern eine Person eine Nacherfassung verlangt (§ 61 Abs. 2 dritter Satz PStG 2013), ist im Sinne des Abs. 2 vorzugehen. Wird eine Nacherfassung anlässlich einer Eheschließung oder Begründung einer eingetragenen Partnerschaft verlangt, hat die Nacherfassung unverzüglich zu erfolgen.
 (4) Über die letzte Eheschließung oder die letzte eingetragene Partnerschaft hinaus ist nur auf Verlangen nachzuerfassen.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40213374","since":"2019-03-01","amended_by":"BGBl. II Nr. 59/2019"} -->
+<!-- {"label":"§ 33","id":"NOR40258485","since":"2023-12-23","amended_by":"BGBl. II Nr. 417/2023"} -->
 
 **8. Abschnitt**
 **Abfrage von Personenstandsdaten**
 **Abfrage**
 § 33. (1) Soweit der Tod einer Person nach dem 1. November 2014 beurkundet oder der Sterbefall gesichert nacherfasst wurde, und diese Person durch Namen und ein zusätzliches Merkmal, wie etwa das Geburtsdatum, eindeutig bestimmt werden kann, ist über das Datum und den Ort des Todes Auskunft zu erteilen:
 - 1. jeder Person durch die Personenstandsbehörde auf Verlangen gegen Nachweis der Identität;
-- 2. jeder Person nach Maßgabe der technischen Möglichkeiten im Datenfernverkehr unter Verwendung der Bürgerkarte (§§ 4 ff E-GovG);
+- 2. jeder Person nach Maßgabe der technischen Möglichkeiten im Datenfernverkehr unter Verwendung der Funktion E-ID (§§ 4 ff E-GovG);
 - 3. nach Maßgabe der technischen Möglichkeiten den gemäß § 16a Abs. 5 MeldeG zur Abfrage im ZMR Berechtigten;
 - 4. den nach Maßgabe der technischen Möglichkeiten sonstigen auf Antrag Abfrageberechtigten.
-(1a) Für Personenstandsfälle, die ab dem 1. November 2014 im ZPR eingetragen oder gesichert nacherfasst wurden, können Abfragen von berechtigten Personen (§ 52 PStG 2013) im Datenfernverkehr unter Verwendung der Funktion Bürgerkarte (§§ 4 ff E-GovG) durchgeführt und Registerauszüge im Sinne des § 58 Abs. 1 Z 1 PStG 2013 ausgestellt werden.
-(2) Personen nach Abs. 1 oder 1a Z 4 und Abs. 1a haben einen Antrag im Wege des gemäß § 16 benannten Zuständigen an den Bundesminister für Inneres zu richten. Dieser Antrag hat den Hinweis zu enthalten, dass die beantragende Stelle in die notwendigen technischen und organisatorischen Vorgaben des Bundesministers für Inneres für die Einräumung einer Abfrageberechtigung einwilligt. Darüber hinaus ist nachzuweisen, dass der Antragsteller zur Verarbeitung dieser personenbezogenen Daten berechtigt ist.
+(1a) Für Personenstandsfälle, die ab dem 1. November 2014 im ZPR eingetragen oder gesichert nacherfasst wurden, können Abfragen von berechtigten Personen (§ 52 PStG 2013) im Datenfernverkehr unter Verwendung der Funktion E-ID (§§ 4 ff E-GovG) durchgeführt und Registerauszüge im Sinne des § 58 Abs. 1 Z 1 PStG 2013 ausgestellt werden.
+(2) Personen nach Abs. 1 Z 4 und Abs. 1a haben einen Antrag im Wege des gemäß § 16 benannten Zuständigen an den Bundesminister für Inneres zu richten. Dieser Antrag hat den Hinweis zu enthalten, dass die beantragende Stelle in die notwendigen technischen und organisatorischen Vorgaben des Bundesministers für Inneres für die Einräumung einer Abfrageberechtigung einwilligt. Darüber hinaus ist nachzuweisen, dass der Antragsteller zur Verarbeitung dieser personenbezogenen Daten berechtigt ist.
 (3) Scheint bei einer Abfrage nach Abs. 1 oder 1a der gesuchte Mensch im ZPR nicht auf, so hat die Auskunft zu lauten: „Es liegen über den/die Gesuchte(n) keine (Sterbe-)Daten vor.“ Treffen die Angaben dessen, der die Abfrage durchgeführt hat, auf mehr als einen Datensatz im ZPR zu, hat die Auskunft der Personenstandsbehörde zu lauten: „Auf Grund der Angaben zur Identität ist der/die Gesuchte nicht eindeutig bestimmbar; es kann keine Auskunft erteilt werden.“
 (4) Bei einer Abfrage durch die in Abs. 1 Z 1 bis 4 und Abs. 1a genannten Abfrageberechtigten ist bis zum Abschluss der Nacherfassung zusätzlich zu den Namen das Geburtsdatum als Abfragekriterium zu verwenden. Bei Abfragen der in Abs. 1 Z 2 und 3 genannten Abfrageberechtigten kann eine Anfrage auch ohne Eingabe eines Geburtsdatums durchgeführt werden, wenn der Gesuchte zunächst durch eine Abfrage im ZMR eindeutig bestimmt werden kann.
 (5) Datensätze, bei denen die Nacherfassung noch nicht abgeschlossen ist, bleiben bei dieser Suche außer Betracht. Bis zum Abschluss der Nacherfassung hat die Auskunft folgenden Hinweis zu enthalten: „Diese Auskunft enthält nur vollständig nacherfasste Datensätze.“
@@ -358,7 +359,7 @@ language_status: "official"
 § 37. Die Personenstandsbücher sind gemäß § 61 Abs. 4 PStG 2013 bis 1. November 2014 weiterzuführen.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40213377","since":"2019-03-01","amended_by":"BGBl. II Nr. 59/2019"} -->
+<!-- {"label":"§ 38","id":"NOR40258487","since":"2023-12-23","amended_by":"BGBl. II Nr. 417/2023"} -->
 
 **Inkrafttreten**
 § 38. (1) Diese Verordnung tritt mit 1. November 2013 in Kraft. Für die Weiterführung der Personenstandsbücher nach § 37 gilt die Verordnung des Bundesministers für Inneres vom 14. November 1983 zur Durchführung des Personenstandsgesetzes (Personenstandsverordnung – PStV), BGBl. Nr. 629/1983, einschließlich der Anlagen. Dies gilt insbesondere auch für die damit im Zusammenhang stehenden Verständigungen und Übermittlungen, wie etwa an die Bundesanstalt Statistik Österreich.
@@ -366,6 +367,7 @@ language_status: "official"
 (3) § 2 Abs. 6, § 14, § 15 Abs. 2, § 16 samt Überschrift und Eintrag im Inhaltsverzeichnis, § 17 samt Überschrift und Eintrag im Inhaltsverzeichnis, § 18 Abs. 1, §§ 19 bis 21, § 22 Abs. 1 und 2, § 23 Abs. 3, § 24 Abs. 1 und 4, § 25 samt Überschrift und Eintrag im Inhaltsverzeichnis, § 26 samt Überschrift und Eintrag im Inhaltsverzeichnis, § 27, § 33 Abs. 1, 2 und 5 sowie § 34 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 104/2018 treten mit 25. Mai 2018 in Kraft.
 (4) § 6 Abs. 1 Z 4 in der Fassung der Verordnung BGBl. II Nr. 209/2018 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (5) § 3 Abs. 1, die Überschrift zum 8. Abschnitt samt Eintrag im Inhaltsverzeichnis, § 33 Abs. 1 bis 4, § 34 Abs. 1a und § 35 in der Fassung der Verordnung BGBl. II Nr. 59/2019 treten mit 1. März 2019 in Kraft.
+(6) § 2 Abs. 7, § 3 Abs. 1, § 6 Abs. 1 Z 5, § 10 Abs. 5, § 26, § 32 Abs. 2 sowie § 33 Abs. 1, 1a und 2 in der Fassung der Verordnung BGBl. II Nr. 417/2023 treten mit Ablauf des Tages der Kundmachung in Kraft. § 34 Abs. 1a tritt mit Ablauf des 31. Dezember 2023 außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40191907","since":"2017-04-01","amended_by":"BGBl. II Nr. 87/2017"} -->
