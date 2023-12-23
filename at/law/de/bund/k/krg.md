@@ -66,6 +66,14 @@ language_status: "official"
 - 2. Die Forschung im Bereich geschichtlicher Sachverhalte, soweit diese von Bedeutung für die Feststellung der Provenienzen und Empfehlungen des Beirates gemäß § 3 sein können.
 - 3. Die Sammlung, Bearbeitung und Evidenthaltung der Ergebnisse dieser Forschungstätigkeit.
 
+## § 4b
+<!-- {"label":"§ 4b","id":"NOR40257208","since":"2023-12-23","amended_by":"BGBl. I Nr. 158/2023"} -->
+
+**Datenverarbeitung**
+§ 4b. (1) Die gemäß § 2 Abs. 1 zuständige Bundesministerin bzw. der gemäß § 2 Abs. 1 zuständige Bundesminister, sowie die Bundesministerin bzw. der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport insbesondere im Rahmen der Aufgaben des Beirats (§ 3) und der Kommission für Provenienzforschung (§ 4a) sind jeweils ermächtigt, personenbezogene Daten einschließlich besonderer Kategorien personenbezogener Daten der von diesem Bundesgesetz oder im Zusammenhang mit der jeweiligen Rückgabe von Kunstgegenständen und sonstigem beweglichen Kulturgut betroffenen Personen zum Zweck der Erfüllung der ihnen durch dieses Bundesgesetz übertragenen Aufgaben sowie zum Zweck der Rückgabe von Kunstgegenständen und sonstigem beweglichen Kulturgut, erforderlichenfalls zu verarbeiten. Zum Zweck der Erfüllung der ihnen durch dieses Bundesgesetz übertragenen Aufgaben sind die Organe gemäß dem ersten Satz ermächtigt, von Behörden und sonstigen Einrichtungen, die Daten verarbeiten, die zur Erfüllung der ihnen nach diesem Bundesgesetz übertragenen Aufgaben erforderlich sind, Daten anzufordern. Die Behörden und sonstigen Einrichtungen dürfen diese Daten auch in Form von Unterlagen, die personenbezogene Daten einschließlich besonderer Kategorien personenbezogener Daten im für diese Zwecke erforderlichen Ausmaß enthalten, übermitteln bzw. Zugang zu diesen gestatten. Dabei sind etwaige weitere Übermittlungsvoraussetzungen sowie besondere gesetzliche Bestimmungen zu beachten.
+(2) Die Organe gemäß Abs. 1 sind ermächtigt, personenbezogene Daten einschließlich besonderer Kategorien personenbezogener Daten zum Zweck der Erfüllung der ihnen nach diesem Bundesgesetz übertragenen Aufgaben sowie zum Zweck der Rückgabe von Kunstgegenständen und sonstigem beweglichen Kulturgut erforderlichenfalls an Dritte sowie einander zu übermitteln. Die Organe gemäß Abs. 1 können den Nationalfonds der Republik Österreich für Opfer des Nationalsozialismus als Sachverständigen beiziehen und zu den Zwecken gemäß dem ersten Satz Einsicht in die beim Nationalfonds befindlichen Unterlagen nehmen. Zu den Zwecken gemäß dem ersten Satz ist der Nationalfonds ermächtigt, personenbezogene Daten einschließlich besonderer Kategorien personenbezogener Daten zu übermitteln bzw. Zugang zu ihnen zu gestatten. Besondere Kategorien personenbezogener Daten dürfen jeweils nur im unbedingt erforderlichen Ausmaß übermittelt werden.
+(3) Bei den nach diesem Paragraphen verarbeiteten Daten handelt es sich um Archivalien gemäß § 25 Denkmalschutzgesetz – DMSG, BGBl. Nr. 533/1923.
+
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40111549","since":"2009-11-24","amended_by":"BGBl. I Nr. 117/2009"} -->
 
@@ -73,11 +81,17 @@ language_status: "official"
 § 5. Die durch dieses Bundesgesetz unmittelbar veranlaßten Zuwendungen sind von allen Abgaben befreit.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40111550","since":"2009-11-24","amended_by":"BGBl. I Nr. 117/2009"} -->
+<!-- {"label":"§ 6","id":"NOR40257207","since":"2023-12-23","amended_by":"BGBl. I Nr. 158/2023"} -->
 
 **Vollziehungsklausel**
 § 6. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich der §§ 1 und 5 die Bundesministerin / der Bundesminister für Finanzen;
-- 2. hinsichtlich des § 2 die Bundesministerin / der Bundesminister für Unterricht, Kunst und Kultur, die Bundesministerin / der Bundesminister für Wirtschaft, Familie und Jugend und die Bundesministerin / der Bundesminister für Landesverteidigung und Sport bzw. das sonst zuständige Mitglied der Bundesregierung soweit sein Wirkungsbereich betroffen ist;
+- 2. hinsichtlich der §§ 2 und 4b die Bundesministerin / der Bundesminister für Unterricht, Kunst und Kultur, die Bundesministerin / der Bundesminister für Wirtschaft, Familie und Jugend und die Bundesministerin / der Bundesminister für Landesverteidigung und Sport bzw. das sonst zuständige Mitglied der Bundesregierung soweit sein Wirkungsbereich betroffen ist;
 - 3. hinsichtlich des § 3 die Bundesministerin / der Bundesminister für Unterricht, Kunst und Kultur, die Bundesministerin / der Bundesminister für Finanzen, die Bundesministerin / der Bundesminister für Wirtschaft, Familie und Jugend, die Bundesministerin / der Bundesminister für Justiz und die Bundesministerin / der Bundesminister für Landesverteidigung und Sport bzw. das sonst zuständige Mitglied der Bundesregierung soweit sein Wirkungsbereich betroffen ist;
 - 4. hinsichtlich der §§ 4 und 4a die Bundesministerin / der Bundesminister für Unterricht, Kunst und Kultur.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40257209","since":"2023-12-23","amended_by":"BGBl. I Nr. 158/2023"} -->
+
+**Inkrafttreten**
+§ 7. § 4b samt Überschrift, § 6 Z 2 und § 7 samt Überschrift in der Fassung des BGBl. I Nr. 158/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
