@@ -126,13 +126,13 @@ language_status: "official"
 (3) Der Kostenersatz gemäß Abs. 1 ist innerhalb der ersten drei Monate eines jeden Verrechnungsjahres zu entrichten; das erste Verrechnungsjahr beginnt mit Eröffnung der Abfrageberechtigung.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40202360","since":"2018-05-25","amended_by":"BGBl. II Nr. 104/2018"} -->
+<!-- {"label":"§ 15","id":"NOR40258488","since":"2023-12-23","amended_by":"BGBl. II Nr. 417/2023"} -->
 
 **Verwaltungsabgaben**
 § 15. (1) Für die Erteilung einer Auskunft aus dem ZMR im Wege des Datenfernverkehrs haben abfrageberechtigte Stellen – soweit es sich nicht um die Erfüllung der sich aus § 16a Abs. 9 MeldeG ergebenden Verpflichtungen handelt – eine Verwaltungsabgabe in der Höhe von 1,10 € an den Bundesminister für Inneres zu entrichten.
 (2) Für die Erteilung einer Auskunft aus dem ZMR im Wege des Datenfernverkehrs haben sonstige Abfrageberechtigte eine Verwaltungsabgabe in der Höhe von 3,30 € an den Bundesminister für Inneres zu entrichten. Sonstigen Abfrageberechtigten, die auch zur Vollziehung von Gesetzen berufen sind (Beliehene), kann über Antrag an Stelle der Vorschreibung der Verwaltungsabgabe in jedem Einzelfall eine Gesamtsumme für alle Abfragen innerhalb eines Quartals vorgeschrieben werden, wobei pro Abfrage ein Rechenwert von 1,10 € zu veranschlagen ist.
 (3) Für Meldeauskünfte gemäß § 18 Abs. 1 MeldeG und § 18 Abs. 1b MeldeG, die unter Inanspruchnahme des ZMR erteilt werden, sind Verwaltungsabgaben in der Höhe von 3,30 € zu entrichten. Für Meldebestätigungen gemäß § 19 MeldeG, die unter Inanspruchnahme des ZMR erteilt werden, sind Verwaltungsabgaben in der Höhe von 3 € zu entrichten. Für eine Meldeauskunft gemäß § 18 Abs. 1a MeldeG ist eine Verwaltungsabgabe in der Höhe von 3,30 € an den Bundesminister für Inneres zu entrichten.
-(3a) Für eine mit Amtssignatur elektronisch signierte Meldebestätigung gemäß § 17 Abs. 3 Z 2 E-GovG ist eine Verwaltungsabgabe in der Höhe von 3 € an den Bundesminister für Inneres zu entrichten.
+(3a) Für eine mit Amtssignatur elektronisch signierte Meldebestätigung gemäß § 19 Abs. 1a MeldeG ist eine Verwaltungsabgabe in der Höhe von 3 € an den Bundesminister für Inneres zu entrichten.
 (4) Die in § 16a Abs. 8 MeldeG vorgesehene Befreiung von der Entrichtung der Verwaltungsabgabe gemäß Abs. 1 für Organe der Sicherheitsbehörden und Gemeinden bleibt unberührt.
 (5) Handelt es sich bei abfrageberechtigten Stellen um Organe der Länder fällt die Verwaltungsabgabe gemäß Abs. 1 nicht an, wenn das jeweilige Land an den Bundesminister für Inneres einen Pauschalbetrag entrichtet. Der Betrag beträgt jährlich 0,04 € pro Einwohner des Landes. Die Einwohnerzahl bestimmt sich nach dem Ergebnis der letzten Volkszählung. Der Betrag ist jeweils im ersten Quartal für das laufende Kalenderjahr zu entrichten.
 (6) Handelt es sich bei sonstigen Abfrageberechtigten um gesetzlich anerkannte Kirchen oder Religionsgemeinschaften, fällt die Verwaltungsabgabe gemäß Abs. 2 nicht an, wenn die jeweilige Kirche oder Religionsgemeinschaft an den Bundesminister für Inneres einen Pauschalbetrag entrichtet. Dieser beträgt jährlich 0,04 € pro Mitglied der jeweiligen Kirche oder Religionsgemeinschaft. Die Anzahl ihrer Mitglieder ist dem Bundesminister für Inneres von der jeweiligen Kirche oder Religionsgemeinschaft anlässlich der Bekanntgabe der Nutzung dieser Option und nachfolgend jeweils bis zum 1. März glaubhaft zu machen. Der errechnete Betrag ist erstmalig drei Monate nach Aufnahme der Nutzung und danach jeweils im ersten Quartal für das laufende Kalenderjahr zu entrichten.
@@ -144,7 +144,7 @@ language_status: "official"
 § 16. Sind die Namen der vorgelegten Identitätsdokumente für die An- oder Ummeldung bei der Meldebehörde aufgrund ausländischer Rechtsvorschriften nicht in Vor- und Familiennamen trennbar, sind Namen sowohl als Vor- als auch als Familiennamen einzutragen. Legt der Meldepflichtige eine Urkunde einer ausländischen Vertretungsbehörde vor, die seine Namen in Vor- und Familiennamen aufschlüsselt, ist die Eintragung laut dieser Urkunde vorzunehmen. Namenszusätze sind als sonstige Namen zu erfassen.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40202361","since":"2018-05-25","amended_by":"BGBl. II Nr. 104/2018"} -->
+<!-- {"label":"§ 17","id":"NOR40258489","since":"2023-12-23","amended_by":"BGBl. II Nr. 417/2023"} -->
 
 **Änderungsdienst ZMR**
 § 17. (1) Ein Verlangen nach § 16c MeldeG hat die Anzahl der personenbezogenen Datensätze der jeweiligen Datenverarbeitung zu enthalten. Dem Verlangen ist der von der Stammzahlenregisterbehörde genehmigte Antrag auf Erstausstattung mit bPK anzuschließen.
@@ -158,25 +158,28 @@ language_status: "official"
   - b. 100.001 – 500.000 Datensätzen € 11.000 / Kalenderjahr
   - c. mehr als 500.000 Datensätzen € 21.000 / Kalenderjahr
 - 3. für die Übermittlung der ZMR-Daten gemäß § 16c letzter Satz MeldeG einen Cent pro Datensatz.
+(2a) Der gemäß § 16c Abs. 3 MeldeG festzulegende Zeitpunkt, ab dem der Änderungsdienst für sonstige Rechtsträger gemäß § 16c Abs. 2 MeldeG zur Verfügung steht, ist der 1. Jänner 2024.
 (3) Die Übermittlung von Information über Änderungen von Meldedaten erfolgt durch die tägliche Übermittlung einer Tabelle über die im ZMR erfolgten Änderungen. Diese enthält die verschlüsselten bereichsspezifischen Personenkennzeichen (bPK-ZP und bPK der teilnehmenden Datenverarbeitung) jener Datensätze des ZMR, die sich innerhalb des letzten Tages geändert haben.
 (4) Der Bundesminister für Inneres kann die technischen Spezifikationen zur Übermittlung und Nutzung des Änderungsdienstes in einer technischen Leistungsbeschreibung veröffentlichen. Die Abfrage der geänderten Datensätze hat unter Verwendung des verschlüsselten bPK-ZPs, sowie, um sicherzustellen, dass ein teilnehmendes Register betroffen ist, des Familiennamens innerhalb von 14 Tagen ab Übermittlung der Tabelle gemäß Abs. 3 in einem Anfrageverfahren entsprechend der technischen Leistungsbeschreibung zu erfolgen.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40250747","since":"2023-12-05","amended_by":"BGBl. II Nr. 26/2023"} -->
+<!-- {"label":"§ 18","id":"NOR40258490","since":"2023-12-23","amended_by":"BGBl. II Nr. 417/2023"} -->
 
 **Abmeldung unter Verwendung der Funktion Elektronischer Identitätsnachweis (E-ID)**
 § 18. (1) Die Abmeldung volljähriger Menschen von einer Unterkunft (§ 4 Abs. 2a MeldeG) kann unter Verwendung der Funktion E-ID (§ 4 Abs. 1 E-GovG) im Datenfernverkehr erfolgen.
-(2) Nach erfolgter Authentifizierung des abzumeldenden Menschen unter Verwendung der Funktion E-ID sind dessen aufrechte Wohnsitze im Zuge einer Abfrage im ZMR so anzuzeigen, dass ein Wohnsitz oder mehrere Wohnsitze ausgewählt werden können. Nach erfolgter Übermittlung der Auswahl im Wege des Datenfernverkehrs an den Bundesminister für Inneres des ZMR hat dieser die Abmeldungen im ZMR für die jeweilige Meldebehörde vorzunehmen und diese davon zu verständigen.
-(3) Der Bundesminister für Inneres hat dem Meldepflichtigen eine Bestätigung über die erfolgte(n) Abmeldung(en) entweder in Form einer Ausfertigung des Gesamtdatensatzes, oder auf Verlangen des Meldepflichtigen in Form einer Ausfertigung der zuletzt geänderten Meldedaten, jeweils mit seiner Amtssignatur versehen, im Wege des Datenfernverkehrs zu übermitteln.
-(4) Der gemäß § 4 Abs. 2a MeldeG festzulegende Zeitpunkt, ab dem eine Abmeldung unter Verwendung der Funktion Bürgerkarte nach § 4 Abs. 2a MeldeG vorgenommen werden kann, ist der 1. April 2016. Eine Abmeldung unter Verwendung der Funktion E-ID nach § 4 Abs. 2a MeldeG kann ab dem vom Bundesminister für Inneres gemäß § 24 Abs. 6 letzter Satz E-GovG kundzumachenden Zeitpunkt vorgenommen werden.
+(2) Nach erfolgter eindeutiger Identifikation des abzumeldenden Menschen unter Verwendung der Funktion E-ID sind dessen Namen, Geburtsdatum, Geburtsort, Geschlecht, Staatsangehörigkeit sowie dessen aufrechte Wohnsitze im Zuge einer Abfrage im ZMR so anzuzeigen, dass ein Wohnsitz oder mehrere Wohnsitze ausgewählt werden können. Die Richtigkeit der im Zuge der Abmeldung angezeigten oder ausgewählten Daten ist vom Meldepflichtigen zu bestätigen. Nach erfolgter Übermittlung der Auswahl im Wege des Datenfernverkehrs an den Bundesminister für Inneres hat dieser die Abmeldungen im ZMR für die jeweilige Meldebehörde vorzunehmen und diese davon zu verständigen.
+(3) Dem Meldepflichtigen ist aus dem ZMR eine Bestätigung über die erfolgte(n) Abmeldung(en) in Form einer Ausfertigung der zuletzt geänderten Meldedaten, versehen mit der Amtssignatur des Bundesministers für Inneres, im Wege des Datenfernverkehrs zu übermitteln.
+(4) Der gemäß § 4 Abs. 2a MeldeG festzulegende Zeitpunkt, ab dem eine Abmeldung unter Verwendung der Funktion Bürgerkarte nach § 4 Abs. 2a MeldeG vorgenommen werden kann, ist der 1. April 2016. Eine Abmeldung unter Verwendung der Funktion E-ID nach § 4 Abs. 2a MeldeG kann ab dem vom Bundesminister für Inneres gemäß § 24 Abs. 6 letzter Satz E-GovG kundzumachenden Zeitpunkt (Anm. 1) vorgenommen werden.
+(____________________
+Anm. 1: gemäß BGBl. II Nr. 340/2023: 5.12.2023)
 
 ## § 18a
-<!-- {"label":"§ 18a","id":"NOR40250748","since":"2023-12-05","amended_by":"BGBl. II Nr. 26/2023"} -->
+<!-- {"label":"§ 18a","id":"NOR40258491","since":"2023-12-23","amended_by":"BGBl. II Nr. 417/2023"} -->
 
-**Anmeldung unter Verwendung der Funktion E-ID**
-§ 18a. (1) Die Anmeldung eines Hauptwohnsitzes eines volljährigen Menschen in einer Unterkunft (§ 3 Abs. 1a MeldeG) kann unter Verwendung der Funktion E-ID (§§ 4 ff E-GovG) nach eindeutiger Identifikation des anzumeldenden Menschen erfolgen, sofern anlässlich der Anmeldung auch die Abmeldung seines Hauptwohnsitzes durchgeführt wird. Im Zuge einer Abfrage aus dem ZMR sind dem Meldepflichtigen seine Vor- und Familiennamen, sein Geburtsdatum, seinen Geburtsort, sein Geschlecht, seine Staatsangehörigkeit sowie seine aufrechten Wohnsitze anzuzeigen. Der Meldepflichtige hat die darüber hinausgehenden Daten gemäß § 3 Abs. 2 zweiter Satz MeldeG entsprechend zu ergänzen. Die Richtigkeit der im Zuge dieses Meldevorgangs angezeigten, ergänzten oder ausgewählten Daten ist vom Meldepflichtigen zu bestätigen. Nach erfolgter Übermittlung der Daten gemäß § 3 Abs. 2 zweiter Satz MeldeG im Wege des Datenfernverkehrs an den Bundesminister für Inneres hat dieser die Anmeldungen im ZMR für die jeweilige Meldebehörde vorzunehmen und diese davon zu verständigen.
-(2) Der Meldepflichtige kann im Zuge dieses Meldevorgangs auch seine minderjährigen Kinder unter Verwendung der Funktion E-ID anmelden, sofern er im Zentralen Personenstandsregister (ZPR) als Elternteil eingetragen ist und diese mit ihm gemeinsam Unterkunft nehmen (§ 3 Abs. 1b MeldeG). Im Zuge einer Abfrage aus dem ZMR und ZPR sind dem Meldepflichtigen für die Vornahme der Anmeldung Vor- und Familiennamen, Geburtsdatum, Geburtsort, Geschlecht und Staatsangehörigkeit der an seinem Hauptwohnsitz gemeldeten minderjährigen Kinder anzuzeigen. Abs. 1 dritter bis fünfter Satz gilt.
-(3) Dem Meldepflichtigen ist aus dem ZMR eine Bestätigung über die erfolgte(n) Anmeldung(en) in Form einer Ausfertigung der zuletzt geänderten Meldedaten, versehen mit der Amtssignatur des Bundesministers für Inneres, im Wege des Datenfernverkehrs zu übermitteln.
+**An- oder Ummeldung unter Verwendung der Funktion E-ID**
+§ 18a. (1) Die An- oder Ummeldung eines volljährigen Menschen in einer Unterkunft (§ 3 Abs. 1a MeldeG) kann unter Verwendung der Funktion E-ID (§§ 4 ff E-GovG) nach eindeutiger Identifikation des an- oder umzumeldenden Menschen erfolgen. Im Zuge einer Abfrage aus dem ZMR sind dem Meldepflichtigen seine Namen, sein Geburtsdatum, sein Geburtsort, sein Geschlecht, seine Staatsangehörigkeit sowie seine Wohnsitze anzuzeigen. Besteht kein aufrechter Wohnsitz im Bundesgebiet, ist der zuletzt abgemeldete Wohnsitz anzuzeigen. Der Meldepflichtige hat die darüber hinausgehenden Daten gemäß § 3 Abs. 2 zweiter Satz MeldeG entsprechend zu ergänzen. Die Richtigkeit der im Zuge dieses Meldevorgangs angezeigten, ergänzten oder ausgewählten Daten ist vom Meldepflichtigen zu bestätigen. Nach erfolgter Übermittlung der Daten gemäß § 3 Abs. 2 zweiter Satz MeldeG im Wege des Datenfernverkehrs an den Bundesminister für Inneres hat dieser die Meldungen im ZMR für die jeweilige Meldebehörde vorzunehmen und diese davon zu verständigen.
+(2) Im Falle der An- oder Ummeldung von Minderjährigen durch einen Elternteil gemäß § 3 Abs. 1b MeldeG sind im Zuge einer Abfrage aus dem ZMR und Zentralen Personenstandsregister (ZPR) dem Elternteil für die Vornahme der Meldung Namen, Geburtsdatum, Geburtsort, Geschlecht und Staatsangehörigkeit der an seinem Hauptwohnsitz gemeldeten minderjährigen Kinder anzuzeigen. Abs. 1 vierter bis letzter Satz gilt.
+(3) Dem Meldepflichtigen ist aus dem ZMR eine Bestätigung über die erfolgte(n) An- oder Ummeldung(en) in Form einer Ausfertigung der zuletzt geänderten Meldedaten, versehen mit der Amtssignatur des Bundesministers für Inneres, im Wege des Datenfernverkehrs zu übermitteln.
 (4) Der gemäß § 3 Abs. 1a MeldeG festzulegende Zeitpunkt, ab dem ein Meldevorgang gemäß Abs. 1 und 2 vorgenommen werden kann, ist der 1. März 2019.
 
 ## § 19
@@ -206,7 +209,7 @@ language_status: "official"
 § 19b. Soweit in dieser Verordnung auf Bundesgesetze verwiesen wird, ist die zum Zeitpunkt des Inkrafttretens der Verordnung geltende Fassung maßgeblich.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40250750","since":"2023-01-31","amended_by":"BGBl. II Nr. 26/2023"} -->
+<!-- {"label":"§ 20","id":"NOR40258492","since":"2023-12-23","amended_by":"BGBl. II Nr. 417/2023"} -->
 
 **In- und Außer-Kraft-Treten sowie Übergangsbestimmungen**
 § 20. (1) Diese Verordnung tritt mit 1. März 2002 in Kraft, gleichzeitig tritt die Meldedatensicherheitsmaßnahmen-Verordnung, BGBl. II Nr. 174/2001, außer Kraft.
@@ -218,6 +221,7 @@ language_status: "official"
 (7) § 1, § 2, § 3 samt Überschrift, §§ 4 bis 6a, § 7 Abs. 1 und 2, § 8 Abs. 3 und 4, § 9 Abs. 1 und 4, § 10 samt Überschrift, § 11 samt Überschrift, § 12 samt Überschrift, § 13, § 14 Abs. 1 und 2, § 15 Abs. 1 bis 3a, 5 und 6, § 17, § 18 Abs. 2 und 3 sowie § 19 Abs. 4 und 5 in der Fassung der Verordnung BGBl. II Nr. 104/2018 treten mit 25. Mai 2018 in Kraft; gleichzeitig tritt § 16 samt Überschrift außer Kraft.
 (8) Die §§ 6a, 18a, 19a und 19b in der Fassung der Verordnung BGBl. II Nr. 59/2019 treten mit 1. März 2019 in Kraft.
 (9) § 16 samt Überschrift, § 19 Abs. 6 sowie die Anlage A in der Fassung der Verordnung BGBl. II Nr. 26/2023 treten gleichzeitig mit dem Bundesgesetz, mit dem das Meldegesetz 1991 geändert wird, BGBl. I Nr. 173/2022, in Kraft. Die Überschrift zu § 18 und § 18a, § 18 Abs. 1, 2 und 4 sowie § 18a Abs. 1, 2 und 4 in der Fassung der Verordnung BGBl. II Nr. 26/2023 treten mit dem vom Bundesminister für Inneres gemäß § 24 Abs. 6 letzter Satz E-GovG kundzumachenden Zeitpunkt in Kraft. (Anm. 1)
+(10) § 15 Abs. 3a, § 17 Abs. 2a, § 18 Abs. 2 und 3, die Überschrift zu § 18a sowie § 18a Abs. 1 bis 3 in der Fassung der Verordnung BGBl. II Nr. 417/2023 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (_______________________
 Anm. 1: gemäß BGBl. II Nr. 340/2023 ist der Zeitpunkt der 5.12.2023)
 
