@@ -68,3 +68,9 @@ language_status: "official"
 **Schlussbestimmungen**
 § 6. (1) Der Fonds wird mit Ende jenes Kalenderjahres, das auf seine 20. Dotierung folgt, abgewickelt.
 (2) Die zu diesem Zeitpunkt allenfalls verbleibenden Finanzmittel werden dem Nationalfonds für Projekte, die der wissenschaftlichen Erforschung des Nationalsozialismus und des Schicksales seiner Opfer dienen, an das nationalsozialistische Unrecht erinnern oder das Andenken der Opfer wahren, zugeleitet.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40257250","since":"2023-12-23","amended_by":"BGBl. I Nr. 157/2023"} -->
+
+**Inkrafttreten**
+§ 7. § 2 Abs. 1 erster Satz, § 3 Abs. 2 erster Satz, § 4 Abs. 1 und § 6 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 157/2023 treten mit 1. Jänner 2024 in Kraft.
