@@ -65,8 +65,9 @@ festzulegen sind.
 (2) Der Bund ist überdies von der Entrichtung der im GGG geregelten Gebühren in Verfahren vor den ordentlichen Gerichten befreit, die Angelegenheiten des Vollzugs dieses Bundesgesetzes zum Gegenstand haben.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40254669","since":"2023-07-22"} -->
+<!-- {"label":"§ 6","id":"NOR40257477","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **Vollziehung und Inkrafttreten**
 § 6. (1) Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin bzw. der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport, hinsichtlich § 5 Abs. 1, ausgenommen hinsichtlich der Gerichtsgebühren, der Bundesminister für Finanzen und hinsichtlich der Gerichtsgebühren in § 5 die Bundesministerin für Justiz betraut.
 (2) Dieses Bundesgesetz tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2031 außer Kraft.
+(3) § 1 Abs. 2 in der Fassung des Budgetbegleitgesetzes 2024, BGBl. I Nr. 152/2023, tritt mit 1. Jänner 2024 in Kraft.
