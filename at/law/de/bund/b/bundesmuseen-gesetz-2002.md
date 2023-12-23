@@ -293,7 +293,7 @@ Die dreijährige Funktionsperiode des Publikumsforums beginnt, wenn zumindest 20
 - 10. im Übrigen der Bundeskanzler.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40248440","since":"2022-12-07","amended_by":"BGBl. I Nr. 185/2022"} -->
+<!-- {"label":"§ 22","id":"NOR40257480","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 § 22. (1) Dieses Bundesgesetz sowie die Anlage A treten mit 1. Jänner 2002 in Kraft. Das Bundesmuseen-Gesetz, BGBl. I Nr. 115/1998, in der Fassung des Bundesgesetzes BGBl. I Nr. 142/2000 tritt mit Ablauf des 31. Dezember 2001 außer Kraft.
 (2) Die §§ 5 Abs. 4 und 15 Abs. 1 sowie die Anlage A in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2004 treten mit 1. Jänner 2005 in Kraft.
@@ -311,7 +311,8 @@ Die dreijährige Funktionsperiode des Publikumsforums beginnt, wenn zumindest 20
 (13) § 5 Abs. 4 in der Fassung des Budgetbegleitgesetzes 2018/2019, BGBl. I Nr. 30/2018, tritt mit 1. Jänner 2018 in Kraft.
 (14) § 5 Abs. 4 in der Fassung des Budgetbegleitgesetzes 2021, BGBl. I Nr. 135/2020, tritt mit 1. Jänner 2021 in Kraft.
 (15) § 5 Abs. 4 in der Fassung des Budgetbegleitgesetzes 2022, BGBl. I Nr. 202/2021, tritt mit 1. Jänner 2022 in Kraft.
-(16) § 5 Abs. 4 in der Fassung des Art. 18 Z 1 des Budgetbegleitgesetzes 2023, BGBl. I Nr. 185/2022, tritt mit 1. Jänner 2023 in Kraft. § 5 Abs. 4 in der Fassung des Art. 18 Z 2 des genannten Bundesgesetzes tritt mit 1. Jänner 2025 in Kraft.
+(16) § 5 Abs. 4 in der Fassung des Art. 18 Z 1 des Budgetbegleitgesetzes 2023, BGBl. I Nr. 185/2022, tritt mit 1. Jänner 2023 in Kraft. § 5 Abs. 4 in der Fassung des Art. 18 Z 2 des genannten Bundesgesetzes tritt nicht in Kraft.
+(17) § 5 Abs. 4 in der Fassung des Budgetbegleitgesetzes 2024, BGBl. I Nr. 152/2023, tritt mit 1. Jänner 2024 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40188459","since":"2017-01-01","amended_by":"BGBl. I Nr. 109/2016"} -->
