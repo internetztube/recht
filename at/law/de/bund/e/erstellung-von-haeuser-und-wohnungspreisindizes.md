@@ -133,11 +133,11 @@ gemäß dieser Verordnung Daten für Zwecke gemäß Abs. 2 zu erheben.
 (2) In den von der Bundesanstalt veröffentlichten Indizes sind Revisionen zu kennzeichnen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40215508","since":"2019-07-02"} -->
+<!-- {"label":"§ 13","id":"NOR40258462","since":"2023-12-23","amended_by":"BGBl. II Nr. 415/2023"} -->
 
 **Aufwand- und Kostenersatz**
-§ 13. (1) Die Bundesministerin für Digitalisierung und Wirtschaftsstandort und der Bundesminister für Finanzen leisten der Bundesanstalt für die Erstellung des Preisindex für selbst genutztes Wohneigentum und den Immobilienpreisindex und für die damit zusammenhängenden Erhebungen einen Kostenersatz für das Jahr 2019 in der Höhe von jeweils 98 562 Euro. Der Betrag für das Jahr 2019 ist für die Folgejahre 2020 bis 2023 jährlich mit 2,6% zu valorisieren und gegebenenfalls auf volle Euro zu runden. Im Jahr 2021 ist der an die Bundesanstalt zu leistende jährliche Kostenersatz einer Evaluierung zu unterziehen und für die Jahre 2022 und 2023 gegebenenfalls anzupassen.
-(2) Im Jahr 2023 sind die Kosten für die Bundesanstalt für die Erstellung des Preisindex für selbst genutztes Wohneigentum und den Immobilienpreisindex und für die damit zusammenhängenden Erhebungen nach dieser Verordnung einer Evaluierung zu unterziehen und durch die Bundesministerin für Digitalisierung und Wirtschaftsstandort und den Bundesminister für Finanzen im Einvernehmen mit dem Bundeskanzler für die Erhebungsjahre ab 2024 neu festzulegen. Für die Evaluierung hat die Bundesanstalt die Unterlagen der internen Kostenrechnung gemäß § 32 Abs. 2 des Bundesstatistikgesetzes 2000 offen zu legen.
+§ 13. (1) Der Bundesminister für Arbeit und Wirtschaft und der Bundesminister für Finanzen leisten der Bundesanstalt für die Erstellung des Preisindex für selbst genutztes Wohneigentum und den Immobilienpreisindex und für die damit zusammenhängenden Erhebungen einen Kostenersatz für das Jahr 2019 in der Höhe von jeweils 98 562 Euro. Der Betrag für das Jahr 2019 ist für die Folgejahre 2020 bis 2023 jährlich mit 2,6% zu valorisieren und gegebenenfalls auf volle Euro zu runden. Im Jahr 2021 ist der an die Bundesanstalt zu leistende jährliche Kostenersatz einer Evaluierung zu unterziehen und für die Jahre 2022 und 2023 gegebenenfalls anzupassen.
+(2) Im Jahr 2023 sind die Kosten für die Bundesanstalt für die Erstellung des Preisindex für selbst genutztes Wohneigentum und den Immobilienpreisindex und für die damit zusammenhängenden Erhebungen nach dieser Verordnung einer Evaluierung zu unterziehen und durch den Bundesminister für Arbeit und Wirtschaft und den Bundesminister für Finanzen im Einvernehmen mit dem Bundeskanzler für die Erhebungsjahre ab 2024 neu festzulegen. Für die Evaluierung hat die Bundesanstalt die Unterlagen der internen Kostenrechnung gemäß § 32 Abs. 2 des Bundesstatistikgesetzes 2000 offen zu legen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40215509","since":"2019-07-02"} -->
@@ -162,9 +162,3 @@ gemäß dieser Verordnung Daten für Zwecke gemäß Abs. 2 zu erheben.
 - 10. Bundesgesetz über das Gebäude- und Wohnungsregister (GWR-Gesetz); BGBl. I Nr. 9/2004, in der Fassung BGBl. I Nr. 78/2018;
 - 11. Verordnung des Bundesministers für Wirtschaft und Arbeit, der Bundesministerin für Verkehr, Innovation und Technologie, der Bundesministerin für Justiz und des Bundeskanzlers über die Erstellung von Indizes der Preisentwicklung in der Wirtschaft, BGBl. II Nr. 147/2007, in der Fassung BGBl. II Nr. 222/2015;
 - 12. Verordnung des Bundesministers für Wirtschaft und Arbeit über die Erstellung von Verbraucherpreisindizes, BGBl. II Nr. 351/2003, in der Fassung BGBl. II Nr. 457/2015.
-
-## § 16
-<!-- {"label":"§ 16","id":"NOR40215510","since":"2019-07-02"} -->
-
-**Außerkrafttreten**
-§ 16. Die Verordnung tritt mit Ablauf des 31. Dezember 2023 außer Kraft.
