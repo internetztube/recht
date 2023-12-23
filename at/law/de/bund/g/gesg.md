@@ -357,10 +357,10 @@ Anm. 1: Art. 34 Z 2 des Budgetbegleitsgesetzes 2021, BGBl. I Nr. 135/2020 lautet
 (8) Zur Beratung der Agentur, des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz sowie der Bundesministerin für Landwirtschaft, Regionen und Tourismus in fachübergreifenden Angelegenheiten kann eine Konferenz der wissenschaftlichen Beiräte für Gesundheit und Ernährungssicherheit einberufen werden, in die jeder Beirat zwei Mitglieder entsendet.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40227933","since":"2021-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
+<!-- {"label":"§ 12","id":"NOR40257545","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **Bundesmittel**
-§ 12. (1) Der Bund hat der Agentur für Aufwendungen, die ihr im Zusammenhang mit der Erfüllung der in den §§ 6, 6b Abs. 2, 6c Abs. 1 und 8 Abs. 1, Abs. 2 Z 1 bis Z 12, Z 12a, Z 18, Z 19, Z 20, Z 22, sowie Z 24 bis Z 29 einschließlich der diesbezüglich gemäß § 8 Abs. 3, 6 und 7 wahrzunehmenden Aufgaben entstehen, für das Jahr 2006 eine Basiszuwendung in der Höhe von 55,2313 Millionen Euro und ab dem Jahr 2007 eine Basiszuwendung in der Höhe von 54,5046 Millionen Euro jährlich zu leisten.
+§ 12. (1) Der Bund hat der Agentur für Aufwendungen, die ihr im Zusammenhang mit der Erfüllung der in den §§ 6, 6b Abs. 2, 6c Abs. 1 und 8 Abs. 1, Abs. 2 Z 1 bis Z 12, Z 12a, Z 18, Z 19, Z 20, Z 22, sowie Z 24 bis Z 29 einschließlich der diesbezüglich gemäß § 8 Abs. 3, 6 und 7 wahrzunehmenden Aufgaben entstehen, für das Jahr 2006 eine Basiszuwendung in der Höhe von 55,2313 Millionen Euro und ab dem Jahr 2007 eine Basiszuwendung in der Höhe von 54,5046 Millionen Euro jährlich zu leisten. Die zu leistende Basiszuwendung beträgt für das Jahr 2024 70,5846 Millionen Euro und für das Jahr 2025 78,7046 Millionen Euro.
 (1a) Die in Abs. 1 genannte Basiszuwendung wird für das Jahr 2012 um 15,8 Millionen Euro und ab dem Jahre 2013 um jeweils 19,8 Millionen Euro erhöht.
 (2) Der Bund hat der Agentur jeweils ein Zwölftel der Basiszuwendung zum ersten Tag jeden Monats im Voraus zu überweisen.
 (3) Die in den Abs. 1, 2 und 8 genannten Beträge sind bis zum Ablauf des 31. Dezember 2006 jeweils zur Hälfte vom Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und vom Bundesministerium für Gesundheit und Frauen zu tragen. Ab 1. Jänner 2007 sind diese Beträge zu 40 vH Teilen vom Bundesministerium für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft und zu 60 vH Teilen vom Bundesministerium für Gesundheit und Frauen zu tragen. Die Erhöhung der Basiszuwendung gemäß Abs. 1a dient auch für Aufwände aus den Aufgaben nach den §§ 6a und 8 Abs. 2 Z 13 bis 16 und den diesbezüglichen Aufgaben aus § 8 Abs. 3, 6 und 7 und ist ausschließlich vom Bundesministerium für Gesundheit zu tragen, wobei das erste Zwölftel dieser Erhöhung im Jahr 2012 – abweichend von Abs. 2 – erst am 1. Februar 2012 zu überweisen ist.
@@ -595,7 +595,7 @@ bereits ab Inkrafttreten dieses Bundesgesetzes durchgeführt werden.
 (9) Mit der Vollziehung des § 19 Abs. 13a ist der jeweilige Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40240758","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
+<!-- {"label":"§ 21","id":"NOR40258140","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **Inkrafttreten von Novellenvorschriften**
 § 21. (1) § 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2013 tritt am 1. Jänner 2014 in Kraft.
@@ -605,6 +605,7 @@ bereits ab Inkrafttreten dieses Bundesgesetzes durchgeführt werden.
 (5) Sofern im Folgenden nichts anderes bestimmt ist, treten folgende Bestimmungen in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2020 mit dem Ablauf des Tages der Kundmachung im Bundesgesetzblatt BGBl. I Nr. 135/2020 in Kraft. § 1 Abs. 1, 4 und 5, § 6 Abs. 1 Z 7 und 8, § 6 Abs. 3, § 6e samt der Überschrift der Bezeichnung des Vierten Abschnittes im Zweiten Hauptstück, die Überschrift des Fünften Abschnittes im Zweiten Hauptstück, § 8 Abs. 2 Z 2, 17, 19, 23 und 30, § 8 Abs. 3 Z 4, 5 und 7, § 8 Abs. 3a, 4, § 8a Abs. 1 letzter Satz, § 9 Abs. 3 bis 3c, § 9 Abs. 7, 10 Abs. 1 letzter Satz, 2a, 4, § 11 Abs. 1, 3, 5, § 12 Abs. 1 und 4a, die Überschrift des Vierten Hauptstückes, § 19 Abs. 15, 27 bis 30, 33 und 34 treten in der Fassung des Bundesgesetzes, BGBl. I Nr. 135/2020 mit 1. Jänner 2021 in Kraft. Der Titel dieses Bundesgesetzes, die Überschrift des Titels des Zweiten Hauptstückes, § 6c samt Überschrift und Bezeichnung des Dritten Abschnittes, § 6d samt Überschrift, § 8 Abs. 2 Z 6b, 20, 24 bis 29, Abs. 2b, 7 und 9, § 9a samt Überschrift, §§ 17a bis 17d samt Überschriften, § 19 Abs. 31 und 32 in der Fassung des Bundesgesetzes, BGBl. I Nr. 135/2020 treten mit 1. Jänner 2022 in Kraft.
 (6) § 6a Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2021 tritt mit 26. Mai 2021 in Kraft.
 (7) § 17b, § 17d Abs. 3 und § 19 Abs. 13a in der Fassung des Bundesgesetzes BGBl. I Nr. 256/2021 treten mit 1. Jänner 2022 in Kraft.
+(8) § 12 Abs. 1 in der Fassung des Budgetbegleitgesetzes 2024, BGBl. I Nr. 152/2023, tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR40095653","since":"2007-12-29"} -->
