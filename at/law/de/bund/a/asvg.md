@@ -1329,7 +1329,7 @@ gemäß BGBl. II Nr. 417/2024 für 2025: 2 300,10 €
 gemäß BGBl. II Nr. 263/2025 für 2026: 2 468,01 €)
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40250357","since":"2023-01-01","amended_by":"BGBl. I Nr. 236/2022"} -->
+<!-- {"label":"§ 49","id":"NOR40259177","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **Entgelt.**
 § 49. (1) Unter Entgelt sind die Geld- und Sachbezüge zu verstehen, auf die der pflichtversicherte Dienstnehmer (Lehrling) aus dem Dienst(Lehr)verhältnis Anspruch hat oder die er darüber hinaus auf Grund des Dienst(Lehr)verhältnisses vom Dienstgeber oder von einem Dritten erhält.
@@ -1399,7 +1399,7 @@ Sofern § 1 Z 10 der Ausländerbeschäftigungsverordnung, BGBl. Nr. 609/1990, an
 - 1. die Betreuung ein Kind im Sinne des § 106 Abs. 1 EStG 1988 betrifft, für das dem Dienstnehmer/der Dienstnehmerin selbst der Kinderabsetzbetrag (§ 33 Abs. 3 EStG 1988) für mehr als sechs Monate im Kalenderjahr zusteht;
 - 2. das Kind zu Beginn des Kalenderjahres das zehnte Lebensjahr noch nicht vollendet hat;
 - 3. die Betreuung in einer öffentlichen institutionellen Kinderbetreuungseinrichtung oder in einer privaten institutionellen Kinderbetreuungseinrichtung erfolgt, die den landesgesetzlichen Vorschriften über Kinderbetreuungseinrichtungen entspricht, oder durch eine pädagogisch qualifizierte Person, ausgenommen haushaltszugehörige Angehörige;
-- 4. der Zuschuss direkt an die Betreuungsperson, direkt an die Kinderbetreuungseinrichtung oder in Form von Gutscheinen geleistet wird, die nur bei institutionellen Kinderbetreuungseinrichtungen eingelöst werden können;
+- 4. der Zuschuss direkt an die Betreuungsperson, direkt an die Kinderbetreuungseinrichtung oder in Form von Gutscheinen geleistet wird, die nur bei institutionellen Kinderbetreuungseinrichtungen eingelöst werden können oder die nachgewiesenen Kosten für die Kinderbetreuung vom Dienstgeber/von der Dienstgeberin ganz oder teilweise ersetzt werden;
 - 5. der Dienstnehmer/die Dienstnehmerin dem Dienstgeber unter Anführung der Versicherungsnummer (§ 30c Abs. 1 Z 1) oder der Kennnummer der Europäischen Krankenversicherungskarte (§ 31a Abs. 7) des Kindes erklärt, dass die Voraussetzungen für einen Zuschuss vorliegen und er/sie selbst von keinem anderen Dienstgeber einen Zuschuss für dieses Kind erhält. Der Dienstgeber hat die Erklärung des Dienstnehmers/der Dienstnehmerin zum Lohnkonto (§ 76 EStG 1988) zu nehmen. Änderungen der Verhältnisse muss der Dienstnehmer/die Dienstnehmerin dem Dienstgeber innerhalb eines Monats melden. Ab dem Zeitpunkt dieser Meldung hat der Dienstgeber die geänderten Verhältnisse zu berücksichtigen.
 
 ## § 50
@@ -12282,6 +12282,19 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 (4) Bei Hinterbliebenenpensionen, für die sich am 31. Dezember 2023 durch die Anwendung des § 264 Abs. 2 oder 6a kein Auszahlungsbetrag ergibt, ist abweichend von den Abs. 1 und 2 die mit dem Hundertsatz von 60 bemessene Pension mit dem Anpassungsfaktor für das Kalenderjahr 2024 zu vervielfachen.
 (5) Rechtsträger, die Leistungen nach Abs. 2 dritter und letzter Satz auszahlen, haben die Höhe dieser Leistungen dem zuständigen Pensionsversicherungsträger bis zum 31. Dezember 2023 im Wege der zu diesem Zweck beim Dachverband eingerichteten Meldeschiene mitzuteilen. Auf dieselbe Weise hat der Pensionsversicherungsträger sodann diesen Rechtsträgern das Gesamtpensionseinkommen nach Abs. 2 mitzuteilen.
 (6) (Verfassungsbestimmung) Die Anpassung für das Kalenderjahr 2024 von Leistungen, die vom Sonderpensionenbegrenzungsgesetz, BGBl. I Nr. 46/2014, erfasst sind, darf die Erhöhung nach Abs. 1 unter Heranziehung des Gesamtpensionseinkommens (Abs. 2) und unter Berücksichtigung des Abs. 3 nicht überschreiten. Umfasst sind jedenfalls jene auf landesgesetzlichen Regelungen basierenden Leistungen, für die nach § 10 Abs. 6 BezBegrBVG, BGBl. I Nr. 64/1997, eine Befugnis zur Festlegung eines Sicherungsbeitrages besteht.
+
+## § 791
+<!-- {"label":"§ 791","id":"NOR40257528","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
+
+**Schlussbestimmungen zu Art. 28 des Bundesgesetzes BGBl. I Nr. 152/2023**
+§ 791. (1) Die §§ 135 Abs. 1 Z 2 sowie 349 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2023 treten mit 1. Jänner 2024 in Kraft.
+(2) Die Auswirkungen der Gleichstellung der klinisch-psychologischen Behandlung mit der ärztlichen Hilfe nach § 135 Abs. 1 Z 2 ASVG, § 91 Abs. 1 Z 2 GSVG, § 85 Abs. 1 Z 2 BSVG und § 63 Abs. 1 Z 2 BKUVG auf die Versorgung der Versicherten und ihrer anspruchsberechtigten Angehörigen sind laufend durch die Gesundheit Österreich GmbH zu evaluieren. Diese hat dem Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz bis 30. September 2025 einen Evaluierungsbericht vorzulegen.
+
+## § 792
+<!-- {"label":"§ 792","id":"NOR40257529","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
+
+**Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 152/2023**
+§ 792. § 49 Abs. 3 Z 11 lit. d, Z 16, Z 16a und Abs. 9 Z 2 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2023 tritt mit 1. Jänner 2024 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->

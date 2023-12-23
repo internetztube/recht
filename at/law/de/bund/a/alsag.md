@@ -359,7 +359,7 @@ Anm. 1: Die Novellierungsanweisung in Art. V Z 2, BGBl. Nr. 325/1990 lautet: „
 § 26. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## Art. 7
-<!-- {"label":"Art. 7","id":"NOR40217612","since":"2019-10-30","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"Art. 7","id":"NOR40257531","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **Artikel VII**
 **Inkrafttreten**
@@ -394,6 +394,7 @@ Anm. 1: Die Novellierungsanweisung in Art. V Z 2, BGBl. Nr. 325/1990 lautet: „
 (23) § 3 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2013 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (24) § 2 Abs. 18, § 3 Abs. 1 Z 2, Abs. 1a Z 4, 5a, 5b, 6, 6a, 8, 10 und 11 lit. a, Abs. 3a, 3c und 5, § 4, § 6 Abs. 1 Z 1 lit. a, b und c und Abs. 4 sowie § 9a Abs. 2 in der Fassung des Verwaltungsreformgesetzes BMLFUW, BGBl. I Nr. 58/2017, treten mit 1. Juli 2017 in Kraft. Zugleich treten § 2 Abs. 16 und 17 sowie § 3 Abs. 1a Z 5 und der Schlussteil, in der zu diesem Zeitpunkt geltenden Fassung, außer Kraft.
 (25) § 9 Abs. 1, 1a und 2 sowie § 9a Abs. 1 und 2, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019, treten mit 1. Juli 2020 in Kraft.
+(26) § 6 Abs. 1, 4, 4a und 4b in der Fassung des Budgetbegleitgesetzes 2024, BGBl. I Nr. 152/2023, tritt mit 1. Jänner 2024 in Kraft.
 
 ## Art. 19
 <!-- {"label":"Art. 19","id":"NOR12161712","since":"1993-12-01"} -->
