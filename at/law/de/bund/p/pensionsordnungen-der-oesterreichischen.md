@@ -111,6 +111,15 @@ Wurden die Voraussetzungen für eine Pensionierung bereits in einem früheren Ka
 (12) Nach dem Ableben eines Anspruchsberechtigten auf eine Pension oder Zuschusspension gebührt kein Sterbequartal.
 (13) Die Absätze 4, 9 und 12 gelten nicht für Funktionäre und Bedienstete der Oesterreichischen Nationalbank, welche noch im Aktivstand und vor dem 30. April 2014 den vom Generalrat der Oesterreichischen Nationalbank am 13. März 2014 beschlossenen Änderungen der Dienstbestimmungen im vollen Umfang einzelvertraglich zugestimmt haben, solange diese Zustimmungserklärung rechtswirksam bleibt.
 
+## § 1a
+<!-- {"label":"§ 1a","id":"NOR40257548","since":"2023-12-23","amended_by":"BGBl. I Nr. 155/2023"} -->
+
+§ 1a. (Anm.: Abs. 1 tritt mit 1.1.2024 in Kraft)
+(Anm.: Abs. 2 tritt mit 1.7.2027 in Kraft)
+(Anm.: Abs. 3 bis 8 treten mit 1.1.2024 in Kraft)
+(Anm.: Abs. 9 tritt mit 1.1.2028 in Kraft)
+(10) Die Bestimmungen der § 1a Abs. 1 und Abs. 3 bis 8 dieses Bundesgesetzes treten mit 1. Jänner 2024 in Kraft. § 1a Abs. 2 tritt mit 1. Juli 2027 und Abs. 9 mit 1. Jänner 2028 in Kraft.
+
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40163066","since":"2015-01-01","amended_by":"BGBl. I Nr. 46/2014"} -->
 
