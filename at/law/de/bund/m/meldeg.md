@@ -376,7 +376,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 360 Euro, im W
 (6) Die Durchführung der Verwaltungsstrafverfahren obliegt den Bezirksverwaltungsbehörden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40254275","since":"2023-07-20","amended_by":"BGBl. I Nr. 89/2023"} -->
+<!-- {"label":"§ 23","id":"NOR40257126","since":"2023-12-23","amended_by":"BGBl. I Nr. 160/2023"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 23. (1) Meldungen nach den Bestimmungen des Meldegesetzes 1972, BGBl. Nr. 30/1973, gelten als Meldungen im Sinne dieses Bundesgesetzes. Gästeblätter, die der Anlage B in der Stammfassung dieses Bundesgesetzes entsprechen, dürfen bis 31. Dezember 1996 weiterverwendet werden. Wohnungen, die bisher als ordentlicher Wohnsitz gemeldet waren, sind nunmehr als Hauptwohnsitz gemeldet, es sei denn, der Betroffene hätte mehrere ordentliche Wohnsitze gemeldet. Wird in solchen Fällen der Betroffene an einem ordentlichen Wohnsitz in der Wählerevidenz geführt, so gilt dieser als sein Hauptwohnsitz, sonst ist dies der zuletzt begründete ordentliche Wohnsitz.
@@ -404,7 +404,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 360 Euro, im W
 (22) § 2 Abs. 3 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt mit 1. Juli 2020 in Kraft.
 (23) § 2 Abs. 2 Z 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 54/2021 tritt mit 1. Mai 2021 in Kraft.
 (24) Der Eintrag im Inhaltsverzeichnis zu § 4a, die Bezeichnung und Überschrift des 1. Abschnitts, § 1 Abs. 5a, § 3 Abs. 2, § 5 Abs. 1 und 3, § 16 Abs. 1, § 16c Abs. 1 und 2, § 20 Abs. 7, § 21b samt Eintrag im Inhaltsverzeichnis sowie die Anlagen A, C und D in der Fassung des Bundesgesetzes BGBl. I Nr. 173/2022 treten zwölf Monate nach der Kundmachung in Kraft. § 3 Abs. 1a und 3, § 4 Abs. 2a sowie § 18 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 173/2022 treten mit dem vom Bundesminister für Inneres gemäß § 24 Abs. 6 letzter Satz EGovG kundzumachenden Zeitpunkt in Kraft. (Anm. 1)
-(Anm.: Abs. 25 wurde nicht vergeben)
+(25) Der Eintrag im Inhaltsverzeichnis zu § 4a und § 21b, § 3 Abs. 1a bis 3, § 4 Abs. 2a, die Überschrift zu § 4a, § 4a Abs. 1, § 11 Abs. 1a, 2 und 4, § 15 Abs. 1, 2 bis 4 und 7, § 16 Abs. 3, § 19 Abs. 1a, § 20 Abs. 3 letzter Satz, § 22 Abs. 1 Z 4 sowie § 22 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 160/2023 treten mit 12. Dezember 2023 in Kraft. § 3 Abs. 2 letzter Satz sowie § 19 Abs. 1a sind bis zum vom Bundesminister für Inneres gemäß § 24 Abs. 6 letzter Satz EGovG kundgemachten Zeitpunkt mit der Maßgabe anzuwenden, dass es sich anstatt der Funktion EID um die Funktion Bürgerkarte handelt. (Anm. 1)
 (26) § 16a Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 89/2023 tritt mit 1. Jänner 2024 in Kraft.
 (_________________
 Anm. 1: gemäß BGBl. II Nr. 340/2023: 5.12.2023)
