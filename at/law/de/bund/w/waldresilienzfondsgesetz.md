@@ -86,3 +86,9 @@ language_status: "official"
 
 **Vollziehung**
 § 7. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Landwirtschaft, Regionen und Tourismus betraut, hinsichtlich der §§ 4 und 5 im Einvernehmen mit der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40257501","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
+
+**Inkrafttreten**
+§ 9. § 2 Abs. 2, § 4 Abs. 6, § 6 Abs. 1, § 7 samt Überschrift und § 8 in der Fassung des Budgetbegleitgesetzes 2024, BGBl. I Nr. 152/2023, treten mit 1. Jänner 2024 in Kraft.
