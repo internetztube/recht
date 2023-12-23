@@ -694,12 +694,12 @@ ZPO;
 § 64. Für Sozialrechtssachen gelten neben dem I. Abschnitt die Besonderheiten dieses Abschnitts.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR40243579","since":"2022-05-01","amended_by":"BGBl. I Nr. 61/2022"} -->
+<!-- {"label":"§ 65","id":"NOR40257215","since":"2023-12-23","amended_by":"BGBl. I Nr. 161/2023"} -->
 
 **Gegenstand der Sozialrechtssachen**
 § 65. (1) Sozialrechtssachen sind Rechtsstreitigkeiten über
-- 1. den Bestand, den Umfang oder das Ruhen eines Anspruchs auf Versicherungs- oder Pflegegeldleistungen, soweit hiebei nicht die Versicherungszugehörigkeit, die Versicherungszuständigkeit, die Leistungszugehörigkeit oder die Leistungszuständigkeit in Frage stehen (§ 354 Z 1 ASVG, § 194 GSVG, § 182 BSVG, § 65 NVG 1972, § 129 B-KUVG, § 84 StVG beziehungsweise §§ 4 Abs. 2, 43 und 44 BPGG);
-- 2. die Pflicht zum Rückersatz einer zu Unrecht empfangenen Versicherungsleistung oder eines zu Unrecht empfangenen Pflegegeldes (§ 354 Z 2 ASVG, § 194 GSVG, § 182 BSVG, § 65 NVG 1972, § 129 B-KUVG, § 84 StVG beziehungsweise § 11 Abs. 3 zweiter Halbsatz und Abs. 4 BPGG sowie Z 6 bis 8 und §§ 89 und 91);
+- 1. den Bestand, den Umfang oder das Ruhen eines Anspruchs auf Versicherungs- oder Pflegegeldleistungen oder den Bestand oder den Umfang eines Anspruchs auf Angehörigenbonus, soweit hiebei nicht die Versicherungszugehörigkeit, die Versicherungszuständigkeit, die Leistungszugehörigkeit oder die Leistungszuständigkeit in Frage stehen (§ 354 Z 1 ASVG, § 194 GSVG, § 182 BSVG, § 65 NVG 1972, § 129 B-KUVG, § 84 StVG beziehungsweise §§ 4 Abs. 2, 43 und 44 BPGG beziehungsweise §§ 21g und 21h BPGG);
+- 2. die Pflicht zum Rückersatz einer zu Unrecht empfangenen Versicherungsleistung oder eines zu Unrecht empfangenen Pflegegeldes oder eines zu Unrecht empfangenen Angehörigenbonus (§ 354 Z 2 ASVG, § 194 GSVG, § 182 BSVG, § 65 NVG 1972, § 129 B-KUVG, § 84 StVG beziehungsweise § 11 Abs. 3 zweiter Halbsatz und Abs. 4 BPGG sowie Z 6 bis 8 und §§ 89 und 91);
 - 3. Ersatzansprüche der Träger der Sozialhilfe (§ 354 Z 3 ASVG, § 194 GSVG, § 182 BSVG, § 65 NVG 1972, § 129 B-KUVG, §§ 13 und 14 BPGG);
 - 4. den Bestand von Versicherungszeiten der Pensionsversicherung (§§ 247, 247a ASVG, §§ 117a, 117b GSVG, §§ 108a, 108b BSVG, §§ 46a, 46b NVG 1972), soweit diese Rechtsstreitigkeiten nicht Teil einer Rechtsstreitigkeit nach Z 1 sind (§ 354 Z 4 ASVG, § 194 GSVG, § 182 BSVG, § 65 NVG 1972, § 129 B-KUVG), sowie über Bestand und Umfang einer Kontoerstgutschrift sowie einer Ergänzungsgutschrift (§ 15 APG);
 - 5. die Kostenersatzpflicht eines Versicherungsträgers beziehungsweise eines Versicherten in einem Verfahren in Leistungssachen (§ 359 Abs. 2, 4 und 5 ASVG, § 194 GSVG, § 182 BSVG, § 65 NVG 1972, § 129 B-KUVG, § 84 StVG, § 30 BPGG, Z 6 bis 8);
@@ -793,13 +793,13 @@ ZPO;
 (4) Als Dolmetscher ist eine vom Bundesministerium für Justiz oder in dessen Auftrag von der Justizbetreuungsagentur zur Verfügung gestellte geeignete Person zu bestellen. Steht eine geeignete Person nicht oder nicht für die angefragte Zeit zur Verfügung, so kann das Gericht auch eine andere geeignete Person als Dolmetscher bestellen. Dabei ist vorrangig eine in die Gerichtssachverständigen- und Gerichtsdolmetscherliste (§ 2 Abs. 1 SDG) eingetragene Person zu bestellen.
 
 ## § 76
-<!-- {"label":"§ 76","id":"NOR12014380","since":"1993-07-01","amended_by":"BGBl. Nr. 110/1993"} -->
+<!-- {"label":"§ 76","id":"NOR40257216","since":"2023-12-23","amended_by":"BGBl. I Nr. 161/2023"} -->
 
 **Prozeßnachfolge**
 § 76. (1) In einer Rechtsstreitigkeit nach § 65 Abs. 1 Z 1, 4, 6 oder 8 oder über die Kostenersatzpflicht des Versicherungsträgers nach § 65 Abs. 1 Z 5 wird das Verfahren durch den Tod des Klägers in jeder Lage unterbrochen.
 (2) Zur Aufnahme eines nach Abs. 1 unterbrochenen Verfahrens sind nacheinander der Ehegatte, die leiblichen Kinder, die Wahlkinder, die Stiefkinder, die Eltern und die Geschwister berechtigt, alle diese Personen jedoch nur, wenn sie mit dem Kläger zur Zeit seines Todes in häuslicher Gemeinschaft gelebt haben; steht der Anspruch mehreren Kindern oder Geschwistern des Klägers zu, so sind sie nur bezüglich ihres Teiles zur Aufnahme des unterbrochenen Verfahrens berechtigt. Letztlich sind hiezu die Verlassenschaft nach dem Versicherten beziehungsweise dessen Erben berechtigt.
 (3) Handelt es sich um Ansprüche nach dem BSVG, so gelten die Abs. 1 und 2 mit der Maßgabe, daß nach den Stiefkindern und vor den Eltern des verstorbenen Klägers dessen Schwiegerkinder zur Aufnahme des unterbrochenen Verfahrens berechtigt sind, wenn sie mit ihm zur Zeit seines Todes in häuslicher Gemeinschaft gelebt haben.
-(4) Handelt es sich um Ansprüche nach dem BPGG, so sind die Abs. 1 und 2 mit der Maßgabe des § 19 Abs. 3 BPGG sinngemäß anzuwenden.
+(4) Handelt es sich um Ansprüche nach dem BPGG mit Ausnahme von Ansprüchen auf Angehörigenbonus nach §§ 21g und 21h BPGG, so sind die Abs. 1 und 2 mit der Maßgabe des § 19 Abs. 3 BPGG sinngemäß anzuwenden.
 
 ## § 77
 <!-- {"label":"§ 77","id":"NOR40021318","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
@@ -971,7 +971,7 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ erse
 § 97. (Anm.: Änderung des IESG)
 
 ## § 98
-<!-- {"label":"§ 98","id":"NOR40253143","since":"2023-06-22","amended_by":"BGBl. I Nr. 60/2023"} -->
+<!-- {"label":"§ 98","id":"NOR40257217","since":"2023-12-23","amended_by":"BGBl. I Nr. 161/2023"} -->
 
 **FÜNFTES HAUPTSTÜCK**
 **Schluß- und Übergangsbestimmungen**
@@ -1011,6 +1011,7 @@ in Kraft. Der IV. Abschnitt des Zweiten Hauptstücks tritt mit Ablauf des 30. Se
 (30) § 50 Abs. 1 Z 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 44/2016 tritt mit 1. Jänner 2017 in Kraft.
 (31) Die §§ 65 Abs. 1 Z 8, 83 und 89 Abs. 4 und 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2022 treten mit 1. Mai 2022 in Kraft. § 89 Abs. 4 und 5 sind auf Verfahren anzuwenden, in denen die Klage nach dem 30. April 2022 eingebracht wird. § 13 Abs. 3 tritt mit 30. April 2022 außer Kraft.
 (32) § 5e in der Fassung des Bundesgesetzes BGBl. I Nr. 60/2023 tritt mit 1. August 2023 in Kraft und ist auf Verfahren anzuwenden, in denen die Klage nach dem 31. Juli 2023 eingebracht wird.
+(33) § 65 Abs. 1 Z 1 und 2 sowie § 76 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2023 treten mit dem der Kundmachung folgenden Tag in Kraft. Sie sind auf Verfahren anzuwenden, in denen der Bescheid, gegen den sich die Klage richtet, nach dem Tag der Kundmachung erlassen wurde, oder eine Klage nach § 67 Abs. 1 Z 2 nach dem Tag der Kundmachung eingebracht wird.
 
 ## § 99
 <!-- {"label":"§ 99","id":"NOR12011354","since":"1987-01-01"} -->
