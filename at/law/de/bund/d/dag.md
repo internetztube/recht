@@ -49,7 +49,7 @@ language_status: "official"
 § 5. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für soziale Sicherheit, Generationen und Konsumentenschutz im Einvernehmen mit der Bundesministerin für Gesundheit und Frauen betraut.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40210522","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 6","id":"NOR40257475","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **In-Kraft-Treten**
 § 6. (1) Dieses Bundesgesetz tritt mit 1. Juni 2003 in Kraft.
@@ -58,3 +58,4 @@ language_status: "official"
 (4) Die §§ 1 Abs. 4, 3 Abs. 2 sowie § 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2005 treten mit 1. Jänner 2006 in Kraft.
 (5) § 3 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2009 tritt mit rückwirkend mit 1. Juli 2009 in Kraft.
 (6) § 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 tritt mit 1. Jänner 2020 in Kraft.
+(7) § 1 Abs. 1 und 4, § 3 Abs. 1 und 2 sowie § 5 in der Fassung des Budgetbegleitgesetzes 2024, BGBl. I Nr. 152/2023, treten mit 1. Jänner 2024 in Kraft.
