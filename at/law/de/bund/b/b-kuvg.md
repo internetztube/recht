@@ -3275,6 +3275,12 @@ jeweils ein pauschales Honorar in Höhe von 25 Euro zu bezahlen. Zuzahlungen der
   - – aus dem Jahr 2024 bis längstens 31. März 2025
 bei sonstigem Anspruchsverlust vorzulegen. In begründeten Fällen, insbesondere wenn die erforderlichen Unterlagen und Nachweise aus sachlichen Gründen nicht rechtzeitig beigebracht werden können, kann diese Frist auf Antrag durch den/die Bundesminister/in für Soziales, Gesundheit, Pflege und Konsumentenschutz unter Angabe einer neuen Frist verlängert werden.
 
+## § 285
+<!-- {"label":"§ 285","id":"NOR40257495","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
+
+**Schlussbestimmung zu Art. 31 des Bundesgesetzes BGBl. I Nr. 152/2023**
+§ 285. § 63 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2023 tritt mit 1. Jänner 2024 in Kraft.
+
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161195","since":"1990-07-01"} -->
 
