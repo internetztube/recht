@@ -287,7 +287,7 @@ Bei einem bereits erfolgten Verbrauch des Freistellungsanspruchs über das aliqu
 § 28a. Auf Zulassungswerber, die bis spätestens 30. Juni 2011 einen Antrag auf Zulassung zur Gerichtspraxis gestellt und zum Zeitpunkt der Antragstellung sämtliche Zulassungsvoraussetzungen nach § 1 Abs. 1 und § 2 erfüllt haben, ist (auch im Fall späterer Unterbrechungen) die bis zum Ablauf des 30. Juni 2011 geltende Rechtslage weiter anzuwenden.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40251076","since":"2023-02-25","amended_by":"BGBl. I Nr. 6/2023"} -->
+<!-- {"label":"§ 29","id":"NOR40257424","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **Aufhebung von Rechtsvorschriften, Inkrafttreten und Vollziehung**
 § 29. (1) Dieses Bundesgesetz tritt mit 1. Jänner 1988 in Kraft.
@@ -315,7 +315,10 @@ Bei einem bereits erfolgten Verbrauch des Freistellungsanspruchs über das aliqu
 (2o) In der Fassung der 2. Dienstrechts-Novelle 2022, BGBl. I Nr. 205/2022, treten in Kraft:
 - 1. § 2 Abs. 2, § 6 Abs. 3, § 12 Abs. 3a und § 17 Abs. 1 mit 1. Jänner 2023,
 - 2. die Überschrift zu § 1, § 27, §§ 27a bis 27d samt Überschriften und die Abschnittsüberschriften mit dem der Kundmachung folgenden Tag. Die Bestimmungen sind auf zum Zeitpunkt des Inkrafttretens bereits zugelassene Rechtshörerinnen und Rechtshörer nicht anzuwenden.
-(2o) § 9 Abs. 3 und § 11 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(2p) § 9 Abs. 3 und § 11 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(2q) In der Fassung des Budgetbegleitgesetzes 2024, BGBl. I Nr. 152/2023, treten in Kraft:
+- 1. § 17 Abs. 1 mit 1. Jänner 2024,
+- 2. die Absatzbezeichnung des § 29 Abs. 2p mit dem der Kundmachung folgenden Tag.
 (3) Folgende Rechtsvorschriften werden aufgehoben:
 - 1. §§ 16 und 17 des Gerichtsorganisationsgesetzes, RGBl. Nr. 217/1896,
 - 2. das Gesetz RGBl. Nr. 1/1911 über die Gerichtspraxis der nicht im richterlichen Vorbereitungsdienste stehenden Rechtspraktikanten und
