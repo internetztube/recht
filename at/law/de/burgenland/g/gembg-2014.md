@@ -2941,7 +2941,7 @@ Soweit in Landesgesetzen auf Bestimmungen des Gemeindebedienstetengesetzes 1971 
 Die in diesem Gesetz geregelten Aufgaben der Gemeinden sind solche des eigenen Wirkungsbereiches.
 
 ## § 162
-<!-- {"label":"§ 162","id":"LBG40025898","since":"2023-11-01","amended_by":"LGBl. Nr. 73/2023"} -->
+<!-- {"label":"§ 162","id":"LBG40026095","since":"2023-12-28","amended_by":"LGBl. Nr. 102/2023"} -->
 
 **§ 162**
 **Inkrafttreten, Außerkrafttreten**
@@ -3015,6 +3015,7 @@ zum Gegenstand haben.
 (24) §§ 57, 58 Abs. 1, §§ 133g, 133i Abs. 1, § 133j Abs. 1, § 150c Abs. 1, §§ 151 und 151c Abs. 1a in der Fassung des Gesetzes LGBl. Nr. 17/2023 treten mit 1. Jänner 2023 in Kraft.
 (25) Das Inhaltsverzeichnis, § 11 Abs. 4, §§ 12 und 15 Abs. 6, § 29a Abs. 3a, § 44 Abs. 2, 3 und 6, § 47 Abs. 1, § 76 Abs. 4, § 113 Abs. 1 und 9, § 113a, 8a. Abschnitt samt Überschrift, § 126 Abs. 2a, § 127 Abs. 2a und 7 bis 9, § 133n Abs. 3 und § 160 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 35/2023 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfallen § 41 Abs. 5, § 76 Abs. 8, § 78 Abs. 3 und § 133e Abs. 5.
 (26) § 157p Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 73/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig entfällt § 157p Abs. 2a.
+(27) § 157c Abs. 4 in der Fassung des Gesetzes LGBl. Nr. 102/2023 tritt mit 1. November 2015 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40018083","since":"2015-11-01"} -->
