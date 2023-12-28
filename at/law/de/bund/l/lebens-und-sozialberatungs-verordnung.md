@@ -87,13 +87,14 @@ language_status: "official"
 § 4. Die Prüfungsgebühr für die Durchführung der kommissionellen Befähigungsprüfung beträgt 17 vH des Gehaltes eines Beamten des Allgemeinen Verwaltungsdienstes der Verwendungsgruppe A 1, Gehaltsstufe 6, gemäß § 28 Abs. 1 des Gehaltsgesetzes 1956, BGBl. Nr. 54, in der jeweils geltenden Fassung.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40243007","since":"2022-09-21"} -->
+<!-- {"label":"§ 5","id":"NOR40258518","since":"2023-12-28","amended_by":"BGBl. II Nr. 418/2023"} -->
 
 **Inkrafttreten und Übergangsbestimmungen**
 § 5. (1) Diese Verordnung tritt 6 Monate nach Veröffentlichung im Bundesgesetzblatt in Kraft.
 (2) Mit Inkrafttreten der in Abs. 1 genannten Verordnung tritt die Verordnung des Bundesministers für Wirtschaft und Arbeit über die Zugangsvoraussetzungen für das reglementierte Gewerbe der Lebens- und Sozialberatung (Lebens- und Sozialberatungs-Verordnung), BGBl. II Nr. 140/2003, zuletzt geändert durch die Verordnung BGBl. II Nr. 112/2006, außer Kraft, soweit in den Abs. 3 und 4 nicht anderes bestimmt wird.
 (3) Personen, die spätestens zwei Jahre nach Inkrafttreten dieser Verordnung mit der Ausbildung an einem nach den bisherigen Vorschriften eingerichteten Lehrgang für Lebens- und Sozialberatung begonnen haben, können den Befähigungsnachweis weiterhin nach der in Abs. 2 genannten Verordnung erbringen.
 (4) Personen, die spätestens zum Zeitpunkt des Inkrafttretens dieser Verordnung mit einer Ausbildung gemäß § 1 Z 2 lit. a der in Abs. 2 genannten Verordnung begonnen haben, können den Befähigungsnachweis weiterhin nach der in Abs. 2 genannten Verordnung erbringen.
+(5) § 4 samt Überschrift der Verordnung BGBl. II Nr. 116/2022 tritt gleichzeitig mit dem Inkrafttreten des Meister- und Befähigungsprüfungs-Finanzierungsgesetzes außer Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40243008","since":"2022-09-21"} -->
