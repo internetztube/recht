@@ -103,11 +103,12 @@ language_status: "official"
 (2) Auf Zusatzprüfungen und Wiederholungsprüfungen finden die §§ 1 bis 9 sinngemäß Anwendung.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40050763","since":"2004-03-05"} -->
+<!-- {"label":"§ 12","id":"NOR40258524","since":"2023-12-28","amended_by":"BGBl. II Nr. 418/2023"} -->
 
 **Schlussbestimmungen**
 § 12. (1) Die Verordnung des Bundesministers für wirtschaftliche Angelegenheiten vom 9. Juli 1993 über die Durchführung von Meisterprüfungen (Allgemeine Meisterprüfungsordnung), BGBl. Nr. 454/1993, tritt gleichzeitig mit dem In-Kraft-Treten dieser Verordnung außer Kraft.
 (2) Die vor dem In-Kraft-Treten des Bundesgesetzes BGBl. I Nr. 111/2002 erlassenen Verordnungen betreffend den Befähigungsnachweis für gebundene Gewerbe treten hinsichtlich der Bestimmungen über die Anberaumung und Verlautbarung der Prüfungstermine, das Ansuchen um Zulassung zur Prüfung, die Einladung zur Prüfung, die Prüfungsgebühren, die Prüferentschädigung, die Rückerstattung der Prüfungsgebühren und die Prüfungszeugnisse gemäß § 375 Abs. 1 Z 74 GewO 1994 gleichzeitig mit dem In-Kraft-Treten dieser Verordnung außer Kraft.
+(3) § 3 Abs. 2 Z 5, § 4 samt Überschrift, § 5 samt Überschrift, §§ 5a und 5b samt Überschriften, die Überschrift des § 6, § 6a samt Überschrift, § 7 und die Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 418/2023 treten gleichzeitig mit dem Inkrafttreten des Meister- und Befähigungsprüfungs-Finanzierungsgesetzes in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40050764","since":"2004-03-05"} -->
