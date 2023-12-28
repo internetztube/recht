@@ -20,7 +20,7 @@ language_status: "official"
 - 1. Verein Filmarchiv Austria
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40256541","since":"2023-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40258322","since":"2023-12-28","amended_by":"BGBl. II Nr. 426/2023"} -->
 
 **Inkrafttreten**
-§ 2. Diese Verordnung tritt mit 1. Jänner 2023 in Kraft und mit Ablauf des 31. Dezember 2023 außer Kraft.
+§ 2. Diese Verordnung tritt mit 1. Jänner 2023 in Kraft und mit Ablauf des 31. Dezember 2024 außer Kraft.
