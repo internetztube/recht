@@ -30,7 +30,8 @@ language_status: "official"
 § 2. Die Prüfungsgebühr für den Wertpapiervermittler beträgt im Sinne der Anlage 1 der Allgemeinen Prüfungsordnung, BGBl. II Nr. 110/2004, 12% des im § 5 Abs. 2 der Allgemeinen Prüfungsordnung genannten Beamtengehaltes.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40137506","since":"2012-03-29"} -->
+<!-- {"label":"§ 3","id":"NOR40258513","since":"2023-12-28","amended_by":"BGBl. II Nr. 418/2023"} -->
 
 **Inkrafttreten**
-§ 3. Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung in Kraft.
+§ 3. (1) Diese Verordnung tritt mit Ablauf des Tages ihrer Kundmachung in Kraft.
+(2) § 2 samt Überschrift der Verordnung BGBl. II Nr. 88/2012 tritt gleichzeitig mit dem Inkrafttreten des Meister- und Befähigungsprüfungs-Finanzierungsgesetzes außer Kraft.
