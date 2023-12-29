@@ -280,14 +280,14 @@ an Dienstleistung entfallen.
 (5) Die Landesvertragslehrperson in der Funktion Schulleitung hat bezüglich der an der Schule zu besetzenden Stellen das Recht, zu den Bewerbungen Stellung zu nehmen und der Personalstelle Vorschläge zu übermitteln.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40229600","since":"2021-01-01","amended_by":"BGBl. I Nr. 168/2020"} -->
+<!-- {"label":"§ 17","id":"NOR40257728","since":"2023-12-29","amended_by":"BGBl. I Nr. 166/2023"} -->
 
 **Abteilungsvorstehung**
 § 17. (1) Wird eine Landesvertragslehrperson im Sinne dieses Abschnittes für die Funktion Abteilungsvorstehung an land- und forstwirtschaftlichen Fachschulen ausgewählt und bestellt, sind auf sie die Abs. 3 bis 5 und § 22 anzuwenden.
 (2) Die Bestellung einer Abteilungsvorstehung ist nur an einer land- und forstwirtschaftlichen Fachschule zulässig, an der es mehr als eine Fachrichtung gibt. Wird eine land- und forstwirtschaftliche Berufsschule auf Grund schulbehördlicher Vorgaben in organisatorischer Verbindung mit einer land- und forstwirtschaftlichen Fachschule geführt und obliegt die Leitung der Leiterin oder dem Leiter der land- und forstwirtschaftlichen Fachschule, so darf auch an dieser land- und forstwirtschaftlichen Berufsschule eine Abteilungsvorstehung bestellt werden. Die land- und forstwirtschaftliche Berufsschule gilt in diesem Falle als eigene Fachrichtung.
 (3) Die Funktion Abteilungsvorstehung ist im Ausschreibungs- und Bewerbungsverfahren zu besetzen. Ein Ausschreibungs- und Bewerbungsverfahren ist jedoch nicht durchzuführen, wenn die Schule nicht mindestens zehn Vollbeschäftigtigungsäquivalente (§ 8 Abs. 17) aufweist.
 (4) Die Bestellung einer Landesvertragslehrperson zur Abteilungsvorstehung ist für einen Zeitraum von fünf Jahren wirksam. Die Personalstelle kann die Landesvertragslehrperson in der Funktion Abteilungsvorstehung bei Nichtbewährung vorzeitig abberufen.
-(5) Eine Wiederbestellung ist zulässig. Die Personalstelle hat der zur Abteilungsvorstehung bestellten Landesvertragslehrperson frühestens sechs und spätestens drei Monate vor Ablauf der Frist gemäß Abs. 4 schriftlich mitzuteilen, ob sie wiederbestellt wird. Eine Wiederbestellung bedarf keines Ausschreibungs- und Bewerbungsverfahrens; sie ist auf unbestimmte Zeit wirksam. Wird von einer Wiederbestellung abgesehen, wird das Dienstverhältnis in ein Dienstverhältnis als Landesvertragslehrperson ohne Abteilungsvorstehungsfunktion umgewandelt und ist die Abteilungsvorstehungsfunktion auszuschreiben
+(5) Eine Wiederbestellung ist zulässig. Die Personalstelle hat der zur Abteilungsvorstehung bestellten Landesvertragslehrperson frühestens sechs und spätestens drei Monate vor Ablauf der Frist gemäß Abs. 4 schriftlich mitzuteilen, ob sie wiederbestellt wird. Eine Wiederbestellung bedarf keines Ausschreibungs- und Bewerbungsverfahrens; sie ist auf unbestimmte Zeit wirksam. Wird von einer Wiederbestellung abgesehen, wird das Dienstverhältnis in ein Dienstverhältnis als Landesvertragslehrperson ohne Abteilungsvorstehungsfunktion umgewandelt und ist die Abteilungsvorstehungsfunktion auszuschreiben.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40159398","since":"2015-09-01","amended_by":"BGBl. I Nr. 211/2013"} -->
@@ -496,7 +496,7 @@ sowie § 22 Abs. 4 bis 6 des Land- und forstwirtschaftlichen Landeslehrpersonen-
 § 30. Mit dem Inkrafttreten dieses Bundesgesetzes wird das Landesvertragslehrergesetz 1949, BGBl. Nr. 189, in der Fassung der 1. Landesvertragslehrergesetz-Novelle, BGBl. Nr. 58/1962, aufgehoben.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40251073","since":"2023-09-01","amended_by":"BGBl. I Nr. 6/2023"} -->
+<!-- {"label":"§ 31","id":"NOR40257736","since":"2023-12-29","amended_by":"BGBl. I Nr. 166/2023"} -->
 
 § 31. (1) Dieses Bundesgesetz tritt am 1. September 1969 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits von dem der Kundmachung dieses Bundesgesetzes folgenden Tag an erlassen werden. Sie treten jedoch frühestens gleichzeitig mit diesem Bundesgesetz in Kraft.
@@ -569,8 +569,11 @@ Personen, die während des Schuljahres 2014/2015 erstmals in ein Dienstverhältn
 - 2. § 3 Abs. 12, § 19 Abs. 1, § 20 Abs. 4 bis 7, § 21 Abs. 2, § 22 Abs. 2, § 23 Abs. 2, § 24 Abs. 4 und § 25 mit 1. Jänner 2023,
 - 3. § 3 Abs. 4, § 8 Abs. 18, § 22a, § 26, § 31 Abs. 10 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 211/2013 mit 1. September 2023 und
 - 4. § 19 Abs. 2 Z 2 und 3 und Abs. 2a sowie § 24 Abs. 5 mit dem der Kundmachung folgenden Tag.
-(28) § 10 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft.
-(29) Vertragsbediensteten im Pädagogischen Dienst, die ein Diplom einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Pädagogischen, Berufspädagogischen, Land- und forstwirtschaftlichen berufspädagogischen oder Religionspädagogischen Akademie gemäß dem Akademien-Studiengesetz 1999 – AStG, BGBl. I Nr. 94/1999, erworben sowie einen Lehrgang zur hochschulischen Nachqualifizierung im Gesamtausmaß von 39 ECTSAnrechnungspunkten gemäß § 65a HG absolviert haben, ist auf Antrag der Vorbildungsausgleich neu zu bemessen. Die Neubemessung des Vorbildungsausgleichs wird mit dem der Absolvierung des Lehrgangs zur hochschulischen Nachqualifizierung folgenden Monatsersten wirksam.
+(29) § 10 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(30) Vertragsbediensteten im Pädagogischen Dienst, die ein Diplom einer öffentlichen oder mit dem Öffentlichkeitsrecht ausgestatteten Pädagogischen, Berufspädagogischen, Land- und forstwirtschaftlichen berufspädagogischen oder Religionspädagogischen Akademie gemäß dem Akademien-Studiengesetz 1999 – AStG, BGBl. I Nr. 94/1999, erworben sowie einen Lehrgang zur hochschulischen Nachqualifizierung im Gesamtausmaß von 39 ECTSAnrechnungspunkten gemäß § 65a HG absolviert haben, ist auf Antrag der Vorbildungsausgleich neu zu bemessen. Die Neubemessung des Vorbildungsausgleichs wird mit dem der Absolvierung des Lehrgangs zur hochschulischen Nachqualifizierung folgenden Monatsersten wirksam.
+(31) In der Fassung der Dienstrechts-Novelle 2023, BGBl. I Nr. 166/2023, treten in Kraft:
+- 1. § 19 Abs. 1, § 20 Abs. 4 bis 7, § 21 Abs. 2, § 22 Abs. 2, § 23 Abs. 2, § 24 Abs. 4 und § 25 mit 1. Jänner 2024;
+- 2. § 17 Abs. 5 mit dem der Kundmachung folgenden Tag.
 
 ## § 32
 <!-- {"label":"§ 32","id":"NOR40229594","since":"2020-01-29","amended_by":"BGBl. I Nr. 153/2020"} -->
