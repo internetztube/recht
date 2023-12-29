@@ -378,7 +378,7 @@ Ich schwöre, daß ich die in der Republik Österreich geltende Rechtsordnung un
 (3) Die Bewerbungsgesuche sind im Dienstweg an den Präsidenten des Gerichtshofes zu richten, dessen Personalsenat zur Erstattung des ersten Besetzungsvorschlages zuständig ist. Bewerbungsgesuche um die Planstellen des Präsidenten und der Vizepräsidenten des Obersten Gerichtshofes sind an das Bundesministerium für Justiz zu richten.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40249637","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 32","id":"NOR40257738","since":"2023-12-29","amended_by":"BGBl. I Nr. 166/2023"} -->
 
 **Besetzungsvorschläge**
 § 32. (1) Für die Planstellen bei den Bezirksgerichten und beim Gerichtshof erster Instanz, mit Ausnahme der Planstellen der (des) Vizepräsidenten und des Präsidenten, hat der Personalsenat des Gerichtshofes erster Instanz einen Besetzungsvorschlag zu erstatten. Der Besetzungsvorschlag ist dem Oberlandesgericht vorzulegen, dessen Außensenat einen weiteren Besetzungsvorschlag zu erstatten hat. Beide Besetzungsvorschläge sind an das Bundesministerium für Justiz, jener des Außensenats auch an den Personalsenat weiterzuleiten.
@@ -392,7 +392,7 @@ Ich schwöre, daß ich die in der Republik Österreich geltende Rechtsordnung un
 - 3. Über einen allfälligen Ausschluss gemäß § 49 Abs. 4 entscheidet die oder der Vorsitzende auch dann, wenn sie oder er selbst allein oder mit anderen Mitgliedern des Personalsenats von dem Ausschlussgrund betroffen ist.
 (5) Jeder Besetzungsvorschlag ist ohne Verzug zu erstatten und weiterzuleiten.
 (6) Bewerbungsgesuche, die nach Ablauf der Bewerbungsfrist oder im Fall des § 31 Abs. 1 nach Ablauf der Nachfrist eingebracht werden, dürfen nicht berücksichtigt werden.
-(7) Unverzüglich nach Einlangen der Besetzungsvorschläge sind auf der Internethomepage des Bundesministerium für Justiz zu veröffentlichen:
+(7) Unverzüglich nach Einlangen der Besetzungsvorschläge sind auf der Internethomepage des Bundesministeriums für Justiz zu veröffentlichen:
 - 1. geschlechterweise aufgeschlüsselt die Anzahl der für die Ausübung der ausgeschriebenen Funktion oder die Erfüllung der Aufgaben des ausgeschriebenen Arbeitsplatzes als geeignet angesehenen Bewerberinnen und Bewerber und
 - 2. die Namen der Mitglieder des Personalsenates, die an diesem Besetzungsvorschlag mitgewirkt haben.
 
@@ -602,6 +602,17 @@ bekanntzugeben. Die gesammelten Wahlergebnisse sind im „Amtsblatt der österre
 (7) Die Urschrift jedes Beschlusses des Personalsenates ist vom Vorsitzenden und vom Berichterstatter zu unterschreiben, die damit das ordnungsgemäße Zustandekommen des Beschlusses beurkunden.
 (8) Mitteilungen über Beratung und Abstimmung im Zusammenhang mit Besetzungsvorschlägen sind untersagt.
 (9) Das Bundesministerium für Justiz hat die Veröffentlichung gemäß § 32 Abs. 7 durch die Angabe des Namens derjenigen Person zu ergänzen, die mit der ausgeschriebenen Funktion oder dem ausgeschriebenen Arbeitsplatz betraut wurde. Beide Veröffentlichungen haben gleichzeitig mindestens einen Monat auf der Internethomepage ersichtlich zu bleiben.
+
+## § 50
+<!-- {"label":"§ 50","id":"NOR40257739","since":"2023-12-29","amended_by":"BGBl. I Nr. 166/2023"} -->
+
+**V. ABSCHNITT**
+**Standesausweis und Dienstbeschreibung**
+**Standesausweis**
+§ 50. (1) Über den Richter ist ein Standesausweis zu führen, in den alle für das Dienstverhältnis im allgemeinen und insbesondere für die Vorrückung und für die Bemessung des Ruhegenusses maßgebenden Umstände einzutragen sind.
+(2) Der Richter hat diese Umstände unmittelbar nach seinem Dienstantritt anzugeben und alle Veränderungen, soweit sie nicht auf Verfügungen einer vorgesetzten Stelle beruhen, anzuzeigen.
+(3) Der Richter hat das Recht, seinen Standesausweis einzusehen und abzuschreiben.
+(4) Nähere Bestimmungen über die Einrichtung des Standesausweises können durch Verordnung des Bundesministeriums für Justiz getroffen werden.
 
 ## § 51
 <!-- {"label":"§ 51","id":"NOR12107816","since":"1994-07-01","amended_by":"BGBl. Nr. 507/1994"} -->
@@ -2698,7 +2709,7 @@ Es beträgt:
 § 211b. Bei Bediensteten, bei denen das Besoldungsdienstalter nach § 12 GehG festgesetzt wird, sind Zeiten der Gerichtspraxis als Zeiten nach § 12 Abs. 3 GehG anrechenbar, soweit sie die Dauer nach § 5 Abs. 2 des Rechtspraktikantengesetzes (RPG), BGBl. Nr. 644/1987, überschreiten.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR40251051","since":"2023-02-25","amended_by":"BGBl. I Nr. 6/2023"} -->
+<!-- {"label":"§ 212","id":"NOR40257751","since":"2023-12-29","amended_by":"BGBl. I Nr. 166/2023"} -->
 
 **7. Teil**
 **Inkrafttreten und Vollziehung**
@@ -2902,7 +2913,10 @@ anzuwenden und
 - 1. § 2a Abs. 5, § 3 Abs. 1 und 2, § 7 Abs. 4 bis 6, § 16 Abs. 3a, § 19a samt Überschrift, § 26 Abs. 1, § 32 Abs. 1, 2, 4a und 4b, § 32b samt Überschrift, § 33 Abs. 4, § 34 samt Überschrift, § 47 Abs. 5 und 6, § 48 Abs. 3 Z 2, § 66 Abs. 1 und 12, § 67 Z 1 und 2, § 68, § 71 Abs. 4, § 75c Abs. 1 Z 1 und Abs. 7, § 76a Abs. 2, Abs. 3 Z 1 und Abs. 6, § 76b Abs. 1 Z 1, § 76d Abs. 4, § 76j samt Überschrift, § 100 Abs. 1 Z 6, § 168 Abs. 2, § 169a, § 170 Abs. 1, § 175 Abs. 1 Z 6, § 186 Abs. 2a, 3 und 3a und § 190 Abs. 1, Abs. 2 Z 2 und Abs. 7, § 192, § 197 Abs. 2, § 198 und § 200 Abs. 1 sowie der Entfall des § 3 Abs. 4 und des § 35 samt Überschrift mit 1. Jänner 2023,
 - 2. Art. IIa Abs. 2 Z 1 und Abs. 3 sowie Art. VIII samt Überschrift mit 1. April 2023,
 - 3. § 59 Abs. 7, § 204b und § 205 Abs. 1 mit dem der Kundmachung folgenden Tag.
-(77) Art. IIa Abs. 2 Z 2 und Abs. 3, § 58, § 58b und § 64b Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(78) Art. IIa Abs. 2 Z 2 und Abs. 3, § 58, § 58b und § 64b Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 6/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(79) In der Fassung der Dienstrechts-Novelle 2023, BGBl. I Nr. 166/2023, treten in Kraft:
+- 1. § 66 Abs. 1 und 12, § 67, § 68, § 168 Abs. 2, § 169a, § 170 Abs. 1, § 190 Abs. 1 und 7, § 192, § 197 Abs. 2, § 198 und § 200 Abs. 1 mit 1. Jänner 2024;
+- 2. § 32 Abs. 7 und § 50 Abs. 4 mit dem der Kundmachung folgenden Tag.
 
 ## § 212a
 <!-- {"label":"§ 212a","id":"NOR40168568","since":"2015-02-12","amended_by":"BGBl. I Nr. 32/2015"} -->
