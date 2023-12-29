@@ -97,13 +97,13 @@ gemäß BGBl. II Nr. 2/2026 ab 1.7.2026: 3 522,35 Euro)
 (6) Wird eine Kündigung oder eine Entlassung aufgehoben, gebühren dem Beamten die Monatsbezüge und Sonderzahlungen für die Dauer des aufgelösten Dienstverhältnisses unter Einrechnung dessen, was er durch anderweitige Verwendung erworben hat. Für die ersten drei Monate dieses Zeitraumes hat die Anrechnung zu unterbleiben.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40206465","since":"2019-01-01","amended_by":"BGBl. I Nr. 60/2018"} -->
+<!-- {"label":"§ 7","id":"NOR40257753","since":"2023-12-29","amended_by":"BGBl. I Nr. 166/2023"} -->
 
 **Auszahlung**
 § 7. (1) Der Monatsbezug ist am Ersten jedes Monats oder, wenn der Monatserste kein Arbeitstag ist, am vorhergehenden Arbeitstag im vorhinein auszuzahlen.
 (2) Die für das erste Kalendervierteljahr gebührende Sonderzahlung ist am 1. März, die für das zweite Kalendervierteljahr gebührende Sonderzahlung am 1. Juni, die für das dritte Kalendervierteljahr gebührende Sonderzahlung am 1. September und die für das vierte Kalendervierteljahr gebührende Sonderzahlung am 1. Dezember auszuzahlen. Sind diese Tage keine Arbeitstage, so ist die Sonderzahlung am vorhergehenden Arbeitstag auszuzahlen. Gebühren der Beamtin oder dem Beamten nicht für alle Monate des Kalendervierteljahres Bezüge nach § 3 Abs. 1, ist die Sonderzahlung gemeinsam mit dem letzten gebührenden Monatsbezug des Kalendervierteljahres auszuzahlen.
 (3) Auszahlungsbeträge oder einzelne Bestandteile der Bezüge sind nötigenfalls auf ganze Cent kaufmännisch zu runden.
-(4) Der Beamte ist verpflichtet, für die Möglichkeit vorzusorgen, daß die ihm gebührenden Geldleistungen unbar auf ein Konto überwiesen werden können. Die Überweisung hat so zu erfolgen, daß der Monatsbezug und die Sonderzahlungen spätestens an den in den Abs. 1 und 2 angeführten Auszahlungstagen zur Verfügung stehen.
+(4) Der Beamte ist verpflichtet, für die Möglichkeit vorzusorgen, dass die ihm gebührenden Geldleistungen unbar auf ein Konto überwiesen werden können. Die Überweisung hat so zu erfolgen, daß der Monatsbezug und die Sonderzahlungen spätestens an den in den Abs. 1 und 2 angeführten Auszahlungstagen zur Verfügung stehen.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40206466","since":"2019-01-01","amended_by":"BGBl. I Nr. 60/2018"} -->
@@ -5886,7 +5886,7 @@ mit 1. Jänner 2023 um 7,15 v.H., mindestens jedoch um 170,0 € und werden soda
 § 174a. Soweit dieses Bundesgesetz Mitwirkungsbefugnisse der Bundesregierung oder der Bundesministerin oder des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport bei Rechtsakten anderer Behörden vorsieht, beziehen sich diese nicht auf Rechtsakte der Bundespräsidentin oder des Bundespräsidenten, der Präsidentin oder des Präsidenten des Nationalrates, der Präsidentin oder des Präsidenten des Verfassungsgerichtshofes, der Präsidentin oder des Präsidenten des Verwaltungsgerichtshofes, der Präsidentin oder des Präsidenten des Rechnungshofes und der oder des Vorsitzenden der Volksanwaltschaft.
 
 ## § 175
-<!-- {"label":"§ 175","id":"NOR40256457","since":"2023-11-16","amended_by":"BGBl. I Nr. 137/2023"} -->
+<!-- {"label":"§ 175","id":"NOR40257832","since":"2023-12-29","amended_by":"BGBl. I Nr. 166/2023"} -->
 
 **Inkrafttreten**
 § 175. (1) Dieses Bundesgesetz tritt am 1. Feber 1956 in Kraft.
@@ -6382,6 +6382,9 @@ Die Aufhebung des § 53 tritt mit 1. März 2002 in Kraft. § 121 Abs. 8 tritt mi
 (108) § 12k Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 206/2022 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (109) § 12k samt Überschrift tritt mit Ablauf des 30. Juni 2023 außer Kraft.
 (110) § 2 Z 5 lit. b, § 169f Abs. 4a, 4b, 9 und 10, § 169g Abs. 1, Abs. 3 Z 1, Z 4 und Abs. 4 sowie der Entfall des § 169g Abs. 5 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 137/2023 treten mit dem der Kundmachung folgenden Tag in Kraft. Die sich aus diesen Änderungen des GehG ergebende Erhöhung der nach § 17 Abs. 6, 6a und 7 Poststrukturgesetz – PTSG, BGBl. Nr. 201/1996, zuletzt geändert durch BGBl. I Nr. 153/2020, dem Bund zu ersetzenden Beträge bleibt bei der Anwendung der vorgenannten Bestimmungen des PTSG unberücksichtigt.
+(111) In der Fassung der Dienstrechts-Novelle 2023, BGBl. I Nr. 166/2023, treten in Kraft:
+- 1. § 28 Abs. 1 und 3, § 29 Abs. 2, § 30 Abs. 1, § 31 Abs. 2, § 34 Abs. 1 und 1a, § 40a Abs. 1, § 40b Abs. 2, § 40c Abs. 1, § 48 Abs. 1, § 48a Abs. 1, § 49 Abs. 2 und 2a, § 50 Abs. 3 und 4, § 52 Abs. 1, § 53b Abs. 1, § 54c Abs. 1 und 3, § 54d Abs. 2, § 55 Abs. 1, § 56, § 57 Abs. 2, § 58 Abs. 4, 6 und 9, § 59 Abs. 2, § 59a Abs. 1 bis 3 und Abs. 5a Z 2, § 59b, § 60 Abs. 1a, 3 und 4, § 60a Abs. 2, § 61 Abs. 8, § 61a Abs. 1, § 61b Abs. 1, § 61c Abs. 1, § 61d Abs. 1, § 61e Abs. 1 und 2, § 62 Abs. 2, § 63 Abs. 2, § 63b Abs. 4 und 8, § 63d Abs. 1 und 2, § 65 Abs. 1, § 66 Abs. 1, § 72, § 73 Abs. 2, § 74 Abs. 1, § 74a Abs. 1, § 75 Abs. 1 und 1a, § 81 Abs. 2, § 83 Abs. 1, § 85 Abs. 1, § 86 Abs. 2, § 87 Abs. 2, § 89 Abs. 1, § 91 Abs. 1, § 92 Abs. 1 und 1a, § 98 Abs. 2, § 101 Abs. 2 Z 2 bis 6, § 101a Abs. 5, § 109, § 110, § 111 Abs. 2, § 112 Abs. 1, § 115 Abs. 1, § 117a Abs. 2, § 117b Abs. 2, § 117c Abs. 1 und 3, § 117e Abs. 1 und 1a, § 118 Abs. 3, 4 und 5, § 120 Abs. 1, § 123 Abs. 2, § 124 Abs. 2, § 130, § 131 Abs. 1 und 2, § 138 Z 3, § 140 Abs. 1 und 3, § 141, § 142 Abs. 1, § 143 Abs. 1, § 150, § 151 Abs. 1, § 152 Abs. 1, § 153 Abs. 2, § 164 Abs. 1, § 170a samt Überschrift mit 1. Jänner 2024;
+- 2. § 7 Abs. 4 mit dem der Kundmachung folgenden Tag.
 (________________
 Anm. 1: Endtermin verlängert:
 gemäß BGBl. II Nr. 136/2021 bis zum Ablauf des 31.5.2021);
@@ -6421,7 +6424,7 @@ gemäß BGBl. II Nr. 238/2021 bis zum Ablauf des 30.6.2021)
 (7) Entschädigungen nach den Abs. 1 bis 6 dürfen jeweils nur für die Dauer der Durchführung des Schulversuches gewährt werden.
 
 ## Art. 4
-<!-- {"label":"Art. 4","id":"NOR40249979","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"Art. 4","id":"NOR40257833","since":"2023-12-29","amended_by":"BGBl. I Nr. 166/2023"} -->
 
 **Artikel IV**
 **(Anm.: aus BGBl. Nr. 662/1977, zu § 48 Abs. 1, BGBl. Nr. 54/1956)**
@@ -6474,6 +6477,7 @@ gemäß BGBl. II Nr. 238/2021 bis zum Ablauf des 30.6.2021)
 (30) Abs. 3 in der Fassung der Dienstrechts-Novelle 2020, BGBl. I Nr. 153/2020, tritt mit 1. Jänner 2021 in Kraft.
 (31) Abs. 3 in der Fassung der 2. Dienstrechts-Novelle 2021, BGBl. I Nr. 224/2021, tritt mit 1. Jänner 2022 in Kraft.
 (32) Abs. 3 in der Fassung der 2. Dienstrechts-Novelle 2022, BGBl. I Nr. 205/2022, tritt mit 1. Jänner 2023 in Kraft.
+(33) Abs. 3 in der Fassung der Dienstrechts-Novelle 2023, BGBl. I Nr. 166/2023, tritt mit 1. Jänner 2024 in Kraft.
 
 ## Art. 7
 <!-- {"label":"Art. 7","id":"NOR12161511","since":"1988-09-01"} -->
