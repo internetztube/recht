@@ -75,7 +75,7 @@ Begriffsbestimmungen
 (4) Die zuständige Behörde hat die Registrierung zu widerrufen, wenn eine oder mehrere Voraussetzungen gemäß Abs. 1 nicht mehr gegeben sind.
 
 ## § 3b
-<!-- {"label":"§ 3b","id":"NOR40251991","since":"2023-04-04","amended_by":"BGBl. II Nr. 88/2023"} -->
+<!-- {"label":"§ 3b","id":"NOR40251992","since":"2023-12-30","amended_by":"BGBl. II Nr. 88/2023"} -->
 
 **Aufgaben von Zertifizierungsstellen**
 § 3b. (1) Zertifizierungsstellen stellen Unternehmen in einem anerkannten freiwilligen Zertifizierungssystem bei Erfüllung der Nachhaltigkeitskriterien und Kriterien für die Treibhausgaseinsparungen Zertifikate aus.
@@ -180,8 +180,26 @@ Hierbei gilt die Verordnung (EU) Nr. 1307/2014 zur Festlegung der Kriterien und 
 (2) Die nach Abs. 1 angeordneten Maßnahmen müssen verhältnismäßig und angemessen sein und dürfen die Wirtschaftsbeteiligten nicht stärker beeinträchtigen, als dies zur Erreichung der in der Richtlinie (EU) 2018/2001 vorgesehenen Ziele unter Berücksichtigung der technischen und wirtschaftlichen Durchführbarkeit sowie anderer berücksichtigenswerter Faktoren, insbesondere der Vertriebsstufe, sowie der in Artikel 30 Abs. 3 der Richtlinie (EU) 2018/2001 genannten Wirtschaftsteilnehmer notwendig ist.
 (3) Wird gegen gemäß Abs. 1 angeordnete Maßnahmen verstoßen oder sind die festgestellten Mängel so gravierend, dass die Kontrolle nicht mehr sichergestellt werden kann, hat die AMA als Systembetreiberin die Registrierung abzuerkennen.
 
+## § 11a
+<!-- {"label":"§ 11a","id":"NOR40251993","since":"2023-12-30","amended_by":"BGBl. II Nr. 88/2023"} -->
+
+**Überprüfung der Arbeitsweise der Zertifizierungsstellen durch die Behörde**
+§ 11a. (1) Zuständige Behörde für die Registrierung und Überwachung der Zertifizierungsstellen gemäß § 3a und § 3b ist die AMA.
+(2) Die AMA hat die Arbeitsweise der gemäß § 3a registrierten Zertifizierungsstellen nach Maßgabe der Abs. 3 und 4 zu überwachen.
+(3) Im Falle einer Zertifizierungsstelle mit Sitz im Inland ist die AMA federführend zuständig und hat, gegebenenfalls in Zusammenarbeit mit den Behörden anderer betroffener Mitgliedstaaten, die Zusammenführung und den Austausch von Informationen über die Aufsicht über die Zertifizierungsstelle sicherzustellen. Sie kann Kontrollen am Sitz der Zertifizierungsstelle vornehmen und im Inland Vor-Ort-Kontrollen bei Unternehmen und Betrieben begleiten.
+(4) Im Falle einer Zertifizierungsstelle mit Sitz in einem anderen Mitgliedstaat der Europäischen Union oder einem Drittstaat ist die Behörde jenes Staates federführend zuständig, in dem die Zertifizierungsstelle ihren Sitz hat. Die AMA kann die Arbeitsweise einer solchen Zertifizierungsstelle nur im Rahmen der Begleitung von deren Vor-Ort-Kontrollen im Inland überwachen und hat der federführend zuständigen Behörde darüber zu berichten.
+(5) Zu diesem Zweck ist die AMA berechtigt, während der Geschäfts- oder Betriebszeit
+- 1. Grundstücke, Geschäfts-, Betriebs- und Lagerräume sowie Transportmittel zu betreten,
+- 2. Einsicht in Unterlagen zu nehmen,
+- 3. Kopien von Unterlagen in Papierform oder elektronischer Form unentgeltlich anzufordern und
+- 4. Auskünfte zu verlangen,
+soweit dies zur Überwachung der Arbeitsweise nach Abs. 2 erforderlich ist.
+(6) Hat die AMA begründete Zweifel an der Eignung einer Zertifizierungsstelle, etwa aufgrund fehlender Unabhängigkeit oder mangelnder Fachkunde von Mitarbeitern der Zertifizierungsstelle, mangelhafter Kontrollen oder Aufzeichnungen, so hat sie das jeweilige anerkannte freiwillige Zertifizierungssystem, die Europäische Kommission und die anderen Mitgliedstaaten darüber zu informieren. Das Zertifizierungssystem unterrichtet die Europäische Kommission und die Mitgliedstaaten nach entsprechender Prüfung über deren Ergebnis und die getroffenen Maßnahmen.
+(7) Die AMA hat ein zentrales elektronisches Register über alle von ihr registrierten Zertifizierungsstellen und betroffenen Zertifizierungssysteme sowie alle Zertifikate, Nachweise, Bescheinigungen und Berichte im Zusammenhang mit der Nachweisführung nach dieser Verordnung zu führen.
+(8) Die AMA hat für jedes Kalenderjahr bis zum 31. März des folgenden Kalenderjahres einen Bericht über alle Angaben gemäß Abs. 7 an den Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft zu übermitteln. Der Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft hat diese Angaben in aggregierter Form bis zum 30. April des genannten Kalenderjahres an die Europäische Kommission zu übermitteln.
+
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40251988","since":"2023-04-04","amended_by":"BGBl. II Nr. 88/2023"} -->
+<!-- {"label":"§ 12","id":"NOR40251994","since":"2023-12-30","amended_by":"BGBl. II Nr. 88/2023"} -->
 
 **Kostenersatz**
 § 12. (1) Im Rahmen der Vollziehung gemäß § 3 kann die AMA als Systembetreiberin für folgende Tätigkeiten einen angemessenen Kostenersatz von den Unternehmen und Kontrollstellen einheben:
