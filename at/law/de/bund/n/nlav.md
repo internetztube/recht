@@ -81,9 +81,17 @@ Begriffsbestimmungen
 § 3b. (1) Zertifizierungsstellen stellen Unternehmen in einem anerkannten freiwilligen Zertifizierungssystem bei Erfüllung der Nachhaltigkeitskriterien und Kriterien für die Treibhausgaseinsparungen Zertifikate aus.
 (2) Sie kontrollieren im Rahmen eines Erstaudits, ob die Unternehmen die Voraussetzungen für die Ausstellung des Zertifikates erfüllen und ihm Rahmen von laufenden Audits, ob die Unternehmen und Betriebe die Voraussetzungen weiterhin erfüllen.
 (3) Die näheren Details zu den Erstaudits, den laufenden Audits und ihrer Häufigkeit, zu den Anforderungen an die Auditoren, zur Vorgangsweise und den Folgen von festgestellten Nichtkonformitäten sowie zu den Gruppenaudits sind in der Durchführungsverordnung (EU) 2022/996 über Vorschriften für die Überprüfung in Bezug auf die Nachhaltigkeitskriterien und die Kriterien für Treibhausgaseinsparungen sowie die Kriterien für ein geringes Risiko indirekter Landnutzungsänderungen, ABl. Nr. L 168 vom 27.6.2022 S. 1, geregelt.
-(Anm.: Abs. 4 tritt mit 30.12.2023 in Kraft)
+(4) Zertifizierungsstellen haben der zuständigen Behörde jede Vor-Ort-Kontrolle so rechtzeitig anzukündigen, dass eine Begleitung durch die Behörde möglich ist.
 (5) Zertifizierungsstellen haben ein nach Zertifizierungssystemen aufgeschlüsseltes Verzeichnis aller Unternehmen, denen sie Zertifikate ausgestellt, verweigert oder entzogen haben, zu führen und dieses laufend zu aktualisieren.
-(Anm.: Abs. 6 bis 8 treten mit 30.12.2023 in Kraft)
+(6) Zertifizierungsstellen haben der zuständigen Behörde folgende Informationen zeitnah elektronisch zu übermitteln:
+- 1. Berichte über bei Unternehmen und Betrieben durchgeführte Kontrollen,
+- 2. an Unternehmen ausgestellte Zertifikate und
+- 3. Informationen über die Entziehung von Zertifikaten.
+(7) Zertifizierungsstellen haben der zuständigen Behörde weiters für jedes Kalenderjahr bis zum 28. Februar des folgenden Kalenderjahres sowie auf Anfrage folgende Informationen elektronisch zu übermitteln:
+- 1. einen Auszug aus dem Verzeichnis gemäß Abs. 5 sowie eine Liste aller kontrollierten Betriebe, aufgeschlüsselt nach Zertifizierungssystemen,
+- 2. eine Liste aller bei Unternehmen und Betrieben im vergangenen Jahr durchgeführten Kontrollen, aufgeschlüsselt nach Zertifizierungssystemen und
+- 3. einen Bericht über ihre Erfahrungen mit den von ihnen angewendeten Zertifizierungssystemen, insbesondere zur Einhaltung der Systemvorgaben.
+(8) Zertifizierungsstellen haben Kopien aller ausgestellten Zertifikate sowie die Kontrollberichte mindestens sieben Jahre aufzubewahren.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40251980","since":"2023-04-04","amended_by":"BGBl. II Nr. 88/2023"} -->
@@ -209,6 +217,9 @@ soweit dies zur Überwachung der Arbeitsweise nach Abs. 2 erforderlich ist.
 - 4. Durchführung der Überwachung (§ 10), sowie
 - 5. Anordnung von Maßnahmen (§ 11).
 (2) Die Höhe des Kostenersatzes ist in geeigneter Weise von der AMA als Systembetreiberin kundzumachen.
+(3) Im Rahmen der Vollziehung gemäß § 11a kann die AMA für folgende Tätigkeiten einen angemessenen Kostenersatz von den Zertifizierungsstellen mit Sitz im Inland einheben:
+- 1. Registrierung von Zertifizierungsstellen (§ 3a) und
+- 2. Überwachung der Arbeitsweise der Zertifizierungsstellen (§ 11a Abs. 2).
 
 ## § 12a
 <!-- {"label":"§ 12a","id":"NOR40251995","since":"2023-04-04","amended_by":"BGBl. II Nr. 88/2023"} -->
