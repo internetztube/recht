@@ -24,7 +24,7 @@ language_status: "official"
 (4) Die Bundesministerin für Digitalisierung und Wirtschaftsstandort hat das Recht, sich jederzeit – auf Verlangen der Bundeswettbewerbsbehörde schriftlich – über alle Gegenstände der Geschäftsführung der Bundeswettbewerbsbehörde zu unterrichten. Die Bundeswettbewerbsbehörde hat der Bundesministerin für Digitalisierung und Wirtschaftsstandort innerhalb angemessener Frist und auf Verlangen schriftlich alle diesbezüglichen Anfragen zu beantworten, soweit dies nicht laufende Ermittlungen gefährdet oder sonst der Unabhängigkeit der Bundeswettbewerbsbehörde bei der Anwendung der Art. 101 und 102 AEUV im Sinne von Art. 4 der Richtlinie (EU) 2019/1 zur Stärkung der Wettbewerbsbehörden der Mitgliedstaaten im Hinblick auf eine wirksamere Durchsetzung der Wettbewerbsvorschriften und zur Gewährleistung des reibungslosen Funktionierens des Binnenmarkts, ABl. Nr. L 11 vom 14.1.2019 S.3, widerspricht. Anfragen zu laufenden oder bevorstehenden Hausdurchsuchungen sind vom Auskunftsrecht nicht erfasst.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40252033","since":"2023-04-21","amended_by":"BGBl. I Nr. 33/2023"} -->
+<!-- {"label":"§ 2","id":"NOR40258000","since":"2023-12-31","amended_by":"BGBl. I Nr. 172/2023"} -->
 
 **Aufgaben der Bundeswettbewerbsbehörde**
 § 2. (1) Zur Erreichung ihrer Ziele gemäß § 1 ist die Bundeswettbewerbsbehörde befugt zur Untersuchung und Bekämpfung vermuteter oder drohender Wettbewerbsverzerrungen oder -beschränkungen (§ 1), insbesondere durch Ausübung der in den folgenden Ziffern genannten Befugnisse:
@@ -33,7 +33,8 @@ language_status: "official"
 - 3. allgemeine Untersuchung eines Wirtschaftszweigs, sofern die Umstände vermuten lassen, dass der Wettbewerb in dem betreffenden Wirtschaftszweig eingeschränkt oder verfälscht ist,
 - 4. Leistung von Amtshilfe in Wettbewerbsangelegenheiten gegenüber Kartellgericht, Kartellobergericht, Gerichten und Verwaltungsbehörden (einschließlich der Bundesministerin für Digitalisierung und Wirtschaftsstandort, der Regulatoren sowie des Bundeskartellanwaltes) und gegenüber Wettbewerbsbehördern anderer Mitgliedstaaten der Europäischen Union oder eines Vertragsstaates des Europäischen Wirtschaftsraums und
 - 5. Durchführung eines Wettbewerbsmonitorings, insbesondere über die Entwicklung der Wettbewerbsintensität in einzelnen Wirtschaftszweigen oder wettbewerbsrechtlich relevanten Märkten sowie eines Monitorings von Verpflichtungszusagen nach § 27 KartG 2005.
-(Anm.: Z 6 bis 9 aufgehoben durch BGBl. I Nr. 176/2021)
+- 6. allgemeine Untersuchungen eines Wirtschaftszweiges, sofern die Umstände vermuten lassen, dass eine Missachtung der verpflichteten Weitergabe von Abgabensenkungen gemäß § 7 PreisG 1992 vorliegt.
+(Anm.: Z 7 bis 9 aufgehoben durch BGBl. I Nr. 176/2021)
 (Anm.: Z 10 aufgehoben durch Art 3 Z 3, BGBl. I Nr. 57/2021)
 (2) Darüber hinaus hat die Bundeswettbewerbsbehörde folgende Befugnisse:
 - 1. Antragstellung nach § 7 des Bundesgesetzes zur Verbesserung der Nahversorgung und der Wettbewerbsbedingungen, BGBl. Nr. 392/1977,
@@ -158,7 +159,7 @@ so hat die Bundeswettbewerbsbehörde dem Bundeskartellanwalt – und, hat sie ei
 (5) Hinsichtlich der Verarbeitung personenbezogener Daten ist das Widerspruchsrecht gemäß Art. 21 DSGVO insoweit zu beschränken, als dieses Recht die Erreichung der Ziele gemäß § 1 Abs. 1 sowie die Erfüllung der Aufgaben gemäß § 2 Abs. 1 und 2 dieses Bundesgesetzes voraussichtlich unmöglich macht oder ernsthaft beeinträchtigt und die Beschränkung notwendig und verhältnismäßig ist. Darüber ist der Betroffene in geeigneter Weise zu informieren.
 
 ## § 11a
-<!-- {"label":"§ 11a","id":"NOR40236079","since":"2021-09-10","amended_by":"BGBl. I Nr. 176/2021"} -->
+<!-- {"label":"§ 11a","id":"NOR40258001","since":"2023-12-31","amended_by":"BGBl. I Nr. 172/2023"} -->
 
 **Auskunftsverlangen und Unterlagenvorlage**
 § 11a. (1) Die Bundeswettbewerbsbehörde ist, soweit dies zur Wahrnehmung ihrer Aufgaben gemäß diesem Bundesgesetz erforderlich ist, auch befugt:
@@ -176,7 +177,7 @@ innehaben, vorsätzlich oder fahrlässig unrichtige oder irreführende Angaben i
 (6) Gegen Bescheide der Bundeswettbewerbsbehörde nach Abs. 3 bis 5 ist das Rechtsmittel der Beschwerde an das Bundesverwaltungsgericht zulässig.
 (Anm.: Abs. 7 aufgehoben durch BGBl. I Nr. 129/2013)
 (8) Hat die Erteilung von Auskünften oder die Vorlage von Unterlagen zum Zwecke einer Untersuchung gemäß § 2 Abs. 1 Z 3 zu erfolgen, so hat der Anwendung des Abs. 3 jedenfalls ein Verlangen gemäß Abs. 2 voranzugehen.
-(9) Das Wettbewerbsmonitoring gemäß § 2 Abs. 1 Z 5 wird ausschließlich aufgrund öffentlich verfügbarer Daten durchgeführt.
+(Anm.: Abs. 9 aufgehoben durch BGBl. I Nr. 172/2023)
 
 ## § 11b
 <!-- {"label":"§ 11b","id":"NOR40236080","since":"2021-09-10","amended_by":"BGBl. I Nr. 176/2021"} -->
