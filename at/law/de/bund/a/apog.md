@@ -880,7 +880,7 @@ in österreichisches Recht umgesetzt.
 Dieses Gesetz tritt mit dem Tage der Kundmachung in Wirksamkeit.
 
 ## § 68a
-<!-- {"label":"§ 68a","id":"NOR40254051","since":"2023-07-11","amended_by":"BGBl. I Nr. 72/2023"} -->
+<!-- {"label":"§ 68a","id":"NOR40256660","since":"2023-12-31","amended_by":"BGBl. I Nr. 186/2023"} -->
 
 § 68a. (1) § 2, § 3 Abs. 1 bis 6, § 3a Abs. 2 und 3, § 4, § 17b Abs. 2, § 20 Abs. 2, § 22 Abs. 2 und § 38 in der Fassung des Bundesgesetzes BGBl. Nr. 96/1993 treten mit Inkrafttreten des EWR-Abkommens *) für Österreich in Kraft. § 8 Abs. 2 und Abs. 5a sowie § 36 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2002 treten einen Monat nach dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 33/2002 folgenden Monatsersten in Kraft.
 § 36 Abs. 3 tritt zum gleichen Zeitpunkt außer Kraft.
@@ -898,6 +898,7 @@ Dieses Gesetz tritt mit dem Tage der Kundmachung in Wirksamkeit.
 (12) § 3c Abs. 9 Z 2, § 3e Abs. 1 und 3, § 3f Abs. 1a, § 3g Abs. 1, Abs. 3 Z 3 und Abs. 8 sowie § 3i samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (13) § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2023 tritt mit 1. Juli 2023 in Kraft. Apotheken, die vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 69/2023 bereits gemäß § 28c Abs. 1 EpiG in der Fassung des Bundesgesetzes BGBl. I Nr. 195/2022 gemeldet sind, bedürfen keiner neuerlichen Meldung.
 (13) § 5a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(14) § 34 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 186/2023 tritt mit 1. Jänner 2024 in Kraft.
 ___________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
