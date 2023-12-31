@@ -426,7 +426,7 @@ bei eingetragenen Personengesellschaften außerdem:
 (3) Bei Privatstiftungen haben die Benachrichtigungen und Zustellungen nach § 41 statt an die Gesellschafter an die zuletzt im Firmenbuch eingetragen gewesenen oder noch aktuell eingetragenen Mitglieder des Vorstands und gegebenenfalls des Aufsichtsrats sowie an den derzeitigen oder letzten Stiftungsprüfer zu erfolgen. Soweit Stifter vorhanden sind, sind diese ebenfalls zu verständigen.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40254297","since":"2023-07-20","amended_by":"BGBl. I Nr. 78/2023"} -->
+<!-- {"label":"§ 43","id":"NOR40258595","since":"2023-12-31","amended_by":"BGBl. I Nr. 179/2023"} -->
 
 **In-Kraft-Treten**
 § 43. (1) §§ 5a, 6 Z 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2006 treten am 18. August 2006 in Kraft.“
@@ -480,6 +480,14 @@ Dieses Bundesgesetz dient der Umsetzung der Richtlinie 2009/138/EG betreffend di
 **Umsetzungshinweis**
 **(Anm.: aus BGBl. I Nr. 60/2017, zu den §§ 13, 22, 33, 34, 37, 40, 41 und 42, BGBl. Nr. 10/1991)**
 Mit diesem Bundesgesetz wird die Richtlinie 2012/17/EU zur Änderung der Richtlinie 89/666/EWG sowie der Richtlinien 2005/56/EG und 2009/101/EG in Bezug auf die Verknüpfung von Zentral-, Handels- und Gesellschaftsregistern, ABl. Nr. L 156 vom 16.06.2012 S. 1, umgesetzt.
+
+## Art. 7
+<!-- {"label":"Art. 7","id":"NOR40258423","since":"2023-12-31"} -->
+
+**Artikel 7**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 178/2023, zu den §§ 3, 19a und 38, BGBl. Nr. 10/1991)**
+Mit diesem Bundesgesetz wird Art. 13i der Richtlinie (EU) 2017/1132 über bestimmte Aspekte des Gesellschaftsrechts, ABl. Nr. L 169 vom 30.06.2017 S. 46, in der Fassung der Richtlinie (EU) 2019/1151 betreffend den Einsatz digitaler Werkzeuge und Verfahren im Gesellschaftsrecht, ABl. Nr. L 186 vom 11.07.2019 S. 80, umgesetzt.
 
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR40248522","since":"2022-12-07"} -->
