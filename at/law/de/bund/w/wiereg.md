@@ -475,7 +475,7 @@ Der Bundesminister für Finanzen hat jährlich zu prüfen, ob die Summe der vere
 (Anm.: Abs. 3 und 4 mit Ablauf des 31.12.2020 außer Kraft getreten)
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40254706","since":"2023-07-21","amended_by":"BGBl. I Nr. 97/2023"} -->
+<!-- {"label":"§ 19","id":"NOR40258442","since":"2023-12-31","amended_by":"BGBl. I Nr. 179/2023"} -->
 
 **Inkrafttreten**
 § 19. (1) Dieses Bundesgesetz tritt mit Ausnahme der § 1 und § 2 am 15. Jänner 2018 in Kraft. § 1 und § 2 treten mit dem der Kundmachung folgenden Tag in Kraft.
@@ -496,9 +496,10 @@ Der Bundesminister für Finanzen hat jährlich zu prüfen, ob die Summe der vere
 - 7. § 5 Abs. 3, § 7 Abs. 1 zweiter und dritter Satz, Abs. 2a mit 17. September 2024 und
 - 8. § 2 Z 1 lit. b sublit. dd, § 6 Abs. 6a, § 9 Abs. 4 Z 7d, 7f und 7g, Abs. 9 Z 4 bis 8, § 10a Abs. 3 und 3a mit 10. Dezember 2024.
 Die Änderungen in § 5 Abs. 1 Z 2, Z 3 lit. c und d und Z 3a sind auf Meldungen anzuwenden, die nach dem 30. Juni 2024 übermittelt werden.
+(10) Die §§ 1 Abs. 2 Z 4a, 5 Abs. 5, 5a Abs. 1 Z 1 und 2 sowie 6 Abs. 2a in der Fassung des Gesellschaftsrechts-Änderungsgesetzes 2023, BGBl. I Nr. 179/2023, treten mit 1. April 2024 in Kraft.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40254707","since":"2023-08-01","amended_by":"BGBl. I Nr. 97/2023"} -->
+<!-- {"label":"§ 20","id":"NOR40258443","since":"2023-12-31","amended_by":"BGBl. I Nr. 179/2023"} -->
 
 **Verweisungen**
 § 20. (1) Soweit in diesem Bundesgesetz auf folgende Gesetze verwiesen wird, sind diese, wenn nicht Anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden:
@@ -529,7 +530,9 @@ Die Änderungen in § 5 Abs. 1 Z 2, Z 3 lit. c und d und Z 3a sind auf Meldungen
 - 25. Grunderwerbsteuergesetz 1987 (GrEStG 1987), BGBl. Nr. 309/1987,
 - 26. Bundesgesetz über die Organisation, Aufgaben und Befugnisse des Verfassungsschutzes (Staatsschutz- und Nachrichtendienst-Gesetz – SNG), BGBl. I Nr. 5/2016;
 - 27. Bundesgesetz zur Verbesserung der Sozialbetrugsbekämpfung (Sozialbetrugsbekämpfungsgesetz – SBBG), BGBl. I Nr. 113/2015,
-- 28. Bundesgesetz über Regelungen zur Erleichterung des elektronischen Verkehrs mit öffentlichen Stellen (EGovernment-Gesetz – E-GovG), BGBl. I Nr. 10/2004.
+- 28. Bundesgesetz über Regelungen zur Erleichterung des elektronischen Verkehrs mit öffentlichen Stellen (EGovernment-Gesetz – E-GovG), BGBl. I Nr. 10/2004;
+- 29. Gesetz vom 6. März 1906 über Gesellschaften mit beschränkter Haftung (GmbH-Gesetz – GmbHG), RGBl. Nr. 58/1906,
+- 30. Bundesgesetz über die Flexible Kapitalgesellschaft (Flexible-Kapitalgesellschafts-Gesetz – FlexKapGG), BGBl. I Nr. 179/2023.
 (1a) Soweit in diesem Bundesgesetz auf folgende Verordnungen verwiesen wird, sind diese, wenn nicht Anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden:
 - 1. WFA-Finanzielle-Auswirkungen-Verordnung (WFA-FinAV), BGBl. II Nr. 490/2012.
 (2) Soweit in diesem Bundesgesetz auf Richtlinien der Europäischen Union verwiesen wird, sind diese, wenn nicht Anderes angeordnet ist, in der nachfolgend genannten Fassung anzuwenden:
