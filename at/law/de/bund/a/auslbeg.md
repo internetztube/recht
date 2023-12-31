@@ -262,14 +262,15 @@ festlegen. Er hat dabei die allgemeine Lage und Entwicklung des Arbeitsmarktes, 
 § 12. Besonders hochqualifizierte Ausländer, welche die erforderliche Mindestpunkteanzahl für die in Anlage A angeführten Kriterien erreichen, werden zu einer Beschäftigung als Schlüsselkraft zugelassen, wenn die beabsichtigte Beschäftigung ihrer Qualifikation und den sonstigen für die Erreichung der Mindestpunkteanzahl maßgeblichen Kriterien entspricht und sinngemäß die Voraussetzungen des § 4 Abs. 1 mit Ausnahme der Z 1 erfüllt sind. Die Arbeitsmarktprüfung im Einzelfall entfällt.
 
 ## § 12a
-<!-- {"label":"§ 12a","id":"NOR40127898","since":"2011-07-01","amended_by":"BGBl. I Nr. 25/2011"} -->
+<!-- {"label":"§ 12a","id":"NOR40257948","since":"2023-12-31","amended_by":"BGBl. I Nr. 175/2023"} -->
 
 **Fachkräfte in Mangelberufen**
-§ 12a. Ausländer werden in einem in der Fachkräfteverordnung (§ 13) festgelegten Mangelberuf zu einer Beschäftigung als Fachkraft zugelassen, wenn sie
+§ 12a. (1) Ausländer werden in einem in der Fachkräfteverordnung (§ 13) festgelegten Mangelberuf zu einer Beschäftigung als Fachkraft zugelassen, wenn sie
 - 1. eine einschlägige abgeschlossene Berufsausbildung nachweisen können,
 - 2. die erforderliche Mindestpunkteanzahl für die in Anlage B angeführten Kriterien erreichen,
 - 3. für die beabsichtigte Beschäftigung das ihnen nach Gesetz, Verordnung oder Kollektivvertrag zustehende Mindestentgelt zuzüglich einer betriebsüblichen Überzahlung erhalten und
 sinngemäß die Voraussetzungen des § 4 Abs. 1 mit Ausnahme der Z 1 erfüllt sind. Die Arbeitsmarktprüfung im Einzelfall entfällt.
+(2) Für Berufe im Bereich des öffentlichen Verkehrs gilt Abs. 1 Z 1 mit einer vorliegenden Berechtigung nach den einschlägigen eisenbahn- oder verkehrsrechtlichen Bestimmungen oder einer abgeschlossenen Berufsausbildung (mindestens einem Lehrabschluss oder Abschluss einer höheren Schule entsprechend), die für die Erlangung dieser Berechtigung notwendig ist, als erfüllt.
 
 ## § 12b
 <!-- {"label":"§ 12b","id":"NOR40245602","since":"2022-10-01","amended_by":"BGBl. I Nr. 106/2022"} -->
@@ -301,10 +302,12 @@ und sinngemäß die Voraussetzungen des § 4 Abs. 1 mit Ausnahme der Z 1 erfüll
 - 4. sinngemäß die Voraussetzungen des § 4 Abs. 1 mit Ausnahme der Z 1 erfüllt sind, wobei die Arbeitsmarktprüfung im Einzelfall entfällt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40210433","since":"2019-01-01","amended_by":"BGBl. I Nr. 94/2018"} -->
+<!-- {"label":"§ 13","id":"NOR40257949","since":"2023-12-31","amended_by":"BGBl. I Nr. 175/2023"} -->
 
 **Fachkräfteverordnung**
 § 13. (1) Die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz legt im Falle eines längerfristigen Arbeitskräftebedarfs, der aus dem im Inland verfügbaren Arbeitskräftepotenzial nicht abgedeckt werden kann, zur Sicherung des Wirtschafts- und Beschäftigungsstandortes im Einvernehmen mit der Bundesministerin für Digitalisierung und Wirtschaftsstandort durch Verordnung für das nächstfolgende Kalenderjahr Mangelberufe fest, in denen Ausländer als Fachkräfte gemäß § 12a für eine Beschäftigung im gesamten Bundesgebiet oder in bestimmten Bundesländern zugelassen werden können. Als Mangelberufe kommen Berufe in Betracht, für die bundesweit oder in bestimmten Bundesländern pro gemeldeter offener Stelle höchstens 1,5 Arbeitsuchende vorgemerkt (Stellenandrangsziffer) sind. Berufe mit einer Stellenandrangsziffer bis zu 1,8 können berücksichtigt werden, wenn weitere objektivierbare Mangelindikatoren, insbesondere eine erhöhte Ausbildungsaktivität der Betriebe festgestellt werden oder der betreffende Beschäftigungszweig eine überdurchschnittlich steigende Lohnentwicklung aufweist. Die von Arbeitskräfteüberlassern gemäß § 3 Abs. 2 AÜG gemeldeten offenen Stellen sind bei der Ermittlung der Stellenandrangsziffer gesondert auszuweisen.
+(Anm.: Abs. 1a wurde nicht vergeben)
+(1b) Im Bereich des Personenverkehrs und Güterverkehrs auf der Schiene können außerdem Berufe berücksichtigt werden, die – ungeachtet der Stellenandrangsziffer – für die Erbringung und den Ausbau von Dienstleistungen im öffentlichen Verkehr zur Unterstützung der Mobilitätswende erforderlich sind.
 (2) Ein vom Verwaltungsrat des Arbeitsmarktservice Österreich gemäß den Bestimmungen des Arbeitsmarktservicegesetzes, BGBl. I Nr. 313/1994, einzurichtender Ausschuss kann nach Maßgabe des Abs. 1 einvernehmlich Vorschläge für die Festlegung von Mangelberufen erstatten. Wird kein Einvernehmen erzielt, können die Vertreter der Arbeitnehmer und der Arbeitgeber gesonderte Vorschläge erstatten.
 (3) In der Verordnung gemäß Abs. 1 können unter Bedachtnahme auf die Lage und Entwicklung des Arbeitsmarktes Höchstzahlen festgelegt werden. Diese gelten für die Zulassung von Fachkräften in Mangelberufen, die ausschließlich für bestimmte Bundesländer festgelegt wurden.
 (4) Unbeschadet der Regelungen des § 12 kann die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz im Einvernehmen mit der Bundesministerin für Digitalisierung und Wirtschaftsstandort darüber hinaus im Falle eines anhaltend dringenden Bedarfs an Arbeitskräften in besonders hochqualifizierten Beschäftigungsbereichen durch Verordnung für das nächstfolgende Kalenderjahr festlegen, dass Ausländer mit bestimmten tertiären Ausbildungen in diesen Beschäftigungsbereichen als besonders Hochqualifizierte nach Maßgabe des § 12 und der Anlage A zugelassen werden können, wobei die erforderliche Mindestpunkteanzahl um 5 Punkte herabgesetzt wird.
@@ -740,7 +743,7 @@ beschäftigt.
 § 33b. Soweit in diesem Bundesgesetz auf natürliche Personen bezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung der Bezeichnung auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40253984","since":"2023-07-20","amended_by":"BGBl. I Nr. 84/2023"} -->
+<!-- {"label":"§ 34","id":"NOR40257950","since":"2023-12-31","amended_by":"BGBl. I Nr. 175/2023"} -->
 
 **Wirksamkeitsbeginn**
 § 34. (1) § 32 Abs. 1 tritt mit 1. August 1990, die übrigen Bestimmungen (Anm.: in der Fassung des Bundesgesetzes BGBl. Nr. 450/1990) treten mit 1. Oktober 1990 in Kraft.
@@ -801,6 +804,7 @@ beschäftigt.
 (56) § 4 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 168/2022 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (57) § 1 Abs. 2 lit. k, § 12d und die Anlagen A, B, C und D in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2023 treten mit Ablauf des Tages der Kundmachung in Kraft.
 (58) § 4 Abs. 3 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2022 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(59) Die §§ 12a und 13 Abs. 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 175/2023 treten mit Ablauf des Tages der Kundmachung in Kraft.
 ________________________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
