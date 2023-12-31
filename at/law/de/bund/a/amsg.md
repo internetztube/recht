@@ -1090,7 +1090,7 @@ Hinsichtlich der Beamten und Bediensteten des Arbeitsmarktservice, die mit Aufga
 § 77. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich § 41 Abs. 1 und 4, § 42, § 48 Abs. 5 und 6, § 49 Abs. 1, § 61 Abs. 1 1. Satz, § 62 Abs. 1, 2 und 3 und § 70 der Bundesminister für Finanzen, hinsichtlich § 61 Abs. 2, § 62 Abs. 4 und § 66 Abs. 2 der Bundesminister für wirtschaftliche Angelegenheiten, hinsichtlich § 61 Abs. 1, soweit es Gerichts- und Justizverwaltungsabgaben betrifft, und § 62 Abs. 5 der Bundesminister für Justiz, hinsichtlich § 61 Abs. 1, soweit es Bundesverwaltungsabgaben betrifft, und § 65 der Bundeskanzler, hinsichtlich § 37e Abs. 3, § 40 Abs. 2, § 43 Abs. 4, 5 und 6, § 44 Abs. 2, § 45 Abs. 2, § 47 Abs. 2 und 3 und § 48 Abs. 2 der Bundesminister für Arbeit und Soziales im Einvernehmen mit dem Bundesminister für Finanzen und hinsichtlich der übrigen Bestimmungen der Bundesminister für Arbeit und Soziales betraut.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40257471","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
+<!-- {"label":"§ 78","id":"NOR40259114","since":"2023-12-31","amended_by":"BGBl. I Nr. 174/2023"} -->
 
 **Inkrafttreten**
 § 78. (1) Dieses Bundesgesetz tritt mit Ausnahme der §§ 5 Abs. 4, 7 Abs. 4 Z 5 und 6, 13 Abs. 1, 15 Abs. 2, 20 Abs. 2, 54 Abs. 3 und 4, 62 Abs. 2 bis 4, 69 und 75 am 1. Juli 1994 in Kraft.
@@ -1146,6 +1146,7 @@ Hinsichtlich der Beamten und Bediensteten des Arbeitsmarktservice, die mit Aufga
 (49) § 37b Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 188/2022 tritt mit 1. Jänner 2023 in Kraft.
 (50) § 37e Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 229/2022 tritt mit 1. Jänner 2023 in Kraft.
 (51) § 37b Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2023 tritt mit 1. Oktober 2023 in Kraft. § 37b Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 61/2023 tritt mit 1. Juli 2023 in Kraft.
+(51) § 38a in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2023 tritt mit 1. Jänner 2024 in Kraft.
 (52) § 50 Abs. 1 in der Fassung des Budgetbegleitgesetzes 2024, BGBl. I Nr. 152/2023, tritt mit 1. Jänner 2024 in Kraft.
 
 ## § 79
