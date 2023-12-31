@@ -22,8 +22,8 @@ language_status: "official"
 
 § 2. Zuwiderhandeln gegen das Verbot des § 1 wird als Übertretung vom Gericht mit Geld bis zu 2000 S oder mit Freiheitsstrafe bis zu zwei Monaten bestraft.
 
-## § 3
-<!-- {"label":"§ 3","id":"NOR12058271","since":"1946-01-15"} -->
+## § 4
+<!-- {"label":"§ 4","id":"NOR40258124","since":"2023-12-31","amended_by":"BGBl. I Nr. 177/2023"} -->
 
-§ 3. (1) Dieses Gesetz tritt am 15. Jänner 1946 in Kraft.
-(2) Mit der Vollziehung dieses Gesetzes ist das Bundesministerium für Justiz betraut.
+§ 4. (1) Dieses Gesetz tritt am 15. Jänner 1946 in Kraft.
+(2) § 2 und § 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 177/2023 treten mit 1. Jänner 2024 in Kraft.
