@@ -590,10 +590,11 @@ gemäß BGBl. II Nr. 132/2023 ab 1.5.2023: 2,40 Euro)
 - 3. die Verordnung des Bundesministeriums für Justiz vom 31. Oktober 1947, BGBl. Nr. 260, über den Notariatstarif, in der Fassung der Verordnungen vom 28. November 1949, BGBl. Nr. 281, vom 22. Mai 1951, BGBl. Nr. 120, und vom 19. Juli 1963, BGBl. Nr. 209.
 
 ## § 36a
-<!-- {"label":"§ 36a","id":"NOR40192168","since":"2017-04-13","amended_by":"BGBl. I Nr. 40/2017"} -->
+<!-- {"label":"§ 36a","id":"NOR40258437","since":"2023-12-31","amended_by":"BGBl. I Nr. 179/2023"} -->
 
 **Inkrafttreten und Übergangsbestimmungen ab 1. Juli 2017**
-§ 36a. § 5 Abs. 8 dritter Satz und Abs. 8a in der Fassung des Deregulierungsgesetzes 2017, BGBl. I Nr. 40/2017, tritt mit 1. Juli 2017 in Kraft und ist auf Beurkundungen und Beglaubigungen anzuwenden, die nach dem 30. Juni 2017 vorgenommen werden.
+§ 36a. (1) § 5 Abs. 8 dritter Satz und Abs. 8a in der Fassung des Deregulierungsgesetzes 2017, BGBl. I Nr. 40/2017, tritt mit 1. Juli 2017 in Kraft und ist auf Beurkundungen und Beglaubigungen anzuwenden, die nach dem 30. Juni 2017 vorgenommen werden.
+(2) § 5 Abs. 8a in der Fassung des Gesellschaftsrechts-Änderungsgesetzes 2023, BGBl. I Nr. 179/2023, tritt mit 1. Jänner 2024 in Kraft und ist auf Beurkundungen und Beglaubigungen anzuwenden, die nach dem 31. Dezember 2023 vorgenommen werden.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12029203","since":"1974-01-01"} -->
