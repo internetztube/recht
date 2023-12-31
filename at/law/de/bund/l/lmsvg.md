@@ -1084,7 +1084,7 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 (3) Sofern Erkenntnisse oder Beschlüsse der Verwaltungsgerichte der Länder Entscheidungen über den Ersatz der Kosten von Untersuchungen zum Inhalt haben, steht der Agentur gemäß Art. 133 Abs. 8 BVG das Recht zu, Revision wegen Rechtswidrigkeit an den Verwaltungsgerichtshof zu erheben.
 
 ## § 95
-<!-- {"label":"§ 95","id":"NOR40240896","since":"2022-01-01","amended_by":"BGBl. I Nr. 256/2021"} -->
+<!-- {"label":"§ 95","id":"NOR40256781","since":"2023-12-31","amended_by":"BGBl. I Nr. 186/2023"} -->
 
 **5. Hauptstück**
 **Schlussbestimmungen**
@@ -1157,6 +1157,10 @@ Das Kontrollsystem für Erzeugnisse aus biologischer Landwirtschaft gemäß Z 1 
 (32) Die Verordnung über Säuglingsanfangsnahrung und Folgenahrung, BGBl. II Nr. 68/2008 in der Fassung der Verordnung BGBl. II Nr. 109/2014, tritt mit 22. Februar 2022 außer Kraft.
 (33) Die §§ 47, 48, 49, 50, 51 und 66 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 256/2021 sowie der Entfall des § 61a treten mit 1. Jänner 2022 in Kraft.
 (34) § 8 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 256/2021 tritt mit 22. Februar 2022 in Kraft.
+(35) Das Inhaltsverzeichnis sowie die Anlage treten mit 1. Jänner 2024 in Kraft; gleichzeitig tritt § 59 außer Kraft.
+(36) § 3 Z 9, § 8 Abs. 1, § 10 Abs. 1, 4 und 5, § 18 Abs. 2, § 25a Abs. 1 bis 3, § 30 Abs. 1 samt Überschrift einschließlich im Inhaltsverzeichnis, § 31 Abs. 1, § 32 Abs. 1, § 34, § 44 Abs. 1, § 49 samt Überschrift, § 51 Abs. 2, § 58 Abs. 5, § 62, § 66 Abs. 1 und 2, § 75 Abs. 1 Z 3, § 90 Abs. 3 Z 2 und Abs. 4 Z 5 sowie § 107 Z 6 und 7 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 171/2023 treten mit 1. Jänner 2024 in Kraft.
+(37) § 24 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt mit 1. Jänner 2024 außer Kraft.
+(38) Die Verordnung über den Betrieb der Kommunikationsplattform Verbrauchergesundheit (KVGV), BGBl. II Nr. 301/2017, tritt mit 1. Jänner 2024 außer Kraft.
 
 ## § 96
 <!-- {"label":"§ 96","id":"NOR40074193","since":"2006-01-21"} -->
