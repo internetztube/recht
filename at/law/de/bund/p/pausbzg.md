@@ -19,14 +19,13 @@ language_status: "official"
 § 1. Die Zweckzuschüsse an die Länder dienen der Unterstützung im Bereich von Ausbildungen zu den Gesundheits- und Krankenpflegeberufen nach dem Gesundheits- und Krankenpflegegesetz – GuKG, BGBl. I Nr. 108/1997, sowie den Sozialbetreuungsberufen nach Art. 1 Abs. 2 Z 1 und 2 der Vereinbarung gemäß Art. 15a BVG zwischen dem Bund und den Ländern über Sozialbetreuungsberufe, BGBl. I Nr. 55/2005, mit dem Ziel, strukturelle und finanzielle Anreize zu setzen, um diese Ausbildungen attraktiver zu gestalten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40248411","since":"2022-12-07","amended_by":"BGBl. I Nr. 185/2022"} -->
+<!-- {"label":"§ 2","id":"NOR40259047","since":"2023-12-31","amended_by":"BGBl. I Nr. 170/2023"} -->
 
 **Mittelbereitstellung**
-§ 2. (1) Der Bund stellt den Ländern zur Erreichung der in § 1 genannten Ziele für die in § 3 festgelegten Maßnahmen für den Zeitraum von 1. September 2022 bis 31. August 2025 gemäß den §§ 12 und 13 des Finanz-Verfassungsgesetzes 1948 (FVG 1948), BGBl. Nr. 45/1948, insgesamt 264 Millionen Euro zur Verfügung. Die Zahlungen erfolgen in Teilbeträgen
-- 1. für das Jahr 2022 in Höhe von 50 Millionen Euro,
-- 2. für das Jahr 2023 in Höhe von 88 Millionen Euro,
-- 3. für das Jahr 2024 in Höhe von 88 Millionen Euro und
-4. für das Jahr 2025 in Höhe von 38 Millionen Euro.(2) Die Verteilung der Zweckzuschüsse auf die Länder erfolgt nach dem gemäß § 10 Abs. 7 Finanzausgleichsgesetz 2017 – FAG 2017, BGBl. I Nr. 116/2016, oder einem diesem nachfolgenden Finanzausgleichsgesetz, für das jeweilige Kalenderjahr ermittelten Schlüssel der Wohnbevölkerung.
+§ 2. (1) Der Bund stellt den Ländern zur Erreichung der in § 1 genannten Ziele für die in § 3 festgelegten Maßnahmen für den Zeitraum von 1. September 2022 bis 31. Dezember 2023 gemäß den §§ 12 und 13 des Finanz-Verfassungsgesetzes 1948 (FVG 1948), BGBl. Nr. 45/1948, insgesamt 138 Millionen Euro zur Verfügung. Die Zahlungen erfolgen in Teilbeträgen
+- 1. für das Jahr 2022 in Höhe von 50 Millionen Euro und
+- 2. für das Jahr 2023 in Höhe von 88 Millionen Euro.
+(2) Die Verteilung der Zweckzuschüsse auf die Länder erfolgt nach dem gemäß § 10 Abs. 7 Finanzausgleichsgesetz 2017 – FAG 2017, BGBl. I Nr. 116/2016, oder einem diesem nachfolgenden Finanzausgleichsgesetz, für das jeweilige Kalenderjahr ermittelten Schlüssel der Wohnbevölkerung.
 (3) Der Bund beteiligt sich mit den Zweckzuschüssen an den Ausgaben der Länder für Maßnahmen gemäß § 3 zu zwei Drittel der Aufwendungen.
 
 ## § 3
@@ -43,21 +42,17 @@ language_status: "official"
 - 3. sonstige Maßnahmen zur Attraktivierung der Ausbildung für Auszubildende zu den Gesundheits- und Krankenpflegeberufen, sofern diese Maßnahmen ab 1. Jänner 2023 eingeführt werden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40246040","since":"2022-07-20"} -->
+<!-- {"label":"§ 4","id":"NOR40259048","since":"2023-12-31","amended_by":"BGBl. I Nr. 170/2023"} -->
 
 **Berichtswesen**
-§ 4. Die Länder sind verpflichtet, dem Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz einen Vorhabensbericht über die geplanten Maßnahmen für das Folgejahr, in dem die damit verbundenen Kosten nachvollziehbar darzustellen sind, zu übermitteln. Erstmals ist der Vorhabensbericht für das Jahr 2023 bis 31. Dezember 2022 zu übermitteln. In den darauffolgenden Jahren sind die Vorhabensberichte bis 31. Oktober des jeweiligen Kalenderjahres zu übermitteln.
+§ 4. Die Länder sind verpflichtet, dem Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz einen Vorhabensbericht über die geplanten Maßnahmen für das Folgejahr, in dem die damit verbundenen Kosten nachvollziehbar darzustellen sind, zu übermitteln. Erstmals ist der Vorhabensbericht für das Jahr 2023 bis 31. Dezember 2022 zu übermitteln.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40248413","since":"2022-12-07","amended_by":"BGBl. I Nr. 185/2022"} -->
+<!-- {"label":"§ 5","id":"NOR40259049","since":"2023-12-31","amended_by":"BGBl. I Nr. 170/2023"} -->
 
 **Pflegeausbildungsdatenbank und Statistik**
 § 5. (1) Die Gesundheit Österreich GmbH hat im Auftrag des Bundesministeriums für Soziales, Gesundheit, Pflege und Konsumentenschutz eine Pflegeausbildungsdatenbank zum Zweck der Erstellung von Ausbildungsstatistiken einzurichten und ab dem Jahr 2023 zu führen.
-(2) Die Länder haben die ihr Land betreffenden und für die Erstellung der Ausbildungsstatistiken erforderlichen statistischen Daten gemäß Abs. 3 jährlich im Nachhinein
-- 1. bis 30. Juni 2023 für das Jahr 2022,
-- 2. bis 30. Juni 2024 für das Jahr 2023,
-- 3. bis 30. Juni 2025 für das Jahr 2024
-unentgeltlich, vollständig und auf elektronischem Weg an die Gesundheit Österreich GmbH zu übermitteln.
+(2) Die Länder haben die ihr Land betreffenden und für die Erstellung der Ausbildungsstatistiken erforderlichen statistischen Daten gemäß Abs. 3 für die Jahre 2022 und 2023 bis zum 30. Juni des Folgejahres unentgeltlich, vollständig und auf elektronischem Weg an die Gesundheit Österreich GmbH zu übermitteln.
 (3) Die Länder haben für jede Ausbildungseinrichtung im jeweiligen Land folgende Daten zur Einspeisung in die Pflegeausbildungsdatenbank zu übermitteln:
 - 1. Anzahl der Ausbildungsplätze pro Ausbildungsjahr,
 - 2. Anzahl der Auszubildenden,
@@ -72,24 +67,24 @@ unentgeltlich, vollständig und auf elektronischem Weg an die Gesundheit Österr
 (6) Der Bundesminister bzw. die Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz hat der Gesundheit Österreich GmbH den Aufwand für die Erfüllung ihrer Aufgaben aus Mitteln der Zweckzuschüsse zu ersetzen. Dadurch verringert sich die Höhe der Zweckzuschüsse nach § 2 Abs. 1.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40246042","since":"2022-07-20"} -->
+<!-- {"label":"§ 6","id":"NOR40259050","since":"2023-12-31","amended_by":"BGBl. I Nr. 170/2023"} -->
 
 **Auszahlung**
 § 6. (1) Die Auszahlung der Zweckzuschüsse gemäß § 2 erfolgt bis spätestens 30. November des jeweiligen Kalenderjahres.
 (2) Voraussetzung für die Auszahlung ab dem Jahr 2023 sind die Vorlage des Vorhabensberichts gemäß § 4, der Abrechnungsunterlage gemäß § 7 sowie die vollständige Einspeisung der statistischen Daten in die Pflegeausbildungsdatenbank gemäß § 5. Nachfristsetzungen durch den Bund sind auf begründetes Ansuchen der Länder zulässig.
-(3) Wird von einem Land der Zweckzuschuss für die Kalenderjahre 2022 und 2023 nicht verausgabt, so kann dieser in das jeweilige Folgejahr übertragen werden. Für den nicht verausgabten Zweckzuschuss des Kalenderjahres 2024 ist die Übertragung bis längstens 31. August 2025 zulässig.
+(3) Wird von einem Land der Zweckzuschuss für das Kalenderjahr 2022 nicht verausgabt, so kann dieser in das Folgejahr übertragen werden. Wird von einem Land der Zweckzuschuss für das Kalenderjahr 2023 nicht verausgabt, so ist dieser nicht zurückzuzahlen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40246043","since":"2022-07-20"} -->
+<!-- {"label":"§ 7","id":"NOR40259051","since":"2023-12-31","amended_by":"BGBl. I Nr. 170/2023"} -->
 
 **Abrechnung**
-§ 7. (1) Die Abrechnung ist anhand einer vom Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz zur Verfügung zu stellenden Abrechnungsunterlage durchzuführen. Jährlich ist eine Zwischenabrechnung im Folgejahr für das jeweilige Vorjahr, beginnend mit dem Jahr 2022 und somit erstmalig im Jahr 2023, vom Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz oder von einer von diesem zu beauftragenden Stelle durchzuführen. Im Jahr 2025 ist eine Endabrechnung durchzuführen.
+§ 7. (1) Die Abrechnung ist anhand einer vom Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz zur Verfügung zu stellenden Abrechnungsunterlage durchzuführen. Für die Jahre 2022 und 2023 ist eine Abrechnung im Folgejahr für das jeweilige Vorjahr, beginnend mit dem Jahr 2022 und somit erstmalig im Jahr 2023, vom Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz oder von einer von diesem zu beauftragenden Stelle durchzuführen.
 (2) Die Abrechnungsunterlage gemäß Abs. 1 hat zu enthalten:
 - 1. Erklärung der widmungsgemäßen Verwendung, die in geeigneter Weise die Mittelverwendung im Sinne des § 3 schriftlich zu belegen hat, und
 - 2. Angaben zu den Auswirkungen der Maßnahmen in Hinblick auf die Zielerreichung.
-(3) Die Länder haben die ausgefüllte Abrechnungsunterlage für die Zwischenabrechnungen jährlich bis spätestens 30. Juni des Folgejahres, somit erstmalig bis spätestens 30. Juni 2023, für die Endabrechnung bis spätestens 31. Oktober 2025, dem Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz zu übermitteln.
-(4) Nicht widmungsgemäß verwendete oder mit Ablauf des 31. August 2025 nicht verbrauchte Mittel sind dem Bund zurückzuzahlen. Die zurückzuzahlenden Beträge können auch mit künftig fälligen Beträgen gemäß § 2 aufgerechnet werden.
-(5) Abrechenbar sind Leistungen der Länder gemäß § 3, die zwischen 1. September 2022 und 31. August 2025 erbracht werden. Leistungen gemäß § 3 Abs. 3 Z 3 sind abrechenbar, sofern sie zwischen 1. Jänner 2023 und 31. August 2025 erbracht werden.
+(3) Die Länder haben die ausgefüllte Abrechnungsunterlage für die Abrechnungen jährlich bis spätestens 30. Juni des Folgejahres, somit erstmalig bis spätestens 30. Juni 2023, dem Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz zu übermitteln.
+(4) Nicht widmungsgemäß verwendete oder mit Ablauf des 31. Dezember 2023 nicht verbrauchte Mittel sind mit künftig fälligen Zweckzuschüssen gemäß § 2 Abs. 2 Pflegefondsgesetz, BGBl. I Nr. 57/2011 in der Fassung des Bundesgesetzes BGBl. I Nr. 170/2023, aufzurechnen.
+(5) Abrechenbar sind Leistungen der Länder gemäß § 3, die zwischen 1. September 2022 und 31. Dezember 2023 erbracht werden. Leistungen gemäß § 3 Abs. 3 Z 3 sind abrechenbar, sofern sie zwischen 1. Jänner 2023 und 31. Dezember 2023 erbracht werden.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40246044","since":"2022-07-20"} -->
@@ -111,8 +106,9 @@ unentgeltlich, vollständig und auf elektronischem Weg an die Gesundheit Österr
 § 10. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister bzw. die Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz, im Hinblick auf den § 5 im Einvernehmen mit dem Bundesminister bzw. der Bundesministerin für Finanzen, betraut.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40248414","since":"2022-12-07","amended_by":"BGBl. I Nr. 185/2022"} -->
+<!-- {"label":"§ 11","id":"NOR40259052","since":"2023-12-31","amended_by":"BGBl. I Nr. 170/2023"} -->
 
 **Inkrafttreten**
 § 11. (1) Dieses Bundesgesetz tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (2) Der Titel, § 1, § 2 Abs. 1, § 3 Abs. 1 Z 1 sowie § 5 Abs. 3 Z 6 bis 8 in der Fassung des Budgetbegleitgesetzes 2023, BGBl. I Nr. 185/2022, treten mit Ablauf des Tages der Kundmachung in Kraft.
+(3) Der Titel, § 2 Abs. 1, § 4, § 5 Abs. 2, § 6 Abs. 3 sowie § 7 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 170/2023 treten mit Ablauf des Tages der Kundmachung in Kraft.
