@@ -74,9 +74,11 @@ language_status: "official"
 § 3c. Die Strafbarkeit der in den §§ 3a und 3b bezeichneten Handlungen erlischt, wenn der Schuldige aus eigenem Antrieb, ehe die Behörde sein Verschulden erfährt, alles, was ihm von der Organisation oder Verbindung und ihren Plänen bekannt ist, zu einer Zeit, da es noch geheim war und ein Schaden verhütet werden konnte, der Behörde entdeckt.
 
 ## Art. 1 § 3d
-<!-- {"label":"Art. 1 § 3d","id":"NOR12013802","since":"1992-03-20","amended_by":"BGBl. Nr. 148/1992"} -->
+<!-- {"label":"Art. 1 § 3d","id":"NOR40258106","since":"2023-12-31","amended_by":"BGBl. I Nr. 177/2023"} -->
 
-§ 3d. Wer öffentlich oder vor mehreren Leuten, in Druckwerken, verbreiteten Schriften oder bildlichen Darstellungen zu einer der nach § 1 oder § 3 verbotenen Handlungen auffordert, aneifert oder zu verleiten sucht, insbesondere zu diesem Zweck die Ziele der NSDAP, ihre Einrichtungen oder Maßnahmen verherrlicht oder anpreist, wird, sofern sich darin nicht ein schwerer verpöntes Verbrechen darstellt, mit Freiheitsstrafe von fünf bis zu zehn Jahren, bei besonderer Gefährlichkeit des Täters oder der Betätigung bis zu zwanzig Jahren, bestraft.
+**Aufforderung zu nationalsozialistischer Wiederbetätigung**
+§ 3d. (1) Wer öffentlich oder vor mehreren Menschen, in Druckwerken, verbreiteten Schriften oder bildlichen Darstellungen zu einer der nach § 1 oder § 3 verbotenen Handlungen auffordert, aneifert oder zu verleiten sucht, insbesondere zu diesem Zweck die Ziele der NSDAP, ihre Einrichtungen oder Maßnahmen verherrlicht oder anpreist, ist, sofern er nicht nach einer anderen Bestimmung mit strengerer Strafe bedroht ist, mit Freiheitsstrafe von fünf bis zu zehn Jahren zu bestrafen.
+(2) Bei besonderer Gefährlichkeit des Täters oder der Betätigung ist der Täter mit Freiheitsstrafe von zehn bis zu zwanzig Jahren zu bestrafen.
 
 ## Art. 1 § 3e
 <!-- {"label":"Art. 1 § 3e","id":"NOR12013799","since":"1992-03-20","amended_by":"BGBl. Nr. 148/1992"} -->
@@ -100,9 +102,9 @@ language_status: "official"
 § 3h. Nach § 3g wird auch bestraft, wer in einem Druckwerk, im Rundfunk oder in einem anderen Medium oder wer sonst öffentlich auf eine Weise, daß es vielen Menschen zugänglich wird, den nationalsozialistischen Völkermord oder andere nationalsozialistische Verbrechen gegen die Menschlichkeit leugnet, gröblich verharmlost, gutheißt oder zu rechtfertigen sucht.
 
 ## Art. 1 § 3i
-<!-- {"label":"Art. 1 § 3i","id":"NOR12013804","since":"1992-03-20","amended_by":"BGBl. Nr. 148/1992"} -->
+<!-- {"label":"Art. 1 § 3i","id":"NOR40258111","since":"2023-12-31","amended_by":"BGBl. I Nr. 177/2023"} -->
 
-§ 3i. Wer von einem Unternehmen der in §§ 3a, 3b, 3d oder 3e bezeichneten Art oder von einer Person, die sich in ein solches Unternehmen eingelassen hat, zu einer Zeit, in der ein Schaden verhütet werden konnte, glaubhafte Kenntnis erhält und es vorsätzlich unterläßt, der Behörde Anzeige zu erstatten, obgleich er sie machen konnte, ohne sich, seine Angehörigen (§ 216 St. G.) oder unter seinem gesetzlichen Schutze stehende Personen einer Gefahr auszusetzen, wird mit Freiheitsstrafe von einem bis zu zehn Jahren bestraft.
+§ 3i. Wer von einem Unternehmen der in §§ 3a, 3b, 3d oder 3e bezeichneten Art oder von einer Person, die sich in ein solches Unternehmen eingelassen hat, zu einer Zeit, in der ein Schaden verhütet werden konnte, glaubhafte Kenntnis erhält und es vorsätzlich unterläßt, der Behörde Anzeige zu erstatten, obgleich er sie machen konnte, ohne sich, seine Angehörigen (§ 72 StGB) oder unter seinem gesetzlichen Schutze stehende Personen einer Gefahr auszusetzen, wird mit Freiheitsstrafe von einem bis zu zehn Jahren bestraft.
 
 ## Art. 1 § 3j
 <!-- {"label":"Art. 1 § 3j","id":"NOR12160076","since":"1992-03-20","amended_by":"BGBl. Nr. 148/1992"} -->
@@ -351,6 +353,12 @@ Der Nachlaß von Verbindlichkeiten, insbesondere von Steuer- und Abgabeschulden 
 § 27. (1) Der Bundespräsident kann auf Antrag der zuständigen Bundesminister Ausnahmen von der Behandlung nach den Bestimmungen der Artikel III und IV und von den in besonderen Gesetzen enthaltenen Sühnefolgen in Einzelfällen teilweise oder ganz bewilligen, wenn der Betreffende seine Zugehörigkeit zur NSDAP, zu einem ihrer Wehrverbände (SS, SA, NSKK, NSFK), zum NS-Soldatenring oder zum NS-Offiziersbund niemals mißbraucht hat, mit Sicherheit auf seine positive Einstellung zur unabhängigen Republik Österreich geschlossen werden kann und die Ausnahme im öffentlichen Interesse oder sonst aus einem besonders berücksichtigungswürdigen Grund gerechtfertigt erscheint. Ein solcher berücksichtigungswürdiger Fall liegt insbesondere bei Personen vor, die – wenn auch nicht in den Reihen der alliierten Armeen – mit der Waffe in der Hand gegen den Nationalsozialismus gekämpft haben.
 (2) Die Überreichung eines Gesuches nach Abs. (1) ist durch Anschlag bei der zuständigen Registrierungsbehörde mit der Aufforderung zu veröffentlichen, Bedenken gegen die Genehmigung des Gesuches innerhalb einer Frist von 14 Tagen nach Anschlag bekanntzugeben.
 (3) Die Überreichung des Gesuches und die darüber ergangene Entscheidung sind in den besonderen Listen anzumerken.
+
+## Art. 7 § 28
+<!-- {"label":"Art. 7 § 28","id":"NOR40258119","since":"2023-12-31","amended_by":"BGBl. I Nr. 177/2023"} -->
+
+**Inkrafttretensbestimmungen zu Novellen ab der Verbotsgesetz-Novelle 2023**
+§ 28. Der Titel, die Überschriften von § 3c, § 3i und § 3j sowie § 3a, § 3b, § 3e, § 3f, § 3g, § 3h, § 3k, § 3l, § 3m, § 3n und § 3o samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 177/2023 treten mit 1. Jänner 2024 in Kraft.
 
 ## Art. 7 § 29
 <!-- {"label":"Art. 7 § 29","id":"NOR12003506","since":"1947-02-18","amended_by":"BGBl. Nr. 25/1947"} -->
