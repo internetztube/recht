@@ -323,7 +323,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von mindestens 500,- 
 § 24. Soweit sich die in diesem Bundesgesetz verwendeten Bezeichnungen auf natürliche Personen beziehen, gilt die gewählte Form für beide Geschlechter. Bei der Anwendung dieser Bezeichnungen auf bestimmte natürliche Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40228373","since":"2020-12-23","amended_by":"BGBl. I Nr. 140/2020"} -->
+<!-- {"label":"§ 25","id":"NOR40256654","since":"2023-12-31","amended_by":"BGBl. I Nr. 186/2023"} -->
 
 **Inkrafttreten, Aufhebung von Rechtsvorschriften und Übergangsbestimmungen**
 § 25. (1) Mit Ausnahme des § 1 Abs. 5 Z 1 lit. b und Z 2 lit. h tritt dieses Bundesgesetz mit dem 1. September 2013 in Kraft. Gleichzeitig treten das Biozid-Produkte-Gesetz, BGBl. I Nr. 105/2000, und die gemäß § 46 Abs. 6 des Biozid-Produkte-Gesetzes als Bundesgesetz geltende Verordnung über das Verbot der Verwendung von Stoffen bei Vorratsschutz- und Schädlingsbekämpfungsmitteln, BGBl. Nr. 652/1993, außer Kraft. § 1 Abs. 5 Z 1 lit. b und Z 2 lit. h tritt mit dem 1. Juni 2015 in Kraft.
@@ -342,6 +342,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von mindestens 500,- 
 - 2. mit dem der Kundmachung folgenden Tag in Kraft: § 12 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2020,
 - 3. mit 16. Juli 2021 in Kraft: der Eintrag zu § 20a im Inhaltsverzeichnis, § 20a samt Überschrift und § 26 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2020,
 - 4. mit 16. Juli 2021 außer Kraft: § 15 Abs. 4.
+(13) Die Änderungen in § 1 Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 186/2023 treten mit 1. Jänner 2024 in Kraft.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40228374","since":"2021-07-16","amended_by":"BGBl. I Nr. 140/2020"} -->
