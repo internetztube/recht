@@ -312,17 +312,26 @@ S 25 bis 36, oder
 § 31. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40181461","since":"2016-06-14","amended_by":"BGBl. I Nr. 43/2016"} -->
+<!-- {"label":"§ 32","id":"NOR40258403","since":"2023-12-31","amended_by":"BGBl. I Nr. 178/2023"} -->
 
 **In-Kraft-Treten**
 § 32. (1) Dieses Bundesgesetz tritt am 18. August 2006 in Kraft.
 (2) § 24 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 43/2016 tritt mit 17. Juni 2016 in Kraft.
+(3) § 25 Abs. 1a tritt mit 1. Jänner 2024 in Kraft und ist auf Verurteilungen anzuwenden, deren Rechtskraft nach dem 31. Dezember 2023 eingetreten ist.
 
 ## § 33
 <!-- {"label":"§ 33","id":"NOR40078729","since":"2006-08-18"} -->
 
 **Vollziehung**
 § 33. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
+
+## Art. 7
+<!-- {"label":"Art. 7","id":"NOR40258404","since":"2023-12-31"} -->
+
+**Artikel 7**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 178/2023, zu § 25, BGBl. I Nr. 104/2006)**
+Mit diesem Bundesgesetz wird Art. 13i der Richtlinie (EU) 2017/1132 über bestimmte Aspekte des Gesellschaftsrechts, ABl. Nr. L 169 vom 30.06.2017 S. 46, in der Fassung der Richtlinie (EU) 2019/1151 betreffend den Einsatz digitaler Werkzeuge und Verfahren im Gesellschaftsrecht, ABl. Nr. L 186 vom 11.07.2019 S. 80, umgesetzt.
 
 ## Art. 15
 <!-- {"label":"Art. 15","id":"NOR40181462","since":"2016-06-14"} -->
