@@ -1115,7 +1115,7 @@ Anm. 1: vgl. BGBl. II Nr. 335/2023)
 (5) Das Verfahren der Übermittlung und der Zeitpunkt der erstmaligen Übermittlung sind vom Bundesminister für Finanzen im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz nach Maßgabe der technischen und organisatorischen Möglichkeiten durch Verordnung zu bestimmen. Die entsprechende Verordnung ist bis spätestens 31. Dezember 2023 zu erlassen.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40257214","since":"2023-12-23","amended_by":"BGBl. I Nr. 161/2023"} -->
+<!-- {"label":"§ 49","id":"NOR40259054","since":"2023-12-31","amended_by":"BGBl. I Nr. 170/2023"} -->
 
 **Inkrafttreten**
 § 49. (1) § 4 Abs. 1, § 5, § 9 Abs. 1 und Abs. 3 Z 2, § 12, § 13 Abs. 1, § 14a, § 17, § 25 Abs. 1, § 32 und § 47 in der Fassung des Bundesgesetzes BGBl. Nr. 201/1996 treten mit 1. Mai 1996 in Kraft.
@@ -1165,6 +1165,7 @@ Anm. 1: vgl. BGBl. II Nr. 335/2023)
 (35) § 21h Abs. 2, § 21h Abs. 6 Z 2, § 21h Abs. 9, § 21h Abs. 11, § 26 Abs. 1 Z 1 und 2 sowie § 48g Abs. 9 und 10 in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2023 treten mit 1. Juli 2023 in Kraft.
 (36) § 21c Abs. 3b sowie § 21d Abs. 2 Z 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2023 treten mit 1. November 2023 in Kraft.
 (37) § 21g Abs. 3 letzter Satz, § 21g Abs. 8, § 21h Abs. 1 erster Satz, § 21h Abs. 2 Z 2 letzter Satz, § 21h Abs. 3, § 48g Abs. 11 bis 13 sowie § 48h Abs. 1 Z 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(38) § 48d Abs. 3 tritt gleichzeitig mit dem Inkrafttreten des Finanzausgleichsgesetzes 2024, BGBl. I Nr. 168/2023 außer Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161597","since":"1995-07-01"} -->
