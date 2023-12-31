@@ -27,13 +27,14 @@ language_status: "official"
 § 2. Dieses Bundesgesetz lässt Belange des Abgabenwesens, des Datenschutzes und des Kartellrechts unberührt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40025799","since":"2002-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40258259","since":"2023-12-31","amended_by":"BGBl. I Nr. 182/2023"} -->
 
 **Begriffsbestimmungen**
 § 3. Im Sinne dieses Bundesgesetzes bedeuten:
 - 1. Dienst der Informationsgesellschaft: ein in der Regel gegen Entgelt elektronisch im Fernabsatz auf individuellen Abruf des Empfängers bereitgestellter Dienst (§ 1 Abs. 1 Z 2 Notifikationsgesetz 1999), insbesondere der Online-Vertrieb von Waren und Dienstleistungen, Online-Informationsangebote, die Online-Werbung, elektronische Suchmaschinen und Datenabfragemöglichkeiten sowie Dienste, die Informationen über ein elektronisches Netz übermitteln, die den Zugang zu einem solchen vermitteln oder die Informationen eines Nutzers speichern;
 - 2. Diensteanbieter: eine natürliche oder juristische Person oder sonstige rechtsfähige Einrichtung, die einen Dienst der Informationsgesellschaft bereitstellt;
 - 3. niedergelassener Diensteanbieter: ein Diensteanbieter, der eine Wirtschaftstätigkeit mittels einer festen Einrichtung auf unbestimmte Zeit tatsächlich ausübt, wobei das Vorhandensein und die Nutzung von technischen Mitteln und Technologien, die zur Bereitstellung des Dienstes erforderlich sind, für sich allein noch keine Niederlassung des Diensteanbieters begründen;
+- 3a. Vermittlungsdiensteanbieter: Anbieter von Vermittlungsdiensten nach Art. 3 lit. g der Verordnung (EU) 2022/2065 über einen Binnenmarkt für digitale Dienste und zur Änderung der Richtlinie 2000/31/EG (Gesetz über digitale Dienste), ABl. Nr. L 277 vom 27.10.2022, S. 1 (im Folgenden: Verordnung über digitale Dienste).
 - 4. Nutzer: eine natürliche oder juristische Person oder sonstige rechtsfähige Einrichtung, die zu beruflichen oder sonstigen Zwecken einen Dienst der Informationsgesellschaft in Anspruch nimmt, insbesondere um Informationen zu erlangen oder Informationen zugänglich zu machen;
 - 5. Verbraucher: eine natürliche Person, die zu Zwecken handelt, die nicht zu ihren gewerblichen, geschäftlichen oder beruflichen Tätigkeiten gehören;
 - 6. kommerzielle Kommunikation: Werbung und andere Formen der Kommunikation, die der unmittelbaren oder mittelbaren Förderung des Absatzes von Waren und Dienstleistungen oder des Erscheinungsbildes eines Unternehmens dienen, ausgenommen
@@ -288,7 +289,7 @@ zu veröffentlichen.
 (2) Ein Diensteanbieter ist wegen einer Verwaltungsübertretung nach § 26 Abs. 1 nicht zu bestrafen, wenn er den gesetzmäßigen Zustand innerhalb der von der Behörde gesetzten Frist herstellt.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40243575","since":"2022-04-15","amended_by":"BGBl. I Nr. 61/2022"} -->
+<!-- {"label":"§ 28","id":"NOR40258265","since":"2023-12-31","amended_by":"BGBl. I Nr. 182/2023"} -->
 
 **9. Abschnitt**
 **Vollzugs- und Schlussbestimmungen**
@@ -297,6 +298,7 @@ zu veröffentlichen.
 (2) § 21 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 34/2015 tritt mit 1. Jänner 2016 in Kraft.
 (3) § 18 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I. Nr. 148/2020 (Anm.: BGBl. I Nr. 148/2020) tritt mit 1. Jänner 2021 in Kraft und ist auf vor dem Inkrafttreten dieses Bundesgesetzes anhängig gewordene Streitigkeiten nicht anzuwenden.
 (4) § 18 Abs. 4a in der Fassung des Bundesgesetzes BGBl. I. Nr. 61/2022 (Anm.: BGBl. I Nr. 61/2022) tritt mit 1. Mai 2022 in Kraft.
+(5) Die Bezeichnungen des 5. und des 7. Abschnitts sowie §§ 13 bis 16, § 25 und § 26a samt Überschriften in der Fassung des DSABegleitgesetzes, BGBl. I Nr. 182/2023, treten mit 17. Februar 2024 in Kraft. §§ 17 bis 19 und § 24 samt Überschriften treten mit Ablauf des 16. Februar 2024 außer Kraft. § 14, § 15 und § 26a in der Fassung des DSABegleitgesetzes sind auf Verfahren anzuwenden, die nach dem 16. Februar 2024 anhängig gemacht wurden. Auf Verfahren nach § 18 Abs. 4a in der Fassung vor dem DSABegleitgesetz, die vor diesem Zeitpunkt anhängig gemacht wurden, ist diese Bestimmung weiterhin anzuwenden. § 16 in der Fassung des DSABegleitgesetzes ist auf Fälle anzuwenden, in denen die verletzende Handlung nach dem 16. Februar 2024 gesetzt wurde.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40025825","since":"2002-01-01"} -->
@@ -311,11 +313,12 @@ zu veröffentlichen.
 § 30. Mit der Vollziehung dieses Bundesgesetzes sind hinsichtlich des § 7 der Bundesminister für Verkehr, Innovation und Technologie, hinsichtlich der §§ 24 und 25 der Bundesminister für Justiz sowie hinsichtlich der übrigen Bestimmungen der Bundesminister für Justiz und der Bundesminister für Wirtschaft und Arbeit betraut.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40025827","since":"2002-01-01"} -->
+<!-- {"label":"§ 31","id":"NOR40258266","since":"2023-12-31","amended_by":"BGBl. I Nr. 182/2023"} -->
 
 **Hinweise auf Notifikation und Umsetzung**
 § 31. (1) Dieses Bundesgesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 98/34/EG, ABl. Nr. L 204 vom 21. Juli 1998, S 37, in der Fassung der Richtlinie 98/48/EG, ABl. Nr. L 217 vom 5. August 1998, S 18, der Europäischen Kommission notifiziert (Notifikationsnummer 2001/290/A).
 (2) Mit diesem Bundesgesetz wird die Richtlinie 2000/31/EG über bestimmte Aspekte des elektronischen Geschäftsverkehrs im Binnenmarkt (Richtlinie über den elektronischen Geschäftsverkehr), ABl. Nr. L 178 vom 17. Juli 2000, S 1, umgesetzt.
+(3) Die Änderung dieses Bundesgesetzes durch das DSABegleitgesetz, BGBl. I Nr. 182/2023, dient der Durchführung der Verordnung (EU) 2022/2065 über einen Binnenmarkt für digitale Dienste und zur Änderung der Richtlinie 2000/31/EG (Gesetz über digitale Dienste), ABl. Nr. L 277 vom 27.10.2022.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40168668","since":"2015-02-21"} -->
