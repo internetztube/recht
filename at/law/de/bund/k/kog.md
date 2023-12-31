@@ -924,7 +924,7 @@ Förderungen gewährt werden.
 § 43. Sämtliche in diesem Bundesgesetz verwendeten Funktionsbezeichnungen und personenbezogene Ausdrücke sind geschlechtsneutral zu verstehen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40257617","since":"2023-12-23","amended_by":"BGBl. I Nr. 163/2023"} -->
+<!-- {"label":"§ 44","id":"NOR40258349","since":"2023-12-31","amended_by":"BGBl. I Nr. 182/2023"} -->
 
 **In-Kraft-Treten**
 § 44. (1) Dieses Bundesgesetz tritt mit 1. April 2001 in Kraft.
@@ -971,6 +971,11 @@ entfallen.
 (34) § 2 Abs. 1 Z 16 und 17 sowie Abs. 3 Z 11 und 12, § 3 Abs. 1, § 13 Abs. 4 Z 4, § 17 Abs. 1, § 18 Abs. 3 Z 1, § 35 Abs. 1c, § 39 Abs. 1 sowie § 45 Abs. 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 80/2023 treten mit 1. September 2023 in Kraft. Die für die Aufnahme der Tätigkeit der KommAustria und der RTRGmbH in Angelegenheiten der Verordnung (EU) Nr. 784/2021 zur Bekämpfung der Verbreitung terroristischer Online-Inhalte, ABl. Nr. L 172 vom 17.05.2021, S. 79, notwendigen organisatorischen und personellen Maßnahmen können bereits vor dem Tag des Inkrafttretens getroffen werden. Abweichend von § 35 Abs. 1c vierter Satz sind im Jahr 2023 die Mittel für den Aufwand der RTRGmbH per 15. September 2023 zu überweisen.
 (33b) § 3 Abs. 2, § 17a Abs. 1 und 7, § 20a Abs. 2, § 21 Abs. 1, § 26 Abs. 1, § 29 Abs. 1, § 30 Abs. 1, § 32b Abs. 1, § 33 Abs. 1, § 35 Abs. 1, 2 (Anm.: offensichtlich gemeint Abs. 3) und 4 sowie § 46 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2023 treten mit 1. Jänner 2024 in Kraft.
 (33) § 2 Abs. 2 Z 3 und 4, § 13 Abs. 4 Z 2 lit. c und § 45 Abs. 19 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2023 treten mit 1. Jänner 2024 in Kraft. § 35 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2023 tritt mit 1. Jänner 2024 in Kraft. Die für die Aufnahme der Tätigkeit der KommAustria und der RTRGmbH in den durch das Bundesgesetz BGBl. I Nr 163/2023 hinzutretenden Aufgabenbereichen notwendigen organisatorischen und personellen Maßnahmen können bereits vor dem Tag des Inkrafttretens getroffen werden.
+(35) In der Fassung des Bundesgesetzes BGBl. I Nr. 182/2023 treten in Kraft:
+- 1. § 19 Abs. 1 und § 34 mit 1. Jänner 2024,
+- 2. § 35 Abs. 1, 1d, 1e, 1f und 5, § 35a sowie § 46 zweiter Satz mit 2. Jänner 2024 und
+- 3. § 2 Abs. 1 Z 15, § 13 Abs. 4 Z 1 lit. n, § 17 Abs. 6a, § 19 Abs. 3 Z 5a und § 39 Abs. 1 mit 17. Februar 2024.
+Die für die Aufnahme der Tätigkeit der KommAustria und der RTRGmbH in den durch das Bundesgesetz BGBl. I Nr. 182/2023 hinzutretenden Aufgabenbereichen notwendigen organisatorischen und personellen Maßnahmen können bereits vor dem Tag des Inkrafttretens getroffen werden.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40254068","since":"2023-09-01","amended_by":"BGBl. I Nr. 80/2023"} -->
