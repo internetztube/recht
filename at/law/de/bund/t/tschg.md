@@ -807,7 +807,7 @@ Die Mitglieder werden der Bundesministerin/dem Bundesminister für Gesundheit un
 (2) Alle in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gelten gleichermaßen für Personen sowohl weiblichen als auch männlichen Geschlechts.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40246000","since":"2022-07-29","amended_by":"BGBl. I Nr. 130/2022"} -->
+<!-- {"label":"§ 44","id":"NOR40256662","since":"2023-12-31","amended_by":"BGBl. I Nr. 186/2023"} -->
 
 **In-Kraft-Treten und Übergangsbestimmungen**
 § 44. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2005, jedoch nicht vor dem Ablauf des Tages seiner Kundmachung im Bundesgesetzblatt, in Kraft.
@@ -863,6 +863,7 @@ soweit diese Anlagen und Haltungseinrichtungen jedoch zum In-Kraft-Tretens-Zeitp
 (33) Im Bericht gemäß § 9 Landwirtschaftsgesetz 1992 (Grüner Bericht), BGBl. Nr. 375/1992, ist in einem gesonderten Kapitel über den Fortschritt hinsichtlich der Weiterentwicklung der Stallbausysteme und der Fördermaßnahmen im Schweinebereich mit den Schwerpunkten Tierwohl, Wirtschaftlichkeit, Nationale Selbstversorgung sowie einem Vergleich zu anderen europäischen Standards alle zwei Jahre darzustellen. Mit diesem Kapitel soll die soziale, ökologische und wirtschaftliche Auswirkung des langfristigen Ausstiegs aus der Haltung von Mastschweinen in unstrukturierten Buchten mit Beton-Vollspaltenböden transparent gemacht werden.
 (34) Das Inhaltsverzeichnis, § 1a samt Überschrift, § 3a samt Überschrift, § 5 Abs. 2 Z 1, § 7 Abs. 1, § 8 samt Überschrift, § 8a Abs. 2, § 12 Abs. 1, § 13 Abs. 2 (Anm.: nicht von der Novelle betroffen), § 14 Abs. 1a, § 16 Abs. 5, § 18 Abs. 2b (Anm.: nicht von der Novelle betroffen), § 24a Abs. 1 Z 1 (Anm.: offensichtlich gemeint § 24 Abs. 1 Z 1), § 24 Abs. 8 (Anm.: offensichtlich gemeint § 24a Abs. 8), § 25 Abs. 1, § 27 Abs. 3, der 3. Abschnitt des 2. Hauptstückes samt Überschrift, § 32a samt Überschrift, § 32b samt Überschrift, § 32c samt Überschrift, § 32d samt Überschrift, § 35 Abs. 2 und 3, § 37 Abs. 2a, § 38 Abs. 1, 3 4, 5a und 6, § 39 Abs. 1 und 3, § 40 Abs. 1, § 41 Abs. 4 und 5, § 48 Z 3 (Anm.: offensichtlich gemeint § 48 Z 3a), die Anlage sowie der Entfall des § 38 Abs. 8 in der Fassung BGBl. I Nr. 130/2022 treten mit 1. September 2022 in Kraft. Gleichzeitig tritt das Bundesgesetz zur Durchführung unmittelbar anwendbarer unionsrechtlicher Bestimmungen auf dem Gebiet des Tierschutzes, BGBl. I Nr. 47/2013, idF BGBl. I Nr. 37/2018, außer Kraft. § 6 Abs. 2a bis 2c in der Fassung BGBl. I Nr. 130/2022 tritt mit 1. Jänner 2023 in Kraft.
 (35) § 16 Abs. 4 in der Fassung BGBl. I Nr. 130/2022 und der Entfall von § 16 Abs. 4a treten mit 1. Jänner 2030 in Kraft.
+(36) § 7 Abs. 3 in der Fassung BGBl. I Nr. 186/2023 tritt mit 1. Jänner 2024 in Kraft.
 ____________________________________________________________________
 1 LGBl. für Burgenland Nr. 33/1996, LGBl. für Kärnten Nr. 39/1994 idF Nr. 72/1995, LGBl. für Niederösterreich 0812, LGBl. für Oberösterreich Nr. 71/1995, LGBl. für Salzburg Nr. 119/1995, LGBl. für Steiermark Nr. 65/1995 idF Nr. 66/1995, LGBl. für Tirol Nr. 72/1995 idF Nr. 73/1995, LGBl. für Vorarlberg Nr. 34/1995 idF Nr. 68/1995, LGBl. für Wien Nr. 23/1994 idF Nr. 10/1995.
 

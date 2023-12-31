@@ -967,7 +967,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von mindestens 500 �
 (7) Mitglieder der Allgemeinheit, die beschränkte Ausgangsstoffe für Explosivstoffe im Rahmen des Registrierungsverfahrens vor dem 1. Februar 2021 rechtmäßig erworben haben, dürfen diese ohne Genehmigung bis zum Ablauf des 2. Februar 2022 besitzen und verwenden.
 
 ## § 77
-<!-- {"label":"§ 77","id":"NOR40228427","since":"2020-12-23","amended_by":"BGBl. I Nr. 140/2020"} -->
+<!-- {"label":"§ 77","id":"NOR40256656","since":"2023-12-31","amended_by":"BGBl. I Nr. 186/2023"} -->
 
 **Inkrafttreten**
 § 77. (1) Dieses Bundesgesetz tritt mit 1. März 1997 in Kraft. Gleichzeitig treten das Chemikaliengesetz, BGBl. Nr. 326/1987, und das Waschmittelgesetz, BGBl. Nr. 300/1984, außer Kraft.
@@ -995,6 +995,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von mindestens 500 �
 (23) Der Eintrag zu § 79 des Inhaltsverzeichnisses, § 19 Abs. 5 und § 79 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2020 treten mit 5. Jänner 2021 in Kraft.
 (24) Die Einträge zu §§ 10, 11 und 12 des Inhaltsverzeichnisses, § 5 Abs. 1 Z 8, die §§ 10, 11 und 12 samt Überschriften, § 57 Abs. 1 Z 8, § 67 Abs. 1 Z 11 bis 13, § 71 Abs. 1 Z 35 bis 40, § 71a und § 78 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2020 treten mit 1. Februar 2021 in Kraft. Gleichzeitig tritt die Verordnung des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft über Ausgangsstoffe für Explosivstoffe (Ausgangsstoffverordnung), BGBl. II Nr. 31/2015, außer Kraft.
 (25) § 57 Abs. 4 bis 6 und § 78 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 140/2020 treten mit 16. Juli 2021 in Kraft. Gleichzeitig tritt § 60 außer Kraft.
+(26) Die Änderung in § 5 Abs. 3 Z 5 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 186/2023 tritt mit 1. Jänner 2024 in Kraft.
 
 ## § 77a
 <!-- {"label":"§ 77a","id":"NOR40167899","since":"2015-01-14","amended_by":"BGBl. I Nr. 14/2015"} -->
