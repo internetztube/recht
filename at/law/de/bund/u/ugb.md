@@ -1127,12 +1127,12 @@ sie entfallen ab dem folgenden Geschäftsjahr, wenn er in zwei aufeinanderfolgen
 (2) Für immaterielle Gegenstände des Anlagevermögens, die nicht entgeltlich erworben wurden, darf ein Aktivposten nicht angesetzt werden.
 
 ## § 198
-<!-- {"label":"§ 198","id":"NOR40167591","since":"2015-07-20","amended_by":"BGBl. I Nr. 22/2015"} -->
+<!-- {"label":"§ 198","id":"NOR40258759","since":"2023-12-31","amended_by":"BGBl. I Nr. 187/2023"} -->
 
 **Inhalt der Bilanz**
 § 198. (1) In der Bilanz sind das Anlage- und das Umlaufvermögen, das Eigenkapital, die Rückstellungen, die Verbindlichkeiten sowie die Rechnungsabgrenzungsposten gesondert auszuweisen und unter Bedachtnahme auf die Grundsätze des § 195 aufzugliedern.
 (2) Als Anlagevermögen sind die Gegenstände auszuweisen, die bestimmt sind, dauernd dem Geschäftsbetrieb zu dienen.
-(3) (Anm.: aufgehoben durch BGBl. I Nr. 140/2009)
+(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 140/2009)
 (4) Als Umlaufvermögen sind die Gegenstände auszuweisen, die nicht bestimmt sind, dauernd dem Geschäftsbetrieb zu dienen.
 (5) Als Rechnungsabgrenzungsposten sind auf der Aktivseite Ausgaben vor dem Abschlußstichtag auszuweisen, soweit sie Aufwand für eine bestimmte Zeit nach diesem Tag sind.
 (6) Als Rechnungsabgrenzungsposten sind auf der Passivseite Einnahmen vor dem Abschlußstichtag auszuweisen, soweit sie Ertrag für eine bestimmte Zeit nach diesem Tag sind.
@@ -1152,7 +1152,10 @@ sie entfallen ab dem folgenden Geschäftsjahr, wenn er in zwei aufeinanderfolgen
 - 2. aus dem erstmaligen Ansatz eines Vermögenswerts oder einer Schuld bei einem Geschäftsvorfall, der
   - a) keine Umgründung im Sinn des § 202 Abs. 2 oder Übernahme im Sinn des § 203 Abs. 5 ist, und
   - b) zum Zeitpunkt des Geschäftsvorfalls weder das bilanzielle Ergebnis vor Steuern noch das zu versteuernde Ergebnis (den steuerlichen Verlust) beeinflusst;
-- 3. in Verbindung mit Anteilen an Tochterunternehmen, assoziierten Unternehmen oder Gemeinschaftsunternehmen im Sinn des § 262 Abs. 1, wenn das Mutterunternehmen in der Lage ist, den zeitlichen Verlauf der Auflösung der temporären Differenzen zu steuern, und es wahrscheinlich ist, dass sich die temporäre Differenz in absehbarer Zeit nicht auflösen wird.
+- 3. in Verbindung mit Anteilen an Tochterunternehmen, assoziierten Unternehmen oder Gemeinschaftsunternehmen im Sinn des § 262 Abs. 1, wenn das Mutterunternehmen in der Lage ist, den zeitlichen Verlauf der Auflösung der temporären Differenzen zu steuern, und es wahrscheinlich ist, dass sich die temporäre Differenz in absehbarer Zeit nicht auflösen wird,
+- 4. aus der Anwendung folgender Gesetze:
+  - a) des Mindestbesteuerungsgesetzes – MinBestG, BGBl. I Nr. 187/2023 oder
+  - b) eines ausländischen Steuergesetzes, das der Umsetzung der Richtlinie (EU) 2022/2523 des Rates vom 15. Dezember 2022 zur Gewährleistung einer globalen Mindestbesteuerung für multinationale Unternehmensgruppen und große inländische Gruppen in der Union, ABl. Nr. L 328 vom 22.12.2022, S. 1, berichtigt durch ABl. Nr. L 13 vom 16.1.2023, S. 9, oder der dieser Richtlinie zugrundeliegenden Mustervorschriften der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung für eine globale Mindestbesteuerung dient.
 Die ausgewiesenen Posten sind aufzulösen, soweit die Steuerbe- oder entlastung eintritt oder mit ihr nicht mehr zu rechnen ist. Der Aufwand oder Ertrag aus der Veränderung bilanzierter latenter Steuern ist in der Gewinn- und Verlustrechnung gesondert unter dem Posten „Steuern vom Einkommen und vom Ertrag“ auszuweisen.
 
 ## § 199
@@ -1611,7 +1614,7 @@ Dies gilt sinngemäß für einen Übergang des Gesellschaftsvermögens gemäß �
 (2) Kleine Aktiengesellschaften haben zusätzlich die Angabe nach § 238 Abs. 1 Z 11 im Anhang zu machen.
 
 ## § 238
-<!-- {"label":"§ 238","id":"NOR40181523","since":"2015-07-20","amended_by":"BGBl. I Nr. 43/2016"} -->
+<!-- {"label":"§ 238","id":"NOR40258760","since":"2023-12-31","amended_by":"BGBl. I Nr. 187/2023"} -->
 
 **Anhangangaben für mittelgroße und große Gesellschaften**
 § 238. (1) Mittelgroße und große Gesellschaften haben im Anhang zusätzlich anzugeben:
@@ -1622,6 +1625,7 @@ Dies gilt sinngemäß für einen Übergang des Gesellschaftsvermögens gemäß �
   - a) den Buchwert und den beizulegenden Zeitwert der einzelnen Vermögensgegenstände oder angemessener Gruppierungen sowie
   - b) die Gründe für das Unterlassen einer Abschreibung gemäß § 204 Abs. 2 und jene Anhaltspunkte, die darauf hindeuten, dass die Wertminderung voraussichtlich nicht von Dauer ist;
 - 3. auf welchen Differenzen oder steuerlichen Verlustvorträgen die latenten Steuern beruhen und mit welchen Steuersätzen die Bewertung erfolgt ist; weiters sind die im Laufe des Geschäftsjahrs erfolgten Bewegungen der latenten Steuersalden anzugeben;
+- 3a. der Steueraufwand oder Steuerertrag, der sich nach dem Mindestbesteuerungsgesetz und ausländischen Steuergesetzen nach § 198 Abs. 10 Satz 3 Z 4 für das Geschäftsjahr ergibt, sowie eine Erläuterung etwaiger Auswirkungen der Anwendung des Mindestbesteuerungsgesetzes und ausländischer Steuergesetze nach § 198 Abs. 10 Satz 3 Z 4 auf die Gesellschaft;
 - 4. Name und Sitz anderer Unternehmen, an denen die Gesellschaft oder für deren Rechnung eine andere Person eine Beteiligung (§ 189a Z 2) hält; außerdem sind die Höhe des Anteils am Kapital, das Eigenkapital und das Ergebnis des letzten Geschäftsjahrs dieser Unternehmen anzugeben, für das ein Jahresabschluss vorliegt;
 - 5. das Bestehen von Genussscheinen, Genussrechten, Wandelschuldverschreibungen, Optionsscheinen, Optionen, Besserungsscheinen oder vergleichbaren Wertpapieren oder Rechten, unter Angabe der Zahl und der Rechte, die sie verbriefen;
 - 6. Name, Sitz und Rechtsform der Unternehmen, deren unbeschränkt haftender Gesellschafter die Gesellschaft ist;
@@ -5698,7 +5702,7 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (2) Die Verjährung beginnt mit dem Ablaufe des Jahres, in welchem die versicherte Reise beendigt ist, und bei der Versicherung auf Zeit mit dem Ablaufe des Tages, an welchem die Versicherungszeit endet. Sie beginnt, wenn das Schiff verschollen ist, mit dem Ablaufe des Tages, an welchem die Verschollenheitsfrist endet.
 
 ## § 906
-<!-- {"label":"§ 906","id":"NOR40248510","since":"2022-12-07","amended_by":"BGBl. I Nr. 186/2022"} -->
+<!-- {"label":"§ 906","id":"NOR40258761","since":"2023-12-31","amended_by":"BGBl. I Nr. 187/2023"} -->
 
 **Inkrafttreten**
 § 906. (1) § 17 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 158/1998 tritt mit 1. Jänner 1999 in Kraft.
@@ -5749,13 +5753,12 @@ bei der Versicherung der Fracht die Chartepartien und Konnossomente;
 (46) § 243a Abs. 1, § 243c Abs. 1, § 267 Abs. 3a und § 267b in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft.
 (47) § 243c Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 17/2018 tritt mit 3. Jänner 2018 in Kraft.
 (48) § 32 in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018, tritt mit 1. August 2018 in Kraft.
-(49) § 196a samt Überschrift, § 211 Abs. 1 und § 278 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2019 treten mit 1. Juli 2019 in Kraft. Sie sind erstmalig auf Unterlagen der Rechnungslegung für Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2018 beginnen. (Anm. 1)
-(49) § 242 Abs. 4 und § 243c Abs. 2 in der Fassung des Aktienrechts-Änderungsgesetzes 2019, BGBl. I Nr. 63/2019, treten mit 10. Juni 2019 in Kraft. Die Angaben zu den Gesamtbezügen der einzelnen Vorstandsmitglieder und zu den Grundsätzen der Vergütungspolitik können erstmals im Corporate Governance-Bericht über jenes Geschäftsjahr unterbleiben, das nach dem 10. Juni 2019 beginnt.
+(49) § 196a samt Überschrift, § 211 Abs. 1 und § 278 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2019 treten mit 1. Juli 2019 in Kraft. Sie sind erstmalig auf Unterlagen der Rechnungslegung für Geschäftsjahre anzuwenden, die nach dem 31. Dezember 2018 beginnen.
 (50) § 242 Abs. 4 und § 243c Abs. 2 in der Fassung des Aktienrechts-Änderungsgesetzes 2019, BGBl. I Nr. 63/2019, treten mit 10. Juni 2019 in Kraft. Die Angaben zu den Gesamtbezügen der einzelnen Vorstandsmitglieder und zu den Grundsätzen der Vergütungspolitik können erstmals im Corporate Governance-Bericht über jenes Geschäftsjahr unterbleiben, das nach dem 10. Juni 2019 beginnt.
-(51) § 31 Abs. 3, § 141 Abs. 2, § 145 Abs. 2, § 146 Abs. 2, 165 und § 184 Abs. 1 in der Fassung der Gesamtreform des Exekutionsrechts – GREx, BGBl. I Nr. 86/2021 treten mit 1. Juli 2021 in Kraft. § 135 tritt mit Ablauf des 30. Juni 2021 außer Kraft.
-(52) § 10 Abs. 1, 1a und 1b, § 11 Abs. 3, § 15 Abs. 1 und 2, § 243d Abs. 8, § 245 Abs. 3, die Überschrift zu § 267b, § 267c Abs. 2, § 277 Abs. 2a und 4, § 280 Abs. 1 sowie § 280a in der Fassung des Gesellschaftsrechtlichen Digitalisierungsgesetzes 2022, BGBl. I Nr. 186/2022, treten mit 1. Dezember 2022 in Kraft. § 277 Abs. 7 tritt mit Ablauf des 30. November 2022 außer Kraft. § 277, § 280 Abs. 1 und § 280a in der Fassung des Gesellschaftsrechtlichen Digitalisierungsgesetzes 2022 sind erstmalig auf Unterlagen der Rechnungslegung für Geschäftsjahre anzuwenden, die nach dem 30. November 2022 beginnen.
-(_____________________
-Anm. 1: Art. 7 Z 8 der Novelle BGBl. I Nr. 86/2021 lautet: „§ 906 Abs. 49 lautet: „(49) § 196a samt Überschrift ....“. § 906 hat zwei Absätze 49. Dem Inhalt nach dürfte der Abs. 49, der mit Novelle BGBl. I Nr. 46/2019 eingefügt wurde, gemeint sein.)
+(51) § 242 Abs. 4 und § 243c Abs. 2 in der Fassung des Aktienrechts-Änderungsgesetzes 2019, BGBl. I Nr. 63/2019, treten mit 10. Juni 2019 in Kraft. Die Angaben zu den Gesamtbezügen der einzelnen Vorstandsmitglieder und zu den Grundsätzen der Vergütungspolitik können erstmals im Corporate Governance-Bericht über jenes Geschäftsjahr unterbleiben, das nach dem 10. Juni 2019 beginnt.
+(52) § 31 Abs. 3, § 141 Abs. 2, § 145 Abs. 2, § 146 Abs. 2, 165 und § 184 Abs. 1 in der Fassung der Gesamtreform des Exekutionsrechts – GREx, BGBl. I Nr. 86/2021 treten mit 1. Juli 2021 in Kraft. § 135 tritt mit Ablauf des 30. Juni 2021 außer Kraft.
+(53) § 10 Abs. 1, 1a und 1b, § 11 Abs. 3, § 15 Abs. 1 und 2, § 243d Abs. 8, § 245 Abs. 3, die Überschrift zu § 267b, § 267c Abs. 2, § 277 Abs. 2a und 4, § 280 Abs. 1 sowie § 280a in der Fassung des Gesellschaftsrechtlichen Digitalisierungsgesetzes 2022, BGBl. I Nr. 186/2022, treten mit 1. Dezember 2022 in Kraft. § 277 Abs. 7 tritt mit Ablauf des 30. November 2022 außer Kraft. § 277, § 280 Abs. 1 und § 280a in der Fassung des Gesellschaftsrechtlichen Digitalisierungsgesetzes 2022 sind erstmalig auf Unterlagen der Rechnungslegung für Geschäftsjahre anzuwenden, die nach dem 30. November 2022 beginnen.
+(54) § 198 Abs. 10 Satz 3 Z 4 und § 238 Abs. 1 Z 3a treten mit 31. Dezember 2023 in Kraft und sind auf Geschäftsjahre anzuwenden, die am oder nach dem 30. November 2023 enden.
 
 ## § 907
 <!-- {"label":"§ 907","id":"NOR40098026","since":"2008-05-08","amended_by":"BGBl. I Nr. 70/2008"} -->
