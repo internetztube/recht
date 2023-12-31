@@ -59,7 +59,7 @@ gewährt,
 werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40257505","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
+<!-- {"label":"§ 6","id":"NOR40259111","since":"2023-12-31","amended_by":"BGBl. I Nr. 168/2023"} -->
 
 **Nationale Mittel**
 § 6. (1) Für den Einsatz nationaler Mittel gelten die in den folgenden Absätzen getroffenen Regelungen.
@@ -78,17 +78,18 @@ werden.
 - 4. für Zwecke des österreichischen JI/CDM-Programms (§ 35ff), einschließlich der Kosten der Registerstelle (§ 47), aus den für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Mitteln;
 - 5. für Zwecke der internationalen Klimafinanzierung (§§ 48a bis 48c) aus Bundesmitteln nach Maßgabe der für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Mittel;
 - 6. für Zwecke des Biodiversitätsfonds aus Bundesmitteln nach Maßgabe der für diese Zwecke im Rahmen des jeweiligen Bundesfinanzgesetzes verfügbaren Mittel, wobei die in einem Jahr nicht ausgeschöpften Mitteln in den Folgejahren eingesetzt werden können.
-(2) Die Bundesministerin für Landwirtschaft, Regionen und Tourismus kann für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff) Förderungen zusagen und Aufträge gemäß Abs. 1 erteilen, deren Ausmaß
+(2) Der Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft kann für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff) Förderungen zusagen und Aufträge gemäß Abs. 1 erteilen, deren Ausmaß
 - 1. in den Jahren 1993 bis 2000 jeweils einem Barwert von insgesamt 283,424 Millionen Euro,
 - 2. im Jahr 2001 einem Barwert von insgesamt 254,355 Millionen Euro,
 - 3. in den Jahren 2002 bis 2007 jeweils einem Barwert von insgesamt 218,019 Millionen Euro,
 - 4. in den Jahren 2008 und 2009 jeweils einem Barwert von insgesamt 215 Millionen Euro,
 - 5. in den Jahren 2010 bis 2013 einen Barwert von maximal 400 Millionen Euro, hievon in den Jahren 2010 und 2011 jeweils maximal 130 Millionen Euro und im Jahr 2012 maximal 95 Millionen Euro,
 - 6. im Jahr 2014 einem Barwert von insgesamt 100 Millionen Euro,
-- 7. in den Jahren 2015 und 2016 jeweils einen Barwert von 100 Millionen Euro und
-- 8. ab dem Jahr 2017 bis zum Außerkrafttreten des Finanzausgleichsgesetzes 2017 – FAG 2017, BGBl. I Nr. 116/2016, jährlich jeweils einem Barwert von 80 Millionen Euro
-entspricht. Bis zu 25 vH des jährlichen Höchstbetrages können als Vorgriff auf das jeweilige Folgejahr an Förderungen zugesagt oder an Aufträgen gemäß Abs. 1 erteilt werden. Zugesagte oder durch Auftragserteilungen gebundene, jedoch nicht in Anspruch genommene Förderungsmittel können bis zum Außerkrafttreten des FAG 2017 neuerlich zugesagt oder vergeben werden, sofern sie ab 1. Jänner 2011 frei werden. Der Bundesminister für Land und Forstwirtschaft, Umwelt- und Wasserwirtschaft hat nach Befassung der Kommission gemäß § 7 Z 1 im Einvernehmen mit dem Bundesminister für Finanzen für die gesamte Periode 2008 bis 2013 jenen Barwert festzulegen, der maximal für Maßnahmen der Sanierung gemäß § 17 Abs. 1 Z 4 zugesagt oder vergeben werden kann. Für Wiederinstandsetzungs- oder Ersatzmaßnahmen zur Beseitigung von Schäden auf Grund der Hochwasser im Sommer 2005 an Maßnahmen gemäß § 17 Abs. 1 Z 1 bis 3 können zu Lasten der Zusagerahmen 2005 bis 2007 bis zu insgesamt 20 Millionen Euro zugesagt oder vergeben werden.
-(2a) Der Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft kann in den Jahren 1993 bis 2024 zusätzlich zu Abs. 2 im Rahmen von Sondertranchen für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff), insbesondere für Maßnahmen der Trinkwasserversorgung, zusätzliche Förderungen zusagen und Aufträge gemäß Abs. 1 erteilen, deren Ausmaß insgesamt dem Barwert von höchstens 557,839 Millionen Euro entspricht. Zugesagte oder durch Auftragserteilungen gebundene, jedoch nicht in Anspruch genommene Förderungsmittel können neuerlich zugesagt oder vergeben werden, sofern sie ab 1. Jänner 2011 frei werden.
+- 7. in den Jahren 2015 und 2016 jeweils einen Barwert von 100 Millionen Euro,
+- 8. ab dem Jahr 2017 bis zum Außerkrafttreten des Finanzausgleichsgesetzes 2017 – FAG 2017, BGBl. I Nr. 116/2016, jährlich jeweils einem Barwert von 80 Millionen Euro und
+- 9. ab dem Jahr 2024 bis zum Außerkrafttreten des Finanzausgleichsgesetzes 2024 – FAG 2024, BGBl. I Nr. 168/2023 jährlich jeweils einen Barwert von 100 Millionen Euro
+entspricht. Bis zu 25 vH des jährlichen Höchstbetrages können als Vorgriff auf das jeweilige Folgejahr an Förderungen zugesagt oder an Aufträgen gemäß Abs. 1 erteilt werden. Zugesagte oder durch Auftragserteilungen gebundene, jedoch nicht in Anspruch genommene Förderungsmittel können bis zum Außerkrafttreten des FAG 2024 neuerlich zugesagt oder vergeben werden, sofern sie ab 1. Jänner 2011 frei werden. Der Bundesminister für Land und Forstwirtschaft, Umwelt- und Wasserwirtschaft hat nach Befassung der Kommission gemäß § 7 Z 1 im Einvernehmen mit dem Bundesminister für Finanzen für die gesamte Periode 2008 bis 2013 jenen Barwert festzulegen, der maximal für Maßnahmen der Sanierung gemäß § 17 Abs. 1 Z 4 zugesagt oder vergeben werden kann. Für Wiederinstandsetzungs- oder Ersatzmaßnahmen zur Beseitigung von Schäden auf Grund der Hochwasser im Sommer 2005 an Maßnahmen gemäß § 17 Abs. 1 Z 1 bis 3 können zu Lasten der Zusagerahmen 2005 bis 2007 bis zu insgesamt 20 Millionen Euro zugesagt oder vergeben werden.
+(2a) Der Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft kann in den Jahren 1993 bis 2026 zusätzlich zu Abs. 2 im Rahmen von Sondertranchen für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff), insbesondere für Maßnahmen der Trinkwasserversorgung, zusätzliche Förderungen zusagen und Aufträge gemäß Abs. 1 erteilen, deren Ausmaß insgesamt dem Barwert von höchstens 657,839 Millionen Euro entspricht. Zugesagte oder durch Auftragserteilungen gebundene, jedoch nicht in Anspruch genommene Förderungsmittel können neuerlich zugesagt oder vergeben werden, sofern sie ab 1. Jänner 2011 frei werden.
 (2b) Die Bundesministerin für Landwirtschaft, Regionen und Tourismus kann auf Grund von Hochwasserschäden im Jahre 2002 in den Jahren 2002 bis 2004 zusätzlich zu Abs. 2 und 2a im Rahmen einer Sondertranche für Zwecke der Siedlungswasserwirtschaft (§§ 16 ff) zusätzliche Förderungen zusagen und Aufträge gemäß Abs. 1 erteilen, deren Ausmaß insgesamt einem Barwert von 50 Millionen Euro entspricht.
 (Anm. : Abs. 2c aufgehoben durch Art. 8 Z 3, BGBl. I Nr. 98/2020)
 (2d) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann ab dem Jahr 2003 für Zwecke des österreichischen JI/CDM-Programms (§ 35ff) für Ankäufe von Ansprüchen auf Reduktionseinheiten Verpflichtungen eingehen. Im Jahr 2003 stehen mindestens 1 Million Euro, im Jahr 2004 12 Millionen Euro, im Jahr 2005 24 Millionen Euro und ab dem Jahr 2006 36 Millionen Euro zur Verfügung. Im Jahr 2007 werden zusätzlich 10 Millionen Euro, im Jahr 2008 20 Millionen Euro und ab dem Jahr 2009 jeweils zusätzlich 53 Millionen Euro zur Verfügung gestellt. Im Jahr 2012 werden darüber hinaus zusätzlich 20 Millionen Euro zur Verfügung gestellt. Soweit Verpflichtungen bis zu diesem Ausmaß nicht eingegangen oder diese Mittel nicht in vollem Ausmaß in Anspruch genommen werden, können diese Verpflichtungen in den Folgejahren zusätzlich eingegangen werden bzw. stehen diese Mittel in den Folgejahren zusätzlich zur Verfügung. Als Vorgriff auf Folgejahre können von der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie jährlich Verpflichtungen im Ausmaß von höchstens 100 Millionen Euro eingegangen werden; darüber hinausgehende Vorgriffe bedürfen des Einvernehmens mit dem Bundesminister für Finanzen.
@@ -347,10 +348,10 @@ herzustellen.
 (4) Bei Einzelwasserversorgungs- oder Einzelabwasserentsorgungsanlagen kann die Höhe der Förderung mit höchstens 35 vH der förderbaren Kosten oder im Rahmen einer Pauschalierung festgelegt werden, wobei jeweils Voraussetzung ist, daß das Land eine Förderung in mindestens gleicher Höhe leistet.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40223659","since":"2020-08-07","amended_by":"BGBl. I Nr. 98/2020"} -->
+<!-- {"label":"§ 21","id":"NOR40258566","since":"2023-12-31","amended_by":"BGBl. I Nr. 168/2023"} -->
 
 **Forschung und Bewusstseinsbildung**
-§ 21. Für Vorhaben im Bereich der Forschung und der Bewusstseinsbildung, die den Zwecken der Siedlungswasserwirtschaft oder der Verbesserung des ökologischen Zustandes der Gewässer dienen, dürfen jährlich höchstens 2 Millionen Euro zur Verfügung gestellt werden. Bei Forschungsvorhaben, sind §§ 10 bis 13 des Forschungsorganisationsgesetzes (FOG), BGBl. Nr. 341/1981 in der jeweils geltenden Fassung, anzuwenden.
+§ 21. Für Vorhaben im Bereich der Forschung und der Bewusstseinsbildung, die den Zwecken der Siedlungswasserwirtschaft oder der Verbesserung des ökologischen Zustandes – insbesondere im Zusammenhang mit der Anpassung an den Klimawandel – der Gewässer dienen, dürfen jährlich höchstens 4 Millionen Euro zur Verfügung gestellt werden. Bei Forschungsvorhaben, sind §§ 10 bis 13 des Forschungsorganisationsgesetzes (FOG), BGBl. Nr. 341/1981 in der jeweils geltenden Fassung, anzuwenden.
 
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40223660","since":"2020-08-07","amended_by":"BGBl. I Nr. 98/2020"} -->
@@ -815,7 +816,7 @@ einer Liegenschaft, auf der sich eine Altlast befindet;
 - 4. im Übrigen die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie in Angelegenheiten der Umweltförderung im Inland, der Altlastensanierung, des Österreichischen JI/CDMProgramms, der Internationalen Klimafinanzierung und des Biodiversitätsfonds sowie die Bundesministerin für Landwirtschaft, Regionen und Tourismus in Angelegenheiten der Wasserwirtschaft.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40248497","since":"2023-01-01","amended_by":"BGBl. I Nr. 185/2022"} -->
+<!-- {"label":"§ 51","id":"NOR40258567","since":"2023-12-31","amended_by":"BGBl. I Nr. 168/2023"} -->
 
 **Umwelt- und Wasserwirtschaftsfonds**
 § 51. (1) Der Umwelt- und Wasserwirtschaftsfonds (Fonds) wird mit Inkrafttreten dieses Bundesgesetzes nur mehr als Träger der Rechte und Pflichten tätig, die auf Grund von Förderungen nach den §§ 12, 13 und 14 des Wasserbautenförderungsgesetzes, BGBl. Nr. 148/1984 in der jeweils geltenden Fassung (WBFG), rechtsverbindlich entstanden oder zugesichert worden sind. Weiterhin bleibt er als Träger von Rechten und Pflichten nach § 3 Abs. 1 Z 2 des Marchfeldkanal-Gesetzes, BGBl. Nr. 507/1985 in der jeweils geltenden Fassung, bestehen.
@@ -825,16 +826,21 @@ einer Liegenschaft, auf der sich eine Altlast befindet;
 - a) Nachförderungen auf Grund bestehender Zusagen wegen Kostenerhöhungen oder bei Kläranlagen auch wegen Katalogsänderungen durchführen;
 - b) Ansuchen nach § 18 Abs. 1 bis 4 und Art. 11 WBFG erledigen, sofern sie bis 31. Dezember 1992 eingebracht wurden. In diesen Fällen dürfen die Förderungswerber bei wirtschaftlicher Betrachtungsweise nicht besser gestellt werden, als sie bei einer Neuantragstellung nach § 19 dieses Bundesgesetzes zum seinerzeitigen Zeitpunkt der Antragstellung nach § 18 WBFG gestellt gewesen wären;
 - c) Stundungen gewähren, Laufzeiten verlängern, Sicherheiten freigeben und Verzugszinsen nachlassen.
-(5) Die nach § 6 Abs. 1 Z 1 aufgebrachten Mittel sind dem Fonds zur Erfüllung seiner Aufgaben gemäß Abs. 1 und 4 insoweit zur Verfügung zu stellen, als seine eigenen Mittel nicht ausreichen. Soweit der Fonds seine Mittel nicht mehr für die Aufgaben gemäß Abs. 1 und 4 benötigt, sind sie an den Bund zu überweisen und den Mitteln gemäß § 6 Abs. 1 Z 1 zuzuschlagen.
-(5a) Der Fonds hat dem Bund aus seinem Reinvermögen jeweils Mittel in jenem Ausmaß zur Verfügung zu stellen, die erforderlich sind, um die Sondertranchen Siedlungswasserwirtschaft (§ 6 Abs. 2a, 2b und 2g) mit einem Barwert von 627,839 Millionen Euro und um die Förderungen zur Verbesserung des ökologischen Zustandes der Gewässer (§ 6 Abs. 2e) mit einem Barwert von 340 Millionen Euro zu bedecken.
+(5) Die nach § 6 Abs. 1 Z 1 aufgebrachten Mittel sind dem Fonds zur Erfüllung seiner Aufgaben gemäß Abs. 1 und 4 insoweit zur Verfügung zu stellen, als seine eigenen Mittel nicht ausreichen. Soweit der Fonds seine Mittel nicht mehr für die Aufgaben gemäß Abs. 1 und 4 benötigt, sind sie an den Bund zu überweisen und den Mitteln gemäß § 6 Abs. 1a Z 1 zuzuschlagen.
+(5a) Der Fonds hat dem Bund aus seinem Reinvermögen jeweils Mittel in jenem Ausmaß zur Verfügung zu stellen, die erforderlich sind, um die Sondertranchen Siedlungswasserwirtschaft (§ 6 Abs. 2a, 2b und 2g) mit einem Barwert von 727,839 Millionen Euro und um die Förderungen zur Verbesserung des ökologischen Zustandes der Gewässer (§ 6 Abs. 2e) mit einem Barwert von 340 Millionen Euro zu bedecken.
 (5b) Der Fonds ist ermächtigt, vorbereitende wirtschaftliche Analysen für Maßnahmen anzustellen, welche Auswirkungen auf den Finanzstatus zur Folge haben.
 (5c) Nach Abschluß der vorbereitenden wirtschaftlichen Analysen ist der Fonds im Einvernehmen mit dem Bundesminister für Finanzen ermächtigt, aushaftende Darlehensforderungen gemäß WBFG zu verkaufen. Durch den Verkauf bleibt die Befreiung von den Rechtsgebühren gemäß § 8 Abs. 2 UWFG unberührt.
 (5d) Soweit die Forderungen gemäß Abs. 5c nicht verkauft werden, kann der Fonds Darlehensschuldnern aushaftender Forderungen, soweit diese die noch nicht fällige Darlehensschuld durch Leistung eines einmaligen Tilgungsbetrages vorzeitig zurückzahlen, einen Nachlaß gewähren. Dabei ist der Barwert nach finanzmathematischen Methoden zu berechnen. Der Fonds hat die Vorgangsweise hinsichtlich der Tilgungen im Einvernehmen mit dem Bundesminister für Finanzen festzusetzen. Das Ansuchen auf vorzeitige Rückzahlung ist bei der Geschäftsführung des Fonds einzubringen.
 (5e) Die Erlöse aus den Darlehensverkäufen gemäß Abs. 5c und 5d sind im Fonds zu belassen, sofern die Erlöse nicht zur unmittelbaren Abdeckung von fälligen Verbindlichkeiten des Fonds erforderlich sind.
 (5f) Der Fonds hat dem Bund aus seinem Reinvermögen
-- 1. in den Jahren 2003 bis 2004 jeweils Mittel im Ausmaß von 50,871 Millionen Euro und
+- 1. in den Jahren 2003 bis 2004 jeweils Mittel im Ausmaß von 50,871 Millionen Euro,
 - 2. in den Jahren 2005 und 2006 jeweils Mittel im Ausmaß von 100 Millionen Euro
-zu überweisen, die den Mitteln gemäß § 6 Abs. 1 Z 1 zuzuschlagen sind.
+- 3. im Jahr 2024 Mittel im Ausmaß von 160 Millionen Euro,
+- 4. im Jahr 2025 Mittel im Ausmaß von 150 Millionen Euro,
+- 5. im Jahr 2026 Mittel im Ausmaß von 140 Millionen Euro,
+- 6. im Jahr 2027 Mittel im Ausmaß von 130 Millionen Euro und
+- 7. im Jahr 2028 Mittel im Ausmaß von 120 Millionen Euro
+zu überweisen, die den Mitteln gemäß § 6 Abs. 1a Z 1 zuzuschlagen sind.
 (6) Der Personal- und Sachaufwand des Fonds im Abwicklungszeitraum ist, sofern seine Einnahmen nicht ausreichen, vom Bund zu ersetzen. Bezüglich dieser Mittel ist die Bestimmung gemäß § 3 Abs. 1 UWFG in bezug auf § 2 Abs. 1 Z 6 und 7 UWFG nicht anzuwenden.
 (7) Alle Rechte und Pflichten des Fonds, die auf Grund des Umweltfondsgesetzes, BGBl. Nr. 567/1983 in der Fassung BGBl. Nr. 325/1990, des § 12a WBFG und der §§ 10 bis 12 des Umwelt- und Wasserwirtschaftsfondsgesetzes, BGBl. Nr. 79/1987 in der Fassung BGBl. Nr. 237/1991 (UWFG), entstanden sind, gehen mit Inkrafttreten dieses Bundesgesetzes auf den Bund über. Die Wahrnehmung dieser Aufgaben ist in dem Vertrag gemäß § 11 entsprechend zu regeln.
 (7a) Die vom Fonds rückgestellten Mittel für zugesagte Zuschüsse für den Zweck der betrieblichen Umweltförderung sind dem Bund zu überweisen.
