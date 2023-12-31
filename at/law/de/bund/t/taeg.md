@@ -288,10 +288,10 @@ Weiters sind sie verpflichtet die Einhaltung der Dokumentations- und Aufzeichnun
 § 17. Die Zusammenarbeit von freiberuflich selbständig tätigen Tierärztinnen und Tierärzten im Rahmen von Praxisgemeinschaften (Gesellschaft bürgerlichen Rechts) zu Zwecken der fachlichen Zusammenarbeit, gegenseitigen Vertretung, gemeinsamen Nutzung von Praxiseinrichtungen und Instrumenten, gemeinsamen Beschäftigung von Mitarbeiterinnen und Mitarbeitern sowie Hilfspersonal und des gemeinsamen Einkaufs, ist zulässig. Die Errichtung einer Praxisgemeinschaft ist unverzüglich der Kammer und der Bezirksverwaltungsbehörde zu melden.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40237539","since":"2021-06-01"} -->
+<!-- {"label":"§ 18","id":"NOR40256775","since":"2023-12-31","amended_by":"BGBl. I Nr. 186/2023"} -->
 
 **Gemeinschaftspraxen und andere Tierärztegesellschaften**
-§ 18. (1) Freiberuflich selbständige Tierärztinnen und Tierärzte können durch schriftlichen Vertrag eine Gemeinschaftspraxis (Tierärztegesellschaft) begründen. Diese stellt nach außen rechtlich und wirtschaftlich eine Einheit dar (Offene Gesellschaft).
+§ 18. (1) Freiberuflich selbständige Tierärztinnen und Tierärzte können durch schriftlichen Vertrag eine Gemeinschaftspraxis (Tierärztegesellschaft) begründen. Diese stellt nach außen rechtlich und wirtschaftlich eine Einheit dar (Offene Gesellschaft, Kommanditgesellschaft).
 (2) Andere Tierärztegesellschaften sind im Firmenbuch eingetragene juristische Personen des Privatrechts, die folgende Voraussetzungen erfüllen müssen:
 - 1. die Mehrheit der Gesellschaftsanteile und der Stimmrechte stehen berufsberechtigten Tierärztinnen und Tierärzten zu oder
 - 2. mindestens 50% der Gesellschaftsanteile und der Stimmrechte stehen berufsberechtigten Tierärztinnen und Tierärzten zu und hinsichtlich der Führung einer Ordination oder einer privaten Tierklinik ist durch Einrichtung einer Kommission die Voraussetzung für eine umfassende Qualitätssicherung (Struktur-, Prozess- und Ergebnisqualität) gewährleistet. Diese mindestens dreiköpfige Kommission muss unter Leitung einer Tierärztin oder eines Tierarztes stehen und Tierärztinnen und Tierärzte, die den Beruf im Geltungsbereich dieses Gesetzes ausüben, müssen über die Mehrheit der Stimmrechte verfügen. Aufgabe der Kommission ist es, die Einhaltung des Tierärztegesetzes, des Tierärztekammergesetzes und die sich aus dem geltenden Recht ergebenden sonstigen Rechte und Pflichten der Tierärztinnen und Tierärzte sicherzustellen. Insbesondere hat die Kommission dafür zu sorgen, dass die Arzneimittelanwendung den Grundsätzen der Lebensmittelsicherheit sowie den anerkannten Methoden der veterinärmedizinischen Wissenschaft entspricht und die Behandlung von Tieren unter Bedachtnahme auf tierschutzrechtliche und ethische Grundsätze sichergestellt wird.
@@ -555,7 +555,7 @@ Die Hausapotheke dient ausschließlich dem Bedarf der jeweils geführten Ordinat
 innehaben, gegen die in § 18 Abs. 2 und 3 angeführten Verpflichtungen verstoßen haben, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet. Juristische Personen (Tierärztegesellschaften) können nach dieser Gesetzesstelle auch verantwortlich gemacht werden, wenn mangelnde Überwachung oder Kontrolle durch eine oben genannte Person die Begehung dieser Verstöße durch eine für die juristische Person tätige Person ermöglicht hat. Eine Bestrafung der handelnden Personen gemäß Abs. 1 Z 8 ist nicht Voraussetzung für die Verhängung einer Geldstrafe nach Abs. 2.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40243919","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
+<!-- {"label":"§ 42","id":"NOR40256778","since":"2023-12-31","amended_by":"BGBl. I Nr. 186/2023"} -->
 
 **7. Abschnitt**
 **Schluss- und Übergangsbestimmungen**
@@ -563,6 +563,7 @@ innehaben, gegen die in § 18 Abs. 2 und 3 angeführten Verpflichtungen verstoß
 § 42. (1) Dieses Gesetz tritt mit 1. Juni 2021 in Kraft.
 (2) Das Tierärztegesetz, BGBl. Nr. 16/1975, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 59/2018 sowie die Bundesministeriengesetz-Novelle 2020, BGBl. I Nr. 8/2020, tritt mit dem Ablauf des 31. Mai 2021 außer Kraft.
 (3) § 6 Abs. 3a, § 8 Abs. 2 Z 8a, § 9 Abs. 4 und Abs. 7 Z 2, § 13 Abs. 1a, § 27 Abs. 1a und § 41 Abs. 1 Z 2a und 4 in der Fassung BGBl. I Nr. 65/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(3) § 5 Abs. 3, § 7 Abs. 5a, § 15 Abs. 3, § 20 Abs. 6 sowie § 23 Abs. 6 jeweils in der Fassung BGBl. I Nr. 186/2023, treten mit 1. Jänner 2024 in Kraft. Gleichzeitig tritt § 23 Abs. 7 außer Kraft.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40237564","since":"2021-06-01"} -->
