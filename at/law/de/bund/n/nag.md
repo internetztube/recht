@@ -1031,7 +1031,7 @@ Für den Erwerb des Rechts nach den Z 1 und 2 gelten die Zeiten der Erwerbstäti
 (2) Der Bundesminister für Inneres kann mit Verordnung weitere Tätigkeiten, die gemäß der AuslBVO vom sachlichen Geltungsbereich des AuslBG ausgenommen sind, als Tätigkeiten im Sinne des Abs. 1 Z 2 festlegen.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40245644","since":"2022-10-01","amended_by":"BGBl. I Nr. 106/2022"} -->
+<!-- {"label":"§ 63","id":"NOR40257951","since":"2023-12-31","amended_by":"BGBl. I Nr. 175/2023"} -->
 
 **Schüler**
 § 63. (1) Drittstaatsangehörigen kann eine Aufenthaltsbewilligung für Schüler ausgestellt werden, wenn sie die Voraussetzungen des 1. Teiles erfüllen und
@@ -1040,8 +1040,10 @@ Für den Erwerb des Rechts nach den Z 1 und 2 gelten die Zeiten der Erwerbstäti
 - 3. Schüler einer Statutschule mit Öffentlichkeitsrecht nach § 14 Abs. 2 lit. b des Privatschulgesetzes, BGBl. Nr. 244/1962, sind;
 - 4. Schüler einer zertifizierten nichtschulischen Bildungseinrichtung sind (§ 70);
 - 5. außerordentliche Schüler einer Schule nach Z 1, 2 oder 6 sind, soweit es sich um die erstmalige Ausstellung einer Aufenthaltsbewilligung handelt,
-- 6. Schüler einer Privatschule sind, für die im vorangegangenen Schuljahr das Öffentlichkeitsrecht verliehen und nicht gemäß § 16 Abs. 1 des Privatschulgesetzes entzogen worden ist sowie für das laufende Schuljahr um die Verleihung des Öffentlichkeitsrechtes angesucht wurde, oder
-- 7. Schüler einer Schule für Gesundheits- und Krankenpflege nach dem Gesundheits- und Krankenpflegegesetz (GuKG), BGBl. I Nr. 108/1997, oder Teilnehmer eines Lehrgangs für Pflegeassistenz gemäß § 96 GuKG sind und jeweils eine von der Gesundheits- und Krankenpflege-Ausbildungsverordnung, BGBl. II Nr. 179/1999, zuletzt geändert durch BGBl. II Nr. 296/2010, oder der Pflegeassistenzberufe-Ausbildungsverordnung, BGBl. II Nr. 301/2016, erfasste Ausbildung absolvieren.
+- 6. Schüler einer Privatschule sind, für die im vorangegangenen Schuljahr das Öffentlichkeitsrecht verliehen und nicht gemäß § 16 Abs. 1 des Privatschulgesetzes entzogen worden ist sowie für das laufende Schuljahr um die Verleihung des Öffentlichkeitsrechtes angesucht wurde,
+- 7. Schüler einer Schule für Gesundheits- und Krankenpflege nach dem Gesundheits- und Krankenpflegegesetz (GuKG), BGBl. I Nr. 108/1997, oder Teilnehmer eines Lehrgangs für Pflegeassistenz gemäß § 96 GuKG sind und jeweils eine von der Gesundheits- und Krankenpflege-Ausbildungsverordnung, BGBl. II Nr. 179/1999, zuletzt geändert durch BGBl. II Nr. 296/2010, oder der Pflegeassistenzberufe-Ausbildungsverordnung, BGBl. II Nr. 301/2016, erfasste Ausbildung absolvieren,
+- 8. Schüler einer Schule für Sozialbetreuungsberufe im Sinne der Vereinbarung gemäß Art. 15a BVG zwischen dem Bund und den Ländern über Sozialbetreuungsberufe, BGBl. I Nr. 55/2005, sind oder
+- 9. Schüler einer Höheren Lehranstalt für Pflege und Sozialbetreuung nach §§ 83 oder 84 Schulorganisationsgesetz (SchOG), BGBl. Nr. 242/1962, einer Fachschule für Sozialberufe oder einer Fachschule für Sozialberufe mit Pflegevorbereitung nach §§ 63 oder 63a SchOG sind.
 Eine Haftungserklärung ist zulässig.
 (2) Die Ausübung einer Erwerbstätigkeit richtet sich nach dem Ausländerbeschäftigungsgesetz. Diese Erwerbstätigkeit darf das Erfordernis der Schulausbildung als ausschließlicher Aufenthaltszweck jedenfalls nicht beeinträchtigen.
 (3) Dient der Aufenthalt des Drittstaatsangehörigen dem Besuch einer Schule im Sinne des Abs. 1, ist die Verlängerung einer Aufenthaltsbewilligung für diesen Zweck nur zulässig, wenn der Drittstaatsangehörige einen Nachweis über den Schulerfolg und in den Fällen des Abs. 1 Z 5 darüber hinaus über die Aufnahme als ordentlicher Schüler erbringt. Wurde die Aufnahme als außerordentlicher Schüler gemäß § 4 Abs. 3 zweiter Satz des Schulunterrichtsgesetzes, BGBl. Nr. 472/1986, von der Schulbehörde um weitere zwölf Monate verlängert, kann in den Fällen des Abs. 1 Z 5 trotz fehlendem Nachweis über die Aufnahme als ordentlicher Schüler die Aufenthaltsbewilligung einmalig verlängert werden. Liegen Gründe vor, die der Einflusssphäre des Drittstaatsangehörigen entzogen, unabwendbar oder unvorhersehbar sind, kann trotz Fehlens des Schulerfolges eine Aufenthaltsbewilligung verlängert werden.
@@ -1240,7 +1242,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu
 (48) Für Drittstaatsangehörige, denen vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 145/2020 ein Aufenthaltstitel „Niederlassungsbewilligung – Angehöriger“ gemäß § 56 Abs. 1 erteilt wurde, gilt § 41a Abs. 7 sinngemäß mit der Maßgabe, dass anstelle der „Niederlassungsbewilligung“ die „Niederlassungsbewilligung – Angehöriger“ tritt.
 
 ## § 82
-<!-- {"label":"§ 82","id":"NOR40249205","since":"2022-12-31","amended_by":"BGBl. I Nr. 221/2022"} -->
+<!-- {"label":"§ 82","id":"NOR40257952","since":"2023-12-31","amended_by":"BGBl. I Nr. 175/2023"} -->
 
 **In-Kraft-Treten**
 § 82. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
@@ -1284,8 +1286,9 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe von 1 000 Euro bis zu
 (36a) Die §§ 1 Abs. 1, 8 Abs. 1, 10 Abs. 1, 21 Abs. 2 Z 6, 28 Abs. 6 und 7, 32, 41 Abs. 1, 2 und 5, 41a Abs. 1 Z 1, 42, 43 Abs. 4, 45 Abs. 3, 46 Abs. 1a, 3 und 6, 49, 50a und 63 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 106/2022 treten mit 1. Oktober 2022 in Kraft.
 (37) § 19 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 tritt mit 1. Juli 2022 in Kraft und mit Ablauf des 30. Juni 2023 außer Kraft.
 (38) Die §§ 1 Abs. 2 Z 3, 20 Abs. 2a und 21 Abs. 2 Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2022 treten mit Ablauf des Tages der Kundmachung in Kraft. § 42 Abs. 1a Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 153/2022 tritt mit 1. Oktober 2022 in Kraft.
+(39) § 63 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 175/2023 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (___________
-Anm. 1: Als Zeitpunkt wurde der 7. März 2023 festgelegt, vgl. Durchführungsbeschluss (EU) 2023/201 der Europäischen Kommission.)
+Anm. 1: Als Zeitpunkt wurde der 7. März 2023 festgelegt (vgl. Durchführungsbeschluss (EU) 2023/201 der Europäischen Kommission))
 
 ## § 83
 <!-- {"label":"§ 83","id":"NOR40193329","since":"2017-10-01","amended_by":"BGBl. I Nr. 68/2017"} -->
