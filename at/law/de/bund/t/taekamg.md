@@ -1086,7 +1086,7 @@ im Amt; die Hauptversammlung gilt als Delegiertenversammlung, für Abstimmungen 
 § 85. Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes geltende Vorschriften der Tierärztekammer, die nunmehr nach § 12 Abs. 3 zu erlassen sind, bleiben bis zur Erlassung entsprechender Vorschriften gemäß § 12 Abs. 3, längstens jedoch bis zum Ablauf des 31. Dezember 2013, in Kraft. Ihre Vollziehung hat durch die nunmehr in diesem Bundesgesetz vorgesehenen Organe zu erfolgen.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40237571","since":"2021-08-27","amended_by":"BGBl. I Nr. 171/2021"} -->
+<!-- {"label":"§ 86","id":"NOR40256664","since":"2023-12-31","amended_by":"BGBl. I Nr. 186/2023"} -->
 
 **3. Abschnitt**
 **Schlussbestimmungen**
@@ -1098,6 +1098,7 @@ im Amt; die Hauptversammlung gilt als Delegiertenversammlung, für Abstimmungen 
 (5) § 5 Abs. 2 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 59/2018 tritt mit 1. Juli 2018 in Kraft.
 (6) Die §§ 6 Abs. 1 bis 3, 8 Abs. 4 und 19 Abs. 6 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
 (7) § 2 Abs. 2 Z 5 bis 8, § 4 Abs. 4, § 9 Abs. 1 Z 2 und Abs. 3, § 10 Abs. 4 und 7, § 13, § 15 Abs. 5 Z 15, § 50 Abs. 1 und 4 sowie § 61 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 171/2021 treten mit 1. Juni 2021 in Kraft.
+(8) § 6 Abs. 2 in der Fassung BGBl. I Nr. 186/2023 tritt mit 1. Jänner 2024 in Kraft.
 
 ## § 87
 <!-- {"label":"§ 87","id":"NOR40233159","since":"2021-08-27","amended_by":"BGBl. I Nr. 171/2021"} -->
