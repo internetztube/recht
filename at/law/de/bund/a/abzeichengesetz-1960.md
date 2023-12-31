@@ -38,7 +38,8 @@ language_status: "official"
 § 4. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Inneres betraut.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40144637","since":"2012-12-29","amended_by":"BGBl. I Nr. 113/2012"} -->
+<!-- {"label":"§ 5","id":"NOR40258122","since":"2023-12-31","amended_by":"BGBl. I Nr. 177/2023"} -->
 
 § 5. (1) § 3 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
 (2) § 3 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 113/2012 tritt mit 1. Jänner 2013 in Kraft.
+(3) § 3 Abs. 1 und 4 bis 6 und § 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 177/2023 treten mit 1. Jänner 2024 in Kraft.
