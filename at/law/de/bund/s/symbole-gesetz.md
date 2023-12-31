@@ -62,10 +62,11 @@ wenn nicht das Ideengut einer in § 1 genannten Gruppierung gutgeheißen oder pr
 § 4. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres, hinsichtlich des § 2 Abs. 2 erster Satz die Bundesregierung betraut.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40235977","since":"2021-07-28","amended_by":"BGBl. I Nr. 162/2021"} -->
+<!-- {"label":"§ 5","id":"NOR40258101","since":"2023-12-31","amended_by":"BGBl. I Nr. 177/2023"} -->
 
 **Inkrafttreten**
 § 5. (1) Dieses Gesetz tritt mit 1. Jänner 2015 in Kraft.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem seiner Kundmachung folgenden Tag erlassen werden. Sie treten jedoch frühestens gemeinsam mit diesem Bundesgesetz in Kraft.
 (3) § 1 und § 2 Abs. 1 bis 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 2/2019 treten mit 1. März 2019 in Kraft.
 (4) § 1 Z 7 und Z 10 bis 15 und § 2 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 162/2021 treten mit Ablauf des Tages der Kundmachung in Kraft.
+(5) § 3 Abs. 1 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 177/2023 tritt mit 1. Jänner 2024 in Kraft.
