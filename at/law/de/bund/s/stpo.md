@@ -4663,7 +4663,7 @@ Anm. 1: Art. 1 Z 75 der Novelle BGBl. I Nr. 157/2024 lautet: „In § 471 wird d
 § 513. Bei den Erhebungen im Gnadenverfahren sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 sinngemäß anzuwenden. Dem Verurteilten ist auf Verlangen Einsicht in die Ergebnisse der Erhebungen zu gewähren.
 
 ## § 514
-<!-- {"label":"§ 514","id":"NOR40256409","since":"2023-11-16","amended_by":"BGBl. I Nr. 135/2023"} -->
+<!-- {"label":"§ 514","id":"NOR40258340","since":"2023-12-31","amended_by":"BGBl. I Nr. 182/2023"} -->
 
 **6. TEIL**
 **Schlussbestimmungen**
@@ -4728,13 +4728,14 @@ Anm. 1: Art. 1 Z 75 der Novelle BGBl. I Nr. 157/2024 lautet: „In § 471 wird d
 (43) § 174 Abs. 1, § 239, § 286 Abs. 1a und § 471 treten mit dem der Kundmachung des bezeichneten Bundesgesetzes folgenden Tag in Kraft.
 (44) § 53 Abs. 2, § 58 Abs. 4, § 59 Abs. 5, § 61 Abs. 2, § 62 Abs. 2a, § 155 Abs. 1, § 160 Abs. 3 und § 171 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I. Nr. 20/2020 treten mit 1. Juni 2020 in Kraft.
 (45) § 294 Abs. 5 und § 296 Abs. 3 in der Fassung BGBl. I Nr. 24/2020 treten mit dem der Kundmachung folgenden Tag in Kraft.
-(46) Der Eintrag des Titels von § 66b im Inhaltsverzeichnis sowie § 30 Abs. 1 Z 3a, § 31 Abs. 1, § 49, § 66b, § 67 Abs. 7, § 70 Abs. 2, § 71, § 76a Abs. 1, § 381 Abs. 1 Z 9, § 390 Abs. 1a, § 393a Abs. 4a (Anm.: offensichtlich gemeint § 393 Abs. 4a), § 395 Abs. 1 und § 516a Abs. 12 in der Fassung des Bundesgesetzblattes BGBl. I Nr. 148/2020 treten mit 1. Jänner 2021 in Kraft; gleichzeitig entfallen § 66 Abs. 2 und 4. § 390 Abs. 1a und § 393 Abs. 4a in der Fassung des Bundesgesetzblattes BGBl. I Nr. 148/2020 treten mit 31. Dezember 2023 wieder außer Kraft.
+(46) Der Eintrag des Titels von § 66b im Inhaltsverzeichnis sowie § 30 Abs. 1 Z 3a, § 31 Abs. 1, § 49, § 66b, § 67 Abs. 7, § 70 Abs. 2, § 71, § 76a Abs. 1, § 381 Abs. 1 Z 9, § 390 Abs. 1a, § 393 Abs. 4a, § 395 Abs. 1 und § 516a Abs. 12 in der Fassung des Bundesgesetzblattes BGBl. I Nr. 148/2020 treten mit 1. Jänner 2021 in Kraft; gleichzeitig entfallen § 66 Abs. 2 und 4. § 390 Abs. 1a und § 393 Abs. 4a in der Fassung des Bundesgesetzblattes BGBl. I Nr. 148/2020 treten mit 31. Dezember 2026 wieder außer Kraft.
 (47) § 112a in der Fassung des Bundesgesetzes BGBl. I Nr. 148/2021 tritt am 1. Dezember 2021 in Kraft.
 (48) § 30 Abs. 1 Z 9b und 9c, § 31 Abs. 4 Z 2, § 100 Abs. 2 Z 1 und § 496 in der Fassung des Bundesgesetzes BGBl. I Nr. 159/2021 treten mit 1. September 2021 in Kraft.
 (49) § 76a, 134 Z 2, 2a, 2b, 3 und 5 und § 138 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 190/2021 treten mit dem auf den Tag der Kundmachung folgenden Monatsersten in Kraft.
 (50) § 209a Abs. 1 und § 209b in der Fassung des Bundesgesetzes BGBl. I Nr. 243/2021 treten mit 1. Jänner 2022 in Kraft. § 209b in der Fassung des genannten Bundesgesetzes ist auf Verfahren anzuwenden, in denen die Verständigung des Bundeskartellanwalts gemäß § 209b Abs. 1 nach dem 31. Dezember 2021 bei der Staatsanwaltschaft eingelangt ist; für andere Verfahren gilt weiterhin § 209b in der Fassung des Bundesgesetzes BGBl. I Nr. 27/2018. § 209a und § 209b in der Fassung des Bundesgesetzes BGBl. I Nr. 243/2021 treten mit Ablauf des 31. Dezember 2028 außer Kraft.
 (51) Die Einträge im Inhaltsverzeichnis zum 21. Hauptstück, § 48 Abs. 2, § 61 Abs. 1 Z 2, § 66a Abs. 2 Z 5, § 281 Abs. 1 Z 3 und 5 (Anm.: offensichtlich gemeint Z 3 und Z 8), § 345 Abs. 1 Z 4, die Abschnittsbezeichnung und Abschnittsüberschrift zum 1. Abschnitt des 21. Hauptstücks, §§ 429 bis 434g, die Abschnittsbezeichnung und Abschnittsüberschrift zum 2. Abschnitt des 21. Hauptstücks, § 435 Abs. 1, § 437, § 438, § 439 Abs. 1 und 2, § 440, § 441, § 442, die Abschnittsbezeichnung und Abschnittsüberschrift zum 3. und 4. Abschnitt des 21. Hauptstücks, § 492 Abs. 1, § 494a Abs. 2, § 495 Abs. 1 und § 497 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 223/2022, treten mit 1. März 2023 in Kraft; gleichzeitig tritt § 436 außer Kraft.
 (52) § 30 Abs. 1 Z 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2023, tritt mit Ablauf des 30. November 2023 außer Kraft.
+(53) Die Einträge im Inhaltsverzeichnis zum 5. Abschnitt des 8. Hauptstücks und zu § 135, § 20a Abs. 1 Z 1, § 71 Abs. 1 und 2, die Überschrift des 5. Abschnittes des 8. Hauptstücks, § 134 Z 1a, 1b, 2, 2a, 5 und 6, die Überschrift zu § 135, § 135 Abs. 1a und 2b, § 137 Abs. 1 und 3, § 138 Abs. 1, 2, 3 und 5, § 170 Abs. 1 Z 2 und § 252 Abs. 1 und 2a in der Fassung des Bundesgesetzes BGBl. I Nr. 182/2023, treten mit 17. Februar 2024 in Kraft; gleichzeitig treten der Eintrag im Inhaltsverzeichnis zu § 76a und § 76a samt Überschrift außer Kraft. § 514 Abs. 46 in der Fassung des Bundesgesetzes BGBl. I Nr. 182/2023, tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 515
 <!-- {"label":"§ 515","id":"NOR40050676","since":"2008-01-01","amended_by":"BGBl. I Nr. 19/2004"} -->

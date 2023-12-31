@@ -1663,7 +1663,7 @@ fallen.
 (10) Mit §§ 18c, 24a und 24b, §§ 37b bis 37g, § 42 Abs. 7, § 42f Abs. 2, §§ 42g, 42h, 56f, § 57 Abs. 3a, § 57a, § 68 Abs. 4, § 71 Abs. 6, § 74 Abs. 1 und 7, § 76 Abs. 6, § 76a Abs. 5, § 76d Abs. 5, § 76f, § 86 Abs. 1, § 87b Abs. 5, §§ 89a bis 89c, § 90c Abs. 6 und § 99d in der Fassung des Bundesgesetzes BGBl. I Nr. 244/2021 wird die Richtlinie (EU) 2019/790 vom 17. April 2019 über das Urheberrecht und die verwandten Schutzrechte im digitalen Binnenmarkt und zur Änderung der Richtlinien 96/9/EG und 2001/29/EG ABl. Nr. L 130 vom 17.05.2019 S. 92, umgesetzt.
 
 ## § 116
-<!-- {"label":"§ 116","id":"NOR40241424","since":"2022-01-01","amended_by":"BGBl. I Nr. 244/2021"} -->
+<!-- {"label":"§ 116","id":"NOR40258200","since":"2023-12-31","amended_by":"BGBl. I Nr. 182/2023"} -->
 
 **Inkrafttreten von Novellen**
 § 116. (1) §§ 60, 67 Abs. 1 und 1a, § 76 Abs. 5 und 7 bis 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 150/2013 treten mit 1. November 2013 in Kraft.
@@ -1684,6 +1684,7 @@ fallen.
 (16) Die §§ 24c, 31a, 37b in der Fassung des Bundesgesetzes BGBl. I Nr. 244/2021 sind auf Verträge anzuwenden, die nach dem Inkrafttreten dieses Bundesgesetzes abgeschlossen werden. Die §§ 37c, 37d, 37f, 37g, und 57a in der Fassung des Bundesgesetzes BGBl. I Nr. 244/2021 sind auch auf vor ihrem Inkrafttreten abgeschlossene Verträge mit Beziehung auf darauf gegründete Nutzungshandlungen anzuwenden, die nach dem Inkrafttreten stattfinden. § 37d und, soweit er darauf Bezug nimmt, § 68 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 244/2021 treten mit 7. Juni 2022 in Kraft.
 (17) § 74 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 244/2021 ist auf Lichtbilder anzuwenden, die zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes noch geschützt sind oder danach aufgenommen werden. Für ein Lichtbild, das im Zeitpunkt des Inkrafttretens dieses Bundesgesetzes ein Werk der bildenden Kunst wiedergibt, für das die Schutzfrist abgelaufen ist, endet der Schutz mit dem Inkrafttreten dieses Bundesgesetzes.
 (18) § 76f in der Fassung des Bundesgesetzes BGBl. I Nr. 244/2021 ist auf Presseveröffentlichungen, die nach dem 5. Juni 2019 hergestellt werden, in Bezug auf Nutzungshandlungen anzuwenden, die nach dem Inkrafttreten dieses Bundesgesetzes stattfinden. § 91 ist auf Nutzungshandlungen anzuwenden, die nach dem 31. März 2022 vorgenommen werden.
+(19) § 81 Abs. 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 182/2023 tritt mit 17. Februar 2024 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40078178","since":"2006-06-22"} -->

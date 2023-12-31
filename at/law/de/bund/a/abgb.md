@@ -8324,7 +8324,7 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 § 1502. Der Verjährung kann weder im voraus entsagt, noch kann eine längere Verjährungsfrist, als durch die Gesetze bestimmt ist, bedungen werden.
 
 ## § 1503
-<!-- {"label":"§ 1503","id":"NOR40255841","since":"2023-10-13","amended_by":"BGBl. I Nr. 115/2023"} -->
+<!-- {"label":"§ 1503","id":"NOR40258352","since":"2023-12-31","amended_by":"BGBl. I Nr. 182/2023"} -->
 
 **Fünftes Hauptstück**
 **Inkrafttreten und Übergangsbestimmungen ab 1. Februar 2013**
@@ -8394,6 +8394,12 @@ ist erbunwürdig, wenn der Verstorbene aufgrund seiner Testierunfähigkeit, aus 
 (20) Die §§ 932, 933 samt Überschrift, 933b samt Überschrift und 1503 in der Fassung des Bundesgesetzes BGBl. I Nr. 175/2021 treten mit 1. Jänner 2022 in Kraft und sind in dieser Fassung auf Verträge anzuwenden, die nach dem 31. Dezember 2021 geschlossen werden.
 (21) § 395 in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2023 tritt mit 1. Mai 2023 in Kraft und ist auf alle Fundgegenstände anzuwenden, die ab diesem Zeitpunkt der Fundbehörde angezeigt werden.
 (22) § 1154b Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023, tritt mit 1. November 2023 in Kraft und findet auf Dienstverhinderungen Anwendung, die ab diesem Inkrafttreten erfolgen.
+(23) Für das Inkrafttreten des Abstammungsrechts-Anpassungsgesetzes 2023, BGBl. I Nr. 180/2023 (AbAG 2023), gilt Folgendes:
+- 1. Die §§ 144, 145, § 148 Abs. 3a und 5, § 152a, § 154 Abs. 1 Z 2 und Z 3 lit. a, § 154a samt Überschriften in der Fassung des AbAG 2023 treten mit 1. Jänner 2024 in Kraft.
+- 2. Soweit nichts anderes bestimmt ist, bleiben vor dem 1. Jänner 2024 bestehende Abstammungsverhältnisse durch das Inkrafttreten des AbAG 2023 unberührt.
+- 3. § 144 Abs. 2 Z 2 ist auch auf vor dem 1. Jänner 2024 geborene Kinder anzuwenden.
+- 4. Die Wirksamkeit eines Anerkenntnisses nach § 144 Abs. 1 Z 2 und Abs. 2 Z 2 ist nach den Bestimmungen in der Fassung des AbAG 2023 zu beurteilen, wenn die Urkunde über die Bezeichnung der anerkennenden Person dem Standesbeamten nach dem Zeitpunkt des Inkrafttretens zukommt.
+(24) § 20 Abs. 3 in der Fassung des DSABegleitgesetzes, BGBl. I Nr. 182/2023, tritt mit 17. Februar 2024 in Kraft. § 1490 tritt mit Ablauf des 16. Februar 2024 außer Kraft. Die anzuwendenden Bestimmungen in der Fassung des DSABegleitgesetzes wirken nicht auf Ansprüche zurück, die mit Ablauf des 16. Februar 2024 unter Anwendung des § 1490 in der bis dahin geltenden Fassung bereits verjährt sind.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR40065249","since":"2005-06-10"} -->
