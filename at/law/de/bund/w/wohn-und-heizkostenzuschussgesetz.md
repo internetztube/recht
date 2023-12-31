@@ -13,11 +13,11 @@ language_status: "official"
 # Wohn- und Heizkostenzuschussgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40251227","since":"2023-02-25"} -->
+<!-- {"label":"§ 1","id":"NOR40257941","since":"2023-12-31","amended_by":"BGBl. I Nr. 168/2023"} -->
 
 **Ziel und Zweck**
 § 1. (1) Der Bund gewährt den Ländern im Jahr 2023 einen einmaligen Zweckzuschuss in Höhe von 450 Millionen Euro.
-(2) Der Zweckzuschuss ist von den Ländern zusätzlich zu bereits für diesen Zweck vorgesehenen Landesmitteln im Jahr 2023 für Beihilfen an natürliche Personen zur Bestreitung gestiegener Wohn- und Heizkosten (Wohn- und Heizkostenzuschüsse) zu verwenden.
+(2) Der Zweckzuschuss ist von den Ländern zusätzlich zu bereits für diesen Zweck vorgesehenen Landesmitteln in den Jahren 2023 und 2024 für Beihilfen an natürliche Personen zur Bestreitung gestiegener Wohn- und Heizkosten (Wohn- und Heizkostenzuschüsse) zu verwenden.
 (3) Der Zweckzuschuss gemäß Abs. 1 wird den Ländern unter der Voraussetzung gewährt, dass
   - a.) Sozial- bzw. Mindestsicherungsbezieher und –bezieherinnen von den daraus finanzierten Wohn- und Heizkostenzuschüssen nicht ausgeschlossen sind und
   - b.) diese Zuschüsse vom Land bei der Bemessung von Leistungen der Sozialhilfe nicht als Einkommen berücksichtigt werden.
@@ -39,11 +39,11 @@ language_status: "official"
 | Wien | 21,464% |
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40251229","since":"2023-02-25"} -->
+<!-- {"label":"§ 3","id":"NOR40257942","since":"2023-12-31","amended_by":"BGBl. I Nr. 168/2023"} -->
 
 **Abwicklung und Überprüfung**
 § 3. (1) Der Zuschuss wird vom Bund an die Länder spätestens vierzehn Tage nach Inkrafttreten dieses Bundesgesetzes überwiesen.
-(2) Die Länder haben dem Bundesminister für Finanzen bis 31. Dezember 2023 über die Verwendung des Zweckzuschusses zu berichten.
+(2) Die Länder haben dem Bundesminister für Finanzen bis 31. Dezember 2024 über die Verwendung des Zweckzuschusses zu berichten.
 (3) Dem Bund ist es vorbehalten, die widmungsgemäße Verwendung des Zweckzuschusses zu überprüfen und diesen bei widmungswidriger Verwendung zurückzufordern.
 
 ## § 3a
@@ -81,8 +81,9 @@ language_status: "official"
 § 5. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40252022","since":"2023-04-21","amended_by":"BGBl. I Nr. 32/2023"} -->
+<!-- {"label":"§ 6","id":"NOR40257943","since":"2023-12-31","amended_by":"BGBl. I Nr. 168/2023"} -->
 
 **Inkrafttreten**
 § 6. (1) Dieses Bundesgesetz tritt mit Ablauf des Tages der Kundmachung in Kraft.
 (2) § 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 32/2023 tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(3) § 1 Abs. 2 und § 3 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 168/2023 treten mit Ablauf des Tages der Kundmachung in Kraft.
