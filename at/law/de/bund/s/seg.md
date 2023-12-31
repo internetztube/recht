@@ -603,7 +603,7 @@ Kann die Erklärung nicht vorgelegt werden, so hat das Gericht gemäß § 19 FBG
 § 66. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40216771","since":"2019-07-24","amended_by":"BGBl. I Nr. 63/2019"} -->
+<!-- {"label":"§ 67","id":"NOR40258400","since":"2023-12-31","amended_by":"BGBl. I Nr. 178/2023"} -->
 
 **In-Kraft-Treten**
 § 67. (1) Dieses Bundesgesetz tritt am 8. Oktober 2004 in Kraft.
@@ -619,6 +619,7 @@ Kann die Erklärung nicht vorgelegt werden, so hat das Gericht gemäß § 19 FBG
 (11) § 45 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2017 tritt mit 1. Jänner 2018 in Kraft und ist auf Wahlen und Entsendungen in den Verwaltungsrat anzuwenden, die nach dem 31. Dezember 2017 erfolgen. Bestehende Verwaltungsratsmandate bleiben davon unberührt; das Mindestanteilsgebot ist bei einem Nachrücken von vor dem 1. Jänner 2018 gewählten oder entsandten Ersatzmitgliedern zu beachten.
 (12) § 37 und § 40 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 107/2017 treten mit 3. Jänner 2018 in Kraft, wobei die Anpassung der Satzung mit der ersten Satzungsänderung nach Inkrafttreten, längstens jedoch bis 3. Jänner 2021 zu erfolgen hat.
 (13) Die §§ 40a und 54 in der Fassung des Aktienrechts-Änderungsgesetzes 2019, BGBl. I Nr. 63/2019, treten mit 10. Juni 2019 in Kraft.
+(14) § 59 Abs. 4 tritt mit 1. Jänner 2024 in Kraft und ist auf Verurteilungen anzuwenden, deren Rechtskraft nach dem 31. Dezember 2023 eingetreten ist.
 
 ## § 68
 <!-- {"label":"§ 68","id":"NOR40053108","since":"2004-10-08"} -->
@@ -647,6 +648,14 @@ Weiters dient dieses Bundesgesetz dem wirksamen Vollzug folgender Rechtsakte der
 **Umsetzungshinweis**
 **(Anm.: aus BGBl. I Nr. 63/2019 zu den §§ 40a und 54, BGBl. I Nr. 67/2004)**
 Mit diesem Bundesgesetz wird die Richtlinie (EU) 2017/828 zur Änderung der Richtlinie 2007/36/EG im Hinblick auf die Förderung der langfristigen Mitwirkung der Aktionäre, ABl. Nr. L 132 vom 20.5.2017 S. 1, umgesetzt.
+
+## Art. 7
+<!-- {"label":"Art. 7","id":"NOR40258401","since":"2023-12-31"} -->
+
+**Artikel 7**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 178/2023, zu § 59, BGBl. I Nr. 67/2004)**
+Mit diesem Bundesgesetz wird Art. 13i der Richtlinie (EU) 2017/1132 über bestimmte Aspekte des Gesellschaftsrechts, ABl. Nr. L 169 vom 30.06.2017 S. 46, in der Fassung der Richtlinie (EU) 2019/1151 betreffend den Einsatz digitaler Werkzeuge und Verfahren im Gesellschaftsrecht, ABl. Nr. L 186 vom 11.07.2019 S. 80, umgesetzt.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"NOR40130200","since":"2011-07-28"} -->
