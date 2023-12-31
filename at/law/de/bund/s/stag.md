@@ -336,7 +336,7 @@ Das Verfahren richtet sich nach den Bestimmungen der StPO, sofern im Gerichtsorg
 § 41. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese in der jeweils geltenden Fassung anzuwenden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40203029","since":"2018-06-18","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 42","id":"NOR40258258","since":"2023-12-31","amended_by":"BGBl. I Nr. 182/2023"} -->
 
 **Inkrafttreten**
 § 42. (1) Dieses Bundesgesetz tritt mit 1. Juli 1986 in Kraft.
@@ -362,7 +362,8 @@ Das Verfahren richtet sich nach den Bestimmungen der StPO, sofern im Gerichtsorg
 (18) § 34c Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 tritt mit dem der Kundmachung folgenden Tag, die §§ 5 Abs. 5, 6 Abs. 2, 8a Abs. 4, 35a Abs. 1 und 2, 35b und 35c in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2014 treten mit 1. Jänner 2015 in Kraft.
 (19) Die §§ 2a Abs. 3 und 6, 3 Abs. 2, 6 Abs. 3 und 4, 8 Abs. 1, 1a, 2 und 3, 8a Abs. 1 und 2, 10 Abs. 3, 29 Abs. 2, 29a Abs. 1 und 1a, 29b, 29c und 34a Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 96/2015 treten mit 1.1.2016 in Kraft.
 (20) § 10a Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 27/2018 treten mit 1. April 2020 in Kraft und mit Ablauf des 31. März 2025 wieder außer Kraft.
-(20) § 34a Abs. 2a und 6 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.
+(21) § 34a Abs. 2a und 6 in der Fassung des Materien-Datenschutz-Anpassungsgesetzes 2018, BGBl. I Nr. 32/2018, tritt mit 25. Mai 2018 in Kraft.
+(22) § 5 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 182/2023 tritt mit 17. Februar 2024 in Kraft.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR12014817","since":"1994-07-09","amended_by":"BGBl. Nr. 507/1994"} -->
