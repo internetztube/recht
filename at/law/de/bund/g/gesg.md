@@ -595,7 +595,7 @@ bereits ab Inkrafttreten dieses Bundesgesetzes durchgeführt werden.
 (9) Mit der Vollziehung des § 19 Abs. 13a ist der jeweilige Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40258140","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
+<!-- {"label":"§ 21","id":"NOR40258632","since":"2023-12-31","amended_by":"BGBl. I Nr. 186/2023"} -->
 
 **Inkrafttreten von Novellenvorschriften**
 § 21. (1) § 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2013 tritt am 1. Jänner 2014 in Kraft.
@@ -606,6 +606,7 @@ bereits ab Inkrafttreten dieses Bundesgesetzes durchgeführt werden.
 (6) § 6a Abs. 1 Z 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 122/2021 tritt mit 26. Mai 2021 in Kraft.
 (7) § 17b, § 17d Abs. 3 und § 19 Abs. 13a in der Fassung des Bundesgesetzes BGBl. I Nr. 256/2021 treten mit 1. Jänner 2022 in Kraft.
 (8) § 12 Abs. 1 in der Fassung des Budgetbegleitgesetzes 2024, BGBl. I Nr. 152/2023, tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
+(8) § 3a samt Überschrift, § 6a Abs. 1 Z 9 bis 11 und § 8 Abs. 2 Z 9, 12a, 13 und 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 186/2023 treten mit 1. Jänner 2024 in Kraft.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR40095653","since":"2007-12-29"} -->
