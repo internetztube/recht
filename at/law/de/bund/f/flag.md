@@ -1182,7 +1182,7 @@ Anm. 1: Die automatisierte Datenübermittlung ist ab 16.1.2023 aufzunehmen (vgl.
 § 54. Soweit in diesem Bundesgesetz personenbezogene Bezeichnungen nur in männlicher Form angeführt sind, beziehen sie sich auf Frauen und Männer in gleicher Weise. Bei der Anwendung auf bestimmte Personen ist die jeweils geschlechtsspezifische Form zu verwenden.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40254093","since":"2023-07-20","amended_by":"BGBl. I Nr. 82/2023"} -->
+<!-- {"label":"§ 55","id":"NOR40259143","since":"2023-12-31","amended_by":"BGBl. I Nr. 184/2023"} -->
 
 § 55. (1) Die §§ 2 Abs. 8 erster Satz und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2005, treten mit 1. Jänner 2006, nach Maßgabe der Übergangsbestimmungen des Niederlassungs- und Aufenthaltsgesetzes (NAG), BGBl. I Nr. 100/2005, sowie des Asylgesetzes 2005 (AsylG 2005), BGBl. I Nr. 100, in Kraft.
 (2) §§ 39i und 39m Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2006 treten mit 1. Jänner 2006 in Kraft.
@@ -1274,12 +1274,13 @@ Anm. 1: Die automatisierte Datenübermittlung ist ab 16.1.2023 aufzunehmen (vgl.
 (56) § 8a entfällt rückwirkend ab 1. Jänner 2019 mit folgenden Maßgaben:
 - 1. Die Nachzahlungen an Familienbeihilfe für Kinder, die sich ständig in Bulgarien, Deutschland, Estland, Griechenland, Italien, Kroatien, Lettland, Litauen, Malta, Polen, Portugal, Rumänien, Slowakei, Slowenien, Spanien, Tschechien, Ungarn oder Zypern aufgehalten haben oder aufhalten, erfolgen automationsunterstützt, soweit auf Grund der im Familienbeihilfenverfahren vorhandenen Daten eine Auszahlung durchführbar ist. Ist mangels Vorliegen von Daten keine Auszahlung durchführbar, ist ein Antrag zu stellen, wobei § 10 Abs. 3 keine Anwendung findet.
 - 2. Familienbeihilfenbeträge für Kinder, die sich ständig in Belgien, Dänemark, Finnland, Frankreich, Irland, Island, Luxemburg, Niederlande, Norwegen, Schweden, Schweiz oder dem Vereinigten Königreich aufgehalten haben oder aufhalten, gelten bis zum 30. Juni 2022 in Bezug auf die Höhe als rechtmäßig zuerkannt.
-(57) § 3 Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2022 treten rückwirkend mit 12. März 2022 in Kraft und mit dem Tag der Beendigung des Aufenthaltsrechtes nach § 4 Vertriebenen-VO, spätestens jedoch mit 4. März 2024, außer Kraft.
+(57) § 3 Abs. 6 und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 135/2022 treten rückwirkend mit 12. März 2022 in Kraft und mit dem Tag der Beendigung des Aufenthaltsrechtes nach § 4 Vertriebenen-VO, spätestens jedoch mit 4. März 2025, außer Kraft.
 (58) § 8 Abs. 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2022 tritt mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft und findet erstmals in Bezug auf den August 2023 Anwendung. § 16 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2022 tritt mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft; die Anpassung hat erstmals für Anspruchszeiträume ab dem Kalenderjahr 2023 zu erfolgen.
 (59) § 41 Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2022 tritt mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft und ist erstmals in Bezug auf das Kalenderjahr 2025 anzuwenden. § 41 Abs. 5a in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2022 tritt mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft, ist auf die Kalenderjahre 2023 und 2024 anzuwenden und tritt mit Ablauf des 31. Dezember 2024 außer Kraft.
 (60) § 4 Abs. 2, § 8 Abs. 5 und 6, § 46a Abs. 1 Z 18 und § 46a Abs. 2 Z 7 und Z 7a in der Fassung des Bundesgesetzes BGBl. I Nr. 226/2022 treten mit 1. März 2023 in Kraft.
 (61) § 39k Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2023 tritt mit 1. Jänner 2024 in Kraft. Zugleich tritt § 39e außer Kraft.
 (62) § 41 Abs. 5a Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2023 tritt mit 1. Jänner 2023 in Kraft, ist auf die Kalenderjahre 2023 und 2024 anzuwenden und tritt mit Ablauf des 31. Dezember 2024 außer Kraft.
+(63) § 55 Abs. 57 in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2023 tritt mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161582","since":"1994-07-13"} -->
