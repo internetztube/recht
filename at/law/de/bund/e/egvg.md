@@ -61,7 +61,7 @@ begeht, in den Fällen der Z 3 oder 4 dann, wenn die Tat nicht nach anderen Verw
 Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut.
 
 ## Art. 5
-<!-- {"label":"Art. 5","id":"NOR40205600","since":"2018-08-15","amended_by":"BGBl. I Nr. 57/2018"} -->
+<!-- {"label":"Art. 5","id":"NOR40258127","since":"2023-12-31","amended_by":"BGBl. I Nr. 177/2023"} -->
 
 **Artikel V**
 (1) Art. I Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 20/2009 tritt mit 1. Jänner 2010 in Kraft.
@@ -78,3 +78,4 @@ Mit der Vollziehung dieses Bundesgesetzes ist die Bundesregierung betraut.
 - 2. Ordnen sie die Anwendung eines Verwaltungsverfahrensgesetzes insoweit an, als in dem Gesetz, in dem sie enthalten sind, nicht anderes bestimmt ist, und fallen sie nicht unter Z 3, so treten sie außer Kraft. Die gesetzlichen Bestimmungen, die anderes bestimmen als das Verwaltungsverfahrensgesetz, bleiben unberührt.
 - 3. Ordnen sie die Anwendung eines Verwaltungsverfahrensgesetzes mit Ausnahme bestimmter ausdrücklich genannter Bestimmungen dieses Verwaltungsverfahrensgesetzes an, bleiben sie unberührt.
 (8) Art. III Abs. 1 Z 2, Abs. 4 (neu) und Abs. 5 (neu) in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2018 treten mit Ablauf des Monats der Kundmachung dieses Bundesgesetzes in Kraft. Gleichzeitig tritt Art. III Abs. 4 außer Kraft.
+(9) Art. III Abs. 1 und 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 177/2023 tritt mit 1. Jänner 2024 in Kraft.
