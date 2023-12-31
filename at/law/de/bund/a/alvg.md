@@ -1014,7 +1014,7 @@ Abs. 1 zweiter bis vierter Satz gelten auch für diese Einmalzahlung.
 § 78. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin oder der Bundesminister für Arbeit, Soziales, Gesundheit und Konsumentenschutz betraut.
 
 ## Art. 7 § 79
-<!-- {"label":"Art. 7 § 79","id":"NOR40255759","since":"2023-10-13","amended_by":"BGBl. I Nr. 118/2023"} -->
+<!-- {"label":"Art. 7 § 79","id":"NOR40259126","since":"2023-12-31","amended_by":"BGBl. I Nr. 174/2023"} -->
 
 **Inkrafttreten**
 § 79. (1) § 14 Abs. 7, § 18 Abs. 8, § 31a Abs. 10 bis 12, § 40a erster Satz und § 60 Abs. 2 lit. b in der Fassung des Bundesgesetzes BGBl. Nr. 833/1992 treten mit 1. Jänner 1993 in Kraft.
@@ -1198,6 +1198,7 @@ Abs. 1 zweiter bis vierter Satz gelten auch für diese Einmalzahlung.
 (179) § 39b Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2022 tritt mit 1. Oktober 2022 in Kraft. Die Erhöhung hat erstmalig mit 1. Jänner 2023 zu erfolgen.
 (180) § 20 Abs. 7 und § 82 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 11/2023 treten mit 1. Jänner 2023 in Kraft. § 67 ist für die Nachverrechnung des Bildungsbonus (§ 20 Abs. 7) nicht anzuwenden.
 (181) § 20 Abs. 6, § 27 Abs. 2 bis 5 und § 82 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 118/2023 treten mit 1. Jänner 2024 in Kraft.
+(182) § 8 Abs. 5 und § 81 Abs. 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 174/2023 treten mit 1. Jänner 2024 in Kraft.
 
 ## Art. 7 § 80
 <!-- {"label":"Art. 7 § 80","id":"NOR40255760","since":"2023-10-13","amended_by":"BGBl. I Nr. 118/2023"} -->
