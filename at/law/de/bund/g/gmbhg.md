@@ -1104,7 +1104,7 @@ Anm. 1: Gemäß § 105 Abs. 2 Bankwesengesetz, BGBl. Nr. 532/1993, treten bei Ve
 § 125. Die Geschäftsführer oder die Liquidatoren, im Falle einer inländischen Zweigniederlassung die für diese im Inland vertretungsbefugten Personen, sind, unbeschadet der allgemeinen unternehmensrechtlichen Vorschriften, zur Befolgung der §§ 30d, 30j Abs. 2 und 3, 91 Abs. 1 erster Satz und 93 Abs. 3 dieses Bundesgesetzes vom Gericht durch Zwangsstrafen bis zu 3 600 Euro anzuhalten. § 24 Abs. 2 bis 5 FBG ist anzuwenden.
 
 ## § 127
-<!-- {"label":"§ 127","id":"NOR40248466","since":"2022-12-07","amended_by":"BGBl. I Nr. 186/2022"} -->
+<!-- {"label":"§ 127","id":"NOR40258372","since":"2023-12-31","amended_by":"BGBl. I Nr. 179/2023"} -->
 
 **§ 127.**
 (1) Mit dem Vollzuge dieses Gesetzes, das drei Monate nach seiner Kundmachung in Wirksamkeit tritt, und mit der Erlassung der zu dessen Durchführung erforderlichen Vorschriften sind Mein Justizminister und Meine Minister des Innern, der Finanzen, des Handels, der Eisenbahnen und des Ackerbaues beauftragt.
@@ -1237,6 +1237,14 @@ Auf Gesellschaften, deren Aufsichtsrat nicht nach Gesetz zu bestellen ist, sind 
 **Artikel VI**
 **(Anm.: aus BGBl. Nr. 371/1982, zu RGBl. Nr. 58/1906)**
 Soweit in anderen Bundesgesetzen oder in Verordnungen auf Bestimmungen verwiesen ist, die durch dieses Bundesgesetz geändert oder aufgehoben werden, erhält die Verweisung ihren Inhalt aus den entsprechenden Bestimmungen dieses Bundesgesetzes.
+
+## Art. 7
+<!-- {"label":"Art. 7","id":"NOR40258365","since":"2023-12-31"} -->
+
+**Artikel 7**
+**Umsetzungshinweis**
+**(Anm.: aus BGBl. I Nr. 178/2023, zu den §§ 15 und 16a, RGBl. Nr. 58/1906)**
+Mit diesem Bundesgesetz wird Art. 13i der Richtlinie (EU) 2017/1132 über bestimmte Aspekte des Gesellschaftsrechts, ABl. Nr. L 169 vom 30.06.2017 S. 46, in der Fassung der Richtlinie (EU) 2019/1151 betreffend den Einsatz digitaler Werkzeuge und Verfahren im Gesellschaftsrecht, ABl. Nr. L 186 vom 11.07.2019 S. 80, umgesetzt.
 
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR40248467","since":"2022-12-07"} -->

@@ -2541,7 +2541,7 @@ Die Prüfung der Angemessenheit der Barabfindung ist nicht erforderlich, wenn si
 § 260. Für Aktiengesellschaften, die auf Grund der hiefür geltenden gesetzlichen Bestimmungen als gemeinnützige Bauvereinigungen anerkannt sind, gelten die §§ 201 bis 211, 260, 274 und 275 UGB sinngemäß, die §§ 268 bis 273 und 276 UGB gelten nicht.
 
 ## § 262
-<!-- {"label":"§ 262","id":"NOR40254307","since":"2023-07-20","amended_by":"BGBl. I Nr. 78/2023"} -->
+<!-- {"label":"§ 262","id":"NOR40258376","since":"2023-12-31","amended_by":"BGBl. I Nr. 178/2023"} -->
 
 **FÜNFZEHNTER TEIL**
 **Übergangs- und Schlußbestimmungen**
@@ -2592,6 +2592,7 @@ Die Prüfung der Angemessenheit der Barabfindung ist nicht erforderlich, wenn si
 (43) § 45 Abs. 1 in der Fassung der Gesamtreform des Exekutionsrechts – GREx, BGBl. I Nr. 86/2021 tritt mit 1. Juli 2021 in Kraft. § 62 Abs. 4 in der Fassung vor der der Gesamtreform des Exekutionsrechts – GREx, BGBl. I Nr. 86/2021 tritt mit Ablauf des 30. Juni 2021 außer Kraft.
 (44) § 178 Abs. 1 und 2, § 225m Abs. 6, § 226 Abs. 1 sowie § 243 in der Fassung des Gesellschaftsrechtlichen Digitalisierungsgesetzes 2022, BGBl. I Nr. 186/2022, treten mit 1. Dezember 2022 in Kraft.
 (45) § 95a Abs. 7 in der Fassung des Gesellschaftsrechtlichen Mobilitätsgesetzes, BGBl. I Nr. 78/2023, tritt mit 1. August 2023 in Kraft.
+(46) § 75 Abs. 2a, 2b und 2c tritt mit 1. Jänner 2024 in Kraft und ist auf Verurteilungen anzuwenden, deren Rechtskraft nach dem 31. Dezember 2023 eingetreten ist.
 
 ## § 266
 <!-- {"label":"§ 266","id":"NOR40109421","since":"2009-08-01","amended_by":"BGBl. I Nr. 71/2009"} -->
@@ -2648,6 +2649,14 @@ Mit diesem Bundesgesetz wird die Richtlinie (EU) 2017/828 zur Änderung der Rich
 **Artikel 6**
 **(Anm.: aus BGBl. I Nr. 105/2017, zu § 66a, BGBl. Nr. 98/1965)**
 Die verbindliche Vorgabe der planmäßigen Abgabe von Aktien einer Arbeitgebergesellschaft im Sinne des § 4d Abs. 5 Z 1 EStG 1988 an die Begünstigten einer Mitarbeiterbeteiligungsstiftung im Sinne des § 4d Abs. 4 EStG durch die Arbeitgebergesellschaften (Mitarbeiterbeteiligungsprogramm) begründet keinen beherrschenden Einfluss auf die Mitarbeiterbeteiligungsstiftung im Sinne des § 244 Abs. 2 Z 3 UGB.
+
+## Art. 7
+<!-- {"label":"Art. 7","id":"NOR40258377","since":"2023-12-31"} -->
+
+**Artikel 7**
+**Umsetzungshinweis**
+(Anm.: aus BGBl. I Nr. 178/2023, zu § 75, BGBl. Nr. 98/1965)
+Mit diesem Bundesgesetz wird Art. 13i der Richtlinie (EU) 2017/1132 über bestimmte Aspekte des Gesellschaftsrechts, ABl. Nr. L 169 vom 30.06.2017 S. 46, in der Fassung der Richtlinie (EU) 2019/1151 betreffend den Einsatz digitaler Werkzeuge und Verfahren im Gesellschaftsrecht, ABl. Nr. L 186 vom 11.07.2019 S. 80, umgesetzt.
 
 ## Art. 8
 <!-- {"label":"Art. 8","id":"NOR40248486","since":"2022-12-07"} -->
