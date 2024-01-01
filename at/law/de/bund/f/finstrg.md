@@ -580,6 +580,18 @@ und ist mit Geldstrafe bis zu 50 000 Euro zu bestrafen.
 Die Finanzordnungswidrigkeit wird mit einer Geldstrafe bis zu 50 000 Euro geahndet.
 (2) Wer die Tat nach Abs. 1 grob fahrlässig begeht, ist mit Geldstrafe bis zu 25 000 Euro zu bestrafen.
 
+## Art. 1 § 49e
+<!-- {"label":"Art. 1 § 49e","id":"NOR40254687","since":"2024-01-01","amended_by":"BGBl. I Nr. 106/2023"} -->
+
+§ 49e. (1) Einer Finanzordnungswidrigkeit macht sich schuldig, wer vorsätzlich
+- 1. die Pflicht zur Führung von Aufzeichnungen nach § 18a Abs. 1 des Umsatzsteuergesetzes 1994 verletzt, oder
+- 2. entgegen § 18a Abs. 8 Z 2 des Umsatzsteuergesetzes 1994 Informationen nicht, nicht richtig, nicht vollständig oder nicht rechtzeitig übermittelt, oder
+- 3. entgegen § 18a Abs. 8 Z 3 des Umsatzsteuergesetzes 1994 übermittelte Informationen nicht oder nicht rechtzeitig berichtigt beziehungsweise vervollständigt, oder
+- 4. entgegen § 18a Abs. 8 Z 4 des Umsatzsteuergesetzes 1994 der Aufbewahrungspflicht nicht entsprechend nachkommt.
+(2) Die Finanzordnungswidrigkeit wird mit einer Geldstrafe bis zu 50 000 Euro geahndet.
+(3) Wer die Tat nach Abs. 1 grob fahrlässig begeht, ist mit Geldstrafe bis zu 25 000 Euro zu bestrafen.
+(4) Hinsichtlich der Finanzordnungswidrigkeiten nach Abs. 1 Z 2 und 3 tritt Straffreiheit einer Selbstanzeige unbeschadet der in § 29 Abs. 3 genannten Gründe auch dann nicht mehr ein, wenn eine solche erst mehr als ein Jahr ab dem Ende der Frist in § 18a Abs. 8 Z 2 oder 3 des Umsatzsteuergesetzes 1994 erstattet wird.
+
 ## Art. 1 § 50
 <!-- {"label":"Art. 1 § 50","id":"NOR40093325","since":"2007-12-29","amended_by":"BGBl. I Nr. 99/2007"} -->
 
