@@ -113,7 +113,7 @@ language_status: "official"
 (4) Der Gebührenschuldner hat die Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 an die Urkundsperson (§ 3 Abs. 5), bei den übrigen Schriften und Amtshandlungen an die Behörde, bei der die gebührenpflichtige Schrift anfällt oder von der die gebührenpflichtige Amtshandlung vorgenommen wird, zu entrichten. Die Urkundsperson oder die Behörde haben auf der gebührenpflichtigen Schrift einen Vermerk über die Höhe der entrichteten oder zu entrichtenden Gebühr anzubringen. Ist die Anbringung des Vermerkes auf der Schrift selbst nicht möglich, muss die Gebührenentrichtung aus dem Verwaltungsakt nachvollziehbar sein. Verbleibt die gebührenpflichtige Schrift nicht im Verwaltungsakt, hat der Vermerk außerdem die Bezeichnung der Behörde oder der Urkundsperson sowie das Datum, an dem diese den Vermerk angebracht hat, zu enthalten. Für die Urkundsperson sind hinsichtlich der Gebühren des § 14 Tarifpost 7 Abs. 1 Z 4 bis 6 und Tarifpost 13 die Vorschriften des § 34 Abs. 1 sinngemäß anzuwenden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40254886","since":"2023-10-01","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 14","id":"NOR40263536","since":"2024-01-01","amended_by":"BGBl. I Nr. 113/2024"} -->
 
 § 14. Tarife der festen Stempelgebühren für Schriften und Amtshandlungen.
 Tarifpost
@@ -825,7 +825,7 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
 (Anm.: Abs. 8 und 9 mit 31.12.2022 außer Kraft getreten)
 
 ## § 37
-<!-- {"label":"§ 37","id":"NOR40254884","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 37","id":"NOR40258251","since":"2024-01-01","amended_by":"BGBl. I Nr. 188/2023"} -->
 
 § 37. (1) § 14 TP 6 Abs. 5 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 88/1997 tritt am 1. September 1997 in Kraft.
 (2) Die festen Gebührensätze, § 2 Z 3, § 4, § 5 Abs. 2, § 14 Tarifpost 1 Abs. 1 Z 1 und Abs. 3, Tarifpost 6 Abs. 3, Tarifpost 6 Abs. 5 Z 3, Z 4, Z 4a, Z 8, Z 14, Z 17, Z 19, Tarifpost 11 und Tarifpost 14 Abs. 2 Z 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 130/1997, treten mit 1. Dezember 1997 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 30. November 1997 verwirklicht werden. § 14 Tarifpost 1 Abs. 4 in der Fassung vor dem Bundesgesetz BGBl. I Nr. 130/1997 ist auf Sachverhalte anzuwenden, die vor dem 1. Dezember 1997 verwirklicht wurden. Abweichend vom ersten Satz treten die Gebührensätze des § 14 Tarifpost 15 (Anm.: idF BGBl. I Nr. 103/1997) mit 1. März 1998 in Kraft und sind auf alle Sachverhalte anzuwenden, die nach dem 28. Februar 1998 verwirklicht werden. § 14 Tarifpost 6 Abs. 5 Z 22 tritt mit 1. März 1998 in Kraft und ersetzt Art. IV Z 1 des Bundesgesetzes, mit dem das Kraftfahrgesetz 1967 (19. KFG-Novelle), die 4. Kraftfahrgesetz-Novelle und das Gebührengesetz 1957 geändert werden, BGBl. I Nr. 103/1997.
@@ -894,6 +894,7 @@ selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des dem Entstehen der 
 - 1. § 3 Abs. 2 Z 2, § 14 Tarifpost 5 Abs. 3 Z 3 und 4, § 14 Tarifpost 6 Abs. 3 lit. d, § 14 Tarifposten 23, 24 und 25 sowie § 31 Abs. 1, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2023, treten mit 1. Oktober 2023 in Kraft und sind auf Ansuchen anzuwenden, die nach dem 30. September 2023 gestellt werden sowie auf Erledigungen anzuwenden, deren Ansuchen nach dem 30. September2023 gestellt werden.
 - 2. § 3 Abs. 4 und 4a, § 11 Abs. 3, § 14 Tarifpost 6 Abs. 5 Z 1 lit. b und Abs. 5 Z 24, § 14 Tarifpost 8 Abs. 6, § 14 Tarifpost 11 Abs. 5, § 14 Tarifpost 14 Abs. 2 Z 30 und Abs. 3, § 14 Tarifpost 20 Abs. 1 Z 1a und Abs. 6 sowie § 33 Tarifpost 5 Abs. 5 Z 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2023, treten mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
 - 3. § 11 Abs. 3 sowie § 14 Tarifpost 23 Abs. 5 sind bis zum vom Bundesminister für Inneres gemäß § 24 Abs. 6 letzter Satz EGovG kundgemachten Zeitpunkt mit der Maßgabe anzuwenden, dass die Funktion Elektronischer Identitätsnachweis (EID) als Funktion Bürgerkarte gilt (Anm. 1).
+(48) § 14 Tarifpost 6 Abs. 5 Z 28 und Tarifpost 14 Abs. 3, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 188/2023, tritt mit 1. Jänner 2024 in Kraft und ist auf Ansuchen anzuwenden, die nach dem 31. Dezember 2023 gestellt werden sowie auf Erledigungen anzuwenden, deren Ansuchen nach dem 31. Dezember 2023 gestellt werden.
 (__________________
 Anm. 1: gemäß BGBl. II Nr. 340/2023: 5.12.2023)
 
