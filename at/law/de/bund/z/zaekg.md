@@ -232,14 +232,14 @@ in die Zahnärzteliste eintragen lassen.
 - 2. für die Wahrung des Berufs- und Standesansehens und der Berufs- und Standespflichten des zahnärztlichen Berufs zu sorgen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40135647","since":"2013-01-01","amended_by":"BGBl. I Nr. 38/2012"} -->
+<!-- {"label":"§ 19","id":"NOR40259229","since":"2024-01-01","amended_by":"BGBl. I Nr. 195/2023"} -->
 
 **Eigener Wirkungsbereich**
 § 19. (1) Im eigenen Wirkungsbereich hat die Österreichische Zahnärztekammer insbesondere folgende Aufgaben wahrzunehmen:
 - 1. Abschluss und Auflösung von Verträgen zur Regelung der Beziehungen der Angehörigen des zahnärztlichen Berufs zu den Trägern der Sozialversicherung (Verbänden), der Fürsorge und der Krankenfürsorge;
 - 2. Abschluss von Kollektivverträgen als gesetzliche Interessenvertretung auf Arbeitgeberseite;
 - 2a. Abschluss von verbindlichen Rahmenbedingungen für Berufshaftpflichtversicherungen gemäß § 26c Zahnärztegesetz (ZÄG), BGBl. I Nr. 126/2005;
-- 3. Errichtung, Beteiligung bzw. Beauftragung einer Einrichtung für zahnärztliche Qualitätssicherung und Mitwirkung bei der Kontrolle von Qualitätssicherungsmaßnahmen;
+- 3. disziplinäre Verfolgung von Verletzungen der zahnärztlichen Berufspflichten und von Beeinträchtigungen des Ansehens der Zahnärzteschaft durch Zahnärzte/Zahnärztinnen einschließlich der Führung eines Disziplinarregisters;
 - 4. Verleihung von Fort- und Weiterbildungsdiplomen an Berufsangehörige und Anerkennung von im Inland oder Ausland absolvierten fachlichen Fort- und Weiterbildungen;
 - 5. Durchführung von Aus-, Weiter- und Fortbildungen für Zahnärztliche Assistenten/Assistentinnen;
 - 6. Überprüfung der für zahnärztliche Leistungen verrechneten Vergütungen einschließlich der in Dienstverträgen vereinbarten Entgelte und Erstattung von Gutachten über die Angemessenheit einer geforderten Vergütung für Gerichte oder Verwaltungsbehörden;
@@ -306,7 +306,7 @@ in die Zahnärzteliste eintragen lassen.
 - 5. Vorschriften über die hygienischen Anforderungen zahnärztlicher Ordinationsstätten (Hygieneverordnung).
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40071854","since":"2006-01-01"} -->
+<!-- {"label":"§ 22","id":"NOR40259230","since":"2024-01-01","amended_by":"BGBl. I Nr. 195/2023"} -->
 
 **2. Abschnitt**
 **Organe der Österreichischen Zahnärztekammer**
@@ -317,7 +317,8 @@ in die Zahnärzteliste eintragen lassen.
 - 3. der/die Präsident/Präsidentin und die Vizepräsidenten/Vizepräsidentinnen,
 - 4. der/die Finanzreferent/Finanzreferentin,
 - 5. die Rechnungsprüfer/Rechnungsprüferinnen,
-- 6. die Delegiertenversammlung.
+- 6. die Delegiertenversammlung,
+- 7. der Disziplinarrat.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40071855","since":"2006-01-01"} -->
@@ -741,14 +742,14 @@ durch Verordnung zu regeln.
 (6) Hinsichtlich der Verarbeitung personenbezogener Daten im Rahmen des kollegialen Schlichtungsverfahrens sind die Rechte und Pflichten gemäß Art. 13, 14, 18 und 21 der Datenschutz-Grundverordnung ausgeschlossen.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40250668","since":"2023-02-28","amended_by":"BGBl. I Nr. 18/2023"} -->
+<!-- {"label":"§ 55","id":"NOR40259231","since":"2024-01-01","amended_by":"BGBl. I Nr. 195/2023"} -->
 
 **5. Hauptstück**
 **Disziplinarrecht**
 **1. Abschnitt**
 **Disziplinarvergehen**
 § 55. (1) Kammermitglieder machen sich eines Disziplinarvergehens schuldig, wenn sie im Inland oder im Ausland
-- 1. das Ansehen der in Österreich tätigen Zahnärzteschaft durch ihr Verhalten dieser, den Patienten/Patientinnen oder den Kollegen/Kolleginnen gegenüber beeinträchtigen oder
+- 1. das Ansehen der in Österreich tätigen Zahnärzteschaft durch ihr Verhalten dieser, der Gemeinschaft, den Patienten/Patientinnen oder den Kollegen/Kolleginnen gegenüber beeinträchtigen oder
 - 2. die Berufspflichten verletzen, zu deren Einhaltung sie sich anlässlich der Promotion zum/zur Doctor/Doctorin medicinae dentalis oder zum/zur Doctor/Doctorin medicinae universae verpflichtet haben oder nach diesem Bundesgesetz oder nach anderen Vorschriften verpflichtet sind.
 (2) Ein Disziplinarvergehen gemäß Abs. 1 liegt jedenfalls vor, wenn das Kammermitglied
 - 1. den zahnärztlichen Beruf ausübt, obwohl über ihn rechtskräftig die Disziplinarstrafe der befristeten Untersagung der Berufsausübung (§ 59) verhängt worden ist, oder
@@ -830,7 +831,7 @@ verhängt werden.
 (2) Nach Verhängung der Disziplinarstrafe der Streichung aus der Zahnärzteliste kann eine erneute Eintragung in die Zahnärzteliste erst erfolgen, wenn der zahnärztliche Beruf insgesamt drei Jahre nicht ausgeübt worden ist. Wegen mangelnder Vertrauenswürdigkeit kann die erneute Eintragung auch nach Ablauf dieses Zeitraums von der Österreichischen Zahnärztekammer verweigert werden (§ 13 Abs. 1 ZÄG).
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40150232","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 61","id":"NOR40259232","since":"2024-01-01","amended_by":"BGBl. I Nr. 195/2023"} -->
 
 **3. Abschnitt**
 **Disziplinarorgane**
@@ -844,19 +845,22 @@ verhängt werden.
 - 2. von einer Disziplinarbehörde eine Disziplinarstrafe
 verhängt worden ist, kann vor deren Tilgung nicht zum Mitglied des Disziplinarrats oder zum/zur Disziplinaranwalt/Disziplinaranwältin bestellt werden.
 (3) Die Mitglieder des Disziplinarrats und der/die Disziplinaranwalt/Disziplinaranwältin sowie deren Stellvertreter/Stellvertreterinnen haben Anspruch auf Vergütung ihrer Fahrt- und sonstigen Barauslagen und auf eine dem Zeit- und Arbeitsaufwand entsprechende Bearbeitungs- oder Sitzungsgebühr, die vom Bundesausschuss der Österreichischen Zahnärztekammer festzusetzen ist.
-(4) Die Amtsdauer der Mitglieder des Disziplinarrats, des/der Disziplinaranwalts/Disziplinaranwältin und der Untersuchungsführer/Untersuchungsführerinnen ist gleich jener des Bundesausschusses der Österreichischen Zahnärztekammer.
+(4) Die Amtsdauer der Mitglieder des Disziplinarrats, des/der Disziplinaranwalts/Disziplinaranwältin und der Untersuchungsführer/Untersuchungsführerinnen ist gleich jener des Bundesausschusses der Österreichischen Zahnärztekammer. Sie endet mit der Neubestellung der Disziplinarorgane.
 
 ## § 62
-<!-- {"label":"§ 62","id":"NOR40150233","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 62","id":"NOR40259233","since":"2024-01-01","amended_by":"BGBl. I Nr. 195/2023"} -->
 
 **Disziplinarrat**
 § 62. (1) Über Disziplinarvergehen erkennt der Disziplinarrat der Österreichischen Zahnärztekammer.
 (2) Der Disziplinarrat besteht
-- 1. aus dem/der Vorsitzenden, der/die rechtskundig sein muss und auf Vorschlag des Bundesausschusses der Österreichischen Zahnärztekammer vom/von der Bundesminister/Bundesministerin für Gesundheit und Frauen bestellt wird, sowie
+- 1. aus dem/der Vorsitzenden, der/die rechtskundig sein muss und auf Vorschlag des Bundesausschusses der Österreichischen Zahnärztekammer vom/von der Bundesminister/Bundesministerin für Gesundheit und Frauen (Anm. 1) bestellt wird, sowie
 - 2. aus zwei zahnärztlichen Beisitzern/Beisitzerinnen, die vom Bundesausschuss der Österreichischen Zahnärztekammer bestellt werden.
-(3) Für den/die Vorsitzenden/Vorsitzende sind gleichzeitig zwei Stellvertreter/Stellvertreterinnen, die rechtskundig sein müssen, auf Vorschlag des Bundesausschusses der Österreichischen Zahnärztekammer vom/von der Bundesminister/Bundesministerin für Gesundheit und Frauen und für die zahnärztlichen Beisitzer/Beisitzerinnen gleichzeitig vier Stellvertreter/Stellvertreterinnen vom Bundesausschuss der Österreichischen Zahnärztekammer zu bestellen. Bei der Bestellung eines/einer Richters/Richterin zum/zur Vorsitzenden oder zum/zur Stellvertreter/Stellvertreterin des/der Vorsitzenden hat der/die Bundesminister/Bundesministerin für Gesundheit und Frauen das Einvernehmen mit dem/der Bundesminister/Bundesministerin für Justiz herzustellen.
+(3) Für den/die Vorsitzenden/Vorsitzende sind gleichzeitig zwei Stellvertreter/Stellvertreterinnen, die rechtskundig sein müssen, auf Vorschlag des Bundesausschusses der Österreichischen Zahnärztekammer vom/von der Bundesminister/Bundesministerin für Gesundheit und Frauen (Anm. 2) und für die zahnärztlichen Beisitzer/Beisitzerinnen gleichzeitig vier Stellvertreter/Stellvertreterinnen vom Bundesausschuss der Österreichischen Zahnärztekammer zu bestellen.
 (4) Mitglieder des Bundesausschusses der Österreichischen Zahnärztekammer dürfen dem Disziplinarrat nicht angehören.
 (5) Die zahnärztlichen Beisitzer/Beisitzerinnen haben dem/der Vorsitzenden vor Antritt ihrer Tätigkeit die gewissenhafte und unparteiische Erfüllung ihrer Pflichten zu geloben.
+(___________
+Anm. 1: Art. 2 Z 5 der Novelle BGBl. I Nr. 195/2023 lautet: „In § 62 Abs. 2 Z 1 wird die Wortfolge „auf Vorschlag des Bundesausschusses der Österreichischen Zahnärztekammer vom/von der Bundesminister/Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz“ durch die Wortfolge „vom Bundesausschuss der Österreichischen Zahnärztekammer“ ersetzt.“ Diese Novellierungsanweisung konnte nicht durchgeführt werden.
+Anm. 2: Art. 2 Z 6 der Novelle BGBl. I Nr. 195/2023 lautet: „In § 62 Abs. 3 entfallen im 1. Satz die Wortfolge „auf Vorschlag des Bundesausschusses der Österreichischen Zahnärztekammer vom/von der Bundesminister/Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz“ sowie der 2. Satz.“ Die Novellierungsanweisung betreffend den 1. Satz konnte nicht durchgeführt werden.)
 
 ## § 63
 <!-- {"label":"§ 63","id":"NOR40150234","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
@@ -1207,7 +1211,7 @@ zu beschließen und unverzüglich der Österreichischen Zahnärztekammer zu übe
 Im Fall der Z 3 hat der/die Bundesminister/Bundesministerin für Gesundheit und Frauen einen/eine Regierungskommissär/Regierungskommissärin zu ernennen, der/die die Geschäfte weiterzuführen und umgehend Neuwahlen anzuordnen hat. Der/Die Regierungskommissär/Regierungskommissärin ist aus dem Kreis der rechtskundigen Bediensteten der Aufsichtsbehörde zu bestellen. Ihm/Ihr ist ein Beirat, bestehend aus zwei Kammermitgliedern, zur Seite zu stellen. Die aus der Bestellung eines/einer Regierungskommissärs/Regierungskommissärin erwachsenden Kosten sind von der Österreichischen Zahnärztekammer zu tragen.
 
 ## § 109
-<!-- {"label":"§ 109","id":"NOR40150255","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 109","id":"NOR40259234","since":"2024-01-01","amended_by":"BGBl. I Nr. 195/2023"} -->
 
 **Rechtsakte im eigenen Wirkungsbereich**
 § 109. (1) Die Österreichische Zahnärztekammer hat
@@ -1229,7 +1233,7 @@ nach Beschlussfassung der Aufsichtsbehörde vorzulegen.
 (4) Die Akte gemäß Abs. 1 sind unter Hinweis auf die Beschlussfassung im Volltext im Internet allgemein zugänglich oder im offiziellen Publikationsorgan der Österreichischen Zahnärztekammer kundzumachen. Eine Untersagung gemäß Abs. 2 ist ebenfalls im Volltext im Internet allgemein zugänglich oder im offiziellen Publikationsorgan der Österreichischen Zahnärztekammer kundzumachen und hebt den untersagten Akt rückwirkend auf.
 (5) Die Akte gemäß Abs. 1 Z 1 und 3 bis 12 werden, sofern nicht ein anderes In-Kraft-Tretens-Datum festgelegt ist, mit dem Datum der Kundmachung, die Beitragsordnung wird mit 1. Jänner des Kalenderjahres, für welches die Beitragsordnung erlassen bzw. der Beitrag festgesetzt wurde, wirksam.
 (6) Die Bestellung
-- 1. der beiden zahnärztlichen Beisitzer/Beisitzerinnen des Disziplinarrats und deren Stellvertreter/Stellvertreterinnen (§ 62) und
+- 1. der Mitglieder des Disziplinarrats und deren Stellvertreter/Stellvertreterinnen (§ 62) und
 - 2. des/der Disziplinaranwalts/Disziplinaranwältin und dessen/deren Stellvertreters/Stellvertreterin (§ 63)
 bedarf der Genehmigung des/der Bundesministers/Bundesministerin für Gesundheit. Diese ist zu erteilen, wenn die Bestellung diesem Bundesgesetz nicht widerspricht.
 (7) Die Österreichische Zahnärztekammer hat dem/der Bundesminister/Bundesministerin für Gesundheit und Frauen bis spätestens 31. März einen Jahresbericht vorzulegen, der insbesondere den Tätigkeitsbericht über das vorangegangene Jahr, eine statistische Auswertung im Zusammenhang mit der Zahnärzteliste sowie allfällige Vorschläge für die Weiterentwicklung des zahnärztlichen Berufs- und Standesrechts zu umfassen hat, und diesen im Volltext im Internet allgemein zugänglich oder im offiziellen Presseorgan der Österreichischen Zahnärztekammer zu veröffentlichen.
@@ -1418,7 +1422,7 @@ sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzusch
 § 125. Für Disziplinarvergehen von Angehörigen des zahnärztlichen Berufs, hinsichtlich derer mit Ablauf des 31. Dezember 2005 keine Verfolgungshandlung gesetzt oder kein Einleitungsbeschluss gefasst wurde, wird der Fortlauf der Verjährungsfrist gemäß § 56 Abs. 1 vom 1. Jänner 2006 bis zur Konstituierung der Disziplinarorgane erster Instanz nach den Bestimmungen dieses Bundesgesetzes, spätestens bis 30. Juni 2006, gehemmt.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40250670","since":"2023-02-28","amended_by":"BGBl. I Nr. 18/2023"} -->
+<!-- {"label":"§ 126","id":"NOR40259235","since":"2024-01-01","amended_by":"BGBl. I Nr. 195/2023"} -->
 
 **2. Abschnitt**
 **Schlussbestimmungen**
@@ -1444,6 +1448,8 @@ sind nach der vor diesem Zeitpunkt geltenden Rechtslage fortzusetzen und abzusch
 (15) § 20 Abs. 1 Z 12 und Abs. 4 Z 2 sowie § 52 samt Überschrift treten mit Ablauf des 30. Juni 2026 außer Kraft.
 (16) § 7 Abs. 4, § 37 Abs. 1 Z 4, § 55 Abs. 6 und § 72 Abs. 3 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (17) § 20 Abs. 1 Z 12 und 13 in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2023 tritt mit 1. September 2023 in Kraft.
+(18) § 19 Abs. 1 Z 3, § 22 Z 6 und 7, § 55 Abs. 1 Z 1, § 61 Abs. 4, § 62 Abs. 2 Z 1 und Abs. 3 sowie § 109 Abs. 6 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 195/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(19) Die Mitglieder des Disziplinarrats, die vor Inkrafttreten der Novelle BGBl. I Nr. 195/2023 bestellt worden sind, behalten für die laufende Funktionsperiode ihre Funktion.
 
 ## § 127
 <!-- {"label":"§ 127","id":"NOR40097463","since":"2008-04-10","amended_by":"BGBl. I Nr. 57/2008"} -->
