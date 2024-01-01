@@ -151,7 +151,7 @@ in der jeweils geltenden Fassung nicht berührt.
 (5) Die rituelle Schlachtung von Tieren außerhalb von gemäß § 32 Abs. 4 zugelassenen Schlachtanlagen oder ohne rechtskräftige Bewilligung gemäß § 32 Abs. 5 ist verboten.“
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40246008","since":"2022-09-01","amended_by":"BGBl. I Nr. 130/2022"} -->
+<!-- {"label":"§ 7","id":"NOR40256661","since":"2024-01-01","amended_by":"BGBl. I Nr. 186/2023"} -->
 
 **Verbot von Eingriffen an Tieren**
 § 7. (1) Eingriffe, die nicht therapeutischen oder diagnostischen Zielen oder der fachgerechten Kennzeichnung von Tieren in Übereinstimmung mit den anwendbaren Rechtsvorschriften dienen, sind verboten, insbesondere
@@ -168,7 +168,7 @@ in der jeweils geltenden Fassung nicht berührt.
 (3) Eingriffe, bei denen ein Tier erhebliche Schmerzen erleiden wird oder erleiden könnte, sind, soweit nicht durch Verordnung gemäß § 24 Abs. 1 Z 1 anderes bestimmt ist, nur zulässig, wenn sie nach wirksamer Betäubung durch einen Tierarzt oder durch eine unter Verantwortung des TGD-Betreuungstierarztes zugezogene Hilfsperson sowie mit postoperativ wirksamer Schmerzbehandlung
 - 1. von einem Tierarzt oder
 - 2. von einer sonstigen sachkundigen Person
-durchgeführt werden. Die Voraussetzungen für die Einbindung von Hilfspersonen durch den TGD-Betreuungstierarzt sind in der Verordnung gemäß § 7 Abs. 2 des Tierarzneimittelkontrollgesetzes, BGBl. I Nr. 28/2002 (TAKG), in der Fassung von BGBl. I Nr. 36/2008, zu regeln. Art und Nachweis der Sachkunde sind in der Verordnung gemäß § 24 Abs. 1 Z 1 zu regeln.
+durchgeführt werden. Die Voraussetzungen für die Einbindung von Hilfspersonen durch den TGD-Betreuungstierarzt sind in der Verordnung gemäß § 64 Abs. 2 des Tierarzneimittelgesetzes – TAMG, BGBl. I Nr. 186/2023, zu regeln. Art und Nachweis der Sachkunde sind in der Verordnung gemäß § 24 Abs. 1 Z 1 zu regeln.
 (4) Die Anwendung von Gummiringen, Ätzstiften und Ätzsalben ist verboten.
 (Anm.: Abs. 5 aufgehoben durch Art. I Z 7, BGBl. I Nr. 130/2022)
 (6) Das aus ästhetischen oder kommerziellen Gründen vorgenommene Tätowieren oder Verfärben von Haut, Federkleid oder Fell ist verboten, sofern es sich nicht um eine Maßnahme zur fachgerechten Tierkennzeichnung handelt.

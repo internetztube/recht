@@ -52,7 +52,7 @@ Wird in diesem Bundesgesetz oder auf ihm basierenden Verwaltungsakten auf EU-Rec
 (Anm.: Abs. 3 aufgehoben durch Art. 1 Z 11, BGBl. I Nr. 44/2018)
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40228469","since":"2021-02-01","amended_by":"BGBl. I Nr. 140/2020"} -->
+<!-- {"label":"§ 5","id":"NOR40256655","since":"2024-01-01","amended_by":"BGBl. I Nr. 186/2023"} -->
 
 **Geltungsbereich**
 § 5. (1) Dieses Bundesgesetz bezieht sich auf Stoffe, Gemische und Erzeugnisse und legt Anforderungen für diese hinsichtlich Herstellung, Inverkehrbringen und Verwendung sowie Umgangsmodalitäten und Qualifikationsanforderungen für Personen fest, die mit Chemikalien umgehen. Soweit dieses Bundesgesetz brandverhütende Maßnahmen und Maßnahmen zum Schutz der Umwelt vorsieht oder auf die Prüfung der Brandgefährlichkeit oder Umweltgefährlichkeit oder die Bedachtnahme auf den Umweltschutz abstellt, ist es nur auf Stoffe, Gemische und Erzeugnisse anzuwenden, die berufsmäßig hergestellt oder in Verkehr gebracht werden. Weiters stellt dieses Bundesgesetz die Durchführung und Vollziehung der in den folgenden EU-Verordnungen:
@@ -78,7 +78,7 @@ dem Mitgliedstaat übertragenen Aufgaben sicher und regelt die Ausübung der ihm
 - 4a. Pflanzenschutzmittel (Art. 2 der Verordnung (EG) Nr. 1107/2009 über das Inverkehrbringen von Pflanzenschutzmitteln und zur Aufhebung der Richtlinien 79/117/EWG und 91/414/EWG des Rates, ABl. Nr. L 309 vom 24.11.2009 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 652/2014, ABl. Nr. L 189 vom 27.06.2014 S. 1), ausgenommen Maßnahmen gemäß § 46 Abs. 3 beim Umgang mit und der Verwendung von Giften im Sinne des § 35 als Begasungsmittel,
 - 5. die folgenden für den Endverbraucher bestimmten Stoffe und Gemische in Form von Fertigerzeugnissen im Sinne des Art. 2 Abs. 6 der REACH-V:
   - a) Arzneimittel im Sinne der Richtlinie 2001/83/EG zur Schaffung eines Gemeinschaftskodexes für Humanarzneimittel, ABl. Nr. L 311 vom 28.11.2001, S. 67,
-  - b) Tierarzneimittel im Sinne der Richtlinie 2001/82/EG zur Schaffung eines Gemeinschaftskodexes für Tierarzneimittel, ABl. Nr. L 311 vom 28.11.2001, S. 1,
+  - b. Tierarzneimittel im Sinne der Verordnung (EU) 2019/6 über Tierarzneimittel und zur Aufhebung der Richtlinie 2001/82/EG, ABl. Nr. L 4 vom 07. 01.2019, S 43,
   - c) kosmetische Mittel im Sinne der Verordnung (EG) Nr. 1223/2009 über kosmetische Mittel, ABl. Nr. L 342 vom 22.12.2009 S. 59,
   - d) Medizinprodukte und medizinische Geräte im Sinne der Richtlinien 90/385/EWG zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über aktive implantierbare medizinische Geräte, ABl. Nr. L 189 vom 20.7.1990, S. 17 und 93/42/EWG über Medizinprodukte, ABl. Nr. L 169 vom 12.7.1993, S. 1, die invasiv oder unter Körperberührung verwendet werden, sowie im Sinne der Richtlinie 98/79/EG über In-vitro-Diagnostika, ABl. Nr. L 331 vom 7.12.1998, S. 1 und
   - e) Lebensmittel oder Futtermittel im Sinne der Verordnung (EG) Nr. 178/2002 zur Festlegung der allgemeinen Grundsätze und Anforderungen des Lebensmittelrechts, zur Errichtung der Europäischen Behörde für Lebensmittelsicherheit und zur Festlegung von Verfahren zur Lebensmittelsicherheit, ABl. Nr. L 31 vom 1.2.2002 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 652/2014, ABl. Nr. L 189 vom 27.06.2014 S. 1, einschließlich der Verwendung
