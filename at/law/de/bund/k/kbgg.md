@@ -57,25 +57,26 @@ Für nachgeborene Kinder wird das Kinderbetreuungsgeld rückwirkend gewährt. Gl
 (2) Krisenpflegekinder im Sinne dieses Bundesgesetzes sind Kinder, die aufgrund einer akut gefährdenden Lebenssituation kurzfristig von Krisenpflegepersonen betreut werden. Krisenpflegekinder sind keine Pflegekinder im Sinne dieses Gesetzes, die auf Pflegekinder anzuwendenden Bestimmungen sind jedoch auf Krisenpflegekinder sinngemäß anzuwenden, es sei denn, dieses Gesetz sieht abweichende Bestimmungen für Krisenpflegekinder vor.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40247571","since":"2022-11-01","amended_by":"BGBl. I Nr. 174/2022"} -->
+<!-- {"label":"§ 3","id":"NOR40254078","since":"2024-01-01","amended_by":"BGBl. I Nr. 82/2023"} -->
 
 **Höhe und Anspruchsdauer**
 § 3. (1) Das Kinderbetreuungsgeld beträgt bei einer Anspruchsdauer von bis zu 365 Tagen ab der Geburt des Kindes 33,88 Euro (Anm. 1) täglich. Eine kürzere Inanspruchnahme erhöht nicht den Tagesbetrag. Eine verlängerte Inanspruchnahme ist gemäß § 5 möglich.
 (1a) Mit Wirksamkeit ab 1. Jänner eines jeden Jahres, erstmals mit 1. Jänner 2023, ist das Kinderbetreuungsgeld (Abs. 1 erster Satz) mit dem Anpassungsfaktor des § 108f des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 189/1955, zu vervielfachen. Der Vervielfachung ist der Betrag zugrunde zu legen, der am 31. Dezember des vorangegangenen Jahres in Geltung steht. Der vervielfachte Betrag ist kaufmännisch auf zwei Dezimalstellen zu runden.
 (2) Der Bezug von Kinderbetreuungsgeld nach Abs. 1 kann abwechselnd durch beide Elternteile erfolgen, wodurch sich die Anspruchsdauer über den 365. Tag ab der Geburt hinaus um die bereits bezogenen Tage des jeweils anderen Elternteiles verlängert, maximal jedoch auf bis zu 456 Tage ab der Geburt des Kindes. Jedem Elternteil ist hierbei eine Anspruchsdauer von 91 Tagen unübertragbar vorbehalten. Pro Kind ist nur ein zweimaliger Wechsel zwischen den Elternteilen zulässig.
 (3) Ist der beziehende Elternteil durch ein unvorhersehbares und unabwendbares Ereignis für eine nicht bloß verhältnismäßig kurze Zeit verhindert, das Kind im gemeinsamen Haushalt (§ 2 Abs. 6) zu betreuen, kann ein Wechsel über das in Abs. 2 angeführte Ausmaß erfolgen.
-(4) Werden die im § 7 Abs. 2 vorgesehenen Mutter-Kind-Pass-Untersuchungen nicht bis zu den vorgesehenen Zeitpunkten nachgewiesen, so reduziert sich der Anspruch auf Kinderbetreuungsgeld für jeden Elternteil um 1 300 Euro.
+(4) Werden die im § 7 Abs. 2 vorgesehenen Eltern-Kind-Pass-Untersuchungen nicht bis zu den vorgesehenen Zeitpunkten nachgewiesen, so reduziert sich der Anspruch auf Kinderbetreuungsgeld für jeden Elternteil um 1 300 Euro.
 (5) Das Kinderbetreuungsgeld kann stets, also unabhängig von einem Wechsel, jeweils nur in Blöcken von mindestens 61 Tagen beansprucht werden. Als beansprucht gelten ausschließlich Zeiträume des tatsächlichen Bezuges der Leistung.
 (6) Der Anspruch auf Kinderbetreuungsgeld endet spätestens mit Ablauf jenes Tages, welcher der Geburt eines weiteren Kindes bzw. der Adoption (In-Pflege-Nahme) eines jüngeren Kindes vorangeht. Endet der Anspruch für das weitere Kind vorzeitig, lebt der Anspruch für jenes Kind, für welches davor Kinderbetreuungsgeld bezogen wurde, wieder auf.
 (__________________
-Anm. 1: gemäß BGBl. II Nr. 413/2022 für 2023: 35,85 €)
+Anm. 1: gemäß BGBl. II Nr. 328/2023 für 2024: 39,33 €
+gemäß BGBl. II Nr. 314/2024 für 2025: 41,14 €)
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40182275","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
+<!-- {"label":"§ 3a","id":"NOR40254079","since":"2024-01-01","amended_by":"BGBl. I Nr. 82/2023"} -->
 
 **Mehrlingsgeburten**
 § 3a. (1) Bei Mehrlingsgeburten erhöht sich das Kinderbetreuungsgeld für das zweite und jedes weitere Kind um 50 % des Betrages gemäß § 3 Abs. 1. Voraussetzung für den Anspruch auf den Erhöhungsbetrag ist, dass ein Anspruch auf Auszahlung des Kinderbetreuungsgeldes besteht.
-(2) Werden für das zweite oder weitere Mehrlingskind die in § 7 Abs. 2 vorgesehenen Mutter-Kind-Pass-Untersuchungen nicht bis zu den vorgesehenen Zeitpunkten nachgewiesen, so reduziert sich das Kinderbetreuungsgeld für jeden Elternteil um 650 Euro pro weiterem Mehrlingskind.
+(2) Werden für das zweite oder weitere Mehrlingskind die in § 7 Abs. 2 vorgesehenen Eltern-Kind-Pass-Untersuchungen nicht bis zu den vorgesehenen Zeitpunkten nachgewiesen, so reduziert sich das Kinderbetreuungsgeld für jeden Elternteil um 650 Euro pro weiterem Mehrlingskind.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40182276","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
@@ -140,10 +141,10 @@ Hat der verhinderte Elternteil bereits Kinderbetreuungsgeld für dieses Kind bez
 (3) Der Anspruch auf Leistungen nach diesem Bundesgesetz ruht, sofern Anspruch auf ausländische Familienleistungen besteht, in der Höhe der ausländischen Leistungen. Der Differenzbetrag zwischen den ausländischen Familienleistungen und den Leistungen nach diesem Bundesgesetz wird nach Ende der ausländischen Familienleistungen auf die laufenden Leistungen nach diesem Bundesgesetz angerechnet. Das Ruhen und die Anrechnung erfolgen jedoch jeweils nur in der Höhe, in der sie nicht bereits eine andere österreichische Familienleistung zum Ruhen gebracht und auf diese angerechnet wurden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40182282","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
+<!-- {"label":"§ 7","id":"NOR40254080","since":"2024-01-01","amended_by":"BGBl. I Nr. 82/2023"} -->
 
-**Mutter-Kind-Pass-Untersuchungen**
-§ 7. (1) Im Zusammenhang mit der Geburt eines Kindes sowie der Gewährung des Kinderbetreuungsgeldes hat die Bundesministerin für Gesundheit im Einvernehmen mit der Bundesministerin für Familien und Jugend ein Mutter-Kind-Pass-Untersuchungsprogramm für die Schwangere und das Kind mittels Verordnung festzulegen und einen Mutter-Kind-Pass aufzulegen. Die Verordnung hat den Umfang, die Art und den Zeitpunkt der ärztlichen Untersuchungen sowie der Hebammenberatung zu bestimmen, wobei auf den jeweiligen Stand der medizinischen Erkenntnisse zur Sicherung der Gesundheit der Schwangeren und des Kindes Bedacht zu nehmen ist. In der Verordnung sind die Untersuchungen der Schwangeren und weitere Untersuchungen des Kindes bis zur Vollendung des 62. Lebensmonats sowie eine einstündige Beratung durch eine Hebamme innerhalb der 18. bis 22. Schwangerschaftswoche vorzusehen. Für den Nachweis der ärztlichen Untersuchungen sowie der Hebammenberatung hat der Mutter-Kind-Pass einen entsprechenden Vordruck zu enthalten.
+**Eltern-Kind-Pass-Untersuchungen**
+§ 7. (1) Im Zusammenhang mit der Geburt eines Kindes sowie der Gewährung des Kinderbetreuungsgeldes hat der für das Gesundheitswesen zuständige Bundesminister im Einvernehmen mit der für Familienagenden zuständigen Bundesministerin ein Eltern-Kind-Pass-Untersuchungsprogramm für die Schwangere und das Kind mittels Verordnung festzulegen und einen Eltern-Kind-Pass aufzulegen. Die Verordnung hat den Umfang, die Art und den Zeitpunkt der ärztlichen Untersuchungen und der Hebammenberatungen festzulegen, wobei auf den jeweiligen Stand der medizinischen Erkenntnisse zur Sicherung der Gesundheit der Schwangeren und des Kindes Bedacht zu nehmen ist. Für den Nachweis der ärztlichen Untersuchungen hat der Eltern-Kind-Pass einen entsprechenden Vordruck zu enthalten.
 (2) Anspruch auf Kinderbetreuungsgeld in voller Höhe besteht nur, sofern
 - 1. die fünf Untersuchungen während der Schwangerschaft sowie die erste Untersuchung des Kindes nach der in Abs. 1 genannten Verordnung vorgenommen und bei der Beantragung des Kinderbetreuungsgeldes durch Vorlage der entsprechenden Untersuchungsbestätigungen nachgewiesen werden und
 - 2. die zweite bis fünfte Untersuchung des Kindes bis zur Vollendung des 14. Lebensmonates nach der in Abs. 1 genannten Verordnung vorgenommen und spätestens bis zur Vollendung des 15. Lebensmonates des Kindes durch Vorlage der entsprechenden Untersuchungsbestätigungen nachgewiesen werden.
@@ -151,6 +152,12 @@ Hat der verhinderte Elternteil bereits Kinderbetreuungsgeld für dieses Kind bez
 - 1. die Vornahme oder der Nachweis der Untersuchungen nur aus Gründen, die nicht von den Eltern zu vertreten sind, unterbleibt oder
 - 2. die jeweiligen Nachweise bis spätestens zur Vollendung des 18. Lebensmonates des Kindes nachgebracht werden.
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 53/2016)
+
+## § 7a
+<!-- {"label":"§ 7a","id":"NOR40254085","since":"2024-01-01","amended_by":"BGBl. I Nr. 82/2023"} -->
+
+**Sonstige Beratungen**
+§ 7a. Im Zusammenhang mit der Geburt eines Kindes können mittels Verordnung gemäß § 7 Abs. 1 weitere Beratungsleistungen für Schwangerschaft, Geburt und Elternschaft (zB Eltern-, Gesundheits- oder Ernährungsberatung) vorgesehen werden.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40182283","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
@@ -178,7 +185,7 @@ Hat der verhinderte Elternteil bereits Kinderbetreuungsgeld für dieses Kind bez
 (2) Spätere Abänderungen und Aufhebungen des nach Z 1 und 2 relevanten Einkommensteuerbescheides (insbesondere nach den §§ 276 Absatz 1, 293 bis 303 Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961) wirken sich bei der Überprüfung der Einhaltung des Grenzbetrages nur dann aus, sofern dies bis spätestens zum Ende des Leistungsbezuges ausdrücklich verlangt wird oder eine von Amts wegen eingeleitete Überprüfung ergibt, dass die Abänderung und Aufhebung des Bescheides nicht auf ein überwiegendes Verschulden der Abgabenbehörde zurückzuführen ist. Liegt binnen drei Jahren ab Bezugsbeginn kein Einkommensteuerbescheid vor, ist der Grenzbetrag von 18 000 € maßgeblich.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40249541","since":"2023-01-01","amended_by":"BGBl. I Nr. 225/2022"} -->
+<!-- {"label":"§ 9","id":"NOR40259138","since":"2024-01-01","amended_by":"BGBl. I Nr. 183/2023"} -->
 
 **Abschnitt 3**
 **Beihilfe zum pauschalen Kinderbetreuungsgeld**
@@ -244,7 +251,7 @@ Hat der verhinderte Elternteil bereits Kinderbetreuungsgeld für dieses Kind bez
 § 17. Die Krankenversicherungsträger haben den Abgabenbehörden die Daten, die für die Finanzämter zur Wahrnehmung der ihnen durch dieses Gesetz übertragenen Aufgaben eine wesentliche Voraussetzung bilden, im Wege automationsunterstützter Datenübermittlung mitzuteilen. Dies sind insbesondere Name, Sozialversicherungsnummer, Geschlecht und Adresse der bezugsberechtigten Person, Name und Sozialversicherungsnummer des Kindes, für welches Kinderbetreuungsgeld bezogen wird, Anspruchsvoraussetzung gemäß § 9, die Höhe des Auszahlungsbetrages, die Länge des Bezugszeitraumes dieser Leistung sowie Name, Geschlecht und Sozialversicherungsnummer des zweiten Elternteils bei Abgabepflicht gemäß § 18 Abs. 1 Z 1 und 2.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40249543","since":"2023-01-01","amended_by":"BGBl. I Nr. 225/2022"} -->
+<!-- {"label":"§ 24","id":"NOR40259139","since":"2024-01-01","amended_by":"BGBl. I Nr. 183/2023"} -->
 
 **Abschnitt 5**
 **Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens**
@@ -257,7 +264,7 @@ Hat der verhinderte Elternteil bereits Kinderbetreuungsgeld für dieses Kind bez
 (3) Nur bei Erfüllung der nationalen Gleichstellungserfordernisse des Abs. 2 zweiter Satz liegt eine gleichgestellte Situation im Sinne des Art. 68 iVm Art. 1 lit. a der Verordnung (EG) Nr. 883/2004 zur Koordinierung der Systeme der sozialen Sicherheit, ABl. Nr. L 166 vom 30.04.2004 S. 1, zuletzt geändert durch die Verordnung (EU) Nr. 1372/2013, ABl. Nr. L 346 vom 20.12.2013 S. 27, vor, wobei diese der Ausübung einer Erwerbstätigkeit gleichgestellte Situation für alle Eltern spätestens mit Ablauf des zweiten Lebensjahres eines Kindes endet. Eine Scheinkarenz löst keine österreichische Zuständigkeit aus, dasselbe gilt für Zeiten, in denen mangels Erfüllung der gesetzlichen Voraussetzungen kein gesetzlicher Anspruch auf die österreichische Karenz besteht, etwa bei gleichzeitiger Inanspruchnahme einer in- oder ausländischen Karenzzeit durch den anderen Elternteil.
 
 ## § 24a
-<!-- {"label":"§ 24a","id":"NOR40262516","since":"2022-11-01","amended_by":"BGBl. I Nr. 64/2024"} -->
+<!-- {"label":"§ 24a","id":"NOR40262517","since":"2024-01-01","amended_by":"BGBl. I Nr. 64/2024"} -->
 
 **Höhe**
 § 24a. (1) Das Kinderbetreuungsgeld beträgt täglich
@@ -290,7 +297,7 @@ Anm. 1: gemäß BGBl. II Nr. 413/2022 für 2023: 69,83 €)
 (8) Der Anspruch auf Kinderbetreuungsgeld endet spätestens mit Ablauf jenes Tages, welcher der Geburt eines weiteren Kindes bzw. der Adoption (In-Pflege-Nahme) eines jüngeren Kindes vorangeht. Endet der Anspruch für das weitere Kind vorzeitig, lebt der Anspruch für jenes Kind, für welches davor Kinderbetreuungsgeld bezogen wurde, wieder auf.
 
 ## § 24c
-<!-- {"label":"§ 24c","id":"NOR40255887","since":"2023-11-01","amended_by":"BGBl. I Nr. 115/2023"} -->
+<!-- {"label":"§ 24c","id":"NOR40255888","since":"2024-01-01","amended_by":"BGBl. I Nr. 115/2023"} -->
 
 **Mutter-Kind-Pass-Untersuchungen**
 § 24c. (1) Anspruch auf Kinderbetreuungsgeld in voller Höhe besteht nur, sofern
@@ -313,10 +320,10 @@ gemäß BGBl. II Nr. 328/2023 für 2024: 39,33 €
 gemäß BGBl. II Nr. 314/2024 für 2025: 41,14 €)
 
 ## § 24e
-<!-- {"label":"§ 24e","id":"NOR40247575","since":"2023-01-01","amended_by":"BGBl. I Nr. 174/2022"} -->
+<!-- {"label":"§ 24e","id":"NOR40254083","since":"2024-01-01","amended_by":"BGBl. I Nr. 82/2023"} -->
 
 **Anzuwendende Bestimmungen**
-§ 24e. § 1, § 2 Abs. 6 bis 8, § 4, § 4a, § 5b, § 6, § 7 Abs. 1, § 8, § 8a Abs. 1 sowie Abschnitte 5a bis 12 sind neben dem pauschalen Kinderbetreuungsgeld als Konto auch auf das Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens anzuwenden. Ein Umstieg von Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens auf das pauschale Kinderbetreuungsgeld als Konto oder umgekehrt ist ausgenommen im Fall des § 26a dritter Satz nicht möglich. Abweichend von § 42 gilt das Kinderbetreuungsgeld nach diesem Abschnitt als Einkommen des beziehenden Elternteiles und mindert dessen Unterhaltsansprüche.
+§ 24e. § 1, § 2 Abs. 6 bis 8, § 4, § 4a, § 5b, § 6, § 7 Abs. 1, § 7a, § 8, § 8a Abs. 1 sowie Abschnitte 5a bis 12 sind neben dem pauschalen Kinderbetreuungsgeld als Konto auch auf das Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens anzuwenden. Ein Umstieg von Kinderbetreuungsgeld als Ersatz des Erwerbseinkommens auf das pauschale Kinderbetreuungsgeld als Konto oder umgekehrt ist ausgenommen im Fall des § 26a dritter Satz nicht möglich. Abweichend von § 42 gilt das Kinderbetreuungsgeld nach diesem Abschnitt als Einkommen des beziehenden Elternteiles und mindert dessen Unterhaltsansprüche.
 
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40210508","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
@@ -438,10 +445,10 @@ Dabei sind die §§ 72 bis 74 des Bundeshaushaltsgesetzes 2013 (BHG 2013), BGBl.
 (2) Ist der Bezugsberechtigte trunk-, spiel- oder rauschgiftsüchtig, so kann die Leistung verlässlichen Familienangehörigen oder der Aufenthaltsgemeinde zur Verwendung für das Kind, für das Kinderbetreuungsgeld bezogen wird, ausgezahlt werden.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40210511","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 35","id":"NOR40254084","since":"2024-01-01","amended_by":"BGBl. I Nr. 82/2023"} -->
 
 **Abschnitt 9**
-**Mutter-Kind-Pass-Verfahren**
+**Eltern-Kind-Pass-Verfahren**
 § 35. (1) Die gemäß § 7 vorgesehenen ärztlichen Untersuchungen sind von den Trägern der gesetzlichen Krankenversicherung durchzuführen, und zwar
 - 1. bei Personen, die in der gesetzlichen Krankenversicherung pflichtversichert oder freiwillig versichert sind, vom Träger dieser Krankenversicherung, bei mehrfacher Krankenversicherung von dem Versicherungsträger, der zuerst in Anspruch genommen wird;
 - 2. bei Personen, für die als Angehörige ein Anspruch auf Leistungen der gesetzlichen Krankenversicherung besteht, von dem Versicherungsträger, gegen den sich dieser Leistungsanspruch richtet;
@@ -451,10 +458,10 @@ Dabei sind die §§ 72 bis 74 des Bundeshaushaltsgesetzes 2013 (BHG 2013), BGBl.
 (3a) Zwischen dem Dachverband der Sozialversicherungsträger und dem Österreichischen Hebammengremium ist ein Gesamtvertrag abzuschließen, der die Durchführung der gemäß § 7 vorgesehenen Hebammenberatung und deren Vergütung regelt. Der Gesamtvertrag bedarf nicht der Zustimmung der Träger der gesetzlichen Krankenversicherung. Die Bestimmungen des § 349 ASVG, des § 181 BSVG, des § 193 GSVG und des § 128 B-KUVG gelten sinngemäß. Der Gesamtvertrag bedarf zu seiner Gültigkeit der Genehmigung der Bundesministerin für Gesundheit im Einvernehmen mit der Bundesministerin für Familien und Jugend. Die Genehmigung ist zu versagen, wenn die im Vertrag vorgesehene Vergütung, gemessen an der Vergütung vergleichbarer Leistungen in der gesetzlichen Krankenversicherung, unangemessen ist. Bis zum Abschluss einer entsprechenden Vereinbarung gilt § 131b ASVG sinngemäß.
 (4) Die Kosten für die gemäß § 7 vorgesehenen ärztlichen Untersuchungen sind für die im Abs. 1 Z 3 genannten Personen zur Gänze vom Ausgleichsfonds für Familienbeihilfen zu tragen; für die übrigen Personen sind die Untersuchungskosten zu zwei Dritteln vom Ausgleichsfonds für Familienbeihilfen und zu einem Drittel von den Trägern der gesetzlichen Krankenversicherung zu tragen. Die vom Ausgleichsfonds für Familienbeihilfen zu tragenden Kosten sind gegen Rechnungslegung dem Dachverband der Sozialversicherungsträger zu überweisen, welcher die Aufteilung auf die einzelnen Träger der gesetzlichen Krankenversicherung vorzunehmen hat. Der vom Ausgleichsfonds für Familienbeihilfen zu leistende Kostenersatz kann pauschaliert werden. Auf den Kostenersatz können angemessene Vorschüsse geleistet werden.
 (5) Die gemäß § 7 vorgesehenen ärztlichen Untersuchungen können bei den im § 2 Abs. 1 Z 2 B-KUVG genannten Personen und deren Angehörigen, für die Krankenfürsorge seitens einer Krankenfürsorgeeinrichtung eines öffentlich-rechtlichen Dienstgebers vorgesehen ist, auch von dieser durchgeführt werden. Die Kosten für die Untersuchungen werden den Krankenfürsorgeeinrichtungen zu zwei Dritteln vom Ausgleichsfonds für Familienbeihilfen ersetzt, soweit sie die zwischen dem Dachverband der Sozialversicherungsträger und der Österreichischen Ärztekammer vereinbarten Untersuchungskosten nicht überschreiten (Abs. 3). Der vom Ausgleichsfonds für Familienbeihilfen zu leistende Kostenersatz kann pauschaliert werden. Auf den Kostenersatz können angemessene Vorschüsse geleistet werden.
-(6) Die Kosten für den Mutter-Kind-Pass (§ 7) sind vom Ausgleichsfonds für Familienbeihilfen zu tragen.
-(7) Die Bundesministerin für Gesundheit und die Bundesministerin für Familien und Jugend sowie von diesen beauftragte Experten sind im Sinne des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, zur Ermittlung und Verarbeitung von persönlichen gesundheitsbezogenen Daten von Müttern und Kindern im Zusammenhang mit dem Mutter-Kind-Pass-Untersuchungsprogramm ermächtigt. Dabei können zum ausschließlichen Zweck der Evaluierung Auskünfte über die Mutter-Kind-Pass-Untersuchungen einschließlich der Vorlage des Mutter-Kind-Passes verlangt werden. Eine Weitergabe personenbezogener Daten ist untersagt.
-(8) Der Dachverband der Sozialversicherungsträger hat auf Verlangen die in seinem Wirkungsbereich befindlichen Daten betreffend das Mutter-Kind-Pass-Untersuchungsprogramm der Bundesministerin für Gesundheit und der Bundesministerin für Familien und Jugend oder von diesen Bundesministerinnen beauftragten Experten für den ausschließlichen Zweck der Evaluierung des Mutter-Kind-Pass-Untersuchungsprogrammes zur Verfügung zu stellen. Eine Weitergabe personenbezogener Daten ist untersagt.
-(9) Die Träger der gesetzlichen Krankenversicherung haben Personen gemäß § 35 Abs. 1 eine einstündige Beratung mit einer Hebamme gemäß § 7 Abs. 1 insbesondere durch Vertragshebammen zu ermöglichen. Die Kosten für die Beratung sind zu zwei Dritteln vom Familienlastenausgleichsfonds und zu einem Drittel von den Trägern der gesetzlichen Krankenversicherung zu tragen. Die vom Familienlastenausgleichsfonds zu tragenden Kosten sind dem Dachverband der Sozialversicherungsträger gegen Rechnungslegung zu überweisen.
+(6) Die Kosten für den Eltern-Kind-Pass (§ 7) sind vom Ausgleichsfonds für Familienbeihilfen zu tragen.
+(7) Die Bundesministerin für Gesundheit und die Bundesministerin für Familien und Jugend sowie von diesen beauftragte Experten sind im Sinne des Datenschutzgesetzes 2000, BGBl. I Nr. 165/1999, zur Ermittlung und Verarbeitung von persönlichen gesundheitsbezogenen Daten von Müttern und Kindern im Zusammenhang mit dem Eltern-Kind-Pass-Untersuchungsprogramm ermächtigt. Dabei können zum ausschließlichen Zweck der Evaluierung Auskünfte über die Eltern-Kind-Pass-Untersuchungen einschließlich der Vorlage des Eltern-Kind-Passes verlangt werden. Eine Weitergabe personenbezogener Daten ist untersagt.
+(8) Der Dachverband der Sozialversicherungsträger hat auf Verlangen die in seinem Wirkungsbereich befindlichen Daten betreffend das Eltern-Kind-Pass-Untersuchungsprogramm der Bundesministerin für Gesundheit und der Bundesministerin für Familien und Jugend oder von diesen Bundesministerinnen beauftragten Experten für den ausschließlichen Zweck der Evaluierung des Eltern-Kind-Pass-Untersuchungsprogrammes zur Verfügung zu stellen. Eine Weitergabe personenbezogener Daten ist untersagt.
+(9) Die Träger der gesetzlichen Krankenversicherung haben Personen gemäß § 35 Abs. 1 Beratungen mit einer Hebamme gemäß § 7 Abs. 1 insbesondere durch Vertragshebammen zu ermöglichen. Die Kosten für die Beratungen sind zu zwei Dritteln vom Familienlastenausgleichsfonds und zu einem Drittel von den Trägern der gesetzlichen Krankenversicherung zu tragen. Die vom Familienlastenausgleichsfonds zu tragenden Kosten sind dem Dachverband der Sozialversicherungsträger gegen Rechnungslegung zu überweisen.
 
 ## § 36
 <!-- {"label":"§ 36","id":"NOR40210512","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
