@@ -69,7 +69,7 @@ language_status: "official"
 ## § 8
 <!-- {"label":"§ 8","id":"NOR40256593","since":"2024-01-01","amended_by":"BGBl. I Nr. 130/2023"} -->
 
-§ 8. Für das Befragungsverfahren, das nach den in der NRWO vorgesehenen Wahlkreisen durchzuführen ist, sind die Bestimmungen der §§ 52 bis 68 Abs. 1 erster und zweiter Satz mit der Ergänzung, dass der Wahlleiter dem Stimmkartenwähler nach Öffnung des ihm von diesem zu übergebenden Briefumschlages den inliegenden amtlichen Stimmzettel samt einem leeren blauen Wahlkuvert zu übergeben und das inliegende verschließbare, beige-farbene Wahlkuvert zu vernichten hat, wobei einem Stimmberechtigten, dem der mit der Stimmkarte ausgehändigte Stimmzettel nicht mehr zur Verfügung steht, neuerlich ein Stimmzettel auszufolgen ist, Abs. 2 erster bis dritter Satz, Abs. 3 und 4 sowie §§ 69 bis 74 NRWO sinngemäß anzuwenden, der § 61 jedoch mit der Maßgabe, dass stimmberechtigte Befragungszeugen von jeder im Nationalrat vertretenen Partei zu jeder Wahlbehörde entsendet werden können.
+§ 8. Für das Befragungsverfahren, das nach den in der NRWO vorgesehenen Wahlkreisen durchzuführen ist, sind die Bestimmungen der §§ 52 bis 63 sowie § 64 Abs. 1 erster Satz sowie Abs. 2 und 3, §§ 65 bis 68 Abs. 1 erster und zweiter Satz mit der Ergänzung, dass der Wahlleiter dem Stimmkartenwähler nach Öffnung des ihm von diesem zu übergebenden Briefumschlages den inliegenden amtlichen Stimmzettel samt dem Stimmkuvert auszuhändigen hat, wobei einem Stimmberechtigten, dem der mit der Stimmkarte ausgehändigte Stimmzettel nicht mehr zur Verfügung steht, neuerlich ein Stimmzettel auszufolgen ist und dies auch für das Stimmkuvert gilt, Abs. 2 erster bis vierter Satz, Abs. 3 bis 5 sowie §§ 69 bis 74 NRWO sinngemäß anzuwenden, der § 61 jedoch mit der Maßgabe, dass stimmberechtigte Befragungszeugen von jeder im Nationalrat vertretenen Partei zu jeder Wahlbehörde entsendet werden können.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12014514","since":"1993-05-01","amended_by":"BGBl. Nr. 339/1993"} -->
@@ -103,7 +103,7 @@ language_status: "official"
 - 3. überhaupt keine Kennzeichnung des Stimmzettels vorgenommen wurde, oder
 - 4. die zur Abstimmung gelangte Frage, sowohl mit „ja“ als auch mit „nein“ beantwortet wurde, oder beide alternativen Lösungsvorschläge angekreuzt worden sind, oder
 - 5. aus dem vom Stimmberechtigten angebrachten Zeichen oder der sonstigen Kennzeichnung nicht unzweideutig hervorgeht, ob er mit „ja“ oder „nein“ stimmen wollte, oder für welchen Lösungsvorschlag der Stimmberechtigte stimmen wollte.
-(2) Leere Stimmkuverts zählen als ungültige Stimmzettel.
+(2) Leere oder abgesehen vom Aufdruck gemäß § 64 Abs. 1 NRWO beschriftete Stimmkuverts zählen als ungültige Stimmzettel.
 (3) Worte, Bemerkungen oder Zeichen, die auf den amtlichen Stimmzetteln angebracht wurden, beeinträchtigen die Gültigkeit eines Stimmzettels nicht, wenn sich hiedurch nicht einer der vorangeführten Ungültigkeitsgründe ergibt. Im Stimmkuvert befindliche Beilagen aller Art beeinträchtigen die Gültigkeit des amtlichen Stimmzettels nicht.
 
 ## § 13
