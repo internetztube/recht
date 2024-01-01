@@ -103,9 +103,12 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 - 4. Vollziehung des Medizinproduktegesetz 2021, BGBl. I Nr. 122/2021, soweit nach diesem Gesetz die Vollziehung dem Bundesamt für Sicherheit im Gesundheitswesen zukommt,
 - 5. Vollziehung des Rezeptpflichtgesetzes, BGBl. Nr. 413/1972, soweit nach diesem Gesetz die Vollziehung dem Bundesamt für Sicherheit im Gesundheitswesen zukommt,
 - 6. Vollziehung des Gewebesicherheitsgesetzes, BGBl. I Nr. 49/2008, soweit nach diesem Gesetz die Vollziehung dem Bundesamt für Sicherheit im Gesundheitswesen zukommt,
+- 6a. Vollziehung des Bundesgesetzes über finanzielle Maßnahmen zur Sicherstellung der Verfügbarkeit von Arzneimitteln, BGBl. I Nr. 192/2023, soweit nach diesem Gesetz die Vollziehung dem Bundesamt für Sicherheit im Gesundheitswesen zukommt,
 - 7. die Überwachung der gemäß § 6 Abs. 1 Z 1 und 2 des Suchtmittelgesetzes, BGBl. I Nr. 112/1997, zum Besitz, Erwerb, zur Erzeugung, Verarbeitung, Umwandlung von oder zum Verkehr mit Suchtmitteln Berechtigten hinsichtlich ihrer Gebarung mit diesen Stoffen,
 - 8. die Überwachung der Abgabe von Suchtmitteln durch Apotheken gemäß § 7 Abs. 1 des Suchtmittelgesetzes nach Maßgabe eines durch das Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz zu erstellenden jährlichen Kontrollplanes,
-- 9. die Überwachung der Abgabe von Humanarzneispezialitäten im Wege des Fernabsatzes durch öffentliche Apotheken gemäß § 59a des Arzneimittelgesetzes.
+- 9. die Überwachung der Abgabe von Humanarzneispezialitäten im Wege des Fernabsatzes durch öffentliche Apotheken gemäß § 59a des Arzneimittelgesetzes,
+- 10. Vollziehung des Tierarzneimittelgesetzes, BGBl. I Nr. 186/2023, soweit nach diesem Gesetz die Vollziehung dem Bundesamt für Sicherheit im Gesundheitswesen zukommt,
+- 11. die Überwachung der Abgabe von Tierarzneimitteln im Wege des Fernabsatzes gemäß § 50 des Tierarzneimittelgesetzes.
 (1a) Das Bundesamt für Sicherheit im Gesundheitswesen erteilt auf Antrag wissenschaftliche Beratung zum Entwicklungsprogramm von Arzneimitteln.
 (1b) Das Bundesamt für Sicherheit im Gesundheitswesen hat erforderlichenfalls Bedienstete der Agentur den Bezirksverwaltungsbehörden für Betriebsüberprüfungen von Apotheken im Zusammenhang mit der Neuverblisterung von Arzneimitteln gemäß § 69 Abs. 4 der Apothekenbetriebsordnung 2005 als Sachverständige zur Verfügung zu stellen.
 (2) Das Bundesamt für Sicherheit im Gesundheitswesen ist eine dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz unmittelbar nachgeordnete Behörde.
@@ -607,6 +610,7 @@ bereits ab Inkrafttreten dieses Bundesgesetzes durchgeführt werden.
 (7) § 17b, § 17d Abs. 3 und § 19 Abs. 13a in der Fassung des Bundesgesetzes BGBl. I Nr. 256/2021 treten mit 1. Jänner 2022 in Kraft.
 (8) § 12 Abs. 1 in der Fassung des Budgetbegleitgesetzes 2024, BGBl. I Nr. 152/2023, tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 (8) § 3a samt Überschrift, § 6a Abs. 1 Z 9 bis 11 und § 8 Abs. 2 Z 9, 12a, 13 und 15 in der Fassung des Bundesgesetzes BGBl. I Nr. 186/2023 treten mit 1. Jänner 2024 in Kraft.
+(9) § 6a Abs. 1 Z 6a in der Fassung des Bundesgesetzes BGBl. I Nr. 192/2023 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR40095653","since":"2007-12-29"} -->
