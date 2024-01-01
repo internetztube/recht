@@ -48,12 +48,13 @@ wenn nicht das Ideengut einer in § 1 genannten Gruppierung gutgeheißen oder pr
 (4) Auf sonstige Ausstellungen finden die Verbote des Abs. 1 dann keine Anwendung, wenn sich die Ausstellung und deren Zweckbestimmung eindeutig gegen das Ideengut der betreffenden Gruppierung richten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40167168","since":"2015-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40258100","since":"2024-01-01","amended_by":"BGBl. I Nr. 177/2023"} -->
 
 **Strafbestimmung**
-§ 3. (1) Wer vorsätzlich einem Verbot des § 2 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit Geldstrafe bis zu 4 000 Euro oder mit Freiheitsstrafe bis zu einem Monat zu bestrafen. Wer bereits einmal rechtskräftig nach dieser Bestimmung bestraft wurde, ist mit Geldstrafe bis zu 10 000 Euro oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen.
+§ 3. (1) Wer vorsätzlich einem Verbot des § 2 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit Geldstrafe bis zu 10 000 Euro oder mit Freiheitsstrafe bis zu einem Monat zu bestrafen. Wer bereits einmal rechtskräftig nach dieser Bestimmung bestraft wurde, ist mit Geldstrafe bis zu 20 000 Euro oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen.
 (2) Symbole, die den Gegenstand einer strafbaren Handlung im Sinne des § 2 bilden, sind, soweit dies nach der Beschaffenheit der Symbole oder des damit untrennbar verbundenen Gegenstandes möglich ist, für verfallen zu erklären.
 (3) Der Versuch ist strafbar.
+(4) Die Behörden haben rechtskräftige Straferkenntnisse nach Abs. 1 den Sicherheitsbehörden für Zwecke der Sicherheitspolizei zu übermitteln, soweit diese deren Inhalt zur Erfüllung ihrer gesetzmäßigen Aufgaben benötigen.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40167169","since":"2015-01-01"} -->
