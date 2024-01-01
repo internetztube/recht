@@ -80,7 +80,7 @@ in österreichisches Recht umgesetzt.
 (3) Werden Daten gemäß Abs. 1 zu wissenschaftlichen oder historischen Forschungszwecken oder statistischen Zwecken weiterverarbeitet, hat die Weiterverarbeitung in pseudonymisierter Form zu erfolgen, wenn auf diese Weise die Zwecke erreicht werden können. Soweit der Personenbezug für die Verwirklichung des Zwecks unerlässlich ist, dürfen die Rechte der Betroffenen gemäß Art. 15, 16, 18 und 21 Datenschutz-Grundverordnung vom Verantwortlichen insofern ausgeschlossen werden, als diese Rechte die Verwirklichung der spezifischen Zwecke unmöglich machen oder ernsthaft beeinträchtigen würden.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40243883","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
+<!-- {"label":"§ 4","id":"NOR40258978","since":"2024-01-01","amended_by":"BGBl. I Nr. 195/2023"} -->
 
 **Erfordernisse zur Berufsausübung**
 § 4. (1) Zur selbständigen Ausübung des ärztlichen Berufes als approbierte/r Ärztin/Arzt, Ärztin/Arzt für Allgemeinmedizin, Fachärztin/Facharzt oder Ärztin/Arzt mit partiellem Berufszugang (§ 5a Abs. 1a) bedarf es, unbeschadet der §§ 34 bis 37, des Nachweises der Erfüllung der nachfolgend angeführten allgemeinen und besonderen Erfordernisse sowie der Eintragung in die Ärzteliste.
@@ -222,7 +222,7 @@ zu absolvieren und den Erfolg der Ausbildung und Prüfung nachzuweisen (§ 26).
 (5) Die Organisation und Durchführung der Facharztprüfung obliegt der Österreichischen Ärztekammer, die sich dazu der Österreichischen Akademie der Ärzte bedienen darf. Die Österreichische Ärztekammer hat nähere Vorschriften über die Organisation und Durchführung der Facharztprüfung, einschließlich eines für die Durchführung der Prüfung zu entrichtenden Prüfungsentgeltes zu erlassen. Bei der Festsetzung des Prüfungsentgeltes ist auf den mit der Organisation und Durchführung der Prüfung verbundenen Zeit- und Sachaufwand Bedacht zu nehmen.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40250615","since":"2023-01-01","amended_by":"BGBl. I Nr. 17/2023"} -->
+<!-- {"label":"§ 9","id":"NOR40258964","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Ausbildungsstätten für die Ausbildung zum Arzt für Allgemeinmedizin**
 § 9. (1) Ausbildungsstätten für die Ausbildung gemäß § 7 sind Abteilungen und sonstige Organisationseinheiten von Krankenanstalten, einschließlich Universitätskliniken, sonstige Organisationseinheiten von Medizinischen Universitäten oder Universitäten, an denen eine Medizinische Fakultät eingerichtet ist, sowie Sonderkrankenanstalten, die als Ausbildungsstätten für die Ausbildung zum Arzt für Allgemeinmedizin anerkannt worden sind.
@@ -264,7 +264,7 @@ Gleiches gilt sinngemäß für die Zahl der festgesetzten Ausbildungsstellen. De
 Anm. 1.: Z 10 der Novelle BGBl. I Nr. 17/2023 lautet: „In § 9 Abs. 6 zweiter Satz lautet: „Der Träger der Ausbildungsstätte…“ Offensichtlich gemeint ist § 9 Abs. 6 dritter Satz.)
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40250616","since":"2023-01-01","amended_by":"BGBl. I Nr. 17/2023"} -->
+<!-- {"label":"§ 10","id":"NOR40258965","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Ausbildungsstätten für die Ausbildung zum Facharzt**
 § 10. (1) Ausbildungsstätten für die Ausbildung gemäß § 8 sind
@@ -465,7 +465,7 @@ Gleiches gilt sinngemäß für die Zahl der festgesetzten Ausbildungsstellen.
 (Anm.: Abs. 9 aufgehoben durch Z 27, BGBl. I Nr. 17/2023)
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40250621","since":"2023-01-01","amended_by":"BGBl. I Nr. 17/2023"} -->
+<!-- {"label":"§ 13","id":"NOR40258966","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Lehrambulatorien**
 § 13. (1) Lehrambulatorien im Sinne des § 7 Abs. 4 sowie § 8 Abs. 3 und 4 sind jene Krankenanstalten in der Betriebsform selbstständiger Ambulatorien, denen die Anerkennung als Lehrambulatorium
@@ -1081,7 +1081,7 @@ zu erwerben.
 (2) Die Tätigkeit gemäß Abs. 1 darf sich längstens über sechs Monate erstrecken. Eine Verlängerung ist nicht zulässig. Nach Beendigung einer solchen Tätigkeit kann von einer weiteren Einladung im Sinne des Abs. 1 erst nach Ablauf eines Jahres Gebrauch gemacht werden.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40243889","since":"2022-05-25","amended_by":"BGBl. I Nr. 65/2022"} -->
+<!-- {"label":"§ 43","id":"NOR40258967","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Berufsbezeichnungen**
 § 43. (1) Ärztliche Berufsbezeichnungen dürfen unbeschadet der besonderen Vorschriften über die Führung solcher Berufsbezeichnungen als Amtstitel nur nach Maßgabe der nachfolgenden Bestimmungen geführt werden.
@@ -1107,7 +1107,7 @@ zu erwerben.
 - 2. diese nicht mit einer Bezeichnung verwechselt werden kann, die in Österreich eine zusätzliche Ausbildung voraussetzt, die von der betreffenden Person nicht erworben worden ist.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40165460","since":"2015-01-01","amended_by":"BGBl. I Nr. 82/2014"} -->
+<!-- {"label":"§ 45","id":"NOR40258968","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Berufssitz**
 § 45. (1) Jeder Arzt, mit Ausnahme der Ärzte gemäß den §§ 34 letzter Satz und 35, hat nach Maßgabe dieses Bundesgesetzes das Recht, seinen Beruf im ganzen Bundesgebiet auszuüben.
@@ -1122,7 +1122,7 @@ zu erwerben.
 § 46. Der zur selbständigen Ausübung des Berufes berechtigte Arzt (§ 31), der seinen Beruf in einem Anstellungsverhältnis auszuüben beabsichtigt, hat anläßlich der Anmeldung bei der Österreichischen Ärztekammer (§ 27) seinen Dienstort bekanntzugeben.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40190741","since":"2017-01-18","amended_by":"BGBl. I Nr. 25/2017"} -->
+<!-- {"label":"§ 47","id":"NOR40258969","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Wohnsitzarzt**
 § 47. (1) Zur selbständigen Berufsausübung berechtigte Ärztinnen/Ärzte, die ausschließlich solche ärztliche Tätigkeiten auszuüben beabsichtigen, die weder eine Ordinationsstätte (§ 45 Abs. 2) erfordern noch in einem Angestelltenverhältnis (§ 46) ausgeübt werden, wie insbesondere Erstellung von Aktengutachten, Vertretungen in Ordinationsstätten, arbeitsmedizinische und schulärztliche Tätigkeiten, Teilnahme an ärztlichen Notdiensten oder organisierten Notarztdiensten, haben der Österreichischen Ärztekammer den Wohnsitz, sollte ein solcher im Bundesgebiet nicht gegeben sein, den Ort der Tätigkeiten, unverzüglich bekannt zu geben. Dieser Ort entspricht der Wohnadresse gemäß § 27 Abs. 1 sowie dem Wohnsitz gemäß §§ 27 Abs. 10, 29 Abs. 2, 63, 68 Abs. 4 Z 1 und 145 Abs. 1 Z 3.
@@ -1130,7 +1130,7 @@ zu erwerben.
 (3) Vor der Eintragung in die Ärzteliste (§ 27) hat die Österreichische Ärztekammer zu prüfen, ob die Voraussetzungen der Abs. 1 oder 2 gegeben sind.
 
 ## § 47a
-<!-- {"label":"§ 47a","id":"NOR40211903","since":"2019-03-19","amended_by":"BGBl. I Nr. 20/2019"} -->
+<!-- {"label":"§ 47a","id":"NOR40258970","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Anstellung und Vertretung von Ärztinnen/Ärzten in Ordinationsstätten und Gruppenpraxen**
 § 47a. (1) Zum Zweck der Erbringung ärztlicher Leistungen dürfen zur selbständigen Berufsausübung berechtigte Ärztinnen/Ärzte
@@ -1149,7 +1149,7 @@ angestellt werden. Einem Vollzeitäquivalent entsprechen 40 Wochenstunden. Ein V
 § 48. Der Arzt darf die Erste Hilfe im Falle drohender Lebensgefahr nicht verweigern.
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40250634","since":"2023-02-28","amended_by":"BGBl. I Nr. 17/2023"} -->
+<!-- {"label":"§ 49","id":"NOR40258971","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Behandlung der Kranken und Betreuung der Gesunden**
 § 49. (1) Ein Arzt ist verpflichtet, jeden von ihm in ärztliche Beratung oder Behandlung übernommenen Gesunden und Kranken ohne Unterschied der Person gewissenhaft zu betreuen. Er hat sich laufend im Rahmen des Fortbildungsprogramms der Österreichischen Ärztekammer fortzubilden und nach Maßgabe der ärztlichen Wissenschaft und Erfahrung sowie unter Einhaltung der bestehenden Vorschriften und der fachspezifischen Qualitätsstandards, insbesondere aufgrund des Gesundheitsqualitätsgesetzes (GQG), BGBl. I Nr. 179/2004, das Wohl der Kranken und den Schutz der Gesunden zu wahren.
@@ -1219,7 +1219,7 @@ im Rahmen deren Betreuungstätigkeit in einem Privathaushalt übertragen, sofern
 (7) Personen gemäß Abs. 1, denen ärztliche Tätigkeiten übertragen worden sind, sind verpflichtet, deren Durchführung ausreichend und regelmäßig zu dokumentieren und die Dokumentation den Angehörigen der Gesundheitsberufe, die die betreute Person behandeln und pflegen, zugänglich zu machen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40217870","since":"2019-10-30","amended_by":"BGBl. I Nr. 105/2019"} -->
+<!-- {"label":"§ 51","id":"NOR40258972","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Dokumentationspflicht und Auskunftserteilung**
 § 51. (1) Der Arzt ist verpflichtet, Aufzeichnungen über jede zur Beratung oder Behandlung übernommene Person, insbesondere über den Zustand der Person bei Übernahme der Beratung oder Behandlung, die Vorgeschichte einer Erkrankung, die Diagnose, den Krankheitsverlauf sowie über Art und Umfang der beratenden, diagnostischen oder therapeutischen Leistungen einschließlich der Anwendung von Arzneispezialitäten und der zur Identifizierung dieser Arzneispezialitäten und der jeweiligen Chargen im Sinne des § 26 Abs. 8 des Arzneimittelgesetzes, BGBl. Nr. 185/1983, erforderlichen Daten zu führen und hierüber der beratenen oder behandelten oder zu ihrer gesetzlichen Vertretung befugten Person alle Auskünfte zu erteilen. In Fällen eines Verdachts im Sinne des § 54 Abs. 4 sind Aufzeichnungen über die den Verdacht begründenden Wahrnehmungen zu führen. Der Arzt ist verpflichtet, dem Patienten Einsicht in die Dokumentation zu gewähren oder gegen Kostenersatz die Herstellung von Abschriften zu ermöglichen.
@@ -1274,7 +1274,7 @@ beschränkt werden.
 (7) Soweit in diesem Bundesgesetz auf Ärzte, Ärzte für Allgemeinmedizin, approbierte Ärzte oder Fachärzte abgestellt wird, sind die jeweiligen Bestimmungen auf Gruppenpraxen gegebenenfalls anzuwenden.
 
 ## § 52b
-<!-- {"label":"§ 52b","id":"NOR40215271","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 52b","id":"NOR40258973","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Gründung von Gruppenpraxen**
 § 52b. (1) Die Gründung einer Gruppenpraxis setzt die
@@ -1289,7 +1289,7 @@ voraus.
 (4) Wenn eine Gruppenpraxis gemäß Abs. 1 Z 2 lit. b sozialversicherungsrechtlich erstattungsfähige Leistungen erbringt, sind diesbezüglich geschlossene Behandlungsverträge hinsichtlich des Honorars nichtig, worüber der Patient vor Inanspruchnahme der Leistung nachweislich aufzuklären ist. Gleiches gilt, wenn eine Gruppenpraxis gemäß Abs. 1 Z 2 lit. a oder eine gemäß § 52c zugelassene Gruppenpraxis über das zugelassene Leistungsangebot hinaus sozialversicherungsrechtlich erstattungsfähige Leistungen erbringt.
 
 ## § 52c
-<!-- {"label":"§ 52c","id":"NOR40190515","since":"2017-01-18","amended_by":"BGBl. I Nr. 26/2017"} -->
+<!-- {"label":"§ 52c","id":"NOR40258974","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Zulassungsverfahren für Gruppenpraxen im Rahmen der ambulanten öffentlichen Gesundheitsversorgung**
 § 52c. (1) Der Landeshauptmann hat auf Antrag einer Gesellschaft oder Vorgesellschaft, die die Gründung einer Gruppenpraxis gemäß § 52b beabsichtigt, unter Wahrung der Zielsetzung
@@ -2424,7 +2424,7 @@ hiezu kann sich die Österreichische Ärztekammer auch der Österreichischen Aka
 - 14. Rechnungsabschluss.
 
 ## § 117c
-<!-- {"label":"§ 117c","id":"NOR40250642","since":"2023-01-01","amended_by":"BGBl. I Nr. 17/2023"} -->
+<!-- {"label":"§ 117c","id":"NOR40258975","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Übertragener Wirkungsbereich**
 § 117c. (1) Die Österreichische Ärztekammer hat im übertragenen Wirkungsbereich folgende Aufgaben wahrzunehmen:
@@ -2483,7 +2483,7 @@ ermächtigt.
 (2) Die Österreichische Ärztekammer ist über alle Vorhaben betreffend die Rechtsetzung im Rahmen der Europäischen Union, die Interessen berühren, deren Vertretung der Österreichischen Ärztekammer zukommt, zu unterrichten. Ihr ist insbesondere Gelegenheit zur Stellungnahme zu Entwürfen von Verordnungen, Richtlinien oder Empfehlungen der Europäischen Union binnen angemessener Frist zu geben.
 
 ## § 117f
-<!-- {"label":"§ 117f","id":"NOR40225264","since":"2020-09-01","amended_by":"BGBl. I Nr. 86/2020"} -->
+<!-- {"label":"§ 117f","id":"NOR40258979","since":"2024-01-01","amended_by":"BGBl. I Nr. 195/2023"} -->
 
 **Amtshilfe**
 § 117f. (1) Die Behörden, gesetzlichen beruflichen Vertretungen sowie die Träger der Sozialversicherung haben innerhalb ihres Wirkungsbereiches der Österreichischen Ärztekammer auf Verlangen die zur Erfüllung ihrer Obliegenheiten erforderlichen Auskünfte zu erteilen und die Österreichische Ärztekammer in ihrer Wirksamkeit zu unterstützen. Zu dem gleichen Verhalten ist die Österreichische Ärztekammer gegenüber den vorgenannten Behörden und gesetzlichen beruflichen Vertretungen sowie den Trägern der Sozialversicherung verpflichtet.
@@ -2500,13 +2500,13 @@ ermächtigt.
 (3) Näheres hat die Österreichische Ärztekammer in der Satzung oder in einer gesonderten Verordnung zu regeln, in der auch festzulegen ist, dass für vor dem Inkrafttreten des Bundesgesetzes BGBl. I Nr. 122/2006 erlittene Schäden Leistungen aus dem Solidarfonds zu erbringen sind.
 
 ## § 118a
-<!-- {"label":"§ 118a","id":"NOR40120380","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
+<!-- {"label":"§ 118a","id":"NOR40258976","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Österreichische Gesellschaft für Qualitätssicherung Qualitätsmanagement in der Medizin GmbH**
 § 118a. Die Österreichische Ärztekammer hat eine Gesellschaft für Qualitätssicherung zu errichten, die in der Rechtsform einer Gesellschaft mit beschränkter Haftung nach dem Gesetz vom 6. März 1906 über Gesellschaften mit beschränlter Haftung (GmbH-Gesetz – GmbHG), RGBl. Nr. 58/1906, zu führen ist. Der Präsident und der Finanzreferent der Österreichischen Ärztekammer haben in der Generalversammlung der Österreichischen Gesellschaft für Qualitätssicherung Qualitätsmanagement in der Medizin GmbH (ÖQMed) die Österreichische Ärztekammer als Alleingesellschafter zu vertreten. Die Generalversammlung hat keine inhaltlichen Kompetenzen im Bereich der Qualitätssicherung. Der Geschäftsführung, die aus einem Geschäftsführer zu bestehen hat und von der Generalversammlung zu bestellen ist, obliegt auch die rechtsgeschäftliche Vertretung der ÖQMed. Die Geschäftsführung hat in allen Organen der ÖQMed Sitz- und Antragsrecht, jedoch kein Stimmrecht.
 
 ## § 118b
-<!-- {"label":"§ 118b","id":"NOR40215275","since":"2020-01-01"} -->
+<!-- {"label":"§ 118b","id":"NOR40049288","since":"2003-12-31","amended_by":"BGBl. I Nr. 140/2003"} -->
 
 **Wissenschaftlicher Beirat**
 § 118b. (1) Die ÖQMed hat neben den nach dem GmbHG verpflichtend vorzusehenden Organen auch einen Wissenschaftlichen Beirat einzurichten. Der Wissenschaftliche Beirat hat die Organe der ÖQMed und der Österreichischen Ärztekammer in der Wahrnehmung ihrer gesetzlichen Aufgaben in der Qualitätssicherung zu beraten. Der Wissenschaftliche Beirat hat eine Geschäftsordnung zu beschließen, die die Erfüllung der ihm übertragenen Aufgaben sicherstellt.
@@ -2536,7 +2536,7 @@ die, sofern nicht anderes bestimmt wird, von der betreffenden Einrichtung entsan
 hinsichtlich der inhaltlichen Gestaltung der Qualitätskriterien sowie des Prozesses der Qualitätsevaluierung und Qualitätskontrolle.
 
 ## § 118c
-<!-- {"label":"§ 118c","id":"NOR40235493","since":"2021-08-27"} -->
+<!-- {"label":"§ 118c","id":"NOR40049289","since":"2003-12-31","amended_by":"BGBl. I Nr. 140/2003"} -->
 
 **Verordnung zur Qualitätssicherung der ärztlichen Versorgung**
 § 118c. (1) Die Österreichische Ärztekammer hat nach Befassung des Wissenschaftlichen Beirates und auf Grundlage seiner Empfehlung sowie nach Befassung der Bundeskurie der niedergelassenen Ärztinnen/Ärzte und nach Einholung von Stellungnahmen der Landeshauptfrauen/Landeshauptmänner durch Verordnung
@@ -2548,7 +2548,7 @@ für eine Geltungsdauer von fünf Jahren zu regeln.
 (3) Die Österreichische Ärztekammer hat die Inhalte der Verordnung im Sinne des § 49 laufend weiter zu entwickeln und die Verordnung erforderlichenfalls auch vor Ablauf der fünfjährigen Geltungsdauer anzupassen.
 
 ## § 118d
-<!-- {"label":"§ 118d","id":"NOR40215276","since":"2020-01-01"} -->
+<!-- {"label":"§ 118d","id":"NOR40120387","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Evaluierungsbeirat**
 § 118d. (1) Die ÖQMed hat neben den nach dem GmbHG verpflichtend vorzusehenden Organen auch einen Evaluierungsbeirat einzurichten Der Evaluierungsbeirat hat auf der Grundlage der Verordnung zur Qualitätssicherung der ärztlichen Verordnung gemäß § 118c die Organe der ÖQMed bei der Planung, Durchführung und praxisgerechten Umsetzung der Evaluierung und Kontrolle, gegebenenfalls auch bei der Beurteilung individueller Evaluierungsergebnisse, zu unterstützen. Der Evaluierungsbeirat hat eine Geschäftsordnung zu beschließen, die die Erfüllung der ihm übertragenen Aufgaben sicherstellt.
@@ -2589,7 +2589,7 @@ die, sofern nicht anderes bestimmt wird, von der betreffenden Einrichtung entsan
 (11) Die Kosten für die Teilnahme der Mitglieder des Plenums und der Evaluierungsausschüsse haben die entsendenden Einrichtungen zu tragen.
 
 ## § 118e
-<!-- {"label":"§ 118e","id":"NOR40235494","since":"2021-08-27"} -->
+<!-- {"label":"§ 118e","id":"NOR40120388","since":"2010-08-19","amended_by":"BGBl. I Nr. 61/2010"} -->
 
 **Verfahrensgrundsätze zur Evaluierung und Kontrolle**
 § 118e. (1) Sofern in der Verordnung gemäß § 118c kein kürzeres Intervall bestimmt wird, hat die ÖQMed zumindest alle fünf Jahre und darüber hinaus im Anlassfall unter Einbindung des Evaluierungsbeirats eine Evaluierung der niedergelassenen Ärzte einschließlich Gruppenpraxen mittels fachspezifischer Evaluierungsbögen unter Nutzung der elektronischen Datenübertragung nach Maßgabe der technischen Ausstattung (Selbstevaluierung gemäß § 49 Abs. 2a) durchzuführen. Die ÖQMed hat die Ergebnisse der Selbstevaluierung stichprobenartig durch Besuche der Ordinationsstätten sowie Sitze und Standorte von Gruppenpraxen zu überprüfen. Unabhängig von den durch Selbstevaluierung initiierten Besuchen der Ordinationsstätten sowie Sitze und Standorte von Gruppenpraxen hat die ÖQMed solche Besuche auch aufgrund begründeter Anregungen
@@ -2865,7 +2865,7 @@ Die gemäß Z 1 und 2 jeweils anzuwendenden Ausgabenansätze bilden die Höchstg
 (4) Sofern für Beschlüsse in den §§ 96 bis 116 die Genehmigung der Landesregierung vorgesehen ist, tritt an deren Stelle der Bundesminister für Arbeit, Gesundheit und Soziales.
 
 ## § 135
-<!-- {"label":"§ 135","id":"NOR40022955","since":"2001-08-11","amended_by":"BGBl. I Nr. 110/2001"} -->
+<!-- {"label":"§ 135","id":"NOR40258980","since":"2024-01-01","amended_by":"BGBl. I Nr. 195/2023"} -->
 
 **3. Hauptstück**
 **Disziplinarrecht**
@@ -2939,7 +2939,7 @@ Werden in einem oder mehreren Urteilen Freiheitsstrafen und Geldstrafen (nebenei
 (10) Sofern es im Interesse der Wahrung des Ansehens der österreichischen Ärzteschaft und der Einhaltung der Berufspflichten gelegen ist, kann im Disziplinarerkenntnis auf Veröffentlichung des gesamten Disziplinarerkenntnisses in den Mitteilungen der zuständigen Ärztekammer oder allenfalls zusätzlich auch in der Österreichischen Ärztezeitung erkannt werden.
 
 ## § 140
-<!-- {"label":"§ 140","id":"NOR40150159","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 140","id":"NOR40258981","since":"2024-01-01","amended_by":"BGBl. I Nr. 195/2023"} -->
 
 **5. Abschnitt**
 **Disziplinarrat und Disziplinaranwalt**
@@ -3012,7 +3012,7 @@ Werden in einem oder mehreren Urteilen Freiheitsstrafen und Geldstrafen (nebenei
 (2) Ist wegen eines dem angelasteten Disziplinarvergehen zugrunde liegenden Sachverhalts ein Verfahren nach der StPO anhängig, so kann bis zu dessen rechtskräftigem Abschluß das Verfahren vor dem Disziplinarrat unterbrochen werden.
 
 ## § 149
-<!-- {"label":"§ 149","id":"NOR12142787","since":"1998-11-11"} -->
+<!-- {"label":"§ 149","id":"NOR40258982","since":"2024-01-01","amended_by":"BGBl. I Nr. 195/2023"} -->
 
 § 149. Die Gerichte und Verwaltungsbehörden sind verpflichtet, dem Disziplinarrat und dem Disziplinaranwalt über Ersuchen Akten zur Einsichtnahme zu übersenden.
 
@@ -3282,7 +3282,7 @@ und die Ärztekammer im Rahmen der gesetzlichen Möglichkeiten nicht selbst die 
 (9) Die Österreichische Ärztekammer hat die Aufhebung oder Teilaufhebung unverzüglich im Internet auf ihrer Homepage allgemein zugänglich und dauerhaft zu verlautbaren.
 
 ## § 195e
-<!-- {"label":"§ 195e","id":"NOR40190759","since":"2016-12-01","amended_by":"BGBl. I Nr. 25/2017"} -->
+<!-- {"label":"§ 195e","id":"NOR40258983","since":"2024-01-01","amended_by":"BGBl. I Nr. 195/2023"} -->
 
 **Disziplinarrechtliche Aufsicht**
 § 195e. (1) Das disziplinarrechtliche Aufsichtsrecht der Bundesministerin/des Bundesministers für Gesundheit und Frauen umfasst die Sorge für die gesetzmäßige Führung der Kanzleigeschäfte und die ordnungsgemäße Durchführung von Disziplinarverfahren. Zu diesem Zweck ist die Bundesministerin/der Bundesminister für Gesundheit und Frauen berechtigt, sich jederzeit von der Kanzleigeschäftsführung des Disziplinarrats sowie vom Stand der anhängigen Disziplinarverfahren unterrichten zu lassen und die Beseitigung diesbezüglicher Rechtswidrigkeiten zu verlangen.
@@ -3676,12 +3676,6 @@ in Lehrpraxen oder Lehrgruppenpraxen niedergelassener Ärzte sowie in Lehrambula
 (3) Abs. 2, § 2 Abs. 2, § 13b, § 15 Abs. 1 und 5, § 31 Abs. 3, § 40b samt Überschrift, § 47a samt Überschrift, § 49a samt Überschrift, § 52a Abs. 3, § 117c Abs. 1 und 2 sowie § 199 Abs. 3 treten mit dem auf die Kundmachung des Bundesgesetzes BGBl. I Nr. 20/2019 folgenden Tag in Kraft.
 (4) § 3 Abs. 3, § 40 samt Überschrift und § 40a samt Überschrift treten mit 1. Juli 2019 in Kraft.
 
-## § 242
-<!-- {"label":"§ 242","id":"NOR40222425","since":"2020-04-05"} -->
-
-**Schlussbestimmung zu Art. 41 des Bundesgesetzes BGBl. I Nr. 23/2020**
-§ 242. Für die Dauer einer Pandemie können Beschlüsse in den Organen der Österreichischen Ärztekammer sowie in den Organen der Ärztekammern in den Bundesländern auch durch schriftliche Abstimmung gefasst werden (Umlaufbeschluss).
-
 ## § 243
 <!-- {"label":"§ 243","id":"NOR40225266","since":"2020-07-25","amended_by":"BGBl. I Nr. 86/2020"} -->
 
@@ -3752,13 +3746,13 @@ mit 1. Jänner 2023 fortzuführen.
 (5) In der jeweils geltenden Fassung des Ärztegesetzes 1998 treten mit dem auf die Kundmachung folgenden Tag außer Kraft: § 31 Abs. 3 Z 5 und § 36b Abs. 4.
 
 ## § 250
-<!-- {"label":"§ 250","id":"NOR40253531","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
+<!-- {"label":"§ 250","id":"NOR40258984","since":"2024-01-01","amended_by":"BGBl. I Nr. 195/2023"} -->
 
 **Schlussbestimmungen des Bundesgesetzes BGBl. I Nr. 69/2023**
 § 250. Ärztinnen/Ärzte mit einer Berechtigung gemäß § 36b Abs. 1 ÄrzteG 1998 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 sind berechtigt, ihre Tätigkeit bis zum 31. Dezember 2023 auszuüben.
 
 ## § 251
-<!-- {"label":"§ 251","id":"NOR40253532","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
+<!-- {"label":"§ 251","id":"NOR40258985","since":"2024-01-01","amended_by":"BGBl. I Nr. 195/2023"} -->
 
 **Inkrafttretens- und Außerkrafttretensbestimmungen des Bundesgesetzes BGBl. I Nr. 69/2023**
 § 251. (1) § 2 Abs. 2 Z 1, § 15 Abs. 1, die Überschrift zu § 36b, § 36b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 (Anm.: offensichtlich gemeint BGBl. I Nr. 69/2023), § 128a Abs. 5 Z 2 und 3, § 204 Z 9 sowie § 250 treten mit 1. Juli 2023 in Kraft.
