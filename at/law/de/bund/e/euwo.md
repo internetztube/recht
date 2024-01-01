@@ -27,25 +27,25 @@ language_status: "official"
 (3) Die Verordnung der Bundesregierung über die Wahlausschreibung ist in allen Gemeinden durch öffentlichen Anschlag bekanntzumachen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40087971","since":"2007-07-01","amended_by":"BGBl. I Nr. 28/2007"} -->
+<!-- {"label":"§ 3","id":"NOR40250899","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Wahlkörper, Wahlkreise, Stimmbezirke**
 § 3. (1) Das Bundesgebiet bildet einen einheitlichen Wahlkörper.
-(2) Die Stimmabgabe erfolgt, unbeschadet der Bestimmungen über die Stimmabgabe mittels Wahlkarte, vor der örtlichen Wahlbehörde. Örtliche Wahlbehörden sind die Gemeindewahlbehörden und Sprengelwahlbehörden.
+(2) Die Stimmabgabe erfolgt, unbeschadet der Bestimmungen über die Stimmabgabe mittels Wahlkarte, vor der örtlichen Wahlbehörde. Örtliche Wahlbehörden können die Gemeindewahlbehörden und die Sprengelwahlbehörden sein
 (3) Jeder politische Bezirk, in den Bundesländern Niederösterreich und Vorarlberg jeder Verwaltungsbezirk, und jede Stadt mit eigenem Statut bildet einen Stimmbezirk. In der Stadt Wien ist jeder Gemeindebezirk ein Stimmbezirk. Im Stimmbezirk werden die Wahlergebnisse der örtlichen Wahlen zusammengefaßt. Die Stimmbezirke werden in den gemäß § 3 der Nationalrats-Wahlordnung 1992 – NRWO, BGBl. Nr. 471, eingerichteten Regionalwahlkreisen, diese in den gemäß § 2 NRWO eingerichteten Landeswahlkreisen entsprechend der Anlage 1 zur NRWO zusammengefaßt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40087972","since":"2007-07-01","amended_by":"BGBl. I Nr. 28/2007"} -->
+<!-- {"label":"§ 4","id":"NOR40250900","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Wahlbehörden**
-§ 4. Für die Leitung und Durchführung der Wahl der Mitglieder des Europäischen Parlaments sind die Sprengelwahlbehörden, Gemeindewahlbehörden, Bezirkswahlbehörden, Landeswahlbehörden und die Bundeswahlbehörde zuständig, die nach der NRWO jeweils im Amt sind.
+§ 4. Zur Leitung und Durchführung der Wahl der Mitglieder des Europäischen Parlaments sind die Sprengelwahlbehörden, Gemeindewahlbehörden, Bezirkswahlbehörden, Landeswahlbehörden und die Bundeswahlbehörde berufen, die nach der NRWO jeweils im Amt sind. Im Übrigen sind auf diese Wahlbehörden die einschlägigen Bestimmungen der NRWO sinngemäß anzuwenden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40152884","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
+<!-- {"label":"§ 5","id":"NOR40250901","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Wirkungskreis der Wahlbehörden und der Wahlleiter**
 § 5. (1) Die Durchführung und Leitung der Wahl obliegt den Wahlbehörden. Die Wahlleiter haben die Geschäfte zu besorgen, die ihnen nach diesem Bundesgesetz zukommen. Sie haben auch die Sitzungen der Wahlbehörden vorzubereiten sowie die Beschlüsse der Wahlbehörden durchzuführen.
-(2) Den Wahlbehörden werden die notwendigen Hilfskräfte und Hilfsmittel aus dem Stand des Amts zugewiesen, dem der Wahlleiter vorsteht oder von dessen Vorstand er bestellt wird. Die damit verbundenen Kosten sind von der Gebietskörperschaft zu tragen, die für den Aufwand des betreffenden Amts aufzukommen hat.
+(2) Den Wahlbehörden werden die notwendigen Hilfskräfte und Hilfsmittel von dem Amt zugewiesen, dem der Wahlleiter vorsteht oder von dessen Vorstand er bestellt wird. Die damit verbundenen Kosten sind von der Gebietskörperschaft zu tragen, die für den Aufwand des betreffenden Amts aufzukommen hat.
 (3) Die Bundeswahlbehörde führt die Oberaufsicht über alle anderen Wahlbehörden. Im Rahmen dieses Aufsichtsrechts kann die Bundeswahlbehörde insbesondere rechtswidrige Entscheidungen und Verfügungen der nachgeordneten Wahlbehörden aufheben oder abändern. Entscheidungen der Wahlbehörden im Berichtigungs- und Beschwerdeverfahren gegen die Wählerverzeichnisse können von der Bundeswahlbehörde nicht abgeändert werden.
 (4) Die Bundeswahlbehörde kann auch eine Überschreitung der in den §§ 27, 35, 47 und 85 festgesetzten Termine für zulässig erklären, falls deren Einhaltung infolge von Störungen des Verkehrs oder aus sonstigen unabweislichen Gründen nicht möglich ist. Durch eine solche Verfügung dürfen jedoch die in anderen Bestimmungen dieses Bundesgesetzes vorgesehenen Termine und Fristen nicht beeinträchtigt werden.
 
@@ -58,12 +58,12 @@ language_status: "official"
 (3) Hat eine Partei, die gemäß Abs. 2 Vertrauenspersonen in die Bundeswahlbehörde oder in eine Landeswahlbehörde entsendet hat, keinen Wahlvorschlag eingebracht (§ 30) oder wurde ihr Wahlvorschlag nicht veröffentlicht (§ 36), so verlieren diese Vertrauenspersonen das Recht, an den weiteren Sitzungen der Bundeswahlbehörde oder der jeweiligen Landeswahlbehörde betreffend die Wahl der Mitglieder des Europäischen Parlaments teilzunehmen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12015661","since":"1996-03-15"} -->
+<!-- {"label":"§ 7","id":"NOR40250902","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Beschlußfähigkeit, gültige Beschlüsse der Wahlbehörden**
-§ 7. (1) Die Wahlbehörden sind beschlußfähig, wenn der Vorsitzende oder sein Stellvertreter und wenigstens die Hälfte der Beisitzer anwesend sind.
+§ 7. (1) Die Wahlbehörden, ausgenommen die Sprengelwahlbehörden sowie die besonderen Wahlbehörden, sind beschlussfähig, wenn der Vorsitzende oder sein Stellvertreter und wenigstens die Hälfte der gemäß § 15 NRWO für die jeweilige Wahlbehörde bestellten Beisitzer anwesend sind. Die Sprengelwahlbehörden sowie die besonderen Wahlbehörden sind beschlussfähig, wenn der Vorsitzende oder sein Stellvertreter und wenigstens zwei Beisitzer anwesend sind.
 (2) Zur Fassung eines gültigen Beschlusses ist Stimmenmehrheit erforderlich. Der Vorsitzende stimmt nicht mit. Bei Stimmengleichheit gilt jedoch die Anschauung als zum Beschluß erhoben, der er beitritt.
-(3) Ersatzbeisitzer werden bei der Beschlußfähigkeit und bei der Abstimmung nur dann berücksichtigt, wenn ihre zugehörigen Beisitzer an der Ausübung ihres Amts verhindert sind.
+(3) Ein Ersatzbeisitzer wird bei der Beschlussfähigkeit und bei der Abstimmung nur dann berücksichtigt, wenn er für einen Beisitzer tätig wird, der von derselben Partei vorgeschlagen worden ist und an der Ausübung seines Amtes verhindert ist.
 
 ## § 8
 <!-- {"label":"§ 8","id":"NOR12015662","since":"1996-03-15"} -->
@@ -74,17 +74,22 @@ language_status: "official"
 (3) Außer in den Fällen der Abs. 1 und 2 und des § 32 kann der Wahlleiter unaufschiebbare Amtshandlungen vornehmen, zu deren Vornahme ihn die Wahlbehörde ausdrücklich ermächtigt hat.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40116092","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
+<!-- {"label":"§ 9","id":"NOR40250903","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
-**Gebührenanspruch der Mitglieder der Wahlbehörden**
-§ 9. (1) Für die Tätigkeit in den Wahlbehörden haben ihre Mitglieder nach Maßgabe der Abs. 2 und 3 Anspruch auf Gebühren.
-(2) Für den Umfang und die Höhe der Gebühren nach Abs. 1 ist das Gebührenanspruchsgesetz – GebAG, BGBl. Nr. 136/1975, über die Gebühren der Zeugen und Zeuginnen, Sachverständigen, Dolmetscher und Dolmetscherinnen, Geschworenen, Schöffen und Schöffinnen anzuwenden.
-(3) Die Mitglieder der Wahlbehörden haben ihren Gebührenanspruch längstens binnen 14 Tagen nach Beendigung einer Sitzung der Wahlbehörde beim Wahlleiter einzubringen. Ein Antrag ist nicht erforderlich, wenn nur Aufenthaltskosten für den Wahltag beansprucht werden.
-(4) Über Anträge gemäß Abs. 3 entscheidet bei Mitgliedern der Bundeswahlbehörde der Bundesminister für Inneres, bei Mitgliedern der übrigen Wahlbehörden die Verwaltungsbehörde, der der Wahlleiter angehört oder von deren Vorstand er bestellt wird; gegen deren Entscheidung ist ein Rechtsmittel nicht zulässig.
-(5) Der Gebührenaufwand für die Mitglieder der Wahlbehörden ist von der Gebietskörperschaft zu tragen, die für den Aufwand des Amts aufzukommen hat, dem gemäß § 5 Abs. 2 die Zuweisung der für die Wahlbehörden notwendigen Hilfskräfte und Hilfsmittel obliegt.
+**Entschädigungen für die Tätigkeit in Wahlbehörden**
+§ 9. (1) Für die in vollem Umfang ausgeübte Tätigkeit in den Wahlbehörden am Wahltag sowie am ersten und vierten Tag nach dem Wahltag haben ihre Mitglieder wie folgt Anspruch auf Entschädigungen:
+- 1. 33 Euro in einer örtlichen Wahlbehörde, in der das Wahllokal bis zu drei Stunden geöffnet ist, sowie für eine Tätigkeit bis zu drei Stunden in einer besonderen Wahlbehörde;
+- 2. 66 Euro in einer örtlichen Wahlbehörde, in der das Wahllokal bis zu sechs Stunden geöffnet ist, sowie für eine Tätigkeit von mehr als drei Stunden bis zu sechs Stunden in einer besonderen Wahlbehörde;
+- 3. 100 Euro in einer örtlichen Wahlbehörde, in der das Wahllokal mehr als sechs Stunden geöffnet ist, sowie für eine Tätigkeit von mehr als sechs Stunden in einer besonderen Wahlbehörde;
+- 4. 50 Euro in Bezirkswahlbehörden, die zur Briefwahl verwendete Wahlkarten im Ausmaß von mehr als zwei Stunden auszuwerten haben.
+(2) Die in Abs. 1 festgesetzten Vergütungssätze vermindern oder erhöhen sich, beginnend mit dem 1. Jänner 2025, jährlich in dem Maß, das sich aus der Veränderung des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 2020 oder des an seine Stelle tretenden Index gegenüber der für Jänner 2024 verlautbarten Indexzahl ergibt, wobei Änderungen der Indexzahlen solange nicht zu berücksichtigen sind, als sie zehn Prozent der für Jänner 2024 verlautbarten Indexzahl oder der in der Folge als Bemessungsgrundlage für eine Änderung des Vergütungssatzes herangezogenen Indexzahl nicht übersteigen. Ändern sich die Vergütungssätze, so sind sie auf einen ganzen Eurocent-Betrag zu runden und im Bundesgesetzblatt kundzumachen.
+(3) Die Auszahlung der Entschädigung ist spätestens sechs Wochen nach dem Wahltag von der jeweils zuständigen Behörde von Amts wegen zu veranlassen. Die jeweils zuständige Behörde ist im Falle des Abs. 1 Z 1 bis 3 die Gemeinde im übertragenen Wirkungsbereich des Bundes und im Falle des Abs. 1 Z 4 die Bezirksverwaltungsbehörde.
+(4) Von Mitgliedern der Wahlbehörden kann bis drei Monate nach dem Wahltag hinsichtlich des Grundes und der Höhe des Anspruchs bei der jeweils zuständigen Behörde (Abs. 3) ein Feststellungsantrag gestellt werden. § 7 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 – AVG, BGBl. Nr. 51/1991, findet Anwendung. Über Beschwerden gegen Bescheide nach dieser Bestimmung entscheidet das Landesverwaltungsgericht.
+(5) Der Aufwand für die Entschädigungen ist von der Gebietskörperschaft zu tragen, die für den Aufwand des Amtes aufzukommen hat, dem gemäß § 5 Abs. 2 die Zuweisung der für die Wahlbehörden notwendigen Hilfskräfte und Hilfsmittel obliegt.
+(6) Die Abs. 1 bis 5 finden sinngemäß auch für Vertrauenspersonen Anwendung.
 
 ## § 9a
-<!-- {"label":"§ 9a","id":"NOR40152885","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
+<!-- {"label":"§ 9a","id":"NOR40250904","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Wahlbeobachter**
 § 9a. (1) Das Bundesministerium für europäische und internationale Angelegenheiten kann die Organisation für Sicherheit und Zusammenarbeit in Europa (OSZE) und deren Teilnehmerstaaten zur Entsendung von internationalen Wahlbeobachtern einladen.
@@ -92,7 +97,7 @@ language_status: "official"
 (3) Das Bundesministerium für europäische und internationale Angelegenheiten hat gemäß Abs. 1 entsendete Wahlbeobachter sowie die erforderlichen Begleitpersonen zu akkreditieren, diesen akkreditierten Personen eine entsprechende Bescheinigung auszustellen und die Namen der akkreditierten Personen der Bundeswahlbehörde zwecks Weiterreichung der Daten an die nachgeordneten Wahlbehörden in elektronischer Form zu übermitteln. Die Bundeswahlbehörde hat die Daten der akkreditierten Personen grundsätzlich bis zum dreiundzwanzigsten Tag nach dem Stichtag auf elektronischem Weg allen nachgeordneten Wahlbehörden zu übermitteln. Liegen der Bundeswahlbehörde die Daten akkreditierter Personen erst zu einem späteren Zeitpunkt vor oder werden vom Bundesministerium für europäische und internationale Angelegenheiten in der Folge weitere akkreditierte Personen namhaft gemacht, so ist eine Übermittlung dieser Daten auf elektronischem Weg an alle nachgeordneten Wahlbehörden auch nach dem dreiundzwanzigsten Tag nach dem Stichtag zulässig.
 (4) Wahlbeobachter sind befugt,
 - 1. bei Sitzungen aller Wahlbehörden anwesend zu sein;
-- 2. den Wahlvorgang im Wahllokal und die Ausübung der Wahl durch bettlägerige oder in ihrer Freiheit beschränkte Wahlkartenwähler ungehindert zu beobachten und Einsicht in das Abstimmungsverzeichnis sowie in das Wählerverzeichnis zu nehmen;
+- 2. den Wahlvorgang im Wahllokal oder vor einer Wahlbehörde gemäß §§ 58 bis 60 ungehindert zu beobachten und Einsicht in das Abstimmungsverzeichnis sowie in das Wählerverzeichnis zu nehmen;
 - 3. bei der Stimmzettelprüfung und Stimmenzählung gemäß §§ 66 anwesend zu sein und diese ungehindert zu beobachten;
 - 4. in die Niederschriften gemäß den §§ 67, 72, 76 und 78 Einsicht zu nehmen und eine Zusammenstellung des Stimmenergebnisses zu erhalten;
 - 5. auch nach Ende des Einsichtszeitraums gemäß § 13 in das Wählerverzeichnis sowie in Akten über Berichtigungsanträge (§ 16) und Beschwerdeverfahren (§ 20) Einsicht zu nehmen.
@@ -108,48 +113,48 @@ language_status: "official"
 § 10. Wahlberechtigt sind alle Personen, die am Stichtag die Voraussetzungen für eine Eintragung in die Europa-Wählerevidenz (§ 2 des Europa-Wählerevidenzgesetzes – EuWEG, BGBl. Nr. 118/1996) erfüllen und am Tag der Wahl das 16. Lebensjahr vollendet haben.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40202829","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 11","id":"NOR40250905","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Wählerverzeichnisse**
-§ 11. (1) Die Wahlberechtigten (§ 10) sind in Wählerverzeichnisse einzutragen. Die Wählerverzeichnisse werden mit Hilfe des Zentralen Wählerregisters – ZeWaeR (§ 4 Abs. 1 des Wählerevidenzgesetzes 2015 – WEviG, BGBl. I Nr. 106/2016) oder in einer lokalen Datenverarbeitung durch Import der Daten aus einer hierfür zur Verfügung gestellten Schnittstelle des ZeWaeR erstellt und gegebenenfalls richtiggestellt oder in Papierform erstellt.
+§ 11. (1) Die Wahlberechtigten (§ 10) sind in Wählerverzeichnisse einzutragen. Die Wählerverzeichnisse werden mit Hilfe des Zentralen Wählerregisters – ZeWaeR (§ 4 Abs. 1 des Wählerevidenzgesetzes 2018 – WEviG, BGBl. I Nr. 106/2016) oder in einer lokalen Datenverarbeitung durch Import der Daten aus einer hierfür zur Verfügung gestellten Schnittstelle des ZeWaeR erstellt und gegebenenfalls richtiggestellt oder in Papierform erstellt.
 (2) Für Wählerverzeichnisse in Papierform ist das Muster in Anlage 1 zu verwenden. Bei elektronisch erstellten Wählerverzeichnissen hat der Aufbau der Ausdrucke diesem Muster zu entsprechen.
 (3) Die Anlegung der Wählerverzeichnisse obliegt den Gemeinden im übertragenen Wirkungsbereich.
 (4) Werden die Wählerverzeichnisse nicht mit Hilfe des ZeWaeR automationsunterstützt erstellt, so haben die Gemeinden die Wählerverzeichnisse unter Zugrundelegung der Europa-Wählerevidenz anzulegen. In diesem Fall sind die Wählerverzeichnisse in Gemeinden, die nicht in Wahlsprengel eingeteilt sind, nach dem Namensalphabet der Wahl- und Stimmberechtigten, wenn aber eine Gemeinde in Wahlsprengel eingeteilt ist, nach Wahlsprengeln und gegebenenfalls nach Ortschaften, Straßen und Hausnummern anzulegen.
 (5) Hinsichtlich der Verarbeitung personenbezogener Daten nach diesem Bundesgesetz besteht kein Widerspruchsrecht gemäß Art. 21 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, sowie kein Recht auf Einschränkung der Verarbeitung gemäß Art. 18 der Datenschutz-Grundverordnung. Darüber sind die Betroffenen in geeigneter Weise zu informieren.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12015666","since":"1996-03-15"} -->
+<!-- {"label":"§ 12","id":"NOR40250906","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Ort der Eintragung**
-§ 12. (1) Jeder Wahlberechtigte ist in das Wählerverzeichnis des Ortes (der Gemeinde, des Wahlsprengels) einzutragen, wo er am Stichtag seinen Hauptwohnsitz hat. Für Wahlberechtigte mit Hauptwohnsitz im Ausland bestimmt sich der Ort ihrer Eintragung in das Wählerverzeichnis nach den Angaben in der Europa-Wählerevidenz.
+§ 12. (1) Jeder Wahlberechtigte ist in das Wählerverzeichnis des Ortes (der Gemeinde, des Wahlsprengels) einzutragen, wo er am Stichtag, 24.00 Uhr, seinen Hauptwohnsitz hat. Für Wahlberechtigte mit Hauptwohnsitz im Ausland bestimmt sich der Ort ihrer Eintragung in das Wählerverzeichnis nach den Angaben in der Europa-Wählerevidenz.
 (2) Ist ein Wahlberechtigter im Wählerverzeichnis mehrerer Orte (Gemeinden, Wahlsprengel) eingetragen, so ist er unverzüglich aus dem Wählerverzeichnis, in das er zu Unrecht eingetragen wurde, zu streichen. Hiervon sind der Wahlberechtigte und die Gemeinde, in deren Wählerverzeichnis er zu verbleiben hat, unverzüglich zu verständigen.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40152886","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
+<!-- {"label":"§ 13","id":"NOR40250907","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Auflegung des Wählerverzeichnisses**
 § 13. (1) Am einundzwanzigsten Tag nach dem Stichtag ist das Wählerverzeichnis in einem allgemein zugänglichen Amtsraum durch einen Zeitraum von zehn Tagen zur öffentlichen Einsicht aufzulegen. In Gemeinden, in denen Kundmachungen gemäß § 14 angeschlagen werden, kann der Einsichtszeitraum auf eine Woche verkürzt werden. In diesen Fällen beginnt der Einsichtszeitraum am vierundzwanzigsten Tag nach dem Stichtag. In Wien ist in jedem Gemeindebezirk mindestens eine Auflegungsstelle einzurichten.
-(2) Die Auflegung des Wählerverzeichnisses hat der Bürgermeister vor Beginn des Einsichtszeitraums ortsüblich kundzumachen. Die Kundmachung hat auch den Einsichtszeitraum, die für die Einsichtnahme bestimmten Tagesstunden, die – ausgenommen an Sonntagen und an gesetzlichen Feiertagen – nicht unter vier Stunden bemessen sein dürfen, die Bezeichnung der Amtsräume, in denen das Wählerverzeichnis aufliegt, die Amtsstelle, bei der Berichtigungsanträge gegen das Wählerverzeichnis eingebracht werden können, sowie die Bestimmungen des Abs. 3 und der §§ 16 und 21 zu enthalten. Bei der Festsetzung der für die Einsichtnahme bestimmten Tagesstunden ist darauf Bedacht zu nehmen, dass die Einsichtnahme auch außerhalb der normalen Arbeitszeit ermöglicht wird. An Sonntagen und an gesetzlichen Feiertagen kann die Ermöglichung der Einsichtnahme unterbleiben.
-(3) Innerhalb des Einsichtszeitraums kann jedermann in das Wählerverzeichnis Einsicht nehmen.
+(2) Die Auflegung des Wählerverzeichnisses hat der Bürgermeister vor Beginn des Einsichtszeitraums ortsüblich kundzumachen. Die Kundmachung hat auch den Einsichtszeitraum, die für die Einsichtnahme bestimmten Tagesstunden, die – ausgenommen an Samstagen, Sonntagen und an gesetzlichen Feiertagen – nicht unter vier Stunden bemessen sein dürfen, die Bezeichnung der Amtsräume, in denen das Wählerverzeichnis aufliegt, die Amtsstelle, bei der Berichtigungsanträge gegen das Wählerverzeichnis eingebracht werden können, sowie die Bestimmungen des Abs. 3 und der §§ 16 und 21 zu enthalten. Bei der Festsetzung der für die Einsichtnahme bestimmten Tagesstunden ist darauf Bedacht zu nehmen, dass die Einsichtnahme auch außerhalb der normalen Arbeitszeit ermöglicht wird. An Samstagen, Sonntagen und an gesetzlichen Feiertagen kann die Ermöglichung der Einsichtnahme unterbleiben.
+(3) Innerhalb des Einsichtszeitraums kann jedermann in das Wählerverzeichnis Einsicht nehmen. Darüber hinaus kann jedermann innerhalb des Einsichtszeitraumes im Internet, nachdem er sich mittels qualifizierter elektronischer Signatur identifiziert hat, im Weg der Datenverarbeitung ZeWaeR überprüfen, ob er in das Wählerverzeichnis einer Gemeinde eingetragen ist.
 (4) Vom ersten Tag der Auflegung an dürfen Änderungen in den Wählerverzeichnissen nur mehr auf Grund des Berichtigungs- und Beschwerdeverfahrens vorgenommen werden. Ausgenommen hiervon sind Streichungen nach § 12 Abs. 2, die Beseitigung von offenkundigen Unrichtigkeiten in den Eintragungen von Wahlberechtigten sowie die Behebung von Formgebrechen, insbesondere die Berichtigung von Schreibfehlern oder EDV-Fehlern.
-(5) Der Gemeindewahlleiter hat Wahlbeobachtern (§ 9a Abs. 1) auch nach Ende des Einsichtszeitraumes zu den Amtsstunden Einsicht in die Wählerverzeichnisse sowie in Akten über Berichtigungsanträge (§ 16) und Beschwerdeverfahren (§ 20) zu gewähren.
+(5) Der Gemeindewahlleiter, in Statutarstädten der Bezirkswahlleiter, hat Wahlbeobachtern (§ 9a Abs. 1) auch nach Ende des Einsichtszeitraumes zu den Amtsstunden Einsicht in die Wählerverzeichnisse sowie in Akten über Berichtigungsanträge (§ 16) und Beschwerdeverfahren (§ 20) zu gewähren.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40190985","since":"2018-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 14","id":"NOR40250908","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Kundmachung in den Häusern**
-§ 14. (1) In Gemeinden mit mehr als 10 000 Einwohnern ist vor dem Beginn des Einsichtszeitraums in jedem Haus an einer den Hausbewohnern zugänglichen Stelle (zB im Hausflur) eine Kundmachung anzuschlagen, welche die Zahl der Wahlberechtigten, nach Lage oder Türnummer der Wohnung geordnet, oder ihre Familiennamen und Vornamen sowie die Amtsstelle angibt, bei der Berichtigungsanträge gegen das Wählerverzeichnis eingebracht werden können.
-(2) Solche Kundmachungen können auch in anderen Gemeinden angeschlagen werden; sie sind jedenfalls anzuschlagen, wenn es die zuständige Bezirkshauptmannschaft, in Städten mit eigenem Statut der Landeshauptmann, anordnet.
-(3) Die von den Gemeinden für die Herstellung der Kundmachungen benötigten Daten können aus einer hierfür zur Verfügung gestellten Schnittstelle des ZeWaeR importiert werden.
+§ 14. (1) In Gemeinden mit mehr als 10 000 Einwohnern ist vor dem Beginn des Einsichtszeitraums in jedem Haus an einer den Hausbewohnern zugänglichen Stelle (Hausflur) eine Kundmachung anzuschlagen, in welcher auf die bevorstehende Wahl, den Einsichtszeitraum (§ 13 Abs. 1) sowie die Amtsstelle samt Öffnungszeiten hingewiesen wird, bei der Berichtigungsanträge gegen das Wählerverzeichnis eingebracht werden können. Die Kundmachung hat einen QR-Code aufzuweisen, über den jedermann unter Zuhilfenahme der Datenverarbeitung ZeWaeR im Internet eine Überprüfung gemäß § 13 Abs. 3 zweiter Satz vornehmen kann.
+(2) Solche Kundmachungen können auch in anderen Gemeinden angeschlagen werden.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40202830","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 15","id":"NOR40250909","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
-**Ausfolgung von Ausdrucke des Wählerverzeichnisses an die Parteien**
-§ 15. (1) Die Gemeinden haben den Parteien, die sich an der Wahlwerbung beteiligen wollen, für Zwecke des § 1 Abs. 2 des Parteiengesetzes 2012, BGBl. I Nr. 2012/56, sowie für Zwecke der Statistik auf Antrag spätestens am ersten Tag der Auflegung des Wählerverzeichnisses Ausdrucke desselben gegen Ersatz der Kosten auszufolgen. Der Empfänger der Ausdrucke hat den betroffenen Personenkreis in geeigneter Weise zu informieren.
+**Ausfolgung von Ausdrucken des Wählerverzeichnisses an die Parteien**
+§ 15. (1) Die Gemeinden haben den Parteien, die sich an der Wahlwerbung beteiligen wollen, für Zwecke des § 1 Abs. 2 des Parteiengesetzes 2012, BGBl. I Nr. 56/2012, sowie für Zwecke der Statistik auf Antrag spätestens am ersten Tag der Auflegung des Wählerverzeichnisses Ausdrucke desselben gegen Ersatz der Kosten auszufolgen. Der Empfänger der Ausdrucke hat den betroffenen Personenkreis in geeigneter Weise zu informieren.
 (2) Der Antrag ist spätestens zwei Tage vor der Auflegung des Wählerverzeichnisses zu stellen und verpflichtet zur Bezahlung von 50% der beiläufigen Herstellungskosten. Die restlichen Kosten sind beim Bezug der Abschriften zu entrichten.
 (3) Unter denselben Voraussetzungen sind auch allfällige Nachträge zum Wählerverzeichnis auszufolgen.
 (4) Die Ausdrucke können mit Hilfe des ZeWaeR hergestellt werden.
+(5) Frühestens am zweiundzwanzigsten, spätestens am dreizehnten Tag vor dem Wahltag haben die Gemeinden auf Antrag des zustellungsbevollmächtigten Vertreters eines veröffentlichten Wahlvorschlags, oder auf Antrag einer vom zustellungsbevollmächtigten Vertreter bevollmächtigten Person für Zwecke des § 1 Abs. 2 des Parteiengesetzes 2012, BGBl. I Nr. 56/2012, sowie für Zwecke der Statistik gegen Ersatz der Kosten die Daten der Wählerverzeichnisse der Gemeinde in einheitlicher, verarbeitbarer Form mittels verschlüsselter Datenträger oder verschlüsselter elektronischer Übertragung auszufolgen. Die Empfänger der Daten haben den betroffenen Personenkreis in geeigneter Weise zu informieren. Die Abs. 1 bis 4 bleiben unberührt.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40152888","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
@@ -168,17 +173,18 @@ language_status: "official"
 (2) Die Namen der Antragsteller unterliegen der Amtsverschwiegenheit. Den Strafgerichten sind sie auf Verlangen bekanntzugeben.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40152890","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
+<!-- {"label":"§ 18","id":"NOR40250910","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Entscheidung über Berichtigungsanträge**
-§ 18. (1) Über einen Berichtigungsantrag hat binnen neun Tagen nach Ende des Einsichtszeitraums außerhalb von Wien die Gemeindewahlbehörde, in Wien die Bezirkswahlbehörde, zu entscheiden. § 7 des Allgemeinen Verwaltungsverfahrensgesetzes 1991 findet Anwendung.
+§ 18. (1) Über einen Berichtigungsantrag hat binnen sechs Tagen nach Ende des Einsichtszeitraums die Gemeindewahlbehörde zu entscheiden. § 7 AVG findet Anwendung.
 (2) Die Gemeinde hat die Entscheidung dem Antragsteller sowie dem von der Entscheidung Betroffenen unverzüglich schriftlich mitzuteilen.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40188391","since":"2018-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
+<!-- {"label":"§ 19","id":"NOR40250911","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Richtigstellung des Wählerverzeichnisses**
-§ 19. Erfordert die Entscheidung eine Richtigstellung des Wählerverzeichnisses, so hat die Gemeinde nach Eintritt der Rechtskraft der Entscheidung sofort die Richtigstellung des Wählerverzeichnisses unter Anführung der Entscheidungsdaten durchzuführen. Handelt es sich hierbei um die Eintragung einer vorher im Wählerverzeichnis nicht verzeichneten Person, so ist ihr Name am Schluss des Wählerverzeichnisses mit der dort folgenden fortlaufenden Zahl anzuführen und an jener Stelle des Wählerverzeichnisses, an der sie ursprünglich einzutragen gewesen wäre, auf die fortlaufende Zahl der neuen Eintragung hinzuweisen, sofern die Wählerverzeichnisse nicht entsprechend § 11 Abs. 1 elektronisch erstellt und richtiggestellt werden.
+§ 19. (1) Erfordert die Entscheidung eine Richtigstellung des Wählerverzeichnisses, so hat die Gemeinde nach Eintritt der Rechtskraft der Entscheidung sofort die Richtigstellung des Wählerverzeichnisses unter Anführung der Entscheidungsdaten durchzuführen. Handelt es sich hierbei um die Eintragung einer vorher im Wählerverzeichnis nicht verzeichneten Person, so ist ihr Name am Schluss des Wählerverzeichnisses mit der dort folgenden fortlaufenden Zahl anzuführen und an jener Stelle des Wählerverzeichnisses, an der sie ursprünglich einzutragen gewesen wäre, auf die fortlaufende Zahl der neuen Eintragung hinzuweisen, sofern die Wählerverzeichnisse nicht entsprechend § 11 Abs. 1 elektronisch erstellt und richtiggestellt werden.
+(2) Hat ein Antrag eines Wahlberechtigten (§ 10) gemäß § 4 Abs. 1 EuWEG noch vor Ablauf des Einsichtszeitraums zu einer Eintragung in die Europa-Wählerevidenz der Gemeinde geführt, so ist er ebenfalls im Wählerverzeichnis zu erfassen.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40152891","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
@@ -189,32 +195,32 @@ language_status: "official"
 (3) Die §§ 16 Abs. 2 bis 4 und 18 Abs. 2 sowie § 19 sind anzuwenden.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40152892","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
+<!-- {"label":"§ 21","id":"NOR40250912","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Behandlung der nach dem Europa-Wählerevidenzgesetz erhobenen Berichtigungsanträge und Beschwerden**
-§ 21. Auf die zu Beginn des Einsichtszeitraumes nach den Vorschriften des Europa-Wählerevidenzgesetzes noch nicht entschiedenen Berichtigungsanträge und Beschwerden gegen die Europa-Wählerevidenz sind die §§ 16 bis 20 anzuwenden.
+§ 21. Auf die zu Beginn des Einsichtszeitraumes nach den Vorschriften des Europa-Wählerevidenzgesetzes (§§ 7 bis 10) noch nicht entschiedenen Berichtigungsanträge und Beschwerden gegen die Europa-Wählerevidenz sind die §§ 16 bis 20 anzuwenden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40188392","since":"2018-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
+<!-- {"label":"§ 22","id":"NOR40250913","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Abschluß des Wählerverzeichnisses**
 § 22. (1) Nach Beendigung des Berichtigungs- und Beschwerdeverfahrens hat die Gemeinde das Wählerverzeichnis abzuschließen.
-(2) Das abgeschlossene Wählerverzeichnis ist der Wahl unter Beifügung der gemäß § 28 Abs. 1 vorgenommenen Vermerke zugrunde zu legen. Zu diesem Zweck ist nach Ablauf der im § 27 Abs. 1 vorgesehenen Frist ein aktualisierter Ausdruck des Wählerverzeichnisses herzustellen, bei dem in der Rubrik „Anmerkung“ bei den Namen jener Wähler, für die eine Wahlkarte ausgestellt worden ist, das Wort „Wahlkarte“ aufzuscheinen hat und überdies die Zeilen, in denen dieses Wort aufscheint, z. B. durch Kursivschrift, Fettdruck oder Farbdruck besonders hervorgehoben sind.
+(2) Das abgeschlossene Wählerverzeichnis ist der Wahl unter Beifügung der gemäß § 28 Abs. 1 vorgenommenen Vermerke zugrunde zu legen. Zu diesem Zweck ist nach Abschluss des Wählerverzeichnisses sowie nach Ablauf der im § 27 Abs. 1 vorgesehenen Frist ein aktualisierter Ausdruck des Wählerverzeichnisses herzustellen. Beim letztgenannten Ausdruck hat in der Rubrik „Anmerkung“ bei den Namen jener Wähler, für den die Wahlkarte ausgestellt worden ist, das Wort „Wahlkarte“ aufzuscheinen. Überdies sind die Zeilen, in denen dieses Wort aufscheint, z. B. durch Kursivschrift, Fettdruck oder Farbdruck besonders hervorzuheben.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40245522","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
+<!-- {"label":"§ 23","id":"NOR40250914","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Berichte über die Zahl der Wahlberechtigten**
-§ 23. (1) Am zwanzigsten Tag nach dem Stichtag hat die Bundeswahlbehörde die Zahl der wahlberechtigten Personen, gegliedert nach Ländern, Regionalwahlkreisen, Stimmbezirken und Gemeinden unter Heranziehung der Daten des ZeWaeR zu veröffentlichen.
+§ 23. (1) Am zwanzigsten Tag nach dem Stichtag hat die Bundeswahlbehörde die Zahl der wahlberechtigten Personen, gegliedert nach Ländern, Regionalwahlkreisen, Stimmbezirken und Gemeinden unter Heranziehung der Daten des ZeWaeR zu veröffentlichen. Die Zahl der im Ausland lebenden Wahlberechtigten ist jeweils getrennt auszuweisen.
 (2) Desgleichen hat die Bundeswahlbehörde nach Abschluss der Wählerverzeichnisse sowie am zweiten Tag vor dem Wahltag vorzugehen.
 
 ## § 24
-<!-- {"label":"§ 24","id":"NOR40190986","since":"2018-01-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 24","id":"NOR40250915","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Teilnahme an der Wahl**
 § 24. (1) An der Wahl nehmen nur Wahlberechtigte teil, deren Namen im abgeschlossenen Wählerverzeichnis enthalten sind.
 (2) Jeder Wahlberechtigte hat nur eine Stimme.
-(3) In Gemeinden mit mehr als 1 000 Einwohnern ist den Wahlberechtigten bis spätestens am dreizehnten Tag vor dem Wahltag eine amtliche Wahlinformation im ortsüblichen Umfang zuzustellen, der zumindest der Familienname und Vorname des Wahlberechtigten, sein Geburtsjahr und seine Anschrift, der Wahlort (Wahlsprengel), die fortlaufende Zahl auf Grund seiner Eintragung in das Wählerverzeichnis, der Wahltag, die Wahlzeit und das Wahllokal zu entnehmen sein muß.
+(3) Die Gemeinden haben den Wahlberechtigten nach Abschluss des Wählerverzeichnisses (§ 22 Abs. 1) schnellstmöglich eine amtliche Wahlinformation im ortsüblichen Umfang zuzustellen, der zumindest der Familienname und Vorname des Wahlberechtigten, sein Geburtsjahr und seine Anschrift, der Wahlort (Wahlsprengel), die fortlaufende Zahl auf Grund seiner Eintragung in das Wählerverzeichnis, der Wahltag, die Wahlzeit und das Wahllokal zu entnehmen sein muss.
 (4) Die von den Gemeinden für die Herstellung der amtlichen Wahlinformationen benötigten Daten können aus einer hierfür zur Verfügung gestellten Schnittstelle des ZeWaeR importiert werden.
 
 ## § 25
@@ -225,25 +231,25 @@ language_status: "official"
 (2) Wahlberechtigte, die im Besitz einer Wahlkarte sind, können ihr Wahlrecht auch außerhalb dieses Ortes ausüben.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40087978","since":"2007-07-01","amended_by":"BGBl. I Nr. 28/2007"} -->
+<!-- {"label":"§ 26","id":"NOR40250916","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Anspruch auf Ausstellung einer Wahlkarte**
 § 26. (1) Wahlberechtigte, die voraussichtlich am Wahltag verhindert sein werden, ihre Stimme vor der zuständigen Wahlbehörde abzugeben, etwa wegen Ortsabwesenheit, aus gesundheitlichen Gründen oder wegen Aufenthalts im Ausland, haben Anspruch auf Ausstellung einer Wahlkarte.
-(2) Anspruch auf Ausstellung einer Wahlkarte für die Ausübung des Wahlrechts haben ferner Personen, denen der Besuch des zuständigen Wahllokals am Wahltag infolge mangelnder Geh- und Transportfähigkeit oder Bettlägerigkeit, sei es aus Krankheits-, Alters- oder sonstigen Gründen, oder wegen ihrer Unterbringung in gerichtlichen Gefangenenhäusern, Strafvollzugsanstalten, im Maßnahmenvollzug oder in Hafträumen unmöglich ist, und die die Möglichkeit der Stimmabgabe vor einer besonderen Wahlbehörde (§ 59 Abs. 1) in Anspruch nehmen wollen, sofern nicht die Ausübung des Wahlrechts gemäß den §§ 58 oder 60 in Betracht kommt.
+(2) Anspruch auf Ausstellung einer Wahlkarte für die Ausübung des Wahlrechts haben ferner Personen, denen der Besuch des zuständigen Wahllokals am Wahltag infolge einer Einschränkung ihrer Mobilität, sei es aus Krankheits-, Alters- oder sonstigen Gründen, oder wegen ihrer Unterbringung in gerichtlichen Gefangenenhäusern, Strafvollzugsanstalten, im Maßnahmenvollzug oder in Hafträumen unmöglich ist, und die die Möglichkeit der Stimmabgabe vor einer besonderen Wahlbehörde (§ 59 Abs. 1) in Anspruch nehmen wollen, sofern nicht die Ausübung des Wahlrechts gemäß den §§ 58 oder 60 in Betracht kommt.
 (3) Fallen bei einem Wahlberechtigten nachträglich die Voraussetzungen für die Inanspruchnahme einer Wahlkarte aus Gründen des Abs. 2 weg, so hat er die Gemeinde, in deren Bereich er sich aufgehalten hat, rechtzeitig vor dem Wahltag zu verständigen, daß er auf einen Besuch durch eine gemäß § 59 eingerichtete besondere Wahlbehörde verzichtet.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40188394","since":"2017-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
+<!-- {"label":"§ 27","id":"NOR40250917","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Ausstellung der Wahlkarte**
-§ 27. (1) Die Ausstellung der Wahlkarte ist bei der Gemeinde, von der der Wahlberechtigte in das Wählerverzeichnis eingetragen wurde, beginnend mit dem Tag der Wahlausschreibung schriftlich oder mündlich unter Angabe des Grundes gemäß § 26 Abs. 1 zu beantragen. Eine telefonische Beantragung ist nicht zulässig. Der Antrag kann schriftlich bis spätestens am vierten Tag vor dem Wahltag gestellt werden. Mündlich kann der Antrag bis spätestens am zweiten Tag vor dem Wahltag, 12.00 Uhr, gestellt werden. Ebenfalls bis zum letztgenannten Zeitpunkt kann ein Antrag schriftlich gestellt werden, wenn eine persönliche Übergabe der Wahlkarte an eine vom Antragsteller bevollmächtigte Person möglich ist. Im Ausland kann die Ausstellung und Ausfolgung der Wahlkarte auch im Weg einer österreichischen Vertretungsbehörde beantragt werden. Beim mündlich gestellten Antrag ist die Identität durch ein Dokument glaubhaft zu machen. Beim schriftlich gestellten Antrag kann die Identität, sofern der Antragsteller nicht amtsbekannt ist oder der Antrag im Fall einer elektronischen Einbringung nicht mit einer qualifizierten elektronischen Signatur versehen ist, auch auf andere Weise, insbesondere durch Angabe der Passnummer, durch Vorlage der Ablichtung eines amtlichen Lichtbildausweises oder einer anderen Urkunde glaubhaft gemacht werden. Die Gemeinde ist ermächtigt, die Passnummer im Weg einer Passbehörde und Lichtbildausweise oder andere Urkunden im Weg der für die Ausstellung dieser Dokumente zuständigen Behörde zu überprüfen. Im Fall des § 26 Abs. 2 hat der Antrag das ausdrückliche Ersuchen um den Besuch durch eine besondere Wahlbehörde gemäß § 59 Abs. 1 und die genaue Angabe der Räumlichkeiten, wo der Antragsteller den Besuch durch eine besondere Wahlbehörde erwartet, zu enthalten. Bei Personen, die sich in öffentlichem Gewahrsam befinden, hat der Antrag eine behördliche Bestätigung über die Unterbringung aufzuweisen.
+§ 27. (1) Die Ausstellung der Wahlkarte ist bei der Gemeinde, von der der Wahlberechtigte in das Wählerverzeichnis eingetragen wurde, beginnend mit dem Tag der Wahlausschreibung schriftlich oder mündlich unter Angabe des Grundes gemäß § 26 Abs. 1 durch den Wahlberechtigten zu beantragen. Rechtshandlungen eines Vertreters für einen Wahlberechtigten, insbesondere eines Erwachsenenvertreters, im Zusammenhang mit der Beantragung der Ausstellung einer Wahlkarte sind nicht zulässig. Eine telefonische Beantragung ist nicht zulässig. Der Antrag kann schriftlich bis spätestens am vierten Tag vor dem Wahltag gestellt werden. Mündlich kann der Antrag bis spätestens am zweiten Tag vor dem Wahltag, 12.00 Uhr, gestellt werden. Ebenfalls bis zum letztgenannten Zeitpunkt kann ein Antrag schriftlich gestellt werden, wenn eine persönliche Übergabe der Wahlkarte an eine vom Antragsteller bevollmächtigte Person möglich ist. Im Ausland kann die Ausstellung und Ausfolgung der Wahlkarte auch im Weg einer österreichischen Vertretungsbehörde beantragt werden. Beim mündlich gestellten Antrag ist die Identität durch ein Dokument glaubhaft zu machen. Beim schriftlich gestellten Antrag kann die Identität, sofern der Antrag im Fall einer elektronischen Einbringung nicht mit einer qualifizierten elektronischen Signatur versehen ist, auch auf andere Weise, insbesondere durch Angabe der Passnummer, der Nummer des Personalausweises, durch Vorlage der Ablichtung eines amtlichen Lichtbildausweises oder einer anderen Urkunde glaubhaft gemacht werden. Die Gemeinde ist ermächtigt, die Passnummer oder die Nummer des Personalausweises im Weg einer Passbehörde und Lichtbildausweise oder andere Urkunden im Weg der für die Ausstellung dieser Dokumente zuständigen Behörde zu überprüfen. Sofern die technischen Voraussetzungen gegeben sind, ist die Gemeinde auch ermächtigt, die Passnummer oder die Nummer des Personalausweises anhand der zentralen Evidenz gemäß § 22b des Passgesetzes 1992, BGBl. Nr. 839/1992, die Nummer des Führerscheins anhand des Zentralen Führerscheinregisters (§ 16 des Führerscheingesetzes, BGBl. I Nr. 120/1997) selbstständig zu überprüfen. Im Fall des § 26 Abs. 2 hat der Antrag das ausdrückliche Ersuchen um den Besuch durch eine besondere Wahlbehörde gemäß § 59 Abs. 1 und die genaue Angabe der Räumlichkeiten, wo der Antragsteller den Besuch durch eine besondere Wahlbehörde erwartet, zu enthalten. Bei Personen, die sich in öffentlichem Gewahrsam befinden, hat der Antrag eine behördliche Bestätigung über die Unterbringung aufzuweisen. Das Ersuchen um den Besuch durch eine besondere Wahlbehörde gemäß § 59 Abs. 1 kann auch nach Beantragung einer Wahlkarte, spätestens bis am zweiten Tag vor dem Wahltag, 12.00 Uhr, erfolgen.
 (2) Ein Wahlberechtigter mit Hauptwohnsitz im Ausland, der in die Europa-Wählerevidenz (§ 4 EuWEG) eingetragen ist, ist, sofern seine Wohnadresse in der Europa-Wählerevidenz erfasst ist, von der Gemeinde, von der er in die Europa-Wählerevidenz eingetragen wurde, umgehend nach Ausschreibung der Wahl im Postweg über die Möglichkeit der Ausübung des Wahlrechts im Weg der Briefwahl zu verständigen. Hierbei ist er über die Möglichkeiten zur Antragstellung, gegebenenfalls auch über eine Antragstellung per Internet, in Kenntnis zu setzen. Die Verständigung kann per E-Mail erfolgen, wenn der Gemeinde eine E-Mail-Adresse bekannt ist. An Personen, die eine amtswegige Ausstellung der Wahlkarte gemäß § 4 Abs. 6 oder § 12 Abs. 4 EuWEG beantragt haben, sind Wahlkarten zu übermitteln, sobald der Gemeinde die entsprechenden Wahlkarten-Formulare sowie die amtlichen Stimmzettel zur Verfügung stehen.
-(3) Die Wahlkarte ist als verschließbarer Briefumschlag herzustellen und hat die in der Anlage 2 ersichtlichen Aufdrucke zu tragen. Das Anbringen eines Barcodes durch die Gemeinde ist zulässig. Wahlkarten für Wahlberechtigte mit Hauptwohnsitz im Ausland sind in der entsprechenden Rubrik zu kennzeichnen. Bei Wahlkarten, die mittels automationsunterstützter Datenverarbeitung ausgestellt werden, genügt anstelle der Unterschrift des Bürgermeisters die Beisetzung seines Namens; eine Beglaubigung durch die Kanzlei ist nicht erforderlich.
-(4) Wird dem Antrag auf Ausstellung einer Wahlkarte stattgegeben, so sind neben der Wahlkarte auch ein amtlicher Stimmzettel und ein verschließbares Wahlkuvert auszufolgen. Letztere sind in den im Abs. 3 genannten Briefumschlag zu legen. Der Briefumschlag ist dem Antragsteller auszufolgen. Der Antragsteller hat den Briefumschlag bis zur Stimmabgabe sorgfältig zu verwahren. Mit dem Briefumschlag ist auch ein Beiblatt auszufolgen, auf dem die veröffentlichten Wahlvorschläge angeführt sind. Im Fall einer postalischen Versendung ist das Kuvert, in dem sich die Wahlkarte befindet, mit dem Vermerk „Wahlkarte für die Europawahl XXXX“ zu kennzeichnen.
+(3) Die Wahlkarte ist als verschließbarer Briefumschlag herzustellen und hat die in der Anlage 2 ersichtlichen Aufdrucke aufzuweisen, darunter einen Barcode oder QR-Code, der einen bei einer Wahl sich nicht wiederholenden und auf der Wahlkarte aufzudruckenden Zahlencode zu enthalten hat. Wahlkarten, die mittels automationsunterstützter Datenverarbeitung ausgestellt werden, können anstelle der Unterschrift des Bürgermeisters mit einer Amtssignatur gemäß §§ 19 und 20 des Bundesgesetzes über Regelungen zur Erleichterung des elektronischen Verkehrs mit öffentlichen Stellen (EGovernment-Gesetz – E-GovG), BGBl. I Nr. 10/2004, versehen werden, wobei § 19 Abs. 3 zweiter Satz E-GovG nicht anzuwenden ist. Die Wahlkarten-Formulare sowie die Wahlkarten-Schablonen (Abs. 4) sind den für die Ausstellung der Wahlkarten zuständigen Behörden aufgrund einer regelmäßig durchzuführenden Bedarfserhebung in ausreichendem Maß zur Verfügung zu stellen.
+(4) Wird dem Antrag auf Ausstellung einer Wahlkarte stattgegeben, so sind neben der Wahlkarte auch ein amtlicher Stimmzettel und ein Wahlkuvert (§ 50 Abs 1) auszufolgen. Letztere sind in den im Abs. 3 genannten Briefumschlag zu legen. Der Briefumschlag ist dem Antragsteller auszufolgen. Der Antragsteller hat den Briefumschlag bis zur Stimmabgabe sorgfältig zu verwahren. Mit dem Briefumschlag ist auch ein Beiblatt, auf dem die veröffentlichten Wahlvorschläge angeführt sind sowie eine gedruckte, in leicht lesbarer Form ausgestaltete Information zur Stimmabgabe mittels Wahlkarte auszufolgen. Diese gedruckte Information hat eine Schriftgröße (Höhe der Großbuchstaben) von zumindest 4,2 mm aufzuweisen. Blinden oder schwer sehbehinderten Wählern ist auf Ersuchen eine Wahlkarten-Schablone entsprechend der Anlage 8 NRWO auszufolgen. Die rechte obere Ecke der Wahlkarten-Schablone ist im Winkel von 45 Grad abzuschneiden. Im Fall einer postalischen Versendung ist das Kuvert, in dem sich die Wahlkarte befindet, mit dem Vermerk „Wahlkarte für die Europawahl XXXX“ zu kennzeichnen.
 (5) Für die Ausfolgung oder die Übermittlung beantragter Wahlkarten gilt:
 - 1. Im Fall der persönlichen Ausfolgung einer Wahlkarte hat der Antragsteller eine Übernahmebestätigung zu unterschreiben. Ist der Antragsteller hierzu nicht in der Lage, so ist hierüber ein Aktenvermerk aufzunehmen.
-- 2. Bei Pfleglingen in Heil- und Pflegeanstalten (§ 58) ist die Wahlkarte im Fall einer postalischen Versendung mittels eingeschriebener Briefsendung ausschließlich an den Empfänger selbst zu richten. In diesem Fall ist die Briefsendung mit dem Vermerk „Nicht an Postbevollmächtigte“ zu versehen.
-- 3. Werden Wahlkarten an den in Z 2 genannten Personenkreis durch Boten überbracht, so ist die Übernahmebestätigung durch den Pflegling selbst zu unterfertigen. Ist der Antragsteller hierzu nicht in der Lage, so ist hierüber ein Aktenvermerk aufzunehmen.
+- 2. Bei Personen mit Behandlungsbedarf oder Pflegebedarf in den in § 58 Abs. 1 erwähnten Einrichtungen ist die Wahlkarte im Fall einer postalischen Versendung mittels eingeschriebener Briefsendung ausschließlich an den Empfänger selbst zu richten. In diesem Fall ist die Briefsendung mit dem Vermerk „Nicht an Postbevollmächtigte“ zu versehen.
+- 3. Werden Wahlkarten an den in Z 2 genannten Personenkreis durch Boten überbracht, so ist die Übernahmebestätigung durch die Person mit Behandlungsbedarf oder Pflegebedarf selbst zu unterfertigen. Ist der Antragsteller hierzu nicht in der Lage, so ist hierüber ein Aktenvermerk aufzunehmen.
 - 4. Bei nicht in Z 2 genannten Antragstellern ist die Wahlkarte im Fall einer postalischen Versendung mittels eingeschriebener Briefsendung zu versenden, es sei denn, die Wahlkarte wurde mündlich beantragt oder der elektronisch eingebrachte Antrag war mit einer qualifizierten elektronischen Signatur versehen oder die amtswegige Ausstellung der Wahlkarte erfolgte aufgrund eines Antrags gemäß § 4 Abs. 6 oder § 12 Abs. 4 EuWEG.
 - 5. Werden Wahlkarten an den nicht in Z 2 genannten Personenkreis durch Boten oder im Weg einer österreichischen Vertretungsbehörde übermittelt, so ist analog zu § 16 Abs. 1 und 2 des Zustellgesetzes – ZustG vorzugehen, mit der Maßgabe, dass eine Wahlkarte auch an wahlberechtigte Personen ausgefolgt werden kann, die das 18. Lebensjahr noch nicht vollendet haben. Die Ausfolgung kann ohne Nachweis erfolgen, wenn die Wahlkarte mündlich beantragt wurde oder der elektronisch eingebrachte Antrag mit einer qualifizierten elektronischen Signatur versehen war.
 - 6. Schriftlich beantragte Wahlkarten, die vom Antragsteller persönlich abgeholt werden, dürfen seitens der Gemeinde nur gegen eine Übernahmebestätigung ausgefolgt werden. Ist der Antragsteller hierzu nicht in der Lage, so ist hierüber ein Aktenvermerk aufzunehmen. Bei Ausfolgung einer schriftlich beantragten Wahlkarte an eine vom Antragsteller bevollmächtigte Person hat diese die Übernahme der Wahlkarte zu bestätigen.
@@ -254,13 +260,16 @@ language_status: "official"
 (9) Ein Wahlberechtigter ist von der Gemeinde ehest möglich in Kenntnis zu setzen, wenn seinem Antrag auf Ausstellung einer Wahlkarte nicht Folge gegeben wurde.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40188395","since":"2018-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
+<!-- {"label":"§ 28","id":"NOR40250918","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Vorgang nach Ausstellung der Wahlkarte**
-§ 28. (1) Die Gemeinde hat die Ausstellung einer Wahlkarte in der Europa-Wählerevidenz zu vermerken. Bis zum neunundzwanzigsten Tag nach dem Wahltag haben die Gemeinden gegenüber jedem im Wählerverzeichnis eingetragenen Wahlberechtigten auf mündliche oder schriftliche Anfrage Auskunft zu erteilen, ob für ihn eine Wahlkarte ausgestellt worden ist. Bei einer Anfrage hat der Wahlberechtigte seine Identität glaubhaft zu machen.
+§ 28. (1) Die Gemeinde hat die Ausstellung einer Wahlkarte in der Datenverarbeitung ZeWaeR unter Speicherung des auf der Wahlkarte im Barcode oder QR-Code enthaltenen Zahlencodes zu vermerken. Bis zum neunundzwanzigsten Tag nach dem Wahltag haben die Gemeinden gegenüber jedem im Wählerverzeichnis eingetragenen Wahlberechtigten auf mündliche oder schriftliche Anfrage Auskunft zu erteilen, ob für ihn eine Wahlkarte ausgestellt worden ist. Bei einer Anfrage hat der Wahlberechtigte seine Identität glaubhaft zu machen.
 (2) Im Fall der Ausstellung einer Wahlkarte gemäß § 26 Abs. 2 an einen Wahlberechtigten, der sich außerhalb des Ortes seiner Eintragung in das Wählerverzeichnis aufhält, hat die ausstellende Gemeinde diejenige Gemeinde, in deren Bereich sich der Wahlberechtigte aufhält, von der Ausstellung der Wahlkarte mit dem Hinweis zu verständigen, daß dieser von einer besonderen Wahlbehörde aufzusuchen ist.
 (3) Die Zahl der ausgestellten Wahlkarten ist nach Ablauf der im § 27 Abs. 1 vorgesehenen Frist anhand der aufgrund von Abs. 1 im ZeWaeR gespeicherten Vermerke, gegliedert nach Ländern und Stimmbezirken, zu veröffentlichen. Bei der Bekanntgabe der Zahl der ausgestellten Wahlkarten ist jeweils die Zahl der an im Ausland lebende Wahlberechtigte ausgestellten Wahlkarten getrennt auszuweisen. Die in den Europa-Wählerevidenzen der Gemeinden gespeicherten Vermerke sind aus dem ZeWaeR zu löschen, wenn das Ergebnis der Wahl unanfechtbar feststeht, frühestens jedoch am dreißigsten Tag nach dem Wahltag.
-(4) In welcher Weise für Wahlkartenwähler besondere Wahllokale zu bestimmen sind, ist in den §§ 43, 58 und 59 angeordnet. Über die Ausübung des Wahlrechts durch Wahlkartenwähler enthalten die §§ 46, 54 und 56 die näheren Vorschriften.
+(4) Über die Ausübung des Wahlrechts durch Wahlkartenwähler enthalten die §§ 46, 54 und 56 die näheren Vorschriften.
+(5) Für den Fall, dass eine Wahlkarte dem Antragsteller persönlich ausgefolgt wird, kann diese unmittelbar nach ihrer Ausstellung in den Räumen der ausstellenden Behörde zur Stimmabgabe mittels Briefwahl verwendet und anschließend zur Weiterleitung an die zuständige Wahlbehörde hinterlegt werden. Die Gemeinde hat durch Bereitstellung einer Wahlzelle oder eines hierfür abgetrennten Raumes oder Bereiches dafür Sorge zu tragen, dass eine solche Stimmabgabe unter Wahrung des Wahlgeheimnisses möglich ist. Der Ort für die Wahlzelle, den abgetrennten Raum oder den abgetrennten Bereich ist so auszuwählen, dass dieser für Menschen mit Behinderungen barrierefrei erreichbar ist. Macht der Wähler von der Möglichkeit der Stimmabgabe nach Ausstellung der Wahlkarte Gebrauch, so hat der Gemeindewahlleiter, in Statutarstädten der Bezirkswahlleiter, allenfalls unter Heranziehung von Hilfskräften, nach Entgegennahme der Wahlkarte die Wahlkarte anhand des auf der Wahlkarte aufscheinenden Barcodes oder QR-Codes unter Zuhilfenahme der Datenverarbeitung ZeWaeR zu erfassen. In gleicher Weise ist mit Wahlkarten vorzugehen, die der zuständigen Wahlbehörde im Postweg übermittelt worden sind. Eine Wahlkarte ist unmittelbar nach der Erfassung in einem besonderen Behältnis amtlich unter Verschluss zu verwahren.
+(6) Am zweiten Tag vor dem Wahltag, nach 17.00 Uhr, hat die Gemeindewahlbehörde anhand der Datenverarbeitung ZeWaeR die Anzahl der bei ihr zur Stimmabgabe mittels Briefwahl verwendeten, sowie der bei ihr hinterlegten Wahlkarten festzustellen und die Wahlkarten anschließend, nach Vorsortierung im Sinn von § 46 Abs. 3 Z 1 bis 4, gegebenenfalls entsprechend der Sprengelzugehörigkeit aufzuteilen. Anschließend sind die Wahlkarten unter Beifügung von durch die Datenverarbeitung ZeWaeR gebildeten Aufstellungen bis zum Wahltag in versiegelten Umschlägen zu verwahren. Die Vorgänge sind in Niederschriften der jeweiligen Wahlbehörden festzuhalten.
+(7) Personen, für die eine Wahlkarte ausgestellt worden ist, ist es im Weg der Datenverarbeitung ZeWaeR zu ermöglichen, den Status der Wahlkarte, soweit technisch möglich, auf elektronischem Weg zu überprüfen. Eine Person, die den Status der für sie ausgestellten Wahlkarte überprüfen möchte, hat sich hierzu im Fall einer Überprüfung auf elektronischem Weg mittels qualifizierter elektronischer Signatur, sonst bei der Gemeinde, die die Wahlkarte ausgestellt hat, mittels eines amtlichen Lichtbildausweises zu identifizieren.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40254293","since":"2023-09-01","amended_by":"BGBl. I Nr. 100/2023"} -->
@@ -274,22 +283,22 @@ Der Ausschluss von der Wählbarkeit endet nach sechs Monaten. Die Frist beginnt,
 (2) Ist nach anderen gesetzlichen Bestimmungen der Eintritt von Rechtsfolgen ausgeschlossen, sind die Rechtsfolgen erloschen oder sind dem Verurteilten alle Rechtsfolgen nachgesehen worden, so ist er auch von der Wählbarkeit nicht ausgeschlossen. Wird die bedingte Nachsicht widerrufen, so tritt mit dem Tag der Rechtskraft dieses Beschlusses der Ausschluss von der Wählbarkeit ein.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40245523","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
+<!-- {"label":"§ 30","id":"NOR40250919","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Einbringung, erste Überprüfung und Unterstützung der Wahlvorschläge**
 § 30. (1) Eine wahlwerbende Partei hat ihren Wahlvorschlag spätestens am vierundvierzigsten Tag vor dem Wahltag bis 17 Uhr der Bundeswahlbehörde vorzulegen. Der Bundeswahlleiter hat nach sofortiger Überprüfung des Wahlvorschlags auf offensichtliche Mängel auf diesem den Tag und die Uhrzeit seines Einlangens zu vermerken. Fallen dem Bundeswahlleiter an einem rechtzeitig vorgelegten Wahlvorschlag offensichtliche Mängel auf, so hat der Bundeswahlleiter der wahlwerbenden Partei über ihr Verlangen die Möglichkeit zur Verbesserung einzuräumen, wobei die Wiedervorlage des verbesserten Wahlvorschlags gleichfalls innerhalb der für die Einbringung von Wahlvorschlägen vorgeschriebenen Frist erfolgen muß, und erst danach den Eingangsvermerk anzubringen.
 (2) Der Wahlvorschlag muss von wenigstens drei Abgeordneten zum Nationalrat oder von wenigstens einem auf Grund dieses Bundesgesetzes bei der letzten Wahl zum Europäischen Parlament gewählten Mitglied unterschrieben oder von 2 600 Personen, die am Stichtag in der Europa-Wählerevidenz eingetragen und wahlberechtigt (§ 10) waren, unterstützt sein; hat ein Abgeordneter oder ein Mitglied mehrere Wahlvorschläge unterschrieben, so ist nur jene Unterschrift gültig, die sich auf dem ersteingebrachten Antrag befindet. Dem Wahlvorschlag sind die nach Muster Anlage 3 ausgefüllten und gemäß Abs. 3 eigenhändig unterschriebenen Unterstützungserklärungen anzuschließen.
-(3) Die Unterstützungserklärung hat die Bestätigung der Gemeinde zu enthalten, dass die in der Erklärung genannte Person am Stichtag in der Europa-Wählerevidenz eingetragen und wahlberechtigt (§ 10) war. Diese Bestätigung ist von der Gemeinde nur dann zu erteilen, wenn die in der Erklärung genannte Person vor der zur Führung der Europa-Wählerevidenz zuständigen Gemeindebehörde persönlich erscheint, ihre Identität durch ein mit Lichtbild ausgestattetes Identitätsdokument (zum Beispiel Personalausweise, Pässe und Führerscheine) nachgewiesen hat, die Unterstützungserklärung die Angaben über Vornamen, Familiennamen, Geburtsdatum und Wohnort sowie die Bezeichnung der zu unterstützenden wahlwerbenden Partei enthält und die eigenhändige Unterschrift der in der Unterstützungserklärung genannten Person vor der Gemeindebehörde geleistet wurde.
+(3) Die Unterstützungserklärung hat die Bestätigung der Gemeinde zu enthalten, dass die in der Erklärung genannte Person am Stichtag in der Europa-Wählerevidenz eingetragen und wahlberechtigt (§ 10) war. Diese Bestätigung ist von der Gemeinde nur dann zu erteilen, wenn die in der Erklärung genannte Person vor der am Stichtag zur Führung der Europa-Wählerevidenz zuständigen Gemeindebehörde persönlich erscheint, ihre Identität durch ein mit Lichtbild ausgestattetes Identitätsdokument (zum Beispiel Personalausweise, Pässe und Führerscheine) nachgewiesen hat, die Unterstützungserklärung die Angaben über Vornamen, Familiennamen, Geburtsdatum und Wohnort sowie die Bezeichnung der zu unterstützenden wahlwerbenden Partei enthält und die eigenhändige Unterschrift der in der Unterstützungserklärung genannten Person vor der Gemeindebehörde geleistet wurde.
 (4) Die Gemeinden sind verpflichtet, eine Bestätigung gemäß Abs. 3 unverzüglich und ohne Einhebung von Verwaltungsabgaben, sonstigen Abgaben oder Gebühren auszufertigen. Die Gemeinden haben Vermerke, die sie zur Verhinderung einer doppelten oder mehrfachen Erteilung einer Bestätigung gemäß Abs. 3 getätigt haben, unverzüglich zu löschen, wenn das Ergebnis der Wahl unanfechtbar feststeht.
 (5) Eine Bestätigung gemäß Abs. 3 darf für eine Person nur einmal ausgestellt werden.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40190982","since":"2017-04-01","amended_by":"BGBl. I Nr. 120/2016"} -->
+<!-- {"label":"§ 31","id":"NOR40250920","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Inhalt der Wahlvorschläge**
 § 31. (1) Der Wahlvorschlag hat zu enthalten:
 - 1. die Parteibezeichnung in Worten sowie allenfalls eine Kurzbezeichnung bestehend aus nicht mehr als sieben Buchstaben, die ein Wort ergeben können;
-- 2. die Parteiliste, das ist ein Verzeichnis von höchstens 42 Bewerbern, in der beantragten, mit arabischen Ziffern bezeichneten Reihenfolge unter Angabe des Vornamens, Familiennamens, des Geburtsdatums, des Geburtsortes, des Berufes und der Adresse jedes Bewerbers;
+- 2. die Parteiliste, das ist ein Verzeichnis von höchstens 42 Bewerbern, in der beantragten, mit arabischen Ziffern bezeichneten Reihenfolge unter Angabe des Vornamens, Familiennamens, des Geburtsdatums, des Geburtsortes, des Berufs, der Adresse (Hauptwohnsitz, bei Auslandsösterreichern Wohnsitz im Ausland) sowie allfälliger akademischer Grade jedes Bewerbers;
 - 3. die Bezeichnung des zustellungsbevollmächtigten Vertreters (Vorname, Familienname, Beruf, Adresse), der die Voraussetzungen des § 29 erfüllen muss.
 (2) In den Wahlvorschlag darf ein Bewerber nur dann aufgenommen werden, wenn er hierzu seine Zustimmung schriftlich erklärt hat. Die Erklärung hat die Bezeichnung der Parteiliste zu enthalten, auf der der Bewerber aufscheint, und ist dem Wahlvorschlag anzuschließen.
 (3) Ein Unionsbürger mit Hauptwohnsitz im Inland, der nicht die österreichische Staatsbürgerschaft besitzt, hat als Bewerber überdies bis zum vierundvierzigsten Tag vor der Wahl, 17.00 Uhr, gemäß Art. 10 der Richtlinie 93/109/EG vom 6. Dezember 1993 über die Einzelheiten der Ausübung des aktiven und passiven Wahlrechts bei den Wahlen zum Europäischen Parlament für Unionsbürger mit Wohnsitz in einem Mitgliedstaat, dessen Staatsangehörigkeit sie nicht besitzen, ABl. L 329 vom 30.12.1993 S. 34, in der Fassung der Richtlinie 2013/1/EU vom 20. Dezember 2012, ABl. L 26 vom 26.1.2013 S. 27, eine förmliche Erklärung abzugeben, aus der seine Staatsangehörigkeit, sein Geburtsdatum, sein Geburtsort, seine letzte Anschrift im Herkunftsmitgliedstaat sowie sein Hauptwohnsitz hervorgeht. Mit der förmlichen Erklärung hat er auch bekanntzugeben, im Wählerverzeichnis welcher Gebietskörperschaft oder welchen Wahlkreises des Herkunftsmitgliedstaates er gegebenenfalls zuletzt eingetragen gewesen ist. Mit der förmlichen Erklärung hat er weiters mitzuteilen, dass er in seinem Herkunftsmitgliedstaat nicht infolge einer Einzelfallentscheidung einer Justizbehörde oder einer Einzelfallentscheidung einer Verwaltungsbehörde, die vor Gericht angefochten werden kann, des passiven Wahlrechts verlustig gegangen ist und dass er nicht gleichzeitig in einem anderen Mitgliedstaat bei den Wahlen zum Europäischen Parlament kandidiert.
@@ -330,14 +339,14 @@ Der Ausschluss von der Wählbarkeit endet nach sechs Monaten. Die Frist beginnt,
 § 35. Wenn ein Bewerber verzichtet, stirbt, die Wählbarkeit verliert, wegen Mangels der Wählbarkeit oder der schriftlichen Erklärung (§ 31 Abs. 2) gestrichen wird, so kann die Partei ihre Parteiliste durch Nennung eines anderen Bewerbers ergänzen oder die fehlende Erklärung nachbringen. Ergänzungs-Wahlvorschläge bedürfen nur der Unterschrift des zustellungsbevollmächtigten Vertreters. Ergänzungs-Wahlvorschläge sowie die Erklärung müssen jedoch spätestens am einundvierzigsten Tag vor dem Wahltag bis 17 Uhr bei der Bundeswahlbehörde einlangen.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40180923","since":"2017-01-01","amended_by":"BGBl. I Nr. 41/2016"} -->
+<!-- {"label":"§ 36","id":"NOR40250921","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Abschluß und Veröffentlichung der Wahlvorschläge**
-§ 36. (1) Spätestens am einunddreißigsten Tag vor dem Wahltag hat die Bundeswahlbehörde die Wahlvorschläge abzuschließen. Falls eine Parteiliste überzählige Bewerber enthält, sind diese zu streichen. Anschließend sind die Wahlvorschläge, unter Weglassung von Geburtstagen, Geburtsmonaten, Geburtsorten, Straßennamen und Ordnungsnummern, auf der Amtstafel des Bundesministeriums für Inneres sowie im Internet zu verlautbaren.
+§ 36. (1) Spätestens am einunddreißigsten Tag vor dem Wahltag hat die Bundeswahlbehörde die Wahlvorschläge abzuschließen. Falls eine Parteiliste überzählige Bewerber enthält, sind diese zu streichen. Anschließend sind die Wahlvorschläge, unter Weglassung von Geburtstagen, Geburtsmonaten, Geburtsorten, Straßennamen und Ordnungsnummern, auf der Amtstafel des Bundesministeriums für Inneres sowie im Internet zu verlautbaren. Bei akademischen Graden von Bewerbern ist ausschließlich die jeweilige Eintragung im ZeWaeR maßgeblich.
 (2) Nach der Veröffentlichung an Wahlvorschlägen festgestellte Mängel berühren die Gültigkeit dieser Wahlvorschläge nicht.
 (3) In der Veröffentlichung nach Abs. 1 hat sich die Reihenfolge der Parteien, die zuletzt im Europäischen Parlament vertreten waren, nach der Zahl der Mandate, die die Parteien bei der letzten Wahl zum Europäischen Parlament erreicht haben, zu richten. Ist die Zahl der Mandate gleich, so wird die Reihenfolge nach der bei der letzten Wahl zum Europäischen Parlament ermittelten Gesamtsumme der Parteistimmen bestimmt. Sind auch diese gleich, so hat die Bundeswahlbehörde durch Los, welches von dem an Jahren jüngsten Mitglied zu ziehen ist, zu entscheiden.
 (4) Im Anschluß an die nach Abs. 3 gereihten Parteien sind die übrigen wahlwerbenden Parteien anzuführen, wobei sich ihre Reihenfolge nach dem Zeitpunkt der Einbringung des Wahlvorschlags zu richten hat. Bei gleichzeitig eingebrachten Wahlvorschlägen entscheidet über die Reihenfolge die Bundeswahlbehörde durch Los, welches von dem an Jahren jüngsten Mitglied zu ziehen ist.
-(5) Den Parteibezeichnungen sind die Worte „Liste 1“, „Liste 2“, „Liste 3“ usw. in fortlaufender Numerierung voranzusetzen. Beteiligt sich eine im zuletzt gewählten Europäischen Parlament vertreten gewesene Partei nicht an der Wahlwerbung, so hat in der Veröffentlichung nur die ihr nach Abs. 3 zukommende Listennummer und daneben das Wort „leer“ aufzuscheinen.
+(5) Den Parteibezeichnungen sind die Worte „Liste 1“, „Liste 2“, „Liste 3“ usw. in fortlaufender Nummerierung voranzusetzen. Beteiligt sich eine im zuletzt gewählten Europäischen Parlament vertreten gewesene Partei nicht an der Wahlwerbung, so ist diese Partei in der Veröffentlichung nicht zu berücksichtigen.
 (6) Bei allen wahlwerbenden Parteien sind die Parteibezeichnungen einschließlich allfälliger Kurzbezeichnungen mit gleich großen Druckbuchstaben in für jede wahlwerbende Partei gleich große Rechtecke mit schwarzer Druckfarbe einzutragen. Für die Kurzbezeichnungen sind hierbei einheitlich große schwarze Druckbuchstaben zu verwenden. Bei jeder Parteibezeichnung ist in schwarzem Druck das Wort „Liste“ und darunter größer die jeweilige fortlaufende Ziffer anzuführen. Bei mehr als dreizeiligen Parteibezeichnungen kann die Größe der Druckbuchstaben dem zur Verfügung stehenden Raum entsprechend angepaßt werden.
 
 ## § 37
@@ -354,17 +363,17 @@ Der Ausschluss von der Wählbarkeit endet nach sechs Monaten. Die Frist beginnt,
 § 38. Wird ein Wahlvorschlag nicht veröffentlicht, so ist der Kostenbeitrag (§ 31 Abs. 5) zurückzuerstatten.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR40245524","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
+<!-- {"label":"§ 39","id":"NOR40250922","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Gemeinde als Wahlort, Verfügungen der Gemeindewahlbehörden oder des Magistrats der Stadt Wien, Wahlzeit**
 § 39. (1) Jede Gemeinde ist Wahlort.
-(2) Außerhalb Wiens bestimmen die Gemeindewahlbehörden, ob eine Gemeinde gemäß § 40 in Wahlsprengel einzuteilen ist. Die Gemeindewahlbehörden, in Wien der Magistrat, setzen die Wahlsprengel fest und bestimmen nach Maßgabe der folgenden Vorschriften auch die zugehörigen Wahllokale, die im § 45 Abs. 1 vorgesehenen Verbotszonen und die Wahlzeit. Das Ende der Wahlzeit darf nicht später als auf 17.00 Uhr festgelegt werden. Die Wahlsprengel, Wahllokale, Verbotszonen und die Wahlzeit sind spätestens am dreißigsten Tag vor dem Wahltag festzusetzen.
+(2) Außerhalb Wiens bestimmen die Gemeindewahlbehörden, ob eine Gemeinde gemäß § 40 in Wahlsprengel einzuteilen ist. Die Gemeindewahlbehörden, in Wien der Magistrat, setzen die Wahlsprengel fest und bestimmen nach Maßgabe der folgenden Vorschriften auch die zugehörigen Wahllokale, die im § 45 Abs. 1 vorgesehenen Verbotszonen und die Wahlzeit. Das Ende der Wahlzeit darf nicht später als auf 17.00 Uhr festgelegt werden. Die Wahlsprengel, Wahllokale, Verbotszonen und die Wahlzeit sind spätestens am achtundzwanzigsten Tag nach dem Stichtag festzusetzen.
 (3) Die Wahlzeit ist unter Beachtung des Abs. 2 so festzusetzen, daß die Ausübung des Wahlrechts für alle wahlberechtigte Personen gesichert ist.
 (4) Die getroffenen Verfügungen sind von der Gemeinde unverzüglich ortsüblich, jedenfalls aber auch durch Anschlag am Gebäude des Wahllokals kundzumachen. In der Kundmachung ist auch an das im § 45 ausgesprochene Verbot der Wahlwerbung, der Ansammlungen und des Waffentragens zu erinnern und darauf hinzuweisen, dass Übertretungen dieser Verbote bestraft werden.
-(5) Im Einzelfall können auch in einer angrenzenden Gemeinde im Landeswahlkreis Wahllokale eingerichtet werden, wenn dadurch den wahlberechtigten Personen die Ausübung des Wahlrechts wesentlich erleichtert wird. In diesem Fall hat die Gemeindewahlbehörde dieser Gemeinde die im § 45 Abs. 1 vorgesehenen Verbotszonen festzusetzen. Bei der Bestimmung der Wahllokale sowie der Verbotszonen haben beide Gemeindewahlbehörden das Einvernehmen herzustellen.
+(5) Im Einzelfall können auch in einer angrenzenden Gemeinde im Landeswahlkreis Wahllokale eingerichtet werden, wenn dadurch die Ausübung des Wahlrechts oder die Bereitstellung eines Wahllokals wesentlich erleichtert wird. In diesem Fall hat die Gemeindewahlbehörde dieser Gemeinde die im § 45 Abs. 1 vorgesehenen Verbotszonen festzusetzen. Bei der Bestimmung der Wahllokale sowie der Verbotszonen haben beide Gemeindewahlbehörden das Einvernehmen herzustellen.
 (6) Die Gemeindewahlbehörden, in Wien der Magistrat, haben zugleich mit der Festsetzung der besonderen Wahlsprengel auch zu bestimmen, wie viele besondere Wahlbehörden gemäß § 59 eingerichtet werden. Diese Verfügung ist ortsüblich kundzumachen.
-(7) Nach Maßgabe der technischen Möglichkeiten ist vorzusehen, daß in jeder Gemeinde, in Wien in jedem Bezirk, zumindest ein für Körperbehinderte barrierefrei erreichbares Wahllokal vorhanden ist. Für blinde und schwer sehbehinderte wahlberechtigte Personen sind nach Maßgabe der technischen Möglichkeiten geeignete Leitsysteme vorzusehen.
-(8) Die von der Gemeindewahlbehörde getroffenen Verfügungen, insbesondere jene, die die Orte der Wahllokale und die Wahlzeit betreffen, sind unverzüglich im Weg der Bezirkswahlbehörden an die Landeswahlbehörden weiterzuleiten. Spätestens am dreizehnten Tag vor der Wahl haben die Länder die so gesammelten Daten der Bundeswahlbehörde auf elektronischem Weg zu übermitteln.
+(7) Unter Berücksichtigung der Rahmenbedingungen des § 6 des Bundes-Behindertengleichstellungsgesetzes, BGBl. I Nr. 82/2005, sollen nach Maßgabe der technischen Möglichkeiten alle Wahllokale für Menschen mit Behinderungen barrierefrei erreichbar sein. Jedenfalls ist vorzusehen, dass in jedem Gebäude, in dem ein Wahllokal eingerichtet ist oder mehrere Wahllokale eingerichtet sind, zumindest ein Wahllokal für Menschen mit Behinderungen barrierefrei erreichbar ist. Für blinde und schwer sehbehinderte wahlberechtigte Personen sind in diesen Gebäuden geeignete Leitsysteme oder gleichwertige Lösungen vorzusehen. Bis spätestens 1. Jänner 2028 ist sicherzustellen, dass alle Wahllokale für Menschen mit Behinderungen barrierefrei erreichbar sein werden.
+(8) Die von der Gemeindewahlbehörde getroffenen Verfügungen, insbesondere jene, die die Orte der Wahllokale und die Wahlzeit betreffen, sind unverzüglich, allenfalls im Weg der Bezirkswahlbehörden, an die Landeswahlbehörden weiterzuleiten. Spätestens am dreizehnten Tag vor der Wahl haben die Landeswahlbehörden, in Wien der Magistrat, die gesammelten Daten der Bundeswahlbehörde auf elektronischem Weg zu übermitteln.
 (9) Die Bundeswahlbehörde hat die ihr gemäß Abs. 7 übermittelten Daten spätestens am neunten Tag vor der Wahl in einem elektronischen Dateisystem zusammen zu fassen und dem Bundesministerium für europäische und internationale Angelegenheiten zur Weiterleitung an die im Bereich der OSZE für die Durchführung der Wahlbeobachtung zuständige Stelle zu übermitteln.
 
 ## § 40
@@ -394,14 +403,15 @@ Der Ausschluss von der Wählbarkeit endet nach sechs Monaten. Die Frist beginnt,
 § 43. Wahlkartenwähler können ihre Stimme in jedem Wahllokal abgeben.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR12015698","since":"1996-03-15"} -->
+<!-- {"label":"§ 44","id":"NOR40250924","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Wahlzelle**
 § 44. (1) In jedem Wahllokal muß mindestens eine Wahlzelle sein. Um eine raschere Abfertigung der Wähler zu ermöglichen, können für eine Wahlbehörde auch mehrere Wahlzellen aufgestellt werden, soweit die Überwachung der Wahlhandlung durch die Wahlbehörde dadurch nicht gefährdet wird. Bei Wahlsprengeln von mehr als 500 Wahlberechtigten sind in den Wahllokalen mindestens zwei Wahlzellen aufzustellen.
 (2) Die Wahlzelle ist derart herzustellen, daß der Wähler in der Zelle unbeobachtet von allen anderen im Wahllokal anwesenden Personen den Stimmzettel ausfüllen und in das Wahlkuvert geben kann.
 (3) Als Wahlzelle genügt, wenn zu diesem Zweck eigens konstruierte, feste Zellen nicht zur Verfügung stehen, jede Absonderungsvorrichtung im Wahllokal, die ein Beobachten des Wählers in der Wahlzelle verhindert. Die Wahlzelle wird insbesondere durch einfache, mit undurchsichtigem Papier oder Stoff bespannte Holzrahmen, durch Anbringung eines Vorhanges in einer Zimmerecke, durch Aneinanderschieben von größeren Kästen, durch entsprechende Aufstellung von Schultafeln gebildet werden können. Sie ist womöglich derart aufzustellen, daß der Wähler die Zelle von einer Seite betreten und von der anderen Seite verlassen kann.
-(4) Die Wahlzelle ist mit einem Tisch und mit einem Stuhl oder mit einem Stehpult sowie mit einer Schreibunterlage zu versehen und mit dem erforderlichen Material für die Ausfüllung des Stimmzettels (womöglich Farbstift) auszustatten. Außerdem sind die von der Bundeswahlbehörde abgeschlossenen und von ihr veröffentlichten Wahlvorschläge in der Wahlzelle an einer sichtbaren Stelle anzuschlagen.
+(4) Die Wahlzelle ist mit einem Tisch und mit einem Stuhl oder mit einem Stehpult sowie mit einer Schreibunterlage zu versehen und mit dem erforderlichen Material für die Ausfüllung des Stimmzettels (womöglich Farbstift) auszustatten. Außerdem haben sich in jeder Wahlzelle an einer sichtbaren Stelle die von der Bundeswahlbehörde zur Verfügung gestellten Abdrucke der abgeschlossenen und von ihr veröffentlichten Wahlvorschläge zu befinden.
 (5) Es ist auch dafür Sorge zu tragen, daß die Wahlzelle während der Wahlzeit ausreichend beleuchtet ist.
+(6) In jedem barrierefrei erreichbaren Wahllokal (§ 39 Abs. 7) hat zumindest eine Wahlzelle barrierefrei benutzbar zu sein.
 
 ## § 45
 <!-- {"label":"§ 45","id":"NOR40021133","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
@@ -412,36 +422,40 @@ Der Ausschluss von der Wählbarkeit endet nach sechs Monaten. Die Frist beginnt,
 (3) Übertretungen der im Abs. 1 ausgesprochenen Verbote sind von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 218 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40188397","since":"2017-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
+<!-- {"label":"§ 46","id":"NOR40250925","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Vorgang bei der Briefwahl**
 § 46. (1) Das Wahlrecht kann von denjenigen Wählern, denen entsprechend den §§ 26 und 27 Wahlkarten ausgestellt wurden, in jedem Wahllokal oder im Weg der Übermittlung der verschlossenen Wahlkarte an eine zur Entgegennahme berechtigte Wahlbehörde ausgeübt werden (Briefwahl). Die Stimmabgabe mittels Briefwahl kann unmittelbar nach Erhalt der Wahlkarte erfolgen.
-(2) Hierzu hat der Wähler den von ihm ausgefüllten amtlichen Stimmzettel in das beigefarbene Wahlkuvert zu legen, dieses zu verschließen und in die Wahlkarte zu legen. Sodann hat er auf der Wahlkarte durch eigenhändige Unterschrift eidesstattlich zu erklären, dass er den amtlichen Stimmzettel persönlich, unbeobachtet und unbeeinflusst ausgefüllt hat. Anschließend hat er die Wahlkarte zu verschließen. Die Wahlkarte ist entweder im Postweg so rechtzeitig an die zuständige Bezirkswahlbehörde zu übermitteln, dass die Wahlkarte dort spätestens am Wahltag, 17.00 Uhr, einlangt, oder am Wahltag in einem Wahllokal während der Öffnungszeiten oder bei einer Bezirkswahlbehörde bis 17.00 Uhr abzugeben. Eine Abgabe durch einen Überbringer ist zulässig. Wahlkarten, die bei einer Stimmabgabe im Ausland bei einer österreichischen Vertretungsbehörde oder einer österreichischen Einheit bis zum sechsten Tag vor dem Wahltag, bei einer Vertretungsbehörde außerhalb des Europäischen Wirtschaftsraums oder außerhalb der Schweiz bis zum neunten Tag vor dem Wahltag, einlangen, sind von der Vertretungsbehörde oder der österreichischen Einheit an die zuständige Bezirkswahlbehörde weiterzuleiten. Die Weiterleitung einer nach dem sechsten Tag vor dem Wahltag, in Vertretungsbehörden außerhalb des Europäischen Wirtschaftsraums oder außerhalb der Schweiz nach dem neunten Tag vor dem Wahltag, einlangenden Wahlkarte durch eine österreichische Vertretungsbehörde oder eine österreichische Einheit an die zuständige Bezirkswahlbehörde ist zulässig, wenn gewährleistet erscheint, dass die Wahlkarte dennoch rechtzeitig bei der zuständigen Bezirkswahlbehörde einlangen kann, oder der Wahlberechtigte in Kenntnis gesetzt wird, dass ein Einlangen möglicherweise nicht mehr rechtzeitig gewährleistet ist. Die Kosten für eine Übermittlung der Wahlkarte an die Bezirkswahlbehörde im Postweg hat der Bund zu tragen.
+(2) Hierzu hat der Wähler den von ihm ausgefüllten amtlichen Stimmzettel in das Wahlkuvert (§ 50 Abs. 1) zu legen und dieses in die Wahlkarte zu legen. Sodann hat er auf der Wahlkarte durch eigenhändige Unterschrift eidesstattlich zu erklären, dass er den amtlichen Stimmzettel persönlich, unbeobachtet und unbeeinflusst ausgefüllt hat. Anschließend hat er die Wahlkarte zu verschließen. Die Wahlkarte ist, sofern sie nicht nach Stimmabgabe bei der ausstellenden Behörde zur Weiterleitung an die zuständige Wahlbehörde hinterlegt wird, entweder im Postweg so rechtzeitig an die zuständige Bezirkswahlbehörde zu übermitteln, dass die Wahlkarte dort spätestens am Wahltag, 17.00 Uhr, einlangt, oder am Wahltag in einem Wahllokal während der Öffnungszeiten oder bei einer Bezirkswahlbehörde bis 17.00 Uhr abzugeben. Eine Abgabe durch einen Überbringer ist zulässig. Wahlkarten, die bei einer Stimmabgabe im Ausland bei einer österreichischen Vertretungsbehörde oder einer österreichischen Einheit bis zum sechsten Tag vor dem Wahltag, bei einer Vertretungsbehörde außerhalb des Europäischen Wirtschaftsraums oder außerhalb der Schweiz bis zum neunten Tag vor dem Wahltag, einlangen, sind von der Vertretungsbehörde oder der österreichischen Einheit an die zuständige Bezirkswahlbehörde weiterzuleiten. Die Weiterleitung einer nach dem sechsten Tag vor dem Wahltag, in Vertretungsbehörden außerhalb des Europäischen Wirtschaftsraums oder außerhalb der Schweiz nach dem neunten Tag vor dem Wahltag, einlangenden Wahlkarte durch eine österreichische Vertretungsbehörde oder eine österreichische Einheit an die zuständige Bezirkswahlbehörde ist zulässig, wenn gewährleistet erscheint, dass die Wahlkarte dennoch rechtzeitig bei der zuständigen Bezirkswahlbehörde einlangen kann, oder der Wahlberechtigte in Kenntnis gesetzt wird, dass ein Einlangen möglicherweise nicht mehr rechtzeitig gewährleistet ist. Die Kosten für eine Übermittlung der Wahlkarte an die Bezirkswahlbehörde im Postweg hat der Bund zu tragen.
 (3) Die Stimmabgabe im Weg der Briefwahl ist nichtig, wenn
 - 1. die eidesstattliche Erklärung auf der Wahlkarte nicht oder nachweislich nicht durch den Wahlberechtigten abgegeben wurde,
-- 2. die Wahlkarte kein Wahlkuvert enthält,
-- 3. die Wahlkarte nur ein anderes oder mehrere andere als das beige-farbene Wahlkuvert enthält,
-- 4. die Wahlkarte zwei oder mehrere beige-farbene Wahlkuverts enthält,
-- 5. das Wahlkuvert beschriftet ist,
-- 6. die Prüfung auf Unversehrtheit ergeben hat, dass die Wahlkarte derart beschädigt ist, dass ein vorangegangenes missbräuchliches Entnehmen oder Zurücklegen des inliegenden Wahlkuverts nicht ausgeschlossen werden kann,
-- 7. die Wahlkarte nicht spätestens am Wahltag, 17.00 Uhr, bei einer Bezirkswahlbehörde eingelangt oder bis zu diesem Zeitpunkt in einem Wahllokal abgegeben worden ist.
-(4) Nach Einlangen einer für eine Stimmabgabe mittels Briefwahl verwendeten Wahlkarte bei der Bezirkswahlbehörde hat der Bezirkswahlleiter, allenfalls unter Heranziehung von Hilfsorganen, dafür Sorge zu tragen, dass zumindest die in den Feldern „fortlaufende Zahl im Wählerverzeichnis“, „Gemeinde“ sowie „Auslandsösterreicherin o. Auslandsösterreicher“ enthaltenen Daten erfasst werden. Eine Erfassung anhand eines allenfalls auf der Wahlkarte aufscheinenden Barcodes oder QR-Codes ist zulässig. Anschließend ist die Wahlkarte bis zur Auszählung (§ 72 Abs. 1) amtlich unter Verschluss zu verwahren.
-(5) Am Wahltag hat die Bezirkswahlbehörde jeweils von 8.00 bis 17.00 Uhr für die Entgegennahme von Wahlkarten Sorge zu tragen. Gegebenenfalls hat die Bezirkswahlbehörde am Tag vor der Wahl für eine Entgegennahme von im Postweg übermittelten Wahlkarten Sorge zu tragen.
+- 2. die Wahlkarte nicht zugeklebt ist,
+- 3. die Prüfung auf Unversehrtheit ergeben hat, dass die Wahlkarte derart beschädigt ist, dass ein vorangegangenes missbräuchliches Entnehmen oder Zurücklegen des inliegenden Wahlkuverts nicht ausgeschlossen werden kann,
+- 4. die Daten des Wählers auf der Wahlkarte nicht erkennbar sind,
+- 5. die Wahlkarte, außer im Fall des § 28 Abs. 6, nicht spätestens am Wahltag, 17.00 Uhr, bei einer Bezirkswahlbehörde eingelangt oder bis zu diesem Zeitpunkt in einem Wahllokal abgegeben worden ist,
+- 6. die Wahlkarte kein Wahlkuvert (§ 50 Abs. 1) enthält,
+- 7. die Wahlkarte nur ein anderes oder mehrere andere als das Wahlkuvert (§ 50 Abs. 1) enthält,
+- 8. die Wahlkarte zwei oder mehrere Wahlkuverts (§ 50 Abs. 1) enthält,
+- 9. das Wahlkuvert, abgesehen vom Aufdruck gemäß § 50 Abs. 1, beschriftet ist.
+(4) Nach Einlangen einer für eine Stimmabgabe mittels Briefwahl verwendeten Wahlkarte bei der Bezirkswahlbehörde hat der Bezirkswahlleiter, allenfalls unter Heranziehung von Hilfskräften, die Wahlkarte anhand des auf der Wahlkarte aufscheinenden Barcodes oder QR-Codes unter Zuhilfenahme der Datenverarbeitung ZeWaeR zu erfassen. Eine Wahlkarte ist unmittelbar nach der Erfassung in einem besonderen Behältnis amtlich unter Verschluss zu verwahren. Außerhalb von Statutarstädten hat die Bezirkswahlhörde am zweiten Tag vor dem Wahltag, nach 12.00 Uhr, anhand der Datenverarbeitung ZeWaeR die Anzahl der bei ihr im Postweg eingelangten oder hinterlegten Wahlkarten festzustellen und die Wahlkarten anschließend auf die Gemeinden ihres Zuständigkeitsbereichs aufzuteilen und an die Gemeindewahlbehörden unter Beifügung von durch die Datenverarbeitung ZeWaeR gebildeten Aufstellungen, bis 17.00 Uhr einlangend, in versiegelten Umschlägen zu übermitteln. Eine nach dieser Übermittlung eingelangte oder entgegengenommene Wahlkarte ist im Sinne des ersten Satzes zu erfassen und anschließend bis zur Auszählung (§ 72 Abs. 1) amtlich unter Verschluss zu verwahren. Durch Vereinbarung mit dem die Wahlkarten befördernden Universaldienstbetreiber ist dafür Sorge zu tragen, dass Wahlkarten, die bis zum Tag vor dem Wahltag, 9.00 Uhr, im Inland im Postweg versendet worden sind, der zuständigen Bezirkswahlbehörde am Wahltag, bis 17.00 Uhr, zugestellt werden. Die Vereinbarung hat auch eine zentrale Verrechnung der bei der Zustellung der Wahlkarten entstehenden Portokosten zu enthalten.
+(5) Am Wahltag hat die Gemeindewahlbehörde, möglichst vor Beginn der Wahlhandlung, gegebenenfalls die gemäß § 28 Abs. 6 gebildeten Umschläge durch Boten an die zuständigen Sprengelwahlbehörden zu übermitteln. Diese haben die Wahlkarten in ein gesondertes Behältnis zu legen, in dem auch die nach Abs. 2 dritter Satz eingelangten Wahlkarten aufzubewahren sind. Die Übermittlung der Umschläge entfällt, wenn diese einem Wahlsprengel zugeordnet sind, für den die Gemeindewahlbehörde als örtliche Wahlbehörde tätig wird.
+(6) Am Wahltag hat die Bezirkswahlbehörde von 8.00 bis 17.00 Uhr für die Entgegennahme von Wahlkarten Sorge zu tragen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40116103","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
+<!-- {"label":"§ 47","id":"NOR40250926","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Wahlzeugen**
-§ 47. (1) Zu jeder örtlichen Wahlbehörde und in jede besondere Wahlbehörde können von jeder Partei, deren Wahlvorschlag veröffentlicht wurde, zwei wahlberechtigte Wahlzeugen entsendet werden. Die Wahlzeugen sind der Bezirkswahlbehörde spätestens am zehnten Tag vor dem Wahltag durch den zustellungsbevollmächtigten Vertreter der Partei oder einer von diesem bevollmächtigten Person schriftlich namhaft zu machen; jeder Wahlzeuge erhält vom Gemeindewahlleiter, in Wien vom Leiter der Bezirkswahlbehörde, einen Eintrittschein, der ihn zum Eintritt in das Wahllokal ermächtigt und beim Betreten des Wahllokals der Wahlbehörde vorzuweisen ist.
+§ 47. (1) Zu jeder örtlichen Wahlbehörde und in jede besondere Wahlbehörde können von jeder Partei, deren Wahlvorschlag veröffentlicht wurde, zwei wahlberechtigte Wahlzeugen entsendet werden. Die Wahlzeugen sind der Bezirkswahlbehörde spätestens am zehnten Tag vor dem Wahltag durch den zustellungsbevollmächtigten Vertreter der Partei oder einer von diesem bevollmächtigten Person schriftlich namhaft zu machen. Der Austausch eines Wahlzeugen durch die für die Namhaftmachung befugten Personen ist bis zum dritten Tag vor dem Wahltag zulässig. Jeder Wahlzeuge erhält vom Gemeindewahlleiter, in Statutarstädten vom Bezirkswahlleiter, einen Eintrittschein, der ihn zum Eintritt in das Wahllokal ermächtigt und beim Betreten des Wahllokals der Wahlbehörde vorzuweisen ist.
 (2) Die Wahlzeugen haben lediglich als Vertrauensleute der wahlwerbenden Parteien zu fungieren; ein weiterer Einfluß auf den Gang der Wahlhandlung steht ihnen nicht zu. Den Wahlzeugen ist keine Verpflichtung zur Verschwiegenheit über ihnen aus ihrer Tätigkeit bekanntgewordenen Tatsachen auferlegt.
 
 ## § 48
-<!-- {"label":"§ 48","id":"NOR40116104","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
+<!-- {"label":"§ 48","id":"NOR40250927","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Leitung der Wahl, Ordnungsgewalt des Wahlleiters**
 § 48. (1) Die Leitung der Wahl steht unbeschadet des § 46 der Gemeindewahlbehörde, in Gemeinden, die in Wahlsprengel eingeteilt sind, den Sprengelwahlbehörden zu.
 (2) Der Wahlleiter hat für die Aufrechterhaltung der Ruhe und Ordnung bei der Wahlhandlung und für die Beachtung der Bestimmungen dieses Bundesgesetzes Sorge zu tragen. Überschreitungen des Wirkungskreises der Wahlbehörde hat er nicht zuzulassen.
-(3) Den Anordnungen des Wahlleiters ist von jedermann unbedingt Folge zu leisten. Die Nichtbefolgung der Anordnungen ist eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 218 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
+(3) Den Anordnungen des Wahlleiters zur Aufrechterhaltung der Ruhe und Ordnung bei der Wahlhandlung ist von jedermann unbedingt Folge zu leisten. Die Nichtbefolgung der Anordnungen ist eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 218 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
+(4) Die Organe des öffentlichen Sicherheitsdienstes haben auf Ersuchen des Wahlleiters bei Maßnahmen gemäß Abs. 3 im Rahmen der ihnen sonst zukommenden Aufgaben sowie durch Maßnahmen zur Einleitung und Sicherung des Verwaltungsstrafverfahrens mitzuwirken.
 
 ## § 49
 <!-- {"label":"§ 49","id":"NOR40152896","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
@@ -452,29 +466,31 @@ Der Ausschluss von der Wählbarkeit endet nach sechs Monaten. Die Frist beginnt,
 (3) Die Stimmabgabe beginnt damit, daß die Mitglieder der Wahlbehörde, ihre etwaigen Hilfskräfte, die Vertrauenspersonen und die Wahlzeugen ihre Stimme abgeben. Soweit sie im Wählerverzeichnis eines anderen Wahlsprengels eingetragen sind, können sie ihr Wahlrecht vor der Wahlbehörde, bei der sie Dienst verrichten, nur auf Grund einer Wahlkarte ausüben. Im übrigen gelten für die Ausübung des Wahlrechts durch Wahlkartenwähler die §§ 54 und 56.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40021136","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 50","id":"NOR40250928","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Wahlkuverts**
-§ 50. (1) Für die Wähler sind undurchsichtige Wahlkuverts zu verwenden.
+§ 50. (1) Für die Wähler sind blaue undurchsichtige Wahlkuverts zu verwenden, die auf der Lasche jeweils den Aufdruck „Bitte dieses Kuvert nicht zukleben!“ aufweisen.
 (2) Die Anbringung von Worten, Bemerkungen oder Zeichen auf den Wahlkuverts ist verboten. Die Übertretung dieses Verbotes ist, wenn darin keine strenger zu bestrafende Handlung gelegen ist, von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 218 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
+(3) Die Kosten der Herstellung der Wahlkuverts (Abs. 1) sowie für den Versand an die Bezirkswahlbehörden sind vom Bund zu tragen.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40088003","since":"2007-07-01","amended_by":"BGBl. I Nr. 28/2007"} -->
+<!-- {"label":"§ 51","id":"NOR40250929","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Betreten des Wahllokals**
-§ 51. (1) Ins Wahllokal dürfen außer der Wahlbehörde nur deren Hilfsorgane, die Wahlzeugen, die Wähler zum Zweck der Abgabe der Stimme, die allenfalls zur Aufrechterhaltung der Ruhe und Ordnung erforderlichen Amtspersonen, sowie akkreditierte Personen gemäß § 9a Abs. 3 zugelassen werden. Nach Abgabe der Stimme haben die Wähler das Wahllokal sofort zu verlassen.
+§ 51. (1) Ins Wahllokal dürfen außer der Wahlbehörde nur deren Hilfskräfte, die Vertrauenspersonen, die Wahlzeugen, die Wähler zum Zweck der Abgabe der Stimme, erforderliche Begleitpersonen von Wählern, Personen, die für sich oder andere Personen zur Stimmabgabe mittels Briefwahl verwendete Wahlkarten abgeben, die allenfalls zur Aufrechterhaltung der Ruhe und Ordnung erforderlichen Amtspersonen, sowie akkreditierte Personen gemäß § 9a Abs. 3 zugelassen werden. Nach Abgabe der Stimme haben die Wähler das Wahllokal sofort zu verlassen.
 (2) Akkreditierte Personen gemäß § 9a Abs. 3 haben sich bei Betreten des Wahllokals zu legitimieren. Danach hat der Wahlleiter die Zulassung der akkreditieren Personen anhand der von der Bundeswahlbehörde gemäß § 9a Abs. 3 übermittelten Liste zu überprüfen. Das Aufsuchen eines Wahllokals durch Wahlbeobachter ist in der Niederschrift festzuhalten.
 (3) Sofern es zur ungestörten Durchführung der Wahl erforderlich erscheint, kann der Wahlleiter verfügen, dass die Wähler nur einzeln in das Wahllokal eingelassen werden.
 
 ## § 52
-<!-- {"label":"§ 52","id":"NOR40021137","since":"2002-01-01","amended_by":"BGBl. I Nr. 98/2001"} -->
+<!-- {"label":"§ 52","id":"NOR40250930","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Persönliche Ausübung des Wahlrechts**
-§ 52. (1) Das Wahlrecht ist persönlich auszuüben; blinden oder schwer sehbehinderten Wählern sind seitens der Wahlbehörde geeignete Hilfsmittel zur Ermöglichung der selbständigen Wahlausübung zur Verfügung zu stellen. Körper- oder sinnesbehinderte Wähler dürfen sich von einer Person, die sie selbst auswählen können und gegenüber dem Wahlleiter bestätigen müssen, führen und sich bei der Wahlhandlung helfen lassen. Von diesen Fällen abgesehen, darf eine Wahlzelle jeweils nur von einer Person betreten werden.
-(2) Als körper- oder sinnesbehindert gelten Personen, denen die Ausfüllung des amtlichen Stimmzettels ohne fremde Hilfe nicht zugemutet werden kann.
-(3) Über die Zulässigkeit der Inanspruchnahme einer Begleitperson entscheidet im Zweifelsfall die Wahlbehörde. Jede Stimmabgabe mit Hilfe einer Begleitperson ist in der Niederschrift festzuhalten.
-(4) Wer sich fälschlich als blind, schwer sehbehindert oder gebrechlich ausgibt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 218 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
-(5) Über die Ausübung des Wahlrechts von Pfleglingen in Heil- und Pflegeanstalten enthält der § 58 die näheren Bestimmungen.
+§ 52. (1) Das Wahlrecht ist persönlich auszuüben; blinden oder schwer sehbehinderten Wählern sind seitens der Wahlbehörde als Hilfsmittel zur Ermöglichung der Wahlausübung Stimmzettel-Schablonen zur Verfügung zu stellen. Wähler mit Körperbehinderungen, Sinnesbehinderungen oder kognitiven Behinderungen dürfen sich von einer Person, die sie selbst auswählen können und gegenüber dem Wahlleiter bestätigen müssen, führen und sich bei der Wahlhandlung helfen lassen. Von diesen Fällen abgesehen, darf eine Wahlzelle jeweils nur von einer Person betreten werden.
+(2) Als körperbehindert, sinnesbehindert oder kognitiv behindert gelten Personen, denen die Ausfüllung des amtlichen Stimmzettels ohne fremde Hilfe nicht zugemutet werden kann.
+(3) Über die Zulässigkeit der Inanspruchnahme einer Begleitperson entscheidet im Zweifelsfall die Wahlbehörde. Jede Stimmabgabe mit Hilfe einer Begleitperson ist in der Niederschrift festzuhalten. Das Tätigwerden einer Person in ihrer Eigenschaft als Vertreter, insbesondere als Erwachsenenvertreter, ohne die vorgenommene Auswahl sowie die Bestätigung durch den Wähler (Abs. 1) sind nicht zulässig.
+(4) Wer sich fälschlich als körperbehindert, sinnesbehindert oder kognitiv behindert ausgibt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 218 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen.
+(5) Über die Ausübung des Wahlrechts von Personen mit Behandlungsbedarf oder Pflegebedarf in den in § 58 Abs. 1 erwähnten Einrichtungen enthält der § 58 die näheren Bestimmungen.
+(6) Für Wähler mit kognitiven Behinderungen ist eine schriftliche Information über den Wahlvorgang in leicht lesbarer Form herzustellen und jedenfalls im Weg der Gemeinden bereitzuhalten.
 
 ## § 53
 <!-- {"label":"§ 53","id":"NOR12015707","since":"1996-03-15"} -->
@@ -485,11 +501,11 @@ Der Ausschluss von der Wählbarkeit endet nach sechs Monaten. Die Frist beginnt,
 (3) Besitzt der Wähler eine Urkunde oder Bescheinigung der in Abs. 2 bezeichneten Art nicht, so ist er dennoch zur Stimmabgabe zuzulassen, wenn er der Mehrheit der Mitglieder der Wahlbehörde persönlich bekannt ist und kein Einspruch gemäß § 57 Abs. 1 erhoben wird. Dieser Umstand ist in der Niederschrift über den Wahlvorgang ausdrücklich zu vermerken.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40188398","since":"2017-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
+<!-- {"label":"§ 54","id":"NOR40250931","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Stimmabgabe**
-§ 54. (1) Für die Stimmabgabe hat sich der Wähler zunächst entsprechend auszuweisen. Ist er im Wählerverzeichnis eingetragen, so hat ihm der Wahlleiter das leere Wahlkuvert und den amtlichen Stimmzettel zu übergeben.
-(2) Dem Wahlkartenwähler hat der Wahlleiter anstelle des aus der Wahlkarte entnommenen verschließbaren beige-farbenen Wahlkuverts ein blaues Wahlkuvert sowie den der Wahlkarte entnommenen amtlichen Stimmzettel zu übergeben. Das verschließbare Wahlkuvert hat der Wahlleiter zu vernichten. Einem Wahlberechtigten, dem der mit der Wahlkarte ausgehändigte amtliche Stimmzettel nicht zur Verfügung steht, hat er einen amtlichen Stimmzettel auszufolgen.
+§ 54. (1) Für die Stimmabgabe hat sich der Wähler zunächst entsprechend auszuweisen (§ 53 und § 56 Abs. 1). Ist er im Wählerverzeichnis eingetragen, so hat ihm der Wahlleiter das leere Wahlkuvert und den amtlichen Stimmzettel zu übergeben.
+(2) Einem Wahlkartenwähler hat der Wahlleiter nach Öffnung des ihm von diesem zu übergebenden Briefumschlages (§ 27 Abs. 4) den inliegenden amtlichen Stimmzettel samt dem Wahlkuvert (§ 50 Abs. 1) auszuhändigen. Einem Wahlberechtigten, dem der mit der Wahlkarte ausgehändigte amtliche Stimmzettel nicht zur Verfügung steht, hat er einen amtlichen Stimmzettel auszufolgen. Gleiches gilt für das Wahlkuvert.
 (3) Der Wahlleiter hat den Wähler anzuweisen, sich in die Wahlzelle zu begeben. Dort hat der Wähler den amtlichen Stimmzettel auszufüllen und ihn in das Wahlkuvert zu legen. Anschließend hat der Wähler aus der Wahlzelle zu treten und das Wahlkuvert ungeöffnet in die Wahlurne zu legen. Will er das nicht, so hat er das Wahlkuvert dem Wahlleiter zu übergeben, worauf dieser das Wahlkuvert in die Wahlurne zu legen hat.
 (4) Ist dem Wähler beim Ausfüllen des amtlichen Stimmzettels ein Fehler unterlaufen, so ist ihm auf sein Verlangen ein weiterer amtlicher Stimmzettel auszufolgen. Der Wähler hat den ihm zuerst ausgehändigten amtlichen Stimmzettel vor der Wahlbehörde durch Zerreißen unbrauchbar zu machen und zwecks Wahrung des Wahlgeheimnisses mit sich zu nehmen.
 (5) Die Aushändigung eines weiteren amtlichen Stimmzettels ist in jedem Fall im Abstimmungsverzeichnis festzuhalten.
@@ -502,57 +518,56 @@ Der Ausschluss von der Wählbarkeit endet nach sechs Monaten. Die Frist beginnt,
 - 6. Bei Ausfall einer der das elektronisch geführte Abstimmungsverzeichnis unterstützenden EDV-Komponenten ist die Wahlhandlung zu unterbrechen. Die nicht auf zuvor erstellten Ausdrucken aufscheinenden Namen der Wahlberechtigten sind anhand des Wählerverzeichnisses zu rekonstruieren und in ein Abstimmungsverzeichnis in Papierform (Muster Anlage 4) einzutragen. Danach ist die Wahlhandlung ohne Heranziehung des elektronisch geführten Abstimmungsverzeichnisses fortzusetzen.
 
 ## § 55
-<!-- {"label":"§ 55","id":"NOR40245525","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
+<!-- {"label":"§ 55","id":"NOR40250932","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Vermerke im Abstimmungsverzeichnis und im Wählerverzeichnis durch die Wahlbehörde**
-§ 55. (1) Der Name des Wählers, der seine Stimme abgibt, wird von einem Beisitzer in das Abstimmungsverzeichnis unter fortlaufender Zahl und unter Beisetzung der fortlaufenden Zahl des Wählerverzeichnisses eingetragen oder dementsprechend in einem elektronischen geführten Abstimmungsverzeichnis erfasst. Gleichzeitig wird sein Name von einem zweiten Beisitzer im Wählerverzeichnis abgestrichen.
-(2) Die fortlaufende Zahl des Abstimmungsverzeichnisses wird von dem zweiten Beisitzer in der Rubrik „Abgegebene Stimme“ des Wählerverzeichnisses an entsprechender Stelle vermerkt.
+§ 55. Der Name des Wählers, der seine Stimme abgibt, wird von einem Beisitzer in das Abstimmungsverzeichnis unter fortlaufender Zahl und unter Beisetzung der fortlaufenden Zahl des Wählerverzeichnisses eingetragen oder dementsprechend in einem elektronischen geführten Abstimmungsverzeichnis erfasst. Gleichzeitig wird die fortlaufende Zahl des Abstimmungsverzeichnisses von einem zweiten Beisitzer in der Rubrik „Abgegebene Stimme“ des Wählerverzeichnisses an entsprechender Stelle vermerkt.
 
 ## § 56
-<!-- {"label":"§ 56","id":"NOR40161133","since":"2014-02-18","amended_by":"BGBl. I Nr. 9/2014"} -->
+<!-- {"label":"§ 56","id":"NOR40250933","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Vorgang bei Wahlkartenwählern**
-§ 56. (1) Wähler, denen eine Wahlkarte ausgestellt wurde, haben neben der Wahlkarte auch noch eine der im § 53 Abs. 2 angeführten Urkunden oder amtlichen Bescheinigungen vorzuweisen, aus der sich die Identität mit der in der Wahlkarte bezeichneten Person ergibt. Die Namen von Wahlkartenwählern sind, sofern es sich nicht um Wahlkartenwähler nach Abs. 2 handelt, am Schluß des Wählerverzeichnisses unter fortlaufenden Zahlen einzutragen und in der Niederschrift über den Wahlvorgang anzumerken. Die Wahlkarte ist dem Wähler abzunehmen, mit der fortlaufenden Zahl des Wählerverzeichnisses zu versehen und der Niederschrift anzuschließen. Wurde ein Wahllokal nur für Wahlkartenwähler bestimmt, so ist die fortlaufende Zahl des Abstimmungsverzeichnisses auf der Wahlkarte zu vermerken.
+§ 56. (1) Wähler, denen eine Wahlkarte ausgestellt wurde, haben neben der Wahlkarte auch noch eine der im § 53 Abs. 2 angeführten Urkunden oder amtlichen Bescheinigungen vorzuweisen, aus der sich die Identität mit der in der Wahlkarte bezeichneten Person ergibt. Die Namen von Wahlkartenwählern sind, sofern es sich nicht um Wahlkartenwähler nach Abs. 2 handelt, am Schluß des Wählerverzeichnisses unter fortlaufenden Zahlen einzutragen und in der Niederschrift über den Wahlvorgang anzumerken. Die Wahlkarte ist dem Wähler abzunehmen, mit der fortlaufenden Zahl des Wählerverzeichnisses zu versehen und der Niederschrift anzuschließen.
 (2) Erscheint ein Wahlkartenwähler vor der nach seiner ursprünglichen Eintragung im Wählerverzeichnis zuständigen Wahlbehörde, um sein Wahlrecht auszuüben, so hat er unter Verwendung des ihm bereits mit der Wahlkarte ausgefolgten amtlichen Stimmzettels und unter Beachtung der übrigen Bestimmungen dieses Bundesgesetzes seine Stimme abzugeben, nachdem er die Wahlkarte der Wahlbehörde übergeben hat.
 (3) In jedem Wahllokal sind während der Öffnungszeiten Wahlkarten, die zur Stimmabgabe mittels Briefwahl verwendet worden sind, zum Zweck der Weiterleitung an die übergeordnete Bezirkswahlbehörde (§ 67 Abs. 3 Z 10) entgegenzunehmen. Dies gilt auch für Wahlsprengel, die gemäß § 58 Abs. 1 eingerichtet sind, sowie für Wahlbehörden, die gemäß § 59 Abs. 1 eingerichtet sind.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR12015711","since":"1996-03-15"} -->
+<!-- {"label":"§ 57","id":"NOR40250934","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Stimmabgabe bei Zweifel über die Identität des Wählers**
-§ 57. (1) Eine Entscheidung über die Zulassung zur Stimmabgabe steht der Wahlbehörde nur dann zu, wenn sich bei der Stimmabgabe über die Identität des Wählers Zweifel ergeben. Gegen die Zulassung der Stimmabgabe aus diesem Grund kann von den Mitgliedern der Wahlbehörde und den Wahlzeugen sowie von den allenfalls im Wahllokal anwesenden Wählern nur so lange Einspruch erhoben werden, als die Person, deren Wahlberechtigung angefochten wird, ihre Stimme nicht abgegeben hat.
+§ 57. (1) Eine Entscheidung über die Zulassung zur Stimmabgabe steht der Wahlbehörde nur dann zu, wenn sich bei der Stimmabgabe über die Identität des Wählers Zweifel ergeben. Gegen die Zulassung der Stimmabgabe aus diesem Grund kann von den Mitgliedern der Wahlbehörde, den Vertrauenspersonen und den Wahlzeugen sowie von den allenfalls im Wahllokal anwesenden Wählern nur so lange Einspruch erhoben werden, als die Person, deren Wahlberechtigung angefochten wird, ihre Stimme nicht abgegeben hat.
 (2) Die Entscheidung der Wahlbehörde muß vor Fortsetzung der Wahlhandlung erfolgen. Sie ist endgültig.
 
 ## § 58
-<!-- {"label":"§ 58","id":"NOR40088007","since":"2007-07-01","amended_by":"BGBl. I Nr. 28/2007"} -->
+<!-- {"label":"§ 58","id":"NOR40250935","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
-**Ausübung des Wahlrechts von Pfleglingen in Heil- und Pflegeanstalten**
-§ 58. (1) Um den in öffentlichen oder privaten Heil- und Pflegeanstalten untergebrachten Pfleglingen die Ausübung des Wahlrechts zu erleichtern, kann die Gemeindewahlbehörde, in Wien der Magistrat, für den örtlichen Bereich des Anstaltsgebäudes einen oder mehrere besondere Wahlsprengel errichten. Die §§ 39 bis 41 sind hierbei zu beachten. Die Entgegennahme von Wahlkartenstimmen, die von anderen in Heil- und Pflegeanstalten anwesenden Personen abgegeben werden, ist zulässig.
-(2) Werden Wahlsprengel gemäß Abs. 1 errichtet, so haben die gehfähigen Pfleglinge ihr Wahlrecht in den Wahllokalen der nach Abs. 1 zuständigen Sprengelwahlbehörden auszuüben. Das gleiche gilt für gehfähige Pfleglinge, die ihre Stimme mittels Wahlkarte abgeben.
-(3) Die nach Abs. 1 zuständige Sprengelwahlbehörde kann sich mit ihren Hilfsorganen und den Wahlzeugen zum Zweck der Entgegennahme der Stimmen bettlägeriger Pfleglinge auch in deren Liegeräume begeben. Hierbei ist durch entsprechende Einrichtungen (zum Beispiel Aufstellen eines Wandschirms und dergleichen) vorzusorgen, daß der Pflegling unbeobachtet von allen anderen im Liegeraum befindlichen Personen seinen amtlichen Stimmzettel ausfüllen und in das ihm vom Wahlleiter zu übergebende Wahlkuvert einlegen kann.
-(4) Im übrigen sind auch bei der Ausübung des Wahlrechts nach den Abs. 2 und 3 die Bestimmungen dieses Bundesgesetzes, insbesondere die der §§ 27 und 28 sowie 54 und 56 über die Teilnahme an der Wahl und die Ausübung des Wahlrechts mittels Wahlkarten zu beachten.
+**Ausübung des Wahlrechts von Personen mit Behandlungsbedarf oder Pflegebedarf in Heil- und Pflegeanstalten einschließlich Alten- und Pflegeheimen sowie Wohneinrichtungen der Behinderten- und Jugendhilfe**
+§ 58. (1) Um den in öffentlichen oder privaten Heil- und Pflegeanstalten einschließlich Alten- und Pflegeheimen sowie Wohneinrichtungen der Behinderten- und Jugendhilfe untergebrachten Personen mit Behandlungsbedarf oder Pflegebedarf die Ausübung des Wahlrechts zu erleichtern, kann die Gemeindewahlbehörde, in Wien der Magistrat, für den örtlichen Bereich des Anstaltsgebäudes einen oder mehrere besondere Wahlsprengel errichten. Die Bestimmungen der §§ 39 bis 41 sind hierbei sinngemäß zu beachten. Die Entgegennahme von Wahlkartenstimmen, die von anderen anwesenden Personen abgegeben werden, ist zulässig.
+(2) Werden Wahlsprengel gemäß Abs. 1 errichtet, so haben mobile Personen mit Behandlungsbedarf oder Pflegebedarf ihr Wahlrecht in den Wahllokalen der nach Abs. 1 zuständigen Sprengelwahlbehörden auszuüben. Das gleiche gilt für mobile Personen mit Behandlungsbedarf oder Pflegebedarf, die ihre Stimme mittels Wahlkarte abgeben.
+(3) Die nach Abs. 1 zuständige Sprengelwahlbehörde kann sich mit ihren Hilfskräften, den Vertrauenspersonen und den Wahlzeugen zum Zweck der Entgegennahme der Stimmen von Personen mit Behandlungsbedarf oder Pflegebedarf, die in ihrer Mobilität eingeschränkt sind, auch in deren Liegeräume begeben. Hierbei ist durch entsprechende Einrichtungen (zum Beispiel Aufstellen eines Wandschirmes und dergleichen) vorzusorgen, dass die Person mit Behandlungsbedarf oder Pflegebedarf unbeobachtet von allen anderen im Liegeraum befindlichen Personen ihren Stimmzettel ausfüllen und in das ihr vom Wahlleiter zu übergebende Wahlkuvert einlegen kann.
+(4) Im Übrigen sind auch bei der Ausübung des Wahlrechts nach den Abs. 2 und 3 die Bestimmungen dieses Bundesgesetzes, insbesondere die der §§ 27 und 28 sowie 54 und 56 über die Teilnahme an der Wahl und die Ausübung des Wahlrechts mittels Wahlkarten zu beachten
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40088008","since":"2007-07-01","amended_by":"BGBl. I Nr. 28/2007"} -->
+<!-- {"label":"§ 59","id":"NOR40250936","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
-**Ausübung des Wahlrechts durch bettlägerige oder in ihrer Freiheit beschränkte Wahlkartenwähler**
-§ 59. (1) Um Wahlberechtigten, die auf Grund eines Antrages gemäß § 26 Abs. 2 eine Wahlkarte besitzen, die Ausübung des Wahlrechts zu erleichtern, haben die Gemeinden der Wahlbehörden, in Wien der Magistrat, spätestens am 21. Tag vor dem Wahltag besondere Wahlbehörden einzurichten, die diese Personen während der festgesetzten Wahlzeit aufsuchen. Das Beisein von Wahlzeugen sowie von höchstens zwei akkreditierten Personen gemäß § 9a Abs. 3 ist zulässig. Die Bestimmungen der §§ 39 bis 41 sind sinngemäß zu beachten.
-(2) Bei Ausübung des Wahlrechts vor den besonderen Wahlbehörden ist § 58 Abs. 3 und 4 anzuwenden. Die Entgegennahme von Wahlkartenstimmen, die bei der Stimmabgabe durch bettlägerige oder in ihrer Freiheit beschränkte Wahlkartenwähler von anderen anwesenden Personen abgegeben werden, ist zulässig.
-(3) Die Stimmzettelprüfung durch die besonderen Wahlbehörden umfaßt nur die im § 66 Abs. 2 bestimmte Feststellung. Hinsichtlich der Niederschrift der besonderen Wahlbehörden ist § 67 Abs. 2 Z 1 bis 9, Abs. 3 Z 1 bis 4 und 7 sowie Abs. 4 anzuwenden.
-(4) Die Gemeindewahlbehörden, in Wien der Magistrat, haben unter Bedachtnahme auf die Wahrung des Wahlgeheimnisses jene Wahlbehörde zu bestimmen, welche das Wahlergebnis der besonderen Wahlbehörden festzustellen hat. Diese Wahlbehörde hat sodann die ungeöffnet übernommenen Wahlkuverts der bettlägerigen oder in ihrer Freiheit beschränkten Wähler in die Feststellung ihres eigenen Wahlergebnisses ununterscheidbar einzubeziehen. Die Wahlakten einschließlich der Niederschriften der besonderen Wahlbehörden sind von diesen der feststellenden Wahlbehörde unverzüglich zu überbringen und bilden einen Teil deren Wahlaktes.
+**Ausübung des Wahlrechts durch in ihrer Mobilität eingeschränkte oder in ihrer Freiheit beschränkte Wahlkartenwähler**
+§ 59. (1) Um Wahlberechtigten, die auf Grund eines Antrages gemäß § 26 Abs. 2 eine Wahlkarte besitzen, die Ausübung des Wahlrechts zu erleichtern, haben die Gemeinden der Wahlbehörden, in Wien der Magistrat, spätestens am 21. Tag vor dem Wahltag besondere Wahlbehörden einzurichten, die diese Personen während der festgesetzten Wahlzeit aufsuchen. Die Zusammensetzung der besonderen Wahlbehörde entspricht jener der Sprengelwahlbehörde. Das Beisein von Wahlzeugen sowie von höchstens zwei akkreditierten Personen gemäß § 9a Abs. 3 ist zulässig. Die Bestimmungen der §§ 39 bis 41 sind sinngemäß zu beachten.
+(2) Bei Ausübung des Wahlrechts vor den besonderen Wahlbehörden ist § 58 Abs. 3 und 4 anzuwenden. Die Entgegennahme von Wahlkartenstimmen, die bei der Stimmabgabe durch in ihrer Mobilität eingeschränkte oder in ihrer Freiheit beschränkte Wahlkartenwähler von anderen anwesenden Personen abgegeben werden, ist zulässig.
+(3) Die bei den Wahlhandlungen abgegebenen Wahlkuverts (§ 50 Abs. 1) sind gegebenenfalls nach Wahlsprengeln getrennt in versiegelte Behältnisse zu legen. Die Stimmzettelprüfung durch die besonderen Wahlbehörden umfasst lediglich die im § 66 Abs. 2 bestimmte Feststellung. Hinsichtlich der Niederschrift der besonderen Wahlbehörden ist § 67 Abs. 2 Z 1 bis 9, Abs. 3 Z 1 bis 4 und 7 sowie Abs. 4 anzuwenden.
+(4) Die Gemeindewahlbehörden, in Wien der Magistrat, haben eine oder mehrere Wahlbehörden zu bestimmen, die die Wahlkuverts von Stimmabgaben vor der besonderen Wahlbehörde in die Feststellungen des Ergebnisses miteinzubeziehen hat. Die besondere Wahlbehörde hat die versiegelten Behältnisse der jeweils zuständigen Wahlbehörde zu übergeben und diese Vorgänge in der Niederschrift der besonderen Wahlbehörde festzuhalten. Die jeweils zuständige Wahlbehörde hat sodann nach Öffnung des versiegelten Behältnisses die ungeöffnet übernommenen Wahlkuverts der in ihrer Mobilität eingeschränkten oder in ihrer Freiheit beschränkten Wähler in die Feststellung ihres eigenen Wahlergebnisses ununterscheidbar einzubeziehen. Die Wahlakten einschließlich der Niederschriften der besonderen Wahlbehörden bilden einen Teil des Wahlaktes der Gemeindewahlbehörde.
 
 ## § 60
-<!-- {"label":"§ 60","id":"NOR12015714","since":"1996-03-15"} -->
+<!-- {"label":"§ 60","id":"NOR40250937","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Ausübung des Wahlrechts von in ihrer Freiheit beschränkten Wahlberechtigten**
-§ 60. Um den in gerichtlichen Gefangenenhäusern, Strafvollzugsanstalten, im Maßnahmenvollzug oder in Hafträumen Untergebrachten die Ausübung des Wahlrechts zu erleichtern, kann die Gemeindewahlbehörde, in Wien der Magistrat, für den örtlichen Unterbringungsbereich einen oder mehrere besondere Wahlsprengel errichten. Im übrigen sind die Bestimmungen für die Ausübung des Wahlrechts von Pfleglingen in Heil- und Pflegeanstalten (§ 58) zu beachten.
+§ 60. Um den in gerichtlichen Gefangenenhäusern, Strafvollzugsanstalten, im Maßnahmenvollzug oder in Hafträumen Untergebrachten die Ausübung des Wahlrechts zu erleichtern, kann die Gemeindewahlbehörde, in Wien der Magistrat, für den örtlichen Unterbringungsbereich einen oder mehrere besondere Wahlsprengel errichten. Im Übrigen sind die Bestimmungen für die Ausübung des Wahlrechts von Personen mit Behandlungsbedarf oder Pflegebedarf (§ 58) sinngemäß zu beachten.
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40152899","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
+<!-- {"label":"§ 61","id":"NOR40250938","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Amtlicher Stimmzettel**
 § 61. (1) Zur Stimmabgabe darf nur der amtliche Stimmzettel übergeben werden.
-(2) Der amtliche Stimmzettel hat für jede wahlwerbende Partei eine gleich große Zeile vorzusehen. Sie hat die Listennummer, einen Kreis, die Parteibezeichnung einschließlich der Kurzbezeichnung sowie einen freien Raum zur Eintragung des Namens oder der Reihungsnummer eines Bewerbers der gewählten Parteiliste, im Übrigen aber unter Berücksichtigung der gemäß § 36 erfolgten Veröffentlichung die aus dem Muster Anlage 5 ersichtlichen Angaben zu enthalten. Der amtliche Stimmzettel darf nur auf Anordnung der Bundeswahlbehörde hergestellt werden.
+(2) Der amtliche Stimmzettel hat für jede wahlwerbende Partei eine gleich große Zeile vorzusehen. Sie hat die Listennummer, einen Kreis, die Parteibezeichnung einschließlich der Kurzbezeichnung sowie einen freien Raum zur Eintragung des Namens oder der Reihungsnummer eines Bewerbers der gewählten Parteiliste, im Übrigen aber unter Berücksichtigung der gemäß § 36 erfolgten Veröffentlichung die aus dem Muster Anlage 5 ersichtlichen Angaben zu enthalten. Die rechte obere Ecke ist im Winkel von 45 Grad abzuschneiden. Der amtliche Stimmzettel darf nur auf Anordnung der Bundeswahlbehörde hergestellt werden.
 (3) Die Größe des amtlichen Stimmzettels hat sich nach der Anzahl der zu berücksichtigenden Listennummern zu richten. Das Ausmaß hat zumindest dem Format DIN A4 zu entsprechen. Es sind für alle Parteibezeichnungen die gleiche Größe der Rechtecke und der Druckbuchstaben, für die allfälligen Kurzbezeichnungen einheitlich größtmögliche Druckbuchstaben zu verwenden. Bei mehr als dreizeiligen Parteibezeichnungen kann die Größe der Druckbuchstaben dem zur Verfügung stehenden Raum entsprechend angepaßt werden. Das Wort „Liste“ ist klein zu drucken. Für die Listennummern können einheitlich größere Ziffern verwendet werden. Die Farbe aller Aufdrucke hat ausschließlich schwarz zu sein. Die Trennungslinien der Rechtecke und die Kreise haben in gleicher Stärke ausgeführt zu werden.
 (4) Die Bundeswahlbehörde hat die amtlichen Stimmzettel den Sprengelwahlbehörden in Wien über die Landeswahlbehörde, den Gemeinde- und Sprengelwahlbehörden außerhalb Wiens über die Bezirkshauptmannschaft und die Gemeinde, bei Städten mit eigenem Statut über diese, entsprechend der endgültigen Zahl der Wahlberechtigten im Bereich der Wahlbehörde zuzüglich einer Reserve von 15 Prozent zu übermitteln. Eine weitere Reserve von 5 Prozent ist der Bezirksverwaltungsbehörde für den allfälligen zusätzlichen Bedarf der Wahlbehörden am Wahltag zur Verfügung zu stellen. Die amtlichen Stimmzettel sind jeweils gegen eine in zweifacher Ausfertigung herzustellende Empfangsbestätigung auszufolgen. Hierbei ist eine Ausfertigung für den Übergeber, die zweite Ausfertigung für den Übernehmer bestimmt.
 (5) Wer unbefugt amtliche Stimmzettel oder wer den amtlichen Stimmzetteln gleiche oder ähnliche Stimmzettel in Auftrag gibt, herstellt, vertreibt oder verteilt, begeht eine Verwaltungsübertretung und ist, wenn darin keine strenger zu bestrafende Handlung gelegen ist, von der Bezirksverwaltungsbehörde mit Geldstrafe bis zu 218 Euro, im Fall der Uneinbringlichkeit mit Ersatzfreiheitsstrafe bis zu zwei Wochen zu bestrafen. Hierbei können unbefugt hergestellte amtliche Stimmzettel oder Stimmzettel, die einem amtlichen Stimmzettel gleichen oder ähnlich sind, für verfallen erklärt werden, ohne Rücksicht darauf, wem sie gehören.
@@ -584,7 +599,7 @@ Der Ausschluss von der Wählbarkeit endet nach sechs Monaten. Die Frist beginnt,
 (2) Sonstige nichtamtliche Stimmzettel, die sich neben einem gültig ausgefüllten amtlichen Stimmzettel im Wahlkuvert befinden, beeinträchtigen die Gültigkeit des amtlichen Stimmzettels nicht.
 
 ## § 65
-<!-- {"label":"§ 65","id":"NOR12015719","since":"1996-03-15"} -->
+<!-- {"label":"§ 65","id":"NOR40256586","since":"2024-01-01","amended_by":"BGBl. I Nr. 130/2023"} -->
 
 **Ungültige Stimmzettel**
 § 65. (1) Der Stimmzettel ist ungültig, wenn
@@ -599,21 +614,22 @@ Der Ausschluss von der Wählbarkeit endet nach sechs Monaten. Die Frist beginnt,
 (3) Worte, Bemerkungen oder Zeichen, die auf dem amtlichen Stimmzettel außer zur Kennzeichnung der wahlwerbenden Partei oder der Bezeichnung eines Bewerbers angebracht wurden, beeinträchtigen die Gültigkeit eines Stimmzettels nicht, wenn sich hierdurch nicht einer der angeführten Ungültigkeitsgründe ergibt. Im Wahlkuvert befindliche Beilagen aller Art beeinträchtigen die Gültigkeit des amtlichen Stimmzettels nicht.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40116106","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
+<!-- {"label":"§ 66","id":"NOR40250940","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Stimmzettelprüfung, Stimmenzählung**
-§ 66. (1) Wenn die für die Wahlhandlung festgesetzte Zeit abgelaufen ist und alle bis dahin im Wahllokal oder in dem von der Wahlbehörde bestimmten Warteraum erschienenen Wähler gestimmt haben, erklärt die Wahlbehörde die Stimmabgabe für geschlossen. Nach Abschluss der Stimmabgabe ist das Wahllokal, in welchem nur die Mitglieder der Wahlbehörde, deren Hilfsorgane, die Vertrauenspersonen gemäß § 6, die Wahlzeugen sowie die akkreditierten Personen gemäß § 9a Abs. 3 verbleiben dürfen, zu schließen.
+§ 66. (1) Wenn die für die Wahlhandlung festgesetzte Zeit abgelaufen ist und alle bis dahin im Wahllokal oder in dem von der Wahlbehörde bestimmten Warteraum erschienenen Wähler gestimmt haben, erklärt die Wahlbehörde die Stimmabgabe für geschlossen. Nach Abschluss der Stimmabgabe ist das Wahllokal, in welchem nur die Mitglieder der Wahlbehörde, deren Hilfskräfte, die Vertrauenspersonen gemäß § 6, die Wahlzeugen sowie die akkreditierten Personen gemäß § 9a Abs. 3 verbleiben dürfen, zu schließen.
 (2) Die Wahlbehörde stellt unter Berücksichtigung der im Abstimmungsverzeichnis vermerkten allfälligen zusätzlichen Angaben zuerst fest, wieviele amtliche Stimmzettel insgesamt ausgegeben wurden, und überprüft, ob diese Anzahl zusammen mit dem noch verbleibenden nicht ausgegebenen Rest die Zahl der vor der Wahlhandlung übernommenen Stimmzettel ergibt.
-(3) Hierauf hat die Wahlbehörde die abgegebenen Wahlkuverts zu öffnen, die Stimmzettel zu entnehmen, deren Gültigkeit zu prüfen, die ungültigen Stimmzettel mit fortlaufenden Nummern zu versehen und festzustellen:
+(3) Danach prüft die Wahlbehörde die Wahlkarten aus den gemäß § 28 Abs. 6 gebildeten Umschlägen, allenfalls unter Heranziehung von Hilfskräften, auf Nichtigkeitsgründe nach § 46 Abs. 3 Z 1 bis 4. Wahlkarten, bei denen ein solcher Nichtigkeitsgrund vorliegt, dürfen in die Ergebnisermittlung nicht miteinbezogen werden. Danach öffnet die Wahlbehörde, allenfalls unter Heranziehung von Hilfskräften, die Wahlkarten. Wahlkarten, bei denen ein Nichtigkeitsgrund gemäß § 46 Abs. 3 Z 6 bis 9 vorliegt, dürfen in die Ergebnisermittlung ebenfalls nicht miteinbezogen werden. Die Wahlbehörde legt die Wahlkuverts der miteinzubeziehenden Wahlkarten in die Wahlurne. Nicht miteinzubeziehende Wahlkarten sind dem Wahlakt unter Verschluss beizufügen. Die Gründe für das Nicht-Miteinbeziehen der Wahlkarten sind in der Niederschrift (§ 67) unter Heranziehung der Aufstellungen gemäß § 28 Abs. 6 vorletzter Satz festzuhalten.
+(4) Die Wahlbehörde hat die Wahlurne zu entleeren und die Wahlkuverts gründlich zu mischen. Hierauf hat die Wahlbehörde die abgegebenen Wahlkuverts zu öffnen, die Stimmzettel zu entnehmen, deren Gültigkeit zu prüfen, die ungültigen Stimmzettel mit fortlaufenden Nummern zu versehen und festzustellen:
 - 1. die Gesamtsumme der abgegebenen gültigen und ungültigen Stimmen,
 - 2. die Summe der abgegebenen ungültigen Stimmen,
 - 3. die Summe der abgegebenen gültigen Stimmen,
 - 4. die auf die einzelnen Parteien entfallenden abgegebenen gültigen Stimmen (Parteisummen).
-(4) Die nach Abs. 3 getroffenen Feststellungen sind sofort in der Niederschrift zu beurkunden und in den Gemeinden außerhalb Wiens, die in Wahlsprengel eingeteilt sind, der Gemeindewahlbehörde, in den übrigen Gemeinden sowie in Wien der Bezirkswahlbehörde, auf die schnellste Art bekanntzugeben (Sofortmeldung).
-(5) Danach hat die Wahlbehörde die auf jeden Bewerber eines auf einer Parteiliste veröffentlichten Wahlvorschlages entfallenden Vorzugsstimmen zu ermitteln und in einem Vorzugsstimmenprotokoll festzuhalten.
+(5) Die nach Abs. 4 getroffenen Feststellungen sind sofort in der Niederschrift zu beurkunden und in den Gemeinden, die in Wahlsprengel eingeteilt sind, der Gemeindewahlbehörde, in den übrigen Gemeinden der Bezirkswahlbehörde, auf die schnellste Art bekanntzugeben (Sofortmeldung).
+(6) Danach hat die Wahlbehörde die auf jeden Bewerber eines auf einer Parteiliste veröffentlichten Wahlvorschlages entfallenden Vorzugsstimmen zu ermitteln und in einem Vorzugsstimmenprotokoll festzuhalten.
 
 ## § 67
-<!-- {"label":"§ 67","id":"NOR40161134","since":"2014-02-18","amended_by":"BGBl. I Nr. 9/2014"} -->
+<!-- {"label":"§ 67","id":"NOR40250941","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Niederschrift**
 § 67. (1) Die Wahlbehörde hat hierauf den Wahlvorgang und das örtliche Wahlergebnis in einer Niederschrift zu beurkunden.
@@ -627,7 +643,7 @@ Der Ausschluss von der Wählbarkeit endet nach sechs Monaten. Die Frist beginnt,
 - 7. die Namen der Wahlkartenwähler;
 - 8. die Beschlüsse der Wahlbehörde über die Zulassung oder Nichtzulassung von Wählern zur Stimmabgabe (§ 57);
 - 9. sonstige Beschlüsse der Wahlbehörde, die während der Wahlhandlung gefasst wurden (zB Unterbrechung der Wahlhandlung);
-- 10. die Zahl der gemäß § 56 Abs. 3 entgegengenommenen Wahlkarten, die zur Stimmabgabe mittels Briefwahl verwendet worden sind, getrennt nach Stimmbezirken.
+- 10. gegebenenfalls die Zahl der gemäß § 56 Abs. 3 entgegengenommenen Wahlkarten, die zur Stimmabgabe mittels Briefwahl verwendet worden sind, getrennt nach Stimmbezirken sowie gegebenenfalls die Zahl der gemäß § 28 Abs. 5 entgegengenommenen Wahlkarten.
 (3) Der Niederschrift sind anzuschließen:
 - 1. das Wählerverzeichnis;
 - 2. das Abstimmungsverzeichnis;
@@ -636,61 +652,61 @@ Der Ausschluss von der Wählbarkeit endet nach sechs Monaten. Die Frist beginnt,
 - 5. die ungültigen Stimmzettel, die in abgesonderten Umschlägen mit entsprechenden Aufschriften zu verpacken sind;
 - 6. die gültigen Stimmzettel, die je nach Listennummern der Parteien und innerhalb dieser Reihenfolge nach Stimmzetteln mit und ohne vergebene Vorzugsstimmen in abgesonderten Umschlägen mit entsprechenden Aufschriften zu verpacken sind;
 - 7. die nicht zur Ausgabe gelangten amtlichen Stimmzettel, die ebenfalls in abgesonderten Umschlägen mit entsprechenden Aufschriften zu verpacken sind;
-- 8. die gemäß § 66 Abs. 5 ausgefüllten Vorzugsstimmenprotokolle;
+- 8. die gemäß § 66 Abs. 6 ausgefüllten Vorzugsstimmenprotokolle;
 - 9. gegebenenfalls Unterlagen gemäß § 27 Abs. 6 und Abs. 7 sowie nicht behobene Wahlkarten gemäß § 27 Abs. 8;
-- 10. die gemäß § 56 Abs. 3 entgegengenommenen Wahlkarten, die zur Stimmabgabe mittels Briefwahl verwendet worden sind.
+- 10. gegebenenfalls die gemäß § 56 Abs. 3 entgegengenommenen Wahlkarten, die zur Stimmabgabe mittels Briefwahl verwendet worden sind sowie gegebenenfalls die gemäß § 28 Abs. 5 entgegengenommenen Wahlkarten.
 (4) Die Niederschrift ist hierauf von den Mitgliedern der Wahlbehörde zu unterfertigen. Wird sie nicht von allen Mitgliedern unterfertigt, so ist der Grund hierfür anzugeben.
 (5) Mit dem Unterfertigen der Niederschrift ist die Wahlhandlung beendet. Die Niederschrift samt ihren Beilagen bildet den Wahlakt der Wahlbehörde.
 (6) Auf Wunsch hat der Wahlleiter allenfalls anwesenden Wahlbeobachtern (§ 9a Abs. 1) eine von ihm unterfertigte Zusammenstellung des Stimmenergebnisses der örtlichen Wahlbehörde auszufolgen.
 (7) Die gemäß § 56 Abs. 3 entgegengenommenen Wahlkarten, die zur Stimmabgabe mittels Briefwahl verwendet worden sind, sind vorab an die übergeordnete Bezirkswahlbehörde zu übermitteln, wenn nicht sichergestellt ist, dass sie am ersten Tag nach dem Wahltag vor 9.00 Uhr mit der Niederschrift einlangen.
 
 ## § 68
-<!-- {"label":"§ 68","id":"NOR40245526","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
+<!-- {"label":"§ 68","id":"NOR40250942","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Zusammenrechnung der Sprengelergebnisse außerhalb von Wien**
-§ 68. (1) In Gemeinden außerhalb von Wien, die in Wahlsprengel eingeteilt sind, haben die Gemeindewahlbehörden die ihnen von den Sprengelwahlbehörden gemäß § 66 Abs. 4 bekanntgegebenen Ergebnisse für den Gesamtbereich der Gemeinde zusammenzurechnen und die so ermittelten Feststellungen der Bezirkswahlbehörde unverzüglich auf die schnellste Art, gegebenenfalls durch Boten, bekanntzugeben (Sofortmeldung).
-(2) Die Sprengelwahlbehörden in den im Abs. 1 bezeichneten Gemeinden haben die Wahlakten verschlossen und womöglich im versiegelten Umschlag der Gemeindewahlbehörde zu übermitteln. Die Gemeindewahlbehörden haben die von den Sprengelwahlbehörden gemäß § 66 Abs. 3 vorgenommenen Feststellungen auf Grund der Niederschriften rechnerisch zu überprüfen, für den gesamten Bereich der Gemeinde zusammenzurechnen und in einer Niederschrift zu beurkunden. Hierbei haben sie aufgrund der Vorzugsstimmenprotokolle der Sprengelwahlbehörden für jeden Bewerber eines veröffentlichten Wahlvorschlages die auf ihn entfallenden Vorzugsstimmen zu ermitteln und für den Bereich der Gemeinde in Vorzugsstimmenprotokollen festzuhalten. Für die Niederschrift gilt § 67 Abs. 2 Z 1 bis 6, 8, 9 und 10 sinngemäß. Die Niederschrift hat insbesondere das Gesamtergebnis der Wahl für den Bereich der Gemeinde in der im § 66 Abs. 3 gegliederten Form zu enthalten.
+§ 68. (1) In Gemeinden außerhalb von Wien, die in Wahlsprengel eingeteilt sind, haben die Gemeindewahlbehörden die ihnen von den Sprengelwahlbehörden gemäß § 66 Abs. 5 bekanntgegebenen Ergebnisse für den Gesamtbereich der Gemeinde zusammenzurechnen und die so ermittelten Feststellungen der Bezirkswahlbehörde unverzüglich auf die schnellste Art, gegebenenfalls durch Boten, bekanntzugeben (Sofortmeldung).
+(2) Die Sprengelwahlbehörden in den im Abs. 1 bezeichneten Gemeinden haben die Wahlakten verschlossen und womöglich im versiegelten Umschlag der Gemeindewahlbehörde zu übermitteln. Die Gemeindewahlbehörden haben die von den Sprengelwahlbehörden gemäß § 66 Abs. 4 vorgenommenen Feststellungen auf Grund der Niederschriften rechnerisch zu überprüfen, für den gesamten Bereich der Gemeinde zusammenzurechnen und in einer Niederschrift zu beurkunden. Hierbei haben sie aufgrund der Vorzugsstimmenprotokolle der Sprengelwahlbehörden für jeden Bewerber eines veröffentlichten Wahlvorschlages die auf ihn entfallenden Vorzugsstimmen zu ermitteln und für den Bereich der Gemeinde in Vorzugsstimmenprotokollen festzuhalten. Für die Niederschrift gilt § 67 Abs. 2 Z 1 bis 6, 8, 9 und 10 sinngemäß. Die Niederschrift hat insbesondere das Gesamtergebnis der Wahl für den Bereich der Gemeinde in der im § 66 Abs. 4 gegliederten Form zu enthalten.
 (3) Den Niederschriften der im Abs. 1 bezeichneten Gemeindewahlbehörden sind die Wahlakten der Sprengelwahlbehörden als Beilage anzuschließen. Sie bilden in diesen Gemeinden den Wahlakt der Gemeindewahlbehörde.
 (4) Die Niederschrift ist von den Mitgliedern der Gemeindewahlbehörde zu unterfertigen. Wird sie nicht von allen Mitgliedern unterfertigt, so ist der Grund hierfür anzugeben.
-(5) In Gemeinden, die in Wahlsprengel eingeteilt sind, haben die Gemeindewahlbehörden, in Statutarstädten ausgenommen Wien die Bezirkswahlbehörden, dafür Sorge zu tragen, dass die Stimmenergebnisse der Gemeinde, gegliedert nach den Ergebnissen der Wahlsprengel, nach Schließung des letzten Wahllokals im Bundesgebiet auf ortsübliche Weise, jedenfalls im Internet, veröffentlicht werden.
+(5) In Gemeinden, die in Wahlsprengel eingeteilt sind, haben die Gemeindewahlbehörden, in Statutarstädten ausgenommen Wien die Bezirkswahlbehörden, nach Bildung der Niederschriften am Wahltag, jedoch nicht vor 17.00 Uhr, dafür Sorge zu tragen, dass die Stimmenergebnisse der Gemeinde, gegliedert nach den Ergebnissen der Wahlsprengel, auf ortsübliche Weise, jedenfalls im Internet, veröffentlicht werden.
 
 ## § 69
-<!-- {"label":"§ 69","id":"NOR40104418","since":"2009-03-07","amended_by":"BGBl. I Nr. 11/2009"} -->
+<!-- {"label":"§ 69","id":"NOR40250943","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Besondere Maßnahmen bei außergewöhnlichen Ereignissen**
 § 69. (1) Treten Umstände ein, die den Anfang, die Fortsetzung oder Beendigung der Wahlhandlung verhindern, so kann die Wahlbehörde die Wahlhandlung verlängern oder auf den nächsten Tag verschieben. Die Wahlhandlung muß jedoch bis zu dem der Wahl folgenden Montag, 0 Uhr, abgeschlossen sein.
 (2) Jede Verlängerung oder Verschiebung ist sofort auf ortsübliche Weise bekannt zu geben und im Weg der jeweils übergeordneten Wahlbehörde der Bundeswahlbehörde mitzuteilen. Die Bundeswahlbehörde hat die Verlängerung oder Verschiebung umgehend dem Bundesministerium für europäische und internationale Angelegenheiten zur Weiterleitung an die im Bereich der OSZE für die Durchführung der Wahlbeobachtung zuständige Stelle bekannt zu geben.
 (3) Hatte die Stimmabgabe bereits begonnen, so sind die Wahlakten und die Wahlurne mit den darin enthaltenen Wahlkuverts und Stimmzetteln von der Wahlbehörde bis zur Fortsetzung der Wahlhandlung unter Verschluß zu legen und sicher zu verwahren.
+(4) Ist aufgrund eines Ausfalls der Datenverarbeitung ZeWaeR oder aufgrund sonstiger außergewöhnlicher Ereignisse eine Zuhilfenahme der Datenverarbeitung ZeWaeR nicht möglich, so haben bei Unaufschiebbarkeit alle erforderlichen Schritte nach Möglichkeit auf alternativem Weg, insbesondere in Papierform, zu erfolgen.
 
 ## § 70
-<!-- {"label":"§ 70","id":"NOR40161135","since":"2014-02-18","amended_by":"BGBl. I Nr. 9/2014"} -->
+<!-- {"label":"§ 70","id":"NOR40250944","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Zusammenrechnung der örtlichen Wahlergebnisse durch die Bezirkswahlbehörde**
-§ 70. (1) Die Bezirkswahlbehörde hat die ihr mitgeteilten Wahlergebnisse der Gemeindewahlbehörden, in Wien der Sprengelwahlbehörden, im Stimmbezirk zusammenzurechnen und die so ermittelten Feststellungen der Landeswahlbehörde unverzüglich auf die schnellste Art, gegebenenfalls durch Boten, bekanntzugeben (Sofortmeldung).
-(2) Am Wahltag um 17.00 Uhr hat die Bezirkswahlbehörde der Landeswahlbehörde die Zahl der bei der Bezirkswahlbehörde rechtzeitig eingelangten Wahlkarten, die zur Stimmabgabe mittels Briefwahl verwendet worden sind, unverzüglich auf die schnellste Art, gegebenenfalls durch Boten, bekanntzugeben (Sofortmeldung). Am Tag nach dem Wahltag hat die Bezirkswahlbehörde diese Zahl um die Zahl der in Wahllokalen des Stimmbezirks gemäß § 56 Abs. 3 entgegengenommenen Wahlkarten zu ergänzen und der Landeswahlbehörde ebenfalls auf die schnellste Art, gegebenenfalls durch Boten, bekanntzugeben (Sofortmeldung).
+§ 70. Die Bezirkswahlbehörde hat die ihr mitgeteilten Wahlergebnisse der Gemeindewahlbehörden, in Statutarstädten der Sprengelwahlbehörden, im Stimmbezirk zusammenzurechnen und die so ermittelten Feststellungen der Landeswahlbehörde unverzüglich auf die schnellste Art bekanntzugeben (Sofortmeldung).
 
 ## § 71
-<!-- {"label":"§ 71","id":"NOR12015725","since":"1996-03-15"} -->
+<!-- {"label":"§ 71","id":"NOR40250945","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
-**Übermittlung der Wahlakten der Gemeindewahlbehörden, in Wien der Sprengelwahlbehörden, an die Bezirkswahlbehörde**
-§ 71. Die Wahlakten der Gemeindewahlbehörden, in Wien die Wahlakten der Sprengelwahlbehörden, sind nach Feststellung des örtlichen Wahlergebnisses unverzüglich der zuständigen Bezirkswahlbehörde verschlossen und womöglich im versiegelten Umschlag durch Boten zu übermitteln.
+**Übermittlung der Wahlakten der Gemeindewahlbehörden, in Statutarstädten der Sprengelwahlbehörden, an die Bezirkswahlbehörde**
+§ 71. Die Wahlakten der Gemeindewahlbehörden, in Wien die Wahlakten der Sprengelwahlbehörden, sind nach Feststellung des örtlichen Wahlergebnisses unverzüglich der zuständigen Bezirkswahlbehörde verschlossen und womöglich im versiegelten Umschlag durch Boten zu übermitteln. Das Übermitteln der Beilagen gemäß § 67 Abs. 3 Z 3, 5 bis 7 und 9 kann unterbleiben, wenn sichergestellt ist, dass die Beilagen an übergeordnete Wahlbehörden zum Zweck der Überprüfung der Wahlakten jederzeit nachgereicht werden können.
 
 ## § 72
-<!-- {"label":"§ 72","id":"NOR40188399","since":"2017-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
+<!-- {"label":"§ 72","id":"NOR40250946","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Feststellung des Wahlergebnisses im Stimmbezirk und Übermittlung der Wahlakten an die Landeswahlbehörde**
-§ 72. (1) Am Tag nach der Wahl, 9.00 Uhr, prüft die Bezirkswahlbehörde, allenfalls unter Heranziehung von Hilfsorganen, die gemäß § 46 im Weg der Briefwahl bis zum Wahltag, 17.00 Uhr, eingelangten sowie die allenfalls gemäß § 56 Abs. 3 von den örtlichen Wahlbehörden entgegengenommenen und an die Bezirkswahlbehörde weitergeleiteten Wahlkarten, gleichgültig in welchem Stimmbezirk diese ausgestellt worden sind, auf die Unversehrtheit des Verschlusses. Anschließend prüft die Bezirkswahlbehörde, allenfalls unter Heranziehung von Hilfsorganen, ob die auf den Wahlkarten aufscheinenden eidesstattlichen Erklärungen (§ 46 Abs. 2) vorliegen. Wahlkarten, die diese Voraussetzungen nicht erfüllen, dürfen in die Ergebnisermittlung nicht miteinbezogen werden. Danach öffnet die Bezirkswahlbehörde, allenfalls unter Heranziehung von Hilfsorganen, die Wahlkarten, entnimmt die darin enthaltenen miteinzubeziehenden beigefarbenen Wahlkuverts und legt diese in ein hierfür vorbereitetes Behältnis. Wahlkarten, bei denen ein Nichtigkeitsgrund gemäß § 46 Abs. 3 Z 2 bis 5 vorliegt, dürfen in die Ergebnisermittlung ebenfalls nicht miteinbezogen werden. Nicht miteinzubeziehende Wahlkarten sind dem Wahlakt unter Verschluss beizufügen. Die Gründe für das Nicht-Miteinbeziehen der Wahlkarten sind in einer Niederschrift festzuhalten. Nach gründlichem Mischen der miteinzubeziehenden Wahlkuverts hat die Bezirkswahlbehörde diese, allenfalls unter Heranziehung von Hilfsorganen, zu öffnen, die amtlichen Stimmzettel zu entnehmen, deren Gültigkeit zu überprüfen, die ungültigen amtlichen Stimmzettel mit fortlaufender Nummer zu versehen und für die mittels Briefwahl abgegebenen Stimmen festzustellen:
+§ 72. (1) Am Tag nach der Wahl, 9.00 Uhr, prüft die Bezirkswahlbehörde, allenfalls unter Heranziehung von Hilfskräften, die gemäß § 46 Abs. 2 oder 4 eingelangten sowie die gemäß § 56 Abs. 3 von den örtlichen Wahlbehörden entgegengenommenen und an die Bezirkswahlbehörde weitergeleiteten Wahlkarten, gleichgültig in welchem Stimmbezirk diese ausgestellt worden sind, zunächst unter Zuhilfenahme der Datenverarbeitung ZeWaeR auf ihre Vollzähligkeit. Danach prüft die Bezirkswahlbehörde die Wahlkarten, allenfalls unter Heranziehung von Hilfskräften, auf Nichtigkeitsgründe nach § 46 Abs. 3 Z 1 bis 5. Wahlkarten, bei denen ein solcher Nichtigkeitsgrund vorliegt, dürfen in die Ergebnisermittlung nicht miteinbezogen werden. Danach öffnet die Bezirkswahlbehörde, allenfalls unter Heranziehung von Hilfskräften, die Wahlkarten. Wahlkarten, bei denen ein Nichtigkeitsgrund gemäß § 46 Abs. 3 Z 6 bis 9 vorliegt, dürfen in die Ergebnisermittlung ebenfalls nicht miteinbezogen werden. Nicht miteinzubeziehende Wahlkarten sind dem Wahlakt unter Verschluss beizufügen. Die Gründe für das Nicht-Miteinbeziehen der Wahlkarten sind in einer Niederschrift festzuhalten. Die Bezirkswahlbehörde legt die Wahlkuverts der miteinzubeziehenden Wahlkarten in ein hierfür vorbereitetes Behältnis und mischt diese. Danach hat die Bezirkswahlbehörde diese, allenfalls unter Heranziehung von Hilfskräften, zu öffnen, die amtlichen Stimmzettel zu entnehmen, deren Gültigkeit zu überprüfen, die ungültigen amtlichen Stimmzettel mit fortlaufender Nummer zu versehen und für die mittels Briefwahl abgegebenen Stimmen festzustellen:
 - 1. die Gesamtsumme der abgegebenen gültigen und ungültigen Stimmen;
 - 2. die Summe der abgegebenen ungültigen Stimmen;
 - 3. die Summe der abgegebenen gültigen Stimmen;
 - 4. die auf die einzelnen Parteien entfallenden abgegebenen gültigen Stimmen (Parteisummen).
-(2) Sodann hat die Bezirkswahlbehörde für den Bereich des Stimmbezirks die Wahlergebnisse der mittels Briefwahl abgegebenen Stimmen mit den Wahlergebnissen gemäß § 70 Abs. 1 zusammenzurechnen, unverzüglich, auf die schnellste Art der zuständigen Landeswahlbehörde bekanntzugeben (Sofortmeldung) und in einer Niederschrift festzuhalten. Die Ergebnisse der mittels Briefwahl abgegebenen Stimmen hat die Bezirkswahlbehörde getrennt auszuweisen. Hierbei hat die Bezirkswahlbehörde die Anzahl der von anderen Stimmbezirken stammenden, im Weg der Briefwahl abgegebenen Wahlkarten, getrennt nach Stimmbezirken, anzugeben. Anschließend hat die Bezirkswahlbehörde für die mittels Briefwahl abgegebenen Stimmen die für jeden Bewerber auf den Parteilisten entfallenden Vorzugsstimmen zu ermitteln und in Vorzugsstimmenprotokolle einzutragen.
+(2) Sodann hat die Bezirkswahlbehörde die Wahlergebnisse gemäß Abs. 1 mit den Wahlergebnissen gemäß § 70 zusammenzurechnen, unverzüglich, auf die schnellste Art der zuständigen Landeswahlbehörde bekanntzugeben (Sofortmeldung) und in einer Niederschrift festzuhalten, die mit der Datenverarbeitung ZeWaeR vorbereitet werden kann. Die Ergebnisse der sich aus den Auswertungen gemäß Abs. 1 ergebenden Stimmen hat die Bezirkswahlbehörde getrennt auszuweisen. Hierbei hat die Bezirkswahlbehörde die Anzahl der von anderen Stimmbezirken stammenden, im Weg der Briefwahl abgegebenen Wahlkarten, getrennt nach Stimmbezirken, anzugeben. Anschließend hat die Bezirkswahlbehörde für die sich aus den Auswertungen gemäß Abs. 1 ergebenden Stimmen die für jeden Bewerber auf den Parteilisten entfallenden Vorzugsstimmen zu ermitteln und in Vorzugsstimmenprotokolle einzutragen.
 (3) Sobald bei den Bezirkswahlbehörden alle Wahlakten der Gemeindewahlbehörden, in Wien der Sprengelwahlbehörden, eingelangt sind, sind diese von den Bezirkswahlbehörden außerhalb Wiens alphabetisch nach Gemeinden, in Wien nach Wahlsprengeln, zu ordnen und die örtlichen Wahlergebnisse auf etwaige Irrtümer in den zahlenmäßigen Ergebnissen zu überprüfen und diese erforderlichenfalls richtigzustellen. Sodann hat die Bezirkswahlbehörde für den Bereich des Stimmbezirks die endgültigen örtlichen Wahlergebnisse zusammenzurechnen und in einer Niederschrift festzuhalten.
 (4) Schließlich hat die Bezirkswahlbehörde auf Grund der ihr vorliegenden Vorzugsstimmenprotokolle der Gemeinden sowie auf Grund der Vorzugsstimmenprotokolle gemäß Abs. 2 letzter Satz für jeden Bewerber auf den Parteilisten eines veröffentlichten Wahlvorschlages die auf ihn entfallenden Vorzugsstimmen gemäß § 73 zu ermitteln und für den Bereich des Stimmbezirks in Vorzugsstimmenprotokollen festzuhalten sowie die auf die einzelnen Bewerber entfallenden Vorzugsstimmen unverzüglich, auf die schnellste Art der zuständigen Landeswahlbehörde bekanntzugeben (Sofortmeldung).
-(5) Die Niederschriften gemäß Abs. 1, 2 und 3 sowie die Vorzugsstimmenprotokolle gemäß Abs. 4 bilden den Wahlakt der Bezirkswahlbehörde. Diesem sind die Wahlakten der Gemeindewahlbehörden, in Wien der Sprengelwahlbehörden, sowie die Unterlagen, mit denen die Wahlkartenwähler entsprechend § 46 Abs. 4 erfasst worden sind, als Beilagen anzuschließen und umgehend verschlossen, womöglich im versiegelten Umschlag, der zuständigen Landeswahlbehörde zu übermitteln.
+(5) Die Niederschriften gemäß Abs. 1, 2 und 3 sowie die Vorzugsstimmenprotokolle gemäß Abs. 4 bilden den Wahlakt der Bezirkswahlbehörde. Diesem sind die Wahlakten der Gemeindewahlbehörden, in Wien der Sprengelwahlbehörden, sowie die Unterlagen, mit denen die Wahlkartenwähler entsprechend § 46 Abs. 4 erfasst worden sind, als Beilagen anzuschließen und umgehend verschlossen, womöglich im versiegelten Umschlag, der zuständigen Landeswahlbehörde zu übermitteln. Nicht miteinzubeziehen gewesene Wahlkarten sowie gemäß § 56 Abs. 3 entgegengenommene, der Bezirkswahlbehörde jedoch nicht fristgerecht weitergeleitete Wahlkarten sind unter Verschluss beizufügen.
 (6) In Städten mit eigenem Statut haben die Sprengelwahlbehörden ihre Berichte unmittelbar an die Bezirkswahlbehörde zu erstatten. Auch die Wahlakten sind von den Sprengelwahlbehörden unmittelbar an die Bezirkswahlbehörde zu übersenden. Die Abs. 3 bis 5 und die §§ 68 bis 71 sind mit der Maßgabe anzuwenden, dass die Zusammenrechnung der örtlichen Wahlergebnisse und die Feststellung des Wahlergebnisses im Stimmbezirk der Bezirkswahlbehörde obliegt.
 (7) Auf Wunsch hat der Bezirkswahlleiter allenfalls anwesenden Wahlbeobachtern (§ 9a Abs. 1) eine von ihm unterfertigte Zusammenstellung des Stimmenergebnisses der Wahlbehörde auszufolgen.
-(8) Am vierzehnten Tag nach dem Wahltag hat die Bezirkswahlbehörde die Zahl der bis dahin verspätet eingelangten Wahlkarten festzustellen und der Bundeswahlbehörde im Weg der Landeswahlbehörden bekanntzugeben. Weiters hat sie für eine Vernichtung der ungeöffneten Wahlkarten zum Zeitpunkt, zu dem das Ergebnis der Wahl unanfechtbar feststeht, Sorge zu tragen.
+(8) Am fünfzehnten Tag nach dem Wahltag hat die Bezirkswahlbehörde die Zahl der bis dahin verspätet eingelangten Wahlkarten festzustellen und der Bundeswahlbehörde im Weg der Landeswahlbehörden bekanntzugeben. Weiters hat sie für eine Vernichtung der ungeöffneten Wahlkarten zum Zeitpunkt, zu dem das Ergebnis der Wahl unanfechtbar feststeht, Sorge zu tragen.
 
 ## § 73
 <!-- {"label":"§ 73","id":"NOR12015727","since":"1996-03-15"} -->
@@ -758,7 +774,7 @@ Der Ausschluss von der Wählbarkeit endet nach sechs Monaten. Die Frist beginnt,
 (9) Nicht gewählte Bewerber sind für den Fall, daß ein Mandat ihrer Liste erledigt wird, zu berücksichtigen. Hierbei sind die Abs. 7 und 8 anzuwenden.
 
 ## § 78
-<!-- {"label":"§ 78","id":"NOR40116111","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
+<!-- {"label":"§ 78","id":"NOR40250947","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Zuweisung der Mandate, Niederschrift, Verlautbarung**
 § 78. (1) Die Bundeswahlbehörde hat das Ergebnis ihrer Feststellungen wie folgt zusammenzufassen:
@@ -776,6 +792,7 @@ Der Ausschluss von der Wählbarkeit endet nach sechs Monaten. Die Frist beginnt,
 (4) Die Bundeswahlbehörde hat das Ergebnis der Wahl in der im Abs. 1 bezeichneten Form auf der Amtstafel des Bundesministeriums für Inneres sowie im Internet unverzüglich zu verlautbaren.
 (5) Die Bundeswahlbehörde hat dem Präsidenten des Nationalrats unverzüglich die in den Wahlvorschlägen aufscheinenden Daten (§ 31 Abs. 1 Z 2) der gewählten und der nicht gewählten Bewerber bekanntzugeben. Der Präsident des Nationalrats hat diese Daten unverzüglich an den Präsidenten des Europäischen Parlaments bekanntzugeben.
 (6) Auf Wunsch hat der Bundeswahlleiter allenfalls anwesenden Wahlbeobachtern (§ 9a Abs. 1) eine von ihm unterfertigte Zusammenstellung des Stimmenergebnisses der Wahlbehörde auszufolgen.
+(7) Die Wahlakten der Landeswahlbehörden sind so lange unter Verschluss aufzubewahren, bis das Ergebnis der nächstfolgenden Europawahl unanfechtbar feststeht, und anschließend zu vernichten. Beilagen gemäß § 67 Abs. 3 Z 3, 5 bis 7 und 9 bei denen die Übermittlung gemäß § 71 zweiter Satz unterblieben ist, sind bereits zu vernichten, sobald das Ergebnis der Wahl unanfechtbar feststeht.
 
 ## § 79
 <!-- {"label":"§ 79","id":"NOR12015733","since":"1996-03-15"} -->
@@ -823,18 +840,13 @@ Der Ausschluss von der Wählbarkeit endet nach sechs Monaten. Die Frist beginnt,
 (2) Die Tage des Postlaufes werden in die Frist eingerechnet.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR40129417","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
+<!-- {"label":"§ 85","id":"NOR40250948","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Wahlkosten**
-§ 85. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, sind die mit der Durchführung der Wahl verbundenen Kosten von den Gemeinden zu tragen. Der Bund hat an die Gemeinden jedoch hierfür eine Pauschalentschädigung in der Höhe von 0,75 Euro (Anm. 1) pro Wahlberechtigten zu leisten.
-(2) Der in Abs. 1 festgesetzte Vergütungssatz vermindert oder erhöht sich, beginnend mit dem 1. Jänner 2012, jährlich in dem Maß, das sich aus der Veränderung des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 2010 oder des an seine Stelle tretenden Index gegenüber der für Jänner 2011 verlautbarten Indexzahl ergibt, wobei Änderungen der Indexzahlen solange nicht zu berücksichtigen sind, als sie zehn Prozent der für Jänner 2011 verlautbarten Indexzahl oder der in der Folge als Bemessungsgrundlage für eine Änderung des Vergütungssatzes herangezogenen Indexzahl nicht übersteigen. Ändert sich der Vergütungssatz, so ist er auf einen ganzen Eurocent-Betrag zu runden und im Bundesgesetzblatt kundzumachen.
+§ 85. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, sind die mit der Durchführung der Wahl verbundenen Kosten von den Gemeinden zu tragen. Der Bund hat an die Gemeinden jedoch hierfür eine Pauschalentschädigung in der Höhe von 2,00 Euro pro Wahlberechtigten zu leisten.
+(2) Der in Abs. 1 festgesetzte Vergütungssatz vermindert oder erhöht sich, beginnend mit dem 1. Jänner 2025, jährlich in dem Maß, das sich aus der Veränderung des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 2020 oder des an seine Stelle tretenden Index gegenüber der für Jänner 2024 verlautbarten Indexzahl ergibt, wobei Änderungen der Indexzahlen solange nicht zu berücksichtigen sind, als sie zehn Prozent der für Jänner 2024 verlautbarten Indexzahl oder der in der Folge als Bemessungsgrundlage für eine Änderung des Vergütungssatzes herangezogenen Indexzahl nicht übersteigen. Ändert sich der Vergütungssatz, so ist er auf einen ganzen Eurocent-Betrag zu runden und im Bundesgesetzblatt kundzumachen.
 (3) Die Pauschalentschädigungen sind innerhalb von zwei Jahren nach dem Wahltag an die Landeshauptmänner anzuweisen. Die Landeshauptmänner haben die Pauschalentschädigungen unverzüglich an die Gemeinden weiterzuleiten. Hat nach einer Wahl eine Anpassung nach Abs. 2 stattgefunden, so ist dennoch der zum Zeitpunkt der Wahl in Geltung gewesene Vergütungssatz anzuwenden.
 (4) Die Pauschalentschädigung für die Stadt Wien ist innerhalb der in Abs. 3 bezeichneten Frist vom Bundesminister für Inneres anzuweisen.
-(_________________
-Anm. 1:
-gemäß BGBl. II Nr. 188/2017 ab 13.7.2017 0,84 Euro
-gemäß BGBl. II Nr. 131/2022 ab 1.4.2022 0,94 Euro
-gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 
 ## § 86
 <!-- {"label":"§ 86","id":"NOR40152901","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
@@ -890,24 +902,27 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 (20) § 65 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2023 tritt mit 1. Jänner 2024 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40188402","since":"2018-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
+<!-- {"label":"Anl. 1","id":"NOR40250952","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Anlage 1**
-/Dokumente/Bundesnormen/NOR40188402/hauptdokument.img1is.png
+Anlage 1
+/Dokumente/Bundesnormen/NOR40250952/hauptdokument.img1is.jpg
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40188403","since":"2017-01-01","amended_by":"BGBl. I Nr. 106/2016"} -->
+<!-- {"label":"Anl. 2","id":"NOR40250953","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
-| Anlage 2, Vorderseite | Papierfarbe: weiß |
-/Dokumente/Bundesnormen/NOR40188403/hauptdokument.img1is.jpg
-| Anlage 2, Rückseite | Papierfarbe: weiß |
-/Dokumente/Bundesnormen/NOR40188403/hauptdokument.img2is.jpg
+**Anlage 2, Vorderseite**
+**Papierfarbe: weiß**
+/Dokumente/Bundesnormen/NOR40250953/hauptdokument.img1is.png
+**Anlage 2, Rückseite**
+**Papierfarbe: weiß**
+/Dokumente/Bundesnormen/NOR40250953/hauptdokument.img2is.png
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40116117","since":"2010-03-01","amended_by":"BGBl. I Nr. 13/2010"} -->
+<!-- {"label":"Anl. 3","id":"NOR40250954","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Anlage 3**
-/Dokumente/Bundesnormen/NOR40116117/hauptdokument.img1is.jpg
+/Dokumente/Bundesnormen/NOR40250954/hauptdokument.img1is.png
 
 ## Anl. 4
 <!-- {"label":"Anl. 4","id":"NOR40245531","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
@@ -916,7 +931,7 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 1,05 Euro)
 /Dokumente/Bundesnormen/NOR40245531/image001.png
 
 ## Anl. 5
-<!-- {"label":"Anl. 5","id":"NOR40152904","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
+<!-- {"label":"Anl. 5","id":"NOR40250955","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Anlage 5**
-/Dokumente/Bundesnormen/NOR40152904/hauptdokument.img1is.jpg
+/Dokumente/Bundesnormen/NOR40250955/hauptdokument.img1is.png

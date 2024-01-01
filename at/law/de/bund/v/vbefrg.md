@@ -67,7 +67,7 @@ language_status: "official"
 § 7. Spätestens am 14. Tag vor dem Tag der Volksbefragung ist die im § 2 vorgesehene Kundmachung vom Bürgermeister in allen Gemeinden ortsüblich, jedenfalls aber auch durch öffentlichen Anschlag, bis zum Befragungstag zu verlautbaren.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40088218","since":"2007-07-01","amended_by":"BGBl. I Nr. 28/2007"} -->
+<!-- {"label":"§ 8","id":"NOR40256593","since":"2024-01-01","amended_by":"BGBl. I Nr. 130/2023"} -->
 
 § 8. Für das Befragungsverfahren, das nach den in der NRWO vorgesehenen Wahlkreisen durchzuführen ist, sind die Bestimmungen der §§ 52 bis 68 Abs. 1 erster und zweiter Satz mit der Ergänzung, dass der Wahlleiter dem Stimmkartenwähler nach Öffnung des ihm von diesem zu übergebenden Briefumschlages den inliegenden amtlichen Stimmzettel samt einem leeren blauen Wahlkuvert zu übergeben und das inliegende verschließbare, beige-farbene Wahlkuvert zu vernichten hat, wobei einem Stimmberechtigten, dem der mit der Stimmkarte ausgehändigte Stimmzettel nicht mehr zur Verfügung steht, neuerlich ein Stimmzettel auszufolgen ist, Abs. 2 erster bis dritter Satz, Abs. 3 und 4 sowie §§ 69 bis 74 NRWO sinngemäß anzuwenden, der § 61 jedoch mit der Maßgabe, dass stimmberechtigte Befragungszeugen von jeder im Nationalrat vertretenen Partei zu jeder Wahlbehörde entsendet werden können.
 
@@ -95,7 +95,7 @@ language_status: "official"
 (4) Sonstige, nichtamtliche Stimmzettel, die sich neben einem gültig ausgefüllten amtlichen Stimmzettel im Stimmkuvert befinden, beeinträchtigen die Gültigkeit des amtlichen Stimmzettels nicht.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR12012802","since":"1989-07-01"} -->
+<!-- {"label":"§ 12","id":"NOR40256594","since":"2024-01-01","amended_by":"BGBl. I Nr. 130/2023"} -->
 
 § 12. (1) Der Stimmzettel ist ungültig, wenn
 - 1. ein anderer als der amtliche Stimmzettel zur Abgabe der Stimme verwendet wurde, oder
@@ -107,9 +107,9 @@ language_status: "official"
 (3) Worte, Bemerkungen oder Zeichen, die auf den amtlichen Stimmzetteln angebracht wurden, beeinträchtigen die Gültigkeit eines Stimmzettels nicht, wenn sich hiedurch nicht einer der vorangeführten Ungültigkeitsgründe ergibt. Im Stimmkuvert befindliche Beilagen aller Art beeinträchtigen die Gültigkeit des amtlichen Stimmzettels nicht.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40129440","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
+<!-- {"label":"§ 13","id":"NOR40250994","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
-§ 13. (1) Für die Feststellung des örtlichen Stimmenergebnisses und der Stimmenergebnisse in den Wahlkreisen sind, soweit in § 11 nicht anderes bestimmt ist, die Vorschriften der §§ 84 bis 89 Abs. 1, 90 Abs. 1, 3, 5, 6 und 8, 93 Abs. 1 erster Satz und Abs. 2, 95 Abs. 1, 96 Abs. 3 mit der Ergänzung, dass das Stimmenergebnis im Landeswahlkreis in einem Stimmenprotokoll festzuhalten ist, 99, 103, 104 und 105 Abs. 2 NRWO sinngemäß mit der Maßgabe anzuwenden, dass von Stimmberechtigten auf Grund von Stimmkarten abgegebene Stimmen im Bereich der Wahlbehörden zu zählen sind, in denen sie abgegeben wurden.
+§ 13. (1) Für die Feststellung des örtlichen Stimmenergebnisses und der Stimmenergebnisse in den Wahlkreisen sind, soweit in § 11 nicht anderes bestimmt ist, die Vorschriften der §§ 84 bis 89 Abs. 1, 90 Abs. 1, 3, 5, 6 und 8, 93 Abs. 1 erster Satz und Abs. 2, 95 Abs. 1, 96 Abs. 3 mit der Ergänzung, dass das Stimmenergebnis im Landeswahlkreis in einem Stimmenprotokoll festzuhalten ist, 99, 103, 104, 105 Abs. 2 und 107 Abs. 9 NRWO sinngemäß mit der Maßgabe anzuwenden, dass von Stimmberechtigten auf Grund von Stimmkarten abgegebene Stimmen im Bereich der Wahlbehörden zu zählen sind, in denen sie abgegeben wurden.
 (2) Werden an einem Volksbefragungstag zwei oder mehrere Volksbefragungen durchgeführt, so findet die Stimmenzählung getrennt für jede Volksbefragung statt. In diesem Fall sind die nach der NRWO vorgeschriebenen Niederschriften für jede Volksbefragung getrennt anzulegen.
 
 ## § 14
@@ -147,17 +147,12 @@ language_status: "official"
 (3) Soweit Termine, die in der NRWO festgesetzt sind, auch im Verfahren bei Volksbefragungen zur Anwendung gelangen, gelten für diese Termine die Bestimmungen des § 12 Abs. 6 NRWO.
 
 ## § 19
-<!-- {"label":"§ 19","id":"NOR40129441","since":"2011-10-01","amended_by":"BGBl. I Nr. 43/2011"} -->
+<!-- {"label":"§ 19","id":"NOR40250995","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
-§ 19. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, sind die mit der Durchführung der Volksbefragung verbundenen Kosten von den Gemeinden zu tragen. Der Bund hat an die Gemeinden jedoch hierfür eine Pauschalentschädigung in der Höhe von 0,62 Euro (Anm. 1) pro Stimmberechtigten zu leisten.
-(2) Der in Abs. 1 festgesetzte Vergütungssatz vermindert oder erhöht sich, beginnend mit dem 1. Jänner 2012, jährlich in dem Maß, das sich aus der Veränderung des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 2010 oder des an seine Stelle tretenden Index gegenüber der für Jänner 2011 verlautbarten Indexzahl ergibt, wobei Änderungen der Indexzahlen solange nicht zu berücksichtigen sind, als sie zehn Prozent der für Jänner 2011 verlautbarten Indexzahl oder der in der Folge als Bemessungsgrundlage für eine Änderung des Vergütungssatzes herangezogenen Indexzahl nicht übersteigen. Ändert sich der Vergütungssatz, so ist er auf einen ganzen Eurocent-Betrag zu runden und im Bundesgesetzblatt kundzumachen.
+§ 19. (1) Soweit in diesem Bundesgesetz nicht anderes bestimmt ist, sind die mit der Durchführung der Volksbefragung verbundenen Kosten von den Gemeinden zu tragen. Der Bund hat an die Gemeinden jedoch hierfür eine Pauschalentschädigung in der Höhe von 1,67 Euro pro Wahlberechtigten zu leisten.
+(2) Der in Abs. 1 festgesetzte Vergütungssatz vermindert oder erhöht sich, beginnend mit dem 1. Jänner 2025, jährlich in dem Maß, das sich aus der Veränderung des von der Bundesanstalt Statistik Österreich verlautbarten Verbraucherpreisindex 2020 oder des an seine Stelle tretenden Index gegenüber der für Jänner 2024 verlautbarten Indexzahl ergibt, wobei Änderungen der Indexzahlen solange nicht zu berücksichtigen sind, als sie zehn Prozent der für Jänner 2024 verlautbarten Indexzahl oder der in der Folge als Bemessungsgrundlage für eine Änderung des Vergütungssatzes herangezogenen Indexzahl nicht übersteigen. Ändert sich der Vergütungssatz, so ist er auf einen ganzen Eurocent-Betrag zu runden und im Bundesgesetzblatt kundzumachen.
 (3) Die Pauschalentschädigungen sind innerhalb von zwei Jahren nach dem Befragungstag an die Landeshauptmänner anzuweisen. Die Landeshauptmänner haben die Pauschalentschädigungen unverzüglich an die Gemeinden weiterzuleiten. Hat nach einer Volksbefragung eine Anpassung nach Abs. 2 stattgefunden, so ist dennoch der zum Zeitpunkt der Volksbefragung in Geltung gewesene Vergütungssatz anzuwenden.
 (4) Die Pauschalentschädigung für die Stadt Wien ist innerhalb der im Abs. 3 bezeichneten Frist vom Bundesminister für Inneres anzuweisen.
-(_________________
-Anm. 1:
-gemäß BGBl. II Nr. 188/2017 ab 13.7.2017 0,69 Euro
-gemäß BGBl. II Nr. 131/2022 ab 1.4.2022 0,77 Euro
-gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 0,86 Euro)
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40245551","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
@@ -186,18 +181,19 @@ gemäß BGBl. II Nr. 80/2023 ab 1.4.2023 0,86 Euro)
 (13) § 8 und § 12 Abs. 3 (Anm.: offensichtlich gemeint § 12 Abs. 2) in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2023 treten mit 1. Jänner 2024 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40245553","since":"2022-07-20","amended_by":"BGBl. I Nr. 101/2022"} -->
+<!-- {"label":"Anl. 1","id":"NOR40250997","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Anlage 1**
-/Dokumente/Bundesnormen/NOR40245553/hauptdokument.img1is.png
+/Dokumente/Bundesnormen/NOR40250997/hauptdokument.img1is.png
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR12012813","since":"1989-07-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40250998","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
-/Dokumente/Bundesnormen/NOR12012813/hauptdokument.img1is.png
+**Anlage 2**
+/Dokumente/Bundesnormen/NOR40250998/hauptdokument.img1is.png
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40152923","since":"2014-01-01","amended_by":"BGBl. I Nr. 115/2013"} -->
+<!-- {"label":"Anl. 3","id":"NOR40250999","since":"2024-01-01","amended_by":"BGBl. I Nr. 7/2023"} -->
 
 **Anlage 3**
-/Dokumente/Bundesnormen/NOR40152923/hauptdokument.img1is.jpg
+/Dokumente/Bundesnormen/NOR40250999/hauptdokument.img1is.png
