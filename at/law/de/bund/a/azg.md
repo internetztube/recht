@@ -726,12 +726,13 @@ schriftlich widerrufen werden.
 (3) Von Abs. 2 Z 2 kann abgewichen werden, wenn dies in unvorhersehbaren Fällen zur Verhinderung eines unverhältnismäßigen wirtschaftlichen Nachteils erforderlich ist und andere Maßnahmen nicht zumutbar sind. Durch Normen der kollektiven Rechtsgestaltung können wegen tätigkeitsspezifischer Erfordernisse von Abs. 2 Z 2 abweichende Regelungen getroffen werden.
 
 ## § 19d
-<!-- {"label":"§ 19d","id":"NOR40210303","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 19d","id":"NOR40259173","since":"2024-01-01","amended_by":"BGBl. I Nr. 189/2023"} -->
 
 **Teilzeitarbeit**
 § 19d. (1) Teilzeitarbeit liegt vor, wenn die vereinbarte Wochenarbeitszeit die gesetzliche Normalarbeitszeit oder eine durch Normen der kollektiven Rechtsgestaltung festgelegte kürzere Normalarbeitszeit im Durchschnitt unterschreitet. Einer Norm der kollektiven Rechtsgestaltung ist gleichzuhalten, wenn eine durch Betriebsvereinbarung festgesetzte kürzere Normalarbeitszeit mit anderen Arbeitnehmern, für die kein Betriebsrat errichtet ist, einzelvertraglich vereinbart wird.
 (2) Ausmaß und Lage der Arbeitszeit und ihre Änderung sind zu vereinbaren, sofern sie nicht durch Normen der kollektiven Rechtsgestaltung festgesetzt werden. Die Änderung des Ausmaßes der regelmäßigen Arbeitszeit bedarf der Schriftform. § 19c Abs. 2 und 3 sind anzuwenden. Eine ungleichmäßige Verteilung der Arbeitszeit auf einzelne Tage und Wochen kann im Vorhinein vereinbart werden.
-(2a) Die Arbeitgeberin/der Arbeitgeber hat teilzeitbeschäftigte Arbeitnehmerinnen/Arbeitnehmer bei Ausschreibung von im Betrieb frei werdenden Arbeitsplätzen, die zu einem höheren Arbeitszeitausmaß führen können, zu informieren. Die Information kann auch durch allgemeine Bekanntgabe an einer geeigneten, für die Teilzeitbeschäftigten leicht zugänglichen Stelle im Betrieb, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel erfolgen.
+(2a) Die Arbeitgeberin/der Arbeitgeber hat teilzeitbeschäftigte Arbeitnehmerinnen/Arbeitnehmer bei Ausschreibung von im Betrieb freiwerdenden oder neuen Arbeitsplätzen, die zu einem höheren Arbeitszeitausmaß führen können, zu informieren. Die Information kann auch durch allgemeine Bekanntgabe an einer geeigneten, für die Teilzeitbeschäftigten leicht zugänglichen Stelle im Betrieb, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel erfolgen.
+(2b) Werden teilzeitbeschäftigte Arbeitnehmerinnen und Arbeitnehmer nicht von freiwerdenden oder neuen Arbeitsplätzen im Sinne von Abs. 2a informiert, haben sie Anspruch auf Schadenersatz in der Höhe von 100 Euro. Schadenersatzansprüche nach anderen Rechtsvorschriften bleiben unberührt. Der Kollektivvertrag kann Abweichendes regeln.
 (3) Teilzeitbeschäftigte Arbeitnehmer sind zur Arbeitsleistung über das vereinbarte Arbeitszeitausmaß (Mehrarbeit) nur insoweit verpflichtet, als
 - 1. gesetzliche Bestimmungen, Normen der kollektiven Rechtsgestaltung oder der Arbeitsvertrag dies vorsehen,
 - 2. ein erhöhter Arbeitsbedarf vorliegt oder die Mehrarbeit zur Vornahme von Vor- und Abschlußarbeiten (§ 8) erforderlich ist, und
@@ -1049,7 +1050,7 @@ S. 415/1944.
 (4) Die Bundesministerin bzw. der Bundesminister für Arbeit ist auch mit der Vollziehung der Verordnung (EG) Nr. 561/2006 und der Verordnung (EU) Nr. 165/2014 betraut.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40243252","since":"2022-04-15","amended_by":"BGBl. I Nr. 58/2022"} -->
+<!-- {"label":"§ 34","id":"NOR40259174","since":"2024-01-01","amended_by":"BGBl. I Nr. 189/2023"} -->
 
 **Inkrafttreten von Novellen**
 § 34. (1) § 11 in der Fassung des Bundesgesetzes BGBl. Nr. 473/1992 tritt mit 1. Jänner 1993 in Kraft.
@@ -1090,3 +1091,4 @@ S. 415/1944.
 (36) § 9 Abs. 5 Z 4, die Überschrift zu § 19a, § 19a Abs. 1 bis 2d, Abs. 4 erster Satz, Abs. 5 erster Satz sowie Abs. 6 bis 9 in der Fassung des Bundesgesetzes BGBl. I Nr. 127/2017 treten mit 1. Jänner 2018 in Kraft.
 (37) § 1 Abs. 2 Z 7 und 8, § 4 Abs. 7, § 4b Abs. 4 und 5, § 7 Abs. 1, 5 und 6, § 8 Abs. 1 und 2, § 9 Abs. 1 bis 3, § 10 Abs. 4, § 12 Abs. 2a, § 18 Abs. 2, § 19a Abs. 8, § 19b Abs. 3 Z 3 und 5, § 20a Abs. 2, § 26 Abs. 2a, § 28 Abs. 1 Z 3 und Abs. 2 Z 1 sowie § 32c Abs. 10, in der Fassung des Bundesgesetzes BGBl. I Nr. 53/2018, treten mit 1. September 2018 in Kraft. Mit diesem Zeitpunkt entfallen auch § 7 Abs. 2, 4 und 4a sowie § 20b Abs. 6.
 (38) § 1 Abs. 2 Z 2, § 15c, § 15d Abs. 3, § 17, § 17a Abs. 1, § 17b, § 18e Abs. 3 Z 3, § 19a Abs. 8, § 19b Abs. 3, § 19f Abs. 1 Z 1, § 20 Abs. 1, § 28 Abs. 3 Z 9, § 28 Abs. 5 Z 4, 6, 8 und 9, § 28 Abs. 7 Z 3, § 32 Z 8, sowie § 33 Abs. 3 und 4 in der Fassung BGBl. I Nr. 58/2022, treten mit 1. Juni 2022, § 13 Abs. 1 Z 2 lit. a tritt mit 1. Juli 2026 in Kraft. Die Frist in § 17 Abs. 4 beträgt bis zum Ablauf des 30. Dezember 2024 28 Tage.
+(39) § 19d Abs. 2a und 2b in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2023 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.

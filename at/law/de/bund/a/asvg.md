@@ -5133,7 +5133,7 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 <!-- {"label":"§ 261c","id":"NOR40259024","since":"2024-01-01","amended_by":"BGBl. I Nr. 189/2023"} -->
 
 **Erhöhung der Alterspension bei Aufschub der Geltendmachung des Anspruches**
-§ 261c. (1) Anspruch auf erhöhte Alterspension haben Versicherte, die die Alterspension nach § 253 Abs. 1 nicht schon mit der Erreichung des Regelpensionsalters, sondern erst zu einem späteren Zeitpunkt in Anspruch nehmen, wenn vor diesem Zeitpunkt nicht schon ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus der gesetzlichen Pensionsversicherung – ausgenommen Pensionen aus dem Versicherungsfall des Todes – besteht oder bestand. Für je zwölf Monate der späteren Inanspruchnahme der Alterspension gebührt frühestens ab dem Zeitpunkt der Erfüllung der Wartezeit (§ 236) eine Erhöhung um 4,2% der nach § 261 errechneten Leistung. Bleibt ein Rest von weniger als zwölf Monaten, so beträgt das Ausmaß der Erhöhung für jeden Restmonat ein Zwölftel von 4,2%. Die so erhöhte Leistung, mit Ausnahme eines besonderen Steigerungsbetrages, darf höchstens 91,76% der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 238 Abs. 1, 239 Abs. 1, 241) betragen.
+§ 261c. (1) Anspruch auf erhöhte Alterspension haben Versicherte, die die Alterspension nach § 253 Abs. 1 nicht schon mit der Erreichung des Regelpensionsalters, sondern erst zu einem späteren Zeitpunkt in Anspruch nehmen, wenn vor diesem Zeitpunkt nicht schon ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus der gesetzlichen Pensionsversicherung – ausgenommen Pensionen aus dem Versicherungsfall des Todes – besteht oder bestand. Für je zwölf Monate der späteren Inanspruchnahme der Alterspension gebührt frühestens ab dem Zeitpunkt der Erfüllung der Wartezeit (§ 236) eine Erhöhung um 5,1% der nach § 261 errechneten Leistung. Bleibt ein Rest von weniger als zwölf Monaten, so beträgt das Ausmaß der Erhöhung für jeden Restmonat ein Zwölftel von 5,1%. Die so erhöhte Leistung, mit Ausnahme eines besonderen Steigerungsbetrages, darf höchstens 94,28% der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 238 Abs. 1, 239 Abs. 1, 241) betragen.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 145/2003)
 
 ## § 262
@@ -12240,13 +12240,14 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 
 **Schlussbestimmungen zu Art. 4 des Bundesgesetzes BGBl. I Nr. 69/2023**
 § 786. (1) § 742 Abs. 1 in der Fassung der Z 2 des Bundesgesetzes BGBl. I Nr. 69/2023 tritt rückwirkend mit 5. Mai 2023 in Kraft und mit Ablauf des 30. Juni 2023 außer Kraft.
-(2) Die §§ 742 und 742c samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2023 treten mit 1. Juli 2023 in Kraft und mit Ablauf des 31. Dezember 2023 außer Kraft.
+(2) § 742 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2023 tritt mit 1. Juli 2023 in Kraft und mit Ablauf des 31. März 2024 außer Kraft.
+(2a) § 742c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2023 tritt mit 1. Juli 2023 in Kraft und mit Ablauf des 31. Jänner 2024 außer Kraft.
 (3) § 747 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2023 tritt mit 1. Juli 2023 in Kraft und mit Ablauf des 31. März 2024 außer Kraft.
 (4) § 735 samt Überschrift, § 742a in der Fassung des Bundesgesetzes BGBl. I Nr. 238/2021 samt Überschrift, die §§ 748 und 750 samt Überschriften sowie die §§ 736 Abs. 3 bis 8, 746 Abs. 6 und 7 und 761 Abs. 1 Z 2 treten mit Ablauf des 30. Juni 2023 außer Kraft.
 (5) Die für die Abrechnung des Kostenersatzes durch den Bund aus dem COVID-19-Krisenbewältigungsfonds nach den §§ 735, 736, 742, 742a, 742b, 742c, 746 Abs. 6 und 7, 747, 748 und 750 erforderlichen Unterlagen und Nachweise sind vom Krankenversicherungsträger dem/der Bundesminister/in für Soziales, Gesundheit, Pflege und Konsumentenschutz für die gesetzmäßigen Aufwendungen
-    - – aus den Jahren 2020 bis 2022 bis längstens 31. Dezember 2023,
-    - – aus dem Jahr 2023 bis längstens 31. Dezember 2024,
-    - – aus dem Jahr 2024 bis längstens 31. März 2025
+- – aus den Jahren 2020 bis 2022 bis längstens 31. Dezember 2023,
+- – aus dem Jahr 2023 bis längstens 31. Dezember 2024,
+- – aus dem Jahr 2024 bis längstens 31. März 2025
 bei sonstigem Anspruchsverlust vorzulegen. In begründeten Fällen, insbesondere wenn die erforderlichen Unterlagen und Nachweise aus sachlichen Gründen nicht rechtzeitig beigebracht werden können, kann diese Frist auf Antrag durch den/die Bundesminister/in für Soziales, Gesundheit, Pflege und Konsumentenschutz unter Angabe einer neuen Frist verlängert werden.
 
 ## § 787
@@ -12295,6 +12296,27 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 
 **Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 152/2023**
 § 792. § 49 Abs. 3 Z 11 lit. d, Z 16, Z 16a und Abs. 9 Z 2 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2023 tritt mit 1. Jänner 2024 in Kraft.
+
+## § 794
+<!-- {"label":"§ 794","id":"NOR40259027","since":"2024-01-01","amended_by":"BGBl. I Nr. 189/2023"} -->
+
+**Schlussbestimmungen zu Art. 1 des Bundesgesetzes BGBl. I Nr. 189/2023**
+§ 794. (1) Die §§ 54b und 261c Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2023 treten mit 1. Jänner 2024 in Kraft.
+(2) Die Verrechnung der Beitragsübernahme nach § 54b in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2023 erfolgt rückwirkend nach Vorliegen der erforderlichen technischen Anpassungen in allen betroffenen Systemen.
+(3) § 54b in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2023 tritt mit Ablauf des 31. Dezember 2025 außer Kraft.
+(4) Der Dachverband hat bis zum 31. März 2025 eine Evaluierung der Beitragsübernahme durch den Bund (§ 54b) unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz im übertragenen Wirkungsbereich vorzunehmen. Der Evaluierungsbericht ist dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz vorzulegen und von diesem an den Nationalrat zu übermitteln.
+
+## § 796
+<!-- {"label":"§ 796","id":"NOR40259028","since":"2024-01-01","amended_by":"BGBl. I Nr. 189/2023"} -->
+
+**Verfügung über Impfstoffe und Bedarfsmaterialien zur Verabreichung von COVID-19-Impfstoffen sowie über COVID-19-Arzneimittel**
+§ 796. (1) Der/Die Bundesminister/in für Soziales, Gesundheit, Pflege und Konsumentenschutz wird ermächtigt, über vom Bund angeschaffte COVID19Impfstoffe und über vom Bund angeschaffte Bedarfsmaterialien zur Verabreichung von COVID19Impfstoffen bis zum Ablauf des 30. Juni 2024 zu verfügen und zwar
+- 1. durch die entgeltliche Verteilung an inländische Rechtsträger oder Einzelpersonen oder
+- 2. durch die unentgeltliche Verteilung an inländische Rechtsträger oder Einzelpersonen, soweit diese zur Eindämmung von COVID-19 erforderlich ist, oder
+- 3. soweit der Bedarf im Inland gedeckt ist
+  - a) im Einvernehmen mit dem/der Bundesminister/in für europäische und internationale Angelegenheiten durch die entgeltliche Übereignung von Impfstoffen an internationale Organisationen und Staaten, wobei die Übereignung auch unentgeltlich erfolgen kann, wenn dies entwicklungs-, nachbarschafts- bzw. gesundheitspolitische Gründe nahelegen, oder
+  - b) durch die unentgeltliche Übertragung von Bedarfsmaterialien an internationale Organisationen und die entgeltliche oder unentgeltliche Übertragung von Bedarfsmaterialien an andere Staaten.
+(2) Für vom Bund angeschaffte COVID-19-Arzneimittel gilt Abs. 1 mit der Maßgabe, dass der/die Bundesminister/in ermächtigt wird, bis zum Ablauf des 30. April 2024 über diese zu verfügen.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161101","since":"1989-01-01"} -->
