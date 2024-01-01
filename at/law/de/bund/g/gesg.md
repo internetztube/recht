@@ -44,10 +44,10 @@ language_status: "official"
 (3) Beim Risikomanagement sind die Ergebnisse der Risikobewertung und allenfalls dafür vorliegende Gutachten der Europäischen Lebensmittelbehörde und der Agentur sowie andere sachdienliche Faktoren zu berücksichtigen.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40068988","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
+<!-- {"label":"§ 3a","id":"NOR40256783","since":"2024-01-01","amended_by":"BGBl. I Nr. 186/2023"} -->
 
 **Gesundheitsschutz im medizinischen Bereich**
-§ 3a. Bei der klinischen Prüfung von Arzneimitteln, bei der klinischen Prüfung bzw. Leistungsbewertungsprüfung von Medizinprodukten, bei der Zulassung von Arzneispezialitäten, bei der Pharmakovigilanz, bei der Medizinproduktevigilanz, bei der Überwachung von Arzneimitteln und von Medizinprodukten, bei der Überprüfung von arzneimittel- und medizinprodukteproduzierenden Betrieben, bei der Kontrolle von Medizinprodukteanwendern sowie bei der Überwachung von Krankheiten ist das gebotene Schutzniveau für Menschen und gegebenenfalls Tiere entsprechend dem Stand der Wissenschaften einzuhalten.
+§ 3a. Bei der klinischen Prüfung von Arzneimitteln und Tierarzneimitteln, bei der klinischen Prüfung bzw. Leistungsbewertungsprüfung von Medizinprodukten, bei der Zulassung von Arzneispezialitäten und Tierarzneimitteln, bei der Pharmakovigilanz, bei der Medizinproduktevigilanz, bei der Überwachung von Arzneimitteln, Tierarzneimitteln und von Medizinprodukten, bei der Überprüfung von arzneimittel-, tierarzneimittel- und medizinprodukteproduzierenden Betrieben, bei der Kontrolle von Medizinprodukteanwendern sowie bei der Überwachung von Krankheiten ist das gebotene Schutzniveau für Menschen und gegebenenfalls für Tiere entsprechend dem Stand der Wissenschaften einzuhalten.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40068989","since":"2006-01-01","amended_by":"BGBl. I Nr. 107/2005"} -->
@@ -93,7 +93,7 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 (8) Sachverständige der Kommission und des Bundesministers für Land- und Forstwirtschaft, Umwelt und Wasserwirtschaft können die Kontrollorgane bei der Durchführung von Tätigkeiten im Rahmen der in Abs. 1 angeführten Bundesgesetze begleiten.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40235530","since":"2021-05-26","amended_by":"BGBl. I Nr. 122/2021"} -->
+<!-- {"label":"§ 6a","id":"NOR40259204","since":"2024-01-01","amended_by":"BGBl. I Nr. 192/2023"} -->
 
 **Bundesamt für Sicherheit im Gesundheitswesen**
 § 6a. (1) Die Vollziehung folgender Aufgaben obliegt dem Bundesamt für Sicherheit im Gesundheitswesen:
@@ -220,7 +220,7 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 (7) Die Agentur ist zu allen Geschäften und Maßnahmen berechtigt, die zur Erfüllung der Aufgaben notwendig oder nützlich erscheinen, so auch zur Gründung von Tochtergesellschaften und zum Erwerb von Beteiligungen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40227928","since":"2022-01-01","amended_by":"BGBl. I Nr. 135/2020"} -->
+<!-- {"label":"§ 8","id":"NOR40256785","since":"2024-01-01","amended_by":"BGBl. I Nr. 186/2023"} -->
 
 **Aufgaben der Agentur**
 § 8. (1) Die Agentur hat die zur Erfüllung ihrer Aufgaben erforderliche Forschung zu betreiben und einschlägige wissenschaftliche Erkenntnisse zu vermitteln.
@@ -235,14 +235,14 @@ Während der Amtsstunden kann jeder in die amtlichen Nachrichten Einsicht nehmen
 - 6b. Bewertung von Ernährungsrisiken und Schaffung von Datengrundlagen für Maßnahmen im Bereich der ernährungsbezogenen Prävention; Durchführung von Erhebungen des Lebensmittelangebots (insbesondere Nährwerte) und Ernährungsverhaltens sowie die Bereitstellung von transparenten Ernährungsinformationen. Die Agentur ist berechtigt die Ergebnisse ihrer Erhebungen und Bewertungen der Öffentlichkeit in angemessener Weise, etwa in Form von bewertenden Berichten auf ihrer Internetseite, zur Verfügung zu stellen;
 - 7. Mitwirkung, Untersuchung, Diagnose und Begutachtung im Rahmen der Tierseuchen- und Zoonosenbekämpfung und Überwachung der Tiergesundheit sowie im Rahmen der Schlachttier und Fleischuntersuchung, veterinärmedizinische Untersuchungen von Proben und Materialien tierischer Herkunft sowie die Herstellung und Prüfung von Sera, Impfstoffen gegen Tierkrankheiten, Bakterienpräparaten, Hämoderivaten, Arzneimitteln und von Desinfektionsmitteln, Lagerung und In-Verkehr-Bringen von Sera und Impfstoffen gegen Tierkrankheiten;
 - 8. Untersuchung und Begutachtung von Saat- oder Pflanzgut oder Sorten von Saat- oder Pflanzgut im Sinne des Saatgutgesetzes 1997, des Pflanzgutgesetzes 1997 sowie des Sortenschutzgesetzes 2001;
-- 9. Untersuchung und Begutachtung von Futtermitteln, Vormischungen und Zusatzstoffen im Sinne des Futtermittelgesetzes 1999;
+- 9. Untersuchung und Begutachtung von Futtermitteln, Vormischungen und Zusatzstoffen im Sinne des Futtermittelgesetzes 1999 sowie Arzneifuttermitteln und Zwischenerzeugnissen;
 - 10. Untersuchung und Begutachtung von Düngemitteln, Bodenhilfsstoffen, Kultursubstraten und Pflanzenhilfsmitteln im Sinne des Düngemittelgesetzes 1994, sowie Untersuchung, Begutachtung und Bewertung von Böden im Hinblick auf die Sicherstellung der Funktion als landwirtschaftliche Produktionsgrundlage;
 - 11. Untersuchung und Begutachtung von Pflanzenschutzmitteln im Sinne des Pflanzenschutzmittelgesetzes 2011 sowie von Proben nach dem Pflanzenschutzgesetz 2011;
 - 12. Untersuchung und Begutachtung von Waren nach dem Vermarktungsnormengesetz;
-- 12a. Untersuchungen für die Chargenfreigabe von Arzneispezialitäten;
-- 13. Chargenfreigabe von Arzneispezialitäten, analytische Untersuchungen, theoretische Bewertungen und Begutachtungen von Arzneimitteln;
+- 12a. Untersuchungen für die Chargenfreigabe von Arzneispezialitäten sowie Tierarzneimitteln;
+- 13. Chargenfreigabe von Arzneispezialitäten sowie Tierarzneimitteln, analytische Untersuchungen, theoretische Bewertungen und Begutachtungen von Arzneimitteln sowie Tierarzneimitteln;
 - 14. Untersuchung und Bewertung von Medizinprodukten sowie die Marktüberwachung des Medizinproduktemarktes,
-- 15. Feststellung der Arzneimitteleigenschaft eines Produktes in Abgrenzung zu anderen Produkten,
+- 15. Feststellung der Arzneimittel- oder Tierarzneimitteleigenschaft eines Produktes in Abgrenzung zu anderen Produkten,
 - 16. Untersuchung und Begutachtung von menschlichen Zellen und Geweben nach dem Gewebesicherheitsgesetz,
 - 17. Anbau von Pflanzen der Gattung Cannabis zwecks Gewinnung von Suchtgift für die Herstellung von Arzneimitteln sowie damit verbundene wissenschaftliche Zwecke (§ 6a des Suchtmittelgesetzes) sowie die Prüfung von Sorten, Saatgut, Kultivaren, Linien, Pflanzen und Pflanzenteilen von Pflanzen der Gattung Cannabis für die Herstellung von Arzneimitteln;
 - 18. Erarbeitung und Umsetzung von Maßnahmen zur Erhaltung und Verbesserung der Bienengesundheit, des Bienenschutzes und der Produktion qualitativ hochwertiger Bienenprodukte;
@@ -595,7 +595,7 @@ bereits ab Inkrafttreten dieses Bundesgesetzes durchgeführt werden.
 (9) Mit der Vollziehung des § 19 Abs. 13a ist der jeweilige Bundesminister im Einvernehmen mit dem Bundesminister für Finanzen betraut.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40258632","since":"2023-12-31","amended_by":"BGBl. I Nr. 186/2023"} -->
+<!-- {"label":"§ 21","id":"NOR40259205","since":"2024-01-01","amended_by":"BGBl. I Nr. 192/2023"} -->
 
 **Inkrafttreten von Novellenvorschriften**
 § 21. (1) § 6 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2013 tritt am 1. Jänner 2014 in Kraft.
