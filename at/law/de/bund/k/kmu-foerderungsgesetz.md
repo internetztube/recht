@@ -16,8 +16,8 @@ language_status: "official"
 <!-- {"label":"§ 1","id":"NOR40248390","since":"2024-01-01","amended_by":"BGBl. I Nr. 185/2022"} -->
 
 **Zielsetzung**
-§ 1. (1) Aufgabe des Bundes nach diesem Bundesgesetz ist es, kleine und mittlere Unternehmen (KMU) durch die im Abs. 2 umschriebenen Förderungsmaßnahmen des Bundesministers für Arbeit und Wirtschaft zu unterstützen. Eine weitere Aufgabe des Bundes ist es, die durch die COVID19Krisensituation zum Erliegen gekommene Planung und Durchführung von Veranstaltungen und Kongressen – unabhängig von der Unternehmensgröße des Veranstalters – wieder zu ermöglichen.
-(2) Die Förderungsmaßnahmen haben – mit dem Ziel, durch eine verstärkte Förderung der KMU das Beschäftigungsvolumen, die Innovationskraft und die Dynamik der Wirtschaft zu erhöhen – der Sicherung oder Hebung der Ertragsfähigkeit (Strukturverbesserung) von bestehenden KMU durch Erleichterung von Marktanpassungsmaßnahmen und von Maßnahmen zur Verbesserung der Wettbewerbsfähigkeit sowie der Gründung von wettbewerbsfähigen KMU zu dienen. Förderungsmaßnahmen zugunsten von Veranstaltungen und Kongressen dienen der Belebung der Tourismus- und Freizeitwirtschaft sowie des kulturellen Angebotes, insbesondere im von der COVID-19-Krisensituation besonders betroffenen urbanen Bereich.
+§ 1. (1) Aufgabe des Bundes nach diesem Bundesgesetz ist es, kleine und mittlere Unternehmen (KMU) durch die im Abs. 2 umschriebenen Förderungsmaßnahmen des Bundesministers für Arbeit und Wirtschaft zu unterstützen.
+(2) Die Förderungsmaßnahmen haben – mit dem Ziel, durch eine verstärkte Förderung der KMU das Beschäftigungsvolumen, die Innovationskraft und die Dynamik der Wirtschaft zu erhöhen – der Sicherung oder Hebung der Ertragsfähigkeit (Strukturverbesserung) von bestehenden KMU durch Erleichterung von Marktanpassungsmaßnahmen und von Maßnahmen zur Verbesserung der Wettbewerbsfähigkeit sowie der Gründung von wettbewerbsfähigen KMU zu dienen.
 
 ## § 2
 <!-- {"label":"§ 2","id":"NOR40248393","since":"2022-12-07","amended_by":"BGBl. I Nr. 185/2022"} -->
