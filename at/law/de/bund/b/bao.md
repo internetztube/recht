@@ -306,7 +306,7 @@ Dies gilt nur insoweit, als der Erwerber im Zeitpunkt der Übereignung die in Be
 (2) Zu den kirchlichen Zwecken gehören insbesondere die Errichtung, Erhaltung und Ausschmückung von Gottes(Bet)häusern und kirchlichen Gemeinde(Pfarr)häusern, die Abhaltung des Gottesdienstes, von kirchlichen Andachten und sonstigen religiösen oder seelsorglichen Veranstaltungen, die Ausbildung von Geistlichen und Ordenspersonen, die Erteilung von Religionsunterricht, die Beerdigung und Pflege des Andenkens der Toten in religiöser Hinsicht, ferner die Verwaltung des Kirchenvermögens, die Besoldung der Geistlichen und der kirchlichen Dienstnehmer, die Alters- und Invalidenversorgung dieser Personen und die Versorgung ihrer Witwen und Waisen einschließlich der Schaffung und Führung besonderer Einrichtungen (Heime) für diesen Personenkreis.
 
 ## § 39
-<!-- {"label":"§ 39","id":"NOR12043810","since":"1980-04-19","amended_by":"BGBl. Nr. 151/1980"} -->
+<!-- {"label":"§ 39","id":"NOR40258381","since":"2024-01-01","amended_by":"BGBl. I Nr. 188/2023"} -->
 
 § 39. Ausschließliche Förderung liegt vor, wenn folgende fünf Voraussetzungen zutreffen:
 - 1. Die Körperschaft darf, abgesehen von völlig untergeordneten
@@ -317,13 +317,13 @@ Nebenzwecken, keine anderen als gemeinnützige, mildtätige oder kirchliche Zwec
 - 5. Bei Auflösung oder Aufhebung der Körperschaft oder bei Wegfall ihres bisherigen Zweckes darf das Vermögen der Körperschaft, soweit es die eingezahlten Kapitalanteile der Mitglieder und den gemeinen Wert der von den Mitgliedern geleisteten Sacheinlagen übersteigt, nur für gemeinnützige, mildtätige oder kirchliche Zwecke verwendet werden.
 
 ## § 40
-<!-- {"label":"§ 40","id":"NOR12043811","since":"1962-01-01"} -->
+<!-- {"label":"§ 40","id":"NOR40258382","since":"2024-01-01","amended_by":"BGBl. I Nr. 188/2023"} -->
 
 § 40. (1) Unmittelbare Förderung liegt vor, wenn eine Körperschaft den gemeinnützigen, mildtätigen oder kirchlichen Zweck selbst erfüllt. Dies kann auch durch einen Dritten geschehen, wenn dessen Wirken wie eigenes Wirken der Körperschaft anzusehen ist.
 (2) Eine Körperschaft, die sich auf die Zusammenfassung, insbesondere Leitung ihrer Unterverbände beschränkt, dient gemeinnützigen, mildtätigen oder kirchlichen Zwecken, wenn alle Unterverbände gemeinnützigen, mildtätigen oder kirchlichen Zwecken dienen.
 
 ## § 40a
-<!-- {"label":"§ 40a","id":"NOR40205327","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 40a","id":"NOR40258383","since":"2024-01-01","amended_by":"BGBl. I Nr. 188/2023"} -->
 
 § 40a. Eine Körperschaft verliert ihre wegen Betätigung für gemeinnützige, mildtätige oder kirchliche Zwecke zustehenden Begünstigungen auf abgabenrechtlichem Gebiet nicht dadurch, dass sie für die Verwirklichung zumindest eines der von ihr verfolgten begünstigten Zwecke
 - 1. teilweise oder ausschließlich Mittel (insbesondere Wirtschaftsgüter und wirtschaftliche Vorteile) begünstigten Einrichtungen im Sinne des § 4a Abs. 3 bis 6, des § 4b oder des § 4c EStG 1988 zur unmittelbaren Förderung dieses Zweckes zuwendet,
@@ -331,7 +331,7 @@ Nebenzwecken, keine anderen als gemeinnützige, mildtätige oder kirchliche Zwec
 Dabei hat zumindest einer der von der empfangenden Körperschaft verfolgten Zwecke in einem der von der zuwendenden oder leistungserbringenden Körperschaft verfolgten Zwecke Deckung zu finden (Zwecküberschneidung). Eine abweichende territoriale Ausrichtung der beiden Körperschaften ist dabei unbeachtlich.
 
 ## § 40b
-<!-- {"label":"§ 40b","id":"NOR40205328","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 40b","id":"NOR40258384","since":"2024-01-01","amended_by":"BGBl. I Nr. 188/2023"} -->
 
 § 40b. (1) Eine Körperschaft verliert ihre wegen Betätigung für gemeinnützige Zwecke zustehenden Begünstigungen auf abgabenrechtlichem Gebiet nicht dadurch, dass sie für die Verwirklichung zumindest eines der von ihr verfolgten begünstigten Zwecke, Mittel teilweise oder ausschließlich für die Vergabe von Stipendien oder Preisen zum Zweck der Förderung
 - 1. von der Wissenschaft dienenden Forschungsaufgaben sowie von damit verbundenen wissenschaftlichen Publikationen und Dokumentationen,
@@ -345,7 +345,7 @@ verwendet.
 (4) Die Entscheidung über die Vergabe von Stipendien oder Preisen gemäß Abs. 1 Z 5 kann bei Stiftungen oder Fonds, auf die das Bundes-Stiftungs- und Fondsgesetz 2015 (BStFG 2015), BGBl. I Nr. 160/2015 anwendbar ist oder die nach diesem Bundesgesetz entsprechenden, landesgesetzlichen Regelungen errichtet wurden, auch durch ein nicht entsprechend Abs. 2 zusammengesetztes Organ der Körperschaft nach im Vorhinein schriftlich festgelegten, objektiven und transparenten Kriterien erfolgen. Eine solche Entscheidung bedarf einer schriftlichen Begründung, die den Entscheidungsprozess objektiv und transparent nachvollziehbar darstellt. Sowohl der Kriterienkatalog als auch die Entscheidung über die Vergabe samt Begründung sind im Internet zu veröffentlichen.
 
 ## § 41
-<!-- {"label":"§ 41","id":"NOR12055710","since":"1996-12-31","amended_by":"BGBl. Nr. 797/1996"} -->
+<!-- {"label":"§ 41","id":"NOR40258385","since":"2024-01-01","amended_by":"BGBl. I Nr. 188/2023"} -->
 
 § 41. (1) Die Satzung der Körperschaft muß eine ausschließliche und unmittelbare Betätigung für einen gemeinnützigen, mildtätigen oder kirchlichen Zweck ausdrücklich vorsehen und diese Betätigung genau umschreiben; als Satzung im Sinn der §§ 41 bis 43 gilt auch jede andere sonst in Betracht kommende Rechtsgrundlage einer Körperschaft.
 (2) Eine ausreichende Bindung der Vermögensverwendung im Sinn des § 39 Z 5 liegt vor, wenn der Zweck, für den das Vermögen bei Auflösung oder Aufhebung der Körperschaft oder bei Wegfall ihres bisherigen Zweckes zu verwenden ist, in der Satzung (Abs. 1) so genau bestimmt wird, daß auf Grund der Satzung geprüft werden kann, ob der Verwendungszweck als gemeinnützig, mildtätig oder kirchlich anzuerkennen ist.
@@ -358,17 +358,17 @@ verwendet.
 Die Anzeigepflicht gemäß § 41 Abs. 3 besteht gegenüber den Abgabenbehörden, denen die Erhebung der betroffenen Abgaben obliegt.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR12043813","since":"1962-01-01"} -->
+<!-- {"label":"§ 42","id":"NOR40258386","since":"2024-01-01","amended_by":"BGBl. I Nr. 188/2023"} -->
 
 § 42. Die tatsächliche Geschäftsführung einer Körperschaft muß auf ausschließliche und unmittelbare Erfüllung des gemeinnützigen, mildtätigen oder kirchlichen Zweckes eingestellt sein und den Bestimmungen entsprechen, die die Satzung aufstellt.
 
 ## § 43
-<!-- {"label":"§ 43","id":"NOR40145049","since":"2013-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 43","id":"NOR40258387","since":"2024-01-01","amended_by":"BGBl. I Nr. 188/2023"} -->
 
 § 43. Die Satzung (§ 41) und die tatsächliche Geschäftsführung (§ 42) müssen, um die Voraussetzung für eine abgabenrechtliche Begünstigung zu schaffen, den Erfordernissen dieses Bundesgesetzes bei der Körperschaftsteuer während des ganzen Veranlagungszeitraumes, bei den übrigen Abgaben im Zeitpunkt der Entstehung der Abgabenschuld entsprechen.
 
 ## § 44
-<!-- {"label":"§ 44","id":"NOR40047389","since":"2003-12-20","amended_by":"BGBl. I Nr. 124/2003"} -->
+<!-- {"label":"§ 44","id":"NOR40258388","since":"2024-01-01","amended_by":"BGBl. I Nr. 188/2023"} -->
 
 § 44. (1) Einer Körperschaft, die einen Gewerbebetrieb oder einen land- und forstwirtschaftlichen Betrieb unterhält, kommt eine Begünstigung auf abgabenrechtlichem Gebiet wegen Betätigung für gemeinnützige, mildtätige oder kirchliche Zwecke nicht zu.
 (2) Das für die Erhebung der Umsatzsteuer zuständige Finanzamt kann auf Antrag des Abgabepflichtigen von der Geltendmachung einer Abgabepflicht in den Fällen des Abs. 1 ganz oder teilweise absehen, wenn andernfalls die Erreichung des von der Körperschaft verfolgten gemeinnützigen, mildtätigen oder kirchlichen Zweckes vereitelt oder wesentlich gefährdet wäre. Eine solche Bewilligung kann von Bedingungen und Auflagen abhängig gemacht werden, die mit der Erfüllung der gemeinnützigen, mildtätigen oder kirchlichen Zwecke zusammenhängen oder die Erreichung dieser Zwecke zu fördern geeignet sind.
@@ -391,7 +391,7 @@ Für Bescheide gemäß § 44 Abs. 2 sind die Abgabenbehörden zuständig, denen 
 (3) Unterhält eine Körperschaft einen wirtschaftlichen Geschäftsbetrieb, auf den weder die Voraussetzungen des Abs. 1 noch jene des Abs. 2 zutreffen, so findet § 44 Anwendung.
 
 ## § 45a
-<!-- {"label":"§ 45a","id":"NOR40018887","since":"2001-06-27","amended_by":"BGBl. I Nr. 59/2001"} -->
+<!-- {"label":"§ 45a","id":"NOR40258389","since":"2024-01-01","amended_by":"BGBl. I Nr. 188/2023"} -->
 
 § 45a. Übersteigen Umsätze gemäß § 1 Abs. 1 Z 1 und 2 des Umsatzsteuergesetzes 1994, die von einer Körperschaft im Rahmen von land- und forstwirtschaftlichen Betrieben, Gewerbebetrieben und wirtschaftlichen Geschäftsbetrieben gemäß § 45 Abs. 3 ausgeführt werden, im Veranlagungszeitraum insgesamt nicht den Betrag von 40 000 Euro, so gilt unbeschadet der Ermächtigung des § 44 Abs. 2 eine Bewilligung im Sinne der letztgenannten Bestimmung insoweit als erteilt, als die Abgabepflicht hinsichtlich dieser Betriebe zwar bestehen bleibt, die Begünstigungen der Körperschaft auf abgabenrechtlichem Gebiet jedoch nicht berührt werden. Voraussetzung dafür ist, daß erzielte Überschüsse dieser Betriebe zur Förderung gemeinnütziger, mildtätiger oder kirchlicher Zwecke der Körperschaft dienen.
 
@@ -616,7 +616,7 @@ vornehmen. Die zuständige Abgabenbehörde des Bundes ist von den vorgenommenen 
 (4) Sonstige Befugnisse, die sich aus anderen rechtlichen Bestimmungen ergeben, bleiben unberührt.
 
 ## § 54a
-<!-- {"label":"§ 54a","id":"NOR40246282","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 54a","id":"NOR40254843","since":"2024-01-01","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 **Unterstützungsleistungen innerhalb der Bundesfinanzverwaltung**
 § 54a. (1) Organe des Finanzamtes Österreich haben schriftliche Anbringen (§ 85 Abs. 1) entgegenzunehmen, für deren Behandlung entweder das Finanzamt für Großbetriebe, das Amt für den nationalen Emissionszertifikatehandel im Zollamt Österreich oder das Amt für Betrugsbekämpfung zuständig ist. Dabei gilt Folgendes:
@@ -624,10 +624,7 @@ vornehmen. Die zuständige Abgabenbehörde des Bundes ist von den vorgenommenen 
 - 2. Das Finanzamt Österreich hat Anbringen ohne unnötigen Aufschub zu digitalisieren und der zuständigen Einrichtung zur Verfügung zu stellen. Das gilt auch, wenn das Anbringen beim Finanzamt für Großbetriebe oder beim Amt für Betrugsbekämpfung eingebracht worden ist.
 - 3. Die ganz oder teilweise automatisierte sowie die nichtautomatisierte Verarbeitung personenbezogener Daten durch das Finanzamt Österreich ist zulässig, soweit sie für Zwecke der Digitalisierung und Zur-Verfügung-Stellung von Anbringen erforderlich ist.
 (2) Die mit der Entgegennahme von Barzahlungen (§ 211 Abs. 1 Z 5) betrauten Organe des Finanzamtes Österreich oder des Amts für Betrugsbekämpfung haben die damit verbundenen Tätigkeiten auch für jede andere Einrichtung der Bundesfinanzverwaltung, außer für das Zollamt Österreich, auszuüben.
-(3) Ist das Finanzamt Österreich für die Erhebung der Umsatzsteuer eines Abgabepflichtigen, der eine Beihilfe nach dem Gesundheits- und Sozialbereich-Beihilfengesetz – GSBG, BGBl. Nr. 746/1996, geltend gemacht hat, zuständig, gilt Folgendes:
-- 1. Das Finanzamt Österreich hat das Finanzamt für Großbetriebe rechtzeitig vor der Durchführung einer Außenprüfung oder einer die Umsatzsteuer betreffende Nachschau zu informieren.
-- 2. Organe des Finanzamtes Österreich haben im Auftrag des Finanzamtes für Großbetriebe eine Außenprüfung oder eine Nachschau betreffend die Beihilfe nach dem GSBG durchzuführen.
-Nach Beendigung der Außenprüfung ist dem Finanzamt für Großbetriebe eine Abschrift des Prüfungsberichts, nach Beendigung der Nachschau eine Abschrift der Niederschrift zu übermitteln.
+(Anm.: Abs. 3 aufgehoben durch Art. 13 Z 1, BGBl. I Nr. 110/2023)
 (4) An der Erledigung eines Antrags auf einen Auskunftsbescheid (§ 118) dürfen auch Organe einer anderen Abgabenbehörde des Bundes mitwirken. Die Offenbarung von Verhältnissen oder Umständen gegenüber diesen Organen dient der Durchführung eines Abgabenverfahrens im Sinn der § 48a Abs. 4 lit. a und § 48e Abs. 1 Z 4 lit. a.
 (5) An einem Verständigungs- oder Schiedsverfahren aufgrund eines Abkommens oder Übereinkommens (§ 3 Abs. 1 Z 1 EU-BStbG) einschließlich Verfahren auf die das EU-BStbG anzuwenden ist, dürfen auch Organe einer anderen Abgabenbehörde des Bundes mitwirken. Die Offenbarung von Verhältnissen oder Umständen gegenüber diesen Organen dient der Durchführung eines Abgabenverfahrens im Sinn der § 48a Abs. 4 lit. a und § 48e Abs. 1 Z 4 lit. a.
 (6) Die Offenbarung von Verhältnissen oder Umständen gegenüber Organen einer Einrichtung der Bundesfinanzverwaltung, die zur Erledigung von Aufgaben, die mehrere Abgabenbehörden betreffen, ämterübergreifend zusammenarbeiten, dient der Durchführung eines Abgabenverfahrens im Sinn von § 48a Abs. 4 lit. a und § 48e Abs. 1 Z 4 lit. a.
@@ -692,7 +689,7 @@ von Abgabepflichtigen, die unter § 61 Abs. 1 Z 5 bis 8 fallen und denen noch ke
 - 6. die Erhebung der Einkommensteuer durch Abzug vom Arbeitslohn für Bezüge und Vorteile von Arbeitgebern ohne Betriebsstätte im Sinn des § 81 EStG 1988 im Inland sowie für die Entgegennahme und Bearbeitung von Lohnbescheinigungen gemäß § 84a Abs. 1 EStG 1988 (§ 47 Abs. 1 EStG 1988).
 
 ## § 61
-<!-- {"label":"§ 61","id":"NOR40246284","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 61","id":"NOR40258395","since":"2024-01-01","amended_by":"BGBl. I Nr. 187/2023"} -->
 
 **Zuständigkeit des Finanzamtes für Großbetriebe**
 § 61. (1) Das Finanzamt für Großbetriebe ist in Bezug auf die in Abs. 2 und 3 genannten Angelegenheiten zuständig für
@@ -821,7 +818,7 @@ Davon ausgenommen sind die Ernennung von Schiedsrichtern, die Einsetzung eines S
 § 79. Für die Rechts- und Handlungsfähigkeit gelten die Bestimmungen des bürgerlichen Rechtes. § 2 Zivilprozeßordnung ist sinngemäß anzuwenden.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40062320","since":"2004-12-31","amended_by":"BGBl. I Nr. 180/2004"} -->
+<!-- {"label":"§ 80","id":"NOR40258392","since":"2024-01-01","amended_by":"BGBl. I Nr. 200/2023"} -->
 
 **2. Vertreter.**
 § 80. (1) Die zur Vertretung juristischer Personen berufenen Personen und die gesetzlichen Vertreter natürlicher Personen haben alle Pflichten zu erfüllen, die den von ihnen Vertretenen obliegen, und sind befugt, die diesen zustehenden Rechte wahrzunehmen. Sie haben insbesondere dafür zu sorgen, daß die Abgaben aus den Mitteln, die sie verwalten, entrichtet werden.
@@ -1162,7 +1159,7 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 (2) Entscheidungen der Gerichte, durch die privatrechtliche Vorfragen als Hauptfragen entschieden wurden, sind von der Abgabenbehörde im Sinn des Abs. 1 zu beurteilen. Eine Bindung besteht nur insoweit, als in dem gerichtlichen Verfahren, in dem die Entscheidung ergangen ist, bei der Ermittlung des Sachverhaltes von Amts wegen vorzugehen war.
 
 ## § 118
-<!-- {"label":"§ 118","id":"NOR40246290","since":"2023-01-01","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 118","id":"NOR40254848","since":"2024-01-01","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 **B. Auskunftsbescheid, Forschungsbestätigung und multilaterale Risikobewertung**
 **Auskunftsbescheid**
@@ -1184,6 +1181,7 @@ Nach Maßgabe der vorhandenen technischen Möglichkeiten kann Akteneinsicht (§ 
 - d) die Formulierung konkreter Rechtsfragen;
 - e) die Darlegung einer eingehend begründeten Rechtsansicht zu den formulierten Rechtsfragen;
 - f) die für die Höhe des Verwaltungskostenbeitrages (Abs. 10) maßgebenden Angaben.
+Der Antrag ist elektronisch im Verfahren FinanzOnline einzubringen, sofern der Antragsteller im Zeitpunkt der Antragstellung eine inländische Steuernummer hat.
 (5) Die Erlassung von Auskunftsbescheiden und die Erhebung des Verwaltungskostenbeitrages obliegt dem Finanzamt, das für die Erhebung der betreffenden Abgabe oder für die Erlassung des betreffenden Feststellungsbescheides (§§ 185 ff) zuständig ist oder mangels eines solchen Finanzamtes jenem Finanzamt, das bei Verwirklichung des dem Antrag zugrunde gelegten Sachverhaltes voraussichtlich zuständig wäre. Sind mehrere Finanzämter zuständig, so obliegt die Bescheiderlassung jenem dieser Finanzämter, das als erstes Kenntnis vom Antrag erlangt.
 (5a) Der Auskunftsbescheid ist tunlichst innerhalb von zwei Monaten nach der Antragstellung zu erlassen.
 (6) Der Auskunftsbescheid hat zu enthalten:
@@ -1328,7 +1326,7 @@ Wird durch einen anzeigepflichtigen Vorgang die Betragsgrenze der lit. a oder b 
 (5) Bei einem land- und forstwirtschaftlichen Betrieb braucht sich die jährliche Bestandsaufnahme nicht auf das stehende Holz zu erstrecken. Dies gilt sowohl in Fällen einer steuerlichen Buchführungspflicht nach Abs. 1 und § 124 als auch im Fall einer freiwilligen Buchführung. Der Bundesminister für Finanzen kann durch Verordnung bestimmen, welche besonderen Zusammenstellungen, Verzeichnisse und Register von buchführenden Land- und Forstwirten für steuerliche Zwecke zu führen sind.
 
 ## § 126
-<!-- {"label":"§ 126","id":"NOR40246292","since":"2023-01-01","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 126","id":"NOR40258390","since":"2024-01-01","amended_by":"BGBl. I Nr. 188/2023"} -->
 
 § 126. (1) Die Abgabepflichtigen und die zur Einbehaltung und Abfuhr von Abgaben verpflichteten Personen haben jene Aufzeichnungen zu führen, die nach Maßgabe der einzelnen Abgabenvorschriften zur Erfassung der abgabepflichtigen Tatbestände dienen.
 (2) Insbesondere haben Abgabepflichtige, soweit sie weder nach §§ 124 oder 125 zur Führung von Büchern verpflichtet sind, noch ohne gesetzliche Verpflichtung Bücher führen und soweit Abgabenvorschriften nicht anderes bestimmen, für Zwecke der Erhebung der Abgaben vom Einkommen und Ertrag ihre Betriebseinnahmen und Betriebsausgaben aufzuzeichnen und zum Ende eines jeden Jahres zusammenzurechnen.
@@ -1768,7 +1766,7 @@ Die Buchhaltungsagentur des Bundes hat dem Bundesminister für Finanzen auf dess
 § 159. § 158 Abs. 1 gilt auch für Ersuchschreiben an Notare, soweit sich das Ersuchen auf die Tätigkeit der Notare im Rahmen ihres gesetzlichen Wirkungskreises als Gerichtskommissäre oder auf Notariatsakte mit Ausnahme der noch nicht kundgemachten letztwilligen Anordnungen bezieht. Die Beantwortung solcher Ersuchschreiben darf nicht mit dem Hinweis auf gesetzliche Verpflichtungen zur Verschwiegenheit abgelehnt werden.
 
 ## § 160
-<!-- {"label":"§ 160","id":"NOR40246299","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 160","id":"NOR40258393","since":"2024-01-01","amended_by":"BGBl. I Nr. 200/2023"} -->
 
 § 160. (1) Eintragungen in das Grundbuch, denen Rechtsvorgänge über den Erwerb von Grundstücken zugrunde liegen, mit Ausnahme von Vormerkungen sowie von Eintragungen gemäß § 13, 15 und 16 des Liegenschaftsteilungsgesetzes, dürfen erst dann vorgenommen werden, wenn eine Bescheinigung des Finanzamtes vorliegt, dass der Eintragung hinsichtlich der Grunderwerbsteuer sowie der Stiftungseingangssteuer Bedenken nicht entgegenstehen. Solche Eintragungen dürfen auch vorgenommen werden, wenn eine Erklärung gemäß § 12 des Grunderwerbsteuergesetzes 1987 oder § 3 Abs. 4 des Stiftungseingangssteuergesetzes vorliegt.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 77/2016)
@@ -2042,6 +2040,15 @@ wenn an den Einkünften derselben Einkunftsart mehrere Personen beteiligt sind.
 § 198. (1) Soweit in Abgabenvorschriften nicht anderes vorgeschrieben ist, hat die Abgabenbehörde die Abgaben durch Abgabenbescheide festzusetzen.
 (2) Abgabenbescheide haben im Spruch die Art und Höhe der Abgaben, den Zeitpunkt ihrer Fälligkeit und die Grundlagen der Abgabenfestsetzung (Bemessungsgrundlagen) zu enthalten. Führen Abgabenbescheide zu keiner Nachforderung, so ist eine Angabe über die Fälligkeit der festgesetzten Abgabenschuldigkeiten entbehrlich. Ist die Fälligkeit einer Abgabenschuldigkeit bereits vor deren Festsetzung eingetreten, so erübrigt sich, wenn auf diesen Umstand hingewiesen wird, eine nähere Angabe über den Zeitpunkt der Fälligkeit der festgesetzten Abgabenschuldigkeit.
 
+## § 198a
+<!-- {"label":"§ 198a","id":"NOR40254856","since":"2024-01-01","amended_by":"BGBl. I Nr. 110/2023"} -->
+
+§ 198a. Für Landes- und Gemeindeabgaben gilt Folgendes:
+Die Festsetzung einer Abgabe im Ausmaß von höchstens 300 Euro kann durch eine formlose Zahlungsaufforderung erfolgen. In diesem Fall ist ein Abgabenbescheid nur zu erlassen, wenn
+- 1. die festgesetzte Abgabe nicht zur Gänze fristgerecht entrichtet wird oder
+- 2. der Abgabepflichtige die Erlassung eines Bescheides innerhalb von drei Monaten ab Bekanntgabe der Zahlungsaufforderung beantragt.
+Von der Erlassung eines Bescheides gemäß Z 1 kann abgesehen werden, wenn der Abgabepflichtige innerhalb von drei Monaten ab Bekanntgabe der Zahlungsaufforderung die Abgabe entrichtet. Die Bestreitung der Zahlungsaufforderung gilt als Antrag auf Erlassung eines Bescheides gemäß Z 2. Die mit Bescheid festgesetzte Abgabe hat den sich aus der Zahlungsaufforderung ergebenden Fälligkeitstag.
+
 ## § 199
 <!-- {"label":"§ 199","id":"NOR12043973","since":"1962-01-01"} -->
 
@@ -2088,6 +2095,15 @@ Liegen die Voraussetzungen für eine bescheidmäßige Festsetzung gemäß § 201
 <!-- {"label":"§ 203","id":"NOR40246304","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
 
 § 203. Bei Abgaben, die nach den Abgabenvorschriften in Wertzeichen zu entrichten sind, ist ein Abgabenbescheid nur zu erlassen, wenn die Abgabe in Wertzeichen nicht vorschriftsmäßig entrichtet worden ist.
+
+## § 203a
+<!-- {"label":"§ 203a","id":"NOR40254857","since":"2024-01-01","amended_by":"BGBl. I Nr. 110/2023"} -->
+
+§ 203a. Für Landes- und Gemeindeabgaben gilt Folgendes:
+Die Festsetzung einer Abgabe im Ausmaß von höchstens 300 Euro, die nicht vorschriftsmäßig in Wertzeichen entrichtet worden ist, kann durch eine formlose Zahlungsaufforderung erfolgen. In diesem Fall ist ein Abgabenbescheid nur zu erlassen, wenn
+- 1. die festgesetzte Abgabe nicht zur Gänze fristgerecht entrichtet wird oder
+- 2. der Abgabepflichtige die Erlassung eines Bescheides innerhalb von drei Monaten ab Bekanntgabe der Zahlungsaufforderung beantragt.
+Von der Erlassung eines Bescheides gemäß Z 1 kann abgesehen werden, wenn der Abgabepflichtige innerhalb von drei Monaten ab Bekanntgabe der Zahlungsaufforderung die Abgabe entrichtet. Die Bestreitung der Zahlungsaufforderung gilt als Antrag auf Erlassung eines Bescheides gemäß Z 2. Die mit Bescheid festgesetzte Abgabe hat den sich aus der Zahlungsaufforderung ergebenden Fälligkeitstag.
 
 ## § 204
 <!-- {"label":"§ 204","id":"NOR40246305","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
@@ -2241,14 +2257,14 @@ Gutschriften sind nur insoweit zu verzinsen, als der Überschuss in der Voranmel
 (7) Zahlt oder überweist ein anderer als der Abgabepflichtige oder erfolgt die Entrichtung durch Umbuchung oder Überrechnung von Guthaben eines anderen Abgabepflichtigen, ist die Einlösung der Forderung (§ 1358 ABGB und § 1422 ABGB) ausgeschlossen.
 
 ## § 212
-<!-- {"label":"§ 212","id":"NOR40145073","since":"2014-01-01","amended_by":"BGBl. I Nr. 14/2013"} -->
+<!-- {"label":"§ 212","id":"NOR40254851","since":"2024-01-01","amended_by":"BGBl. I Nr. 110/2023"} -->
 
-§ 212. (1) Auf Ansuchen des Abgabepflichtigen kann die Abgabenbehörde für Abgaben, hinsichtlich derer ihm gegenüber auf Grund eines Rückstandsausweises (§ 229) Einbringungsmaßnahmen für den Fall des bereits erfolgten oder späteren Eintrittes aller Voraussetzungen hiezu in Betracht kommen, den Zeitpunkt der Entrichtung der Abgaben hinausschieben (Stundung) oder die Entrichtung in Raten bewilligen, wenn die sofortige oder die sofortige volle Entrichtung der Abgaben für den Abgabepflichtigen mit erheblichen Härten verbunden wäre und die Einbringlichkeit der Abgaben durch den Aufschub nicht gefährdet wird. Eine vom Ansuchen abweichende Bewilligung von Zahlungserleichterungen kann sich auch auf Abgaben, deren Gebarung mit jener der den Gegenstand des Ansuchens bildenden Abgaben zusammengefaßt verbucht wird (§ 213), erstrecken.
-(2) Für Abgabenschuldigkeiten, die den Betrag von insgesamt 750 Euro übersteigen, sind,
+§ 212. (1) Auf Ansuchen des Abgabepflichtigen kann die Abgabenbehörde für Abgaben, hinsichtlich derer ihm gegenüber auf Grund eines Rückstandsausweises (§ 229) Einbringungsmaßnahmen für den Fall des bereits erfolgten oder späteren Eintrittes aller Voraussetzungen hiezu in Betracht kommen, den Zeitpunkt der Entrichtung der Abgaben hinausschieben (Stundung) oder die Entrichtung in Raten bewilligen, wenn die sofortige oder die sofortige volle Entrichtung der Abgaben für den Abgabepflichtigen mit erheblichen Härten verbunden wäre und die Einbringlichkeit der Abgaben durch den Aufschub nicht gefährdet wird. Eine Gefährdung der Einbringlichkeit ist nicht anzunehmen, wenn der Abgabepflichtige glaubhaft macht, dass er durch die Gewährung der Zahlungserleichterung in die Lage versetzt wird, die vom Zahlungserleichterungsansuchen umfassten Abgabenschuldigkeiten innerhalb einer angemessenen Frist entrichten zu können. Die Bewilligung der Entrichtung in Raten kann nur für die Gesamtsumme der in der Gebarungsverrechnung (§ 213) enthaltenen Abgaben oder bei Gesamtschuldverhältnissen für alle Abgaben des Gesamtschuldverhältnisses erfolgen. Bei Ratenbewilligungen sind der Höhe nach bescheidmäßig festgesetzte Abgabenschuldigkeiten einzubeziehen, wenn deren Zahlungstermine in die Laufzeit der Ratenbewilligung fallen.
+(2) Für Abgabenschuldigkeiten sind,
 - a) solange auf Grund eines Ansuchens um Zahlungserleichterungen, über das noch nicht entschieden wurde, Einbringungsmaßnahmen weder eingeleitet noch fortgesetzt werden dürfen (§ 230 Abs. 3) oder
 - b) soweit infolge einer gemäß Abs. 1 erteilten Bewilligung von Zahlungserleichterungen ein Zahlungsaufschub eintritt,
-Stundungszinsen in Höhe von viereinhalb Prozent über dem jeweils geltenden Basiszinssatz pro Jahr zu entrichten; Stundungszinsen, die den Betrag von 50 Euro nicht erreichen, sind nicht festzusetzen. Im Fall eines Terminverlustes gilt der Zahlungsaufschub im Sinn dieser Bestimmung erst im Zeitpunkt der Ausstellung des Rückstandsausweises (§ 229) als beendet. Im Fall der nachträglichen Herabsetzung einer Abgabenschuld hat die Berechnung der Stundungszinsen unter rückwirkender Berücksichtigung des Herabsetzungsbetrages zu erfolgen.
-(3) Wird die Bewilligung einer Zahlungserleichterung durch Abänderung oder Zurücknahme des Bescheides widerrufen (§ 294), so steht dem Abgabepflichtigen für die Entrichtung des noch aushaftenden Abgabenbetrages eine Nachfrist von einem Monat ab Bekanntgabe des Widerrufsbescheides zu. Soweit einem vor Ablauf der für die Entrichtung einer Abgabe zur Verfügung stehenden Frist oder während der Dauer eines diese Abgabe betreffenden Zahlungsaufschubes im Sinn des § 212 Abs. 2 zweiter Satz eingebrachten Ansuchen um Zahlungserleichterungen nicht stattgegeben wird, steht dem Abgabepflichtigen für die Entrichtung eine Nachfrist von einem Monat ab Bekanntgabe des das Ansuchen erledigenden Bescheides zu. Dies gilt abgesehen von Fällen des Abs. 4 nicht für innerhalb der Nachfristen des ersten oder zweiten Satzes eingebrachte Ansuchen um Zahlungserleichterungen.
+Stundungszinsen in Höhe von viereinhalb Prozent über dem jeweils geltenden Basiszinssatz pro Jahr zu entrichten. Im Fall der nachträglichen Herabsetzung einer Abgabenschuld hat die Berechnung der Stundungszinsen unter rückwirkender Berücksichtigung des Herabsetzungsbetrages zu erfolgen. Im Fall eines Terminverlustes gilt der Zahlungsaufschub im Sinn dieser Bestimmung erst im Zeitpunkt der Ausstellung des Rückstandsausweises (§ 229) als beendet. Stundungszinsen, die den Betrag von 50 Euro nicht erreichen, sind nicht festzusetzen.
+(3) Wird die Bewilligung einer Zahlungserleichterung durch Abänderung oder Zurücknahme des Bescheides widerrufen (§ 294), so steht dem Abgabepflichtigen für die Entrichtung des noch aushaftenden Abgabenbetrages eine Nachfrist von einem Monat ab Bekanntgabe des Widerrufsbescheides zu. Soweit einem vor Ablauf der für die Entrichtung einer Abgabe zur Verfügung stehenden Frist oder während der Dauer eines diese Abgabe betreffenden Zahlungsaufschubes im Sinn des § 212 Abs. 2 dritter Satz eingebrachten Ansuchen um Zahlungserleichterungen nicht stattgegeben wird, steht dem Abgabepflichtigen für die Entrichtung eine Nachfrist von einem Monat ab Bekanntgabe des das Ansuchen erledigenden Bescheides zu. Dies gilt – abgesehen von Fällen des Abs. 4 – nicht für innerhalb der Nachfristen des ersten oder zweiten Satzes eingebrachte Ansuchen um Zahlungserleichterungen.
 (4) Die für Ansuchen um Zahlungserleichterungen geltenden Vorschriften sind auf Bescheidbeschwerden gegen die Abweisung derartiger Ansuchen und auf solche Beschwerden betreffende Vorlageanträge (§ 264) sinngemäß anzuwenden.
 
 ## § 212a
@@ -2429,10 +2445,10 @@ Dies gilt sinngemäß, soweit eine Verrechnungsweisung im Sinn des § 214 Abs. 4
 - g) bei Nebenansprüchen.
 
 ## § 227a
-<!-- {"label":"§ 227a","id":"NOR40246312","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 227a","id":"NOR40254852","since":"2024-01-01","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 § 227a. Für Landes- und Gemeindeabgaben gilt Folgendes:
-- 1. Im Falle einer Mahnung nach § 227 ist eine Mahngebühr von einem halben Prozent des eingemahnten Abgabenbetrages, mindestens jedoch drei Euro und höchstens 30 Euro, zu entrichten. Die Mahngebühr wird bei Zustellung des Mahnschreibens mit der Zustellung fällig.
+- 1. Im Falle einer Mahnung nach § 227 ist eine Mahngebühr von einem halben Prozent des eingemahnten Abgabenbetrages, mindestens jedoch drei Euro und höchstens 30 Euro, zu entrichten. Die Mahngebühr wird binnen zwei Wochen ab Zustellung des Mahnschreibens fällig.
 - 2. Wird eine vollstreckbar gewordene Abgabenschuldigkeit erstmals eingemahnt, ohne dass dies erforderlich gewesen wäre, so kann eine Mahngebühr festgesetzt werden; Z 1 gilt sinngemäß.
 
 ## § 228
@@ -3356,7 +3372,7 @@ S. 489;
 § 322. (Anm.: Änderung des Bundesgesetzes betreffend das Finanzstrafrecht und das Finanzstrafverfahrensrecht, BGBl. Nr. 129/1958.)
 
 ## § 323
-<!-- {"label":"§ 323","id":"NOR40258753","since":"2023-12-31","amended_by":"BGBl. I Nr. 187/2023"} -->
+<!-- {"label":"§ 323","id":"NOR40258756","since":"2024-01-01","amended_by":"BGBl. I Nr. 201/2023"} -->
 
 § 323. (1) Dieses Bundesgesetz tritt am 1. Jänner 1962 in Kraft.
 (2) § 44 Abs. 2 und die Bezeichnung des früheren § 323 Abs. 2 als § 324 in der Fassung des Bundesgesetzes BGBl. Nr. 257/1993 treten mit 1. Juli 1993 in Kraft. Auf zu diesem Zeitpunkt anhängige Verfahren sind sie jedoch noch nicht anzuwenden.
