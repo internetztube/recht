@@ -281,6 +281,7 @@ Die Finanzierung des bei den Tätigkeiten nach Z 1 bis 5 entstehenden Sach- und 
 - 4. Beschwerdestelle nach dem KoPl-G;
 - 5. Beschwerdestelle nach § 89b des Urheberrechtsgesetzes.
 (7) Die RTR-GmbH hat unter der gemeinsamen Verantwortung der beiden Geschäftsführer die Aufgabe des Aufbaus und der Führung eines Kompetenzzentrums gemäß § 20.
+(8) Die RTRGmbH hat unter der gemeinsamen Verantwortung beider Geschäftsführer die Aufgabe des Aufbaus und der Führung einer Servicestelle für Künstliche Intelligenz („KI“) nach Maßgabe des § 20c und § 194a TKG 2021.
 
 ## § 17a
 <!-- {"label":"§ 17a","id":"NOR40255594","since":"2024-01-01","amended_by":"BGBl. I Nr. 112/2023"} -->
@@ -319,6 +320,11 @@ Die Finanzierung des bei den Tätigkeiten nach Z 1 bis 5 entstehenden Sach- und 
 - 2. soweit es sich um fachliche und unmittelbar zusammenhängende organisatorische Angelegenheiten im Bereich der von der RTR-GmbH im Fachbereich Medien eigenständig wahrzunehmenden Aufgaben handelt, dem Bundeskanzler;
 - 3. soweit es sich um fachliche und unmittelbar zusammenhängende organisatorische Angelegenheiten im Telekommunikations- und Postbereich handelt, dem Bundesminister für Verkehr, Innovation und Technologie.
 Das jeweilige Organ kann in Erfüllung seines Aufsichtsrechtes der RTR-GmbH begründete Weisungen erteilen; dies gilt jedoch nicht im Fall der Z 3, soweit die RTR-GmbH Aufgaben nach § 17 Abs. 2 und 3 wahrnimmt. Im Fall der Z 2 und 3 sind diese Weisungen schriftlich zu erteilen und zu veröffentlichen.
+(3a) Unbeschadet der Rechte der Generalversammlung und des Aufsichtsrates gemäß dem GmbH-Gesetz, RGBl. Nr. 58/1906, obliegt die Aufsicht über die Tätigkeit der RTRGmbH als Servicestelle für Künstliche Intelligenz
+- 1. soweit eine Tätigkeit nach § 20c Abs. 3 einen unmittelbaren Zusammenhang mit Aufgaben der Aufsicht und Regulierung elektronischer Medien und zur Förderung der Medien durch die KommAustria aufweist, dem Vorsitzenden der KommAustria;
+- 2. soweit es sich um Tätigkeiten nach § 20c Abs. 3 außerhalb des Anwendungsbereichs der Z 1 handelt, dem Bundeskanzler;
+- 3. soweit es sich um Tätigkeiten nach § 194a TKG 2021 handelt, dem Bundesminister für Finanzen.
+Das jeweilige Organ kann in Erfüllung seines Aufsichtsrechtes der RTRGmbH begründete Weisungen erteilen; im Fall der Z 2 und 3 sind diese Weisungen schriftlich zu erteilen und zu veröffentlichen.
 (4) Den in Abs. 3 genannten Organen sind im Rahmen ihrer Aufsichtsrechte von der Geschäftsführung der RTR-GmbH alle zur Erfüllung ihrer Aufgaben erforderlichen Auskünfte zu erteilen und die entsprechenden Unterlagen zu übermitteln.
 (5) Der Bundeskanzler kann die Bestellung zum Geschäftsführer für den Fachbereich Medien widerrufen, wenn dieser eine Weisung gemäß Abs. 3 nicht befolgt oder eine Auskunft gemäß Abs. 4 nicht erteilt. § 16 des GmbH-Gesetzes, RGBl. Nr. 58/1906, wird dadurch nicht berührt.
 (6) Der Bundesminister für Verkehr, Innovation und Technologie ist befugt, sich über alle Gegenstände der Geschäftsführung der Telekom-Control-Kommission, des Postsenats der Telekom-Control-Kommission sowie der Post-Control-Kommission zu unterrichten.
@@ -327,7 +333,7 @@ Das jeweilige Organ kann in Erfüllung seines Aufsichtsrechtes der RTR-GmbH begr
 <!-- {"label":"§ 19","id":"NOR40260243","since":"2024-01-01","amended_by":"BGBl. I Nr. 6/2024"} -->
 
 **Transparenz und Berichterstattung**
-§ 19. (1) Entscheidungen der KommAustria und der RTR-GmbH sind unter Berücksichtigung datenschutzrechtlicher Bestimmungen in geeigneter Weise zu veröffentlichen.
+§ 19. (1) Entscheidungen der KommAustria und der RTR-GmbH sind unter Berücksichtigung datenschutzrechtlicher Bestimmungen und gesetzlicher Offenlegungspflichten in geeigneter Weise zu veröffentlichen.
 (2) Die KommAustria, die Telekom-Control-Kommission und die RTR-GmbH haben jährlich über ihre Tätigkeiten zu berichten und die Ergebnisse in einem gemeinsamen Tätigkeitsbericht (Kommunikationsbericht) zusammenzufassen.
 (3) Der Bericht hat jeweils einen Abschnitt zu enthalten:
 - 1. über die Tätigkeit der KommAustria;
@@ -345,6 +351,7 @@ Das jeweilige Organ kann in Erfüllung seines Aufsichtsrechtes der RTR-GmbH begr
   - c) Schlichtungsstelle nach dem 9b. Abschnitt des AMDG;
   - d) Beschwerdestelle nach dem KoPl-G;
   - e) Beschwerdestelle nach § 89b des Urheberrechtsgesetzes;
+  - f) KI-Servicestelle;
 - 6. gegebenenfalls über den Fortgang der Arbeiten im Bereich der Digitalisierung (§ 21 AMD-G);
 - 7. über die Vollziehung des MedKFTG.
 (4) Der Bericht ist dem Bundeskanzler und dem Bundesminister für Verkehr, Innovation und Technologie jährlich bis zum 30. Juni zu übermitteln. Der Bericht ist vom Bundeskanzler, hinsichtlich jener Angelegenheiten, die in die Zuständigkeit des Bundesministers für Verkehr, Innovation und Technologie fallen, im Einvernehmen mit diesem, dem Nationalrat vorzulegen. Im Anschluss ist der Bericht durch die RTR-GmbH in geeigneter Weise zu veröffentlichen.
@@ -386,6 +393,30 @@ Anm. 1: Die Novellierungsanweisung in Art. 2 Z 13, BGBl. I Nr. 150/2020 lautet: 
 - 2. ein Informationsangebot auch der Allgemeinheit bereitzustellen sowie
 - 3. als Beschwerdestelle wegen fehlender Barrierefreiheit des Inhalts audiovisueller Mediendienste zu fungieren, wobei auch für eine leicht, unmittelbar und ständig zugängliche Onlineanlaufstelle Sorge zu tragen ist.
 (2) Die Beschwerdestelle hat eine Stellungnahme des betroffenen Mediendiensteanbieters einzuholen, unter gegensätzlichen Standpunkten zu vermitteln und ihre Ansicht zum herangetragenen Fall mitzuteilen. Sie hat nach Anhörung der Regulierungsbehörde Richtlinien für die Durchführung dieses Verfahrens festzulegen. Die Richtlinien haben sich an den Grundsätzen des § 6 Abs. 2 und Abs. 6 Z 1, § 7 Abs. 1, § 8 Abs. 1 Z 1 und 2 und Abs. 2 des Alternative Streitbeilegung-Gesetzes (AStG), BGBl. I Nr. 105/2015, zu orientieren und sind in geeigneter Form zu veröffentlichen.
+
+## § 20c
+<!-- {"label":"§ 20c","id":"NOR40260246","since":"2024-01-01","amended_by":"BGBl. I Nr. 6/2024"} -->
+
+**Künstliche Intelligenz**
+§ 20c. (1) Die RTRGmbH hat im Rahmen der ihr gemäß § 17 Abs. 8 unter der gemeinsamen Verantwortung der beiden Geschäftsführer zum Auftrag gemachten Servicestelle zum Kompetenzaufbau bei der Konzeption und der Nutzung von Anwendungen im Bereich der Künstlichen Intelligenz für die Bereitstellung eines vielfältigen Informations- und Beratungsangebots zu sorgen und als zentrale Serviceeinrichtung für KIProjekte und Anwendungen in den Fachbereichen Medien und Telekommunikation und Post zu fungieren („Servicestelle“).
+(2) Als Beitrag zur Erfüllung des in Abs. 1 dargestellten Zwecks hat die RTRGmbH ein Informationsportal zu betreiben, auf dem Projekte und Initiativen dargestellt werden, die dem Einsatz von KI dienen, insbesondere solche, die aus öffentlichen Mitteln gefördert werden. Dazu haben jedenfalls die betreffenden Förderstellen des Bundes dafür zu sorgen, dass die Fördernehmer nachfolgend der RTRGmbH die wesentlichen Projektdaten bereitstellen.
+(3) Im Rahmen dieser Servicestelle umfasst die Aufgabe der RTRGmbH im Fachbereich Medien die nachstehenden Tätigkeiten:
+- 1. Bereitstellung von KIInformationen für die interessierte Fachöffentlichkeit, insbesondere Web-Leitfäden für KIEinsatz und Best Practices im Medienbereich;
+- 2. Beratung öffentlicher und privater Rechtsträger zum KIEinsatz im Medienbereich;
+- 3. Durchführung von Studien und Analysen zum KIEinsatz im Medienbereich;
+- 4. Erstellung und Veröffentlichung von Publikationen zu Fragen der KI im Medienbereich;
+- 5. Planung und Durchführung von Fachveranstaltungen zu Fragen der KI im Medienbereich;
+- 6. regelmäßige zielgerichtete Kommunikation und regelmäßiger Austausch mit den von KI im Medienbereich betroffenen Marktteilnehmern.
+(4) Berührt eine Tätigkeit der Servicestelle im Fachbereich Telekommunikation und Post Fragen der Medien und Meinungsvielfalt sowie medienpolitische Themenstellungen in Zusammenhang mit KI, so hat der Geschäftsführer für den Fachbereich Telekommunikation und Post für die weitere Vorgangsweise zur Behandlung des Themas in seinem Fachbereich das Einvernehmen mit dem Geschäftsführer des Fachbereichs Medien herzustellen.
+(5) Weist eine Tätigkeit im Rahmen der Servicestelle einen unmittelbaren Zusammenhang mit den der KommAustria übertragenen Aufgaben der Aufsicht und Regulierung elektronischer Medien und zur Förderung der Medien auf, so bedarf die Tätigkeit für ihre Durchführung des vorherigen Einvernehmens mit dem Vorsitzenden der KommAustria.
+(6) Bei der RTRGmbH wird ein „Beirat für Künstliche Intelligenz“ (KIBeirat) eingerichtet. Die Aufgaben des Beirates, zu denen er auch Empfehlungen beschließen kann, sind:
+- 1. Information und Beratung der mit KIAngelegenheiten befassten Mitglieder der Bundesregierung sowie der RTRGmbH über aktuelle Entwicklungen im Bereich KI. Dies umfasst sowohl technische als auch ethische und gesellschaftliche Aspekte;
+- 2. Beobachtung der technologischen Entwicklung von KI in- und außerhalb der Europäischen Union und Bewertung der damit verbundenen Chancen und Herausforderungen für Österreich;
+- 3. Fokussierung durch Unterstützung der mit KIAngelegenheiten befassten Mitglieder der Bundesregierung sowie der RTRGmbH bei der Priorisierung der vielfältigen KIAspekte und der Konzentration auf die wichtigsten Themen;
+- 4. Strategische Planung und Beratung der Bundesregierung im Rahmen des AI Policy Forums bei der Entwicklung und Umsetzung der Strategie für Künstliche Intelligenz einschließlich der Festlegung von Zielen, Prioritäten und Maßnahmen.
+(7) Der Beirat besteht aus elf Mitgliedern. Drei Mitglieder sind vom Bundeskanzler sowie acht Mitglieder vom Bundesminister für Finanzen für eine Funktionsperiode von vier Jahren zu bestellen und haben über ausgezeichnete Kenntnisse in den Bereichen Ethik, Forschung, Ökonomie, Recht oder Technik zu verfügen. Aus dem Kreis der Mitglieder des Beirats sind mit einfacher Mehrheit bei Anwesenheit von zumindest zwei Dritteln der Mitglieder eine Vorsitzende bzw. ein Vorsitzender und eine stellvertretende Vorsitzende bzw. ein stellvertretender Vorsitzender zu bestellen.
+(8) Die Mitglieder haben Anspruch auf Ersatz der angemessenen Reisekosten und Barauslagen. Der Bundesminister für Finanzen hat im Einvernehmen mit dem Bundeskanzler mit Verordnung eine Geschäftsordnung für den „Beirat für KI“ zu erlassen. Die für Reisekosten anfallenden Kosten trägt die RTRGmbH aus den nach dem folgenden Absatz zur Verfügung gestellten Mitteln.
+(9) Zur Finanzierung der Erfüllung der Aufgaben der Servicestelle einschließlich des Aufwand für den Fachbeirat sind der RTRGmbH jährlich 700 000 Euro aus dem Bundeshaushalt per 31. Jänner zu überweisen. Für die Jahresplanung und die Berichterstattung über die Aktivitäten ist § 20 Abs. 6 anzuwenden. Über die Verwendung dieser Mittel ist zudem von der RTRGmbH jährlich bis 30. April des Folgejahres dem Bundeskanzler und dem Bundesminister für Finanzen zu berichten. Der genannte Betrag vermindert oder erhöht sich ab dem Jahr 2026 in jenem Maße, in dem sich der von der Bundesanstalt Statistik Österreich verlautbarte Verbraucherpreisindex 2025 oder der an seine Stelle tretende Index des Vorjahres verändert hat.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40255596","since":"2024-01-01","amended_by":"BGBl. I Nr. 112/2023"} -->
@@ -1015,7 +1046,7 @@ Die für die Aufnahme der Tätigkeit der KommAustria und der RTRGmbH in den durc
 <!-- {"label":"§ 46","id":"NOR40260247","since":"2024-01-01","amended_by":"BGBl. I Nr. 6/2024"} -->
 
 **Vollziehung**
-§ 46. Die Vollziehung dieses Bundesgesetzes obliegt, soweit sie nicht der Bundesregierung oder dem Bundesminister für Verkehr, Innovation und Technologie obliegt, dem Bundeskanzler. Die Vollziehung der § 21 Abs. 1 erster Satz, § 26 Abs. 1 erster Satz, § 29 Abs. 1 erster Satz, § 30 Abs. 1 erster Satz, § 33 Abs. 1 erster Satz, § 34 Abs. 1 zweiter Satz, § 34a Abs. 1 zweiter Satz und § 35 Abs. 1 zweiter Satz obliegt dem Bundesminister für Finanzen.
+§ 46. Die Vollziehung dieses Bundesgesetzes obliegt, soweit sie nicht der Bundesregierung oder dem Bundesminister für Verkehr, Innovation und Technologie obliegt, dem Bundeskanzler. Die Vollziehung des § 20c Abs. 9 obliegt dem Bundesminister für Finanzen im Einvernehmen mit dem Bundeskanzler.
 
 ## Art. 25
 <!-- {"label":"Art. 25","id":"NOR40182047","since":"2016-07-09"} -->
