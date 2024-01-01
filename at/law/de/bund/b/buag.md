@@ -28,12 +28,12 @@ language_status: "official"
 (4) Die Bestimmungen dieses Bundesgesetzes gelten auch für Arbeitnehmer, die von einem Arbeitgeber, dessen Betriebssitz sich im Bundesgebiet befindet, ins Ausland entsendet werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40185918","since":"2016-08-02","amended_by":"BGBl. I Nr. 72/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40263573","since":"2024-01-01","amended_by":"BGBl. I Nr. 120/2024"} -->
 
 § 2. (1) Für die Sachbereiche Urlaub und Überbrückungsgeld sind Betriebe (Unternehmungen) im Sinne des § 1:
 - a) Baumeisterbetriebe, Maurermeisterbetriebe, Bauunternehmungen, Baueisenbieger- und -verlegerbetriebe, Demolierungsbetriebe, Betriebe der Inhaber von Konzessionen des Maurergewerbes nach § 6 des Baugewerbegesetzes, RGBl. Nr. 193/1893, Erdbewegungsbetriebe (Deichgräberbetriebe), Erdbaubetriebe, Betonbohr- und -schneidebetriebe, Gewässerregulierungsbetriebe, Wildbach- und Lawinenverbauungsbetriebe, Betriebe für Meliorationsarbeiten, Straßenbaubetriebe, Güterwegebaubetriebe, Kaminausschleiferbetriebe, Betriebe für die Beschichtung von Fassaden zum Zwecke der Wärmeisolierung;
 - b) Steinmetzmeisterbetriebe, Betriebe der Inhaber von Konzessionen des Steinmetzgewerbes nach § 6 des Baugewerbegesetzes, RGBl. Nr. 193/1893, Kunststeinerzeugerbetriebe, Terrazzomacherbetriebe;
-- c) Dachdeckerbetriebe, Pflastererbetriebe;
+- c) Dachdeckerbetriebe, Pflastererbetriebe und Spenglerbetriebe mit Ausnahme der Lüftungs- und Galanteriespenglerbetriebe;
 - d) Hafnerbetriebe (ausgenommen die reinen Erzeugungsbetriebe), Platten- und Fliesenlegerbetriebe;
 - e) Brunnenmeisterbetriebe, Betriebe der Inhaber von Konzessionen für das Brunnenmachergewerbe nach § 6 des Baugewerbegesetzes, RGBl. Nr. 193/1893, Tiefbohrbetriebe, Gerüstverleiherbetriebe, Betriebe der Verleiher von Baumaschinen mit Bedienungspersonal, Wärme-, Kälte-, Schall- und Branddämmungsbetriebe, Asphaltiererbetriebe, Schwarzdeckerbetriebe, Betriebe der Abdichter gegen Feuchtigkeit und Druckwasser, Stuckateur- und Trockenausbauerbetriebe, Gipserbetriebe, Steinholzlegerbetriebe, Estrichherstellerbetriebe;
 - f) Zimmererbetriebe und Betriebe der Inhaber von Konzessionen des Zimmermannsgewerbes nach § 6 des Baugewerbegesetzes, RGBl. Nr. 193/1893, Parkettlegerbetriebe;
@@ -46,7 +46,7 @@ language_status: "official"
 (2) Für den Sachbereich der Abfertigungsregelung sind Betriebe (Unternehmungen) im Sinne des § 1:
 - a) Baumeisterbetriebe, Maurermeisterbetriebe, Bauunternehmungen, Baueisenbieger- und -verlegerbetriebe, Demolierungsbetriebe, Betriebe der Inhaber von Konzessionen des Maurergewerbes nach § 6 des Baugewerbegesetzes, RGBl. Nr. 193/1893, Erdbewegungsbetriebe (Deichgräberbetriebe), Erdbaubetriebe, Betonbohr- und -schneidebetriebe, Gewässerregulierungsbetriebe, Wildbach- und Lawinenverbauungsbetriebe, Betriebe für Meliorationsarbeiten, Straßenbaubetriebe, Güterwegebaubetriebe, Kaminausschleiferbetriebe, Betriebe für die Beschichtung von Fassaden zum Zwecke der Wärmeisolierung;
 - b) Steinmetzmeisterbetriebe, Betriebe der Inhaber von Konzessionen des Steinmetzgewerbes nach § 6 des Baugewerbegesetzes, RGBl. Nr. 193/1893, Kunststeinerzeugerbetriebe, Terrazzomacherbetriebe;
-- c) Dachdeckerbetriebe, Pflastererbetriebe;
+- c) Dachdeckerbetriebe, Pflastererbetriebe und Spenglerbetriebe mit Ausnahme der Lüftungs- und Galanteriespenglerbetriebe;
 - d) Hafnerbetriebe (ausgenommen die reinen Erzeugungsbetriebe), Platten- und Fliesenlegerbetriebe;
 - e) Brunnenmeisterbetriebe, Betriebe der Inhaber von Konzessionen für das Brunnenmachergewerbe nach § 6 des Baugewerbegesetzes, RGBl. Nr. 193/1893, Tiefbohrbetriebe, Gerüstverleiherbetriebe, Betriebe der Verleiher von Baumaschinen mit Bedienungspersonal, Wärme-, Kälte-, Schall- und Branddämmungsbetriebe, Asphaltiererbetriebe, Schwarzdeckerbetriebe, Betriebe der Abdichter gegen Feuchtigkeit und Druckwasser, Stuckateur- und Trockenausbauerbetriebe, Gipserbetriebe, Steinholzlegerbetriebe, Estrichherstellerbetriebe;
 - f) Zimmererbetriebe und Betriebe der Inhaber von Konzessionen des Zimmermannsgewerbes nach § 6 des Baugewerbegesetzes, RGBl. Nr. 193/1893, soweit sie nicht fabriksmäßig betrieben werden;
