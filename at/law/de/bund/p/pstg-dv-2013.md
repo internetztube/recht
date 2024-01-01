@@ -331,11 +331,11 @@ language_status: "official"
 (5) Datensätze, bei denen die Nacherfassung noch nicht abgeschlossen ist, bleiben bei dieser Suche außer Betracht. Bis zum Abschluss der Nacherfassung hat die Auskunft folgenden Hinweis zu enthalten: „Diese Auskunft enthält nur vollständig nacherfasste Datensätze.“
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40213375","since":"2019-03-01","amended_by":"BGBl. II Nr. 59/2019"} -->
+<!-- {"label":"§ 34","id":"NOR40258486","since":"2024-01-01","amended_by":"BGBl. II Nr. 417/2023"} -->
 
 **Kosten**
 § 34. (1) Für Auskünfte der Sterbedaten aus dem ZPR gemäß § 33 Abs. 1 Z 1 bis 4 sind 1,10 Euro pro Abfrage zu entrichten.
-(1a) Für Registerauszüge im Sinne des § 58 Abs. 2 PStG 2013 sind pro Personenstandsfall und Abfrage 10 Euro an den Auftragsverarbeiter zu entrichten.
+(Anm.: Abs. 1 aufgehoben durch Art. 2 Z 9, BGBl. I Nr. 417/2023)
 (2) Abfrageberechtigte gemäß § 33 Abs. 1 Z 4 haben dem Bundesminister für Inneres für die Eröffnung der Abfrageberechtigung jährlich einen pauschalen Kostenersatz in der Höhe von 1 000 Euro zu leisten. Der pauschale Kostenersatz entfällt im Falle der Inanspruchnahme eines Auftragsverarbeiters, wenn dieser in der Lage ist, diese Auftragsverarbeitung für mindestens 100 Verantwortliche gleichzeitig zu erbringen. Dieser ist innerhalb der ersten drei Monate eines jeden Verrechnungsjahres zu entrichten; das erste Verrechnungsjahr beginnt mit Eröffnung der Abfrageberechtigung.
 
 ## § 35
