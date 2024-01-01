@@ -693,7 +693,7 @@ von Abgabepflichtigen, die unter § 61 Abs. 1 Z 5 bis 8 fallen und denen noch ke
 
 **Zuständigkeit des Finanzamtes für Großbetriebe**
 § 61. (1) Das Finanzamt für Großbetriebe ist in Bezug auf die in Abs. 2 und 3 genannten Angelegenheiten zuständig für
-1. Abgabepflichtige, die einen Gewerbebetrieb, eine Betriebsstätte oder einen wirtschaftlichen Geschäftsbetrieb unterhalten, wenn entweder die beiden zuletzt gemäß Abs. 5 bekannt gegebenen Umsatzerlöse (§ 189a Z 5 des Unternehmensgesetzbuches – UGB, dRGBl. S. 219/1897) oder die in den beiden zuletzt abgegebenen Steuererklärungen gemäß § 21 Abs. 4 UStG 1994 erklärten Umsätze gemäß § 1 Abs. 1 Z 1 UStG 1994 jeweils mehr als 10 Millionen Euro überschritten haben. Das Unterschreiten dieser Grenze ist unbeachtlich,
+- 1. Abgabepflichtige, die einen Gewerbebetrieb, eine Betriebsstätte oder einen wirtschaftlichen Geschäftsbetrieb unterhalten, wenn entweder die beiden zuletzt gemäß Abs. 5 bekannt gegebenen Umsatzerlöse (§ 189a Z 5 des Unternehmensgesetzbuches – UGB, dRGBl. S. 219/1897) oder die in den beiden zuletzt abgegebenen Steuererklärungen gemäß § 21 Abs. 4 UStG 1994 erklärten Umsätze gemäß § 1 Abs. 1 Z 1 UStG 1994 jeweils mehr als 10 Millionen Euro überschritten haben. Das Unterschreiten dieser Grenze ist unbeachtlich,
   - a) wenn ein Insolvenzverfahren mangels kostendeckenden Vermögens rechtskräftig nicht eröffnet wird,
   - b) wenn es zu einer Liquidation im Rahmen eines Insolvenzverfahrens kommt,
   - c) wenn ein Konkursverfahren nach § 123a oder § 139 IO aufgehoben wird oder
@@ -710,6 +710,7 @@ von Abgabepflichtigen, die unter § 61 Abs. 1 Z 5 bis 8 fallen und denen noch ke
   - b) seinen Sitz nicht in Österreich hat;
 - 10. Abgabepflichtige, die Teil einer Organschaft im Sinn des § 2 Abs. 2 Z 2 UStG 1994 sind, wenn der Organträger oder zumindest ein Organ gemäß Z 1 bis 3 oder 5 bis 9 in die Zuständigkeit des Finanzamtes für Großbetriebe fällt;
 - 11. Abgabepflichtige, für die der Wechsel in die begleitende Kontrolle rechtskräftig festgestellt worden ist.
+- 12. Abgabepflichtige, die als Geschäftseinheit einer Unternehmensgruppe, als Joint Venture oder als Geschäftseinheit eines Joint Venture in einem Mindeststeuerbericht gemäß § 73 Mindestbesteuerungsgesetz (MinBestG), BGBl I Nr. 187/2023, oder in einer Voranmeldung für die Mindeststeuer gemäß § 77 MinBestG angeführt werden, die für das zweitvorangegangene Wirtschaftsjahr übermittelt worden oder eingegangen sind.
 (2) Das Finanzamt für Großbetriebe ist für die in Abs. 1 angeführten Abgabepflichtigen zuständig für die Erhebung sämtlicher bundesgesetzlich geregelter Abgaben. Ausgenommen davon sind
 - 1. die Abgaben, die durch das Zollamt Österreich zu erheben sind (§ 62),
 - 2. die Gebühren im Sinn des Gebührengesetzes 1957, BGBl. Nr. 267/1957,
@@ -727,14 +728,16 @@ von Abgabepflichtigen, die unter § 61 Abs. 1 Z 5 bis 8 fallen und denen noch ke
 - 14. die Glücksspielabgaben gemäß § 57 bis § 59 GSpG,
 - 15. die Gebühren gemäß § 59a GSpG.
 Nicht in die Zuständigkeit des Finanzamtes für Großbetriebe fallen jene Aufgaben, die gemäß § 60 Abs. 2 dem Finanzamt Österreich obliegen.
-(3) Das Finanzamt für Großbetriebe ist für die in Abs. 1 angeführten Abgabepflichtigen weiters zuständig für die Wahrnehmung der Angelegenheiten der Abzugsteuern einschließlich der Vorschreibung der Kapitalertragsteuer gemäß § 95 Abs. 4 EStG 1988.
+(3) Das Finanzamt für Großbetriebe ist für die in Abs. 1 angeführten Abgabepflichtigen weiters zuständig
+- 1. für die Wahrnehmung der Angelegenheiten der Abzugsteuern einschließlich der Vorschreibung der Kapitalertragsteuer gemäß § 95 Abs. 4 EStG 1988 und
+- 2. für die Kontrolle der Aufzeichnungs-, Mitteilungs- und Aufbewahrungspflicht gemäß § 18a UStG 1994.
 (4) Das Finanzamt für Großbetriebe ist jedenfalls zuständig für
 - 1. die auf Grund völkerrechtlicher Verträge vorgesehene Rückzahlung von Abgaben;
 - 2. die Rückzahlung oder Erstattung der Kapitalertragsteuer oder der Abzugsteuer gemäß § 99 EStG 1988 auf der Grundlage von § 94 Z 2 oder Z 10 EStG 1988, § 99a Abs. 8 EStG 1988, § 21 Abs. 1 Z 1a KStG 1988 oder mangels Erfüllung der Voraussetzungen des § 98 Abs. 1 EStG 1988;
 - 3. die Rückzahlung der Körperschaftsteuer an ausländische Einrichtungen im Sinne des § 5 Z 4 des Pensionskassengesetzes, BGBl. Nr. 281/1990, wegen Vorliegens der Voraussetzungen für die Steuerbefreiung nach § 6 Abs. 1 KStG 1988;
 - 4. Angelegenheiten betreffend Mittelstandsfinanzierungsgesellschaften im Sinn des § 6b KStG 1988;
 - 5. Angelegenheiten betreffend die pauschale Erstattung von Einkommensteuer gemäß § 108 Abs. 5 EStG 1988, § 108a Abs. 4 und Abs. 5 letzter Satz EStG 1988 sowie § 108g Abs. 4 und Abs. 5 letzter Satz EStG 1988;
-- 6. Angelegenheiten betreffend das GSBG;
+(Anm.: Z 6 aufgehoben durch Art. 13 Z 2, BGBl. I Nr. 110/2023)
 - 7. die Führung eines von einem Abgabepflichtigen angeregten Verständigungsverfahrens und die Erledigung aller mit einem solchen Verständigungsverfahren oder einem Schiedsverfahren in Zusammenhang stehenden Aufgaben, soweit sich diese
   - a) aus dem EUBStbG oder
   - b) aus einer anderen Rechtsgrundlage als dem EUBStbG ergeben.
