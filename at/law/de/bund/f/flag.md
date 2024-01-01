@@ -96,7 +96,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40263996","since":"2024-01-01","amended_by":"BGBl. I Nr. 97/2024"} -->
 
-§ 5. (1) Ein zu versteuerndes Einkommen (§ 33 Abs. 1 EStG 1988) eines Kindes führt bis zu einem Betrag von 15.000 € in einem Kalenderjahr nicht zum Wegfall der Familienbeihilfe. Übersteigt das zu versteuernde Einkommen (§ 33 Abs. 1 EStG 1988) eines Kindes in einem Kalenderjahr, das nach dem Kalenderjahr liegt, in dem das Kind das 19. Lebensjahr vollendet hat, den Betrag von 15.000 €, so verringert sich die Familienbeihilfe, die für dieses Kind nach § 8 Abs. 2 einschließlich § 8 Abs. 4 gewährt wird, für dieses Kalenderjahr um den 15.000 € übersteigenden Betrag. § 10 Abs. 2 ist nicht anzuwenden. Bei der Ermittlung des zu versteuernden Einkommens (§ 33 Abs. 1 EStG 1988) des Kindes bleiben außer Betracht:
+§ 5. (1) Ein zu versteuerndes Einkommen (§ 33 Abs. 1 EStG 1988) eines Kindes führt bis zu einem Betrag von 16 455 € (Anm. 1) in einem Kalenderjahr nicht zum Wegfall der Familienbeihilfe. Übersteigt das zu versteuernde Einkommen (§ 33 Abs. 1 EStG 1988) eines Kindes in einem Kalenderjahr, das nach dem Kalenderjahr liegt, in dem das Kind das 19. Lebensjahr vollendet hat, den Betrag von 16 455 € (Anm. 1), so verringert sich die Familienbeihilfe, die für dieses Kind nach § 8 Abs. 2 einschließlich § 8 Abs. 4 gewährt wird, für dieses Kalenderjahr um den 16 455 € (Anm. 1) übersteigenden Betrag. § 10 Abs. 2 ist nicht anzuwenden. Bei der Ermittlung des zu versteuernden Einkommens (§ 33 Abs. 1 EStG 1988) des Kindes bleiben außer Betracht:
 - a) das zu versteuernde Einkommen, das vor oder nach Zeiträumen erzielt wird, für die Anspruch auf Familienbeihilfe besteht,
 - b) Entschädigungen aus einem anerkannten Lehrverhältnis,
 - c) Waisenpensionen und Waisenversorgungsgenüsse,
@@ -105,6 +105,8 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 (2) Kein Anspruch auf Familienbeihilfe besteht für Kinder, denen Unterhalt von ihrem Ehegatten oder ihrem früheren Ehegatten zu leisten ist.
 (3) Kein Anspruch auf Familienbeihilfe besteht für Kinder, die sich ständig im Ausland aufhalten.
 (4) Kein Anspruch auf Familienbeihilfe besteht für Kinder, für die Anspruch auf eine gleichartige ausländische Beihilfe besteht. Die Gewährung einer Ausgleichszahlung (§ 4 Abs. 2) wird dadurch nicht ausgeschlossen.
+(__________________
+Anm. 1: gemäß BGBl. II Nr. 314/2024 für 2025: 17 212 €)
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40263997","since":"2024-01-01","amended_by":"BGBl. I Nr. 97/2024"} -->
@@ -132,7 +134,7 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
   - bb) Freiwilligen Umweltschutzjahr nach Abschnitt 3 des Freiwilligengesetzes, BGBl. I Nr. 17/2012,
   - cc) Gedenkdienst, Friedens- und Sozialdienst im Ausland nach Abschnitt 4 des Freiwilligengesetzes, BGBl. I Nr. 17/2012,
   - dd) Europäischen Solidaritätskorps nach der Verordnung (EU) 2021/888 des Europäischen Parlaments und des Rates vom 20. Mai 2021 zur Aufstellung des Programms für das Europäische Solidaritätskorps und zur Aufhebung der Verordnungen (EU) 2018/1475 und (EU) Nr. 375/2014.
-(3) Ein zu versteuerndes Einkommen (§ 33 Abs. 1 EStG 1988) einer Vollwaise führt bis zu einem Betrag von 15.000 € in einem Kalenderjahr nicht zum Wegfall der Familienbeihilfe. Übersteigt das zu versteuernde Einkommen (§ 33 Abs. 1 EStG 1988) der Vollwaise in einem Kalenderjahr, das nach dem Kalenderjahr liegt, in dem die Vollwaise das 19. Lebensjahr vollendet hat, den Betrag von 15.000 €, so verringert sich die Familienbeihilfe, die der Vollwaise nach § 8 Abs. 2 einschließlich § 8 Abs. 4 gewährt wird, für dieses Kalenderjahr um den 15.000 € übersteigenden Betrag. § 10 Abs. 2 ist nicht anzuwenden. Bei der Ermittlung des zu versteuernden Einkommens (§ 33 Abs. 1 EStG 1988) der Vollwaise bleiben außer Betracht:
+(3) Ein zu versteuerndes Einkommen (§ 33 Abs. 1 EStG 1988) einer Vollwaise führt bis zu einem Betrag von 16 455 € (Anm. 1) in einem Kalenderjahr nicht zum Wegfall der Familienbeihilfe. Übersteigt das zu versteuernde Einkommen (§ 33 Abs. 1 EStG 1988) der Vollwaise in einem Kalenderjahr, das nach dem Kalenderjahr liegt, in dem die Vollwaise das 19. Lebensjahr vollendet hat, den Betrag von 16 455 € (Anm. 1), so verringert sich die Familienbeihilfe, die der Vollwaise nach § 8 Abs. 2 einschließlich § 8 Abs. 4 gewährt wird, für dieses Kalenderjahr um den 16 455 € (Anm. 1) übersteigenden Betrag. § 10 Abs. 2 ist nicht anzuwenden. Bei der Ermittlung des zu versteuernden Einkommens (§ 33 Abs. 1 EStG 1988) der Vollwaise bleiben außer Betracht:
 - a) das zu versteuernde Einkommen, das vor oder nach Zeiträumen erzielt wird, für die Anspruch auf Familienbeihilfe besteht,
 - b) Entschädigungen aus einem anerkannten Lehrverhältnis,
 - c) Waisenpensionen und Waisenversorgungsgenüsse,
@@ -146,6 +148,8 @@ Ein Kind gilt bei beiden Elternteilen als haushaltszugehörig, wenn diese einen 
 - b) für volljährige Vollwaisen, die eine in § 3 des Studienförderungsgesetzes genannte Einrichtung besuchen, abweichend von lit. a über die Altersgrenze und die Studiendauer, für die nach Abs. 1 Anspruch auf Familienbeihilfe besteht, hinaus um ein weiteres Semester oder um ein weiteres Ausbildungsjahr, bei einem vor Erreichung der Altersgrenze begonnenem Studium infolge der COVID-19-Krise,
 - c) für volljährige Vollwaisen, die eine Berufsausbildung beginnen oder fortsetzen möchten (Abs. 1 lit. c bis f), über die Altersgrenze hinaus um längstens sechs Monate, wenn zum Zeitpunkt der Erreichung der Altersgrenze der Beginn oder die Fortsetzung der Berufsausbildung infolge der COVID-19-Krise nicht möglich ist,
 - d) für volljährige Vollwaisen, die eine in § 3 des Studienförderungsgesetzes genannte Einrichtung besuchen möchten (Abs. 1 lit. c bis f), abweichend von lit. a über die Altersgrenze und die Studiendauer, für die nach Abs. 1 Anspruch auf Familienbeihilfe besteht, hinaus um ein Semester oder um ein Ausbildungsjahr, wenn zum Zeitpunkt der Erreichung der Altersgrenze der Beginn oder die Fortsetzung des Studiums infolge der COVID-19-Krise nicht möglich ist.
+(__________________
+Anm. 1: gemäß BGBl. II Nr. 314/2024 für 2025: 17 212 €)
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12095367","since":"1968-01-01"} -->
