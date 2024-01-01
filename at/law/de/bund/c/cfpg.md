@@ -83,13 +83,6 @@ die Richtigkeit der vom begünstigten Unternehmen zum Zwecke der Erlangung eines
 - 2. im Fall des § 1 Z 1 lit. b der AWS bzw. der ÖHT und dem Bundesminister für Finanzen
 zu übermitteln.
 
-## § 8b
-<!-- {"label":"§ 8b","id":"NOR40255517","since":"2023-10-13","amended_by":"BGBl. I Nr. 3/2021"} -->
-
-**Ergänzungsgutachten**
-§ 8b. (1) Hat die COFAG auf Grund des übermittelten Berichts (§ 8a) begründete Zweifel am Ergebnis der automationsunterstützten Risikoanalyse kann sie vom Bundesminister für Finanzen im Einzelfall eine ergänzende Analyse (Ergänzungsgutachten) anfordern. In der Anforderung ist der Grund für den Zweifel anzugeben. Für die Erstellung des Ergänzungsgutachtens kann eine Förderungsprüfung gemäß § 7 beauftragt werden. Der Bundesminister für Finanzen wird ermächtigt, die Erstellung des Ergänzungsgutachtens mit Verordnung näher zu regeln.
-(2) Abs. 1 gilt nicht für Zuschüsse auf Grundlage der Verordnung BGBl. II Nr. 503/2020.
-
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40223309","since":"2020-05-15"} -->
 
