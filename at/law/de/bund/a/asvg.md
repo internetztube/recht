@@ -2276,6 +2276,25 @@ Alle personenbezogenen Daten sind vor der Übermittlung an die Bundesgesundheits
 **Beteiligung an der Zielsteuerung-Gesundheit**
 § 84c. Der Dachverband und die Träger der Krankenversicherung haben sich an der Zielsteuerung-Gesundheit nach dem G-ZG zu beteiligen und sind zum Abschluss entsprechender Verträge, insbesondere im Sinne der Abschnitte 4 und 5 G-ZG berechtigt.
 
+## § 84d
+<!-- {"label":"§ 84d","id":"NOR40259043","since":"2024-01-01","amended_by":"BGBl. I Nr. 190/2023"} -->
+
+**8. UNTERABSCHNITT**
+**Mitwirkung und Beteiligung der Sozialversicherung an der Vereinbarung gemäß Art. 15a BVG über die Finanzierung der flächendeckenden und bedarfsgerechten Bereitstellung von Frühen Hilfen („Frühe-Hilfen-Vereinbarung“)**
+**Entsendung von Vertreterinnen und Vertretern in Gremien**
+§ 84d. Der Dachverband hat Vertreterinnen und Vertreter der Kranken- und Pensionsversicherungsträger nach diesem oder einem anderen Bundesgesetz oder des Dachverbandes nach Maßgabe des Art. 4 der Frühe-Hilfen-Vereinbarung
+- 1. in die nationale Koordinierungsgruppe Frühe Hilfen nach Art. 4 Abs. 1 sowie
+- 2. in die jeweilige regionale Koordinierungsgruppe nach Art. 4 Abs. 2
+zu entsenden. Bei der Entsendung ist das Verhältnis der Finanzierungsverantwortung der einzelnen Träger zu berücksichtigen.
+
+## § 84e
+<!-- {"label":"§ 84e","id":"NOR40259044","since":"2024-01-01","amended_by":"BGBl. I Nr. 190/2023"} -->
+
+**Finanzielle Beteiligung der Kranken- und Pensionsversicherungsträger**
+§ 84e. (1) Die Kranken- und Pensionsversicherungsträger nach diesem oder einem anderen Bundesgesetz sind in den Jahren 2024 bis 2028 verpflichtet, sich jeweils zur Hälfte an der Finanzierung der Frühen Hilfen im Ausmaß von jährlich maximal sieben Millionen Euro nach Maßgabe des Art. 13 Abs. 5 der Frühe-Hilfen-Vereinbarung zu beteiligen.
+(2) Die Festlegung der von den einzelnen Kranken- und Pensionsversicherungsträgern aufzubringenden Mittel erfolgt durch Beschluss der Konferenz (§ 441a).
+(3) Der Dachverband überweist den Betrag der Kranken- und Pensionsversicherungsträger nach Maßgabe des Art. 7 Abs. 3 der Frühe-Hilfen-Vereinbarung.
+
 ## § 85
 <!-- {"label":"§ 85","id":"NOR40211060","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
 
@@ -12296,6 +12315,12 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 
 **Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 152/2023**
 § 792. § 49 Abs. 3 Z 11 lit. d, Z 16, Z 16a und Abs. 9 Z 2 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2023 tritt mit 1. Jänner 2024 in Kraft.
+
+## § 793
+<!-- {"label":"§ 793","id":"NOR40259045","since":"2024-01-01","amended_by":"BGBl. I Nr. 190/2023"} -->
+
+**Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 190/2023**
+§ 793. Der 8. Unterabschnitt des Ersten Teils, Abschnitt V in der Fassung des Bundesgesetzes BGBl. I Nr. 190/2023, tritt mit 1. Jänner 2024 in Kraft und mit Ablauf des 31. Dezember 2028 außer Kraft.
 
 ## § 794
 <!-- {"label":"§ 794","id":"NOR40259027","since":"2024-01-01","amended_by":"BGBl. I Nr. 189/2023"} -->
