@@ -27,11 +27,55 @@ language_status: "official"
 - 2. Unternehmer: Unternehmer im Sinne des § 3 des Kommunalsteuergesetzes 1993 – KommStG 1993, BGBl. Nr. 819/1993;
 - 3. Betriebsstätte: Betriebsstätte im Sinne des § 4 KommStG 1993.
 
+## § 3
+<!-- {"label":"§ 3","id":"NOR40255569","since":"2024-01-01"} -->
+
+**Beitragspflicht im privaten Bereich**
+§ 3. (1) Für jede im Inland gelegene Adresse, an der zumindest eine volljährige Person mit Hauptwohnsitz (§ 2 Z 1) im Zentralen Melderegister eingetragen ist, ist der ORFBeitrag für jeden Kalendermonat zu entrichten.
+(2) Beitragsschuldner ist die im Zentralen Melderegister mit Hauptwohnsitz eingetragene Person. Sind an einer Adresse mehrere Personen mit Hauptwohnsitz eingetragen, so sind diese Personen Gesamtschuldner im Sinne des § 6 der Bundesabgabenordnung (BAO), BGBl. Nr. 194/1961. Der ORFBeitrag ist von den Gesamtschuldnern nur einmal zu entrichten.
+(3) Beitragsschuldner, die aufgrund des Wiener Übereinkommens über diplomatische Beziehungen, BGBl. Nr. 66/1966, Vorrechte genießen, und die an derselben Adresse mit diesen im gemeinsamen Haushalt lebenden Personen, haben den ORFBeitrag nicht zu entrichten.
+(4) Eine Beitragspflicht nach Abs. 1 besteht nicht, wenn für die Adresse eine Beitragspflicht nach § 4 oder eine Befreiung von der betrieblichen Beitragspflicht besteht, sofern eine an dieser Adresse mit Hauptwohnsitz gemeldete Person die Betriebsstätte entweder selbst betreibt oder die an dieser Adresse mit Hauptwohnsitz gemeldeten Personen Unterkünfte dieser Betriebsstätte in Anspruch nehmen.
+(5) Eine Beitragspflicht nach Abs. 1 besteht nicht, wenn an der Adresse eine Körperschaft öffentlichen Rechts eine Einrichtung betreibt, die kein Betrieb gewerblicher Art nach § 3 Abs. 3 KommStG 1993 ist, sofern die an dieser Adresse mit Hauptwohnsitz gemeldeten Personen Unterkünfte der von der Körperschaft öffentlichen Rechts betriebenen Einrichtung in Anspruch nehmen.
+(6) Eine Beitragspflicht nach Abs. 1 besteht nicht für Insassen von Justizanstalten.
+
+## § 4
+<!-- {"label":"§ 4","id":"NOR40255570","since":"2024-01-01"} -->
+
+**Beitragspflicht im betrieblichen Bereich**
+§ 4. (1) Jeder Unternehmer hat je Gemeinde, in der zumindest eine Betriebsstätte liegt, für die der Unternehmer nach dem KommStG 1993 im vorangegangenen Kalenderjahr Kommunalsteuer entrichten musste, den ORFBeitrag für jeden Kalendermonat nach Maßgabe der Staffelung nach Abs. 3 zu entrichten.
+(2) Bemessungsgrundlage für die Staffelung nach Abs. 3 ist die Summe der Arbeitslöhne im Sinne des § 5 KommStG 1993, die im vorangegangenen Kalenderjahr an Dienstnehmer im Sinne des § 2 KommStG 1993 der in der Gemeinde gelegenen Betriebsstätten gewährt worden sind.
+(3) Die Höhe des zu leistenden ORFBeitrags beträgt bei einer Bemessungsgrundlage
+- 1. bis 1,6 Millionen Euro einen ORFBeitrag;
+- 2. bis 3 Millionen Euro zwei ORFBeiträge;
+- 3. bis 10 Millionen Euro sieben ORFBeiträge;
+- 4. bis 50 Millionen Euro zehn ORFBeiträge;
+- 5. bis 90 Millionen Euro zwanzig ORFBeiträge;
+- 6. über 90 Millionen Euro fünfzig ORFBeiträge.
+(4) Je Kalendermonat sind von einem Unternehmer maximal 100 ORFBeiträge zu entrichten.
+
 ## § 4a
 <!-- {"label":"§ 4a","id":"NOR40255571","since":"2023-09-09"} -->
 
 **Befreiung von der Beitragspflicht**
 § 4a. Vom ORFBeitrag sind auf Antrag jene Beitragsschuldner zu befreien, bei denen die in §§ 47 bis 49 der Anlage zum Fernmeldegebührengesetz (Fernmeldegebührenordnung), BGBl. Nr. 170/1970, genannten Voraussetzungen für eine Befreiung vorliegen.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40255574","since":"2024-01-01"} -->
+
+**Höhe des ORFBeitrags**
+§ 7. Die Höhe des ORFBeitrags wird nach dem in § 31 des ORFGesetzes (ORFG), BGBl. Nr. 379/1984, festgelegten Verfahren festgesetzt.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40255575","since":"2024-01-01"} -->
+
+**Beginn und Ende der Beitragspflicht**
+§ 8. (1) Die Beitragspflicht im privaten Bereich beginnt am Ersten des Folgemonats, in dem der Hauptwohnsitz im Zentralen Melderegister angemeldet wurde und endet mit Ablauf des Monats, in dem der Hauptwohnsitz abgemeldet wurde.
+(2) Die Beitragspflicht im betrieblichen Bereich beginnt mit 1. Jänner des darauffolgenden Kalenderjahres, in dem in einer Gemeinde zum ersten Mal für eine Betriebsstätte Kommunalsteuer zu entrichten war, und endet mit Ablauf des darauffolgenden Jahres, in dem in einer Gemeinde zuletzt Kommunalsteuer zu entrichten war.
+(3) Für das Kalenderjahr der ersten Betriebsstättengründung je Gemeinde ist der ORFBeitrag rückwirkend für das gesamte Kalenderjahr zu entrichten und gemeinsam mit dem ORFBeitrag für das darauffolgende Jahr zu zahlen. Bemessungsgrundlage für die Höhe des ORFBeitrags für das Kalenderjahr der ersten Betriebsstättengründung je Gemeinde ist die Summe der Arbeitslöhne im Sinne des § 5 KommStG 1993, die in diesem Kalenderjahr an Dienstnehmer im Sinne des § 2 KommStG 1993 der in der Gemeinde gelegenen Betriebsstätten gewährt worden sind. Die Beitragspflicht besteht nicht, wenn für das Kalenderjahr der ersten Betriebsstättengründung je Gemeinde eine Befreiung nach § 8 Z 2 KommStG 1993 vorliegt.
+(4) Auf Anzeige des Beitragsschuldners endet die Beitragspflicht im betrieblichen Bereich abweichend von Abs. 2 mit Ablauf des Jahres, in dem in einer Gemeinde die letzte Betriebsstätte aufgegeben wurde. In der Anzeige sind ergänzend zu den in § 9 Abs. 2 lit. a) bis c) genannten Daten
+  - a) das Datum bekanntzugeben, zu dem die letzte Betriebsstätte in dieser Gemeinde aufgegeben wird bzw. wurde, sowie
+  - b) die Aufgabe der letzten Betriebsstätte in dieser Gemeinde nachzuweisen.
+Die Anzeige ist bis spätestens 15. April des darauffolgenden Kalenderjahres, in dem die letzte Betriebsstätte in einer Gemeinde aufgeben wurde, der Gesellschaft in der von dieser festgelegten Form zu übermitteln. Die Gesellschaft hat auf Antrag mit Bescheid über das vorzeitige Ende der Beitragspflicht zu entscheiden.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40255576","since":"2023-09-09"} -->
@@ -52,6 +96,48 @@ language_status: "official"
 (5) Die An- und Abmeldung bzw. eine Änderung der persönlichen Daten nach Abs. 2 hat im privaten Bereich unverzüglich zu erfolgen. Im betrieblichen Bereich hat die An- und Abmeldung bzw. eine Änderung der Daten bis spätestens 15. April des jeweils darauffolgenden Kalenderjahres, in dem erstmals Kommunalsteuer zu entrichten war bzw. in dem die letzte Betriebsstätte in einer Gemeinde aufgegeben wurde, zu erfolgen. Meldungen nach Abs. 3 und 4 haben unverzüglich zu erfolgen.
 (6) Die An- und Abmeldung nach Abs. 1 ist von dem mit der Einbringung betrauten Rechtsträger zu registrieren.
 
+## § 10
+<!-- {"label":"§ 10","id":"NOR40255577","since":"2024-01-01"} -->
+
+**ORFBeitrags Service GmbH**
+§ 10. (1) Die Erhebung des ORFBeitrags sowie sonstiger damit verbundener Abgaben, die Ermittlung aller Beitragsschuldner sowie die Entscheidung über die Befreiung von der Beitragspflicht obliegt der „ORFBeitrags Service GmbH“ (Gesellschaft) als mit behördlichen Aufgaben beliehenes Unternehmen.
+(2) Unternehmensgegenstand der Gesellschaft ist die Erfüllung
+- 1. von in diesem Bundesgesetz vorgesehenen und ähnlichen ihr durch Bundes- oder Landesgesetz oder Verordnung übertragenen Aufgaben. Eine solche Verordnung hat dafür eine angemessene Vergütung festzusetzen;
+- 2. anderer Dienstleistungen im Zusammenhang mit der Information der Öffentlichkeit in Belangen des Rundfunks gegen Entgelt.
+Die Gesellschaft hat alle organisatorischen Vorkehrungen zu treffen, um ihre Aufgaben erfüllen zu können. Die Gesellschaft ist zur Führung des Bundeswappens berechtigt.
+(3) Der Gesellschaft obliegt ferner die umfassende Information der Öffentlichkeit über die Beitragspflicht, die Meldepflicht und die Form der Zahlung sowie die laufende Durchführung geeigneter Maßnahmen zur Erfassung aller Beitragsschuldner.
+(4) Die Gesellschaft hat die Bücher in Bezug auf die Aufgaben gemäß Abs. 2 Z 1 in einem gesonderten Rechnungskreis oder kostenrechnungsmäßig gesondert zu führen. Außerdem ist im Jahresabschluss der Gesellschaft dieser Aufgabenbereich in einem gesonderten Abschnitt auszuweisen.
+(5) Die Gesellschaft hat ihren Sitz in Wien. Der Erwerb von Anteilsrechten ist neben dem Österreichischen Rundfunk dem Bund, vertreten durch den Bundesminister für Finanzen, vorbehalten.
+(6) Der Bundesminister für Finanzen wird ermächtigt, betriebswirtschaftlich nötigen Kapitalerhöhungen bzw. Kapitalherabsetzungen zuzustimmen.
+(7) Die Gesellschaft kann für die Einbringung der Beiträge und sonstiger damit verbundener Abgaben maximal 2,2% der eingehobenen Beträge als Vergütung für die Einbringung und zur Deckung der damit verbundenen Aufwendungen einbehalten und hat gegenüber jenen Rechtsträgern, für die sie die Einbringung besorgt, vierteljährlich abzurechnen. In diesem Höchstbetrag ist die Umsatzsteuer nicht enthalten. Die Abrechnung ist auf Verlangen zu detaillieren.
+(8) Abs. 7 ist, unbeschadet landesgesetzlich geregelter höherer Einhebungsvergütungen, auch auf die Einhebung von landesgesetzlich geregelten Abgaben und Beiträgen anzuwenden.
+(9) Die Gesellschaft hat ihre Betriebsführung an den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit auszurichten und ist nicht auf Gewinn gerichtet. Würde trotz Dotierung der betriebswirtschaftlich gebotenen Rücklagen und bei ausreichendem Eigenkapital im jeweiligen Geschäftsjahr aus der Geschäftstätigkeit nach Abs. 2 Z. 1 ein Gewinn erzielt werden, so ist dieser anteilig an die Rechtsträger, für die Beiträge und Abgaben eingehoben wurden, im Verhältnis der eingehobenen Beträge rückzuerstatten. Ein allfälliger Verlust im jeweiligen Geschäftsjahr ist von diesen Rechtsträgern ebenfalls im Verhältnis der eingehobenen Beträge zu tragen.
+(10) Eine Verwendung von nach § 17 Abs. 1a des Poststrukturgesetzes, BGBl. Nr. 201/1996, der Österreichischen Post Aktiengesellschaft oder der Telekom Austria Aktiengesellschaft zur Dienstleistung zugewiesenen Beamten bei der Gesellschaft ist zulässig. Die Gesellschaft hat der Österreichischen Post Aktiengesellschaft oder der Telekom Austria Aktiengesellschaft den gesamten Personalaufwand samt Nebenkosten für die bei ihr verwendeten Beamten zu ersetzen
+(11) Sofern nichts Anderes bestimmt ist, ist auf die Gesellschaft das Gesetz über Gesellschaften mit beschränkter Haftung, BGBl. Nr. 58/1906, anzuwenden.
+(12) Die Gesellschaft ist von der Körperschaftsteuer befreit.
+(13) Der Bundesminister für Finanzen wird ermächtigt, mit Verordnung nähere Regelungen über von der Gesellschaft als Verantwortlicher (Art. 4 Z 7 DSGVO) zu treffende technische und organisatorische Maßnahmen im Sinne des Art. 32 DSGVO vorzusehen.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40255578","since":"2024-01-01"} -->
+
+**Aufsicht**
+§ 11. (1) Die Tätigkeit der Gesellschaft unterliegt der Aufsicht des Bundesministers für Finanzen.
+(2) Die Geschäftsführer der Gesellschaft sind bei der Besorgung der ihnen nach diesem Bundesgesetz zukommenden Aufgaben an die Weisungen des Bundesministers für Finanzen gebunden.
+(3) Dem Bundesminister für Finanzen sind von der Geschäftsführung alle zur Erfüllung seiner Aufgaben erforderlichen Auskünfte zu geben und die entsprechenden Unterlagen zu übermitteln.
+(4) Der Bundesminister für Finanzen kann die Bestellung zum Geschäftsführer widerrufen, wenn ein Geschäftsführer eine Weisung nicht befolgt oder eine Auskunft nicht erteilt.
+(5) Die Rechte der Generalversammlung gemäß dem Gesetz über Gesellschaften mit beschränkter Haftung, BGBl. Nr. 58/1906, bleiben von Abs. 1 bis 4 unbeschadet.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40255579","since":"2024-01-01"} -->
+
+**Allgemeine Verfahrensbestimmungen**
+§ 12. (1) Soweit in diesem Bundesgesetz nichts Anderes bestimmt ist, sind die Bestimmungen des Allgemeinen Verwaltungsverfahrensgesetzes 1991 (AVG), BGBl. Nr. 51/1991, anzuwenden. Dies gilt nicht für die Erfüllung der in § 10 Abs. 2 Z 2 normierten Aufgaben.
+(2) Die Festsetzung des ORFBeitrags kann mittels Zahlungsaufforderung erfolgen. In diesem Fall ist ein Bescheid über die Festsetzung der Beiträge nur zu erlassen, wenn
+- 1. die festgesetzten Beiträge nicht zur Gänze fristgerecht entrichtet werden oder
+- 2. der Beitragsschuldner einen Bescheid verlangt.
+Die mit Zahlungsaufforderung festgesetzten Beiträge sind binnen 14 Tagen ab Zustellung der Zahlungsaufforderung fällig. Die mit Bescheid festgesetzten Beiträge haben den Fälligkeitstag, der sich aus der Zahlungsaufforderung ergibt. Die Gesellschaft ist im Fall der Z 1 auch zur Ausstellung von Rückstandsausweisen im Sinne des § 17 berechtigt.
+(3) Gegen von der Gesellschaft nach diesem Bundesgesetz erlassene Bescheide kann Beschwerde an das Bundesverwaltungsgericht erhoben werden. Soweit in Bundesgesetzen der Gesellschaft in erster Instanz Aufgaben und Befugnisse zugewiesen sind, stehen diese auch dem Bundesverwaltungsgericht im Rahmen der Wahrnehmung seiner Aufgaben zu.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40255580","since":"2023-09-09"} -->
 
@@ -71,11 +157,40 @@ language_status: "official"
 (5) Die Gesellschaft ist Verantwortlicher (Art. 4 Z 7 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (DSGVO), ABl. Nr. L 119 vom 04.05.2016 S. 1, zuletzt berichtigt durch ABl. Nr. L 74 vom 04.03.2021 S. 35) für die nach Abs. 1 bis 4 verarbeiteten personenbezogenen Daten.
 (6) Die nach Abs. 1 bis 4 verarbeiteten Daten sind längstens 15 Jahre aufzubewahren und nach Ablauf dieser Frist zu löschen.
 
+## § 14
+<!-- {"label":"§ 14","id":"NOR40255581","since":"2024-01-01"} -->
+
+**Ermittlung der Beitragsschuldner**
+§ 14. (1) Liegt für eine Adresse im Sinne des § 3 Abs. 1 keine Anmeldung (§ 9 Abs. 1) vor, so hat die Gesellschaft jene, die dort im Zentralen Melderegister mit Hauptwohnsitz gemeldet sind, zur Entrichtung des ORFBeitrags aufzufordern (§ 12 Abs. 2). Sie kann von ihnen zu diesem Zweck die Angabe der Daten nach § 9 Abs. 2 Z 1 verlangen.
+(2) Liegt für eine Betriebsstätte im Sinne des § 4 keine Anmeldung (§ 9 Abs. 1) vor, so hat die Gesellschaft den Unternehmer, dem die Betriebsstätte nach den der Gesellschaft vorliegenden Informationen zuzurechnen ist, zur Entrichtung des ORFBeitrags aufzufordern (§ 12 Abs. 2). Sie kann von ihm zu diesem Zweck die Angabe der Daten nach § 9 Abs. 2 Z 2 verlangen.
+(3) Liegt für eine Adresse nach § 3 Abs. 4 oder Abs. 5 keine Meldung nach § 9 Abs. 3 bzw. Abs. 4 vor, so hat die Gesellschaft den Unternehmer bzw. die Körperschaft öffentlichen Rechts, dem bzw. der die Adresse nach den der Gesellschaft vorliegenden Informationen zuzurechnen ist, zur Entrichtung des ORFBeitrags aufzufordern (§ 12 Abs. 2). Sie kann von ihnen zu diesem Zweck die Angabe der Daten nach § 9 Abs. 3 und 4 verlangen.
+(4) Wurde eine Meldung im Zentralen Melderegister mit hoher Wahrscheinlichkeit entgegen den Bestimmungen des MeldeG vorgenommen oderunterlassen, so kann die Gesellschaft die Meldebehörde um Prüfung und gegebenenfalls Berichtigung des lokalen Melderegisters gemäß § 15 Abs. 1 MeldeG ersuchen. Zu diesem Zweck ist die Gesellschaft berechtigt, Namen und Adressen an die Meldebehörde zu übermitteln.
+(5) Die Gesellschaft ist berechtigt, in begründeten Einzelfällen eine Kommunalsteuerprüfung durch den Prüfdienst für Lohnabgaben und Beiträge anzufordern.
+(6) Geänderte Bemessungsgrundlagen und sonstige Feststellungen aus einer Kommunalsteuerprüfung wirken sich erst ab dem auf den Abschluss der Kommunalsteuerprüfung folgenden Kalenderjahr auf die Beitragspflicht bzw. Befreiung nach diesem Bundesgesetz aus.
+
 ## § 14a
 <!-- {"label":"§ 14a","id":"NOR40255582","since":"2023-09-09"} -->
 
 **Verfahren über Befreiungsanträge**
 § 14a. Im Verfahren über Befreiungen nach § 4a sind die §§ 50, 51 und 53 der Anlage zum Fernmeldegebührengesetz (Fernmeldegebührenordnung), BGBl. Nr. 170/1970, anzuwenden.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40255585","since":"2024-01-01"} -->
+
+**Einbringung von Beiträgen**
+§ 17. (1) Rückständige Beiträge und sonstige damit verbundene Abgaben sind im Verwaltungsweg hereinzubringen. Zur Deckung des dadurch entstehenden Aufwandes kann die Gesellschaft einen Säumniszuschlag von 10% des rückständigen Betrages sowie allfällige tatsächlich entstandene Kosten der Betreibung vorschreiben. Die Gesellschaft ist zur Ausstellung von Rückstandsausweisen berechtigt.
+(2) Ist die Einbringung der rückständigen Beiträge auf Grund der wirtschaftlichen Verhältnisse des Beitragsschuldners oder nach der Lage des Falles nicht möglich oder unbillig, ist die Abstattung in Raten zu bewilligen oder kann die Forderung von der Gesellschaft gestundet werden. Wenn die Einbringung eine besondere Härte bedeuten würde oder wenn das Verfahren mit Kosten oder Weiterungen verbunden wäre, die in keinem Verhältnis zur Höhe der rückständigen Beiträge stehen würden, kann die Gesellschaft von der Hereinbringung absehen.
+(3) Auf Grund eines mit der Bestätigung der Gesellschaft, dass ein die Vollstreckbarkeit hemmender Rechtszug nicht vorliegt, versehenen Rückstandsausweises oder Beitragsbescheides kann die Gesellschaft die Eintreibung einer Geldleistung unmittelbar beim zuständigen Gericht beantragen.
+(4) Die Beiträge sind innerhalb von 14 Tagen ab Zustellung der Zahlungsaufforderung durch die Gesellschaft für das laufende Kalenderjahr einmal jährlich zu entrichten.
+(5) Die Entrichtung der Beiträge mittels SEPALastschriftmandat ist zulässig. Erfolgt die Entrichtung der Beiträge mittels SEPALastschriftmandat hat die Gesellschaft im privaten Bereich auf Antrag die Entrichtung der Beiträge abweichend von Abs. 4 alle zwei oder sechs Monate zu gewähren.
+(6) Forderungen und Verbindlichkeiten für den ORFBeitrag sowie sonstiger damit verbundener Abgaben verjähren gegenüber den Beitragsschuldnern nach drei Jahren.
+(7) Die Gesellschaft kann sich zur Durchführung des Inkassos der Leistungen Dritter bedienen. Zum Zweck der Durchführung des Inkassos durch einen Dritten ist die Gesellschaft berechtigt, folgende für die Betreibung des Inkassos erforderlichen personenbezogenen Daten des Beitragsschuldners an den mit dem Inkasso beauftragten Dritten zu übermitteln:
+- 1. die in § 9 Abs. 2 aufgezählten Daten,
+- 2. die Höhe des beim Beitragsschuldner einzutreibenden Betrages sowie
+- 3. den Zeitraum, auf der sich der einzutreibende Betrag bezieht.
+Der beauftragte Dritte darf die übermittelten Daten ausschließlich zum Zweck der Eintreibung des offenen Betrages verwenden und muss die übermittelten Daten nach Einstellung der Eintreibung und nach Ablauf der gesetzlichen Aufbewahrungs- und Dokumentationspflichten unverzüglich löschen.
+(8) Der mit dem Inkasso beauftragte Dritte im Sinne des Abs. 7 ist als Auftragsverarbeiter (Art. 4 Z 8 DSGVO) durch die Gesellschaft als Verantwortlicher (Art. 4 Z 7 DSGVO) damit zu beauftragen, dem beim Beitragsschuldner einzutreibenden Betrag im Wege des Inkassos einzubringen. Der Auftragsverarbeiter ist verpflichtet, die Datenschutzpflichten gemäß Art. 28 Abs. 3 lit. a bis h DSGVO wahrzunehmen.
+(9) Die Gesellschaft hat den Beitragsschuldner auf Antrag binnen 14 Tagen ab Einlangen des Antrags über den von ihm im jeweils vorangegangenen Kalenderjahr entrichteten ORFBeitrag und damit verbundene weitere Abgaben mittels EMail bzw. wenn eine EMail-Adresse nicht vorliegt, mittels postalischem Schreiben, in aufgeschlüsselter Form zu informieren.
 
 ## § 18
 <!-- {"label":"§ 18","id":"NOR40255586","since":"2023-09-09"} -->
@@ -102,7 +217,7 @@ begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 2 180 Euro zu 
 § 20. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 13 Abs. 1 der Bundesminister für Inneres betraut, hinsichtlich der übrigen Bestimmungen der Bundesminister für Finanzen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40255589","since":"2023-09-09"} -->
+<!-- {"label":"§ 21","id":"NOR40255590","since":"2024-01-01"} -->
 
 **Übergangsbestimmungen**
 § 21. (1) Die Firma der GIS Gebühren Info Service GmbH ist mit Wirkung zum 1. Jänner 2024 in ORFBeitrags Service GmbH zu ändern. Die Änderung der Firma ist in einer unverzüglich nach Kundmachung dieses Bundesgesetzes abzuhaltenden Generalversammlung zu beschließen.
