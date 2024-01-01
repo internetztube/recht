@@ -34,7 +34,7 @@ language_status: "official"
 - 4. Biometrische Identifikationsverfahren: Verfahren zur Online-Identifikation, bei denen die gesamte Online-Identifikation oder einzelne Schritte davon ohne Beteiligung eines Mitarbeiters im Rahmen eines automatisierten elektronischen Verfahrens durchgeführt werden.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40222811","since":"2020-04-22","amended_by":"BGBl. II Nr. 169/2020"} -->
+<!-- {"label":"§ 3","id":"NOR40222812","since":"2024-01-01","amended_by":"BGBl. II Nr. 169/2020"} -->
 
 **2. Teil**
 **Sicherungsmaßnahmen**
@@ -42,7 +42,7 @@ language_status: "official"
 § 3. (1) Der Verpflichtete darf für die Online-Identifikation nur Mitarbeiter einsetzen, die für die Durchführung der Online-Identifikation hinreichend geschult und zuverlässig sind. Diese Schulung hat zumindest den rechtlichen Rahmen, die technischen Voraussetzungen sowie die praktische Sicherstellung der Überprüfung zu umfassen.
 (2) Der Verpflichtete hat sicherzustellen, dass die im Rahmen der Online-Identifikation herangezogenen Anwendungen sowie die übertragenen Daten zu keinem Konflikt mit anderen Prozessen des Verpflichteten führen, eine Beeinflussung ausgeschlossen ist und die Anwendungen sowie die Daten vor einem unbefugten Zugriff geschützt sind.
 (3) Mitarbeiter des Verpflichteten dürfen die Online-Identifikation nur in einem abgetrennten, mit einer Zugangskontrolle ausgestatteten Raum durchführen.
-(4) Abweichend von Abs. 3 dürfen Mitarbeiter des Verpflichteten die Online-Identifikation an ihrem Wohnsitz in einem abgetrennten, geschlossenen Raum durchführen (Online-Identifikation im Home-Office). Es ist sicherzustellen, dass sich der Mitarbeiter während der gesamten Dauer der Online-Identifikation alleine und ungestört in diesem Raum aufhält. Wenn die Online-Identifikation durch einen Mitarbeiter im Home-Office stattfindet, ist der potentielle Kunde vorab über diesen Umstand zu informieren und auf den Umstand hinzuweisen, dass alternative Identifikationsmöglichkeiten bestehen. Die übrigen Bestimmungen dieser Verordnung bleiben hievon unberührt.
+(Anm.: Abs. 4 mit Ablauf des 31.12.2023 außer Kraft getreten)
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40238714","since":"2021-11-03","amended_by":"BGBl. II Nr. 455/2021"} -->
