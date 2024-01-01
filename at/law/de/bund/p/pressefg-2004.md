@@ -13,17 +13,17 @@ language_status: "official"
 # Presseförderungsgesetz 2004
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40048048","since":"2004-01-01"} -->
+<!-- {"label":"§ 1","id":"NOR40257606","since":"2024-01-01","amended_by":"BGBl. I Nr. 163/2023"} -->
 
 **Abschnitt I**
 **Grundlagen**
 **Förderungsziel und Aufteilung der Mittel**
 § 1. (1) Der Bund unterstützt die österreichischen Tages- und Wochenzeitungen durch finanzielle Zuwendungen, um die Vielfalt der Presse in Österreich zu fördern.
-(2) Die Mittel der Presseförderung sind entsprechend den bundesfinanzgesetzlichen Ansätzen auf Vertriebsförderung, Besondere Förderung sowie Qualitätsförderung und Zukunftssicherung zu verteilen.
+(2) Die Mittel der Presseförderung sind entsprechend den bundesfinanzgesetzlichen Ansätzen auf Vertriebsförderung und Besondere Förderung zu verteilen.
 (3) Die Zuteilung der Fördermittel an die Förderungswerber obliegt der nach dem KommAustria-Gesetz, Art. I BGBl. I Nr. 32/2001, eingerichteten Kommunikationsbehörde Austria (KommAustria).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40201918","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40257607","since":"2024-01-01","amended_by":"BGBl. I Nr. 163/2023"} -->
 
 **Allgemeine Förderungsvoraussetzungen**
 § 2. (1) Fördermittel sind nach Maßgabe dieses Bundesgesetzes und der im Bundesfinanzgesetz vorgesehenen Mittel Verlegern von Tages- oder Wochenzeitungen auf deren Verlangen zu gewähren, sofern von der periodischen Druckschrift folgende Voraussetzungen erfüllt sind:
@@ -40,18 +40,25 @@ language_status: "official"
 (5) Sämtliche Auflagezahlen müssen durch eine einschlägige Branchenorganisation, die diese Leistungsmerkmale für die Mitglieder nach branchenüblichen Kriterien erhebt, bestätigt werden. Soweit der Förderungswerber nicht Mitglied einer solchen Branchenorganisation ist, hat er die Bestätigung eines Wirtschaftstreuhänders, der sonst in keinem Auftragsverhältnis zu ihm steht, über die Prüfung der Auflagezahlen beizubringen. Des Weiteren kann die KommAustria von den Förderungswerbern weitere personenbezogene Daten und Belege anfordern, wenn dies zur Beurteilung der Förderungswürdigkeit oder Berechnung der Förderhöhe erforderlich ist.
 (6) Verleger von Tages- und Wochenzeitungen, die Förderungen gemäß diesem Bundesgesetz in Anspruch nehmen wollen, haben gegenüber der KommAustria Eigentums- und Beteiligungsverhältnisse offen zu legen.
 (7) Kopfblätter, Mutationen sowie andere Druckschriften, die von demselben Verleger unter dem gleichen Namen oder unter einem nur durch eine regionale Bezeichnung abweichenden Namen herausgebracht oder überwiegend von derselben Redaktion gestaltet werden, sind nicht gesondert zu fördern, sondern sind dem Stammblatt zuzurechnen.
-(8) Wird in einer Tages- oder Wochenzeitung eine gerichtlich strafbare Handlung nach § 283 StGB oder nach den Bestimmungen des Verbotsgesetzes verwirklicht, so entfällt – vorausgesetzt es liegt eine rechtskräftige Verurteilung dieser Tat vor – die Förderungswürdigkeit für das Kalenderjahr, in dem die rechtskräftige Verurteilung erfolgt.
+(8) Von der Förderung sind Medieninhaber ausgeschlossen, in deren Medien im Jahr, für das die Förderung beantragt wird, oder in den beiden vorangegangenen Jahren
+- 1. zum gewaltsamen Kampf gegen die Demokratie oder den Rechtsstaat aufgerufen, oder
+- 2. Gewalt gegen Menschen als Mittel der Politik befürwortet, oder
+- 3. wiederholt zur allgemeinen Missachtung der Rechtsordnung auf einem bestimmten Rechtsgebiet aufgefordert oder
+- 4. wiederholt zu Hass oder Gewalt gegen eine Gruppe von Personen oder gegen ein Mitglied einer Gruppe auf Grund des Geschlechts, der Rasse, der Hautfarbe, der ethnischen oder sozialen Herkunft, der genetischen Merkmale, der Sprache, der Religion oder der Weltanschauung, der politischen oder sonstigen Anschauung, der Zugehörigkeit zu einer nationalen Minderheit, des Vermögens, der Geburt, einer Behinderung, des Alters oder der sexuellen Orientierung aufgestachelt
+wurde.
+(8a) Der Ausschluss von der Förderung nach Abs. 8 tritt nicht ein, wenn die Aufrufe, Befürwortungen, Aufforderungen oder Aufstachelungen weder von einer Entscheidungsträgerin bzw. einem Entscheidungsträger noch Mitarbeiterin bzw. Mitarbeiter des Förderwerbers geäußert wurden und auch sonst keiner Entscheidungsträgerin bzw. keinem Entscheidungsträger oder Mitarbeiterin bzw. Mitarbeiter des Unternehmens der Vorhalt gemacht werden kann, bezüglich des inkriminierten Inhalts Dritter die gebotene journalistische Sorgfalt außer Acht gelassen zu haben.
+(8b) Wird im Medium eines Medieninhabers eine gerichtlich strafbare Handlung nach § 282a Strafgesetzbuch – StGB, BGBl. Nr. 60/1974, oder § 283 StGB oder nach den Bestimmungen des Verbotsgesetzes, StGBl. Nr. 13/1945, verwirklicht, so entfällt – vorausgesetzt es liegt eine rechtskräftige Verurteilung wegen dieser Tat vor – die Förderwürdigkeit für dieses Medium in dem dem Datum der rechtskräftigen Verurteilung folgenden Kalenderjahr. Dies gilt nicht, wenn die den Inhalt des Mediums betreffende rechtskräftige Verurteilung über eine Person ausgesprochen wurde, die weder Entscheidungsträgerin bzw. Entscheidungsträger noch Mitarbeiterin bzw. Mitarbeiter des Medieninhabers ist und keiner Entscheidungsträgerin bzw. keinem Entscheidungsträger oder Mitarbeiterin bzw. Mitarbeiter des Unternehmens der Vorhalt gemacht werden kann, bezüglich des inkriminierten Inhalts die gebotene journalistische Sorgfalt außer Acht gelassen zu haben.
 (9) Bei Entfall der Förderungswürdigkeit sind allfällige bereits ausbezahlte Mittel unverzüglich zurückzufordern oder mit auszuzahlenden Fördermitteln gegenzurechnen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40119176","since":"2010-01-01","amended_by":"BGBl. I Nr. 42/2010"} -->
+<!-- {"label":"§ 3","id":"NOR40257608","since":"2024-01-01","amended_by":"BGBl. I Nr. 163/2023"} -->
 
 **Ansuchen um Förderung**
-§ 3. (1) Ansuchen um Zuteilung von Fördermitteln sind innerhalb der ersten drei Monate eines Kalenderjahres bei der KommAustria einzubringen. Das Begehren hat die Erfüllung der Voraussetzungen für die Förderung darzulegen. Ihm sind die vom Gesetz geforderten Bescheinigungen anzuschließen. Die Bescheinigungen sind, sofern sie sich nicht auf die Förderung von Forschungsprojekten gemäß § 11 Abs. 3 und die Förderung der Selbstkontrolle der Presse gemäß § 12a beziehen, für das dem Förderungsansuchen vorausgegangene Jahr (Beobachtungszeitraum) zu erbringen.
+§ 3. (1) Ansuchen um Zuteilung von Fördermitteln sind innerhalb der ersten drei Monate eines Kalenderjahres bei der KommAustria über ein bereitgestelltes Online-Formular einzubringen. Das Begehren hat die Erfüllung der Voraussetzungen für die Förderung darzulegen. Ihm sind die vom Gesetz geforderten Bescheinigungen anzuschließen. Die Bescheinigungen sind für das dem Förderungsansuchen vorangegangene Jahr (Beobachtungszeitraum) zu erbringen.
 (2) Die administrative Unterstützung der KommAustria in Angelegenheiten dieses Bundesgesetzes obliegt der RTR-GmbH unter der Verantwortung des Geschäftsführers für den Fachbereich Rundfunk.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40229962","since":"2023-01-01","amended_by":"BGBl. I Nr. 10/2021"} -->
+<!-- {"label":"§ 4","id":"NOR40257609","since":"2024-01-01","amended_by":"BGBl. I Nr. 163/2023"} -->
 
 **Presseförderungskommission**
 § 4. (1) Zur Beratung der KommAustria in Fragen, die dieses Bundesgesetz betreffen, wird die Presseförderungskommission eingerichtet.
@@ -72,8 +79,7 @@ für die Dauer von zwei Jahren zu bestellen. Die Wiederbestellung ist möglich. 
 (4) Der Presseförderungskommission obliegt es,
 - 1. Gutachten an die KommAustria gemäß § 4 Abs. 2 zu erstatten,
 - 2. die Kriterien für die Prüfung der Auflagezahlen gemäß § 2 Abs. 3 festzulegen,
-- 3. begründete Empfehlungen an die KommAustria betreffend die Verteilung der Mittel gemäß § 9 Abs. 1 Z 3 (Aufteilung der Mittel auf die einzelnen Fördertöpfe) abzugeben,
-- 4. mit Zweidrittelmehrheit Empfehlungen für Förderrichtlinien zu beschließen.
+- 3. mit Zweidrittelmehrheit Empfehlungen für Förderrichtlinien zu beschließen.
 (5) Verlegern von Tages- oder Wochenzeitungen, die nicht eindeutig das Kriterium des § 2 Abs. 1 Z 1 oder des § 2 Abs. 1 Z 7 erfüllen, kann bei einstimmiger Empfehlung der Presseförderungskommission ein niedrigerer Förderungsbetrag gewährt werden.
 (6) Die KommAustria hat nach Anhörung der Presseförderungskommission jährlich zu Beginn des für die Förderung relevanten Beobachtungszeitraumes Förderrichtlinien in geeigneter Weise zu veröffentlichen.
 (7) Die KommAustria hat sämtliche Förderergebnisse spätestens zwei Wochen nach Auszahlung in geeigneter Weise zu veröffentlichen.
@@ -117,83 +123,32 @@ für die Dauer von zwei Jahren zu bestellen. Die Wiederbestellung ist möglich. 
 - 2. Die restlichen Fördermittel werden verteilt, indem die verkaufte Auflage im regionalen Hauptverbreitungsgebiet, höchstens jedoch 25 000, mit der Anzahl der jährlichen Nummern multipliziert wird. Das Ergebnis dieser Berechnung ist mittels Verteilungsschlüssel so umzurechnen, dass die Mittel voll ausgeschöpft werden können.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40048056","since":"2004-01-01"} -->
+<!-- {"label":"§ 9","id":"NOR40257610","since":"2024-01-01","amended_by":"BGBl. I Nr. 163/2023"} -->
 
 **Abschnitt IV**
-**Qualitätsförderung und Zukunftssicherung**
-**Verteilung der Mittel**
-§ 9. (1) Nach Maßgabe der hiefür vorgesehenen Mittel werden für Zwecke der Qualitätsförderung und der Zukunftssicherung Fördermittel gemäß diesem Abschnitt ausbezahlt. Die Verteilung der vorgesehenen Mittel auf die nachfolgend angeführten Fördertöpfe erfolgt nach folgendem Schlüssel:
-- 1. Journalistenausbildung gemäß § 10 Abs. 2 39 vH
-- 2. Presseklubs gemäß § 11 Abs. 4 3 vH
-3. a) Journalistenausbildungsförderung gemäß § 10 Abs. 1,
-  - b) Auslandskorrespondentenförderung gemäß § 11 Abs. 1,
-  - c) Leseförderung gemäß § 11 Abs. 2 sowie
-  - d) Förderung von Forschungsprojekten gemäß § 11 Abs. 3 zusammen 58,0 vH
-(2) Bezüglich der Verteilung zwischen den unter Abs. 1 Z 3 aufgezählten Fördertöpfen hat die Presseförderungskommission der KommAustria einen begründeten Vorschlag zur Verteilung der Mittel zu unterbreiten. Für den Fall, dass auf Grund einer zu geringen Anzahl von Förderungsansuchen die Mittel gemäß Abs. 1 Z 3 nicht zur Gänze ausgeschöpft werden, hat die Presseförderungskommission der KommAustria einen begründeten Vorschlag hinsichtlich der Verwendung dieser Mittel für andere Förderungen nach Abschnitt II, III oder IV dieses Bundesgesetzes vorzulegen.
-(3) Die Förderungsrichtlinien gemäß § 4 Abs. 6 haben nähere Bestimmungen bezüglich der in Abs. 1 aufgelisteten Fördertöpfe zu enthalten.
-
-## § 10
-<!-- {"label":"§ 10","id":"NOR40048057","since":"2004-01-01"} -->
-
-**Förderung der Journalistenausbildung**
-§ 10. (1) Verleger von Tages- oder Wochenzeitungen, die die Voraussetzungen des Abschnittes I erfüllen, können um Fördermittel gemäß dieses Absatzes ansuchen. Zur Förderung der Ausbildung von Nachwuchsjournalisten wird dem Verleger ein Zuschuss in Höhe von höchstens einem Drittel der nachgewiesenen Ausbildungskosten erstattet, wobei der Zuschuss höchstens 20 000 € pro Tages- oder Wochenzeitung betragen darf. Als Ausbildungskosten werden die Kosten von Aspiranten und von Redaktionsmitgliedern, die ganz oder teilweise für die interne Ausbildung zum Journalisten im Print-Bereich und – falls die Ausbildungsmodule auch den Online-Bereich inkludieren – im Online-Bereich abgestellt sind, anerkannt. Eine nur auf den Online-Bereich beschränkte Ausbildung wird nicht mit Zuschüssen bedacht. Mit dem Begehren auf Förderung sind die Ausbildungskonzepte, die Namen und Lebensläufe der an den Ausbildungsprogrammen teilnehmenden Personen sowie ein Nachweis über deren journalistische Produktion vorzulegen. Die für Ausbildungszwecke abgestellten Redaktionsmitglieder sind namentlich zu nennen.
-(2) Vereinigungen, deren Hauptaufgabe die berufsbegleitende Aus- und Fortbildung von journalistischen Mitarbeitern österreichischer Medienunternehmen ist und die hiefür von repräsentativer Bedeutung sind, können Fördermittel gewährt werden, sofern sich hiefür alle gemäß § 4 Abs. 3 Z 1 lit. b und c bestellten Mitglieder der Presseförderungskommission aussprechen, sie nicht auf Gewinn gerichtet sind und ihre Aus- und Fortbildungsmaßnahmen sich vorwiegend auf diejenigen Mitarbeiter beschränken, die als Angestellte eines österreichischen Medienunternehmens journalistisch tätig sind oder ihre journalistische Tätigkeit ständig und nicht bloß als wirtschaftlich unbedeutende Nebenbeschäftigung ausüben. Neben der Durchführung von Seminaren können auch Volontariate angerechnet werden. Kriterien für die Aufteilung von Fördermitteln für Seminare und Volontariate sind in den Förderrichtlinien festzulegen. Zwischen den Förderungswerbern werden die Fördermittel wie folgt aufgeteilt:
-- 1. 70 vH der für diese Zwecke vorgesehenen Mittel werden an Vereinigungen vergeben, die sich ausschließlich oder vorwiegend einer intensiven Journalistenausbildung widmen, mindestens einen hauptberuflich für die Aufgaben der Journalistenausbildung tätigen Angestellten beschäftigen und mindestens 1 300 Ausbildungstage im Jahr erreichen.
-- 2. 30 vH der für diese Zwecke vorgesehenen Mittel werden an Vereinigungen vergeben, die zwar den Voraussetzungen des ersten Satzes des Abs. 2 entsprechen, aber die Voraussetzungen nach Z 1 nicht erfüllen und die sich insbesondere auch der Talent- bzw. Nachwuchsförderung widmen. Dieser Betrag wird so verteilt, dass keiner Vereinigung mehr als ein Drittel der für diese Zwecke vorgesehenen Mittel gewährt werden.
-
-## § 11
-<!-- {"label":"§ 11","id":"NOR40224489","since":"2020-07-25","amended_by":"BGBl. I Nr. 82/2020"} -->
-
-**Sonstige Förderungen**
-§ 11. (1) Zum Zweck der Förderung des Einsatzes angestellter Auslandskorrespondenten können Verleger von Tages- und Wochenzeitungen, die die Voraussetzungen des Abschnittes I erfüllen, einen Zuschuss von höchstens 40 000 € pro Jahr erhalten, wobei der Förderungsbetrag pro Auslandskorrespondenten höchstens die Hälfte der nachgewiesenen Kosten ausmachen darf.
-(2) Zum Zwecke der Förderung des Lesens von Tages- und Wochenzeitungen, insbesondere an Schulen, können
-- 1. Vereinigungen, die sich Leseförderung zum überwiegenden Ziel gesetzt haben und hiefür von repräsentativer Bedeutung für das gesamte Bundesgebiet sind, einen Zuschuss von höchstens 50 vH ihrer Aufwendungen erhalten;
-- 2. Verleger, die Tages- oder Wochenzeitungen an Schulen gratis abgeben, gefördert werden. Nach Maßgabe der vorhandenen Mittel können bis zu 10 vH des regulären Verkaufspreises refundiert werden.
-(3) Für Forschungsprojekte auf dem Gebiet des Pressewesens, insbesondere im Bereich des Zeitungsmarketings, können Zuschüsse vergeben werden, sofern der Förderungsträger einen detaillierten Projektplan vorlegt und nachweist, dass er selbst mindestens 50 vH der Kosten aufbringt. Die Geförderten haben über die widmungsgemäße Verwendung der Fördermittel genaue Aufzeichnungen zu führen und diese innerhalb der ersten drei Monate des auf die Zuteilung der Fördermittel folgenden Kalenderjahres der KommAustria zu übermitteln. Nicht widmungsgemäß verwendete Mittel sind zurückzuzahlen.
-(4) Nicht auf Gewinn gerichteten Vereinigungen, deren Hauptaufgabe die Veranstaltung oder Durchführung von Pressekonferenzen ist und die hiefür von repräsentativer Bedeutung sind, kann maximal 50 vH der in § 9 Abs. 1 Z 2 vorgesehenen Gesamtfördermittel gewährt werden.
-
-## § 12
-<!-- {"label":"§ 12","id":"NOR40048059","since":"2004-01-01"} -->
-
-**Ansuchen; Nachweis über die Verwendung der Fördermittel**
-§ 12. Ansuchen um Zuteilung von Fördermitteln nach diesem Abschnitt sind innerhalb der ersten drei Monate eines Kalenderjahres bei der KommAustria einzubringen. Das Ansuchen hat die Erfüllung der Voraussetzungen für die Förderung darzulegen und die notwendigen Bescheinigungen zu enthalten.
-
-## § 12a
-<!-- {"label":"§ 12a","id":"NOR40119177","since":"2010-01-01"} -->
-
-**Förderung der Selbstkontrolle der Presse**
-§ 12a. (1) Zur Förderung der Selbstkontrolle der österreichischen Presse sind der KommAustria jährlich 0,15 Millionen Euro von den Einnahmen aus den Gebühren gemäß § 3 Abs. 1 RGG per 30. Jänner zu überweisen. Die Mittel sind von der KommAustria unter einem Konto mit der Bezeichnung „Fonds zur Förderung der Selbstkontrolle der Presse“ nutzbringend anzulegen und nach Maßgabe der folgenden Bestimmungen zu verwalten.
-(2) Die KommAustria hat einer repräsentativen Einrichtung der Selbstkontrolle im Bereich der österreichischen Presse im Sinne der Gewährleistung der Unabhängigkeit dieser Einrichtung und zur Sicherstellung der Wahrnehmung ihrer satzungsgemäßen Aufgaben sowie einer wirksamen Durchsetzung ihrer Entscheidungen und Beschlüsse auf Ansuchen zur Deckung der anfallenden Kosten jährlich einen Zuschuss im Ausmaß des in Abs. 1 genannten Betrages, zuzüglich allfälliger Rücklagen und Zinsen, zu gewähren. Das Ansuchen hat Aufstellungen über die in Erfüllung der Aufgaben anfallenden Kosten zu enthalten. Nicht widmungsgemäß verwendete Mittel sind zurückzuzahlen. Ungeachtet der sonstigen gesetzlichen Bestimmungen in diesem Bundesgesetz sind für das Jahr 2010 Ansuchen bis zum 1. August einzubringen.
-(3) Nicht durch Zahlungen in Anspruch genommene sowie durch Förderungszusage gebundene aber noch nicht ausbezahlte Mittel des Fonds sind jährlich einer Rücklage zuzuführen. Die Rücklage wird gebildet aus vorhandenen Rücklagemitteln des Vorjahres und den sich jährlich bildenden Reserven einschließlich der anfallenden Nettozinsen.
-(4) Das Prüfungsrecht des Rechnungshofes bestimmt sich nach § 13 Abs. 3 Rechnungshofgesetz.
-
-## § 14
-<!-- {"label":"§ 14","id":"NOR40201954","since":"2014-05-01"} -->
-
-**Abschnitt V**
 **Schlussbestimmungen**
 **Beobachtungszeitraum und Auszahlung**
-§ 14. (1) Die in diesem Bundesgesetz vorgesehenen Zuwendungen werden für jenes Kalenderjahr gewährt, für das der Förderungswerber die für die Zuerkennung notwendigen Unterlagen und Nachweise beigebracht hat.
+§ 9. (1) Die in diesem Bundesgesetz vorgesehenen Zuwendungen werden für jenes Kalenderjahr gewährt, für das der Förderungswerber die für die Zuerkennung notwendigen Unterlagen und Nachweise beigebracht hat.
 (2) Die Auszahlung sämtlicher Förderungen erfolgt in zwei gleich hohen Teilbeträgen. Der zweite Teilbetrag ist spätestens im November des jeweiligen Jahres zur Auszahlung zu bringen. Für den Fall, dass eine Tages- oder Wochenzeitung zum Zeitpunkt der Auszahlung eines Teilbetrages nicht mehr verlegt wird, ist von einer Auszahlung abzusehen. Der einbehaltene Betrag kann nicht für eine andere Förderung nach diesem Bundesgesetz verwendet werden. Diese Bestimmung gilt sinngemäß auch für alle anderen Förderungswerber.
 
-## § 15
-<!-- {"label":"§ 15","id":"NOR40048062","since":"2004-01-01"} -->
+## § 10
+<!-- {"label":"§ 10","id":"NOR40257611","since":"2024-01-01","amended_by":"BGBl. I Nr. 163/2023"} -->
 
 **Verweisungen**
-§ 15. (1) Bei sämtlichen in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
+§ 10. (1) Bei sämtlichen in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
 (2) Sofern in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird und nicht ausdrücklich auf eine bestimmte Fassung verwiesen wird, sind diese jeweils in ihrer geltenden Fassung anzuwenden.
 
-## § 16
-<!-- {"label":"§ 16","id":"NOR40105939","since":"2009-01-01","amended_by":"BGBl. I Nr. 52/2009"} -->
+## § 11
+<!-- {"label":"§ 11","id":"NOR40257612","since":"2024-01-01","amended_by":"BGBl. I Nr. 163/2023"} -->
 
 **Vollziehung**
-§ 16. Mit der Vollziehung dieses Bundesgesetzes ist der Bundeskanzler betraut. Die Vollziehung des § 12a Abs. 1 erster Satz obliegt dem Bundesminister für Finanzen.
+§ 11. Mit der Vollziehung dieses Bundesgesetzes ist der Bundeskanzler betraut.
 
-## § 17
-<!-- {"label":"§ 17","id":"NOR40245040","since":"2022-07-01","amended_by":"BGBl. I Nr. 84/2022"} -->
+## § 12
+<!-- {"label":"§ 12","id":"NOR40257613","since":"2024-01-01","amended_by":"BGBl. I Nr. 163/2023"} -->
 
 **Übergangsbestimmungen und In-Kraft-Treten**
-§ 17. (1) Die Förderungsrichtlinien gemäß § 4 Abs. 6 für den Beobachtungszeitraum des Jahres 2003 sind spätestens bis 15. März 2004 zu veröffentlichen.
+§ 12. (1) Die Förderungsrichtlinien gemäß § 4 Abs. 6 für den Beobachtungszeitraum des Jahres 2003 sind spätestens bis 15. März 2004 zu veröffentlichen.
 (2) Ansuchen um Zuteilung von Fördermitteln gemäß § 9 Abs. 1 Z 3 lit. a und b sind im Jahr 2004 bis spätestens 1. Juni einzubringen.
 (3) Abweichend von § 2 Abs. 1 Z 5 erfüllt eine Wochenzeitung die allgemeinen Förderungsvoraussetzungen für den Beobachtungszeitraum des Jahres 2003 auch dann, wenn in diesem Zeitraum nur ein hauptberuflich tätiger Journalist beschäftigt wurde.
 (4) Dieses Bundesgesetz tritt mit 1. Jänner 2004 in Kraft. Die für die Bestellung der Mitglieder der Presseförderungskommission notwendigen organisatorischen und personellen Maßnahmen können bereits vor In-Kraft-Treten dieses Bundesgesetzes getroffen werden. Mit dem In-Kraft-Treten dieses Bundesgesetzes tritt das Presseförderungsgesetz 1985, BGBl. Nr. 228/1985, in der Fassung BGBl. I Nr. 194/1999 außer Kraft.
@@ -205,3 +160,4 @@ für die Dauer von zwei Jahren zu bestellen. Die Wiederbestellung ist möglich. 
 (9) § 4 Abs. 3 Z 4a und Abschnitt IVa in der Fassung des Bundesgesetzes BGBl. I Nr. 24/2020 treten mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 (10) § 12c in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2020 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 31. Dezember 2020 außer Kraft.
 (11) § 4 Abs. 3 Z 4a in der Fassung des Bundesgesetzes BGBl. I Nr. 10/2021 tritt mit Ablauf des Tages der Kundmachung des genannten Bundesgesetzes in Kraft und mit Ablauf des 31. Dezember 2022 außer Kraft.
+(12) § 1 Abs. 2, § 2 Abs. 8 bis 8b, § 3 Abs. 1, § 4 Abs. 4 sowie die Änderungen der Bezeichnung von Abschnitt V, die Änderungen der Bezeichnungen der §§ 14 bis 17 sowie die Änderung im Text der bisherigen §§ 16 und 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 163/2023 treten mit 1. Jänner 2024 in Kraft. Gleichzeitig tritt Abschnitt IV in der Fassung des Bundesgesetzes BGBl. I Nr. 84/2022 außer Kraft.
