@@ -619,6 +619,14 @@ Die Partnerleistung nach Z 2 trägt der Bund; er hat diese dem Versicherungsträ
 (4) Die Prüfung des Vorliegens der Voraussetzungen erfolgt jeweils zum 1. Juni. Nachträgliche Sachverhaltsänderungen sowie Änderungen der Beitragsgrundlage haben keinen Einfluss auf den Anspruch bzw. die Höhe der Beitragsgutschrift.
 (5) Die Gutschriften sind jeweils im Rahmen der Beitragsvorschreibung für das dritte Quartal auf den Beitragskonten der Versicherten flüssig zu machen
 
+## § 27g
+<!-- {"label":"§ 27g","id":"NOR40259150","since":"2024-01-01","amended_by":"BGBl. I Nr. 189/2023"} -->
+
+**Beitragsübernahme des Bundes für erwerbstätige Pensionsbezieher/innen**
+§ 27g. (1) Wird neben dem Bezug einer Pensionsleistung aus eigener Pensionsversicherung ab dem Monatsersten nach Erreichung des Regelpensionsalters eine die Pflichtversicherung nach diesem Bundesgesetz begründende Erwerbstätigkeit ausgeübt, so trägt der Bund abweichend von § 27 Abs. 2 Z 1 den auf die Pflichtversicherten entfallenden Teil des Beitrages zur Pensionsversicherung bis zum Ausmaß von 10,25% des zweifachen Betrages nach § 5 Abs. 2 ASVG.
+(2) Bei gleichzeitiger Ausübung mehrerer die Pflichtversicherung nach diesem oder einem anderen Bundesgesetz begründenden Erwerbstätigkeiten ist die Beitragsübernahme durch den Bund für den jeweiligen Kalendermonat mit dem Ausmaß nach Abs. 1 begrenzt. Die versicherte Person hat Beitragsteile, die infolge dieser Begrenzung nicht durch die Beitragsübernahme gedeckt sind und auch sonst nicht entrichtet wurden, auf Grund der Vorschreibung durch den zuständigen Versicherungsträger nachzuentrichten. Das Nähere über den für die Vorschreibung der Nachentrichtung zuständigen Versicherungsträger sowie die Nachentrichtung in Teilbeträgen bei Vorliegen berücksichtigungswürdiger Umstände im Sinne des § 76 Abs. 3 ist in den Richtlinien nach § 30a Abs. 1 Z 33 ASVG festzulegen.
+(3) Der Bund hat die nach Abs. 1 von ihm zu tragenden Beitragsteile dem Pensionsversicherungsträger monatlich im erforderlichen Ausmaß unter Bedachtnahme auf die Kassenlage des Bundes zu bevorschussen.
+
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40125186","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
@@ -2355,7 +2363,7 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 <!-- {"label":"§ 143a","id":"NOR40259147","since":"2024-01-01","amended_by":"BGBl. I Nr. 189/2023"} -->
 
 **Erhöhung der Alterspension bei Aufschub der Geltendmachung des Anspruches**
-§ 143a. (1) Anspruch auf erhöhte Alterspension haben Versicherte, die die Alterspension nach § 130 Abs. 1 nicht schon mit der Erreichung des Regelpensionsalters, sondern erst zu einem späteren Zeitpunkt in Anspruch nehmen, wenn vor diesem Zeitpunkt nicht schon ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus der gesetzlichen Pensionsversicherung – ausgenommen Pensionen aus dem Versicherungsfall des Todes – besteht oder bestand. Für je zwölf Monate der späteren Inanspruchnahme der Alterspension gebührt frühestens ab dem Zeitpunkt der Erfüllung der Wartezeit (§ 120) eine Erhöhung um 4,2% der nach § 139 errechneten Leistung. Bleibt ein Rest von weniger als zwölf Monaten, so beträgt das Ausmaß der Erhöhung für jeden Restmonat ein Zwölftel von 4,2%. Die so erhöhte Leistung, mit Ausnahme eines besonderen Steigerungsbetrages, darf höchstens 91,76% der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 122 Abs. 1, 123 Abs. 1, 126) betragen.
+§ 143a. (1) Anspruch auf erhöhte Alterspension haben Versicherte, die die Alterspension nach § 130 Abs. 1 nicht schon mit der Erreichung des Regelpensionsalters, sondern erst zu einem späteren Zeitpunkt in Anspruch nehmen, wenn vor diesem Zeitpunkt nicht schon ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus der gesetzlichen Pensionsversicherung – ausgenommen Pensionen aus dem Versicherungsfall des Todes – besteht oder bestand. Für je zwölf Monate der späteren Inanspruchnahme der Alterspension gebührt frühestens ab dem Zeitpunkt der Erfüllung der Wartezeit (§ 120) eine Erhöhung um 5,1% der nach § 139 errechneten Leistung. Bleibt ein Rest von weniger als zwölf Monaten, so beträgt das Ausmaß der Erhöhung für jeden Restmonat ein Zwölftel von 5,1%. Die so erhöhte Leistung, mit Ausnahme eines besonderen Steigerungsbetrages, darf höchstens 94,28% der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 122 Abs. 1, 123 Abs. 1, 126) betragen.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 145/2003)
 
 ## § 144
@@ -5468,8 +5476,23 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 ## § 408
 <!-- {"label":"§ 408","id":"NOR40259149","since":"2024-01-01","amended_by":"BGBl. I Nr. 189/2023"} -->
 
+**Schlussbestimmungen zu Art. 5 des Bundesgesetzes BGBl. I Nr. 69/2023**
+§ 408. (1) § 380 Abs. 1 in der Fassung der Z 2 des Bundesgesetzes BGBl. I Nr. 69/2023 tritt rückwirkend mit 5. Mai 2023 in Kraft und mit Ablauf des 30. Juni 2023 außer Kraft.
+(2) § 380 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2023 tritt mit 1. Juli 2023 in Kraft und mit Ablauf des 31. März 2024 außer Kraft.
+(2a) § 380c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2023 tritt mit 1. Juli 2023 in Kraft und mit Ablauf des 31. Jänner 2024 außer Kraft.
+(3) § 384 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2023 tritt mit 1. Juli 2023 in Kraft und mit Ablauf des 31. März 2024 außer Kraft.
+(4) § 380a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 238/2021, § 393a samt Überschriften und § 378 Abs. 1 bis 5 treten mit Ablauf des 30. Juni 2023 außer Kraft.
+(5) Die für die Abrechnung des Kostenersatzes durch den Bund aus dem COVID-19-Krisenbewältigungsfonds nach den §§ 378, 380, 380a, 380b, 380c und 384 erforderlichen Unterlagen und Nachweise sind von der Sozialversicherungsanstalt dem/der Bundesminister/in für Soziales, Gesundheit, Pflege und Konsumentenschutz für die gesetzmäßigen Aufwendungen
+- – aus den Jahren 2020 bis 2022 bis längstens 31. Dezember 2023,
+- – aus dem Jahr 2023 bis längstens 31. Dezember 2024,
+- – aus dem Jahr 2024 bis längstens 31. März 2025
+bei sonstigem Anspruchsverlust vorzulegen. In begründeten Fällen, insbesondere wenn die erforderlichen Unterlagen und Nachweise aus sachlichen Gründen nicht rechtzeitig beigebracht werden können, kann diese Frist auf Antrag durch den/die Bundesminister/in für Soziales, Gesundheit, Pflege und Konsumentenschutz unter Angabe einer neuen Frist verlängert werden.
+
+## § 408a
+<!-- {"label":"§ 408a","id":"NOR40259148","since":"2024-01-01","amended_by":"BGBl. I Nr. 189/2023"} -->
+
 **Energiekostenzuschuss**
-§ 408. (1) Personen, die im Zeitraum 1. Februar 2022 bis 31. Dezember 2022 durchgehend nach den §§ 2 Abs. 1 Z 4 oder 3 Abs. 1 Z 2 in der Krankenversicherung pflichtversichert waren, haben Anspruch auf einen Energiekostenzuschuss, sofern die endgültige oder vorläufige monatliche Beitragsgrundlage für den Monat Dezember 2022 die Höchstbeitragsgrundlage nicht erreicht. Maßgeblich ist die ohne Anwendung des § 35b ermittelte Beitragsgrundlage.
+§ 408a. (1) Personen, die im Zeitraum 1. Februar 2022 bis 31. Dezember 2022 durchgehend nach den §§ 2 Abs. 1 Z 4 oder 3 Abs. 1 Z 2 in der Krankenversicherung pflichtversichert waren, haben Anspruch auf einen Energiekostenzuschuss, sofern die endgültige oder vorläufige monatliche Beitragsgrundlage für den Monat Dezember 2022 die Höchstbeitragsgrundlage nicht erreicht. Maßgeblich ist die ohne Anwendung des § 35b ermittelte Beitragsgrundlage.
 (2) Der Energiekostenzuschuss gebührt als Beitragsgutschrift in Höhe von 410 €.
 (3) Die Prüfung des Vorliegens der Voraussetzungen nach Abs. 1 erfolgt zum 1. September 2023. Nachträgliche Sachverhaltsänderungen haben keinen Einfluss auf den Anspruch.
 (4) Die Gutschrift nach Abs. 2 ist im Rahmen der Beitragsvorschreibung für das vierte Quartal 2023 auf dem Beitragskonto der versicherten Person flüssig zu machen.
@@ -5496,6 +5519,15 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 
 **Schlussbestimmung zu Art. 29 des Bundesgesetzes BGBl. I Nr. 152/2023**
 § 410. § 91 Abs. 1 Z 2 und § 92 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2023 treten mit 1. Jänner 2024 in Kraft.
+
+## § 411
+<!-- {"label":"§ 411","id":"NOR40259151","since":"2024-01-01","amended_by":"BGBl. I Nr. 189/2023"} -->
+
+**Schlussbestimmungen zu Art. 2 des Bundesgesetzes BGBl. I Nr. 189/2023**
+§ 411. (1) Die §§ 27g und 143a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2023 treten mit 1. Jänner 2024 in Kraft.
+(2) Die Verrechnung der Beitragsübernahme nach § 27g in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2023 erfolgt rückwirkend nach Vorliegen der erforderlichen technischen Anpassungen in allen betroffenen Systemen.
+(3) § 27g in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2023 tritt mit Ablauf des 31. Dezember 2025 außer Kraft. Die Verrechnung der Beitragsübernahme nach § 27g in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2023 in Fällen, in denen die Pflichtversicherung oder die Beitragspflicht in der Pensionsversicherung nach diesem Bundesgesetz für die Jahre 2024 und 2025 erst nach dem 31. Dezember 2025 festgestellt wird, bleibt davon unberührt.
+(4) Der Dachverband hat bis zum 31. März 2025 eine Evaluierung der Beitragsübernahme durch den Bund (§ 27g) unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz im übertragenen Wirkungsbereich vorzunehmen. Der Evaluierungsbericht ist dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz vorzulegen und von diesem an den Nationalrat zu übermitteln.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161291","since":"1993-07-01","amended_by":"BGBl. Nr. 336/1993"} -->
