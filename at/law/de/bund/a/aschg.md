@@ -1640,8 +1640,18 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter von Österreichs Ener
 (3) Abs. 2 gilt für die Gleichstellung weiterer bundesgesetzlicher Bewilligungsverfahren mit den in § 94 Abs. 1 angeführten Verfahren sinngemäß mit der Maßgabe, daß eine Gleichstellung zu erfolgen hat, wenn im Hinblick auf den Verfahrensgegenstand Auswirkungen auf den Arbeitnehmerschutz zu erwarten sind und das Verfahren zur Berücksichtigung des Arbeitnehmerschutzes geeignet ist.
 (4) Sehen gesetzliche Bestimmungen vor, dass im Genehmigungsverfahren Gutachten oder öffentliche Urkunden beizugeben sind, kann der Bundesminister für Arbeit, Soziales und Konsumentenschutz durch Verordnung festlegen, in welcher Weise die Erfordernisse des Arbeitnehmerschutzes in den Gutachten oder öffentlichen Urkunden zu berücksichtigen sind und deren Einhaltung nachzuweisen ist. Darüber hinaus kann der Bundesminister für Arbeit, Soziales und Konsumentenschutz durch Verordnung auch festlegen, in welcher Weise die Erfordernisse des Arbeitnehmerschutzes in Verwaltungsverfahren zu berücksichtigen sind und deren Einhaltung nachzuweisen ist. § 12 des Arbeitsinspektionsgesetzes 1993 (ArbIG), BGBl. Nr. 27/1993, bleibt unberührt.
 
+## § 101a
+<!-- {"label":"§ 101a","id":"NOR40262246","since":"2024-01-01","amended_by":"BGBl. I Nr. 56/2024"} -->
+
+**9. Abschnitt**
+**Übergangsrecht und Aufhebung von Rechtsvorschriften**
+**Erleichterungen bei Betriebsübergaben**
+§ 101a. Im Fall einer Betriebsübergabe gilt für die Dauer von zwei Jahren ab Übergabe:
+- 1. Werden Sicherheitsvertrauenspersonen bestellt, so darf die Mitteilung an das Arbeitsinspektorat nach § 10 Abs. 8 innerhalb dieses zweijährigen Zeitraums erfolgen.
+- 2. Der Arbeitsschutzausschuss ist abweichend von § 88 Abs. 5 erster Satz nur mindestens einmal innerhalb der zwei Jahre einzuberufen. Vorsitz, Einladung und Protokoll sind in diesem Zeitraum an keine Formerfordernisse gebunden, § 88 Abs. 4, Abs. 5 letzter Satz und Z 1 bis 3 sowie Abs. 7 und 8 kommen nicht zur Anwendung.
+
 ## § 102
-<!-- {"label":"§ 102","id":"NOR12113640","since":"1997-01-01","amended_by":"BGBl. I Nr. 9/1997"} -->
+<!-- {"label":"§ 102","id":"NOR40262255","since":"2024-01-01","amended_by":"BGBl. I Nr. 9/1997"} -->
 
 **9. Abschnitt**
 **Übergangsrecht und Aufhebung von Rechtsvorschriften**
