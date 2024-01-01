@@ -81,11 +81,11 @@ Der Verbrauch dieses Zeitguthabens ist anläßlich der nächsten Dienstzeiteinte
 (2) Auf Arbeitnehmer im Sinne der §§ 1 und 2, die in der Pensionsversicherung nach dem ASVG versichert sind, ist Art. IX des Nachtschwerarbeitsgesetzes, BGBl. Nr. 354/1981 in der jeweils geltenden Fassung, anzuwenden.
 
 ## Art. 5 § 3a
-<!-- {"label":"Art. 5 § 3a","id":"NOR40249204","since":"2023-01-01","amended_by":"BGBl. I Nr. 214/2022"} -->
+<!-- {"label":"Art. 5 § 3a","id":"NOR40254218","since":"2024-01-01","amended_by":"BGBl. I Nr. 86/2023"} -->
 
 **Entlastungswoche als Schutzmaßnahme für das Pflegepersonal**
 § 3a. (1) Die Abs. 2 bis 4 gelten abweichend vom Geltungsbereich der §§ 1 und 2 für alle Arbeitnehmerinnen oder Arbeitnehmer, die in einem der in § 1 GuKG, BGBl. I Nr. 108/1997, in der Fassung BGBl. I Nr. 165/2022, angeführten Berufe beschäftigt werden.
-(2) Arbeitnehmerinnen oder Arbeitnehmern nach Abs. 1 ist ab dem Kalenderjahr, in dem sie das 43. Lebensjahr vollenden, eine Entlastungswoche im Ausmaß einer vereinbarten wöchentlichen Normalarbeitszeit, höchstens jedoch 40 Stunden, in jedem Kalenderjahr zu gewähren. Diese Entlastungswoche gebührt zusätzlich zu einem allfälligen Anspruch auf Zeitguthaben nach § 3.
+(2) Arbeitnehmerinnen oder Arbeitnehmern nach Abs. 1 ist ab dem Urlaubsjahr der Arbeitnehmerin bzw. des Arbeitnehmers, in dem sie das 43. Lebensjahr vollenden, eine Entlastungswoche im Ausmaß einer vereinbarten wöchentlichen Normalarbeitszeit, höchstens jedoch 40 Stunden, in jedem Urlaubsjahr der Arbeitnehmerin bzw. des Arbeitnehmers zu gewähren. Diese Entlastungswoche gebührt zusätzlich zu einem allfälligen Anspruch auf Zeitguthaben nach § 3.
 (3) Auf die Entlastungswoche gemäß Abs. 2 sind Ansprüche aus § 10a Urlaubsgesetz, BGBl. Nr. 390/1976, in geltender Fassung nicht anzurechnen. Auf Gesetzen, Verordnungen, Arbeits(Dienst)ordnungen oder sonstige Normen der kollektiven Rechtsgestaltung beruhende Urlaubsansprüche sind anzurechnen, soweit sie über den gesetzlichen Mindestanspruch von 30 Werktagen hinausgehen. Eine Anrechnung erfolgt jedoch nicht, sofern eine nach Inkrafttreten dieses Bundesgesetzes, BGBl. I Nr. 214/2022 beschlossene Norm der kollektiven Rechtsgestaltung diese Anrechnung, wenn auch nur teilweise, ausschließt.
 (4) Der Verbrauch dieser Entlastungswoche ist zwischen Arbeitnehmerinnen oder Arbeitnehmern und Arbeitgeberinnen oder Arbeitgebern zu vereinbaren und in den Arbeitszeitaufzeichnungen auszuweisen. Die Entlastungswoche darf nicht in Geld abgelöst werden.
 
