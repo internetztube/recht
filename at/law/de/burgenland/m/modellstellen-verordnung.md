@@ -631,6 +631,33 @@ Für die Festlegung der Modellstellen innerhalb der Modellfunktionen sind die im
 | Bezeichnung | Gehaltsband |
 | pKsb_1/1 | B1/9 |
 
+## § 34a
+<!-- {"label":"§ 34a","id":"LBG40026153","since":"2024-01-01","amended_by":"LGBl. Nr. 6/2024"} -->
+
+**§ 34a**
+**Emergency Communication Nurse**
+Die Modellfunktion „Emergency Communication Nurse“ besteht aus folgender Modellstelle, die folgendem Gehaltsband zugeordnet ist:
+| Bezeichnung | Gehaltsband |
+| Si_ECN1/1 | B1/9 |
+
+## § 34b
+<!-- {"label":"§ 34b","id":"LBG40026154","since":"2024-01-01","amended_by":"LGBl. Nr. 6/2024"} -->
+
+**§ 34b**
+**Disponentin bzw. Disponent**
+Die Modellfunktion „Disponentin bzw. Disponent“ besteht aus folgender Modellstelle, die folgendem Gehaltsband zugeordnet ist:
+| Bezeichnung | Gehaltsband |
+| Si_Dis1/1 | B1/9 |
+
+## § 34c
+<!-- {"label":"§ 34c","id":"LBG40026155","since":"2024-01-01","amended_by":"LGBl. Nr. 6/2024"} -->
+
+**§ 34c**
+**Calltaker**
+Die Modellfunktion „Calltaker“ besteht aus folgender Modellstelle, die folgendem Gehaltsband zugeordnet ist:
+| Bezeichnung | Gehaltsband |
+| Si_Cal1/1 | B1/6 |
+
 ## § 35
 <!-- {"label":"§ 35","id":"LBG40022117","since":"2020-01-01"} -->
 
@@ -927,8 +954,9 @@ Die Modellfunktion „Medizinisch-Technischer Fachdienst“ besteht aus folgende
 Soweit in dieser Verordnung auf das Gesundheits- und Krankenpflegegesetz verwiesen wird und nicht ausdrücklich anderes bestimmt ist, ist dieses in der nachstehend angeführten Fassung anzuwenden: Gesundheits- und Krankenpflegegesetz - GuKG, BGBl. I Nr. 108/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 105/2019.
 
 ## § 56
-<!-- {"label":"§ 56","id":"LBG40022138","since":"2020-01-01"} -->
+<!-- {"label":"§ 56","id":"LBG40026152","since":"2024-01-01","amended_by":"LGBl. Nr. 6/2024"} -->
 
 **§ 56**
 **Inkrafttreten**
-Diese Verordnung tritt mit 1. Jänner 2020 in Kraft.
+(1) Diese Verordnung tritt mit 1. Jänner 2020 in Kraft.
+(2) §§ 34a bis 34c in der Fassung der Verordnung LGBl. Nr. 6/2024 treten mit 1. Jänner 2024 in Kraft.
