@@ -20,30 +20,30 @@ language_status: "official"
 (2) Der Fonds besitzt eigene Rechtspersönlichkeit und dient ausschließlich gemeinnützigen Zwecken.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40123332","since":"2010-12-15"} -->
+<!-- {"label":"§ 2","id":"NOR40257246","since":"2024-01-01","amended_by":"BGBl. I Nr. 157/2023"} -->
 
 **Mittel des Fonds**
-§ 2. (1) Der Bund wendet dem Fonds zur Durchführung seiner Aufgaben in den nächsten 20 Jahren jährlich einen Betrag in Höhe von einer Million Euro zu. Diese Mittel sind, beginnend ab dem Jahr 2011, anteilsmäßig vom Bund jeweils zu Beginn eines Quartals an den Fonds zu überweisen, sofern dem Bund vom Fonds bis längstens ein Monat vor Quartalsbeginn ein unabweislicher Bedarf glaubhaft gemacht wird. Vom Bund mangels Glaubhaftmachung eines unabweislichen Bedarfes nicht überwiesene Mittel verfallen nicht, sondern können vom Fonds unter Glaubhaftmachung eines unabweislichen Bedarfes vom Bund zu einem der folgenden Quartale abgerufen werden. Am Jahresende beim Bund verbleibende Mittel können in den Folgejahren unter Glaubhaftmachung eines unabweislichen Bedarfes in Anspruch genommen werden. Unabhängig davon können vom Bund innerhalb der Grenze des ersten Satzes dieses Absatzes bei glaubhaft gemachtem höheren Bedarf in einem Quartal auch zusätzliche Mittel an den Fonds überwiesen werden. Es besteht keine Nachschusspflicht des Bundes.
+§ 2. (1) Der Bund wendet dem Fonds zur Durchführung seiner Aufgaben jährlich einen Betrag in Höhe von 1,2 Millionen Euro zu. Diese Mittel sind, beginnend ab dem Jahr 2011, anteilsmäßig vom Bund jeweils zu Beginn eines Quartals an den Fonds zu überweisen, sofern dem Bund vom Fonds bis längstens ein Monat vor Quartalsbeginn ein unabweislicher Bedarf glaubhaft gemacht wird. Vom Bund mangels Glaubhaftmachung eines unabweislichen Bedarfes nicht überwiesene Mittel verfallen nicht, sondern können vom Fonds unter Glaubhaftmachung eines unabweislichen Bedarfes vom Bund zu einem der folgenden Quartale abgerufen werden. Am Jahresende beim Bund verbleibende Mittel können in den Folgejahren unter Glaubhaftmachung eines unabweislichen Bedarfes in Anspruch genommen werden. Unabhängig davon können vom Bund innerhalb der Grenze des ersten Satzes dieses Absatzes bei glaubhaft gemachtem höheren Bedarf in einem Quartal auch zusätzliche Mittel an den Fonds überwiesen werden. Es besteht keine Nachschusspflicht des Bundes.
 (2) Der Betrag gemäß Absatz 1 ist wertgesichert auf der Grundlage des von der Statistik Austria monatlich verlautbarten Verbraucherpreisindex 2005 oder eines an seine Stelle tretenden Index. Ausgangsbasis für die Wertsicherung ist erstmalig die für den Monat Dezember 2010 verlautbarte endgültige Indexzahl. Die Berechnung der Wertsicherung der jährlichen Zuwendung erfolgt durch Vergleich des Indexstandes des zuletzt veröffentlichten Kalendermonates mit dem Indexstand des Basismonates. Die Erhöhung der jährlichen Zuwendung wird bei Erreichen der 3 % Schwelle wirksam. Schwankungen der Indexzahl nach oben oder unten bis einschließlich 3 % bleiben unberücksichtigt. Überschreitet die Schwankung 3 %, wird die gesamte Änderung berücksichtigt. Die neue Indexzahl ist jeweils Ausgangsbasis für die Errechnung der weiteren Änderungen.
 (3) Der Fonds ist offen für Drittmittel.
 (4) Zuwendungen an den Fonds können als Betriebsausgaben geltend gemacht werden.
 (5) Die zur Durchführung der Aufgaben des Fonds erforderlichen Rechtsgeschäfte sind von bundesgesetzlichen Rechtsgebühren befreit.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40123333","since":"2010-12-15"} -->
+<!-- {"label":"§ 3","id":"NOR40257247","since":"2024-01-01","amended_by":"BGBl. I Nr. 157/2023"} -->
 
 **Leistungen des Fonds**
 § 3. (1) Der Fonds erbringt nach Maßgabe der vorhandenen Mittel auf Antrag des Eigentümers oder der Eigentümerin des jeweils instandzusetzenden jüdischen Friedhofes Geldleistungen an den Eigentümer oder die Eigentümerin des jeweils instandzusetzenden jüdischen Friedhofes oder von den Eigentümern oder den Eigentümerinnen generell mit der Instandsetzung eines oder mehrerer jüdischer Friedhöfe oder sonstiger damit zusammenhängender Tätigkeiten beauftragte Dritte. Diese Geldleistungen dürfen nur Kosten für Instandsetzungsarbeiten und dafür erforderliche Planungs- und Ausführungsarbeiten, nicht jedoch damit einhergehende Kosten für Verwaltungstätigkeiten des Eigentümers oder der Eigentümerin des jüdischen Friedhofes abdecken.
-(2) Von Seiten der Eigentümer oder der Eigentümerinnen der jüdischen Friedhöfe und/oder von diesen nach § 3 Abs. 1 beauftragten Dritten wird zu Zwecken der Instandsetzung der jüdischen Friedhöfe ein dem Bund nachzuweisender Betrag in gleicher Höhe wie die Zuwendungen des Bundes an den Fonds gemäß § 2 Abs. 1 und 2 unter Einbeziehung von unentgeltlich erbrachten Leistungen aufgebracht. Anzurechnen sind hierfür alle seit dem 1. Jänner 2010 aufgebrachten Drittmittel. Falls über einen fünfjährigen Zeitraum nicht zumindest 75 vH dieser Drittmittel aufgebracht werden, reduzieren sich die künftigen Überweisungen des Bundes gemäß § 2 Abs. 1 und 2 solange bis der Anteil von 75 vH erreicht wird. Nicht überwiesene Mittel verfallen nicht, sondern können nach Maßgabe des vorangegangenen Satzes auch nachträglich überwiesen werden.
+(2) Von Seiten der Eigentümer oder der Eigentümerinnen der jüdischen Friedhöfe und/oder von diesen nach § 3 Abs. 1 beauftragten Dritten wird zu Zwecken der Instandsetzung der jüdischen Friedhöfe ein dem Bund nachzuweisender Betrag mindestens in Höhe eines Viertels der Zuwendungen des Bundes an den Fonds gemäß § 2 Abs. 1 und 2 unter Einbeziehung von unentgeltlich erbrachten Leistungen aufgebracht. Anzurechnen sind hierfür alle seit dem 1. Jänner 2010 aufgebrachten Drittmittel. Falls über einen fünfjährigen Zeitraum nicht zumindest 75 vH dieser Drittmittel aufgebracht werden, reduzieren sich die künftigen Überweisungen des Bundes gemäß § 2 Abs. 1 und 2 solange bis der Anteil von 75 vH erreicht wird. Nicht überwiesene Mittel verfallen nicht, sondern können nach Maßgabe des vorangegangenen Satzes auch nachträglich überwiesen werden.
 (3) Leistungen aus dem Fonds haben die schriftliche Zusage der jeweiligen Standortgemeinde zur Voraussetzung, auf mindestens 20 Jahre für die weitere Instandhaltung des betreffenden Friedhofes Sorge zu tragen.
 (4) Die Leistungen des Fonds erfolgen im Wege der Privatwirtschaftsverwaltung.
 (5) Nähere Vorschriften über Antragsvoraussetzungen, Mindeststandards und Rahmenbedingungen eines Antrages sowie hinsichtlich der Erbringung von Leistungen des Fonds sind in Richtlinien des Fonds zu erlassen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40123334","since":"2010-12-15"} -->
+<!-- {"label":"§ 4","id":"NOR40257248","since":"2024-01-01","amended_by":"BGBl. I Nr. 157/2023"} -->
 
 **Verwaltung und Organe des Fonds**
-§ 4. (1) Organe des Fonds sind die Organe des Nationalfonds, und zwar das Kuratorium und der Generalsekretär oder die Generalsekretärin. An die Stelle des Komitees tritt der Beirat gemäß § 5.
+§ 4. (1) Organe des Fonds sind das Kuratorium und der Vorstand des Nationalfonds sowie der Beirat gemäß § 5.
 (2) Die Besorgung der administrativen Aufgaben des Fonds und die Vertretung des Fonds nach außen erfolgen gemäß den Grundsätzen des Bundesgesetzes über den Nationalfonds der Republik Österreich für Opfer des Nationalsozialismus, BGBl. Nr. 432/1995 in der jeweils geltenden Fassung.
 (3) Die Mittel des Fonds sind vom Nationalfonds im Rahmen eines eigenen Verrechnungskreises zu verwalten.
 
@@ -63,10 +63,10 @@ language_status: "official"
 (6) Nähere Regelungen betreffend die Führung der Geschäfte trifft der Beirat in einer Geschäftsordnung.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40123336","since":"2010-12-15"} -->
+<!-- {"label":"§ 6","id":"NOR40257249","since":"2024-01-01","amended_by":"BGBl. I Nr. 157/2023"} -->
 
 **Schlussbestimmungen**
-§ 6. (1) Der Fonds wird mit Ende jenes Kalenderjahres, das auf seine 20. Dotierung folgt, abgewickelt.
+§ 6. (1) Der Fonds wird mit Ende jenes Kalenderjahres, das auf seine 40. Dotierung folgt, abgewickelt.
 (2) Die zu diesem Zeitpunkt allenfalls verbleibenden Finanzmittel werden dem Nationalfonds für Projekte, die der wissenschaftlichen Erforschung des Nationalsozialismus und des Schicksales seiner Opfer dienen, an das nationalsozialistische Unrecht erinnern oder das Andenken der Opfer wahren, zugeleitet.
 
 ## § 7
