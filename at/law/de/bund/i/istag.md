@@ -170,13 +170,13 @@ je eine Person zu nominieren, wobei das Los über den Vorsitz entscheidet;
 (5) Die Präsidentin oder der Präsident hat den Absolventinnen und Absolventen nach positiver Durchführung eines PhD-Programms den akademischen Grad „Doctor of Philosophy“, abgekürzt „PhD“, nach positiver Durchführung des dafür vorgesehenen Teils eines kombinierten Master-PhD-Programms den akademischen Grad „Master of Science“, abgekürzt „MS“ zu verleihen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40077638","since":"2006-05-20"} -->
+<!-- {"label":"§ 12","id":"NOR40258243","since":"2024-01-01","amended_by":"BGBl. I Nr. 188/2023"} -->
 
 **Wirkung der Rechtsstellung**
 § 12. (1) Das Institute of Science and Technology Austria und die dort tätigen Personen sind berechtigt, Bezeichnungen und Titel des Hochschulwesens zu verwenden, und zwar jeweils mit dem Zusatz „des Institute of Science and Technology – Austria“.
 (2) Die am Institute of Science and Technology Austria tätigen Personen sind hinsichtlich der Bestimmungen des Bundesgesetzes über die Ausübung der Fremdenpolizei, die Ausstellung von Dokumenten für Fremde und die Erteilung von Einreisetiteln (Fremdenpolizeigesetz 2005 FPG), BGBl. I Nr. 100/2005, des Bundesgesetzes über die Niederlassung und den Aufenthalt in Österreich (Niederlassungs- und Aufenthaltsgesetz NAG), BGBl. I Nr. 100/2005, des Ausländerbeschäftigungsgesetzes, BGBl. Nr. 218/1975, sowie der auf der Grundlage dieser Bundesgesetze erlassenen Verordnungen den Lehrenden und Studierenden an Universitäten nach dem Universitätsgesetz 2002 gleichgestellt.
 (3) Das Studienförderungsgesetz 1992, BGBl. Nr. 305/1992, und die auf seiner Grundlage erlassenen Verordnungen, das Studentenheimgesetz, BGBl. Nr. 291/1986, das Familienlastenausgleichsgesetz, BGBl. Nr. 376/1967, hinsichtlich des Anspruches auf Familienbeihilfe, die sozialversicherungsrechtlichen Bestimmungen hinsichtlich der Mitversicherung von Kindern sowie die steuerrechtlichen Bestimmungen sind auf die Teilnehmerinnen und Teilnehmer an den Programmen des Institute of Science and Technology Austria anzuwenden.
-(4) Das Institute of Science and Technology Austria gilt hinsichtlich der steuerlichen Behandlung von Zuwendungen als Universität im Sinne des § 4 Abs. 4 Z 5 lit. a des Einkommensteuergesetzes 1988, BGBl. Nr. 400/1988.
+(Anm.: Abs. 4 mit Ablauf des 31.12.2023 außer Kraft getreten)
 (5) Alle dem Bund auf Grund bundesgesetzlicher Bestimmungen eingeräumten abgaben- und gebührenrechtlichen Begünstigungen finden auch auf das Institute of Science and Technology Austria Anwendung, soweit dieses in Erfüllung seiner gesetzlichen Ziele und Grundsätze tätig wird.
 (6) Bei der Erfüllung seiner Ziele und Grundsätze unterliegt das Institute of Science and Technology Austria nicht den Bestimmungen der Gewerbeordnung 1994 (GewO 1994), BGBl. Nr. 194/1994. Ferner sind die Organe des Institute of Science and Technology Austria vom Geltungsbereich des Bundeshaushaltsgesetzes, BGBl. Nr. 213/1996, ausgenommen.
 
@@ -187,11 +187,12 @@ je eine Person zu nominieren, wobei das Los über den Vorsitz entscheidet;
 § 13. Das Institute of Science and Technology Austria unterliegt der Aufsicht des Bundes. Diese umfasst die Einhaltung der Gesetze und Verordnungen (Rechtsaufsicht).
 
 ## § 13a
-<!-- {"label":"§ 13a","id":"NOR40225129","since":"2020-07-25","amended_by":"BGBl. I Nr. 75/2020"} -->
+<!-- {"label":"§ 13a","id":"NOR40258244","since":"2024-01-01","amended_by":"BGBl. I Nr. 188/2023"} -->
 
 **Inkraft- und Außerkrafttreten**
 § 13a. (1) § 1 Abs. 3 und § 10 Abs. 3 in der Fassung des Datenschutz-Anpassungsgesetzes 2018 – Wissenschaft und Forschung, BGBl. I Nr. 31/2018, treten mit 25. Mai 2018 in Kraft.
 (2) Das Inhaltsverzeichnis, § 3 Abs. 2 Z 1 und Abs. 2a, § 3a samt Überschrift, § 5 Abs. 2, § 6 Abs. 1 Z 8, § 9 Abs. 2, sowie § 11 in der Fassung der Forschungsfinanzierungsnovelle 2020, BGBl. I Nr. 75/2020, treten mit 1. Jänner 2021 in Kraft.
+(3) § 12 Abs. 4 tritt mit Ablauf des 31. Dezember 2023 außer Kraft.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40201610","since":"2018-05-17","amended_by":"BGBl. I Nr. 31/2018"} -->
