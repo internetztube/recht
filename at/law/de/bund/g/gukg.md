@@ -597,7 +597,7 @@ umfaßt die Verantwortung für die Qualität der Pflege und für die Organisatio
 (2) Nicht vertrauenswürdig ist jedenfalls,
 - 1. wer wegen einer oder mehrerer mit Vorsatz begangener strafbarer Handlungen zu einer mehr als einjährigen Freiheitsstrafe verurteilt wurde, solange die Verurteilung nicht getilgt ist und
 - 2. wenn nach der Eigenart der strafbaren Handlung und nach der Persönlichkeit des Verurteilten die Begehung der gleichen oder einer ähnlichen strafbaren Handlung bei Ausübung des gehobenen Dienstes für Gesundheits- und Krankenpflege zu befürchten ist.
-(3) Für die Dauer der COVID-19-Pandemie dürfen für Tätigkeiten des gehobenen Dienstes für Gesundheits- und Krankenpflege auch Personen, die nicht in das Gesundheitsberuferegister eingetragen sind, herangezogen werden, wenn diesen ihr im Ausland erworbener Qualifikationsnachweis gemäß §§ 28a ff anerkannt bzw. nostrifiziert wurde, auch wenn allfällig vorgeschriebene Ausgleichsmaßnahmen oder Ergänzungsausbildungen noch nicht absolviert worden sind.
+(Anm.: Abs. 3 mit Ablauf des 31.12.2023 außer Kraft getreten)
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40254187","since":"2023-07-22","amended_by":"BGBl. I Nr. 108/2023"} -->
@@ -1142,7 +1142,7 @@ ist verboten.
 - 3. über die für die Berufsausübung notwendigen Kenntnisse der deutschen Sprache verfügen,
 - 4. einen Qualifikationsnachweis in dem entsprechenden Pflegeassistenzberuf (§§ 86 bis 88) erbringen und
 - 5. in das Gesundheitsberuferegister gemäß Gesundheitsberuferegister-Gesetz eingetragen sind.
-(2) Für die Dauer einer COVID-19-Pandemie dürfen für Tätigkeiten der Pflegeassistenzberufe auch Personen, die nicht in das Gesundheitsberuferegister eingetragen sind, herangezogen werden, wenn diesen ihr im Ausland erworbener Qualifikationsnachweis gemäß §§ 87 ff anerkannt bzw. nostrifiziert wurde, auch wenn allfällig vorgeschriebene Ausgleichsmaßnahmen oder Ergänzungsausbildungen noch nicht absolviert worden sind.
+(Anm.: Abs. 2 mit Ablauf des 31.12.2023 außer Kraft getreten)
 
 ## § 86
 <!-- {"label":"§ 86","id":"NOR40253105","since":"2023-06-22","amended_by":"BGBl. I Nr. 62/2023"} -->
