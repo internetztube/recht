@@ -29,7 +29,7 @@ Die Höhe der Landesumlage wird für die Jahre 2024 bis 2028 mit jeweils 7,6 % d
 
 **§ 3**
 (1) Die Landesumlage wird auf die Gemeinden im Verhältnis ihrer Finanzkraft aufgeteilt.
-(2) Die Finanzkraft wird nach § 25 Abs. 2 Z 2 des Finanzausgleichsgesetzes 2017, BGBl. I Nr. 116/2016 ermittelt.
+(2) Die Finanzkraft wird nach § 27 Abs. 2 Z 2 des Finanzausgleichsgesetzes 2024 - FAG 2024, BGBl. I Nr. 168/2023, in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2024, ermittelt.
 (3) Eine rechnungsmäßig unter Null sinkende Finanzkraft ist gleich Null zu setzen.
 
 ## § 4
@@ -57,3 +57,5 @@ Die Höhe der Landesumlage wird für die Jahre 2024 bis 2028 mit jeweils 7,6 % d
 (12) § 2 in der Fassung der Novelle LGBl. Nr. 4/2018 tritt mit 1. Jänner 2018 in Kraft.
 (13) § 2 in der Fassung der Novelle LGBl. Nr. 86/2020 tritt mit 1. Jänner 2021 in Kraft.
 (14) § 2 in der Fassung der Novelle LGBl. Nr. 24/2022 tritt mit 1. Jänner 2022 in Kraft.
+(15) § 2 in der Fassung der Novelle LGBl. Nr. 15/2024 tritt mit 1. Jänner 2024 in Kraft.
+(16) § 3 Abs. 2 in der Fassung der Novelle LGBl. Nr. 103/2024 tritt mit 1. Jänner 2024 in Kraft.

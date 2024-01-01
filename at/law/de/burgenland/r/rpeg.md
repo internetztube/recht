@@ -122,7 +122,7 @@ language_status: "official"
 (5) Für die Änderung und Aufhebung von Bebauungsrichtlinien ist § 49 des Bgld. RPG 2019 anzuwenden. Bei der Erstellung, Änderung und Aufhebung der Bebauungsrichtlinien ist eine öffentliche Auflage nicht erforderlich.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40021177","since":"2019-08-01"} -->
+<!-- {"label":"§ 8","id":"LBG40027458","since":"2024-01-01","amended_by":"LGBl. Nr. 103/2024"} -->
 
 **§ 8**
 **Einkaufszentren**
@@ -132,7 +132,7 @@ language_status: "official"
 angeboten werden. Zur Verkaufsfläche gehören die Flächen aller Räume, die für die Kundinnen und Kunden bestimmt und zugänglich sind, ausgenommen Stiegenhäuser, Gänge, Hausflure, Sanitär-, Sozial- und Lagerräume.
 (2) Die Errichtung von Einkaufszentren ist nach Maßgabe der folgenden Absätze nur zulässig
 - 1. in der Landeshauptstadt und in den Bezirkshauptorten,
-- 2. in Orten mit mehr als 2 000 Einwohnerinnen und Einwohnern (Der Einwohnerstand bestimmt sich nach dem von der Bundesanstalt Statistik Austria gemäß § 10 Abs. 7 Finanzausgleichsgesetz 2017 - FAG 2017, BGBl. I Nr. 116/2016, in der Fassung des Bundesgesetzes BGBl. I Nr. 85/2018, ermittelten Bevölkerungsstand.),
+- 2. in Orten mit mehr als 2 000 Einwohnerinnen und Einwohnern (Der Einwohnerstand bestimmt sich nach dem von der Bundesanstalt Statistik Austria gemäß § 11 Abs. 8 des Finanzausgleichsgesetzes 2024 - FAG 2024, BGBl. I Nr. 168/2023, in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2024, ermittelten Bevölkerungsstand.),
 - 3. in Orten, die insbesondere unter Berücksichtigung der besonderen Wirtschafts-, Versorgungs- und Tourismusfunktion durch Verordnung der Landesregierung als Einkaufsorte festgelegt werden.
 (3) Die Errichtung oder wesentliche Erweiterung von Einkaufszentren sowie die Verwendung eines bestehenden Gebäudes als Einkaufszentrum im Sinne des Abs. 1 bedarf - unbeschadet der nach anderen gesetzlichen Vorschriften erforderlichen Bewilligungen - einer Bewilligung der Landesregierung. Dem Ansuchen sind Einreichpläne (Lageplan mit Parkplatzgestaltung, Grundriss, Ansichten) und Projektbeschreibung samt Branchenmix in dreifacher Ausfertigung anzuschließen. Bei Einkaufszentren über 4 000 m² Verkaufsfläche ist überdies eine Untersuchung auf fachlicher Grundlage über die abschätzbaren Auswirkungen auf die Raumstruktur vorzulegen (Raumverträglichkeitsprüfung).
 (4) Die Bewilligung ist - erforderlichenfalls unter Vorschreibung von Auflagen - mit Bescheid zu erteilen, wenn
@@ -173,9 +173,10 @@ Durch dieses Gesetz wird die Richtlinie 2001/42/EG des europäischen Parlaments 
 Dieses Gesetz wurde unter Einhaltung der Bestimmungen der Richtlinie 2015/1535/EU über ein Informationsverfahren auf dem Gebiet der technischen Vorschriften und der Vorschriften für die Dienste der Informationsgesellschaft, ABl. Nr. L 241 vom 17.09.2015 S. 1, der Kommission und der Bestimmungen der Richtlinie 2006/123/EG über Dienstleistungen im Binnenmarkt, ABl. Nr. L 376 vom 27.12.2006 S. 36 des Europäischen Parlaments und des Rates notifiziert (Notifikationsnummer 2019/117/A).
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40021181","since":"2019-08-01"} -->
+<!-- {"label":"§ 12","id":"LBG40027459","since":"2024-01-01","amended_by":"LGBl. Nr. 103/2024"} -->
 
 **§ 12**
 **Inkrafttreten, Außerkrafttreten**
 (1) Dieses Gesetz tritt mit 1. August 2019 in Kraft.
 (2) Dieses Gesetz tritt mit Ablauf des 31. Dezember 2026 außer Kraft.
+(3) § 8 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 103/2024 tritt mit 1. Jänner 2024 in Kraft.

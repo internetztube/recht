@@ -55,7 +55,7 @@ Das Land stellt folgende Sachleistungen den burgenländischen Gemeinden zur Verf
 
 **§ 5**
 **Finanzierung**
-Die Sachleistungen gemäß § 3 werden im Wege des Vorwegabzuges der auf Basis der in § 12 Abs. 1 des Finanzausgleichsgesetzes 2017 - FAG 2017, BGBl. I Nr. 116/2016, in der Fassung des Bundesgesetzes BGBl. I Nr. 133/2022, errechneten Gemeinde-Bedarfszuweisungsmittel finanziert.
+Die Sachleistungen gemäß § 3 werden im Wege des Vorwegabzuges der auf Basis der in § 13 Abs. 1 des Finanzausgleichsgesetzes 2024 - FAG 2024, BGBl. I Nr. 168/2023, in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2024, errechneten Gemeinde-Bedarfszuweisungsmittel finanziert.
 
 ## § 6
 <!-- {"label":"§ 6","id":"LBG40027464","since":"2024-01-01"} -->
