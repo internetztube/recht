@@ -13,20 +13,22 @@ language_status: "official"
 # Unternehmerprüfungsordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR12081233","since":"1993-07-10"} -->
+<!-- {"label":"§ 1","id":"NOR40258514","since":"2024-01-01","amended_by":"BGBl. II Nr. 418/2023"} -->
 
 **Anmeldung zur Unternehmerprüfung**
 § 1. Der Anmeldung zur Unternehmerprüfung sind anzuschließen
 - a) Urkunden zum Nachweis des Vor- und Familiennamens,
-- b) der Nachweis über die Entrichtung der Prüfungsgebühr.
+- b) der Nachweis über die Entrichtung der Prüfungsgebühr, sofern die Person gemäß § 4 Abs. 2 zur Entrichtung verpflichtet ist.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12081234","since":"1993-07-10"} -->
+<!-- {"label":"§ 2","id":"NOR40258515","since":"2024-01-01","amended_by":"BGBl. II Nr. 418/2023"} -->
 
-**Einladung zur Unternehmerprüfung**
-§ 2. Der Prüfungswerber ist von der Prüfungsstelle zur Unternehmerprüfung rechtzeitig einzuladen. In der Einladung sind dem Prüfungswerber bekanntzugeben:
+**Einladung zur und Rücktritt von der Unternehmerprüfung**
+§ 2. (1) Die zur Prüfung angemeldete Person ist von der Prüfungsstelle zur Unternehmerprüfung rechtzeitig einzuladen; in der Einladung sind ihr bekanntzugeben:
 - 1. Zeit und Ort der Unternehmerprüfung (Zeit und Ort der schriftlichen und der mündlichen Prüfung) und
 - 2. die zur Unternehmerprüfung mitzubringenden Unterlagen und Hilfsmittel.
+(2) Die zur Prüfung angemeldete Person kann vor Prüfungsbeginn ihren Rücktritt ohne Angabe von Gründen schriftlich bekannt geben, wenn die Bekanntgabe des Rücktritts spätestens 14 Kalendertage vor Prüfungsbeginn zur Post gegeben wird oder nachweislich auf sonstige Weise bei der Meisterprüfungsstelle einlangt.
+(3) Die zur Prüfung angemeldete Person kann unbeschadet des Abs. 2 auch noch bis zum Prüfungsbeginn ihren Rücktritt bekannt geben, wenn die Person in der Bekanntgabe glaubhaft macht, dass sie aus nicht von ihr zu vertretenden Gründen der Prüfung fernbleibt.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR12081235","since":"1994-08-01"} -->
@@ -44,17 +46,21 @@ language_status: "official"
 (4) Der mündliche Teil umfaßt schwerpunktmäßig die im Abs. 1 Z 1, 4 und 6 genannten Themenbereiche. Dem Kandidaten sind Verständnisfragen zu stellen, wobei mindestens ein Fallbeispiel zu erörtern ist. Er darf außer in begründeten Ausnahmefällen nicht kürzer als 20 Minuten und nicht länger als 40 Minuten dauern.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40025193","since":"2002-01-01","amended_by":"BGBl. II Nr. 490/2001"} -->
+<!-- {"label":"§ 4","id":"NOR40258516","since":"2024-01-01","amended_by":"BGBl. II Nr. 418/2023"} -->
 
-**Prüfungsgebühr**
-§ 4. (1) Der Prüfungswerber hat als Kostenbeitrag zur Durchführung der Prüfung
-- 1. in vollem Umfang eine Prüfungsgebühr von 12 Prozent,
-- 2. im Fall einer auf einen Gegenstand eingeschränkten Wiederholungsprüfung eine Prüfungsgebühr von 8 Prozent des Gehaltes eines Bundesbeamten der Dienstklasse V, Gehaltsstufe 2 einschließlich einer allfälligen Teuerungszulage, aufgerundet auf einen vollen Eurobetrag, zu entrichten.
-(2) Wenn der Prüfungswerber die Prüfungsgebühr selbst zu tragen hat und nachweist, daß die Entrichtung der Prüfungsgebühr in der sich aus dem Abs. 1 ergebenden Höhe wegen seiner Einkommensverhältnisse oder Sorgepflichten eine erhebliche wirtschaftliche Härte darstellt, ist die Prüfungsgebühr entsprechend den Einkommensverhältnissen und Sorgepflichten des Prüfungswerbers bis auf zwei Fünftel der sich aus dem Abs. 1 ergebenden jeweiligen Prüfungsgebühr zu ermäßigen.
-(3) Den Mitgliedern der Prüfungskommissionen gebührt eine angemessene, ihrer Prüfungstätigkeit entsprechende Entschädigung, die die Prüfungsstelle aus neun Zehnteln der Einnahmen von Prüfungsgebühren zu bezahlen hat. Das verbleibende Zehntel ist zur Abdeckung des durch die Abhaltung der Prüfungen entstandenen sonstigen besonderen Verwaltungsaufwandes zu verwenden.
-(4) Die Prüfungsgebühr ist dem Prüfungswerber von der Prüfungsstelle zur Gänze zurückzuerstatten, wenn der Prüfungswerber
-- 1. spätestens zehn Tage vor dem Prüfungstermin die Bekanntgabe, vom Prüfungstermin zurückzutreten, eingeschrieben zur Post gibt oder
-- 2. nachweist, daß er an der termingemäßen Ablegung der Unternehmerprüfung ohne sein Verschulden verhindert war.
+**Prüfungsgebühr und Prüfungsentschädigung**
+§ 4. (1) Die Gebühr für die Durchführung der Prüfung beträgt
+- 1. bei Durchführung der Prüfung in vollem Umfang 14 Prozent,
+- 2. im Fall einer auf einen Gegenstand eingeschränkten Wiederholungsprüfung 10 Prozent
+des Gehaltes eines Bundesbeamten der Dienstklasse V, Gehaltsstufe 2 einschließlich einer allfälligen Teuerungszulage, aufgerundet auf einen vollen Eurobetrag.
+(2) Eine Person ist zur Entrichtung der Prüfungsgebühr verpflichtet, wenn die Person zu einer Prüfung gemäß Abs. 1 Z 1 oder 2 jeweils bereits zuvor zumindest zweimal angetreten ist, wobei ein Nichterscheinen zum Prüfungstermin ohne Rücktritt gemäß § 2 Abs. 2 oder 3 unter der Voraussetzung, dass auch kein Fernbleiben im Sinn des Abs. 5 Z 3 vorliegt, als Antritt gilt.
+(3) Wenn eine zur Entrichtung der Prüfungsgebühr verpflichtete Person nachweist, dass die Entrichtung der Prüfungsgebühr wegen ihrer Einkommensverhältnisse oder Sorgepflichten eine erhebliche wirtschaftliche Härte darstellt, ist die Prüfungsgebühr entsprechend den Einkommensverhältnissen und Sorgepflichten der Person bis auf zwei Fünftel zu ermäßigen.
+(4) Soweit eine Prüfungsgebühr gemäß Abs. 2 zu entrichten ist, wird diese mit der Anmeldung zur Prüfung fällig.
+(5) Die Prüfungsgebühr ist der zur Prüfung angemeldeten Person nicht in Rechnung zu stellen oder zurückzuzahlen, wenn sie
+- 1. zur Prüfung nicht zugelassen wird,
+- 2. spätestens 14 Tage vor Prüfungsbeginn die Bekanntgabe ihres Rücktritts zur Post gegeben hat oder
+- 3. aus nachweislich nicht von ihr zu vertretenden Gründen von der Prüfung gänzlich oder teilweise fernbleibt und dies der Meisterprüfungsstelle spätestens 14 Tage nach dem Ende der Prüfung nachweislich mitteilt.
+(6) Den Mitgliedern der Prüfungskommission gebührt eine angemessene, ihrer Prüfungstätigkeit entsprechende Entschädigung, die die Prüfungsstelle aus neun Zehntel der Einnahmen von Prüfungsgebühren zu bezahlen hat, mit der Maßgabe, dass diese Entschädigung auch dann gebührt, wenn keine Prüfungsgebühr fällig wird. Das verbleibende Zehntel ist zur Abdeckung des durch die Abhaltung der Prüfung entstandenen sonstigen besonderen Verwaltungsaufwandes zu verwenden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR12081237","since":"1993-07-10"} -->
