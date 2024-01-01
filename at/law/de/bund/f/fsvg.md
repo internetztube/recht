@@ -27,7 +27,7 @@ language_status: "official"
 § 1a. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese, wenn nicht ausdrücklich anderes bestimmt wird, in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40211909","since":"2019-03-19","amended_by":"BGBl. I Nr. 20/2019"} -->
+<!-- {"label":"§ 2","id":"NOR40254613","since":"2024-01-01","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 **Pflichtversicherung**
 § 2. (1) Auf Grund dieses Bundesgesetzes sind, soweit es sich um natürliche Personen handelt, in der Pensionsversicherung der in der gewerblichen Wirtschaft selbständig Erwerbstätigen pflichtversichert:
@@ -40,7 +40,8 @@ language_status: "official"
 (2a) Eine freiberufliche Tätigkeit nach Abs. 2 ist auch
 - 1. eine Tätigkeit im Rahmen einer Gruppenpraxis nach § 52a Abs. 1 Z 1 ÄrzteG 1998 bzw. nach § 26 Abs. 1 Z 1 ZÄG oder als (geschäftsführende/r) Gesellschafter/in einer Gruppenpraxis nach § 52a Abs. 1 Z 2 ÄrzteG 1998 bzw. nach § 26 Abs. 1 Z 2 ZÄG;
 - 2. die Behandlung von Pfleglingen der Sonderklasse im Sinne des § 49 Abs. 3 Z 26 ASVG sowie die Tätigkeit als Notarzt/Notärztin im Sinne des § 49 Abs. 3 Z 26a ASVG;
-- 3. eine Tätigkeit nach § 47a Abs. 4 und 5 ÄrzteG 1998.
+- 3. eine Tätigkeit nach § 47a Abs. 4 und 5 ÄrzteG 1998;
+- 4. die ärztliche Behandlung von Insassen und Insassinnen von Justizanstalten im Sinne des § 49 Abs. 3 Z 26b ASVG.
 (3) Die Pflichtversicherung in der Pensionsversicherung besteht nur, wenn sie das 15. Lebensjahr vollendet haben.
 
 ## § 3
