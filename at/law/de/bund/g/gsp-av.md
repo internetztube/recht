@@ -247,7 +247,7 @@ mit der Sorgfalt eines ordentlichen Unternehmers aufzubewahren, soweit nicht nac
 (3) Zur Erhaltung der Flächen in einem zufriedenstellenden agronomischen Zustand muss die Fläche über die Vegetationsperiode zumindest eine Begrünung aufweisen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40255951","since":"2023-09-29","amended_by":"BGBl. II Nr. 289/2023"} -->
+<!-- {"label":"§ 21","id":"NOR40255990","since":"2024-01-01","amended_by":"BGBl. II Nr. 289/2023"} -->
 
 **Sonstige Vorgaben**
 § 21. (1) Der Junglandwirt muss einen landwirtschaftlichen Betrieb im eigenen Namen und auf eigene Rechnung führen oder eine maßgebliche Einflussnahmemöglichkeit auf die Leitung des Betriebes haben; ferner muss der Junglandwirt spätestens zwei Jahre nach Aufnahme der landwirtschaftlichen Tätigkeit eine für die Bewirtschaftung des Betriebs geeignete Facharbeiterprüfung oder eine einschlägige höhere Ausbildung oder einen einschlägigen Hochschulabschluss nachweisen. Diese Frist kann in begründeten Ausnahmefällen auf Antrag des Junglandwirts, der vor Ablauf der zwei Jahre nach Aufnahme der landwirtschaftlichen Tätigkeit zu stellen ist, um ein Jahr verlängert werden. Der Antrag auf ergänzende Einkommensstützung für Junglandwirte ist spätestens für das der Aufnahme der landwirtschaftlichen Tätigkeit durch den Junglandwirt folgende Antragsjahr zu stellen. Erfolgte die Aufnahme der landwirtschaftlichen Tätigkeit durch den Junglandwirt vor dem Jahr 2022 aber frühestens im Jahr 2018, so ist der Antrag spätestens für das Antragsjahr 2023 zu stellen.
@@ -336,7 +336,7 @@ vorzunehmen.
 - 10. sonstige auszuweisende Nutzungsarten (NF).
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40247882","since":"2023-01-01"} -->
+<!-- {"label":"§ 25","id":"NOR40255953","since":"2024-01-01","amended_by":"BGBl. II Nr. 289/2023"} -->
 
 **Landwirtschaftliche Fläche**
 § 25. (1) Die landwirtschaftliche Fläche umfasst Ackerland (Nutzungsart A), Grünland (Nutzungsart G), Gemeinschaftsweide (Nutzungsart D), Dauer- und Spezialkulturen (Nutzungsarten S, WI und WT), Almen (Nutzungsart L) sowie die Landschaftselemente gemäß § 23 Abs. 4.
@@ -353,7 +353,7 @@ vorzunehmen.
 - 6. „Mähwiese/-weide mit drei und mehr Nutzungen“ sind Flächen, auf denen mindestens dreimal jährlich eine vollflächige Mahd sowie ein Verbringen des Mähgutes von der Fläche zu erfolgen hat oder auf denen mindestens zweimal jährlich eine vollflächige Mahd sowie ein Verbringen des Mähgutes von der Fläche und mindestens einmal jährlich eine vollflächige Beweidung zu erfolgen hat oder auf denen mindestens einmal jährlich eine vollflächige Mahd sowie ein Verbringen des Mähgutes von der Fläche und mindestens zweimal jährlich eine vollflächige Beweidung zu erfolgen hat;
 - 7. Als „Dauerweide“ werden Flächen bezeichnet, auf denen in der Vegetationsperiode vollflächige Beweidungen sowie eine Pflege der Weidefläche durch Mahd oder Häckseln des nicht abgeweideten Bewuchses zu erfolgen hat. Ein Verbringen des Mähgutes von der Fläche ist nicht erforderlich;
 - 8. Bei „Streuwiesen“ handelt es sich um extensives, minderertragsfähiges Grünland einschließlich Paludikulturen, dessen Aufwuchs in der Regel nur zur Einstreu genutzt werden kann. Auf diesen müssen mindestens einmal jährlich eine Mahd sowie ein Verbringen des Mähgutes von der Fläche erfolgen;
-- 9. Bei „Gemeinschaftsweiden“ handelt es sich um Grünlandflächen, die von Tieren mehrerer Betriebe bestoßen sind;
+- 9. „Gemeinschaftsweiden“ sind gemeinschaftlich genutzte Flächen außerhalb von Almen, wenn aufgrund entsprechender Regelungen (wie zB bei Weidegemeinschaften) mehr als ein Betrieb zur Nutzung berechtigt ist;
 - 10. Grünlandbrachen sind Grünlandflächen, die über die Vegetationsperiode mit Gras oder anderen Grünpflanzen bestanden sind und nicht aktiv für die landwirtschaftliche Produktion bewirtschaftet werden, sondern – zumindest jedes zweite Jahr – nur gehäckselt oder gepflegt werden und deren Aufwuchs nicht genutzt wird (keine Ernte, keine Weide).
 Weidenutzungen ab 15. September des Antragsjahres zählen nicht als Nutzung für die jährliche Nutzungszahl bei Mähweiden (gemähte und beweidete Grünlandflächen) gemäß den Z 4 bis 6 und 8.
 (4) Dauer- und Spezialkulturen sind nicht in die jährliche Fruchtfolge einbezogene Kulturen, die auf den Flächen verbleiben, mittels qualitativ hochwertigem Pflanzgut nach einem regelmäßigen System angelegt sind und so gepflegt werden, dass sie der Erzeugung von qualitativ hochwertigem Erntegut dienen und wiederkehrende Erträge liefern. Dazu zählen Obstflächen und Hopfen, einschließlich Reb- und Baumschulen, Weinflächen und Niederwald mit Kurzumtrieb (Energieholz) sowie Palmkätzchenproduktion, wobei Folgendes gilt:
@@ -473,7 +473,7 @@ angewendet wird.
   - e) die Korrektur der Durchschnittstierliste, sofern dafür geeignete Nachweise erbracht werden.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40247891","since":"2022-11-01"} -->
+<!-- {"label":"§ 34","id":"NOR40255956","since":"2024-01-01","amended_by":"BGBl. II Nr. 289/2023"} -->
 
 **Inhalt des Mehrfachantrags**
 § 34. (1) Der Antragsteller hat auf den im eAMA verfügbar gemachten Unterlagen
@@ -486,18 +486,19 @@ angewendet wird.
 - 2. Betriebsnummer; verfügt der Antragsteller über mehrere Betriebsnummern, so hat er die Hauptbetriebsnummer zu kennzeichnen,
 - 3. Sozialversicherungsnummer, Firmenbuchnummer oder Vereinsregisterzahl des Antragstellers,
 - 4. gegebenenfalls Steuernummer und Angaben über die Zugehörigkeit zu einer Gruppe gemäß Art. 2 Z 11 der Richtlinie 2013/34/EU über den Jahresabschluss, den konsolidierten Abschluss und damit verbundene Berichte von Unternehmen bestimmter Rechtsformen und zur Änderung der Richtlinie 2006/43/EG und zur Aufhebung der Richtlinien 78/660/EWG und 83/349/EWG, ABl. Nr. L 182 vom 29.6.2013 S. 19, einschließlich der Steuer- und Firmenbuchnummern der verbundenen Mutter- und Tochterunternehmen sowie des obersten Mutterunternehmens,
+- 4a. auf Verlangen der AMA die Kennziffer des Unternehmensregisters (KUR),
 - 5. Bankverbindung und Namenskonto bei einem Kreditinstitut,
 - 6. gegebenenfalls den Nachweis eines aktiven Landwirts,
 - 7. Einzelheiten zu den betreffenden Fördermaßnahmen,
 - 8. gegebenenfalls die für die Überprüfung der Förderfähigkeit im Rahmen der betreffenden Fördermaßnahmen erforderlichen Belege,
 - 9. im Fall der Haltung von landwirtschaftlichen Nutztieren außer Rindern die Tierliste zum Stichtag 1. April (Stichtagstierliste) des Antragsjahres, wobei bei im Jahresverlauf schwankenden Tierbeständen zusätzlich zur Stichtagstierliste eine Durchschnittstierliste über den durchschnittlichen Viehbestand des Antragsjahres abzugeben ist,
-- 10. im Falle der Teilnahme an der Fördermaßnahme 31-04 eine tierbezogene Beantragung mit ohrmarkenbezogenen Angaben zu Tierart, Geschlecht, Geburtsdatum für die geweideten Schafe und Ziegen mit Beantragungsstichtag 1. April des Antragsjahres (Weideliste Tierwohl-Weide Schafe und Ziegen). Tierzugänge sind binnen sieben Kalendertagen zu melden; wenn der angegebene Zugangstermin mehr als sieben Kalendertage vor der jeweiligen Meldung liegt, werden sieben Kalendertage vor Abgabe der tierbezogene Meldung anerkannt. Ein Abgang von beantragten Tieren ist zu melden,
+- 10. im Falle der Teilnahme an der Fördermaßnahme 31-04 eine tierbezogene Beantragung mit ohrmarkenbezogenen Angaben zu Tierart, Geschlecht, Geburtsdatum für die geweideten Schafe und Ziegen mit Beantragungsstichtag 1. April des Antragsjahres (Weideliste Tierwohl-Weide Schafe und Ziegen). Tierzugänge sind binnen sieben Kalendertagen zu melden; wenn der angegebene Zugangstermin mehr als sieben Kalendertage vor der jeweiligen Meldung liegt, werden sieben Kalendertage vor Abgabe der tierbezogene Meldung anerkannt. Ein Abgang oder die Verendung von beantragten Tieren ist zu melden,
 - 11. im Fall des Auftriebs von Tieren auf Almen und Gemeinschaftsweiden
   - a) die Alpung oder das Weiden von Rindern durch Heranziehung der Alm/Weidemeldung bei Rindern,
   - b) bei Schafen und Ziegen je Tierhalter die Almauftriebsliste mit ohrmarkenbezogenen Angaben zu Tierart, Geschlecht, Geburtsdatum, gegebenenfalls ob gemolken wird sowie Auftriebsdatum, voraussichtliches Abtriebsdatum und tatsächliches Abtriebsdatum,
   - c) bei sonstigen Tieren je Tierhalter die Almauftriebsliste mit Angaben zu Tierkategorie und Stückzahl sowie Auf-/Abtriebsdatum und
   - d) sonstige förderrelevante Angaben für die Fördermaßnahmen 70-12 und 70-13.
-Die in lit. b und c genannte Almauftriebsliste der Tierhalter kann durch den Almverantwortlichen eingereicht werden. Der Altersstichtag für die Angabe der Tierkategorien und für die Berechnung ist für alle Tierkategorien der 1. Juli des Antragsjahres. Tierzugänge bei Rindern sind binnen 14 Kalendertagen und bei Schafen und Ziegen binnen sieben Kalendertagen zu melden; wenn der angegebene Zugangstermin bei Rindern mehr als 14 Kalendertage bzw. bei Schafen und Ziegen mehr als sieben Kalendertage vor der jeweiligen Meldung liegt, werden 14 bzw. sieben Kalendertage vor Abgabe der tierbezogenen Meldung anerkannt. Der sich somit ergebende Tierzugangstag ist für die Ermittlung der Mindestalpungsdauer von 60 Kalendertagen heranzuziehen. Der Tag des Almabtriebes wird bei der Ermittlung der Alpungsdauer nicht berücksichtigt. Ein Abgang von beantragten Tieren ist zu melden,
+Die in lit. b und c genannte Almauftriebsliste der Tierhalter kann durch den Almverantwortlichen eingereicht werden. Der Altersstichtag für die Angabe der Tierkategorien und für die Berechnung ist für alle Tierkategorien der 1. Juli des Antragsjahres. Tierzugänge bei Rindern sind binnen 14 Kalendertagen und bei Schafen und Ziegen binnen sieben Kalendertagen zu melden; wenn der angegebene Zugangstermin bei Rindern mehr als 14 Kalendertage bzw. bei Schafen und Ziegen mehr als sieben Kalendertage vor der jeweiligen Meldung liegt, werden 14 bzw. sieben Kalendertage vor Abgabe der tierbezogenen Meldung anerkannt. Der sich somit ergebende Tierzugangstag ist für die Ermittlung der Mindestalpungsdauer von 60 Kalendertagen heranzuziehen. Der Tag des Almabtriebes wird bei der Ermittlung der Alpungsdauer nicht berücksichtigt. Ein Abgang oder die Verendung von beantragten Tieren ist zu melden,
 - 12. zweckdienliche Angabe zur eindeutigen Identifizierung aller landwirtschaftlichen und gegebenenfalls nicht-landwirtschaftlichen Flächen des Betriebs auf dem geografischen Beihilfeantragsformular in Bezug auf Lage und Ausmaß in ha mit vier Nachkommastellen abgeschnitten, und Schlagnutzung gemäß § 22 Z 2, wobei
   - a) bei Hanfflächen im Fall des Anbaus verschiedener Hanfsorten je Hanfsorte ein eigener Schlag zu bilden ist, einschließlich Sortenangabe und Angabe der Saatgutmenge pro ha,
   - b) bei seltenen landwirtschaftlichen Kulturpflanzen je Sorte ein eigener Schlag zu bilden ist, einschließlich Sortenangabe,
@@ -620,7 +621,7 @@ heranzuziehen ist.
 (3) Sofern erforderlich, kann alternativ eine Klärung durch die AMA mittels Besichtigung der betroffenen Fläche durchgeführt werden.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40247902","since":"2023-01-01"} -->
+<!-- {"label":"§ 45","id":"NOR40255960","since":"2024-01-01","amended_by":"BGBl. II Nr. 289/2023"} -->
 
 **Absehen von Verwaltungssanktionen**
 § 45. (1) Ein Nachweis für ein Absehen von Verwaltungssanktionen gemäß Art. 59 Abs. 5 lit. c der Verordnung (EU) 2021/2116 kann bei flächenbezogenen Abweichungen insbesondere erbracht werden durch konkrete Darlegung, dass und in welchem Ausmaß bei der Beantragung der Flächen
@@ -628,7 +629,10 @@ heranzuziehen ist.
 - 2. das Erkennen, dass die Referenzparzelle unrichtig war, nicht zumutbar war,
 - 3. die Abweichungen der Digitalisierung zum Ergebnis der Vor-Ort-Kontrolle, das mit neueren technischen Hilfsmitteln festgestellt wurde, nicht erkennbar waren oder
 - 4. dem auftreibenden Landwirt keine Umstände erkennbar waren, die ihn an der Zuverlässigkeit des Antragstellers der Alm- oder Gemeinschaftsweideflächen zweifeln lassen hätten können.
-(2) Für Abweichungen, die im Rahmen des Flächenmonitorings gemäß § 38 oder von Vorabprüfungen gemäß § 35 festgestellt wurden, wird – mit Ausnahme der in § 44 Abs. 3 geregelten Konstellation – keine Verwaltungssanktion verhängt.
+(2) Für Abweichungen, die im Rahmen
+- 1. des Flächenmonitorings gemäß § 38 – mit Ausnahme der in § 44 Abs. 3 geregelten Konstellation – oder
+- 2. von Vorabprüfungen gemäß § 35, sofern eine entsprechende Korrektur vorgenommen wurde,
+festgestellt wurden, wird keine Verwaltungssanktion verhängt.
 
 ## § 46
 <!-- {"label":"§ 46","id":"NOR40247903","since":"2023-01-01"} -->
@@ -2731,14 +2735,13 @@ in Kraft und ist auf Sachverhalte anzuwenden, die sich auf die Antragsjahre begi
 (3) Die §§ 24 bis 27 der Horizontalen GAP-Verordnung sind weiterhin auf die von Art 104 Abs. 1 lit a iii) und iv) der Verordnung (EU) 2021/2116 erfassten Sachverhalte anzuwenden.
 
 ## § 244
-<!-- {"label":"§ 244","id":"NOR40248101","since":"2023-01-01"} -->
+<!-- {"label":"§ 244","id":"NOR40255987","since":"2024-01-01","amended_by":"BGBl. II Nr. 289/2023"} -->
 
 **Evaluierung für Änderung des GAP-Strategieplans**
 § 244. Zur Vorbereitung einer allfälligen Änderung des GAP-Strategieplans, die nach 2023 wirksam wird, erfolgt durch das Bundesministerium für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft eine Evaluierung
 - 1. zu § 174 hinsichtlich der Ergänzung eines weiteren Fördergegenstands, der sich auf die Vermeidung von Lebensmittelabfällen bezieht,
-- 2. zu § 200 hinsichtlich der Ergänzung eines weiteren Fördergegenstands, der sich auf die Modernisierung von Unterkünften und Sozialräumen für Arbeitnehmer bezieht,
-- 3. zu GLÖZ 2 hinsichtlich der Erweiterung der Gebietskulisse um feuchte Auenböden einschließlich der Erstellung eines entsprechenden Layers gemäß § 23 Abs. 2 Z 2 lit. c und
-- 4. zu GLÖZ 5 hinsichtlich der Verbesserung der Wirksamkeit und Weiterentwicklung der in Z 2 dieses Standards aufgezählten Maßnahme.
+- 2. zur Anrechenbarkeit von Vorleistungen und bisher nicht berücksichtigten Flächen mit hoher Biodiversität im Rahmen von Fördermaßnahmen gemäß § 6c Abs. 4 Z 1 MOG 2021 und
+- 3. zur praxisfreundlicheren Gestaltung der Auflage „Anbaudiversifizierung auf Ackerflächen“ im Rahmen der Fördermaßnahmen 70-01 und 70-02.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40255988","since":"2023-09-29","amended_by":"BGBl. II Nr. 289/2023"} -->
@@ -2845,7 +2848,7 @@ Im GAP-Strategieplan sind folgende Fördermaßnahmen mit dem Interventionscode u
 78-03 – Wissenstransfer (Bewusstseins-, Weiterbildung, Beratung sowie Pläne und Studien) für außerland- und forstwirtschaftliche Themenfelder
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40255989","since":"2023-09-29","amended_by":"BGBl. II Nr. 289/2023"} -->
+<!-- {"label":"Anl. 2","id":"NOR40255992","since":"2024-01-01","amended_by":"BGBl. II Nr. 289/2023"} -->
 
 **Anlage 2**
 Für die in Anhang III der Verordnung (EU) 2021/2115 genannten GLÖZ-Standards gelten folgende Mindeststandards:
