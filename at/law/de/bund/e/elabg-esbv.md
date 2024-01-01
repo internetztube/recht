@@ -29,7 +29,7 @@ language_status: "official"
 (2) Einzelelektrizitätserzeuger im Sinne dieser Verordnung sind juristische oder natürliche Personen oder eingetragene Personengesellschaften, die Elektrizität mittels einer begünstigten Erzeugungsanlage selbst erzeugen.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40270095","since":"2022-07-01","amended_by":"BGBl. II Nr. 121/2025"} -->
+<!-- {"label":"§ 3","id":"NOR40270100","since":"2024-01-01","amended_by":"BGBl. II Nr. 121/2025"} -->
 
 **Weitere Befreiungsvoraussetzungen**
 § 3. (1) Soll die mittels einer begünstigten Erzeugungsanlage erzeugte elektrische Energie nicht nur gänzlich durch einen Einzelelektrizitätserzeuger selbst verbraucht werden, ist unbeschadet von Messeinrichtungen nach § 7 Abs. 1 Z 31 des Elektrizitätswirtschafts- und -organisationsgesetzes 2010, BGBl. I Nr. 110 (ElWOG 2010) sicherzustellen, dass von der Befreiung nur die einem Mitglied einer Erzeugergemeinschaft jährlich bilanziell zuzuordnende Menge erfasst wird.
@@ -47,7 +47,7 @@ Erzeugergemeinschaften ohne eigene Rechtspersönlichkeit haben einen gemeinsamen
 (5) Die Befreiung gilt nicht für Mengen an elektrischer Energie, die von begünstigten Elektrizitätserzeugern an einem anderen Ort verbraucht werden oder nicht einem Mitglied einer Erzeugergemeinschaft zugeordnet werden können.
 (6) Unternehmen, die einer Rückforderungsanordnung aufgrund eines früheren förmlichen Beschlusses der Europäischen Kommission zur Feststellung der Unzulässigkeit einer Beihilfe und ihrer Unvereinbarkeit mit dem Binnenmarkt nicht nachgekommen sind, sowie Unternehmen in Schwierigkeiten nach Art. 2 Z 18 der Verordnung (EU) Nr. 651/2014 zur Feststellung der Vereinbarkeit bestimmter Gruppen von Beihilfen mit dem Binnenmarkt in Anwendung der Artikel 107 und 108 des Vertrags über die Arbeitsweise der Europäischen Union, ABl. Nr. L 187 vom 26.6.2014 S. 1, zuletzt geändert durch Verordnung (EU) Nr. 2020/972, ABl. Nr. L 215 vom 7.7. 2020 S. 3 (AGVO), können die Befreiung nicht in Anspruch nehmen.
 (7) Unternehmen haben in der Anzeige nach Abs. 2 das Nichtvorliegen der Ausschlussgründe nach Abs. 6 zu bestätigen und auf Anforderung des im Abs. 2 genannten Finanzamts nachzuweisen. Nachträgliche Änderungen sind dem Finanzamt unverzüglich bekannt zu geben. Unternehmen haben Unterlagen betreffend die Inanspruchnahme der Befreiung zehn Jahre aufzubewahren.
-(8) Sobald der Gesamtbetrag der von einem Unternehmen nach § 2 Z 4 des Elektrizitätsabgabegesetzes in Anspruch genommenen Steuervorteile den Höchstbetrag von 500 000 Euro erreicht, hat das Unternehmen das im Abs. 2 genannte Finanzamt davon zu verständigen. Der Bundesminister für Finanzen stellt eine Veröffentlichung derartiger Steuervergünstigungen nach Art. 9 der AGVO sowie die Berichterstattung an die Europäische Kommission nach Art. 11 der AGVO sicher.
+(8) Sobald der Gesamtbetrag der von einem Unternehmen nach § 2 Abs. 1 Z 4 ElAbgG in Anspruch genommenen Steuervorteile den in Art. 9 Abs. 1 lit. c der AGVO genannten Höchstbetrag erreicht, hat das Unternehmen das im Abs. 2 genannte Finanzamt davon zu verständigen. Der Bundesminister für Finanzen stellt eine Veröffentlichung derartiger Steuervergünstigungen nach Art. 9 der AGVO sowie die Berichterstattung an die Europäische Kommission nach Art. 11 der AGVO sicher.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40270096","since":"2022-07-01","amended_by":"BGBl. II Nr. 121/2025"} -->
