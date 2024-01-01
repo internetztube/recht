@@ -96,7 +96,7 @@ in österreichisches Recht umgesetzt.
   - b) zusätzlich zu lit. a ein Qualifikationsnachweis zur Ausübung des zahnärztlichen Berufes nach den Bestimmungen des Zahnärztegesetzes (ZÄG), BGBl. I Nr. 126/2005, im Fall einer angestrebten Berufsberechtigung als Facharzt für Mund-, Kiefer- und Gesichtschirurgie;
 - 2. hinsichtlich der Ausbildung zum Arzt für Allgemeinmedizin oder zum Facharzt ein von der Österreichischen Ärztekammer gemäß § 15 Abs. 1 ausgestelltes Diplom über die besondere Ausbildung in der Allgemeinmedizin oder ein Facharztdiplom, wobei im Fall einer angestrebten Berufsberechtigung als Facharzt für Mund-, Kiefer- und Gesichtschirurgie das Erfordernis gemäß Z 1 lit. b längstens zum Zeitpunkt des Antritts der Facharztprüfung erfüllt sein muss;
 - 3. anstelle der entsprechenden Nachweise gemäß Z 1 und 2 eine entsprechende Berufsqualifikation gemäß § 5 oder § 5a.
-(3a) Näheres über den Nachweis ausreichender Kenntnisse der deutschen Sprache gemäß Abs. 2 Z 4 und über die Organisation und Durchführung der Deutschprüfung, einschließlich eines für die Durchführung der Prüfung zu entrichtenden Prüfungsentgeltes hat die Österreichische Ärztekammer durch Verordnung im übertragenen Wirkungsbereich zu regeln. Bei der Festsetzung des Prüfungsentgeltes ist auf den mit der Organisation und Durchführung der Prüfung verbundenen Zeit- und Sachaufwand Bedacht zu nehmen. Überprüfungen ausreichender Kenntnisse der deutschen Sprache dürfen erst nach der Anerkennung der Berufsqualifikation vorgenommen werden.
+(3a) Näheres über den Nachweis ausreichender Kenntnisse der deutschen Sprache gemäß Abs. 2 Z 4 und über die Organisation und Durchführung der Deutschprüfung, einschließlich eines für die Durchführung der Prüfung zu entrichtenden Prüfungsentgeltes hat die Österreichische Ärztekammer durch Verordnung im übertragenen Wirkungsbereich zu regeln. Voraussetzung für eine allfällig durchzuführende Deutschprüfung ist der Nachweis des Sprachniveaus GER-B2 gemäß dem gemeinsamen europäischen Referenzrahmen für Sprachen des Europarats. Die Deutschprüfung ist in einer mündlichen Prüfung von einer Kommission bestehend aus einer Vertreterin/einem Vertreter der Österreichischen Ärztekammer, einer/einem Angehörigen des gehobenen Dienstes für Gesundheits- und Krankenpflege (§ 1 Z 1 Gesundheits- und Krankenpflegegesetz (GuKG), BGBl. I Nr. 108/1997) und einer Person, die über eine Fachausbildung „Deutsch als Fremdsprache“ verfügt, abzunehmen. Die Kommission fasst ihre Beschlüsse mit einfacher Mehrheit. Bei der Festsetzung des Prüfungsentgeltes ist auf den mit der Organisation und Durchführung der Prüfung verbundenen Zeit- und Sachaufwand Bedacht zu nehmen. Überprüfungen ausreichender Kenntnisse der deutschen Sprache dürfen erst nach der Anerkennung der Berufsqualifikation vorgenommen werden.
 (4) Zur unselbständigen Ausübung des ärztlichen Berufes als Turnusarzt in Ausbildung zum Arzt für Allgemeinmedizin oder zum Facharzt bedarf es des Nachweises der Erfüllung
 - 1. der allgemeinen Erfordernisse gemäß Abs. 2 und
 - 2. des besonderen Erfordernisses
@@ -2499,6 +2499,7 @@ ermächtigt.
 **Amtshilfe**
 § 117f. (1) Die Behörden, gesetzlichen beruflichen Vertretungen sowie die Träger der Sozialversicherung haben innerhalb ihres Wirkungsbereiches der Österreichischen Ärztekammer auf Verlangen die zur Erfüllung ihrer Obliegenheiten erforderlichen Auskünfte zu erteilen und die Österreichische Ärztekammer in ihrer Wirksamkeit zu unterstützen. Zu dem gleichen Verhalten ist die Österreichische Ärztekammer gegenüber den vorgenannten Behörden und gesetzlichen beruflichen Vertretungen sowie den Trägern der Sozialversicherung verpflichtet.
 (2) Im Falle eines Strafverfahrens gegen eine Angehörige/einen Angehörigen einer Ärztekammer haben die Staatsanwaltschaften die Österreichische Ärztekammer über den Beginn und die Beendigung des Ermittlungsverfahrens zu verständigen. Die Strafgerichte haben im Falle eines Strafverfahrens gegen eine Angehörige/einen Angehörigen einer Ärztekammer die Österreichische Ärztekammer über die Verhängung und Aufhebung der Untersuchungshaft sowie über die Beendigung eines Hauptverfahrens nach der StPO unter Anschluss der das Verfahren abschließenden Entscheidung zu verständigen. Die Österreichische Ärztekammer ist verpflichtet, unverzüglich den Disziplinaranwalt sowie die zuständige Ärztekammer zu informieren.
+(2a) Zusätzlich zu Abs. 2 haben Kriminalpolizei, Staatsanwaltschaften und Gerichte gemäß den Bestimmungen der StPO ermittelte personenbezogene Daten, die im Rahmen der Verfahren gemäß § 117c Abs. 1 Z 6 iVm § 27 oder § 59 Abs. 1 Z 1 und 2 und Abs. 2 zur Prüfung der Erfordernisse gemäß § 4 Abs. 2 Z 2 oder 3 benötigt werden, nach Maßgabe des § 76 Abs. 4 StPO an die Präsidentin/den Präsidenten der Österreichischen Ärztekammer auf deren/dessen Ersuchen zu übermitteln.
 (3) Die Verwaltungsbehörden sind, soweit es sich um im Zusammenhang mit der ärztlichen Berufsausübung stehende Verwaltungsübertretungen handelt, verpflichtet, die Österreichische Ärztekammer von der Einleitung und Beendigung eines Strafverfahrens gegen einen Angehörigen einer Ärztekammer zu verständigen und ihr eine Ausfertigung des rechtskräftigen Straferkenntnisses zu übersenden. Die Österreichische Ärztekammer ist verpflichtet, unverzüglich den Disziplinaranwalt sowie die zuständige Ärztekammer zu informieren.
 (4) Die Ärztekammern sind im Rahmen der Verwaltungszusammenarbeit gemäß der Richtlinie 2005/36/EG ermächtigt, sämtliche Auskünfte, die für die Mitwirkung bei der Besorgung der nach diesem Bundesgesetz der Österreichischen Ärztekammern übertragenen Verwaltungsangelegenheiten erforderlich sind, einzuholen.
 
@@ -2777,7 +2778,7 @@ Die gemäß Z 1 und 2 jeweils anzuwendenden Ausgabenansätze bilden die Höchstg
 **Disziplinarrecht**
 **1. Abschnitt**
 **Begriffsbestimmung**
-§ 135. (1) Ärzte im Sinne dieses Hauptstückes sind alle ordentlichen Kammerangehörigen (§ 68 Abs. 1 und 2) sowie alle Ärzte, die über eine Bewilligung gemäß den §§ 32 oder 33 verfügen, unabhängig davon, ob sie ihre ärztliche Tätigkeit freiberuflich oder im Rahmen eines Dienstverhältnisses ausüben, sowie Ärzte gemäß den §§ 35, 36 und 37.
+§ 135. (1) Ärzte im Sinne dieses Hauptstückes sind alle ordentlichen Kammerangehörigen (§ 68 Abs. 1 und 2) sowie Ärzte gemäß den §§ 35, 36 und 37.
 (2) Außerordentliche Kammerangehörige sind hinsichtlich der disziplinarrechtlichen Bestimmungen den Ärzten gemäß Abs. 1 gleichgestellt.
 
 ## § 136
@@ -2851,9 +2852,9 @@ Werden in einem oder mehreren Urteilen Freiheitsstrafen und Geldstrafen (nebenei
 **Disziplinarrat und Disziplinaranwalt**
 § 140. (1) Über Disziplinarvergehen erkennt der Disziplinarrat der Österreichischen Ärztekammer.
 (2) Im Rahmen des Disziplinarrates ist zur Durchführung der Disziplinarverfahren für den Bereich eines jeden Oberlandesgerichtssprengels zumindest eine Disziplinarkommission einzurichten. Die Bestellung mehrerer Disziplinarkommissionen mit örtlich verschiedenem Wirkungsbereich ist zulässig. Überdies sind jeder Disziplinarkommission mehrere vom Vorstand der Österreichischen Ärztekammer zu bestellende rechtskundige Untersuchungsführer beizugeben, die in einer vom Vorstand der Österreichischen Ärztekammer zu führenden Liste zu erfassen sind.
-(3) Jede Disziplinarkommission besteht aus dem Vorsitzenden, der rechtskundig sein muss und auf Vorschlag des Vorstandes der Österreichischen Ärztekammer vom Bundesminister für Gesundheit und Frauen bestellt wird, sowie aus zwei ärztlichen Beisitzern, die vom Vorstand der Österreichischen Ärztekammer bestellt werden. Für den Vorsitzenden sind gleichzeitig zwei Stellvertreter, die rechtskundig sein müssen, auf Vorschlag des Vorstandes der Österreichischen Ärztekammer vom Bundesminister für Gesundheit und Frauen und für die ärztlichen Beisitzer gleichzeitig vier Stellvertreter vom Vorstand der Österreichischen Ärztekammer zu bestellen. Der Bundesminister für Gesundheit und Frauen hat bei der Bestellung eines Richters zum Vorsitzenden oder zum Stellvertreter des Vorsitzenden das Einvernehmen mit dem Bundesminister für Justiz herzustellen. Mitglieder des Vorstandes der Österreichischen Ärztekammer dürfen einer Disziplinarkommission nicht angehören.
+(3) Jede Disziplinarkommission besteht aus der/dem Vorsitzenden, die/der rechtskundig sein muss, sowie aus zwei ärztlichen Beisitzerinnen/Beisitzern. Für die/den Vorsitzenden sind gleichzeitig zwei rechtskundige Stellvertreterinnen/Stellvertreter, für die ärztlichen Beisitzerinnen/Beisitzer sind gleichzeitig vier Stellvertreterinnen/Stellvertreter zu bestellen. Die Bestellung ist durch den Vorstand der Österreichischen Ärztekammer vorzunehmen. Mitglieder des Vorstandes der Österreichischen Ärztekammer dürfen einer Disziplinarkommission nicht angehören.
 (4) Die ärztlichen Beisitzer haben dem Vorsitzenden vor Antritt ihrer Tätigkeit die gewissenhafte und unparteiische Erfüllung ihrer Pflichten zu geloben.
-(5) Die einzelnen Disziplinarkommissionen des Disziplinarrates sind ermächtigt, soweit dies zur Vermeidung unnötiger Kosten und zur rascheren Durchführung des Verfahrens angezeigt ist, ihre Tätigkeit in den Räumlichkeiten jener Ärztekammer auszuüben, der der Beschuldigte angehört.
+(5) Die einzelnen Disziplinarkommissionen des Disziplinarrates sind ermächtigt, soweit dies zur Vermeidung unnötiger Kosten und zur rascheren Durchführung des Verfahrens angezeigt ist, ihre Tätigkeit in den Räumlichkeiten jener Ärztekammer auszuüben, der der Beschuldigte angehört, wobei die diesbezüglichen Aufwendungen sowie jene der Protokollführung von dieser Landesärztekammer zu tragen sind.
 
 ## § 141
 <!-- {"label":"§ 141","id":"NOR40190752","since":"2016-12-01","amended_by":"BGBl. I Nr. 25/2017"} -->
@@ -2920,7 +2921,7 @@ Werden in einem oder mehreren Urteilen Freiheitsstrafen und Geldstrafen (nebenei
 ## § 149
 <!-- {"label":"§ 149","id":"NOR40258982","since":"2024-01-01","amended_by":"BGBl. I Nr. 195/2023"} -->
 
-§ 149. Die Gerichte und Verwaltungsbehörden sind verpflichtet, dem Disziplinarrat und dem Disziplinaranwalt über Ersuchen Akten zur Einsichtnahme zu übersenden.
+§ 149. Die Staatsanwaltschaften, Gerichte und Verwaltungsbehörden sind verpflichtet, dem Disziplinarrat und der Disziplinaranwältin/dem Disziplinaranwalt über Ersuchen Akten zur Einsichtnahme zu übersenden.
 
 ## § 150
 <!-- {"label":"§ 150","id":"NOR40190753","since":"2016-12-01","amended_by":"BGBl. I Nr. 25/2017"} -->
@@ -3192,10 +3193,10 @@ und die Ärztekammer im Rahmen der gesetzlichen Möglichkeiten nicht selbst die 
 
 **Disziplinarrechtliche Aufsicht**
 § 195e. (1) Das disziplinarrechtliche Aufsichtsrecht der Bundesministerin/des Bundesministers für Gesundheit und Frauen umfasst die Sorge für die gesetzmäßige Führung der Kanzleigeschäfte und die ordnungsgemäße Durchführung von Disziplinarverfahren. Zu diesem Zweck ist die Bundesministerin/der Bundesminister für Gesundheit und Frauen berechtigt, sich jederzeit von der Kanzleigeschäftsführung des Disziplinarrats sowie vom Stand der anhängigen Disziplinarverfahren unterrichten zu lassen und die Beseitigung diesbezüglicher Rechtswidrigkeiten zu verlangen.
-(2) Der Genehmigung der Bundesministerin/des Bundesministers für Gesundheit und Frauen bedarf die Bestellung
-- 1. der beiden ärztlichen Mitglieder der Disziplinarkommission und deren Stellvertreterinnen/Stellvertreter (§ 140 Abs. 3) sowie
-- 2. der Disziplinaranwältin/des Disziplinaranwaltes und ihrer/seiner Stellvertreterinnen/Stellvertreter beim Disziplinarrat (§ 141).
-Die Bundesministerin/Der Bundesminister für Gesundheit und Frauen hat die Genehmigung zu erteilen, wenn die Bestellung diesem Bundesgesetz nicht widerspricht.
+(2) Der Genehmigung der/des für das Gesundheitswesen zuständigen Bundesministerin/Bundesministers bedarf die Bestellung
+- 1. der/des Vorsitzenden und deren/dessen Stellvertreterinnen/Stellvertreter sowie der beiden ärztlichen Mitglieder der Disziplinarkommission und deren Stellvertreterinnen/Stellvertreter (§ 140 Abs. 3) sowie
+- 2. der Disziplinaranwältin/des Disziplinaranwalts und ihrer/seiner Stellvertreterinnen/Stellvertreter beim Disziplinarrat (§ 141).
+Die Genehmigung ist zu erteilen, wenn die Bestellung diesem Bundesgesetz nicht widerspricht.
 (3) Werden Rechtswidrigkeiten (Abs. 1) nicht innerhalb angemessener Zeit beseitigt, so ist die Bundesministerin/der Bundesminister für Gesundheit und Frauen berechtigt,
 - 1. den Disziplinarrat oder einzelne Disziplinarkommissionen aufzulösen oder
 - 2. die Disziplinaranwältin/den Disziplinaranwalt oder ihre/seine Stellvertreterinnen/Stellvertreter beim Disziplinarrat abzuberufen,
@@ -3655,13 +3656,13 @@ mit 1. Jänner 2023 fortzuführen.
 <!-- {"label":"§ 250","id":"NOR40258984","since":"2024-01-01","amended_by":"BGBl. I Nr. 195/2023"} -->
 
 **Schlussbestimmungen des Bundesgesetzes BGBl. I Nr. 69/2023**
-§ 250. Ärztinnen/Ärzte mit einer Berechtigung gemäß § 36b Abs. 1 ÄrzteG 1998 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 sind berechtigt, ihre Tätigkeit bis zum 31. Dezember 2023 auszuüben.
+§ 250. Ärztinnen/Ärzte mit einer Berechtigung gemäß § 36b Abs. 1 ÄrzteG 1998 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 sind berechtigt, ihre Tätigkeit bis zum 31. Juli 2024 auszuüben.
 
 ## § 251
 <!-- {"label":"§ 251","id":"NOR40258985","since":"2024-01-01","amended_by":"BGBl. I Nr. 195/2023"} -->
 
 **Inkrafttretens- und Außerkrafttretensbestimmungen des Bundesgesetzes BGBl. I Nr. 69/2023**
-§ 251. (1) § 2 Abs. 2 Z 1, § 15 Abs. 1, die Überschrift zu § 36b, § 36b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 16/2020 (Anm.: offensichtlich gemeint BGBl. I Nr. 69/2023), § 128a Abs. 5 Z 2 und 3, § 204 Z 9 sowie § 250 treten mit 1. Juli 2023 in Kraft.
+§ 251. (1) § 2 Abs. 2 Z 1, § 15 Abs. 1, die Überschrift zu § 36b, § 36b Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2023, § 128a Abs. 5 Z 2 und 3, § 204 Z 9 sowie § 250 treten mit 1. Juli 2023 in Kraft.
 (2) § 242 samt Überschrift tritt mit Ablauf des 31. Dezember 2023 außer Kraft.
 (3) § 36b Abs. 1 ÄrzteG 1998 idF BGBl. I Nr. 16/2020 tritt mit Ablauf des 30. Juni 2023 außer Kraft.
 
@@ -3670,6 +3671,19 @@ mit 1. Jänner 2023 fortzuführen.
 
 **Inkrafttretensbestimmung des Bundesgesetzes BGBl. I Nr. 191/2023**
 § 252. § 9 Abs. 2, § 10 Abs. 2 Z 1 und Abs. 4, § 13 Abs. 2 Z 1 und 2 und Abs. 5, § 43 Abs. 6, § 45 Abs. 3, § 47 Abs. 1, § 47a Abs. 5, § 49 Abs. 2, 7 und 8, § 51 Abs. 1a und 1b, § 52b Abs. 1 Z 2, Abs. 2, 3 und 5, § 52c Abs. 2 Z 3 bis 5, § 118a in der Fassung des Bundesgesetzes BGBl. I Nr. 191/2023 sowie der Entfall des § 117c Abs. 2 Z 8 und der §§ 118b bis 118f samt Überschriften treten mit 1. Jänner 2024 in Kraft.
+
+## § 253
+<!-- {"label":"§ 253","id":"NOR40258986","since":"2024-01-01","amended_by":"BGBl. I Nr. 195/2023"} -->
+
+**Schlussbestimmungen des Bundesgesetzes BGBl. I Nr. 195/2023**
+§ 253. (1) Die Bestellung der/des Vorsitzenden und deren/dessen Stellvertreterinnen/Stellvertreter für die Funktionsperiode 2022 bis 2027 wird mit dem 1. Jänner 2024 aufgehoben. Bereits vor dem 1. Jänner 2024 anhängige Disziplinarverfahren sind durch die nach diesem Zeitpunkt zusammengesetzten Disziplinarkommissionen fortzuführen. § 160 Abs. 2 bleibt hiervon unberührt.
+(2) Die erstmalige Bestellung der/des Vorsitzenden und deren Stellvertreterinnen/Stellvertretern gemäß § 140 Abs. 3 idF BGBl. I Nr. 195/2023 ist bis zum Ende der Funktionsperiode 2027 vorzunehmen
+
+## § 254
+<!-- {"label":"§ 254","id":"NOR40258987","since":"2024-01-01","amended_by":"BGBl. I Nr. 195/2023"} -->
+
+**Inkrafttretensbestimmung des Bundesgesetzes BGBl. I Nr. 195/2023**
+§ 254. § 4 Abs. 3a, § 117f Abs. 2a, § 135 Abs. 1, § 140 Abs. 3 und 5, §§ 149 und 195e Abs. 2, §§ 250 und 251 Abs. 1 sowie § 253 treten mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## Art. 24
 <!-- {"label":"Art. 24","id":"NOR40094009","since":"2007-12-29"} -->
