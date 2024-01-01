@@ -18,9 +18,17 @@ language_status: "official"
 § 1. Das Tragen von Uniformen der deutschen Wehrmacht ist verboten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12058270","since":"1975-01-01","amended_by":"BGBl. Nr. 422/1974"} -->
+<!-- {"label":"§ 2","id":"NOR40258123","since":"2024-01-01","amended_by":"BGBl. I Nr. 177/2023"} -->
 
-§ 2. Zuwiderhandeln gegen das Verbot des § 1 wird als Übertretung vom Gericht mit Geld bis zu 2000 S oder mit Freiheitsstrafe bis zu zwei Monaten bestraft.
+§ 2. (1) Wer vorsätzlich dem Verbot des § 1 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit Geldstrafe bis zu 10 000 Euro oder mit Freiheitsstrafe bis zu einem Monat zu bestrafen. Wer bereits einmal rechtskräftig nach dieser Bestimmung bestraft wurde, ist mit Geldstrafe bis zu 20 000 Euro oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen.
+(2) Der Versuch ist strafbar.
+(3) Uniformen der deutschen Wehrmacht, die den Gegenstand einer strafbaren Handlung im Sinne dieses Bundesgesetzes bilden, sind, soweit dies nach der Beschaffenheit der Uniform möglich ist, für verfallen zu erklären.
+(4) Die Behörden haben rechtskräftige Straferkenntnisse nach Abs. 1 den Sicherheitsbehörden für Zwecke der Sicherheitspolizei zu übermitteln, soweit diese deren Inhalt zur Erfüllung ihrer gesetzmäßigen Aufgaben benötigen.
+
+## § 3
+<!-- {"label":"§ 3","id":"NOR40258125","since":"2024-01-01","amended_by":"BGBl. I Nr. 177/2023"} -->
+
+§ 3. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres betraut.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40258124","since":"2023-12-31","amended_by":"BGBl. I Nr. 177/2023"} -->
