@@ -45,7 +45,7 @@ language_status: "official"
 (3) Bei Arbeitskräfteüberlassungen wird erst nach Ablauf von sechs Kalendermonaten in der Betriebsstätte des Beschäftigers eine Betriebsstätte des Arbeitskräfte überlassenden Unternehmens begründet.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40130730","since":"2012-01-01","amended_by":"BGBl. I Nr. 76/2011"} -->
+<!-- {"label":"§ 5","id":"NOR40259170","since":"2024-01-01","amended_by":"BGBl. I Nr. 200/2023"} -->
 
 **Bemessungsgrundlage**
 § 5. (1) Bemessungsgrundlage ist die Summe der Arbeitslöhne, die an die Dienstnehmer der in der Gemeinde gelegenen Betriebsstätte gewährt worden sind, gleichgültig, ob die Arbeitslöhne beim Empfänger der Einkommensteuer (Lohnsteuer) unterliegen. Arbeitslöhne sind
@@ -57,7 +57,8 @@ language_status: "official"
 - b) die im § 67 Abs. 3 und 6 des Einkommensteuergesetzes 1988 genannten Bezüge;
 - c) die in § 3 Abs. 1 Z 11 und Z 13 bis 21 des Einkommensteuergesetzes 1988 genannten Bezüge sowie 60% der in § 3 Abs. 1 Z 10 des Einkommensteuergesetzes 1988 genannten laufenden Bezüge;
 - d) Gehälter und sonstige Vergütungen jeder Art, die für eine ehemalige Tätigkeit im Sinne des § 22 Z 2 des Einkommensteuergesetzes 1988 gewährt werden;
-- e) Arbeitslöhne an Dienstnehmer, die als begünstigte Personen gemäß den Vorschriften des Behinderteneinstellungsgesetzes beschäftigt werden.
+- e) Arbeitslöhne an Dienstnehmer, die als begünstigte Personen gemäß den Vorschriften des Behinderteneinstellungsgesetzes beschäftigt werden;
+- f) der gemäß § 67a Abs. 4 Z 2 des Einkommensteuergesetzes 1988 (StartUp-Mitarbeiterbeteiligung) mit einem festen Satz zu versteuernde geldwerte Vorteil.
 (3) Die Arbeitslöhne sind nur insoweit steuerpflichtig, als sie mit der unternehmerischen Tätigkeit zusammenhängen. Ist die Feststellung der mit der unternehmerischen Tätigkeit zusammenhängenden Arbeitslöhne mit einem unverhältnismäßigen Aufwand verbunden, können die erhebungsberechtigten Gemeinden mit dem Steuerschuldner eine Vereinbarung über die Höhe der Bemessungsgrundlage treffen.
 
 ## § 6
@@ -159,7 +160,7 @@ Die Abgabenbehörden des Bundes sind berechtigt, die Daten der Steuererklärung 
 (2) Der Bundesminister für Finanzen kann in den Angelegenheiten dieses Bundesgesetzes gegen Erkenntnisse und Beschlüsse der Verwaltungsgerichte der Länder wegen Rechtswidrigkeit Revision an den Verwaltungsgerichtshof erheben.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40245101","since":"2022-07-01","amended_by":"BGBl. I Nr. 93/2022"} -->
+<!-- {"label":"§ 16","id":"NOR40259171","since":"2024-01-01","amended_by":"BGBl. I Nr. 200/2023"} -->
 
 **Inkrafttreten**
 § 16. (1) Die Bestimmungen dieses Bundesgesetzes sind erstmals für den Monat Jänner 1994 anzuwenden.
@@ -181,6 +182,7 @@ Die Abgabenbehörden des Bundes sind berechtigt, die Daten der Steuererklärung 
 (17) § 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 104/2019 tritt nicht in Kraft.
 (18) § 14 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020 tritt mit 1. Juli 2020 in Kraft.
 (19) § 14 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020, tritt nicht in Kraft.
+(20) Steuerfreie Zulagen und Bonuszahlungen gemäß § 124b Z 447 EStG 1988 (Mitarbeiterprämie) sind von der Kommunalsteuer befreit.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12052713","since":"1993-12-01"} -->
