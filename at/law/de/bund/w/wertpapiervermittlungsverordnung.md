@@ -23,12 +23,6 @@ language_status: "official"
   - b) eine mindestens einjährige fachlich einschlägige Tätigkeit.
 (2) Als fachlich einschlägige Ausbildung im Sinne des Abs. 1 Z 2 lit. a gilt eine Ausbildung, welche Lehrveranstaltungen im Bereich Investitionen beinhaltet. Als fachlich einschlägige Tätigkeiten im Sinne des Abs. 1 Z 2 lit. b sind die im Gewerbe anfallenden einschlägigen Beratungs- und Vermittlungstätigkeiten oder einschlägige Beratungs- und Vermittlungstätigkeiten in anderen Unternehmen, insbesondere in Kreditunternehmen oder dem Wertpapieraufsichtsgesetz unterliegenden Wertpapierfirmen und Wertpapierdienstleistungsunternehmen, anzusehen. Die einschlägige Tätigkeit muss Erfahrungen im Bereich Investitionen beinhalten und in vollzeitlichem Umfang bzw. bei Teilzeittätigkeiten anteilig verlängert erfolgen.
 
-## § 2
-<!-- {"label":"§ 2","id":"NOR40137505","since":"2012-03-29"} -->
-
-**Prüfungsgebühr**
-§ 2. Die Prüfungsgebühr für den Wertpapiervermittler beträgt im Sinne der Anlage 1 der Allgemeinen Prüfungsordnung, BGBl. II Nr. 110/2004, 12% des im § 5 Abs. 2 der Allgemeinen Prüfungsordnung genannten Beamtengehaltes.
-
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40258513","since":"2023-12-28","amended_by":"BGBl. II Nr. 418/2023"} -->
 
