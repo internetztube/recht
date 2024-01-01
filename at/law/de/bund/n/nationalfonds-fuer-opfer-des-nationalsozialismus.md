@@ -20,7 +20,7 @@ language_status: "official"
 (3) Der Fonds besitzt eigene Rechtspersönlichkeit und dient ausschließlich gemeinnützigen Zwecken. Er ist von allen Abgaben befreit.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR12054519","since":"1995-04-27"} -->
+<!-- {"label":"§ 2","id":"NOR40257218","since":"2024-01-01","amended_by":"BGBl. I Nr. 157/2023"} -->
 
 § 2. (1) Der Fonds erbringt Leistungen an Personen,
 - 1. die vom nationalsozialistischen Regime aus politischen Gründen, aus Gründen der Abstammung, Religion, Nationalität, sexuellen Orientierung, auf Grund einer körperlichen oder geistigen Behinderung oder auf Grund des Vorwurfes der sogenannten Asozialität verfolgt oder auf andere Weise Opfer typisch nationalsozialistischen Unrechts geworden sind oder das Land verlassen haben, um einer solchen Verfolgung zu entgehen, und
@@ -31,10 +31,18 @@ language_status: "official"
   - d) vor dem 9. Mai 1945 als Kinder von solchen Personen im Konzentrationslager oder unter vergleichbaren Umständen auch in Österreich geboren worden sind.
 (2) Leistungen werden insbesondere an Personen vergeben, die keine oder eine völlig unzureichende Leistung erhielten, die in besonderer Weise der Hilfe bedürfen oder bei denen eine Unterstützung auf Grund ihrer Lebenssituation gerechtfertigt erscheint.
 (3) Der Fonds kann auch Projekte unterstützen, die Opfern des Nationalsozialismus zugute kommen, der wissenschaftlichen Erforschung des Nationalsozialismus und des Schicksals seiner Opfer dienen, an das nationalsozialistische Unrecht erinnern oder das Andenken an die Opfer wahren.
-(4) Der Fonds erbringt einmalige oder wiederkehrende Geldleistungen. Nähere Vorschriften über die Leistungen können in Richtlinien des Fonds erlassen werden.
+(4) Der Fonds kann unterstützen:
+- 1. Personen, die gemäß § 26 Freiwilligengesetz (FreiwG), BGBl. I Nr. 17/2012, einen Gedenkdienst oder gemäß § 26 FreiwG in Verbindung mit § 12c Abs. 1 Z 1 Zivildienstgesetz (ZDG), BGBl. Nr. 679/1986, den Gedenkdienst als Zivildienstersatz absolvieren, im Ausmaß von höchstens 400 Euro pro Person und Monat;
+- 2. Personen betreffend Gebühren für Gräber der Überlebenden des Nationalsozialismus aus den Reihen der Roma und Sinti in der Höhe von 50 von Hundert der Grabgebühren;
+- 3. im Wege der OeAD GmbH oder anderer gleich geeigneter Institutionen die Durchführung von internationalen Austauschprogrammen für Schüler und Lehrlinge zur Bewusstseinsbildung betreffend jüdisches Leben, interkultureller Austausch und Gefahren des Antisemitismus;
+- 4. im Wege bestehender Institutionen die Durchführung von Projekten, die es Schülern und Lehrlingen ermöglichen, die Lebenssituation der Nachkommen von Opfern des Nationalsozialismus, wie z.B. Roma und Sinti, näherzubringen.
+(5) Anträge gemäß Abs. 3 und 4 Z 1 und 2 sind individuell und Anträge gemäß Abs. 4 Z 3 und 4 sind von der jeweiligen Institution auf der dafür seitens des Fonds einzurichtenden Internetplattform einzubringen. Die gemäß Abs. 3 unterstützten Projektträger sind verpflichtet, dem Fonds nach Abschluss des unterstützten Projekts über das Projekt und die Mittelverwendung schriftlich zu berichten. Die gemäß Abs. 4 Z 1 unterstützten Personen sowie die Institutionen gemäß Abs. 4 Z 3 und 4 sind verpflichtet, über die Ausübung ihrer Tätigkeit und ihre dabei gewonnenen Erfahrungen bzw. über die unterstützten Projekte dem Fonds schriftlich zu berichten. Die Praxis des Fonds bei der Unterstützung von Projekten gemäß Abs. 3 und 4 ist jährlich durch das Kuratorium zu evaluieren. Nähere Vorschriften über diese Evaluierung werden in den Richtlinien gemäß Abs. 7 erlassen.
+(6) Alle Entscheidungen des Komitees über die Gewährung von einmaligen oder wiederkehrenden Geldleistungen sind gegenüber den Antragstellern und dem Kuratorium unter Bezugnahme auf gesetzliche Bestimmungen und auf die Bestimmungen der Richtlinien (Abs. 7) nachvollziehbar schriftlich zu begründen.
+(7) Nähere Vorschriften betreffend einmalige oder wiederkehrende Geldleistungen gemäß § 2 werden in Richtlinien des Fonds erlassen.
+(8) Um sicherzustellen, dass dem Fonds bei seiner Aufgabenwahrnehmung multi- und transdisziplinäre Zugänge ermöglicht werden, legt das Kuratorium auf Vorschlag des Komitees inhaltliche Schwerpunkte für einen ein- oder mehrjährigen Zeitraum in den Richtlinien gemäß Abs. 7 für die Gewährung von Geldleistungen gemäß Abs. 3 fest. Es hat in diesem Fall auch festzulegen, welcher Anteil der für die Unterstützung von Projekten zur Verfügung stehenden Mittel (Abs. 3) für die jeweiligen Schwerpunkte zu verwenden ist, wobei dieser Anteil mindestens 30% und maximal 50% der zur Verfügung stehenden Mittel zu betragen hat. Die Praxis des Fonds betreffend die Festsetzung von Schwerpunkten ist jährlich durch das Kuratorium zu evaluieren. Nähere Vorschriften über diese Evaluierung werden in den Richtlinien gemäß Abs. 7 erlassen.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40224662","since":"2020-09-01","amended_by":"BGBl. I Nr. 94/2020"} -->
+<!-- {"label":"§ 2a","id":"NOR40257219","since":"2024-01-01","amended_by":"BGBl. I Nr. 157/2023"} -->
 
 § 2a. (1) Der Fonds hat weiters folgende Aufgaben:
 - 1. Die Verwertung der gemäß § 2 Abs. 1 Z 2 des Bundesgesetzes über die Rückgabe von Kunstgegenständen aus den österreichischen Bundesmuseen und Sammlungen, BGBl. I Nr. 181/1998, übereigneten Kunstgegenstände;
@@ -44,16 +52,24 @@ language_status: "official"
 - 5. die Dotierung der Stiftung Auschwitz-Birkenau und die Sanierung des für die österreichische Ausstellung bestimmten Pavillons der Gedenkstätte Auschwitz-Birkenau (§ 2c), die Koordinierung der Neugestaltung dieser Ausstellung, die Gewährleistung ihres Betriebs sowie die Verwaltung der bisherigen Ausstellung. Der Bund leistet dem Fonds die für die Erfüllung dieser Aufgaben erforderliche administrative Unterstützung;
 - 6. die Unterstützung und Beratung für Opfer des Nationalsozialismus (insbesondere Personen gemäß § 2 Abs. 1) und ihre Angehörigen;
 - 7. die Förderung und Verbreitung von Wissen um den Nationalsozialismus, seine Folgen und das Schicksal seiner Opfer sowie die Wahrung des Andenkens an die Opfer, insbesondere durch
-  - a) die geordnete Erfassung und Bewahrung der von Nationalfonds und Allgemeinem Entschädigungsfonds erstellten Verfahrens- und Verfolgungsdokumentation;
-  - b) die Sammlung, wissenschaftliche Erforschung und Dokumentation von lebensgeschichtlichen Zeugnissen von Opfern des Nationalsozialismus;
+  - a) die geordnete Erfassung der vom Nationalfonds und vom Allgemeinen Entschädigungsfonds erstellten Verfahrens- und Verfolgungsdokumentation;
+  - b) die Sammlung und Dokumentation von lebensgeschichtlichen Zeugnissen von Opfern des Nationalsozialismus und ihren Familien;
   - c) die Bereitstellung und Vermittlung von Informationen zu Nationalsozialismus und Entschädigungs- und Restitutionsmaßnahmen für die Öffentlichkeit und die Erleichterung des Zuganges zu den betreffenden Materialien;
   - d) die Beantwortung von Anfragen in Zusammenhang mit dem Nationalsozialismus und dessen Folgen in Österreich;
-  - e) die Zusammenarbeit mit nationalen und internationalen Organisationen, Gedenk- und Forschungseinrichtungen;
+  - e) die Zusammenarbeit mit nationalen und internationalen Organisationen und Einrichtungen, die im Bereich der Erforschung des und der Verbreitung von Wissen um den Nationalsozialismus, seine Nachgeschichte und Folgen und das Schicksal seiner Opfer sowie der Wahrung des Andenkens an die Opfer und diesbezüglicher Präventionsarbeit tätig sind, sowie mit Einrichtungen des primären, sekundären und tertiären Bildungsbereiches;
 - 8. die Verleihung des Simon-Wiesenthal-Preises (§ 2e);
-- 9. Tätigkeiten im Zuge der Instandhaltung der Shoah Namensmauern Gedenkstätte sowie damit zusammenhängende administrative Aufgaben, soweit sie nicht von der Stadt Wien wahrzunehmen sind.
+- 9. Tätigkeiten im Zuge der Instandhaltung der Shoah Namensmauern Gedenkstätte sowie damit zusammenhängende administrative Aufgaben, soweit sie nicht von der Stadt Wien wahrzunehmen sind;
+- 10. die Förderung des laufenden Informationsaustausches und der Zusammenarbeit mit Organisationen und Einrichtungen gemäß Z 7 lit. e, insbesondere durch Zurverfügungstellung einer entsprechenden Plattform;
+- 11. die Entgegennahme der Berichte gemäß § 2 Abs. 5, die im Bericht gemäß § 4 Abs. 7 zu berücksichtigen sind;
+- 12. die Planung, Errichtung und Instandhaltung einer Gedenkstätte für die Opfer des Nationalsozialismus aus den Reihen der Roma und Sinti, soweit diese Aufgaben nicht von anderen Gebietskörperschaften wahrgenommen werden. Bei der Wahrnehmung dieser Aufgaben sind Vertreter der Roma und Sinti gebührend einzubeziehen.
 (2) Die Mittel gemäß Abs. 1 Z 1 bis 3 können auch für Projekte verwendet werden, die mit Hilfeleistungen und Unterstützungen an Opfer der nationalsozialistischen Verfolgung zusammenhängen, insbesondere solche Projekte, die der Hilfe an durch nationalsozialistische Verfolgung schwer betroffene Gemeinschaften dienen.
 (3) Die Mittel gemäß Abs. 1 Z 1 bis 3 sind nicht für Leistungen zu verwenden, die bereits gemäß § 2 erbracht werden.
 (4) Die Mittel gemäß Abs. 1 Z 4 sind im Rahmen eines eigenen Verrechnungskreises zu verwalten.
+(5) Die Dokumentationen gemäß Abs. 1 Z 7 lit. a und b sind nach Möglichkeit in digitaler Form zu führen. Für wissenschaftliche oder historische Forschungszwecke kann im Einzelfall eine Nutzung gewährt werden, wenn
+- 1. ein öffentliches Interesse an der Untersuchung besteht, das die schutzwürdigen Interessen der betroffenen Personen überwiegt, und
+- 2. gewährleistet ist, dass die personenbezogenen Daten beim Verantwortlichen der Untersuchung nur von Personen mit einschlägigen Fachkenntnissen und Forschungserfahrungen verarbeitet werden, die hinsichtlich des Gegenstandes der Untersuchung einer gesetzlichen Verschwiegenheitspflicht unterliegen oder deren diesbezügliche Verlässlichkeit sonst glaubhaft ist.
+(6) Die Archivierung der Dokumentationen gemäß Abs. 1 Z 7 lit. a und b hat in Zusammenarbeit mit dem Archiv der Parlamentsdirektion zu erfolgen.
+(7) Zur Information der Öffentlichkeit über die Wahrnehmung seiner Aufgaben hat der Fonds jährlich eine Konferenz abzuhalten, an der jedenfalls alle im Bundesgebiet tätigen Organisationen und Einrichtungen teilnehmen können, die im Bereich der Verbreitung von Wissen um den Nationalsozialismus, seine Nachgeschichte und Folgen und das Schicksal seiner Opfer sowie der Wahrung des Andenkens an die Opfer und diesbezüglicher Präventionsarbeit tätig sind.
 
 ## § 2b
 <!-- {"label":"§ 2b","id":"NOR40144643","since":"2013-01-01","amended_by":"BGBl. I Nr. 9/2013"} -->
@@ -90,7 +106,7 @@ nicht oder nicht in voller Höhe benötigt, ist der verbleibende Rest ebenfalls 
 § 2d. Der Fonds kann von jedem Rechtsträger Zuwendungen zur Gewährung von Leistungen an Opfer des Nationalsozialismus und Unterstützung von Projekten entgegennehmen und zu diesem Zweck Verträge abschließen, in denen insbesondere die Art der Leistungen und Projekte zu regeln sind.
 
 ## § 2e
-<!-- {"label":"§ 2e","id":"NOR40224664","since":"2020-09-01","amended_by":"BGBl. I Nr. 94/2020"} -->
+<!-- {"label":"§ 2e","id":"NOR40257220","since":"2024-01-01","amended_by":"BGBl. I Nr. 157/2023"} -->
 
 § 2e. (1) Unbeschadet der Zuwendungen gemäß § 7 wendet der Bund dem Fonds für die Verleihung des Simon-Wiesenthal-Preises einen Betrag von jährlich 30 000 Euro zu. Der Simon-Wiesenthal-Preis wird einmal jährlich an bis zu drei Personen oder Personengruppen als Auszeichnung für ihr besonderes zivilgesellschaftliches Engagement gegen Antisemitismus und für die Aufklärung über den Holocaust verliehen.
 (2) Die Ausschreibung des Simon-Wiesenthal-Preises hat auf der Website des Fonds für die Dauer von mindestens vier Wochen zu erfolgen. Die Bewerbungen sind an die in der Ausschreibung genannte Stelle elektronisch zu übermitteln, wobei als Tag der Bewerbung jener Tag gilt, an dem die Bewerbung bei dieser Stelle einlangt. In der Bewerbung sind die Gründe anzuführen, die den Kandidaten als Preisträger geeignet erscheinen lassen. Zulässig sind sowohl Eigenbewerbungen als auch Einreichungen für andere Kandidaten.
@@ -98,7 +114,11 @@ nicht oder nicht in voller Höhe benötigt, ist der verbleibende Rest ebenfalls 
 (4) Nach Vorliegen des Vorschlags der Simon-Wiesenthal-Preis-Jury für die Preisträger können die Mitglieder des Kuratoriums Einsicht in die Bewerbungen nehmen. Das Kuratorium entscheidet auf Grundlage des Vorschlags der Simon-Wiesenthal-Preis-Jury über die Preisträger.
 (5) Die eingelangten Bewerbungsunterlagen sowie die Beratungen der Simon-Wiesenthal-Preis-Jury und des Kuratoriums sind vertraulich.
 (6) Die Verleihung des Simon-Wiesenthal-Preises und die Überreichung der Urkunden an die Preisträger sollen im Rahmen eines Festaktes im Parlament erfolgen. Der Simon-Wiesenthal-Preis ist jährlich mit 30 000 Euro dotiert, wobei 15 000 Euro auf den Jahrespreisträger und jeweils 7 500 Euro auf die weiteren Preisträger entfallen.
-(7) Der Fonds hat ein Verzeichnis aller Preisträger des Simon-Wiesenthal-Preises zu führen und dieses auf seiner Website zu veröffentlichen.
+(7) Im Rahmen des Festaktes gemäß Abs. 6 erster Satz kann der Vorsitzende des Kuratoriums auf Vorschlag der Simon-Wiesenthal-Preis-Jury
+- 1. natürliche Personen für ihr besonderes zivilgesellschaftliches Engagement gegen Antisemitismus und für die Aufklärung über den Holocaust sowie
+- 2. Zeitzeugen des nationalsozialistischen Terrorregimes
+in besonderer Form würdigen.
+(8) Der Fonds hat ein Verzeichnis aller Preisträger des Simon-Wiesenthal-Preises sowie aller gemäß Abs. 7 gewürdigten Personen zu führen und dieses auf seiner Website zu veröffentlichen.
 
 ## § 2f
 <!-- {"label":"§ 2f","id":"NOR40224665","since":"2020-09-01","amended_by":"BGBl. I Nr. 94/2020"} -->
@@ -115,15 +135,15 @@ nicht oder nicht in voller Höhe benötigt, ist der verbleibende Rest ebenfalls 
 (5) Das Kuratorium kann eine Geschäftsordnung für die Simon-Wiesenthal-Preis-Jury beschließen, in welcher durch nähere Regelungen sichergestellt wird, dass die Simon-Wiesenthal-Preis-Jury die ihr übertragene Aufgabe ordnungsgemäß erfüllen kann.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12054520","since":"1995-04-27"} -->
+<!-- {"label":"§ 3","id":"NOR40257221","since":"2024-01-01","amended_by":"BGBl. I Nr. 157/2023"} -->
 
-§ 3. (1) Organe des Fonds sind das Kuratorium (§ 4), das Komitee (§ 5) und der Generalsekretär (§ 6).
+§ 3. (1) Organe des Fonds sind das Kuratorium (§ 4), das Komitee (§ 5) und der Vorstand (§ 6).
 (2) Der Fonds wird nach außen vom Vorsitzenden des Kuratoriums vertreten.
 (3) Die Leistungen des Fonds erfolgen im Wege der Privatwirtschaftsverwaltung.
 (4) (Verfassungsbestimmung) Die Verwaltung des Fonds wird unter Leitung des Präsidenten des Nationalrates bei der Parlamentsdirektion geführt. Der Präsident des Nationalrates kann zur Verwaltung des Fonds auch Bedienstete der Parlamentsdirektion heranziehen. Der Fonds kann die Abwicklung von Leistungen, die von ihm zuerkannt werden, auch dem Bundesminister für Arbeit und Soziales übertragen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12054521","since":"1995-04-27"} -->
+<!-- {"label":"§ 4","id":"NOR40257222","since":"2024-01-01","amended_by":"BGBl. I Nr. 157/2023"} -->
 
 § 4. (Verfassungsbestimmung) (1) Das Kuratorium ist das oberste Organ des Fonds. Ihm obliegen insbesondere:
 - 1. Die Erlassung der Geschäftsordnung des Fonds.
@@ -134,6 +154,7 @@ nicht oder nicht in voller Höhe benötigt, ist der verbleibende Rest ebenfalls 
 - 6. Die Beschlußfassung über die Veranlagung des Fondsvermögens.
 - 7. Die Kontrolle über die widmungsgemäße Verwendung des Fondsvermögens.
 - 8. Die Genehmigung des Rechnungsabschlusses.
+- 9. Die Erstellung einer Empfehlung für die Bestellung der Mitglieder des Vorstands (§ 6 Abs. 2), allenfalls samt Reihung der Kandidaten, nach Durchführung einer Anhörung.
 (2) Dem Kuratorium gehören an:
 - 1. Die Präsidenten des Nationalrates,
 - 2. der Bundeskanzler, der Vizekanzler, der Bundesminister für auswärtige Angelegenheiten, der Bundesminister für Arbeit und Soziales, der Bundesminister für Finanzen und der Bundesminister für Unterricht und kulturelle Angelegenheiten (oder von diesen entsandte Vertreter aus dem jeweiligen Ressort),
@@ -145,18 +166,29 @@ nicht oder nicht in voller Höhe benötigt, ist der verbleibende Rest ebenfalls 
 (7) Der Vorsitzende des Kuratoriums erstattet dem Hauptausschuß des Nationalrates über jedes Geschäftsjahr einen Bericht.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR12054522","since":"1995-04-27"} -->
+<!-- {"label":"§ 5","id":"NOR40257223","since":"2024-01-01","amended_by":"BGBl. I Nr. 157/2023"} -->
 
-§ 5. (Verfassungsbestimmung) (1) Dem Komitee gehören der Vorsitzende des Kuratoriums oder ein von ihm bestellter Vertreter als Vorsitzender, ein weiteres vom Kuratorium bestelltes Mitglied als Stellvertreter des Vorsitzenden sowie drei weitere Mitglieder an, die vom Vorsitzenden des Kuratoriums mit Zustimmung des Hauptausschusses des Nationalrates ernannt werden.
-(2) Das Komitee entscheidet im Umfang seiner Ermächtigung (§ 4 Abs. 1 Z 4) über die Zuerkennung von Leistungen.
-(3) Der Vorsitzende des Komitees (oder sein Stellvertreter) hat dem Kuratorium in jeder Kuratoriumssitzung über die in der Zwischenzeit vom Komitee getroffenen Entscheidungen zu berichten.
+§ 5. (Verfassungsbestimmung) (1) Dem Komitee gehören an:
+- 1. der Vorsitzende des Kuratoriums oder ein von ihm bestellter Vertreter als Vorsitzender, ein weiteres vom Kuratorium bestelltes Mitglied als Stellvertreter des Vorsitzenden, drei weitere Mitglieder, die vom Vorsitzenden des Kuratoriums mit Zustimmung des Hauptausschusses des Nationalrates ernannt werden, sowie
+- 2. eine vom Präsidenten der Österreichischen Akademie der Wissenschaften entsandte fachkundige Person, zwei Personen mit wissenschaftlicher oder wissenschaftlich-künstlerischer Reputation auf dem Gebiet der Zeitgeschichte, der Museumspädagogik oder der (Fach-)Didaktik, die von der Österreichischen Universitätenkonferenz entsandt werden sowie eine vom Österreichischen Nationalkomitee des International Council of Museums entsandte Person.
+Die Mitglieder des Komitees gemäß Z 2 sind für die Dauer von fünf Jahren zu bestellen; sie bleiben bis zur Bestellung neuer Mitglieder im Amt. Eine einmalige Wiederbestellung ist zulässig.
+(2) Das Komitee legt seine Geschäftsordnung fest, die insbesondere die Einberufung, den Ablauf, die mögliche Teilnahme Dritter und die Protokollierung von Sitzungen, die Möglichkeit, Sitzungen als Telefon- oder Videokonferenz abzuhalten sowie die Möglichkeit der Stimmrechtsübertragung zu regeln hat. Das Komitee ist in Anwesenheit von mindestens der Hälfte der Mitglieder beschlussfähig und entscheidet mit Zweidrittelmehrheit; eine Stimmenthaltung ist nicht zulässig.
+(3) Das Komitee entscheidet im Umfang seiner Ermächtigung (§ 4 Abs. 1 Z 4) über die Zuerkennung von Leistungen. Es nimmt alle auf der seitens des Fonds eingerichteten Internetplattform eingebrachten Anträge auf Unterstützung entgegen und legt sie nach Prüfung derselben dem Kuratorium vor.
+(4) Das Komitee erarbeitet Vorschläge für eine inhaltliche Schwerpunktsetzung (§ 2 Abs. 8), die im Wege des Vorsitzenden des Kuratoriums an das Kuratorium zur Beschlussfassung weitergeleitet werden.
+(5) Der Vorsitzende des Komitees (oder sein Stellvertreter) hat dem Kuratorium in jeder Kuratoriumssitzung über die in der Zwischenzeit vom Komitee getroffenen Entscheidungen zu berichten.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR12054523","since":"1995-04-27"} -->
+<!-- {"label":"§ 6","id":"NOR40257224","since":"2024-01-01","amended_by":"BGBl. I Nr. 157/2023"} -->
 
-§ 6. (1) Der Generalsekretär dient der Unterstützung des Vorsitzenden des Kuratoriums bei der Verwaltung des Fonds und bereitet die Beschlüsse und Entscheidungen des Kuratoriums und des Komitees vor.
-(2) Der Generalsekretär wird vom Präsidenten des Nationalrates nach Beratung in der Präsidialkonferenz des Nationalrates bestellt.
-(3) Der Generalsekretär hat auch die Aufgabe, die Verbindung zwischen Österreich und den im Ausland lebenden Opfern des Nationalsozialismus zu pflegen.
+§ 6. (1) Der Vorstand dient der Unterstützung des Vorsitzenden des Kuratoriums bei der Verwaltung des Fonds und bereitet die Beschlüsse und Entscheidungen des Kuratoriums und des Komitees vor.
+(2) Der Vorstand besteht aus zwei Mitgliedern. Diese haben über die notwendigen Kenntnisse auf dem Gebiet des Nationalsozialismus und dessen Nachgeschichte, über die notwendigen kaufmännischen Kenntnisse und über ausreichende Leitungserfahrung zu verfügen. Die Mitglieder des Vorstandes bleiben bis zur Bestellung neuer Mitglieder im Amt; Wiederbestellungen sind unter den gleichen Voraussetzungen wie Bestellungen (Abs. 3) zulässig. § 20 BDG 1979 ist sinngemäß anzuwenden.
+(3) (Verfassungsbestimmung) Die Mitglieder des Vorstandes werden vom Präsidenten des Nationalrates nach Durchführung einer öffentlichen Ausschreibung auf Grundlage einer Empfehlung des Kuratoriums und Zustimmung des Hauptausschusses des Nationalrates für fünf Jahre bestellt, wobei den Mitgliedern des Hauptausschusses die Bewerbungsunterlagen aller Kandidaten zu übermitteln sind und der Hauptausschuss seine Zustimmung in Anwesenheit von mindestens der Hälfte seiner Mitglieder und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen erteilt.
+(4) Mitglieder des Vorstandes dürfen nicht Mitglieder der Bundesregierung, Staatssekretäre, Mitglieder einer Landesregierung, Mitglieder des Nationalrats, des Bundesrats oder eines sonstigen allgemeinen Vertretungskörpers und Funktionäre einer politischen Partei sein. Mitglieder des Vorstandes dürfen eine dieser Funktionen auch in den letzten vier Jahren nicht ausgeübt haben.
+(5) Die Mitglieder des Vorstandes haben ihre Aufgaben mit der Sorgfalt ordentlicher Unternehmer sparsam, wirtschaftlich und zweckmäßig zu erfüllen.
+(6) Die Mitglieder des Vorstandes können nur gemeinsam tätig werden und haben bei der Erfüllung der Aufgaben des Vorstandes einvernehmlich vorzugehen. Bei Stimmengleichheit entscheidet der Vorsitzende des Kuratoriums. Der Vorstand hat die interne Aufgabenverteilung festzulegen.
+(7) Der Vorstand erstellt eine Geschäftseinteilung des Fonds, die vor Beschlussfassung dem Kuratorium zur Kenntnis zu bringen und vom Vorsitzenden des Kuratoriums zu genehmigen ist.
+(8) Der Vorstand hat quartalsweise den Mitgliedern des Kuratoriums im Wege des Vorsitzenden jeweils im Vorhinein über alle geplanten und jeweils im Nachhinein über alle durchgeführten Maßnahmen schriftlich zu berichten. Diese Berichte sind auf geeignete Weise zu veröffentlichen. Den Mitgliedern des Kuratoriums ist Gelegenheit zur Stellungnahme zu geben. Darüber hinaus können die Mitglieder des Kuratoriums Vorschläge betreffend Maßnahmen dem Vorstand übermitteln.
+(9) Der Vorstand hat auch die Aufgabe, die Verbindung zwischen Österreich und den im Ausland lebenden Opfern des Nationalsozialismus und ihren Nachkommen zu pflegen.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR12054524","since":"1995-04-27"} -->
@@ -168,9 +200,9 @@ nicht oder nicht in voller Höhe benötigt, ist der verbleibende Rest ebenfalls 
 - 3. die zur Durchführung der Aufgaben des Fonds erforderlichen Rechtsgeschäfte von den Rechtsgebühren.
 
 ## § 7a
-<!-- {"label":"§ 7a","id":"NOR40224666","since":"2020-09-01","amended_by":"BGBl. I Nr. 94/2020"} -->
+<!-- {"label":"§ 7a","id":"NOR40257225","since":"2024-01-01","amended_by":"BGBl. I Nr. 157/2023"} -->
 
-§ 7a. (1) Der Fonds ist berechtigt, von Behörden und anderen öffentlichen Einrichtungen Auskünfte einzuholen, die zur Erfüllung der ihm gesetzlich übertragenen Aufgaben erforderlich sind. Zu diesem Zweck dürfen dem Fonds auch personenbezogene Daten einschließlich besonderer Kategorien personenbezogener Daten übermittelt werden. Eine Auskunftserteilung darf nur unterbleiben, wenn besondere gesetzliche Bestimmungen dem entgegenstehen.
+§ 7a. (1) Der Fonds ist berechtigt, bei Behörden und anderen öffentlichen Einrichtungen Einsicht in Unterlagen zu nehmen und von Behörden und anderen öffentlichen Einrichtungen Auskünfte einzuholen, die zur Erfüllung der ihm gesetzlich übertragenen Aufgaben erforderlich sind. Zu diesem Zweck dürfen dem Fonds auch personenbezogene Daten einschließlich besonderer Kategorien personenbezogener Daten übermittelt werden. Eine Auskunftserteilung darf nur unterbleiben, wenn besondere gesetzliche Bestimmungen dem entgegenstehen.
 (2) Der Fonds ist berechtigt, personenbezogene Daten einschließlich besonderer Kategorien personenbezogener Daten zum Zweck der Erfüllung der ihm gesetzlich übertragenen Aufgaben zu verarbeiten.
 
 ## § 8
