@@ -42,9 +42,10 @@ language_status: "official"
 (2) Sind einer Kirche oder Religionsgesellschaft die Identitätsdaten gemäß § 20 Abs. 7 des Meldegesetzes 1991, BGBl. Nr. 9/1992 in der jeweils geltenden Fassung, oder aufgrund der verpflichtend zu führenden Mitgliederverzeichnisse bekannt, muss sie die betreffende Person spätestens bei der erstmaligen Vorschreibung von Beiträgen darüber verständigen, dass eine Datenübermittlung in Bezug auf Beitragszahlungen des betreffenden Jahres und nachfolgender Jahre bis zu einer allfälligen Untersagung durch den Betroffenen erfolgen wird. Sie muss der betroffenen Person gleichzeitig Gelegenheit geben, innerhalb einer Frist von zumindest vier Wochen die Datenübermittlung zu untersagen. Erfolgt fristgerecht keine Untersagung, hat eine Datenübermittlung zu erfolgen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40187209","since":"2016-10-25"} -->
+<!-- {"label":"§ 6","id":"NOR40260974","since":"2024-01-01","amended_by":"BGBl. II Nr. 82/2024"} -->
 
-§ 6. Die übermittlungspflichtige Organisation kann davon ausgehen, dass Kontogutschriften, deren spätestes Wertstellungsdatum (§ 43 Abs. 1 des Zahlungsdienstegesetzes, BGBl. I Nr. 66/2009 in der jeweils geltenden Fassung) der 3. Jänner eines Kalenderjahres ist, solche Zahlungen betreffen, die beim Zuwendenden vor dem 1. Jänner des Kalenderjahres gemäß § 19 EStG 1988 abgeflossen und damit für die Datenübermittlung dem Vorjahr zuzuordnen sind. Ein davon abweichender Sachverhalt ist der übermittlungspflichtigen Organisation gegenüber offen zu legen, die gegebenenfalls eine Berichtigung vorzunehmen hat.
+§ 6. (1) Die übermittlungspflichtige Organisation kann davon ausgehen, dass Kontogutschriften, deren spätestes Wertstellungsdatum (§ 43 Abs. 1 des Zahlungsdienstegesetzes, BGBl. I Nr. 66/2009 in der jeweils geltenden Fassung) der 3. Jänner eines Kalenderjahres oder der an seine Stelle tretende Tag ist, solche Zahlungen betreffen, die beim Zuwendenden vor dem 1. Jänner des Kalenderjahres gemäß § 19 EStG 1988 abgeflossen und damit für die Datenübermittlung dem Vorjahr zuzuordnen sind. Ein davon abweichender Sachverhalt ist der übermittlungspflichtigen Organisation gegenüber offen zu legen, die gegebenenfalls eine Berichtigung vorzunehmen hat.
+(2) Ist der 3. Jänner eines Kalenderjahres ein Bankfeiertrag, tritt an seine Stelle der nächstfolgende Bankarbeitstag.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40187210","since":"2016-10-25"} -->
@@ -66,14 +67,14 @@ language_status: "official"
 § 9. Die elektronische Datenübermittlung hat nach der FinanzOnline-Verordnung 2006 – FOnV 2006, BGBl. II Nr. 97/2006 in der jeweils geltenden Fassung, im Verfahren FinanzOnline (https://finanzonline.bmf.gv.at) zu erfolgen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40230698","since":"2021-01-01","amended_by":"BGBl. II Nr. 579/2020"} -->
+<!-- {"label":"§ 10","id":"NOR40260975","since":"2024-01-01","amended_by":"BGBl. II Nr. 82/2024"} -->
 
 § 10. (1) Für die Teilnahme an der Datenübermittlung betreffend Sonderausgaben in FinanzOnline gilt:
 - 1. Folgende übermittlungspflichtige Organisationen sind ohne bescheidmäßige Zulassung gemäß Z 2 Teilnehmer an der Datenübermittlung:
-  - a) eine Organisation, die auf der Homepage des Bundesministeriums für Finanzen als spendenbegünstigt ausgewiesen ist (§ 4a Abs. 8 EStG 1988)
+  - a) eine Organisation, die auf der Webseite des Bundesministeriums für Finanzen als spendenbegünstigt ausgewiesen ist (§ 4a Abs. 5 Z 3 EStG 1988)
   - b) die Österreichische Akademie der Wissenschaften
-  - c) das Österreichische Archäologische Institut
-  - d) das Institut für Österreichische Geschichtsforschung
+  - c) die GeoSphere Austria gemäß dem GeoSphere Austria-Gesetz (GSAG), BGBl. I Nr. 60/2022
+  - d) die OeAD GmbH gemäß dem OeAD-Gesetz (OeADG), BGBl. I Nr. 99/2008
   - e) die Österreichische Nationalbibliothek
   - f) das Österreichisches Filminstitut gemäß § 1 des Filmförderungsgesetzes, BGBl. Nr. 557/1980
   - g) das Bundesdenkmalamt
@@ -81,16 +82,18 @@ language_status: "official"
   - i) die Internationale Anti-Korruptions-Akademie (IACA)
   - j) die Diplomatische Akademie
   - k) ein Landesfeuerwehrverband und eine freiwillige Feuerwehr. Der Österreichische Bundesfeuerwehrverband hat dem Bundesministerium für Finanzen die Landesfeuerwehrverbände und die Bezeichnungen der freiwilligen Feuerwehren im Bundesgebiet für die Teilnahme an der Datenübermittlung bekannt zu geben und allfällige nachträgliche Änderungen zu melden.
+  - l) das Hochkommissariat der Vereinten Nationen für Flüchtlinge (UNHCR)
+  - m) der Anerkennungsfonds für freiwilliges Engagement gemäß §§ 36 ff des Freiwilligengesetzes
 - 2. Andere als die in Z 1 genannten übermittlungspflichtigen Organisationen haben beim Finanzamt Österreich unter Verwendung des amtlichen Formulars den Antrag zu stellen, als Teilnehmer an der Datenübermittlung zugelassen zu werden. Das Finanzamt Österreich hat festzustellen, ob die Voraussetzungen für die Datenübermittlung vorliegen und über den Antrag bescheidmäßig abzusprechen. Jede Änderung der tatsächlichen Verhältnisse, die auf die bescheidmäßige Zulassung von Einfluss ist, ist dem Finanzamt Österreich innerhalb eines Monats anzuzeigen.
-(2) Teilnehmer an der Datenübermittlung gemäß Z 1 lit. b bis k und Z 2 sind auf der Homepage des Bundesministeriums für Finanzen als spendenbegünstigte Organisation zu veröffentlichen.
-(3) Teilnehmer können sich zur Datenübermittlung eines namhaft zu machenden Dienstleisters (insbesondere eines Rechenzentrums) bedienen. Die Beendigung des Dienstleistungsverhältnisses ist unverzüglich mitzuteilen. Im Einzelfall kann der Dienstleister aus den in § 6 FonV 2006 genannten Gründen ausgeschlossen oder abgelehnt werden.
+(2) Teilnehmer an der Datenübermittlung gemäß Z 1 lit. b bis m und Z 2 sind auf der Webseite des Bundesministeriums für Finanzen als spendenbegünstigte Organisation zu veröffentlichen.
+(3) Mehrere Empfänger können sich einer gemeinsamen Übermittlungsstelle bedienen. Teilnehmer können sich zur Datenübermittlung eines namhaft zu machenden Dienstleisters (insbesondere eines Rechenzentrums) bedienen. Die Beendigung des Dienstleistungsverhältnisses ist unverzüglich mitzuteilen. Im Einzelfall kann der Dienstleister aus den in § 6 FOnV 2006 genannten Gründen ausgeschlossen oder abgelehnt werden.
 (4) Für die Anmeldung übermittlungspflichtiger Organisationen zu FinanzOnline gilt § 3 FOnV 2006 entsprechend. Keine Anmeldung zu FinanzOnline ist für die in Abs. 1 Z 1 genannten Organisationen und solche Einrichtungen erforderlich, die bereits Teilnehmer gemäß § 2 Abs. 1 FOnV 2006 sind.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40187214","since":"2016-10-25"} -->
+<!-- {"label":"§ 11","id":"NOR40260976","since":"2024-01-01","amended_by":"BGBl. II Nr. 82/2024"} -->
 
 § 11. (1) Für Teilnehmer an der Datenübermittlung betreffend Sonderausgaben ist in FinanzOnline zum Zweck der Ermittlung des vbPK SA des Zuwendenden und zum Zweck der Ausstattung der Daten der Zuwendenden mit einem vbPK SA ein Link zur Stammzahlenregisterbehörde einzurichten. Dabei hat FinanzOnline als Authentifizierungsprovider zu fungieren.
-(2) Die Strukturen für die Datenübermittlung im Weg der Datenstromübermittlung und im Weg eines Webservices sind im Internet unter https://www.bmf.gv.at zu veröffentlichen.
+(2) Die Strukturen für die Datenübermittlung im Weg der Datenstromübermittlung sind im Internet unter https://www.bmf.gv.at zu veröffentlichen.
 
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40187215","since":"2016-10-25"} -->
