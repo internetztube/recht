@@ -20,13 +20,13 @@ language_status: "official"
 Die Bestimmungen dieses Gesetzes gelten für alle Gemeinden des Burgenlandes einschließlich der Freistädte Eisenstadt und Rust.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40025823","since":"2023-01-01","amended_by":"LGBl. Nr. 60/2023"} -->
+<!-- {"label":"§ 2","id":"LBG40027463","since":"2024-01-01"} -->
 
 **§ 2**
 **Allgemeine Bestimmungen**
-(1) Das Land hat gemäß § 12 Abs. 5 Z 1 des Finanzausgleichsgesetzes 2017 - FAG 2017, BGBl. I Nr. 116/2016, in der Fassung des Bundesgesetzes BGBl. I Nr. 133/2022, die Gemeinde-Bedarfszuweisungsmittel auf Basis landesrechtlicher Regelungen für Zwecke der Förderung bestehender und zusätzlicher interkommunaler Zusammenarbeit zu verwenden.
+(1) Das Land hat gemäß § 13 Abs. 5 Z 1 des Finanzausgleichsgesetzes 2024 - FAG 2024, BGBl. I Nr. 168/2023, in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2024, die Gemeinde-Bedarfszuweisungsmittel auf Basis landesrechtlicher Regelungen für Zwecke der Förderung bestehender und zusätzlicher interkommunaler Zusammenarbeit zu verwenden.
 (2) Das Land stellt allen burgenländischen Gemeinden einen Teil der Gemeinde-Bedarfszuweisungsmittel in Form von Sachleistungen gemäß § 3 zur Verfügung.
-(3) Überschreiten die gemäß Abs. 2 als Sachleistungen zur Verfügung gestellten Gemeinde-Bedarfszuweisungsmittel den Wert von 8% der auf Basis der in § 12 Abs. 1 des Finanzausgleichsgesetzes 2017 - FAG 2017, BGBl. I Nr. 116/2016, in der Fassung des Bundesgesetzes BGBl. I Nr. 133/2022, errechneten Gemeinde-Bedarfszuweisungsmittel des jeweils vorangegangenen Finanzjahres, so sind davon die nach § 95 der Burgenländischen Gemeindeordnung 2003 - Bgld. GemO 2003, LGBl. Nr. 55/2003, in der jeweils geltenden Fassung, berufenen Interessenvertretungen für die Gemeinden (Gemeindevertreterverbände) umgehend zu verständigen.
+(3) Überschreiten die gemäß Abs. 2 als Sachleistungen zur Verfügung gestellten Gemeinde-Bedarfszuweisungsmittel den Wert von 8% der auf Basis der in § 13 Abs. 1 des Finanzausgleichsgesetzes 2024 - FAG 2024, BGBl. I Nr. 168/2023, in der Fassung des Bundesgesetzes BGBl. I Nr. 128/2024, errechneten Gemeinde-Bedarfszuweisungsmittel des jeweils vorangegangenen Finanzjahres, so sind davon die nach § 95 der Burgenländischen Gemeindeordnung 2003 - Bgld. GemO 2003, LGBl. Nr. 55/2003, in der jeweils geltenden Fassung, berufenen Interessenvertretungen für die Gemeinden (Gemeindevertreterverbände) umgehend zu verständigen.
 
 ## § 3
 <!-- {"label":"§ 3","id":"LBG40025824","since":"2023-01-01","amended_by":"LGBl. Nr. 60/2023"} -->
@@ -51,17 +51,18 @@ Das Land stellt folgende Sachleistungen den burgenländischen Gemeinden zur Verf
 (4) Bei Änderung der Verträge über die Sachleistungen gemäß § 3 sind die nach § 95 der Burgenländischen Gemeindeordnung 2003 - Bgld. GemO 2003, LGBl. Nr. 55/2003, in der jeweils geltenden Fassung, berufenen Interessenvertretungen für die Gemeinden (Gemeindevertreterverbände) zu hören.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40025826","since":"2023-01-01","amended_by":"LGBl. Nr. 60/2023"} -->
+<!-- {"label":"§ 5","id":"LBG40027465","since":"2024-01-01","amended_by":"LGBl. Nr. 103/2024"} -->
 
 **§ 5**
 **Finanzierung**
 Die Sachleistungen gemäß § 3 werden im Wege des Vorwegabzuges der auf Basis der in § 12 Abs. 1 des Finanzausgleichsgesetzes 2017 - FAG 2017, BGBl. I Nr. 116/2016, in der Fassung des Bundesgesetzes BGBl. I Nr. 133/2022, errechneten Gemeinde-Bedarfszuweisungsmittel finanziert.
 
 ## § 6
-<!-- {"label":"§ 6","id":"LBG40025825","since":"2023-01-01","amended_by":"LGBl. Nr. 60/2023"} -->
+<!-- {"label":"§ 6","id":"LBG40027464","since":"2024-01-01"} -->
 
 **§ 6**
 **Inkrafttreten**
 (1) Dieses Gesetz tritt mit 1. Jänner 2018 in Kraft.
 (2) § 2 Abs. 1 und 3, § 3 Z 2 sowie § 5 in der Fassung des Gesetzes LGBl. Nr. 30/2021 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (3) § 2 Abs. 1 und 3, § 3 Z 1 sowie § 5 in der Fassung des Gesetzes LGBl. Nr. 60/2023 treten mit 1. Jänner 2023 in Kraft.
+(4) § 2 Abs. 1 und 3 und § 5 in der Fassung des Gesetzes LGBl. Nr. 103/2024 treten mit 1. Jänner 2024 in Kraft.
