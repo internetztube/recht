@@ -26,16 +26,19 @@ language_status: "official"
 (2) Auf sonstige Ausstellungen finden die Verbote des § 1 dann keine Anwendung, wenn sich die Ausstellung und deren Zweckbestimmung eindeutig gegen das Ideengut der betreffenden verbotenen Organisation richten.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40144636","since":"2013-01-01","amended_by":"BGBl. I Nr. 113/2012"} -->
+<!-- {"label":"§ 3","id":"NOR40258120","since":"2024-01-01","amended_by":"BGBl. I Nr. 177/2023"} -->
 
-§ 3. (1) Wer einem Verbot des § 1 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit Geldstrafe bis zu 4 000 Euro oder mit Arrest bis zu einem Monat zu bestrafen. Überwiegen erschwerende Umstände, so können Geld- und Arreststrafen auch nebeneinander verhängt werden.
+§ 3. (1) Wer einem Verbot des § 1 zuwiderhandelt, begeht eine Verwaltungsübertretung und ist von der Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, von der Landespolizeidirektion, mit Geldstrafe bis zu 10 000 Euro oder mit Freiheitsstrafe bis zu einem Monat zu bestrafen. Wer bereits einmal rechtskräftig nach dieser Bestimmung bestraft wurde, ist mit Geldstrafe bis zu 20 000 Euro oder mit Freiheitsstrafe bis zu sechs Wochen zu bestrafen. Überwiegen erschwerende Umstände, so können Geld- und Freiheitsstrafen auch nebeneinander verhängt werden.
 (2) Abzeichen, die den Gegenstand einer strafbaren Handlung im Sinne des § 1 bilden, sind, soweit dies nach der Beschaffenheit der Abzeichen möglich ist, für verfallen zu erklären.
 (3) Der Versuch ist strafbar.
+(4) Die Behörden haben rechtskräftige Straferkenntnisse nach Abs. 1 den Sicherheitsbehörden für Zwecke der Sicherheitspolizei zu übermitteln, soweit diese deren Inhalt zur Erfüllung ihrer gesetzmäßigen Aufgaben benötigen.
+(5) Ist ein gerichtliches Strafverfahren wegen einer Zuwiderhandlung gegen das Verbot des § 1 anders als durch Rücktritt von der Verfolgung (Diversion) oder durch rechtskräftigen Schuldspruch beendet worden, so ist dies der Behörde mitzuteilen. Die Mitteilung obliegt im Fall der Einstellung des Ermittlungsverfahrens der Staatsanwaltschaft, in allen anderen Fällen dem Gericht.
+(6) Die Zeit von der Erstattung der Strafanzeige wegen einer Zuwiderhandlung gegen das Verbot des § 1 bis zum Einlangen der Mitteilung gemäß Abs. 5 bei der Behörde ist in die Verjährungsfrist (§ 31 Abs. 1 VStG) nicht einzurechnen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR12058753","since":"1960-04-16"} -->
+<!-- {"label":"§ 4","id":"NOR40258121","since":"2024-01-01","amended_by":"BGBl. I Nr. 177/2023"} -->
 
-§ 4. Mit der Vollziehung dieses Bundesgesetzes ist das Bundesministerium für Inneres betraut.
+§ 4. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Inneres betraut.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40258122","since":"2023-12-31","amended_by":"BGBl. I Nr. 177/2023"} -->
