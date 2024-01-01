@@ -255,9 +255,8 @@ mit der Sorgfalt eines ordentlichen Unternehmers aufzubewahren, soweit nicht nac
 (3) Landwirte, bei denen das Mindestmaß an landwirtschaftlicher Aktivität nicht durch einen in § 6d Abs. 9 Z 1 oder 2 MOG 2021 genannten Nachweis belegt werden kann, gelten als aktive Landwirte, wenn sie
 - 1. im vorangegangenen Antragsjahr Direktzahlungen von höchstens 5 000 € erhalten haben,
 - 2. als juristische Personen und Personengesellschaften mit gepachteten Flächen einen landwirtschaftlichen Einheitswert vorweisen können,
-- 3. als neu geschaffene juristische Person oder Personengesellschaft anhand der Steuererklärung oder anhand gepachteter Flächen die landwirtschaftliche Aktivität belegen können,
-- 4. als Landwirt mit Hauptbetriebssitz in einem anderen Mitgliedstaat den im betreffenden Mitgliedstaat maßgeblichen Nachweis vorlegen können oder
-- 5. mindestens 1,5 ha landwirtschaftliche Fläche durch Anbau landwirtschaftlicher Kulturen bewirtschaften oder lediglich Almverantwortliche für gemeinsam gealpte Tiere sind, sofern sie aufgrund der Umstände des Einzelfalls auch nicht von den Z 1 bis 4 erfasst sind.
+- 3. anhand der Steuererklärung oder damit gleichwertiger Unterlagen die landwirtschaftliche Aktivität belegen können oder
+- 4. mindestens 1,5 ha landwirtschaftliche Fläche durch Anbau landwirtschaftlicher Kulturen oder Beweidung bewirtschaften oder lediglich Almverantwortliche für gemeinsam gealpte Tiere sind, sofern sie aufgrund der Umstände des Einzelfalls auch nicht von den Z 1 bis 3 erfasst sind und durch weitere Belege nachweisen können, dass sie landwirtschaftlich tätig sind.
 (4) Die Umrechnung in raufutterverzehrende Großvieheinheiten (RGVE) wird folgendermaßen vorgenommen:
 - 1. Rinder ab 2 Jahren 1,00 RGVE
 - 2. Rinder ab ½ Jahr bis 2 Jahre 0,60 RGVE
@@ -2856,8 +2855,8 @@ Für die in Anhang III der Verordnung (EU) 2021/2115 genannten GLÖZ-Standards g
 Die Verpflichtung, das Dauergrünlandverhältnis gegenüber dem Referenzjahr 2018 um nicht mehr als 5% absinken zu lassen, findet auf Ebene des Bundesgebiets Anwendung.
 **GLÖZ 2:**
 Als Feuchtgebiete und Torfflächen gelten Flächen, die gemäß elektronischer Bodenkarte bzw. überarbeitetem nationalem Feuchtgebietsinventar zum Stichtag 6. Dezember 2021 als
-- 1. Moorböden oder
-- 2. Schwarzerdeböden mit einem Wasserverhältnis von feucht bis nass
+- 1. Moorböden sowie
+- 2. Schwarzerdeböden und Auböden mit einem Wasserverhältnis von feucht bis nass
 ausgewiesen sind.
 Auf Dauergrünland werden Flächen berücksichtigt, die im Referenzjahr 2021 als Hutweiden, Streuwiesen, Almen, Bergmähder oder ein- und zweimähdige Wiesen beantragt wurden.
 Auf diesen Flächen ist nicht zulässig:
@@ -2910,7 +2909,7 @@ Landwirte, die über mehr als 10 ha Ackerfläche verfügen, haben
   - a) auf einem Ackerflächenanteil von mindestens 30% einen jährlichen Wechsel der Hauptkultur sowie
   - b) auf allen Ackerflächen spätestens nach drei Jahren einen Wechsel der Hauptkultur
 sicherzustellen.
-Davon ausgenommen sind folgende Kulturen: Brachefläche, Ackerflächen, die für die Erzeugung von Gras oder anderen Grünfutterpflanzen genutzt werden, Saatmais, mehrjährige Kulturen, Leguminosen sowie Flächen mit Gräsersaatgutvermehrung.
+Davon ausgenommen sind folgende Kulturen: Brachefläche, Ackerflächen, die für die Erzeugung von Gras oder anderen Grünfutterpflanzen genutzt werden, Saatmais, mehrjährige Kulturen, mehrjährige Leguminosen sowie Flächen mit Gräsersaatgutvermehrung.
 Von diesem Standard ausgenommen sind Landwirte,
 - 1. bei denen mehr als 75% des Ackerlandes für die Erzeugung von Gras oder anderen Grünfutterpflanzen genutzt wird, brachliegendes Land ist, dem Anbau von Leguminosen oder einer Kombination dieser Nutzungen dient,
 - 2. deren Dauergrünlandanteil an den gesamten landwirtschaftlich genutzten Flächen mehr als 75% beträgt oder
@@ -2922,10 +2921,10 @@ Für das Antragsjahr 2023 ist das Erfordernis des jährlichen Wechsels der Haupt
   - a) brachliegende Flächen,
   - b) Landschaftselemente gemäß Z 2 auf Ackerflächen oder in einem Ausmaß von mindestens 25% des Umfangs direkt an Ackerflächen angrenzend oder
   - c) gemäß GLÖZ 4 Z 2 festgelegte Pufferstreifen auf Ackerflächen und ganzjährigem Nutzungsverbot.
-Für brachliegende Flächen gemäß lit. a gilt ein ganzjähriges Nutzungs-, Dünge- und Pflanzenschutzmittelverbot bzw. bei einjährigen Brachen ein Pflanzenschutzmittelverbot bis zum Umbruch, wobei die Beseitigung nur mit mechanischen Methoden erfolgen darf. Für die Mindestbewirtschaftung sind die Vorgaben des § 20 Abs. 2 und 3 in Verbindung mit § 25 Abs. 3 Z 10 maßgeblich, wobei die Anlage spätestens am 15. Mai zu erfolgen hat und eine Selbstbegrünung zulässig ist. Auf 50% der brachliegenden Flächen dürfen frühestens mit 1. August Pflegemaßnahmen gesetzt werden. Ein Umbruch kann frühestens nach dem 31. Juli erfolgen, wenn dies zum Anbau einer Winterung oder Zwischenfrucht erforderlich ist. Nach dem 15. September ist der Umbruch auch für andere Nutzungszwecke zulässig.
+Für brachliegende Flächen gemäß lit. a gilt ein ganzjähriges Nutzungs-, Dünge- und Pflanzenschutzmittelverbot bzw. bei einjährigen Brachen ein Dünge- und Pflanzenschutzmittelverbot bis zum Umbruch, wobei die Beseitigung nur mit mechanischen Methoden erfolgen darf. Für die Mindestbewirtschaftung sind die Vorgaben des § 20 Abs. 2 und 3 in Verbindung mit § 25 Abs. 3 Z 10 maßgeblich, wobei die Anlage spätestens am 15. Mai zu erfolgen hat und eine Selbstbegrünung zulässig ist. Auf 50% der brachliegenden Flächen dürfen frühestens mit 1. August Pflegemaßnahmen gesetzt werden. Ein Umbruch kann frühestens nach dem 31. Juli erfolgen, wenn dies zum Anbau einer Winterung oder Zwischenfrucht erforderlich ist. Ab dem 15. September ist der Umbruch auch für andere Nutzungszwecke zulässig.
 Für das Antragsjahr 2023 können die in lit. a genannten brachliegenden Flächen, soweit diese Flächen nicht bereits in den Antragsjahren 2021 und 2022 als brachliegende Flächen ausgewiesen waren, für den Anbau von Getreide (ausgenommen Mais), Leguminosen (ausgenommen Soja) und Sonnenblumen genutzt werden. Ebenso kann der Aufwuchs der in lit. a genannten brachliegenden Flächen für Mahd oder Beweidung genutzt werden.
 Von diesem Standard ausgenommen sind Landwirte, deren Dauergrünlandanteil an den gesamten landwirtschaftlich genutzten Flächen mehr als 75% beträgt, oder bei denen mehr als 75% des Ackerlandes für die Erzeugung von Gras oder anderen Grünfutterpflanzen genutzt wird, brachliegendes Land ist, dem Anbau von Leguminosen oder einer Kombination dieser Nutzungen dient.
-- 2. Landschaftselemente dürfen – unabhängig davon, ob sie sich auf Ackerland, Dauer-und Spezialkulturflächen, Weinflächen oder Grünland befinden – nicht ohne vorherige Genehmigung durch die zuständige Naturschutzbehörde beseitigt werden. Folgende als Punkt oder Polygon erfasste Elemente, die sich auf Referenzflächen – ausgenommen auf Flächen, auf denen das Pro-rata-System angewendet wird – befinden, an eine solche unmittelbar angrenzen oder in einem Abstand von höchstens 5 m zu einer landwirtschaftlichen Fläche liegen, kommen als Landschaftselemente in Betracht:
+- 2. Landschaftselemente dürfen – unabhängig davon, ob sie sich auf Ackerland, Dauer-und Spezialkulturflächen, Weinflächen oder Grünland befinden – nicht ohne vorheriges schriftliches Einvernehmen mit der für Naturschutz zuständigen Stelle des Landes beseitigt werden. Folgende als Punkt oder Polygon erfasste Elemente, die sich auf Referenzflächen – ausgenommen auf Flächen, auf denen das Pro-rata-System angewendet wird – befinden, an eine solche unmittelbar angrenzen oder in einem Abstand von höchstens 5 m zu einer landwirtschaftlichen Fläche liegen, kommen als Landschaftselemente in Betracht:
 | Größe | Typ | Zusatzkriterium | Erfassung |
 | ≥ 50 m² | Hecke/Ufergehölz | Länge: ≥ 20 m Breite: ≥ 2 m bis ≤ 10 m im Ø | Polygon |
 | ≥ 50 m² | Graben/Uferrandstreifen |
