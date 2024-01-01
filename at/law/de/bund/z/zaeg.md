@@ -515,21 +515,23 @@ beschränkt werden.
 (7) Soweit in diesem Bundesgesetz auf Angehörige des zahnärztlichen Berufs abgestellt wird, sind die jeweiligen Bestimmungen auf Gruppenpraxen gegebenenfalls anzuwenden.
 
 ## § 26a
-<!-- {"label":"§ 26a","id":"NOR40215282","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 26a","id":"NOR40258721","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Gründung von Gruppenpraxen**
 § 26a. (1) Die Gründung einer Gruppenpraxis setzt die
 - 1. Eintragung in das Firmenbuch und
 - 2. Zulassung durch den/die Landeshauptmann/Landeshauptfrau gemäß § 26b, sofern nicht
-  - a) jeder/jede Gesellschafter/Gesellschafterin bereits einen Einzelvertrag mit der Österreichischen Gesundheitskasse hat oder die zu gründende Gruppenpraxis bereits im Stellenplan vorgesehen ist und die Voraussetzungen des Abs. 2 einschließlich der nachweislichen Befassung der Landesgesundheitsplattform im Rahmen eines Ausschusses vorliegen oder
-  - b) die Gruppenpraxis ausschließlich sozialversicherungsrechtlich nicht erstattungsfähige Leistungen zu erbringen beabsichtigt,
+  - a) jeder/jede Gesellschafter/Gesellschafterin bereits einen Einzelvertrag mit der Österreichischen Gesundheitskasse hat oder die zu gründende Gruppenpraxis bereits im Stellenplan vorgesehen ist und die Voraussetzungen des Abs. 2 einschließlich der nachweislichen Befassung des Landesgesundheitsfonds vorliegen oder
+  - b) die Gruppenpraxis ausschließlich sozialversicherungsrechtlich nicht erstattungsfähige Leistungen zu erbringen beabsichtigt oder
+  - c) der verfahrensgegenständliche Leistungsumfang sowie das Einzugsgebiet in den Verordnungen gemäß § 23 oder § 24 des Bundesgesetzes zur partnerschaftlichen Zielsteuerung-Gesundheit, BGBl. I Nr. 26/2017, in der Fassung des Bundesgesetzes BGBl. I Nr. 191/2023 (Gesundheits-Zielsteuerungsgesetz), geregelt ist,
 voraus.
-(2) Die Gründung einer Gruppenpraxis gemäß Abs. 1 Z 2 lit. a hat nach Maßgabe des Regionalen Strukturplans Gesundheit (RSG) zu erfolgen und bedarf einer schriftlichen Anzeige an den/die zuständigen/zuständige Landeshauptmann/Landeshauptfrau über eine wechselseitige schriftliche Zusage zwischen der Gesellschaft oder Vorgesellschaft und der Österreichischen Gesundheitskasse über einen unter Bedachtnahme auf den jeweiligen RSG abzuschließenden Gruppenpraxis-Einzelvertrag (§ 342a ASVG in Verbindung mit § 342 ASVG) hinsichtlich des Leistungsangebots (Leistungsvolumen einschließlich Personalausstattung, Leistungsspektrum und Öffnungszeiten unter Berücksichtigung von Tagesrand- und Nachtzeiten, Sams-, Sonn- und Feiertagen sowie erforderlichenfalls Bereitschaftszeiten). Mit der Anzeige hat der/die Landeshauptmann/Landeshauptfrau unverzüglich die jeweilige Landesgesundheitsplattform im Rahmen eines Ausschusses zu befassen. Die Gründung einer Gruppenpraxis, die im Stellenplan bereits vorgesehen ist, deren Gesellschafter aber nicht bereits über einen Einzelvertrag mit der Österreichischen Gesundheitskasse verfügen (Abs. 1 Z 2 lit. a zweiter Satzteil), ist überdies der gesetzlichen Interessenvertretung privater Krankenanstalten des betreffenden Bundeslandes anzuzeigen.
+(2) Die Gründung einer Gruppenpraxis gemäß Abs. 1 Z 2 lit. a hat nach Maßgabe des Regionalen Strukturplans Gesundheit (RSG) zu erfolgen und bedarf einer schriftlichen Anzeige an den/die zuständigen/zuständige Landeshauptmann/Landeshauptfrau über eine wechselseitige schriftliche Zusage zwischen der Gesellschaft oder Vorgesellschaft und der Österreichischen Gesundheitskasse über einen unter Bedachtnahme auf den jeweiligen RSG abzuschließenden Gruppenpraxis-Einzelvertrag (§ 342a ASVG in Verbindung mit § 342 ASVG) hinsichtlich des Leistungsangebots (Leistungsvolumen einschließlich Personalausstattung, Leistungsspektrum und Öffnungszeiten unter Berücksichtigung von Tagesrand- und Nachtzeiten, Sams-, Sonn- und Feiertagen sowie erforderlichenfalls Bereitschaftszeiten). Mit der Anzeige hat der/die Landeshauptmann/Landeshauptfrau unverzüglich den jeweiligen Landesgesundheitsfonds zu befassen. Die Gründung einer Gruppenpraxis, die im Stellenplan bereits vorgesehen ist, deren Gesellschafter aber nicht bereits über einen Einzelvertrag mit der Österreichischen Gesundheitskasse verfügen (Abs. 1 Z 2 lit. a zweiter Satzteil), ist überdies der gesetzlichen Interessenvertretung privater Krankenanstalten des betreffenden Bundeslandes anzuzeigen.
 (3) Die Gruppenpraxis darf ihre zahnärztliche Tätigkeit nur nach Eintragung in die Zahnärzteliste, die gegebenenfalls erst nach Zulassung gemäß § 26b erfolgen darf, aufnehmen.
 (4) Wenn eine Gruppenpraxis gemäß Abs. 1 Z 2 lit. b sozialversicherungsrechtlich erstattungsfähige Leistungen erbringt, sind diesbezüglich geschlossene Behandlungsverträge hinsichtlich des Honorars nichtig, worüber der/die Patient/Patientin vor Inanspruchnahme der Leistung nachweislich aufzuklären ist. Gleiches gilt, wenn eine Gruppenpraxis gemäß Abs. 1 Z 2 lit. a oder eine gemäß § 26b zugelassene Gruppenpraxis über das zugelassene Leistungsangebot hinaus sozialversicherungsrechtlich erstattungsfähige Leistungen erbringt.
+(5) Die Gründung einer Gruppenpraxis gemäß Abs. 1 Z 2 lit. c hat nach Maßgabe des jeweiligen Regionalen Strukturplans Gesundheit (RSG) zu erfolgen und bedarf einer schriftlichen Anzeige an den zuständigen Landeshauptmann über eine wechselseitige schriftliche Zusage zwischen der Gesellschaft oder Vorgesellschaft und der Österreichischen Gesundheitskasse über einen unter Bedachtnahme auf den jeweiligen RSG abzuschließenden Gruppenpraxis-Einzelvertrag (§ 343d ASVG in Verbindung mit § 342a ASVG in Verbindung mit § 342 ASVG) hinsichtlich des Leistungsangebots (Leistungsvolumen einschließlich Personalausstattung, Leistungsspektrum und Öffnungszeiten unter Berücksichtigung von Tagesrand- und Nachtzeiten, Sams-, Sonn- und Feiertagen sowie erforderlichenfalls Bereitschaftszeiten). Mit der Anzeige hat der/die Landeshauptmann/Landeshauptfrau unverzüglich den jeweiligen Landesgesundheitsfonds zu befassen.
 
 ## § 26b
-<!-- {"label":"§ 26b","id":"NOR40150101","since":"2014-01-01","amended_by":"BGBl. I Nr. 80/2013"} -->
+<!-- {"label":"§ 26b","id":"NOR40258722","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Zulassungsverfahren für Gruppenpraxen im Rahmen der ambulanten öffentlichen Gesundheitsversorgung**
 § 26b. (1) Der/Die Landeshauptmann/Landeshauptfrau hat auf Antrag einer Gesellschaft oder Vorgesellschaft, die die Gründung einer Gruppenpraxis gemäß § 26a beabsichtigt, zur Wahrung der Zielsetzung der
@@ -539,8 +541,9 @@ diese als Gruppenpraxis zur Leistungserbringung im Rahmen der ambulanten öffent
 (2) Eine Gesellschaft oder Vorgesellschaft ist als Gruppenpraxis zuzulassen, wenn unter Berücksichtigung der Ergebnisse der Planungen des jeweiligen RSG hinsichtlich
 - 1. der örtlichen Verhältnisse (regionale rurale oder urbane Bevölkerungsstruktur und Besiedlungsdichte) und der für die ambulante öffentliche Gesundheitsversorgung bedeutsamen Verkehrsverbindungen,
 - 2. des Inanspruchnahmeverhaltens und der Auslastung von bestehenden Leistungsanbietern, die sozialversicherungsrechtlich erstattungsfähige Leistungen erbringen, durch Patienten/Patientinnen,
-- 3. der durchschnittlichen Belastung bestehender Leistungsanbieter gemäß Z 2 sowie
-- 4. der Entwicklungstendenzen in der Zahnmedizin.
+- 3. der durchschnittlichen Belastung bestehender Leistungsanbieter gemäß Z 2,
+- 4. Öffnungszeiten bestehender Leistungsanbieter gemäß Z 2, insbesondere an Tagesrandzeiten und an Wochenenden, sowie
+- 5. der Entwicklungstendenzen in der Zahnmedizin.
 eine wesentliche Verbesserung des Versorgungsangebots im Einzugsgebiet erreicht werden kann.
 (3) Der/Die Landeshauptmann/Landeshauptfrau hat im Rahmen des Zulassungsverfahrens
 - 1. ein Gutachten der Gesundheit Österreich GmbH oder eines vergleichbaren Planungsinstituts einzuholen sowie
@@ -1360,7 +1363,7 @@ zuwiderhandelt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe
 (6) Auch der Versuch gemäß Abs. 1 bis 5 ist strafbar.
 
 ## § 90
-<!-- {"label":"§ 90","id":"NOR40250660","since":"2023-02-28","amended_by":"BGBl. I Nr. 18/2023"} -->
+<!-- {"label":"§ 90","id":"NOR40258723","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Inkrafttreten**
 § 90. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2006 in Kraft.
@@ -1391,6 +1394,7 @@ außer Kraft.
 (15) § 22 Abs. 3 tritt mit Ablauf des 30. Juni 2026 außer Kraft.
 (16) § 2 Z 3 und 4, § 3 Abs. 5 Z 6a und § 11 Abs. 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (17) Das Inhaltsverzeichnis, § 5 Abs. 1a und 3, § 9 Abs. 1c, 2 und 4, § 11 Abs. 2 Z 5a und Abs. 5 Z 1a, § 15 Abs. 2 Z 3, § 31 Abs. 3 Z 1, der 6a. Abschnitt des 1. Hauptstücks samt Überschrift, § 54 Abs. 2a und Abs. 3 Z 2 sowie § 91 in der Fassung des Bundesgesetzes 18/2023 treten mit 1. September 2023 in Kraft. Verordnungen gemäß § 9 Abs. 2, § 42b Abs. 2 und § 42c Abs. 2 in der Fassung des Bundesgesetzes 18/2023 können bereits ab dem der Kundmachung des BGBl. I Nr. 18/2023 folgenden Tag erlassen werden und treten frühestens mit 1. September 2023 in Kraft.
+(18) § 26a Abs. 1 Z 2 und Abs. 2 und 5 sowie § 26b Abs. 2 Z 3 bis 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 191/2023 treten mit 1. Jänner 2024 in Kraft.
 
 ## § 91
 <!-- {"label":"§ 91","id":"NOR40250661","since":"2023-09-01","amended_by":"BGBl. I Nr. 18/2023"} -->
