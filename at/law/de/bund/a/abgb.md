@@ -395,27 +395,27 @@ language_status: "official"
 § 143. Mutter ist die Frau, die das Kind geboren hat.
 
 ## § 144
-<!-- {"label":"§ 144","id":"NOR40168340","since":"2015-01-01"} -->
+<!-- {"label":"§ 144","id":"NOR40258355","since":"2024-01-01","amended_by":"BGBl. I Nr. 180/2023"} -->
 
-**c) Abstammung vom Vater**
+**c) Abstammung**
 **Abstammung vom Vater und vom anderen Elternteil**
 § 144. (1) Vater des Kindes ist der Mann,
-- 1. der mit der Mutter im Zeitpunkt der Geburt des Kindes verheiratet ist oder als Ehemann der Mutter nicht früher als 300 Tage vor der Geburt des Kindes verstorben ist oder
-- 2. der die Vaterschaft anerkannt hat oder
+- 1. der mit der Mutter im Zeitpunkt der Geburt des Kindes verheiratet oder in eingetragener Partnerschaft verbunden ist oder als Ehemann oder eingetragener Partner der Mutter nicht früher als 300 Tage vor der Geburt des Kindes verstorben ist oder
+- 2. der die Vaterschaft vor oder nach der Geburt des Kindes anerkannt hat oder
 - 3. dessen Vaterschaft gerichtlich festgestellt ist.
-- (2) Ist an der Mutter innerhalb von nicht mehr als 300 und nicht weniger als 180 Tagen vor der Geburt eine medizinisch unterstützte Fortpflanzung durchgeführt worden, so ist die Frau Elternteil,
-- 1. die mit der Mutter im Zeitpunkt der Geburt des Kindes in eingetragener Partnerschaft verbunden ist oder als eingetragene Partnerin der Mutter nicht früher als 300 Tage vor der Geburt des Kindes verstorben ist oder
-- 2. die die Elternschaft anerkannt hat oder
+(2) Soweit Absatz 1 nicht anwendbar ist, ist anderer Elternteil die Frau oder andere Person,
+- 1. die mit der Mutter im Zeitpunkt der Geburt des Kindes verheiratet oder in eingetragener Partnerschaft verbunden ist oder die als Ehepartner oder eingetragener Partner nicht früher als 300 Tage vor der Geburt des Kindes verstorben ist oder
+- 2. die die Elternschaft vor oder nach der Geburt des Kindes anerkannt hat oder
 - 3. deren Elternschaft gerichtlich festgestellt ist.
-(3) Auf diese Frau sind die auf den Vater und die Vaterschaft Bezug nehmenden Bestimmungen in diesem Gesetz und anderen bundesgesetzlichen Vorschriften sinngemäß anzuwenden. Gelten im Verhältnis der Eltern zu ihrem Kind und zwischen den Eltern besondere Rechte und Pflichten, so kommen diese gleichermaßen zur Anwendung.
-(4) Würden nach Abs. 1 Z 1 mehrere Männer als Vater in Betracht kommen, so ist derjenige von ihnen Vater, der mit der Mutter zuletzt die Ehe geschlossen hat. Würden nach Abs. 2 Z 1 mehrere Frauen in Betracht kommen, so ist diejenige von ihnen Elternteil, die mit der Mutter zuletzt die eingetragene Partnerschaft begründet hat.
+(3) Auf den anderen Elternteil sind die auf den Vater und die Vaterschaft Bezug nehmenden Bestimmungen in diesem Gesetz und anderen bundesgesetzlichen Vorschriften sinngemäß anzuwenden. Gelten im Verhältnis der Eltern zu ihrem Kind und zwischen den Eltern besondere Rechte und Pflichten, so kommen diese gleichermaßen zur Anwendung.
+(4) Kommen nach Abs. 1 Z 1 oder Abs. 2 Z 1 mehrere Personen als Vater oder anderer Elternteil in Betracht, so ist Vater oder anderer Elternteil, wer mit der Mutter zuletzt die Ehe geschlossen oder die eingetragene Partnerschaft begründet hat.
 
 ## § 145
-<!-- {"label":"§ 145","id":"NOR40168342","since":"2015-02-24","amended_by":"BGBl. I Nr. 35/2015"} -->
+<!-- {"label":"§ 145","id":"NOR40258356","since":"2024-01-01","amended_by":"BGBl. I Nr. 180/2023"} -->
 
 **Anerkenntnis des Vaters und des anderen Elternteils**
-§ 145. (1) Die Vaterschaft oder Elternschaft wird durch persönliche Erklärung in inländischer öffentlicher oder öffentlich-beglaubigter Urkunde anerkannt. Dem Anerkenntnis der Elternschaft ist ein Nachweis über die an der Mutter durchgeführte medizinisch unterstützte Fortpflanzung (§ 144 Abs. 2) beizulegen. Das Anerkenntnis wirkt ab dem Zeitpunkt der Erklärung, sofern die Urkunde oder ihre öffentlich-beglaubigte Abschrift mit den nötigen Nachweisen dem Standesbeamten zukommt.
-(2) Das Anerkenntnis soll eine genaue Bezeichnung des Anerkennenden, der Mutter und des Kindes, sofern es bereits geboren ist, enthalten.
+§ 145. (1) Die Vaterschaft oder Elternschaft wird durch persönliche Erklärung in inländischer öffentlicher oder öffentlich-beglaubigter Urkunde anerkannt. Das Anerkenntnis wirkt ab dem Zeitpunkt der Erklärung, sofern die Urkunde oder ihre öffentlich-beglaubigte Abschrift dem Standesbeamten zukommt.
+(2) Das Anerkenntnis soll eine genaue Bezeichnung der anerkennenden Person, der Mutter und des Kindes, sofern es bereits geboren ist, enthalten.
 (3) Für Zustimmungen zum Anerkenntnis gelten die Abs. 1 und 2 entsprechend.
 
 ## § 146
@@ -433,13 +433,15 @@ language_status: "official"
 (4) Für die Zustimmung des minderjährigen Kindes ist der Kinder- und Jugendhilfeträger gesetzlicher Vertreter des Kindes.
 
 ## § 148
-<!-- {"label":"§ 148","id":"NOR40146735","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
+<!-- {"label":"§ 148","id":"NOR40258357","since":"2024-01-01","amended_by":"BGBl. I Nr. 180/2023"} -->
 
 **Gerichtliche Feststellung der Vaterschaft**
 § 148. (1) Als Vater hat das Gericht den Mann festzustellen, von dem das Kind abstammt. Der Antrag kann vom Kind gegen den Mann oder von diesem gegen das Kind gestellt werden.
 (2) Auf Antrag des Kindes kann der Mann als Vater festgestellt werden, welcher der Mutter innerhalb von nicht mehr als 300 und nicht weniger als 180 Tagen vor der Geburt beigewohnt hat oder mit dessen Samen an der Mutter in diesem Zeitraum eine medizinisch unterstützte Fortpflanzung durchgeführt worden ist, es sei denn, er weist nach, dass das Kind nicht von ihm abstammt. Eine solche Feststellung ist nach Ablauf von zwei Jahren nach dem Tod des Mannes nicht mehr möglich, es sei denn, das Kind weist nach, dass ihm der Beweis nach Abs. 1 aus Gründen auf Seiten des Mannes nicht gelingt.
 (3) Ist an der Mutter innerhalb der im Abs. 2 genannten Frist eine medizinisch unterstützte Fortpflanzung mit dem Samen eines Dritten durchgeführt worden, so ist als Vater der Mann festzustellen, der dieser medizinisch unterstützten Fortpflanzung in Form eines Notariatsakts zugestimmt hat, es sei denn, er weist nach, dass das Kind nicht durch diese medizinisch unterstützte Fortpflanzung gezeugt worden ist.
+(3a) Ist an der Mutter innerhalb der in Abs. 2 genannten Frist eine nicht-medizinisch unterstützte Fortpflanzung mit dem Samen eines Dritten durchgeführt worden, so ist als Vater der Mann festzustellen, der als Ehegatte oder eingetragener Partner dieser nicht-medizinisch unterstützten Fortpflanzung zugestimmt hat, es sei denn, er weist nach, dass das Kind nicht durch diese nicht-medizinisch unterstützte Fortpflanzung gezeugt worden ist.
 (4) Ein Dritter, dessen Samen für eine medizinisch unterstützte Fortpflanzung verwendet wird, kann nicht als Vater des mit seinem Samen gezeugten Kindes festgestellt werden. Dritter ist, wer seinen Samen einer für medizinisch unterstützte Fortpflanzungen zugelassenen Krankenanstalt mit dem Willen überlässt, nicht selbst als Vater eines mit diesem Samen gezeugten Kindes festgestellt zu werden.
+(5) Ein Dritter, dessen Samen für eine nicht-medizinisch unterstützte Fortpflanzung verwendet wird, kann nicht als Vater des mit seinem Samen gezeugten Kindes festgestellt werden, wenn die Person, die mit der Mutter verheiratet oder in eingetragener Partnerschaft verbunden ist, der nicht-medizinisch unterstützten Fortpflanzung zugestimmt hat.
 
 ## § 149
 <!-- {"label":"§ 149","id":"NOR40192981","since":"2017-04-26","amended_by":"BGBl. I Nr. 59/2017"} -->
@@ -465,6 +467,11 @@ language_status: "official"
 
 § 152. Hat der Ehemann der Mutter einer medizinisch unterstützten Fortpflanzung mit dem Samen eines Dritten in Form eines Notariatsakts zugestimmt, so kann nicht die Feststellung begehrt werden, dass das mit dem Samen des Dritten gezeugte Kind nicht vom Ehemann der Mutter abstammt.
 
+## § 152a
+<!-- {"label":"§ 152a","id":"NOR40258359","since":"2024-01-01","amended_by":"BGBl. I Nr. 180/2023"} -->
+
+§ 152a. Hat die Person, die mit der Mutter zu den in § 144 Abs. 1 und 2 angegebenen Zeitpunkten verheiratet ist oder in eingetragener Partnerschaft lebt, einer nicht-medizinisch unterstützten Fortpflanzung mit dem Samen einer dritten Person zugestimmt, so kann nicht die Feststellung begehrt werden, dass das mit dem Samen des Dritten gezeugte Kind nicht von ihr abstammt.
+
 ## § 153
 <!-- {"label":"§ 153","id":"NOR40192982","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
 
@@ -473,18 +480,26 @@ language_status: "official"
 (3) Später als 30 Jahre nach der Geburt des Kindes oder nach einer Änderung der Abstammung kann nur das Kind die Feststellung der Nichtabstammung begehren.
 
 ## § 154
-<!-- {"label":"§ 154","id":"NOR40192983","since":"2018-07-01","amended_by":"BGBl. I Nr. 59/2017"} -->
+<!-- {"label":"§ 154","id":"NOR40258358","since":"2024-01-01","amended_by":"BGBl. I Nr. 180/2023"} -->
 
 **Rechtsunwirksamerklärung des Vaterschaftsanerkenntnisses**
 § 154. (1) Das Gericht hat das Anerkenntnis für rechtsunwirksam zu erklären
 - 1. von Amts wegen, wenn
   - a) das Anerkenntnis oder – im Fall des § 147 Abs. 2 – die Zustimmung des Kindes oder die Bezeichnung des Anerkennenden als Vater durch die Mutter nicht den Formvorschriften entspricht oder
   - b) der Anerkennende oder – im Fall des § 147 Abs. 2 – die Mutter oder das Kind nicht entscheidungsfähig war oder der gesetzliche Vertreter des Kindes nicht zugestimmt hat, es sei denn, dass der Mangel der gesetzlichen Vertretung nachträglich behoben wurde oder dass der Anerkennende nach Erreichen der Entscheidungsfähigkeit sein Anerkenntnis gebilligt hat;
-- 2. aufgrund eines Widerspruchs, es sei denn, es ist erwiesen, dass das Kind vom Anerkennenden abstammt oder – wenn das Kind durch eine medizinisch unterstützte Fortpflanzung mit dem Samen eines Dritten gezeugt worden ist – dass der Anerkennende dem in Form eines Notariatsakts zugestimmt hat;
+- 2. aufgrund eines Widerspruchs, es sei denn, es ist erwiesen, dass das Kind vom Anerkennenden abstammt oder – wenn das Kind mit dem Samen eines Dritten gezeugt wurde – dass der Anerkennende dem zugestimmt hat, im Fall einer medizinisch unterstützten Fortpflanzung in Form eines Notariatsakts;
 - 3. auf Antrag des Anerkennenden, wenn er beweist,
-  - a) dass sein Anerkenntnis durch List, ungerechte und gegründete Furcht oder Irrtum darüber veranlasst worden ist, dass das Kind von ihm abstammt oder dass an der Mutter eine medizinisch unterstützte Fortpflanzung mit seinem Samen oder mit seiner Zustimmung mit dem Samen eines Dritten vorgenommen wurde oder
+  - a. dass sein Anerkenntnis durch List, ungerechte und gegründete Furcht oder Irrtum darüber veranlasst worden ist, dass das Kind von ihm abstammt oder dass an der Mutter eine medizinisch unterstützte Fortpflanzung mit seinem Samen oder eine (nicht-)medizinisch unterstützte Fortpflanzung mit seiner Zustimmung mit dem Samen eines Dritten vorgenommen wurde oder
   - b) dass das Kind nicht von ihm abstammt und er erst nachträglich von Umständen Kenntnis erlangt hat, die für die Nichtabstammung des Kindes sprechen.
 (2) Der Antrag nach Abs. 1 Z 3 kann längstens bis zum Ablauf von zwei Jahren nach Entdeckung der Täuschung, des Irrtums oder der genannten Umstände oder nach Wegfall der Zwangslage erhoben werden. Die Frist beginnt frühestens mit der Geburt des Kindes.
+
+## § 154a
+<!-- {"label":"§ 154a","id":"NOR40258360","since":"2024-01-01","amended_by":"BGBl. I Nr. 180/2023"} -->
+
+**Nicht-medizinisch unterstützte Fortpflanzung**
+§ 154a. (1) Eine nicht-medizinisch unterstützte Fortpflanzung ist die Anwendung von nicht von § 1 Abs. 2 FMedG, BGBl. Nr. 275/1992, erfassten Methoden zur Herbeiführung einer Schwangerschaft mit dem Samen einer dritten Person, die ihren Samen wissentlich zu diesem Zweck überlässt.
+(2) Es ist ratsam, aber nicht zwingend notwendig, dass die Mutter und die zustimmende Person die Identität des Samenspenders kennen und dass sie diese oder Informationen zur Identifizierbarkeit schriftlich festhalten.
+(3) Die § 16 und § 22 Abs. 1 Z 4 und Abs. 2 Z 1 sowie § 25 FMedG sind auf jede nicht-medizinisch unterstützte Fortpflanzung sinngemäß anzuwenden.
 
 ## § 155
 <!-- {"label":"§ 155","id":"NOR40146742","since":"2013-02-01","amended_by":"BGBl. I Nr. 15/2013"} -->
