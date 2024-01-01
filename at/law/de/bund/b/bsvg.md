@@ -633,6 +633,14 @@ bei Einheitswerten
 (5) Die Prüfung des Vorliegens der Voraussetzungen erfolgt jeweils zum 1. Juni. Nachträgliche Sachverhaltsänderungen sowie Änderungen der Beitragsgrundlage haben keinen Einfluss auf den Anspruch bzw. die Höhe der Beitragsgutschrift.
 (6) Die Gutschriften sind jeweils im Rahmen der Beitragsvorschreibung für das zweite Quartal auf den Beitragskonten der Betriebsführer flüssig zu machen.
 
+## § 24g
+<!-- {"label":"§ 24g","id":"NOR40259163","since":"2024-01-01","amended_by":"BGBl. I Nr. 189/2023"} -->
+
+**Beitragsübernahme des Bundes für erwerbstätige Pensionsbezieher/innen**
+§ 24g. (1) Wird neben dem Bezug einer Pensionsleistung aus eigener Pensionsversicherung ab dem Monatsersten nach Erreichung des Regelpensionsalters eine die Pflichtversicherung nach diesem Bundesgesetz begründende Erwerbstätigkeit ausgeübt, so trägt der Bund abweichend von § 24 Abs. 2 Z 1 den auf die Pflichtversicherten entfallenden Teil des Beitrages zur Pensionsversicherung bis zum Ausmaß von 10,25% des zweifachen Betrages nach § 5 Abs. 2 ASVG.
+(2) Bei gleichzeitiger Ausübung mehrerer die Pflichtversicherung nach diesem oder einem anderen Bundesgesetz begründenden Erwerbstätigkeiten ist die Beitragsübernahme durch den Bund für den jeweiligen Kalendermonat mit dem Ausmaß nach Abs. 1 begrenzt. Die versicherte Person hat Beitragsteile, die infolge dieser Begrenzung nicht durch die Beitragsübernahme gedeckt sind und auch sonst nicht entrichtet wurden, auf Grund der Vorschreibung durch den zuständigen Versicherungsträger nachzuentrichten. Das Nähere über den für die Vorschreibung der Nachentrichtung zuständigen Versicherungsträger sowie die Nachentrichtung in Teilbeträgen bei Vorliegen berücksichtigungswürdiger Umstände im Sinne des § 72 Abs. 3 ist in den Richtlinien nach § 30a Abs. 1 Z 33 ASVG festzulegen.
+(3) Der Bund hat die von ihm nach Abs. 1 zu tragenden Beitragsteile dem Pensionsversicherungsträger monatlich im erforderlichen Ausmaß unter Bedachtnahme auf die Kassenlage des Bundes zu bevorschussen.
+
 ## § 25
 <!-- {"label":"§ 25","id":"NOR40125262","since":"2011-01-01","amended_by":"BGBl. I Nr. 111/2010"} -->
 
@@ -2268,7 +2276,7 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 <!-- {"label":"§ 134a","id":"NOR40259161","since":"2024-01-01","amended_by":"BGBl. I Nr. 189/2023"} -->
 
 **Erhöhung der Alterspension bei Aufschub der Geltendmachung des Anspruches**
-§ 134a. (1) Anspruch auf erhöhte Alterspension haben Versicherte, die die Alterspension nach § 121 Abs. 1 nicht schon mit der Erreichung des Regelpensionsalters, sondern erst zu einem späteren Zeitpunkt in Anspruch nehmen, wenn vor diesem Zeitpunkt nicht schon ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus der gesetzlichen Pensionsversicherung – ausgenommen Pensionen aus dem Versicherungsfall des Todes – besteht oder bestand. Für je zwölf Monate der späteren Inanspruchnahme der Alterspension gebührt frühestens ab dem Zeitpunkt der Erfüllung der Wartezeit (§ 111) eine Erhöhung um 4,2% der nach § 130 errechneten Leistung. Bleibt ein Rest von weniger als zwölf Monaten, so beträgt das Ausmaß der Erhöhung für jeden Restmonat ein Zwölftel von 4,2%. Die so erhöhte Leistung, mit Ausnahme eines besonderen Steigerungsbetrages, darf höchstens 91,76% der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 113 Abs. 1, 114 Abs. 1, 117) betragen.
+§ 134a. (1) Anspruch auf erhöhte Alterspension haben Versicherte, die die Alterspension nach § 121 Abs. 1 nicht schon mit der Erreichung des Regelpensionsalters, sondern erst zu einem späteren Zeitpunkt in Anspruch nehmen, wenn vor diesem Zeitpunkt nicht schon ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus der gesetzlichen Pensionsversicherung – ausgenommen Pensionen aus dem Versicherungsfall des Todes – besteht oder bestand. Für je zwölf Monate der späteren Inanspruchnahme der Alterspension gebührt frühestens ab dem Zeitpunkt der Erfüllung der Wartezeit (§ 111) eine Erhöhung um 5,1% der nach § 130 errechneten Leistung. Bleibt ein Rest von weniger als zwölf Monaten, so beträgt das Ausmaß der Erhöhung für jeden Restmonat ein Zwölftel von 5,1%. Die so erhöhte Leistung, mit Ausnahme eines besonderen Steigerungsbetrages, darf höchstens 94,28% der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 113 Abs. 1, 114 Abs. 1, 117) betragen.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 145/2003)
 
 ## § 135
@@ -5907,7 +5915,8 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 
 **Schlussbestimmungen zu Art. 6 des Bundesgesetzes BGBl. I Nr. 69/2023**
 § 403. (1) § 374 Abs. 1 in der Fassung der Z 2 des Bundesgesetzes BGBl. I Nr. 69/2023 tritt rückwirkend mit 5. Mai 2023 in Kraft und mit Ablauf des 30. Juni 2023 außer Kraft.
-(2) Die §§ 374 und 374c samt Überschriften in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2023 treten mit 1. Juli 2023 in Kraft und mit Ablauf des 31. Dezember 2023 außer Kraft.
+(2) § 374 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2023 tritt mit 1. Juli 2023 in Kraft und mit Ablauf des 31. März 2024 außer Kraft.
+(2a) § 374c samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2023 tritt mit 1. Juli 2023 in Kraft und mit Ablauf des 31. Jänner 2024 außer Kraft.
 (3) § 378 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2023 tritt mit 1. Juli 2023 in Kraft und mit Ablauf des 31. März 2024 außer Kraft.
 (4) § 374a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 238/2021, § 387a samt Überschrift und § 372 Abs. 1 bis 4 treten mit Ablauf des 30. Juni 2023 außer Kraft.
 (5) Die für die Abrechnung des Kostenersatzes durch den Bund aus dem COVID-19-Krisenbewältigungsfonds nach den §§ 372, 374, 374a, 374b, 374c und 378 erforderlichen Unterlagen und Nachweise sind von der Sozialversicherungsanstalt dem/der Bundesminister/in für Soziales, Gesundheit, Pflege und Konsumentenschutz für die gesetzmäßigen Aufwendungen
@@ -5936,6 +5945,15 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 
 **Schlussbestimmung zu Art. 30 des Bundesgesetzes BGBl. I Nr. 152/2023**
 § 405. § 85 Abs. 1 Z 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2023 tritt mit 1. Jänner 2024 in Kraft.
+
+## § 406
+<!-- {"label":"§ 406","id":"NOR40259164","since":"2024-01-01","amended_by":"BGBl. I Nr. 189/2023"} -->
+
+**Schlussbestimmungen zu Art. 3 des Bundesgesetzes BGBl. I Nr. 189/2023**
+§ 406. (1) Die §§ 24g und 134a Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2023 treten mit 1. Jänner 2024 in Kraft.
+(2) Die Verrechnung der Beitragsübernahme nach § 24g in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2023 erfolgt rückwirkend nach Vorliegen der erforderlichen technischen Anpassungen in allen betroffenen Systemen.
+(3) § 24g in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2023 tritt mit Ablauf des 31. Dezember 2025 außer Kraft. Die Verrechnung der Beitragsübernahme nach § 24g in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2023 in Fällen, in denen die Pflichtversicherung oder die Beitragspflicht in der Pensionsversicherung nach diesem Bundesgesetz für die Jahre 2024 und 2025 erst nach dem 31. Dezember 2025 festgestellt wird, bleibt davon unberührt.
+(4) Der Dachverband hat bis zum 31. März 2025 eine Evaluierung der Beitragsübernahme durch den Bund (§ 24g) unter Bindung an die Weisungen des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz im übertragenen Wirkungsbereich vorzunehmen. Der Evaluierungsbericht ist dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz vorzulegen und von diesem an den Nationalrat zu übermitteln.
 
 ## Art. 1
 <!-- {"label":"Art. 1","id":"NOR40006418","since":"1983-01-01"} -->
