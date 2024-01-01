@@ -46,7 +46,7 @@ language_status: "official"
 - 5. die anderen im § 3b ASVG genannten Richtlinien, sofern sie auch auf den Geltungsbereich dieses Bundesgesetzes anwendbar sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40178441","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 2","id":"NOR40264392","since":"2024-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **ABSCHNITT II**
 **Umfang der Versicherung**
@@ -780,7 +780,7 @@ die Summe der monatlichen Höchstbeitragsgrundlagen nach § 48 für die im Kalen
 § 35c. Im Fall des Todes der versicherten Person gehen die sich aus diesem Abschnitt sowie aus § 86 (Kostenbeteiligung) ergebenden Rechte und Pflichten der versicherten Person auf den Rechtsnachfolger oder die Rechtsnachfolgerin über. Für den Umfang der Inanspruchnahme des Rechtsnachfolgers oder der Rechtsnachfolgerin gelten die Bestimmungen des bürgerlichen Rechtes.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40210882","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 36","id":"NOR40264394","since":"2024-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Erstattung von Beiträgen in der Krankenversicherung**
 § 36. (1) Überschreitet bei in der Krankenversicherung Pflichtversicherten nach diesem oder einem anderen Bundesgesetz in einem Kalenderjahr die Summe aller Beitragsgrundlagen der Pflichtversicherung und beitragspflichtigen Pensionen, einschließlich der Sonderzahlungen, die Summe der monatlichen Höchstbeitragsgrundlagen gemäß § 48 für die im Kalenderjahr liegenden Monate der Pflichtversicherung in der Krankenversicherung (Abs. 2), wobei sich deckende Monate der Pflichtversicherung in der Krankenversicherung nur einmal zu zählen sind, so hat der leistungszuständige Versicherungsträger nach Abs. 3 der versicherten Person die auf den Überschreitungsbetrag entfallenden Beiträge zur Krankenversicherung in jener Höhe zu erstatten, in der diese Beiträge von der versicherten Person zu tragen sind.
@@ -1391,7 +1391,7 @@ festzusetzen, wobei der Kostenanteil 30% der dem Versicherungsträger erwachsend
 (4) Für Angehörige (§ 83), die sonst einen gesetzlichen Anspruch auf Krankenbehandlung haben, besteht kein Anspruch auf die Leistungen der Krankenbehandlung nach diesem Bundesgesetz.
 
 ## § 91
-<!-- {"label":"§ 91","id":"NOR40242792","since":"2022-03-19","amended_by":"BGBl. I Nr. 32/2022"} -->
+<!-- {"label":"§ 91","id":"NOR40257489","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **Ärztliche Hilfe**
 § 91. (1) Ärztliche Hilfe wird durch niedergelassene Ärzte, durch Ärzte in Gruppenpraxen oder in Einrichtungen des Versicherungsträgers bzw. in Vertragseinrichtungen für die Dauer der Krankheit ohne zeitliche Begrenzung als Pflichtleistung gewährt. Im Rahmen der Krankenbehandlung (§ 90 Abs. 2) ist der ärztlichen Hilfe gleichgestellt:
@@ -1400,14 +1400,17 @@ festzusetzen, wobei der Kostenanteil 30% der dem Versicherungsträger erwachsend
   - b) logopädisch-phoniatrisch-audiologische oder
   - c) ergotherapeutische
 Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelung der gehobenen medizinisch-technischen Dienste, BGBl. Nr. 460/1992, zur freiberuflichen Ausübung des physiotherapeutischen Dienstes, des logopädisch-phoniatrisch-audiologischen Dienstes bzw. des ergotherapeutischen Dienstes berechtigt sind;
-- 2. eine auf Grund ärztlicher Verschreibung oder psychotherapeutischer Zuweisung erforderliche diagnostische Leistung eines klinischen Psychologen oder einer klinischen Psychologin nach § 29 Abs. 1 des Psychologengesetzes 2013, BGBl. I Nr. 182/2013;
+- 2. eine
+  - a) auf Grund ärztlicher Verschreibung oder psychotherapeutischer Zuweisung erforderliche diagnostische Leistung oder
+  - b) klinisch-psychologische Behandlung, wenn nachweislich vor oder nach der ersten, jedenfalls vor der zweiten klinisch-psychologischen Behandlung innerhalb desselben Abrechnungszeitraumes eine ärztliche Untersuchung (§ 2 Abs. 2 Z 1 des Ärztegesetzes 1998) stattgefunden hat,
+durch einen Klinischen Psychologen oder eine Klinische Psychologin nach § 25 Abs. 1 des Psychologengesetzes 2013, BGBl. Nr. 182/2013 (Anm.: richtig: BGBl. I Nr. 182/2013);
 - 3. eine psychotherapeutische Behandlung durch Personen, die gemäß § 11 des Psychotherapiegesetzes, BGBl. Nr. 361/1990, zur selbständigen Ausübung der Psychotherapie berechtigt sind, wenn nachweislich vor oder nach der ersten, jedenfalls vor der zweiten psychotherapeutischen Behandlung innerhalb desselben Abrechnungszeitraumes eine ärztliche Untersuchung (§ 2 Abs. 2 Z 1 des Ärztegesetzes 1998) stattgefunden hat;
 - 4. eine auf Grund ärztlicher Verschreibung erforderliche Leistung eines Heilmasseurs, der nach § 46 des Medizinischer Masseur- und Heilmasseurgesetzes, BGBl. I Nr. 169/2002, zur freiberuflichen Berufsausübung berechtigt ist.
 (2) Besondere Untersuchungen, ambulant durchzuführende Operationen und Behandlungen sowie physikalische Heilbehandlung werden auch durch Krankenanstalten, die durch Landesgesundheitsfonds finanziert werden (landesgesundheitsfondsfinanzierte Krankenanstalten) und Kuranstalten gewährt.
 (3) Bei Inanspruchnahme ärztlicher Hilfe als Sachleistung hat der Erkrankte die Anspruchsberechtigung nachzuweisen.
 
 ## § 92
-<!-- {"label":"§ 92","id":"NOR40210902","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 92","id":"NOR40264396","since":"2024-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Heilmittel**
 § 92. (1) Heilmittel werden gegen ärztliche Verordnung ohne zeitliche Begrenzung als Pflichtleistung unbeschadet der Bestimmungen des Abs. 3 gewährt.
@@ -2349,7 +2352,7 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 (3) Der besondere Höherversicherungsbetrag gebührt ab jenem Kalenderjahr, das dem Kalenderjahr der Aufnahme der Erwerbstätigkeit folgt; für jedes weitere Kalenderjahr der Erwerbstätigkeit wird der besondere Höherversicherungsbetrag neu festgesetzt. Die aus der besonderen Höherversicherung zustehende Leistung gebührt ab dem der erstmaligen Festsetzung des besonderen Höherversicherungsbetrages folgenden Kalenderjahr; sie ändert sich entsprechend der jeweiligen Neufestsetzung des besonderen Höherversicherungsbetrages.
 
 ## § 143a
-<!-- {"label":"§ 143a","id":"NOR40050019","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 143a","id":"NOR40259147","since":"2024-01-01","amended_by":"BGBl. I Nr. 189/2023"} -->
 
 **Erhöhung der Alterspension bei Aufschub der Geltendmachung des Anspruches**
 § 143a. (1) Anspruch auf erhöhte Alterspension haben Versicherte, die die Alterspension nach § 130 Abs. 1 nicht schon mit der Erreichung des Regelpensionsalters, sondern erst zu einem späteren Zeitpunkt in Anspruch nehmen, wenn vor diesem Zeitpunkt nicht schon ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus der gesetzlichen Pensionsversicherung – ausgenommen Pensionen aus dem Versicherungsfall des Todes – besteht oder bestand. Für je zwölf Monate der späteren Inanspruchnahme der Alterspension gebührt frühestens ab dem Zeitpunkt der Erfüllung der Wartezeit (§ 120) eine Erhöhung um 4,2% der nach § 139 errechneten Leistung. Bleibt ein Rest von weniger als zwölf Monaten, so beträgt das Ausmaß der Erhöhung für jeden Restmonat ein Zwölftel von 4,2%. Die so erhöhte Leistung, mit Ausnahme eines besonderen Steigerungsbetrages, darf höchstens 91,76% der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 122 Abs. 1, 123 Abs. 1, 126) betragen.
@@ -5463,7 +5466,7 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 (3) § 50 Abs. 1a ist bei den Pensionsanpassungen für die Kalenderjahre 2024 und 2025 nicht anzuwenden.
 
 ## § 408
-<!-- {"label":"§ 408","id":"NOR40253982","since":"2023-07-22","amended_by":"BGBl. I Nr. 101/2023"} -->
+<!-- {"label":"§ 408","id":"NOR40259149","since":"2024-01-01","amended_by":"BGBl. I Nr. 189/2023"} -->
 
 **Energiekostenzuschuss**
 § 408. (1) Personen, die im Zeitraum 1. Februar 2022 bis 31. Dezember 2022 durchgehend nach den §§ 2 Abs. 1 Z 4 oder 3 Abs. 1 Z 2 in der Krankenversicherung pflichtversichert waren, haben Anspruch auf einen Energiekostenzuschuss, sofern die endgültige oder vorläufige monatliche Beitragsgrundlage für den Monat Dezember 2022 die Höchstbeitragsgrundlage nicht erreicht. Maßgeblich ist die ohne Anwendung des § 35b ermittelte Beitragsgrundlage.
