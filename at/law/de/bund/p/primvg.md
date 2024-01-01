@@ -204,15 +204,16 @@ Außer in den Fällen des § 52b Abs. 1 Z 2 lit. a ÄrzteG 1998 darf die Gruppen
 (5) Der Ausschluss oder eine zeitliche Begrenzung der Nachhaftung des Versicherers ist unzulässig. Die/Der geschädigte Dritte kann den ihr/ihm zustehenden Schadenersatzanspruch im Rahmen des betreffenden Versicherungsvertrags auch gegen den Versicherer geltend machen. Der Versicherer und die/der ersatzpflichtige Versicherte haften als Gesamtschuldner/innen.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40254162","since":"2023-08-01","amended_by":"BGBl. I Nr. 81/2023"} -->
+<!-- {"label":"§ 14","id":"NOR40258718","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Auswahlverfahren für Primärversorgungseinheiten**
 § 14. (1) Die Auswahl zur Invertragnahme der Primärversorgungseinheit hat unabhängig von deren Organisationsform nach § 2 Abs. 5 nach gleichen objektiven, nicht-diskriminierenden und nachvollziehbaren Kriterien zu erfolgen.
-(2) Die Planungsvorgaben des RSG (§ 21 Gesundheits-Zielsteuerungsgesetz) sollen durch die Gesamtvertragsparteien im Verhandlungsweg im Stellenplan nach § 342 Abs. 1 Z 1 in Verbindung mit § 342 Abs. 1a ASVG konkretisiert werden, wobei für die Wahrung der in Abs. 3 vorgesehenen Frist von sechs Monaten die Einigung zwischen der Österreichischen Gesundheitskasse und der jeweiligen Landesärztekammer maßgeblich ist. In diesem Fall ist wie folgt vorzugehen:
-- 1. Die Österreichische Gesundheitskasse hat in Abstimmung mit den anderen Krankenversicherungsträgern zur Bewerbung einzuladen. Es sind zunächst die eingelangten Bewerbungen von Vertragsärztinnen und Vertragsärzten sowie Vertrags-Gruppenpraxen für Allgemeinmedizin bzw. für Kinder- und Jugendheilkunde, deren Planstellen im Stellenplan (§ 342 Abs. 1a ASVG) für die konkrete Primärversorgungseinheit vorgesehen sind, zu bewerten. Diese Bewerbungen können durch weitere berufsberechtigte Ärztinnen und Ärzte für Allgemeinmedizin und gegebenenfalls Fachärztinnen und Fachärzte für Kinder- und Jugendheilkunde ergänzt werden.
+(2) Die Planungsvorgaben des RSG (§ 21 Gesundheits-Zielsteuerungsgesetz) sollen durch die Gesamtvertragsparteien im Verhandlungsweg im Stellenplan nach § 342 Abs. 1 Z 1 ASVG konkretisiert werden, wobei für die Wahrung der in Abs. 3 vorgesehenen Frist von sechs Monaten die Einigung zwischen der Österreichischen Gesundheitskasse und der jeweiligen Landesärztekammer maßgeblich ist. In diesem Fall ist wie folgt vorzugehen:
+- 1. Die Österreichische Gesundheitskasse hat in Abstimmung mit den anderen Krankenversicherungsträgern zur Bewerbung einzuladen. Es sind zunächst die eingelangten Bewerbungen von Vertragsärztinnen und Vertragsärzten sowie Vertrags-Gruppenpraxen für Allgemeinmedizin bzw. für Kinder- und Jugendheilkunde, deren Planstellen im Stellenplan (§ 342 Abs. 1 Z 1 ASVG) für die konkrete Primärversorgungseinheit vorgesehen sind, zu bewerten. Diese Bewerbungen können durch weitere berufsberechtigte Ärztinnen und Ärzte für Allgemeinmedizin und gegebenenfalls Fachärztinnen und Fachärzte für Kinder- und Jugendheilkunde ergänzt werden.
 - 2. Liegen keine geeigneten Bewerbungen im Sinne der Z 1 vor, mit denen die im RSG und in der Einladung festgelegten Planungsvorgaben und der damit verbundene Versorgungsauftrag im Hinblick auf die Versorgungssicherheit erfüllt werden können, so sind für die Bewertung die eingereichten Bewerbungen aller anderen Bewerbergruppen heranzuziehen.
 Die Einladung hat jedenfalls den Vorgaben des RSG, im Hinblick auf das erforderliche Leistungsangebot und den vorgesehenen Planungszeitraum sowie die Konkretisierung aus den Anforderungen nach den §§ 4 bis 6 und § 342c ASVG, zu folgen. Die Einladungen sind öffentlich – jedenfalls auf der Website der Österreichischen Gesundheitskasse – kundzumachen.
 (3) Soweit eine Einigung über die Umsetzung der Planungsvorgaben im Stellenplan nicht innerhalb von sechs Monaten nach Abbildung im RSG (§ 21 Abs. 8 Gesundheits-Zielsteuerungsgesetz) erfolgt, ist ebenfalls nach Abs. 2 vorzugehen. Abweichend davon ist Abs. 2 Z 1 erster Satz mit der Maßgabe anzuwenden, dass zunächst die Bewerbungen von Vertragsärztinnen und Vertragsärzten für Allgemeinmedizin und für Kinder- und Jugendheilkunde in der im RSG ausgewiesenen Versorgungsregion zu bewerten sind. Für den Fall, dass nach vier Monaten innerhalb der sechs-monatigen Frist keine Einigung abzusehen ist, so sind den Verhandlungen die Österreichische Ärztekammer und der Dachverband beizuziehen.
+(3a) Soweit es sich um neu geschaffene Planstellen für Primärversorgungseinheiten handelt, ist ebenfalls nach Abs. 2 vorzugehen. Abweichend davon ist Abs. 2 Z 1 zweiter Satz mit der Maßgabe anzuwenden, dass zunächst die Bewerbungen von zur freiberuflichen Berufsausübung berechtigten Ärztinnen und Ärzten für Allgemeinmedizin bzw. Fachärztinnen und Fachärzten für Kinder- und Jugendheilkunde zu bewerten sind.
 (4) Die Bewertung der eingelangten Bewerbungen erfolgt durch die Österreichische Gesundheitskasse in Abstimmung mit den anderen Krankenversicherungsträgern, im Fall des Abs. 2 Z 1 im Einvernehmen mit der jeweils zuständigen Landesärztekammer. Bewerbungen, die zur Erreichung der Planungsvorgaben ein auf höchstens fünf Jahre befristetes Übergangskonzept vorsehen, sind von der Auswahl nicht ausgeschlossen.
 (5) Die Auswahl hat an Hand der auf Grundlage der Planungsfeststellungen des RSG erstellten Einladung zu erfolgen. Bei der Auswahl sind insbesondere
 - 1. das Versorgungskonzept nach § 6,
@@ -220,9 +221,10 @@ Die Einladung hat jedenfalls den Vorgaben des RSG, im Hinblick auf das erforderl
 - 3. im Fall des Abs. 2 Z 2 die verpflichtend einzuholende Stellungnahme der jeweiligen Landesärztekammer und der örtlich zuständigen gesetzlichen Vertretung der Privatkrankenanstalten
 heranzuziehen. Bei der Auswahl ist sicher zu stellen, dass durch den Vertragsabschluss die Vielfalt der Anbieter/innen gewahrt bleibt und in der Versorgungsregion keine die Versorgungssituation beherrschenden Eigentümerstrukturen entstehen. In der Einladung ist das für die Gesamtbeurteilung der Bewerbungen maßgebliche Bewertungsschema darzustellen.
 (6) Über das Ergebnis (die Reihung der Bewerbungen) sind alle Bewerberinnen und Bewerber nachweislich in Kenntnis zu setzen.
+(7) Gesamtvertragliche Regelungen, die über die gesetzlichen Vorgaben hinausgehende Erfordernisse des Einvernehmens der Gesamtvertragspartner vorsehen, sind unzulässig.
 
 ## § 14a
-<!-- {"label":"§ 14a","id":"NOR40254164","since":"2023-08-01","amended_by":"BGBl. I Nr. 81/2023"} -->
+<!-- {"label":"§ 14a","id":"NOR40258719","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Verkürztes Auswahlverfahren**
 § 14a. (1) Sind zumindest zwei Planstellen für die in § 2 Abs. 2 vorgesehenen ärztlichen Fachgebiete innerhalb einer Versorgungsregion im Sinne des Österreichischen Strukturplans Gesundheit (ÖSG) zur gleichen Zeit mindestens ein halbes Jahr unbesetzt, so hat die Österreichische Gesundheitskasse die jeweilige Landes-Zielsteuerungskommission über diesen Umstand in Kenntnis zu setzen. Abweichend von § 14 ist das Auswahlverfahren einer Primärversorgungseinheit in einem solchen Fall nach den folgenden Absätzen durchzuführen.
@@ -237,6 +239,7 @@ heranzuziehen. Bei der Auswahl ist sicher zu stellen, dass durch den Vertragsabs
 - 3. die spätestens vier Wochen vor der geplanten Auswahl verpflichtend einzuholenden Stellungnahmen der jeweiligen Landesärztekammer und der örtlich zuständigen gesetzlichen Vertretung der Privatkrankenanstalten heranzuziehen.
 Bei der Auswahl ist sicher zu stellen, dass durch den Vertragsabschluss die Vielfalt der Anbieterinnen und Anbieter gewahrt bleibt und in der Versorgungsregion keine die Versorgungssituation beherrschenden Eigentümerstrukturen entstehen. In der Einladung ist das für die Gesamtbeurteilung der Bewerbungen maßgebliche Bewertungsschema darzustellen.
 (6) Über das Ergebnis (die Reihung der Bewerbungen) sind alle Bewerberinnen und Bewerber nachweislich in Kenntnis zu setzen.
+(7) Gesamtvertragliche Regelungen, die über die gesetzlichen Vorgaben hinausgehende Erfordernisse des Einvernehmens der Gesamtvertragspartner vorsehen, sind unzulässig.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40195982","since":"2017-08-03"} -->
@@ -252,7 +255,7 @@ Bei der Auswahl ist sicher zu stellen, dass durch den Vertragsabschluss die Viel
 (2) Mit der Wahrnehmung der Rechte des Bundes nach Art. 15 Abs. 8 B-VG für § 10 ist die Bundesministerin für Gesundheit und Frauen betraut.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40254163","since":"2023-07-20","amended_by":"BGBl. I Nr. 81/2023"} -->
+<!-- {"label":"§ 17","id":"NOR40258720","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **In-Kraft-Treten**
 § 17. (1) Dieses Bundesgesetz tritt mit dem auf den Tag der Kundmachung des Bundesgesetzes, BGBl. I Nr. 131/2017, folgenden Tag in Kraft.
@@ -263,3 +266,5 @@ Bei der Auswahl ist sicher zu stellen, dass durch den Vertragsabschluss die Viel
 (6) Die §§ 9 Abs. 1b und 10 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2023 treten mit 1. August 2023 in Kraft und sind auf Auswahlverfahren anzuwenden, die ab dem Zeitpunkt des Inkrafttretens der jeweiligen landesgesetzlichen Ausführungsbestimmungen eingeleitet wurden. Die Landesgesetzgebung hat die Ausführungsbestimmungen zu den §§ 9 Abs. 1b und 10 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2023 innerhalb von sechs Monaten zu erlassen.
 (7) Im Fall von Primärversorgungseinheiten für Kinder und Jugendliche nach § 2 Abs. 2 dritter Satz ist § 14 Abs. 2 Z 1 und Abs. 3 für Auswahlverfahren, die im Zeitraum vom 1. August 2023 bis zum Ablauf des 31. Juli 2025 eingeleitet wurden, mit der Maßgabe anzuwenden, dasss Bewerbungen von ausschließlich Wahlärztinnen und Wahlärzten (Wahlgruppenpraxen) ebenfalls vorrangig zu bewerten sind.
 (8) Die gesamtvertragliche Vereinbarung einer höheren ärztlichen Mindestanzahl im Kernteam ist unzulässig.
+(9) Die §§ 14 Abs. 2, Abs. 2 Z 1, Abs. 3a und Abs. 7 sowie 14a Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 191/2023 treten mit 1. Jänner 2024 in Kraft und sind auf Auswahlverfahren anzuwenden, die ab diesem Zeitpunkt eingeleitet wurden.
+(10) Im Zuge der Implementierung von Primärversorgungseinheiten für Kinder und Jugendliche nach diesem Bundesgesetz haben Gruppenpraxen, die eine zum 1. Jänner 2024 bestehende Sondervereinbarung zu einem Gruppenpraxis-Einzelvertrag nach § 343 Abs. 1 ASVG mit Zielsetzung auf eine multiprofessionelle und interdisziplinäre Primärversorgung für Kinder und Jugendliche mit der Österreichischen Gesundheitskasse abgeschlossen haben, das Recht auf Abschluss eines Primärversorgungsvertrags nach diesem Bundesgesetz, wobei die §§ 14 und 14a nicht anzuwenden sind.
