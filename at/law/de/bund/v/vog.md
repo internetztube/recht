@@ -390,6 +390,11 @@ Für Schädigungen im Sinne des § 1 Abs. 1 zu entrichtende gesetz- und satzungs
 (4) Die Leistungen nach den vorstehenden Absätzen sind mit Ausnahme der Direktzahlung für das Kalenderjahr 2023 gemäß Abs. 3, die mit den Leistungen für März 2023 auszuzahlen ist, im Dezember 2022 anzuweisen.
 (5) Die Einmalzahlung, der Teuerungsausgleich und die Direktzahlung gelten nicht als Einkommen im Sinne bundesgesetzlicher Vorschriften. Von diesen Leistungen sind keine Beträge zur Krankenversicherung zu entrichten. Einmalzahlung, Teuerungsausgleich und Direktzahlung sind von der Einkommensteuer befreit, unpfändbar und gelten als Leistungen nach § 7 Abs. 5a des Sozialhilfe-Grundsatzgesetzes, BGBl. I Nr. 41/2019.
 
+## § 15r
+<!-- {"label":"§ 15r","id":"NOR40263643","since":"2024-01-01","amended_by":"BGBl. I Nr. 99/2024"} -->
+
+§ 15r. § 113a Abs. 18 des Kriegsopferversorgungsgesetzes 1957 ist anzuwenden.
+
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40218029","since":"2019-10-30","amended_by":"BGBl. I Nr. 105/2019"} -->
 
