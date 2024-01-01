@@ -13,7 +13,7 @@ language_status: "official"
 # Arbeitsmarktpolitik-Finanzierungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40210720","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 1","id":"NOR40257465","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **Gebarung Arbeitsmarktpolitik**
 § 1. (1) Durch die Einnahmen aus
@@ -35,7 +35,7 @@ language_status: "official"
 - 8. für Ersatzleistungen an das Arbeitsmarktservice gemäß § 48 Abs. 5 AMSG,
 - 9. für Aufwendungen des Bundesministers für Arbeit, Soziales und Konsumentenschutz gemäß § 59 AMSG bis zum Höchstausmaß von 0,25 vH der Einnahmen gemäß Abs. 1 Z 1,
 - 10. für einen Beitrag zu den Aufwendungen nach dem Bauarbeiter-Schlechtwetterentschädigungsgesetz (BSchEG), BGBl. Nr. 129/1957,
-- 11. für Überweisungen des Bundes an das Arbeitsmarktservice gemäß § 6 Abs. 1,
+- 11. für Überweisungen des Bundes gemäß § 6 Abs. 1,
 - 12. für die Abgeltung der Personal- und Sachaufwendungen der Versicherungsträger und des Dachverbandes der Sozialversicherungsträger (Dachverbandes) nach dem Dienstleistungsscheckgesetz (DLSG), BGBl. I Nr. 45/2005,
 - 13. für Beiträge nach § 7 Abs. 6a des Betrieblichen Mitarbeiter- und Selbständigen-Vorsorgegesetzes (BMSVG), BGBl. I Nr. 100/2002, und nach § 39k des Landarbeitsgesetzes 1984, BGBl. Nr. 287, für Bezieher von Weiterbildungsgeld,
 - 14. für Aufwendungen nach dem Arbeit-und-Gesundheit-Gesetz (AGG), BGBl. I Nr. 111/2010,
@@ -48,10 +48,10 @@ language_status: "official"
 (5) Die Mittel der Gebarung Arbeitsmarktpolitik sind insbesondere auch zur Förderung der Beschäftigung älterer Personen mit dem Ziel, eine dem Anteil älterer Personen an der Bevölkerung im erwerbsfähigen Alter entsprechende Beschäftigungsquote älterer Personen zu erreichen, einzusetzen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40210721","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40257466","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **Arbeitslosenversicherungsbeitrag**
-§ 2. (1) Zur Finanzierung der Arbeitsmarktpolitik des Bundes wird ein Arbeitslosenversicherungsbeitrag von allen Personen, die der Arbeitslosenversicherungspflicht gemäß § 1 des Arbeitslosenversicherungsgesetzes 1977 (AlVG) oder der Arbeitslosenversicherung gemäß § 3 AlVG unterliegen, und den Dienstgebern pflichtversicherter Personen eingehoben. Der Arbeitslosenversicherungsbeitrag beträgt für Lehrlinge 2,4 vH und für die übrigen Versicherten 6 vH der Beitragsgrundlage. Die Beitragsgrundlage für Pflichtversicherte entspricht der nach dem Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, geltenden allgemeinen Beitragsgrundlage bis zur Höhe der gemäß § 45 ASVG festgelegten Höchstbeitragsgrundlage. Beitragsgrundlage für gemäß § 3 Abs. 1 AlVG versicherte Personen ist nach Wahl der versicherten Person ein Viertel, die Hälfte oder drei Viertel der Höchstbeitragsgrundlage gemäß § 48 des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978. Liegt für gemäß § 3 Abs. 8 AlVG versicherte Personen kein Entgelt im Sinne des § 49 ASVG vor, so ist der dreifache Betrag des jeweils gemäß § 44 Abs. 6 lit. c ASVG geltenden Betrages als täglicher Arbeitsverdienst anzunehmen.
+§ 2. (1) Zur Finanzierung der Arbeitsmarktpolitik des Bundes wird ein Arbeitslosenversicherungsbeitrag von allen Personen, die der Arbeitslosenversicherungspflicht gemäß § 1 des Arbeitslosenversicherungsgesetzes 1977 (AlVG) oder der Arbeitslosenversicherung gemäß § 3 AlVG unterliegen, und den Dienstgebern pflichtversicherter Personen eingehoben. Der Arbeitslosenversicherungsbeitrag beträgt für Lehrlinge 2,3 vH und für die übrigen Versicherten 5,9 vH der Beitragsgrundlage. Die Beitragsgrundlage für Pflichtversicherte entspricht der nach dem Allgemeinen Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, geltenden allgemeinen Beitragsgrundlage bis zur Höhe der gemäß § 45 ASVG festgelegten Höchstbeitragsgrundlage. Beitragsgrundlage für gemäß § 3 Abs. 1 AlVG versicherte Personen ist nach Wahl der versicherten Person ein Viertel, die Hälfte oder drei Viertel der Höchstbeitragsgrundlage gemäß § 48 des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978. Liegt für gemäß § 3 Abs. 8 AlVG versicherte Personen kein Entgelt im Sinne des § 49 ASVG vor, so ist der dreifache Betrag des jeweils gemäß § 44 Abs. 6 lit. c ASVG geltenden Betrages als täglicher Arbeitsverdienst anzunehmen.
 (2) Von Sonderzahlungen (§ 49 Abs. 2 ASVG) sind Sonderbeiträge in dem nach Abs. 1 zweiter Satz geltenden Ausmaß der Sonderzahlungen zu entrichten. Hiebei sind die in einem Kalenderjahr fällig werdenden Sonderzahlungen bis zu dem in § 54 Abs. 1 des Allgemeinen Sozialversicherungsgesetzes angeführten Betrag der Höchstbeitragsgrundlage in der Pensionsversicherung zu berücksichtigen.
 (3) Der Arbeitslosenversicherungsbeitrag (Sonderbeitrag) ist vom Versicherten und vom Dienstgeber, soweit in den Abs. 4 bis 6 nichts anderes bestimmt ist, zu gleichen Teilen zu tragen. § 53 Abs. 1 ASVG bleibt hiedurch unberührt; § 53 Abs. 4 ASVG gilt sinngemäß.
 (4) Für Versicherte, die nur Anspruch auf Sachbezüge haben oder kein Entgelt erhalten, hat der Dienstgeber auch den auf den Versicherten entfallenden Beitragsteil zu tragen.
@@ -79,12 +79,12 @@ language_status: "official"
 (7) Während der Dauer der Kurzarbeit ist der vom Arbeitnehmer zu tragende Anteil auf Grund des der verkürzten Arbeitszeit entsprechenden Entgeltes – einschließlich Kurzarbeitsunterstützung – zu entrichten. Der Anteil richtet sich bei entsprechend geringem Einkommen nach Abs. 1 Z 1 bis 3; bei darüber liegendem Einkommen beträgt er die Hälfte des Arbeitslosenversicherungsbeitrages (Sonderbeitrages).
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40128676","since":"2011-07-01","amended_by":"BGBl. I Nr. 39/2011"} -->
+<!-- {"label":"§ 3","id":"NOR40257467","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **Veränderung des Arbeitslosenversicherungsbeitrages**
 § 3. (1) Der Arbeitslosenversicherungsbeitrag gemäß § 2 Abs. 1 ist durch Verordnung des Bundesministers für Arbeit, Soziales und Konsumentenschutz im Einvernehmen mit dem Bundesminister für Finanzen
 - 1. zu erhöhen, wenn die voraussichtlichen Beitragseinnahmen den voraussichtlichen Ausgaben, die aus der gebundenen Gebarung gemäß § 1 zu tragen sind, unter Berücksichtigung anderer Einnahmen und der Kreditmöglichkeiten des Arbeitsmarktservice, nicht entsprechen, wobei bei der Festsetzung des Beitrags von der voraussichtlichen Entwicklung des Arbeitsmarktes auszugehen und der Durchschnitt der Ausgaben der vorvergangenen zwei Jahre zu berücksichtigen ist, oder
-- 2. zu senken, wenn die Arbeitsmarktrücklage des Arbeitsmarktservice (§ 50 des Arbeitsmarktservicegesetzes) die Höhe der durchschnittlichen jährlichen Einnahmen aus den Arbeitslosenversicherungsbeiträgen (Sonderbeiträgen) in den letzten fünf Jahren übersteigt.
+- 2. zu senken, wenn die zweckgebundene Rücklage Gebarung Arbeitsmarktpolitik (§ 6) die Höhe der durchschnittlichen jährlichen Einnahmen aus den Arbeitslosenversicherungsbeiträgen (Sonderbeiträgen) in den letzten fünf Jahren übersteigt.
 (2) Eine Verordnung gemäß Abs. 1 bedarf der Zustimmung des Hauptausschusses des Nationalrates.
 
 ## § 4
@@ -107,10 +107,11 @@ language_status: "official"
 (6) Der Bundesminister für Arbeit, Soziales und Konsumentenschutz kann durch Beauftragte bei den Sozialversicherungsträgern in alle Aufzeichnungen Einsicht nehmen, die sich auf die Standesführung der Arbeitslosenversicherten und die Gebarung mit den Arbeitslosenversicherungsbeiträgen beziehen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40138047","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 6","id":"NOR40257468","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
 
-**Sonstige Beiträge und Überweisungen**
-§ 6. Die Überweisungen an das Arbeitsmarktservice gemäß § 1 Abs. 2 Z 11 sind zum Ausgleich der Gebarung Arbeitsmarktpolitik in der Höhe zu leisten, in der in einem Kalenderjahr die Einnahmen gemäß § 1 Abs. 1 die Ausgaben gemäß § 1 Abs. 2, ausgenommen Z 11, übersteigen.
+**Zweckgebundene Gebarung, sonstige Beiträge und Überweisungen**
+§ 6. (1) Zum Ausgleich der Gebarung Arbeitsmarktpolitik ist jener Betrag, um den in einem Kalenderjahr die Einnahmen gemäß § 1 Abs. 1 die Ausgaben gemäß § 1 Abs. 2, ausgenommen Z 11, übersteigen, der zweckgebundenen Rücklage Gebarung Arbeitsmarktpolitik im Sinne des § 36 Abs. 6 des Bundeshaushaltsgesetzes 2013, BGBl. I Nr. 139/2009, zuzuführen.
+(2) Der Bundesminister für Arbeit und Wirtschaft kann im Einvernehmen mit dem Bundesminister für Finanzen Mittel der zweckgebundenen Rücklage Gebarung Arbeitsmarktpolitik für Zwecke gemäß § 1 Abs. 2 Z 2 entnehmen.
 
 ## § 6a
 <!-- {"label":"§ 6a","id":"NOR40248357","since":"2023-01-01","amended_by":"BGBl. I Nr. 185/2022"} -->
