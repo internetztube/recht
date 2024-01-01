@@ -424,7 +424,7 @@ gemäß BGBl. II Nr. 227/2026 ab 1.8.2026: 30 Euro)
 (2) Die festen Gebührenbeträge in den Tarifposten 1, 2 und 3 für die Gebührenstufe über 350 000 Euro sind bei der Neufestsetzung der Gebühren – zusätzlich zu den Änderungen nach Abs. 1 – jeweils auch um die Beträge zu erhöhen bzw. zu vermindern, um die die in der vorangehenden Gebührenstufe angeführten Beträge gegenüber den Beträgen dieses Bundesgesetzes geändert werden.
 
 ## Art. 1 § 32
-<!-- {"label":"Art. 1 § 32","id":"NOR40254325","since":"2023-08-01","amended_by":"BGBl. I Nr. 78/2023"} -->
+<!-- {"label":"Art. 1 § 32","id":"NOR40258353","since":"2024-01-01","amended_by":"BGBl. I Nr. 179/2023"} -->
 
 **F. EINBRINGUNG**
 § 32. Für die Einbringung der Gerichts- und Justizverwaltungsgebühren gelten die Bestimmungen des Gerichtlichen Einbringungsgesetzes.
@@ -716,8 +716,8 @@ Für solche Eintragungen fallen auch keine Gebühren nach lit. b Z 5 an.
 | 1. Änderungen beim Kapital (auch Kapitalerhöhung und herabsetzung) | 171 Euro |
 | 2. Vermögensübertragung | 101 Euro |
 | 3. Übernahme oder Übertragung von Betrieben/Teilbetrieben | 101 Euro |
-| 4. Umwandlung einer Kapitalgesellschaft gemäß UmwG | 101 Euro |
-| 5. Umwandlung einer Kapitalgesellschaft gemäß AktG und SEG sowie einer Genossenschaft nach dem SCEG | 368 Euro |
+| 4. Umwandlung einer Kapitalgesellschaft gemäß UmwG oder § 25 FlexKapGG | 101 Euro |
+| 5. Umwandlung einer Kapitalgesellschaft gemäß AktG, SEG oder § 26 FlexKapGG sowie einer Genossenschaft nach dem SCEG | 368 Euro |
 | 6. Spaltung | 368 Euro |
 | 7. Verschmelzung | 368 Euro |
 | 8. Realteilung einer Personengesellschaft | 101 Euro |
