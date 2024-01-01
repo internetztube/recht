@@ -1439,7 +1439,7 @@ Der Betrag ist unverzüglich nach Einlangen beim Empfängerinstitut am Verbrauch
 zu informieren, es sei denn, die FMA stimmt aus Gründen des Geschäftsgeheimnisses oder der Stabilität des Finanzsystems einer kürzeren Frist zu. Die Einleger erhalten die Möglichkeit, innerhalb einer Frist von drei Monaten nach Mitteilung der Verschmelzung oder der Umwandlung oder des ähnlichen Vorgangs ihre erstattungsfähigen Einlagen einschließlich aller aufgelaufenen Zinsen und Vorteile, soweit sie über die Deckungssumme gemäß § 7 Abs. 1 Z 5 ESAEG hinausgehen, höchstens jedoch den Betrag zum Zeitpunkt des Vorgangs, abzuheben oder auf ein anderes Kreditinstitut zu übertragen. Das CRR-Kreditinstitut darf für diese Abhebung oder Übertragung kein Entgelt einheben.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40230832","since":"2021-03-01","amended_by":"BGBl. I Nr. 25/2021"} -->
+<!-- {"label":"§ 38","id":"NOR40254330","since":"2024-01-01","amended_by":"BGBl. I Nr. 106/2023"} -->
 
 **IX. Bankgeheimnis**
 § 38. (1) Kreditinstitute, ihre Gesellschafter, Organmitglieder, Beschäftigte sowie sonst für Kreditinstitute tätige Personen dürfen Geheimnisse, die ihnen ausschließlich auf Grund der Geschäftsverbindungen mit Kunden oder auf Grund des § 75 Abs. 3 anvertraut oder zugänglich gemacht worden sind, nicht offenbaren oder verwerten (Bankgeheimnis). Werden Organen von Behörden sowie der Oesterreichischen Nationalbank bei ihrer dienstlichen Tätigkeit Tatsachen bekannt, die dem Bankgeheimnis unterliegen, so haben sie das Bankgeheimnis als Amtsgeheimnis zu wahren, von dem sie nur in den Fällen des Abs. 2 entbunden werden dürfen. Die Geheimhaltungsverpflichtung gilt zeitlich unbegrenzt.
@@ -1457,7 +1457,8 @@ zu informieren, es sei denn, die FMA stimmt aus Gründen des Geschäftsgeheimnis
 - 11. gegenüber Abgabenbehörden des Bundes auf ein Auskunftsverlangen gemäß § 8 des Kontenregister- und Konteneinschaugesetzes – KontRegG, BGBl. I Nr. 116/2015;
 - 12. hinsichtlich der Übermittlungspflicht des § 3 KontRegG und der Auskunftserteilung nach § 4 KontRegG;
 - 13. Hinsichtlich der Meldepflicht der §§ 3 und 5 des Kapitalabfluss-Meldegesetzes, BGBl. I Nr. 116/2015;
-- 14. hinsichtlich der Informationsbereitstellung gemäß § 16 Abs. 6 FMGwG und des Informationsaustausches gemäß § 22 Abs. 2 und § 24 Abs. 6 FMGwG jeweils zur Verhinderung der Geldwäscherei oder Terrorismusfinanzierung.
+- 14. hinsichtlich der Informationsbereitstellung gemäß § 16 Abs. 6 FMGwG und des Informationsaustausches gemäß § 22 Abs. 2 und § 24 Abs. 6 FMGwG jeweils zur Verhinderung der Geldwäscherei oder Terrorismusfinanzierung;
+- 15. hinsichtlich der Übermittlungspflicht gemäß § 18a Abs. 8 des Umsatzsteuergesetzes 1994 – UStG 1994, BGBl. Nr. 663/1994, für die Zwecke von Art. 24b der Verordnung (EU) Nr. 904/2010.
 (3) Ein Kreditinstitut kann sich auf das Bankgeheimnis insoweit nicht berufen, als die Offenbarung des Geheimnisses zur Feststellung seiner eigenen Abgabepflicht erforderlich ist.
 (4) Die Bestimmungen der Abs. 1 bis 3 gelten auch für Finanzinstitute und Unternehmen der Vertragsversicherung bezüglich § 75 Abs. 3 und für Sicherungseinrichtungen, ausgenommen die gemäß den §§ 93 bis 93b erforderliche Zusammenarbeit mit anderen Sicherungssystemen sowie Einlagensicherungseinrichtungen und Anlegerentschädigungssystemen.
 (5) (Verfassungsbestimmung) Die Abs. 1 bis 4 können vom Nationalrat nur in Anwesenheit von mindestens der Hälfte der Abgeordneten und mit einer Mehrheit von zwei Dritteln der abgegebenen Stimmen abgeändert werden.
@@ -3516,7 +3517,7 @@ haben dies binnen vier Wochen der FMA anzuzeigen. Die FMA hat in diesen Fällen 
 § 104. Die Worte „Bank“ und „öffentlich-rechtliche Kreditanstalt“ werden in allen Bundesgesetzlichen Regelungen durch die Worte „Kreditinstitut“ und „öffentlich-rechtliches Kreditinstitut“ ersetzt.
 
 ## § 105
-<!-- {"label":"§ 105","id":"NOR40249830","since":"2023-02-01","amended_by":"BGBl. I Nr. 237/2022"} -->
+<!-- {"label":"§ 105","id":"NOR40254331","since":"2024-01-01","amended_by":"BGBl. I Nr. 106/2023"} -->
 
 **Verweise und Verordnungen**
 § 105. (1) Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, sind diese, wenn nichts anderes angeordnet ist, in ihrer jeweils geltenden Fassung anzuwenden.
@@ -3543,6 +3544,7 @@ haben dies binnen vier Wochen der FMA anzuzeigen. Die FMA hat in diesen Fällen 
 (20) Soweit in diesem Bundesgesetz auf die Richtlinie (EU) 2019/2034 oder auf die Verordnung (EU) 2019/2033 verwiesen wird, so ist, sofern nichts Anderes angeordnet ist, die folgende Fassung anzuwenden:
 - 1. Richtlinie (EU) 2019/2034 über die Beaufsichtigung von Wertpapierfirmen und zur Änderung der Richtlinien 2002/87/EG, 2009/65/EG, 2011/61/EU, 2013/36/EU, 2014/59/EU und 2014/65/EU, ABl. Nr. L 314 vom 05.12.2019 S. 64, in der Fassung der Berichtigung ABl. Nr. L 214 vom 17.06.2021, S. 74;
 - 2. Verordnung (EU) 2019/2033 über Aufsichtsanforderungen an Wertpapierfirmen und zur Änderung der Verordnungen (EU) Nr. 1093/2010, (EU) Nr. 575/2013, (EU) Nr. 600/2014 und (EU) Nr. 806/2014, ABl. Nr. L 314 vom 05.12.2019 S. 1, in der Fassung der Berichtigung ABl. Nr. L 261 vom 22.07.2021 S. 60.
+(21) Soweit in diesem Bundesgesetz auf die Verordnung (EU) Nr. 904/2010 verwiesen wird, so ist, sofern nichts anderes angeordnet ist, die Verordnung (EU) Nr. 904/2010 über die Zusammenarbeit der Verwaltungsbehörden und die Betrugsbekämpfung auf dem Gebiet der Mehrwertsteuer, ABl. Nr. L 268 vom 12.10.2010 S. 1, in der Fassung der Verordnung (EU) 2020/283, ABl. Nr. L 62 vom 02.03.2020 S. 1, anzuwenden.
 
 ## § 106
 <!-- {"label":"§ 106","id":"NOR40195819","since":"2017-07-27","amended_by":"BGBl. I Nr. 107/2017"} -->
