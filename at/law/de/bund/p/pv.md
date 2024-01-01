@@ -75,27 +75,26 @@ erteilt werden.
 (5) Die für die Ausstellung der Bestätigung gemäß Abs. 2 zuständige Behörde hat die Gebarung des wissenschaftlichen Institutes, der öffentlichen Lehr-, Versuchs-, Untersuchungs- oder sonstigen Fachanstalt mit psychotropen Stoffen zu überwachen und dem Bundesministerium für Gesundheit auf Verlangen hierüber Auskunft zu erteilen. Sie hat das Bundesministerium für Gesundheit von jeder Ausstellung oder Einziehung einer Bestätigung im Sinne des Abs. 1 in Kenntnis zu setzen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40230991","since":"2021-01-01","amended_by":"BGBl. II Nr. 8/2021"} -->
+<!-- {"label":"§ 7","id":"NOR40259379","since":"2024-01-01","amended_by":"BGBl. II Nr. 441/2023"} -->
 
-§ 7. (1) Die Organe des öffentlichen Sicherheitsdienstes, die Zollorgane sowie die Behörden, denen die Vollziehung des Suchtmittelgesetzes obliegt, benötigen für den Erwerb und Besitz von psychotropen Stoffen insoweit keine Bewilligung des Bundesminister für Gesundheit (Anm. 1), als sie diese für Schulungs- oder Ausbildungszwecke benötigen oder ihnen psychotrope Stoffe in Vollziehung des Suchtmittelgesetzes zukommen.
+§ 7. (1) Die Organe des öffentlichen Sicherheitsdienstes, die Zollorgane sowie die Behörden, denen die Vollziehung des Suchtmittelgesetzes obliegt, benötigen für den Erwerb und Besitz von psychotropen Stoffen insoweit keine Bewilligung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz, als sie diese für Schulungs- oder Ausbildungszwecke benötigen oder ihnen psychotrope Stoffe in Vollziehung des Suchtmittelgesetzes zukommen.
 (2) Das Bundesministerium für Landesverteidigung und die fachlich befassten Dienststellen des Bundesheeres benötigen für die Verarbeitung, den Erwerb und Besitz von psychotropen Stoffen insoweit keine Bewilligung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz, als sie diese für die ärztliche oder zahnärztliche Versorgung der Angehörigen des Bundesheeres benötigen oder sie für die veterinärmedizinische Behandlung sowie für die Ausbildung der im Bundesheer in Verwendung stehenden Tiere notwendig sind.
 (2a) Die organisierten Notarztdienste benötigen für die Verarbeitung, den Erwerb und Besitz von psychotropen Stoffen insoweit keine Bewilligung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz, als sie diese für die notärztliche Tätigkeit benötigen.
 (2b) Die Einrichtungen und Behörden des Strafvollzuges (§ 8 des Strafvollzugsgesetzes – StVG, BGBl. Nr. 144/1969), sowie des Vollzuges der mit Freiheitsentzug verbundenen vorbeugenden Maßnahmen (§§ 158 bis 160 StVG) benötigen für den Erwerb, die Verarbeitung und den Besitz von psychotropen Stoffen insoweit keine Bewilligung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz, als sie diese für die gesetzlich vorgesehene ärztliche Betreuung von angehaltenen Beschuldigten, Angeklagten, Strafgefangenen oder Untergebrachten benötigen.
 (2c) Das Bundesministerium für Inneres und die ihm nachgeordneten Landespolizeidirektionen benötigen für den Erwerb, die Verarbeitung und den Besitz von psychotropen Stoffen insoweit keine Bewilligung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz, als sie diese für die gesetzlich vorgesehene ärztliche Betreuung von angehaltenen Personen benötigen.
 (2d) Die Gebietskörperschaften benötigen für den Erwerb, die Verarbeitung und den Besitz von psychotropen Stoffen insoweit keine Bewilligung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz, als sie diese für die Erfüllung der gesetzlich vorgesehenen Aufgaben der Tierseuchenbekämpfung benötigen.
-(3) Die Apotheken benötigen für die Verarbeitung von psychotropen Stoffen zu Arzneimitteln keine Bewilligung des Bundesminister für Gesundheit (Anm. 1).
+(2e) Einrichtungen stationärer Pflege und Betreuung benötigen für den Erwerb und Besitz von psychotropen Stoffen, nach Maßgabe des § 6 Abs. 4f Suchtmittelgesetz, insoweit keine Bewilligung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz, als diese der Arzneimittelbevorratung gemäß den für Einrichtungen stationärer Pflege und Betreuung geltenden Bestimmungen dienen.
+(3) Die Apotheken benötigen für die Verarbeitung von psychotropen Stoffen zu Arzneimitteln keine Bewilligung des Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz.
 (4) Auf den Erwerb und Besitz von psychotropen Stoffen durch Ärzte, Zahnärzte, Dentisten, Tierärzte, Krankenanstalten sowie Personen, an die sie von einer Apotheke auf Grund ärztlicher oder zahnärztlicher Verschreibung abgegeben worden sind, ist § 2 Abs. 1 nicht anzuwenden.
-(___________________
-Anm. 1: Z 2 der Novelle BGBl. II Nr. 8/2021 lautet: „In § 7 Abs. 1, 2, 2a, 2b und 3 wird jeweils die Wortfolge „Bundesministers für Gesundheit“ durch die Wortfolge „Bundesministers für Soziales, Gesundheit, Pflege und Konsumentenschutz“ ersetzt.“. In Abs. 1 und 3 konnte diese Anordnung nicht durchgeführt werden.)
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40113840","since":"2009-12-24","amended_by":"BGBl. II Nr. 486/2009"} -->
+<!-- {"label":"§ 8","id":"NOR40259380","since":"2024-01-01","amended_by":"BGBl. II Nr. 441/2023"} -->
 
 **Dokumentation**
 § 8. (1) Erzeuger pharmazeutischer Zubereitungen und Arzneimittelgroßhändler sind verpflichtet, über psychotrope Stoffe gesonderte Vormerkungen zu führen. Aus diesen müssen Bezug und Abgabe einschließlich Bezugsquelle und Abnehmer ersichtlich sein, bei Erzeugung, Umwandlung oder Verarbeitung im eigenen Betrieb außerdem die Menge des pro Tag gewonnenen psychotropen Stoffes sowie ein allfälliger Schwund oder Verarbeitungsverlust.
 (2) Die im § 2 Abs. 3 Genannten sind verpflichtet, über psychotrope Stoffe gesonderte Vormerkungen zu führen. Aus diesen müssen der Bezug einschließlich der Bezugsquelle ersichtlich sein, bei Erzeugung, Umwandlung oder Verarbeitung im eigenen Betrieb außerdem die Menge des pro Tag gewonnenen psychotropen Stoffes sowie ein allfälliger Schwund oder Verarbeitungsverlust.
 (3) Die Vormerkungen nach den Abs. 1 und 2, die auch automationsunterstützt geführt werden können, sind samt den dazu gehörenden Belegen nach Zeitabschnitten geordnet drei Jahre lang aufzubewahren. Über die Eignung der jeweiligen Vormerkungen entscheidet der Bundesminister für Gesundheit. Den mit der Überwachung betrauten Amtsorganen ist der Zugang zu den Betriebsstätten und Lagerstätten zu ermöglichen. Auf Verlangen sind den Amtsorganen die Vormerkungen vorzuweisen oder der Behörde zu übersenden.
-(4) Die öffentlichen Apotheken und Anstaltsapotheken, die ärztlichen und tierärztlichen Hausapotheken, die Krankenanstalten, die organisierten Notarztdienste und die Kliniken der veterinärmedizinischen Universität, ferner die in § 6 genannten Institute und Anstalten haben über den Bezug von psychotropen Stoffen in Substanz für den Zeitraum von drei Jahren derart genaue Vormerkungen zu führen, dass sie den Behörden über Verlangen hierüber Auskünfte erteilen können. Abs. 3 zweiter bis vierter Satz ist anzuwenden.
+(4) Die öffentlichen Apotheken und Anstaltsapotheken, die ärztlichen und tierärztlichen Hausapotheken, die Krankenanstalten, die Einrichtungen stationärer Pflege und Betreuung, die organisierten Notarztdienste und die Kliniken der veterinärmedizinischen Universität, ferner die in § 6 genannten Institute und Anstalten haben über den Bezug von psychotropen Stoffen in Substanz für den Zeitraum von drei Jahren derart genaue Vormerkungen zu führen, dass sie den Behörden über Verlangen hierüber Auskünfte erteilen können. Abs. 3 zweiter bis vierter Satz ist anzuwenden.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40113841","since":"2009-12-24","amended_by":"BGBl. II Nr. 486/2009"} -->
@@ -271,7 +270,7 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 § 20. Für das Jahr 1998 sind Anträge auf Erteilung einer Bewilligung gemäß § 2 Abs. 2 oder 3 beim Bundesministerium für Arbeit, Gesundheit und Soziales mit dem hiefür aufgelegten Formblatt bis längstens 31. März 1998 zu stellen.
 
 ## § 21
-<!-- {"label":"§ 21","id":"NOR40235509","since":"2021-06-30","amended_by":"BGBl. II Nr. 279/2021"} -->
+<!-- {"label":"§ 21","id":"NOR40259381","since":"2024-01-01","amended_by":"BGBl. II Nr. 441/2023"} -->
 
 § 21. (1) Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
 (2) § 10 Abs. 3 und 4 in der Fassung der Verordnung BGBl. II Nr. 358/2012 tritt mit 15. Dezember 2012 in Kraft und ist auf alle Verschreibungen anzuwenden, die nach dem 14. Dezember 2012 ausgestellt werden.
@@ -279,6 +278,7 @@ vor der tatsächlichen Übermittlung die Einzelheiten der Beförderung der Probe
 (4) Die Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 291/2017 tritt mit Ablauf des Tages der Kundmachung in Kraft. § 11 Abs. 2 in der Fassung der Verordnung BGBl. II Nr. 243/2014 tritt mit Ablauf des Tages der Kundmachung der Verordnung BGBl. II Nr. 291/2017 außer Kraft.
 (5) Die §§ 5 Abs. 1 und 7 Abs. 1, 2, 2a, 2b, 2c, 2d und 3, sowie die Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 8/2021 treten mit 1. Jänner 2021 in Kraft.
 (6) Die Anlage 1 in der Fassung der Verordnung BGBl. II Nr. 279/2021 tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(7) § 7 Abs. 1, 2e und 3 sowie § 8 Abs. 4 in der Fassung der Verordnung BGBl. II Nr. 441/2023 treten mit 1. Jänner 2024 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"NOR40235510","since":"2021-06-30","amended_by":"BGBl. II Nr. 279/2021"} -->
