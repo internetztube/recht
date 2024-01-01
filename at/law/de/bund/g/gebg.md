@@ -195,7 +195,13 @@ sonstige Eingaben im öffentlichen Fürsorgewesen;
 - 6. Eingaben (Ansuchen, Anträge) in Bewirtschaftungsangelegenheiten (zum Beispiel Ansuchen um Bezugscheine, Dringlichkeitsbescheinigungen, Kontingentscheine usw.);
 - 7. Eingaben im Verwaltungsstrafverfahren;
 (Anm.: Z 8 aufgehoben durch BGBl. I Nr. 28/1999)
-- 9. Eingaben um Befreiung von der Rundfunk-, Fernsehrundfunk- und Fernsprechgebühr sowie Eingaben, mit denen die Übertragung der Rundfunk- oder Fernsehrundfunkbewilligung auf eine andere Person am angegebenen Standort beantragt wird, die Übernahme der Bewilligung nach dem Tod des Bewilligungsinhabers oder die Verlegung des Standortes durch den Bewilligungsinhaber angezeigt oder der Verzicht auf die Bewilligung erklärt wird;
+- 9. Eingaben
+  - a) um Befreiung vom ORFBeitrag gemäß § 4a des ORFBeitrags-Gesetzes 2024, BGBl. I Nr. 112/2023;
+  - b) um Zuschussleistung zum Fernsprechentgelt gemäß § 4 des Fernsprechentgeltzuschussgesetzes (FeZG), BGBl. I Nr. 142/2000;
+  - c) um Kostenbefreiung für einkommensschwache Haushalte gemäß § 72 des Erneuerbaren-Ausbau-Gesetzes (EAG), BGBl. I Nr. 150/2021 und um Kostendeckelung für Haushalte gemäß § 72a EAG;
+  - d) an das Bundesverwaltungsgericht hinsichtlich der Befreiung gemäß § 4a des ORFBeitrags-Gesetzes 2024, der Zuschussleistung gemäß § 4 FeZG sowie hinsichtlich der Kostenbefreiung und Kostendeckelung gemäß § 72 und § 72a EAG;
+  - e) mit denen eine Änderung des Beitragsschuldners des ORFBeitrages am selben Hauptwohnsitz angezeigt wird oder
+  - f) mit denen die Verlegung des Hauptwohnsitzes oder die Änderung von persönlichen Daten des Beitragsschuldners angezeigt wird.
 - 10. Ansuchen um Aufnahme in das öffentlich-rechtliche Dienstverhältnis und Eingaben öffentlich-rechtlich Bediensteter und ihrer Hinterbliebenen in Dienstrechtsangelegenheiten;
 - 11. Eingaben im Studien- und Prüfungswesen der hochschulischen postsekundären Bildungseinrichtungen im Sinne des § 1 Abs. 1 des Hochschul-Qualitätssicherungsgesetzes, BGBl. I Nr. 74/2011, und der kirchlichen theologischen Lehranstalten (Art. V § 1 des Konkordates zwischen dem Heiligen Stuhle und der Republik Österreich, BGBl. II Nr. 2/1934), einschließlich der Eingaben an diese Einrichtungen im Bereich der Studienberechtigung;
 - 12. Eingaben von Personen, die nicht durch berufsmäßige Parteienvertreter vertreten sind, um Anleitung zur Vornahme von Verfahrenshandlungen während eines Verfahrens;
@@ -214,7 +220,10 @@ sonstige Eingaben im öffentlichen Fürsorgewesen;
 - 25. Anfragen über das Bestehen von Rechtsvorschriften oder deren Anwendung;
 - 26. Eingaben um Ausstellung von Genehmigungen oder Bescheinigungen in Angelegenheiten der Verordnung (EG) Nr. 338/97 über den Schutz von Exemplaren wildlebender Tier- und Pflanzenarten durch Überwachung des Handels, ABl. Nr. L 61 vom 03.03.1997 S. 1, zuletzt geändert durch die Verordnung (EU) 2021/2280, ABl. Nr. L 473 S. 1;
 - 27. Eingaben um Ausstellung von Strafregisterbescheinigungen für ehrenamtliche Sanitäter gemäß § 14 Abs. 1 Z 1 Sanitätergesetz;
-- 28. Eingaben um Ausstellung von Strafregisterbescheinigungen für freiwilliges Engagement im Rahmen von Freiwilligenorganisationen gemäß § 3 Abs. 1 Freiwilligengesetz;
+- 28. Eingaben um Ausstellung von Strafregisterbescheinigungen für freiwilliges Engagement im Rahmen von
+  - a) Freiwilligenorganisationen gemäß § 3 Abs. 1 des Freiwilligengesetzes (FreiwG), BGBl. I Nr. 17/2012,
+  - b) spendenbegünstigten Einrichtungen gemäß § 4a des Einkommensteuergesetzes 1988 (EStG 1988), BGBl. Nr. 400/1988, oder Stiftungen gemäß §§ 4b oder 4c EStG 1988,
+  - c) gesetzlich anerkannten Kirchen und Religionsgesellschaften sowie nach innerkirchlichem Recht mit Wirksamkeit für den staatlichen Bereich errichteten und mit Rechtspersönlichkeit ausgestatteten Einrichtungen;
 - 29. Anträge, die im Zusammenhang mit dem Register der wirtschaftlichen Eigentümer gestellt werden, und diesbezügliche Rechtsmittelverfahren, wenn der Rechtszug an das Bundesfinanzgericht geht;
 - 30. Ansuchen um Austausch einer bis zum Ablauf des Übergangszeitraumes ausgestellten Bescheinigung des Daueraufenthaltes (§ 53a NAG), einer Daueraufenthaltskarte (§ 54a NAG) oder eines Aufenthaltstitels „Daueraufenthalt – EU“ (§ 45 NAG) gegen den Aufenthaltstitel „Artikel 50 EUV“. Der Bundesminister für Finanzen wird davon abweichend ermächtigt, mittels Verordnung Pauschalgebühren für das Ansuchen um Austausch eines gültigen Daueraufenthaltsdokumentes oder inländischen Einwanderungsdokumentes gegen ein neues Aufenthaltsdokument festzusetzen.
 Tarifpost
@@ -401,8 +410,10 @@ Tarifpost
 - 28. Zeugnisse, die für Zwecke der Verleihung oder Erstreckung der Verleihung der österreichischen Staatsbürgerschaft ausgestellt werden;
 - 29. Diebstahls- und Verlustanzeigebestätigungen, die auch als Berechtigung verwendet werden können;
 - 30. Bestätigungen über die Antragstellung gemäß Artikel 18 Abs. 1 lit. b des Abkommens über den Austritt des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union und der Europäischen Atomgemeinschaft (Austrittsabkommen).
-(3) Die Bestätigung über die Antragstellung gemäß Artikel 18 Abs. 1 lit. b des Abkommens über den Austritt des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union und der Europäischen Atomgemeinschaft (Austrittsabkommen) ist von den Verwaltungsabgaben des Bundes befreit.
-(Anm.: Tarifpost 15)
+(3) Von den Verwaltungsabgaben des Bundes befreit sind
+- 1. Bestätigungen über die Antragstellung gemäß Artikel 18 Abs. 1 lit. b des Abkommens über den Austritt des Vereinigten Königreichs Großbritannien und Nordirland aus der Europäischen Union und der Europäischen Atomgemeinschaft (Austrittsabkommen);
+- 2. Strafregisterbescheinigungen, die aufgrund einer gebührenbefreiten Eingabe gemäß § 14 Tarifpost 6 Abs. 5 Z 28 ausgestellt werden.
+(Anm.: Tarifpost)
 **15. Zulassungsscheine und Überstellungsfahrtscheine (§§ 41 und 46 KFG, BGBl. Nr. 267, in der jeweils geltenden Fassung)**
 (1) Bescheinigungen, die von einer gemäß § 40a KFG 1967, BGBl. Nr. 267, in der jeweils geltenden Fassung, eingerichteten Zulassungsstelle
 | a) | aus Anlaß der Zulassung zum Verkehr über die erfolgte Zulassung ausgestellt werden (Zulassungsschein), feste Gebühr …….………………..…………....... | 119,80 Euro, |
