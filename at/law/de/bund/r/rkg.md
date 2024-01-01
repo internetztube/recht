@@ -92,10 +92,11 @@ zu verwenden.
 (6) Wird die Zuwiderhandlung gegen die Bestimmungen des § 8 Abs. 1 und 2 jedoch durch eine Person begangen, die dem Heeresdisziplinarrecht unterliegt, findet Abs. 1 keine Anwendung; über eine solche Person ist jedoch, unbeschadet der strafgesetzlichen Verantwortlichkeit, ein Disziplinarverfahren gemäß den Bestimmungen des Heeresdisziplinargesetzes 2002, BGBl. I Nr. 167 in der Fassung des Bundesgesetzes BGBl. I Nr. 116/2006 durchzuführen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40096207","since":"2008-02-01"} -->
+<!-- {"label":"§ 10","id":"NOR40260999","since":"2024-01-01","amended_by":"BGBl. I Nr. 39/2024"} -->
 
-**Gebührenbefreiung**
-§ 10. Das Einholen von Meldeauskünften durch den Suchdienst des Österreichischen Roten Kreuzes und die Eröffnung und Nutzung einer Abfrageberechtigung aus dem Zentralen Melderegister gemäß § 16a Abs. 5 Meldegesetz 1991, BGBl. Nr. 9/1992 in der jeweils geltenden Fassung, zu diesem Zweck sowie die Übermittlung von Familiennachrichten sind von allen Gebühren und Bundesverwaltungsabgaben befreit.
+**Abgaben- und Gebührenbefreiung**
+§ 10. (1) Das Österreichische Rote Kreuz und seine Zweigvereine gemäß § 1 Abs 1 gelten abgabenrechtlich als Körperschaften des öffentlichen Rechts.
+Das Einholen von Meldeauskünften durch den Suchdienst des Österreichischen Roten Kreuzes und die Eröffnung und Nutzung einer Abfrageberechtigung aus dem Zentralen Melderegister gemäß § 16a Abs. 5 Meldegesetz 1991, BGBl. Nr. 9/1992 in der jeweils geltenden Fassung, zu diesem Zweck sowie die Übermittlung von Familiennachrichten sind von allen Gebühren und Bundesverwaltungsabgaben befreit.
 
 ## § 10a
 <!-- {"label":"§ 10a","id":"NOR40231541","since":"2021-03-26","amended_by":"BGBl. I Nr. 55/2021"} -->
