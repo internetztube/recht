@@ -20,65 +20,60 @@ language_status: "official"
 (3) Die Beihilfe für die Träger des öffentlichen Fürsorgewesens ergibt sich weiters aus einem Ausgleich für die Kürzung der Beihilfe bei Kranken- oder Kuranstalten auf Grund von Leistungen an den Träger des öffentlichen Fürsorgewesens, sofern der Kürzungsbetrag dem Träger des öffentlichen Fürsorgewesens in der über diese Leistung gelegten Rechnung bekanntgegeben wird.
 
 ## § 1a
-<!-- {"label":"§ 1a","id":"NOR40210519","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 1a","id":"NOR40254832","since":"2024-01-01","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 § 1a. Zusätzlich zur Beihilfe nach § 1 ist eine pauschalierte Beihilfe
 - 1. der Österreichischen Gesundheitskasse in der Höhe von 100 Millionen Euro pro Jahr;
 - 2. der Sozialversicherungsanstalt der Selbständigen in der Höhe von 30 Millionen Euro pro Jahr, zuzurechnen dem Rechenkreis der bäuerlichen Sozialversicherung,
-zu gewähren. Der Betrag ist monatlich bis zum 25. des Folgemonates vom Bundesminister für Finanzen an die in den Z 1 und 2 genannten Versicherungsträger zu überweisen.
+zu gewähren. Der Betrag ist monatlich bis zum 25. des Folgemonates vom Finanzamt für Großbetriebe an die in den Z 1 und 2 genannten Versicherungsträger zu überweisen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40205396","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 2","id":"NOR40254833","since":"2024-01-01","amended_by":"BGBl. I Nr. 110/2023"} -->
 
-§ 2. (1) Kranken- und Kuranstalten einschließlich der eigenen Kranken- und Kuranstalten der Sozialversicherungsträger und der Krankenfürsorgeeinrichtungen, die nach § 6 Abs. 1 Z 18 und 25 UStG 1994 befreite Umsätze bewirken, haben einen Anspruch auf eine Beihilfe in Höhe der im Zusammenhang mit den befreiten Umsätzen stehenden, nach § 12 Abs. 3 UStG 1994 nicht abziehbaren Vorsteuern, abzüglich 10% der Entgelte für nach § 6 Abs. 1 Z 18 oder 25 UStG 1994 befreite Umsätze, soweit sie nicht aus öffentlichen Mitteln stammen (Klassegelder, Entgelte für Privatpatienten). Eine Kürzung der Beihilfe im Ausmaß von 10% der nicht aus öffentlichen Mitteln stammenden Entgelte ist auch bei anderen befreiten Umsätzen vorzunehmen, für die zuvor nicht abzugsfähige Vorsteuern als Beihilfe in Anspruch genommen worden sind. Das Ausmaß der Kürzung wird bei steuerfreien Grundstücksumsätzen durch die Höhe der in den vorangegangenen 20 Jahren anteilig in Anspruch genommenen Beihilfen begrenzt. Die Beihilfe gilt in Fällen, in denen die Sachleistungskosten mit einem Landesfonds oder mit einem inländischen Sozialversicherungsträger verrechnet werden, als Teil der Mittel des jeweiligen Landesfonds oder inländischen Sozialversicherungsträgers.
+§ 2. (1) Unternehmer, die nach § 6 Abs. 1 Z 18 und 25 UStG 1994 befreite Umsätze mit ihren Kranken- und Kuranstalten bewirken, haben einen Anspruch auf eine Beihilfe in Höhe der im Zusammenhang mit diesen befreiten Umsätzen stehenden, nach § 12 Abs. 3 UStG 1994 nicht abziehbaren Vorsteuern, abzüglich 10% der Entgelte für nach § 6 Abs. 1 Z 18 und 25 UStG 1994 befreite Umsätze, soweit sie nicht aus öffentlichen Mitteln stammen (beispielsweise Klassegelder, Entgelte für Privatpatienten). Eine Kürzung der Beihilfe im Ausmaß von 10% der nicht aus öffentlichen Mitteln stammenden Entgelte ist auch bei anderen befreiten Umsätzen vorzunehmen, für die zuvor nicht abzugsfähige Vorsteuern als Beihilfe in Anspruch genommen worden sind. Das Ausmaß der Kürzung wird bei steuerfreien Grundstücksumsätzen durch die Höhe der in den vorangegangenen 20 Jahren anteilig in Anspruch genommenen Beihilfen begrenzt. Die Beihilfe gilt in Fällen, in denen die Sachleistungskosten mit einem Landesfonds oder mit einem inländischen Sozialversicherungsträger verrechnet werden, als Teil der Mittel des jeweiligen Landesfonds oder inländischen Sozialversicherungsträgers.
 (2) Die Regelung des Abs. 1 gilt auch für Unternehmer, die Lieferungen von menschlichem Blut (§ 6 Abs. 1 Z 21 UStG 1994) oder Umsätze gemäß § 6 Abs. 1 Z 22 UStG 1994 bewirken, wobei Umsätze an Unternehmer, die nach § 6 Abs. 1 Z 18 und 25 UStG befreite Umsätze bewirken, nicht unter die Kürzungsbestimmungen des Abs. 1 fallen. Für die Höhe der Beihilfe können auch mit den befreiten Umsätzen in direkten Zusammenhang stehende Vorsteuern geltend gemacht werden, die in einem anderen Mitgliedstaat der Europäischen Union angefallen sind, dort weder geltend gemacht werden dürfen noch anderweitig ersetzt werden können, und die für die Beihilfe angerechnet würden, wenn die Vorsteuern in Österreich bewirkt worden wären. Der Bundesminister für Finanzen kann durch Verordnung festlegen, wie der Nachweis des Beihilfenanspruchs in diesen Fällen erbracht werden muss.
 (3) Wird eine nach § 6 Abs. 1 Z 18, 22 oder 25 UStG 1994 befreite Leistung durch einen inländischen Sozialversicherungsträger regressiert, unterliegt auch das für den durchschnittlichen Vorsteuerkostenanteil verrechnete Beihilfenäquivalent in Höhe von 11,11% den Legalzessionsbestimmungen gemäß § 332 ASVG bzw. den vergleichbaren Legalzessionsbestimmungen in § 190 GSVG, § 178 BSVG, § 125 B-KUVG und § 64a NVG.
 (4) Besteht für eine Einrichtung, die Beihilfen nach Abs. 1 in Anspruch genommen hat, dieser Anspruch nicht mehr und kann eine Vorsteuerberichtigung gemäß § 12 Abs. 10 UStG 1994 geltend gemacht werden, so ist der gemeine Wert der Anlagegüter der Einrichtung als fiktiver Verkaufserlös für eine Kürzung nach Abs. 1 anzusetzen. Die Kürzung ist durch die in Anspruch genommene Vorsteuerberichtigung begrenzt.
 (5) Wird ein Gegenstand des Anlagevermögens eines Unternehmers, welcher nach § 1 oder § 2 eine Beihilfe bezieht, durch eine Änderung der Verwendung einer Vorsteuerberichtigung unterworfen, so ist die dafür in Anspruch genommene Beihilfe für die gleichen Zeiträume und in gleicher Höhe wie die Vorsteuerberichtigung zu kürzen. Wechselt die Verfügungsmacht über einen solchen im Zuge eines gemäß UStG 1994 nicht steuerbaren Umsatzes, so erfolgt eine Kürzung in der Höhe, die bei Steuerbarkeit eine zum Zeitpunkt der Verwirklichung des Sachverhalts erfolgte Vorsteuerberichtigung bzw. eine Beihilfenkürzung nach Abs. 1 unter Anwendung eines fiktiven Entgelts in Höhe des gemeinen Werts ausgelöst hätte.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR12055543","since":"1996-12-31"} -->
+<!-- {"label":"§ 3","id":"NOR40254834","since":"2024-01-01","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 § 3. (1) Ärzte, Dentisten und sonstige Vertragspartner haben Anspruch auf einen Ausgleich, der sich nach den von den Sozialversicherungsträgern, den Krankenfürsorgeeinrichtungen und den von den Trägern des öffentlichen Fürsorgewesens gezahlten Entgelten für Leistungen im Sinne des § 6 Abs. 1 Z 19 UStG 1994 richtet.
 (2) Alten-, Behinderten- und Pflegeheime, die nach § 6 Abs. 1 Z 18 und 25 UStG 1994 befreite Umsätze bewirken, haben Anspruch auf einen Ausgleich, der sich nach den Entgelten von seiten der Träger des öffentlichen Fürsorgewesens richtet.
-(3) Der Bundesminister für Finanzen hat im Einvernehmen mit dem Bundesminister für Arbeit und Soziales mit Verordnung die Ausgleichssätze auf Grund von Erfahrungen über die wirtschaftlichen Verhältnisse bei der jeweiligen Gruppe von Unternehmern festzusetzen.
+(3) Der Bundesminister für Finanzen hat im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz mit Verordnung die Ausgleichssätze auf Grund von Erfahrungen über die wirtschaftlichen Verhältnisse bei der jeweiligen Gruppe von Unternehmern festzusetzen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40217836","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 4","id":"NOR40254835","since":"2024-01-01","amended_by":"BGBl. I Nr. 110/2023"} -->
 
-§ 4. Mit Ausnahme der im letzten Satz geregelten sinngemäßen Anwendung des ASVG finden die Bestimmungen der BAO Anwendung; die Beihilfen und Ausgleichszahlungen gemäß §§ 1 bis 3 und die Beträge gemäß § 9 gelten als selbst zu berechnende Abgaben. Für die Ausgleichszahlungen des § 3 Abs. 1 gelten bezüglich der Beziehungen zwischen anspruchsberechtigten Vertragspartnern (Ärzte, Dentisten und sonstige Vertragspartner) einerseits und Sozialversicherungsträgern, Krankenfürsorgeeinrichtungen und Trägern des öffentlichen Fürsorgewesens andererseits sinngemäß die Verfahrensbestimmungen der §§ 352 ff ASVG.
+§ 4. (1) Auf die Beihilfe nach diesem Bundesgesetz sind die Bestimmungen der Bundesabgabenordnung, BGBl. Nr. 194/1961, anzuwenden.
+(2) Abweichend davon gelten für die Ausgleichszahlungen des § 3 Abs. 1 bezüglich der Beziehungen zwischen anspruchsberechtigten Vertragspartnern (Ärzte, Dentisten und sonstige Vertragspartner) einerseits und Sozialversicherungsträgern, Krankenfürsorgeeinrichtungen und Trägern des öffentlichen Fürsorgewesens andererseits sinngemäß die Verfahrensbestimmungen der §§ 352 ff ASVG.
+(3) Die Beihilfen und Ausgleichszahlungen gemäß §§ 1 bis 3 und die Beiträge gemäß § 9 sind selbst zu berechnende Abgaben.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40162375","since":"2014-06-13","amended_by":"BGBl. I Nr. 40/2014"} -->
+<!-- {"label":"§ 5","id":"NOR40254836","since":"2024-01-01","amended_by":"BGBl. I Nr. 110/2023"} -->
 
-§ 5. Ändert sich nachträglich die Bemessungsgrundlage für die Beihilfe, so ist die Beihilfe entsprechend zu berichtigen. Die Berichtigung ist vor Abgabe der Jahreserklärung für jenen Kalendermonat vorzunehmen, in dem sich die Verhältnisse geändert haben, dann mit einer Jahreserklärung für das Kalenderjahr.
+§ 5. (1) Ändert sich nachträglich die Bemessungsgrundlage im Sinne des § 1, § 2 oder § 11 für die Beihilfe, ist die Beihilfe entsprechend zu berichtigen. Auf die Berichtigung sind § 16 Abs. 1, Abs. 3 und Abs. 4 UStG 1994 sinngemäß anzuwenden.
+(2) Erweist sich die Erklärung der Beihilfe als unvollständig oder nicht richtig, hat eine Berichtigung der Erklärung der Beihilfe zu erfolgen. Das zuständige Finanzamt hat die Beihilfe festzusetzen, solange nicht ein das Kalendermonat beinhaltender Festsetzungsbescheid aufgrund einer Jahreserklärung erlassen wurde.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40205397","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
+<!-- {"label":"§ 6","id":"NOR40254837","since":"2024-01-01","amended_by":"BGBl. I Nr. 110/2023"} -->
 
-§ 6. (1) Die Geltendmachung der Beihilfe nach §§ 1 und 2 hat von den in §§ 1 und 2 genannten Unternehmern bzw. ihren Rechtsträgern für jeden Monat mit Erklärung zu erfolgen. Die Erklärungen sind bei der gemäß § 4 für die Einhebung und zwangsweise Einbringung zuständigen Stelle im Wege der Länder, des Hauptverbandes der Sozialversicherungsträger (Anm. 1) oder soweit sie Beihilfen gemäß § 2 Abs. 2 betreffen und nicht Krankenbeförderungseinrichtungen der Länder und Gemeinden zuordenbar sind des Österreichischen Roten Kreuzes einzureichen.
-(2) In gleichem Wege ist, beginnend für das Jahr 2014, eine zusammenfassende Jahreserklärung bis zum Ende des Monats Juni des Folgejahres abzugeben.
+§ 6. (1) Die Geltendmachung der Beihilfe nach §§ 1 und 2 hat von den in §§ 1 und 2 genannten Unternehmern für jeden Kalendermonat mit einer elektronischen Erklärung im Wege von FinanzOnline zu erfolgen.
+(2) Bis zum 30. Juni jeden Kalenderjahres ist eine elektronische Jahreserklärung für das vorangegangene Kalenderjahr im Wege von FinanzOnline zu übermitteln. Das zuständige Finanzamt hat die Beihilfe nach Ablauf des Kalenderjahres mit Bescheid festzusetzen.
 (3) Wird die Beihilfe nachträglich für ein Jahr erklärt, für das keine Monatserklärungen eingebracht wurden, so kann die Erklärung im Wege der zusammenfassenden Jahreserklärung eingebracht werden.
 (4) Der Anspruch auf Geltendmachung der Beihilfe verjährt fünf Jahre nach Ablauf des Jahres, in dem der Beihilfenanspruch entstanden ist.
-(__________________
-Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1.1.2020 ersetzt durch „Dachverband der Sozialversicherungsträger“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40137498","since":"2014-03-01","amended_by":"BGBl. I Nr. 22/2012"} -->
+<!-- {"label":"§ 7","id":"NOR40254838","since":"2024-01-01","amended_by":"BGBl. I Nr. 110/2023"} -->
 
-§ 7. Die Beihilfe nach § 1a wird in zwölf Teilbeträgen, jeweils am Ersten eines Kalendermonats, an den Hauptverband der Sozialversicherungsträger (Anm. 1) ausbezahlt. Der Hauptverband der Sozialversicherungsträger (Anm. 1) hat die erhaltenen Beträge entsprechend weiter zu verteilen.
-(__________________
-Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1.1.2020 ersetzt durch „Dachverband der Sozialversicherungsträger“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
+§ 7. Die Beihilfe nach § 1a wird in zwölf Teilbeträgen, jeweils am Ersten eines Kalendermonats, an den Dachverband der Sozialversicherungsträger ausbezahlt. Der Dachverband der Sozialversicherungsträger hat die erhaltenen Beträge entsprechend weiter zu verteilen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40137499","since":"2012-04-01","amended_by":"BGBl. I Nr. 22/2012"} -->
+<!-- {"label":"§ 8","id":"NOR40254839","since":"2024-01-01","amended_by":"BGBl. I Nr. 110/2023"} -->
 
-§ 8. (1) Die Auszahlung der Beihilfen nach § 1 Abs. 2 für die Träger der Sozialversicherung erfolgt im Wege des Hauptverbandes der Sozialversicherungsträger (Anm. 1). Die Auszahlung der Beihilfen nach § 1 Abs. 2 an die Krankenfürsorgeeinrichtungen und Träger des öffentlichen Fürsorgewesens und nach § 1 Abs. 3 hat im Wege der Länder zu erfolgen.
-(2) Die Auszahlung der Beihilfen nach § 2 Abs. 1 hat, wenn eine Leistungserbringung auf Grund von Verträgen mit österreichischen Sozialversicherungsträgern erfolgt und für eigene Kranken- und Kuranstalten der Sozialversicherungsträger im Wege des Hauptverbandes (Anm. 1), für Krankenanstalten, die Sachleistungen mit Landesfonds verrechnen, im Wege der Landesfonds, in allen anderen Fällen im Wege der Länder zu erfolgen.
-(3) Die Auszahlung der Beihilfen nach § 2 Abs. 2 hat – soweit sie sich auf Krankenbeförderungseinrichtungen der Länder und Gemeinden beziehen – im Wege der Länder, die Auszahlung der anderen Beihilfen nach § 2 Abs. 2 im Wege des Österreichischen Roten Kreuzes zu erfolgen.
-(4) Die Beihilfen sind spätestens am 25. Tag des auf die Einreichung der gesammelten Erklärungen folgenden Kalendermonats den Ländern, dem Hauptverband (Anm. 1) bzw. dem Österreichischen Roten Kreuz anzuweisen. Die ausgezahlten Beträge sind unverzüglich an die Anspruchsberechtigten weiterzuleiten.
-(__________________
-Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1.1.2020 ersetzt durch „Dachverband der Sozialversicherungsträger“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
+§ 8. (1) Für die Erhebung der Beihilfe mit Ausnahme des § 1a ist jenes Finanzamt zuständig, das für die Erhebung der Umsatzsteuer zuständig ist.
+(2) Beihilfen, die nicht aufgrund einer Festsetzung auszuzahlen sind, sind in voller Höhe spätestens am 25. Tag des auf die Einreichung der Monatserklärung folgenden Kalendermonats auf das vom Unternehmer bekanntgegebene Bankkonto zu überweisen. Eine Rückforderung, die sich nicht aufgrund einer Festsetzung ergibt, ist am 25. Tag des auf die Einreichung der Monatserklärung folgenden Kalendermonats fällig.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR12055549","since":"1996-12-31"} -->
@@ -87,11 +82,9 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 (2) Die Verpflichtung nach Abs. 1 erlischt nach zehn Jahren, gerechnet vom letzten Kalendermonat, für den eine Beihilfe geltend gemacht worden ist.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR12055550","since":"1996-12-31"} -->
+<!-- {"label":"§ 10","id":"NOR40254840","since":"2024-01-01","amended_by":"BGBl. I Nr. 110/2023"} -->
 
-§ 10. Die Auszahlung des Ausgleichs nach § 3 Abs. 1 durch die Sozialversicherungsträger, die Krankenfürsorgeeinrichtungen oder die Träger des öffentlichen Fürsorgewesens und die Auszahlung des Ausgleichs nach § 3 Abs. 2 durch die Träger des öffentlichen Fürsorgewesens hat zugleich mit der Auszahlung des Entgelts zu erfolgen. Die zu Recht ausgezahlten Ausgleichsbeträge sind diesen Institutionen im Wege der Länder und des Hauptverbandes der Sozialversicherungsträger (Anm. 1) zu ersetzen. Diese Beträge sind vom Bund bis zum 25. Tage des der Geltendmachung folgenden Kalendermonats dem Hauptverband der Sozialversicherungsträger (Anm. 1) und den Ländern zu überweisen und von diesen unverzüglich weiterzuleiten.
-(__________________
-Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1.1.2020 ersetzt durch „Dachverband der Sozialversicherungsträger“, vgl. § 720 ASVG, BGBl. Nr. 189/1955, idF BGBl. I Nr. 100/2018)
+§ 10. Die Auszahlung des Ausgleichs nach § 3 Abs. 1 durch die Sozialversicherungsträger, die Krankenfürsorgeeinrichtungen oder die Träger des öffentlichen Fürsorgewesens und die Auszahlung des Ausgleichs nach § 3 Abs. 2 durch die Träger des öffentlichen Fürsorgewesens hat zugleich mit der Auszahlung des Entgelts zu erfolgen. Die zu Recht ausgezahlten Ausgleichsbeträge können von diesen Institutionen im Wege der Erklärung gemäß § 6 geltend gemacht werden.
 
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40205398","since":"2018-08-15","amended_by":"BGBl. I Nr. 62/2018"} -->
@@ -116,9 +109,10 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 § 14. Für die Mitwirkung anderer Gebietskörperschaften und Einrichtungen bei der technischen Durchführung ist der Bundesminister für Finanzen hinsichtlich der entstehenden Verwaltungskosten nicht ersatzpflichtig.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12055555","since":"1996-12-31"} -->
+<!-- {"label":"§ 15","id":"NOR40254841","since":"2024-01-01","amended_by":"BGBl. I Nr. 110/2023"} -->
 
-§ 15. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, soweit die Sozialversicherungsträger und ihr Verband betroffen sind, im Einvernehmen mit dem Bundesminister für Arbeit und Soziales betraut.
+§ 15. (1) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, soweit die Sozialversicherungsträger oder der Dachverband der Sozialversicherungsträger betroffen sind, im Einvernehmen mit dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz betraut.
+(2) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40254842","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
