@@ -894,11 +894,8 @@ vorzulegen. Nach Einlangen dieser Erklärungen im Bundesamt für Sicherheit im G
 <!-- {"label":"§ 25a","id":"NOR40259206","since":"2024-01-01","amended_by":"BGBl. I Nr. 193/2023"} -->
 
 **Abverkaufsfristen nach Änderung oder Rechtsübergang**
-§ 25a. (1) Arzneispezialitäten, an denen Änderungen gemäß der Verordnung (EG) Nr. 1234/2008 oder gemäß §§ 24 oder 25 durchgeführt werden, dürfen ohne diese Änderung
-- 1. vom pharmazeutischen Unternehmer innerhalb eines Jahres nach behördlicher Genehmigung oder Meldung dieser Änderung,
-- 2. von anderen zur Abgabe Berechtigten bis zum jeweiligen Verfalldatum der Arzneispezialität
-in Verkehr gebracht werden, es sei denn, diese Übergangsfrist ist aus Gründen der Arzneimittelsicherheit nicht vertretbar.
-(2) Inhaber einer Genehmigung für den Vertrieb im Parallelimport haben alle zur Wahrung der Übereinstimmung im Sinne des § 10c erforderlichen Änderungen innerhalb der Frist, die dem pharmazeutischen Unternehmer gemäß Abs. 1 eingeräumt ist, nachzuvollziehen.
+§ 25a. (1) Arzneispezialitäten, an denen Änderungen gemäß der Verordnung (EG) Nr. 1234/2008 oder gemäß §§ 24 oder 25 durchgeführt werden, dürfen ohne diese Änderung bis zum jeweiligen Verfalldatum der Arzneispezialität in Verkehr gebracht werden, es sei denn, dies ist aus Gründen der Arzneimittelsicherheit nicht vertretbar.
+(2) Inhaber einer Genehmigung für den Vertrieb im Parallelimport haben alle zur Wahrung der Übereinstimmung im Sinne des § 10c erforderlichen Änderungen innerhalb eines Jahres nach behördlicher Genehmigung oder Meldung dieser Änderung umzusetzen.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40256820","since":"2024-01-01","amended_by":"BGBl. I Nr. 186/2023"} -->
@@ -1398,16 +1395,14 @@ Dabei ist insbesondere Bedacht zu nehmen, dass jeglicher Anschein der unsachlich
 - 1. Vollblutkonserven, Suspensionen zellulärer oder korpuskulärer Blutbestandteile, Einzelspenderzubereitungen,
 - 2. natives menschliches oder tierisches Gewebe.
 (3) Die Abs. 1 und 2 gelten nicht für radioaktive Arzneimittel. Diese dürfen vom Hersteller, Depositeur oder Arzneimittel-Großhändler nur an Inhaber einer Bewilligung für den Umgang mit radioaktiven Stoffen gemäß dem Strahlenschutzgesetz 2020 (StrSchG 2020), BGBl. I Nr. 50/2020, abgegeben werden.
-(4) Fütterungsarzneimittel dürfen vom Hersteller, Depositeur oder Arzneimittel-Großhändler auf Verschreibung des behandelnden Tierarztes direkt an Verbraucher abgegeben werden. Die wiederholte Abgabe auf eine Verschreibung ist unzulässig.
-(5) Abs. 1 gilt nicht für Arzneispezialitäten gemäß § 7 Abs. 4 und § 59 Abs. 7a.
-(6) Vom Hersteller, Depositeur oder Arzneimittel-Großhändler dürfen Arzneimittel, deren Abgabe im Kleinverkauf nicht den Apotheken vorbehalten ist, direkt an Bandagisten, Orthopädieschuhmacher, Orthopädietechniker, Zahntechniker, Fußpfleger, Inhaber einer Berechtigung für den Huf- und Klauenbeschlag und Masseure abgegeben werden, sofern es sich dabei um Arzneimittel handelt, die diese Gewerbetreibenden für die Ausübung ihrer Tätigkeit benötigen.
-(7) Vom Hersteller, Depositeur oder Arzneimittel-Großhändler dürfen Dentalarzneimittel, die
+(4) Vom Hersteller, Depositeur oder Arzneimittel-Großhändler dürfen Arzneimittel, deren Abgabe im Kleinverkauf nicht den Apotheken vorbehalten ist, direkt an Bandagisten, Orthopädieschuhmacher, Orthopädietechniker, Zahntechniker, Fußpfleger und Masseure abgegeben werden, sofern es sich dabei um Arzneimittel handelt, die diese Gewerbetreibenden für die Ausübung ihrer Tätigkeit benötigen.
+(5) Vom Hersteller, Depositeur oder Arzneimittel-Großhändler dürfen Dentalarzneimittel, die
 - 1. nicht der Rezeptpflicht unterliegen und
 - 2. ausschließlich dazu bestimmt sind, von Zahnärzten, Fachärzten für Zahn-, Mund- und Kieferheilkunde oder Dentisten am Patienten angewendet zu werden,
 direkt an diese sowie an Zahnambulatorien abgegeben werden.
-(8) Medizinische Gase dürfen vom Hersteller, Depositeur oder Arzneimittel-Großhändler an Krankenanstalten ohne Anstaltsapotheke und an Gewerbetreibende abgegeben werden, die gemäß der Gewerbeordnung 1994 zur Abgabe komprimierter technischer Gase berechtigt sind.
-(9) Arzneimittel zur klinischen Prüfung dürfen vom Hersteller, Depositeur und Arzneimittel-Großhändler auch direkt an Krankenanstalten ohne Anstaltsapotheke und an Prüfer abgegeben werden.
-(10) Rettungs- und Krankenbeförderungsdienste einer Gebietskörperschaft dürfen Arzneimittel, die sie zur Erfüllung ihrer Aufgaben im Rahmen der Rettung und Krankenbeförderung benötigen, aus jenen Anstaltsapotheken beziehen, die von Krankenanstalten betrieben werden, deren Träger diese Gebietskörperschaft ist.
+(6) Medizinische Gase dürfen vom Hersteller, Depositeur oder Arzneimittel-Großhändler an Krankenanstalten ohne Anstaltsapotheke und an Gewerbetreibende abgegeben werden, die gemäß der Gewerbeordnung 1994 zur Abgabe komprimierter technischer Gase berechtigt sind.
+(7) Arzneimittel zur klinischen Prüfung dürfen vom Hersteller, Depositeur und Arzneimittel-Großhändler auch direkt an Krankenanstalten ohne Anstaltsapotheke und an Prüfer abgegeben werden.
+(8) Rettungs- und Krankenbeförderungsdienste einer Gebietskörperschaft dürfen Arzneimittel, die sie zur Erfüllung ihrer Aufgaben im Rahmen der Rettung und Krankenbeförderung benötigen, aus jenen Anstaltsapotheken beziehen, die von Krankenanstalten betrieben werden, deren Träger diese Gebietskörperschaft ist.
 
 ## § 57a
 <!-- {"label":"§ 57a","id":"NOR40257546","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
@@ -1514,15 +1509,15 @@ abgegeben werden.
 **VII. ABSCHNITT**
 **Betriebsvorschriften**
 **Betriebsordnung**
-§ 62. (1) Soweit es geboten ist, um die für die Gesundheit und das Leben von Mensch oder Tier erforderliche Beschaffenheit der Arzneimittel oder Wirkstoffe und die Versorgung mit Arzneimitteln oder Wirkstoffen zu gewährleisten, hat der Bundesminister für Gesundheit durch Verordnung Betriebsordnungen für Betriebe, die Arzneimittel oder Wirkstoffe herstellen, kontrollieren oder in Verkehr bringen, zu erlassen.
+§ 62. (1) Soweit es geboten ist, um die für die Gesundheit und das Leben erforderliche Beschaffenheit der Arzneimittel oder Wirkstoffe und die Versorgung mit Arzneimitteln oder Wirkstoffen zu gewährleisten, hat der Bundesminister für Gesundheit durch Verordnung Betriebsordnungen für Betriebe, die Arzneimittel oder Wirkstoffe herstellen, kontrollieren oder in Verkehr bringen, zu erlassen.
 (2) Nicht als Betriebe im Sinne des Abs. 1 gelten
 - 1. Öffentliche Apotheken, die im Rahmen des üblichen Apothekenbetriebs gemäß der Apothekenbetriebsordnung 2005, BGBl. II Nr. 65/2005, in der jeweils geltenden Fassung, Arzneimittel herstellen, kontrollieren oder in Verkehr bringen,
 - 2. Anstaltsapotheken, die im Rahmen des üblichen Apothekenbetriebs gemäß der Apothekenbetriebsordnung 2005 Arzneimittel herstellen, kontrollieren oder in Verkehr bringen,
 - 3. Anstaltsapotheken hinsichtlich der Herstellung von Prüfpräparaten, soweit es sich um das Umfüllen einschließlich des Abfüllens, das Abpacken und das Kennzeichnen handelt, und die Prüfpräparate zur Anwendung in einer Krankenanstalt im Rahmen derselben klinischen Prüfung bestimmt sind,
 - 4. Anstaltsapotheken hinsichtlich der Herstellung von Prüfpräparaten, soweit es sich um magistrale oder offizinale Zubereitungen als Prüfpräparat handelt und die Prüfpräparate zur Anwendung in einer Krankenanstalt im Rahmen derselben klinischen Prüfung bestimmt sind,
-- 5. ärztliche und tierärztliche Hausapotheken,
+- 5. ärztliche Hausapotheken,
 - 6. Gewebebanken, soweit deren Tätigkeit gemäß § 1 des Gewebesicherheitsgesetzes ausschließlich in dessen Anwendungsbereich fällt,
-- 7. Betriebe, die gemäß § 59 Abs. 3, 4, 7a und 8 zur Abgabe von Arzneimitteln berechtigt sind,
+- 7. Betriebe, die gemäß § 59 Abs. 3, 4 und 7 zur Abgabe von Arzneimitteln berechtigt sind,
 - 8. nuklearmedizinische Institutionen oder Laboratorien, die radioaktive Arzneimittel ausschließlich zum Zwecke der unmittelbaren Anwendung an Patienten herstellen oder diese Arzneimittel an Inhaber einer Bewilligung für den Umgang mit radioaktiven Stoffen gemäß dem Strahlenschutzgesetz 2020, abgeben, und
 - 9. Sanitätseinrichtungen des Bundesheeres, in denen für die ärztliche Versorgung von Angehörigen des Bundesheeres Arzneimittel hergestellt werden.
 (2a) Sofern öffentliche Apotheken Arzneimittel über den üblichen Apothekenbetrieb hinaus an andere öffentliche Apotheken, an Anstaltsapotheken oder an Krankenanstalten abgeben, bedürfen diese einer entsprechenden Bewilligung gemäß § 63 Abs. 1. Dies gilt auch für Anstaltsapotheken, die Arzneimittel an andere Anstaltsapotheken oder Krankenanstalten, außer an jene, die die jeweilige Anstaltsapotheke betreibt, abgeben.
@@ -2423,6 +2418,31 @@ zu öffnen, um die benötigten Dosen auszueinzeln bzw. zu stückeln.
 (____________
 Anm. 1: Veröffentlichung der Mitteilung erfolgte am 31.7.2021)
 
+## § 94k
+<!-- {"label":"§ 94k","id":"NOR40259210","since":"2024-01-01","amended_by":"BGBl. I Nr. 193/2023"} -->
+
+**Übergangsregelungen zur Novelle BGBl. I Nr. 193/2023**
+§ 94k. (1) Wird der Zulassungsinhaber, der Inhaber einer Registrierung, der Arzneimittel-Großhändler oder Arzneimittel-Vollgroßhändler auf Grund einer Verordnung gemäß § 57a Abs. 2 zur Bevorratung von Arzneispezialitäten verpflichtet, gebührt ihm auf Antrag eine Entschädigung für die dadurch entstandenen, über die für die Deckung des Bedarfs der Patienten im Inland übliche Bevorratung hinausgehenden, Mehrkosten.
+(2) Mehrkosten gemäß Abs. 1 sind
+- 1. entstandene Mehrkosten für die Lagerung, höchstens jedoch in Hohe von 5 % des Fabrikabgabepreises pro Arzneispezialität, und
+- 2. Kosten in Höhe des 3-Monats-Euribor-Satzes zuzüglich 0,25 Prozentpunkte, berechnet auf den Fabrikabgabepreis pro Arzneispezialität.
+(3) Der Antrag ist bis 31. Dezember jedes Jahres für die im Vorjahr anfallenden Kosten zu stellen. Dem Antrag sind sämtliche Unterlagen zum Nachweis der Mehrkosten beizulegen. Die Richtigkeit der Berechnung der Mehrkosten ist durch einen unabhängigen Wirtschaftsprüfer zu bestätigen.
+(4) Auf Grund dieser Bestimmung erlassene Bescheide, denen unrichtige Angaben eines Antragstellers über anspruchsbegründende Tatsachen zugrunde liegen, leiden an einem mit Nichtigkeit bedrohten Fehler gemäß § 68 Abs. 4 Z 4 AVG.
+(5) Zuständige Behörde ist das Bundesamt für Sicherheit im Gesundheitswesen.
+(6) Der für das Gesundheitswesen zuständige Bundesminister kann durch Verordnung nähere Vorgaben zur Berechnung der Mehrkosten und die entsprechenden Nachweise sowie zum Verfahren erlassen.
+
+## § 94l
+<!-- {"label":"§ 94l","id":"NOR40259211","since":"2024-01-01","amended_by":"BGBl. I Nr. 193/2023"} -->
+
+§ 94l. (1) Wird der Arzneimittel-Großhändler oder Arzneimittel-Vollgroßhändler auf Grund einer Verordnung gemäß § 57a Abs. 3 zur Bevorratung von Wirk- oder Hilfsstoffen verpflichtet, gebührt ihm auf Antrag eine Entschädigung für die Kosten von auf Grund einer Überschreitung des Verfalldatums nicht abgegebener Wirkstoffe.
+(2) Kosten gemäß Abs. 1 sind
+- 1. der Einkaufspreis des nicht abgegebenen Wirkstoffs,
+- 2. Kosten in Höhe des 3-Monats-Euribor-Satzes zuzüglich 0,25 Prozentpunkte, berechnet auf den Einkaufspreis des nicht abgegebenen Wirkstoffs,
+- 3. Entsorgungskosten, und
+- 4. entstandene Lagerkosten, höchstens jedoch in Höhe von 5 % des Einkaufspreises,
+abzüglich des aus dem Verkauf des zu bevorratenden Wirkstoffs erzielten Gewinns.
+(3) § 94k Abs. 3 bis 6 gilt.
+
 ## § 95
 <!-- {"label":"§ 95","id":"NOR40259209","since":"2024-01-01","amended_by":"BGBl. I Nr. 193/2023"} -->
 
@@ -2460,6 +2480,8 @@ Anm. 1: Veröffentlichung der Mitteilung erfolgte am 31.7.2021)
 (21) § 2 Abs. 7c sowie § 59a Abs. 5, 5a und 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (22) § 57a Abs. 3 und § 84 Abs. 1 Z 23 sowie die Bezeichnung des § 95 Abs. 21 in der Fassung des Budgetbegleitgesetzes 2024, BGBl. I Nr. 152/2023, treten mit dem der Kundmachung folgenden Tag in Kraft.
 (22) § 1 Abs. 1 Z 1 und 2, Abs. 2, Abs. 3 Z 1 bis 5, 10 und 11 und Abs. 8 bis 25, § 2 Abs. 7, 7c, 11a, 13, 13b und 17 bis 20, § 2b Abs. 1 bis 13, § 3, § 4 Abs. 3 Z 2 und 3, § 4 Abs. 4, § 5 Abs. 3, § 7 Abs. 1 Z 1 und 2, Abs. 3 bis 12,§ 7b § 8 Abs. 1 Z 2, § 9a Abs. 1 Z 11a, 21, 28 und 29 und Abs. 3 bis 6, § 9c, § 9d, § 10 Abs. 1 und 3 bis 12, § 10a Abs. 1, § 10b, § 11 Abs. 1 Z 1 bis 3, Abs. 2 und Abs. 3 Z 7 und 8, § 13 Abs. 1, § 15 Abs. 1, Abs. 2 Z 14 und Abs. 3 bis 6, § 16 Abs. 2 und Abs. 4 bis 6, § 16a Abs. 4, § 17 Abs. 1 Z 1, Abs. 2 bis 6 und 9, § 18 Abs. 3 und 5, § 18a Abs. 1 bis 4, § 19 Abs. 1 Z 12 bis 16 und Abs. 2 und 3, § 19b, § 20 Abs. 2 bis 4, § 21 Abs. 3, § 22 Abs. 2 und 3, § 23 Abs. 1 Z 1 und 2 und Abs. 2 bis 7, § 24 Abs. 3 Z 2, § 24a Abs. 1 Z 1 und Abs. 2, § 26 Abs. 2 bis 7, § 27 Abs. 5 und 6, § 50 Abs. 2 Z 3, § 50a Abs. 5, § 53 Abs. 1 Z 12, § 54 Abs. 2, § 57 Abs. 1 Z 1 und Abs. 4 bis 8, § 58 Abs. 1, § 59 Abs. 3 und Abs. 7 bis 10, § 59a Abs. 1, Abs. 2, Abs. 3 Z 2, Abs. 4 Z 1 und 4, Abs. 5 und Abs. 7, § 61 Abs. 1 Z 3 bis 5 und Abs. 3, § 62 Abs. 1 und Abs. 2 Z 5 und 7, § 62a Abs. 1, § 64 Abs. 1 und 3, § 66, § 67 Abs. 1, § 68 Abs. 4 und 5, § 69 Abs. 1, § 75b Abs. 2, § 75d Abs. 3, § 75e Abs. 1 Z 1, § 75f Abs. 5, § 75g Abs. 1 Z 3, §75i Abs. 2 Z 3 und 4, § 75p Abs. 1 und 2, § 75q Abs. 1, § 76 Abs. 3, 4 und 6, § 76b Abs. 1 und 9, § 78 Abs. 1 und 3, § 78a Z 2, § 80 Abs. 1 und Abs. 3 Z 6, § 81a, § 82b Abs. 1, § 83 Abs. 1 Z 1, 2 und 3,§ 84 Abs. 1 Z 16, § 86 Abs. 4 Z 14, 19 und 20, § 94a Abs. 6, § 94c Abs. 1, § 94d Abs. 1, § 94g sowie § 95 Abs. 21 in der Fassung des Bundesgesetzes BGBl. I Nr. 186/2023 treten mit 1. Jänner 2024 in Kraft; gleichzeitig treten § 2 Abs. 10a, § 4 Abs. 3 Z 4, § 7 Abs. 1 Z 3, § 10a Abs. 2, § 11 Abs. 3 Z 9, § 24b Abs. 3, § 48b Abs. 3, § 50b, § 57 Abs. 1 Z 1a und Z 5 lit. d, § 75g Abs. 1 Z 4 sowie § 97 Z 4, 5, 13, 14, 19, 21, 25 und 26 außer Kraft.
+(23) § 94k und § 94l in der Fassung des Bundesgesetzes BGBl. I Nr. 193/2023 treten mit dem der Kundmachung folgenden Tag in Kraft und mit 31. Dezember 2027 außer Kraft. Sie sind auf Ansprüche, die bis zum Ablauf des 31. Dezember 2027 entstanden sind, weiterhin anwendbar.
+(24) § 25a in der Fassung des Bundesgesetzes BGBl. I Nr. 193/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft. § 62 Abs. 2 Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 193/2023 tritt gleichzeitig mit dem Bundesgesetz, mit dem ein Tierarzneimittelgesetz (TAMG) erlassen wird, in Kraft; § 57 Abs. 1 Z 1, Z 1a und Z 5 lit. d sowie § 62 Abs. 2 Z 7 in der Fassung jenes Bundesgesetzes, mit dem ein Tierarzneimittelgesetz (TAMG) erlassen wird, treten nicht in Kraft.
 
 ## § 95a
 <!-- {"label":"§ 95a","id":"NOR40027594","since":"2002-03-01","amended_by":"BGBl. I Nr. 33/2002"} -->
