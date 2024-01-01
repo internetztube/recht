@@ -70,13 +70,13 @@ Anm. 1: 0,01196 Euro je m3
 Anm. 2: 0,0038 Euro je m3)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40254826","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 6","id":"NOR40258751","since":"2024-01-01","amended_by":"BGBl. I Nr. 201/2023"} -->
 
 **Erhebung der Abgabe**
 § 6. (1) Der Abgabenschuldner gemäß § 4 Abs. 1 sowie der Netzbetreiber gemäß § 4 Abs. 2 hat bis zum 15. des auf den Kalendermonat zweitfolgenden Monates (Fälligkeitstag) die Abgabe für die im Kalendermonat gelieferte oder verbrauchte bzw. weitergeleitete Menge Erdgas selbst zu berechnen und zu entrichten. Soweit die tatsächlich gelieferte oder verbrauchte bzw. weitergeleitete Menge Erdgas nicht bis zum Fälligkeitstag festgestellt wird, ist der Abgabenschuldner bzw. der Netzbetreiber (§ 4 Abs. 2) verpflichtet, die Abgabe für ein Zwölftel der voraussichtlich in diesem Jahr gelieferten oder verbrauchten bzw. weitergeleiteten Menge Erdgas bis zum Fälligkeitstag selbst zu berechnen und zu entrichten.
 (2) Zum letzten Fälligkeitstag für jedes Kalenderjahr sind Abweichungen von der tatsächlichen Jahresabgabenschuld auszugleichen. Abgabenschuldner sowie Netzbetreiber, die den Gewinn gemäß § 2 Abs. 5 des Einkommensteuergesetzes 1988 oder gemäß § 7 Abs. 5 des Körperschaftsteuergesetzes 1988 nach einem vom Kalenderjahr abweichenden Wirtschaftsjahr ermitteln, können den Ausgleich am ersten auf den Bilanzstichtag folgenden Fälligkeitstag vornehmen. Der Netzbetreiber kann jene Erdgasabgabe, die er als Haftender abgeführt hat und die ihm trotz Geltendmachung der ihm zumutbaren Schritte nicht ersetzt wurde, bei Ermittlung der Jahresabgabenschuld abziehen.
 (3) Wird die Abgabe nicht oder in offensichtlich unrichtiger Höhe entrichtet, dann hat das Finanzamt die Abgabe festzusetzen. Die festgesetzte Abgabe hat die im Abs. 1 genannte Fälligkeit.
-(4) Der Abgabenschuldner sowie der Netzbetreiber werden nach Ablauf des Kalenderjahres (Wirtschaftsjahres) zur Abgabe veranlagt. Bis zum 31. März eines jeden Jahres hat der Abgabenschuldner bzw. der Netzbetreiber dem Finanzamt eine Jahresabgabenerklärung für das vorangegangene Jahr zu übermitteln. In diese sind die Gesamtmenge der im vergangenen Jahr gelieferten oder verbrauchten bzw. weitergeleiteten Menge Erdgas aufzunehmen.
+(4) Der Abgabenschuldner sowie der Netzbetreiber werden nach Ablauf des Kalenderjahres (Wirtschaftsjahres) zur Abgabe veranlagt. Bis zum 30. Juni eines jeden Jahres hat der Abgabenschuldner bzw. der Netzbetreiber dem Finanzamt eine Jahresabgabenerklärung für das vorangegangene Jahr zu übermitteln. In diese sind die Gesamtmenge der im vergangenen Jahr gelieferten oder verbrauchten bzw. weitergeleiteten Menge Erdgas aufzunehmen.
 (5) Die Erhebung der Abgabe obliegt dem für die Erhebung der Umsatzsteuer des Abgabenschuldners zuständigen Finanzamt. Abweichend davon obliegt sie
 - 1. in jenen Fällen, in denen der Netzbetreiber die Abgabe entrichtet, dem für die Erhebung der Umsatzsteuer des Netzbetreibers zuständigen Finanzamt;
 - 2. in den Fällen des § 3 Abs. 2 dem für die Erhebung der Umsatzsteuer des Verwenders des Erdgases zuständigen Finanzamt.
@@ -93,7 +93,7 @@ Anm. 2: 0,0038 Euro je m3)
 (Anm.: Abs. 4 aufgehoben durch BGBl. I Nr. 71/2003)
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40254827","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 8","id":"NOR40258752","since":"2024-01-01","amended_by":"BGBl. I Nr. 201/2023"} -->
 
 **Inkrafttreten**
 § 8. (1) Dieses Bundesgesetz ist auf Vorgänge nach dem 31. Mai 1996 anzuwenden.
@@ -102,9 +102,10 @@ Anm. 2: 0,0038 Euro je m3)
 (4) § 5 Abs. 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 ist auf Vorgänge nach dem 31. Dezember 2003 anzuwenden.
 § 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2003 tritt mit Ablauf des 31. Dezember 2003 in Kraft.
 (5) § 2 Abs. 1, § 3 Abs. 2 Z 2 bis 4 und letzter Satz sowie § 5 Abs. 4 jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019 sind vorbehaltlich der zeitgerechten Erfüllung allfälliger beihilferechtlicher Verpflichtungen auf Vorgänge nach dem 31. Dezember 2019 anzuwenden. (Anm. 1) Der Bundesminister für Finanzen hat eine Verschiebung dieses Zeitpunktes im Bundesgesetzblatt kund zu machen. In diesem Fall sind die genannten Bestimmungen am ersten Tag des zweitfolgenden Monats nach der Erfüllung EU-rechtlicher Verpflichtungen anzuwenden und auch dieser Zeitpunkt durch den Bundesminister für Finanzen im Bundesgesetzblatt kund zu machen.
-(6) Abweichend von § 5 Abs. 2 und 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019, beträgt für Vorgänge nach dem 30. April 2022 und vor dem 1. Jänner 2024 die Abgabe nach § 5 Abs. 2 0,01196 Euro anstelle von 0,066 Euro je m3 und nach § 5 Abs. 4 0,0038 Euro anstelle von 0,021 Euro je m3.
+(6) Abweichend von § 5 Abs. 2 und 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 103/2019, beträgt für Vorgänge nach dem 30. April 2022 und vor dem 1. Jänner 2025 die Abgabe nach § 5 Abs. 2 0,01196 Euro anstelle von 0,066 Euro je m3 und nach § 5 Abs. 4 0,0038 Euro anstelle von 0,021 Euro je m3.
 (7) § 1 Abs. 1 Z 1, § 2 Abs. 2 und 3, § 3 Abs. 2, § 4 Abs. 2, § 6 Abs. 5 bis 7 sowie § 9 samt der Überschrift, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2023, treten mit dem der Kundmachung im Bundesgesetzblatt folgenden Tag in Kraft.
 (8) § 2 Abs. 1 Z 2 bis 4, § 3 Abs. 3 und § 6 Abs. 8, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 110/2023, treten am ersten Tag des zweitfolgenden Monats nach der Erfüllung EUrechtlicher, insbesondere beihilfenrechtlicher Verpflichtungen in Kraft. Der Zeitpunkt des Inkrafttretens ist durch den Bundesminister für Finanzen im Bundesgesetzblatt kundzumachen.
+(9) § 6 Abs. 4 und § 8 Abs. 6, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 201/2023, treten mit 1. Jänner 2024 in Kraft. § 6 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 201/2023 ist erstmalig auf Abgabenerklärungen anzuwenden, die einen Veranlagungszeitraum betreffen, der nach dem 31. Dezember 2022 endet.
 (_____________________
 Anm. 1: Der Zeitpunkt der Anwendung von § 2 Abs. 1 und § 3 Abs. 2 Z 3 in der Fassung des Steuerreformgesetzes 2020, BGBl. I Nr. 103/2019, wird bis zur Erfüllung EU-rechtlicher, insbesondere beihilfenrechtlicher Verpflichtungen, verschoben (vgl. BGBl. II Nr. 440/2020)).
 
