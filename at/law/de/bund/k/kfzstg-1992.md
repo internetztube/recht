@@ -127,14 +127,14 @@ Bei Sattelanhängern ist das kraftfahrrechtlich höchste zulässige Gesamtgewich
 - 3. Die gemäß Z 1 oder 2 angepassten Werte sind für jene Kraftfahrzeuge anzuwenden, die ab dem Wirksamwerden der Änderungen bis zum Wirksamwerden der Änderungen des Folgejahres erstmalig zugelassen werden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40224200","since":"2021-01-01","amended_by":"BGBl. I Nr. 99/2020"} -->
+<!-- {"label":"§ 6","id":"NOR40258736","since":"2024-01-01","amended_by":"BGBl. I Nr. 201/2023"} -->
 
 **Anzeige-, Aufzeichnungs- und Erklärungspflicht, Entrichtung der Steuer**
 § 6. (1) Der Steuerschuldner hat dem Finanzamt die Umstände anzuzeigen, die die Abgabepflicht nach diesem Bundesgesetz begründen; diese Anzeige ist binnen einem Monat, gerechnet vom Eintritt des anzeigepflichtigen Ereignisses, zu erstatten.
 (2) Aus im Inland vom Steuerschuldner fortlaufend zu führenden Aufzeichnungen muß sich für nach diesem Bundesgesetz steuerpflichtige Kraftfahrzeuge deren Art und Kennzeichen, die Dauer der Steuerpflicht und die Steuerbemessungsgrundlage ergeben.
 - (3) 1. Bei widerrechtlicher Verwendung (§ 1 Abs. 1 Z 3) hat der Steuerschuldner jeweils für einen Kalendermonat die Steuer selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des auf den Kalendermonat zweitfolgenden Kalendermonats an das Finanzamt zu entrichten. Wenn die Selbstberechnung unterlassen wird oder wenn sich die Selbstberechnung als nicht richtig erweist, hat das Finanzamt die Steuer festzusetzen. Der festgesetzte Abgabenbetrag hat den im ersten Satz genannten Fälligkeitstag. Eine Festsetzung kann nur so lange erfolgen, als nicht ein den Selbstberechnungszeitraum beinhaltender Jahresbescheid erlassen wurde.
 - 2. In Fällen des § 1 Abs. 1 Z 1 hat der Steuerschuldner jeweils für ein Kalendervierteljahr die Steuer selbst zu berechnen und bis zum 15. Tag (Fälligkeitstag) des auf das Kalendervierteljahr zweitfolgenden Kalendermonats an das Finanzamt zu entrichten. Ein gemäß § 201 BAO festgesetzter Abgabenbetrag hat den im ersten Satz genannten Fälligkeitstag.
-(4) Der Steuerschuldner hat für jedes abgelaufene Kalenderjahr bis zum 31. März des darauffolgenden Kalenderjahres dem Finanzamt eine Steuererklärung über die steuerpflichtigen Kraftfahrzeuge abzugeben.
+(4) Der Steuerschuldner hat für jedes abgelaufene Kalenderjahr bis zum 30. Juni des darauffolgenden Kalenderjahres dem Finanzamt eine Steuererklärung über die steuerpflichtigen Kraftfahrzeuge abzugeben.
 (5) Für ein in einem ausländischen Zulassungsverfahren zugelassenes Kraftfahrzeug hat der Steuerschuldner den Beginn der inländischen Steuerpflicht beim Grenzübertritt dem Zollamt Österreich bekanntzugeben. Das Zollamt Österreich hat die Steuer nach den für den Zoll geltenden Rechtsvorschriften zu erheben. Der Steuerschuldner hat den Bescheid über die Festsetzung der Steuer im Inland mitzuführen und den Organen einer Abgabenbehörde auf Verlangen auszuhändigen. Beim Verlassen des Staatsgebietes hat das Zollamt Österreich, soweit erforderlich, die Steuer unter Anrechnung der beim Eintritt in das Staatsgebiet festgesetzten Steuer neu zu berechnen.
 
 ## § 8
@@ -152,7 +152,7 @@ Bei Sattelanhängern ist das kraftfahrrechtlich höchste zulässige Gesamtgewich
 (3) Wird in anderen Bundesgesetzen auf Bestimmungen des Kraftfahrzeugsteuergesetzes 1952, BGBl. Nr. 110, verwiesen, bezieht sich diese Verweisung auf die entsprechenden Bestimmungen dieses Bundesgesetzes.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40246206","since":"2022-07-20","amended_by":"BGBl. I Nr. 108/2022"} -->
+<!-- {"label":"§ 11","id":"NOR40258737","since":"2024-01-01","amended_by":"BGBl. I Nr. 201/2023"} -->
 
 **Inkrafttreten und Vollziehung**
 § 11. (1) 1. Die §§ 1 bis 9 sind unter Berücksichtigung der durch das Bundesgesetz BGBl. Nr. 254/1993 getroffenen Änderungen (§ 2 Abs. 1 Z 12 und § 5 Abs. 1 Z 2) für die Besteuerung von Kraftfahrzeugen für Zeiträume nach dem 30. April 1993 anzuwenden.
@@ -169,6 +169,7 @@ Bei Sattelanhängern ist das kraftfahrrechtlich höchste zulässige Gesamtgewich
   - 2. § 2 Abs. 1 Z 4 und 6, § 5 Abs. 1, 2 und 6 sowie § 9 Abs. 2 mit 1. Oktober 2020.
 - 11. § 6 Abs. 1, Abs. 3 Z 2 und Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020 tritt mit 1. Jänner 2021 in Kraft. § 7 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 99/2020 tritt mit Ablauf des 31. Dezember 2020 außer Kraft.
 - 12. § 2 Abs. 1 Z 9, § 5 Abs. 1 Z 2 lit. a und § 5 Abs. 2 Teilstrich 4, jeweils in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022, treten mit 1. Jänner 2023 in Kraft.
+- 13. § 6 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 201/2023 tritt mit 1. Jänner 2024 in Kraft und ist erstmalig auf Steuererklärungen für das Kalenderjahr 2023 anzuwenden.
 (2) Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen, hinsichtlich des § 8 der Bundesminister für öffentliche Wirtschaft und Verkehr im Einvernehmen mit dem Bundesminister für Finanzen, betraut.
 
 ## Art. 18
