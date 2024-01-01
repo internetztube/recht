@@ -608,11 +608,14 @@ Die Bestimmungen der §§ 6, erster und dritter Absatz, 6a und 7 finden auf ärz
 **Befugnis**
 § 36. (1) Von Anstaltsapotheken dürfen Arzneimittel nur an
 - 1. Krankenanstalten,
+- 1a. Einrichtungen stationärer Pflege und Betreuung,
 - 2. Anstaltsapotheken und
-- 3. die in der Pflege der Anstalt befindlichen oder in der Anstalt wohnhaften Personen
+- 3. Personen,
+  - a) die sich in der Pflege der Anstalt befinden oder in der Anstalt wohnhaft sind oder
+  - b) deren Behandlung in Zusammenhang mit der Anstalt steht sofern die Arzneimittel von einem sektorenübergreifenden Versorgungs- und/oder Finanzierungsmodell für seltene Erkrankungen erfasst sind,
 abgegeben werden.
-(2) An andere Personen dürfen Arzneimittel nur dann abgegeben werden, wenn die Beschaffung des Arzneimittels dringend geboten ist und aus einer öffentlichen Apotheke nicht rechtzeitig erfolgen kann, worüber die Bestätigung eines Arztes beizubringen ist. In einem solchen Falle darf die Abgabe des Arzneimittels nicht verweigert werden.
-(Anm.: Abs. 3 aufgehoben durch BGBl. I Nr. 33/2002)
+(2) Die Abgabe von Arzneimitteln an Einrichtungen stationärer Pflege und Betreuung ist nur dann zulässig, wenn diese der behördlichen Aufsicht oder Kontrolle unterliegen, und durch die abgebende Anstaltsapotheke oder einen Konsiliarapotheker die vorschriftsmäßige Lagerung und Beschaffenheit des Arzneimittelvorrats mindestens einmal vierteljährlich überprüft wird.
+(3) An andere Personen dürfen Arzneimittel nur dann abgegeben werden, wenn die Beschaffung des Arzneimittels dringend geboten ist und aus einer öffentlichen Apotheke nicht rechtzeitig erfolgen kann, worüber die Bestätigung eines Arztes beizubringen ist. In einem solchen Falle darf die Abgabe des Arzneimittels nicht verweigert werden.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR12128949","since":"1907-01-10"} -->
@@ -896,8 +899,9 @@ Dieses Gesetz tritt mit dem Tage der Kundmachung in Wirksamkeit.
 (11) § 3 Abs. 1 Z 4 dieses Bundesgesetzes in der Fassung BGBl. I Nr. 59/2018 tritt mit 1. Juli 2018 in Kraft.
 (12) § 3c Abs. 9 Z 2, § 3e Abs. 1 und 3, § 3f Abs. 1a, § 3g Abs. 1, Abs. 3 Z 3 und Abs. 8 sowie § 3i samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 65/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (13) § 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2023 tritt mit 1. Juli 2023 in Kraft. Apotheken, die vor Inkrafttreten des Bundesgesetzes BGBl. I Nr. 69/2023 bereits gemäß § 28c Abs. 1 EpiG in der Fassung des Bundesgesetzes BGBl. I Nr. 195/2022 gemeldet sind, bedürfen keiner neuerlichen Meldung.
-(13) § 5a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(14) § 5a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 72/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 (14) § 34 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 186/2023 tritt mit 1. Jänner 2024 in Kraft.
+(15) § 36 Abs. 1 Z 1a und 3 und Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 191/2023 treten mit 1. Jänner 2024 in Kraft.
 ___________________
 *) Die Kundmachung des Abkommens und seines Inkrafttretens wird zu einem späteren Zeitpunkt erfolgen.
 
