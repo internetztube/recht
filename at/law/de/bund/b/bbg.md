@@ -273,10 +273,10 @@ Vor der Enthebung eines Mitglieds (Ersatzmitglieds) ist der Monitoringausschuss 
 (6) Der Ausschuss kann Fachleute mit beratender Stimme beiziehen.
 
 ## § 13l
-<!-- {"label":"§ 13l","id":"NOR40198319","since":"2018-01-01","amended_by":"BGBl. I Nr. 155/2017"} -->
+<!-- {"label":"§ 13l","id":"NOR40263942","since":"2024-01-01","amended_by":"BGBl. I Nr. 98/2024"} -->
 
 **Geschäftsführung**
-§ 13l. (1) Zur Führung der Bürogeschäfte richten das Bundesministerium für Arbeit, Soziales und Konsumentenschutz und die Mitglieder des Monitoringausschusses einen privaten gemeinnützigen Rechtsträger ein. Das Bundesministerium für Arbeit, Soziales und Konsumentenschutz stellt diesem Rechtsträger insbesondere für dem Ausschuss zuzurechnende Gehalts- und Bürokosten jährlich einen Betrag von 320 000 Euro zur Verfügung. Dieser Betrag ist ausgehend vom Basisjahr 2018 jährlich nach dem für den Bereich des Allgemeinen Sozialversicherungsgesetzes festgesetzten Anpassungsfaktor zu vervielfachen. In diesen Betrag sind Vergütungen gemäß § 13 j Abs. 5 sowie Reisegebühren (§ 13j Abs. 5 und 6) einzurechnen.
+§ 13l. (1) Zur Führung der Bürogeschäfte richten das Bundesministerium für Arbeit, Soziales und Konsumentenschutz und die Mitglieder des Monitoringausschusses einen privaten gemeinnützigen Rechtsträger ein. Das Bundesministerium für Arbeit, Soziales und Konsumentenschutz stellt diesem Rechtsträger insbesondere für dem Ausschuss zuzurechnende Gehalts- und Bürokosten jährlich einen Betrag von 520 000 Euro zur Verfügung. Dieser Betrag ist ausgehend vom Basisjahr 2024 jährlich gemäß § 108f des Bundesgesetzes vom 9. September 1955 über die Allgemeine Sozialversicherung (Allgemeines Sozialversicherungsgesetz – ASVG), BGBl. Nr. 189/1955, in der jeweils geltenden Fassung festgesetzten Anpassungsfaktor zu vervielfachen. In diesen Betrag sind Vergütungen gemäß § 13 j Abs. 5 sowie Reisegebühren (§ 13j Abs. 5 und 6) einzurechnen.
 (2) Das Bundesamt für Soziales und Behindertenwesen hat den Monitoringausschuss bei der Erfüllung seiner Aufgaben nach Bedarf zu unterstützen.
 
 ## § 14
@@ -515,11 +515,11 @@ Vor der Enthebung eines Mitglieds (Ersatzmitglieds) ist der Monitoringausschuss 
 - 5. begünstigte Behinderte im Sinne des Behinderteneinstellungsgesetzes, BGBl. Nr. 22/1970, ab einem Grad der Behinderung von 70%.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40018842","since":"2001-07-01","amended_by":"BGBl. I Nr. 60/2001"} -->
+<!-- {"label":"§ 50","id":"NOR40263951","since":"2024-01-01","amended_by":"BGBl. I Nr. 98/2024"} -->
 
 **ABSCHNITT VIII**
 **KOSTENERSATZ FÜR BEHINDERTENORGANISATIONEN**
-§ 50. (1) Der Bundesminister für Arbeit und Soziales hat der Vereinigung, auf die die Voraussetzungen des § 10 Abs. 1 Z 6 zutreffen, den ihr durch die Besorgung der ihr vom Gesetzgeber zugewiesenen Aufgaben, durch ihre koordinierende Tätigkeit auf dem Gebiet der Behindertenhilfe und ihre sonstige im öffentlichen Interesse gelegene Mitwirkung auf diesem Gebiet entstehenden Aufwand im Rahmen der jeweils im Bundesfinanzgesetz für diese Zwecke verfügbaren Mittel durch Gewährung von Förderungen zu ersetzen. Förderungen können auch vorschußweise gewährt werden. Bestehen nebeneinander mehrere Vereinigungen, auf die die Voraussetzungen des § 10 Abs. 1 Z 6 zutreffen, so entscheidet der Bundesminister für Arbeit und Soziales über die Aufteilung der Mittel unter Bedachtnahme auf ihre im öffentlichen Interesse erbrachten Leistungen.
+§ 50. (1) Der Bundesminister oder die Bundesministerin für Soziales, Gesundheit, Pflege und Konsumentenschutz hat dem Österreichischen Behindertenrat aus allgemeinen Budgetmitteln jährlich 870 000 Euro für die ihm durch die Besorgung der ihm vom Gesetzgeber zugewiesenen Aufgaben, durch seine koordinierende Tätigkeit auf dem Gebiet der Behindertenpolitik und seine sonstige im öffentlichen Interesse gelegene Mitwirkung auf diesem Gebiet entstehenden Aufwand zur Verfügung zu stellen. Dieser Betrag ist ausgehend vom Basisjahr 2024 jährlich ab dem Jahr 2025 gemäß § 108f des Bundesgesetzes vom 9. September 1955 über die Allgemeine Sozialversicherung (Allgemeines Sozialversicherungsgesetz – ASVG), BGBl. Nr. 189/1955, in der jeweils geltenden Fassung festgesetzten Anpassungsfaktor zu vervielfachen.
 (2) Vor Gewährung von Förderungen gemäß Abs. 1 hat sich der Förderungswerber dem Bund gegenüber zu verpflichten, über die widmungsgemäße Verwendung der Förderungen alljährlich Bericht zu erstatten, Rechnung zu legen und zum Zweck der Überwachung der widmungsgemäßen Verwendung der Zuschüsse Organen des Bundes die Überprüfung der Durchführung durch Einsicht in die Bücher und Belege sowie durch Besichtigung an Ort und Stelle zu gestatten und ihnen die erforderlichen Auskünfte zu erteilen. Der Förderungswerber hat sich weiters zu verpflichten, bei nicht widmungsgemäßer Verwendung der Förderung oder Nichteinhaltung der angeführten Verpflichtungen die Förderungen dem Bund zurückzuzahlen, wobei der zurückzuzahlende Betrag für die Zeit von der Auszahlung bis zur Rückzahlung mit 3 vH über dem jeweils geltenden Basiszinssatz gemäß § 1 1. Euro-Justiz-Begleitgesetz, BGBl. I Nr. 125/1998 pro Jahr zu verzinsen ist.
 
 ## § 51
