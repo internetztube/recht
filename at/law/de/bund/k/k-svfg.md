@@ -48,16 +48,31 @@ language_status: "official"
 - 4. die Aufbringung der Mittel für die Aufgaben des Fonds.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40014216","since":"2001-01-01"} -->
+<!-- {"label":"§ 5","id":"NOR40254993","since":"2024-01-01","amended_by":"BGBl. I Nr. 112/2023"} -->
 
-**Aufbringung der Mittel**
-§ 5. Die Mittel des Fonds werden aufgebracht durch:
-- 1. Abgaben gemäß § 1 Abs. 1 Z 2 und 3 Kunstförderungsbeitragsgesetz 1981, BGBl. Nr. 573;
-- 2. Beiträge des Bundes entsprechend der im Bundesfinanzgesetz hiefür vorgesehenen Mittel;
+**Finanzierung**
+§ 5. Die Finanzierung des Fonds erfolgt aus:
+- 1. Abgaben gemäß § 5a;
+- 2. Zuwendungen, die der Bund dem Fonds zur Erfüllung seiner Aufgaben nach Maßgabe der im jeweiligen Bundesfinanzgesetz für diese Zwecke vorgesehenen Mittel leistet;
 - 3. Rückzahlungen von Zuschüssen;
-- 4. Sonstige Rückflüsse und Zinserträgnisse aus Fondsmitteln;
-- 5. Sonstige Einnahmen;
-- 6. Freiwillige Zuwendungen.
+- 4. Sonstigen Rückflüssen und Zinserträgnissen aus Fondsmitteln;
+- 5. Sonstigen öffentlichen oder privaten Zuwendungen;
+- 6. Sonstigen Einnahmen.
+
+## § 5a
+<!-- {"label":"§ 5a","id":"NOR40255009","since":"2024-01-01","amended_by":"BGBl. I Nr. 112/2023"} -->
+
+**Abgaben**
+§ 5a. (1) Nach diesem Gesetz sind folgende Abgaben zu entrichten:
+- 1. vom gewerblichen Betreiber einer Kabelrundfunkanlage für jeden Empfangsberechtigten von Rundfunksendungen monatlich ein Beitrag von 0,25 Euro;
+- 2. von demjenigen, der als Erster im Inland gewerbsmäßig entgeltlich durch Verkauf oder Vermietung Geräte, die zum Empfang von Rundfunksendungen über Satelliten bestimmt sind, (Satellitenreceiver, decoder) in den Verkehr bringt, eine einmalige Abgabe von 8,72 Euro je Gerät. Ausgenommen sind jene Geräte (Decoder), die ausschließlich zum Empfang von Weitersendungen von Rundfunkprogrammen geeignet sind.
+(2) Die Abgaben gemäß Abs. 1 sind Bundesabgaben, deren Einhebung dem Fonds obliegt. Dabei hat der Fonds das Allgemeine Verwaltungsverfahrensgesetz 1991 – AVG, BGBl. Nr. 51, anzuwenden. Über Beschwerden gegen Bescheide des Künstler-Sozialversicherungsfonds entscheidet das Bundesverwaltungsgericht. Zur Durchführung des Inkassos kann sich der Fonds der Leistungen Dritter bedienen. Zur Eintreibung der Abgaben ist dem Fonds die Einbringung im Verwaltungsweg gewährt (§ 3 Abs. 3 des Verwaltungsvollstreckungsgesetzes 1991, BGBl. Nr. 53). Sachlich in Betracht kommende Oberbehörde ist der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport.
+(3) Die Abgabe gemäß Abs. 1 Z 1 ist auf Grund der Anzahl der Empfangsberechtigten zum Stichtag 1. März für das zweite und dritte Quartal eines Kalenderjahres und zum Stichtag 1. September für das vierte Quartal und das erste Quartal des darauf folgenden Kalenderjahres zu bemessen. Die Betreiber der Kabelrundfunkanlage haben zu diesem Zweck mit Stichtag 1. März bis zum 15. März und mit Stichtag 1. September bis zum 15. September dem Fonds die Anzahl der Empfangsberechtigten mitzuteilen. Sind diese Mitteilungen schlüssig, kann der Fonds mit Mandatsbescheid gemäß § 57 AVG die Abgabe bemessen.
+(4) Die Abgabe gemäß Abs. 1 Z 2 ist entsprechend der Anzahl der in einem Quartal eines Kalenderjahres in Verkehr gebrachten Geräte im Nachhinein zu bemessen. Die Abgabepflichtigen haben innerhalb von zwei Wochen nach Ablauf des jeweiligen Quartals dem Fonds die Anzahl der in den Verkehr gebrachten Geräte mitzuteilen. Abs. 3 letzter Satz findet Anwendung.
+(5) Die Abgabepflichtigen haben innerhalb von vier Wochen nach Zustellung des Bescheides die vorgeschriebenen Abgaben an den Fonds zu leisten. Dies gilt auch, wenn die Vorschreibung durch Mandatsbescheid erfolgt ist und kein Rechtsmittel dagegen erhoben wurde. Erfolgt die Einzahlung nicht innerhalb dieser Frist, so ist ein Säumniszuschlag von 2% des nicht zeitgerecht entrichteten Abgabenbetrages zu entrichten. Hinsichtlich der Verjährung der Abgaben ist § 238 der Bundesabgabenordnung, BGBl. Nr. 194/1961, anzuwenden. Wer Geräte gemäß Abs. 1 Z 2 im Inland gewerbsmäßig entgeltlich, jedoch nicht als Erster in den Verkehr bringt, haftet für die Abgabe wie ein Bürge und Zahler.
+(6) Abgabepflichtigen, die den Mitteilungspflichten gemäß Abs. 3 und 4 nicht rechtzeitig nachkommen, kann der Fonds einen Zuschlag bis zu 10% der festgesetzten Abgabe (Verspätungszuschlag) auferlegen, wenn die Verspätung nicht entschuldbar ist.
+(7) Von den Abgaben gemäß Abs. 1 Z 1 und 2 sind die Unternehmen in jenen Kalenderjahren befreit, in denen die nach diesen Bestimmungen insgesamt zu leistende Abgabe den Betrag von 872 Euro nicht übersteigt.
+(8) Auf die Erhebung von Abgaben, bei denen der Abgabenanspruch bis zum 31. Dezember 2023 entstanden ist, sind die Bestimmungen des Kunstförderungsbeitragsgesetzes 1981, BGBl. Nr. 573/1981, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 149/2020 und in der Fassung der Kundmachung BGBl. I Nr. 194/2021, anzuwenden.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40014217","since":"2001-01-01"} -->
@@ -69,50 +84,50 @@ language_status: "official"
 - 3. die Künstlerkommission (§ 11).
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40220743","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 7","id":"NOR40254994","since":"2024-01-01","amended_by":"BGBl. I Nr. 112/2023"} -->
 
 **Kuratorium**
 § 7. (1) Das Kuratorium besteht aus neun Mitgliedern. Die Mitglieder
 werden wie folgt bestellt:
-- 1. drei Mitglieder durch den Bundeskanzler,
-- 2. ein Mitglied durch die Bundesministerin/den Bundesminister für Soziales und Konsumentenschutz,
+- 1. drei Mitglieder durch die Bundesministerin bzw. den Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport,
+- 2. ein Mitglied durch die Bundesministerin bzw. den Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz,
 - 3. ein Mitglied durch den Bundesminister für Finanzen,
 - 4. ein Mitglied durch die Sozialversicherungsanstalt der Selbständigen,
 - 5. ein Mitglied durch die Wirtschaftskammer Österreich und
 - 6. zwei Mitglieder durch den Österreichischen Gewerkschaftsbund.
-(2) Den Vorsitzenden und den Stellvertreter des Vorsitzenden des Kuratoriums bestellt der Bundeskanzler aus dem Kreis der Mitglieder gemäß Abs. 1 Z 1.
+(2) Den Vorsitzenden und den Stellvertreter des Vorsitzenden des Kuratoriums bestellt die Bundesministerin bzw. der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport aus dem Kreis der Mitglieder gemäß Abs. 1 Z 1.
 (3) Die Mitglieder werden auf die Funktionsdauer von fünf Jahren bestellt. Die Funktionsperiode beginnt mit dem ersten Zusammentreten der Mitglieder des neu bestellten Kuratoriums. Scheidet ein Mitglied vorzeitig aus, ist das Kuratorium durch Neubestellungen zu ergänzen. Nach Ablauf der Funktionsperiode hat das Kuratorium die Geschäfte so lange weiterzuführen, bis das neu bestellte Kuratorium zusammentritt.
 (4) Ein Mitglied kann vor Ablauf der Funktionsperiode vom bestellenden Organ von seiner Funktion abberufen werden, wenn das Mitglied
 - 1. dies beantragt;
 - 2. sich der Vernachlässigung seiner Pflichten schuldig macht;
 - 3. wegen schwerer körperlicher oder geistiger Gebrechen zu einer ordentlichen Funktionsausübung unfähig ist.
-(5) Das Kuratorium gibt sich eine Geschäftsordnung, die der Genehmigung des Bundeskanzlers bedarf.
-(6) Die Mitglieder des Kuratoriums haben Anspruch auf eine dem Zeit- und Arbeitsaufwand entsprechende Vergütung, die durch den Bundeskanzler festzulegen ist.
+(5) Das Kuratorium gibt sich eine Geschäftsordnung, die der Genehmigung der Bundesministerin bzw. des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sports bedarf.
+(6) Die Mitglieder des Kuratoriums haben Anspruch auf eine dem Zeit- und Arbeitsaufwand entsprechende Vergütung, die durch die Bundesministerin bzw. den Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport festzulegen ist.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40168052","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
+<!-- {"label":"§ 8","id":"NOR40254995","since":"2024-01-01","amended_by":"BGBl. I Nr. 112/2023"} -->
 
 **Aufgaben des Kuratoriums**
-§ 8. (1) Das Kuratorium hat den Geschäftsführer des Fonds in seiner wirtschaftlichen Gestion zu überwachen. Die Mitglieder des Kuratoriums sind dem Fonds gegenüber verpflichtet, bei ihrer Tätigkeit die Sorgfalt eines ordentlichen Geschäftsmannes anzuwenden. Die Zuständigkeit der Kurien und die Aufsichtsbefugnisse des Bundeskanzlers bleiben unberührt.
-(2) Das Kuratorium hat den Bundeskanzler zu informieren, wenn es das Wohl des Fonds erfordert.
+§ 8. (1) Das Kuratorium hat den Geschäftsführer des Fonds in seiner wirtschaftlichen Gestion zu überwachen. Die Mitglieder des Kuratoriums sind dem Fonds gegenüber verpflichtet, bei ihrer Tätigkeit die Sorgfalt eines ordentlichen Geschäftsmannes anzuwenden. Die Zuständigkeit der Kurien und die Aufsichtsbefugnisse der Bundesministerin bzw. des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sports bleiben unberührt.
+(2) Das Kuratorium hat die Bundesministerin bzw. den Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport zu informieren, wenn es das Wohl des Fonds erfordert.
 (3) Das Kuratorium kann vom Geschäftsführer jederzeit einen Bericht über die Angelegenheiten des Fonds verlangen. Auch ein einzelnes Mitglied kann einen Bericht, jedoch nur an das Kuratorium als solches, verlangen; lehnt der Geschäftsführer die Berichterstattung ab, so kann der Bericht nur dann verlangt werden, wenn insgesamt vier Kuratoriumsmitglieder das Verlangen unterstützen. Der Vorsitzende des Kuratoriums kann einen Bericht auch ohne Unterstützung eines anderen Mitglieds verlangen.
 (4) Das Kuratorium kann die Bücher und Schriften des Fonds, soweit sie nicht dem Datenschutz unterliegen, sowie die Vermögensgegenstände, namentlich die Fondskasse und die Bestände an Wertpapieren, einsehen und prüfen. Das Kuratorium kann damit auch einzelne Mitglieder oder für bestimmte Aufgaben besondere Sachverständige beauftragen.
 (5) Dem Kuratorium obliegen insbesondere folgende Aufgaben:
-- 1. Erstattung von Vorschlägen an den Bundeskanzler zur Bestellung des Geschäftsführers;
+- 1. Erstattung von Vorschlägen an die Bundesministerin bzw. den Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport zur Bestellung des Geschäftsführers;
 - 2. Abschluss des Anstellungsvertrages mit dem Geschäftsführer;
 - 3. Entlastung des Geschäftsführers;
-- 4. Beschlussfassung über das Jahresbudget für das nächstfolgende Kalenderjahr und Vorlage an den Bundeskanzler bis Ende August des laufenden Jahres;
-- 5. Prüfung des Jahresabschlusses und des Lageberichtes des Fonds und Berichterstattung darüber an den Bundeskanzler;
+- 4. Beschlussfassung über das Jahresbudget für das nächstfolgende Kalenderjahr und Vorlage an die Bundesministerin bzw. den Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport bis Ende August des laufenden Jahres;
+- 5. Prüfung des Jahresabschlusses und des Lageberichtes des Fonds und Berichterstattung darüber an die Bundesministerin bzw. den Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport;
 - 6. Entgegennahme von Berichten über die Gestion und die innerbetriebliche Budgetkontrolle des Fonds;
 - 7. Erlassung einer Geschäftsordnung für den Geschäftsführer des Fonds;
 - 8. Erlassung und Änderungen der Geschäftsordnungen für die Kurien (§ 11) nach deren Anhörung;
 - 9. Genehmigung des Abschlusses von unbefristeten Dienstverträgen und von Rechtsgeschäften, die eine dauernde oder mehrjährige finanzielle Belastung des Fonds zum Gegenstand haben, sowie der Veranlagung des Fondsvermögens;
 - 10. Beschlussfassung über
-  - a) die Antragstellung an den Bundeskanzler zur Abberufung des Geschäftsführers mit Zweidrittelmehrheit;
-  - b) Beschlussfassung über die Antragstellung an den Bundeskanzler auf Genehmigung der Geschäftsordnung des Kuratoriums;
-  - c) die Erstattung von Vorschlägen an den Bundeskanzler zur Anpassung des Beitragszuschusses gemäß § 18 Abs. 2 bis spätestens Ende August des laufenden Kalenderjahres.
-(6) Im Bericht des Kuratoriums gemäß Abs. 5 Z 5 an den Bundeskanzler ist mitzuteilen, in welcher Art und in welchem Umfang es die Geschäftsführung des Fonds während des Geschäftsjahres geprüft hat und ob diese Prüfungen nach ihrem abschließenden Ergebnis zu wesentlichen Beanstandungen Anlass gegeben haben.
-(7) Das Kuratorium hat den Bundeskanzler unverzüglich über eine notwendige Anpassung des Beitragszuschusses gemäß § 18 zu berichten, wenn dies für eine ausgeglichene Gebarung des Fonds erforderlich ist.
+  - a) die Antragstellung an die Bundesministerin bzw. den Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport zur Abberufung des Geschäftsführers mit Zweidrittelmehrheit;
+  - b) Beschlussfassung über die Antragstellung an die Bundesministerin bzw. den Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport auf Genehmigung der Geschäftsordnung des Kuratoriums;
+  - c) die Erstattung von Vorschlägen an die Bundesministerin bzw. den Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport zur Anpassung des Beitragszuschusses gemäß § 18 Abs. 2 bis spätestens Ende August des laufenden Kalenderjahres.
+(6) Im Bericht des Kuratoriums gemäß Abs. 5 Z 5 an die Bundesministerin bzw. den Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport ist mitzuteilen, in welcher Art und in welchem Umfang es die Geschäftsführung des Fonds während des Geschäftsjahres geprüft hat und ob diese Prüfungen nach ihrem abschließenden Ergebnis zu wesentlichen Beanstandungen Anlass gegeben haben.
+(7) Das Kuratorium hat die Bundesministerin bzw. den Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport unverzüglich über eine notwendige Anpassung des Beitragszuschusses gemäß § 18 zu berichten, wenn dies für eine ausgeglichene Gebarung des Fonds erforderlich ist.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40097147","since":"2008-04-10","amended_by":"BGBl. I Nr. 55/2008"} -->
@@ -128,18 +143,18 @@ werden wie folgt bestellt:
 (8) Beschlüsse werden mit einfacher Mehrheit der abgegebenen Stimmen gefasst. Bei Stimmengleichheit entscheidet die Stimme des Vorsitzenden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40168053","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
+<!-- {"label":"§ 10","id":"NOR40254996","since":"2024-01-01","amended_by":"BGBl. I Nr. 112/2023"} -->
 
 **Geschäftsführer**
-§ 10. (1) Der Geschäftsführer des Fonds wird vom Bundeskanzler auf Vorschlag des Kuratoriums auf die Dauer von fünf Jahren bestellt. Bei der Bestellung und beim Abschluss des Anstellungsvertrages sind das Stellenbesetzungsgesetz, BGBl. I Nr. 26/1998, und die hiezu ergangenen Vertragsschablonen der Bundesregierung anzuwenden.
-(2) Die Bestellung zum Geschäftsführer kann unbeschadet der Entschädigungsansprüche aus bestehenden Verträgen auf Vorschlag des Kuratoriums durch den Bundeskanzler aus wichtigen Gründen jederzeit widerrufen werden.
+§ 10. (1) Der Geschäftsführer des Fonds wird von der Bundesministerin bzw. dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport auf Vorschlag des Kuratoriums auf die Dauer von fünf Jahren bestellt. Bei der Bestellung und beim Abschluss des Anstellungsvertrages sind das Stellenbesetzungsgesetz, BGBl. I Nr. 26/1998, und die hiezu ergangenen Vertragsschablonen der Bundesregierung anzuwenden.
+(2) Die Bestellung zum Geschäftsführer kann unbeschadet der Entschädigungsansprüche aus bestehenden Verträgen auf Vorschlag des Kuratoriums durch die Bundesministerin bzw. den Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport aus wichtigen Gründen jederzeit widerrufen werden.
 (3) Der Geschäftsführer kann unbeschadet der Entschädigungsansprüche des Fonds aus bestehenden Verträgen seinen Rücktritt gegenüber dem Vorsitzenden des Kuratoriums erklären. Liegt ein wichtiger Grund hiefür vor, kann der Rücktritt mit sofortiger Wirkung erklärt werden.
 (4) Dem Geschäftsführer obliegt außer den ihm nach anderen Bestimmungen dieses Bundesgesetzes übertragenen Aufgaben die Leitung des Fonds. Dabei hat er die Sorgfaltspflichten eines ordentlichen Geschäftsmannes anzuwenden und die kaufmännischen Grundsätze zu beachten. Er vertritt den Fonds nach außen.
 (5) Der Geschäftsführer hat bis Ende Juni des laufenden Kalenderjahres das Jahresbudget für das folgende Kalenderjahr sowie den Jahresbericht und den Jahresabschluss über das vorangegangene Kalenderjahr dem Kuratorium vorzulegen.
 (6) Weiters hat der Geschäftsführer dem Kuratorium regelmäßig, mindestens vierteljährlich, über den Gang der Geschäfte und die Lage des Fonds im Vergleich zur Vorschaurechnung unter Berücksichtigung der künftigen Entwicklung zu berichten (Quartalsbericht). Bei wichtigem Anlass ist dem Vorsitzenden des Kuratoriums unverzüglich zu berichten; ferner ist über Umstände, die für die Liquidität des Fonds von erheblicher Bedeutung sind, dem Kuratorium unverzüglich zu berichten (Sonderbericht).
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40168054","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
+<!-- {"label":"§ 11","id":"NOR40254997","since":"2024-01-01","amended_by":"BGBl. I Nr. 112/2023"} -->
 
 **Künstlerkommission**
 § 11. (1) Die Künstlerkommission besteht aus Kurien, welche die Aufgaben der Künstlerkommission im Rahmen ihrer jeweiligen Zuständigkeit wahrnehmen. Es besteht eine Kurie für Literatur, eine Kurie für Musik, eine Kurie für bildende Kunst, eine Kurie für darstellende Kunst, eine Kurie für Filmkunst, eine allgemeine Kurie für die zeitgenössischen Ausformungen der Bereiche der Kunst sowie je eine Berufungskurie.
@@ -147,8 +162,8 @@ werden wie folgt bestellt:
 - 1. einem Vorsitzenden;
 - 2. einem Stellvertreter des Vorsitzenden;
 - 3. fünf weiteren Mitgliedern.
-(3) Die Vorsitzenden und Stellvertreter werden vom Bundeskanzler aus dem Kreise rechts- und/oder fachkundiger Bediensteter des Bundeskanzleramtes bestellt.
-(4) Von den Mitgliedern gemäß Abs. 2 Z 3 wird je ein Mitglied von den durch Verordnung des Bundeskanzlers bestimmten repräsentativen Künstlervertretungen und Verwertungsgesellschaften entsendet. Für jedes dieser Mitglieder ist ein Ersatzmitglied namhaft zu machen, das bei Verhinderung des Mitgliedes dieses in den Sitzungen der Kurie vertritt. Die Mitglieder (Ersatzmitglieder) müssen die für die Erstellung der Gutachten einschlägigen Fachkenntnisse aufweisen. Macht eine Künstlervertretung oder Verwertungsgesellschaft von ihrem Entsenderecht nicht binnen einem Monat nach Aufforderung durch den Geschäftsführer Gebrauch, so kann der Geschäftsführer für die betreffende Funktionsperiode der Kurie die entsprechende Bestellung vornehmen.
+(3) Die Vorsitzenden und Stellvertreter werden von der Bundesministerin bzw. vom Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport aus dem Kreise rechts- und/oder fachkundiger Bediensteter des Bundesministeriums für Kunst, Kultur, öffentlichen Dienst und Sport bestellt.
+(4) Von den Mitgliedern gemäß Abs. 2 Z 3 wird je ein Mitglied von den durch Verordnung der Bundesministerin bzw. des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport bestimmten repräsentativen Künstlervertretungen und Verwertungsgesellschaften entsendet. Für jedes dieser Mitglieder ist ein Ersatzmitglied namhaft zu machen, das bei Verhinderung des Mitgliedes dieses in den Sitzungen der Kurie vertritt. Die Mitglieder (Ersatzmitglieder) müssen die für die Erstellung der Gutachten einschlägigen Fachkenntnisse aufweisen. Macht eine Künstlervertretung oder Verwertungsgesellschaft von ihrem Entsenderecht nicht binnen einem Monat nach Aufforderung durch den Geschäftsführer Gebrauch, so kann der Geschäftsführer für die betreffende Funktionsperiode der Kurie die entsprechende Bestellung vornehmen.
 (5) Die Mitglieder und Ersatzmitglieder üben ihre Funktion gewissenhaft, unparteiisch und uneigennützig aus. Sie verpflichten sich dazu, bevor sie erstmalig ihre Funktion ausüben, in einer schriftlichen Erklärung, die vom Vorsitzenden und vom Mitglied (Ersatzmitglied) zu unterfertigen ist.
 (6) Die jeweilige Kurie hat in ihrem Zuständigkeitsbereich auf Verlangen des Geschäftsführers des Fonds Gutachten über das Vorliegen der Voraussetzungen gemäß § 2 Abs. 1 zu erstatten.
 (7) Eine Kurie ist beschlussfähig, wenn alle Mitglieder unter Bekanntgabe der Tagesordnung spätestens zwei Wochen vor dem Sitzungstermin eingeladen wurden und mindestens die Hälfte der gemäß Abs. 2 Z 3 entsandten Mitglieder und die/der Vorsitzende oder ihr (e)/sein(e) Stellvertreter/in anwesend sind. Die/der Vorsitzende leitet die Sitzung. Die Kurie fasst ihre Beschlüsse mit einfacher Mehrheit. Die/der Vorsitzende und ihr(e)/sein(e) Stellvertreter/in haben kein Stimmrecht. Eine Stimmenthaltung ist unzulässig. Bei Stimmengleichheit sind die für den/die Antragsteller/in günstigeren Stimmen ausschlaggebend.
@@ -156,11 +171,11 @@ werden wie folgt bestellt:
 (9) § 7 Abs. 3, 4 und 6 sind auf die Kurien anzuwenden. Innerhalb von zwei Wochen nach Einlangen einer Aufforderung des Geschäftsführers des Fonds zur Abgabe eines Gutachtens hat der Vorsitzende der betreffenden Kurie diese zu diesem Zweck einzuberufen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40168055","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
+<!-- {"label":"§ 12","id":"NOR40254998","since":"2024-01-01","amended_by":"BGBl. I Nr. 112/2023"} -->
 
 **Verschwiegenheitspflicht**
 § 12. (1) Der Geschäftsführer, die Mitglieder des Kuratoriums und der Kurien sowie die Mitarbeiter des Fonds sind über alle ihnen in Ausübung ihrer Tätigkeit bekannt gewordenen Tatsachen, deren Geheimhaltung im Interesse des Fonds oder der Antragsteller oder der Bezieher von Zuschüssen gelegen ist oder die ihnen ausdrücklich als vertraulich bezeichnet worden sind, gegenüber jedermann, dem sie über solche Tatsachen nicht eine Mitteilung zu machen haben, zur Verschwiegenheit verpflichtet.
-(2) Eine Ausnahme von der Verschwiegenheitsverpflichtung tritt nur insoweit ein, als eine Entbindung von dieser Verpflichtung erfolgt ist. Die Entbindung der Mitglieder der Kurien und der Bediensteten des Fonds erfolgt durch den Geschäftsführer; die Entbindung des Geschäftsführers und der Mitglieder des Kuratoriums erfolgt durch den Bundeskanzler.
+(2) Eine Ausnahme von der Verschwiegenheitsverpflichtung tritt nur insoweit ein, als eine Entbindung von dieser Verpflichtung erfolgt ist. Die Entbindung der Mitglieder der Kurien und der Bediensteten des Fonds erfolgt durch den Geschäftsführer; die Entbindung des Geschäftsführers und der Mitglieder des Kuratoriums erfolgt durch die Bundesministerin bzw. den Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport.
 (3) Die Verschwiegenheitspflicht besteht für den Geschäftsführer auch nach Ende seines Anstellungsvertrages, für Bedienstete des Fonds nach Ende des Dienstverhältnisses und für Mitglieder eines Organs nach Ausscheiden aus der Organfunktion.
 
 ## § 13
@@ -193,22 +208,22 @@ werden wie folgt bestellt:
 (3) Die Beitragszuschüsse und sonstigen Leistungen des Fonds nach diesem Bundesgesetz sind von der Einkommensteuer befreit.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40168058","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
+<!-- {"label":"§ 15","id":"NOR40255000","since":"2024-01-01","amended_by":"BGBl. I Nr. 112/2023"} -->
 
 **Aufsicht**
-§ 15. (1) Der Fonds unterliegt der Aufsicht des Bundeskanzlers.
+§ 15. (1) Der Fonds unterliegt der Aufsicht der Bundesministerin bzw. des Bundesministers für Kunst, Kultur, öffentlichen Dienst und Sport.
 (2) Die Aufsicht erstreckt sich auf
 - 1. die Einhaltung der Gesetze und Verordnungen;
 - 2. die Erfüllung der dem Fonds obliegenden Aufgaben und
 - 3. die Gebarung des Fonds.
-(3) Im Rahmen der Aufsicht obliegt dem Bundeskanzler:
+(3) Im Rahmen der Aufsicht obliegt der Bundesministerin bzw. dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport:
 - 1. die Genehmigung der Geschäftsordnung des Kuratoriums;
 - 2. die Genehmigung des Jahresbudgets;
 - 3. die Feststellung des Jahresabschlusses;
 - 4. die Entlastung des Kuratoriums;
 - 5. die Genehmigung der Richtlinien zur Gewährung von Beihilfen an Künstlerinnen/Künstler in besonders berücksichtigungswürdigen Notfällen gemäß § 25b.
-(4) Der Bundeskanzler ist berechtigt, sich über alle Angelegenheiten des Fonds zu informieren. Die Organe des Fonds sind verpflichtet, dem Bundeskanzler Auskünfte über alle Angelegenheiten des Fonds zu erteilen, Geschäftsstücke und Unterlagen über die von ihr/ihm bezeichneten Gegenstände vorzulegen, von ihm angeordnete Erhebungen anzustellen und Überprüfungen an Ort und Stelle vornehmen zu lassen. Die Protokolle über die Sitzungen des Kuratoriums sind dem Bundeskanzler unverzüglich vorzulegen.
-(5) Vor Genehmigung der Geschäftsordnung des Kuratoriums und des Jahresbudgets hat der Bundeskanzler das Einvernehmen mit dem Bundesminister für Finanzen herzustellen.
+(4) Die Bundesministerin bzw. der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport ist berechtigt, sich über alle Angelegenheiten des Fonds zu informieren. Die Organe des Fonds sind verpflichtet, der Bundesministerin bzw. dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport Auskünfte über alle Angelegenheiten des Fonds zu erteilen, Geschäftsstücke und Unterlagen über die von ihr/ihm bezeichneten Gegenstände vorzulegen, von ihm angeordnete Erhebungen anzustellen und Überprüfungen an Ort und Stelle vornehmen zu lassen. Die Protokolle über die Sitzungen des Kuratoriums sind der Bundesministerin bzw. dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport unverzüglich vorzulegen.
+(5) Vor Genehmigung der Geschäftsordnung des Kuratoriums und des Jahresbudgets hat die Bundesministerin bzw. der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport das Einvernehmen mit dem Bundesminister für Finanzen herzustellen.
 
 ## § 16
 <!-- {"label":"§ 16","id":"NOR40168059","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
@@ -220,7 +235,7 @@ werden wie folgt bestellt:
 (2) Solange die Beiträge auf der Basis einer vorläufigen Beitragsgrundlage gemäß § 25a GSVG entrichtet werden, leistet der Fonds vorläufige Beitragszuschüsse.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40220745","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 17","id":"NOR40255001","since":"2024-01-01","amended_by":"BGBl. I Nr. 112/2023"} -->
 
 **Anspruchsvoraussetzungen**
 § 17. (1) Voraussetzung für die Leistung von Beitragszuschüssen sind:
@@ -238,15 +253,15 @@ ASVG.
 - 3. Einnahmen aus selbständigen künstlerischen Nebentätigkeiten (z. B. Vorbereitungstätigkeiten sowie Tätigkeiten, die dazu dienen, künstlerisches Schaffen weiter zu tragen, zu verbreiten oder zugänglich zu machen) im Kunstbereich, für den gemäß § 20 Abs. 1 der Anspruch auf Beitragszuschuss dem Grunde nach festgestellt wurde, bis zur Hälfte des Betrages gemäß Abs. 1 Z 2.
 (6) In Kalenderjahren, in denen für ein Kind der Künstlerin/des Künstlers Anspruch auf Familienbeihilfe nach dem Familienlastenausgleichsgesetz 1967, BGBl. Nr. 376, besteht, erhöht sich die Obergrenze für die Einkünfte gemäß Abs. 1 Z 4 um das Sechsfache des jeweils geltenden Betrages gemäß § 5 Abs. 2 Z 2 ASVG für jedes anspruchsbegründende Kind.
 (7) Die Voraussetzung gemäß Abs. 1 Z 2 wird auch erfüllt, wenn – beginnend mit dem Kalenderjahr, für das erstmals der Zuschuss gebührte – im Durchschnitt in drei aufeinanderfolgenden Kalenderjahren die Mindesteinkünfte (Mindesteinnahmen) erreicht wurden. Nach Ablauf eines solchen dreijährigen Durchrechnungszeitraumes beginnt mit nächstfolgendem Kalenderjahr, in dem der Zuschuss gebührt, der neue dreijährige Durchrechnungszeitraum.
-(8) In den ersten fünf Kalenderjahren, in denen die Mindesteinkünfte (Mindesteinnahmen) gemäß Abs. 1 Z 2 in Verbindung mit Abs. 5 und 7 nicht erreicht wurden, entfällt die Anspruchsvoraussetzung der Mindesteinkünfte (Mindesteinnahmen).
+(8) In den ersten fünf Kalenderjahren, in denen die Mindesteinkünfte (Mindesteinnahmen) gemäß Abs. 1 Z 2 in Verbindung mit Abs. 5 und 7 nicht erreicht wurden, entfällt die Anspruchsvoraussetzung der Mindesteinkünfte (Mindesteinnahmen). Zusätzlich entfällt diese Anspruchsvoraussetzung für die Kalenderjahre 2020, 2021 und 2022.
 (9) Wird die selbständige künstlerische Tätigkeit während des Kalenderjahres begonnen oder beendet, reduziert sich die Untergrenze der Einkünfte (Einnahmen) entsprechend.
 
 ## § 18
-<!-- {"label":"§ 18","id":"NOR40168061","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
+<!-- {"label":"§ 18","id":"NOR40255002","since":"2024-01-01","amended_by":"BGBl. I Nr. 112/2023"} -->
 
 **Höhe des Beitragszuschusses**
 § 18. (1) Der Beitragszuschuss beträgt 1 722 Euro jährlich.
-(2) Der Bundeskanzler hat durch Verordnung den Betrag gemäß Abs. 1 mit Wirksamkeit des jeweils nächstfolgenden Kalenderjahres anzupassen, soweit dies für eine ausgeglichene Bilanzierung des Fonds erforderlich oder möglich ist.
+(2) Die Bundesministerin bzw. der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport hat durch Verordnung den Betrag gemäß Abs. 1 mit Wirksamkeit des jeweils nächstfolgenden Kalenderjahres anzupassen, soweit dies für eine ausgeglichene Bilanzierung des Fonds erforderlich oder möglich ist.
 (3) Besteht ein Anspruch auf Beitragszuschuss nicht während eines vollen Kalenderjahres, so gebührt der Betrag gemäß Abs. 1 und 2 nur in aliquoter Höhe.
 (4) Der Beitragszuschuss gebührt unter Beachtung der Bestimmungen gemäß Abs. 1 bis 3 maximal nur in der Höhe, in der die Künstlerin/der Künstler wie folgt Beiträge zur Pflichtversicherung zu leisten hat:
 - 1. zur Pensionsversicherung,
@@ -347,10 +362,10 @@ ASVG.
 - 4. für medizinische notwendige Aufenthalte in Kur-, Genesungs- oder Erholungsheimen.
 
 ## § 25b
-<!-- {"label":"§ 25b","id":"NOR40168070","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
+<!-- {"label":"§ 25b","id":"NOR40255003","since":"2024-01-01","amended_by":"BGBl. I Nr. 112/2023"} -->
 
 **Richtlinien für die Gewährung der Beihilfen**
-§ 25b. Als Grundlage für die Vergabe von Beihilfen hat der Geschäftsführer des Fonds Richtlinien zu erstellen, die vom Bundeskanzler zu genehmigen und in geeigneter Weise öffentlich bekannt zu machen sind. Die Richtlinien haben insbesondere Bestimmungen zu enthalten über:
+§ 25b. Als Grundlage für die Vergabe von Beihilfen hat der Geschäftsführer des Fonds Richtlinien zu erstellen, die von der Bundesministerin bzw. dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport zu genehmigen und in geeigneter Weise öffentlich bekannt zu machen sind. Die Richtlinien haben insbesondere Bestimmungen zu enthalten über:
 - 1. Gegenstand der Beihilfen;
 - 2. förderbare Kosten;
 - 3. persönliche und sachliche Voraussetzungen für die Gewährung von Beihilfen;
@@ -373,20 +388,20 @@ ASVG.
 (4) Der Geschäftsführer des Fonds hat dem Kuratorium auf dessen Verlangen, jedenfalls mit der Vorlage des Jahresabschlusses zur Beschlussfassung, über die Gewährung der Beihilfen zu berichten.
 
 ## § 25d
-<!-- {"label":"§ 25d","id":"NOR40168072","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
+<!-- {"label":"§ 25d","id":"NOR40255004","since":"2024-01-01","amended_by":"BGBl. I Nr. 112/2023"} -->
 
 **Beirat für die Gewährung der Beihilfen**
-§ 25d. (1) Zur Beratung über die Gewährung der Beihilfen ist vom Fonds ein Beirat einzurichten, der aus vier Mitgliedern besteht. Ein Mitglied ist vom Bundeskanzler, ein Mitglied vom Geschäftsführer des Fonds und ein Mitglied vom Kulturrat Österreich zu bestellen. Das vierte Mitglied ist jeweils von den repräsentativen Künstlervertretungen gemäß § 11 Abs. 4 in alphabetischer Reihenfolge zu den einzelnen Sitzungen des Beirates zu entsenden. Der Geschäftsführer des Fonds hat rechtzeitig vor der Sitzung die an die Reihe kommende Künstlervertretung zur Entsendung des Mitglieds aufzufordern. Macht die aufgeforderte Künstlervertretung vom Entsenderecht nicht Gebrauch, ist der Beirat bei der betreffenden Sitzung auch ohne dieses Mitglied gehörig zusammengesetzt.
-(2) Die Vorsitzführung des Beirates obliegt dem vom Geschäftsführer des Fonds bestellten Mitglied. Für die vom Bundeskanzler, vom Fonds und vom Österreichischen Kulturrat bestellten Mitglieder des Beirates ist § 7 Abs. 3 und 4 anzuwenden. Für die Sitzungen des Beirates gilt § 11 Abs. 7 und 8 mit der Maßgabe, dass der/dem Vorsitzenden des Beirates ein Stimmrecht zukommt und bei Stimmengleichheit ihre/seine Stimme ausschlaggebend ist.
+§ 25d. (1) Zur Beratung über die Gewährung der Beihilfen ist vom Fonds ein Beirat einzurichten, der aus vier Mitgliedern besteht. Ein Mitglied ist von der Bundesministerin bzw. dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport, ein Mitglied vom Geschäftsführer des Fonds und ein Mitglied vom Kulturrat Österreich zu bestellen. Das vierte Mitglied ist jeweils von den repräsentativen Künstlervertretungen gemäß § 11 Abs. 4 in alphabetischer Reihenfolge zu den einzelnen Sitzungen des Beirates zu entsenden. Der Geschäftsführer des Fonds hat rechtzeitig vor der Sitzung die an die Reihe kommende Künstlervertretung zur Entsendung des Mitglieds aufzufordern. Macht die aufgeforderte Künstlervertretung vom Entsenderecht nicht Gebrauch, ist der Beirat bei der betreffenden Sitzung auch ohne dieses Mitglied gehörig zusammengesetzt.
+(2) Die Vorsitzführung des Beirates obliegt dem vom Geschäftsführer des Fonds bestellten Mitglied. Für die von der Bundesministerin bzw. dem Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport, vom Fonds und vom Österreichischen Kulturrat bestellten Mitglieder des Beirates ist § 7 Abs. 3 und 4 anzuwenden. Für die Sitzungen des Beirates gilt § 11 Abs. 7 und 8 mit der Maßgabe, dass der/dem Vorsitzenden des Beirates ein Stimmrecht zukommt und bei Stimmengleichheit ihre/seine Stimme ausschlaggebend ist.
 (3) Der Beirat hat im Rahmen seiner Tätigkeit festzustellen, ob und inwieweit die Voraussetzungen für die Gewährung der Beihilfe vorliegen.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40168066","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
+<!-- {"label":"§ 26","id":"NOR40255005","since":"2024-01-01","amended_by":"BGBl. I Nr. 112/2023"} -->
 
 **5. Abschnitt**
 **Übergangs- und Schlussbestimmungen**
 § 26. (1) Freiberuflich tätige bildende Künstler gemäß § 3 Abs. 3 Z 4 GSVG in der Fassung zum 31. Dezember 1999, die auf Grund dieser Tätigkeit gemäß § 273 Abs. 5 leg. cit. zum 31. Dezember 2000 nach dem GSVG in der Pensionsversicherung pflichtversichert sind, gelten als Künstler im Sinne des § 2 Abs. 1.
-(2) Der Bundeskanzler ist ermächtigt, nach Maßgabe der im Bundesfinanzgesetz hiefür vorgesehenen Mittel der staatlich genehmigten Literarischen Verwertungsgesellschaft reg. Gen.m.bH. (L.V.G.) für folgende Zwecke Zuschüsse zu gewähren:
+(2) Die Bundesministerin bzw. der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport ist ermächtigt, nach Maßgabe der im Bundesfinanzgesetz hiefür vorgesehenen Mittel der staatlich genehmigten Literarischen Verwertungsgesellschaft reg. Gen.m.bH. (L.V.G.) für folgende Zwecke Zuschüsse zu gewähren:
 - 1. Zur Gewährung von Zuschüssen zur Altersversorgung von Personen, die
   - a) einen beträchtlichen Teil ihres Lebens als Autoren oder Übersetzer urheberrechtlich geschützter Werke, die in Form von Büchern oder diesen gleichgestellten Publikationen veröffentlicht worden sind, tätig waren,
   - b) das 738. Lebensmonat überschritten haben,
@@ -399,10 +414,10 @@ ASVG.
 Im Vertrag mit der Verwertungsgesellschaft sind die näheren Regelungen über die Zuschussgewährung festzulegen.
 
 ## § 27
-<!-- {"label":"§ 27","id":"NOR40097171","since":"2008-04-10","amended_by":"BGBl. I Nr. 55/2008"} -->
+<!-- {"label":"§ 27","id":"NOR40255006","since":"2024-01-01","amended_by":"BGBl. I Nr. 112/2023"} -->
 
 **Vorbereitende Maßnahmen**
-§ 27. Die Bundesministerin/der Bundesminister für Unterricht, Kunst und Kultur und die anderen nach diesem Gesetz zuständigen Bundesministerinnen/Bundesminister sind ermächtigt, nach Kundmachung dieses Gesetzes alle erforderlichen Maßnahmen zu treffen, damit der Fonds zum 1. Jänner 2001 ordnungsgemäß seine Tätigkeit aufnehmen kann. Insbesondere kann der Bundeskanzler die nach diesem Gesetz vorgesehenen Verordnungen erlassen. Weiters können die Mitglieder der Fondsorgane sowie der Geschäftsführer auch vor dem 1. Jänner 2001 bestellt werden.
+§ 27. Die Bundesministerin bzw. der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport und die anderen nach diesem Gesetz zuständigen Bundesministerinnen/Bundesminister sind ermächtigt, nach Kundmachung dieses Gesetzes alle erforderlichen Maßnahmen zu treffen, damit der Fonds zum 1. Jänner 2001 ordnungsgemäß seine Tätigkeit aufnehmen kann. Insbesondere kann die Bundesministerin bzw. der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport die nach diesem Gesetz vorgesehenen Verordnungen erlassen. Weiters können die Mitglieder der Fondsorgane sowie der Geschäftsführer auch vor dem 1. Jänner 2001 bestellt werden.
 
 ## § 28
 <!-- {"label":"§ 28","id":"NOR40014239","since":"2001-01-01"} -->
@@ -432,13 +447,13 @@ Im Vertrag mit der Verwertungsgesellschaft sind die näheren Regelungen über di
 (10) Das Inhaltsverzeichnis, § 5 und § 5a jeweils samt Überschrift, § 7 Abs. 1 Z 1 und 2, Abs. 2, 5 und 6, § 8 Abs. 1, 2, 5 bis 7, § 10 Abs. 1 und 2, § 11 Abs. 3 und 4, § 12 Abs. 2, § 15 Abs. 1, 3 bis 5, § 17 Abs. 8, § 18 Abs. 2, § 25b, § 25d Abs. 1 und 2, § 26 Abs. 2, § 27 und § 31 in der Fassung des Bundesgesetzes BGBl. I Nr. 112/2023 treten mit 1. Jänner 2024 in Kraft.
 
 ## § 31
-<!-- {"label":"§ 31","id":"NOR40168068","since":"2015-01-14","amended_by":"BGBl. I Nr. 15/2015"} -->
+<!-- {"label":"§ 31","id":"NOR40255008","since":"2024-01-01","amended_by":"BGBl. I Nr. 112/2023"} -->
 
 **Vollziehung**
 § 31. Mit der Vollziehung dieses Bundesgesetzes sind betraut:
 - 1. hinsichtlich des § 7 Abs. 1 Z 3, § 13 Abs. 4, §§ 14 und 25 der Bundesminister für Finanzen;
-- 2. hinsichtlich des § 7 Abs. 1 Z 2, § 13 Abs. 3, § 21 Abs. 3 und § 24 die Bundesministerin/der Bundesminister für Soziales und Konsumentenschutz;
-- 3. hinsichtlich des § 15 Abs. 5 der Bundeskanzler im Einvernehmen mit dem Bundesminister für Finanzen;
-- 4. hinsichtlich des § 21 Abs. 2 der Bundeskanzler und die Bundesministerin/der Bundesminister für Soziales und Konsumentenschutz;
-- 5. hinsichtlich des § 27 der Bundeskanzler, der Bundesminister für Finanzen sowie die Bundesministerin/der Bundesminister für Soziales und Konsumentenschutz und
-- 6. im Übrigen der Bundeskanzler.
+- 2. hinsichtlich des § 7 Abs. 1 Z 2, § 13 Abs. 3, § 21 Abs. 3 und § 24 die Bundesministerin bzw. der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz;
+- 3. hinsichtlich des § 15 Abs. 5 die Bundesministerin bzw. der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport im Einvernehmen mit dem Bundesminister für Finanzen;
+- 4. hinsichtlich des § 21 Abs. 2 die Bundesministerin bzw. der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport und die Bundesministerin bzw. der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz;
+- 5. hinsichtlich des § 27 die Bundesministerin bzw. der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport, der Bundesminister für Finanzen sowie die Bundesministerin bzw. der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz und
+- 6. im Übrigen die Bundesministerin bzw. der Bundesminister für Kunst, Kultur, öffentlichen Dienst und Sport.
