@@ -20,7 +20,7 @@ language_status: "official"
 **Mautstrecken**
 § 1. (1) Für die Benützung der Bundesstraßen mit Kraftfahrzeugen ist Maut zu entrichten.
 (2) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat im Einvernehmen mit dem Bundesminister für Finanzen durch Verordnung unter Verkehr stehende Bundesstraßenstrecken, in deren Verlauf Anschlussstellen nicht niveaufrei ausgeführt sind, von der Mautpflicht auszunehmen.
-(3) Die Festlegung von Mautabschnitten gemäß § 9 Abs. 4 setzt voraus, dass die betroffene Bundesstraßenstrecke für jede Fahrtrichtung mindestens zwei Mautabschnitte umfasst.
+(3) Die Festlegung von Mautabschnitten gemäß § 9 Abs. 11 setzt voraus, dass die betroffene Bundesstraßenstrecke für jede Fahrtrichtung mindestens zwei Mautabschnitte umfasst.
 (4) Mautpflichtige Bundesstraßen (Mautstrecken) sind deutlich und rechtzeitig als solche zu kennzeichnen.
 
 ## § 2
@@ -98,7 +98,7 @@ language_status: "official"
 <!-- {"label":"§ 8c","id":"NOR40256523","since":"2024-01-01","amended_by":"BGBl. I Nr. 142/2023"} -->
 
 **Streitbeilegung**
-§ 8c. (1) Unbeschadet der Zuständigkeit der ordentlichen Gerichte oder der Behörden kann der Mautgläubiger oder der Anbieter des europäischen elektronischen Mautsystems (EETS-Anbieter) Streitigkeiten aus einem zwischen ihnen bestehenden Vertrags- oder Vertragsverhandlungsverhältnis, insbesondere über den diskriminierenden Charakter von Vertragsbedingungen, über die Vergütung gemäß den in Artikel 7 der Richtlinie (EU) 2019/520 niedergelegten Grundsätzen und über die Einhaltung der Verpflichtungen gemäß § 7 Abs. 5, der Schienen-Control GmbH als Vermittlungsstelle vorlegen.
+§ 8c. (1) Unbeschadet der Zuständigkeit der ordentlichen Gerichte oder der Behörden kann die Mauterheberin oder der Anbieter des europäischen elektronischen Mautsystems (EETS-Anbieter) Streitigkeiten aus einem zwischen ihnen bestehenden Vertrags- oder Vertragsverhandlungsverhältnis, insbesondere über den diskriminierenden Charakter von Vertragsbedingungen, über die Vergütung gemäß den in Artikel 7 der Richtlinie (EU) 2019/520 niedergelegten Grundsätzen und über die Einhaltung der Verpflichtungen gemäß § 7 Abs. 5, der Schienen-Control GmbH als Vermittlungsstelle vorlegen.
 (2) Dem Antrag gemäß Abs. 1 ist der Beleg über die Einzahlung eines Vermittlungsentgeltes in der Höhe von 20 000 € einschließlich Umsatzsteuer anzuschließen. Binnen eines Monats nach Einlangen teilt die Vermittlungsstelle den Streitparteien mit, ob alle für die Vermittlung erforderlichen Unterlagen vorliegen. Erforderlichenfalls trägt sie dem (den) Antragsteller(n) die Behebung von Mängeln auf oder fordert vom Antragsgegner Unterlagen ein.
 (3) Die Streitparteien und Dritte, die an der Bereitstellung des europäischen elektronischen Mautdienstes auf den Mautstrecken beteiligt sind, sind verpflichtet, an dem Verfahren mitzuwirken und der Vermittlungsstelle auf Verlangen Auskünfte zu erteilen, ihr Unterlagen zu übermitteln und ihr Einsicht in Aufzeichnungen zu gewähren. Die Vermittlungsstelle kann dem Verfahren von den Streitparteien unabhängige Sachverständige auf Kosten der Streitparteien beiziehen oder diese ihrem Personalstand entnehmen. Die Bestellung der Sachverständigen und die Festsetzung ihrer Vergütung hat im Einvernehmen mit den Streitparteien zu erfolgen.
 (4) Die Vermittlungsstelle wirkt auf eine gütliche Einigung zwischen den Streitparteien hin. Kommt eine solche nicht zustande, teilt sie spätestens sechs Monate nach Einlangen des Antrages auf Vermittlung ihre Ansicht zur Streitigkeit mit.
@@ -244,13 +244,13 @@ Zum Zweck der Berechnung der gemäß Z 1 festzusetzenden Mautabschnitts-Teiltari
 
 **Inhalt**
 § 15. (1) Die Mautordnung hat zu enthalten:
-- 1. allgemeine Bedingungen für die Benützung von Mautstrecken;
+- 1. allgemeine Bedingungen für die Benützung von Mautstrecken; unter Bedachtnahme auf Artikel 7j Abs. 1 der Richtlinie 1999/62/EG
 - 2. Bestimmungen über die äußere Form und das Anbringen von Hinweisen auf die Mautpflicht (§ 1 Abs. 4);
 - 3. Informationen über Ausnahmen von der Pflicht zur Entrichtung der fahrleistungsabhängigen und der zeitabhängigen Maut (§§ 5 Abs. 1, 10 Abs. 2, 13 Abs. 1, 1a und 1b);
 - 4. Bestimmungen über die Auf- und Abbuchung von Mautguthaben und über die Zulässigkeit der Verrechnung im Nachhinein (§ 7 Abs. 1);
 - 5. Bestimmungen über die Zulassung von Geräten zur elektronischen Entrichtung der fahrleistungsabhängigen Maut, ihre Anbringung am oder im Fahrzeug, ihren Einsatz sowie über den europäischen elektronischen Mautdienst (§ 7 Abs. 1, 3 und 4) und das Muster für Informationsschreiben (§ 30b Abs. 6);
 - 6. Bestimmungen über die Pflichten der Kraftfahrzeuglenker (§ 8 Abs. 2);
-- 7. die Festlegung der Mautabschnitte und der Mautabschnittstarife sowie Bestimmungen über die für die Zuordnung von Fahrzeugen zu einer Tarifgruppe erforderlichen Nachweise (§ 9);
+- 7. die Festlegung der Mautabschnitte und der Mautabschnittstarife, Bestimmungen über die Zuordnung von Fahrzeugen zu EUROEmissionsklassen, nach Maßgabe des Artikels 7ga Abs. 1 und 2 der Richtlinie über die Zuordnung von Fahrzeugen zu CO2Emissionsklassen sowie über die Zuordnung zu einer ab 1. Jänner 2025 zu bildenden Tarifgruppe für Omnibusse, über die vorläufige Zuordnung von Fahrzeugen zu einer Tarifgruppe durch Erklärung sowie Bestimmungen über die für die Zuordnung von Fahrzeugen zu einer Tarifgruppe erforderlichen Nachweise und über das Nachholen dieser Nachweise (§ 9);
 - 8. Informationen über die in der Verordnung gemäß § 9 festgesetzten Mauttarife und über die in der Verordnung gemäß § 12 festgelegten Vignettenpreise;
 - 9. die Festlegung der Beschaffenheit der Klebevignette, Bestimmungen über ihre Anbringung am Fahrzeug und über das Mitführen an Stelle der Anbringung, Bestimmungen über die Registrierung des Kennzeichens des Fahrzeugs im Mautsystem sowie Informationen über die Gültigkeitsdauer der Vignetten (§ 11 Abs. 6);
 - 10. Bestimmungen über die Abgabe von Ersatzklebevignetten (§ 11 Abs. 4), über die Möglichkeit, das Kennzeichen eines Fahrzeuges im Mautsystem zu registrieren (digitale Jahresvignette), wenn die auf diesem Fahrzeug angebrachte Klebe-Jahresvignette in den Fällen des § 11 Abs. 4 unbrauchbar wird, über die Umregistrierung digitaler Vignetten (§ 11 Abs. 5) und digitaler Streckenmautberechtigungen (§ 32 Abs. 2) sowie über den kostendeckenden Ersatz des Aufwandes für die einmalige Umregistrierung während ihrer Gültigkeitsdauer;

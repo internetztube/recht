@@ -1653,8 +1653,6 @@ Dem Arbeitnehmerschutzbeirat gehört weiters ein Vertreter von Österreichs Ener
 ## § 102
 <!-- {"label":"§ 102","id":"NOR40262255","since":"2024-01-01","amended_by":"BGBl. I Nr. 9/1997"} -->
 
-**9. Abschnitt**
-**Übergangsrecht und Aufhebung von Rechtsvorschriften**
 **Übergangsbestimmungen zu §§ 4 und 5**
 § 102. (1) §§ 4 und 5 treten für Arbeitsstätten, in denen regelmäßig mehr als 250 Arbeitnehmer beschäftigt werden, mit 1. Juli 1995, im übrigen mit 1. Jänner 1997 in Kraft.
 (2) Die Durchführung der Ermittlung und Beurteilung der Gefahren, die Festlegung von Maßnahmen zur Gefahrenverhütung und die Erstellung der Sicherheits- und Gesundheitsschutzdokumente muß spätestens fertiggestellt sein:
