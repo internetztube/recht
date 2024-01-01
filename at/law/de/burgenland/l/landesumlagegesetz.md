@@ -19,13 +19,13 @@ language_status: "official"
 Von den Gemeinden (einschließlich der Städte mit eigenem Statut) des Landes Burgenland ist an das Land eine Umlage (Landesumlage) zu entrichten.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40024579","since":"2022-01-01","amended_by":"LGBl. Nr. 24/2022"} -->
+<!-- {"label":"§ 2","id":"LBG40026263","since":"2024-01-01","amended_by":"LGBl. Nr. 15/2024"} -->
 
 **§ 2**
-Die Höhe der Landesumlage wird für die Jahre 2022 und 2023 mit jeweils 7,6 % der ungekürzten rechnungsmäßigen Ertragsanteile der Gemeinden an den gemeinschaftlichen Bundesabgaben festgesetzt.
+Die Höhe der Landesumlage wird für die Jahre 2024 bis 2028 mit jeweils 7,6 % der ungekürzten rechnungsmäßigen Ertragsanteile der Gemeinden an den gemeinschaftlichen Bundesabgaben festgesetzt.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40018744","since":"2017-01-01","amended_by":"LGBl. Nr. 8/2017"} -->
+<!-- {"label":"§ 3","id":"LBG40027466","since":"2024-01-01","amended_by":"LGBl. Nr. 103/2024"} -->
 
 **§ 3**
 (1) Die Landesumlage wird auf die Gemeinden im Verhältnis ihrer Finanzkraft aufgeteilt.
@@ -40,7 +40,7 @@ Die Höhe der Landesumlage wird für die Jahre 2022 und 2023 mit jeweils 7,6 % d
 (2) Die endgültige Abrechnung der Landesumlage erfolgt anläßlich der Abrechnung der Ertragsanteile der Gemeinden auf Grund des Rechnungsabschlusses des Bundes.
 
 ## § 5
-<!-- {"label":"§ 5","id":"LBG40024580","since":"2022-01-01","amended_by":"LGBl. Nr. 24/2022"} -->
+<!-- {"label":"§ 5","id":"LBG40027467","since":"2024-01-01","amended_by":"LGBl. Nr. 103/2024"} -->
 
 **§ 5**
 (1) Dieses Gesetz tritt am 1. Jänner 1993 in Kraft.
