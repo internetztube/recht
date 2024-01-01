@@ -13,7 +13,7 @@ language_status: "official"
 # Bildung des Standesamtsverbandes Mittelburgenland / Oberpullendorf
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40020365","since":"2019-01-01","amended_by":"LGBl. Nr. 67/2018"} -->
+<!-- {"label":"§ 1","id":"LBG40026096","since":"2024-01-01","amended_by":"LGBl. Nr. 99/2023"} -->
 
 **§ 1**
 (1) Die Gemeinden
@@ -22,6 +22,7 @@ Frankenau-Unterpullendorf,
 Großwarasdorf,
 Horitschon,
 Kaisersdorf,
+Kobersdorf,
 Lackenbach,
 Lackendorf,
 Lockenhaus,
@@ -47,9 +48,10 @@ werden zur besseren Führung der Verwaltungsgeschäfte bei der Besorgung der den
 (3) Der Standesamts- und Staatsbürgerschaftsverband führt die Bezeichnung „Standesamts- und Staatsbürgerschaftsverband Mittelburgenland / Oberpullendorf“ und hat seinen Sitz in Oberpullendorf.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40020366","since":"2019-01-01","amended_by":"LGBl. Nr. 67/2018"} -->
+<!-- {"label":"§ 2","id":"LBG40026097","since":"2024-01-01","amended_by":"LGBl. Nr. 99/2023"} -->
 
 **§ 2**
 (1) Diese Verordnung tritt am 1. Jänner 2014 in Kraft.
 (2) § 1 Abs. 1 in der Fassung der Verordnung LGBl. Nr. 75/2017 tritt mit 1. Jänner 2018 in Kraft.
 (3) § 1 Abs. 1 in der Fassung der Verordnung LGBl. Nr. 67/2018 tritt mit 1. Jänner 2019 in Kraft.
+(4) § 1 Abs. 1 in der Fassung der Verordnung LGBl. Nr. 99/2023 tritt mit 1. Jänner 2024 in Kraft.
