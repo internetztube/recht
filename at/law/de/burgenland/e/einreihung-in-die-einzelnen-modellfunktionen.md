@@ -246,8 +246,31 @@ Voraussetzung für die Einreihung in die Modellfunktion „Pädagogische Kinders
 **Pädagoginnen bzw. Pädagogen**
 Voraussetzung für die Einreihung in die Modellfunktion „Pädagoginnen bzw. Pädagogen“ ist ein fachlich einschlägiges Hochschulstudium (mindestens Bachelor - Niveau) und eine einschlägige Unterrichtserfahrung im postsekundären Lehrbereich.
 
+## § 25a
+<!-- {"label":"§ 25a","id":"LBG40026149","since":"2024-01-01","amended_by":"LGBl. Nr. 5/2024"} -->
+
+**9a. Abschnitt**
+**Berufsfamilie Sicherheit**
+**§ 25a**
+**Calltaker**
+Voraussetzung für die Einreihung in die Modellfunktion „Calltaker“ ist ein Qualifikationsnachweis gemäß § 17 Z 1 oder 2 Sanitätergesetz - SanG, BGBl. I Nr. 30/2002, in der Fassung des Bundesgesetzes BGBl. I Nr. 69/2023.
+
+## § 25b
+<!-- {"label":"§ 25b","id":"LBG40026150","since":"2024-01-01","amended_by":"LGBl. Nr. 5/2024"} -->
+
+**§ 25b**
+**Disponentin bzw. Disponent**
+Voraussetzung für die Einreihung in die Modellfunktion „Disponentin bzw. Disponent“ ist ein Qualifikationsnachweis gemäß § 17 Z 1 oder 2 Sanitätergesetz - SanG, BGBl. I Nr. 30/2002, in der Fassung des Bundesgeetzes BGBl. I Nr. 69/2023, und eine mindestens einjährige Verwendung in der Modellfunktion „LSZ Calltaker“.
+
+## § 25c
+<!-- {"label":"§ 25c","id":"LBG40026151","since":"2024-01-01","amended_by":"LGBl. Nr. 5/2024"} -->
+
+**§ 25c**
+**Emergency Communication Nurse**
+Voraussetzung für die Einreihung in die Modellfunktion „Emergency Communication Nurse“ ist ein Qualifikationsnachweis gem. §§ 28 bis 31 Gesundheits- und Krankenpflegegesetz - GuKG, BGBl. I Nr. 108/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2023.
+
 ## § 26
-<!-- {"label":"§ 26","id":"LBG40025710","since":"2023-05-23","amended_by":"LGBl. Nr. 41/2023"} -->
+<!-- {"label":"§ 26","id":"LBG40026148","since":"2024-01-01","amended_by":"LGBl. Nr. 5/2024"} -->
 
 **10. Abschnitt**
 **Schlussbestimmungen**
@@ -255,3 +278,4 @@ Voraussetzung für die Einreihung in die Modellfunktion „Pädagoginnen bzw. P�
 **Inkrafttreten**
 (1) Diese Verordnung tritt mit 1. Jänner 2020 in Kraft.
 (2) §§ 2, 4, 7 Abs. 1, § 12 Abs. 1, § 18 Abs. 2, § 19 Abs. 2, § 20 Abs. 2, §§ 21, 22 und 23 in der Fassung der Verordnung LGBl. Nr. 41/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
+(3) Der 9a. Abschnitt samt Abschnittsüberschrift sowie §§ 25a bis 25c in der Fassung der Verordnung LGBl. Nr. 5/2024 treten mit 1. Jänner 2024 in Kraft.
