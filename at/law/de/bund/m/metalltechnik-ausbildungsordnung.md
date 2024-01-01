@@ -1123,6 +1123,126 @@ language_status: "official"
 | 10.10 die Planung und Umsetzung des Projekts reflektieren und die Projektergebnisse beim Anpassen von Produktionsprozessen berücksichtigen. |
 | 10.11 Besprechungen moderieren und Arbeitsergebnisse unter Anwendung von Präsentationshilfen (Präsentationsprogramme) präsentieren. |
 
+## § 18
+<!-- {"label":"§ 18","id":"NOR40243148","since":"2024-01-01"} -->
+
+**Lehrabschlussprüfung**
+**Allgemeine Bestimmungen**
+§ 18. (1) Die Lehrabschlussprüfung gliedert sich in eine theoretische und praktische Prüfung.
+(2) Die theoretische Prüfung ist vor der praktischen Prüfung abzuhalten.
+(3) Die theoretische Prüfung entfällt, wenn die zur Lehrabschlussprüfung antretende Person die letzte Klasse der fachlichen Berufsschule positiv absolviert oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
+(4) Die Aufgaben der Lehrabschlussprüfung haben nach Umfang und Niveau deren Zweck und den Anforderungen der Berufspraxis zu entsprechen.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40243149","since":"2024-01-01"} -->
+
+**Theoretische Prüfung**
+**Allgemeine Bestimmungen**
+§ 19. Die Prüfung besteht aus den Gegenständen Mechanische Technologie, Angewandte Mathematik und Fachzeichnen und hat schriftlich zu erfolgen.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40243150","since":"2024-01-01"} -->
+
+**Mechanische Technologie**
+§ 20. (1) Die zur Lehrabschlussprüfung antretende Person hat kompetenzorientierte Aufgaben aus sämtlichen nachfolgenden Bereichen zu bearbeiten
+- 1. Werkstoffkunde,
+- 2. Grundlagen der Mechanik (Statik, Dynamik, Festigkeitslehre, Hydraulik, Wärmelehre),
+- 3. Betriebs-, Werk- und Hilfsstoffe,
+- 4. Werkzeuge, Maschinen, Vorrichtungen und Einrichtungen,
+- 5. Fertigungstechnik, Pneumatik und Hydraulik,
+- 6. Arbeitsvorbereitung, Arbeitsablauf und Qualitätskontrolle.
+(2) Für die Bewertung sind folgende Kriterien maßgebend:
+- 1. fachliche Richtigkeit,
+- 2. Vollständigkeit der Aufgabenlösung.
+(3) Die Aufgaben sind so zu konzipieren, dass sie im Regelfall in 60 Minuten bearbeitet werden können. Die Prüfung ist nach 80 Minuten zu beenden.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR40243151","since":"2024-01-01"} -->
+
+**Angewandte Mathematik**
+§ 21. (1) Die zur Lehrabschlussprüfung antretende Person hat kompetenzorientierte Aufgaben aus sämtlichen nachfolgenden Bereichen zu bearbeiten
+- 1. Längen-, Flächen-, Volums- und Winkelberechnungen,
+- 2. Berechnungen zur Mechanik (zB Arbeit, Leistung, Wärme, Kraft),
+- 3. fertigungstechnische Berechnungen (zB Schnittgeschwindigkeit, Maschinenleistung, Drehzahl),
+- 4. Berechnungen zum Antrieb (zB Zahnradberechnung, Keilriemenberechnung).
+(2) Die Verwendung von Rechenbehelfen, Formeln und Tabellen ist zulässig.
+(3) Für die Bewertung sind folgende Kriterien maßgebend:
+- 1. fachliche Richtigkeit,
+- 2. Vollständigkeit der Aufgabenlösung.
+(4) Die Aufgaben sind so zu konzipieren, dass sie im Regelfall in 60 Minuten bearbeitet werden können. Die Prüfung ist nach 80 Minuten zu beenden.
+
+## § 22
+<!-- {"label":"§ 22","id":"NOR40243152","since":"2024-01-01"} -->
+
+**Fachzeichnen**
+§ 22. (1) Die zur Lehrabschlussprüfung antretende Person hat eine Fertigungszeichnung eines mechanischen Werkstückes per Hand zu erstellen.
+(2) Für die Bewertung sind folgende Kriterien maßgebend
+- 1. fachliche Richtigkeit,
+- 2. Vollständigkeit.
+(3) Die Aufgabe ist so zu konzipieren, dass sie im Regelfall in 60 Minuten bearbeitet werden kann. Die Prüfung ist nach 80 Minuten zu beenden.
+
+## § 23
+<!-- {"label":"§ 23","id":"NOR40243153","since":"2024-01-01"} -->
+
+**Praktische Prüfung**
+§ 23. Die praktische Prüfung gliedert sich in die Gegenstände Prüfarbeit und Fachgespräch.
+
+## § 25
+<!-- {"label":"§ 25","id":"NOR40243155","since":"2024-01-01"} -->
+
+**Fachgespräch**
+§ 25. (1) Das Fachgespräch ist vor der gesamten Prüfungskommission abzulegen.
+(2) Im Fachgespräch ist im Rahmen eines Gesprächs, das sich auf konkrete Situationen aus dem beruflichen Alltag bezieht, die berufliche Kompetenz der zur Lehrabschlussprüfung antretenden Person festzustellen. Dabei sind die Besonderheiten des Lehrbetriebs und die Modulausbildung zu berücksichtigen. Inhalte aus den Bereichen Sicherheit, Qualitätssicherung und Umweltschutz sind miteinzubeziehen.
+(3) Für die Bewertung sind folgende Kriterien maßgebend
+- 1. fachliche Richtigkeit und Praxistauglichkeit,
+- 2. professionelle Gesprächsführung.
+(4) Das Fachgespräch soll für jede zur Lehrabschlussprüfung antretende Person 15 Minuten dauern, bei der gleichzeitigen Prüfung über ein weiteres Hauptmodul oder ein Spezialmodul 25 Minuten dauern. Es ist nach 20 Minuten, bei der gleichzeitigen Prüfung über ein weiteres Hauptmodul oder ein Spezialmodul nach 30 Minuten zu beenden. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung der zur Prüfung antretenden Person nicht möglich ist.
+
+## § 26
+<!-- {"label":"§ 26","id":"NOR40243156","since":"2024-01-01"} -->
+
+**Wiederholungsprüfung**
+§ 26. (1) Die Lehrabschlussprüfung kann wiederholt werden.
+(2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungsgegenstände zu prüfen.
+
+## § 27
+<!-- {"label":"§ 27","id":"NOR40243157","since":"2024-01-01"} -->
+
+**Eingeschränkte Zusatzprüfung**
+§ 27. (1) Nach erfolgreich abgelegter Lehrabschlussprüfung in einem Hauptmodul des Lehrberufs Metalltechnik oder erfolgreich abgelegter Lehrabschlussprüfung in den Lehrberufen Maschinenbautechnik, Maschinenfertigungstechnik, Maschinenmechanik, Metalltechnik – Blechtechnik, Metalltechnik – Metallbau- und Blechtechnik, Metalltechnik – Fahrzeugbautechnik, Metalltechnik – Metallbautechnik, Metalltechnik – Metallbearbeitungstechnik, Metalltechnik – Schmiedetechnik, Metalltechnik – Stahlbautechnik, Metalltechnik – Werkzeugbautechnik, Metalltechnik – Zerspanungstechnik, Präzisionswerkzeugschleiftechnik, Rohrleitungsmonteur, Universalschweißer, Werkzeugbautechnik, Werkzeugmechanik oder Zerspanungstechnik kann eine Zusatzprüfung gemäß § 27 Abs. 1 des Berufsausbildungsgesetzes in einem Hauptmodul und/oder Spezialmodul des Lehrberufs Metalltechnik abgelegt werden.
+(2) Eine Zusatzprüfung in dem Hauptmodul und/oder Spezialmodul dessen Bezeichnung gemäß § 29 geführt werden darf, ist nicht möglich.
+(3) Die Zusatzprüfung in einem Hauptmodul oder einem Spezialmodul hat sich in diesem Fall auf die Gegenstände Prüfarbeit eingeschränkt auf die erweiterte Aufgabenstellung und Fachgespräch zu erstrecken. Für die Zusatzprüfung gelten die §§ 24, 25 und 26.
+
+## § 28
+<!-- {"label":"§ 28","id":"NOR40243158","since":"2024-01-01"} -->
+
+**Ablegung der Teilprüfung über den Fachbereich der Berufsreifeprüfung anlässlich der Lehrabschlussprüfung**
+§ 28. (1) Gemäß § 4 Abs. 3 des Bundesgesetzes über die Berufsreifeprüfung, BGBl. I Nr. 68/1997, in der geltenden Fassung, in Verbindung mit § 22a Abs. 1 des Berufsausbildungsgesetzes kann anlässlich der erfolgreichen Ablegung der Lehrabschlussprüfung für einen Lehrberuf mit vierjähriger Ausbildungszeit zur Teilprüfung über den Fachbereich der Berufsreifeprüfung angetreten werden.
+(2) Die Teilprüfung über den Fachbereich der Berufsreifeprüfung besteht gemäß § 3 Abs. 1 Z 4 des Bundesgesetzes über die Berufsreifeprüfung aus einer schriftlichen Klausurarbeit und einer mündlichen Prüfung. Sie ist mit einer Note zu beurteilen.
+(3) Die Klausurarbeit ist fünfstündig. Das Thema muss aus dem Berufsfeld, einschließlich des fachlichen Umfelds, der zur Prüfung antretenden Person stammen.
+(4) Die mündliche Prüfung ist in Form einer Auseinandersetzung mit der Klausurarbeit unter Einschluss des fachlichen Umfelds auf höherem Niveau durchzuführen. Sie hat vor der gesamten Prüfungskommission stattzufinden.
+(5) Die Prüfungskommission für die Teilprüfung über den Fachbereich der Berufsreifeprüfung anlässlich der Lehrabschlussprüfung eines Lehrberufes mit vierjähriger Ausbildungszeit besteht aus einem/einer fachkundigen Experten/Expertin gemäß § 8a des Bundesgesetzes über die Berufsreifeprüfung als Vorsitzenden/er und zwei Beisitzerinnen/Beisitzern der Lehrabschlussprüfungskommission, die für die Durchführung der Prüfung und die Beurteilung der Leistungen als Prüferinnen/Prüfer im Sinne des § 8a des Bundesgesetzes über die Berufsreifeprüfung fungieren.
+(6) Die Lehrlingsstelle hat spätestens drei Monate vor dem voraussichtlichen Prüfungstermin der Bildungsdirektion gegenüber die für die Vorsitzführung in Aussicht genommene Person vorzuschlagen und den in Aussicht genommenen Prüfungstermin bekannt zu geben. Die Lehrlingsstelle hat gemeinsam mit dem/der Vorsitzenden unverzüglich, längstens jedoch binnen vier Wochen nach dessen Bestellung die konkreten Prüfungstermine festzulegen.
+(7) Gleichzeitig mit dem Vorschlag des/der für die Vorsitzführung in Aussicht genommenen fachkundigen Experten/Expertin sind der Bildungsdirektion die Aufgabenstellungen der schriftlichen Klausurarbeiten zu übermitteln. Die Aufgabenstellungen der mündlichen Prüfung sind dem/der Vorsitzenden spätestens am Prüfungstag vor Beginn der Prüfung zur Genehmigung vorzulegen.
+(8) Die Beurteilung der Prüfung gemäß Abs. 2 erfolgt durch die Prüferinnen/Prüfer im Einvernehmen mit dem/der Vorsitzenden. Im Zweifel gibt die Stimme des/der Vorsitzenden den Ausschlag.
+(9) Die Prüfung gemäß Abs. 2 kann anlässlich der Lehrabschlussprüfung nicht wiederholt werden. Bei Nichtbestehen erfolgt die Zulassung zur Berufsreifeprüfung nach den Bestimmungen des Bundesgesetzes über die Berufsreifeprüfung.
+
+## § 29
+<!-- {"label":"§ 29","id":"NOR40243159","since":"2024-01-01"} -->
+
+**Übergangsbestimmungen**
+§ 29. Personen, die die Lehrabschlussprüfung in den folgenden Lehrberufen abgelegt haben, sind auf Grund des § 24 Abs. 5 des Berufsausbildungsgesetzes, BGBl. Nr. 142/1969, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 118/2021 unmittelbar zur Führung der nachfolgenden Bezeichnung berechtigt
+- 1. Maschinenbautechnik, Maschinenfertigungstechnik, Metalltechnik – Maschinenbautechnik, Metalltechnik – Metallbearbeitungstechnik, Metalltechnik – Blechtechnik, Maschinenschlosser, Feinmechaniker, Mechaniker, Blechschlosser oder Schlosser: Metalltechnik – Hauptmodul Maschinenbautechnik,
+- 2. Fahrzeugfertiger oder Metalltechnik – Fahrzeugbautechnik: Metalltechnik – Hauptmodul Fahrzeugbautechnik,
+- 3. Blechschlosser, Metalltechnik – Metallbautechnik, Metalltechnik – Blechtechnik oder Metalltechnik – Metallbau- und Blechtechnik: Metalltechnik – Hauptmodul Metallbau- und Blechtechnik,
+- 4. Bauschlosser, Stahlbauschlosser oder Metalltechnik – Stahlbautechnik: Metalltechnik – Hauptmodul Stahlbautechnik,
+- 5. Universalschweißer oder Metalltechnik – Schweißtechnik: Metalltechnik – Hauptmodul Schweißtechnik,
+- 6. Zerspanungstechnik oder Metalltechnik – Zerspanungstechnik: Metalltechnik – Hauptmodul Zerspanungstechnik,
+- 7. Präzisionswerkzeugschleiftechnik, Werkzeugbautechnik, Werkzeugmacher, Formenbauer oder Metalltechnik – Werkzeugbautechnik: Metalltechnik – Hauptmodul Werkzeugbautechnik,
+- 8. Schmied oder Metalltechnik – Schmiedetechnik: Metalltechnik – Hauptmodul Schmiedetechnik,
+- 9. Maschinenmechanik oder Maschinenmechaniker: Metalltechnik – Hauptmodul Maschinenbautechnik – Spezialmodul Automatisierungstechnik oder Spezialmodul Prozess- und Projektmanagement,
+- 10. Werkzeugmechanik oder Werkzeugmechaniker: Metalltechnik – Hauptmodul Werkzeugbautechnik – Spezialmodul Automatisierungstechnik oder Spezialmodul Prozess- und Projektmanagement.
+
 ## § 30
 <!-- {"label":"§ 30","id":"NOR40246836","since":"2022-09-01","amended_by":"BGBl. II Nr. 314/2022"} -->
 
