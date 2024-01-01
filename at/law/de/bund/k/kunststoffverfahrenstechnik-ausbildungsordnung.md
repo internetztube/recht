@@ -226,6 +226,119 @@ Die Fachkraft im Beruf Kunststoffverfahrenstechnik wählt im Rahmen der rechtlic
 | 4.4.8 die Grundlagen der additiven Fertigung (zB Prototypen) erklären. | x |
 (7) Bei der Vermittlung sämtlicher Berufsbildpositionen ist den Bestimmungen des Kinder- und Jugendlichen- Beschäftigungsgesetzes 1987 (KJBG), BGBl. Nr. 599/1987, in der jeweils geltenden Fassung, und der Verordnung über Beschäftigungsverbote und -beschränkungen für Jugendliche (KJBG-VO), BGBl. II Nr. 436/1998, in der jeweils geltenden Fassung, zu entsprechen.
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR40246846","since":"2024-01-01"} -->
+
+**Lehrabschlussprüfung**
+**Allgemeine Bestimmungen**
+§ 4. (1) Die Lehrabschlussprüfung gliedert sich in die theoretische und in die praktische Prüfung.
+(2) Die theoretische Prüfung umfasst die Gegenstände Angewandte Mathematik, Fachtechnologie und Werkstoffkunde.
+(3) Die theoretische Prüfung entfällt, wenn die zur Prüfung antretende Person die letzte Klasse der fachlichen Berufsschule positiv absolviert oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat. Die praktische Prüfung umfasst die Gegenstände Prüfarbeit und Fachgespräch.
+(4) Die Aufgaben der Lehrabschlussprüfung haben nach Umfang und Niveau deren Zweck und den Anforderungen der Berufspraxis zu entsprechen.
+(5) Die Verwendung von Rechenbehelfen, Formeln und Tabellen ist zulässig.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40246847","since":"2024-01-01"} -->
+
+**Theoretische Prüfung**
+**Allgemeine Bestimmungen**
+§ 5. (1) Die theoretische Prüfung hat schriftlich zu erfolgen. Sie kann für eine größere Anzahl von zur Prüfung antretenden Personen gemeinsam durchgeführt werden, wenn dies ohne Beeinträchtigung des Prüfungsablaufs möglich ist. Die theoretische Prüfung kann auch in rechnergestützter Form erfolgen, wobei jedoch alle wesentlichen Schritte für die Prüfungskommission nachvollziehbar sein müssen.
+(2) Die theoretische Prüfung ist vor der praktischen Prüfung abzuhalten.
+(3) Die Aufgaben sind den zur Prüfung antretenden Personen anlässlich der Aufgabenstellung getrennt zu erläutern.
+(4) Die schriftlichen Arbeiten der zur Prüfung antretenden Person sind entsprechend zu kennzeichnen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40246848","since":"2024-01-01"} -->
+
+**Angewandte Mathematik**
+§ 6. (1) Die zur Prüfung antretende Person hat zumindest eine kompetenzorientierte Aufgabe aus jedem der nachstehenden Bereiche zu bearbeiten:
+- 1. Längen- und Flächenberechnung,
+- 2. Volumen- und Masseberechnung,
+- 3. Prozentrechnung und Proportionsrechnung,
+- 4. grundlegende Rechnungen aus der Mechanik (Festigkeit, Schwindung, Leistung, Kräfte, Wirkungsgrad, Drehzahl), Hydraulik, Wärme,
+- 5. Berechnungen zur Maschinenauslegung,
+- 6. einfache Vor- und Nachkalkulation.
+(2) Für die Bewertung sind folgende Kriterien maßgebend:
+- 1. fachliche Richtigkeit,
+- 2. Vollständigkeit der Aufgabenlösung.
+(3) Die Aufgaben sind so zu konzipieren, dass sie im Regelfall in 80 Minuten bearbeitet werden können.
+(4) Die Prüfung ist nach 100 Minuten zu beenden.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40246849","since":"2024-01-01"} -->
+
+**Fachtechnologie**
+§ 7. (1) Die zur Prüfung antretende Person hat zumindest eine kompetenzorientierte Aufgabe aus jedem der nachstehenden Bereiche zu bearbeiten:
+- 1. Bearbeitung und Verarbeitung von Halbzeug,
+- 2. Arbeitsverfahren,
+- 3. Geräte, Maschinen und Anlagen,
+- 4. Wartung und Instandhaltung der Geräte, Maschinen und Anlagen,
+- 5. Formen und Werkzeuge,
+- 6. Festlegung und Kontrolle von Prozess-Parametern.
+(2) Die Prüfung kann auch in rechnergestützt Form mit Fragebögen erfolgen. In diesem Falle sind aus jedem Bereich je fünf Aufgaben zu stellen.
+(3) Für die Bewertung sind folgende Kriterien maßgebend:
+- 1. fachliche Richtigkeit,
+- 2. Vollständigkeit der Aufgabenlösung.
+(4) Die Aufgaben sind so zu konzipieren, dass sie im Regelfall in 60 Minuten bearbeitet werden können.
+(5) Die Prüfung ist nach 80 Minuten zu beenden.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40246850","since":"2024-01-01"} -->
+
+**Werkstoffkunde**
+§ 8. (1) Die zur Prüfung antretende Person hat zumindest eine kompetenzorientierte Aufgabe aus jedem der nachstehenden Bereiche zu bearbeiten:
+- 1. einschlägige Rohstoffe und Hilfsstoffe,
+- 2. Grundzüge über die Herstellung der Rohstoffe,
+- 3. Eigenschaften von Kunststoffen,
+- 4. Aufbereitung von Rohstoffen,
+- 5. Einschlägige chemische Grundbegriffe,
+- 6. Prüfverfahren für Kunststoffe.
+(2) Die Prüfung kann auch in programmierter Form mit Fragebögen erfolgen. In diesem Falle sind aus jedem Bereich je sechs Aufgaben zu stellen.
+(3) Für die Bewertung sind folgende Kriterien maßgebend:
+- 1. fachliche Richtigkeit,
+- 2. Vollständigkeit der Aufgabenlösung.
+(4) Die Aufgaben sind so zu konzipieren, dass sie im Regelfall in 60 Minuten bearbeitet werden können.
+(5) Die Prüfung ist nach 80 Minuten zu beenden.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40246851","since":"2024-01-01"} -->
+
+**Praktische Prüfung**
+§ 9. Die praktische Prüfung gliedert sich in die Gegenstände Prüfarbeit und Fachgespräch.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40246852","since":"2024-01-01"} -->
+
+**Prüfarbeit**
+§ 10. (1) Die Prüfung hat Werkstücke und eine maschinelle Arbeit zu umfassen.
+(2) Bei der Arbeitsprobe zur Werkstoffbearbeitung ist eine Halbzeugverarbeitung auszuführen.
+(3) Bei der fertigungstechnischen Arbeitsprobe ist nach Wahl der zur Prüfung antretenden Person eine Spritzgussverarbeitung oder eine Extrusionsverarbeitung durchzuführen.
+(4) Die Prüfungskommission hat unter Bedachtnahme auf den Zweck der Lehrabschlussprüfung und die Anforderungen der Berufspraxis jeder zur Prüfung antretenden Person eine Prüfarbeit zu stellen, die in der Regel in vier Stunden ausgearbeitet werden kann. Hierbei ist der Arbeitsprobe gem. Abs. 2 (Arbeitsprobe zur Werkstoffbearbeitung) eine Dauer von zwei Stunden zugrunde zu legen und der Arbeitsprobe gem. Abs. 3 (fertigungstechnische Arbeitsprobe) eine Dauer von zwei Stunden zugrunde zu legen.
+(5) Die Prüfung ist nach fünf Arbeitsstunden zu beenden.
+(6) Für die Bewertung der Prüfarbeit sind folgende Kriterien maßgebend:
+- 1. fachliche Richtigkeit (zB Zeichnungsgerechtigkeit und Sauberkeit, Winkeligkeit und Ebenheit),
+- 2. fachgerechte, dem Werkstoff entsprechende Ausführung und Verarbeitung (zB Klebefestigkeit, Optik der Schweißnaht),
+- 3. fachgerechtes Verwenden der richtigen Werkzeuge und Maschinen,
+- 4. fachgemäßes Sammeln und Sortieren von Rest- und Hilfsstoffen.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40246853","since":"2024-01-01"} -->
+
+**Fachgespräch**
+§ 11. (1) Das Fachgespräch ist vor der gesamten Prüfungskommission abzulegen.
+(2) Im Fachgespräch ist im Rahmen eines Gesprächs, das sich auf Situationen aus dem beruflichen Alltag bezieht, die berufliche Kompetenz der zur Prüfung antretenden Person festzustellen. Dabei können die Besonderheiten des Lehrbetriebs der zur Prüfung antretenden Person berücksichtigt werden. Bei der Prüfung sind Fragen über Qualitätsmanagement, einschlägige Sicherheitsvorschriften, Schutzmaßnahmen und Unfallverhütung miteinzubeziehen.
+(3) Für die Bewertung sind folgende Kriterien maßgebend:
+- 1. fachliche Richtigkeit und Praxistauglichkeit,
+- 2. professionelle Gesprächsführung.
+(4) Die Dauer des Fachgespräches beträgt für jede zur Prüfung antretende Person mindestens 15 und maximal 20 Minuten. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung der zur Prüfung antretenden Person nicht möglich ist.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40246854","since":"2024-01-01"} -->
+
+**Wiederholungsprüfung**
+§ 12. (1) Die Lehrabschlussprüfung kann wiederholt werden.
+(2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungsgegenstände zu prüfen.
+
 ## § 13
 <!-- {"label":"§ 13","id":"NOR40246855","since":"2022-09-01"} -->
 
