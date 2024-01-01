@@ -316,7 +316,7 @@ hat das Bilanzgruppenmitglied den Bilanzgruppenverantwortlichen zeitgerecht vom 
 (6) Der Abbau des Umlagekontos erfolgt entweder mittels negativer Umlagen oder einem Verfahren, welches bestmöglich sicherstellt, dass Beträge vom Umlagekonto an die Bilanzgruppenverantwortlichen entsprechend deren aliquotem Beitrag zum Aufbau des Umlagekontos rückgeführt werden. Dieses Verfahren ist der Regulierungsbehörde vorab anzuzeigen. Auszahlungen vom Umlagekonto erfolgen an Bilanzgruppenverantwortliche mit aufrechtem Vertragsverhältnis mit der Bilanzierungsstelle.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40220373","since":"2022-10-01"} -->
+<!-- {"label":"§ 26","id":"NOR40220345","since":"2024-01-01"} -->
 
 **Netzbilanzierung**
 § 26. (1) Verteilernetzbetreiber stellen sicher, dass die gemäß § 32 Abs. 9 Z 10 für die Netzbilanzierung zu übermittelnden Daten sämtliche in der Tabelle in Anlage 2 Punkt III enthaltenen Allokationskomponenten umfassen. Marktteilnehmer haben dafür im ausreichenden Maße zu kooperieren. Verteilernetzbetreiber und MVGM können vereinbaren, dass die Tätigkeiten gemäß Abs. 1 und 2 vom MVGM ausgeführt werden.
@@ -497,7 +497,7 @@ die Netzstabilität gefährden.
 (6) In Ergänzung zur Veröffentlichung auf der webbasierten Plattform gemäß Abs. 1 bis 5 stellt der MVGM diese Information den Bilanzgruppenverantwortlichen und Versorgern auf deren Wunsch auch im Wege einer automationsunterstützten, elektronischen Datenübertragung zur Verfügung. Dafür gilt § 35 sinngemäß.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40220375","since":"2022-10-01"} -->
+<!-- {"label":"§ 34","id":"NOR40255691","since":"2024-01-01","amended_by":"BGBl. II Nr. 270/2023"} -->
 
 **Transparenzinformationen zum Marktgebietsstatus**
 § 34. (1) Der MVGM veröffentlicht aggregierte Informationen zum Marktgebietsstatus auf einer webbasierten Plattform. Diese umfassen insbesondere
@@ -509,7 +509,7 @@ die Netzstabilität gefährden.
 - 6. die Veröffentlichung aller relevanten Kapazitätsdaten an den Ein- und Ausspeisepunkten des Marktgebietes gemäß § 32 Abs. 5 Z 3 jeweils für den vorherigen Gastag;
 - 7. die Veröffentlichung der Speicherinformationsdaten gemäß § 32 Abs. 6 Z 3 jeweils für den vorherigen Gastag;
 - 8. die Veröffentlichung einer aktuellen Liste der registrierten Bilanzgruppen und der zugehörigen Bilanzgruppenverantwortlichen;
-(Anm.: Z 9 tritt mit 1.1.2024, 6 Uhr, in Kraft)
+- 9. die Veröffentlichung der mengengewichteten Brennwerte des gesamten in das jeweilige Marktgebiet und die jeweiligen Netzgebiete eingespeisten Gases auf monatlicher Basis.
 (2) In Ergänzung zur Veröffentlichung auf der webbasierten Plattform gemäß Abs. 1 stellt der MVGM eine Schnittstelle bereit, welche den automatisierten Zugriff auf diese Daten und deren effiziente Verarbeitung mit Standardsoftware ermöglicht.
 
 ## § 35
@@ -651,7 +651,7 @@ Diese Einrichtung ist im Zuge einer nachgelagerten Detaillierung der Information
 (8) Endverbraucher mit einer vertraglich vereinbarten Höchstleistung von mehr als 50.000 kWh/h haben sich ab dem 1. Oktober 2022, Endverbraucher mit einer vertraglich vereinbarten Höchstleistung von mehr als 10.000 kWh/h bis 50.000 kWh/h haben sich ab dem 1. November 2022 gemäß § 30 Abs. 2 zu registrieren.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40255692","since":"2023-09-16","amended_by":"BGBl. II Nr. 270/2023"} -->
+<!-- {"label":"§ 47","id":"NOR40255694","since":"2024-01-01","amended_by":"BGBl. II Nr. 270/2023"} -->
 
 **Inkrafttreten**
 § 47. (1) Diese Verordnung tritt, soweit Abs. 2 bis 5 nichts anderes bestimmt, mit Beginn des Gastages 1. Oktober 2022 in Kraft. Gleichzeitig tritt die GMMO-VO 2012 außer Kraft.
@@ -738,7 +738,7 @@ Die vertraglich vereinbarte Entnahmeleistung kann in Ausnahmefällen – insbeso
 (6) Der Netzbenutzer hat nach Bekanntgabe des endgültigen Termins der Kapazitätsbereitstellung durch den Verteilernetzbetreiber, spätestens zehn Arbeitstage vor dem vereinbarten Beginn der Transportleistung, einen Netzzugangsantrag für Neuanlagen gemäß § 11 der Verordnung zu stellen. Der Verteilernetzbetreiber hat den Netzbenutzer im Kapazitätserweiterungsvertrag ausdrücklich auf die Notwendigkeit eines Netzzugangsantrages hinzuweisen. Bei nicht zeitgerechter Abgabe dieses Antrages kann die Transportleistung nicht fristgerecht erbracht werden, unbeschadet der sonstigen Rechte und Pflichten der Vertragspartner aus dem Kapazitätserweiterungsvertrag.
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40247199","since":"2022-10-01","amended_by":"BGBl. II Nr. 357/2022"} -->
+<!-- {"label":"Anl. 2","id":"NOR40255693","since":"2024-01-01","amended_by":"BGBl. II Nr. 270/2023"} -->
 
 **Anlage 2: Regeln der Technik1**
 **I. Allgemeines**
@@ -768,7 +768,7 @@ Die Ermittlung der Energiemengen sämtlicher Ein- und Ausspeisungen im Marktgebi
 **IV. Verrechnungsbrennwerte für Endverbraucher**
 Die Ermittlung der Daten zur Abrechnung von Endverbrauchern bestimmt sich grundsätzlich nach den technischen Methoden der ÖVGW Richtlinie G O110 und der Verordnung gemäß § 70 GWG 2011.
 Die Feststellung von Volumen und Brennwert (gemäß DIN EN ISO 6976 oder 13686 Erdgas) zur Verrechnung der Systemnutzungsentgelte erfolgt entsprechend den Methoden gemäß den Regeln der Technik. Dabei sind die von den Herstellern vorgegebenen oder empfohlenen Überprüfungsintervalle für Messgeräte zur Brennwertbestimmung einzuhalten. Außerdem ist jährlich von einer unabhängigen Stelle eine Überprüfung vorzunehmen, wobei die Ergebnisse drei Jahre lang aufzubewahren sind.
-Nach der Verordnung gemäß § 70 GWG 2011 in Verbindung mit ÖVGW Richtlinie G O110 kommt bis zum 31. Dezember 2023 für die Abrechnung von Ausspeisungen an Endverbraucher ein einheitlicher Verrechnungsbrennwert zur Anwendung. Dabei bildet der MVGM auf Basis der von Netzbetreibern für einen jeweiligen Monat gemäß § 32 bereitgestellten Einspeisemengen und dazugehörigen Brennwerten einen gewogenen Mittelwert des Brennwerts des gesamten in das jeweilige Marktgebiet eingespeisten Gases und veröffentlicht diesen spätestens bis zum 10. des Folgemonats. Weicht der vom MVGM ermittelte Brennwert nicht mehr als +/- 2 Prozent vom aktuellen Verrechnungsbrennwert entsprechend der Verordnung gemäß § 70 GWG 2011 ab, so ist dieser Verrechnungsbrennwert für die Ermittlung der Energiemenge heranzuziehen.
+Der MVGM ermittelt auf Basis der von Netzbetreibern für einen jeweiligen Monat gemäß § 32 bereitgestellten Einspeisemengen und dazugehörigen Brennwerten einen mengengewichteten Brennwert des gesamten in das jeweilige Marktgebiet eingespeisten Gases und veröffentlicht diesen zusammen mit den von Netzbetreibern übermittelten mengengewichteten Brennwerten je Netzgebiet spätestens zum Ende der Clearingfrist gemäß Clearingkalender.
 Sofern die Verordnung gemäß § 70 GWG 2011 für die Abrechnung von Ausspeisungen an Endverbraucher ab dem 1. Jänner 2024 die Anwendung der jeweiligen Ist-Brennwerte gemäß ÖVGW Richtlinie G O110 als Verrechnungsbrennwert vorsieht, sind diese für die Abrechnung, die Verrechnung der Systemnutzungsentgelte sowie sämtliche Datenmeldungen im Kontext dieser Verordnung heranzuziehen. Sofern für vorläufige oder aktualisierte Allokationsdaten gemäß § 32 aufgrund der zeitlichen Taktung der Informationsflüsse noch keine abrechnungsrelevanten Brennwerte vorliegen, sind nur dafür jeweils die letztgültigen, abrechnungsrelevanten Brennwerte eines jeweiligen Endverbrauchers zu verwenden. Netzbetreiber haben das Zustandekommen der anwendbaren Brennwerte durch geeignete Maßnahmen nachvollziehbar zu validieren; dem MVGM kommt dabei insbesondere für die Netzebene 1 auf Basis der durchgängigen, laufenden Simulation von Brennwerten in der Netzebene 1 gemäß § 32 Abs. 10 Z 6 eine koordinierende Rolle zu; der MVGM kann von den Netzbetreibern auch für die Netzebenen 2 und 3 beauftragt werden, Ist-Brennwerte gemäß den Regeln der Technik zu ermitteln. Netzbetreiber haben eine Beschreibung der zugrundeliegenden Ermittlungsmethode, den geografischen Anwendungsbereich resultierender Brennwerte in Form von Brennwertbezirken inkl. der abrechnungsrelevanten Brennwerte der jeweiligen Brennwertbezirke auf monatlicher Basis inkl. Historie auf ihrer Webseite ausreichend transparent darzulegen.
 _______________
 1 Die Angaben und Referenzen zu Normen, technischen Regeln, etc. sind vorbehaltlich der Änderung von Titeln, Nummern, etc.
