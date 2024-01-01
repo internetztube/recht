@@ -12,27 +12,40 @@ language_status: "official"
 
 # Gemeinsame Förderung der 24-Stunden-Betreuung
 
+## Art. 1
+<!-- {"label":"Art. 1","id":"LBG40026849","since":"2024-01-01","amended_by":"LGBl. Nr. 51/2024"} -->
+
+**Artikel 1**
+**Gegenstand der Vereinbarung**
+Die Vertragsparteien kommen überein, die 24-Stunden-Betreuung nach folgenden gemeinsamen Zielsetzungen und Grundsätzen zu fördern:
+- 1. Voraussetzungen zur Förderung einer 24-Stunden-Betreuung sind:
+  - a) das Vorliegen eines Betreuungsverhältnisses im Sinne des Hausbetreuungsgesetzes, BGBl. I Nr. 33/2007, in der Fassung des Bundesgesetzes BGBl. I Nr. 57/2008, oder der Gewerbeordnung 1994, BGBl. Nr. 194, in der Fassung des Bundesgesetzes BGBl. I Nr. 75/2023,
+  - b) ein Anspruch auf Pflegegeld zumindest in Höhe der Stufe 3 nach dem Bundespflegegeldgesetz, BGBl. Nr. 110/1993,
+  - c) die Notwendigkeit einer bis zu 24-Stunden-Betreuung und
+  - d) eine Mindestausbildung der Betreuungspersonen als Maßnahme der Qualitätssicherung.
+- 2. Es wird die Betreuung durch selbstständige Betreuungspersonen in der Höhe von 800 Euro und durch unselbstständige Betreuungspersonen in der Höhe von 1 600 Euro jeweils pro Monat auf Basis von mindestens zwei Betreuungsverhältnissen gefördert. Im Einvernehmen der Vertragsparteien können davon abweichende Beträge festgesetzt werden.
+- 3. Bei der Förderung kann das Einkommen der betreuten Person angemessen berücksichtigt werden. Vermögen wird nicht berücksichtigt.
+Für die Berücksichtigung von Vermögen können einvernehmlich zwischen dem Bund und dem jeweiligen Bundesland abweichende Regelungen getroffen werden.
+
 ## Art. 2
-<!-- {"label":"Art. 2","id":"LBG40009196","since":"2008-01-01"} -->
+<!-- {"label":"Art. 2","id":"LBG40026850","since":"2024-01-01","amended_by":"LGBl. Nr. 51/2024"} -->
 
 **Artikel 2**
 **Gemeinsame Finanzierung und Kostenabrechnung**
-(1) Die Vertragsparteien gehen davon aus, dass die österreichweiten Ausgaben den Gesamtbetrag von jährlich 40 Mio. Euro nicht überschreiten. Sie verpflichten sich, unter Berücksichtigung der Ergebnisse des Finanzausgleichs für den Zeitraum 1. Jänner 2008 bis 31. Dezember 2013 die Ausgaben wie folgt zu bedecken:
-- - Bund 60 (in Worten: sechzig) vH;
-- - Länder 40 (in Worten: vierzig) vH.
-(2) Die Verrechnung erfolgt auf Grund der tatsächlich geleisteten Beträge pro Bundesland. Die Vertragsparteien legen die entstehenden Kosten aus und verrechnen jährlich bis zum Ablauf des darauf folgenden Quartals nach Abs. 1 über die Verbindungsstelle der Bundesländer.
+(1) Die Vertragsparteien verpflichten sich, unter Berücksichtigung der Ergebnisse des Finanzausgleiches für den Zeitraum 1. Jänner 2024 bis 31. Dezember 2028 die Ausgaben wie folgt zu bedecken:
+    - – Bund 60 (in Worten: sechzig) vH;
+    - – Länder 40 (in Worten: vierzig) vH.
+(2) Die Verrechnung erfolgt auf Grund der tatsächlich geleisteten Beträge pro Bundesland. Der Bund legt die entstehenden Kosten aus und verrechnet jährlich bis zum Ablauf des Folgejahres nach Abs. 1 mit dem jeweiligen Bundesland.
 (3) Die Vertragsparteien stellen sich gegenseitig alle für die Kostenabrechnung relevanten Daten über Verlangen zur Verfügung.
 (4) Nähere Durchführungsbestimmungen für die Abrechnung legen die Vertragsparteien im Einvernehmen fest.
 
 ## Art. 3
-<!-- {"label":"Art. 3","id":"LBG40009197","since":"2008-01-01"} -->
+<!-- {"label":"Art. 3","id":"LBG40026851","since":"2024-01-01","amended_by":"LGBl. Nr. 51/2024"} -->
 
 **Artikel 3**
 **Verfahren und Leistungserbringung**
-(1) Die Vertragsparteien verpflichten sich, die Förderungen im Rahmen der ihnen verfassungsrechtlich zugeordneten Kompetenzbereiche für die Gewährung von Pflegegeld abzuwickeln, sodass sich eine weitestmögliche Bündelung von Verfahren und eine Konzentration der Erbringung von Förderungen zu Gunsten der betreuten Personen ergeben.
-(2) Die Verfahren, die in den Kompetenzbereich des Bundes fallen, werden vom Bundessozialamt durchgeführt.
-(3) Für die Abwicklung des Verfahrens können einvernehmlich zwischen dem Bund und dem jeweiligen Bundesland abweichende Regelungen getroffen werden.
-(4) Die Vertragsparteien kommen überein, dafür Sorge zu tragen, dass Lücken bei der Förderung in Fällen von Kompetenzübergängen vermieden werden.
+(1) Die Verfahren nach dieser Vereinbarung werden vom Bundesamt für Soziales und Behindertenwesen durchgeführt.
+(2) Für die Abwicklung des Verfahrens können einvernehmlich zwischen dem Bund und dem jeweiligen Bundesland abweichende Regelungen getroffen werden.
 
 ## Art. 4
 <!-- {"label":"Art. 4","id":"LBG40009198","since":"2008-01-01"} -->
@@ -78,11 +91,11 @@ Die Vertragsparteien kommen überein, die für die Durchführung der Förderunge
 Eine Abänderung dieser Vereinbarung ist nur schriftlich im Einvernehmen der Vertragsparteien möglich.
 
 ## Art. 9
-<!-- {"label":"Art. 9","id":"LBG40019509","since":"2017-01-01","amended_by":"LGBl. Nr. 53/2017"} -->
+<!-- {"label":"Art. 9","id":"LBG40026852","since":"2024-01-01","amended_by":"LGBl. Nr. 51/2024"} -->
 
 **Artikel 9**
 **Geltungsdauer, Kündigung**
-Diese Vereinbarung tritt gleichzeitig mit dem Finanzausgleichsgesetz 2017, BGBl. I Nr. 116/2016, außer Kraft. Die Vertragsparteien verzichten für diesen Zeitraum auf eine Kündigung.
+Diese Vereinbarung tritt gleichzeitig mit dem Finanzausgleichsgesetz 2024, BGBl. I Nr. 168/2023, außer Kraft. Die Vertragsparteien verzichten für diesen Zeitraum auf eine Kündigung.
 
 ## Art. 10
 <!-- {"label":"Art. 10","id":"LBG40009204","since":"2008-01-01"} -->
@@ -91,3 +104,16 @@ Diese Vereinbarung tritt gleichzeitig mit dem Finanzausgleichsgesetz 2017, BGBl.
 **Hinterlegung**
 Diese Vereinbarung wird in einer Urschrift ausgefertigt. Die Urschrift wird beim Bundeskanzleramt hinterlegt. Dieses hat den Ländern als gegenbeteiligten Vertragspartnern beglaubigte Abschriften der Vereinbarung zu übermitteln.
 Der Burgenländische Landtag hat der Vereinbarung gemäß Art. 15a B-VG zwischen dem Bund und den Ländern über die gemeinsame Förderung der 24-Stunden-Betreuung am 30. Oktober 2008 gemäß Art. 81 Abs. 2 L-VG zugestimmt.
+
+## Art. 11
+<!-- {"label":"Art. 11","id":"LBG40026855","since":"2024-01-01","amended_by":"LGBl. Nr. 51/2024"} -->
+
+**Artikel 11**
+**Inkrafttreten und sonstige Schlussbestimmungen der Änderungsvereinbarung**
+(1) Art. 1 Z 1 lit. a und b, Z 2 und 3, Art. 2 Abs. 1 und 2, Art. 3 Abs. 1 und 2 sowie Art. 9 in der Fassung der Änderungsvereinbarung treten mit 1. Jänner 2024 in Kraft
+(2) Diese Vereinbarung tritt mit 1. Jänner 2024 in Kraft, sobald
+- 1. die nach den Landesverfassungen erforderlichen Voraussetzungen für das Inkrafttreten erfüllt sind und beim Bundeskanzleramt die Mitteilungen der Länder darüber vorliegen sowie
+- 2. die nach der Bundesverfassung erforderlichen Voraussetzungen für das Inkrafttreten erfüllt sind.
+(3) Das Bundeskanzleramt hat die Vertragsparteien über die Mitteilungen nach Abs. 2 unverzüglich in Kenntnis zu setzen.
+(4) Diese Vereinbarung ist auf Sachverhalte anzuwenden, die ab 1. Jänner 2024 verwirklicht werden.
+(5) Diese Vereinbarung wird in einer Urschrift ausgefertigt. Die Urschrift wird beim Bundeskanzleramt hinterlegt. Dieses hat allen Vertragsparteien beglaubigte Abschriften der Vereinbarung zu übermitteln.
