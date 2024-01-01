@@ -1052,7 +1052,7 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
 (6) Die Versicherungsanstalt hat die für eine Organtransplantation notwendigen Anmelde- und Registrierungskosten als Leistung der Krankenbehandlung zu übernehmen. Der entsprechende Betrag wird an den gezahlt, der diese Kosten getragen hat. Das Nähere wird unter Bedachtnahme auf die im Einzelfall vorliegenden besonderen Erfordernisse des Anmelde- und Registrierungsverfahrens in der Satzung geregelt; dabei kann die Versicherungsanstalt unter Bedachtnahme auf ihre finanzielle Leistungsfähigkeit auch eine Obergrenze für die Übernahme der Anmelde- und Registrierungskosten vorsehen.
 
 ## § 63
-<!-- {"label":"§ 63","id":"NOR40228051","since":"2021-01-29","amended_by":"BGBl. I Nr. 28/2021"} -->
+<!-- {"label":"§ 63","id":"NOR40257494","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **Ärztliche Hilfe**
 § 63. (1) Die ärztliche Hilfe wird durch Vertragsärzte und Vertrags-Gruppenpraxen, durch Wahlärzte und Wahl-Gruppenpraxen (§ 59 Abs. 1) sowie durch Ärzte in eigenen Einrichtungen (oder Vertragseinrichtungen) der Versicherungsanstalt gewährt. Im Rahmen der Krankenbehandlung (§ 62 Abs. 2) ist der ärztlichen Hilfe gleichgestellt:
@@ -1061,7 +1061,10 @@ Die Angehörigeneigenschaft bleibt in den Fällen der Z 2 lit. b längstens für
   - b) logopädisch-phoniatrisch-audiologische oder
   - c) ergotherapeutische
 Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelung der gehobenen medizinisch-technischen Dienste, BGBl. Nr. 460/1992, zur freiberuflichen Ausübung des physiotherapeutischen Dienstes, des logopädisch-phoniatrisch-audiologischen Dienstes bzw. des ergotherapeutischen Dienstes berechtigt sind;
-- 2. eine auf Grund ärztlicher Verschreibung oder psychotherapeutischer Zuweisung erforderliche diagnostische Leistung eines klinischen Psychologen oder einer klinischen Psychologin nach § 29 Abs. 1 des Psychologengesetzes 2013, BGBl. I Nr. 182/2013;
+- 2. eine
+  - a) auf Grund ärztlicher Verschreibung oder psychotherapeutischer Zuweisung erforderliche diagnostische Leistung oder
+  - b) klinisch-psychologische Behandlung, wenn nachweislich vor oder nach der ersten, jedenfalls vor der zweiten klinisch-psychologischen Behandlung innerhalb desselben Abrechnungszeitraumes eine ärztliche Untersuchung (§ 2 Abs. 2 Z 1 des Ärztegesetzes 1998) stattgefunden hat,
+durch einen Klinischen Psychologen oder eine Klinische Psychologin nach § 25 Abs. 1 des Psychologengesetzes 2013, BGBl. Nr. 182/2013 (Anm.: richtig: BGBl. I Nr. 182/2013);
 - 3. eine psychotherapeutische Behandlung durch Personen, die gemäß § 11 des Psychotherapiegesetzes, BGBl. Nr. 361/1990, zur selbständigen Ausübung der Psychotherapie berechtigt sind, wenn nachweislich vor oder nach der ersten, jedenfalls vor der zweiten psychotherapeutischen Behandlung innerhalb desselben Abrechnungszeitraumes eine ärztliche Untersuchung (§ 2 Abs. 2 Z 1 des Ärztegesetzes 1998) stattgefunden hat;
 - 4. eine auf Grund ärztlicher Verschreibung erforderliche Leistung eines Heilmasseurs, der nach § 46 des Medizinischer Masseur- und Heilmasseurgesetzes, BGBl. I Nr. 169/2002, zur freiberuflichen Berufsausübung berechtigt ist.
 (2) In der Regel soll die Auswahl zwischen mindestens zwei zur Behandlung berufenen, für den Erkrankten in angemessener Zeit erreichbaren Ärzten oder Gruppenpraxen freigestellt sein. Bestehen bei der Versicherungsanstalt eigene Einrichtungen für die Gewährung der ärztlichen Hilfe oder wird diese durch Vertragseinrichtungen gewährt, muß die Wahl der Behandlung zwischen einer dieser Einrichtungen und einem oder mehreren Vertragsärzten (Wahlärzten) bzw. einer oder mehreren Vertrags-Gruppenpraxen (Wahl-Gruppenpraxen) unter gleichen Bedingungen freigestellt sein. Insoweit Zuzahlungen zu den Leistungen vorgesehen sind, müssen diese in den Ambulatorien, bei den freiberuflich tätigen Vertragsärzten und in den Vertrags-Gruppenpraxen gleich hoch sein.
@@ -3120,7 +3123,7 @@ Anm. 1: Art. 4 Z 2 BGBl. I Nr. 28/2021 lautet: „…der Ausdruck „31. Dezembe
 (4) § 258 Abs. 2a in der Fassung der Z 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 52/2020 tritt mit 1. Juni 2020 in Kraft und ist auf COVID-19-Risiko-Atteste anzuwenden, die ab diesem Zeitpunkt ausgestellt werden.
 
 ## § 261
-<!-- {"label":"§ 261","id":"NOR40253538","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
+<!-- {"label":"§ 261","id":"NOR40260650","since":"2024-01-01","amended_by":"BGBl. I Nr. 19/2024"} -->
 
 **COVID-19-Test im niedergelassenen Bereich**
 § 261. (1) Die im niedergelassenen Bereich tätigen Vertragsärztinnen und Vertragsärzte, Vertragsgruppenpraxen bzw. Primärversorgungseinheiten sowie die selbständigen Vertragsambulatorien für Labormedizin sind berechtigt, bei den nach diesem Bundesgesetz krankenversicherten Personen und deren anspruchsberechtigten Angehörigen Tests für den Nachweis des Vorliegens einer Infektion mit SARS-CoV2 (COVID-19-Test) durchzuführen, sofern bei der betreffenden Person Symptome vorliegen, die eine Infektion mit SARS-CoV-2 vermuten lassen.
@@ -3131,7 +3134,7 @@ Anm. 1: Art. 4 Z 2 BGBl. I Nr. 28/2021 lautet: „…der Ausdruck „31. Dezembe
 jeweils ein pauschales Honorar in Höhe von 25 Euro zu bezahlen. Zuzahlungen der Patientinnen und Patienten sind unzulässig. Der Bund hat der Versicherungsanstalt die ausgewiesenen tatsächlichen Kosten für diese Honorare aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
 
 ## § 261c
-<!-- {"label":"§ 261c","id":"NOR40253535","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
+<!-- {"label":"§ 261c","id":"NOR40260648","since":"2024-01-01","amended_by":"BGBl. I Nr. 19/2024"} -->
 
 **Honorar für die Abgabe von COVID-19-Heilmitteln**
 § 261c. Die Versicherungsanstalt hat den öffentlichen Apotheken und ärztlichen Hausapotheken für die Abgabe eines vom Bund zur Verfügung gestellten und finanzierten Heilmittels zur Behandlung von COVID-19 ein pauschales Honorar in Höhe von 15 Euro zu bezahlen. Abweichend von § 30b Abs. 1 Z 4 drittletzter Satz ASVG bedarf die Verschreibung eines solchen Heilmittels nicht der ärztlichen Bewilligung des chef- und kontrollärztlichen Dienstes.
