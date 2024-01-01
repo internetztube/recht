@@ -21,7 +21,7 @@ language_status: "official"
 § 1. Diese Verordnung gilt für die Beschäftigung von Arbeitnehmern/Arbeitnehmerinnen bei der Durchführung von Sprengarbeiten, ausgenommen Tätigkeiten zu ausschließlich wissenschaftlichen Zwecken und die Erzeugung von Sprengmitteln (Explosivstoffen).
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40056224","since":"2004-10-01"} -->
+<!-- {"label":"§ 2","id":"NOR40257564","since":"2024-01-01","amended_by":"BGBl. II Nr. 368/2023"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Sprengarbeiten sind:
@@ -32,13 +32,13 @@ language_status: "official"
 - 5. Entschärfen von Sprengladungen,
 - 6. Beseitigung von Versagern,
 - 7. Entsorgung von Sprengmitteln.
-(2) Sprengmittel umfassen Sprengstoffe und Zündmittel gemäß § 1 Z 1 der Sprengmittelverordnung, BGBl. II Nr. 27/2001.
+(2) Sprengmittel umfassen Sprengstoffe und Zündmittel gemäß § 3 Abs. 1 Z 2 und 3 des Sprengmittelgesetzes 2010 (SprG), BGBl. I Nr. 121/2009, in der jeweils geltenden Fassung. Die Regelungen dieser Verordnung zu Sprengmitteln gelten auch für Schwarzpulver gemäß § 3 Abs. 1 Z 4 SprG, wenn es für Sprengarbeiten verwendet wird. Sie gelten jedoch nicht für die Verwendung sonstiger Schießmittel gemäß § 3 Abs. 1 Z 4 SprG für Sprengarbeiten.
 (3) Gefahrenbereich ist jener Bereich um eine Sprengstelle, innerhalb dessen eine Gefährdung von Personen und Sachen durch die Sprengung und deren Folgewirkungen zu erwarten ist.
 (4) Schlagpatronen sind Sprengstoffpatronen, in die ein sprengkräftiger Zünder eingebracht wurde.
 (5) Versager sind Sprengmittel, die nach durchgeführter Zündung nur teilweise oder überhaupt nicht zur Umsetzung gekommen sind.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40086281","since":"2007-02-01","amended_by":"BGBl. II Nr. 13/2007"} -->
+<!-- {"label":"§ 3","id":"NOR40257565","since":"2024-01-01","amended_by":"BGBl. II Nr. 368/2023"} -->
 
 **Sprengbefugte und Sprenggehilfen/gehilfinnen**
 § 3. (1) Als Sprengbefugte dürfen nur Personen beschäftigt werden, die das 21. Lebensjahr vollendet haben und die nach §§ 62, 63 ASchG berechtigt sind, Sprengarbeiten durchzuführen.
@@ -57,7 +57,7 @@ language_status: "official"
   - b) Besetzen,
   - c) Verlegen von Verbindungsdraht und Zündleitungen, Verbinden von Zünderdrähten, Herstellen der Verbindungen von Zündschläuchen,
   - d) Mithilfe bei der Versagerbeseitigung,
-  - e) Mithilfe bei der Vernichtung von Sprengstoffen und sprengkräftigen Zündern.
+  - e) Mithilfe bei der Vernichtung von Sprengmitteln und Schwarzpulver.
 
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40056226","since":"2004-10-01"} -->
@@ -72,7 +72,7 @@ language_status: "official"
 (2) Mit der Absicherung des Gefahrenbereiches sind nur geeignete, verlässliche und von Sprengbefugten nachweislich unterwiesene Personen zu beschäftigen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40056227","since":"2004-10-01"} -->
+<!-- {"label":"§ 5","id":"NOR40257566","since":"2024-01-01","amended_by":"BGBl. II Nr. 368/2023"} -->
 
 **Gefahrenermittlung und -beurteilung sowie Festlegung von Maßnahmen**
 § 5. (1) Es ist dafür zu sorgen, dass vor Durchführung von Sprengarbeiten die für die Arbeitnehmer/innen bestehenden Gefahren ermittelt und beurteilt werden.
@@ -86,20 +86,20 @@ language_status: "official"
 - 7. Unverträglichkeit der für die Sprengarbeit vorgesehenen Sprengmittel, Geräte und Hilfsmittel,
 - 8. Einwirkungen aus dem Umfeld wie Steinfall, Lawinen, Wassereinbrüche, Auftreten von Schlagwettern, Blitzschlag, Hochfrequenzenergien, elektrische Spannungsquellen, hohe und tiefe Temperaturen, offenes Feuer und Licht,
 - 9. Einwirkungen auf das Umfeld, wie Steinfall, Staub, Einwirkung auf benachbarte Arbeitsplätze, Lawinenauslösung.
-(3) Auf Grundlage der Ermittlung und Beurteilung der Gefahren unter Berücksichtigung der Angaben der Sprengmittelhersteller/innen oder –inverkehrbringer/innen ist für jede Sprengung ein Sprengplan, der aus Bohr-, Lade- und Zündplan besteht, bei mehreren vergleichbaren Sprengungen ein Sprengschema, das aus Bohr-, Lade- und Zündschema besteht, zu erstellen. Erforderlichenfalls sind in Sprengplänen und Sprengschemata auch die örtlichen Besonderheiten und die diesbezüglichen Schutzmaßnahmen zur Gefahrenabwehr anzugeben. Sprengschemata sind dem Sicherheits- und Gesundheitsschutzdokument anzuschließen.
+(3) Auf Grundlage der Ermittlung und Beurteilung der Gefahren unter Berücksichtigung der Angaben der Sprengmittelhersteller/innen oder –inverkehrbringer/innen ist für jede Sprengung ein Sprengplan, der aus Bohr-, Lade- und Zündplan besteht, bei mehreren vergleichbaren Sprengungen ein Sprengschema, das aus Bohr-, Lade- und Zündschema besteht, zu erstellen. Erforderlichenfalls sind in Sprengplänen und Sprengschemata auch die örtlichen Besonderheiten und die diesbezüglichen Schutzmaßnahmen zur Gefahrenabwehr anzugeben. Sprengschemata sind dem Sicherheits- und Gesundheitsschutzdokument anzuschließen. Bei Lawinenauslösesprengarbeiten sind die Sprengbereiche sowie der Sprengerfolg zu dokumentieren.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40056228","since":"2004-10-01"} -->
+<!-- {"label":"§ 6","id":"NOR40257567","since":"2024-01-01","amended_by":"BGBl. II Nr. 368/2023"} -->
 
 **Sprengmittel**
 § 6. Es ist dafür zu sorgen, dass
-- 1. nur Sprengmittel zur Verfügung gestellt werden, die den Bestimmungen der Sprengmittelverordnung entsprechen,
+- 1. nur Sprengmittel und Schwarzpulver, die entsprechend dem SprG in Verkehr gebracht wurden, zur Verfügung gestellt werden,
 - 2. Sprengmittel nur gemäß den Angaben der Hersteller/innen oder Inverkehrbringer/innen verwendet werden,
 - 3. beim Umgang mit Sprengmitteln im Umkreis von 25 m weder geraucht noch offenes Licht oder Feuer verwendet wird sowie keine Arbeiten, bei denen die Gefahr von Funkenflug besteht, durchgeführt werden,
 - 4. sich beim Umgang mit Sprengmitteln keine elektrischen Spannungsquellen, die eine unbeabsichtigte Zündung bewirken können, in Gefahr bringender Nähe befinden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40056229","since":"2004-10-01"} -->
+<!-- {"label":"§ 7","id":"NOR40257568","since":"2024-01-01","amended_by":"BGBl. II Nr. 368/2023"} -->
 
 **Übernahme, Lagerung und Entnahme von Sprengmitteln**
 § 7. (1) Es ist dafür zu sorgen, dass
@@ -107,43 +107,45 @@ language_status: "official"
 - 2. Sprengmittel vor ihrer Entnahme aus dem Lager sowie bei Direktanlieferungen an die Sprengstelle von dem/der Sprengbefugten augenscheinlich auf Beschädigungen durch mechanische oder thermische Beanspruchung, chemische Einwirkungen, Wasser oder Feuchtigkeit geprüft werden,
 - 3. Sprengmittel, die durch Einwirkungen gemäß Z 2 beschädigt sind oder deren Wirksamkeit aus anderen Gründen nicht mehr gewährleistet erscheint, nicht ausgegeben, sondern nach § 20 entsorgt werden,
 - 4. Sprengmittel erst unmittelbar vor Beginn des Ladens aus dem Lager oder Zwischenlager entnommen werden, wobei gleichartige Sprengmittel möglichst in der Reihenfolge ihrer Herstellung zu verbrauchen sind.
-(2) Die Aufsicht über das Sprengstoff- und das Zündmittellager, die Einlagerung sowie die Entnahme von Sprengmitteln darf nur Sprengbefugten übertragen werden.
+(2) Die Aufsicht über das Sprengstoff-, Zündmittel- oder Schwarzpulverlager, die Einlagerung sowie die Entnahme von Sprengmitteln und Schwarzpulver darf nur Sprengbefugten übertragen werden.
+(3) Die Lagerung von Sprengstoffen, Zündmitteln und Schwarzpulver hat sicher getrennt zu erfolgen.
+(4) Die gemeinsame Lagerung von Sprengstoffen, Zündmitteln oder Schwarzpulver mit anderen brandfördernden, selbstentzündlichen, brennbaren oder anderen explosionsgefährlichen Stoffen, insbesondere mit anderen Schießmitteln gemäß § 3 Abs. 1 Z 4 SprG oder pyrotechnischen Gegenständen und Sätzen gemäß dem Pyrotechnikgesetz 2010, BGBl. I Nr. 131/2009, in der jeweils geltenden Fassung, ist unzulässig.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40056230","since":"2004-10-01"} -->
+<!-- {"label":"§ 8","id":"NOR40257569","since":"2024-01-01","amended_by":"BGBl. II Nr. 368/2023"} -->
 
 **Zwischenlagerung von Sprengmitteln**
-§ 8. (1) Eine Zwischenlagerung ist nur dann erlaubt, wenn besondere Verhältnisse, wie vom Sprengstoff- und Zündmittellager weit entfernte Sprengstellen oder Direktanlieferungen an die Sprengstelle, es erforderlich machen, dass die Menge des voraussichtlichen Tagesbedarfes an Sprengmitteln in geeigneten Zwischenlagern bereitgehalten wird.
+§ 8. (1) Eine Zwischenlagerung ist nur dann erlaubt, wenn besondere Verhältnisse, wie vom Sprengmittellager weit entfernte Sprengstellen oder Direktanlieferungen an die Sprengstelle, es erforderlich machen, dass die Menge des voraussichtlichen Tagesbedarfes an Sprengmitteln in geeigneten Zwischenlagern bereitgehalten wird.
 (2) Es ist dafür zu sorgen, dass
-- 1. die Zwischenlagerung von Sprengstoffen, in trockenen Räumen (Tagesmagazinen) oder in festen, dichten Behältern (Schießkisten) erfolgt und die Sprengstoffe sicher getrennt von den Zündmitteln gelagert werden,
+- 1. die Zwischenlagerung von Sprengstoffen, Zündmitteln und Schwarzpulver in trockenen Räumen (Tagesmagazinen) oder in festen, dichten Behältern (Schießkisten) erfolgt und die Sprengstoffe, Zündmittel und das Schwarzpulver sicher voneinander getrennt gelagert werden,
 - 2. die Zwischenlager so angelegt werden, dass die darin gelagerten Sprengmittel gegen gefährliche äußere Einflüsse, wie Sprengstücke, Steinfall, Feuer oder Gefahren durch den Fahrzeugverkehr geschützt sind und im Falle eines unbeabsichtigten Zündschlages Deckungs-, Arbeits-, Aufenthalts- und Unterkunftsräume nicht gefährdet werden,
 - 3. im untertägigen Bergbau und bei Untertagebauarbeiten ausreichend tiefe Schutznischen für die Einrichtung von Zwischenlagern verwendet werden,
 - 4. die Zwischenlager sicher versperrt und mobile Zwischenlager (Schießkisten) überdies gegen Entfernen durch Unbefugte gesichert sind und die Schlüssel für die Zwischenlager sicher verwahrt werden,
 - 5. in Zwischenlagern ausschließlich Sprengmittel aufbewahrt werden,
-- 6. nicht verbrauchte Sprengmittel nicht in den Zwischenlagern verbleiben, sondern in die Lager nach dem Schieß- und Sprengmittelgesetz, BGBl. Nr. 196/1935, in der geltenden Fassung, zurückgebracht werden, solange die Arbeitsstätte, Arbeitsstelle oder Baustelle nicht besetzt ist. Im untertägigen Bergbau ist dies nur dann erforderlich, wenn die Sprengstelle länger als 48 Stunden nicht belegt ist.
+- 6. Sprengmittel nicht in den Zwischenlagern verbleiben, sondern in geeignete, den einschlägigen Rechtsvorschriften zur Lagerung von Sprengmitteln entsprechende Lager zurückgebracht werden, solange die Arbeitsstätte, Arbeitsstelle oder Baustelle nicht besetzt ist. Im untertägigen Bergbau ist dies nur dann erforderlich, wenn die Sprengstelle länger als 48 Stunden nicht belegt ist.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40056231","since":"2004-10-01"} -->
+<!-- {"label":"§ 9","id":"NOR40257570","since":"2024-01-01","amended_by":"BGBl. II Nr. 368/2023"} -->
 
 **Transport von Sprengmitteln innerhalb der Arbeitsstätte, Arbeitsstelle oder Baustelle**
 § 9. (1) Der Transport von Sprengmitteln ist mittels dafür geeigneter Transporteinrichtungen durchzuführen. Dabei ist dafür zu sorgen, dass
 - 1. die transportierten Sprengmittel vor Lageveränderungen, Streuströmen, Hitze-, Stoß- und Schlageinwirkungen geschützt sind und Gefahr bringende Erschütterungen vermieden werden,
 - 2. Transporte auf Fahrzeugen, ausgenommen Luftfahrzeuge und Fahrbetriebsmittel von Seilbahnen, eindeutig gekennzeichnet werden,
 - 3. nur die mit dem Transport befassten Arbeitnehmer/innen bei der Beförderung mitfahren,
-- 4. bei gleichzeitigem Transport von Sprengstoffen und Zündmitteln in einem Fahrzeug durch geeignete Maßnahmen gewährleistet ist, dass im Falle einer unbeabsichtigten Zündung der Zündmittel keine Initiierung der Sprengstoffe erfolgen kann, wie durch den Transport in getrennten Fahrzeugabteilen, oder in geeigneten Behältern,
+- 4. bei gleichzeitigem Transport von Sprengstoffen, Zündmitteln oder Schwarzpulver in einem Fahrzeug durch geeignete Maßnahmen gewährleistet ist, dass im Falle einer unbeabsichtigten Zündung der Zündmittel keine Initiierung der Sprengstoffe oder des Schwarzpulvers erfolgen kann, wie durch den Transport in getrennten Fahrzeugabteilen oder in geeigneten Behältern,
 - 5. auf und in Fahrbetriebsmitteln von Seilbahnen Sprengmittel nur während jener Zeiten befördert werden, in welchen die Fahrbetriebsmittel nicht für den Personentransport benützt werden,
 - 6. alle mit dem Transport mittelbar befassten Arbeitnehmer/innen, wie Führer/innen von Seilbahnen oder Maschinisten/Maschinistinnen, entsprechend informiert werden.
-(2) Sofern der händische Transport von Sprengmitteln erforderlich ist und nicht in geschlossener Originalverpackung erfolgt, müssen dafür geeignete Transportbehälter zur Verfügung gestellt und verwendet werden. Die Transportbehälter müssen aus funkenarmem Material bestehen, verschließbar und erforderlichenfalls mit ergonomisch ausgeführten Tragevorrichtungen versehen sein. Es ist dafür zu sorgen, dass in Transportbehältern nur Sprengmittel mit einer Nettoexplosivstoffmasse von höchstens 26 kg transportiert werden, wobei Sprengstoffe und Zündmittel in getrennten Abteilen aufzubewahren sind.
+(2) Sofern der händische Transport von Sprengmitteln erforderlich ist und nicht in geschlossener Originalverpackung erfolgt, müssen dafür geeignete Transportbehälter zur Verfügung gestellt und verwendet werden. Die Transportbehälter müssen aus funkenarmem Material bestehen, verschließbar und erforderlichenfalls mit ergonomisch ausgeführten Tragevorrichtungen versehen sein. Es ist dafür zu sorgen, dass in Transportbehältern nur Sprengmittel mit einer Nettoexplosivstoffmasse von höchstens 26 kg transportiert werden, wobei Sprengstoffe, Zündmittel und das Schwarzpulver in getrennten Abteilen aufzubewahren sind.
 (3) Es ist dafür zu sorgen, dass für den Transport von Sprengkapseln außerhalb der kleinsten Verpackungseinheit geeignete Transportgefäße, wie Kapselschachteln aus funkenarmem Material mit Deckel, aus denen eine Einzelentnahme möglich ist, verwendet werden.
 (4) Es ist dafür zu sorgen, dass Sprengmittel nicht in der Kleidung getragen werden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40056232","since":"2004-10-01"} -->
+<!-- {"label":"§ 10","id":"NOR40257571","since":"2024-01-01","amended_by":"BGBl. II Nr. 368/2023"} -->
 
 **2. Abschnitt**
 **Herstellen von Sprengladungen**
 **Laderäume**
-§ 10. (1) Es ist dafür zu sorgen, dass Laderäume so angelegt werden, dass die errechnete Sprengstoffmenge nach fachmännischen Grundsätzen eingebracht werden kann, wobei Folgendes einzuhalten ist:
+§ 10. (1) Es ist dafür zu sorgen, dass Laderäume so angelegt werden, dass die errechnete Sprengstoff- oder Schwarzpulvermenge nach fachmännischen Grundsätzen eingebracht werden kann, wobei Folgendes einzuhalten ist:
 - 1. Ein Nach- und Tieferbohren ganz oder teilweise stehen gebliebener Bohrlöcher, zB Versager, Bohrlochpfeifen und -büchsen, ist verboten.
 - 2. Neben bereits teilweise oder fertig geladenen Bohrlöchern dürfen nur dann Bohrlöcher hergestellt werden, wenn ein Anbohren der geladenen Bohrlöcher oder eine sonstige gefährliche Beeinträchtigung auszuschließen ist. Der Abstand des neu zu bohrenden Bohrloches zu den bereits geladenen Bohrlöchern darf ein Drittel der größten Bohrlochtiefe des Abschlages, mindestens jedoch einen Meter, nicht unterschreiten.
 (2) Es ist dafür zu sorgen, dass jene Personen, die die Bohrlöcher hergestellt haben, die Sprengbefugten über außergewöhnliche, das Laden beeinflussende Vorkommnisse, wie Klüfte oder abweichenden Bohrlochverlauf, informieren.
@@ -165,13 +167,13 @@ language_status: "official"
 - 3. Bei Verwendung von Schwarzpulver ist sofort nach dem Laden immer ein Besatz aufzubringen.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40056234","since":"2004-10-01"} -->
+<!-- {"label":"§ 12","id":"NOR40257572","since":"2024-01-01","amended_by":"BGBl. II Nr. 368/2023"} -->
 
 **3. Abschnitt**
 **Zündung von Sprengladungen**
 **Elektrische und elektronische Zündung**
 § 12. (1) Bei elektrischer Zündung ist für folgende Vorkehrungen zu sorgen:
-- 1. Bei elektrischer Zündung an Orten, an denen Streuströme, induktive oder elektrostatische Einwirkungen auftreten können, wie im Bereich von Hochspannungsanlagen, Sendeanlagen, beim Einsatz von Mobilfunksystemen oder im Hochgebirge, dürfen nur solche Zünder und Zündsysteme verwendet werden, bei denen eine ungewollte Zündung ausgeschlossen ist.
+- 1. Bei elektrischer Zündung an Orten, an denen Streuströme, induktive oder elektrostatische Einwirkungen auftreten können, wie im Bereich von Hochspannungsanlagen, Sendeanlagen, beim Einsatz von Mobilfunksystemen oder im Hochgebirge, sowie bei Lawinenauslösesprengungen dürfen nur solche Zünder und Zündsysteme verwendet werden, bei denen eine ungewollte Zündung ausgeschlossen ist. Die verwendeten elektrischen Zünder müssen jedenfalls eine Nichtansprechstromstärke von mindestens 4,0 A aufweisen.
 - 2. Sämtliche Bestandteile des elektrischen Zündkreises sind vor der Verlegung einer Sichtprüfung durch den/die Sprengbefugte/n zu unterziehen.
 - 3. In einer Zündanlage dürfen nur elektrische Zünder gleicher Empfindlichkeit und nur jeweils eines/r Herstellers/in verwendet werden.
 - 4. Der elektrische Zündkreis ist erforderlichenfalls vor mechanischen Beschädigungen, zB durch Steinfall oder Fahrzeugverkehr, zu schützen und so zu verlegen, dass eine sichere Zündung jedes Zünders gewährleistet ist.
@@ -196,14 +198,19 @@ language_status: "official"
 - 3. die Zünder, Sprengschnüre, Zündschläuche, Sprengschnurverzögerer und Oberflächenverbinder erforderlichenfalls gegen mechanische Beschädigung geschützt verlegt werden.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40056236","since":"2004-10-01"} -->
+<!-- {"label":"§ 14","id":"NOR40257573","since":"2024-01-01","amended_by":"BGBl. II Nr. 368/2023"} -->
 
 **Zündung mit Sicherheitsanzündschnur**
 § 14. Es ist für folgende Vorkehrungen zu sorgen:
 - 1. Die Länge der Sicherheitsanzündschnur ist so zu bemessen, dass rechtzeitig eine Deckung aufgesucht oder der Gefahrenbereich verlassen werden kann, jedenfalls aber so, dass die Brenndauer der Sicherheitsanzündschnur mindestens zwei Minuten beträgt.
-- 2. Während des Verbindens von Sprengkapseln mit Sicherheitsanzündschnüren ist ein Abstand von mindestens fünf Metern zu anderen Arbeitnehmern/Arbeitnehmerinnen, Sprengstoffen und sprengkräftigen Zündmitteln einzuhalten.
+- 2. Während des Verbindens von Sprengkapseln mit Sicherheitsanzündschnüren ist ein Abstand von mindestens fünf Metern zu anderen Arbeitnehmern/Arbeitnehmerinnen, Sprengstoffen und sprengkräftigen Zündmitteln einzuhalten. Dieser Abstand zu Sprengstoffen und sprengkräftigen Zündmitteln kann verringert werden, wenn durch geeignete, insbesondere technische, Maßnahmen sichergestellt wird, dass auch bei unbeabsichtigter Umsetzung der Sprengkapsel keine Gefahr bringende Einwirkung auf Arbeitnehmer/innen, Sprengstoffe und sprengkräftige Zündmittel entstehen kann. Geeignete Maßnahmen sind in einer schriftlichen Betriebsanweisung festzulegen. Für ihre Einhaltung ist zu sorgen.
 - 3. Zum Herstellen der Verbindung sind nur geeignete Werkzeuge, wie Sicherheitsanwürgezangen, zu verwenden, die auch im Falle einer unbeabsichtigten Detonation der Sprengkapsel während des Anwürgevorganges Schutz gegen Verletzungen gewährleisten.
 - 4. Die Brenndauer der Sicherheitsanzündschnur ist von dem/der Sprengbefugten bei fortlaufender Verwendung mindestens einmal monatlich, ansonsten vor jeder erneuten Verwendung, zu prüfen.
+- 5. Sicherheitsanzündschnüre dürfen nur mit Anzündgeräten und Anzündmitteln gezündet werden, die für den Einsatzzweck geeignet sind. Insbesondere
+  - a) müssen Anzündgeräte und Anzündmittel gegen äußere Einflüsse wie Schlag, Stoß, Vibrationen und Kälte resistent sein,
+  - b) muss die Verbindung zur Sicherheitsanzündschnur gegen Eindringen von Feuchtigkeit geschützt sein,
+  - c) darf der Anzündvorgang nicht versehentlich auslösbar sein und
+  - d) muss eine sichere Zündung erfolgen.
 
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40056237","since":"2004-10-01"} -->
@@ -266,11 +273,11 @@ Drittes Signal: Dreimaliger kurzer Ton – Sprengen beendet
 (2) Es ist dafür zu sorgen, dass die Fundstelle nach Möglichkeit nicht ohne Aufsicht gelassen wird bis eine fachgerechte Versagerbeseitigung oder Entsorgung der Sprengmittel vorgenommen worden ist.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40056242","since":"2004-10-01"} -->
+<!-- {"label":"§ 20","id":"NOR40257574","since":"2024-01-01","amended_by":"BGBl. II Nr. 368/2023"} -->
 
 **Entsorgung von Sprengmitteln**
 § 20. Es ist dafür zu sorgen, dass unbrauchbare Sprengmittel unter Berücksichtigung der Angaben der Hersteller/innen oder Inverkehrbringer/innen
-- 1. an die Hersteller/innen, Inverkehrbringer/innen oder Verschleißer/innen zurückgegeben werden oder
+- 1. an die Hersteller/innen, Inverkehrbringer/innen oder Händler/innen für Schieß-und Sprengmittel zurückgegeben werden oder
 - 2. durch Mitsprengen vernichtet werden, wobei der beabsichtigte Sprengerfolg und die Sicherheit durch das mit gesprengte unbrauchbare Sprengmittel nicht beeinträchtigt werden dürfen oder
 - 3. durch Wegsprengen mit ausreichend groß dimensionierten Beiladungen aus einwandfreiem Sprengstoff vernichtet werden.
 
@@ -341,7 +348,7 @@ Drittes Signal: Dreimaliger kurzer Ton – Sprengen beendet
 (2) Mit Taucherarbeiten im Zuge von Sprengarbeiten unter Wasser dürfen nur dafür geeignete Sprengbefugte, die auch über einen Nachweis der Fachkenntnisse für Taucherarbeiten gemäß §§ 62, 63 ASchG verfügen, beschäftigt werden.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40056247","since":"2004-10-01"} -->
+<!-- {"label":"§ 25","id":"NOR40257575","since":"2024-01-01","amended_by":"BGBl. II Nr. 368/2023"} -->
 
 **Lawinenauslösesprengungen**
 § 25. (1) Es ist dafür zu sorgen, dass
@@ -349,27 +356,28 @@ Drittes Signal: Dreimaliger kurzer Ton – Sprengen beendet
 - 2. zusätzlich zur Verpflichtung gemäß § 15 Abs. 3 auch der Ausschüttungsbereich, das ist der durch ausgelöste Lawinen gefährdete Bereich, festgelegt wird,
 - 3. die gemäß § 16 Abs. 1 Z 1 erforderlichen Warntafeln mit dem Wortlaut „Achtung! Lawinenauslösesprengungen! Akute Lawinengefahr! Betreten verboten!“ versehen werden und Hinweise auf mögliche Lawinenauslösesprengungen im oberhalb und unterhalb des gefährdeten Bereichs liegenden Gebiet und im Nahbereich der Sprengstellen, insbesondere in frequentierten Gebäuden, angebracht werden,
 - 4. alle betroffenen Arbeitnehmer/innen über den Ausschüttungsbereich nachweislich informiert werden,
-- 5. den mit Sprengarbeiten zur Lawinenauslösung beschäftigten Arbeitnehmern/Arbeitnehmerinnen erforderlichenfalls geeignete Mittel zur Rettung und Selbstrettung, wie Lawinenschaufeln, Lanenverschüttetetensuchgeräte, Lawinensonden oder Lawinenairbags, zur Verfügung stehen und die Arbeitnehmer/innen mit geeigneten Lampen ausgerüstet werden, wenn die Sprengarbeiten bei Dunkelheit ausgeführt werden,
+- 5. den mit Sprengarbeiten zur Lawinenauslösung beschäftigten Arbeitnehmern/Arbeitnehmerinnen erforderlichenfalls geeignete Mittel zur Rettung und Selbstrettung, insbesondere Lawinenschaufeln, Lawinenverschüttetensuchgeräte, Lawinensonden und Lawinenairbags, zur Verfügung stehen und die Arbeitnehmer/innen mit geeigneten Lampen ausgerüstet werden, wenn die Sprengarbeiten bei Dunkelheit ausgeführt werden,
 - 6. zum Erreichen der Sprengstelle sichere Zugänge hergestellt werden, wobei insbesondere auf die Gefahr von Lawinen und die Gefahr des Absturzes Bedacht zu nehmen ist,
 - 7. Arbeitnehmer/innen weder die Anrisszone noch den Ausschüttungsbereich der auszulösenden Lawinen betreten.
-(2) Es ist dafür zu sorgen, dass
-- 1. bei elektrischer Zündung nur Zünder mit einer Nichtansprechstromstärke von mindestens 4,0 A verwendet werden,
-- 2. Sicherheitsanzündschnüre ausschließlich mit Abreißzündern gezündet werden.
-(3) Werden Sprengladungen von Hand aus geworfen, ist dafür zu sorgen, dass
+(2) Werden Sprengladungen von Hand aus geworfen, ist dafür zu sorgen, dass
 - 1. der Wurf unmittelbar nach Zündung der Sicherheitsanzündschnüre erfolgt,
 - 2. nach dem Wurf der Sprengladung rechtzeitig eine sichere Deckung aufgesucht oder der Gefahrenbereich verlassen werden kann,
 - 3. jede Sprengladung mit mindestens zwei sprengkräftigen Zündern versehen ist,
 - 4. die Sprengladung entweder mit einer ausreichend langen und reißfesten Schnur verbunden ist, durch die ein Einholen bei Versagen möglich ist, oder mit geeigneten Ortungshilfen, wie elektromagnetischen Reflexionsstreifen, versehen ist.
+(3) Es ist dafür zu sorgen, dass
+- 1. Sprengladungen unmittelbar nach der Zündung geworfen werden, auch wenn die Wirksamkeit der Zündung nicht einwandfrei erkennbar ist,
+- 2. nach Ende der Wurfserie kontrolliert wird, ob alle Sprengladungen umgesetzt haben,
+- 3. im Rahmen einer Wurfserie nur so viele Sprengladungen geworfen werden, dass eine sichere Kontrolle der Umsetzung möglich ist.
 (4) Sofern Sprengladungen mittels Wurfeinrichtungen an die Sprengstelle verbracht werden, ist der Gefahrenbereich so zu bemessen, dass auch bei einer vorzeitigen Umsetzung der Sprengladungen in der Wurfeinrichtung, während der Flugphase oder dem Ausrollvorgang Arbeitnehmer/innen nicht gefährdet werden. Die Wurfladungen sind mit geeigneten Ortungshilfen zur Versagerbeseitigung zu versehen.
-(5) Abweichend von Abs. 3 Z 4 dürfen bei Lawinensprengungen vom Hubschrauber aus die Sprengladungen nicht mit Schnüren oder Bändern versehen sein oder die Sprengladungen abgeseilt werden.
+(5) Abweichend von § 14 Z 1 darf die Brenndauer der Sicherheitsanzündschnur weniger als zwei Minuten betragen, wenn die Sprengladung mittels ferngesteuerter Wurf- oder Absenkeinrichtung an die Sprengstelle verbracht wird, sofern die Fernsteuerung außerhalb des Gefahrenbereiches erfolgt.
 (6) Abs. 1 Z 3, § 4 Abs. 1 Z 4 und § 16 gelten nicht, wenn mit der Sprengarbeit keine diesbezüglichen Gefährdungen verbunden sind.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40056248","since":"2004-10-01"} -->
+<!-- {"label":"§ 26","id":"NOR40257576","since":"2024-01-01","amended_by":"BGBl. II Nr. 368/2023"} -->
 
 **Abbruchsprengungen**
 § 26. (1) Es ist dafür zu sorgen, dass
-- 1. die Sprengbefugten bei der Erstellung der schriftlichen Abbruchanweisung gemäß § 110 BauV beigezogen werden,
+- 1. der/die Sprengbefugte (oder, im Falle mehrerer Sprengbefugter, die Sprengaufsicht gemäß § 3 Abs. 2) bei der Erstellung der schriftlichen Abbruchanweisung gemäß § 110 der Bauarbeiterschutzverordnung, BGBl. Nr. 340/1994, in der jeweils geltenden Fassung, beigezogen wird,
 - 2. dieser Abbruchanweisung der Sprengplan gemäß § 5 Abs. 3 beigelegt ist,
 - 3. diese Unterlagen am Ort der Sprengarbeit zur Einsichtnahme aufliegen.
 (2) Abweichend von § 6 Z 3 ist es möglich, die Sicherheitsabstände bei Schneid- und Schweißarbeiten zu vermindern, wenn geeignete Maßnahmen getroffen werden, die gewährleisten, dass Gefahr bringende Einwirkungen auf die Sprengladungen ausgeschlossen sind.
@@ -384,14 +392,16 @@ Drittes Signal: Dreimaliger kurzer Ton – Sprengen beendet
 - 3. gleiche Zeitzündstufen verwendet werden bei Sprengung von mehrschichtigen Stahlteilen und Konstruktionen, bei denen für einen Trennschnitt mehrere Teilladungen erforderlich sind oder Sprengladungen so nahe beieinander liegen, dass durch Erschütterungen angebrachte Sprengladungen abgelöst werden können.
 
 ## § 28
-<!-- {"label":"§ 28","id":"NOR40056250","since":"2004-10-01"} -->
+<!-- {"label":"§ 28","id":"NOR40257577","since":"2024-01-01","amended_by":"BGBl. II Nr. 368/2023"} -->
 
 **Anwendungsbeschränkungen**
 § 28. Mit folgenden Sprengarten dürfen Arbeitnehmer/innen nicht beschäftigt werden:
 - 1. Zündungen mittels Sicherheitsanzündschnur, ausgenommen davon sind
-  - a) Zündung von Einzelsprengungen, wie Knäpper- und Wurzelstocksprengungen,
+  - a) Zündung einzelner Sprengladungen, wie Knäpper- und Wurzelstocksprengungen,
   - b) Zündung von Sprengladungen bei Lawinenauslösesprengungen.
-- 2. Sprengungen mit Schwarzpulver, ausgenommen jene Anwendungen in der Werksteingewinnung, bei denen aus sprengtechnischen Gründen deren Verwendung unbedingt erforderlich ist, wie beim Schnüren.
+- 2. Sprengungen mit Schwarzpulver, ausgenommen
+  - a) jene Anwendungen in der Werksteingewinnung, bei denen aus sprengtechnischen Gründen eine Verwendung von Schwarzpulver unbedingt erforderlich ist, wie beim Schnüren,
+  - b) die Verwendung von Schwarzpulver als Treibladung zum Werfen von Ladungen bei Lawinenauslösesprengarbeiten nach § 25 Abs. 4.
 
 ## § 29
 <!-- {"label":"§ 29","id":"NOR40056251","since":"2004-10-01"} -->
