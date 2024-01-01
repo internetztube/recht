@@ -80,12 +80,6 @@ language_status: "official"
 - 3. zusätzlich Supervisionsfortbildung im Ausmaß von mindestens 100 Zeitstunden.
 (9) Für die Leitung der Einzel- und Gruppensupervision gemäß Anlage 1 Modul XIII kann weiters ein Gesundheitspsychologe oder eine Gesundheitspsychologin, ein Klinischer Psychologe oder eine Klinische Psychologin, ein Psychotherapeut oder eine Psychotherapeutin oder ein Arzt oder eine Ärztin mit „Diplom der Österreichischen Ärztekammer Psychotherapeutische Medizin“ bzw. ein Facharzt oder eine Fachärztin für Psychiatrie und Psychotherapeutische Medizin mit Berufsberechtigung herangezogen werden, sofern dieser Beruf bereits mindestens fünf Jahre ausgeübt wurde und zusätzlich eine Supervisionsfortbildung im Ausmaß von mindestens 300 Zeitstunden vorliegt.
 
-## § 4
-<!-- {"label":"§ 4","id":"NOR40243006","since":"2022-09-21"} -->
-
-**Prüfungsgebühr**
-§ 4. Die Prüfungsgebühr für die Durchführung der kommissionellen Befähigungsprüfung beträgt 17 vH des Gehaltes eines Beamten des Allgemeinen Verwaltungsdienstes der Verwendungsgruppe A 1, Gehaltsstufe 6, gemäß § 28 Abs. 1 des Gehaltsgesetzes 1956, BGBl. Nr. 54, in der jeweils geltenden Fassung.
-
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40258518","since":"2023-12-28","amended_by":"BGBl. II Nr. 418/2023"} -->
 
