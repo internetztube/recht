@@ -802,7 +802,9 @@ Anm. 1: „Hauptverband der österreichischen Sozialversicherungsträger“ ab 1
 - e) Arbeitslöhne, die an Dienstnehmer gewährt werden, die als begünstigte Personen gemäß den Vorschriften des Behinderteneinstellungsgesetzes beschäftigt werden,
 - f) Arbeitslöhne von Personen, die ab dem Kalendermonat gewährt werden, der dem Monat folgt, in dem sie das 60. Lebensjahr vollendet haben,
 - g) die in § 124b Z 350 lit. a des Einkommensteuergesetzes 1988 genannten Zulagen und Bonuszahlungen, die aufgrund der COVID-19-Krise zusätzlich geleistet werden,
-- h) die in § 124b Z 408 lit. a des Einkommensteuergesetzes 1988 genannten Zulagen und Bonuszahlungen, die aufgrund der Teuerung zusätzlich gewährt werden (Teuerungsprämie).
+- h) die in § 124b Z 408 lit. a des Einkommensteuergesetzes 1988 genannten Zulagen und Bonuszahlungen, die aufgrund der Teuerung zusätzlich gewährt werden (Teuerungsprämie),
+- i) der gemäß § 67a Abs. 4 Z 2 des Einkommensteuergesetzes 1988 (Start-Up-Mitarbeiterbeteiligung) mit einem festen Satz zu versteuernde geldwerte Vorteil
+- j) die in § 124b Z 447 lit. a des Einkommensteuergesetzes 1988 genannten Zulagen und Bonuszahlungen (Mitarbeiterprämie).
 Übersteigt die Beitragsgrundlage in einem Kalendermonat nicht den Betrag von 1 460 €, so verringert sie sich um 1 095 €.
 (5) Der Beitrag beträgt 4,5 v.H. der Beitragsgrundlage. Im Kalenderjahr 2017 beträgt der Beitrag 4,1 v.H. und ab dem Kalenderjahr 2018 3,9 v.H. der Beitragsgrundlage. Ab dem Kalenderjahr 2025 beträgt der Beitrag 3,7 v.H. der Beitragsgrundlage.
 (5a) In den Kalenderjahren 2023 und 2024 beträgt der Beitrag 3,7 v.H., soweit dies
@@ -1264,6 +1266,7 @@ Anm. 1: Die automatisierte Datenübermittlung ist ab 16.1.2023 aufzunehmen (vgl.
 (61) § 39k Abs. 1 und 2 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2023 tritt mit 1. Jänner 2024 in Kraft. Zugleich tritt § 39e außer Kraft.
 (62) § 41 Abs. 5a Z 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 82/2023 tritt mit 1. Jänner 2023 in Kraft, ist auf die Kalenderjahre 2023 und 2024 anzuwenden und tritt mit Ablauf des 31. Dezember 2024 außer Kraft.
 (63) § 55 Abs. 57 in der Fassung des Bundesgesetzes BGBl. I Nr. 184/2023 tritt mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft.
+(64) § 41 Abs. 4 lit. i und j in der Fassung des Bundesgesetzes BGBl. I Nr. 200/2023 tritt mit dem der Kundmachung des genannten Bundesgesetzes folgenden Tag in Kraft und ist erstmalig ab dem Kalenderjahr 2024 anzuwenden.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"NOR12161582","since":"1994-07-13"} -->
