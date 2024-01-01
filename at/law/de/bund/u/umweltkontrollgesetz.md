@@ -153,7 +153,7 @@ Richtlinie 90/220/EWG, Mitwirkung an fachlichen Angelegenheiten betreffend Arbei
 (6) Die Geschäftsführung hat jederzeit dem Nationalrat als Auskunftsperson zur Verfügung zu stehen.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40138086","since":"2013-01-01","amended_by":"BGBl. I Nr. 35/2012"} -->
+<!-- {"label":"§ 11","id":"NOR40257523","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **Finanzierung**
 § 11. (1) Die Finanzierung des Umweltbundesamtes erfolgt durch
@@ -162,7 +162,7 @@ Richtlinie 90/220/EWG, Mitwirkung an fachlichen Angelegenheiten betreffend Arbei
 - c) sonstige Zuwendungen;
 - d) Projektfinanzierung gemäß § 6 Abs. 3 und 4;
 - e) Einnahmen aus Tätigkeiten gemäß § 6 Abs. 1 lit. d.
-(2) Der Bund hat dem Umweltbundesamt für die Aufwendungen, die dem Umweltbundesamt im Zusammenhang mit der Erfüllung der in § 6 Abs. 1 lit. a bis c angeführten Aufgaben entstehen, eine Basiszuwendung in der Höhe von 14,9557 Millionen Euro jährlich zu leisten. Für das Jahr 2002 beträgt jedoch die Basiszuwendung für die Monate Jänner bis Mai 6,7312 Millionen Euro, für die Monate Juni bis Dezember 8,9575 Millionen Euro.
+(2) Der Bund hat dem Umweltbundesamt für die Aufwendungen, die dem Umweltbundesamt im Zusammenhang mit der Erfüllung der in § 6 Abs. 1 lit. a bis c angeführten Aufgaben entstehen, eine Basiszuwendung in der Höhe von 25 Millionen Euro jährlich zu leisten. Für das Jahr 2002 beträgt jedoch die Basiszuwendung für die Monate Jänner bis Mai 6,7312 Millionen Euro, für die Monate Juni bis Dezember 8,9575 Millionen Euro.
 (3) Zusätzlich zu der Zuwendung gemäß Abs. 2 kann der Bund nach Maßgabe der im jährlichen Bundesfinanzgesetz für diese Zwecke vorgesehenen Mittel die Erhöhung der Aufwendungen gemäß Abs. 2 unter der Voraussetzung vergüten, daß dies trotz wirtschaftlicher, sparsamer und zweckmäßiger Gebarung des Umweltbundesamtes und unter Bedachtnahme auf Rationalisierungsmaßnahmen erforderlich ist.
 (4) Sofern Aufwendungen, die dem Umweltbundesamt im Zusammenhang mit der Erfüllung der in § 6 Abs. 2 Z 23 angeführten Aufgaben im Rahmen des genehmigten jährlichen Arbeitsprogrammes entstehen, nicht durch die Basiszuwendung des Abs. 2 abgegolten sind, können solche zusätzlich erforderlichen Arbeiten aus Mitteln gemäß § 12 Abs. 2 ALSAG bedeckt werden.
 (5) Die Zuwendungen gemäß dem Abs. 2 hat der Bund monatlich im voraus nach Maßgabe des nachgewiesenen Bedarfs dem Umweltbundesamt zu überweisen.
