@@ -56,7 +56,7 @@ Weitere Geschäftsbereiche können durch die Generalversammlung eingerichtet wer
 (4) Zur Sicherstellung der fachlichen Unabhängigkeit der Gesellschaft haben die Beschäftigten und die Mitglieder in den wissenschaftlichen Beiräten alle Beziehungen zu Interessenvertretungen, Auftraggebern/Auftraggeberinnen, insbesondere der pharmazeutischen Industrie und der Medizinprodukteindustrie einschließlich Art und Höhe allfälliger Zuwendungen offenzulegen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40203896","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 4","id":"NOR40259029","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Aufgaben der Gesellschaft**
 § 4. (1) Dem Geschäftsbereich ÖBIG obliegen im Rahmen der Erarbeitung von Informationsgrundlagen, Methoden und Instrumenten betreffend überregionale oder bundesweite Planungs-, Steuerungs- und Evaluierungsmaßnahmen im Gesundheitswesen und der Zurverfügungstellung derselben an den Entscheidungsträger folgende Aufgaben:
@@ -69,8 +69,10 @@ Weitere Geschäftsbereiche können durch die Generalversammlung eingerichtet wer
 - 7. Entwicklung von Grundlagen für die Weiterentwicklung von Gesundheitsberufen einschließlich Ausarbeitung von Curricula,
 - 8. Führung des IVF-Registers gemäß § 7 des Bundesgesetzes, mit dem ein Fonds zur Finanzierung der In-vitro-Fertilisation eingerichtet wird (IVF-Fonds-Gesetz), BGBl. I Nr. 180/1999 idF BGBl. I Nr. 3/2010, des Widerspruchsregisters gemäß § 6 des Organtransplantationsgesetzes, BGBl. I Nr. 108/2012, und weiterer Register auf dem Gebiet des Gesundheitswesens nach Maßgabe besonderer gesetzlicher Bestimmungen,
 - 9. Führung des Gesundheitsberuferegisters nach Maßgabe besonderer gesetzlicher Bestimmungen,
-- 10. Durchführung internationaler Arzneimittelpreisvergleiche und -analysen als Unterstützung der Preiskommission bei der Ermittlung des EU-Durchschnittspreises gemäß § 351c Abs. 6 Allgemeines Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955, und
-- 11. Führung der Vergiftungsinformationszentrale.
+- 10. Durchführung internationaler Arzneimittelpreisvergleiche und -analysen als Unterstützung der Preiskommission bei der Ermittlung des EU-Durchschnittspreises gemäß § 351c Abs. 6 Allgemeines Sozialversicherungsgesetz (ASVG), BGBl. Nr. 189/1955,
+- 11. Führung der Vergiftungsinformationszentrale,
+- 12. Bearbeitung von Themen im Zusammenhang mit Klima und Gesundheit im Rahmen des Kompetenzzentrums Klima und Gesundheit (Agenda Gesundheitsförderung) und
+- 13. Bearbeitung von Themen der Gesundheitsförderung im Gesundheitssystem im Rahmen des Kompetenzzentrums Gesundheitsförderung und Gesundheitssystem (Agenda Gesundheitsförderung).
 (2) Dem Geschäftsbereich BIQG obliegen unter Bedachtnahme auf die Bundeseinheitlichkeit im Rahmen der bundesländer-, sektoren- und berufsübergreifenden Entwicklung, Umsetzung und regelmäßigen Evaluation eines Qualitätssystems basierend auf den Prinzipien der Patientenorientierung/Patientinnenorientierung, Transparenz, Effektivität und Effizienz, folgende Aufgaben:
 - 1. Erstellung von allgemeinen Vorgaben und Grundsätzen
   - a) für die Entwicklung von Standards und Indikatoren in den Bereichen Struktur-, Prozess- und Ergebnisqualität,
@@ -82,10 +84,16 @@ Weitere Geschäftsbereiche können durch die Generalversammlung eingerichtet wer
 - 4. Erstellung von Qualitätsberichten,
 - 5. Durchführung von bzw. Mitwirkung bei der Setzung von Fördermaßnahmen und Anreizmechanismen,
 - 6. Durchführung der bzw. Mitwirkung an der Kontrolle der Einhaltung der Bestimmungen des § 8 GQG und der auf seiner Grundlage erlassenen Verordnungen oder sonstiger Vorgaben,
-- 7. Wahrnehmung der Aufgaben der nationalen Kontaktstelle nach Art. 6 der Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl. Nr. L 88 vom 04.04.2011 S. 45.
+- 7. Wahrnehmung der Aufgaben der nationalen Kontaktstelle nach Art. 6 der Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl. Nr. L 88 vom 04.04.2011 S. 45,
+- 8. die Qualitätssicherung der Berufsausübung von Anbieterinnen/Anbieter von Gesundheitsleistungen, insbesondere der Ärztinnen/Ärzten jedoch nicht im Bereich der Fortbildung, im Hinblick auf die überwiegenden Interessen der Allgemeinheit durch
+  - a) Erarbeitung und Durchführung qualitätssichernder Maßnahmen zur Hebung der Struktur-, Prozess- und Ergebnisqualität, insbesondere zur Wahrnehmung der Ergebnisqualitätsmessung und -sicherung im niedergelassenen Bereich gemäß § 7 Gesundheits-Zielsteuerungsgesetz (GZG), BGBl. I Nr. 26/2017, zuletzt geändert durch Bundesgesetz BGBl. I Nr. 9/2022,
+  - b) Qualitätsevaluierung mit Ausnahme der Selbstevaluierung gemäß § 49 Abs. 2a Ärztegesetz 1998, BGBl. I Nr. 169/1998, zuletzt geändert durch das Bundesgesetz BGBl. I Nr. 17/2023, in der Fassung der Kundmachung BGBl. I Nr. 19/2023,
+  - c) Qualitätskontrolle sowie
+  - d) Führung eines Qualitätskontroll-Registers.
 (3) Dem Geschäftsbereich FGÖ obliegt
-- 1. die Durchführung von Maßnahmen und Initiativen gemäß Gesundheitsförderungsgesetz (GfG), BGBl. I Nr. 51/1998, sowie
-- 2. die Abstimmung der Maßnahmen und Initiativen gemäß GfG mit bestehenden Aktivitäten im Bereich der Gesundheitsförderung, insbesondere nach dem Bundes-Sportförderungsgesetz 2005 (BSFG), BGBl. I Nr. 143.
+- 1. die Durchführung von Maßnahmen und Initiativen gemäß Gesundheitsförderungsgesetz (GfG), BGBl. I Nr. 51/1998,
+- 2. die Abstimmung der Maßnahmen und Initiativen gemäß GfG mit bestehenden Aktivitäten im Bereich der Gesundheitsförderung, insbesondere nach dem Bundes-Sportförderungsgesetz 2005 (BSFG), BGBl. I Nr. 143 und
+- 3. die Bearbeitung von Themen der künftigen Weiterentwicklung der Gesundheitsförderung und deren Aktivitäten im Rahmen des Kompetenzzentrums Zukunft Gesundheitsförderung (Agenda Gesundheitsförderung).
 (4) Im Rahmen ihrer Aufgaben gemäß Abs. 1 und 2 hat die Gesellschaft auf Grund einer Beauftragung im Einzelfall folgende Leistungen zu erbringen:
 - 1. Mitwirkung bei der Erstellung von Gesetzes- und Verordnungsentwürfen,
 - 2. Mitwirkung bei Begutachtungen und Abgabe von Stellungnahmen zu Gesetzes- und Verordnungsentwürfen sowie zu diesbezüglichen Vorhaben und Dokumenten der Europäischen Union und internationaler Organisationen,
@@ -96,12 +104,7 @@ Weitere Geschäftsbereiche können durch die Generalversammlung eingerichtet wer
 (5) Die Gesellschaft darf Leistungen gemäß Abs. 1, 2 und 4 ausschließlich dem Gesellschafter erbringen. Der Gesellschafter ist verpflichtet, Leistungen gemäß Abs. 1 und 2 nur von der Gesellschaft zu beziehen. Der Gesellschafter ist jedoch berechtigt, Leistungen gemäß Abs. 1 und 2 an Dritte zu vergeben, wenn
 - 1. der betreffende Auftrag nicht im Arbeitsprogramm enthalten ist und
 - 2. die Gesellschaft schriftlich erklärt, dass sie mangels Verfügbarkeit der notwendigen Ressourcen nicht in der Lage ist, die Leistungen entsprechend den inhaltlichen und zeitlichen Anforderungen des Gesellschafters zu erbringen.
-(6) Zur Gewährleistung der Steuerung, Planung und Finanzierung des Gesundheitswesen erfolgt die unentgeltliche Bereitstellung von Dokumentationsdaten (LKF-Daten für den stationären Bereich bzw. Leistungsdokumentation für den ambulanten Bereich) der Krankenanstalten durch die Landesgesundheitsfonds sowie die unentgeltliche Bereitstellung von Abrechnungsdaten durch die Sozialversicherungsträger an die Gesundheit Österreich GmbH. Für die Datenhaltung, -auswertung und -interpretation gelten folgende Grundsätze:
-- 1. Die gemeinsame Datenhaltung erfolgt bei der Gesundheit Österreich GmbH.
-- 2. Der Aufbau der Datenhaltung erfolgt sukzessive und im Einvernehmen zwischen Bund, Ländern und Sozialversicherung.
-- 3. In Abstimmung zwischen Bund, Ländern und Sozialversicherung wird für Routineauswertungen eine gemeinsame Analyse- und Auswertungsplattform unter Bedachtnahme auf bestehende Systeme etabliert, die allen Zielsteuerungspartnern zugänglich ist.
-- 4. Sofern eine Abfrage außerhalb der Routineauswertungen von einem Zielsteuerungspartner gewünscht wird, sind die anderen Zielsteuerungspartner unmittelbar zu informieren. In begründeten Fällen kann ein Partner einen Einwand gegen die Abfrage geltend machen und diese hemmen. Die Auswertungsergebnisse solcher Abfragen sind allen Zielsteuerungspartnern zugänglich zu machen. Eine allfällige Interpretation und Verwendung der Auswertungen kann nur in gemeinsamer Abstimmung zwischen den Zielsteuerungspartnern erfolgen.
-- 5. Die Koordination des in Z 3 beschriebenen Abfrageprozesses obliegt der Gesundheit Österreich GmbH. Dem Ständigen Koordinierungsausschuss gemäß § 27 des Bundesgesetzes zur partnerschaftlichen Zielsteuerung-Gesundheit, BGBl. I Nr. 26/2017, ist über die in Z 1 bis 3 beschriebenen Aktivitäten in regelmäßigen Abständen ein Bericht vorzulegen.
+(Anm.: Abs. 6 aufgehoben durch Art. 13 Z 4, BGBl. I Nr. 191/2023)
 (7) Die Gesundheit Österreich GmbH ist eine öffentliche Stelle im Sinne der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (DSGVO). Soweit die GÖG aufgrund ihres gesetzlichen Auftrages personenbezogene Daten verarbeitet, wird sie im Rahmen der Hoheitsverwaltung tätig.
 (8) Die GÖG ist berechtigt, personenbezogene Daten zu verarbeiten, soweit dies zur Erfüllung der ihr durch Gesetz zugewiesenen Aufgaben erforderlich ist. Die GÖG ist insbesondere berechtigt, alle personenbezogenen Daten verarbeiten, die
 - 1. öffentlich zugänglich sind,
@@ -138,16 +141,17 @@ Hinsichtlich dieser personenbezogenen Daten sind die Rechte der Betroffenen gem�
 (2) Aufträge, welche die Tochtergesellschaft im Rahmen ihrer Tätigkeit gemäß Abs. 1 durchführt, sind entsprechend der Auftragserteilung umzusetzen und dürfen durch den Gesellschafter nicht verändert werden. § 2 Abs. 5 ist anzuwenden.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40080793","since":"2006-08-01"} -->
+<!-- {"label":"§ 6","id":"NOR40259030","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Finanzierung**
 § 6. (1) Die Finanzierung der Gesellschaft erfolgt aus:
 - 1. Zuwendungen, die der Bund der Gesellschaft zur Durchführung von operationellen Maßnahmen zur Erfüllung des Arbeitsprogramms nach Maßgabe der im jeweiligen Bundesfinanzgesetz für diese Zwecke vorgesehenen Mittel leistet,
 - 2. Zuwendungen, die der Bund der Gesellschaft zur Deckung der administrativen Aufwendungen, die ihr in Erfüllung des Arbeitsprogramms entstehen, nach Maßgabe der im jeweiligen Bundesfinanzgesetz für diese Zwecke vorgesehenen Mittel leistet,
 - 3. Mitteln gemäß § 8 Abs. 2 Z 2 Finanzausgleichsgesetz 2005 (FAG 2005), BGBl. I Nr. 156/2004, oder der entsprechenden Bestimmung eines an die Stelle des FAG 2005 tretenden Finanzausgleichsgesetzes,
-- 4. Entgelten für die Erbringung von Leistungen,
-- 5. sonstigen öffentlichen oder privaten Zuwendungen und
-- 6. sonstigen Einnahmen.
+- 4. Mitteln gemäß § 9a Abs. 3 Z 2 des GZG i.d.g.F.,
+- 5. Entgelten für die Erbringung von Leistungen,
+- 6. sonstigen öffentlichen oder privaten Zuwendungen und
+- 7. sonstigen Einnahmen.
 (2) Für Tätigkeiten der Gesellschaft nach § 4 Abs. 1 Z 8 und 9 können Beiträge eingehoben werden, sofern im Hinblick auf Inhalt und Umfang der zu erledigenden Aufgabe ein finanzieller Beitrag aus wirtschaftlicher Sicht geboten ist. Die Gesellschaft hat diesen entsprechend den erfahrungsgemäß durchschnittlich erwachsenen Kosten durch den/die Geschäftsführer/Geschäftsführerin festzusetzen. Diese Festsetzung bedarf der Zustimmung des/der Bundesministers/Bundesministerin für Gesundheit und Frauen.
 
 ## § 7
@@ -194,10 +198,10 @@ Hinsichtlich dieser personenbezogenen Daten sind die Rechte der Betroffenen gem�
 - 7. Anhörung bei der Bestellung des/der Geschäftsführers/Geschäftsführerin gemäß § 8.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40210576","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 11","id":"NOR40259031","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Kuratorium**
-§ 11. (1) Das Kuratorium besteht aus 13 Mitgliedern und setzt sich wie folgt zusammen:
+§ 11. (1) Das Kuratorium besteht aus 15 Mitgliedern und setzt sich wie folgt zusammen:
 - 1. fünf Vertreter/Vertreterinnen des Bundes,
 - 2. zwei Vertreter/Vertreterinnen der Bundesländer,
 - 3. einem vom Österreichischen Gemeindebund bestellten Mitglied,
@@ -387,7 +391,7 @@ zu weiteren Geschäftsführern/Geschäftsführerinnen der Gesellschaft zu bestel
 § 24. Der Eintritt der Gesellschaft in bestehende Hauptmietrechte, die im Wege der Gesamtrechtsnachfolge auf die Gesellschaft übergehen, lösen die Rechtsfolgen nach § 12a Mietrechtsgesetz (MRG), BGBl. Nr. 520/1981, keinesfalls aus.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40210578","since":"2018-12-23","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 25","id":"NOR40259032","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **3. Abschnitt**
 **In-Kraft-Treten und Vollzugsbestimmungen**
@@ -399,6 +403,7 @@ zu weiteren Geschäftsführern/Geschäftsführerinnen der Gesellschaft zu bestel
 (5) Die § 4 Abs. 7 bis 10, § 4a Abs. 1 Z 3 und Abs. 4 Z 1 bis 3, § 15, § 15a Abs. 4 bis 6, 8 und 11 sowie § 15c Abs. 4 und 5 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, treten mit 25. Mai 2018 in Kraft.
 (6) Mit 25. Mai 2018 tritt § 15a Abs. 12 und 13 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, außer Kraft.
 (7) Die §§ 5 Abs. 1a, 9 Abs. 1 Z 3 und Abs. 2, 11 Abs. 1 Z 7 sowie § 15c Abs. 3 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 100/2018 treten mit 1. Jänner 2020 in Kraft.
+(8) § 4 Abs. 1 Z 10 bis 13, Abs. 2 Z 7 und 8, Abs. 3 Z 1 bis 3, § 6 Abs. 1 Z 4 bis 7 und § 11 Abs. 1 Einleitungssatz in der Fassung des Bundesgesetzes BGBl. I Nr. 191/2023 und der Entfall des § 4 Abs. 6 treten mit 1. Jänner 2024 in Kraft.
 
 ## § 26
 <!-- {"label":"§ 26","id":"NOR40080813","since":"2006-08-01"} -->
