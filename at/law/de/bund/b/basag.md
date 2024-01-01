@@ -2080,7 +2080,7 @@ die Anwendung von Art. 72e der Verordnung (EU) Nr. 575/2013 sowie eine eventuell
 (15) Die Abwicklungsbehörde hat in Abstimmung mit den anderen zuständigen Abwicklungsbehörden die Einhaltung der Anforderung gemäß § 100 Abs. 1 zu überprüfen und trifft gegebenenfalls notwendige Entscheidungen gemäß Abs. 1 bis 14 parallel zur Ausarbeitung und Fortschreibung der Abwicklungspläne.
 
 ## § 105c
-<!-- {"label":"§ 105c","id":"NOR40234714","since":"2021-05-29","amended_by":"BGBl. I Nr. 98/2021"} -->
+<!-- {"label":"§ 105c","id":"NOR40234716","since":"2024-01-01","amended_by":"BGBl. I Nr. 98/2021"} -->
 
 **Meldung und Offenlegung des Mindestbetrages an Eigenmitteln und berücksichtigungsfähigen Verbindlichkeiten**
 § 105c. (1) Die Unternehmen gemäß § 1 Abs. 1, die dem Mindestbetrag gemäß § 100 Abs. 1 unterliegen, haben der FMA, der Abwicklungsbehörde und der Oesterreichischen Nationalbank unter Berücksichtigung der Vorgaben gemäß Abs. 2 folgende Angaben zu melden:
@@ -2095,7 +2095,11 @@ Die Meldepflicht für Beträge der übrigen bail-in-fähigen Verbindlichkeiten g
 - 1. die Angaben gemäß Abs. 1 Z 1 zumindest halbjährlich und
 - 2. die Angaben gemäß Abs. 1 Z 2 und 3 zumindest jährlich
 zu melden. Die FMA oder die Abwicklungsbehörde können von den in Abs. 1 genannten Unternehmen die Meldung der Angaben gemäß Abs. 1 jedoch häufiger verlangen.
-(Anm.: Abs. 3 tritt mit 1.1.2024 in Kraft)
+(3) Die Unternehmen gemäß § 1 Abs. 1 haben folgende Angaben zumindest jährlich offenzulegen:
+- 1. die Beträge an Eigenmitteln, die gegebenenfalls die Bedingungen gemäß § 105 Abs. 8 Z 2 erfüllen sowie an berücksichtigungsfähigen Verbindlichkeiten;
+- 2. die Zusammensetzung der unter Z 1 genannten Posten, einschließlich ihres Fälligkeitsprofils und ihres Rangs im regulären Insolvenzverfahren;
+- 3. die anzuwendenden Anforderungen gemäß §104 und § 105, ausgedrückt gemäß § 100 Abs. 2.
+Hat die Abwicklungsbehörde einen längeren Übergangszeitraum gemäß § 161 Abs. 7 festgesetzt, so gelten die Offenlegungspflichten gemäß diesem Absatz erst mit Ablauf des Übergangszeitraumes.
 (4) Die Abs. 1 und 3 sind für Unternehmen, deren Abwicklungsplan vorsieht, dass das Unternehmen im Wege eines regulären Insolvenzverfahrens zu liquidieren ist, nicht anzuwenden.
 (5) Wurden Abwicklungsmaßnahmen durchgeführt oder wurde die Abschreibungs- oder Umwandlungsbefugnis gemäß § 70 ausgeübt, so gelten die Offenlegungspflichten gemäß Abs. 3 ab dem genannten Stichtag gemäß § 161 Abs. 5 für die Erfüllung der Anforderungen gemäß §§ 104 oder 105.
 (6) Die Abwicklungsbehörde hat der EBA den Mindestbetrag an Eigenmitteln und berücksichtigungsfähigen Verbindlichkeiten, den sie für jedes Unternehmen in ihrer Zuständigkeit im Einklang mit §§ 104 oder 105 festgelegt hat, mitzuteilen.
