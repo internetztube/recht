@@ -125,13 +125,13 @@ Der Bundesminister für Gesundheit ist berechtigt, die Agentur für Qualitätssi
 - 2. ihr im Ausland erworbener Qualifikationsnachweis gemäß Abs. 3 Z 2, 2a oder 3 anerkannt bzw. nostrifiziert wurde, auch wenn allfällig vorgeschriebene Ausgleichsmaßnahmen oder Ergänzungsausbildungen noch nicht absolviert worden sind.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40241449","since":"2022-01-01","amended_by":"BGBl. I Nr. 16/2020"} -->
+<!-- {"label":"§ 4","id":"NOR40241378","since":"2024-01-01"} -->
 
 § 4. (1) Eine Tätigkeit in den gehobenen medizinisch-technischen Diensten darf für den Bereich der Humanmedizin berufsmäßig nur von Personen ausgeübt werden, die nach den Bestimmungen dieses Gesetzes hiezu berechtigt sind. Die Gewerbeordnung 1994, BGBl. Nr. 194, findet auf die berufsmäßige Ausübung der gehobenen medizinischtechnischen Dienste keine Anwendung.
 (2) Personen, die zur Ausübung des medizinisch-technischen Laboratoriumsdienstes oder des radiologisch-technischen Dienstes berechtigt sind, sind befugt, nach ärztlicher Anordnung Blut aus der Vene abzunehmen, wenn sie der (die) verantwortliche Arzt (Ärztin) hiezu ermächtigt hat.
 (3) Personen, die zur Ausübung des medizinisch-technischen Laboratoriumsdienstes berechtigt sind, sind befugt, nach Maßgabe der ärztlichen Anordnung die angeordneten Tätigkeiten an Angehörige der Laborassistenz oder in Ausbildung zur Laborassistenz stehende Personen gemäß Medizinische Assistenzberufe-Gesetz weiterdelegieren und die Aufsicht über deren Durchführung wahrnehmen.
 (4) Personen, die zur Ausübung des radiologisch-technischen Dienstes berechtigt sind, sind befugt, nach Maßgabe der ärztlichen Anordnung die angeordneten Tätigkeiten an Angehörige der Röntgenassistenz oder in Ausbildung zur Röntgenassistenz stehende Personen gemäß Medizinische Assistenzberufe-Gesetz weiterdelegieren und die Aufsicht über deren Durchführung wahrnehmen.
-(5) Für die Dauer einer Pandemie dürfen Personen, die zur Ausübung des medizinisch-technischen Laboratoriumsdienstes berechtigt sind, die im Zusammenhang mit der Pandemie anfallenden Laboratoriumsmethoden auch ohne ärztliche Anordnung durchführen. Weiters dürfen für die Dauer einer Pandemie Personen, die ein naturwissenschaftliches oder ein veterinärmedizinisches Studium erfolgreich abgeschlossen haben, für diese Tätigkeiten herangezogen werden.
+(Anm.: Abs. 5 mit Ablauf des 31.12.2023 außer Kraft getreten.)
 
 ## § 6b
 <!-- {"label":"§ 6b","id":"NOR40192698","since":"2018-07-01"} -->
