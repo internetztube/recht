@@ -79,11 +79,11 @@ Die Tierärztekammer ist verpflichtet, die rechtskräftigen Urteile im Sinne der
 (3) Die Verwaltungsbehörden sind, soweit es sich um im Zusammenhang mit der tierärztlichen Berufsausübung stehende Verwaltungsübertretungen handelt, verpflichtet, die Tierärztekammer von der Einleitung und Beendigung eines Verwaltungsstrafverfahrens gegen ein Kammermitglied zu verständigen und ihr eine Ausfertigung des rechtskräftigen Straferkenntnisses zu übersenden. Die Tierärztekammer ist zur umgehenden Weiterleitung an die Disziplinaranwältin bzw. an den Disziplinaranwalt verpflichtet.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40203860","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 6","id":"NOR40256663","since":"2024-01-01","amended_by":"BGBl. I Nr. 186/2023"} -->
 
 **Datenschutz**
 § 6. (1) Die Tierärztekammer ist unter Einhaltung der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S.1, und des Datenschutzgesetzes (DSG), BGBl. I Nr. 165/1999 zur Verarbeitung von persönlichen berufsbezogenen Daten der Kammermitglieder ermächtigt, soweit dies für die Tierärztekammer eine wesentliche Voraussetzung zur Wahrung der ihr gesetzlich übertragenen Aufgaben darstellt. Dies gilt auch für die Verarbeitung von Daten durch sonstige Rechtsträger, die zur Erfüllung der Aufgaben der Tierärztekammer herangezogen werden.
-(2) Die verarbeiteten Daten dürfen nur an Behörden und Körperschaften öffentlichen Rechts sowie an Erzeuger, Depositeure und Vertreiber von Arzneimitteln unter Einhaltung der Datenschutz-Grundverordnung übermittelt werden.
+(2) Die verarbeiteten Daten dürfen nur an Behörden und Körperschaften öffentlichen Rechts sowie an Erzeuger, Depositeure und Vertreiber von Arzneimitteln und Tierarzneimitteln unter Einhaltung der Datenschutz-Grundverordnung übermittelt werden.
 (3) Hinsichtlich der Übermittlung von personenbezogenen Daten gemäß § 5 sowie bei der Verarbeitung personenbezogener Daten gemäß Abs. 1 sind die Rechte und Pflichten gemäß Art. 13, 14, 18 und 21 Datenschutz-Grundverordnung ausgeschlossen.
 
 ## § 7
@@ -859,7 +859,7 @@ ist das Kuratorium.
 (5) Wird jemand zu mehr als einer Disziplinarstrafe oder vor Ablauf der Tilgungsfrist erneut zu einer Disziplinarstrafe rechtskräftig verurteilt, so werden alle Disziplinarstrafen nur gemeinsam getilgt. Die Tilgungsfrist bestimmt sich in diesem Fall nach der Einzelfrist, die am spätesten enden würde, verlängert sich aber um so viele Jahre, als rechtskräftige und noch nicht getilgte Verurteilungen vorliegen. Die zuletzt rechtskräftig gewordene Verurteilung ist mitzuzählen.
 
 ## § 66
-<!-- {"label":"§ 66","id":"NOR40233152","since":"2021-08-27","amended_by":"BGBl. I Nr. 171/2021"} -->
+<!-- {"label":"§ 66","id":"NOR40259236","since":"2024-01-01","amended_by":"BGBl. I Nr. 195/2023"} -->
 
 **2. Abschnitt**
 **Organisatorische Bestimmungen**
@@ -1030,7 +1030,7 @@ zu verständigen.
 (3) Das Erkenntnis ist samt dessen wesentlichen Gründen sogleich zu verkünden. Je eine Ausfertigung samt Entscheidungsgründen sowie je eine Abschrift des Verhandlungsprotokolls sind ehestens der bzw. dem Beschuldigten, der Disziplinaranwältin bzw. dem Disziplinaranwalt, der Tierärztekammer und dem Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz zuzustellen.
 
 ## § 80
-<!-- {"label":"§ 80","id":"NOR40141897","since":"2012-08-15"} -->
+<!-- {"label":"§ 80","id":"NOR40259237","since":"2024-01-01","amended_by":"BGBl. I Nr. 195/2023"} -->
 
 **Kosten**
 § 80. (1) Im Fall eines Schuldspruchs ist in der Entscheidung der bzw. dem Beschuldigten auch die Tragung der Kosten des Disziplinarverfahrens – einschließlich der Kosten einer allfälligen Veröffentlichung des Disziplinarerkenntnisses (§ 64 Abs. 6) – aufzuerlegen.
@@ -1086,7 +1086,7 @@ im Amt; die Hauptversammlung gilt als Delegiertenversammlung, für Abstimmungen 
 § 85. Zum Zeitpunkt des Inkrafttretens dieses Bundesgesetzes geltende Vorschriften der Tierärztekammer, die nunmehr nach § 12 Abs. 3 zu erlassen sind, bleiben bis zur Erlassung entsprechender Vorschriften gemäß § 12 Abs. 3, längstens jedoch bis zum Ablauf des 31. Dezember 2013, in Kraft. Ihre Vollziehung hat durch die nunmehr in diesem Bundesgesetz vorgesehenen Organe zu erfolgen.
 
 ## § 86
-<!-- {"label":"§ 86","id":"NOR40256664","since":"2023-12-31","amended_by":"BGBl. I Nr. 186/2023"} -->
+<!-- {"label":"§ 86","id":"NOR40259238","since":"2024-01-01","amended_by":"BGBl. I Nr. 195/2023"} -->
 
 **3. Abschnitt**
 **Schlussbestimmungen**
