@@ -39,9 +39,9 @@ language_status: "official"
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40258991","since":"2024-01-01","amended_by":"BGBl. I Nr. 194/2023"} -->
 
-§ 3. (1) Ein Rezept im Sinne des Bundesgesetzes hat zu enthalten:
+§ 3. (1) Ein Rezept für Arzneimittel im Sinne des Bundesgesetzes hat zu enthalten:
 - a) Den Namen und Berufssitz des gemäß § 1 zur Verschreibung Berechtigten;
-- b) den Namen der Person oder der Krankenanstalt, für die das Arzneimittel bestimmt ist;
+- b) den Namen der Person, die Bezeichnung der Krankenanstalt oder eines behördlicher Aufsicht oder Kontrolle unterliegenden Pflegeheimes, für die bzw. das das Rezept bestimmt ist;
 - c) den Namen des verordneten Arzneimittels;
 - d) die Darreichungsform, Menge und Stärke des verordneten Arzneimittels;
 - e) die Gebrauchsanweisung – bei Arzneispezialitäten jedoch nur dann, wenn der Verschreibende eine von der beigedruckten oder beigelegten Gebrauchsanweisung abweichende anordnet;
@@ -52,6 +52,7 @@ language_status: "official"
 (2) Fehlen die im Abs. 1 lit. d, e und g angeführten Angaben, so darf der Apotheker nach eingeholter Weisung des Arztes die fehlenden Angaben nachtragen.
 (3) Fehlt die im Abs. 1 lit. f angeführte Angabe, so hat der Apotheker dies nach Feststellung zu ergänzen.
 (4) Elektronische Signaturen im Sinne des Abs. 1 lit. i haben die Rechtswirkung einer eigenhändigen Unterschrift.
+(5) Abweichend von Abs. 1 bis 4 hat ein Rezept für Arzneimittel, die zur Anwendung an Tieren verschrieben werden, sowie für Tierarzneimittel die Angaben gemäß Art. 105 der Verordnung (EU) 2019/6 über Tierarzneimittel und zur Aufhebung der Richtlinie 2001/82/EG, ABl. Nr. L 4 vom 7. 1. 2019, S 43, zu erfüllen.
 
 ## § 3a
 <!-- {"label":"§ 3a","id":"NOR40256729","since":"2024-01-01","amended_by":"BGBl. I Nr. 186/2023"} -->
@@ -73,12 +74,13 @@ language_status: "official"
 ## § 4
 <!-- {"label":"§ 4","id":"NOR40258992","since":"2024-01-01","amended_by":"BGBl. I Nr. 194/2023"} -->
 
-§ 4. (1) Ein Rezept verliert zwölf Monate nach seinem Ausstellungsdatum seine Gültigkeit, sofern nicht der Verschreibende einen kürzeren Gültigkeitszeitraum auf dem Rezept vermerkt hat, oder die erste Abgabe nicht spätestens einen Monat nach dem auf dem Rezept angegebenen Ausstellungsdatum erfolgt.
-(2) Sofern vom Verschreibenden auf dem Rezept nichts anderes vermerkt ist, darf die Abgabe fünfmal wiederholt werden. Die wiederholte Abgabe ist verboten, wenn das Arzneimittel auf Grund der gemäß § 1 erlassenen Verordnungen einer solchen Abgabebeschränkung (Wiederholungsverbot) unterworfen ist und der Verschreibende auf dem Rezept nicht ausdrücklich die wiederholte Abgabe angeordnet hat.
+§ 4. (1) Ein Rezept für Arzneimittel verliert zwölf Monate nach seinem Ausstellungsdatum seine Gültigkeit, sofern nicht der Verschreibende einen kürzeren Gültigkeitszeitraum auf dem Rezept vermerkt hat, oder die erste Abgabe nicht spätestens einen Monat nach dem auf dem Rezept angegebenen Ausstellungsdatum erfolgt.
+(2) Sofern vom Verschreibenden auf dem Rezept für Arzneimittel nichts anderes vermerkt ist, darf die Abgabe fünfmal wiederholt werden. Die wiederholte Abgabe ist verboten, wenn das Arzneimittel auf Grund der gemäß § 1 erlassenen Verordnungen einer solchen Abgabebeschränkung (Wiederholungsverbot) unterworfen ist und der Verschreibende auf dem Rezept nicht ausdrücklich die wiederholte Abgabe angeordnet hat.
 (3) Bei jeder Abgabe eines rezeptpflichtigen Arzneimittels ist auf dem Rezept die Bezeichnung der Apotheke, der Tag der Abgabe und das Kennzeichen des Expedierenden zu vermerken.
 (4) Die Abgabe eines rezeptpflichtigen Arzneimittels auf Grund eines Rezeptes, das nicht den Vorschriften des § 3 entspricht oder dessen Gültigkeit abgelaufen ist, ist verboten.
 (5) Die Abs. 1 bis 4 gelten sinngemäß auch für Rezepte, die in anderen Vertragsparteien des Abkommens über den europäischen Wirtschaftsraum zur grenzüberschreitenden Verwendung ausgestellt wurden und in Österreich zur Abgabe vorgelegt werden.
 (6) Der Apotheker ist berechtigt, in besonderen Notfällen Arzneimittel auch ohne Vorliegen eines Rezeptes abzugeben; jedoch nur in der kleinsten im Handel erhältlichen Packung.
+(7) Unbeschadet § 54 TAMG bzw. Art. 105 der VO (EU) 2019/6, gelten Abs. 1 bis 6 auch für Tierarzneimittel sowie für Arzneimittel, die zur Anwendung an Tieren verschrieben werden.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40256731","since":"2024-01-01","amended_by":"BGBl. I Nr. 186/2023"} -->
@@ -155,6 +157,8 @@ mitzuwirken.
 (10) § 6b in der Fassung des Bundesgesetzes BGBl. I Nr. 50/2012 tritt mit 1. September 2012 in Kraft.
 (11) § 3 Abs. 1 lit. h und i sowie Abs. 4 und § 3a Abs. 1 lit. g und h sowie Abs.3 in der Fassung des Bundesgesetzes BGBl. I Nr. 30/2019 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (12) Der Titel, § 1 Abs. 1, 2a, 3, 4 und 5, § 2, §2a, § 3 Abs. 1 Einleitungssatz, § 3a Abs. 1 Einleitungssatz, Abs. 1 lit. c und d, § 4 Abs. 1 und 2, § 5 Abs. 1, 4 und 5, § 6, § 6a, § 7, § 7b sowie § 9 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 186/2023 treten mit 1. Jänner 2024 in Kraft; gleichzeitig tritt § 1 Abs. 1a außer Kraft.
+(12) § 2a und § 3 Abs. 1 lit. b in der Fassung des Bundesgesetzes BGBl. I Nr. 191/2023 treten mit 1. Jänner 2024 in Kraft.
+(13) § 3 Abs. 5 und § 4 Abs. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 194/2023 treten mit 1. Jänner 2024 in Kraft.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40256737","since":"2024-01-01","amended_by":"BGBl. I Nr. 186/2023"} -->
