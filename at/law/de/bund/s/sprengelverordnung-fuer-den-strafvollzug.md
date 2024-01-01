@@ -55,11 +55,11 @@ language_status: "official"
 § 5. Ist nach den §§ 3 oder 4 und der Anlage zu dieser Verordnung der Strafvollzug in der Außenstelle eines gerichtlichen Gefangenenhauses durchzuführen, so ist der Vollzug in jenem gerichtlichen Gefangenenhaus einzuleiten, zu dem die Außenstelle gehört.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40230162","since":"2021-01-01","amended_by":"BGBl. II Nr. 607/2020"} -->
+<!-- {"label":"§ 6","id":"NOR40258268","since":"2024-01-01","amended_by":"BGBl. II Nr. 399/2023"} -->
 
 **Vollzug mit Freiheitsentziehung verbundener vorbeugender Maßnahmen**
-§ 6. (1) Für die Unterbringung von männlichen zurechnungsunfähigen geistig abnormen Rechtsbrechern (§ 21 Abs. 1 StGB) sind die Justizanstalten Göllersdorf, Asten und Wien-Favoriten, für die Unterbringung von männlichen zurechnungsfähigen geistig abnormen Rechtsbrechern (§ 21 Abs. 2 StGB) ist die Justizanstalt Wien-Mittersteig eingerichtet.
-(2) Die Unterbringung von weiblichen zurechnungsfähigen geistig abnormen Rechtsbrechern (§ 21 Abs. 2 StGB) ist in der Justizanstalt Asten zu vollziehen.
+§ 6. (1) Für die strafrechtliche Unterbringung von Männern in einem forensisch-therapeutischen Zentrum nach § 21 Abs. 1 StGB sind die forensisch-therapeutischen Zentren Göllersdorf, Asten und Wien-Favoriten, für die strafrechtliche Unterbringung von Männern in einem forensisch-therapeutischen Zentrum nach § 21 Abs. 2 StGB die forensisch-therapeutischen Zentren Wien-Mittersteig und Garsten eingerichtet.
+(2) Die strafrechtliche Unterbringung von Frauen in einem forensisch-therapeutischen Zentrum nach § 21 Abs. 2 StGB ist im forensisch-therapeutischen Zentrum Asten zu vollziehen.
 (3) Ob der Vollzug einer der erwähnten oder einer anderen mit Freiheitsentziehung verbundenen vorbeugenden Maßnahme in einer nach Abs. 1 besonders eingerichteten Anstalt, in einer besonderen Abteilung einer allgemeinen Anstalt zum Vollzug von Freiheitsstrafen (§§ 158 Abs. 5, 159 Abs. 1 und 160 Abs. 1 StVG) oder in einer öffentlichen Krankenanstalt für Psychiatrie (§ 158 Abs. 4 StVG) durchzuführen ist, wird in allen Fällen, ausgenommen Abs. 2, auf Grund des § 161 StVG vom Bundesministerium für Justiz im Einzelfall angeordnet.
 
 ## § 7
@@ -89,10 +89,10 @@ language_status: "official"
 § 10. Freiheitsstrafen, deren Strafzeit sechs Monate nicht übersteigt, sind an weiblichen Jugendlichen in den nach § 9 Abs. 3 und 4 StVG für Erwachsene zuständigen Gefangenenhäusern der Gerichtshöfe mit der Maßgabe zu vollziehen, dass, soweit die Strafzeit drei Monate übersteigt, an die Stelle aller Gefangenenhäuser im Sprengel des Oberlandesgerichtes Wien die Jugendabteilung der Justizanstalt Schwarzau tritt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40210990","since":"2019-01-01","amended_by":"BGBl. II Nr. 360/2018"} -->
+<!-- {"label":"§ 11","id":"NOR40258269","since":"2024-01-01","amended_by":"BGBl. II Nr. 399/2023"} -->
 
 **Vollzug mit Freiheitsentziehung verbundener vorbeugender Maßnahmen**
-§ 11. (1) Die Unterbringung in einer Anstalt für geistig abnorme Rechtsbrecher nach § 21 Abs. 2 StGB ist an männlichen Jugendlichen in der Justizanstalt für Jugendliche Gerasdorf, an weiblichen Jugendlichen in der Justizanstalt Asten zu vollziehen.
+§ 11. (1) Die strafrechtliche Unterbringung in einem forensisch-therapeutischen Zentrum nach § 21 Abs. 2 StGB ist an männlichen Jugendlichen in der Justizanstalt für Jugendliche Gerasdorf, an weiblichen Jugendlichen im forensisch-therapeutischen Zentrum Asten zu vollziehen.
 (2) Die Unterbringung in einer Anstalt für entwöhnungsbedürftige Rechtsbrecher nach § 22 StGB ist an männlichen Jugendlichen in der Justizanstalt Wien-Favoriten, an weiblichen Jugendlichen in der Jugendabteilung der Justizanstalt Schwarzau zu vollziehen.
 (3) Das Bundesministerium für Justiz hat die Zuständigkeit einer anderen als der nach Abs. 1 oder 2 zuständigen Anstalt anzuordnen, wenn dadurch die Aufgaben des Maßnahmenvollzuges insbesondere wegen der Behandlungsmöglichkeiten, wegen der örtlichen Lage der Anstalt in der Nähe des gewohnten sozialen Nahbereiches des Jugendlichen oder wegen besserer Ausbildungs- oder Arbeitsmöglichkeiten besser wahrgenommen werden können.
 
