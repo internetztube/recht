@@ -193,6 +193,11 @@ gemäß BGBl. II Nr. 247/2025 Anpassungsfaktor für 2026: 1,027)
 (4) Die Leistungen nach den vorstehenden Absätzen sind mit Ausnahme der Direktzahlung für das Kalenderjahr 2023 gemäß Abs. 3, die mit dem Leistungsbetrag für März 2023 auszuzahlen ist, im Dezember 2022 anzuweisen.
 (5) Die Einmalzahlung, der Teuerungsausgleich und die Direktzahlung gelten nicht als Einkommen im Sinne bundesgesetzlicher Vorschriften. Von diesen Leistungen sind keine Beträge zur Krankenversicherung zu entrichten. Einmalzahlung, Teuerungsausgleich und Direktzahlung sind von der Einkommensteuer befreit, unpfändbar und gelten als Leistungen nach § 7 Abs. 5a des Sozialhilfe-Grundsatzgesetzes, BGBl. I Nr. 41/2019.
 
+## § 8p
+<!-- {"label":"§ 8p","id":"NOR40263639","since":"2024-01-01","amended_by":"BGBl. I Nr. 99/2024"} -->
+
+§ 8p. § 113a Abs. 18 des Kriegsopferversorgungsgesetzes 1957 ist anzuwenden.
+
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40202402","since":"2018-05-18","amended_by":"BGBl. I Nr. 32/2018"} -->
 
