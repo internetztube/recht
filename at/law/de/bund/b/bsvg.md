@@ -783,7 +783,7 @@ die Summe der monatlichen Höchstbeitragsgrundlagen nach § 23 Abs. 9 lit. a fü
 (4) Ergibt sich nach Feststellung der endgültigen Differenzbeitragsgrundlage nach Abs. 3, dass noch Beiträge zur Krankenversicherung nach diesem Bundesgesetz zu entrichten sind, so sind diese Beiträge mit dem Ablauf des auf die Vorschreibung folgenden Monates fällig. Übersteigt die vorläufige Differenzbeitragsgrundlage die endgültige Differenzbeitragsgrundlage, so sind die auf diesen Differenzbetrag entfallenden Beitragsteile dem/der Versicherten zu vergüten.
 
 ## § 33c
-<!-- {"label":"§ 33c","id":"NOR40211469","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 33c","id":"NOR40264414","since":"2024-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Erstattung von Beiträgen in der Krankenversicherung**
 § 33c. (1) Überschreitet bei in der Krankenversicherung Pflichtversicherten nach diesem oder einem anderen Bundesgesetz in einem Kalenderjahr die Summe aller Beitragsgrundlagen der Pflichtversicherung und beitragspflichtigen Pensionen, einschließlich der Sonderzahlungen, die Summe der monatlichen Höchstbeitragsgrundlagen gemäß § 48 für die im Kalenderjahr liegenden Monate der Pflichtversicherung in der Krankenversicherung (Abs. 2), wobei sich deckende Monate der Pflichtversicherung in der Krankenversicherung nur einmal zu zählen sind, so hat der leistungszuständige nach Abs. 3 Versicherungsträger der versicherten Person die auf den Überschreitungsbetrag entfallenden Beiträge zur Krankenversicherung in jener Höhe zu erstatten, in der diese Beiträge von der versicherten Person zu tragen sind, vorausgesetzt, die versicherte Person war nach diesem Bundesgesetz zur Beitragszahlung verpflichtet.
@@ -1373,7 +1373,7 @@ gemäß BGBl. II Nr. 407/2023 für 2024: 11,71 €)
 (3) Wird im Falle des Abs. 2 während der Gewährung von Leistungen aus dem Versicherungsfall der Krankheit der Träger einer nach einem anderen Bundesgesetz geregelten Krankenversicherung versicherungszuständig, so geht die Zuständigkeit zur Erbringung von Leistungen aus dem betreffenden Versicherungsfall auf den versicherungszuständig gewordenen Träger der Krankenversicherung mit der Maßgabe über, daß dieser die Leistungen nach den für ihn geltenden Vorschriften weiterzugewähren hat.
 
 ## § 85
-<!-- {"label":"§ 85","id":"NOR40178517","since":"2016-01-01","amended_by":"BGBl. I Nr. 162/2015"} -->
+<!-- {"label":"§ 85","id":"NOR40257478","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **Ärztliche Hilfe**
 § 85. (1) Die ärztliche Hilfe wird durch Vertragsärzte und Vertrags-Gruppenpraxen, durch Wahlärzte und Wahl-Gruppenpraxen (§ 88 Abs. 1) sowie durch Ärzte in eigenen Einrichtungen des Versicherungsträgers und in Vertragseinrichtungen (§ 80) gewährt. Die Satzung kann unter Bedachtnahme auf die finanzielle Leistungsfähigkeit des Versicherungsträgers und das wirtschaftliche Bedürfnis der Versicherten für alle oder bestimmte Gruppen von Versicherten an Stelle der Sachleistungen eine Kostenerstattung vorsehen. Im Rahmen der Krankenbehandlung (§ 83 Abs. 2) ist der ärztlichen Hilfe gleichgestellt:
@@ -1382,7 +1382,10 @@ gemäß BGBl. II Nr. 407/2023 für 2024: 11,71 €)
   - b) logopädisch-phoniatrisch-audiologische oder
   - c) ergotherapeutische
 Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelung der gehobenen medizinisch-technischen Dienste, BGBl. Nr. 460/1992, zur freiberuflichen Ausübung des physiotherapeutischen Dienstes, des logopädisch-phoniatrisch-audiologischen Dienstes bzw. des ergotherapeutischen Dienstes berechtigt sind;
-- 2. eine auf Grund ärztlicher Verschreibung oder psychotherapeutischer Zuweisung erforderliche diagnostische Leistung eines klinischen Psychologen oder einer klinischen Psychologin nach § 29 Abs. 1 des Psychologengesetzes 2013, BGBl. I Nr. 182/2013;
+- 2. eine
+  - a) auf Grund ärztlicher Verschreibung oder psychotherapeutischer Zuweisung erforderliche diagnostische Leistung oder
+  - b) klinisch-psychologische Behandlung, wenn nachweislich vor oder nach der ersten, jedenfalls vor der zweiten klinisch-psychologischen Behandlung innerhalb desselben Abrechnungszeitraumes eine ärztliche Untersuchung (§ 2 Abs. 2 Z 1 des Ärztegesetzes 1998) stattgefunden hat,
+durch einen Klinischen Psychologen oder eine Klinische Psychologin nach § 25 Abs. 1 des Psychologengesetzes 2013, BGBl. Nr. 182/2013;
 - 3. eine psychotherapeutische Behandlung durch Personen, die gemäß § 11 des Psychotherapiegesetzes, BGBl. Nr. 361/1990, zur selbständigen Ausübung der Psychotherapie berechtigt sind, wenn nachweislich vor oder nach der ersten, jedenfalls vor der zweiten psychotherapeutischen Behandlung innerhalb desselben Abrechnungszeitraumes eine ärztliche Untersuchung (§ 2 Abs. 2 Z 1 des Ärztegesetzes 1998) stattgefunden hat;
 - 4. eine auf Grund ärztlicher Verschreibung erforderliche Leistung eines Heilmasseurs, der nach § 46 des Medizinischer Masseur- und Heilmasseurgesetzes, BGBl. I Nr. 169/2002, zur freiberuflichen Berufsausübung berechtigt ist.
 (2) In der Regel soll die Auswahl zwischen mindestens zwei zur Behandlung berufenen, für den Erkrankten in angemessener Zeit erreichbaren Ärzten oder Gruppenpraxen freigestellt sein. Hat der Versicherungsträger eigene Einrichtungen für die Gewährung der ärztlichen Hilfe oder wird diese durch Vertragseinrichtungen gewährt, muß die Wahl der Behandlung zwischen einer dieser Einrichtungen und einem oder mehreren Vertragsärzten (Wahlärzten) bzw. einer oder mehreren Vertrags-Gruppenpraxen (Wahl-Gruppenpraxen) unter gleichen Bedingungen freigestellt sein. Insoweit Zuzahlungen zu den Leistungen vorgesehen sind, müssen diese in den Ambulatorien, bei den freiberuflich tätigen Vertragsärzten und in den Vertrags-Gruppenpraxen gleich hoch sein.
@@ -2262,7 +2265,7 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 (3) Der besondere Höherversicherungsbetrag gebührt ab jenem Kalenderjahr, das dem Kalenderjahr der Aufnahme der Erwerbstätigkeit folgt; für jedes weitere Kalenderjahr der Erwerbstätigkeit wird der besondere Höherversicherungsbetrag neu festgesetzt. Die aus der besonderen Höherversicherung zustehende Leistung gebührt ab dem der erstmaligen Festsetzung des besonderen Höherversicherungsbetrages folgenden Kalenderjahr; sie ändert sich entsprechend der jeweiligen Neufestsetzung des besonderen Höherversicherungsbetrages.
 
 ## § 134a
-<!-- {"label":"§ 134a","id":"NOR40050069","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 134a","id":"NOR40259161","since":"2024-01-01","amended_by":"BGBl. I Nr. 189/2023"} -->
 
 **Erhöhung der Alterspension bei Aufschub der Geltendmachung des Anspruches**
 § 134a. (1) Anspruch auf erhöhte Alterspension haben Versicherte, die die Alterspension nach § 121 Abs. 1 nicht schon mit der Erreichung des Regelpensionsalters, sondern erst zu einem späteren Zeitpunkt in Anspruch nehmen, wenn vor diesem Zeitpunkt nicht schon ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus der gesetzlichen Pensionsversicherung – ausgenommen Pensionen aus dem Versicherungsfall des Todes – besteht oder bestand. Für je zwölf Monate der späteren Inanspruchnahme der Alterspension gebührt frühestens ab dem Zeitpunkt der Erfüllung der Wartezeit (§ 111) eine Erhöhung um 4,2% der nach § 130 errechneten Leistung. Bleibt ein Rest von weniger als zwölf Monaten, so beträgt das Ausmaß der Erhöhung für jeden Restmonat ein Zwölftel von 4,2%. Die so erhöhte Leistung, mit Ausnahme eines besonderen Steigerungsbetrages, darf höchstens 91,76% der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 113 Abs. 1, 114 Abs. 1, 117) betragen.
@@ -5900,7 +5903,7 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 (3) § 46 Abs. 1a ist bei den Pensionsanpassungen für die Kalenderjahre 2024 und 2025 nicht anzuwenden.
 
 ## § 403
-<!-- {"label":"§ 403","id":"NOR40253562","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
+<!-- {"label":"§ 403","id":"NOR40259162","since":"2024-01-01","amended_by":"BGBl. I Nr. 189/2023"} -->
 
 **Schlussbestimmungen zu Art. 6 des Bundesgesetzes BGBl. I Nr. 69/2023**
 § 403. (1) § 374 Abs. 1 in der Fassung der Z 2 des Bundesgesetzes BGBl. I Nr. 69/2023 tritt rückwirkend mit 5. Mai 2023 in Kraft und mit Ablauf des 30. Juni 2023 außer Kraft.
