@@ -80,7 +80,7 @@ Wird von Personen neben den obgenannten Tätigkeiten der tierärztliche Beruf au
 (3) Unberührt bleiben Rechtsvorschriften, durch die Tierärztinnen oder Tierärzten in Abs. 1 nicht genannte Tätigkeiten vorbehalten oder übertragen werden.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40237526","since":"2021-06-01"} -->
+<!-- {"label":"§ 5","id":"NOR40256772","since":"2024-01-01","amended_by":"BGBl. I Nr. 186/2023"} -->
 
 **2. Abschnitt**
 **Berufszulassung, Ausweis- und Titelführung**
@@ -90,7 +90,7 @@ Wird von Personen neben den obgenannten Tätigkeiten der tierärztliche Beruf au
 - 2. die Eintragung in die Tierärzteliste, welche von der Kammer im übertragenen Wirkungsbereich geführt wird, erfolgt ist.
 Dies gilt auch für die im § 3 Abs. 3 genannten Tierärzte.
 (2) Für die Eintragung in die Tierärzteliste bedarf es des Nachweises der allgemeinen Erfordernisse und der besonderen Erfordernisse (§ 6) oder bei grenzüberschreitender Dienstleistung das Vorliegen der in § 7 genannten Voraussetzungen.
-(3) Ausgenommen von den Voraussetzungen gemäß Abs. 1 sind Angehörige von Drittstaaten, die in ihrem Heimatstaat bzw. Herkunftsstaat zur Ausübung des tierärztlichen Berufes befugt sind und die den tierärztlichen Beruf im Inland ausschließlich
+(3) Ausgenommen von den Voraussetzungen gemäß Abs. 1 sind Person, die in ihrem Heimatstaat bzw. Herkunftsstaat zur Ausübung des tierärztlichen Berufes befugt sind und die den tierärztlichen Beruf im Inland ausschließlich
 - 1. als tierärztliches Universitätspersonal an der Veterinärmedizinischen Universität Wien oder
 - 2. als Teilnehmerin oder Teilnehmer eines international anerkannten wissenschaftlichen Austausch- oder Schulungsprogrammes in einer Ordination oder privaten Tierklinik in einem zeitlich befristeten Dienstverhältnis
 nach Maßgabe der für die Beschäftigung ausländischer Arbeitnehmer geltenden Rechtsvorschriften ausüben.
@@ -118,7 +118,7 @@ nach Maßgabe der für die Beschäftigung ausländischer Arbeitnehmer geltenden 
 (5) Erforderliche Regelungen über den Nachweis ausreichender Kenntnisse der deutschen Sprache gemäß Abs. 1 Z 3 und über die Anerkennung von Ausbildungen oder Zertifikaten sind von der Kammer durch Verordnung im übertragenen Wirkungsbereich (§ 13 Abs. 1 TÄKamG) festzulegen. Sofern notwendig, kann mit dieser Verordnung auch die Organisation und Durchführung der Überprüfung, einschließlich eines für die Durchführung einer allenfalls erforderlichen Prüfung zu entrichtenden Prüfungsentgeltes festgelegt werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40237528","since":"2021-06-01"} -->
+<!-- {"label":"§ 7","id":"NOR40256773","since":"2024-01-01","amended_by":"BGBl. I Nr. 186/2023"} -->
 
 **Grenzüberschreitende tierärztliche Tätigkeit im Rahmen der Dienstleistungsfreiheit**
 § 7. (1) Staatsangehörige der Vertragsparteien des EWR-Abkommens und der Schweizerischen Eidgenossenschaft, die in einem solchen Staat zur Ausübung des tierärztlichen Berufes befugt sind, dürfen diesen in Österreich grenzüberschreitend ausüben.
@@ -133,6 +133,7 @@ nach Maßgabe der für die Beschäftigung ausländischer Arbeitnehmer geltenden 
 - 5. Die Tierärztin oder der Tierarzt überlässt an Tierbesitzerin oder Tierbesitzer bzw. Tierhalterin oder Tierhalter der in Österreich behandelten Tiere Tierarzneimittel nur insoweit, als deren Verabreichung nicht eine den Tierärztinnen und Tierärzten vorbehalte Tätigkeit ist; dabei sind Tierarzneimittel nur für die behandelten Tiere und nur in jenen Mengen abzugeben, die für die Weiterbehandlung der betreffenden Tiere unbedingt erforderlich sind.
 - 6. Von der Tierärztin oder dem Tierarzt sind über die in Österreich behandelten Tiere, über die jeweilige Diagnose, über die verabreichten Tierarzneimittel, über die verabreichte Dosis, über die Behandlungsdauer und über die eingehaltene Wartezeit Aufzeichnungen zu führen. Diese Aufzeichnungen sind mindestens sieben Jahre lang aufzubewahren.
 - 7. Behördlichen Kontrollorganen ist auf Verlangen Auskunft über die in Z 6 angeführten Angaben zu erteilen.
+(5a) Die Einschränkung auf die kleine, den täglichen Bedarf nicht übersteigende Menge von gebrauchsfertigen Tierarzneimitteln findet bei Tätigkeiten in den Gemeinden Mittelberg und Jungholz keine Anwendung.
 (6) Die Kammer kann bei berechtigten Zweifeln von den zuständigen Behörden des Niederlassungsmitgliedstaats vorrangig im Wege des Behördenkooperationssystems IMI (Internal Market Information System) der Europäischen Kommission alle Informationen über die Rechtmäßigkeit der Niederlassung gemäß Art. 4 Z 8 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S 1 (im Folgenden: DSGVO) anfordern sowie Informationen darüber, dass keine berufsbezogenen disziplinar- oder strafrechtlichen Sanktionen vorliegen.
 
 ## § 8
@@ -251,7 +252,7 @@ erfolgt.
 (6) Tierärztinnen und Tierärzte, die beabsichtigen, wiederkehrenden tierärztlichen Tätigkeiten freiberuflich selbständig ausschließlich in Form von Praxisvertretungen sowie Not- oder Bereitschaftsdiensten auszuüben und dabei weder eine Ordination oder eine privaten Tierklinik zu führen, haben dies der Kammer bekanntzugeben. Als Berufssitz gilt diesfalls die Wohnadresse (Wohnsitztierarzt).
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40237536","since":"2021-06-01"} -->
+<!-- {"label":"§ 15","id":"NOR40256774","since":"2024-01-01","amended_by":"BGBl. I Nr. 186/2023"} -->
 
 **Bedingungen der Berufsausübung und Zuziehung von Hilfspersonen**
 § 15. (1) Die Tierärztin oder der Tierarzt hat den tierärztlichen Beruf persönlich und unmittelbar, allenfalls in Zusammenarbeit mit anderen Tierärztinnen oder Tierärzten auszuüben. Zur Mithilfe darf die Tierärztin oder der Tierarzt Hilfspersonen heranziehen, wenn diese nach genauen Anordnungen sowie unter ständiger Aufsicht und Anleitung der Tierärztin oder des Tierarztes handeln.
@@ -259,7 +260,7 @@ erfolgt.
 - 1. eine von der Kammer durch Verordnung im übertragenen Wirkungsbereich (§ 13 Abs. 1 TÄKamG) anerkannte oder festgelegte Ausbildung über die entsprechende Schulung nachweisen können oder
 - 2. Personen im Sinne von § 7 Abs. 3 Z 2 des Tierschutzgesetzes sind, die eine spezielle Schulung besitzen.
 Diese Personen haben nach Anordnung und allenfalls unter Aufsicht der Tierärztin oder des Tierarztes zu handeln. Die Tierärztin oder der Tierarzt trägt die Verantwortung für die Anordnung sowie die Durchführung und hat sicherzustellen, dass eine nach Maßgabe des Schulungsnachweises allenfalls erforderliche Aufsicht erfolgt.
-(3) Im Rahmen eines Tiergesundheitsdienstes (§ 7 des Tierarzneimittelkontrollgesetzes, BGBl. I Nr. 28/2002 – TAKG) dürfen Tierhalter in Hilfeleistungen, welche über die für die übliche Tierhaltung und Tierpflege notwendigen Tätigkeiten (§ 4 Abs. 2) hinausgehen, sowie in die Anwendung von Arzneimitteln bei landwirtschaftlichen Nutztieren, nach Maßgabe der für Tiergesundheitsdienste geltenden Regelungen, eingebunden werden.
+(3) Im Rahmen eines Tiergesundheitsdienstes (§ 64 des Tierarzneimittelgesetzes – TAMG, BGBl. I Nr. 186/2023) dürfen Tierhalter in Hilfeleistungen, welche über die für die übliche Tierhaltung und Tierpflege notwendigen Tätigkeiten (§ 4 Abs. 2) hinausgehen, sowie in die Anwendung von Arzneimitteln bei landwirtschaftlichen Nutztieren, nach Maßgabe der für Tiergesundheitsdienste geltenden Regelungen, eingebunden werden.
 (4) Außerhalb von Tiergesundheitsdiensten kann die Kammer durch Verordnung im übertragenen Wirkungsbereich (§ 13 Abs. 1 TÄKamG) Rahmenbedingungen definieren, die eine Betreuung von Einrichtungen wie beispielsweise Tierheimen, Tierasylen, Gnadenhöfen, Reitstallungen sowie die Arzneimittelanwendung im Heimtierbereich sinngemäß zu Tiergesundheitsdiensten ermöglichen.
 (5) In Ausbildung stehende Studentinnen oder Studenten der Veterinärmedizin sind, sofern sie geeignet sind, unter Anleitung und Aufsicht einer Tierärztin oder eines Tierarztes zur unselbständigen Ausübung folgender Tätigkeiten berechtigt:
 - 1. Erhebung der Krankengeschichte (Gespräch mit der Tierhalterin oder dem Tierhalter);
@@ -308,7 +309,7 @@ Weiters sind sie verpflichtet die Einhaltung der Dokumentations- und Aufzeichnun
 (4) Die Fortsetzung der Praxis nach Abs. 3 und deren Beendigung ist in die Tierärzteliste einzutragen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40237541","since":"2021-06-01"} -->
+<!-- {"label":"§ 20","id":"NOR40256776","since":"2024-01-01","amended_by":"BGBl. I Nr. 186/2023"} -->
 
 **Freiwillige tierärztliche Not- und Bereitschaftsdienste**
 § 20. (1) Freiberuflich selbständig tätige Tierärztinnen und Tierärzte sowie Tierärztegesellschaften, die eine Ordination oder eine private Tierklinik betreiben, dürfen im Interesse der tierärztlichen Versorgung eines Gebietes einen tierärztlichen Not- oder Bereitschaftsdienst einrichten. Diese Dienstleistung darf unter der Bezeichnung „tierärztlicher Notdienst“ oder „tierärztlicher Bereitschaftsdienst“ nur dann angeboten werden, wenn zu den angegebenen Dienstzeiten die telefonische Erreichbarkeit gewährleistet und die Vermittlung einer notwendigen tierärztlichen Versorgung sichergestellt ist.
@@ -316,7 +317,7 @@ Weiters sind sie verpflichtet die Einhaltung der Dokumentations- und Aufzeichnun
 (3) Die Einrichtung eines Not- oder Bereitschaftsdienstes ist getrennt für den Kleintier-, Nutztier- und den Pferdebereich zulässig. Die Erbringung einer tierärztlichen Leistung, die über die fachliche Zumutbarkeit des jeweiligen Bereiches hinausgeht, darf ohne Angabe von Gründen abgelehnt werden.
 (4) Tierärztinnen und Tierärzte dürfen im Rahmen von Not- und Bereitschaftsdiensten auch telefonische Beratung – insbesondere über die Notwendigkeit einer sofortigen tierärztlichen Untersuchung und Behandlung – durchführen.
 (5) Eine finanzielle Förderung von Not- oder Bereitschaftsdiensten durch Gebietskörperschaften oder Interessenvertretungen, insbesondere zur Förderung der Anliegen des Tierschutzes, ist zulässig.
-(6) Besteht im Versorgungsgebiet ein Tiergesundheitsdienst (§ 7 Abs. 2 TAKG) so kann auch dieser den Not- oder Bereitschaftsdienst für die von ihm betreute Tierart organisieren, wenn sichergestellt ist, dass auch für Tierhalter, die nicht Teilnehmer des Tiergesundheitsdienstes sind, die entsprechende tierärztliche Notversorgung geboten wird. Diesfalls ist eine unterschiedliche Entgeltfestsetzung für Teilnehmer und Nichtteilnehmer sachlich gerechtfertigt.
+(6) Besteht im Versorgungsgebiet ein Tiergesundheitsdienst (§ 64 TAMG) so kann auch dieser den Not- oder Bereitschaftsdienst für die von ihm betreute Tierart organisieren, wenn sichergestellt ist, dass auch für Tierhalter, die nicht Teilnehmer des Tiergesundheitsdienstes sind, die entsprechende tierärztliche Notversorgung geboten wird. Diesfalls ist eine unterschiedliche Entgeltfestsetzung für Teilnehmer und Nichtteilnehmer sachlich gerechtfertigt.
 
 ## § 21
 <!-- {"label":"§ 21","id":"NOR40237542","since":"2021-06-01"} -->
@@ -339,7 +340,7 @@ unter Einhaltung der DSGVO und des Datenschutzgesetzes (DSG), BGBl. I Nr. 165/19
 (2) Werden Daten gemäß Abs. 1 zu wissenschaftlichen oder historischen Forschungszwecken oder statistischen Zwecken weiterverarbeitet, hat die Weiterverarbeitung in pseudonymisierter Form zu erfolgen, wenn auch auf diese Weise die Zwecke erreicht werden können. Soweit der Personenbezug für die Verwirklichung des Zwecks unerlässlich ist, können die Rechte der Betroffenen gemäß Art. 15, 16, 18 und 21 der DSGVO, vom Verantwortlichen insofern ausgeschlossen werden, als diese Rechte die Verwirklichung der spezifischen Zwecke unmöglich machen oder ernsthaft beeinträchtigen würden.
 
 ## § 23
-<!-- {"label":"§ 23","id":"NOR40237544","since":"2021-06-01"} -->
+<!-- {"label":"§ 23","id":"NOR40256777","since":"2024-01-01","amended_by":"BGBl. I Nr. 186/2023"} -->
 
 **Arzneimittelgebarung und Hausapotheke**
 § 23. (1) Tierärztinnen und Tierärzte dürfen in Ausübung ihres Berufes Arzneimittel für die unmittelbare Anwendung im Rahmen ihrer beruflichen Tätigkeit besitzen, lagern und mit sich führen.
@@ -350,15 +351,8 @@ Die Hausapotheke dient ausschließlich dem Bedarf der jeweils geführten Ordinat
 (3) Das Ruhen der Befugnis zur tierärztlichen Berufsausübung hat auch das Ruhen des Rechtes zur Führung einer tierärztlichen Hausapotheke zur Folge. Das Erlöschen der Befugnis zur tierärztlichen Berufsausübung hat auch das Erlöschen des Rechtes zur Führung einer tierärztlichen Hausapotheke zur Folge.
 (4) Zugang zur Hausapotheke darf unter Verantwortung und Aufsicht der hausapothekenführenden Tierärztin oder des hausapothekenführenden Tierarztes allen in der jeweiligen Ordination oder der privaten Tierklinik tätigen Tierärztinnen und Tierärzten gewährt werden. Die hausapothekenführende Tierärztin oder der hausapothekenführende Tierarzt hat dabei insbesondere für die Einhaltung der Aufzeichnungspflichten gemäß Abs. 6 Sorge zu tragen.
 (5) Die Vertretung einer hausapothekenführenden Tierärztin oder eines hausapothekenführenden Tierarztes darf nur durch eine Tierärztin oder einen Tierarzt mit der entsprechenden Zusatzqualifikation (§ 25) erfolgen.
-(6) Wenn Tierarzneimittel zur Behandlung von Tieren, deren Fleisch oder Erzeugnisse zum Genuss für Menschen bestimmt sind, durch Tierärztinnen oder Tierärzte eingesetzt werden, so sind nachstehende Bestimmungen einzuhalten:
-- 1. Über die Gebarung mit solchen Tierarzneimitteln sind Aufzeichnungen zu führen. Diese müssen für jeden Eingang und jeden Abgang derartiger Arzneimittel folgende Angaben enthalten:
-  - a) Datum des Ein- beziehungsweise Abganges,
-  - b) genaue Bezeichnung des Tierarzneimittels,
-  - c) Chargennummer,
-  - d) eingegangene oder gelieferte Menge und
-  - e) Name und Anschrift des Lieferanten beziehungsweise Empfängers.
-- 2. Mindestens einmal jährlich sind im Rahmen einer genauen Prüfung die jeweiligen Ein- und Abgänge gegen die vorhandenen Bestände aufzurechnen und etwaige Abweichungen festzustellen.
-(7) Die Aufzeichnungen gemäß Abs. 6 sind mindestens sieben Jahre lang aufzubewahren und der Behörde auf Verlangen zur Einsicht vorzulegen.
+(6) Werden Tierarzneimittel zur Behandlung an Tieren, der Fleisch oder Erzeugnisse zum Genuss für Menschen bestimmt sind, durch hausapothekenführende Tierärztinnen oder Tierärzte angeboten, sind die Bestimmungen des III. Abschnitts sowie der §§ 68 und 70 des Tierarzneimittelgesetzes – TAMG, BGBl. I Nr. 186/2023, anzuwenden.
+(Anm.: Abs. 7 aufgehoben durch Art. 5 Z 7, BGBl. I Nr. 186/2023)
 
 ## § 24
 <!-- {"label":"§ 24","id":"NOR40237545","since":"2021-06-01"} -->
