@@ -256,10 +256,11 @@ S 25 bis 36, oder
 (4) In einer SCE im Sinn des 189a Z 1 lit. a und lit. d UGB sowie in einer großen SCE, bei der das Fünffache eines der in Euro ausgedrückten Größenmerkmale einer großen Gesellschaft (§ 221 Abs. 3 erster Satz in Verbindung mit Abs. 4 bis 6 UGB) überschritten wird, ist ein Prüfungsausschuss zu bestellen, auf den § 51 Abs. 3a SEG mit Ausnahme des ersten und zweiten Satzes der Z 3 sinngemäß anzuwenden ist.
 
 ## § 25
-<!-- {"label":"§ 25","id":"NOR40078721","since":"2006-08-18"} -->
+<!-- {"label":"§ 25","id":"NOR40258402","since":"2024-01-01","amended_by":"BGBl. I Nr. 178/2023"} -->
 
 **Geschäftsführende Direktoren**
 § 25. (1) Der Verwaltungsrat kann einen oder mehrere geschäftsführende Direktoren bestellen, diese mit der Führung der laufenden Geschäfte der Genossenschaft betrauen und ihnen für diesen Bereich die Befugnis zur Vertretung der Genossenschaft einräumen. Mitglieder des Verwaltungsrats können zu geschäftsführenden Direktoren bestellt werden, wenn die Mehrheit des Verwaltungsrats weiterhin aus nicht geschäftsführenden Mitgliedern besteht. Der Vorsitzende des Verwaltungsrats kann nicht zugleich geschäftsführender Direktor sein.
+(1a) Werden Dritte zu geschäftsführenden Direktoren bestellt, gilt für sie § 15 Abs. 2a, 2b und 2c GenG entsprechend.
 (2) Sind geschäftsführende Direktoren bestellt, wird die Genossenschaft durch den Verwaltungsrat und die geschäftsführenden Direktoren gerichtlich und außergerichtlich vertreten. Wenn die Satzung nichts anderes bestimmt, sind sämtliche Mitglieder des Verwaltungsrats und die geschäftsführenden Direktoren nur gemeinsam zur Vertretung der Genossenschaft befugt. Im übrigen gilt § 27 sinngemäß.
 (3) Der Verwaltungsrat kann die geschäftsführenden Direktoren mit der Erstellung des Abschlusses (§ 22 Abs. 2 GenG) betrauen.
 
