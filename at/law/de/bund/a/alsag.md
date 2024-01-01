@@ -110,7 +110,7 @@ die den Vorgaben gemäß Anhang 3 der Deponieverordnung 2008, BGBl. II Nr. 39/20
 § 5. Die Bemessungsgrundlage ist die Masse des Abfalls entsprechend dem Rohgewicht. Als Rohgewicht gilt das Gewicht des Abfalls mit seinen Verpackungen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40191905","since":"2017-07-01","amended_by":"BGBl. I Nr. 58/2017"} -->
+<!-- {"label":"§ 6","id":"NOR40257532","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **Höhe des Beitrags**
 § 6. (1) Sofern die folgenden Absätze nicht anderes bestimmen, beträgt der Altlastenbeitrag für beitragspflichtige Tätigkeiten gemäß § 3 Abs. 1 Z 1 bis 4 je angefangene Tonne für
@@ -118,27 +118,34 @@ die den Vorgaben gemäß Anhang 3 der Deponieverordnung 2008, BGBl. II Nr. 39/20
   - b) Baurestmassen oder gleichartige Abfälle aus der Produktion von Baustoffen gemäß Anhang 2 der Deponieverordnung 2008, BGBl. II Nr. 39, in der Fassung der Verordnung BGBl. II Nr. 291/2016, oder
   - c) sonstige mineralische Abfälle, welche die Grenzwerte für die Annahme von Abfällen auf einer Baurestmassendeponie gemäß Deponieverordnung 2008 (Anhang 1, Tabelle 5 und 6), BGBl. II Nr. 39, in der Fassung der Verordnung BGBl. II Nr. 291/2016, einhalten,
 ab 1. Jänner 2008 8,00 Euro
-ab 1. Jänner 2012 9,20 Euro,
+ab 1. Jänner 2012 9,20 Euro
+ab 1. Jänner 2025 10,60 Euro,
 - 2. alle übrigen Abfälle
-ab 1. Jänner 2008 87,00 Euro.
+ab 1. Jänner 2008 87,00 Euro
+ab 1. Jänner 2025 100,10 Euro.
 (Anm.: Abs. 2 und 3 aufgehoben durch BGBl. I Nr. 40/2008)
 (4) Werden Abfälle auf einer Deponie abgelagert, beträgt der Altlastenbeitrag je angefangene Tonne für
 - 1. Bodenaushub-, Inertabfall- oder Baurestmassendeponien
 ab 1. Jänner 2008 8,00 Euro
 ab 1. Jänner 2012 9,20 Euro
+ab 1. Jänner 2025 10,60 Euro
 - 2. Reststoffdeponien
 ab 1. Jänner 2008 18,00 Euro
 ab 1. Jänner 2012 20,60 Euro
+ab 1. Jänner 2025 23,70 Euro
 - 3. Massenabfalldeponien oder Deponien für gefährliche Abfälle
 ab 1. Jänner 2008 26,00 Euro
-ab 1. Jänner 2012 29,80 Euro.
+ab 1. Jänner 2012 29,80 Euro
+ab 1. Jänner 2025 34,30 Euro.
 Werden Abfälle zur Ablagerung auf einer Deponie außerhalb des Bundesgebietes befördert, sind bei der Beurteilung der Gleichwertigkeit die Kriterien der Deponie(unter)klasse gemäß Deponieverordnung 2008, BGBl. II Nr. 39, in der Fassung der Verordnung BGBl. II Nr. 291/2016, insbesondere die wesentlichen Abfallannahmekriterien und die genehmigten Abfallarten, zu berücksichtigen.
 (4a) Der Altlastenbeitrag beträgt für das Verbrennen von Abfällen gemäß § 3 Abs. 1 Z 2, das Herstellen von Brennstoffprodukten aus Abfällen gemäß § 3 Abs. 1 Z 3 oder das Befördern von Abfällen zu einer Tätigkeit gemäß § 3 Abs. 1 Z 2 oder 3 außerhalb des Bundesgebietes je angefangene Tonne
 ab 1. Jänner 2006 7,00 Euro
-ab 1. Jänner 2012 8,00 Euro.
+ab 1. Jänner 2012 8,00 Euro
+ab 1. Jänner 2025 9,20 Euro.
 (4b) Der Altlastenbeitrag beträgt für eine beitragspflichtige Tätigkeit gemäß § 3 Abs. 1 Z 3a oder für das Befördern von Abfällen zu einer Tätigkeit gemäß § 3 Abs. 1 Z 3a außerhalb des Bundesgebietes je angefangene Tonne
 ab 1. Jänner 2008 7,00 Euro
-ab 1. Jänner 2012 8,00 Euro.
+ab 1. Jänner 2012 8,00 Euro
+ab 1. Jänner 2025 9,20 Euro.
 (Anm.: Abs. 5 aufgehoben durch BGBl. I Nr. 142/2000)
 (6) Der Beitragsschuldner hat nachzuweisen, welche Beitragssätze gemäß Abs. 1 und 4 bis 4b zur Anwendung kommen.
 (7) Altlastenbeiträge, die vom Beitragsschuldner seinen Kunden gesondert ausgewiesen weiterverrechnet werden, sind in der Höhe des verrechneten Betrages abzuführen.

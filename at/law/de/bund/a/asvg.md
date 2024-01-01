@@ -514,7 +514,7 @@ In den Fällen, in denen gemäß § 410 Abs. 1 Z 1 oder 2 ein Bescheid zu erlass
 (3) Die Dauer der Selbstversicherung darf die in § 227 Abs. 1 Z 1 jeweils angegebenen Höchstgrenzen für die Berücksichtigung als Ersatzzeiten nicht überschreiten.
 
 ## § 18a
-<!-- {"label":"§ 18a","id":"NOR40250329","since":"2023-01-01","amended_by":"BGBl. I Nr. 217/2022"} -->
+<!-- {"label":"§ 18a","id":"NOR40259096","since":"2024-01-01","amended_by":"BGBl. I Nr. 200/2023"} -->
 
 **Selbstversicherung in der Pensionsversicherung für Zeiten der Pflege eines behinderten Kindes**
 § 18a. (1) Personen, die ein behindertes Kind, für das erhöhte Familienbeihilfe im Sinne des § 8 Abs. 4 des Familienlastenausgleichsgesetzes 1967, BGBl. Nr. 376, gewährt wird, unter überwiegender Beanspruchung ihrer Arbeitskraft in häuslicher Umgebung pflegen, können sich, solange sie während dieses Zeitraumes ihren Wohnsitz im Inland haben, längstens jedoch bis zur Vollendung des 40. Lebensjahres des Kindes, in der Pensionsversicherung selbstversichern. Der gemeinsame Haushalt besteht weiter, wenn sich das behinderte Kind nur zeitweilig wegen Heilbehandlung außerhalb der Hausgemeinschaft aufhält. Eine Selbstversicherung in der Pensionsversicherung für Zeiten der Pflege eines behinderten Kindes kann jeweils nur für eine Person bestehen.
@@ -726,7 +726,7 @@ zu errichten, zu erwerben und zu betreiben oder sich an solchen Einrichtungen zu
 (3) Die vom Dachverband beschlossenen Richtlinien und im Rahmen seines gesetzlichen Wirkungskreises gefassten Beschlüsse sind für die dem Dachverband angehörenden Versicherungsträger verbindlich.
 
 ## § 30a
-<!-- {"label":"§ 30a","id":"NOR40248143","since":"2022-11-01","amended_by":"BGBl. I Nr. 176/2022"} -->
+<!-- {"label":"§ 30a","id":"NOR40259097","since":"2024-01-01","amended_by":"BGBl. I Nr. 200/2023"} -->
 
 **Beschlussfassung von Richtlinien**
 § 30a. (1) Zur Förderung der Zweckmäßigkeit und der Einheitlichkeit der Vollzugspraxis der Sozialversicherungsträger sind folgende Richtlinien zu beschließen:
@@ -778,7 +778,7 @@ Die aus der Verlautbarung im Internet zusätzlich entstehenden Kosten sind von j
 (6) Dem Dachverband obliegt die Führung eines Registers der nach den §§ 30a und 30b beschlossenen Richtlinien.
 
 ## § 30b
-<!-- {"label":"§ 30b","id":"NOR40220377","since":"2020-01-03","amended_by":"BGBl. I Nr. 5/2020"} -->
+<!-- {"label":"§ 30b","id":"NOR40259062","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Koordination der Vollziehungstätigkeit**
 § 30b. (1) Zur zentralen Erbringung von Dienstleistungen für die Sozialversicherungsträger gehören:
@@ -841,7 +841,7 @@ Arzneispezialitäten und Stoffe für magistrale Zubereitungen können nur dann a
 § 31. Der Dachverband hat für die Krankenversicherungsträger nach diesem Bundesgesetz jährlich eine Verordnung zu erlassen, in der festgestellt wird, ob und in welcher Höhe ein Kostenbeitrag bei Inanspruchnahme ärztlicher Hilfe (§ 135), bei Inanspruchnahme chirurgischer oder konservierender Zahnbehandlung (§ 153) und bei Behandlung in einer Spitalsambulanz (§ 26 KAKuG) im nächstfolgenden Kalenderjahr zu entrichten ist. Er hat hiebei insbesondere auf die wirtschaftlichen Verhältnisse der Versicherten Bedacht zu nehmen. Der Kostenbeitrag ist für die genannten Versicherungsträger einheitlich unter Zugrundelegung der von ihnen im Durchschnitt des vorangegangenen Kalenderjahres erbrachten tariflichen Leistungen festzusetzen. Diese Verordnung bedarf zu ihrer Wirksamkeit der Genehmigung der Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz.
 
 ## § 31a
-<!-- {"label":"§ 31a","id":"NOR40254576","since":"2023-06-30","amended_by":"BGBl. I Nr. 82/2023"} -->
+<!-- {"label":"§ 31a","id":"NOR40259063","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **4. Unterabschnitt**
 **Elektronisches Verwaltungssystem und Elektronische Gesundheitsakte**
@@ -947,7 +947,7 @@ gemäß BGBl. II Nr. 407/2023 für 2024: 13,80 €
 gemäß BGBl. II Nr. 417/2024 für 2025: 14,65 €)
 
 ## § 31d
-<!-- {"label":"§ 31d","id":"NOR40211032","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 31d","id":"NOR40259064","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Elektronische Gesundheitsakte (ELGA)**
 § 31d. (1) Der Dachverband hat sich an der Einführung und Umsetzung der Elektronischen Gesundheitsakte (ELGA) zu beteiligen.
@@ -976,7 +976,7 @@ gemäß BGBl. II Nr. 417/2024 für 2025: 14,65 €)
 (3) Der Dachverband hat gemeinsam mit der in Betracht kommenden bundesweiten Interessenvertretung der jeweiligen Vertragspartner/innen mindestens jährlich die Durchführung und die Ergebnisse der Kontrollen nach Abs. 1 zu beraten und kann gemeinsam mit der Interessenvertretung Empfehlungen zur Durchführung und zur Qualitätssicherung aussprechen.
 
 ## § 32b
-<!-- {"label":"§ 32b","id":"NOR40174083","since":"2016-01-01","amended_by":"BGBl. I Nr. 113/2015"} -->
+<!-- {"label":"§ 32b","id":"NOR40259065","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Mitwirkung der Nicht-Vertragspartner/innen**
 § 32b. Der/Die Leistungserbringer/in, für dessen/deren Leistung Kostenerstattung, Kostenersatz oder ein Kostenzuschuss gewährt werden soll oder gewährt wurde, hat an der Feststellung des jeweiligen Anspruches mitzuwirken.
@@ -1329,7 +1329,7 @@ gemäß BGBl. II Nr. 417/2024 für 2025: 2 300,10 €
 gemäß BGBl. II Nr. 263/2025 für 2026: 2 468,01 €)
 
 ## § 49
-<!-- {"label":"§ 49","id":"NOR40259177","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
+<!-- {"label":"§ 49","id":"NOR40259098","since":"2024-01-01","amended_by":"BGBl. I Nr. 200/2023"} -->
 
 **Entgelt.**
 § 49. (1) Unter Entgelt sind die Geld- und Sachbezüge zu verstehen, auf die der pflichtversicherte Dienstnehmer (Lehrling) aus dem Dienst(Lehr)verhältnis Anspruch hat oder die er darüber hinaus auf Grund des Dienst(Lehr)verhältnisses vom Dienstgeber oder von einem Dritten erhält.
@@ -1832,7 +1832,7 @@ die Summe aller Beitragsgrundlagen der Pflichtversicherung – einschließlich d
 (5) Versicherte, die im Rahmen eines pensionsversicherungsfreien Dienstverhältnisses gegen Entfall der Bezüge beurlaubt sind (Karenzurlaub) und während des Karenzurlaubes eine die Pflichtversicherung in der Pensionsversicherung nach diesem Bundesgesetz begründende Erwerbstätigkeit ausüben, können beantragen, daß ihnen die auf Grund dieser Erwerbstätigkeit für nach dem 31. Dezember 1994 liegende Zeiten des Karenzurlaubes, soweit diese für die ruhegenußfähige Gesamtdienstzeit angerechnet werden, entrichteten Beiträge erstattet werden; hiebei ist als Beitragssatz jeweils die Hälfte der Summe der Beitragssätze gemäß § 51 Abs. 1 Z 3 lit. a und § 51a zur Zeit der Entrichtung heranzuziehen. Der Antrag auf Erstattung ist beim zuständigen Pensionsversicherungsträger zu stellen und bedarf zu seiner Wirksamkeit einer Bestätigung über die Anrechenbarkeit des Karenzurlaubes für die ruhegenußfähige Gesamtdienstzeit. Die Beiträge sind aufgewertet mit dem der zeitlichen Lagerung entsprechenden Aufwertungsfaktor (§ 108 Abs. 4) zu erstatten. Mit der Erstattung der Beiträge erlöschen alle Ansprüche und Berechtigungen aus der Pensionsversicherung, die aus den Versicherungsmonaten erhoben werden können, für die die Beiträge erstattet wurden.
 
 ## § 70a
-<!-- {"label":"§ 70a","id":"NOR40211049","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 70a","id":"NOR40264338","since":"2024-01-01","amended_by":"BGBl. I Nr. 106/2024"} -->
 
 **Erstattung von Beiträgen in der Krankenversicherung**
 § 70a. (1) Überschreitet bei in der Krankenversicherung Pflichtversicherten nach diesem oder einem anderen Bundesgesetz in einem Kalenderjahr die Summe aller Beitragsgrundlagen der Pflichtversicherung und der beitragspflichtigen Pensionen einschließlich der Sonderzahlungen die Summe der Beträge des 35fachen der Höchstbeitragsgrundlage gemäß § 45 Abs. 1 für die im Kalenderjahr liegenden Monate der Pflichtversicherung in der Krankenversicherung (Abs. 2), wobei sich deckende Monate der Pflichtversicherung in der Krankenversicherung nur einmal zu zählen sind, so hat der leistungszuständige Versicherungsträger nach Abs. 3 der versicherten Person die auf den Überschreitungsbetrag entfallenden Beiträge zur Krankenversicherung in jener Höhe zu erstatten, in der diese Beiträge von der versicherten Person zu tragen sind.
@@ -2240,7 +2240,7 @@ der Erträge an Versicherungsbeiträgen nicht übersteigen.
 (6) Die Mittel des Unterstützungsfonds können in besonders berücksichtigungswürdigen Fällen, insbesondere in Berücksichtigung der Familien-, Einkommens- und Vermögensverhältnisse des zu Unterstützenden, für Unterstützungen nach Maßgabe der hiefür vom Verwaltungsrat zu erlassenden bundesweit einheitlichen Richtlinien verwendet werden.
 
 ## § 84a
-<!-- {"label":"§ 84a","id":"NOR40211058","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 84a","id":"NOR40259095","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **7. UNTERABSCHNITT**
 **Mitwirkung und Beteiligung der Sozialversicherung an der Planung und Steuerung des Gesundheitswesens sowie an der Zielsteuerung-Gesundheit**
@@ -3101,7 +3101,7 @@ Anm. 1: Art. 1 Z 17 der Novelle BGBl. I Nr. 100/2018 lautet: „In der jeweils g
 (3) Für Versicherungsfälle, die nach dem Ende der Versicherung eintreten, sind die Leistungen der Krankenbehandlung sowie der chirurgischen und konservierenden Zahnbehandlung an die im § 122 Abs. 2 Z 2 bis 4 und Abs. 3a bezeichneten Personen, auch für deren Familienangehörige, längstens durch 26 Wochen zu gewähren.
 
 ## § 135
-<!-- {"label":"§ 135","id":"NOR40211068","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 135","id":"NOR40259067","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Ärztliche Hilfe.**
 § 135. (1) Die ärztliche Hilfe wird durch Vertragsärztinnen/Vertragsärzte, durch Vertrags-Gruppenpraxen, Wahlärztinnen/Wahlärzte, Wahl-Gruppenpraxen sowie in eigenen Einrichtungen oder Vertragseinrichtungen der Versicherungsträger gewährt. Im Rahmen der Krankenbehandlung (§ 133 Abs. 2) ist der ärztlichen Hilfe gleichgestellt:
@@ -3121,7 +3121,7 @@ Behandlung durch Personen, die gemäß § 7 des Bundesgesetzes über die Regelun
 (6) In den Fällen der Inanspruchnahme einer Leistung eines Psychotherapeuten (Abs. 1 Z 3) hat der (die) Versicherte an den Vertragspartner für Rechnung des Versicherungsträgers einen Behandlungsbeitrag in der Höhe von 20% des jeweiligen Vertragshonorares zu zahlen, wenn Gesamtverträge nach § 349 Abs. 2 bestehen.
 
 ## § 136
-<!-- {"label":"§ 136","id":"NOR40211069","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 136","id":"NOR40259068","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Heilmittel.**
 § 136. (1) Die Heilmittel umfassen
@@ -5130,7 +5130,7 @@ sofern und solange die Frau (der Mann) nicht eine neue Ehe geschlossen hat.
 (7) Besteht bei Eintritt eines Versicherungsfalles der geminderten Arbeitsfähigkeit oder des Alters ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus eigener Pensionsversicherung, so gilt die Verminderung nach Abs. 4 für diese Pension auch für die hinzutretende Leistung.
 
 ## § 261c
-<!-- {"label":"§ 261c","id":"NOR40049423","since":"2004-01-01","amended_by":"BGBl. I Nr. 145/2003"} -->
+<!-- {"label":"§ 261c","id":"NOR40259024","since":"2024-01-01","amended_by":"BGBl. I Nr. 189/2023"} -->
 
 **Erhöhung der Alterspension bei Aufschub der Geltendmachung des Anspruches**
 § 261c. (1) Anspruch auf erhöhte Alterspension haben Versicherte, die die Alterspension nach § 253 Abs. 1 nicht schon mit der Erreichung des Regelpensionsalters, sondern erst zu einem späteren Zeitpunkt in Anspruch nehmen, wenn vor diesem Zeitpunkt nicht schon ein bescheidmäßig zuerkannter Anspruch auf eine Pension aus der gesetzlichen Pensionsversicherung – ausgenommen Pensionen aus dem Versicherungsfall des Todes – besteht oder bestand. Für je zwölf Monate der späteren Inanspruchnahme der Alterspension gebührt frühestens ab dem Zeitpunkt der Erfüllung der Wartezeit (§ 236) eine Erhöhung um 4,2% der nach § 261 errechneten Leistung. Bleibt ein Rest von weniger als zwölf Monaten, so beträgt das Ausmaß der Erhöhung für jeden Restmonat ein Zwölftel von 4,2%. Die so erhöhte Leistung, mit Ausnahme eines besonderen Steigerungsbetrages, darf höchstens 91,76% der höchsten zur Anwendung kommenden Bemessungsgrundlage (§§ 238 Abs. 1, 239 Abs. 1, 241) betragen.
@@ -6203,7 +6203,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 (2) Im übrigen gelten für die Verjährung der Ersatzansprüche die Bestimmungen des § 1489 des Allgemeinen Bürgerlichen Gesetzbuches.
 
 ## § 338
-<!-- {"label":"§ 338","id":"NOR40242775","since":"2022-03-19","amended_by":"BGBl. I Nr. 32/2022"} -->
+<!-- {"label":"§ 338","id":"NOR40259069","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **SECHSTER TEIL.**
 **Beziehungen der Träger der Sozialversicherung (des Dachverbandes) zu den Angehörigen der Gesundheitsberufe und anderen Vertragspartnerinnen und Vertragspartnern**
@@ -6218,7 +6218,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 (5) Weder durch Vertrag im Sinne des Sechsten Teiles noch durch Nebenabrede kann die Kontrolle der Vertragspartner/innen durch die Versicherungsträger und der Einsatz einzelner Kontrollinstrumente durch die Versicherungsträger ausgeschlossen werden.
 
 ## § 339
-<!-- {"label":"§ 339","id":"NOR40211092","since":"2020-01-01"} -->
+<!-- {"label":"§ 339","id":"NOR12093877","since":"1979-01-01","amended_by":"BGBl. Nr. 684/1978"} -->
 
 **Errichtung, Erwerbung oder Erweiterung von Ambulatorien durch die Träger der Krankenversicherung**
 § 339. (1) Vor der beabsichtigten Errichtung, Erwerbung oder Erweiterung von Ambulatorien (§ 2 Abs. 1 Z 5 KAKuG) haben die Träger der Krankenversicherung das Einvernehmen mit der in Betracht kommenden örtlich zuständigen Ärztekammer bzw. der Österreichischen Zahnärztekammer herzustellen. Kommt ein Einvernehmen innerhalb von drei Monaten nach der diesbezüglichen Anzeige des Krankenversicherungsträgers nicht zustande, so ist über Ersuchen des Krankenversicherungsträgers oder der zuständigen gesetzlichen beruflichen Vertretung innerhalb weiterer drei Monate der Versuch zu unternehmen, das Einvernehmen zwischen dem Dachverband und der Österreichischen Ärztekammer bzw. der Österreichischen Zahnärztekammer herzustellen. Die beiden Fristen verkürzen sich um die Dauer eines Auswahlverfahrens nach § 14 des Primärversorgungsgesetzes (PrimVG), BGBl. I Nr. 131/2017.
@@ -6243,7 +6243,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 § 340a. Die Vertragsärzte sind verpflichtet, spätestens ab 1. Jänner 2003 die für die Versicherten (Angehörigen) erbrachten Leistungen mit den Versicherungsträgern nach einheitlichen Grundsätzen elektronisch abzurechnen. Der Dachverband hat diese Grundsätze im übertragenen Wirkungsbereich festzusetzen und im Internet kundzumachen. Bei der Festsetzung der Grundsätze unterliegt er den Weisungen des Bundesministers für Gesundheit.
 
 ## § 341
-<!-- {"label":"§ 341","id":"NOR40211095","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 341","id":"NOR40259070","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Gesamtverträge.**
 § 341. (1) Die Beziehungen zwischen den Trägern der Krankenversicherung nach diesem oder einem anderen Bundesgesetz und den freiberuflich tätigen Ärzten und Ärztinnen sowie den Gruppenpraxen werden jeweils durch Gesamtverträge geregelt. Diese sind von den Trägern der Krankenversicherung mit der Österreichischen Ärztekammer jeweils bundeseinheitlich abzuschließen. Die Konferenz kann beschließen, dass ein für alle Träger der Krankenversicherung nach diesem oder einem anderen Bundesgesetz verbindlicher bundeseinheitlicher Gesamtvertrag durch den Dachverband abzuschließen ist.
@@ -6252,7 +6252,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 (4) Für Verträge zwischen den Trägern der Unfall- und Pensionsversicherung und den freiberuflich tätigen Ärzten oder den Gruppenpraxen zum Zwecke der Leistungserbringung (§ 338 Abs. 2 erster Satz) gelten unbeschadet der Bestimmungen des § 343b die Abs. 1 und 3 entsprechend.
 
 ## § 342
-<!-- {"label":"§ 342","id":"NOR40254574","since":"2023-08-01","amended_by":"BGBl. I Nr. 81/2023"} -->
+<!-- {"label":"§ 342","id":"NOR40259071","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Inhalt der Gesamtverträge.**
 § 342. (1) Die Gesamtverträge haben nach Maßgabe der nachfolgenden Bestimmungen insbesondere folgende Gegenstände zu regeln:
@@ -6283,7 +6283,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 (3) Unter Berücksichtigung der Planungsvorgaben des RSG betreffend Primärversorgungseinheiten sind die im Rahmen der Primärversorgungseinheiten gebundenen ärztlichen Vollzeitäquivalente auf den Stellenplan anzurechnen.
 
 ## § 342a
-<!-- {"label":"§ 342a","id":"NOR40211097","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 342a","id":"NOR40259072","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Sonderregelungen für Gruppenpraxen, die keine Primärversorgungseinheiten sind**
 § 342a. (1) Ergänzend zu den §§ 341 und 342 sind in den Gesamtverträgen für Vertrags-Gruppenpraxen spezielle Regelungen im Hinblick auf deren spezifische Versorgungsaufgaben (insbesondere hinsichtlich Öffnungszeiten und Leistungsspektren) und Honorierung vorzusehen.
@@ -6317,7 +6317,7 @@ In den Fällen der lit. b kann der Versicherungsträger den Schadenersatzanspruc
 (6) Der Bestand oder die Kündigungsfristen eines nach dieser Bestimmung abgeschlossenen Gesamtvertrags oder eines Teiles davon können nicht rechtswirksam an den Bestand oder die Kündigungsfristen eines anderen nach dem Sechsten Teil dieses Bundesgesetzes abgeschlossenen Gesamtvertrags gebunden werden.
 
 ## § 342c
-<!-- {"label":"§ 342c","id":"NOR40211099","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 342c","id":"NOR40259073","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Vertragliche Beziehungen zu Primärversorgungseinheiten nach § 8 Abs. 1 Z 1 und 3 des Primärversorgungsgesetzes**
 § 342c. (1) Die vertraglichen Beziehungen zu Primärversorgungseinheiten nach § 8 Abs. 1 Z 1 und 3 des Primärversorgungsgesetzes werden durch die in den folgenden Absätzen enthaltenen Bestimmungen geregelt. Der Vertragsinhalt des Primärversorgungsvertrags und des Primärversorgungs-Einzelvertrags bestimmt sich nach § 8 des Primärversorgungsgesetzes.
@@ -6365,7 +6365,7 @@ Die gekündigte Primärversorgungseinheit kann innerhalb von zwei Wochen die Kü
 (3) Ist ein solcher Gesamtvertrag nicht anwendbar, so müssen Regelungen über die Verrechenbarkeit von Leistungen, die von angestellten Ärztinnen/Ärzten für Vertragsärztinnen/Vertragsärzte sowie Vertragsgruppenpraxen auf Kosten der Krankenversicherungsträger erbracht werden, im jeweiligen Einzelvertrag erfolgen.
 
 ## § 343
-<!-- {"label":"§ 343","id":"NOR40211101","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 343","id":"NOR40259074","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Aufnahme der Ärzte in den Vertrag und Auflösung des Vertragsverhältnisses.**
 § 343. (1) Die Auswahl der Vertragsärztinnen/Vertragsärzte und der Vertrags-Gruppenpraxen und der Abschluss der Einzelverträge zwischen dem zuständigen Träger der Krankenversicherung und dem Arzt/der Ärztin oder der Gruppenpraxis erfolgt nach den Bestimmungen des Gesamtvertrages und im Einvernehmen mit der zuständigen Ärztekammer. Die Einzelvertragsparteien können abweichend von § 341 Abs. 3 mit Zustimmung der zuständigen Ärztekammer ergänzende oder abweichende Regelungen hinsichtlich Art, Umfang und Honorierung der vertragsärztlichen Tätigkeit insbesondere im Zusammenhang mit der Festlegung der Öffnungszeiten, für Spitalsambulanzen entlastende Leistungen, oder für dislozierte Standorte treffen. Wurden in einem Zulassungsverfahren nach § 52c ÄrzteG 1998 oder § 26b Abs. 1 ZÄG Auflagen erteilt, so sind diese Inhalt des jeweiligen Einzelvertrages. Einzelverträge, die nicht im Rahmen der jeweils nach § 342 Abs. 1 Z 1 vereinbarten Zahl und örtlichen Verteilung abgeschlossen werden, bedürfen einer Vereinbarung zwischen dem Träger der Krankenversicherung und der Österreichischen Ärztekammer. Mit approbierten Ärztinnen/Ärzten (§ 44 Abs. 1 ÄrzteG 1998) kann kein Einzelvertrag abgeschlossen werden, es sei denn, der Arzt/die Ärztin hat gemäß Artikel 29 der Richtlinie 2005/36/EG über die Anerkennung von Berufsqualifikationen das Recht erworben, den ärztlichen Beruf als Arzt/Ärztin für Allgemeinmedizin im Rahmen eines Sozialversicherungssystems auszuüben.
@@ -6453,7 +6453,7 @@ In den Fällen der Z 4 bis 7 kann eine Vertrags-Gruppenpraxis das Erlöschen des
 (Anm.: Abs. 3 und 4 aufgehoben durch BGBl. I Nr. 130/2013)
 
 ## § 345
-<!-- {"label":"§ 345","id":"NOR40211108","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 345","id":"NOR40259075","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Landesschiedskommission**
 § 345. (1) Für jedes Land ist auf Dauer eine Landesschiedskommission zu errichten. Diese besteht aus einem Richter/einer Richterin des Ruhestandes als Vorsitzenden und vier Beisitzern/Beisitzerinnen. Der/Die Vorsitzende soll durch längere Zeit hindurch in Arbeits- und Sozialrechtssachen tätig gewesen sein. Er/Sie ist vom Bundesminister für Justiz jeweils auf fünf Jahre zu bestellen. Je zwei Beisitzer/Beisitzerinnen werden im Einzelfall von der zuständigen Ärztekammer und dem Dachverband entsendet.
@@ -6479,7 +6479,7 @@ Wird ein Mitglied enthoben, ist sein/ihr Stellvertreter für die Dauer eines lau
 (6) Die Mitglieder der Bundesschiedskommission sind in Ausübung ihres Amtes unabhängig und an keine Weisungen gebunden. Der Bundesminister für Gesundheit hat das Recht, sich über alle Gegenstände der Geschäftsführung zu unterrichten.
 
 ## § 347
-<!-- {"label":"§ 347","id":"NOR40211207","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 347","id":"NOR40259076","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Allgemeine Bestimmungen über die Kommissionen.**
 § 347. (1) Für die Vorsitzenden der in den §§ 344 bis 346 genannten Kommissionen ist je ein Stellvertreter/eine Stellvertreterin, für die Mitglieder dieser Kommissionen sind je zwei Stellvertreter/Stellvertreterinnen von den gleichen Organen und auf die gleiche Weise zu bestellen wie jene. Als Mitglieder der Kommissionen können auch Funktionäre und Arbeitnehmer/Arbeitnehmerinnen der jeweiligen gesetzlichen Interessenvertretungen bestellt (entsendet) werden.
@@ -6506,7 +6506,7 @@ Wird ein Mitglied enthoben, ist sein/ihr Stellvertreter für die Dauer eines lau
 (3) Die Kosten des Verfahrens tragen je zur Hälfte die in Betracht kommende gesetzliche Interessenvertretung und der beteiligte Versicherungsträger (Dachverband).
 
 ## § 348
-<!-- {"label":"§ 348","id":"NOR40211112","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 348","id":"NOR40259077","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Festsetzung des Inhaltes eines Gesamtvertrags oder einer gesamtvertraglichen Honorarvereinbarung nach § 342b Abs. 4 durch die Bundesschiedskommission**
 § 348. (1) Auf Antrag der Österreichischen Ärztekammer, des Dachverbandes oder des zuständigen Trägers der Krankenversicherung setzt die Bundesschiedskommission den Inhalt eines aufgekündigten Gesamtvertrags oder einer gesamtvertraglichen Honorarvereinbarung nach den §§ 342 Abs. 2b und 342b Abs. 4 für höchstens drei Monate – gerechnet vom Tage der Entscheidung – fest. Dieser Antrag kann gestellt werden, wenn sechs Wochen vor Ablauf der Geltungsdauer des Gesamtvertrags oder der gesamtvertraglichen Honorarvereinbarung ein neuer Gesamtvertrag oder eine neue gesamtvertragliche Honorarvereinbarung nicht geschlossen wurde und wenn die Geltungsdauer des aufgekündigten Gesamtvertrags oder der gesamtvertraglichen Honorarvereinbarung noch nicht abgelaufen ist. Der Inhalt des festgesetzten Gesamtvertrags oder der gesamtvertraglichen Honorarvereinbarung ist vom Dachverband im Internet zu veröffentlichen.
@@ -6588,17 +6588,17 @@ sind beendet, wenn der Dachverband innerhalb von sechs Monaten ab der Übernahme
 § 348g. Die Vertragspartner nach diesem Abschnitt sind verpflichtet, spätestens ab 1. Jänner 2004 die für die Versicherten (Angehörigen) erbrachten Leistungen mit den Versicherungsträgern nach einheitlichen Grundsätzen elektronisch abzurechnen. Der Dachverband hat diese Grundsätze im übertragenen Wirkungsbereich festzusetzen und im Internet kundzumachen. Bei der Festsetzung der Grundsätze unterliegt er den Weisungen des Bundesministers für Gesundheit.
 
 ## § 349
-<!-- {"label":"§ 349","id":"NOR40242776","since":"2022-03-19","amended_by":"BGBl. I Nr. 32/2022"} -->
+<!-- {"label":"§ 349","id":"NOR40257527","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **ABSCHNITT IV**
 **Beziehungen der Träger der Sozialversicherung (des Dachverbandes) zu anderen Vertragspartnerinnen und Vertragspartnern**
 **Gesamtverträge.**
 § 349. (1) Die Beziehungen zwischen den Trägern der Krankenversicherung und den freiberuflich tätigen Dentisten werden durch Gesamtverträge geregelt. Hiebei finden die Bestimmungen der § 340 Abs. 1, 341 bis 343a und 343c mit der Maßgabe sinngemäß Anwendung, daß an die Stelle der Ärztekammern die Österreichische Zahnärztekammer tritt.
-(2) Die Beziehungen zwischen den Trägern der Krankenversicherung und den freiberuflich tätigen klinischen Psychologen bzw. den freiberuflich tätigen Psychotherapeuten werden durch je einen Gesamtvertrag mit beruflichen Interessenvertretungen der klinischen Psychologen, deren Leistungsfähigkeit bezüglich der psychosozialen Versorgung unter Bedachtnahme auf ein Gutachten des Psychologenbeirates (§ 42 Z 1 des Psychologengesetzes 2013), sowie beruflichen Interessenvertretungen der Psychotherapeuten, deren Leistungsfähigkeit bezüglich der psychosozialen Versorgung unter Bedachtnahme auf ein Gutachten des Psychotherapiebeirates (§ 21 Abs. 1 Z 9 des Psychotherapiegesetzes) vom Bundesminister für Gesundheit, Sport und Konsumentenschutz mit Bescheid festgestellt worden ist, geregelt. Hiebei sind die §§ 341, 342 Abs. 1 bis 2a und 343 Abs. 1 bis 3 so anzuwenden, dass an die Stelle der Träger der Krankenversicherung der Dachverband und an die Stelle der Ärztekammer die jeweilige freiwillige berufliche Interessenvertretung tritt. Stehen keine Gesamtverträge in Geltung, können für die Träger der Krankenversicherung vom Dachverband Einzelverträge mit freiberuflich tätigen klinischen Psychologen bzw. mit freiberuflich tätigen Psychotherapeuten nach einheitlichen Grundsätzen abgeschlossen werden. Diese Einzelverträge bedürfen der Zustimmung des Trägers der Krankenversicherung, für den sie abgeschlossen werden.
+(2) Die Beziehungen zwischen den Trägern der Krankenversicherung und den zur selbständigen Berufsausübung berechtigten klinischen Psychologen bzw. den zur selbständigen Ausübung berechtigten Psychotherapeuten können durch je einen Gesamtvertrag mit beruflichen Interessenvertretungen der klinischen Psychologen, deren Leistungsfähigkeit bezüglich der psychosozialen Versorgung unter Bedachtnahme auf ein Gutachten des Psychologenbeirates (§ 42 Z 1 des Psychologengesetzes 2013), sowie beruflichen Interessenvertretungen der Psychotherapeuten, deren Leistungsfähigkeit bezüglich der psychosozialen Versorgung unter Bedachtnahme auf ein Gutachten des Psychotherapiebeirates (§ 21 Abs. 1 Z 9 des Psychotherapiegesetzes) vom Bundesminister für Arbeit, Gesundheit und Soziales mit Bescheid festgestellt worden ist, geregelt werden. Hiebei sind die §§ 341, 342 Abs. 1 bis 2a und 343 Abs. 1 bis 3 so anzuwenden, dass an die Stelle der Träger der Krankenversicherung der Dachverband und an die Stelle der Ärztekammer die jeweilige freiwillige berufliche Interessenvertretung tritt.
 (2a) Die Beziehungen zwischen den Trägern der Krankenversicherung und den in § 149 Abs. 3 genannten Krankenanstalten werden durch Gesamtverträge geregelt, die für diese Krankenanstalten von der in Betracht kommenden gesetzlichen Interessenvertretung abzuschließen sind.
 (2b) Die Beziehungen zwischen den Trägern der Krankenversicherung und jenen Krankenanstalten, die ambulante Untersuchungen mit Großgeräten im Sinne des von der Bundes-Zielsteuerungskommission im Rahmen des Österreichischen Strukturplans Gesundheit (ÖSG) beschlossenen Großgeräteplanes in der jeweils geltenden Fassung durchführen, werden hinsichtlich dieser Leistungen durch Gesamtverträge geregelt. Diese Gesamtverträge, welche die in § 342 Abs. 1 aufgezählten Gegenstände in sinngemäßer Anwendung zu regeln haben, werden für die genannten Krankenanstalten von der in Betracht kommenden gesetzlichen Interessenvertretung abgeschlossen. § 342 Abs. 2a ist sinngemäß anzuwenden.
 (2c) Die Beziehungen zwischen den Trägern der Krankenversicherung und Krankenanstalten nach § 2 Abs. 1 Z 5 KAKuG können hinsichtlich bestimmter medizinischer Sonderfächer oder Teile dieser durch Gesamtverträge geregelt werden. Abs. 2b letzter und vorletzter Satz sind anzuwenden.
-(3) Die Beziehungen zwischen den Sozialversicherungsträgern und anderen Vertragspartnern/Vertragspartnerinnen als Ärzten/Ärztinnen, Zahnärzten/Zahnärztinnen, Gruppenpraxen, Dentisten/Dentistinnen, Apothekern/Apothekerinnen, freiberuflich tätigen klinischen Psychologen/Psychologinnen bzw. freiberuflich tätigen Psychotherapeuten/Psychotherapeutinnen und Krankenanstalten können durch Gesamtverträge geregelt werden. Hiebei finden die Bestimmungen des § 341 mit der Maßgabe sinngemäß Anwendung, daß an die Stelle der Ärztekammer die zuständige gesetzliche berufliche Vertretung tritt. § 342 Abs. 2a ist sinngemäß anzuwenden.
+(3) Die Beziehungen zwischen den Sozialversicherungsträgern und anderen Vertragspartnern/Vertragspartnerinnen als Ärzten/Ärztinnen, Zahnärzten/Zahnärztinnen, Gruppenpraxen, Dentisten/Dentistinnen, Apothekern/Apothekerinnen und Krankenanstalten können durch Gesamtverträge geregelt werden. Hiebei finden die Bestimmungen des § 341 mit der Maßgabe sinngemäß Anwendung, daß an die Stelle der Ärztekammer die zuständige gesetzliche berufliche Vertretung tritt. § 342 Abs. 2a ist sinngemäß anzuwenden.
 (4) Sieht ein gemäß Abs. 3 abgeschlossener Gesamtvertrag vor, daß ohne Abschluß von Einzelverträgen die im Gesamtvertrag angeführten Verbandsangehörigen die Sachleistungen für Rechnung der Träger der Krankenversicherung zu erbringen haben, dann regelt der Gesamtvertrag selbst mit verbindlicher Wirkung die Beziehungen zwischen den Verbandsangehörigen und den Versicherungsträgern.
 (5) Bei den Vereinbarungen über die Vergütungen der Tätigkeiten sind die im Rahmen der Planung der Gesundheitsversorgungsstruktur beschlossenen Qualitätsvorgaben einzubeziehen.
 
@@ -6609,7 +6609,7 @@ sind beendet, wenn der Dachverband innerhalb von sechs Monaten ab der Übernahme
 § 349a. Die Vertragspartner nach diesem Abschnitt sind verpflichtet, spätestens ab 1. Jänner 2004 die für die Versicherten (Angehörigen) erbrachten Leistungen mit den Versicherungsträgern nach einheitlichen Grundsätzen elektronisch abzurechnen. Der Dachverband hat diese Grundsätze im übertragenen Wirkungsbereich festzusetzen und im Internet kundzumachen. Bei der Festsetzung der Grundsätze unterliegt er den Weisungen des Bundesministers für Gesundheit.
 
 ## § 350
-<!-- {"label":"§ 350","id":"NOR40242771","since":"2022-03-19","amended_by":"BGBl. I Nr. 30/2022"} -->
+<!-- {"label":"§ 350","id":"NOR40259100","since":"2024-01-01","amended_by":"BGBl. I Nr. 200/2023"} -->
 
 **Abgabe von Heilmitteln.**
 § 350. (1) Heilmittel (§ 136) und Heilbehelfe (§ 137) usw. dürfen für Rechnung der Krankenversicherungsträger von Apothekern und Hausapotheken führenden Ärzten nur unter folgenden Voraussetzungen abgegeben werden:
@@ -6649,7 +6649,7 @@ sind beendet, wenn der Dachverband innerhalb von sechs Monaten ab der Übernahme
 (4) Zur Abgeltung der Ersatzansprüche nach Abs. 3 kann unter Bedachtnahme auf die Zahl der in Betracht kommenden Fälle und auf die Höhe der durchschnittlichen Kosten der medizinischen Gutachten die Zahlung von Pauschalbeträgen vereinbart werden.
 
 ## § 351c
-<!-- {"label":"§ 351c","id":"NOR40243308","since":"2022-04-09","amended_by":"BGBl. I Nr. 42/2022"} -->
+<!-- {"label":"§ 351c","id":"NOR40259101","since":"2024-01-01","amended_by":"BGBl. I Nr. 200/2023"} -->
 
 **Abschnitt V**
 **Erstattungskodex**
@@ -7474,7 +7474,7 @@ nur dann fassen, wenn ein Bedarf für das jeweilige Bauvorhaben besteht. Die Bed
 § 441g. Zwei in einer gemeinsamen Sitzung der Vorsitzenden der Betriebsvertretungen aller Versicherungsträger aus ihrer Mitte mit einfacher Mehrheit der gültig abgegebenen Stimmen gewählte Vertreter/innen sind an den Sitzungen der Konferenz und der Hauptversammlung mit beratender Stimme teilnahmeberechtigt. § 436 ist entsprechend anzuwenden.
 
 ## § 443
-<!-- {"label":"§ 443","id":"NOR40211169","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 443","id":"NOR40259102","since":"2024-01-01","amended_by":"BGBl. I Nr. 200/2023"} -->
 
 **ABSCHNITT V.**
 **Vermögensverwaltung.**
@@ -7652,7 +7652,7 @@ Diese Vorweganteile sind jeweils zur Hälfte von den Mitteln nach Abs. 3 Z 3 und
 (18) Die Bundesministerin für Arbeit, Soziales, Gesundheit und Konsumentenschutz setzt mit Verordnung für das Jahr 2020 und die folgenden Jahre jene Beträge und Aufteilungsschlüssel der §§ 149 und 447f fest, wie sie in Folge der Strukturreform der Sozialversicherungsträger durch das Bundesgesetz BGBl. I Nr. 100/2018 und der sich daraus ergebenden Zuordnung von Versichertengruppen, insbesondere im Zusammenhang mit der Auflösung der Betriebskrankenkassen, neu zu berechnen sind. In der Verordnung ist festzulegen, dass die Hälfte der nach § 1a GSBG an die Sozialversicherungsanstalt der Selbständigen zugewiesenen Beihilfe für die Beiträge der Träger der Sozialversicherung zur Krankenanstaltenfinanzierung zu widmen ist, wobei gleichzeitig eine Entlastung der Österreichischen Gesundheitskasse um diese Summe zu erfolgen hat.
 
 ## § 447g
-<!-- {"label":"§ 447g","id":"NOR40211174","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 447g","id":"NOR40259078","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Gesundheitsförderungsfonds nach § 9 des Gesundheits-Zielsteuerungsgesetzes – G-ZG**
 § 447g. (1) Die Sozialversicherungsträger als Träger der Krankenversicherung haben sich an den in den jeweiligen Landesgesundheitsfonds nach § 9 G-ZG eingerichteten Gesundheitsförderungsfonds zu beteiligen.
@@ -11402,7 +11402,7 @@ Nach Vorliegen der Information nach Z 2 hat der Bundesminister für Arbeit, Sozi
 § 704. Die §§ 31 Abs. 5 Z 20, 100 Abs. 3, 222 Abs. 1 Z 2 lit. c und d sowie Abs. 2 Z 2 lit. c und d, 253e Abs. 1 und 7, 270a, 276e, 300 Abs. 1 und 3, 302 Abs. 1 Z 1b, 303, 307a Abs. 2 und 5, 354 Z 5 und 6, 366 Abs. 4 und 368a sowie die Überschriften zu den §§ 253e, 270a und 276e in der Fassung des Bundesgesetzes BGBl. I Nr. 38/2017 treten rückwirkend mit 1. Jänner 2017 in Kraft.
 
 ## § 705
-<!-- {"label":"§ 705","id":"NOR40235425","since":"2021-07-01","amended_by":"BGBl. I Nr. 114/2021"} -->
+<!-- {"label":"§ 705","id":"NOR40259103","since":"2024-01-01","amended_by":"BGBl. I Nr. 200/2023"} -->
 
 **Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 49/2017**
 § 705. (1) Es treten in Kraft:
@@ -12236,7 +12236,7 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 (3) Die beruflichen und gesetzlichen Interessenvertretungen der Leistungserbringer/innen nach § 741 Abs. 4 in der am 30. Juni 2023 geltenden Fassung sind ab 1. Juli 2023 berechtigt, über Produkte, welche den Bedarf der Leistungserbringer/innen übersteigen, zugunsten der Bundesländer, der Bundesministerien und sonstiger Bundeseinrichtungen, der Sozialversicherungsträger oder anderer Einrichtungen unentgeltlich zu verfügen. Die Interessenvertretungen haben die Österreichische Gesundheitskasse über die getroffenen Verfügungen zu informieren.
 
 ## § 786
-<!-- {"label":"§ 786","id":"NOR40253556","since":"2023-07-01","amended_by":"BGBl. I Nr. 69/2023"} -->
+<!-- {"label":"§ 786","id":"NOR40259025","since":"2024-01-01","amended_by":"BGBl. I Nr. 189/2023"} -->
 
 **Schlussbestimmungen zu Art. 4 des Bundesgesetzes BGBl. I Nr. 69/2023**
 § 786. (1) § 742 Abs. 1 in der Fassung der Z 2 des Bundesgesetzes BGBl. I Nr. 69/2023 tritt rückwirkend mit 5. Mai 2023 in Kraft und mit Ablauf des 30. Juni 2023 außer Kraft.
@@ -12284,14 +12284,14 @@ Zum Gesamtpensionseinkommen zählen auch die Ruhe- und Versorgungsbezüge nach d
 (6) (Verfassungsbestimmung) Die Anpassung für das Kalenderjahr 2024 von Leistungen, die vom Sonderpensionenbegrenzungsgesetz, BGBl. I Nr. 46/2014, erfasst sind, darf die Erhöhung nach Abs. 1 unter Heranziehung des Gesamtpensionseinkommens (Abs. 2) und unter Berücksichtigung des Abs. 3 nicht überschreiten. Umfasst sind jedenfalls jene auf landesgesetzlichen Regelungen basierenden Leistungen, für die nach § 10 Abs. 6 BezBegrBVG, BGBl. I Nr. 64/1997, eine Befugnis zur Festlegung eines Sicherungsbeitrages besteht.
 
 ## § 791
-<!-- {"label":"§ 791","id":"NOR40257528","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
+<!-- {"label":"§ 791","id":"NOR40259109","since":"2024-01-01","amended_by":"BGBl. I Nr. 200/2023"} -->
 
 **Schlussbestimmungen zu Art. 28 des Bundesgesetzes BGBl. I Nr. 152/2023**
 § 791. (1) Die §§ 135 Abs. 1 Z 2 sowie 349 Abs. 2 und 3 in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2023 treten mit 1. Jänner 2024 in Kraft.
 (2) Die Auswirkungen der Gleichstellung der klinisch-psychologischen Behandlung mit der ärztlichen Hilfe nach § 135 Abs. 1 Z 2 ASVG, § 91 Abs. 1 Z 2 GSVG, § 85 Abs. 1 Z 2 BSVG und § 63 Abs. 1 Z 2 BKUVG auf die Versorgung der Versicherten und ihrer anspruchsberechtigten Angehörigen sind laufend durch die Gesundheit Österreich GmbH zu evaluieren. Diese hat dem Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz bis 30. September 2025 einen Evaluierungsbericht vorzulegen.
 
 ## § 792
-<!-- {"label":"§ 792","id":"NOR40257529","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
+<!-- {"label":"§ 792","id":"NOR40259110","since":"2024-01-01","amended_by":"BGBl. I Nr. 200/2023"} -->
 
 **Schlussbestimmung zum Bundesgesetz BGBl. I Nr. 152/2023**
 § 792. § 49 Abs. 3 Z 11 lit. d, Z 16, Z 16a und Abs. 9 Z 2 und 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 152/2023 tritt mit 1. Jänner 2024 in Kraft.
