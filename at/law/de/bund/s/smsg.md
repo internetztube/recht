@@ -137,6 +137,16 @@ language_status: "official"
 § 9. (1) Soweit in anderen Rechtsvorschriften auf die Bundesämter für Soziales und Behindertenwesen oder auf ein bestimmtes Bundesamt für Soziales und Behindertenwesen Bezug genommen wird, gilt dies als Bezugnahme auf das Bundesamt für Soziales und Behindertenwesen im Sinne dieses Bundesgesetzes. Soweit in anderen Bundesgesetzen die Bezeichnung „Bundessozialamt“ in der jeweiligen Endungsform oder „BSB“ enthalten ist, tritt an deren Stelle die Bezeichnung „Sozialministeriumservice“.
 (2) Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
 
+## § 10
+<!-- {"label":"§ 10","id":"NOR40254061","since":"2024-01-01","amended_by":"BGBl. I Nr. 76/2023"} -->
+
+Vorbereitung der Marktüberwachung
+§ 10. Organisatorische und personelle Maßnahmen im Zusammenhang mit der Vorbereitung der Marktüberwachung können durch das Sozialministeriumservice bereits ab 1. Jänner 2024 durchgeführt werden. Insbesondere umfasst dies:
+- 1. Aufnahme und Schulung des erforderlichen Personals;
+- 2. Sachaufwendungen;
+- 3. Beschaffung der notwendigen Räumlichkeiten;
+- 4. Öffentlichkeitsarbeit.
+
 ## § 11
 <!-- {"label":"§ 11","id":"NOR40254059","since":"2023-07-20","amended_by":"BGBl. I Nr. 76/2023"} -->
 
