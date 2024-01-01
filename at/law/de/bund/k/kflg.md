@@ -54,13 +54,13 @@ language_status: "official"
 (6) Außerhalb der Antragsfrist eingebrachte Anträge sind zurückzuweisen. Die Aufsichtsbehörde kann jedoch unter Berücksichtigung der Fristen des § 5 Abs. 5 verspätete Anträge zulassen, sofern dies auf Umstände zurückzuführen ist, die der Konzessionswerber nicht abwenden konnte, und denen er auch nicht abzuhelfen vermochte.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40147461","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 3","id":"NOR40259179","since":"2024-01-01","amended_by":"BGBl. I Nr. 203/2023"} -->
 
 **Aufsichtsbehörden**
 § 3. (1) Zur Erteilung der in § 1 vorgesehenen Konzession ist der Landeshauptmann bzw. die Landeshauptfrau zuständig. Der Antrag auf Erteilung der in § 1 vorgesehenen Konzession für Kraftfahrlinien, die sich über zwei oder mehrere Bundesländer erstrecken, ist nach Wahl des Unternehmens beim Landeshauptmann bzw. bei der Landeshauptfrau jenes Bundeslandes einzubringen, in dem sich der Anfangs- oder der Endpunkt der Kraftfahrlinie befindet. Die Zuständigkeit bleibt auf die Dauer der erteilten Konzession unverändert.
-(2) Hinsichtlich grenzüberschreitender Kraftfahrlinien ist der Bundesminister bzw. die Bundesministerin für Verkehr, Innovation und Technologie zur Erteilung der in § 1 vorgesehenen Konzession (Genehmigung) zuständig.
+(2) Hinsichtlich grenzüberschreitender Kraftfahrlinien ist der Bundesminister bzw. die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie zur Erteilung der in § 1 vorgesehenen Konzession (Genehmigung) zuständig.
 (3) In jedem Fall ist der Landeshauptmann bzw. die Landeshauptfrau des betreffenden Bundeslandes für die Feststellung, ob die Straßen, über die eine Kraftfahrlinie geführt werden soll, sich aus Gründen der Verkehrssicherheit oder wegen ihres Bauzustandes für diesen Verkehr eignen (§ 7 Abs. 1 Z 4 lit. a) und zur Erteilung der Genehmigung zur Festsetzung, Verlegung und Auflassung der Haltestellen zuständig.
-(4) Der Landeshauptmann bzw. die Landeshauptfrau haben dem Bundesministerium für Verkehr, Innovation und Technologie gemäß Artikel 26 Abs. 1 lit. b und c der Verordnung (EG) Nr. 1071/2009 und gemäß Artikel 28 Abs. 4 der Verordnung (EG) Nr. 1073/2009 hinsichtlich der in ihren Kompetenzbereich fallenden Kraftfahrlinienunternehmen folgende Meldungen zu übermitteln:
+(4) Der Landeshauptmann bzw. die Landeshauptfrau haben dem Bundesministerium für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie gemäß Artikel 26 Abs. 1 lit. b und c der Verordnung (EG) Nr. 1071/2009 und gemäß Artikel 28 Abs. 4 der Verordnung (EG) Nr. 1073/2009 hinsichtlich der in ihren Kompetenzbereich fallenden Kraftfahrlinienunternehmen folgende Meldungen zu übermitteln:
 - a) die Anzahl der erteilten und entzogenen Zulassungen zum Beruf des Personenkraftverkehrsunternehmers sowie die Angabe der Gründe, die zu dieser Entscheidung geführt haben, aufgeschlüsselt nach Jahr und Art, und
 - b) die Anzahl der Erklärungen, dass ein Verkehrsleiter ungeeignet ist, die Verkehrstätigkeiten eines Unternehmens zu leiten sowie die Angabe der Gründe, die zu dieser Entscheidung geführt haben, aufgeschlüsselt nach Jahr und Art, und
 - c) die Anzahl der jedes Jahr ausgestellten Bescheinigungen über die fachliche Eignung, und
@@ -78,10 +78,10 @@ language_status: "official"
 - 3. der wechselseitige Entfall nationaler Gebühren und Abgaben für die Erteilung von Konzessionen und mit diesen in Zusammenhang stehenden Bewilligungen.
 
 ## § 4a
-<!-- {"label":"§ 4a","id":"NOR40204073","since":"2018-05-25","amended_by":"BGBl. I Nr. 37/2018"} -->
+<!-- {"label":"§ 4a","id":"NOR40259180","since":"2024-01-01","amended_by":"BGBl. I Nr. 203/2023"} -->
 
 **Verkehrsunternehmensregister**
-§ 4a. (1) Der Bundesminister bzw. die Bundesministerin für Verkehr, Innovation und Technologie hat bei der Bundesrechenzentrum GmbH ein automationsunterstütztes zentrales Verkehrsunternehmensregister im Sinne des Artikels 16 Verordnung (EG) Nr. 1071/2009 zu führen. Im Register werden die im Inland zum Beruf des Personenkraftverkehrsunternehmers zugelassenen Unternehmen erfasst. Das Register wird zur Speicherung von Daten geführt, die erforderlich sind, um feststellen zu können, welche Personenkraftverkehrsunternehmen über eine Konzession verfügen, welche Verkehrsleiter oder rechtlichen Vertreter für diese Unternehmen bestellt wurden, über welche Art der Konzession diese Unternehmen verfügen, gegebenenfalls die laufende Nummer der Gemeinschaftslizenz und der beglaubigten Kopien. Weiters sind in dem Register auch die Anzahl, Kategorie und Art der schwerwiegenden Verstöße gemäß § 9 Abs. 2 und die Namen der Personen, die für ungeeignet erklärt wurden, die Verkehrstätigkeiten eines Unternehmens zu leiten, zu erfassen.
+§ 4a. (1) Der Bundesminister bzw. die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat bei der Bundesrechenzentrum GmbH ein automationsunterstütztes zentrales Verkehrsunternehmensregister im Sinne des Artikels 16 Verordnung (EG) Nr. 1071/2009 zu führen. Im Register werden die im Inland zum Beruf des Personenkraftverkehrsunternehmers zugelassenen Unternehmen erfasst. Das Register wird zur Speicherung von Daten geführt, die erforderlich sind, um feststellen zu können, welche Personenkraftverkehrsunternehmen über eine Konzession verfügen, welche Verkehrsleiter oder rechtlichen Vertreter für diese Unternehmen bestellt wurden, über welche Art der Konzession diese Unternehmen verfügen, gegebenenfalls die laufende Nummer der Gemeinschaftslizenz und der beglaubigten Kopien. Weiters sind in dem Register auch die Anzahl, Kategorie und Art der schwerwiegenden Verstöße gemäß § 9 Abs. 2 und die Namen der Personen, die für ungeeignet erklärt wurden, die Verkehrstätigkeiten eines Unternehmens zu leiten, zu erfassen.
 (2) Die zuständige Aufsichtsbehörde (§ 3 Abs. 1 und 2) sowie die zuständigen Verwaltungsstrafbehörden (§ 47 Abs. 1 bis 5) haben die erforderlichen Daten online über eine gesicherte Datenverbindung an die Bundesrechenzentrum GmbH zu übermitteln.
 (3) Folgende Daten sind gemäß Artikel 16 Abs. 2 Verordnung (EG) Nr. 1071/2009 in das Verkehrsunternehmensregister einzutragen:
 - 1. Name und Rechtsform des Unternehmens;
@@ -101,7 +101,7 @@ language_status: "official"
 (7) Die Daten gemäß Abs. 3 Z 1 bis 4 sind öffentlich zugänglich.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40147462","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 5","id":"NOR40259181","since":"2024-01-01","amended_by":"BGBl. I Nr. 203/2023"} -->
 
 **Abschnitt II**
 **Bestimmungen über Berechtigungen**
@@ -109,7 +109,7 @@ language_status: "official"
 § 5. (1) Vor der Entscheidung über die Erteilung einer Berechtigung (Konzession oder Genehmigung) sind bei sonstiger Nichtigkeit (§ 68 Abs. 4 Z 4 Allgemeines Verwaltungsverfahrensgesetz 1991 AVG, BGBl. Nr. 51) zu hören:
 - 1. jene Unternehmen des öffentlichen Eisenbahnverkehrs und jene Kraftfahrlinienunternehmen, in deren Verkehrsbereich (§ 14) die beantragte Kraftfahrlinie ganz oder teilweise fällt,
 - 2. die Landeshauptmänner bzw. die Landeshauptfrauen, wenn es sich um eine Kraftfahrlinie handelt, die sich über zwei oder mehrere Bundesländer erstreckt (§ 3 Abs. 1),
-- 3. die Landeshauptmänner bzw. die Landeshauptfrauen, wenn der Bundesminister bzw. die Bundesministerin für Verkehr, Innovation und Technologie zur Erteilung der Berechtigung zuständig ist (§ 3 Abs. 2), und es sich nicht um eine grenzüberschreitende Kraftfahrlinie handelt, für die im betreffenden Bundesland keine Haltestelle vorgesehen ist,
+- 3. die Landeshauptmänner bzw. die Landeshauptfrauen, wenn der Bundesminister bzw. die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie zur Erteilung der Berechtigung zuständig ist (§ 3 Abs. 2), und es sich nicht um eine grenzüberschreitende Kraftfahrlinie handelt, für die im betreffenden Bundesland keine Haltestelle vorgesehen ist,
 - 4. die Gemeinden, in deren Gebiet einer der beiden Endpunkte der beantragten Kraftfahrlinie liegt,
 - 5. die Gemeinden, über deren Gebiet die Linie geführt wird, sofern es sich nicht um eine grenzüberschreitende Kraftfahrlinie handelt, für die auf dem Gemeindegebiet keine Haltestelle vorgesehen ist,
 - 6. die Wirtschaftskammern,
@@ -158,10 +158,10 @@ ist von der Aufsichtsbehörde (§ 3 Abs. 1 und 2) zu prüfen und die Zulassung z
 (3) Kommt die Aufsichtsbehörde zu dem Schluss, dass das Unternehmen (§ 1 Abs. 2 Z 2) eine oder mehrere Voraussetzungen des Abs. 1 trotz angemessener Fristsetzungen für die Behebung dieses vorschriftswidrigen Zustandes nicht mehr erfüllt, so hat sie die gemäß Abs. 1 erteilte Genehmigung zu entziehen und die Berechtigung zum Betrieb einer Kraftfahrlinie zu widerrufen (§ 25).
 
 ## § 8a
-<!-- {"label":"§ 8a","id":"NOR40147484","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 8a","id":"NOR40259182","since":"2024-01-01","amended_by":"BGBl. I Nr. 203/2023"} -->
 
 **Gemeinschaftslizenz**
-§ 8a. (1) Die Gemeinschaftslizenz und die beglaubigten Kopien gemäß Art. 4 der Verordnung (EG) Nr. 1073/2009 entsprechen dem Muster in Anhang II dieser Verordnung. Die Gestaltung der Gemeinschaftslizenz ist durch Verordnung des Bundesministers bzw. der Bundesministerin für Verkehr, Innovation und Technologie festzulegen.
+§ 8a. (1) Die Gemeinschaftslizenz und die beglaubigten Kopien gemäß Art. 4 der Verordnung (EG) Nr. 1073/2009 entsprechen dem Muster in Anhang II dieser Verordnung. Die Gestaltung der Gemeinschaftslizenz ist durch Verordnung des Bundesministers bzw. der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie festzulegen.
 (2) Die Seriennummern der Gemeinschaftslizenz und der beglaubigten Kopien, die gemäß § 4a Abs. 3 in das Verkehrsunternehmensregister einzutragen sind, müssen aus lateinischen Buchstaben und arabischen Ziffern bestehen. Die Seriennummer muss mit den Buchstaben „AT“, danach einem Bindestrich gefolgt von einem oder zwei Buchstaben als Bezeichnung der Behörde, die die Gemeinschaftslizenz oder die beglaubigte Kopie ausgibt, beginnen. Auf die Bezeichnung der Behörde haben ein Bindestrich, der Buchstabe „P“, ein Bindestrich, die letzten beiden Stellen der Jahreszahl des Ausgabejahres der Gemeinschaftslizenz, ein weiterer Bindestrich und danach eine fortlaufende Ausgabenummer, bezogen auf das Ausgabejahr, als vierstellige Zahl zu folgen; im Fall einer beglaubigten Kopie ist zusätzlich nach einem weiteren Bindestrich die Nummer der Kopie als vierstellige Zahl anzufügen. Leerstellen in der Seriennummer sind nicht zulässig; die Ausgabenummern und die Nummern der Kopien sind nach dem Muster „0001“ bis „9999“ auszuführen.
 (3) Als Bezeichnung der Behörde (Abs. 2) sind folgende Buchstaben zu verwenden:
 - - für den Landeshauptmann bzw. die Landeshauptfrau von Burgenland: B
@@ -173,7 +173,7 @@ ist von der Aufsichtsbehörde (§ 3 Abs. 1 und 2) zu prüfen und die Zulassung z
 - - für den Landeshauptmann bzw. die Landeshauptfrau von Tirol: T
 - - für den Landeshauptmann bzw. die Landeshauptfrau von Vorarlberg: V
 - - für den Landeshauptmann bzw. die Landeshauptfrau von Wien: W
-- - für den Bundesminister bzw. die Bundesministerin für Verkehr, Innovation und Technologie: M.
+- - für den Bundesminister bzw. die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie: M.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40147465","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
@@ -193,18 +193,17 @@ rechtskräftig bestraft wurde.
 - 3. die Bezirksverwaltungsbehörden und die Landespolizeidirektionen, soweit diese zugleich Sicherheitsbehörde erster Instanz sind, nach Z 3 lit. b.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40147466","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 10","id":"NOR40259183","since":"2024-01-01","amended_by":"BGBl. I Nr. 203/2023"} -->
 
 **Fachliche Eignung, Bescheinigung über deren Nachweis, Prüfungskommissionen**
 § 10. (1) Die Voraussetzung der fachlichen Eignung (§ 7 Abs. 1 Z 1) ist der Aufsichtsbehörde durch die Bescheinigung über die Ablegung einer Prüfung vor einer Prüfungskommission nachzuweisen. Die Prüfungskommission hat über Antrag auf Grund vorgelegter Zeugnisse Bewerber von Prüfungen aus Sachgebieten zu befreien, die vom Prüfungsstoff ihres Universitätsstudiums oder vom Prüfungsstoff ihres Abschlusses von Fachhochschulen oder ihrer Reifeprüfung an einer berufsbildenden höheren Schule oder auf Grund sonstiger Prüfungszeugnisse umfasst waren.
-(2) Nach Bestehen der Prüfung stellt die Prüfungskommission gemäß Anhang III der Verordnung (EG) Nr. 1071/2009 eine Bescheinigung über die fachliche Eignung für den Personenkraftverkehr aus. Die Gestaltung der Gemeinschaftslizenz ist durch Verordnung des Bundesministers bzw. der Bundesministerin für Verkehr, Innovation und Technologie festzulegen.
+(2) Nach Bestehen der Prüfung stellt die Prüfungskommission gemäß Anhang III der Verordnung (EG) Nr. 1071/2009 eine Bescheinigung über die fachliche Eignung für den Personenkraftverkehr aus. Die Gestaltung der Gemeinschaftslizenz ist durch Verordnung des Bundesministers bzw. der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie festzulegen.
 (3) 1. Die Prüfungskommissionen sind vom Landeshauptmann bzw. von der Landeshauptfrau zu bestellen. Sie bestehen aus
   - a) einem geeigneten öffentlich Bediensteten des höheren Dienstes als Vorsitzenden,
   - b) zwei über Vorschlag der Fachgruppe der Autobusunternehmungen berufenen Personenkraftverkehrsunternehmern als Beisitzer sowie
   - c) zwei weiteren beruflich einschlägig tätigen Beisitzern mit juristischer oder betriebswirtschaftlicher Ausbildung, von denen einer über Vorschlag der zuständigen Kammer für Arbeiter und Angestellte zu bestellen ist.
 - 2. Die Vorschläge nach Z 1 lit. b und c sind binnen vier Wochen einzubringen. Werden die Vorschläge nicht innerhalb dieser Frist erstattet, hat der Landeshauptmann bzw. die Landeshauptfrau die jeweilige Bestellung nach Anhörung der säumigen Stelle vorzunehmen.
-(4) (Anm.: aufgehoben durch BGBl. I Nr. 32/2013)
-(5) (Anm.: aufgehoben durch BGBl. I Nr. 32/2013)
+(Anm.: Abs. 4 und 5 aufgehoben durch BGBl. I Nr. 32/2013)
 
 ## § 10a
 <!-- {"label":"§ 10a","id":"NOR40147485","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
@@ -227,14 +226,14 @@ rechtskräftig bestraft wurde.
 § 12. Die Aufsichtsbehörde kann von den Erfordernissen des § 7 Abs. 1 Z 2 erster Satz aus Gründen des öffentlichen Interesses befreien. Staatsangehörige einer Nichtvertragspartei des Europäischen Wirtschaftsraumes sind gegen Nachweis der formellen Reziprozität seitens der zuständigen Behörden ihres Heimatstaates in bezug auf die Einrichtung und den Betrieb eines Kraftfahrlinienunternehmens Inländern gleichgestellt.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40170309","since":"2015-05-28","amended_by":"BGBl. I Nr. 58/2015"} -->
+<!-- {"label":"§ 13","id":"NOR40259184","since":"2024-01-01","amended_by":"BGBl. I Nr. 203/2023"} -->
 
 **Straßeneignung**
 § 13. (1) Die Straßeneignung von Bundesautobahnen und Bundesschnellstraßen (BStG 1971, BGBl. Nr. 286) für den Kraftfahrlinienbetrieb wird unter Berücksichtigung etwaiger Einschränkungen durch die StVO 1960, BGBl. Nr. 159, und durch das KFG 1967, BGBl. Nr. 267, angenommen.
 (2) Sofern keine Verordnung nach § 46 Abs. 2 erlassen wird, ist die Feststellung, ob sich andere Straßen aus Gründen der Verkehrssicherheit oder wegen ihres Bauzustandes für die Befahrung durch eine Kraftfahrlinie eignen (§ 7 Abs. 1 Z 4 lit. a) vom Landeshauptmann bzw. von der Landeshauptfrau unter Einhaltung der Fristen des § 5 Abs. 5 zu treffen. Im Falle des § 23 Abs. 2 ist diese Feststellung auch auf Antrag des Bestellers oder der für diesen tätig werdenden Stelle zu treffen. Ein solcher Antrag kann bereits vor Einleitung eines Vergabeverfahrens eingebracht werden.
 (3) Die Straßeneignung hat während der gesamten Berechtigungsdauer vorzuliegen. Der Landeshauptmann bzw. die Landeshauptfrau kann jederzeit von Amts wegen prüfen, ob sich eine von einer Kraftfahrlinie befahrene Straße auch weiterhin aus Gründen der Verkehrssicherheit oder wegen ihres Bauzustandes für die Befahrung durch die Kraftfahrlinie eignet.
-(4) Hat der Berechtigungsinhaber insbesondere nach Straßenrückbauten oder Straßenumbauten Zweifel, ob die Straßeneignung weiterhin vorliegt, so hat er hievon den Landeshauptmann bzw. die Landeshauptfrau sowie, wenn der Bundesminister bzw. die Bundesministerin für Verkehr, Innovation und Technologie seine Aufsichtsbehörde ist, auch diesen bzw. diese zu verständigen. Der Landeshauptmann bzw. die Landeshauptfrau hat unverzüglich zu prüfen, ob die Straßeneignung weiter vorliegt.
-(5) Stellt der Landeshauptmann bzw. die Landeshauptfrau anlässlich der Prüfung nach Abs. 4 oder 5 fest, dass sich die Straße für die Befahrung durch eine Kraftfahrlinie nicht mehr eignet, so hat er bzw. sie dies bescheidmäßig festzustellen und die Einstellung des Betriebes aller diese Straße benützenden Kraftfahrlinien auf der gesamten Strecke oder für ein Teilstück zu verfügen. Dieser Bescheid ist auch dem Bundesminister bzw. der Bundesministerin für Verkehr, Innovation und Technologie, wenn er bzw. sie Aufsichtsbehörde ist, dem Straßenerhalter und der Straßenaufsichtsbehörde zuzustellen.
+(4) Hat die Berechtigungsinhaberin bzw. der Berechtigungsinhaber insbesondere nach Straßenrückbauten oder Straßenumbauten Zweifel, ob die Straßeneignung weiterhin vorliegt, so hat er hievon den Landeshauptmann bzw. die Landeshauptfrau sowie, wenn der Bundesminister bzw. die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie seine Aufsichtsbehörde ist, auch diesen bzw. diese zu verständigen. Der Landeshauptmann bzw. die Landeshauptfrau hat unverzüglich zu prüfen, ob die Straßeneignung weiter vorliegt.
+(5) Stellt der Landeshauptmann bzw. die Landeshauptfrau anlässlich der Prüfung nach Abs. 4 oder 5 fest, dass sich die Straße für die Befahrung durch eine Kraftfahrlinie nicht mehr eignet, so hat er bzw. sie dies bescheidmäßig festzustellen und die Einstellung des Betriebes aller diese Straße benützenden Kraftfahrlinien auf der gesamten Strecke oder für ein Teilstück zu verfügen. Dieser Bescheid ist auch dem Bundesminister bzw. der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie, wenn er bzw. sie Aufsichtsbehörde ist, dem Straßenerhalter und der Straßenaufsichtsbehörde zuzustellen.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40170310","since":"2015-05-28","amended_by":"BGBl. I Nr. 58/2015"} -->
@@ -430,10 +429,10 @@ zu betreiben (Betriebspflicht);
 (6) Beabsichtigt der Konzessionsinhaber die Anwendung von Beförderungspreisen, die von den in einzelnen Verbundräumen geltenden Beförderungspreisen oder von den Regelbeförderungspreisen abweichen, so hat er diese Beförderungspreise (Besondere Beförderungspreise) vor ihrer Anwendung der Aufsichtsbehörde zur Genehmigung vorzulegen. Die Aufsichtsbehörde hat diese Beförderungspreise insbesondere darauf zu prüfen, ob sie unter Berücksichtigung der wirtschaftlichen Lage des Unternehmens angemessen sind und mit den öffentlichen Verkehrsinteressen und dem Gemeinwohl in Einklang stehen.
 
 ## § 32
-<!-- {"label":"§ 32","id":"NOR40147477","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 32","id":"NOR40259185","since":"2024-01-01","amended_by":"BGBl. I Nr. 203/2023"} -->
 
 **Beförderungsbedingungen**
-§ 32. Die Beförderungsbedingungen sind vor ihrer Anwendung der Aufsichtsbehörde zur Genehmigung vorzulegen, soweit sie für das Unternehmen im Einzelfalle von den Allgemeinen Beförderungsbedingungen (§ 46 Z 4) abweichen (Besondere Beförderungsbedingungen). Diese hat vor ihrer Entscheidung über das betreffende Ansuchen den Bundesminister bzw. die Bundesministerin für Wirtschaft, Familie und Jugend, die zuständige Wirtschaftskammer und die Kammer für Arbeiter und Angestellte sowie allenfalls von den Besonderen Beförderungsbedingungen betroffene in § 5 Abs. 1 Z 1 bezeichnete Verkehrsunternehmen zu hören. Gleiches gilt für Änderungen der Besonderen Beförderungsbedingungen. Die Aufsichtsbehörde kann überdies eine Änderung der Besonderen Beförderungsbedingungen verlangen, wenn sich die für ihre Genehmigung maßgeblichen Umstände wesentlich geändert haben.
+§ 32. Die Beförderungsbedingungen sind vor ihrer Anwendung der Aufsichtsbehörde zur Genehmigung vorzulegen, soweit sie für das Unternehmen im Einzelfalle von den Allgemeinen Beförderungsbedingungen (§ 46 Z 4) abweichen (Besondere Beförderungsbedingungen). Diese hat vor ihrer Entscheidung über das betreffende Ansuchen den Bundesminister bzw. die Bundesministerin für Arbeit und Wirtschaft, die zuständige Wirtschaftskammer und die Kammer für Arbeiter und Angestellte sowie allenfalls von den Besonderen Beförderungsbedingungen betroffene in § 5 Abs. 1 Z 1 bezeichnete Verkehrsunternehmen zu hören. Gleiches gilt für Änderungen der Besonderen Beförderungsbedingungen. Die Aufsichtsbehörde kann überdies eine Änderung der Besonderen Beförderungsbedingungen verlangen, wenn sich die für ihre Genehmigung maßgeblichen Umstände wesentlich geändert haben.
 
 ## § 32a
 <!-- {"label":"§ 32a","id":"NOR40170322","since":"2015-05-28","amended_by":"BGBl. I Nr. 61/2015"} -->
@@ -454,39 +453,41 @@ zu betreiben (Betriebspflicht);
 (7) Die Bestimmungen des § 32a sowie § 32b Abs. 1, 3 und 6 gelten sinngemäß auch für Reisevermittler, Reiseveranstalter, Fahrscheinverkäufer und Busbahnhofbetreiber gemäß Artikel 3 lit. g, h, i und o der Verordnung (EU) Nr. 181/2011.
 
 ## § 33
-<!-- {"label":"§ 33","id":"NOR40213117","since":"2019-03-07","amended_by":"BGBl. I Nr. 17/2019"} -->
+<!-- {"label":"§ 33","id":"NOR40259186","since":"2024-01-01","amended_by":"BGBl. I Nr. 203/2023"} -->
 
 **Haltestellengenehmigung**
-§ 33. (1) Die Festsetzung sowie die Verlegung von Haltestellen wird über Antrag des Berechtigungsinhabers vom Landeshauptmann bzw. von der Landeshauptfrau auf Grund einer mit einem Lokalaugenschein verbundenen mündlichen Verhandlung bescheidmäßig genehmigt. Zu dieser Verhandlung sind insbesondere der Unternehmer, der Straßenbaulastträger, die Straßenaufsichtsbehörde, die Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, auch die Landespolizeidirektion, und die Gemeinde zu laden. Die Auflassung einer Haltestelle kann sowohl über Antrag des Berechtigungsinhabers als auch erforderlichenfalls von Amts wegen vorgenommen werden. Die Durchführung einer mündlichen mit einem Lokalaugenschein verbundenen Verhandlung ist diesfalls nicht erforderlich.
+§ 33. (1) Die Festsetzung sowie die Verlegung von Haltestellen wird über Antrag des Berechtigungsinhabers vom Landeshauptmann bzw. von der Landeshauptfrau auf Grund einer mit einem Lokalaugenschein verbundenen mündlichen Verhandlung insbesondere hinsichtlich der Sicherheit der Fahrgäste und der Verkehrssicherheit überprüft und bescheidmäßig genehmigt. Zu dieser Verhandlung sind insbesondere der Unternehmer, der Straßenbaulastträger, die Straßenaufsichtsbehörde, die Bezirksverwaltungsbehörde, im Gebiet einer Gemeinde, für das die Landespolizeidirektion zugleich Sicherheitsbehörde erster Instanz ist, auch die Landespolizeidirektion, und die Gemeinde zu laden. Die Überprüfung einer Haltestelle insbesondere im Hinblick auf die Sicherheit der Fahrgäste und die Verkehrssicherheit oder die Auflassung einer Haltestelle kann sowohl über Antrag des Berechtigungsinhabers als auch erforderlichenfalls von Amts wegen vorgenommen werden. Die Durchführung einer mündlichen mit einem Lokalaugenschein verbundenen Verhandlung ist diesfalls nicht erforderlich.
 (1a) Der Landeshauptmann bzw. die Landeshauptfrau kann bei Festsetzung einer Haltestelle auf ein Ermittlungsverfahren samt Durchführung einer mündlichen mit einem Lokalaugenschein verbundenen Verhandlung verzichten, wenn die Haltestelle schon vorher für den Kraftfahrlinienbetrieb eines Personenkraftverkehrsunternehmers genehmigt war.
+(1b) Bei Erteilung einer neuen Kraftfahrlinienkonzession gemäß § 23 Abs. 3 müssen Haltestellen, welche bereits genehmigt waren und weiterhin bedient werden sollen, nicht neu vom Landeshauptmann bzw. von der Landeshauptfrau festgesetzt werden. Die bestehende Haltestellengenehmigung geht auf die Konzessionsinhaberin bzw. den Konzessionsinhaber der im Sinne des § 23 Abs. 3 neu erteilten Kraftfahrlinienkonzession über. Durch einen Wechsel der Konzessionsinhaberin bzw. des Konzessionsinhabers wird die Wirksamkeit der bestehenden Haltestellengenehmigung nicht berührt.
 (2) Über Antrag kann die Mitbenützung einer für eine bestehende Kraftfahrlinie bereits genehmigte Haltestelle durch weitere Kraftfahrlinien desselben oder eines anderen Berechtigungsinhabers genehmigt werden. Es darf diesfalls nur ein Haltestellenzeichen angebracht werden, dessen Erhaltungskosten zu gleichen Teilen zu tragen sind. Die Durchführung einer mündlichen mit einem Lokalaugenschein verbundenen Verhandlung hat nur zu erfolgen, wenn dies sachlich gerechtfertigt und erforderlich ist.
+(2a) Soll eine Haltestelle von einer weiteren Kraftfahrlinie gemäß § 23 Abs. 3 mit demselben Besteller bedient werden, so bedarf es dazu keiner Genehmigung zur Mitbenützung der Haltestelle im Sinne des § 33 Abs. 2.
 (3) Befinden sich die Haltestellen mehrerer Linien oder Unternehmer in unmittelbarer Nähe voneinander, so sind sie, sofern nicht aus betrieblichen Gründen mehrere Haltestellenbereiche erforderlich sind, zu einer Haltestelle zusammenzufassen und mit nur einem Haltestellenzeichen kenntlich zu machen und jedenfalls einheitlich zu bezeichnen.
 (4) Aus besonders wichtigen Gründen kann der Landeshauptmann bzw. die Landeshauptfrau dem Unternehmer die Ausgestaltung von Haltestellen in wirtschaftlich zumutbaren Grenzen, nicht jedoch straßenbauliche Maßnahmen, die Schneeräumung oder die Reinigung der Haltestellen vorschreiben.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40000931","since":"2000-01-01"} -->
+<!-- {"label":"§ 34","id":"NOR40259187","since":"2024-01-01","amended_by":"BGBl. I Nr. 203/2023"} -->
 
 **Haltestellenzeichen**
 § 34. (1) Die Haltestellen sind durch ein von beiden Seiten les- und erkennbares Haltestellenzeichen sowie eine Haltestellenbezeichnung kenntlich zu machen.
 (2) Neben der Haltestellenbezeichnung können außer der Bezeichnung des Berechtigungsinhabers auch eine Haltestellennummer und zusätzliche Hinweise auf Verbünde, deren Zonen sowie auf die Bedienung durch Rufbusse oder Anrufsammeltaxis angebracht werden. Die zusätzlichen Hinweise dürfen nicht größer sein als die Haltestellenbezeichnung.
 (3) Die Haltestellenzeichen sind gut sichtbar quer zur Fahrtrichtung anzubringen. Die Entfernung des Haltestellenzeichens vom Rande der Fahrbahn hat mindestens 0,30 m, die Höhe des unteren Randes der Zeichen über dem Erdboden 2,40 m zu betragen.
-(4) Der Unternehmer hat nach Erlöschen der Berechtigung sowie an aufgelassenen Haltestellen die Haltestellenzeichen zu entfernen, oder sie bei vorübergehender Betriebseinstellung als ungültig zu kennzeichnen.
+(4) Die Unternehmerin bzw. der Unternehmer hat nach Erlöschen der Berechtigung sowie an aufgelassenen Haltestellen die Haltestellenzeichen zu entfernen, oder sie bei vorübergehender Betriebseinstellung als ungültig zu kennzeichnen. Dies gilt nicht, wenn es zu einem Übergang der Haltestellengenehmigung im Sinne des § 33 Abs. 1b gekommen ist.
 
 ## § 35
-<!-- {"label":"§ 35","id":"NOR40147479","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 35","id":"NOR40259188","since":"2024-01-01","amended_by":"BGBl. I Nr. 203/2023"} -->
 
 **Übergangsbestimmungen für bestehende Haltestellenzeichen**
-§ 35. (1) Innerhalb von zwei Jahren ab Inkrafttreten dieses Bundesgesetzes haben die Haltestellen für mehrere Linien oder mehrere Unternehmen, die sich in unmittelbarer Nähe voneinander befinden, den Bestimmungen des § 33 Abs. 3 zu entsprechen. Die Einhaltung dieser Vorschriften ist vom Berechtigungsinhaber dem Landeshauptmann bzw. der Landeshauptfrau sowie, wenn dieser bzw. diese Aufsichtsbehörde ist, dem Bundesminister bzw. der Bundesministerin für Verkehr, Innovation und Technologie zu melden.
+§ 35. (1) Innerhalb von zwei Jahren ab Inkrafttreten dieses Bundesgesetzes haben die Haltestellen für mehrere Linien oder mehrere Unternehmen, die sich in unmittelbarer Nähe voneinander befinden, den Bestimmungen des § 33 Abs. 3 zu entsprechen. Die Einhaltung dieser Vorschriften ist von der Berechtigungsinhaberin bzw. vom Berechtigungsinhaber dem Landeshauptmann bzw. der Landeshauptfrau sowie, wenn dieser bzw. diese Aufsichtsbehörde ist, dem Bundesminister bzw. der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie zu melden.
 (2) Zum Zeitpunkt des Inkrafttretens dieses Gesetzes in Verwendung stehende Haltestellenzeichen haben spätestens zehn Jahre nach Inkrafttreten dieses Gesetzes den Bestimmungen des § 34 zu entsprechen.
 (3) Spätestens zum letztgenannten Termin erlöschen auch alle bis zum Inkrafttreten dieses Bundesgesetzes gemäß § 31 Abs. 2 der 1. Durchführungsverordnung zum Kraftfahrliniengesetz 1952, BGBl. Nr. 206/1954, für Form, Farbe und Art der Anbringung erteilten Ausnahmegenehmigungen für Haltestellen.
-(4) Spätestens ein Jahr nach Wiedererteilung der Konzession, Verlängerung der Konzessionsdauer oder Erneuerung einer Genehmigung sind alle Haltestellen der Kraftfahrlinie in einer diesem Bundesgesetz entsprechenden Weise zu erneuern und anzubringen. Die Einhaltung dieser Vorschriften ist vom Berechtigungsinhaber dem Landeshauptmann bzw. der Landeshauptfrau sowie, wenn er bzw. sie Aufsichtsbehörde ist, dem Bundesminister bzw. der Bundesministerin für Verkehr, Innovation und Technologie zu melden.
-(5) Sobald unabhängig von den Fällen des Abs. 4 für eine Kraftfahrlinie alle Haltestellen diesem Bundesgesetz entsprechen, ist dies vom Berechtigungsinhaber dem Landeshauptmann bzw. der Landeshauptfrau sowie, wenn dieser bzw. diese Aufsichtsbehörde ist, dem Bundesminister bzw. der Bundesministerin für Verkehr, Innovation und Technologie zu melden.
+(4) Spätestens ein Jahr nach Wiedererteilung der Konzession, Verlängerung der Konzessionsdauer oder Erneuerung einer Genehmigung sind alle Haltestellen der Kraftfahrlinie in einer diesem Bundesgesetz entsprechenden Weise zu erneuern und anzubringen. Die Einhaltung dieser Vorschriften ist von der Berechtigungsinhaberin bzw. vom Berechtigungsinhaber dem Landeshauptmann bzw. der Landeshauptfrau sowie, wenn er bzw. sie Aufsichtsbehörde ist, dem Bundesminister bzw. der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie zu melden.
+(5) Sobald unabhängig von den Fällen des Abs. 4 für eine Kraftfahrlinie alle Haltestellen diesem Bundesgesetz entsprechen, ist dies von der Berechtigungsinhaberin bzw. vom Berechtigungsinhaber dem Landeshauptmann bzw. der Landeshauptfrau sowie, wenn dieser bzw. diese Aufsichtsbehörde ist, dem Bundesminister bzw. der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie zu melden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40147480","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 36","id":"NOR40259189","since":"2024-01-01","amended_by":"BGBl. I Nr. 203/2023"} -->
 
 **Fahrpläne**
-§ 36. (1) Die Fahrpläne für die Kraftfahrlinien gelten für jeweils eine Jahresfahrplanperiode. Sofern vom Bundesminister bzw. von der Bundesministerin für Verkehr, Innovation und Technologie aus Zweckmäßigkeitsgründen nicht anderes bestimmt wird, fällt die Jahresfahrplanperiode mit jener des Eisenbahnbetriebes der Österreichischen Bundesbahnen zusammen.
+§ 36. (1) Die Fahrpläne für die Kraftfahrlinien gelten für jeweils eine Jahresfahrplanperiode. Sofern vom Bundesminister bzw. von der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie aus Zweckmäßigkeitsgründen nicht anderes bestimmt wird, fällt die Jahresfahrplanperiode mit jener des Eisenbahnbetriebes der Österreichischen Bundesbahnen zusammen.
 (2) Die Fahrplanentwürfe sind der Aufsichtsbehörde für jede Fahrplanperiode so rechtzeitig vor ihrem Inkrafttreten vorzulegen, daß ihre Übersendung an den Herausgeber des Österreichischen Kraftfahrlinienkursbuches oder den Herausgeber des Verbundkursbuches (§ 20 Abs. 1 Z 6) zur Veröffentlichung zeitgerecht veranlaßt werden kann.
 (3) Die Fahrplanentwürfe müssen den Vorschreibungen der Berechtigungen entsprechen. Sie haben neben dem Namen und der Anschrift des Unternehmens zu enthalten:
 - 1. Die Angabe des Zeitraumes, für den sie gelten sollen, soweit dieser von der unter Abs. 1 bestimmten Fahrplanperiode abweicht;
@@ -509,7 +510,7 @@ zu betreiben (Betriebspflicht);
 (3) Die Aufsichtsbehörden haben bei ihren Maßnahmen auch zur Erreichung der konkreten Ziele der Bundes- und Landesverkehrsplanung beizutragen, wobei die Interessen der Personenkraftverkehrsunternehmer in angemessener Weise zu berücksichtigen sind.
 
 ## § 38
-<!-- {"label":"§ 38","id":"NOR40213118","since":"2019-03-07","amended_by":"BGBl. I Nr. 17/2019"} -->
+<!-- {"label":"§ 38","id":"NOR40259190","since":"2024-01-01","amended_by":"BGBl. I Nr. 203/2023"} -->
 
 **Rufbusse und Anrufsammeltaxis**
 § 38. (1) Der Kraftfahrlinienverkehr mit Rufbussen bedarf einer Konzession nach § 1 Abs. 3. Die Bestimmungen der §§ 17 Abs. 1 erster Satz und 36 Abs. 2 bis 4 finden jedoch keine Anwendung. Auf den Haltestellenzeichen ist ein Hinweis auf die Rufbusbedienung anzubringen.
@@ -519,7 +520,7 @@ zu betreiben (Betriebspflicht);
 - 1. Rufbusse innerstaatliche Kraftfahrlinienverkehre, die
   - a) entweder ohne Anmeldung nicht verkehren und nur bei Vorliegen von Anmeldungen über Telefon oder in anderer festgesetzter Art von den erforderlichen Haltestellen ausgehend, die gewünschten Verbindungen innerhalb eines konzessionierten Streckensystems herstellen, oder
   - b) ohne Anmeldung fahrplanmäßig nur auf einer bestimmten Grundstrecke des Streckensystems verkehren, bei Vorliegen von Anmeldungen aber von der Grundstrecke abweichen, die erforderliche Haltestelle (Bedarfshaltestelle) bedienen, und danach wieder auf die Grundstrecke zurückkehren und zur Endhaltestelle weiterfahren;
-- 2. Anrufsammeltaxis Taxiverkehre, die Fahrgäste nach telefonischer Vorbestellung mit eigens als Anrufsammeltaxi gekennzeichneten Taxis zu festen Abfahrtszeiten von besonders bezeichneten Abfahrtsstellen gegen einen fixen Fahrpreis zu einem gewünschten Fahrziel innerhalb eines vorgegebenen abgegrenzten Betriebsgebietes befördern.
+- 2. Anrufsammeltaxis Taxiverkehre, die Fahrgäste nach Vorbestellung durch Zuhilfenahme von Kommunikationsdiensten mit eigens als Anrufsammeltaxi gekennzeichneten Taxis zu festen Betriebszeiten von besonders bezeichneten Abfahrtsstellen gegen einen fixen Fahrpreis zu einem gewünschten Fahrziel innerhalb eines vorgegebenen abgegrenzten Betriebsgebietes befördern.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40242630","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
@@ -560,19 +561,19 @@ zu betreiben (Betriebspflicht);
 (5) Der Unternehmer kann für bestimmte räumliche oder sachlich abgegrenzte Bereiche des Betriebes eigene Leiter des Betriebsdienstes einsetzen. Auf diese ist Abs. 4 ebenfalls anzuwenden.
 
 ## § 42
-<!-- {"label":"§ 42","id":"NOR40147488","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 42","id":"NOR40259191","since":"2024-01-01","amended_by":"BGBl. I Nr. 203/2023"} -->
 
 **Meldepflichten**
 § 42. (1) Der Unternehmer, der Verkehrsleiter oder der Leiter des Betriebsdienstes hat der Aufsichtsbehörde anzuzeigen:
 - 1. Unfälle im Linienbetrieb, bei denen eine Person getötet oder schwer verletzt worden ist;
 - 2. Betriebsstörungen von mehr als 24 Stunden;
 - 3. sonstige Betriebsvorkommnisse von besonderer Bedeutung.
+- 4. sonstige Umstände von besonderer Bedeutung hinsichtlich Haltestellen, die von dem Berechtigungsinhaber bedient werden, insbesondere solche die die Sicherheit der Fahrgäste und die Verkehrssicherheit betreffen.
 (2) Bei Unfällen, in die ein Linienfahrzeug verwickelt war und bei denen eine Person getötet oder erkennbar schwer verletzt wurde, ist der Aufsichtsbehörde eine Durchschrift der von den Organen des öffentlichen Sicherheitsdienstes oder der Straßenaufsicht angefertigten Verkehrsunfallsanzeige zu übersenden.
-(3) Der Unternehmer oder der Verkehrsleiter hat der Aufsichtsbehörde bis Ende Februar für das abgelaufene Kalenderjahr Meldung zu machen über:
-- 1. Art und Anzahl der verwendeten Fahrzeuge;
-- 2. die im Linienverkehr zurückgelegten Fahrtkilometer;
-- 3. die Anzahl der beförderten Personen, aufgegliedert nach Schülern, Lehrlingen, Zeitkartenfahrern und sonstigen Fahrgästen.
-In Verkehrsverbünden kann diese Meldung auch von den Verkehrsverbundorganisationsgesellschaften vorgenommen werden.
+(3) Die Unternehmerin bzw. der Unternehmer oder die Verkehrsleiterin bzw. der Verkehrsleiter hat der Aufsichtsbehörde bis Ende Februar für das abgelaufene Kalenderjahr Meldung zu machen über:
+- 1. Art und Anzahl der im internationalen Linienverkehr verwendeten Fahrzeuge;
+- 2. die im internationalen Linienverkehr zurückgelegten Fahrtkilometer;
+- 3. die Anzahl der im internationalen Linienverkehr beförderten Personen.
 
 ## § 43
 <!-- {"label":"§ 43","id":"NOR40000940","since":"2000-01-01"} -->
@@ -634,13 +635,12 @@ Werden die Vorschläge nach Z 2 nicht innerhalb einer Frist von vier Wochen erst
 - 10. die Prüfungen, die den Vorgaben der Richtlinie 2003/59/EG entsprechen und daher eine Prüfung gemäß Abs. 1 ersetzen.
 
 ## § 44c
-<!-- {"label":"§ 44c","id":"NOR40147491","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 44c","id":"NOR40259192","since":"2024-01-01","amended_by":"BGBl. I Nr. 203/2023"} -->
 
 **Weiterbildung**
-§ 44c. (1) Lenker von Omnibussen des Kraftfahrlinienverkehrs, die Inhaber eines Fahrerqualifizierungsnachweises sind, müssen entweder alle fünf Jahre vor Ablauf der Gültigkeitsdauer des Fahrerqualifizierungsnachweises oder wenn die Gültigkeitsdauer
-bereits abgelaufen ist vor einer Wiederaufnahme der Tätigkeit eine Weiterbildung nachweisen. Lenker, denen vor dem 10. September 2008 eine Lenkberechtigung für die Klasse D erteilt wurde, haben spätestens bis zum 10. September 2013 oder, wenn die Tätigkeit zu diesem Zeitpunkt nicht ausgeübt wird, vor Aufnahme der Tätigkeit eine Weiterbildung nachzuweisen.
-(2) Die Weiterbildung darf nur von Ausbildungsstätten auf Grund einer Ermächtigung des Landeshauptmannes bzw. der Landeshauptfrau durchgeführt werden. Diese ist auf Antrag zu erteilen, wenn der Antragsteller die durch Verordnung des Bundesministers bzw. der Bundesministerin für Verkehr, Innovation und Technologie festgelegten Voraussetzungen erfüllt. Die Ermächtigung ist zu widerrufen, wenn die Voraussetzungen für die Erteilung nicht mehr gegeben sind. Die Ausbildungsstätten haben als Nachweis über eine erfolgte Weiterbildung eine Bescheinigung auszustellen.
-(3) Der Bundesminister bzw. die Bundesministerin für Verkehr, Innovation und Technologie hat mit Verordnung nähere Vorschriften über die Gegenstände, den Umfang und die Art der Ausbildung, sowie über die Voraussetzungen, unter denen eine Ermächtigung gemäß Abs. 2 zu erteilen ist, über die Voraussetzungen, unter denen ein Ausbilder zugelassen wird, über den Weiterbildungsort und über die auszustellenden Bescheinigungen zu erlassen.
+§ 44c. (1) Lenker von Omnibussen des Kraftfahrlinienverkehrs, die Inhaber eines Fahrerqualifizierungsnachweises sind, müssen entweder alle fünf Jahre vor Ablauf der Gültigkeitsdauer des Fahrerqualifizierungsnachweises oder wenn die Gültigkeitsdauer bereits abgelaufen ist vor einer Wiederaufnahme der Tätigkeit eine Weiterbildung nachweisen. Lenker, denen vor dem 10. September 2008 eine Lenkberechtigung für die Klasse D erteilt wurde, haben spätestens bis zum 10. September 2013 oder, wenn die Tätigkeit zu diesem Zeitpunkt nicht ausgeübt wird, vor Aufnahme der Tätigkeit eine Weiterbildung nachzuweisen.
+(2) Die Weiterbildung darf nur von Ausbildungsstätten auf Grund einer Ermächtigung des Landeshauptmannes bzw. der Landeshauptfrau durchgeführt werden. Diese ist auf Antrag zu erteilen, wenn die Antragstellerin bzw. der Antragsteller die durch Verordnung des Bundesministers bzw. der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie festgelegten Voraussetzungen erfüllt. Die Ermächtigung ist zu widerrufen, wenn die Voraussetzungen für die Erteilung nicht mehr gegeben sind. Die Ausbildungsstätten haben als Nachweis über eine erfolgte Weiterbildung eine Bescheinigung auszustellen.
+(3) Der Bundesminister bzw. die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat mit Verordnung nähere Vorschriften über die Gegenstände, den Umfang und die Art der Ausbildung, sowie über die Voraussetzungen, unter denen eine Ermächtigung gemäß Abs. 2 zu erteilen ist, über die Voraussetzungen, unter denen eine Ausbilderin bzw. ein Ausbilder zugelassen wird, über den Weiterbildungsort und über die auszustellenden Bescheinigungen zu erlassen.
 
 ## § 44d
 <!-- {"label":"§ 44d","id":"NOR40081356","since":"2006-09-27","amended_by":"BGBl. I Nr. 153/2006"} -->
@@ -680,19 +680,19 @@ bereits abgelaufen ist vor einer Wiederaufnahme der Tätigkeit eine Weiterbildun
 soweit sie für die Umsetzung und Überwachung der Einhaltung von Artikel 10a der Richtlinie 2003/59/EG zuständig sind und das Auskunftsersuchen der Prüfung der Einhaltung dieser Richtlinie dient.
 
 ## § 45
-<!-- {"label":"§ 45","id":"NOR40170318","since":"2015-05-28","amended_by":"BGBl. I Nr. 61/2015"} -->
+<!-- {"label":"§ 45","id":"NOR40259193","since":"2024-01-01","amended_by":"BGBl. I Nr. 203/2023"} -->
 
 **Abschnitt VI**
 **Übergangs- und Schlussbestimmungen**
 **Aufsicht**
 § 45. (1) Die Aufsicht über die Kraftfahrlinienunternehmen kommt den Aufsichtsbehörden (§ 3) zu.
-(2) Die mit der Durchführung der Aufsicht beauftragten Organe weisen sich mit vom Bundesminister bzw. von der Bundesministerin für Verkehr, Innovation und Technologie ausgestellten Legitimationen aus, die zum Betreten sämtlicher Betriebsanlagen und zur Kontrolle aller Linienfahrzeuge berechtigen. Diese Organe haben in Ausübung des Aufsichtsrechtes weiters Anspruch auf freie Fahrt mit den Linienfahrzeugen.
+(2) Die mit der Durchführung der Aufsicht beauftragten Organe weisen sich mit vom Bundesminister bzw. von der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie ausgestellten Legitimationen aus, die zum Betreten sämtlicher Betriebsanlagen und zur Kontrolle aller Linienfahrzeuge berechtigen. Diese Organe haben in Ausübung des Aufsichtsrechtes weiters Anspruch auf freie Fahrt mit den Linienfahrzeugen.
 
 ## § 46
-<!-- {"label":"§ 46","id":"NOR40147493","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 46","id":"NOR40259194","since":"2024-01-01","amended_by":"BGBl. I Nr. 203/2023"} -->
 
 **Verordnungen**
-§ 46. (1) Durch Verordnung des Bundesministers bzw. der Bundesministerin für Verkehr, Innovation und Technologie können insbesondere erlassen werden:
+§ 46. (1) Durch Verordnung des Bundesministers bzw. der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie können insbesondere erlassen werden:
 - 1. die näheren Vorschriften über
   - a) ein Muster des Konzessionsantrages (§ 2 Abs. 2);
   - b) die Gestaltung, den Farbton und die Anbringung der Haltestellenzeichen (§ 34);
@@ -774,13 +774,13 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis
 - 3. Richtlinie 2018/645/EU zur Änderung der Richtlinie 2003/59/EG über die Grundqualifikation und Weiterbildung der Fahrer bestimmter Kraftfahrzeuge für den Güter- und Personenkraftverkehr und der Richtlinie 2006/126/EG über den Führerschein, ABl. Nr. L 112 vom 02.05.2018, S. 29.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40151200","since":"2014-01-01","amended_by":"BGBl. I Nr. 96/2013"} -->
+<!-- {"label":"§ 50","id":"NOR40259195","since":"2024-01-01","amended_by":"BGBl. I Nr. 203/2023"} -->
 
 **Revision**
-§ 50. Der Bundesminister bzw. die Bundesministerin für Verkehr, Innovation und Technologie kann gegen Erkenntnisse der Verwaltungsgerichte der Länder zu Bescheiden des Landeshauptmannes bzw. der Landeshauptfrau Revision wegen Rechtswidrigkeit vor dem Verwaltungsgerichtshof erheben.
+§ 50. Der Bundesminister bzw. die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie kann gegen Erkenntnisse der Verwaltungsgerichte der Länder zu Bescheiden des Landeshauptmannes bzw. der Landeshauptfrau Revision wegen Rechtswidrigkeit vor dem Verwaltungsgerichtshof erheben.
 
 ## § 51
-<!-- {"label":"§ 51","id":"NOR40242635","since":"2022-03-18","amended_by":"BGBl. I Nr. 18/2022"} -->
+<!-- {"label":"§ 51","id":"NOR40259196","since":"2024-01-01","amended_by":"BGBl. I Nr. 203/2023"} -->
 
 **Inkrafttreten**
 § 51. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2000 in Kraft.
@@ -790,6 +790,7 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis
 (5) Der Entfall des § 21 samt Überschrift und die Änderung des § 50 samt Überschrift in der Fassung BGBl. I Nr. 96/2013 treten mit 1. Jänner 2014 in Kraft.
 (6) § 4a Abs. 4 in der Fassung des 2. Materien-Datenschutz-Anpassungsgesetzes, BGBl. I Nr. 37/2018, tritt mit 25. Mai 2018 in Kraft.
 (7) Die § 39 Abs. 2, § 44a, § 44b, § 44c, § 44d, § 47 Abs. 11, § 49 Abs. 5 und 9 sowie § 49a in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2022 treten mit Ablauf des Tages der Kundmachung des genannten Gesetzes in Kraft. § 44e tritt mit 1. April 2022 in Kraft.
+(8) § 3 Abs. 2 und 4, § 4a Abs. 1, § 5 Abs. 1 Z 3, § 8a Abs. 1 und 3, § 10 Abs. 2, § 13 Abs. 4 und 5, § 32, § 33 Abs. 1, 1b und 2a, § 34 Abs. 4, § 35 Abs. 1, 4 und 5, § 36 Abs. 1, § 38 Abs. 3 Z 2, § 42 Abs. 1 und 3, § 44c Abs. 2 und 3, § 45 Abs. 2, § 46 Abs. 1, § 50, § 54 und Anlage 1 (Anm.: von Novelle nicht betroffen) in der Fassung des Bundesgesetzes BGBl. I Nr. 203/2023 treten mit Ablauf des Tages der Kundmachung des genannten Gesetzes in Kraft.
 
 ## § 52
 <!-- {"label":"§ 52","id":"NOR40170321","since":"2015-05-28","amended_by":"BGBl. I Nr. 58/2015"} -->
@@ -807,10 +808,10 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe von 72 Euro bis
 § 53. Die Bestimmungen dieses Bundesgesetzes in der Fassung BGBl. I Nr. 12/2006 sind auch auf strafbare Handlungen anzuwenden, die vor seinem Wirksamkeitsbeginn begangen worden sind, sofern diese schon zur Zeit ihrer Begehung mit Strafe bedroht waren und nicht einer strengeren Behandlung unterliegen als nach den bisher in Geltung gestandenen Vorschriften. Am Tag des In-Kraft-Tretens dieses Bundesgesetzes in der Fassung BGBl. I Nr. 12/2006 anhängige Verfahren sind nach der bis zum In-Kraft-Treten des Bundesgesetzes, BGBl. I Nr. 12/2006, geltenden Rechtslage zu Ende zu führen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40147497","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
+<!-- {"label":"§ 54","id":"NOR40259197","since":"2024-01-01","amended_by":"BGBl. I Nr. 203/2023"} -->
 
 **Vollziehung**
-§ 54. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister bzw. die Bundesministerin für Verkehr, Innovation und Technologie betraut.
+§ 54. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister bzw. die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie betraut.
 
 ## § 56
 <!-- {"label":"§ 56","id":"NOR40147498","since":"2013-02-14","amended_by":"BGBl. I Nr. 32/2013"} -->
