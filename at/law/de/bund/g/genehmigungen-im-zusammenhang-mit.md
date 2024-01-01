@@ -33,7 +33,7 @@ language_status: "official"
   - e) Unternehmer, die sich zum Nachweis der erforderlichen Leistungsfähigkeit oder Befugnis auf die Kapazitäten von Personen, Organisationen oder Einrichtungen gemäß lit. a bis c stützen oder stützen möchten, deren Anteil mehr als 10% des Auftragswerts beträgt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40247456","since":"2022-10-09"} -->
+<!-- {"label":"§ 2","id":"NOR40257414","since":"2024-01-01","amended_by":"BGBl. II Nr. 363/2023"} -->
 
 **Genehmigungen**
 § 2. (1) Die Vergabe von Aufträgen und Konzessionsverträgen durch Auftraggeber an sanktionierte Personen für Aufträge und Konzessionsverträge gemäß Abs. 3 gilt gemäß Art. 5k Abs. 2 der Verordnung (EU) Nr. 833/2014 über restriktive Maßnahmen angesichts der Handlungen Russlands, die die Lage in der Ukraine destabilisieren, ABl. Nr. L 229 vom 31.7.2014 S. 1, in der jeweils geltenden Fassung, als genehmigt.
@@ -41,9 +41,8 @@ language_status: "official"
 (3) Der Auftrag oder der Konzessionsvertrag muss bestimmt sein für
 - 1. den Betrieb ziviler nuklearer Kapazitäten, ihre Instandhaltung, ihre Stilllegung, die Entsorgung ihrer radioaktiven Abfälle, ihre Versorgung mit und die Wiederaufbereitung von Brennelementen und die Weiterführung der Planung, des Baus und die Abnahmetests für die Indienststellung ziviler Atomanlagen und ihre Sicherheit sowie die Lieferung von Ausgangsstoffen zur Herstellung medizinischer Radioisotope und ähnlicher medizinischer Anwendungen, kritischer Technologien zur radiologischen Umweltüberwachung sowie für die zivile nukleare Zusammenarbeit, insbesondere im Bereich Forschung und Entwicklung,
 - 2. die zwischenstaatliche Zusammenarbeit bei Raumfahrtprogrammen,
-- 3. die Bereitstellung unbedingt notwendiger Güter oder Dienstleistungen, wenn sie ausschließlich oder nur in ausreichender Menge von sanktionierten Personen bereitgestellt werden können,
-- 4. die Tätigkeit der diplomatischen und konsularischen Vertretungen der Republik Österreich in Russland, die nach dem Völkerrecht Immunität genießen, oder
-- 5. den Kauf, die Einfuhr oder die Beförderung von Erdgas und Erdöl, einschließlich raffinierter Erdölerzeugnisse, sowie von Titan, Aluminium, Kupfer, Nickel, Palladium und Eisenerz aus oder durch Russland in die Union – soweit nicht nach Art. 3m oder 3n der Verordnung (EU) Nr. 833/2014 verboten.
+- 3. die Tätigkeit der diplomatischen und konsularischen Vertretungen der Republik Österreich in Russland, die nach dem Völkerrecht Immunität genießen, oder
+- 4. den Kauf, die Einfuhr oder die Beförderung von Erdgas und Erdöl, einschließlich raffinierter Erdölerzeugnisse, sowie von Titan, Aluminium, Kupfer, Nickel, Palladium und Eisenerz aus oder durch Russland in die Union – soweit nicht nach Art. 3m oder 3n der Verordnung (EU) Nr. 833/2014 verboten.
 (4) Die Genehmigungen gemäß Abs. 1 und 2 sind ausschließlich Genehmigungen gemäß Art. 5k Abs. 2 der Verordnung (EU) Nr. 833/2014. Andere bestehende Verbote oder allenfalls erforderliche Genehmigungen im Zusammenhang mit dem Abschluss, der Fortsetzung der Erfüllung oder der Durchführung von Aufträgen oder Konzessionsverträgen bleiben dadurch unberührt.
 
 ## § 3
@@ -62,7 +61,7 @@ language_status: "official"
 unter Verweis auf die Bekanntgabe und den gemäß § 2 Abs. 3 in Anspruch genommenen Tatbestand schriftlich anzuzeigen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40257415","since":"2023-12-07","amended_by":"BGBl. II Nr. 363/2023"} -->
+<!-- {"label":"§ 5","id":"NOR40273200","since":"2024-01-01","amended_by":"BGBl. II Nr. 363/2023"} -->
 
 **In- und Außerkrafttreten**
 § 5. (1) Diese Verordnung tritt mit dem der Kundmachung folgenden Tag in Kraft und mit Ablauf des 31. Dezember 2023 außer Kraft.
