@@ -13,7 +13,7 @@ language_status: "official"
 # KMU-Förderungsgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40248391","since":"2023-01-01","amended_by":"BGBl. I Nr. 185/2022"} -->
+<!-- {"label":"§ 1","id":"NOR40248390","since":"2024-01-01","amended_by":"BGBl. I Nr. 185/2022"} -->
 
 **Zielsetzung**
 § 1. (1) Aufgabe des Bundes nach diesem Bundesgesetz ist es, kleine und mittlere Unternehmen (KMU) durch die im Abs. 2 umschriebenen Förderungsmaßnahmen des Bundesministers für Arbeit und Wirtschaft zu unterstützen. Eine weitere Aufgabe des Bundes ist es, die durch die COVID19Krisensituation zum Erliegen gekommene Planung und Durchführung von Veranstaltungen und Kongressen – unabhängig von der Unternehmensgröße des Veranstalters – wieder zu ermöglichen.
@@ -72,18 +72,17 @@ language_status: "official"
 (3) Diese Richtlinien sind im „Amtsblatt zur Wiener Zeitung“ kundzumachen. Aus besonderen in der Eigenart der betreffenden Förderung gelegenen Gründen, insbesondere wegen des Umfanges solcher Richtlinien, kann die Kundmachung auf den Hinweis beschränkt werden, daß Richtlinien erlassen wurden und wo in diese Einsicht genommen werden kann oder wo solche erhältlich sind. Die Abwicklungsstelle hat die Richtlinien auch im Internet zur Abfrage bereit zu halten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40248398","since":"2022-12-07","amended_by":"BGBl. I Nr. 185/2022"} -->
+<!-- {"label":"§ 5","id":"NOR40248397","since":"2024-01-01","amended_by":"BGBl. I Nr. 185/2022"} -->
 
 **Förderungsentscheidung**
 § 5. (1) Die Entscheidungsbefugnis steht dem Bundesminister für Arbeit und Wirtschaft zu, der diese Befugnis in Fällen geringer finanzieller oder sachlicher Bedeutung an die jeweilige Abwicklungsstelle delegieren kann. In diesem Fall entscheidet die Abwicklungsstelle im Namen und auf Rechnung des Bundes. Die Förderungsentscheidung ist vom Bundesminister für Arbeit und Wirtschaft oder im Beauftragungsfall von der jeweiligen Abwicklungsstelle dem Förderungswerber in Form eines schriftlichen Förderungsanbotes zu übermitteln. Bietet die AWS eine Haftungsübernahme oder die vom Bundesminister für Arbeit und Wirtschaft beauftragte Abwicklungsstelle für die gewerbliche Tourismusförderung eine Haftungsübernahme und/oder eine Darlehenseinräumung an, so erfolgt dies im eigenen Namen und auf eigene Rechnung.
 (2) Zur Sicherung des durch die Förderungsmaßnahme angestrebten Erfolges sind die erforderlichen Auflagen und Bedingungen in das Förderungsanbot aufzunehmen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40241339","since":"2021-12-31","amended_by":"BGBl. I Nr. 228/2021"} -->
+<!-- {"label":"§ 6","id":"NOR40227029","since":"2024-01-01","amended_by":"BGBl. I Nr. 116/2020"} -->
 
 **Förderungsmittel**
-§ 6. (1) Die Mittel für Förderungen nach diesem Bundesgesetz werden nach Maßgabe der jeweiligen bundesfinanzgesetzlichen Ermächtigung aufgebracht.
-(2) Förderungsmaßnahmen gemäß § 2 für Veranstaltungen und Kongresse dürfen einen kumulierten Gesamtbetrag von 300 Millionen Euro nicht übersteigen und dürfen pro Veranstalter maximal 10 Millionen Euro betragen. Die Förderungen dürfen nur für Veranstaltungen und Kongresse gewährt werden, deren Planung eine Durchführung bis spätestens 30. Juni 2023 vorsieht.
+§ 6. Die Mittel für Förderungen nach diesem Bundesgesetz werden nach Maßgabe der jeweiligen bundesfinanzgesetzlichen Ermächtigung aufgebracht.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40248399","since":"2023-01-01","amended_by":"BGBl. I Nr. 185/2022"} -->
@@ -120,7 +119,7 @@ language_status: "official"
 (3) Bei allen bis zum 31. Dezember 2021 gemäß diesem Bundesgesetz sowie gemäß Garantiegesetz 1977 ausgestellten Garantien der AWS und der ÖHT erstreckt sich die Schadloshaltungsverpflichtung des Bundes auch auf die von der AWS und der ÖHT garantierten anteiligen Zinsen und Kosten. Bei bereits schlagend gewordenen Garantien der AWS und der ÖHT, bei denen sich die Schadloshaltungsverpflichtung nicht ausdrücklich auf Zinsen und Kosten erstreckt hat, ist der Aufwand der AWS und der ÖHT, sofern dies nicht aus der Rücklage für Schadensfälle oder im Rahmen der Schadloshaltungsverpflichtung des Bundes abgedeckt wurde, gemäß § 3 Abs. 2 Z 4 dieses Bundesgesetzes sowie gemäß § 2 Abs. 4 Z 1 Austria Wirtschaftsservice-Gesetz abzudecken.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40248404","since":"2023-01-01","amended_by":"BGBl. I Nr. 185/2022"} -->
+<!-- {"label":"§ 10","id":"NOR40248403","since":"2024-01-01","amended_by":"BGBl. I Nr. 185/2022"} -->
 
 **Schlußbestimmungen**
 § 10. (1) Mit der Vollziehung dieses Bundesgesetzes ist, sofern Abs. 2 nicht anderes bestimmt, der Bundesminister für Arbeit und Wirtschaft, hinsichtlich der Verträge gemäß § 3 und der Richtlinien gemäß § 4 diese im Einvernehmen mit dem Bundesminister für Finanzen betraut.
