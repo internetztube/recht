@@ -92,13 +92,13 @@ ferner müssen Einrichtungen für Anästhesiologie, für Hämodialyse, für Stra
 Die Einrichtung reduzierter Organisationsformen ist mit Ausnahme von Departments für Psychosomatik (Z 1 lit. e und f) nur in begründeten Ausnahmefällen, etwa zur Abdeckung von Versorgungslücken in peripheren Regionen oder zur Herstellung einer regional ausgewogenen Versorgung zulässig, wenn der wirtschaftliche Betrieb einer Abteilung mangels ausreichender Auslastung nicht erwartet werden kann.
 
 ## § 2b
-<!-- {"label":"§ 2b","id":"NOR40211912","since":"2019-01-16","amended_by":"BGBl. I Nr. 13/2019"} -->
+<!-- {"label":"§ 2b","id":"NOR40258570","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Fachrichtungsbezogene Organisationsformen**
 § 2b. (1) Abteilungen sind bettenführende Einrichtungen, die zeitlich uneingeschränkt zu betreiben sind und die im Rahmen der Abdeckung des fachrichtungsbezogenen Versorgungsbedarfs der Bevölkerung in ihrem Einzugsbereich nach Maßgabe des § 8 Abs. 1 die jederzeitige Verfügbarkeit fachärztlicher Akutversorgung anstaltsbedürftiger Personen im jeweiligen Sonderfach sicherzustellen haben.
-(2) Neben Abteilungen bzw. an Stelle von Abteilungen können nach Maßgabe des § 2a Abs. 5 folgende fachrichtungsbezogene reduzierte Organisationsformen als Organisationseinheiten vorgehalten werden:
-- 1. Departments als bettenführende Einrichtungen für Remobilisation und Nachsorge sowie für Akutgeriatrie/Remobilisation mit mindestens 15 Betten sowie für Psychosomatik und Kinder- und Jugendpsychosomatik mit mindestens 12 Betten. Departments müssen nach Maßgabe des § 8 Abs. 1 zeitlich uneingeschränkt betrieben werden, über mindestens drei Fachärzte oder Ärzte für Allgemeinmedizin mit entsprechender Qualifikation verfügen und im Rahmen einer Fachabteilung innerhalb der Krankenanstalt nach Maßgabe des § 2a Abs. 5 Z 1 eingerichtet werden.
-- 2. Fachschwerpunkte als bettenführende Einrichtungen mit acht bis vierzehn Betten und eingeschränktem Leistungsangebot im Sinne der Leistungsmatrix des ÖSG einschließlich Akutfallversorgung während der Öffnungszeit für die medizinischen Sonderfächer gemäß § 2a Abs. 5 Z 2. Fachschwerpunkte können eingeschränkte Öffnungs- und Betriebszeiten aufweisen. Außerhalb der Öffnungszeiten aber während der Betriebszeiten ist zumindest eine Rufbereitschaft sicherzustellen. Außerhalb der Betriebszeit des Fachschwerpunktes ist die erforderliche Weiterbetreuung nicht entlassener Patientinnen und Patienten durch die Partner- oder Mutterabteilung sicherzustellen. Fachschwerpunkte müssen über mindestens zwei Fachärzte der vorgehaltenen Fachrichtung sowie erforderlichenfalls über weitere Fachärzte zur Abdeckung der Rufbereitschaft verfügen. Die Einrichtung von Fachschwerpunkten kann in Standardkrankenanstalten gemäß § 2a Abs. 1 lit. a in Ergänzung zu den vorzuhaltenden Abteilungen sowie in Schwerpunktkrankenanstalten gemäß § 2a Abs. 1 lit. b auch als Ersatz von vorzuhaltenden Abteilungen erfolgen.
+(2) Neben Abteilungen bzw. an Stelle von Abteilungen können nach Maßgabe des § 2a Abs. 5 folgende fachrichtungsbezogene Organisationsformen als Organisationseinheiten vorgehalten werden:
+- 1. Departments als bettenführende Einrichtungen für Remobilisation und Nachsorge sowie für Akutgeriatrie/Remobilisation mit mindestens 15 Betten sowie für Psychosomatik und Kinder- und Jugendpsychosomatik mit mindestens 12 Betten. Auf diese Mindestbettenanzahl können ambulante Betreuungsplätze maximal bis zur Hälfte angerechnet werden. Departments müssen nach Maßgabe des § 8 Abs. 1 zeitlich uneingeschränkt betrieben werden, über mindestens drei Fachärzte oder Ärzte für Allgemeinmedizin mit entsprechender Qualifikation verfügen und im Rahmen einer Fachabteilung innerhalb der Krankenanstalt nach Maßgabe des § 2a Abs. 5 Z 1 eingerichtet werden.
+- 2. Fachschwerpunkte als bettenführende Einrichtungen mit acht bis vierzehn Betten und eingeschränktem Leistungsangebot im Sinne der Leistungsmatrix des ÖSG einschließlich Akutfallversorgung während der Öffnungszeit für die medizinischen Sonderfächer gemäß § 2a Abs. 5 Z 2. Auf diese Bettenanzahl können ambulante Betreuungsplätze maximal bis zur Hälfte angerechnet werden. Fachschwerpunkte können eingeschränkte Öffnungs- und Betriebszeiten aufweisen. Außerhalb der Öffnungszeiten aber während der Betriebszeiten ist zumindest eine Rufbereitschaft sicherzustellen. Außerhalb der Betriebszeit des Fachschwerpunktes ist die erforderliche Weiterbetreuung nicht entlassener Patientinnen und Patienten durch die Partner- oder Mutterabteilung sicherzustellen. Fachschwerpunkte müssen über mindestens zwei Fachärzte der vorgehaltenen Fachrichtung sowie erforderlichenfalls über weitere Fachärzte zur Abdeckung der Rufbereitschaft verfügen. Die Einrichtung von Fachschwerpunkten kann in Standardkrankenanstalten gemäß § 2a Abs. 1 lit. a in Ergänzung zu den vorzuhaltenden Abteilungen sowie in Schwerpunktkrankenanstalten gemäß § 2a Abs. 1 lit. b auch als Ersatz von vorzuhaltenden Abteilungen erfolgen.
 - 3. Dislozierte Wochenkliniken als bettenführende Einrichtungen. Sie dienen zur Durchführung von Behandlungen mit kurzer Verweildauer, wobei das Leistungsangebot auf Basisversorgungsleistungen im Sinne der Leistungsmatrix des ÖSG eingeschränkt ist. Die Einrichtung dislozierter Wochenkliniken ist nur in Standardkrankenanstalten gemäß § 2a Abs. 1 lit. a und in Schwerpunktkrankenanstalten gemäß § 2a Abs. 1 lit. b in Ergänzung zu den vorzuhaltenden Abteilungen der Krankenanstalten zulässig. Betriebszeiten dislozierter Wochenkliniken sind auf Wochenbetrieb und Öffnungszeiten tageszeitlich einschränkbar. Außerhalb der Öffnungszeiten aber während der Betriebszeiten ist zumindest eine Rufbereitschaft sicherzustellen. Die Anstaltsordnung kann abweichende Regelungen für Feiertage vorsehen. Im Bedarfsfall ist durch die Partner- oder Mutterabteilung die erforderliche Weiterbetreuung nicht entlassener Patientinnen und Patienten außerhalb der Betriebszeit sicherzustellen.
 - 4. Dislozierte Tageskliniken als bettenführende Einrichtungen an Standorten von Krankenanstalten ohne vollstationäre bettenführende Einrichtung (Abteilung, Department oder Fachschwerpunkt) desselben Sonderfaches mit einem auf tagesklinisch elektiv erbringbare Leistungen eingeschränkten Leistungsangebot im Sinne der Leistungsmatrix des ÖSG. Sie weisen eingeschränkte Öffnungs- und Betriebszeiten auf. Außerhalb der Öffnungszeit aber während der Betriebszeit ist zumindest eine Rufbereitschaft sicherzustellen. Im Bedarfsfall ist durch die Partner- oder Mutterabteilung die erforderliche Weiterbetreuung nicht entlassener Patientinnen und Patienten außerhalb der Betriebszeit sicherzustellen. Dislozierte Tageskliniken können in Standardkrankenanstalten gemäß § 2a Abs. 1 lit. a und in Schwerpunktkrankenanstalten gemäß § 2a Abs. 1 lit. b in Ergänzung zu den vorzuhaltenden Abteilungen eingerichtet werden.
 (3) Fachschwerpunkte sowie dislozierte Wochen- und Tageskliniken können in der betreffenden Krankenanstalt entweder
@@ -122,7 +122,7 @@ Die Einrichtung reduzierter Organisationsformen ist mit Ausnahme von Departments
 - 2. Herzchirurgie, Traumaversorgung, Kinder- und Jugendheilkunde (inklusive Kinder- und Jugendchirurgie), Transplantationschirurgie, Interventionelle Kardiologie für Personen, die das 14. Lebensjahr noch nicht vollendet haben, sowie Onkologische Versorgung und Stammzelltransplantation für Personen, die das 18. Lebensjahr noch nicht vollendet haben.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40211914","since":"2020-01-01","amended_by":"BGBl. I Nr. 13/2019"} -->
+<!-- {"label":"§ 3","id":"NOR40258571","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Hauptstück B.**
 **Allgemeine Bestimmungen für die Errichtung und den Betrieb von Krankenanstalten.**
@@ -134,8 +134,8 @@ Die Einrichtung reduzierter Organisationsformen ist mit Ausnahme von Departments
 - c) das für die Unterbringung der Anstalt geplante oder bereits vorhandene Gebäude den hinsichtlich der Aufführung oder Verwendung solcher Gebäude vorgesehenen bau-, feuer- und gesundheitspolizeilichen Vorschriften entspricht und
 - d) gegen den Bewerber keine Bedenken bestehen.
 Sofern ein Vertragsvergabeverfahren der Sozialversicherung über den verfahrensgegenständlichen Leistungsumfang anhängig ist oder innerhalb von drei Monaten nach Zustellung der Entscheidung über den Bedarf eingeleitet wird, ist Voraussetzung für die Erteilung der Errichtungsbewilligung darüber hinaus auch eine Vertragszusage der Sozialversicherung auf Grund dieses Vertragsvergabeverfahrens.
-(2a) Die Landesregierung hat von einer Prüfung des Bedarfs abzusehen, wenn nach dem vorgesehenen Leistungsangebot in der Krankenanstalt ausschließlich sozialversicherungsrechtlich nicht erstattungsfähige Leistungen erbracht werden sollen. Die örtlich zuständige Landesstelle der Österreichischen Gesundheitskasse ist zur Frage, ob es sich beim Leistungsangebot um ausschließlich sozialversicherungsrechtlich nicht erstattungsfähige Leistungen handelt, zu hören. Darüber hinaus ist von der Prüfung des Bedarfes abzusehen, wenn bereits eine Errichtungsbewilligung erteilt wurde und die Verlegung des Standortes innerhalb desselben Einzugsgebietes erfolgt.
-(2b) Wenn der verfahrensgegenständliche Leistungsumfang in den Verordnungen gemäß § 23 oder § 24 des Bundesgesetzes zur partnerschaftlichen Zielsteuerung-Gesundheit, BGBl. I Nr. 26/2017, geregelt ist, ist hinsichtlich des Bedarfs die Übereinstimmung des Vorhabens mit diesen Verordnungen zu prüfen. Ist das Vorhaben nicht in den genannten Verordnungen geregelt, ist Abs. 2c sinngemäß anzuwenden.
+(2a) Die Landesregierung hat von einer Prüfung des Bedarfs abzusehen, wenn nach dem vorgesehenen Leistungsangebot in der Krankenanstalt ausschließlich sozialversicherungsrechtlich nicht erstattungsfähige Leistungen erbracht werden sollen. Die Österreichische Gesundheitskasse ist zur Frage, ob es sich beim Leistungsangebot um ausschließlich sozialversicherungsrechtlich nicht erstattungsfähige Leistungen handelt, zu hören. Darüber hinaus ist von der Prüfung des Bedarfes abzusehen, wenn bereits eine Errichtungsbewilligung erteilt wurde und die Verlegung des Standortes innerhalb desselben Einzugsgebietes erfolgt.
+(2b) Die Landesregierung hat von einer Prüfung nach Abs. 2 lit. a in Verbindung mit Abs. 3 abzusehen, wenn der verfahrensgegenständliche Leistungsumfang in den Verordnungen gemäß § 23 oder § 24 des Bundesgesetzes zur partnerschaftlichen Zielsteuerung-Gesundheit (GZG), BGBl. I Nr. 26/2017, in der jeweils geltenden Fassung, geregelt ist.
 (2c) Für sonstige bettenführende Krankenanstalten ist ein Bedarf gegeben, wenn unter Berücksichtigung der Ergebnisse der Planungen des jeweiligen RSG hinsichtlich
 - 1. der örtlichen Verhältnisse (regionale rurale oder urbane Bevölkerungsstruktur und Besiedlungsdichte),
 - 2. der für die Versorgung bedeutsamen Verkehrsverbindungen,
@@ -153,16 +153,16 @@ eine wesentliche Verbesserung des Versorgungsangebots nachgewiesen werden kann.
 - e) ein geeigneter Arzt als verantwortlicher Leiter des ärztlichen Dienstes (§ 7 Abs. 1) namhaft gemacht wurde und für die Leitung der einzelnen Abteilungen und sonstigen Organisationseinheiten fachlich geeignete Personen als verantwortliche Ärzte namhaft gemacht worden sind (§ 7 Abs. 4) sowie glaubhaft gemacht wird, dass auch im übrigen die nach dem Anstaltszweck und dem in Aussicht genommenen Leistungsangebot erforderliche personelle Ausstattung gesichert sein wird;
 - f) der Abschluss einer Haftpflichtversicherung nachgewiesen ist, sofern eine solche gemäß § 5c erforderlich ist.
 (5) Ist der Rechtsträger der Krankenanstalt ein Krankenversicherungsträger, so bedarf es zur Errichtung einer bettenführenden Krankenanstalt keiner Bewilligung Die beabsichtigte Errichtung einer allgemeinen Krankenanstalt durch einen Sozialversicherungsträger ist der Landesregierung anzuzeigen. Die Bewilligung zum Betriebe der bettenführenden Krankenanstalt eines Sozialversicherungsträgers ist zu erteilen, wenn die Voraussetzungen des Abs. 4 lit. b bis e gegeben sind.
-(6) Weiters hat die Landesgesetzgebung vorzusehen, dass in Verfahren zur Erteilung der Bewilligung zur Errichtung einer Krankenanstalt und in Verfahren zur Vorabfeststellung des Bedarfs die gesetzliche Interessenvertretung privater Krankenanstalten und betroffene Sozialversicherungsträger hinsichtlich des nach § 3 Abs. 2 lit. a in Verbindung mit Abs. 2c zu prüfenden Bedarfs Parteistellung im Sinne des § 8 AVG und das Recht der Beschwerde an das Landesverwaltungsgericht gemäß Art. 132 Abs. 5 B-VG und gegen Erkenntnisse und Beschlüsse des Landesverwaltungsgerichtes das Recht auf Revision an den Verwaltungsgerichtshof gemäß Art. 133 Abs. 1 B-VG haben.
+(6) Weiters hat die Landesgesetzgebung vorzusehen, dass in Verfahren zur Erteilung der Bewilligung zur Errichtung einer Krankenanstalt und in Verfahren zur Vorabfeststellung des Bedarfs betroffene Sozialversicherungsträger hinsichtlich des nach § 3 Abs. 2 lit. a in Verbindung mit Abs. 2c zu prüfenden Bedarfs Parteistellung im Sinne des § 8 AVG und das Recht der Beschwerde an das Landesverwaltungsgericht gemäß Art. 132 Abs. 5 BVG und gegen Erkenntnisse und Beschlüsse des Landesverwaltungsgerichtes das Recht auf Revision an den Verwaltungsgerichtshof gemäß Art. 133 Abs. 1 BVG haben. Die Stellungnahmen der Sozialversicherungsträger zur Frage des Bedarfs haben im Wege des Dachverbandes zu erfolgen. Die gesetzliche Interessenvertretung privater Krankenanstalten hat die Möglichkeit, eine Stellungnahme in angemessener Frist abzugeben.
 (7) Durch die Landesgesetzgebung sind nähere Vorschriften über die Voraussetzungen zur Bewilligung der Errichtung und des Betriebes sowie die Sperre einer Krankenanstalt, die entgegen den Bestimmungen der Abs. 2 bis 4 betrieben wird, zu erlassen.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40211916","since":"2020-01-01","amended_by":"BGBl. I Nr. 13/2019"} -->
+<!-- {"label":"§ 3a","id":"NOR40258572","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Zulassungsverfahren für selbstständige Ambulatorien**
 § 3a. (1) Selbständige Ambulatorien bedürfen, sofern § 42d nicht anderes bestimmt, sowohl zu ihrer Errichtung als auch zu ihrem Betrieb einer Bewilligung der Landesregierung. Anträge auf Erteilung der Bewilligung zur Errichtung haben den Anstaltszweck und das in Aussicht genommene Leistungsangebot (Leistungsspektrum, Öffnungszeiten unter Berücksichtigung von Tagesrand- und Nachtzeiten, Sams-, Sonn- und Feiertagen sowie Leistungsvolumen einschließlich vorgesehener Personalausstattung, insbesondere vorgesehene Anzahl von Ärzten bzw. Zahnärzten) genau zu bezeichnen. Eine Vorabfeststellung zu den Voraussetzungen des Abs. 3 ist zulässig.
 (2) Die Bewilligung zur Errichtung darf nur erteilt werden, wenn insbesondere
-- 1. nach dem angegebenen Anstaltszweck und dem in Aussicht genommenen Leistungsangebot im Hinblick auf das bereits bestehende Versorgungsangebot öffentlicher, privater gemeinnütziger und sonstiger Krankenanstalten mit Kassenverträgen sowie auch im Hinblick auf das Versorgungsangebot durch Ambulanzen der genannten Krankenanstalten und kasseneigene Einrichtungen, niedergelassene Ärzte, Gruppenpraxen und selbstständige Ambulatorien, soweit sie sozialversicherungsrechtlich erstattungsfähige Leistungen erbringen, bei selbstständigen Zahnambulatorien auch im Hinblick auf niedergelassene Zahnärzte, Dentisten und zahnärztliche Gruppenpraxen, soweit sie sozialversicherungsrechtlich erstattungsfähige Leistungen erbringen,
+- 1. nach dem angegebenen Anstaltszweck und dem in Aussicht genommenen Leistungsangebot im Hinblick auf das bereits bestehende Versorgungsangebot öffentlicher, privater gemeinnütziger und sonstiger Krankenanstalten mit Kassenverträgen sowie auch im Hinblick auf das Versorgungsangebot durch Ambulanzen der genannten Krankenanstalten und kasseneigene Einrichtungen, niedergelassene Ärzte, Gruppenpraxen und selbstständige Ambulatorien jeweils mit Kassenverträgen, bei selbstständigen Zahnambulatorien auch im Hinblick auf niedergelassene Zahnärzte, Dentisten und zahnärztliche Gruppenpraxen jeweils mit Kassenverträgen,
   - a) zur Aufrechterhaltung einer qualitativ hochwertigen, ausgewogenen und allgemein zugänglichen Gesundheitsversorgung und
   - b) zur Wahrung des finanziellen Gleichgewichts des Systems der sozialen Sicherheit
 eine wesentliche Verbesserung des Versorgungsangebots im Einzugsgebiet erreicht werden kann,
@@ -173,20 +173,23 @@ Sofern ein Vertragsvergabeverfahren der Sozialversicherung über den verfahrensg
 (3) Bei der Beurteilung, ob eine wesentliche Verbesserung des Versorgungsangebots im Einzugsgebiet erreicht werden kann, sind ausgehend von den Ergebnissen der Planungen des jeweiligen RSG folgende Kriterien zu berücksichtigen:
 - 1. örtliche Verhältnisse (regionale rurale oder urbane Bevölkerungsstruktur und Besiedlungsdichte),
 - 2. die für die Versorgung bedeutsamen Verkehrsverbindungen,
-- 3. das Inanspruchnahmeverhalten und die Auslastung von bestehenden Leistungsanbietern, die sozialversicherungsrechtlich erstattungsfähige Leistungen erbringen, durch Pfleglinge,
-- 4. die durchschnittliche Belastung bestehender Leistungsanbieter gemäß Z 3 und
-- 5. der Entwicklungstendenzen in der Medizin bzw. Zahnmedizin.
-(3a) Wenn der verfahrensgegenständliche Leistungsumfang in den Verordnungen gemäß § 23 oder § 24 des Bundesgesetzes zur partnerschaftlichen Zielsteuerung-Gesundheit, BGBl. I Nr. 26/2017, geregelt ist, ist hinsichtlich des Bedarfs die Übereinstimmung des Vorhabens mit diesen Verordnungen zu prüfen. Ist das Vorhaben nicht in den genannten Verordnungen geregelt, ist Abs. 3 sinngemäß anzuwenden.
-(4) Die Landesregierung hat von einer Prüfung nach Abs. 2 Z 1 in Verbindung mit Abs. 3 abzusehen, wenn nach dem vorgesehenen Leistungsangebot im selbstständigen Ambulatorium ausschließlich sozialversicherungsrechtlich nicht erstattungsfähige Leistungen erbracht werden sollen. Die örtlich zuständige Landesstelle der Österreichischen Gesundheitskasse ist zur Frage, ob es sich beim Leistungsangebot um ausschließlich sozialversicherungsrechtlich nicht erstattungsfähige Leistungen handelt, zu hören. Darüber hinaus ist von der Prüfung des Bedarfes abzusehen, wenn bereits eine Errichtungsbewilligung erteilt wurde und die Verlegung des Standortes innerhalb desselben Einzugsgebietes erfolgt.
-(5) Im Bewilligungsverfahren bzw. Verfahren zur Vorabfeststellung ist ein Gutachten der Gesundheit Österreich GesmbH oder eines vergleichbaren Gesundheitsplanungsinstitut sowie eine begründete Stellungnahme des jeweiligen Landesgesundheitsfonds zum Vorliegen der Kriterien gemäß Abs. 3 einzuholen.
+- 3. das Inanspruchnahmeverhalten durch Patienten und die Auslastung von bestehenden Leistungsanbietern, die sozialversicherungsrechtlich erstattungsfähige Leistungen erbringen,
+- 4. die durchschnittliche Belastung bestehender Leistungsanbieter gemäß Z 3,
+- 5. Öffnungszeiten bestehender Leistungsanbieter gemäß Z 3, insbesondere an Tagesrandzeiten und an Wochenenden, und
+- 6. der Entwicklungstendenzen in der Medizin bzw. Zahnmedizin.
+(Anm.: Abs. 3a aufgehoben durch Art. 2 Z 7, BGBl. I Nr. 191/2023)
+(4) Die Landesregierung hat von einer Prüfung nach Abs. 2 Z 1 in Verbindung mit Abs. 3 abzusehen, wenn
+- 1. der verfahrensgegenständliche Leistungsumfang sowie das Einzugsgebiet in den Verordnungen gemäß § 23 oder § 24 GZG geregelt sind, oder
+- 2. nach dem vorgesehenen Leistungsangebot im selbstständigen Ambulatorium ausschließlich sozialversicherungsrechtlich nicht erstattungsfähige Leistungen erbracht werden sollen, wobei die Österreichische Gesundheitskasse zur Frage, ob es sich beim Leistungsangebot um ausschließlich sozialversicherungsrechtlich nicht erstattungsfähige Leistungen handelt, zu hören ist, oder
+- 3. bereits eine Errichtungsbewilligung erteilt wurde und die Verlegung des Standortes innerhalb desselben Einzugsgebietes erfolgt.
+(5) Im Bewilligungsverfahren bzw. Verfahren zur Vorabfeststellung ist ausgenommen in den Fällen des Abs. 4 ein Gutachten der Gesundheit Österreich GesmbH oder eines vergleichbaren Gesundheitsplanungsinstitut sowie eine begründete Stellungnahme des jeweiligen Landesgesundheitsfonds hinsichtlich des Bedarfs unter Zugrundelegung der Kriterien gemäß Abs. 3 einzuholen.
 (6) Die Vorlage von Unterlagen zum Nachweis der Voraussetzungen nach Abs. 2 Z 2 bis 4 ist nicht erforderlich, wenn eine gesonderte Vorabfeststellung zu den Voraussetzungen nach Abs. 3 beantragt wird.
 (7) Die Errichtungsbewilligung hat – ausgenommen im Fall des Abs. 4 – im Rahmen des Antrags jedenfalls das Leistungsvolumen, das Leistungsspektrum und bedarfsgerechte Öffnungszeiten (Berücksichtigung von Tagesrand- und Nachtzeiten und von Sams-, Sonn- und Feiertagen) sowie erforderlichenfalls Bereitschaftszeiten und – soweit sinnvoll – die Verpflichtung zur Durchführung von Hausbesuchen durch Auflagen festzulegen.
-(8) Weiters hat die Landesgesetzgebung vorzusehen, dass in Verfahren zur Erteilung der Bewilligung zur Errichtung eines selbständigen Ambulatoriums – ausgenommen im Fall des Abs. 4 – betroffene Sozialversicherungsträger, die gesetzliche Interessenvertretung privater Krankenanstalten und die zuständige Landesärztekammer bzw. bei selbstständigen Zahnambulatorien die Österreichische Zahnärztekammer hinsichtlich des Bedarfs Parteistellung im Sinne des § 8 AVG und das Recht der Beschwerde an das Landesverwaltungsgericht gemäß Art. 132 Abs. 5 B-VG und gegen Erkenntnisse und Beschlüsse des Landesverwaltungsgerichts das Recht der Revision an den Verwaltungsgerichtshof gemäß Art. 133 Abs. 1 B-VG haben. Dies gilt auch für Verfahren zur Vorabfeststellung zu den Voraussetzungen des Abs. 3.
-(9) Die Errichtungsbewilligung für ein selbstständiges Ambulatorium, dessen Rechtsträger ein Krankenversicherungsträger ist, ist zu erteilen, wenn ein Einvernehmen zwischen dem Krankenversicherungsträger und mit der in Betracht kommenden örtlich zuständigen Landesärztekammer bzw. der Österreichischen Zahnärztekammer oder zwischen dem Dachverband der Sozialversicherungsträger und der Österreichischen Ärztekammer bzw. der Österreichischen Zahnärztekammer vorliegt (§ 339 ASVG). Dies ist jedenfalls dann der Fall, wenn ein Auswahlverfahren für Primärversorgungseinheiten nach § 14 des Primärversorgungsgesetzes, BGBl. I Nr. 131/2017, zu keinem positiven Abschluss geführt hat. Liegt kein Einvernehmen vor, ist die Bewilligung zur Errichtung zu erteilen, wenn durch die Landesregierung festgestellt wurde, dass eine wesentliche Verbesserung des Versorgungsangebots im Einzugsgebiet erreicht werden kann. Der erste und zweite Satz gelten auch dann, wenn der Krankenversicherungsträger Dritte mit dem Betrieb eines selbstständigen Ambulatoriums betraut.
-(10) Die Landesgesetzgebung hat vorzusehen, dass einer Beschwerde einer Landesärztekammer an das Landesverwaltungsgericht und einer Revision einer Landesärztekammer an den Verwaltungsgerichtshof gemäß Abs. 8 in Verfahren zur Erteilung der Errichtungsbewilligung für eine eigene Einrichtung für Zwecke der Primärversorgung eines gesetzlichen Krankenversicherungsträgers gemäß § 339 ASVG keine aufschiebende Wirkung zukommt.
+(8) Weiters hat die Landesgesetzgebung vorzusehen, dass in Verfahren zur Erteilung der Bewilligung zur Errichtung eines selbständigen Ambulatoriums – ausgenommen in den Fällen des Abs. 4 – betroffene Sozialversicherungsträger, hinsichtlich des Bedarfs Parteistellung im Sinne des § 8 AVG und das Recht der Beschwerde an das Landesverwaltungsgericht gemäß Art. 132 Abs. 5 BVG und gegen Erkenntnisse und Beschlüsse des Landesverwaltungsgerichts das Recht der Revision an den Verwaltungsgerichtshof gemäß Art. 133 Abs. 1 BVG haben. Dies gilt auch für Verfahren zur Vorabfeststellung zu den Voraussetzungen des Abs. 3. Die Stellungnahmen der Sozialversicherungsträger zur Frage des Bedarfs haben im Wege des Dachverbandes zu erfolgen. Die gesetzliche Interessenvertretung privater Krankenanstalten und die zuständige Landesärztekammer bzw. bei selbstständigen Zahnambulatorien die Österreichische Zahnärztekammer haben die Möglichkeit, eine Stellungnahme in angemessener Frist abzugeben.
+(Anm.: Abs. 9 und 10 aufgehoben durch Art. 2 Z 10, BGBl. I Nr. 191/2023)
 
 ## § 3b
-<!-- {"label":"§ 3b","id":"NOR40179621","since":"2016-02-24","amended_by":"BGBl. I Nr. 3/2016"} -->
+<!-- {"label":"§ 3b","id":"NOR40258573","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 § 3b. (1) Eine Bewilligung zum Betrieb eines selbstständigen Ambulatoriums ist zu erteilen, wenn insbesondere
 - 1. die Bewilligung zur Errichtung erteilt worden ist;
@@ -194,7 +197,7 @@ Sofern ein Vertragsvergabeverfahren der Sozialversicherung über den verfahrensg
 - 3. gegen die für den inneren Betrieb der Anstalt vorgesehene Anstaltsordnung (§ 6) keine Bedenken bestehen;
 - 4. ein geeigneter Arzt als verantwortlicher Leiter des ärztlichen oder ein geeigneter Zahnarzt als verantwortlicher Leiter des zahnärztlichen Dienstes (§§ 7 Abs. 1 und 7a Abs. 1) namhaft gemacht wurde sowie glaubhaft gemacht wird, dass auch im übrigen die nach dem Anstaltszweck und dem in Aussicht genommenen Leistungsangebot erforderliche personelle Ausstattung gesichert sein wird; und
 - 5. der Abschluss einer Haftpflichtversicherung nachgewiesen ist, sofern eine solche gemäß § 5c erforderlich ist.
-(2) Die Bewilligung zum Betriebe des selbstständigen Ambulatoriums eines Krankenversicherungsträgers ist zu erteilen, wenn eine Einigung gemäß § 339 ASVG oder eine Errichtungsbewilligung gemäß § 3a Abs. 9 zweiter Satz vorliegt und die Voraussetzungen des Abs. 1 Z 2 bis 4 gegeben sind.
+(2) Die Bewilligung zum Betriebe des selbstständigen Ambulatoriums eines Krankenversicherungsträgers ist zu erteilen, wenn die Voraussetzungen des Abs. 1 Z 1 bis 4 gegeben sind.
 (3) Durch die Landesgesetzgebung sind nähere Vorschriften über die Voraussetzungen zur Bewilligung der Errichtung und des Betriebes sowie die Sperre eines selbstständigen Ambulatoriums, das entgegen den Bestimmungen der § 3a und Abs. 1 betrieben wird, zu erlassen.
 
 ## § 3c
@@ -503,16 +506,18 @@ unter Einhaltung der Datenschutz-Grundverordnung zu verarbeiten.
 (5) Die Landesgesetzgebung kann die Rechtsträger von Krankenanstalten ermächtigen, die Speicherung, Verarbeitung und Aufbewahrung von Krankengeschichten anderen Rechtsträgern zu übertragen, wenn für diese Rechtsträger und die in ihnen beschäftigten Personen eine gesetzliche Verschwiegenheitspflicht besteht oder durch die Landesgesetzgebung auferlegt wird. Die Ermächtigung kann auch die Speicherung, Verarbeitung und Aufbewahrung mittels automationsunterstützter Datenverarbeitung beinhalten. Die Übermittlungen von personenbezogenen Daten im Wege eines Auftragsverarbeiters, dem die Verarbeitung übertragen wurde, durch den Rechtsträger einer Krankenanstalt ist nur an Ärzte, Zahnärzte oder Krankenanstalten zulässig, in deren Behandlung die betroffenen Personen stehen.
 
 ## § 10a
-<!-- {"label":"§ 10a","id":"NOR40190591","since":"2017-01-18","amended_by":"BGBl. I Nr. 26/2017"} -->
+<!-- {"label":"§ 10a","id":"NOR40258574","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
-§ 10a. (1) Die Landesgesetzgebung hat die Landesregierung zu verpflichten, dass in Fällen, in denen kein Einvernehmen über die verbindlich zu erklärenden Teile des RSG bzw. deren Änderungen entsprechend den Bestimmungen im § 23 Abs. 2 des Bundesgesetzes zur partnerschaftlichen Zielsteuerung-Gesundheit, BGBl. I Nr. 26/2017 in der Landes-Zielsteuerungskommission zustande kommt, auf Basis der gemeinsamen Festlegungen in der partnerschaftlichen Zielsteuerung-Gesundheit im Rahmen eines Regionalen Strukturplanes Gesundheit für Fondskrankenanstalten einen Landeskrankenanstaltenplan durch Verordnung zu erlassen. Dieser Landeskrankenanstaltenplan hat sich im Rahmen des Zielsteuerungsvertrages gemäß § 10 des Bundesgesetzes zur partnerschaftlichen Zielsteuerung-Gesundheit und des Österreichischen Strukturplanes Gesundheit (ÖSG) zu befinden. Dabei sind, um eine verbindliche österreichweit auf einheitlichen Grundsätzen basierende Krankenanstaltenplanung mit integrierter Leistungsangebotsplanung zu gewährleisten, die im ÖSG vereinbarten Zielvorstellungen, Planungsgrundsätze und -methoden zu berücksichtigen.(2) Im Landeskrankenanstaltenplan ist jedenfalls festzulegen:
+§ 10a. (1) Die Landesgesetzgebung hat die Landesregierung zu verpflichten, dass in Fällen, in denen kein Einvernehmen über die verbindlich zu erklärenden Teile des RSG bzw. deren Änderungen entsprechend den Bestimmungen im § 23 Abs. 2 des Bundesgesetzes zur partnerschaftlichen Zielsteuerung-Gesundheit, BGBl. I Nr. 26/2017 in der Landes-Zielsteuerungskommission zustande kommt, auf Basis der gemeinsamen Festlegungen in der partnerschaftlichen Zielsteuerung-Gesundheit im Rahmen eines Regionalen Strukturplanes Gesundheit für Fondskrankenanstalten einen Landeskrankenanstaltenplan durch Verordnung zu erlassen. Dieser Landeskrankenanstaltenplan hat sich im Rahmen des Zielsteuerungsvertrages gemäß § 10 des Bundesgesetzes zur partnerschaftlichen Zielsteuerung-Gesundheit und des Österreichischen Strukturplanes Gesundheit (ÖSG) zu befinden. Dabei sind, um eine verbindliche österreichweit auf einheitlichen Grundsätzen basierende Krankenanstaltenplanung mit integrierter Leistungsangebotsplanung zu gewährleisten, die im ÖSG vereinbarten Zielvorstellungen, Planungsgrundsätze und -methoden zu berücksichtigen.
+(2) Im Landeskrankenanstaltenplan ist jedenfalls festzulegen:
 - 1. die Standorte der Fondskrankenanstalten,
 - 2. die maximale Gesamtbettenzahlen (für Normalpflege und Intensivbereich) je Standort,
 - 3. die medizinischen Fachbereiche je Standort,
 - 4. die für die Fachbereiche jeweils vorgesehenen fachrichtungsbezogenen Organisationsformen je Standort,
 - 5. Art und Anzahl der medizinisch technischen Großgeräte je Standort,
 - 6. die maximale Bettenzahl je Fachbereich bezogen auf das Land und die Versorgungsregionen oder bezogen auf die Standorte,
-- 7. Festlegung von Referenzzentren und speziellen Versorgungsbereichen je Standort.
+- 7. die minimale Anzahl an Tagesklinikplätzen und ambulanter Betreuungsplätze je Fachrichtung und Standort,
+- 8. Festlegung von Referenzzentren und speziellen Versorgungsbereichen je Standort.
 (3) Erfolgen die Festlegungen gemäß Abs. 2 Z 6 nicht bezogen auf die Standorte, sind in Zusammenhang mit § 3 Abs. 2b und 2c die zur Realisierung beabsichtigten Bettenkapazitäten je Fachbereich und Standort im Regionalen Strukturplan Gesundheit zumindest unverbindlich mit Informationscharakter auszuweisen.
 (4) Die Landesgesetzgebung hat die Landesregierung zu verpflichten, den auf Landesebene zwischen dem Land und der Sozialversicherung im jeweiligen Landesgesundheitsfonds abgestimmten Regionalen Strukturplan Gesundheit auf der Homepage des jeweiligen Landes in der jeweils aktuellen Fassung zu veröffentlichen.
 
@@ -628,7 +633,7 @@ unter Einhaltung der Datenschutz-Grundverordnung zu verarbeiten.
 (3) Im Falle eines Angliederungsvertrages gelten die von der Hauptanstalt in der angegliederten Anstalt untergebrachten Pfleglinge als Pfleglinge der Hauptanstalt.
 
 ## § 19a
-<!-- {"label":"§ 19a","id":"NOR40210570","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 19a","id":"NOR40258575","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Arzneimittelkommission**
 § 19a. (1) Die Träger von Krankenanstalten haben hinsichtlich der Auswahl und des Einsatzes von Arzneimitteln Arzneimittelkommissionen einzurichten. Die Landesgesetzgebung kann vorsehen, dass eine Arzneimittelkommission auch für mehrere Krankenanstalten eingerichtet wird.
@@ -636,7 +641,7 @@ unter Einhaltung der Datenschutz-Grundverordnung zu verarbeiten.
 - 1. Erstellen einer Liste der Arzneimittel, die in der Krankenanstalt Anwendung finden (Arzneimittelliste);
 - 2. Adaptierung der Arzneimittelliste;
 - 3. Erarbeitung von Richtlinien über die Beschaffung von und den Umgang mit Arzneimitteln.
-(3) Die Träger von Krankenanstalten haben sicherzustellen, dass die Arzneimittelkommission bei der Erfüllung ihrer Aufgabe die Beschlüsse der Bundes-Zielsteuerungskommission in Angelegenheiten der gemeinsamen Medikamentenkommission gemäß § 13 Abs. 2 des Bundesgesetzes zur partnerschaftlichen Zielsteuerung-Gesundheit sowie insbesondere nachstehende Grundsätze berücksichtigt:
+(3) Die Träger von Krankenanstalten haben sicherzustellen, dass die Arzneimittelkommission bei der Erfüllung ihrer Aufgabe unter Anwendung der Empfehlungen des Bewertungsboards gemäß § 62d insbesondere nachstehende Grundsätze berücksichtigt:
 - 1. Für die Anwendung der Arzneimittel ist ausschließlich der Gesundheitszustand der Pfleglinge maßgeblich.
 - 2. Die Auswahl und Anwendung der Arzneimittel darf nur nach den Grundsätzen und anerkannten Methoden der medizinischen und pharmazeutischen Wissenschaft erfolgen.
 - 3. Die Erstellung der Arzneimittelliste hat unter Bedachtnahme auf den Anstaltszweck und das Leistungsangebot so zu erfolgen, dass die gebotene Versorgung der Pfleglinge mit Arzneimitteln sicher gestellt ist.
@@ -644,16 +649,16 @@ unter Einhaltung der Datenschutz-Grundverordnung zu verarbeiten.
 (4) Bei der Erarbeitung von Richtlinien über die Beschaffung und den Umgang mit Arzneimitteln ist neben den Grundsätzen gemäß Abs. 3 auch auf die Zweckmäßigkeit und Wirtschaftlichkeit Bedacht zu nehmen, insbesondere, dass
 - 1. von mehreren therapeutisch gleichwertigen Arzneimitteln das ökonomisch günstigste gewählt wird;
 - 2. gegebenenfalls statt der Verordnung von Arzneimitteln überhaupt andere, zB therapeutisch gleichwertige Maßnahmen, die zweckmäßiger und wirtschaftlicher wären, ergriffen werden;
-- 3. bei der Verordnung von Arzneimitteln für die Versorgung nach der Entlassung von mehreren therapeutisch gleichwertigen Arzneimitteln das im Falle einer entgeltlichen Beschaffung ökonomisch günstigste gewählt und, wenn medizinisch vertretbar, das vom Dachverband der Sozialversicherungsträger herausgegebene Heilmittelverzeichnis und die darin enthaltenen Richtlinien für die ökonomische Verschreibweise berücksichtigt werden.
-(5) Die Landesgesetzgebung hat die Träger von Krankenanstalten zu verpflichten, dafür Sorge zu tragen, dass die in der Arzneimittelliste enthaltenen Arzneimittel in der Krankenanstalt Anwendung finden und dass bei Abweichung von der Arzneimittelliste im Einzelfall die medizinische Notwendigkeit dieser Abweichung der Arzneimittelkommission nachträglich zur Kenntnis zu bringen und zu begründen ist.
+- 3. bei der Verordnung von Arzneimitteln für die Versorgung nach der Entlassung von mehreren therapeutisch gleichwertigen Arzneimitteln das im Falle einer entgeltlichen Beschaffung ökonomisch günstigste gewählt und, wenn medizinisch vertretbar, das vom Dachverband der Sozialversicherungsträger herausgegebene Erstattungskodex und die Richtlinien für die ökonomische Verschreibweise berücksichtigt werden.
+(5) Die Landesgesetzgebung hat die Träger von Krankenanstalten zu verpflichten, dafür Sorge zu tragen, dass ausschließlich die in der Arzneimittelliste enthaltenen Arzneimittel in der Krankenanstalt Anwendung finden und dass bei Abweichung von der Arzneimittelliste im Einzelfall die medizinische Notwendigkeit dieser Abweichung der Arzneimittelkommission nachträglich zur Kenntnis zu bringen und zu begründen ist.
 (6) Die Landesgesetzgebung hat sicher zu stellen, dass der Arzneimittelkommission jedenfalls ein Vertreter der Sozialversicherung angehört und dass im Wege der Geschäftsordnung der Arzneimittelkommission festgelegt wird, dass die Vorgangsweise gemäß Abs. 4 Z 3 mit diesem Vertreter abzustimmen ist. Darüber hinaus kann die Landesgesetzgebung weitere Vorschriften über die Arzneimittelkommission, insbesondere deren Zusammensetzung, über die Geschäftsordnung, die Einberufung der Kommission, die Verhandlungsführung sowie die von der Kommission allenfalls wahrzunehmenden Kontrollaufgaben, erlassen.
 (7) Die Arzneimittelkommission hat sich eine Geschäftsordnung zu geben. Weiters hat die Landesgesetzgebung sicherzustellen, dass die Mitglieder der Arzneimittelkommissionen in Ausübung ihrer Tätigkeit keinen Weisungen unterliegen.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40010401","since":"2000-08-09","amended_by":"BGBl. I Nr. 80/2000"} -->
+<!-- {"label":"§ 20","id":"NOR40258576","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Arzneimittelvorrat.**
-§ 20. (1) In öffentlichen Krankenanstalten, in denen Anstaltsapotheken nicht bestehen, muß ein hinlänglicher Vorrat an Arzneimitteln, die nach der Eigenart der Krankenanstalt gewöhnlich erforderlich sind, angelegt sein. Für die Bezeichnung und Verwahrung sind die für die ärztlichen Hausapotheken geltenden Vorschriften sinngemäß anzuwenden. Eine Anfertigung oder sonstige Zubereitung von Arzneien ist nicht zulässig. Arzneien dürfen an die Pfleglinge nur unter der Verantwortung eines Arztes verabreicht werden.
+§ 20. (1) In öffentlichen Krankenanstalten, in denen Anstaltsapotheken nicht bestehen, muss ein hinlänglicher Vorrat an Arzneimitteln, die nach der Eigenart der Krankenanstalt gewöhnlich erforderlich sind und entsprechend der von der Arzneimittelkommission gemäß § 19a erstellten Arzneimittelliste, angelegt sein. Für die Bezeichnung und Verwahrung sind die für die ärztlichen Hausapotheken geltenden Vorschriften sinngemäß anzuwenden. Eine Anfertigung oder sonstige Zubereitung von Arzneien ist nicht zulässig. Arzneien dürfen an die Pfleglinge nur unter der Verantwortung eines Arztes verabreicht werden.
 (2) Der Arzneimittelvorrat ist hinsichtlich der vorschriftsmäßigen Aufbewahrung und Beschaffenheit der einzelnen Arzneimittel vom Amtsarzt der Bezirksverwaltungsbehörde, allenfalls, soweit nicht die Gebietskörperschaften als Anstaltsträger über eigene Fachkräfte verfügen, unter Beiziehung eines Bediensteten des Bundesinstituts für Arzneimittel in Wien, mindestens einmal in zwei Jahren zu überprüfen.
 (3) Die Rechtsträger öffentlicher Krankenanstalten haben, wenn sie keine Anstaltsapotheke betreiben, die Arzneimittel aus einer Apotheke im Europäischen Wirtschaftsraum zu beziehen.
 (4) Öffentliche Krankenanstalten, die keine Anstaltsapotheke betreiben, haben Konsiliarapotheker zu bestellen, wenn durch die beliefernde Apotheke die Erfüllung der im Abs. 5 genannten Aufgaben nicht gewährleistet ist. Zum Konsiliarapotheker darf nur ein Magister der Pharmazie bestellt werden, der die Berechtigung zur Ausübung der fachlichen Tätigkeit im Apothekenbetrieb nach erfolgter praktischer Ausbildung erlangt hat und zumindest im überwiegenden Ausmaß in einer inländischen Apotheke tätig und in der Lage ist, die im Abs. 5 genannten Aufgaben zu erfüllen. Die Bestellung bedarf der Genehmigung der Landesregierung.
@@ -707,7 +712,7 @@ zu übermitteln.
 (3) Über jede Obduktion ist eine Niederschrift zur Krankengeschichte aufzunehmen und gemäß § 10 Abs. 1 Z 3 zu verwahren.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40179634","since":"2016-02-24","amended_by":"BGBl. I Nr. 3/2016"} -->
+<!-- {"label":"§ 26","id":"NOR40258577","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Anstaltsambulatorien.**
 § 26. (1) In öffentlichen Krankenanstalten der im § 2 Abs. 1 Z 1 und 2 angeführten Arten sind Personen, die einer Aufnahme in Anstaltspflege nicht bedürfen, ambulant zu untersuchen oder zu behandeln, wenn es
@@ -716,8 +721,9 @@ zu übermitteln.
 - 3. zur Anwendung von Untersuchungs- und Behandlungsmethoden mit solchen Behelfen, die außerhalb der Anstalt in angemessener Entfernung vom Wohnort des Patienten nicht in geeigneter Weise oder nur in unzureichendem Ausmaß zur Verfügung stehen,
 - 4. über ärztliche oder zahnärztliche Zuweisung zur Befunderhebung vor Aufnahme in die Anstaltspflege,
 - 5. im Zusammenhang mit Organ-, Gewebe- und Blutspenden,
-- 6. zur Durchführung klinischer Prüfungen von Arzneimitteln oder Medizinprodukten oder
-- 7. für Maßnahmen der Fortpflanzungsmedizin
+- 6. zur Durchführung klinischer Prüfungen von Arzneimitteln oder Medizinprodukten,
+- 7. für Maßnahmen der Fortpflanzungsmedizin oder
+- 8. für die Erfüllung allenfalls darüber hinausgehender in den Verordnungen gemäß § 23 oder § 24 des Bundesgesetzes zur partnerschaftlichen Zielsteuerung-Gesundheit, BGBl. I Nr. 26/2017, festgelegter Aufgaben/Leistungen
 notwendig ist.
 (2) Ferner steht den im Abs. 1 genannten Krankenanstalten das Recht zu, Vorsorgeuntersuchungen ambulant durchzuführen. Die Aufnahme dieser Tätigkeit ist der Landesregierung anzuzeigen.
 (3) Die Träger können ihrer Verpflichtung nach Abs. 1 auch durch Vereinbarung mit anderen Rechtsträgern von Krankenanstalten, mit Gruppenpraxen oder anderen ärztlichen Kooperationsformen entsprechen. Dabei ist insbesondere sicherzustellen, dass alle einschlägigen Bestimmungen dieses Bundesgesetzes eingehalten werden. Solche Verträge bedürfen der Genehmigung der Landesregierung.
@@ -1023,12 +1029,21 @@ Diese Dokumentation muss jedenfalls auch statistische Auswertungen ermöglichen.
 § 56a. Zur Wahrnehmung der Aufgaben gemäß § 26 des Gesundheits-Zielsteuerungsgesetzes sowie der Aufgaben im Sinne der nachfolgenden Bestimmungen dieses Gesetzes ist beim für das Gesundheitswesen zuständigen Bundesministerium die Bundesgesundheitsagentur als Fonds mit eigener Rechtspersönlichkeit einzurichten.
 
 ## § 57
-<!-- {"label":"§ 57","id":"NOR40210572","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 57","id":"NOR40258578","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Zweckzuschüsse des Bundes**
 § 57. (1) Der Bund hat der Bundesgesundheitsagentur gemäß § 56a jährlich folgende Mittel für die Finanzierung von öffentlichen Krankenanstalten gemäß § 2 Abs. 1 Z 1 und 2 mit Ausnahme der Pflegeabteilungen in öffentlichen Krankenanstalten für Psychiatrie und private Krankenanstalten der im § 2 Abs. 1 Z 1 bezeichneten Art, die gemäß § 16 gemeinnützig geführte Krankenanstalten sind, zu gewähren:
 - 1. 0,453115 % des Nettoaufkommens an den Abgaben mit einheitlichem Schlüssel (§ 10 Abs. 1 FAG 2017) und
 - 2. 0,411633 % des Nettoaufkommens an den Abgaben mit einheitlichem Schlüssel (§ 10 Abs. 1 FAG 2017).
+(1a) Der Bund hat der Bundesgesundheitsagentur zusätzlich für den Zeitraum 2024 bis 2028 folgende zweckgewidmete Beiträge gemäß Art. 31 der Vereinbarung gemäß 15a BVG Organisation und Finanzierung des Gesundheitswesens zu gewähren:
+- 1. Stärkung des niedergelassenen Bereichs: jährlich 300 Millionen Euro (über die Laufzeit 1.500 Millionen Euro),
+- 2. Stärkung des spitalsambulanten Bereichs und für Strukturreformen über die Laufzeit 3.016,9 Millionen Euro:
+  - a) 2024: 550,0 Millionen Euro,
+  - b) 2025: 577,5 Millionen Euro,
+  - c) 2026: 603,5 Millionen Euro,
+  - d) 2027: 629,4 Millionen Euro,
+  - e) 2028: 656,5 Millionen Euro,
+- 3. Medikamente: jährlich 3 Millionen Euro (über die Laufzeit 15 Millionen Euro).
 (2) Der Bund hat sich an den Kosten, die aus dem Absehen von einem Kostenbeitrag nach § 27a Abs. 7 und § 447f Z 4 ASVG resultieren, mit einem Betrag in der Höhe von fünf Millionen Euro jährlich zu beteiligen und diesen Betrag der Bundesgesundheitsagentur jeweils bis zum 13. April zu überweisen. Die Bundesgesundheitsagentur hat diese Mittel entsprechend der Volkszahl nach § 10 Abs. 7 FAG 2017, wobei die entsprechenden Hundertsätze auf drei Kommastellen kaufmännisch gerundet zu errechnen sind, den Landesgesundheitsfonds jeweils am 20. April zu überweisen.
 (3) Der Dachverband der Sozialversicherungsträger leistet für Rechnung der in ihm zusammengefassten Sozialversicherungsträger an die Bundesgesundheitsagentur gemäß § 56a jährlich Mittel in der Höhe von 83.573.759,29 Euro.
 (4) Die Bundesgesundheitsagentur leistet an die Landesgesundheitsfonds zur Finanzierung der in Abs. 1 genannten Krankenanstalten jährlich folgende Beiträge:
@@ -1068,7 +1083,7 @@ die in den Jahren 2020 und 2021 im Zusammenhang mit der COVID-19-Pandemie entsta
 (5) Ab dem Jahr 2009 sind die Mittel gemäß § 57 Abs. 4 Z 2, 3, 5 und 6 in Vorschüssen zu erbringen. Die Höhe der Teilbeträge richtet sich nach der jeweils letzten Prognose über die Entwicklung der Einnahmen an den Abgaben mit einheitlichem Schlüssel; wenn die tatsächliche Entwicklung der Einnahmen eine deutliche Abweichung von dieser Prognose erwarten lässt, kann der letzte Teilbetrag entsprechend angepasst werden. Die Zwischenabrechnung und die endgültige Abrechnung haben im Rahmen der Abrechnung der Vorschüsse auf die Ertragsanteile an den gemeinschaftlichen Bundesabgaben gemäß § 12 Abs. 1 FAG 2008, BGBl. I Nr. 103/2007, oder der an die Stelle dieser Bestimmung tretenden Norm in der jeweils geltenden Fassung zu erfolgen. Dabei entstehende Übergenüsse oder Guthaben der Bundesgesundheitsagentur sind auszugleichen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40241864","since":"2021-01-01","amended_by":"BGBl. I Nr. 9/2022"} -->
+<!-- {"label":"§ 59","id":"NOR40258579","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 § 59. (1) Die Mittel gemäß § 57 Abs. 4 Z 1 und 2 sind auf die Landesgesundheitsfonds nach folgendem Hundertsatzverhältnis aufzuteilen:
 | Burgenland | 2,572 |
@@ -1098,12 +1113,14 @@ die in den Jahren 2020 und 2021 im Zusammenhang mit der COVID-19-Pandemie entsta
   - a) 3,63 Mio. Euro für den Landesgesundheitsfonds Oberösterreich
   - b) 4,36 Mio. Euro für den Landesgesundheitsfonds Steiermark
   - c) 3,63 Mio. Euro für den Landesgesundheitsfonds Tirol.
-- 2. Sodann sind
-  - a) jährlich 3,4 Millionen Euro zur Förderung des Transplantationswesens,
-  - b) jährlich in den Jahren 2017 bis 2021 5 Millionen Euro und ab dem Jahr 2022 7,5 Millionen Euro zur Finanzierung von Projekten und Planungen sowie zur Abgeltung von Leistungen, die von der Gesundheit Österreich GmbH für die Bundesgesundheitsagentur erbracht werden; ab dem Jahr 2022 im Bedarfsfall aufgrund eines Beschlusses der Bundes-Zielsteuerungskommission zusätzlich bis zu einer Million Euro für Maßnahmen im Zusammenhang mit der Umsetzung der Judikatur des VfGH zum übertragenen Wirkungsbereich der Ärztekammer,
-  - c) jährlich 3,5 Millionen Euro zur Finanzierung weiterer Projekte und Planungen im Sinne der lit. a und für wesentliche Gesundheitsförderungs- und Vorsorgeprogramme sowie Behandlungsmaßnahmen von überregionaler Bedeutung, deren Verwendung im Einvernehmen mit den Ländern und der Sozialversicherung festgelegt wird,
-  - d) jährlich 10 Millionen Euro und ab dem Jahr 2022 im Bedarfsfall aufgrund eines Beschlusses der Bundes-Zielsteuerungskommission von maximal 20 Millionen Euro zur Finanzierung von überregionalen Vorhaben gemäß § 59g und
-  - e) 23,917 Millionen Euro für den Zeitraum 2017 bis 2023 zur Finanzierung von ELGA nach Maßgabe entsprechender Beschlüsse der Bundes-Zielsteuerungskommission
+- 2. Sodann sind jährlich
+  - a) 5 Millionen Euro zur Förderung des Transplantationswesens,
+  - b) ab dem Jahr 2024 12,5 Millionen Euro zur Finanzierung von Projekten und Planungen, insbesondere auch im Hinblick auf die Anforderungen aufgrund der erforderlichen Strukturmaßnahmen gemäß Art. 31 der Vereinbarung gemäß Art. 15a BVG über die Organisation und Finanzierung des Gesundheitswesens sowie zur Abgeltung von Leistungen, die von der Gesundheit Österreich GmbH für die Bundesgesundheitsagentur erbracht werden,
+  - c) 3,5 Millionen Euro zur Finanzierung weiterer Projekte und Planungen im Sinne der lit. a und für wesentliche Gesundheitsförderungs- und Vorsorgeprogramme sowie Behandlungsmaßnahmen von überregionaler Bedeutung, deren Verwendung im Einvernehmen mit den Ländern und der Sozialversicherung festgelegt wird,
+  - d) 40 Millionen Euro zur Finanzierung von überregionalen Vorhaben gemäß § 59g mit der Option auf Erhöhung durch Beschluss der Bundes-Zielsteuerungskommission,
+  - e) 3,417 Millionen Euro zur Finanzierung des Länderanteils an ELGA nach Maßgabe entsprechender Beschlüsse der Bundes-Zielsteuerungskommission,
+  - f) 17 Millionen Euro zur Finanzierung des Länderanteils an der Drittelfinanzierung der Vorhaben im Bereich Digitalisierung/eHealth und
+  - g) 43 Millionen Euro zur Finanzierung des Länderanteils an der Drittelfinanzierung der Vorhaben gemäß Art. 31 Abs. 1 Z 4 und 5 Vereinbarung gemäß Art. 15a BVG über die Organisation und Finanzierung des Gesundheitswesens
 einzubehalten und gemäß den §§ 59d bis 59g bzw. entsprechend der Beschlüsse der Bundes-Zielsteuerungskommission zu verwenden.
 - 3. Von den nach den Abzügen gemäß Z 2 verbleibenden Mitteln sind weiters allfällige für Anstaltspflege im Ausland aufzuwendende Mittel jährlich abzuziehen und gemäß Art. 44 Abs. 2 der für die Jahre ab 2017 abgeschlossenen Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens zu verwenden.
 - 4. Die nach den Abzügen gemäß Z 2 und 3 verbleibenden Mittel sind entsprechend der Volkszahl, die sich nach dem von der Statistik Österreich auf Grund der ordentlichen Volkszählung 2001 festgestellten Ergebnis bestimmt, wobei die entsprechenden Hundertsätze auf drei Kommastellen kaufmännisch gerundet zu errechnen sind, den Landesgesundheitsfonds nach Maßgabe des § 59c zu überweisen.
@@ -1127,6 +1144,18 @@ einzubehalten und gemäß den §§ 59d bis 59g bzw. entsprechend der Beschlüsse
 | Wien | 23,036 |
 (9) Die Mittel gemäß Abs. 8 Z 1 und 2 sind in vier gleich hohen Teilbeträgen jeweils am 20. April, 20. Juli, 20. Oktober und 20. Jänner des Folgejahres, wobei die erste Rate am 20. April 2008 fällig ist, an die Landesgesundheitsfonds zu überweisen.
 (10) Ab dem Jahr 2009 sind die Mittel gemäß § 57 Abs. 4 Z 2, 3, 5 und 6 – mit Ausnahme der Vorweganteile gemäß Abs. 6 Z 1 und Abs. 8 Z 1 – in Vorschüssen an die Landesgesundheitsfonds zu überweisen. Die Höhe der Teilbeträge richtet sich nach der jeweils letzten Prognose über die Entwicklung der Einnahmen an den Abgaben mit einheitlichem Schlüssel; wenn die tatsächliche Entwicklung der Einnahmen eine deutliche Abweichung von dieser Prognose erwarten lässt, kann der letzte Teilbetrag entsprechend angepasst werden. Die Zwischenabrechnung und die endgültige Abrechnung haben im Rahmen der Abrechnung der Vorschüsse auf die Ertragsanteile an den gemeinschaftlichen Bundesabgaben gemäß § 12 Abs. 1 FAG 2008, BGBl. I Nr. 103/2007, oder der an die Stelle dieser Bestimmung tretenden Norm in der jeweils geltenden Fassung zu erfolgen. Dabei entstehende Übergenüsse oder Guthaben der Landesgesundheitsfonds sind auszugleichen.
+(11) Die Mittel gemäß § 57 Abs. 1a Z 1 sind einmal jährlich am 31. März an den Dachverband der Sozialversicherungsträger zu überweisen. Ab Beschluss der gemeinsam zu vereinbarenden Jahresarbeitsprogramme erfolgt die Vorabüberweisung auf Grundlage dieser.
+(12) Die Mittel der Bundesgesundheitsagentur gemäß § 57 Abs. 1a Z 2 sind unter Anwendung des folgenden Gesamtschlüssels an die Landesgesundheitsfonds zu überweisen:
+| Burgenland | 2,461 % |
+| Kärnten | 7,313 % |
+| Niederösterreich | 14,500 % |
+| Oberösterreich | 16,956 % |
+| Salzburg | 6,438 % |
+| Steiermark | 14,326 % |
+| Tirol | 7,971 % |
+| Vorarlberg | 4,047 % |
+| Wien | 25,988 % |
+(13) Die Mittel gemäß § 57 Abs. 1a Z 2 sind einmal jährlich am 31. März an die Landesgesundheitsfonds zu überweisen. Ab Beschluss der gemeinsam zu vereinbarenden Jahresarbeitsprogramme erfolgt die Vorabüberweisung auf Grundlage dieser.
 
 ## § 59a
 <!-- {"label":"§ 59a","id":"NOR40190597","since":"2017-01-01","amended_by":"BGBl. I Nr. 26/2017"} -->
@@ -1146,7 +1175,7 @@ einzubehalten und gemäß den §§ 59d bis 59g bzw. entsprechend der Beschlüsse
 § 59c. Bei maßgeblichen Verstößen gegen festgelegte Pläne (z. B. ÖSG) und Vorgaben im Zusammenhang mit der Qualität oder der Dokumentation (zB des Bundesgesetzes über die Dokumentation im Gesundheitswesen, BGBl. Nr. 745/1996, in der jeweils geltenden Fassung) hat die Bundesgesundheitsagentur den entsprechenden Länderanteil an den Mitteln gemäß § 57 Abs. 4 Z 5 zurückzuhalten, bis das Land oder der Landesgesundheitsfonds nachweislich die zur Herstellung des den Vorgaben gemäß dieser Vereinbarung entsprechenden Zustandes erforderlichen Maßnahmen gesetzt hat.
 
 ## § 59d
-<!-- {"label":"§ 59d","id":"NOR40190598","since":"2017-01-01","amended_by":"BGBl. I Nr. 26/2017"} -->
+<!-- {"label":"§ 59d","id":"NOR40258580","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 § 59d. (1) Die Bundesgesundheitsagentur hat die Mittel zur Förderung des Transplantationswesens (§ 59 Abs. 6 Z 2 lit. a) zur Erreichung folgender Ziele einzusetzen:
 - 1. Im Bereich des Organspendewesens ist die Kontinuität im Spenderinnen- und Spenderaufkommen auf hohem Niveau sicherzustellen. Darüber hinaus ist eine Steigerung der Anzahl der Organspender anzustreben (auf ca. 30 Organspenderinnen/Organspender pro Mio. EW).
@@ -1159,10 +1188,11 @@ gemäß Abs. 3 bis 5 zu verteilen.
 - 1. Im Bereich des Organspendewesens sind insbesondere folgende Maßnahmen durchzuführen:
   - a) Zweckgewidmete, pauschalierte Förderung an die spenderbetreuenden Krankenanstalten bzw. die betreffende Abteilung;
   - b) Einrichtung und Administration „Regionaler Transplantationsreferenten“ bzw. regionaler Förderprogramme, mit der zentralen Aufgabe der direkten Kontaktaufnahme mit den Intensiveinheiten, um die Bereitschaft zur Spendermeldung zu erhöhen;
-  - c) Zweckgewidmete, pauschalierte Förderung für den Einsatz von Transplantationskoordinatoren in den Transplantationszentren;
-  - d) Förderung der Einrichtung mobiler Hirntoddiagnostik-Teams sowie geeigneter Maßnahmen im Bereich bundesweiter Vorhaltung der Hirntoddiagnostik, die dem jeweiligen Stand der Wissenschaft entspricht;
-  - e) Förderung der Transporte, die im Zusammenhang mit der Organgewinnung anfallen;
-  - f) Mittel für die Abdeckung der Aufwendungen von GÖG/ÖBIG-Transplant (Bereich Organspende).
+  - c) Einrichtung und Administration „Lokaler Transplantationsbeauftragter“ zur Förderung der Organspende in den betreffenden Krankenanstalten und zur Analyse des lokalen Potenzials für Organspenden;
+  - d) Zweckgewidmete, pauschalierte Förderung für den Einsatz von Transplantationskoordinatoren in den Transplantationszentren;
+  - e) Förderung der Einrichtung mobiler Hirntoddiagnostik-Teams sowie geeigneter Maßnahmen im Bereich bundesweiter Vorhaltung der Hirntoddiagnostik, die dem jeweiligen Stand der Wissenschaft entspricht;
+  - f) Förderung der Transporte, die im Zusammenhang mit der Organgewinnung anfallen;
+  - g) Mittel für die Abdeckung der Aufwendungen von GÖG/ÖBIG-Transplant (Bereich Organspende).
 - 2. Im Bereich des Stammzellspendewesens sind insbesondere folgende Maßnahmen durchzuführen:
   - a) Förderung der HLA-Typisierung. Die Zahl der jährlich zu fördernden HLA-Typisierungen sowie deren Aufteilung auf die geeigneten Leistungserbringer sind jährlich im Voraus auf Expertenvorschlag vom Transplantationsbeirat des GÖG (Bereich Stammzellspende) festzulegen;
   - b) Förderung der Suche und Betreuung von Stammzellspendern;
@@ -1174,30 +1204,65 @@ Z 1 und 2 genannten Maßnahmen einzusetzen.
 (5) Der jährlich erfolgte Mitteleinsatz ist in einer Jahresabrechnung zu dokumentieren und hinsichtlich der Effizienz zu evaluieren.
 
 ## § 59e
-<!-- {"label":"§ 59e","id":"NOR40241865","since":"2021-01-01","amended_by":"BGBl. I Nr. 9/2022"} -->
+<!-- {"label":"§ 59e","id":"NOR40258581","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
-§ 59e. (1) Zur Finanzierung weiterer Projekte und Planungen und zur Förderung wesentlicher Gesundheitsförderungs- und Vorsorgeprogramme sowie Behandlungsmaßnahmen mit überregionaler Bedeutung, insbesondere mit Bezug zu den Rahmen-Gesundheitszielen können von der Bundesgesundheitsagentur höchstens 3,5 Millionen Euro jährlich verwendet werden.
-(2) Die geförderten Maßnahmen haben sich an den von der Bundes-Zielsteuerungskommission beschlossenen Grundsätzen der Mittelvergabe und den Vergabe- und Qualitätskriterien der „Strategie zur Verwendung der Vorsorgemittel“ zu orientieren. Des Weiteren sind auch ergänzende von der Bundes-Zielsteuerungskommission beschlossene Richtlinien einzuhalten. Die Maßnahmen haben der Umsetzung der Rahmen-Gesundheitsziele zu dienen.
+§ 59e. (1) Zur Finanzierung weiterer Projekte und Planungen und zur Förderung wesentlicher Gesundheitsförderungs- und Vorsorgeprogramme sowie Behandlungsmaßnahmen mit überregionaler Bedeutung, insbesondere mit Bezug zu den Gesundheitszielen Österreich können von der Bundesgesundheitsagentur höchstens 3,5 Millionen Euro jährlich verwendet werden.
+(2) Die geförderten Maßnahmen haben sich an den von der Bundes-Zielsteuerungskommission beschlossenen Grundsätzen der Mittelvergabe und den Vergabe- und Qualitätskriterien der „Strategie zur Verwendung der Vorsorgemittel“ zu orientieren. Des Weiteren sind auch ergänzende von der Bundes-Zielsteuerungskommission beschlossene Richtlinien einzuhalten. Die Maßnahmen haben der Umsetzung der Gesundheitsziele Österreich zu dienen.
 (3) Die Verwendung der Mittel gemäß Abs. 1 wird in der Bundes-Zielsteuerungskommission festgelegt.
 (4) Die Abrechnung der Beitragsleistungen hat jeweils bis zum 30. Juni des Folgejahres zu erfolgen. Allenfalls nicht ausgeschöpfte Mittel sind entsprechend der Volkszahl gemäß ordentlicher Volkszählung 2001 an die einzelnen Landesgesundheitsfonds zu überweisen.
 (5) Im Bereich Gesundheitsförderung werden „Frühe Hilfen“ als ein priorisierter Schwerpunkt zur Verbesserung und Ausweitung der Unterstützungsmaßnahmen für alle Schwangeren, ihre Kleinkinder und Familien mit herausfordernden und die gesundheitlichen und sozialen Chancen beeinträchtigenden Lebensbedingungen festgelegt. Zusätzlich zu den in Abs. 1 dafür vorgesehenen Mittel werden vom Bund insgesamt 15 Millionen Euro in den Jahren 2021 bis 2024 für die Förderung der Umsetzung des nationalen Roll-outs der „Frühen Hilfen“ im Rahmen des Aufbau- und Resilienzplans der Europäischen Union zur Verfügung gestellt.
 
 ## § 59f
-<!-- {"label":"§ 59f","id":"NOR40241866","since":"2021-01-01","amended_by":"BGBl. I Nr. 9/2022"} -->
+<!-- {"label":"§ 59f","id":"NOR40258582","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
-§ 59f. Über den Einsatz der für die Finanzierung von Projekten und Planungen gemäß § 59 Abs. 6 Z 2 lit. b einzubehaltenden Mittel entscheidet die Bundesgesundheitsagentur.
+§ 59f. (1) Über den Einsatz der für die Finanzierung von Projekten und Planungen gemäß § 59 Abs. 6 Z 2 lit. b einzubehaltenden Mittel entscheidet die Bundesgesundheitsagentur.
+(2) Für die Mittel zur Stärkung des niedergelassenen Bereichs (§ 57 Abs. 1a Z 1) gilt Folgendes:
+- 1. Diese Mittel sind insbesondere für folgende Zwecke einzusetzen:
+  - a) Ausbau und Aufbau des niedergelassenen Bereichs vorrangig in Form von vergemeinschafteten / größeren Einheiten („quantitativer“ Ausbau) wie Primärversorgung insbesondere PVE und multiprofessionelle und/oder interdisziplinäre Einheiten im fachärztlichen Bereich (einschließlich Gruppenpraxen und selbständige Ambulatorien) durch die Schaffung von zusätzlichen Kassenarztstellen (ärztlichen ambulanten Versorgungseinheiten [ÄAVE])
+  - b) Ausbau der Leistungserbringung („qualitativer“ Ausbau einschließlich telemedizinischer Leistungen): Verbesserung der Leistungserbringung beispielsweise der Sicherstellung des niedergelassenen Leistungsangebots auch zu Tagesrandzeiten und Wochenenden, durch die Herstellung verbindlicher, moderner und einheitlicher Leistungskataloge je Träger und eines bundesweit einheitlichen Gesamtvertrages der ÖGK samt harmonisierter Honorierung.
+- 2. Sollten für die unter Z 1 lit. a angeführten Zwecke Mittel, deren Höhe, die in § 57 Abs. 1a Z 1 genannte Summe über die Laufzeit übersteigt, benötigt werden, sind diese Mehraufwendungen von jenen Krankenversicherungsträgern aufzuwenden, in denen Wirkungsbereich die Aufwendungen anfallen.
+(3) Für die Mittel zur Stärkung des spitalsambulanten Bereichs und für Strukturreformen (§ 57 Abs. 1a Z 2) gilt Folgendes:
+- 1. Die zusätzlichen Mittel sind für Strukturreformen und zur Stärkung des spitalsambulanten Bereichs einzusetzen, insbesondere für den Auf- und Ausbau von spitalsambulanten Angeboten (einschließlich telemedizinischer Leistungen) sowie die Fortführung bereits initiierter Vorhaben mit dem Ziel, den stationären Bereich zu entlasten bzw. in einzelnen Bereichen zu ersetzen. Auf Basis des ÖSG und RSG sind insbesondere folgende Vorhaben umfasst:
+  - a) Schmerzversorgung,
+  - b) onkologische Versorgung,
+  - c) spezifische Therapien bei definierten Augenerkrankungen,
+  - d) psychische Versorgung von Kindern und Jugendlichen inklusive innovative Versorgungsformen,
+  - e) psychische Versorgung von Erwachsenen Jugendlichen inklusive innovative Versorgungsformen,
+  - f) Versorgung von Diabeteserkrankungen (inklusive Gestationsdiabetes),
+  - g) Wundversorgung,
+  - h) Versorgung von Menschen mit komplexen postviralen/postinfektiösen Syndromen,
+  - i) kontinuierlichen Versorgung von Menschen mit Herzschrittmachern,
+  - j) Ersatz bzw. Umwandlung von bettenführenden Einheiten/Standorten durch Medizinische Versorgungszentren und Erstversorgungsambulanzen (insbesondere unter Berücksichtigung von Primärversorgungseinheiten) sowie medizinisch und gesamtwirtschaftlich begründete Verlagerung von Leistungen in den tagesklinischen/tagesambulanten oder spitalsambulanten Bereich,
+  - k) Telemedizinische Angebote (einschließlich Telekonsultationen) zur Forcierungvon Leistungen im digitalen Bereich sowie
+  - l) Umsetzung und Unterstützung einer niederschwelligen und zielgerichteten Patient:inneninformation sowie der Steuerung von Patient:innenwegen gemäß Art. 9 Vereinbarung gemäß Art. 15a BVG über die Organisation und Finanzierung des Gesundheitswesens.
+- 2. Von den zusätzlichen Mitteln gemäß § 57 Abs. 1a Z 2 sind mindestens insgesamt 1.207 Millionen Euro über die Laufzeit für Strukturreformen und zur Stärkung des spitalsambulanten Bereichs gemäß Z 1 einzusetzen, wobei folgende Aufteilung auf die einzelnen Jahre vereinbart wird:
+  - a) mindestens 150 Millionen Euro für das Jahr 2025,
+  - b) mindestens 300 Millionen Euro für das Jahr 2026,
+  - c) mindestens 350 Millionen Euro für das Jahr 2027 und
+  - e) mindestens 407 Millionen Euro für das Jahr 2028.
+- 3. Die jährlich verbleibenden zusätzlichen Mittel können bis zu dem in Z 2 für das jeweilige Jahr festgelegte Höchstausmaß für den laufenden Betrieb der Krankenanstalten und für die Abgangsfinanzierung eingesetzt werden. Die Höchstgrenzen pro Bundesland ergeben sich aus dem Verteilungsschlüssel in § 59 Abs. 12.
+(4) Für die Mittel gemäß Abs. 2 und 3 gilt weiters:
+- 1. Die Verwendung und die Abrechnung der zweckgewidmeten Mittel gemäß Abs. 2 und 3 haben nach den im Rahmen des Bundes-Zielsteuerungsvertrages festgelegten Kriterien zu erfolgen.
+- 2. Die Operationalisierung der geplanten Vorhaben/Maßnahmen getrennt für die Landes- bzw. Bundesebene erfolgt jährlich in den von der Bundes-Zielsteuerungskommission zu beschließenden Jahresarbeitsprogrammen.
+- 3. Die Umsetzung und Zielerreichung einzelnen Vorhaben ist durch eine regelmäßige Berichterstattung und ein laufendes Monitoring zu begleiten und die Bundes-Zielsteuerungskommission und die jeweilige Landes-Zielsteuerungskommission sind entsprechend zu informieren.
+- 4. Werden in einzelnen Jahren der Laufzeit dieser Vereinbarung die zweckgewidmeten Mittel nicht zur Gänze ausgeschöpft, so können die Differenzbeträge in den Folgejahren verwendet werden, für das letzte Jahr der Laufzeit allerdings nur bis zu einem Höchstausmaß von 150 Prozent der Mittel, die für das Jahr 2024 vereinbart sind.
+(5) Die Mittel für Medikamente (§ 57 Abs. 1a Z 3) sind insbesondere für folgende Zwecke einzusetzen:
+- 1. Etablierung und Verankerung eines umfassenden Horizon Scanning für neue Arzneimittel und Medizinprodukte;
+- 2. Etablierung eines Bewertungsboards für ausgewählte hochpreisige und spezialisierte Arzneispezialitäten und sonstige hochspezialisierte Therapieformen (im intramuralen Bereich bzw. an der Nahtstelle zwischen intra- und extramuralen Bereich) zur Aufbereitung von bundesweit einheitlichen Empfehlungen für eine einheitliche Anwendung, Rahmenbedingungen und für die Unterstützung von Preisverhandlungen. Die Geschäftsstelle des Bewertungsboards ist bei dem für das Gesundheitswesen zuständigen Bundesministerium einzurichten. Der Prozess zur Aufnahmen in den Erstattungskodex gemäß § 351c ASVG und die Prüfung der Erstattungsfähigkeit im niedergelassenen Bereich bleiben davon unberührt;
+- 3. Die Mittel für die Etablierung des Bewertungsboards gemäß Z 2 sind wie folgt einzusetzen:
+  - a) Finanzierung des Bewertungsboards,
+  - b) Durchführung und Aufbereitung von Health Technology Assessments (HTA) bei Arzneispezialitäten an der Nahtstelle zwischen intra- und extramuralen Bereich sowie
+  - c) im Fall von durch lit. a und b nicht verbrauchten Mitteln die Durchführung und Aufbereitung von HTA bei Arzneispezialitäten im intramuralen Bereich.
 
 ## § 59g
-<!-- {"label":"§ 59g","id":"NOR40241867","since":"2021-01-01","amended_by":"BGBl. I Nr. 9/2022"} -->
+<!-- {"label":"§ 59g","id":"NOR40258583","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 § 59g. (1) Die Bundesgesundheitsagentur hat die Mittel gemäß § 59 Abs. 6 Z 2 lit. d zur Finanzierung von Vorhaben zum Aufbau von überregionalen Versorgungsangeboten für folgende Zwecke einzusetzen:
 - 1. Vorhaben zum Aufbau von neuen überregionalen Versorgungsangeboten, wie z. B.
   - a) Isoliereinheiten für hochkontagiöse lebensbedrohliche Erkrankungen (HKLE, z. B. Ebola)
   - b) Expertisezentren für ausgewählte Gruppen von seltenen Erkrankungen
   - c) neue Leistungsangebote im Rahmen der Überregionalen Versorgungsplanung (ÜRVP gemäß ÖSG, z. B. Schwerbrandverletztenversorgung)
-- 2. Aufbringung des Anteils der Länder an der Finanzierung von Vorhaben zum Aufbau von überregional erforderlicher Infrastruktur, sofern dafür nicht bereits eigene Finanzierungsregeln vereinbart sind, wie z. B.
-  - a) Telefon- und webbasiertes Erstkontakt- und Beratungsservice (TEWEB)
-  - b) weitere Telegesundheitsdienste
+- 2. Aufbringung des Anteils der Länder an der Finanzierung von Vorhaben zum Aufbau von überregional erforderlicher Infrastruktur, sofern dafür nicht bereits eigene Finanzierungsregeln vereinbart sind, wie z. B. neue Telegesundheitsdienste
 - 3. Aufbringung des Anteils der Länder an der Finanzierung von Leistungen zur Durchführung Molekulargenetischer Analysen zur Identifikation von Familien mit erblichem Brust- und Eierstockkrebs (BRCA 1,2) einschließlich humangenetischer Beratungen durch Zentren für Humangenetik
 - 4. Aufbringung des Anteils der Länder an der Finanzierung von Medikamenten im Falle einer gemeinsam vereinbarten sektorenübergreifenden und/oder überregionalen Finanzierungslösung
 (2) Die Mittel dienen bei diesen Vorhaben insbesondere zur Abdeckung des Finanzierungsbedarfs für folgende Finanzierungsinhalte:
@@ -1206,7 +1271,7 @@ Z 1 und 2 genannten Maßnahmen einzusetzen.
 - 3. Finanzierung des Länderanteils für Leistungen gemäß Abs. 1 Z 2 bis 4
 (3) Anträge zu den Vorhaben gemäß Abs. 1 Z 1 und 2 können von den Zielsteuerungspartnern in der Bundes-Zielsteuerungskommission eingebracht werden. Diese Anträge haben eine Beschreibung des konkreten Vorhabens und deren Finanzierungsbedarf gemäß Abs. 2 im Hinblick auf Anschubfinanzierung und Mehraufwand im Vergleich zur bisherigen Versorgungssituation zu beinhalten.
 (4) Durch die Bundes-Zielsteuerungskommission sind Grundsätze für die Verwendung und die Abrechnung dieser zweckgewidmeten Mittel zu beschließen. Unter der Voraussetzung, dass diese Vorhaben diesen Grundsätzen entsprechen, gibt die Bundes-Zielsteuerungskommission die entsprechenden Mittel für diese Vorhaben frei.
-(5) Sofern in einzelnen Jahren der Laufzeit dieser Vereinbarung das Höchstausmaß gemäß § 59 Abs. 6 Z 2 lit. d nicht ausgeschöpft wird, so kann dieser Differenzbetrag bis zu einem Betrag von insgesamt 20 Millionen Euro zweckgewidmet für Mittelverwendungen in den Folgejahren einer Rücklage zugeführt werden. Bis zum Ende der Laufzeit der Vereinbarung gemäß Art. 15a B-VG über die Organisation und Finanzierung des Gesundheitswesens nicht für konkrete Vorhaben gebundene und nicht verbrauchte Mittel fließen an die Landesgesundheitsfonds.
+(5) Sofern in einzelnen Jahren das Höchstausmaß gemäß § 59 Abs. 6 Z 2 lit. d nicht ausgeschöpft wird, so kann dieser Differenzbetrag bis zu einem Betrag von insgesamt 40 Millionen Euro zweckgewidmet für Mittelverwendungen in den Folgejahren einer Rücklage zugeführt werden. Bis zum Ende der Laufzeit der Vereinbarung gemäß Art. 15a BVG über die Organisation und Finanzierung des Gesundheitswesens nicht für konkrete Vorhaben gebundene und nicht verbrauchte Mittel fließen an die Landesgesundheitsfonds.
 
 ## § 59h
 <!-- {"label":"§ 59h","id":"NOR40190600","since":"2017-01-01","amended_by":"BGBl. I Nr. 26/2017"} -->
@@ -1281,6 +1346,105 @@ Selbständige Ambulatorien haben diese Form der Überprüfung unter Vorlage des 
 § 62c. (1) Einrichtungen zum Sammeln und zur Abgabe von Muttermilch dürfen nur in den in § 8g genannten Krankenanstalten eingerichtet werden.
 (2) Wer außerhalb der in § 8g genannten Krankenanstalten eine Einrichtung zum Sammeln und zur Abgabe von Muttermilch einrichtet oder betreibt, begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 7.000 € zu bestrafen.
 
+## § 62d
+<!-- {"label":"§ 62d","id":"NOR40258585","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
+
+**Hauptstück G**
+**Bundesweit einheitlicher, systematischer Bewertungsprozess für ausgewählte Arzneispezialitäten**
+**Einrichtung eines Bewertungsboards**
+§ 62d. Zur Bewertung des Einsatzes ausgewählter hochpreisiger und spezialisierter Arzneispezialitäten im intramuralen Bereich oder an der Nahtstelle zwischen extra- und intramuralem Bereich hat die/der für das Gesundheitswesen zuständige Bundesministerin/Bundesminister ein nationales Bewertungsboard einzurichten. Für die Kostentragung des Bewertungsboards einschließlich der Geschäftsstelle (§ 62h) durch den Bund gilt § 59f Abs. 5 Z 3.
+
+## § 62e
+<!-- {"label":"§ 62e","id":"NOR40258586","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
+
+**Aufgabe des Bewertungsboards**
+§ 62e. (1) Das Bewertungsboard hat auf Basis von Health Technology Assessments (HTAs) und der gemeinsam von den Ländern und dem Dachverband der Sozialversicherungsträger mit dem vertriebsberechtigten Unternehmen ausverhandelten Preise Empfehlungen hinsichtlich des Einsatzes von ausgewählten Arzneispezialtäten im intramuralen Bereich oder bei Anwendung an der Nahtstelle zwischen extra- und intramuralem Bereich grundsätzlich vor deren Anwendung abzugeben. Die Empfehlungen des Bewertungsboards stellen Sachverständigengutachten in Bezug auf die Grundsätze und anerkannten Methoden der medizinischen und pharmazeutischen Wissenschaft gemäß § 19a Abs. 3 Z 2.
+(2) Der Wirkungsbereich umfasst Arzneispezialitäten die gemäß Art 7 der Verordnung (EU) 2021/2282 (HTAVerordnung) gemeinsame klinische Bewertungen (JCA) durchlaufen haben oder die durch Horizon Scanning Aktivitäten mittels der internationalen Horizon Scanning Initiative (IHSI) oder durch aktive Einmeldung durch Kostenträger für ebendiese Arzneimittel identifiziert und vom Bewertungsboard ausgewählt wurden, wenn sie hochpreisig und spezialisiert in der Anwendung sind. Dabei gilt Folgendes:
+- 1. die Hochpreisigkeit einer Arzneispezialität ist nach zumindest einem der folgenden Kriterien zu bewerten:
+  - a) voraussichtlicher Fabriksabgabepreis (FAP),
+  - b) voraussichtliche Monats- bzw. Jahrestherapiekosten pro Patientin/Patient und
+  - c) voraussichtliches jährliches Kostenvolumen
+- 2. Arzneispezialitäten gelten insbesondere als spezialisiert, wenn regelmäßige Kontrollen in entsprechenden Fachabteilungen bzw. definierten Zentren erforderlich sind und mindestens eines der folgenden Kriterien zutrifft:
+  - a) Die Arzneispezialität ist für seltene Erkrankungen von der europäischen Arzneimittelbehörde EMA zugelassen oder für die Behandlung von seltenen Erkrankungen angezeigt.
+  - b) Es ist eine komplexe Diagnostik und Indikationsstellung sowie die Erstverordnung durch eine Fachabteilung bzw. ein definiertes Zentrum im intramuralen Bereich erforderlich.
+  - c) Es ist eine spezielle Verabreichung oder Handhabung entsprechend der Fachinformation erforderlich.
+Näheres dazu ist in der Geschäftsordnung des Boards (§ 62g) festzulegen.
+(3) Die Aufgaben des Bewertungsboards sind insbesondere
+- 1. die Auswahl von zu bewertenden Arzneispezialitäten nach den definierten Kriterien gemäß Abs. 2,
+- 2. die Festlegung der Zugehörigkeit der Arzneispezialität zur Nahtstelle des intra- und extramuralen Bereichs bzw. zum intramuralen Bereich. Diese erfolgt auf Basis eines von den Ländern und dem Dachverband der Sozialversicherungsträger gemeinsam aufbereiteten Vorschlags. Diesbezüglich sind nur die Vertreter der Sozialversicherung und der Länder im Board stimmberechtigt, wobei eine Entscheidung jedenfalls die Mehrheit der Vertreter/innen sowohl der Sozialversicherung als auch der Länder erfordert. Im Falle eines Dissens, hat in der folgenden Sitzung eine Einigung hinsichtlich der Festlegung der Zugehörigkeit zu erfolgen.
+- 3. Die Abgabe von Empfehlungen innerhalb von 5 Monaten ab Festlegung der Zugehörigkeit gemäß § 62e Abs. 3 Z 2 unter Ermöglichung einer Fristerstreckung.
+(4) Die Empfehlungen des Bewertungsboards hinsichtlich der einzelnen Arzneispezialitäten haben insbesondere Folgendes zu beinhalten:
+- 1. Die Beurteilung des medizinisch-therapeutischen Zusatznutzens auf Basis eines Vergleichs mit therapeutischen Alternativen in Zusammenschau mit der Wirtschaftlichkeit (nach vorab definierten Wirtschaftlichkeitskriterien) und möglichen Anwendungskriterien,
+- 2. die Anwendung bzw. Nicht-Anwendung,
+- 3. bestimmte Anwendungskriterien von Arzneispezialitäten unter Berücksichtigung der Verhandlungsergebnisse und etwaiger von den Mitgliedern des Bewertungsboards oder des vertriebsberechtigten Unternehmens eingebrachter Stellungnahmen und
+- 4. Begleitmaßnahmen, die im Rahmen des Bewertungsprozesses eingefordert werden können. Dazu zählt insbesondere im intramuralen Bereich
+  - a) die Einrichtung und Befüllung von Krankheitsregistern,
+  - b) die Überprüfung der Anwendung der Empfehlungen des Bewertungsboards sowie
+  - c) eine Verlaufskontrolle und Analyse der Wirksamkeit und Sicherheit von Arzneispezialitäten.
+Eine Zugänglichkeit zu pseudonymisierten Daten des Registers der in Österreich behandelten Patientinnen und Patienten für das Bewertungsboard ist dabei sicherzustellen.
+(5) Die Empfehlungen des Bewertungsboards gemäß § 62e Abs. 4 Z 1 bis 3 sind in dem von diesem festgelegten Umfang auf der Website des für das Gesundheitswesen zuständigen Bundesministeriums zu veröffentlichen.
+(6) Das vertriebsberechtigte Unternehmen ist verpflichtet, dem Bewertungsboard die für die Erstellung der Empfehlungen erforderlichen Informationen, die in den Bewertungsumfang des geplanten Assessments fallen, zur Verfügung zu stellen. Unter anderem zählen dazu:
+- 1. zulassungsbegründende klinische Studien, Fachinformation, systematische Reviews/Meta-Analysen im Vergleich zu den therapeutischen Alternativen und epidemiologische Daten (Inzidenz und Prävalenz sowie Patientenzahlen in Österreich) sowie
+- 2. nationale und internationale Preise, Preisvergleiche, gesundheitsökonomische Analysen (insbesondere Kosten-Nutzwert-Analyse), Budget-Impact-Analyse, Förderungen aus öffentlichen Mitteln sowie den Anteilen bzw. die Höhe der Forschungs- und Entwicklungskosten.
+Dem vertriebsberechtigten Unternehmen ist vor Beschluss der Empfehlungen die Möglichkeit zur schriftlichen Stellungnahme innerhalb einer angemessenen Frist einzuräumen.
+(7) Länder und Sozialversicherung sind verpflichtet, ihnen vorliegende Informationen, die für die Bewertung der Arzneispezialität zweckmäßig sind, dem Bewertungsboard im Wege der Geschäftsstelle des Bewertungsboards zur Verfügung zu stellen.
+(8) Empfehlungen des Bewertungsboards sind binnen spätestens 5 Jahren durch dieses zu evaluieren. Dazu sind neuerliche Preisverhandlungen durchzuführen. Für die Evaluierung sind die in Abs. 6 genannten Informationen sowie Daten aus der klinischen Anwendung der Arzneispezialität zu berücksichtigen.
+
+## § 62f
+<!-- {"label":"§ 62f","id":"NOR40258587","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
+
+**Zusammensetzung des Bewertungsboards**
+§ 62f. (1) Dem Bewertungsboard gehören
+- 1. ein/e fachkundige/r Vertreter/in des für das Gesundheitswesen zuständigen Bundesministeriums,
+- 2. je ein/e von der/dem für das Gesundheitswesen zuständigen Bundesministerin/Bundesminister entsandte fachkundige/r Vertreter/in des Bundesamtes für Sicherheit im Gesundheitswesen und der Gesundheit Österreich GmbH,
+- 3. je ein/e fachkundige/r Vertreter/in jedes Landes,
+- 4. je zwei fachkundige Vertreter/innen der Österreichischen Gesundheitskasse, der Versicherungsanstalt öffentlich Bediensteter, Eisenbahnen und Bergbau, der Sozialversicherungsanstalt der Selbständigen und drei fachkundige Vertreter/innen des Dachverbandes der Sozialversicherungsträger,
+- 5. drei unabhängige Vertreter/innen der Wissenschaft aus einschlägigen Fachrichtungen (Pharmakologinnen/Pharmakologen und Mediziner/innen von Universitätsinstituten) und
+- 6. ein/e Vertreter/in der Patientenanwaltschaften in beratender Funktion ohne Stimmrecht
+an. Bei Abstimmungen zu Arzneispezialitäten, die gemäß § 62e Abs. 3 Z 2 für den intramuralen Bereich bestimmt sind, haben die Vertreter/innen gemäß Z 4 eine beratende Funktion ohne Stimmrecht. Weiters sind erforderlichenfalls Vertreter/innen unabhängiger HTA-Institutionen sowie unabhängige Vertreter/innen der Wissenschaft bzw. Kliniker/innen als Expertinnen/Experten beizuziehen. Den Vorsitz führt ein/e unabhängige/r Vertreter/in der Wissenschaft gemäß Z 5.
+(2) Es ist sicherzustellen, dass die Mitglieder des Bewertungsboards in Ausübung ihrer Tätigkeit keinen Weisungen unterliegen. Die Tätigkeit im Bewertungsboard erfolgt ehrenamtlich, wobei für die Vorsitzführung in der Geschäftsordnung eine entsprechende Aufwandsentschädigung vorzusehen ist. Alle Mitglieder des Bewertungsboards, der Geschäftsstelle sowie beigezogene Kliniker/innen sind zur Verschwiegenheit über Umstände, die ihnen während der Tätigkeit für das Bewertungsboard bekannt werden, verpflichtet.
+(3) Die Mitglieder des Bewertungsboards haben allfällige Beziehungen zur pharmazeutischen Industrie offenzulegen. Sie haben sich – unbeschadet weiterer allfälliger Befangenheitsgründe – in allen Angelegenheiten zu enthalten, in denen eine Beziehung zur pharmazeutischen Industrie geeignet ist, ihre volle Unbefangenheit in Zweifel zu ziehen. Dies gilt auch für allfällig beigezogene Expertinnen/Experten.
+(4) Die Mitglieder haben für den Fall ihrer Abwesenheit Vertretungen namhaft zu machen.
+
+## § 62g
+<!-- {"label":"§ 62g","id":"NOR40258588","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
+
+**Geschäftsordnung des Bewertungsboards**
+§ 62g. (1) Das Bewertungsboard hat nähere Bestimmungen zum Prozess und zum Aufgabenbereich in einer Geschäftsordnung zu regeln und diese der Bundes-Zielsteuerungskommission gemäß § 26 des Bundesgesetzes zur partnerschaftlichen Zielsteuerung-Gesundheit zur Genehmigung vorzulegen.
+(2) In der Geschäftsordnung sind insbesondere festzulegen:
+- 1. Beschlussmodalitäten, wobei folgende Vorgaben jedenfalls einzuhalten sind:
+  - a) Bei Abstimmungen zu Arzneispezialitäten, die gemäß § 62e Abs. 3 Z 2 für den intramuralen Bereich bestimmt sind, gilt die Regelung des § 62f zweiter Satz,
+  - b) bei Abstimmungen zu Arzneispezialitäten, die gemäß § 62e Abs. 3 Z 2 für die Nahtstelle des intra- und extramuralen Bereich bestimmt sind, ist zu gewährleisten, dass die Vertreter/innen gemäß § 62f Z 3 und 4 gemeinsam jedenfalls Empfehlungen gemäß § 62e Abs. 4 beschließen können und
+  - c) bei Festlegungen gemäß § 62e Abs. 3 Z 2 sind nur Vertreter/innen gemäß § 62f Z 3 und 4 stimmberechtigt.
+- 2. die Arbeitsweise, wobei sicherzustellen ist, dass der Beschluss von Empfehlungen innerhalb von 5 Monaten ab Festlegung der Zugehörigkeit gemäß § 62e Abs. 3 Z 2 unter Ermöglichung einer Fristerstreckung zu erfolgen hat,
+- 3. Umgang mit den ausgewählten Arzneispezialitäten bis zum Abschluss des Prozesses und
+- 4. weitere Aufgaben der Geschäftsstelle gemäß § 62h.
+
+## § 62h
+<!-- {"label":"§ 62h","id":"NOR40258589","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
+
+**Geschäftsstelle des Bewertungsboards**
+§ 62h. (1) Zur Unterstützung des Bewertungsboards bei Erfüllung seiner Aufgaben gemäß § 62e Abs. 3 ist in dem für das Gesundheitswesen zuständigen Bundesministerium eine Geschäftsstelle einzurichten. Die Aufgaben der Geschäftsstelle des Bewertungsboards sind in der Geschäftsordnung zu regeln.
+(2) Die Aufgaben der Geschäftsstelle sind insbesondere
+- 1. administrative Aufgaben:
+  - a) Organisation der Sitzungen des Bewertungsboards,
+  - b) monatliche Veröffentlichung einer aktuellen Liste mit Arzneispezialitäten, die sich im Bewertungsprozess befinden,
+  - c) Dissemination der Empfehlungen des Bewertungsboards und
+  - d) Koordination der unter Z 2 angeführten Aufgaben sowie
+- 2. inhaltliche Aufgaben:
+  - a) Erstellung einer Priorisierungsliste für potentiell zu bewertende Arzneispezialitäten im Einvernehmen mit den Vertreter/innen gemäß Abs. 3,
+  - b) Durchführung und Aufbereitung von HTA, wobei Joint Clinical Assessments (JCA), die gemäß EUHTA-Verordnung auf Unionsebene vorliegen, entsprechend zu berücksichtigen sind, sowie Durchführung und Aufbereitung von gesundheitsökonomischen Evaluationen,
+  - c) Vorschlag des Bewertungsumfanges insbesondere in Hinblick auf die Auswahl der Komparatoren,
+  - d) Definition von Anwendungskriterien unter Berücksichtigung der medizinischen und gesundheitsökonomischen Aspekte und
+  - e) Unterstützung des Verhandlungsteams gemäß § 62i.
+(3) Die Geschäftsstelle hat jeweils eine/n namhaft gemachte/n Vertreter/in der Sozialversicherung und der Länder über aktuelle Entwicklungen, Arbeiten und Ergebnisse in Zusammenhang mit den in Abs. 2 angeführten Aufgaben zu informieren.
+
+## § 62i
+<!-- {"label":"§ 62i","id":"NOR40258590","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
+
+**Verhandlungsteam**
+§ 62i. Für die Preisverhandlungen mit den vertriebsberechtigten Unternehmen ist ein Verhandlungsteam einzurichten. Dieses Verhandlungsteam hat aus Vertreter/innen von Sozialversicherung und Ländern zu bestehen. Bei Verhandlungen betreffend Arzneispezialitäten im intramuralen Bereich führt ein/e Vertreter/in der Länder, bei Verhandlung betreffend Arzneispezialitäten an der Nahtstelle zwischen extra- und intramuralem Bereich ein/e Vertreter/in der Sozialversicherung den Vorsitz. Bei Bedarf kann das Verhandlungsteam weitere Fachexpertinnen/Fachexperten beiziehen.
+
 ## § 63
 <!-- {"label":"§ 63","id":"NOR12130430","since":"1957-01-08"} -->
 
@@ -1331,7 +1495,7 @@ Selbständige Ambulatorien haben diese Form der Überprüfung unter Vorlage des 
 (4) Die Landesgesetzgebung hat die Ausführungsbestimmungen zu § 2 Abs. 1 Z 6, § 2 Abs. 2 lit. f, § 2 Abs. 4, § 2a Abs. 2, § 2a Abs. 5 Z 1, § 2b Abs. 2 Z 1, § 3 Abs. 1 und 6, § 3a Abs. 1, 5 und 8, § 3b Abs. 2, § 3c, § 4 Abs. 2, § 5b Abs. 4, § 6 Abs. 1 lit. i und Abs. 4, § 6a Abs. 2, § 7 Abs. 4a, § 7b Abs. 2, § 8 Abs. 1 Z 2 und Z 8, § 8c Abs. 8, § 8g samt Überschrift, § 10 Abs. 1 Z 3, § 10a Abs. 4, § 19a Abs. 3 Z 4, § 26 Abs. 1 Z 5 sowie zum Hauptstück G in der Fassung des Bundesgesetzes BGBl. I Nr. 3/2016 innerhalb von sechs Monaten zu erlassen.
 
 ## § 65b
-<!-- {"label":"§ 65b","id":"NOR40244204","since":"2022-06-11","amended_by":"BGBl. I Nr. 79/2022"} -->
+<!-- {"label":"§ 65b","id":"NOR40258584","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 § 65b. (1) Die Landesgesetzgebung hat die Ausführungsbestimmungen zu den Änderungen in § 3 Abs. 2a, § 3a Abs. 4, § 5a Abs. 1 Z 2, § 5b Abs. 6, § 10a Abs. 1, § 19a Abs. 3 und § 27b Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2013 innerhalb von sechs Monaten zu erlassen.
 (2) Die §§ 56a, 59, 59a, 59c, 59e, 59g und 59j in der Fassung des Bundesgesetzes BGBl. I Nr. 81/2013 treten mit 1. Jänner 2013 in Kraft.
@@ -1348,6 +1512,8 @@ Selbständige Ambulatorien haben diese Form der Überprüfung unter Vorlage des 
 (11) Die Landesgesetzgebung hat vorzusehen, dass die vor dem 1. Jänner 2018 bestehenden Satellitendepartments für Unfallchirurgie sowie Departments für Plastische, Ästhetische und Rekonstruktive Chirurgie bis spätestens 1. Jänner 2021 in eine zulässige Organisationsform umzuwandeln sind.
 (12) § 42f in der Fassung des Bundesgesetzes BGBl. I Nr. 136/2020 tritt mit dem der Kundmachung folgenden Tag in Kraft und am 30. Juni 2023 außer Kraft. Die Landesgesetzgebung hat die Ausführungsbestimmungen zu § 42f innerhalb von sechs Monaten zu erlassen.
 (13) § 57a, § 59 Abs. 6 Z 2 lit. b, d und e, § 59e Abs. 5, § 59f sowie § 59g Abs. 5 in der Fassung des Bundesgesetzes BGBl. I Nr. 9/2022 treten mit 1. Jänner 2021 in Kraft.
+(14) Die § 2b Abs. 2, § 3 Abs. 2a, 2b und 6, § 3a Abs. 2 Z 1, Abs. 3 bis 5 und 8, § 3b Abs. 2, § 10a Abs. 2 Z 8, § 19a Abs. 3, Abs. 4 Z 3 und Abs. 5, § 20 Abs. 1, § 26 Abs. 1 Z 6 bis 8, § 57 Abs. 1a, § 59 Abs. 6 Z 2, Abs. 11 bis 13, § 59d Abs. 3 Z 1 lit. c bis g, § 59e Abs. 1 und 2, § 59f, § 59g Abs. 1 Z 2 und Abs. 5 sowie das Hauptstück G samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 191/2023 und der Entfall der § 3a Abs. 3a, 9 und 10 treten mit 1. Jänner 2024 in Kraft.
+(15) Die Landesgesetzgebung hat die Ausführungsbestimmungen zu den Änderungen in § 2b Abs. 2, § 3 Abs. 2a, 2b und 6, § 3a Abs. 2 Z 1, Abs. 3 bis 5 und 8, § 3b Abs. 2, § 10a Abs. 2 Z 8, § 19a Abs. 3, Abs. 4 Z 3 und Abs. 5, § 20 Abs. 1 und § 26 Abs. 1 Z 6 bis 8 in der Fassung des Bundesgesetzes BGBl. I Nr. 191/2023 sowie den Entfall der § 3a Abs. 3a, 9 und 10 innerhalb von sechs Monaten zu erlassen und mit 1. Jänner 2024 in Kraft zu setzen.
 
 ## § 65c
 <!-- {"label":"§ 65c","id":"NOR40161736","since":"2014-04-25","amended_by":"BGBl. I Nr. 32/2014"} -->
