@@ -21,7 +21,7 @@ language_status: "official"
 (2) Das Firmenbuch dient der Verzeichnung und Offenlegung von Tatsachen, die nach diesem Bundesgesetz oder nach sonstigen gesetzlichen Vorschriften einzutragen sind.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40070235","since":"2007-01-01","amended_by":"BGBl. I Nr. 120/2005"} -->
+<!-- {"label":"§ 2","id":"NOR40258426","since":"2024-01-01","amended_by":"BGBl. I Nr. 179/2023"} -->
 
 **Hauptbuch**
 § 2. Das Hauptbuch ist zur Eintragung der folgenden Rechtsträger bestimmt:
@@ -40,7 +40,7 @@ language_status: "official"
 - 13. sonstige Rechtsträger, deren Eintragung gesetzlich vorgesehen ist.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40173972","since":"2016-01-01","amended_by":"BGBl. I Nr. 113/2015"} -->
+<!-- {"label":"§ 3","id":"NOR40258420","since":"2024-01-01","amended_by":"BGBl. I Nr. 178/2023"} -->
 
 **Allgemeine Eintragungen**
 § 3. (1) Bei allen Rechtsträgern sind einzutragen:
@@ -64,6 +64,7 @@ language_status: "official"
 - 15a. die Feststellung, dass der Rechtsträger als Scheinunternehmen gilt (§ 8 SBBG);
 - 16. sonstige Eintragungen, die gesetzlich vorgesehen sind.
 (2) Bei der Eintragung natürlicher Personen ist auch deren Anschrift ersichtlich zu machen.
+(2a) Bei natürlichen Personen, die über keine aufrechte Meldung im Inland verfügen, sind in der Anmeldung auch deren Staatsangehörigkeit und Wohnsitzstaat anzugeben. Diese Daten sind nicht in das Firmenbuch einzutragen; sie sind jedoch wie Eintragungen der Bundesanstalt „Statistik Österreich“ zur Aufnahme in das Unternehmensregister gemäß § 25 Abs. 2 des Bundesstatistikgesetzes 2000 zu übermitteln.
 (3) Wenn ein Rechtsträger dies beantragt, ist auch die Adresse seiner Internetseite einzutragen.
 
 ## § 4
@@ -81,7 +82,7 @@ bei eingetragenen Personengesellschaften außerdem:
 - 7. der Tag der Einreichung des Jahres- und Konzernabschlusses sowie deren Abschlußstichtag, falls die Einreichung des Jahresabschlusses oder des Konzernabschlusses vorgeschrieben ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40254295","since":"2023-08-01","amended_by":"BGBl. I Nr. 78/2023"} -->
+<!-- {"label":"§ 5","id":"NOR40258427","since":"2024-01-01","amended_by":"BGBl. I Nr. 179/2023"} -->
 
 § 5. Bei Aktiengesellschaften und Gesellschaften mit beschränkter Haftung sind ferner einzutragen:
 - 1. Name und Geburtsdatum des Vorsitzenden seiner Stellvertreter und der übrigen Mitglieder des Aufsichtsrats;
@@ -207,6 +208,20 @@ bei eingetragenen Personengesellschaften außerdem:
 § 19. (1) Hängt die Entscheidung über eine Eintragung oder Änderung (Löschung) ganz oder zum Teil vom Bestehen oder Nichtbestehen eines Rechtsverhältnisses ab, das Gegenstand eines anderen anhängigen Gerichtsverfahrens ist oder das in einem anhängigen Verwaltungsverfahren festzustellen ist, so kann das Gericht anordnen, daß sein Verfahren so lange unterbrochen wird, bis in Ansehung dieses Rechtsverhältnisses eine rechtskräftige Entscheidung vorliegt.
 (2) Das Gericht hat von einer Unterbrechung abzusehen oder sie aufzuheben und auf Grund der Aktenlage zu entscheiden, wenn das rechtliche oder wirtschaftliche Interesse an einer raschen Erledigung erheblich überwiegt.
 (3) Die Abweisung oder Zurückweisung eines Antrags auf Unterbrechung kann nicht angefochten werden.
+
+## § 19a
+<!-- {"label":"§ 19a","id":"NOR40258421","since":"2024-01-01","amended_by":"BGBl. I Nr. 178/2023"} -->
+
+**Disqualifizierte Personen**
+§ 19a. (1) Als Geschäftsführer einer Gesellschaft mit beschränkter Haftung oder als Vorstandsmitglied, Verwaltungsratsmitglied oder geschäftsführender Direktor einer Aktiengesellschaft, Europäischen Gesellschaft (SE), Genossenschaft oder Europäischen Genossenschaft (SCE) darf nicht in das Firmenbuch eingetragen werden, wer nach § 15 Abs. 1a oder 1b GmbHG, § 75 Abs. 2a oder 2b AktG bzw. § 15 Abs. 2a oder 2b GenG disqualifiziert ist. Ob eine solche Disqualifikation vorliegt, ist vom Firmenbuchgericht durch eine automationsunterstützte Abfrage aus dem Strafregister (Vorprüfung) und erforderlichenfalls durch die Einholung einer Strafregisterauskunft amtswegig zu ermitteln.
+(2) Soweit dies nach den Umständen des Einzelfalls erforderlich erscheint, kann das Firmenbuchgericht gemäß Art. 13i der Richtlinie (EU) 2017/1132 über bestimmte Aspekte des Gesellschaftsrechts, ABl. Nr. L 169 vom 30.06.2017 S. 46, in der Fassung der Richtlinie (EU) 2019/1151 betreffend den Einsatz digitaler Werkzeuge und Verfahren im Gesellschaftsrecht, ABl. Nr. L 186 vom 11.07.2019 S. 80, über das System der Registervernetzung auch Informationen aus anderen Mitgliedstaaten der Europäischen Union oder Vertragsstaaten des Abkommens über den Europäischen Wirtschaftsraum darüber einholen, ob die betreffende Person nach dem Recht des jeweiligen anderen Staats disqualifiziert oder in einem für die Disqualifikation relevanten Register eingetragen ist.
+(3) Wird eine Person als Organmitglied im Sinn des Abs. 1 zum Firmenbuch angemeldet, der die Rechtsfolge der Disqualifikation nach § 44 Abs. 2 StGB bedingt nachgesehen wurde, so ist dies in der Anmeldung anzugeben und nachzuweisen.
+(4) Bei jeder die Rechtsfolge der Disqualifikation nach § 15 Abs. 1a oder 1b GmbHG, § 75 Abs. 2a oder 2b AktG oder § 15 Abs. 2a oder 2b GenG auslösenden Verurteilung durch ein inländisches Gericht ist durch einen automationsunterstützten Abgleich der Strafkarte mit dem Firmenbuch zu ermitteln, ob die verurteilte Person bereits als Organmitglied im Sinn des Abs. 1 im Firmenbuch eingetragen ist. Ist dies der Fall, so ist das für die Gesellschaft zuständige Firmenbuchgericht automationsunterstützt von der Verurteilung der betreffenden Person zu verständigen.
+(5) Aufgrund einer Verständigung nach Abs. 4 hat das Firmenbuchgericht nach Abs. 1 zweiter Satz vorzugehen. Im Fall einer Disqualifikation hat das Gericht die Gesellschaft aufzufordern, die disqualifizierte Person unverzüglich abzuberufen und erforderlichenfalls für einen anderen gesetzlichen Vertreter zu sorgen. Kommt die Gesellschaft dieser Aufforderung nicht binnen einer Frist von längstens zwei Monaten nach, so ist die disqualifizierte Person von Amts wegen zu löschen. Nach Rechtskraft des Löschungsbeschlusses und Ablauf einer Frist von 15 Tagen nach Eintragung der Löschung gilt die Person als abberufen; auf diese Rechtsfolge ist im Löschungsbeschluss hinzuweisen.
+(6) Wurde einer bereits als Organmitglied im Sinn des Abs. 1 im Firmenbuch eingetragenen Person die Rechtsfolge der Disqualifikation nach § 44 Abs. 2 StGB bedingt nachgesehen, so ist dies dem zuständigen Firmenbuchgericht unverzüglich mitzuteilen und nachzuweisen.
+(7) Die Bundesministerin für Justiz wird ermächtigt, durch Verordnung nähere Regelungen zu treffen über
+- 1. die automationsunterstützte Abfrage des Strafregisters nach Abs. 1 und
+- 2. den automationsunterstützten Abgleich der Strafkarten mit dem Firmenbuch sowie die automationsunterstützte Verständigung des Firmenbuchgerichts nach Abs. 4.
 
 ## § 20
 <!-- {"label":"§ 20","id":"NOR40061653","since":"2005-01-01","amended_by":"BGBl. I Nr. 161/2004"} -->
@@ -391,6 +406,14 @@ bei eingetragenen Personengesellschaften außerdem:
 - 2. den Umfang der Mitteilungspflicht im Rahmen des Informationsaustauschs zwischen den Registern und die Liste der dabei zu übermittelnden Daten,
 - 3. die Einzelheiten des elektronischen Datenverkehrs nach den Abs. 1 und 3 einschließlich Vorgaben über Datenformate und Zahlungsmodalitäten sowie
 - 4. den Zeitpunkt der erstmaligen Datenübermittlung.
+
+## § 38
+<!-- {"label":"§ 38","id":"NOR40258422","since":"2024-01-01","amended_by":"BGBl. I Nr. 178/2023"} -->
+
+**Informationserteilung über disqualifizierte Personen über das Europäische System der Registervernetzung**
+§ 38. (1) Für die Beantwortung von Informationsersuchen eines anderen Mitgliedstaats der Europäischen Union oder eines anderen Vertragsstaates des Abkommens über den Europäischen Wirtschaftsraum nach Art. 13i der Richtlinie (EU) 2017/1132, ob eine Person der Disqualifikation nach § 15 Abs. 1a oder 1b GmbHG, § 75 Abs. 2a oder 2b AktG oder § 15 Abs. 2a oder 2b GenG unterliegt, ist bundesweit das Handelsgericht Wien zuständig.
+(2) Informationsersuchen nach Abs. 1 sind unverzüglich und gemäß den Bestimmungen der Durchführungsverordnung (EU) 2021/1042 in Bezug auf technische Spezifikationen und Verfahren für das System der Registervernetzung, ABl. Nr. L 225 vom 25.06.2021 S. 7, zu beantworten. Lassen die im Informationsersuchen bereitgestellten Daten keine eindeutige Identifizierung zu, so sind von der anfragenden Stelle weitere Informationen zur Identitätsfeststellung anzufordern.
+(3) In der Antwort an die ersuchende Stelle ist anzugeben, ob die in der Abfrage identifizierte Person nach österreichischem Recht disqualifiziert ist; bejahendenfalls sind auch die gesetzlichen Voraussetzungen einer Disqualifikation mitzuteilen. Zusätzliche Informationen sind nicht bereitzustellen; hierüber ist die ersuchende Stelle zu informieren.
 
 ## § 39
 <!-- {"label":"§ 39","id":"NOR40119955","since":"2010-08-01","amended_by":"BGBl. I Nr. 58/2010"} -->
