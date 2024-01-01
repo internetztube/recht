@@ -835,7 +835,7 @@ Davon ausgenommen sind die Ernennung von Schiedsrichtern, die Einsetzung eines S
 **2. Vertreter.**
 § 80. (1) Die zur Vertretung juristischer Personen berufenen Personen und die gesetzlichen Vertreter natürlicher Personen haben alle Pflichten zu erfüllen, die den von ihnen Vertretenen obliegen, und sind befugt, die diesen zustehenden Rechte wahrzunehmen. Sie haben insbesondere dafür zu sorgen, daß die Abgaben aus den Mitteln, die sie verwalten, entrichtet werden.
 (2) Steht eine Vermögensverwaltung anderen Personen als den Eigentümern des Vermögens oder deren gesetzlichen Vertretern zu, so haben die Vermögensverwalter, soweit ihre Verwaltung reicht, die im Abs. 1 bezeichneten Pflichten und Befugnisse.
-(3) Vertreter (Abs. 1) der aufgelösten Gesellschaft mit beschränkter Haftung nach Beendigung der Liquidation ist, wer nach § 93 Abs. 3 GmbHG zur Aufbewahrung der Bücher und Schriften der aufgelösten Gesellschaft verpflichtet ist oder zuletzt verpflichtet war.
+(3) Vertreter (Abs. 1) der aufgelösten Gesellschaft mit beschränkter Haftung oder Flexiblen Kapitalgesellschaft nach Beendigung der Liquidation ist, wer nach § 93 Abs. 3 GmbHG zur Aufbewahrung der Bücher und Schriften der aufgelösten Gesellschaft verpflichtet ist oder zuletzt verpflichtet war.
 
 ## § 81
 <!-- {"label":"§ 81","id":"NOR40161282","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
@@ -1783,7 +1783,7 @@ Die Buchhaltungsagentur des Bundes hat dem Bundesminister für Finanzen auf dess
 
 § 160. (1) Eintragungen in das Grundbuch, denen Rechtsvorgänge über den Erwerb von Grundstücken zugrunde liegen, mit Ausnahme von Vormerkungen sowie von Eintragungen gemäß § 13, 15 und 16 des Liegenschaftsteilungsgesetzes, dürfen erst dann vorgenommen werden, wenn eine Bescheinigung des Finanzamtes vorliegt, dass der Eintragung hinsichtlich der Grunderwerbsteuer sowie der Stiftungseingangssteuer Bedenken nicht entgegenstehen. Solche Eintragungen dürfen auch vorgenommen werden, wenn eine Erklärung gemäß § 12 des Grunderwerbsteuergesetzes 1987 oder § 3 Abs. 4 des Stiftungseingangssteuergesetzes vorliegt.
 (Anm.: Abs. 2 aufgehoben durch BGBl. I Nr. 77/2016)
-(3) Löschungen von Aktiengesellschaften, Gesellschaften mit beschränkter Haftung, Erwerbs- und Wirtschaftsgenossenschaften und Privatstiftungen dürfen im Firmenbuch erst vorgenommen werden, wenn eine Bescheinigung des für die Erhebung der Körperschaftsteuer zuständigen Finanzamtes vorliegt, daß der Löschung steuerliche Bedenken nicht entgegenstehen.
+(3) Löschungen von Aktiengesellschaften, Gesellschaften mit beschränkter Haftung, Flexiblen Kapitalgesellschaften, Erwerbs- und Wirtschaftsgenossenschaften und Privatstiftungen dürfen im Firmenbuch erst vorgenommen werden, wenn eine Bescheinigung des für die Erhebung der Körperschaftsteuer zuständigen Finanzamtes vorliegt, daß der Löschung steuerliche Bedenken nicht entgegenstehen.
 (4) Das Finanzamt hat die Bescheinigung gemäß Abs. 1 oder 3 zu erteilen, wenn die maßgebenden Abgaben entrichtet worden sind, wenn Sicherheit geleistet oder wenn Abgabenfreiheit gegeben ist. Es kann die Bescheinigung auch in anderen Fällen erteilen, wenn die Abgabenforderung nicht gefährdet ist.
 
 ## § 161
