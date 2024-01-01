@@ -421,7 +421,7 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 25 000 E
 - 4. hinsichtlich der §§ 25 und 27 die Bundesministerin bzw. der Bundesminister für Justiz.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40225590","since":"2020-07-25"} -->
+<!-- {"label":"Anl. 1","id":"NOR40225591","since":"2024-01-01"} -->
 
 **Anlage**
 **Teil 1**
@@ -431,7 +431,7 @@ begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 25 000 E
 - 3. Betreiben kritischer digitaler Infrastruktur, insbesondere von 5G Infrastruktur
 - 4. Wasser
 - 5. Betreiben von Systemen, die die Datensouveränität der Republik Österreich gewährleisten
-- 6. Forschung und Entwicklung in den Bereichen Arzneimittel, Impfstoffe, Medizinprodukte und persönliche Schutzausrüstung
+(Anm.: Z 6 mit Ablauf des 31.12.2023 außer Kraft getreten)
 **Teil 2**
 **Andere Bereiche, in denen es zu einer Gefährdung der Sicherheit oder öffentlichen Ordnung einschließlich der Krisen- und Daseinsvorsorge im Sinne von Art. 52 und 65 AEUV kommen kann**
 - 1. Kritische Infrastrukturen (Einrichtungen, Systeme, Anlagen, Prozesse, Netzwerke oder Teile davon); dazu zählen insbesondere:
