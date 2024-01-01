@@ -23,7 +23,7 @@ language_status: "official"
 (2) Durch dieses Gesetz wird die Tätigkeit anderer Einrichtungen, Vereinigungen und Personen, die der Wahrung der Rechte und Interessen von Patientinnen und Patienten und von Menschen mit Behinderungen dienen, nicht berührt. Insbesondere bleiben die Befugnisse der Volksanwaltschaft unberührt.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40016316","since":"2014-10-04","amended_by":"LGBl. Nr. 39/2014"} -->
+<!-- {"label":"§ 2","id":"LBG40028443","since":"2024-01-01","amended_by":"LGBl. Nr. 61/2025"} -->
 
 **§ 2**
 **Aufgaben**
@@ -37,10 +37,17 @@ language_status: "official"
 - 4. Erstellung von Empfehlungen an die zuständigen Personen, Organe oder Einrichtungen in Angelegenheiten gemäß Z 1;
 - 5. Erteilung von Auskünften in Angelegenheiten gemäß Z 1 nach Maßgabe der Bestimmungen des Bgld. Auskunftspflicht-, Informationsweiterverwendungs- und Statistikgesetzes (Bgld. AISG), LGBl. Nr. 14/2007, in der jeweils geltenden Fassung;
 - 6. Zusammenarbeit mit sonstigen Einrichtungen, deren Tätigkeit sich (auch) auf das Gesundheitswesen (Sozialversicherungsträger, Interessenvertretungen, private Krankenversicherungen, etc.) und Angelegenheiten von Menschen mit Behinderungen (Behindertenorganisationen, Interessenvertretungen, etc.) bezieht;
-- 7. Förderung, Schutz und Überwachung des Übereinkommens über die Rechte von Menschen mit Behinderungen, BGBl. III Nr. 155/2008, unter Berücksichtigung des § 13 Abs. 8 und 9 Bundesbehindertengesetz, BGBl. I Nr. 283/1990, in der Fassung des Gesetzes BGBl. I Nr. 71/2013, soweit nicht die Zuständigkeit einer anderen Stelle des Landes gegeben ist.
+- 7. Förderung, Schutz und Überwachung des Übereinkommens über die Rechte von Menschen mit Behinderungen, BGBl. III Nr. 155/2008, unter Berücksichtigung des § 13 Abs. 8 und 9 Bundesbehindertengesetz, BGBl. I Nr. 283/1990, in der Fassung des Gesetzes BGBl. I Nr. 71/2013, soweit nicht die Zuständigkeit einer anderen Stelle des Landes gegeben ist;
+- 8. Mitwirkung an der Entscheidung über die Höhe und Abwicklung von Patientenentschädigungsanfragen gemäß §§ 6g bis 6j;
+- 9. Entgegennahme und Bearbeitung von Anliegen von Personen, die Ansprüche auf Grund von nach dem 9. Mai 1945 bis zum 31. Dezember 1999 erlittener Gewalt im Rahmen einer Unterbringung
+  - a) in stationären und teilstationären Kinder- und Jugendhilfeeinrichtungen oder in landeseigenen Internaten des Landes Burgenland,
+  - b) als Kinder oder Jugendliche in Kranken-, Psychiatrie- und Heilanstalten, Behinderteneinrichtungen sowie vergleichbaren Einrichtungen des Landes Burgenland,
+  - c) in entsprechenden Einrichtungen, sofern diese funktional für den Kinder- und Jugendhilfeträger des Landes Burgenland tätig wurden,
+  - d) in Pflegefamilien, die für den Kinder- und Jugendhilfeträger des Landes Burgenland tätig wurden,
+gegen das Land Burgenland geltend machen, wobei die Landesregierung durch Richtlinien nähere Vorschriften über die Kriterien für die Gewährung von Pauschalentschädigungen, die Höhe derselben sowie die Klärung und Abwicklung der Anliegen zu erlassen hat; auf die Gewährung einer Pauschalentschädigung besteht kein Rechtsanspruch.
 (2) Die Burgenländische Gesundheits-, Patientinnen-, Patienten- und Behindertenanwaltschaft hat nach Entgegennahme von Beschwerden gemäß Abs. 1 Z 1 oder Anregungen und Verbesserungsvorschlägen gemäß Abs. 1 Z 2, ausgenommen den Fall offenkundig mutwilliger Anbringen, die einschreitenden Personen oder Einrichtungen umgehend über ihre dazu getroffenen Veranlassungen zu informieren.
 (3) Die Burgenländische Gesundheits-, Patientinnen-, Patienten- und Behindertenanwaltschaft unterliegt der Amtsverschwiegenheit.
-(4) Das Land Burgenland als Träger von Privatrechten hat dafür Sorge zu tragen, dass die Rechtsträger der allgemeinen öffentlichen Krankenanstalten der Kuranstalten, Altenwohn- und Pflegeheime sowie der Behinderteneinrichtungen die Burgenländische Gesundheits-, Patientinnen-, Patienten- und Behindertenanwaltschaft unterstützen und ihr alle zur Erfüllung ihrer Tätigkeit erforderlichen Informationen geben.
+(4) Das Land Burgenland als Träger von Privatrechten hat dafür Sorge zu tragen, dass die Rechtsträger der allgemeinen öffentlichen Krankenanstalten, der Kuranstalten, der Altenwohn- und Pflegeheime, der Behinderteneinrichtungen sowie die Einrichtungen der Kinder- und Jugendhilfe sowie vergleichbarer Einrichtungen des Landes Burgenland und der Jugendwohlfahrtsträger oder sonst damit betraute Institutionen die Burgenländische Gesundheits-, Patientinnen-, Patienten- und Behindertenanwaltschaft unterstützen und ihr alle zur Erfüllung ihrer Tätigkeit erforderlichen Informationen geben.
 
 ## § 3
 <!-- {"label":"§ 3","id":"LBG40009064","since":"2009-01-17","amended_by":"LGBl. Nr. 11/2009"} -->
@@ -144,6 +151,54 @@ Zur Förderung und Überwachung der Durchführung des Übereinkommens über die 
 - 3. durch Tod.
 (2) Die Landesregierung hat einzelne Mitglieder (Ersatzmitglieder) ihrer Funktion zu entheben, wenn diese aus gesundheitlichen Gründen ihr Amt nicht mehr ausüben können, die ihnen obliegenden Pflichten grob verletzt oder vernachlässigt haben oder sonstige triftige Gründe vorliegen.
 
+## § 6g
+<!-- {"label":"§ 6g","id":"LBG40028445","since":"2024-01-01","amended_by":"LGBl. Nr. 61/2025"} -->
+
+**2a. Abschnitt**
+**Patientenentschädigung**
+**§ 6g**
+**Voraussetzungen**
+(1) Eine Patientenentschädigung nach diesem Abschnitt kann nach Schäden gewährt werden, die durch die Behandlung in öffentlichen oder privaten Krankenanstalten, welche gemäß § 42 Bgld. KAG 2000, LGBl. Nr. 52/2000, in der jeweils geltenden Fassung des Gesetzes, gemeinnützig geführt werden, entstanden sind und
+- 1. bei denen eine Haftung des Rechtsträgers nicht eindeutig gegeben ist oder
+- 2. bei denen eine Haftung des Rechtsträgers nicht gegeben ist, wenn es sich um eine seltene, schwerwiegende Komplikation handelt, die zu einer erheblichen Schädigung geführt hat.
+(2) Die Entschädigung besteht in der einmaligen Zuwendung eines Geldbetrages bis zu 25 000 Euro. Die Höhe des Entschädigungsbetrages ist im Einzelfall unter Berücksichtigung schadenersatzrechtlicher Grundsätze festzulegen. Nur in besonders gelagerten Härtefällen darf die angeführte Höchstgrenze überschritten werden.
+(3) Es besteht kein Rechtsanspruch auf eine Leistung nach diesem Gesetz.
+
+## § 6h
+<!-- {"label":"§ 6h","id":"LBG40028446","since":"2024-01-01","amended_by":"LGBl. Nr. 61/2025"} -->
+
+**§ 6h**
+**Patientenentschädigungsbeirat**
+(1) Zur Entscheidung über Gewährung von Patientenentschädigungen ist bei der Burgenländischen Gesundheits-, Patientinnen-, Patienten- und Behindertenanwaltschaft ein Patientenentschädigungsbeirat einzurichten. Die Landesregierung hat für die Funktionsfähigkeit des Beirates die entsprechenden Rahmenbedingungen, insbesondere in organisatorischer und finanzieller Hinsicht, zu schaffen.
+(2) Der Patientenentschädigungsbeirat prüft die von der Burgenländischen Gesundheits-, Patientinnen-, Patienten- und Behindertenanwaltschaft vorgebrachten Begehren und trifft nach den folgenden Bestimmungen eine Entscheidung darüber.
+(3) Der Patientenentschädigungsbeirat besteht aus folgenden Mitgliedern:
+- 1. das für die Angelegenheiten der Krankenanstalten zuständige Mitglied der Landesregierung mit beschließender Stimme als Vorsitzender,
+- 2. drei von der Landesregierung entsandte Mitglieder mit jeweils beschließender Stimme,
+- 3. ein von der Burgenländischen Krankenanstalten-Gesellschaft m.b.H. als Rechtsträger der Klinik Güssing, der Klinik Kittsee, der Klinik Oberpullendorf und der Klinik Oberwart entsandtes Mitglied mit beratender Stimme,
+- 4. ein von der Krankenhaus der Barmherzigen Brüder Eisenstadt GmbH als Rechtsträger der a.ö. Krankenanstalt der Barmherzigen Brüder Eisenstadt entsandtes Mitglied mit beratender Stimme,
+- 5. ein von der Burgenländischen Gesundheits-, Patientinnen-, Patienten- und Behindertenanwaltschaft entsandtes Mitglied mit beschließender Stimme,
+- 6. sowie ein von der Burgenländischen Gesundheits-, Patientinnen-, Patienten- und Behindertenanwaltschaft namhaft gemachtes Mitglied aus dem Kreis der medizinischen Sachverständigen mit beratender Stimme.
+(4) Für jedes Mitglied - mit Ausnahme des von der Burgenländischen Gesundheits-, Patientinnen-, Patienten- und Behindertenanwaltschaft namhaft gemachten Mitglieds (Abs. 3 Z 5) - ist ein Ersatzmitglied zu bestellen.
+(5) Die Mitglieder und Ersatzmitglieder des Patientenentschädigungsbeirates werden von der Landesregierung auf die Dauer von fünf Jahren bestellt. Wiederbestellungen sind möglich.
+(6) Zur Gültigkeit eines Beschlusses des Patientenentschädigungsbeirates ist die einfache Stimmenmehrheit der anwesenden Mitglieder (Ersatzmitglieder) erforderlich. Stimmenthaltungen bleiben unberücksichtigt. Bei Stimmengleichheit entscheidet die Stimme der oder des Vorsitzenden.
+(7) Die Landesregierung hat nach Anhörung der Burgenländischen Gesundheits-, Patientinnen-, Patienten- und Behindertenanwaltschaft durch Verordnung eine Geschäftsordnung zu erlassen, die insbesondere nähere Bestimmungen über die Entschädigungsleistungen sowie deren Voraussetzungen, die Einberufung der Sitzungen, die Beschlussfähigkeit, die Abstimmung, den Ablauf der Sitzungen, die Geschäftsbehandlung, die Entschädigung der Mitglieder und Ersatzmitglieder für Zeitversäumnis und Fahrtkosten und die Protokollführung zu enthalten hat.
+(8) Die Mitglieder und Ersatzmitglieder des Patientenentschädigungsbeirates unterliegen - unabhängig von ihrer sonst allenfalls bestehenden dienstlichen Amtsverschwiegenheit - der Verschwiegenheit über alle ihnen aus der Tätigkeit als Mitglied des Beirates bekannt gewordenen Mitteilungen.
+
+## § 6i
+<!-- {"label":"§ 6i","id":"LBG40028447","since":"2024-01-01","amended_by":"LGBl. Nr. 61/2025"} -->
+
+**§ 6i**
+**Rückzahlung von Entschädigungen**
+(1) Erhält die Patientin oder der Patient, dem oder der eine Patientenentschädigung ausbezahlt wurde, wegen desselben Schadensfalles einen Schadenersatzbetrag vom Gericht zuerkannt oder wird ein solcher von der Haftpflichtversicherung oder vom Rechtsträger der betroffenen Krankenanstalt geleistet, ist sie oder er verpflichtet, die zuerkannte Entschädigung an die Burgenländischen Gesundheits-, Patientinnen-, Patienten- und Behindertenanwaltschaft zurückzuzahlen. Der Geldbetrag ist nur in jener Höhe zurückzuzahlen, in der er vom Gericht zuerkannt oder von der Haftpflichtversicherung oder vom Rechtsträger geleistet wurde.
+(2) Im Einzelfall, insbesondere bei Vorliegen einer sozialen Härte oder wenn die Uneinbringlichkeit der Rückzahlung begründet anzunehmen ist, kann nach Einholung einer Empfehlung des Patientenentschädigungsbeirates von der Verpflichtung zur Rückzahlung entweder zur Gänze oder hinsichtlich eines Teilbetrages Abstand genommen werden.
+
+## § 6j
+<!-- {"label":"§ 6j","id":"LBG40028448","since":"2024-01-01","amended_by":"LGBl. Nr. 61/2025"} -->
+
+**§ 6j**
+**Mitwirkungspflichten**
+Die Rechtsträger der Fondskrankenanstalten (§ 2 Abs. 1 Bgld. GFG) und die in den Fondskrankenanstalten beschäftigten Personen sind verpflichtet, den Mitgliedern des Patientenentschädigungsbeirates sowie dem Gesundheits-, Patientinnen-, Patienten- und Behindertenanwalt alle gewünschten Auskünfte zu erteilen und die benötigten Krankengeschichten und sonstige zur Beurteilung eines Falles erforderlichen Unterlagen zur Verfügung zu stellen. Insbesondere sind auf Verlangen der Mitglieder des Patientenentschädigungsbeirates sowie des Gesundheits-, Patientinnen-, Patienten- und Behindertenanwalts die Krankengeschichte und die sonstigen zur Beurteilung eines Falles erforderlichen Unterlagen kostenlos und - soweit möglich - elektronisch zu übermitteln.
+
 ## § 7
 <!-- {"label":"§ 7","id":"LBG40016327","since":"2014-10-04","amended_by":"LGBl. Nr. 39/2014"} -->
 
@@ -169,9 +224,10 @@ Für die Inanspruchnahme der Dienste der Burgenländischen Gesundheits-, Patient
 Durch dieses Gesetz wird die Richtlinie 2011/24/EU über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung, ABl. Nr. L 088 vom 09.03.2011 S. 45, umgesetzt.
 
 ## § 10
-<!-- {"label":"§ 10","id":"LBG40016326","since":"2014-10-04","amended_by":"LGBl. Nr. 39/2014"} -->
+<!-- {"label":"§ 10","id":"LBG40028444","since":"2024-01-01","amended_by":"LGBl. Nr. 61/2025"} -->
 
 **§ 10**
 **Inkrafttreten**
 (1) Die Abschnittsbezeichnungen und § 2 Abs. 1, § 5 Abs. 2a sowie §§ 6, 6a bis 6f und 9 in der Fassung des Gesetzes LGBl. Nr. 39/2014 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (2) (Verfassungsbestimmung) § 5 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 39/2014 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(3) § 2 Abs. 1 und 4, der 2a. Abschnitt samt Abschnittsüberschrift sowie §§ 6g bis 6j in der Fassung des Gesetzes LGBl. Nr. 61/2025 treten mit 1. Jänner 2024 in Kraft. Bis dahin nach § 22 Burgenländisches Gesundheitswesengesetz 2017 - Bgld. GwG 2017, LGBl. Nr. 6/2018, in der jeweils geltenden Fassung des Gesetzes, erledigte Entscheidungen über Patientenentschädigungen sowie bis zu diesem Zeitpunkt gewährte Pauschalentschädigungen des Bgld. Kinder- und Jugendanwaltes als Opferschutzbeauftragter bleiben wirksam.
