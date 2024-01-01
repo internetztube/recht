@@ -43,7 +43,7 @@ language_status: "official"
 (11) Die Anlage 1 in der Fassung der Z 1 und 7 der Verordnung BGBl. II Nr. 383/2023 tritt mit 1. Jänner 2024 in Kraft; die Anlagen 1 und 2 in der Fassung der Z 2 bis 6 sowie 8 und 9 der Verordnung BGBl. II Nr. 383/2023 treten mit 1. Februar 2024 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40255276","since":"2023-09-01","amended_by":"BGBl. II Nr. 243/2023"} -->
+<!-- {"label":"Anl. 1","id":"NOR40257705","since":"2024-01-01","amended_by":"BGBl. II Nr. 383/2023"} -->
 
 **Anlage 1 (Lehrberufsliste zu § 1)**
 | Lehrberuf | Lehrzeit in Jahren | Verwandter Lehrberuf | Anrechnung der Lehrzeit auf den verwandten Lehrberuf |
@@ -740,6 +740,7 @@ language_status: "official"
 | – Metallbautechnik | 1. | voll |
 | Luftfahrzeugtechnik | 1. | voll |
 | Mechatronik | 1. 2. | voll voll |
+| Metallbearbeitung | 1. | voll |
 | Metalltechnik | 1. | voll |
 | Prozesstechnik | 1. | voll |
 | Seilbahntechnik | 1. | voll |
@@ -1612,7 +1613,8 @@ language_status: "official"
 | Versicherungskaufmann/ Versicherungskauffrau | 1. | voll |
 | Verwaltungsassistent/Verwaltungsassistentin | 1. | voll |
 | Waffen- und Munitionshändler/ Waffen- und Munitionshändlerin | 1. | voll |
-| Metallbearbeitung | 3 | Fahrradmechatronik | 1. | voll |
+| Metallbearbeitung | 3 | Elektrotechnik | 1. | voll |
+| Fahrradmechatronik | 1. | voll |
 | Glasverfahrenstechnik | 1. | voll |
 | Gleisbautechnik | 1. | voll |
 | Hufschmied/ Hufschmiedin | 1. | voll |
@@ -1953,7 +1955,8 @@ language_status: "official"
 | Kunststofftechnologie | 1. | voll |
 | Prozesstechnik | 1. | voll |
 | Wagner/Wagnerin | 1. | voll |
-| Sonnenschutztechnik | 3,5 | Konstrukteur/Konstrukteurin – Schwerpunkt Metallbautechnik – Schwerpunkt Stahlbautechnik | 1. 1. | voll voll |
+| Sonnenschutztechnik | 3,5 | Elektrotechnik | 1. | voll |
+| Konstrukteur/Konstrukteurin – Schwerpunkt Metallbautechnik – Schwerpunkt Stahlbautechnik | 1. 1. | voll voll |
 | Mechatronik | 1. | voll |
 | Metallbearbeitung | 1. | voll |
 | Metalltechnik | 1. | voll |
