@@ -22,7 +22,7 @@ language_status: "official"
 (2) Soweit dieses Bundesgesetz keine abweichenden Bestimmungen enthält, sind der 1. und 2. Abschnitt des Forschungsorganisationsgesetzes, BGBl. Nr. 341/1981, auch im Anwendungsbereich dieses Bundesgesetzes anzuwenden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40225379","since":"2021-01-01","amended_by":"BGBl. I Nr. 77/2020"} -->
+<!-- {"label":"§ 2","id":"NOR40258255","since":"2024-01-01","amended_by":"BGBl. I Nr. 188/2023"} -->
 
 **Erhalter**
 § 2. (1) Erhalter von Fachhochschulen können der Bund und andere juristische Personen des öffentlichen Rechts sein. Juristische Personen des privaten Rechts können Erhalter von Fachhochschulen sein, soweit deren Unternehmensgegenstand überwiegend die Errichtung, Erhaltung und der Betrieb einer Fachhochschule mit Fachhochschul-Studiengängen ist.
@@ -32,7 +32,7 @@ language_status: "official"
 (4) Die Einhebung von pauschalierten Kostenbeiträgen für Materialien, Sachmittel und sonstige Serviceleistungen, die den laufenden, regulären Betrieb eines Studienganges betreffen, ist unzulässig. Darüber hinaus gehende, tatsächlich anfallende Kosten sind individuell zwischen Erhalter und Studierenden zu verrechnen.
 (5) Die Erhalter haben die Gleichstellung der Geschlechter und die ausgeglichene Repräsentanz der Geschlechter in allen Positionen und Funktionen zu beachten. Erhalter in der Form juristischer Personen des privaten Rechts haben das Bundesgesetz über die Gleichbehandlung (Gleichbehandlungsgesetz – GlBG), BGBl. I Nr. 66/2004, zu beachten.
 (6) Der Erhalter hat aktuelle Muster der Ausbildungsverträge und die Studienpläne für die angebotenen Fachhochschul-Studiengänge auf der Website der Fachhochschule in leicht auffindbarer Form zu veröffentlichen.
-(7) Fachhochschulen gelten hinsichtlich der steuerlichen Behandlung von Zuwendungen an sie als Universitäten im Sinne des § 4a Abs. 3 Z 1 des Einkommensteuergesetzes 1988, BGBl. Nr. 400/1988.
+(Anm.: Abs. 7 mit Ablauf des 31.12.2023 außer Kraft getreten)
 
 ## § 2a
 <!-- {"label":"§ 2a","id":"NOR40257253","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
@@ -435,7 +435,7 @@ unberechtigt verleiht, vermittelt oder führt, begeht, wenn die Tat nicht den Ta
 (2) Die in diesem Bundesgesetz enthaltenen Verweisungen auf andere Bundesgesetze sind Verweisungen auf die jeweils geltende Fassung.
 
 ## § 26
-<!-- {"label":"§ 26","id":"NOR40257255","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
+<!-- {"label":"§ 26","id":"NOR40258256","since":"2024-01-01","amended_by":"BGBl. I Nr. 188/2023"} -->
 
 **Inkrafttreten**
 § 26. (1) Dieses Bundesgesetz tritt, soweit in Abs. 2 nichts anderes bestimmt ist, mit 1. Oktober 1993 in Kraft.
@@ -452,6 +452,7 @@ unberechtigt verleiht, vermittelt oder führt, begeht, wenn die Tat nicht den Ta
 (12) § 3 Abs. 2 Z 1a in der Fassung des Bundesgesetzes BGBl. I Nr. 93/2021, tritt mit 1. Oktober 2021 in Kraft.
 (13) Das Inhaltsverzeichnis, § 1 Abs. 1, § 3 Abs. 2 Z 2, 10 und 11, § 3a, § 4 Abs. 3 und Abs. 5 Z 4, § 9 samt Überschrift, § 10 Abs. 3 Z 4 und 10, § 12 Abs. 3 und 4, § 13a samt Überschrift sowie § 23a in der Fassung des Bundesgesetzes BGBl. I Nr. 177/2021 treten mit 1. Oktober 2021 in Kraft.
 (14) § 2a Abs. 2 und § 25 Abs. 1 in der Fassung des Budgetbegleitgesetzes 2024, BGBl. I Nr. 152/2023, treten mit Ablauf des Tages der Kundmachung im Bundesgesetzblatt in Kraft.
+(14) § 2 Abs. 7 tritt mit Ablauf des 31. Dezember 2023 außer Kraft.
 
 ## § 27
 <!-- {"label":"§ 27","id":"NOR40237281","since":"2021-09-10","amended_by":"BGBl. I Nr. 177/2021"} -->
