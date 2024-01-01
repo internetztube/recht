@@ -3125,19 +3125,19 @@ Anm. 1: Art. 4 Z 2 BGBl. I Nr. 28/2021 lautet: „…der Ausdruck „31. Dezembe
 ## § 261
 <!-- {"label":"§ 261","id":"NOR40260650","since":"2024-01-01","amended_by":"BGBl. I Nr. 19/2024"} -->
 
-**COVID-19-Test im niedergelassenen Bereich**
-§ 261. (1) Die im niedergelassenen Bereich tätigen Vertragsärztinnen und Vertragsärzte, Vertragsgruppenpraxen bzw. Primärversorgungseinheiten sowie die selbständigen Vertragsambulatorien für Labormedizin sind berechtigt, bei den nach diesem Bundesgesetz krankenversicherten Personen und deren anspruchsberechtigten Angehörigen Tests für den Nachweis des Vorliegens einer Infektion mit SARS-CoV2 (COVID-19-Test) durchzuführen, sofern bei der betreffenden Person Symptome vorliegen, die eine Infektion mit SARS-CoV-2 vermuten lassen.
-(2) Bei Testungen nach Abs. 1 ist ein Antigentest durchzuführen. Nach jedem fünften positiven Testergebnis eines Antigentests ist von der jeweiligen Vertragspartnerin/dem jeweiligen Vertragspartner zusätzlich eine Probe für einen PCR-Test zu entnehmen und an ein Vertragsambulatorium für Labormedizin oder eine Vertragsfachärztin/einen Vertragsfacharzt für Labordiagnostik zur laboranalytischen Auswertung zu übermitteln.
-(3) Die Versicherungsanstalt hat für einen COVID-19-Test nach Abs. 2
-- 1. den Vertragsärztinnen und Vertragsärzten, Vertragsgruppenpraxen bzw. Primärversorgungseinheiten für die Durchführung des Antigentests, für die Probenentnahmen samt Material, die Auswertung des Antigentests, die Übermittlung der Probe für den PCR-Test und die dazugehörige Dokumentation sowie
-- 2. den selbstständigen Vertragsambulatorien für Labormedizin und den Vertragsfachärztinnen/Vertragsfachärzten für Labordiagnostik für die laboranalytische Auswertung eines PCR-Tests inklusive des verwendeten Materials und die dazugehörige Dokumentation
-jeweils ein pauschales Honorar in Höhe von 25 Euro zu bezahlen. Zuzahlungen der Patientinnen und Patienten sind unzulässig. Der Bund hat der Versicherungsanstalt die ausgewiesenen tatsächlichen Kosten für diese Honorare aus dem COVID-19-Krisenbewältigungsfonds zu ersetzen.
+**COVID19-Test im niedergelassenen Bereich**
+§ 261. (1) Die im niedergelassenen Bereich tätigen Vertragsärztinnen und Vertragsärzte, Vertragsgruppenpraxen bzw. Primärversorgungseinheiten sowie die selbständigen Vertragsambulatorien für Labormedizin sind berechtigt, bei den nach diesem Bundesgesetz krankenversicherten Personen und deren anspruchsberechtigten Angehörigen Tests für den Nachweis des Vorliegens einer Infektion mit SARSCoV2 (COVID19-Test) durchzuführen, sofern bei der betreffenden Person Symptome vorliegen, die eine Infektion mit SARSCoV2 vermuten lassen.
+(2) Bei Testungen nach Abs. 1 ist ein Antigentest durchzuführen. Nach jedem fünften positiven Testergebnis eines Antigentests ist von der jeweiligen Vertragspartnerin/dem jeweiligen Vertragspartner zusätzlich eine Probe für einen PCRTest zu entnehmen und an ein Vertragsambulatorium für Labormedizin oder eine Vertragsfachärztin/einen Vertragsfacharzt für Labordiagnostik zur laboranalytischen Auswertung zu übermitteln.
+(3) Die Versicherungsanstalt hat für einen COVID19-Test nach Abs. 2
+- 1. den Vertragsärztinnen und Vertragsärzten, Vertragsgruppenpraxen bzw. Primärversorgungseinheiten für die Durchführung des Antigentests, für die Probenentnahmen samt Material, die Auswertung des Antigentests, die Übermittlung der Probe für den PCRTest und die dazugehörige Dokumentation sowie
+- 2. den selbstständigen Vertragsambulatorien für Labormedizin und den Vertragsfachärztinnen/Vertragsfachärzten für Labordiagnostik für die laboranalytische Auswertung eines PCRTests inklusive des verwendeten Materials und die dazugehörige Dokumentation
+jeweils ein pauschales Honorar in Höhe von 25 Euro zu bezahlen. Zuzahlungen der Patientinnen und Patienten sind unzulässig. Der Bund hat der Versicherungsanstalt die ausgewiesenen tatsächlichen Kosten für diese Honorare aus dem COVID19-Krisenbewältigungsfonds zu ersetzen.
 
 ## § 261c
 <!-- {"label":"§ 261c","id":"NOR40260648","since":"2024-01-01","amended_by":"BGBl. I Nr. 19/2024"} -->
 
-**Honorar für die Abgabe von COVID-19-Heilmitteln**
-§ 261c. Die Versicherungsanstalt hat den öffentlichen Apotheken und ärztlichen Hausapotheken für die Abgabe eines vom Bund zur Verfügung gestellten und finanzierten Heilmittels zur Behandlung von COVID-19 ein pauschales Honorar in Höhe von 15 Euro zu bezahlen. Abweichend von § 30b Abs. 1 Z 4 drittletzter Satz ASVG bedarf die Verschreibung eines solchen Heilmittels nicht der ärztlichen Bewilligung des chef- und kontrollärztlichen Dienstes.
+**Honorar für die Abgabe von COVID19-Heilmitteln**
+§ 261c. Die Versicherungsanstalt hat den öffentlichen Apotheken und ärztlichen Hausapotheken für die Abgabe eines vom Bund zur Verfügung gestellten und finanzierten Heilmittels zur Behandlung von COVID19 ein pauschales Honorar in Höhe von 15 Euro zu bezahlen. Abweichend von § 30b Abs. 1 Z 4 drittletzter Satz ASVG bedarf die Verschreibung eines solchen Heilmittels nicht der ärztlichen Bewilligung des chef- und kontrollärztlichen Dienstes.
 
 ## § 262
 <!-- {"label":"§ 262","id":"NOR40226700","since":"2020-10-01","amended_by":"BGBl. I Nr. 105/2020"} -->
