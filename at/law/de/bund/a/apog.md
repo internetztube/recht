@@ -587,12 +587,11 @@ In der Hausapotheke dürfen Hilfskräfte zum selbständigen Dispensieren von Arz
 Die Bestimmungen der §§ 6, erster und dritter Absatz, 6a und 7 finden auf ärztliche Hausapotheken analoge Anwendung.
 
 ## § 34
-<!-- {"label":"§ 34","id":"NOR40049852","since":"2004-02-14","amended_by":"BGBl. I Nr. 5/2004"} -->
+<!-- {"label":"§ 34","id":"NOR40256659","since":"2024-01-01","amended_by":"BGBl. I Nr. 186/2023"} -->
 
-**§ 34.**
-**Tierärztliche Hausapotheken.**
-Die diplomierten Tierärzte sind zur Haltung von Hausapotheken für den Bedarf der eigenen tierärztlichen Praxis berechtigt.
-Die Bestimmungen des § 7, erster und zweiter Absatz, finden auf tierärztliche Hausapotheken analoge Anwendung.
+**Tierärztliche Hausapotheken**
+§ 34. (1) Nach Maßgabe der Bestimmungen des Tierärztegesetzes, BGBl. I Nr. 171/2021 (TÄG), sind Tierärztinnen und Tierärzte sowie Tierärztegesellschaften gemäß § 18 TÄG, die in Österreich eine Ordination oder eine private Klinik betreiben, zur Haltung von tierärztlichen Hausapotheken für den Bedarf der betreuten Tiere und Tierbestände berechtigt.
+(2) Die Bestimmungen des § 7 Abs. 1 und 2 finden auf tierärztliche Hausapotheken analoge Anwendung,
 
 ## § 35
 <!-- {"label":"§ 35","id":"NOR12128947","since":"1985-01-01","amended_by":"BGBl. Nr. 502/1984"} -->
@@ -604,7 +603,7 @@ Die Bestimmungen des § 7, erster und zweiter Absatz, finden auf tierärztliche 
 (2) Die Bewilligung zum Betrieb einer Anstaltsapotheke kann auf andere nicht übertragen werden.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40027753","since":"2002-03-01","amended_by":"BGBl. I Nr. 33/2002"} -->
+<!-- {"label":"§ 36","id":"NOR40258959","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Befugnis**
 § 36. (1) Von Anstaltsapotheken dürfen Arzneimittel nur an
@@ -880,7 +879,7 @@ in österreichisches Recht umgesetzt.
 Dieses Gesetz tritt mit dem Tage der Kundmachung in Wirksamkeit.
 
 ## § 68a
-<!-- {"label":"§ 68a","id":"NOR40256660","since":"2023-12-31","amended_by":"BGBl. I Nr. 186/2023"} -->
+<!-- {"label":"§ 68a","id":"NOR40258960","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 § 68a. (1) § 2, § 3 Abs. 1 bis 6, § 3a Abs. 2 und 3, § 4, § 17b Abs. 2, § 20 Abs. 2, § 22 Abs. 2 und § 38 in der Fassung des Bundesgesetzes BGBl. Nr. 96/1993 treten mit Inkrafttreten des EWR-Abkommens *) für Österreich in Kraft. § 8 Abs. 2 und Abs. 5a sowie § 36 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2002 treten einen Monat nach dem der Kundmachung des Bundesgesetzes BGBl. I Nr. 33/2002 folgenden Monatsersten in Kraft.
 § 36 Abs. 3 tritt zum gleichen Zeitpunkt außer Kraft.
