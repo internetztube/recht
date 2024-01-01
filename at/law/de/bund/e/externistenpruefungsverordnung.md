@@ -117,11 +117,12 @@ eine eindeutig über die Erfüllung der allgemeinen Schulpflicht hinausgehende e
 Eine Befreiung ist nur in dem Maß zulässig, als zumindest eine Teilprüfung der Hauptprüfung vor der zuständigen Prüfungskommission (§ 5) abzulegen ist. Bei lit. c und d ist jeweils der Lehrplan der betreffenden Schulart (Form, Fachrichtung) ab der 9. Schulstufe zu berücksichtigen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40214191","since":"2019-04-30","amended_by":"BGBl. II Nr. 107/2019"} -->
+<!-- {"label":"§ 5","id":"NOR40253237","since":"2024-01-01","amended_by":"BGBl. II Nr. 166/2023"} -->
 
 **Prüfungskommissionen**
 § 5. (1) Die Externistenprüfungen sind vor Prüfungskommissionen abzulegen.
 (2) Die Prüfungskommission für Externistenprüfungen gemäß § 1 Abs. 1 Z 1 bis 3 besteht aus dem Leiter der Schule oder einem von diesem zu bestimmenden Lehrer als Vorsitzendem und der erforderlichen Anzahl von Lehrern der in Betracht kommenden Prüfungsgegenstände, die der Schulleiter zu bestimmen hat, als Prüfer.
+(2a) Wird eine Externistenprüfung gemäß § 1 Abs. 1 Z 2a abgelegt, so können Teilprüfungen dieser Externistenprüfung vor der Schulleitung oder einer von dieser zu bestimmenden Lehrperson als Vorsitzendem, einer Einzelprüferin oder einem Einzelprüfer, welche oder welcher von der Schulleitung aus dem Kreis jener Lehrpersonen, die den das Prüfungsgebiet umfassenden Unterrichtsgegenstand unterrichten, zu bestellen ist, sowie einer Beisitzerin oder einem Beisitzer abgelegt werden.
 (3) Die Prüfungskommission für Externistenprüfungen gemäß § 1 Abs. 1 Z 4 besteht
 - 1. für die einzelnen Prüfungsgebiete der Hauptprüfung gemäß § 9 Abs. 2
   - a) aus der oder dem nach der Geschäftsordnung der Bildungsdirektion zuständigen Bediensteten des Schulqualitätsmanagements oder einem oder einer anderen von der zuständigen Schulbehörde zu bestellenden Experten oder Expertin des mittleren oder höheren Schulwesens oder externen Fachexperten oder Fachexpertin als Vorsitzendem oder Vorsitzender,
