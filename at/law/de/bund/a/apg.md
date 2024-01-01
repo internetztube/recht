@@ -77,13 +77,13 @@ nicht übersteigt;
 (7) Personen, die die Anspruchsvoraussetzungen für die Schwerarbeitspension – mit Ausnahme der in Abs. 3 Z 2 in Verbindung mit Abs. 6 genannten Voraussetzung – unter Annahme einer früheren Antragstellung bereits erfüllt haben, bleibt dieser Pensionsanspruch gewahrt.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40167868","since":"2015-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
+<!-- {"label":"§ 5","id":"NOR40259165","since":"2024-01-01","amended_by":"BGBl. I Nr. 189/2023"} -->
 
 **Alterspension, Ausmaß**
 § 5. (1) Das Ausmaß der monatlichen Bruttoleistung ergibt sich – unbeschadet eines besonderen Steigerungsbetrages nach den §§ 248 Abs. 1 ASVG, 141 Abs. 1 GSVG und 132 Abs. 1 BSVG – aus der bis zum Stichtag (§ 223 Abs. 2 ASVG) ermittelten Gesamtgutschrift (§ 11 Z 5) geteilt durch 14.
 (2) Bei einem Pensionsantritt vor dem Monatsersten nach der Erreichung des Regelpensionsalters (§§ 4 Abs. 1 und 16 Abs. 6) vermindert sich der nach Abs. 1 ermittelte Wert im Fall der Korridorpension (§ 4 Abs. 2) um 0,425 %, sonst um 0,35% für jeden Monat des früheren Pensionsantrittes. Handelt es sich jedoch um eine Schwerarbeitspension (§ 4 Abs. 3), so beträgt die Verminderung 0,15 % für jeden Monat des früheren Pensionsantrittes. Fällt der Zeitpunkt der Erreichung des Regelpensionsalters selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes.
 (3) Besteht bei Eintritt des Versicherungsfalles ein bescheidmäßig zuerkannter Anspruch auf eine Pensionsleistung aus eigener Pensionsversicherung, so gilt die Verminderung nach Abs. 2 für diese Pensionsleistung auch für die hinzutretende Leistung.
-(4) Bei einem Pensionsantritt nach dem Monatsersten nach der Erreichung des Regelpensionsalters (§§ 4 Abs. 1 und 16 Abs. 6) erhöht sich der nach Abs. 1 ermittelte Wert frühestens ab dem Vorliegen der Mindestversicherungszeit um 0,35% für jeden Monat des späteren Pensionsantrittes, höchstens jedoch um 12,6% der Leistung. Abs. 2 letzter Satz ist anzuwenden.
+(4) Bei einem Pensionsantritt nach dem Monatsersten nach der Erreichung des Regelpensionsalters (§§ 4 Abs. 1 und 16 Abs. 6) erhöht sich der nach Abs. 1 ermittelte Wert frühestens ab dem Vorliegen der Mindestversicherungszeit um 0,425% für jeden Monat des späteren Pensionsantrittes, höchstens jedoch um 15,3% der Leistung. Abs. 2 letzter Satz ist anzuwenden.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40167869","since":"2016-01-01","amended_by":"BGBl. I Nr. 2/2015"} -->
@@ -113,10 +113,13 @@ Das Ausmaß der Leistung ergibt sich aus der Leistung nach Z 1, wenn die Zahl de
 § 8. Für die Anpassung der Leistungen nach diesem Bundesgesetz gelten die entsprechenden Bestimmungen des ASVG.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40120608","since":"2010-08-01","amended_by":"BGBl. I Nr. 62/2010"} -->
+<!-- {"label":"§ 9","id":"NOR40259166","since":"2024-01-01","amended_by":"BGBl. I Nr. 189/2023"} -->
 
 **Wegfall der Alterspension**
-§ 9. (1) Die Korridorpension (§ 4 Abs. 2) und die Schwerarbeitspension (§ 4 Abs. 3) fallen in dem Zeitraum weg, in dem die leistungsbeziehende Person vor dem Monatsersten nach der Erreichung des Regelpensionsalters eine Erwerbstätigkeit ausübt, die eine Pflichtversicherung in der Pensionsversicherung begründet oder aus der sie ein Erwerbseinkommen bezieht, welches das nach § 5 Abs. 2 ASVG jeweils in Betracht kommende Monatseinkommen übersteigt. Dies gilt nicht für Zeiträume, in denen eine Pflichtversicherung nach § 4 Abs. 6 Z 1 bis 4 besteht. Als Zeiten einer Erwerbstätigkeit im Sinne des ersten Satzes gelten auch Zeiten des Bezuges einer Ersatzleistung für Urlaubsentgelt. Fällt der Zeitpunkt der Erreichung des Regelpensionsalters selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes.
+§ 9. (1) Die Korridorpension (§ 4 Abs. 2) und die Schwerarbeitspension (§ 4 Abs. 3) fallen in dem Zeitraum weg, in dem die leistungsbeziehende Person vor dem Monatsersten nach der Erreichung des Regelpensionsalters eine Erwerbstätigkeit ausübt, die eine Pflichtversicherung in der Pensionsversicherung begründet oder aus der sie ein Erwerbseinkommen bezieht, welches das nach § 5 Abs. 2 ASVG jeweils in Betracht kommende Monatseinkommen übersteigt. Dies gilt nicht für Zeiträume, in denen
+- 1. eine Pflichtversicherung nach § 4 Abs. 6 Z 1 bis 4 besteht oder
+- 2. der das Monatseinkommen nach § 5 Abs. 2 ASVG übersteigende Betrag bzw. die Summe dieser Beträge im Kalenderjahr 40% des Betrages nach § 5 Abs. 2 nicht überschreitet.
+Als Zeiten einer Erwerbstätigkeit im Sinne des ersten Satzes gelten auch Zeiten des Bezuges einer Ersatzleistung für Urlaubsentgelt. Fällt der Zeitpunkt der Erreichung des Regelpensionsalters selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes.
 (2) Zum Monatsersten nach der Erreichung des Regelpensionsalters ist die Leistung mit Ausnahme eines besonderen Steigerungsbetrages nach den §§ 248 Abs. 1 ASVG, 141 Abs. 1 GSVG und 132 Abs. 1 BSVG – von Amts wegen neu festzustellen und dabei für jeden Monat, in dem die Korridorpension (§ 4 Abs. 2) weggefallen ist, um 0,55% und für jeden Monat, in dem die Schwerarbeitspension (§ 4 Abs. 3) weggefallen ist, um 0,312% zu erhöhen. Fällt der Zeitpunkt der Erreichung des Regelpensionsalters selbst auf einen Monatsersten, so gilt dieser Tag als Monatserster im Sinne des ersten Satzes.
 
 ## § 10
@@ -163,6 +166,14 @@ Das Ausmaß der Leistung ergibt sich aus der Leistung nach Z 1, wenn die Zahl de
 (2) Die Kontomitteilung soll nach Möglichkeit automationsunterstützt erfolgen. Darüber hinaus ist nach Maßgabe der technischen Voraussetzungen dafür vorzusorgen, dass die Kontomitteilung auch automationsunterstützt eingesehen werden kann.
 (3) Ergibt sich nachträglich, dass die in der Kontomitteilung enthaltenen Daten unrichtig waren, so sind diese unverzüglich richtig zu stellen und die versicherte Person darüber zu informieren.
 (4) Die Abs. 1 bis 3 sind nicht auf die Kontoerstgutschrift nach § 15 anzuwenden.
+
+## § 13a
+<!-- {"label":"§ 13a","id":"NOR40259167","since":"2024-01-01","amended_by":"BGBl. I Nr. 189/2023"} -->
+
+**Pensionsvorausberechnung**
+§ 13a. (1) Der versicherten Person, die aufgrund einer Erwerbstätigkeit in der Pensionsversicherung pflichtversichert ist, ist vom zuständigen Versicherungsträger ab dem Kalenderjahr, in dem das 55. Lebensjahr vollendet wird, jährlich eine Mitteilung, die rechtsunverbindliche Berechnungen der künftigen Pensionsleistung, insbesondere im Hinblick auf die Verminderung der Leistung bei Pensionsantritt vor dem Regelpensionsalter und die Erhöhung der Leistung bei Aufschiebung der Geltendmachung des Pensionsanspruches unter Zugrundelegung einer gleichbleibenden Beitragsgrundlage zu enthalten hat, zu übermitteln.
+(2) Die Mitteilung nach Abs. 1 hat eine Information über die Möglichkeit eines persönlichen Beratungsgespräches über die künftigen Pensionsansprüche, insbesondere im Hinblick auf die Verminderung der Leistung bei Pensionsantritt vor dem Regelpensionsalter und die Erhöhung der Leistung bei Aufschiebung der Geltendmachung des Pensionsanspruchs, zu enthalten.
+(3) Die Mitteilung nach Abs. 1 kann vom zuständigen Versicherungsträger in Abstimmung mit dem Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz ausgesetzt werden, wenn die Richtigkeit der Information nicht gewährleistet werden kann.
 
 ## § 14
 <!-- {"label":"§ 14","id":"NOR40191787","since":"2017-01-01","amended_by":"BGBl. I Nr. 38/2017"} -->
@@ -407,6 +418,12 @@ die §§ 25 Abs. 7 GSVG und 23 Abs. 12 BSVG sind in diesen Fällen nicht anzuwen
 (2) Der Erhöhungsbetrag nach Abs. 1 beläuft sich auf 6,2% der Gesamtgutschrift 2022, geteilt durch 14 und vermindert oder erhöht im gleichen prozentuellen Ausmaß wie die Leistung nach § 5 Abs. 1 in Verbindung mit § 5 Abs. 2 oder 4 und § 6 Abs. 1 und 2 bzw. nach § 25 Abs. 4 und 5.
 (3) Der Erhöhungsbetrag ist ab Zuerkennung der Pension Bestandteil der Pensionsleistung.
 (4) Der Erhöhungsbetrag gebührt auch zu Pensionsleistungen nach Abs. 1, die für die Ermittlung von Hinterbliebenenpensionen (§ 7 Z 1) zu berechnen sind.
+
+## § 35
+<!-- {"label":"§ 35","id":"NOR40259168","since":"2024-01-01","amended_by":"BGBl. I Nr. 189/2023"} -->
+
+**Schlussbestimmung zu Art. 4 des Bundesgesetzes BGBl. I Nr. 189/2023**
+§ 35. Die §§ 5 Abs. 4, 9 Abs. 1 und 13a samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2023 treten mit 1. Jänner 2024 in Kraft.
 
 ## Anl. 2
 <!-- {"label":"Anl. 2","id":"NOR40110395","since":"2009-08-01","amended_by":"BGBl. I Nr. 83/2009"} -->
