@@ -179,13 +179,14 @@ Folgende Erwerbsvorgänge eines Erwerbers innerhalb der letzten fünf Jahre sind
 (4) Bei Erwerben durch Erbanfall entsteht die Steuerschuld mit der Rechtskraft des Beschlusses über die Einantwortung und bei Erwerben durch Vermächtnis mit Bestätigung des Verlassenschaftsgerichts gemäß § 182 Abs. 3 Außerstreitgesetz, BGBl. I Nr. 111/2003, in der jeweils geltenden Fassung.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40173906","since":"2016-01-01","amended_by":"BGBl. I Nr. 118/2015"} -->
+<!-- {"label":"§ 9","id":"NOR40254511","since":"2024-01-01","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 **Steuerschuldner**
 § 9. Steuerschuldner sind
 - 1. beim Erwerb kraft Gesetzes der bisherige Eigentümer und Erwerber, bei Erwerben von Todes wegen und bei Schenkungen auf den Todesfall der Erwerber,
 - 2. beim Enteignungsverfahren und beim Zuschlag im Zwangsversteigerungsverfahren
 der Erwerber,
+- 2a. bei Erwerben gemäß § 1 Abs. 1 Z 4 jene Person, die das Kaufanbot annimmt und jene Person, die das Kaufanbot unmittelbar an diese Person übertragen hat,
   - 3. a) bei der Änderung des Gesellschafterbestandes einer Personengesellschaft die Personengesellschaft,
   - b) bei der Vereinigung von mindestens 95% der Anteile am Gesellschaftsvermögen oder einer Gesellschaft in der Hand des Erwerbers, derjenige in dessen Hand die Anteile vereinigt werden,
   - c) bei der Vereinigung von mindestens 95% der Anteile am Gesellschaftsvermögen oder einer Gesellschaft in der Hand einer Unternehmensgruppe, die am Erwerbsvorgang Beteiligten.
@@ -193,10 +194,11 @@ der Erwerber,
 die am Erwerbsvorgang beteiligten Personen.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40218869","since":"2020-07-01","amended_by":"BGBl. I Nr. 104/2019"} -->
+<!-- {"label":"§ 10","id":"NOR40254512","since":"2024-01-01","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 **Abgabenerklärung**
 § 10. (1) Erwerbsvorgänge, die diesem Bundesgesetz unterliegen, sind bis zum 15. Tag des auf den Kalendermonat, in dem die Steuerschuld entstanden ist, zweitfolgenden Monats beim Finanzamt Österreich mit einer Abgabenerklärung anzuzeigen; die Abgabenerklärung hat die Sozialversicherungsnummer oder Steuernummer der am Erwerbsvorgang Beteiligten zu enthalten. Hierzu sind die in § 9 genannten Personen sowie die Notare, Rechtsanwälte und sonstigen Bevollmächtigten, die beim Erwerb des Grundstückes oder bei Errichtung der Vertragsurkunde über den Erwerb mitgewirkt haben, zur ungeteilten Hand verpflichtet. Sind Erwerbsvorgänge von der Besteuerung ausgenommen, ist die Abgabenerklärung bis zum 15. Tag des auf den Kalendermonat, in dem die Steuerschuld entstanden wäre, zweitfolgenden Monats vorzulegen; in den Fällen des § 3 Abs. 1 Z 1 lit. b ist keine Abgabenerklärung vorzulegen. Ist über den Erwerbsvorgang eine Schrift (Urkunde, Beschluss, usw.) ausgefertigt worden, so ist sie unter Angabe des im automationsunterstützten Verfahren vergebenen Ordnungsbegriffes (Erfassungsnummer) dem Finanzamt Österreich in Abschrift zu übermitteln. Diese Verpflichtungen entfallen insgesamt bei Erwerbsvorgängen, für die gemäß § 11 eine Selbstberechnung der Steuer erfolgt.
+(1a) Abweichend von Abs. 1 sind Erwerbsvorgänge, welche nicht nach einem inländischen Verlassenschaftsverfahren und unter Vorlage eines gültigen Europäischen Nachlasszeugnisses gemäß Verordnung (EU) Nr. 650/2012 über die Zuständigkeit, das anzuwendende Recht, die Anerkennung und Vollstreckung von Entscheidungen und die Annahme und Vollstreckung öffentlicher Urkunden in Erbsachen sowie zur Einführung eines Europäischen Nachlasszeugnisses, ABl. Nr. L 201 vom 27.07.2012 S. 107, in der Fassung der Berichtigung ABl. Nr. L 363 vom 18.12.2014 S. 186, nachgewiesen werden, bis zum 15. Tag des auf den Kalendermonat, in dem das Europäische Nachlasszeugnis ausgestellt wurde, zweitfolgenden Monats beim Finanzamt Österreich mit einer Abgabenerklärung anzuzeigen.
 (2) Die Abgabenerklärung ist durch einen Parteienvertreter im Sinne des § 11 vorzulegen und elektronisch zu übermitteln. In den Fällen des § 3 Abs. 1 Z 4 und 5 kann die Abgabenerklärung auch durch die in § 9 genannten Personen vorgelegt und elektronisch übermittelt werden. Ist über den in der elektronischen Abgabenerklärung enthaltenen Erwerbsvorgang eine Urkunde errichtet worden, die in ein durch Bundesgesetz vorgesehenes Urkundenarchiv aufgenommen wurde, so ist der Abgabenbehörde der Zugriffscode zu dieser Urkunde bekannt zu geben. Die Abgabenbehörden sind berechtigt, auf diese Urkunden lesend zuzugreifen. Abweichend von Abs. 1 ist die Schrift nur über Verlangen der Abgabenbehörde vorzulegen; auf der Schrift ist der im automationsunterstützten Verfahren vergebene Ordnungsbegriff (Erfassungsnummer) anzugeben. Der Bundesminister für Finanzen wird ermächtigt, die Übermittlung der elektronischen Abgabenerklärung mit Verordnung näher zu regeln.
 (3) Eine Abgabenerklärung (Abs. 1) ist bis zum 15. Tag des auf den Kalendermonat, in dem die Leistung gewährt wird, zweitfolgenden Monats jedenfalls dann vorzulegen, wenn
 - 1. die Gegenleistung des Erwerbers durch Gewährung von zusätzlichen Leistungen neben der beim Erwerbsvorgang vereinbarten Gegenleistung erhöht wird,
@@ -204,7 +206,7 @@ die am Erwerbsvorgang beteiligten Personen.
 - 3. ein anderer als der Erwerber des Grundstückes dem Veräußerer nachträglich eine Leistung als Gegenleistung dafür gewährt, daß der Veräußerer dem Erwerber das Grundstück überläßt.
 
 ## § 11
-<!-- {"label":"§ 11","id":"NOR40254513","since":"2023-07-22","amended_by":"BGBl. I Nr. 110/2023"} -->
+<!-- {"label":"§ 11","id":"NOR40254516","since":"2024-01-01","amended_by":"BGBl. I Nr. 110/2023"} -->
 
 **Befugnis zur Selbstberechnung**
 § 11. (1) Rechtsanwälte und Notare (Parteienvertreter) sind nach Maßgabe der §§ 12, 13 und 15 befugt, die Steuer für Erwerbsvorgänge, die diesem Bundesgesetz unterliegen, als Bevollmächtigte eines Steuerschuldners selbst zu berechnen, wenn die Selbstberechnung innerhalb der Frist für die Vorlage der Abgabenerklärung (§ 10) erfolgt. Diese Frist ist nicht erstreckbar. Die Anwendung des § 17 ist von der Selbstberechnung ausgenommen.
