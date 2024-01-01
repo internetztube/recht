@@ -13,7 +13,7 @@ language_status: "official"
 # Burgenländische Wildstandregulierungsverordnung
 
 ## § 1
-<!-- {"label":"§ 1","id":"LBG40021619","since":"2019-11-06","amended_by":"LGBl. Nr. 79/2019"} -->
+<!-- {"label":"§ 1","id":"LBG40026045","since":"2024-01-01","amended_by":"LGBl. Nr. 89/2023"} -->
 
 **§ 1**
 **Schusszeiten und Klasseneinteilung**
@@ -48,7 +48,6 @@ language_status: "official"
 | Wildtruthenne | vom 1. November bis 31. Dezember |
 | e) | Wildtauben: |
 | Ringel- und Türkentaube | vom 16. August bis 15. April |
-| Turteltaube | vom 16. August bis 31. Oktober |
 | f) | Schnepfen: |
 | Waldschnepfe | vom 1. Oktober bis 31. Dezember |
 | Bekassine | vom 16. August bis 30. November |
@@ -79,7 +78,7 @@ language_status: "official"
 (6) Rehböcke der Klasse II und Schmalgeißen des Rehwildes können zur Verhinderung von Schäden an Weinbaukulturen in diesen bereits ab 1. April erlegt werden. Über die geplanten Abschüsse in den Weinbaukulturen ist in der Zeit von 1. April bis 15. April die Bezirksverwaltungsbehörde vorab vom zuständigen Jagdleiter in Kenntnis zu setzen.
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40021620","since":"2019-11-06","amended_by":"LGBl. Nr. 79/2019"} -->
+<!-- {"label":"§ 2","id":"LBG40026046","since":"2024-01-01","amended_by":"LGBl. Nr. 89/2023"} -->
 
 **§ 2**
 **Ganzjährig geschontes Wild; ganzjährig jagdbares Wild**
@@ -112,6 +111,7 @@ language_status: "official"
   - n) Aaskrähe
   - o) Elster
   - p) Doppelschnepfe
+  - q) Turteltaube
 (2) Folgende Tiere dürfen während des ganzen Jahres bejagt werden:
 - 1. Schwarzwild (ausgenommen säugende Bache)
 - 2. Wildkaninchen
@@ -226,7 +226,7 @@ Keinesfalls dürfen in der Klasse II mehr Hirsche als in der Klasse I zum Abschu
 Abschusspläne und Abschussverfügungen für das beim Inkrafttreten der Verordnung laufende Jagdjahr behalten ihre Gültigkeit.
 
 ## § 12
-<!-- {"label":"§ 12","id":"LBG40023766","since":"2021-07-09","amended_by":"LGBl. Nr. 48/2021"} -->
+<!-- {"label":"§ 12","id":"LBG40026047","since":"2024-01-01","amended_by":"LGBl. Nr. 89/2023"} -->
 
 **§ 12**
 **Inkrafttreten; Außerkrafttreten**
@@ -236,6 +236,7 @@ Abschusspläne und Abschussverfügungen für das beim Inkrafttreten der Verordnu
 (4) § 1 Abs. 1 und § 2 Abs. 1 in der Fassung der Verordnung LGBl. Nr. 79/2019 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (5) §§ 3 und 5 in der Fassung der Verordnung LGBl. Nr. 48/2021, treten mit dem der Kundmachung folgenden Tag in Kraft.
 (6) Die Überschrift des § 10 in der Fassung der Verordnung LGBl. Nr. 48/2021 tritt am 1. Jänner 2023 in Kraft, gleichzeitig entfallen § 10 Abs. 3 bis 5.
+(7) § 1 Abs. 1 und § 2 Abs. 1 in der Fassung der Verordnung LGBl. Nr. 89/2023 treten am 1. Jänner 2024 in Kraft.
 
 ## Anl. 1
 <!-- {"label":"Anl. 1","id":"LBG40019074","since":"2017-05-18"} -->
