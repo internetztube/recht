@@ -1397,7 +1397,7 @@ Die Gewährung eines Vorschusses kann von Sicherstellungen abhängig gemacht wer
 worden ist.
 
 ## § 105a
-<!-- {"label":"§ 105a","id":"LBG40025421","since":"2022-01-01","amended_by":"LGBl. Nr. 16/2023"} -->
+<!-- {"label":"§ 105a","id":"LBG40025671","since":"2024-01-01","amended_by":"LGBl. Nr. 16/2023"} -->
 
 **§ 105a**
 **Übergangsbestimmung betreffend die Gewährung von Vergütungen für Pflege- und Betreuungspersonal**
@@ -2000,12 +2000,12 @@ Abweichend von § 64 tritt der Verfall von Erholungsurlaub, dessen Verbrauch aus
 (2) Soweit in diesem Gesetz auf das Burgenländische Mutterschutz- und Väter-Karenzgesetz - Bgld. MVKG verwiesen wird und nicht ausdrücklich anderes bestimmt ist, gilt dieser Verweis auch als Verweis auf gleichartige österreichische Rechtsvorschriften.
 
 ## § 141
-<!-- {"label":"§ 141","id":"LBG40025120","since":"2022-10-28","amended_by":"LGBl. Nr. 80/2022"} -->
+<!-- {"label":"§ 141","id":"LBG40026091","since":"2024-01-01","amended_by":"LGBl. Nr. 101/2023"} -->
 
 **§ 141**
 **Verweisung auf Bundesgesetze und -verordnungen**
 (1) Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese in der nachstehend angeführten Fassung anzuwenden:
-- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I 108/2022,
+- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 108/2022,
 - 2. Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 58/2018,
 - 3. Arbeitsverfassungsgesetz - ArbVG, BGBl. Nr. 22/1974, in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2022,
 - 4. Arbeitsplatz-Sicherungsgesetz 1991 - APSG, BGBl. Nr. 683/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 78/2021,
@@ -2077,7 +2077,7 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 16. Richtlinie 2019/1158/EU zur Vereinbarkeit von Beruf und Privatleben für Eltern und pflegende Angehörige und zur Aufhebung der Richtlinie 2010/18/EU, ABl. Nr. L 188 vom 12.07.2019 S. 79.
 
 ## § 144
-<!-- {"label":"§ 144","id":"LBG40025602","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
+<!-- {"label":"§ 144","id":"LBG40026092","since":"2024-01-01","amended_by":"LGBl. Nr. 101/2023"} -->
 
 **§ 144**
 **Inkrafttreten, Außerkrafttreten**
@@ -2101,13 +2101,14 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 (10) Das Inhaltsverzeichnis, § 135 Abs. 7 und 8 und § 136a in der Fassung des Gesetzes LGBl. Nr. 18/2023 treten rückwirkend mit 1. Jänner 2023 in Kraft.
 (11) Das Inhaltsverzeichnis, § 28 Abs. 4, die Überschrift des § 30 und § 30 Abs. 1a in der Fassung des Gesetzes LGBl. Nr. 19/2023 treten mit dem auf die Kundmachung folgenden Tag in Kraft.
 (12) Das Inhaltsverzeichnis, § 6 Abs. 1 bis 3, 7 bis 9, §§ 25, 33 Abs. 3a, § 49 Abs. 2, 3 und 6, § 52 Abs. 1, § 69 Abs. 1 und 9, §§ 78a, 92 Abs. 3, der 10a. Abschnitt samt Überschrift, § 107 Abs. 8 bis 10, § 109 Abs. 2a, § 127 Abs. 8 und § 143 in der Fassung des Gesetzes LGBl. Nr. 35/2023 treten mit der Kundmachung folgenden Tag in Kraft; gleichzeitig entfällt § 46 Abs. 5.
+(13) § 141 Abs. 1 und die Anlage 1 in der Fassung des Gesetzes LGBl. Nr. 101/2023 treten mit 1. Jänner 2024 in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"LBG40022018","since":"2020-01-01"} -->
+<!-- {"label":"Anl. 1","id":"LBG40026093","since":"2024-01-01","amended_by":"LGBl. Nr. 101/2023"} -->
 
 **Anlage 1**
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"LBG40025432","since":"2023-01-01","amended_by":"LGBl. Nr. 17/2023"} -->
+<!-- {"label":"Anl. 2","id":"LBG40026583","since":"2024-01-01","amended_by":"LGBl. Nr. 34/2024"} -->
 
 **Anlage 2**
