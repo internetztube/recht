@@ -261,12 +261,12 @@ language_status: "official"
 (3) Das Vollstreckungsorgan hat die erste Vollzugshandlung innerhalb von vier Wochen ab Erhalt des Vollzugsauftrags durchzuführen. Die Frist beträgt sechs Wochen, wenn das Vollzugsgebiet zum überwiegenden Teil in einem dünn und verstreut besiedelten ländlichen Gebiet liegt. Das Vollstreckungsorgan darf, soweit nichts anderes im Gesetz vorgesehen ist, den Verpflichteten von einer bevorstehenden Vollzugshandlung nicht benachrichtigen.
 
 ## § 25a
-<!-- {"label":"§ 25a","id":"NOR40041552","since":"2004-01-01","amended_by":"BGBl. I Nr. 31/2003"} -->
+<!-- {"label":"§ 25a","id":"NOR40256418","since":"2024-01-01","amended_by":"BGBl. I Nr. 136/2023"} -->
 
 **Aufforderung zur Leistung**
 § 25a. (1) Das Vollstreckungsorgan hat am Vollzugsort unmittelbar vor dem Vollzug den Verpflichteten zur Leistung der hereinzubringenden Forderung aufzufordern.
 (2) Die Vollstreckungsorgane sind berechtigt, die durch die Exekution zu erzwingenden Zahlungen oder sonstigen Leistungen in Empfang zu nehmen, diese wirksam zu quittieren und dem Verpflichteten, wenn er durch die Leistung seine Verbindlichkeit erfüllt hat, auf Verlangen die ihnen zu diesem Zweck vom Gericht oder vom betreibenden Gläubiger ausgehändigten Schuldurkunden zu übergeben. Das Recht des Verpflichteten, nachträglich noch eine Quittung des Gläubigers zu fordern, wird hiedurch nicht berührt. Der Gläubiger kann während des Exekutionsverfahrens die ihm als Gegenleistung obliegende Übergabe einer Urkunde, einer Geldsumme oder sonstiger Sachen an den Verpflichteten rechtswirksam durch die Vollstreckungsorgane bewerkstelligen lassen.
-(3) Die Vollstreckungsorgane sind auch berechtigt, Schecks zahlungshalber entgegenzunehmen.
+(3) Die Vollstreckungsorgane sind auch berechtigt, bargeldlose Zahlungen entgegenzunehmen. Die Kosten für die Nutzung der den Vollstreckungsorganen zu diesem Zweck zur Verfügung gestellten technischen Geräten trägt der Bund.
 
 ## § 25b
 <!-- {"label":"§ 25b","id":"NOR40233539","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
@@ -4855,7 +4855,7 @@ Wenn der betreibende Gläubiger in einem Antrag mehr als ein Exekutionsmittel zu
 (2) Auf die Vollzugsgebühren ist das Gerichtliche Einbringungsgesetz mit Ausnahme des § 6a Abs. 3 anzuwenden.
 
 ## § 457
-<!-- {"label":"§ 457","id":"NOR40233987","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 457","id":"NOR40256419","since":"2024-01-01","amended_by":"BGBl. I Nr. 136/2023"} -->
 
 **Zweiter Abschnitt**
 **Vergütung des Gerichtsvollziehers**
@@ -4865,7 +4865,7 @@ Wenn der betreibende Gläubiger in einem Antrag mehr als ein Exekutionsmittel zu
 - 1. die Vergütung für den an ihn gezahlten oder von ihm weggenommenen Betrag aus diesem,
 - 2. die vom Verwertungserlös abhängige Vergütung aus der Verteilungsmasse sowie
 - 3. die Fahrtkosten und sonst die Vergütung aus Amtsgeldern.
-(3) Die Vergütung steht im Rang vor der betriebenen Forderung. Der Anspruch gegen den Bund entsteht mit Ende des Monats, der auf jenen Monat folgt, in dem der Gerichtsvollzieher über die Beendigung seiner Tätigkeit berichtete. Bei der Vergütung nach § 466 Abs. 3 und 4 endet die Frist drei Monate später.
+(3) Die Vergütung steht im Rang vor der betriebenen Forderung. Der Anspruch gegen den Bund entsteht mit Ende des Monats, der auf jenen Monat folgt, in dem der Gerichtsvollzieher über die Beendigung seiner Tätigkeit berichtete.
 
 ## § 458
 <!-- {"label":"§ 458","id":"NOR40233988","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
@@ -4874,15 +4874,14 @@ Wenn der betreibende Gläubiger in einem Antrag mehr als ein Exekutionsmittel zu
 § 458. Für Handlungen, die zugunsten mehrerer Verfahren vorgenommen werden, gebühren die Vergütung und die Fahrtkosten für jedes Verfahren. Für Handlungen im Rahmen eines einheitlichen Verwertungsverfahrens und bei nicht nach § 33 verbundenen Verfahren stehen die Vergütung und die Fahrtkosten jedoch nur einmal zu.
 
 ## § 459
-<!-- {"label":"§ 459","id":"NOR40233989","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 459","id":"NOR40256420","since":"2024-01-01","amended_by":"BGBl. I Nr. 136/2023"} -->
 
 **Vergütung bei mehreren Handlungen in einem Verfahren**
 § 459. (1) Für alle in einem Exekutionsverfahren und bei der Exekution auf bewegliche Sachen auch für alle nach einem Vollzugsauftrag auf Grund eines Antrags auf neuerlichen Vollzug oder auf neuerliche Versteigerung vorgenommenen Handlungen richtet sich die Vergütung nach dem höchsten vorgesehenen Betrag.
 (2) Die Vergütungen für
 - 1. Pfändung, sofern nicht beim gleichen Vollzugsversuch Zahlung der gesamten Forderung geleistet wird,
-- 2. Zahlung,
-- 3. Nachweis der Zahlung ab dem zweiten Vollzugsversuch und
-- 4. Verwertung
+- 2. Zahlung und
+- 3. Verwertung
 stehen nebeneinander zu. Wird Zahlung geleistet, so sind bei der Berechnung der Vergütung die vorher geleisteten Zahlungen, wird bei einem oder mehreren Vollzügen Zahlung nachgewiesen, so sind die insgesamt geleisteten Zahlungen zu berücksichtigen.
 (3) Die Vergütung für die Aufnahme des Vermögensverzeichnisses gebührt zusätzlich zu sonstigen Vergütungen.
 
@@ -4893,24 +4892,29 @@ stehen nebeneinander zu. Wird Zahlung geleistet, so sind bei der Berechnung der 
 § 460. Der Gerichtsvollzieher hat die Vergütung und die Fahrtkosten zurückzuzahlen, soweit ein Anspruch hierauf nicht bestanden hat.
 
 ## § 461
-<!-- {"label":"§ 461","id":"NOR40233991","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 461","id":"NOR40256421","since":"2024-01-01","amended_by":"BGBl. I Nr. 136/2023"} -->
 
 **Vermögensverzeichnis**
-§ 461. Für die Aufnahme jedes Vermögensverzeichnisses, insbesondere auch einer Kontoangabe nach § 424 Abs. 3, beträgt die Vergütung 2 Euro.
+§ 461. Für die Aufnahme jedes Vermögensverzeichnisses, insbesondere auch einer Kontoangabe nach § 424 Abs. 3, beträgt die Vergütung 4 Euro.
 
 ## § 462
-<!-- {"label":"§ 462","id":"NOR40233992","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 462","id":"NOR40256422","since":"2024-01-01","amended_by":"BGBl. I Nr. 136/2023"} -->
 
 **Zahlung**
-§ 462. Bei der Exekution wegen Geldforderungen, ausgenommen bei der Exekution auf das unbewegliche Vermögen, beträgt die Vergütung von dem an den Gerichtsvollzieher insgesamt gezahlten oder von ihm weggenommenen Betrag:
-bis 150 Euro 5,0 %,
-vom Mehrbetrag bis 400 Euro 3,0 %,
-vom Mehrbetrag bis 800 Euro 1,5 %,
-vom Mehrbetrag bis 4 000 Euro 1,0 %,
-vom Mehrbetrag bis 8 000 Euro 0,7 %,
-vom Mehrbetrag bis 50 000 Euro 0,3 %
-und vom Mehrbetrag über 50 000 Euro 0,15 %,
-mindestens jedoch 6 Euro.
+§ 462. (1) Bei der Exekution wegen Geldforderungen, ausgenommen bei der Exekution auf das unbewegliche Vermögen, bemisst sich die Höhe der Vergütung des Gerichtsvollziehers anhand des an ihn insgesamt gezahlten oder von ihm weggenommenen Betrages.
+(2) Hat der Gerichtsvollzieher insgesamt 10 Euro vom Verpflichteten erhalten, so gebühren ihm hierfür 5 Euro (Sockelvergütung). Die Vergütung darüber hinaus beträgt wie folgt:
+- 1. bei Erreichen des Schwellenwerts von insgesamt 100 Euro gebühren ihm zusätzlich 3 Euro,
+- 2. bei Erreichen der Schwellenwerte von insgesamt 200 Euro, 300 Euro, 400 Euro, 500 Euro, 600 Euro, 700 Euro, 800 Euro, 900 Euro und 1 000 Euro gebühren ihm zusätzlich jeweils 2 Euro,
+- 3. bei Erreichen der Schwellenwerte von insgesamt 1 200 Euro, 1 400 Euro, 1 600 Euro und 1 800 Euro gebühren ihm zusätzlich jeweils 1 Euro,
+- 4. bei Erreichen des Schwellenwerts von insgesamt 2 000 Euro gebühren ihm zusätzlich 2 Euro,
+- 5. bei Erreichen der Schwellenwerte von insgesamt 2 500 Euro, 3 000 Euro, 3 500 Euro, 4 000 Euro, 4 500 Euro und 5 000 Euro gebühren ihm zusätzlich jeweils 5 Euro,
+- 6. bei Erreichen der Schwellenwerte von insgesamt 7 500 Euro und 10 000 Euro gebühren ihm zusätzlich jeweils 10 Euro,
+- 7. bei Erreichen der Schwellenwerte von insgesamt 20 000 Euro, 30 000 Euro, 40 000 Euro und 50 000 Euro gebühren ihm zusätzlich jeweils 30 Euro,
+- 8. bei Erreichen der Schwellenwerte von insgesamt 60 000 Euro und 80 000 Euro gebühren ihm zusätzlich jeweils 20 Euro,
+- 9. bei Erreichen der Schwellenwerte von insgesamt 100 000 Euro, 125 000 Euro und 150 000 Euro gebühren ihm zusätzlich jeweils 25 Euro und
+- 10. bei Erreichen des Schwellenwerts von insgesamt 200 000 Euro gebühren ihm zusätzlich 30 Euro.
+(3) Die Sockelvergütung nach Abs. 2 steht im Falle des § 466 Abs. 2 jedoch nur abzüglich der dort genannten Vergütung zu.
+(4) Hat der Gerichtsvollzieher den Betrag der gesamten hereinzubringenden Forderung erhalten, gebührt ihm zusätzlich ein einmaliger Abschlussbonus in Höhe von 2,50 Euro bei einer hereinzubringenden Gesamtforderung bis 1 000 Euro, in Höhe von 5 Euro bei einer hereinzubringenden Gesamtforderung bis 5 000 Euro, in Höhe von 10 Euro bei einer hereinzubringenden Gesamtforderung bis 100 000 Euro und in Höhe von 20 Euro bei einer hereinzubringenden Gesamtforderung über 100 000 Euro.
 
 ## § 463
 <!-- {"label":"§ 463","id":"NOR40233993","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
@@ -4919,88 +4923,90 @@ mindestens jedoch 6 Euro.
 § 463. Werden Gegenstände verwertet, so gebührt eine vom Verwertungserlös abhängige Vergütung. Diese bemisst sich nach § 462.
 
 ## § 464
-<!-- {"label":"§ 464","id":"NOR40233994","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 464","id":"NOR40256423","since":"2024-01-01","amended_by":"BGBl. I Nr. 136/2023"} -->
 
 **Zwangsverwaltung einer Liegenschaft**
-§ 464. Bei der Zwangsverwaltung einer Liegenschaft beträgt die Vergütung für die Einführung eines Verwalters 20 Euro.
+§ 464. Bei der Zwangsverwaltung einer Liegenschaft beträgt die Vergütung für die Einführung eines Verwalters 25 Euro.
 
 ## § 465
-<!-- {"label":"§ 465","id":"NOR40233995","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 465","id":"NOR40256424","since":"2024-01-01","amended_by":"BGBl. I Nr. 136/2023"} -->
 
 **Zwangsversteigerung einer Liegenschaft**
 § 465. Bei der Zwangsversteigerung einer Liegenschaft, eines Superädifikats oder eines Baurechts beträgt die Vergütung für
-- 1. die Einführung eines einstweiligen Verwalters 20 Euro,
-- 2. die Übergabe der Liegenschaft an den Ersteher 20 Euro und
-- 3. die Schätzung oder Besichtigung einer Liegenschaft 4,50 Euro.
+- 1. die Einführung eines einstweiligen Verwalters 25 Euro,
+- 2. die Übergabe der Liegenschaft an den Ersteher 25 Euro und
+- 3. die Schätzung oder Besichtigung einer Liegenschaft 25 Euro.
 
 ## § 466
-<!-- {"label":"§ 466","id":"NOR40233996","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 466","id":"NOR40256425","since":"2024-01-01","amended_by":"BGBl. I Nr. 136/2023"} -->
 
 **Fahrnisexekution**
-§ 466. (1) Bei Pfändung beträgt die Vergütung 6 Euro. Wird der gepfändete Gegenstand verwertet, so gebührt zusätzlich eine vom Verwertungserlös abhängige Vergütung nach § 462.
-(2) Weist der Verpflichtete beim ersten Vollzugsversuch des Gerichtsvollziehers Vollzahlung nach, so beträgt die Vergütung 4,50 Euro; weist der Verpflichtete bei späteren Vollzugsversuchen Zahlung nach, insbesondere wenn Zahlung dem Gerichtsvollzieher in Aussicht gestellt wurde, so beträgt die Vergütung die Hälfte der Vergütung nach Abs. 1, höchstens jedoch 21 Euro.
-(3) Unterbleibt die Pfändung mangels pfändbarer Gegenstände, so beträgt die Vergütung 2 Euro.
-(4) Hat der Gerichtsvollzieher Handlungen aufgrund eines Vollzugsauftrags und nach Ablauf der Frist des § 249 Abs. 3 gesetzt, wird aber kein Tatbestand nach Abs. 1 bis 3 verwirklicht, so beträgt die Vergütung 70 Cent.
+§ 466. (1) Bei Pfändung beträgt die Vergütung 7,50 Euro. Wird der gepfändete Gegenstand verwertet, so gebührt zusätzlich eine vom Verwertungserlös abhängige Vergütung nach § 462.
+(2) Unterbleibt die Pfändung mangels pfändbarer Gegenstände, so beträgt die Vergütung 2 Euro.
+(3) Hat der Gerichtsvollzieher Handlungen aufgrund eines Vollzugsauftrags und nach Ablauf der Frist des § 249 Abs. 3 gesetzt, wird aber kein Tatbestand nach Abs. 1 und 2 verwirklicht, so beträgt die Vergütung 50 Cent.
 
 ## § 467
-<!-- {"label":"§ 467","id":"NOR40233997","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 467","id":"NOR40256426","since":"2024-01-01","amended_by":"BGBl. I Nr. 136/2023"} -->
 
 **Exekution auf Vermögensrechte**
 § 467. Bei der Exekution auf Vermögensrechte beträgt die Vergütung für
-- 1. die pfandweise Beschreibung solcher Rechte 4,50 Euro und für
-- 2. die Einführung eines Pächters oder Verwalters solcher Rechte 20 Euro.
+- 1. die pfandweise Beschreibung solcher Rechte 7,50 Euro und für
+- 2. die Einführung eines Pächters oder Verwalters solcher Rechte 25 Euro.
 Im Übrigen ist § 466 sinngemäß anzuwenden.
 
 ## § 468
-<!-- {"label":"§ 468","id":"NOR40233998","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 468","id":"NOR40256427","since":"2024-01-01","amended_by":"BGBl. I Nr. 136/2023"} -->
 
 **Exekution zur Herausgabe beweglicher Sachen**
-§ 468. Bei der Exekution zur Herausgabe oder Leistung beweglicher Sachen beträgt die Vergütung für die Abnahme der Sachen 4,50 Euro.
+§ 468. Bei der Exekution zur Herausgabe oder Leistung beweglicher Sachen beträgt die Vergütung für die Abnahme der Sachen 7,50 Euro.
 
 ## § 469
-<!-- {"label":"§ 469","id":"NOR40233999","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 469","id":"NOR40256428","since":"2024-01-01","amended_by":"BGBl. I Nr. 136/2023"} -->
 
 **Räumungsexekution**
-§ 469. Bei der Räumungsexekution beträgt die Vergütung für die Räumung 30 Euro. Wird eine begonnene Räumung nicht beendet, so beträgt die Vergütung 15 Euro. Eine Räumung gilt nur dann als begonnen, wenn der betreibende Gläubiger die zur Öffnung der Räumlichkeiten und zur Wegschaffung der zu entfernenden beweglichen Sachen erforderlichen Arbeitskräfte und Beförderungsmittel bereitgestellt hat.
+§ 469. Bei der Räumungsexekution beträgt die Vergütung für die Räumung 30 Euro für die erste Stunde und darüber hinaus 20 Euro für jede weitere, wenn auch nur begonnene Stunde. Wird eine begonnene Räumung nicht beendet, so beträgt die Vergütung 20 Euro für die erste Stunde und darüber hinaus 20 Euro für jede weitere volle Stunde. Eine Räumung gilt nur dann als begonnen, wenn der betreibende Gläubiger die zur Öffnung der Räumlichkeiten und zur Wegschaffung der zu entfernenden beweglichen Sachen erforderlichen Arbeitskräfte und Beförderungsmittel bereitgestellt hat.
 
 ## § 470
-<!-- {"label":"§ 470","id":"NOR40234000","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 470","id":"NOR40256429","since":"2024-01-01","amended_by":"BGBl. I Nr. 136/2023"} -->
 
 **Insolvenzverfahren**
 § 470. Im Insolvenzverfahren beträgt die Vergütung für
-- 1. die Aufnahme eines Inventars 6 Euro und für
-- 2. Ermittlungen in einem Insolvenzeröffnungsverfahren 6 Euro.
+- 1. die Aufnahme eines Inventars 7,50 Euro und für
+- 2. Ermittlungen 7,50 Euro.
 
 ## § 471
-<!-- {"label":"§ 471","id":"NOR40234001","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 471","id":"NOR40256430","since":"2024-01-01","amended_by":"BGBl. I Nr. 136/2023"} -->
 
 **Pfandweise Beschreibung**
-§ 471. Für die pfandweise Beschreibung nach § 1101 ABGB beträgt die Vergütung 6 Euro.
+§ 471. Für die pfandweise Beschreibung nach § 1101 ABGB beträgt die Vergütung 7,50 Euro.
 
 ## § 472
-<!-- {"label":"§ 472","id":"NOR40234002","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 472","id":"NOR40256431","since":"2024-01-01","amended_by":"BGBl. I Nr. 136/2023"} -->
 
 **Verhaftung und Vorführung**
-§ 472. Für die Verhaftung oder Vorführung einer Person außerhalb eines Exekutionsverfahrens sowie für den Vollzug einer einstweiligen Verfügung zum Schutz vor Gewalt beträgt die Vergütung 10 Euro; für die Übergabe eines Kindes oder einer sonstigen schutzberechtigten Person 30 Euro.
+§ 472. Die Vergütung beträgt für
+- 1. die Verhaftung oder Vorführung einer Person außerhalb eines Exekutionsverfahrens sowie für den Vollzug einer einstweiligen Verfügung zum Schutz vor Gewalt 15 Euro,
+- 2. die Übergabe eines Kindes oder einer sonstigen schutzberechtigten Person 30 Euro für die erste Stunde, darüber hinaus 20 Euro für jede weitere, wenn auch nur begonnene Stunde und
+- 3. die Vorbesprechung der Übergabe 80 Euro.
 
 ## § 473
-<!-- {"label":"§ 473","id":"NOR40234003","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 473","id":"NOR40256432","since":"2024-01-01","amended_by":"BGBl. I Nr. 136/2023"} -->
 
 **Zustellung**
-§ 473. Für die Zustellung von Schriftstücken und deren Anschlag im Haus beträgt die Vergütung 2 Euro.
+§ 473. Für die Zustellung von Schriftstücken und deren Anschlag im Haus beträgt die Vergütung 2 Euro, für jeden Anschlag an einem weiteren Anbringungsort 1 Euro.
 
 ## § 474
-<!-- {"label":"§ 474","id":"NOR40234004","since":"2021-07-01","amended_by":"BGBl. I Nr. 86/2021"} -->
+<!-- {"label":"§ 474","id":"NOR40256433","since":"2024-01-01","amended_by":"BGBl. I Nr. 136/2023"} -->
 
 **Dritter Abschnitt**
 **Fahrtkosten des Gerichtsvollziehers**
 **Höhe**
 § 474. (1) Der Fahrtkostenersatz beträgt, wenn das Vollzugsgebiet zum überwiegenden Teil
-- 1. in einem mit öffentlichen Verkehrsmitteln gut erschlossenen städtischen Kerngebiet liegt 1,10 Euro,
-- 2. in einem verbauten städtischen oder in einem Agglomerationsgebiet liegt, in dem ein Vollzug mit öffentlichen Verkehrsmitteln nicht möglich ist, 1,60 Euro,
-- 3. in einem durchschnittlich bis dichter verbauten ländlichen Gebiet liegt 2,30 Euro,
-  - 4.a) in einem dünn und verstreut besiedelten ländlichen Gebiet liegt 3 Euro und
-  - b) in einem sehr dünn und verstreut besiedelten sowie weit ausgedehnten ländlichen Gebiet liegt 3,60 Euro.
+- 1. in einem mit öffentlichen Verkehrsmitteln gut erschlossenen städtischen Kerngebiet liegt 1,21 Euro,
+- 2. in einem verbauten städtischen oder in einem Agglomerationsgebiet liegt, in dem ein Vollzug mit öffentlichen Verkehrsmitteln nicht möglich ist, 1,80 Euro,
+- 3. in einem durchschnittlich bis dichter verbauten ländlichen Gebiet liegt 2,65 Euro,
+  - 4.a) in einem dünn und verstreut besiedelten ländlichen Gebiet liegt 3,55 Euro und
+  - b) in einem sehr dünn und verstreut besiedelten sowie weit ausgedehnten ländlichen Gebiet liegt 4,32 Euro.
 (2) Bei Benützung eines unentgeltlich beigestellten Kraftfahrzeugs sind keine Fahrtkosten zu erstatten.
 
 ## § 475
