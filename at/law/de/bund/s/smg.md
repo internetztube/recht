@@ -51,7 +51,7 @@ language_status: "official"
 (2) Suchtgifte gemäß § 2 Abs. 2 und 3, die nicht im Anhang I des Übereinkommens über psychotrope Stoffe enthalten sind, und psychotrope Stoffe dürfen überdies nach Maßgabe des § 6 Abs. 5 auch für die Herstellung von Erzeugnissen, die keine psychotrope Wirkung entfalten, erworben, besessen, erzeugt, verarbeitet, befördert sowie eingeführt werden. Die sonstigen für die Herstellung solcher Erzeugnisse maßgeblichen Vorschriften bleiben unberührt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40229027","since":"2021-01-01","amended_by":"BGBl. I Nr. 7/2021"} -->
+<!-- {"label":"§ 6","id":"NOR40258961","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Erzeugung, Verarbeitung, Umwandlung, Erwerb und Besitz**
 § 6. (1) Die Erzeugung, Verarbeitung, Umwandlung, der Erwerb und Besitz von Suchtmitteln ist, sofern im folgenden nicht anderes bestimmt ist, nur gestattet
@@ -66,6 +66,8 @@ language_status: "official"
 (4b) Den Einrichtungen und Behörden des Strafvollzuges (§ 8 des Strafvollzugsgesetzes – StVG, BGBl. Nr. 144/1969) sowie des Vollzuges der mit Freiheitsentzug verbundenen vorbeugenden Maßnahmen (§§ 158 bis 160 StVG) ist der Erwerb, die Verarbeitung und der Besitz von Suchtmitteln auch ohne Bewilligung insoweit gestattet, als sie diese für die gesetzlich vorgesehene ärztliche Betreuung von angehaltenen Beschuldigten, Strafgefangenen oder Untergebrachten benötigen.
 (4c) Dem Bundesministerium für Inneres und den ihm nachgeordneten Landespolizeidirektionen ist der Erwerb, die Verarbeitung und der Besitz von Suchtmitteln auch ohne Bewilligung insoweit gestattet, als sie diese für die gesetzlich vorgesehene ärztliche Betreuung von angehaltenen Personen benötigen.
 (4d) Gebietskörperschaften ist der Erwerb, die Verarbeitung und der Besitz von Suchtmitteln auch ohne Bewilligung insoweit gestattet, als sie diese für die Erfüllung der gesetzlich vorgesehenen Aufgaben der Tierseuchenbekämpfung benötigen.
+(4e) Einrichtungen stationärer Pflege und Betreuung ist der Erwerb und Besitz von Suchtmitteln nach Maßgabe des Abs. 4f auch ohne Bewilligung gestattet, sofern diese Suchtmittel der Arzneimittelbevorratung gemäß den für Einrichtungen stationärer Pflege und Betreuung geltenden Bestimmungen dienen.
+(4f) Der Erwerb von Suchtmitteln ist Einrichtungen stationärer Pflege und Betreuung nur über eine Anstaltsapotheke erlaubt. Der Erwerb und Besitz von Suchtmitteln ist nur jenen Einrichtungen stationärer Pflege und Betreuung gestattet, die behördlicher Aufsicht oder Kontrolle unterliegen, sofern die gemäß § 36 Abs. 2 des Apothekengesetzes, RGBl. Nr. 5/1907, in der geltenden Fassung, mindestens einmal vierteljährliche Überprüfung des Arzneimittelvorrats auch die Suchtmittelgebarung der Einrichtung umfasst. Wird im Rahmen der behördlichen Aufsicht oder Kontrolle festgestellt, dass diese vierteljährliche Überprüfung der Suchtmittelgebarung nicht erfolgt oder die für die Gebarung mit Suchtmitteln bestehenden Vorschriften nicht eingehalten werden und die Sicherheit oder Kontrolle der Suchtmittelgebarung nicht gewährleistet ist, so ist der Einrichtung der Erwerb und Besitz von Suchtmitteln nicht gestattet.
 (5) Personen, die zur Herstellung von Erzeugnissen, die keine psychotrope Wirkung entfalten, berechtigt sind und zur Herstellung dieser Erzeugnisse ein Suchtmittel gemäß § 5 Abs. 2 benötigen, ist die Erzeugung, Verarbeitung, der Erwerb, Besitz und die Einfuhr dieses Suchtmittels nur nach Maßgabe einer Bewilligung des Bundesministers oder der Bundesministerin für Gesundheit gestattet.
 (6) Die nach Abs. 1 Z 1 Berechtigten dürfen Suchtmittel nur an die nach Abs. 1, 3, 4, 4a, 4b, 4c oder 4d Berechtigten sowie an öffentliche Apotheken und Anstaltsapotheken abgeben, Suchtmittel gemäß § 5 Abs. 2 überdies auch an die nach Abs. 5 Berechtigten.
 (7) Den nach Abs. 5 Berechtigten ist nicht gestattet
@@ -85,11 +87,12 @@ language_status: "official"
 (4) Die Bestimmungen über Sicherungsmaßnahmen gegen unbefugte Entnahme von Suchtmitteln (§ 9) sind auch auf Cannabispflanzen anzuwenden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40240935","since":"2022-01-01","amended_by":"BGBl. I Nr. 242/2021"} -->
+<!-- {"label":"§ 7","id":"NOR40258962","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 **Abgabe durch Apotheken**
 § 7. (1) Apotheken dürfen Suchtmittel nach Maßgabe der das Apotheken- und Arzneimittelwesen regelnden Vorschriften, hinsichtlich der suchtgifthaltigen Arzneimittel auch unter den Beschränkungen der zu diesem Bundesgesetz erlassenen Durchführungsverordnungen, untereinander, gegen Verschreibung an Krankenanstalten, Ärzte, Zahnärzte, Tierärzte und Dentisten für ihren Berufsbedarf sowie an Personen, denen solche Arzneimittel verschrieben wurden, abgeben.
 (1a) Apotheken dürfen Präparate gemäß § 3 Z 9 Sterbeverfügungsgesetz (StVfG), BGBl. I Nr. 242/2021 nach Maßgabe des § 11 StVfG abgeben.
+(1b) Anstaltsapotheken dürfen Suchtmittel gegen Verschreibung und nach Maßgabe des § 6 Abs. 4e und 4f auch an Einrichtungen stationärer Pflege und Betreuung nach den Richtlinien über die ökonomische Abgabe von Heilmitteln gemäß § 30a Abs. 1 Z 39ASVG abgeben.
 (2) Auf den Erwerb und Besitz von Suchtmitteln durch Personen, an die sie nach Abs. 1 und 1a abgegeben wurden, findet § 6 Abs. 1 keine Anwendung.
 
 ## § 8
@@ -734,7 +737,7 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 § 46. Wird in anderen Bundesgesetzen auf eine Bestimmung des Suchtgiftgesetzes 1951 verwiesen, an deren Stelle mit dem Inkrafttreten dieses Bundesgesetzes eine neue Bestimmung wirksam wird, so ist dieser Verweis auf die entsprechende neue Bestimmung zu beziehen.
 
 ## § 47
-<!-- {"label":"§ 47","id":"NOR40253455","since":"2023-07-01","amended_by":"BGBl. I Nr. 70/2023"} -->
+<!-- {"label":"§ 47","id":"NOR40258963","since":"2024-01-01","amended_by":"BGBl. I Nr. 191/2023"} -->
 
 § 47. (1) Dieses Bundesgesetz tritt, sofern Abs. 2 nicht anderes bestimmt, mit 1. Jänner 1998 in Kraft.
 (2) § 10 Abs. 2 tritt mit 1. Jänner 1998 oder, sofern Artikel 75 des Schengener Durchführungsübereinkommens von 1990 am 1. Jänner 1998 noch nicht in Kraft gesetzt ist, gleichzeitig mit dessen Inkraftsetzung in Kraft.
@@ -763,6 +766,7 @@ begeht, wenn die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerich
 (25) § 47 Abs. 20 in der Fassung des Bundesgesetzes BGBl. I Nr. 91/2022 tritt mit 1. Juli 2022 in Kraft.
 (26) § 8a Abs. 1c und 1d in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2023 tritt mit 1. Juli 2023 in Kraft und mit Ablauf des 31. Dezember 2024 außer Kraft.
 (26a) Verordnungen, die erst einer neuen Fassung dieses Bundesgesetzes entsprechen, dürfen von der Kundmachung des die Änderung bewirkenden Bundesgesetzes an erlassen werden, jedoch nicht vor dem Inkrafttreten der neuen bundesgesetzlichen Bestimmungen in Kraft treten.
+(27) § 6 Abs. 4e und 4f sowie § 7 Abs. 1b in der Fassung des Bundesgesetzes BGBl. I Nr. 191/2023 treten mit 1. Jänner 2024 in Kraft.
 
 ## § 48
 <!-- {"label":"§ 48","id":"NOR12141057","since":"1998-01-01"} -->
