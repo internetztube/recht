@@ -30,6 +30,7 @@ language_status: "official"
 - 3. Kommanditgesellschaften;
 - 4. Aktiengesellschaften;
 - 5. Gesellschaften mit beschränkter Haftung;
+- 5a. Flexible Kapitalgesellschaften;
 - 6. Erwerbs- und Wirtschaftsgenossenschaften;
 - 7. Versicherungsvereine auf Gegenseitigkeit;
 - 8. Sparkassen;
@@ -84,16 +85,17 @@ bei eingetragenen Personengesellschaften außerdem:
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40258427","since":"2024-01-01","amended_by":"BGBl. I Nr. 179/2023"} -->
 
-§ 5. Bei Aktiengesellschaften und Gesellschaften mit beschränkter Haftung sind ferner einzutragen:
+§ 5. Bei Aktiengesellschaften und Gesellschaften mit beschränkter Haftung (Flexiblen Kapitalgesellschaften) sind ferner einzutragen:
 - 1. Name und Geburtsdatum des Vorsitzenden seiner Stellvertreter und der übrigen Mitglieder des Aufsichtsrats;
 - 2. die Höhe des Grund- oder Stammkapitals, dessen Erhöhung oder Herabsetzung und die darauf gerichteten Beschlüsse sowie bei Aktiengesellschaften die Art der Aktien (Nennbetragsaktien oder Stückaktien) und bei Stückaktien deren Zahl;
-- 2a. bei Gesellschaften mit beschränkter Haftung gegebenenfalls die Inanspruchnahme der Gründungsprivilegierung (§ 10b GmbHG);
+(Anm.: Abs. 2a aufgehoben durch Art. 3 Z 3, BGBl. I Nr. 179/2023)
 - 3. der Tag der Einreichung des Jahres- und Konzernabschlusses (§§ 277 bis 280 UGB) sowie deren Abschlußstichtag;
 - 4. die Verschmelzung in den Fällen der §§ 219 ff Aktiengesetz 1965, die Vermögensübertragung in den Fällen der §§ 235 ff Aktiengesetz 1965, die Umwandlung in den Fällen der §§ 239 ff Aktiengesetz 1965 und nach dem UmwG, die Verschmelzung nach §§ 96 ff GmbHG, die Spaltung nach dem SpaltG sowie die grenzüberschreitende Umwandlung, Verschmelzung oder Spaltung nach dem EUUmgrG;
 - 4a. die beabsichtigte Verschmelzung durch Übertragung des Vermögens der Gesellschaft auf eine Kapitalgesellschaft oder eine Europäische Gesellschaft (SE) mit Sitz im Ausland und die Erfüllung der Gründungsbedingungen für die beabsichtigte Gründung einer Holding-SE;
 - 4b. bei börsenotierten Aktiengesellschaften (§ 3 AktG) der Umstand der Börsenotierung und die Adresse der Internetseite der Gesellschaft;
 - 5. Urteile, durch die eine Aktiengesellschaft, eine Gesellschaft mit beschränkter Haftung oder ein in das Firmenbuch eingetragener Beschluß der Hauptversammlung einer Aktiengesellschaft oder der Generalversammlung einer Gesellschaft mit beschränkter Haftung rechtskräftig für nichtig erklärt werden;
-- 6. bei Gesellschaften mit beschränkter Haftung außerdem Name und Geburtsdatum der Gesellschafter, gegebenenfalls ihre Firmenbuchnummer, ihre Stammeinlagen, gegebenenfalls ihre gründungsprivilegierten Stammeinlagen (§ 10b Abs. 2 GmbHG), und die darauf geleisteten Einzahlungen; gehören alle Anteile an einer Aktiengesellschaft alleine oder neben der Gesellschaft einem Aktionär, dieser Umstand sowie sein Name, gegebenenfalls sein Geburtsdatum bzw. seine Firmenbuchnummer.
+- 6. bei Gesellschaften mit beschränkter Haftung außerdem Name und Geburtsdatum der Gesellschafter, gegebenenfalls ihre Firmenbuchnummer, ihre Stammeinlagen und die darauf geleisteten Einzahlungen; gehören alle Anteile an einer Aktiengesellschaft alleine oder neben der Gesellschaft einem Aktionär, dieser Umstand sowie sein Name, gegebenenfalls sein Geburtsdatum bzw. seine Firmenbuchnummer;
+- 7. bei Flexiblen Kapitalgesellschaften die Angaben über Unternehmenswert-Anteile gemäß § 9 Abs. 6 FlexKapGG.
 
 ## § 5a
 <!-- {"label":"§ 5a","id":"NOR40078457","since":"2006-08-18","amended_by":"BGBl. I Nr. 103/2006"} -->
