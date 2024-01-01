@@ -700,7 +700,7 @@ können im Jahr 2022 zur Abdeckung des Sonderbedarfs aufgrund der COVID-19-Pande
 (2) Forderungen auf Ersatz unberechtigt bezogener Beihilfen oder unberechtigt bezogener Leistungen nach dem Arbeitslosenversicherungsgesetz 1977 können auf Beihilfen mit der Maßgabe aufgerechnet werden, daß dem Empfänger die Hälfte der Leistung frei bleiben muß.
 
 ## § 38a
-<!-- {"label":"§ 38a","id":"NOR40144581","since":"2014-01-01","amended_by":"BGBl. I Nr. 3/2013"} -->
+<!-- {"label":"§ 38a","id":"NOR40259113","since":"2024-01-01","amended_by":"BGBl. I Nr. 174/2023"} -->
 
 **4. HAUPTSTÜCK**
 **Besondere arbeitsmarktpolitische Maßnahmen**
@@ -842,10 +842,10 @@ zu enthalten.
 (2) Ebenso ist das Arbeitsmarktservice berechtigt, im Falle von Kreditaufnahmen gemäß § 48 Abs. 1 den Ersatzanspruch gegen den Bund gemäß § 48 Abs. 5 in voller Höhe der aushaftenden Kreditschuld zu aktivieren.
 
 ## § 50
-<!-- {"label":"§ 50","id":"NOR40047274","since":"2003-01-01","amended_by":"BGBl. I Nr. 128/2003"} -->
+<!-- {"label":"§ 50","id":"NOR40257470","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **Arbeitsmarktrücklage**
-§ 50. (1) Das durch Überweisungen des Bundes gemäß § 1 Abs. 2 Z 11 des Arbeitsmarktpolitik-Finanzierungsgesetzes (AMPFG), BGBl. Nr. 315/1994, entstehende Vermögen ist durch Bildung einer besonderen Rücklage (Arbeitsmarktrücklage) zu binden.
+§ 50. (1) Das durch die Überweisungen gemäß §§ 15 und 16 AMPFG sowie gemäß § 52 entstehende Vermögen ist durch Bildung einer besonderen Rücklage (Arbeitsmarktrücklage) zu binden.
 (2) Die Arbeitsmarktrücklage ist gewinnbringend so anzulegen, dass sie umgehend für Zwecke des § 51 herangezogen werden kann.
 
 ## § 51
