@@ -21,7 +21,7 @@ language_status: "official"
 § 1. Zur Erfüllung der Überwachungsaufgaben auf dem Gebiet der Erdgaswirtschaft gemäß § 131 Abs. 1 GWG 2011 sind von der E-Control die erforderlichen Daten und Informationen zu erheben und zu analysieren.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40188960","since":"2017-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40255674","since":"2024-01-01","amended_by":"BGBl. II Nr. 272/2023"} -->
 
 **Begriffsbestimmungen**
 § 2. (1) Im Sinne dieser Verordnung bezeichnet der Ausdruck:
@@ -52,6 +52,7 @@ language_status: "official"
 - 25. „öffentlicher Erzeuger“ alle Erzeuger elektrischer Energie mit Ausnahme der Eigenerzeuger;
 - 26. „physikalische Ausgleichsenergie“ die vom Marktgebietsmanager bzw. Verteilergebietsmanager tatsächlich abgerufene Ausgleichsenergiemenge;
 - 27. „Polstergas“ jenen Teil der in der Speicheranlage enthaltenen gasförmigen Energieträger, der nicht zur regulären Speichernutzung, sondern zur Aufrechterhaltung des Speicherbetriebes dient;
+- 27a. „Prepaymentzählung“ eine Zusatzfunktion zur Messung von gasförmigen Energiemengen ohne Erfassung von Leistungswerten, die in der Vorausverrechnung bzw. als Vorkasse zur Anwendung kommt;
 - 28. „Produktionskapazität (-rate)“ jene maximal mögliche Menge pro Zeiteinheit, die aus einer Produktionsanlage entnommen werden kann;
 - 29. „Speicherinhalt“ jene Menge gasförmiger Energieträger, die sich zum Erhebungszeitpunkt in einer Speicheranlage befindet, wobei das Polstergas abzuziehen ist;
 - 30. „Speichervolumen“ jene Menge gasförmiger Energieträger, die maximal in eine Speicheranlage eingebracht werden kann, wobei das Polstergas abzuziehen ist;
@@ -137,32 +138,34 @@ Die Angaben zu Z 1 bis Z 3 sind jeweils nach Kauf und Verkauf zu gliedern.
 Jeweils unmittelbar nach erfolgtem Clearing sind vom Bilanzgruppenkoordinator für die Erhebungsperiode vom Monatsersten des Berichtsmonats 6 Uhr bis zum Monatsersten des dem Berichtsmonat folgenden Monats 6 Uhr die Daten als gesamter Datensatz zu melden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40188965","since":"2017-01-01"} -->
+<!-- {"label":"§ 7","id":"NOR40255675","since":"2024-01-01","amended_by":"BGBl. II Nr. 272/2023"} -->
 
 **4. Hauptstück**
 **Virtueller Handelspunkt und Erdgasbörsen**
 **Tageswerte**
-§ 7. (1) Jeweils für jeden Gastag sind vom Betreiber des Virtuellen Handelspunktes zu melden:
-- 1. die aggregierten OTC-Handelsvolumina sowie die aggregierte Anzahl der Handelsteilnehmer getrennt nach Kauf und Verkauf sowie Marktkonzentrationsdaten;
-- 2. die Anzahl der Erdgashändler, die am Virtuellen Handelspunkt Nominierungen übermittelt haben.
+§ 7. (1) Jeweils für jeden Gastag sind vom Betreiber des Virtuellen Handelspunktes die aggregierten OTC-Handelsvolumina sowie die aggregierte Anzahl der Handelsteilnehmer getrennt nach Kauf und Verkauf sowie Marktkonzentrationsdaten zu melden.
 (2) Jeweils für jeden Gastag sind von den Erdgasbörsen zu melden:
-- 1. die aggregierten Handelsvolumina der Warenbörse nach Produkten sowie Marktkonzentrationsdaten;
-- 2. der Referenzpreis an der Warenbörse nach Produkten in Eurocent/kWh;
-- 3. die aggregierten Handelsvolumina der Terminbörse nach Produkten sowie Marktkonzentrationsdaten;
-- 4. den Referenzpreis an der Terminbörse nach Produkten in Eurocent/kWh.
-(3) Für den Erhebungsstichtag Monatsletzten des Berichtsmonats sind jeweils vom Betreiber des Virtuellen Handelspunktes und den Erdgasbörsen die Anzahl der registrierten Erdgashändler zu melden.
+- 1. die aggregierten Handelsvolumina der Warenbörse nach Produkten getrennt nach physischer und finanzieller Erfüllung sowie Marktkonzentrationsdaten;
+- 2. der Referenzpreis an der Warenbörse nach Produkten getrennt nach physischer und finanzieller Erfüllung in Eurocent/kWh;
+- 3. die aggregierten Handelsvolumina der Terminbörse nach Produkten getrennt nach physischer und finanzieller Erfüllung sowie Marktkonzentrationsdaten;
+- 4. den Referenzpreis an der Terminbörse nach Produkten getrennt nach physischer und finanzieller Erfüllung in Eurocent/kWh.
+(3) Für den Erhebungsstichtag Monatsletzten des Berichtsmonats sind jeweils vom Betreiber des Virtuellen Handelspunktes und den Erdgasbörsen die Anzahl der registrierten Erdgashändler zu
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40188966","since":"2017-01-01"} -->
+<!-- {"label":"§ 8","id":"NOR40255676","since":"2024-01-01","amended_by":"BGBl. II Nr. 272/2023"} -->
 
 **5. Hauptstück**
 **Verteilernetzbetreiber**
 **Monatswerte**
 § 8. Jeweils für die Erhebungsperiode vom Monatsersten des Berichtsmonats 6 Uhr bis zum Monatsersten des dem Berichtsmonat folgenden Monats 6 Uhr sind von den Verteilernetzbetreibern zu melden:
 - 1. die allokierten, nicht saldierten Importe und Exporte je grenzüberschreitender Speicheranlage im Sinne des § 4 Abs. 9 GSNE-VO 2013 und Speicherkunde,
-- 2. die Anzahl der Versorgerwechsel, getrennt nach Verbraucherkategorien und Größenklassen des Bezugs sowie nach Versorgern, für letztere jeweils getrennt nach Zu- und Abgängen;
-- 3. die Anzahl der Abschaltungen wegen Verletzung vertraglicher Pflichten, getrennt für Aussetzung der Vertragsabwicklung und für Vertragsauflösung, sowie die Anzahl der Wiederaufnahmen der Belieferung nach Abschaltung von Zählpunkten, jeweils getrennt nach Versorgern und Verbraucherkategorien;
-- 4. die Anzahl der letzten Mahnungen mit eingeschriebenem Brief gemäß § 127 Abs. 3 GWG 2011 getrennt nach Verbraucherkategorien.
+- 2. die Anzahl der Versorgerwechsel, getrennt nach Verbraucherkategorien und Größenklassen des Bezugs sowie nach Versorgern, für letztere jeweils getrennt nach Zu- und Abgängen und Verbraucherkategorien;
+- 3. die Anzahl und durchschnittliche Bearbeitungsdauer in Arbeitstagen der eingegangenen Anfragen und Beschwerden von Netzkunden jeweils unter Angabe des jeweiligen Grunds (Rechnung oder Rechnungshöhe, technischer Grund oder sonstiger Grund) getrennt nach Verbraucherkategorien;
+- 4. die Anzahl der letzten Mahnungen mit eingeschriebenem Brief gemäß § 127 Abs. 3 GWG 2011 getrennt nach Verbraucherkategorien sowie im Netzgebiet tätigen Lieferanten;
+- 5. die Anzahl der Abschaltungen wegen Verletzung vertraglicher Pflichten des Netznutzungsvertrages durch den Netzbenutzer, getrennt nach Aussetzung und Auflösung des Netznutzungsvertrages, sowie getrennt nach Verbraucherkategorien sowie getrennt nach im Netzgebiet tätigen Versorgern;
+- 6. die Anzahl der Wiederaufnahmen der Belieferung nach Aussetzung des Netzzugangsvertrages, getrennt nach Verbraucherkategorien sowie im Netzgebiet tätigen Versorgern;
+- 7. die Anzahl der zum jeweiligen Monatsletzten versorgten Endverbraucher in der Grundversorgung, getrennt nach Verbraucherkategorien;
+- 8. die Anzahl der Messgeräte, welche zum jeweiligen Monatsletzten die Prepaymentzählung aktiviert haben.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40188967","since":"2017-01-01"} -->
@@ -171,12 +174,12 @@ Jeweils unmittelbar nach erfolgtem Clearing sind vom Bilanzgruppenkoordinator f�
 § 9. Jeweils für die Erhebungsperioden Jänner bis Juni und Juli bis Dezember haben die Netzbetreiber die mengengewichteten durchschnittlichen Systemnutzungsentgelte ohne Steuern und Abgaben in Eurocent/kWh jeweils getrennt nach Verbraucherkategorien und Größenklassen des Bezugs zu melden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40188968","since":"2017-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40255677","since":"2024-01-01","amended_by":"BGBl. II Nr. 272/2023"} -->
 
 **Jahreswerte**
 § 10. (1) Jeweils für die Erhebungsperiode eines Kalenderjahrs sind von den Verteilernetzbetreibern zu melden:
-- 1. die Abgabe an Endverbraucher, getrennt nach Verbraucherkategorien und Größenklassen des Bezugs sowie nach Versorgern;
-- 2. die Anzahl der Anmeldungen getrennt nach neuerrichteten und bestehenden Anschlüssen, der Abmeldungen sowie der eingeleiteten und durchgeführten Versorgerwechsel, jeweils getrennt nach Verbraucherkategorien und Größenklassen des Bezugs sowie nach Versorgern;
+- 1. die Abgabe an Endverbraucher, getrennt nach Verbraucherkategorien und Größenklassen des Bezugs sowie nach Versorgern und Verbraucherkategorien;
+- 2. die Anzahl der Anmeldungen getrennt nach neuerrichteten und bestehenden Anschlüssen, der Abmeldungen sowie der durchgeführten Versorgerwechsel, jeweils getrennt nach Verbraucherkategorien und Größenklassen des Bezugs sowie nach Versorgern und Verbraucherkategorien;
 - 3. die Anzahl der nicht erfolgreich abgeschlossenen Versorgerwechsel einerseits unterschieden nach Gründen der Ablehnung, jeweils getrennt nach Verbraucherkategorien und andererseits nach Versorgern. Die Gründe der Ablehnung sind zu gliedern in:
   - a) aufrechte vertragliche Bindung,
   - b) mangelhafter Antrag,
@@ -185,11 +188,7 @@ Jeweils unmittelbar nach erfolgtem Clearing sind vom Bilanzgruppenkoordinator f�
 - 5. die Anzahl der Rechnungen nach Vollziehung des Versorgerwechsels und Rechnungen bei Beendigung des Vertragsverhältnisses jeweils getrennt nach Verbraucherkategorien;
 - 6. die Anzahl der Rechnungen, die später als sechs Wochen nach Vollziehung des Versorgerwechsels oder nach Beendigung des Vertrages an den Endverbraucher ausgesandt wurden sowie die Anzahl der Rechnungen, die später als drei Wochen nach Vollziehung des Versorgerwechsels oder nach Beendigung des Vertrages an den Versorger ausgesandt wurden, jeweils getrennt nach Verbraucherkategorien;
 - 7. die Anzahl der an Kundenanlagen durchgeführten Wartungs- und Reparaturdienste und die gesamte hiefür benötigte Bearbeitungsdauer in Stunden getrennt nach Verbraucherkategorien;
-- 8. die Anzahl sowie die durchschnittliche Bearbeitungsdauer in Arbeitstagen jeweils der Kundenbeschwerden und –anfragen je Verbraucherkategorie und Gegenstand der Kundenbeschwerden und -anfragen. Der Gegenstand der Kundenbeschwerden und -anfragen ist jeweils zu gliedern in:
-  - a) verrechnungsrelevante,
-  - b) technische,
-  - c) sonstige;
-- 9. die Anzahl der Netzzugangsverweigerungen nach Verbraucherkategorien.
+- 8. die Anzahl der Netzzugangsverweigerungen nach Verbraucherkategorien.
 (2) Jeweils für den Erhebungszeitpunkt 31. Dezember 24 Uhr sind von den Verteilernetzbetreibern zu melden:
 - 1. die Anzahl der Endverbraucher sowie der Zählpunkte getrennt nach Verbraucherkategorien und Größenklassen des Bezugs sowie nach Versorgern;
 - 2. die Anzahl der aktiven Prepaymentzähler getrennt nach Verbraucherkategorien;
@@ -204,19 +203,21 @@ Jeweils unmittelbar nach erfolgtem Clearing sind vom Bilanzgruppenkoordinator f�
 § 11. Jeweils für die Erhebungsperiode vom Monatsersten des Berichtsmonats 6 Uhr bis zum Monatsersten des dem Berichtsmonat folgenden Monats 6 Uhr sind von den Fernleitungsnetzbetreibern die allokierten, nicht saldierten Importe und Exporte je grenzüberschreitender Speicheranlage im Sinne des § 4 Abs. 9 GSNE-VO 2013 und Speicherkunde zu melden.
 
 ## § 12
-<!-- {"label":"§ 12","id":"NOR40188970","since":"2017-01-01"} -->
+<!-- {"label":"§ 12","id":"NOR40255678","since":"2024-01-01","amended_by":"BGBl. II Nr. 272/2023"} -->
 
 **7. Hauptstück**
 **Speicherunternehmen**
 **Tageswerte**
 § 12. Jeweils für jeden Gastag sind von den Speicherunternehmen zum Ende des jeweiligen Gastags zu melden:
-- 1. die kontrahierte Ein- und Ausspeicherkapazität gemäß Speicherverträgen;
-- 2. die genutzte (gemessene) Ein- und Ausspeicherkapazität;
-- 3. der Speicherinhalt;
-- 4. das kontrahierte Arbeitsgasvolumen gemäß Speicherverträgen.
+- 1. der Speicherinhalt;
+- 2. das maximal angebotene Arbeitsgasvolumen;
+- 3. das kontrahierte Arbeitsgasvolumen gemäß Speicherverträgen;
+- 4. die maximal angebotene Ein- und Ausspeicherkapazität;
+- 5. die kontrahierte Ein- und Ausspeicherkapazität gemäß Speicherverträgen;
+- 6. die genutzte (gemessene) Ein- und Ausspeicherkapazität.
 
 ## § 13
-<!-- {"label":"§ 13","id":"NOR40255684","since":"2023-12-01","amended_by":"BGBl. II Nr. 272/2023"} -->
+<!-- {"label":"§ 13","id":"NOR40255679","since":"2024-01-01","amended_by":"BGBl. II Nr. 272/2023"} -->
 
 **Monatswerte**
 § 13. (1) Von Speicherunternehmen sind für sämtliche auf dem Bundesgebiet befindlichen Speicher, im Monatsraster, beginnend mit dem jeweiligen Folgemonat bis einschließlich 31. Dezember 2031, jedenfalls aber bis zum letzten Kalendermonat des dem aktuellen Jahr folgenden fünften Kalenderjahrs, das frei verfügbare und gebuchte Arbeitsgasvolumen sowie die frei verfügbare und gebuchte Ein- und Ausspeicherkapazität zu melden.
@@ -235,6 +236,17 @@ Jeweils unmittelbar nach erfolgtem Clearing sind vom Bilanzgruppenkoordinator f�
 - 4. der mengengewichtete durchschnittliche Einkaufspreis in Eurocent/kWh aus inländischer Produktion je Produzent;
 - 5. die Einkaufsmenge aus inländischer Produktion je Produzent.
 
+## § 14a
+<!-- {"label":"§ 14a","id":"NOR40255681","since":"2024-01-01","amended_by":"BGBl. II Nr. 272/2023"} -->
+
+**Monatswerte**
+§ 14a. (1) Die Versorger, die inländische Endverbraucher beliefern, haben für die Erhebungsperiode eines Kalendermonats jeweils getrennt nach Verbrauchergruppen zu melden:
+- 1. die Anzahl und durchschnittliche Bearbeitungsdauer in Arbeitstagen eingegangener Anfragen und Beschwerden von Endverbrauchern jeweils getrennt unter Angabe des jeweiligen Grunds (Rechnung oder Rechnungshöhe, technischer Grund oder sonstiger Grund);
+- 2. die Anzahl der letzten Mahnungen mit eingeschriebenem Brief gemäß § 127 Abs. 3 GWG 2011;
+- 3. die Anzahl der Vertragsauflösungen durch den Versorger aufgrund ordentlicher Kündigung sowie aufgrund außerordentlicher Kündigung wegen Verletzung vertraglicher Pflichten;
+- 4. die Anzahl der Veranlassungen von Abschaltungen durch den Versorger beim entsprechenden Netzbetreiber wegen Verletzung vertraglicher Pflichten des Liefervertrags durch den Endverbraucher, bei Aussetzung des Liefervertrags;
+- 5. die Anzahl der zum jeweiligen Monatsletzten versorgten Endverbraucher in der Grundversorgung.
+
 ## § 15
 <!-- {"label":"§ 15","id":"NOR40188973","since":"2017-01-01"} -->
 
@@ -244,7 +256,7 @@ Jeweils unmittelbar nach erfolgtem Clearing sind vom Bilanzgruppenkoordinator f�
 § 15. Jeweils für die Erhebungsperioden Jänner bis Juni und Juli bis Dezember sind von den Versorgern die mengengewichteten durchschnittlichen Energiepreise ohne Steuern und Abgaben in Eurocent/kWh jeweils getrennt nach Verbraucherkategorien und Größenklassen des Bezugs zu melden. Die mengengewichteten durchschnittlichen Preiskomponenten sind von den Versorgern jeweils für von ihnen versorgte Endverbraucher, deren Zählpunkte ihnen zugeordnet sind sowie für von ihnen versorgte Endverbraucher, deren Zählpunkte ihnen nicht zugeordnet sind, getrennt anzugeben.
 
 ## § 16
-<!-- {"label":"§ 16","id":"NOR40188974","since":"2017-01-01"} -->
+<!-- {"label":"§ 16","id":"NOR40255680","since":"2024-01-01","amended_by":"BGBl. II Nr. 272/2023"} -->
 
 **Jahreswerte**
 § 16. (1) Jeweils für die Erhebungsperiode eines Kalenderjahrs sind von den Versorgern zu melden:
@@ -252,14 +264,9 @@ Jeweils unmittelbar nach erfolgtem Clearing sind vom Bilanzgruppenkoordinator f�
 - 2. die Abgabe an versorgte Endverbraucher, deren Zählpunkte dem jeweiligen Versorger nicht zugeordnet sind, getrennt nach Verbraucherkategorien und Größenklassen des Bezugs sowie nach Bilanzgruppen;
 - 3. die Abgabe an neu versorgte und die Abgabe an nicht mehr versorgte Endverbraucher jeweils getrennt nach Verbraucherkategorien und Größenklassen des Bezugs. Abgabemengen aufgrund von Versorgerwechseln sind jeweils getrennt anzugeben;
 - 4. die Anzahl der Zugänge und Abgänge jeweils getrennt nach Verbraucherkategorien und Größenklassen des Bezugs. Versorgerwechsel sind jeweils getrennt anzugeben;
-- 5. die Anzahl der letzten Mahnungen mit eingeschriebenem Brief gemäß § 127 Abs. 3 GWG 2011 getrennt nach Verbraucherkategorien und Netzgebieten;
+- 5. die Anzahl der Kunden (Endverbraucher), bei denen beim selben Versorger ein Produktwechsel (Vertragsänderung) auf Kundenwunsch stattgefunden hat, getrennt nach Verbraucherkategorien;
 - 6. die Anzahl der Rechnungen nach Beendigung des Vertragsverhältnisses getrennt nach Verbraucherkategorien;
-- 7. die Anzahl der Rechnungen nach Beendigung des Vertragsverhältnisses, die später als sechs Wochen nach Beendigung des Vertrages ausgesandt wurden, getrennt nach Verbraucherkategorien;
-- 8. die Anzahl der Kunden (Endverbraucher), bei denen beim selben Versorger ein Produktwechsel (Vertragsänderung) auf Kundenwunsch stattgefunden hat, getrennt nach Verbraucherkategorien;
-- 9. die Anzahl und die durchschnittliche Bearbeitungsdauer in Arbeitstagen jeweils von Kundenbeschwerden und -anfragen je Verbraucherkategorie und Gegenstand der Kundenbeschwerden und -anfragen. Der Gegenstand der Kundenbeschwerden und -anfragen ist jeweils zu gliedern in:
-  - a) verrechnungsrelevante,
-  - b) technische,
-  - c) sonstige.
+- 7. die Anzahl der Rechnungen nach Beendigung des Vertragsverhältnisses, die später als sechs Wochen nach Beendigung des Vertrages ausgesandt wurden, getrennt nach Verbraucherkategorien.
 (2) Jeweils für den Erhebungszeitpunkt 31. Dezember 24 Uhr ist von den Versorgern zu melden:
 - 1. die Anzahl der versorgten Zählpunkte jeweils getrennt nach Verbraucherkategorien und Größenklassen des Bezugs sowie nach Netzgebieten;
 - 2. die Anzahl der versorgten Endverbraucher jeweils getrennt nach Verbraucherkategorien und Größenklassen des Bezugs;
