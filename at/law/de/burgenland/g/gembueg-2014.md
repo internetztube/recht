@@ -66,11 +66,12 @@ Auf Gemeindebeamtinnen und Gemeindebeamte mit Ausnahme der Magistratsdirektorinn
 (2) Gemeindebeamtinnen und Gemeindebeamte, die das Optionsrecht gemäß § 1 ausüben, sind vom Zeitpunkt des Wirksamwerdens der Optionserklärung an so zu behandeln, als ob sie schon während der Zeit des früheren Dienstverhältnisses Gemeindebedienstete nach dem Bgld. GemBG 2014 gewesen wären. Die im öffentlich-rechtlichen Dienstverhältnis zugebrachte Zeit ist für die Bemessung der Abfertigung gemäß § 130 Bgld. GemBG 2014 nicht zu berücksichtigen.
 
 ## § 7
-<!-- {"label":"§ 7","id":"LBG40016576","since":"2015-01-01"} -->
+<!-- {"label":"§ 7","id":"LBG40026653","since":"2024-01-01","amended_by":"LGBl. Nr. 34/2024"} -->
 
 **§ 7**
 **Ausübung des Optionsrechts durch Leiterinnen oder Leiter von Gemeindeämtern**
-Leiterinnen und Leiter von Gemeindeämtern, die das Optionsrecht gemäß § 1 ausüben, gelten mit Wirksamwerden der Optionserklärung als gemäß § 18 Abs. 5 Bgld. GemBG 2014 zu Leiterinnen oder Leitern der jeweiligen Gemeindeämter bestellt. Für sie gelten die Bestellungserfordernisse nach § 18 Abs. 3 Bgld. GemBG 2014 als erfüllt.
+(1) Leiterinnen und Leiter von Gemeindeämtern, die das Optionsrecht gemäß § 1 ausüben, gelten mit Wirksamwerden der Optionserklärung als gemäß § 18 Abs. 5 Bgld. GemBG 2014 zu Leiterinnen oder Leitern der jeweiligen Gemeindeämter bestellt. Für sie gelten die Bestellungserfordernisse nach § 18 Abs. 3 Bgld. GemBG 2014 als erfüllt.
+(2) Die Erklärung nach Abs. 1 kann abweichend der Bestimmung des § 1 Abs. 2 unbefristet abgegeben werden. Diese Erklärung gilt als Optionserklärung nach § 157q Bgld. GemBG 2014.
 
 ## § 8
 <!-- {"label":"§ 8","id":"LBG40016577","since":"2015-01-01"} -->
@@ -114,8 +115,9 @@ Soweit in diesem Gesetz auf andere Landesgesetze verwiesen wird, sind diese in d
 Die in diesem Gesetz geregelten Aufgaben der Gemeinden sind solche des eigenen Wirkungsbereiches.
 
 ## § 13
-<!-- {"label":"§ 13","id":"LBG40016582","since":"2015-01-01"} -->
+<!-- {"label":"§ 13","id":"LBG40026654","since":"2024-01-01","amended_by":"LGBl. Nr. 34/2024"} -->
 
 **§ 13**
 **Inkrafttreten**
-Dieses Gesetz tritt mit 1. Jänner 2015 in Kraft.
+(1) Dieses Gesetz tritt mit 1. Jänner 2015 in Kraft.
+(2) § 7 in der Fassung des Gesetzes LGBl. Nr. 34/2024 tritt mit 1. Jänner 2024 in Kraft.

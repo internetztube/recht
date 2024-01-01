@@ -23,17 +23,18 @@ language_status: "official"
 (3) Die die Mitglieder des Burgenländischen Landtages betreffenden Bestimmungen dieses Gesetzes gelten auch für einen Vertreter eines in Karenzurlaub befindlichen Mitgliedes des Burgenländischen Landtages (Artikel 22 Abs. 5 L-VG, § 17 Abs. 4 bis 6 Geschäftsordnung des Burgenländischen Landtages).
 
 ## § 2
-<!-- {"label":"§ 2","id":"LBG40025449","since":"2023-01-01","amended_by":"LGBl. Nr. 17/2023"} -->
+<!-- {"label":"§ 2","id":"LBG40026621","since":"2024-01-01","amended_by":"LGBl. Nr. 34/2024"} -->
 
 **2. Abschnitt**
 **Bezüge und Sonderzahlungen**
 **§ 2**
-**Ausgangsbetrag**
+**Ausgangsbeträge**
 (1) Der Ausgangsbetrag für die Bezüge der Organe ist der monatliche Bezug eines Mitgliedes des Nationalrates und beträgt 9 872,57 Euro.
-(2) Die Anpassung des Ausgangsbetrages richtet sich nach § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre.
+(2) Der Ausgangsbetrag für den Benützungsbeitrag gemäß § 8 Abs. 2 sowie die Vergütung für Aufwendungen gemäß § 9 Abs. 1 und 2 beträgt 10 830,21 Euro.
+(3) Die Anpassung des Ausgangsbetrages richtet sich nach § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre.
 
 ## § 3
-<!-- {"label":"§ 3","id":"LBG40025450","since":"2023-01-01","amended_by":"LGBl. Nr. 17/2023"} -->
+<!-- {"label":"§ 3","id":"LBG40026622","since":"2024-01-01","amended_by":"LGBl. Nr. 34/2024"} -->
 
 **§ 3**
 **Höhe der Bezüge**
@@ -51,7 +52,7 @@ language_status: "official"
 | 11. | (entfallen mit LGBl. Nr. 38/2015) |
 | 12. | einen Abgeordneten zum Landtag | 64,77% |
 | 13. | (entfallen mit LGBl. Nr. 38/2015) |
-des Ausgangsbetrages nach § 2.
+des Ausgangsbetrages nach § 2 Abs. 1.
 (2) Hätte ein Organ gleichzeitig Anspruch auf mehrere Bezüge nach Abs. 1, gebührt ihm nur der jeweils höchste Bezug.
 (3) Der Präsident des Landtages sowie jeder Klubobmann im Landtag haben innerhalb von vier Wochen nach Übernahme der Funktion zu erklären, ob auf die weitere Ausübung eines Berufes mit Erwerbsabsicht verzichtet wird.
 (4) Bestehen neben dem Anspruch auf Bezug nach Abs. 1 ein Anspruch bzw. Ansprüche auf Ruhebezüge nach den bezügerechtlichen Regelungen des Bundes, der Länder und bzw. oder ein Ruhegehalt als Mitglied der Kommission der Europäischen Gemeinschaften, so ist der Bezug nach Abs. 1 nur in dem Ausmaß auszuzahlen, um den er die Summe dieser Ansprüche übersteigt. Würde unter Anwendung des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre, die Summe der nach diesem Bundesverfassungsgesetz verbleibenden Ansprüche den Bezug nach Abs. 1 unterschreiten, erhöht sich das Ausmaß des auszuzahlenden Bezuges nach Abs. 1 um den Betrag, um den dieser Bezug nach Anwendung dieses Bundesverfassungsgesetzes unterschritten würde.
@@ -103,22 +104,22 @@ besteht.
 (3) Das Organ hat dafür zu sorgen, daß die ihm gebührenden Geldleistungen unbar auf ein Konto überwiesen werden können. Ergeben sich bei Berechnung des demgemäß gebührenden Nettobetrags Centbeträge, so sind diese Beträge auf volle 10 Cent zu runden; dabei sind Restbeträge von weniger als 5 Cent zu vernachlässigen und Beträge von 5 Cent oder mehr auf volle 10 Cent zu ergänzen.
 
 ## § 8
-<!-- {"label":"§ 8","id":"LBG40025451","since":"2023-01-01","amended_by":"LGBl. Nr. 17/2023"} -->
+<!-- {"label":"§ 8","id":"LBG40026623","since":"2024-01-01","amended_by":"LGBl. Nr. 34/2024"} -->
 
 **3. Abschnitt**
 **Sonstige Ansprüche**
 **§ 8**
 **Dienstwagen**
 (1) Dem Präsidenten des Burgenländischen Landtages und den Mitgliedern der Burgenländischen Landesregierung gebührt ein Dienstwagen.
-(2) Die Anspruchsberechtigten haben für die Benützung des Dienstwagens einen monatlichen Beitrag von 1,5 % des Anschaffungspreises dieses Dienstwagens, höchstens aber von 6,86% des Ausgangsbetrages nach § 2 zu leisten.
+(2) Die Anspruchsberechtigten haben für die Benützung des Dienstwagens einen monatlichen Beitrag von 1,5 % des Anschaffungspreises dieses Dienstwagens, höchstens aber von 6,86% des Ausgangsbetrages nach § 2 Abs. 2 zu leisten.
 
 ## § 9
-<!-- {"label":"§ 9","id":"LBG40025452","since":"2023-01-01","amended_by":"LGBl. Nr. 17/2023"} -->
+<!-- {"label":"§ 9","id":"LBG40026624","since":"2024-01-01","amended_by":"LGBl. Nr. 34/2024"} -->
 
 **§ 9**
 **Vergütungen der Aufwendungen von Mitgliedern des Burgenländischen Landtages**
-(1) Den Mitgliedern des Burgenländischen Landtages gebührt für alle Aufwendungen, die ihnen durch die Ausübung des Mandates entstehen (Fahrtkosten, Aufenthaltskosten, Bürokosten einschließlich der Betriebsausgaben und Ausgaben für Mitarbeiter, alle sonstigen Aufwendungen mit Ausnahme allfälliger Bewirtungskosten), eine Vergütung in der Höhe der tatsächlichen Kosten, höchstens aber bis zu 5,70% des Ausgangsbetrages nach § 2 je Monat.
-(2) Für Mitglieder des Burgenländischen Landtages, deren Wohnsitz vom Sitz des Landtages so weit entfernt ist, daß die Anreise zum Sitz des Landtages unter Berücksichtigung der tatsächlichen Verkehrsverhältnisse länger als eine Stunde dauert, erhöht sich der Betrag nach Abs. 1 um je 2,85% des Ausgangsbetrages nach § 2 für jede angefangene halbe Stunde der nach den Abs. 3 und 4 ermittelten zusätzlichen Anreisedauer.
+(1) Den Mitgliedern des Burgenländischen Landtages gebührt für alle Aufwendungen, die ihnen durch die Ausübung des Mandates entstehen (Fahrtkosten, Aufenthaltskosten, Bürokosten einschließlich der Betriebsausgaben und Ausgaben für Mitarbeiter, alle sonstigen Aufwendungen mit Ausnahme allfälliger Bewirtungskosten), eine Vergütung in der Höhe der tatsächlichen Kosten, höchstens aber bis zu 5,70% des Ausgangsbetrages nach § 2 Abs. 2 je Monat.
+(2) Für Mitglieder des Burgenländischen Landtages, deren Wohnsitz vom Sitz des Landtages so weit entfernt ist, daß die Anreise zum Sitz des Landtages unter Berücksichtigung der tatsächlichen Verkehrsverhältnisse länger als eine Stunde dauert, erhöht sich der Betrag nach Abs. 1 um je 2,85% des Ausgangsbetrages nach § 2 Abs. 2 für jede angefangene halbe Stunde der nach den Abs. 3 und 4 ermittelten zusätzlichen Anreisedauer.
 (3) Nach der Angelobung des Mitgliedes ist mit Bescheid festzustellen, wie lange es nach den tatsächlichen Verkehrsverhältnissen im Durchschnitt zur Anreise von seinem Wohnsitz zum Landtag benötigt.
 (4) Der Ermittlung der Anreisedauer ist das für das Mitglied zeitlich günstigste Verkehrsmittel zugrunde zu legen.
 (5) Die Aufwendungen im Sinne des Abs. 1 sind bei der Landtagsdirektion spätestens drei Monate nach Ende des Kalenderjahres, in dem diese Aufwendungen entstanden sind, geltend zu machen. Verspätet geltend gemachte Aufwendungen sind der Bemessung der Vergütung nicht zugrunde zu legen. Für Aufwendungen, die in offener Frist geltend gemacht werden, ist die Vergütung in der Höhe der geltend gemachten Aufwendungen, höchstens aber bis zu dem auf das Mitglied des Burgenländischen Landtages für das betreffende Kalenderjahr entfallenden Gesamtbetrag auszuzahlen.
@@ -231,19 +232,19 @@ Die Organe dürfen auf Geldleistungen nach diesem Gesetz nicht verzichten.
 Auf das Verfahren nach diesem Gesetz ist das Allgemeine Verwaltungsverfahrensgesetz 1991 anzuwenden.
 
 ## § 17
-<!-- {"label":"§ 17","id":"LBG40019827","since":"2018-02-01","amended_by":"LGBl. Nr. 14/2018"} -->
+<!-- {"label":"§ 17","id":"LBG40026625","since":"2024-01-01","amended_by":"LGBl. Nr. 34/2024"} -->
 
 **§ 17**
 **Verweisungen auf andere Gesetze**
 Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird, sind diese in der nachstehend angeführten Fassung und mit dem nachstehend angeführten Titel anzuwenden:
-- 1. Bundesverfassungsgesetz über die Begrenzung von Bezügen öffentlicher Funktionäre, BGBl. I Nr. 64/1997, in der Fassung des Bundesverfassungsgesetzes BGBl. I Nr. 166/2017,
-- 2. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2017,
-- 3. Allgemeines Verwaltungsverfahrensgesetz 1991, BGBl. Nr. 51, in der Fassung des Bundesgesetzes BGBl. I Nr. 161/2013,
-- 4. Unvereinbarkeits- und Transparenz-Gesetz, BGBl. Nr. 330, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2017,
-- 5. Gewerbliches Sozialversicherungsgesetz - GSVG, BGBl. Nr. 560/1978, in der Fassung des Bundesgesetzes BGBl. I Nr. 151/2017.
+- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2024,
+- 2. Allgemeines Verwaltungsverfahrensgesetz 1991 - AVG, BGBl. Nr. 51/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 88/2023,
+- 3. Bundesverfassungsgesetz über die Begrenzung von Bezügen öffentlicher Funktionäre (BezBegrBVG), BGBl. I Nr. 64/1997, in der Fassung des Bundesgesetzes BGBl. I Nr. 166/2017,
+- 4. Gewerbliches Sozialversicherungsgesetz - GSVG, BGBl. Nr. 560/1978, in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2023,
+- 5. Unvereinbarkeits- und Transparenz-Gesetz (Unv-Transparenz-G), BGBl. Nr. 330/1983, in der Fassung des Bundesgesetzes BGBl. I Nr. 70/2021.
 
 ## § 18
-<!-- {"label":"§ 18","id":"LBG40025453","since":"2023-01-01","amended_by":"LGBl. Nr. 17/2023"} -->
+<!-- {"label":"§ 18","id":"LBG40026626","since":"2024-01-01","amended_by":"LGBl. Nr. 34/2024"} -->
 
 **§ 18**
 **Inkrafttreten**
@@ -262,6 +263,8 @@ Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird, sind diese in der nach
 (11) § 17 Z 1 bis 5 und § 18 Abs. 10 in der Fassung des Gesetzes LGBl. Nr. 14/2018 treten mit 1. Jänner 2018 in Kraft.
 (12) § 1 Abs. 1, § 3 Abs. 1 Z 6, § 4 Abs. 1, § 10 Abs. 1 und § 14 Abs. 1 in der Fassung des Gesetzes LGBl. Nr. 12/2022 treten mit dem der Kundmachung folgenden Tag in Kraft; zugleich entfällt § 3 Abs. 1 Z 10.
 (13) § 2 Abs. 1, § 3 Abs. 1, § 8 Abs. 2 und § 9 Abs. 1 und 2 in der Fassung des Gesetzes LGBl. Nr. 17/2023 treten mit 1. Jänner 2023 in Kraft.
+(14) Die in § 2 Abs. 3 vorgesehene Anpassung des Ausgangsbetrages gemäß § 3 des Bundesverfassungsgesetzes über die Begrenzung von Bezügen öffentlicher Funktionäre entfällt bis 31. Dezember 2024.
+(15) Die Überschrift zu § 2, § 2 Abs. 2 und 3, § 3 Abs. 1, § 8 Abs. 2, § 9 Abs. 1 und 2 und § 17 in der Fassung des Gesetzes LGBl. Nr. 34/2024 treten mit 1. Jänner 2024 in Kraft.
 
 ## § 19
 <!-- {"label":"§ 19","id":"LBG40015016","since":"2013-11-30","amended_by":"LGBl. Nr. 66/2013"} -->

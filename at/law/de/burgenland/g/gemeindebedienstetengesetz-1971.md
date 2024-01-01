@@ -322,11 +322,12 @@ Gemeindeamtfrauen und Gemeindeamtmänner im Sinne des Landesgesetzes vom 4. Deze
 (2) Dieser Teil des Gesetzes findet auf Vertragsbedienstete der Freistädte Eisenstadt und Rust keine Anwendung.
 
 ## § 32
-<!-- {"label":"§ 32","id":"LBG40017494","since":"2015-11-01","amended_by":"LGBl. Nr. 49/2015"} -->
+<!-- {"label":"§ 32","id":"LBG40026655","since":"2024-01-01","amended_by":"LGBl. Nr. 34/2024"} -->
 
 **§ 32**
 **Anwendung anderer landesgesetzlicher Vorschriften**
 (1) Soweit im Folgenden nicht anderes bestimmt wird, sind auf die Gemeindevertragsbediensteten (§ 31 Abs. 1) die Bestimmungen des Bgld. GemBG 2014 anzuwenden. § 14 Abs. 2 Bgld. GemBG 2014 ist auf Sonderverträge, die vor dem 1. Jänner 2015 abgeschlossen wurden, nicht anzuwenden. Auf die Gemeindevertragsbediensteten (§ 31 Abs. 1) mit Ausnahme jener, die als Lehrerinnen oder Lehrer, Erzieherinnen oder Erzieher oder Freizeitpädagoginnen oder Freizeitpädagogen im Betreuungsteil ganztägiger Schulformen (Betreuungspersonen) verwendet werden, ist jedoch § 15 Abs. 2, 4 und 5 nicht und § 62 Abs. 5 nur über Antrag der oder des Gemeindevertragsbediensteten anzuwenden. Anstelle der §§ 55 bis 58, 60, 68 und 157a bis 157f Bgld. GemBG 2014 sind die §§ 20 bis 25, 46 Abs. 2, §§ 121a und 121b des Burgenländischen Landesvertragsbedienstetengesetzes 2013 - Bgld. LVBG 2013, LGBl. Nr. 57/2013, sowie die §§ 33 und 115 LBBG 2001 sinngemäß anzuwenden. Auf Betreuungspersonen ist das VII. Hauptstück des Bgld. GemBG 2014 mit jenen Abweichungen anzuwenden, die für sie dienstvertraglich am 31. Dezember 2014 gegolten haben. § 9 GemBÜG 2014 wird hiedurch nicht berührt.
+(1a) Sofern auf Leiterinnen oder Leiter des Gemeindeamtes aufgrund einer Erklärung (§ 157q Bgld. GemBG 2014) die Bestimmungen des IVb. Hauptstückes des Bgld. GemBG 2014 Anwendung finden, gebühren der oder dem Bediensteten abweichend von Abs. 1 die Verwaltungsdienstzulage (§ 20 Abs. 1 Bgld. LVBG 2013), die Ergänzungszulage (§ 20 Abs. 1 Bgld. LVBG 2013), die Personalzulage (§ 33 LBBG 2001) und die Bildschirmzulage (§ 115 LBBG 2001) nicht.
 (2) Bei der Anwendung des Bgld. GemBG 2014 entsprechen
 der Entlohnungsgruppe a die Entlohnungsgruppe gv1
 der Entlohnungsgruppe b die Entlohnungsgruppe gv2
@@ -465,16 +466,16 @@ Disziplinarbehörden sind
 (4) Die Einmalzahlung ist kein Bestandteil des Gehalts und des Monatsentgelts.
 
 ## § 46
-<!-- {"label":"§ 46","id":"LBG40016567","since":"2015-01-01","amended_by":"LGBl. Nr. 43/2014"} -->
+<!-- {"label":"§ 46","id":"LBG40026656","since":"2024-01-01","amended_by":"LGBl. Nr. 34/2024"} -->
 
 **§ 46**
 **Verweisungen auf andere Gesetze**
 (1) Soweit in diesem Gesetz auf andere Landesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt ist, sind diese in der jeweils geltenden Fassung anzuwenden.
 (2) Soweit in diesem Gesetz auf Bundesgesetze verwiesen wird und nicht ausdrücklich anderes bestimmt wird, sind diese in der nachstehend angeführten Fassung und mit folgendem Titel anzuwenden:
-- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 46/2014,
-- 2. Verwaltungsvollstreckungsgesetz 1991 - VVG, BGBl. Nr. 53/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 33/2013,
-- 3. Betriebspensionsgesetz - BPG, BGBl. Nr. 282/1990, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2013,
-- 4. Mutterschutzgesetz 1979 - MSchG, BGBl. Nr. 221/1979, in der Fassung des Bundesgesetzes BGBl. I Nr. 138/2013.
+- 1. Allgemeines Sozialversicherungsgesetz - ASVG, BGBl. Nr. 189/1955, in der Fassung des Bundesgesetzes BGBl. I Nr. 18/2024,
+- 2. Betriebspensionsgesetz - BPG, BGBl. Nr. 282/1990, in der Fassung des Bundesgesetzes BGBl. I Nr. 130/2018,
+- 3. Mutterschutzgesetz 1979 - MSchG, BGBl. Nr. 221/1979, in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023,
+- 3. Verwaltungsvollstreckungsgesetz 1991 - VVG, BGBl. Nr. 53/1991, in der Fassung des Bundesgesetzes BGBl. I Nr. 14/2022.
 
 ## § 46a
 <!-- {"label":"§ 46a","id":"LBG40017491","since":"2016-01-01","amended_by":"LGBl. Nr. 49/2015"} -->
@@ -496,7 +497,7 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 2. Richtlinie 2019/1158/EU zur Vereinbarkeit von Beruf und Privatleben für Eltern und pflegende Angehörige und zur Aufhebung der Richtlinie 2010/18/EU, ABl. Nr. L 188 vom 12.07.2019 S. 79.
 
 ## § 47
-<!-- {"label":"§ 47","id":"LBG40025669","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
+<!-- {"label":"§ 47","id":"LBG40026657","since":"2024-01-01","amended_by":"LGBl. Nr. 34/2024"} -->
 
 **§ 47**
 **Inkrafttreten, Außerkrafttreten**
@@ -523,6 +524,7 @@ Durch dieses Gesetz werden folgende Richtlinien umgesetzt:
 - 1. § 3 Abs. 6 und § 38 Abs. 3b mit 1. November 2021,
 - 2. § 3 Abs. 7 und § 38 Abs. 3c mit dem auf die Kundmachung folgenden Kalenderquartalsbeginn.
 (10) § 46b in der Fassung des Gesetzes LGBl. Nr. 35/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft.
+(11) § 32 Abs. 1a und § 46 Abs. 2 in der Fassung des Gesetzes LGBl. Nr. 34/2024 treten mit 1. Jänner 2024 in Kraft.
 
 ## Art. 2
 <!-- {"label":"Art. 2","id":"LBG12007431","since":"1996-05-21","amended_by":"LGBl. Nr. 54/1996"} -->

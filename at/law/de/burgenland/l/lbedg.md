@@ -1933,6 +1933,46 @@ Die Stundensätze erhöhen sich im selben Prozentsatz wie sich der Referenzbetra
 (4) Bei der Ermittlung der Grundvergütung für die Bemessung einer Überstundenvergütung (§ 92), einer Sonn- und Feiertagsvergütung (§ 93) oder einer Treueprämie (§ 103) ist die Marktzulage nicht zu berücksichtigen.
 (5) Die Marktzulage gemäß Abs. 1 gebührt nur bei einem Beschäftigungsausmaß von mindestens 20 Wochenstunden. Abweichend davon gebührt die Marktzulage aliquot wenn ein Anspruch auf Teilzeitbeschäftigung nach dem Bgld. MVKG, auf Herabsetzung der regelmäßigen Wochenarbeitszeit zur Betreuung eines Kindes (§ 49), Pflegeteilzeit (§ 52) und Wiedereingliederungsteilzeit (§ 53) besteht.
 
+## § 136b
+<!-- {"label":"§ 136b","id":"LBG40026585","since":"2024-01-01","amended_by":"LGBl. Nr. 34/2024"} -->
+
+**§ 136b**
+**Marktzulage für bestimmte Gesundheitsberufe**
+(1) Im Gehaltsschema B2 gebührt - soweit im Folgenden nicht anderes bestimmt ist - den Bediensteten der Berufsfamilien „Pflege“ und „Medizinisch-Technischer Dienst/Hebammen“ eine Marktzulage gemäß Abs. 2.
+(2) Die Marktzulage beträgt monatlich
+- 1. in den Gehaltsbändern B 2/6 € 135,50
+- 2. in den Gehaltsbändern B 2/7 bis B 2/8 € 150,00
+- 3. in den Gehaltsbändern B 2/9 bis B 2/10 € 420,00
+- 4. in den Gehaltsbändern B 2/11 bis B 2/14 € 300,00
+(3) Soweit in diesem Gesetz Ansprüche nach dem Monatsbezug zu bemessen sind, ist die Marktzulage nur für die Sonderzahlung (§ 80) und die Bezugsfortzahlung bei Dienstverhinderung (§ 88) zu berücksichtigen.
+(4) Bei der Ermittlung der Grundvergütung für die Bemessung einer Überstundenvergütung (§ 92), einer Sonn- und Feiertagsvergütung (§ 93) oder einer Treueprämie (§ 103) ist die Marktzulage nicht zu berücksichtigen.
+(5) Die Marktzulage gemäß Abs. 2 gebührt in aliquotem Ausmaß und bei einem Beschäftigungsausmaß von mindestens 20 Wochenstunden. Abweichend davon gebührt die Marktzulage aliquot, wenn ein Anspruch auf Teilzeitbeschäftigung nach dem Bgld. MVKG, Herabsetzung der regelmäßigen Wochenarbeitszeit zur Betreuung eines Kindes (§ 49), Pflegeteilzeit (§ 52) oder Wiedereingliederungsteilzeit (§ 53) besteht.
+(6) Der auf die Fortführung der Erhöhung des Entgelts von Pflege- und Betreuungspersonal im Sinne des § 3 Entgelterhöhungs-Zweckzuschussgesetz - EEZG, BGBl. I Nr. 104/2022, in der Fassung des Bundesgesetzes BGBl. I Nr. 13/2023, entfallende Anteil der Marktzulage ist gegenüber begünstigten Personen gesondert auszuweisen.
+
+## § 136c
+<!-- {"label":"§ 136c","id":"LBG40026586","since":"2024-01-01","amended_by":"LGBl. Nr. 34/2024"} -->
+
+**§ 136c**
+**Erfahrungszulage für bestimmte Pflegeassistenzberufe**
+(1) Im Gehaltsschema B2 gebührt - soweit im Folgenden nicht anderes bestimmt ist - Bediensteten der Modellfunktion „Assistenzberufe der Pflege“ eine Zulage gemäß Abs. 2.
+(2) Hat die oder der Bedienstete die Gehaltsstufe 11 im Gehaltsband B 2/6 oder B 2/7 erreicht, gebührt ihr oder ihm eine Zulage in Höhe von 120,00 Euro monatlich mit Wirksamkeit des der Vollendung der Verweildauer folgenden Monatsersten.
+(3) Soweit in diesem Gesetz Ansprüche nach dem Monatsbezug zu bemessen sind, ist diese Zulage nur für die Sonderzahlung (§ 80) und die Bezugsfortzahlung bei Dienstverhinderung (§ 88) zu berücksichtigen.
+(4) Bei der Ermittlung der Grundvergütung für die Bemessung einer Überstundenvergütung (§ 92), einer Sonn- und Feiertagsvergütung (§ 93) oder einer Treueprämie (§ 103) ist diese Zulage nicht zu berücksichtigen.
+(5) Die Zulage gemäß Abs. 2 gebührt in aliquotem Ausmaß und bei einem Beschäftigungsausmaß von mindestens 20 Wochenstunden. Abweichend davon gebührt die Zulage aufgrund des Dienstalters aliquot, wenn ein Anspruch auf Teilzeitbeschäftigung nach dem Bgld. MVKG, Herabsetzung der regelmäßigen Wochenarbeitszeit zur Betreuung eines Kindes (§ 49), Pflegeteilzeit (§ 52) oder Wiedereingliederungsteilzeit (§ 53) besteht.
+
+## § 136d
+<!-- {"label":"§ 136d","id":"LBG40026587","since":"2024-01-01","amended_by":"LGBl. Nr. 34/2024"} -->
+
+**§ 136d**
+**Leitungszulage für bestimmte Gesundheitsberufe**
+(1) Im Gehaltsschema B2 gebührt - soweit im Folgenden nicht anderes bestimmt ist - Bediensteten der Modellfunktionen „Mittleres und Basales Pflegemanagement“ sowie „Leitung Gehobener Medizinisch-Technischer Dienst/Leitung Hebammen“ eine Leitungszulage gemäß Abs. 2.
+(2) Die Leitungszulage beträgt monatlich
+- 1. für Leitungen € 300,00
+- 2. für Stellvertretungen € 150,00
+(3) Soweit in diesem Gesetz Ansprüche nach dem Monatsbezug zu bemessen sind, ist die Leitungszulage nur für die Sonderzahlung (§ 80) und die Bezugsfortzahlung bei Dienstverhinderung (§ 88) zu berücksichtigen.
+(4) Bei der Ermittlung der Grundvergütung für die Bemessung einer Überstundenvergütung (§ 92), einer Sonn- und Feiertagsvergütung (§ 93) oder einer Treueprämie (§ 103) ist die Leitungszulage nicht zu berücksichtigen.
+(5) Die Leitungszulage gemäß Abs. 2 gebührt in aliquotem Ausmaß und bei einem Beschäftigungsausmaß von mindestens 20 Wochenstunden. Abweichend davon gebührt die Leitungszulage aliquot, wenn ein Anspruch auf Teilzeitbeschäftigung nach dem Bgld. MVKG, Herabsetzung der regelmäßigen Wochenarbeitszeit zur Betreuung eines Kindes (§ 49), Pflegeteilzeit (§ 52) oder Wiedereingliederungsteilzeit (§ 53) besteht.
+
 ## § 137
 <!-- {"label":"§ 137","id":"LBG40021884","since":"2020-01-01"} -->
 
