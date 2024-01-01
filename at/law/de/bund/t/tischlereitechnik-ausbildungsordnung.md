@@ -383,6 +383,245 @@ Die Fachkraft im Beruf Tischlereitechnik wählt im Rahmen der rechtlichen und be
 | 7.4.3 Werkstücke auf- bzw. zusammenbauen, positionieren, montieren und bei Bedarf sichern unter Beachtung bezugnehmender Normen und Rechtsvorschriften und Verankerungen. | x | x | x |
 (10) Bei der Vermittlung sämtlicher Berufsbildpositionen ist den Bestimmungen des Kinder- und Jugendlichen-Beschäftigungsgesetzes 1987 (KJBG), BGBl. Nr. 599/1987, in der jeweils geltenden Fassung, und der Verordnung über Beschäftigungsverbote und -beschränkungen für Jugendliche (KJBG-VO), BGBl. II Nr. 436/1998, in der jeweils geltenden Fassung, zu entsprechen.
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR40246814","since":"2024-01-01"} -->
+
+**Lehrabschlussprüfung**
+**Allgemeine Bestimmungen**
+§ 4. (1) Die Lehrabschlussprüfung gliedert sich in eine theoretische und praktische Prüfung.
+(2) Die theoretische Prüfung ist vor der praktischen Prüfung abzuhalten.
+(3) Die theoretische Prüfung entfällt, wenn die zur Lehrabschlussprüfung antretende Person die letzte Klasse der fachlichen Berufsschule positiv absolviert oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
+(4) Die Aufgaben der Lehrabschlussprüfung haben nach Umfang und Niveau deren Zweck und den Anforderungen der Berufspraxis zu entsprechen.
+(5) Die Verwendung von Rechenbehelfen ist zulässig.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40246815","since":"2024-01-01"} -->
+
+**Theoretische Prüfung**
+§ 5. Die Prüfung besteht aus den Gegenständen Grundlagen der Tischlerei, Angewandte Mathematik sowie Fachzeichnen und hat schriftlich zu erfolgen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40246816","since":"2024-01-01"} -->
+
+**Grundlagen der Tischlerei**
+§ 6. (1) Die zur Lehrabschlussprüfung antretende Person hat kompetenzorientierte Aufgaben aus sämtlichen nachfolgenden Bereichen zu bearbeiten:
+- 1. Werk- und Hilfsstoffe,
+- 2. lösbare und unlösbare Verbindungen,
+- 3. Materialbearbeitung, Oberflächenveredelung und Reparatur,
+- 4. Abstimmung, Zusammenbau und Montage,
+- 5. Funktionen und Konstruktionen,
+- 6. Qualitätskontrollen und Qualitätssicherung,
+- 7. Sicherheit und Umweltschutz,
+- 8. Maschinen und Anlagen,
+- 9. Branchensoftware, CAD/CAM.
+(2) Für die Bewertung sind folgende Kriterien maßgebend:
+- 1. fachliche Richtigkeit,
+- 2. Vollständigkeit der Aufgabenlösung.
+(3) Die Aufgaben sind so zu konzipieren, dass sie im Regelfall in 105 Minuten bearbeitet werden können. Die Prüfung ist nach 120 Minuten zu beenden.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40246817","since":"2024-01-01"} -->
+
+**Angewandte Mathematik**
+§ 7. (1) Die zur Lehrabschlussprüfung antretende Person hat kompetenzorientierte Aufgaben aus sämtlichen nachfolgenden Bereichen zu bearbeiten:
+- 1. Zeit- und Materialberechnungen (zB Mischungsverhältnis, Zuschnitt, Verschnittsätze),
+- 2. grundlegende Berechnungen aus der Maschinenkunde (zB Schnittgeschwindigkeit, Drehzahl).
+(2) Für die Bewertung sind folgende Kriterien maßgebend:
+- 1. fachliche Richtigkeit,
+- 2. Vollständigkeit der Aufgabenlösung.
+(3) Die Aufgaben sind so zu konzipieren, dass sie im Regelfall in 75 Minuten bearbeitet werden können. Die Prüfung ist nach 90 Minuten zu beenden.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40246818","since":"2024-01-01"} -->
+
+**Fachzeichnen**
+§ 8. (1) Die Prüfung hat die Anfertigung einer Detailskizze sowie einer fertigungsgerechten CAD- Zeichnung nach vorgegebenen Angaben und unter Berücksichtigung der Schwerpunktausbildung zu umfassen.
+(2) Für die Bewertung sind folgende Kriterien maßgebend:
+- 1. fachliche Richtigkeit
+- 2. Vollständigkeit
+(3) Die Aufgaben sind so zu konzipieren, dass sie im Regelfall in 120 Minuten bearbeitet werden können. Die Prüfung ist nach 140 Minuten zu beenden.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40246819","since":"2024-01-01"} -->
+
+**Praktische Prüfung**
+§ 9. Die praktische Prüfung gliedert sich in die Gegenstände Prüfarbeit, Tischlereitechnik und Fachgespräch.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40246820","since":"2024-01-01"} -->
+
+**Gegenstand Prüfarbeit**
+§ 10. Nach Wahl der zur Lehrabschlussprüfung antretenden Person, kann die Prüfarbeit in Form einer praktischen Aufgabe am Prüfungsort (§ 11) oder mit Zustimmung des Lehrbetriebes in Form eines Abschlussprojektes (§ 12) abgelegt werden. Die Bekanntgabe der Wahl der Form der Prüfarbeit hat mit der Anmeldung zur Lehrabschlussprüfung zu erfolgen.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40246821","since":"2024-01-01"} -->
+
+**Praktische Aufgabe**
+§ 11. (1) Die praktische Aufgabe besteht aus dem praktischen Teil gemäß den nachstehenden Absätzen und der Präsentation gemäß § 13. Die praktische Aufgabe ist mit einer Gesamtnote zu bewerten.
+(2) Der praktische Prüfungsteil umfasst die Durchführung eines Arbeitsauftrages, der nach Vorgabe der Prüfungskommission die Erstellung eines Werkstückes beinhaltet.
+(3) Dabei hat die zur Lehrabschlussprüfung antretende Person unter Berücksichtigung der Schwerpunktausbildung nachfolgende Kompetenzen nachzuweisen.
+- 1. Arbeitsvorbereitung, Planen und Zeichnen
+- Die zur Lehrabschlussprüfung antretende Person hat
+  - a) Informationen zur Durchführung von Arbeiten aus Auftragsunterlagen, zB technischen Zeichnungen, zu ermitteln und
+  - b) die Vollständigkeit von Auftragsunterlagen oder technischen Zeichnungen zu beurteilen.
+- 2. Arbeitsausführung und Qualitätskontrolle
+- Die zur Lehrabschlussprüfung antretende Person hat
+  - a) den Materialbedarf zu ermitteln,
+  - b) die Verwendbarkeit bzw. Einsatzbereitschaft von Materialien, Werkzeugen, Geräten, Maschinen oder Anlagen zu beurteilen und diese vorzubereiten (zB Rüsten, Anlagenparameter setzen),
+  - c) Maschinen bzw. Anlagen zur Materialbearbeitung zu bedienen,
+  - d) Werkstücke zu bearbeiten und lösbare oder unlösbare Verbindungen herzustellen,
+  - e) Oberflächen zu bearbeiten oder vor äußeren Einflüssen zu schützen,
+  - f) Werkstücke auf- oder zusammenzubauen und
+  - g) Qualitätskontrollen durchzuführen.
+(4) Außerdem hat die zur Lehrabschlussprüfung antretende Person nach Wahl der Prüfungskommission aus jedem der nachfolgenden schwerpunktspezifischen Kompetenzbereiche zumindest eine Kompetenz nachzuweisen.
+- 1. Schwerpunkt Planung
+- Die zur Lehrabschlussprüfung antretende Person hat
+  - a) Stücklisten zu erstellen oder Zuschnitte zu optimieren,
+  - b) Beschläge auszuwählen, einzupassen und einzubauen,
+  - c) unterschiedliche Anschlagarten herzustellen (zB aufschlagende, innenliegende oder überfälzte) und
+  - d) Furniere fachgerecht zu verarbeiten (zB verkleben, zusammensetzen, aufleimen, pressen).
+- 2. Schwerpunkt Produktion
+- Die zur Lehrabschlussprüfung antretende Person hat
+  - a) Stücklisten zu erstellen oder Zuschnitte zu optimieren,
+  - b) Beschläge auszuwählen, einzupassen und einzubauen,
+  - c) unterschiedliche Anschlagarten herzustellen (zB aufschlagende, innenliegende oder überfälzte) und
+  - d) Furniere fachgerecht zu verarbeiten (zB verkleben, zusammensetzen, aufleimen, pressen).
+- 3. Schwerpunkt Modell- und Formenbau
+- Die zur Lehrabschlussprüfung antretende Person hat
+  - a) Modelle herzustellen,
+  - b) Modell-Vorrichtungen anzufertigen,
+  - c) Modelle auszufertigen und nachzubearbeiten,
+  - d) Kernkästen, Schablonen, Werkzeuge oder Formen herzustellen,
+  - e) abgenützte Modelle zu revitalisieren.
+(5) Für die Bewertung des praktischen Prüfungsteils sind folgende Kriterien maßgebend:
+- 1. fachliche Richtigkeit (zB Maßhaltigkeit, Winkeligkeit, Ebenheit, Oberflächengestaltung, fachgerechter Zusammenbau),
+- 2. fachgerechtes Handhaben der richtigen Werkzeuge, Geräte, Maschinen oder Anlagen,
+- 3. Praxistauglichkeit (zB Funktion, Qualität, optischer Gesamteindruck).
+(6) Der Arbeitsauftrag für den praktischen Prüfungsteil ist von der Prüfungskommission so zu konzipieren, dass er in vier Stunden bearbeitet werden kann. Er ist nach sechs Stunden zu beenden.
+
+## § 12
+<!-- {"label":"§ 12","id":"NOR40246822","since":"2024-01-01"} -->
+
+**Abschlussprojekt**
+§ 12. (1) Das Abschlussprojekt besteht aus dem praktischen Teil gemäß den nachstehenden Absätzen und der Präsentation gemäß § 13. Das Abschlussprojekt ist mit einer Gesamtnote zu bewerten.
+(2) Der praktische Teil umfasst die Planung und Erstellung eines Werkstückes inklusive deren Dokumentation mit praxisgerechten Projektunterlagen.
+(3) Der Lehrlingsstelle sind vor der Durchführung des Abschlussprojektes die Beschreibung des zu erstellenden Werkstückes und weitere zugehörige Unterlagen (insb. digital erstellte Pläne) einschließlich der geplanten Arbeitsdauer vorzulegen. Die Lehrlingsstelle hat die Informationen mit Experten / Expertinnen aus den Prüfungskommissionen zu erörtern, die zur Lehrabschlussprüfung antretende Person gegebenenfalls hinsichtlich der Gestaltung des Werkstückes zu beraten und das Abschlussprojekt freizugeben. Falls klar ersichtlich ist, dass eine Aufgabenstellung nicht für die Zwecke der Leistungsfeststellung ausreicht, kann die Lehrlingsstelle die Aufgabenstellung ablehnen.
+(4) Die Ausführung des Abschlussprojekts findet in der Regel in betrieblichen Räumlichkeiten des Lehrbetriebes statt, wobei die Prüfungsstelle den Prüfungsort festlegt, und hat jedenfalls für einen Teil der Arbeitsdauer unter Aufsicht der Prüfungskommission zu erfolgen. Für die Beurteilung gelten die Kriterien gemäß §11 Abs. 5.
+
+## § 13
+<!-- {"label":"§ 13","id":"NOR40246833","since":"2024-01-01"} -->
+
+**Präsentation**
+§13. (1) Die Präsentation ist vor der gesamten Prüfungskommission durchzuführen. Dabei hat die zur Lehrabschlussprüfung antretende Person nach Wahl der Prüfungskommission eine Zielgruppe (zB Kolleginnen/Kollegen, Auftraggeberin/Auftraggeberinnen) über das erstellte Werkstück zu beraten (zB bezüglich fachgerechter Pflege, Werkstoffwahl, Ausgestaltung und Funktionen). Im Anschluss daran hat die Prüfungskommission die Möglichkeit, weiterführende Fragen zu stellen.
+(2) Für die Bewertung der Präsentation sind folgende Kriterien maßgebend:
+- 1. Fachliche Richtigkeit und Praxistauglichkeit,
+- 2. anforderungsgerechte und zielgruppengerechte Präsentation,
+- 3. professionelle Gesprächsführung.
+(3) Die Präsentation inklusive weiterführender Fragen soll für jede zur Lehrabschlussprüfung antretende Person mindestens fünf Minuten dauern. Sie ist nach zehn Minuten zu beenden. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung der zur Lehrabschlussprüfung antretenden Person nicht möglich ist.
+
+## § 14
+<!-- {"label":"§ 14","id":"NOR40246823","since":"2024-01-01"} -->
+
+**Gegenstand Tischlereitechnik**
+§ 14. Die Prüfung ist entsprechend der Schwerpunktausbildung nach Angabe der Prüfungskommission in der Form von betrieblichen Arbeitsaufträgen durchzuführen.
+
+## § 15
+<!-- {"label":"§ 15","id":"NOR40246824","since":"2024-01-01"} -->
+
+**Gegenstand Tischlereitechnik – Schwerpunkt Planung**
+§ 15. (1) Die Prüfung dieses Gegenstandes im Schwerpunkt Planung besteht aus einem praktischen und einem mündlichen Teil. Der Gegenstand Tischlereitechnik ist mit einer Gesamtnote zu bewerten.
+(2) Dabei hat die zur Lehrabschlussprüfung antretende Person nachfolgende Kompetenzen in Form der Bearbeitung eines betrieblichen Arbeitsauftrags nachzuweisen:
+Die zur Lehrabschlussprüfung antretende Person hat
+- 1. Einrichtungen oder Möbel unterschiedlicher Räume zu planen, mit vorhandenen Einrichtungsgegenständen abzustimmen und Handskizzen von Einrichtungssituationen zu zeichnen,
+- 2. Planungen zwei- oder dreidimensional darzustellen und an unterschiedliche Zielgruppen anzupassen,
+- 3. Unterlagen für die Fertigung und Kalkulation zu erstellen (zB fertigungsgerechte Konstruktionszeichnungen, Stücklisten, Bestelllisten oder Optimierungen von Zuschnitten),
+- 4. Beschreibungen von anzubietenden Leistungen zu erstellen oder Zeit- und Materialabschätzungen durchzuführen.
+(3) Für die Bewertung der Prüfung sind folgende Kriterien maßgebend:
+- 1. anforderungsgerechte Umsetzung,
+- 2. fachliche Richtigkeit und Praxistauglichkeit.
+(4) Die Aufgaben im praktischen Teil sind von der Prüfungskommission so zu konzipieren, dass sie in 120 Minuten bearbeitet werden können. Der praktische Teil der Prüfung ist nach 180 Minuten zu beenden.
+(5) Im Rahmen des mündlichen Teils sind die erarbeiteten Inhalte vor der gesamten Prüfungskommission zu präsentieren. Im Anschluss daran hat die Prüfungskommission die Möglichkeit, Fragen zur weitergehenden Bearbeitung der Inhalte zu stellen.
+(6) Für die Bewertung des mündlichen Teils sind folgende Kriterien maßgebend:
+- 1. fachgerechte Präsentation und
+- 2. professionelle Gesprächsführung.
+(7) Der mündliche Prüfungsteil soll für jede zur Lehrabschlussprüfung antretende Person zumindest zehn Minuten dauern. Er ist nach 15 Minuten zu beenden. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung der zur Lehrabschlussprüfung antretenden Person nicht möglich ist.
+
+## § 16
+<!-- {"label":"§ 16","id":"NOR40246825","since":"2024-01-01"} -->
+
+**Gegenstand Tischlereitechnik – Schwerpunkt Produktion**
+§ 16. (1) Bei der Prüfung dieses Gegenstandes im Schwerpunkt Produktion hat die zur Lehrabschlussprüfung antretende Person nachfolgende Kompetenzen in Form der Bearbeitung eines betrieblichen Arbeitsauftrags nachzuweisen:
+Die zur Lehrabschlussprüfung antretende Person hat
+- 1. fertigungsgerechte Zeichnungen (zB Schnitte) von Möbeln oder Bauelementen unter Einsatz branchenspezifischer Konstruktionssoftware (CAD) zu erstellen,
+- 2. Zeichnungen abzuleiten und Programme für Maschinen bzw. Anlagen zu erstellen,
+- 3. Werkzeuge zu vermessen,
+- 4. Maschinen bzw. Anlagen zu bedienen,
+- 5. Arbeitsabläufe von Maschinen bzw. Anlagen zu überwachen oder zu steuern,
+- 6. Maschinen bzw. Anlagen zu warten oder einfache Instandhaltungsarbeiten durchzuführen.
+(2) Für die Bewertung der Prüfung sind folgende Kriterien maßgebend:
+- 1. anforderungsgerechte Umsetzung,
+- 2. fachliche Richtigkeit und Praxistauglichkeit.
+(3) Die Aufgaben sind von der Prüfungskommission so zu konzipieren, dass sie in 120 Minuten bearbeitet werden können. Die Prüfung ist nach 180 Minuten zu beenden.
+
+## § 17
+<!-- {"label":"§ 17","id":"NOR40246826","since":"2024-01-01"} -->
+
+**Gegenstand Tischlereitechnik – Schwerpunkt Modell- und Formenbau**
+§ 17. (1) Die Prüfung dieses Gegenstandes im Schwerpunkt Modell- und Formenbau besteht aus einem praktischen und einem mündlichen Teil. Der Gegenstand Tischlereitechnik ist mit einer Gesamtnote zu bewerten.
+(2) Dabei hat die zur Lehrabschlussprüfung antretende Person nachfolgende Kompetenzen in Form der Bearbeitung eines betrieblichen Arbeitsauftrags nachzuweisen:
+Die zur Lehrabschlussprüfung antretende Person hat
+- 1. Formen zu konstruieren, Teilungen, Schnitte und Trennebenen festzulegen und Formschrägen und Wanddicken zu definieren,
+- 2. Konstruktionen auf ihre Umsetzbarkeit zu prüfen (zB Hinterschnitte erkennen, Formschrägen und Wanddicken kontrollieren),
+- 3. Vorgaben für die Überleitung von Zeichnungen in Produktionsdatensätze zu definieren und Zeichnungen zu skalieren,
+- 4. Zeichnungen und Pläne fachgerecht zu plotten oder in ein offenes Format zu konvertieren.
+(3) Für die Bewertung der Prüfung sind folgende Kriterien maßgebend:
+- 1. anforderungsgerechte Umsetzung,
+- 2. fachliche Richtigkeit und Praxistauglichkeit.
+(4) Die Aufgaben im praktischen Teil sind von der Prüfungskommission so zu konzipieren, dass sie in 120 Minuten bearbeitet werden können. Der praktische Teil der Prüfung ist nach 180 Minuten zu beenden.
+(5) Im Rahmen des mündlichen Teils sind die erarbeiteten Inhalte vor der gesamten Prüfungskommission zu präsentieren. Im Anschluss daran hat die Prüfungskommission die Möglichkeit, Fragen zur weitergehenden Bearbeitung der Inhalte zu stellen.
+(6) Für die Bewertung der Prüfung sind folgende Kriterien maßgebend:
+- 1. anforderungsgerechte Umsetzung,
+- 2. fachliche Richtigkeit und Praxistauglichkeit.
+(7) Der mündliche Prüfungsteil soll für jede zur Lehrabschlussprüfung antretende Person zumindest zehn Minuten dauern. Er ist nach 15 Minuten zu beenden. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung der zur Lehrabschlussprüfung antretenden Person nicht möglich ist.
+
+## § 18
+<!-- {"label":"§ 18","id":"NOR40246827","since":"2024-01-01"} -->
+
+**Gegenstand Fachgespräch**
+§ 18. (1) Das Fachgespräch ist vor der gesamten Prüfungskommission abzulegen.
+(2) Im Fachgespräch ist im Rahmen eines Gesprächs, das sich auf konkrete Situationen aus dem beruflichen Alltag bezieht, die berufliche Kompetenz der zur Lehrabschlussprüfung antretenden Person festzustellen. Dabei sind die Besonderheiten des Lehrberufs und die jeweilige Schwerpunktausbildung der zur Lehrabschlussprüfung antretenden Person zu berücksichtigen. Inhalte zur Qualitätssicherung, Sicherheit und Umweltschutz sind miteinzubeziehen.
+(3) Für die Bewertung sind folgende Kriterien maßgebend:
+- 1. fachliche Richtigkeit und Praxistauglichkeit,
+- 2. professionelle Gesprächsführung.
+(4) Die Dauer des Fachgespräches beträgt für jede zur Lehrabschlussprüfung antretende Person mindestens 25 und maximal 30 Minuten. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung der zur Lehrabschlussprüfung antretenden Person nicht möglich ist.
+
+## § 19
+<!-- {"label":"§ 19","id":"NOR40246828","since":"2024-01-01"} -->
+
+**Wiederholungsprüfung**
+§ 19. (1) Die Lehrabschlussprüfung kann wiederholt werden.
+(2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungsgegenstände zu prüfen.
+
+## § 20
+<!-- {"label":"§ 20","id":"NOR40246829","since":"2024-01-01"} -->
+
+**Eingeschränkte Zusatzprüfung**
+§ 20. Nach erfolgreich abgelegter Lehrabschlussprüfung in den Lehrberufen Tischlerei, Zimmerei und Zimmereitechnik kann gemäß § 27 Abs. 2 Berufsausbildungsgesetzes (BAG), BGBl. Nr. 142/1969, in der jeweils geltenden Fassung, eine eingeschränkte Zusatzprüfung im Lehrberuf Tischlereitechnik – Schwerpunkt Planung oder Schwerpunkt Produktion abgelegt werden. Diese erstreckt sich auf die Gegenstände Tischlereitechnik – Schwerpunkt Planung oder Schwerpunkt Produktion und Fachgespräch. Für die Durchführung der eingeschränkten Zusatzprüfung gelten die Bestimmungen der Lehrabschlussprüfung gemäß den §§ 14 bis 19.
+
+## § 21
+<!-- {"label":"§ 21","id":"NOR40246830","since":"2024-01-01"} -->
+
+**Ablegung der Teilprüfung über den Fachbereich der Berufsreifeprüfung anlässlich der Lehrabschlussprüfung**
+§ 21. (1) Gemäß § 4 Abs. 3 Berufsreifeprüfungsgesetz – BRPG, BGBl. I Nr. 68/1997, in der jeweils geltenden Fassung, in Verbindung mit § 22a Abs. 1 des Berufsausbildungsgesetzes kann anlässlich der erfolgreichen Ablegung der Lehrabschlussprüfung für einen Lehrberuf mit vierjähriger Ausbildungszeit zur Teilprüfung über den Fachbereich der Berufsreifeprüfung angetreten werden.
+(2) Die Teilprüfung über den Fachbereich der Berufsreifeprüfung besteht gemäß § 3 Abs. 1 Z 4 des Bundesgesetzes über die Berufsreifeprüfung aus einer schriftlichen Klausurarbeit und einer mündlichen Prüfung. Sie ist mit einer Note zu beurteilen.
+(3) Die Klausurarbeit ist fünfstündig. Das Thema muss aus dem Berufsfeld, einschließlich des fachlichen Umfelds, der zur Lehrabschlussprüfung antretenden Person stammen.
+(4) Die mündliche Prüfung ist in Form einer Auseinandersetzung mit der Klausurarbeit unter Einschluss des fachlichen Umfelds auf höherem Niveau durchzuführen. Sie hat vor der gesamten Prüfungskommission stattzufinden.
+(5) Die Prüfungskommission für die Teilprüfung über den Fachbereich der Berufsreifeprüfung anlässlich der Lehrabschlussprüfung eines Lehrberufes mit vierjähriger Ausbildungszeit besteht aus einem/einer fachkundigen Experten/Expertin gemäß § 8a des Bundesgesetzes über die Berufsreifeprüfung als Vorsitzenden/Vorsitzender und zwei Beisitzerinnen/Beisitzern der Lehrabschlussprüfungskommission, die für die Durchführung der Prüfung und die Beurteilung der Leistungen als Prüfer/Prüferinnen im Sinne des § 8a des Bundesgesetzes über die Berufsreifeprüfung fungieren.
+(6) Die Lehrlingsstelle hat spätestens drei Monate vor dem voraussichtlichen Prüfungstermin der Bildungsdirektion gegenüber, die für die Vorsitzführung in Aussicht genommene Person vorzuschlagen und den in Aussicht genommenen Prüfungstermin bekannt zu geben. Die Lehrlingsstelle hat gemeinsam mit dem/der Vorsitzenden unverzüglich, längstens jedoch binnen vier Wochen nach dessen Bestellung die konkreten Prüfungstermine festzulegen.
+(7) Gleichzeitig mit dem Vorschlag des/der für die Vorsitzführung in Aussicht genommenen fachkundigen Experten/Expertin sind der Bildungsdirektion die Aufgabenstellungen der schriftlichen Klausurarbeiten zu übermitteln. Die Aufgabenstellungen der mündlichen Prüfung sind dem/der Vorsitzenden spätestens am Prüfungstag vor Beginn der Prüfung zur Genehmigung vorzulegen.
+(8) Die Beurteilung der Prüfung gemäß Abs. 2 erfolgt durch die Prüfer/Prüferinnen im Einvernehmen mit dem/der Vorsitzenden. Im Zweifel gibt die Stimme des/der Vorsitzenden den Ausschlag.
+(9) Die Prüfung gemäß Abs. 2 kann anlässlich der Lehrabschlussprüfung nicht wiederholt werden. Bei Nichtbestehen erfolgt die Zulassung zur Berufsreifeprüfung nach den Bestimmungen des Bundesgesetzes über die Berufsreifeprüfung.
+
 ## § 22
 <!-- {"label":"§ 22","id":"NOR40246831","since":"2022-09-01"} -->
 
