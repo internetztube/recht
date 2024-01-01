@@ -63,13 +63,13 @@ language_status: "official"
 (2) Die Abgabe beträgt 0,05 Euro je kg.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40043731","since":"2003-08-21"} -->
+<!-- {"label":"§ 6","id":"NOR40258757","since":"2024-01-01","amended_by":"BGBl. I Nr. 201/2023"} -->
 
 **Erhebung der Abgabe**
 § 6. (1) Der Abgabenschuldner gemäß § 4 hat bis zum 15. des auf den Kalendermonat zweitfolgenden Monats (Fälligkeitstag) die Abgabe für die im Kalendermonat gelieferte oder verbrauchte Menge an Kohle selbst zu berechnen und zu entrichten. Beträge unter 50 Euro sind nicht zu entrichten.
 (2) Zum letzten Fälligkeitstag für jedes Kalenderjahr sind Abweichungen der selbst berechneten bzw. entrichteten Beträge von der tatsächlichen Jahresabgabenschuld auszugleichen. Abgabenschuldner, die den Gewinn gemäß § 2 Abs. 5 des Einkommensteuergesetzes 1988 oder gemäß § 7 Abs. 5 des Körperschaftsteuergesetzes 1988 nach einem vom Kalenderjahr abweichenden Wirtschaftsjahr ermitteln, können den Ausgleich am ersten auf den Bilanzstichtag folgenden Fälligkeitstag vornehmen.
 (3) Wird die Abgabe nicht oder in offensichtlich unrichtiger Höhe entrichtet, dann hat das Finanzamt die Abgabe festzusetzen. Die festgesetzte Abgabe hat die in Abs. 1 genannte Fälligkeit.
-(4) Der Abgabenschuldner wird nach Ablauf des Kalenderjahres (Wirtschaftsjahres) zur Abgabe veranlagt. Bis zum 31. März eines jeden Jahres hat der Abgabenschuldner dem Finanzamt eine Jahresabgabenerklärung für das vorangegangene Jahr zu übermitteln. In diese sind die Gesamtmenge der im vergangenen Jahr gelieferten bzw. verbrauchten Menge an Kohle aufzunehmen.
+(4) Der Abgabenschuldner wird nach Ablauf des Kalenderjahres (Wirtschaftsjahres) zur Abgabe veranlagt. Bis zum 30. Juni eines jeden Jahres hat der Abgabenschuldner dem Finanzamt eine Jahresabgabenerklärung für das vorangegangene Jahr zu übermitteln. In diese sind die Gesamtmenge der im vergangenen Jahr gelieferten bzw. verbrauchten Menge an Kohle aufzunehmen.
 (5) Die Erhebung der Abgabe obliegt dem für die Erhebung der Umsatzsteuer des Abgabenschuldners zuständigen Finanzamt.
 
 ## § 7
@@ -79,10 +79,11 @@ language_status: "official"
 § 7. Der Abgabenschuldner gemäß § 4 ist verpflichtet, Aufzeichnungen zu führen, aus denen sich die gelieferte bzw. verbrauchte Menge an Kohle ergibt.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40043733","since":"2003-08-21"} -->
+<!-- {"label":"§ 8","id":"NOR40258758","since":"2024-01-01","amended_by":"BGBl. I Nr. 201/2023"} -->
 
 **In-Kraft-Treten**
-§ 8. Dieses Bundesgesetz ist auf Vorgänge nach dem 31. Dezember 2003 anzuwenden.
+§ 8. (1) Dieses Bundesgesetz ist auf Vorgänge nach dem 31. Dezember 2003 anzuwenden.
+(2) § 6 Abs. 4 in der Fassung des Bundesgesetzes BGBl. I Nr. 201/2023 tritt mit 1. Jänner 2024 in Kraft und ist erstmalig auf Abgabenerklärungen anzuwenden, die einen Veranlagungszeitraum betreffen, der nach dem 31. Dezember 2022 endet.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40043734","since":"2003-08-21"} -->
