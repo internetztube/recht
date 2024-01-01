@@ -2488,7 +2488,7 @@ Die Informationen gemäß Z 2 sind auch dem ESRB im Einklang mit Art. 15 der Ver
 - 2. der Anteilinhaber das depotführende Kreditinstitut beauftragt, den Gegenwert der zum Zeitpunkt der Erfüllung der Voraussetzungen gemäß Z 1 vorhandenen Anteile, oder die Anteile selbst, an ein Versicherungsunternehmen seiner Wahl als Einmalprämie für eine vom Anteilinhaber nachweislich abgeschlossene Pensionszusatzversicherung (§ 108b des Einkommensteuergesetzes 1988) zu überweisen.
 
 ## § 186
-<!-- {"label":"§ 186","id":"NOR40254753","since":"2023-07-22","amended_by":"BGBl. I Nr. 111/2023"} -->
+<!-- {"label":"§ 186","id":"NOR40254755","since":"2024-01-01","amended_by":"BGBl. I Nr. 111/2023"} -->
 
 **4. Teil**
 **Steuern**
@@ -2527,7 +2527,8 @@ durch Verordnung näher zu regeln.
 - 1. Auf Erträge, die Bewirtschaftungs- und Aufwertungsgewinnen im Sinne des § 14 Abs. 2 Z 1 und 2 des Immobilieninvestmentfondsgesetzes entsprechen, ist § 40 des Immobilieninvestmentfondsgesetzes sinngemäß anzuwenden.
   - 2. a) Die ausgeschütteten Erträge aus anderen Einkünften im Sinne des Einkommensteuergesetzes 1988 sind beim Anteilinhaber unabhängig von der Art der Einkünfteermittlung im Zeitpunkt des Zuflusses steuerpflichtige Einkünfte. Erfolgt keine tatsächliche Ausschüttung oder werden nicht sämtliche Erträge ausgeschüttet, gelten die nicht ausgeschütteten Erträge als in jenem Zeitpunkt ausgeschüttet, der auch für die ausschüttungsgleichen Erträge gemäß Abs. 2 Z 1 lit. b maßgeblich ist.
   - b) Die Ermittlung der anderen Einkünfte erfolgt nach den jeweiligen Bestimmungen des Einkommensteuergesetzes 1988, mit der Maßgabe, dass mit den Erträgen im Zusammenhang stehende Aufwendungen in Abzug gebracht werden können. Bei nicht in einem Betriebsvermögen gehaltenen Anteilscheinen gelten Erträge aus der Veräußerung von Wirtschaftsgütern, ausgenommen Wirtschaftsgüter im Sinne der §§ 27 und 30 des Einkommensteuergesetzes 1988, in einem Ausmaß von 30% als Einkünfte aus Spekulationsgeschäften gemäß § 31 des Einkommensteuergesetzes 1988. Dies gilt nicht, wenn die Anteilscheine oder Anteile von nicht mehr als 50 Anteilinhabern gehalten werden; diesfalls ist das Vorliegen von Spekulationsgeschäften gemäß § 31 des Einkommensteuergesetzes 1988 auf Ebene des einzelnen Anteilinhabers zu ermitteln.
-  - c) Sind die gemäß lit. b ermittelten Erträge positiv und betragen diese in Summe höchstens 10% der Einkünfte, die Einkünfte im Sinne des § 27 des Einkommensteuergesetzes 1988 darstellen, gelten die gemäß lit. b ermittelten Erträge als Einkünfte gemäß § 27 Abs. 2 des Einkommensteuergesetzes 1988.
+  - c) Sind die gemäß lit. b ermittelten Erträge positiv und betragen diese in Summe höchstens 20% der Einkünfte, die Einkünfte im Sinne des § 27 des Einkommensteuergesetzes 1988 darstellen, gelten die gemäß lit. b ermittelten Erträge als Einkünfte gemäß § 27 Abs. 2 des Einkommensteuergesetzes 1988 (Bagatellregelung).
+  - d) Die Bagatellregelung gemäß lit. c erfasst auch Einkünfte gemäß § 27 des Einkommensteuergesetzes 1988, die keinem besonderen Steuersatz gemäß § 27a Abs. 1 des Einkommensteuergesetzes 1988 unterliegen.
 - 3. Erträge, die keine Einkünfte gemäß § 27 des Einkommensteuergesetzes 1988 darstellen, sind in der Meldung gemäß Abs. 2 Z 2 aufzunehmen.
 (6) Erfolgt eine Ausschüttung, gelten für steuerliche Zwecke als ausgeschüttet:
 - 1. zunächst die laufenden und die in den Vorjahren erzielten Einkünfte im Sinne des § 27 des Einkommensteuergesetzes 1988,
