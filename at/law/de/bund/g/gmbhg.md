@@ -61,7 +61,7 @@ language_status: "official"
 (4) (Anm.: aufgehoben durch BGBl. I Nr. 120/2005)
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40161275","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
+<!-- {"label":"§ 6","id":"NOR40258368","since":"2024-01-01","amended_by":"BGBl. I Nr. 179/2023"} -->
 
 **§ 6.**
 (1) Stammkapital und Stammeinlage müssen auf einen in Euro bestimmten Nennbetrag lauten. Das Stammkapital muß mindestens 35 000 Euro erreichen und besteht aus den Stammeinlagen der einzelnen Gesellschafter, deren jede mindestens 70 Euro betragen muß.
@@ -103,7 +103,7 @@ language_status: "official"
 (3) Zugleich mit der Anmeldung haben die Geschäftsführer ihre Unterschrift vor dem Registergerichte zu zeichnen oder die Zeichnung in beglaubigter Form vorzulegen.
 
 ## § 9a
-<!-- {"label":"§ 9a","id":"NOR40192183","since":"2018-01-01","amended_by":"BGBl. I Nr. 40/2017"} -->
+<!-- {"label":"§ 9a","id":"NOR40258369","since":"2024-01-01","amended_by":"BGBl. I Nr. 179/2023"} -->
 
 **Vereinfachte Gründung**
 § 9a. (1) Eine Gesellschaft kann nach Maßgabe der Abs. 2 bis 8 vereinfacht gegründet werden, wenn es sich um eine Gesellschaft gemäß § 3 Abs. 2 handelt, deren einziger Gesellschafter eine natürliche Person und zugleich einziger Geschäftsführer ist, und wenn ein Kreditinstitut die in Abs. 6 und 7 genannten Leistungen erbringt.
@@ -116,7 +116,7 @@ language_status: "official"
 (8) Die gemäß Abs. 4, 5 und 7 übermittelten Dokumente gelten als Originalurkunden.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40248465","since":"2022-12-01","amended_by":"BGBl. I Nr. 186/2022"} -->
+<!-- {"label":"§ 10","id":"NOR40258370","since":"2024-01-01","amended_by":"BGBl. I Nr. 179/2023"} -->
 
 **§ 10.**
 (1) Auf jede bar zu leistende Stammeinlage muß mindestens ein Viertel, jedenfalls aber ein Betrag von 70 Euro eingezahlt sein; soweit auf eine Stammeinlage weniger als 70 Euro bar zu leisten sind, muß die Bareinlage voll eingezahlt sein. Auf die bar zu leistenden Einlagen müssen mindestens insgesamt 17 500 Euro eingezahlt sein; sind sie gemäß § 6a Abs. 2 bis 4 niedriger, müssen sie bar voll eingezahlt sein. Insofern auf eine Stammeinlage nach dem Gesellschaftsvertrag die Vergütung für übernommene Vermögensgegenstände angerechnet werden soll, muß die Leistung sofort im vollen Umfang bewirkt werden.
@@ -155,7 +155,7 @@ language_status: "official"
 - 2. die in § 6 Abs. 4 bezeichneten Bestimmungen.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR12023001","since":"1991-01-01","amended_by":"BGBl. Nr. 10/1991"} -->
+<!-- {"label":"§ 15","id":"NOR40258362","since":"2024-01-01","amended_by":"BGBl. I Nr. 178/2023"} -->
 
 **Zweiter Abschnitt.**
 **Die gesellschaftlichen Organe.**
@@ -163,6 +163,8 @@ language_status: "official"
 **Die Geschäftsführer. (Der Vorstand.)**
 **§ 15.**
 (1) Die Gesellschaft muß einen oder mehrere Geschäftsführer haben. Zu Geschäftsführern können nur physische, handlungsfähige Personen bestellt werden. Die Bestellung erfolgt durch Beschluß der Gesellschafter. Werden Gesellschafter zu Geschäftsführern bestellt, so kann dies auch im Gesellschaftsvertrage geschehen, jedoch nur für die Dauer ihres Gesellschaftsverhältnisses.
+(1a) Geschäftsführer darf nicht sein, wer von einem inländischen Gericht rechtskräftig zu einer mehr als sechsmonatigen Freiheitsstrafe verurteilt worden ist, sofern die Verurteilung ausschließlich oder auch wegen zumindest einer der folgenden strafbaren Handlungen erfolgt ist (Disqualifikation): Betrug (§ 146 StGB), Untreue (§ 153 StGB), Geschenkannahme durch Machthaber (§ 153a StGB), Förderungsmissbrauch (§ 153b StGB), Vorenthalten von Dienstnehmerbeiträgen zur Sozialversicherung (§ 153c StGB), Betrügerisches Anmelden zur Sozialversicherung oder Bauarbeiter-Urlaubs- und Abfertigungskasse (§ 153d StGB), Organisierte Schwarzarbeit (§ 153e StGB), Betrügerische Krida (§ 156 StGB), Schädigung fremder Gläubiger (§ 157 StGB), Begünstigung eines Gläubigers (§ 158 StGB), Grob fahrlässige Beeinträchtigung von Gläubigerinteressen (§ 159 StGB), Unvertretbare Darstellung wesentlicher Informationen über bestimmte Verbände (§ 163a StGB), Geldwäscherei (§ 165 StGB), Wettbewerbsbeschränkende Absprachen bei Vergabeverfahren (§ 168b StGB), Ausgabenseitiger Betrug zum Nachteil der finanziellen Interessen der Europäischen Union (§ 168f StGB), Missbräuchliche Verwendung von Mitteln und Vermögenswerten zum Nachteil der finanziellen Interessen der Europäischen Union (§ 168g StGB), Abgabenbetrug (§ 39 FinStrG) oder Grenzüberschreitender Umsatzsteuerbetrug (§ 40 FinStrG). Die Rechtsfolge der Disqualifikation endet drei Jahre nach Rechtskraft der Verurteilung.
+(1b) Abs. 1a gilt auch für eine derartige Verurteilung wegen einer vergleichbaren strafbaren Handlung durch ein ausländisches Gericht.
 (2) Wenn im Gesellschaftsvertrage sämtliche Gesellschafter zu Geschäftsführern bestellt sind, so gelten nur die der Gesellschaft bei Festsetzung dieser Bestimmung angehörenden Personen als die bestellten Geschäftsführer.
 (3) Im Gesellschaftsvertrag kann die Bestellung von Geschäftsführern durch den Bund, ein Land oder durch eine andere öffentlichrechtliche Körperschaft vorbehalten werden.
 
@@ -182,11 +184,12 @@ language_status: "official"
 (4) Die Bestimmungen der vorhergehenden Absätze finden keine Anwendung auf Geschäftsführer, die gemäß einer Festsetzung des Gesellschaftsvertrages vom Bund, einem Land oder einer anderen öffentlichrechtlichen Körperschaft bestellt worden sind.
 
 ## § 16a
-<!-- {"label":"§ 16a","id":"NOR12160325","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
+<!-- {"label":"§ 16a","id":"NOR40258363","since":"2024-01-01","amended_by":"BGBl. I Nr. 178/2023"} -->
 
 **Rücktritt der Geschäftsführer**
 § 16a. (1) Geschäftsführer können unbeschadet der Entschädigungsansprüche der Gesellschaft ihnen gegenüber aus bestehenden Verträgen ihren Rücktritt erklären; liegt ein wichtiger Grund hiefür vor, kann der Rücktritt mit sofortiger Wirkung erklärt werden, sonst wird der Rücktritt erst nach Ablauf von 14 Tagen wirksam.
 (2) Der Rücktritt ist gegenüber der Generalversammlung, wenn dies in der Tagesordnung angekündigt wurde, oder gegenüber allen Gesellschaftern zu erklären. Hievon sind allfällige Mitgeschäftsführer und, wenn ein Aufsichtsrat besteht, dessen Vorsitzender zu verständigen.
+(3) Ist oder wird ein Geschäftsführer nach § 15 Abs. 1a oder 1b disqualifiziert, so hat er unverzüglich seinen Rücktritt zu erklären; dieser wird nach Ablauf von 14 Tagen wirksam.
 
 ## § 17
 <!-- {"label":"§ 17","id":"NOR12039463","since":"1997-10-01","amended_by":"BGBl. I Nr. 114/1997"} -->
@@ -645,7 +648,7 @@ Zu den in den Z 1 und 2 genannten Geschäften kann der Gesellschaftsvertrag Betr
 (2) Der Anmeldung sind die Übernahmserklärungen in notarieller Ausfertigung oder in beglaubigter Abschrift beizuschließen.
 
 ## § 54
-<!-- {"label":"§ 54","id":"NOR40161278","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
+<!-- {"label":"§ 54","id":"NOR40258371","since":"2024-01-01","amended_by":"BGBl. I Nr. 179/2023"} -->
 
 **3. Titel.**
 **Herabsetzung des Stammkapitals.**
