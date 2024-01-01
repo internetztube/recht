@@ -13,38 +13,31 @@ language_status: "official"
 # Rezeptpflichtgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40153251","since":"2013-08-03","amended_by":"BGBl. I Nr. 162/2013"} -->
+<!-- {"label":"§ 1","id":"NOR40256725","since":"2024-01-01","amended_by":"BGBl. I Nr. 186/2023"} -->
 
-§ 1. (1) Der Bundesminister für Gesundheit und Frauen hat unter Bedachtnahme auf den jeweiligen Stand der medizinischen Wissenschaft durch Verordnung zu bestimmen, welche Arzneimittel auch bei bestimmungsgemäßem Gebrauch das Leben oder die Gesundheit von Menschen oder Tieren gefährden können, wenn sie ohne ärztliche, zahnärztliche oder tierärztliche Überwachung angewendet werden und welche deshalb nur auf Grund einer Verschreibung (Rezept) eines Arztes, Zahnarztes, Tierarztes, Dentisten oder persönlich an eine Hebamme oder einen Viehschneider abgegeben werden dürfen. Dabei ist vor allem auch zu beachten, dass vor dem Hintergrund des Informationsgehalts von Kennzeichnung und Gebrauchsinformation sowie der Beratungsfunktion von Arzt und Apotheker der Gebrauch von nicht verschreibungspflichtigen Arzneispezialitäten im Falle geringfügiger Beschwerden angezeigt sein kann, dies jedoch unter Berücksichtigung vor allem der notwendigen Behandlungsdauer sowie der besonderen Anforderungen im Hinblick auf bestimmte Verbrauchergruppen.
-(1a) Bei Tierarzneimitteln, die für zur Gewinnung von Lebensmitteln genutzte Tiere bestimmt sind, kann von der Pflicht der tierärztlichen Verschreibung und damit von der Aufnahme in die Verordnung nach Abs. 1 abgesehen werden, wenn
-- 1. sich die Verabreichung des Tierarzneimittels auf Formulierungen beschränkt, für deren Anwendung keine besonderen Kenntnisse oder Fertigkeiten erforderlich sind,
-- 2. das Tierarzneimittel auch bei unsachgemäßer Verabreichung kein mittelbares oder unmittelbares Risiko für das oder die behandelte/n Tier/e, für die das Mittel verabreichende Person oder für die Umwelt darstellt,
-- 3. die Fachinformation keine Warnhinweise in Bezug auf potenzielle schwerwiegende Nebenwirkungen enthält, die sich aus einer sachgemäßen Verwendung ergeben können,
-- 4. in der Vergangenheit weder über das Tierarzneimittel selbst noch über ein anderes Mittel mit demselben Wirkstoff häufig schwerwiegende Nebenwirkungen gemeldet wurden,
-- 5. die Fachinformation nicht auf Gegenanzeigen in Bezug auf andere Tierarzneimittel verweist, die üblicherweise verschreibungsfrei sind,
-- 6. das Tierarzneimittel keiner besonderen Lagerungsbedingungen bedarf,
-- 7. für die Sicherheit der Verbraucher auch bei unsachgemäßer Verwendung des Tierarzneimittels kein Risiko durch Rückstände in Lebensmitteln besteht, die von behandelten Tieren stammen, und
-- 8. auch kein Risiko für die Gesundheit von Mensch oder Tier durch die Ausbildung einer Allergie oder Resistenz gegenüber antimikrobiellen Mitteln oder Anthelminthika besteht, auch wenn die Tierarzneimittel, die diese Stoffe enthalten, unsachgemäß verwendet werden.
+§ 1. (1) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat unter Bedachtnahme auf den jeweiligen Stand der Wissenschaft durch Verordnung zu bestimmen, welche Arzneimittel und Tierarzneimittel auch bei bestimmungsgemäßem Gebrauch das Leben oder die Gesundheit von Menschen oder Tieren gefährden können, wenn sie ohne ärztliche, zahnärztliche oder tierärztliche Überwachung angewendet werden und welche deshalb nur auf Grund einer Verschreibung (Rezept) eines Arztes, Zahnarztes, Tierarztes, Dentisten oder persönlich an eine Hebamme oder einen Viehschneider abgegeben werden dürfen. Dabei ist vor allem auch zu beachten, dass vor dem Hintergrund des Informationsgehalts von Kennzeichnung und Gebrauchsinformation sowie der Beratungsfunktion von Arzt und Apotheker der Gebrauch von nicht verschreibungspflichtigen Arzneispezialitäten und Veterinärarzneispezialitäten im Falle geringfügiger Beschwerden angezeigt sein kann, dies jedoch unter Berücksichtigung vor allem der notwendigen Behandlungsdauer sowie der besonderen Anforderungen im Hinblick auf bestimmte Verbrauchergruppen.
+(Anm.: Abs. 1a aufgehoben durch Art. 13 Z 3, BGBl. I Nr. 186/2023)
 (2) An Hebammen dürfen solche Arzneimittel abgegeben werden, zu deren Bezug sie auf Grund einer Anforderung gemäß § 5 Abs. 5 Hebammengesetz, BGBl. Nr. 310/1994, berechtigt sind.
-(2a) An Viehschneider dürfen solche Arzneimittel abgegeben werden, die zur tierschutzgerechten Ausübung ihrer gewerberechtlichen Befugnisse notwendig sind.
-(3) Der Bundesminister für soziale Sicherheit und Generationen hat in einer Verordnung gemäß Abs. 1 auch festzulegen, in welchem Umfang die Arzneimittel der Verschreibungspflicht unterliegen.
+(2a) An Viehschneider dürfen solche Arzneimittel und Tierarzneimittel abgegeben werden, die zur tierschutzgerechten Ausübung ihrer gewerberechtlichen Befugnisse notwendig sind.
+(3) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat in einer Verordnung gemäß Abs. 1 auch festzulegen, in welchem Umfang die Arzneimittel und Tierarzneimittel der Verschreibungspflicht unterliegen.
 (3a) Wurde eine Änderung der Zulassung im Sinne einer Rezeptfreistellung gemäß § 24 Abs. 9 Arzneimittelgesetz bewilligt, so dürfen die dazu herangezogenen Daten signifikanter nichtklinischer oder klinischer Versuche für den Zeitraum von einem Jahr nach Rechtskraft des Bescheides nicht als Basis für die Änderung einer Verordnung gemäß Abs. 1 im Hinblick auf den betreffenden Wirkstoff herangezogen werden.
-(4) Arzneimittel dürfen nur entsprechend ihrer gemäß § 2 oder in einer Verordnung gemäß Abs. 1 festgelegten Einstufung in Verkehr gebracht werden.
-(5) Arzneimittel, die der Verschreibungspflicht unterliegen, dürfen, sofern es sich nicht um die Abgabe durch Hersteller, Depositeure oder Arzneimittelgroßhändler (§§ 57 und 58 des Arzneimittelgesetzes) handelt, nur in Apotheken zur Abgabe bereitgehalten, angeboten oder abgegeben werden.
+(4) Arzneimittel und Tierarzneimittel dürfen nur entsprechend ihrer gemäß § 2 oder in einer Verordnung gemäß Abs. 1 festgelegten Einstufung in Verkehr gebracht werden.
+(5) Arzneimittel und Tierarzneimittel, die der Verschreibungspflicht unterliegen, dürfen, sofern es sich nicht um die Abgabe durch Hersteller, Depositeure oder Arzneimittelgroßhändler (§§ 57 und 58 des Arzneimittelgesetzes sowie §§ 43 und 44 des Bundesgesetzes über Tierarzneimittel (Tierarzneimittelgesetz – TAMG), BGBl. I Nr. 186/2023) handelt, nur in Apotheken zur Abgabe bereitgehalten, angeboten oder abgegeben werden.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40096240","since":"2008-01-12","amended_by":"BGBl. I Nr. 36/2008"} -->
+<!-- {"label":"§ 2","id":"NOR40256726","since":"2024-01-01","amended_by":"BGBl. I Nr. 186/2023"} -->
 
-§ 2. (1) Das Bundesamt für Sicherheit im Gesundheitswesen hat ferner bei der Zulassung einer Arzneispezialität eine Abgabebeschränkung im Sinne einer Verschreibungspflicht festzusetzen, wenn dies nach dem Stand der medizinischen Wissenschaft auf Grund der besonderen Zusammensetzung oder einer bestimmten Indikation der Arzneispezialität notwendig ist. Eine solche Festsetzung tritt sechs Monate, nachdem in der Verordnung gemäß § 1 Abs. 1 eine Einstufung getroffen worden ist, aus der sich die Rezeptfreiheit dieser Arzneispezialität ergibt, außer Kraft, es sei denn, das Bundesamt für Sicherheit im Gesundheitswesen setzt wegen des besonderen Gefährdungspotentials einer Anwendung ohne ärztliche, zahnärztliche oder tierärztliche Überwachung mit Bescheid neuerlich eine Abgabebeschränkung fest.
-(2) Das Bundesamt für Sicherheit im Gesundheitswesen hat ungeachtet der Bestimmung des § 1 Abs. 1 und 1a bei der Zulassung einer Arzneispezialität festzustellen, dass diese nicht einer Abgabebeschränkung im Sinne einer Verschreibungspflicht unterliegt, wenn nach dem Stand der medizinischen Wissenschaft auf Grund der besonderen Zusammensetzung oder einer bestimmten Indikation der Arzneispezialität diese das Leben oder die Gesundheit von Menschen oder Tieren bei bestimmungsmäßigem Gebrauch nicht gefährden kann.
+§ 2. (1) Das Bundesamt für Sicherheit im Gesundheitswesen hat ferner bei der Zulassung einer Arzneispezialität oder Veterinärarzneispezialität eine Abgabebeschränkung im Sinne einer Verschreibungspflicht festzusetzen, wenn dies nach dem Stand der Wissenschaft auf Grund der besonderen Zusammensetzung oder einer bestimmten Indikation der Arzneispezialität oder Veterinärarzneispezialität notwendig ist. Eine solche Festsetzung tritt sechs Monate, nachdem in der Verordnung gemäß § 1 Abs. 1 eine Einstufung getroffen worden ist, aus der sich die Rezeptfreiheit dieser Arzneispezialität oder Veterinärarzneispezialität ergibt, außer Kraft, es sei denn, das Bundesamt für Sicherheit im Gesundheitswesen setzt wegen des besonderen Gefährdungspotentials einer Anwendung ohne ärztliche, zahnärztliche oder tierärztliche Überwachung mit Bescheid neuerlich eine Abgabebeschränkung fest.
+(2) Das Bundesamt für Sicherheit im Gesundheitswesen hat ungeachtet der Bestimmung des § 1 Abs. 1 bei der Zulassung einer Arzneispezialität oder Veterinärarzneispezialität festzustellen, dass diese nicht einer Abgabebeschränkung im Sinne einer Verschreibungspflicht unterliegt, wenn nach dem Stand der Wissenschaft auf Grund der besonderen Zusammensetzung oder einer bestimmten Indikation der Arzneispezialität oder Veterinärarzneispezialität diese das Leben oder die Gesundheit von Menschen oder Tieren bei bestimmungsmäßigem Gebrauch nicht gefährden kann.
 
 ## § 2a
-<!-- {"label":"§ 2a","id":"NOR40100872","since":"2008-08-09","amended_by":"BGBl. I Nr. 115/2008"} -->
+<!-- {"label":"§ 2a","id":"NOR40256727","since":"2024-01-01","amended_by":"BGBl. I Nr. 186/2023"} -->
 
-§ 2a. Es ist verboten, Arzneimittel mit verbotenen Wirkstoffen gemäß § 1 Abs. 2 Z 1 Anti-Doping-Bundesgesetz 2007, BGBl. I Nr. 30, zu Zwecken des Dopings im Sport zu verschreiben.
+§ 2a. Es ist verboten, Arzneimittel oder Tierarzneimittel mit verbotenen Wirkstoffen gemäß § 1 Abs. 2 Z 1 Anti-Doping-Bundesgesetz 2007, BGBl. I Nr. 30, zu Zwecken des Dopings im Sport zu verschreiben. (Anm. 1)
+(_____________ Anm. 1: Art. 11 Z 1 der Novelle BGBl. I Nr. 191/2023 lautet: „In § 2a wird die Wort- und Zeichenfolge „Arzneimittel mit verbotenen Wirkstoffen gemäß § 1 Abs. 2 Z 1 Anti-Doping-Bundesgesetz 2007, BGBl. I Nr. 30,“ durch die Wort- und Zeichenfolge „verbotene Wirkstoffe gemäß § 1 Abs. 2 Z 1 des Anti-Doping-Bundesgesetzes 2021 (ADBG 2021), BGBl. I Nr. 152/2020,“ ersetzt.“ Diese Novellierungsanweisung konnte nicht eingearbeitet werden.)
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40213805","since":"2019-04-25","amended_by":"BGBl. I Nr. 30/2019"} -->
+<!-- {"label":"§ 3","id":"NOR40258991","since":"2024-01-01","amended_by":"BGBl. I Nr. 194/2023"} -->
 
 § 3. (1) Ein Rezept im Sinne des Bundesgesetzes hat zu enthalten:
 - a) Den Namen und Berufssitz des gemäß § 1 zur Verschreibung Berechtigten;
@@ -61,13 +54,13 @@ language_status: "official"
 (4) Elektronische Signaturen im Sinne des Abs. 1 lit. i haben die Rechtswirkung einer eigenhändigen Unterschrift.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40213806","since":"2019-04-25","amended_by":"BGBl. I Nr. 30/2019"} -->
+<!-- {"label":"§ 3a","id":"NOR40256729","since":"2024-01-01","amended_by":"BGBl. I Nr. 186/2023"} -->
 
-§ 3a. (1) Verlangt ein Patient ein Rezept, um es in einer anderen Vertragspartei des Abkommens über den europäischen Wirtschaftsraum zu verwenden, hat dieses mindestens zu enthalten:
+§ 3a. (1) Verlangt ein Patient oder Tierhalter ein Rezept, um es in einer anderen Vertragspartei des Abkommens über den europäischen Wirtschaftsraum zu verwenden, hat dieses mindestens zu enthalten:
 - a) den Namen sowie Angaben zur beruflichen Qualifikation und Berufssitz des gemäß § 1 zur Verschreibung Berechtigten, samt dessen E-Mailadresse und Telefon- oder Fax-Nummer mit internationaler Vorwahl,
 - b) den Namen und das Geburtsdatum der Person, für die das Arzneimittel bestimmt ist,
-- c) den von der Weltgesundheitsorganisation empfohlenen internationalen Freinamen (INN), falls ein INN für das Arzneimittel besteht, oder den einschlägigen chemischen Namen,
-- d) die Darreichungsform, Menge und Stärke des verordneten Arzneimittels,
+- c) den von der Weltgesundheitsorganisation empfohlenen internationalen Freinamen (INN), falls ein INN für das Arzneimittel oder Tierarzneimittel besteht, oder den einschlägigen chemischen Namen,
+- d) die Darreichungsform, Menge und Stärke des verordneten Arzneimittels oder Tierarzneimittels,
 - e) das Dosierungsschema,
 - f) das Ausstellungsdatum und
 - g) die Unterschrift oder qualifizierte elektronische Signatur des/der Verschreibenden, oder
@@ -78,7 +71,7 @@ language_status: "official"
 (3) Elektronische Signaturen im Sinne des Abs. 1 lit. h haben die Rechtswirkung einer eigenhändigen Unterschrift.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40153253","since":"2013-08-03","amended_by":"BGBl. I Nr. 162/2013"} -->
+<!-- {"label":"§ 4","id":"NOR40258992","since":"2024-01-01","amended_by":"BGBl. I Nr. 194/2023"} -->
 
 § 4. (1) Ein Rezept verliert zwölf Monate nach seinem Ausstellungsdatum seine Gültigkeit, sofern nicht der Verschreibende einen kürzeren Gültigkeitszeitraum auf dem Rezept vermerkt hat, oder die erste Abgabe nicht spätestens einen Monat nach dem auf dem Rezept angegebenen Ausstellungsdatum erfolgt.
 (2) Sofern vom Verschreibenden auf dem Rezept nichts anderes vermerkt ist, darf die Abgabe fünfmal wiederholt werden. Die wiederholte Abgabe ist verboten, wenn das Arzneimittel auf Grund der gemäß § 1 erlassenen Verordnungen einer solchen Abgabebeschränkung (Wiederholungsverbot) unterworfen ist und der Verschreibende auf dem Rezept nicht ausdrücklich die wiederholte Abgabe angeordnet hat.
@@ -88,9 +81,9 @@ language_status: "official"
 (6) Der Apotheker ist berechtigt, in besonderen Notfällen Arzneimittel auch ohne Vorliegen eines Rezeptes abzugeben; jedoch nur in der kleinsten im Handel erhältlichen Packung.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40215325","since":"2020-01-01","amended_by":"BGBl. I Nr. 100/2018"} -->
+<!-- {"label":"§ 5","id":"NOR40256731","since":"2024-01-01","amended_by":"BGBl. I Nr. 186/2023"} -->
 
-§ 5. (1) Beim Bundesministerium für Gesundheit und Umweltschutz ist als beratendes Organ in Fragen der Abgabebeschränkung von Arzneimitteln eine Kommission (Rezeptpflichtkommission) einzurichten.
+§ 5. (1) Beim Bundesministerium für Soziales, Gesundheit, Pflege und Konsumentenschutz ist als beratendes Organ in Fragen der Abgabebeschränkung von Arzneimitteln und Tierarzneimitteln eine Kommission (Rezeptpflichtkommission) einzurichten.
 (2) Der Rezeptpflichtkommission haben als Mitglieder anzugehören:
 - 1. der Vorstand eines österreichischen Universitätsinstitutes für Pharmakologie;
 - 2. ein Vertreter der Österreichischen Apothekerkammer;
@@ -100,25 +93,25 @@ language_status: "official"
 - 6. ein fachkundiger Vertreter der Österreichischen Agentur für Gesundheit und Ernährungssicherheit;
 - 7. ein Experte der Hersteller pharmazeutischer Produkte.
 (3) Für jedes Mitglied ist ein Stellvertreter zu bestellen.
-(4) Die Mitglieder der Rezeptpflichtkommission und deren Stellvertreter sind, soweit es sich um Mitglieder des Lehrkörpers einer österreichischen Universität handelt, im Einvernehmen mit dem Bundesminister für Wissenschaft und Forschung, die in Abs. 2 Z 2 bis 5 und 7 genannten Mitglieder und deren Stellvertreter nach Anhören der beteiligten Interessenvertretungen vom Bundesminister für Gesundheit und Umweltschutz für die Dauer von fünf Jahren zu bestellen. Die Tätigkeit in der Rezeptpflichtkommission ist ehrenamtlich auszuüben. Allfällige Reisekosten sind den Mitgliedern der Rezeptpflichtkommission nach den Bestimmungen der für Bundesbedienstete jeweils geltenden Reisegebührenvorschrift zu ersetzen.
-(5) Der Bundesminister für Gesundheit und Umweltschutz hat einen Bediensteten seines Ministeriums mit dem Vorsitz in der Rezeptpflichtkommission zu betrauen.
+(4) Die Mitglieder der Rezeptpflichtkommission und deren Stellvertreter sind, soweit es sich um Mitglieder des Lehrkörpers einer österreichischen Universität handelt, im Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Forschung, die in Abs. 2 Z 2 bis 5 und 7 genannten Mitglieder und deren Stellvertreter nach Anhören der beteiligten Interessenvertretungen vom Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz für die Dauer von fünf Jahren zu bestellen. Die Tätigkeit in der Rezeptpflichtkommission ist ehrenamtlich auszuüben. Allfällige Reisekosten sind den Mitgliedern der Rezeptpflichtkommission nach den Bestimmungen der für Bundesbedienstete jeweils geltenden Reisegebührenvorschrift zu ersetzen.
+(5) Der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz hat einen Bediensteten seines Ministeriums mit dem Vorsitz in der Rezeptpflichtkommission zu betrauen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40096241","since":"2008-01-12","amended_by":"BGBl. I Nr. 36/2008"} -->
+<!-- {"label":"§ 6","id":"NOR40256732","since":"2024-01-01","amended_by":"BGBl. I Nr. 186/2023"} -->
 
 § 6. (1) Wer
-- 1. ein verschreibungspflichtiges Arzneimittel in einer Apotheke entgegen § 1 Abs. 1, 2 oder 2a abgibt oder
-- 2. ein Arzneimittel entgegen § 1 Abs. 5 zur Abgabe bereithält, anbietet oder abgibt oder
-- 3. zum Zwecke eines unbefugten Arzneimittelbezuges ein Rezept fälscht oder verfälscht, oder
-- 4. mit einem gefälschten oder verfälschten Rezept in einer Apotheke ein Arzneimittel bezieht oder dies versucht,
+- 1. ein verschreibungspflichtiges Arzneimittel oder Tierarzneimittel in einer Apotheke entgegen § 1 Abs. 1, 2 oder 2a abgibt oder
+- 2. ein Arzneimittel oder Tierarzneimittel entgegen § 1 Abs. 5 zur Abgabe bereithält, anbietet oder abgibt oder
+- 3. zum Zwecke eines unbefugten Arzneimittel- oder Tierarzneimittelbezuges ein Rezept fälscht oder verfälscht, oder
+- 4. mit einem gefälschten oder verfälschten Rezept in einer Apotheke ein Arzneimittel oder Tierarzneimittel bezieht oder dies versucht,
 begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Gerichte fallenden strafbaren Handlung bildet, eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 3 600 Euro zu bestrafen.
-(2) Arzneimittel, die entgegen § 6 Abs. 1 Z 2 zur Abgabe bereitgehalten, angeboten oder abgegeben werden, sowie ein aus der Abgabe erzielter Erlös, unterliegen dem Verfall.
-(3) Wer ein rezeptpflichtiges Arzneimittel außerhalb einer Apotheke erwirbt, ist nicht wegen Anstiftung oder Beihilfe zu einer Übertretung nach Abs. 1 Z 2 strafbar; es kann jedoch auf den Verfall des Arzneimittels selbständig erkannt werden.
+(2) Arzneimittel oder Tierarzneimittel, die entgegen § 6 Abs. 1 Z 2 zur Abgabe bereitgehalten, angeboten oder abgegeben werden, sowie ein aus der Abgabe erzielter Erlös, unterliegen dem Verfall.
+(3) Wer ein rezeptpflichtiges Arzneimittel oder Tierarzneimittel außerhalb einer Apotheke erwirbt, ist nicht wegen Anstiftung oder Beihilfe zu einer Übertretung nach Abs. 1 Z 2 strafbar; es kann jedoch auf den Verfall des Arzneimittels oder Tierarzneimittels selbständig erkannt werden.
 
 ## § 6a
-<!-- {"label":"§ 6a","id":"NOR40027757","since":"2002-03-01","amended_by":"BGBl. I Nr. 33/2002"} -->
+<!-- {"label":"§ 6a","id":"NOR40256733","since":"2024-01-01","amended_by":"BGBl. I Nr. 186/2023"} -->
 
-§ 6a. Wer ein Arzneimittel, das nicht Suchtmittel im Sinne des Suchtmittelgesetzes, BGBl. I Nr. 112/1997, ist, entgegen § 2a verschreibt, damit das Arzneimittel zum Zweck des Dopings verwendet wird, ist, wenn die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroht ist, mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
+§ 6a. Wer ein Arzneimittel oder Tierarzneimittel, das nicht Suchtmittel im Sinne des Suchtmittelgesetzes, BGBl. I Nr. 112/1997, ist, entgegen § 2a verschreibt, damit das Arzneimittel oder Tierarzneimittel zum Zweck des Dopings verwendet wird, ist, wenn die Tat nicht nach anderen Bestimmungen mit strengerer Strafe bedroht ist, mit Freiheitsstrafe bis zu sechs Monaten oder mit Geldstrafe bis zu 360 Tagessätzen zu bestrafen.
 
 ## § 6b
 <!-- {"label":"§ 6b","id":"NOR40139001","since":"2012-09-01","amended_by":"BGBl. I Nr. 50/2012"} -->
@@ -129,9 +122,9 @@ begeht, sofern die Tat nicht den Tatbestand einer in die Zuständigkeit der Geri
 mitzuwirken.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR12141066","since":"1998-01-01","amended_by":"BGBl. I Nr. 112/1997"} -->
+<!-- {"label":"§ 7","id":"NOR40256734","since":"2024-01-01","amended_by":"BGBl. I Nr. 186/2023"} -->
 
-§ 7. Dieses Bundesgesetz findet auf Arzneimittel, die ein Suchtgift im Sinne des Suchtmittelgesetzes, BGBl. I Nr. 112/1997, in der jeweils geltenden Fassung enthalten, keine Anwendung.
+§ 7. Dieses Bundesgesetz findet auf Arzneimittel oder Tierarzneimittel, die ein Suchtgift im Sinne des Suchtmittelgesetzes, BGBl. I Nr. 112/1997, in der jeweils geltenden Fassung enthalten, keine Anwendung.
 
 ## § 7a
 <!-- {"label":"§ 7a","id":"NOR40027759","since":"2002-03-01","amended_by":"BGBl. I Nr. 33/2002"} -->
@@ -139,18 +132,16 @@ mitzuwirken.
 § 7a. Soweit dieses Bundesgesetz auf andere Bundesgesetze verweist, sind diese Bestimmungen in ihrer jeweils geltenden Fassung anzuwenden.
 
 ## § 7b
-<!-- {"label":"§ 7b","id":"NOR40153255","since":"2013-08-03","amended_by":"BGBl. I Nr. 162/2013"} -->
+<!-- {"label":"§ 7b","id":"NOR40256735","since":"2024-01-01","amended_by":"BGBl. I Nr. 186/2023"} -->
 
 **Umsetzung von Unionsrecht**
 § 7b. Durch dieses Bundesgesetz werden folgende Richtlinien der Europäischen Gemeinschaft umgesetzt:
 - 1. Richtlinie 2001/83/EG des Europäischen Parlaments und des Rates vom 6. November 2001 zur Schaffung eines Gemeinschaftskodex für Humanarzneimittel (ABl. L 311 vom 28.11.2001, S. 67), zuletzt geändert durch die Richtlinie 2004/24/EG (ABl. L 136 vom 30.4.2004, S. 85) und die Richtlinie 2004/27/EG (ABl. L 136 vom 30.4.2004, S. 34);
-- 2. Richtlinie 2001/82/EG des Europäischen Parlaments und des Rates vom 6. November 2001 zur Schaffung eines Gemeinschaftskodex für Tierarzneimittel (ABl. L 311 vom 28.11.2001, S. 1), zuletzt geändert durch die Richtlinie 2004/28/EG (ABl. L 136 vom 30.4.2004, S. 58);
-- 3. Richtlinie 2006/130/EG der Kommission vom 11. Dezember 2006 zur Durchführung der Richtlinie 2001/82/EG des Europäischen Parlaments und des Rates in Bezug auf die Festlegung von Kriterien für die Ausnahme bestimmter Tierarzneimittel, die für zur Nahrungsmittelerzeugung genutzte Tiere bestimmt sind (ABl. L 349 vom 12.12.2006, S. 15 );
-- 4. Richtlinie 2011/24/EU des Europäischen Parlaments und des Rates vom 9. März 2011 über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung (ABl. L 88 vom 4.4.2011, S. 45);
-- 5. Durchführungsrichtlinie 2012/52/EU der Kommission vom 20. Dezember 2012 mit Maßnahmen zur Erleichterung der Anerkennung von in einem anderen Mitgliedstaat ausgestellten ärztlichen Verschreibungen (ABl. L 356 vom 22.12.2012, S. 68).
+- 2. Richtlinie 2011/24/EU des Europäischen Parlaments und des Rates vom 9. März 2011 über die Ausübung der Patientenrechte in der grenzüberschreitenden Gesundheitsversorgung (ABl. L 88 vom 4.4.2011, S. 45);
+- 3. Durchführungsrichtlinie 2012/52/EU der Kommission vom 20. Dezember 2012 mit Maßnahmen zur Erleichterung der Anerkennung von in einem anderen Mitgliedstaat ausgestellten ärztlichen Verschreibungen (ABl. L 356 vom 22.12.2012, S. 68).
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40256736","since":"2023-12-31","amended_by":"BGBl. I Nr. 186/2023"} -->
+<!-- {"label":"§ 8","id":"NOR40258993","since":"2024-01-01","amended_by":"BGBl. I Nr. 194/2023"} -->
 
 § 8. (1) Die Bestimmungen der §§ 2 Abs. 2 und 3, 3, 4 und 6 dieses Bundesgesetzes treten am 1. Oktober 1973 in Kraft.
 (2) Mit Ausnahme der §§ 3, 4 und 6 tritt dieses Bundesgesetz hinsichtlich der Abgabe pharmazeutischer Spezialitäten, die bis 30. September 1973 gemäß den Bestimmungen der Spezialitätenordnung, BGBl. Nr. 99/1947, in der Fassung der Verordnungen BGBl. Nr. 112/1948 und BGBl. Nr. 126/1952 zugelassen wurden, erst am 1. Oktober 1974 in Kraft; bis zu diesem Zeitpunkt hat das Bundesministerium für Gesundheit und Umweltschutz die gemäß § 7 der Spezialitätenordnung erlassenen Bescheide hinsichtlich des Vermerkes, daß die pharmazeutische Spezialität nur über ärztliche oder tierärztliche Verschreibung abgegeben werden darf, entsprechend den Bestimmungen dieses Bundesgesetzes und der auf Grund dieses Bundesgesetzes erlassenen Verordnung abzuändern.
@@ -166,9 +157,9 @@ mitzuwirken.
 (12) Der Titel, § 1 Abs. 1, 2a, 3, 4 und 5, § 2, §2a, § 3 Abs. 1 Einleitungssatz, § 3a Abs. 1 Einleitungssatz, Abs. 1 lit. c und d, § 4 Abs. 1 und 2, § 5 Abs. 1, 4 und 5, § 6, § 6a, § 7, § 7b sowie § 9 Abs. 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 186/2023 treten mit 1. Jänner 2024 in Kraft; gleichzeitig tritt § 1 Abs. 1a außer Kraft.
 
 ## § 9
-<!-- {"label":"§ 9","id":"NOR40027761","since":"2002-03-01","amended_by":"BGBl. I Nr. 33/2002"} -->
+<!-- {"label":"§ 9","id":"NOR40256737","since":"2024-01-01","amended_by":"BGBl. I Nr. 186/2023"} -->
 
-§ 9. (1) Mit der Vollziehung dieses Bundesgesetzes ist, soweit in Abs. 2 nicht anderes bestimmt ist, der Bundesminister für soziale Sicherheit und Generationen betraut, und zwar hinsichtlich des § 5 Abs. 4, soweit es sich um Mitglieder des Lehrkörpers einer österreichischen Universität handelt, im Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Kultur.
+§ 9. (1) Mit der Vollziehung dieses Bundesgesetzes ist, soweit in Abs. 2 nicht anderes bestimmt ist, der Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz betraut, und zwar hinsichtlich des § 5 Abs. 4, soweit es sich um Mitglieder des Lehrkörpers einer österreichischen Universität handelt, im Einvernehmen mit dem Bundesminister für Bildung, Wissenschaft und Forschung.
 (2) Mit der Vollziehung des § 6a dieses Bundesgesetzes ist der Bundesminister für Justiz betraut.
 
 ## Art. 5
