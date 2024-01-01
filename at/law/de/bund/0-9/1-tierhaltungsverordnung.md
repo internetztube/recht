@@ -570,7 +570,7 @@ und entsprechende Ausgleichsmaßnahmen getroffen werden. Das Ansuchen für die E
 | Tierhaltererklärung zur Evaluierung und Optimierung der Haltung als Bestandteil des einzelbetrieblichen, kontinuierlichen Verbesserungsprozesses für Betriebe mit ausschließlich unkupierten Tieren (Gültigkeit: 12 Monate) Betrieb: _______________________________________________ Anschrift: _______________________________________________ _______________________________________________ LFBIS Nr.: _______________________________________________ Teilnahme am Tiergesundheitsdienst: □ Ja □ Nein In meinem Schweinebetrieb gibt es die folgenden Tierkategorien: □ Zuchtsauen mit Saugferkel □ Absetzferkel □ Jungsauen, Jungeber □ Mastschweine Ergebnis der Erhebung von Schwanz- und Ohrverletzungen In meinem Betrieb sind Schwanz-/Ohrverletzungen in folgenden Produktionsstufen aufgetreten: □ Saugferkel im Ausmaß von __% □ Absetzferkel im Ausmaß von __% □ Jungsauen, Jungeber im Ausmaß von __% □ Mastschweine im Ausmaß von __% Ort, Datum ______________________________________ Unterschrift Tierhalter/in ______________________________________ Unterschrift Tierarzt/Tierärztin* ______________________________________ Unterschrift Berater/in* ______________________________________ * Die Unterschrift durch den/die Tierhalter/in ist verpflichtend, die Bestätigung durch den Tierarzt/Berater, die Tierärztin/Beraterin ist freiwillig.“ |
 
 ## Anl. 6
-<!-- {"label":"Anl. 6","id":"NOR40246554","since":"2022-09-01","amended_by":"BGBl. II Nr. 296/2022"} -->
+<!-- {"label":"Anl. 6","id":"NOR40246555","since":"2024-01-01","amended_by":"BGBl. II Nr. 296/2022"} -->
 
 **Anlage 6**
 | MINDESTANFORDERUNGEN FÜR DIE HALTUNG VON HAUSGEFLÜGEL |
@@ -647,7 +647,7 @@ und entsprechende Ausgleichsmaßnahmen getroffen werden. Das Ansuchen für die E
 | Sitzstangenlänge2 | 20,00 cm/Tier |
 | Einzelnest | 1/7 Tiere |
 | Gruppennest | 1,00 m2/120 Tiere |
-| 1 Tränken, die eine stehende Wasseroberfläche aufweisen und mehreren Tieren gleichzeitig ein Schöpftrinken ermöglichen, werden als Rundtränken behandelt. 2 Sitzstangen, die über dem Einstreubereich angebracht sind, sind auf die Mindestsitzstangenlänge nicht anrechenbar. Gitterroste, die es den Tieren ermöglichen, sich ungehindert darauf fortzubewegen und zu ruhen, können bei der Berechnung der Mindestsitzstangenlänge berücksichtigt werden. Die Haltung von Zuchttieren ist von diesen Erfordernissen ausgenommen. Der horizontale Abstand zur nächsten Sitzstange muss mindestens 30,00 cm und zur Wand mindestens 20,00 cm betragen. |
+| 1 Tränken, die eine stehende Wasseroberfläche aufweisen und mehreren Tieren gleichzeitig ein Schöpftrinken ermöglichen, werden als Rundtränken behandelt. 2 Sitzstangen, die über dem Einstreubereich angebracht sind, sind auf die Mindestsitzstangenlänge nicht anrechenbar. Gitterroste, die es den Tieren ermöglichen, sich ungehindert darauf fortzubewegen und zu ruhen, können bei der Berechnung der Mindestsitzstangenlänge berücksichtigt werden. Für Legehennen in Bodenhaltungen sind jedenfalls zumindest 7 cm je Tier als erhöhte Sitzstangen anzubieten. Die Haltung von Zuchttieren ist von diesen Erfordernissen ausgenommen. |
 | 4.2. | BEWEGUNGSFREIHEIT |
 | Den Tieren müssen folgende Mindestflächen zur Verfügung stehen: |
 | Alternativhaltungssystem | nutzbare Fläche |
