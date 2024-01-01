@@ -52,7 +52,7 @@ die politischen Bezirke Braunau am Inn, Gmunden, Ried im Innkreis, Schärding un
 (Anm.: Z 19 aufgehoben durch BGBl. II Nr. 400/2016)
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40188833","since":"2021-05-01","amended_by":"BGBl. II Nr. 400/2016"} -->
+<!-- {"label":"§ 2","id":"NOR40256302","since":"2024-01-01","amended_by":"BGBl. II Nr. 305/2023"} -->
 
 **Sitz der allgemeinen Arbeitsinspektorate**
 § 2. (1) Der Sitz der allgemeinen Arbeitsinspektorate befindet sich:
@@ -68,10 +68,9 @@ für den 15. Aufsichtsbezirk in Bregenz;
 für den 16. Aufsichtsbezirk in Eisenstadt;
 für den 18. Aufsichtsbezirk in Vöcklabruck.
 - (2) Zum Sitz der allgemeinen Arbeitsinspektorate werden folgende Außenstellen eingerichtet:
-- 1. Außenstelle Wels zum Sitz in Linz
-- 2. Außenstelle Leoben zum Sitz in Graz
-- 3. Außenstelle Lienz zum Sitz in Innsbruck
-- 4. Außenstelle Krems zum Sitz in St. Pölten
+- 1. Außenstelle Leoben zum Sitz in Graz
+- 2. Außenstelle Lienz zum Sitz in Innsbruck
+- 3. Außenstelle Krems zum Sitz in St. Pölten
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40188835","since":"2019-11-01","amended_by":"BGBl. II Nr. 400/2016"} -->
