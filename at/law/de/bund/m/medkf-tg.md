@@ -13,13 +13,13 @@ language_status: "official"
 # Medienkooperations- und -förderungs-Transparenzgesetz
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40134522","since":"2012-07-01"} -->
+<!-- {"label":"§ 1","id":"NOR40252821","since":"2024-01-01","amended_by":"BGBl. I Nr. 50/2023"} -->
 
 **Zielbestimmung**
-§ 1. Dieses Bundesgesetz dient der Förderung der Transparenz bei Medienkooperationen sowie bei der Erteilung von Werbeaufträgen und der Vergabe von Förderungen an Medieninhaber eines periodischen Druckwerks gemäß § 1 Abs. Z 5 des Mediengesetzes – MedienG, BGBl. Nr. 314/1981, oder eines periodischen elektronischen Mediums gemäß § 1 Z 5a MedienG.
+§ 1. Dieses Bundesgesetz dient der Förderung der Transparenz und der Verbesserung des Zugangs zu Informationen bei Medienkooperationen und bei der Erteilung von Aufträgen über entgeltliche Werbeleistungen sowie über die Vergabe von Förderungen an Medieninhaber durch die öffentliche Hand und die nachfolgend aufgezählten Rechtsträger.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40252822","since":"2023-09-01","amended_by":"BGBl. I Nr. 50/2023"} -->
+<!-- {"label":"§ 2","id":"NOR40263587","since":"2024-01-01","amended_by":"BGBl. I Nr. 129/2024"} -->
 
 **Bekanntgabepflicht bei Aufträgen**
 § 2. (1) Zu dem in § 1 genannten Zweck haben die in Art. 126b Abs. 1, 2 und 3, Art. 126c, Art. 127 Abs. 1, 3 und 4, Art. 127a Abs. 1, 3, 4 und 9 und Art. 127b Abs. 1 des Bundes-Verfassungsgesetzes – BVG, BGBl. Nr. 1/1930, angeführten sowie sonstige durch Gesetz der Rechnungshofkontrolle unterworfene Rechtsträger für sämtliche entweder direkt oder unter Vermittlung über Dritte erteilten Aufträge
@@ -37,18 +37,19 @@ den Namen des jeweiligen periodischen Mediums, in dem mit Ausnahme der Fälle de
 (5) Das geleistete Entgelt ist jeweils als Nettoentgelt anzugeben. Bei Tausch- oder tauschähnlichen Geschäften ist der gemeine Wert anzugeben. Für die Bekanntgabepflicht maßgeblich ist jeweils der Zeitpunkt der Leistungserbringung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40202000","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 3","id":"NOR40252823","since":"2024-01-01","amended_by":"BGBl. I Nr. 50/2023"} -->
 
 **Verfahren und Details zur Veröffentlichung**
-§ 3. (1) Jeweils bis zum 30. April, 31. Juli, 31. Oktober und 31. Jänner hat die KommAustria anhand der nach § 2 Abs. 3 und 4 erfolgten Bekanntgaben in farblich eindeutig unterscheidbarer Weise auf der Website der KommAustria in zwei Rubriken auszuweisen, welche Rechtsträger fristgerecht der sie betreffenden Bekanntgabepflicht nachgekommen sind oder nicht nachgekommen sind.
-(2) Wird innerhalb der in § 2 Abs. 3 genannten Frist von einem Rechtsträger weder eine Bekanntgabe über erteilte Aufträge vorgenommen noch eine Bekanntgabe veranlasst, dass keine Bekanntgabepflicht besteht, so ist dem betreffenden Rechtsträger von der KommAustria eine Nachfrist von vier Wochen zu setzen.
-(3) Eine Veröffentlichung der gemeldeten personenbezogenen und nicht personenbezogenen Daten oder einer Mitteilung, dass auf Grund der Gesamthöhe des geleisteten Entgelts keine Bekanntgabepflicht des Rechtsträgers besteht, hat bei Vorliegen aller Bekanntgaben, für das betreffende Quartal, spätestens aber am 15. März, 15. Juni, 15. September und 15. Dezember für das jeweils diesen Tagen vorangehende Quartal zu erfolgen.
-(4) Bei der Veröffentlichung gemäß Abs. 3 hat eine Aufschlüsselung hinsichtlich des Auftraggebers zu erfolgen. Für die den Bund treffenden Bekanntgabepflichten hat darüber hinaus eine Aufschlüsselung auch nach den Wirkungsbereichen der einzelnen Bundesministerien zu erfolgen.
+§ 3. (1) Jeweils bis zum 1. März und 1. September hat die KommAustria anhand der nach § 2 Abs. 3 erfolgten Bekanntgaben in farblich eindeutig unterscheidbarer Weise auf ihrer Website in zwei Rubriken auszuweisen, von welchen der in § 2 Abs. 1 genannten Rechtsträger sie eine Bekanntgabe erhalten hat und von welchen nicht.
+(2) Erfolgt seitens eines Rechtsträgers innerhalb der in § 2 Abs. 3 genannten Frist keine Bekanntgabe über erteilte Aufträge und hat die KommAustria aufgrund der praktischen Erfahrungen bei der Vollziehung dieses Bundesgesetzes wie insbesondere im Hinblick auf innerhalb der letzten zwei Jahre erfolgte Bekanntmachungen dieses Rechtsträgers begründete Anhaltspunkte, dass der Rechtsträger einer Bekanntgabepflicht nicht nachgekommen ist, so hat sie ihn unter Setzung einer Nachfrist von vier Wochen zur Bekanntgabe oder zur Abgabe einer Erklärung, dass mangels Erteilung von Aufträgen keine Bekanntgabepflicht besteht, aufzufordern.
+(3) Die Veröffentlichung aller für ein Halbjahr gemeldeten personenbezogenen und nicht personenbezogenen Daten hat für das erste Kalenderhalbjahr spätestens am 15. Oktober desselben Jahres und für das zweite Kalenderhalbjahr spätestens am 15. April des Folgejahres zu erfolgen.
+(4) Bei der Veröffentlichung hat die KommAustria insbesondere für die Benutzerfreundlichkeit der WebAnwendung zu sorgen, um durch leicht zugängliche und einfach handhabbare Suchwerkzeuge eine rasche Auffindbarkeit der Daten und eine einfache Vergleichbarkeit mit Vorperioden sicherzustellen. Nach Maßgabe budgetärer Mittel ist auch für eine eindeutige Visualisierung der Daten mittels Tabellen, Grafiken und Diagrammen zu sorgen. Dazu hat jedenfalls eine Aufschlüsselung hinsichtlich des Auftraggebers, des Titels des Mediums und des Medieninhabers zu erfolgen. Für die den Bund treffenden Bekanntgabepflichten hat darüber hinaus eine Aufschlüsselung auch nach den Wirkungsbereichen der einzelnen Bundesministerien zu erfolgen.
 (5) Durch eine entsprechende Trennung im Zuge der Veröffentlichung ist für eine klare Unterscheidbarkeit zwischen den Bekanntgaben nach § 2 und den Bekanntgaben nach § 4 Sorge zu tragen. Andere gesetzlich geregelte Veröffentlichungspflichten bleiben unberührt.
-(6) Die veröffentlichten personenbezogenen und nicht personenbezogenen Daten eines Kalenderjahres sind von der KommAustria jeweils zwei Jahre nach deren erstmaliger Veröffentlichung von der Website zu löschen. Stellt ein Rechtsträger fest, dass die ihn betreffenden Angaben unrichtig sind, so hat er dies der KommAustria unverzüglich in elektronischer Form mitzuteilen. Die KommAustria hat gegebenenfalls die Richtigstellung zu veranlassen.
+(6) Die veröffentlichten personenbezogenen und nicht personenbezogenen Daten eines Kalenderjahres sind von der KommAustria jeweils zehn Jahre nach deren erstmaliger Veröffentlichung von der Website zu löschen. Stellt ein Rechtsträger fest, dass die ihn betreffenden Angaben unrichtig sind, so hat er dies der KommAustria unverzüglich in elektronischer Form mitzuteilen. Die KommAustria hat gegebenenfalls die Richtigstellung zu veranlassen.
+(7) Wenn Sujets (§ 2 Abs. 1a) durch das Urheberrecht oder ein verwandtes Schutzrecht geschützt sind, darf die KommAustria diese für die Zwecke der Veröffentlichung (Abs. 3) vervielfältigen, verbreiten und öffentlich wiedergeben. Dies gilt auch, falls an den Sujets Persönlichkeitsrechte bestehen.
 
 ## § 3a
-<!-- {"label":"§ 3a","id":"NOR40252824","since":"2023-05-20","amended_by":"BGBl. I Nr. 50/2023"} -->
+<!-- {"label":"§ 3a","id":"NOR40263588","since":"2024-01-01","amended_by":"BGBl. I Nr. 129/2024"} -->
 
 **Inhaltliche Anforderungen**
 § 3a. (1) Audiovisuelle Kommunikation und entgeltliche Veröffentlichungen von in Art. 126b Abs. 1 und 3, Art. 126c, Art. 127 Abs. 1 und 4 und Art. 127a Abs. 1 und 4 des Bundes-Verfassungsgesetzes – B-VG, BGBl. Nr. 1/1930, angeführten Rechtsträgern haben ausschließlich der Deckung eines konkreten Informationsbedürfnisses der Allgemeinheit zu dienen, das in einem inhaltlichen Zusammenhang mit dem Wirkungsbereich des jeweiligen Rechtsträgers steht. Darunter fallen insbesondere Informationen zur Rechtslage sowie Handlungs- oder Verhaltensempfehlungen und Sachinformationen. Audiovisuelle Kommunikation oder entgeltliche Veröffentlichungen, die keinen konkreten Bezug zur Deckung eines Informationsbedürfnisses aufweisen und ausschließlich oder teilweise lediglich der Vermarktung der Tätigkeit des Rechtsträgers dienen, sind unzulässig.
@@ -64,7 +65,7 @@ den Namen des jeweiligen periodischen Mediums, in dem mit Ausnahme der Fälle de
 abgelehnt wurde, in dem auf die Veröffentlichung der Ablehnung folgenden Zeitraum von einem Jahr untersagt.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40134526","since":"2012-07-01"} -->
+<!-- {"label":"§ 4","id":"NOR40263589","since":"2024-01-01","amended_by":"BGBl. I Nr. 129/2024"} -->
 
 **Bekanntgabepflicht und Veröffentlichung von Förderungen und Programmentgelt**
 § 4. (1) Zusätzlich zu den Bekanntgabepflichten nach § 2 Abs. 1 haben die dort angeführten Rechtsträger für an Medieninhaber eines periodischen Mediums gewährte Förderungen
@@ -83,17 +84,23 @@ den Namen des Förderungsempfängers und die Gesamtsumme der jeweils innerhalb e
 § 4a. Die KommAustria hat über die Anwendung der §§ 2, 3 und 4 in dem in § 19 Abs. 2 KOG vorgesehenen Tätigkeitsbericht zu berichten.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40134528","since":"2012-07-01"} -->
+<!-- {"label":"§ 5","id":"NOR40252826","since":"2024-01-01","amended_by":"BGBl. I Nr. 50/2023"} -->
 
 **Verwaltungsstrafe**
-§ 5. (1) Wer seiner Bekanntgabepflicht gemäß § 2 oder § 4 bis zu dem in § 2 Abs. 3 genannten Zeitpunkt nicht nachkommt und auch die Nachfrist gemäß § 3 Abs. 2 ungenutzt verstreichen lässt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 20 000 Euro, im Wiederholungsfall mit einer Geldstrafe bis zu 60 000 Euro zu bestrafen.
-(2) Weiters begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 20 000 Euro, im Wiederholungsfall mit einer Geldstrafe bis zu 60 000 Euro, zu bestrafen, wer eine Bekanntgabe veranlasst, deren Unvollständigkeit oder Unrichtigkeit offensichtlich ist oder von der KommAustria aus Anlass einer Mitteilung des Rechnungshofes im Zuge der Gebarungskontrolle eines Rechtsträgers festgestellt wurde.
+§ 5. (1) Wer seiner Bekanntgabepflicht gemäß § 2 Abs. 1a iVm Abs. 2 bis 5 oder § 4 bis zu dem in § 2 Abs. 3 genannten Zeitpunkt nicht nachkommt und auch die Nachfrist gemäß § 3 Abs. 2 ungenutzt verstreichen lässt, begeht eine Verwaltungsübertretung und ist mit einer Geldstrafe bis zu 50 000 Euro, im Wiederholungsfall mit einer Geldstrafe bis zu 100 000 Euro zu bestrafen.
+(2) Weiters begeht eine Verwaltungsübertretung und ist mit Geldstrafe bis zu 50 000 Euro, im Wiederholungsfall mit einer Geldstrafe bis zu 100 000 Euro, zu bestrafen, wer eine Bekanntgabe veranlasst, deren Unvollständigkeit oder Unrichtigkeit offensichtlich ist oder von der KommAustria aus Anlass einer Mitteilung des Rechnungshofes im Zuge der Gebarungskontrolle eines Rechtsträgers festgestellt wurde.
 
 ## § 6
 <!-- {"label":"§ 6","id":"NOR40134529","since":"2012-07-01"} -->
 
 **Verweisungen**
 § 6. Soweit in diesem Bundesgesetz auf Bestimmungen anderer Bundesgesetze verwiesen wird, sind diese in ihrer jeweils geltenden Fassung anzuwenden.
+
+## § 6a
+<!-- {"label":"§ 6a","id":"NOR40252830","since":"2024-01-01","amended_by":"BGBl. I Nr. 50/2023"} -->
+
+**Valorisierung**
+§ 6a. Die in § 2 Abs. 1b Z 1 und 2 genannten Beträge vermindern oder erhöhen sich ab dem Jahr 2025 in jenem Maße, in dem sich der von der Bundesanstalt Statistik Österreich verlautbarte Verbraucherpreisindex 2020 oder der an seine Stelle tretende Index des Vorjahres verändert hat.
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40252827","since":"2023-05-20","amended_by":"BGBl. I Nr. 50/2023"} -->
