@@ -53,7 +53,7 @@ language_status: "official"
 (4) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie hat im Einvernehmen mit dem Bundesminister für Finanzen die Kategorisierung der Hauptwohnsitze gemäß Abs. 1 zumindest alle fünf Jahre zu überprüfen und die aktuelle Zuordnung mittels Verordnung festzulegen.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40253482","since":"2023-07-01","amended_by":"BGBl. I Nr. 71/2023"} -->
+<!-- {"label":"§ 5","id":"NOR40257944","since":"2024-01-01","amended_by":"BGBl. I Nr. 204/2023"} -->
 
 **Datenübermittlung**
 § 5. (1) Folgende personenbezogene Daten sind, soweit diese den in Z 1 bis 4 genannten Stellen vorliegen, zum Zweck der Abwicklung und Auszahlung des regionalen Klimabonus gemäß § 2 auf Verlangen der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie unentgeltlich elektronisch zu übermitteln:
@@ -62,7 +62,8 @@ language_status: "official"
 - 3. von der Bundesministerin für Justiz: die Information darüber, welche Personen sich zumindest einen Tag im Kalenderjahr, für das der regionale Klimabonus ausbezahlt wird, in gerichtlich oder behördlich angeordneter Haft oder freiheitsentziehender Maßnahme befunden haben;
 - 4. vom Bundesminister für Inneres: die Information darüber, welche Personen sich zumindest einen Tag im Kalenderjahr, für das der regionale Klimabonus ausbezahlt wird, in gerichtlich oder behördlich angeordneter Haft befunden haben;
 - 5. vom Sozialministeriumservice: Daten betreffend den Nachweis der Mobilitätseinschränkung im Sinne des § 3 Abs. 3. Diese sind der (die) Familienname(n), der (die) Vorname(n), Adresse, Geburtsdatum, Behindertenpass mit der Zusatzeintragung „Unzumutbarkeit der Benützung öffentlicher Verkehrsmittel gültig ab“, sowie Behindertenpass mit der Zusatzeintragung „Unzumutbarkeit der Benützung öffentlicher Verkehrsmittel gültig bis,“
-- 6. von den Trägern der gesetzlichen Sozialversicherung: der (die) Familienname(n) und der (die) Vorname(n), Geburtsdatum und die internationale Kontonummer (IBAN) aller Personen, die eine wiederkehrende Geldleistung von diesen beziehen oder empfangen, sowie Vor- und Familienname der Kontoinhaberin oder des Kontoinhabers, wenn diese Person von der die Geldleistung beziehenden Person abweicht.
+- 6. von den Trägern der gesetzlichen Sozialversicherung: der (die) Familienname(n) und der (die) Vorname(n), Geburtsdatum und die internationale Kontonummer (IBAN) aller Personen, die eine wiederkehrende Geldleistung von diesen beziehen oder empfangen, sowie Vor- und Familienname der Kontoinhaberin oder des Kontoinhabers, wenn diese Person von der die Geldleistung beziehenden Person abweicht;
+- 7. vom Bundeskanzler: der (die) Familienname(n) und der (die) Vorname(n), Geburtsdatum und die internationale Kontonummer (IBAN) aller Personen, die eine wiederkehrende Geldleistung vom Bund beziehen oder empfangen, sowie Vor- und Familienname der Kontoinhaberin oder des Kontoinhabers, wenn diese Person von der die Geldleistung beziehenden Person abweicht.
 (2) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie ist berechtigt, die in Abs. 1 angeführten personenbezogenen Daten für die Abwicklung und Auszahlung des regionalen Klimabonus gemäß § 2 zu verarbeiten. Personenbezogene Daten sind spätestens sieben Jahre nach Ablauf des Kalenderjahres, für das der Klimabonus ausgezahlt wurde, zu löschen.
 (3) Die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie ist ermächtigt, das Verfahren für die elektronische Übermittlung im Einvernehmen mit dem Bundesminister für Finanzen, der Bundesministerin für Justiz, dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz sowie dem Bundesminister für Inneres einer zu erlassenden Verordnung festzulegen.
 
@@ -92,10 +93,11 @@ language_status: "official"
 § 9. Mit der Vollziehung dieses Bundesgesetzes ist hinsichtlich des § 3 Abs. 4 und § 4 Abs. 4 die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen sowie hinsichtlich des § 5 Abs. 3 die Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie im Einvernehmen mit dem Bundesminister für Finanzen, der Bundesministerin für Justiz, dem Bundesminister für Soziales, Gesundheit, Pflege und Konsumentenschutz sowie dem Bundesminister für Inneres betraut. Im Übrigen obliegt die Vollziehung dieses Bundesgesetzes der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40253487","since":"2023-07-01","amended_by":"BGBl. I Nr. 71/2023"} -->
+<!-- {"label":"§ 10","id":"NOR40257945","since":"2024-01-01","amended_by":"BGBl. I Nr. 204/2023"} -->
 
 **Inkrafttreten**
 § 10. (1) Dieses Bundesgesetz tritt mit 1. März 2022 in Kraft. Ausführungsbestimmungen zu § 7 sind bis zum 31. August 2022 zu erlassen und in Kraft zu setzen.
 (2) Verordnungen auf Grund dieses Bundesgesetzes können bereits ab dem seiner Kundmachung folgenden Tag erlassen werden. Verordnungen dürfen jedoch frühestens mit 1. Juli 2022 zur Anwendung kommen.
 (3) § 5 Abs. 1 Z. 2, Z. 3 und Z. 4 in der Fassung des BGBl. I Nr. 47/2022 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (4) § 2 Abs. 1, 5 und 6, § 3 Abs. 1 und 4, § 5, §§ 7, 8 (neu), 9 (neu) und § 10 Abs. 4 (neu) in der Fassung des Bundesgesetzes BGBl. I Nr. 71/2023 treten mit dem der Kundmachung folgenden Tag in Kraft; gleichzeitig tritt § 8 samt Überschrift außer Kraft.
+(5) § 5 Abs. 1 Z. 7 in der Fassung des Bundesgesetzes BGBl. I Nr. 204/2023 tritt mit dem der Kundmachung folgenden Tag in Kraft.
