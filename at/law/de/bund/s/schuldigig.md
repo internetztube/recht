@@ -57,7 +57,7 @@ als außerordentliche Schüler geführt werden.
 (3) Begünstigte können im Schuljahr 2022/23 auch Schülerinnen und Schüler der 6. bis 8. Schulstufe sein, die eine schulstufenübergreifende Klasse besuchen, für welche ein digitales Endgerät für die Teilnahme am Unterricht dieser Klasse notwendig ist, wenn bisher kein Eigentumsübergang gemäß § 5 erfolgt ist.
 
 ## § 5
-<!-- {"label":"§ 5","id":"NOR40248425","since":"2022-09-01","amended_by":"BGBl. I Nr. 185/2022"} -->
+<!-- {"label":"§ 5","id":"NOR40257251","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **Eigentumsübergang und Eigenanteil**
 § 5. (1) Der Übergang des Eigentums von der Republik Österreich an die Begünstigten erfolgt mit einer nachweislichen Übergabe des digitalen Endgerätes an die Schülerin oder den Schüler durch die Schulleitung oder eine von dieser beauftragte Person. Eine Übertragung des Eigentums an einem digitalen Endgerät gemäß § 3 darf je Begünstigtem nur einmal erfolgen.
@@ -68,8 +68,12 @@ als außerordentliche Schüler geführt werden.
   - a) von Mindestsicherung, Sozialhilfe oder einer Ausgleichszulage gemäß § 292 des Allgemeinen Sozialversicherungsgesetzes (ASVG), BGBl. Nr. 18/1956, § 149 des Gewerblichen Sozialversicherungsgesetzes (GSVG), BGBl. Nr. 560/1978, oder § 140 des Bauern-Sozialversicherungsgesetzes (BSVG), BGBl. Nr. 559/1978, oder
   - b) von Notstandshilfe gemäß § 33 des Arbeitslosenversicherungsgesetzes 1977, BGBl. Nr. 609/1977,
 lebt oder
-- 3. eine Befreiung von Gebühren gemäß § 3 Abs. 5 Rundfunkgebührengesetz, BGBl. I Nr. 159/1999, oder der Ökostrompauschale des Ökostromgesetzes 2012, BGBl. I Nr. 75/2011, eine Anwendung des § 72a des Erneuerbaren-Ausbau-Gesetzes, BGBl. I Nr. 150/2021 oder eine Zuerkennung eines Zuschusses zu Fernsprechentgelten des Fernsprechentgeltzuschussgesetzes, BGBl. I Nr. 142/2000 vorliegt oder
-- 4. eine volle Erziehung im Sinne der Kinder- und Jugendhilfegesetze der Bundesländer gewährt worden ist.
+- 3. im Fall
+  - a) der Befreiung von der Beitragspflicht gemäß § 4a des ORF-Beitrags-Gesetzes 2024, BGBl. I Nr. 112/2023,
+  - b) der Anwendung des § 72a des Erneuerbaren-Ausbau-Gesetzes, BGBl. I Nr. 150/2021, oder
+  - c) der Zuerkennung eines Zuschusses zu Fernsprechentgelten des Fernsprechentgeltzuschussgesetzes, BGBl. I Nr. 142/2000,
+vorliegt oder
+- 4. wenn eine volle Erziehung im Sinne der Kinder- und Jugendhilfegesetze der Bundesländer gewährt worden ist.
 Die Erziehungsberechtigen haben ab dem Schuljahr 2022/23 den Antrag auf Befreiung vom Eigenanteil bis zum Ende des jeweiligen Unterrichtsjahres zu stellen und das Vorliegen von Tatsachen gemäß Z 1 bis Z 4 durch Vorlage eines amtlichen, insbesondere auf elektronischem Wege einzubringenden, Dokumentes, insbesondere eines Bescheides, den Bezug der Beihilfe, Mindestsicherung oder Sozialhilfe, Ausgleichszulage oder Notstandshilfe der mit der Abwicklung betrauten Stelle nachzuweisen.
 
 ## § 6

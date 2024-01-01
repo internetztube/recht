@@ -30,30 +30,31 @@ language_status: "official"
 (6) Das Geschäftsjahr der Bundesanstalt ist das Kalenderjahr.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40185585","since":"2017-01-01"} -->
+<!-- {"label":"§ 2","id":"NOR40257298","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **Zielbestimmung**
-§ 2. Die Bundesanstalt soll dazu beitragen, das Wissen über die nationalsozialistischen Massenverbrechen im ehemaligen Konzentrationslager Mauthausen (im Folgenden: KZ Mauthausen), im ehemaligen Konzentrationslager Gusen (im Folgenden: KZ Gusen) sowie in allen Außenlagern (Anlage 1) im öffentlichen Gedächtnis zu verankern und zu bewahren, die gesellschaftliche Reflexion über deren Ursachen und Folgen zu fördern, über Bezüge zu jeglicher Form von Rassismus, Antisemitismus, Fremdenfeindlichkeit oder Völkermord aufzuklären und diesen entgegenzutreten. In diesem Sinne hat sie die gemäß § 22 überlassenen Immobilien, die an die in den nationalsozialistischen Konzentrationslagern begangenen Verbrechen erinnern, zu betreiben. Die Bundesanstalt hat wissenschaftliche, pädagogische, kultur- und gedenkpolitische Aufgaben in gemeinnütziger Weise öffentlich wahrzunehmen. Aufgrund der internationalen und nationalen gesellschafts-, staats- und bildungspolitischen Bedeutung dieser historischen Orte verpflichtet sich der Bund zur nachhaltigen Sicherstellung der Aufgabenwahrnehmung durch dauerhafte Finanzierung.
+§ 2. Die Bundesanstalt soll dazu beitragen, das Wissen über die nationalsozialistischen Massenverbrechen im ehemaligen Konzentrationslager Mauthausen (im Folgenden: KZ Mauthausen), im ehemaligen Konzentrationslager Gusen (im Folgenden: KZ Gusen) sowie in allen Außenlagern (Anlage 1) im öffentlichen Gedächtnis zu verankern und zu bewahren, die gesellschaftliche Reflexion über deren Ursachen und Folgen zu fördern, über Bezüge zu jeglicher Form von Rassismus, Antisemitismus, Antiziganismus, Homophobie, Fremdenfeindlichkeit oder Völkermord aufzuklären und diesen entgegenzutreten. In diesem Sinne hat sie die gemäß § 22 überlassenen Immobilien, die an die in den nationalsozialistischen Konzentrationslagern begangenen Verbrechen erinnern, zu betreiben. Die Bundesanstalt hat wissenschaftliche, pädagogische, kultur- und gedenkpolitische Aufgaben in gemeinnütziger Weise öffentlich wahrzunehmen. Aufgrund der internationalen und nationalen gesellschafts-, staats- und bildungspolitischen Bedeutung dieser historischen Orte verpflichtet sich der Bund zur nachhaltigen Sicherstellung der Aufgabenwahrnehmung durch dauerhafte Finanzierung.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40185586","since":"2017-01-01"} -->
+<!-- {"label":"§ 3","id":"NOR40257299","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **2. Abschnitt**
 **Aufgaben und Finanzierung der Bundesanstalt**
 **Aufgaben der Bundesanstalt**
 § 3. Die Bundesanstalt hat im Sinne der Zielbestimmung des § 2 und im öffentlichen Interesse insbesondere die folgenden Aufgaben zu erfüllen:
 - 1. die Bewahrung und Förderung des Gedenkens an die Opfer des Nationalsozialismus im KZ Mauthausen, im KZ Gusen sowie in allen Außenlagern und Orten, an denen Verbrechen im Zusammenhang mit dem KZ Mauthausen und dem ehemaligen Konzentrationslager Dachau auf österreichischem Staatsgebiet verübt wurden, insbesondere die Unterstützung und Förderung von Gedenkveranstaltungen;
-- 2. die Betreuung von Überlebenden, deren Angehörigen und der Besucher der Gedenkstätte;
+- 2. die Betreuung von Überlebenden, deren Angehörigen und der Besucher der Gedenkstätten;
 - 3. die wissenschaftliche Erforschung und Dokumentation der Geschichte der KZ Mauthausen und Gusen und aller Außenlager sowie die Förderung dieser wissenschaftlichen Erforschung und Dokumentation;
 - 4. die Sammlung, Bewahrung und öffentliche Zugänglichmachung der Zeugnisse dieser Geschichte;
 - 5. die Vermittlung dieser Geschichte an eine möglichst große Öffentlichkeit und die Erarbeitung von Vermittlungsmodellen;
-- 6. die Präventionsarbeit gegen nationalsozialistische Wiederbetätigung, jegliche Form von Rassismus, Antisemitismus, Fremdenfeindlichkeit und Demokratiefeindlichkeit;
+- 6. die Präventionsarbeit gegen nationalsozialistische Wiederbetätigung, jegliche Form von Rassismus, Antisemitismus, Antiziganismus, Homophobie, Fremdenfeindlichkeit und Demokratiefeindlichkeit;
 - 7. die Konzeption und Durchführung von wissenschaftlichen und pädagogischen Fachtagungen und kulturellen Veranstaltungen;
 - 8. die Förderung der Zusammenarbeit mit nationalen und internationalen Gedenkstätten, Museen, Forschungs- und Kultureinrichtungen, dem Comité International de Mauthausen, dem Mauthausen Komitee Österreich und sonstigen relevanten Institutionen sowie die Förderung der genannten Stellen;
-- 9. die Verwaltung der überlassenen Immobilien (§ 22).
+- 9. die Verwaltung der überlassenen Immobilien;
+- 10. die Neugestaltung der KZ-Gedenkstätte Gusen.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40185587","since":"2017-01-01"} -->
+<!-- {"label":"§ 4","id":"NOR40257300","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **Finanzierung der Bundesanstalt**
 § 4. (1) Zur Deckung der Kosten der Bundesanstalt und ihrer Aufgaben gemäß § 3, einschließlich der notwendigen Personal- und Sachkosten sowie aller Aufwendungen, die zur Verwirklichung der Ziele und Aufgaben nach § 2 und § 3 nötig sind, leistet der Bundesminister für Inneres jährliche Zuwendungen an die Bundesanstalt auf Basis des Vorhabensberichts nach § 14 Abs. 2 und nach Maßgabe des jährlichen Bundesfinanzgesetzes. Die jährlich anzupassenden finanziellen Zuwendungen haben im jeweiligen Kalenderjahr in zwei Teilbeträgen vorschüssig bis zum 5. Jänner und 5. Juli zu erfolgen.
@@ -63,8 +64,15 @@ language_status: "official"
 - 3. Lizenz- oder Leihgebühren,
 - 4. Pacht- oder Mieteinnahmen sowie
 - 5. auf Grund von Erbschaft, Schenkung oder Spenden lukrierte finanzielle Mittel.
-Mittel aus sonstigen Einnahmen können im Einvernehmen mit der Burghauptmannschaft Österreich und der Bundesimmobiliengesellschaft auch für die Erhaltung und Instandsetzung der überlassenen Immobilien (§ 22) verwendet werden.
+Mittel aus sonstigen Einnahmen können im Einvernehmen mit der Burghauptmannschaft Österreich und der Bundesimmobiliengesellschaft auch für die Erhaltung und Instandsetzung der überlassenen Immobilien verwendet werden.
 (3) Weist die Bundesanstalt nach, dass sie außerplanmäßige Mittel benötigt, die aus den in den vorstehenden Absätzen genannten Mitteln nicht bedeckt werden können, so kann der Bund einen zusätzlichen Beitrag leisten, soweit hierfür bundesfinanzgesetzlich vorgesorgt ist und die Bundesanstalt die ihr zu Gebote stehenden Optimierungspotentiale nach den Grundsätzen der Sparsamkeit, Wirtschaftlichkeit und Zweckmäßigkeit genützt hat.
+
+## § 4a
+<!-- {"label":"§ 4a","id":"NOR40257308","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
+
+**Neugestaltung der KZ-Gedenkstätte Gusen**
+§ 4a. (1) Die Restaurierung und Instandsetzung (Neugestaltung) der KZ-Gedenkstätte Gusen beinhaltet die Sanierung und Adaptierung bestehender Objekte, die Errichtung von Neubauten, die infrastrukturelle Erschließung und landschaftsplanerische Gestaltung der Außenareale der KZ-Gedenkstätte Gusen sowie die inhaltliche Kuratierung und Bereitstellung von Informations- und Bildungsangeboten. Hinsichtlich der Finanzierung ist § 4 Abs. 1 sinngemäß anzuwenden; die hierfür geleisteten Mittel sind in einem eigenen Verrechnungskreis zu verwalten.
+(2) Die Bundesanstalt schließt mit der Burghauptmannschaft Österreich eine Vereinbarung zur Umsetzung der Neugestaltung der KZ-Gedenkstätte Gusen ab, in der festgelegt wird, dass die Burghauptmannschaft Österreich sämtliche bauliche Dienstleistungen gegen Ersatz der Fremdkosten zu erbringen hat.
 
 ## § 5
 <!-- {"label":"§ 5","id":"NOR40185588","since":"2017-01-01"} -->
@@ -130,7 +138,7 @@ Mittel aus sonstigen Einnahmen können im Einvernehmen mit der Burghauptmannscha
 (6) Die Tätigkeit der Mitglieder des Kuratoriums ist ehrenamtlich ohne Anspruch auf Aufwandsersatz.
 
 ## § 10
-<!-- {"label":"§ 10","id":"NOR40185593","since":"2017-01-01"} -->
+<!-- {"label":"§ 10","id":"NOR40257301","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **Verantwortung und Aufgaben des Kuratoriums**
 § 10. (1) Dem Kuratorium obliegt die wirtschaftliche Aufsicht über die Geschäftsführung. Dabei haben die Mitglieder des Kuratoriums die Sorgfalt eines ordentlichen Geschäftsmannes anzuwenden.
@@ -144,7 +152,7 @@ Mittel aus sonstigen Einnahmen können im Einvernehmen mit der Burghauptmannscha
 - 4. die Genehmigung des Vorhabensberichts gemäß § 14 Abs. 2;
 - 5. die Bestellung der Abschlussprüfer des Jahresabschlusses;
 - 6. die Genehmigung des Lageberichtes der Bundesanstalt und Feststellung des Jahresabschlusses gemäß § 14 Abs. 3 und die Berichterstattung darüber an den Bundesminister für Inneres;
-- 7. die Genehmigung der Kollektivverträge und allfälliger Betriebsvereinbarungen der Bundesanstalt;
+- 7. die Genehmigung der Kollektivverträge der Bundesanstalt;
 - 8. die Information des Bundesministers für Inneres über die Geschäftsordnung gemäß § 8 Abs. 6;
 - 9. die Entlastung der Geschäftsführung;
 - 10. die Bestellung und Abberufung der Mitglieder des wissenschaftlichen Beirates;
@@ -188,7 +196,7 @@ Mittel aus sonstigen Einnahmen können im Einvernehmen mit der Burghauptmannscha
 (4) Der Jahresabschluss ist unter sinngemäßer Anwendung der §§ 189 bis 243 des Unternehmensgesetzbuch – UGB, dRGBl. S 219/1897, zu erstellen. Dafür ist die Bundesanstalt wie eine kleine Kapitalgesellschaft im Sinn des § 221 Abs. 1 UGB zu behandeln.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40185598","since":"2017-01-01"} -->
+<!-- {"label":"§ 15","id":"NOR40257302","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **Konstituierung der Beiräte**
 § 15. (1) Zur fachlichen Unterstützung und Beratung des Geschäftsführers und des Kuratoriums werden
@@ -223,7 +231,7 @@ konstituiert. Beide Beiräte sind bei ihrer Tätigkeit unabhängig und weisungsf
 - 24. aus einem Vertreter des Österreichischen Seniorenrates und
 - 25. aus einem Vertreter der Bundes-Jugendvertretung.
 (4) Der Internationale Beirat Mauthausen kann durch das Kuratorium im Einvernehmen mit dem Geschäftsführer um weitere nationale und internationale Mitglieder ergänzt werden.
-(5) Die Funktionsperiode beider Beiräte beträgt fünf Jahre. Eine wiederholte Entsendung ist möglich. Die jeweils entsendende Stelle gemäß Abs. 3 nominiert einen Vertreter und Stellvertreter. Hinsichtlich der Abberufung oder des Ausscheidens eines Mitglieds gilt § 8 Abs. 2 und 3 sinngemäß.
+(5) Die Funktionsperiode beider Beiräte beträgt fünf Jahre. Eine wiederholte Entsendung ist möglich. Die jeweils entsendende Stelle gemäß Abs. 3 nominiert einen Vertreter und Stellvertreter und hat bei der Entsendung auf eine geschlechterspezifische Ausgewogenheit zu achten. Hinsichtlich der Abberufung oder des Ausscheidens eines Mitglieds gilt § 8 Abs. 2 und 3 sinngemäß.
 (6) Zur Wahrnehmung des Vorsitzes wählt jeder Beirat aus seiner Mitte einen Vorsitzenden und einen Stellvertreter.
 (7) Der Geschäftsführer hat jene Stellen, die zur Entsendung von Mitgliedern berechtigt sind, hierzu unverzüglich einzuladen und für die Einberufung der konstituierenden Sitzungen zu sorgen.
 (8) Die Tätigkeit der Mitglieder des Internationalen Beirats Mauthausen ist ehrenamtlich ohne Anspruch auf Aufwandersatz. Die Erstattung der Aufenthalts- und Reisekosten für Mitglieder des wissenschaftlichen Beirats sind in der Geschäftsordnung der Bundesanstalt festzulegen.
@@ -281,12 +289,12 @@ konstituiert. Beide Beiräte sind bei ihrer Tätigkeit unabhängig und weisungsf
 (3) Sammlungsobjekte werden an die Bundesanstalt übertragen und können von dieser nicht veräußert werden.
 
 ## § 22
-<!-- {"label":"§ 22","id":"NOR40185605","since":"2017-01-01"} -->
+<!-- {"label":"§ 22","id":"NOR40257303","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **Überlassung von Immobilien**
-§ 22. (1) Auf Dauer ihres Gedenkstättenbetriebs, werden der Bundesanstalt die in der Anlage 2 angeführten, im Eigentum des Bundes oder der Bundesimmobiliengesellschaft stehenden Immobilien zur unentgeltlichen Nutzung überlassen.
-(2) Hinsichtlich der Abgrenzung der Zuständigkeiten zur Verwaltung und Erhaltung der überlassenen Immobilien, ist zwischen der Bundesanstalt und dem Bundesminister für Wissenschaft, Forschung und Wirtschaft, dieser vertreten durch die Burghauptmannschaft Österreich und im Falle der KZ-Gedenkstätte Melk mit der Bundesimmobiliengesellschaft, eine Vereinbarung abzuschließen.
-(3) Ein Verkauf oder die Belastung dieser Liegenschaften ist unzulässig.
+§ 22. (1) Auf Dauer ihres Gedenkstättenbetriebs werden der Bundesanstalt die in der Anlage 2 angeführten, im Eigentum des Bundes oder der Bundesimmobiliengesellschaft stehenden Immobilien zur unentgeltlichen Nutzung überlassen.
+(2) Hinsichtlich der Abgrenzung der Zuständigkeiten zur Verwaltung und Erhaltung der überlassenen Immobilien ist zwischen der Bundesanstalt und dem jeweiligen Eigentümer oder dessen Eigentümervertreter eine Vereinbarung abzuschließen.
+(3) Ein Verkauf oder die Belastung dieser Liegenschaften ist unzulässig. Dies gilt nicht für Arrondierungen und die Einräumung von Dienstbarkeiten an Dritte, soweit diese für die Aufgabenwahrnehmung durch die Bundesanstalt geboten ist.
 
 ## § 23
 <!-- {"label":"§ 23","id":"NOR40185606","since":"2017-01-01"} -->
@@ -336,12 +344,12 @@ konstituiert. Beide Beiräte sind bei ihrer Tätigkeit unabhängig und weisungsf
 (2) Sämtliche Arbeitsstätten der Bundesanstalt bilden einen einheitlichen Betrieb im Sinne des § 34 Arbeitsverfassungsgesetz – ArbVG, BGBl. Nr. 22/1974.
 
 ## § 29
-<!-- {"label":"§ 29","id":"NOR40202654","since":"2018-05-25","amended_by":"BGBl. I Nr. 32/2018"} -->
+<!-- {"label":"§ 29","id":"NOR40257304","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **7. Abschnitt**
 **Sonstige Regelungen**
 **Datenschutzrechtliche Bestimmungen**
-§ 29. (1) Die Bundesanstalt übernimmt im Rahmen der Gesamtrechtsnachfolge (§ 21 Abs. 1) die Funktion als Verantwortliche gemäß Art. 4 Z 7 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 4.5.2016 S. 1, (im Folgenden: DSGVO) für die im Bereich der KZ-Gedenkstätte Mauthausen am Tage vor der Gesamtrechtsnachfolge verarbeiteten Daten.
+§ 29. (1) Die Bundesanstalt übernimmt im Rahmen der Gesamtrechtsnachfolge (§ 21 Abs. 1) die Funktion als Verantwortliche gemäß Art. 4 Z 7 der Verordnung (EU) 2016/679 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten, zum freien Datenverkehr und zur Aufhebung der Richtlinie 95/46/EG (Datenschutz-Grundverordnung), ABl. Nr. L 119 vom 04.05.2016 S. 1, in der Fassung der Berichtigung ABl. Nr. L 74 vom 04.03.2021 S. 35, (im Folgenden: DSGVO) für die im Bereich der KZ-Gedenkstätte Mauthausen am Tage vor der Gesamtrechtsnachfolge verarbeiteten Daten.
 (2) Die Bundesanstalt ist ermächtigt, personenbezogene Daten zu verarbeiten soweit dies zur Erfüllung der ihr übertragenen Aufgaben (§ 3) erforderlich ist. Davon erfasst ist insbesondere auch das Recht, geeignete Personen und Einrichtungen zur Verarbeitung personenbezogener Daten aus historischen Quellen zu beauftragen.
 (3) Die Bundesanstalt ist zur Auskunftserteilung an Betroffene und zur Übermittlung personenbezogener Daten von Überlebenden (wie insbesondere Namen und Identitäten von ehemaligen Gefangenen des KZ Mauthausen und seiner Außenlager) oder anderer Personen mit Bezug zum KZ Mauthausen oder seiner Außenlager an Verwandte von Betroffenen, oder an Dritte für Zwecke wissenschaftlicher Untersuchungen befugt. In allen genannten Fällen ist die Identität in geeigneter Form nachzuweisen.
 (4) Protokolldaten über tatsächlich durchgeführte Verarbeitungsvorgänge, wie insbesondere Änderungen, Abfragen und Übermittlungen, sind drei Jahre lang aufzubewahren.
@@ -388,10 +396,10 @@ konstituiert. Beide Beiräte sind bei ihrer Tätigkeit unabhängig und weisungsf
 § 35. Soweit in diesem Bundesgesetz auf andere Bundesgesetze verwiesen wird, bezieht sich dieser Verweis auf die jeweils geltende Fassung.
 
 ## § 36
-<!-- {"label":"§ 36","id":"NOR40185619","since":"2017-01-01"} -->
+<!-- {"label":"§ 36","id":"NOR40257305","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **Personenbezogene Bezeichnungen**
-§ 36. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für beide Geschlechter.
+§ 36. Bei den in diesem Bundesgesetz verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für alle Geschlechter in gleicher Weise.
 
 ## § 37
 <!-- {"label":"§ 37","id":"NOR40257306","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
@@ -422,7 +430,32 @@ Nach derzeitigem Forschungsstand befanden sich an folgenden Standorten Außenlag
 Amstetten, Bachmanning, Bretstein, Dipoldsau, Ebensee, Eisenerz, Enns, Grein, Großraming, Gunskirchen, Gusen I, Gusen II, Gusen III, Hirtenberg, Klagenfurt, Leibnitz, Lenzing, Linz I, Linz II, Linz III, Loiblpaß (Nord), Loiblpaß (Süd), Melk, Passau I, Passau II, Peggau, Redl-Zipf, St. Aegyd, St. Lambrecht (Frauenlager), St. Lambrecht (Männerlager), St. Valentin, Schloss Lannach, Schloss Lind, Schloss Mittersill, Steyr, Ternberg, Vöcklabruck, Wels II, Wiener Neudorf, Wiener Neustadt, Wien-Floridsdorf, Wien-Hinterbrühl, Wien-Saurerwerke, Wien-Schönbrunn, Wien-Schwechat (Heidfeld), Wien-Schwechat („Santa“).
 
 ## Anl. 2
-<!-- {"label":"Anl. 2","id":"NOR40185623","since":"2017-01-01"} -->
+<!-- {"label":"Anl. 2","id":"NOR40257307","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
 
-**Anlage 2**
-(Anm.: Anlage 2 als PDF dokumentiert)
+| Anlage 2 |
+| Objekt | Grundstücks- nummer (Stand 4. September 2023 | Katastralgemeinde (Stand 4. September 2023) | EZ (Stand 4. September 2023) |
+| KZ-Gedenkstätte Mauthausen | 822 | Mauthausen (KG 43107) | 558 |
+| 823 | Mauthausen (KG 43107) | 558 |
+| 827 | Mauthausen (KG 43107) | 558 |
+| 1031 | Mauthausen (KG 43107) | 558 |
+| 1049 | Mauthausen (KG 43107) | 558 |
+| 1055 | Mauthausen (KG 43107) | 558 |
+| 1111 | Mauthausen (KG 43107) | 558 |
+| 1123 | Mauthausen (KG 43107) | 558 |
+| 1142/4 | Marbach (KG 43106) | 558 |
+| 844 | Mauthausen (KG 43107) | 578 |
+| 967 | Mauthausen (KG 43107) | 578 |
+| 1000 | Mauthausen (KG 43107) | 578 |
+| 1006 | Mauthausen (KG 43107) | 578 |
+| 1015 | Mauthausen (KG 43107) | 578 |
+| 1017 | Mauthausen (KG 43107) | 598 |
+| KZ-Gedenkstätte Gusen | 231/2 | St. Georgen an der Gusen (KG 43111) | 195 |
+| 247/4 | St. Georgen an der Gusen (KG 43111) | 195 |
+| 244/1 | St. Georgen an der Gusen (KG 43111) | 1173 |
+| 1605/1 | Langenstein (KG 43104) | 356 |
+| 1589/3 | Langenstein (KG 43104) | 356 |
+| 1589/4 | Langenstein (KG 43104) | 356 |
+| 1551/1 | Langenstein (KG 43104) | 526 |
+| 1551/8 | Langenstein (KG 43104) | 526 |
+| KZ-Gedenkstätte/Opferfriedhof Ebensee | 616/689 | Ebensee (KG 42003) | 879 |
+| KZ-Gedenkstätte Melk | 617 | Melk (KG 14143) | 889 |
