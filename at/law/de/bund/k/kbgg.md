@@ -279,9 +279,10 @@ Die Berechnung des fiktiven Wochengeldes nach Z 3 und 4 erfolgt mit der Maßgabe
 (2) Das Kinderbetreuungsgeld nach Abs. 1 beträgt in jedem Fall mindestens den Tagsatz nach Abs. 1 Z 5, höchstens jedoch 66 € (Anm. 1) täglich.
 (2a) Mit Wirksamkeit ab 1. Jänner eines jeden Jahres, erstmals mit 1. Jänner 2023, ist der Höchstbetrag (Abs. 2) mit dem Anpassungsfaktor des § 108f ASVG zu vervielfachen. Der Vervielfachung ist der Betrag zugrunde zu legen, der am 31. Dezember des vorangegangenen Jahres in Geltung steht. Der vervielfachte Betrag ist kaufmännisch auf zwei Dezimalstellen zu runden.
 (3) Maßgebliche Einkünfte sind jene Einkünfte gemäß § 2 Abs. 3 Z 1 bis 3 des EStG 1988 sowie Einkünfte gemäß § 2 Abs. 3 Z 4 des EStG 1988, wenn sie auf Grund eines bestehenden Dienstverhältnisses erzielt wurden, die im zum Zeitpunkt der Antragstellung geltenden Einkommensteuerbescheid für das letzte Kalenderjahr vor der Geburt des Kindes ausgewiesen sind. Liegt zum Zeitpunkt der Antragstellung noch kein Einkommensteuerbescheid für dieses Kalenderjahr vor, ist der erste erlassene Einkommensteuerbescheid für dieses Kalenderjahr heranzuziehen. Bis zur Feststellung der tatsächlichen Höhe gebührt Kinderbetreuungsgeld vorläufig in der nach § 33 Abs. 5 festgelegten Höhe. Abweichend von § 30 erfolgt eine Berichtigung der Leistungshöhe aufgrund späterer Abänderungen und Aufhebungen dieses Einkommensteuerbescheides (insbesondere nach den §§ 276 Abs. 1, 293 bis 303 BAO), sofern die Berichtigung ausdrücklich verlangt wird oder eine von Amts wegen eingeleitete Überprüfung ergibt, dass die Abänderung und Aufhebung des Bescheides nicht auf ein überwiegendes Verschulden der Abgabenbehörde zurückzuführen ist.
-(4) Werden die in § 24c vorgesehenen Mutter-Kind-Pass-Untersuchungen nicht bis zu den vorgesehen Zeitpunkten nachgewiesen, so reduziert sich der Anspruch auf Kinderbetreuungsgeld für jeden Elternteil um 1 300 Euro.
+(4) Werden die in § 24c vorgesehenen Eltern-Kind-Pass-Untersuchungen nicht bis zu den vorgesehen Zeitpunkten nachgewiesen, so reduziert sich der Anspruch auf Kinderbetreuungsgeld für jeden Elternteil um 1 300 Euro.
 (__________________
-Anm. 1: gemäß BGBl. II Nr. 413/2022 für 2023: 69,83 €)
+Anm. 1: gemäß BGBl. II Nr. 328/2023 für 2024: 76,60 €
+gemäß BGBl. II Nr. 314/2024 für 2025: 80,12 €)
 
 ## § 24b
 <!-- {"label":"§ 24b","id":"NOR40182289","since":"2017-03-01","amended_by":"BGBl. I Nr. 53/2016"} -->
@@ -299,7 +300,7 @@ Anm. 1: gemäß BGBl. II Nr. 413/2022 für 2023: 69,83 €)
 ## § 24c
 <!-- {"label":"§ 24c","id":"NOR40255888","since":"2024-01-01","amended_by":"BGBl. I Nr. 115/2023"} -->
 
-**Mutter-Kind-Pass-Untersuchungen**
+**Eltern-Kind-Pass-Untersuchungen**
 § 24c. (1) Anspruch auf Kinderbetreuungsgeld in voller Höhe besteht nur, sofern
 - 1. die fünf Untersuchungen während der Schwangerschaft sowie die erste Untersuchung des Kindes nach der in § 7 Abs. 1 genannten Verordnung vorgenommen und bei der Beantragung des Kinderbetreuungsgeldes durch Vorlage der entsprechenden Untersuchungsbestätigungen nachgewiesen werden und
 - 2. die zweite bis fünfte Untersuchung des Kindes bis zur Vollendung des 14. Lebensmonates nach der in § 7 Abs. 1 genannten Verordnung vorgenommen und spätestens bis zur Vollendung des 15. Lebensmonates des Kindes durch Vorlage der entsprechenden Untersuchungsbestätigungen nachgewiesen werden.
