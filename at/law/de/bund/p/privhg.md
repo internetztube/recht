@@ -95,11 +95,11 @@ language_status: "official"
 (6) An jeder Privathochschule ist ein Betriebsrat nach den Bestimmungen des §§50 ff Arbeitsverfassungsgesetzes (ArbVG), BGBl. Nr. 22/1974, zu wählen. Gemäß § 22a des Behinderteneinstellungsgesetzes (BEinstG), BGBl. Nr. 22/1970, sind Behindertenvertrauenspersonen zu wählen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40225367","since":"2021-01-01"} -->
+<!-- {"label":"§ 6","id":"NOR40258253","since":"2024-01-01","amended_by":"BGBl. I Nr. 188/2023"} -->
 
 **Verbot der Finanzierung durch den Bund**
-§ 6. (1) Einer Privathochschule dürfen keine nennenswerten, den Betrieb der Privathochschule sichernden geldwerten Leistungen des Bundes zuerkannt werden. Ausgenommen sind Gegenleistungen aus Verträgen über die Erbringung bestimmter Forschungsleistungen einer Privathochschule, die der Bund zur Ergänzung des Studienangebotes der öffentlichen Universitäten bei Bedarf mit einer Privathochschule abschließt, sowie geldwerte Leistungen des Bundes im Rahmen von öffentlich ausgeschriebenen Forschungs-, Technologie-, Entwicklungs- und Innovationsprogrammen. Die Beteiligungsmöglichkeit von Privathochschulen an Vergabeverfahren im Bereich von Lehrleistungen gemäß dem Bundesvergabegesetz 2018 und dem Bundesvergabegesetz Konzessionen 2018, BGBl. I Nr. 65/2018, sowie dem Bundesvergabegesetz Verteidigung und Sicherheit 2012, BGBl. I Nr. 10/2012, ist gegeben.
-(2) Privathochschulen gelten hinsichtlich der steuerlichen Behandlung von Zuwendungen an sie als Universitäten im Sinne des § 4a Abs. 3 Z 1 des Einkommensteuergesetzes 1988, BGBl. Nr. 400/1988.
+§ 6. Einer Privathochschule dürfen keine nennenswerten, den Betrieb der Privathochschule sichernden geldwerten Leistungen des Bundes zuerkannt werden. Ausgenommen sind Gegenleistungen aus Verträgen über die Erbringung bestimmter Forschungsleistungen einer Privathochschule, die der Bund zur Ergänzung des Studienangebotes der öffentlichen Universitäten bei Bedarf mit einer Privathochschule abschließt, sowie geldwerte Leistungen des Bundes im Rahmen von öffentlich ausgeschriebenen Forschungs-, Technologie-, Entwicklungs- und Innovationsprogrammen. Die Beteiligungsmöglichkeit von Privathochschulen an Vergabeverfahren im Bereich von Lehrleistungen gemäß dem Bundesvergabegesetz 2018 und dem Bundesvergabegesetz Konzessionen 2018, BGBl. I Nr. 65/2018, sowie dem Bundesvergabegesetz Verteidigung und Sicherheit 2012, BGBl. I Nr. 10/2012, ist gegeben.
+(Anm.: Abs. 2 mit Ablauf des 31.12.2023 außer Kraft getreten)
 
 ## § 7
 <!-- {"label":"§ 7","id":"NOR40225368","since":"2021-01-01"} -->
@@ -211,7 +211,7 @@ language_status: "official"
 § 13. Die in diesem Bundesgesetz enthaltenen Verweisungen auf andere Bundesgesetze gelten als Verweisungen auf die jeweils geltende Fassung.
 
 ## § 14
-<!-- {"label":"§ 14","id":"NOR40237260","since":"2021-10-01","amended_by":"BGBl. I Nr. 177/2021"} -->
+<!-- {"label":"§ 14","id":"NOR40258254","since":"2024-01-01","amended_by":"BGBl. I Nr. 188/2023"} -->
 
 **Inkrafttreten, Außerkrafttreten, Übergangsbestimmungen und Vollziehung**
 § 14. (1) Dieses Bundesgesetz tritt mit 1. Jänner 2021 in Kraft.
@@ -233,3 +233,4 @@ language_status: "official"
 (8) § 5 Abs. 3, § 8 Abs. 1 und 3 bis 5, § 9, § 10 Abs. 6, § 10a samt Überschrift, § 10b samt Überschrift, § 14 Abs. 4 Z 3 und 4 sowie Abs. 5 Z 1 in der Fassung des Bundesgesetzes BGBl. I Nr. 177/2021 treten mit 1. Oktober 2021 in Kraft.
 (9) Die Akkreditierung von Lehrgängen zur Weiterbildung und Universitätslehrgängen gemäß § 8 Abs. 4 in der Fassung vor dem 1. Oktober 2021 ist bis zum 30. September 2023 möglich.
 (10) Die Zulassung zu einem Universitätslehrgang gemäß § 3 Abs. 4 PUG sowie Lehrgängen zur Weiterbildung und Universitätslehrgängen gemäß § 8 Abs. 4 dieses Bundesgesetzes in der Fassung vor dem 1. Oktober 2021 ist bis längstens 30. September 2023 zulässig. Teilnehmerinnen und Teilnehmer, die bis zum 30. September 2023 in Lehrgänge zur Weiterbildung oder Universitätslehrgänge aufgenommen werden, haben den Lehrgang oder Universitätslehrgang ab dem 1. Oktober 2023 binnen der dreifachen Dauer der im Curriculum festgelegten Studienzeit abzuschließen. Für diese Teilnehmerinnen und Teilnehmer sind die Bestimmungen dieses Bundesgesetzes in der Fassung vor dem 1. Oktober 2021 weiterhin anzuwenden.
+(11) § 6 Abs. 2 tritt mit Ablauf des 31. Dezember 2023 außer Kraft.
