@@ -328,7 +328,7 @@ sowie die Privatzimmervermietung gemäß Art. III der BVGNovelle 1974, BGBl. Nr.
 (3) Von Abs. 2 Z 2 kann abgewichen werden, wenn dies in unvorhersehbaren Fällen zur Verhinderung eines unverhältnismäßigen wirtschaftlichen Nachteils erforderlich ist und andere Maßnahmen nicht zumutbar sind. Durch Normen der kollektiven Rechtsgestaltung können wegen tätigkeitsspezifischer Erfordernisse von Abs. 2 Z 2 abweichende Regelungen getroffen werden.
 
 ## § 30
-<!-- {"label":"§ 30","id":"NOR40232649","since":"2021-07-01"} -->
+<!-- {"label":"§ 30","id":"NOR40259175","since":"2024-01-01","amended_by":"BGBl. I Nr. 189/2023"} -->
 
 **Teilzeitarbeit**
 § 30. (1) Teilzeitarbeit liegt vor, wenn die vereinbarte Wochenarbeitszeit im Durchschnitt
@@ -359,7 +359,8 @@ unterschreitet.
 (13) Sofern in Normen der kollektiven Rechtsgestaltung oder in Arbeitsverträgen Ansprüche nach dem Ausmaß der Arbeitszeit bemessen werden, ist bei Teilzeitbeschäftigung die regelmäßig geleistete Mehrarbeit zu berücksichtigen, dies insbesondere bei der Bemessung der Sonderzahlungen.
 (14) Durch Normen der kollektiven Rechtsgestaltung können für spezifische wetterabhängige Erfordernisse abweichende Regelungen von den Bestimmungen des Abs. 2 und Abs. 3 Z 2 getroffen werden.
 (15) Die Abs. 2 bis 4, 11 und 14 gelten nicht für Teilzeitbeschäftigungen gemäß den §§ 44, 45, 51 und 57.
-(16) Die Arbeitgeberin bzw. der Arbeitgeber hat teilzeitbeschäftigte Arbeitnehmerinnen und Arbeitnehmer bei Ausschreibung von im Betrieb freiwerdenden Arbeitsplätzen, die zu einem höheren Arbeitszeitausmaß führen können, zu informieren. Die Information kann auch durch allgemeine Bekanntgabe an einer geeigneten, für die Teilzeitbeschäftigten leicht zugänglichen Stelle im Betrieb, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel erfolgen.
+(16) Die Arbeitgeberin bzw. der Arbeitgeber hat teilzeitbeschäftigte Arbeitnehmerinnen und Arbeitnehmer bei Ausschreibung von im Betrieb freiwerdenden oder neuen Arbeitsplätzen, die zu einem höheren Arbeitszeitausmaß führen können, zu informieren. Die Information kann auch durch allgemeine Bekanntgabe an einer geeigneten, für die Teilzeitbeschäftigten leicht zugänglichen Stelle im Betrieb, durch geeignete elektronische Datenverarbeitung oder durch geeignete Telekommunikationsmittel erfolgen.
+(17) Werden teilzeitbeschäftigte Arbeitnehmerinnen und Arbeitnehmer nicht von freiwerdenden oder neuen Arbeitsplätzen im Sinne von Abs. 16 informiert, haben sie Anspruch auf Schadenersatz in der Höhe von 100 Euro. Schadenersatzansprüche nach anderen Rechtsvorschriften bleiben unberührt. Der Kollektivvertrag kann Abweichendes regeln.
 
 ## § 31
 <!-- {"label":"§ 31","id":"NOR40232650","since":"2021-07-01"} -->
@@ -5063,7 +5064,7 @@ binnen sechs Wochen ab Kenntnis von der Übertretung und der Person der Täterin
 - 2. soweit sie dem Land zukommt, die Landesregierung.
 
 ## § 430
-<!-- {"label":"§ 430","id":"NOR40255871","since":"2023-10-13","amended_by":"BGBl. I Nr. 115/2023"} -->
+<!-- {"label":"§ 430","id":"NOR40259176","since":"2024-01-01","amended_by":"BGBl. I Nr. 189/2023"} -->
 
 **Inkrafttreten**
 § 430. (1) Dieses Bundesgesetz tritt mit 1. Juli 2021 in Kraft. Abweichend davon tritt § 107 mit 1. Oktober 2021 in Kraft und ist nur auf Kündigungen anzuwenden, die nach dem 30. September 2021 ausgesprochen werden.
@@ -5086,6 +5087,7 @@ binnen sechs Wochen ab Kenntnis von der Übertretung und der Person der Täterin
 (7) § 66a samt Überschrift und § 67 samt Überschrift in der Fassung des Bundesgesetzes BGBl. I Nr. 109/2023 treten mit 1. November 2023 in Kraft.
 (8) Das Inhaltsverzeichnis, § 28 Abs. 3 und 5, § 35 Abs. 1, 1a und 8, § 36 Abs. 1 und 2, § 37 Abs. 1, 3, 4 und 7, § 43 Abs. 1 und 1a, § 44 Abs. 1, § 45, § 48 Abs. 1, § 49 Abs. 1 und 2, § 50 Abs. 2, § 53 Abs. 1, § 61 Abs. 1, § 62 Abs. 2, § 63 Abs. 2, § 64 Abs. 1, § 66, § 67a samt Überschrift, § 133 und § 135a in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023 treten mit 1. November 2023 in Kraft. § 35 Abs. 1, 1a und 8, § 36 Abs. 1 und 2, § 37 Abs. 1, 3, 4 und 7, § 43 Abs. 1 und 1a, § 49 Abs. 1 und 2, und § 53 Abs. 1 sind auf Eltern (Adoptiv- oder Pflegeeltern) anzuwenden, deren Kinder ab diesem Tag geboren (adoptiert oder in unentgeltliche Pflege genommen) werden. § 44 Abs. 1, § 45, § 48 Abs. 1 und § 50 Abs. 2 sind auf Eltern (Adoptiv- oder Pflegeeltern) anzuwenden, die die Absicht der Elternteilzeit ab dem 1. November 2023 ihrer Arbeitgeberin bzw. ihrem Arbeitgeber bekannt geben.
 (9) § 28 Abs. 6 in der Fassung des Bundesgesetzes BGBl. I Nr. 115/2023 tritt mit 1. November 2023 in Kraft und findet auf Arbeitsverhinderungen Anwendung, die ab diesem Inkrafttreten erfolgen.
+(10) § 30 Abs. 16 und 17 in der Fassung des Bundesgesetzes BGBl. I Nr. 189/2023 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
 
 ## § 431
 <!-- {"label":"§ 431","id":"NOR40233050","since":"2021-07-01"} -->
