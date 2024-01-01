@@ -542,13 +542,13 @@ Kann die Erklärung nicht vorgelegt werden, so hat das Gericht gemäß § 19 FBG
 (2) Der Verwaltungsrat kann von den geschäftsführenden Direktoren jederzeit einen Bericht über die Angelegenheiten der Gesellschaft einschließlich ihrer Beziehungen zu einem Konzernunternehmen verlangen. Auch ein einzelnes Mitglied kann einen Bericht, jedoch nur an den Verwaltungsrat als solchen, verlangen; lehnen die geschäftsführenden Direktoren die Berichterstattung ab, so kann der Bericht nur dann verlangt werden, wenn ein anderes Mitglied des Verwaltungsrats das Verlangen unterstützt. Der Vorsitzende des Verwaltungsrats kann einen Bericht auch ohne Unterstützung eines anderen Verwaltungsratsmitglieds verlangen.
 
 ## § 59
-<!-- {"label":"§ 59","id":"NOR40130198","since":"2011-08-01","amended_by":"BGBl. I Nr. 53/2011"} -->
+<!-- {"label":"§ 59","id":"NOR40258399","since":"2024-01-01","amended_by":"BGBl. I Nr. 178/2023"} -->
 
 **Bestellung und Abberufung**
 § 59. (1) Der Verwaltungsrat hat einen oder mehrere geschäftsführende Direktoren auf höchstens fünf Jahre zu bestellen. Mitglieder des Verwaltungsrats können zu geschäftsführenden Direktoren bestellt werden, wenn die Mehrheit des Verwaltungsrats weiterhin aus nicht geschäftsführenden Mitgliedern besteht.
 (2) In börsenotierten Gesellschaften (§ 3 AktG) dürfen die geschäftsführenden Direktoren dem Verwaltungsrat nicht angehören.
 (3) Wird ein geschäftsführender Direktor auf eine bestimmte längere Zeit, auf unbestimmte Zeit oder ohne Zeitangabe bestellt, ist die Bestellung fünf Jahre wirksam. Eine wiederholte Bestellung ist zulässig; sie bedarf jedoch zu ihrer Wirksamkeit der schriftlichen Bestätigung durch den Vorsitzenden des Verwaltungsrats. Diese Vorschriften gelten sinngemäß für den Anstellungsvertrag.
-(4) Werden Dritte zu geschäftsführenden Direktoren bestellt, gilt für sie § 75 Abs. 2 AktG entsprechend.
+(4) Werden Dritte zu geschäftsführenden Direktoren bestellt, gilt für sie § 75 Abs. 2 bis 2c AktG entsprechend.
 (5) Geschäftsführende Direktoren können jederzeit durch Beschluss des Verwaltungsrats abberufen werden. Für die Ansprüche aus dem Anstellungsvertrag gelten die allgemeinen Bestimmungen.
 
 ## § 60
