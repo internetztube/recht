@@ -165,10 +165,10 @@ Bei einem bereits erfolgten Verbrauch des Freistellungsanspruchs über das aliqu
 § 16. Den Rechtspraktikanten gebührt für die Dauer der Gerichtspraxis ein Ausbildungsbeitrag.
 
 ## § 17
-<!-- {"label":"§ 17","id":"NOR40249250","since":"2023-01-01","amended_by":"BGBl. I Nr. 205/2022"} -->
+<!-- {"label":"§ 17","id":"NOR40257423","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **Höhe des Ausbildungsbeitrages**
-§ 17. (1) Der Ausbildungsbeitrag beträgt für einen Kalendermonat 50% des Monatsentgelts einer Vertragsbediensteten oder eines Vertragsbediensteten der Entlohnungsgruppe v1, Entlohnungsstufe 1 (§ 71 Abs. 1 VBG).
+§ 17. (1) Der Ausbildungsbeitrag beträgt für einen Kalendermonat 50%, ab dem achten Ausbildungsmonat 100% des Monatsentgelts einer Vertragsbediensteten oder eines Vertragsbediensteten der Entlohnungsgruppe v1, Entlohnungsstufe 1 (§ 71 Abs. 1 VBG).
 (2) Für je drei Monate der Gerichtspraxis gebührt eine Sonderzahlung in Höhe von 50 vH des Ausbildungsbeitrages gemäß Abs. 1 und der Kinderzulage gemäß § 19.
 
 ## § 18
