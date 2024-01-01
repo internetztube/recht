@@ -53,13 +53,13 @@ gelten für die in der Verordnung angeführten Betriebe und Tätigkeiten, soweit
 (5) Beim Auslösen von Lawinen ist die Sitzordnung an Bord des Hubschraubers so festzulegen, dass beim Abwerfen der Sprengladungen ein sicheres und unbehindertes Hantieren für alle Beteiligten möglich ist.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40215573","since":"2019-07-03"} -->
+<!-- {"label":"§ 4","id":"NOR40257579","since":"2024-01-01","amended_by":"BGBl. II Nr. 368/2023"} -->
 
 **Sprengladungen**
 § 4. (1) Arbeitgeber/innen haben dafür zu sorgen, dass nur Sprengladungen mit maximal 10 kg Sprengstoff in einer geballten Ladung verwendet werden. Jede Sprengladung muss mit zwei Sprengkapseln mit Sicherheitsanzündschnüren und geeigneten Anzündern versehen sein.
 (2) Es dürfen nur Sprengladungen verwendet werden, die auf der Schneedecke so wenig wie möglich abgleiten.
 (3) Für die Zündung der Sprengladungen sind Sicherheitsanzündschnüre zu verwenden. Die Sicherheitsanzündschnüre sind an der Ladung so zu befestigen, dass sich die einzelnen Zündschnurteile an keiner Stelle berühren und beim Transport bzw. beim Abwerfen der Ladung nicht behindernd wirken können. Bei der Zündung ist eine sichere und unmittelbar aufeinander folgende (wenn sicher durchführbar auch gleichzeitige) Zündung beider Sicherheitsanzündschnüre der Sprengladung sicherzustellen.
-(4) Abweichend von § 25 Abs. 2 Z 2 SprengV dürfen zum Anzünden von Sicherheitsanzündschnüren auch Schlagbolzenanzünder, elektrische und elektronische Anzündgeräte sowie elektrische Anzünder verwendet werden. Es ist dafür zu sorgen, dass Sicherheitsanzündschnüre nur mit Anzündgeräten und Anzündmitteln gezündet werden, die für den Einsatzzweck geeignet sind, insbesondere
+(4) Es ist dafür zu sorgen, dass Sicherheitsanzündschnüre nur mit Anzündgeräten und Anzündmitteln gezündet werden, die für den Einsatzzweck geeignet sind, insbesondere
 - 1. müssen sie gegen äußere Einflüsse wie Schlag, Stoß, Vibrationen oder Kälte resistent sein,
 - 2. muss die Verbindung zur Sicherheitsanzündschnur gegen Eindringen von Feuchtigkeit geschützt sein,
 - 3. darf der Anzündvorgang nicht versehentlich auslösbar sein und
@@ -85,7 +85,7 @@ gelten für die in der Verordnung angeführten Betriebe und Tätigkeiten, soweit
 (4) Es ist dafür zu sorgen, dass der/die Sprengbefugte während des Lawinenauslösefluges einen Schutzhelm und ein Auffangsystem benützt.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40215575","since":"2019-07-03"} -->
+<!-- {"label":"§ 6","id":"NOR40257580","since":"2024-01-01","amended_by":"BGBl. II Nr. 368/2023"} -->
 
 **Sprengeinsatz**
 § 6. (1) Vor der Durchführung des Sprengeinsatzes ist über den festgelegten Abwurfstellen ein Erhebungsflug durchzuführen, um einsatz- und sicherheitsrelevante Tatsachen über die vorherrschenden Gegebenheiten am Einsatzort in Erfahrung zu bringen. Der Beginn der Abwurfphase ist durch den Piloten/die Pilotin festzulegen.
@@ -94,7 +94,7 @@ gelten für die in der Verordnung angeführten Betriebe und Tätigkeiten, soweit
 - 2. Nach Erreichen des vorgesehenen Abwurfbereich hat der/die Pilot/in dem/der Sprengbefugten die Zündfreigabe zu erteilen.
 - 3. Erst nach der Zündfreigabe des Piloten/der Pilotin darf der/die Sprengbefugte vorhandene Schutzkappen entfernen sowie die Ladung zünden und ausbringen.
 - 4. Der/Die Sprengbefugte hat dem Piloten/der Pilotin zu melden, sobald die Ladung am Boden angekommen ist.
-(3) Das Abwerfen von Sprengladungen darf nur bei Schwebeflug oder bei langsamem, gleichmäßigem Flug erfolgen. Die Sprengladungen sind einzeln abzuwerfen. Die Sprengladungen dürfen nicht im Bogenwurf abgeworfen werden. Abweichend von § 25 Abs. 3 Z 4 SprengV dürfen die Sprengladungen nicht mit Schnüren oder Bändern versehen sein oder abgeseilt werden.
+(3) Das Abwerfen von Sprengladungen darf nur bei Schwebeflug oder bei langsamem, gleichmäßigem Flug erfolgen. Die Sprengladungen sind einzeln abzuwerfen. Die Sprengladungen dürfen nicht im Bogenwurf abgeworfen werden. Abweichend von § 25 Abs. 2 Z 4 SprengV dürfen die Sprengladungen nicht mit Schnüren oder Bändern versehen sein oder abgeseilt werden.
 (4) Sprengladungen sind unmittelbar nach Zündung abzuwerfen. Dies gilt auch, wenn die Wirksamkeit der Zündung nicht einwandfrei erkennbar ist.
 (5) Nach Ende der Abwurfserie ist zu kontrollieren, ob alle Sprengladungen detoniert sind.
 (6) Im Rahmen einer Abwurfserie dürfen nur so viele Sprengladungen abgeworfen werden, dass eine sichere Kontrolle der Detonationen möglich ist.
