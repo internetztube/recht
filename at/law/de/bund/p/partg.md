@@ -13,7 +13,7 @@ language_status: "official"
 # Parteiengesetz 2012
 
 ## § 1
-<!-- {"label":"§ 1","id":"NOR40245743","since":"2023-01-01","amended_by":"BGBl. I Nr. 125/2022"} -->
+<!-- {"label":"§ 1","id":"NOR40245744","since":"2024-01-01","amended_by":"BGBl. I Nr. 125/2022"} -->
 
 **1. Abschnitt**
 **Politische Parteien**
@@ -21,12 +21,12 @@ language_status: "official"
 § 1. (Verfassungsbestimmung) (1) Die Existenz und die Vielfalt politischer Parteien sind wesentliche Bestandteile der demokratischen Ordnung der Republik Österreich (Art. 1 B-VG, BGBl. Nr. 1/1930).
 (2) Eine politische Partei ist eine dauernd organisierte Verbindung, die durch gemeinsame Tätigkeit auf eine umfassende Beeinflussung der staatlichen Willensbildung, insbesondere durch die Teilnahme an Wahlen zu allgemeinen Vertretungskörpern und dem Europäischen Parlament, abzielt und deren Satzung beim Bundesminister für Inneres hinterlegt ist.
 (3) Die Gründung politischer Parteien ist Ausdruck der zivilgesellschaftlichen Teilnahme an der demokratischen Mitwirkung und ist frei, sofern bundesverfassungsgesetzlich nichts anderes bestimmt ist. Ihre Tätigkeit darf keiner Beschränkung durch besondere Rechtsvorschriften unterworfen werden.
-(4) Die politischen Parteien haben Satzungen zu beschließen, die sie beim Bundesministerium für Inneres zu hinterlegen haben. Dieses hat dazu ein öffentlich einsehbares Verzeichnis zu führen, das den Namen der politischen Partei und das Datum der Hinterlegung der Satzung zu enthalten hat. Mit der Hinterlegung der Satzung erlangt die politische Partei Rechtspersönlichkeit. Die Satzungen sind von den politischen Parteien in geeigneter Weise im Internet zu veröffentlichen. Die Satzung hat insbesondere Angaben zu enthalten über die
-- 1. Organe der Partei und deren Vertretungsbefugnis, wobei jedenfalls ein Leitungsorgan, eine Mitgliederversammlung und ein Aufsichtsorgan vorgesehen sein müssen,
-- 2. Rechte und Pflichten der Mitglieder,
-- 3. Gliederung der Partei,
-- 4. Bestimmungen über die freiwillige Auflösung der politischen Partei.
-(5) Politische Parteien können dem Bundesministerium für Inneres ihre freiwillige Auflösung bekanntgeben.
+(4) Für die Gründung einer politischen Partei ist eine Satzung zu beschließen und beim Bundesminister für Inneres zu hinterlegen. Mit der Hinterlegung der Satzung erlangt die Partei Rechtspersönlichkeit. Zudem haben die Parteien die Namen der für die Partei vertretungsbefugten Personen und im Falle der Änderung der Satzung eine aktualisierte Fassung derselben beim Bundesminister für Inneres zu hinterlegen. Der Bundesminister für Inneres hat ein öffentlich einsehbares Verzeichnis (Parteienregister) zu führen, welches den Namen der Partei, das Datum der erstmaligen Hinterlegung der Satzung und die für die Partei vertretungsbefugten Personen zu enthalten hat. Das Parteienregister und die Sammlung der Satzungen in der jeweils geltenden Fassung sind vom Bundesminister für Inneres in geeigneter Weise im Internet zu veröffentlichen. Die Satzung hat jedenfalls Angaben zu enthalten über
+- 1. die Organe der Partei und deren Vertretungsbefugnis, wobei jedenfalls ein nach demokratischen Grundsätzen legitimiertes Leitungsorgan, eine Mitgliederversammlung oder eine die Gesamtheit der Partei repräsentierende Delegiertenversammlung und ein Aufsichtsorgan vorgesehen sein müssen,
+- 2. die Rechte und Pflichten der Mitglieder,
+- 3. die Gliederung der Partei,
+- 4. das Verfahren zur freiwilligen Auflösung der Partei.
+(5) Die freiwillige Auflösung einer politischen Partei ist dem Bundesminister für Inneres bekanntzugeben. Der Bundesminister für Inneres hat die Auflösung im Parteienregister zu vermerken.
 (6) Dem Rechnungshof kann durch Bundesgesetz die Aufgabe übertragen werden,
 - 1. Rechenschaftsberichte und Wahlwerbungsberichte politischer Parteien sowie wahlwerbender Parteien, die keine politischen Parteien sind, und Prüfungsvermerke dazu sowie Meldungen der gesetzlichen beruflichen Vertretungen (Art. 127b Abs. 1 B-VG) betreffend die über den gewöhnlichen Betrieb hinausgehenden Aufwendungen für den Zeitraum zwischen dem Stichtag der Wahl und dem Wahltag zum Nationalrat oder dem Europäischen Parlament entgegen zu nehmen, diese zu kontrollieren und zu veröffentlichen,
 - 2. seiner Kontrolle unterliegende Rechtsträger aufzufordern, Rechtsgeschäfte mit politischen Parteien oder mit Unternehmen, an denen eine politische Partei, eine nahestehende Organisation, eine Gliederung einer Partei oder eine wahlwerbende Partei, die keine politische Partei ist, beteiligt ist, bekannt zu geben, und diese Informationen auf seiner Website zu veröffentlichen,

@@ -121,6 +121,7 @@ ist mit Freiheitsstrafe von zehn bis zu zwanzig Jahren zu bestrafen.
 ## Art. 1 § 3i
 <!-- {"label":"Art. 1 § 3i","id":"NOR40258113","since":"2024-01-01","amended_by":"BGBl. I Nr. 177/2023"} -->
 
+**Unterlassung der Verhinderung einer nach §§ 3a, 3b, 3d oder 3e mit Strafe bedrohten Handlung**
 § 3i. Wer von einem Unternehmen der in §§ 3a, 3b, 3d oder 3e bezeichneten Art oder von einer Person, die sich in ein solches Unternehmen eingelassen hat, zu einer Zeit, in der ein Schaden verhütet werden konnte, glaubhafte Kenntnis erhält und es vorsätzlich unterläßt, der Behörde Anzeige zu erstatten, obgleich er sie machen konnte, ohne sich, seine Angehörigen (§ 72 StGB) oder unter seinem gesetzlichen Schutze stehende Personen einer Gefahr auszusetzen, wird mit Freiheitsstrafe von einem bis zu zehn Jahren bestraft.
 
 ## Art. 1 § 3j
