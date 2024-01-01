@@ -23,11 +23,11 @@ language_status: "official"
 - 4. Stärkung der Verwendung des Rohstoffes Holz als aktiver Beitrag zum Klimaschutz.
 
 ## § 2
-<!-- {"label":"§ 2","id":"NOR40225202","since":"2020-07-25"} -->
+<!-- {"label":"§ 2","id":"NOR40257496","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **Waldfonds**
 § 2. (1) Zur Erreichung der in § 1 genannten Ziele wird ein Waldfonds als Verwaltungsfonds geschaffen.
-(2) Für den Waldfonds werden 350 Millionen Euro aus Mitteln des Bundes zur Verfügung gestellt.
+(2) Für den Waldfonds werden 450 Millionen Euro aus Mitteln des Bundes zur Verfügung gestellt.
 
 ## § 3
 <!-- {"label":"§ 3","id":"NOR40225203","since":"2020-07-25"} -->
@@ -46,7 +46,7 @@ language_status: "official"
 - 10. Maßnahmen zur Förderung der Biodiversität im Wald.
 
 ## § 4
-<!-- {"label":"§ 4","id":"NOR40225204","since":"2020-07-25"} -->
+<!-- {"label":"§ 4","id":"NOR40257497","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **Allgemeine Bestimmungen**
 § 4. (1) Die Gewährung von Förderungsmitteln des Bundes auf Grundlage dieses Gesetzes und die Kontrolle über die Förderung obliegt der Bundesministerin für Landwirtschaft, Regionen und Tourismus, hinsichtlich Förderungsmaßnahmengemäß § 3 Z 7, 9 und 10 im Einvernehmen mit der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie.
@@ -56,7 +56,7 @@ language_status: "official"
   - b) eine ordnungsgemäße Durchführung der geförderten Maßnahme zu erwarten ist, insbesondere aufgrund der vorliegenden fachlichen, wirtschaftlichen und organisatorischen Voraussetzungen.
 (4) Eine Förderung für Maßnahmen gemäß § 3 Z 3 darf nur gewährt werden, wenn der Schadanteil an der Gesamtwaldfläche der jeweiligen Katastralgemeinde eine in der Sonderrichtlinie gemäß § 5 näher zu regelnde prozentuelle Grenze überschreitet.
 (5) Es besteht kein Rechtsanspruch auf die Gewährung von Fondsmitteln.
-(6) Eine Förderung nach diesem Bundesgesetz ist ausgeschlossen, wenn für die jeweils beantragte Maßnahme bereits Förderungen aus anderen Mitteln zugesagt oder gewährt wurden.
+(6) Eine Förderung nach diesem Bundesgesetz ist für die Maßnahmen nach § 3 Z 1 bis 6, 8 und 10 ausgeschlossen, wenn für die jeweils beantragte Maßnahme bereits Förderungen aus anderen Mitteln zugesagt oder gewährt wurden.
 (7) Zur Abwicklung der Förderung kann die Bundesministerin für Landwirtschaft, Regionen und Tourismus – im Falle von Förderungsmaßnahmen gemäß § 3 Z 7, 9 und 10 im Einvernehmen mit der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie – sachlich in Betracht kommende Rechtsträger wie das Bundesforschungs- und Ausbildungszentrum für Wald, Naturgefahren und Landschaft, die Agrarmarkt Austria (AMA) oder die Österreichische Forschungsförderungsgesellschaft mbH unter Abgeltung des administrativen Aufwands beauftragen. Weiters können die Überprüfung der sachlichen Richtigkeit der Anträge und die Kontrolle der Durchführung der Maßnahmen nach Maßgabe der Bestimmung des Art. 104 Abs. 2 B-VG auch den Landeshauptleuten, den ihnen unterstellten Behörden im Land sowie von diesen beauftragten Dritten gegen Abgeltung der auftretenden Kosten übertragen werden.
 
 ## § 5
@@ -74,18 +74,24 @@ language_status: "official"
 (3) Die Förderungsrichtlinien sind auf der Homepage des Bundesministeriums für Landwirtschaft, Regionen und Tourismus und im Fall der Förderungsmaßnahmen gemäß § 3 Z 1, 2, 7, 9 und 10 darüber hinaus auf der Homepage des Bundesministeriums für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie zu veröffentlichen.
 
 ## § 6
-<!-- {"label":"§ 6","id":"NOR40225206","since":"2020-07-25"} -->
+<!-- {"label":"§ 6","id":"NOR40257498","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **Förderungszeitraum**
-§ 6. (1) Förderungen nach diesem Bundesgesetz können binnen zwei Jahren ab Inkrafttreten der Richtlinien gemäß § 5 genehmigt und binnen vier Jahren ab Inkrafttreten der Richtlinien gemäß § 5 ausgezahlt werden.
+§ 6. (1) Förderungen nach diesem Bundesgesetz können bis 31. Jänner 2027 genehmigt und bis 31. Jänner 2029 ausgezahlt werden.
 (2) Allfällige bis Ende des Genehmigungszeitraumes gemäß Abs. 1 noch nicht durch Genehmigungen gebundene Fondsmittel können nach Evaluierung der Maßnahmen durch Verlängerung der Richtlinien gemäß § 5 verwendet werden.
 (3) Eine Förderung kann nur auf der Grundlage der jeweils anzuwenden Richtlinien und nach Maßgabe der frei verfügbaren Mittel im Waldfonds gewährt werden.
 
 ## § 7
-<!-- {"label":"§ 7","id":"NOR40225207","since":"2020-07-25"} -->
+<!-- {"label":"§ 7","id":"NOR40257500","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
+
+**Bericht an den Nationalrat**
+§ 7. Der Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft hat dem Nationalrat jährlich bis zum 1. Mai des Folgejahres einen Bericht über die durch Genehmigungen gebundenen Fondsmittel bei den einzelnen Förderungsmaßnahmen nach § 3 vorzulegen. Die jeweils aktuellste Wirkungsevaluierung ist dem jährlichen Bericht beizulegen. Die Berichtspflicht endet mit dem Bericht über das letzte Genehmigungsjahr nach § 6 Abs. 1 und 2.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40257499","since":"2024-01-01","amended_by":"BGBl. I Nr. 152/2023"} -->
 
 **Vollziehung**
-§ 7. Mit der Vollziehung dieses Bundesgesetzes ist die Bundesministerin für Landwirtschaft, Regionen und Tourismus betraut, hinsichtlich der §§ 4 und 5 im Einvernehmen mit der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie.
+§ 8. Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Land- und Forstwirtschaft, Regionen und Wasserwirtschaft betraut, hinsichtlich der §§ 4 und 5 im Einvernehmen mit der Bundesministerin für Klimaschutz, Umwelt, Energie, Mobilität, Innovation und Technologie.
 
 ## § 9
 <!-- {"label":"§ 9","id":"NOR40257501","since":"2023-12-23","amended_by":"BGBl. I Nr. 152/2023"} -->
