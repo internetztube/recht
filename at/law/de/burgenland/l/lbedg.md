@@ -1400,8 +1400,7 @@ worden ist.
 <!-- {"label":"§ 105a","id":"LBG40025671","since":"2024-01-01","amended_by":"LGBl. Nr. 16/2023"} -->
 
 **§ 105a**
-**Übergangsbestimmung betreffend die Gewährung von Vergütungen für Pflege- und Betreuungspersonal**
-Die Landesregierung hat den Bediensteten im Pflege- und Betreuungsbereich gemäß Entgelterhöhungs-Zweckzuschussgesetz - EEZG, BGBl. I Nr. 104/2022, für den Zeitraum 1. Jänner 2022 bis 31. Dezember 2023 durch Verordnung Vergütungen zu gewähren. In dieser Verordnung sind insbesondere nähere Bestimmungen über den Kreis der Anspruchsberechtigten, die Anspruchsvoraussetzungen sowie über die Höhe der Vergütungen und deren Auszahlungsmodalitäten festzulegen. Eine solche Verordnung kann rückwirkend, frühestens jedoch mit 1. Jänner 2022 in Kraft gesetzt werden.
+(Anm.: außer Kraft mit LGBl. Nr. 16/2023)
 
 ## § 105b
 <!-- {"label":"§ 105b","id":"LBG40025608","since":"2023-05-05","amended_by":"LGBl. Nr. 35/2023"} -->
