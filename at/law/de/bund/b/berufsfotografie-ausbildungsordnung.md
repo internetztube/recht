@@ -279,6 +279,105 @@ Die Fachkraft im Beruf Berufsfotografie wählt im Rahmen der rechtlichen und bet
 | 5.3.2 geeignete Maßnahmen und Aktionen zur Neukundengewinnung vorschlagen. | x |
 (7) Bei der Vermittlung sämtlicher Berufsbildpositionen ist den Bestimmungen des Kinder- und Jugendlichen-Beschäftigungsgesetzes 1987 (KJBG), BGBl. Nr. 599/1987, in der jeweils geltenden Fassung, und der KJBG-VO, BGBl. II Nr. 436/1998, in der jeweils geltenden Fassung, zu entsprechen.
 
+## § 4
+<!-- {"label":"§ 4","id":"NOR40243024","since":"2024-01-01"} -->
+
+**Lehrabschlussprüfung**
+**Allgemeine Bestimmungen**
+§ 4. (1) Die Lehrabschlussprüfung gliedert sich in eine theoretische und praktische Prüfung.
+(2) Die theoretische Prüfung ist vor der praktischen Prüfung abzuhalten.
+(3) Die theoretische Prüfung entfällt, wenn die zur Prüfung antretende Person die letzte Klasse der fachlichen Berufsschule positiv absolviert oder den erfolgreichen Abschluss einer die Lehrzeit ersetzenden berufsbildenden mittleren oder höheren Schule nachgewiesen hat.
+(4) Die Aufgaben der Lehrabschlussprüfung haben nach Umfang und Niveau deren Zweck und den Anforderungen der Berufspraxis zu entsprechen.
+(5) Die Verwendung von Rechenbehelfen ist zulässig.
+
+## § 5
+<!-- {"label":"§ 5","id":"NOR40243025","since":"2024-01-01"} -->
+
+**Theoretische Prüfung**
+§ 5. Die Prüfung besteht aus den Gegenständen Grundlagen der Fotografie und Wirtschaftsrechnen und hat schriftlich zu erfolgen.
+
+## § 6
+<!-- {"label":"§ 6","id":"NOR40243026","since":"2024-01-01"} -->
+
+**Grundlagen der Fotografie**
+§ 6. (1) Die zur Prüfung antretende Person hat kompetenzorientierte Aufgaben aus sämtlichen nachfolgenden Bereichen zu bearbeiten:
+- 1. Grundlagen der Optik,
+- 2. Analogfotografie und Dunkelkammertechnik,
+- 3. Vorrichtungen, Einrichtungen, Arbeitsbehelfe und Geräte des fotografischen Handwerks,
+- 4. Farblehre und Farbmanagement,
+- 5. Licht und Beleuchtung,
+- 6. Fotografie und Bildkomposition,
+- 7. digitale Bildbearbeitung,
+- 8. Gestaltung und Präsentation,
+- 9. Filmaufnahme und Filmbearbeitung,
+- 10. Auftragsorganisation und Kundenberatung.
+(2) Für die Bewertung sind folgende Kriterien maßgebend:
+- 1. fachliche Richtigkeit,
+- 2. Vollständigkeit der Aufgabenlösung.
+(3) Die Aufgaben sind so zu konzipieren, dass sie im Regelfall in 105 Minuten bearbeitet werden können. Die Prüfung ist nach 130 Minuten zu beenden.
+
+## § 7
+<!-- {"label":"§ 7","id":"NOR40243027","since":"2024-01-01"} -->
+
+**Wirtschaftsrechnen**
+§ 7. (1) Die zur Prüfung antretende Person hat kompetenzorientierte Aufgaben aus sämtlichen nachfolgenden Bereichen zu bearbeiten:
+- 1. Lohnkostenrechnung,
+- 2. Materialkostenberechnung und Regienberechnung,
+- 3. einfache Kalkulation.
+(2) Für die Bewertung sind folgende Kriterien maßgebend:
+- 1. fachliche Richtigkeit,
+- 2. Vollständigkeit der Aufgabenlösung.
+(3) Die Aufgaben sind so zu konzipieren, dass sie im Regelfall in 60 Minuten bearbeitet werden können. Die Prüfung ist nach 80 Minuten zu beenden.
+
+## § 8
+<!-- {"label":"§ 8","id":"NOR40243028","since":"2024-01-01"} -->
+
+**Praktische Prüfung**
+§ 8. Die praktische Prüfung gliedert sich in die Gegenstände Prüfarbeit und Fachgespräch.
+
+## § 9
+<!-- {"label":"§ 9","id":"NOR40243029","since":"2024-01-01"} -->
+
+**Prüfarbeit**
+§ 9. (1) Die Prüfung besteht aus einem praktischen und einem mündlichen Teil. Sie ist mit einer Note zu bewerten.
+(2) Im praktischen Teil hat die zur Prüfung antretende Person in Form eines betrieblichen Arbeitsauftrags nach Angabe der Prüfungskommission nachfolgende Kompetenzen nachzuweisen: Die zu prüfende Person hat
+- 1. fotografische Arbeiten durchzuführen zB Personenaufnahmen, Reportagen, Produktbilder für Werbeaufnahmen, inszenierte Fotografien, Architekturaufnahmen, Landschaftsaufnahmen und Lichtsituationen zu inszenieren,
+- 2. Aufnahmen in Bezug auf Dichte, Gradation, Qualität, Farbraum und Schärfe zu beurteilen sowie digitale Bildbearbeitungen und -korrekturen durchzuführen, einschließlich einer Haut- oder Objektretusche und
+- 3. berufsspezifische Produkte zu gestalten, wie zB verkaufsfähige Präsentationen, Plakate, Flyer, Bildcomposings, Fotobücher, Slideshows, Multimediaprodukte.
+(3) Der mündliche Prüfungsteil ist vor der gesamten Prüfungskommission abzulegen. Er hat ausgehend vom praktischen Prüfungsteil eine 5-minütige Präsentation zu umfassen. Das anschließende Gespräch hat sich auf damit zusammenhängende vertiefende Aufgabenstellungen zu erstrecken.
+(4) Für die Bewertung der Prüfung sind folgende Kriterien maßgebend:
+- 1. anforderungsgerechte und kundenorientierte Umsetzung,
+- 2. fachliche Richtigkeit und Praxistauglichkeit.
+(5) Für die Bewertung des mündlichen Teils ist ergänzend zu Abs. 4 folgendes Kriterium maßgebend:
+- 1. professionelles Präsentationsverhalten
+(6) Die Prüfung (insbesondere die Kundenpräsentation) hat computerunterstützt zu erfolgen.
+(7) Die Aufgaben im praktischen Teil sind von der Prüfungskommission so zu konzipieren, dass sie in sieben Stunden bearbeitet werden können. Hierbei ist den Aufgabenstellungen gemäß Abs. 2 Z 1 und Z 2 jeweils eine Dauer von drei Stunden zugrunde zu legen. Die Prüfung ist nach acht Stunden zu beenden.
+(8) Der mündliche Prüfungsteil soll für jede zur Prüfung antretende Person zumindest zehn Minuten dauern. Er ist nach 15 Minuten zu beenden. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung der zur Prüfung antretenden Person nicht möglich ist.
+
+## § 10
+<!-- {"label":"§ 10","id":"NOR40243030","since":"2024-01-01"} -->
+
+**Fachgespräch**
+§ 10. (1) Das Fachgespräch ist vor der gesamten Prüfungskommission abzulegen.
+(2) Im Fachgespräch ist im Rahmen eines Gesprächs, das sich auf konkrete Situationen aus dem beruflichen Alltag bezieht, die berufliche Kompetenz der zur Prüfung antretenden Person festzustellen. Dabei sind die Besonderheiten des Lehrbetriebs der zur Prüfung antretenden Person zu berücksichtigen.
+(3) Das Fachgespräch hat sich zumindest auf zwei der folgenden Bereiche zu beziehen. Dabei sind Inhalte zur Kundenberatung, Qualitätssicherung, Sicherheit und Umweltschutz miteinzubeziehen:
+- 1. Fotografie und Bildkomposition,
+- 2. Licht und Beleuchtung,
+- 3. digitale Bildbearbeitung,
+- 4. Gestaltung, Präsentation und Druck,
+- 5. Filmaufnahme und Filmbearbeitung.
+(4) Für die Bewertung sind folgende Kriterien maßgebend:
+- 1. fachliche Richtigkeit und Praxistauglichkeit,
+- 2. professionelle Gesprächsführung.
+(5) Das Fachgespräch soll für jede zur Prüfung antretende Person zumindest 15 Minuten dauern. Es ist nach 20 Minuten zu beenden. Eine Verlängerung um höchstens zehn Minuten hat im Einzelfall zu erfolgen, wenn der Prüfungskommission ansonsten eine zweifelsfreie Bewertung der Leistung der zur Prüfung antretenden Person nicht möglich ist.
+
+## § 11
+<!-- {"label":"§ 11","id":"NOR40243031","since":"2024-01-01"} -->
+
+**Wiederholungsprüfung**
+§ 11. (1) Die Lehrabschlussprüfung kann wiederholt werden.
+(2) Bei der Wiederholung der Prüfung sind nur die mit „Nicht genügend“ bewerteten Prüfungsgegenstände zu prüfen.
+
 ## § 12
 <!-- {"label":"§ 12","id":"NOR40243032","since":"2022-05-01"} -->
 
