@@ -799,7 +799,7 @@ Die Art. I, III und V bis VII des Strukturverbesserungsgesetzes, BGBl. Nr. 69/19
 Mit der Vollziehung dieses Bundesgesetzes ist der Bundesminister für Finanzen betraut.
 
 ## Anl. 3
-<!-- {"label":"Anl. 3","id":"NOR40161367","since":"2014-03-01","amended_by":"BGBl. I Nr. 13/2014"} -->
+<!-- {"label":"Anl. 3","id":"NOR40259169","since":"2024-01-01","amended_by":"BGBl. I Nr. 200/2023"} -->
 
 **Anlage**
 **(zu Art. I, II, III und VI)**
@@ -824,7 +824,7 @@ Gesellschaft im Sinne des Artikels 3 der genannten Richtlinie ist jede Gesellsch
   - p) die Gesellschaften ungarischen Rechts mit der Bezeichnung „közkereseti társaság“, ‚“betéti társaság“, „közös vállalat“, „korlátolt felelősségű társaság“, „részvénytársaság“, „egyesülés“, „közhasznú társaság“, „szövetkezet“;
   - q) die Gesellschaften maltesischen Rechts mit der Bezeichnung „Kumpaniji ta Responsabilita“‚ „Limitata“, „Soċjetajiet en commandite li l-kapital tagħhom maqsum f“azzjonijiet“;
   - r) die Gesellschaften niederländischen Rechts mit der Bezeichnung „naamloze vennnootschap“, „besloten vennootschap met beperkte aansprakelijkheid“, „open commanditaire vennootschap“, „coöperatie“, „onderlinge waarborgmaatschappij“, „fonds voor gemene rekening“, „vereniging op coöperatieve grondslag“ und „vereniging welke op onderlinge grondslag als verzekeraar of kredietinstelling optreedt“ sowie andere nach niederländischem Recht gegründete Gesellschaften, die der niederländischen Körperschaftsteuer unterliegen;
-  - s) die Gesellschaften österreichischen Rechts mit der Bezeichnung „Aktiengesellschaft“, „Gesellschaft mit beschränkter Haftung“, „Erwerbs- und Wirtschaftsgenossenschaft“;
+  - s) die Gesellschaften österreichischen Rechts mit der Bezeichnung „Aktiengesellschaft“, „Gesellschaft mit beschränkter Haftung“, „Flexible Kapitalgesellschaft“, „Erwerbs- und Wirtschaftsgenossenschaft“;
   - t) die Gesellschaften polnischen Rechts mit der Bezeichnung „spółka akcyjna“, „spółka z ograniczoną odpowiedzialnością“;
   - u) die nach portugiesischem Recht gegründeten „Handelsgesellschaften“ und zivilrechtlichen Handelsgesellschaften sowie andere nach portugiesischem Recht gegründete juristische Personen, die Industrie- oder Handelsunternehmen sind;
   - v) die Gesellschaften slowenischen Rechts mit der Bezeichnung „delniška družba“, „komanditna družba“, „družba z omejeno odgovornostjo“;
