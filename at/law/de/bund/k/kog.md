@@ -1050,7 +1050,7 @@ Die für die Aufnahme der Tätigkeit der KommAustria und der RTRGmbH in den durc
 <!-- {"label":"§ 46","id":"NOR40260248","since":"2024-01-02","amended_by":"BGBl. I Nr. 6/2024"} -->
 
 **Vollziehung**
-§ 46. Die Vollziehung dieses Bundesgesetzes obliegt, soweit sie nicht der Bundesregierung oder dem Bundesminister für Verkehr, Innovation und Technologie obliegt, dem Bundeskanzler. Die Vollziehung des § 20c Abs. 9 obliegt dem Bundesminister für Finanzen im Einvernehmen mit dem Bundeskanzler.
+§ 46. Die Vollziehung dieses Bundesgesetzes obliegt, soweit sie nicht der Bundesregierung oder dem Bundesminister für Verkehr, Innovation und Technologie obliegt, dem Bundeskanzler. Die Vollziehung der §§ 34 Abs. 1 zweiter und fünfter Satz sowie 34a Abs. 1 zweiter Satz obliegt dem Bundesminister für Finanzen. Die Vollziehung des § 20c Abs. 9 obliegt dem Bundesminister für Finanzen im Einvernehmen mit dem Bundeskanzler.
 
 ## Art. 25
 <!-- {"label":"Art. 25","id":"NOR40182047","since":"2016-07-09"} -->
