@@ -23,14 +23,15 @@ language_status: "official"
 § 2. Sofern hinsichtlich der im Anhang angeführten psychotropen Stoffe das Bestehen von Salzen möglich ist, beziehen sich die Grenzmengen auf die Base des jeweiligen psychotropen Stoffes.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40216282","since":"2019-07-16","amended_by":"BGBl. II Nr. 210/2019"} -->
+<!-- {"label":"§ 3","id":"NOR40259426","since":"2024-01-10","amended_by":"BGBl. II Nr. 7/2024"} -->
 
 § 3. (1) Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
 (2) Der Anhang in der Fassung der Verordnung BGBl. II Nr. 373/2014 tritt mit 1. Jänner 2015 in Kraft.
 (3) Der Anhang in der Fassung der Verordnung BGBl. II Nr. 210/2019 tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(4) Der Anhang in der Fassung der Verordnung BGBl. II Nr. 7/2024 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40216283","since":"2019-07-16","amended_by":"BGBl. II Nr. 210/2019"} -->
+<!-- {"label":"Anl. 1","id":"NOR40259427","since":"2024-01-10","amended_by":"BGBl. II Nr. 7/2024"} -->
 
 **Anhang**
 1. Stoffe des Anhangs III des Übereinkommens der Vereinten Nationen über psychotrope Stoffe (§ 3 Abs. 1 Suchtmittelgesetz):
@@ -57,18 +58,23 @@ language_status: "official"
 | Chlordiazepoxid | 12,0 |
 | Clobazam | 8,0 |
 | Clonazepam | 4,0 |
+| Clonazolam | 0,5 |
 | Clorazepat | 8,0 |
 | Clotiazepam | 6,0 |
 | Cloxazolam | 4,0 |
 | Delorazepam | 1,5 |
 | Diazepam | 4,0 |
+| Diclazepam | 1,5 |
 | Estazolam | 1,5 |
 | Ethchlorvynol | 200,0 |
 | Ethinamat | 200,0 |
 | Ethylloflazepat | 1,0 |
 | Etilamfetamin | 12,0 |
+| Etizolam | 1,0 |
 | Fencamfamin | 32,0 |
 | Fenproporex | 8,0 |
+| Flualprazolam | 0,5 |
+| Flubromazolam | 0,5 |
 | Fludiazepam | 0,3 |
 | Flurazepam | 12,0 |
 | Halazepam | 40,0 |
