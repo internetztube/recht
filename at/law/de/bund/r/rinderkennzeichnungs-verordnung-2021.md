@@ -107,12 +107,12 @@ language_status: "official"
 (6) Für die Einhaltung der Frist nach Abs. 1 ist der Eingang bei der AMA, der Landwirtschaftskammer oder der nach § 6 Abs. 2 herangezogenen Einrichtung maßgeblich.
 
 ## § 8
-<!-- {"label":"§ 8","id":"NOR40233075","since":"2021-04-21"} -->
+<!-- {"label":"§ 8","id":"NOR40259419","since":"2024-01-10","amended_by":"BGBl. II Nr. 4/2024"} -->
 
 **Sonderbestimmungen für Alm/Weidemeldungen**
 § 8. (1) Innerhalb von 14 Tagen sind von der für die Alm oder Weide verantwortlichen Person online über die entsprechende Webseite der AMA unter Verwendung des dort vorgesehenen Formulars in die elektronische Datenbank zu melden:
 - 1. der Auftrieb auf Almen oder Weiden, wenn es zu einer Vermischung von Rindern mehrerer rinderhaltender Personen kommt, sowie der darauffolgende Abtrieb,
-- 2. der Auftrieb auf Almen oder Weiden in einer anderen Gemeinde ohne Vermischung von Rindern mehrerer rinderhaltender Personen, wenn für die Almen oder Weiden eigene Betriebsnummern vorhanden sind oder die Flächenangaben zu den Almen/Weiden im Antrag gemäß § 21 der Horizontalen GAP-Verordnung, BGBl. II Nr. 100/2015 in der jeweils geltenden Fassung, anderer Bewirtschafter enthalten sind, sowie der darauffolgende Abtrieb.
+- 2. der Auftrieb auf Almen oder Weiden in einer anderen Gemeinde ohne Vermischung von Rindern mehrerer rinderhaltender Personen, wenn für die Almen oder Weiden eigene Betriebsnummern vorhanden sind oder die Flächenangaben zu den Almen/Weiden im Antrag gemäß § 34 der GAP-Strategieplan-Anwendungsverordnung, BGBl. II Nr. 403/2022 in der jeweils geltenden Fassung, anderer Bewirtschafter enthalten sind, sowie der darauffolgende Abtrieb.
 (2) Ausgenommen von der Meldepflicht nach Abs. 1 ist jedoch der Auf- oder Abtrieb auf Zwischenweiden (zum Beispiel Vorsäß, Maisäß, Nachsäß, Aste) derselben rinderhaltenden Person in derselben Gemeinde vor oder nach einem meldepflichtigen Auf- oder Abtrieb auf Almen oder Weiden sowie der Transport auf oder von Almen und Weiden.
 (3) Alm/Weidemeldungen haben folgende Angaben zu enthalten:
 - 1. die Betriebsnummer der Alm oder Weide,
@@ -175,12 +175,13 @@ so ist die Verbringung für alle Rinder in den und aus dem Betrieb solange zu un
 § 14. Kann die rinderhaltende Person bei einem Verstoß nach § 11 Abs. 1 die Identität und Rückverfolgbarkeit des betroffenen Rindes innerhalb einer gegebenen Frist nicht nachweisen, so ist das Rind vom Prüforgan gesondert zu kennzeichnen oder ersatzweise zu dokumentieren. Die für die Tiergesundheit und die Lebensmittelsicherheit zuständigen Behörden sind von der AMA unverzüglich zu informieren. In der Folge haben die für die Tiergesundheit und die Lebensmittelsicherheit zuständigen Behörden die AMA über die gesetzten Maßnahmen unverzüglich zu informieren.
 
 ## § 15
-<!-- {"label":"§ 15","id":"NOR40233082","since":"2021-04-21"} -->
+<!-- {"label":"§ 15","id":"NOR40259420","since":"2024-01-10","amended_by":"BGBl. II Nr. 4/2024"} -->
 
 **Kostenverrechnung**
 § 15. (1) Ohrmarken sind gegen Kostenersatz auszugeben. Der Kostenersatz beträgt:
-- 1. für ein ausgegebenes Ohrmarkenpaar 3 € und
-- 2. für ein ausgegebenes Ohrmarkenpaar mit einer Vorrichtung für die Entnahme von Gewebsproben 3,60 €.
+- 1. für ein ausgegebenes Ohrmarkenpaar 3,40 € und
+- 2. für ein ausgegebenes Ohrmarkenpaar mit einer Vorrichtung für die Entnahme von Gewebsproben 4 €.
+Der Kostenersatz erhöht sich beginnend mit dem Jahr 2025 jährlich in dem Maß, das sich aus der Veränderung des von der Bundesanstalt Statistik Austria verlautbarten Verbraucherpreisindex 2020 für Jänner eines Jahres gegenüber der für Jänner des Vorjahres verlautbarten Indexzahl ergibt, wobei Änderungen solange nicht zu berücksichtigen sind, als sie 5 % dieser Indexzahl und in der Folge 5 % der für die Valorisierung maßgeblichen Indexzahl nicht übersteigen. Bei der Berechnung der neuen Beträge sind die Beträge kaufmännisch auf zehn Cent ab- oder aufzurunden. Die neuen Beträge gelten ab dem der Verlautbarung der Indexveränderung durch die Bundesanstalt Statistik Österreich folgenden übernächsten Monatsersten.
 (2) Meldungen an die Rinderdatenbank sind gegen einen Kostenersatz von 0,35 € pro Meldung durchzuführen, sofern sie nicht in der von der AMA vorgegebenen elektronischen Form durchgeführt werden. Der Kostenersatz ist von der jeweiligen meldepflichtigen Person zu entrichten.
 (3) Wird durch eine rinderhaltende Person ein erhöhter Verwaltungsaufwand verursacht, sind die Kosten dieses erhöhten Verwaltungsaufwandes von der rinderhaltenden Person einzufordern.
 (4) Die AMA ist berechtigt, Ohrmarken nur gegen vorherige Zahlung auszugeben. Wenn die AMA Ohrmarken ohne vorherige Zahlung ausgibt, wird der Kostenersatz 14 Tage nach Rechnungslegung fällig, sofern die betreffenden Ohrmarken nicht vom Empfänger an die AMA rückübermittelt wurden.
@@ -228,10 +229,11 @@ so ist die Verbringung für alle Rinder in den und aus dem Betrieb solange zu un
 § 19. Bei den in dieser Verordnung verwendeten personenbezogenen Bezeichnungen gilt die gewählte Form für Personen jeden Geschlechts.
 
 ## § 20
-<!-- {"label":"§ 20","id":"NOR40233087","since":"2021-04-21"} -->
+<!-- {"label":"§ 20","id":"NOR40259421","since":"2024-01-10","amended_by":"BGBl. II Nr. 4/2024"} -->
 
 **Schlussbestimmungen**
 § 20. (1) Diese Verordnung tritt mit 21. April 2021 in Kraft.
 (2) Mit dem Inkrafttreten dieser Verordnung tritt die Rinderkennzeichnungs-Verordnung 2008, BGBl. II Nr. 201/2008, zuletzt geändert durch die Verordnung BGBl. II Nr. 165/2020, außer Kraft.
 (3) Rinder, die nach § 3 Abs. 1 der Rinderkennzeichnungs-Verordnung 2008 gekennzeichnet wurden, sind nach dieser Verordnung nicht neuerlich zu kennzeichnen.
 (4) Nach § 3 Abs. 2 der Rinderkennzeichnungs-Verordnung 2008 bereits übermittelte und am Betrieb noch vorhandene herkömmliche Ohrmarkenpaare nach § 3 Abs. 1 der Rinderkennzeichnungs-Verordnung 2008 können noch zur Kennzeichnung verwendet werden. Für an die AMA zurückgesendete und nicht verwendete herkömmliche Ohrmarkenpaare nach § 3 Abs. 1 der Rinderkennzeichnungs-Verordnung 2008 sind keine Kosten zu erstatten.
+(5) § 15 Abs. 1 in der Fassung der Verordnung, BGBl. II Nr. 4/2024 tritt mit dem auf die Kundmachung folgenden Tag in Kraft.
