@@ -1274,13 +1274,14 @@ festzulegen. Ein Stichtag für ein geblocktes Auswahlverfahren ist mindestens 14
 (6) Wird ein Förderantrag betreffend die Fördermaßnahmen 58-02, 58-03 oder 58-04 nach der Genehmigung des Förderantrags zurückgezogen, ist der Förderwerber für die folgenden beiden Antragszeiträume von der jeweiligen Sektormaßnahme auszuschließen.
 
 ## § 102
-<!-- {"label":"§ 102","id":"NOR40255972","since":"2023-09-29","amended_by":"BGBl. II Nr. 289/2023"} -->
+<!-- {"label":"§ 102","id":"NOR40259275","since":"2024-01-10","amended_by":"BGBl. II Nr. 3/2024"} -->
 
 **5. Abschnitt**
 **Zahlungen**
 **Gewährung von Vorschusszahlungen**
 § 102. (1) Für Projekte der Fördermaßnahmen 58-03 und 58-04 können Vorschusszahlungen im Ausmaß von bis zu 80% des genehmigten Förderbetrags gewährt werden, vorausgesetzt der Förderwerber legt eine Besicherung in Höhe des Vorschusses durch eine Bankgarantie oder eine entsprechende Sicherheit vor.
 (2) Im Rahmen der Fördermaßnahmen 73-15, 73-16, 77-02, 77-03, 77-05 und 77-06 können Vorschusszahlungen im Ausmaß von bis zu 50% des genehmigten Förderbetrags, jedoch maximal 150 000 € für einen Zeitraum von bis zu einem Jahr genehmigt werden. Erfolgt die erste Abrechnung während dieses Zeitraums, kann unter Beachtung der Vorgaben gemäß Abs. 6 erneut ein Vorschuss gewährt werden.
+(2a) Im Rahmen der Fördermaßnahmen 73-01 und 73-08 können für im Jahr 2023 eingereichte Förderanträge Vorschüsse im Ausmaß gemäß Abs. 2 gewährt werden, sofern die Projekte nachweislich teilweise umgesetzt und die Vorschusszahlungen nach Vorliegen der Genehmigung der Förderanträge bis spätestens 30. Juni 2024 beantragt wurden. Diese Antragsfrist verlängert sich gegebenenfalls automatisch bis zu jenem Zeitpunkt, ab dem Auszahlungen im Wege des von der Agrarmarkt Austria vorgegebenen elektronischen Systems (Digitale Förderplattform) möglich sind. Die Agrarmarkt Austria hat die Verlängerung dieser Antragsfrist bekanntzumachen.
 (3) Wird ein Vorschuss von mehr als 60 000 € beantragt, muss der Förderwerber für die Risikobeurteilung durch die Bewilligende Stelle jedenfalls seine Bonität durch Vorlage einer Bankbestätigung oder zumindest von Geschäftsunterlagen, aus denen die Finanzlage des Förderwerbers hervorgeht, glaubhaft machen.
 (4) Gebietskörperschaften und deren Einrichtungen sind von Vorschusszahlungen ausgenommen.
 (5) Die Höhe des beantragten Vorschusses ist anhand eines Finanzierungs- und Zahlungsplanes für die geplanten Leistungen und kalkulierten Kosten laut Förderantrag zu plausibilisieren.
@@ -2706,7 +2707,7 @@ die – ausgenommen in den Fällen des Abs. 3 Z 5 – laut aktueller Bestandsmel
 (2) Dem Zahlungsantrag ist zusätzlich zu den Angaben und Unterlagen gemäß § 82 eine Bewertung der zum Berichtszeitpunkt feststellbaren Ergebnisse des Projekts beizulegen. Diese Bewertung hat zum Nachweis der Steigerung der Wettbewerbsfähigkeit der Erzeugnisse gemäß § 238 Abs. 1 auch eine Gegenüberstellung der zum Zeitpunkt vor Durchführung des Projekts geschätzten künftigen Exportdaten mit den zum Zeitpunkt nach Durchführung des Projekts festgestellten tatsächlichen Exportdaten zu enthalten.
 
 ## § 242
-<!-- {"label":"§ 242","id":"NOR40255986","since":"2023-09-29","amended_by":"BGBl. II Nr. 289/2023"} -->
+<!-- {"label":"§ 242","id":"NOR40259276","since":"2024-01-10","amended_by":"BGBl. II Nr. 3/2024"} -->
 
 **10. Kapitel**
 **Schlussbestimmungen**
@@ -2717,6 +2718,7 @@ die – ausgenommen in den Fällen des Abs. 3 Z 5 – laut aktueller Bestandsmel
 in Kraft und ist auf Sachverhalte anzuwenden, die sich auf die Antragsjahre beginnend mit 2023 bzw. auf ab 1. Jänner 2023 gestellte Förderanträge beziehen.
 (2) Die §§ 7 Abs. 1, 10 Abs. 2, 21 Abs. 1 und 10, 23 Abs. 2 Z 2 lit. c, 26 Abs. 1, 33 Abs. 3 Z 2 lit. a, 40 Abs. 4, 42 Abs. 2, 43 Abs. 3 Z 6, 63 Abs. 7, 65 Abs. 4 und 7, 69 Abs. 2 und 3, 77 Abs. 4, 79 Abs. 1, 80 Abs. 2, 81 Abs. 1 Z 5a, 81 Abs. 2, 83 Abs. 4, 91 Abs. 2, 95 Abs. 5, 97 Abs. 1, 102 Abs. 2, 106 Abs. 2, 123 Z 13, 14 und 15, 129, 145a, 151 Z 3, 156 Abs. 1, 157 Abs. 1, 160 Abs. 2 Z 2, 206 Abs. 4 und 5, 214 Abs. 2, 227 Abs. 1, 232 Abs. 8, 235 Abs. 3, 239 Abs. 8, Anlage 1, Anlage 2 GLÖZ 3, GLÖZ 4 Z 2 und GLÖZ 6 in der Fassung der Verordnung BGBl. II Nr. 289/2023 treten mit dem der Kundmachung folgenden Tag in Kraft.
 (3) Die §§ 21 Abs. 3, 25 Abs. 3 Z 9, 34 Abs. 2 Z 4a, 10 und 11, 45 Abs. 2, 244, Anlage 2 GLÖZ 2, GLÖZ 7 und GLÖZ 8 Z 1 und Z 2 in der Fassung der Verordnung BGBl. II Nr. 289/2023 treten mit 1. Jänner 2024 in Kraft.
+(4) § 102 Abs. 2a in der Fassung der Verordnung BGBl. II Nr. 3/2024 tritt mit dem der Kundmachung folgenden Tag in Kraft.
 
 ## § 243
 <!-- {"label":"§ 243","id":"NOR40248100","since":"2023-01-01"} -->
