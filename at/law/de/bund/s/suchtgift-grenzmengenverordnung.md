@@ -23,14 +23,15 @@ language_status: "official"
 § 2. Sofern hinsichtlich der im Anhang angeführten Suchtgifte das Bestehen von Salzen möglich ist, beziehen sich die Grenzmengen auf die Base des jeweiligen Suchtgiftes.
 
 ## § 3
-<!-- {"label":"§ 3","id":"NOR40216284","since":"2019-07-17","amended_by":"BGBl. II Nr. 211/2019"} -->
+<!-- {"label":"§ 3","id":"NOR40259424","since":"2024-01-10","amended_by":"BGBl. II Nr. 6/2024"} -->
 
 § 3. (1) Diese Verordnung tritt mit 1. Jänner 1998 in Kraft.
 (2) Der Anhang in der Fassung der Verordnung BGBl. II Nr. 371/2014 tritt mit 1. Jänner 2015 in Kraft.
-Der Anhang in der Fassung der Verordnung BGBl. II Nr. 211/ 2019 tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(3) Der Anhang in der Fassung der Verordnung BGBl. II Nr. 211/2019 tritt mit Ablauf des Tages der Kundmachung in Kraft.
+(4) Der Anhang in der Fassung der Verordnung BGBl. II Nr. 6/2024 tritt mit Ablauf des Tages der Kundmachung in Kraft.
 
 ## Anl. 1
-<!-- {"label":"Anl. 1","id":"NOR40216285","since":"2019-07-17","amended_by":"BGBl. II Nr. 211/2019"} -->
+<!-- {"label":"Anl. 1","id":"NOR40259425","since":"2024-01-10","amended_by":"BGBl. II Nr. 6/2024"} -->
 
 **Anhang**
 | 1. Suchtgifte gemäß Anhang I der Suchtgiftverordnung, BGBl. II Nr. 374/1997: |
@@ -40,6 +41,7 @@ Der Anhang in der Fassung der Verordnung BGBl. II Nr. 211/ 2019 tritt mit Ablauf
 | Acetylfentanyl | 0,5 |
 | Acetylmethadol | 20,0 |
 | Acryloylfentanyl | 0,01 |
+| AH-7921 | 2,5 |
 | Alfentanil | 1,0 |
 | Allylprodin | 24,0 |
 | Alphacetylmethadol | 20,0 |
@@ -58,11 +60,15 @@ Der Anhang in der Fassung der Verordnung BGBl. II Nr. 211/ 2019 tritt mit Ablauf
 | Betamethadol | 20,0 |
 | Betaprodin | 24,0 |
 | Bezitramid | 3,0 |
+| Brorphin | 3,0 |
+| Butyrfentanyl | 0,7 |
 | Carfentanil | 0,005 |
 | Clonitazen | 3,0 |
 | Cocain | 15,0 |
 | Codein-N-oxid | 20,0 |
 | Codoxim | 20,0 |
+| Crotonylfentanyl | 0,5 |
+| Cyclopropylfentanyl | 0,5 |
 | Desomorphin | 20,0 |
 | Dextromoramid | 10,0 |
 | Diampromid | 24,0 |
@@ -82,6 +88,7 @@ Der Anhang in der Fassung der Verordnung BGBl. II Nr. 211/ 2019 tritt mit Ablauf
 | Etorphin | 20,0 |
 | Etoxeridin | 3,0 |
 | Fentanyl | 0,5 |
+| 4-Fluoroisobutyrfentanyl, 4-FIBF, pFIBF | 2,0 |
 | Furanylfentanyl | 0,05 |
 | Furethidin | 3,0 |
 | Heroin, Diacetylmorphin | 3,0 |
@@ -90,6 +97,7 @@ Der Anhang in der Fassung der Verordnung BGBl. II Nr. 211/ 2019 tritt mit Ablauf
 | Hydromorphon | 3,0 |
 | Hydroxypethidin | 20,0 |
 | Isomethadon | 10,0 |
+| Isotonitazen | 3,0 |
 | Ketobemidon | 2,0 |
 | Levacetylmethadol | 20,0 |
 | Levomethorphan, ausgenommen Dextromethorphan | 1,2 |
@@ -100,10 +108,12 @@ Der Anhang in der Fassung der Verordnung BGBl. II Nr. 211/ 2019 tritt mit Ablauf
 | Metazocin | 0,6 |
 | Methadon | 10,0 |
 | Methadon-Zwischenprodukt | 20,0 |
+| Methoxyacetylfentanyl | 0,5 |
 | Methyldesorphin | 20,0 |
 | Methyldihydromorphin | 20,0 |
 | 3-Methylfentanyl | 0,1 |
 | 3-Methylthiofentanyl | 0,1 |
+| Metonitazen | 3,0 |
 | Metopon | 3,0 |
 | Monoacetylmorphin, 6-Acetyl-Morphin | 3,0 |
 | Moramid-Zwischenprodukt | 20,0 |
@@ -112,6 +122,7 @@ Der Anhang in der Fassung der Verordnung BGBl. II Nr. 211/ 2019 tritt mit Ablauf
 | Morphinmethobromid und andere quartäre Salze des Morphins | 20,0 |
 | Morphin-N-oxid | 20,0 |
 | MPPP | 2,0 |
+| MT-45 | 5,0 |
 | Myrophin | 0,6 |
 | Nicomorphin | 20,0 |
 | Noracymethadol | 20,0 |
@@ -119,10 +130,13 @@ Der Anhang in der Fassung der Verordnung BGBl. II Nr. 211/ 2019 tritt mit Ablauf
 | Normethadon | 15,0 |
 | Normorphin | 20,0 |
 | Norpipanon | 6,0 |
+| Ocfentanil | 0,2 |
 | Oripavin | 20,0 |
+| Orthofluorofentanyl | 0,25 |
 | Oxycodon | 20,0 |
 | Oxymorphon | 2,0 |
 | Para-fluorofentanyl | 0,5 |
+| Parafluorobutyrylfentanyl | 1,0 |
 | PEPAP | 2,0 |
 | Pethidin | 20,0 |
 | Pethidin-Zwischenprodukt A | 40,0 |
@@ -143,11 +157,14 @@ Der Anhang in der Fassung der Verordnung BGBl. II Nr. 211/ 2019 tritt mit Ablauf
 | Remifentanil | 0,1 |
 | Sufentanil | 0,01 |
 | Tapentadol | 20,0 |
+| Tetrahydrofuranylfentanyl, THF-F | 1,0 |
 | Thebacon | 3,0 |
 | Thebain | 15,0 |
 | Thiofentanyl | 0,5 |
 | Tilidin | 36,0 |
 | Trimeperidin | 40,0 |
+| U-47700 | 0,8 |
+| Valerylfentanyl | 1,0 |
 | 2. Suchtgifte gemäß Anhang II der Suchtgiftverordnung: |
 | Substanz: | Mengen in Gramm: |
 | Acetyldihydrocodein | 30,0 |
@@ -163,42 +180,88 @@ Der Anhang in der Fassung der Verordnung BGBl. II Nr. 211/ 2019 tritt mit Ablauf
 | Propiram | 20,0 |
 | 3. Suchtgifte gemäß Anhang IV der Suchtgiftverordnung: |
 | Substanz: | Mengen in Gramm: |
+| AB-CHMINACA | 1,0 |
+| AB-FUBINACA | 0,5 |
+| AB-PINACA | 1,5 |
+| ADB-FUBINACA | 1,0 |
+| AM-2201 | 1,0 |
 | Amphetamin | 10,0 |
 | Buprenorphin | 1,0 |
+| 4-CMC, 4-Chlormethcathinon, Clephedron | 30,0 |
+| CUMYL-PeGACLONE | 0,5 |
 | Dexamphetamin | 10,0 |
 | Delta-9-Tetrahydrocannabinol und dessen stereochemischen Varianten | 20,0 |
+| Diphenidin | 5,0 |
+| Ethylon | 30,0 |
+| Ethylphenidat | 10,0 |
+| Eutylon | 30,0 |
+| 5F-AMB-PINACA, 5F-AMB, 5F-MMB-PINACA | 0,5 |
+| 5F-APINACA, 5F-AKB-48 | 1,75 |
 | Fenetyllin | 25,0 |
+| 4-Fluoramphetamin, 4-FA | 30,0 |
+| 4F-MDMB-BINACA | 0,5 |
+| 5F-MDMB-PICA, 5F-MDMB-2201 | 0,5 |
+| 5F-MDMB-PINACA, 5F-ADB | 0,75 |
+| 5F-PB-22 | 1,0 |
+| FUB-AMB, MMB-FUBINACA, AMB-FUBINACA | 0,75 |
 | Gamma-Hydroxybuttersäure (GHB) | 200,0 |
+| JWH-018 | 2,0 |
 | Levamfetamin | 10,0 |
 | Levomethamphetamin | 10,0 |
+| MDMB-CHMICA | 0,75 |
+| MDMB-4en-PINACA | 0,5 |
 | Mecloqualon | 40,0 |
+| 3-MeO-PCP | 1,0 |
 | Methamphetamin | 10,0 |
 | Methamphetamin-Razemat | 10,0 |
 | Methaqualon | 40,0 |
+| Methiopropamin, MPA | 20,0 |
+| Methoxetamin, MXE | 3,0 |
+| 3,4-Methylendioxypyrovaleron, MDPV | 5,0 |
+| 4-Methylethcathinon, 4-MEC | 30,0 |
+| Methylon, beta-keto-MDMA | 30,0 |
 | Methylphenidat | 10,0 |
+| N-Ethylhexedron | 4,0 |
+| N-Ethylnorpentylon, Ephylon | 15,0 |
+| Paramethyl-4-methylaminorex, 4,4'-DMAR | 10,0 |
+| Pentedron | 15,0 |
 | Pentazocin | 50,0 |
 | Phencyclidin | 1,0 |
 | Phenmetrazin | 30,0 |
+| α-Pyrrolidinohexanophenon, α-PHP | 4,0 |
+| α-Pyrrolidinovalerophenon, α-PVP | 5,0 |
 | Secobarbital | 10,0 |
 | Tramadol | 40,0 |
+| UR-144 | 1,0 |
+| XLR-11 | 1,0 |
 | Zipeprol | 40,0 |
 | 4. Suchtgifte gemäß Anhang V der Suchtgiftverordnung: |
 | Substanz: | Mengen in Gramm: |
+| ADB-CHMINACA | 1,0 |
+| 5-(2-Aminopropyl)indol | 20,0 |
 | N-Äthyl MDA | 30,0 |
+| 25B-NBOMe, 2C-B-NBOMe | 1,5 |
 | Brolamfetamin, DOB | 1,0 |
 | Benzylpiperazin (BZP) | 40,0 |
 | Cathinon | 4,0 |
 | 2C-B | 12,0 |
+| 3-Chlor-Methcathinon, 3-CMC | 30,0 |
 | 2C-I | 12,0 |
+| 25C-NBOMe, 2C-C-NBOMe | 1,5 |
 | 2C-T-2 | 12,0 |
 | 2C-T-7 | 12,0 |
+| CUMYL-4CN-BINACA | 0,75 |
 | DET | 3,0 |
 | DMA | 30,0 |
 | DMHP | 30,0 |
 | DMT | 3,0 |
+| DOC | 1,0 |
 | DOET | 30,0 |
 | Eticyclidin, PCE | 2,0 |
 | Etryptamin | 3,0 |
+| 4-F-MDMB-BICA | 2,0 |
+| 25I-NBOMe, 2C-I-NBOMe | 1,5 |
+| 4-Methylamphetamin | 10,0 |
 | N-Hydroxy MDA | 30,0 |
 | (+)-Lysergid, LSD, LSD-25 | 0,01 |
 | MBDB | 30,0 |
@@ -208,6 +271,7 @@ Der Anhang in der Fassung der Verordnung BGBl. II Nr. 211/ 2019 tritt mit Ablauf
 | Methcathinon | 4,0 |
 | 4-Methylaminorex | 10,0 |
 | 4-Methyl-Methcathinon | 60,0 |
+| 3-Methyl-Methcathinon, 3-MMC | 60,0 |
 | MMDA | 30,0 |
 | 4-MTA | 10,0 |
 | Parahexyl | 20,0 |
